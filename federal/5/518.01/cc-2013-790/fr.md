@@ -4,434 +4,228 @@ sr: "518.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/790"
 title: "Ordonnance du DDPS du 29 novembre 2013 sur l'identification militaire"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/790/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-790-20140101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/790/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-790-20190101-fr-xml-1.xml"
+format: "akn"
 ---
 
-Ordonnance du DDPS
-sur l’identification militaire
-
 518.01
 
-du 29 novembre 2013 (Etat le 1er janvier 2014)
+Ordonnance du DDPS<br>sur l’identification militaire
 
-Le Département fédéral de la défense, de la protection de la population
-et des sports (DDPS),
-en accord avec le Département fédéral des finances,
-vu l’art. 1 de l’arrêté du Conseil fédéral du 29 août 1952 concernant l’application
-des conventions de Genève dans l’armée1,
+du 29 novembre 2013 (Etat le 1<sup>er</sup> janvier 2019)
+
+Le Département fédéral de la défense, de la protection de la population et des sports (DDPS),<br>en accord avec le Département fédéral des finances,
+
+vu l’art. 1 de l’arrêté du Conseil fédéral du 29 août 1952 concernant l’application des conventions de Genève dans l’armée[^1],
+
 arrête:
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
-
-Art. 1
-
-Objet
+###### Art. 1 Objet
 
 La présente ordonnance règle l’établissement et la remise des cartes d’identité militaires grises et bleues (cartes d’identité) ainsi que de la plaque d’identité militaire.
-Art. 2
 
-Bases
+###### Art. 2 Bases
 
 Les cartes et la plaque d’identité sont remises en application:
-a.
 
-de la Convention de Genève du 12 août 1949 pour l’amélioration du sort des
-blessés et des malades dans les forces armées en campagne2;
+- a. de la Convention de Genève du 12 août 1949 pour l’amélioration du sort des blessés et des malades dans les forces armées en campagne[^2];
+- b. de la Convention de Genève du 12 août 1949 pour l’amélioration du sort des blessés, des malades et des naufragés des forces armées sur mer[^3];
+- c. de la Convention de Genève du 12 août 1949 relative au traitement des prisonniers de guerre[^4];
+- d. de la Convention de Genève du 12 août 1949 relative à la protection des personnes civiles en temps de guerre[^5];
+- e. du Protocole additionnel du 8 juin 1977 aux Conventions de Genève du 12 août 1949 relatif à la protection des victimes des conflits armés internationaux[^6];
+- f. du Protocole additionnel du 8 juin 1977 aux Conventions de Genève du 12 août 1949 relatif à la protection des victimes des conflits armés non internationaux[^7];
+- g. du Protocole additionnel du 8 décembre 2005 aux Conventions de Genève du 12 août 1949 relatif à l’adoption d’un signe distinctif additionnel[^8].
 
-b.
+###### Art. 3 Contenu et forme
 
-de la Convention de Genève du 12 août 1949 pour l’amélioration du sort des
-blessés, des malades et des naufragés des forces armées sur mer3;
+Le contenu et la forme des cartes et de la plaque d’identité doivent répondre aux exigences fixées par les quatre conventions de Genève et les trois protocoles additionnels.
 
-c.
+###### Art. 4[^9] Utilisation
 
-de la Convention de Genève du 12 août 1949 relative au traitement des prisonniers de guerre4;
+<sup>1</sup> Les cartes et la plaque d’identité servent à protéger leur titulaire lors d’un conflit armé et, conformément aux conventions de Genève, à prouver leur identité et leur nationalité.
 
-d.
+<sup>2</sup> Les cartes et la plaque d’identité sont valables dès qu’elles sont remises à leur destinataire.
 
-de la Convention de Genève du 12 août 1949 relative à la protection des personnes civiles en temps de guerre5;
+<sup>3</sup> L’utilisation des cartes d’identité dans la vie civile est interdite.
 
-e.
+<sup>4</sup> La plaque d’identité peut être portée dans la vie civile.
 
-du Protocole additionnel du 8 juin 1977 aux Conventions de Genève du
-12 août 1949 relatif à la protection des victimes des conflits armés internationaux6;
+<sup>5</sup> Les cartes et la plaque d’identité font partie de l’équipement personnel.
 
-RO 2013 4469
-1
-RS 518.0
-2
-RS 0.518.12
-3
-RS 0.518.23
-4
-RS 0.518.42
-5
-RS 0.518.51
-6
-RS 0.518.521
+# Section 2 Données inscrites sur les cartes et la plaque d’identité
 
-1
+###### Art. 5 Données inscrites sur les cartes d’identité
 
-518.01
+<sup>1</sup>
 
-Protection des victimes de la guerre
+La carte d’identité grise contient les informations suivantes:
 
-f.
+- a. le numéro d’assuré comme numéro matricule;
+- b. le nom;
+- c. le prénom ou, s’il y a plusieurs prénoms, le prénom usuel;
+- d. la date de naissance avec le jour, le mois, l’année;
+- e. le grade militaire ou, le cas échéant, la fonction d’officier;
+- f. la signature;
+- g. le timbre du commandement de l’Instruction[^10].
 
-du Protocole additionnel du 8 juin 1977 aux Conventions de Genève du
-12 août 1949 relatif à la protection des victimes des conflits armés non internationaux7;
+<sup>2</sup>
 
-g.
+La carte d’identité bleue contient en sus les informations suivantes:
 
-du Protocole additionnel du 8 décembre 2005 aux Conventions de Genève
-du 12 août 1949 relatif à l’adoption d’un signe distinctif additionnel8.
+- a. la taille, la couleur des yeux et des cheveux;
+- b. les signes particuliers;
+- c. une photo passeport récente;
+- d. la fonction militaire, dans la mesure où celle-ci donne droit à l’obtention de la carte d’identité bleue.
 
-Art. 3
-
-Contenu et forme
-
-Le contenu et la forme des cartes et de la plaque d’identité doivent répondre aux
-exigences fixées par les quatre conventions de Genève et les trois protocoles additionnels.
-Art. 4
-
-Utilisation
-
-1 Les cartes et la plaque d’identité servent à la protection de leur titulaire lors d’un
-
-conflit armé et, conformément aux conventions de Genève, comme preuve de leur
-identité et de leur nationalité.
-2 Les cartes d’identité sont valables uniquement durant le service actif lorsque la
-
-personne porte l’uniforme, le brassard fédéral ou le brassard de la Croix-Rouge.
-3 Il n’est pas permis d’utiliser la carte d’identité dans la vie civile.
-4 La plaque d’identité est valable dès l’instant de sa remise.
-5 Elle peut également être portée dans la vie civile.
-6
-
-Les cartes et la plaque d’identité font partie de l’équipement personnel.
-
-Section 2
-
-Données inscrites sur les cartes et la plaque d’identité
-
-Art. 5
-
-Données inscrites sur les cartes d’identité
-
-1 La carte d’identité grise contient les informations suivantes:
-
-a.
-
-le numéro d’assuré comme numéro matricule;
-
-b.
-
-le nom;
-
-c.
-
-le prénom ou, s’il y a plusieurs prénoms, le prénom usuel;
-
-d.
-
-la date de naissance avec le jour, le mois, l’année;
-
-e.
-
-le grade militaire ou, le cas échéant, la fonction d’officier;
-
-f.
-
-la signature;
-
-g.
-
-le timbre de l’Etat-major de conduite de l’armée.
-
-2 La carte d’identité bleue contient en sus les informations suivantes:
-
-a.
-7
-8
-
-2
-
-la taille, la couleur des yeux et des cheveux;
-RS 0.518.522
-RS 0.518.523
-
-Identification militaire. O du DDPS
-
-518.01
-
-b.
-
-les signes particuliers;
-
-c.
-
-une photo passeport récente;
-
-d.
-
-la fonction militaire, dans la mesure où celle-ci donne droit à l’obtention de
-la carte d’identité bleue.
-
-Art. 6
-
-Données inscrites sur la plaque d’identité
+###### Art. 6 Données inscrites sur la plaque d’identité
 
 La plaque d’identité contient les informations suivantes:
-a.
 
-au recto:
-1. le numéro d’assuré comme numéro matricule,
-2. le nom,
-3. le prénom ou, s’il y a plusieurs prénoms, le prénom usuel,
-4. la date de naissance avec le jour, le mois, l’année;
+- a.
+  au recto:
+  - 1. le numéro d’assuré comme numéro matricule,
+  - 2. le nom,
+  - 3. le prénom ou, s’il y a plusieurs prénoms, le prénom usuel,
+  - 4. la date de naissance avec le jour, le mois, l’année;
+- b.
+  au verso:
+  - 1. la désignation «CH»,
+  - 2. la croix suisse.
 
-b.
+###### Art. 7 Correspondance avec le livret de service
 
-au verso:
-1. la désignation «CH»,
-2. la croix suisse.
+Les données des cartes et de la plaque d’identité doivent être identiques à celles figurant sur le document militaire attestant l’accomplissement des obligations militaires (livret de service).
 
-Art. 7
+###### Art. 8 Provenance des données
 
-Correspondance avec le livret de service
+<sup>1</sup> Les données nécessaires à l’établissement des cartes et de la plaque d’identité sont tirées du système d’information sur le personnel de l’armée et de la protection civile (SIPA).[^11]
 
-Les données des cartes et de la plaque d’identité doivent être identiques à celles
-figurant sur le document militaire attestant l’accomplissement des obligations militaires (livret de service).
-Art. 8
+<sup>2</sup> Les données des personnes qui ne sont pas enregistrées dans le SIPA sont collectées auprès des exploitations militaires.
 
-Provenance des données
+# Section 3 Remise et retrait
 
-1 Les données nécessaires à l’établissement des cartes et de la plaque d’identité sont
+###### Art. 9 Remise
 
-tirées du système d’information sur le personnel de l’armée (SIPA).
-2 Les données des personnes qui ne sont pas enregistrées dans le SIPA sont collec-
+<sup>1</sup> Les cartes d’identité ne sont remises que durant le service actif ou sur ordre du chef de l’armée.
 
-tées auprès des exploitations militaires.
+<sup>2</sup>
 
-Section 3
+Reçoivent la carte d’identité grise:
 
-Remise et retrait
+- a. les militaires ainsi que toutes les autres personnes engagées dans l’armée;
+- b. le personnel des entreprises privées et des exploitations et établissements militaires pour lesquels le Conseil fédéral a ordonné l’exploitation militaire, conformément à l’art. 81 de la loi du 3 février 1995 sur l’armée (LAAM)[^12];
+- c. les personnes qui sont affectées ou attribuées à l’armée, conformément à l’art. 6 LAAM;
+- d. les membres du Corps des gardes-frontière pour lesquels le Conseil fédéral a réglé la remise de l’équipement personnel, conformément à l’art. 110, al. 4 LAAM.
 
-Art. 9
+<sup>3</sup>
 
-Remise
+Reçoivent la carte d’identité bleue:
 
-1 Les cartes d’identité ne sont remises que durant le service actif ou sur ordre du chef
+- a. le personnel sanitaire de l’armée;
+- b. les autres militaires qui sont incorporés dans des formations sanitaires ou des formations de la Croix-Rouge;
+- c. le personnel religieux de l’armée;
+- d. les aides sanitaires volontaires.[^13]
 
-de l’armée.
-2 Reçoivent la carte d’identité grise:
+<sup>4</sup>
 
-9
+Reçoivent une plaque d’identité:
 
-a.
+- a.
+  après le recrutement:
+  - 1. les militaires,
+  - 2. les aides sanitaires volontaires,
+  - 3. les membres du Corps des gardes-frontière,
+  - 4. les personnes qui accomplissent un service de promotion de la paix;
+- b.
+  durant le service actif ou sur ordre du chef de l’armée:
+  - 1. toutes les autres personnes qui sont engagées dans l’armée,
+  - 2. le personnel des entreprises privées et des exploitations et établissements militaires pour lesquels le Conseil fédéral a ordonné l’exploitation militaire, conformément à l’art. 81 LAAM,
+  - 3. les personnes qui sont affectées ou attribuées à l’armée, conformément à l’art. 6 LAAM.
 
-les militaires ainsi que toutes les autres personnes engagées dans l’armée;
+<sup>5</sup> En cas de service de défense nationale, les personnes visées à l’al. 4 reçoivent une deuxième plaque d’identité semblable à celle qu’elles ont préalablement reçue.
 
-b.
+<sup>6</sup> Le centre logistique ou le magasin de rétablissement désigné de la Base logistique de l’armée (BLA) est compétent pour remettre les cartes et la plaque d’identité.
 
-le personnel des entreprises privées et des exploitations et établissements
-militaires pour lesquels le Conseil fédéral a ordonné l’exploitation militaire,
-conformément à l’art. 81 de la loi du 3 février 1995 sur l’armée (LAAM)9;
+<sup>7</sup> Les cartes et la plaque d’identité ne sont remises au personnel des entreprises privées et des exploitations et établissements militaires qu’au moment où l’exploitation militaire est ordonnée. Les entreprises privées ainsi que les exploitations et les établissements militaires sont compétents pour assurer leur remise.
 
-RS 510.10
+###### Art. 10 Inscription dans le livret de service
 
-3
+<sup>1</sup> Le centre logistique ou le magasin de rétablissement de la BLA signale la remise de la plaque d’identité dans le livret de service.
 
-518.01
+<sup>2</sup> Les inscriptions dans le livret de service ne sont ni tenues à jour ni remplacées.
 
-Protection des victimes de la guerre
+###### Art. 11 Emission de nouvelles cartes et d’une nouvelle plaque d’identité en cas de modification des données personnelles
 
-c.
+<sup>1</sup> En cas de modification des données personnelles, le commandement de l’Instruction émet gratuitement de nouvelles cartes et une nouvelle plaque d’identité.
 
-les personnes qui sont affectées ou attribuées à l’armée, conformément à
-l’art. 6 LAAM;
+<sup>2</sup> Le commandant d’arrondissement ou le service administratif compétent qui procède aux modifications des données personnelles dans le livret de service transmet les modifications ainsi que les anciennes cartes et l’ancienne plaque d’identité au commandement de l’Instruction.
 
-d.
+<sup>3</sup> Les changements de grade ou de fonction d’officier sur les cartes d’identité sont effectués par l’organe compétent en matière de tâches de contrôle, conformément aux art. 102 à 105 de l’ordonnance du 22 novembre 2017 sur les obligations militaires[^14].[^15]
 
-les membres du Corps des gardes-frontière pour lesquels le Conseil fédéral a
-réglé la remise de l’équipement personnel, conformément à l’art. 110, al. 4
-LAAM.
+###### Art. 12 Perte
 
-3 Reçoivent la carte d’identité bleue:
+Les cartes et plaques d’identité perdues ou détériorées sont remplacées. Le remplacement est demandé au commandement de l’Instruction au moyen de la formule 36.003:[^16]
 
-a.
+- a. au service: par le commandant sous l’autorité duquel le service est accompli;
+- b. hors du service: par le commandant d’arrondissement, le chef de section, le centre logistique, le magasin de rétablissement de la BLA ou la personne concernée.
 
-le personnel sanitaire;
+###### Art. 13 Retrait
 
-b.
+<sup>1</sup> En cas de retrait de l’équipement personnel, il y a lieu de procéder comme suit.
 
-les aides sanitaires volontaires;
+- a. lors de la libération du service militaire, les cartes d’identité sont détruites;
+- b. après un service actif, les cartes d’identité sont conservées avec l’équipement personnel.
 
-c.
+<sup>2</sup> Si la personne concernée ne possède pas d’autre pièce d’équipement, le service administratif qui procède au retrait de l’équipement envoie les cartes d’identité au commandement de l’Instruction, en indiquant le motif du retrait.
 
-les autres militaires qui sont incorporés dans des formations sanitaires ou des
-formations de la Croix-Rouge;
+<sup>3</sup> La plaque d’identité n’est pas retirée.
 
-d.
+# Section 4 Etablissement
 
-le personnel religieux.
+###### Art. 14
 
-4 Reçoivent une plaque d’identité:
+<sup>1</sup> Le commandement de l’Instruction, sur ordre de l’Assemblée fédérale en cas de service actif ou sur ordre du chef de l’armée pour tout autre motif, ordonne l’établissement des cartes d’identité.
 
-a.
+<sup>2</sup>
 
-après le recrutement:
-1. les militaires,
-2. les aides sanitaires volontaires,
-3. les membres du Corps des gardes-frontière,
-4. les personnes qui accomplissent un service de promotion de la paix;
+La compétence d’établir les cartes et la plaque d’identité se répartit comme suit:
 
-b.
+- a. pour les cartes d’identité, l’Office fédéral des constructions et de la logistique;
+- b. pour la plaque d’identité, armasuisse.
 
-durant le service actif ou sur ordre du chef de l’armée:
-1. toutes les autres personnes qui sont engagées dans l’armée,
-2. le personnel des entreprises privées et des exploitations et établissements militaires pour lesquels le Conseil fédéral a ordonné l’exploitation militaire, conformément à l’art. 81 LAAM,
-3. les personnes qui sont affectées ou attribuées à l’armée, conformément
-à l’art. 6 LAAM.
+<sup>3</sup> Lorsqu’un changement de fonction militaire, un transfert ou une nouvelle incorporation exigent la remise des cartes d’identité, le service administratif qui doit procéder à la mutation adresse le livret de service au commandement de l’Instruction pour l’établissement desdites cartes.
 
-5 En cas de service de défense nationale, les personnes visées à l’al. 4 reçoivent une
+# Section 5 Dispositions finales
 
-deuxième plaque d’identité semblable à celle qu’elles ont préalablement reçue.
-6 Le centre logistique ou le magasin de rétablissement désigné de la Base logistique
+###### Art. 15 Exécution
 
-de l’armée (BLA) est compétent pour remettre les cartes et la plaque d’identité.
-7 Les cartes et la plaque d’identité ne sont remises au personnel des entreprises
+Le commandement de l’Instruction est chargé de l’exécution de la présente ordonnance.
 
-privées et des exploitations et établissements militaires qu’au moment où l’exploitation militaire est ordonnée. Les entreprises privées ainsi que les exploitations et les
-établissements militaires sont compétents pour assurer leur remise.
-Art. 10
+###### Art. 16 Abrogation d’un autre acte
 
-Inscription dans le livret de service
+L’ordonnance du 28 novembre 1996 sur les cartes et la plaque d’identité militaires[^17] est abrogée.
 
-1 Le centre logistique ou le magasin de rétablissement de la BLA signale la remise
+###### Art. 17 Entrée en vigueur
 
-de la plaque d’identité dans le livret de service.
-2 Les inscriptions dans le livret de service ne sont ni tenues à jour ni remplacées.
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2014.
 
-4
-
-Identification militaire. O du DDPS
-
-Art. 11
-
-518.01
-
-Emission de nouvelles cartes et d’une nouvelle plaque d’identité
-en cas de modification des données personnelles
-
-1 En cas de modification des données personnelles, l’Etat-major de conduite de
-
-l’armée émet gratuitement de nouvelles cartes et une nouvelle plaque d’identité.
-2 Le commandant d’arrondissement ou le service administratif compétent qui pro-
-
-cède aux modifications des données personnelles dans le livret de service transmet
-les modifications ainsi que les anciennes cartes et l’ancienne plaque d’identité à
-l’Etat-major de conduite de l’armée.
-3 Les changements de grade ou de fonction d’officier opérés sur les cartes d’identité
-
-sont effectués par l’organe compétent en matière de tâches de contrôle, conformément aux art. 3 à 6 de l’ordonnance du 10 décembre 2004 sur les contrôles militaires10.
-Art. 12
-
-Perte
-
-Les cartes et plaques d’identité perdues ou détériorées sont remplacées. Le remplacement est demandé à l’Etat-major de conduite de l’armée au moyen de la formule
-36.3:
-a.
-
-au service: par le commandant sous l’autorité duquel le service est accompli;
-
-b.
-
-hors du service: par le commandant d’arrondissement, le chef de section, le
-centre logistique, le magasin de rétablissement de la BLA ou la personne
-concernée.
-
-Art. 13
-
-Retrait
-
-1 En cas de retrait de l’équipement personnel, il y a lieu de procéder comme suit.
-
-a.
-
-lors de la libération du service militaire, les cartes d’identité sont détruites;
-
-b.
-
-après un service actif, les cartes d’identité sont conservées avec l’équipement personnel.
-
-2 Si la personne concernée ne possède pas d’autre pièce d’équipement, le service
-
-administratif qui procède au retrait de l’équipement envoie les cartes d’identité à
-l’Etat-major de conduite de l’armée, en indiquant le motif du retrait.
-3 La plaque d’identité n’est pas retirée.
-
-Section 4
-
-Etablissement
-
-Art. 14
-1 L’Etat-major de conduite de l’armée, sur ordre de l’Assemblée fédérale en cas de
-
-service actif ou sur ordre du chef de l’armée pour tout autre motif, ordonne
-l’établissement des cartes d’identité.
-10
-
-RS 511.22
-
-5
-
-518.01
-
-Protection des victimes de la guerre
-
-2 La compétence d’établir les cartes et la plaque d’identité se répartit comme suit:
-
-a.
-
-pour les cartes d’identité, l’Office fédéral des constructions et de la logistique;
-
-b.
-
-pour la plaque d’identité, armasuisse.
-
-3 Lorsqu’un changement de fonction militaire, un transfert ou une nouvelle incorpo-
-
-ration exigent la remise des cartes d’identité, le service administratif qui doit procéder à la mutation adresse le livret de service à l’Etat-major de conduite de l’armée
-pour l’établissement desdites cartes.
-
-Section 5
-
-Dispositions finales
-
-Art. 15
-
-Exécution
-
-L’Etat-major de conduite de l’armée est chargé de l’exécution de la présente ordonnance.
-Art. 16
-
-Abrogation d’un autre acte
-
-L’ordonnance du 28 novembre 1996 sur les cartes et la plaque d’identité militaires11
-est abrogée.
-Art. 17
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2014.
-
-11
-
-6
-
-[RO 1997 177]
+[^1]: RS 518.0
+[^2]: RS 0.518.12
+[^3]: RS 0.518.23
+[^4]: RS 0.518.42
+[^5]: RS 0.518.51
+[^6]: RS 0.518.521
+[^7]: RS 0.518.522
+[^8]: RS 0.518.523
+[^9]: Nouvelle teneur selon le ch. I de l’O du DDPS du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4937).
+[^10]: Nouvelle expression selon le ch. I de l’O du DDPS du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^11]: Nouvelle teneur selon le ch. I de l’O du DDPS du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4937).
+[^12]: RS 510.10
+[^13]: Nouvelle teneur selon le ch. I de l’O du DDPS du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4937).
+[^14]: RS 512.21
+[^15]: Nouvelle teneur selon le ch. I de l’O du DDPS du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4937).
+[^16]: Nouvelle teneur selon le ch. I de l’O du DDPS du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4937).
+[^17]: [RO 1997 177]
