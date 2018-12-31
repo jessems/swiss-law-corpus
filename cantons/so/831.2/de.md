@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "831.2"
 title: "Sozialverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/81019/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/81020/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16394"
 format: "pdf"
 ---
 
 831.2
 Sozialverordnung (SV)
-Vom 29. Oktober 2007 (Stand 1. Januar 2018)
+Vom 29. Oktober 2007 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 173 des Sozialgesetzes (SG) vom 31. Januar 20071)
@@ -1336,6 +1336,41 @@ regelt die Einzelheiten.
 23
 
 831.2
+4.6. Pflege*
+§ 91ter* Daten zur Abrechnung ambulanter Pflegeleistungen
+1
+Die ambulanten Dienstleister stellen beim Einreichen der Abrechnungen
+über erbrachte Pflegeleistungen folgende Daten über die gepflegten Personen zu:
+a)
+Name und Vorname;
+b)
+Adresse am zivilrechtlichen Wohnsitz;
+c)
+AHV-Nummer;
+d)
+Anzahl verrechnete Stunden pro Leistungskategorie gemäss Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom
+29. September 19951).
+2
+Wurden für verrechnete Leistungen gemäss KLV vonseiten der Krankenversicherer keine Beiträge ausgerichtet, sind diese in der nächstmöglichen
+Abrechnung gegenüber dem Departement zu deklarieren. Dieses kann
+Kontrollen durchführen.
+§ 91quater* Meldung von Aufenthalten ausserhalb des zivilrechtlichen
+Wohnsitzes
+1
+Bei Aufenthalten mit Pflegeversorgung ausserhalb des zivilrechtlichen
+Wohnsitzes haben die ambulanten Dienstleister folgende Daten über die
+gepflegte Person zu melden:
+a)
+Name und Vorname;
+b)
+Adresse am zivilrechtlichen Wohnsitz;
+c)
+Adresse am Aufenthaltsort;
+d)
+Zeitraum und voraussichtliche Dauer des Aufenthaltes;
+e)
+ambulanter Dienstleister am Aufenthaltsort.
+
 5. Sozialhilfe
 § 92
 Amt für soziale Sicherheit
@@ -1346,8 +1381,17 @@ Vollzug notwendigen Merkblätter und Formulare.
 Das Amt für soziale Sicherheit reicht die Forderungen aufgrund des von
 der Amtschreiberei angezeigten Inventars über den Vermögensnachlass
 ein.
+
+1)
+
+24
+
+SR 832.112.31.
+
+831.2
 § 93
 Abweichungen von den SKOS-Richtlinien, § 152 SG*
+1
 Von den von der Schweizerischen Konferenz für Sozialhilfe erlassenen
 Richtlinien (SKOS-Richtlinien) gelten folgende Abweichungen:*
 a)*
@@ -1381,14 +1425,7 @@ Kumulation: Die Obergrenze der kumulierten Einkommensfreibeträge und Integratio
 j)*
 Vermögensfreibetrag: Der Vermögensfreibetrag beträgt 2'000 Franken für Einzelpersonen, 4'000 für Ehepaare und 1'000 Franken für
 jedes minderjährige Kind, maximal jedoch 5'000 pro Familie.
-
-1
-
-24
-
-831.2
 k)*
-
 Eigentum, Besitz und Benutzung eines Autos: Wer ein Auto nicht
 aus gesundheitlichen oder beruflichen Gründen zu Eigentum hat,
 besitzt oder benutzt, dem werden die Sozialhilfeleistungen um den
@@ -1402,7 +1439,10 @@ angewendet.
 n)*
 Die Pauschale für bedürftige Personen in stationären Einrichtungen
 beträgt 300 Franken.
-1bis
+
+25
+
+831.2
 Junge Erwachsene erhalten nur im Ausnahmefall Unterstützungsleistungen, die ein eigenständiges Wohnen ausserhalb des Elternhauses ermöglichen. Ist das eigenständige Wohnen gerechtfertigt, gelten zusätzlich
 die nachfolgenden Ausnahmen von den SKOS-Richtlinien:*
 a)
@@ -1424,6 +1464,8 @@ Für asylsuchende und vorläufig aufgenommene Personen wird der tarifliche Teil 
 Personen, die mit rechtskräftigem Nichteintretens- oder Abweisungsentscheid weggewiesen werden und solche die Mehrfachgesuche gestellt haben, erhalten keine Leistungen nach den SKOS-Richtlinien. Sie sind nur im
 Rahmen der Nothilfe zu unterstützen. Vorbehalten bleiben Härtefälle. Der
 Regierungsrat erlässt Richtlinien. Diese gelten auch für die reguläre Sozialhilfe im Falle von Sanktionen gemäss Ansatz 1 Buchstabe a).*
+1bis
+
 § 94
 Darlehen
 1
@@ -1433,25 +1475,23 @@ können die Sozialorgane der hilfesuchenden Person zur Sicherung des Lebensunter
 Mitteilung und Abrechnung mit den Sozialregionen
 1
 Die Sozialregionen müssen dem Amt für soziale Sicherheit die Ausrichtung wirtschaftlicher Hilfe innert 30 Tagen seit der Beschlussfassung mitteilen. Bei verspäteter Mitteilung besteht kein Anspruch auf Kostenbeteiligung oder Vergütung der Unterstützungskosten.
-
-25
-
-831.2
+2
 Die Sozialregionen stellen dem Amt für soziale Sicherheit innert 30 Tagen
 nach Ablauf des Semesters ihre Semesterabrechnungen zu.
 3
 Das Amt für soziale Sicherheit überprüft die Semesterabrechnungen und
 nimmt jährlich die Verrechnung des Lastenausgleichs vor. Die Abrechnung
 hat periodengerecht zu erfolgen.
-
-2
-
 § 96
 Doppelbürgerrecht
 Besitzt die hilfeempfangende Person das Bürgerrecht mehrerer solothurnischer Gemeinden, ohne im Kanton zu wohnen, so ist die Einwohnergemeinde des Heimatortes ersatzpflichtig, deren Bürgerrecht sie oder ihre
 Vorfahren zuletzt erworben haben.
+
 1
 
+26
+
+831.2
 6. Schlussbestimmungen
 § 97
 Aufhebung bisherigen Rechts
@@ -1481,6 +1521,19 @@ die Verordnung zum Gesetz über Ergänzungsleistungen zur Alters-,
 Hinterlassenen- und Invalidenversicherung vom 7. Januar 19669);
 j)
 die Verordnung über die Prämienverbilligung in der Krankenversicherung vom 1. September 199710);
+k)
+die Verordnung zum Bundesgesetz über die Unfallversicherung vom
+6. Dezember 198311);
+l)
+die Vollzugsverordnung zum Kinderzulagengesetz vom 12. Juni
+197912);
+m)
+die Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz
+über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung sowie zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (EG AVIG/AVG) vom 14. Dezember
+200413);
+n)
+die Vollzugsverordnung zum Gesetz über die öffentliche Sozialhilfe
+vom 23. Oktober 199514);
 
 1
 
@@ -1494,8 +1547,10 @@ die Verordnung über die Prämienverbilligung in der Krankenversicherung vom 1. 
 8)
 9)
 10)
-
-26
+11)
+12)
+13)
+14)
 
 GS 92, 223 (BGS 212.217).
 GS 94, 960 (BGS 212.222.1).
@@ -1507,30 +1562,22 @@ GS 94, 154 (BGS 831.12).
 GS 90, 988 (BGS 831.25).
 GS 83, 265 (BGS 831.32).
 GS 94, 222 (BGS 832.213).
+GS 89, 387 (BGS 832.32).
+GS 88, 130 (BGS 833.12).
+GS 99, 235 (BGS 834.13).
+GS 93, 808 (BGS 835.222).
+
+27
 
 831.2
-k)
-
-die Verordnung zum Bundesgesetz über die Unfallversicherung vom
-6. Dezember 19831);
-die Vollzugsverordnung zum Kinderzulagengesetz vom 12. Juni
-19792);
-die Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz
-über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung sowie zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (EG AVIG/AVG) vom 14. Dezember
-20043);
-die Vollzugsverordnung zum Gesetz über die öffentliche Sozialhilfe
-vom 23. Oktober 19954);
-die Vollzugsverordnung zum Gesetz über die Staats- und Gemeindebeiträge an den Bau und Betrieb von Jugendheimen, Eingliederungszentren und Geschützten Werkstätten vom 5. Juli 19715);
-die Verordnung über die Jugendförderung vom 24. März 19926);
-die Verordnung über die Organisation der kantonalen Behindertendienste vom 13. Januar 19977);
-die Vollzugsverordnung zum Alters- und Pflegeheimgesetz vom
-23. September 20028).
-
-l)
-m)
-
-n)
 o)
+
+die Vollzugsverordnung zum Gesetz über die Staats- und Gemeindebeiträge an den Bau und Betrieb von Jugendheimen, Eingliederungszentren und Geschützten Werkstätten vom 5. Juli 19711);
+die Verordnung über die Jugendförderung vom 24. März 19922);
+die Verordnung über die Organisation der kantonalen Behindertendienste vom 13. Januar 19973);
+die Vollzugsverordnung zum Alters- und Pflegeheimgesetz vom
+23. September 20024).
+
 p)
 q)
 r)
@@ -1560,27 +1607,6 @@ dieser Zeit keine Anpassungen des Betrages für die persönlichen Auslagen;
 dieser wird auf dem Niveau des Jahres 2015 plafoniert.*
 1
 
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-
-GS 89, 387 (BGS 832.32).
-GS 88, 130 (BGS 833.12).
-GS 99, 235 (BGS 834.13).
-GS 93, 808 (BGS 835.222).
-GS 85, 626 (BGS 837.12).
-GS 92, 436 (BGS 837.23).
-GS 94, 8 (BGS 837.41).
-GS 97, 244 (BGS 838.12).
-
-27
-
-831.2
 Die Einspruchsfrist ist am 10. Januar 2008 unbenutzt abgelaufen.
 Vom Eidg. Departement des Innern und vom Eidg. Volkswirtschaftsdepartement am 29. November 2007 genehmigt.
 Publiziert im Amtsblatt vom 18. Dezember 2007.
@@ -1588,7 +1614,17 @@ Bundesgenehmigung der Änderungen vom:
 - 31. März 2009 am 26. November 2009;
 - 7. Dezember 2009 am 1. April 2010.
 
+1)
+2)
+3)
+4)
+
 28
+
+GS 85, 626 (BGS 837.12).
+GS 92, 436 (BGS 837.23).
+GS 94, 8 (BGS 837.41).
+GS 97, 244 (BGS 838.12).
 
 831.2
 * Änderungstabelle - Nach Beschluss
@@ -1891,6 +1927,9 @@ Element
 19.09.2017
 19.09.2017
 19.09.2017
+04.12.2018
+04.12.2018
+04.12.2018
 
 01.01.2015
 01.01.2015
@@ -1918,6 +1957,9 @@ Element
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
 
 § 93 Abs. 1
 § 93 Abs. 1, a)
@@ -1945,6 +1987,9 @@ Titel 3.3.2.
 § 3bis
 § 3ter
 § 3quater
+Titel 4.6.
+§ 91ter
+§ 91quater
 
 30
 
@@ -1987,6 +2032,9 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -2041,6 +2089,9 @@ GS 2015, 33
 GS 2017, 43
 GS 2017, 43
 GS 2017, 43
+GS 2018, 27
+GS 2018, 27
+GS 2018, 27
 
 831.2
 * Änderungstabelle - Nach Artikel
@@ -2297,6 +2348,9 @@ Titel 3.3.2.
 § 70 Abs. 2
 Titel 4.5.
 § 91bis
+Titel 4.6.
+§ 91ter
+§ 91quater
 § 93
 
 11.12.2012
@@ -2316,6 +2370,9 @@ Titel 4.5.
 31.10.2011
 05.01.2010
 05.01.2010
+04.12.2018
+04.12.2018
+04.12.2018
 16.09.2014
 
 01.01.2013
@@ -2335,6 +2392,9 @@ Titel 4.5.
 01.01.2012
 01.04.2010
 01.04.2010
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2015
 
 § 93 Abs. 1
@@ -2435,6 +2495,9 @@ geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
 Sachüberschrift
 geändert
 geändert
@@ -2471,6 +2534,9 @@ GS 2014, 43
 GS 2014, 43
 GS 2011, 54
 GS 2011, 54
+GS 2018, 27
+GS 2018, 27
+GS 2018, 27
 GS 2014, 41
 GS 2014, 41
 GS 2014, 41
