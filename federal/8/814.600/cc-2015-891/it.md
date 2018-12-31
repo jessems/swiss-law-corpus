@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Ordinanza del 4 dicembre 2015 sulla prevenzione e lo smaltimento dei rifiuti (Ordinanza sui rifiuti, OPSR)"
 short: "OPSR"
 lang: "it"
-version: "2018-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20181101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-891-20181101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-891-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla prevenzione e lo smaltimento dei rifiuti
 814.600
 
 (Ordinanza sui rifiuti, OPSR)
-del 4 dicembre 2015 (Stato 1° novembre 2018)
+del 4 dicembre 2015 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 29, 30a lettera c, 30b capoverso 1, 30c capoverso 3, 30d lettera a,
@@ -417,19 +417,12 @@ recuperato e riciclato.
 2 Il fosforo presente nelle farine animali e ossee dev’essere riciclato, sempre che tali
 
 farine non siano impiegate come alimenti per animali.
-3 Se il residuo fosforico viene impiegato come concime, le sostanze nocive prodotte
+3 Nel processo di recupero del fosforo dai rifiuti di cui al capoverso 1 o 2 le sostanze
 
-dal processo di recupero del fosforo devono essere eliminate in misura tale da fare in
-modo che il concime soddisfi i requisiti di cui all’allegato 2.6 numero 2.2
-dell’ORRPChim9.10
-Art. 16
-
-Informazioni per lo smaltimento di rifiuti edili
-
-1 In
-
-caso di lavori di costruzione, nell’ambito della domanda di autorizzazione
-edilizia il committente deve fornire alle autorità preposte le informazioni concernen-
+nocive contenute in detti rifiuti devono essere eliminate utilizzando le più recenti
+tecnologie. Se il fosforo recuperato è impiegato per la produzione di un concime
+devono essere soddisfatti i requisiti di cui all’allegato 2.6 numero 2.2.4
+ORRPChim9.10
 
 9
 10
@@ -437,14 +430,21 @@ edilizia il committente deve fornire alle autorità preposte le informazioni con
 6
 
 RS 814.81
-Nuovo testo giusta il n. II 1 dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018
-(RU 2017 5963).
+Nuovo testo giusta il n. 1 dell’all. all’O del 31 ott. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4205).
 
 814.600
 
 O sui rifiuti
 
-ti la tipologia, la qualità e la quantità dei rifiuti prodotti nonché il loro smaltimento,
+Art. 16
+
+Informazioni per lo smaltimento di rifiuti edili
+
+1 In
+
+caso di lavori di costruzione, nell’ambito della domanda di autorizzazione
+edilizia il committente deve fornire alle autorità preposte le informazioni concernenti la tipologia, la qualità e la quantità dei rifiuti prodotti nonché il loro smaltimento,
 se si prevede che:
 a.
 
@@ -508,28 +508,24 @@ Suolo asportato dallo strato superiore e da quello inferiore
 1 Il suolo asportato dallo strato superiore e da quello inferiore dev’essere riciclato
 
 nella misura più completa possibile, se:
-
-11
-12
-
 a.
+11
 
 in ragione delle sue caratteristiche, si presta al riciclaggio previsto;
+Correzione del 19 lug. 2016 (RU 2016 2629).
+
+7
+
+814.600
+
+Protezione dell'equilibrio ecologico
 
 b.
 
 è conforme ai valori indicativi di cui agli allegati 1 e 2 dell’ordinanza del
 1° luglio 199812 contro il deterioramento del suolo (O suolo); e
 
-Correzione del 19 lug. 2016 (RU 2016 2629).
-RS 814.12
-
-7
-
-814.600
 c.
-
-Protezione dell'equilibrio ecologico
 
 non contiene sostanze estranee né organismi alloctoni invasivi.
 
@@ -603,14 +599,13 @@ di costruzione
 1 L’asfalto di demolizione con un tenore di idrocarburi aromatici policiclici (PAH)
 
 fino a 250 mg al kg, il materiale proveniente dal rifacimento delle strade, il materiale
-di demolizione non separato e i cocci di mattoni devono essere riciclati, nella misura
-più completa possibile, come materia prima per la fabbricazione di materiali da
-costruzione.
+12
 13
 14
 
 8
 
+RS 814.12
 RS 814.680
 Correzione del 19 lug. 2016 (RU 2016 2629).
 
@@ -618,6 +613,9 @@ Correzione del 19 lug. 2016 (RU 2016 2629).
 
 O sui rifiuti
 
+di demolizione non separato e i cocci di mattoni devono essere riciclati, nella misura
+più completa possibile, come materia prima per la fabbricazione di materiali da
+costruzione.
 2 L’asfalto di demolizione con un tenore di PAH superiore a 250 mg al kg non
 
 dev’essere sottoposto a riciclaggio.
@@ -670,10 +668,7 @@ minerali nella fabbricazione di cemento e calcestruzzo, se soddisfano i requisit
 cui all’allegato 4. Non è tuttavia ammesso impiegare come materie prime o combustibili i rifiuti urbani misti o rifiuti misti raccolti e separati a posteriori.
 2 Le polveri provenienti dai filtri per la ventilazione di impianti per la fabbricazione
 
-di clinker di cemento devono essere riciclate come costituenti secondari nella macinazione di clinker di cemento o come aggiunte minerali nella fabbricazione di
-cemento. In tale contesto, il tenore di metalli pesanti del cemento prodotto non può
-superare i valori limite riportati nell’allegato 4 numero 3. 2.
-15
+di clinker di cemento devono essere riciclate come costituenti secondari nella maci15
 16
 
 La correzione del 3 ott. 2017 concerne soltanto il testo francese (RU 2017 5137).
@@ -684,6 +679,10 @@ La correzione del 3 ott. 2017 concerne soltanto il testo francese (RU 2017 5137)
 814.600
 
 Protezione dell'equilibrio ecologico
+
+nazione di clinker di cemento o come aggiunte minerali nella fabbricazione di
+cemento. In tale contesto, il tenore di metalli pesanti del cemento prodotto non può
+superare i valori limite riportati nell’allegato 4 numero 3. 2.
 
 Sezione 4: Deposito di rifiuti
 Art. 25
@@ -731,15 +730,22 @@ Esercizio
 
 1 I detentori di impianti per i rifiuti devono:
 
+a.
+
 17
 18
 
 10
 
-a.
-
 garantire l’esercizio degli impianti in modo tale che questi abbiano meno
 effetti dannosi o molesti possibili sull’ambiente;
+
+Introdotta dal n. II 1 dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5963).
+Introdotto dal n. II 1 dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5963).
+
+814.600
+
+O sui rifiuti
 
 b.
 
@@ -749,13 +755,6 @@ vengano smaltiti soltanto rifiuti autorizzati;
 c.
 
 smaltire in modo rispettoso dell’ambiente i residui provenienti dagli impianti;
-
-Introdotta dal n. II 1 dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5963).
-Introdotto dal n. II 1 dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5963).
-
-814.600
-
-O sui rifiuti
 
 d.
 
@@ -822,18 +821,18 @@ c.
 le installazioni garantiscono che l’acqua di scarico di superfici impermeabili
 possa essere raccolta, evacuata e, se necessario, trattata.
 
+11
+
+814.600
+
+Protezione dell'equilibrio ecologico
+
 2 Non è ammesso costruire depositi intermedi presso discariche di tipo A. Il deposito
 
 intermedio di rifiuti presso altri tipi di discariche deve essere separato in modo
 chiaramente visibile dal deposito di rifiuti. I requisiti di cui al capoverso 1 lettere a e
 c non si applicano ai depositi intermedi situati presso discariche di tipo B.
-
-11
-
-814.600
 Art. 30
-
-Protezione dell'equilibrio ecologico
 
 Esercizio
 
@@ -901,13 +900,14 @@ non fuoriescano gas di scarico diffusi;
 b.
 
 negli impianti in cui sono trattati rifiuti liquidi aventi un punto
-d’infiammabilità inferiore a 55 °C e rifiuti speciali infettivi, tali rifiuti possano essere separati dagli altri e immessi il più direttamente possibile
-nell’area in cui avviene il trattamento termico.
+d’infiammabilità inferiore a 55 °C e rifiuti speciali infettivi, tali rifiuti pos-
 
 814.600
 
 O sui rifiuti
 
+sano essere separati dagli altri e immessi il più direttamente possibile
+nell’area in cui avviene il trattamento termico.
 Art. 32
 
 Esercizio
@@ -978,18 +978,17 @@ c.
 
 le emissioni di gas climalteranti possono essere prevenute o ridotte mediante
 misure idonee.
-
-3 Negli
-
-impianti dev’essere disponibile o dev’essere garantita per contratto una
-capacità di deposito di almeno tre mesi per il compost e il digestato solido e di
-almeno cinque mesi per il digestato liquido. L’autorità può prescrivere una capacità
 13
 
 814.600
 
 Protezione dell'equilibrio ecologico
 
+3 Negli
+
+impianti dev’essere disponibile o dev’essere garantita per contratto una
+capacità di deposito di almeno tre mesi per il compost e il digestato solido e di
+almeno cinque mesi per il digestato liquido. L’autorità può prescrivere una capacità
 di deposito superiore per gli impianti ubicati in regioni di montagna o esposti a
 condizioni climatiche sfavorevoli o a condizioni particolari per quanto concerne la
 copertura vegetale.
@@ -1053,9 +1052,6 @@ tipo E per rifiuti di cui all’allegato 5 numero 5.
 2 Le discariche possono contenere compartimenti di vario tipo conformemente al
 
 capoverso 1.
-3 Se le discariche contengono più compartimenti, ogni compartimento deve soddi-
-
-sfare i requisiti applicabili per il rispettivo tipo.
 
 19
 20
@@ -1069,6 +1065,9 @@ RS 814.81
 
 O sui rifiuti
 
+3 Se le discariche contengono più compartimenti, ogni compartimento deve soddi-
+
+sfare i requisiti applicabili per il rispettivo tipo.
 Art. 36
 
 Ubicazione di discariche e relative opere di costruzione
@@ -1141,19 +1140,19 @@ un’autorizzazione di realizzazione rilasciata dall’autorità cantonale.
 2 Chi intende assicurare l’esercizio di una discarica o un compartimento dev’essere
 
 titolare di un’autorizzazione d’esercizio rilasciata dall’autorità cantonale.
+
+15
+
+814.600
 Art. 39
+
+Protezione dell'equilibrio ecologico
 
 Autorizzazione di realizzazione
 
 1 L’autorità cantonale rilascia un’autorizzazione di realizzazione per una discarica o
 
 un compartimento se:
-15
-
-814.600
-
-Protezione dell'equilibrio ecologico
-
 a.
 
 il fabbisogno in termini di volume della discarica e l’ubicazione della discarica figurano nel piano di gestione dei rifiuti;
@@ -1204,6 +1203,8 @@ rispettate basandosi sulla documentazione fornita dal richiedente e controllando
 loco le opere di costruzione relative alla discarica.
 3 L’autorità cantonale stabilisce nell’autorizzazione d’esercizio:
 
+16
+
 a.
 
 il tipo di discarica o compartimento;
@@ -1235,14 +1236,12 @@ g.
 altre restrizioni o condizioni necessarie per rispettare la legislazione sulla
 protezione dell’ambiente e delle acque.
 
-4 L’autorità cantonale limita la durata dell’autorizzazione d’esercizio a cinque anni
-al massimo.
-
-16
-
 814.600
 
 O sui rifiuti
+
+4 L’autorità cantonale limita la durata dell’autorizzazione d’esercizio a cinque anni
+al massimo.
 
 Art. 41
 
@@ -1303,19 +1302,18 @@ a.
 
 cinque anni, nel caso di discariche o compartimenti di tipo A e B;
 
+17
+
+814.600
 b.
+
+Protezione dell'equilibrio ecologico
 
 15 anni, nel caso di discariche o compartimenti di tipo C, D ed E.
 
 2 Durante tutta la fase di manutenzione postoperativa il detentore della discarica o
 
 del compartimento deve garantire che:
-17
-
-814.600
-
-Protezione dell'equilibrio ecologico
-
 a.
 
 gli impianti soddisfino i requisiti di cui all’allegato 2 numeri 2.1–2.4 e siano
@@ -1363,8 +1361,6 @@ Art. 46
 Aiuto all’esecuzione dell’UFAM
 
 L’UFAM elabora un aiuto all’esecuzione ai fini dell’attuazione della presente ordinanza e, in particolare, sullo stato della tecnica in materia di smaltimento di rifiuti.
-In tale contesto, collabora con gli uffici federali e i Cantoni interessati nonché le
-organizzazioni dell’economia interessate.
 
 21
 
@@ -1375,6 +1371,9 @@ RS 510.620
 814.600
 
 O sui rifiuti
+
+In tale contesto, collabora con gli uffici federali e i Cantoni interessati nonché le
+organizzazioni dell’economia interessate.
 
 Sezione 2: Abrogazione e modifica di altri atti normativi
 Art. 47
@@ -1410,22 +1409,13 @@ Asfalto di demolizione
 riciclato per lavori di costruzione fino al 31 dicembre 2025 se:
 a.
 
-il tenore di PAH è di massimo 1000 mg PAH al kg e viene miscelato con
-altri materiali in modo tale da contenere a massimo 250 mg PAH al kg al
-momento del riciclaggio; oppure
-
-b.
-
-previa autorizzazione dell’autorità cantonale, l’asfalto di demolizione viene
-impiegato in modo tale da non produrre emissioni di PAH. L’autorità cantonale registra il tenore esatto di PAH nell’asfalto di demolizione e l’ubicazione in cui avviene il riciclaggio e conserva le informazioni per almeno
-25 anni.
-
-2 L’asfalto di demolizione con un tenore di PAH superiore a 250 mg al kg può essere
-
-depositato in una discarica di tipo E fino al 31 dicembre 2025.
 22
 
 23
+
+il tenore di PAH è di massimo 1000 mg PAH al kg e viene miscelato con
+altri materiali in modo tale da contenere a massimo 250 mg PAH al kg al
+momento del riciclaggio; oppure
 
 [RU 1991 169 628 1370, 1993 3022 n. IV 4, 1996 905, 1998 2261 art. 26, 2000 703 n. II
 15, 2004 3079 art. 43 cpv. 2 n. 2, 2005 2695 n. II 11 4199 all. 3 n. II 6, 2007 2929 4477 n.
@@ -1436,9 +1426,18 @@ Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° nov. 201
 19
 
 814.600
-Art. 52a24
+b.
 
 Protezione dell'equilibrio ecologico
+
+previa autorizzazione dell’autorità cantonale, l’asfalto di demolizione viene
+impiegato in modo tale da non produrre emissioni di PAH. L’autorità cantonale registra il tenore esatto di PAH nell’asfalto di demolizione e l’ubicazione in cui avviene il riciclaggio e conserva le informazioni per almeno
+25 anni.
+
+2 L’asfalto di demolizione con un tenore di PAH superiore a 250 mg al kg può essere
+
+depositato in una discarica di tipo E fino al 31 dicembre 2025.
+Art. 52a24
 
 Cenere di legno
 
@@ -1476,6 +1475,21 @@ un pericolo concreto in tal senso possono essere mantenuti in esercizio se i pot
 
 vo per la captazione e lo smaltimento dei biogas deve fare controllare periodicamente questo dispositivo da una persona qualificata fino al termine del periodo
 d’esercizio e fare analizzare i gas della discarica almeno due volte all’anno.
+
+24
+25
+26
+
+20
+
+Introdotto dal n. I dell’O del 21 set. 2018, in vigore dal 1° nov. 2018 (RU 2018 3515).
+RS 814.318.142.1
+RS 814.680
+
+814.600
+
+O sui rifiuti
+
 Art. 54
 
 Altri impianti per i rifiuti esistenti
@@ -1490,21 +1504,6 @@ della presente ordinanza. Sono fatti salvi i capoversi 2 e 3.
 
 cento del contenuto energetico di rifiuti urbani e di rifiuti di composizione analoga
 in impianti per il trattamento termico vige dal 1° gennaio 2026.
-
-24
-25
-26
-
-20
-
-Introdotto dal n. I dell’O del 21 set. 2018, in vigore dal 1° nov. 2018 (RU 2018 3515).
-RS 814.318.142.1
-RS 814.680
-
-O sui rifiuti
-
-814.600
-
 3 L’obbligo di cui all’articolo 32 capoverso 2 lettera g di recuperare i metalli dalle
 
 ceneri dei filtri di impianti in cui vengono inceneriti rifiuti urbani o altri rifiuti di
