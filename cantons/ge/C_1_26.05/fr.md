@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 26.05"
 title: "Règlement sur le statut des membres du conseil de direction de la Haute école spécialisée de Suisse occidentale – Genève"
 lang: "fr"
-version: "2018-08-29"
-source: "https://www.lexfind.ch/tolv/180257/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/180258/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31954"
 format: "pdf"
 ---
@@ -65,8 +65,8 @@ Les membres du conseil de direction sont nommés, respectivement engagés, pour 
 Art. 9 Traitement
 1 Le Conseil d’Etat fixe par voie réglementaire, et pour l’ensemble de la durée de leur mandat, le traitement de la directrice générale ou du directeur général, ainsi que celui des
 directrices et directeurs d’écoles.(1)
-2 Ce traitement est adapté chaque année à l'évolution du coût de la vie sur la base des mêmes critères que ceux arrêtés par le Conseil d'Etat pour les membres du personnel de
-l'administration cantonale.
+2 Les modalités de versement du 13 e salaire et celles relatives à l'adaptation au coût de la vie prévues dans la loi concernant le traitement et les diverses prestations alloués aux
+membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973, sont applicables.(2)
 Art. 10 Limite d'âge
 1 La limite d'âge des membres du conseil de direction est fixée à 65 ans.
 2 Les membres du conseil de direction qui ont atteint la limite d'âge peuvent, sur autorisation du Conseil d'Etat, rester en fonction jusqu'à la fin de leur mandat en cours.
@@ -129,8 +129,11 @@ occidentale – Genève
 01.04.2014
 
 22.08.2018
+14.11.2018
 
 29.08.2018
+01.01.2019
 
-Modification :
+Modifications :
 1. n.t. : 9/1
+2. n.t. : 9/2
