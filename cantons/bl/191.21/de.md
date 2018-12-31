@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "191.21"
 title: "Verordnung über die Rechnungslegung der Stiftung Kirchengut"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/17881/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/248841/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4168"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Rechnungslegung der Stiftung Kirchengut
-Vom 23. Januar 2018 (Stand 1. Januar 2018)
+Vom 23. Januar 2018 (Stand 1. Januar 2019)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 4 des Dekrets vom 8. Juni 20061) über die Stiftung Kirchengut,
 beschliesst:
@@ -26,8 +26,7 @@ Die Rechnungslegung der Stiftung folgt den Grundsätzen der Verständlichkeit, d
 2
 Die Jahresrechnung umfasst die Erfolgsrechnung und die Bilanz.
 3
-Soweit diese Verordnung keine eigene Regelung trifft, sind die Bestimmungen
-des Finanzhaushaltsgesetzes 2) anzuwenden.
+Soweit diese Verordnung keine eigene Regelung trifft, sind die Bestimmungen des Finanzhaushaltsgesetzes2) anzuwenden.
 § 2
 Erfolgsrechnung
 1
@@ -47,12 +46,11 @@ Bewertungsgrundsätze für die Aktiven
 1
 Die Aktiven werden zu ihrem Beschaffungs-, Herstellungs-, Übertragungsoder Marktwert bilanziert. Dabei sind die Abschreibungen sowie allfällige Wertberichtigungen zu berücksichtigen.
 2
-Sämtliche Liegenschaften werden zu einem pro-memoria-Wert bilanziert.
+Sämtliche Liegenschaften und sämtliche Mobilien werden zu einem promemoria-Wert bilanziert. *
 3
-Die Stiftung führt ein Liegenschaftsinventar.
-
-1) GS 35.0989, SGS 191.2
-2) GS 2017.063, SGS 310
+Die Stiftung führt ein Liegenschafts- und Mobilieninventar. *
+1) SGS 191.2
+2) SGS 310
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -105,6 +103,26 @@ Erstfassung
 
 GS 2018.003
 
+25.06.2019
+
+01.01.2019
+
+§ 4 Abs. 2
+
+geändert
+
+GS 2019.039
+
+25.06.2019
+
+01.01.2019
+
+§ 4 Abs. 3
+
+geändert
+
+GS 2019.039
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.003
@@ -133,6 +151,26 @@ Erlass
 Erstfassung
 
 GS 2018.003
+
+§ 4 Abs. 2
+
+25.06.2019
+
+01.01.2019
+
+geändert
+
+GS 2019.039
+
+§ 4 Abs. 3
+
+25.06.2019
+
+01.01.2019
+
+geändert
+
+GS 2019.039
 
 * Änderungstabellen am Schluss des Erlasses
 
