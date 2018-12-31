@@ -4,8 +4,8 @@ sr: "0.653.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/759"
 title: "Multilaterale Vereinbarung vom 29. Oktober 2014 der zuständigen Behörden über den automatischen Informationsaustausch über Finanzkonten (mit Beilage)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-759-20180101-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-759-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen am 29. Oktober 2014
 Von der Bundesversammlung genehmigt am 18. Dezember 20151
 In Kraft getreten am 1. Januar 2017
 
-(Stand am 1. Januar 2018)
+(Stand am 1. Januar 2019)
 
 In der Erwägung, dass die Staaten der Unterzeichner der multilateralen Vereinbarung der zuständigen Behörden über den automatischen Informationsaustausch über
 Finanzkonten («Vereinbarung») Vertragsparteien des Übereinkommens über die
@@ -99,18 +99,17 @@ b)
 der Ausdruck «zuständige Behörde» bedeutet für den jeweiligen Staat die in
 Anhang B des Amtshilfeübereinkommens aufgeführten Personen und Behörden;
 
-c)
-
-der Ausdruck «Finanzinstitut eines Staates» bedeutet für den jeweiligen
-Staat (i) ein in dem Staat ansässiges Finanzinstitut, jedoch nicht Zweignie-
-
 Automatischer Informationsaustausch über Finanzkonten.
 Multilaterale Vereinb. der zuständigen Behörden
 
 0.653.1
 
-derlassungen dieses Finanzinstituts, die sich ausserhalb des Staates befinden,
+c)
+
+der Ausdruck «Finanzinstitut eines Staates» bedeutet für den jeweiligen
+Staat (i) ein in dem Staat ansässiges Finanzinstitut, jedoch nicht Zweigniederlassungen dieses Finanzinstituts, die sich ausserhalb des Staates befinden,
 und (ii) eine Zweigniederlassung eines nicht in dem Staat ansässigen Finanzinstituts, wenn diese sich in dem Staat befindet;
+
 d)
 
 der Ausdruck «meldendes Finanzinstitut» bedeutet ein Finanzinstitut eines
@@ -208,7 +207,6 @@ und Gesamtbruttobetrag anderer Einkünfte, die mittels der auf dem
 Konto vorhandenen Vermögenswerte erzielt und jeweils auf das Konto
 (oder in Bezug auf das Konto) im Laufe des Kalenderjahrs oder eines
 anderen geeigneten Meldezeitraums eingezahlt oder dem Konto gutgeschrieben wurden, sowie
-(2) Gesamtbruttoerlöse aus der Veräusserung oder dem Rückkauf von Finanzvermögen, die während des Kalenderjahrs oder eines anderen ge-
 
 Siehe die Notifikation der Schweiz vom 4. Mai 2017 dazu am Schluss des Textes.
 
@@ -217,7 +215,7 @@ Multilaterale Vereinb. der zuständigen Behörden
 
 0.653.1
 
-eigneten Meldezeitraums auf das Konto eingezahlt oder dem Konto
+(2) Gesamtbruttoerlöse aus der Veräusserung oder dem Rückkauf von Finanzvermögen, die während des Kalenderjahrs oder eines anderen geeigneten Meldezeitraums auf das Konto eingezahlt oder dem Konto
 gutgeschrieben wurden und für die das meldende Finanzinstitut als
 Verwahrstelle, Makler, Bevollmächtigter oder anderweitig als Vertreter
 für den Kontoinhaber tätig war;
@@ -250,14 +248,15 @@ Sorgfaltspflichten vorgesehenen Austauschumfang erfolgen müssen.
 5. Die zuständigen Behörden werden die in Abschnitt 2 dieser Vereinbarung
 beschriebenen Informationen in einem XML-Schema für den gemeinsamen Meldestandard automatisch austauschen.
 6. Die zuständigen Behörden werden auf ein oder mehrere Datenübertragungsverfahren einschliesslich Verschlüsselungsstandards hinwirken und sich auf diese
-verständigen, um eine möglichst weitgehende Standardisierung zu erzielen sowie
-Komplexität und Kosten möglichst gering zu halten, und sie in Anhang B aufführen.
 
 5
 
 0.653.1
 
 Automatischer Informationsaustausch in Steuersachen
+
+verständigen, um eine möglichst weitgehende Standardisierung zu erzielen sowie
+Komplexität und Kosten möglichst gering zu halten, und sie in Anhang B aufführen.
 
 Abschnitt 4:
 Zusammenarbeit bei Einhaltung und Durchsetzung der Vereinbarung
@@ -287,10 +286,6 @@ Behörde, die um die Konsultationen ersucht hat, stellt gegebenenfalls sicher, d
 das Sekretariat des Koordinierungsgremiums über alle ausgearbeiteten Massnahmen
 unterrichtet wird, und das Sekretariat des Koordinierungsgremiums wird sämtliche
 zuständigen Behörden, auch diejenigen, die nicht an den Konsultationen teilgenommen haben, über sämtliche ausgearbeiteten Massnahmen unterrichten.
-2. Diese Vereinbarung kann mittels Konsens durch schriftliche Übereinkunft aller
-zuständigen Behörden geändert werden, für die diese Vereinbarung wirksam ist.
-Sofern nichts anderes vereinbart wurde, wird diese Änderung am ersten Tag des
-
 6
 
 Automatischer Informationsaustausch über Finanzkonten.
@@ -298,6 +293,9 @@ Multilaterale Vereinb. der zuständigen Behörden
 
 0.653.1
 
+2. Diese Vereinbarung kann mittels Konsens durch schriftliche Übereinkunft aller
+zuständigen Behörden geändert werden, für die diese Vereinbarung wirksam ist.
+Sofern nichts anderes vereinbart wurde, wird diese Änderung am ersten Tag des
 Monats wirksam, der auf einen Zeitabschnitt von einem Monat nach der letzten
 Unterzeichnung dieser schriftlichen Übereinkunft folgt.
 
@@ -339,15 +337,14 @@ zuständigen Behörden wirksam werden: (i) dem Tag, an dem die zweite der beiden
 zuständigen Behörden die Notifikation nach Absatz 1 an das Sekretariat des Koordinierungsgremiums übermittelt hat, in der unter anderem gemäss Absatz 1 Buchstabe f der Staat der anderen zuständigen Behörde aufgeführt ist, oder, sofern zutreffend, (ii) dem Tag, an dem das Amtshilfeübereinkommen für beide Staaten in Kraft
 getreten und wirksam ist.
 2.2 Das Sekretariat des Koordinierungsgremiums wird eine auf der OECDWebseite zu veröffentlichende Liste der zuständigen Behörden führen, welche die
-Vereinbarung unterzeichnet haben und zwischen denen diese Vereinbarung eine
-wirksame Vereinbarung darstellt (Anhang E).
-
 7
 
 0.653.1
 
 Automatischer Informationsaustausch in Steuersachen
 
+Vereinbarung unterzeichnet haben und zwischen denen diese Vereinbarung eine
+wirksame Vereinbarung darstellt (Anhang E).
 2.3 Das Sekretariat des Koordinierungsgremiums wird die von den zuständigen
 Behörden gemäss Absatz 1 Buchstaben a und b übermittelten Informationen auf der
 OECD-Webseite veröffentlichen. Die gemäss Absatz 1 Buchstaben c-f übermittelten
@@ -378,7 +375,6 @@ den Kosten der Verwaltung der Vereinbarung durch das Sekretariat des Koordinieru
 Artikel X der Geschäftsordnung des Koordinierungsgremiums des Amtshilfeübereinkommens von der Kostenbeteiligung befreit sein.
 Geschehen in französischer und englischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist.
 (Es folgen die Unterschriften)
-
 8
 
 Automatischer Informationsaustausch über Finanzkonten.
@@ -1198,18 +1194,15 @@ Währungsumrechnung nach Abschnitt VII Unterabschnitt C gelten.
 Überzahlungen von Kunden in diesem Sinne umfassen nicht Guthaben
 im Zusammenhang mit strittigen Abbuchungen, schliessen jedoch Guthaben infolge der Rückgabe von Waren ein.
 
-9.
-
-Der Ausdruck «ausgenommener Organismus für gemeinsame Anlagen» bedeutet ein Investmentunternehmen, das als Organismus für gemeinsame An-
-
 Automatischer Informationsaustausch über Finanzkonten.
 Multilaterale Vereinb. der zuständigen Behörden
 
+9.
+
 0.653.1
 
-lagen der Aufsicht untersteht, sofern sämtliche Beteiligungen an dem Organismus für gemeinsame Anlagen von natürlichen Personen oder Rechtsträgern, die keine meldepflichtigen Personen sind, oder über diese gehalten
-werden, mit Ausnahme eines passiven NFE mit beherrschenden Personen,
-die meldepflichtige Personen sind.
+Der Ausdruck «ausgenommener Organismus für gemeinsame Anlagen» bedeutet ein Investmentunternehmen, das als Organismus für gemeinsame Anlagen der Aufsicht untersteht, sofern sämtliche Beteiligungen an dem Organismus für gemeinsame Anlagen von natürlichen Personen oder
+Rechtsträgern, die keine meldepflichtigen Personen sind, oder über diese gehalten werden, mit Ausnahme eines passiven NFE mit beherrschenden Personen, die meldepflichtige Personen sind.
 Ein Investmentunternehmen, das als Organismus für gemeinsame Anlagen
 der Aufsicht untersteht, gilt auch dann nach Unterabschnitt B Nummer 9 als
 ausgenommener Organismus für gemeinsame Anlagen, wenn der Organismus für gemeinsame Anlagen effektive Inhaberanteile ausgibt, sofern:
@@ -1222,6 +1215,7 @@ wenn diese zum Einlösen oder zu sonstiger Zahlung vorgelegt werden;
 und
 d) der Organismus für gemeinsame Anlagen über Massnahmen und Verfahren verfügt, um sicherzustellen, dass die betreffenden Anteile so
 bald wie möglich und auf jeden Fall vor dem […] eingelöst werden oder nicht mehr verkehrsfähig sind.
+
 C. Finanzkonto
 1.
 
@@ -1235,15 +1229,13 @@ dem Finanzinstitut, sofern die Beteiligungskategorie zur Vermeidung
 der Meldepflicht nach Abschnitt I eingeführt wurde; sowie
 c) von einem Finanzinstitut ausgestellte oder verwaltete rückkaufsfähige
 Versicherungsverträge und Rentenversicherungsverträge, mit Ausnahme von nicht mit einer Kapitalanlage verbundenen und nicht übertragbaren sofortigen Leibrenten, die auf natürliche Personen lauten und eine
-Altersvorsorge- oder Invaliditätsleistung monetisieren, die aufgrund ei-
-
 27
 
 0.653.1
 
 Automatischer Informationsaustausch in Steuersachen
 
-nes Kontos erbracht wird, bei dem es sich um ein ausgenommenes Konto handelt.
+Altersvorsorge- oder Invaliditätsleistung monetisieren, die aufgrund eines Kontos erbracht wird, bei dem es sich um ein ausgenommenes Konto handelt.
 Der Ausdruck «Finanzkonto» umfasst keine Konten, bei denen es sich um
 ausgenommene Konten handelt.
 
@@ -1290,15 +1282,14 @@ bestimmte Anzahl von Jahren Zahlungen zu leisten.
 Der Ausdruck «rückkaufsfähiger Versicherungsvertrag» bedeutet einen Versicherungsvertrag (nicht jedoch einen Rückversicherungsvertrag zwischen
 zwei Versicherungsgesellschaften) mit einem Barwert.
 
-8.
-
-Der Ausdruck «Barwert» bedeutet (i) den Betrag, zu dessen Erhalt der Versicherungsnehmer nach Rückkauf oder Kündigung des Vertrags berechtigt
-
 Automatischer Informationsaustausch über Finanzkonten.
 Multilaterale Vereinb. der zuständigen Behörden
 
 0.653.1
 
+8.
+
+Der Ausdruck «Barwert» bedeutet (i) den Betrag, zu dessen Erhalt der Versicherungsnehmer nach Rückkauf oder Kündigung des Vertrags berechtigt
 ist (ohne Minderung wegen einer Rückkaufgebühr oder eines Policendarlehens ermittelt), oder (ii) den Betrag, den der Versicherungsnehmer im Rahmen des Vertrags oder in Bezug auf den Vertrag als Darlehen aufnehmen
 kann, je nachdem, welcher Betrag höher ist. Ungeachtet der vorstehenden
 Bestimmungen umfasst der Ausdruck «Barwert» nicht einen aufgrund eines
@@ -1318,6 +1309,7 @@ e) in Form einer Rückerstattung einer Prämienvorauszahlung oder eines
 Prämiendepots für einen Versicherungsvertrag mit mindestens jährlich
 fälliger Prämienzahlung, sofern die Höhe der Prämienvorauszahlung
 oder des Prämiendepots die nächste vertragsgemäss fällige Jahresprämie nicht übersteigt.
+
 9.
 
 Der Ausdruck «bestehendes Konto» bedeutet ein Finanzkonto, das zum […]
@@ -1331,14 +1323,14 @@ sind.
 13. Der Ausdruck «bestehendes Konto von Rechtsträgern» bedeutet ein bestehendes Konto, dessen Inhaber ein oder mehrere Rechtsträger sind.
 14. Der Ausdruck «Konto von geringerem Wert» bedeutet ein bestehendes Konto natürlicher Personen mit einem Gesamtsaldo oder -wert von höchstens
 1 000 000 US-Dollar zum 31. Dezember […].
-15. Der Ausdruck «Konto von hohem Wert» bedeutet ein bestehendes Konto
-natürlicher Personen mit einem Gesamtsaldo oder -wert von mehr als
 29
 
 0.653.1
 
 Automatischer Informationsaustausch in Steuersachen
 
+15. Der Ausdruck «Konto von hohem Wert» bedeutet ein bestehendes Konto
+natürlicher Personen mit einem Gesamtsaldo oder -wert von mehr als
 1 000 000 US-Dollar zum 31. Dezember […] oder 31. Dezember eines
 Folgejahres.
 16. Der Ausdruck «Neukonto von Rechtsträgern» bedeutet ein Neukonto, dessen
@@ -1368,21 +1360,24 @@ b) Ein Konto, das folgende Voraussetzungen erfüllt:
 i. Das Konto untersteht als Anlageinstrument für andere Zwecke als
 die Alters- vorsorge der Aufsicht und wird regelmässig an einer
 anerkannten Börse gehandelt oder das Konto untersteht als Sparinstrument für andere Zwecke als die Altersvorsorge der Aufsicht.
-ii. Das Konto ist steuerbegünstigt (das heisst, auf das Konto eingezahlte Beiträge, die andernfalls steuerpflichtig wären, sind von den
-Bruttoeinkünften des Kontoinhabers abziehbar oder ausgenommen
-oder werden mit einem ermässigten Steuersatz besteuert, oder die
+
 30
 
 Automatischer Informationsaustausch über Finanzkonten.
 Multilaterale Vereinb. der zuständigen Behörden
+
+0.653.1
+
+ii.
 
 c)
 
 d)
 e)
 
-0.653.1
-
+Das Konto ist steuerbegünstigt (das heisst, auf das Konto eingezahlte Beiträge, die andernfalls steuerpflichtig wären, sind von den
+Bruttoeinkünften des Kontoinhabers abziehbar oder ausgenommen
+oder werden mit einem ermässigten Steuersatz besteuert, oder die
 mit dem Konto erzielten Kapitalerträge werden nachgelagert oder
 mit einem ermässigten Steuersatz besteuert).
 iii. Entnahmen sind an die Erfüllung bestimmter Kriterien geknüpft,
@@ -1416,22 +1411,23 @@ iv. Der Inhaber des Vertrags ist kein entgeltlicher Erwerber.
 Ein Konto, dessen ausschliesslicher Inhaber ein Nachlass ist, sofern die
 Unterlagen zu diesem Konto eine Kopie des Testaments oder der Sterbeurkunde des Verstorbenen enthalten.
 Ein Konto, das eingerichtet wird im Zusammenhang mit:
-i. einer gerichtlichen Verfügung oder einem Gerichtsurteil;
-ii. einem Verkauf, einem Tausch oder einer Vermietung eines unbeweglichen oder beweglichen Vermögensgegenstands, sofern das
-Konto folgende Voraussetzungen erfüllt:
 31
 
 0.653.1
 
 Automatischer Informationsaustausch in Steuersachen
 
-–
+i.
+ii.
 
 f)
 
 32
 
-Das Konto wird ausschliesslich mit einer Anzahlung, einer
+einer gerichtlichen Verfügung oder einem Gerichtsurteil;
+einem Verkauf, einem Tausch oder einer Vermietung eines unbeweglichen oder beweglichen Vermögensgegenstands, sofern das
+Konto folgende Voraussetzungen erfüllt:
+– Das Konto wird ausschliesslich mit einer Anzahlung, einer
 Einlage in einer zur Sicherung einer unmittelbar mit der
 Transaktion verbundenen Verpflichtung angemessenen Höhe
 oder einer ähnlichen Zahlung finanziert oder mit Finanzvermögen, das im Zusammenhang mit dem Verkauf, dem
@@ -1463,7 +1459,6 @@ wird.
 ii. Spätestens ab dem […] setzt das Finanzinstitut Massnahmen und
 Verfahren um, die entweder verhindern, dass ein Kunde eine
 Überzahlung in Höhe von mehr als 50 000 US-Dollar leistet, oder
-sicherstellen, dass jede Überzahlung eines Kunden, die über diesem Betrag liegt, dem Kunden innerhalb von 60 Tagen zurückerstattet wird, wobei in beiden Fällen die Vorschriften für die Währungsumrechnung nach Abschnitt VII Unterabschnitt C gelten.
 
 Automatischer Informationsaustausch über Finanzkonten.
 Multilaterale Vereinb. der zuständigen Behörden
@@ -1472,6 +1467,7 @@ g)
 
 0.653.1
 
+sicherstellen, dass jede Überzahlung eines Kunden, die über diesem Betrag liegt, dem Kunden innerhalb von 60 Tagen zurückerstattet wird, wobei in beiden Fällen die Vorschriften für die Währungsumrechnung nach Abschnitt VII Unterabschnitt C gelten.
 Überzahlungen von Kunden in diesem Sinne umfassen nicht Guthaben im Zusammenhang mit strittigen Abbuchungen, schliessen
 jedoch Guthaben infolge der Rückgabe von Waren ein.
 Ein sonstiges Konto, bei dem ein geringes Risiko besteht, dass es zur
@@ -1517,22 +1513,22 @@ Der Ausdruck «teilnehmender Staat» bedeutet einen Staat, (i) mit dem ein
 Abkommen besteht, nach dem dieser Staat die in Abschnitt I genannten Informationen übermitteln wird, und (ii) der in einer veröffentlichten Liste
 aufgeführt ist.
 
+33
+
+0.653.1
+
+34
+
+Automatischer Informationsaustausch in Steuersachen
+
 6.
 
 Der Ausdruck «beherrschende Personen» bedeutet die natürlichen Personen,
 die einen Rechtsträger beherrschen. Im Fall eines Trusts bedeutet dieser
 Ausdruck den/die Treugeber, den/die Treuhänder, (gegebenenfalls) den/die
 Protektor (en), den/die Begünstigten oder Begünstigtenkategorie(n) sowie
-jede/alle sonstige(n) natürliche(n) Person(en), die den Trust tatsächlich be33
-
-0.653.1
-
-Automatischer Informationsaustausch in Steuersachen
-
-herrscht/beherrschen, und im Fall eines Rechtsgebildes, das kein Trust ist,
+jede/alle sonstige(n) natürliche(n) Person(en), die den Trust tatsächlich beherrscht/beherrschen, und im Fall eines Rechtsgebildes, das kein Trust ist,
 bedeutet dieser Ausdruck Personen in gleichwertigen oder ähnlichen Positionen. Der Ausdruck «beherrschende Personen» ist auf eine Weise auszulegen, die mit den FATF-Empfehlungen vereinbar ist.
-
-34
 
 7.
 
@@ -1570,14 +1566,11 @@ zu erwerben oder zu finanzieren und anschliessend Anteile an diesen
 Gesellschaften als Anlagevermögen zu halten.
 e) Der NFE betreibt noch kein Geschäft und hat auch in der Vergangenheit kein Geschäft betrieben, legt jedoch Kapital in Vermögenswerten
 an mit der Absicht, ein anderes Geschäft als das eines Finanzinstituts zu
-betreiben; der NFE fällt jedoch nach dem Tag, der auf einen Zeitraum
-von 24 Monaten nach dem Gründungsdatum des NFE folgt, nicht unter
-diese Ausnahmeregelung.
-f) Der NFE war in den vergangenen fünf Jahren kein Finanzinstitut und
-veräussert derzeit seine Vermögenswerte oder führt eine Umstrukturie-
 
 Automatischer Informationsaustausch über Finanzkonten.
 Multilaterale Vereinb. der zuständigen Behörden
+
+f)
 
 g)
 
@@ -1585,7 +1578,11 @@ h)
 
 0.653.1
 
-rung durch mit der Absicht, eine andere Tätigkeit als die eines Finanzinstituts fortzusetzen oder wieder aufzunehmen.
+betreiben; der NFE fällt jedoch nach dem Tag, der auf einen Zeitraum
+von 24 Monaten nach dem Gründungsdatum des NFE folgt, nicht unter
+diese Ausnahmeregelung.
+Der NFE war in den vergangenen fünf Jahren kein Finanzinstitut und
+veräussert derzeit seine Vermögenswerte oder führt eine Umstrukturierung durch mit der Absicht, eine andere Tätigkeit als die eines Finanzinstituts fortzusetzen oder wieder aufzunehmen.
 Die Tätigkeit des NFE besteht vorwiegend in der Finanzierung und Absicherung von Transaktionen mit oder für verbundene Rechtsträger, die
 keine Finanzinstitute sind, und er erbringt keine Finanzierungs- oder
 Absicherungsleistungen für Rechtsträger, die keine verbundenen
@@ -1613,16 +1610,16 @@ E. Sonstige Begriffsbestimmungen
 
 Der Ausdruck «Kontoinhaber» bedeutet die Person, die vom kontoführenden
 Finanzinstitut als Inhaber eines Finanzkontos geführt oder identifiziert wird.
-Eine Person, die kein Finanzinstitut ist und als Vertreter, Verwahrer, Bevollmächtigter, Unterzeichner, Anlageberater oder Intermediär zugunsten
-oder für Rechnung einer anderen Person ein Finanzkonto unterhält, gilt nicht
-als Kontoinhaber im Sinne des gemeinsamen Meldestandards, stattdessen
-gilt die andere Person als Kontoinhaber. Im Fall eines rückkaufsfähigen Ver35
+35
 
 0.653.1
 
 Automatischer Informationsaustausch in Steuersachen
 
-sicherungsvertrags oder eines Rentenversicherungsvertrags ist der Kontoinhaber jede Person, die berechtigt ist, auf den Barwert zuzugreifen oder den
+Eine Person, die kein Finanzinstitut ist und als Vertreter, Verwahrer, Bevollmächtigter, Unterzeichner, Anlageberater oder Intermediär zugunsten
+oder für Rechnung einer anderen Person ein Finanzkonto unterhält, gilt nicht
+als Kontoinhaber im Sinne des gemeinsamen Meldestandards, stattdessen
+gilt die andere Person als Kontoinhaber. Im Fall eines rückkaufsfähigen Versicherungsvertrags oder eines Rentenversicherungsvertrags ist der Kontoinhaber jede Person, die berechtigt ist, auf den Barwert zuzugreifen oder den
 Begünstigten des Vertrags zu ändern. Kann niemand auf den Barwert zugreifen oder den Begünstigten des Vertrags ändern, so ist der Kontoinhaber jede
 Person, die im Vertrag als Eigentümer genannt ist, und jede Person, die nach
 den Vertragsbedingungen einen unverfallbaren Zahlungsanspruch hat. Bei
@@ -1667,14 +1664,17 @@ c) bei einem Rechtsträger ein von einer autorisierten staatlichen Stelle
 (beispielsweise einer Regierung oder einer ihrer Behörden oder einer
 Gemeinde) ausgestelltes amtliches Dokument, das den Namen des
 Rechtsträgers enthält sowie entweder die Anschrift seines Hauptsitzes
-in dem Staat, in dem er ansässig zu sein behauptet, oder den Staat, in
-dem der Rechtsträger eingetragen oder gegründet wurde;
-d) einen geprüften Jahresabschluss, eine Kreditauskunft eines Dritten, einen Insolvenzantrag oder einen Bericht der Börsenaufsichtsbehörde.
 
 Automatischer Informationsaustausch über Finanzkonten.
 Multilaterale Vereinb. der zuständigen Behörden
 
+d)
+
 0.653.1
+
+in dem Staat, in dem er ansässig zu sein behauptet, oder den Staat, in
+dem der Rechtsträger eingetragen oder gegründet wurde;
+einen geprüften Jahresabschluss, eine Kreditauskunft eines Dritten, einen Insolvenzantrag oder einen Bericht der Börsenaufsichtsbehörde.
 
 Abschnitt IX: Wirksame Umsetzung
 A. Ein Staat muss über entsprechende Vorschriften und Verwaltungsverfahren
@@ -1711,24 +1711,15 @@ Notifikation der Schweiz vom 4. Mai 2017 nach Abschnitt 7 Absatz 1
 Buchstabe d4
 Die zuständige Behörde der Schweiz notifiziert hiermit dem Sekretariat des Koordinierungsgremiums, dass sie die in Abschnitt 2 dieser Vereinbarung festgelegten
 Informationen gemäss der Datenschutzgesetzgebung der Schweiz übermittelt, vorausgesetzt:
+–
 
 4
 
 5
 
-–
-
 die übermittelten Informationen werden ausschliesslich für die im Übereinkommen über die gegenseitige Amtshilfe in Steuersachen vom 25. Januar
 1988 in der mit dem Protokoll vom 27. Mai 2010 revidierten Fassung5 und
-in der multilateralen Vereinbarung der zuständigen Behörden über den automatischen Informationsaustausch über Finanzkonten festgelegten Zwecke
-verwendet, für welche die Übermittlung dieser Daten vorgesehen ist. Die
-Verwendung dieser Daten zu anderen Zwecken ist nur mit vorgängiger Zustimmung der zuständigen Behörde der Schweiz möglich;
-
-–
-
-die von der zuständigen Behörde der Schweiz übermittelten Informationen
-dürfen in keinem Fall von der zuständige Behörde, welche die Informationen
-AS 2017 3533. Diese Notifikation ersetzt diejenige vom 21. Dez.2016 (in der AS nicht
+in der multilateralen Vereinbarung der zuständigen Behörden über den auAS 2017 3533. Diese Notifikation ersetzt diejenige vom 21. Dez.2016 (in der AS nicht
 veröffentlicht) und bleibt gültig, bis das Sekretariat des Koordinierungsgremiums über eine Änderung unterrichtet wird.
 SR 0.652.1
 
@@ -1738,7 +1729,15 @@ SR 0.652.1
 
 Automatischer Informationsaustausch in Steuersachen
 
+tomatischen Informationsaustausch über Finanzkonten festgelegten Zwecke
+verwendet, für welche die Übermittlung dieser Daten vorgesehen ist. Die
+Verwendung dieser Daten zu anderen Zwecken ist nur mit vorgängiger Zustimmung der zuständigen Behörde der Schweiz möglich;
+–
+
+die von der zuständigen Behörde der Schweiz übermittelten Informationen
+dürfen in keinem Fall von der zuständige Behörde, welche die Informationen
 erhält, in Verfahren verwendet oder veröffentlicht werden, welche die Verhängung oder Vollstreckung der Todesstrafe oder eine andere schwere Verletzung der Menschenrechte wie Folter zur Folge hätten; und
+
 –
 
 für einen anderen als von der Schweiz oder analogieweise von der Europäischen Union6 hinsichtlich der Datenschutzregelung als angemessen erachteten Staat gelten folgende Garantien bezüglich der von der Schweiz übermittelten Personendaten:
@@ -1770,11 +1769,6 @@ Weise über die Sammlung dieser Daten informiert werden.
 Beschwerderecht
 Jede natürliche Person muss das Recht haben, bei Schäden aus der fehlerhaften
 Verwendung von der zuständigen Behörde der Schweiz übermittelter Personendaten
-durch die zuständige Behörde, welche die Informationen erhält, in geeigneter Weise
-Beschwerde einzulegen.
-Datensicherheit
-Die zuständige Behörde, welche die Informationen von der zuständigen Behörde der
-Schweiz erhält, muss Massnahmen zum Schutz der übermittelten Informationen
 
 6
 
@@ -1787,6 +1781,11 @@ Multilaterale Vereinb. der zuständigen Behörden
 
 0.653.1
 
+durch die zuständige Behörde, welche die Informationen erhält, in geeigneter Weise
+Beschwerde einzulegen.
+Datensicherheit
+Die zuständige Behörde, welche die Informationen von der zuständigen Behörde der
+Schweiz erhält, muss Massnahmen zum Schutz der übermittelten Informationen
 ergreifen, so insbesondere gegen den unbefugten Zugriff auf diese Daten sowie
 gegen jegliche unbefugte Änderung und Weitergabe dieser Daten.
 Datenaufbewahrung
@@ -1834,72 +1833,70 @@ Staaten und Gebiete gebunden, gemäss Abschnitt 7 Absatz 2.1 dieser Vereinbarung
 Wirksam ab
 
 Andorra8
+Anguilla9
+
+1. Januar 2018
+1. Januar 2019*
+
+Antigua und Barbuda10
+
+1. Januar 2019
+
+Argentinien11
 
 1. Januar 2018
 
-Argentinien9
+Aruba12
 
-1. Januar 2018
+1. Januar 2019
 
-Australien10
+Australien13
 
 1. Januar 2017
 
-Barbados11
+Bahamas14
+
+1. Januar 2019*
+
+Bahrain15
+
+1. Januar 2019*
+
+Barbados16
 
 1. Januar 2018
 
-Belize12
+Belize17
 
 1. Januar 2018
 
-Bermuda13
+Bermuda18
 
 1. Januar 2018*
 
-Brasilien14
+Brasilien19
 
 1. Januar 2018
 
-Britische Jungferninseln15
+Britische Jungferninseln20
 
 1. Januar 2018*
 
-Kaimaninseln16
-
-1. Januar 2018*
-
-Chile17
+Chile21
 
 1. Januar 2018
 
-China18
+China22
 
 1. Januar 2018
 
-Cookinseln19
+Cookinseln23
 
 1. Januar 2018
 
-Costa Rica20
+Costa Rica24
 
 1. Januar 2018
-
-Curaçao21
-
-1. Januar 2018
-
-Färöer-Inseln22
-
-1. Januar 2018
-
-Grönland23
-
-1. Januar 2018
-
-Guernsey24
-
-1. Januar 2017
 
 7
 8
@@ -1922,25 +1919,24 @@ Guernsey24
 
 40
 
-AS 2016 4721, 2017 7673, 2018 75. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2016 4721, 2017 7673, 2018 75, 2019 87. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 BB vom 5. Dez. 2017 (AS 2017 7675)
+BB vom 13. Dez. 2018 (AS 2019 89)
+BB vom 5. Dez. 2017 (AS 2017 7677)
 BB vom 5. Dez. 2017 (AS 2017 7679)
+BB vom 5. Dez. 2017 (AS 2017 7681)
 BB vom 31. Mai 2016 (AS 2016 4795)
+BB vom 13. Dez. 2018 (AS 2019 91)
+BB vom 13. Dez. 2018 (AS 2019 93)
 BB vom 5. Dez. 2017 (AS 2017 7683)
 BB vom 5. Dez. 2017 (AS 2017 7685)
 BB vom 5. Dez. 2017 (AS 2017 7687)
 BB vom 5. Dez. 2017 (AS 2017 7689)
 BB vom 5. Dez. 2017 (AS 2017 7691)
-BB vom 5. Dez. 2017 (AS 2017 7693)
 BB vom 5. Dez. 2017 (AS 2017 7695)
 BB vom 5. Dez. 2017 (AS 2017 7697)
 BB vom 5. Dez. 2017 (AS 2017 7699)
 BB vom 5. Dez. 2017 (AS 2017 7701)
-BB vom 5. Dez. 2017 (AS 2017 7703)
-BB vom 5. Dez. 2017 (AS 2017 7705)
-BB vom 5. Dez. 2017 (AS 2017 7709)
-BB vom 12. Dez. 2016 (AS 2016 5311)
 
 Automatischer Informationsaustausch über Finanzkonten.
 Multilaterale Vereinb. der zuständigen Behörden
@@ -1949,83 +1945,83 @@ Multilaterale Vereinb. der zuständigen Behörden
 
 Wirksam ab
 
-Indien25
+Curaçao25
 
 1. Januar 2018
 
-Indonesien26
+Färöer-Inseln26
 
 1. Januar 2018
 
-Insel Man27
+Grenada27
+
+1. Januar 2019
+
+Grönland28
+
+1. Januar 2018
+
+Guernsey29
 
 1. Januar 2017
 
-Island28
+Indien30
+
+1. Januar 2018
+
+Indonesien31
+
+1. Januar 2018
+
+Insel Man32
 
 1. Januar 2017
 
-Israel29
-
-1. Januar 2018
-
-Japan30
+Island33
 
 1. Januar 2017
 
-Jersey31
+Israel34
+
+1. Januar 2019
+
+Japan35
 
 1. Januar 2017
 
-Kanada32
+Jersey36
 
 1. Januar 2017
 
-Kolumbien33
+Kaimaninseln37
 
-1. Januar 2018
+1. Januar 2018*
 
-Korea34
-
-1. Januar 2017
-
-Liechtenstein35
-
-1. Januar 2018
-
-Malaysia36
-
-1. Januar 2018
-
-Mauritius37
-
-1. Januar 2018
-
-Mexiko38
-
-1. Januar 2018
-
-Monaco39
-
-1. Januar 2018
-
-Montserrat40
-
-1. Januar 2018
-
-Neuseeland41
-
-1. Januar 2018
-
-Norwegen42
+Kanada38
 
 1. Januar 2017
 
-Russland43
+Katar39
+
+1. Januar 2019*
+
+Kolumbien40
 
 1. Januar 2018
 
-Saint Kitts und Nevis44
+Korea41
+
+1. Januar 2017
+
+Kuwait42
+
+1. Januar 2019*
+
+Liechtenstein43
+
+1. Januar 2018
+
+Malaysia44
 
 1. Januar 2018
 
@@ -2050,26 +2046,26 @@ Saint Kitts und Nevis44
 43
 44
 
+BB vom 5. Dez. 2017 (AS 2017 7703)
+BB vom 5. Dez. 2017 (AS 2017 7705)
+BB vom 5. Dez. 2017 (AS 2017 7707)
+BB vom 5. Dez. 2017 (AS 2017 7709)
+BB vom 12. Dez. 2016 (AS 2016 5311)
 BB vom 5. Dez. 2017 (AS 2017 7711)
 BB vom 5. Dez. 2017 (AS 2017 7713)
 BB vom 12. Dez. 2016 (AS 2016 5313)
 BB vom 12. Dez. 2016 (AS 2016 5315)
-BB vom 5. Dez. 2017 (AS 2017 7715)
+BB vom 5. Dez. 2017 (AS 2017 7715, 2019 87)
 BB vom 12. Dez. 2016 (AS 2016 5317)
 BB vom 12. Dez. 2016 (AS 2016 5319)
+BB vom 5. Dez. 2017 (AS 2017 7693)
 BB vom 12. Dez. 2016 (AS 2016 5307)
+BB vom 13. Dez. 2018 (AS 2019 95)
 BB vom 5. Dez. 2017 (AS 2017 7715)
 BB vom 12. Dez. 2016 (AS 2016 5309)
+BB vom 13. Dez. 2018 (AS 2019 97)
 BB vom 5. Dez. 2017 (AS 2017 7719)
 BB vom 5. Dez. 2017 (AS 2017 7721)
-BB vom 5. Dez. 2017 (AS 2017 7725)
-BB vom 5. Dez. 2017 (AS 2017 7727)
-BB vom 5. Dez. 2017 (AS 2017 7729)
-BB vom 5. Dez. 2017 (AS 2017 7731)
-BB vom 12. Dez. 2017 (AS 2017 7733)
-BB vom 12. Dez. 2016 (AS 2016 5321)
-BB vom 5. Dez. 2017 (AS 2017 7735)
-BB vom 5. Dez. 2017 (AS 2017 7737)
 
 41
 
@@ -2079,44 +2075,82 @@ Automatischer Informationsaustausch in Steuersachen
 
 Wirksam ab
 
-Saint Lucia45
+Marshallinseln45
+
+1. Januar 2019*
+
+Mauritius46
 
 1. Januar 2018
 
-Saint Vincent und die Grenadinen46
+Mexiko47
 
 1. Januar 2018
 
-San Marino47
+Monaco48
 
 1. Januar 2018
 
-Saudi-Arabien48
+Montserrat49
 
 1. Januar 2018
 
-Seychellen49
+Nauru50
+
+1. Januar 2019*
+
+Neuseeland51
 
 1. Januar 2018
 
-Südafrika50
+Niederländische Überseegemeinden
+Bonaire, Saint Eustatius und Saba52
+
+1. Januar 2019
+
+Norwegen53
+
+1. Januar 2017
+
+Panama54
+
+1. Januar 2019
+
+Russland55
 
 1. Januar 2018
 
-Turks- und Caicos-Inseln51
+Saint Kitts und Nevis56
+
+1. Januar 2018
+
+Saint Lucia57
+
+1. Januar 2018
+
+Saint Vincent und die Grenadinen58
+
+1. Januar 2018
+
+San Marino59
+
+1. Januar 2018
+
+Saudi-Arabien60
+
+1. Januar 2018
+
+Seychellen61
+
+1. Januar 2018
+
+Südafrika62
+
+1. Januar 2018
+
+Turks- und Caicos-Inseln63
 
 1. Januar 2018*
-
-Uruguay52
-
-1. Januar 2018
-
-* Diese Staaten und Territorien wenden den automatischen
-Informationsaustausch gestützt auf eine Notifikation gemäss
-Abschnitt 7 (1)(b) der Multilateralen Vereinbarung ständig
-in nichtreziproker Weise an. Dies bedeutet, dass sie keine
-Daten über Finanzkonten von der Schweiz erhalten, der
-Schweiz aber solche Informationen übermitteln werden.
 
 45
 46
@@ -2126,9 +2160,32 @@ Schweiz aber solche Informationen übermitteln werden.
 50
 51
 52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
 
 42
 
+BB vom 5. Dez. 2017 (AS 2017 7723)
+BB vom 5. Dez. 2017 (AS 2017 7725)
+BB vom 5. Dez. 2017 (AS 2017 7727)
+BB vom 5. Dez. 2017 (AS 2017 7729)
+BB vom 5. Dez. 2017 (AS 2017 7731)
+BB vom 13. Dez. 2018 (AS 2019 99)
+BB vom 12. Dez. 2017 (AS 2017 7733)
+BB vom 13. Dez. 2018 (AS 2019 101)
+BB vom 12. Dez. 2016 (AS 2016 5321)
+BB vom 13. Dez. 2018 (AS 2019 103)
+BB vom 5. Dez. 2017 (AS 2017 7735)
+BB vom 5. Dez. 2017 (AS 2017 7737)
 BB vom 5. Dez. 2017 (AS 2017 7739)
 BB vom 5. Dez. 2017 (AS 2017 7741)
 BB vom 5. Dez. 2017 (AS 2017 7743)
@@ -2136,4 +2193,33 @@ BB vom 6. Dez. 2017 (AS 2017 7745)
 BB vom 5. Dez. 2017 (AS 2017 7747)
 BB vom 5. Dez. 2017 (AS 2017 7749)
 BB vom 5. Dez. 2017 (AS 2017 7751)
-BB vom 5. Dez. 2017 (AS 2017 7753)
+
+Automatischer Informationsaustausch über Finanzkonten.
+Multilaterale Vereinb. der zuständigen Behörden
+
+0.653.1
+
+Wirksam ab
+
+Vereinigte Arabische Emirate64
+
+1. Januar 2019*
+
+* Diese Staaten und Territorien wenden den automatischen
+Informationsaustausch gestützt auf eine Notifikation gemäss
+Abschnitt 7 (1)(b) der Multilateralen Vereinbarung ständig
+in nichtreziproker Weise an. Dies bedeutet, dass sie keine
+Daten über Finanzkonten von der Schweiz erhalten, der
+Schweiz aber solche Informationen übermitteln werden.
+
+64
+
+BB vom 5. Dez. 2017 (AS 2017 7755)
+
+43
+
+0.653.1
+
+44
+
+Automatischer Informationsaustausch in Steuersachen
