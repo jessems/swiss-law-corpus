@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "143.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/8430/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/8433/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2319"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Verwaltungsrechtspflege
 (VRPG)
-vom 9. September 2002 (Stand 1. Januar 2011)
+vom 9. September 2002 (Stand 1. Januar 2019)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 gestützt auf Art. 93 Abs. 2 und 94 Abs. 2 der Verfassung des Kantons Appenzell A.Rh. vom 30. April 19951),
@@ -441,14 +441,14 @@ Vgl. G über die Gebühren in Verwaltungssachen (bGS 233.2), Art. 2–4a sowie G
 7
 
 143.1
-c)
-d)
 
 Ausserrhodische Gesetzessammlung
 
+c)
 in Streitigkeiten aus dem öffentlich-rechtlichen Anstellungsverhältnis;
-bei Wahl- und Abstimmungsbeschwerden1).
-
+d)
+bei Wahl- und Abstimmungsbeschwerden1);
+e) * bei fürsorgerischen Unterbringungen.
 3
 
 Bei mutwilliger Anhebung oder Führung eines Verfahrens können auch in
@@ -500,23 +500,23 @@ werden.
 Keine Parteientschädigung wird ausgerichtet:
 
 a)
-b)
 
 1)
 
 8
 
 an Behörden, ausser im Klageverfahren nach Art. 57 f. oder bei mutwilliger Prozessführung;
-wenn die Voraussetzungen des Obsiegens erst im Rechtsmittelverfahren geschaffen wurden;
 
 Art. 62 ff. G über die politischen Rechte (bGS 131.12)
 
 Ausserrhodische Gesetzessammlung
 
+b)
 c)
 
 143.1
 
+wenn die Voraussetzungen des Obsiegens erst im Rechtsmittelverfahren geschaffen wurden;
 im Einspracheverfahren.
 
 Art. 25
@@ -568,7 +568,6 @@ des Wiederaufnahmegrundes, spätestens aber innert zehn Jahren seit Erlass der V
 3
 
 Der Entscheid über ein Wiederaufnahmebegehren sowie die neue Verfügung sind in gleicher Weise anfechtbar wie die ursprüngliche Verfügung.
-
 9
 
 143.1
@@ -613,9 +612,10 @@ Ordnungsbusse
 Wer ein Verfahren mutwillig einleitet oder führt oder im Verfahren Sitte und
 Anstand verletzt, kann mit einer Ordnungsbusse bis Fr. 1 000.– bestraft werden.
 2
-3
 
 Zuständig ist die Behörde, bei der das Verfahren hängig ist.
+
+3
 
 Die Bussen fallen dem Gemeinwesen zu, dessen Behörde sie auferlegt
 hat.
@@ -999,9 +999,9 @@ Für die Streitwertberechnung in vermögensrechtlichen Angelegenheiten
 gelten die Bestimmungen der Schweizerischen Zivilprozessordnung sinngemäss.1)
 1)
 
-16
-
 Art. 91 ff. Zivilprozessordnung (ZPO; SR 272)
+
+16
 
 Ausserrhodische Gesetzessammlung
 
@@ -1085,6 +1085,8 @@ Rekursgründe richten sich nach Art. 33.
 Art. 64
 1
 
+(5.)
+
 Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert2):
@@ -1130,8 +1132,6 @@ bGS 763.11
 2)
 
 18
-
-(5.)
 
 Ausserrhodische Gesetzessammlung
 
@@ -1209,6 +1209,7 @@ Beschluss
 13.09.2010
 13.09.2010
 13.09.2010
+24.09.2018
 
 20
 
@@ -1231,6 +1232,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2019
 
 Element
 Art. 8 Abs. 1, a)
@@ -1251,6 +1253,7 @@ Art. 53 Abs. 2
 Art. 54 Abs. 2
 Art. 58 Abs. 1
 Art. 58a
+Art. 22 Abs. 2, e)
 
 Änderung
 geändert
@@ -1270,6 +1273,7 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+eingefügt
 eingefügt
 
 Lf. Nr. / Abl.
@@ -1291,6 +1295,7 @@ Lf. Nr. / Abl.
 1173 / 2010, S. 1124
 1173 / 2010, S. 1124
 1173 / 2010, S. 1124
+1366 / 2018, S. 1330
 
 Ausserrhodische Gesetzessammlung
 
@@ -1303,6 +1308,7 @@ Art. 8 Abs. 3, b)
 Art. 8 Abs. 3, c)
 Art. 8 Abs. 4
 Art. 10 Abs. 3
+Art. 22 Abs. 2, e)
 Art. 44
 Art. 45
 Art. 46
@@ -1323,6 +1329,7 @@ Beschluss
 13.09.2010
 13.09.2010
 13.09.2010
+24.09.2018
 13.09.2010
 13.09.2010
 13.09.2010
@@ -1343,6 +1350,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2019
 01.01.2011
 01.01.2011
 01.01.2011
@@ -1363,6 +1371,7 @@ geändert
 aufgehoben
 eingefügt
 geändert
+eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1383,6 +1392,7 @@ Lf. Nr. / Abl.
 1173 / 2010, S. 1124
 1173 / 2010, S. 1124
 1173 / 2010, S. 1124
+1366 / 2018, S. 1330
 1173 / 2010, S. 1124
 1173 / 2010, S. 1124
 1173 / 2010, S. 1124
