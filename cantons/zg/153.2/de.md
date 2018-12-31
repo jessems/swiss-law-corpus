@@ -1,10 +1,10 @@
 ---
 jurisdiction: "ZG"
 number: "153.2"
-title: "Verordnung über die Ämterzuteilung"
+title: "Verordnung betreffend die Organisation und die Zuständigkeiten der Staatsverwaltung des Kantons Zug"
 lang: "de"
-version: "2018-03-03"
-source: "https://www.lexfind.ch/tolv/108380/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/108382/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
 format: "pdf"
 ---
@@ -14,178 +14,236 @@ Kanton Zug
 153.2
 
 Verordnung
-über die Ämterzuteilung
-Vom 9. Dezember 1998 (Stand 3. März 2018)
+betreffend die Organisation und die Zuständigkeiten der
+Staatsverwaltung des Kantons Zug
+(Organisationsverordnung, OV)
+Vom 2. Oktober 2018 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Zug,
-gestützt auf § 3 Abs. 5 des Gesetzes über die Organisation der Staatsverwal­
-tung vom 29. Oktober 19981),
+gestützt auf § 3 Abs. 1 und 5 des Gesetzes über die Organisation der Staats­
+verwaltung (Organisationsgesetz, OG) vom 29. Oktober 1998 1), § 15 Abs. 2
+des Gesetzes über die Ombudsstelle (Ombudsgesetz) vom 27. Mai 2010 2),
+§ 18 Abs. 3 des Datenschutzgesetzes vom 28. September 20003) sowie § 1
+des Kantonsratsbeschlusses betreffend Änderung der namentlichen Nen­
+nung der Direktionen und der Ämter in den Gesetzessammlungen durch die
+neutralen Bezeichnungen «zuständige Direktion» und «zuständiges Amt»
+vom 22. Februar 20184),
 beschliesst:
+
+1. Allgemeines
 § 1
 Zweck
 1
-Die Verordnung bezweckt die Zuweisung der Ämter zu den einzelnen Di­
-rektionen.
+Die Verordnung bezweckt die Regelung der Organisation der Staatsver­
+waltung.
+2
+Sie regelt:
+1.
+die Bezeichnung der Direktionen;
+2.
+die Zuweisung der Ämter zu den Direktionen und zur Staatskanzlei;
+3.
+die administrative Zuordnung von staatlichen Organen zu den Direk­
+tionen und zur Staatskanzlei.
+1)
+2)
+3)
+4)
+
+BGS 153.1
+BGS 156.1
+BGS 157.1
+BGS 153.8
+
+GS 2018/060
+
+1
+
+153.2
+2. Bezeichnung der Direktionen
 § 2
-Direktion des Innern
+Bezeichnung der Direktionen
+1
+Die Staatsverwaltung des Kantons Zug gliedert sich in folgende Direktio­
+nen:
+1.
+Direktion des Innern (DI);
+2.
+Direktion für Bildung und Kultur (DBK);
+3.
+Volkswirtschaftsdirektion (VD);
+4.
+Baudirektion (BD);
+5.
+Sicherheitsdirektion (SD);
+6.
+Gesundheitsdirektion (GD);
+7.
+Finanzdirektion (FD).
+
+3. Gliederung der Direktionen und der Staatskanzlei sowie
+Zuweisung der Ämter und administrative Zuordnung von
+staatlichen Organen
+§ 3
+Direktion des Innern (DI)
 1
 Die Direktion des Innern gliedert sich in folgende Ämter:
 1.
-Direktionssekretariat
-2. * …
-3. * Grundbuch­ und Vermessungsamt
-4. * …
+Direktionssekretariat (DIS);
+2.
+Amt für Grundbuch und Geoinformation (AGG);
+3.
+Amt für Wald und Wild (AFW);
+4.
+Sozialamt (KSA);
 5.
-Sozialamt
+Amt für Kindes­ und Erwachsenenschutz (KES);
 6.
-Amt für Denkmalpflege und Archäologie
-7. * Amt für Wald und Wild
-8. * …
-9. * Amt für Kindes­ und Erwachsenenschutz
-§ 3*
-Direktion für Bildung und Kultur
+Amt für Denkmalpflege und Archäologie (ADA).
+2
+Administrativ zugeordnet ist der Direktion des Innern die Kindes­ und Er­
+wachsenenschutzbehörde (KESB).
+§ 4
+Direktion für Bildung und Kultur (DBK)
 1
 Die Direktion für Bildung und Kultur gliedert sich in folgende Ämter:
 1.
-Direktionssekretariat
+Direktionssekretariat (DBKS);
 2.
-Amt für gemeindliche Schulen
-3. * Amt für Mittelschulen und Pädagogische Hochschule
+Amt für Mittelschulen und Pädagogische Hochschule (AMH);
+3.
+Amt für gemeindliche Schulen (AGS);
 4.
-Amt für Berufsberatung
-1)
-
-BGS 153.1
-
-GS 26, 251
-
-1
+Amt für Berufsberatung (BIZ);
+5.
+Amt für Kultur (AKU).
+2
+Administrativ zugeordnet ist der Direktion für Bildung und Kultur die
+Pädagogische Hochschule Zug (PH Zug).
+2
 
 153.2
-5.
-Amt für Sport
-6.
-Amt für Kultur
-2
-Administrativ zugeteilt ist der Direktion für Bildung und Kultur die
-Pädagogische Hochschule Zug. *
-§ 4
-Volkswirtschaftsdirektion
+§ 5
+Volkswirtschaftsdirektion (VD)
 1
 Die Volkswirtschaftsdirektion gliedert sich in folgende Ämter:
 1.
-Direktionssekretariat
+Direktionssekretariat (VDS);
 2.
-Amt für Wirtschaft und Arbeit
+Amt für Berufsbildung (AFB);
 3.
-Landwirtschaftsamt
+Amt für Brückenangebote (ABA);
 4.
-Amt für Berufsbildung
-5. * Gewerblich­industrielles Bildungszentrum
-6. * Kaufmännisches Bildungszentrum
+Gewerblich­industrielles Bildungszentrum (GIBZ);
+5.
+Landwirtschaftliches Bildungs­ und Beratungszentrum (LBBZ);
+6.
+Kaufmännisches Bildungszentrum (KBZ);
 7.
-Landwirtschaftliches Bildungs­ und Beratungszentrum
+Amt für Wirtschaft und Arbeit (AWA);
 8.
-Arbeitslosenkasse
+Arbeitslosenkasse (ALK);
 9.
-Amt für Wohnungswesen
-10. Amt für öffentlichen Verkehr
-11. * Handelsregister­ und Konkursamt
-12. * …
-13. * …
-14. * Amt für Brückenangebote
+Landwirtschaftsamt (LWA);
+10. Handelsregister­ und Konkursamt (HKA).
 2
-Administrativ zugeteilt sind der Volkswirtschaftsdirektion die Abteilung
-Konkurs des Handelsregister­ und Konkursamts, die Ausgleichskasse Zug
-und die IV­Stelle des Kantons Zug. *
-§ 5
-Baudirektion
+Administrativ sind der Volkswirtschaftsdirektion keine staatlichen Organe
+zugeordnet.
+§ 6
+Baudirektion (BD)
 1
 Die Baudirektion gliedert sich in folgende Ämter:
 1.
-Direktionssekretariat
+Direktionssekretariat (BDS);
 2.
-Amt für Raumplanung
+Tiefbauamt (TBA);
 3.
-Tiefbauamt
+Amt für Umwelt (AFU);
 4.
-Hochbauamt
+Hochbauamt (HBA);
 5.
-Amt für Umweltschutz
-§ 6
-Sicherheitsdirektion
+Amt für Raum und Verkehr (ARV).
+2
+Administrativ sind der Baudirektion keine staatlichen Organe zugeordnet.
+§ 7
+Sicherheitsdirektion (SD)
 1
 Die Sicherheitsdirektion gliedert sich in folgende Ämter:
 1.
-Direktionssekretariat
-2. * Polizei
-3. * Amt für Migration
+Direktionssekretariat (SDS);
+2.
+Amt für Zivilschutz und Militär (AZM);
+3.
+Strassenverkehrsamt (STVA);
+4.
+Zuger Polizei (ZUPO);
+5.
+Amt für Migration (AFM);
+6.
+Amt für Justizvollzug (AJV).
 2
+Administrativ zugeordnet sind der Sicherheitsdirektion:
+1.
+Gebäudeversicherung Zug (GVZG);
+2.
+Interkantonale Strafanstalt Bostadel (IKS Bostadel).
+
+3
 
 153.2
-4. * …
-5. * …
-6. * …
-7.
-Strassenverkehrsamt
-8. * Amt für Zivilschutz und Militär
-9. * …
-10. * Amt für Justizvollzug
-2
-Administrativ zugeteilt ist der Sicherheitsdirektion die kantonale Gebäude­
-versicherung.
-3
-…*
-§ 7
-Gesundheitsdirektion
+§ 8
+Gesundheitsdirektion (GD)
 1
 Die Gesundheitsdirektion gliedert sich in folgende Ämter:
 1.
-Direktionssekretariat
-2. * Amt für Gesundheit
-3. * …
-4. * …
-5. * …
-6. * Amt für Verbraucherschutz
-7.
-Rettungsdienst
-8. * …
+Direktionssekretariat (GDS);
+2.
+Amt für Verbraucherschutz (AVS);
+3.
+Rettungsdienst Zug (RDZ);
+4.
+Amt für Gesundheit (AFG);
+5.
+Amt für Sport (SPORT).
 2
-…*
-3
-…*
-§ 8
-Finanzdirektion
+Administrativ zugeordnet sind der Gesundheitsdirektion:
+1.
+Ausgleichskasse des Kantons Zug;
+2.
+Invalidenversicherungs­Stelle des Kantons Zug.
+§ 9
+Finanzdirektion (FD)
 1
 Die Finanzdirektion gliedert sich in folgende Ämter:
 1.
-Direktionssekretariat
+Direktionssekretariat (FDS);
 2.
-Finanzverwaltung
+Personalamt (PA);
 3.
-Steuerverwaltung
+Finanzverwaltung (KFV);
 4.
-Personalamt
-5. * Amt für Informatik und Organisation (AIO).
+Amt für Informatik und Organisation (AIO);
+5.
+Steuerverwaltung (STV).
 2
-Administrativ zugeteilt ist der Finanzdirektion die Finanzkontrolle. *
-§ 9
-Staatskanzlei
-1
-Die Staatskanzlei umfasst:
-1.
-Kanzlei
-2.
-Staatsarchiv
-
-3
-
-153.2
+Administrativ zugeordnet ist der Finanzdirektion die Finanzkontrolle
+(FIKO).
 § 10
-Inkrafttreten
+Staatskanzlei (SKA)
 1
-Diese Verordnung tritt gleichzeitig mit dem Organisationsgesetz am 1. Ja­
-nuar 1999 in Kraft.
+Die Staatskanzlei gliedert sich in folgende Ämter:
+1.
+Kanzlei (KANZ);
+2.
+Staatsarchiv (ARCH).
+2
+Administrativ zugeordnet sind der Staatskanzlei:
+1.
+Datenschutzstelle (DATS);
+2.
+Ombudsstelle (OMB);
+3.
+Kommunikationsstelle des Regierungsrats (KOMM).
 
 4
 
@@ -193,464 +251,38 @@ nuar 1999 in Kraft.
 
 Änderungstabelle ­ Nach Beschluss
 Beschluss
-09.12.1998
-17.12.2002
-17.12.2002
-17.12.2002
-06.04.2004
-08.06.2004
-08.06.2004
-08.06.2004
-08.06.2004
-14.11.2005
-29.08.2006
-29.08.2006
-26.09.2006
-26.09.2006
-26.09.2006
-10.07.2007
-11.12.2007
-11.12.2007
-24.06.2008
-26.08.2008
-11.11.2008
-11.11.2008
-07.12.2010
-08.03.2011
-08.03.2011
-27.11.2012
-12.03.2013
-12.03.2013
-30.04.2013
-01.04.2014
-01.04.2014
-12.05.2015
-12.05.2015
-12.05.2015
-10.05.2016
-10.05.2016
+02.10.2018
 
 Inkrafttreten
-01.01.1999
-01.01.2003
-01.01.2003
-01.01.2003
-01.05.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2006
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.08.2007
-01.01.2008
-01.01.2008
-01.01.2008
-01.08.2009
-01.01.2009
-01.01.2009
-01.01.2011
-01.01.2012
-01.01.2012
-01.01.2013
-01.08.2013
-01.08.2013
-04.05.2013
-01.01.2015
-01.01.2015
-01.06.2015
-01.06.2015
-01.06.2015
-01.01.2017
-01.06.2016
+01.01.2019
 
 Element
 Erlass
-§ 4 Abs. 1, 5.
-§ 4 Abs. 1, 6.
-§ 6 Abs. 1, 5.
-§ 8 Abs. 1, 5.
-§ 4 Abs. 1, 13.
-§ 7 Abs. 1, 3.
-§ 7 Abs. 1, 5.
-§ 7 Abs. 2
-§ 2 Abs. 1, 2.
-§ 2 Abs. 1, 3.
-§ 2 Abs. 1, 4.
-§ 6 Abs. 1, 8.
-§ 6 Abs. 1, 9.
-§ 6 Abs. 3
-§3
-§ 6 Abs. 1, 2.
-§ 6 Abs. 1, 3.
-§ 8 Abs. 2
-§ 4 Abs. 1, 14.
-§ 7 Abs. 1, 6.
-§ 7 Abs. 1, 8.
-§ 6 Abs. 1, 4.
-§ 2 Abs. 1, 7.
-§ 2 Abs. 1, 8.
-§ 2 Abs. 1, 9.
-§ 3 Abs. 1, 3.
-§ 3 Abs. 2
-§ 4 Abs. 1, 13.
-§ 7 Abs. 1, 2.
-§ 7 Abs. 1, 4.
-§ 6 Abs. 1, 4.
-§ 6 Abs. 1, 5.
-§ 6 Abs. 1, 10.
-§ 4 Abs. 1, 11.
-§ 4 Abs. 1, 12.
 
 Änderung
 Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-aufgehoben
 
 GS Fundstelle
-GS 26, 251
-GS 27, 611
-GS 27, 611
-GS 27, 611
-GS 28, 73
-GS 28, 107
-GS 28, 107
-GS 28, 107
-GS 28, 107
-GS 28, 519
-GS 28, 771
-GS 28, 771
-GS 28, 793
-GS 28, 793
-GS 28, 793
-GS 29, 279
-GS 29, 557
-GS 29, 557
-GS 29, 799
-GS 29, 899
-GS 29, 961
-GS 29, 961
-GS 30, 795
-GS 31, 71
-GS 31, 71
-GS 31, 687
-GS 2013/009
-GS 2013/009
-GS 2013/014
-GS 2014/009
-GS 2014/009
-GS 2015/013
-GS 2015/013
-GS 2015/013
-GS 2016/053
-GS 2016/014
+GS 2018/060
 
 5
-
-153.2
-Beschluss
-10.05.2016
-27.06.2017
-27.06.2017
-27.06.2017
-27.02.2018
-
-6
-
-Inkrafttreten
-01.01.2017
-01.12.2017
-01.01.2018
-01.12.2017
-03.03.2018
-
-Element
-§ 4 Abs. 2
-§ 7 Abs. 1, 3.
-§ 7 Abs. 3
-§ 7 Abs. 3
-§ 6 Abs. 1, 6.
-
-Änderung
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-
-GS Fundstelle
-GS 2016/053
-GS 2017/028
-GS 2017/077
-GS 2017/028
-GS 2018/007
 
 153.2
 
 Änderungstabelle ­ Nach Artikel
 Element
 Erlass
-§ 2 Abs. 1, 2.
-§ 2 Abs. 1, 3.
-§ 2 Abs. 1, 4.
-§ 2 Abs. 1, 7.
-§ 2 Abs. 1, 8.
-§ 2 Abs. 1, 9.
-§3
-§ 3 Abs. 1, 3.
-§ 3 Abs. 2
-§ 4 Abs. 1, 5.
-§ 4 Abs. 1, 6.
-§ 4 Abs. 1, 11.
-§ 4 Abs. 1, 12.
-§ 4 Abs. 1, 13.
-§ 4 Abs. 1, 13.
-§ 4 Abs. 1, 14.
-§ 4 Abs. 2
-§ 6 Abs. 1, 2.
-§ 6 Abs. 1, 3.
-§ 6 Abs. 1, 4.
-§ 6 Abs. 1, 4.
-§ 6 Abs. 1, 5.
-§ 6 Abs. 1, 5.
-§ 6 Abs. 1, 6.
-§ 6 Abs. 1, 8.
-§ 6 Abs. 1, 9.
-§ 6 Abs. 1, 10.
-§ 6 Abs. 3
-§ 7 Abs. 1, 2.
-§ 7 Abs. 1, 3.
-§ 7 Abs. 1, 3.
-§ 7 Abs. 1, 4.
-§ 7 Abs. 1, 5.
-§ 7 Abs. 1, 6.
-§ 7 Abs. 1, 8.
+
+6
 
 Beschluss
-09.12.1998
-14.11.2005
-29.08.2006
-29.08.2006
-08.03.2011
-08.03.2011
-27.11.2012
-10.07.2007
-12.03.2013
-12.03.2013
-17.12.2002
-17.12.2002
-10.05.2016
-10.05.2016
-08.06.2004
-30.04.2013
-26.08.2008
-10.05.2016
-11.12.2007
-11.12.2007
-07.12.2010
-12.05.2015
-17.12.2002
-12.05.2015
-27.02.2018
-26.09.2006
-26.09.2006
-12.05.2015
-26.09.2006
-01.04.2014
-08.06.2004
-27.06.2017
-01.04.2014
-08.06.2004
-11.11.2008
-11.11.2008
+02.10.2018
 
 Inkrafttreten
-01.01.1999
-01.01.2006
-01.01.2007
-01.01.2007
-01.01.2012
-01.01.2012
-01.01.2013
-01.08.2007
-01.08.2013
-01.08.2013
-01.01.2003
-01.01.2003
-01.01.2017
-01.06.2016
-01.01.2004
-04.05.2013
-01.08.2009
-01.01.2017
-01.01.2008
-01.01.2008
-01.01.2011
-01.06.2015
-01.01.2003
-01.06.2015
-03.03.2018
-01.01.2007
-01.01.2007
-01.06.2015
-01.01.2007
-01.01.2015
-01.01.2004
-01.12.2017
-01.01.2015
-01.01.2004
-01.01.2009
-01.01.2009
+01.01.2019
 
 Änderung
 Erstfassung
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-totalrevidiert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
 
 GS Fundstelle
-GS 26, 251
-GS 28, 519
-GS 28, 771
-GS 28, 771
-GS 31, 71
-GS 31, 71
-GS 31, 687
-GS 29, 279
-GS 2013/009
-GS 2013/009
-GS 27, 611
-GS 27, 611
-GS 2016/053
-GS 2016/014
-GS 28, 107
-GS 2013/014
-GS 29, 899
-GS 2016/053
-GS 29, 557
-GS 29, 557
-GS 30, 795
-GS 2015/013
-GS 27, 611
-GS 2015/013
-GS 2018/007
-GS 28, 793
-GS 28, 793
-GS 2015/013
-GS 28, 793
-GS 2014/009
-GS 28, 107
-GS 2017/028
-GS 2014/009
-GS 28, 107
-GS 29, 961
-GS 29, 961
-
-7
-
-153.2
-Element
-§ 7 Abs. 2
-§ 7 Abs. 3
-§ 7 Abs. 3
-§ 8 Abs. 1, 5.
-§ 8 Abs. 2
-
-8
-
-Beschluss
-08.06.2004
-27.06.2017
-27.06.2017
-06.04.2004
-24.06.2008
-
-Inkrafttreten
-01.01.2004
-01.12.2017
-01.01.2018
-01.05.2004
-01.01.2008
-
-Änderung
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-geändert
-
-GS Fundstelle
-GS 28, 107
-GS 2017/028
-GS 2017/077
-GS 28, 73
-GS 29, 799
+GS 2018/060
