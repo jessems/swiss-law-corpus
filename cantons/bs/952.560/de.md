@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "952.560"
 title: "Verordnung über die Parkraumbewirtschaftung"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/952.560/versions/4033/show_as_json"
+version: "2019-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/952.560/versions/4534/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3510"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Parkraumbewirtschaftung \*
 
 (Parkraumbewirtschaftung, PRBV)
 
-Vom 19. August 2014 (Stand 1. August 2016)
+Vom 19. August 2014 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -262,49 +262,49 @@ beschliesst:
 
 ## V. Gebühren für Parkkarten
 
-###### § 15
+###### § 15 Gebühren für Monats- und Jahresparkkarten \*
 
-<sup>1</sup> Für Parkkarten werden folgende Gebühren erhoben:
+<sup>1</sup> Für die Parkkarten gelten folgende Nutzungsgebühren: \*
 
-- a) Für die Anwohnerinnen- und Anwohnerparkkarte für leichte Motorwagen (Preis pro Parkkarten-Zone)
-  -  Fr. 140
-  -  Fr. 30
-  -  Fr. 10
-- b) Für die Anwohnerinnen- und Anwohnerparkkarte für Motorräder
-  -  Fr. 50
+- a) \* Für die Anwohnerinnen- und Anwohnerparkkarte für schriftenpolizeilich gemeldete Anwohnerinnen und Anwohner sowie ansässige Geschäftsbetriebe (§ 5 Abs. 2 lit. a und b, Preis pro Parkkarten-Zone)
+  -  Fr. 22
+  -  …
+  -  …
+- b) \* Für die Anwohnerinnen- und Anwohnerparkkarte für gleichermassen betroffene Personen (§ 5 Abs. 2 lit. c, Preis pro Parkkarten-Zone)
+  -  Fr. 44
 - c) Für die Pendlerinnen- und Pendlerparkkarte
-  -  Fr. 740
-  -  Fr. 80
-  -  Fr. 60
+  -  Fr. 70
+  -  …
+  -  …
 - d) Für die Besucherinnen- und Besucherparkkarte
   -  Fr. 10
   -  Fr. 6
 - e) Für die Gewerbeparkkarte
-  -  Fr. 200
-  -  Fr. 35
   -  Fr. 15
+  -  …
+  -  …
 - f) \* Für die Carsharingparkkarte
-  -  Fr. 590
-  -  Fr. 67.50
   -  Fr. 47.50
+  -  …
+  -  …
 - g) \* Für Parkkarten der Blaulichtorganisationen
-  -  Fr. 260
-  -  Fr. 40
   -  Fr. 20
+  -  …
+  -  …
 - h) \* Für die Marktparkkarte
-  -  Fr. 80
+  -  Fr. 60
 - i) \* Für die Ärztinnen- und Ärzteparkkarte
-  -  Fr. 200
-  -  Fr. 35
   -  Fr. 15
+  -  …
+  -  …
 - j) \* Für die Spitexparkkarte
-  -  Fr. 200
-  -  Fr. 35
   -  Fr. 15
+  -  …
+  -  …
 
-<sup>2</sup> Für das Ändern einer Parkkarte sowie für das Erstellen eines Duplikates wird eine Bearbeitungsgebühr von Fr. 20 erhoben.
+<sup>2</sup> Für das Ausstellen und Ändern einer Parkkarte sowie für das Erstellen eines Duplikates wird eine Bearbeitungsgebühr von Fr. 20 erhoben. \*
 
-<sup>3</sup> Wird eine Parkkarte vor Ablauf der Gültigkeit zurückgegeben, so wird die Gebühr für ganze, nicht beanspruchte Monate, abzüglich einer Bearbeitungsgebühr von Fr. 20, zurückerstattet. Bei Anwohnerinnen- und Anwohnerparkkarten für Motorräder sowie bei der Marktparkkarte ist eine Rückzahlung der Gebühr ausgeschlossen. \*
+<sup>3</sup> Wird eine Parkkarte vor Ablauf der Gültigkeit zurückgegeben, so wird die Nutzungsgebühr für ganze, nicht beanspruchte Monate, abzüglich einer Bearbeitungsgebühr von Fr. 20, zurückerstattet. Bei der Marktparkkarte ist eine Rückzahlung der Gebühr ausgeschlossen. \*
 
 ## VI. Gewerbeparkkarten im Paket
 
@@ -403,6 +403,35 @@ KB 23.08.2014
 | 21.06.2016 | 01.08.2016 | § 15 Abs. 1, lit. i) | eingefügt | KB 30.07.2016 |
 | 21.06.2016 | 01.08.2016 | § 15 Abs. 1, lit. j) | eingefügt | KB 30.07.2016 |
 | 21.06.2016 | 01.08.2016 | § 15 Abs. 3 | geändert | KB 30.07.2016 |
+| 30.10.2018 | 01.01.2019 | § 15 | Titel geändert | KB 03.11.2018 |
+| 30.10.2018 | 01.01.2019 | § 15 Abs. 1 | geändert | KB 03.11.2018 |
+| 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. a) | geändert | KB 03.11.2018 |
+| 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. a), 1. | geändert | KB 03.11.2018 |
+| 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. a), 2. | aufgehoben | KB 03.11.2018 |
+| 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. a), 3. | aufgehoben | KB 03.11.2018 |
+| 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. b) | geändert | KB 03.11.2018 |
+| 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. b), 1. | geändert | KB 03.11.2018 |
+| 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. c), 1. | geändert | KB 03.11.2018 |
+| 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. c), 2. | aufgehoben | KB 03.11.2018 |
+| 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. c), 3. | aufgehoben | KB 03.11.2018 |
+| 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. e), 1. | geändert | KB 03.11.2018 |
+| 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. e), 2. | aufgehoben | KB 03.11.2018 |
+| 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. e), 3. | aufgehoben | KB 03.11.2018 |
+| 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. f), 1. | geändert | KB 03.11.2018 |
+| 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. f), 2. | aufgehoben | KB 03.11.2018 |
+| 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. f), 3. | aufgehoben | KB 03.11.2018 |
+| 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. g), 1. | geändert | KB 03.11.2018 |
+| 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. g), 2. | aufgehoben | KB 03.11.2018 |
+| 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. g), 3. | aufgehoben | KB 03.11.2018 |
+| 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. h), 1. | geändert | KB 03.11.2018 |
+| 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. i), 1. | geändert | KB 03.11.2018 |
+| 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. i), 2. | aufgehoben | KB 03.11.2018 |
+| 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. i), 3. | aufgehoben | KB 03.11.2018 |
+| 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. j), 1. | geändert | KB 03.11.2018 |
+| 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. j), 2. | aufgehoben | KB 03.11.2018 |
+| 30.10.2018 | 01.01.2019 | § 15 Abs. 1, lit. j), 3. | aufgehoben | KB 03.11.2018 |
+| 30.10.2018 | 01.01.2019 | § 15 Abs. 2 | geändert | KB 03.11.2018 |
+| 30.10.2018 | 01.01.2019 | § 15 Abs. 3 | geändert | KB 03.11.2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -441,12 +470,41 @@ KB 23.08.2014
 | § 13 Abs. 2 | 21.06.2016 | 01.08.2016 | eingefügt | KB 30.07.2016 |
 | § 13 Abs. 3 | 21.06.2016 | 01.08.2016 | eingefügt | KB 30.07.2016 |
 | § 13 Abs. 4 | 21.06.2016 | 01.08.2016 | eingefügt | KB 30.07.2016 |
+| § 15 | 30.10.2018 | 01.01.2019 | Titel geändert | KB 03.11.2018 |
+| § 15 Abs. 1 | 30.10.2018 | 01.01.2019 | geändert | KB 03.11.2018 |
+| § 15 Abs. 1, lit. a) | 30.10.2018 | 01.01.2019 | geändert | KB 03.11.2018 |
+| § 15 Abs. 1, lit. a), 1. | 30.10.2018 | 01.01.2019 | geändert | KB 03.11.2018 |
+| § 15 Abs. 1, lit. a), 2. | 30.10.2018 | 01.01.2019 | aufgehoben | KB 03.11.2018 |
+| § 15 Abs. 1, lit. a), 3. | 30.10.2018 | 01.01.2019 | aufgehoben | KB 03.11.2018 |
+| § 15 Abs. 1, lit. b) | 30.10.2018 | 01.01.2019 | geändert | KB 03.11.2018 |
+| § 15 Abs. 1, lit. b), 1. | 30.10.2018 | 01.01.2019 | geändert | KB 03.11.2018 |
+| § 15 Abs. 1, lit. c), 1. | 30.10.2018 | 01.01.2019 | geändert | KB 03.11.2018 |
+| § 15 Abs. 1, lit. c), 2. | 30.10.2018 | 01.01.2019 | aufgehoben | KB 03.11.2018 |
+| § 15 Abs. 1, lit. c), 3. | 30.10.2018 | 01.01.2019 | aufgehoben | KB 03.11.2018 |
+| § 15 Abs. 1, lit. e), 1. | 30.10.2018 | 01.01.2019 | geändert | KB 03.11.2018 |
+| § 15 Abs. 1, lit. e), 2. | 30.10.2018 | 01.01.2019 | aufgehoben | KB 03.11.2018 |
+| § 15 Abs. 1, lit. e), 3. | 30.10.2018 | 01.01.2019 | aufgehoben | KB 03.11.2018 |
 | § 15 Abs. 1, lit. f) | 21.06.2016 | 01.08.2016 | eingefügt | KB 30.07.2016 |
+| § 15 Abs. 1, lit. f), 1. | 30.10.2018 | 01.01.2019 | geändert | KB 03.11.2018 |
+| § 15 Abs. 1, lit. f), 2. | 30.10.2018 | 01.01.2019 | aufgehoben | KB 03.11.2018 |
+| § 15 Abs. 1, lit. f), 3. | 30.10.2018 | 01.01.2019 | aufgehoben | KB 03.11.2018 |
 | § 15 Abs. 1, lit. g) | 21.06.2016 | 01.08.2016 | eingefügt | KB 30.07.2016 |
+| § 15 Abs. 1, lit. g), 1. | 30.10.2018 | 01.01.2019 | geändert | KB 03.11.2018 |
+| § 15 Abs. 1, lit. g), 2. | 30.10.2018 | 01.01.2019 | aufgehoben | KB 03.11.2018 |
+| § 15 Abs. 1, lit. g), 3. | 30.10.2018 | 01.01.2019 | aufgehoben | KB 03.11.2018 |
 | § 15 Abs. 1, lit. h) | 21.06.2016 | 01.08.2016 | eingefügt | KB 30.07.2016 |
+| § 15 Abs. 1, lit. h), 1. | 30.10.2018 | 01.01.2019 | geändert | KB 03.11.2018 |
 | § 15 Abs. 1, lit. i) | 21.06.2016 | 01.08.2016 | eingefügt | KB 30.07.2016 |
+| § 15 Abs. 1, lit. i), 1. | 30.10.2018 | 01.01.2019 | geändert | KB 03.11.2018 |
+| § 15 Abs. 1, lit. i), 2. | 30.10.2018 | 01.01.2019 | aufgehoben | KB 03.11.2018 |
+| § 15 Abs. 1, lit. i), 3. | 30.10.2018 | 01.01.2019 | aufgehoben | KB 03.11.2018 |
 | § 15 Abs. 1, lit. j) | 21.06.2016 | 01.08.2016 | eingefügt | KB 30.07.2016 |
+| § 15 Abs. 1, lit. j), 1. | 30.10.2018 | 01.01.2019 | geändert | KB 03.11.2018 |
+| § 15 Abs. 1, lit. j), 2. | 30.10.2018 | 01.01.2019 | aufgehoben | KB 03.11.2018 |
+| § 15 Abs. 1, lit. j), 3. | 30.10.2018 | 01.01.2019 | aufgehoben | KB 03.11.2018 |
+| § 15 Abs. 2 | 30.10.2018 | 01.01.2019 | geändert | KB 03.11.2018 |
 | § 15 Abs. 3 | 21.06.2016 | 01.08.2016 | geändert | KB 30.07.2016 |
+| § 15 Abs. 3 | 30.10.2018 | 01.01.2019 | geändert | KB 03.11.2018 |
 
 [^1]: SG 724.100
 [^2]: SG 780.100.
