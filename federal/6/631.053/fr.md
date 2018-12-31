@@ -4,264 +4,136 @@ sr: "631.053"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/257"
 title: "Ordonnance du 4 avril 2007 régissant l’utilisation d’appareils de prises de vue, de relevé et d’autres appareils de surveillance par l’Office fédéral de la douane et de la sécurité des frontières"
 lang: "fr"
-version: "2017-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/257/20171001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-257-20171001-fr-pdf-a.pdf"
-format: "pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/257/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-257-20190101-fr-xml-1.xml"
+format: "akn"
 ---
 
 631.053
-Ordonnance
-régissant l’utilisation d’appareils de prises de vue, de relevé
-et d’autres appareils de surveillance par l’Administration
-fédérale des douanes
-du 4 avril 2007 (Etat le 1er octobre 2017)
+
+Ordonnance <br>régissant l’utilisation d’appareils de prises de vue, de relevé et d’autres appareils de surveillance par l’Administration fédérale des douanes
+
+du 4 avril 2007 (Etat le 1<sup>er</sup> janvier 2019)
 
 Le Conseil fédéral suisse,
-vu l’art. 108, al. 2, de la loi du 18 mars 2005 sur les douanes (LD)1,
+
+vu l’art. 108, al. 2, de la loi du 18 mars 2005 sur les douanes (LD)[^1],
+
 arrête:
 
-Art. 1
+###### Art. 1 Objet
 
-Objet
+La présente ordonnance règle l’utilisation d’appareils de prises de vue, de relevé et d’autres appareils de surveillance (appareils) par l’Administration fédérale des douanes (administration des douanes).
 
-La présente ordonnance règle l’utilisation d’appareils de prises de vue, de relevé et
-d’autres appareils de surveillance (appareils) par l’Administration fédérale des
-douanes (administration des douanes).
-Art. 2
+###### Art. 2 Appareils autorisés
 
-Appareils autorisés
+<sup>1</sup>
 
-1 L’administration des douanes peut utiliser des appareils qui:
+L’administration des douanes peut utiliser des appareils qui:
 
-a.
+- a. captent et enregistrent des signaux visuels (appareils photos, appareils vidéo, appareils à image thermique, appareils infrarouge ou détecteurs de mouvement);
+- b. captent et enregistrent des signaux acoustiques (appareils d’enregistrement de vidéogrammes ou détecteurs de bruit);
+- c. localisent des véhicules et des objets et enregistrent leur position (radiogoniomètres, systèmes de localisation ou GPS).
 
-captent et enregistrent des signaux visuels (appareils photos, appareils vidéo,
-appareils à image thermique, appareils infrarouge ou détecteurs de mouvement);
+<sup>2</sup> Les appareils peuvent être utilisés ensemble.
 
-b.
+###### Art. 3 Utilisation
 
-captent et enregistrent des signaux acoustiques (appareils d’enregistrement
-de vidéogrammes ou détecteurs de bruit);
+<sup>1</sup> Les appareils peuvent être fixes ou mobiles.
 
-c.
+<sup>2</sup> Ils peuvent être installés à bord de véhicules routiers, de bateaux, d’aéronefs ou de drones.
 
-localisent des véhicules et des objets et enregistrent leur position (radiogoniomètres, systèmes de localisation ou GPS).
+###### Art. 4 Domaine d’utilisation
 
-2 Les appareils peuvent être utilisés ensemble.
+<sup>1</sup>
 
-Art. 3
+Les appareils visés à l’art. 2, al. 1, let. a à c, peuvent être utilisés:
 
-Utilisation
+- a. pour déceler à temps le franchissement illégal de la frontière par des personnes ou des risques pour la sécurité du trafic transfrontière (art. 108, al. 1, let. a, LD), sur le territoire douanier et dans les enclaves douanières suisses;
+- b. pour des recherches de personnes, de véhicules et d’objets (art. 108, al. 1, let. b, LD), sur le territoire douanier et dans les enclaves douanières suisses.
 
-1 Les appareils peuvent être fixes ou mobiles.
-2 Ils peuvent être installés à bord de véhicules routiers, de bateaux, d’aéronefs ou de
+<sup>2</sup>
 
-drones.
-Art. 4
+Les appareils visés à l’art. 2, al. 1, let. a et b, peuvent être utilisés:
 
-Domaine d’utilisation
+- a. pour surveiller des locaux où sont gardées des valeurs (art. 108, al. 1, let. b, LD), à l’intérieur ainsi qu’à l’entrée et à la sortie de ces locaux;
+- b. pour surveiller des locaux où sont gardées des personnes conduites au poste de douane ou arrêtées provisoirement (art. 108, al. 1, let. b, LD), à l’intérieur de ces locaux;
+- c. pour surveiller des dépôts francs sous douane (art. 108, al. 1, let. b, LD), aux accès à ces dépôts.
 
-1 Les appareils visés à l’art. 2, al. 1, let. a à c, peuvent être utilisés:
+<sup>3</sup> Les appareils visés à l’art. 2, al. 1, let. a, peuvent être utilisés à partir de drones exclusivement dans la zone proche de la frontière et aux fins prévues à l’al. 1, let. a. Est réputée zone proche de la frontière une bande de chaque côté de 25 km de la frontière douanière.
 
-RO 2007 1711
-1
-RS 631.0
+###### Art. 5 Principes régissant l’utilisation
 
-1
+<sup>1</sup> Les appareils mobiles sont utilisés de manière temporaire dans des cas d’espèce.
 
-631.053
+<sup>2</sup> L’utilisation d’appareils est indiquée par des mesures appropriées. L’indication n’est pas nécessaire si elle met en péril le but d’utilisation.
 
-Régime général douanier
+###### Art. 6 Compétences en matière d’utilisation
 
-a.
+Le chef d’un arrondissement des douanes, le chef du Corps des gardes-frontière et le chef de la division principale Antifraude douanière décident dans leur domaine de compétence:[^2]
 
-pour déceler à temps le franchissement illégal de la frontière par des personnes ou des risques pour la sécurité du trafic transfrontière (art. 108, al. 1,
-let. a, LD), sur le territoire douanier et dans les enclaves douanières suisses;
+- a. de l’utilisation des appareils;
+- b. du genre d’appareils à utiliser.
 
-b.
+###### Art. 7 Relevés
 
-pour des recherches de personnes, de véhicules et d’objets (art. 108, al. 1,
-let. b, LD), sur le territoire douanier et dans les enclaves douanières suisses.
+<sup>1</sup> Les relevés peuvent être conservés pendant un mois. A l’issue de ce délai, ils sont détruits.
 
-2 Les appareils visés à l’art. 2, al. 1, let. a et b, peuvent être utilisés:
+<sup>2</sup> Les relevés peuvent être conservés au-delà du délai prévu à l’al. 1 si la question de l’ouverture d’une procédure pénale administrative pour infractions douanières ou de leur remise n’est pas tranchée.
 
-a.
+###### Art. 8 Remise de relevés
 
-pour surveiller des locaux où sont gardées des valeurs (art. 108, al. 1, let. b,
-LD), à l’intérieur ainsi qu’à l’entrée et à la sortie de ces locaux;
+<sup>1</sup>
 
-b.
+L’administration des douanes peut remettre les relevés dans des cas d’espèce:
 
-pour surveiller des locaux où sont gardées des personnes conduites au poste
-de douane ou arrêtées provisoirement (art. 108, al. 1, let. b, LD), à l’intérieur
-de ces locaux;
+- a. en cas de franchissement illégal de la frontière par des personnes, à l’autorité fédérale compétente et aux autorités cantonales compétentes en matière de poursuite pénale;
+- b. en cas de risques pour la sécurité du trafic transfrontière et de surveillance de dépôts francs sous douane, aux autorités administratives fédérales ou cantonales chargées de l’exécution des actes législatifs de la Confédération autres que douaniers et aux autorités fédérales ou cantonales compétentes en matière de poursuite pénale;
+- c. en cas de recherches de personnes, de véhicules et d’objets, aux autorités fédérales ou cantonales compétentes et aux autorités fédérales ou cantonales compétentes en matière de poursuite pénale;
+- d. en cas de surveillance de locaux où sont gardées des valeurs, à l’autorité fédérale compétente et aux autorités fédérales ou cantonales compétentes en matière de poursuite pénale;
+- e. en cas de surveillance de locaux où sont gardées des personnes conduites au poste de douane ou arrêtées provisoirement, aux autorités judiciaires et administratives fédérales ou cantonales habilitées à l’examen des réclamations en vertu de la loi du 14 mars 1958 sur la responsabilité[^3] et à la défense dans le cadre de procédures ouvertes contre le personnel de l’administration des douanes.
 
-c.
+<sup>2</sup> Elle peut communiquer ou remettre des informations recueillies grâce à l’utilisation d’appareils ainsi que des relevés aux autorités fédérales ou cantonales compétentes en matière de poursuite pénale en vue de l’élucidation de crimes et de délits (art. 112 et 114 LD).
 
-pour surveiller des dépôts francs sous douane (art. 108, al. 1, let. b, LD), aux
-accès à ces dépôts.
+###### Art. 9 Compétences en matière de remise de relevés
 
-3 Les appareils visés à l’art. 2, al. 1, let. a, peuvent être utilisés à partir de drones
+<sup>1</sup>
 
-exclusivement dans la zone proche de la frontière et aux fins prévues à l’al. 1, let. a.
-Est réputée zone proche de la frontière une bande de chaque côté de 25 km de la
-frontière douanière.
-Art. 5
+Se prononcent sur la remise de relevés aux autorités fédérales ou cantonales, dans leur domaine de compétence respectif:
 
-Principes régissant l’utilisation
+- a. la Direction générale des douanes;
+- b. les directions d’arrondissement;
+- c. les commandements de région gardes-frontière.
 
-1 Les appareils mobiles sont utilisés de manière temporaire dans des cas d’espèce.
-2 L’utilisation d’appareils est indiquée par des mesures appropriées. L’indication
+<sup>2</sup> La Direction générale des douanes se prononce sur la remise aux autorités étrangères (art. 113 LD).
 
-n’est pas nécessaire si elle met en péril le but d’utilisation.
-Art. 6
+###### Art. 9a[^4] Utilisation d’appareils fixes par les autorités policières
 
-Compétences en matière d’utilisation
+<sup>1</sup> Les appareils visés à l’art. 2, al. 1, let. a, qui sont installés de manière fixe peuvent être utilisés par les autorités policières compétentes sur le territoire du canton concerné.
 
-Les directeurs d’arrondissement et le chef du Corps des gardes-frontière décident
-dans leur domaine de compétence:
-a.
+<sup>2</sup> Le traitement des données est régi par le droit cantonal de la protection des données. La conservation et la destruction des données sont régies par l’art. 7.
 
-de l’utilisation des appareils;
+###### Art. 10 Droits des personnes concernées
 
-b.
+<sup>1</sup> Les droits des personnes concernées par les relevés, en particulier le droit d’accès aux données et le droit à leur destruction, sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^5] et ses dispositions d’exécution.
 
-du genre d’appareils à utiliser.
+<sup>2</sup> Les demandes doivent être présentées à la Direction générale des douanes.
 
-Art. 7
+###### Art. 11 Mesures de sécurité
 
-Relevés
+Les relevés doivent être conservés en lieu sûr et être protégés contre toute utilisation abusive, contre la destruction ou le vol.
 
-1 Les relevés peuvent être conservés pendant un mois. A l’issue de ce délai, ils sont
+###### Art. 12 Abrogation du droit en vigueur
 
-détruits.
-2 Les relevés peuvent être conservés au-delà du délai prévu à l’al. 1 si la question de
+L’ordonnance du 26 octobre 1994 réglant la surveillance de la frontière verte au moyen d’appareils vidéo[^6] est abrogée.
 
-l’ouverture d’une procédure pénale administrative pour infractions douanières ou de
-leur remise n’est pas tranchée.
-Art. 8
+###### Art. 13 Entrée en vigueur
 
-Remise de relevés
+La présente ordonnance entre en vigueur le 1<sup>er</sup> mai 2007.
 
-1 L’administration des douanes peut remettre les relevés dans des cas d’espèce:
-
-2
-
-Utilisation d’appareils de prises de vue, de relevé et d’autres appareils
-de surveillance par l’administration des douanes. O
-
-631.053
-
-a.
-
-en cas de franchissement illégal de la frontière par des personnes, à l’autorité
-fédérale compétente et aux autorités cantonales compétentes en matière de
-poursuite pénale;
-
-b.
-
-en cas de risques pour la sécurité du trafic transfrontière et de surveillance de
-dépôts francs sous douane, aux autorités administratives fédérales ou cantonales chargées de l’exécution des actes législatifs de la Confédération
-autres que douaniers et aux autorités fédérales ou cantonales compétentes en
-matière de poursuite pénale;
-
-c.
-
-en cas de recherches de personnes, de véhicules et d’objets, aux autorités fédérales ou cantonales compétentes et aux autorités fédérales ou cantonales
-compétentes en matière de poursuite pénale;
-
-d.
-
-en cas de surveillance de locaux où sont gardées des valeurs, à l’autorité fédérale compétente et aux autorités fédérales ou cantonales compétentes en
-matière de poursuite pénale;
-
-e.
-
-en cas de surveillance de locaux où sont gardées des personnes conduites au
-poste de douane ou arrêtées provisoirement, aux autorités judiciaires et administratives fédérales ou cantonales habilitées à l’examen des réclamations
-en vertu de la loi du 14 mars 1958 sur la responsabilité2 et à la défense dans
-le cadre de procédures ouvertes contre le personnel de l’administration des
-douanes.
-
-2 Elle peut communiquer ou remettre des informations recueillies grâce à l’utilisation d’appareils ainsi que des relevés aux autorités fédérales ou cantonales compétentes en matière de poursuite pénale en vue de l’élucidation de crimes et de délits
-(art. 112 et 114 LD).
-
-Art. 9
-
-Compétences en matière de remise de relevés
-
-1 Se prononcent sur la remise de relevés aux autorités fédérales ou cantonales, dans
-
-leur domaine de compétence respectif:
-a.
-
-la Direction générale des douanes;
-
-b.
-
-les directions d’arrondissement;
-
-c.
-
-les commandements de région gardes-frontière.
-
-2 La Direction générale des douanes se prononce sur la remise aux autorités étran-
-
-gères (art. 113 LD).
-Art. 9a3
-
-Utilisation d’appareils fixes par les autorités policières
-
-1 Les appareils visés à l’art. 2, al. 1, let. a, qui sont installés de manière fixe peuvent
-
-être utilisés par les autorités policières compétentes sur le territoire du canton concerné.
-2
-3
-
-RS 170.32
-Introduit par l’art. 16 de l’O du 23 août 2017 sur le traitement des données dans l’AFD,
-en vigueur depuis le 1er oct. 2017 (RO 2017 4891).
-
-3
-
-631.053
-
-Régime général douanier
-
-2 Le traitement des données est régi par le droit cantonal de la protection des données. La conservation et la destruction des données sont régies par l’art. 7.
-
-Art. 10
-
-Droits des personnes concernées
-
-1 Les droits des personnes concernées par les relevés, en particulier le droit d’accès
-
-aux données et le droit à leur destruction, sont régis par la loi fédérale du 19 juin
-1992 sur la protection des données4 et ses dispositions d’exécution.
-2 Les demandes doivent être présentées à la Direction générale des douanes.
-
-Art. 11
-
-Mesures de sécurité
-
-Les relevés doivent être conservés en lieu sûr et être protégés contre toute utilisation
-abusive, contre la destruction ou le vol.
-Art. 12
-
-Abrogation du droit en vigueur
-
-L’ordonnance du 26 octobre 1994 réglant la surveillance de la frontière verte au
-moyen d’appareils vidéo5 est abrogée.
-Art. 13
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er mai 2007.
-
-4
-5
-
-4
-
-RS 235.1
-[RO 1994 2471, 2005 1101]
+[^1]: RS 631.0
+[^2]: Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4671).
+[^3]: RS 170.32
+[^4]: Introduit par l’art. 16 de l’O du 23 août 2017 sur le traitement des données dans l’AFD, en vigueur depuis le 1er oct. 2017 (RO 2017 4891).
+[^5]: RS 235.1
+[^6]: [RO 1994 2471, 2005 1101]
