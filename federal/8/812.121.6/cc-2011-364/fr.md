@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/364"
 title: "Ordonnance du 25 mai 2011 relative à l'addiction aux stupéfiants et aux autres troubles liés à l'addiction (Ordonnance relative à l'addiction aux stupéfiants, OAStup)"
 short: "OAStup"
 lang: "fr"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/364/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-364-20110701-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/364/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-364-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ et aux autres troubles liés à l’addiction
 812.121.6
 
 (Ordonnance relative à l’addiction aux stupéfiants, OAStup)
-du 25 mai 2011 (Etat le 1er juillet 2011)
+du 25 mai 2011 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
-vu les art. 3b, al. 2, 3d, al. 5, 3e, al. 2 et 3, 3f, al. 3, 29, al. 4, 29c, al. 1 et 2,
-et 30, al. 1 et 2, de la loi du 3 octobre 1951 sur les stupéfiants (LStup)1,
+vu les art. 3b, al. 2, 3d, al. 5, 3e, al. 2 et 3, 3f, al. 3, 29, al. 4, 29c, al. 1 et 2, et
+30, al. 1 et 2, de la loi du 3 octobre 1951 sur les stupéfiants (LStup)1,
 arrête:
 
 Chapitre 1
@@ -72,6 +72,12 @@ a.
 dépendance ou addiction: ensemble de phénomènes physiologiques, cognitifs et comportementaux qui peuvent se développer après la consommation
 répétée de substances psychoactives;
 
+b.
+
+traitement avec prescription de stupéfiants ou de produits de substitution:
+remplacement, sur prescription médicale, d’un stupéfiant consommé sans
+autorisation par une préparation remise dans le cadre d’un traitement médical et psychosocial;
+
 RO 2011 2639
 1
 RS 812.121
@@ -81,12 +87,6 @@ RS 812.121
 812.121.6
 
 Substances thérapeutiques
-
-b.
-
-traitement avec prescription de stupéfiants ou de produits de substitution:
-remplacement, sur prescription médicale, d’un stupéfiant consommé sans
-autorisation par une préparation remise dans le cadre d’un traitement médical et psychosocial;
 
 c.
 
@@ -127,13 +127,6 @@ Art. 3
 Buts de la prévention
 
 Les buts de la prévention sont les suivants:
-
-2
-
-3
-
-2
-
 a.
 
 empêcher la consommation non autorisée de substances soumises à contrôle
@@ -146,13 +139,25 @@ substances psychoactives;
 
 c.
 
-prévenir les problèmes sociaux et sanitaires pouvant être causés par la
-consommation problématique et la dépendance;
+prévenir les problèmes sociaux et sanitaires pouvant être causés par la consommation problématique et la dépendance;
 
 d.
 
 créer des conditions générales propices à la promotion de la santé en relation
 avec la consommation de substances psychoactives.
+
+Art. 4
+
+Encouragement de programmes de prévention
+
+1 L’Office fédéral de la santé publique (OFSP) aide les services fédéraux compé-
+
+tents, les cantons, les communes, les institutions publiques et les organisations
+2
+
+3
+
+2
 
 Le texte de cette classification peut être obtenu gratuitement auprès de l’Office fédéral de
 la santé publique, division Programmes nationaux de prévention, 3003 Berne, et consulté
@@ -163,15 +168,8 @@ sur Internet à l’adresse http://apps.who.int/gb/bd/PDF/bd47/EN/constitution-e
 
 Ordonnance relative à l’addiction aux stupéfiants
 
-Art. 4
-
 812.121.6
 
-Encouragement de programmes de prévention
-
-1 L’Office fédéral de la santé publique (OFSP) aide les services fédéraux compé-
-
-tents, les cantons, les communes, les institutions publiques et les organisations
 privées à concevoir et à réaliser des programmes de prévention dans le domaine des
 substances psychoactives.
 2 Il assume notamment les tâches suivantes:
@@ -249,17 +247,18 @@ e.
 
 les amener à s’abstenir de consommer sans autorisation des substances soumises à contrôle.
 
-3
-
-812.121.6
 Art. 7
-
-Substances thérapeutiques
 
 Offre de thérapies
 
 L’OFSP élabore des recommandations relatives au financement de thérapies et de
 mesures de réinsertion.
+
+3
+
+812.121.6
+
+Substances thérapeutiques
 
 Section 2
 
@@ -407,8 +406,9 @@ visuel d’un membre de l’équipe chargée du traitement.
 
 trée à domicile sous contrôle visuel du médecin responsable ou d’une personne
 mandatée par ses soins.
-3 Exceptionnellement, un patient peut se voir remettre jusqu’à deux doses journalières si les conditions suivantes sont remplies:
+3 Exceptionnellement, un patient peut se voir remettre jusqu’à deux doses journa-
 
+lières si les conditions suivantes sont remplies:
 a.
 
 le patient a suivi un traitement avec prescription de diacétylmorphine pendant au moins six mois sans interruption;
@@ -638,7 +638,9 @@ cadre de la thérapie;
 
 c.
 
-s’il exerce des menaces ou commet des actes de violence envers des membres du personnel soignant ou d’autres personnes à l’intérieur de l’institution;
+s’il exerce des menaces ou commet des actes de violence envers des
+membres du personnel soignant ou d’autres personnes à l’intérieur de
+l’institution;
 
 d.
 
@@ -704,8 +706,7 @@ traitement de substitution ou un traitement visant l’abstinence;
 e.
 
 encourager les personnes ayant une consommation problématique ou une
-addiction à des substances psychoactives à s’abstenir durablement de
-consommer des substances soumises à contrôle qui ne sont pas prescrites;
+addiction à des substances psychoactives à s’abstenir durablement de consommer des substances soumises à contrôle qui ne sont pas prescrites;
 
 f.
 
@@ -774,13 +775,12 @@ b.
 pour l’autorisation visée à l’al. 1, let. b, la preuve que les bonnes pratiques
 de laboratoire sont respectées;
 
-c.
-
-pour l’autorisation visée à l’al. 1, let. c, la preuve du respect des règles énoncées à l’art. 4, al. 2, de l’ordonnance du 17 octobre 2001 sur les autorisations
-dans le domaine des médicaments4 ainsi que des dispositions applicables aux
-essais cliniques figurant dans la loi du 15 décembre 2000 sur les produits
-thérapeutiques5 et dans l’ordonnance du 17 octobre 2001 sur les essais cliniques de produits thérapeutiques6;
-
+c.4 pour l’autorisation visée à l’al.1, let. c, la preuve du respect des règles des
+bonnes pratiques de fabrication énoncées à l’annexe 1 de l’ordonnance du
+14 novembre 2018 sur les autorisations dans le domaine des médicaments5
+et des dispositions applicables aux essais cliniques figurant dans la loi du
+15 décembre 2000 sur les produits thérapeutiques6 et dans l’ordonnance du
+20 septembre 2013 sur les essais cliniques7;
 d.
 
 pour l’autorisation visée à l’al. 1, let. d et e, une déclaration écrite du patient
@@ -811,12 +811,15 @@ faveur de mesures visant à promouvoir le perfectionnement et la formation conti
 4
 5
 6
+7
 
 10
 
+Nouvelle teneur selon le ch. II 2 de l’annexe 8 à l’O du 14 nov. 2018 sur les autorisations
+dans le domaine des médicaments, en vigueur depuis le 1er janv. 2019 (RO 2018 5029).
 RS 812.212.1
 RS 812.21
-RS 812.214.2
+RS 810.305
 
 Ordonnance relative à l’addiction aux stupéfiants
 
@@ -884,17 +887,18 @@ elle présente régulièrement des rapports d’activité.
 3 Elle peut se renseigner auprès des services fédéraux concernés sur les informations
 
 existantes.
-
-11
-
-812.121.6
 Art. 35
-
-Substances thérapeutiques
 
 Composition et nomination
 
 1 La commission se compose de 12 à 15 membres.
+
+11
+
+812.121.6
+
+Substances thérapeutiques
+
 2 Lors de la nomination des membres, le Conseil fédéral veille à une représentation
 
 équilibrée des cantons et des institutions ainsi que des professionnels intervenant
@@ -952,9 +956,16 @@ du temps consacré.
 ayant effectué le travail.
 4 Sauf disposition particulière figurant dans la présente ordonnance, les dispositions
 
-de l’ordonnance générale du 8 septembre 2004 sur les émoluments7 sont applicables.
+de l’ordonnance générale du 8 septembre 2004 sur les émoluments8 sont applicables.
+Art. 39
 
-7
+Emoluments spéciaux
+
+Pour les actes administratifs d’une ampleur extraordinaire, présentant des difficultés
+particulières ou ayant un caractère urgent, l’OFSP peut percevoir des suppléments
+allant jusqu’à 50 % de l’émolument ordinaire.
+
+8
 
 12
 
@@ -962,16 +973,9 @@ RS 172.041.1
 
 Ordonnance relative à l’addiction aux stupéfiants
 
-Art. 39
+Art. 40
 
 812.121.6
-
-Emoluments spéciaux
-
-Pour les actes administratifs d’une ampleur extraordinaire, présentant des difficultés
-particulières ou ayant un caractère urgent, l’OFSP peut percevoir des suppléments
-allant jusqu’à 50 % de l’émolument ordinaire.
-Art. 40
 
 Exonération des émoluments
 
@@ -1039,19 +1043,19 @@ Echange de données entre les autorités et les institutions
 Les personnes visées à l’art. 41 échangent, sur demande, uniquement les données
 personnelles requises pour contrôler le respect des conditions et le déroulement du
 traitement des personnes dépendantes à des stupéfiants.
-
-13
-
-812.121.6
 Art. 43
-
-Substances thérapeutiques
 
 Communication de données personnelles à des tiers
 
 L’OFSP et l’institut ont le droit de communiquer à des tiers des données personnelles uniquement sous forme anonymisée, notamment à des fins de statistique, de
 recherche, de planification et d’évaluation sans lien avec des personnes.
+
+13
+
+812.121.6
 Art. 44
+
+Substances thérapeutiques
 
 Communication de données personnelles à des autorités étrangères
 ainsi qu’à des organisations supranationales et internationales
@@ -1088,11 +1092,11 @@ Abrogation du droit en vigueur
 Les ordonnances suivantes sont abrogées:
 1.
 
-l’ordonnance du 8 mars 1999 sur la prescription médicale d’héroïne8;
+l’ordonnance du 8 mars 1999 sur la prescription médicale d’héroïne9;
 
 2.
 
-l’ordonnance du 23 octobre 1978 fixant les émoluments que perçoit le Laboratoire des stupéfiants du Service fédéral de l’hygiène publique9.
+l’ordonnance du 23 octobre 1978 fixant les émoluments que perçoit le Laboratoire des stupéfiants du Service fédéral de l’hygiène publique10.
 
 Art. 47
 
@@ -1101,29 +1105,16 @@ Dispositions transitoires
 Les autorisations et autorisations exceptionnelles délivrées avant l’entrée en vigueur
 de la présente ordonnance restent valables jusqu’à l’échéance de leur durée de
 validité.
-
-8
-9
-
-14
-
-[RO 1999 1313, 2009 2641]
-[RO 1978 1622]
-
-Ordonnance relative à l’addiction aux stupéfiants
-
 Art. 48
-
-812.121.6
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2011.
 
-15
+9
+10
 
-812.121.6
+14
 
-16
-
-Substances thérapeutiques
+[RO 1999 1313, 2009 2641]
+[RO 1978 1622]
