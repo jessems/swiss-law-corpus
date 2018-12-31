@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.513"
 title: "Verordnung über die Schulung von Kindern und Jugendlichen mit Behinderungen sowie die besonderen Förder- und Stützmassnahmen"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/4385/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/4387/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1242"
 format: "pdf"
 ---
@@ -16,22 +16,22 @@ Verordnung
 Behinderungen sowie die besonderen Förder- und
 Stützmassnahmen * (V Schulung und Förderung bei
 Behinderungen)
-Vom 8. November 2006 (Stand 1. August 2018)
+Vom 8. November 2006 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 15 Abs. 6, 28 Abs. 5, 29 Abs. 4, 29a Abs. 1, 58 Abs. 3 sowie 91
-Abs. 1 des Schulgesetzes vom 17. März 1981 1) und § 3 Abs. 3 des Gesetzes über
-die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006 2), *
+Abs. 1 des Schulgesetzes vom 17. März 1981 1) und § 3 Abs. 3 des Gesetzes über die
+Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006 2), *
 beschliesst:
 
 1. Allgemeine Bestimmungen
 § 1
 Grundsätze
+1
 Die Schulung von Kindern und Jugendlichen mit Behinderungen sowie die besonderen Förder- und Stützmassnahmen sind Teil des Bildungsauftrags der Volksschule. *
 2
 Ihre Wirkung ist auf soziale Integration, auf Teilhabe an Bildung, Erwerbsleben
 und Gesellschaft der Kinder und Jugendlichen ausgerichtet.
-1
 
 1)
 2)
@@ -48,6 +48,7 @@ AGS 2006 S. 217
 
 § 2
 Geltungsbereich
+1
 Die Bestimmungen zur Sonderschulung sowie zu den besonderen Förder- und
 Stützmassnahmen gelten *
 a)
@@ -55,10 +56,8 @@ für Sonderschulen, Ambulatorien und Durchführungsstellen von besonderen
 Förder- und Stützmassnahmen mit öffentlicher Trägerschaft sowie
 b)
 für die vom Kanton anerkannten Sonderschulen, Ambulatorien und Durchführungsstellen mit privater Trägerschaft.
-
-1
-
 § 2a * Behinderung
+1
 Als Behinderung gemäss dieser Verordnung gilt bei Kindern und Jugendlichen eine stark eingeschränkte Funktionsfähigkeit ihrer Aktivitäten und Partizipation gemäss der InternationaI Classification of Function, Disability and Health (ICF,
 Version 2001), die ausgelöst wird durch hemmende Umweltfaktoren sowie im Regelfall zusätzlich durch ausgeprägte Beeinträchtigungen und Störungen von Körperfunktionen, wie namentlich eine *
 a) * …
@@ -70,15 +69,11 @@ b) * …
 5. * schwere Störung des Sprechens und der Sprache,
 6. * erhebliche soziale Beeinträchtigung, welche die eigene Entwicklung oder
 diejenige von Mitmenschen gefährdet.
-1
-
-2
-
-428.513
 
 2. Schulung *
 § 3
 Voraussetzungen
+1
 Die Schulung eines Kinds oder Jugendlichen mit einer Behinderung gemäss § 2a
 erfolgt im Regelkindergarten, in der Regel-, Einschulungs- oder Kleinklasse, wenn *
 a) * …
@@ -87,11 +82,13 @@ der Lage sein wird, aus dem Unterricht in der vorgesehenen Klasse einen
 sinnvollen Nutzen für seine weitere Entwicklung zu ziehen sowie am gemeinschaftlichen Leben der Abteilung teilzuhaben,
 c)
 die Rahmenbedingungen an der Schule geeignet sind,
+
+2
+
+428.513
 d) * mit den verstärkten Massnahmen gemäss den §§ 5–7 eine angemessene Unterstützung gewährleistet ist,
 e) * die Schulleitung des Schulorts und der Schulpsychologische Dienst diese
 Schulungsform insgesamt positiv beurteilen.
-1
-
 § 4
 Zuständigkeit und Verfahren
 1
@@ -117,11 +114,7 @@ diese Aufgabe der Schulleitung übertragen. *
 Das Departement Bildung, Kultur und Sport teilt für verstärkte Massnahmen zugunsten von Kindern und Jugendlichen mit einer tiefgreifenden Entwicklungsstörung, mit einer schweren Störung des Sprechens und der Sprache oder mit einer
 erheblichen sozialen Beeinträchtigung pauschal Lektionen zu. Die Verteilung bemisst sich nach der Schülerzahl des jeweiligen Schulträgers, einer stufenbezogenen
 Lektionenpauschale sowie einem auf zwei Jahre befristeten Referenzwert als Ausgleich für die bisher bezogenen Lektionen.
-3
-
-428.513
 2
-
 Die Lektionenpauschale ergibt sich aus dem Verhältnis der im Schuljahr 2016/17
 insgesamt eingesetzten Lektionen für verstärkte Massnahmen zugunsten der in Absatz 1 erwähnten Schülerinnen und Schüler zur Gesamtschülerzahl. Sie beträgt
 0.046 Lektionen pro Schülerin und Schüler des Kindergartens, der Einschulungsklasse, der Primarschule und der Kleinklasse Primar beziehungsweise 0.03 Lektionen pro Schülerin und Schüler der Real- und Sekundarschule, der Kleinklasse und
@@ -132,7 +125,12 @@ Bedarf geltend gemacht werden können.
 4
 Es teilt für verstärkte Massnahmen zugunsten von Kindern und Jugendlichen mit
 einer gesundheitlichen, körperlichen, sensorischen oder erheblichen kognitiven Beeinträchtigung nach Bedarf zusätzliche Lektionen zu.
+
+3
+
+428.513
 5
+
 Anstelle von Förderunterricht mit schulischer Heilpädagogik können Assistenzpersonen zur Beaufsichtigung und zur Begleitung eingesetzt werden. Dabei entspricht
 der Wert einer Jahreslektion Förderunterricht 110 Arbeitsstunden einer Assistenzperson.
 § 5b * Übertragbarkeit von Ressourcen
@@ -158,25 +156,25 @@ Begleitung gemäss den §§ 27 und 35. *
 …*
 § 8*
 
-4
-
 …
 
-428.513
-§ 9*
-Bildungsziele und Beurteilung
+§ 9 * Bildungsziele und Beurteilung
+1
 Grundsätzlich gelten für Kinder und Jugendliche mit Behinderungen die Bildungsziele des Regelkindergartens beziehungsweise der Regelschule. Je nach Behinderung wird in einzelnen Fächern oder generell davon abgewichen und es werden von
 der Schule Bildungsziele festgelegt, die den individuellen Möglichkeiten und Perspektiven der Kinder und Jugendlichen angepasst sind. Gestützt darauf erfolgt an
 den ordentlichen Promotionsterminen eine individuelle Beurteilung gemäss den
 Regelungen der Verordnung über die Laufbahnentscheide an der Volksschule (Promotionsverordnung) vom 19. August 2009 1). *
-1
 
+1)
+
+4
+
+SAR 421.352
+
+428.513
 3. Sonderschulung
 3.1. Allgemeines
-§ 10 *
-
-…
-
+§ 10 * …
 § 11
 Sonderschulunterricht
 1
@@ -189,6 +187,7 @@ c)
 die Eltern in ihrer Betreuungsaufgabe fachlich unterstützt.
 § 12
 Therapeutische Angebote
+1
 Pädagogisch- und medizinisch-therapeutische Angebote ergänzen nach Bedarf
 Unterricht, Betreuung oder Pflege mit dem Ziel,
 a)
@@ -213,33 +212,27 @@ b)
 Physiotherapie und
 c)
 Psychotherapie.
-1
-
-1)
-
-SAR 421.352
-
-5
-
-428.513
 § 13
 Schülertransport
+1
 Für Schülerinnen und Schüler, die den Sonderkindergarten oder die Sonderschule
 nicht selbstständig zu Fuss, mit dem Fahrrad oder mit öffentlichen Verkehrsmitteln
 erreichen können, organisiert die Schule den Transport.
 2
 Die Sonderkindergärten und Sonderschulen übernehmen die notwendigen Transportkosten.
+
+5
+
+428.513
 3
+
 Notwendige Transportkosten meint die kostengünstigste Variante für Fahrten der
 Schülerinnen und Schüler mit öffentlichen Verkehrsmitteln vom Wohnort zur Schule und umgekehrt an Schultagen beziehungsweise am Anfang und am Ende der
-Schulwoche bei stationärer Sonderschulung. Ist der Transport mit öffentlichen Verkehrsmitteln oder mit dem Sammeltransport der Schule im Einzelfall nicht zumutbar, werden für die Verwendung eines privaten Transportmittels pro Kilometer
-45 Rappen (Personenwagen) beziehungsweise 18 Rappen (Motorrad) oder die Auslagen für Taxifahrten vergütet. *
+Schulwoche bei stationärer Sonderschulung. Ist der Transport mit öffentlichen Verkehrsmitteln oder mit dem Sammeltransport der Schule im Einzelfall nicht zumutbar, werden für die Verwendung eines privaten Transportmittels pro Kilometer 70 Rappen (Personenwagen) oder die Auslagen für Taxifahrten vergütet. *
 4
 Können sich die Schule und die gesetzliche Vertretung der Schülerin oder des
 Schülers über die Modalitäten des Transports und den Kostenersatz nicht einigen,
 entscheidet darüber das Departement Bildung, Kultur und Sport. *
-1
-
 § 14
 Verpflegung und Betreuung über Mittag
 1
@@ -248,6 +241,7 @@ Die Tagessonderkindergärten und Tagessonderschulen organisieren für ihre Schü
 3.2. Zuweisung
 § 15
 Voraussetzungen
+1
 Die Zuweisung in einen Sonderkindergarten oder in eine Sonderschule setzt voraus, dass
 a) * die Voraussetzungen gemäss § 3 geprüft und als nicht erfüllt beurteilt wurden,
 b) * beim Kind oder Jugendlichen ein Bedarf nach Sonderschulung ausgewiesen
@@ -259,35 +253,33 @@ e)
 im Falle einer ausserkantonalen Platzierung die Bewilligung des Departements Bildung, Kultur und Sport gemäss Betreuungsgesetzgebung vorliegt.
 2
 …*
-1
-
 § 16
 Zuständigkeit
 1
 Die Schulpflege am Aufenthaltsort des Kinds oder Jugendlichen entscheidet über
 die Zuweisung in einen Tagessonderkindergarten oder in eine Tagessonderschule.
-6
-
-428.513
 2
-
 Die Schulpflege am zivilrechtlichen Wohnsitz des Kinds oder Jugendlichen entscheidet mit dem Einverständnis der Inhaber der elterlichen Sorge über die Zuweisung in einen stationären Sonderkindergarten oder in eine stationäre Sonderschule.
 Unterbringungen gegen den Willen der Inhaber der elterlichen Sorge erfolgen nach
 den Bestimmungen des Kindsschutzrechts durch die Kindes- und Erwachsenenschutzbehörde. *
+
+6
+
+428.513
 3
+
 Bei ausserkantonalen Platzierungen ist die zuweisende Behörde zuständig für das
 rechtzeitige Einholen der erforderlichen Bewilligung des Departements Bildung,
 Kultur und Sport. *
 4
 Bei Platzierungen in Sonderkindergärten und Sonderschulen, die ohne Zustimmung der zuständigen Schulpflege erfolgen, entfällt jede Leistungspflicht von Kanton und Gemeinden.
 § 17 * Abklärungen
+1
 Der Schulpsychologische Dienst führt die notwendigen Abklärungen durch, ermittelt den Bildungs- und Förderbedarf des Kinds oder Jugendlichen mittels standardisiertem Abklärungsverfahren, erstellt einen Fachbericht und gibt eine Empfehlung
 zur künftigen Schulung ab. Abklärungen anderer Fachstellen und Fachpersonen
 können mitberücksichtigt werden. *
 2
 …*
-1
-
 § 18
 Therapeutische Angebote
 1
@@ -298,6 +290,7 @@ Medizinische Therapien müssen ärztlich verordnet werden.
 3.3. Bildungsziele und Schulbetrieb
 § 19
 Bildungsziele und Beurteilung
+1
 Grundsätzlich gelten für die Schülerinnen und Schüler des Sonderkindergartens
 und der Sonderschule die Bildungsziele des Regelkindergartens beziehungsweise
 der Regelschule. Je nach Behinderung wird in einzelnen Fächern oder generell davon abgewichen und es werden von der Schule Bildungsziele festgelegt, die den
@@ -305,23 +298,21 @@ individuellen Möglichkeiten und Perspektiven der Schülerinnen und Schüler ang
 individuelle Beurteilung gemäss den Regelungen der Promotionsverordnung. *
 2
 …*
-1
-
-7
-
-428.513
 § 20
 Unterrichtspensum und -zeiten
+1
 Die Pflichtlektionen für Schülerinnen und Schüler des Regelkindergartens und der
 Regelklasse gelten für die gleichaltrigen Schülerinnen und Schüler des Sonderkindergartens und der Sonderschule als Richtzahl.
 2
 Bezüglich Stundenplangestaltung, Unterrichtszeiten und Lektionsdauer gelten
 grundsätzlich die entsprechenden Bestimmungen zur Regelschule. Lektionsdauer
 und Lektionsinhalte können den Bedürfnissen der Schülerinnen und Schüler angepasst werden, wobei das wöchentliche Unterrichtspensum einzuhalten ist. *
-3
-Die Therapien im Rahmen der Sonderschulung finden während der Unterrichtszeiten statt.
-1
+7
 
+428.513
+3
+
+Die Therapien im Rahmen der Sonderschulung finden während der Unterrichtszeiten statt.
 § 21
 Reduktion des Unterrichtspensums
 1
@@ -349,6 +340,7 @@ fachliche Beratung und Anleitung der Eltern.
 Die Logopädie dauert in der Regel längstens bis zum Eintritt in den Kindergarten.
 § 23
 Heilpädagogische Früherziehung
+1
 Heilpädagogische Früherziehung für Säuglinge und Kleinkinder mit Behinderungen, Verhaltensauffälligkeiten oder Beeinträchtigungen in der Gesamtentwicklung
 umfasst im familiären Kontext *
 a)
@@ -357,27 +349,26 @@ b)
 heilpädagogische Förderung,
 c)
 fachliche Beratung und Anleitung der Eltern.
-1
-
-8
-
-428.513
 2
-
 Die heilpädagogische Früherziehung endet spätestens zwei Jahre nach der Einschulung. *
 § 24
-Sozialberatung für Eltern mit behinderten Säuglingen und Kleinkindern
+Sozialberatung für Eltern mit behinderten Kindern und Jugendlichen *
 1
-Sozialberatung für Eltern mit Säuglingen und Kleinkindern, die behindert oder in
-ihrer Gesamtentwicklung beeinträchtigt sind, umfasst
+Sozialberatung für Eltern mit Kindern und Jugendlichen, die behindert oder in
+ihrer Gesamtentwicklung beeinträchtigt sind, umfasst *
 a)
 Vermittlung von geeigneten Unterstützungsangeboten,
 b)
 behinderungs- und entwicklungsspezifische Beratung,
 c)
 Familienberatung.
+8
+
+428.513
 2
-Die Sozialberatung endet in der Regel mit dem Eintritt in den Kindergarten.
+
+…*
+
 § 25
 Psychomotorik-Therapie
 1
@@ -395,6 +386,7 @@ Die Psychomotorik-Therapie beginnt in der Regel frühestens mit dem Eintritt in
 den Kindergarten und endet spätestens mit dem Austritt aus der Volksschule.
 § 26
 Sprachheilunterricht
+1
 Sprachheilunterricht für Kinder und Jugendliche mit einer Störung des Sprechens
 und der Sprache umfasst *
 a)
@@ -405,8 +397,6 @@ fachliche Beratung und Anleitung der Lehrpersonen und der Eltern.
 2
 Der Sprachheilunterricht beginnt frühestens mit dem Eintritt in den Kindergarten
 und endet in der Regel spätestens mit dem Austritt aus der Volksschule. *
-1
-
 § 27
 Behinderungsspezifische Beratung und Begleitung
 1
@@ -420,9 +410,6 @@ c)
 fachliche Beratung und Anleitung der Lehrpersonen und der Eltern,
 d) * Betreuung während des Unterrichts.
 
-9
-
-428.513
 4.2. Aufnahme, Zuweisung und Durchführung
 § 28
 
@@ -431,7 +418,11 @@ Logopädie für Säuglinge und Kleinkinder, heilpädagogische Früherziehung
 Die Leitung der Durchführungsstelle von Logopädie für Säuglinge und Kleinkinder beziehungsweise die Leitung des heilpädagogischen Früherziehungsdiensts entscheidet mit dem Einverständnis der Inhaber der elterlichen Sorge über die Aufnahme der Säuglinge und Kleinkinder zur Erfassung, Abklärung, Förderung und Therapie.
 2
 Logopädische Therapie bei schweren Ess- und Trinkstörungen und heilpädagogische Förderung setzen eine fachärztliche Untersuchung voraus. *
+9
+
+428.513
 3
+
 Die Leitung entscheidet nach fachlichen Kriterien über den wirkungsvollsten Einsatz der vorhandenen Ressourcen.
 4
 Für Massnahmen eines vom Kanton nicht anerkannten Früherziehungsdiensts oder
@@ -466,9 +457,6 @@ Dienst. *
 Für Abklärungen, die nicht von einer zuständigen Sprachheilfachperson der Gemeinde beziehungsweise vom Schulpsychologischen Dienst durchgeführt wurden,
 entfällt jede Leistungspflicht von Kanton und Gemeinden. Das Gleiche gilt für
 Sprachtherapien, die nicht von der zuständigen Schulpflege angeordnet wurden.
-10
-
-428.513
 § 31
 Durchführung des Sprachheilunterrichts
 1
@@ -480,8 +468,11 @@ Räumlichkeiten zur Verfügung.
 1
 …*
 
+10
+
 Reihenuntersuchungen
 
+428.513
 § 33
 Pensenpool für den Sprachheilunterricht
 1
@@ -498,10 +489,9 @@ Die Schulpflege beziehungsweise das zuständige Organ des Sprachheilverbands
 entscheidet in Rücksprache mit den Sprachheilfachpersonen über den wirkungsvollsten Einsatz der vorhandenen Ressourcen.
 § 34
 Berichterstattung zum Sprachheilunterricht
+1
 Schulpflegen und Sprachheilverbände erstatten dem Departement Bildung, Kultur
 und Sport nach dessen Vorgaben Bericht zum Sprachheilunterricht.
-1
-
 § 35
 Behinderungsspezifische Beratung und Begleitung
 1
@@ -517,12 +507,7 @@ Transportkosten
 1
 Beim Sprachheilunterricht werden die notwendigen Transportkosten im Sinne von
 § 53 Abs. 4 lit. c des Schulgesetzes von den Gemeinden ab dem Kindergarten übernommen.
-
-11
-
-428.513
 1bis
-
 Bei heilpädagogischer Früherziehung sowie bei Logopädie für Säuglinge und
 Kleinkinder, die in den Räumlichkeiten des Früherziehungsdiensts beziehungsweise
 der Durchführungsstelle von Logopädie für Säuglinge und Kleinkinder stattfinden,
@@ -533,14 +518,17 @@ festgelegt. Kommt keine Einigung zustande, erlässt das Departement eine Verfüg
 2
 Bei den übrigen besonderen Förder- und Stützmassnahmen tragen die Eltern allfällige Transportkosten.
 
+11
+
+428.513
 5. Private Schulung
 § 37
 Nachweis des genügenden Unterrichts
 1
 Bei privater Schulung schulpflichtiger Kinder und Jugendlicher mit Behinderungen
-im Sinne von § 2a wird der Nachweis des genügenden Unterrichts gemäss § 58 Abs.
-3 des Schulgesetzes von den Eltern gegenüber der zuständigen Schulpflege erbracht,
-wenn *
+im Sinne von § 2a wird der Nachweis des genügenden Unterrichts gemäss § 58
+Abs. 3 des Schulgesetzes von den Eltern gegenüber der zuständigen Schulpflege
+erbracht, wenn *
 a)
 die Bildungsziele behinderungsspezifisch jenen der Sonderschulen entsprechen,
 b)
@@ -562,43 +550,23 @@ Eltern die Unterzeichnung einer schriftlichen Vereinbarung verlangen, worin die
 einzelnen Modalitäten der privaten Schulung festgelegt sind. *
 
 6. … *
-§ 38 *
+§ 38 * …
+§ 39 * …
+§ 40 * …
+§ 41 * …
+§ 42 * …
+
 12
 
-…
-
 428.513
-§ 39 *
-
-…
-
-§ 40 *
-
-…
-
-§ 41 *
-
-…
-
-§ 42 *
-
-…
-
-§ 43 *
-
-…
+§ 43 * …
 
 7. Übergangs- und Schlussbestimmungen
 § 44
 Aufhebung bisherigen Rechts
-Die Verordnung über die Sonderschulung vom 2. Mai 1988 1) ist aufgehoben.
-
 1
-
-§ 45 *
-
-…
-
+Die Verordnung über die Sonderschulung vom 2. Mai 1988 1) ist aufgehoben.
+§ 45 * …
 § 47
 Publikation und Inkrafttreten
 1
@@ -1010,6 +978,8 @@ Beschluss
 25.10.2017
 25.10.2017
 25.10.2017
+07.11.2018
+07.11.2018
 
 Inkrafttreten
 01.08.2011
@@ -1077,6 +1047,8 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2018
+01.01.2019
+01.01.2019
 
 Element
 § 38 Abs. 4
@@ -1144,6 +1116,8 @@ Titel 2.
 § 35 Abs. 1
 § 35 Abs. 2
 § 35 Abs. 3
+§ 13 Abs. 3
+§ 24
 
 Änderung
 geändert
@@ -1211,6 +1185,8 @@ aufgehoben
 geändert
 geändert
 aufgehoben
+geändert
+Titel geändert
 
 AGS Fundstelle
 AGS 2011/3-22
@@ -1278,8 +1254,33 @@ AGS 2018/4-3
 AGS 2018/4-3
 AGS 2018/4-3
 AGS 2018/4-3
+AGS 2018/7-19
+AGS 2018/7-19
 
 15
+
+428.513
+Beschluss
+07.11.2018
+07.11.2018
+
+16
+
+Inkrafttreten
+01.01.2019
+01.01.2019
+
+Element
+§ 24 Abs. 1
+§ 24 Abs. 2
+
+Änderung
+geändert
+aufgehoben
+
+AGS Fundstelle
+AGS 2018/7-19
+AGS 2018/7-19
 
 428.513
 
@@ -1347,8 +1348,6 @@ Titel 2.
 § 8 Abs. 4
 §9
 § 9 Abs. 1
-
-16
 
 Beschluss
 25.10.2017
@@ -1606,10 +1605,13 @@ AGS 2007 S. 475
 AGS 2010 S. 55
 AGS 2011/3-22
 
+17
+
 428.513
 Element
 § 9 Abs. 1
 § 10
+§ 13 Abs. 3
 § 13 Abs. 3
 § 13 Abs. 4
 § 15 Abs. 1, lit. a)
@@ -1631,6 +1633,9 @@ Element
 § 23 Abs. 1
 § 23 Abs. 2
 § 23 Abs. 2
+§ 24
+§ 24 Abs. 1
+§ 24 Abs. 2
 § 26 Abs. 1
 § 26 Abs. 1, lit. b)
 § 26 Abs. 2
@@ -1671,13 +1676,14 @@ Titel 6.
 § 40
 § 41
 § 42
-§ 43
-§ 45
+
+18
 
 Beschluss
 25.10.2017
 27.04.2011
 07.11.2007
+07.11.2018
 07.11.2007
 25.10.2017
 27.04.2011
@@ -1698,6 +1704,9 @@ Beschluss
 07.11.2007
 07.11.2007
 27.06.2012
+07.11.2018
+07.11.2018
+07.11.2018
 27.04.2011
 25.10.2017
 27.04.2011
@@ -1738,13 +1747,12 @@ Beschluss
 27.06.2012
 27.06.2012
 27.06.2012
-27.06.2012
-27.04.2011
 
 Inkrafttreten
 01.08.2018
 01.08.2011
 01.01.2008
+01.01.2019
 01.01.2008
 01.08.2018
 01.08.2011
@@ -1765,6 +1773,9 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.08.2013
+01.01.2019
+01.01.2019
+01.01.2019
 01.08.2011
 01.08.2018
 01.08.2012
@@ -1805,13 +1816,12 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
-01.08.2013
-01.08.2011
 
 Änderung
 geändert
 aufgehoben
 eingefügt
+geändert
 eingefügt
 geändert
 geändert
@@ -1832,6 +1842,9 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
+geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1868,8 +1881,6 @@ aufgehoben
 aufgehoben
 geändert
 geändert
-aufgehoben
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1879,6 +1890,7 @@ AGS Fundstelle
 AGS 2018/4-3
 AGS 2011/3-22
 AGS 2007 S. 475
+AGS 2018/7-19
 AGS 2007 S. 475
 AGS 2018/4-3
 AGS 2011/3-22
@@ -1899,6 +1911,9 @@ AGS 2011/3-22
 AGS 2007 S. 475
 AGS 2007 S. 475
 AGS 2012/7-16
+AGS 2018/7-19
+AGS 2018/7-19
+AGS 2018/7-19
 AGS 2011/3-22
 AGS 2018/4-3
 AGS 2011/3-22
@@ -1939,7 +1954,26 @@ AGS 2012/7-16
 AGS 2012/7-16
 AGS 2012/7-16
 AGS 2012/7-16
+
+428.513
+Element
+§ 43
+§ 45
+
+Beschluss
+27.06.2012
+27.04.2011
+
+Inkrafttreten
+01.08.2013
+01.08.2011
+
+Änderung
+aufgehoben
+aufgehoben
+
+AGS Fundstelle
 AGS 2012/7-16
 AGS 2011/3-22
 
-17
+19
