@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "172.311"
 title: "Quellensteuerverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/81890/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/81897/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16614"
 format: "pdf"
 ---
@@ -19,8 +19,8 @@ Quellensteuerverordnung (KQStV)
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf §§ 122 Abs. 2, 125 Abs. 1, 132 Abs. 3, 160, 187 Abs. 1, 188,
 199 Abs. 3, 200 Abs. 2 und 231 des Steuergesetzes vom 9. Februar 2000
-(StG) 2 sowie Art. 139 Abs. 2 des Bundesgesetzes über die direkte Bundessteuer
-vom 14. Dezember 1990 (DBG), 3
+(StG)2 sowie Art. 139 Abs. 2 des Bundesgesetzes über die direkte Bundessteuer
+vom 14. Dezember 1990 (DBG),3
 
 beschliesst:
 I. Allgemeine Bestimmungen
@@ -32,7 +32,7 @@ Diese Verordnung enthält die Ausführungsbestimmungen für die Besteuerung
 an der Quelle.
 2
 Soweit sich aus dieser Verordnung nichts anderes ergibt, gelten die bundessteuerlichen Bestimmungen über das vereinfachte Abrechnungsverfahren nach
-dem Bundesgesetz gegen die Schwarzarbeit vom 17. Juni 2005 (BGSA) 5 sinngemäss auch für die kantonalen Steuern.
+dem Bundesgesetz gegen die Schwarzarbeit vom 17. Juni 2005 (BGSA)5 sinngemäss auch für die kantonalen Steuern.
 1
 
 §26
@@ -64,7 +64,7 @@ und verwitwete Personen, die nicht mit Kindern oder unterstützungsbedürftigen 
 
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2019
 
 1
 
@@ -73,7 +73,7 @@ b) Tarif B für in rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatten
 bei welchen nur ein Ehegatte erwerbstätig ist;
 c) Tarif C für in rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatten,
 bei welchen beide Ehegatten erwerbstätig sind;
-d) Tarif D für Personen, die im Sinne von § 89 Abs. 2 StG 2 eine Nebenerwerbstätigkeit ausüben oder Ersatzeinkünfte von Versicherungseinrichtungen erhalten;
+d) Tarif D für Personen, die im Sinne von § 89 Abs. 2 StG8 eine Nebenerwerbstätigkeit ausüben oder Ersatzeinkünfte von Versicherungseinrichtungen erhalten;
 e) Tarif E für Personen, die im vereinfachten Abrechnungsverfahren gemäss
 § 39a StG besteuert werden;
 f) Tarif H für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
@@ -82,7 +82,7 @@ Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur
 Hauptsache bestreiten;
 g) Tarif L für Grenzgänger nach dem Abkommen vom 11. August 1971 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik
 Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiete der
-Steuern vom Einkommen und vom Vermögen (DBA-D) 3, welche die Voraussetzungen für den Tarif A erfüllen;
+Steuern vom Einkommen und vom Vermögen (DBA-D)9, welche die Voraussetzungen für den Tarif A erfüllen;
 h) Tarif M für Grenzgänger nach dem DBA-D, welche die Voraussetzungen für
 den Tarif B erfüllen;
 i) Tarif N für Grenzgänger nach dem DBA-D, welche die Voraussetzungen für
@@ -93,7 +93,7 @@ k) Tarif P für Grenzgänger nach dem DBA-D, welche die Voraussetzungen für
 den Tarif H erfüllen.
 2
 Für den Steuerabzug massgebend sind die Verhältnisse im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung.
-§ 4a 8
+§ 4a 10
 
 b) Härtefälle
 
@@ -106,7 +106,7 @@ Werden Unterhaltsbeiträge bei der Anwendung der Tarife nach Abs. 1 berücksicht
 Personen mit diesen Tarifen von Amtes wegen nachberechnet.
 1
 
-§59
+§ 5 11
 
 b) Ersatzeinkünfte
 
@@ -169,12 +169,6 @@ c) Vergütungen aus dem Ausland
 Der Quellensteuer unterworfene Personen werden für Vergütungen, die sie von
 einem Leistungsschuldner im Ausland erhalten und die nicht von einer Betriebsstätte oder festen Einrichtung in der Schweiz getragen werden, im ordentlichen
 Verfahren veranlagt.
-
-SRSZ 1.1.2015
-
-3
-
-172.311
 III. Natürliche und juristische Personen ohne steuerrechtlichen Wohnsitz oder
 Aufenthalt in der Schweiz
 § 10
@@ -182,7 +176,12 @@ Aufenthalt in der Schweiz
 1. Steuerbare Leistungen
 
 Zur Bestimmung der steuerbaren Leistung findet § 3 sinngemäss Anwendung.
-§ 11 10
+SRSZ 1.2.2019
+
+3
+
+172.311
+§ 11 12
 
 2. Arbeitnehmer nach § 94 StG
 
@@ -198,13 +197,12 @@ Ist bei Gruppen der Anteil des einzelnen Mitgliedes nicht bekannt oder schwer
 zu ermitteln, wird für die Satzbestimmung das durchschnittliche Tageseinkommen pro Kopf berechnet.
 1
 
-§ 13 11
+§ 13 13
 
 4. Bezugsgrenze
 
 Ein Steuerabzug an der Quelle entfällt, wenn die steuerbaren Bruttoeinkünfte
 die für die direkte Bundessteuer festgelegte Limite nicht erreichen. Für Kapitalleistungen aus Vorsorge beträgt die Limite zweitausend Franken.
-
 IV. Organisation und Verfahren
 § 14
 
@@ -225,15 +223,16 @@ b) Einheitliches Verfahrensrecht (Art. 139 Abs. 2 DBG)
 
 Beruht der streitige Quellensteuerabzug sowohl auf Bundesrecht wie auf kantonalem Recht, richtet sich das Verfahren auch hinsichtlich der direkten Bundessteuer nach den für die Anfechtung und Überprüfung einer Verfügung über
 kantonalrechtliche Quellensteuern massgebenden kantonalen Verfahrensvorschriften.
-4
-
-172.311
-§ 17 12
+§ 17 14
 
 3. Mitwirkung anderer Behörden
 
 Die Gemeinden, die kantonale Fremdenpolizei und das kantonale Amt für Industrie, Gewerbe und Arbeit sind verpflichtet, der kantonalen Steuerverwaltung
 nach deren Weisung kostenlos quellensteuerrelevante Sachverhalte zu melden.
+
+4
+
+172.311
 § 18
 
 4. Pflichten der Schuldner der steuerbaren Leistungen
@@ -247,7 +246,7 @@ c) den Steuerabzug auch dann vorzunehmen, wenn die steuerpflichtige Person
 in einem anderen Kanton der Besteuerung unterliegt;
 d) steuerpflichtige Personen, die der nachträglichen Veranlagung gemäss § 93
 Abs. 2 StG unterliegen, der kantonalen Steuerverwaltung alljährlich unaufgefordert mit den nötigen Angaben zu melden.
-§ 19 13
+§ 19 15
 
 b) Abrechnungsperiode
 
@@ -274,30 +273,30 @@ im Wohnsitzstaat steuerbar sind.
 Renten aus Einrichtungen der beruflichen Vorsorge und aus anerkannten
 Formen der gebundenen Selbstvorsorge sind nur dann um die Quellensteuer zu
 kürzen, wenn nicht ein Doppelbesteuerungsabkommen das Recht zur Besteuerung dem Wohnsitzstaat zuweist. Kommt die Besteuerungsbefugnis dem ausländischen Wohnsitzstaat zu, kann der Steuerabzug unterbleiben, wenn und
-1
-
-SRSZ 1.1.2015
-
-5
-
-172.311
 solange der Wohnsitz in diesem Staat vom Empfänger der steuerbaren Leistung
 nachgewiesen wird.
 3
 Im Übrigen sind die Schuldner der steuerbaren Leistungen nach den §§ 95 bis
 97 StG zur ungekürzten Auszahlung oder Gutschrift ermächtigt, wenn ein Doppelbesteuerungsabkommen die steuerpflichtige Person von einer Besteuerung im
 Kanton befreit.
-§ 20a 14
+1
+
+SRSZ 1.2.2019
+
+5
+
+172.311
+§ 20a 16
 
 d) Meldepflicht der Arbeitgeber
 
+1
 Arbeitgeber haben die Beschäftigung von Personen, die nach §§ 87 oder 94
 StG quellensteuerpflichtig sind, der kantonalen Steuerverwaltung innert acht
 Tagen ab Stellenantritt auf dem hierfür vorgesehenen Formular zu melden.
 2
 Arbeitgeber, welche elektronisch über den hierzu zur Verfügung gestellten
 Kanal abrechnen, können diese Meldung mittels monatlicher Abrechnung vornehmen.
-1
 
 § 21
 
@@ -305,7 +304,7 @@ Kanal abrechnen, können diese Meldung mittels monatlicher Abrechnung vornehmen.
 a) Fälligkeit
 
 Die an der Quelle zu erhebende Steuer ist im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung fällig.
-§ 22 15
+§ 22 17
 
 b) Abrechnungs- und Zahlungsfristen
 
@@ -319,7 +318,7 @@ Die kantonale Steuerverwaltung ist ermächtigt, abweichende Vereinbarungen
 zu treffen.
 1
 
-§ 23 16
+§ 23 18
 
 c) Zinsen
 
@@ -340,18 +339,18 @@ d) Rückerstattung
 Das Verfahren betreffend Rückerstattungsgesuche, insbesondere hinsichtlich
 Kirchensteuer und individueller Abzüge, richtet sich nach § 157 StG. Eine Verfügung ergeht nur, wenn der Abzug umstritten ist.
 2
-Weist ein Doppelbesteuerungsabkommen das Besteuerungsrecht an einer Kapitalleistung aus einer Einrichtung der beruflichen Vorsorge oder aus einer aner1
-
-6
-
-172.311
-kannten Form der gebundenen Selbstvorsorge dem Wohnsitzstaat zu, wird die
+Weist ein Doppelbesteuerungsabkommen das Besteuerungsrecht an einer Kapitalleistung aus einer Einrichtung der beruflichen Vorsorge oder aus einer anerkannten Form der gebundenen Selbstvorsorge dem Wohnsitzstaat zu, wird die
 Steuer der steuerpflichtigen Person zinslos zurückerstattet, wenn sie innerhalb
 von drei Jahren seit deren Fälligkeit einen entsprechenden Antrag stellt und dem
 Antrag eine Bestätigung der zuständigen Steuerbehörde des anspruchsberechtigten Vertragsstaates beilegt, wonach diese von der Kapitalleistung Kenntnis
 hat.
 3
 Bei verspäteten Gesuchen gilt das Antragsrecht als verwirkt.
+1
+
+6
+
+172.311
 § 25
 
 6. Erlass
@@ -363,12 +362,12 @@ Erlassgesuche im Sinne von § 194 StG können nur die steuerpflichtigen Personen
 
 Die Bestimmungen der Steuerbezugsverordnung vom 19. Dezember 2000 über
 Vollstreckungsverfahren und Steuersicherung gelten sinngemäss.
-§ 27 17
+§ 27 19
 
 8. Bezugsprovision
 
 1
-Die Schuldner der steuerbaren Leistungen erhalten für ihre Mitwirkung Bezugsprovisionen in der Höhe von 3 Prozent des Steuerbetrags. Die kantonale
+Die Schuldner der steuerbaren Leistungen erhalten für ihre Mitwirkung Bezugsprovisionen in der Höhe von 2 Prozent des Steuerbetrags. Die kantonale
 Steuerverwaltung regelt die Modalitäten.
 2
 Verletzen die Schuldner der steuerbaren Leistungen ihre Verfahrenspflichten,
@@ -398,21 +397,22 @@ V. Schlussbestimmungen
 1. Übergangsbestimmung
 
 Der Besteuerung nach den Vorschriften dieser Verordnung sind alle nach dem
-31. Dezember 2000 ausbezahlten, überwiesenen, gutgeschriebenen oder verSRSZ 1.1.2015
-
-7
-
-172.311
-rechneten Leistungen unterworfen. Zuvor angefallene Leistungen werden nach
+31. Dezember 2000 ausbezahlten, überwiesenen, gutgeschriebenen oder verrechneten Leistungen unterworfen. Zuvor angefallene Leistungen werden nach
 bisherigem Recht besteuert.
-§ 29a 18
+§ 29a 20
 
 1a. Übergangsbestimmung zur Änderung vom 10. Dezember
 2013
 
 Für die Anwendung der geänderten Bestimmungen gilt das Übergangsrecht von
 § 29 analog mit Stichtag 31. Dezember 2013.
-§ 29b 19
+
+SRSZ 1.2.2019
+
+7
+
+172.311
+§ 29b 21
 
 1b. Übergangsbestimmung zur Änderung vom 21. Oktober 2014
 
@@ -422,7 +422,7 @@ Für die Anwendung der geänderten Bestimmungen gilt das Übergangsrecht von
 
 2. In-Kraft-Treten und Aufhebung bisherigen Rechts
 
-Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft 20 und ersetzt die Verordnung über die Quellensteuer vom 20. Dezember 1994. 21
+Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft22 und ersetzt die Verordnung über die Quellensteuer vom 20. Dezember 1994.23
 § 31
 
 3. Veröffentlichung
@@ -431,8 +431,9 @@ Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 1
 
-GS 20-56 mit Änderungen vom 4. Juni 2002 (GS 20-213), vom 19. Dezember 2006 (GS 21108), vom 15. Dezember 2009 (GS 22-85b), vom 10. Dezember 2013 (GS 23-95) und vom 21.
-Oktober 2014 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 24-19c).
+GS 20-56 mit Änderungen vom 4. Juni 2002 (GS 20-213), vom 19. Dezember 2006 (GS 21108), vom 15. Dezember 2009 (GS 22-85b), vom 10. Dezember 2013 (GS 23-95), vom 21.
+Oktober 2014 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 24-19c)
+und vom 27. November 2018 (GS 25-34).
 2
 SRSZ 172.200.
 3
@@ -445,49 +446,43 @@ SR 822.41.
 Überschrift und Absatz in der Fassung vom 21. Oktober 2014.
 7
 Abs. 1 und 2 in der Fassung vom und Abs. 3 aufgehoben am 10. Dezember 2013.
-2
-SRSZ 172.200.
-3
-SR 0.672.913.62.
 8
-Neu eingefügt am 10. Dezember 2013.
+SRSZ 172.200.
 9
-Überschrift in der Fassung vom 10. Dezember 2013.
+SR 0.672.913.62.
 10
-Fassung vom 21. Oktober 2014.
+Neu eingefügt am 10. Dezember 2013.
 11
-Fassung vom 19. Dezember 2006.
+Überschrift in der Fassung vom 10. Dezember 2013.
 12
-Fassung vom 19. Dezember 2006.
+Fassung vom 21. Oktober 2014.
 13
-Abs. 1 Bst. a und d in der Fassung vom 10. Dezember 2013.
+Fassung vom 19. Dezember 2006.
 14
-Abs. 2 in der Fassung vom 10 Dezember 2013; Abs. 1 in der Fassung vom 21. Oktober 2014.
+Fassung vom 19. Dezember 2006.
 15
+Abs. 1 Bst. a und d in der Fassung vom 10. Dezember 2013.
+16
+Abs. 2 in der Fassung vom 10 Dezember 2013; Abs. 1 in der Fassung vom 21. Oktober 2014.
+17
 Abs. 1 in der Fassung vom 19. Dezember 2006; Abs. 2 und 3 in der Fassung vom und Abs. 1a
 aufgehoben am 10. Dezember 2013.
-16
-Abs. 1 in der Fassung vom 19. Dezember 2006.
-17
-Abs. 3 neu eingefügt am 15. Dezember 2009; Abs. 1 und 2 in der Fassung vom 21. Oktober
-2014.
-
-8
-
-172.311
 18
-
-Neu eingefügt am 10. Dezember 2013.
-Neu eingefügt am 21. Oktober 2014.
+Abs. 1 in der Fassung vom 19. Dezember 2006.
+19
+Abs. 3 neu eingefügt am 15. Dezember 2009; Abs. 2 in der Fassung vom 21. Oktober 2014;
+Abs. 1 in der Fassung vom 27. November 2018.
 20
+Neu eingefügt am 10. Dezember 2013.
+21
+Neu eingefügt am 21. Oktober 2014.
+22
 Abl 2001 348; Änderungen vom 4. Juni 2002 am 1. Juni 2002 (Abl 2002 957), vom 19.
 Dezember 2006 am 1. Januar 2007 (Abl 2006 2297), vom 15. Dezember 2009 am 1. Januar
-2010 (Abl 2009 2933), vom 10. Dezember 2013 am 1. Januar 2014 (Abl 2013 2979) und vom
-21. Oktober 2014 am 1. Januar 2015 (Abl 2014 2452) in Kraft getreten.
-21
+2010 (Abl 2009 2933), vom 10. Dezember 2013 am 1. Januar 2014 (Abl 2013 2979), vom 21.
+Oktober 2014 am 1. Januar 2015 (Abl 2014 2452) und 27. November 2018 am 1. Januar 2019
+(Abl 2018 2706) in Kraft getreten.
+23
 GS 18-523.
-19
 
-SRSZ 1.1.2015
-
-9
+8
