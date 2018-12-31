@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "173.1"
 title: "Bezirksverwaltungsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/128003/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/128005/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22831"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ Verfügung.
 § 8. Die Bezirksbehörden erstatten den vorgesetzten Behörden Berichterstattung
 jährlich Bericht über ihre Tätigkeit.
 
-1. 1. 18 - 99
+1. 1. 19 - 103
 
 1
 
@@ -135,18 +135,32 @@ ABl 2011, 1119). In Kraft seit 1. Juli 2014.
 17 Die Gemeinde Kyburg wurde nach dem Zusammenschluss mit der Gemeinde
 Illnau-Effretikon auf 1. Januar 2016 aus der Liste entfernt.
 18 Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
-19 Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
-20 Die Gemeinde Hirzel wurde nach dem Zusammenschluss mit der Gemeinde
-Horgen auf 1. Januar 2018 aus der Liste entfernt.
 2
 
-1. 1. 18 - 99
+1. 1. 19 - 103
 
 3
 
 173.1
 
+19
+
 Bezirksverwaltungsgesetz (BezVG)
+
+Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
+20 Die Gemeinde Hirzel wurde nach dem Zusammenschluss mit der Gemeinde
+Horgen auf 1. Januar 2018 aus der Liste entfernt.
+21 Die Gemeinden Oberstammheim, Unterstammheim und Waltalingen wurden
+nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar
+2019 aus der Liste entfernt.
+22 Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss
+mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
+
+4
+
+Bezirksverwaltungsgesetz (BezVG)
+
+173.1
 
 Anhang
 
@@ -157,9 +171,8 @@ Bezirk Affoltern: Hauptort Affoltern a. A. Zugehörige Gemeinden:
 Aeugst a. A., Affoltern a. A., Bonstetten, Hausen a. A., Hedingen,
 Kappel a. A., Knonau, Maschwanden, Mettmenstetten, Obfelden,
 Ottenbach, Rifferswil, Stallikon und Wettswil a. A.
-Bezirk Horgen:20 Hauptort Horgen. Zugehörige Gemeinden: Adliswil,
-Horgen, Hütten, Kilchberg, Langnau a. A., Oberrieden, Richterswil,
-Rüschlikon, Schönenberg, Thalwil und Wädenswil.
+Bezirk Horgen:20, 22 Hauptort Horgen. Zugehörige Gemeinden: Adliswil,
+Horgen, Kilchberg, Langnau a. A., Oberrieden, Richterswil, Rüschlikon, Thalwil und Wädenswil.
 Bezirk Meilen: Hauptort Meilen. Zugehörige Gemeinden: Erlenbach,
 Herrliberg, Hombrechtikon, Küsnacht, Männedorf, Meilen, Oetwil a. S.,
 Stäfa, Uetikon a. S., Zollikon und Zumikon.
@@ -174,18 +187,17 @@ Bezirk Winterthur:14, 19 Hauptort Winterthur. Zugehörige Gemeinden:
 Altikon, Brütten, Dägerlen, Dättlikon, Dinhard, Elgg, Ellikon a. d. Th.,
 Elsau, Hagenbuch, Hettlingen, Neftenbach, Pfungen, Rickenbach,
 Schlatt, Seuzach, Turbenthal, Wiesendangen, Winterthur und Zell.
-Bezirk Andelfingen: Hauptort Andelfingen. Zugehörige Gemeinden:
-Adlikon, Andelfingen, Benken, Berg a. I., Buch a. I., Dachsen, Dorf,
-Feuerthalen, Flaach, Flurlingen, Henggart, Humlikon, Kleinandelfingen,
-Laufen-Uhwiesen, Marthalen, Oberstammheim, Ossingen, Rheinau,
-Thalheim a. d. Th., Trüllikon, Truttikon, Unterstammheim, Volken und
-Waltalingen.
+Bezirk Andelfingen:21 Hauptort Andelfingen. Zugehörige Gemeinden: Adlikon, Andelfingen, Benken, Berg a. I., Buch a. I., Dachsen,
+Dorf, Feuerthalen, Flaach, Flurlingen, Henggart, Humlikon, Kleinandelfingen, Laufen-Uhwiesen, Marthalen, Ossingen, Rheinau, Stammheim,
+Thalheim a. d. Th., Trüllikon, Truttikon und Volken.
 
-4
+1. 1. 19 - 103
 
-Bezirksverwaltungsgesetz (BezVG)
+5
 
 173.1
+
+Bezirksverwaltungsgesetz (BezVG)
 
 Bezirk Bülach: Hauptort Bülach. Zugehörige Gemeinden: Bachenbülach, Bassersdorf, Bülach, Dietlikon, Eglisau, Embrach, FreiensteinTeufen, Glattfelden, Hochfelden, Höri, Hüntwangen, Kloten, Lufingen, Nürensdorf, Oberembrach, Opfikon, Rafz, Rorbas, Wallisellen,
 Wasterkingen, Wil und Winkel.
@@ -197,6 +209,4 @@ Bezirk Dietikon: Hauptort Dietikon. Zugehörige Gemeinden: Aesch,
 Birmensdorf, Dietikon, Geroldswil, Oberengstringen, Oetwil a. d. L.,
 Schlieren, Uitikon, Unterengstringen, Urdorf und Weiningen.
 
-1. 1. 18 - 99
-
-5
+6
