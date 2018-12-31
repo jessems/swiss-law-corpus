@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.211"
 title: "Verordnung über die Organisation und die Aufgaben der Staatskanzlei"
 lang: "fr"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/127778/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/127783/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22778"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Chancellerie d'Etat (Ordonnance
 d'organisation CHA, OO CHA)
-du 18.10.1995 (état au 01.07.2018)
+du 18.10.1995 (état au 01.01.2019)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, 25, 34 et 50, lettre b de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA) 1),
@@ -348,15 +348,16 @@ Office du soutien au gouvernement et des droits politiques
 (OGDP)
 1
 L'Office du soutien au gouvernement et des droits politiques
-a
+a*
 b
 c
 
 1)
 
-seconde le chancelier ou la chancelière dans l'examen juridique des affaires du gouvernement;
+seconde le chancelier ou la chancelière dans l'examen juridique des affaires du Conseil-exécutif;
 seconde le chancelier ou la chancelière dans le domaine de la planification politique générale;
 coordonne les rapports entre l’administration cantonale, le Conseil-exécutif, le Grand Conseil et les organes de celui-ci;
+
 Ancien alinéa 2
 
 7
@@ -1420,6 +1421,7 @@ Décision
 23.05.2018
 23.05.2018
 23.05.2018
+21.11.2018
 
 16
 Entrée en vigueur
@@ -1451,6 +1453,7 @@ Entrée en vigueur
 01.07.2018
 01.07.2018
 01.07.2018
+01.01.2019
 
 Elément
 
@@ -1486,6 +1489,7 @@ Art. 6 al. 2
 Art. 6 al. 3
 Art. 6 al. 4
 Art. 6a
+Art. 11a al. 1, a
 
 modifié
 modifié
@@ -1515,6 +1519,7 @@ modifié
 abrogé
 abrogé
 titre modifié
+modifié
 
 17-064
 17-064
@@ -1544,6 +1549,7 @@ titre modifié
 18-043
 18-043
 18-043
+18-094
 
 17
 
@@ -2040,6 +2046,7 @@ Art. 11 al. 1, n
 Art. 11 al. 1, o
 Art. 11 al. 1, p
 Art. 11a
+Art. 11a al. 1, a
 Art. 12
 Art. 12
 Art. 12 al. 1, d
@@ -2058,7 +2065,6 @@ Art. 13 al. 1, g
 Art. 13 al. 1, i
 Art. 13 al. 1, k
 Art. 13 al. 1, l
-Art. 13 al. 1, m
 
 29.11.2017
 12.05.2010
@@ -2085,6 +2091,7 @@ Art. 13 al. 1, m
 19.02.2014
 19.02.2014
 29.11.2017
+21.11.2018
 15.11.2006
 29.11.2017
 19.02.2014
@@ -2101,7 +2108,6 @@ Art. 13 al. 1, m
 02.07.2008
 03.11.2004
 03.11.2004
-12.05.2010
 12.05.2010
 12.05.2010
 
@@ -2131,6 +2137,7 @@ Entrée en vigueur
 01.03.2014
 01.03.2014
 01.06.2018
+01.01.2019
 01.01.2007
 01.06.2018
 01.06.2014
@@ -2147,7 +2154,6 @@ Entrée en vigueur
 01.08.2008
 01.01.2005
 01.01.2005
-01.08.2010
 01.08.2010
 01.08.2010
 
@@ -2181,6 +2187,7 @@ introduit
 introduit
 introduit
 modifié
+modifié
 abrogé
 modifié
 modifié
@@ -2198,7 +2205,6 @@ modifié
 introduit
 introduit
 introduit
-introduit
 
 17-064
 10-41
@@ -2225,6 +2231,7 @@ introduit
 14-28
 14-28
 17-064
+18-094
 07-10
 17-064
 14-28
@@ -2241,7 +2248,6 @@ introduit
 08-73
 04-96
 04-96
-10-41
 10-41
 10-41
 
@@ -2253,6 +2259,7 @@ Elément
 
 Décision
 
+Art. 13 al. 1, m
 Art. 13 al. 1, n
 Art. 13 al. 1, o
 Art. 13 al. 1, p
@@ -2283,6 +2290,7 @@ Annexe 1
 Annexe 1
 
 12.05.2010
+12.05.2010
 19.02.2014
 19.02.2014
 19.02.2014
@@ -2312,6 +2320,7 @@ Annexe 1
 29.11.2017
 
 Entrée en vigueur
+01.08.2010
 01.08.2010
 01.03.2014
 01.03.2014
@@ -2349,6 +2358,7 @@ introduit
 introduit
 introduit
 introduit
+introduit
 modifié
 modifié
 modifié
@@ -2374,6 +2384,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+10-41
 10-41
 14-28
 14-28

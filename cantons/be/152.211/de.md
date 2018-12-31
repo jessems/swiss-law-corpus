@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.211"
 title: "Verordnung über die Organisation und die Aufgaben der Staatskanzlei"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/127778/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/127783/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22778"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Staatskanzlei
 (Organisationsverordnung STA, OrV STA)
-vom 18.10.1995 (Stand 01.07.2018)
+vom 18.10.1995 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21, 25, 34 und 50 Buchstabe b des Gesetzes vom 20. Juni
@@ -337,19 +337,20 @@ Art. 11 *
 Art. 11a * Amt für Regierungsunterstützung und politische Rechte (ARP)
 1
 Das Amt für Regierungsunterstützung und politische Rechte
-a
+a*
 b
 c
 d
 e
 1)
 
-unterstützt die Staatsschreiberin oder den Staatsschreiber bei der rechtlichen Beurteilung der Regierungsgeschäfte;
+unterstützt die Staatsschreiberin oder den Staatsschreiber bei der rechtlichen Beurteilung der Regierungsratsgeschäfte;
 unterstützt die Staatsschreiberin oder den Staatsschreiber im Bereich der
 politischen Gesamtplanung;
 koordiniert den Geschäftsverkehr zwischen Kantonsverwaltung, Regierungsrat, Grossem Rat sowie den Ratsorganen;
 wirkt bei der Planung und Dokumentation der Sessionen des Grossen Rates mit und unterstützt den Grossen Rat, seine Organe und die Parlamentsdienste in weiteren wichtigen Belangen;
 betreut die Vor- und Nachbereitung der Sitzungen des Regierungsrates;
+
 Entspricht dem bisherigen Absatz 2
 
 7
@@ -1410,6 +1411,7 @@ Beschluss
 23.05.2018
 23.05.2018
 23.05.2018
+21.11.2018
 
 16
 Inkrafttreten
@@ -1438,6 +1440,7 @@ Inkrafttreten
 01.07.2018
 01.07.2018
 01.07.2018
+01.01.2019
 
 Element
 Art. 7 Abs. 1
@@ -1465,6 +1468,7 @@ Art. 6 Abs. 2
 Art. 6 Abs. 3
 Art. 6 Abs. 4
 Art. 6a
+Art. 11a Abs. 1, a
 
 Änderung
 geändert
@@ -1492,6 +1496,7 @@ geändert
 aufgehoben
 aufgehoben
 Titel geändert
+geändert
 
 BAG-Fundstelle
 17-064
@@ -1519,6 +1524,7 @@ BAG-Fundstelle
 18-043
 18-043
 18-043
+18-094
 
 17
 
@@ -2007,6 +2013,7 @@ Art. 11 Abs. 1, n
 Art. 11 Abs. 1, o
 Art. 11 Abs. 1, p
 Art. 11a
+Art. 11a Abs. 1, a
 Art. 12
 Art. 12
 Art. 12 Abs. 1, d
@@ -2028,7 +2035,6 @@ Art. 13 Abs. 1, l
 Art. 13 Abs. 1, m
 Art. 13 Abs. 1, n
 Art. 13 Abs. 1, o
-Art. 13 Abs. 1, p
 
 152.211
 Beschluss
@@ -2055,6 +2061,7 @@ Beschluss
 19.02.2014
 19.02.2014
 29.11.2017
+21.11.2018
 15.11.2006
 29.11.2017
 19.02.2014
@@ -2075,7 +2082,6 @@ Beschluss
 12.05.2010
 12.05.2010
 12.05.2010
-19.02.2014
 19.02.2014
 
 Inkrafttreten
@@ -2102,6 +2108,7 @@ Inkrafttreten
 01.03.2014
 01.03.2014
 01.06.2018
+01.01.2019
 01.01.2007
 01.06.2018
 01.06.2014
@@ -2122,7 +2129,6 @@ Inkrafttreten
 01.08.2010
 01.08.2010
 01.08.2010
-01.03.2014
 01.03.2014
 
 Änderung
@@ -2150,6 +2156,7 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -2164,7 +2171,6 @@ Titel geändert
 Titel geändert
 geändert
 geändert
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -2196,6 +2202,7 @@ BAG-Fundstelle
 14-28
 14-28
 17-064
+18-094
 07-10
 17-064
 14-28
@@ -2217,10 +2224,10 @@ BAG-Fundstelle
 10-41
 10-41
 14-28
-14-28
 
 152.211
 Element
+Art. 13 Abs. 1, p
 Art. 13 Abs. 1, q
 Art. 14
 Art. 15 Abs. 2, a
@@ -2250,6 +2257,7 @@ Anhang 1
 20
 Beschluss
 19.02.2014
+19.02.2014
 04.11.2009
 03.11.2004
 03.11.2004
@@ -2276,6 +2284,7 @@ Beschluss
 29.11.2017
 
 Inkrafttreten
+01.03.2014
 01.03.2014
 01.01.2010
 01.01.2005
@@ -2304,6 +2313,7 @@ Inkrafttreten
 
 Änderung
 eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -2330,6 +2340,7 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+14-28
 14-28
 09-137
 04-96
