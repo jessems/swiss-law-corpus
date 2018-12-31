@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "265.51_Anhang"
 title: "Vollzugsverordnung zum Gesetz über die amtlichen Kosten (Anhang: Gebührentarif)"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/181263/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/181264/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32134"
 format: "pdf"
 ---
@@ -63,7 +63,7 @@ Betrag in Fr.
 0
 0.1
 
-Stand: 1. Juli 2018
+Stand: 1. Januar 2019
 
 100.–
 100.–
@@ -323,7 +323,7 @@ Anhang 265.51
 
 0.24.8
 
-Stand: 1. Juli 2018
+Stand: 1. Januar 2019
 
 35.–
 30.–
@@ -548,7 +548,7 @@ Ausländergesetzgebung (NG 122.2)
 
 1.3
 
-Stand: 1. Juli 2018
+Stand: 1. Januar 2019
 
 9
 
@@ -589,8 +589,6 @@ Bewilligung
 
 2
 2.1
-
-2.2
 
 10
 
@@ -635,11 +633,20 @@ ZIVILRECHT, STRAFRECHT, RECHTSPFLEGE, VOLLZUG
 Amtshandlungen, Dienstleistungen, Verfügungen oder Entscheide,
 wie sie im schweizerischen oder kantonalen Zivilrecht erstinstanzlich
 vorgenommen werden durch (NG 211 und 221)
-2.1.1 die kommunale Teilungsbehörde bei
-der Anmeldung zum Erbgang
+2.1.13 die Gemeinde
+2.1.1.1
+als kommunale Teilungsbehörde
+bei der Anmeldung zum Erbgang
 50.–
 bis
 100.–
+2.1.1.2
+Hinterlegung eines Vorsorgeauftrags
+60.–
+2.1.1.3
+Hinterlegung einer Verfügung von
+Todes wegen
+60.–
 2.1.2 die Kindes- und
 Erwachsenenschutzbehörde
 2.1.2.1
@@ -657,21 +664,10 @@ bis
 20.–
 bis
 500.–
-2.1.4 die Justiz- und Sicherheitsdirektion
-150.–
-bis
-2‘000.–
-2.1.5 den Regierungsrat
-150.–
-bis
-2‘000.–
-Viehverpfändung
-2.2.1 Errichtungseintrag
-40.–
-2.2.2 Neueintrag, Änderung, Löschung
-15.–
 
 Gebührenverordnung
+
+2.2
 
 2.3
 2.4
@@ -681,6 +677,15 @@ Gebührenverordnung
 
 Anhang 265.51
 
+2.1.4 die Justiz- und Sicherheitsdirektion
+150.–
+bis
+2.1.5 den Regierungsrat
+150.–
+bis
+Viehverpfändung
+2.2.1 Errichtungseintrag
+2.2.2 Neueintrag, Änderung, Löschung
 2.2.3 Mitteilung, Löschungsermächtigung
 2.2.4 für Eintragungen anderer Amtsstellen
 als das Verschreibungsamt am
@@ -728,15 +733,13 @@ im Maximum je neues Grundstück
 Ist die Teilung (Parzellierung) oder Vereinigung
 mit einer Handänderung gemäss Ziff. 2.6.1.1
 verbunden, entfällt diese Gebühr.
-2.6.1.3
-Aufteilung eines Grundstückes in Stockwerkeigentum
-oder Miteigentum
-½ ‰ der Güterschatzung
-im Minimum
-im Maximum
 
-Stand: 1. Juli 2018
+Stand: 1. Januar 2019
 
+2‘000.–
+2‘000.–
+40.–
+15.–
 15.–
 
 15.–
@@ -752,17 +755,20 @@ Stand: 1. Juli 2018
 200.–
 8’000.–
 
-200.–
-8’000.–
-
 11
 
 265.51 Anhang
 
 Gebührenverordnung
 
-2.6.1.4
+2.6.1.3
 
+Aufteilung eines Grundstückes in Stockwerkeigentum
+oder Miteigentum
+½ ‰ der Güterschatzung
+im Minimum
+im Maximum
+2.6.1.4
 Umwandlung von Gesamteigentum in Miteigentum
 sowie Änderung der Quoten bei Miteigentum
 ½ ‰ der Güterschatzung
@@ -812,14 +818,6 @@ Pfandtitel
 2.6.3.5
 Zusammenzug mehrerer Pfandtitel oder
 Grundpfandverschreibungen in ein Pfandrecht, je Titel
-2.6.3.6
-Pfandvermehrung oder Pfandentlassung,
-je Pfandrecht
-im Maximum je Grundstück
-2.6.3.7
-Neuausfertigung eines Titels anstelle eines kraftlos
-erklärten, beschädigten oder unübersichtlich
-gewordenen Pfandtitels
 
 12
 
@@ -827,6 +825,9 @@ gewordenen Pfandtitels
 8’000.–
 
 200.–
+8’000.–
+
+200.–
 50.–
 30.–
 
@@ -845,22 +846,27 @@ gewordenen Pfandtitels
 
 100.–
 100.–
-30.–
-300.–
-
-100.–
 
 Gebührenverordnung
 
 Anhang 265.51
 
+2.6.3.6
+
+Pfandvermehrung oder Pfandentlassung,
+je Pfandrecht
+30.–
+im Maximum je Grundstück
+300.–
+2.6.3.7
+Neuausfertigung eines Titels anstelle eines kraftlos
+erklärten, beschädigten oder unübersichtlich
+gewordenen Pfandtitels
+100.–
 2.6.3.8
-2.6.3.9
-
-2.7
-
 Einschreibung im Gläubigerregister, je Pfandrecht
 30.–
+2.6.3.9
 Umwandlung innerhalb der gleichen Pfandart
 je Pfandrecht
 50.–
@@ -925,23 +931,15 @@ im Kanton, im Minimum Fr. 2‘000.Versicherungen
 2.6.8.3
 Pensionskassen
 Fr. 1.- je aktivversicherte Person mit
-Wohnsitz im Kanton, im Minimum Fr. 2'000.2.6.8.4
-Anwälte / UrkundsFr. 2‘000.- je Anwalt / Urkundsperson
-personen
-(Fr. 500.- für jeden weiteren Anwalt / jede
-weitere Urkundsperson im gleichen Büro)
-2.6.8.5
-Private / Dritte
-Fr. 1‘000.- bis Fr. 3‘000.(je nach Nutzungsintensität)
-Anwaltsgesetzgebung (NG 267.1)
-2.7.1 Eintrag oder Löschung im Anwaltsregister oder in der öffentlichen Liste
-100.–
+Wohnsitz im Kanton, im Minimum Fr. 2'000.-
 
-Stand: 1. Juli 2018
+Stand: 1. Januar 2019
 
 13
 
 265.51 Anhang
+
+2.7
 
 2.8
 
@@ -949,8 +947,23 @@ Stand: 1. Juli 2018
 
 14
 
+2.6.8.4
+
+Anwälte / Urkundspersonen
+
+2.6.8.5
+
+Private / Dritte
+
 Gebührenverordnung
 
+Fr. 2‘000.- je Anwalt / Urkundsperson
+(Fr. 500.- für jeden weiteren Anwalt / jede
+weitere Urkundsperson im gleichen Büro)
+Fr. 1‘000.- bis Fr. 3‘000.(je nach Nutzungsintensität)
+
+Anwaltsgesetzgebung (NG 267.1)
+2.7.1 Eintrag oder Löschung im Anwaltsregister oder in der öffentlichen Liste
 2.7.2 Entscheid über die Zulassung zum
 Eignungsgespräch, zur Anwalts- oder
 Eignungsprüfung
@@ -989,12 +1002,8 @@ Dienstleistungen, Verfügungen
 und Entscheide der Beurkundungskommission
 100.–
 Strafvollzug (NG 273.3)
-2.9.1 Tagessätze für Unterbringung,
-Verpflegung und Betreuung von
-Straf-, Massnahme- und Untersuchungsgefangenen richten sich nach
-den Ansätzen der Konkordatskonferenz über die Planung
-im Strafvollzugswesen der
-Nordwest- und Innerschweiz
+
+100.–
 
 bis
 bis
@@ -1027,6 +1036,12 @@ bis
 
 Gebührenverordnung
 
+2.9.1 Tagessätze für Unterbringung,
+Verpflegung und Betreuung von
+Straf-, Massnahme- und Untersuchungsgefangenen richten sich nach
+den Ansätzen der Konkordatskonferenz über die Planung
+im Strafvollzugswesen der
+Nordwest- und Innerschweiz
 2.9.2 Die Tagessätze für Polizeigewahrsam
 richten sich nach den Ansätzen der
 Konkordatskonferenz über die Planung
@@ -1071,19 +1086,8 @@ ausserkantonale Schule
 ausserkantonale Schule
 3.2.2.8
 4 Führer
-3.2.2.9
-4 Führer für
-ausserkantonale Schule
-3.2.3 Festung Fürigen
-3.2.3.1
-ausserordentliche Öffnung
-(wenn mit Führung exklusive
-deren Kosten)
-3.2.3.2
-ausserordentliche Öffnung,
-je Stunde, wenn ohne Führung
 
-Stand: 1. Juli 2018
+Stand: 1. Januar 2019
 
 Anhang 265.51
 
@@ -1125,25 +1129,33 @@ gebührenfrei
 400.–
 220.–
 500.–
-270.–
-
-50.–
-100.–
 
 15
 
 265.51 Anhang
+3.2.2.9
 
 3.3
 
 3.4
 
-3.5
-
 16
 
 Gebührenverordnung
 
+4 Führer für
+ausserkantonale Schule
+270.–
+3.2.3 Festung Fürigen
+3.2.3.1
+ausserordentliche Öffnung
+(wenn mit Führung exklusive
+deren Kosten)
+50.–
+3.2.3.2
+ausserordentliche Öffnung,
+je Stunde, wenn ohne Führung
+100.–
 3.2.4 Winkelriedhaus
 3.2.4.1
 Raumvermietung allgemein
@@ -1205,17 +1217,10 @@ Benutzende, bis und mit A3, je Seite
 3.4.5 Versand von Kopien oder Scans,
 pauschal je Versand
 20.–
-3.4.6 Recherchen und wissenschaftliche
-Dienstleistungen bei der Einsichtnahme in Archivgut,
-nach Zeitaufwand
-im Minimum
-200.–
-Bewilligung gemäss Naturschutzgesetzgebung (NG 331.1)
-100.–
-bis
-2'000.–
 
 Gebührenverordnung
+
+3.5
 
 4
 4.1
@@ -1223,7 +1228,16 @@ Gebührenverordnung
 
 4.3
 
+3.4.6 Recherchen und wissenschaftliche
+Dienstleistungen bei der Einsichtnahme in Archivgut,
+im Minimum
+Bewilligung gemäss Naturschutzgesetzgebung (NG 331.1)
+
 Anhang 265.51
+
+nach Zeitaufwand
+200.–
+100.–
 
 MILITÄR, ZIVILSCHUTZ
 Dienstbüchlein-Duplikat
@@ -1285,30 +1299,12 @@ Plenarsaal
 4.3.1.2
 Sitzungszimmer
 60.–
-4.3.1.3
-Büro
-60.–
-4.3.1.4
-Funkführungsraum
-150.–
-4.3.1.5
-Essraum (klein/gross)
-260.–
-4.3.2 Kaserne
-4.3.2.1
-Ess- oder Theorieraum gross
-260.–
-4.3.2.2
-Ess- oder Theorieraum klein
-110.–
-4.3.2.3
-Sitzungszimmer
-60.–
-4.3.2.4
-Büro
-60.–
 
-Stand: 1. Juli 2018
+Stand: 1. Januar 2019
+
+bis
+
+2'000.–
 
 100.–
 
@@ -1331,26 +1327,30 @@ ab 3. Nacht
 ganzer Tag
 500.–
 80.–
-80.–
-200.–
-350.–
-350.–
-150.–
-80.–
-80.–
 
 17
 
 265.51 Anhang
+4.3.1.3
+Büro
+4.3.1.4
+Funkführungsraum
+4.3.1.5
+Essraum (klein/gross)
+4.3.2 Kaserne
+4.3.2.1
+Ess- oder Theorieraum gross
+4.3.2.2
+Ess- oder Theorieraum klein
+4.3.2.3
+Sitzungszimmer
+4.3.2.4
+Büro
 
 4.4
 
 4.5
 4.6
-
-4.7
-
-4.8
 
 18
 
@@ -1395,18 +1395,26 @@ Mehrzweckhalle/Fitnessraum/Magazine, je
 4.6.2 Halle (für Einzelanlässe)
 4.6.3 Fitnessraum
 4.6.4 Magazine
-4.6.5 Rabatt für die kantonale und die
-kommunale Verwaltung, für die
-Samaritervereine Nidwalden sowie
-für die Jugend + Sport-Anlässe
-zusätzliche Leistungen je Stunde
-4.7.1 ausserordentlicher Betreuungs-, Einrichtungs- oder Reinigungsaufwand
-4.7.2 Aufwand Securitas bei Nacht- und
-Wochenendbelegung je Kontrollgang
-zusätzliche Leistungen
-Wäsche, je Wäschesack
 
 Gebührenverordnung
+
+60.–
+150.–
+260.–
+
+80.–
+200.–
+350.–
+
+260.–
+110.–
+60.–
+60.–
+
+350.–
+150.–
+80.–
+80.–
 
 375.–
 120.–
@@ -1454,14 +1462,17 @@ Tag
 250.–
 100.–
 
-50 %
-
-100.–
-40.–
-10.–
-
 Gebührenverordnung
 
+Anhang 265.51
+
+4.6.5 Rabatt für die kantonale und die
+kommunale Verwaltung, für die
+Samaritervereine Nidwalden sowie
+für die Jugend + Sport-Anlässe
+4.7
+
+4.8
 4.9
 
 5
@@ -1473,11 +1484,12 @@ Gebührenverordnung
 
 5.4
 
-6
-6.1
-
-6.2
-
+zusätzliche Leistungen je Stunde
+4.7.1 ausserordentlicher Betreuungs-, Einrichtungs- oder Reinigungsaufwand
+4.7.2 Aufwand Securitas bei Nacht- und
+Wochenendbelegung je Kontrollgang
+zusätzliche Leistungen
+Wäsche, je Wäschesack
 Bevölkerungsschutz
 4.9.1 Prüfung, Genehmigung oder Abnahme
 von Schutzraumprojekten
@@ -1507,7 +1519,13 @@ Verkehrswertschatzungen; Schatzungswert
 5.3.3 über Fr. 1‘000‘000.–
 Zusatzgebühr für ausführlichen Bericht
 
-Anhang 265.51
+Stand: 1. Januar 2019
+
+50 %
+
+100.–
+40.–
+10.–
 
 150.–
 150.–
@@ -1561,17 +1579,24 @@ bis
 5‘000.–
 800.–
 
-bis
+19
 
-20'000.–
+265.51 Anhang
+6
+6.1
 
-bis
+6.2
+6.3
+6.4
+6.5
 
-20'000.–
+6.6
 
-bis
+6.7
 
-10'000.–
+20
+
+Gebührenverordnung
 
 BAU, STRASSEN, WASSER, ENERGIE, VERKEHR
 Planungs- und Baugesetzgebung
@@ -1586,36 +1611,23 @@ kantonaler Instanzen
 Bewilligung gemäss Strassengesetzgebung
 (NG 621.1)
 100.–
-
-Stand: 1. Juli 2018
-
-19
-
-265.51 Anhang
-6.3
-6.4
-6.5
-
-6.6
-
-6.7
-
-6.8
-
-20
-
 Bewilligung gemäss Wasserrechtsgesetzgebung (NG 631.1)
+100.–
 Verfügung gemäss Energiegesetzgebung
 (NG 641.1)
+100.–
 Verfügung gemäss Verkehrsgesetzgebung
 (Personenbeförderung; NG 652.1)
 6.5.1 Bewilligung von Transporten von
 Schülerinnen- oder Schülern oder
 von Arbeiterinnen- oder Arbeitern
 sowie von Werkverkehr
+150.–
 6.5.2 übrige Bewilligungen
+200.–
 Luftseilbahnen und Skilifte (NG 653.1)
 6.6.1 Bau- oder Betriebsbewilligung nach
+100.–
 Art. 3 des Konkordats (NG 653.11)
 6.6.2 jährliche Gebühr gemäss Konkordat
 6.6.3 kantonaler Zuschlag von 5 % für
@@ -1626,17 +1638,77 @@ Betriebsinhaber zum Selbstkostenpreis zusätzlich in Rechnung gestellt.
 Schifffahrt (NG 654.1)
 6.7.1 Bewilligung für Versuchsfahrten und
 nautische Veranstaltungen
+100.–
 6.7.2 Kennzeichnung oder Abnahme nicht
 öffentlicher Häfen oder Landestellen,
 je Bewilligung
+250.–
 6.7.3 Sondertransport, je Bewilligung
+60.–
 6.7.4 Ausnahmebewilligung gemäss
 Art. 163 Abs. 1 lit. c-i und Art. 166
 Abs. 3 BSV (SR 747.201.1),
 je Bewilligung
+250.–
 6.7.5 andere, nicht ausdrücklich genannte
 Bewilligungen
-6.7.6 polizeiliche Briefzustellung auf
+50.–
+
+bis
+
+20'000.–
+
+bis
+
+20'000.–
+
+bis
+
+10'000.–
+
+bis
+
+20'000.–
+
+bis
+
+1'000.–
+
+bis
+bis
+
+400.–
+1'000.–
+
+bis
+
+500.–
+
+bis
+
+1'000.–
+
+bis
+bis
+
+350.–
+600.–
+
+bis
+
+350.–
+
+bis
+
+300.–
+
+Gebührenverordnung
+
+6.7.6
+
+6.8
+
+polizeiliche Briefzustellung auf
 Anordnung der Zulassungs- oder
 Administrativbehörde
 6.7.7 Entzug von Kontrollschildern,
@@ -1646,61 +1718,9 @@ der Zulassungs- oder Administrativbehörde
 Verfügungen gemäss Luftfahrtgesetzgebung
 (NG 655.1)
 
-Gebührenverordnung
+Anhang 265.51
 
-100.–
-
-bis
-
-20'000.–
-
-100.–
-
-bis
-
-1'000.–
-
-150.–
-200.–
-
-bis
-bis
-
-400.–
-1'000.–
-
-100.–
-
-bis
-
-500.–
-
-100.–
-
-bis
-
-1'000.–
-
-250.–
-60.–
-
-bis
-bis
-
-350.–
-600.–
-
-250.–
-
-bis
-
-350.–
-
-50.–
-
-bis
-
-300.–
+Stand: 1. Januar 2019
 
 60.–
 
@@ -1720,12 +1740,15 @@ bis
 
 2000.–
 
-Gebührenverordnung
+21
 
+265.51 Anhang
 7
 7.1
 
-Anhang 265.51
+22
+
+Gebührenverordnung
 
 GESUNDHEIT, UMWELTSCHUTZ, ARBEIT, SOZIALE SICHERHEIT
 Gesundheitsgesetzgebung (NG 711.1)
@@ -1795,13 +1818,9 @@ Massnahmenplan (je Stunde)
 eingereichten Massnahmenplan
 30.–
 
-Stand: 1. Juli 2018
-
-21
-
-265.51 Anhang
-
 Gebührenverordnung
+
+Anhang 265.51
 
 7.1.11.4
 
@@ -1858,11 +1877,11 @@ Arbeitsgesetzgebung (NG 731.1)
 8.1.3
 8.1.4
 
-22
-
 Bewilligung zur Beschäftigung von
 Jugendlichen unter 15 Jahren
 Arbeitszeitbewilligung
+
+Stand: 1. Januar 2019
 
 100.–
 
@@ -1920,14 +1939,19 @@ bis
 100.–
 300.–
 
+23
+
+265.51 Anhang
+
 Gebührenverordnung
 
-Anhang 265.51
-
 8.1.5
+
 8.2
 
 8.3
+
+24
 
 Verfügung nach Art. 51 und 52 ArG
 (SR 822.11)
@@ -1989,8 +2013,6 @@ gemäss Art. 120 PBG (NG 611.1)
 50.–
 Jagdgesetzgebung (NG 841.1)
 
-Stand: 1. Juli 2018
-
 bis
 
 400.–
@@ -2059,9 +2081,8 @@ bis
 
 500.–
 
-23
+Gebührenverordnung
 
-265.51 Anhang
 8.3.1
 8.3.2
 8.3.3
@@ -2093,7 +2114,7 @@ Bewilligungserteilung
 8.4.3
 übrige Verfahren
 
-Gebührenverordnung
+Anhang 265.51
 
 POLIZEI
 Polizeigesetzgebung (NG 911.1)
@@ -2117,14 +2138,14 @@ im Minimum
 
 9.1.3.4
 
-24
-
 Motorrad
 je Kilometer
 im Minimum
 Motorboot
 je Minute
 im Minimum
+
+Stand: 1. Januar 2019
 
 600.–
 300.–
@@ -2176,8 +2197,9 @@ bis
 5.–
 200.–
 
-Gebührenverordnung
+25
 
+265.51 Anhang
 Einsatz eines Polizeihundes, je
 Stunde,
 im Minimum
@@ -2231,11 +2253,11 @@ der Einstellhalle, je Tag
 9.1.5.18 Verwendung eines
 Metallsuchgerätes, je Tag
 
-Anhang 265.51
+Gebührenverordnung
 
 9.1.4
 
-Stand: 1. Juli 2018
+26
 
 30.–
 100.–
@@ -2276,9 +2298,8 @@ bis
 20.–
 75.–
 
-25
+Gebührenverordnung
 
-265.51 Anhang
 9.1.5.19 Einsatz einer mobilen Alarmanlage
 9.1.5.20 Installation:
 - einer Diebesfalle, je Stunde
@@ -2320,10 +2341,9 @@ im Minimum
 (die Gebühr wird ungeachtet der
 Ursache des Fehlalarms erhoben)
 
-26
+Stand: 1. Januar 2019
 
-Gebührenverordnung
-
+Anhang 265.51
 300.–
 100.–
 150.–
@@ -2360,7 +2380,9 @@ nach Zeitaufwand
 nach Zeitaufwand
 450.–
 
-Gebührenverordnung
+27
+
+265.51 Anhang
 
 9.2
 
@@ -2370,7 +2392,9 @@ Gebührenverordnung
 
 9.5
 
-Anhang 265.51
+28
+
+Gebührenverordnung
 
 9.1.5.24 Strassensignalisationen:
 - Bewilligungen von Betriebswegweisern, Markierungen, Strassenreklamen sowie von touristischen
@@ -2432,8 +2456,6 @@ Lottomatch
 9.5.2
 Geldspielautomat
 
-Stand: 1. Juli 2018
-
 nach Zeitaufwand
 50.–
 100.–
@@ -2480,15 +2502,13 @@ bis
 500.–
 100.–
 
-27
+Gebührenverordnung
 
-265.51 Anhang
 9.5.3
 
 Spiellokal
 
-Gebührenverordnung
-
+Anhang 265.51
 500.–
 
 bis
@@ -2503,5 +2523,10 @@ Kraft seit 1. März 2018
 2
 Fassung gemäss Regierungsratsbeschluss vom 27. März 2018, A 2018, 640; in Kraft
 seit 1. Juli 2018
+3
+Fassung gemäss Regierungsratsbeschluss vom 11. Dezember 2018, 2185; in Kraft seit
+1. Januar 2019
 
-28
+Stand: 1. Januar 2019
+
+29
