@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/825"
 title: "Organisationsreglement vom 31. August 2010 für das Bundesstrafgericht (Organisationsreglement BStGer, BStGerOR)"
 short: "BStGerOR"
 lang: "de"
-version: "2016-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/825/20161018/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-825-20161018-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/825/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-825-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für das Bundesstrafgericht
 173.713.161
 
 (Organisationsreglement BStGer, BStGerOR)1
-vom 31. August 2010 (Stand am 18. Oktober 2016)
+vom 31. August 2010 (Stand am 1. Januar 2019)
 
 Das Bundesstrafgericht (BStGer),
 gestützt auf die Artikel 51 und 53 Absatz 2 Buchstabe a des Bundesgesetzes
@@ -102,9 +102,9 @@ Zuteilung an die Kammern, Kammerpräsidium, Einsitz in die Verwaltungskommission
 2 Die Bewerbungen werden dem Gesamtgericht sofort bekannt gegeben. Nachträg-
 
 liche Bewerbungen sind bis zur vorbereitenden Richtersitzung nach Absatz 4 möglich.
-3 Für die Bestellung der Kammern und ihrer Präsidien erarbeitet die Verwaltungs-
+3 Für die Bestellung der Kammern und ihrer Präsidien und Vizepräsidien erarbeitet
 
-kommission einen Vorschlag.
+die Verwaltungskommission einen Vorschlag.5
 4 Die
 
 Verwaltungskommission beruft eine vorbereitende Richtersitzung ein zur
@@ -117,6 +117,7 @@ vor der Wahlsitzung einen umfassenden Alternativantrag unterbreiten.
 
 3
 4
+5
 
 2
 
@@ -124,10 +125,12 @@ Fassung gemäss Ziff. I der V des BStGer vom 21. April 2015, in Kraft seit 30. A
 (AS 2015 1245).
 Eingefügt durch Ziff. I der V des BStGer vom 21. April 2015, in Kraft seit 30. April 2015
 (AS 2015 1245).
+Fassung gemäss Ziff. I der V des BStGer vom 21. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4575).
 
 Organisationsreglement BStGer
 
-Art. 3b5
+Art. 3b6
 
 173.713.161
 
@@ -175,20 +178,19 @@ Aufgaben der Verwaltungskommission
 StBOG.
 2 Die Verwaltungskommission ist ausserdem zuständig für:
 
-a.
+a.7 die Antragstellung an das Gesamtgericht für die Bestellung der Kammern
+und deren Präsidenten und Präsidentinnen und Vizepräsidenten und Vizepräsidentinnen sowie für die Zuteilung der nebenamtlichen Richter und
+Richterinnen (vorbehältlich Art. 42 Abs. 1bis StBOG) und für die Anstellung
+des Generalsekretärs oder der Generalsekretärin und des Stellvertreters oder
+der Stellvertreterin (Art. 53 Abs. 2 Bst. e, f und g StBOG);
 
-die Antragstellung an das Gesamtgericht für die Bestellung der Kammern
-und deren Präsidenten und Präsidentinnen sowie für die Zuteilung der nebenamtlichen Richter und Richterinnen und für die Anstellung des Generalsekretärs oder der Generalsekretärin und des Stellvertreters oder der Stellvertreterin (Art. 53 Abs. 2 Bst. e, f und g StBOG);
-
-b.6 die Anstellung und Entlassung der Dienstchefs und Dienstchefinnen (Art. 54
-Abs. 4 StBOG) auf Antrag des Generalsekretariats;
-5
 6
+7
 
 Eingefügt durch Ziff. I der V des BStGer vom 21. April 2015, in Kraft seit 30. April 2015
 (AS 2015 1245).
-Fassung gemäss Ziff. I der V des BStGer vom 21. April 2015, in Kraft seit 30. April 2015
-(AS 2015 1245).
+Fassung gemäss Ziff. I der V des BStGer vom 21. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4575).
 
 3
 
@@ -196,6 +198,8 @@ Fassung gemäss Ziff. I der V des BStGer vom 21. April 2015, in Kraft seit 30. A
 
 Eidgenössische richterliche Behörden
 
+b.8 die Anstellung und Entlassung der Dienstchefs und Dienstchefinnen (Art. 54
+Abs. 4 StBOG) auf Antrag des Generalsekretariats;
 c.
 
 sämtliche personellen Angelegenheiten der Gerichtsmitglieder und der Angestellten, soweit sie nicht an das Präsidium oder das Generalsekretariat delegiert sind;
@@ -255,11 +259,18 @@ Die Aufgaben des Präsidiums
 
 1 Dem Gerichtspräsidenten oder der Gerichtspräsidentin obliegen:
 
+a.
+8
+
 4
 
-a.
-
 die Vertretung des Gerichts nach aussen;
+Fassung gemäss Ziff. I der V des BStGer vom 21. April 2015, in Kraft seit 30. April 2015
+(AS 2015 1245).
+
+Organisationsreglement BStGer
+
+173.713.161
 
 b.
 
@@ -271,11 +282,7 @@ c.
 die Einberufung des Gesamtgerichts und der Verwaltungskommission sowie
 der Entscheid über die Anwendung des Zirkulationsverfahrens;
 
-Organisationsreglement BStGer
-
 d.
-
-173.713.161
 
 die Erledigung der ihm oder ihr von der Verwaltungskommission übertragenen Geschäfte.
 
@@ -298,6 +305,8 @@ einschliesslich der wissenschaftlichen Dienste vor. Er oder sie führt das Sekre
 des Gesamtgerichts und der Verwaltungskommission (Art. 61 StBOG).
 
 2 Der Generalsekretär oder die Generalsekretärin ist insbesondere zuständig für:
+
+9
 
 a.
 
@@ -323,16 +332,9 @@ e.
 die Geschäfte, die die Verwaltungskommission ihm oder ihr zur Erledigung
 übertragen hat;
 
-f.7
+f.9
 
 die Anstellung des administrativen Personals gemäss dem, von der Verwaltungskommission beschlossenen, Stellenplan und die Entlassung des administrativen Personals, mit Ausnahme der Dienstchefs und Dienstchefinnen.
-
-3 Die Verwaltungskommission kann einzelne Aufgabenbereiche der Stellvertretung
-
-des Generalsekretärs oder der Generalsekretärin zur selbstständigen Wahrnehmung
-übertragen.
-
-7
 
 Eingefügt durch Ziff. I der V des BStGer vom 21. April 2015, in Kraft seit 30. April 2015
 (AS 2015 1245).
@@ -340,9 +342,17 @@ Eingefügt durch Ziff. I der V des BStGer vom 21. April 2015, in Kraft seit 30. 
 5
 
 173.713.161
-Art. 11
 
 Eidgenössische richterliche Behörden
+
+2bis Das Generalsekretariat stellt für die Organisation der Akten eine vollständige
+
+Trennung zwischen den Kammern sicher, insbesondere auch im Bereich Informatik.10
+3 Die Verwaltungskommission kann einzelne Aufgabenbereiche der Stellvertretung
+
+des Generalsekretärs oder der Generalsekretärin zur selbstständigen Wahrnehmung
+übertragen.
+Art. 11
 
 Unterschrift
 
@@ -369,46 +379,66 @@ einer oder mehreren Strafkammern;
 
 b.
 
-einer oder mehreren Beschwerdekammern.
+einer oder mehreren Beschwerdekammern;
 
-Art. 13
+c.11 einer Berufungskammer.
+Art. 1312
 
 Zusammensetzung der Kammern
 
 1 Die Kammern setzen sich aus den ihnen vom Gesamtgericht zugewiesenen Rich-
 
-tern und Richterinnen zusammen (Art. 53 Abs. 2 Bst. e StBOG).
-2 Den Kammern können nebenamtliche Richter und Richterinnen im Sinne von
+tern und Richterinnen zusammen (Art. 53 Abs. 2 Bst. e StBOG); Artikel 42 Absatz 1bis StBOG bleibt vorbehalten.
+2 Den
 
-Artikel 53 Absatz 2 Buchstabe f StBOG zugeteilt werden.
-3 Die Richter und Richterinnen sind zur Mitwirkung in anderen Kammern verpflich-
+Kammern können nebenamtliche Richter und Richterinnen im Sinne der
+Artikel 41 Absatz 2 und 53 Absatz 2 Buchstabe f StBOG zugeteilt werden; die
+Artikel 41 Absatz 2bis und 42 Absatz 1bis StBOG bleiben vorbehalten.
 
-tet (Art. 55 Abs. 3 StBOG). Soweit nötig kann der Gerichtspräsident oder die Gerichtspräsidentin vorübergehend die Aushilfe durch Mitglieder und Gerichtsschreiber oder -schreiberinnen einer anderen Kammer anordnen. Die Ausstandsgründe
-nach Artikel 56 der Strafprozessordnung8 (StPO) bleiben vorbehalten.
-Art. 14
-
-Kammerpräsidium
-
-1 Das Präsidium der Kammern bestimmt sich nach Artikel 56 Absatz 1 StBOG.
-2 Die
-
-Vertretung des Kammerpräsidenten oder der Kammerpräsidentin erfolgt
-primär nach Dienstalter und subsidiär nach Lebensalter durch einen Richter oder
-eine Richterin der Kammer (Art. 56 Abs. 2 StBOG). Bei Verhinderung der Richter
-und Richterinnen der Kammer ist eine Vertretung durch einen Richter oder eine
-Richterin einer anderen Kammer möglich.
-
-8
+10
+11
+12
 
 6
 
-SR 312.0
+Eingefügt durch Ziff. I der V des BStGer vom 21. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4575).
+Eingefügt durch Ziff. I der V des BStGer vom 21. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4575).
+Fassung gemäss Ziff. I der V des BStGer vom 21. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4575).
 
 Organisationsreglement BStGer
 
 173.713.161
 
-3 Verwendet die StPO9 den Begriff «Präsidentin oder Präsident des betreffenden
+3 Die Richter und Richterinnen der Strafkammern und der Beschwerdekammern sind
+
+verpflichtet, aushilfsweise in der jeweils anderen Kammer (Art. 55 Abs. 3, erster
+Satz StBOG) mitzuwirken; dabei sind zuerst die nebenamtlichen Richter und Richterinnen einzusetzen.
+4 Die
+
+Mitglieder der Beschwerdekammern helfen in der Berufungskammer aus,
+soweit dies erforderlich und der Einsatz der nebenamtlichen Richter und Richterinnen nicht möglich ist (Art. 55 Abs. 3 zweiter Satz StBOG).
+
+5 Im Falle einer Meinungsverschiedenheit betreffend den Einsatz eines Richters oder
+
+einer Richterin in einer anderen Kammer als derjenigen, der er oder sie zugeteilt ist,
+können die Präsidenten oder die Präsidentinnen der betroffenen Kammern die Frage
+der Verwaltungskommission zum Entscheid unterbreiten. Der betroffene Richter
+oder die betroffene Richterin ist anzuhören.
+6 Die Ausstandsgründe gemäss Artikel 56 der Strafprozessordnung (StPO)13 bleiben
+
+vorbehalten.
+Art. 1414
+
+Kammerpräsidium
+
+1 Das Präsidium der Kammern bestimmt sich nach Artikel 56 StBOG.
+2 Die Vertretung der Präsidenten oder Präsidentinnen und der Vizepräsidenten oder
+
+Vizepräsidentinnen der Kammern bestimmt sich nach Artikel 56 Absatz 2 StBOG.
+3 Verwendet die StPO15 den Begriff «Präsidentin oder Präsident des betreffenden
 
 Gerichts», so obliegt die jeweilige Aufgabe dem Präsidenten oder der Präsidentin
 der betreffenden Kammer des Gerichts; er oder sie kann die Aufgabe an den Vorsitzenden oder die Vorsitzende des Spruchkörpers delegieren.
@@ -430,6 +460,22 @@ Bezug zu anderen Fällen und Abwesenheiten.
 eine Einzelrichterin sowie einen Vorsitzenden oder eine Vorsitzende eines aus drei
 Richtern oder Richterinnen bestehenden Spruchkörpers bestimmen und ihm oder ihr
 die Instruktion des Verfahrens und die Präsidialfunktionen übertragen.
+
+13
+14
+15
+
+SR 312.0
+Fassung gemäss Ziff. I der V des BStGer vom 21. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4575).
+SR 312.0
+
+7
+
+173.713.161
+
+Eidgenössische richterliche Behörden
+
 4 Die Kammerpräsidenten oder -präsidentinnen sind zuständig für die Gewährung
 
 von Amts- oder Rechtshilfe gegenüber anderen Behörden bezüglich der bei ihnen
@@ -440,7 +486,7 @@ Gerichtsschreiber und Gerichtsschreiberinnen
 
 1 Die Gerichtsschreiber und -schreiberinnen versehen die Aufgaben nach Artikel 59
 
-Absätze 1 und 2 StBOG und den Artikeln 335 Absatz 1 und 348 Absatz 2 StPO10.
+Absätze 1 und 2 StBOG und den Artikeln 335 Absatz 1 und 348 Absatz 2 StPO16.
 2 Sie
 
 erfüllen weitere Aufgaben, die ihnen die Kammerpräsidenten und -präsidentinnen oder, im Regelfall nach Rücksprache mit diesen, die Verwaltungskommission übertragen (Art. 59 Abs. 3 StBOG).
@@ -454,91 +500,108 @@ Entscheides genehmigt werden muss.
 2 Der oder die Vorsitzende des Spruchkörpers und der Gerichtsschreiber oder die
 
 Gerichtsschreiberin unterzeichnen die Entscheide der Kammern. Im Verhinderungsfalle unterzeichnet ein anderes Gerichtsmitglied bzw. ein anderer Gerichtsschreiber
-oder eine andere Gerichtsschreiberin.11
+oder eine andere Gerichtsschreiberin.17
 3 Die übrigen Entscheide unterzeichnen das verantwortliche Gerichtsmitglied und
 
 ein allenfalls mitwirkender Gerichtsschreiber oder eine allenfalls mitwirkende
 Gerichtsschreiberin. Im Verhinderungsfalle unterzeichnen der Kammerpräsident
 oder die Kammerpräsidentin respektive ein stellvertretendes Gerichtsmitglied; im
-9
-10
-11
-
-SR 312.0
-SR 312.0
-Die Berichtigung vom 18. Okt. 2016 betrifft nur den französichen Text (AS 2016 3535).
-
-7
-
-173.713.161
-
-Eidgenössische richterliche Behörden
-
 Einzelrichterverfahren kann der Gerichtsschreiber oder die Gerichtsschreiberin
 durch einen andern Gerichtsschreiber oder eine andere Gerichtsschreiberin vertreten
 werden.
 
-2. Abschnitt: Aufgaben der Strafkammer12
+2. Abschnitt: Aufgaben der Strafkammer18
 Art. 18
 
-Aufgaben der Strafkammer13
+…19
 
 1 Der Strafkammer obliegen die Aufgaben, die ihr nach Artikel 35 StBOG oder nach
-anderen Bundesgesetzen zugewiesen sind.14
+anderen Bundesgesetzen zugewiesen sind.20
 2 Die Strafkammer urteilt in der Einzelrichterbesetzung oder in der Besetzung mit
 
 drei Richtern oder Richterinnen im Sinne von Artikel 36 StBOG.
+
+16
+17
+18
+19
+20
+
+8
+
+SR 312.0
+Die Berichtigung vom 18. Okt. 2016 betrifft nur den französichen Text (AS 2016 3535).
+Fassung gemäss Ziff. I der V vom 23. Aug. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4495).
+Aufgehoben durch Ziff. I der V des BStGer vom 21. Aug. 2018, mit Wirkung seit
+1. Jan. 2019 (AS 2018 4575).
+Fassung gemäss Ziff. I der V vom 23. Aug. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4495).
+
+Organisationsreglement BStGer
+
+173.713.161
+
 3 Ein Entscheid, der nicht während der Hauptverhandlung gefällt wird oder dem
 
 keine Hauptverhandlung vorangehen muss, kann auf dem Zirkulationsweg gefällt
 werden, wenn sich Einstimmigkeit ergibt und weder ein Mitglied noch der Gerichtsschreiber oder die Gerichtsschreiberin des Spruchkörpers die Beratung verlangt.
 
-3. Abschnitt: Beschwerdekammer15
+3. Abschnitt: Aufgaben der Beschwerdekammer21
 Art. 19
 
-Aufgaben der Beschwerdekammer16
+…22
 
 1 Der Beschwerdekammer obliegen die Aufgaben, die ihr nach den Artikeln 37 und
 
-65 Absatz 3 StBOG sowie weiteren Bundesgesetzen zugewiesen sind.17
-2 …18
+65 Absatz 3 StBOG sowie weiteren Bundesgesetzen zugewiesen sind.23
+2 …24
 3 Die
 
 Beschwerdekammer entscheidet in der Besetzung mit drei Richtern oder
-Richterinnen, soweit nicht die Verfahrensleitung zuständig ist (Art. 395 StPO19 bzw.
+Richterinnen, soweit nicht die Verfahrensleitung zuständig ist (Art. 395 StPO25 bzw.
 Art. 38 StBOG). Sie kann auf dem Zirkulationsweg entscheiden, wenn sich Einstimmigkeit ergibt und weder ein Mitglied noch der Gerichtsschreiber oder die
 Gerichtsschreiberin des Spruchkörpers die Beratung verlangt.
 
-12
-13
-14
-15
-16
-17
-18
-19
+4. Abschnitt:26 Aufgaben der Berufungskammer
+Art. 19a
+1 Die
 
-8
+Berufungskammer entscheidet über Berufungen und Revisionsgesuche
+(Art. 38a StBOG).
 
-Fassung gemäss Ziff. I der V vom 23. Aug. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4495).
-Fassung gemäss Ziff. I der V vom 23. Aug. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4495).
-Fassung gemäss Ziff. I der V vom 23. Aug. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4495).
-Fassung gemäss Ziff. I der V vom 23. Aug. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4495).
-Fassung gemäss Ziff. I der V vom 23. Aug. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4495).
+2 Sie entscheidet in der Besetzung mit drei Richtern oder Richterinnen, soweit nicht
+die Verfahrensleitung zuständig ist (Art. 38b StBOG).
+3 Entscheide, die nicht während der Hauptverhandlungen getroffen werden oder auf
+
+die keine Verhandlung folgt, können auf dem Zirkulationsweg erfolgen, wenn sich
+Einstimmigkeit ergibt und weder ein Mitglied noch der Gerichtsschreiber oder die
+Gerichtsschreiberin des Spruchkörpers eine Beratung verlangen.
+
+21
+22
+23
+24
+25
+26
+
+Fassung gemäss Ziff. I der V des BStGer vom 21. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4575).
+Aufgehoben durch Ziff. I der V des BStGer vom 21. Aug. 2018, mit Wirkung seit
+1. Jan. 2019 (AS 2018 4575).
 Fassung gemäss Ziff. I der V vom 23. Aug. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 4495).
 Aufgehoben durch Ziff. I der V vom 23. Aug. 2011, mit Wirkung seit 1. Jan. 2012
 (AS 2011 4495).
 SR 312.0
+Eingefügt durch Ziff. I der V des BStGer vom 21. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4575).
 
-Organisationsreglement BStGer
+9
 
 173.713.161
+
+Eidgenössische richterliche Behörden
 
 2. Titel: Gerichtsbetrieb
 Art. 20
@@ -561,20 +624,20 @@ Art. 22
 
 1 Die
 
-Öffentlichkeitsverordnung vom 24. Mai 200620 wird gemäss Artikel 64
+Öffentlichkeitsverordnung vom 24. Mai 200627 wird gemäss Artikel 64
 StBOG sinngemäss angewendet.
 2 Der Generalsekretär oder die Generalsekretärin kann für ein Dokument aus dem
 
 Bereich der Justizverwaltung den Zugang nach dem Öffentlichkeitsgesetz vom
-17. Dezember 200421 gewähren. Gesuche sind in der Regel schriftlich zu stellen.
+17. Dezember 200428 gewähren. Gesuche sind in der Regel schriftlich zu stellen.
 Über den gewährten Zugang ist eine Aktennotiz zu erstellen, die von der ersuchenden Person zu unterzeichnen ist.
 3 Wird der Zugang beschränkt, aufgeschoben oder verweigert, so teilt der General-
 
 sekretär oder die Generalsekretärin dies der ersuchenden Person in Form einer
 beschwerdefähigen Verfügung nach Artikel 5 des Verwaltungsverfahrensgesetzes
-vom 20. Dezember 196822 mit. Es wird kein Schlichtungsverfahren durchgeführt.
-Die Beschwerdemöglichkeit richtet sich nach den Artikeln 82–89 des Bundesgerichtsgesetzes vom 17. Juni 200523.
-4 Für die Gebührenerhebung gilt das Reglement vom 31. März 200624 über die
+vom 20. Dezember 196829 mit. Es wird kein Schlichtungsverfahren durchgeführt.
+Die Beschwerdemöglichkeit richtet sich nach den Artikeln 82–89 des Bundesgerichtsgesetzes vom 17. Juni 200530.
+4 Für die Gebührenerhebung gilt das Reglement vom 31. März 200631 über die
 Verwaltungsgebühren des Bundesgerichts. Soweit dieses keine Bestimmung enthält,
 richten sich die Gebühren nach dem Tarif im Anhang zur Öffentlichkeitsverordnung
 vom 24. Mai 2006.
@@ -583,14 +646,16 @@ Art. 23
 
 Aufhebung bisherigen Rechts
 
-Das Reglement für das Bundesstrafgericht vom 20. Juni 200625 wird aufgehoben.
+Das Reglement für das Bundesstrafgericht vom 20. Juni 200632 wird aufgehoben.
 
-20
-21
-22
-23
-24
-25
+27
+28
+29
+30
+31
+32
+
+10
 
 SR 152.31
 SR 152.3
@@ -599,15 +664,20 @@ SR 173.110
 SR 173.110.210.2
 [AS 2006 4459, 2008 2115]
 
-9
+Organisationsreglement BStGer
 
-173.713.161
 Art. 24
 
-Eidgenössische richterliche Behörden
+173.713.161
 
 Inkrafttreten
 
 Dieses Reglement tritt am 1. Januar 2011 in Kraft.
 
-10
+11
+
+173.713.161
+
+12
+
+Eidgenössische richterliche Behörden
