@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "885"
 title: "Gesetz über die Familienzulagen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/58122/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/184855/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10996"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 885
 Gesetz
 über die Familienzulagen
 (Kantonales Familienzulagengesetz, FZG)
-vom 8. September 2008 (Stand 1. Januar 2013)
+vom 8. September 2008 (Stand 1. Januar 2019)
 
 Der Kantonsrat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 22. April 2008 1,
@@ -66,7 +66,7 @@ c.
 die Personen, die als Selbständigerwerbende obligatorisch in der AHV versichert
 sind,
 d.
-die Nichterwerbstätigen nach Artikel 19 Absätze 1 und 1 bis des Familienzulagengesetzes, die im Kanton Wohnsitz haben.
+die Nichterwerbstätigen nach Artikel 19 Absätze 1 und 1bis des Familienzulagengesetzes, die im Kanton Wohnsitz haben.
 2
 Als Arbeitnehmer oder Arbeitnehmerin im Sinn von Absatz 1b gelten Personen, die im
 Kanton für die AHV erfasst sind.
@@ -128,7 +128,7 @@ die Familienausgleichskassen, welche durch die AHV-Ausgleichskassen geführt
 werden.
 2
 Familienausgleichskassen gemäss Absatz 1b, die im Kanton tätig sein wollen, haben
-sich bei der Geschäftsstelle der kantonalen Aufsichtskommission anzumelden.
+sich bei der Geschäftsstelle der kantonalen Aufsichtsbehörde anzumelden. *
 1
 
 § 7
@@ -254,17 +254,18 @@ Er setzt die Beiträge an die Familienausgleichskasse des Kantons Luzern fest un
 
 § 13
 
-Kantonale Aufsichtskommission
-Die Aufsichtskommission für die Ausgleichskasse Luzern überwacht als kantonale
-Aufsichtskommission die Familienausgleichskassen, die im Kanton tätig sind.
+Kantonale Aufsichtsbehörde *
+Der Verwaltungsrat für die Ausgleichskasse Luzern gemäss dem Gesetz über das Sozialversicherungszentrum vom 10. September 20185 ist die kantonale Aufsichtsbehörde
+über die Familienausgleichskassen, die im Kanton tätig sind. *
 1
 
 2
 
-Die Ausgleichskasse Luzern führt die Geschäftsstelle der kantonalen Aufsichtskommission als übertragene Aufgabe. Der Kanton vergütet der Ausgleichskasse die daraus entstehenden Kosten.
+Die Ausgleichskasse Luzern führt die Geschäftsstelle der kantonalen Aufsichtsbehörde
+als übertragene Aufgabe. Der Kanton vergütet der Ausgleichskasse die daraus entstehenden Kosten. *
 3
 
-Die kantonale Aufsichtskommission hat insbesondere folgende Aufgaben:
+Die kantonale Aufsichtsbehörde hat insbesondere folgende Aufgaben: *
 a.
 Beratung des Regierungsrates in Fragen der Familienzulagenordnung und bei der
 Genehmigung der Jahresrechnung und des Jahresberichts der Familienausgleichskasse des Kantons Luzern,
@@ -280,12 +281,18 @@ f.
 Verfügen von Massnahmen gegenüber Familienausgleichskassen, die ihre gesetzlichen Aufgaben oder Pflichten nicht oder mangelhaft erfüllen,
 g.
 Festsetzung des Beitrages an die Verbandsabrechnungsstellen für deren Verwaltungskosten gemäss § 9 Absatz 4.
-4
-Die im Kanton Luzern tätigen Familienausgleichskassen haben der kantonalen Aufsichtskommission oder deren Geschäftsstelle die verlangten Auskünfte über die Geschäftsführung zu erteilen.
+
+5
+
+SRL Nr. 880
 
 6
 
 Nr. 885
+
+4
+
+Die im Kanton Luzern tätigen Familienausgleichskassen haben der kantonalen Aufsichtsbehörde oder deren Geschäftsstelle die verlangten Auskünfte über die Geschäftsführung zu erteilen. *
 
 4 Finanzierung
 4.1 Allgemeine Bestimmungen
@@ -331,16 +338,16 @@ wie auf denjenigen der Arbeitnehmerinnen und Arbeitnehmer.
 Das AHV-pflichtige Einkommen aus selbständiger Erwerbstätigkeit wird von den
 kantonalen Steuerbehörden analog Artikel 9 AHVG ermittelt und den zuständigen Familienausgleichskassen mitgeteilt.
 
+Nr. 885
+
+7
+
 § 18
 
 Verwendung der Beiträge
 Die Beiträge der Arbeitgeber und der Selbständigerwerbenden sowie die Erträge aus
 Anlagen dürfen nur zur Finanzierung der Familienzulagen, zur Deckung der angemessenen Verwaltungskosten, zur Äufnung der Schwankungsreserven und für allfällige Zahlungen in den Lastenausgleich verwendet werden.
 1
-
-Nr. 885
-
-7
 
 4.2 Lastenausgleich
 § 19
@@ -373,7 +380,7 @@ AHV-pflichtigen jährlichen Lohnsummen zuzüglich der für die Beiträge massgeb
 AHV-pflichtigen jährlichen Einkommen aus selbständiger Erwerbstätigkeit ihrer Mitglieder. *
 4
 
-Die Familienausgleichskassen haben der Geschäftsstelle der kantonalen Aufsichts-kommission bis spätestens am 31. März des folgenden Jahres zu melden: *
+Die Familienausgleichskassen haben der Geschäftsstelle der kantonalen Aufsichtskommission bis spätestens am 31. März des folgenden Jahres zu melden: *
 a.
 die ausbezahlten Familienzulagen,
 b.
@@ -381,6 +388,10 @@ die AHV-pflichtigen jährlichen Lohnsummen,
 c.
 die für die Beiträge massgebenden AHV-pflichtigen jährlichen Einkommen aus
 selbständiger Erwerbstätigkeit.
+
+8
+
+Nr. 885
 
 § 21
 
@@ -394,10 +405,6 @@ Familienausgleichskassen, deren eigener Risikosatz über dem durchschnittlichen 
 3
 
 Die Zahlungen in den Lastenausgleich werden innert 30 Tagen nach der Rechnungsstellung fällig. Die Zahlungen aus dem Lastenausgleich werden jeweils am 31. Mai fällig. Nach Ablauf der Fälligkeit ist ein Verzugs- beziehungsweise Vergütungszins geschuldet.
-
-8
-
-Nr. 885
 
 § 22
 
@@ -439,6 +446,11 @@ bisherigem Recht nachbezahlt oder zurückgefordert.
 
 Beiträge, welche für die Zeit vor Inkrafttreten dieses Gesetzes geschuldet sind, werden
 nach bisherigem Recht eingefordert.
+
+Nr. 885
+
+9
+
 3
 
 Die monatliche Kinderzulage von 210 Franken vom 12. bis zum vollendeten 16. Altersjahr wird so lange ausgerichtet, bis die Kinderzulage gemäss dem Familienzulagengesetz diesen Wert erreicht.
@@ -456,34 +468,30 @@ die AHV-pflichtigen Lohnsummen im Jahr 2012. Die verteilten Reserven dürfen nur
 die Finanzierung der Familienzulagen verwendet werden.
 1
 
-Nr. 885
-
 § 26
 
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a.
-Gesetz über die Familienzulagen vom 10. März 19815,
+Gesetz über die Familienzulagen vom 10. März 19816,
 b.
 Grossratsbeschluss über die Anpassung der Familienzulagen vom 6. November
-20076.
+20077.
 1
 
 § 27
 
 Inkrafttreten
-Das Gesetz tritt am 1. Januar 2009 in Kraft. Es unterliegt dem fakultativen Referendum7.
+Das Gesetz tritt am 1. Januar 2009 in Kraft. Es unterliegt dem fakultativen Referendum8.
 1
 
-5
 6
 7
+8
 
 G 1981 60 (SRL Nr. 885)
 G 2007 321 (SRL Nr. 885c)
 Die Referendumsfrist lief am 12. November 2008 unbenützt ab (K 2008 2961).
-
-9
 
 10
 
@@ -497,12 +505,18 @@ Erlass
 § 2 Abs. 1
 §3
 § 4 Abs. 2
+§ 6 Abs. 2
 §8
 § 9 Abs. 1, b.
 § 9 Abs. 1, c.
 § 9 Abs. 3
 § 11
 § 11 Abs. 2
+§ 13
+§ 13 Abs. 1
+§ 13 Abs. 2
+§ 13 Abs. 3
+§ 13 Abs. 4
 § 17
 § 20 Abs. 2
 § 20 Abs. 3
@@ -516,12 +530,18 @@ Beschlussdatum
 10.09.2012
 10.09.2012
 10.09.2012
+10.09.2018
 10.09.2012
 10.09.2012
 10.09.2012
 10.09.2012
 10.09.2012
 10.09.2012
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
 10.09.2012
 10.09.2012
 10.09.2012
@@ -535,12 +555,18 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2019
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2013
 01.01.2013
 01.01.2013
@@ -558,8 +584,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
 Titel geändert
 eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -573,12 +605,18 @@ G 2012 243
 G 2012 243
 G 2012 243
 G 2012 243
+G 2018-066
 G 2012 243
 G 2012 243
 G 2012 243
 G 2012 243
 G 2012 243
 G 2012 243
+G 2018-066
+G 2018-066
+G 2018-066
+G 2018-066
+G 2018-066
 G 2012 243
 G 2012 243
 G 2012 243
@@ -608,6 +646,12 @@ Beschlussdatum
 10.09.2012
 10.09.2012
 10.09.2012
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
 
 Inkrafttreten
 01.01.2009
@@ -627,6 +671,12 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
@@ -646,6 +696,12 @@ Erlass
 § 20 Abs. 3
 § 20 Abs. 4
 § 25a
+§ 6 Abs. 2
+§ 13
+§ 13 Abs. 1
+§ 13 Abs. 2
+§ 13 Abs. 3
+§ 13 Abs. 4
 
 Änderung
 Erstfassung
@@ -665,6 +721,12 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 K 2008 2400 | G 2008 386
@@ -684,3 +746,9 @@ G 2012 243
 G 2012 243
 G 2012 243
 G 2012 243
+G 2018-066
+G 2018-066
+G 2018-066
+G 2018-066
+G 2018-066
+G 2018-066
