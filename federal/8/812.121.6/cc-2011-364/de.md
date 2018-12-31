@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/364"
 title: "Verordnung vom 25. Mai 2011 über Betäubungsmittelsucht und andere suchtbedingte Störungen (Betäubungsmittelsuchtverordnung, BetmSV)"
 short: "BetmSV"
 lang: "de"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/364/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-364-20110701-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/364/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-364-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ suchtbedingte Störungen
 812.121.6
 
 (Betäubungsmittelsuchtverordnung, BetmSV)
-vom 25. Mai 2011 (Stand am 1. Juli 2011)
+vom 25. Mai 2011 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3b Absatz 2, 3d Absatz 5, 3e Absätze 2 und 3,
@@ -105,9 +105,10 @@ psychoaktive Substanz: ein die Psyche des Menschen beeinflussender Stoff;
 
 g.
 
-schwer heroinabhängig: als schwer heroinabhängig gilt, wer die Diagnosedefinition nach der Internationalen Klassifikation der Krankheiten der Weltgesundheitsorganisation (WHO), International Statistical Classification of
-Diseases and Related Health Problems, ICD-10 F11.2 in der Version 2007,
-publiziert im Januar 2008, erfüllt2;
+schwer heroinabhängig: als schwer heroinabhängig gilt, wer die Diagnosedefinition nach der Internationalen Klassifikation der Krankheiten der
+Weltgesundheitsorganisation (WHO), International Statistical Classification
+of Diseases and Related Health Problems, ICD-10 F11.2 in der Version
+2007, publiziert im Januar 2008, erfüllt2;
 
 h.
 
@@ -571,9 +572,9 @@ Heilmittel
 
 Patientenbewilligung
 
-1 Das BAG erteilt einer Patientin oder einem Patienten eine Bewilligung zur diace-
+1 Das BAG erteilt einer Patientin oder einem Patienten eine Bewilligung zur di-
 
-tylmorphingestützten Behandlung (Patientenbewilligung), wenn:
+acetylmorphingestützten Behandlung (Patientenbewilligung), wenn:
 a.
 
 die Aufnahmekriterien gemäss Artikel 10 erfüllt sind;
@@ -751,20 +752,14 @@ b.
 
 für die Bewilligung nach Absatz 1 Buchstabe b der Nachweis, dass die Voraussetzungen der guten Laborpraxis eingehalten werden;
 
-c.
-
-für die Bewilligung nach Absatz 1 Buchstabe c der Nachweis, dass die Regeln nach Artikel 4 Absatz 2 der Arzneimittel-Bewilligungsverordnung vom
-17. Oktober 20014 und die Bestimmungen über die klinischen Versuche
-nach dem Heilmittelgesetz vom 15. Dezember 20005 und der Verordnung
-vom 17. Oktober 20016 über klinische Versuche mit Heilmitteln eingehalten
-werden;
-
+c.4 für die Bewilligung nach Absatz 1 Buchstabe c der Nachweis, dass die Regeln der Guten Herstellungspraxis nach Anhang 1 der ArzneimittelBewilligungsverordnung vom 14. November 20185 und die Bestimmungen
+über die klinischen Versuche nach dem Heilmittelgesetz vom 15. Dezember
+20006 und der Verordnung vom 20. September 20137 über klinische Versuche eingehalten werden;
 d.
-
-für die Bewilligung nach Absatz 1 Buchstaben d und e eine schriftliche Erklärung der Patientin oder des Patienten, wonach sie oder er mit der Anwendung einverstanden ist.
 
 Art. 29
 
+für die Bewilligung nach Absatz 1 Buchstaben d und e eine schriftliche Erklärung der Patientin oder des Patienten, wonach sie oder er mit der Anwendung einverstanden ist.
 Kontrolle
 
 Das BAG kontrolliert die Inhaberinnen und Inhaber von Ausnahmebewilligungen
@@ -786,12 +781,15 @@ der bewilligten Kredite Finanzhilfen gewähren.
 4
 5
 6
+7
 
 10
 
+Fassung gemäss Anhang 8 Ziff. II 2 der Arzneimittel-Bewilligungsverordnung vom
+14. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5029).
 SR 812.212.1
 SR 812.21
-SR 812.214.2
+SR 810.305
 
 Betäubungsmittelsuchtverordnung
 
@@ -918,7 +916,7 @@ lichen Sachkenntnis und der Funktionsstufe des ausführenden Personals, 100 bis
 250 Franken.
 4 Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestim-
 
-mungen der Allgemeinen Gebührenverordnung vom 8. September 20047.
+mungen der Allgemeinen Gebührenverordnung vom 8. September 20048.
 Art. 39
 
 Spezielle Gebühren
@@ -931,7 +929,7 @@ Gebührenfreiheit
 Keine Gebühren werden erhoben für:
 a.
 
-7
+8
 
 12
 
@@ -1041,12 +1039,12 @@ Aufhebung bisherigen Rechts
 Die folgenden Verordnungen werden aufgehoben:
 1.
 
-die Verordnung vom 8. März 19998 über die ärztliche Verschreibung von
+die Verordnung vom 8. März 19999 über die ärztliche Verschreibung von
 Heroin;
 
 2.
 
-die Verordnung vom 23. Oktober 19789 über Gebühren für das Betäubungsmittellaboratorium des Eidgenössischen Gesundheitsamtes.
+die Verordnung vom 23. Oktober 197810 über Gebühren für das Betäubungsmittellaboratorium des Eidgenössischen Gesundheitsamtes.
 
 Art. 47
 
@@ -1059,8 +1057,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2011 in Kraft.
 
-8
 9
+10
 
 14
 

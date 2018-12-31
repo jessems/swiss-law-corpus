@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/364"
 title: "Ordinanza del 25 maggio 2011 sulla dipendenza da stupefacenti e sulle altre turbe legate alla dipendenza (Ordinanza sulla dipendenza da stupefacenti, ODStup)"
 short: "ODStup"
 lang: "it"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/364/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-364-20110701-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/364/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-364-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sulla dipendenza da stupefacenti e sulle altre turbe legate
 alla dipendenza
 (Ordinanza sulla dipendenza da stupefacenti, ODStup)
-del 25 maggio 2011 (Stato 1° luglio 2011)
+del 25 maggio 2011 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3b capoverso 2, 3d capoverso 5, 3e capoversi 2 e 3, 3f capoverso 3,
@@ -159,7 +159,7 @@ consultato all’indirizzo Internet http://apps.who.int/classifications/apps/icd
 La definizione dell’OMS è disponibile gratuitamente presso l’Ufficio federale della sanità
 pubblica, Divisione programmi nazionali di prevenzione, 3003 Berna e può essere consultata all’indirizzo Internet http://apps.who.int/gb/bd/PDF/bd47/EN/constitution-en.pdf/.
 
-Ordinanza sulla dipendenza da stupefacenti
+O sulla dipendenza da stupefacenti
 
 812.121.6
 
@@ -322,8 +322,8 @@ il servizio preposto alla dispensazione.
 zione.
 
 Sezione 3:
-Disposizioni particolari concernenti le cure basate sulla prescrizione
-di diacetilmorfina
+Disposizioni particolari concernenti le cure basate sulla prescrizione di
+diacetilmorfina
 Art. 10
 1È
 
@@ -334,7 +334,7 @@ paziente che:
 
 4
 
-Ordinanza sulla dipendenza da stupefacenti
+O sulla dipendenza da stupefacenti
 
 812.121.6
 
@@ -497,7 +497,7 @@ a.
 è stata rilasciata l’autorizzazione cantonale di cui all’articolo 3e capoverso 1
 LStup;
 
-Ordinanza sulla dipendenza da stupefacenti
+O sulla dipendenza da stupefacenti
 
 b.
 
@@ -657,7 +657,7 @@ l’UFSP può consultare le cartelle cliniche e i piani di cura dei pazienti.
 
 8
 
-Ordinanza sulla dipendenza da stupefacenti
+O sulla dipendenza da stupefacenti
 
 812.121.6
 
@@ -756,20 +756,18 @@ b.
 per ottenere l’autorizzazione secondo il capoverso 1 lettera b va fornita la
 prova che i presupposti della buona prassi di laboratorio sono rispettati;
 
-c.
-
-per ottenere l’autorizzazione secondo il capoverso 1 lettera c va fornita la
-prova che sono rispettate le regole previste nell’articolo 4 capoverso 2
-dell’ordinanza del 17 ottobre 20014 sulle autorizzazioni nel settore dei medicamenti e le disposizioni sulle sperimentazioni cliniche previste nella legge
-del 15 dicembre 20005 sugli agenti terapeutici e nell’ordinanza del 17 ottobre 20016 sulle sperimentazioni cliniche con agenti terapeutici;
-
+c.4 per ottenere l’autorizzazione secondo il capoverso 1 lettera c va fornita la
+prova che sono rispettate le norme della Buona prassi di fabbricazione di cui
+all’allegato 1 dell’ordinanza del 14 novembre 20185 sull’autorizzazione dei
+medicamenti e le disposizioni sulle sperimentazioni cliniche previste nella
+legge del 15 dicembre 20006 sugli agenti terapeutici e l’ordinanza del
+20 settembre 20137 sulle sperimentazioni cliniche con agenti terapeutici;
 d.
-
-per ottenere l’autorizzazione secondo il capoverso 1 lettere d ed e va fornita
-una dichiarazione scritta del paziente con cui egli consente alla somministrazione.
 
 Art. 29
 
+per ottenere l’autorizzazione secondo il capoverso 1 lettere d ed e va fornita
+una dichiarazione scritta del paziente con cui egli consente alla somministrazione.
 Controllo
 
 L’UFSP controlla i titolari di autorizzazioni eccezionali riguardanti stupefacenti
@@ -797,14 +795,17 @@ con le autorità e con le organizzazioni specializzate. A tal fine tiene conto d
 4
 5
 6
+7
 
 10
 
+Nuovo testo giusta il n. II 2 dell’all. 8 all’O del 14 nov. 2018 sull’autorizzazione dei
+medicamenti, in vigore dal 1° gen. 2019 (RU 2018 5029).
 RS 812.212.1
 RS 812.21
-RS 812.214.2
+RS 810.305
 
-Ordinanza sulla dipendenza da stupefacenti
+O sulla dipendenza da stupefacenti
 
 Art. 32
 
@@ -920,7 +921,7 @@ a seconda delle qualifiche e del livello gerarchico degli impiegati che eseguono
 lavoro.
 4 Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposi-
 
-zioni dell’ordinanza generale dell’ 8 settembre 20047 sugli emolumenti.
+zioni dell’ordinanza generale dell’ 8 settembre 20048 sugli emolumenti.
 Art. 39
 
 Emolumenti speciali
@@ -933,7 +934,7 @@ Esenzione dagli emolumenti
 
 Sono esenti da emolumenti:
 
-7
+8
 
 12
 
@@ -952,7 +953,7 @@ le autorizzazioni eccezionali nell’ambito di misure di lotta secondo l’artic
 
 RS 172.041.1
 
-Ordinanza sulla dipendenza da stupefacenti
+O sulla dipendenza da stupefacenti
 
 812.121.6
 
@@ -1048,11 +1049,12 @@ Diritto previgente: abrogazione
 Le seguenti ordinanze sono abrogate:
 1.
 
-ordinanza dell’8 marzo 19998 concernente la prescrizione medica di eroina;
+ordinanza dell’8 marzo 19999 concernente la prescrizione medica di eroina;
 
 2.
 
-ordinanza del 23 ottobre 19789 che fissa gli emolumenti del Laboratorio degli stupefacenti del Servizio federale dell’igiene pubblica.
+ordinanza del 23 ottobre 197810 che fissa gli emolumenti del Laboratorio
+degli stupefacenti del Servizio federale dell’igiene pubblica.
 
 Art. 47
 
@@ -1066,8 +1068,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2011.
 
-8
 9
+10
 
 14
 
