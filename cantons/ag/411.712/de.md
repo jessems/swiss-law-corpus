@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.712"
 title: "Verordnung über die Entschädigung der Mitglieder des Erziehungsrats"
 lang: "de"
-version: "2007-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.712/versions/630/show_as_json"
+version: "2019-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.712/versions/2671/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1269"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Entschädigung der Mitglieder des Erziehungsrats
 
-Vom 20.12.2006 (Stand 01.03.2007)
+Vom 20.12.2006 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -23,19 +23,19 @@ beschliesst:
 
 ###### § 1 Pauschale Jahresentschädigung
 
-<sup>1</sup> Für die Vor- und Nachbereitung von Sitzungen im Plenum und in den Kommissionen sowie für die Wahrnehmung weiterer amtlicher Verpflichtungen wird eine pauschale Jahresentschädigung von Fr. 25'000.– ausgerichtet.
+<sup>1</sup> Die Mitglieder des Erziehungsrats erhalten für ihre Tätigkeit, insbesondere die Vor- und Nachbereitung von Sitzungen, und die damit verbundenen Auslagen eine pauschale Jahresentschädigung von Fr. 8'000.–. \*
+
+<sup>2</sup> Für die Präsidien von Kommissionen kann die Jahrespauschale um bis zu Fr. 5'000.– erhöht werden. \*
 
 ###### § 2 Anteilsmässige Entschädigung
 
 <sup>1</sup> Mitglieder, die während des Kalenderjahres in ihr Amt eintreten oder daraus ausscheiden, erhalten die Entschädigung anteilsmässig.
 
-###### § 3 Sitzungsgelder und Spesen
+###### § 3 Sitzungsgelder \*
 
-<sup>1</sup> Die Mitglieder des Erziehungsrats erhalten für die Teilnahme an Sitzungen Sitzungsgelder und für die Anfertigung von Protokollen im Zusammenhang mit ihrer Tätigkeit in Kommissionen den Ersatz ihrer Auslagen gemäss Dekret über Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000.
+<sup>1</sup> Die Mitglieder des Erziehungsrats erhalten für die Teilnahme an Sitzungen in Arbeitsgruppen und Kommissionen Sitzungsgelder gemäss dem Dekret über Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000[^3]. \*
 
-###### § 4 Anpassung der Entschädigung
-
-<sup>1</sup> Die Entschädigung unterliegt der gleichen Entwicklung wie die der Personalgruppen mit festem Grundgehalt gemäss § 22 des Dekrets über die Löhne des kantonalen Personals (Lohndekret) vom 30. November 1999[^3].
+###### § 4 \* …
 
 ###### § 5 Publikation und Inkrafttreten
 
@@ -60,13 +60,23 @@ Dr. Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 20.12.2006 | 01.03.2007 | Erlass | Erstfassung | 2007 S. 3 |
+| 24.10.2018 | 01.01.2019 | § 1 Abs. 1 | geändert | 2018/7-12 |
+| 24.10.2018 | 01.01.2019 | § 1 Abs. 2 | eingefügt | 2018/7-12 |
+| 24.10.2018 | 01.01.2019 | § 3 | Titel geändert | 2018/7-12 |
+| 24.10.2018 | 01.01.2019 | § 3 Abs. 1 | geändert | 2018/7-12 |
+| 24.10.2018 | 01.01.2019 | § 4 | aufgehoben | 2018/7-12 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.12.2006 | 01.03.2007 | Erstfassung | 2007 S. 3 |
+| § 1 Abs. 1 | 24.10.2018 | 01.01.2019 | geändert | 2018/7-12 |
+| § 1 Abs. 2 | 24.10.2018 | 01.01.2019 | eingefügt | 2018/7-12 |
+| § 3 | 24.10.2018 | 01.01.2019 | Titel geändert | 2018/7-12 |
+| § 3 Abs. 1 | 24.10.2018 | 01.01.2019 | geändert | 2018/7-12 |
+| § 4 | 24.10.2018 | 01.01.2019 | aufgehoben | 2018/7-12 |
 
 [^1]: SAR 401.100
 [^2]: SAR 165.170
-[^3]: SAR 165.130
+[^3]: SAR 165.170
