@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "233.12"
 title: "Verordnung über den Online-Zugriff auf die Protokolle und Register der Betreibungs- und Konkursämter"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/10467/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/248407/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2826"
 format: "pdf"
 ---
@@ -16,19 +16,17 @@ format: "pdf"
 Verordnung
 über den Online-Zugriff auf die Protokolle und Register
 der Betreibungs- und Konkursämter
-Vom 6. Dezember 2005 (Stand 1. Januar 2015)
-
+Vom 6. Dezember 2005 (Stand 1. Januar 2019)
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 74 Absatz 2 der Verfassung vom 17. Mai 19841) des Kantons
-Basel-Landschaft sowie § 2a Absatz 2 des Einführungsgesetzes vom 19. September 19962) zum Bundesgesetz über Schuldbetreibung und Konkurs (EG
+gestützt auf § 74 Absatz 2 der Verfassung vom 17. Mai 19841) des Kantons Basel-Landschaft sowie § 2a Absatz 2 des Einführungsgesetzes vom 19. September 19962) zum Bundesgesetz über Schuldbetreibung und Konkurs (EG
 SchKG),
 beschliesst:
 § 1
 Online-Zugriff, Umfang
 1
 Zur Erfüllung ihrer gesetzlichen Aufgaben erhalten die berechtigten Gerichtsund Verwaltungsbehörden einen Online-Zugriff auf die Protokolle und Register
-der Betreibungs- und Konkursämter im Rahmen von Artikel 8a Absätze 3 und
-4 SchKG.
+der Betreibungs- und Konkursämter im Rahmen von Artikel 8a Absätze 3 und 4
+SchKG.
 2
 Die Suche erfolgt nach Vorname und Name der Schuldnerschaft.
 3
@@ -44,8 +42,7 @@ Konkurseröffnung, Datum Konkursschluss usw. sowie die Konkursverlustschein-Summ
 Berechtigte Gerichts- und Verwaltungsbehörden
 1
 Einen Online-Zugriff erhalten:
-a.
-das Amt für Migration;
+a. * das Amt für Migration und Bürgerrecht;
 b.
 das Amt für Militär und Bevölkerungsschutz: Wehrpflichtersatz;
 *
@@ -80,7 +77,7 @@ s. *
 
 die Zivilkreisgerichte: Inkasso;
 der Bereich Zivilrecht: Inkasso, Betreibungsämter, Erbschaftsämter,
-Konkursämter, Bürgerrechts- und Adoptionswesen;
+Konkursämter, Adoptionswesen;
 das Generalsekretariat der Bau- und Umweltschutzdirektion: Inkasso,
 Wirtschaft und Finanzen, Zentrale Beschaffungsstelle;
 das Generalsekretariat der Finanz- und Kirchendirektion: Steuererlass;
@@ -135,15 +132,15 @@ stellen nur ein Informationsmittel dar.
 2
 Für die Richtigkeit dieser Daten wird jede Gewährleistung ausgeschlossen.
 3
-Rechtswirkung haben nur die von den Betreibungs- und Konkursämtern aus gestellten Registerauszüge.
+Rechtswirkung haben nur die von den Betreibungs- und Konkursämtern ausgestellten Registerauszüge.
 § 6
 Inkrafttreten
 1
-Sobald die Genehmigung des Bundes vorliegt 1), legt der Regierungsrat den
-Zeitpunkt des Inkrafttretens fest2).
+Sobald die Genehmigung des Bundes vorliegt3), legt der Regierungsrat den
+Zeitpunkt des Inkrafttretens fest4).
 
-1) Vom Bund genehmigt am 11. Januar 2006.
-2) Vom Regierungsrat am 24. Januar 2006 auf den 1. Februar 2006 in Kraft gesetzt.
+3) Vom Bund genehmigt am 11. Januar 2006.
+4) Vom Regierungsrat am 24. Januar 2006 auf den 1. Februar 2006 in Kraft gesetzt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -208,7 +205,7 @@ GS 36.327
 
 01.01.2012
 
-§ 2 Abs. 1, lit. e.
+§ 2 Abs. 1, Bst. e.
 
 geändert
 
@@ -218,7 +215,7 @@ mit GS 37.681
 
 01.01.2012
 
-§ 2 Abs. 1, lit. h.
+§ 2 Abs. 1, Bst. h.
 
 geändert
 
@@ -228,7 +225,7 @@ mit GS 37.681
 
 01.01.2012
 
-§ 2 Abs. 1, lit. i.
+§ 2 Abs. 1, Bst. i.
 
 geändert
 
@@ -238,7 +235,7 @@ mit GS 37.681
 
 01.01.2012
 
-§ 2 Abs. 1, lit. q.
+§ 2 Abs. 1, Bst. q.
 
 geändert
 
@@ -248,7 +245,7 @@ mit GS 37.681
 
 01.01.2012
 
-§ 2 Abs. 1, lit. s.
+§ 2 Abs. 1, Bst. s.
 
 eingefügt
 
@@ -258,7 +255,7 @@ mit GS 37.681
 
 01.01.2015
 
-§ 2 Abs. 1, lit. c.
+§ 2 Abs. 1, Bst. c.
 
 aufgehoben
 
@@ -268,11 +265,31 @@ GS 2014.107
 
 01.01.2015
 
-§ 2 Abs. 1, lit. d.
+§ 2 Abs. 1, Bst. d.
 
 geändert
 
 GS 2014.107
+
+05.06.2018
+
+01.01.2019
+
+§ 2 Abs. 1, Bst. a.
+
+geändert
+
+GS 2018.040
+
+05.06.2018
+
+01.01.2019
+
+§ 2 Abs. 1, Bst. e.
+
+geändert
+
+GS 2018.040
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -313,7 +330,17 @@ totalrevidiert
 
 GS 35.987
 
-§ 2 Abs. 1, lit. c.
+§ 2 Abs. 1, Bst. a.
+
+05.06.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.040
+
+§ 2 Abs. 1, Bst. c.
 
 28.10.2014
 
@@ -323,7 +350,7 @@ aufgehoben
 
 GS 2014.107
 
-§ 2 Abs. 1, lit. d.
+§ 2 Abs. 1, Bst. d.
 
 28.10.2014
 
@@ -333,7 +360,7 @@ geändert
 
 GS 2014.107
 
-§ 2 Abs. 1, lit. e.
+§ 2 Abs. 1, Bst. e.
 
 08.11.2011
 
@@ -343,7 +370,17 @@ geändert
 
 mit GS 37.681
 
-§ 2 Abs. 1, lit. h.
+§ 2 Abs. 1, Bst. e.
+
+05.06.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.040
+
+§ 2 Abs. 1, Bst. h.
 
 08.11.2011
 
@@ -353,7 +390,7 @@ geändert
 
 mit GS 37.681
 
-§ 2 Abs. 1, lit. i.
+§ 2 Abs. 1, Bst. i.
 
 08.11.2011
 
@@ -363,7 +400,7 @@ geändert
 
 mit GS 37.681
 
-§ 2 Abs. 1, lit. q.
+§ 2 Abs. 1, Bst. q.
 
 08.11.2011
 
@@ -373,7 +410,7 @@ geändert
 
 mit GS 37.681
 
-§ 2 Abs. 1, lit. s.
+§ 2 Abs. 1, Bst. s.
 
 08.11.2011
 
