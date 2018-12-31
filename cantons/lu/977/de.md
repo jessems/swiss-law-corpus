@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "977"
 title: "Vollzugsverordnung zum eidgenössischen Sprengstoffgesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/977/versions/3051/show_as_json"
+version: "2019-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/977/versions/3374/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10824"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung<br>zum eidgenössischen Sprengstoffgesetz
 
-vom 16.02.1981 (Stand 01.01.2010)
+vom 16.02.1981 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -49,9 +49,9 @@ beschliesst:
 - f. Überwachung des Verkehrs mit Sprengmitteln, pyrotechnischen Gegenständen und Schiesspulver (Art. 32 ff. Sprengstoffverordnung);
 - g. administrative Massnahmen (Art. 35 Sprengstoffgesetz).
 
-###### § 4 Die Dienststelle Wirtschaft und Arbeit[^7]
+###### § 4 Geschäftsfeld Wirtschaft und Arbeit \*
 
-<sup>1</sup> Der Dienststelle Wirtschaft und Arbeit obliegt der Vollzug der Massnahmen zum Schutze der Arbeitnehmer in Betrieben, die dem Arbeitsgesetz unterstehen (Art. 23 und 34 Sprengstoffgesetz).
+<sup>1</sup> Dem Geschäftsfeld Wirtschaft und Arbeit des Sozialversicherungszentrums obliegt der Vollzug der Massnahmen zum Schutze der Arbeitnehmer in Betrieben, die dem Arbeitsgesetz unterstehen (Art. 23 und 34 Sprengstoffgesetz). \*
 
 # 2 Verfahren
 
@@ -81,12 +81,12 @@ beschliesst:
 
 <sup>1</sup> Mit Inkrafttreten dieser Verordnung werden aufgehoben:
 
-- a. Verordnung über das Schiessen bei Hochzeiten und andern Festlichkeiten vom 10. April 1970[^8];
-- b. Beschluss über den Verkauf und das Abbrennen von Knallfeuerwerk vom 30. Januar 1947[^9].
+- a. Verordnung über das Schiessen bei Hochzeiten und andern Festlichkeiten vom 10. April 1970[^7];
+- b. Beschluss über den Verkauf und das Abbrennen von Knallfeuerwerk vom 30. Januar 1947[^8].
 
 ###### § 9 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. März 1981 in Kraft.[^10] Sie ist zu veröffentlichen.
+<sup>1</sup> Diese Verordnung tritt am 1. März 1981 in Kraft.[^9] Sie ist zu veröffentlichen.
 
 G 1981 41
 
@@ -95,6 +95,8 @@ G 1981 41
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 16.02.1981 | 01.03.1981 | Erstfassung | G 1981 41 |
+| § 4 | 20.11.2018 | 01.01.2019 | Titel geändert | G 2018-093 |
+| § 4 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | G 2018-093 |
 | § 6 Abs. 1 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
 | § 7 Abs. 2 | 16.12.2003 | 01.01.2004 | geändert | G 2003 463 |
 
@@ -105,6 +107,8 @@ G 1981 41
 | 16.02.1981 | 01.03.1981 | Erlass | Erstfassung | G 1981 41 |
 | 16.12.2003 | 01.01.2004 | § 7 Abs. 2 | geändert | G 2003 463 |
 | 11.12.2007 | 01.01.2008 | § 6 Abs. 1 | geändert | G 2007 445 |
+| 20.11.2018 | 01.01.2019 | § 4 | Titel geändert | G 2018-093 |
+| 20.11.2018 | 01.01.2019 | § 4 Abs. 1 | geändert | G 2018-093 |
 
 [^1]: SR 941.41
 [^2]: SRL Nr. 680
@@ -112,7 +116,6 @@ G 1981 41
 [^4]: SR 941.41. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^5]: SR 941.411. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 [^6]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde in den §§ 3 und 6 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^7]: Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde die Bezeichnung «Amt für Industrie, Gewerbe und Handel» durch «Dienststelle Wirtschaft und Arbeit» ersetzt.
-[^8]: V XVII 846
-[^9]: V XIV 18
-[^10]: Vom Bundesrat am 30. März 1981 genehmigt.
+[^7]: V XVII 846
+[^8]: V XIV 18
+[^9]: Vom Bundesrat am 30. März 1981 genehmigt.
