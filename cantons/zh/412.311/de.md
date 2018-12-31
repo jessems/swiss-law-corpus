@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.311"
 title: "Lehrpersonalverordnung"
 lang: "de"
-version: "2018-08-01"
-source: "https://zh.odat.ch/cc/412.311-101.html"
+version: "2019-01-01"
+source: "https://zh.odat.ch/cc/412.311-104.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22767"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -646,33 +646,33 @@ Bei einer Anstellung an Regelklassen der Kindergartenstufe vor Inkraftsetzung de
 
 |  | Stufe | Kategorie II<br>in Franken | Kategorie III<br>in Franken | Kategorie IV<br>in Franken | Kategorie V<br>in Franken |
 |---|---|---|---|---|---|
-| 2. Lohnmaximum | 27 | 137 084 | 146 464 | 156 660 | 167 726 |
-|  | 26 | 135 732 | 145 017 | 155 115 | 166 070 |
-|  | 25 | 134 380 | 143 572 | 153 570 | 164 414 |
-|  | 24 | 133 029 | 142 127 | 152 024 | 162 759 |
-| 1. Lohnmaximum | 23 | 131 677 | 140 680 | 150 479 | 161 104 |
-|  | 22 | 130 323 | 139 235 | 148 931 | 159 450 |
-|  | 21 | 128 971 | 137 792 | 147 385 | 157 795 |
-|  | 20 | 127 618 | 136 345 | 145 840 | 156 139 |
-|  | 19 | 126 263 | 134 899 | 144 291 | 154 483 |
-|  | 18 | 124 912 | 133 455 | 142 746 | 152 828 |
-|  | 17 | 123 561 | 132 008 | 141 200 | 151 173 |
-|  | 16 | 122 206 | 130 563 | 139 655 | 149 518 |
-|  | 15 | 120 853 | 129 116 | 138 109 | 147 863 |
-|  | 14 | 119 502 | 127 674 | 136 562 | 146 209 |
-|  | 13 | 118 147 | 126 228 | 135 018 | 144 553 |
-|  | 12 | 116 795 | 124 783 | 133 472 | 142 897 |
-|  | 11 | 115 442 | 123 337 | 131 926 | 141 241 |
-|  | 10 | 113 085 | 119 963 | 128 318 | 137 380 |
-|  | 9 | 109 927 | 116 590 | 124 709 | 133 516 |
-|  | 8 | 106 771 | 113 218 | 121 102 | 129 656 |
-|  | 7 | 103 612 | 110 645 | 117 496 | 125 795 |
-|  | 6 | 100 456 | 107 273 | 113 889 | 121 932 |
-|  | 5 | 97 302 | 103 899 | 111 080 | 118 069 |
-|  | 4 | 94 941 | 100 528 | 107 471 | 114 209 |
-|  | 3 | 91 784 | 97 155 | 103 867 | 111 143 |
-| Anlaufstufen | 2 | 88 626 | 94 580 | 100 257 | 107 283 |
-|  | 1 | 85 472 | 91 208 | 96 649 | 103 420 |
+| 2. Lohnmaximum | 27 | 138 455 | 147 929 | 158 227 | 169 403 |
+|  | 26 | 137 089 | 146 467 | 156 666 | 167 731 |
+|  | 25 | 135 724 | 145 008 | 155 106 | 166 058 |
+|  | 24 | 134 359 | 143 548 | 153 544 | 164 387 |
+| 1. Lohnmaximum | 23 | 132 994 | 142 087 | 151 984 | 162 715 |
+|  | 22 | 131 626 | 140 627 | 150 420 | 161 045 |
+|  | 21 | 130 261 | 139 170 | 148 859 | 159 373 |
+|  | 20 | 128 894 | 137 708 | 147 298 | 157 700 |
+|  | 19 | 127 526 | 136 248 | 145 734 | 156 028 |
+|  | 18 | 126 161 | 134 790 | 144 173 | 154 356 |
+|  | 17 | 124 797 | 133 328 | 142 612 | 152 685 |
+|  | 16 | 123 428 | 131 869 | 141 052 | 151 013 |
+|  | 15 | 122 062 | 130 407 | 139 490 | 149 342 |
+|  | 14 | 120 697 | 128 951 | 137 928 | 147 671 |
+|  | 13 | 119 328 | 127 490 | 136 368 | 145 999 |
+|  | 12 | 117 963 | 126 031 | 134 807 | 144 326 |
+|  | 11 | 116 596 | 124 570 | 133 245 | 142 653 |
+|  | 10 | 114 216 | 121 163 | 129 601 | 138 754 |
+|  | 9 | 111 026 | 117 756 | 125 956 | 134 851 |
+|  | 8 | 107 839 | 114 350 | 122 313 | 130 953 |
+|  | 7 | 104 648 | 111 751 | 118 671 | 127 053 |
+|  | 6 | 101 461 | 108 346 | 115 028 | 123 151 |
+|  | 5 | 98 275 | 104 938 | 112 191 | 119 250 |
+|  | 4 | 95 890 | 101 533 | 108 546 | 115 351 |
+|  | 3 | 92 702 | 98 127 | 104 906 | 112 254 |
+| Anlaufstufen | 2 | 89 512 | 95 526 | 101 260 | 108 356 |
+|  | 1 | 86 327 | 92 120 | 97 615 | 104 454 |
 
 ## B.[^39]
 
@@ -682,18 +682,18 @@ Bei einer Anstellung an Regelklassen der Kindergartenstufe vor Inkraftsetzung de
 
 | Anstellung | Lohn pro Unterrichtslektion in Franken |
 |---|---|
-| a. Lehrperson an Regelklassen auf der Kindergartenstufe | 84.40 |
-| b. Förderlehrperson auf der Kindergartenstufe ohne Lehrdiplom in Schulischer Heilpädagogik | 82.21 |
-| c. Förderlehrperson auf der Kindergartenstufe mit Lehrdiplom in Schulischer Heilpädagogik | 87.73 |
+| a. Lehrperson an Regelklassen auf der Kindergartenstufe | 85.25 |
+| b. Förderlehrperson auf der Kindergartenstufe ohne Lehrdiplom in Schulischer Heilpädagogik | 83.03 |
+| c. Förderlehrperson auf der Kindergartenstufe mit Lehrdiplom in Schulischer Heilpädagogik | 88.61 |
 | d. . . .<sup>[^41]</sup> |  |
-| e. Lehrperson und Fachlehrperson an Regelklassen der Primarstufe | 87.73 |
-| f. Lehrperson und Fachlehrperson an Aufnahmeklassen der Primarstufe | 87.73 |
-| g. Förderlehrperson und Lehrperson ohne Lehrdiplom in Schulischer Heilpädagogik sowie Fachlehrpersonen an Einschulungs- und Kleinklassen der Primarstufe | 87.73 |
-| h. Förderlehrperson und Lehrperson an Ein- schulungs- und Kleinklassen der Primarstufe mit Lehrdiplom in Schulischer Heilpädagogik | 92.96 |
-| i. Lehrperson und Fachlehrperson an Regelklassen der Sekundarstufe | 92.96 |
-| j. Lehrperson und Fachlehrperson an Aufnahmeklassen der Sekundarstufe | 92.96 |
-| k. Förderlehrperson und Lehrperson ohne Lehrdiplom in Schulischer Heilpädagogik sowie Fachlehrperson an Kleinklassen der Sekundarstufe | 92.96 |
-| l. Förderlehrperson und Lehrperson an Kleinklassen der Sekundarstufe mit Lehrdiplom in Schulischer Heilpädagogik | 99.47 |
+| e. Lehrperson und Fachlehrperson an Regelklassen der Primarstufe | 88.61 |
+| f. Lehrperson und Fachlehrperson an Aufnahmeklassen der Primarstufe | 88.61 |
+| g. Förderlehrperson und Lehrperson ohne Lehrdiplom in Schulischer Heilpädagogik sowie Fachlehrpersonen an Einschulungs- und Kleinklassen der Primarstufe | 88.61 |
+| h. Förderlehrperson und Lehrperson an Ein- schulungs- und Kleinklassen der Primarstufe mit Lehrdiplom in Schulischer Heilpädagogik | 93.89 |
+| i. Lehrperson und Fachlehrperson an Regelklassen der Sekundarstufe | 93.89 |
+| j. Lehrperson und Fachlehrperson an Aufnahmeklassen der Sekundarstufe | 93.89 |
+| k. Förderlehrperson und Lehrperson ohne Lehrdiplom in Schulischer Heilpädagogik sowie Fachlehrperson an Kleinklassen der Sekundarstufe | 93.89 |
+| l. Förderlehrperson und Lehrperson an Kleinklassen der Sekundarstufe mit Lehrdiplom in Schulischer Heilpädagogik | 100.47 |
 
 <sup>2</sup> Vikarinnen und Vikare ohne Lehrdiplom für die Volksschule erhalten den Lektionenansatz gemäss Abs. 1[^20]
 
@@ -742,7 +742,7 @@ Bei einer Anstellung an Regelklassen der Kindergartenstufe vor Inkraftsetzung de
 [^35]: Aufgehoben durch RRB vom 16. Februar 2011 (OS 66, 291; ABl 2011, 731). In Kraft seit 1. August 2011.
 [^36]: Fassung gemäss RRB vom 30. Mai 2001 (OS 56, 585). In Kraft seit 16. August 2001.
 [^37]: Fassung gemäss RRB vom 26. Oktober 2016 (OS 71, 454; ABl 2016-11-04). In Kraft seit 1. Dezember 2016.
-[^38]: Fassung gemäss RRB vom 1. November 2017 (OS 73, 20; ABl 2017-11-10). In Kraft seit 1. Januar 2018.
+[^38]: Fassung gemäss RRB vom 24. Oktober 2018 (OS 74, 6; ABl 2018-10-26). In Kraft seit 1. Januar 2019.
 [^39]: Aufgehoben durch RRB vom 26. Juni 2013 (OS 69, 244; ABl 2013-07-05). In Kraft seit 1. August 2014.
 [^40]: Fassung gemäss RRB vom 2. November 2011 (OS 67, 11; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
 [^41]: Aufgehoben durch RRB vom 18. März 2015 (OS 71, 79; ABl 2015-03-27). In Kraft seit 1. August 2017.
