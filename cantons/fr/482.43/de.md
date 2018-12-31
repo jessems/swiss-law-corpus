@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "482.43"
 title: "Beschluss über die Erhaltung des Baukulturgutes der Alpen"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/482.43/versions/5248/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/482.43/versions/5832/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5838"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über die Erhaltung des Baukulturgutes der Alpen
 
-vom 10.04.1990 (Fassung in Kraft getreten am 01.01.2018)
+vom 10.04.1990 (Fassung in Kraft getreten am 01.01.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -106,7 +106,7 @@ D = Ohne besondere Bewertung – Bauwerk, das keinen bezeichnenden Charakter hat
 
 Bei Gebäuden, für die ein Bundesbeitrag gewährt wird, wird der Beitragsansatz auf 20 % festgesetzt.
 
-<sup>3<sup>bis</sup></sup> Sind die Bundesmittel im Rahmen der Programmvereinbarung 2016–2020 ausgeschöpft, so kann für die vor dem 31. Dezember 2018 eingereichten Gesuche, welche die Voraussetzungen für die Bundesbeiträge erfüllen, der kantonale Anteil für die herkömmlichen Bedachungen mit Schindeln auf 20 % erhöht werden. Nach dieser Frist gilt Absatz 3.
+<sup>3<sup>bis</sup></sup> Sind die Bundesmittel im Rahmen der Programmvereinbarung ausgeschöpft, so kann für die vor dem 31. Dezember 2023 eingereichten Gesuche, welche die Voraussetzungen für die Bundesbeiträge erfüllen, der kantonale Anteil für die herkömmlichen Bedachungen mit Schindeln auf 20 % erhöht werden. Nach dieser Frist gilt Absatz 3.
 
 <sup>4</sup> Auf Anfrage klärt das Amt für Kulturgüter die Eigentümer über die allfälligen Schritte auf, die unternommen werden müssen, um Beiträge von anderen Behörden oder Institutionen zu erhalten.
 
@@ -180,6 +180,7 @@ BL/AGS 1990 f 117 / d 118
 | 28.08.2012 | Art. 10 | geändert | 01.09.2012 | 2012_069 |
 | 28.08.2012 | Art. 11 | geändert | 01.09.2012 | 2012_069 |
 | 19.12.2017 | Art. 8 | geändert | 01.01.2018 | 2017_120 |
+| 20.11.2018 | Art. 8 Abs. 3<sup>bis</sup> | geändert | 01.01.2019 | 2018_107 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -199,6 +200,7 @@ BL/AGS 1990 f 117 / d 118
 | Art. 8 | geändert | 07.12.2004 | 01.01.2005 | 2004_151 |
 | Art. 8 | geändert | 28.08.2012 | 01.09.2012 | 2012_069 |
 | Art. 8 | geändert | 19.12.2017 | 01.01.2018 | 2017_120 |
+| Art. 8 Abs. 3<sup>bis</sup> | geändert | 20.11.2018 | 01.01.2019 | 2018_107 |
 | Art. 10 | geändert | 28.08.2012 | 01.09.2012 | 2012_069 |
 | Art. 11 | geändert | 28.08.2012 | 01.09.2012 | 2012_069 |
 | Art. 15 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
