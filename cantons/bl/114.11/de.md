@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "114.11"
 title: "Verordnung zum Integrationsgesetz"
 lang: "de"
-version: "2013-03-01"
-source: "https://www.lexfind.ch/tolv/16144/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/16146/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3756"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Integrationsgesetz (Integrationsverordnung)
-Vom 18. Dezember 2007 (Stand 1. März 2013)
+Vom 18. Dezember 2007 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -92,8 +92,7 @@ die Befähigung zur Teilnahme am wirtschaftlichen, sozialen und kulturellen
 Leben (Art. 4 Absatz 2 AuG) und die Herstellung der Chancengleichheit
 (§ 1 Absatz 3 zweiter Satz IntegrG) zum Ziel.
 2
-Das Amt für Migration kann Integrationsvereinbarungen abschliessen mit
-Ausländerinnen und Ausländern:
+Das Amt für Migration und Bürgerrecht kann Integrationsvereinbarungen abschliessen mit Ausländerinnen und Ausländern: *
 a.
 die in den Kanton zuziehen und die aufgrund mangelnder Sprachkenntnisse nicht in der Lage sind, selbständig in den Angelegenheiten des täg lichen Lebens zu handeln, oder
 b.
@@ -290,6 +289,16 @@ totalrevidiert
 
 wg. GS 38.12
 
+05.06.2018
+
+01.01.2019
+
+§ 6 Abs. 2
+
+geändert
+
+GS 2018.040
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0491
@@ -348,6 +357,16 @@ wg. GS 38.12
 totalrevidiert
 
 wg. GS 38.12
+
+§ 6 Abs. 2
+
+05.06.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.040
 
 § 7 Abs. 2
 
