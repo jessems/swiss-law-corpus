@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "482.43"
 title: "Beschluss über die Erhaltung des Baukulturgutes der Alpen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/26893/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/26894/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5838"
 format: "pdf"
 ---
 
 482.43
 Beschluss über die Erhaltung des Baukulturgutes der Alpen
-vom 10.04.1990 (Fassung in Kraft getreten am 01.01.2018)
+vom 10.04.1990 (Fassung in Kraft getreten am 01.01.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Raumplanungs- und Baugesetz vom 9. Mai 1983 (RPBG);
@@ -120,8 +120,10 @@ der Arbeiten an das Amt für Kulturgüter zu richten.
 Der Beitragsansatz richtet sich nach der Klassifizierung des Gebäudes und
 nach der Art der Arbeiten. Er beträgt 9 % oder 13,5 % der Gesamtkosten der
 beitragsberechtigten Arbeiten, und zwar:
-Herkömmliche Schindelbeda- Übrige Elemente des Gechung
-bäudes
+Herkömmliche Schindelbedachung
+
+Übrige Elemente des Gebäudes
+
 Typologischer Wert A 13,5 %
 
 13,5 %
@@ -147,10 +149,7 @@ Bei Gebäuden, für die ein Bundesbeitrag gewährt wird, wird der Beitragsan sat
 Erhaltung des Baukulturgutes der Alpen – B
 3bis
 
-Sind die Bundesmittel im Rahmen der Programmvereinbarung 2016–
-2020 ausgeschöpft, so kann für die vor dem 31. Dezember 2018 eingereich ten Gesuche, welche die Voraussetzungen für die Bundesbeiträge erfüllen,
-der kantonale Anteil für die herkömmlichen Bedachungen mit Schindeln auf
-20 % erhöht werden. Nach dieser Frist gilt Absatz 3.
+Sind die Bundesmittel im Rahmen der Programmvereinbarung ausgeschöpft, so kann für die vor dem 31. Dezember 2023 eingereichten Gesu che, welche die Voraussetzungen für die Bundesbeiträge erfüllen, der kantonale Anteil für die herkömmlichen Bedachungen mit Schindeln auf 20 % erhöht werden. Nach dieser Frist gilt Absatz 3.
 4
 Auf Anfrage klärt das Amt für Kulturgüter die Eigentümer über die allfälli gen Schritte auf, die unternommen werden müssen, um Beiträge von ande ren Behörden oder Institutionen zu erhalten.
 Art. 9
@@ -230,7 +229,6 @@ aufzunehmen und im Sonderdruck herauszugeben.
 482.43
 
 Erhaltung des Baukulturgutes der Alpen – B
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 10.04.1990
@@ -251,6 +249,7 @@ Beschluss
 28.08.2012
 28.08.2012
 19.12.2017
+20.11.2018
 
 Berührtes Element
 Erlass
@@ -271,6 +270,7 @@ Art. 8
 Art. 10
 Art. 11
 Art. 8
+Art. 8 Abs. 3bis
 
 Änderungstyp
 Grunderlass
@@ -291,6 +291,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 Inkrafttreten
 01.06.1990
@@ -311,6 +312,7 @@ Inkrafttreten
 01.09.2012
 01.09.2012
 01.01.2018
+01.01.2019
 
 Quelle (ASF seit 2002)
 BL/AGS 1990 f 117 / d 118
@@ -331,6 +333,7 @@ BL/AGS 1993 f 373 / d 377
 2012_069
 2012_069
 2017_120
+2018_107
 
 Inkrafttreten
 01.06.1990
@@ -347,6 +350,7 @@ Inkrafttreten
 01.01.2005
 01.09.2012
 01.01.2018
+01.01.2019
 01.09.2012
 01.09.2012
 01.01.2003
@@ -367,6 +371,7 @@ BL/AGS 1993 f 373 / d 377
 2004_151
 2012_069
 2017_120
+2018_107
 2012_069
 2012_069
 2002_120
@@ -388,6 +393,7 @@ Art. 8
 Art. 8
 Art. 8
 Art. 8
+Art. 8 Abs. 3bis
 Art. 10
 Art. 11
 Art. 15
@@ -395,6 +401,7 @@ Art. 16
 
 Änderungstyp
 Grunderlass
+geändert
 geändert
 geändert
 geändert
@@ -428,6 +435,7 @@ Beschluss
 07.12.2004
 28.08.2012
 19.12.2017
+20.11.2018
 28.08.2012
 28.08.2012
 14.11.2002

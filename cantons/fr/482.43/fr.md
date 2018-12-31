@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "482.43"
 title: "Beschluss über die Erhaltung des Baukulturgutes der Alpen"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/26893/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/26894/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5838"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 482.43
 Arrêté relatif à la conservation du patrimoine architectural
 alpestre
-du 10.04.1990 (version entrée en vigueur le 01.01.2018)
+du 10.04.1990 (version entrée en vigueur le 01.01.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 9 mai 1983 sur l'aménagement du territoire et les constructions
@@ -123,7 +123,8 @@ La demande de subvention est adressée au Service des biens culturels avec
 un projet et un devis du coût des travaux.
 3
 Le taux de subvention est déterminé en fonction de la classification du bâtiment et de la nature des travaux. Il représente 9 % ou 13,5 % du coût global des travaux subventionnables, ainsi fixé:
-Toiture en bardeaux ou tavillons traditionnels
+Toiture en bardeaux ou tavillons
+traditionnels
 
 Autres éléments du bâtiment
 
@@ -152,11 +153,11 @@ Conservation du patrimoine architectural alpestre – A
 Pour les immeubles en faveur desquels une subvention fédérale est allouée,
 le taux de subvention est fixé à 20 %
 3bis
-En cas d'épuisement des moyens fédéraux de la convention programme
-2016–2020, le taux cantonal pour les couvertures en bardeaux ou tavillons
-traditionnels peut être augmenté à 20 % pour les demandes qui remplissent
-les conditions d'octroi de subvention fédérale et qui ont été déposées avant
-le 31 décembre 2018. Passé ce délai, l'alinéa 3 est applicable.
+En cas d'épuisement des moyens fédéraux de la convention programme,
+le taux cantonal pour les couvertures en bardeaux ou tavillons traditionnels
+peut être augmenté à 20 % pour les demandes remplissant les conditions
+d'octroi de subvention fédérale déposées avant le 31 décembre 2023. Passé
+ce délai, l'alinéa 3 est applicable.
 4
 Sur demande, le Service des biens culturels renseigne les propriétaires sur
 les démarches éventuelles à entreprendre en vue de l'octroi de subventions
@@ -236,7 +237,6 @@ Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
 482.43
 
 Conservation du patrimoine architectural alpestre – A
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
@@ -260,6 +260,7 @@ Elément touché
 28.08.2012
 28.08.2012
 19.12.2017
+20.11.2018
 
 Acte
 Art. 8
@@ -279,6 +280,7 @@ Art. 8
 Art. 10
 Art. 11
 Art. 8
+Art. 8 al. 3bis
 
 Type de
 modification
@@ -300,6 +302,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 
 Entrée en
 vigueur
@@ -321,6 +324,7 @@ vigueur
 01.09.2012
 01.09.2012
 01.01.2018
+01.01.2019
 
 Source (ROF depuis 2002)
 
@@ -340,6 +344,7 @@ vigueur
 01.01.2005
 01.09.2012
 01.01.2018
+01.01.2019
 01.09.2012
 01.09.2012
 01.01.2003
@@ -365,6 +370,7 @@ BL/AGS 1993 f 373 / d 377
 2012_069
 2012_069
 2017_120
+2018_107
 
 Tableau des modifications – Par article
 Elément touché
@@ -382,6 +388,7 @@ Art. 8
 Art. 8
 Art. 8
 Art. 8
+Art. 8 al. 3bis
 Art. 10
 Art. 11
 Art. 15
@@ -390,6 +397,7 @@ Art. 16
 Type de
 modification
 acte de base
+modifié
 modifié
 modifié
 modifié
@@ -423,6 +431,7 @@ Adoption
 07.12.2004
 28.08.2012
 19.12.2017
+20.11.2018
 28.08.2012
 28.08.2012
 14.11.2002
@@ -444,6 +453,7 @@ BL/AGS 1993 f 373 / d 377
 2004_151
 2012_069
 2017_120
+2018_107
 2012_069
 2012_069
 2002_120
