@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.112"
 title: "Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/90040/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/90041/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18147"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 177.112
 
 Verordnung des Regierungsrates über die Rechtsstellung
-des Staatspersonals
-vom 9. Dezember 2003 (Stand 1. Januar 2018)
+des Staatspersonals (RSV)
+vom 9. Dezember 2003 (Stand 1. Januar 2019)
 
 1. Allgemeine Bestimmungen
 1.1. Geltungsbereich
@@ -43,7 +43,7 @@ SR 220
 
 177.112
 
-RRV Rechtsstellung des Staatspersonals (RSV)
+RSV
 
 1.2. Begriffe
 § 3
@@ -78,7 +78,7 @@ Ausnahmen bewilligt werden.
 
 2
 
-RRV Rechtsstellung des Staatspersonals (RSV)
+RSV
 
 177.112
 
@@ -113,7 +113,7 @@ des Dienstverhältnisses.
 
 177.112
 
-RRV Rechtsstellung des Staatspersonals (RSV)
+RSV
 
 § 8
 Zuständigkeit des Personalamtes
@@ -148,7 +148,7 @@ Vorschlagsrecht für die von ihm delegierten Mitglieder.
 
 172.33
 
-RRV Rechtsstellung des Staatspersonals (RSV)
+RSV
 
 177.112
 
@@ -192,7 +192,7 @@ kürzere Dauer vereinbart wird.
 
 177.112
 
-RRV Rechtsstellung des Staatspersonals (RSV)
+RSV
 
 Bei einem Stellenwechsel innerhalb der kantonalen Verwaltung kann eine neue
 Probezeit angesetzt werden.
@@ -244,7 +244,7 @@ Gesetzes über die Verwaltungsrechtspflege 2) massgeblich.
 177.22
 170.1
 
-RRV Rechtsstellung des Staatspersonals (RSV)
+RSV
 
 3
 
@@ -295,7 +295,7 @@ SR 220
 
 177.112
 
-RRV Rechtsstellung des Staatspersonals (RSV)
+RSV
 
 § 22
 Fristlose Kündigung
@@ -334,7 +334,7 @@ während der Schwangerschaft und in den 16 Wochen nach der Niederkunft;
 
 8
 
-RRV Rechtsstellung des Staatspersonals (RSV)
+RSV
 
 177.112
 
@@ -379,7 +379,7 @@ SR 151.1
 
 177.112
 
-RRV Rechtsstellung des Staatspersonals (RSV)
+RSV
 
 Die Abgangsentschädigung beträgt im Regelfall bis höchstens sechs, in Ausnahmefällen bis höchstens 12 Monatslöhne. Sie wird von der Wahl- oder Anstellungsinstanz nach den Umständen des Einzelfalles mit Zustimmung des Personalamtes festgelegt. Dabei sind insbesondere das wirtschaftliche Fortkommen, die Dienstjahre sowie die persönlichen Verhältnisse zu berücksichtigen. Die Ausrichtung einer Abgangsentschädigung von mehr als sechs Monatslöhnen bedarf zusätzlich der Zustimmung des Regierungsrates. *
 3 Als Bemessungsgrundlage gilt eine Monatsgrundbesoldung (1/12 des Jahreslohnes). Bei Personen mit wechselndem Pensum werden zur Feststellung des massgeblichen Beschäftigungsgrades die vorausgegangenen fünf Kalenderjahre berücksichtigt. *
@@ -406,7 +406,7 @@ betrieblichen Veränderungen erfolgen.
 
 10
 
-RRV Rechtsstellung des Staatspersonals (RSV)
+RSV
 
 177.112
 
@@ -446,7 +446,7 @@ dem vollendeten 58. und dem vollendeten 65. Altersjahr erfolgen. *
 
 177.112
 
-RRV Rechtsstellung des Staatspersonals (RSV)
+RSV
 
 § 32
 Beendigung altershalber
@@ -479,7 +479,7 @@ Stelle aus betrieblichen Gründen aufgehoben werden muss und eine interne Verset
 
 12
 
-RRV Rechtsstellung des Staatspersonals (RSV)
+RSV
 
 177.112
 
@@ -511,7 +511,7 @@ und angemessen, so gewährt das Departement in der Regel durch Beizug einer juri
 
 177.112
 
-RRV Rechtsstellung des Staatspersonals (RSV)
+RSV
 
 Dieser Anspruch entfällt bei geringfügigen Übertretungen oder wenn die Mitarbeiterin oder der Mitarbeiter eine schwerwiegende und offenkundige Pflichtverletzung
 begangen hat. Er kann entfallen, wenn der Kanton Gegenpartei ist.
@@ -540,7 +540,7 @@ von Personendaten bewiesen werden kann, und auf die Sperrung von Personendaten.
 
 170.7
 
-RRV Rechtsstellung des Staatspersonals (RSV)
+RSV
 
 177.112
 
@@ -589,7 +589,7 @@ SR 832.20
 4. *
 5.
 
-RRV Rechtsstellung des Staatspersonals (RSV)
+RSV
 
 27 Arbeitstage bis zum Kalenderjahr, in welchem das 59. Altersjahr vollendet
 wird;
@@ -622,7 +622,7 @@ Ferien vereiteln, können die Ferien verschoben, unterbrochen oder vorzeitig abg
 
 16
 
-RRV Rechtsstellung des Staatspersonals (RSV)
+RSV
 
 177.112
 
@@ -667,7 +667,7 @@ Bewilligung von Urlaub
 177.112
 3
 
-RRV Rechtsstellung des Staatspersonals (RSV)
+RSV
 
 Unbezahlter Urlaub ist in jedem Fall mit schriftlichem Entscheid zu gewähren.
 
@@ -692,9 +692,8 @@ Eigene Hochzeit:
 2.
 Hochzeit eines eigenen oder eines Stiefkindes:
 1
-3.
-Geburt eines eigenen Kindes:
-2
+3. * Geburt eines eigenen Kindes:
+5
 4.
 Adoption eines Kindes:
 2
@@ -745,7 +744,7 @@ Schwiegertöchter und -söhne:
 
 18
 
-RRV Rechtsstellung des Staatspersonals (RSV)
+RSV
 
 177.112
 
@@ -788,7 +787,7 @@ Jetzt Pensionskasse Thurgau.
 
 177.112
 
-RRV Rechtsstellung des Staatspersonals (RSV)
+RSV
 
 Die Potenzialbeurteilung dient einer gezielten Förderung der Mitarbeiterinnen und
 Mitarbeiter.
@@ -829,7 +828,7 @@ Weiterbildungskosten
 
 20
 
-RRV Rechtsstellung des Staatspersonals (RSV)
+RSV
 
 177.112
 
@@ -884,7 +883,7 @@ vom Kanton zugesprochenen Leistungen an die freiwillige Weiterbildung unabhängi
 
 177.112
 
-RRV Rechtsstellung des Staatspersonals (RSV)
+RSV
 
 Bei Austritt aus dem Dienstverhältnis mit dem Kanton vor Ablauf der Pflichtzeit
 besteht eine anteilsmässige Rückzahlungspflicht für die nicht geleisteten Monate.
@@ -923,7 +922,7 @@ Aufgaben und Pflichten
 
 SR 220
 
-RRV Rechtsstellung des Staatspersonals (RSV)
+RSV
 
 177.112
 
@@ -961,7 +960,7 @@ der Freistellung analog.
 
 177.112
 
-RRV Rechtsstellung des Staatspersonals (RSV)
+RSV
 
 Wenn bei einer Freistellung während laufender Kündigungsfrist eine neue Stelle
 angetreten wird, ist die Auflösung des Dienstverhältnisses beim Kanton nachträglich
@@ -996,7 +995,7 @@ gutgeschrieben.
 
 24
 
-RRV Rechtsstellung des Staatspersonals (RSV)
+RSV
 
 177.112
 
@@ -1033,7 +1032,7 @@ kann. Ein negativer Arbeitszeitsaldo wird in der Regel mit der Besoldung verrech
 
 177.112
 
-RRV Rechtsstellung des Staatspersonals (RSV)
+RSV
 
 § 68
 Arbeitszeit und Brückentagregelung bei Wochenarbeitszeit
@@ -1071,7 +1070,7 @@ für weitere Pausen können pro Halbtag höchstens 15 Minuten an die Arbeitszeit
 
 26
 
-RRV Rechtsstellung des Staatspersonals (RSV)
+RSV
 
 177.112
 
@@ -1092,8 +1091,9 @@ Feier- und öffentliche Ruhetage
 1 Feier- und öffentliche Ruhetage gemäss § 1 Ziffern 2 und 3 des Gesetzes über die
 öffentlichen Ruhetage1) werden an die Arbeitszeit angerechnet, sofern sie nicht auf
 Samstage oder Sonntage fallen.
-2 Vor Weihnachten und Neujahr erfolgt der Arbeitsschluss um 12.00 Uhr, vor Karfreitag und Auffahrt um 16.00 Uhr. Kein vorzeitiger Arbeitsschluss erfolgt vor
-1. Mai und 1. August.
+2 Vor Neujahr erfolgt der Arbeitsschluss um 12.00 Uhr und vor Karfreitag sowie
+Auffahrt um 16.00 Uhr. Kein vorzeitiger Arbeitsschluss erfolgt vor 1. Mai, 1. August
+und 24. Dezember. *
 3 Fallen Ruhetage in die Ferien oder erlaubt die Art des Betriebes einen allgemeinen
 Arbeitsunterbruch nicht, werden sie nachgewährt oder sie können kompensiert werden. Vorausgesetzt ist, dass diese Ruhetage nicht auf einen Samstag oder Sonntag zu
 liegen kommen.
@@ -1114,7 +1114,7 @@ Das Personalamt erlässt Richtlinien.
 
 177.112
 
-RRV Rechtsstellung des Staatspersonals (RSV)
+RSV
 
 6.4. Nebenbeschäftigungen, öffentliche Ämter
 § 74
@@ -1145,7 +1145,7 @@ Geschäftsgang es bedingt oder ein Gesetz dazu ermächtigt.
 
 28
 
-RRV Rechtsstellung des Staatspersonals (RSV)
+RSV
 
 177.112
 
@@ -1188,7 +1188,7 @@ keinem Zeitpunkt von Mitarbeiterinnen und Mitarbeitern geltend gemacht werden.
 
 177.112
 
-RRV Rechtsstellung des Staatspersonals (RSV)
+RSV
 
 § 82
 Wohnsitzpflicht
@@ -1230,7 +1230,7 @@ betreffend personalrechtlicher Entscheide nach dem Gesetz über die Verwaltungsr
 Änderung und Aufhebung bisherigen Rechtes, ABl. 2003, Seite 2738 ff.; ABl. 2006, Seite
 128 ff.; ABl. 2007, Seite 2636 f.
 
-RRV Rechtsstellung des Staatspersonals (RSV)
+RSV
 
 177.112
 
@@ -1269,7 +1269,7 @@ Inkraftsetzung
 
 177.112
 
-RRV Rechtsstellung des Staatspersonals (RSV)
+RSV
 
 Änderungstabelle - Nach Paragraph
 Element
@@ -1303,6 +1303,7 @@ Titel 4.6.
 § 42 Abs. 1, 3.
 § 42 Abs. 1, 4.
 § 49 Abs. 3
+§ 50 Abs. 1, 3.
 § 53 Abs. 1
 § 53 Abs. 1, 1.
 § 53 Abs. 1, 2.
@@ -1315,7 +1316,6 @@ Titel 4.6.
 § 59 Abs. 4
 § 62a
 § 64a
-§ 65 Abs. 1
 
 32
 
@@ -1350,6 +1350,7 @@ Beschluss
 27.11.2007
 27.11.2007
 25.09.2012
+25.09.2018
 15.03.2016
 15.03.2016
 15.03.2016
@@ -1362,7 +1363,6 @@ Beschluss
 27.11.2007
 18.11.2014
 13.12.2011
-25.09.2012
 
 Inkrafttreten
 01.06.2004
@@ -1395,6 +1395,7 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2013
+01.01.2019
 01.01.2018
 01.01.2018
 01.01.2018
@@ -1407,7 +1408,6 @@ Inkrafttreten
 01.01.2008
 01.01.2015
 01.01.2012
-01.01.2013
 
 Änderung
 Erstfassung
@@ -1443,16 +1443,16 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 geändert
 eingefügt
 geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
 eingefügt
 eingefügt
-geändert
 
 Amtsblatt
 ABl. 50/2003
@@ -1485,6 +1485,7 @@ ABl. 48/2007
 ABl. 48/2007
 ABl. 48/2007
 ABl. 40/2012
+ABl. 39/2018
 ABl. 39/2016
 ABl. 39/2016
 ABl. 39/2016
@@ -1497,14 +1498,15 @@ ABl. 3/2006
 ABl. 48/2007
 ABl. 50/2014
 ABl. 51/2011
-ABl. 40/2012
 
 177.112
 
-RRV Rechtsstellung des Staatspersonals (RSV)
+RSV
 
 Element
+§ 65 Abs. 1
 § 65a
+§ 72 Abs. 2
 § 74 Abs. 1bis
 § 87
 § 88a
@@ -1513,6 +1515,8 @@ Element
 
 Beschluss
 25.09.2012
+25.09.2012
+25.09.2018
 19.11.2013
 27.11.2007
 16.01.2006
@@ -1521,6 +1525,8 @@ Beschluss
 
 Inkrafttreten
 01.01.2013
+01.01.2013
+01.01.2019
 01.01.2014
 01.01.2008
 01.01.2006
@@ -1528,7 +1534,9 @@ Inkrafttreten
 01.01.2014
 
 Änderung
+geändert
 eingefügt
+geändert
 eingefügt
 geändert
 eingefügt
@@ -1537,6 +1545,8 @@ geändert
 
 Amtsblatt
 ABl. 40/2012
+ABl. 40/2012
+ABl. 39/2018
 ABl. 47/2013
 ABl. 48/2007
 ABl. 3/2006
