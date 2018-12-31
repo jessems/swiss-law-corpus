@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/460"
 title: "Loi fédérale du 17 juin 2011 sur l'encouragement du sport et de l'activité physique (Loi sur l'encouragement du sport, LESp)"
 short: "LESp"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-460-20180101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-460-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Loi fédérale
 sur l’encouragement du sport et de l’activité physique*
 (Loi sur l’encouragement du sport, LESp)
-du 17 juin 2011 (Etat le 1er janvier 2018)
+du 17 juin 2011 (Etat le 1er janvier 2019)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 68 de la Constitution1,
@@ -611,6 +611,88 @@ Elle refuse de transmettre les données lorsque des droits de la personnalité s
 menacés, en particulier lorsque le destinataire n’assure pas un niveau de protection
 des données adéquat.
 
+Section 35
+
+Mesures contre la manipulation des compétitions
+
+Art. 25a
+
+Disposition pénale
+
+1 Quiconque offre, promet ou octroie un avantage indu à une personne exerçant une
+
+fonction dans le cadre d’une compétition sportive pour laquelle des paris sont proposés, dans le but de fausser le cours de la compétition en faveur de cette personne ou
+d’un tiers (manipulation indirecte), est puni d’une peine privative de liberté de trois
+ans au plus ou d’une peine pécuniaire.
+2 Quiconque, en tant que personne exerçant une fonction dans le cadre d’une compé-
+
+tition sportive pour laquelle des paris sont proposés, sollicite, se fait promettre ou
+accepte un avantage indu en sa faveur ou en faveur d’un tiers dans le but de fausser
+le cours de la compétition (manipulation directe) est puni d’une peine privative de
+liberté de trois ans au plus ou d’une peine pécuniaire.
+3 Dans les cas graves, le juge prononce une peine privative de liberté de cinq ans au
+
+plus ou une peine pécuniaire; en cas de peine privative de liberté, une peine pécuniaire est également prononcée. Le cas est grave notamment lorsque le délinquant:
+a.
+
+agit comme membre d’une bande formée pour se livrer de manière systématique à la manipulation indirecte ou directe de compétitions;
+
+b.
+
+réalise un chiffre d’affaires ou un gain importants en faisant métier de manipuler des compétitions.
+
+Art. 25b
+
+Poursuite pénale
+
+1 Les autorités de poursuite pénale compétentes peuvent associer à l’instruction
+
+l’autorité intercantonale de surveillance et d’exécution visée à l’art. 105 de la loi
+fédérale du 29 septembre 2017 sur les jeux d’argent (LJAr)6.
+2 En cas de soupçons de manipulation d’une compétition sportive pour laquelle des
+
+paris sont offerts, l’autorité intercantonale de surveillance et d’exécution visée à
+l’art. 105 LJAr informe les autorités de poursuite pénale compétentes et leur transmet tous les documents pertinents.
+3 L’autorité intercantonale de surveillance et d’exécution visée à l’art. 105 LJAr
+
+dispose des droits de procédure suivants dans les procédures menées du fait
+d’infractions au sens de l’art. 25a:
+5
+6
+
+Introduite par le ch. II 3 de l’annexe à la LF du 29 sept. 2017 sur les jeux d’argent, en
+vigueur depuis le 1er janv. 2019 (RO 2018 5103; FF 2015 7627).
+RS 935.51
+
+9
+
+415.0
+
+Sport et activité physique
+
+a.
+
+faire recours contre les ordonnances de non-entrée en matière et de classement;
+
+b.
+
+former opposition contre les ordonnances pénales;
+
+c.
+
+interjeter appel ou appel joint contre des aspects pénaux du jugement.
+
+Art. 25c
+
+Informations
+
+1 Les autorités de poursuite pénale et les autorités judiciaires compétentes informent
+
+l’autorité intercantonale de surveillance et d’exécution visée à l’art. 105 LJAr7 des
+poursuites engagées pour des infractions au sens de l’art. 25a, ainsi que de leurs
+prononcés.
+2 Le Conseil fédéral détermine les informations qui doivent être transmises.
+
 Chapitre 6
 Section 1
 
@@ -626,7 +708,7 @@ OFSPO
 présente loi, pour autant qu’elles ne relèvent pas d’autres organes fédéraux.
 2 Il est responsable des systèmes d’information visés par la loi fédérale du 17 juin
 
-2011 sur les systèmes d’information de la Confédération dans le domaine du sport5.
+2011 sur les systèmes d’information de la Confédération dans le domaine du sport8.
 3 Il gère la Haute école fédérale de sport et deux centres de cours et de formation,
 
 l’un à Macolin, l’autre à Tenero.
@@ -650,22 +732,25 @@ Financement de programmes et de projets
 1 La Confédération peut arrêter et financer des programmes et des projets sous forme
 
 de programmes pluriannuels gérés par mandats de prestations.
+
+7
+8
+
+10
+
+RS 935.51
+RS 415.1
+
+L sur l’encouragement du sport
+
+415.0
+
 2 Sauf disposition contraire de la présente loi, les cantons et le secteur privé appor-
 
 tent une contribution suffisante au financement des mesures prévues. La Confédération s’efforce de conclure des partenariats.
 3 L’Assemblée fédérale approuve le montant maximal des fonds par un arrêté fédéral
 simple fixant un crédit pluriannuel.
 4 La Confédération octroie des aides financières dans le cadre des crédits alloués.
-
-5
-
-RS 415.1
-
-9
-
-415.0
-
-Sport et activité physique
 
 Art. 29
 
@@ -723,9 +808,6 @@ Compétences du DDPS
 
 Le Département fédéral de la défense, de la protection de la population et des sports
 (DDPS) exerce les tâches suivantes:
-
-10
-
 a.
 
 définir les disciplines sportives et les différents groupes cibles du programme «Jeunesse et sport», ainsi que les critères déterminant le soutien des
@@ -739,6 +821,12 @@ de camps du programme «Jeunesse et sport»;
 c.
 
 fixer les conditions de prêt du matériel et régler la participation aux frais;
+
+11
+
+415.0
+
+Sport et activité physique
 
 d.
 
@@ -754,11 +842,7 @@ f.
 décider de l’octroi de contributions fédérales aux projets de recherche en
 sciences du sport.
 
-L sur l’encouragement du sport
-
 Art. 32
-
-415.0
 
 Refus d’aides financières ou restitution
 
@@ -787,7 +871,7 @@ domaine de l’éthique et de la sécurité dans le sport, notamment dans la lut
 contre le dopage.
 
 2 Les organisations fautives peuvent se voir refuser tout nouveau soutien.
-3 Les art. 37 à 39 de la loi du 5 octobre 1990 sur les subventions6 ne sont pas appli-
+3 Les art. 37 à 39 de la loi du 5 octobre 1990 sur les subventions9 ne sont pas appli-
 
 cables dans les cas visés à l’al. 1, let. c.
 
@@ -799,22 +883,31 @@ Art. 33
 
 Abrogation du droit en vigueur
 
-La loi fédérale du 17 mars 1972 encourageant la gymnastique et les sports7 est
+La loi fédérale du 17 mars 1972 encourageant la gymnastique et les sports10 est
 abrogée.
 Art. 34
 
 Modification du droit en vigueur
 
-…8
+…11
 Art. 35
 
 Dispositions transitoires
 
 Jusqu’à l’entrée en vigueur de la législation sur l’aide aux hautes écoles et la coordination dans le domaine suisse des hautes écoles:
+9
+10
+11
 
-6
-7
-8
+12
+
+RS 616.1
+[RO 1972 909, 1987 107, 1994 1390, 1995 1458, 2000 1891, 2001 2790, 2007 5779]
+Les mod. peuvent être consultées au RO 2012 3953.
+
+L sur l’encouragement du sport
+
+415.0
 
 a.
 
@@ -826,24 +919,15 @@ b.
 le DDPS a la compétence d’accréditer les filières d’études; il peut édicter
 des directives.
 
-RS 616.1
-[RO 1972 909, 1987 107, 1994 1390, 1995 1458, 2000 1891, 2001 2790, 2007 5779]
-Les mod. peuvent être consultées au RO 2012 3953.
-
-11
-
-415.0
 Art. 36
-
-Sport et activité physique
 
 Coordination de l’art. 367, al. 2quinquies, du code pénal avec la
 modification du 19 mars 2010 de la loi sur l’armée
 
-Quel que soit l’ordre dans lequel la modification du 19 mars 20109 de la loi du
-3 février 1995 sur l’armée10 et la présente modification entrent en vigueur, à l’entrée
+Quel que soit l’ordre dans lequel la modification du 19 mars 201012 de la loi du
+3 février 1995 sur l’armée13 et la présente modification entrent en vigueur, à l’entrée
 en vigueur de la seconde de ces lois ou à leur entrée en vigueur simultanée,
-l’art. 367, al. 2quinquies, CP11 devient l’art. 367, al. 2sexies, CP.
+l’art. 367, al. 2quinquies, CP14 devient l’art. 367, al. 2sexies, CP.
 Art. 37
 
 Référendum et entrée en vigueur
@@ -851,16 +935,22 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er octobre 201212
-
-9
-10
-11
-12
+Date de l’entrée en vigueur: 1er octobre 201215
 
 12
+13
+14
+15
 
 RO 2010 6015, 2011 487
 RS 510.10
 RS 311.0
 ACF du 23 mai 2012
+
+13
+
+415.0
+
+14
+
+Sport et activité physique
