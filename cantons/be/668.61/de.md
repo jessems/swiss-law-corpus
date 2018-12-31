@@ -3,232 +3,143 @@ jurisdiction: "BE"
 number: "668.61"
 title: "Verordnung betreffend den Vollzug des Bundesgesetzes über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2012-05-01"
-source: "https://www.lexfind.ch/tolv/109059/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/253632/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20515"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Verordnung betreffend den Vollzug des Bundesgesetzes über die Wehrpflichtersatzabgabe \* (BWPEV)
 
-668.61
-
-Verordnung
-betreffend den Vollzug des Bundesgesetzes über die
-Wehrpflichtersatzabgabe * (BWPEV)
-vom 28.01.2004 (Stand 01.05.2012)
+vom 28.01.2004 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 22 Absatz 4 und 33 Absatz 2 des Bundesgesetzes vom 12.
-Juni 1959 über die Wehrpflichtersatzabgabe (WPEG)1),
-auf Antrag der Polizei- und Militärdirektion,
+
+gestützt auf Artikel 22 Absatz 4 des Bundesgesetzes vom 12. Juni 1959 über die Wehrpflichtersatzabgabe (WPEG)[^1],
+
+auf Antrag der Polizei- und Militärdirektion, \*
+
 beschliesst:
-Art. 1
-Kantonale Behörde für die Wehrpflichtersatzabgabe
-1
-Das Amt für Bevölkerungsschutz Sport und Militär nimmt die Aufgaben der
-kantonalen Behörde für die Wehrpflichtersatzabgabe im Sinne von Artikel 22
-Absatz 4 WPEG2) wahr.
-2
 
-Es trifft die zum Vollzug nötigen Anordnungen.
+###### Art. 1 Kantonale Behörde für die Wehrpflichtersatzabgabe
 
-Art. 2
-Rekurskommission
-1
-Kantonale Rekursbehörde ist die Steuerrekurskommission des Kantons Bern.
-Art. 3
-Sektionschefin / Sektionschef
-1
-Die Sektionschefin oder der Sektionschef ist insbesondere zuständig für die
-a
-b
-c
+<sup>1</sup> Das Amt für Bevölkerungsschutz Sport und Militär nimmt die Aufgaben der kantonalen Behörde für die Wehrpflichtersatzabgabe im Sinne von Artikel 22 Absatz 4 WPEG[^2] wahr.
 
-Meldung von Zuzug und Wegzug von Ersatzpflichtigen,
-Mithilfe bei Stundung,
-Mithilfe bei Nachforschungen.
+<sup>2</sup> Es trifft die zum Vollzug nötigen Anordnungen.
 
-Art. 4
-Registerführung
-1
-Die Behörde für die Wehrpflichtersatzabgabe führt die Register der Ersatzpflichtigen.
+###### Art. 2 Rekursinstanz \*
 
-1)
+<sup>1</sup> Kantonale Rekursinstanz ist die Steuerrekurskommission. \*
 
-SR 661
-SR 661
-* Änderungstabellen am Schluss des Erlasses
-04-13
-2)
+###### Art. 3 Kreiskommando \*
 
-668.61
+<sup>1</sup> Das Kreiskommando ist insbesondere zuständig für die \*
 
-2
+- a Meldung von Zuzug und Wegzug von Ersatzpflichtigen,
+- b \*…
+- c Mithilfe bei Nachforschungen.
 
-Art. 5
-Kantonale Steuerverwaltung
-1
-Die kantonale Steuerverwaltung meldet der Behörde für die Wehrpflichtersatzabgabe von jedem im Kanton wohnhaften Ersatzpflichtigen
-a*
-b
-c
+###### Art. 4 Registerführung
 
-die für die Veranlagung und den Bezug der Ersatzabgabe massgebenden
-Einkommensbestandteile aufgrund der Einschätzung zur direkten Bundessteuer oder, wenn keine solche vorliegt, zur Kantonssteuer,
-das Ergebnis von Revisionen für die direkte Bundessteuer oder Kantonssteuer,
-die Eröffnung und das Ergebnis von Nachsteuerverfahren für die direkte
-Bundessteuer oder die Kantonssteuer.
+<sup>1</sup> Die Behörde für die Wehrpflichtersatzabgabe führt die Register der Ersatzpflichtigen.
 
-Art. 6
-Datenzugriff
-1
-Die kantonale Steuerverwaltung gewährt der Behörde für die Wehrpflichtersatzabgabe Einsicht in die Akten der direkten Bundessteuer und der Kantonssteuer von Ersatzpflichtigen und ermöglicht den Zugriff auf alle für die Veranlagung und den Bezug der Wehrpflichtersatzabgabe erforderlichen Daten. Dieser
-Zugriff erfolgt im Abrufverfahren, und monatlich werden die erforderlichen Daten auf Datenträgern geliefert.
-Art. 7 *
-Stundung und Erlass
-1
-Zuständig für die Stundung und den Erlass von Ersatzabgaben und Kosten ist
-die kantonale Behörde für die Wehrpflichtersatzabgabe.
-2
+###### Art. 5 Kantonale Steuerverwaltung
 
-Gegen Erlassentscheide kann Beschwerde an die Steuerrekurskommission
-des Kantons Bern erhoben werden.
-Art. 8 *
+<sup>1</sup> Die kantonale Steuerverwaltung meldet der Behörde für die Wehrpflichtersatzabgabe von jedem im Kanton wohnhaften Ersatzpflichtigen
 
-…
+- a \* die für die Veranlagung und den Bezug der Ersatzabgabe massgebenden Einkommensbestandteile aufgrund der Einschätzung zur direkten Bundessteuer,
+- b \* das Ergebnis von Revisionen für die direkte Bundessteuer,
+- c \* die Eröffnung und das Ergebnis von Nachsteuerverfahren für die direkte Bundessteuer.
 
-Art. 9
-Rechnungskontrolle
-1
-Die kantonale Finanzkontrolle überprüft die Rechnungsführung der Behörde
-für die Wehrpflichtersatzabgabe.
+###### Art. 6 Dateneinsicht und Datenzugriff \*
 
-3
+<sup>1</sup> Die kantonale Steuerverwaltung \*
 
-668.61
+- a \* gewährt der Behörde für die Wehrpflichtersatzabgabe Einsicht in die Akten der direkten Bundessteuer von Ersatzpflichtigen,
+- b \* ermöglicht den Zugriff auf alle für die Veranlagung und den Bezug der Wehrpflichtersatzabgabe erforderlichen Daten.
 
-Art. 10
-Strafverfolgung
-1
-Die ordentliche Strafverfolgungsbehörde im Sinne von Artikel 44 Absatz 2
-WPEG1) bestimmt sich nach der Gesetzgebung über die Gerichtsorganisation
-und nach der Schweizerischen Strafprozessordnung vom 5. Oktober 2007
-(StPO)2) sowie dem Einführungsgesetz vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG
-ZSJ)3). *
-2
+<sup>2</sup> Der Zugriff erfolgt mehrmals pro Jahr im Abrufverfahren. \*
 
-Für die gerichtliche Beurteilung einer Strafverfügung von der kantonalen Behörde für die Wehrpflichtersatzabgabe gemäss Artikel 44 Absatz 4 WPEG ist
-das ordentliche Strafgericht am Wohnsitz der ersatzpflichtigen Person zuständig.
-Art. 11
-Aufhebung eines Erlasses
-1
-Die Verordnung vom 29. Oktober 1997 betreffend den Vollzug des Bundesgesetzes über den Wehrpflichtersatz im Kanton Bern wird aufgehoben.
-Art. 12
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. April 2004 in Kraft.
+###### Art. 7 \* Stundung und Erlass
 
-Bern, 28. Januar 2004
+<sup>1</sup> Zuständig für die Stundung und den Erlass von Ersatzabgaben und Kosten ist die kantonale Behörde für die Wehrpflichtersatzabgabe.
 
-1)
-2)
-3)
+<sup>2</sup> Gegen Erlassentscheide kann Beschwerde an die Steuerrekurskommission des Kantons Bern erhoben werden.
 
-SR 661
-SR 312.0; BBl 2007 6977
-BSG 271.1
+###### Art. 8 \*…
 
-Im Namen des Regierungsrates
-Der Präsident: Gasche
-Der Staatsschreiber: Nuspliger
+###### Art. 9 Rechnungskontrolle
 
-668.61
+<sup>1</sup> Die kantonale Finanzkontrolle überprüft die Rechnungsführung der Behörde für die Wehrpflichtersatzabgabe.
 
-4
+###### Art. 10 Strafverfolgung
+
+<sup>1</sup> Die ordentliche Strafverfolgungsbehörde im Sinne von Artikel 44 Absatz 2 WPEG[^3] bestimmt sich nach der Gesetzgebung über die Gerichtsorganisation und nach der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (StPO)[^4] sowie dem Einführungsgesetz vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ)[^5]. \*
+
+<sup>2</sup> Für die gerichtliche Beurteilung einer Strafverfügung von der kantonalen Behörde für die Wehrpflichtersatzabgabe gemäss Artikel 44 Absatz 4 WPEG ist das ordentliche Strafgericht am Wohnsitz der ersatzpflichtigen Person zuständig.
+
+###### Art. 11 Aufhebung eines Erlasses
+
+<sup>1</sup> Die Verordnung vom 29. Oktober 1997 betreffend den Vollzug des Bundesgesetzes über den Wehrpflichtersatz im Kanton Bern wird aufgehoben.
+
+###### Art. 12 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. April 2004 in Kraft.
+
+Bern, 28. Januar 2004 Im Namen des Regierungsrates Der Präsident: Gasche Der Staatsschreiber: Nuspliger
 
 Änderungstabelle - nach Beschluss
-Beschluss
-28.01.2004
-04.06.2008
-04.06.2008
-27.10.2010
-01.02.2012
-01.02.2012
 
-Inkrafttreten
-01.04.2004
-01.01.2009
-01.01.2009
-01.01.2011
-01.05.2012
-01.05.2012
-
-Element
-Erlass
-Erlasstitel
-Art. 7
-Art. 10 Abs. 1
-Art. 5 Abs. 1, a
-Art. 8
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-
-BAG-Fundstelle
-04-13
-08-76
-08-76
-10-108
-12-23
-12-23
-
-5
-
-668.61
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 28.01.2004 | 01.04.2004 | Erlass | Erstfassung | 04-13 |
+| 04.06.2008 | 01.01.2009 | Erlasstitel | geändert | 08-76 |
+| 04.06.2008 | 01.01.2009 | Art. 7 | geändert | 08-76 |
+| 27.10.2010 | 01.01.2011 | Art. 10 Abs. 1 | geändert | 10-108 |
+| 01.02.2012 | 01.05.2012 | Art. 5 Abs. 1, a | geändert | 12-23 |
+| 01.02.2012 | 01.05.2012 | Art. 8 | aufgehoben | 12-23 |
+| 21.11.2018 | 01.01.2019 | Ingress | geändert | 18-097 |
+| 21.11.2018 | 01.01.2019 | Art. 2 | Titel geändert | 18-097 |
+| 21.11.2018 | 01.01.2019 | Art. 2 Abs. 1 | geändert | 18-097 |
+| 21.11.2018 | 01.01.2019 | Art. 3 | Titel geändert | 18-097 |
+| 21.11.2018 | 01.01.2019 | Art. 3 Abs. 1 | geändert | 18-097 |
+| 21.11.2018 | 01.01.2019 | Art. 3 Abs. 1, b | aufgehoben | 18-097 |
+| 21.11.2018 | 01.01.2019 | Art. 5 Abs. 1, a | geändert | 18-097 |
+| 21.11.2018 | 01.01.2019 | Art. 5 Abs. 1, b | geändert | 18-097 |
+| 21.11.2018 | 01.01.2019 | Art. 5 Abs. 1, c | geändert | 18-097 |
+| 21.11.2018 | 01.01.2019 | Art. 6 | Titel geändert | 18-097 |
+| 21.11.2018 | 01.01.2019 | Art. 6 Abs. 1 | geändert | 18-097 |
+| 21.11.2018 | 01.01.2019 | Art. 6 Abs. 1, a | eingefügt | 18-097 |
+| 21.11.2018 | 01.01.2019 | Art. 6 Abs. 1, b | eingefügt | 18-097 |
+| 21.11.2018 | 01.01.2019 | Art. 6 Abs. 2 | eingefügt | 18-097 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Erlasstitel
-Art. 5 Abs. 1, a
-Art. 7
-Art. 8
-Art. 10 Abs. 1
 
-Beschluss
-28.01.2004
-04.06.2008
-01.02.2012
-04.06.2008
-01.02.2012
-27.10.2010
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 28.01.2004 | 01.04.2004 | Erstfassung | 04-13 |
+| Erlasstitel | 04.06.2008 | 01.01.2009 | geändert | 08-76 |
+| Ingress | 21.11.2018 | 01.01.2019 | geändert | 18-097 |
+| Art. 2 | 21.11.2018 | 01.01.2019 | Titel geändert | 18-097 |
+| Art. 2 Abs. 1 | 21.11.2018 | 01.01.2019 | geändert | 18-097 |
+| Art. 3 | 21.11.2018 | 01.01.2019 | Titel geändert | 18-097 |
+| Art. 3 Abs. 1 | 21.11.2018 | 01.01.2019 | geändert | 18-097 |
+| Art. 3 Abs. 1, b | 21.11.2018 | 01.01.2019 | aufgehoben | 18-097 |
+| Art. 5 Abs. 1, a | 01.02.2012 | 01.05.2012 | geändert | 12-23 |
+| Art. 5 Abs. 1, a | 21.11.2018 | 01.01.2019 | geändert | 18-097 |
+| Art. 5 Abs. 1, b | 21.11.2018 | 01.01.2019 | geändert | 18-097 |
+| Art. 5 Abs. 1, c | 21.11.2018 | 01.01.2019 | geändert | 18-097 |
+| Art. 6 | 21.11.2018 | 01.01.2019 | Titel geändert | 18-097 |
+| Art. 6 Abs. 1 | 21.11.2018 | 01.01.2019 | geändert | 18-097 |
+| Art. 6 Abs. 1, a | 21.11.2018 | 01.01.2019 | eingefügt | 18-097 |
+| Art. 6 Abs. 1, b | 21.11.2018 | 01.01.2019 | eingefügt | 18-097 |
+| Art. 6 Abs. 2 | 21.11.2018 | 01.01.2019 | eingefügt | 18-097 |
+| Art. 7 | 04.06.2008 | 01.01.2009 | geändert | 08-76 |
+| Art. 8 | 01.02.2012 | 01.05.2012 | aufgehoben | 12-23 |
+| Art. 10 Abs. 1 | 27.10.2010 | 01.01.2011 | geändert | 10-108 |
 
-Inkrafttreten
-01.04.2004
-01.01.2009
-01.05.2012
-01.01.2009
-01.05.2012
-01.01.2011
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-
-BAG-Fundstelle
-04-13
-08-76
-12-23
-08-76
-12-23
-10-108
+[^1]: SR 661
+[^2]: SR 661
+[^3]: SR 661
+[^4]: SR 312.0; BBl 2007 6977
+[^5]: BSG 271.1
