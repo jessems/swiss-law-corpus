@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/786"
 title: "Ordinanza del 23 novembre 2016 sullo scambio automatico internazionale di informazioni a fini fiscali (OSAIn)"
 short: "OSAIn"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/786/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-786-20170101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/786/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-786-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,18 +17,15 @@ di informazioni a fini fiscali
 653.11
 
 (OSAIn)
-del 23 novembre 2016 (Stato 1° gennaio 2017)
+del 23 novembre 2016 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 18 dicembre 20151 sullo scambio automatico
 internazionale di informazioni a fini fiscali (LSAI),
 ordina:
 
-Sezione 1: Giurisdizioni partecipanti
-Art. 1
-Sono considerate Giurisdizioni partecipanti secondo l’articolo 2 capoverso 2 LSAI,
-oltre gli Stati partner secondo l’articolo 2 capoverso 1 lettera c LSAI, gli altri Stati
-che nei confronti del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali si sono impegnati ad attuare lo scambio automatico di informazioni.
+Sezione 1: …
+Art. 12
 
 Sezione 2: Istituti finanziari non tenuti alla comunicazione
 Art. 2
@@ -44,7 +41,7 @@ l’articolo 3 capoverso 8 LSAI:
 a.
 
 i fondi contrattuali di investimento secondo gli articoli 25–35 della legge del
-23 giugno 20062 sugli investimenti collettivi (LICol);
+23 giugno 20063 sugli investimenti collettivi (LICol);
 
 b.
 
@@ -59,21 +56,24 @@ d.
 
 le società di investimento a capitale fisso secondo gli articoli 110–118 LICol;
 
+e.
+
+le società d’investimento svizzere quotate in una borsa svizzera nella forma
+di società anonime secondo l’articolo 2 capoverso 3 LICol.
+
 RU 2016 4885
 1
 RS 653.1
 2
+Abrogato dal n. I dell’O del 7 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4333).
+3
 RS 951.31
 
 1
 
 653.11
-e.
 
 Scambio automatico di informazioni
-
-le società d’investimento svizzere quotate in una borsa svizzera nella forma
-di società anonime secondo l’articolo 2 capoverso 3 LICol.
 
 2 Tali veicoli sono tuttavia considerati istituti finanziari tenuti alla comunicazione
 
@@ -93,7 +93,7 @@ Art. 4
 Depositari centrali
 
 Sono considerati istituti finanziari non tenuti alla comunicazione secondo l’articolo 3 capoverso 11 LSAI i depositari centrali secondo l’articolo 61 della legge del
-19 giugno 20153 sull’infrastruttura finanziaria per attività soggette ad autorizzazione
+19 giugno 20154 sull’infrastruttura finanziaria per attività soggette ad autorizzazione
 secondo questa legge purché i titolari di conti siano:
 a.
 
@@ -114,11 +114,6 @@ Art. 6
 Fondazioni
 
 Sono considerate istituti finanziari non tenuti alla comunicazione secondo l’articolo 3 capoverso 11 LSAI le fondazioni costituite e organizzate in Svizzera che:
-
-3
-
-2
-
 a.
 
 perseguono uno scopo pubblico o di utilità pubblica e destinano i loro utili
@@ -129,25 +124,29 @@ b.
 perseguono scopi ideali e i cui utili non superano i 20 000 franchi e sono
 esclusivamente e irrevocabilmente destinati a tali fini.
 
-RS 958.1
-
-Scambio automatico internazionale di informazioni a fini fiscali. O
-
 Art. 7
-
-653.11
 
 Comunioni di comproprietari
 
 Sono considerate istituti finanziari non tenuti alla comunicazione secondo l’articolo 3 capoversi 10 e 11 LSAI le comunioni di comproprietari se:
+4
+
+2
+
+RS 958.1
+
+Scambio automatico internazionale di informazioni a fini fiscali. O
+
+653.11
+
 a.
 
 le quote di comproprietà sono intavolate nel registro fondiario secondo
-l’articolo 23 dell’ordinanza del 23 settembre 20114 sul registro fondiario;
+l’articolo 23 dell’ordinanza del 23 settembre 20115 sul registro fondiario;
 
 b.
 
-i comproprietari hanno convenuto un regolamento per l’uso e l’amministrazione secondo l’articolo 647 del Codice civile5 (CC) in cui è stabilito
+i comproprietari hanno convenuto un regolamento per l’uso e l’amministrazione secondo l’articolo 647 del Codice civile6 (CC) in cui è stabilito
 che i valori patrimoniali finanziari amministrati dalla comunione di comproprietari sono utilizzati esclusivamente per spese riguardanti i beni in comproprietà; e
 
 c.
@@ -169,7 +168,7 @@ conti.
 2 I valori patrimoniali che possono essere detenuti su questi conti e le condizioni
 
 secondo cui tali conti possono essere trattati sono disciplinati nell’Accordo del
-14 febbraio 20136 di cooperazione tra la Svizzera e gli Stati Uniti d’America per
+14 febbraio 20137 di cooperazione tra la Svizzera e gli Stati Uniti d’America per
 l’applicazione agevolata della normativa FATCA.
 Art. 9
 
@@ -179,9 +178,9 @@ Gli istituti finanziari svizzeri tenuti alla comunicazione possono trattare i co
 versamento di capitale come conti esclusi secondo l’articolo 4 capoverso 3 LSAI
 purché:
 
-4
 5
 6
+7
 
 a.
 
@@ -235,7 +234,7 @@ Conti di comunioni di proprietari per piani
 Gli istituti finanziari svizzeri tenuti alla comunicazione possono trattare come conti
 esclusi secondo l’articolo 4 capoverso 3 LSAI i conti delle comunioni di proprietari
 per piani purché le comunioni di proprietari per piani soddisfino le condizioni di cui
-all’articolo 712l capoverso 2 CC7.
+all’articolo 712l capoverso 2 CC8.
 Art. 14
 
 Conti non rivendicati
@@ -261,7 +260,7 @@ Conti di moneta elettronica
 
 esclusi secondo l’articolo 4 capoverso 3 LSAI i conti di moneta elettronica purché:
 
-7
+8
 
 4
 
@@ -315,7 +314,7 @@ Sono considerati residenti in Svizzera secondo l’articolo 5 capoverso 1 LSAI:
 a.
 
 gli istituti finanziari che sono illimitatamente assoggettati a imposta in Svizzera o che vantano un’appartenenza economica secondo l’articolo 4 capoverso 1 lettera b o l’articolo 51 capoverso 1 lettera b della legge federale del
-14 dicembre 19908 sull’imposta federale diretta;
+14 dicembre 19909 sull’imposta federale diretta;
 
 b.
 
@@ -330,7 +329,7 @@ I trust regolamentati all’estero come veicoli di investimento collettivo non s
 considerati residenti in Svizzera, indipendentemente dalla residenza dei fiduciari del
 trust (trustee).
 
-8
+9
 
 RS 642.11
 
@@ -426,9 +425,8 @@ Categorie di conti finanziari
 
 a.
 
-le operazioni di capitalizzazione delle società di assicurazione sulla vita
-secondo l’allegato 1 ramo assicurativo A6 dell’ordinanza del 9 novembre
-20059 sulla sorveglianza (OS);
+le operazioni di capitalizzazione delle società di assicurazione sulla vita secondo l’allegato 1 ramo assicurativo A6 dell’ordinanza del 9 novembre
+200510 sulla sorveglianza (OS);
 
 b.
 
@@ -484,7 +482,7 @@ Valuta nel quadro della comunicazione
 istituti finanziari svizzeri tenuti alla comunicazione devono indicare nelle
 comunicazioni la valuta in cui sono espressi gli importi.
 
-9
+10
 
 RS 961.011
 
@@ -696,9 +694,7 @@ Disposizioni alternative del commentario dell’OCSE
 relativo allo SCC
 1.
 
-A complemento della procedura alternativa definita nello SCC o in un
-accordo applicabile prevista per i conti finanziari di persone fisiche beneficiarie di un contratto di assicurazione con valore di riscatto o di un contratto
-assicurativo di rendita, si applica quanto segue:
+A complemento della procedura alternativa definita nello SCC o in un accordo applicabile prevista per i conti finanziari di persone fisiche beneficiarie di un contratto di assicurazione con valore di riscatto o di un contratto assicurativo di rendita, si applica quanto segue:
 «Un’istituzione finanziaria tenuta alla comunicazione può considerare un
 conto finanziario che è una quota di un membro in un contratto di assicurazione di gruppo per il quale è misurabile un valore maturato o in un contratto di rendita di gruppo come un conto finanziario che non è un conto oggetto di comunicazione fino alla data in cui un importo è dovuto al dipendente/titolare di un certificato o beneficiario, se il conto finanziario che è
 una quota di un membro in un contratto di assicurazione di gruppo per il
@@ -714,8 +710,7 @@ Per «contratto di assicurazione di gruppo per il quale è misurabile un valore 
 l’eventuale tabagismo del membro (o della categoria di membri) del gruppo.
 Per «contratto di rendita di gruppo» si intende un contratto di rendita i cui
 beneficiari sono persone fisiche affiliate tramite un datore di lavoro,
-un’associazione professionale, un sindacato o un’altra associazione o un
-altro gruppo.»
+un’associazione professionale, un sindacato o un’altra associazione o un altro gruppo.»
 
 12
 
@@ -739,8 +734,7 @@ ii. l’istituzione finanziaria tenuta alla comunicazione (e, se del caso,
 l’entità collegata nella stessa giurisdizione dell’istituzione finanziaria tenuta alla comunicazione) considera entrambi i suddetti
 conti finanziari, nonché tutti gli altri conti finanziari del titolare
 del conto che sono considerati come conti preesistenti ai sensi della lettera b, come un unico conto finanziario ai fini dell’ottemperanza agli standard dei requisiti di conoscenza di cui alla parte A
-della sezione VII e ai fini della determinazione del saldo o del
-valore di uno qualsiasi dei detti conti finanziari al momento
+della sezione VII e ai fini della determinazione del saldo o del valore di uno qualsiasi dei detti conti finanziari al momento
 dell’applicazione delle soglie di conto,
 iii. relativamente a un conto finanziario che è oggetto di procedure
 AML/KYC, all’istituzione finanziaria tenuta alla comunicazione è
