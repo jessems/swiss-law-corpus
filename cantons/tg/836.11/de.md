@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "836.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die Familienzulagen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/88765/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/184512/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17954"
 format: "pdf"
 ---
@@ -13,12 +13,12 @@ format: "pdf"
 
 Verordnung des Regierungsrates zum Gesetz über die
 Familienzulagen
-vom 11. November 2008 (Stand 1. Januar 2013)
+vom 11. November 2008 (Stand 1. Januar 2019)
 
 § 1
 Pflichten des Arbeitgebers
-1 Der Arbeitgeber hat seinen Arbeitnehmerinnen und Arbeitnehmern über die zuständige Familienausgleichskasse und das Bezugsverfahren Auskunft zu erteilen und der
-Familienausgleichskasse die notwendigen Bescheinigungen über das Arbeitsverhältnis der anspruchsberechtigten Arbeitnehmerinnen und Arbeitnehmer auszustellen.
+1 Der Arbeitgeber hat seinen Arbeitnehmerinnen und Arbeitnehmern über die zuständige Familienausgleichskasse und das Bezugsverfahren Auskunft zu erteilen und
+der Familienausgleichskasse die notwendigen Bescheinigungen über das Arbeitsverhältnis der anspruchsberechtigten Arbeitnehmerinnen und Arbeitnehmer auszustellen.
 § 2
 Geltendmachung von Familienzulagen
 1 Arbeitnehmerinnen und Arbeitnehmer beitragspflichtiger Arbeitgeber, die einen
@@ -60,8 +60,13 @@ bei den zugelassenen Familienausgleichskassen sowie deren Prüfung und Weiterlei
 § 7
 Beiträge an die kantonale Familienausgleichskasse
 1 Die Beiträge der Selbständigerwerbenden, der Arbeitgeber sowie der Arbeitnehmerinnen und Arbeitnehmer nicht beitragspflichtiger Arbeitgeber an die kantonale Familienausgleichskasse betragen 1,8 % des AHV-pflichtigen Einkommens. *
-1bis Die Beiträge der Selbständigerwerbenden einerseits und die Beiträge der Arbeitgeber und der Arbeitnehmerinnen und Arbeitnehmer nicht beitragspflichtiger Arbeitgeber andererseits sind separat auszuweisen. *
+1bis Die Beiträge der Selbständigerwerbenden einerseits und die Beiträge der Arbeitgeber und der Arbeitnehmerinnen und Arbeitnehmer nicht beitragspflichtiger
+Arbeitgeber andererseits sind separat auszuweisen. *
 2 Die Verwaltungskosten sind im Beitragssatz enthalten und separat auszuweisen.
+§ 7a *
+Finanzierung der Familienzulagen für Nichterwerbstätige
+1 Nichterwerbstätige haben einen Anteil von 42 % ihrer AHV-Beiträge zu leisten,
+sofern diese den Mindestbeitrag nach Artikel 10 des Bundesgesetzes über die Altersund Hinterlassenenversicherung1) übersteigen.
 § 8
 Vergütung
 1 Der Kanton vergütet der kantonalen Familienausgleichskasse monatlich die an
@@ -70,13 +75,26 @@ Beiträge abgedeckt sind.
 § 9
 Aufhebung bisherigen Rechtes
 1 Die Verordnung des Regierungsrates zum Gesetz über die Kinder- und Ausbildungszulagen vom 16. Dezember 1986 wird aufgehoben.
-§ 10
-Inkrafttreten
-1 Diese Verordnung sowie das Gesetz über die Familienzulagen vom 10. September
-2008 treten unter Vorbehalt des unbenützten Ablaufs der Referendumsfrist auf den
-1. Januar 2009 in Kraft.
+1)
 
 2
+
+SR 831.10
+
+Familienzulagen - RRV
+
+§ 10
+
+836.11
+
+Inkrafttreten
+
+Diese Verordnung sowie das Gesetz über die Familienzulagen vom 10. September
+2008 treten unter Vorbehalt des unbenützten Ablaufs der Referendumsfrist auf den
+1. Januar 2009 in Kraft.
+1
+
+3
 
 836.11
 
@@ -88,23 +106,29 @@ Erlass
 § 7 Abs. 1
 § 7 Abs. 1
 § 7 Abs. 1bis
+§ 7a
+
+4
 
 Beschluss
 11.11.2008
 03.05.2011
 18.12.2012
 18.12.2012
+10.04.2018
 
 Inkrafttreten
 01.01.2009
 01.01.2012
 01.01.2013
 01.01.2013
+01.01.2019
 
 Änderung
 Erstfassung
 geändert
 geändert
+eingefügt
 eingefügt
 
 Amtsblatt
@@ -112,5 +136,4 @@ ABl. 47/2008
 18/2011
 51/2012
 51/2012
-
-3
+15/2018
