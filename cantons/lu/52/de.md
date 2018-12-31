@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "52"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2018-10-01"
-source: "https://www.lexfind.ch/tolv/53036/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/53037/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9965"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 52
 Verordnung
 zum Personalgesetz
 (Personalverordnung, PVO)
-vom 24. September 2002 (Stand 1. Oktober 2018)
+vom 24. September 2002 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 22 Absatz 4, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69
@@ -198,8 +198,7 @@ Monate. Es besteht kein Anspruch auf Dienstaltersgeschenke. *
 
 Angestellte an einem besonderen Arbeitsplatz
 Für Angestellte an einem besonderen Arbeitsplatz gemäss § 62 des Personalgesetzes ist
-§ 9 Absatz 2 des Personalgesetzes nicht anwendbar. Sie können befristet in einem beiderseits auflösbaren Arbeitsverhältnis von bis zu fünf Jahren angestellt werden. Die Befristung kann um maximal drei Jahre verlängert werden. Das Arbeitsverhältnis endet
-spätestens am Monatsende nach der Erfüllung des 63. Altersjahres. Die zuständige Behörde kann im Einzelfall Angestellte bis zur Erfüllung des 65. Altersjahres beschäftigen.
+§ 9 Absatz 2 des Personalgesetzes nicht anwendbar. Sie können befristet in einem beiderseits auflösbaren Arbeitsverhältnis von bis zu fünf Jahren angestellt werden. Die Befristung kann um maximal drei Jahre verlängert werden. *
 1
 
 § 8b *
@@ -216,16 +215,16 @@ Das Arbeitsverhältnis endet spätestens am Monatsende nach der Erfüllung des 7
 Ende des Schuljahres. In Ausnahmefällen können Angestellte auch nach der Erfüllung
 des 70. Altersjahres beschäftigt werden. In diesem Fall ist eine erneute befristete Anstellung möglich.
 
-Nr. 52
-
-5
-
 § 9
 
 Assistentinnen und Assistenten an den Hochschulen
 Assistentinnen und Assistenten an den Hochschulen werden befristet in einem beiderseits auflösbaren Arbeitsverhältnis von bis zu fünf Jahren angestellt. Dieses kann nach
 einer Funktionsänderung für maximal fünf Jahre verlängert werden.
 1
+
+Nr. 52
+
+5
 
 § 9a *
 
@@ -254,7 +253,7 @@ Arbeitszeit und der arbeitsfreien Tage die jährliche Soll-Arbeitszeit. *
 
 Die Angestellten können im Rahmen der Bestimmungen dieser Verordnung ihre
 Arbeitszeit flexibel gestalten. Sie haben dabei die Erfüllung des Leistungsauftrags und
-die Kundenbedürfnisse zu berücksichtigen. Vorbehalten bleiben die Bestimmungen gemäss § 12 sowie Weisungen der vorgesetzten Person zur Gewährleistung des Dienstbetriebs.
+die Kundenbedürfnisse zu berücksichtigen. Vorbehalten bleiben die Bestimmungen gemäss § 11c sowie Weisungen der vorgesetzten Person zur Gewährleistung des Dienstbetriebs, insbesondere hinsichtlich der Erreichbarkeit und der Betriebszeiten. *
 3
 
 Zur Arbeitszeit zählt eine Pause von 15 Minuten pro Halbtag.
@@ -263,47 +262,100 @@ Zur Arbeitszeit zählt eine Pause von 15 Minuten pro Halbtag.
 
 Bei einer täglichen Arbeitszeit von mehr als 6 Stunden ist ein Unterbruch der Arbeit
 von mindestens 30 Minuten einzuhalten. Dieser gilt nicht als Arbeitszeit.
+5
 
-§ 12
+Angestellte und zuständige Behörden können einvernehmlich vereinbaren, dass die
+Arbeit ganz oder teilweise ausserhalb des Arbeitsplatzes geleistet wird. Die Dienststelle
+Personal erlässt Weisungen dazu. *
 
-Besondere Regelung der Arbeitszeit
-Die Vorsteherin oder der Vorsteher der Dienststelle kann unter Berücksichtigung der
-Mitspracherechte der Angestellten gemäss § 61 des Personalgesetzes abweichende
-schriftliche Weisungen erlassen, falls die Dienststelle
+§ 11a *
+
+Arbeitszeitmodelle
+Die Angestellten leisten ihre Arbeit nach einem der folgenden Arbeitszeitmodelle:
 a.
-aus betrieblichen Gründen an feste Arbeitszeiten gebunden ist und der Dienstbetrieb nicht anders sichergestellt werden kann,
+Arbeitszeitmodelle mit flexiblen Arbeitszeiten: Gleitzeit, Jahresarbeitszeit,
 b.
-aus betrieblichen Gründen an Schichtarbeit oder Dienstpläne gebunden ist,
+Arbeitszeitmodelle mit betrieblich vorgegebenen Arbeitszeiten: feste Arbeitszeiten, Schichtarbeit, Arbeit nach Dienstplänen,
+c.
+Vertrauensarbeitszeit.
+2
+Die zuständige Behörde bestimmt die Arbeitszeitmodelle ihrer Angestellten. Sie erlässt
+nach den Vorgaben der Dienststelle Personal ein Arbeitszeitreglement.
 1
 
 6
 
 Nr. 52
 
-c.
+§ 11b *
 
-aufgrund saisonaler Schwankungen im Arbeitsanfall die Arbeitszeit anpassen
-muss,
-d.
-aufgrund ihres Leistungsauftrags darauf angewiesen ist.
+Gleitzeit und Jahresarbeitszeit
+Bei Gleitzeit sind die Arbeitszeitsalden gemäss § 14 Absätze 2 und 3 jeweils am Ende
+eines Monats einzuhalten.
+1
+
 2
-Die Befugnis zur besonderen Regelung der Arbeitszeit steht auch den Gerichten zu.
+
+Bei Jahresarbeitszeit sind die Arbeitszeitsalden gemäss § 14 Absätze 2 und 3 einmal im
+Jahr, in der Regel am 31. Dezember, einzuhalten.
+
+§ 11c *
+
+Betrieblich vorgegebene Arbeitszeiten
+Die zuständige Behörde kann die Arbeitszeiten ihrer Angestellten vorgeben, falls sie
+a.
+aus betrieblichen Gründen an feste Arbeitszeiten gebunden ist und der Dienstbetrieb nicht anders sichergestellt werden kann,
+b.
+aus betrieblichen Gründen an Schichtarbeit oder Dienstpläne gebunden ist,
+c.
+aufgrund ihres Leistungsauftrags darauf angewiesen ist.
+1
+
+§ 11d *
+
+Vertrauensarbeitszeit
+Für die Angestellten der Funktionsgruppe Ia gemäss § 2 der Besoldungsordnung für
+das Staatspersonal vom 12. September 20115 gilt Vertrauensarbeitszeit.
+1
+
+2
+
+Angestellte ab Lohnklasse 14 gemäss § 1 der Besoldungsordnung für das Staatspersonal und zuständige Behörden können einvernehmlich Vertrauensarbeitszeit vereinbaren.
+Die Vereinbarung hat schriftlich zu erfolgen und kann jeweils auf das Ende eines Kalenderjahres widerrufen werden. Die Dienststelle Personal erlässt Weisungen zum Vorgehen
+beim Wechsel zur Vertrauensarbeitszeit.
 3
 
-Von den §§ 11 Absätze 1 und 3, 14 Absatz 1, 15 Absätze 2–5 sowie 16–19 darf nicht
-abgewichen werden. *
+Angestellte mit Vertrauensarbeitszeit sind von der Arbeitszeiterfassung gemäss § 19
+befreit. Sie erfassen lediglich die Abwesenheiten gemäss den Vorgaben der Dienststelle
+Personal.
+4
+
+Für die Angestellten mit Vertrauensarbeitszeit finden die §§ 14 und 15 keine Anwendung. Sie haben Anspruch auf 10 Kompensationstage pro Kalenderjahr. Nicht bezogene
+Kompensationstage können weder vergütet noch auf das neue Kalenderjahr übertragen
+werden. § 36 Absatz 3 findet sinngemäss Anwendung.
+
+§ 12 *
+
+…
 
 § 13
 
 Allgemeine tägliche Arbeitszeit
 Die tägliche Arbeit ist von Montag bis Freitag zwischen 6.00 Uhr und 20.00 Uhr zu
-leisten. Aus betrieblichen Gründen können Blockzeiten definiert werden. Vorbehalten
-bleibt eine besondere Regelung der Arbeitszeit gemäss § 12.
+leisten. Vorbehalten bleibt § 11c. *
 1
 
 2
 
 Die Angestellten, die ihre Arbeitszeit frei wählen, haben keinen Anspruch auf eine Vergütung gemäss § 18 der Besoldungsverordnung für das Staatspersonal.
+
+5
+
+SRL Nr. 73
+
+Nr. 52
+
+7
 
 § 14
 
@@ -314,12 +366,12 @@ der tatsächlich geleisteten Arbeitszeit und der täglichen Soll-Arbeitszeit.
 
 2
 
-Der positive Arbeitszeitsaldo darf Ende Monat 75 Stunden nicht überschreiten. Ein höherer Saldo ist weder auf den nächsten Monat übertragbar noch wird er ausbezahlt. In
-begründeten Fällen kann die zuständige Behörde Ausnahmen bewilligen. *
+Der positive Arbeitszeitsaldo darf am Ende einer Periode 75 Stunden nicht überschreiten. Ein höherer Arbeitszeitsaldo kann weder auf die nächste Periode übertragen noch
+vergütet werden. In begründeten Fällen kann die zuständige Behörde Ausnahmen bewilligen. *
 3
 
-Der negative Arbeitszeitsaldo darf Ende Monat 30 Stunden nicht überschreiten. In begründeten Fällen kann die zuständige Behörde Ausnahmen oder unbesoldeten Urlaub
-bewilligen. *
+Der negative Arbeitszeitsaldo darf am Ende einer Periode 30 Stunden nicht überschreiten. In begründeten Fällen kann die zuständige Behörde Ausnahmen oder unbesoldeten
+Urlaub bewilligen. *
 
 § 15
 
@@ -335,17 +387,7 @@ Die Vergütung eines positiven Arbeitszeitsaldos muss von der zuständigen Behö
 führt spätestens im Zeitpunkt der Beendigung des Arbeitsverhältnisses zu einer Besoldungsrückforderung. *
 3
 
-Angestellte der Funktionsgruppen Ia und Ib gemäss § 2 der Besoldungsordnung für das
-Staatspersonal vom 12. September 20115 und Angestellte gemäss Anhang 2a der Besoldungsverordnung für das Staatspersonal vom 24. September 2002 haben keinen Anspruch auf Vergütung des positiven Arbeitszeitsaldos. *
-
-5
-
-SRL Nr. 73
-
-Nr. 52
-
-7
-
+Angestellte der Funktionsgruppe Ib gemäss § 2 der Besoldungsordnung für das Staatspersonal und Angestellte gemäss Anhang 2a der Besoldungsverordnung für das Staatspersonal haben keinen Anspruch auf Vergütung des positiven Arbeitszeitsaldos. *
 4
 
 Angestellten der Funktionsgruppe II, die eine Fachleitungs- oder Leitungsfunktion gemäss Anhang 1 der Besoldungsverordnung für das Staatspersonal ausüben, darf die Vergütung eines positiven Arbeitszeitsaldos nur in den folgenden Fällen bewilligt werden: *
@@ -367,14 +409,18 @@ unaufschiebbare private Verpflichtungen nach § 42 Absatz 1.
 
 2
 
-Bei besoldeten Abwesenheiten, insbesondere bei Arbeitsverhinderung infolge Krankheit oder Unfall bei Schichtarbeit und bei Arbeit nach Dienstplan (inklusive Kompensationstagen), werden pro Tag maximal 8,65 Stunden und pro Halbtag 4,33 Stunden angerechnet. *
+Bei besoldeten Abwesenheiten, insbesondere bei Arbeitsverhinderung infolge Krankheit oder Unfall bei Schichtarbeit und bei Arbeit nach Dienstplan (inkl. Kompensationstagen), wird pro Tag maximal die Soll-Arbeitszeit angerechnet. *
+
+8
+
+Nr. 52
 
 § 17
 
 Überstunden
 Als Überstunden gilt die Arbeitszeit, die bei der Arbeit nach Dienstplan oder bei
-Schichtarbeit auf Anordnung der vorgesetzten Person über die persönliche Arbeitsverpflichtung hinaus geleistet wird. Die oder der Angestellte ist verpflichtet, in besonderen
-Fällen Überstunden in zumutbarem Ausmass zu leisten.
+Schichtarbeit auf Anordnung der vorgesetzten Person über die persönliche Arbeitsverpflichtung hinaus geleistet wird, sofern diese pro Einsatz mehr als 15 Minuten beträgt.
+Die oder der Angestellte ist verpflichtet, in besonderen Fällen Überstunden in zumutbarem Ausmass zu leisten. *
 1
 
 2
@@ -386,13 +432,13 @@ Fällen Überstunden in zumutbarem Ausmass zu leisten.
 Ist ein Ausgleich durch Freizeit innerhalb eines Jahres aus betrieblichen Gründen nicht
 möglich, entscheidet die zuständige Behörde über den späteren Ausgleich durch Freizeit
 oder die Vergütung der Überstunden gemäss § 17 der Besoldungsverordnung für das
-Staatspersonal.
+Staatspersonal. Der Zeitzuschlag gemäss Absatz 2 kann bereits im Monat der Entstehung vergütet werden. *
 4
 
 Der Anspruch auf Ausgleich oder Vergütung muss spätestens ein Jahr nach der Leistung der Überstunden geltend gemacht werden.
 5
 
-Die zuständige Behörde kann in begründeten Fällen zusätzlich zu den in Absatz 1 genannten Arbeitsverhältnissen einen positiven Arbeitssaldo als Überstunden bezeichnen.
+…*
 
 § 18
 
@@ -400,23 +446,17 @@ Arbeitsfreie Tage
 Arbeitsfrei sind
 a.
 Sonntage,
-1
-
-8
-
-Nr. 52
-
-b. *
-
-Neujahr, Berchtoldstag, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Fronleichnam, 1. August, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis, Nachmittag 24. Dezember, Weihnachten, Stephanstag, Nachmittag 31. Dezember.
+b. * Neujahr, Berchtoldstag, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Fronleichnam, 1. August, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis, Nachmittag 24. Dezember, Weihnachten, Stephanstag, Nachmittag 31. Dezember.
 c. * …
 1bis
 Für andere öffentliche Ruhetage am Arbeitsort, die auf einen Arbeitstag fallen und an
 denen die Angestellten nicht arbeiten, muss die Soll-Arbeitszeit im Verlauf des Jahres
 vor- oder nachgeholt oder durch Ferientage kompensiert werden. *
+1
+
 2
 
-Vorbehalten bleibt die besondere Regelung der Arbeitszeit gemäss § 12 Absatz 1.
+Vorbehalten bleibt die besondere Regelung der Arbeitszeit gemäss § 11c. *
 
 3
 
@@ -425,14 +465,19 @@ arbeitsfreies Wochenende pro Monat.
 
 § 19
 
-Arbeitszeitkontrolle
-Die Angestellten haben über die geleisteten Arbeitsstunden eine Arbeitszeitkontrolle zu
-führen.
+Arbeitszeiterfassung *
+Die Angestellten haben die pro Tag geleisteten Arbeitsstunden und die Abweichungen
+zur täglichen Soll-Arbeitszeit zu erfassen. Die Dienststelle Personal erlässt Weisungen
+dazu. *
 1
 
 2
 
-Die Organisation und die Überwachung der Arbeitszeitkontrolle werden von der Vorsteherin oder dem Vorsteher der Dienststelle oder vom Gericht festgelegt.
+Die Organisation und die Kontrolle der Arbeitszeiterfassung werden von der zuständigen Behörde festgelegt. *
+
+Nr. 52
+
+9
 
 4 Arbeitsverhinderung
 4.1 Arbeitsverhinderung wegen Arbeitsunfähigkeit
@@ -457,11 +502,6 @@ ein Arztzeugnis eingereicht werden.
 
 Bestehen begründete Zweifel, dass die oder der Angestellte arbeitsunfähig ist, kann die
 zuständige Behörde jederzeit die Einreichung eines Arztzeugnisses verlangen.
-
-Nr. 52
-
-9
-
 4
 
 Wird nach der Beendigung oder Umgestaltung eine Entschädigung gemäss § 24 ausgerichtet, hat die oder der ehemalige Angestellte jeweils bis zum 5. des Kalendermonats
@@ -492,6 +532,10 @@ verlangen oder die vom Gemeinwesen bezeichnete Vertrauensärztin oder den Vertra
 
 Die Kosten für die Untersuchung werden vom Gemeinwesen getragen.
 
+10
+
+Nr. 52
+
 § 23
 
 Fortzahlung der Besoldung bei Arbeitsunfähigkeit
@@ -520,10 +564,6 @@ Wird das Arbeitsverhältnis bei dauernder Arbeitsunfähigkeit vor Ablauf der Fri
 und das Arbeitsverhältnis für diese Zeitdauer oder unbefristet eingegangen worden ist.
 1
 
-10
-
-Nr. 52
-
 2
 
 Wird das Arbeitsverhältnis der oder des auf Amtsdauer gewählten Angestellten bei dauernder Arbeitsunfähigkeit vor Ablauf der Frist von § 23 Absatz 1 aufgelöst oder endet es
@@ -546,6 +586,10 @@ Arbeitsunfähigkeit bei der erneuten Arbeitsunfähigkeit vom Maximalanspruch abg
 Die zuständige Behörde kann die Frist nach Ablauf von 730 Tagen verlängern, wenn
 vertrauensärztlich festgestellt wird, dass die volle Arbeitsfähigkeit in der bisherigen
 Funktion in absehbarer Zeit wiedererlangt wird.
+
+Nr. 52
+
+11
 
 § 26
 
@@ -571,10 +615,6 @@ Abschluss einer Versicherung
 Die Leistungen gemäss den §§ 23–26 sind auch für den Fall geschuldet, dass das
 Gemeinwesen eine Versicherung betreffend seine Angestellten abschliesst. Anders lautende Erlasse des Gemeinwesens bleiben vorbehalten.
 1
-
-Nr. 52
-
-11
 
 4.2 Arbeitsverhinderung wegen Dienstleistung
 § 29
@@ -603,6 +643,10 @@ freiwillige Dienstleistungen, sofern dafür Anspruch auf Erwerbsersatz besteht,
 i.
 Rapporte, Kurse und Übungen im Rahmen der Gesamtverteidigung.
 1
+
+12
+
+Nr. 52
 
 § 30
 
@@ -646,10 +690,6 @@ des Kalenderjahres insgesamt länger als zehn Arbeitstage gedauert haben.
 Die Angestellten haben während der Zeit der zusätzlichen Dienstleistungen Anspruch
 auf unbesoldeten Urlaub, wenn der Dienstbetrieb sichergestellt ist.
 
-12
-
-Nr. 52
-
 § 32
 
 Bedingter Besoldungsanspruch und Rückerstattung der Besoldung
@@ -670,6 +710,10 @@ zu, das die Besoldung ausrichtet. Verdienen die Angestellten beim Gemeinwesen nu
 einen Teil ihres Erwerbseinkommens, haben sie einen anteilsmässigen Anspruch auf den
 Erwerbsersatz.
 1
+
+Nr. 52
+
+13
 
 2
 
@@ -711,18 +755,13 @@ a.
 das Arbeitsverhältnis nicht während des ganzen Kalenderjahres besteht,
 b.
 die oder der Angestellte während insgesamt mindestens 20 Arbeitstagen unbesoldet beurlaubt war,
-1
-
-Nr. 52
-
-13
-
 c.
-
 die oder der Angestellte während insgesamt mindestens 60 Arbeitstagen arbeitsunfähig oder wegen Dienstleistung besoldet beurlaubt war.
 2
 Die Frist gemäss Absatz 1b verlängert sich entsprechend, wenn der Urlaub teilweise
 besoldet war. Dies gilt auch für die Frist gemäss Absatz 1c, wenn eine teilweise Arbeitsunfähigkeit besteht.
+1
+
 3
 
 Haben die Angestellten mehr Ferien bezogen als ihnen zustehen, erfolgt wahlweise
@@ -731,13 +770,17 @@ Kalenderjahr.
 
 § 36
 1
+2
 
 Ferienbezug
 Die Angestellten müssen ihre Ferien im laufenden Kalenderjahr beziehen.
 
-2
-
 Ein Ferienbezug muss in der Regel mindestens eine Woche dauern. In der Regel können höchstens fünf Ferientage tage- oder halbtageweise bezogen werden.
+
+14
+
+Nr. 52
+
 3
 
 Die zuständige Behörde legt den Bezug der Ferien der Angestellten fest. Die Wünsche
@@ -756,12 +799,13 @@ kein grobes Selbstverschulden vorliegt.
 § 38
 
 Nicht bezogene Ferien
-Ferien, die im laufenden Kalenderjahr nicht bezogen werden, können nicht nachbezogen werden.
+Von den Ferientagen, die im laufenden Kalenderjahr nicht bezogen werden, können
+maximal fünf Tage auf das nächste Kalenderjahr übertragen werden. *
 1
 
 2
 
-Die zuständige Behörde kann aus wichtigen Gründen die Übertragung des Ferienanspruchs von einem Kalenderjahr auf das nächstfolgende Kalenderjahr gestatten.
+Die zuständige Behörde kann die Übertragung von mehr als fünf Ferientagen von einem Kalenderjahr auf das nächstfolgende Kalenderjahr aus wichtigen Gründen gestatten. *
 3
 
 Bei Beendigung des Arbeitsverhältnisses wird der Ferienanspruch für das Austrittsjahr
@@ -780,10 +824,6 @@ Ferien entfallenden Besoldungsanspruchs eine Ferienentschädigung ausgerichtet.
 Die Ferienentschädigung ist in den Vergütungen gemäss § 38 des Personalgesetzes enthalten und wird zu den Stundenlöhnen gemäss § 5 Absatz 2 der Besoldungsverordnung
 für das Staatspersonal hinzugerechnet.
 
-14
-
-Nr. 52
-
 6 Urlaub
 § 40
 
@@ -798,6 +838,11 @@ Arbeitsleistung befreit.
 Bei besoldetem Urlaub bleibt der Besoldungsanspruch der Angestellten während des
 Urlaubs bestehen. Er wird für Angestellte mit unregelmässiger Teilzeitarbeit aufgrund
 der durchschnittlichen Besoldung während der letzten zwölf Monate berechnet.
+
+Nr. 52
+
+15
+
 3
 
 Bei unbesoldetem oder teilweise besoldetem Urlaub entfällt der Besoldungsanspruch
@@ -847,10 +892,6 @@ zur Erfüllung unaufschiebbarer privater Verpflichtungen einen Kurzurlaub bis zu
 Tagen bewilligen.
 1
 
-Nr. 52
-
-15
-
 2
 
 Die Erteilung eines längeren Urlaubs, insbesondere zum Zweck der Aus- und Weiterbildung, liegt im Ermessen der zuständigen Behörde. Diese gewährt den Urlaub, wenn
@@ -859,15 +900,19 @@ Interessen entgegenstehen.
 
 § 43
 1
+2
 
 Besoldung während des Urlaubs ohne Rechtsanspruch
 Ein Kurzurlaub gemäss § 42 Absatz 1 wird besoldet.
 
-2
-
 Ein längerer Urlaub wird besoldet, wenn der Grund für die Freistellung der oder des
 Angestellten im überwiegenden öffentlichen Interesse liegt. Die Besoldung wird in der
 Regel höchstens für drei Monate ausgerichtet.
+
+16
+
+Nr. 52
+
 3
 
 Ein teilweise besoldeter Urlaub wird erteilt, wenn der Grund für die Freistellung der
@@ -909,10 +954,6 @@ Arbeitsunfähigkeit, so sind die §§ 20 ff. anzuwenden.
 
 Der Bezug des Mutterschaftsurlaubs kürzt den Ferienanspruch nicht.
 
-16
-
-Nr. 52
-
 6
 
 Schiebt die Angestellte den Anspruch auf die Mutterschaftsentschädigung gemäss Erwerbsersatzgesetz vom 25. September 19526 zufolge längeren Spitalaufenthalts des
@@ -924,6 +965,14 @@ Mutterschaftsentschädigung gemäss Erwerbsersatzgesetz § 33 dieser Verordnung.
 8
 
 Die Angestellte hat Anspruch auf 6 Monate unbesoldeten Urlaub unmittelbar anschliessend an den besoldeten Mutterschaftsurlaub gemäss Absatz 1. *
+
+6
+
+SR 834.1 (AS 2005 1429)
+
+Nr. 52
+
+17
 
 § 45 *
 
@@ -966,14 +1015,6 @@ Die besonderen Bestimmungen für Richterinnen und Richter sowie Mitglieder von
 Schlichtungsbehörden bleiben vorbehalten. *
 1
 
-6
-
-SR 834.1 (AS 2005 1429)
-
-Nr. 52
-
-17
-
 § 48
 
 Bewilligungspflichtige Nebenbeschäftigungen
@@ -985,6 +1026,10 @@ ihre Arbeitsleistung beeinträchtigen kann.
 2
 Das Gesuch um Bewilligung der Nebenbeschäftigung ist schriftlich einzureichen.
 1
+
+18
+
+Nr. 52
 
 3
 
@@ -1026,15 +1071,19 @@ auf die entsprechende Amtsdauer zu befristen. Bei Umgestaltung eines Arbeitsverh
 zu beurteilen.
 1
 
-18
-
-Nr. 52
-
 9 Entbindung von der Geheimhaltungspflicht *
 § 50a *
 1
 
 Zuständige Behörde für die Entbindung von der Geheimhaltungspflicht ist das Verwaltungsorgan, das die Aufsicht über das Organ ausübt, dem die oder der Angestellte angehört. Das Aufsichtsorgan kann diese Kompetenz an die Leiterin oder den Leiter des unterstellten Organs delegieren. Vorbehalten bleiben die Bestimmungen des Kantonsratsgesetzes vom 28. Juni 19767.
+7
+
+SRL Nr. 30
+
+Nr. 52
+
+19
+
 2
 
 Sind in der gleichen Angelegenheit mehrere Angestellte verschiedener Organe von der
@@ -1065,16 +1114,6 @@ Angestellten vor sexueller Belästigung und für die Wahrung ihrer Rechte in Kon
 
 Die Dienststelle Personal und die Stellen gemäss § 61 beraten und unterstützen Angestellte, vorgesetzte Personen und andere Betroffene. Sie vermitteln Hilfeleistungen, welche die Betroffenen bei der Wahrnehmung ihrer Rechte unterstützen.
 
-7
-8
-
-SRL Nr. 30
-SR 822.11
-
-Nr. 52
-
-19
-
 11 Personalhilfsfonds
 § 53
 
@@ -1087,6 +1126,14 @@ Der Personalhilfsfonds wird durch Einlagen im Rahmen des Staatsvoranschlags geä
 Der Regierungsrat wählt auf Amtsdauer eine Fonds-Kommission. Diese besteht aus je
 einer Vertretung der Dienststelle Personal und der Personalorganisationen sowie einer
 Vertretung der zuständigen Behörde. Die Personalorganisationen haben für die Wahl ihrer Vertretung ein Vorschlagsrecht.
+8
+
+SR 822.11
+
+20
+
+Nr. 52
+
 3
 
 Die Fonds-Kommission begutachtet die Hilfsgesuche und stellt Antrag. Über Gesuche
@@ -1124,14 +1171,7 @@ den Erlass von Wegleitungen zum Vollzug des Personalrechts, insbesondere von
 Mustern für die Anstellungen gemäss den §§ 4 und 5 ff.,
 c.
 die Unterstützung der mit der Personalführung betrauten Stellen durch Information und Beratung sowie durch Mithilfe beim Erlass und beim Vollzug der personalrechtlichen Entscheide,
-1
-
-20
-
-Nr. 52
-
 d.
-
 die Überwachung des rechtsgleichen und wirtschaftlichen Vollzugs des Personalrechts,
 e.
 die Beratung der Angestellten,
@@ -1150,6 +1190,12 @@ k.
 die Öffentlichkeitsarbeit,
 l.
 den Vollzug von Anordnungen vertrauensärztlicher Untersuchungen,
+1
+
+Nr. 52
+
+21
+
 m.
 die Stellungnahme zu Beschwerden gegen personalrechtliche Entscheide,
 n.
@@ -1186,10 +1232,6 @@ der Einstellung geeigneter Mitarbeiterinnen und Mitarbeiter.
 Sie führt die öffentlichen Ausschreibungen durch, begleitet in der Regel die Anstellungsgespräche und bereitet die Wahlurkunden und die öffentlich-rechtlichen Verträge
 vor.
 
-Nr. 52
-
-21
-
 § 59
 
 Stellungnahme der Dienststelle Personal vor personalrechtlichen
@@ -1209,7 +1251,13 @@ e.
 Lohnfestlegung infolge einer Funktionsänderung,
 f.
 unbesoldeter Urlaub von mehr als 30 Kalendertagen.
+
+22
+
+Nr. 52
+
 2
+
 Dienststellen und erstinstanzliche Zivil- und Strafgerichte können von der Stellungnahme zu den Entscheiden gemäss Absatz 1a, b und e nur mit Zustimmung des zuständigen
 Departements oder der Staatskanzlei beziehungsweise des obersten Gerichtes abweichen.
 3
@@ -1252,14 +1300,6 @@ a.
 Inhalt der Dienstleistung,
 b.
 Wahrung des Amtsgeheimnisses sowie besonderer Geheimhaltungspflichten,
-9
-
-SRL Nr. 39
-
-22
-
-Nr. 52
-
 c.
 Verantwortlichkeiten,
 d.
@@ -1280,7 +1320,14 @@ Archivierung.
 Die Dienststelle Personal stellt durch organisatorische oder technische Massnahmen
 sowie vertraglich sicher, dass die staatliche Aufgabenerfüllung auch dann ohne wesentliche Beeinträchtigung gewährleistet ist, wenn der Auftragnehmer Abmachungen nicht
 einhält oder die Geschäftstätigkeit einstellt.
+9
+
+SRL Nr. 39
+
+Nr. 52
 4
+
+23
 
 Die Auslagerung bedarf der Genehmigung des Regierungsrates.
 
@@ -1318,10 +1365,6 @@ legt sie einen Beurteilungswert fest, der sich aus der Beurteilung der Entwicklu
 persönlichen Leistung, der Zielerreichung und des Verhaltens zusammensetzt. *
 1
 
-Nr. 52
-
-23
-
 2
 
 Sie bespricht die Beurteilung mit der oder dem Angestellten und händigt sie ihnen zur
@@ -1343,6 +1386,10 @@ zuständige Behörde kann Einsicht in die Unterlagen der Beurteilung nehmen.
 Entscheide über den Bestand und den Inhalt des Arbeitsverhältnisses, die Zusprechung
 von Leistungszulagen sowie die Festlegung der individuellen Lohnanpassung sind unter
 Berücksichtigung der Beurteilungs- und Fördergespräche zu treffen. *
+
+24
+
+Nr. 52
 
 § 64
 
@@ -1376,10 +1423,6 @@ Bei der Auswertung der Beurteilung sowie bei der Planung und Durchführung von V
 
 Die Vorsteherinnen und Vorsteher von Departementen und Dienststellen sowie die Gerichte können die Vorgesetztenbeurteilung nach einer Einführungsphase für obligatorisch erklären.
 
-24
-
-Nr. 52
-
 14 Zuständigkeit und Verfahren
 § 66
 
@@ -1397,7 +1440,14 @@ a. * die Vorsteherin oder der Vorsteher der zuständigen Dienststelle für die R
 der Maturitätsschule für Erwachsene und für die Schulleitungen der weiteren
 kantonalen Schulen,
 b. * die Rektorinnen und Rektoren der Kantonsschulen für die weiteren Schulleitungsmitglieder,
-c. * die Schulleitungen für die Lehrpersonen und die Fachpersonen der schulischen
+
+Nr. 52
+
+25
+
+c. *
+
+die Schulleitungen für die Lehrpersonen und die Fachpersonen der schulischen
 Dienste.
 3
 Die zuständige Behörde kann die Zeichnungsbefugnis für personalrechtliche Entscheide nach den Vorschriften der Organisationsverordnung vom 22. August 199510 intern regeln oder übertragen.
@@ -1422,16 +1472,6 @@ Gesuch eine Leistung zuspricht oder wenn der Entscheid zugunsten der oder des An
 Ist die oder der Angestellte mit dem Entscheid nicht einverstanden, kann sie oder er innert zehn Tagen seit Kenntnis von der zuständigen Behörde eine schriftliche Ausfertigung im Sinn von § 110 des Gesetzes über die Verwaltungsrechtspflege verlangen und
 den Entscheid gemäss Rechtsmittelbelehrung anfechten. *
 
-10
-11
-
-SRL Nr. 36
-SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-Nr. 52
-
-25
-
 15 Schlichtungsstelle
 § 68
 
@@ -1445,6 +1485,16 @@ angerufen werden.
 Aufgaben
 Die Schlichtungsstelle berät die Angestellten wie auch die zuständige Behörde. Sie versucht eine Einigung herbeizuführen.
 1
+
+10
+11
+
+SRL Nr. 36
+SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+26
+
+Nr. 52
 
 § 70
 
@@ -1489,10 +1539,6 @@ Verhandlung
 Die Schlichtungsstelle lädt die oder den Angestellten, die zuständige Behörde und allenfalls weitere Betroffene zur Verhandlung vor. Die Verhandlung ist nicht öffentlich.
 1
 
-26
-
-Nr. 52
-
 2
 
 Die Vorgeladenen haben persönlich zur Verhandlung zu erscheinen, Verbeiständung ist
@@ -1519,6 +1565,10 @@ das Ergebnis der Schlichtungsverhandlung,
 f.
 die Unterschriften des Präsidenten oder der Präsidentin und der protokollführenden Person.
 
+Nr. 52
+
+27
+
 § 73
 
 Abschluss des Verfahrens
@@ -1539,10 +1589,6 @@ Kosten
 Das Verfahren vor der Schlichtungsstelle ist kostenlos. Parteikosten werden nicht vergütet.
 1
 
-Nr. 52
-
-27
-
 16 Sonderbestimmungen
 16.1 Sonderbestimmungen für die Lehrpersonen und
 die Fachpersonen der schulischen Dienste
@@ -1558,8 +1604,10 @@ folgenden Absätzen sowie der Sonderbestimmungen der §§ 76 ff. *
 Folgende Bestimmungen dieser Verordnung finden für die Lehrpersonen und die Fachpersonen der schulischen Dienste keine Anwendung:
 a.
 § 11 Absätze 1–3 Grundsatz zur Arbeitszeit,
-b.
-§ 12 Besondere Regelung der Arbeitszeit,
+abis. * § 11a Arbeitszeitmodelle,
+ater. * § 11b Gleitzeit und Jahresarbeitszeit,
+b. * § 11c Betrieblich vorgegebene Arbeitszeiten,
+bbis. * § 11d Vertrauensarbeitszeit,
 c.
 § 13 Allgemeine tägliche Arbeitszeit,
 d.
@@ -1572,10 +1620,14 @@ g.
 § 17 Überstunden,
 h.
 § 18 Absatz 2 Arbeitsfreie Tage,
-i.
-§ 19 Arbeitszeitkontrolle,
+i. * § 19 Arbeitszeiterfassung,
 j.
 § 34 Ordentlicher Ferienanspruch,
+
+28
+
+Nr. 52
+
 k.
 § 35 Anteilsmässiger Ferienanspruch.
 3
@@ -1599,10 +1651,6 @@ Berechnung der Soll-Arbeitszeit
 Für die Festsetzung der Besoldung der Lehrpersonen und der Fachpersonen der schulischen Dienste, die nicht ein volles Schuljahr im Einsatz stehen, errechnet die Dienststelle Personal unter Berücksichtigung der wöchentlichen Unterrichtsverpflichtung der entsprechenden Lehrpersonenkategorie, des Ferienanspruchs und der arbeitsfreien Tage
 eine jährliche Soll-Arbeitszeit.
 1
-
-28
-
-Nr. 52
 
 § 77
 
@@ -1630,6 +1678,15 @@ Zahl der Unterrichtslektionen, die innerhalb der ordentlichen Arbeitszeit zu lei
 pro Lehrpersonenkategorie festgelegt. Auf der Sekundarstufe II und der Tertiärstufe
 kann die zuständige Behörde andere Arbeitszeitmodelle (z.B. Jahresarbeitszeit mit Stellenbeschrieb und umfassender Tätigkeitserfassung) bewilligen, die auf diesen Vorgaben
 basieren.12 *
+12
+
+Die Änderung tritt für die Lehrpersonen der Höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2006 und für die übrigen Lehrpersonen und Fachpersonen der
+schulischen Dienste auf den 1. August 2006 in Kraft.
+
+Nr. 52
+
+29
+
 5
 
 Für die Aufteilung der Arbeitszeit der Lehrpersonen der Volksschulen und der kantonalen Schulen der Sekundarstufen I und II in die einzelnen Aufgabenbereiche des Berufsauftrags werden vom Bildungs- und Kulturdepartement Richtwerte festgelegt. *
@@ -1650,15 +1707,6 @@ Mehrlektionen sind durch Minderlektionen auszugleichen. § 36 Absatz 3 findet si
 
 Sie werden nur bei einem Austritt der Lehrperson aus dem Schuldienst des bisherigen
 Gemeinwesens vergütet.
-
-12
-
-Die Änderung tritt für die Lehrpersonen der Höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2006 und für die übrigen Lehrpersonen und Fachpersonen der
-schulischen Dienste auf den 1. August 2006 in Kraft.
-
-Nr. 52
-
-29
 
 § 79
 
@@ -1692,7 +1740,14 @@ Lehrpersonen, die neben ihrer Unterrichtstätigkeit zusätzlich zum Berufsauftra
 
 2
 
+13
+
 Die generellen Entlastungen werden im Anhang 2 zu dieser Verordnung geregelt.
+SRL Nr. 74
+
+30
+
+Nr. 52
 
 § 81 *
 
@@ -1712,14 +1767,6 @@ auf Altersentlastung.
 Über die Ausgestaltung und den Bezug der Altersentlastung entscheidet die zuständige
 Behörde gestützt auf Weisungen. Die Weisungen für die Volksschule werden von der
 Dienststelle Volksschulbildung in Zusammenarbeit mit der Dienststelle Personal erlassen. Für die kantonalen Schulen erlässt die Dienststelle Personal die Weisungen in Zusammenarbeit mit den zuständigen Dienststellen des Bildungs- und Kulturdepartementes.
-
-13
-
-SRL Nr. 74
-
-30
-
-Nr. 52
 
 § 82
 1
@@ -1754,6 +1801,13 @@ landwirtschaftlichen Betrieben und Haushalten
 Die Arbeitszeit der Angestellten in landwirtschaftlichen Betrieben oder Haushalten
 richtet sich nach dem kantonalen Normalarbeitsvertrag für das landwirtschaftliche
 Arbeitsverhältnis vom 5. Mai 200014.
+14
+
+SRL Nr. 854a
+
+Nr. 52
+
+31
 
 17 Schlussbestimmungen
 § 85
@@ -1765,18 +1819,6 @@ Verordnung zum Personalgesetz (Personalverordnung) vom 11. Juli 198915,
 b.
 Verordnung über die Vereidigung von Behörden sowie Mitarbeitern und Mitarbeiterinnen in einem öffentlich-rechtlichen Dienstverhältnis vom 22. August 199516.
 1
-
-14
-15
-16
-
-SRL Nr. 854a
-K 1989 1378 und G 1990 77 (SRL Nr. 52)
-G 1995 344 (SRL Nr. 56)
-
-Nr. 52
-
-31
 
 § 86
 
@@ -1806,9 +1848,13 @@ der höheren Fachschulen, der Fachhochschulen und der Universität Luzern am 1. 
 Dienste am 1. August 2003 in Kraft. Sie ist zu veröffentlichen.
 1
 
+15
+16
 17
 18
 
+K 1989 1378 und G 1990 77 (SRL Nr. 52)
+G 1995 344 (SRL Nr. 56)
 SRL Nr. 75
 Die Änderung der Personal- und Besoldungsverordnung für die Lehrpersonen, die der Regierungsrat
 am 24. September 2002 zusammen mit der Personalverordnung beschlossen hat, bildet gemäss § 86
@@ -1830,23 +1876,43 @@ Ingress
 § 7 Abs. 1
 § 8 Abs. 1
 § 8a
+§ 8a Abs. 1
 § 8b
 § 9a
 § 11 Abs. 1
+§ 11 Abs. 2
+§ 11 Abs. 5
+§ 11a
+§ 11b
+§ 11c
+§ 11d
+§ 12
 § 12 Abs. 3
+§ 13 Abs. 1
+§ 14 Abs. 2
 § 14 Abs. 2
 § 14 Abs. 3
+§ 14 Abs. 3
 § 15 Abs. 2
+§ 15 Abs. 3
 § 15 Abs. 3
 § 15 Abs. 3
 § 15 Abs. 4
 § 15 Abs. 5
 § 16 Abs. 2
+§ 16 Abs. 2
+§ 17 Abs. 1
+§ 17 Abs. 3
+§ 17 Abs. 5
 § 18 Abs. 1, b.
 § 18 Abs. 1, b.
 § 18 Abs. 1, c.
 § 18 Abs. 1, c.
 § 18 Abs. 1bis
+§ 18 Abs. 2
+§ 19
+§ 19 Abs. 1
+§ 19 Abs. 2
 § 34 Abs. 1, Tabelle, "bis
 20" / "Ferienanspruch:"
 § 34 Abs. 1, Tabelle, "ab
@@ -1855,9 +1921,262 @@ Ingress
 50" / "Ferienanspruch:"
 § 34 Abs. 1, Tabelle, "ab
 60" / "Ferienanspruch:"
+§ 38 Abs. 1
+§ 38 Abs. 2
 § 41 Abs. 1, a.
 § 41 Abs. 2, a.
 § 44
+
+Beschlussdatum
+24.09.2002
+22.11.2011
+05.07.2016
+05.07.2016
+05.07.2016
+22.11.2011
+21.09.2010
+17.01.2017
+17.01.2017
+22.11.2011
+20.11.2018
+05.07.2016
+01.10.2010
+17.01.2017
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+22.11.2005
+18.09.2018
+22.11.2005
+18.09.2018
+22.11.2005
+18.09.2018
+22.11.2005
+22.11.2005
+18.02.2014
+18.09.2018
+22.11.2005
+22.11.2005
+17.01.2017
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+17.01.2017
+18.09.2018
+17.01.2017
+18.09.2018
+17.01.2017
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+17.01.2017
+
+Inkrafttreten
+01.01.2003
+01.01.2012
+01.08.2016
+01.08.2016
+01.08.2016
+01.01.2012
+01.01.2011
+01.07.2017
+01.07.2017
+01.01.2012
+01.01.2019
+01.08.2016
+01.11.2010
+01.07.2017
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2006
+01.01.2019
+01.01.2006
+01.01.2019
+01.01.2006
+01.01.2019
+01.01.2006
+01.01.2006
+01.07.2014
+01.01.2019
+01.01.2006
+01.01.2006
+01.07.2017
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.07.2017
+01.10.2018
+01.07.2017
+01.10.2018
+01.07.2017
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.07.2017
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+
+Fundstelle G
+G 2002 342
+G 2011 316
+G 2016 118
+G 2016 118
+G 2016 118
+G 2011 316
+G 2010 224
+G 2017-010
+G 2017-010
+G 2011 316
+G 2018-073
+G 2016 118
+G 2010 239
+G 2017-010
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2005 412
+G 2018-054
+G 2005 412
+G 2018-054
+G 2005 412
+G 2018-054
+G 2005 412
+G 2005 412
+G 2014 80
+G 2018-054
+G 2005 412
+G 2005 412
+G 2017-010
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2017-010
+G 2018-054
+G 2017-010
+G 2018-054
+G 2017-010
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2017-010
+
+17.01.2017
+
+01.07.2017
+
+geändert
+
+G 2017-010
+
+17.01.2017
+
+01.07.2017
+
+geändert
+
+G 2017-010
+
+17.01.2017
+
+01.07.2017
+
+geändert
+
+G 2017-010
+
+18.09.2018
+18.09.2018
+01.12.2006
+01.12.2006
+07.06.2005
+
+01.01.2019
+01.01.2019
+01.01.2007
+01.01.2007
+01.07.2005
+
+geändert
+geändert
+geändert
+geändert
+geändert
+
+G 2018-054
+G 2018-054
+G 2006 377
+G 2006 377
+G 2005 127
+
+Nr. 52
+Element
 § 44 Abs. 6
 § 44 Abs. 8
 § 45
@@ -1878,259 +2197,13 @@ Titel 9
 § 67 Abs. 4
 § 72 Abs. 4
 § 75 Abs. 1
+§ 75 Abs. 2, abis.
+§ 75 Abs. 2, ater.
+§ 75 Abs. 2, b.
+§ 75 Abs. 2, bbis.
+§ 75 Abs. 2, i.
 § 76
 § 77 Abs. 2
-
-Beschlussdatum
-24.09.2002
-22.11.2011
-05.07.2016
-05.07.2016
-05.07.2016
-22.11.2011
-21.09.2010
-17.01.2017
-17.01.2017
-22.11.2011
-05.07.2016
-01.10.2010
-17.01.2017
-22.11.2005
-22.11.2005
-22.11.2005
-22.11.2005
-22.11.2005
-18.02.2014
-22.11.2005
-22.11.2005
-17.01.2017
-17.01.2017
-18.09.2018
-17.01.2017
-18.09.2018
-17.01.2017
-17.01.2017
-
-Inkrafttreten
-01.01.2003
-01.01.2012
-01.08.2016
-01.08.2016
-01.08.2016
-01.01.2012
-01.01.2011
-01.07.2017
-01.07.2017
-01.01.2012
-01.08.2016
-01.11.2010
-01.07.2017
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.07.2014
-01.01.2006
-01.01.2006
-01.07.2017
-01.07.2017
-01.10.2018
-01.07.2017
-01.10.2018
-01.07.2017
-01.07.2017
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-
-Fundstelle G
-G 2002 342
-G 2011 316
-G 2016 118
-G 2016 118
-G 2016 118
-G 2011 316
-G 2010 224
-G 2017-010
-G 2017-010
-G 2011 316
-G 2016 118
-G 2010 239
-G 2017-010
-G 2005 412
-G 2005 412
-G 2005 412
-G 2005 412
-G 2005 412
-G 2014 80
-G 2005 412
-G 2005 412
-G 2017-010
-G 2017-010
-G 2018-054
-G 2017-010
-G 2018-054
-G 2017-010
-G 2017-010
-
-17.01.2017
-
-01.07.2017
-
-geändert
-
-G 2017-010
-
-17.01.2017
-
-01.07.2017
-
-geändert
-
-G 2017-010
-
-17.01.2017
-
-01.07.2017
-
-geändert
-
-G 2017-010
-
-01.12.2006
-01.12.2006
-07.06.2005
-04.04.2017
-15.05.2007
-15.05.2007
-14.12.2010
-04.05.2010
-04.05.2010
-10.06.2008
-18.05.2004
-18.05.2004
-18.05.2004
-22.11.2011
-31.03.2015
-22.11.2011
-10.06.2008
-16.01.2018
-16.01.2018
-16.01.2018
-13.02.2009
-14.12.2010
-11.04.2006
-10.06.2008
-05.03.2013
-
-01.01.2007
-01.01.2007
-01.07.2005
-01.05.2017
-01.07.2007
-01.07.2007
-01.01.2011
-01.07.2010
-01.07.2010
-01.08.2008
-01.07.2004
-01.07.2004
-01.07.2004
-01.01.2012
-01.07.2015
-01.01.2012
-01.08.2008
-01.02.2018
-01.02.2018
-01.02.2018
-01.03.2009
-01.01.2011
-01.08.2006
-01.08.2008
-01.04.2013
-
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-
-G 2006 377
-G 2006 377
-G 2005 127
-G 2017-053
-G 2007 57
-G 2007 57
-G 2010 358
-G 2010 83
-G 2010 83
-G 2008 225
-G 2004 318
-G 2004 318
-G 2004 318
-G 2011 316
-G 2015 115
-G 2011 316
-G 2008 225
-G 2018-008
-G 2018-008
-G 2018-008
-G 2009 55
-G 2010 358
-G 2006 91
-G 2008 225
-G 2013 57
-
-Nr. 52
-Element
 § 77 Abs. 4
 § 77 Abs. 5
 § 78 Abs. 2
@@ -2152,6 +2225,33 @@ Anhang 2
 
 33
 Beschlussdatum
+04.04.2017
+15.05.2007
+15.05.2007
+14.12.2010
+04.05.2010
+04.05.2010
+10.06.2008
+18.05.2004
+18.05.2004
+18.05.2004
+22.11.2011
+31.03.2015
+22.11.2011
+10.06.2008
+16.01.2018
+16.01.2018
+16.01.2018
+13.02.2009
+14.12.2010
+11.04.2006
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+10.06.2008
+05.03.2013
 17.06.2005
 10.06.2008
 12.04.2016
@@ -2172,6 +2272,33 @@ Beschlussdatum
 24.05.2016
 
 Inkrafttreten
+01.05.2017
+01.07.2007
+01.07.2007
+01.01.2011
+01.07.2010
+01.07.2010
+01.08.2008
+01.07.2004
+01.07.2004
+01.07.2004
+01.01.2012
+01.07.2015
+01.01.2012
+01.08.2008
+01.02.2018
+01.02.2018
+01.02.2018
+01.03.2009
+01.01.2011
+01.08.2006
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.08.2008
+01.04.2013
 01.08.2006
 01.08.2008
 01.08.2016
@@ -2195,6 +2322,33 @@ Inkrafttreten
 geändert
 eingefügt
 geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
@@ -2212,6 +2366,33 @@ Inhalt geändert
 Inhalt geändert
 
 Fundstelle G
+G 2017-053
+G 2007 57
+G 2007 57
+G 2010 358
+G 2010 83
+G 2010 83
+G 2008 225
+G 2004 318
+G 2004 318
+G 2004 318
+G 2011 316
+G 2015 115
+G 2011 316
+G 2008 225
+G 2018-008
+G 2018-008
+G 2018-008
+G 2009 55
+G 2010 358
+G 2006 91
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2008 225
+G 2013 57
 G 2005 148
 G 2008 225
 G 2016 89
@@ -2578,6 +2759,33 @@ Inkrafttreten
 16.01.2018
 18.09.2018
 18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+18.09.2018
+20.11.2018
 
 01.08.2017
 01.08.2017
@@ -2587,8 +2795,35 @@ Inkrafttreten
 01.02.2018
 01.02.2018
 01.02.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.10.2018
 01.10.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 § 34 Abs. 1, Tabelle, "bis
@@ -2607,8 +2842,35 @@ Element
 § 66 Abs. 2, a.
 § 66 Abs. 2, b.
 § 66 Abs. 2, c.
+§ 11 Abs. 2
+§ 11 Abs. 5
+§ 11a
+§ 11b
+§ 11c
+§ 11d
+§ 12
+§ 13 Abs. 1
+§ 14 Abs. 2
+§ 14 Abs. 3
+§ 15 Abs. 3
+§ 16 Abs. 2
+§ 17 Abs. 1
+§ 17 Abs. 3
+§ 17 Abs. 5
 § 18 Abs. 1, b.
 § 18 Abs. 1, c.
+§ 18 Abs. 2
+§ 19
+§ 19 Abs. 1
+§ 19 Abs. 2
+§ 38 Abs. 1
+§ 38 Abs. 2
+§ 75 Abs. 2, abis.
+§ 75 Abs. 2, ater.
+§ 75 Abs. 2, b.
+§ 75 Abs. 2, bbis.
+§ 75 Abs. 2, i.
+§ 8a Abs. 1
 
 Änderung
 geändert
@@ -2637,7 +2899,34 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
 
 G 2017-010
 G 2017-037
@@ -2649,6 +2938,33 @@ G 2018-008
 G 2018-008
 G 2018-054
 G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-054
+G 2018-073
 
 Nr. 52-A1
 
