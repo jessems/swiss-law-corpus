@@ -1,91 +1,91 @@
 ---
 jurisdiction: "NW"
 number: "761.22"
-title: "Regierungsratsbeschluss betreffend die Liste der anerkannten Betreuungsangebote für volljährige Betreuungsbedürftige"
+title: "Regierungsratsbeschluss betreffend die Liste der Einrichtungen für die Betreuung von volljährigen Betreuungsbedürftigen"
 lang: "de"
-version: "2017-10-31"
-source: "https://www.lexfind.ch/tolv/69745/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/69747/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13672"
 format: "pdf"
 ---
 
 761.22
 Regierungsratsbeschluss
-betreffend die Liste der anerkannten
-Betreuungsangebote für volljährige
-Betreuungsbedürftige
-(Liste anerkannter Betreuungsangebote)
-vom 6. Dezember 20161
+betreffend die Liste der Einrichtungen für die Betreuung
+von volljährigen Betreuungsbedürftigen
+(Liste der anerkannten Betreuungsangebote)
+vom 11. Dezember 20181
 
-De r Reg ieru ngsr a t von N idw alden ,
+Der R e g ier u ngs r a t v on N i d wa ld e n,
 gestützt auf Art. 25, 26 und 65 der Kantonsverfassung, in Ausführung von
 Art. 14 des Gesetzes vom 22. Oktober 2014 über die Angebote für Personen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz,
 BetrG)2,
-beschliess t:
+bes c h l ies s t:
+
 1.
 Als Betreuungsangebote für die Betreuung von volljährigen Betreuungsbedürftigen gemäss Art. 11 Abs. 1 i.V.m. Art. 14 Abs. 2 BetrG2 werden
 anerkannt:
-1.5 Stiftung Weidli Stans in 6371 Stans;
-2.6 Verein Haus für Mutter und Kind in 6052 Hergiswil;
-3.6 Verein Spuntan für Begleitetes Wohnen für Jugendliche und junge
-Erwachsene in 6370 Stans;
-4.6 Verein WG Brisenblick in 6370 Stans;
-5.7 Verein Drogen Forum Zug für das Wohn- und Arbeitstraining im
-Lüssihaus in 6340 Baar;
-6.7 Stiftung Unterstützungsfond der Stiftung für Ganzheitliche Betreuung Rüti für die Wohngruppe zur Akazie in 8340 Hinwil;
-7.7 Verein Jobdach Luzern für das Wohnhuus Betreutes Wohnen in
-6003 Luzern;
-8.8 Verein deltaHuus – Begleitetes Wohnen in 6233 Büron;
-9.9 Luzerner Psychiatrie für die stationären Dienste in 4915 St. Urban;
-10.10 Stiftung Alters- und Pflegeheim Nidwalden (Wohnheim Nägeligasse) für die spezialisierte Demenzabteilung in 6370 Stans;
+1. Stiftung Weidli Stans in 6371 Stans3;
+2. Verein Haus für Mutter und Kind in 6052 Hergiswil4;
+3. Verein WG Brisenblick in 6370 Stans5;
+4. Verein Drogen Forum Zug für das Wohn- und Arbeitstraining im
+Lüssihaus in 6340 Baar6;
+5. Verein Jobdach Luzern für das Wohnhuus Betreutes Wohnen in
+6003 Luzern7;
+6. Verein deltaHuus – Begleitetes Wohnen in 6233 Büron8;
+7. Luzerner Psychiatrie für die stationären Dienste in 4915 St. Urban4;
+8. Stiftung Alters- und Pflegeheim Nidwalden (Wohnheim Nägeligasse)
+für die spezialisierte Demenzabteilung in 6370 Stans4;
+9. Stiftung Zukunft Alter – Wohnen und Betreuung (Residenz Am
+Schärme) für die spezialisierte Demenzabteilung in 6060 Sarnen4.
+10. Wohnhuus Sonnsyte GmbH in 6062 Wilen bei Sarnen11.
 
-Stand: 1. Januar 2018
+Stand: 1. Juni 2019
 
 1
 
 761.22
 
-Liste anerkannter Betreuungsangebote
+Liste der anerkannten Betreuungsangebote
 
-11.11 Stiftung Zukunft Alter – Wohnen und Betreuung (Residenz Am Schärme) für die spezialisierte Demenzabteilung in 6060 Sarnen.
 2.
 Die anerkannten Betreuungsangebote haben folgende Leistungsaufträge
 zu erfüllen und einzuhalten:
 
 Verein WG Brisenblick
 Lüssihaus
-Verein Drogenforum Zug
-Wohngruppe zur Akazie
-Stiftung für ganzheitliche
-Betreuung
+Verein Drogenforum
+Zug
 Wohnhuus
 Verein Jobdach Luzern
-deltaHuus
-Verein deltaHuus
+deltaHuus Verein deltaHuus
 Stationäre Dienste Luzerner Psychiatrie
-Spezialisierte
-Demenzabteilung
-Wohnheim Nägeligasse
-Spezialisierte
-Demenzabteilung
-Residenz Am Schärme
+Spezialisierte Demenzabteilung Wohnheim
+Nägeligasse
+Spezialisierte Demenzabteilung Residenz Am
+Schärme
+Wohnhuus Sonnsyte
+GmbH11
+
 2
 
+Plätze in
+Tages- und Beschäftigungsstätten
+
+Befristung bis Ende
+
+Ort
+Stans
+Hergiswil
 Stans
 
-Plätze in Werkstätten
-
-Plätze in Tagesund Beschäftigungsstätten
+Plätze in
+Werkstätten
 
 Einrichtung
-Ort
 Stiftung Weidli
-Stans
-Verein Haus für Mutter und
-Hergiswil
-Kind
-Verein Spuntan
-Stans
+Verein Haus für Mutter
+und Kind
 
 Wohnplätze
 
@@ -95,42 +95,61 @@ Leistungsauftrag
 
 96
 
-25
+40
+
+2022
 
 7
-5
 5
 (+ 1 Ferienplatz)
 
+2022
+2022
+
 Baar
+
+Luzern
+Büron
+St.
+Urban
+Stans
 
 7
 
-Hinwil
-
-1
-
-Luzern
+2022
 
 2
 
-Büron
+2022
 
 1
 
-St. Urban
+2022
 
 10
 
-Stans
-Sarnen
+2020
 
 22
-(+ 2 Ferienbett)
+(+ 2 Ferienbetten)
+
+Sarnen
+Wilen
+bei
+Sarnen
 
 3
 
-Liste anerkannter Betreuungsangebote
+5
+(+2 Ferienplätze)
+
+2020
+
+2020
+
+2022
+
+Liste der anerkannten Betreuungsangebote
 
 761.22
 
@@ -142,13 +161,13 @@ Leistungsauftrags einer uneingeschränkten Aufnahmepflicht, sofern sie
 Nidwalden erbringen, haben bei der Aufnahme die Betreuungsbedürftigen mit Wohnsitz im Kanton Nidwalden vorzuziehen.
 
 4.
-Der Regierungsratsbeschluss vom 5. Juli 2016 betreffend die Liste der
-anerkannten Betreuungsangebote für volljährige Betreuungsbedürftige
-(Liste anerkannter Betreuungsangebote)3 wird aufgehoben.
+Der Regierungsratsbeschluss vom 6. Dezember 2016 betreffend die
+Liste der anerkannten Betreuungsangebote für volljährige Betreuungsbedürftige (Liste anerkannter Betreuungsangebote)9 wird aufgehoben.
+
 5.
 1
 
-Dieser Beschluss tritt rückwirkend auf den 1. September 2016 in Kraft.
+Dieser Beschluss tritt am 1. Januar 2019 in Kraft.
 
 Er ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung
 aufzunehmen.
@@ -156,32 +175,33 @@ aufzunehmen.
 
 6.
 Gegen diesen Beschluss kann binnen 20 Tagen nach erfolgter Zustellung
-Beschwerde beim Verwaltungsgericht erhoben werden (Art. 89 VRG4).
+Beschwerde beim Verwaltungsgericht erhoben werden (Art. 89 VRG10).
 ____________________
 1
 
-A 2016, 2061
+A 2018, 2187
 NG 761.2
-A 2016, 1250
+Fassung gemäss Regierungsratsbeschluss Nr. 806 vom 11. Dezember 2018
 4
-NG 265.1
+Fassung gemäss Regierungsratsbeschluss Nr. 805 vom 11. Dezember 2018
 5
-Fassung gemäss Regierungsratsbeschluss Nr. 13 vom 12. Januar 2016
+Fassung gemäss Regierungsratsbeschluss Nr. 807 vom 11. Dezember 2018
 6
-Fassung gemäss Regierungsratsbeschluss Nr. 844 vom 24. November 2015
+Fassung gemäss Regierungsratsbeschluss Nr. 808 vom 11. Dezember 2018
 7
-Fassung gemäss Regierungsratsbeschluss Nr. 920 vom 15. Dezember 2015
+Fassung gemäss Regierungsratsbeschluss Nr. 809 vom 11. Dezember 2018
 8
-Fassung gemäss Regierungsratsbeschluss Nr. 837 vom 6. Dezember 2016
+Fassung gemäss Regierungsratsbeschluss Nr. 810 vom 11. Dezember 2018
 9
-Fassung gemäss Regierungsratsbeschluss Nr. 718 vom 31. Oktober 2017
+A 2016, 2061
 10
-Fassung gemäss Regierungsratsbeschluss Nr. 716 vom 31. Oktober 2017
+NG 265.1
 11
-Fassung gemäss Regierungsratsbeschluss Nr. 717 vom 31. Oktober 2017
+Fassung gemäss Regierungsratsbeschluss Nr. 187 vom 26. März 2019, A 2019, 512; in
+Kraft seit 1. Januar 2019
 2
 3
 
-Stand: 1. Januar 2018
+Stand: 1. Juni 2019
 
 3
