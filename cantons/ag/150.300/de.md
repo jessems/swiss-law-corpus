@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "150.300"
 title: "Unvereinbarkeitsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/150.300/versions/1968/show_as_json"
+version: "2019-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/150.300/versions/2660/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1139"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Unvereinbarkeitsgesetz
 
-Vom 29.11.1983 (Stand 01.01.2013)
+Vom 29.11.1983 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -75,11 +75,11 @@ beschliesst:
 - b) \* die Mitglieder des Justizgerichts, die hauptamtlichen Mitglieder des Obergerichts und des Spezialverwaltungsgerichts sowie die Mitglieder und Gerichtsschreiberinnen und Gerichtsschreiber der Bezirksgerichte,
 - c) \* die Friedensrichterin und der Friedensrichter.
 
-<sup>2</sup> Mit dem Amt eines Mitgliedes des Gemeinderates sind zusätzlich nicht vereinbar die Tätigkeit als Leiterin oder Leiter Finanzen sowie Arbeitsverhältnisse von Mitarbeitenden der Gemeinde und von Gemeindeanstalten mit einem Pensum von mehr als 20 %. \*
+<sup>2</sup> Mit dem Amt eines Mitgliedes des Gemeinderates sind zusätzlich nicht vereinbar die Tätigkeit als Leiterin oder Leiter Finanzen sowie Arbeitsverhältnisse von Mitarbeitenden der Gemeinde und von unselbstständigen öffentlich-rechtlichen Gemeindeanstalten mit einem Pensum von mehr als 20 %. \*
 
 ###### § 6 \* b) Finanzkommission
 
-<sup>1</sup> Die Mitglieder der Finanzkommission dürfen nicht gleichzeitig Mitglieder des Gemeinderates, Mitarbeiter der Gemeinde oder von Gemeindeanstalten sein. Die Führung des Aktuariates durch einen Mitarbeiter ist zulässig.
+<sup>1</sup> Die Mitglieder der Finanzkommission dürfen nicht gleichzeitig Mitglieder des Gemeinderates, Mitarbeitende der Gemeinde oder von unselbstständigen öffentlich-rechtlichen Gemeindeanstalten sein. Die Führung des Aktuariats durch eine Mitarbeiterin oder einen Mitarbeiter ist zulässig. \*
 
 ###### § 7 c) Schulbehörden
 
@@ -180,6 +180,8 @@ Bd. 11 S. 213
 | 06.12.2011 | 01.01.2013 | § 8 Abs. 1 | geändert | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 8 Abs. 2 | geändert | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 8 Abs. 2<sup>bis</sup> | eingefügt | 2012/5-02 |
+| 06.03.2018 | 01.01.2019 | § 5 Abs. 2 | geändert | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 6 Abs. 1 | geändert | 2018/7-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -205,7 +207,9 @@ Bd. 11 S. 213
 | § 5 Abs. 1, lit. c) | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 5 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 199 |
 | § 5 Abs. 2 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
+| § 5 Abs. 2 | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
 | § 6 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 199 |
+| § 6 Abs. 1 | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
 | § 8 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 8 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 199 |
 | § 8 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
