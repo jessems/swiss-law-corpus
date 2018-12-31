@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/786"
 title: "Ordonnance du 23 novembre 2016 sur l'échange international automatique de renseignements en matière fiscale (OEAR)"
 short: "OEAR"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/786/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-786-20170101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/786/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-786-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,22 +17,15 @@ renseignements en matière fiscale
 653.11
 
 (OEAR)
-du 23 novembre 2016 (Etat le 1er janvier 2017)
+du 23 novembre 2016 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 18 décembre 2015 sur l’échange international automatique
 de renseignements en matière fiscale (LEAR)1,
 arrête:
 
-Section 1
-
-Juridictions partenaires
-
-Art. 1
-Par juridiction partenaire selon l’art. 2, al. 2, LEAR, on entend, outre les Etats partenaires selon l’art. 2, al. 1, let. c, LEAR, les autres Etats qui se sont engagés, auprès
-du Forum mondial sur la transparence et l’échange de renseignements à des fins
-fiscales, à mettre en œuvre l’échange automatique de renseignements en matière
-fiscale (EAR).
+Section 1 …
+Art. 12
 
 Section 2
 
@@ -51,7 +44,7 @@ personnes ou entités et si les conditions énumérées à l’art. 3, al. 8, LE
 a.
 
 les fonds de placements contractuels selon les art. 25 à 35 de la loi du 23 juin
-2006 sur les placements collectifs (LPCC)2;
+2006 sur les placements collectifs (LPCC)3;
 
 b.
 
@@ -66,25 +59,28 @@ d.
 
 les sociétés d’investissement à capital fixe selon les art. 110 à 118 LPCC;
 
-RO 2016 4885
-1
-RS 653.1
-2
-RS 951.31
-
-1
-
-653.11
 e.
-
-Echange automatique de renseignements
 
 les sociétés d’investissement cotées à une bourse suisse qui revêtent la forme
 de sociétés anonymes suisses selon l’art. 2, al. 3, LPCC.
 
 2 Les organismes susmentionnés sont toutefois considérés comme des institutions
 
-financières déclarantes si les participations sont détenues par des entités non financières (ENF) passives selon la norme commune de déclaration (NCD) ou par
+financières déclarantes si les participations sont détenues par des entités non finanRO 2016 4885
+1
+RS 653.1
+2
+Abrogé par le ch. I de l’O du 7 nov. 2018, avec effet au 1er janv. 2019 (RO 2018 4333).
+3
+RS 951.31
+
+1
+
+653.11
+
+Echange automatique de renseignements
+
+cières (ENF) passives selon la norme commune de déclaration (NCD) ou par
 l’intermédiaire de celles-ci, lorsqu’elles sont elles-mêmes contrôlées par des personnes devant faire l’objet d’une déclaration.
 Art. 3
 
@@ -100,7 +96,7 @@ Dépositaires centraux
 
 Sont réputés institutions financières non déclarantes selon l’art. 3, al. 11, LEAR les
 dépositaires centraux selon l’art. 61 de la loi du 19 juin 2015 sur l’infrastructure des
-marchés financiers3 pour leurs activités soumises à l’obligation d’obtenir une autorisation selon cette loi, pour autant que les titulaires de compte soient:
+marchés financiers4 pour leurs activités soumises à l’obligation d’obtenir une autorisation selon cette loi, pour autant que les titulaires de compte soient:
 a.
 
 des personnes physiques ou des entités qui ne sont pas des personnes devant
@@ -123,11 +119,6 @@ Fondations
 
 Sont réputées institutions financières non déclarantes selon l’art. 3, al. 11, LEAR les
 fondations constituées et organisées en Suisse qui:
-
-3
-
-2
-
 a.
 
 poursuivent des buts de service public ou d’utilité publique et dont le bénéfice est exclusivement et irrévocablement affecté à ces buts, ou qui
@@ -137,13 +128,7 @@ b.
 poursuivent des buts idéaux et dont le bénéfice, inférieur ou égal à 20 000
 francs est exclusivement et irrévocablement affecté à ces buts.
 
-RS 958.1
-
-Echange international automatique de renseignements en matière fiscale. O
-
 Art. 7
-
-653.11
 
 Communautés de copropriétaires
 
@@ -151,14 +136,25 @@ Sont réputées institutions financières non déclarantes selon l’art. 3, al.
 LEAR les communautés de copropriétaires si:
 a.
 
+4
+5
+
+2
+
 les parts de copropriété sont immatriculées au registre foncier conformément
 aux dispositions de l’art. 23 de l’ordonnance du 23 septembre 2011 sur le
-registre foncier (ORF)4;
+registre foncier (ORF)5;
+RS 958.1
+RS 211.432.1
+
+Echange international automatique de renseignements en matière fiscale. O
+
+653.11
 
 b.
 
 les copropriétaires ont conclu un règlement d’utilisation et d’administration
-conformément aux dispositions de l’art. 647 du code civil (CC)5, stipulant
+conformément aux dispositions de l’art. 647 du code civil (CC)6, stipulant
 que les actifs financiers administrés par la communauté de copropriétaires
 sont utilisés exclusivement pour financer les dépenses liées à l’objet en
 copropriété, et que
@@ -185,17 +181,12 @@ déposées.
 
 sant leur détention se fondent sur l’Accord du 14 février 2013 entre la Suisse et les
 Etats-Unis d’Amérique sur leur coopération visant à faciliter la mise en œuvre du
-FATCA6.
+FATCA7.
 Art. 9
 
 Comptes de consignation de capital
 
 Les institutions financières suisses déclarantes peuvent traiter les comptes de consignation comme des comptes exclus selon l’art. 4, al. 3, LEAR, si:
-
-4
-5
-6
-
 a.
 
 les comptes sont utilisés exclusivement aux fins du dépôt du capital lors de
@@ -211,21 +202,25 @@ c.
 les éventuels remboursements découlant du fait que la fondation ou l’augmentation de capital n’a pas eu lieu ou qu’un surplus de capital a été investi
 sont versés exclusivement aux personnes qui ont fait un apport en capital.
 
-RS 211.432.1
+Art. 10
+
+Comptes d’associations
+
+Les institutions financières suisses déclarantes peuvent traiter les comptes d’associations à but non lucratif constituées et organisées en Suisse comme des comptes
+exclus selon l’art. 4, al. 3, LEAR.
+
+6
+7
+
 RS 210
 RS 0.672.933.63
 
 3
 
 653.11
-Art. 10
 
 Echange automatique de renseignements
 
-Comptes d’associations
-
-Les institutions financières suisses déclarantes peuvent traiter les comptes d’associations à but non lucratif constituées et organisées en Suisse comme des comptes
-exclus selon l’art. 4, al. 3, LEAR.
 Art. 11
 
 Comptes de fondations
@@ -245,7 +240,7 @@ Art. 13
 Comptes de communautés de propriétaires par étages
 
 Les institutions financières suisses déclarantes peuvent traiter les comptes de communautés de propriétaires par étages qui remplissent les conditions prévues par
-l’art. 712l, al. 2, CC7 comme des comptes exclus selon l’art. 4, al. 3, LEAR.
+l’art. 712l, al. 2, CC8 comme des comptes exclus selon l’art. 4, al. 3, LEAR.
 Art. 14
 
 Comptes inactifs
@@ -265,28 +260,28 @@ comptes exclus en vertu de la législation relative à la mise en œuvre de la N
 pays de résidence du titulaire du compte comme des comptes exclus selon l’art. 4,
 al. 3, LEAR.
 Art. 16
-1 Les
 
 Comptes en monnaie électronique
 
+1 Les
+
 institutions financières suisses déclarantes peuvent traiter les comptes en
 monnaie électronique comme des comptes exclus selon l’art. 4, al. 3, LEAR, si:
+a.
 
-7
+8
 
 4
+
+ces comptes offrent exclusivement des moyens de paiement en monnaie
+électronique, servant au paiement sans numéraire de biens et services, au
+retrait d’espèces ou aux opérations de paiement sans numéraire entre particuliers, pour lesquels un avoir enregistré sous forme électronique conditionne les transactions;
 
 RS 210
 
 Echange international automatique de renseignements en matière fiscale. O
 
 653.11
-
-a.
-
-ces comptes offrent exclusivement des moyens de paiement en monnaie
-électronique, servant au paiement sans numéraire de biens et services, au
-retrait d’espèces ou aux opérations de paiement sans numéraire entre particuliers, pour lesquels un avoir enregistré sous forme électronique conditionne les transactions;
 
 b.
 
@@ -332,7 +327,7 @@ a.
 les institutions financières qui sont assujetties à l’impôt de façon illimitée en
 Suisse ou qui fondent un rattachement économique selon l’art. 4, al. 1, let. b,
 ou 51, al. 1, let. b, de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral
-direct8;
+direct9;
 
 b.
 
@@ -345,7 +340,14 @@ Trusts réglementés à l’étranger
 
 Les trusts réglementés à l’étranger en tant qu’organismes de placement collectif ne
 sont pas des résidents de Suisse, indépendamment du lieu de résidence des trustees.
-8
+Art. 20
+
+Siège de la direction
+
+Le siège de la direction selon l’art. 5, al. 2, let. b, LEAR est le lieu où se trouve
+l’administration effective en Suisse.
+
+9
 
 RS 642.11
 
@@ -354,13 +356,6 @@ RS 642.11
 653.11
 
 Echange automatique de renseignements
-
-Art. 20
-
-Siège de la direction
-
-Le siège de la direction selon l’art. 5, al. 2, let. b, LEAR est le lieu où se trouve
-l’administration effective en Suisse.
 
 Section 5
 Dispositions alternatives du commentaire de l’OCDE relatif à la NCD
@@ -428,12 +423,6 @@ de parts à des placements collectifs de capitaux.
 5 Sont réputés autres revenus les revenus qui ne constituent pas des intérêts, des
 
 dividendes, des produits de vente ou de rachat, y compris les prestations versées par
-6
-
-Echange international automatique de renseignements en matière fiscale. O
-
-653.11
-
 des assurances devant faire l’objet d’une déclaration et les versements transférés par
 un placement collectif de capitaux au sens de l’al. 1.
 Art. 23
@@ -442,10 +431,16 @@ Catégories de comptes financiers
 
 1 Sont également réputés comptes de dépôt:
 
+6
+
+Echange international automatique de renseignements en matière fiscale. O
+
+653.11
+
 a.
 
 les opérations de capitalisation d’assurances sur la vie selon l’annexe 1,
-branche d’assurance A6, de l’ordonnance du 9 novembre 2005 sur la surveillance (OS)9;
+branche d’assurance A6, de l’ordonnance du 9 novembre 2005 sur la surveillance (OS)10;
 
 b.
 
@@ -500,17 +495,9 @@ Monnaie dans le cadre de la déclaration
 1 Dans leurs déclarations, les institutions financières suisses déclarantes indiquent la
 
 monnaie dans laquelle les montants concernés sont libellés.
-9
-
-RS 961.011
-
-7
-
-653.11
-
-Echange automatique de renseignements
-
 2 Elles peuvent indiquer les montants dans les monnaies suivantes:
+
+10
 
 a.
 
@@ -524,7 +511,14 @@ c.
 
 en francs, ou
 
+RS 961.011
+
+7
+
+653.11
 d.
+
+Echange automatique de renseignements
 
 en dollars américains.
 
@@ -572,17 +566,17 @@ avec valeur de rachat ou d’un contrat de rente
 
 1 Si la prétention découlant d’un contrat d’assurance avec valeur de rachat ou d’un
 
-contrat de rente s’éteint et si la personne physique ou l’entité ayant droit à la presta8
-
-Echange international automatique de renseignements en matière fiscale. O
-
-653.11
-
-tion n’est pas l’ancienne titulaire du compte, ce tiers ayant droit à la prestation est
+contrat de rente s’éteint et si la personne physique ou l’entité ayant droit à la prestation n’est pas l’ancienne titulaire du compte, ce tiers ayant droit à la prestation est
 considéré comme un titulaire d’un nouveau compte.
 2 Avant l’exécution de la prétention arrivée à échéance, l’institution financière suisse
 déclarante doit être en possession d’une autocertification du tiers ayant droit à la
 prestation. Demeurent réservés les cas dans lesquels l’institution financière:
+
+8
+
+Echange international automatique de renseignements en matière fiscale. O
+
+653.11
 
 a.
 
@@ -628,12 +622,6 @@ radiation du registre à l’AFC au plus tard à la fin de l’année civile.
 déclarante indique qu’elle ne gère pas de compte financier déclarable n’est pas
 considérée comme une radiation du registre.
 
-9
-
-653.11
-
-Echange automatique de renseignements
-
 Section 9
 
 Renseignements transmis automatiquement de l’étranger
@@ -642,6 +630,13 @@ Art. 32
 1 Les cantons communiquent à l’AFC au plus tard deux mois après la fin de chaque
 
 année civile:
+
+9
+
+653.11
+
+Echange automatique de renseignements
+
 a.
 
 le numéro d’assuré AVS des personnes physiques assujetties à l’impôt à titre
@@ -699,6 +694,7 @@ Destruction des données
 
 L’AFC détruit les données au plus tard 20 ans après la fin de l’année civile durant
 laquelle elle les a obtenues.
+
 10
 
 Echange international automatique de renseignements en matière fiscale. O

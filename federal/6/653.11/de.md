@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/786"
 title: "Verordnung vom 23. November 2016 über den internationalen automatischen Informationsaustausch in Steuersachen (AIAV)"
 short: "AIAV"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/786/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-786-20170101-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/786/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-786-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,20 +17,15 @@ Informationsaustausch in Steuersachen
 653.11
 
 (AIAV)
-vom 23. November 2016 (Stand am 1. Januar 2017)
+vom 23. November 2016 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 18. Dezember 20151 über den internationalen
 automatischen Informationsaustausch im Steuersachen (AIAG),
 verordnet:
 
-1. Abschnitt: Teilnehmende Staaten
-Art. 1
-Als teilnehmende Staaten nach Artikel 2 Absatz 2 AIAG gelten zusätzlich zu den
-Partnerstaaten nach Artikel 2 Absatz 1 Buchstabe c AIAG die übrigen Staaten, die
-sich gegenüber dem Global Forum über Transparenz und Informationsaustausch für
-Steuerzwecke dazu bekannt haben, den automatischen Informationsaustausch (AIA)
-umzusetzen.
+1. Abschnitt: …
+Art. 12
 
 2. Abschnitt: Nicht meldende Finanzinstitute
 Art. 2
@@ -45,7 +40,7 @@ Personen sind, gehalten werden und die Voraussetzungen nach Artikel 3 Absatz 8
 AIAG erfüllt sind:
 a.
 
-vertragliche Anlagefonds nach den Artikeln 25–35 des Kollektivanlagengesetzes vom 23. Juni 20062 (KAG);
+vertragliche Anlagefonds nach den Artikeln 25–35 des Kollektivanlagengesetzes vom 23. Juni 20063 (KAG);
 
 b.
 
@@ -62,21 +57,25 @@ d.
 Investmentgesellschaften mit festem Kapital nach den Artikeln 110–118
 KAG;
 
+e.
+
+an einer Schweizer Börse kotierte Investmentgesellschaften in Form von
+schweizerischen Aktiengesellschaften nach Artikel 2 Absatz 3 KAG.
+
 AS 2016 4885
 1
 SR 653.1
 2
+Aufgehoben durch Ziff. I der V vom 7. Nov. 2018, mit Wirkung seit
+1. Jan. 2019 (AS 2018 4333).
+3
 SR 951.31
 
 1
 
 653.11
-e.
 
 Automatischer Informationsaustausch
-
-an einer Schweizer Börse kotierte Investmentgesellschaften in Form von
-schweizerischen Aktiengesellschaften nach Artikel 2 Absatz 3 KAG.
 
 2 Diese Organismen gelten jedoch als meldende Finanzinstitute, sofern Beteiligun-
 
@@ -97,7 +96,7 @@ Art. 4
 
 Zentralverwahrer
 
-Als nicht meldende Finanzinstitute nach Artikel 3 Absatz 11 AIAG gelten Zentralverwahrer nach Artikel 61 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 20153
+Als nicht meldende Finanzinstitute nach Artikel 3 Absatz 11 AIAG gelten Zentralverwahrer nach Artikel 61 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 20154
 für nach diesem Gesetz bewilligungspflichtige Tätigkeiten, sofern es sich bei den
 Kontoinhaberinnen und Kontoinhabern um folgende Personen oder Rechtsträger
 handelt:
@@ -122,11 +121,6 @@ Stiftungen
 
 Als nicht meldende Finanzinstitute nach Artikel 3 Absatz 11 AIAG gelten in der
 Schweiz errichtete und organisierte Stiftungen, die:
-
-3
-
-2
-
 a.
 
 öffentliche oder gemeinnützige Zwecke verfolgen und ihre Gewinne ausschliesslich und unwiderruflich diesen Zwecken widmen; oder
@@ -136,26 +130,30 @@ b.
 ideelle Zwecke verfolgen, Gewinne von höchstens 20 000 Franken erzielen
 und diese ausschliesslich und unwiderruflich diesen Zwecken widmen.
 
-SR 958.1
-
-Internationaler automatischer Informationsaustausch in Steuersachen. V
-
 Art. 7
-
-653.11
 
 Miteigentümergemeinschaften
 
 Als nicht meldende Finanzinstitute nach Artikel 3 Absätze 10 und 11 AIAG gelten
 Miteigentümergemeinschaften, sofern:
+4
+
+2
+
+SR 958.1
+
+Internationaler automatischer Informationsaustausch in Steuersachen. V
+
+653.11
+
 a.
 
 die Miteigentumsanteile nach Artikel 23 der Grundbuchverordnung vom
-23. September 20114 im Grundbuch aufgenommen sind;
+23. September 20115 im Grundbuch aufgenommen sind;
 
 b.
 
-die Miteigentümerinnen und Miteigentümer eine Nutzungs- und Verwaltungsordnung nach Artikel 647 des Zivilgesetzbuches (ZGB)5 vereinbart haben, in der festgelegt wird, dass die von der Miteigentümergemeinschaft
+die Miteigentümerinnen und Miteigentümer eine Nutzungs- und Verwaltungsordnung nach Artikel 647 des Zivilgesetzbuches (ZGB)6 vereinbart haben, in der festgelegt wird, dass die von der Miteigentümergemeinschaft
 verwalteten finanziellen Vermögenswerte ausschliesslich für Aufwendungen
 im Zusammenhang mit der im Miteigentum stehenden Sache verwendet
 werden; und
@@ -180,7 +178,7 @@ Klienten wirtschaftlich berechtigt sind.
 2 Die Vermögenswerte, die auf solchen Konten gehalten werden dürfen, und die
 
 Voraussetzungen, unter denen solche Konten gehalten werden dürfen, richten sich
-nach dem Abkommen vom 14. Februar 20136 zwischen der Schweiz und den Vereinigten Staaten von Amerika über die Zusammenarbeit für eine erleichterte Umsetzung von FATCA.
+nach dem Abkommen vom 14. Februar 20137 zwischen der Schweiz und den Vereinigten Staaten von Amerika über die Zusammenarbeit für eine erleichterte Umsetzung von FATCA.
 Art. 9
 
 Kapitaleinzahlungskonten
@@ -188,9 +186,9 @@ Kapitaleinzahlungskonten
 Meldende schweizerische Finanzinstitute können Kapitaleinzahlungskonten als
 ausgenommene Konten nach Artikel 4 Absatz 3 AIAG behandeln, sofern:
 
-4
 5
 6
+7
 
 a.
 
@@ -201,6 +199,11 @@ b.
 
 die Konten nach der Gründung oder Kapitalerhöhung aufgelöst oder in Konten überführt werden, die auf die Gesellschaft lauten; und
 
+c.
+
+allfällige Rückzahlungen aufgrund nicht erfolgter Gründung oder Kapitalerhöhung oder zu viel einbezahlten Kapitals ausschliesslich an die Personen
+gehen, die das Kapital einbezahlt haben.
+
 SR 211.432.1
 SR 210
 SR 0.672.933.63
@@ -208,14 +211,9 @@ SR 0.672.933.63
 3
 
 653.11
-c.
+Art. 10
 
 Automatischer Informationsaustausch
-
-allfällige Rückzahlungen aufgrund nicht erfolgter Gründung oder Kapitalerhöhung oder zu viel einbezahlten Kapitals ausschliesslich an die Personen
-gehen, die das Kapital einbezahlt haben.
-
-Art. 10
 
 Konten von Vereinen
 
@@ -239,7 +237,7 @@ Konten von Stockwerkeigentümergemeinschaften
 
 Meldende schweizerische Finanzinstitute können Konten von Stockwerkeigentümergemeinschaften als ausgenommene Konten nach Artikel 4 Absatz 3 AIAG
 behandeln, sofern die Stockwerkeigentümergemeinschaften die Voraussetzungen
-nach Artikel 712l Absatz 2 ZGB7 erfüllen.
+nach Artikel 712l Absatz 2 ZGB8 erfüllen.
 Art. 14
 
 Nachrichtenlose Konten
@@ -258,7 +256,8 @@ schweizerischen Finanzinstituten geführt werden und die nach der Gesetzgebung d
 Ansässigkeitsstaates der Kontoinhaberin oder des Kontoinhabers zur Umsetzung des
 GMS als ausgenommene Konten gelten, als ausgenommene Konten nach Artikel 4
 Absatz 3 AIAG behandeln.
-7
+
+8
 
 4
 
@@ -316,14 +315,14 @@ Steuerpflichtige und steuerbefreite Finanzinstitute
 
 Als in der Schweiz ansässig nach Artikel 5 Absatz 1 AIAG gelten:
 
-8
+9
 
 a.
 
 Finanzinstitute, die in der Schweiz unbeschränkt steuerpflichtig sind oder
 eine wirtschaftliche Zugehörigkeit nach Artikel 4 Absatz 1 Buchstabe b oder
 Artikel 51 Absatz 1 Buchstabe b des Bundesgesetzes vom 14. Dezember
-19908 über die direkte Bundessteuer begründen;
+19909 über die direkte Bundessteuer begründen;
 
 b.
 
@@ -427,7 +426,7 @@ Kategorien von Finanzkonten
 
 a.
 
-Kapitalisationsgeschäfte von Lebensversicherern nach Anhang 1 Versicherungszweig A6 der Aufsichtsverordnung vom 9. November 20059 (AVO);
+Kapitalisationsgeschäfte von Lebensversicherern nach Anhang 1 Versicherungszweig A6 der Aufsichtsverordnung vom 9. November 200510 (AVO);
 
 b.
 
@@ -473,7 +472,7 @@ nicht rückkaufsfähig sind.
 
 tenversicherung für die Zwecke des anwendbaren Abkommens anstelle des Rückkaufswerts das Inventardeckungskapital verwenden.
 
-9
+10
 
 SR 961.011
 
@@ -701,8 +700,8 @@ einen rückkaufsfähigen Versicherungsvertrag, der (i) eine Deckung für natürl
 Gruppe angeschlossen sind, und (ii) für jedes Mitglied der Gruppe (oder
 Mitglied einer Kategorie innerhalb dieser Gruppe) die Zahlung eines Versicherungsbeitrags vorsieht, der unabhängig von den Gesundheitsmerkmalen
 der natürlichen Person – mit Ausnahme von Alter, Geschlecht und Tabakkonsum des Mitglieds (oder der Mitgliederkategorie) der Gruppe – festgelegt wird.
-Der Ausdruck «Gruppenrentenversicherungsvertrag» bedeutet einen Rentenversicherungsvertrag, bei dem die Anspruchsberechtigten natürliche
-Personen sind, die über einen Arbeitgeber, einen Berufsverband, eine Arbeitnehmerorganisation oder eine andere Vereinigung oder Gruppe angeschlossen sind.»
+Der Ausdruck «Gruppenrentenversicherungsvertrag» bedeutet einen Rentenversicherungsvertrag, bei dem die Anspruchsberechtigten natürliche Personen sind, die über einen Arbeitgeber, einen Berufsverband, eine Arbeitnehmerorganisation oder eine andere Vereinigung oder Gruppe
+angeschlossen sind.»
 
 2.
 
