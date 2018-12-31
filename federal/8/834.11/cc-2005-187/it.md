@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Ordinanza del 24 novembre 2004 sulle indennità di perdita di guadagno (OIPG)"
 short: "OIPG"
 lang: "it"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20160701-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ indennità di perdita di guadagno
 834.11
 
 (OIPG)
-del 24 novembre 2004 (Stato 1° luglio 2016)
+del 24 novembre 2004 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale
@@ -344,6 +344,7 @@ documentazione necessaria.
 2 L’Ufficio federale delle assicurazioni sociali distribuisce il formulario per l’esercizio del diritto all’indennità e i formulari particolari presso i seguenti uffici:
 
 5
+6
 
 a.
 
@@ -355,7 +356,7 @@ gli uffici della protezione civile incaricati di convocare;
 
 c.
 
-l’organo federale responsabile dell’esecuzione del servizio civile e i suoi
+l’organo federale responsabile dell’esecuzione del servizio civile6 e i suoi
 incaricati;
 
 d.
@@ -363,6 +364,7 @@ d.
 l’Ufficio federale dello sport.
 
 RS 836.1
+Dal 1° gen. 2019: Ufficio federale del servizio civile.
 
 5
 
@@ -386,9 +388,9 @@ Attestazione dei giorni di servizio
 1 I contabili dello stato maggiore, delle unità militari e degli uffici della protezione
 
 civile incaricati di convocare attestano il numero di giorni di servizio rimborsati.
-2 L’organo federale responsabile dell’esecuzione del servizio civile e i suoi incaricati
+2 L’organo federale responsabile dell’esecuzione del servizio civile7 e i suoi incari-
 
-attestano il numero dei giorni di servizio computabili.
+cati attestano il numero dei giorni di servizio computabili.
 3 Il
 
 responsabile per l’organizzazione della formazione federale e cantonale dei
@@ -402,7 +404,7 @@ sola.
 
 sbagliato o il formulario sia andato perduto, la cassa di compensazione competente
 rilascia un formulario sostitutivo. In tale formulario essa attesta, sulla base del
-libretto di servizio, dell’attestazione di frequenza del corso o di un estratto del sistema d’informazione del servizio civile, i giorni di servizio che danno diritto a un’indennità.6
+libretto di servizio, dell’attestazione di frequenza del corso o di un estratto del sistema d’informazione del servizio civile, i giorni di servizio che danno diritto a un’indennità.8
 Art. 17
 
 Dichiarazione di salario da parte del datore di lavoro
@@ -424,10 +426,12 @@ dell’articolo 17 capoverso 1 LIPG, sono autorizzati ad esercitare il diritto a
 necessario, l’attestato dei giorni di servizio che danno diritto a un’indennità e la
 dichiarazione di salario. Gli articoli 15–17 si applicano per analogia.
 
-6
+7
+8
 
 6
 
+Dal 1° gen. 2019: Ufficio federale del servizio civile.
 Nuovo testo giusta il n. III 2 dell’O del 3 giu. 2016, in vigore dal 1° lug. 2016
 (RU 2016 1897).
 
@@ -491,11 +495,11 @@ Pagamento dell’indennità
 
 1 Una volta ricevuto il formulario, la cassa di compensazione o il datore di lavoro
 
-paga senza indugio l’importo dovuto o lo compensa ai sensi dell’articolo 19 capoverso 2 LPGA o dell’articolo 20 capoverso 2 LAVS7.
+paga senza indugio l’importo dovuto o lo compensa ai sensi dell’articolo 19 capoverso 2 LPGA o dell’articolo 20 capoverso 2 LAVS9.
 2 L’articolo 19 capoverso 2 LPGA può essere applicato anche nel caso in cui il
 
 servizio abbia luogo del tutto o in parte durante il tempo libero del lavoratore salariato o il datore di lavoro sia domiciliato all’estero.
-7
+9
 
 RS 831.10
 
@@ -520,7 +524,7 @@ Indennità per persone all’estero
 2 Il pagamento dell’indennità ha luogo nella valuta del Paese di domicilio. Per la
 
 conversione in valuta straniera è applicato per analogia l’articolo 20 capoverso 2
-dell’ordinanza del 26 maggio 19618 concernente l’assicurazione facoltativa per la
+dell’ordinanza del 26 maggio 196110 concernente l’assicurazione facoltativa per la
 vecchiaia, i superstiti e l’invalidità.
 
 Capitolo 2: Indennità in caso di maternità
@@ -566,7 +570,7 @@ Estinzione del diritto in caso di ripresa dell’attività lucrativa
 
 Il diritto all’indennità si estingue il giorno in cui la madre riprende l’attività lucrativa, indipendentemente dal grado di occupazione.
 
-8
+10
 
 8
 
@@ -587,10 +591,10 @@ all’articolo 16b capoverso 1 lettera a LIPG si tiene conto anche dei periodi d
 quali la madre avente diritto è stata obbligatoriamente assicurata in uno Stato:
 a.
 
-che applica l’accordo del 21 giugno 19999 tra la Confederazione svizzera, da
-una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla
+che applica l’accordo del 21 giugno 199911 tra la Confederazione svizzera,
+da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla
 libera circolazione delle persone, con il suo allegato II, e i regolamenti
-n. 1408/71 e n. 574/7210 nella loro versione modificata11;
+n. 1408/71 e n. 574/7212 nella loro versione modificata13;
 
 b.
 
@@ -626,14 +630,14 @@ all’articolo 16b capoverso 1 lettera b LIPG si tiene conto anche dei periodi d
 quali la madre avente diritto ha esercitato un’attività lucrativa in uno Stato:
 a.
 
-9
-10
-
 11
-
 12
 
-che applica l’accordo del 21 giugno 199912 tra la Confederazione svizzera,
+13
+
+14
+
+che applica l’accordo del 21 giugno 199914 tra la Confederazione svizzera,
 da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla
 
 RS 0.142.112.681
@@ -651,7 +655,7 @@ RS 0.142.112.681
 Indennità per perdita di guadagno
 
 libera circolazione delle persone, con il suo allegato II, e i regolamenti
-n. 1408/71 e n. 574/7213 nella loro versione modificata14;
+n. 1408/71 e n. 574/7215 nella loro versione modificata16;
 b.
 Art. 29
 
@@ -669,7 +673,7 @@ contro la disoccupazione; oppure
 b.
 
 il giorno del parto adempie il periodo di contribuzione necessario per beneficiare di un’indennità giornaliera ai sensi della legge federale del 25 giugno
-198215 sull’assicurazione contro la disoccupazione.
+198217 sull’assicurazione contro la disoccupazione.
 
 Art. 30
 
@@ -694,11 +698,11 @@ un’indennità giornaliera dell’assicurazione per l’invalidità.
 
 ha comunque, pur avendo già perso il diritto a percepire il salario, diritto all’indennità nel caso in cui al momento del parto il suo rapporto di lavoro sia ancora valido.
 
-13
-
-14
-
 15
+
+16
+
+17
 
 10
 
@@ -801,61 +805,62 @@ Fissazione e pagamento delle indennità
 2 L’indennità è versata mensilmente e posticipatamente. Un’indennità inferiore a
 
 200 franchi mensili è versata in una sola volta alla fine del diritto. È fatta salva la
-compensazione di cui all’articolo 19 capoverso 2 LPGA oppure all’articolo 20 capoverso 2 LAVS16.
+compensazione di cui all’articolo 19 capoverso 2 LPGA oppure all’articolo 20 capoverso 2 LAVS18.
 3 Per il pagamento dell’indennità è applicabile per analogia l’articolo 21 capoversi 3
 
 e 4.
 
 Capitolo 3: Disposizioni comuni
-Art. 3617
+Art. 3619
 
 Contributi
 (art. 27 LIPG)
 
 1 I contributi ammontano allo 0,45 per cento del reddito dell’attività lucrativa. Nei
 
-limiti della tavola scalare di cui all’articolo 21 OAVS18, i contributi sono calcolati
+limiti della tavola scalare di cui all’articolo 21 OAVS20, i contributi sono calcolati
 come segue:
 Reddito annuo dell’attività lucrativa
-
-Tasso di contributo in percentuale
-del reddito dell’attività lucrativa
-
 di almeno fr.
 
 ma inferiore a fr.
 
-9 400
-17 200
-21 900
-24 200
-26 500
-28 800
-31 100
-33 400
-35 700
-38 000
-40 300
-42 600
-
-17 200
-21 900
-24 200
-26 500
-28 800
-31 100
-33 400
-35 700
-38 000
-40 300
-42 600
+9 500
+17 300
+20 900
+23 300
+25 700
+28 100
+30 500
+32 900
+35 300
+37 700
+40 100
+42 500
 44 900
 
-16
-17
+17 300
+20 900
+23 300
+25 700
+28 100
+30 500
+32 900
+35 300
+37 700
+40 100
+42 500
+44 900
+47 300
+
 18
+19
+20
 
 12
+
+Tasso di contributo in percentuale del
+reddito dell’attività lucrativa
 
 0,242
 0,248
@@ -869,6 +874,7 @@ ma inferiore a fr.
 0,317
 0,329
 0,340
+0,358
 
 RS 831.10
 Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2016 con effetto sino
@@ -880,31 +886,29 @@ RS 831.101
 Indennità di perdita di guadagno. O
 
 Reddito annuo dell’attività lucrativa
-
-Tasso di contributo in percentuale
-del reddito dell’attività lucrativa
-
 di almeno fr.
 
 ma inferiore a fr.
 
-44 900
-47 200
-49 500
-51 800
-54 100
+47 300
+49 700
+52 100
+54 500
 
-47 200
-49 500
-51 800
-54 100
-56 400
+49 700
+52 100
+54 500
+56 900
 
-0,358
+Tasso di contributo in percentuale del
+reddito dell’attività lucrativa
+
 0,375
 0,392
 0,410
 0,427
+
+.21
 
 2 Le persone che non esercitano un’attività lucrativa versano un contributo da 21 a
 
@@ -925,7 +929,7 @@ ta di guadagno e per l’assicurazione contro la disoccupazione prelevati sull�
 direttamente assieme al rimborso dell’indennità o attraverso un accredito ad hoc.
 3 I contributi per gli assegni familiari nell’agricoltura versati dal datore di lavoro
 
-sulla base dell’indennità gli vengono rimborsati o assieme a quest’ultima o attraverso un accredito ad hoc, conformemente all’articolo 18 capoverso 1 LAF19. La cassa
+sulla base dell’indennità gli vengono rimborsati o assieme a quest’ultima o attraverso un accredito ad hoc, conformemente all’articolo 18 capoverso 1 LAF22. La cassa
 di compensazione addebita il montante corrispondente al conto dei contributi prelevati in virtù della LAF.
 4 La cassa di compensazione deduce dalle indennità che versa o direttamente a
 lavoratori salariati oppure a datori di lavoro non soggetti all’obbligo di versare
@@ -936,12 +940,15 @@ persona assicurata come reddito da attività lucrativa.
 5 Sull’assegno per spese di custodia non sono prelevati contributi a carico dei lavora-
 
 tori salariati.
-6 L’articolo 34d OAVS20 concernente il salario di poco conto non è applicabile.21
+6 L’articolo 34d OAVS23 concernente il salario di poco conto non è applicabile.24
 
-19
-20
 21
+22
+23
+24
 
+Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 con effetto
+sino al 31 dic. 2020 (RU 2018 3539).
 RS 836.1
 RS 831.101
 Nuovo testo giusta il n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010
@@ -963,7 +970,7 @@ persone che non esercitano un’attività lucrativa
 l’assicurazione per l’invalidità e per l’indennità di perdita di guadagno applicando la
 stessa aliquota valida per i lavoratori salariati. Inscrive l’indennità soggetta a contributi sul conto individuale della persona assicurata come reddito da attività lucrativa.
 2 Sull’assegno per spese di custodia non sono prelevati contributi.
-3 L’articolo 19 OAVS22 concernente le rimunerazioni di poco momento provenienti
+3 L’articolo 19 OAVS25 concernente le rimunerazioni di poco momento provenienti
 da attività accessorie non è applicabile.
 
 Art. 39
@@ -979,7 +986,7 @@ Crediti per restituzione di rendite irrecuperabili
 (art. 20 LIPG)
 
 Ai crediti per restituzione di rendite irrecuperabili è applicato l’articolo 79bis
-OAVS23.
+OAVS26.
 Art. 41
 
 Copertura delle spese di amministrazione
@@ -999,11 +1006,11 @@ Disposizioni applicabili
 
 Se la LIPG e la presente ordinanza non stabiliscono altrimenti, sono applicabili per
 analogia le disposizioni del capo quarto come pure degli articoli 34–43, 200–203,
-205–211, 212bis e 213 OAVS24.
+205–211, 212bis e 213 OAVS27.
 
-22
-23
-24
+25
+26
+27
 
 14
 
@@ -1025,7 +1032,7 @@ Esecuzione
 
 pure, d’accordo con il Dipartimento federale della difesa, della protezione della
 popolazione e dello sport e il Dipartimento federale dell’economia, della formazione
-e della ricerca25, raccomandazioni rivolte ai contabili dell’esercito e della protezione
+e della ricerca28, raccomandazioni rivolte ai contabili dell’esercito e della protezione
 civile, ai responsabili per l’organizzazione della formazione di monitori per Gioventù e Sport (G+S) e agli organi responsabili dell’esecuzione del servizio civile.
 Art. 44
 
@@ -1034,19 +1041,19 @@ Diritto previgente: abrogazione
 Le seguenti ordinanze sono abrogate:
 1.
 
-ordinanza del 24 dicembre 195926 sulle indennità per perdita di guadagno
+ordinanza del 24 dicembre 195929 sulle indennità per perdita di guadagno
 (OIPG)
 
 2.
 
-ordinanza del 31 luglio 197227 sulle indennità per perdita di guadagno ai
+ordinanza del 31 luglio 197230 sulle indennità per perdita di guadagno ai
 partecipanti ai corsi per monitori di «Gioventù e Sport»
 
 Art. 45
 
 Modifica del diritto vigente
 
-…28
+…31
 Art. 46
 
 Disposizione transitoria
@@ -1060,12 +1067,12 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2005.
 
-25
-
-26
-
-27
 28
+
+29
+
+30
+31
 
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937),

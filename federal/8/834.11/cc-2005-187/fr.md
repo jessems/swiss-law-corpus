@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Ordonnance du 24 novembre 2004 sur les allocations pour perte de gain (OAPG)"
 short: "OAPG"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20160701-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les allocations pour perte de gain
 834.11
 
 (RAPG)
-du 24 novembre 2004 (Etat le 1er juillet 2016)
+du 24 novembre 2004 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -385,7 +385,7 @@ aux autorités de protection civile chargées des convocations;
 
 c.
 
-à l’organe fédéral chargé de l’exécution du service civil et à leurs chargés
+à l’organe fédéral chargé de l’exécution du service civil6 et à leurs chargés
 d’exécution;
 
 d.
@@ -408,7 +408,7 @@ Attestation du nombre de jours de service
 1 Le comptable de l’état-major, de l’unité ou de l’autorité de la protection civile
 
 chargé des convocations atteste le nombre de jours soldés.
-2 L’organe fédéral chargé de l’exécution du service civil et les chargés d’exécution
+2 L’organe fédéral chargé de l’exécution du service civil7 et les chargés d’exécution
 
 attestent le nombre de jours donnant droit à l’allocation.
 3 L’organisateur
@@ -422,12 +422,16 @@ nombre de jours donnant droit à l’allocation.
 
 été égaré, la caisse de compensation compétente établit un duplicata. Elle y atteste le
 nombre de jours donnant droit à l’allocation en se fondant sur le livret de service, sur
-l’attestation de cours ou sur un extrait du système d’information du service civil.6
+l’attestation de cours ou sur un extrait du système d’information du service civil.8
+
+6
+7
+8
 
 6
 
-6
-
+Depuis le 1er janv. 2019 : Office fédéral du service civil.
+Depuis le 1er janv. 2019 : Office fédéral du service civil.
 Nouvelle teneur selon le ch. III 2 de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016
 (RO 2016 1897).
 
@@ -516,7 +520,7 @@ Paiement de l’allocation
 
 1 A la réception de chaque formulaire de demande, la caisse de compensation ou
 
-l’employeur versent le montant correspondant ou procèdent s’il y a lieu à la compensation au sens de l’art. 19, al. 2, LPGA ou de l’art. 20, al. 2, LAVS7.
+l’employeur versent le montant correspondant ou procèdent s’il y a lieu à la compensation au sens de l’art. 19, al. 2, LPGA ou de l’art. 20, al. 2, LAVS9.
 2 L’art. 19, al. 2, LPGA s’applique également si la période de service se déroule
 
 partiellement ou entièrement en dehors des heures de travail de la personne salariée
@@ -536,7 +540,8 @@ Allocation pour des personnes à l’étranger
 2 L’allocation est payée dans la monnaie de l’Etat de résidence de l’ayant droit.
 
 L’art. 20, al. 2, de l’ordonnance du 26 mai 1961 concernant l’assurance-vieillesse,
-survivants et invalidité facultative8 s’applique par analogie à la conversion de l’allocation en monnaie étrangère.
+survivants et invalidité facultative10 s’applique par analogie à la conversion de
+l’allocation en monnaie étrangère.
 
 Chapitre 2
 Section 1
@@ -567,8 +572,8 @@ nouveau-né
 1 Le début du droit à l’allocation peut être reporté:
 
 a.
-7
-8
+9
+10
 
 8
 
@@ -613,8 +618,8 @@ a.
 
 dans un des Etats parties à l’accord du 21 juin 1999 entre la Confédération
 suisse d’une part, et la Communauté européenne et ses Etats membres,
-d’autre part, sur la libre circulation des personnes9, son annexe II et les
-règlements nos 1408/71 et 574/7210 dans leur version modifiée11;
+d’autre part, sur la libre circulation des personnes11, son annexe II et les
+règlements nos 1408/71 et 574/7212 dans leur version modifiée13;
 
 b.
 
@@ -632,10 +637,10 @@ a. à 8 mois si l’accouchement intervient entre le 8e mois de la grossesse et 
 terme;
 b. à 7 mois si l’accouchement intervient entre le 7e et le 8e mois de la grossesse;
 
-9
-10
-
 11
+12
+
+13
 
 RS 0.142.112.681
 R (CEE) no 574/72 du Conseil du 21 mars 1972 relatif à l’application du
@@ -670,8 +675,8 @@ a.
 
 dans un des Etats parties à l’accord du 21 juin 1999 entre la Confédération
 suisse d’une part, et la Communauté européenne et ses Etats membres,
-d’autre part, sur la libre circulation des personnes12, son annexe II et les
-règlements nos 1408/71 et 574/7213 dans leur version modifiée14;
+d’autre part, sur la libre circulation des personnes14, son annexe II et les
+règlements nos 1408/71 et 574/7215 dans leur version modifiée16;
 
 b.
 
@@ -692,7 +697,7 @@ si elle a perçu des indemnités de l’assurance-chômage jusqu’à l’accouc
 b.
 
 si elle remplissait la condition de la période de cotisation nécessaire prévue
-par la loi fédérale du 25 juin 1982 sur l’assurance-chômage15 pour percevoir
+par la loi fédérale du 25 juin 1982 sur l’assurance-chômage17 pour percevoir
 des indemnités au moment de l’accouchement.
 
 Art. 30
@@ -707,12 +712,12 @@ d’activité minimale prévue par l’art. 16b, al. 1, let. b, LAPG a droit à 
 jusqu’à l’accouchement, elle a perçu:
 a.
 
-12
-13
-
 14
-
 15
+
+16
+
+17
 
 10
 
@@ -835,59 +840,57 @@ Fixation et paiement de l’allocation
 
 200 francs par mois, auquel cas elle est payée à l’extinction du droit, également à
 terme échu. La compensation au sens de l’art. 19, al. 2, LPGA ou de l’art. 20, al. 2,
-LAVS16 est réservée.
+LAVS18 est réservée.
 3 Pour le versement de l’allocation, l’art. 21, al. 3 et 4, s’applique par analogie.
 
 Chapitre 3
 
 Dispositions communes
 
-Art. 3617
+Art. 3619
 
 Taux des cotisations
 (art. 27 LAPG)
 
 1 La cotisation sur le revenu d’une activité lucrative s’élève à 0,45 %. Dans les
 
-limites du barème dégressif mentionné à l’art. 21 RAVS18, les cotisations sont
+limites du barème dégressif mentionné à l’art. 21 RAVS20, les cotisations sont
 calculées comme suit:
 Revenu annuel provenant d’une activité lucrative
-d’au moins fr.
-
-mais inférieur à fr.
-
-9 400
-17 200
-21 900
-24 200
-26 500
-28 800
-31 100
-33 400
-35 700
-38 000
-
-17 200
-21 900
-24 200
-26 500
-28 800
-31 100
-33 400
-35 700
-38 000
-40 300
-
-16
-17
-18
-
-12
 
 Taux de la cotisation en pour-cent
 du revenu
 
+d’au moins fr.
+
+mais inférieur à fr.
+
+9 500
+
+17 300
+
 0,242
+
+17 300
+20 900
+23 300
+25 700
+28 100
+30 500
+32 900
+35 300
+37 700
+
+20 900
+23 300
+25 700
+28 100
+30 500
+32 900
+35 300
+37 700
+40 100
+
 0,248
 0,254
 0,260
@@ -897,6 +900,12 @@ du revenu
 0,294
 0,306
 0,317
+
+18
+19
+20
+
+12
 
 RS 831.10
 Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur du 1er janv. 2016 au
@@ -912,21 +921,21 @@ d’au moins fr.
 
 mais inférieur à fr.
 
-40 300
-42 600
+40 100
+42 500
 44 900
-47 200
-49 500
-51 800
-54 100
+47 300
+49 700
+52 100
+54 500
 
-42 600
+42 500
 44 900
-47 200
-49 500
-51 800
-54 100
-56 400
+47 300
+49 700
+52 100
+54 500
+56 900
 
 Taux de la cotisation en pour-cent
 du revenu
@@ -938,6 +947,8 @@ du revenu
 0,392
 0,410
 0,427
+
+21
 
 2 Les personnes sans activité lucrative acquittent une cotisation de 21 à 1050 francs
 
@@ -959,7 +970,7 @@ l’AVS.
 tions patronales afférentes à celle-ci dues à l’AVS, à l’assurance-invalidité, au
 régime des allocations pour perte de gain (APG) et à l’assurance-chômage ou porte
 ces cotisations à son crédit.
-3 Elle bonifie en outre à l’employeur, en même temps que l’allocation, la contribution patronale afférente à celle-ci, due selon l’art. 18, al. 1, LFA19, pour les salariés
+3 Elle bonifie en outre à l’employeur, en même temps que l’allocation, la contribution patronale afférente à celle-ci, due selon l’art. 18, al. 1, LFA22, pour les salariés
 agricoles ou porte cette contribution au crédit de celui-ci. Elle inscrit le montant
 correspondant au débit du compte des contributions perçues au titre de la LFA.
 4 Elle déduit des allocations directement versées par elle à une personne salariée ou à
@@ -970,12 +981,15 @@ compte individuel de la personne assurée le montant de l’allocation soumis à
 5 L’allocation pour frais de garde est exempte des déductions dues par les personnes
 
 salariées.
-6 L’art. 34d RAVS20 sur le salaire de minime importance n’est pas applicable.21
+6 L’art. 34d RAVS23 sur le salaire de minime importance n’est pas applicable.24
 
-19
-20
 21
+22
+23
+24
 
+Nouvelle teneur selon le ch. I de 1 de l’O du 21 sept. 2018, en vigueur du 1er janv. 2019
+au 31 décembre 2020 (RO 2018 3539).
 RS 836.1
 RS 831.101
 Nouvelle teneur selon le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010
@@ -999,7 +1013,7 @@ l’assurance-invalidité et au régime des APG au même taux que pour une perso
 salariée. Elle inscrit au compte individuel de la personne assurée le montant de
 l’allocation soumis à cotisation comme revenu de l’activité lucrative.
 2 Aucune cotisation n’est déduite de l’allocation pour frais de garde.
-3 L’art. 19 RAVS22 relatif aux revenus de minime importance provenant d’une acti-
+3 L’art. 19 RAVS25 relatif aux revenus de minime importance provenant d’une acti-
 
 vité exercée à titre accessoire n’est pas applicable.
 Art. 39
@@ -1014,7 +1028,7 @@ Art. 40
 Créances en restitution irrécouvrables
 (art. 20 LAPG)
 
-L’art. 79bis RAVS23 s’applique aux créances en restitution irrécouvrables.
+L’art. 79bis RAVS26 s’applique aux créances en restitution irrécouvrables.
 Art. 41
 
 Couverture des frais d’administration
@@ -1032,13 +1046,13 @@ Art. 42
 
 Dispositions applicables
 
-Le chap. IV et les art. 34 à 43, 200 à 203, 205 à 211, 212bis et 213 RAVS24
+Le chap. IV et les art. 34 à 43, 200 à 203, 205 à 211, 212bis et 213 RAVS27
 s’appliquent par analogie, sous réserve des dispositions contraires de la LAPG et du
 présent règlement.
 
-22
-23
-24
+25
+26
+27
 
 14
 
@@ -1064,7 +1078,7 @@ ment.
 2 Il peut édicter des dispositions d’exécution à l’intention des organes d’exécution et,
 
 en accord avec le Département fédéral de la défense, de la protection de la population et des sports et le Département fédéral de l’économie, de la formation et de la
-recherche25, des directives à l’intention des comptables de l’armée et de la protection
+recherche28, des directives à l’intention des comptables de l’armée et de la protection
 civile, des organisateurs de formation des cadres de Jeunesse et Sport (J+S) et des
 organes chargés de l’exécution du service civil.
 Art. 44
@@ -1075,19 +1089,19 @@ Sont abrogés:
 a.
 
 le règlement du 24 décembre 1959 sur les allocations pour perte de gain
-(RAPG)26;
+(RAPG)29;
 
 b.
 
 l’ordonnance du 31 juillet 1972 concernant les allocations pour perte de gain
 en faveur des personnes participant aux cours de chefs de «Jeunesse et
-Sport»27.
+Sport»30.
 
 Art. 45
 
 Modification du droit en vigueur
 
-…28
+…31
 Art. 46
 
 Dispositions transitoires
@@ -1102,11 +1116,11 @@ Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er juillet 2005.
 
-25
-26
-
-27
 28
+29
+
+30
+31
 
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
 l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
