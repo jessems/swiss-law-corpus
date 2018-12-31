@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05.04"
 title: "Règlement d’application de diverses dispositions de la loi générale sur les contributions publiques"
 lang: "fr"
-version: "2018-11-15"
-source: "https://www.lexfind.ch/tolv/177280/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/177281/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31586"
 format: "pdf"
 ---
@@ -291,138 +291,190 @@ verser à d’autres communes, où ils réalisent un revenu ou ont de la fortune
 total des impôts personnes physiques qu’elle a encaissé au cours du dernier exercice connu, et pour autant que le taux de ses centimes additionnels ait été supérieur au taux moyen
 pondéré des centimes de toutes les communes.
 2 Le taux de la part privilégiée est augmenté de 10% si cet excédent a été supérieur à 25% dudit total.
-Art. 11C(243) Taux de la part privilégiée
-La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 5 points d'une année à l'autre, est la suivante pour l'année 2018 :
+Art. 11C(246) Taux de la part privilégiée
+La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 5 points d'une année à l'autre, est la suivante pour l'année 2019 :
 1. Aire-la-Ville
 
-80% 24. Gy
+80%
+
+24. Gy
 
 80%
 
 2. Anières
 
-20% 25. Hermance
+20%
 
-57%
+25. Hermance
+
+52%
 
 3. Avully
 
-80% 26. Jussy
+80%
 
-59%
+26. Jussy
+
+56%
 
 4. Avusy
 
-80% 27. Laconnex
+80%
 
-75%
+27. Laconnex
+
+80%
 
 5. Bardonnex
 
-80% 28. Lancy
+80%
 
-60%
+28. Lancy
+
+55%
 
 6. Bellevue
 
-38% 29. Meinier
+39%
 
-66%
+29. Meinier
+
+61%
 
 7. Bernex
 
-80% 30. Meyrin
+80%
 
-39%
+30. Meyrin
+
+37%
 
 8. Carouge
 
-27% 31. Onex
+27%
+
+31. Onex
 
 80%
 
 9. Cartigny
 
-70% 32. Perly-Certoux
+65%
 
-59%
+32. Perly-Certoux
+
+56%
 
 10. Céligny
 
-27% 33. Plan-les-Ouates
+26%
+
+33. Plan-les-Ouates
 
 20%
 
 11. Chancy
 
-80% 34. Pregny-Chambésy 29%
+80%
 
-12. Chêne-Bougeries 26% 35. Presinge
+34. Pregny-Chambésy
 
-32%
+28%
+
+12. Chêne-Bougeries
+
+21%
+
+35. Presinge
+
+28%
 
 13. Chêne-Bourg
 
-76% 36. Puplinge
+75%
 
-73%
+36. Puplinge
+
+71%
 
 14. Choulex
 
-55% 37. Russin
+50%
 
-48%
+37. Russin
+
+62%
 
 15. Collex-Bossy
 
-80% 38. Satigny
+80%
+
+38. Satigny
 
 27%
 
-16. Collonge-Bellerive 20% 39. Soral
+16. Collonge-Bellerive
 
-75%
+20%
+
+39. Soral
+
+76%
 
 17. Cologny
 
-20% 40. Thônex
+20%
 
-60%
+40. Thônex
+
+59%
 
 18. Confignon
 
-80% 41. Troinex
+80%
 
-53%
+41. Troinex
+
+50%
 
 19. Corsier
 
-28% 42. Vandœuvres
+28%
+
+42. Vandœuvres
 
 20%
 
 20. Dardagny
 
-80% 43. Vernier
+80%
 
-79%
+43. Vernier
+
+78%
 
 21. Genève
 
-28% 44. Versoix
+28%
 
-75%
+44. Versoix
+
+72%
 
 22. Genthod
 
-20% 45. Veyrier
+20%
 
-47%
+45. Veyrier
 
-23. Grand-Saconnex 41%
+42%
 
-Art. 12(243) Péréquation centimes additionnels 2018
-Le nombre de centimes additionnels à percevoir en 2018 au profit du fonds de péréquation financière intercommunale est de 43,5. Une part, égale à 20% de l'impôt cantonal sur le
+23. Grand-Saconnex
+
+38%
+
+Art. 12(246) Péréquation centimes additionnels 2019
+Le nombre de centimes additionnels à percevoir en 2019 au profit du fonds de péréquation financière intercommunale est de 44,0. Une part, égale à 20% de l'impôt cantonal sur le
 bénéfice et le capital des personnes morales, leur sert de base d'application.
 
 Chapitre II(26) Taxe professionnelle communale
@@ -690,15 +742,15 @@ b) fabrication et gros
 
 0,6(221)
 1,2(242)
-1,2(232)
+1,3(248)
 
 88. (114)
 89. Instituts d'éducation physique, fitness
 90. Jeux automatiques, salons de jeux
 91. Jouets, articles de bazars
 
-1,4(232)
-0,4(232)
+1,2(248)
+0,3(248)
 0,6(238)
 
 92. (213)
@@ -714,11 +766,11 @@ b) fabrication et gros
 102. Meubles et objets d’occasion, entreprises de récupération
 
 1,3(242)
-0,3(232)
+0,5(248)
 0,6(238)
 0,6(225)
 1,1(238)
-0,9(232)
+0,6(248)
 2,5(238)
 5,4(242)
 1,2(242)
@@ -729,14 +781,14 @@ b) fabrication et gros
 105. Nettoyage, imprégnation de sols et désinfection
 
 0,5(238)
-0,9(232)
+0,8(248)
 
 106. (108)
 107. Casinos
 108. Antiquaires, galeries de tableaux et d’objets d’art
 
 6,0(225)
-0,9(232)
+0,8(248)
 
 109. (213)
 110. Vente d’animaux et produits y relatifs
@@ -750,7 +802,7 @@ b) fabrication et gros
 1,4(242)
 1,7(242)
 1,0(242)
-0,6(186)
+0,3(248)
 1,0(238)
 
 116. (114)
@@ -767,7 +819,7 @@ b) fabrication et gros
 121. (114)
 122. Pharmacies
 
-0,7(232)
+0,6(248)
 
 123. (225)
 124. Photographes et vidéastes
@@ -800,25 +852,17 @@ b) autres
 1,1(242)
 
 135. Psychologues et professions assimilées
+136. Publicité, communication et affichage (s/chiffres d'affaires et honoraires)
 
 4,0(242)
+1,3(248)
 
-136. Publicité
-a) agences de publicité, communication et conception
-
-0,7(232)
-
-b) entreprises de publicité et d’affichage s/chiffres d’affaires
-
-1,0(232)
-
-c) (225)
 137. (114)
 138. Appareils et supports audio et visuels
 139. Ramoneurs
 140. Régies et agences immobilières (s/commissions de régie et honoraires)
 
-0,4(232)
+0,3(248)
 4,8(238)
 1,2(242)
 
@@ -828,20 +872,19 @@ c) (225)
 et autres services
 144. Achats et ventes à l’étranger
 145. Sables et graviers (en gros)
-
 146. Salons de coiffure, instituts de beauté et de bien-être
 147. Serrureries et constructions métalliques
 148. Sociétés d’exploitation de brevets ou de licences (s/royalties encaissées)
 
 1,5(238)
 0,3(242)
-1,7(232)
-
+1,3(248)
 0,3(238)
 0,8(232)
-3,0(232)
+6,0(248)
 
 149. (155)
+
 150.
 
 a) sociétés de service, bureaux de liaison
@@ -877,22 +920,22 @@ b) société de base
 162. Transports aériens
 163. Transports internationaux, transitaires et déclarants en douane
 164. Travaux du bois (menuiserie, charpenterie, ébénisterie)
-165. Treillages et clôtures
+
+0,6(248)
+0,5(248)
+0,7(238)
+
+165. (248)
 166. (108)
 167. (114)
 168. (213)
-
-0,8(232)
-1,0(232)
-0,7(238)
-0,4(242)
-
 169. Vitrerie, stores et encadrements
 
 0,7(242)
 
 2 Sur la part du chiffre des affaires constituée par des commissions, le coefficient est uniformément de 4,5‰ sous réserve d’un taux différent fixé pour un groupe professionnel
 particulier.(108)
+
 3 Le coefficient applicable aux gains réalisés par un contribuable sur des opérations immobilières est de 5,5‰. (108)
 4 Sauf disposition contraire, le coefficient applicable est le même pour tous les stades d’activité d’un même groupe professionnel. Lorsqu’une fabrique vend au détail une partie de sa
 production, cette part est taxée au taux des ventes au détail si un tel taux est prévu.(108)
@@ -962,17 +1005,17 @@ Art. 29(228) Commune déterminante pour la perception des centimes additionnels
 Est déterminante pour la perception des centimes additionnels communaux la commune de domicile du détenteur au moment de la taxation.
 Art. 29A(228) Calcul de l’impôt et remboursement du trop perçu
 1 Si la date du début de la détention du chien coïncide avec le premier jour d'un trimestre, l’impôt est dû dès ce trimestre; sinon, il est dû dès le trimestre suivant.
-
 2 Le remboursement de l'impôt perçu en trop en cas de fin de détention ou de départ du détenteur hors du canton est effectué sur demande et présentation des justificatifs requis.
 
 Chapitre IIA(95) Impôt sur les cycles et véhicules assimilés
+
 Art. 29B Rétrocession aux communes(242)
 Les communes autorisées à délivrer les signes distinctifs avec permis pour cyclomoteurs reçoivent à titre de rétrocession une somme de 3 francs prélevée sur l’impôt perçu à l’occasion
 de la délivrance du signe distinctif.
 
 Chapitre III(2) Impôt sur les véhicules à moteur et sur leurs remorques
 Art. 30(193) Délégation de compétence
-Le département des infrastructures (245), soit pour lui l’office cantonal des véhicules (246), est compétent pour calculer, notifier et percevoir l’impôt sur les véhicules à moteur et sur leurs
+Le département des infrastructures (245), soit pour lui l’office cantonal des véhicules (247), est compétent pour calculer, notifier et percevoir l’impôt sur les véhicules à moteur et sur leurs
 remorques.
 Art. 31(193) Coefficient de conversion
 1 Lorsque la puissance effective du véhicule n’est pas connue, le coefficient de conversion suivant est applicable :
@@ -992,7 +1035,7 @@ infrastructures(245) est chargé d’établir un récapitulatif annuel des actio
 6 Pour les modèles qui devraient être ajoutés à la liste du Conseil d’Etat, la demande d’exonération doit être formulée par l’importateur, en fournissant les données nécessaires.
 7 Sous l’égide du département des infrastructures (245), il est institué un groupe de travail chargé d’étudier la préparation de l’arrêté annuel du Conseil d’Etat. Il est composé comme
 suit :
-a) 1 représentant de l’office cantonal des véhicules (246);
+a) 1 représentant de l’office cantonal des véhicules (247);
 b) 1 représentant de l’office cantonal de l’énergie (233);
 c) 1 représentant du service de l’air, du bruit et des rayonnements non ionisants (230).
 Art. 33(193) Frais de rappel
@@ -1000,7 +1043,7 @@ Le supplément pour frais de rappel d’impôt s’élève à 10 francs par bord
 [Art. 34, 35] (193)
 Art. 36(2) Ambulances
 1 Les ambulances sont des voitures automobiles spécialement aménagées et utilisées exclusivement pour le transport de personnes malades ou blessées, étendues sur un lit portatif.
-2 Pour bénéficier du tarif prévu à l’article 421 de la loi, les détenteurs d’ambulances doivent fournir chaque année à l’office cantonal des véhicules (246) une attestation signée du
+2 Pour bénéficier du tarif prévu à l’article 421 de la loi, les détenteurs d’ambulances doivent fournir chaque année à l’office cantonal des véhicules (247) une attestation signée du
 médecin cantonal, établissant qu’après examen, le véhicule a été reconnu en bon état d’entretien intérieur et qu’il présente les qualités d’hygiène et de confort que l’on peut exiger d’une
 ambulance.
 Art. 37(193) Plaques professionnelles(218)
@@ -1017,7 +1060,7 @@ Lorsqu’un véhicule peut être taxé selon plusieurs barèmes différents, le 
 
 Chapitre IIIA(90) Impôt sur les bateaux
 Art. 40(218) Délégation de compétence
-Le département des infrastructures (245), soit pour lui l’office cantonal des véhicules (246), est compétent pour calculer, notifier et percevoir l’impôt sur les bateaux.
+Le département des infrastructures (245), soit pour lui l’office cantonal des véhicules (247), est compétent pour calculer, notifier et percevoir l’impôt sur les bateaux.
 Art. 41(218)
 Art. 42(90) Calcul de l’impôt
 1 La puissance déterminante du moteur est la puissance en kilowatts (kW) fixée par le constructeur ou un service de contrôle. La puissance fiscale est calculée selon la formule
@@ -1033,7 +1076,7 @@ Art. 43(193) Non-paiement de l’impôt
 2 Le signe distinctif du bateau est annulé en cas de non-paiement de l’impôt.
 Art. 44(218)
 Art. 45(218) Modification du bateau
-Tout changement apporté à un bateau de nature à entraîner une modification de l’impôt doit être signalé, sans délai, à l’office cantonal des véhicules (246).
+Tout changement apporté à un bateau de nature à entraîner une modification de l’impôt doit être signalé, sans délai, à l’office cantonal des véhicules (247).
 Art. 45A(218)
 
 Chapitre IV(125)
@@ -1649,7 +1692,10 @@ n.t. : 12A/1 (n° : 86, 93, 100, 101, 111, 112, 113, 134, 135, 140, 144, 151, 15
 243. n.t. : 11C, 12
 244. n.t. : 12A/1 (n° : 3, 7, 12, 27, 40, 42, 46, 63, 66, 80)
 245. n.t. : rectification selon 7C/1, B 2 05 (13/d, 27/2, 27/4, 30, 32/1, 32/3, 32/7 phr. 1, 40)
-246. n.t. : rectification selon 7C/1, B 2 05 (30, 32/7a, 36/2, 40, 45)
+246. n.t. : 11C, 12
+247. n.t. : rectification selon 7C/1, B 2 05 (30, 32/7a, 36/2, 40, 45)
+248. n.t. : 12A/1 (n° : 87, 89, 90, 94, 98, 105, 108, 114, 122, 136, 138, 145, 148, 162, 163);
+a. : 12A/1 (n° : 165)
 
 15.02.2014 15.02.2014
 03.12.2014 01.01.2015
@@ -1666,4 +1712,6 @@ n.t. : 12A/1 (n° : 86, 93, 100, 101, 111, 112, 113, 134, 135, 140, 144, 151, 15
 15.11.2017 01.01.2018
 20.12.2017 01.01.2018
 04.09.2018 04.09.2018
+07.11.2018 01.01.2019
 15.11.2018 15.11.2018
+19.12.2018 01.01.2019
