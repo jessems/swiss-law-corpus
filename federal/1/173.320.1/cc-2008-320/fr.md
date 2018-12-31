@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/320"
 title: "Règlement du 17 avril 2008 du Tribunal administratif fédéral (RTAF)"
 short: "RTAF"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20180101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ du Tribunal administratif fédéral
 173.320.1
 
 (RTAF)
-du 17 avril 2008 (Etat le 1er janvier 2018)
+du 17 avril 2008 (Etat le 1er janvier 2019)
 
 Le Tribunal administratif fédéral,
 vu l’art. 16, al. 1, let. a, de la loi du 17 juin 2005 sur le Tribunal administratif fédéral
@@ -725,10 +725,8 @@ l’activité des commissions d’estimation et de leurs présidents.16
 2 La
 
 deuxième cour traite les affaires concernant principalement l’économie, la
-concurrence et la formation.
-
-3 La troisième cour traite les affaires concernant principalement les assurances
-sociales et la santé.17
+concurrence et la formation. Elle est compétente pour traiter des recours contre les
+mesures de recherche soumises à autorisation en vertu de la loi sur le renseignement.17
 
 13
 14
@@ -743,22 +741,24 @@ Nouvelle teneur selon le ch. I de la D du TAF du 18 mars 2014, en vigueur depuis
 Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le
 1er juil. 2016 (RO 2016 1373).
 RS 121
-Nouvelle teneur selon le ch. I du R du TAF du 21 mars 2017, en vigueur depuis le
+Nouvelle teneur selon le ch. I de la D du TAF du 21 mars 2017, en vigueur depuis le
 1er sept. 2017 (RO 2017 3805).
-Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le
-1er juil. 2016 (RO 2016 1373).
+Nouvelle teneur selon le ch. I de la D du TAF du 6 nov. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 4305).
 
 Tribunal administratif fédéral. R
 
 173.320.1
 
+3 La troisième cour traite les affaires concernant principalement les assurances
+sociales et la santé.18
 4 Les quatrième et cinquième cours traitent les affaires relevant principalement de
 
-l’asile.18
+l’asile.19
 5 La sixième cour traite les affaires concernant principalement le droit des étrangers
 
-et le droit de cité.19
-6 La répartition des affaires est détaillée dans l’annexe.20
+et le droit de cité.20
+6 La répartition des affaires est détaillée dans l’annexe.21
 
 Art. 24
 
@@ -797,15 +797,14 @@ constitution des chambres est soumise à l’approbation de la Commission admini
 
 chambre est choisi par les juges de la cour conformément à l’art. 20 LTAF; sa nomination doit être approuvée par la Commission administrative. Les chambres peuvent
 en outre désigner un remplaçant à leur président.
-4 La limitation de la durée de fonction du président d’une cour (art. 20, al. 3, LTAF)
 
-s’applique aussi aux présidents de chambre. Lorsque l’un d’eux est nommé président
-de cour, la durée de sa précédente fonction n’est pas prise en compte.
-5 Les présidents de chambre sont compétents pour:
 18
 19
 20
+21
 
+Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le
+1er juil. 2016 (RO 2016 1373).
 Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le
 1er juil. 2016 (RO 2016 1373).
 Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le
@@ -818,6 +817,12 @@ Introduit par le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le 1er 
 173.320.1
 
 Autorités judiciaires fédérales
+
+4 La limitation de la durée de fonction du président d’une cour (art. 20, al. 3, LTAF)
+
+s’applique aussi aux présidents de chambre. Lorsque l’un d’eux est nommé président
+de cour, la durée de sa précédente fonction n’est pas prise en compte.
+5 Les présidents de chambre sont compétents pour:
 
 a.
 
@@ -884,6 +889,10 @@ autorisation à sa cour.
 saire à son exécution, n’empêche pas le juge de se consacrer pleinement à sa fonction. Les règles concernant l’incompatibilité (art. 6 LTAF) doivent dans tous les cas
 être respectées.
 
+12
+
+Tribunal administratif fédéral. R
+
 Section 4
 
 Greffiers
@@ -892,15 +901,11 @@ Art. 29
 
 Tâches
 
+173.320.1
+
 1 Les greffiers sont compétents pour les tâches que leur confère l’art. 26, al. 1 et 2,
 
 LTAF.
-12
-
-Tribunal administratif fédéral. R
-
-173.320.1
-
 2 Ils sont également compétents pour:
 
 a.
@@ -958,6 +963,11 @@ Composition du collège de juges
 appert qu’une affaire ne relève pas du juge unique, le président de
 chambre désigne le deuxième et le troisième juge du collège appelé à statuer. L’art.
 31, al. 3, est applicable par analogie.
+13
+
+173.320.1
+
+Autorités judiciaires fédérales
 
 2 Tant
 
@@ -966,12 +976,6 @@ demander à ce qu’il soit rendu à cinq juges. Lorsque le président de chambr
 pas simultanément président de la cour, il lui soumet cette requête, après avoir
 entendu le juge instructeur et avec son préavis, afin que le président de cour se
 prononce conformément à l’art. 21, al. 2, LTAF.
-
-13
-
-173.320.1
-
-Autorités judiciaires fédérales
 
 3 Le collège de cinq juges est composé:
 
@@ -991,7 +995,7 @@ désignés conformément à l’art. 31 al. 3, pour autant que la participation 
 président de la cour ne résulte pas du règlement de la cour.
 
 3bis Le collège peut comprendre des juges de différentes cours, notamment lorsqu’il
-s’agit de statuer sur une question qui concerne des domaines juridiques communs.21
+s’agit de statuer sur une question qui concerne des domaines juridiques communs.22
 4 Les cours règlent si et de quelle manière s’effectue la communication aux parties
 
 de la composition du collège.
@@ -1028,12 +1032,7 @@ Signature des arrêts
 1 Les arrêts sont signés par le juge qui préside le collège et par le greffier. En cas
 
 d’empêchement, un autre membre du collège signe.
-2 Les arrêts rendus par un juge unique (art. 23 LTAF) sont signés par le juge qui a
-
-statué et par le greffier. En cas d’empêchement, l’arrêt est signé par un membre du
-tribunal désigné par le juge qui a statué.
-
-21
+22
 
 14
 
@@ -1044,6 +1043,10 @@ Tribunal administratif fédéral. R
 
 173.320.1
 
+2 Les arrêts rendus par un juge unique (art. 23 LTAF) sont signés par le juge qui a
+
+statué et par le greffier. En cas d’empêchement, l’arrêt est signé par un membre du
+tribunal désigné par le juge qui a statué.
 3 Les décisions incidentes sont signées par le juge instructeur, sous réserve du cas
 
 prévu par l’art. 29, al. 3. En cas d’empêchement, la décision incidente est signée par
@@ -1074,15 +1077,15 @@ Art. 38
 
 Abrogation et modification du droit en vigueur
 
-1 Le règlement du 11 décembre 2006 du Tribunal administratif fédéral22 est abrogé.
-2 …23
+1 Le règlement du 11 décembre 2006 du Tribunal administratif fédéral23 est abrogé.
+2 …24
 
 Art. 39
 
 Disposition transitoire concernant l’art. 19
 
 L’affectation des juges aux cours par la Commission judiciaire en vertu de l’art. 173,
-ch. 5, de la loi du 13 décembre 2002 sur le Parlement24 (disposition transitoire
+ch. 5, de la loi du 13 décembre 2002 sur le Parlement25 (disposition transitoire
 concernant l’art. 40a) est valable jusqu’au 31 décembre 2008. Sont réservés les
 transferts au sens de l’art. 19, al. 3.
 Art. 40
@@ -1091,15 +1094,10 @@ Disposition transitoire concernant l’art. 31
 
 Il peut être dérogé à la clé de répartition prévue à l’art. 31, al. 3, lors de l’attribution
 des affaires reprises par le tribunal des commissions fédérales de recours ou d’arbitrage et des services de recours des départements en vertu de l’art. 53, al. 2, LTAF.
-Art. 41
 
-Disposition transitoire concernant les art. 32 et 35
-
-1 Le nouveau droit est applicable aux affaires pendantes.
-
-22
 23
 24
+25
 
 [RO 2006 5287]
 La mod. peut être consultée au RO 2008 2189.
@@ -1108,12 +1106,16 @@ RS 171.10
 15
 
 173.320.1
+Art. 41
 
 Autorités judiciaires fédérales
 
+Disposition transitoire concernant les art. 32 et 35
+
+1 Le nouveau droit est applicable aux affaires pendantes.
 2 La composition des collèges de juges désignés selon l’art. 25, al. 1 à 3, du règle-
 
-ment du 11 décembre 2006 du Tribunal administratif fédéral25 avant l’entrée en
+ment du 11 décembre 2006 du Tribunal administratif fédéral26 avant l’entrée en
 vigueur du présent règlement n’est pas modifiée.
 Art. 42
 
@@ -1121,7 +1123,7 @@ Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er juin 2008.
 
-25
+26
 
 16
 
@@ -1130,7 +1132,7 @@ Le présent règlement entre en vigueur le 1er juin 2008.
 Tribunal administratif fédéral. R
 
 173.320.1
-Annexe26
+Annexe27
 (art. 23, al. 6)
 
 Répartition des affaires
@@ -1141,7 +1143,7 @@ Première cour
 Sont attribuées à la première cour les affaires concernant les domaines juridiques
 suivants:
 
-26
+27
 
 –
 
@@ -1159,11 +1161,12 @@ protection des données;
 
 –
 
-procédures selon la loi fédérale sur le renseignement;
+procédures selon la loi fédérale sur le renseignement, à l’exception des
+recours contre les mesures de recherche soumises à autorisation;
 
 –
 
-Ecoles polytechniques fédérales;
+écoles polytechniques fédérales;
 
 –
 
@@ -1236,10 +1239,9 @@ routes nationales;
 –
 
 circulation et transports;
-
 Nouvelle teneur selon le ch. II de la D du TAF du 15 nov. 2015 (RO 2016 1373). Mise à
-jour selon le ch. II du R du TAF du 21 mars 2017, en vigueur depuis le 1er sept. 2017
-(RO 2017 3805).
+jour selon le ch. II des D du TAF du 21 mars 2017 (RO 2017 3805) et du 6 nov. 2018, en
+vigueur depuis le 1er janv. 2019 (RO 2018 4305).
 
 17
 
@@ -1427,7 +1429,12 @@ surveillance des assurances privées;
 –
 
 assistance administrative ou entraide judiciaire, pour les affaires relevant de
-la compétence de la deuxième cour.
+la compétence de la deuxième cour;
+
+–
+
+recours contre les mesures de recherche soumises à autorisation en vertu de
+la loi sur le renseignement.
 
 2 Sont aussi attribuées à la deuxième cour toutes les affaires qui ne peuvent être
 
@@ -1524,8 +1531,8 @@ soit pas compétente.
 
 suivants:
 
-27
 28
+29
 
 20
 
@@ -1565,7 +1572,7 @@ l’étranger;
 –
 
 aide sociale conformément à la loi fédérale du 26 septembre 2014 sur les
-Suisses de l’étranger27;
+Suisses de l’étranger28;
 
 –
 
@@ -1576,7 +1583,7 @@ l’aéroport (droit des étrangers);
 
 interdiction de se rendre dans un pays donné conformément à la loi fédérale
 du 21 mars 1997 instituant des mesures visant au maintien de la sûreté
-intérieure28;
+intérieure29;
 RS 195.1
 RS 120
 
