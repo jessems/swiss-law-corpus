@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "740.1"
 title: "Gesetz über den öffentlichen Personenverkehr"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/740.1-069.html"
+version: "2019-01-01"
+source: "https://zh.odat.ch/cc/740.1-103.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22043"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -208,7 +208,15 @@ Die Investitionen gemäss diesem Gesetz werden durch einen Fonds finanziert. Aus
 
 <sup>3</sup> Kredite können im Zeitpunkt der Bewilligung den Bestand des Fonds übersteigen.
 
-# VI. Übergangs- und Schlussbestimmungen
+# VI. Bahninfrastrukturfonds[^8]
+
+###### § 31a[^8] Beteiligung der Gemeinden
+
+<sup>1</sup> Die Gemeinden beteiligen sich mit 34% an der Einlage des Kantons gemäss Art. 57 des Eisenbahngesetzes vom 20. Dezember 1957[^4] in den Bahninfrastrukturfonds des Bundes.
+
+<sup>2</sup> Die Beiträge der Gemeinden richten sich nach deren Einwohnerzahl.
+
+# VII.[^9] Übergangs- und Schlussbestimmungen
 
 ###### § 32 1. Übernahme des bestehenden Verkehrsangebots
 
@@ -228,10 +236,10 @@ Der Regierungsrat legt dem Kantonsrat innert zwei Jahren nach Annahme von Art. 2
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Das Gesetz über den Bau und den Unterhalt der öffentlichen Strassen (Strassengesetz) vom 17. September 1981: . . .[^8]
-- b. Das Gesetz betreffend die Organisation und Geschäftsordnung des Regierungsrates und seiner Direktionen vom 26. Februar 1899: . . .[^8]
-- c. Das Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates (Kantonsratsgesetz) vom 5. April 1981: . . .[^8]
-- d. Das Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 24. Mai 1959: . . .[^8]
+- a. Das Gesetz über den Bau und den Unterhalt der öffentlichen Strassen (Strassengesetz) vom 17. September 1981: . . .[^10]
+- b. Das Gesetz betreffend die Organisation und Geschäftsordnung des Regierungsrates und seiner Direktionen vom 26. Februar 1899: . . .[^10]
+- c. Das Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates (Kantonsratsgesetz) vom 5. April 1981: . . .[^10]
+- d. Das Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 24. Mai 1959: . . .[^10]
 
 ###### § 36 5. Aufhebung bisherigen Rechts
 
@@ -246,7 +254,7 @@ Die nachstehenden Gesetze werden aufgehoben:
 
 <sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung.
 
-<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^9].
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^11].
 
 [^1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 [^2]: OS 50, 393.
@@ -255,5 +263,7 @@ Die nachstehenden Gesetze werden aufgehoben:
 [^5]: Fassung gemäss G über die politischen Rechte vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
 [^6]: Eingefügt durch G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63, 317).
 [^7]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^8]: Text siehe OS 50, 399.
-[^9]: Teilinkraftsetzung am 1. Mai 1988 (OS 50, 401). §§ 8, 9, 17 Abs. 2 und 3, 24, 25, 26, 36 lit. b und c in Kraft seit 27. Mai 1990 (OS 50, 401).
+[^8]: Eingefügt durch G vom 30. Oktober 2017 (OS 73, 519; ABl 2016-07-08). In Kraft seit 1. Januar 2019.
+[^9]: Fassung gemäss G vom 30. Oktober 2017 (OS 73, 519; ABl 2016-07-08). In Kraft seit 1. Januar 2019.
+[^10]: Text siehe OS 50, 399.
+[^11]: Teilinkraftsetzung am 1. Mai 1988 (OS 50, 401). §§ 8, 9, 17 Abs. 2 und 3, 24, 25, 26, 36 lit. b und c in Kraft seit 27. Mai 1990 (OS 50, 401).
