@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.100"
 title: "Polizeiverordnung"
 lang: "de"
-version: "2015-05-21"
-source: "https://www.lexfind.ch/tolv/44083/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/44085/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8189"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 613.100
 
 Polizeiverordnung (PolV)
-Vom 21. Juni 2005 (Stand 21. Mai 2015)
+Vom 21. Juni 2005 (Stand 1. Januar 2019)
 
 Gestützt auf Art. 39 des Polizeigesetzes1) des Kantons Graubünden vom 20. Oktober
 2004
@@ -52,7 +52,8 @@ BR 613.000
 3
 
 Zur Sicherstellung der permanenten Polizeiführung setzt die Polizeikommandantin
-oder der Polizeikommandant Pikettoffiziere ein.
+oder der Polizeikommandant Pikettoffiziere ein. Ist Gefahr im Verzug, entscheidet
+die Pikettoffizierin oder der Pikettoffizier über Massnahmen gemäss Abschnitt 5a. *
 Art. 4
 Räumliche Gliederung und Zuständigkeit
 1
@@ -100,7 +101,6 @@ Kadergrade: Oberst, Oberstleutnant (Oberstlt), Major (Maj), Hauptmann
 Unteroffizier (Adj Uof), Feldweibel (Fw), Wachtmeister mit besonderen Aufgaben (Wm mbA)
 b)
 Mannschaftsgrade: Wachtmeister (Wm), Korporal (Kpl), Gefreiter (Gfr), Polizistin/Polizist (Pol)
-
 2
 
 613.100
@@ -145,8 +145,7 @@ Fahnderin und Fahnder
 1
 Zur Fahnderin oder zum Fahnder können Korpsangehörige ab dem Grade eines
 Korporals ernannt werden, die sich über berufliches Können und kriminalistische
-Erfahrung ausweisen, welche sie befähigen, gerichtspolizeiliche Aufgaben
-selbstständig zu erledigen, und die eine Fahnderprüfung bestanden haben.
+Erfahrung ausweisen, welche sie befähigen, gerichtspolizeiliche Aufgaben selbstständig zu erledigen, und die eine Fahnderprüfung bestanden haben.
 2
 Durch die Polizeikommandantin oder den Polizeikommandanten zur Fahnderin
 oder zum Fahnder ernannte Korpsangehörige, die in dieser Funktion eingesetzt werden, erhalten die dafür vorgesehene pauschale Abgeltung.
@@ -274,7 +273,8 @@ Art. 24
 Die gemäss Artikel 23 eintretenden Bewerberinnen und Bewerber können einen
 bisher oder früher bekleideten Grad nur behalten, wenn die entsprechenden Voraussetzungen erfüllt sind. *
 2
-Die in anderen Polizeikorps geleisteten Dienstjahre können für die Beförderung angerechnet werden. Eine solche Anrechnung ist im Arbeitsvertrag festzuhalten.
+Die in anderen Polizeikorps geleisteten Dienstjahre können für die Beförderung
+angerechnet werden. Eine solche Anrechnung ist im Arbeitsvertrag festzuhalten.
 Art. 25
 Gelübde
 1
@@ -337,56 +337,47 @@ Polizeigesetzes3) entscheidet die Polizeikommandantin oder der Polizeikommandant
 2
 Ein Kostenersatz nach Artikel 5 Absatz 1 des Polizeigesetzes ist ausgeschlossen,
 soweit eine vertraglich vereinbarte dauernde Übertragung polizeilicher Aufgaben besteht.
-
+Art. 32a *
+Nachrichtendienst
+1
+Die Polizeikommandantin oder der Polizeikommandant übt die Dienstaufsicht im
+Sinne von Artikel 82 des Nachrichtendienstgesetzes4) aus.
 1)
 2)
 3)
+4)
 
 BR 613.000
 BR 613.000
 BR 613.000
+SR 121
 
 7
 
 613.100
+5a. Massnahmen *
 Art. 33
-
-Polizeiliche Massnahmen
-1. Pikettoffizierin / Pikettoffizier *
+Polizeiliche Massnahmen *
 1
-Über die folgenden polizeilichen Massnahmen entscheidet die Pikettoffizierin oder
-der Pikettoffizier: *
-a)
-Anhaltung gemäss Artikel 9 Absatz 4 des Polizeigesetzes1);
-b)
-Polizeigewahrsam gemäss Artikel 15 des Polizeigesetzes;
-c) * Eingreifen bei häuslicher Gewalt gemäss Artikel 16 des Polizeigesetzes und
-Artikel 28b Absatz 4 des Schweizerischen Zivilgesetzbuches 2);
-d)
-Durchsuchen von nicht öffentlichen Räumlichkeiten gemäss Artikel 20 des
-Polizeigesetzes;
-e)
-Einsatz technischer Mittel im Geheimbereich gemäss Artikel 22 Absatz 2 des
-Polizeigesetzes;
-f) * Überwachungen des Post- und Fernmeldeverkehrs ausserhalb von Strafverfahren;
-g) * Verlängerung der vorläufigen Festnahme bei Übertretungen gemäss Artikel 219 Absatz 5 der Strafprozessordnung3).
+Über die folgenden Massnahmen des Polizeigesetzes 1) entscheidet eine Polizeioffizierin oder ein Polizeioffizier: *
+a) * Anhaltung gemäss Artikel 9 Absatz 4;
+b) * Polizeigewahrsam gemäss Artikel 15;
+c) * Eingreifen bei häuslicher Gewalt gemäss Artikel 16;
+d) * Durchsuchen von nicht öffentlichen Räumlichkeiten gemäss Artikel 20;
+e) * …
+f) * Überwachungen des Post- und Fernmeldeverkehrs ausserhalb von Strafverfahren gemäss Artikel 22d.
+g) * …
 2
-Die Pikettoffizierin oder der Pikettoffizier ist zuständig für folgende polizeiliche
-Massnahmen des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen4): *
-a)
-Rayonverbot gemäss Artikel 4 und 5 des Konkordats;
-b)
-Meldeauflage gemäss Artikel 6 und 7 des Konkordats;
-c)
-Polizeigewahrsam gemäss Artikel 8 und 9 des Konkordats.
+…*
 3
-Gegen Polizeigewahrsam nach Artikel 33 Absatz 2 Litera c kann verwaltungsgerichtliche Beschwerde geführt werden. *
+…*
 Art. 33a *
-2. Polizeikommandantin / Polizeikommandant
+
+Massnahmen des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen *
 1
 Die Polizeikommandantin oder der Polizeikommandant ist die zuständige Behörde
 gemäss Artikel 3a und Artikel 3b Absatz 2 des Konkordats über Massnahmen gegen
-Gewalt anlässlich von Sportveranstaltungen 5). *
+Gewalt anlässlich von Sportveranstaltungen 2). *
 a) * …
 b) * …
 c) * …
@@ -394,40 +385,96 @@ c) * …
 …*
 3
 …*
+4
+Über folgende polizeiliche Massnahmen des Konkordats über Massnahmen gegen
+Gewalt anlässlich von Sportveranstaltungen entscheidet eine Polizeioffizierin oder
+ein Polizeioffizier: *
+a)
+Rayonverbot gemäss Artikel 4 und Artikel 5 des Konkordats;
+b)
+Meldeauflage gemäss Artikel 6 und Artikel 7 des Konkordats;
+c)
+Polizeigewahrsam gemäss Artikel 8 und Artikel 9 des Konkordats.
+Art. 33b *
+Massnahmen der Strafprozessordnung *
+1
+Die Kantonspolizei bestimmt, welche Polizistinnen und Polizisten Zeuginnen und
+Zeugen im Auftrag der Staatsanwaltschaft einvernehmen dürfen.
 
 1)
 2)
-3)
-4)
-5)
 
 8
 
 BR 613.000
-SR 210
-SR 312.0
-BR 613.180
 BR 613.180
 
 613.100
-Art. 33b *
-Zeugeneinvernahmen
-1
-Die Kantonspolizei bestimmt, welche Polizistinnen und Polizisten Zeuginnen und
-Zeugen im Auftrag der Staatsanwaltschaft einvernehmen dürfen.
-Art. 34
-Kostenersatz
-1
-Die Gebühren für die Leistungen der Kantonspolizei werden in einer separaten Gebührenverordnung1) geregelt.
+2
 
+Über die folgenden Zwangsmassnahmen der Strafprozessordnung 1) entscheidet
+eine Polizeioffizierin oder ein Polizeioffizier: *
+a)
+Verlängerung der vorläufigen Festnahme bei Übertretungen gemäss Artikel 219 Absatz 5;
+b)
+Observation gemäss Artikel 282 Absatz 1;
+c)
+verdeckte Fahndung gemäss Artikel 298b Absatz 1.
+Art. 34 *
+
+…
+
+Art. 34a *
+Bild- und Tonüberwachung ohne Personenidentifikation
+1
+Die Kantonspolizei kann allgemein zugängliche Orte bild- und tonmässig überwachen, wenn dadurch keine Personendaten erhoben werden.
+Art. 34b *
+Verdeckte Überwachung allgemein zugänglicher Orte
+1
+Massnahmen im Sinne von Artikel 22a des Polizeigesetzes2) werden angeordnet,
+um Straftaten oder Straftäterinnen und Straftäter zu identifizieren.
+Art. 34c *
+Einsatzbezogene Informationsbeschaffung und Überwachung
+1
+Massnahmen im Sinne von Artikel 22c des Polizeigesetzes3) werden von der Einsatzleiterin oder dem Einsatzleiter angeordnet.
+Art. 34d *
+
+Körpernah getragene Aufzeichnungsgeräte (Bodycams)
+1. Einsatz
+1
+Bodycams können an allgemein zugänglichen Orten eingesetzt werden, wenn die
+Anwendung von polizeilichem Zwang wahrscheinlich ist, weil bereits Straftaten begangen wurden oder mit solchen zu rechnen ist.
+2
+Start und Ende der Aufzeichnung erfassen das Ansprechen der betroffenen Person
+sowie die an ihr durchgeführten Massnahmen.
+3
+Wenn es die Umstände zulassen, ist der betroffenen Person die Aufzeichnung anzukündigen. Die Aufzeichnung kann auch die betroffene Person verlangen.
+Art. 34e *
+2. Kennzeichnung und Löschung
+1
+Kameraführende Polizistinnen und Polizisten sowie laufende Aufzeichnungen müssen für die betroffenen Personen erkennbar sein.
+2
+Die Löschung der Aufzeichnung nach 30 Tagen erfolgt automatisch.
+
+1)
+2)
+3)
+
+SR 312.0
+BR 613.000
+BR 613.000
+
+9
+
+613.100
 6. Aufgaben der Gemeinden
 Art. 35
 Angemessene Ausbildung
 1
 Erfüllen Gemeindepolizeiorgane ihre Aufgabe uniformiert, so haben sie den Ordnungsbussenkurs bei der Kantonspolizei sowie eine Ausbildung in der Verkehrszeichengebung bei einem grösseren Gemeindepolizeikorps zu absolvieren.
 2
-Erfolgt der Dienst bewaffnet, erfordert dies die Ausbildung zur Polizistin oder zum
-Polizisten mit eidgenössischem Fachausweis.
+Erfolgt der Dienst bewaffnet oder zur Durchführung einer Massnahme nach Artikel 3 Absatz 1ter des Polizeigesetzes1), erfordert dies die Ausbildung zur Polizistin
+oder zum Polizisten mit eidgenössischem Fachausweis. *
 3
 Es gelten die gleichen Übergangsbestimmungen wie bei der Einführung der eidgenössischen Berufsprüfung2).
 Art. 36
@@ -436,85 +483,96 @@ Bezeichnung Gemeindepolizei
 Gemeindepolizeiorgane sind als solche zu bezeichnen und müssen sich hinsichtlich
 der Beschriftung von Fahrzeugen und der Uniform von der Kantonspolizei deutlich
 unterscheiden. Über Ausnahmen entscheidet die Polizeikommandantin oder der Polizeikommandant.
+Art. 36a *
+Ordnungsbussenverfahren
+1
+Die Ordnungsbussen gemäss Artikel 36k des Polizeigesetzes3) betragen für:
+a)
+Gefährdung durch Feuerwerk (Art. 36c PolG): Fr. 150.–
+b)
+unanständiges Benehmen, Ruhestörung (Art. 36g PolG): Fr. 100.–
+c)
+Verunreinigung fremden Eigentums (Art. 36h Abs. 1 PolG): Fr. 100.–
+d)
+Betteln (Art. 36j PolG): Fr. 50.–
+2
+Die Gemeinden tragen die Kosten für die Durchführung dieser Ordnungsbussenverfahren.
+3
+Die eingezogenen Bussen fallen in die Gemeindekasse.
 
 7. Bearbeiten von Personendaten
 Art. 37
 Geltungsbereich
 1
 Die Bestimmungen dieses Abschnitts gelten für die Bearbeitung personen-, fallund sachbezogener Daten durch die Kantonspolizei soweit sie nicht als Gerichtspolizei tätig ist.
-2
-Die Bearbeitung gerichtspolizeilicher Daten untersteht der Strafprozessordnung 3).
-Dies betrifft sämtliche Daten, welche zur Abklärung einer strafbaren Handlung erhoben werden.
 
 1)
 2)
 
 3)
 
-BR 613.140
+10
+
+BR 613.000
 Art. 30 Regelement des SPI über die Berufsprüfung für Polizist/Polizistin, genehmigt vom
 EVD
-BR 350.000
-
-9
+BR 613.000
 
 613.100
-3
-
-Für Daten, welche in Systemen des Bundes bearbeitet werden, gelten die bundes rechtlichen Bestimmungen.
-Art. 38
-Datenerhebung
-1
-Die Kantonspolizei kann Informationen und Daten zur Erfüllung ihres gesetzlichen
-Auftrages aus offenen, privaten und amtlichen Quellen erheben oder entgegennehmen.
 2
-Sie kann Daten ausländischer, eidgenössischer und kantonaler Polizei-, Strafverfolgungs- und Verwaltungsbehörden entgegennehmen oder im Abrufverfahren anfragen.
+
+Die Bearbeitung gerichtspolizeilicher Daten untersteht der Strafprozessordnung 1).
+Dies betrifft sämtliche Daten, welche zur Abklärung einer strafbaren Handlung erhoben werden.
 3
-Kantonale und kommunale Amtsstellen oder Behörden sowie meldepflichtige Private können für die Kantonspolizei relevante Daten im Abrufverfahren zugänglich
-machen.
+Für Daten, welche in Systemen des Bundes bearbeitet werden, gelten die bundes rechtlichen Bestimmungen.
+Art. 38 *
+
+…
+
 Art. 39
 Daten über gewaltbereite Personen
 1
-Daten über gewaltbereite Personen nach Artikel 28 des Polizeigesetzes1) werden
-bearbeitet, wenn der Verdacht auf eine strafbare Handlung besteht.
+Daten über gewaltbereite Personen nach Artikel 28 des Polizeigesetzes2) werden
+bearbeitet, wenn Hinweise bestehen auf die Verübung, Androhung oder Wiederholung einer insbesondere gegen Leib, Leben und Freiheit gerichteten strafbaren Handlung. *
 2
-Die Prüfung der Gewaltbereitschaft erfolgt auf gerichtspolizeilichem Weg.
+…*
 Art. 40
 Datenzugriff
 1
 Die Mitarbeitenden der Kantonspolizei haben Zugang zu den Daten soweit dies für
 die Erfüllung gerichts- oder sicherheitspolizeilicher Aufgaben notwendig ist.
-Art. 41
-Datenaufbewahrung und Löschung
-1
-Sicherheitspolizeiliche Daten sind zu vernichten, sofern innert drei Jahren keine sicherheitsrelevanten Erkenntnisse mehr anfallen.
 2
-Verwaltungspolizeiliche Daten unterliegen keinen Löschungsfristen.
+Zugriffe auf Datenbearbeitungssysteme werden protokolliert. *
+Art. 41 *
+
+…
+
 Art. 42
 Einsichtsrecht
 1
 Jedermann kann bei der Kantonspolizei Einsicht über die seine Person betreffenden
-Daten verlangen. Die Einschränkungen richten sich nach dem kantonalen Datenschutzgesetz2).
+Daten verlangen. Die Einschränkungen richten sich nach dem kantonalen Datenschutzgesetz3).
 2
 Die betroffene Person kann deren Berichtigung verlangen, sofern unrichtige Daten
 gespeichert sind.
 3
 Die betroffene Person kann die Löschung der Daten, die sie betreffen, beantragen,
 wenn sie begründen kann, weshalb die Löschung vor Ablauf der ordentlichen Aufbewahrungsfrist zu erfolgen hat.
+4
+Der betroffenen Person kann die Einsicht in ihre Daten verweigert werden, wenn
+öffentliche Interessen, namentlich der Sicherheit, oder Drittinteressen dem Einsichtsrecht entgegenstehen. Aus denselben Gründen kann auch die vorzeitige Löschung der Daten verweigert werden.
 
 1)
 2)
+3)
 
-10
-
+BR 350.000
 BR 613.000
 BR 171.100
 
-613.100
-4
+11
 
-Der betroffenen Person kann die Einsicht in ihre Daten verweigert werden, wenn
-öffentliche Interessen, namentlich der Sicherheit, oder Drittinteressen dem Einsichtsrecht entgegenstehen. Aus denselben Gründen kann auch die vorzeitige Löschung der Daten verweigert werden.
+613.100
 Art. 43
 Organisation und Aufsicht
 1
@@ -530,17 +588,17 @@ Art. 44
 In-Kraft-Treten, Aufheben bisherigen Rechts
 1
 Diese Verordnung tritt auf den 1. Juli 2005 in Kraft. Gleichzeitig werden das
-Dienst- und Organisationsreglement der Kantonspolizei vom 24. August 19872) und
+Dienst- und Organisationsreglement der Kantonspolizei vom 24. August 19871) und
 das Rekrutierungs- und Beförderungsreglement der Kantonspolizei Graubünden
-vom 27. Oktober 19983) aufgehoben.
+vom 27. Oktober 19982) aufgehoben.
 
+1)
 2)
-3)
+
+12
 
 AGS 1987, 1827 und Änderungen gemäss Register AGS
 AGS 1998, 4270 und AGS 2000, 4582
-
-11
 
 613.100
 
@@ -587,8 +645,26 @@ Beschluss
 26.05.2015
 26.05.2015
 26.05.2015
-
-12
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
 
 Inkrafttreten
 01.07.2005
@@ -632,6 +708,26 @@ Inkrafttreten
 21.05.2015
 21.05.2015
 21.05.2015
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
@@ -675,6 +771,26 @@ Art. 33a Abs. 1, b)
 Art. 33a Abs. 1, c)
 Art. 33a Abs. 2
 Art. 33a Abs. 3
+Art. 3 Abs. 3
+Art. 32a
+Titel 5a.
+Art. 33
+Art. 33 Abs. 1
+Art. 33 Abs. 1, a)
+Art. 33 Abs. 1, b)
+Art. 33 Abs. 1, c)
+Art. 33 Abs. 1, d)
+Art. 33 Abs. 1, e)
+Art. 33 Abs. 1, f)
+Art. 33 Abs. 1, g)
+Art. 33 Abs. 2
+Art. 33 Abs. 3
+Art. 33a
+Art. 33a Abs. 4
+Art. 33b
+Art. 33b Abs. 2
+Art. 34
+Art. 34a
 
 Änderung
 Erstfassung
@@ -718,6 +834,26 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+eingefügt
+Titel geändert
+eingefügt
+aufgehoben
+eingefügt
 
 AGS Fundstelle
 2006, 4299
@@ -733,6 +869,96 @@ AGS Fundstelle
 2015-018
 2015-018
 2015-018
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+
+13
+
+613.100
+Beschluss
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+
+14
+
+Inkrafttreten
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Element
+Art. 34b
+Art. 34c
+Art. 34d
+Art. 34e
+Art. 35 Abs. 2
+Art. 36a
+Art. 38
+Art. 39 Abs. 1
+Art. 39 Abs. 2
+Art. 40 Abs. 2
+Art. 41
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+
+AGS Fundstelle
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
 
 613.100
 
@@ -742,6 +968,7 @@ Erlass
 Art. 1 Abs. 1
 Art. 2
 Art. 3 Abs. 1
+Art. 3 Abs. 3
 Art. 4 Abs. 2
 Art. 6 Abs. 1
 Art. 6 Abs. 2
@@ -763,13 +990,27 @@ Art. 21 Abs. 4
 Art. 22
 Art. 23
 Art. 24 Abs. 1
+Art. 32a
+Titel 5a.
+Art. 33
 Art. 33
 Art. 33 Abs. 1
+Art. 33 Abs. 1
+Art. 33 Abs. 1, a)
+Art. 33 Abs. 1, b)
 Art. 33 Abs. 1, c)
+Art. 33 Abs. 1, c)
+Art. 33 Abs. 1, d)
+Art. 33 Abs. 1, e)
+Art. 33 Abs. 1, f)
 Art. 33 Abs. 1, f)
 Art. 33 Abs. 1, g)
+Art. 33 Abs. 1, g)
+Art. 33 Abs. 2
 Art. 33 Abs. 2
 Art. 33 Abs. 3
+Art. 33 Abs. 3
+Art. 33a
 Art. 33a
 Art. 33a Abs. 1
 Art. 33a Abs. 1
@@ -778,13 +1019,19 @@ Art. 33a Abs. 1, b)
 Art. 33a Abs. 1, c)
 Art. 33a Abs. 2
 Art. 33a Abs. 3
+Art. 33a Abs. 4
 Art. 33b
+Art. 33b
+Art. 33b Abs. 2
+Art. 34
+Art. 34a
 
 Beschluss
 21.06.2005
 24.10.2006
 05.07.2011
 05.07.2011
+18.12.2018
 05.07.2011
 05.07.2011
 05.07.2011
@@ -806,14 +1053,28 @@ Beschluss
 05.07.2011
 05.07.2011
 05.07.2011
+18.12.2018
+18.12.2018
 19.06.2007
+18.12.2018
 05.07.2011
+18.12.2018
+18.12.2018
+18.12.2018
 19.06.2007
+18.12.2018
+18.12.2018
+18.12.2018
 21.12.2010
+18.12.2018
 21.12.2010
+18.12.2018
 26.05.2015
+18.12.2018
 26.05.2015
+18.12.2018
 19.06.2007
+18.12.2018
 21.12.2010
 26.05.2015
 26.05.2015
@@ -821,13 +1082,19 @@ Beschluss
 26.05.2015
 26.05.2015
 26.05.2015
+18.12.2018
 21.12.2010
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
 
 Inkrafttreten
 01.07.2005
 01.01.2007
 01.07.2011
 01.07.2011
+01.01.2019
 01.07.2011
 01.07.2011
 01.07.2011
@@ -849,14 +1116,28 @@ Inkrafttreten
 01.07.2011
 01.07.2011
 01.07.2011
+01.01.2019
+01.01.2019
 01.07.2007
+01.01.2019
 01.07.2011
+01.01.2019
+01.01.2019
+01.01.2019
 01.07.2007
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2011
+01.01.2019
 01.01.2011
+01.01.2019
 21.05.2015
+01.01.2019
 21.05.2015
+01.01.2019
 01.07.2007
+01.01.2019
 01.01.2011
 21.05.2015
 21.05.2015
@@ -864,7 +1145,12 @@ Inkrafttreten
 21.05.2015
 21.05.2015
 21.05.2015
+01.01.2019
 01.01.2011
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Änderung
 Erstfassung
@@ -873,6 +1159,7 @@ totalrevidiert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 totalrevidiert
 eingefügt
@@ -892,36 +1179,143 @@ geändert
 aufgehoben
 totalrevidiert
 geändert
+eingefügt
+eingefügt
+Titel geändert
 Titel geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 eingefügt
+Titel geändert
 geändert
 geändert
 aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+eingefügt
 aufgehoben
 eingefügt
 
 AGS Fundstelle
 2006, 4299
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
 2010, 4815
+2018-024
+2010, 4815
+2018-024
+2015-018
+2018-024
+2015-018
+2018-024
+2018-024
 2010, 4815
 2015-018
 2015-018
+2015-018
+2015-018
+2015-018
+2015-018
+2018-024
 2010, 4815
-2015-018
-2015-018
-2015-018
-2015-018
-2015-018
-2015-018
-2010, 4815
+2018-024
+2018-024
+2018-024
+2018-024
 
-13
+15
+
+613.100
+Element
+Art. 34b
+Art. 34c
+Art. 34d
+Art. 34e
+Art. 35 Abs. 2
+Art. 36a
+Art. 38
+Art. 39 Abs. 1
+Art. 39 Abs. 2
+Art. 40 Abs. 2
+Art. 41
+
+16
+
+Beschluss
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+
+Inkrafttreten
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+
+AGS Fundstelle
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
