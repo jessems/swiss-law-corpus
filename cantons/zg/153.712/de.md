@@ -1,10 +1,10 @@
 ---
 jurisdiction: "ZG"
 number: "153.712"
-title: "Verfügung über die Delegation der Aufsichts- und Entscheidbefugnisse der Direktion des Innern und des Zivilstands- und Bürgerrechtsdienstes in den Bereichen Zivilstandsrecht, Bürgerrecht sowie Namensänderungen"
+title: "Verfügung über die Delegation der Aufsichts- und Entscheidbefugnisse der Direktion des Innern an das Direktionssekretariat und an den Zivilstands- und Bürgerrechtsdienst in den Bereichen Zivilstandsrecht, Bürgerrecht sowie Namensänderungen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/104438/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/104443/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20041"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Entscheidbefugnisse der Direktion des Innern und des
 Zivilstands­ und Bürgerrechtsdienstes in den Bereichen
 Zivilstandsrecht, Bürgerrecht sowie Namensänderungen
 (DelV ZiBü)
-Vom 15. April 2016 (Stand 1. Januar 2018)
+Vom 15. April 2016 (Stand 1. Januar 2019)
 
 Die Direktion des Innern des Kantons Zug,
 gestützt auf §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der
@@ -30,9 +30,10 @@ Ziff. 1
 1
 Die folgenden der Direktion des Innern (§ 3 Abs. 1 Ziff. 1 OG) als Ver­
 waltungsbehörde zustehenden Entscheid­ und Aufsichtsbefugnisse werden
-an das Direktionssekretariat der Direktion des Innern (§ 2 Abs. 1 Ziff. 1 der
-kantonalen Verordnung über die Ämterzuteilung vom 9. Dezember 1998 3))
-delegiert:
+an das Direktionssekretariat der Direktion des Innern (§ 3 Abs. 1 Ziff. 1 der
+Verordnung betreffend die Organisation und die Zuständigkeiten der Staats­
+verwaltung des Kantons Zug (Organisationsverordnung, OV) vom 2. Okto­
+ber 20183)) delegiert: *
 a) Klagen auf Eintragung von streitigen Angaben über den Personen­
 stand, auf Berichtigung oder auf Löschung einer Eintragung nach
 Art. 42 Abs. 2 des schweizerischen Zivilgesetzbuches (ZGB) vom 10.
@@ -40,7 +41,6 @@ Dezember 19074);
 b) Beschwerden gegen Entscheide von Zivilgerichten nach
 Art. 42 Abs. 2 ZGB;
 c) Disziplinarmassnahmen nach Art. 47 ZGB;
-
 1)
 2)
 3)
@@ -157,12 +157,18 @@ Inkrafttreten
 
 01.01.2018
 
+02.10.2018
+
+01.01.2019
+
 Element
 Erlass
 Ziff. 1 Abs.
 2, k)
 Ziff. 1 Abs.
 2, l)
+Ziff. 1 Abs.
+1
 
 Änderung
 Erstfassung
@@ -175,32 +181,41 @@ GS 2017/079
 eingefügt
 
 GS 2017/079
+
+geändert
+
+GS 2018/060
 
 153.712
 
 Änderungstabelle ­ Nach Artikel
 Element
 Erlass
+Ziff. 1 Abs. 1
 Ziff. 1 Abs. 2, k)
 Ziff. 1 Abs. 2, l)
 
 Beschluss
 15.04.2016
+02.10.2018
 18.12.2017
 18.12.2017
 
 Inkrafttreten
 01.05.2016
+01.01.2019
 01.01.2018
 01.01.2018
 
 Änderung
 Erstfassung
 geändert
+geändert
 eingefügt
 
 GS Fundstelle
 GS 2016/016
+GS 2018/060
 GS 2017/079
 GS 2017/079
 
