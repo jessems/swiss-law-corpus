@@ -3,318 +3,217 @@ jurisdiction: "LU"
 number: "520f"
 title: "Reglement zum Fundraising der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/62678/de"
+version: "2019-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/520f/versions/4034/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11868"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 520f
-Reglement
-zum Fundraising der Hochschule Luzern,
-FH Zentralschweiz
-vom 3. April 2014* (Stand 1. Juni 2014)
+520f
+
+Reglement<br>zum Fundraising der Hochschule Luzern, FH Zentralschweiz
+
+vom 03.04.2014 (Stand 01.01.2019)
 
 Der Fachhochschulrat,
-gestützt auf die Artikel 22 Unterabsatz k und 27 Absatz 1f der Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 2011 1,
+
+gestützt auf die Artikel 22 Unterabsatz k und 27 Absatz 1f der Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 2011[^1],
+
 beschliesst:
 
-A. Allgemeines
-Art. 1
+# 1 Allgemeines
 
-Geltungsbereich
-Das Reglement regelt die Annahme von privaten Drittmitteln durch die Hochschule
-Luzern mit dem Ziel, ein aktives Fundraising zur Beschaffung von finanziellen oder
-geldwerten Mitteln betreiben zu können.
+###### Art. 1 Geltungsbereich
 
-Art. 2
+<sup>1</sup> Das Reglement regelt die Annahme von privaten Drittmitteln durch die Hochschule Luzern mit dem Ziel, ein aktives Fundraising zur Beschaffung von finanziellen oder geldwerten Mitteln betreiben zu können.
 
-Zweck der Mittelbeschaffung
+###### Art. 2 Zweck der Mittelbeschaffung
 
-Das Fundraising bezweckt in Ergänzung zur öffentlichen Finanzierung die Erhöhung der
-finanziellen Möglichkeiten und des Handlungsspielraumes der Hochschule Luzern bei
-der Erfüllung ihrer Aufgaben.
+<sup>1</sup> Das Fundraising bezweckt in Ergänzung zur öffentlichen Finanzierung die Erhöhung der finanziellen Möglichkeiten und des Handlungsspielraumes der Hochschule Luzern bei der Erfüllung ihrer Aufgaben.
 
-* G 2014 259
-1
-SRL Nr. 520
+###### Art. 3 Das Selbstverständnis der Hochschule Luzern
 
-2
+<sup>1</sup> Die Hochschule Luzern wahrt beim Fundraising ihre Autonomie als interkantonale Bildungsinstitution sowie die Freiheit von Lehre und Forschung. Sie richtet sich nach ihrem gesetzlichen Leistungsauftrag zur praxisorientierten Lehre und Forschung in der Zentralschweiz, dem von ihr festgelegten Werterahmen sowie Mission, Vision und Zielen.
 
-Art. 3
+###### Art. 4 Begriffe
 
-Nr. 520f
-Das Selbstverständnis der Hochschule Luzern
+<sup>1</sup> Unter «Fundraising» werden aktive Bemühungen der Hochschule Luzern um Unterstützung mit privaten Drittmitteln von Unternehmen, Organisationen und Privatpersonen namentlich für Projekte, Personen, Infrastruktur oder Veranstaltungen verstanden.
 
-Die Hochschule Luzern wahrt beim Fundraising ihre Autonomie als interkantonale
-Bildungsinstitution sowie die Freiheit von Lehre und Forschung. Sie richtet sich nach
-ihrem gesetzlichen Leistungsauftrag zur praxisorientierten Lehre und Forschung in der
-Zentralschweiz, dem von ihr festgelegten Werterahmen sowie Mission, Vision und Zielen.
+<sup>2</sup> Bei «privaten Drittmitteln» kann es sich in Form von Spenden beziehungsweise Donationen oder Sponsoring um Geld-, Sach- oder Dienstleistungen handeln.
 
-Art. 4
+<sup>3</sup> «Spenden» und «Donationen» sind Zuwendungen an die Hochschule Luzern, für welche keine Gegenleistung erbracht wird, wie Schenkungen, Gönnerbeiträge, Legate oder Erbschaften.
 
-Begriffe
+<sup>4</sup> Unter «Sponsoring» werden Zuwendungen verstanden, für welche die Hochschule Luzern Gegenleistungen erbringt.
 
-1
+<sup>5</sup> Unter dem Begriff «Fundraisingpartner» werden sämtliche Personen zusammengefasst, die der Hochschule Luzern private Drittmittel zur Verfügung stellen. Es sind damit sowohl Spendende, Gönner als auch Sponsoringpartner gemeint.
 
-Unter «Fundraising» werden aktive Bemühungen der Hochschule Luzern um Unterstützung mit privaten Drittmitteln von Unternehmen, Organisationen und Privatpersonen
-namentlich für Projekte, Personen, Infrastruktur oder Veranstaltungen verstanden.
+<sup>6</sup> Nicht als «Fundraising» gelten kompetitiv eingeworbene Drittmittel, insbesondere solche des Schweizerischen Nationalfonds (SNF), der Schweizerischen Agentur für Innovationsförderung (Innosuisse) und der EU-Förderprogramme. Ebenfalls nicht dazu zählen Einnahmen durch Forschungskooperationen oder Auftragsforschung, Lizenzeinnahmen auf der Grundlage von Patentnutzungsrechten und Einnahmen aus Dienstleistungen (z.B. Gutachten, Analysen). \*
 
-2
+# 2 Grundsätze
 
-Bei «privaten Drittmitteln» kann es sich in Form von Spenden beziehungsweise Donationen oder Sponsoring um Geld-, Sach- oder Dienstleistungen handeln.
+###### Art. 5 Fundraisingpartnerschaften und Fundraisingaktivitäten
 
-3
+<sup>1</sup> Die Hochschule Luzern strebt bei ihren Fundraisingaktivitäten partnerschaftliche Verhältnisse an. Fundraisingpartnerschaften richten sich nach den wissenschaftlichen und strategischen Zielen sowie rechtlichen Vorgaben der Hochschule Luzern. Sie dürfen ferner dem Selbstverständnis und dem gesetzlichen Auftrag nicht widersprechen.
 
-«Spenden» und «Donationen» sind Zuwendungen an die Hochschule Luzern, für welche keine Gegenleistung erbracht wird, wie Schenkungen, Gönnerbeiträge, Legate oder
-Erbschaften.
-4
+<sup>2</sup> Im Rahmen von Fundraisingaktivitäten schafft und pflegt die Hochschule Luzern Kontakte zu Vertretern von Wirtschaft, Gesellschaft und Kultur. Fundraisingaktivitäten werden nicht generell auf bestimmte wirtschaftliche Branchen beschränkt. Die Departemente können jedoch für sich Branchen ausschliessen, sofern eine Zusammenarbeit ihre Unabhängigkeit oder Glaubwürdigkeit gefährden würde.
 
-Unter «Sponsoring» werden Zuwendungen verstanden, für welche die Hochschule
-Luzern Gegenleistungen erbringt.
-5
+###### Art. 6 Freiheit von Lehre und Forschung
 
-Unter dem Begriff «Fundraisingpartner» werden sämtliche Personen zusammengefasst,
-die der Hochschule Luzern private Drittmittel zur Verfügung stellen. Es sind damit sowohl Spendende, Gönner als auch Sponsoringpartner gemeint.
-6
-Nicht als «Fundraising» gelten kompetitiv eingeworbene Drittmittel, insbesondere solche des Schweizerischen Nationalfonds (SNF), der Kommission für Technologie und
-Innovation (KTI) und der EU-Förderprogramme. Ebenfalls nicht dazu zählen Einnahmen durch Forschungskooperationen oder Auftragsforschung, Lizenzeinnahmen auf der
-Grundlage von Patentnutzungsrechten und Einnahmen aus Dienstleistungen (z.B. Gutachten, Analysen).
+<sup>1</sup> Die Freiheit von Lehre und Forschung ist zu gewährleisten.
 
-B. Grundsätze
-Art. 5
-1
+<sup>2</sup> Die Freiheit von Lehre und Forschung bedingt insbesondere die freie Meinungsbildung sowie den Handlungsfreiraum der Hochschule Luzern bezüglich Strategie, Organisation, Wahl der Mitarbeitenden, Themen- und Methodenwahl sowie Publikationsfreiheit.
 
-Fundraisingpartnerschaften und Fundraisingaktivitäten
+<sup>3</sup> Mit der Freiheit von Lehre und Forschung vereinbar ist die Zweckbestimmung von Beiträgen sowie die Mitwirkung von Fundraisingpartnern in Fachbeiräten.
 
-Die Hochschule Luzern strebt bei ihren Fundraisingaktivitäten partnerschaftliche Verhältnisse an. Fundraisingpartnerschaften richten sich nach den wissenschaftlichen und
-strategischen Zielen sowie rechtlichen Vorgaben der Hochschule Luzern. Sie dürfen ferner dem Selbstverständnis und dem gesetzlichen Auftrag nicht widersprechen.
+###### Art. 7 Reputation und Glaubwürdigkeit der Hochschule Luzern
 
-Nr. 520f
+<sup>1</sup> Die Reputation und die Glaubwürdigkeit der Hochschule Luzern als Bildungsinstitution darf durch die Annahme von Spenden oder durch Sponsoring nicht beeinträchtigt werden.
 
-3
+# 3 Rahmenbedingungen und Vorgehen
 
-2
+###### Art. 8 Annahme von Zuwendungen
 
-Im Rahmen von Fundraisingaktivitäten schafft und pflegt die Hochschule Luzern Kontakte zu Vertretern von Wirtschaft, Gesellschaft und Kultur. Fundraisingaktivitäten werden nicht generell auf bestimmte wirtschaftliche Branchen beschränkt. Die Departemente können jedoch für sich Branchen ausschliessen, sofern eine Zusammenarbeit ihre
-Unabhängigkeit oder Glaubwürdigkeit gefährden würde.
+<sup>1</sup> Die Hochschule Luzern arbeitet nur mit Fundraisingpartnern zusammen, die zur Erreichung ihrer Ziele legale Mittel und Wege einsetzen. Sie ist zur Annahme von Zuwendungen nicht verpflichtet und kann diese ohne Angabe von Gründen ablehnen.
 
-Art. 6
-1
+<sup>2</sup> Die Zuständigkeiten für die Annahme von Zuwendungen richten sich nach dem Unterschriftsreglement der Hochschule Luzern. Im Zweifelsfall entscheidet die Rektorin oder der Rektor.
 
-Freiheit von Lehre und Forschung
+###### Art. 9 \* Prüfung der Mittelherkunft
 
-Die Freiheit von Lehre und Forschung ist zu gewährleisten.
+<sup>1</sup> Eine Prüfung der Herkunft der zur Verfügung gestellten Mittel ist zwingend
 
-2
-Die Freiheit von Lehre und Forschung bedingt insbesondere die freie Meinungsbildung
-sowie den Handlungsfreiraum der Hochschule Luzern bezüglich Strategie, Organisation,
-Wahl der Mitarbeitenden, Themen- und Methodenwahl sowie Publikationsfreiheit.
-3
-Mit der Freiheit von Lehre und Forschung vereinbar ist die Zweckbestimmung von
-Beiträgen sowie die Mitwirkung von Fundraisingpartnern in Fachbeiräten.
+- a. bei begründeten Zweifeln an der Mittelherkunft oder
+- b. bei einer Summe ab 100 000 Franken.
 
-Art. 7
+<sup>2</sup> Die gemäss Unterschriftsreglement der Hochschule Luzern für die Entgegennahme der Mittel zuständige Person ist verantwortlich dafür, dass das Rektorat frühzeitig über die Notwendigkeit der Prüfung einer in Aussicht gestellten Zuwendung informiert wird.
 
-Reputation und Glaubwürdigkeit der Hochschule Luzern
+<sup>3</sup> Die Prüfung der Mittelherkunft wird von der Rektorin oder vom Rektor in Auftrag gegeben. Die Rektorin oder der Rektor entscheidet basierend auf dem Ergebnis der Prüfung über die Annahme der Zuwendung.
 
-Die Reputation und die Glaubwürdigkeit der Hochschule Luzern als Bildungsinstitution
-darf durch die Annahme von Spenden oder durch Sponsoring nicht beeinträchtigt werden.
+###### Art. 10 Bedingungen und Auflagen
 
-C. Rahmenbedingungen und Vorgehen
-Art. 8
+<sup>1</sup> Mit Bedingungen oder Auflagen verbundene Zuwendungen dürfen nur dann angenommen werden, wenn die Bedingungen oder Auflagen mit der fachlich-wissenschaftlichen Ausrichtung der Hochschule in Einklang stehen. Die Donatoren und Sponsoren legen dabei Ziel und Zweck von Bedingungen und Auflagen schriftlich dar, wobei bei Sponsoren die Gegenleistungen genau zu bezeichnen sind.
 
-Annahme von Zuwendungen
-Die Hochschule Luzern arbeitet nur mit Fundraisingpartnern zusammen, die zur Erreichung ihrer Ziele legale Mittel und Wege einsetzen. Sie ist zur Annahme von Zuwendungen nicht verpflichtet und kann diese ohne Angabe von Gründen ablehnen.
-1
+<sup>2</sup> Es dürfen keinerlei Vorteile zugesagt oder in Aussicht gestellt und keine Nebenabreden getroffen werden, die über das schriftlich Festgelegte hinausgehen.
 
-2
-Die Zuständigkeiten für die Annahme von Zuwendungen richten sich nach dem Unterschriftsreglement der Hochschule Luzern. Im Zweifelsfall entscheidet die Rektorin oder
-der Rektor.
+<sup>3</sup> Zuwendungen mit Folgeaufträgen (z.B. Beschaffungsaufträge, Umsatzgeschäfte) sind ausgeschlossen.
 
-Art. 9
+###### Art. 11 Fundraisingobjekte
 
-Mittelherkunft
+<sup>1</sup> An der Hochschule Luzern sind Zuwendungen insbesondere für folgende Fundraisingobjekte möglich:
 
-Zur Prüfung der Herkunft von zur Verfügung gestellten Mitteln können externe Gutachten eingeholt werden. Eine Prüfung der Herkunft der zur Verfügung gestellten Mittel ist
-bei einer Summe ab 1 Million Schweizer Franken zwingend.
+- a. Departemente,
+- b. Institute, Kompetenzzentren,
+- c. Gebäude,
+- d. Forschungsprojekte,
+- e. Ausstattung wie:
+  -  Einrichtung von Seminarräumen, Labors, Bibliotheken usw.,
+  -  Ausstattung von Stellen, Professuren,
+  -  Lehrmittel, Instrumente, Messmittel,
+- f. Ausbildungsangebote,
+- g. Lehraufträge, Lehrveranstaltungen,
+- h. Weiterbildungsprogramme,
+- i. Ausschreibung von Wettbewerben, Studienpreise,
+- j. Forschungs- und Lehrpreise,
+- k. Stipendien.
 
-4
+<sup>2</sup> Die Hochschulleitung kann weitere Fundraisingobjekte festlegen.
 
-Nr. 520f
+###### Art. 12 Mittelverwendung
 
-Art. 10
+<sup>1</sup> Die Verwendung der Mittel liegt in der Zuständigkeit der Verantwortlichen gemäss dem Unterschriftsreglement der Hochschule Luzern.
 
-Bedingungen und Auflagen
+###### Art. 13 \* Kommunikation und Öffentlichkeitsprinzip
 
-1
+<sup>1</sup> Die Hochschule Luzern legt Zuwendungen ab 20 000 Franken in dafür geeigneten Publikationen (Jahresbericht, Webseite o.Ä.) offen.
 
-Mit Bedingungen oder Auflagen verbundene Zuwendungen dürfen nur dann angenommen werden, wenn die Bedingungen oder Auflagen mit der fachlich-wissenschaftlichen Ausrichtung der Hochschule in Einklang stehen. Die Donatoren und Sponsoren
-legen dabei Ziel und Zweck von Bedingungen und Auflagen schriftlich dar, wobei bei
-Sponsoren die Gegenleistungen genau zu bezeichnen sind.
+<sup>2</sup> In Ausnahmefällen kann bei schützenswerten Interessen von einer Offenlegung abgesehen werden. Der Entscheid darüber obliegt der Rektorin oder dem Rektor.
 
-2
+<sup>3</sup> Jede Person hat das Recht, Unterlagen zu den Fundraisingpartnerschaften einzusehen. Das Recht auf Einsicht wird nur eingeschränkt oder verweigert, wenn überwiegende öffentliche oder private Interessen entgegenstehen.
 
-Es dürfen keinerlei Vorteile zugesagt oder in Aussicht gestellt und keine Nebenabreden
-getroffen werden, die über das schriftlich Festgelegte hinausgehen.
-3
-Zuwendungen mit Folgeaufträgen (z.B. Beschaffungsaufträge, Umsatzgeschäfte) sind
-ausgeschlossen.
+# 4 Leistungen der Hochschule Luzern
 
-Art. 11
+###### Art. 14 Grundsätze
 
-Fundraisingobjekte
+<sup>1</sup> Die Hochschule Luzern begegnet ihren Fundraisingpartnern mit Respekt und Wertschätzung, verbunden mit einer dauerhaften und vertrauensvollen Kontaktpflege oder der gewünschten Diskretion.
 
-1
+<sup>2</sup> Die Hochschule Luzern gewährleistet gegenüber den Fundraisingpartnern Transparenz bei der Verwendung der Zuwendungen. Sie stellt den effektiven und sachgerechten Einsatz der Spenden und der Sponsoringbeiträge sicher.
 
-An der Hochschule Luzern sind Zuwendungen insbesondere für folgende Fundraisingobjekte möglich:
-a. Departemente,
-b. Institute, Kompetenzzentren,
-c. Gebäude,
-d. Forschungsprojekte,
-e. Ausstattung wie:
-– Einrichtung von Seminarräumen, Labors, Bibliotheken usw.,
-– Ausstattung von Stellen, Professuren,
-– Lehrmittel, Instrumente, Messmittel,
-f. Ausbildungsangebote,
-g. Lehraufträge, Lehrveranstaltungen,
-h. Weiterbildungsprogramme,
-i. Ausschreibung von Wettbewerben, Studienpreise,
-j. Forschungs- und Lehrpreise,
-k. Stipendien.
-2
+<sup>3</sup> Die Hochschule Luzern informiert ihre Fundraisingpartner regelmässig über den Fortgang der von ihnen unterstützten Projekte oder Fundraisingobjekte.
 
-Die Hochschulleitung kann weitere Fundraisingobjekte festlegen.
+###### Art. 15 \* Verdankungen und Bekanntmachungen
 
-Art. 12
+<sup>1</sup> An der Hochschule Luzern sind Verdankungen und Bekanntmachungen möglich.
 
-Mittelverwendung
+<sup>2</sup> Namenspatenschaften oder Namensgebungen für Fundraisingobjekte sind erlaubt, wenn die Finanzierung in angemessener Weise durch den Fundraisingpartner erfolgt. Der Entscheid darüber obliegt der Rektorin oder dem Rektor auf Antrag der Direktorin oder des Direktors.
 
-Die Verwendung der Mittel liegt in der Zuständigkeit der Verantwortlichen gemäss dem
-Unterschriftsreglement der Hochschule Luzern.
+<sup>3</sup> Sponsoring und Status von Sponsorinnen und Sponsoren (Exklusiv-, Haupt-, Co-Sponsor usw.) müssen für die Öffentlichkeit erkennbar sein. Die Gegenleistungen für Sponsoren müssen in einem ausgewogenen Verhältnis zur Unterstützungsleistung durch die Sponsoren stehen.
 
-Art. 13
+<sup>4</sup> Die Hochschule Luzern macht keine Werbung für Produkte oder Dienstleistungen von Fundraisingpartnern. Verdankungen auf Tafeln, in Drucksachen und anderen Publikationen der Hochschule beziehen sich immer auf den Fundraisingpartner als Unternehmung. Ausnahmen hierzu bilden Produkte- oder Büchertische von Fundraisingpartnern bei Events, Kongressen, Symposien oder vergleichbaren Veranstaltungen, Medienpartnerschaften sowie künstlerischen Veranstaltungen.
 
-Öffentlichkeitsprinzip
-Jede Person hat das Recht, Unterlagen zu den Fundraisingpartnerschaften einzusehen.
-Das Recht auf Zugang wird nur eingeschränkt oder verweigert, wenn überwiegende öffentliche oder private Interessen entgegenstehen. Die Kommunikation richtet sich nach
-Artikel 18.
+###### Art. 16 Verwendung von Logos
 
-Nr. 520f
+<sup>1</sup> Verwendung und Abdruck von Logos der Fundraisingpartner sowie der Hochschule Luzern sollen der jeweiligen Rolle in Grösse und Platzierung entsprechen.
 
-5
+<sup>2</sup> Logo-Präsenz und schriftliche Erwähnung von Unternehmen ist nur ohne werbliche Logo-Zusätze gestattet (z.B. «Mit freundlicher Unterstützung der XY-Bank»; nicht gestattet ist: «XY-Bank, Ihre Partnerin für Vermögensverwaltung»).
 
-D. Leistungen der Hochschule Luzern
-Art. 14
+<sup>3</sup> Die Nutzung des Logos der Hochschule Luzern durch Dritte ist vertraglich festzulegen.
 
-Grundsätze
+<sup>4</sup> Das Corporate Design der Hochschule Luzern ist bei Drucksachen und Publikationen unterstützter oder gesponserter Aktivitäten und Projekte zu berücksichtigen.
 
-1
+# 5 Verträge und Genehmigungspflichten
 
-Die Hochschule Luzern begegnet ihren Fundraisingpartnern mit Respekt und Wertschätzung, verbunden mit einer dauerhaften und vertrauensvollen Kontaktpflege oder
-der gewünschten Diskretion.
+###### Art. 17 Zuständigkeiten
 
-2
+<sup>1</sup> Die Zuständigkeiten zum Abschluss von Fundraisingvereinbarungen richten sich nach dem Unterschriftsreglement der Hochschule Luzern.
 
-Die Hochschule Luzern gewährleistet gegenüber den Fundraisingpartnern Transparenz
-bei der Verwendung der Zuwendungen. Sie stellt den effektiven und sachgerechten Einsatz der Spenden und der Sponsoringbeiträge sicher.
-3
+###### Art. 18 Vertragspflicht
 
-Die Hochschule Luzern informiert ihre Fundraisingpartner regelmässig über den Fortgang der von ihnen unterstützten Projekte oder Fundraisingobjekte.
+<sup>1</sup> … \*
 
-Art. 15
-1
+<sup>2</sup> Zuwendungen, die \*
 
-Verdankungen
-In den Räumlichkeiten der Hochschule sind Verdankungen auf Ehrentafeln möglich.
+- a. über eine einmalige Spende von maximal 20 000 Franken hinausgehen oder
+- b. mehrjährige Spendenabreden zum Inhalt haben oder
+- c. Sponsoringabreden zum Inhalt haben,
 
-2
-Namenspatenschaften für Forschungseinheiten oder die Namensgebung für die Infrastruktur sind erlaubt, wenn die Finanzierung mehrheitlich durch die Partnerin oder den
-Partner erfolgt. Der Entscheid darüber obliegt der Rektorin oder dem Rektor auf Antrag
-der Direktorin oder des Direktors.
-3
-
-Sponsoring und der Status von Sponsorinnen und Sponsoren (Exklusiv-, Haupt-, CoSponsor usw.) muss für die Öffentlichkeit erkennbar sein. Bekanntmachungsleistungen
-für Sponsoren, welche über die Danksagung hinausgehen, sollen in einem ausgewogenen Verhältnis zur Unterstützungsleistung durch Sponsoren stehen.
-4
-
-Die Hochschule Luzern macht keine Werbung für Produkte von (Sponsoring-)Part–
-nerinnen oder (Sponsoring-)Partnern.
-
-5
-Verdankungen auf Tafeln, in Drucksachen und anderen Publikationen der Hochschule
-beziehen sich immer auf die (Sponsoring-)Partnerin als Unternehmung und nicht auf
-deren Produkte oder Dienstleistungen.
-6
-
-Ausnahmen hierzu bilden Produkte- oder Büchertische von Partnerinnen oder Partnern
-bei Events, Kongressen, Symposien oder vergleichbaren Veranstaltungen, Medienpartnerschaften sowie künstlerischen Veranstaltungen.
-
-Art. 16
-
-Verwendung von Logos
-
-1
-
-Verwendung und Abdruck von Logos der Fundraisingpartner sowie der Hochschule
-Luzern sollen der jeweiligen Rolle in Grösse und Platzierung entsprechen.
-2
-
-Logo-Präsenz und schriftliche Erwähnung von Unternehmen ist nur ohne werbliche
-Logo-Zusätze gestattet (z.B. «Mit freundlicher Unterstützung der XY-Bank»; nicht gestattet ist: «XY-Bank, Ihre Partnerin für Vermögensverwaltung»).
-
-6
-
-Nr. 520f
-
-3
-
-Die Nutzung des Logos der Hochschule Luzern durch Dritte ist vertraglich festzulegen.
-
-4
-
-Das Corporate Design der Hochschule Luzern ist bei Drucksachen und Publikationen
-unterstützter oder gesponserter Aktivitäten und Projekte zu berücksichtigen.
-
-E. Verträge und Genehmigungspflichten
-Art. 17
-
-Zuständigkeiten
-
-Die Zuständigkeiten zum Abschluss von Fundraisingvereinbarungen richten sich nach
-dem Unterschriftsreglement der Hochschule Luzern.
-
-Art. 18
-1
-
-Vertragspflicht
-Zuwendungen werden schriftlich verdankt.
-
-2
-
-Zuwendungen,
-a. die über eine einfache Spende hinausgehen oder
-b. mehrjährige Spendenverabredungen oder Sponsoringabreden zum Inhalt haben,
 bedürfen einer schriftlichen Vereinbarung.
-3
 
-Die Vereinbarung gibt mindestens Auskunft über
-a. die Zweckbindung,
-b. den Umfang der Unterstützung und Bekanntmachungsleistungen beziehungsweise
-Leistungen und Gegenleistungen,
-c. die Einhaltung des vorliegenden Reglements sowie
-d. die Kommunikation mit der Öffentlichkeit, insbesondere bezüglich des Wortlauts
-sowie der wichtigsten Eckpfeiler hinsichtlich der Leistung und Gegenleistung.
+<sup>3</sup> Die Vereinbarung gibt mindestens Auskunft über \*
 
-4
-Verträge sind der Leitung des Rechtsdienstes und der Leitung Marketing und Kommunikation zur Kenntnis zu bringen.
+- a. die Zweckbindung,
+- b. den Umfang der Unterstützung und der Bekanntmachungsleistungen beziehungsweise der Leistungen und Gegenleistungen,
+- c. die Einhaltung des vorliegenden Reglements sowie
+- d. die Kommunikation.
 
-F. Schlussbestimmung
-Art. 19
+<sup>4</sup> … \*
 
-Inkrafttreten
-Dieses Reglement tritt am 1. Juni 2014 in Kraft. Es ist zu veröffentlichen.
-Luzern, 3. April 2014
-Im Namen des Fachhochschulrates
-Der Präsident: Anton Lauber
-Die Leiterin des Rechtsdienstes: Marija Bucher-Djordjevic
+G 2014 259
+
+# Änderungstabelle - nach Paragraf
+
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 03.04.2014 | 01.06.2014 | Erstfassung | G 2014 259 |
+| Art. 4 Abs. 6 | 29.11.2018 | 01.01.2019 | geändert | G 2018-099 |
+| Art. 9 | 29.11.2018 | 01.01.2019 | geändert | G 2018-099 |
+| Art. 13 | 29.11.2018 | 01.01.2019 | geändert | G 2018-099 |
+| Art. 15 | 29.11.2018 | 01.01.2019 | geändert | G 2018-099 |
+| Art. 18 Abs. 1 | 29.11.2018 | 01.01.2019 | aufgehoben | G 2018-099 |
+| Art. 18 Abs. 2 | 29.11.2018 | 01.01.2019 | geändert | G 2018-099 |
+| Art. 18 Abs. 3 | 29.11.2018 | 01.01.2019 | geändert | G 2018-099 |
+| Art. 18 Abs. 4 | 29.11.2018 | 01.01.2019 | aufgehoben | G 2018-099 |
+
+# Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 03.04.2014 | 01.06.2014 | Erlass | Erstfassung | G 2014 259 |
+| 29.11.2018 | 01.01.2019 | Art. 4 Abs. 6 | geändert | G 2018-099 |
+| 29.11.2018 | 01.01.2019 | Art. 9 | geändert | G 2018-099 |
+| 29.11.2018 | 01.01.2019 | Art. 13 | geändert | G 2018-099 |
+| 29.11.2018 | 01.01.2019 | Art. 15 | geändert | G 2018-099 |
+| 29.11.2018 | 01.01.2019 | Art. 18 Abs. 1 | aufgehoben | G 2018-099 |
+| 29.11.2018 | 01.01.2019 | Art. 18 Abs. 2 | geändert | G 2018-099 |
+| 29.11.2018 | 01.01.2019 | Art. 18 Abs. 3 | geändert | G 2018-099 |
+| 29.11.2018 | 01.01.2019 | Art. 18 Abs. 4 | aufgehoben | G 2018-099 |
+
+[^1]: SRL Nr. 520
