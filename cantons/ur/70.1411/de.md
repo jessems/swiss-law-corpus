@@ -1,200 +1,173 @@
 ---
 jurisdiction: "UR"
 number: "70.1411"
-title: "VERORDNUNG über das Reklamewesen"
+title: "Verordnung über das Reklamewesen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/89890/de"
+version: "2019-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/70.1411/versions/1062/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18125"
-format: "pdf"
+format: "lexwork"
 ---
 
 70.1411
-VERORDNUNG
-über das Reklamewesen1
-(vom 7. April 1976; Stand am 1. Januar 2007)
+
+Verordnung<br>über das Reklamewesen
+
+Vom 07.04.1976 (Stand 01.01.2019)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 702 des Schweizerischen Zivilgesetzbuches und Artikel
-131 des Einführungsgesetzes hiezu sowie Artikel 3 des Stempelgesetzes
-und Artikel 44 des Baugesetzes,
+
+gestützt auf Artikel 702 des Schweizerischen Zivilgesetzbuches (SR 210) und Artikel 81 des Planungs- und Baugesetzes (RB 40.1111) sowie auf Artikel 20 der Verordnung über den Strassenverkehr (RB 50.1311),
+
 beschliesst:
-A. Grundsatz
-Artikel 12
 
-Geltungsbereich
+# 1 Grundsatz
 
-1 Wer auf öffentlichem oder privatem Eigentum, sei es im Freien oder im In-
+###### Artikel 1 \* Geltungsbereich
 
-nern eines der Öffentlichkeit zugänglichen Gebäudes oder Lokales durch
-Schrift, Bild oder sonstige Einrichtungen Reklamen anbringen oder erstellen
-lassen will, die der Empfehlung eines Geschäftes, Anpreisung einer Ware,
-Ankündigung einer Dienstleistung oder der Werbung für Veranstaltungen
-dienen, bedarf hiefür einer Bewilligung.
-2 Reklamen mittels öffentlichen Vorträgen, Vorführungen und Ausstellungen
-unterliegen ebenfalls der Bewilligungspflicht.
-B. Bewilligungsverfahren und Reklameverbot
-Artikel 2
+<sup>1</sup> Wer auf öffentlichem oder privatem Eigentum, sei es im Freien oder im Innern eines der Öffentlichkeit zugänglichen Gebäudes oder Lokals, durch Schrift, Form, Ton, Bild, Licht oder sonstige Einrichtungen Reklamen anbringen oder erstellen lassen will, die der Empfehlung eines Geschäfts, Anpreisung einer Ware, Ankündigung einer Dienstleistung oder der Werbung für Veranstaltungen dienen, bedarf hiefür einer Bewilligung. \*
 
-Bewilligungsverfahren3
+<sup>2</sup> Reklamen mittels öffentlichen Vorträgen, Vorführungen und Ausstellungen unterliegen ebenfalls der Bewilligungspflicht.
 
-1 Wer bewilligungspflichtige Reklamen anbringen, aufstellen oder sonst vor-
+# 2 Bewilligungsverfahren und Reklameverbot
 
-zeigen lassen will, hat bei der zuständigen Gemeinde, in der die Aufstellung
-erfolgt, eine Bewilligung einzuholen. Der Gesuchsteller oder die Gesuchstellerin hat den Inhalt, die Art und Grösse der Reklame bekannt zu geben. Fer-
+###### Artikel 2 \*
 
-___________
-1
+<sup>1</sup> Wer bewilligungspflichtige Reklamen anbringen, ändern, ersetzen, aufstellen oder sonst vorzeigen lassen will, hat bei der zuständigen Behörde eine Bewilligung einzuholen. Der Gesuchsteller hat den Inhalt, die Art und Grösse der Reklame bekannt zu geben. Ferner ist mitzuteilen, in welcher Zahl, für welche Dauer und an welchem Ort bzw. welcher Stelle sie angebracht werden soll.
 
-Gemäss LRB vom 8. Juni 2005 hat das Landratsbüro beschlossen, diesen Erlass durchgehend geschlechtsneutral zu formulieren.
-2
-Fassung gemäss LRB vom 8. Juni 2005, in Kraft gesetzt auf den 1. Januar 2006
-(AB vom 17. Juni 2005).
-3
-Fassung gemäss LRB vom 8. Juni 2005, in Kraft gesetzt auf den 1. Januar 2006
-(AB vom 17. Juni 2005).
+<sup>2</sup> Gesuche um Anbringung von ständigen Reklamen bedürfen der Bewilligung der Gemeinde. Gesuche um Anbringung von temporären Reklamen an öffentlichen Strassen bedürfen der Bewilligung der zuständigen Direktion[^1]. Alle übrigen temporären Reklamen sind ebenfalls durch die Gemeinde zu bewilligen.
 
-1
+<sup>3</sup> Bewilligungen sind grundsätzlich auf zehn Jahre zu befristen.
 
-70.1411
-ner ist mitzuteilen, in welcher Zahl, auf welche Dauer und an welchem Ort
-bzw. welcher Stelle sie angebracht werden soll.4
-2 Gesuche um Anbringung von Reklamen an Kantonsstrassen bedürfen der
-Zustimmung der zuständigen Direktion,5 die von der Gemeinde einzuholen
-ist.
-3 Die Gemeinde ist befugt, vor ihrem Entscheid weitere Vernehmlassungen
-einzuholen.
-Artikel 3
+<sup>4</sup> Die zuständige Direktion[^2] prüft, bewilligt oder lehnt das Gesuch ab unter der Voraussetzung der Zustimmung der Standortgemeinde, des Strassenhoheitsträgers und der Kantonspolizei.
 
-Reklameverbot
+<sup>5</sup> Die zuständige Behörde ist befugt, vor ihrem Entscheid weitere Vernehmlassungen einzuholen.
 
-1 Verboten ist:
+###### Artikel 3 Reklameverbot
 
-a) Das Anbringen von Reklamen, die gegen die öffentliche Ordnung, den
-Anstand oder die gute Sitte verstossen oder die das Ortschafts- und
-Landschaftsbild verunstalten.
-b) Das Anbringen von Reklamen an Kirchen, Kapellen, Friedhofmauern,
-Denkmälern, geweihten oder historischen Stätten, an kantonalen oder
-kommunalen Gebäuden, Strassenmauern und Bäumen auf öffentlichem
-Grund, sofern diese nicht als öffentliche Anschlagestellen nach Artikel 10
-bezeichnet werden.
-2 Verbotene Reklamen sind von der zuständigen Gemeindebehörde von
-allem Anfang an zurückzuweisen. Ihre Beseitigung kann sie aber auch jederzeit nachher anordnen, oder – nachdem sie den Betroffenen oder die
-Betroffene gemahnt hat – auf dessen Kosten durch Dritte durchführen
-lassen.
+<sup>1</sup> Verboten ist:
 
-___________
-4
+- a) Das Anbringen von Reklamen, die gegen die öffentliche Ordnung, den Anstand oder die gute Sitte verstossen oder die das Ortschafts- und Landschaftsbild verunstalten
+- b) Das Anbringen von Reklamen an Kirchen, Kapellen, Friedhofmauern, Denkmälern, geweihten oder historischen Stätten, an kantonalen oder kommunalen Gebäuden, Strassenmauern und Bäumen auf öffentlichem Grund, sofern diese nicht als öffentliche Anschlagestellen nach Artikel 10 bezeichnet werden
+- c) \* Das Anbringen von Reklamen, wenn sie die Verkehrssicherheit beeinträchtigen, mit Signalen und Markierungen verwechselt werden oder durch ihre Ausgestaltung deren Wirkung herabsetzen könnten
 
-Fassung gemäss LRB vom 8. Juni 2005, in Kraft gesetzt auf den 1. Januar 2006
-(AB vom 17. Juni 2005).
-5
-Baudirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
+<sup>2</sup> Verbotene Reklamen sind von der zuständigen Behörde von allem Anfang an zurückweisen. Ihre Beseitigung kann sie aber auch jederzeit nachher anordnen, oder – nachdem sie den Betroffenen gemahnt hat – auf dessen Kosten durch Dritte durchführen lassen. \*
 
-2
+<sup>3</sup> Verbotene Reklamen sind von der zuständigen Gemeindebehörde von allem Anfang an zurückzuweisen. Ihre Beseitigung kann sie aber auch jederzeit nachher anordnen, oder – nachdem sie den Betroffenen oder die Betroffene gemahnt hat – auf dessen Kosten durch Dritte durchführen lassen.
 
-70.1411
-C. Besteuerungsgrundsätze
-Artikel 4 bis 96
-D. Öffentliches Anschlagen
-Artikel 10
+# 3 Besteuerungsgrundsätze
 
-Anschlagstellen
+###### Artikel 4–9 \* …
 
-1 Die Gemeinden sind gehalten, die für den Anschlag bestimmten besonde-
+# 4 Öffentliches Anschlagen
 
-ren Stellen zu bezeichnen.
+###### Artikel 10 \*
 
-2 Die für die Benützung der öffentlichen Anschlagstellen zu entrichtenden
+<sup>1</sup> Die Gemeinden sind gehalten, die für den Anschlag bestimmten besonderen Stellen zu bezeichnen.
 
-Gebühren werden vom Gemeinderat festgesetzt.
-Gemeinderat kann das Entfernen von Werbeeinrichtungen, welche
-zwecklos geworden sind, verlangen.7
+<sup>2</sup> Für die Benützung der öffentlichen Anschlagstellen können die Gemeinden Gebühren festsetzen.
 
-3 Der
+<sup>3</sup> Die Gemeinden können das Entfernen von Werbeeinrichtungen, die zwecklos geworden sind, verlangen.
 
-E. Kontrolle
-Artikel 11
+# 5 Kontrolle
 
-Registratur und Kontrolle
+###### Artikel 11 \*
 
-1 Über die bewilligten Dauerreklamen haben die Gemeinden ein Register zu
+<sup>1</sup> Über die bewilligten Dauerreklamen haben die Gemeinden ein Register zu führen.
 
-führen.
+<sup>2</sup> Die für die Bewilligung zuständige Behörde hat über die angebrachten Reklamen Kontrollen durchzuführen.
 
-2 Die Gemeinden haben über die angebrachten Reklamen Kontrollen durch-
+# 6 Vollzug und Verwaltungsstrafen
 
-zuführen.
+###### Artikel 11a \* Wiederherstellung des rechtmässigen Zustands
 
-F. Verwaltungsstrafen
-Artikel 12
+<sup>1</sup> Wer gegen die Verordnung und die darauf gestützten Erlasse, Anordnungen und Verfügungen zuwiderhandelt, hat auf seine Kosten den rechtwidrigen Zustand zu beseitigen.
 
-Straftatbestände
+<sup>2</sup> Die für die Bewilligung zuständige Behörde hat nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege für die Wiederherstellung des rechtmässigen Zustands zu sorgen.
 
-1 Wer gegen diese Verordnung und die darauf gestützten Erlasse, Anord-
+<sup>3</sup> Aus Sicherheitsgründen kann die für die Bewilligung zuständigen Behörde beim Gesuchsteller eine sofortige Entfernung verlangen.
 
-nungen und Verfügungen zuwiderhandelt, namentlich wer ohne Bewilligung
-eine bewilligungspflichtige Reklame aufstellt, wird mit Busse von Fr. 50.– bis
-Fr. 500.– bestraft.8
-2 Wer in gesetzwidriger Weise eine unter diese Verordnung fallende Reklame abreisst, beschädigt oder verunreinigt, wird mit Busse bis Fr. 100.– bestraft.
+###### Artikel 12 \*
 
-___________
-6
+<sup>1</sup> Wer gegen diese Verordnung und die darauf gestützten Erlasse, Anordnungen und Verfügungen zuwiderhandelt, namentlich wer ohne Bewilligung eine bewilligungspflichtige Reklame aufstellt oder anbringt, wird mit Busse bis von 50 Franken bis 500 Franken bestraft.
 
-Aufgehoben durch LRB vom 8. Juni 2005, in Kraft gesetzt auf den 1. Januar 2006
-(AB vom 17. Juni 2005).
-7
-Eingefügt durch LRB vom 13. Dezember 1978.
-8
-Fassung gemäss LRB vom 8. Juni 2005, in Kraft gesetzt auf den 1. Januar 2006 (AB
-vom 17. Juni 2005).
+<sup>2</sup> Wer in gesetzwidriger Weise eine unter diese Verordnung fallende Reklame abreisst, beschädigt oder verunreinigt, wird mit Busse bis 300 Franken bestraft.
 
-3
+###### Artikel 13 Zuständigkeiten
 
-70.1411
-Artikel 13
+<sup>1</sup> Über Bussen nach Artikel 12 entscheidet in erster Instanz die zuständige Behörde. \*
 
-Zuständigkeiten
+<sup>2</sup> Der Weiterzug an das Gericht bleibt in jedem Falle gewährleistet.
 
-1 Über Bussen nach Artikel 12 entscheidet in erster Instanz die zuständige
+# 7 Rechtsmittel
 
-Gemeindebehörde.
+###### Artikel 14 \* Rechtsmittel
 
-2 Der Weiterzug an das Gericht bleibt in jedem Falle gewährleistet.
+<sup>1</sup> Das Rechtsmittelverfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege (RB 2.2345).
 
-G. Rechtsmittel
-Artikel 149
+# 8 Übergangs- und Schlussbestimmungen
 
-Rechtsmittel
+###### Artikel 15 \* Bewilligung nach bisherigem Recht
 
-Das Rechtsmittelverfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege10.
-H. Übergangs- und Schlussbestimmungen
-Artikel 1511
-Artikel 16
+<sup>1</sup> Für ständige Reklamen, die vor Inkrafttreten dieser Verordnung bewilligt worden sind und für die keine anderslautende Regelung besteht, gilt die Bewilligung für eine Dauer von zehn Jahren ab Inkrafttreten dieser Verordnung.
 
-Schlussbestimmungen
+<sup>2</sup> Für die Änderung oder das Ersetzen einer ständigen Reklame gilt Artikel 2 der Verordnung.
 
-1 Diese Verordnung tritt unter Vorbehalt des Referendums auf den 1. Januar
+###### Artikel 16 Schlussbestimmungen
 
-1977 in Kraft.
+<sup>1</sup> Diese Verordnung tritt unter Vorbehalt des Referendums auf den 1. Januar 1977 in Kraft.
 
-2 Die Verordnung vom 5. April 1934 betreffend Besteuerung und Verbot von
+<sup>2</sup> Die Verordnung vom 5. April 1934 betreffend Besteuerung und Verbot von Reklamen tritt auf den gleichen Zeitpunkt ausser Kraft.
 
-Reklamen tritt auf den gleichen Zeitpunkt ausser Kraft.
+AB 20.05.1976
 
-Im Namen des Landrates des Kantons Uri
-Der Präsident: Heinrich Zurgilgen
-Der Kanzleidirektor: Dr. Hans Muheim
+# Änderungstabelle - Nach Beschluss
 
-___________
-9
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 07.04.1976 | 01.01.1977 | Erlass | Erstfassung | AB 20.05.1976 |
+| 23.03.1994 | 01.06.1995 | Artikel 14 | totalrevidiert | AB 08.04.1994 |
+| 08.06.2005 | 01.01.2006 | Artikel 1 | totalrevidiert | AB 17.06.2005 |
+| 08.06.2005 | 01.01.2006 | Artikel 4 | aufgehoben | AB 17.06.2005 |
+| 08.06.2005 | 01.01.2006 | Artikel 5 | aufgehoben | AB 17.06.2005 |
+| 08.06.2005 | 01.01.2006 | Artikel 6 | aufgehoben | AB 17.06.2005 |
+| 08.06.2005 | 01.01.2006 | Artikel 7 | aufgehoben | AB 17.06.2005 |
+| 08.06.2005 | 01.01.2006 | Artikel 8 | aufgehoben | AB 17.06.2005 |
+| 08.06.2005 | 01.01.2006 | Artikel 9 | aufgehoben | AB 17.06.2005 |
+| 21.03.2018 | 01.01.2019 | Artikel 1 Abs. 1 | geändert | AB 29.03.2018 |
+| 21.03.2018 | 01.01.2019 | Artikel 2 | totalrevidiert | AB 29.03.2018 |
+| 21.03.2018 | 01.01.2019 | Artikel 3 Abs. 1, c) | eingefügt | AB 29.03.2018 |
+| 21.03.2018 | 01.01.2019 | Artikel 3 Abs. 2 | eingefügt | AB 29.03.2018 |
+| 21.03.2018 | 01.01.2019 | Artikel 10 | totalrevidiert | AB 29.03.2018 |
+| 21.03.2018 | 01.01.2019 | Artikel 11 | totalrevidiert | AB 29.03.2018 |
+| 21.03.2018 | 01.01.2019 | Artikel 11a | eingefügt | AB 29.03.2018 |
+| 21.03.2018 | 01.01.2019 | Artikel 12 | totalrevidiert | AB 29.03.2018 |
+| 21.03.2018 | 01.01.2019 | Artikel 13 Abs. 1 | geändert | AB 29.03.2018 |
+| 21.03.2018 | 01.01.2019 | Artikel 15 | totalrevidiert | AB 29.03.2018 |
 
-Fassung gemäss LRB vom 23. März 1994, in Kraft gesetzt auf den 1. Juni 1995 (AB vom
-8. April 1994).
-10
-RB 2.2345
-11
-Aufgehoben durch LRB vom 8. Juni 2005, in Kraft gesetzt auf den 1. Januar 2006 (AB
-vom 17. Juni 2005).
+# Änderungstabelle - Nach Artikel
 
-4
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 07.04.1976 | 01.01.1977 | Erstfassung | AB 20.05.1976 |
+| Artikel 1 | 08.06.2005 | 01.01.2006 | totalrevidiert | AB 17.06.2005 |
+| Artikel 1 Abs. 1 | 21.03.2018 | 01.01.2019 | geändert | AB 29.03.2018 |
+| Artikel 2 | 21.03.2018 | 01.01.2019 | totalrevidiert | AB 29.03.2018 |
+| Artikel 3 Abs. 1, c) | 21.03.2018 | 01.01.2019 | eingefügt | AB 29.03.2018 |
+| Artikel 3 Abs. 2 | 21.03.2018 | 01.01.2019 | eingefügt | AB 29.03.2018 |
+| Artikel 4 | 08.06.2005 | 01.01.2006 | aufgehoben | AB 17.06.2005 |
+| Artikel 5 | 08.06.2005 | 01.01.2006 | aufgehoben | AB 17.06.2005 |
+| Artikel 6 | 08.06.2005 | 01.01.2006 | aufgehoben | AB 17.06.2005 |
+| Artikel 7 | 08.06.2005 | 01.01.2006 | aufgehoben | AB 17.06.2005 |
+| Artikel 8 | 08.06.2005 | 01.01.2006 | aufgehoben | AB 17.06.2005 |
+| Artikel 9 | 08.06.2005 | 01.01.2006 | aufgehoben | AB 17.06.2005 |
+| Artikel 10 | 21.03.2018 | 01.01.2019 | totalrevidiert | AB 29.03.2018 |
+| Artikel 11 | 21.03.2018 | 01.01.2019 | totalrevidiert | AB 29.03.2018 |
+| Artikel 11a | 21.03.2018 | 01.01.2019 | eingefügt | AB 29.03.2018 |
+| Artikel 12 | 21.03.2018 | 01.01.2019 | totalrevidiert | AB 29.03.2018 |
+| Artikel 13 Abs. 1 | 21.03.2018 | 01.01.2019 | geändert | AB 29.03.2018 |
+| Artikel 14 | 23.03.1994 | 01.06.1995 | totalrevidiert | AB 08.04.1994 |
+| Artikel 15 | 21.03.2018 | 01.01.2019 | totalrevidiert | AB 29.03.2018 |
+
+[^1]: Baudirektion; siehe Organisationsreglement (RB 2.3322).
+[^2]: Baudirektion; siehe Organisationsreglement (RB 2.3322).
