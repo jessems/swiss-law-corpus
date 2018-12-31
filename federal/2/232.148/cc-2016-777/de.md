@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/777"
 title: "Verordnung des IGE vom 14. Juni 2016 über Gebühren (GebV-IGE)"
 short: "GebV-IGE"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/777/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-777-20170101-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/777/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-777-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des IGE
 232.148
 
 (GebV-IGE)
-vom 14. Juni 2016 (Stand am 1. Januar 2017)
+vom 14. Juni 2016 (Stand am 1. Januar 2019)
 Vom Bundesrat genehmigt am 2. Dezember 2016
 
 Das Eidgenössische Institut für Geistiges Eigentum (IGE),
@@ -201,8 +201,8 @@ Diese Verordnung tritt am 1. Januar 2017 in Kraft.
 
 Gewerblicher Rechtsschutz
 
-Anhang
-(Art. 3 Abs. 1 und 2 sowie Art. 6 Abs. 1)
+Anhang10
+(Art. 3 Abs. 1 und 2 sowie 6 Abs. 1)
 
 Gebührenansätze
 1. Gebühren für Marken und geografische Angaben
@@ -217,8 +217,8 @@ Fr.
 Art. 28 Abs. 3
 Art. 18 Abs. 1
 
-MSchG10 Hinterlegungsgebühr
-MSchV11
+MSchG11 Hinterlegungsgebühr
+MSchV12
 
 1000
 
@@ -303,7 +303,7 @@ Art. 45 Abs. 2
 Art. 8 Abs. 7
 
 MSchG
-MMP12
+MMP13
 
 Individuelle Gebühr für die Benennung
 der Schweiz
@@ -330,7 +330,7 @@ Gebühren im Zusammenhang mit dem
 Art. 14
 GUB/
 Register für geografische Angaben:
-GGA-VO13
+GGA-VO14
 – Eintragungsgebühr
 – Einsprachegebühr
 – Gebühr für die Änderung
@@ -340,19 +340,22 @@ des Pflichtenhefts
 11
 12
 13
+14
 
 4
-
-SR 232.11
-SR 232.111
-SR 0.232.112.4
-SR 232.112.2
 
 1800
 
 1900 4000.–
 1930 2000.–
 1960 800.–
+
+Bereinigt gemäss Ziff. I der V des IGE vom 13. Juni 2018, vom BR genehmigt am
+21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3569).
+SR 232.11
+SR 232.111
+SR 0.232.112.4
+SR 232.112.2
 
 232.148
 
@@ -365,7 +368,7 @@ Beschreibung der Gebühr
 
 Art. 17 Abs. 1
 
-DesV14
+DesV15
 
 Eintragungsgebühr
 
@@ -373,7 +376,7 @@ Art. 19 Abs. 2
 Art. 17 Abs. 2
 Bst. a
 
-DesG15
+DesG16
 DesV
 
 – Grundgebühr für die erste Schutzperiode (1.–5. Jahr)
@@ -454,8 +457,8 @@ Weiterbehandlungsgebühr
 
 100.–
 
-14
 15
+16
 
 SR 232.121
 SR 232.12
@@ -481,8 +484,8 @@ Art. 49 Abs. 1
 Art. 118 Abs. 1 Bst. a
 Art. 124 Abs. 1 Bst. c
 
-PatG16 Anmeldegebühr
-PatV17
+PatG17 Anmeldegebühr
+PatV18
 PatV
 PatV
 PatV
@@ -614,8 +617,8 @@ Jahresgebühr
 
 550.–
 
-16
 17
+18
 
 6
 
@@ -724,7 +727,9 @@ PatV
 100.–
 
 Art. 140h Abs. 1
+Art. 140z
 
+PatG
 PatG
 
 Anmeldegebühr für ergänzende
@@ -734,14 +739,27 @@ Schutzzertifikate
 
 2500.–
 
-Art. 140h Abs. 1
-Art. 127l
-
-Art. 127l Abs. 3
+Art. 140q
+Art. 127b Abs. 3
 
 PatG
 PatV
 
+Anmeldegebühr für die Verlängerung der Schutzdauer ergänzender
+Schutzzertifikate
+
+2905
+
+1500.–
+
+Art. 140h Abs. 1
+Art. 140z
+Art. 140q
+Art. 127l
+
+PatG
+PatG
+PatG
 PatV
 
 Jahresgebühren für ergänzende
@@ -751,14 +769,69 @@ Schutzzertifikate
 – für das 3. Jahr
 – für das 4. Jahr
 – für das 5. Jahr
+– für das 6. Jahr
 
 2910
 
-– Zuschlag
+Art. 127l Abs. 5
+
+PatV
+
+Zuschlag
 
 2950
 
 50.–
+
+Art. 140r Abs. 2
+Art. 127n Abs. 3
+
+PatG
+PatV
+
+Antrag auf Widerruf der Verlängerung der Schutzdauer ergänzender
+Schutzzertifikate
+
+2960
+
+800.–
+
+Art. 140w
+Art. 127v Abs. 2
+
+PatG
+PatV
+
+Gebühr für pädiatrische ergänzende
+Schutzzertifikate
+
+2970
+
+3000.–
+
+950.–
+1000.–
+1050.–
+1100.–
+1150.–
+1200.–
+
+7
+
+232.148
+
+Gewerblicher Rechtsschutz
+
+4. Gebühren nach dem Patentanwaltsgesetz
+Artikel
+
+Art. 12 Abs. 1
+Art. 19 Abs. 1
+
+Beschreibung der Gebühr
+
+PAG19
+PAG
 
 Code
 
@@ -768,33 +841,6 @@ Gebühr für die Eintragung in das Patent- 5000
 anwaltsregister
 
 200.–
-
-950.–
-1000.–
-1050.–
-1100.–
-1150.–
-
-4. Gebühren nach dem Patentanwaltsgesetz
-Artikel
-
-Art. 12 Abs. 1
-Art. 19 Abs. 1
-
-18
-
-Beschreibung der Gebühr
-
-PAG18
-PAG
-
-SR 935.62
-
-7
-
-232.148
-
-Gewerblicher Rechtsschutz
 
 5. Gebühren im Bereich Urheberrecht
 Artikel
@@ -840,7 +886,7 @@ Artikel
 
 Art. 14 Abs. 2
 
-ToG19
+ToG20
 
 7. Verschiedene Kanzleigebühren
 Beschreibung der Gebühr
@@ -872,7 +918,9 @@ bis zu 50 %
 der geschuldeten Gebühr
 
 19
+20
 
 8
 
+SR 935.62
 SR 231.2

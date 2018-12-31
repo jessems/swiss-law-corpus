@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/777"
 title: "Ordinanza dell'IPI del 14 giugno 2016 sulle tasse (OTa-IPI)"
 short: "OTa-IPI"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/777/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-777-20170101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/777/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-777-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle tasse
 232.148
 
 (OTa-IPI)
-del 14 giugno 2016 (Stato 1° gennaio 2017)
+del 14 giugno 2016 (Stato 1° gennaio 2019)
 Approvata dal Consiglio federale il 2 dicembre 2016
 
 L’Istituto Federale della Proprietà Intellettuale (IPI),
@@ -208,8 +208,8 @@ La presente ordinanza entra in vigore il 1° gennaio 2017.
 
 Proprietà industriale
 
-Allegato
-(art. 3 cpv. 1 e 2, nonché art. 6 cpv. 1)
+Allegato10
+(art. 3 cpv. 1 e 2 e 6 cpv. 1)
 
 Tariffe delle tasse
 1. Tasse riscosse in materia di marchi e indicazioni geografiche
@@ -224,8 +224,8 @@ Fr.
 Art. 28 cpv. 3
 Art. 18 cpv. 1
 
-LPM10
-OPM11
+LPM11
+OPM12
 
 Tassa di deposito
 
@@ -316,7 +316,7 @@ Art. 45 cpv. 2
 Art. 8 cpv. 7
 
 LPM
-PM12
+PM13
 
 Tassa individuale per la designazione
 della Svizzera
@@ -343,7 +343,7 @@ Tassa di cancellazione
 Art. 50a cpv. 3 LPM
 Art. 14
 O-DOP/
-IGP13
+IGP14
 
 Tasse riscosse in relazione al registro
 delle indicazioni geografiche:
@@ -356,17 +356,20 @@ degli obblighi
 11
 12
 13
+14
 
 4
-
-RS 232.11
-RS 232.111
-RS 0.232.112.4
-RS 232.112.2
 
 1900 4000.–
 1930 2000.–
 1960 800.–
+
+Aggiornato dal n. I dell’O dell’IPI del 13 giu. 2018, approvata dal CF il 21 set. 2018 ed in
+vigore dal 1° gen. 2019 (RU 2018 3569).
+RS 232.11
+RS 232.111
+RS 0.232.112.4
+RS 232.112.2
 
 232.148
 
@@ -379,7 +382,7 @@ Descrizione
 
 Art. 17 cpv. 1
 
-ODes14
+ODes15
 
 Tassa di registrazione
 
@@ -387,7 +390,7 @@ Art. 19 cpv. 2
 Art. 17 cpv. 2
 lett. a
 
-LDes15
+LDes16
 ODes
 
 – Tassa di base per il primo periodo
@@ -477,8 +480,8 @@ della procedura
 
 100.–
 
-14
 15
+16
 
 RS 232.121
 RS 232.12
@@ -504,8 +507,8 @@ Art. 49 cpv. 1
 Art. 118 cpv. 1 lett. a
 Art. 124 cpv. 1 lett. c
 
-LBI16 Tassa di deposito
-OBI17
+LBI17 Tassa di deposito
+OBI18
 OBI
 OBI
 OBI
@@ -546,10 +549,8 @@ Tassa di ricerca
 
 500.–
 
-Art. 17a cpv. 1 lett. c
+Art. 17a cpv. 1 lett. c OBI
 Art. 61a
-
-OBI
 OBI
 
 Tassa di esame
@@ -653,8 +654,8 @@ dal deposito
 
 550.–
 
-16
 17
+18
 
 6
 
@@ -674,27 +675,18 @@ Codice
 Fr.
 
 – per il 14° anno a contare
-dal deposito
-– per il 15° anno a contare
-dal deposito
-– per il 16° anno a contare
-dal deposito
-– per il 17° anno a contare
-dal deposito
-– per il 18° anno a contare
-dal deposito
-– per il 19° anno a contare
-dal deposito
-– per il 20° anno a contare
-dal deposito
 
 2440
 
 600.–
 
+– per il 15° anno a contare
+
 2450
 
 650.–
+
+–
 
 2460
 
@@ -716,6 +708,25 @@ dal deposito
 
 900.–
 
+dal deposito
+
+–
+–
+–
+–
+
+dal deposito
+per il 16° anno a contare
+dal deposito
+per il 17° anno a contare
+dal deposito
+per il 18° anno a contare
+dal deposito
+per il 19° anno a contare
+dal deposito
+per il 20° anno a contare
+dal deposito
+
 Art. 18 cpv. 3
 
 OBI
@@ -730,8 +741,8 @@ Art. 46a cpv. 2
 
 LBI
 
-Tassa di proseguimento
-della procedura
+Tassa di proseguimento della
+procedura
 
 2600
 
@@ -771,53 +782,109 @@ Tassa di trasmissione
 100.–
 
 Art. 140h cpv. 1
+Art. 140z
 
+LBI
 LBI
 
 Tassa di deposito per certificati
-di protezione complementari
+protettivi complementari
 
-2900 2500.–
-
-Art. 140h cpv. 1
-Art. 127l
+Art. 140q
+Art. 127b cpv. 3
 
 LBI
 OBI
 
-Tasse annuali per certificati
-di protezione complementari
+Tassa per la richiesta di proroga
+della durata di protezione di certificati protettivi complementari
+
+2905 1500.–
+
+Art. 140h cpv. 1
+Art. 140z
+Art. 140q
+Art. 127l
+
+LBI
+LBI
+LBI
+OBI
+
+Tasse annuali per certificati protettivi complementari
 – per il 1° anno
 – per il 2° anno
 – per il 3° anno
 – per il 4° anno
 – per il 5° anno
+– per il 6° anno
 
 2910
 
-– soprattassa
+Art. 127l cpv. 5
+
+OBI
+
+Soprattassa
 
 2950
 
-Art. 127l cpv. 3
-
-OBI
+2900 2500.–
 
 950.–
 1000.–
 1050.–
 1100.–
 1150.–
+1200.–
 50.–
+
+7
+
+232.148
+
+Proprietà industriale
+
+Articolo
+
+Descrizione
+
+Codice
+
+Fr.
+
+800.–
+
+Art. 140r cpv. 2
+Art. 127n cpv. 3
+
+LBI
+OBI
+
+Richiesta di revoca della proroga
+della durata di protezione di certificati protettivi complementari
+
+2960
+
+Art. 140w
+Art. 127v cpv. 2
+
+LBI
+OBI
+
+Tassa per certificati protettivi
+complementari per medicinali
+pediatrici
+
+2970 3000.–
 
 4. Tasse riscosse in virtù della legge sui consulenti in brevetti
 Articolo
 
 Art. 12 cpv. 1
 Art. 19 cpv. 1
-18
 
-LCB18
+LCB19
 LCB
 
 Descrizione
@@ -832,23 +899,6 @@ dei consulenti in brevetti
 5000
 
 200.–
-
-RS 935.62
-
-7
-
-232.148
-
-Proprietà industriale
-
-5. Tasse riscosse in materia di diritto d’autore
-Articolo
-
-Art. 13 cpv. 1
-
-Descrizione
-
-LIPI
 
 Codice
 
@@ -875,6 +925,15 @@ d’iscrizione
 
 450.–
 
+5. Tasse riscosse in materia di diritto d’autore
+Articolo
+
+Art. 13 cpv. 1
+
+Descrizione
+
+LIPI
+
 Tasse per decisioni prese in relazione
 alla sorveglianza sulle società
 di gestione
@@ -887,7 +946,19 @@ Articolo
 
 Art. 14 cpv. 2
 
-LTo19
+19
+20
+
+8
+
+RS 935.62
+RS 231.2
+
+LTo20
+
+232.148
+
+Tasse. O dell’IPI
 
 7. Tasse diverse di cancelleria
 Descrizione
@@ -917,8 +988,10 @@ capoverso 2, secondo il tempo impiegato
 iniziato
 Soprattassa per richieste urgenti
 
-19
+9
 
-8
+232.148
 
-RS 231.2
+10
+
+Proprietà industriale
