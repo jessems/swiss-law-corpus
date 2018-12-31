@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "881"
 title: "Gesetz über die Ergänzungsleistungen zur AHV/IV"
 lang: "de"
-version: "2017-03-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/881/versions/2993/show_as_json"
+version: "2019-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/881/versions/3338/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11001"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Ergänzungsleistungen zur AHV/IV
 
-vom 10.09.2007 (Stand 01.03.2017)
+vom 10.09.2007 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -47,7 +47,7 @@ beschliesst:
 
 ###### § 6 Vergütung von Krankheits- und Behinderungskosten
 
-<sup>1</sup> Krankheits- und Behinderungskosten für Leistungen im Sinn von Artikel 14 Absatz 1 ELG werden übernommen, wenn die Leistungen wirtschaftlich und zweckmässig sind und die Kosten nicht von Versicherungen oder Dritten übernommen wurden. Die Ausgleichskasse Luzern kann die Wirtschaftlichkeit und die Zweckmässigkeit abklären lassen.
+<sup>1</sup> Krankheits- und Behinderungskosten für Leistungen im Sinn von Artikel 14 Absatz 1 ELG werden übernommen, wenn die Leistungen wirtschaftlich und zweckmässig sind und die Kosten nicht von Versicherungen oder Dritten übernommen wurden. Das Sozialversicherungszentrum des Kantons Luzern kann die Wirtschaftlichkeit und die Zweckmässigkeit abklären lassen. \*
 
 <sup>2</sup> Der Regierungsrat regelt die Einzelheiten in einer Verordnung. Insbesondere bezeichnet er die Krankheits- und Behinderungskosten, die zu vergüten sind.
 
@@ -55,17 +55,17 @@ beschliesst:
 
 ###### § 7 Organisation
 
-<sup>1</sup> Die Durchführung dieses Gesetzes wird der Ausgleichskasse Luzern übertragen. Der Kanton vergütet ihr die daraus entstehenden Verwaltungskosten. Die Gemeinden tragen 50 Prozent dieser Kosten. Für die Ermittlung des Anteils der einzelnen Gemeinden gilt § 12 Absatz 3 sinngemäss. \*
+<sup>1</sup> Die Durchführung dieses Gesetzes wird dem Sozialversicherungszentrum übertragen. Der Kanton vergütet ihm die daraus entstehenden Verwaltungskosten. Die Gemeinden tragen 50 Prozent dieser Kosten. Für die Ermittlung des Anteils der einzelnen Gemeinden gilt § 12 Absatz 3 sinngemäss. \*
 
-<sup>2</sup> Die AHV-Zweigstellen nehmen die ihnen von der Ausgleichskasse übertragenen Aufgaben aus diesem Gesetz wahr. Die damit verbundenen Verwaltungskosten trägt die Gemeinde.
+<sup>2</sup> Die AHV-Zweigstellen nehmen die ihnen vom Sozialversicherungszentrum übertragenen Aufgaben aus diesem Gesetz wahr. Die damit verbundenen Verwaltungskosten trägt die Gemeinde. \*
 
 ###### § 8 Information
 
-<sup>1</sup> Die Ausgleichskasse informiert mögliche anspruchsberechtigte Personen in angemessener Weise über die Ergänzungsleistungen. Kantonale und kommunale Amtsstellen, Sozialdienste, Beratungsstellen und Heime stellen die dazu erforderlichen Daten auf Anfrage kostenlos zur Verfügung.
+<sup>1</sup> Das Sozialversicherungszentrum informiert mögliche anspruchsberechtigte Personen in angemessener Weise über die Ergänzungsleistungen. Kantonale und kommunale Amtsstellen, Sozialdienste, Beratungsstellen und Heime stellen die dazu erforderlichen Daten auf Anfrage kostenlos zur Verfügung. \*
 
 ###### § 9 Anmeldung
 
-<sup>1</sup> Ergänzungsleistungen sind mit einem Anmeldeformular in der Regel bei der AHV-Zweigstelle des Wohnsitzes oder bei der Ausgleichskasse geltend zu machen.
+<sup>1</sup> Ergänzungsleistungen sind mit einem Anmeldeformular in der Regel bei der AHV-Zweigstelle des Wohnsitzes oder beim Sozialversicherungszentrum geltend zu machen. \*
 
 ###### § 10 Verfahren
 
@@ -83,7 +83,7 @@ beschliesst:
 
 <sup>2</sup> Vom Aufwand, der nach Abzug des Bundesbeitrags verbleibt, tragen der Kanton 30 Prozent und die Gesamtheit der Gemeinden 70 Prozent. Vom 1. Januar 2018 bis zum 31. Dezember 2019 trägt die Gesamtheit der Gemeinden 100 Prozent des verbleibenden Aufwands für Ergänzungsleistungen zu einer AHV-Rente. \*
 
-<sup>3</sup> Der Anteil der einzelnen Gemeinden am Aufwand berechnet sich nach Massgabe der ständigen Wohnbevölkerung.
+<sup>3</sup> Der Anteil der einzelnen Gemeinden am Aufwand berechnet sich nach Massgabe der ständigen Wohnbevölkerung des Vorjahres gemäss den Erhebungen der Lustat Statistik Luzern. \*
 
 # 4 Schlussbestimmungen
 
@@ -108,8 +108,14 @@ K 2007 2497 | G 2007 372
 | Erlass | 10.09.2007 | 01.01.2008 | Erstfassung | K 2007 2497 \| G 2007 372 |
 | § 3 Abs. 2 | 13.09.2010 | 01.01.2011 | geändert | G 2010 276 |
 | § 5 Abs. 1 | 01.12.2014 | 01.01.2016 | geändert | G 2015 70 |
+| § 6 Abs. 1 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
 | § 7 Abs. 1 | 11.03.2013 | 01.01.2014 | geändert | G 2013 231 |
+| § 7 Abs. 1 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
+| § 7 Abs. 2 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
+| § 8 Abs. 1 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
+| § 9 Abs. 1 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
 | § 12 Abs. 2 | 12.12.2016 | 01.03.2017 | geändert | G 2017-034 |
+| § 12 Abs. 3 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -120,6 +126,12 @@ K 2007 2497 | G 2007 372
 | 11.03.2013 | 01.01.2014 | § 7 Abs. 1 | geändert | G 2013 231 |
 | 01.12.2014 | 01.01.2016 | § 5 Abs. 1 | geändert | G 2015 70 |
 | 12.12.2016 | 01.03.2017 | § 12 Abs. 2 | geändert | G 2017-034 |
+| 10.09.2018 | 01.01.2019 | § 6 Abs. 1 | geändert | G 2018-066 |
+| 10.09.2018 | 01.01.2019 | § 7 Abs. 1 | geändert | G 2018-066 |
+| 10.09.2018 | 01.01.2019 | § 7 Abs. 2 | geändert | G 2018-066 |
+| 10.09.2018 | 01.01.2019 | § 8 Abs. 1 | geändert | G 2018-066 |
+| 10.09.2018 | 01.01.2019 | § 9 Abs. 1 | geändert | G 2018-066 |
+| 10.09.2018 | 01.01.2019 | § 12 Abs. 3 | geändert | G 2018-066 |
 
 [^1]: GR 2007 1155
 [^2]: SR 831.30. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
