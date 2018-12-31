@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Übereinkommen vom 30. September 1957 über die internationale Beförderung gefährlicher Güter auf der Strasse (ADR)"
 short: "ADR"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20170101-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -25,7 +25,7 @@ In Kraft getreten für die Schweiz am 20. Juli 1972
 Anhänge A und B geändert am 29. Januar 1968, 26. Oktober 1970
 und 30. Dezember 1971
 
-(Stand am 1. Januar 2017)
+(Stand am 1. Januar 2019)
 
 Im Bestreben, die Sicherheit der Beförderungen im internationalen Strassenverkehr
 zu erhöhen,
@@ -42,22 +42,23 @@ Artikels 4 des Abkommens über den Strassenverkehr vom 19. September
 
 b)
 
-unter «gefährlichen Gütern» die Stoffe und Gegenstände, deren internationale Beförderung auf der Strasse die Anlagen A und B3 verbieten oder nur
+unter «gefährlichen Gütern» die Stoffe und Gegenstände, deren internationale Beförderung auf der Strasse die Anlagen A und B verbieten oder nur
 unter bestimmten Bedingungen zulassen;
 
 c)
 
 unter «internationaler Beförderung» jede Beförderung auf dem Gebiet mindestens zweier Vertragsparteien mit den unter a) bezeichneten Fahrzeugen.
 
+Art. 2
+1. Soweit Artikel 4 Absatz 3 nichts anderes bestimmt, dürfen gefährliche Güter,
+deren Beförderung die Anlage A ausschliesst, im internationalen Verkehr nicht
+befördert werden.
+
 AS 1972 1073; BBl 1969 II 1
 1
-Gemeinsame schweizerische, bundesdeutsche und österreichische Übersetzung des
-französische Originaltexts.
+Gemeinsame schweizerische, bundesdeutsche und österreichische Übersetzung.
 2
 AS 1972 1069
-3
-Diese Anlagen sind in der AS nicht veröffentlicht. Sie können beim BBL,
-Verkauf Bundespublikationen, 3003 Bern, bezogen werden.
 
 1
 
@@ -65,10 +66,6 @@ Verkauf Bundespublikationen, 3003 Bern, bezogen werden.
 
 Strassenverkehr
 
-Art. 2
-1. Soweit Artikel 4 Absatz 3 nichts anderes bestimmt, dürfen gefährliche Güter,
-deren Beförderung die Anlage A ausschliesst, im internationalen Verkehr nicht
-befördert werden.
 2. Die internationale Beförderung anderer gefährlicher Güter ist gestattet, wenn
 a)
 
@@ -101,6 +98,8 @@ Bedingungen zugelassen werden, die leichter sind als die Bedingungen der Anlagen
 dieses Übereinkommens. Die nach diesem Absatz in Betracht kommenden zweioder mehrseitigen Sonderabkommen werden dem Generalsekretär der Vereinten
 Nationen mitgeteilt, der sie den Vertragsparteien bekannt gibt, die diese Abkommen
 nicht unterzeichnet haben.
+Art. 5
+Beförderungen, für die dieses Übereinkommen gilt, bleiben den allgemeinen nationalen oder internationalen Vorschriften über den Strassenverkehr, über die Beförderung im internationalen Strassenverkehr und über den internationalen Güteraustausch unterworfen.
 
 2
 
@@ -109,8 +108,6 @@ Europäisches Übereink.
 
 0.741.621
 
-Art. 5
-Beförderungen, für die dieses Übereinkommen gilt, bleiben den allgemeinen nationalen oder internationalen Vorschriften über den Strassenverkehr, über die Beförderung im internationalen Strassenverkehr und über den internationalen Güteraustausch unterworfen.
 Art. 6
 1. Die Mitgliedstaaten der Wirtschaftskommission für Europa und die Staaten, die
 nach Absatz 8 des dieser Kommission erteilten Auftrags (der Statuten dieser Kommission) in beratender Eigenschaft zur Kommission zugelassen sind, können Vertragsparteien dieses Übereinkommens werden
@@ -144,13 +141,14 @@ Tage wirksam, wenn sie an diesem Tage bereits in Kraft sind, sonst an dem Tage, 
 dem sie nach Absatz 1 wirksam werden.
 Art. 8
 1. Jede Vertragspartei kann dieses Übereinkommen durch Mitteilung an den Generalsekretär der Vereinten Nationen kündigen.
+2. Die Kündigung wird zwölf Monate nach dem Eingang der Mitteilung beim Generalsekretär wirksam.
+
 3
 
 0.741.621
 
 Strassenverkehr
 
-2. Die Kündigung wird zwölf Monate nach dem Eingang der Mitteilung beim Generalsekretär wirksam.
 Art. 9
 1. Dieses Übereinkommen wird unwirksam, wenn nach seinem Inkrafttreten die
 Zahl der Vertragsparteien während zwölf aufeinander folgender Monate weniger als
@@ -213,9 +211,9 @@ Art. 14
 die Anlagen den anderen internationalen Abkommen über die Beförderung gefährlicher Güter anzugleichen, kann der Generalsekretär ebenfalls Änderungen der Anlagen dieses Übereinkommens vorschlagen.
 2. Der Generalsekretär teilt jeden nach Absatz 1 gemachten Vorschlag allen Vertragsparteien mit und bringt ihn den anderen nach Artikel 6 Absatz 1 in Betracht
 kommenden Staaten zur Kenntnis.
-3.4 Jede vorgeschlagene Änderung der Anlagen gilt als angenommen, wenn nicht
+3.3 Jede vorgeschlagene Änderung der Anlagen gilt als angenommen, wenn nicht
 innerhalb von drei Monaten nach dem Tag der Übermittlung durch den Generalsekretär wenigstens ein Drittel der Vertragsparteien – oder fünf von ihnen, wenn das
-4
+3
 
 Fassung gemäss Prot. vom 21. Aug. 1975, in Kraft seit 19. April 1985 (AS 1985 816).
 
@@ -367,15 +365,16 @@ Europäisches Übereink.
 
 0.741.621
 
-Anlagen A und B5
+Anlagen A und B4
 
-5
+4
 
 Die Anlagen werden in der AS nicht veröffentlicht (AS 1972 1081 1361, 1973 1339,
 1974 843 1395, 1975 1609, 1978 1610, 1980 222, 1982 300, 1983 441, 1985 494,
 1987 1625, 1989 2486, 1993 191, 1994 2856, 1997 422, 1999 751, 2002 455 4363,
-2004 5201, 2007 69, 2008 5123, 2011 3553, 2012 6657 und 2014 4707, 2016 3805).
-Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern, erhältlich.
+2004 5201, 2007 69, 2008 5123, 2011 3553, 2012 6657 und 2014 4707, 2016 3805,
+2018 3893). Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern,
+erhältlich.
 
 9
 
@@ -383,7 +382,7 @@ Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern, erhältlich
 
 Strassenverkehr
 
-Geltungsbereich am 10. August 20126
+Geltungsbereich am 10. August 20125
 Vertragsstaaten
 
 Ratifikation
@@ -579,7 +578,7 @@ Slowenien
 25. Juni
 1991
 
-6
+5
 
 10
 
