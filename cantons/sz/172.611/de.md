@@ -1,72 +1,87 @@
 ---
 jurisdiction: "SZ"
 number: "172.611"
-title: "Verordnung über die kantonale Kursaalabgabe"
+title: "Verordnung über die kantonale Spielbankenabgabe"
 lang: "de"
-version: "2002-11-15"
-source: "https://www.lexfind.ch/tolv/84814/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/230674/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17194"
 format: "pdf"
 ---
 
 172.611
-Verordnung über die kantonale Kursaalabgabe 1
-(Vom 13. November 2002)
+Verordnung über die kantonale Spielbankenabgabe
+
+1
+
+(vom 18. Dezember 2018)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf Art. 43 Abs. 1 und Art. 44 Abs. 2 des Bundesgesetzes über Glücksspiele und Spielbanken vom 18. Dezember 1998 (Spielbankengesetz, SBG) 2
-und § 232 des Steuergesetzes vom 9. Februar 2000 (StG), 3
+gestützt auf Art. 122 Abs. 1 und 2, Art. 123 Abs. 2 des Bundesgesetzes über
+Geldspiele vom 29. September 2017 (Geldspielgesetz, BGS) 2 und § 232 des
+Steuergesetzes vom 9. Februar 2000 (StG) 3,
 
 beschliesst:
 §1
 
 Gegenstand
 
-Der Kanton erhebt eine Abgabe auf den Bruttospielerträgen der konzessionierten Kursäle im Sinne des Spielbankengesetzes.
+Der Kanton erhebt auf den Bruttospielerträgen der Spielbanken, die über eine
+Konzession B verfügen, eine Abgabe im Sinne des Geldspielgesetzes.
 2
-Die Abgabe beträgt 40 % vom Gesamttotal der dem Bund auf dem Bruttospielertrag der Kursäle zustehenden Spielbankenabgabe.
+Die Abgabe beträgt 40% vom Gesamttotal der dem Bund auf dem Bruttospielertrag der Spielbanken nach Abs. 1 zustehenden Spielbankenabgabe.
+3
+Für online durchgeführte Spielbankenspiele erhebt der Kanton keine Abgabe.
 1
 
 §2
 
-Nach- und Strafsteuer
-
-Der Kanton erhebt eine Nach- und Strafsteuer. Art. 45 des Spielbankengesetzes
-ist sinngemäss anwendbar.
-§3
-
 Veranlagung und Bezug
 
 Veranlagung und Bezug der kantonalen Abgabe werden der eidgenössischen
-Spielbankenkommission übertragen. Das Verfahren unterliegt den Bestimmungen des Bundes.
+Spielbankenkommission (ESBK) übertragen. Das Verfahren unterliegt den Bestimmungen des Bundes.
 2
-Das Militär- und Polizeidepartement wird ermächtigt, mit der eidgenössischen
-Spielbankenkommission die erforderlichen Vereinbarungen für die Veranlagung
-und den Bezug der kantonalen Kursaalabgabe zu treffen.
+Das Finanzdepartement wird ermächtigt, mit der ESBK die erforderlichen
+Vereinbarungen für die Veranlagung und den Bezug der kantonalen Spielbankenabgabe zu treffen.
 3
-Das Militär- und Polizeidepartement fordert beim Bund die kantonale Kursaalabgabe ein.
+Das Finanzdepartement fordert beim Bund die kantonale Spielbankenabgabe
+ein.
+1
+
+§3
+
+Nacherhebung und Strafverfolgung
+
+Der Kanton nimmt eine Nacherhebung der Abgabe vor, sofern deren Veranlagung zu Unrecht unterblieben ist oder eine rechtskräftige Veranlagung unvollständig vorgenommen wurde.
+2
+Er erhebt eine Busse bei Hinterziehung der Abgabe. Art. 124 und 132 BGS
+sind sinngemäss anwendbar.
 1
 
 §4
 
-Schlussbestimmung
+Schlussbestimmungen
 
-Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
-aufgenommen.
+Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die kantonale Kursaalabgabe vom 13. November 2002 4 aufgehoben.
 2
-Sie tritt mit der Veröffentlichung in Kraft. 4
+Diese Verordnung tritt am 1. Januar 2019 in Kraft.
+3
+Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 1
+
+SRSZ 1.2.2019
 
 1
 
-Abl 2002 1890.
-SR 935.52.
+172.611
+1
+
+GS 25-41.
+SR 935.51.
 3
 SRSZ 172.200.
 4
-15. November 2002 (Abl 2002 1891).
+GS 20-336.
 2
 
-SRSZ 1.1.2015
-
-1
+2
