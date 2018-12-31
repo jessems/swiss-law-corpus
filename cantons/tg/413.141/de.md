@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "413.141"
 title: "Verordnung des Regierungsrates über die Rechtsstellung der Lehrpersonen an den Berufsfach- und Mittelschulen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/89415/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/89417/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18051"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des Regierungsrates über die Rechtsstellung
 der Lehrpersonen an den Berufsfach- und Mittelschulen *
 (RSV BM)
-vom 2. März 2004 (Stand 1. Januar 2018)
+vom 2. März 2004 (Stand 1. Januar 2019)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -50,7 +50,7 @@ SR 220
 
 413.141
 
-Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
+RSV BM
 
 2.
 Einvernehmliche Auflösung gemäss § 29;
@@ -91,7 +91,7 @@ Lehrerfahrung;
 
 2
 
-Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
+RSV BM
 
 413.141
 
@@ -129,7 +129,7 @@ Ausnahmen bewilligt werden.
 
 413.141
 
-Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
+RSV BM
 
 2. Entstehung des Arbeitsverhältnisses
 § 9
@@ -167,9 +167,9 @@ Anstellung Hauptlehrpersonen
 170.1
 SR 220
 
-Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
-
 413.141
+
+RSV BM
 
 § 14
 Anstellung Lehrbeauftragte
@@ -219,7 +219,7 @@ bei voraussichtlich andauernder voller oder teilweiser Arbeitsunfähigkeit aufgr
 8. *
 9. *
 
-Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
+RSV BM
 
 mit Ablauf des Semesters, während welchem das 65. Altersjahr vollendet wurde; es kann weitergeführt werden, wenn dies im Interesse der Schule liegt,
 wobei es zu befristen ist;
@@ -256,7 +256,7 @@ Anspruch auf berufliche Beratung durch den Kanton.
 
 6
 
-Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
+RSV BM
 
 413.141
 
@@ -308,7 +308,7 @@ SR 151.1
 
 413.141
 
-Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
+RSV BM
 
 § 25
 Fristlose Kündigung
@@ -345,7 +345,7 @@ die rechtzeitige Kündigung auf ein Semesterende verhindert hat.
 
 8
 
-Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
+RSV BM
 
 413.141
 
@@ -383,7 +383,7 @@ Schule liegender Weiterbildung. *
 
 413.141
 
-Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
+RSV BM
 
 § 31
 Bildungssemester
@@ -424,16 +424,15 @@ Eigene Hochzeit
 2.
 Hochzeit eines eignen Kindes oder Stiefkindes
 1 Tag
-3.
-Geburt eines eigenen Kindes
-2 Tage
+3. * Geburt eines eigenen Kindes
+5 Tage
 4.
 Adoption eines Kindes
 2 Tage
 
 10
 
-Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
+RSV BM
 
 413.141
 
@@ -504,7 +503,7 @@ zur Besoldungsverordnung2).
 
 413.141
 
-Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
+RSV BM
 
 § 34
 Altersentlastung
@@ -542,9 +541,9 @@ auf grosse Teile der Lehrerschaft oder ihre Gesamtheit auswirken, den Rektorenko
 
 12
 
-Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
-
 413.141
+
+RSV BM
 
 Die genannten Partner können in ihrem Bereich Anträge auf Erlass und Vollzug
 personalrechtlicher Bestimmungen stellen.
@@ -581,7 +580,7 @@ Frühlingssemesters verlässt. *
 
 413.141
 
-Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
+RSV BM
 
 Bei Beginn oder Ende des Arbeitsverhältnisses während des Semesters bemisst sich
 der Besoldungsanspruch nach den bis zum Beginn oder Ende tatsächlich erteilten
@@ -622,7 +621,7 @@ an den Kosten der im Interesse der Schule liegenden freiwilligen externen Weiter
 
 177.250
 
-Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
+RSV BM
 
 413.141
 
@@ -661,7 +660,7 @@ das Qualifikationsprädikat «gut» voraus.
 
 413.141
 
-Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
+RSV BM
 
 Wurde das Qualifikationsprädikat «ungenügend» erteilt, erfolgt keine Besoldungserhöhung. Fällt die Qualifikation bei einer nächsten Standortbestimmung mit dem
 Prädikat «gut» aus, erfolgt der Lohnaufstieg auf der Basis der zuletzt bezogenen Besoldung.
@@ -703,9 +702,9 @@ solche über die Gesamttätigkeit oder das Umfeld.
 
 16
 
-Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
-
 413.141
+
+RSV BM
 
 § 51
 Beurteilung und Folgen
@@ -748,7 +747,7 @@ Pflichtlektionenzahl Berufsfachschulen *
 
 413.141
 
-Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
+RSV BM
 
 2. *
 
@@ -783,7 +782,7 @@ von drei Lektionen. *
 
 18
 
-Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
+RSV BM
 
 413.141
 
@@ -820,7 +819,7 @@ Anrechnung für leitende Funktionen
 
 413.141
 
-Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
+RSV BM
 
 § 63
 Zusatzleistungen
@@ -860,9 +859,9 @@ erstellen.
 
 20
 
-Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
-
 413.141
+
+RSV BM
 
 8. … *
 8a. Übergangs- und Schlussbestimmung *
@@ -904,10 +903,9 @@ Betrifft Revision von § 34, Inkraftsetzung per 1. August 2019.
 21
 
 413.141
-
-Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
-
 § 70 *
+
+RSV BM
 
 …
 
@@ -940,9 +938,9 @@ Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
 Aufhebung bisherigen Rechtes, ABl. 2004, Seite 568.
 Änderung bisherigen Rechtes, ABl. 2004, Seite 570 f. und ABl. 2006, Seite 1200 ff.
 
-Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
-
 413.141
+
+RSV BM
 
 Änderungstabelle - Nach Paragraph
 Element
@@ -1173,9 +1171,6 @@ ABl. 10/2004
 23
 
 413.141
-
-Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
-
 Element
 § 10 Abs. 3
 § 11 Abs. 1
@@ -1219,11 +1214,13 @@ Titel 4.
 § 32 Abs. 1
 § 33 Abs. 1
 § 33 Abs. 2
+§ 33 Abs. 2, 3.
 § 33a
 § 34 Abs. 3, 1.
-§ 35 Abs. 1
 
 24
+
+RSV BM
 
 Beschluss
 10.11.2015
@@ -1268,8 +1265,8 @@ Beschluss
 03.10.2017
 16.08.2011
 16.08.2011
+25.09.2018
 28.06.2005
-16.08.2011
 16.08.2011
 
 Inkrafttreten
@@ -1315,8 +1312,8 @@ Inkrafttreten
 01.01.2018
 01.08.2011
 01.08.2011
+01.01.2019
 01.07.2005
-01.08.2011
 01.08.2011
 
 Änderung
@@ -1362,8 +1359,8 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 geändert
+eingefügt
 geändert
 
 Amtsblatt
@@ -1409,13 +1406,16 @@ Amtsblatt
 40/2017
 33/2011
 33/2011
+39/2018
 26/2005
 33/2011
-33/2011
 
-Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
+413.141
+
+RSV BM
 
 Element
+§ 35 Abs. 1
 § 37 Abs. 1
 § 37 Abs. 1
 § 38 Abs. 1
@@ -1460,9 +1460,9 @@ Titel 7.
 § 56 Abs. 2
 § 57 Abs. 1
 § 58 Abs. 1
-§ 58 Abs. 2
 
 Beschluss
+16.08.2011
 16.05.2006
 10.11.2015
 16.08.2011
@@ -1507,9 +1507,9 @@ Beschluss
 03.10.2017
 16.08.2011
 16.08.2011
-03.04.2007
 
 Inkrafttreten
+01.08.2011
 01.08.2006
 01.01.2016
 01.08.2011
@@ -1554,7 +1554,6 @@ Inkrafttreten
 01.01.2018
 01.08.2011
 01.08.2011
-01.08.2007
 
 Änderung
 geändert
@@ -1562,6 +1561,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -1601,11 +1601,9 @@ geändert
 aufgehoben
 geändert
 geändert
-geändert
-
-413.141
 
 Amtsblatt
+33/2011
 22/2006
 46/2015
 33/2011
@@ -1650,15 +1648,12 @@ Amtsblatt
 40/2017
 33/2011
 33/2011
-15/2007
 
 25
 
 413.141
-
-Rechtsstellung Lehrpersonen Berufsfach- und Mittelschulen (RSV BM)
-
 Element
+§ 58 Abs. 2
 § 58 Abs. 2
 § 59 Abs. 1
 § 60 Abs. 1
@@ -1699,7 +1694,10 @@ Anhang 2
 
 26
 
+RSV BM
+
 Beschluss
+03.04.2007
 16.08.2011
 16.08.2011
 16.08.2011
@@ -1739,6 +1737,7 @@ Beschluss
 03.10.2017
 
 Inkrafttreten
+01.08.2007
 01.08.2011
 01.08.2011
 01.08.2011
@@ -1784,6 +1783,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1817,6 +1817,7 @@ Inhalt geändert
 Inhalt geändert
 
 Amtsblatt
+15/2007
 33/2011
 33/2011
 33/2011
