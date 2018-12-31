@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Ordinanza del 28 giugno 2000 sull'organizzazione del Dipartimento federale dell'interno (OOrg-DFI)"
 short: "OOrg-DFI"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20170501-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Dipartimento federale dell’interno
 (OOrg-DFI)
-del 28 giugno 2000 (Stato 1° maggio 2017)
+del 28 giugno 2000 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 47 capoverso 2 della legge federale del
@@ -212,7 +212,7 @@ RS 151.3
 RS 151.31
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto
-dal 1° gen. 2013. Di detta modifica è tenuto conto in tutto il presente testo.
+dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 
 3
 
@@ -782,17 +782,21 @@ Fondazione «Pro Helvetia»
 
 1 I compiti e l’organizzazione della Fondazione «Pro Helvetia» sono disciplinati
 
-nella legge federale del 17 dicembre 196541 concernente la Fondazione «Pro Helvetia».
+nella legge dell’11 dicembre 200941 sulla promozione della cultura.
 2 Il personale della Fondazione «Pro Helvetia» è assunto secondo le disposizioni del
 
 Codice delle obbligazioni42.
 Art. 16f43
 
-Swissmedic, Istituto svizzero per gli agenti terapeutici
+Istituto svizzero per gli agenti terapeutici
 
-I compiti e l’organizzazione di Swissmedic, Istituto svizzero per gli agenti terapeutici, sono disciplinati nella legge del 15 dicembre 200044 sugli agenti terapeutici e
-nell’ordinanza del 28 settembre 200145 concernente l’organizzazione dell’Istituto
-svizzero per gli agenti terapeutici.
+1 L’Istituto svizzero per gli agenti terapeutici (Swissmedic) con sede a Berna è
+
+l’autorità di vigilanza della Confederazione per gli agenti terapeutici.
+2 Il suo statuto, i suoi compiti, le sue competenze e la sua organizzazione sono
+
+disciplinati dalla legge del 15 dicembre 200044 sugli agenti terapeutici.
+
 35
 36
 
@@ -804,8 +808,8 @@ svizzero per gli agenti terapeutici.
 41
 42
 43
+
 44
-45
 
 Abrogato dal n. I 4 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con
 effetto dal 15 gen. 2013 (RU 2012 3631, 2013 199).
@@ -821,25 +825,25 @@ Introdotto dal n. 4 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° a
 RS 432.30
 Introdotto dal n. 4 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3175).
-[RU 1966 685, 1981 821, 1993 879 all. 3 n. 10, 2006 2197 all. n. 42. RU 2011 6127 all. n.
-I 6]
+RS 442.1. Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del
+18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1°gen. 2012.
 RS 220
-Introdotto dal n. 4 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
-(RU 2010 3175).
+Introdotto dal n. 4 dell’all. 3 dell’O del 30 giu. 2010 (RU 2010 3175). Nuovo testo giusta
+il n. II 2 dell’all. 6 all’O del 21 set. 2018 sui medicamenti, in vigore dal 1° gen. 2019
+(RU 2018 3577).
 RS 812.21
-RS 812.216
 
 11
 
 172.212.1
-Art. 16g46
+Art. 16g45
 
 Consiglio federale e Amministrazione federale
 
 Commissione di alta vigilanza della previdenza professionale
 
 I compiti e l’organizzazione della Commissione di alta vigilanza della previdenza
-professionale sono disciplinati nella legge federale del 25 giugno 198247 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità e nel regolamento di
+professionale sono disciplinati nella legge federale del 25 giugno 198246 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità e nel regolamento di
 organizzazione e di gestione emanato conformemente a tale legge.
 
 Capitolo 4: Disposizioni finali
@@ -852,23 +856,23 @@ Art. 18
 
 Abrogazione del diritto vigente
 
-L’ordinanza istitutiva del 24 febbraio 198848 dell’Ufficio per l’uguaglianza fra
+L’ordinanza istitutiva del 24 febbraio 198847 dell’Ufficio per l’uguaglianza fra
 donna e uomo è abrogata.
 Art. 19
 
 Modifica del diritto vigente
 
-…49
+…48
 Art. 20
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 20
 
+45
 46
 47
 48
-49
 
 12
 

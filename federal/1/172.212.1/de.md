@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Organisationsverordnung vom 28. Juni 2000 für das Eidgenössische Departement des Innern (OV-EDI)"
 short: "OV-EDI"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20170501-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für das Eidgenössische Departement des Innern
 172.212.1
 
 (OV-EDI)
-vom 28. Juni 2000 (Stand am 1. Mai 2017)
+vom 28. Juni 2000 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
@@ -43,10 +43,7 @@ das körperliche, geistige und soziale Wohlbefinden der Einwohnerinnen und
 Einwohner der Schweiz fördern und dafür sorgen, dass sie vor Gefahren für
 ihre Gesundheit und vor sozialen Risiken geschützt sind;
 
-b.
-
-…3
-
+b.3 …
 c.
 
 Daten und Informationen zum besseren Verständnis der Gesellschaft bereitstellen;
@@ -260,8 +257,8 @@ Behörden und Private aus und kann Gutachten erstellen.
 
 c.
 
-Es informiert und sensibilisiert die Öffentlichkeit, indem es sich an Projekten von gesamtschweizerischer und internationaler Bedeutung beteiligt,
-Tagungen organisiert, Publikationen herausgibt und eine Dokumentationsstelle führt.
+Es informiert und sensibilisiert die Öffentlichkeit, indem es sich an Projekten von gesamtschweizerischer und internationaler Bedeutung beteiligt, Tagungen organisiert, Publikationen herausgibt und eine Dokumentationsstelle
+führt.
 
 4 Darüber hinaus erfüllt das EBG folgende besonderen Aufgaben:
 
@@ -327,15 +324,11 @@ Kulturbereich und beaufsichtigt und koordiniert ihren Vollzug.
 d.12 Es regelt den Kulturgütertransfer und führt die Fachstelle.
 e.
 
-Es betreibt und fördert Institutionen, welche der Sammlung, Erhaltung,
-Erschliessung und Vermittlung von Kulturgut dienen.
+Es betreibt und fördert Institutionen, welche der Sammlung, Erhaltung, Erschliessung und Vermittlung von Kulturgut dienen.
 
 4 Darüber hinaus erfüllt das BAK folgende besonderen Aufgaben:
 
-a.
-
-…13
-
+a.13 …
 b.
 
 Es fördert die Ausbildung junger Auslandschweizerinnen und -schweizer.
@@ -425,8 +418,7 @@ b.
 
 bei der Erbringung der Dienstleistungen die Bedürfnisse der Landesteile und
 Sprachregionen berücksichtigen und mit anderen Bundesstellen sowie nationalen und internationalen Institutionen, insbesondere mit den Kantonen,
-Gemeinden, Hochschulen, der Armee und der Nationalen Alarmzentrale
-zusammenarbeiten.
+Gemeinden, Hochschulen, der Armee und der Nationalen Alarmzentrale zusammenarbeiten.
 
 3 Zur Verfolgung dieser Ziele nimmt MeteoSchweiz folgende Funktionen wahr:
 
@@ -470,8 +462,7 @@ Krankheit und Unfall sowie für die ihm übertragenen Bereiche des Konsumentensc
 
 a.
 
-die Gesundheit im Sinne eines umfassenden körperlichen, geistigen und
-sozialen Wohlbefindens schützen und fördern;
+die Gesundheit im Sinne eines umfassenden körperlichen, geistigen und sozialen Wohlbefindens schützen und fördern;
 
 b.
 
@@ -495,8 +486,7 @@ d.
 die Konsumentinnen und Konsumenten in seinem Tätigkeitsbereich vor
 Täuschung schützen;
 
-e.15 die soziale Sicherheit gegenüber den Folgen von Krankheit und Unfall
-gewährleisten und nachhaltig weiterentwickeln;
+e.15 die soziale Sicherheit gegenüber den Folgen von Krankheit und Unfall gewährleisten und nachhaltig weiterentwickeln;
 f.16 den Zugang der gesamten Bevölkerung zu einer umfassenden medizinischen
 Betreuung und einer qualitativ guten Pflege bei weiterhin tragbaren Gesundheitskosten sicherstellen.
 3 Zur Verfolgung dieser Ziele nimmt das BAG folgende Funktionen wahr:
@@ -514,21 +504,16 @@ a.
 23
 
 Es ist vorbereitend und mitwirkend tätig bei der Erarbeitung der Erlasse über
-das öffentliche Gesundheitswesen wie auch über die soziale Sicherheit
-gegenüber den Folgen von Krankheit und Unfall und beaufsichtigt und
-koordiniert ihren Vollzug, insbesondere in folgenden Bereichen:17
+das öffentliche Gesundheitswesen wie auch über die soziale Sicherheit gegenüber den Folgen von Krankheit und Unfall und beaufsichtigt und koordiniert ihren Vollzug, insbesondere in folgenden Bereichen:17
 1. Überwachung und Bekämpfung übertragbarer, stark verbreiteter oder
 bösartiger Krankheiten, namentlich auch Prävention von Suchtkrankheiten;
 2. Strahlenschutz;
 3. Transplantation von Organen, Geweben und Zellen;
 4.18 Fortpflanzungsmedizin unter Vorbehalt der Zuständigkeiten des Eidgenössischen Amtes für Zivilstandswesen und des Bundesamtes für
 Statistik;
-5.19 genetische Untersuchungen beim Menschen unter Vorbehalt der
-Zuständigkeiten des Bundesamtes für Polizei;
+5.19 genetische Untersuchungen beim Menschen unter Vorbehalt der Zuständigkeiten des Bundesamtes für Polizei;
 6.20 Forschung am Menschen einschliesslich der Forschung an menschlichen embryonalen Stammzellen;
-7.21 Umgang mit Heilmitteln, mit Tabak, anderen Raucherwaren und
-Tabakerzeugnissen, mit Betäubungsmitteln, mit Organismen und mit
-Chemikalien;
+7.21 Umgang mit Heilmitteln, mit Tabak, anderen Raucherwaren und Tabakerzeugnissen, mit Betäubungsmitteln, mit Organismen und mit Chemikalien;
 8.22 Aus-, Weiter- und Fortbildung in den akademischen Medizinalberufen;
 9.23 Kranken-, Unfall- und Militärversicherung.
 Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004
@@ -607,8 +592,7 @@ Kreise in statistischen Fragen.
 
 b.
 
-Es bereitet die Entscheidungen für eine kohärente Politik im Bereich der
-öffentlichen Statistik vor und setzt sie um und erstellt das vierjährige statistische Mehrjahresprogramm.
+Es bereitet die Entscheidungen für eine kohärente Politik im Bereich der öffentlichen Statistik vor und setzt sie um und erstellt das vierjährige statistische Mehrjahresprogramm.
 
 c.
 
@@ -656,10 +640,7 @@ c.
 
 die Familien-, Jugend- und Kinderpolitik sowie die Mutterschaft unterstützen und fördern;
 
-d.
-
-…29
-
+d.29 …
 e.
 
 auf den sozialen Ausgleich zwischen wirtschaftlich unterschiedlich leistungsfähigen Bevölkerungsgruppen hinarbeiten;
@@ -728,8 +709,7 @@ werden.
 
 b.
 
-Es sorgt dafür, dass die Konsumentinnen und Konsumenten in seinem
-Tätigkeitsbereich vor Täuschung geschützt werden.
+Es sorgt dafür, dass die Konsumentinnen und Konsumenten in seinem Tätigkeitsbereich vor Täuschung geschützt werden.
 
 c.
 
@@ -796,9 +776,9 @@ Art. 16e39
 
 Stiftung «Pro Helvetia»
 
-1 Aufgaben und Organisation der Stiftung «Pro Helvetia» sind im Bundesgesetz
+1 Aufgaben und Organisation der Stiftung «Pro Helvetia» sind im Kulturförderungs-
 
-vom 17. Dezember 196540 betreffend die Stiftung «Pro Helvetia»geregelt.
+gesetz vom 11. Dezember 200940 geregelt.
 2 Das Personal der Pro Helvetia wird nach Obligationenrecht41 angestellt.
 
 32
@@ -832,7 +812,8 @@ Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010, in Kraft seit 1. Aug.
 SR 432.30
 Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3175).
-SR 447.1
+SR 442.1. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes
+vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2012 angepasst.
 SR 220
 
 11
@@ -844,15 +825,18 @@ Bundesrat und Bundesverwaltung
 
 Swissmedic, Schweizerisches Heilmittelinstitut
 
-Aufgaben und Organisation von Swissmedic, dem Schweizerischen Heilmittelinstitut, sind im Heilmittelgesetz vom 15. Dezember 200043 und in der Organisationsverordnung vom 28. September 200144 für das Schweizerische Heilmittelinstitut
-geregelt.
-Art. 16g45
+1 Das Schweizerische Heilmittelinstitut (Swissmedic) mit Sitz in Bern ist die Auf-
+
+sichtsbehörde des Bundes für Heilmittel.
+2 Ihre Stellung, ihre Aufgaben, ihre Zuständigkeiten sowie ihre Organisation richten
+
+sich nach dem Heilmittelgesetz vom 15. Dezember 200043.
+Art. 16g44
 
 Oberaufsichtskommission Berufliche Vorsorge
 
 Aufgaben und Organisation der Oberaufsichtskommission Berufliche Vorsorge sind
-im Bundesgesetz vom 25. Juni 198246 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge und im gestützt darauf erlassenen Organisations- und
-Geschäftsreglement geregelt.
+im Bundesgesetz vom 25. Juni 198245 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge und im gestützt darauf erlassenen Organisations- und Geschäftsreglement geregelt.
 
 4. Kapitel: Schlussbestimmungen
 Art. 17
@@ -864,13 +848,13 @@ Art. 18
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 24. Februar 198847 über das Büro für die Gleichstellung von
+Die Verordnung vom 24. Februar 198846 über das Büro für die Gleichstellung von
 Frau und Mann wird aufgehoben.
 Art. 19
 
 Änderung bisherigen Rechts
 
-…48
+…47
 Art. 20
 
 Inkrafttreten
@@ -878,19 +862,19 @@ Inkrafttreten
 Diese Verordnung tritt am 1. August 2000 in Kraft.
 
 42
+
 43
 44
 45
 46
 47
-48
 
 12
 
-Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3175).
+Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010 (AS 2010 3175). Fassung
+gemäss Anhang 6 Ziff. II 2 der Arzneimittelverordnung vom 21. Sept. 2018, in Kraft seit
+1. Jan. 2019 (AS 2018 3577).
 SR 812.21
-SR 812.216
 Eingefügt durch Ziff. I der V vom 10. Juni 2011, in Kraft seit 1. Aug. 2011
 (AS 2011 3321).
 SR 831.40

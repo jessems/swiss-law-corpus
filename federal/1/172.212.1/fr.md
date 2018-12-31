@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Ordonnance du 28 juin 2000 sur l'organisation du Département fédéral de l'intérieur (Org DFI)"
 short: "Org DFI"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20170501-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du Département fédéral de l’intérieur
 (Org DFI)
-du 28 juin 2000 (Etat le 1er mai 2017)
+du 28 juin 2000 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2, et 47, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -807,9 +807,9 @@ Art. 16e39
 
 Fondation Pro Helvetia
 
-1 Les tâches et l’organisation de la fondation Pro Helvetia sont régies par la loi
+1 Les tâches et l’organisation de la fondation Pro Helvetia sont régies par la loi du
 
-fédérale du 17 décembre 1965 concernant la fondation Pro Helvetia40.
+11 décembre 2009 sur l’encouragement de la culture40.
 2 Le personnel de la fondation Pro Helvetia est engagé sur la base d’un contrat
 
 soumis au code des obligations41.
@@ -844,7 +844,8 @@ Introduit par le ch. 4 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depu
 RS 432.30
 Introduit par le ch. 4 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le
 1er août 2010 (RO 2010 3175).
-RS 447.1
+RS 442.1. Le renvoi a été adapté au 1er janvier 2012 en application de l’art. 12 al. 2 de la
+L du 18 juin 2004 sur les publications officielles (RS 170.512).
 RS 220
 
 11
@@ -854,16 +855,19 @@ Art. 16f42
 
 Conseil fédéral et administration fédérale
 
-Swissmedic, Institut suisse des produits thérapeutiques
+Institut suisse des produits thérapeutiques
 
-Les tâches et l’organisation de Swissmedic, Institut suisse des produits thérapeutiques, sont régies par la loi du 15 décembre 2000 sur les produits thérapeutiques43 et
-par l’ordonnance du 28 septembre 2001 sur l’organisation de l’Institut suisse des
-produits thérapeutiques44.
-Art. 16g45
+1 L’Institut suisse des produits thérapeutiques (Swissmedic), sis à Berne, est l’auto-
+
+rité fédérale de surveillance des produits thérapeutiques.
+2 Son statut, ses tâches, ses attributions et son organisation sont régis par la loi du
+
+15 décembre 2000 sur les produits thérapeutiques43.
+Art. 16g44
 
 Commission de haute surveillance de la prévoyance professionnelle
 
-Les tâches et l’organisation de la Commission de haute surveillance de la prévoyance professionnelle sont régies par loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité46 et par le règlement
+Les tâches et l’organisation de la Commission de haute surveillance de la prévoyance professionnelle sont régies par loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité45 et par le règlement
 d’organisation et de gestion édicté sur cette base.
 
 Chapitre 4
@@ -880,12 +884,12 @@ Art. 18
 Abrogation du droit en vigueur
 
 L’ordonnance du 24 février 1988 instituant le Bureau de l’égalité entre femmes et
-hommes47 est abrogée.
+hommes46 est abrogée.
 Art. 19
 
 Modification du droit en vigueur
 
-…48
+…47
 Art. 20
 
 Entrée en vigueur
@@ -893,19 +897,19 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er août 2000.
 
 42
+
 43
 44
 45
 46
 47
-48
 
 12
 
-Introduit par le ch. 4 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le
-1er août 2010 (RO 2010 3175).
+Introduit par le ch. 4 de l’annexe 3 à l’O du 30 juin 2010 (RO 2010 3175). Nouvelle
+teneur selon le ch. II 2 de l’annexe 6 à l’O du 21 sept. 2018 sur les médicaments, en
+vigueur depuis le 1er janv. 2019 (RO 2018 3577).
 RS 812.21
-RS 812.216
 Introduit par le ch. I de l’O du 10 juin 2011, en vigueur depuis le 1er août 2011
 (RO 2011 3321).
 RS 831.40
