@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "124.1"
 title: "Gesetz über die Veröffentlichung der Erlasse"
 lang: "fr"
-version: "2007-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/124.1/versions/8575/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/124.1/versions/8576/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5579"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la publication des actes législatifs
 
 (LPAL)
 
-du 16.10.2001 (version entrée en vigueur le 01.01.2007)
+du 16.10.2001 (version entrée en vigueur le 01.01.2019)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -50,14 +50,25 @@ Décrète:
 <sup>1</sup> Les actes législatifs sont insérés dans les publications officielles suivantes:
 
 - a) le Recueil officiel fribourgeois;
-- b) le Recueil systématique de la législation fribourgeoise;
-- c) des publications électroniques.
+- b) le Recueil systématique de la législation fribourgeoise.
+- c) …
 
 <sup>2</sup> Les règles sur la publication extraordinaire (art. 15) sont réservées.
 
-<sup>3</sup> Les principaux actes législatifs sont également publiés sous forme de tirés à part du texte publié dans le Recueil systématique ou dans le Recueil officiel.
+<sup>3</sup> La liste des actes parus dans le Recueil officiel ainsi que les informations complémentaires mentionnées à l'article 6 al. 2 sont publiées dans la Feuille officielle.
 
-<sup>4</sup> La Feuille officielle reproduit le sommaire des livraisons du Recueil officiel.
+<sup>4</sup> Les deux recueils sont publiés sous forme électronique dans une banque de données commune. Le Conseil d'Etat peut en outre décider de faire imprimer ces recueils ou l'un d'eux à des fins de commercialisation ou de conservation et de sécurité.
+
+###### Art. 3a Droit intercantonal
+
+<sup>1</sup> Le Conseil d'Etat peut déléguer à un tiers la gestion de la publication du droit intercantonal aux conditions suivantes:
+
+- a) cette gestion doit se faire conjointement avec au moins trois autres cantons;
+- b) le tiers concerné doit offrir les mêmes garanties que celles qui sont prévues à l'article 8a al. 2;
+- c) l'externalisation de l'hébergement et de la maintenance est soumise aux conditions fixées à l'article 8b;
+- d) les actes doivent faire l'objet d'une publication restreinte (art. 13) dans les recueils du droit cantonal et doivent être accessibles pour le public depuis ces derniers.
+
+<sup>2</sup> Le Conseil d'Etat règle les détails par voie d'ordonnance.
 
 ###### Art. 4 Insertion d'actes non législatifs
 
@@ -73,31 +84,51 @@ Décrète:
 
 <sup>1</sup> Le Recueil officiel fribourgeois (Recueil officiel, ROF) est l'organe, de caractère chronologique, qui sert à la publication des actes législatifs.
 
-<sup>2</sup> Il paraît sous la forme de collections séparées par langue officielle dont les livraisons sont hebdomadaires.
+<sup>2</sup> Il sert également à la communication des informations complémentaires relatives à la validité formelle des actes publiés, notamment celles qui concernent l'exercice des droits populaires, l'entrée en vigueur et une éventuelle approbation fédérale.
 
-<sup>3</sup> Le sommaire des livraisons contient les données relatives à la validité formelle des actes publiés, notamment celles qui concernent l'exercice des droits populaires, l'entrée en vigueur et une éventuelle approbation fédérale.
+<sup>3</sup> …
 
 ## 2.3 Le Recueil systématique
 
 ###### Art. 7
 
-<sup>1</sup> Le Recueil systématique de la législation fribourgeoise (Recueil systématique, RSF) est une collection, ordonnée par matières et éditée sous forme de feuillets mobiles, des actes législatifs en vigueur à une date de référence déterminée. Il paraît sous la forme de collections séparées par langue officielle.
+<sup>1</sup> Le Recueil systématique de la législation fribourgeoise (Recueil systématique, RSF) est une collection consolidée, ordonnée par matières, des actes législatifs cantonaux.
 
-<sup>2</sup> Les dates de référence des mises à jour sont fixées par le Conseil d'Etat.
+<sup>2</sup> Les actes qui font l'objet d'une publication restreinte dans le Recueil officiel (art. 13s.) sont, en principe, publiés de manière semblable dans le Recueil systématique.
 
-<sup>3</sup> La publication de certains actes peut être limitée à un renvoi au Recueil officiel, notamment lorsque leur validité ne dépasse guère la date de référence.
+<sup>3</sup> …
 
-<sup>4</sup> Les actes qui font l'objet d'une publication restreinte dans le Recueil officiel (art. 13s.) sont, en principe, publiés de manière semblable dans le Recueil systématique.
+<sup>4</sup> …
 
-## 2.4 Les publications électroniques
+## 2.4 La Banque de données
 
-###### Art. 8
+###### Art. 8 Contenu
 
-<sup>1</sup> Les actes législatifs sont diffusés sous forme électronique notamment pour faciliter la consultation de la législation en vigueur et des actes publiés récemment.
+<sup>1</sup> Le Recueil officiel et le Recueil systématique sont publiés sous forme électronique dans la Banque de données de la législation fribourgeoise (Banque de données, BDLF).
 
-<sup>2</sup> Les données doivent être traitées dans des formats assurant la pérennité de leur conservation et de leur exploitation.
+<sup>2</sup> La Banque de données doit permettre une consultation aisée des données législatives et être dotée d'instruments facilitant la recherche ainsi que le passage d'une langue officielle à une autre.
 
-<sup>3</sup> Si l'évolution de la technique permet de garantir l'authenticité et l'intégrité des données, le Conseil d'Etat peut aussi donner force obligatoire aux actes ou aux publications officielles diffusés sous forme électronique.
+<sup>3</sup> Le Conseil d'Etat précise au besoin le contenu de la Banque de données. Il peut notamment prévoir d'y intégrer la publication d'autres textes ou informations en lien avec la législation et spécifier les instruments de recherche dont elle doit disposer.
+
+###### Art. 8a Exigences pratiques
+
+<sup>1</sup> La Banque de données est diffusée sur Internet et est accessible au public directement depuis le site de l'Etat.
+
+<sup>2</sup> L'intégrité, l'authenticité et la disponibilité des textes publiés dans la Banque de données ainsi que la pérennité de leur conservation et de leur exploitation doivent être garanties par des mesures organisationnelles et techniques appropriées, adaptées à l'état de la technique.
+
+###### Art. 8b Externalisation
+
+<sup>1</sup> L'hébergement des données et de l'application informatique qui sert à leur gestion, la maintenance de l'application informatique ainsi que l'assistance aux personnes qui en assurent la gestion peuvent être confiés à des tiers.
+
+<sup>2</sup> Les tiers concernés sont tenus de respecter les exigences fixées à l'article 8a al. 2.
+
+<sup>3</sup> Les mesures nécessaires doivent être prises pour que l'Etat conserve la maîtrise sur ses données. L'article 21a est en outre réservé.
+
+###### Art. 8c Textes imprimés
+
+<sup>1</sup> Des copies isolées des textes publiés dans la Banque de données peuvent être obtenues sous forme imprimée.
+
+<sup>2</sup> Au besoin, un prix de vente peut être fixé conformément à l'article 11 al. 1.
 
 ## 2.5 La Feuille officielle
 
@@ -113,13 +144,13 @@ Décrète:
 
 ###### Art. 10 Consultation
 
-<sup>1</sup> Toute personne peut consulter gratuitement auprès de la Chancellerie d'Etat ou d'une autre unité administrative désignée à cet effet les publications officielles ainsi que les documents auxquels fait renvoi une disposition publiée.
+<sup>1</sup> L'accès à la Banque de données depuis Internet est gratuit.
 
-<sup>2</sup> Les éditions de l'année en cours et de l'année écoulée de la Feuille officielle et du Recueil officiel peuvent aussi être consultées gratuitement auprès des préfectures et des secrétariats communaux.
+<sup>2</sup> Toute personne peut en outre consulter gratuitement la Banque de données et la Feuille officielle auprès de la Chancellerie d'Etat, des préfectures et des secrétariats communaux. La consultation peut être soumise à une annonce préalable et à des horaires déterminés.
 
-<sup>3</sup> Il n'est pas perçu d'émoluments pour la consultation des données législatives diffusées sur les sites informatiques de l'Etat.
+<sup>3</sup> …
 
-<sup>4</sup> Le Conseil d'Etat règle les modalités de la consultation du droit fédéral prévue par la législation fédérale.
+<sup>4</sup> …
 
 ###### Art. 11 Vente
 
@@ -135,7 +166,7 @@ Décrète:
 
 <sup>1</sup> Les actes législatifs sont publiés dans le Recueil officiel immédiatement après leur adoption.
 
-<sup>2</sup> Les dispositions en vigueur sont en outre insérées dans le Recueil systématique et dans les publications électroniques.
+<sup>2</sup> …
 
 ###### Art. 13 Publication restreinte – Cas
 
@@ -149,7 +180,7 @@ Décrète:
 
 <sup>1</sup> La version actuelle des documents auxquels il est renvoyé doit pouvoir être consultée gratuitement auprès d'une unité administrative désignée à cet effet.
 
-<sup>2</sup> En cas de renvoi à des documents qui ne sont pas insérés dans des publications officielles cantonale, fédérale ou internationale, un exemplaire de ces documents est immédiatement versé aux Archives de l'Etat avec une copie de l'acte comprenant le renvoi.
+<sup>2</sup> En cas de renvoi à des documents qui ne sont pas insérés dans des publications officielles cantonales, intercantonales, fédérales ou internationales, un exemplaire de ces documents est immédiatement versé aux Archives de l'Etat avec une copie de l'acte comprenant le renvoi.
 
 <sup>3</sup> Il est procédé de la même manière pour chaque version ultérieure des documents auxquels il est fait renvoi.
 
@@ -189,7 +220,7 @@ Décrète:
 
 <sup>3</sup> La date d'entrée en vigueur des actes législatifs doit être exprimée de manière explicite et, en principe, être postérieure à celle de la publication prévisible de l'acte dans le Recueil officiel.
 
-<sup>4</sup> La date d'entrée en vigueur doit coïncider, autant que possible, avec l'une des dates déterminantes du Recueil systématique.
+<sup>4</sup> …
 
 ###### Art. 20 Texte faisant foi – Langue
 
@@ -202,9 +233,18 @@ Décrète:
 
 ###### Art. 21 Texte faisant foi – Publications
 
-<sup>1</sup> En cas de divergence entre des publications officielles, la version publiée dans le Recueil officiel fait foi, sauf rectification ou adaptation opérée conformément aux articles 22 à 25.
+<sup>1</sup> Les actes et les informations complémentaires relatives à leur validité formelle et à leur rectification qui sont publiés dans le Recueil officiel et le Recueil systématique font foi de leur contenu, sous réserve des règles suivantes:
 
-<sup>2</sup> En cas de divergence entre la version imprimée et la version électronique d'un même organe de publication, la version imprimée l'emporte.
+- a) en cas de divergence entre le Recueil officiel et le Recueil systématique, c'est la version publiée dans le Recueil officiel qui fait foi, sauf rectification ou adaptation opérée conformément aux articles 22 à 25;
+- b) en cas de divergence entre la version électronique et la version imprimée d'un même organe de publication, c'est la version électronique qui fait foi.
+
+<sup>2</sup> Les présentes règles ne s'appliquent pas aux conventions intercantonales ou internationales.
+
+###### Art. 21a Archivage
+
+<sup>1</sup> Les recueils de lois publiés dans la Banque de données doivent être déposés à intervalles réguliers auprès des Archives de l'Etat dans un format électronique garantissant leur conservation à long terme.
+
+<sup>2</sup> Au besoin, le Conseil d'Etat précise l'étendue de cette exigence et fixe les modalités de ce dépôt.
 
 # 5 Procédures de rectification et d'adaptation
 
@@ -227,13 +267,17 @@ Décrète:
 
 ###### Art. 24 Adaptation terminologique
 
-<sup>1</sup> Les organes chargés des publications officielles peuvent procéder d'eux-mêmes à une adaptation terminologique des publications systématiques et des tirés à part lorsque la dénomination d'une autorité, d'une unité administrative ou d'un acte a été modifiée, ainsi que dans d'autres cas semblables.
+<sup>1</sup> Les organes chargés des publications officielles peuvent procéder d'eux-mêmes à une adaptation terminologique des publications systématiques lorsque la dénomination d'une autorité, d'une unité administrative ou d'un acte a été modifiée, ainsi que dans d'autres cas semblables.
 
 <sup>2</sup> Ils informent au préalable la Direction dont relève l'objet. Un avis est en outre publié dans le Recueil officiel.
 
+###### Art. 24a Adaptation de la présentation
+
+<sup>1</sup> Les organes chargés des publications officielles peuvent adapter la structure et la présentation formelles des actes publiés dans le Recueil officiel et le Recueil systématique aux besoins de la Banque de données et au format électronique des données, à condition que le sens des actes n'en soit pas changé.
+
 ###### Art. 25 Actes invalidés
 
-<sup>1</sup> Si le Tribunal fédéral ou une autre autorité compétente annule tout ou partie d'un acte législatif, le Conseil d'Etat en prend acte et fait publier un avis à ce sujet dans le Recueil officiel. Les dispositions annulées sont retirées des publications systématiques lors de leur prochaine mise à jour.
+<sup>1</sup> Si le Tribunal fédéral ou une autre autorité compétente annule tout ou partie d'un acte législatif, le Conseil d'Etat en prend acte et fait publier un avis à ce sujet dans le Recueil officiel. Les dispositions annulées sont retirées des publications systématiques.
 
 <sup>2</sup> S'il y a lieu de poser de nouvelles règles qui relèvent de la compétence du Grand Conseil, le Conseil d'Etat peut arrêter une solution provisoire.
 
@@ -300,6 +344,41 @@ BL/AGS 2001 f 461 / d 468
 | 16.10.2001 | Acte | acte de base | 01.01.2002 | BL/AGS 2001 f 461 / d 468 |
 | 06.09.2006 | Art. 1 | modifié | 01.01.2007 | 2006_099 |
 | 06.09.2006 | Art. 5 | modifié | 01.01.2007 | 2006_099 |
+| 03.11.2016 | Art. 3 al. 1, b) | modifié | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 3 al. 1, c) | abrogé | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 3 al. 3 | modifié | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 3 al. 4 | modifié | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 3a | introduit | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 6 al. 2 | modifié | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 6 al. 3 | abrogé | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 7 al. 1 | modifié | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 7 al. 2 | modifié | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 7 al. 3 | abrogé | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 7 al. 4 | abrogé | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Section 2.4 | modifié | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 8 | titre modifié | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 8 al. 1 | modifié | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 8 al. 2 | modifié | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 8 al. 3 | modifié | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 8a | introduit | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 8b | introduit | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 8c | introduit | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 10 al. 1 | modifié | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 10 al. 2 | modifié | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 10 al. 3 | abrogé | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 10 al. 4 | abrogé | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 12 al. 2 | abrogé | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 14 al. 2 | modifié | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 19 al. 4 | abrogé | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 21 | titre modifié | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 21 al. 1 | modifié | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 21 al. 1, a) | introduit | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 21 al. 1, b) | introduit | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 21 al. 2 | modifié | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 21a | introduit | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 24 al. 1 | modifié | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 24a | introduit | 01.01.2019 | 2016_142 |
+| 03.11.2016 | Art. 25 al. 1 | modifié | 01.01.2019 | 2016_142 |
 
 # Tableau des modifications – Par article
 
@@ -307,6 +386,41 @@ BL/AGS 2001 f 461 / d 468
 |---|---|---|---|---|
 | Acte | acte de base | 16.10.2001 | 01.01.2002 | BL/AGS 2001 f 461 / d 468 |
 | Art. 1 | modifié | 06.09.2006 | 01.01.2007 | 2006_099 |
+| Art. 3 al. 1, b) | modifié | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 3 al. 1, c) | abrogé | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 3 al. 3 | modifié | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 3 al. 4 | modifié | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 3a | introduit | 03.11.2016 | 01.01.2019 | 2016_142 |
 | Art. 5 | modifié | 06.09.2006 | 01.01.2007 | 2006_099 |
+| Art. 6 al. 2 | modifié | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 6 al. 3 | abrogé | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 7 al. 1 | modifié | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 7 al. 2 | modifié | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 7 al. 3 | abrogé | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 7 al. 4 | abrogé | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Section 2.4 | modifié | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 8 | titre modifié | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 8 al. 1 | modifié | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 8 al. 2 | modifié | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 8 al. 3 | modifié | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 8a | introduit | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 8b | introduit | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 8c | introduit | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 10 al. 1 | modifié | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 10 al. 2 | modifié | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 10 al. 3 | abrogé | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 10 al. 4 | abrogé | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 12 al. 2 | abrogé | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 14 al. 2 | modifié | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 19 al. 4 | abrogé | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 21 | titre modifié | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 21 al. 1 | modifié | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 21 al. 1, a) | introduit | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 21 al. 1, b) | introduit | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 21 al. 2 | modifié | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 21a | introduit | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 24 al. 1 | modifié | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 24a | introduit | 03.11.2016 | 01.01.2019 | 2016_142 |
+| Art. 25 al. 1 | modifié | 03.11.2016 | 01.01.2019 | 2016_142 |
 
 [^1]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2002 (ACE 04.12.2001).
