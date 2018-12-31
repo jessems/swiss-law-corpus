@@ -4,455 +4,225 @@ sr: "173.711.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/315"
 title: "Verordnung der Bundesversammlung vom 13. Dezember 2002 über das Arbeitsverhältnis und die Besoldung der Richter und Richterinnen des Bundesverwaltungsgerichts, der ordentlichen Richter und Richterinnen des Bundesstrafgerichts und der hauptamtlichen Richter und Richterinnen des Bundespatentgerichts (Richterverordnung)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/315/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-315-20180101-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/315/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2003-315-20190101-de-xml-5.xml"
+format: "akn"
 ---
 
-Verordnung der Bundesversammlung
-
 173.711.2
 
-über das Arbeitsverhältnis und die Besoldung der Richter und
-Richterinnen des Bundesverwaltungsgerichts, der ordentlichen Richter
-und Richterinnen des Bundesstrafgerichts und der hauptamtlichen
-Richter und Richterinnen des Bundespatentgerichts
-(Richterverordnung)1
-vom 13. Dezember 2002 (Stand am 1. Januar 2018)
+Verordnung der Bundesversammlung<br>über das Arbeitsverhältnis und die Besoldung der Richter und <br>Richterinnen des Bundesverwaltungsgerichts, der ordentlichen Richter und Richterinnen des Bundesstrafgerichts und der hauptamtlichen Richter und Richterinnen des Bundespatentgerichts
+
+(Richterverordnung)[^1]
+
+vom 13. Dezember 2002 (Stand am 1. Januar 2019)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 46 Absatz 3 des Strafbehördenorganisationsgesetzes
-vom 19. März 20102,3
-auf Artikel 13 Absatz 3 des Verwaltungsgerichtsgesetzes vom 17. Juni 20054 und
-auf Artikel 17 des Patentgerichtsgesetzes vom 20. März 20095,
-nach Einsicht in die Botschaft des Bundesrates vom 28. Februar 20016,
-nach Einsicht in den Zusatzbericht der Kommission für Rechtsfragen
-des Ständerates vom 23. Mai 20027,8
+
+gestützt auf Artikel 46 Absatz 3 des Strafbehördenorganisationsgesetzes <br>vom 19. März 2010[^2],[^3]<br>auf Artikel 13 Absatz 3 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^4] und <br>auf Artikel 17 des Patentgerichtsgesetzes vom 20. März 2009[^5], <br>nach Einsicht in die Botschaft des Bundesrates vom 28. Februar 2001[^6], <br>nach Einsicht in den Zusatzbericht der Kommission für Rechtsfragen <br>des Ständerates vom 23. Mai 2002[^7],[^8]
+
 beschliesst:
 
-1. Abschnitt: Gegenstand
-Art. 19
-Diese Verordnung regelt das Arbeitsverhältnis und die Besoldung der Richter und
-Richterinnen des Bundesverwaltungsgerichts, der ordentlichen Richter und Richterinnen des Bundesstrafgerichts und der hauptamtlichen Richter und Richterinnen des
-Bundespatentgerichts.
+# 1. Abschnitt: Gegenstand
 
-AS 2003 2159
-1
-Fassung gemäss Art. 2 Ziff. 2 der V der BVers vom 13. Dez. 2013 über die Taggelder und
-Vergütungen der nebenamtlichen Richter und Richterinnen am Bundesstrafgericht, in
-Kraft seit 1. Jan. 2014 (AS 2013 5379; BBl 2013 2951 2965).
-2
-SR 173.71
-3
-Fassung gemäss Ziff. I der V der BVers vom 16. März 2012, in Kraft seit 1. April 2012
-(AS 2012 1641; BBl 2011 8995 9013).
-4
-SR 173.32
-5
-SR 173.41
-6
-BBl 2001 4202
-7
-BBl 2002 5903
-8
-Bereinigt gemäss Ziff. I der V der BVers vom 19. März 2010, in Kraft seit 1. April 2010
-(AS 2010 1213; BBl 2010 1707 1719).
-9
-Fassung gemäss Art. 2 Ziff. 2 der V der BVers vom 13. Dez. 2013 über die Taggelder und
-Vergütungen der nebenamtlichen Richter und Richterinnen am Bundesstrafgericht, in
-Kraft seit 1. Jan. 2014 (AS 2013 5379; BBl 2013 2951 2965).
+###### Art. 1[^9]
 
-1
+Diese Verordnung regelt das Arbeitsverhältnis und die Besoldung der Richter und Richterinnen des Bundesverwaltungsgerichts, der ordentlichen Richter und Richterinnen des Bundesstrafgerichts und der hauptamtlichen Richter und Richterinnen des Bundespatentgerichts.
 
-173.711.2
+# 2. Abschnitt: Begründung und Auflösung des Arbeitsverhältnisses
 
-Eidgenössische richterliche Behörden
+###### Art. 2 Begründung des Arbeitsverhältnisses
 
-2. Abschnitt: Begründung und Auflösung des Arbeitsverhältnisses
-Art. 2
+<sup>1</sup> Das Arbeitsverhältnis wird durch zustimmungsbedürftige Wahlverfügung der Bundesversammlung begründet.
 
-Begründung des Arbeitsverhältnisses
+<sup>2</sup> Die Einzelheiten des Arbeitsverhältnisses (Beginn, Beschäftigungsgrad, Anfangslohn, berufliche Vorsorge) werden durch die Gerichtskommission festgelegt; die Festlegung erfolgt in der Regel vor der Wahl und unter deren Vorbehalt.
 
-1 Das
+###### Art. 3[^10] Amtsdauer
 
-Arbeitsverhältnis wird durch zustimmungsbedürftige Wahlverfügung der
-Bundesversammlung begründet.
+Die Amtsdauer richtet sich nach Artikel 48 des Strafbehördenorganisationsgesetzes vom 19. März 2010, nach Artikel 9 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005 und nach Artikel 13 des Patentgerichtsgesetzes vom 20. März 2009.
 
-2 Die Einzelheiten des Arbeitsverhältnisses (Beginn, Beschäftigungsgrad, Anfangs-
+###### Art. 4 Kündigung
 
-lohn, berufliche Vorsorge) werden durch die Gerichtskommission festgelegt; die
-Festlegung erfolgt in der Regel vor der Wahl und unter deren Vorbehalt.
-Art. 310
+<sup>1</sup> Der Richter oder die Richterin kann das Arbeitsverhältnis auf Ende jedes Monats unter Einhaltung einer Kündigungsfrist von sechs Monaten kündigen.
 
-Amtsdauer
+<sup>2</sup> Die Gerichtskommission kann dem Richter oder der Richterin im Einzelfall eine kürzere Kündigungsfrist zugestehen, wenn keine wesentlichen Interessen entgegenstehen.
 
-Die Amtsdauer richtet sich nach Artikel 9 des Strafgerichtsgesetzes vom 4. Oktober
-2002, nach Artikel 9 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005 und nach
-Artikel 13 des Patentgerichtsgesetzes vom 20. März 2009.
-Art. 4
+# 3. Abschnitt: Besoldung
 
-Kündigung
+###### Art. 5[^11] Lohn
 
-1 Der Richter oder die Richterin kann das Arbeitsverhältnis auf Ende jedes Monats
+<sup>1</sup> Der Lohn der Richter und Richterinnen entspricht dem Höchstbetrag der Lohnklasse 33 nach Artikel 36 der Bundespersonalverordnung vom 3. Juli 2001[^12].
 
-unter Einhaltung einer Kündigungsfrist von sechs Monaten kündigen.
-2 Die Gerichtskommission kann dem Richter oder der Richterin im Einzelfall eine
+<sup>2</sup>
 
-kürzere Kündigungsfrist zugestehen, wenn keine wesentlichen Interessen entgegenstehen.
+Der Höchstbetrag gilt für Personen, die:
 
-3. Abschnitt: Besoldung
-Art. 511
+- a. das 45. Altersjahr vollendet haben oder im laufenden Kalenderjahr vollenden; und
+- b. die Richterfunktion nach dieser Verordnung oder hauptamtlich an einem kantonalen oberen Gericht oder eine leitende Funktion in der Strafverfolgung mindestens 48 Monate ausgeübt haben.
 
-Lohn
+<sup>3</sup> Der Höchstbetrag wird um 7,5 Prozent reduziert für Personen, die eines der beiden Kriterien nach Absatz 2 nicht erfüllen. Er wird um 15 Prozent reduziert für Personen, die beide Kriterien nicht erfüllen.
 
-1 Der Lohn der Richter und Richterinnen entspricht dem Höchstbetrag der Lohn-
+###### Art. 6[^13] Präsidialzulagen
 
-klasse 33 nach Artikel 36 der Bundespersonalverordnung vom 3. Juli 200112.
-2 Der Höchstbetrag gilt für Personen, die:
+<sup>1</sup> Die Präsidenten oder Präsidentinnen des Bundesstrafgerichts, des Bundesverwaltungsgerichts und des Bundespatentgerichts erhalten eine nicht versicherte Präsidialzulage von 30 000 Franken pro Jahr.[^14]
 
-a.
+<sup>2</sup> Die Vizepräsidenten oder Vizepräsidentinnen des Bundesstrafgerichts und des Bundesverwaltungsgerichts sowie der hauptamtliche Vizepräsident oder die hauptamtliche Vizepräsidentin des Bundespatentgerichts erhalten eine nicht versicherte Präsidialzulage von 20 000 Franken pro Jahr.[^15]
 
-das 45. Altersjahr vollendet haben oder im laufenden Kalenderjahr vollenden; und
+<sup>3</sup> Die Präsidenten oder Präsidentinnen der Kammern des Bundesstrafgerichts und die Präsidenten oder Präsidentinnen der Abteilungen des Bundesverwaltungsgerichts erhalten eine nicht versicherte Präsidialzulage von 10 000 Franken pro Jahr.
 
-b.
+<sup>4</sup> Die Präsidenten und Präsidentinnen der Kammern des Bundesverwaltungsgerichts und die Vizepräsidenten und Vizepräsidentinnen der Kammern des Bundesstrafgerichts erhalten eine nicht versicherte Präsidialzulage von 5000 Franken pro Jahr.[^16]
 
-die Richterfunktion nach dieser Verordnung oder hauptamtlich an einem
-kantonalen oberen Gericht oder eine leitende Funktion in der Strafverfolgung mindestens 48 Monate ausgeübt haben.
+<sup>5</sup> Wer gleichzeitig mehrere Präsidialfunktionen ausübt, erhält die höchste der für diese Funktionen vorgesehenen Zulagen.[^17]
 
-3 Der Höchstbetrag wird um 7,5 Prozent reduziert für Personen, die eines der beiden
+###### Art. 6a[^18] Funktionszulage
 
-Kriterien nach Absatz 2 nicht erfüllen. Er wird um 15 Prozent reduziert für Personen, die beide Kriterien nicht erfüllen.
-10
-11
+<sup>1</sup> Die Mitglieder der Verwaltungskommission erhalten eine nicht versicherte Zulage von 10 000 Franken pro Jahr.
 
-12
+<sup>2</sup> Mitglieder der Verwaltungskommission, die zusätzlich eine Präsidialfunktion ausüben, erhalten die höchste der für ihre Funktionen vorgesehenen Zulagen.
 
-2
+<sup>3</sup> Die Absätze 1 und 2 sind auf die hauptamtlichen Mitglieder der Gerichtsleitung des Bundespatentgerichts sinngemäss anwendbar.[^19]
 
-Fassung gemäss Art. 2 der Patentrichterverordnung vom 20. März 2009, in Kraft seit
-1. März 2010 (AS 2010 529; BBl 2008 455).
-Fassung gemäss Ziff. I der V der BVers vom 15. Dez. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 7315; BBl 2017 3497 3925). Siehe auch die UeB dieser Änd. am Schluss des
-Textes.
-SR 172.220.111.3
+###### Art. 7[^20] Ortszuschlag, Teuerungsausgleich, Zulagen
 
-Richterverordnung
+Der Ortszuschlag, der Teuerungsausgleich, die Familienzulage, die ergänzenden Leistungen zur Familienzulage, die Zulage für Verwandtschaftsunterstützung sowie die Vergütung für Kosten der familienergänzenden Kinderbetreuung richten sich nach den Bestimmungen über das Arbeitsverhältnis des Personals der Bundesverwaltung.
 
-173.711.2
-
-3 Der Lohn erhöht sich auf den 1. Januar jedes Jahres um 3 Prozent des Höchst-
-
-betrags der Lohnklasse 33, bis er diesen Höchstbetrag erreicht.13
-Art. 614
-
-Präsidialzulagen
-
-1 Die Präsidenten oder Präsidentinnen des Bundesstrafgerichts, des Bundesverwal-
-
-tungsgerichts und des Bundespatentgerichts erhalten eine nicht versicherte Präsidialzulage von 30 000 Franken pro Jahr.15
-2 Die
-
-Vizepräsidenten oder Vizepräsidentinnen des Bundesstrafgerichts und des
-Bundesverwaltungsgerichts sowie der hauptamtliche Vizepräsident oder die hauptamtliche Vizepräsidentin des Bundespatentgerichts erhalten eine nicht versicherte
-Präsidialzulage von 20 000 Franken pro Jahr.16
-
-3 Die Präsidenten oder Präsidentinnen der Kammern des Bundesstrafgerichts und die
-
-Präsidenten oder Präsidentinnen der Abteilungen des Bundesverwaltungsgerichts
-erhalten eine nicht versicherte Präsidialzulage von 10 000 Franken pro Jahr.
-4 Die Präsidenten oder Präsidentinnen der Kammern des Bundesverwaltungsgerichts
-
-erhalten eine nicht versicherte Präsidialzulage von 5000 Franken pro Jahr.17
-5 Wer gleichzeitig mehrere Präsidialfunktionen ausübt, erhält die höchste der für
-
-diese Funktionen vorgesehenen Zulagen.18
-Art. 6a19
-
-Funktionszulage
-
-1 Die Mitglieder der Verwaltungskommission erhalten eine nicht versicherte Zulage
-
-von 10 000 Franken pro Jahr.
-2 Mitglieder der Verwaltungskommission, die zusätzlich eine Präsidialfunktion aus-
-
-üben, erhalten die höchste der für ihre Funktionen vorgesehenen Zulagen.
-3 Die Absätze 1 und 2 sind auf die hauptamtlichen Mitglieder der Gerichtsleitung
-
-des Bundespatentgerichts sinngemäss anwendbar.20
-
-13
-14
-15
-16
-17
-18
-19
-20
-
-Fassung gemäss Ziff. I der V der BVers vom 16. März 2012, in Kraft seit 1. April 2012
-(AS 2012 1641; BBl 2011 8995 9013).
-Fassung gemäss Art. 2 der Richterstellenverordnung vom 17. Juni 2005, in Kraft seit
-1. Jan. 2007 (AS 2006 2627; BBl 2004 4787).
-Fassung gemäss Ziff. I der V der BVers vom 19. März 2010, in Kraft seit 1. April 2010
-(AS 2010 1213; BBl 2010 1707 1719).
-Fassung gemäss Ziff. I der V der BVers vom 19. März 2010, in Kraft seit 1. April 2010
-(AS 2010 1213; BBl 2010 1707 1719).
-Eingefügt durch Ziff. I der V der BVers vom 6. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4217; BBl 2006 2165).
-Eingefügt durch Ziff. I der V der BVers vom 6. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4217; BBl 2006 2165).
-Eingefügt durch Ziff. I der V der BVers vom 6. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4217; BBl 2006 2165).
-Eingefügt durch Ziff. I der V der BVers vom 19. März 2010, in Kraft seit 1. April 2010
-(AS 2010 1213; BBl 2010 1707 1719).
-
-3
-
-173.711.2
-Art. 721
-
-Eidgenössische richterliche Behörden
-
-Ortszuschlag, Teuerungsausgleich, Zulagen
-
-Der Ortszuschlag, der Teuerungsausgleich, die Familienzulage, die ergänzenden
-Leistungen zur Familienzulage, die Zulage für Verwandtschaftsunterstützung sowie
-die Vergütung für Kosten der familienergänzenden Kinderbetreuung richten sich
-nach den Bestimmungen über das Arbeitsverhältnis des Personals der Bundesverwaltung.
-Art. 8
-
-Besoldung bei Teilzeitbeschäftigung
+###### Art. 8 Besoldung bei Teilzeitbeschäftigung
 
 Bei Richtern und Richterinnen mit Teilpensum entsprechen der Lohn, der Ortszuschlag und die Zulagen dem Beschäftigungsgrad.
 
-4. Abschnitt: Sozialleistungen
-Art. 9
-1 Die Leistungen des Arbeitgebers an die Richter und Richterinnen bei Arbeitsver-
+# 4. Abschnitt: Sozialleistungen
 
-hinderung wegen Krankheit, Unfall, Invalidität, Militär-, Zivilschutz- und Zivildienst und bei Mutterschaft sowie die Leistungen des Arbeitgebers an die Hinterbliebenen beim Tod eines Richters oder einer Richterin richten sich nach den
-Bestimmungen über das Arbeitsverhältnis des Personals der Bundesverwaltung.
-2 Die Richter und Richterinnen sind bis zum vollendeten 65. Altersjahr bei der
+###### Art. 9
 
-Pensionskasse des Bundes PUBLICA (Vorsorgewerk Bund) gegen die wirtschaftlichen Folgen von Alter, Tod und Invalidität versichert.22
-3 Nach
+<sup>1</sup> Die Leistungen des Arbeitgebers an die Richter und Richterinnen bei Arbeitsverhinderung wegen Krankheit, Unfall, Invalidität, Militär‑, Zivilschutz- und Zivildienst und bei Mutterschaft sowie die Leistungen des Arbeitgebers an die Hinterbliebenen beim Tod eines Richters oder einer Richterin richten sich nach den Bestimmungen über das Arbeitsverhältnis des Personals der Bundesverwaltung.
 
-Vollendung des 65. Altersjahrs wird die Altersvorsorge auf Antrag des
-Richters oder der Richterin bis zum gesetzlichen Altersrücktritt weitergeführt. Das
-zuständige Gericht finanziert die Sparbeiträge des Arbeitgebers.23
+<sup>2</sup> Die Richter und Richterinnen sind bis zum vollendeten 65. Altersjahr bei der Pensionskasse des Bundes PUBLICA (Vorsorgewerk Bund) gegen die wirtschaftlichen Folgen von Alter, Tod und Invalidität versichert.[^21]
 
-5. Abschnitt: Arbeitszeit, Ferien, Urlaub
-Art. 1024
+<sup>3</sup> Nach Vollendung des 65. Altersjahrs wird die Altersvorsorge auf Antrag des Richters oder der Richterin bis zum gesetzlichen Altersrücktritt weitergeführt. Das zuständige Gericht finanziert die Sparbeiträge des Arbeitgebers.[^22]
 
-Arbeitszeit
+# 5. Abschnitt: Arbeitszeit, Ferien, Urlaub
 
-1 Die Vertrauensarbeitszeit und die entsprechenden Entschädigungen richten sich
+###### Art. 10[^23] Arbeitszeit
 
-nach den Bestimmungen über das Arbeitsverhältnis des Personals der Bundesverwaltung. Ausnahmen von der Barvergütung bedürfen der Zustimmung der Verwaltungskommission beziehungsweise der Gerichtsleitung.
+<sup>1</sup> Die Vertrauensarbeitszeit und die entsprechenden Entschädigungen richten sich nach den Bestimmungen über das Arbeitsverhältnis des Personals der Bundesverwaltung. Ausnahmen von der Barvergütung bedürfen der Zustimmung der Verwaltungskommission beziehungsweise der Gerichtsleitung.
 
-21
-22
-23
-24
+<sup>2</sup> Bei der Berechnung von Teilzeitpensen werden für ein volles Pensum 41,5 Stunden pro Woche eingesetzt.[^24]
 
-4
+<sup>3</sup> Für die Feiertage und ihre Anrechnung als bezahlter Urlaub gelten die Bestimmungen über das Arbeitsverhältnis des Personals der Bundesverwaltung.[^25]
 
-Fassung gemäss Ziff. I der V der BVers vom 15. Dez. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 7315; BBl 2017 3497 3925).
-Eingefügt durch Ziff. I der V der BVers vom 16. März 2012, in Kraft seit 1. April 2012
-(AS 2012 1641; BBl 2011 8995 9013).
-Eingefügt durch Ziff. I der V der BVers vom 16. März 2012, in Kraft seit 1. April 2012
-(AS 2012 1641; BBl 2011 8995 9013).
-Fassung gemäss Ziff. I der V der BVers vom 16. März 2012, in Kraft seit 1. April 2012
-(AS 2012 1641; BBl 2011 8995 9013).
+###### Art. 11 Ferien
 
-Richterverordnung
+<sup>1</sup>
 
-173.711.2
+Die Richter und Richterinnen haben pro Kalenderjahr Anspruch auf Ferien von:
 
-2 Bei der Berechnung von Teilzeitpensen werden für ein volles Pensum 41,5 Stun-
+- a. 5 Wochen bis und mit dem Kalenderjahr, in dem sie das 49. Altersjahr vollenden;
+- b. 6 Wochen vom Beginn des Kalenderjahres, in dem sie das 50. Altersjahr vollenden;
+- c. 7 Wochen vom Beginn des Kalenderjahres, in dem sie das 60. Altersjahr vollenden.
 
-den pro Woche eingesetzt.25
-3 Für die Feiertage und ihre Anrechnung als bezahlter Urlaub gelten die Bestimmun-
+<sup>2</sup> Ferien sind grundsätzlich in dem Kalenderjahr zu beziehen, in welchem der Anspruch entsteht. Ist dies nicht möglich, so sind sie im Folgejahr zu beziehen.
 
-gen über das Arbeitsverhältnis des Personals der Bundesverwaltung.26
-Art. 11
+###### Art. 12 Urlaub
 
-Ferien
+<sup>1</sup> Die Verwaltungskommission beziehungsweise die Gerichtsleitung kann einem Richter oder einer Richterin auf Gesuch Urlaub erteilen.[^26]
 
-1 Die Richter und Richterinnen haben pro Kalenderjahr Anspruch auf Ferien von:
+<sup>2</sup> Bei der Beurteilung des Gesuchs berücksichtigt sie die Bestimmungen, die für den Urlaub des Personals der Bundesverwaltung gelten.
 
-a.
+# 6. Abschnitt: Auslagenersatz
 
-5 Wochen bis und mit dem Kalenderjahr, in dem sie das 49. Altersjahr vollenden;
+###### Art. 13
 
-b.
+<sup>1</sup> Den Richtern und Richterinnen werden die Mehrauslagen ersetzt, die ihnen durch berufliche Einsätze entstehen.
 
-6 Wochen vom Beginn des Kalenderjahres, in dem sie das 50. Altersjahr
-vollenden;
+<sup>2</sup>
 
-c.
+Es gelten sinngemäss die vom Eidgenössischen Finanzdepartement für das Bundespersonal festgelegten Ansätze betreffend:
 
-7 Wochen vom Beginn des Kalenderjahres, in dem sie das 60. Altersjahr
-vollenden.
+- a. Mahlzeiten, Unterkunft und Reise;
+- b. Dienstreisen ins Ausland;
+- c. die Teilnahme an internationalen Konferenzen;
+- d. den Umzug aus dienstlichen Gründen;
+- e. Repräsentationsauslagen.
 
-2 Ferien sind grundsätzlich in dem Kalenderjahr zu beziehen, in welchem der An-
+# 7. Abschnitt: Pflichten der Richter und Richterinnen
 
-spruch entsteht. Ist dies nicht möglich, so sind sie im Folgejahr zu beziehen.
-Art. 12
-
-Urlaub
-
-1 Die
-
-Verwaltungskommission beziehungsweise die Gerichtsleitung kann einem
-Richter oder einer Richterin auf Gesuch Urlaub erteilen.27
-2 Bei der Beurteilung des Gesuchs berücksichtigt sie die Bestimmungen, die für den
-
-Urlaub des Personals der Bundesverwaltung gelten.
-
-6. Abschnitt: Auslagenersatz
-Art. 13
-1 Den Richtern und Richterinnen werden die Mehrauslagen ersetzt, die ihnen durch
-
-berufliche Einsätze entstehen.
-2 Es gelten sinngemäss die vom Eidgenössischen Finanzdepartement für das Bun-
-
-despersonal festgelegten Ansätze betreffend:
-
-25
-26
-27
-
-a.
-
-Mahlzeiten, Unterkunft und Reise;
-
-b.
-
-Dienstreisen ins Ausland;
-
-c.
-
-die Teilnahme an internationalen Konferenzen;
-
-Fassung gemäss Ziff. I der V der BVers vom 15. Dez. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 7315; BBl 2017 3497 3925).
-Eingefügt durch Ziff. I der V der BVers vom 15. Dez. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 7315; BBl 2017 3497 3925).
-Fassung gemäss Ziff. I der V der BVers vom 16. März 2012, in Kraft seit 1. April 2012
-(AS 2012 1641; BBl 2011 8995 9013).
-
-5
-
-173.711.2
-
-Eidgenössische richterliche Behörden
-
-d.
-
-den Umzug aus dienstlichen Gründen;
-
-e.
-
-Repräsentationsauslagen.
-
-7. Abschnitt: Pflichten der Richter und Richterinnen
-Art. 14
-
-Wohnsitz
+###### Art. 14 Wohnsitz
 
 Die Richter und Richterinnen müssen in der Schweiz wohnen.
-Art. 15
 
-Amtsgeheimnis
+###### Art. 15 Amtsgeheimnis
 
-1 Die Richter und Richterinnen sind verpflichtet, das Amtsgeheimnis über Tatsachen
+<sup>1</sup> Die Richter und Richterinnen sind verpflichtet, das Amtsgeheimnis über Tatsachen zu wahren, die ihnen bei der Ausübung ihres Amtes zur Kenntnis gelangen und die nach ihrer Natur vertraulich sind.
 
-zu wahren, die ihnen bei der Ausübung ihres Amtes zur Kenntnis gelangen und die
-nach ihrer Natur vertraulich sind.
-2 Die Verwaltungskommission beziehungsweise die Gerichtsleitung gilt als vorge-
+<sup>2</sup> Die Verwaltungskommission beziehungsweise die Gerichtsleitung gilt als vorgesetzte Behörde, die für die Entbindung vom Amtsgeheimnis zuständig ist (Art. 320 Ziff. 2 des Strafgesetzbuches[^27]).[^28]
 
-setzte Behörde, die für die Entbindung vom Amtsgeheimnis zuständig ist (Art. 320
-Ziff. 2 des Strafgesetzbuches28).29
+# 7a. Abschnitt:[^29] Entschädigung bei Auflösung des Arbeitsverhältnisses
 
-7a. Abschnitt:30 Entschädigung bei Auflösung des Arbeitsverhältnisses
-Art. 15a
-1 Die Verwaltungskommission beziehungsweise die Gerichtsleitung kann einem
-Richter oder einer Richterin bei Auflösung des Arbeitsverhältnisses eine Entschädigung im Umfang von höchstens einem Jahreslohn zusprechen, wenn der Einzelfall
-dies rechtfertigt. Sie berücksichtigt dabei insbesondere das Alter, die berufliche und
-persönliche Situation, die Dauer der Amtstätigkeit der betreffenden Person und die
-Umstände der Auflösung des Arbeitsverhältnisses.
-2 Die Ausrichtung einer Entschädigung bedarf der Zustimmung der Finanzdelega-
+###### Art. 15a
 
-tion der eidgenössischen Räte.
-3 Eine Entschädigung ist ausgeschlossen, wenn die betreffende Person:
+<sup>1</sup> Die Verwaltungskommission beziehungsweise die Gerichtsleitung kann einem Richter oder einer Richterin bei Auflösung des Arbeitsverhältnisses eine Entschädigung im Umfang von höchstens einem Jahreslohn zusprechen, wenn der Einzelfall dies rechtfertigt. Sie berücksichtigt dabei insbesondere das Alter, die berufliche und persönliche Situation, die Dauer der Amtstätigkeit der betreffenden Person und die Umstände der Auflösung des Arbeitsverhältnisses.
 
-28
-29
-30
+<sup>2</sup> Die Ausrichtung einer Entschädigung bedarf der Zustimmung der Finanzdelegation der eidgenössischen Räte.
 
-6
+<sup>3</sup>
 
-a.
+Eine Entschädigung ist ausgeschlossen, wenn die betreffende Person:
 
-infolge Erreichens des gesetzlichen Rücktrittsalters aus dem Amt ausscheidet;
+- a. infolge Erreichens des gesetzlichen Rücktrittsalters aus dem Amt ausscheidet;
+- b. wegen schwerer Verletzung von Amtspflichten des Amtes enthoben oder nicht wiedergewählt worden ist; oder
+- c. aus freien Stücken das Arbeitsverhältnis gekündigt hat oder zur Wiederwahl nicht mehr antritt.
 
-b.
+<sup>4</sup> Die Entschädigung wird in Form einer Kapitalleistung ausgerichtet.
 
-wegen schwerer Verletzung von Amtspflichten des Amtes enthoben oder
-nicht wiedergewählt worden ist; oder
+<sup>5</sup>
 
-c.
+Sie muss ganz oder teilweise zurückerstattet werden, wenn:
 
-aus freien Stücken das Arbeitsverhältnis gekündigt hat oder zur Wiederwahl
-nicht mehr antritt.
-SR 311.0
-Fassung gemäss Ziff. I der V der BVers vom 16. März 2012, in Kraft seit 1. April 2012
-(AS 2012 1641; BBl 2011 8995 9013).
-Eingefügt durch Ziff. I 1 der V der BVers vom 19. Juni 2015 über Entschädigungen bei
-Auflösung des Arbeitsverhältnisses, in Kraft seit 1. Juli 2015 und erstmals gültig für die
-Wahlen ab 2015 (AS 2015 2057; BBl 2015 2211 2235).
+- a. die betreffende Person innerhalb eines Jahres nach der Auflösung des Arbeitsverhältnisses ein neues Arbeitsverhältnis eingeht; und
+- b. die Verwaltungskommission beziehungsweise die Gerichtsleitung unter Berücksichtigung der Höhe der Entschädigung, der Anzahl Monate ohne Arbeitsverhältnis und der Höhe des neuen Einkommens eine Rückerstattung für angemessen hält.
 
-Richterverordnung
+# 8. Abschnitt: Schlussbestimmung
 
-173.711.2
+###### Art. 16
 
-4 Die Entschädigung wird in Form einer Kapitalleistung ausgerichtet.
-5 Sie muss ganz oder teilweise zurückerstattet werden, wenn:
-
-a.
-
-die betreffende Person innerhalb eines Jahres nach der Auflösung des Arbeitsverhältnisses ein neues Arbeitsverhältnis eingeht; und
-
-b.
-
-die Verwaltungskommission beziehungsweise die Gerichtsleitung unter Berücksichtigung der Höhe der Entschädigung, der Anzahl Monate ohne Arbeitsverhältnis und der Höhe des neuen Einkommens eine Rückerstattung
-für angemessen hält.
-
-8. Abschnitt: Schlussbestimmung
-Art. 16
 Diese Verordnung der Bundesversammlung tritt mit dem Inkrafttreten des Strafgerichtsgesetzes vom 4. Oktober 2002 auf den 1. August 2003 in Kraft.
 
-Schlussbestimmung zur Änderung vom 6. Oktober 200631
-Für die Richter und Richterinnen des Bundesstrafgerichts, die von der Bundesversammlung am 1. Oktober 2003 gewählt worden sind, gilt Artikel 5 Absatz 3 in der
-Fassung vom 6. Oktober 2006 erst ab Beginn der zweiten Amtsdauer.
+# Schlussbestimmung zur Änderung vom 6. Oktober 2006[^30]
 
-Übergangsbestimmung zur Änderung vom 15. Dezember 201732
-Richter und Richterinnen, deren Lohn beim Inkrafttreten der vorliegenden Änderung
-den Betrag nach Artikel 5 übersteigt, beziehen den bisherigen Lohn unverändert
-weiter. Der Lohn ist vom Teuerungsausgleich ausgenommen, solange er über dem
-Betrag nach Artikel 5 liegt.
+Für die Richter und Richterinnen des Bundesstrafgerichts, die von der Bundesversammlung am 1. Oktober 2003 gewählt worden sind, gilt Artikel 5 Absatz 3 in der Fassung vom 6. Oktober 2006 erst ab Beginn der zweiten Amtsdauer.
 
-31
-32
+# Übergangsbestimmung zur Änderung vom 15. Dezember 2017[^31]
 
-AS 2006 4217; BBl 2006 2165
-AS 2017 7315; BBl 2017 3497 3925
+Richter und Richterinnen, deren Lohn beim Inkrafttreten der vorliegenden Änderung den Betrag nach Artikel 5 übersteigt, beziehen den bisherigen Lohn unverändert weiter. Der Lohn ist vom Teuerungsausgleich ausgenommen, solange er über dem Betrag nach Artikel 5 liegt.
 
-7
-
-173.711.2
-
-8
-
-Eidgenössische richterliche Behörden
+[^1]: Fassung gemäss Art. 2 Ziff. 2 der V der BVers vom 13. Dez. 2013 über die Taggelder und Vergütungen der nebenamtlichen Richter und Richterinnen am Bundesstrafgericht, in Kraft seit 1. Jan. 2014 (AS 2013 5379; BBl 2013 29512965).
+[^2]: SR 173.71
+[^3]: Fassung gemäss Ziff. I der V der BVers vom 16. März 2012, in Kraft seit 1. April 2012 (AS 2012 1461; BBl 2011 8995 9013).
+[^4]: SR 173.32
+[^5]: SR 173.41
+[^6]: BBl 2001 4202
+[^7]: BBl 2002 5903
+[^8]: Bereinigt gemäss Ziff. I der V der BVers vom 19. März 2010, in Kraft seit 1. April 2010 (AS 2010 1213; BBl 2010 1707 1719).
+[^9]: Fassung gemäss Art. 2 Ziff. 2 der V der BVers vom 13. Dez. 2013 über die Taggelder und Vergütungen der nebenamtlichen Richter und Richterinnen am Bundesstrafgericht, in Kraft seit 1. Jan. 2014 (AS 2013 5379; BBl 2013 29512965).
+[^10]: Fassung gemäss Ziff. I 1 der V der BVers vom 17. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1187; BBl 2013 7109, 2016 6199).
+[^11]: Fassung gemäss Ziff. I der V der BVers vom 15. Dez. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7315; BBl 2017 3497 3925). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^12]: SR 172.220.111.3
+[^13]: Fassung gemäss Art. 2 der Richterstellenverordnung vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2627; BBl 2004 4787).
+[^14]: Fassung gemäss Ziff. I der V der BVers vom 19. März 2010, in Kraft seit 1. April 2010 (AS 2010 1213; BBl 2010 1707 1719).
+[^15]: Fassung gemäss Ziff. I der V der BVers vom 19. März 2010, in Kraft seit 1. April 2010 (AS 2010 1213; BBl 2010 1707 1719).
+[^16]: Eingefügt durch Ziff. I der V der BVers vom 6. Okt. 2006 (AS 2006 4217; BBl 2006 2165). Fassung gemäss Ziff. I 1 der V der BVers vom 17. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 1187; BBl 2013 7109, 2016 6199).
+[^17]: Eingefügt durch Ziff. I der V der BVers vom 6. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4217; BBl 2006 2165).
+[^18]: Eingefügt durch Ziff. I der V der BVers vom 6. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4217; BBl 2006 2165).
+[^19]: Eingefügt durch Ziff. I der V der BVers vom 19. März 2010, in Kraft seit 1. April 2010 (AS 2010 1213; BBl 2010 1707 1719).
+[^20]: Fassung gemäss Ziff. I der V der BVers vom 15. Dez. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7315; BBl 2017 3497 3925).
+[^21]: Eingefügt durch Ziff. I der V der BVers vom 16. März 2012, in Kraft seit 1. April 2012 (AS 2012 1461; BBl 2011 8995 9013).
+[^22]: Eingefügt durch Ziff. I der V der BVers vom 16. März 2012, in Kraft seit 1. April 2012 (AS 2012 1461; BBl 2011 8995 9013).
+[^23]: Fassung gemäss Ziff. I der V der BVers vom 16. März 2012, in Kraft seit 1. April 2012 (AS 2012 1461; BBl 2011 8995 9013).
+[^24]: Fassung gemäss Ziff. I der V der BVers vom 15. Dez. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7315; BBl 2017 3497 3925).
+[^25]: Eingefügt durch Ziff. I der V der BVers vom 15. Dez. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7315; BBl 2017 3497 3925).
+[^26]: Fassung gemäss Ziff. I der V der BVers vom 16. März 2012, in Kraft seit 1. April 2012 (AS 2012 1461; BBl 2011 8995 9013).
+[^27]: SR 311.0
+[^28]: Fassung gemäss Ziff. I der V der BVers vom 16. März 2012, in Kraft seit 1. April 2012 (AS 2012 1461; BBl 2011 8995 9013).
+[^29]: Eingefügt durch Ziff. I 1 der V der BVers vom 19. Juni 2015 über Entschädigungen bei Auflösung des Arbeitsverhältnisses, in Kraft seit 1. Juli 2015 und erstmals gültig für die Wahlen ab 2015 (AS 2015 2057; BBl 2015 2211 2235).
+[^30]: AS 2006 4217; BBl 2006 2165
+[^31]: AS 2017 7315; BBl 2017 3497 3925
