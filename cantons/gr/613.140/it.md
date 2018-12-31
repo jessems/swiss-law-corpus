@@ -1,1024 +1,433 @@
 ---
 jurisdiction: "GR"
 number: "613.140"
-title: "Berechnungsansätze für die Kosten der Dienstleistungen der Kantonspolizei"
+title: "Verordnung über die Kosten für Amtshandlungen und Dienstleistungen der Kantonspolizei"
 lang: "it"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/44043/it"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/263331/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8183"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-613.140
-
-Aliquote di calcolo per le spese dei servizi della Polizia
-cantonale
-del 8 dicembre 2003 (stato 1 gennaio 2012)
-
-emanate dal Governo l'8 dicembre 2003
-
-1. Spese generali per tutti gli interventi di polizia
-Art. 1.1 *
-
-Interventi di Polizia
-
-1
-
-1.
-2.
-3.
-4.
-5.
-6.
-
-intervento della polizia in caso di incidenti stradali sulla A13: fr. 100.–
-intervento della polizia in caso di incidenti sul resto della rete stradale: fr. 90.–
-altri interventi della polizia: fr. 60.–
-denunce LCStr1) (rapporto dettagliato): fr. 100.–
-denunce LCStr (rapporto breve): fr. 60.–
-interventi particolari della polizia possono essere fatturati: fr. 80.– per persona
-e ora. Gli interventi IKAPOL e ostpol.ch si conformano alle disposizioni conformemente alla convenzione.
-
-Art. 1.2 *
+Ordinanza relativa alle spese per atti d'ufficio e servizi della Polizia cantonale (Ordinanza sulle spese di polizia, OSpePol)
 
-Spese di trasferta
-
-1
+del 18 dicembre 2018 (stato 1 gennaio 2019)
 
-1.
-2.
-3.
-4. *
-
-1)
-
-veicolo d'intervento della polizia stradale in caso di incidente:
-a)
-fr. 1.80 al km
-b)
-almeno fr. 60.– per intervento
-autofurgoni, furgoni per il trasporto delle squadre, minibus:
-a)
-fr. 1.80 al km
-b)
-almeno fr. 60.– per intervento
-furgone per il trasporto di detenuti:
-a)
-fr. 1.80 al km
-b)
-almeno fr. 60.– per intervento
-trasporto del motoscafo:
-a)
-fr. 1.80 al km
-
-RS 741.01
-
-* Tabelle con le modifiche in fondo all'atto normativo
-
-1
-
-613.140
-
-5.
-6.
-7.
-
-b)
-almeno fr. 60.– per intervento
-autopattuglie, veicoli del posto di polizia o veicoli privati:
-a)
-fr. 1.30 al km
-b)
-almeno fr. 40.– per intervento
-taxi e veicoli a noleggio: fr. 15.– più le spese effettive
-viaggi in treno: fr. 10.– più il costo dei biglietti
-
-Art. 1.3 *
-
-Tasse di telecomunicazione e postali
-
-1
-
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-
-telefono: fr. 5.– più la tassa di chiamata
-fax:
-a)
-fr. 15.– più
-b)
-fr. 1.– per ogni ulteriore pagina A4
-e-mail: fr. 15.–
-tasse postali: fr. 5.– più le spese di porto
-recapito per espresso: fr. 30.–
-invio contro rimborso: fr. 20.–
-tassa per rimborsi: fr. 20.–
-
-Art. 1.4
-
-Materiale fotografico
-
-1
-
-1.
-2.
-3.
-
-lavori di fotografi privati: fr. 30.– più i costi del fotografo
-foto del servizio fotografico della polizia scientifica: fr. 12.– al pezzo
-foto di controlli della velocità: fr. 20.–
-
-Art. 1.5 *
-
-Piani e schizzi
-
-1
-
-1.
-2.
-3.
-
-di situazioni d'incidente / luoghi di reato (anche nel rapporto d'incidente)
-a)
-fr. 70.– più
-b)
-fr. 20.– per foglio A4
-riprese fotogrammetriche, elaborate tramite autografo
-a)
-fr. 15.– per foglio A4, almeno
-b)
-valutato fr. 150.– per piano
-riprese Elcovision con analisi esterna: fr. 100.– più spese dell'analisi esterna
-
-Art. 1.6 *
-Accertamento dello stato di ebrietà / consumo di droghe / DNA
-1
-Quanto segue deve essere fatturato solo in caso di esito positivo:
-1.
-impiego dell'etilometro e della relativa cannuccia, in caso di esito positivo: fr.
-20.–
-2.
-Drugwipe: fr. 35.–
-3.
-test dell'urina: fr. 20.–
-4.
-esame rapido sul consumo di stupefacenti: fr. 80.–
-2
-
-613.140
-5.
-6.
-
-prelievo di sangue/esame delle urine da parte del medico: fr. 40.– più le spese
-del medico e dell'istituto di medicina legale, ecc.
-esame del DNA: fr. 700.–
-
-Art. 1.7
-
-Altre spese in contanti
-
-1
-
-1.
-2. *
-
-Fatture per prestazioni di terzi: fr. 10.– più le spese effettive
-Spese per lavori di traduzione: fr. 10.– più le spese effettive
-
-Art. 1.8
-Ricerca di veicoli
-1
-Contributo alle spese per veicoli recuperati:
-1.
-biciclette e ciclomotori: fr. 20.–
-2.
-motociclette: fr. 40.–
-3.
-automobili: fr. 80.–
-Art. 1.9
-
-Pubblicazioni / ricerche informatiche
-
-1
-
-1.
-2.
-3.
-
-pubblicazione per un veicolo: fr. 30.–
-pubblicazione per una persona: fr. 30.–
-una ricerca informatica per un veicolo: fr. 600.–
-
-Art. 1.10
-
-Spese legate all'impiego di materiale
-
-1
-
-1.
-2.
-3.
-
-impiego di un estintore: fr. 30.– più le spese di riempimento
-sacco mortuario: fr. 60.–
-Materiale segnaletico, in prestito ad imprenditori privati, organizzazioni, ecc.
-per 24 ore
-a)
-Tassa base: fr. 25.–
-b)
-tavole segnaletiche di tutte le dimensioni: fr. 4.–
-c)
-pali segnaletici: fr. 4.–
-d)
-lampade (batterie a secco): fr. 10.–
-e)
-lampade (alimentazione elettrica): fr. 5.–
-f)
-triopan di tutte le dimensioni: fr. 4.–
-g)
-griglia allungabile a forbice (in metallo): fr. 10.–
-
-3
-
-613.140
-2. Polizia territoriale e stradale *
-2.1. ALIQUOTE DI SPESA PER SERVIZI DELLA POLIZIA
-TERRITORIALE E STRADALE *
-Art. 2.1.1
-1
-Accompagnamento di trasporti speciali e di sostanze pericolose:
-1.
-fr. 1.80 al km
-2.
-fr. 100.– all'ora e per agente impiegato, viene calcolato ogni quarto d'ora iniziato.
-3.
-almeno fr. 120.– per intervento
-Art. 2.1.2
-1
-Tasse di pesatura in caso di constatazione di peso eccessivo (bilance a ponte e stradali mobili cantonali):
-1.
-veicoli leggeri fino ad un peso complessivo di 3,5 t: fr. 30.–
-2.
-veicoli leggeri con rimorchio, trattori a sella leggeri: fr. 35.–
-3.
-veicoli pesanti / a due assi: fr. 40.–
-4.
-veicoli pesanti con più di due assi: fr. 50.–
-5.
-trattori a sella e autotreni: fr. 60.–
-Art. 2.1.3 *
-1
-
-1.
-2.
-
-Protocollo controllo freni CCTP: da fr. 60. – a 80.–
-elevatore a forche CCTP, oltre 30 min.: fr. 50.–
-
-Art. 2.1.4 *
-1
-
-1.
-
-Tasse per misurazione profilo (in caso di mancato rispetto della massa): fr.
-30.–
-
-Art. 2.1.5 *
-1
-
-1.
-
-Rapporto di valutazione relativo a denuncia OLR (in caso di mancato rispetto
-dell'orario di lavoro e di riposo): fr. 60.–
-
-Art. 2.1.6 *
-1
-
-1.
-4
-
-Tassa d'occupazione per veicoli immobilizzati: fr. 50.– al giorno
-
-613.140
-2.2. MANIFESTAZIONI SPORTIVE
-Art. 2.2.1
-1
-Tassa d'autorizzazione da fr. 200.– a 1'000.– per lo svolgimento di manifestazioni
-sportive nel settore della Polizia stradale, secondo l'art. 15 dell'ordinanza di attuazione della legge federale sulla circolazione stradale (OLCS) emanata dal Gran Consiglio il 27.9.19771)
-Art. 2.2.2
-1
-Spese per l'intervento di polizia in caso di manifestazioni sportive (per quelle soggette all'obbligo di autorizzazione e per tutte le altre):
-1.
-spese della polizia secondo le aliquote di calcolo (spese di trasferta, tasse, spe se in contanti, costi del materiale ecc., senza spese d'intervento secondo il
-n. 1.1.)
-2.
-spese effettive secondo l'art. 23 e segg. Disp. OP2)
-3.
-supplementi per lavoro notturno e domenicale secondo regolamento cant.
-
-2.3. AUTORIZZAZIONI DI POLIZIA STRADALE
-Art. 2.3.1
-1
-Autorizzazioni speciali ORL:
-1.
-prima autorizzazione: fr. 30.–
-2.
-Prolungamenti: fr. 20.–
-3.
-in caso di denuncia il maggior onere lavorativo della polizia deve essere fatturato: fr. 80.– all'ora
-Art. 2.3.2
-1
-Autorizzazioni d'eccezione della polizia stradale secondo l'art. 2 ROLCS3)
-1.
-autorizzazione per viaggio singolo: fr. 60.–
-2.
-autorizzazione per più viaggi, valida 14 giorni: fr. 80.–
-3.
-autorizzazione permanente 1 mese: fr. 100.–
-4.
-autorizzazione permanente 3 mesi: fr. 130.–
-5.
-autorizzazione permanente 6 mesi: fr. 170.–
-6. * autorizzazione permanente 9 mesi: fr. 200.–
-7.
-autorizzazione permanente 12 mesi: fr. 230.–
-8.
-autorizzazione annuale per tragitti brevi prestabiliti: fr. 150.–
-9.
-autorizzazione con validità illimitata da: fr. 200.– a 600.–
-1)
-2)
-3)
-
-CSC 870.100
-CSC 170.410
-CSC 870.110
-
-5
-
-613.140
-Art. 2.3.3 *
-1
-Autorizzazioni per viaggi domenicali e notturni (art. 92 ONC1))
-1.
-autorizzazione per viaggio singolo: fr. 70.–
-2.
-autorizzazione per viaggi brevi (raggio locale): fr. 60.–
-3.
-autorizzazione per più viaggi valida:
-a)
-14 giorni: fr. 100.–
-b)
-1 mese: fr. 120.–
-c)
-3 mesi: fr. 150.–
-d)
-6 mesi: fr. 220.–
-e)
-9 mesi: fr. 290.–
-f)
-12 mesi: fr. 350.–
-Art. 2.3.4
-1
-Autorizzazioni d'eccezione per galleria: fr. 50.–
-Art. 2.3.5
-1
-Tassa d'urgenza per autorizzazioni da rilasciare immediatamente: fr. 20.–
-Art. 2.3.6
-1
-Tassa di elaborazione e di trascrizione: fr. 30.–
-Art. 2.4
-Controllo ciclomotori
-1
-Controllo per ciclomotore: fr. 80.– più spese di trasferta
-
-3. Polizia scientifica
-Art. 3.1
-Impiego di impianti d'allarme mobili
-1
-Montaggio e smontaggio:
-1.
-fr. 80.– all'ora, almeno
-2.
-fr. 400.– per impianto
-Art. 3.2
-Esami, ecc.
-1
-Esami di polizia scientifica, pareri, perizie ecc.
-1.
-fr. 80.– all'ora, più i costi del materiale e i costi per le fotografie secondo 1.4
-2.
-almeno fr. 250.– per caso
-
-1)
-
-6
-
-RS 741.11
-
-613.140
-Art. 3.3
-Sigilli
-1
-Tassa base: fr. 120.–
-Art. 3.4 *
-Misure chimiche per identificare un ladro
-1
-Tassa base: fr. 150.–
-Art. 3.5 *
-
-Esame dattiloscopico
-
-1
-
-1.
-2.
-
-Tassa base: fr. 80.–
-Tassa base striscio della mucosa orale: fr. 300.–
-
-4. Servizi speciali
-Art. 4.1
-
-Intervento di specialisti IT
-
-1
-
-1.
-2.
-
-assicurazione dei dati da parte di specialisti fr. 540.– per specialista/giorno
-altri interventi di specialisti fr. 120.– all'ora
-
-5. Gruppi d'intervento
-Art. 5.1 *
-
-Interventi dei granatieri
-
-1
-
-1.
-2.
-
-intervento per uomo e ora: fr. 140.–
-materiale secondo il dispendio
-
-Art. 5.2 *
-
-Sommozzatori
-
-1
-
-1.
-2.
-3.
-4.
-5.
-6.
-
-intervento fino a 20 m di profondità: fr. 120.– per uomo/ora
-intervento fino a 30 m di profondità: fr. 140.– per uomo/ora
-intervento in acque impetuose: fr. 140.– per uomo/ora
-intervento di ausiliari: fr. 80.– per uomo/ora
-impiego motoscafo: fr. 120.– all'ora
-materiale secondo il dispendio
-
-Art. 5.3 *
-
-Conduttori di cani poliziotto
-
-1
-
-1.
-2.
-
-intervento con cane: fr. 150.– per uomo/ora
-altri interventi (forfait): fr. 600.–
-7
-
-613.140
-3.
-
-materiale secondo il dispendio
-
-Art. 5.4 *
-
-Gruppo alpino
-
-1
-
-1.
-2.
-
-intervento: fr. 140.– per uomo/ora
-materiale secondo il dispendio
-
-Art. 5.5 *
-
-Capo impiego elicotteri
-
-1
-
-1.
-2.
-
-intervento: fr. 140.– per uomo/ora
-materiale secondo il dispendio
-
-Art. 5.6 *
-
-Servizio d'ordine
-
-1
-
-1.
-2.
-
-intervento: fr. 120.– per uomo/ora
-materiale secondo il dispendio
-
-6. Armi
-6.1. AUTORIZZAZIONI, PERMESSI D'ACQUISTO
-Art. 6.1.1 *
-
-…
-
-Art. 6.1.2
-1
-
-1.
-2.
-
-1)
-2)
-
-8
-
-Tassa per spese in caso di permessi non ritirati: fr. 80.–
-Per altri servizi, attestazioni, ecc. non indicate nell'ordinanza federale sulle
-armi1):fr. 20.– per caso per il resto fanno stato le tasse secondo l'ordinanza federale sulle armi, gli accessori di armi e le munizioni 2).
-
-RS 514.541
-RS 514.541
-
-613.140
-7. Esplosivi
-7.1. AUTORIZZAZIONI, PERMESSI D'ACQUISTO
-Art. 7.1.1
-1
-Permesso di vendita per esplosivi e pezzi pirotecnici conformemente all'art. 17 della legge sugli esplosivi1): fr. 250.–
-Art. 7.1.2
-1
-Permesso di vendita di pezzi pirotecnici a scopo commerciale: fr. 150.–
-Art. 7.1.3 *
-1
-Permesso per la vendita al dettaglio di pezzi pirotecnici per scopi di svago (fuochi
-d'artificio):
-1.
-cat. I: commerci in zone residenziali (capacità magazzino max. 300 kg: fr.
-100.– all'anno
-2.
-cat. II commerci fuori da zone residenziali (capacità magazzino max. 1000 kg:
-fr. 200.– all'anno
-Art. 7.1.4
-1
-Permessi d'acquisto per esplosivi e mezzi d'innesco: per permesso d'acquisto fr.
-50.–
-Art. 7.1.5
-1
-Permesso cantonale per il deposito di sostanze esplosive:
-1.
-per grandi consumatori, spese escluse: fr. 100.–
-2.
-per piccoli consumatori: fr. 50.–
-
-8. Esercizio di sistemi di rilevazione pericoli
-Art. 8.1
-
-Tasse d'allacciamento
-
-1
-
-1.
-2.
-
-1)
-
-Tassa unica secondo il dispendio effettivo: da fr. 150.– a 500.–
-Modifica del dossier dell'allarme (p. es. in caso di trasformazioni): da fr. 100.–
-a 200.–
-
-RS 941.41
-
-9
-
-613.140
-Art. 8.2
-
-Abbonamenti
-
-1
-
-1.
-2.
-3.
-
-abbonamento mensile con un criterio d'allarme: fr. 50.–
-ogni ulteriore criterio d'allarme al mese: fr. 5.–
-rilevatori d'incendio con criterio d'allarme: fr. 20.–
-
-Art. 8.3
-Tasse d'intervento in caso di falsi allarmi
-1
-Se la Polizia cantonale deve intervenire in caso di falso allarme, al proprietario
-dell'impianto vengono fatturate le seguenti tasse:
-1.
-per il primo falso allarme nel corso dell'anno civile: fr. 150.–
-2.
-per il secondo falso allarme nel corso dell'anno civile: fr. 200.–
-3.
-per il terzo fino al quinto falso allarme compreso nel corso dell'anno civile: fr.
-300.–
-4.
-per ogni ulteriore falso allarme nel corso dell'anno civile: fr. 400.–
-2
-Per l'intervento in caso di falsi allarmi di impianti d'allarme non collegati con la
-Polizia cantonale, l'importo viene maggiorato del 10 per cento.
-
-8.4. CHIAMATE D'ALLARME, SORVEGLIANZA
-Art. 8.4.1
-1
-Chiamate d'allarme da parte della Centrale per chiamate d'emergenza e di pronto
-intervento per disturbi alla condotta di gas naturale EBRAG: forfettaria annua fr.
-5000.–
-Art. 8.4.2
-1
-Sorveglianza e controllo di impianti minacciati e di impianti tecnici da parte della
-Polizia cantonale: forfettarie annue secondo accordi e contratti separati
-
-9. Trasporti di persone / Ricoveri
-9.1. TRASPORTI DI PERSONE
-Art. 9.1.1
-1
-Intervento di polizia e spese di viaggio secondo i n. 1.1 e 1.2 più eventuali altre
-spese insorte
-Art. 9.1.2
-1
-Pulizia del veicolo (interna): fr. 80.– all'ora
-10
-
-613.140
-10. Utilizzo di locali *
-Art. 10.1
-
-Utilizzo della cantina di tiro da parte di tiratori esterni alla polizia
-
-1
-
-1.
-2.
-
-Tassa base: fr. 60.–
-inoltre per tiratore e ora fr. 5.–
-
-Art. 10.2 *
-
-Locali per la formazione
-
-1
-
-1.
-2.
-3.
-4.
-5.
-
-Tassa base aula di teoria:
-a)
-fr. 100.– al giorno
-b)
-fr. 70.– mezza giornata
-Aula informatica:
-a)
-fr. 500.– al giorno
-b)
-fr. 250.– mezza giornata
-Beamer: fr. 80.–
-Lavagna luminosa: fr. 20.–
-Flipchart (incl. Rotolo di carta): fr. 25.–
-
-11. Consegna di documenti
-11.1. CONSEGNA DI DOCUMENTI
-Art. 11.1.1
-1
-Copie di rapporti:
-1.
-rapporti con un foglio A4: fr. 20.–
-2.
-per ogni ulteriore pagina, inclusi interrogatori ecc.: fr. 3.– per foglio A4
-Art. 11.1.2
-1
-Materiale fotografico: secondo il n. 1.4
-Art. 11.1.3
-1
-Piani e schizzi: secondo il n. 1.5
-Art. 11.1.4
-*
-1
-Riprese Elcovision con analisi esterna secondo il n. 1.5.
-
-11
-
-613.140
-12. Decisioni della Polizia cantonale *
-12.1. DECISIONI DELLA POLIZIA CANTONALE
-Art. 12.1.1
-1
-Decisioni come divieto di ac-cedere a una determinata area, obbligo di presentarsi
-alla polizia e fermo preventivo di polizia: da fr. 100.– a fr. 500.–
-2
-Le presenti aliquote di calcolo entrano in vigore il 1° gennaio 2004 e sostituiscono
-quelle del 1° luglio 19971).
-
-1)
-
-12
-
-AGS 1997, 3899
-
-613.140
+emanata dal Governo il 18 dicembre 2018
+
+visto l'art. 45 cpv. 1 della Costituzione cantonale[^1], l'art. 35 cpv. 2 della legge sulla polizia del Cantone dei Grigioni[^2] e l'art. 14 cpv. 1 della legge d'applicazione della legge federale sulla circolazione stradale[^3]
+
+# 1. Tasse di polizia
+
+## 1.1. DISPOSIZIONI GENERALI
+
+###### Art. 1 Calcolo delle tasse
+
+<sup>1</sup> Le tasse vengono riscosse forfetariamente in funzione del tempo impiegato oppure a seconda delle infrastrutture nonché del materiale messi a disposizione.
+
+<sup>2</sup> Se le tasse vengono calcolate in funzione del tempo impiegato, devono essere fatturate solamente mezze ore e ore intere. Per ogni mezza ora iniziata è dovuta l'aliquota piena.
+
+###### Art. 2 Esborsi
+
+<sup>1</sup> Gli esborsi sono parte delle tasse. Essi devono essere riscossi nel loro importo effettivo e indicati separatamente.
+
+<sup>2</sup> Le seguenti spese sono considerate esborsi:
+
+- a) le spese per terzi consultati;
+- b) le spese per l'acquisizione di materiale e di documenti;
+- c) le spese di trasmissione e di comunicazione;
+- d) le spese di viaggio e di trasporto;
+- e) l'imposta sul valore aggiunto se la Polizia cantonale è tenuta a versarla in base alla legge federale concernente l'imposta sul valore aggiunto[^4].
+
+###### Art. 3 Rapporto tra aliquote generali e speciali
+
+<sup>1</sup> Le aliquote generali trovano applicazione solo se per un atto d'ufficio o un servizio della Polizia cantonale non esiste un'aliquota speciale.
+
+###### Art. 4 Tassa senza voce di tassa
+
+<sup>1</sup> Se la presente ordinanza non prevede alcuna tassa per un atto d'ufficio soggetto a tasse oppure per un servizio soggetto a tasse, il calcolo della tassa avviene in base alle spese generate nonché all'importanza della prestazione e all'interesse alla sua esecuzione.
+
+<sup>2</sup> Occorre tenere conto di questi principi di calcolo anche quando l'ordinanza prevede un quadro tariffario.
+
+###### Art. 5 Condono integrale o parziale di tasse 1. In generale
+
+<sup>1</sup> In presenza di circostanze particolari le tasse possono essere condonate integralmente o in parte.
+
+<sup>2</sup> Circostanze particolari sussistono segnatamente:
+
+- a) in caso di eventi funzionali a scopi ideali, culturali, turistici o sportivi;
+- b) se per la persona assoggettata alla tassa il pagamento rappresenta un caso di rigore iniquo.
+
+###### Art. 6 2. Condono di tasse per manifestazioni politiche autorizzate
+
+<sup>1</sup> Per manifestazioni politiche autorizzate che rientrano nell'ambito tutelato della libertà d'espressione e della libertà di riunione, agli organizzatori non vengono addebitate tasse se essi non hanno violato intenzionalmente o per negligenza grave condizioni dell'autorizzazione.
+
+###### Art. 7 3. Condono parziale di tasse per manifestazioni sportive
+
+<sup>1</sup> In caso di manifestazioni sportive possono essere riscossi a titolo di tasse:
+
+- a) esborsi conformemente all'articolo 2;
+- b) supplementi per lavoro notturno e domenicale conformemente all'articolo 33 della legge sul personale[^5];
+- c) spese conformemente all'articolo 25 segg. dell'ordinanza sul personale[^6];
+- d) da 50 a 200 franchi per l'autorizzazione di manifestazioni sportive regionali conformemente all'articolo 4 capoverso 2 lettera a OLALCStr[^7].
+
+<sup>2</sup> Le spese rimanenti per atti d'ufficio e servizi che la Polizia cantonale presta in occasione di manifestazioni sportive vengono coperte con mezzi fiscali generali.
+
+###### Art. 8 Competenza e procedura
+
+<sup>1</sup> La Polizia cantonale stabilisce le tasse e decide in merito alla rinuncia integrale o parziale a riscuotere le spese procedurali.
+
+<sup>2</sup> Il Dipartimento decide in merito al condono di altre tasse di polizia, se viene richiesta una rinuncia a entrate inferiore a 20 000 franchi. Il Governo decide in merito a domande di condono che superano tale importo.
+
+<sup>3</sup> La procedura si conforma alla legge sulla giustizia amministrativa[^8] e all'ordinanza sulle spese nelle procedure amministrative[^9], se la presente ordinanza non contempla alcuna regolamentazione particolare.
+
+## 1.2. ALIQUOTE GENERALI
+
+###### Art. 9 Tasse per interventi
+
+<sup>1</sup> La tassa per interventi della Polizia cantonale ammonta:
+
+- a) per ora/persona: a fr. 80.–
+- b) per l'utilizzo di un veicolo d'intervento: a fr. 1.80 al chilometro, ma almeno a fr. 60.– per intervento
+
+<sup>2</sup> Le tasse per interventi intercantonali di polizia (IKAPOL) e per interventi nel quadro della ostpol.ch si conformano alla Convenzione relativa agli interventi intercantonali di polizia.
+
+###### Art. 10 Tasse per diversi documenti
+
+<sup>1</sup> La tassa ammonta:
+
+- a) per grandi rapporti con denuncia: a fr. 100.–
+- b) per piccoli rapporti con denuncia: a fr. 60.–
+
+<sup>2</sup> Per piani e schizzi la tassa ammonta:
+
+- a) per luoghi del reato: a fr. 70.– più fr. 20.– per foglio A4
+- b) per la registrazione di rilevamenti di incidenti con analisi esterna: a fr. 100.– più esborsi conformemente all'articolo 2
+- c) per l'analisi di incidenti per servizi esterni: a fr. 70.– per estratto di carta più fr. 80.– per ora/persona
+
+<sup>3</sup> La tassa per fotografie realizzate nel quadro di un'inchiesta penale o su relativa richiesta ammonta:
+
+- a) per controlli della velocità: a fr. 20.–
+- b) negli altri casi: a fr. 10.– per esemplare
+
+###### Art. 11 Tasse per test alcolemici e test antidroga
+
+<sup>1</sup> In caso di un consumo illecito di alcol e droghe, la Polizia cantonale riscuote tasse per test alcolemici e test antidroga.
+
+<sup>2</sup> Queste ammontano:
+
+- a) per l'etilometro precursore con tubicino: a fr. 20.–
+- b) per l'etilometro probatorio con tubicino (accertamento etilometrico probatorio): a fr. 100.–
+- c) per il drugwipe (con bastoncino): a fr. 40.–
+- d) per il test dell'urina: a fr. 20.–
+- e) per il test rapido antidroga (urina, sostanze solide): a fr. 60.–
+- f) per il prelievo di sangue e l'esame delle urine da parte del medico: a fr. 40.– più esborsi conformemente all'articolo 2
+
+###### Art. 12 Tasse per la ricerca di veicoli e tasse d'occupazione
+
+<sup>1</sup> Per veicoli recuperati sono dovute le seguenti tasse:
+
+- a) per biciclette e ciclomotori: fr. 20.–
+- b) per motociclette: fr. 40.–
+- c) per gli altri veicoli: fr. 80.–
+
+<sup>2</sup> La tassa per una ricerca informatica ammonta a 600 franchi per veicolo.
+
+<sup>3</sup> La tassa d'occupazione per veicoli messi in sicurezza e sequestrati ammonta a 150 franchi al mese.
+
+<sup>4</sup> La tassa d'occupazione per veicoli immobilizzati ammonta a 150 franchi al mese per i primi tre mesi, successivamente a 50 franchi al mese.
+
+###### Art. 13 Spese procedurali
+
+<sup>1</sup> Le spese procedurali ammontano a un importo compreso tra 50 e 2000 franchi più le spese per terzi consultati conformemente all'articolo 2 capoverso 1 lettera a.
+
+###### Art. 14 Tassa per la consultazione di atti
+
+<sup>1</sup> La consultazione di atti è soggetta a tasse se:
+
+- a) gli atti vengono consegnati e copiati;
+- b) non è pendente alcun procedimento per cui possono essere riscosse spese procedurali.
+
+<sup>2</sup> In questo caso la tassa ammonta a 20 franchi più 0.20 franchi per ciascuna copia.
+
+###### Art. 15 Tasse per prestazioni varie
+
+<sup>1</sup> La tassa ammonta:
+
+- a) per una telefonata: a fr. 5.– più esborsi conformemente all'articolo 2
+- b) per una lettera ordinaria: a fr. 5.– più esborsi conformemente all'articolo 2
+- c) per il ricorso a prestazioni di terzi: a fr. 5.– più esborsi conformemente all'articolo 2
+- d) per l'acquisto di un biglietto: a fr. 10.– più esborsi conformemente all'articolo 2
+- e) per un invio espresso e un invio contro rimborso: a fr. 30.– più esborsi conformemente all'articolo 2
+- f) per l'impiego di un estintore: a fr. 30.– più spese di riempimento
+- g) per la consegna di materiale segnaletico per l'uso: a fr. 25.– più fr. 10.– per unità consegnata (segnali, lampade ecc.) al giorno
+- h) per un sacco mortuario: a fr. 60.–
+
+## 1.3. ALIQUOTE SPECIALI
+
+### 1.3.1. Polizia stradale
+
+###### Art. 16 Perizie in materia di circolazione
+
+<sup>1</sup> Per perizie in materia di circolazione la tassa ammonta a 200 franchi per ora/persona più gli esborsi conformemente all'articolo 2, ma almeno a 250 franchi per caso.
+
+###### Art. 17 Accompagnamento di trasporti speciali
+
+<sup>1</sup> La tassa per l'accompagnamento di trasporti speciali sulla rete di strade nazionali delle classi 1 e 2 può comprendere le seguenti voci:
+
+- a) una tassa di coordinamento e amministrativa: fr. 160.– per caso
+- b) per l'accompagnamento da parte del primo veicolo della polizia:
+  - 1. fr. 160.– per accompagnatore all'ora
+  - 2. fr. 7 al chilometro per l'utilizzo del veicolo d'intervento
+- c) per una pattuglia aggiuntiva: fr. 100.– per l'accompagnatore e l'utilizzo del veicolo d'intervento
+
+<sup>2</sup> La tassa per l'accompagnamento di trasporti speciali su strade cantonali nonché comunali e sulla rete delle strade nazionali della classe 3 può comprendere le seguenti voci:
+
+- a) una tassa di coordinamento e amministrativa: fr. 120.– per caso
+- b) per l'accompagnamento da parte del primo veicolo della polizia:
+  - 1. fr. 120.– per accompagnatore all'ora
+  - 2. fr. 4 al chilometro per l'utilizzo del veicolo d'intervento
+- c) per una pattuglia aggiuntiva: fr. 100.– per l'accompagnatore e l'utilizzo del veicolo d'intervento
+
+<sup>3</sup> In deroga all'articolo 2 capoverso 2, per le tasse da calcolare in funzione del tempo impiegato la prima ora deve essere fatturata interamente.
+
+<sup>4</sup> Complessivamente la tassa ammonta al massimo a 10 000 franchi.
+
+###### Art. 18 Tasse di pesatura
+
+<sup>1</sup> Se per veicoli viene constatato un peso eccessivo sono dovute le seguenti tasse:
+
+- a) per veicoli a motore leggeri fino a un peso complessivo di 3,5 tonnellate: fr. 30.–
+- b) per veicoli a motore leggeri con rimorchio nonché trattori a sella leggeri: fr. 35.–
+- c) per veicoli a motore pesanti nonché a due assi: fr. 40.–
+- d) per veicoli a motore pesanti con più di due assi: fr. 50.–
+- e) per trattori a sella e autotreni: fr. 60.–
+
+<sup>2</sup> Se un veicolo viene pesato su relativa richiesta la tassa ammonta:
+
+- a) per veicoli con un peso complessivo fino a 3,5 tonnellate: a fr. 20.–
+- b) per veicoli con un peso complessivo superiore a 3,5 tonnellate: a fr. 40.–
+
+###### Art. 19 Controlli dei veicoli
+
+<sup>1</sup> Per controlli dei freni nonché protocolli in un centro per il traffico pesante (CTP) la tassa ammonta:
+
+- a) per veicoli a motore: a fr. 60.–
+- b) per combinazioni di veicoli: a fr. 80.–
+
+<sup>2</sup> Per il controllo degli assi e il controllo di giunti e snodi in un CTP la tassa ammonta a 30 franchi.
+
+<sup>3</sup> Per l'utilizzo di un elevatore a forche in un CTP la tassa ammonta:
+
+- a) fino a 30 minuti: a fr. 50.–
+- b) oltre 30 minuti: a fr. 80.–
+
+<sup>4</sup> Se durante la misurazione della sagoma in un CTP viene constatato che i requisiti posti dalla legge non sono soddisfatti, la tassa per la misurazione della sagoma ammonta a 30 franchi.
+
+<sup>5</sup> Per il controllo di un ciclomotore la tassa ammonta:
+
+- a) per la persona addetta al controllo: a fr. 80.–
+- b) per l'utilizzo di un veicolo d'intervento: a fr. 1.80 al chilometro
+
+###### Art. 20 Controlli dei tempi di lavoro e di riposo
+
+<sup>1</sup> Se durante l'analisi dei protocolli dei tempi di lavoro e di riposo viene accertato che i tempi di lavoro e di riposo non vengono rispettati, la tassa per l'analisi e il rapporto ammonta a 60 franchi.
+
+<sup>2</sup> Per autorizzazioni speciali riguardo ai tempi di lavoro e di riposo le tasse ammontano:
+
+- a) in caso di prima autorizzazione: a fr. 30.–
+- b) in caso di proroga dell'autorizzazione: a fr. 20.–
+- c) in caso di spese (supplementari) per il controllo d'esercizio: a fr. 50.– per ora/persona
+
+###### Art. 21 Segnaletica stradale e demarcazioni stradali
+
+<sup>1</sup> Le disposizioni concernenti la segnaletica stradale e le demarcazioni stradali su strade cantonali sono esenti da tasse.
+
+<sup>2</sup> Per tutte le altre strade vale il medesimo principio se la segnaletica stradale e le demarcazioni stradali sono funzionali alla sicurezza della circolazione o alla prevenzione stradale. Negli altri casi le tasse per segnaletica stradale e demarcazioni stradali ammontano a un importo compreso tra 50 e 2000 franchi.
+
+###### Art. 22 Autorizzazioni eccezionali secondo l'articolo 5 OLALCStr
+
+<sup>1</sup> Le tasse per autorizzazioni eccezionali secondo l'articolo 5 OLALCStr[^10] ammontano:
+
+- a) per un viaggio singolo: a fr. 60.–
+- b) per più viaggi, validità di 14 giorni: a fr. 70.–
+- c) per un'autorizzazione permanente:
+  - 1. per il primo mese: a fr. 100.–
+  - 2. per ogni mese aggiuntivo: a fr. 10.–
+- d) per un'autorizzazione annuale: a fr. 200.–
+- e) per un'autorizzazione annuale per brevi tragitti prestabiliti: a fr. 120.–
+
+### 1.3.2. Attività forensi
+
+###### Art. 23 Analisi della polizia scientifica
+
+<sup>1</sup> Per analisi della polizia scientifica la tassa ammonta a 200 franchi per ora/persona più gli esborsi conformemente all'articolo 2, ma almeno a 250 franchi per caso.
+
+###### Art. 24 Impianti d'allarme mobili e misure chimiche per identificare un ladro
+
+<sup>1</sup> Per il montaggio e lo smontaggio di impianti d'allarme mobili la tassa ammonta a 80 franchi per ora/persona, ma almeno a 400 franchi per impianto.
+
+<sup>2</sup> Per misure chimiche per identificare un ladro la tassa ammonta a 150 franchi più esborsi conformemente all'articolo 2.
+
+###### Art. 25 Sigilli
+
+<sup>1</sup> Per l'apposizione di sigilli la tassa ammonta a 120 franchi più esborsi conformemente all'articolo 2.
+
+###### Art. 26 Trattamento dei dati segnaletici
+
+<sup>1</sup> Per il trattamento dei dati segnaletici la tassa ammonta a 80 franchi.
+
+<sup>2</sup> Per uno striscio di mucosa orale la tassa ammonta a 300 franchi.
+
+###### Art. 27 Impiego di specialisti IT
+
+<sup>1</sup> Per l'impiego di specialisti IT per lavori di indagine forense nonché per l'elaborazione di perizie forensi la tassa ammonta a 200 franchi per ora/persona più esborsi conformemente all'articolo 2.
+
+###### Art. 28 Salvataggio ed elaborazione di dati
+
+<sup>1</sup> Per l'impiego di specialisti IT per il salvataggio e l'elaborazione di dati le tasse ammontano:
+
+- a) per una quantità di dati inferiore a 100 gigabyte: a fr. 100.–
+- b) per una quantità di dati tra 100 gigabyte e 1 terabyte: a fr. 150.–
+- c) per una quantità di dati superiore a 1 terabyte: a fr. 200.–
+
+### 1.3.3. Unità speciali
+
+###### Art. 29 Unità speciali
+
+<sup>1</sup> In caso di impiego di unità speciali la tassa può comprendere le seguenti voci:
+
+- a) per le forze d'intervento: fr. 140.– per ora/persona
+- b) per l'utilizzo di un veicolo d'intervento: l'aliquota generale conformemente all'articolo 9 capoverso 1 lettera b
+- c) per l'utilizzo di un motoscafo: fr. 120.–
+- d) per l'utilizzo di un drone: fr. 120.– per unità e intervento
+- e) più esborsi conformemente all'articolo 2 capoverso 2 lettera b
+
+<sup>2</sup> Tra le unità speciali della Polizia cantonale rientrano in particolare:
+
+- a) i granatieri;
+- b) i conduttori di cani;
+- c) la polizia alpina;
+- d) il capo impiego elicotteri, incluse unità droni;
+- e) l'unità mobile della Polizia (UMP);
+- f) il gruppo di negoziazione;
+- g) l'unità di osservazione.
+
+### 1.3.4. Collocamento
+
+###### Art. 30 Collocamento di detenuti
+
+<sup>1</sup> La tassa per il collocamento di detenuti ammonta a 180 franchi al giorno.
+
+### 1.3.5. Armi, esplosivi e pirotecnica
+
+###### Art. 31 Armi
+
+<sup>1</sup> Per autorizzazioni concernenti le armi trovano applicazione gli emolumenti conformemente all'ordinanza sulle armi[^11].
+
+<sup>2</sup> Per ulteriori autorizzazioni concernenti le armi e servizi in relazione ad armi la tassa ammonta a un importo compreso tra 50 e 2000 franchi.
+
+###### Art. 32 Esplosivi e pirotecnica
+
+<sup>1</sup> Per le autorizzazioni e i permessi d'acquisto trovano applicazione le tasse conformemente all'articolo 34a della legge federale sugli esplosivi[^12] e all'articolo 113 dell'ordinanza sugli esplosivi[^13].
+
+<sup>2</sup> Per l'autorizzazione di vendita per esplosivi e per pezzi pirotecnici la tassa ammonta a 250 franchi.
+
+<sup>3</sup> Per l'autorizzazione di vendita per pezzi pirotecnici a scopi professionali la tassa ammonta a 150 franchi.
+
+<sup>4</sup> Per l'autorizzazione di vendita per pezzi pirotecnici da spettacolo (fuochi d'artificio) delle categorie del commercio al dettaglio F2, F3 e F4 (nessuna vendita libera) le tasse ammontano:
+
+- a) per la classe di tassazione I, esercizi situati in una zona d'abitazione: a fr. 100.– all'anno
+- b) per la classe di tassazione II, esercizi situati al di fuori di una zona d'abitazione: a fr. 200.– all'anno
+
+<sup>5</sup> Per permessi d'acquisto per esplosivi, mezzi d'innesco e pezzi pirotecnici la tassa ammonta a 50 franchi per ciascun permesso d'acquisto.
+
+<sup>6</sup> Per il permesso cantonale per il deposito di sostanze esplosive la tassa ammonta:
+
+- a) per il permesso con un sopralluogo: a fr. 100.–
+- b) per il permesso con più di un sopralluogo: a fr. 50.– più fr. 50.– per ciascun sopralluogo
+- c) per l'autorizzazione di un cambiamento di ubicazione con un sopralluogo: a fr. 50.–
+
+<sup>7</sup> Per ulteriori permessi e servizi concernenti l'impiego di esplosivi, mezzi d'innesco e pezzi pirotecnici la tassa ammonta a un importo compreso tra 50 e 2000 franchi.
+
+### 1.3.6. Impianti di rivelazione pericoli
+
+###### Art. 33 Tasse d'allacciamento
+
+<sup>1</sup> Per l'allacciamento di impianti di rivelazione pericoli la tassa ammonta a un importo compreso tra 150 e 500 franchi.
+
+<sup>2</sup> Per la modifica del dossier dell'allarme la tassa ammonta a un importo compreso tra 100 e 200 franchi.
+
+###### Art. 34 Tasse per abbonamenti
+
+<sup>1</sup> Per impianti d'allarme la tassa per abbonamenti ammonta:
+
+- a) con un criterio d'allarme: a fr. 50.– al mese
+- b) con più di un criterio d'allarme: a fr. 5.– al mese per ogni ulteriore criterio d'allarme
+
+<sup>2</sup> Per impianti di rivelazione incendio con un criterio d'allarme la tassa ammonta a 20 franchi.
+
+###### Art. 35 Falsi allarmi
+
+<sup>1</sup> Se la Polizia cantonale deve intervenire per via di un falso allarme, il proprietario dell'impianto è tenuto a versare le tasse seguenti:
+
+- a) per il primo falso allarme nel corso dell'anno civile: fr. 150.–
+- b) per il secondo falso allarme nel corso dell'anno civile: fr. 200.–
+- c) dal terzo al quinto falso allarme nel corso dell'anno civile, per ciascun caso: fr. 300.–
+- d) per ogni ulteriore falso allarme nel corso dell'anno civile: fr. 400.–
+
+###### Art. 36 Chiamate d'allarme e sorveglianze
+
+<sup>1</sup> Per chiamate d'allarme da parte delle aziende elettriche in caso di guasti alle condotte di gas naturale della Erdgas Ostschweiz AG (EBRAG) la tassa ammonta a 5000 franchi all'anno.
+
+<sup>2</sup> Per la sorveglianza e il controllo di impianti minacciati e di impianti tecnici minacciati la Polizia cantonale stabilisce una tassa all'interno di un accordo.
+
+### 1.3.7. Rete radio di sicurezza Polycom
+
+###### Art. 37 Rete radio di sicurezza Polycom Grigioni
+
+<sup>1</sup> Per l'esercizio e la manutenzione della rete radio di sicurezza Polycom Grigioni la tassa ammonta a 600 franchi all'anno per apparecchio radio.
+
+# 2. Indennizzo per esecuzioni sostitutive
+
+###### Art. 38 Indennizzo
+
+<sup>1</sup> In caso di un'esecuzione sostitutiva i comuni devono versare un indennizzo per atti d'ufficio e servizi della Polizia cantonale secondo le aliquote indicate in precedenza.
+
+###### Art. 39 Competenza
+
+<sup>1</sup> La Polizia cantonale fattura l'indennizzo al comune dopo l'esecuzione sostitutiva.
+
+<sup>2</sup> Se il comune si rifiuta di versare l'indennizzo fatturato, il Governo stabilisce l'indennizzo e decide in merito alla rinuncia integrale o parziale a riscuotere spese procedurali.
+
+# 3. Disposizione finale
+
+###### Art. 40 Diritto transitorio
+
+<sup>1</sup> Per fattispecie che si sono verificate prima dell'entrata in vigore della presente ordinanza trovano applicazione le aliquote di calcolo per le spese dei servizi della Polizia cantonale dell'8 dicembre 2003 (stato 1° gennaio 2012), a meno che la nuova tariffa sia più favorevole per la persona assoggettata.
 
 Tabella modifiche - Secondo decisione
-Decisione
-08.12.2003
-18.12.2007
-18.12.2007
-18.12.2007
-18.12.2007
-18.12.2007
-18.12.2007
-18.12.2007
-18.12.2007
-18.12.2007
-18.12.2007
-18.12.2007
-18.12.2007
-18.12.2007
-18.12.2007
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
 
-Entrata in vigore
-01.01.2004
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-
-Elemento
-atto normativo
-Art. 1.1
-Art. 1.2
-Art. 1.3
-Art. 1.5
-Art. 1.6
-Titolo 2.
-Titolo 2.1.
-Art. 2.1.3
-Art. 2.3.2 cpv. 1, 6.
-Art. 2.3.3
-Art. 5.1
-Art. 5.3
-Art. 5.4
-Art. 11.1.4
-Art. 1.2 cpv. 1, 4.
-Art. 1.7 cpv. 1, 2.
-Art. 2.1.4
-Art. 2.1.5
-Art. 2.1.6
-Art. 3.4
-Art. 3.5
-Art. 5.2
-Art. 5.5
-Art. 5.6
-Art. 6.1.1
-Art. 7.1.3
-Titolo 10.
-Art. 10.2
-Titolo 12.
-
-Cambiamento
-prima versione
-revisione totale
-revisione totale
-revisione totale
-revisione totale
-revisione totale
-modifica
-modifica
-introduzione
-introduzione
-revisione totale
-revisione totale
-revisione totale
-revisione totale
-modifica titolo
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-revisione totale
-introduzione
-introduzione
-abrogazione
-revisione totale
-modifica
-introduzione
-introduzione
-
-Rimando AGS
--
-
-13
-
-613.140
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 18.12.2018 | 01.01.2019 | atto normativo | prima versione | 2018-025 |
 
 Tabella modifiche - Secondo articolo
-Elemento
-atto normativo
-Art. 1.1
-Art. 1.2
-Art. 1.2 cpv. 1, 4.
-Art. 1.3
-Art. 1.5
-Art. 1.6
-Art. 1.7 cpv. 1, 2.
-Titolo 2.
-Titolo 2.1.
-Art. 2.1.3
-Art. 2.1.4
-Art. 2.1.5
-Art. 2.1.6
-Art. 2.3.2 cpv. 1, 6.
-Art. 2.3.3
-Art. 3.4
-Art. 3.5
-Art. 5.1
-Art. 5.2
-Art. 5.3
-Art. 5.4
-Art. 5.5
-Art. 5.6
-Art. 6.1.1
-Art. 7.1.3
-Titolo 10.
-Art. 10.2
-Art. 11.1.4
-Titolo 12.
 
-14
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 18.12.2018 | 01.01.2019 | prima versione | 2018-025 |
 
-Decisione
-08.12.2003
-18.12.2007
-18.12.2007
-13.12.2011
-18.12.2007
-18.12.2007
-18.12.2007
-13.12.2011
-18.12.2007
-18.12.2007
-18.12.2007
-13.12.2011
-13.12.2011
-13.12.2011
-18.12.2007
-18.12.2007
-13.12.2011
-13.12.2011
-18.12.2007
-13.12.2011
-18.12.2007
-18.12.2007
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-18.12.2007
-13.12.2011
-
-Entrata in vigore
-01.01.2004
-01.01.2008
-01.01.2008
-01.01.2012
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2012
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2008
-01.01.2008
-01.01.2012
-01.01.2012
-01.01.2008
-01.01.2012
-01.01.2008
-01.01.2008
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2008
-01.01.2012
-
-Cambiamento
-prima versione
-revisione totale
-revisione totale
-introduzione
-revisione totale
-revisione totale
-revisione totale
-introduzione
-modifica
-modifica
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-revisione totale
-introduzione
-introduzione
-revisione totale
-revisione totale
-revisione totale
-revisione totale
-introduzione
-introduzione
-abrogazione
-revisione totale
-modifica
-introduzione
-modifica titolo
-introduzione
-
-Rimando AGS
--
+[^1]: CSC 110.100
+[^2]: CSC 613.000
+[^3]: CSC 870.100
+[^4]: RS 641.20
+[^5]: CSC 170.400
+[^6]: CSC 170.410
+[^7]: CSC 870.110
+[^8]: CSC 370.100
+[^9]: CSC 370.120
+[^10]: CSC 870.110
+[^11]: RS 514.541
+[^12]: RS 941.41
+[^13]: RS 941.411

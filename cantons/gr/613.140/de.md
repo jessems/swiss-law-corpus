@@ -1,1021 +1,433 @@
 ---
 jurisdiction: "GR"
 number: "613.140"
-title: "Berechnungsansätze für die Kosten der Dienstleistungen der Kantonspolizei"
+title: "Verordnung über die Kosten für Amtshandlungen und Dienstleistungen der Kantonspolizei"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/44043/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/263331/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8183"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-613.140
-
-Berechnungsansätze für die Kosten der Dienstleistungen
-der Kantonspolizei
-Vom 8. Dezember 2003 (Stand 1. Januar 2012)
-
-Von der Regierung erlassen am 8. Dezember 2003
-
-1. Allgemeine Kosten für alle Polizeieinsätze
-Art. 1.1 *
-
-Polizeieinsätze
-
-1
-
-1.
-2.
-3.
-4.
-5.
-6.
-
-Polizeieinsatz bei Verkehrsunfällen auf der A13: Fr. 100.–
-Polizeieinsatz bei Verkehrsunfällen übriges Strassennetz: Fr. 90.–
-Übrige Einsätze der Polizei: Fr. 60.–
-Verzeigungen SVG1) (grosser Rapport): Fr. 100.–
-Verzeigungen SVG (kleiner Rapport): Fr. 60.–
-Spezielle Einsätze der Polizei können mit Fr. 80.– pro Mann und Stunde be rechnet werden. IKAPOL- und ostpol.ch-Einsätze richten sich nach den Bestimmungen gemäss Vereinbarung.
+Verordnung über die Kosten für Amtshandlungen und Dienstleistungen der Kantonspolizei (Polizeikostenverordnung, PolKostV)
 
-Art. 1.2 *
+Vom 18. Dezember 2018 (Stand 1. Januar 2019)
 
-Fahrspesen
+Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung[^1], Art. 35 Abs. 2 des Polizeigesetzes des Kantons Graubünden[^2] und Art. 14 Abs. 1 des Einführungsgesetzes zum Bundesgesetz über den Strassenverkehr[^3]
 
-1
+von der Regierung erlassen am 18. Dezember 2018
 
-1.
-2.
-3.
-4. *
-
-1)
-
-Unfalleinsatzwagen der Verkehrspolizei:
-a)
-Fr. 1.80 pro km
-b)
-Fr. 60.– mindestens pro Einsatz
-Lieferwagen, Mannschaftswagen, Kleinbusse:
-a)
-Fr. 1.80 pro km
-b)
-Fr. 60.– mindestens pro Einsatz
-Gefangenenwagen:
-a)
-Fr. 1.80 pro km
-b)
-Fr. 60.– mindestens pro Einsatz
-Transport des Motorboots:
-a)
-Fr. 1.80 pro km
-
-SR 741.01
-
-* Änderungstabellen am Schluss des Erlasses
-
-1
-
-613.140
-
-5.
-6.
-7.
-
-b)
-Fr. 60.– mindestens pro Einsatz
-Patrouillenwagen, Fahrzeuge der Polizeiposten oder Privatwagen:
-a)
-Fr. 1.30 pro km
-b)
-Fr. 40.– mindestens pro Einsatz
-Taxis und Leihwagen: Fr. 15.– zuzüglich Selbstkosten
-Bahnfahrten: Fr. 10.– zuzüglich Billettkosten
-
-Art. 1.3 *
-
-Telecom und Posttaxen
-
-1
-
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-
-Telefon: Fr. 5.– zuzüglich Sprechtaxe
-Telefax
-a)
-Fr. 15.– zuzüglich
-b)
-Fr. 1.– pro weitere Seite A4
-E-Mail: Fr. 15.–
-Posttaxen: Fr. 5.– zuzüglich Portospesen
-Expresszustellung: Fr. 30.–
-Nachnahmesendung: Fr. 20.–
-Gebühr für Rückzahlungen: Fr. 20.–
-
-Art. 1.4
-
-Fotomaterial
-
-1
-
-1.
-2.
-3.
-
-Arbeiten privater Fotografen: Fr. 30.– zuzüglich Kosten des Fotografen
-Fotos des Fotodienstes KTD: Fr. 12.– pro Stück
-Fotos Geschwindigkeitskontrollen: Fr. 20.–
-
-Art. 1.5 *
-
-Pläne und Skizzen
-
-1
-
-1.
-2.
-3.
-
-von Unfallsituationen / Tatorten (auch im Unfallrapport)
-a)
-Fr. 70.– zuzüglich
-b)
-Fr. 20.– pro Blatt A4
-Fotogrammetrische Aufnahmen, mit Autograph ausgewertet
-a)
-Fr. 15.– pro Blatt A4, mind.
-b)
-Fr. 150.– pro Plan
-Elcovision Aufnahmen mit externer Auswertung: Fr. 100.– zuzüglich externe
-Auswertungskosten
-
-Art. 1.6 *
-Feststellen der Angetrunkenheit / Drogenkonsum / DNA
-1
-Folgendes ist nur bei positivem Ergebnis zu verrechnen:
-1.
-Einsatz von Alkoholtest-Atemprüf-Röhrchen und Geräten: Fr. 20.–
-2.
-Drugwipe: Fr. 35.–
-3.
-Urintest: Fr. 20.–
-4.
-Drogenschnelltest: Fr. 80.–
-2
-
-613.140
-5.
-6.
-
-Blutentnahme/Urinuntersuchung durch den Arzt: Fr. 40.– zuzüglich Kosten
-Arzt, Institut für Rechtsmedizin usw.
-DNA-Untersuchung: Fr. 700.–
-
-Art. 1.7
-
-Weitere Barauslagen
-
-1
-
-1.
-2. *
-
-Rechnungen für Dienstleistungen von Dritten: Fr. 10.– zuzüglich effektive
-Kosten
-Kosten für Übersetzungsarbeiten: Fr. 10.– zuzüglich effektive Kosten
-
-Art. 1.8
-Fahrzeugfahndung
-1
-Unkostenbeitrag für eingebrachte Fahrzeuge
-1.
-Fahrräder und Motorfahrräder: Fr. 20.–
-2.
-Motorräder: Fr. 40.–
-3.
-Autos: Fr. 80.–
-Art. 1.9
-
-Ausschreibungen / Suchläufe EDV
-
-1
-
-1.
-2.
-3.
-
-ein Fahrzeug ausschreiben: Fr. 30.–
-eine Person ausschreiben: Fr. 30.–
-ein Suchlauf Fahrzeug: Fr. 600.–
-
-Art. 1.10
-
-Materialkosten
-
-1
-
-1.
-2.
-3.
-
-Feuerlöscher-Einsatz: Fr. 30.– zuzüglich Füllkosten
-Leichensack: Fr. 60.–
-Signalisationsmaterial, leihweise Abgabe an private Unternehmer, Organisationen usw. pro 24 Stunden:
-a)
-Grundtaxe: Fr. 25.–
-b)
-Signaltafeln aller Grössen: Fr. 4.–
-c)
-Signalständer: Fr. 4.–
-d)
-Lampen (Trockenbatterien): Fr. 10.–
-e)
-Lampen (Netzanschluss): Fr. 5.–
-f)
-Triopan aller Grössen: Fr. 4.–
-g)
-Scherengitter (Metall): Fr. 10.–
-
-3
-
-613.140
-2. Regionen- und Verkehrspolizei *
-2.1. KOSTENANSÄTZE FÜR DIENSTLEISTUNGEN DER
-REGIONEN- UND VERKEHRSPOLIZEI *
-Art. 2.1.1
-1
-Begleitung der Schwertransporte und Transporte gefährlicher Güter:
-1.
-Fr. 1.80 pro km
-2.
-Fr. 100.– pro Stunde und pro eingesetzten Polizisten/Polizistin, wobei jede angebrochene Viertelstunde berechnet wird
-3.
-Fr. 120.– mindestens pro Einsatz
-Art. 2.1.2
-1
-Waagtaxen bei festgestelltem Übergewicht (kantonseigene Brücken- und transportable Strassenwaagen):
-1.
-Leichte Motorwagen bis 3,5 t Gesamtgewicht: Fr. 30.–
-2.
-Leichte Motorwagen mit Anhänger, leichte Sattelschlepper: Fr. 35.–
-3.
-Schwere Motorwagen / Zweiachser: Fr. 40.–
-4.
-Schwere Motorwagen mit mehr als zwei Achsen: Fr. 50.–
-5.
-Sattelschlepper und Anhängerzüge: Fr. 60.–
-Art. 2.1.3 *
-1
-
-1.
-2.
-
-Bremsprüfprotokoll SVKZ: Fr. 60.– bis 80.–
-Hubstapler SVKZ, über 30 Min.: Fr. 50.–
-
-Art. 2.1.4 *
-1
-
-1.
-
-Taxen für Profilmessung (bei Nichteinhaltung der Masse): Fr. 30.–
-
-Art. 2.1.5 *
-1
-
-1.
-
-Auswertungsbericht im Zusammenhang mit ARV-Verzeigung (bei Nichteinhaltung der Arbeits- und Ruhezeit): Fr. 60.–
-
-Art. 2.1.6 *
-1
-
-1.
-
-4
-
-Standgebühr für stillgelegte Fahrzeuge: Fr. 50.– pro Tag
-
-613.140
-2.2. SPORTVERANSTALTUNGEN
-Art. 2.2.1
-1
-Bewilligungsgebühr zur Durchführung von Sportveranstaltungen im Sektor der
-Verkehrspolizei, gemäss Art. 15 der Ausführungsverordnung zum Bundesgesetz über
-den Strassenverkehr (GAV zum SVG) vom Grossen Rat erlassen am 27.9.1977 1): Fr.
-200.– bis 1000.–
-Art. 2.2.2
-1
-Kosten für Polizeieinsatz bei Sportveranstaltungen (für bewilligungspflichtige und
-für alle Übrigen):
-1.
-Kosten der Polizei gemäss Berechnungsansätze (Fahrspesen, Taxen, Barauslagen, Materialkosten usw., ohne Einsatzkosten gem. Ziff 1.1)
-2.
-effektive Spesen gemäss ABzPV2) Art. 23 ff.
-3.
-Nacht- und Sonntagszulagen gemäss kant. Reglement
-
-2.3. VERKEHRSPOLIZEILICHE BEWILLIGUNGEN
-Art. 2.3.1
-1
-ARV-Sonderbewilligungen:
-1.
-Erstmalige Bewilligungen: Fr. 30.–
-2.
-Verlängerungen: Fr. 20.–
-3.
-Bei Verzeigungen ist die Mehrarbeit der Polizei in Rechnung zu stellen mit:
-Fr. 80.– pro Stunde
-Art. 2.3.2
-1
-Ausnahmebewilligungen der Verkehrspolizei gemäss Art. 2 RVV zum SVG3):
-1.
-Bewilligung für Einzelfahrt: Fr. 60.–
-2.
-Bewilligung für mehrere Fahrten, gültig 14 Tage: Fr. 80.–
-3.
-Dauerbewilligung 1 Monat: Fr. 100.–
-4.
-Dauerbewilligung 3 Monate: Fr. 130.–
-5.
-Dauerbewilligung 6 Monate: Fr. 170.–
-6. * Dauerbewilligung 9 Monate: Fr. 200.–
-7.
-Dauerbewilligung 12 Monate: Fr. 230.–
-8.
-Jahresbewilligung für kurze, festgelegte Strecken: Fr. 150.–
-9.
-Bewilligung mit unbeschränkter Gültigkeit: Fr. 200.– bis 600.–
-
-1)
-2)
-3)
-
-BR 870.100
-BR 170.410
-BR 870.110
-
-5
-
-613.140
-Art. 2.3.3 *
-1
-Bewilligung für Sonntags- und Nachtfahrten (Art. 92 VRV1)):
-1.
-Bewilligung für Einzelfahrt: Fr. 70.–
-2.
-Bewilligung für Kurzfahrten (Ortsrayon): Fr. 60.–
-3.
-Bewilligung für mehrere Fahrten, gültig:
-a)
-14 Tage: Fr. 100.–
-b)
-1 Monat: Fr. 120.–
-c)
-3 Monate: Fr. 150.–
-d)
-6 Monate: Fr. 220.–
-e)
-9 Monate: Fr. 290.–
-f)
-12 Monate: Fr. 350.–
-Art. 2.3.4
-1
-Ausnahmebewilligungen für Tunnel: Fr. 50.–
-Art. 2.3.5
-1
-Dringlichkeitsgebühr für sofort auszustellende Bewilligungen: Fr. 20.–
-Art. 2.3.6
-1
-Bearbeitungs-, Umschreibegebühr: Fr. 30.–
-Art. 2.4
-Mofa-Kontrolle
-1
-Kontrolle pro Mofa: Fr. 80.– zuzüglich Fahrspesen
-
-3. Kriminaltechnischer Dienst
-Art. 3.1
-Einsatz von mobilen Alarmanlagen
-1
-Montage und Demontage:
-1.
-Fr. 80.– pro Stunde
-2.
-mindestens Fr. 400.– pro Anlage
-Art. 3.2
-Untersuchungen usw.
-1
-Kriminaltechnische Untersuchungen, Gutachten, Expertisen usw.:
-1.
-Fr. 80.– pro Stunde, zuzüglich Materialkosten und Kosten für Fotos gemäss
-1.4
-2.
-mindestens Fr. 250.– pro Fall
-
-1)
-
-6
-
-SR 741.11
-
-613.140
-Art. 3.3
-Versiegeln
-1
-Grundtaxe: Fr. 120.–
-Art. 3.4 *
-Chemische Diebesfallen
-1
-Grundtaxe: Fr. 150.–
-Art. 3.5 *
-
-Erkennungsdienstliche Behandlung
-
-1
-
-1.
-2.
-
-Grundtaxe: Fr. 80.–
-Grundtaxe Wangenschleimhautabstrich: Fr. 300.–
-
-4. Spezialdienste
-Art. 4.1
-
-Einsatz IT-Spezialisten
-
-1
-
-1.
-2.
-
-Datensicherung durch Spezialisten: Fr. 540.– pro Mann/Tag
-Übriger Einsatz von Spezialisten: Fr. 120.– pro Stunde
-
-5. Einsatzgruppen
-Art. 5.1 *
-
-Grenadier-Einsätze
-
-1
-
-1.
-2.
-
-Einsatz pro Mann und Stunde: Fr. 140.–
-Material nach Aufwand
-
-Art. 5.2 *
-
-Tauchergruppe
-
-1
-
-1.
-2.
-3.
-4.
-5.
-6.
-
-Einsatz bis 20 m Tiefe: Fr. 120.– pro Mann/Stunde
-Einsatz bis 30 m Tiefe: Fr. 140.– pro Mann/Stunde
-Einsatz in reissendem Wasser: Fr. 140.– pro Mann/Stunde
-Einsatz Gehilfen: Fr. 80.– pro Mann/Stunde
-Einsatz Motorboot: Fr. 120.– pro Stunde
-Material nach Aufwand
-
-Art. 5.3 *
-
-Polizeihundeführer
-
-1
-
-1.
-2.
-
-Einsatz mit Hund: Fr. 150.– pro Mann/Stunde
-sonstige Einsätze (pauschal): Fr. 600.–
-7
-
-613.140
-3.
-
-Material nach Aufwand
-
-Art. 5.4 *
-
-Alpinkader
-
-1
-
-1.
-2.
-
-Einsatz: Fr. 140.– pro Mann/Stunde
-Material nach Aufwand
-
-Art. 5.5 *
-
-Fliegender Einsatzleiter
-
-1
-
-1.
-2.
-
-Einsatz: Fr. 140.– pro Mann/Stunde
-Material nach Aufwand
-
-Art. 5.6 *
-
-Ordnungsdienst
-
-1
-
-1.
-2.
-
-Einsatz: Fr. 120.– pro Mann/Stunde
-Material nach Aufwand
-
-6. Waffen
-6.1. BEWILLIGUNGEN, ERWERBSSCHEINE
-Art. 6.1.1 *
-
-…
-
-Art. 6.1.2
-1
-
-1.
-2.
-
-1)
-2)
-
-8
-
-Für weitere Dienstleistungen, Bescheinigungen, usw, die in der eidg. Waffenverordnung1) nicht aufgeführt sind: Fr. 20.– pro Fall
-Im Übrigen gelten die Gebühren gemäss der Eidg. Verordnung über Waffen,
-Waffenzufuhr und Munition2).
-
-SR 514.541
-Richtig: Eidg. Verordnung über Waffen, Waffenzubehör und Munition, SR 514.541
-
-613.140
-7. Sprengstoff
-7.1. BEWILLIGUNGEN, ERWERBSSCHEINE
-Art. 7.1.1
-1
-Verkaufsbewilligung für Sprengmittel und pyrotechnische Gegenstände gemäss
-Art. 17 Sprengstoffgesetz1): Fr. 250.–
-Art. 7.1.2
-1
-Verkaufsbewilligung für pyrotechnische Gegenstände zu gewerblichen Zwecken:
-Fr. 150.–
-Art. 7.1.3 *
-1
-Verkaufsbewilligung für den Verkauf von pyrotechnischen Gegenständen zu Vergnügungszwecken (Feuerwerk) im Detailhandel:
-1.
-Kategorie I: Betriebe in Wohnzonen, Lagerkap. max. 300 kg: Fr. 100.– pro
-Jahr
-2.
-Kategorie II: Betriebe ausserhalb Wohnzonen, Lagerkap. max. 1000 kg:
-Fr. 200.– pro Jahr
-Art. 7.1.4
-1
-Erwerbsscheine für Sprengstoffe und Zündmittel: pro Erwerbsschein Fr. 50.–
-Art. 7.1.5
-1
-Kantonale Lagerbewilligung für explosionsgefährliche Stoffe:
-1.
-für Grossverbraucher exkl. Kosten: Fr. 100.–
-2.
-für Kleinverbraucher: Fr. 50.–
-
-8. Betrieb von Gefahrenmeldesystemen
-Art. 8.1
-
-Anschlussgebühren
-
-1
-
-1.
-2.
-
-1)
-
-Einmalige Gebühr nach effektivem Aufwand: Fr. 150.– bis 500.–
-Änderung des Alarmdossiers (z.B. bei Umbauten): Fr. 100.– bis 200.–
-
-SR 941.41
-
-9
-
-613.140
-Art. 8.2
-
-Abonnementsgebühren
-
-1
-
-1.
-2.
-3.
-
-Das monatliche Abonnement mit einem Alarmkriterium: Fr. 50.–
-Jedes weitere Alarmkriterium pro Monat: Fr. 5.–
-Brandmeldeanlagen mit einem Alarmkriterium: Fr. 20.–
-
-Art. 8.3
-Einschreitgebühren bei Fehlalarmen
-1
-Muss die Kantonspolizei wegen Fehlalarm ausrücken, werden dem Anlagebesitzer
-folgende Einschreitgebühren in Rechnung gestellt:
-1.
-Für den ersten Fehlalarm im Kalenderjahr: Fr. 150.–
-2.
-Für den zweiten Fehlalarm im Kalenderjahr: Fr. 200.–
-3.
-Für den dritten bis und mit fünften Fehlalarm im Kalenderjahr je: Fr. 300.–
-4.
-Für alle weiteren Fehlalarme im Kalenderjahr je: Fr. 400.–
-2
-Für das Ausrücken bei Fehlalarmen von Alarmanlagen die nicht bei der Kantonspolizei aufgeschaltet sind, erhöht sich der Betrag jeweils um zehn Prozent.
-
-8.4. ALARMAUFGEBOTE, ÜBERWACHUNGEN
-Art. 8.4.1
-1
-Alarmaufgebote durch die Notruf- und Einsatzzentrale bei Störungen an der Erdgasleitung EBRAG: Jahrespauschale Fr. 5000.–
-Art. 8.4.2
-1
-Überwachungen und Kontrollen von gefährdeten Anlagen und technischen Einrichtungen durch die Kantonspolizei: Jahrespauschalen gemäss separaten Abmachungen
-und Verträgen
-
-9. Personentransporte / Einlieferungen
-9.1. PERSONENTRANSPORTE
-Art. 9.1.1
-1
-Polizeieinsatz und Fahrspesen: gemäss Ziff. 1.1 und Ziff. 1.2 zuzüglich weitere allfällig entstandene Kosten.
-Art. 9.1.2
-1
-Wagenreinigung (Innenreinigung): Fr. 80.– pro Stunde
-
-10
-
-613.140
-10. Benutzung Räumlichkeiten *
-Art. 10.1
-
-Schiesskellerbenützung durch polizeifremde Schützen
-
-1
-
-1.
-2.
-
-Grundtaxe: Fr. 60.–
-Zusätzlich pro Schütze und Stunde: Fr. 5.–
-
-Art. 10.2 *
-
-Schulungszimmer
-
-1
-
-1.
-2.
-3.
-4.
-5.
-
-Theoriesaal Grundgebühr:
-a)
-Fr. 100.– ganztags
-b)
-Fr. 70.– halbtags
-EDV-Zimmer:
-a)
-Fr. 500.– ganztags
-b)
-Fr. 250.– halbtags
-Grossbild-Projektor (Beamer): Fr. 80.–
-Hellraumprojektor: Fr. 20.–
-Flipchart (inkl. Papierbogen): Fr. 25.–
-
-11. Aktenaushändigung
-11.1. AKTENAUSHÄNDIGUNG
-Art. 11.1.1
-1
-Rapportkopien:
-1.
-Rapporte mit einem Blatt A4: Fr. 20.–
-2.
-Für jede weitere Seite, inklusive Einvernahmen usw.: Fr. 3.– pro Blatt A4
-Art. 11.1.2
-1
-Fotomaterial: gemäss Ziff. 1.4
-Art. 11.1.3
-1
-Pläne und Skizzen: gemäss Ziff. 1.5
-Art. 11.1.4
-*
-1
-Elcovision Aufnahmen mit externer Auswertung: gemäss Ziff. 1.5
-
-11
-
-613.140
-12. Verfügungen der Kantonspolizei *
-12.1. VERFÜGUNGEN DER KANTONSPOLIZEI
-Art. 12.1.1
-1
-Verfügungen wie Rayonverbot, Meldeauflage und Polizeigewahrsam: Fr. 100.– bis
-500.–
-2
-Diese Berechnungsansätze treten auf den 1. Januar 2004 in Kraft und ersetzen diejenigen vom 1. Juli 19971).
-
-1)
-
-12
-
-AGS 1997, 3899
-
-613.140
+# 1. Polizeigebühren
+
+## 1.1. ALLGEMEINE BESTIMMUNGEN
+
+###### Art. 1 Gebührenbemessung
+
+<sup>1</sup> Die Gebühren werden pauschal nach Zeitaufwand oder nach Massgabe der zur Verfügung gestellten Infrastruktur sowie des zur Verfügung gestellten Materials erhoben.
+
+<sup>2</sup> Sind die Gebühren nach Zeitaufwand zu berechnen, sind nur halbe und ganze Stunden in Rechnung zu stellen. Für jede angebrochene halbe Stunde ist der volle Gebührenansatz geschuldet.
+
+###### Art. 2 Auslagen
+
+<sup>1</sup> Auslagen sind Bestandteil der Gebühren. Sie sind in der effektiven Höhe zu erheben und gesondert auszuweisen.
+
+<sup>2</sup> Folgende Kosten gelten als Auslagen:
+
+- a) die Kosten für beigezogene Dritte;
+- b) die Kosten für die Beschaffung von Material und Unterlagen;
+- c) die Übermittlungs- und Kommunikationskosten;
+- d) die Reise- und Transportkosten;
+- e) die Mehrwertsteuer, sofern die Kantonspolizei diese aufgrund des Bundesgesetzes über die Mehrwertsteuer[^4] zu entrichten hat.
+
+###### Art. 3 Verhältnis zwischen allgemeinen und speziellen Gebührenansätzen
+
+<sup>1</sup> Die allgemeinen Gebührenansätze gelten nur, wenn für eine Amtshandlung oder Dienstleistung der Kantonspolizei kein spezieller Gebührenansatz existiert.
+
+###### Art. 4 Gebühr ohne Gebührenposition
+
+<sup>1</sup> Sieht diese Verordnung für eine gebührenpflichtige Amtshandlung oder eine gebührenpflichtige Dienstleistung keine Gebühr vor, bemisst sich die Gebühr nach den verursachten Kosten sowie der Bedeutung der Leistung und dem Interesse an deren Ausführung.
+
+<sup>2</sup> Diese Bemessungsgrundsätze sind auch zu beachten, wenn die Verordnung einen Gebührenrahmen vorsieht.
+
+###### Art. 5 Ganzer oder teilweiser Erlass von Gebühren 1. Allgemeines
+
+<sup>1</sup> Gebühren können ganz oder teilweise erlassen werden, wenn besondere Umstände vorliegen.
+
+<sup>2</sup> Besondere Umstände liegen insbesondere vor:
+
+- a) bei Veranstaltungen, die ideellen, kulturellen, touristischen oder sportlichen Zwecken dienen;
+- b) wenn die Bezahlung für die gebührenpflichtige Person eine unbillige Härte darstellt.
+
+###### Art. 6 2. Gebührenerlass für bewilligte politische Veranstaltungen
+
+<sup>1</sup> Für bewilligte politische Veranstaltungen, die in den Schutzbereich der Meinungsäusserungs- und Versammlungsfreiheit fallen, werden Veranstalterinnen und Veranstaltern keine Gebühren auferlegt, sofern sie nicht vorsätzlich oder grobfahrlässig gegen Auflagen der Bewilligung verstossen haben.
+
+###### Art. 7 3. Teilweiser Gebührenerlass für Sportveranstaltungen
+
+<sup>1</sup> Bei Sportveranstaltungen können als Gebühren erhoben werden:
+
+- a) Auslagen gemäss Artikel 2;
+- b) Nacht- und Sonntagszulagen gemäss Artikel 33 des Personalgesetzes[^5];
+- c) Spesen gemäss Artikel 25 ff. der Personalverordnung[^6];
+- d) 50 bis 200 Franken für die Bewilligung von regionalen Sportveranstaltungen gemäss Artikel 4 Absatz 2 Litera a RVzEGzSVG[^7].
+
+<sup>2</sup> Die übrigen Kosten für Amtshandlungen und Dienstleistungen, welche die Kantonspolizei bei Sportveranstaltungen erbringt, werden durch allgemeine Steuermittel gedeckt.
+
+###### Art. 8 Zuständigkeit und Verfahren
+
+<sup>1</sup> Die Kantonspolizei legt die Gebühren fest und entscheidet über den ganzen oder teilweisen Verzicht auf die Erhebung von Verfahrenskosten.
+
+<sup>2</sup> Über den Erlass anderer Polizeigebühren entscheidet das Departement, wenn ein Einnahmenverzicht von weniger als 20 000 Franken beantragt wird. Über weitergehende Erlassgesuche entscheidet die Regierung.
+
+<sup>3</sup> Das Verfahren richtet sich nach dem Gesetz über die Verwaltungsrechtspflege[^8] und nach der Verordnung über die Kosten in Verwaltungsverfahren[^9], soweit diese Verordnung keine besondere Regelung enthält.
+
+## 1.2. ALLGEMEINE GEBÜHRENANSÄTZE
+
+###### Art. 9 Einsatzgebühren
+
+<sup>1</sup> Die Gebühr für Einsätze der Kantonspolizei beträgt:
+
+- a) pro Personenstunde: Fr. 80.–
+- b) für die Inanspruchnahme eines Einsatzfahrzeugs: Fr. 1.80 pro Kilometer, mindestens Fr. 60.– pro Einsatz
+
+<sup>2</sup> Die Gebühren für interkantonale Polizeieinsätze (IKAPOL) und für Einsätze im Rahmen der ostpol.ch richten sich nach der Vereinbarung über die interkantonalen Polizeieinsätze.
+
+###### Art. 10 Gebühren für verschiedene Dokumente
+
+<sup>1</sup> Die Gebühr beträgt für:
+
+- a) grosse Rapporte mit Verzeigung: Fr. 100.–
+- b) kleine Rapporte mit Verzeigung: Fr. 60.–
+
+<sup>2</sup> Die Gebühr beträgt bei Plänen und Skizzen:
+
+- a) für Tatorte: Fr. 70.– zuzüglich Fr. 20.– pro A4 Blatt
+- b) für die Aufnahme von Unfallvermessungen mit externer Auswertung: Fr. 100.– zuzüglich Auslagen gemäss Artikel 2
+- c) für die Unfallauswertung für externe Stellen: Fr. 70.– pro Kartenausschnitt zuzüglich Fr. 80.– pro Personenstunde
+
+<sup>3</sup> Die Gebühr für Fotografien, die in einer strafrechtlichen Untersuchung oder auf Gesuch hin angefertigt werden, beträgt:
+
+- a) bei Geschwindigkeitskontrollen: Fr. 20.–
+- b) im Übrigen: Fr. 10.– pro Stück
+
+###### Art. 11 Gebühren für Alkohol- und Drogentests
+
+<sup>1</sup> Für Alkohol- und Drogentests erhebt die Kantonspolizei im Falle eines widerrechtlichen Alkohol- und Drogenkonsums Gebühren.
+
+<sup>2</sup> Diese betragen für:
+
+- a) das Alkoholtest-Atemprüfröhrchen und die Geräte: Fr. 20.–
+- b) das Alkoholmess-Atemprüfröhrchen und die Geräte (beweissichere Atemalkoholprobe): Fr. 100.–
+- c) den Drugwipe (mit Stab): Fr. 40.–
+- d) den Urintest: Fr. 20.–
+- e) den Drogenschnelltest (Urin, feste Stoffe): Fr. 60.–
+- f) die Blutentnahme und die Urinuntersuchung durch den Arzt: Fr. 40.– zuzüglich Auslagen gemäss Artikel 2
+
+###### Art. 12 Gebühren für Fahrzeugfahndung und Standgebühren
+
+<sup>1</sup> Für eingebrachte Fahrzeuge sind folgende Gebühren geschuldet:
+
+- a) für Fahrräder und Motorfahrräder: Fr. 20.–
+- b) für Motorräder: Fr. 40.–
+- c) für die restlichen Fahrzeuge: Fr. 80.–
+
+<sup>2</sup> Für einen EDV-Suchlauf beträgt die Gebühr 600 Franken pro Fahrzeug.
+
+<sup>3</sup> Für sichergestellte und beschlagnahmte Fahrzeuge beträgt die Standgebühr 150 Franken pro Monat.
+
+<sup>4</sup> Für stillgelegte Fahrzeuge beträgt die Standgebühr für die ersten drei Monate 150 Franken pro Monat, anschliessend 50 Franken pro Monat.
+
+###### Art. 13 Verfahrenskosten
+
+<sup>1</sup> Die Verfahrenskosten betragen 50 bis 2000 Franken zuzüglich der Kosten für beigezogene Dritte gemäss Artikel 2 Absatz 1 Litera a.
+
+###### Art. 14 Gebühr für Akteneinsicht
+
+<sup>1</sup> Die Akteneinsicht ist gebührenpflichtig, wenn:
+
+- a) Akten ausgehändigt und kopiert werden;
+- b) kein Verfahren anhängig ist, für welches Verfahrenskosten erhoben werden können.
+
+<sup>2</sup> In diesem Fall beträgt die Gebühr 20 Franken zuzüglich 0.20 Franken pro Kopie.
+
+###### Art. 15 Gebühren für diverse Leistungen
+
+<sup>1</sup> Die Gebühr beträgt für:
+
+- a) ein Telefonat: Fr. 5.– zuzüglich Auslagen gemäss Artikel 2
+- b) ein gewöhnliches Schreiben: Fr. 5.– zuzüglich Auslagen gemäss Artikel 2
+- c) die Inanspruchnahme von Drittleistungen: Fr. 5.– zuzüglich Auslagen gemäss Artikel 2
+- d) den Kauf eines Billetts: Fr. 10.– zuzüglich Auslagen gemäss Artikel 2
+- e) eine Expresssendung und Nachnahmesendung: Fr. 30.– zuzüglich Auslagen gemäss Artikel 2
+- f) den Einsatz eines Feuerlöschers: Fr. 30.– zuzüglich Füllkosten
+- g) die Abgabe von Signalisationsmaterial zum Gebrauch: Fr. 25.– zuzüglich Fr. 10.– pro abgegebene Einheit (Signale, Lampen etc.) pro Tag
+- h) einen Leichensack: Fr. 60.–
+
+## 1.3. SPEZIELLE GEBÜHRENANSÄTZE
+
+### 1.3.1. Verkehrspolizei
+
+###### Art. 16 Verkehrstechnische Gutachten
+
+<sup>1</sup> Für verkehrstechnische Gutachten beträgt die Gebühr 200 Franken pro Personenstunde zuzüglich Auslagen gemäss Artikel 2, mindestens 250 Franken pro Fall.
+
+###### Art. 17 Begleitung von Ausnahmetransporten
+
+<sup>1</sup> Die Gebühr für die Begleitung von Ausnahmetransporten auf dem Nationalstrassennetz der Klassen 1 und 2 kann folgende Positionen umfassen:
+
+- a) eine Koordinations- und Administrationsgebühr: Fr. 160.– pro Fall
+- b) für die Begleitung durch das erste Polizeifahrzeug:
+  - 1. Fr. 160.– pro Begleitperson pro Stunde
+  - 2. Fr. 7.– pro Kilometer für die Inanspruchnahme des Einsatzfahrzeugs
+- c) für eine Zusatzpatrouille: Fr. 100.– für die Begleitperson und die Inanspruchnahme des Einsatzfahrzeugs
+
+<sup>2</sup> Die Gebühr für die Begleitung von Ausnahmetransporten auf den kantonalen sowie kommunalen Strassen und dem Nationalstrassennetz der Klasse 3 kann folgende Positionen umfassen:
+
+- a) eine Koordinations- und Administrationsgebühr: Fr. 120.– pro Fall
+- b) für die Begleitung durch das erste Polizeifahrzeug:
+  - 1. Fr. 120.– für die Begleitperson pro Stunde
+  - 2. Fr. 4.– pro Kilometer für die Inanspruchnahme des Einsatzfahrzeugs
+- c) für eine Zusatzpatrouille: Fr. 100.– für die Begleitpersonen und die Inanspruchnahme des Einsatzfahrzeugs
+
+<sup>3</sup> In Abweichung zu Artikel 2 Absatz 2 ist die erste Stunde bei den nach Zeitaufwand zu berechnenden Gebühren voll in Rechnung zu stellen.
+
+<sup>4</sup> Die Gebühr beträgt insgesamt maximal 10 000 Franken.
+
+###### Art. 18 Waagtaxen
+
+<sup>1</sup> Wird bei Fahrzeugen Übergewicht nachgewiesen, sind folgende Gebühren geschuldet:
+
+- a) für leichte Motorwagen mit einem Gesamtgewicht bis 3,5 Tonnen: Fr. 30.–
+- b) für leichte Motorwagen bis 3,5 Tonnen mit Anhänger sowie leichte Sattelschlepper: Fr. 35.–
+- c) für schwere Motorwagen sowie Zweiachser: Fr. 40.–
+- d) für schwere Motorwagen mit mehr als zwei Achsen: Fr. 50.–
+- e) für Sattelschlepper und Anhängerzüge: Fr. 60.–
+
+<sup>2</sup> Wird ein Fahrzeug auf Gesuch hin gewogen, beträgt die Gebühr:
+
+- a) für Fahrzeuge mit einem Gesamtgewicht bis 3,5 Tonnen: Fr. 20.–
+- b) für Fahrzeuge mit einem Gesamtgewicht über 3,5 Tonnen: Fr. 40.–
+
+###### Art. 19 Fahrzeugprüfungen
+
+<sup>1</sup> Für Bremsprüfungen sowie Protokolle in einem Schwerverkehrszentrum (SVZ) beträgt die Gebühr bei:
+
+- a) Motorwagen: Fr. 60.–
+- b) Fahrzeugkombinationen: Fr. 80.–
+
+<sup>2</sup> Für die Achs- und Gelenksprüfung in einem SVZ beträgt die Gebühr 30 Franken.
+
+<sup>3</sup> Für die Inanspruchnahme eines Hubstaplers im SVZ beträgt die Gebühr:
+
+- a) bis zu 30 Minuten: Fr. 50.–
+- b) über 30 Minuten: Fr. 80.–
+
+<sup>4</sup> Wird bei der Profilmessung in einem SVZ festgestellt, dass die gesetzlichen Anforderungen nicht erfüllt sind, beträgt die Gebühr für die Profilmessung 30 Franken.
+
+<sup>5</sup> Für die Kontrolle eines Motorfahrrads beträgt die Gebühr für:
+
+- a) die Kontrollperson: Fr. 80.–
+- b) die Inanspruchnahme des Einsatzfahrzeugs: Fr. 1.80 pro Kilometer
+
+###### Art. 20 Arbeits- und Ruhezeitkontrollen
+
+<sup>1</sup> Wird bei der Auswertung der Arbeits- und Ruhezeitprotokolle festgestellt, dass die Arbeits- und Ruhezeiten nicht eingehalten wurden, beträgt die Gebühr für die Auswertung und den Bericht 60 Franken.
+
+<sup>2</sup> Für die Sonderbewilligungen bezüglich der Arbeits- und Ruhezeiten betragen die Gebühren:
+
+- a) bei der erstmaligen Bewilligung: Fr. 30.–
+- b) bei der Verlängerung der Bewilligung: Fr. 20.–
+- c) bei einem (Mehr)Aufwand für die Betriebskontrolle: Fr. 50.– pro Personenstunde
+
+###### Art. 21 Strassensignalisationen und Strassenmarkierungen
+
+<sup>1</sup> Anordnungen betreffend Strassensignalisationen und Strassenmarkierungen sind auf Kantonsstrassen gebührenfrei.
+
+<sup>2</sup> Für alle anderen Strassen gilt dasselbe, wenn Strassensignalisationen und Strassenmarkierungen der Verkehrssicherheit oder der Verkehrsprävention dienen. In den anderen Fällen betragen die Gebühren für Strassensignalisationen und Strassenmarkierungen 50 bis 2000 Franken.
+
+###### Art. 22 Ausnahmebewilligungen nach Artikel 5 RVzEGzSVG
+
+<sup>1</sup> Die Gebühren für Ausnahmebewilligungen nach Artikel 5 RVzEGzSVG[^10] betragen für:
+
+- a) eine Einzelfahrt: Fr. 60.–
+- b) mehrere Fahrten, gültig 14 Tage: Fr. 70.–
+- c) eine Dauerbewilligung:
+  - 1. für den ersten Monat: Fr. 100.–
+  - 2. für jeden zusätzlichen Monat: Fr. 10.–
+- d) eine Jahresbewilligung: Fr. 200.–
+- e) eine Jahresbewilligung für kurze, festgelegte Strecken: Fr. 120.–
+
+### 1.3.2. Forensik
+
+###### Art. 23 Kriminaltechnische Untersuchungen
+
+<sup>1</sup> Für kriminaltechnische Untersuchungen beträgt die Gebühr 200 Franken pro Personenstunde zuzüglich Auslagen gemäss Artikel 2, mindestens 250 Franken pro Fall.
+
+###### Art. 24 Mobile Alarmanlagen und chemische Diebesfallen
+
+<sup>1</sup> Für die Montage und die Demontage von mobilen Alarmanlagen beträgt die Gebühr 80 Franken pro Personenstunde, mindestens 400 Franken pro Anlage.
+
+<sup>2</sup> Für chemische Diebesfallen beträgt die Gebühr 150 Franken zuzüglich Auslagen gemäss Artikel 2.
+
+###### Art. 25 Versiegeln
+
+<sup>1</sup> Für das Versiegeln beträgt die Gebühr 120 Franken zuzüglich Auslagen gemäss Artikel 2.
+
+###### Art. 26 Erkennungsdienstliche Behandlung
+
+<sup>1</sup> Für die erkennungsdienstliche Behandlung beträgt die Gebühr 80 Franken.
+
+<sup>2</sup> Für einen Wangenschleimhautabstrich beträgt die Gebühr 300 Franken.
+
+###### Art. 27 Einsatz von IT-Spezialisten
+
+<sup>1</sup> Für den Einsatz von IT-Spezialisten für forensische Ermittlungsarbeiten sowie für die Ausarbeitung forensischer Gutachten beträgt die Gebühr 200 Franken pro Personenstunde zuzüglich Auslagen gemäss Artikel 2.
+
+###### Art. 28 Datensicherung und -auswertung
+
+<sup>1</sup> Für den Einsatz von IT-Spezialisten für die Datensicherung und -auswertung betragen die Gebühren:
+
+- a) bei einer Datenmenge unter 100 Gigabyte: Fr. 100.–
+- b) bei einer Datenmenge zwischen 100 Gigabyte und 1 Terabyte: Fr. 150.–
+- c) bei einer Datenmenge über 1 Terabyte: Fr. 200.–
+
+### 1.3.3. Spezialeinheiten
+
+###### Art. 29 Spezialeinheiten
+
+<sup>1</sup> Die Gebühr kann beim Einsatz von Spezialeinheiten folgende Positionen umfassen:
+
+- a) für die Einsatzkräfte: Fr. 140.– pro Personenstunde
+- b) für die Inanspruchnahme eines Einsatzfahrzeugs: den allgemeinen Gebührenansatz gemäss Artikel 9 Absatz 1 Litera b
+- c) für die Inanspruchnahme eines Motorbootes: Fr. 120.–
+- d) für die Inanspruchnahme einer Drohne: Fr. 120.– pro Stück und Einsatz
+- e) zuzüglich Auslagen gemäss Artikel 2 Absatz 2 Litera b
+
+<sup>2</sup> Zu den Spezialeinheiten der Kantonspolizei gehören insbesondere:
+
+- a) die Grenadiere;
+- b) die Hundeführerinnen und -führer;
+- c) die Alpinpolizei;
+- d) die fliegende Einsatzleiterin und der fliegende Einsatzleiter, inklusive Drohneneinheiten;
+- e) das Mobile Einsatzelement Polizei (MEP);
+- f) die Verhandlungsgruppe;
+- g) die Observationseinheit.
+
+### 1.3.4. Unterbringung
+
+###### Art. 30 Unterbringung Inhaftierter
+
+<sup>1</sup> Für die Unterbringung Inhaftierter beträgt die Gebühr 180 Franken pro Tag.
+
+### 1.3.5. Waffen, Sprengstoff und Pyrotechnik
+
+###### Art. 31 Waffen
+
+<sup>1</sup> Für Waffenbewilligungen gelten die Gebühren gemäss der Waffenverordnung[^11].
+
+<sup>2</sup> Für weitere Waffenbewilligungen und Dienstleistungen im Zusammenhang mit Waffen beträgt die Gebühr 50 bis 2000 Franken.
+
+###### Art. 32 Sprengstoff und Pyrotechnik
+
+<sup>1</sup> Für die Bewilligungen und die Erwerbsscheine gelten die Gebühren gemäss Artikel 34a des Sprengstoffgesetzes[^12] und Artikel 113 der Sprengstoffverordnung[^13].
+
+<sup>2</sup> Für die Verkaufsbewilligung für Sprengmittel und für pyrotechnische Gegenstände beträgt die Gebühr 250 Franken.
+
+<sup>3</sup> Für die Verkaufsbewilligung für pyrotechnische Gegenstände zu gewerblichen Zwecken beträgt die Gebühr 150 Franken.
+
+<sup>4</sup> Für die Verkaufsbewilligung für pyrotechnische Gegenstände zu Vergnügungszwecken (Feuerwerkskörper) der Detailhandelskategorien F2, F3 und F4 (kein offener Verkauf) betragen die Gebühren:
+
+- a) für die Gebührenklasse I, Betriebe in der Wohnzone: Fr. 100.– pro Jahr
+- b) für die Gebührenklasse II, Betriebe ausserhalb der Wohnzone: Fr 200.– pro Jahr
+
+<sup>5</sup> Für die Erwerbsscheine für Sprengstoffe, Zündmittel und pyrotechnische Gegenstände beträgt die Gebühr 50 Franken pro Erwerbsschein.
+
+<sup>6</sup> Für die kantonale Lagerbewilligung für explosionsgefährliche Stoffe beträgt die Gebühr:
+
+- a) für die Bewilligung mit einer Begehung: Fr. 100.–
+- b) für die Bewilligung mit mehr als einer Begehung: Fr. 50.– zuzüglich Fr. 50.– für jede Begehung
+- c) für die Bewilligung eines Standortwechsels mit einer Begehung: Fr. 50.–
+
+<sup>7</sup> Für weitere Bewilligungen und Dienstleistungen betreffend den Einsatz von Sprengstoff, Zündstoff und pyrotechnischen Gegenständen beträgt die Gebühr 50 bis 2000 Franken.
+
+### 1.3.6. Gefahrenmeldeanlagen
+
+###### Art. 33 Anschlussgebühren
+
+<sup>1</sup> Für den Anschluss von Alarmmeldeanlagen beträgt die Gebühr 150 bis 500 Franken.
+
+<sup>2</sup> Für die Änderung des Alarmdossiers beträgt die Gebühr 100 bis 200 Franken.
+
+###### Art. 34 Abonnementsgebühren
+
+<sup>1</sup> Für Alarmanlagen beträgt die Gebühr für Abonnemente mit:
+
+- a) einem Alarmkriterium: Fr. 50.– pro Monat
+- b) mehr als einem Alarmkriterium: Fr. 5.– pro Monat für jedes weitere Alarmkriterium
+
+<sup>2</sup> Für Brandmeldeanlagen mit einem Alarmkriterium beträgt die Gebühr 20 Franken.
+
+###### Art. 35 Fehlalarme
+
+<sup>1</sup> Muss die Kantonspolizei wegen eines Fehlalarms ausrücken, schuldet die Anlageinhaberin oder der Anlageinhaber folgende Gebühren:
+
+- a) für den ersten Fehlalarm im Kalenderjahr: Fr. 150.–
+- b) für den zweiten Fehlalarm im Kalenderjahr: Fr. 200.–
+- c) für den dritten bis fünften Fehlalarm im Kalenderjahr je: Fr. 300.–
+- d) für alle weiteren Fehlalarme im Kalenderjahr je: Fr. 400.–
+
+###### Art. 36 Alarmaufgebote und Überwachungen
+
+<sup>1</sup> Für Alarmaufgebote durch die Elektrizitätswerke bei Störungen an den Erdgasleitungen der Erdgas Ostschweiz AG (EBRAG) beträgt die Gebühr 5000 Franken pro Jahr.
+
+<sup>2</sup> Für die Überwachung und die Kontrolle von gefährdeten Anlagen und gefährdeten technischen Einrichtungen legt die Kantonspolizei die Gebühr in einer Vereinbarung fest.
+
+### 1.3.7. Sicherheitsfunknetz Polycom
+
+###### Art. 37 Sicherheitsfunknetz Polycom Graubünden
+
+<sup>1</sup> Für den Betrieb und den Unterhalt des Sicherheitsfunknetzes Polycom Graubünden beträgt die Gebühr pro Jahr 600 Franken pro Funkgerät.
+
+# 2. Entschädigung für Ersatzvornahmen
+
+###### Art. 38 Entschädigung
+
+<sup>1</sup> Im Falle einer Ersatzvornahme haben die Gemeinden Amtshandlungen und Dienstleistungen der Kantonspolizei nach Massgabe der vorangehenden Gebührenansätze zu entschädigen.
+
+###### Art. 39 Zuständigkeit
+
+<sup>1</sup> Die Kantonspolizei stellt der Gemeinde die Entschädigung nach der Ersatzvornahme in Rechnung.
+
+<sup>2</sup> Weigert sich die Gemeinde, die in Rechnung gestellte Entschädigung zu bezahlen, legt die Regierung die Entschädigung fest und entscheidet über den ganzen oder teilweisen Verzicht auf die Erhebung von Verfahrenskosten.
+
+# 3. Schlussbestimmung
+
+###### Art. 40 Übergangsrecht
+
+<sup>1</sup> Für Sachverhalte, die sich vor dem Inkrafttreten dieser Verordnung zugetragen haben, gelten die Berechnungsansätze für die Kosten der Dienstleistungen der Kantonspolizei vom 8. Dezember 2003 (Stand 1. Januar 2012), es sei denn, die neue Gebührenordnung ist für die gebührenpflichtige Person günstiger.
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-08.12.2003
-18.12.2007
-18.12.2007
-18.12.2007
-18.12.2007
-18.12.2007
-18.12.2007
-18.12.2007
-18.12.2007
-18.12.2007
-18.12.2007
-18.12.2007
-18.12.2007
-18.12.2007
-18.12.2007
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
 
-Inkrafttreten
-01.01.2004
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-
-Element
-Erlass
-Art. 1.1
-Art. 1.2
-Art. 1.3
-Art. 1.5
-Art. 1.6
-Titel 2.
-Titel 2.1.
-Art. 2.1.3
-Art. 2.3.2 Abs. 1, 6.
-Art. 2.3.3
-Art. 5.1
-Art. 5.3
-Art. 5.4
-Art. 11.1.4
-Art. 1.2 Abs. 1, 4.
-Art. 1.7 Abs. 1, 2.
-Art. 2.1.4
-Art. 2.1.5
-Art. 2.1.6
-Art. 3.4
-Art. 3.5
-Art. 5.2
-Art. 5.5
-Art. 5.6
-Art. 6.1.1
-Art. 7.1.3
-Titel 10.
-Art. 10.2
-Titel 12.
-
-Änderung
-Erstfassung
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-eingefügt
-eingefügt
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-Titel geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-totalrevidiert
-eingefügt
-eingefügt
-aufgehoben
-totalrevidiert
-geändert
-eingefügt
-eingefügt
-
-AGS Fundstelle
--
-
-13
-
-613.140
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 18.12.2018 | 01.01.2019 | Erlass | Erstfassung | 2018-025 |
 
 Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 1.1
-Art. 1.2
-Art. 1.2 Abs. 1, 4.
-Art. 1.3
-Art. 1.5
-Art. 1.6
-Art. 1.7 Abs. 1, 2.
-Titel 2.
-Titel 2.1.
-Art. 2.1.3
-Art. 2.1.4
-Art. 2.1.5
-Art. 2.1.6
-Art. 2.3.2 Abs. 1, 6.
-Art. 2.3.3
-Art. 3.4
-Art. 3.5
-Art. 5.1
-Art. 5.2
-Art. 5.3
-Art. 5.4
-Art. 5.5
-Art. 5.6
-Art. 6.1.1
-Art. 7.1.3
-Titel 10.
-Art. 10.2
-Art. 11.1.4
-Titel 12.
 
-14
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 18.12.2018 | 01.01.2019 | Erstfassung | 2018-025 |
 
-Beschluss
-08.12.2003
-18.12.2007
-18.12.2007
-13.12.2011
-18.12.2007
-18.12.2007
-18.12.2007
-13.12.2011
-18.12.2007
-18.12.2007
-18.12.2007
-13.12.2011
-13.12.2011
-13.12.2011
-18.12.2007
-18.12.2007
-13.12.2011
-13.12.2011
-18.12.2007
-13.12.2011
-18.12.2007
-18.12.2007
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-18.12.2007
-13.12.2011
-
-Inkrafttreten
-01.01.2004
-01.01.2008
-01.01.2008
-01.01.2012
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2012
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2008
-01.01.2008
-01.01.2012
-01.01.2012
-01.01.2008
-01.01.2012
-01.01.2008
-01.01.2008
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2008
-01.01.2012
-
-Änderung
-Erstfassung
-totalrevidiert
-totalrevidiert
-eingefügt
-totalrevidiert
-totalrevidiert
-totalrevidiert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-totalrevidiert
-eingefügt
-eingefügt
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-eingefügt
-eingefügt
-aufgehoben
-totalrevidiert
-geändert
-eingefügt
-Titel geändert
-eingefügt
-
-AGS Fundstelle
--
+[^1]: BR 110.100
+[^2]: BR 613.000
+[^3]: BR 870.100
+[^4]: SR 641.20
+[^5]: BR 170.400
+[^6]: BR 170.410
+[^7]: BR 870.110
+[^8]: BR 370.100
+[^9]: BR 370.120
+[^10]: BR 870.110
+[^11]: SR 514.541
+[^12]: SR 941.41
+[^13]: SR 941.411
