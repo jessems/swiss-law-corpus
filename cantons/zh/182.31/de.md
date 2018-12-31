@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.31"
 title: "Geschäftsordnung der Synode der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/133159/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/133161/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23723"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ zusammen die provisorische Geschäftsleitung. Unter seinem Vorsitz
 wählt die Synode die Präsidentin oder den Präsidenten auf die Amtsdauer der Synode. Unmittelbar nach der Wahl wird der Vorsitz angetreten.
 3 Danach wählt die Synode die Vizepräsidentin oder den Vizepräsidenten und weitere fünf Mitglieder der Geschäftsleitung auf die
 Amtsdauer der Synode.
-1. 4. 18 - 100
+1. 1. 19 - 103
 
 1
 
@@ -131,7 +131,7 @@ an seiner Ausstandspflicht, ist die Präsidentin oder der Präsident unverzügli
 3 Keine Ausstandspflicht besteht bei Wahlen und bei Geschäften,
 die eine Vielzahl von Personen betreffen.
 
-1. 4. 18 - 100
+1. 1. 19 - 103
 
 3
 
@@ -230,7 +230,7 @@ die parlamentarische Arbeit.
 2 Die Geschäftsleitung kann in eigener Kompetenz im Rahmen des
 bewilligten Voranschlages Sachverständige beiziehen.
 
-1. 4. 18 - 100
+1. 1. 19 - 103
 
 5
 
@@ -336,7 +336,7 @@ auflösen.
 Behandlung bestimmter Geschäfte eingesetzt. Sie bestehen in der Kommissionen
 Regel aus neun Mitgliedern.
 
-1. 4. 18 - 100
+1. 1. 19 - 103
 
 7
 
@@ -380,8 +380,7 @@ a. die Jahresrechnung der Zentralkasse sowie aller dem Synodalrat
 unterstehenden Verwaltungen, Fonds und Stiftungen auf ihre Richtigkeit und Übereinstimmung mit den bestehenden Vorschriften
 und den gefassten Beschlüssen,
 b. den Voranschlag der Zentralkasse, die Nachtragskredite, den Finanzplan sowie die Stellungnahme zur Festsetzung der Beitragssätze.
-2 Gemäss § 23 des Finanzreglementes4 kann sie zuhanden der vorberatenden Kommission zu den Anträgen des Synodalrates Stellung
-nehmen.
+2 Die Finanzkommission kann zuhanden der vorberatenden Kommission zu den Anträgen des Synodalrates Stellung nehmen.8
 
 Auskunft des
 Synodalrates
@@ -433,7 +432,7 @@ und Antrag
 3 Weicht der Antrag einer Kommission in wesentlichen Punkten
 vom Antrag des Synodalrates ab, hat sie vor dem Abschluss ihrer Beratungen dem Synodalrat Gelegenheit zur Vernehmlassung zu geben.
 
-1. 4. 18 - 100
+1. 1. 19 - 103
 
 9
 
@@ -533,7 +532,7 @@ für Fraktions- oder persönliche Erklärungen.
 § 51. Alle Anträge sind mündlich zu eröffnen und sofort nach Anträge
 deren Begründung schriftlich und unterzeichnet der Präsidentin oder
 dem Präsidenten einzureichen.
-1. 4. 18 - 100
+1. 1. 19 - 103
 
 11
 
@@ -637,7 +636,7 @@ wiesenen Motion innerhalb von zwei Jahren Bericht und Antrag.
 
 Synodalrates
 
-1. 4. 18 - 100
+1. 1. 19 - 103
 
 13
 
@@ -725,7 +724,7 @@ Arbeit durch Angestellte der Verwaltung unterstützt werden und externe
 Sachverständige beiziehen. Sie kann Änderungen beantragen, einen
 Gegenvorschlag entwerfen oder der Synode die Ablehnung der parlamentarischen Initiative beantragen.
 
-1. 4. 18 - 100
+1. 1. 19 - 103
 
 15
 
@@ -817,7 +816,7 @@ findet in jeder Versammlung eine Fragestunde statt. Kurz gefasste Fragen sind de
 spätestens vierzehn Tage vor der Versammlung schriftlich einzureichen.
 2 In der Fragestunde können auch dem Generalvikar Fragen und
 Anregungen zum kirchlichen Leben unterbreitet werden. Der Synodalrat und der Generalvikar antworten mündlich.
-1. 4. 18 - 100
+1. 1. 19 - 103
 
 17
 
@@ -893,7 +892,7 @@ mungsanlage oder unter Namensaufruf. Dieser erfolgt auf Verlangen
 von mindestens 30 Mitgliedern. In diesem Fall hält das Protokoll fest,
 wie die einzelnen Mitglieder gestimmt haben.
 
-1. 4. 18 - 100
+1. 1. 19 - 103
 
 19
 
@@ -982,7 +981,7 @@ der Präsident gibt das Ergebnis zu Protokoll.
 3 Die Personen, denen gestimmt wird, müssen auf dem Wahlzettel
 derart bezeichnet werden, dass über sie kein begründeter Zweifel besteht. Andernfalls ist die Stimme ungültig.
 
-1. 4. 18 - 100
+1. 1. 19 - 103
 
 21
 
@@ -1063,8 +1062,10 @@ seit 1. März 2018.
 seit 1. März 2018.
 7 Aufgehoben durch B vom 7. Dezember 2017 (OS 73, 77; ABl 2017-12-22). In
 Kraft seit 1. März 2018.
+8 Fassung gemäss B vom 12. April 2018 (OS 73, 431; ABl 2018-06-08). In Kraft
+seit 1. Januar 2019.
 2
 
-1. 4. 18 - 100
+1. 1. 19 - 103
 
 23
