@@ -3,19 +3,20 @@ jurisdiction: "BL"
 number: "350.115"
 title: "Reglement über die Versicherungsprämien und die Präventions- und Interventionsbeiträge"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/9677/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/9679/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2702"
 format: "pdf"
 ---
 
-1
-
 350.115
+
+1
 
 Reglement über die Versicherungsprämien und die
 Präventions- und Interventionsbeiträge *
-Vom 18. Februar 2015 (Stand 1. Januar 2018)
+Vom 18. Februar 2015 (Stand 1. Januar 2019)
+
 Die Verwaltungskommission der Basellandschaftlichen Gebäudeversicherung,
 gestützt auf § 6 Absatz 3 des Sachversicherungsgesetzes vom 12. Januar
 19811),
@@ -30,8 +31,7 @@ Der Index der Versicherungswerte für das Jahr 2017 beträgt 137 Punkte. *
 4
 Der lndex der Versicherungswerte für das Jahr 2018 beträgt 137 Punkte. *
 5
-Der Index der Prämien der Grundstückversicherung für das Jahr 2018 beträgt
-137 Punkte. *
+Der lndex der Versicherungswerte für das Jahr 2019 beträgt 137 Punkte. *
 
 1 Gebäude-Feuer- und Gebäude-Elementarschadenversicherung,
 Tarifsätze (Versicherungsprämie, Präventions- und Interventionsbeitrag)
@@ -55,8 +55,7 @@ d.
 Minimalbetrag pro Objekt:
 CHF 8.65
 2
-*
-Präventions- und Interventionsbeitragssatz:
+Präventions- und Interventionsbeitragssatz: *
 a.
 Gebäudeklasse 1:
 CHF --.07
@@ -149,28 +148,27 @@ höher als in Gebäudeklasse 2 eingestuft.
 § 6
 Grundstückversicherung
 1bis
-Der Index der Prämien für das Jahr 2018 beträgt 137 Punkte. *
+Der Index der Prämien für das Jahr 2019 beträgt 137 Punkte. *
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2015.020
 
-3
-
 350.115
 
+3
+1
+
 Die Prämien der Grundstückversicherung betragen:
-a. * Grundtaxe pro Grundstück (für Eigentümer mit mehreren Grundstücken
-werden die Grundtaxen bis zu 6 Grundstücken voll verrechnet, für weitere
-Grundstücke können die Grundtaxen in Form eines Rabattes teilweise
-oder ganz erlassen werden)
-CHF 29.50
+a. * Grundtaxe pro Grundstück (für Eigentümer mit mehreren
+Grundstücken werden die Grundtaxen bis zu 6 Grundstücken voll verrechnet, für weitere Grundstücke werden die
+Grundtaxen in Form eines Rabattes erlassen)
 *
 b.
 Flächenbeitrag pro angebrochenen 10 Aren und pro Grundstück
-CHF
---.90
-1
+
+CHF 29.50
+CHF --.90
 
 § 7
 Gebäude-Wasserschadenversicherung
@@ -416,6 +414,36 @@ geändert
 
 GS 2017.090
 
+19.09.2018
+
+01.01.2019
+
+§ 1 Abs. 5
+
+geändert
+
+GS 2018.086
+
+19.09.2018
+
+01.01.2019
+
+§ 6 Abs. 1bis
+
+geändert
+
+GS 2018.086
+
+19.09.2018
+
+01.01.2019
+
+§ 6 Abs. 1, lit. a.
+
+geändert
+
+GS 2018.086
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2015.020
@@ -495,6 +523,16 @@ eingefügt
 
 GS 2017.090
 
+§ 1 Abs. 5
+
+19.09.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.086
+
 Titel 1
 
 20.09.2017
@@ -545,6 +583,16 @@ eingefügt
 
 GS 2017.090
 
+§ 6 Abs. 1bis
+
+19.09.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.086
+
 § 6 Abs. 1, lit. a.
 
 20.09.2017
@@ -554,6 +602,16 @@ GS 2017.090
 geändert
 
 GS 2017.090
+
+§ 6 Abs. 1, lit. a.
+
+19.09.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.086
 
 § 6 Abs. 1, lit. b.
 
