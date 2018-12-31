@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "901.100"
 title: "Verordnung zum Gesetz über die Regionalpolitik"
 lang: "de"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/901.100/versions/2360/show_as_json"
+version: "2019-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/901.100/versions/2473/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19428"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über die Regionalpolitik
 
-vom 09.12.2009 (Stand 01.01.2018)
+vom 09.12.2009 (Stand 01.01.2019)
 
 Der Staatsrat des Kantons Wallis
 
@@ -164,7 +164,7 @@ verordnet:
 
 <sup>1</sup> Wohnbauhilfe kann in den Gebieten gewährt werden, welche spezifische Problemstellungen des Berggebiets und des ländlichen Raums gemäss Artikel 3 der Verordnung aufweisen (Anhang 1).
 
-<sup>2</sup> A fonds perdu-Hilfen für die Wohnbauhilfe können ausschliesslich natürlichen Personen gewährt werden. Diese werden mittels einer einmaligen Zahlung vorgenommen und betragen maximal zehn Prozent der Investitionssumme, höchstens aber 50'000 Franken pro Dossier. Wird dasselbe Projekt von anderen öffentlichen Stellen unterstützt, so werden diese Hilfen angemessen berücksichtigt.
+<sup>2</sup> A fonds perdu-Hilfen für die Wohnbauhilfe können ausschliesslich natürlichen Personen gewährt werden. Diese werden mittels einer einmaligen Zahlung vorgenommen und betragen maximal zehn Prozent der Investitionssumme, höchstens aber 50'000 Franken pro Dossier. \*
 
 <sup>3</sup> Darlehen zu günstigen Zinssätzen oder ohne Verzinsung mit einer maximalen Laufzeit von 20 Jahren können ausschliesslich an juristische Personen ausgerichtet werden. Die Voraussetzungen und Bedingungen um in den Genuss solcher Darlehen zu kommen sind in Artikel 7 und folgende dieser Verordnung geregelt.
 
@@ -234,6 +234,7 @@ CSW BO/Abl. 51/2009
 | 20.12.2017 | 01.01.2018 | Art. A1-1 Abs. 1, g) | geändert | BO/Abl. 52/2017 |
 | 20.12.2017 | 01.01.2018 | Art. A1-1 Abs. 1, i) | geändert | BO/Abl. 52/2017 |
 | 20.12.2017 | 01.01.2018 | Art. A1-1 Abs. 1, j) | geändert | BO/Abl. 52/2017 |
+| 07.11.2018 | 01.01.2019 | Art. 15 Abs. 2 | geändert | RO/AGS 2018-066 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -245,6 +246,7 @@ CSW BO/Abl. 51/2009
 | Art. 3 Abs. 6 | 18.12.2013 | 01.01.2014 | eingefügt | BO/Abl. 3/2014 |
 | Art. 14 Abs. 1 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 52/2011 |
 | Art. 14 Abs. 3 | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 52/2011 |
+| Art. 15 Abs. 2 | 07.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-066 |
 | Art. A1-1 Abs. 1 | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
 | Art. A1-1 Abs. 1, a) | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
 | Art. A1-1 Abs. 1, b) | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
