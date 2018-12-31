@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.1"
 title: "Gesetz über die Gemeinden"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.1/versions/5083/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.1/versions/6536/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5456"
 format: "lexwork"
 ---
@@ -15,9 +15,9 @@ Gesetz über die Gemeinden
 
 (GG)
 
-vom 25.09.1980 (Fassung in Kraft getreten am 01.01.2018)
+vom 25.09.1980 (Fassung in Kraft getreten am 01.01.2019)
 
-Der Grosse Rat des Kantons Freiburg
+Der Grosse Rat des Kantons Freiburg[^1]
 
 gestützt auf die Verfassung des Kantons Freiburg vom 16. Mai 2004;
 
@@ -102,7 +102,7 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinde kann ihr Wappen im Rahmen der eidgenössischen und kantonalen Gesetzgebung ändern. Die Gemeinden, die fusionieren, wählen das Wappen der neuen Gemeinde im selben Rahmen.
 
-<sup>2</sup> Das Wappen und an ihm vorgenommene Änderungen werden dem Staatsrat nach Stellungnahme des für das Staatsarchiv zuständigen Amts[^1] zur Genehmigung unterbreitet.
+<sup>2</sup> Das Wappen und an ihm vorgenommene Änderungen werden dem Staatsrat nach Stellungnahme des für das Staatsarchiv zuständigen Amts[^2] zur Genehmigung unterbreitet.
 
 <sup>3</sup> Das Gemeindewappen ist gemäss Spezialgesetzgebung geschützt.
 
@@ -156,6 +156,7 @@ beschliesst:
 - p) Sie beaufsichtigt die Verwaltung der Gemeinde.
 - q) Sie bezeichnet die Revisionsstelle.
 - r) Sie nimmt Kenntnis vom Finanzplan und dessen Nachführungen.
+- s) Sie genehmigt die Statuten einer Betriebseinheit im Sinne von Artikel 11 des Gesetzes vom 2. März 1999 über den Wald und den Schutz vor Naturereignissen und die wesentlichen Änderungen der Statuten; sie beschliesst den Austritt aus der Betriebseinheit und deren Auflösung, im Rahmen der Gesetzgebung über den Wald und den Schutz vor Naturereignissen.
 
 <sup>2</sup> Die Gemeindeversammlung kann die Zuständigkeit zur Vornahme der Geschäfte nach Absatz 1 Bst. g–j in den von ihr bestimmten Grenzen dem Gemeinderat übertragen. Die Kompetenzübertragung erlischt am Ende der Legislaturperiode.
 
@@ -294,7 +295,7 @@ beschliesst:
 
 <sup>2<sup>bis</sup></sup> Das Gesuch um freiwillige Einführung nennt die Zahl der Generalräte innerhalb der Grenzen von Artikel 27.
 
-<sup>3</sup> Der Generalrat wird auf den Zeitpunkt der Gesamterneuerung der Gemeindebehörden eingesetzt, die der Abstimmung folgt. Die Einsetzung des Generalrats kann jedoch nur dann erfolgen, wenn die Abstimmung mindestens 6 Monate vor der Gesamterneuerung der Gemeindebehörden stattgefunden hat.
+<sup>3</sup> Der Generalrat wird auf den Zeitpunkt der Gesamterneuerung der Gemeindebehörden eingesetzt, die der Abstimmung folgt. Die Einsetzung des Generalrats kann jedoch nur dann erfolgen, wenn die Abstimmung mindestens 6 Monate vor der Gesamterneuerung der Gemeindebehörden stattgefunden hat.[^3]
 
 ###### Art. 27 Bestand
 
@@ -306,7 +307,7 @@ beschliesst:
 
 <sup>2</sup> Die Gemeinden können die Zahl der Generalräte in Abweichung von Absatz 1 auf 30 bis 80 Mitglieder festlegen.
 
-<sup>3</sup> Jede Änderung der Zahl der Generalräte, die vom Generalrat beschlossen oder durch eine Initiative beantragt wurde, kann nur erfolgen, wenn der Beschluss oder die Initiative mindestens 6 Monate vor der Gesamterneuerung der Gemeindebehörden in Kraft getreten, bzw. in der Volksabstimmung angenommen worden ist.
+<sup>3</sup> Jede Änderung der Zahl der Generalräte, die vom Generalrat beschlossen oder durch eine Initiative beantragt wurde, kann nur erfolgen, wenn der Beschluss oder die Initiative mindestens 6 Monate vor der Gesamterneuerung der Gemeindebehörden in Kraft getreten, bzw. in der Volksabstimmung angenommen worden ist.[^4]
 
 <sup>4</sup> Die Beschlüsse und die Abstimmungsergebnisse über die Zahl der Generalräte müssen dem Oberamtmann und dem Amt für Gemeinden mitgeteilt werden.
 
@@ -348,7 +349,7 @@ beschliesst:
 
 ###### Art. 32 Organisation – Vorsitz
 
-<sup>1</sup> Der Präsident und der Vizepräsident werden für eine Dauer von zwölf Monaten gewählt. Sie sind in der gleichen Legislaturperiode nicht wieder als solche wählbar.
+<sup>1</sup> Der Präsident und der Vizepräsident werden für eine Dauer von zwölf Monaten gewählt. Sie sind in der gleichen Legislaturperiode nicht wieder als solche wählbar.[^5]
 
 <sup>2</sup> Dem Präsidenten obliegen folgende Aufgaben:
 
@@ -538,7 +539,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 <sup>2</sup> Die Gemeinden können die Grösse des Gemeinderats in Abweichung von Absatz 1 auf fünf, sieben oder neun Mitglieder festlegen. Die gesetzlichen Bestimmungen im Bereich der Gemeindezusammenschlüsse bleiben vorbehalten.
 
-<sup>3</sup> Jede Änderung der Zahl der Gemeinderäte bedarf eines Beschlusses der Gemeindeversammlung oder des Generalrates, der spätestens sechs Monate vor der Gesamterneuerung der Gemeindebehörden in Kraft treten muss.
+<sup>3</sup> Jede Änderung der Zahl der Gemeinderäte bedarf eines Beschlusses der Gemeindeversammlung oder des Generalrates, der spätestens sechs Monate vor der Gesamterneuerung der Gemeindebehörden in Kraft treten muss.[^6]
 
 <sup>4</sup> Bei einem Gemeindezusammenschluss kann die Fusionsvereinbarung die Zahl der Gemeinderäte der neuen Gemeinde enthalten. Bei einer Änderung der Zahl der Gemeinderäte muss der entsprechende Beschluss mindestens sechs Monate vor der Gesamterneuerung der Gemeindebehörden in Kraft treten.
 
@@ -975,7 +976,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 <sup>3</sup> Er übermittelt sie spätestens mit der Einberufung der Versammlung oder der Sitzung den Aktivbürgern beziehungsweise den Generalräten oder legt sie auf der Gemeindeschreiberei zur Einsicht auf.
 
-<sup>4</sup> Die Rechnung ist der Gemeindeversammlung oder dem Generalrat innert 5 Monaten nach Ablauf des Rechnungsjahres zu unterbreiten.
+<sup>4</sup> Die Rechnung ist der Gemeindeversammlung oder dem Generalrat innert 5 Monaten nach Ablauf des Rechnungsjahres zu unterbreiten.[^7]
 
 <sup>5</sup> Die Gemeindeversammlung oder der Generalrat genehmigt die Rechnung nach Einsichtnahme in den Bericht der Revisionsstelle und auf Antrag der Finanzkommission.
 
@@ -1144,7 +1145,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 <sup>1</sup> Die Bürgerversammlung wird vom Gemeinderat mindestens einmal im Jahr einberufen, namentlich um die Rechnung des Vorjahres zu genehmigen.
 
-<sup>2</sup> Die Bestimmungen über die Gemeindeversammlung (Art. 9<sup>bis</sup> und Art. 11 Abs. 2–24), den Voranschlag und die Rechnung (Art. 87–97<sup>bis</sup>), das Einsichtsrecht (Art. 103<sup>bis</sup>) sowie die Rechtsmittel (9. Abschnitt) finden Anwendung.
+<sup>2</sup> Die Bestimmungen über die Gemeindeversammlung (Art. 9<sup>bis</sup> und Art. 11 Abs. 2–24), den Voranschlag und die Rechnung (Art. 87–97<sup>bis</sup>), das Einsichtsrecht (Art. 103<sup>bis</sup>) sowie die Rechtsmittel (9. Abschnitt) finden Anwendung.[^8]
 
 <sup>3</sup> Vorbehalten bleiben die folgenden Bestimmungen:
 
@@ -1250,7 +1251,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 <sup>1<sup>bis</sup></sup> Einstimmigkeit ist jedoch erforderlich, wenn der Verband eine neue Aufgabe übernehmen soll. Der Artikel 110 bleibt vorbehalten.
 
-<sup>2</sup> Vor der Genehmigung durch die für die Gemeinden zuständige Direktion[^2] kann die Änderung nicht in Kraft treten.
+<sup>2</sup> Vor der Genehmigung durch die für die Gemeinden zuständige Direktion[^9] kann die Änderung nicht in Kraft treten.
 
 ###### Art. 114 Gemeindeverband – Organe des Verbandes
 
@@ -1342,7 +1343,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 <sup>1<sup>ter</sup></sup> Die gemeinschaftlichen Kosten stellen diejenigen Kosten dar, die ihrem Wesen nach keiner bestimmten Aufgabe ganz oder teilweise zugewiesen werden können. Die Kreditkosten setzen sich aus dem Zins und der Schuldentilgung zusammen.
 
-<sup>2</sup> Die Artikel 86c, 87, 88 – unter Vorbehalt des nachfolgenden Absatzes 3 – und 95 gelten sinngemäss.
+<sup>2</sup> Die Artikel 86c, 87, 88 – unter Vorbehalt des nachfolgenden Absatzes 3 – und 95 gelten sinngemäss.[^10]
 
 <sup>3</sup> Der Voranschlag und die Jahresrechnung sind den Mitgliedgemeinden zuzustellen; die Zustellung des Voranschlages hat vor November zu erfolgen.
 
@@ -1443,7 +1444,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 ###### Art. 128 Gemeindeverband – Auflösung a) Fälle
 
-<sup>1</sup> Der Verband wird gemäss den Statuten oder durch einstimmigen Beschluss der Mitgliedgemeinden aufgelöst. Der Auflösungsbeschluss ist der für die Gemeinden zuständigen Direktion[^3] zur Genehmigung zu unterbreiten.
+<sup>1</sup> Der Verband wird gemäss den Statuten oder durch einstimmigen Beschluss der Mitgliedgemeinden aufgelöst. Der Auflösungsbeschluss ist der für die Gemeinden zuständigen Direktion[^11] zur Genehmigung zu unterbreiten.
 
 <sup>2</sup> Wenn überwiegende öffentliche Interessen es rechtfertigen, kann der Staatsrat einen Verband auflösen, nachdem er die Beteiligten angehört und die Ansicht des Oberamtmannes eingeholt hat.
 
@@ -1509,7 +1510,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 <sup>3</sup> Die Fusionsvereinbarung muss von allen betroffenen Gemeinden gutgeheissen werden.
 
-<sup>4</sup> Die Fusionsvereinbarung wird von den Gemeinderäten der betreffenden Gemeinden innert 30 Tagen nach Unterzeichnung der Vereinbarung im Amtsblatt veröffentlicht. Die Gemeinderäte stellen die Fusionsvereinbarung anschliessend den Personen, die im bezeichneten Perimeter wohnen, gemeinsam vor. Wenn möglich wird eine gemeinsame Veranstaltung durchgeführt.
+<sup>4</sup> Die Fusionsvereinbarung wird von den Gemeinderäten der betreffenden Gemeinden innert 30 Tagen nach Unterzeichnung der Vereinbarung im Amtsblatt veröffentlicht. Die Gemeinderäte stellen die Fusionsvereinbarung anschliessend den Personen, die im bezeichneten Perimeter wohnen, gemeinsam vor. Wenn möglich wird eine gemeinsame Veranstaltung durchgeführt.[^12]
 
 <sup>5</sup> Der Urnengang muss in allen Gemeinden gleichzeitig stattfinden. Die Abstimmung muss innert 90 Tagen nach der Veröffentlichung der Fusionsvereinbarung durchgeführt werden. Ausserdem gilt das Gesetz über die Ausübung der politischen Rechte sinngemäss.
 
@@ -1557,7 +1558,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 <sup>3</sup> Die in vorgezogenen Wahlen gewählten Gemeindebehörden treten ihr Amt beim Inkrafttreten des Zusammenschlusses an und bleiben bis zum Ende der betreffenden Legislaturperiode im Amt.
 
-###### Art. 136c Übergangsordnung – Verschiebung der Gesamterneuerungswahlen
+###### Art. 136c Übergangsordnung – Verschiebung der Gesamterneuerungswahlen[^13]
 
 <sup>1</sup> Wird ein Zusammenschluss, der am 1. Januar eines auf eine Gesamterneuerung der Gemeindebehörden folgenden Jahres in Kraft tritt, spätestens am 30. November des Jahres vor dieser Erneuerung promulgiert, so verlängert sich für diese Gemeinden die Legislaturperiode, und ihre gewählten Gemeindebehörden bleiben bis zum Inkrafttreten des Zusammenschlusses im Amt.
 
@@ -1635,7 +1636,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 ###### Art. 145 Behörden – Direktion und Amt
 
-<sup>1</sup> Die für die Gemeinden zuständige Direktion[^4] erfüllt alle Aufgaben, die das Gesetz nicht ausdrücklich einer anderen Behörde zuweist.
+<sup>1</sup> Die für die Gemeinden zuständige Direktion[^14] erfüllt alle Aufgaben, die das Gesetz nicht ausdrücklich einer anderen Behörde zuweist.
 
 <sup>2</sup> Das Amt für Gemeinden erfüllt die ihm von der Gesetzgebung oder der Direktion übertragenen Aufgaben. Es beaufsichtigt insbesondere die Finanzverwaltung der Gemeinden und der Gemeindeverbände, indem es prüft, ob die Formerfordernisse ihrer Voranschläge und ihrer Jahresrechnungen erfüllt sind und ob ihr Finanzhaushalt im Gleichgewicht ist.
 
@@ -1779,7 +1780,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 ###### Art. 154 Gemeindeverfügungen – Bürgerbeschwerde
 
-<sup>1</sup> Jeder Beschluss der Gemeindeversammlung, des Generalrates oder deren Büros kann innert dreissig Tagen, durch Beschwerde an den Oberamtmann angefochten werden.
+<sup>1</sup> Jeder Beschluss der Gemeindeversammlung, des Generalrates oder deren Büros kann innert dreissig Tagen, durch Beschwerde an den Oberamtmann angefochten werden.[^15]
 
 <sup>2</sup> Die Beschwerdebefugnis steht den Mitgliedern der Gemeindeversammlung oder des Generalrates sowie dem Gemeinderat zu.
 
@@ -1825,7 +1826,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 ###### Art. 165 Gemeindeverbände
 
-<sup>1</sup> Bereits bestehende Gemeindeverbände müssen innert 2 Jahren ab dem Inkrafttreten dieses Gesetzes[^5] in ihren Statuten den Betrag für das obligatorische Referendum festlegen. Bis dieser Betrag in den Statuten festgelegt ist, gilt das Doppelte des Betrags für das fakultative Referendum.
+<sup>1</sup> Bereits bestehende Gemeindeverbände müssen innert 2 Jahren ab dem Inkrafttreten dieses Gesetzes[^16] in ihren Statuten den Betrag für das obligatorische Referendum festlegen. Bis dieser Betrag in den Statuten festgelegt ist, gilt das Doppelte des Betrags für das fakultative Referendum.
 
 <sup>2</sup> In bereits bestehenden Gemeindeverbänden, welche keinen Betrag für das fakultative Referendum festgelegt haben, muss jede neue Investitionsausgabe dem Volk zur Abstimmung unterbreitet werden.
 
@@ -1943,7 +1944,7 @@ unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der Gemeinde es sc
 
 <sup>1</sup> Der Staatsrat ist mit dem Vollzug dieses Gesetzes beauftragt.
 
-<sup>2</sup> Er setzt das Datum seines Inkrafttretens fest.[^6]
+<sup>2</sup> Er setzt das Datum seines Inkrafttretens fest.[^17]
 
 **Genehmigung**
 
@@ -2246,7 +2247,7 @@ BL/AGS 1980 f 163 / d 165
 | 06.10.2006 | Art. 86d | geändert | 01.01.2007 | 2006_120 |
 | 09.05.2007 | Art. 10 | geändert | 01.07.2008 | 2007_055 |
 | 09.05.2007 | Art. 60 | geändert | 01.07.2008 | 2007_055 |
-| 14.11.2007 | Art. 157 | geändert | 01.01.2008 | 2007_107 + 2008_001 |
+| 08.01.2008 | Art. 157 | geändert | 01.01.2008 | 2008_001 |
 | 09.10.2008 | Art. 134d | geändert | 01.01.2009 | 2008_118 |
 | 11.02.2009 | Art. 10 | geändert | 01.07.2009 | 2009_018 |
 | 11.02.2009 | Art. 11 | geändert | 01.07.2009 | 2009_018 |
@@ -2257,6 +2258,7 @@ BL/AGS 1980 f 163 / d 165
 | 11.02.2009 | Art. 33 | geändert | 01.07.2009 | 2009_018 |
 | 11.02.2009 | Art. 36 | geändert | 01.07.2009 | 2009_018 |
 | 11.02.2009 | Art. 37 | geändert | 01.07.2009 | 2009_018 |
+| 11.02.2009 | Art. 51<sup>bis</sup> | geändert | 01.07.2009 | 2009_018 |
 | 11.02.2009 | Art. 53 | geändert | 01.07.2009 | 2009_018 |
 | 11.02.2009 | Art. 54 | geändert | 01.07.2009 | 2009_018 |
 | 11.02.2009 | Art. 55 | geändert | 01.07.2009 | 2009_018 |
@@ -2276,7 +2278,6 @@ BL/AGS 1980 f 163 / d 165
 | 11.02.2009 | Art. 136b | eingefügt | 01.07.2009 | 2009_018 |
 | 11.02.2009 | Art. 137 | geändert | 01.07.2009 | 2009_018 |
 | 11.02.2009 | Art. 146 | geändert | 01.07.2009 | 2009_018 |
-| 11.02.2009 | Art. 51<sup>bis</sup> | geändert | 01.07.2009 | 2009_018 (d) |
 | 09.09.2009 | Art. 9<sup>bis</sup> | geändert | 01.01.2011 | 2009_096 |
 | 09.09.2009 | Art. 15 | geändert | 01.01.2011 | 2009_096 |
 | 09.09.2009 | Art. 22 | geändert | 01.01.2011 | 2009_096 |
@@ -2346,6 +2347,10 @@ BL/AGS 1980 f 163 / d 165
 | 03.11.2016 | Art. 52 | geändert | 01.01.2017 | 2016_143 |
 | 03.11.2016 | Art. 123d | geändert | 01.01.2017 | 2016_143 |
 | 14.12.2017 | Art. 10 | geändert | 01.01.2018 | 2017_118 |
+| 12.09.2018 | Art. 10 Abs. 1, s) | eingefügt | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 28 Abs. 2 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 55 Abs. 2 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 87 Abs. 3 | geändert | 01.01.2019 | 2018_074 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -2380,6 +2385,7 @@ BL/AGS 1980 f 163 / d 165
 | Art. 10 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 10 | geändert | 09.12.2010 | 01.01.2012 | 2010_150 |
 | Art. 10 | geändert | 14.12.2017 | 01.01.2018 | 2017_118 |
+| Art. 10 Abs. 1, s) | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 11 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 12 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 12 | geändert | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
@@ -2413,6 +2419,7 @@ BL/AGS 1980 f 163 / d 165
 | Art. 28 | geändert | 06.04.2001 | 01.08.2001 | BL/AGS 2001 f 138 / d 141 |
 | Art. 28 | geändert | 10.02.2004 | 01.07.2004 | 2004_019 |
 | Art. 28 | geändert | 12.11.2010 | 01.01.2011 | 2010_118 |
+| Art. 28 Abs. 2 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 29 | geändert | 06.04.2001 | 01.08.2001 | BL/AGS 2001 f 138 / d 141 |
 | Art. 29 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 29a | eingefügt | 16.03.2006 | 01.10.2006 | 2006_021 |
@@ -2448,7 +2455,7 @@ BL/AGS 1980 f 163 / d 165
 | Art. 50 | aufgehoben | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 51 | aufgehoben | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 51<sup>bis</sup> | eingefügt | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
-| Art. 51<sup>bis</sup> | geändert | 11.02.2009 | 01.07.2009 | 2009_018 (d) |
+| Art. 51<sup>bis</sup> | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 51<sup>bis</sup> | geändert | 19.11.2015 | 01.07.2016 | 2015_117 |
 | Art. 51<sup>ter</sup> | eingefügt | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 51<sup>ter</sup> | geändert | 27.09.1999 | 01.01.2000 | BL/AGS 1999 f 326 / d 331 |
@@ -2474,6 +2481,7 @@ BL/AGS 1980 f 163 / d 165
 | Art. 55 | geändert | 26.06.2006 | 01.01.2007 | 2006_058 |
 | Art. 55 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 55 | geändert | 12.11.2010 | 01.01.2011 | 2010_118 |
+| Art. 55 Abs. 2 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 56 | geändert | 06.04.2001 | 01.08.2001 | BL/AGS 2001 f 138 / d 141 |
 | Art. 56 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 57 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
@@ -2543,6 +2551,7 @@ BL/AGS 1980 f 163 / d 165
 | Art. 86d | eingefügt | 16.03.2006 | 01.10.2006 | 2006_021 |
 | Art. 86d | geändert | 06.10.2006 | 01.01.2007 | 2006_120 |
 | Art. 87 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
+| Art. 87 Abs. 3 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 88 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
 | Art. 88 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 89 | geändert | 22.09.1989 | 01.02.1990 | BL/AGS 1989 f 327 / d 330 |
@@ -2730,7 +2739,7 @@ BL/AGS 1980 f 163 / d 165
 | Art. 157 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 157 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 157 | geändert | 10.02.2004 | 01.07.2004 | 2004_019 |
-| Art. 157 | geändert | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 157 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 158 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 158 | geändert | 17.09.1998 | 01.01.1999 | BL/AGS 1998 f 462 / d 469 |
 | Art. 158 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -2743,9 +2752,20 @@ BL/AGS 1980 f 163 / d 165
 | Art. 168 | aufgehoben | 26.09.1990 | 01.01.1998 | BL/AGS 1990 f 413 / d 419 |
 | Art. 168 | geändert | 25.11.1994 | 01.07.1995 | BL/AGS 1994 f 599 / d 604 |
 
-[^1]: Heute: Staatsarchiv.
-[^2]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
-[^3]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
-[^4]: Heute: Direktion der Institutionen, der Land- und Forstwirtschaft.
-[^5]: Recte: des Gesetzes vom 16.3.2006, das am 1.10.2006 in Kraft getreten ist.
-[^6]: Datum des Inkrafttretens: 1. Januar 1982 (StRB 23.06.1981).
+[^1]: Aufgrund des COVID-19 werden bestimmte Fristen dieses Gesetzes durch die Verordnung vom 3. Juni 2020 über eine zeitlich begrenzte Änderung bestimmter Fristen der Gesetzgebung über die Gemeinden, klassifiert unter der Nummer SGF 821.40.52, ergänzt.
+[^2]: Heute: Staatsarchiv.
+[^3]: Abweichung von Art. 26 Abs. 3: siehe SGF 821.40.52.
+[^4]: Abweichung von Art. 27 Abs. 3: siehe SGF 821.40.52.
+[^5]: Abweichung von Art. 32 Abs. 1: siehe SGF 821.40.52.
+[^6]: Abweichung von Art. 54 Abs. 3: siehe SGF 821.40.52.
+[^7]: Abweichung von Art. 95 Abs. 4: siehe SGF 821.40.52.
+[^8]: Abweichung von Art. 106 Abs. 2: siehe SGF 821.40.52.
+[^9]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
+[^10]: Abweichung von Art. 122 Abs. 2: siehe SGF 821.40.52.
+[^11]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
+[^12]: Siehe auch SGF 821.40.52.
+[^13]: Siehe auch SGF 821.40.52.
+[^14]: Heute: Direktion der Institutionen, der Land- und Forstwirtschaft.
+[^15]: Abweichung von Art. 154 Abs. 1: siehe SGF 821.40.52.
+[^16]: Recte: des Gesetzes vom 16.3.2006, das am 1.10.2006 in Kraft getreten ist.
+[^17]: Datum des Inkrafttretens: 1. Januar 1982 (StRB 23.06.1981).
