@@ -3,25 +3,23 @@ jurisdiction: "NW"
 number: "165.1"
 title: "Gesetz über das öffentlichrechtliche Arbeitsverhältnis"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/67900/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/210712/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13231"
 format: "pdf"
 ---
 
 165.1
 Gesetz
-über das öffentlichrechtliche Arbeitsverhältnis
-(Personalgesetz, PersG)18
-vom 03. Juni 19981
+über das öffentlichrechtliche Arbeitsverhältnis *
+(Personalgesetz, PersG)
+vom 3. Juni 1998 (Stand 1. Januar 2019)
 
-De r Landrat vo n Nid wa ld en,
+Der Landrat von Nidwalden,
 gestützt auf Art. 10 Ziff. 3, Art. 46 und Art. 52a Ziff. 1 der Kantonsverfassung,
-b e sch li e s st:
-I.
+beschliesst:
 
-ALLGEMEINE BESTIMMUNGEN
-
+1 Allgemeine Bestimmungen
 Art. 1
 
 Geltungsbereich
@@ -36,8 +34,7 @@ Für einzelne Personalkategorien können durch die Spezialgesetzgebung abweichen
 
 Art. 2
 
-2. für das Personal der selbständigen kantonalen
-Anstalten
+2. für das Personal der selbständigen kantonalen Anstalten
 
 Diesem Gesetz sind die im öffentlichrechtlichen Arbeitsverhältnis beschäftigten Personen von selbständigen kantonalen Anstalten unterstellt, soweit nicht aufgrund der Spezialgesetzgebung etwas anderes
 bestimmt ist.
@@ -47,36 +44,34 @@ Die Verwaltungsbehörde der Anstalt nimmt die Aufgaben und Befugnisse wahr, welc
 Regierungsrat einräumt.
 2
 
-Art. 3
-
-3. für das Personal der Gemeinden
-
-Soweit die Gemeinden für die von ihnen im öffentlichrechtlichen Arbeitsverhältnis beschäftigten Personen in der Gemeindeordnung oder in
-1
-
-Stand: 1. Januar 2016
+* Änderungstabellen am Schluss des Erlasses
 
 1
 
 165.1
+Art. 3
 
-Personalgesetz, PersG
+3. für das Personal der Gemeinden
 
-einem Reglement keine abweichenden Bestimmungen erlassen, ist für
-deren Mitarbeiterinnen und Mitarbeiter die kantonale Personalgesetzgebung sinngemäss anwendbar.
+Soweit die Gemeinden für die von ihnen im öffentlichrechtlichen
+Arbeitsverhältnis beschäftigten Personen in der Gemeindeordnung oder
+in einem Reglement keine abweichenden Bestimmungen erlassen, ist
+für deren Mitarbeiterinnen und Mitarbeiter die kantonale Personalgesetzgebung sinngemäss anwendbar.
+1
+
 An die Stelle des Landrates tritt die Gemeindeversammlung, an die
 Stelle des Regierungsrates der administrative Rat. Bei der Anpassung
 der Lohnsumme für das folgende Jahr gemäss Art. 33 Abs. 2 Ziff. 2 und
-Abs. 3 ist der Beschluss des Landrates sinngemäss verbindlich.23
+Abs. 3 ist der Beschluss des Landrates sinngemäss verbindlich. *
 2
 
 Die Entlöhnung der Lehrpersonen der Schulgemeinden richtet sich
-nach Art. 23 des Bildungsgesetzes19.18
+nach Art. 23 des Bildungsgesetzes1). *
 3
 
-Art. 4
+Art. 4 *
 
-...13
+…
 
 Art. 5
 
@@ -84,6 +79,8 @@ Rechtsnatur des Arbeitsverhältnisses
 
 Die Arbeitsverhältnisse sind grundsätzlich öffentlichrechtlich; die Anstellung durch einen zivilrechtlichen Arbeitsvertrag bleibt im Rahmen der
 Gesetzgebung vorbehalten.
+1
+
 Art. 6
 
 Ergänzende Bestimmungen
@@ -91,6 +88,8 @@ Ergänzende Bestimmungen
 Soweit in der Personalgesetzgebung keine eigene Regelung enthalten
 ist, sind die Bestimmungen des Schweizerischen Obligationenrechts
 sinngemäss anwendbar.
+1
+
 Art. 7
 
 Paritätische Personalkommission
@@ -100,61 +99,73 @@ grundsätzlichen Personalfragen und nimmt Stellung zu grundlegenden
 Personalentscheiden.
 1
 
-Sie besteht aus sechs Mitgliedern, wobei zwei Mitglieder vom Regierungsrat, ein Mitglied vom Obergericht und drei Mitglieder von der Arbeitsgemeinschaft der kantonal tätigen Personalverbände bestimmt
+Sie besteht aus sechs Mitgliedern, wobei zwei Mitglieder vom Regierungsrat, ein Mitglied vom Obergericht und drei Mitglieder von der
+Arbeitsgemeinschaft der kantonal tätigen Personalverbände bestimmt
 werden; reicht diese Arbeitsgemeinschaft nicht rechtzeitig einen Wahlvorschlag ein, bestimmt der Regierungsrat auch deren Mitglieder.
 2
 
+1)
+
+2
+
+NG 311.1
+
+165.1
 Art. 8
 
 Personalamt
 
-Das Personalamt ist die allgemeine Stabsstelle für Personalfragen
-des Regierungsrates, der Verwaltung und der Gerichte.
+Das Personalamt ist die allgemeine Stabsstelle für Personalfragen des
+Regierungsrates, der Verwaltung und der Gerichte.
 1
 
-Es arbeitet mit den führungsverantwortlichen Linienstellen unmittelbar zusammen. Es kann zu allen Personal- und Organisationsentscheiden Stellung nehmen.
+Es arbeitet mit den führungsverantwortlichen Linienstellen unmittelbar
+zusammen. Es kann zu allen Personal- und Organisationsentscheiden
+Stellung nehmen.
 2
-
-2
-
-Personalgesetz, PersG
-
-165.1
 
 Das Personalamt ist insbesondere zuständig für:
-1. die Erarbeitung von fachlichen Entscheidungsgrundlagen in Personal- und allgemeinen Organisationsfragen;
-2. die Vorbereitung und den rechtsgleichen Vollzug der personalrechtlichen Erlasse;
-3. die Ausfertigung aller individuellen Arbeitsverträge;
-4. die Beurteilung allgemeiner und individueller Personalfragen;
-5. die Organisation und Überwachung der Personalbeurteilung;
-6. die Bearbeitung grundsätzlicher Fragen der Führung und der Organisation;
-7. die Aus-, Fort-, und Weiterbildung;
-8. die Betreuung der Mitarbeiterinnen und Mitarbeiter;
-9. die Zusammenarbeit mit den Personalverbänden;
-10. die Förderung der beruflichen Chancengleichheit von Frau und Mann;
+1.
+die Erarbeitung von fachlichen Entscheidungsgrundlagen in Personal- und allgemeinen Organisationsfragen;
+2.
+die Vorbereitung und den rechtsgleichen Vollzug der personalrechtlichen Erlasse;
+3.
+die Ausfertigung aller individuellen Arbeitsverträge;
+4.
+die Beurteilung allgemeiner und individueller Personalfragen;
+5.
+die Organisation und Überwachung der Personalbeurteilung;
+6.
+die Bearbeitung grundsätzlicher Fragen der Führung und der Organisation;
+7.
+die Aus-, Fort-, und Weiterbildung;
+8.
+die Betreuung der Mitarbeiterinnen und Mitarbeiter;
+9.
+die Zusammenarbeit mit den Personalverbänden;
+10. die Förderung der beruflichen Chancengleichheit von Frau und
+Mann;
 11. die Anordnung vertrauensärztlicher Untersuchungen;
 12. die im Zusammenhang mit Personalfragen notwendige Öffentlichkeitsarbeit.
 3
 
-II.
-
-PERSONALPOLITIK
-
+2 Personalpolitik
 Art. 9
 
 Grundsätze
 
-Die Personalpolitik des Regierungsrates orientiert sich am Leistungsauftrag, der nach den Grundsätzen der Gesetzmässigkeit, der Zweckmässigkeit, der Verhältnismässigkeit und der Wirtschaftlichkeit erfüllt wird.
-Sie nimmt Rücksicht auf die Bedürfnisse des Personals. Sie richtet sich
-ebenso nach dem Ziel der Bürgernähe sowie nach den Möglichkeiten
-des Finanzhaushaltes.
-III.
+Die Personalpolitik des Regierungsrates orientiert sich am Leistungsauftrag, der nach den Grundsätzen der Gesetzmässigkeit, der Zweckmässigkeit, der Verhältnismässigkeit und der Wirtschaftlichkeit erfüllt
+wird. Sie nimmt Rücksicht auf die Bedürfnisse des Personals. Sie richtet
+sich ebenso nach dem Ziel der Bürgernähe sowie nach den Möglichkeiten des Finanzhaushaltes.
+1
 
-BEGRÜNDUNG UND DAUER DES ARBEITSVERHÄLTNISSES
+3
 
-Art. 10
+165.1
+3 Begründung und Dauer des Arbeitsverhältnisses
+Art. 10 *
 
-Ausschreibung23
+Ausschreibung
 
 Offene Stellen sind zumindest im elektronischen Stellenanzeiger der
 Arbeitgeberin oder des Arbeitgebers im Internet öffentlich auszuschreiben.
@@ -163,22 +174,14 @@ Arbeitgeberin oder des Arbeitgebers im Internet öffentlich auszuschreiben.
 Mit Ausnahme der Stellen, bei denen der Regierungsrat oder der
 Landrat Anstellungsinstanz ist, kann auf eine Ausschreibung verzichtet
 werden, bei:
-2
-
-Stand: 1. Januar 2016
-
-3
-
-165.1
 1.
-2.
-3.
-
-Personalgesetz, PersG
-
 bis zu einem Jahr befristete Stellen;
-Stellen, die durch eine bereits bei der Arbeitgeberin oder dem Arbeitgeber angestellte Person besetzt werden; oder
+2.
+Stellen, die durch eine bereits bei der Arbeitgeberin oder dem
+Arbeitgeber angestellte Person besetzt werden; oder
+3.
 Stellen mit einem Teilpensum von bis zu 30 Prozent.
+2
 
 Bleibt eine Ausschreibung ohne Erfolg oder ist deren Ergebnis ungenügend, kann die Stelle neu ausgeschrieben oder auf dem Berufungsweg besetzt werden.
 3
@@ -194,49 +197,53 @@ ihm oder von den Gerichtsbehörden zu wählen sind.
 Der Regierungsrat ernennt die Landschreiberin oder den Landschreiber, die Amtsvorsteherinnen und die Amtsvorsteher sowie die ihm direkt
 unterstellten Mitarbeiterinnen und Mitarbeiter. Er bezeichnet im Rahmen
 der Gesetzgebung die Anstellungsinstanz für das übrige Personal der
-Direktionen, Ämter und Abteilungen.21
+Direktionen, Ämter und Abteilungen. *
 2
 
-Art. 12
+Art. 12 *
 
-Voraussetzungen13
+Voraussetzungen
 1. allgemeine
 
-Die Anstellungsinstanz kann für die Besetzung einer Stelle persönliche Voraussetzungen, insbesondere Befähigungsausweis, Vorbildung,
-Erfahrung, festlegen.
+Die Anstellungsinstanz kann für die Besetzung einer Stelle persönliche
+Voraussetzungen, insbesondere Befähigungsausweis, Vorbildung, Erfahrung, festlegen.
 1
 
 Sie kann in begründeten Fällen das Schweizer Bürgerrecht verlangen
 sowie die Wohnsitznahme in einem begrenzten Umkreis des Arbeitsortes vorschreiben.
 2
 
-Art. 13
+4
 
-2. Anstellungen nach der Pensionierung13
+165.1
+Art. 13 *
 
-Werden pensionierte Personen beschäftigt, wird ein neues Arbeitsverhältnis begründet.
+2. Anstellung pensionierter Personen
+
+Werden Personen angestellt, die Altersleistungen gemäss der Bundesgesetzgebung über die berufliche Alters-, Hinterlassenen und Invalidenvorsorge2) beziehen (pensionierte Mitarbeitende), wird ein neues
+Arbeitsverhältnis begründet.
 1
 
-Die massgebende Dauer für den Lohnanspruch bei Arbeitsverhinderung beginnt für pensionierte Mitarbeitende neu.
+Die massgebende Dauer für den Lohnanspruch bei Arbeitsverhinderung und für den Anspruch auf Treueprämien beginnt für pensionierte
+Mitarbeitende neu.
 2
 
 Für pensionierte Mitarbeitende besteht kein Anspruch auf Entlöhnungsnachgenuss.
 3
 
+Bei der Teilpensionierung bisheriger Mitarbeitenden (teilpensionierte
+Mitarbeitende) wird kein neues Arbeitsverhältnis begründet.
+4
+
 Art. 14
 1
-
-4
 
 Begründung
 
 Das Arbeitsverhältnis wird durch einen schriftlichen Vertrag begründet.
 
-Personalgesetz, PersG
-
-165.1
-
-Der Arbeitsvertrag wird durch die Anstellungsinstanz beziehungsweise durch den Regierungsrat für die vom Landrat gewählten Mitarbeiterinnen und Mitarbeiter abgeschlossen.
+Der Arbeitsvertrag wird durch die Anstellungsinstanz beziehungsweise
+durch den Regierungsrat für die vom Landrat gewählten Mitarbeiterinnen und Mitarbeiter abgeschlossen.
 2
 
 Art. 15
@@ -244,20 +251,27 @@ Art. 15
 Inpflichtnahme
 
 Der Landrat bezeichnet die Mitarbeiterinnen und Mitarbeiter, die den
-Amtseid oder das Handgelübde abzulegen haben2.
+Amtseid oder das Handgelübde abzulegen haben3).
+1
+
 Art. 16
 
 Dauer
 
 Die Anstellung erfolgt unter dem Vorbehalt einer abweichenden Regelung auf unbestimmte Dauer.
-IV.
+1
 
-RECHTE UND PFLICHTEN DES PERSONALS
+2)
+3)
 
-A.
+SR 831.10
+NG 161.12
 
-Grundsätze
+5
 
+165.1
+4 Rechte und Pflichten des Personals
+4.1 Grundsätze
 Art. 17
 
 Schutz der Persönlichkeit
@@ -266,9 +280,7 @@ Die Arbeitgeberin beziehungsweise der Arbeitgeber achtet die Persönlichkeit des
 Schutz von Leben, Gesundheit und persönlicher Integrität.
 1
 
-Die Arbeitgeberin beziehungsweise der Arbeitgeber schützt seine
-Mitarbeiterinnen und Mitarbeiter bei ungerechtfertigten Angriffen und
-Ansprüchen.
+Die Arbeitgeberin beziehungsweise der Arbeitgeber schützt seine Mitarbeiterinnen und Mitarbeiter bei ungerechtfertigten Angriffen und Ansprüchen.
 2
 
 Art. 18
@@ -282,22 +294,13 @@ verletzt haben.
 1
 
 Allfällige Pflichtverletzungen müssen geeignet sein, die ordnungsgemässe Erfüllung der beruflichen Obliegenheiten, das Ansehen oder die
-Vertrauenswürdigkeit des Amtes oder der kantonalen Verwaltung zu
-beeinträchtigen.
+Vertrauenswürdigkeit des Amtes oder der kantonalen Verwaltung zu beeinträchtigen.
 2
 
-Die Mitarbeiterin oder der Mitarbeiter hat das Recht, die Aufnahme
-eines internen Verfahrens betreffend die eigene Person zu beantragen.
+Die Mitarbeiterin oder der Mitarbeiter hat das Recht, die Aufnahme eines internen Verfahrens betreffend die eigene Person zu beantragen.
 3
 
-Stand: 1. Januar 2016
-
-5
-
-165.1
 4
-
-Personalgesetz, PersG
 
 Das interne Verfahren kann jederzeit eingestellt werden.
 
@@ -305,7 +308,9 @@ Art. 19
 
 2. Verhältnis zu andern Verfahren
 
-Ein Verfahren gemäss Art. 18 kann eingeleitet werden, auch wenn ziviloder strafrechtliche Verfahren im Gange sind.
+Ein Verfahren gemäss Art. 18 kann eingeleitet werden, auch wenn zivil- oder strafrechtliche Verfahren im Gange sind.
+1
+
 Art. 20
 
 3. vorläufige Freistellung
@@ -321,6 +326,9 @@ Während der vorläufigen Freistellung kann der Lohn nicht entzogen
 werden.
 3
 
+6
+
+165.1
 Art. 21
 
 4. schriftlicher Bericht
@@ -333,14 +341,8 @@ mutwilligem Verhalten ganz oder teilweise der Mitarbeiterin oder dem
 Mitarbeiter auferlegt werden.
 2
 
-B.
-
-Rechte
-
-1.
-
-Personalgespräch und Leistungsbeurteilung
-
+4.2 Rechte
+4.2.1 Personalgespräch und Leistungsbeurteilung
 Art. 22
 
 Inhalt und Ziele
@@ -353,44 +355,41 @@ Aufgabenerfüllung, der Vereinbarung der Ziele, der Förderung der Zusammenarbei
 Das Personalgespräch findet jährlich statt; für einzelne Personalkategorien kann der Regierungsrat Ausnahmen festlegen.
 2
 
-6
-
-Personalgesetz, PersG
-
-165.1
-
-Die Leistungsbeurteilung ist im Rahmen des Beschwerderechtes
-nicht anfechtbar.
+Die Leistungsbeurteilung ist im Rahmen des Beschwerderechtes nicht
+anfechtbar.
 3
 
-2.
-
-Lohnanspruch
-
+4.2.2 Lohnanspruch
 Art. 23
 
 Individueller Lohn
 
 Die Mitarbeiterinnen und Mitarbeiter haben für ihre Arbeit Anspruch auf
 einen individuellen Lohn.
+1
+
 Art. 24
 
 Zulagen
 
 Der individuelle Lohn wird ergänzt durch:
-1. Sozialzulagen (Geburtszulage, Familien- beziehungsweise Unterstützungszulage sowie Kinder- und Ausbildungszulagen);
-2. Anerkennungsprämien für ausserordentliche Leistungen;
-3. Treueprämien.
-4.13 Inkonvenienzzulagen.
+1. * Sozialzulagen (Geburtszulage, Familien- beziehungsweise Unterstützungszulage sowie Kinder- und Ausbildungszulagen);
+2.
+Anerkennungsprämien für ausserordentliche Leistungen;
+3.
+Treueprämien.
+4. * Inkonvenienzzulagen.
 1
 
-11
+7
 
+165.1
 Der Anspruch auf Kinder- und Ausbildungszulagen richtet sich nach
-der Gesetzgebung über die Familienzulagen12.11
+der Gesetzgebung über die Familienzulagen4). *
 2
 
-Die Voraussetzungen für den Anspruch auf die übrigen Zulagen ordnet der Regierungsrat in der Vollzugsverordnung. Für den Anspruch auf
+Die Voraussetzungen für den Anspruch auf die übrigen Zulagen ordnet
+der Regierungsrat in der Vollzugsverordnung. Für den Anspruch auf
 Treueprämien gelten alle bei der gleichen Arbeitgeberin oder beim gleichen Arbeitgeber geleisteten Anstellungsjahre als anrechenbar. Die
 Lehrzeit sowie die unbezahlten Urlaube von mehr als einem Monat werden nicht angerechnet.
 3
@@ -400,25 +399,23 @@ Art. 25
 Zusätzliche Entschädigungen
 
 Zusätzliche Entschädigungen werden ausgerichtet:
-1. für angeordnete Überstunden, wenn sie nicht kompensiert werden
-können;
-2. für die berufliche Inanspruchnahme ausserhalb des Arbeitsortes.
+1.
+für angeordnete Überstunden, wenn sie nicht kompensiert werden können;
+2.
+für die berufliche Inanspruchnahme ausserhalb des Arbeitsortes.
+1
+
 Art. 26
 
 Lohnanspruch bei Arbeitsverhinderung
 
-Bei unverschuldeter Verhinderung an der Arbeitsleistung zufolge Krankheit, Schwangerschaft und Niederkunft, Unfall und Erfüllung gesetzlicher Pflichten haben Mitarbeiterinnen und Mitarbeiter Anspruch auf
+Bei unverschuldeter Verhinderung an der Arbeitsleistung zufolge
+Krankheit, Schwangerschaft und Niederkunft, Unfall und Erfüllung gesetzlicher Pflichten haben Mitarbeiterinnen und Mitarbeiter Anspruch auf
 Lohn.
-
-Stand: 1. Januar 2016
-
-7
-
-165.1
-Art. 27
 1
 
-Personalgesetz, PersG
+Art. 27
+1
 
 Auszahlung und Verrechnung
 
@@ -433,29 +430,36 @@ Art. 28
 Entlöhnungsnachgenuss
 
 Die Erben von während der Dauer des Arbeitsverhältnisses verstorbenen Mitarbeiterinnen und Mitarbeitern haben Anspruch auf Entlöhnungsnachgenuss.
-3.
-
-Lohnsystem und Lohnsumme
-
-Art. 29
 1
+
+4.2.3 Lohnsystem und Lohnsumme
+Art. 29
 
 Lohnsystem
 1. Grundsatz
 
+1
+
 Jede Stelle wird einem Funktions- und Leistungslohnband zugeordnet.
 
-Das Leistungslohnband ergänzt das Funktionslohnband und wird
-vom höchstmöglichen Lohn begrenzt.
+4)
+
+NG 762.1, SR 836.2
+
+8
+
+165.1
+Das Leistungslohnband ergänzt das Funktionslohnband und wird vom
+höchstmöglichen Lohn begrenzt.
 2
 
 Der Regierungsrat legt die Funktions- und Leistungslohnbänder fest;
 er kann diese anheben oder senken.
 3
 
-Für jedes Leistungslohnband legt er in der Form einer Lohnleitlinie
-den Zielbereich für einen leistungsgerechten Lohn fest; er kann diesen
-den veränderten Verhältnissen anpassen.
+Für jedes Leistungslohnband legt er in der Form einer Lohnleitlinie den
+Zielbereich für einen leistungsgerechten Lohn fest; er kann diesen den
+veränderten Verhältnissen anpassen.
 4
 
 Art. 30
@@ -478,18 +482,13 @@ Abweichung zur Lohnleitlinie jährlich durch die Vorgesetzten festgelegt.
 Er kann ohne Einhaltung einer Kündigungsfrist auf den 1. Januar angehoben oder gekürzt werden.
 1
 
-8
-
-Personalgesetz, PersG
-
-165.1
-
-Der Regierungsrat kann in begründeten Fällen vom Leistungslohnband abweichen.
+Der Regierungsrat kann in begründeten Fällen vom Leistungslohnband
+abweichen.
 2
 
-Art. 32
+Art. 32 *
 
-Lohnsumme18
+Lohnsumme
 1. Begriff
 
 Die Lohnsumme ist der für die Erfüllung des Leistungsauftrages zur
@@ -500,29 +499,33 @@ Die Sozialzulagen, die Anerkennungsprämien, die Treueprämien und
 die erforderlichen Mittel für den Entlöhnungsnachgenuss sind nicht Bestandteil der Lohnsumme.
 2
 
-Art. 33
+Art. 33 *
 
-2. Festlegung18
+2. Festlegung
 
-Der Landrat legt auf Antrag des Regierungsrates beziehungsweise
-des Obergerichts mit dem Budget die Lohnsumme für das folgende Jahr
+Der Landrat legt auf Antrag des Regierungsrates beziehungsweise des
+Obergerichts mit dem Budget die Lohnsumme für das folgende Jahr
 fest.
 1
 
+9
+
+165.1
 Dabei ist die bisher zur Verfügung gestellte Lohnsumme wie folgt anzupassen:
-1. um den Betrag, der sich aus der Erweiterung oder Verminderung
+1.
+um den Betrag, der sich aus der Erweiterung oder Verminderung
 des Leistungsauftrages ergibt;
-2. um den Betrag für generelle sowie leistungsbezogene Lohnanpassungen.
+2.
+um den Betrag für generelle sowie leistungsbezogene Lohnanpassungen.
 2
 
 Der Landrat kann die Lohnsumme des Kantons und der Gemeinden
-zusätzlich anpassen, um dem Arbeitsmarkt oder der Lohnstruktur
-Rechnung zu tragen.23
+zusätzlich anpassen, um dem Arbeitsmarkt oder der Lohnstruktur Rechnung zu tragen. *
 3
 
-Art. 34
+Art. 34 *
 
-3. Nachtragskredit18
+3. Nachtragskredit
 
 Wird der Leistungsauftrag nach erfolgter Genehmigung des Budgets
 erweitert, hat der Landrat die erforderlichen Mittel durch Anpassung der
@@ -532,95 +535,102 @@ Lohnsumme bereitzustellen.
 Der Nachtragskredit ist gleichzeitig mit der Erweiterung des Leistungsauftrages zu beschliessen.
 2
 
-Art. 35
+Art. 35 *
 
-Lohnanpassung18
+Lohnanpassung
 
 Der Regierungsrat legt fest, wie die zur Verfügung stehenden Mittel
 generell und leistungsbezogen zu verteilen sind.
+1
 
-Stand: 1. Januar 2016
-
-9
-
-165.1
-4.
-
-Personalgesetz, PersG
-
-Weitere Ansprüche
-
+4.2.4 Weitere Ansprüche
 Art. 36
 
 Ferien und Urlaub
 
 Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf mindestens
 vier Wochen bezahlte Ferien und in Einzelfällen auf Urlaub.
+1
+
 Art. 37
 
 Aus- und Weiterbildung
 
 Die Arbeitgeberin beziehungsweise der Arbeitgeber fördert und unterstützt die Aus- und Weiterbildung des Personals durch geeignete Massnahmen.
+1
+
 Art. 38
 
 Versicherungen
 1. Krankentaggeld
 
-Die Arbeitgeberin beziehungsweise der Arbeitgeber schliesst für das Personal eine Kollektivkrankentaggeldversicherung ab; der Regierungsrat
-setzt die Beteiligung der Versicherten an den Prämienzahlungen fest.
+Die Arbeitgeberin beziehungsweise der Arbeitgeber schliesst für das
+Personal eine Kollektivkrankentaggeldversicherung ab; der Regierungsrat setzt die Beteiligung der Versicherten an den Prämienzahlungen
+fest.
+1
+
+10
+
+165.1
 Art. 39
 
 2. Unfall
 
-Die Arbeitgeberin beziehungsweise der Arbeitgeber versichert das Personal gegen die Folgen von Unfällen; der Regierungsrat setzt die Beteiligung der Versicherten an den Prämienzahlungen der Nichtberufsunfallversicherung fest.
+Die Arbeitgeberin beziehungsweise der Arbeitgeber versichert das
+Personal gegen die Folgen von Unfällen; der Regierungsrat setzt die
+Beteiligung der Versicherten an den Prämienzahlungen der Nichtberufsunfallversicherung fest.
+1
+
 Art. 40
 
 3. Berufliche Vorsorge
 
 Die berufliche Vorsorge richtet sich nach der Gesetzgebung über die
-kantonale Pensionskasse3.
+kantonale Pensionskasse5).
 1
 
 Der Regierungsrat legt im Rahmen der bewilligten Kredite die besonderen Sparpläne fest, die für das Personal gelten; Art. 17 Abs. 3 des
-Pensionskassengesetzes3 bleibt vorbehalten.22
+Pensionskassengesetzes6) bleibt vorbehalten. *
 2
 
 Art. 41
 
 Mitsprache- und Vorschlagsrecht
 
-Mitarbeiterinnen und Mitarbeiter haben Anspruch auf regelmässige
-Information. Sie haben das Recht, sich zu allen Betriebs- und Personalfragen zu äussern und Vorschläge einzureichen.
+Mitarbeiterinnen und Mitarbeiter haben Anspruch auf regelmässige Information. Sie haben das Recht, sich zu allen Betriebs- und Personalfragen zu äussern und Vorschläge einzureichen.
 1
 
 Die Arbeitgeberin beziehungsweise der Arbeitgeber pflegt die Sozialpartnerschaft. Organ der Mitsprache in allen grundsätzlichen Fragen
 des Arbeitsverhältnisses ist die Arbeitsgemeinschaft der kantonal tätigen Personalverbände.
 2
 
-10
-
-Personalgesetz, PersG
-
-C.
-
-165.1
-
-Pflichten
-
+4.3 Pflichten
 Art. 42
 
 Grundsatz
 
 Mitarbeiterinnen und Mitarbeiter haben in Beachtung von Verfassung
 und Gesetzgebung, die ihnen übertragenen Aufgaben sorgfältig, gewissenhaft und wirtschaftlich auszuführen und die Interessen der Arbeitgeberin oder des Arbeitgebers in guten Treuen zu wahren.
+1
+
 Art. 43
 
 Geschenke und andere Vorteile
 
-Mitarbeiterinnen und Mitarbeitern ist es untersagt, im Hinblick auf berufliche Verrichtungen Geschenke oder andere Vorteile für sich oder für
-Dritte zu beanspruchen, anzunehmen oder sich versprechen zu lassen.
+Mitarbeiterinnen und Mitarbeitern ist es untersagt, im Hinblick auf
+berufliche Verrichtungen Geschenke oder andere Vorteile für sich oder
+für Dritte zu beanspruchen, anzunehmen oder sich versprechen zu lassen.
 1
 
+5)
+6)
+
+NG 165.2
+NG 165.2
+
+11
+
+165.1
 Widerrechtlich angenommene Geschenke und andere Vorteile verfallen der Arbeitgeberin oder dem Arbeitgeber.
 2
 
@@ -635,13 +645,14 @@ Ausübung ihrer Arbeit gemacht haben und sich auf ihre beruflichen Obliegenheite
 Die Schweigepflicht bleibt auch nach Auflösung des Arbeitsverhältnisses bestehen.
 2
 
-Wo es im Interesse der Sache liegt, kann die zuständige Direktion
-Mitarbeiterinnen und Mitarbeiter von der Schweigepflicht schriftlich entbinden.
+Wo es im Interesse der Sache liegt, kann die zuständige Direktion Mitarbeiterinnen und Mitarbeiter von der Schweigepflicht schriftlich entbinden.
 3
 
 Die Schweigepflicht gilt nicht:
-1. gegenüber vorgesetzten Instanzen und Behörden in deren Zuständigkeitsbereich;
-2. wo die Gesetzgebung Ausnahmen vorsieht.
+1.
+gegenüber vorgesetzten Instanzen und Behörden in deren Zuständigkeitsbereich;
+2.
+wo die Gesetzgebung Ausnahmen vorsieht.
 4
 
 Art. 45
@@ -649,9 +660,7 @@ Art. 45
 Herausgabe von Akten
 
 Mitarbeiterinnen und Mitarbeiter haben andern Ämtern Akteneinsicht
-zu gewähren und Auskünfte zu erteilen, wenn dies zur Erfüllung von
-deren gesetzlichen Aufgabe notwendig ist und dadurch nicht die das
-öffentliche Interesse überwiegenden schutzwürdigen Interessen einer
+zu gewähren und Auskünfte zu erteilen, wenn dies zur Erfüllung von deren gesetzlichen Aufgabe notwendig ist und dadurch nicht die das öffentliche Interesse überwiegenden schutzwürdigen Interessen einer
 betroffenen Person verletzt werden.
 1
 
@@ -659,18 +668,13 @@ Im Zweifelsfalle entscheidet die zuständige Direktion unter Vorbehalt
 des Weiterzugs an den Regierungsrat.
 2
 
-Stand: 1. Januar 2016
-
-11
-
-165.1
 Art. 46
-
-Personalgesetz, PersG
+1
 
 Streikverbot
 
 Mitarbeiterinnen und Mitarbeiter dürfen nicht in Streik treten.
+
 Art. 47
 
 Tätigkeitsbereich und Stellvertretung
@@ -678,12 +682,17 @@ Tätigkeitsbereich und Stellvertretung
 Mitarbeiterinnen und Mitarbeiter können verpflichtet werden, Arbeiten
 auszuführen, für die sie nicht ausdrücklich angestellt worden sind, soweit ihnen dies aufgrund ihrer Voraussetzungen und Fähigkeiten sowie
 ihrer bisherigen Tätigkeit zugemutet werden kann. Insbesondere besteht eine Stellvertretungspflicht.
+1
+
+12
+
+165.1
 Art. 48
 
 Nebenberufliche Tätigkeit und Mandat
 
-Für die Übernahme einer bezahlten nebenberuflichen Tätigkeit oder
-eines Mandats ist die Bewilligung des Regierungsrates beziehungsweise der zuständigen Gerichtsbehörde erforderlich.
+Für die Übernahme einer bezahlten nebenberuflichen Tätigkeit oder eines Mandats ist die Bewilligung des Regierungsrates beziehungsweise
+der zuständigen Gerichtsbehörde erforderlich.
 1
 
 2
@@ -694,27 +703,27 @@ Art. 49
 
 Mitgliedschaft in Behörden
 
-Für die im Rahmen der Gesetzgebung zulässige Wahl in eine Behörde ist die Bewilligung des Regierungsrates beziehungsweise der zuständigen Gerichtsbehörde erforderlich.
+Für die im Rahmen der Gesetzgebung zulässige Wahl in eine Behörde
+ist die Bewilligung des Regierungsrates beziehungsweise der zuständigen Gerichtsbehörde erforderlich.
 1
 
-Die Mitgliedschaft in der Behörde darf die Aufgabenerfüllung nicht
-beeinträchtigen.
+Die Mitgliedschaft in der Behörde darf die Aufgabenerfüllung nicht beeinträchtigen.
 2
 
-Gleichzeitig ist festzulegen, ob für die Beanspruchung während der
-ordentlichen Arbeitszeit ein Lohnabzug zu erfolgen hat.
+Gleichzeitig ist festzulegen, ob für die Beanspruchung während der ordentlichen Arbeitszeit ein Lohnabzug zu erfolgen hat.
 3
 
 Art. 50
 
 Wohnsitz
 
-Die Anstellungsinstanz ist berechtigt, Mitarbeiterinnen und Mitarbeiter in
-begründeten Fällen zur Wohnsitznahme in einem begrenzten Umkreis
-des Arbeitsortes zu verpflichten.
-Art. 51
+Die Anstellungsinstanz ist berechtigt, Mitarbeiterinnen und Mitarbeiter
+in begründeten Fällen zur Wohnsitznahme in einem begrenzten Umkreis des Arbeitsortes zu verpflichten.
+1
 
-Arbeitszeit13
+Art. 51 *
+
+Arbeitszeit
 1. Leistungserfassung
 
 Die Mitarbeiterinnen und Mitarbeiter erfassen ihre Arbeitszeit und ihre
@@ -723,84 +732,79 @@ Leistungen.
 
 2
 
-12
-
 Die Arbeitszeit wird den Leistungen zugeordnet.
-
-Personalgesetz, PersG
 
 Art. 52
 
-165.1
-
 2. Überstunden
 
-Wenn es der Arbeitsanfall erfordert, sind die Mitarbeiterinnen und Mitarbeiter zur Leistung von Überstunden ausserhalb der vorgeschriebenen
-Arbeitszeit verpflichtet.
+Wenn es der Arbeitsanfall erfordert, sind die Mitarbeiterinnen und Mitarbeiter zur Leistung von Überstunden ausserhalb der vorgeschriebenen Arbeitszeit verpflichtet.
+1
+
 Art. 53
 
 Ausstand
 
 Mitarbeiterinnen und Mitarbeiter haben in den Ausstand zu treten und
 das Geschäft der stellvertretenden oder vorgesetzten Person zu überweisen:
-1. in eigener Sache, oder wenn sie sonst ein unmittelbares persönliches Interesse am Geschäft haben;
-14
-2. in Sachen einer Person, die in gerader Linie oder bis und mit dem
-dritten Grad der Seitenlinie blutsverwandt oder verschwägert ist;
-14
-2a. in Sachen der Ehegattin oder des Ehegatten und der Partnerin
-oder des Partners aus eingetragener Partnerschaft;
-14
-2b. in Sachen der Ehegattin oder des Ehegatten und der Partnerin oder
-des Partners aus eingetragener Partnerschaft von Geschwistern;
-3. in Sachen der Adoptiv- oder Pflegeeltern, eines Adoptiv- oder Pflegekindes sowie einer Person, deren Vormund, Beirat oder Beistand
-sie sind;
-4. in Sachen einer juristischen Person des öffentlichen oder privaten
-Rechts, der sie als Organ angehören, und in Sachen einer Kollektiv- oder Kommanditgesellschaft, deren Mitglied sie sind;
-14
-5. in Sachen, in denen sie mit der Anwältin oder dem Anwalt beziehungsweise der bevollmächtigten Person einer Partei in einem
-Verwandtschaftsverhältnis gemäss Ziff. 2, 2a und 2b steht;
-6. in Sachen, in denen sie selbst oder eine Partei aus begründeten
-Bedenken gegen ihre Unbefangenheit den Ausstand verlangen.
+1.
+in eigener Sache, oder wenn sie sonst ein unmittelbares persönliches Interesse am Geschäft haben;
 1
 
+13
+
+165.1
+2. *
+
+in Sachen einer Person, die in gerader Linie oder bis und mit dem
+dritten Grad der Seitenlinie blutsverwandt oder verschwägert ist;
+2a. * in Sachen der Ehegattin oder des Ehegatten und der Partnerin
+oder des Partners aus eingetragener Partnerschaft;
+2b. * in Sachen der Ehegattin oder des Ehegatten und der Partnerin
+oder des Partners aus eingetragener Partnerschaft von Geschwistern;
+3.
+in Sachen der Adoptiv- oder Pflegeeltern, eines Adoptiv- oder
+Pflegekindes sowie einer Person, deren Vormund, Beirat oder
+Beistand sie sind;
+4.
+in Sachen einer juristischen Person des öffentlichen oder privaten
+Rechts, der sie als Organ angehören, und in Sachen einer
+Kollektiv- oder Kommanditgesellschaft, deren Mitglied sie sind;
+5. * in Sachen, in denen sie mit der Anwältin oder dem Anwalt beziehungsweise der bevollmächtigten Person einer Partei in einem
+Verwandtschaftsverhältnis gemäss Ziff. 2, 2a und 2b steht;
+6.
+in Sachen, in denen sie selbst oder eine Partei aus begründeten
+Bedenken gegen ihre Unbefangenheit den Ausstand verlangen.
 2
 
 Über Streitigkeiten entscheidet die vorgesetzte Stelle.
 
-Weitergehende Bestimmungen der Gesetzgebung über den Ausstand bleiben vorbehalten.
+Weitergehende Bestimmungen der Gesetzgebung über den Ausstand
+bleiben vorbehalten.
 3
 
-V.
-
-BEENDIGUNG DES ARBEITSVERHÄLTNISSES
-
+5 Beendigung des Arbeitsverhältnisses
 Art. 54
 
 Beendigungsarten
 
 Das Arbeitsverhältnis endet durch:
-1. Kündigung;
-2. Auflösung im gegenseitigen Einvernehmen;
-Stand: 1. Januar 2016
-
-13
-
-165.1
+1.
+Kündigung;
+2.
+Auflösung im gegenseitigen Einvernehmen;
 3.
-4.
-5.
-6.
-
 Fristablauf gemäss Vertrag;
+4.
 vorzeitige Pensionierung;
+5.
 Erreichen der Altersgrenze;
+6.
 Tod.
+1
 
 Art. 55
 1
-
-Personalgesetz, PersG
 
 Kündigung
 1. Grundsatz, Zuständigkeit
@@ -808,11 +812,19 @@ Kündigung
 Das Arbeitsverhältnis kann von jeder Vertragspartei gekündigt werden.
 
 Für die Kündigung der Arbeitgeberin beziehungsweise des Arbeitgebers sind zuständig:
-1. die Gerichtsbehörden für ihre Mitarbeiterinnen und Mitarbeiter;
-2. das Landratsbüro für die vom Landrat gewählten Mitarbeiterinnen
-und Mitarbeiter;
-3. der Regierungsrat beziehungsweise die von ihm bezeichnete Anstellungsinstanz für alle anderen Mitarbeiterinnen und Mitarbeiter.
+1.
+die Gerichtsbehörden für ihre Mitarbeiterinnen und Mitarbeiter;
 2
+
+14
+
+165.1
+2.
+3.
+
+das Landratsbüro für die vom Landrat gewählten Mitarbeiterinnen
+und Mitarbeiter;
+der Regierungsrat beziehungsweise die von ihm bezeichnete Anstellungsinstanz für alle anderen Mitarbeiterinnen und Mitarbeiter.
 
 Die Kündigung durch eine vom Regierungsrat bezeichnete Anstellungsinstanz bedarf zu ihrer Gültigkeit der Zustimmung des Regierungsrates.
 3
@@ -822,15 +834,17 @@ Art. 56
 2. Kündigungsfristen und -termine
 
 Die Kündigungsfristen betragen:
-1. während des ersten Monats: 7 Tage auf das Ende einer Kalenderwoche;
-2. ab dem zweiten Monat: 1 Monat auf das Monatsende;
-3. im überjährigen Arbeitsverhältnis: 3 Monate auf das Monatsende.
+1.
+während des ersten Monats: 7 Tage auf das Ende einer Kalenderwoche;
+2.
+ab dem zweiten Monat: 1 Monat auf das Monatsende;
+3.
+im überjährigen Arbeitsverhältnis: 3 Monate auf das Monatsende.
 1
 
 Bei Lehrkräften gilt während des ersten Jahres eine Kündigungsfrist
-von 2 Monaten auf das Ende eines Semesters und im überjährigen Arbeitsverhältnis eine Kündigungsfrist von 6 Monaten auf Ende Juli, sofern
-nicht im Arbeitsvertrag ausdrücklich eine andere Regelung vereinbart
-wurde.
+von 2 Monaten auf das Ende eines Semesters und im überjährigen
+Arbeitsverhältnis eine Kündigungsfrist von 6 Monaten auf Ende Juli, sofern nicht im Arbeitsvertrag ausdrücklich eine andere Regelung vereinbart wurde.
 2
 
 3
@@ -850,70 +864,99 @@ Aus wichtigen Gründen kann das Arbeitsverhältnis jederzeit fristlos
 aufgelöst werden.
 1
 
-14
-
-Personalgesetz, PersG
-
-165.1
-
 Als wichtiger Grund gilt namentlich jeder Umstand, bei dessen Vorhandensein der kündigenden Partei nach Treu und Glauben die Fortsetzung des Arbeitsverhältnisses nicht mehr zugemutet werden darf.
-3 Die unverschuldete Verhinderung der Mitarbeiterin oder des Mitarbeiters an der Arbeitsleistung gilt in keinem Fall als wichtiger Grund.
 2
 
+Die unverschuldete Verhinderung der Mitarbeiterin oder des Mitarbeiters an der Arbeitsleistung gilt in keinem Fall als wichtiger Grund.
+3
+
 Art. 58
+1
+
 4. Form, Begründung, Anhörung
-1 Die Kündigung hat schriftlich zu erfolgen.
-2 Die Mitarbeiterin oder der Mitarbeiter hat nur die fristlose Kündigung
-zu begründen.
-3 Die zuständige Instanz gemäss Art. 55 Abs. 2 hat die Kündigung in jedem Fall zu begründen; sie hat vor der Kündigung Betroffene anzuhören.
-Art. 59
-5. zulässige Gründe und Vorverfahren
-1 Gemäss Art. 56 kann gekündigt werden, wenn wesentliche Gründe
-vorliegen. Wesentliche Gründe liegen insbesondere vor, wenn:
-1. die Mitarbeiterin oder der Mitarbeiter längerfristig oder dauernd an
-der Aufgabenerfüllung verhindert ist;
-18
-2. die Stelle aufgehoben oder geänderten organisatorischen beziehungsweise wirtschaftlichen Gegebenheiten angepasst wird;
-3. die Mitarbeiterin oder der Mitarbeiter ungenügende Leistungen
-erbringt;
-4. die Mitarbeiterin oder der Mitarbeiter mangelnde Fach-, Führungsoder Sozialkompetenz ausweist;
-18
-4a. die Mitarbeiterin oder der Mitarbeiter ungenügend mit Vorgesetzten
-und Mitarbeitenden im Sinne der gemeinsamen Zielsetzung kooperiert;
-5. die Mitarbeiterin oder der Mitarbeiter die vertraglichen oder gesetzlichen Verpflichtungen verletzt hat;
-6. die Mitarbeiterin oder der Mitarbeiter eine strafbare Handlung begangen hat, die nach Treu und Glauben mit der korrekten Aufgabenerfüllung nicht vereinbar ist.
-2 Soll die Kündigung mangels erforderlicher Fach-, Führungs- oder Sozialkompetenz beziehungsweise wegen mangelnder Kooperationsbereitschaft oder ungenügender Leistungen ausgesprochen werden, ist
-der Mitarbeiterin beziehungsweise dem Mitarbeiter vorgängig eine angemessene Bewährungsfrist einzuräumen18.
-3 Im ersten Anstellungsjahr ist die Einräumung einer Bewährungsfrist
-nicht erforderlich.23
-Stand: 1. Januar 2016
+
+Die Kündigung hat schriftlich zu erfolgen.
+
+Die Mitarbeiterin oder der Mitarbeiter hat nur die fristlose Kündigung zu
+begründen.
+2
 
 15
 
 165.1
-Art. 60
+Die zuständige Instanz gemäss Art. 55 Abs. 2 hat die Kündigung in jedem Fall zu begründen; sie hat vor der Kündigung Betroffene anzuhören.
+3
 
-Personalgesetz, PersG
+Art. 59
+
+5. zulässige Gründe und Vorverfahren
+
+Gemäss Art. 56 kann gekündigt werden, wenn wesentliche Gründe
+vorliegen. Wesentliche Gründe liegen insbesondere vor, wenn:
+1.
+die Mitarbeiterin oder der Mitarbeiter längerfristig oder dauernd an
+der Aufgabenerfüllung verhindert ist;
+2. * die Stelle aufgehoben oder geänderten organisatorischen beziehungsweise wirtschaftlichen Gegebenheiten angepasst wird;
+3.
+die Mitarbeiterin oder der Mitarbeiter ungenügende Leistungen erbringt;
+4.
+die Mitarbeiterin oder der Mitarbeiter mangelnde Fach-, Führungs- oder Sozialkompetenz ausweist;
+4a. * die Mitarbeiterin oder der Mitarbeiter ungenügend mit Vorgesetzten und Mitarbeitenden im Sinne der gemeinsamen Zielsetzung
+kooperiert;
+5.
+die Mitarbeiterin oder der Mitarbeiter die vertraglichen oder gesetzlichen Verpflichtungen verletzt hat;
+6.
+die Mitarbeiterin oder der Mitarbeiter eine strafbare Handlung begangen hat, die nach Treu und Glauben mit der korrekten Aufgabenerfüllung nicht vereinbar ist.
+1
+
+Soll die Kündigung mangels erforderlicher Fach-, Führungs- oder Sozialkompetenz beziehungsweise wegen mangelnder Kooperationsbereitschaft oder ungenügender Leistungen ausgesprochen werden, ist der
+Mitarbeiterin beziehungsweise dem Mitarbeiter vorgängig eine angemessene Bewährungsfrist einzuräumen. *
+2
+
+Die Einräumung einer Bewährungsfrist ist nicht erforderlich:
+1.
+im ersten Anstellungsjahr;
+2. * für Mitarbeiterinnen und Mitarbeiter, die das ordentliche Pensionsalter gemäss Art. 71 erreicht haben.
+3
+
+Wird Mitarbeitenden gekündigt, die das ordentliche Pensionsalter erreicht haben, müssen keine wesentlichen Gründe vorliegen. *
+4
+
+Art. 60
 
 Einsprache
 
 Gegen die Kündigung durch die Anstellungsinstanz kann binnen 20
 Tagen nach erfolgter Zustellung Einsprache eingereicht werden:
-1. bei der zuständigen Gerichtsinstanz durch ihre Mitarbeiterinnen
+1.
+bei der zuständigen Gerichtsinstanz durch ihre Mitarbeiterinnen
 und Mitarbeiter;
-2. beim Landratsbüro durch die vom Landrat gewählten Mitarbeiterinnen und Mitarbeiter;
-3. beim Regierungsrat durch alle anderen Mitarbeiterinnen und Mitarbeiter.
+1
+
+16
+
+165.1
+2.
+3.
+
+beim Landratsbüro durch die vom Landrat gewählten Mitarbeiterinnen und Mitarbeiter;
+beim Regierungsrat durch alle anderen Mitarbeiterinnen und Mitarbeiter.
+
 Art. 61
 
 Verwaltungsgerichtsbeschwerde
 
 Gegen den Einspracheentscheid kann binnen 20 Tagen nach erfolgter
 Zustellung beim Verwaltungsgericht Beschwerde erhoben werden.
+1
+
 Art. 62
 
 Aufschiebende Wirkung
 
 Einsprache und Verwaltungsgerichtsbeschwerde haben keine aufschiebende Wirkung.
+1
+
 Art. 63
 
 Feststellungsentscheid
@@ -936,25 +979,59 @@ Jahresbesoldung.
 Der Anspruch entfällt, sobald die von der Anstellungsinstanz angebotene Weiterbeschäftigung an einem gleichwertigen Arbeitsplatz abgelehnt wird.
 2
 
-Art. 65
+Art. 65 *
 
-Abgangsentschädigung23
+Abgangsentschädigung
+1. allgemein
 
 Endigt ein Arbeitsverhältnis durch Kündigung der Arbeitgeberin oder
-des Arbeitgebers oder durch Auflösung des Arbeitsverhältnisses im
-gegenseitigen Einvernehmen, kann eine Abgangsentschädigung in der
+des Arbeitgebers oder durch Auflösung des Arbeitsverhältnisses im gegenseitigen Einvernehmen, kann eine Abgangsentschädigung in der
+Höhe von höchstens der Hälfte der bisherigen Jahresbesoldung geleistet werden.
 1
 
-16
+An Arbeitnehmende, die das 62. Altersjahr vollendet haben, kann nur
+eine Entschädigung gemäss Art. 65a geleistet werden.
+2
 
-Personalgesetz, PersG
+17
 
 165.1
-
-Höhe von höchstens der Hälfte der bisherigen Jahresbesoldung geleistet werden.
 Der Regierungsrat entscheidet im Einzelfall über Auszahlung und
 Höhe der Abgangsentschädigung.
+3
+
+Art. 65a *
+
+2. bei vorzeitiger Pensionierung
+
+Bei einer vorzeitigen Pensionierung nach dem vollendeten 62. Altersjahr besteht ein Anspruch auf eine Abgangsentschädigung, wenn:
+1.
+die vorzeitige Pensionierung aufgrund einer Kündigung durch die
+Arbeitgeberin beziehungsweise den Arbeitgeber oder aufgrund
+der Auflösung des Arbeitsverhältnisses im gegenseitigen Einvernehmen erfolgt; und
+2.
+die Wahrnehmung der beruflichen Aufgaben infolge ausgewiesener gesundheitlicher Probleme eingeschränkt ist oder die Stelle
+aufgehoben oder geänderten organisatorischen beziehungsweise
+wirtschaftlichen Gegebenheiten angepasst wird.
+1
+
+Die Entschädigung erfolgt in Form einer Einlage in die Pensionskasse
+zur Finanzierung einer AHV-Ersatzrente. Der Anspruch auf die Abgangsentschädigung entfällt, wenn bei der Pensionskasse keine Einlage
+mehr möglich ist.
 2
+
+Die Höhe der Einlage ist so festzulegen, dass damit bis zum Erreichen
+des ordentlichen Pensionsalters gemäss der Bundesgesetzgebung über
+die Alters- und Hinterlassenenversicherung7) je vollendetes Dienstjahr
+4 Prozent, höchstens aber 60 Prozent der ungekürzten maximalen und
+einfachen AHV-Altersrente als AHV-Ersatzrente ausgerichtet werden
+kann. Die Einlage wird gestützt auf das durchschnittliche Arbeitspensum
+der letzten fünf Jahre anteilsmässig gekürzt.
+3
+
+Der Regierungsrat entscheidet über den Anspruch und die Höhe der
+Einlage
+4
 
 Art. 66
 
@@ -962,23 +1039,42 @@ Nichtige Kündigung
 1. Gründe
 
 Eine Kündigung durch die Arbeitgeberin oder den Arbeitgeber ist nichtig, wenn sie:
-1. Folge der ordnungsgemässen Durchsetzung gesetzlicher oder
+1.
+Folge der ordnungsgemässen Durchsetzung gesetzlicher oder
 behördlicher Erlasse ist;
-2. wegen einer Eigenschaft ausgesprochen wird, die der Mitarbeiterin
-beziehungsweise dem Mitarbeiter kraft der eigenen Persönlichkeit
-zusteht, es sei denn, diese Eigenschaft stehe in einem Zusammenhang mit dem Arbeitsverhältnis oder beeinträchtige wesentlich
-die Zusammenarbeit im Betrieb;
-3. ausschliesslich ausgesprochen wird, um die Entstehung von Ansprüchen der Mitarbeiterin beziehungsweise des Mitarbeiters aus
+2.
+wegen einer Eigenschaft ausgesprochen wird, die der Mitarbeiterin beziehungsweise dem Mitarbeiter kraft der eigenen Persönlichkeit zusteht, es sei denn, diese Eigenschaft stehe in einem
+Zusammenhang mit dem Arbeitsverhältnis oder beeinträchtige
+wesentlich die Zusammenarbeit im Betrieb;
+1
+
+7)
+
+SR 831.10
+
+18
+
+165.1
+3.
+4.
+5.
+
+6.
+7.
+8.
+
+ausschliesslich ausgesprochen wird, um die Entstehung von Ansprüchen der Mitarbeiterin beziehungsweise des Mitarbeiters aus
 dem Arbeitsverhältnis zu vereiteln;
-4. erfolgt, weil die Mitarbeiterin oder der Mitarbeiter nach Treu und
+erfolgt, weil die Mitarbeiterin oder der Mitarbeiter nach Treu und
 Glauben Ansprüche aus dem Arbeitsverhältnis geltend macht;
-5. ausgesprochen wird, weil die Mitarbeiterin oder der Mitarbeiter
+ausgesprochen wird, weil die Mitarbeiterin oder der Mitarbeiter
 schweizerischen obligatorischen Militär- oder Schutzdienst oder
 schweizerischen Zivildienst leistet oder eine nicht freiwillig übernommene gesetzliche Pflicht erfüllt;
-6. im Zusammenhang mit der Tätigkeit als gewählte Personalvertreterin oder gewählter Personalvertreter steht;
-7. erfolgt, weil die Mitarbeiterin oder der Mitarbeiter einem Personalverband angehört oder nicht angehört oder weil sie oder er eine
+im Zusammenhang mit der Tätigkeit als gewählte Personalvertreterin oder gewählter Personalvertreter steht;
+erfolgt, weil die Mitarbeiterin oder der Mitarbeiter einem Personalverband angehört oder nicht angehört oder weil sie oder er eine
 gewerkschaftliche Tätigkeit rechtmässig ausübt;
-8. zur Unzeit gemäss Art. 336c Abs. 1 OR erfolgt.
+zur Unzeit gemäss Art. 336c Abs. 1 OR erfolgt.
+
 Art. 67
 
 2. Verfahren
@@ -992,30 +1088,26 @@ geltend zu machen.
 
 Jedes spätere Vorbringen der Nichtigkeit ist unzulässig.
 
-Stand: 1. Januar 2016
-
-17
-
-165.1
 Art. 68
-
-Personalgesetz, PersG
 
 b) Verwaltungsgerichtsbeschwerde
 
 Gegen den Einspracheentscheid kann binnen 20 Tagen nach erfolgter
 Zustellung beim Verwaltungsgericht Beschwerde erhoben werden.
+1
+
 Art. 69
 
 c) aufschiebende Wirkung
 
 Einsprache und Verwaltungsgerichtsbeschwerde haben keine aufschiebende Wirkung.
+1
+
 Art. 70
 
 Folgen der Nichtigkeit
 
-Ist die Kündigung nichtig, hat die Mitarbeiterin oder der Mitarbeiter
-Anspruch auf eine angemessene Weiterbeschäftigung an einem gleichwertigen Arbeitsplatz.
+Ist die Kündigung nichtig, hat die Mitarbeiterin oder der Mitarbeiter Anspruch auf eine angemessene Weiterbeschäftigung an einem gleichwertigen Arbeitsplatz.
 1
 
 Ist die Weiterbeschäftigung ohne Verschulden der Mitarbeiterin oder
@@ -1023,6 +1115,9 @@ des Mitarbeiters nicht möglich, besteht ein Anspruch auf vollen Schadenersatz; 
 der Berechnung des Schadenersatzes voll anrechenbar.
 2
 
+19
+
+165.1
 Art. 71
 
 Pensionierung
@@ -1030,46 +1125,41 @@ Pensionierung
 
 Mitarbeiterinnen und Mitarbeiter treten ordentlicherweise auf das Ende
 jenes Monats, in welchem sie das 65. Altersjahr vollenden, in den Ruhestand.
-Art. 72
-
-2. vorzeitige24
-
-Mitarbeiterinnen und Mitarbeiter haben das Recht, ab erfülltem 60.
-Altersjahr auf jedes Monatsende nach vorangegangener sechsmonatiger schriftlicher Voranzeige in den Ruhestand zu treten.
 1
 
-2
+Art. 72 *
 
-Art. 65 ist anwendbar.
+2. vorzeitige
 
-Art. 72a
-
-3. abweichende Bestimmungen für Lehrpersonen10
-
-Lehrpersonen können im Einvernehmen mit der Anstellungsinstanz
-das Arbeitsverhältnis bis zum Ende des Schuljahres weiterführen, in
-dem sie ordentlicherweise pensioniert werden.
+Mitarbeiterinnen und Mitarbeiter haben das Recht, ab Vollendung des
+58. Altersjahres auf jedes Monatsende nach vorangegangener sechsmonatiger schriftlicher Voranzeige in den Ruhestand zu treten.
 1
 
-Eine vorzeitige Pensionierung ist für Lehrpersonen unter Einhaltung
-einer sechsmonatigen Kündigungsfrist nur auf Ende Juli möglich.
+Für Lehrpersonen ist eine vorzeitige Pensionierung unter Einhaltung
+der sechsmonatigen Kündigungsfrist nur auf Ende Juli möglich.
 2
 
-18
+Art. 72a *
 
-Personalgesetz, PersG
+3. aufgeschobene
+
+Die Anstellung kann im gegenseitigen Einvernehmen über das ordentliche Pensionsalter bis längstens zur Vollendung des 70. Altersjahres
+weitergeführt werden. Bei Lehrpersonen ist das Arbeitsverhältnis bis
+zum Ende eines Schuljahres weiterzuführen.
+1
+
+Die Anstellungsinstanz und die Mitarbeiterin oder der Mitarbeiter haben sich spätestens sechs Monate vor Erreichen des ordentlichen Pensionsalters schriftlich über die Weiterführung des Arbeitsverhältnisses
+zu einigen.
+2
 
 Art. 73
-
-165.1
 
 Arbeitszeugnis, Arbeitsbestätigung
 
 Mitarbeiterinnen und Mitarbeitern wird bei Beendigung des Arbeitsverhältnisses oder auf Verlangen ein Arbeitszeugnis oder eine Arbeitsbestätigung ausgestellt.
-VI.
+1
 
-DATENSCHUTZ
-
+6 Datenschutz
 Art. 74
 
 Bearbeitung von Personendaten
@@ -1083,153 +1173,176 @@ und des Verhaltens für das Arbeitsverhältnis notwendig sind. Bei Nichtanstellu
 die betroffene Person der weiteren Aufbewahrung nicht zustimmt.
 2
 
+20
+
+165.1
 Art. 75
 
 Bekanntgabe von Personendaten
 
 Personendaten der Mitarbeiterinnen und Mitarbeiter dürfen nur bekanntgegeben werden:
-1. wenn eine gesetzliche Grundlage dies erlaubt;
-2. wenn es im Einzelfall zur Erfüllung einer öffentlichen Aufgabe der
+1.
+wenn eine gesetzliche Grundlage dies erlaubt;
+2.
+wenn es im Einzelfall zur Erfüllung einer öffentlichen Aufgabe der
 Empfängerinnen oder Empfänger unentbehrlich ist;
-3. wenn die betroffene Person im Einzelfall schriftlich eingewilligt hat;
-4. für den Staatskalender, Behördenverzeichnisse und ähnliche
+3.
+wenn die betroffene Person im Einzelfall schriftlich eingewilligt
+hat;
+4.
+für den Staatskalender, Behördenverzeichnisse und ähnliche
 Nachschlagewerke.
-Art. 76
+1
 
-Ablieferungspflicht17
+Art. 76 *
 
-Die Anstellungsinstanzen haben nach dem Austritt von Mitarbeiterinnen
-und Mitarbeitern deren Personendaten dem Personalamt abzuliefern.
+Ablieferungspflicht
+
+Die Anstellungsinstanzen haben nach dem Austritt von Mitarbeiterinnen und Mitarbeitern deren Personendaten dem Personalamt abzuliefern.
+1
+
 Art. 77
 
 Einsichtsrecht der Mitarbeiterinnen und Mitarbeiter
 
-Mitarbeiterinnen und Mitarbeiter haben das Recht auf Einsicht in die sie
-betreffenden Personendaten. Sie können verlangen, dass unrichtige Daten berichtigt oder durch eine kurze Gegendarstellung ergänzt werden.
+Mitarbeiterinnen und Mitarbeiter haben das Recht auf Einsicht in die
+sie betreffenden Personendaten. Sie können verlangen, dass unrichtige
+Daten berichtigt oder durch eine kurze Gegendarstellung ergänzt werden.
+1
 
-Stand: 1. Januar 2016
-
-19
-
-165.1
-VII.
-
-Personalgesetz, PersG
-
-RECHTSSCHUTZ
-
+7 Rechtsschutz
 Art. 78
 
 Anhörungsrecht
 
 Mitarbeiterinnen und Mitarbeiter sind vor Erlass einer sie belastenden
 Verfügung anzuhören.
+1
+
 Art. 79
 
 Beschwerderecht
 
-Verfügungen der vorgesetzten Stelle können unter dem Vorbehalt
-abweichender Bestimmungen binnen 20 Tagen nach erfolgter Zustellung beim Regierungsrat beziehungsweise beim Obergericht mit Verwaltungsbeschwerde angefochten werden.
+Verfügungen der vorgesetzten Stelle können unter dem Vorbehalt abweichender Bestimmungen binnen 20 Tagen nach erfolgter Zustellung
+beim Regierungsrat beziehungsweise beim Obergericht mit Verwaltungsbeschwerde angefochten werden.
 1
 
-Gegen Verfügungen und Verwaltungsbeschwerdeentscheide des
-Regierungsrates beziehungsweise des Obergerichts kann binnen 20
-Tagen nach erfolgter Zustellung beim Verwaltungsgericht Beschwerde
-erhoben werden.
+Gegen Verfügungen und Verwaltungsbeschwerdeentscheide des Regierungsrates beziehungsweise des Obergerichts kann binnen 20 Tagen nach erfolgter Zustellung beim Verwaltungsgericht Beschwerde erhoben werden.
 2
 
-Das Verfahren richtet sich nach den Vorschriften der Verwaltungsrechtspflege4.
+21
+
+165.1
+Das Verfahren richtet sich nach den Vorschriften der Verwaltungsrechtspflege8).
 3
 
-Art. 79a
+Art. 79a *
 
-Verfahrenskosten18
+Verfahrenskosten
 
-Bei Streitigkeiten aus dem Arbeitsverhältnis bis zu dem in Art. 343 des
-Obligationenrechts (OR)20 festgelegten Streitwert dürfen den Mitarbeiterinnen und Mitarbeitern keine Verfahrenskosten auferlegt werden, soweit diese das Verfahren nicht mutwillig veranlasst haben.
-VIII.
+Bei Streitigkeiten aus dem Arbeitsverhältnis bis zu dem in Art. 114 lit. c
+der Schweizerischen Zivilprozessordnung (ZPO)9) festgelegten Streitwert dürfen den Mitarbeiterinnen und Mitarbeitern keine Verfahrenskosten auferlegt werden, soweit diese das Verfahren nicht mutwillig veranlasst haben.
+1
 
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-
+8 Übergangs- und Schlussbestimmungen
 Art. 80
 
 Anpassung bisherigen Rechts
 1. Landratsgesetz
 
-Das Gesetz vom 4. Februar 1998 über die Organisation und die Geschäftsführung des Landrates (Landratsgesetz)5 wird wie folgt geändert:
-...
+Das Gesetz vom 4. Februar 1998 über die Organisation und die Geschäftsführung des Landrates (Landratsgesetz) 10) wird wie folgt geändert: …
+1
+
 Art. 81
 
 2. Behördengesetz
 
 Das Gesetz vom 20. April 1971 über die kantonalen und kommunalen
-Behörden (Behördengesetz)6 lautet neu: ...
-
-20
-
-Personalgesetz, PersG
+Behörden (Behördengesetz)11) lautet neu: …
+1
 
 Art. 82
-
-165.1
 
 3. Gemeindegesetz
 
 Das Gesetz vom 28. April 1974 über Organisation und Verwaltung der
-Gemeinden (Gemeindegesetz)7 lautet neu: ...
+Gemeinden (Gemeindegesetz)12) lautet neu: …
+1
+
 Art. 83
 
-Übergangsordnung betreffend die ordentliche
-Pensionierung
+NG 265.1
+SR 272
+10)
+NG 151.1
+11)
+NG 161.1
+12)
+NG 171.1
+8)
+9)
 
-Art. 83a
+22
+
+Übergangsordnung betreffend die ordentliche Pensionierung
+
+165.1
+Art. 83a *
 
 Übergangsbestimmungen zur Änderung
 vom 27. Mai 2015
-1. Übergangsrenten für vorzeitige Pensionierungen
-der Jahrgänge 1951 bis 195524
+1. Übergangsrenten für vorzeitige Pensionierungen der
+Jahrgänge 1951 bis 1955
 
 Für bisherige Mitarbeiterinnen und Mitarbeiter mit den Jahrgängen
-1951 bis 1955, welche gemäss Art. 72 in den vorzeitigen Ruhestand
-treten, bezahlt die Arbeitgeberin oder der Arbeitgeber bis zur Erreichung
+1951 bis 1955, welche gemäss Art. 72 in den vorzeitigen Ruhestand treten, bezahlt die Arbeitgeberin oder der Arbeitgeber bis zur Erreichung
 des ordentlichen AHV-Alters eine Übergangsrente im Umfang von
 70 Prozent des Höchstbetrages der AHV-Altersrente und allfälliger
 AHV-Kinderrenten.
 1
 
 Übergangsrenten werden nur ausbezahlt, wenn die Mitarbeiterin oder
-der Mitarbeiter bisher gemäss der Pensionskassengesetzgebung versichert war. Bei Teilzeit-Mitarbeiterinnen und -Mitarbeitern werden sie anteilsmässig ausbezahlt, wobei das durchschnittliche Arbeitspensum der
-letzten fünf Jahre massgebend ist.
+der Mitarbeiter bisher gemäss der Pensionskassengesetzgebung versichert war. Bei Teilzeit-Mitarbeiterinnen und -Mitarbeitern werden sie
+anteilsmässig ausbezahlt, wobei das durchschnittliche Arbeitspensum
+der letzten fünf Jahre massgebend ist.
 2
 
 Die Übergangsrente wird gekürzt, sofern das anrechenbare Einkommen mehr als 80 Prozent der vor der vorzeitigen Pensionierung erzielten Bruttoentlöhnung beträgt. Als anrechenbares Einkommen gelten
 Leistungen von Pensionskasse, AHV, IV, Unfallversicherung, Militärversicherung und entsprechenden ausländischen Sozialversicherungen.
 3
 
-Art. 83b
+Art. 83b *
 
-2. Übergangsrenten für vorzeitige Pensionierungen
-der Jahrgänge 1956 bis 195924
+2. Übergangsrenten für vorzeitige Pensionierungen der
+Jahrgänge 1956 bis 1959
 
 Für bisherige Mitarbeiterinnen und Mitarbeiter mit den Jahrgängen
-1956 bis 1959, welche gemäss Art. 72 in den vorzeitigen Ruhestand
-treten, bezahlt die Arbeitgeberin oder der Arbeitgeber bis zur Erreichung
+1956 bis 1959, welche gemäss Art. 72 in den vorzeitigen Ruhestand treten, bezahlt die Arbeitgeberin oder der Arbeitgeber bis zur Erreichung
 des ordentlichen AHV-Alters, längstens jedoch bis zum Jahre 2020,
 eine Übergangsrente im Umfang gemäss Art. 83a.
 1
 
-Eine Übergangsrente wird nur bezahlt, wenn die Mitarbeiterin oder
-der Mitarbeiter nicht vor dem 61. Altersjahr in den Ruhestand tritt.
+Eine Übergangsrente wird nur bezahlt, wenn die Mitarbeiterin oder der
+Mitarbeiter nicht vor dem 61. Altersjahr in den Ruhestand tritt.
 2
 
-Stand: 1. Januar 2016
+Art. 83c *
 
-21
+Übergangsbestimmungen zur Änderung
+vom 31. Januar 2018
+
+Hat eine Mitarbeiterin oder ein Mitarbeiter sowohl auf eine Abgangsentschädigung gemäss Art. 65a als auch auf eine Übergangsrente gemäss Art. 83a oder 83b Anspruch, wird ausschliesslich die höhere der
+beiden Leistungen entrichtet.
+1
+
+Für die Vergleichsrechnung ist die Übergangsrente auf den Zeitpunkt
+der vorzeitigen Pensionierung zu kapitalisieren
+2
+
+23
 
 165.1
 Art. 84
-
-Personalgesetz, PersG
 
 Vollzug
 
@@ -1243,9 +1356,8 @@ die Arbeitszeit;
 die Personalbeurteilung;
 3.
 das Lohnsystem und die Entlöhnung;
-13
-4a. die Anerkennungsprämien für ausserordentliche Leistungen;
-4b.13 die Inkonvenienzzulagen;
+4a. * die Anerkennungsprämien für ausserordentliche Leistungen;
+4b. * die Inkonvenienzzulagen;
 5.
 die zusätzlichen Entschädigungen;
 6.
@@ -1266,8 +1378,7 @@ Niederkunft auf die Ferien;
 15. die Benützung von Parkplätzen durch Mitarbeiterinnen und Mitarbeiter;
 16. Detailbestimmungen betreffend das interne Verfahren gemäss
 Art. 18;
-15
-16a. Detailbestimmungen betreffend den Datenschutz;
+16a. * Detailbestimmungen betreffend den Datenschutz;
 17. die Bewilligung der Mitgliedschaft in Behörden.
 2
 
@@ -1275,9 +1386,8 @@ Art. 85
 
 Gesamtarbeitsverträge
 
-Der Regierungsrat kann in den Bereichen gemäss Art. 84 mit den
-Personalverbänden Gesamtarbeitsverträge für das gesamte Personal
-oder einzelne Personalkategorien abschliessen.
+Der Regierungsrat kann in den Bereichen gemäss Art. 84 mit den Personalverbänden Gesamtarbeitsverträge für das gesamte Personal oder
+einzelne Personalkategorien abschliessen.
 1
 
 Der Gesamtarbeitsvertrag wird nach erfolgter Inkraftsetzung Bestandteil der einzelnen Arbeitsverhältnisse.
@@ -1287,13 +1397,11 @@ Gesamtarbeitsverträge für Mitarbeiterinnen und Mitarbeiter der
 Rechtspflege werden vom Regierungsrat zusammen mit dem Obergericht abgeschlossen.
 3
 
-22
-
-Personalgesetz, PersG
+24
 
 165.1
-
-Kommt binnen einer angemessenen Frist nach der Verhandlungsaufnahme ein Vertragsabschluss nicht zustande, ist der Bereich gesetzlich zu regeln.
+Kommt binnen einer angemessenen Frist nach der Verhandlungsaufnahme ein Vertragsabschluss nicht zustande, ist der Bereich gesetzlich
+zu regeln.
 4
 
 Art. 86
@@ -1301,6 +1409,8 @@ Art. 86
 Leistungsauftrag und Lohnsumme
 
 Der Leistungsauftrag im Jahre 1998 entspricht der in diesem Jahr ausbezahlten Lohnsumme. Diese Kennziffern bilden die Bemessungsgrundlagen für das Jahr 1999.
+1
+
 Art. 87
 
 Referendum und Inkrafttreten
@@ -1312,79 +1422,869 @@ Amtsblatt zu veröffentlichen.
 Es tritt auf den 1. Januar 1999 in Kraft und ist in die Gesetzessammlung aufzunehmen.
 2
 
-Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 24. April 1994 über das Arbeitsverhältnis der Beamten und Angestellten (Beamtengesetz)8 und die Vollziehungsverordnung vom 19. April 1990 zum Gesetz über das Arbeitsverhältnis der Beamten und Angestellten (Beamtenverordnung)9.
+Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 24. April 1994 über das Arbeitsverhältnis der Beamten und Angestellten (Beamtengesetz) 13) und die Vollziehungsverordnung vom 19. April 1990 zum Gesetz über das Arbeitsverhältnis der Beamten und Angestellten (Beamtenverordnung)14).
 3
 
-____________________
-1
+13)
+14)
 
-A 1998, 981, 1530
-NG 161.12
-3
-NG 165.2
-4
-NG 265.1
-5
-NG 151.1
-6
-NG 161.1
-7
-NG 171.1
-8
 A 1994, 687
-9
 A 1990, 685
-10
-Fassung gemäss Landratsbeschluss vom 25. Oktober 2000, A 2000, 1453, 1714; in
-Kraft seit 1. Januar 2001
-11
-Fassung gemäss Landratsbeschluss vom 13. März 2002, A 2002, 391, 1178; in Kraft
-seit 1. Januar 2003
-12
-NG 762.1, SR 836.2
-13
-Fassung gemäss Landratsbeschluss vom 23. November 2005, A 2005, 1815, A 2006,
-249; in Kraft seit 1. März 2006
-14
-Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft
-seit 1. Mai 2008
-15
-Fassung gemäss Landratsbeschluss vom 20. Februar 2008, A 2008, 347, 978; in Kraft
-seit 1. Juni 2008
-16
-Fassung gemäss Landratsbeschluss vom 25. Juni 2008, A 2008, 1369, 1845, in Kraft
-seit 1. Januar 2009
-2
 
-Stand: 1. Januar 2016
-
-23
+25
 
 165.1
-17
 
-Personalgesetz, PersG
+Änderungstabelle - Nach Beschluss
+Beschluss
 
-Fassung gemäss Landratsbeschluss vom 17. Dezember 2008, A 2008, 2545, A 2009,
-355; in Kraft seit 1. Mai 2009
-18
-Fassung gemäss Landratsbeschluss vom 18. November 2009, A 2009, 2103, A 2010,
-739; in Kraft seit 1. Mai 2010
-19
-NG 311.1
-20
-SR 220
-21
-Fassung gemäss Landratsbeschluss vom 21. November 2012, A 2012, 1789; A 2013,
-322; in Kraft seit 1. März 2013
-22
-Fassung gemäss Landratsbeschluss vom 25. September 2013, A 2013, 1582; A 2014,
-9; in Kraft seit 1. Januar 2014
-23
-Fassung gemäss Landratsbeschluss vom 23. Oktober 2013, A 2013, 1757; A 2014, 9; in
-Kraft seit 1. Januar 2014
-24
-Fassung gemäss Landratsbeschluss vom 27. Mai 2015, A 2015, 864, 2102; in Kraft seit
-1. Januar 2016
+Inkrafttreten
 
-24
+Element
+
+Änderung
+
+Fundstelle
+
+03.06.1998
+
+01.01.1999
+
+Erlass
+
+Erstfassung
+
+A 1998, 981, 1530
+
+13.03.2002
+
+01.01.2003
+
+Art. 24 Abs. 1, 1.
+
+geändert
+
+A 2002, 391, 1178
+
+13.03.2002
+
+01.01.2003
+
+Art. 24 Abs. 2
+
+geändert
+
+A 2002, 391, 1178
+
+23.11.2005
+
+01.03.2006
+
+Art. 4
+
+aufgehoben
+
+A 2005, 1815, A 2006, 249
+
+23.11.2005
+
+01.03.2006
+
+Art. 12
+
+totalrevidiert
+
+A 2005, 1815, A 2006, 249
+
+23.11.2005
+
+01.03.2006
+
+Art. 24 Abs. 1, 4.
+
+geändert
+
+A 2005, 1815, A 2006, 249
+
+23.11.2005
+
+01.03.2006
+
+Art. 51
+
+totalrevidiert
+
+A 2005, 1815, A 2006, 249
+
+23.11.2005
+
+01.03.2006
+
+Art. 84 Abs. 2, 4a.
+
+eingefügt
+
+A 2005, 1815, A 2006, 249
+
+23.11.2005
+
+01.03.2006
+
+Art. 84 Abs. 2, 4b.
+
+eingefügt
+
+A 2005, 1815, A 2006, 249
+
+23.01.2008
+
+01.05.2008
+
+Art. 53 Abs. 1, 2.
+
+geändert
+
+A 2008, 179, 694
+
+23.01.2008
+
+01.05.2008
+
+Art. 53 Abs. 1, 2a.
+
+eingefügt
+
+A 2008, 179, 694
+
+23.01.2008
+
+01.05.2008
+
+Art. 53 Abs. 1, 2b.
+
+eingefügt
+
+A 2008, 179, 694
+
+23.01.2008
+
+01.05.2008
+
+Art. 53 Abs. 1, 5.
+
+geändert
+
+A 2008, 179, 694
+
+20.02.2008
+
+01.06.2008
+
+Art. 84 Abs. 2, 16a.
+
+eingefügt
+
+A 2008, 347, 978
+
+17.12.2008
+
+01.05.2009
+
+Art. 76
+
+totalrevidiert
+
+A 2008, 2545, A 2009, 355
+
+18.11.2009
+
+01.05.2010
+
+Erlasstitel
+
+geändert
+
+A 2009, 2103, A 2010, 739
+
+18.11.2009
+
+01.05.2010
+
+Art. 3 Abs. 3
+
+geändert
+
+A 2009, 2103, A 2010, 739
+
+18.11.2009
+
+01.05.2010
+
+Art. 32
+
+totalrevidiert
+
+A 2009, 2103, A 2010, 739
+
+18.11.2009
+
+01.05.2010
+
+Art. 33
+
+totalrevidiert
+
+A 2009, 2103, A 2010, 739
+
+18.11.2009
+
+01.05.2010
+
+Art. 34
+
+totalrevidiert
+
+A 2009, 2103, A 2010, 739
+
+18.11.2009
+
+01.05.2010
+
+Art. 35
+
+totalrevidiert
+
+A 2009, 2103, A 2010, 739
+
+18.11.2009
+
+01.05.2010
+
+Art. 59 Abs. 1, 2.
+
+geändert
+
+A 2009, 2103, A 2010, 739
+
+18.11.2009
+
+01.05.2010
+
+Art. 59 Abs. 1, 4a.
+
+eingefügt
+
+A 2009, 2103, A 2010, 739
+
+18.11.2009
+
+01.05.2010
+
+Art. 59 Abs. 2
+
+geändert
+
+A 2009, 2103, A 2010, 739
+
+21.11.2012
+
+01.03.2013
+
+Art. 11 Abs. 2
+
+geändert
+
+A 2012, 1789; A 2013, 322
+
+25.09.2013
+
+01.01.2014
+
+Art. 40 Abs. 2
+
+geändert
+
+A 2013, 1582; A 2014, 9
+
+23.10.2013
+
+01.01.2014
+
+Art. 3 Abs. 2
+
+geändert
+
+A 2013, 1757; A 2014, 9
+
+23.10.2013
+
+01.01.2014
+
+Art. 10
+
+totalrevidiert
+
+A 2013, 1757; A 2014, 9
+
+23.10.2013
+
+01.01.2014
+
+Art. 33 Abs. 3
+
+geändert
+
+A 2013, 1757; A 2014, 9
+
+27.05.2015
+
+01.01.2016
+
+Art. 83a
+
+eingefügt
+
+A 2015, 864, 2102
+
+27.05.2015
+
+01.01.2016
+
+Art. 83b
+
+totalrevidiert
+
+A 2015, 864, 2102
+
+31.01.2018
+
+01.01.2019
+
+Art. 13
+
+totalrevidiert
+
+A 2018, 231, 822
+
+31.01.2018
+
+01.01.2019
+
+Art. 59 Abs. 3, 2.
+
+totalrevidiert
+
+A 2018, 231, 822
+
+31.01.2018
+
+01.01.2019
+
+Art. 59 Abs. 4
+
+geändert
+
+A 2018, 231, 822
+
+31.01.2018
+
+01.01.2019
+
+Art. 65
+
+totalrevidiert
+
+A 2018, 231, 822
+
+26
+
+165.1
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+31.01.2018
+
+01.01.2019
+
+Art. 65a
+
+eingefügt
+
+A 2018, 231, 822
+
+31.01.2018
+
+01.01.2019
+
+Art. 72
+
+totalrevidiert
+
+A 2018, 231, 822
+
+31.01.2018
+
+01.01.2019
+
+Art. 72a
+
+eingefügt
+
+A 2018, 231, 822
+
+31.01.2018
+
+01.01.2019
+
+Art. 79a
+
+eingefügt
+
+A 2018, 231, 822
+
+31.01.2018
+
+01.01.2019
+
+Art. 83c
+
+eingefügt
+
+A 2018, 231, 822
+
+27
+
+165.1
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+03.06.1998
+
+01.01.1999
+
+Erstfassung
+
+A 1998, 981, 1530
+
+Erlasstitel
+
+18.11.2009
+
+01.05.2010
+
+geändert
+
+A 2009, 2103, A 2010, 739
+
+Art. 3 Abs. 2
+
+23.10.2013
+
+01.01.2014
+
+geändert
+
+A 2013, 1757; A 2014, 9
+
+Art. 3 Abs. 3
+
+18.11.2009
+
+01.05.2010
+
+geändert
+
+A 2009, 2103, A 2010, 739
+
+Art. 4
+
+23.11.2005
+
+01.03.2006
+
+aufgehoben
+
+A 2005, 1815, A 2006, 249
+
+Art. 10
+
+23.10.2013
+
+01.01.2014
+
+totalrevidiert
+
+A 2013, 1757; A 2014, 9
+
+Art. 11 Abs. 2
+
+21.11.2012
+
+01.03.2013
+
+geändert
+
+A 2012, 1789; A 2013, 322
+
+Art. 12
+
+23.11.2005
+
+01.03.2006
+
+totalrevidiert
+
+A 2005, 1815, A 2006, 249
+
+Art. 13
+
+31.01.2018
+
+01.01.2019
+
+totalrevidiert
+
+A 2018, 231, 822
+
+Art. 24 Abs. 1, 1.
+
+13.03.2002
+
+01.01.2003
+
+geändert
+
+A 2002, 391, 1178
+
+Art. 24 Abs. 1, 4.
+
+23.11.2005
+
+01.03.2006
+
+geändert
+
+A 2005, 1815, A 2006, 249
+
+Art. 24 Abs. 2
+
+13.03.2002
+
+01.01.2003
+
+geändert
+
+A 2002, 391, 1178
+
+Art. 32
+
+18.11.2009
+
+01.05.2010
+
+totalrevidiert
+
+A 2009, 2103, A 2010, 739
+
+Art. 33
+
+18.11.2009
+
+01.05.2010
+
+totalrevidiert
+
+A 2009, 2103, A 2010, 739
+
+Art. 33 Abs. 3
+
+23.10.2013
+
+01.01.2014
+
+geändert
+
+A 2013, 1757; A 2014, 9
+
+Art. 34
+
+18.11.2009
+
+01.05.2010
+
+totalrevidiert
+
+A 2009, 2103, A 2010, 739
+
+Art. 35
+
+18.11.2009
+
+01.05.2010
+
+totalrevidiert
+
+A 2009, 2103, A 2010, 739
+
+Art. 40 Abs. 2
+
+25.09.2013
+
+01.01.2014
+
+geändert
+
+A 2013, 1582; A 2014, 9
+
+Art. 51
+
+23.11.2005
+
+01.03.2006
+
+totalrevidiert
+
+A 2005, 1815, A 2006, 249
+
+Art. 53 Abs. 1, 2.
+
+23.01.2008
+
+01.05.2008
+
+geändert
+
+A 2008, 179, 694
+
+Art. 53 Abs. 1, 2a.
+
+23.01.2008
+
+01.05.2008
+
+eingefügt
+
+A 2008, 179, 694
+
+Art. 53 Abs. 1, 2b.
+
+23.01.2008
+
+01.05.2008
+
+eingefügt
+
+A 2008, 179, 694
+
+Art. 53 Abs. 1, 5.
+
+23.01.2008
+
+01.05.2008
+
+geändert
+
+A 2008, 179, 694
+
+Art. 59 Abs. 1, 2.
+
+18.11.2009
+
+01.05.2010
+
+geändert
+
+A 2009, 2103, A 2010, 739
+
+Art. 59 Abs. 1, 4a.
+
+18.11.2009
+
+01.05.2010
+
+eingefügt
+
+A 2009, 2103, A 2010, 739
+
+Art. 59 Abs. 2
+
+18.11.2009
+
+01.05.2010
+
+geändert
+
+A 2009, 2103, A 2010, 739
+
+Art. 59 Abs. 3, 2.
+
+31.01.2018
+
+01.01.2019
+
+totalrevidiert
+
+A 2018, 231, 822
+
+Art. 59 Abs. 4
+
+31.01.2018
+
+01.01.2019
+
+geändert
+
+A 2018, 231, 822
+
+Art. 65
+
+31.01.2018
+
+01.01.2019
+
+totalrevidiert
+
+A 2018, 231, 822
+
+Art. 65a
+
+31.01.2018
+
+01.01.2019
+
+eingefügt
+
+A 2018, 231, 822
+
+Art. 72
+
+31.01.2018
+
+01.01.2019
+
+totalrevidiert
+
+A 2018, 231, 822
+
+Art. 72a
+
+31.01.2018
+
+01.01.2019
+
+eingefügt
+
+A 2018, 231, 822
+
+Art. 76
+
+17.12.2008
+
+01.05.2009
+
+totalrevidiert
+
+A 2008, 2545, A 2009, 355
+
+Art. 79a
+
+31.01.2018
+
+01.01.2019
+
+eingefügt
+
+A 2018, 231, 822
+
+Art. 83a
+
+27.05.2015
+
+01.01.2016
+
+eingefügt
+
+A 2015, 864, 2102
+
+28
+
+165.1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 83b
+
+27.05.2015
+
+01.01.2016
+
+totalrevidiert
+
+A 2015, 864, 2102
+
+Art. 83c
+
+31.01.2018
+
+01.01.2019
+
+eingefügt
+
+A 2018, 231, 822
+
+Art. 84 Abs. 2, 4a.
+
+23.11.2005
+
+01.03.2006
+
+eingefügt
+
+A 2005, 1815, A 2006, 249
+
+Art. 84 Abs. 2, 4b.
+
+23.11.2005
+
+01.03.2006
+
+eingefügt
+
+A 2005, 1815, A 2006, 249
+
+Art. 84 Abs. 2, 16a.
+
+20.02.2008
+
+01.06.2008
+
+eingefügt
+
+A 2008, 347, 978
+
+29
