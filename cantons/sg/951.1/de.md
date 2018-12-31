@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "951.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/951.1/versions/2307/show_as_json"
+version: "2019-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/951.1/versions/2507/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14652"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Verwaltungsrechtspflege
 
 (VRP)
 
-vom 16.05.1965 (Stand 01.01.2018)
+vom 16.05.1965 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -31,7 +31,10 @@ als Gesetz:[^2]
 
 <sup>1</sup> Dieses Gesetz regelt:
 
-- a)\* das Verfahren vor den Verwaltungsbehörden des Staates, der Gemeinden und anderer öffentlich-rechtlicher Körperschaften, insbesondere der Zweckverbände, der Gemeindeverbände und der Konfessionsteile sowie der öffentlich-rechtlichen Anstalten;
+- a)\* das Verfahren vor den Verwaltungsbehörden des Staates, der Gemeinden und anderer öffentlich-rechtlicher Körperschaften, insbesondere der Zweckverbände und der Gemeindeverbände sowie der öffentlich-rechtlichen Anstalten;
+- a<sup>bis</sup>)\* unter Vorbehalt des Gesetzes über die öffentlich-rechtlich anerkannten Religionsgemeinschaften vom 14. August 2018[^3] das Verfahren vor den Verwaltungsbehörden:
+  -  der als öffentlich-rechtliche Körperschaft anerkannten Religionsgemeinschaften und ihrer Kirchgemeinden;
+  -  der von den Körperschaften nach Ziff. 1 dieser Bestimmung gegründeten öffentlich-rechtlichen Anstalten und öffentlich-rechtlichen Körperschaften, insbesondere der Zweckverbände und der Gemeindeverbände der Kirchgemeinden;
 - b) den Rechtsschutz in Verwaltungsstreitsachen.
 
 <sup>2</sup> Den Verwaltungsbehörden gleichgestellt sind Private und private Organisationen, soweit sie öffentliche Verwaltungsbefugnisse ausüben.
@@ -64,7 +67,7 @@ als Gesetz:[^2]
 
 <sup>1</sup> Die Verwaltungsbehörden und die Gerichte als Organe der Verwaltungsrechtspflege sind unter sich zur Rechtshilfe verpflichtet.
 
-<sup>2</sup> Über die Gewährung von Auskünften aus Steuerakten entscheidet das zuständige Departement.[^3][^4]
+<sup>2</sup> Über die Gewährung von Auskünften aus Steuerakten entscheidet das zuständige Departement.[^4][^5]
 
 <sup>3</sup> Entstehen Anstände über die Rechtshilfe, so finden Art. 3 und 4 dieses Gesetzes entsprechende Anwendung.
 
@@ -109,7 +112,7 @@ als Gesetz:[^2]
 
 ###### Art. 9\* b) Handlungsfähigkeit
 
-<sup>1</sup> Die Handlungsfähigkeit für das Verwaltungsverfahren richtet sich nach dem Schweizerischen Zivilgesetzbuch[^5], soweit das öffentliche Recht nichts anderes bestimmt.
+<sup>1</sup> Die Handlungsfähigkeit für das Verwaltungsverfahren richtet sich nach dem Schweizerischen Zivilgesetzbuch[^6], soweit das öffentliche Recht nichts anderes bestimmt.
 
 <sup>2</sup> Ist ein Beteiligter oder sein Vertreter unfähig, die Angelegenheit gehörig zu führen, so kann die Behörde die Bestellung eines Rechtsbeistandes verlangen. Wird der Aufforderung keine Folge geleistet, so kann die Kindes- und Erwachsenenschutzbehörde auf Kosten des Beteiligten einen Rechtsbeistand bestellen.
 
@@ -145,17 +148,17 @@ als Gesetz:[^2]
 
 ###### Art. 12 Ermittlung des Sachverhaltes a) im allgemeinen
 
-<sup>1</sup> Die Behörde oder das von ihr beauftragte Verwaltungsorgan[^6] ermittelt den Sachverhalt und erhebt die Beweise von Amtes wegen durch Befragen von Beteiligten, Auskunftspersonen und Zeugen, durch Beizug von Urkunden, Amtsberichten und Sachverständigen, durch Augenschein sowie auf andere geeignete Weise.
+<sup>1</sup> Die Behörde oder das von ihr beauftragte Verwaltungsorgan[^7] ermittelt den Sachverhalt und erhebt die Beweise von Amtes wegen durch Befragen von Beteiligten, Auskunftspersonen und Zeugen, durch Beizug von Urkunden, Amtsberichten und Sachverständigen, durch Augenschein sowie auf andere geeignete Weise.
 
 <sup>2</sup> Sind zur Wahrung des öffentlichen Interesses keine besonderen Erhebungen nötig, so sind nur die von den Beteiligten angebotenen und die leicht zugänglichen Beweise über erhebliche Tatsachen aufzunehmen.
 
 ###### Art. 13\* b) Aussagen
 
-<sup>1</sup> Für den Beweis durch Parteiaussagen, Zeugen und Sachverständige gelten sachgemäss die Vorschriften der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008.[^7]
+<sup>1</sup> Für den Beweis durch Parteiaussagen, Zeugen und Sachverständige gelten sachgemäss die Vorschriften der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008.[^8]
 
 ###### Art. 14 c) Ausnahmen in Steuersachen
 
-<sup>1</sup> In Steuersachen sind Dritte nur auskunfts- und vorlagepflichtig, soweit besondere Vorschriften der Steuergesetzgebung[^8] dies vorsehen.
+<sup>1</sup> In Steuersachen sind Dritte nur auskunfts- und vorlagepflichtig, soweit besondere Vorschriften der Steuergesetzgebung[^9] dies vorsehen.
 
 ###### Art. 15 Rechtliches Gehör
 
@@ -199,7 +202,7 @@ als Gesetz:[^2]
 
 ###### Art. 20 Verfahrensleitung bei Kollegialbehörden
 
-<sup>1</sup> Für Kollegialbehörden kann der Vorsitzende oder ein beauftragtes Organ[^9] verfahrensleitende Anordnungen treffen.
+<sup>1</sup> Für Kollegialbehörden kann der Vorsitzende oder ein beauftragtes Organ[^10] verfahrensleitende Anordnungen treffen.
 
 ###### Art. 21 Beschlussfassung a) im allgemeinen
 
@@ -209,7 +212,7 @@ als Gesetz:[^2]
 
 <sup>3</sup> Sie würdigt die Beweise nach freier Überzeugung.
 
-###### Art. 22 b) von Kollegialbehörden[^10]
+###### Art. 22 b) von Kollegialbehörden[^11]
 
 <sup>1</sup> Kollegialbehörden sind beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist. Sind Ersatzmitglieder gesetzlich vorgesehen, so muss die Behörde vollzählig besetzt sein.
 
@@ -265,7 +268,7 @@ als Gesetz:[^2]
 
 <sup>2</sup> Erleidet jemand, der im Vertrauen auf die widerrufene Verfügung gutgläubig Aufwendungen oder Vorkehren getroffen hat, durch den Widerruf Schaden, so hat er Anspruch auf billige Entschädigung, wenn ihn am Widerruf kein Verschulden trifft. Der Anspruch richtet sich gegen das Gemeinwesen, dessen Organ die widerrufene Verfügung getroffen hat.
 
-<sup>3</sup> Verfügungen in Abgabesachen, die mit ordentlichen Rechtsmitteln nicht oder nicht mehr anfechtbar sind, können nicht widerrufen werden. Vorbehalten bleiben Änderungen der Verfügung bei schuldhafter Nichtentrichtung einer Abgabe oder in Wiederaufnahmeverfahren gemäss Art. 81 ff. dieses Gesetzes und in Revisionsverfahren gemäss Art. 197 des Steuergesetzes.[^11]\*
+<sup>3</sup> Verfügungen in Abgabesachen, die mit ordentlichen Rechtsmitteln nicht oder nicht mehr anfechtbar sind, können nicht widerrufen werden. Vorbehalten bleiben Änderungen der Verfügung bei schuldhafter Nichtentrichtung einer Abgabe oder in Wiederaufnahmeverfahren gemäss Art. 81 ff. dieses Gesetzes und in Revisionsverfahren gemäss Art. 197 des Steuergesetzes.[^12]\*
 
 ###### Art. 29 Rückgabe von Urkunden und anderen Sachen
 
@@ -275,15 +278,15 @@ als Gesetz:[^2]
 
 ###### Art. 30\* Zeitbestimmungen
 
-<sup>1</sup> Soweit dieser Erlass nichts anderes bestimmt, finden die Bestimmungen der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 über die gerichtliche Vorladung, die Form der Zustellung, die Fristen und die Wiederherstellung sachgemässe Anwendung. [^12]
+<sup>1</sup> Soweit dieser Erlass nichts anderes bestimmt, finden die Bestimmungen der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 über die gerichtliche Vorladung, die Form der Zustellung, die Fristen und die Wiederherstellung sachgemässe Anwendung. [^13]
 
 <sup>2</sup> Die Gerichtsferien gelten nicht:
 
 - a) im Verfahren vor den Verwaltungsbehörden;
-- b) im Beschwerdeverfahren nach dem Einführungsgesetz zur Bundesgesetzgebung über das Kindes- und Erwachsenenschutzrecht vom 24. April 2012[^13];
+- b) im Beschwerdeverfahren nach dem Einführungsgesetz zur Bundesgesetzgebung über das Kindes- und Erwachsenenschutzrecht vom 24. April 2012[^14];
 - c) im Beschwerdeverfahren nach dem Einführungsgesetz zur Gesetzgebung über das öffentliche Beschaffungswesen;
 - d)\* in Fällen, die der Gerichtspräsident dringlich erklärt;
-- e)\* im Rekurs- und Beschwerdeverfahren nach dem Steuergesetz vom 9. April 1998[^14];
+- e)\* im Rekurs- und Beschwerdeverfahren nach dem Steuergesetz vom 9. April 1998[^15];
 - f)\* in Verfahren nach Art. 60 dieses Gesetzes.
 
 <sup>3</sup> Die Beteiligten werden auf die Ausnahmen nach Abs. 2 Bst. b bis f dieser Bestimmung hingewiesen.\*
@@ -294,7 +297,7 @@ als Gesetz:[^2]
 
 ###### Art. 30<sup>ter</sup>\* Wiederherstellung
 
-<sup>1</sup> Ausser nach Art. 148 Abs. 1 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^15] kann die Wiederherstellung auch angeordnet werden, wenn der Verfahrensgegner zustimmt.
+<sup>1</sup> Ausser nach Art. 148 Abs. 1 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^16] kann die Wiederherstellung auch angeordnet werden, wenn der Verfahrensgegner zustimmt.
 
 <sup>2</sup> Es können weitergezogen werden:
 
@@ -458,7 +461,7 @@ als Gesetz:[^2]
 
 ###### Art. 41<sup>ter</sup>\* 2. als Beschwerdeinstanz in Angelegenheiten des Kindes- und Erwachsenenschutzrechts\*
 
-<sup>1</sup> Gegen Verfügungen der Kindes- und Erwachsenenschutzbehörde sowie Verfügungen nach Art. 439 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^16] kann bei der Verwaltungsrekurskommission Beschwerde erhoben werden.
+<sup>1</sup> Gegen Verfügungen der Kindes- und Erwachsenenschutzbehörde sowie Verfügungen nach Art. 439 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^17] kann bei der Verwaltungsrekurskommission Beschwerde erhoben werden.
 
 ###### Art. 41<sup>quater</sup>\* 3. als Rekursgericht in besonderen Fällen
 
@@ -467,14 +470,14 @@ als Gesetz:[^2]
 - a) erstinstanzliche Verfügungen der Departemente in folgenden Angelegenheiten:
   -  Erteilung und Verweigerung von Bewilligungen zur Berufsausübung;
   -  Disziplinarmassnahmen gegen Medizinalpersonen;
-  -  Auskunftserteilung sowie Zugang zu amtlichen Dokumenten nach dem Öffentlichkeitsgesetz vom 18. November 2014[^17];
+  -  Auskunftserteilung sowie Zugang zu amtlichen Dokumenten nach dem Öffentlichkeitsgesetz vom 18. November 2014[^18];
 - b) Verfügungen und Entscheide, für welche die Regierung, wenn nicht besondere gesetzliche Vorschriften entgegenstehen, durch Verordnung die Möglichkeit des Weiterzugs an die Verwaltungsrekurskommission vorsieht.
 
 ###### Art. 42\* c) Versicherungsgericht
 
 <sup>1</sup> Beim Versicherungsgericht können mit Rekurs angefochten werden:
 
-- a) Verfügungen und Einspracheentscheide, gegen die nach dem Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts[^18] Beschwerde erhoben werden kann;
+- a) Verfügungen und Einspracheentscheide, gegen die nach dem Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts[^19] Beschwerde erhoben werden kann;
 - a<sup>bis</sup>) Einspracheentscheide der Sozialversicherungsanstalt über ausserordentliche Ergänzungsleistungen;
 - a<sup>ter</sup>)\* Verfügungen und Entscheide des Gemeinderates über Elternschaftsbeiträge und Bevorschussung von Unterhaltsbeiträgen;
 - b) ...
@@ -492,7 +495,7 @@ als Gesetz:[^2]
 
 <sup>1</sup> Sofern nicht der Weiterzug an die Verwaltungsrekurskommission, an das Versicherungsgericht oder an die Regierung offensteht, können mit Rekurs beim zuständigen Departement angefochten werden:
 
-- a)\* Verfügungen und Entscheide der obersten Verwaltungsbehörde einer öffentlich-rechtlichen Körperschaft oder einer selbständigen öffentlich-rechtlichen Anstalt, ausgenommen des Verwaltungsrates der Gebäudeversicherung;
+- a)\* Verfügungen und Entscheide der obersten Verwaltungsbehörde einer öffentlich-rechtlichen Körperschaft oder einer selbständigen öffentlich-rechtlichen Anstalt, ausgenommen des Verwaltungsrates der Gebäudeversicherung und des Kooperationsgremiums der E-Government St.Gallen (eGovSG);
 - b)\* Verfügungen und Entscheide der Verwaltungsbehörden des Staates, ausgenommen des Erziehungsrates, des Universitätsrates, des Rates der Pädagogischen Hochschule St.Gallen und des Gesundheitsrates.
 
 <sup>2</sup> Der Vorsteher des zuständigen Departementes:\*
@@ -529,7 +532,7 @@ als Gesetz:[^2]
 
 <sup>1</sup> Mit dem Rekurs können alle Mängel der angefochtenen Verfügung oder des angefochtenen Entscheides geltend gemacht werden, besonders die Unzuständigkeit der erlassenden Behörde, der Verstoss gegen wesentliche Form- und Verfahrensvorschriften, die unrichtige oder unvollständige Feststellung des Sachverhaltes sowie die Rechtswidrigkeit und die Unangemessenheit des Inhaltes der Verfügung oder des Entscheides.
 
-<sup>2</sup> Im Bereich der Autonomie[^19] einer öffentlich-rechtlichen Körperschaft oder einer selbständigen öffentlich-rechtlichen Anstalt kann sich der Rekurrent vor der kantonalen Rekursinstanz nicht auf die Unangemessenheit der Verfügung oder des Entscheides berufen. Ausgenommen sind Angelegenheiten, in denen eine Körperschaft oder eine Anstalt Staatsbeiträge erhält.\*
+<sup>2</sup> Im Bereich der Autonomie[^20] einer öffentlich-rechtlichen Körperschaft oder einer selbständigen öffentlich-rechtlichen Anstalt kann sich der Rekurrent vor der kantonalen Rekursinstanz nicht auf die Unangemessenheit der Verfügung oder des Entscheides berufen. Ausgenommen sind Angelegenheiten, in denen eine Körperschaft oder eine Anstalt Staatsbeiträge erhält.\*
 
 <sup>3</sup> Neue Begehren sind zulässig.
 
@@ -545,7 +548,7 @@ als Gesetz:[^2]
 
 <sup>1</sup> Der Rekurs ist der Rekursinstanz schriftlich einzureichen. Er muss einen Antrag sowie eine Darstellung des Sachverhaltes und eine Begründung enthalten. Er ist zu unterzeichnen.
 
-<sup>2</sup> Fehlen Antrag, Darstellung des Sachverhaltes, Begründung oder Unterschrift, so fordert die Rekursinstanz oder ein von ihr beauftragtes Organ[^20] den Rekurrenten unter Ansetzung einer Frist auf, den Rekurs zu ergänzen. Die Ergänzung kann zu Protokoll gegeben werden.
+<sup>2</sup> Fehlen Antrag, Darstellung des Sachverhaltes, Begründung oder Unterschrift, so fordert die Rekursinstanz oder ein von ihr beauftragtes Organ[^21] den Rekurrenten unter Ansetzung einer Frist auf, den Rekurs zu ergänzen. Die Ergänzung kann zu Protokoll gegeben werden.
 
 <sup>3</sup> Mit der Aufforderung zur Ergänzung ist anzudrohen, dass nach unbenützter Frist auf den Rekurs nicht eingetreten werde.
 
@@ -555,7 +558,7 @@ als Gesetz:[^2]
 
 <sup>1</sup> Dem Rekurs ist die angefochtene Verfügung oder der angefochtene Entscheid samt allfälligen Beweismitteln beizulegen. Soweit das nicht möglich ist, sind sie zu bezeichnen.
 
-<sup>2</sup> Genügt der Rekurs diesen Anforderungen nicht, so fordert die Rekursinstanz oder ein von ihr beauftragtes Organ[^21] den Rekurrenten unter Ansetzung einer Frist auf, die Verfügung oder den Entscheid und die Beweismittel nachträglich beizubringen.
+<sup>2</sup> Genügt der Rekurs diesen Anforderungen nicht, so fordert die Rekursinstanz oder ein von ihr beauftragtes Organ[^22] den Rekurrenten unter Ansetzung einer Frist auf, die Verfügung oder den Entscheid und die Beweismittel nachträglich beizubringen.
 
 <sup>3</sup> Mit der Aufforderung zur nachträglichen Beibringung ist anzudrohen, dass nach unbenützter Frist aufgrund der Akten entschieden werde.
 
@@ -628,7 +631,7 @@ als Gesetz:[^2]
 
 ###### Art. 59<sup>bis</sup>\* b) gegen Verwaltungsbehörden
 
-<sup>1</sup> Sofern kein ordentliches Rechtsmittel an eine Verwaltungsbehörde oder eine verwaltungsunabhängige Kommission des Bundes oder an das Bundesverwaltungsgericht offensteht, beurteilt das Verwaltungsgericht Beschwerden gegen Verfügungen und Entscheide der Regierung, der Departemente, der Rekursstellen Volksschule, des Erziehungsrates, des Universitätsrates, des Rates der Pädagogischen Hochschule St.Gallen, des Verwaltungsrates der Gebäudeversicherung und des Gesundheitsrates.\*
+<sup>1</sup> Sofern kein ordentliches Rechtsmittel an eine Verwaltungsbehörde oder eine verwaltungsunabhängige Kommission des Bundes oder an das Bundesverwaltungsgericht offensteht, beurteilt das Verwaltungsgericht Beschwerden gegen Verfügungen und Entscheide der Regierung, der Departemente, der Rekursstellen Volksschule, des Erziehungsrates, des Universitätsrates, des Rates der Pädagogischen Hochschule St.Gallen, des Verwaltungsrates der Gebäudeversicherung, des Kooperationsgremiums der E-Government St.Gallen (eGovSG) und des Gesundheitsrates sowie der obersten Behörden der als öffentlich-rechtliche Körperschaft anerkannten Religionsgemeinschaften.\*
 
 <sup>2</sup> Die Beschwerde ist unzulässig:
 
@@ -641,8 +644,8 @@ als Gesetz:[^2]
   -  ...;
   -  ...;
   -  ...;
-- b) gegen Entscheide über:
-  -  Beschwerden gegen die konfessionellen Oberbehörden in rein kirchlichen Angelegenheiten nach Art. 109 Abs. 2 der Kantonsverfassung;
+- b)\* gegen Entscheide:
+  -  der obersten Behörden der als öffentlich-rechtliche Körperschaft anerkannten Religionsgemeinschaften in religiösen Angelegenheiten nach Art. 109 Abs. 2 der Kantonsverfassung vom 10. Juni 2001[^23] in Verbindung mit Art. 2 Abs. 1 des Gesetzes über die öffentlich-rechtlich anerkannten Religionsgemeinschaften vom 14. August 2018[^24];
   -  ...;
   -  ...;
   -  …
@@ -733,7 +736,8 @@ als Gesetz:[^2]
 
 <sup>1</sup> Die Verwaltungsrekurskommission beurteilt:
 
-- a) Ansprüche aus öffentlich-rechtlichen Verträgen sowie personalrechtliche Klagen nach Art. 79 und 80 des Personalgesetzes vom 25. Januar 2011[^22];
+- a)\* Ansprüche aus öffentlich-rechtlichen Verträgen sowie personalrechtliche Klagen nach Art. 79 und 80 des Personalgesetzes vom 25. Januar 2011[^25] und Art. 6 Abs. 3 des Gesetzes über die öffentlich-rechtlich anerkannten Religionsgemeinschaften vom 14. August 2018[^26];
+- a<sup>bis</sup>)\* vermögensrechtliche Ansprüche aus dem durch Verfügung begründeten Angestelltenverhältnis in Gemeinden sowie in den als öffentlich-rechtliche Körperschaft anerkannten Religionsgemeinschaften. Ausgenommen sind Ansprüche von Angestellten aus öffentlich-rechtlichen Versicherungen;
 - b) öffentlich-rechtliche Streitigkeiten in anderen Angelegenheiten, in denen weder eine Verfügung ergehen noch Klage vor einer anderen Instanz erhoben werden kann.
 
 ###### Art. 71f\* Massgebliche Vorschriften
@@ -762,7 +766,7 @@ als Gesetz:[^2]
 
 ###### Art. 74\* Massgebliche Vorschriften
 
-<sup>1</sup> Die öffentlich-rechtliche Klage vor dem Zivilrichter richtet sich nach den Vorschriften der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^23] und des Einführungsgesetzes zur Schweizerischen Zivilprozessordnung vom 15. Juni 2010.[^24]
+<sup>1</sup> Die öffentlich-rechtliche Klage vor dem Zivilrichter richtet sich nach den Vorschriften der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^27] und des Einführungsgesetzes zur Schweizerischen Zivilprozessordnung vom 15. Juni 2010.[^28]
 
 ###### Art. 75\* …
 
@@ -782,19 +786,17 @@ als Gesetz:[^2]
 
 <sup>2</sup> Das Verwaltungsgericht beurteilt öffentlich-rechtliche Streitigkeiten, für deren Beurteilung das Bundesrecht eine einzige kantonale Gerichtsbehörde vorschreibt. Die Zuweisung an das Versicherungsgericht gemäss Art. 65 Bst. f dieses Gesetzes bleibt vorbehalten.\*
 
-###### Art. 79<sup>bis</sup>\* b) vermögensrechtliche Ansprüche
-
-<sup>1</sup> Das Verwaltungsgericht beurteilt vermögensrechtliche Ansprüche aus dem durch Verfügung begründeten Angestelltenverhältnis in Gemeinden; ausgenommen sind Ansprüche von Angestellten aus öffentlich-rechtlichen Versicherungen.
+###### Art. 79<sup>bis</sup>\* …
 
 ###### Art. 79<sup>ter</sup>\* c) Gestaltung des Arbeitsvertrags
 
-<sup>1</sup> Das Verwaltungsgericht beurteilt Klagen auf Gestaltung des Arbeitsvertrags nach Art. 16 Abs. 3 des Personalgesetzes vom 25. Januar 2011.[^25]
+<sup>1</sup> Das Verwaltungsgericht beurteilt Klagen auf Gestaltung des Arbeitsvertrags nach Art. 16 Abs. 3 des Personalgesetzes vom 25. Januar 2011.[^29]
 
 ###### Art. 80\* Massgebliche Vorschriften
 
 <sup>1</sup> Die Klage vor dem Verwaltungsgericht richtet sich sachgemäss nach den Vorschriften über die Beschwerde.
 
-<sup>2</sup> Richtet sich der Anspruch gegen ein Gemeinwesen, so kann die Klage erst erhoben werden, wenn die oberste in der Sache zuständige Verwaltungsbehörde des Gemeinwesens den Anspruch abgelehnt hat. Bei Klagen auf Gestaltung des Arbeitsvertrags treten an die Stelle der obersten Verwaltungsbehörde die Aufsichtsbehörden nach Art. 43 des Gerichtsgesetzes vom 2. April 1987[^26] und Art. 22 des Einführungsgesetzes zur Schweizerischen Straf- und Jugendstrafprozessordnung vom 3. August 2010.[^27]
+<sup>2</sup> Richtet sich der Anspruch gegen ein Gemeinwesen, so kann die Klage erst erhoben werden, wenn die oberste in der Sache zuständige Verwaltungsbehörde des Gemeinwesens den Anspruch abgelehnt hat. Bei Klagen auf Gestaltung des Arbeitsvertrags treten an die Stelle der obersten Verwaltungsbehörde die Aufsichtsbehörden nach Art. 43 des Gerichtsgesetzes vom 2. April 1987[^30] und Art. 22 des Einführungsgesetzes zur Schweizerischen Straf- und Jugendstrafprozessordnung vom 3. August 2010.[^31]
 
 ## (3.5.) E. Begehren um Wiederaufnahme des Verfahrens
 
@@ -838,7 +840,7 @@ als Gesetz:[^2]
 
 ###### Art. 87\* Klage vor dem Zivilrichter
 
-<sup>1</sup> Im Verfahren der öffentlich-rechtlichen Klage vor dem Zivilrichter richtet sich die Wiederaufnahme des Verfahrens nach den Vorschriften der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 betreffend die Revision.[^28]
+<sup>1</sup> Im Verfahren der öffentlich-rechtlichen Klage vor dem Zivilrichter richtet sich die Wiederaufnahme des Verfahrens nach den Vorschriften der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 betreffend die Revision.[^32]
 
 ## (3.6.) F. Rechtsverweigerungsbeschwerde
 
@@ -884,13 +886,13 @@ als Gesetz:[^2]
 
 ###### Art. 93\* Klage vor dem Zivilrichter
 
-<sup>1</sup> Im Verfahren der öffentlich-rechtlichen Klage vor dem Zivilrichter richtet sich die Rechtsverweigerungsbeschwerde nach den Vorschriften der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 betreffend die Beschwerde.[^29]
+<sup>1</sup> Im Verfahren der öffentlich-rechtlichen Klage vor dem Zivilrichter richtet sich die Rechtsverweigerungsbeschwerde nach den Vorschriften der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 betreffend die Beschwerde.[^33]
 
 ## (3.7.) G. Rechtsschutz gegen Zwangsmassnahmen im Ausländerrecht\*
 
 ###### Art. 93<sup>bis</sup>\* Zuständigkeit
 
-<sup>1</sup> Ein hauptamtlicher Richter der Verwaltungsrekurskommission ist richterliche Behörde für Zwangsmassnahmen im Ausländerrecht.[^30]
+<sup>1</sup> Ein hauptamtlicher Richter der Verwaltungsrekurskommission ist richterliche Behörde für Zwangsmassnahmen im Ausländerrecht.[^34]
 
 <sup>2</sup> Er kann Fälle Mitgliedern der Verwaltungsrekurskommission zuteilen.
 
@@ -980,21 +982,21 @@ als Gesetz:[^2]
 
 ###### Art. 98<sup>ter</sup>\* c) ergänzende Vorschriften
 
-<sup>1</sup> Die Vorschriften der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 über die Parteientschädigung[^31] finden sachgemässe Anwendung.
+<sup>1</sup> Die Vorschriften der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 über die Parteientschädigung[^35] finden sachgemässe Anwendung.
 
 ###### Art. 99\* Unentgeltliche Rechtspflege
 
 <sup>1</sup> In den Klagefällen, vor Verwaltungsrekurskommission, vor Versicherungsgericht und vor Verwaltungsgericht sowie wenn das Bundesrecht es vorschreibt, werden die unentgeltliche Rechtspflege und die unentgeltliche Rechtsverbeiständung gewährt.
 
-<sup>2</sup> Die Vorschriften der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 über die unentgeltliche Rechtspflege[^32] finden sachgemässe Anwendung.
+<sup>2</sup> Die Vorschriften der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 über die unentgeltliche Rechtspflege[^36] finden sachgemässe Anwendung.
 
 <sup>3</sup> Im Verfahren vor Verwaltungsbehörden bewilligt das zuständige Departement die unentgeltliche Rechtspflege und die unentgeltliche Rechtsverbeiständung.
 
 ###### Art. 100 Ergänzende Vorschriften
 
-<sup>1</sup> Die Regierung erlässt durch Verordnung[^33] ergänzende Vorschriften über die Kosten.\*
+<sup>1</sup> Die Regierung erlässt durch Verordnung[^37] ergänzende Vorschriften über die Kosten.\*
 
-<sup>2</sup> Sie regelt insbesondere die Gebührenansätze[^34] sowie die Entschädigungen an Zeugen und Sachverständige.\*
+<sup>2</sup> Sie regelt insbesondere die Gebührenansätze[^38] sowie die Entschädigungen an Zeugen und Sachverständige.\*
 
 # (5.) Fünfter Teil: Vollstreckung
 
@@ -1018,7 +1020,7 @@ als Gesetz:[^2]
 
 ###### Art. 104 Zwangsvollstreckung a) Geld- und Sicherheitsleistungen
 
-<sup>1</sup> Ist die Verfügung oder der Entscheid auf eine Geld- oder Sicherheitsleistung gerichtet, so erfolgt die Zwangsvollstreckung nach den Vorschriften über die Schuldbetreibung.[^35]
+<sup>1</sup> Ist die Verfügung oder der Entscheid auf eine Geld- oder Sicherheitsleistung gerichtet, so erfolgt die Zwangsvollstreckung nach den Vorschriften über die Schuldbetreibung.[^39]
 
 ###### Art. 105 b) Handlungen, Duldungen, Unterlassungen
 
@@ -1032,49 +1034,49 @@ als Gesetz:[^2]
 
 <sup>1</sup> Die Behörde kann die für den Fall des Ungehorsams gesetzlich vorgesehene Strafe androhen.
 
-<sup>2</sup> Enthält der angewendete Erlass keine Strafbestimmung, so kann die in Art. 292 des Schweizerischen Strafgesetzbuches[^36] vorgesehene Strafe angedroht werden.
+<sup>2</sup> Enthält der angewendete Erlass keine Strafbestimmung, so kann die in Art. 292 des Schweizerischen Strafgesetzbuches[^40] vorgesehene Strafe angedroht werden.
 
 ###### Art. 107\* Klagefälle
 
-<sup>1</sup> In Klagefällen vor dem Zivilrichter sowie in damit zusammenhängenden Revisions- und Beschwerdeverfahren gelten für die Vollstreckung die Vorschriften der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008.[^37]
+<sup>1</sup> In Klagefällen vor dem Zivilrichter sowie in damit zusammenhängenden Revisions- und Beschwerdeverfahren gelten für die Vollstreckung die Vorschriften der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008.[^41]
 
 # (6.) Sechster Teil: Schlussbestimmungen
 
-###### Art. 108 [^38]
+###### Art. 108 [^42]
 
-###### Art. 109 b) Organisationsgesetz[^39]
+###### Art. 109 b) Organisationsgesetz[^43]
 
 <sup>1</sup>
 
 ###### Art. 110\* …
 
-###### Art. 111 d) Verantwortlichkeitsgesetz[^40]
+###### Art. 111 d) Verantwortlichkeitsgesetz[^44]
 
-###### Art. 112 e) Erziehungsgesetz[^41]
+###### Art. 112 e) Erziehungsgesetz[^45]
 
 ###### Art. 113\* …
 
-###### Art. 114 g) EG zum BG über die AHV[^42]
+###### Art. 114 g) EG zum BG über die AHV[^46]
 
 ###### Art. 115\* …
 
-###### Art. 116 i) Arbeitslosenversicherungsgesetz[^43]
+###### Art. 116 i) Arbeitslosenversicherungsgesetz[^47]
 
-###### Art. 117 k) Kinderzulagengesetz[^44]
+###### Art. 117 k) Kinderzulagengesetz[^48]
 
-###### Art. 118 l) Trunksuchtsgesetz[^45]
+###### Art. 118 l) Trunksuchtsgesetz[^49]
 
 <sup>1</sup>
 
-###### Art. 119 m) Fürsorgegesetz[^46]
+###### Art. 119 m) Fürsorgegesetz[^50]
 
-###### Art. 120 n) EG zum BG über die Erhaltung des bäuerlichen Grundbesitzes[^47]
+###### Art. 120 n) EG zum BG über die Erhaltung des bäuerlichen Grundbesitzes[^51]
 
-###### Art. 121 [^48]
+###### Art. 121 [^52]
 
-###### Art. 122 p) Strassengesetz[^49]
+###### Art. 122 p) Strassengesetz[^53]
 
-###### Art. 123 [^50]
+###### Art. 123 [^54]
 
 ###### Art. 124\* …
 
@@ -1082,15 +1084,15 @@ als Gesetz:[^2]
 
 ###### Art. 126\* …
 
-###### Art. 127 [^51]
+###### Art. 127 [^55]
 
-###### Art. 128 u) Gebäudeversicherungsgesetz[^52]
+###### Art. 128 u) Gebäudeversicherungsgesetz[^56]
 
-###### Art. 129 w) EG zum StGB[^53]
+###### Art. 129 w) EG zum StGB[^57]
 
-###### Art. 130 x) Zivilrechtspflegegesetz[^54]
+###### Art. 130 x) Zivilrechtspflegegesetz[^58]
 
-###### Art. 131 y) Strafrechtspflegegesetz[^55]
+###### Art. 131 y) Strafrechtspflegegesetz[^59]
 
 ###### Art. 132 Anpassung des Verordnungsrechtes
 
@@ -1100,9 +1102,9 @@ als Gesetz:[^2]
 
 <sup>1</sup> Die vor Vollzugsbeginn dieses Gesetzes eröffneten Verfügungen und Entscheide sind nach dem bisherigen Recht weiterziehbar.
 
-<sup>2</sup> Soweit bisherige Rechtsmittelinstanzen aufgehoben sind[^56], entscheiden die neu zuständigen Behörden.
+<sup>2</sup> Soweit bisherige Rechtsmittelinstanzen aufgehoben sind[^60], entscheiden die neu zuständigen Behörden.
 
-<sup>3</sup> In Rekursverfahren, die vor Vollzugsbeginn des Enteignungsgesetzes[^57] anhängig gemacht worden sind, werden ausseramtliche Kosten nach den bisherigen Bestimmungen zugesprochen.\*
+<sup>3</sup> In Rekursverfahren, die vor Vollzugsbeginn des Enteignungsgesetzes[^61] anhängig gemacht worden sind, werden ausseramtliche Kosten nach den bisherigen Bestimmungen zugesprochen.\*
 
 ###### Art. 134 Vollzugsbeginn
 
@@ -1110,9 +1112,9 @@ als Gesetz:[^2]
 
 ###### Art. 135 Finanzreferendum
 
-<sup>1</sup> Dieses Gesetz ist gemäss Art. 10 des Gesetzes über den kantonalen Finanzhaushalt und das Finanzreferendum vom 17. Juni 1929[^58] der Volksabstimmung zu unterstellen.
+<sup>1</sup> Dieses Gesetz ist gemäss Art. 10 des Gesetzes über den kantonalen Finanzhaushalt und das Finanzreferendum vom 17. Juni 1929[^62] der Volksabstimmung zu unterstellen.
 
-**Übergangsbestimmung des V. Nachtrags vom 23. Januar 2007**[^59]
+**Übergangsbestimmung des V. Nachtrags vom 23. Januar 2007**[^63]
 
 III.
 
@@ -1120,7 +1122,7 @@ III.
 
 2. Die nach Vollzugsbeginn dieses Erlasses eröffneten Verfügungen und Entscheide sind nach neuem Recht weiterziehbar.
 
-**Übergangsbestimmung des VI. Nachtrags vom 17. Juni 2007**[^60]
+**Übergangsbestimmung des VI. Nachtrags vom 17. Juni 2007**[^64]
 
 III.
 
@@ -1134,6 +1136,8 @@ nGS 3, 477
 |---|---|---|---|---|
 | Erlass | Grunderlass | 3, 477 | 16.05.1965 | 01.07.1966 |
 | Art. 1, Abs. 1, a) | geändert | 44–102 | 17.02.2009 | *keine Angabe* |
+| Art. 1, Abs. 1, a) | geändert | 2018-062 | 14.08.2018 | 01.01.2019 |
+| Art. 1, Abs. 1, a<sup>bis</sup>) | eingefügt | 2018-062 | 14.08.2018 | 01.01.2019 |
 | Art. 2 | geändert | 42–55 | 23.01.2007 | *keine Angabe* |
 | Art. 3, Abs. 2 | geändert | 19–91 | 31.05.1984 | *keine Angabe* |
 | Art. 4 | geändert | 42–55 | 23.01.2007 | *keine Angabe* |
@@ -1207,6 +1211,7 @@ nGS 3, 477
 | Art. 43 | aufgehoben | 42–55 | 23.01.2007 | *keine Angabe* |
 | Art. 43<sup>bis</sup> | geändert | 42–55 | 23.01.2007 | *keine Angabe* |
 | Art. 43<sup>bis</sup>, Abs. 1, a) | geändert | 2016-053 | 04.08.2015 | 01.06.2016 |
+| Art. 43<sup>bis</sup>, Abs. 1, a) | geändert | 2019-003 | 20.11.2018 | 01.01.2019 |
 | Art. 43<sup>bis</sup>, Abs. 1, b) | geändert | 2016-053 | 04.08.2015 | 01.06.2016 |
 | Art. 43<sup>bis</sup>, Abs. 2 | eingefügt | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 43<sup>bis</sup>, Abs. 3 | eingefügt | 2017-032 | 31.01.2017 | 01.06.2017 |
@@ -1230,9 +1235,13 @@ nGS 3, 477
 | Art. 59, Abs. 2 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 59<sup>bis</sup> | geändert | 47–85 | 26.06.2012 | 01.09.2012 |
 | Art. 59<sup>bis</sup>, Abs. 1 | geändert | 2016-053 | 04.08.2015 | 01.06.2016 |
+| Art. 59<sup>bis</sup>, Abs. 1 | geändert | 2018-062 | 14.08.2018 | 01.01.2019 |
+| Art. 59<sup>bis</sup>, Abs. 1 | geändert | 2019-003 | 20.11.2018 | 01.01.2019 |
 | Art. 59<sup>bis</sup>, Abs. 2, a), 3. | aufgehoben | 2016-053 | 04.08.2015 | 01.06.2016 |
 | Art. 59<sup>bis</sup>, Abs. 2, a), 3<sup>bis</sup>. | aufgehoben | 2016-053 | 04.08.2015 | 01.06.2016 |
 | Art. 59<sup>bis</sup>, Abs. 2, a), 4. | geändert | 2016-053 | 04.08.2015 | 01.06.2016 |
+| Art. 59<sup>bis</sup>, Abs. 2, b) | geändert | 2018-062 | 14.08.2018 | 01.01.2019 |
+| Art. 59<sup>bis</sup>, Abs. 2, b), 1. | geändert | 2018-062 | 14.08.2018 | 01.01.2019 |
 | Art. 59<sup>bis</sup>, Abs. 2, b), 4. | aufgehoben | 2016-053 | 04.08.2015 | 01.06.2016 |
 | Art. 59<sup>bis</sup>, Abs. 3 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 60 | geändert | 47–149 | 24.04.2012 | 01.01.2013 |
@@ -1255,6 +1264,8 @@ nGS 3, 477
 | Art. 71c | aufgehoben | 47–149 | 24.04.2012 | 01.01.2013 |
 | Art. 71d | geändert | 47–149 | 24.04.2012 | 01.01.2013 |
 | Art. 71e | eingefügt | 2017-032 | 31.01.2017 | 01.06.2017 |
+| Art. 71e, Abs. 1, a) | geändert | 2018-062 | 14.08.2018 | 01.01.2019 |
+| Art. 71e, Abs. 1, a<sup>bis</sup>) | eingefügt | 2018-062 | 14.08.2018 | 01.01.2019 |
 | Art. 71f | eingefügt | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 71g | eingefügt | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Gliederungstitel 3.4.2. | geändert | 35–35 | 26.05.2000 | *keine Angabe* |
@@ -1275,6 +1286,7 @@ nGS 3, 477
 | Art. 79, Abs. 1, b) | geändert | 31–27 | 09.11.1995 | *keine Angabe* |
 | Art. 79, Abs. 2 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 79<sup>bis</sup> | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
+| Art. 79<sup>bis</sup> | aufgehoben | 2018-062 | 14.08.2018 | 01.01.2019 |
 | Art. 79<sup>ter</sup> | eingefügt | 47–31 | 25.01.2011 | *keine Angabe* |
 | Art. 80 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
 | Art. 84, Abs. 2 | geändert | 31–27 | 09.11.1995 | *keine Angabe* |
@@ -1503,64 +1515,78 @@ nGS 3, 477
 | 25.04.2017 | 01.01.2018 | Art. 41, Abs. 1, a) | aufgehoben | 2017-064 |
 | 25.04.2017 | 01.01.2018 | Art. 42, Abs. 1, a<sup>ter</sup>) | geändert | 2017-064 |
 | 27.06.2017 | 01.01.2018 | Art. 42, Abs. 1, c) | aufgehoben | 2017-063 |
+| 14.08.2018 | 01.01.2019 | Art. 1, Abs. 1, a) | geändert | 2018-062 |
+| 14.08.2018 | 01.01.2019 | Art. 1, Abs. 1, a<sup>bis</sup>) | eingefügt | 2018-062 |
+| 14.08.2018 | 01.01.2019 | Art. 59<sup>bis</sup>, Abs. 1 | geändert | 2018-062 |
+| 14.08.2018 | 01.01.2019 | Art. 59<sup>bis</sup>, Abs. 2, b) | geändert | 2018-062 |
+| 14.08.2018 | 01.01.2019 | Art. 59<sup>bis</sup>, Abs. 2, b), 1. | geändert | 2018-062 |
+| 14.08.2018 | 01.01.2019 | Art. 71e, Abs. 1, a) | geändert | 2018-062 |
+| 14.08.2018 | 01.01.2019 | Art. 71e, Abs. 1, a<sup>bis</sup>) | eingefügt | 2018-062 |
+| 14.08.2018 | 01.01.2019 | Art. 79<sup>bis</sup> | aufgehoben | 2018-062 |
+| 20.11.2018 | 01.01.2019 | Art. 43<sup>bis</sup>, Abs. 1, a) | geändert | 2019-003 |
+| 20.11.2018 | 01.01.2019 | Art. 59<sup>bis</sup>, Abs. 1 | geändert | 2019-003 |
 
 [^1]: ABl 1963, 429.
 [^2]: Abgekürzt VRP. nGS 3, 477; nGS 9, 141; nGS 16–35; nGS 19–117; nGS 22–51; nGS 29–43; nGS 32–63; nGS 39–64; nGS 42–56. Vom Grossen Rat erlassen am 3. Februar 1965; in der Volksabstimmung angenommen worden und rechtsgültig geworden am 16. Mai 1965; vom Bundesrat genehmigt am 18. Januar 1966; in Vollzug ab 1. Juli 1966.
-[^3]: In der Regel das Finanzdepartement; Art. 24 lit. c GeschR, sGS 141.3.
-[^4]: Art. 93 Abs. 3 StG, sGS 811.1.
-[^5]: Art. 12 bis 19 sowie 54 und 55 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
-[^6]: Art. 23 lit. c StVG, sGS 140.1; ErmV, sGS 141.41.
-[^7]: SR 272, Art. 160 ff., 169 ff., 183 ff. und 192.
-[^8]: Vgl. StG, sGS 811.1.
-[^9]: Art. 23 lit. c StVG, sGS 140.1; ErmV, sGS 141.41.
-[^10]: Vgl. auch Art. 101 GG, sGS 151.2.
-[^11]: sGS 811.1.
-[^12]: SR 272.
-[^13]: sGS 912.5.
-[^14]: sGS 811.1.
-[^15]: SR 272.
-[^16]: SR 210.
-[^17]: sGS 140.2.
-[^18]: SR 830.1.
-[^19]: Art. 89 KV, sGS 111.1; Art. 155 Abs. 4 GG, sGS 151.2.
-[^20]: Art. 23 lit. c StVG, sGS 140.1; ErmV, sGS 141.41.
+[^3]: sGS 171.0.
+[^4]: In der Regel das Finanzdepartement; Art. 24 lit. c GeschR, sGS 141.3.
+[^5]: Art. 93 Abs. 3 StG, sGS 811.1.
+[^6]: Art. 12 bis 19 sowie 54 und 55 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
+[^7]: Art. 23 lit. c StVG, sGS 140.1; ErmV, sGS 141.41.
+[^8]: SR 272, Art. 160 ff., 169 ff., 183 ff. und 192.
+[^9]: Vgl. StG, sGS 811.1.
+[^10]: Art. 23 lit. c StVG, sGS 140.1; ErmV, sGS 141.41.
+[^11]: Vgl. auch Art. 101 GG, sGS 151.2.
+[^12]: sGS 811.1.
+[^13]: SR 272.
+[^14]: sGS 912.5.
+[^15]: sGS 811.1.
+[^16]: SR 272.
+[^17]: SR 210.
+[^18]: sGS 140.2.
+[^19]: SR 830.1.
+[^20]: Art. 89 KV, sGS 111.1; Art. 155 Abs. 4 GG, sGS 151.2.
 [^21]: Art. 23 lit. c StVG, sGS 140.1; ErmV, sGS 141.41.
-[^22]: sGS 143.1.
-[^23]: SR 272.
-[^24]: sGS 961.2.
+[^22]: Art. 23 lit. c StVG, sGS 140.1; ErmV, sGS 141.41.
+[^23]: sGS 111.1.
+[^24]: sGS 171.0.
 [^25]: sGS 143.1.
-[^26]: sGS 941.1.
-[^27]: sGS 962.1.
-[^28]: Art. 328 ff. der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008, SR 272.
-[^29]: Art. 319 ff. der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008, SR 272.
-[^30]: Art. 73 ff. des BG über Ausländerinnen und Ausländer vom 16. Dezember 2005, SR 142.20.
-[^31]: Art. 95 ff. der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008, SR 272.
-[^32]: Art. 117 ff. der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008, SR 272.
-[^33]: VGV, sGS 821.1.
-[^34]: GebT, sGS 821.5; siehe im übrigen Spezialgesetzgebung.
-[^35]: BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1; EG zum BG über Schuldbetreibung und Konkurs, sGS 971.1,
-[^36]: Schweizerisches Strafgesetzbuch vom 21. Dezember 1937, SR 311.0.
-[^37]: Art. 335 ff. der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008, SR 272.
-[^38]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^39]: Überholt durch Art. 106 lit. a StVG, sGS 140.1.
-[^40]: Überholt durch II. NG zum VG, nGS 35–35 (sGS 161.1).
-[^41]: Überholt durch Art. 139 lit. a VSG, sGS 213.1
-[^42]: Überholt durch Art. 20 lit. a des EG zur Bundesgesetzgebung über die Alters-, Hinterlassenen- und Invalidenversicherung, sGS 350.1.
-[^43]: Überholt durch Art. 18 lit. a des GRB über die Arbeitslosenhilfe vom 13. Januar 1994, nGS 29–16 (sGS 361.12; aufgehoben).
-[^44]: Überholt durch Art. 42 KZG vom 20. Juni 1975, nGS 28–65 (sGS 371.1.; aufgehoben).
-[^45]: Aufgehoben durch G über die Verhütung und Bekämpfung des Alkoholmissbrauchs vom 18. Juni 1968, sGS 385.1 (aufgehoben).
-[^46]: Überholt durch Abschnitt I des III. NG zum FüG, nGS 14–83 (sGS 381.1).
-[^47]: Überholt durch Art. 11 EG zum BG über das bäuerliche Bodenrecht, sGS 613.1.
-[^48]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^49]: Überholt durch Art. 120 lit. a StrG, sGS 732.1.
-[^50]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^51]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^52]: Überholt durch Art. 63 MelG, sGS 633.1.
-[^53]: Überholt durch Art. 31 DG, sGS 161.3.
-[^54]: Überholt durch Art. 46 AnwG, sGS 963.70.
-[^55]: Überholt durch Art. 346 StP, nGS 35–34 (sGS 962.1; aufgehoben).
-[^56]: Siehe Übersicht zu Ziff. 2 und 3 des Vollzugsbeschlusses, nGS 3, 521.
-[^57]: sGS 735.1.
-[^58]: nGS 11–105 (sGS 831.1; aufgehoben, siehe nunmehr Art. 5 ff. RIG, sGS 125.1).
-[^59]: nGS 42–55.
-[^60]: nGS 42–99.
+[^26]: sGS 171.0.
+[^27]: SR 272.
+[^28]: sGS 961.2.
+[^29]: sGS 143.1.
+[^30]: sGS 941.1.
+[^31]: sGS 962.1.
+[^32]: Art. 328 ff. der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008, SR 272.
+[^33]: Art. 319 ff. der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008, SR 272.
+[^34]: Art. 73 ff. des BG über Ausländerinnen und Ausländer vom 16. Dezember 2005, SR 142.20.
+[^35]: Art. 95 ff. der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008, SR 272.
+[^36]: Art. 117 ff. der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008, SR 272.
+[^37]: VGV, sGS 821.1.
+[^38]: GebT, sGS 821.5; siehe im übrigen Spezialgesetzgebung.
+[^39]: BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1; EG zum BG über Schuldbetreibung und Konkurs, sGS 971.1,
+[^40]: Schweizerisches Strafgesetzbuch vom 21. Dezember 1937, SR 311.0.
+[^41]: Art. 335 ff. der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008, SR 272.
+[^42]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^43]: Überholt durch Art. 106 lit. a StVG, sGS 140.1.
+[^44]: Überholt durch II. NG zum VG, nGS 35–35 (sGS 161.1).
+[^45]: Überholt durch Art. 139 lit. a VSG, sGS 213.1
+[^46]: Überholt durch Art. 20 lit. a des EG zur Bundesgesetzgebung über die Alters-, Hinterlassenen- und Invalidenversicherung, sGS 350.1.
+[^47]: Überholt durch Art. 18 lit. a des GRB über die Arbeitslosenhilfe vom 13. Januar 1994, nGS 29–16 (sGS 361.12; aufgehoben).
+[^48]: Überholt durch Art. 42 KZG vom 20. Juni 1975, nGS 28–65 (sGS 371.1.; aufgehoben).
+[^49]: Aufgehoben durch G über die Verhütung und Bekämpfung des Alkoholmissbrauchs vom 18. Juni 1968, sGS 385.1 (aufgehoben).
+[^50]: Überholt durch Abschnitt I des III. NG zum FüG, nGS 14–83 (sGS 381.1).
+[^51]: Überholt durch Art. 11 EG zum BG über das bäuerliche Bodenrecht, sGS 613.1.
+[^52]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^53]: Überholt durch Art. 120 lit. a StrG, sGS 732.1.
+[^54]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^55]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^56]: Überholt durch Art. 63 MelG, sGS 633.1.
+[^57]: Überholt durch Art. 31 DG, sGS 161.3.
+[^58]: Überholt durch Art. 46 AnwG, sGS 963.70.
+[^59]: Überholt durch Art. 346 StP, nGS 35–34 (sGS 962.1; aufgehoben).
+[^60]: Siehe Übersicht zu Ziff. 2 und 3 des Vollzugsbeschlusses, nGS 3, 521.
+[^61]: sGS 735.1.
+[^62]: nGS 11–105 (sGS 831.1; aufgehoben, siehe nunmehr Art. 5 ff. RIG, sGS 125.1).
+[^63]: nGS 42–55.
+[^64]: nGS 42–99.
