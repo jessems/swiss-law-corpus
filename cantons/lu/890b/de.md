@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "890b"
 title: "Geschäftsreglement der tripartiten Kommission"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/57962/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/184857/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10966"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 890b
 Geschäftsreglement
 der tripartiten Kommission
-vom 5. November 2002 (Stand 1. Januar 2008)
+vom 5. November 2002 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 6 Absatz 4 des Gesetzes über die Arbeitslosenversicherung und den
@@ -24,9 +24,9 @@ beschliesst:
 
 Vorschlagsrecht
 Die Vertreterinnen und Vertreter der Arbeitsmarktbehörde und der Arbeitslosenkasse
-des Kantons Luzern werden auf Vorschlag der Dienststelle Wirtschaft und Arbeit 2, die
-übrigen Mitglieder auf Vorschlag der Arbeitgeber- und der Arbeitnehmerorganisationen
-gewählt.
+des Kantons Luzern werden auf Vorschlag des Geschäftsfeldes Wirtschaft und Arbeit des
+Sozialversicherungszentrums, die übrigen Mitglieder auf Vorschlag der Arbeitgeber- und
+der Arbeitnehmerorganisationen gewählt. *
 1
 
 § 2
@@ -41,16 +41,18 @@ c.
 unterstützt sie mit Vorschlägen.
 1
 
+§ 3
+
+Analyse der Wirtschafts- und Beschäftigungslage
+Die tripartite Kommission analysiert die Wirtschafts- und Beschäftigungslage im
+Kanton Luzern. Sind zur Bekämpfung der Arbeitslosigkeit weitere Massnahmen erforderlich, kann sie den zuständigen kantonalen Behörden oder Amtsstellen Vorschläge unterbreiten.
 1
-2
+
+1
 
 *
 
 SRL Nr. 890
-Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und
-der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April
-2004 (G 2004 76), wurde in den §§ 1, 4, 6, 10 und 14 die Bezeichnung «kantonales Arbeitsamt»
-durch «Dienststelle Wirtschaft und Arbeit» ersetzt.
 Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 
 G 2002 512
@@ -59,25 +61,18 @@ G 2002 512
 
 Nr. 890b
 
-§ 3
-
-Analyse der Wirtschafts- und Beschäftigungslage
-Die tripartite Kommission analysiert die Wirtschafts- und Beschäftigungslage im
-Kanton Luzern. Sind zur Bekämpfung der Arbeitslosigkeit weitere Massnahmen erforderlich, kann sie den zuständigen kantonalen Behörden oder Amtsstellen Vorschläge unterbreiten.
-1
-
 § 4
 
 Information der tripartiten Kommission
-Die Dienststelle Wirtschaft und Arbeit sorgt dafür, dass die tripartite Kommission die
+Das Geschäftsfeld Wirtschaft und Arbeit sorgt dafür, dass die tripartite Kommission die
 für ihre Tätigkeit benötigten Informationen erhält. Die tripartite Kommission kann die
-Leiterinnen und Leiter der regionalen Arbeitsvermittlungszentren direkt anhören.
+Leiterinnen und Leiter der regionalen Arbeitsvermittlungszentren direkt anhören. *
 1
 
 § 5
 
 Zustimmung nach Artikel 16 Absatz 2i AVIG
-Die tripartite Kommission erteilt ihre Zustimmung nach Artikel 16 Absatz 2i des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG) vom 25. Juni 19823 (Zumutbarkeitserklärung für eine Arbeit, deren Entlöhnung geringer ist als 70 % des versicherten Verdienstes) auf Antrag des örtlich zuständigen regionalen Arbeitsvermittlungszentrums in der Form eines Beschlusses.
+Die tripartite Kommission erteilt ihre Zustimmung nach Artikel 16 Absatz 2i des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG) vom 25. Juni 19822 (Zumutbarkeitserklärung für eine Arbeit, deren Entlöhnung geringer ist als 70 % des versicherten Verdienstes) auf Antrag des örtlich zuständigen regionalen Arbeitsvermittlungszentrums in der Form eines Beschlusses.
 1
 
 2
@@ -87,8 +82,9 @@ Das regionale Arbeitsvermittlungszentrum reicht die Anträge beim Sekretariat de
 § 6
 
 Prüfung von Programmen
-Die tripartite Kommission überprüft zuhanden der Dienststelle Wirtschaft und Arbeit
-die Gesuche um Beiträge an Programme für die vorübergehende Beschäftigung von Versicherten hinsichtlich ihrer Konkurrenzierung der privaten Wirtschaft.
+Die tripartite Kommission überprüft zuhanden des Geschäftsfeldes Wirtschaft und
+Arbeit die Gesuche um Beiträge an Programme für die vorübergehende Beschäftigung
+von Versicherten hinsichtlich ihrer Konkurrenzierung der privaten Wirtschaft. *
 1
 
 § 7
@@ -110,14 +106,6 @@ Beschlüsse gefasst werden.
 
 Keiner vorgängigen Ankündigung bedürfen das Stellen von Anträgen sowie Verhandlungen ohne Beschlussfassung.
 
-3
-
-SR 837.0
-
-Nr. 890b
-
-3
-
 § 8
 
 Beschlussfassung
@@ -126,19 +114,27 @@ Ihre Beschlüsse fällt die tripartite Kommission mit einfachem Mehr der Anwesen
 Bei Stimmengleichheit hat der Präsident oder die Präsidentin den Stichentscheid.
 1
 
+2
+
+SR 837.0
+
+Nr. 890b
+
+3
+
 § 9
 
 Ausstandsgründe
 Für die Mitglieder der tripartiten Kommission gelten sinngemäss die Ausstandsgründe
-gemäss § 14 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 4.
+gemäss § 14 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 3.
 1
 
 § 10
 
 Sekretariat
-Die Dienststelle Wirtschaft und Arbeit besorgt das Sekretariat. Sie führt insbesondere
+Das Geschäftsfeld Wirtschaft und Arbeit besorgt das Sekretariat. Es führt insbesondere
 das Sitzungsprotokoll und die Geschäftskontrolle, erledigt die Korrespondenz und das
-Rechnungswesen und archiviert die Akten.
+Rechnungswesen und archiviert die Akten. *
 1
 
 § 11
@@ -151,7 +147,7 @@ Sachverständige beiziehen und anhören.
 § 12
 
 Berichterstattung
-Die tripartite Kommission erstattet der Ausgleichsstelle der eidgenössischen Arbeitslosenversicherung und dem Gesundheits- und Sozialdepartement 5 einmal jährlich Bericht
+Die tripartite Kommission erstattet der Ausgleichsstelle der eidgenössischen Arbeitslosenversicherung und dem Gesundheits- und Sozialdepartement4 einmal jährlich Bericht
 über ihre Tätigkeit.
 1
 
@@ -173,8 +169,15 @@ Die Vertreterinnen und Vertreter der Arbeitnehmer- und der Arbeitgeberschaft erh
 vom Kanton Sitzungsgelder und die Reiseentschädigungen nach den Ansätzen der Ausgleichsstelle der eidgenössischen Arbeitslosenversicherung.
 1
 
+2
+
+Das Geschäftsfeld Wirtschaft und Arbeit führt eine spezielle Rubrik, über die es die
+Sitzungsgelder und die Reiseentschädigungen der Vertreterinnen und Vertreter der
+Arbeitgeber- und der Arbeitnehmerschaft budgetieren und mit dem Bund abrechnen
+kann. *
+
+3
 4
-5
 
 SRL Nr. 40
 Gemäss Änderung vom 5. Juni 2007 der Verordnung über die Aufgaben der Departemente und der
@@ -186,15 +189,11 @@ Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft s
 
 Nr. 890b
 
-2
-
-Die Dienstelle Wirtschaft und Arbeit führt eine spezielle Rubrik, über die sie die Sitzungsgelder und die Reiseentschädigungen der Vertreterinnen und Vertreter der Arbeitgeber- und der Arbeitnehmerschaft budgetieren und mit dem Bund abrechnen kann.
-
 § 15
 
 Aufhebung eines Erlasses
 
-Das Geschäftsreglement der tripartiten Kommission vom 2. Juli 1996 6 wird aufgehoben.
+Das Geschäftsreglement der tripartiten Kommission vom 2. Juli 1996 5 wird aufgehoben.
 1
 
 § 16
@@ -204,7 +203,7 @@ Das Reglement tritt am 1. Dezember 2002 in Kraft. Es ist zu veröffentlichen und
 Ausgleichsstelle der eidgenössischen Arbeitslosenversicherung zur Kenntnisnahme zuzustellen.
 1
 
-6
+5
 
 G 1996 164 (SRL Nr. 890b)
 
@@ -215,18 +214,43 @@ Nr. 890b
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 1 Abs. 1
+§ 4 Abs. 1
+§ 6 Abs. 1
+§ 10 Abs. 1
+§ 14 Abs. 2
 
 Beschlussdatum
 05.11.2002
+20.11.2018
+20.11.2018
+20.11.2018
+20.11.2018
+20.11.2018
 
 Inkrafttreten
 01.12.2002
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2002 512
+G 2018-092
+G 2018-092
+G 2018-092
+G 2018-092
+G 2018-092
 
 6
 
@@ -235,15 +259,40 @@ Nr. 890b
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 05.11.2002
+20.11.2018
+20.11.2018
+20.11.2018
+20.11.2018
+20.11.2018
 
 Inkrafttreten
 01.12.2002
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
+§ 1 Abs. 1
+§ 4 Abs. 1
+§ 6 Abs. 1
+§ 10 Abs. 1
+§ 14 Abs. 2
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2002 512
+G 2018-092
+G 2018-092
+G 2018-092
+G 2018-092
+G 2018-092
