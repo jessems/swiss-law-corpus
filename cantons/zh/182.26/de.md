@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.26"
 title: "Reglement der römisch-katholischen Körperschaft des Kantons Zürich über Baukostenbeiträge an die römisch-katholischen Kirchgemeinden des Kantons Zürich"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/131384/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/131387/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23372"
 format: "pdf"
 ---
@@ -26,11 +26,10 @@ beschliesst:
 1. Abschnitt: Allgemeine Bestimmungen
 § 1. Gestützt auf Art. 40 der Kirchenordnung2 erlässt die Synode Grundlage
 nachstehendes Reglement über Baukostenbeiträge an die römischkatholischen Kirchgemeinden des Kantons Zürich.
-§ 2. 1 Dieses Reglement regelt das Verfahren zur Ausrichtung Gegenstand
-von Baukostenbeiträgen und von Beiträgen an den Erwerb von
-Gebäuden und Grundstücken aus der Zentralkasse.
-2 Treten Kirchenstiftungen oder Kirchenbauvereine als Bauherrschaft auf, hat dieses Reglement ebenfalls Gültigkeit, sofern die
-Benützung der Gebäude durch Kirchgemeindeversammlungsbeschluss
+§ 2. 1 Dieses Reglement regelt das Verfahren zur Ausrichtung von Gegenstand
+Baukostenbeiträgen und von Beiträgen an den Erwerb von Gebäuden
+und Grundstücken aus der Zentralkasse.
+2 Treten Kirchenstiftungen oder Kirchenbauvereine als Bauherrschaft auf, hat dieses Reglement ebenfalls Gültigkeit, sofern die Benützung der Gebäude durch Kirchgemeindeversammlungsbeschluss
 vertraglich geregelt ist und die Folgekosten durch die Kirchgemeinde
 übernommen werden.
 § 3. Zweckverbände von Kirchgemeinden mit einheitlichem SteuerSteuerfuss und zentralem Steuerbezug gelten als Kirchgemeinden im zweckverbände
@@ -41,7 +40,7 @@ Sinne dieses Reglementes.
 tionen von Kirchen und Pfarreizentren, Letztere ohne Mobiliar, sofern
 die Kosten ganz oder teilweise durch Steuererträge finanziert werden.
 
-1. 1. 07 - 55
+1. 1. 19 - 103
 
 1
 
@@ -67,15 +66,15 @@ Beitragsgesuch
 
 § 6. 1 Kirchgemeinden, die Baukostenbeiträge beanspruchen wollen, haben vor der Beschlussfassung durch die Kirchgemeindeversammlung ein Beitragsgesuch an die Zentralkommission zu richten.
 2 Das Beitragsgesuch muss enthalten:
-a. Nachweis von Bedürfnis, Zweckmässigkeit und Angemessenheit
-des Bauvorhabens,
+a. Nachweis von Bedürfnis, Zweckmässigkeit und Angemessenheit des
+Bauvorhabens,
 b. Projektbeschrieb und Pläne,
 c. Kostenvoranschlag, gegliedert nach Baukostenplan (BKP),
 d. Finanzierungsplan,
-e. Nachweis der Einhaltung der kantonalen Submissionsverordnung4.
+e. Nachweis der Einhaltung der kantonalen Submissionsverordnung5.
 
 Prüfung durch
-die Zentralkommission
+Zentralkommission7
 
 § 7. 1 Die Zentralkommission prüft das Bauvorhaben und entscheidet grundsätzlich über die Beitragsberechtigung.
 2 Sie kann verspätet eingereichte Gesuche durch Nichteintreten
@@ -84,8 +83,8 @@ erledigen.
 4 Die nicht beitragsberechtigten Kosten werden – soweit bereits bei
 der Gesuchstellung bekannt – ausgeschieden.
 5 Der Entscheid wird der Kirchgemeinde unter Angabe der anrechenbaren Baukosten und des approximativen Baukostenbeitrages
-sowie allfälliger gemäss § 38 des Finanzreglementes für die Ermittlung
-des Normaufwandes nicht anrechenbarer Baukosten mitgeteilt.
+sowie allfälliger gemäss § 100 der Finanzordnung4 für die Ermittlung
+des Normaufwandes nicht anrechenbarer Baukosten mitgeteilt.7
 
 Ablehnung
 des Beitragsgesuches
@@ -102,10 +101,9 @@ Baubeitragsreglement
 § 9. 1 Lehnt die Zentralkommission ein Beitragsgesuch ab, kann Folgen
 die Kirchgemeinde das Bauvorhaben dennoch ausführen, hat es jedoch der Ablehnung
 aus eigenen Mitteln zu finanzieren.
-2 Die Bau- und Kapitalkosten sind in diesem Fall für die Ermittlung
-des Normaufwands der Kirchgemeinde gemäss § 38 des Finanzreglements nicht anrechenbar.
-§ 10. 1 Nachträgliche Änderungen oder Erweiterungen eines Änderungen
-Bauvorhabens sind unverzüglich der Zentralkommission mitzuteilen. und KostenüberschreitunSie werden wie das ursprüngliche Vorhaben behandelt.
+2 Die Bau- und Kapitalkosten sind in diesem Fall für die Ermittlung des Normaufwandes der Kirchgemeinde gemäss § 100 der Finanzordnung4 nicht anrechenbar.7
+§ 10. 1 Nachträgliche Änderungen oder Erweiterungen eines Bau- Änderungen
+vorhabens sind unverzüglich der Zentralkommission mitzuteilen. Sie und Kostenüberschreitunwerden wie das ursprüngliche Vorhaben behandelt.
 gen
 2 Überschreitungen des Kostenvoranschlages um mehr als 10%
 oder um mehr als Fr. 100 000 sind so früh als möglich der Zentralkommission zu melden und zu begründen.
@@ -117,23 +115,22 @@ im Rahmen des Voranschlages festlegt.
 § 12. 1 Nach Vollendung des Baues ist die nach Baukostenplan Bauabrechnung
 CRB (Schweizerische Zentralstelle für Baurationalisierung) erstellte
 Bauabrechnung der Zentralkommission einzureichen.
-2 Die Bauabrechnung muss vor Einreichung von der für die Kirchgemeinde zuständigen Rechnungsprüfungskommission geprüft und
-abgenommen sein. Der Abschied der Rechnungsprüfungskommission
-ist der Bauabrechnung beizulegen.
+2 Die Bauabrechnung muss vor Einreichung von der für die Kirchgemeinde zuständigen Rechnungsprüfungskommission geprüft und abgenommen sein. Der Abschied der Rechnungsprüfungskommission ist
+der Bauabrechnung beizulegen.
 3 Die Zentralkommission prüft die Bauabrechnung und scheidet
 die nicht beitragsberechtigten Kosten aus.
 4 Die Zentralkommission kann weitere Unterlagen verlangen.
 § 13. Gestützt auf die Bauabrechnung setzt die Zentralkommis- Definitiver
 sion den definitiven Baukostenbeitrag fest und teilt ihn der Kirch- Beitrag
 gemeinde mit.
-§ 14. 1 Reicht der von der Synode für Baukostenbeiträge ver- Auszahlung
-anschlagte Betrag nicht aus, kann die Zentralkommission die Auszahlung des Beitrages ohne Zinsfolgen verschieben. Es werden zuerst
-Beiträge an Kirchgemeinden ausgerichtet, die Finanzausgleichsbeiträge
-beziehen.
+§ 14. 1 Reicht der von der Synode für Baukostenbeiträge veran- Auszahlung
+schlagte Betrag nicht aus, kann die Zentralkommission die Auszahlung
+des Beitrages ohne Zinsfolgen verschieben. Es werden zuerst Beiträge
+an Kirchgemeinden ausgerichtet, die Finanzausgleichsbeiträge beziehen.
 2 Sofern eine Kirchenstiftung oder ein Kirchenbauverein als Bauherrschaft auftritt, erfolgt die Auszahlung an die Kirchgemeinde zur
 Weiterleitung an die Bauherrschaft.
 
-1. 1. 07 - 55
+1. 1. 19 - 103
 
 3
 
@@ -143,24 +140,23 @@ Baubeitragsreglement
 
 Akontozahlungen
 
-§ 15. Die Zentralkommission kann auf Gesuch hin und nach
-Massgabe der entstandenen Kosten Akontozahlungen ausrichten, die
-in der Regel zwei Drittel des mutmasslichen Beitrages nicht übersteigen sollen.
+§ 15. Die Zentralkommission kann auf Gesuch hin und nach Massgabe der entstandenen Kosten Akontozahlungen ausrichten, die in der
+Regel zwei Drittel des mutmasslichen Beitrages nicht übersteigen sollen.
 
 Nicht beitragsberechtigte
 Kosten
 
 § 16. Für die Berechnung des Beitrages fallen ausser Betracht:
 a. Erwerb von Land, soweit es nicht für beitragsberechtigte Bauten
-benützt wird;
-b. Räumlichkeiten, die nicht für Zwecke der betreffenden Kirchgemeinde bestimmt sind und anteilmässig Land-, Erschliessungsund Installationskosten;
+benützt wird,
+b. Räumlichkeiten, die nicht für Zwecke der betreffenden Kirchgemeinde bestimmt sind und anteilmässig Land-, Erschliessungsund Installationskosten,
 c. Räumlichkeiten, Einrichtungen und Ausstattungen, die keinem
 dringlichen Bedürfnis entsprechen, sowie künstlerische Ausschmückungen, Bepflanzungen und Aussenanlagen, die über das
-übliche Mass hinausgehen;
-d. Land- und Bauzinsen;
+übliche Mass hinausgehen,
+d. Land- und Bauzinsen,
 e. Sitzungsgelder und Reisespesen, Ausgaben für Grundsteinlegung,
 Aufrichte und Einweihung, Anwalts- und Prozesskosten, Inserate
-und Abstimmungsweisungen;
+und Abstimmungsweisungen,
 f. Nicht im Verhältnis zum Kirchenbau stehende Orgelbauten und
 Glockengeläute.
 
@@ -234,7 +230,7 @@ Abtausch von Gebäuden und Grundstücken wie Baukostenbeiträge Bestimmungen
 zu behandeln. Die entsprechenden Bestimmungen sind sinngemäss
 anzuwenden.
 
-1. 1. 07 - 55
+1. 1. 19 - 103
 
 5
 
@@ -251,15 +247,18 @@ Körperschaft des Kantons Zürich vom 25. September 19863 aufgehoben.
 
 Inkrafttreten
 
-§ 26. Die Zentralkommission bestimmt den Zeitpunkt des Inkrafttretens5.
+§ 26. Die Zentralkommission bestimmt den Zeitpunkt des Inkrafttretens6.
 
 1
 
 OS 61, 517.
 LS 182.12.
 3 LS 182.21.
-4 LS 720.11.
-5 In Kraft seit 1. Januar 2007.
+4 LS 182.25.
+5 LS 720.11.
+6 In Kraft seit 1. Januar 2007.
+7 Fassung gemäss B vom 12. April 2018 (OS 73, 429; ABl 2018-06-08). In Kraft
+seit 1. Januar 2019.
 2
 
 6
