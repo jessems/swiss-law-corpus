@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "75"
 title: "Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/59854/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/59855/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11322"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Besoldungsverordnung
 für die Lehrpersonen und die Fachpersonen der
 schulischen Dienste
 (BVOL)
-vom 17. Juni 2005 (Stand 1. August 2018)
+vom 17. Juni 2005 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1, 31 Absatz 2, 32, 35, 38 und 81 Absatz 1 des Personalgesetzes vom
@@ -72,8 +72,7 @@ f.
 § 20: über die Vergütung für Verbesserungsvorschläge,
 g.
 §§ 22–30: über den Spesenersatz,
-h.
-§ 32: über die Abfindung,
+h. * §§ 32 und 32a: über die Abfindung und deren Rückforderung,
 i.
 § 33: über das Dienstaltersgeschenk,
 j.
@@ -413,6 +412,7 @@ Erlass
 Ingress
 Ingress
 §2
+§ 2 Abs. 1, h.
 §3
 §4
 § 5 Abs. 3
@@ -452,6 +452,7 @@ Beschlussdatum
 22.11.2011
 05.06.2018
 31.03.2015
+20.11.2018
 22.11.2011
 22.11.2011
 10.06.2008
@@ -491,6 +492,7 @@ Inkrafttreten
 01.01.2012
 01.08.2018
 01.07.2015
+01.01.2019
 01.01.2012
 01.01.2012
 01.08.2008
@@ -527,6 +529,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -569,6 +572,7 @@ G 2005 153
 G 2011 329
 G 2018-036
 G 2015 118
+G 2018-073
 G 2011 329
 G 2011 329
 G 2008 229
@@ -646,6 +650,7 @@ Beschlussdatum
 05.06.2018
 05.06.2018
 05.06.2018
+20.11.2018
 
 Inkrafttreten
 01.08.2006
@@ -685,6 +690,7 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2018
+01.01.2019
 
 Element
 Erlass
@@ -724,6 +730,7 @@ Anhang 2
 Ingress
 Titel 2a
 § 11a
+§ 2 Abs. 1, h.
 
 Änderung
 Erstfassung
@@ -763,6 +770,7 @@ Inhalt geändert
 geändert
 eingefügt
 eingefügt
+geändert
 
 Fundstelle G
 G 2005 153
@@ -802,6 +810,7 @@ G 2017-096
 G 2018-036
 G 2018-036
 G 2018-036
+G 2018-073
 
 Nr. 75-A1
 
