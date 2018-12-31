@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "370.100"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2016-02-01"
-source: "https://www.lexfind.ch/tolv/51073/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/51080/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9657"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 370.100
 
 Gesetz über die Verwaltungsrechtspflege (VRG)
-Vom 31. August 2006 (Stand 1. Februar 2016)
+Vom 31. August 2006 (Stand 1. Januar 2019)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 der Kantonsverfassung2),
@@ -99,7 +99,7 @@ Ausstandsgründe
 Personen, die einen Entscheid zu treffen, vorzubereiten oder zu redigieren haben,
 treten von Amtes wegen oder auf Gesuch in den Ausstand in Verfahren, in denen:
 a)
-sie selbst, ihre Ehegatten, Partner in eingetragener Partnerschaft oder fakti scher Lebensgemeinschaft, Verlobten, Verwandten und Verschwägerten bis
+sie selbst, ihre Ehegatten, Partner in eingetragener Partnerschaft oder faktischer Lebensgemeinschaft, Verlobten, Verwandten und Verschwägerten bis
 zum dritten Grad, ihre Adoptiv-, Pflege- oder Stiefeltern sowie ihre Adoptiv-,
 Pflege- oder Stiefkinder am Verfahren beteiligt sind oder sonst am Ausgang
 des Verfahrens ein unmittelbares Interesse haben;
@@ -289,10 +289,7 @@ Verfahrensdisziplin
 1
 Die am Verfahren Beteiligten und ihre Vertreterinnen und Vertreter haben sich gegenüber den Behörden und unter sich anständig zu verhalten und jede mutwillige
 Streitsucht und Trölerei zu vermeiden.
-2
-Mutwillige Einleitung oder Führung eines Verfahrens sowie grobe Verletzung des
-Anstandes gegenüber Behörden und Mitbeteiligten ahndet die in der Sache selbst
-entscheidende Behörde mit Verweis oder Ordnungsbusse bis 1000 Franken.
+
 1)
 
 6
@@ -300,6 +297,12 @@ entscheidende Behörde mit Verweis oder Ordnungsbusse bis 1000 Franken.
 SR 935.61
 
 370.100
+2
+
+Mutwillige Einleitung oder Führung eines Verfahrens sowie grobe Verletzung des
+Anstandes gegenüber Behörden und Mitbeteiligten ahndet die in der Sache selbst
+entscheidende Behörde mit Verweis oder Ordnungsbusse bis 1000 Franken.
+
 2.4. ERLEDIGUNG
 Art. 19
 Vergleich
@@ -344,16 +347,17 @@ eine zustellungsbevollmächtigte Person im Inland zu bezeichnen.
 Ein Entscheid kann durch amtliche Publikation eröffnet werden, wenn:
 a)
 er nicht zugestellt werden kann;
-b)
-er sich an einen unbestimmten Personenkreis richtet;
-c)
-eine Partei der Aufforderung gemäss Absatz 2 oder 3 nicht nachkommt;
-d)
-dies gesetzlich vorgesehen ist.
-
 7
 
 370.100
+b)
+c)
+d)
+
+er sich an einen unbestimmten Personenkreis richtet;
+eine Partei der Aufforderung gemäss Absatz 2 oder 3 nicht nachkommt;
+dies gesetzlich vorgesehen ist.
+
 Art. 24
 Wiedererwägung
 1
@@ -393,16 +397,17 @@ Entscheid hat.
 Wird ein Entscheid beantragt und erachtet die Behörde die Voraussetzungen dafür
 als nicht gegeben, erlässt sie einen Nichteintretensentscheid. Dieser ist gleich wie
 eine Verfügung anfechtbar.
+
+8
+
+370.100
 Art. 27
 Einsprache
 1
 Die Einsprache verpflichtet die Verwaltungsbehörde, ihren angefochtenen Entscheid umfassend zu überprüfen und über die Sache nochmals zu entscheiden.
 2
-Die Einsprache ist dort zulässig, wo sie durch Bundes- oder kantonales Recht vor gesehen ist.
+Die Einsprache ist dort zulässig, wo sie durch Bundes- oder kantonales Recht vorgesehen ist.
 
-8
-
-370.100
 3.2. VERWALTUNGSBESCHWERDE
 3.2.1. Voraussetzungen
 Art. 28
@@ -435,6 +440,10 @@ Legitimation
 Zur Beschwerde ist legitimiert, wer durch den angefochtenen Entscheid berührt ist
 und ein schutzwürdiges Interesse an seiner Aufhebung oder Änderung hat oder wer
 durch besondere Vorschrift dazu ermächtigt ist.
+
+9
+
+370.100
 Art. 31
 Beschwerdegründe
 1
@@ -445,10 +454,6 @@ b)
 Mängel des angefochtenen Entscheids, insbesondere unrichtige Rechtsanwendung und Tatsachenfeststellung sowie unzulässiger Gebrauch des Ermessens.
 2
 Neue Tatsachenbehauptungen und Beweisanträge sind zulässig.
-
-9
-
-370.100
 Art. 32
 Frist
 1
@@ -486,6 +491,10 @@ Bei der Instruktion der Beschwerde dürfen Behörden und Angestellte, die am Zus
 2
 Beschwerden an die Regierung werden von einem Departement instruiert. Dieses
 trifft von Amtes wegen oder auf Antrag die notwendigen vorsorglichen und verfahrensleitenden Entscheide.
+
+10
+
+370.100
 Art. 36
 Schriftenwechsel
 1
@@ -495,10 +504,6 @@ Ansetzung einer angemessenen Frist zur schriftlichen Beantwortung zugestellt.
 Auf einen Schriftenwechsel kann verzichtet werden, wenn die Beschwerde offensichtlich unzulässig oder unbegründet ist.
 3
 Bei Bedarf kann ein weiterer Schriftenwechsel angeordnet werden.
-
-10
-
-370.100
 Art. 37
 Beschwerdeentscheid
 1
@@ -532,16 +537,17 @@ b)
 vom 15. Juli bis und mit dem 15. August;
 c)
 vom 18. Dezember bis und mit dem 2. Januar.
+
+11
+
+370.100
 2
+
 Davon ausgenommen sind Verfahren:
 a)
 die durch besondere Verfügung der Instruktionsrichterin oder des Instruktionsrichters für dringlich erklärt werden;
 b)
 für die eine abweichende gesetzliche Regelung besteht.
-
-11
-
-370.100
 Art. 40
 Beiladung
 1
@@ -584,19 +590,24 @@ vorgeschrieben ist;
 b)
 ein Rechtsmittel offensichtlich unzulässig oder offensichtlich begründet oder
 unbegründet ist.
+
+12
+
+370.100
+4
+
+Fälle, die gemäss Absatz 3 in einzelrichterlicher Kompetenz zu entscheiden sind,
+können in Dreierbesetzung entschieden werden, wenn die zuständige Einzelrichterin
+oder der zuständige Einzelrichter dies anordnet. *
 Art. 44
 Urteilsfindung
 1
 Das Verwaltungsgericht fällt sein Urteil in der Regel ohne Gerichtsverhandlung
 aufgrund der Akten.
-
-12
-
-370.100
 Art. 45
 Gerichtsverhandlung
 1
-Die oder der Vorsitzende kann von Amtes wegen oder auf Antrag eine Gerichtsver handlung anordnen, an welcher die Parteien und Vorgeladenen teilnehmen.
+Die oder der Vorsitzende kann von Amtes wegen oder auf Antrag eine Gerichtsverhandlung anordnen, an welcher die Parteien und Vorgeladenen teilnehmen.
 2
 Die Vorladung zur Gerichtsverhandlung ist mit dem Hinweis zu verbinden, dass bei
 Nichterscheinen Verzicht auf die mündliche Darlegung des eigenen Standpunktes
@@ -615,7 +626,7 @@ Beteiligten Fragen stellen.
 Art. 47
 Vorfragen und Teilurteil
 1
-Das Verwaltungsgericht ist auch zu der für die Beurteilung der Hauptsache uner lässlichen Beantwortung von Vorfragen zuständig.
+Das Verwaltungsgericht ist auch zu der für die Beurteilung der Hauptsache unerlässlichen Beantwortung von Vorfragen zuständig.
 2
 Es kann das Verfahren aussetzen, bis die Vorfrage durch die ordentlicherweise zuständige Instanz entschieden ist.
 3
@@ -630,13 +641,15 @@ Frist eine Begründung, erwächst das Urteil in Rechtskraft.
 2
 Die Parteien sind auf die Möglichkeit der Urteilsbegründung und die Rechtsfolgen
 aufmerksam zu machen.
-3
-Verlangt eine Partei eine Begründung, wird der Entscheid schriftlich begründet und
-den Parteien in vollständiger Ausfertigung mitgeteilt. Die Rechtsmittelfristen beginnen mit dieser Zustellung zu laufen.
 
 13
 
 370.100
+3
+
+Verlangt eine Partei eine Begründung, wird der Entscheid schriftlich begründet und
+den Parteien in vollständiger Ausfertigung mitgeteilt. Die Rechtsmittelfristen beginnen mit dieser Zustellung zu laufen.
+
 4.2. VERWALTUNGSGERICHTLICHE BESCHWERDE
 4.2.1. Voraussetzungen
 Art. 49
@@ -647,11 +660,12 @@ a)
 Entscheide von Gemeinden, von anderen Körperschaften und von selbstständigen Anstalten des kantonalen Rechts, soweit diese nicht bei einer anderen
 Instanz angefochten werden können oder nach kantonalem oder eidgenössischem Recht endgültig sind;
 b)
-Entscheide von Dienststellen der kantonalen Verwaltung und von unselbstständigen Anstalten des kantonalen Rechts, soweit das kantonale Recht den
-direkten Weiterzug vorsieht;
+Entscheide von Dienststellen der kantonalen Verwaltung und von unselbstständigen Anstalten des kantonalen Rechts, soweit das kantonale Recht
+den direkten Weiterzug vorsieht;
 c)
 Entscheide der kantonalen Departemente, soweit diese nicht nach kantonalem
-oder eidgenössischem Recht endgültig sind oder bei einer anderen Instanz angefochten werden können;
+oder eidgenössischem Recht endgültig sind oder bei einer anderen Instanz
+angefochten werden können;
 d)
 Entscheide der Regierung über öffentlichrechtliche Streitigkeiten, soweit diese
 nicht nach kantonalem oder eidgenössischem Recht endgültig sind;
@@ -676,15 +690,17 @@ Einspracheentscheide, Verfügungen und Entscheide im Bereich der Familienzulagen
 3
 Als Entscheide gelten auch Rechtsverweigerung und Rechtsverzögerung sowie
 Realakte, die in Rechte und Pflichten von Personen eingreifen.
+
+14
+
+370.100
 4
+
 Verfahrensleitende Anordnungen und vorsorgliche Massnahmen sowie andere Zwischenentscheide sind nur anfechtbar, wenn sie:
 a)
 für die betroffene Partei einen Nachteil zur Folge haben, der sich später voraussichtlich nicht mehr beheben lässt, oder
 b)
 ausdrücklich als selbstständig anfechtbar erlassen werden, wenn sich das Verfahren dadurch möglicherweise vereinfachen lässt.
-14
-
-370.100
 Art. 50
 Legitimation
 1
@@ -727,14 +743,14 @@ Schriftenwechsel
 1
 Die Beschwerde wird der Gegenpartei und allfälligen weiteren Betroffenen unter
 Ansetzung einer angemessenen Frist zur schriftlichen Beantwortung zugestellt.
-2
-Auf einen Schriftenwechsel kann verzichtet werden, wenn die Beschwerde offensichtlich unzulässig oder unbegründet ist.
-3
-Bei Bedarf kann ein weiterer Schriftenwechsel angeordnet werden.
-
 15
 
 370.100
+2
+
+Auf einen Schriftenwechsel kann verzichtet werden, wenn die Beschwerde offensichtlich unzulässig oder unbegründet ist.
+3
+Bei Bedarf kann ein weiterer Schriftenwechsel angeordnet werden.
 Art. 55
 Abänderung durch Vorinstanz
 1
@@ -776,18 +792,17 @@ ein Departement, ist die Verfassungsbeschwerde gegen den Erlass erst nach Mittei
 3
 Die Verfassungsbeschwerde ist ausgeschlossen, soweit ein anderes kantonales
 Rechtsmittel gegeben ist.
+
+16
+
+370.100
 Art. 58
 Legitimation
 1
 Zu Beschwerden gegen rechtsetzende Erlasse ist legitimiert, wer durch die Anwendung der angefochtenen Vorschrift in absehbarer Zeit in seinen schutzwürdigen Interessen berührt werden könnte.
 2
-Zu Beschwerden gegen Eingriffe in das Stimmrecht sowie Wahlen und Abstimmungen ist legitimiert, wer im betreffenden Wahl- oder Abstimmungskreis stimmbe rechtigt ist.
-
-16
-
-370.100
+Zu Beschwerden gegen Eingriffe in das Stimmrecht sowie Wahlen und Abstimmungen ist legitimiert, wer im betreffenden Wahl- oder Abstimmungskreis stimmberechtigt ist.
 3
-
 Zu Beschwerden wegen Verletzung ihrer Autonomie ist nur die jeweilige Körperschaft legitimiert.
 4
 Im Übrigen ist zur Beschwerde legitimiert, wer durch den angefochtenen Erlass
@@ -807,7 +822,7 @@ Frist
 Die Beschwerde ist schriftlich innert 30 Tagen seit Mitteilung des angefochtenen
 Entscheids oder seit der amtlichen Veröffentlichung beim Verwaltungsgericht einzureichen.
 2
-Bei Beschwerden gegen Eingriffe in das Stimmrecht sowie Wahlen und Abstim mungen beträgt die Frist zehn Tage seit der:
+Bei Beschwerden gegen Eingriffe in das Stimmrecht sowie Wahlen und Abstimmungen beträgt die Frist zehn Tage seit der:
 a)
 Mitteilung des Beschwerdeentscheids oder
 b)
@@ -826,15 +841,16 @@ Es ordnet gleichzeitig die angemessene Veröffentlichung dieses Entscheids an.
 3
 Soweit die Verfassungsverletzung nicht anders behoben werden kann, erlässt das
 Verwaltungsgericht die erforderlichen Anordnungen.
+
+17
+
+370.100
 Art. 62
 Subsidiäres Recht
 1
 Soweit dieser Abschnitt keine Vorschriften enthält, sind die Bestimmungen über
 das Beschwerdeverfahren vor Verwaltungsgericht anwendbar.
 
-17
-
-370.100
 4.4. VERWALTUNGSGERICHTLICHE KLAGE
 Art. 63
 Zulässigkeit
@@ -848,8 +864,7 @@ c) * Entschädigungsansprüche aus dem Staatshaftungsgesetz;
 d) * Entschädigungsansprüche aus rechtmässigen Handlungen öffentlichrechtlicher
 Körperschaften und Anstalten, soweit dafür eine Rechtsgrundlage besteht und
 keine andere Behörde bestimmt ist;
-e) * vermögensrechtliche Ansprüche aus öffentlichem Dienstverhältnis, soweit
-keine andere Behörde bestimmt ist;
+e) * vermögensrechtliche Ansprüche aus öffentlichem Dienstverhältnis, soweit keine andere Behörde bestimmt ist;
 f) * staats- und verwaltungsrechtliche Streitigkeiten, die dem Verwaltungsgericht
 gemäss besonderer Vorschrift zur Beurteilung zugewiesen sind;
 g) * Streitigkeiten, an denen die anerkannten Landeskirchen oder ihre Kirchgemeinden beteiligt sind, soweit sie von den Landeskirchen dem Verwaltungsgericht zugewiesen sind oder vom Staat erlassenes Recht angerufen wird.
@@ -959,7 +974,7 @@ Kosten auferlegt werden, soweit das Verfahren nicht aufgrund besonderer Vorschri
 2
 Haben mehrere Beteiligte ein Verfahren gemeinsam verlangt oder veranlasst, haften sie für die Kosten solidarisch, soweit die Behörde nichts anderes entscheidet.
 3
-Die Kostenregelung wird von der in der Hauptsache zuständigen Behörde getrof fen.
+Die Kostenregelung wird von der in der Hauptsache zuständigen Behörde getroffen.
 Art. 73
 Kostenpflicht im Rechtsmittel- und Klageverfahren
 1
@@ -1018,7 +1033,7 @@ Die Bewilligung befreit von allen behördlichen Kosten und Gebühren. Die Bestim
 3
 Wo es die Verhältnisse rechtfertigen, bestellt die Behörde auf ihre Kosten eine Anwältin oder einen Anwalt. Die Entschädigung richtet sich nach der Anwaltsgesetzgebung. *
 4
-Entfallen die Voraussetzungen im Laufe des Verfahrens, kann die Behörde die Be willigung entziehen. *
+Entfallen die Voraussetzungen im Laufe des Verfahrens, kann die Behörde die Bewilligung entziehen. *
 
 1)
 2)
@@ -1088,7 +1103,8 @@ Zwangsmittel und Zwangsandrohung
 1
 Entscheide werden vollstreckt durch:
 a)
-Schuldbetreibung nach dem Bundesgesetz über Schuldbetreibung und Konkurs1), wenn sie auf Geldzahlung oder Sicherheitsleistung lauten;
+Schuldbetreibung nach dem Bundesgesetz über Schuldbetreibung und
+Konkurs1), wenn sie auf Geldzahlung oder Sicherheitsleistung lauten;
 b)
 Ersatzvornahme auf Kosten der Verpflichteten, wobei die Kosten durch besonderen Entscheid festzusetzen sind;
 c)
@@ -1146,7 +1162,7 @@ durch Verordnung an dieses Gesetz anpassen.
 Art. 84
 Beschränkte Weitergeltung des bisherigen Rechts
 1
-Soweit die Bestimmungen über die Kosten dieses Gesetzes keine Anwendung fin den, gelten folgende Artikel des Gesetzes über das Verfahren in Verwaltungs- und
+Soweit die Bestimmungen über die Kosten dieses Gesetzes keine Anwendung finden, gelten folgende Artikel des Gesetzes über das Verfahren in Verwaltungs- und
 Verfassungssachen vom 3. Oktober 1982 bis zum In-Kraft-Treten entsprechender gesetzlicher Bestimmungen weiter:
 1.
 Art. 36:2)
@@ -1199,10 +1215,10 @@ Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 6).
 3
 Artikel 75 Absatz 4 tritt nur in Kraft, wenn die Teilrevision der Kantonsverfassung
 vom 31. August 2006 angenommen worden ist. Wird sie abgelehnt, erhält die Bestimmung folgenden Wortlaut: Für Verfahren vor Verwaltungsgericht regelt die Regierung die Höhe der Gebühren für Ausfertigungen und Mitteilungen sowie den
-Ersatz der Barauslagen durch Verordnung2).
+Ersatz der Barauslagen durch Verordnung3).
 
 6)
-2)
+3)
 
 Mit RB vom 12. Dezember 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 Die Teilrevision der Kantonsverfassung vom 31. August 2006 ist am 26. November 2006
@@ -1243,6 +1259,7 @@ Beschluss
 13.01.2015
 13.01.2015
 02.02.2016
+31.08.2018
 
 26
 
@@ -1276,6 +1293,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.02.2016
+01.01.2019
 
 Element
 Erlass
@@ -1307,6 +1325,7 @@ Art. 2
 Art. 2 Abs. 1
 Art. 59 Abs. 1, b)
 Art. 85b
+Art. 43 Abs. 4
 
 Änderung
 Erstfassung
@@ -1338,6 +1357,7 @@ Titel geändert
 geändert
 geändert
 eingefügt
+eingefügt
 
 AGS Fundstelle
 2010, 2551
@@ -1356,6 +1376,7 @@ AGS Fundstelle
 2015-005
 2015-005
 2016-001
+2018-023
 
 370.100
 
@@ -1376,6 +1397,7 @@ Art. 43 Abs. 2
 Art. 43 Abs. 2, c)
 Art. 43 Abs. 2, d)
 Art. 43 Abs. 3
+Art. 43 Abs. 4
 Art. 59 Abs. 1, b)
 Art. 63 Abs. 1, c)
 Art. 63 Abs. 1, d)
@@ -1407,6 +1429,7 @@ Beschluss
 16.06.2010
 16.06.2010
 16.06.2010
+31.08.2018
 13.01.2015
 05.12.2006
 05.12.2006
@@ -1438,6 +1461,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2019
 01.01.2016
 01.05.2007
 01.05.2007
@@ -1469,6 +1493,7 @@ geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1499,6 +1524,7 @@ AGS Fundstelle
 2010, 2551
 2010, 2551
 2010, 2551
+2018-023
 2015-005
 2016-001
 
