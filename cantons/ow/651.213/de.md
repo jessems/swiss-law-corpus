@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.213"
 title: "Ausführungsbestimmungen über die Fischfangstatistik"
 lang: "de"
-version: "2015-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/651.213/versions/898/show_as_json"
+version: "2019-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/651.213/versions/1332/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13011"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Fischfangstatistik
 
-vom 19.10.1992 (Stand 01.01.2015)
+vom 19.10.1992 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Obwalden erlässt,
 
@@ -35,7 +35,7 @@ folgende Ausführungsbestimmungen:
 
 <sup>2</sup> Die Depotgebühr wird bar oder per Post- bzw. Bankanweisung zurückerstattet. Wird das Zahlungskonto nicht bekanntgegeben, wird das Porto in Abzug gebracht. Ins Ausland werden keine Rückvergütungen vorgenommen.
 
-<sup>3</sup> Wer die Fangstatistik bis 15. Januar nicht abgibt, geht der Rückvergütung verlustig.
+<sup>3</sup> Wer die Fangstatistik bis 15. Januar des folgenden Jahres nicht abgibt, geht der Rückvergütung verlustig. \*
 
 <sup>4</sup> Die Fangstatistik muss, unabhängig vom Verfall der Rückvergütung des Depots, spätestens beim Lösen des neuen Patentes abgegeben werden.
 
@@ -49,9 +49,9 @@ folgende Ausführungsbestimmungen:
 
 ###### Art. 4 Zeitpunkt der Eintragungen
 
-<sup>1</sup> Bei der Bachfischerei müssen die behändigten Fische sofort nach dem Fang in die Fangstatistik eingetragen werden, das heisst, bevor weitergefischt wird und bevor der Fangort verlassen wird.
+<sup>1</sup> Die behändigten Fische müssen sofort nach dem Fang in die Fangstatistik eingetragen werden, das heisst, bevor weitergefischt wird und bevor der Fangort verlassen wird. \*
 
-<sup>2</sup> Bei der Seefischerei (Felchen, Egli usw.) hat der Eintrag spätestens vor Verlassen des Sees zu erfolgen. Die Fänge können auch mit römischen Zahlen "X" (für 10) und "V" (für 5) angegeben werden.
+<sup>2</sup> … \*
 
 ###### Art. 5 Fischarten
 
@@ -101,6 +101,7 @@ Ursprüngliche Fundstelle: ABl 1992, 1279
 geändert durch
 
 - Nachtrag zu den AB über die Fischerei vom 4. November 2014, in Kraft seit 1. Januar 2015 (OGS 2014, 49)
+- Nachtrag vom 6. November 2018 (OGS 2018, 38), vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) am 21. Dezember 2018 als nicht genehmigungsbedürftig erklärt, in Kraft seit 1. Januar 2019 (OGS 2019, 1)
 
 ABl 1992, 1279
 
@@ -112,12 +113,18 @@ ABl 1992, 1279
 | 04.11.2014 | 01.01.2015 | Art. 7 Abs. 1 | geändert | OGS 2014, 49 |
 | 04.11.2014 | 01.01.2015 | Art. 8 Abs. 1 | geändert | OGS 2014, 49 |
 | 04.11.2014 | 01.01.2015 | Art. 8 Abs. 2 | geändert | OGS 2014, 49 |
+| 06.11.2018 | 01.01.2019 | Art. 2 Abs. 3 | geändert | OGS 2018, 38 |
+| 06.11.2018 | 01.01.2019 | Art. 4 Abs. 1 | geändert | OGS 2018, 38 |
+| 06.11.2018 | 01.01.2019 | Art. 4 Abs. 2 | aufgehoben | OGS 2018, 38 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.10.1992 | 01.01.1993 | Erstfassung | ABl 1992, 1279 |
+| Art. 2 Abs. 3 | 06.11.2018 | 01.01.2019 | geändert | OGS 2018, 38 |
+| Art. 4 Abs. 1 | 06.11.2018 | 01.01.2019 | geändert | OGS 2018, 38 |
+| Art. 4 Abs. 2 | 06.11.2018 | 01.01.2019 | aufgehoben | OGS 2018, 38 |
 | Art. 7 Abs. 1 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 49 |
 | Art. 8 Abs. 1 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 49 |
 | Art. 8 Abs. 2 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 49 |
