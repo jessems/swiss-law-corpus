@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.3"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2018-11-03"
-source: "https://www.lexfind.ch/tolv/102319/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/102323/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19835"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Delegationsverordnung
 (DelV)
-Vom 28. November 2017 (Stand 3. November 2018)
+Vom 28. November 2017 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 6 Abs. 1 des Gesetzes über die Organisation der Staatsverwal­
@@ -706,11 +706,15 @@ Arbeitsmarkt für Frauen» sowie «Angebot IBA 20+» betroffen sind.
 Baudirektion
 1
 Die Baudirektion entscheidet erstinstanzlich über folgende Geschäfte:
-1.
-Öffentliche Auflage der bereinigten Entwürfe von kantonalen Zonen­
-und Sondernutzungsplänen, bzw. in einfachen Fällen Verzicht auf
-Vorprüfung und öffentliche Auflage (§ 38 Abs. 1 und 3 des Planungs­
-und Baugesetzes (PBG) vom 26. November 19987));
+1. * …
+2. * …
+3.
+Erwerb, Tausch und Veräusserung von Grundstücken sowie entspre­
+chende Dienstbarkeitsgeschäfte, die nicht dauernd der Nutzung für öf­
+fentliche Zwecke dienen (Finanzvermögen) bis zum Betrag von Fr.
+500'000.– (§ 35 Abs. 2 Bst. b des Gesetzes über den Finanzhaushalt
+des Kantons und der Gemeinden (Finanzhaushaltgesetz, FHG) vom
+31. August 20067));
 
 1)
 2)
@@ -728,72 +732,13 @@ BGS 751.31
 SR 935.91
 SR 142.20
 SR 142.205
-BGS 721.11
+BGS 611.1
 
 153.3
-2.
-
-3.
-
 4.
 
 5.
 6.
-
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-
-Beschlussfassung über kantonale Erschliessungs­, Baulinien­ und
-Strassenpläne ohne den planerischen Schutz des Grundwassers nach
-der Spezialgesetzgebung, über die Genehmigung von gemeindlichen
-Bauvorschriften, Zonen­ und Bebauungsplänen sowie über den Erlass
-von Gewässerlinien an öffentlichen Gewässern (§ 3 Abs. 1 Bst. b und
-§ 3 Abs. 3 des Planungs­ und Baugesetzes (PBG) vom 26. November
-19981); § 14 des Gesetzes über die Gewässer (GewG) vom 25. No­
-vember 19992)); Diese Delegation entfällt, wenn:
-a) im kantonalen Verfahren eine Einsprache durch Sachentscheid
-zu beurteilen ist, oder
-b) im gemeindlichen Verfahren, wenn die Direktion erwägt, eine
-Genehmigung zu verweigern, sie nur teilweise auszusprechen
-oder mit Auflagen und Bedingungen zu versehen.
-c) Die Delegation entfällt auch im Falle einer Koordination eines
-Genehmigungsbeschlusses mit einem Verwaltungsbeschwerde­
-entscheid gemäss § 42 Abs. 2 des Planungs­ und Baugesetzes
-(PBG) vom 26. November 19983).
-Erwerb, Tausch und Veräusserung von Grundstücken sowie entspre­
-chende Dienstbarkeitsgeschäfte, die nicht dauernd der Nutzung für öf­
-fentliche Zwecke dienen (Finanzvermögen) bis zum Betrag von Fr.
-500'000.– (§ 35 Abs. 2 Bst. b des Gesetzes über den Finanzhaushalt
-des Kantons und der Gemeinden (Finanzhaushaltgesetz, FHG) vom
-31. August 20064));
-Erwerb und Veräusserung von Grundstücken sowie entsprechende
-Dienstbarkeitsgeschäfte, die dauernd der Nutzung für öffentliche
-Zwecke dienen (Verwaltungsvermögen) gestützt auf einen Ausgaben­
-beschluss des Kantonsrats bis zum Betrag von Fr. 500'000.–
-(§ 35 Abs. 3 des Gesetzes über den Finanzhaushalt des Kantons und
-der Gemeinden (Finanzhaushaltgesetz, FHG) vom 31. August 20065));
-Entscheid über die Öffentlichkeit von kantonalen Strassen und Wegen
-(§ 4 Abs. 2 des Gesetzes über Strassen und Wege (GSW) vom 30. Mai
-19966));
-Gewährung von Beiträgen aus Förderprogrammen oder von Einzelbei­
-trägen bis zu einem Betrag von Fr. 200'000.– (§ 5 Abs. 1 des Energie­
-gesetzes vom 1. Juli 20047));
-BGS 721.11
-BGS 731.1
-BGS 721.11
-BGS 611.1
-BGS 611.1
-BGS 751.14
-BGS 740.1
-
-13
-
-153.3
 7.
 8.
 
@@ -801,42 +746,6 @@ BGS 740.1
 10.
 
 11.
-
-Nachführung der Anhänge 1, 2 und 3 mit den Verzeichnissen der Kan­
-tonsstrassen, der Radstrecken und der Wanderwege (§ 43 Abs. 1 des
-Gesetzes über Strassen und Wege (GSW) vom 30. Mai 19961));
-Vollzug des Konkordats über die nicht eidgenössisch konzessionierten
-Seilbahnen und Skilifte vom 12. Mai 1966 2) (§ 2 Abs. 2 des Kantons­
-ratsbeschlusses über den Beitritt zum Konkordat über die nicht eidge­
-nössisch konzessionierten Luftseilbahnen und Skilifte vom 12. Mai
-19663));
-Festlegung der Einzugsgebiete von Abfallanlagen auch für andere Ab­
-fälle (§ 17 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über
-den Umweltschutz (EG USG) vom 29. Januar 19984));
-Öffentlicherklärung von Gewässern und die Nachführung des Ver­
-zeichnisses über die öffentlichen Oberflächengewässer im Anhang 1
-des Gesetzes über die Gewässer (GewG) (§ 7 Abs. 2 und 4 des Geset­
-zes über die Gewässer (GewG) vom 25. November 19995));
-Kreditfreigabe bis 1,5 Millionen Franken (inkl. 8 % MWST), mit Aus­
-nahme der allgemeinen Projektierungen (§ 3 Abs. 3 des Kantonsrats­
-beschlusses über das Strassenbauprogramm 2014–2022 (erstreckt bis
-2026) vom 28. August 20146)).
-
-§ 8
-Sicherheitsdirektion
-1
-Die Sicherheitsdirektion entscheidet erstinstanzlich über folgende Ge­
-schäfte:
-1.
-Angemessene Erhöhung der Spielsumme bei Veranstaltungen für
-gemeinnützige, wohltätige und kulturelle Zwecke (§ 15 Abs. 2 des
-Gesetzes über Lotterien und gewerbsmässige Wetten (Lotteriegesetz)
-vom 6. Juli 19787));
-2.
-Vertretung des Kantons Zug in Zivilverfahren (§§ 18 Abs. 1 und 2 so­
-wie 21 des Gesetzes über die Verantwortlichkeit der Gemeinwesen,
-Behördemitglieder und Beamten (Verantwortlichkeitsgesetz) vom
-1. Februar 19798));
 
 1)
 2)
@@ -846,32 +755,79 @@ Behördemitglieder und Beamten (Verantwortlichkeitsgesetz) vom
 6)
 7)
 8)
+9)
 
-14
+Erwerb und Veräusserung von Grundstücken sowie entsprechende
+Dienstbarkeitsgeschäfte, die dauernd der Nutzung für öffentliche
+Zwecke dienen (Verwaltungsvermögen) gestützt auf einen Ausgaben­
+beschluss des Kantonsrats bis zum Betrag von Fr. 500'000.–
+(§ 35 Abs. 3 des Gesetzes über den Finanzhaushalt des Kantons und
+der Gemeinden (Finanzhaushaltgesetz, FHG) vom 31. August 20061));
+Entscheid über die Öffentlichkeit von kantonalen Strassen und Wegen
+(§ 4 Abs. 2 des Gesetzes über Strassen und Wege (GSW) vom 30. Mai
+19962));
+Gewährung von Beiträgen aus Förderprogrammen oder von Einzelbei­
+trägen bis zu einem Betrag von Fr. 200'000.– (§ 5 Abs. 1 des Energie­
+gesetzes vom 1. Juli 20043));
+Nachführung der Anhänge 1, 2 und 3 mit den Verzeichnissen der Kan­
+tonsstrassen, der Radstrecken und der Wanderwege (§ 43 Abs. 1 des
+Gesetzes über Strassen und Wege (GSW) vom 30. Mai 19964));
+Vollzug des Konkordats über die nicht eidgenössisch konzessionierten
+Seilbahnen und Skilifte vom 12. Mai 1966 5) (§ 2 Abs. 2 des Kantons­
+ratsbeschlusses über den Beitritt zum Konkordat über die nicht eidge­
+nössisch konzessionierten Luftseilbahnen und Skilifte vom 12. Mai
+19666));
+Festlegung der Einzugsgebiete von Abfallanlagen auch für andere Ab­
+fälle (§ 17 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über
+den Umweltschutz (EG USG) vom 29. Januar 19987));
+Öffentlicherklärung von Gewässern und die Nachführung des Ver­
+zeichnisses über die öffentlichen Oberflächengewässer im Anhang 1
+des Gesetzes über die Gewässer (GewG) (§ 7 Abs. 2 und 4 des Geset­
+zes über die Gewässer (GewG) vom 25. November 19998));
+Kreditfreigabe bis 1,5 Millionen Franken (inkl. 8 % MWST), mit Aus­
+nahme der allgemeinen Projektierungen (§ 3 Abs. 3 des Kantonsrats­
+beschlusses über das Strassenbauprogramm 2014–2022 (erstreckt bis
+2026) vom 28. August 20149)).
 
+BGS 611.1
+BGS 751.14
+BGS 740.1
 BGS 751.14
 BGS 752.5
 BGS 752.5­A1
 BGS 811.1
 BGS 731.1
 BGS 751.12
-BGS 942.41
-BGS 154.11
+
+13
 
 153.3
+§ 8
+Sicherheitsdirektion
+1
+Die Sicherheitsdirektion entscheidet erstinstanzlich über folgende Ge­
+schäfte:
+1.
+Angemessene Erhöhung der Spielsumme bei Veranstaltungen für
+gemeinnützige, wohltätige und kulturelle Zwecke (§ 15 Abs. 2 des
+Gesetzes über Lotterien und gewerbsmässige Wetten (Lotteriegesetz)
+vom 6. Juli 19781));
+2.
+Vertretung des Kantons Zug in Zivilverfahren (§§ 18 Abs. 1 und 2 so­
+wie 21 des Gesetzes über die Verantwortlichkeit der Gemeinwesen,
+Behördemitglieder und Beamten (Verantwortlichkeitsgesetz) vom
+1. Februar 19792));
 3.
-4.
-
 Anträge für einen IKAPOL­Einsatz an das Konkordat gestützt auf
 Art. 9 Abs. 1 der Vereinbarung über die interkantonalen Polizeieinsät­
-ze (IKAPOL) vom 6. April 20061);
+ze (IKAPOL) vom 6. April 20063);
+4.
 Vereinbarungen zur Übertragung von Aufgaben (Leistungskauf) im
 nicht­hoheitlichen Bereich gemäss Art. 15 Abs. 1 des Konkordats über
 die Grundlagen der Polizei­Zusammenarbeit in der Zentralschweiz
-(Polizeikonkordat Zentralschweiz) vom 6. November 20092) sowie
+(Polizeikonkordat Zentralschweiz) vom 6. November 20094) sowie
 § 2 Abs. 3 des Gesetzes über die Organisation der Staatsverwaltung
-(Organisationsgesetz, OG) vom 29. Oktober 19983).
-
+(Organisationsgesetz, OG) vom 29. Oktober 19985).
 § 9
 Gesundheitsdirektion
 1
@@ -880,9 +836,29 @@ schäfte:
 1.
 Beschluss betreffend Verwendung der Mittel aus dem Alkoholzehntel
 (Art. 131 Abs. 3 der Bundesverfassung der Schweizerischen Eidge­
-nossenschaft (BV) vom 18. April 19994) und Art. 45 Abs. 2 des Bun­
+nossenschaft (BV) vom 18. April 19996) und Art. 45 Abs. 2 des Bun­
 desgesetzes über die gebrannten Wasser (Alkoholgesetz; AlkG) vom
-21. Juni 19325)).
+21. Juni 19327)).
+
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+
+14
+
+BGS 942.41
+BGS 154.11
+BGS 511.61
+BGS 511.1
+BGS 153.1
+SR 101
+SR 680
+
+153.3
 § 10
 Finanzdirektion
 1
@@ -894,25 +870,7 @@ mal zwölf Monaten, Verlängerungsmöglichkeit um maximal sechs
 Monate und einem Zinssatz von 1 % über dem Festgeldsatz der Zuger
 Kantonalbank für die entsprechende Laufzeit (§ 35 Abs. 2 Bst. d und
 Abs. 3 des Gesetzes über den Finanzhaushalt des Kantons und der
-Gemeinden (Finanzhaushaltgesetz, FHG) vom 31. August 20066)).
-
-1)
-2)
-3)
-4)
-5)
-6)
-
-BGS 511.61
-BGS 511.1
-BGS 153.1
-SR 101
-SR 680
-BGS 611.1
-
-15
-
-153.3
+Gemeinden (Finanzhaushaltgesetz, FHG) vom 31. August 20061)).
 § 11
 Staatskanzlei
 1
@@ -920,7 +878,7 @@ Die Staatskanzlei entscheidet erstinstanzlich über die Gratisabgabe der
 Amtlichen Sammlung, der Bereinigten Gesetzessammlung und des Amts­
 blattes an Behörden, Amts­ und weitere Stellen (§ 12 Abs. 1 des Gesetzes
 über die Veröffentlichung der Gesetze und das Amtsblatt des Kantons Zug
-(Publikationsgesetz) vom 29. Januar 19811)).
+(Publikationsgesetz) vom 29. Januar 19812)).
 § 12
 Wahl von Kommissionen
 1
@@ -932,58 +890,50 @@ Gemeindeschreiber und deren Stellvertreterinnen und Stellver­
 treter im Beurkundungsrecht (§§ 4 Abs. 1 und 5 Abs. 2 des Ge­
 setzes über die öffentliche Beurkundung und die Beglaubigung
 in Zivilsachen (Beurkundungsgesetz; BeurkG) vom 3. Juni
-19462));
+19463));
 b) Jagdkommission (§ 35 Abs. 1 des Gesetzes über die Jagd und
 den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz)
-vom 25. Oktober 19903));
+vom 25. Oktober 19904));
 c) Prüfungskommission für Jägerinnen und Jäger (§ 6 Abs. 1 des
 Gesetzes über die Jagd und den Schutz wildlebender Säugetiere
-und Vögel (Jagdgesetz) vom 25. Oktober 19904));
+und Vögel (Jagdgesetz) vom 25. Oktober 19905));
 d) Fischereikommission (§ 19 Abs. 1 des Gesetzes über die Fische­
-rei vom 26. Januar 19955)).
-2.
-Direktion für Bildung und Kultur:
-a) Sportkommission (§ 11 Abs. 1 des Sportgesetzes vom 29. Au­
-gust 20026)).
-3.
-Volkswirtschaftsdirektion:
-a) Kommission für Wirtschafts­ und Konjunkturfragen (§ 2 Abs. 1
-des Gesetzes über die Wirtschaftspflege im Kanton Zug
-(Wirtschaftspflegegesetz) vom 4. Juli 20137)).
-
+rei vom 26. Januar 19956)).
 1)
 2)
 3)
 4)
 5)
 6)
-7)
 
-16
-
+BGS 611.1
 BGS 152.3
 BGS 223.1
 BGS 932.1
 BGS 932.1
 BGS 933.21
-BGS 417.1
-BGS 915.1
+
+15
 
 153.3
+2. * …
+3.
+Volkswirtschaftsdirektion:
+a) * …
 4.
-
 Gesundheitsdirektion:
 a) Stiftungsrat Wohnheim Eichholz, Ernennung der kantonalen
 Vertretung im Stiftungsrat (§ 1 Abs. 2 des Kantonsratsbeschlus­
 ses betreffend Beteiligung des Kantons an der «Stiftung Männer­
-heim Zug» vom 29. August 19687));
+heim Zug» vom 29. August 19681));
 b) Viehschätzungskommission (§ 5 Abs. 2 der Verordnung über
 den Entschädigungsfonds für Tierverluste vom 22. September
-19988));
-c) Kommission für Suchtprobleme (§ 12 Abs. 1 des Einführungs­
+19982));
+c) * Kommission für Suchtprobleme (§ 12 Abs. 1 des Einführungs­
 gesetzes zum Bundesgesetz über die Betäubungsmittel (EG
-BetmG) vom 6. September 19799)).
-
+BetmG) vom 6. September 19793));
+d) * Sportkommission (§ 11 Abs. 1 des Sportgesetzes vom 29. Au­
+gust 20024)).
 § 13
 Organisationshandbuch
 1
@@ -997,29 +947,28 @@ Regierungsrat hängig sind, neu jedoch in die Zuständigkeit der Direktionen
 oder der Staatskanzlei fallen, werden vom Regierungsrat erstinstanzlich ent­
 schieden.
 
-7)
-8)
-9)
+1)
+2)
+3)
+4)
+
+16
 
 BGS 868.7
 BGS 925.161
 BGS 823.5
-
-17
+BGS 417.1
 
 153.3
 
 Änderungstabelle ­ Nach Beschluss
-
-18
-
 Beschluss
 28.11.2017
-10.07.2018
+30.05.2017
 
 Inkrafttreten
 01.01.2018
-03.11.2018
+01.01.2019
 
 10.07.2018
 
@@ -1032,9 +981,35 @@ Inkrafttreten
 10.07.2018
 
 03.11.2018
+
+10.07.2018
+
+03.11.2018
+
+20.11.2018
+
+01.01.2019
+
+20.11.2018
+
+01.01.2019
+
+18.12.2018
+
+01.01.2019
+
+18.12.2018
+
+01.01.2019
+
+18.12.2018
+
+01.01.2019
 
 Element
 Erlass
+§ 12 Abs. 1,
+3., a)
 § 2 Abs. 2,
 2., d)
 § 2 Abs. 2,
@@ -1043,13 +1018,27 @@ Erlass
 2.
 § 2 Abs. 3,
 3.
+§ 7 Abs. 1,
+1.
+§ 7 Abs. 1,
+2.
+§ 12 Abs. 1,
+2.
+§ 12 Abs. 1,
+4., c)
+§ 12 Abs. 1,
+4., d)
 
 Änderung
 Erstfassung
-geändert
+aufgehoben
 
 GS Fundstelle
 GS 2017/075
+GS 2018/061
+
+geändert
+
 GS 2018/033
 
 eingefügt
@@ -1063,6 +1052,28 @@ GS 2018/033
 eingefügt
 
 GS 2018/033
+
+aufgehoben
+
+GS 2018/056
+
+aufgehoben
+
+GS 2018/056
+
+aufgehoben
+
+GS 2018/065
+
+geändert
+
+GS 2018/065
+
+eingefügt
+
+GS 2018/065
+
+17
 
 153.3
 
@@ -1073,6 +1084,14 @@ Erlass
 § 2 Abs. 2, 2., e)
 § 2 Abs. 3, 2.
 § 2 Abs. 3, 3.
+§ 7 Abs. 1, 1.
+§ 7 Abs. 1, 2.
+§ 12 Abs. 1, 2.
+§ 12 Abs. 1, 3., a)
+§ 12 Abs. 1, 4., c)
+§ 12 Abs. 1, 4., d)
+
+18
 
 Beschluss
 28.11.2017
@@ -1080,6 +1099,12 @@ Beschluss
 10.07.2018
 10.07.2018
 10.07.2018
+20.11.2018
+20.11.2018
+18.12.2018
+30.05.2017
+18.12.2018
+18.12.2018
 
 Inkrafttreten
 01.01.2018
@@ -1087,11 +1112,23 @@ Inkrafttreten
 03.11.2018
 03.11.2018
 03.11.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Änderung
 Erstfassung
 geändert
 eingefügt
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 eingefügt
 
@@ -1101,5 +1138,9 @@ GS 2018/033
 GS 2018/033
 GS 2018/033
 GS 2018/033
-
-19
+GS 2018/056
+GS 2018/056
+GS 2018/065
+GS 2018/061
+GS 2018/065
+GS 2018/065
