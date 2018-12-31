@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/533"
 title: "Loi fédérale du 16 décembre 2005 sur l'agrément et la surveillance des réviseurs (Loi sur la surveillance de la révision, LSR)"
 short: "LSR"
 lang: "fr"
-version: "2017-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/533/20171001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-533-20171001-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/533/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-533-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’agrément et la surveillance des réviseurs
 221.302
 
 (Loi sur la surveillance de la révision, LSR)
-du 16 décembre 2005 (Etat le 1er octobre 2017)
+du 16 décembre 2005 (Etat le 1er janvier 2019)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 95, al. 1, 122, al. 1, et 123, al. 1, de la Constitution1,
@@ -393,13 +393,15 @@ pour l’agrément au sens de l’al. 2, let. a.
 intermédiaires financiers directement assujettis à l’Autorité fédérale de surveillance
 des marchés financiers (FINMA) au sens de l’art. 2, al. 3, de la loi du 10 octobre
 1997 sur le blanchiment d’argent (LBA)18.
+4bis Le Conseil fédéral peut prévoir des conditions allégées pour l’octroi de l’agrément à des sociétés d’audit et à des auditeurs responsables pour effectuer l’audit des
+personnes visées à l’art. 1b de la loi du 8 novembre 1934 sur les banques19.20
 5 Le Conseil fédéral détermine les mesures à prendre en vue de garantir le respect du
 
 secret professionnel pour les avocats et les notaires qui agissent en tant qu’auditeurs
 responsables lors des contrôles au sens de la LBA effectués auprès des avocats et
 des notaires ainsi que les conditions particulières pour l’octroi de l’agrément les
 concernant.
-Art. 1019
+Art. 1021
 
 Section 4
 Obligations des entreprises de révision soumises à la surveillance
@@ -410,24 +412,22 @@ Indépendance
 
 1 Outre les obligations légales générales régissant l’indépendance de l’organe de
 
-révision (art. 728 CO20), les entreprises de révision soumises à la surveillance de
+révision (art. 728 CO22), les entreprises de révision soumises à la surveillance de
 l’Etat sont tenues de respecter les règles suivantes lorsqu’elles fournissent des prestations en matière de révision aux sociétés d’intérêt public:
-a.
 
 18
 19
-
 20
+21
+
+22
 
 6
 
-les honoraires qu’elles perçoivent annuellement pour les prestations en
-matière de révision et les autres services qu’elles fournissent à une société de
-même qu’aux autres sociétés réunies avec elle sous une direction unique
-(groupe) ne doivent pas dépasser 10 % du montant total des honoraires
-encaissés;
-
 RS 955.0
+RS 952.0
+Introduit par le ch. II 3 de l’annexe à la LF du 15 juin 2018 sur les établissements
+financiers, en vigueur depuis le 1er janv. 2019 (RO 2018 5247; FF 2015 8101).
 Abrogé par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des
 entreprises de révision et des sociétés d’audit), avec effet au 1er janv. 2015
 (RO 2014 4073; FF 2013 6147).
@@ -436,6 +436,14 @@ RS 220
 L sur la surveillance de la révision
 
 221.302
+
+a.
+
+les honoraires qu’elles perçoivent annuellement pour les prestations en
+matière de révision et les autres services qu’elles fournissent à une société de
+même qu’aux autres sociétés réunies avec elle sous une direction unique
+(groupe) ne doivent pas dépasser 10 % du montant total des honoraires
+encaissés;
 
 b.
 
@@ -464,7 +472,7 @@ mesures nécessaires pour assurer la qualité de leurs prestations en matière d
 2 Elles se dotent d’une organisation appropriée et édictent des instructions écrites en
 
 particulier sur:
-a.21 l’engagement, la formation et la formation continue, l’évaluation, le droit de
+a.23 l’engagement, la formation et la formation continue, l’évaluation, le droit de
 signature et le comportement des collaborateurs;
 b.
 
@@ -479,7 +487,7 @@ la supervision des mesures visant à garantir l’indépendance et la qualité.
 
 garantissent en particulier:
 
-21
+23
 
 a.
 
@@ -494,24 +502,24 @@ c.
 le respect des dispositions et normes applicables en matière de contrôle et
 d’indépendance;
 
-d.
-
-un contrôle subséquent des résultats de la révision par une personne qualifiée
-et indépendante.
-
 Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 20 juin 2014 sur la formation
 continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689, FF 2013 3265).
 
 7
 
 221.302
-Art. 13
+d.
 
 Dispositions complémentaires et d’exécution du CO
 
-Accès aux locaux22
+un contrôle subséquent des résultats de la révision par une personne qualifiée
+et indépendante.
 
-1 …23
+Art. 13
+
+Accès aux locaux24
+
+1 …25
 2 Les entreprises de révision soumises à la surveillance de l’Etat doivent, en tout
 
 temps, accorder l’accès à leurs locaux à l’autorité de surveillance.
@@ -525,7 +533,7 @@ année, à la date du 30 juin, les documents qu’elles ont joints à leur deman
 d’agrément et les communiquent à l’autorité de surveillance le 30 septembre au plus
 tard. Les documents qui n’ont pas été modifiés ne sont pas communiqués à l’autorité
 de surveillance.
-2 …24
+2 …26
 
 Section 5
 
@@ -549,25 +557,21 @@ c.
 
 des entreprises de révision soumises à la surveillance de l’Etat;
 
-d.25
-
-des sociétés d’audit ainsi que des auditeurs responsables des audits selon les
-lois sur les marchés financiers (art. 1, al. 1, LFINMA26) conformément à
+d.27 des sociétés d’audit ainsi que des auditeurs responsables des audits selon les
+lois sur les marchés financiers (art. 1, al. 1, LFINMA28) conformément à
 l’art. 9a.
-
 1bis L’autorité de surveillance peut limiter l’agrément à la fourniture de certains
-types de prestations en matière de révision pour certaines sociétés d’intérêt public.27
-
-22
-
-23
+types de prestations en matière de révision pour certaines sociétés d’intérêt public.29
 
 24
 
 25
 
 26
+
 27
+
+28
 
 8
 
@@ -582,9 +586,6 @@ Introduite par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillan
 entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015
 (RO 2014 4073; FF 2013 6147).
 RS 956.1
-Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des
-entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015
-(RO 2014 4073; FF 2013 6147).
 
 L sur la surveillance de la révision
 
@@ -599,7 +600,7 @@ règle le contenu du registre.
 3 Les personnes physiques et les entreprises de révision inscrites au registre commu-
 
 niquent à l’autorité de surveillance toute modification de faits inscrits.
-Art. 15a28
+Art. 15a30
 
 Obligation de renseigner et de communiquer
 
@@ -641,18 +642,23 @@ de l’Etat
 
 1 Tous les trois ans au moins, l’autorité de surveillance procède à un contrôle appro-
 
-fondi des entreprises de révision soumises à la surveillance de l’Etat.29
+fondi des entreprises de révision soumises à la surveillance de l’Etat.31
 1bis Tous les cinq ans, les entreprises de révision soumises à la surveillance de l’Etat
 qui ne fournissent que des prestations en matière de révision aux entreprises visées à
 l’art. 9a, al. 4, font l’objet d’un contrôle de l’autorité de surveillance. L’autorité de
-surveillance peut prolonger le cycle des contrôles dans des cas motivés.30
-
-28
+surveillance peut prolonger le cycle des contrôles dans des cas motivés.32
 
 29
 
 30
 
+31
+
+32
+
+Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des
+entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015
+(RO 2014 4073; FF 2013 6147).
 Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des
 entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015
 (RO 2014 4073; FF 2013 6147).
@@ -672,7 +678,7 @@ Dispositions complémentaires et d’exécution du CO
 1ter Lorsque l’autorité de surveillance soupçonne une entreprise de violer ses obli-
 
 gations légales, elle procède immédiatement aux vérifications nécessaires sans tenir
-compte des cycles de contrôle prévus aux al. 1 et 1bis.31
+compte des cycles de contrôle prévus aux al. 1 et 1bis.33
 2 Elle contrôle:
 
 a.
@@ -680,7 +686,7 @@ a.
 l’exactitude des données contenues dans les documents joints à la demande
 d’agrément;
 
-b.32 le respect par l’entreprise de ses obligations légales et des normes de révision et d’assurance-qualité qu’elle a reconnues ainsi que la conformité de ses
+b.34 le respect par l’entreprise de ses obligations légales et des normes de révision et d’assurance-qualité qu’elle a reconnues ainsi que la conformité de ses
 prestations à l’éthique professionnelle, la déontologie et, le cas échéant, au
 règlement de cotation;
 c.
@@ -697,8 +703,8 @@ l’entreprise de révision un rapport écrit sur le résultat de son contrôle.
 
 obligations légales, elle lui adresse un avertissement écrit, lui donne des directives
 pour régulariser sa situation et lui impartit à cet effet un délai de douze mois au
-plus.33 Pour de justes motifs, elle peut lui accorder une prolongation adéquate.
-Art. 16a34
+plus.35 Pour de justes motifs, elle peut lui accorder une prolongation adéquate.
+Art. 16a36
 
 Normes de révision et d’assurance-qualité
 
@@ -718,12 +724,12 @@ Retrait de l’agrément
 1 Lorsqu’une personne physique agréée ou une entreprise de révision agréée ne
 
 remplit plus les conditions d’agrément visées aux art. 4 à 6 ou 9a, l’autorité de
-31
-
-32
-
 33
+
 34
+
+35
+36
 
 10
 
@@ -745,7 +751,7 @@ L sur la surveillance de la révision
 surveillance peut lui retirer l’agrément pour une durée déterminée ou indéterminée.
 Lorsque la personne concernée est en mesure de régulariser sa situation, l’autorité de
 surveillance lui adresse préalablement une commination de retrait. Elle lui adresse
-un avertissement écrit si le retrait de l’agrément est disproportionné.35
+un avertissement écrit si le retrait de l’agrément est disproportionné.37
 2 Lorsqu’une entreprise soumise à la surveillance de l’Etat ne remplit plus les condi-
 
 tions d’agrément ou enfreint à plusieurs reprises ou de manière grave les obligations
@@ -756,7 +762,7 @@ si l’entreprise a gravement enfreint la loi.
 l’agrément.
 4 Lorsque le retrait est prononcé pour une durée déterminée, la personne physique ou
 
-l’entreprise de révision concernée continue d’être soumise à l’obligation de renseigner et de communiquer selon l’art. 15a durant toute la durée du retrait.36
+l’entreprise de révision concernée continue d’être soumise à l’obligation de renseigner et de communiquer selon l’art. 15a durant toute la durée du retrait.38
 Art. 18
 
 Mesures visant les personnes physiques travaillant pour le compte
@@ -789,9 +795,9 @@ services de tiers.
 l’entreprise de révision soumise à la surveillance de l’Etat ainsi que des sociétés
 auxquelles celle-ci fournit des prestations en matière de révision.
 3 Ils gardent le secret sur les constatations faites dans l’exercice de leurs fonctions.
-35
+37
 
-36
+38
 
 Nouvelle teneur selon le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance
 des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015
@@ -829,12 +835,12 @@ Assistance administrative et entraide judiciaire
 
 Art. 22
 
-Autorités de surveillance suisses37
+Autorités de surveillance suisses39
 
 1 L’autorité de surveillance et les autres autorités de surveillance suisses se commu-
 
 niquent toutes les informations et tous les documents nécessaires à la mise en œuvre
-de la législation applicable.38 Elles coordonnent leurs activités de surveillance afin
+de la législation applicable.40 Elles coordonnent leurs activités de surveillance afin
 d’éviter un double contrôle.
 2 Elles s’informent réciproquement des procédures pendantes et des décisions qui
 
@@ -862,8 +868,8 @@ mutuellement toutes les informations et tous les documents nécessaires à l’a
 2 L’autorité de poursuite pénale ne peut utiliser les informations et les documents
 
 obtenus de l’autorité de surveillance qu’au titre de la procédure pénale pour laquelle
-37
-38
+39
+40
 
 12
 
@@ -888,23 +894,23 @@ une entreprise de révision soumise à la surveillance de l’Etat; elles lui co
 signaler les procédures concernant les infractions aux dispositions suivantes:
 a.
 
-art. 146, 152, 153, 161, 166, 251, 253 à 255 et 321 du code pénal39;
+art. 146, 152, 153, 161, 166, 251, 253 à 255 et 321 du code pénal41;
 
 b.
 
-art. 47 de la loi du 8 novembre 1934 sur les banques40;
+art. 47 de la loi du 8 novembre 1934 sur les banques42;
 
 c.
 
-art. 43 de la loi du 24 mars 1995 sur les bourses41;
+art. 43 de la loi du 24 mars 1995 sur les bourses43;
 
-d.42 art. 147 de la loi du 19 juin 2015 sur l’infrastructure des marchés financiers43.
+d.44 art. 147 de la loi du 19 juin 2015 sur l’infrastructure des marchés financiers45.
 Art. 25
 
 Tribunaux civils
 
 Les tribunaux civils cantonaux et le Tribunal fédéral informent l’autorité de surveillance de toutes les procédures ayant trait à la responsabilité dans la révision (art. 755
-CO44) en relation avec une prestation fournie par une entreprise de révision sous
+CO46) en relation avec une prestation fournie par une entreprise de révision sous
 surveillance de l’Etat; ils lui communiquent les jugements et les autres prononcés
 clôturant de telles procédures.
 Art. 26
@@ -917,16 +923,16 @@ activités de révision
 des activités de révision qu’elles lui transmettent les renseignements et les documents nécessaires à l’exécution de la présente loi.
 2 L’autorité de surveillance ne peut communiquer aux autorités étrangères des ren-
 
-seignements et des documents non accessibles au public que si ces autorités:45
+seignements et des documents non accessibles au public que si ces autorités:47
 a.
 
-39
-40
 41
 42
 43
 44
 45
+46
+47
 
 utilisent ces informations exclusivement à des fins de surveillance directe de
 personnes et d’entreprises fournissant des prestations en matière de révision;
@@ -948,7 +954,7 @@ des entreprises de révision et des sociétés d’audit), en vigueur depuis le 
 
 Dispositions complémentaires et d’exécution du CO
 
-b.46 sont liées par le secret de fonction ou par le secret professionnel; les dispositions applicables à la publicité des procédures et à l’information du public
+b.48 sont liées par le secret de fonction ou par le secret professionnel; les dispositions applicables à la publicité des procédures et à l’information du public
 sur de telles procédures sont réservées;
 c.
 
@@ -978,7 +984,7 @@ si l’autorité étrangère lui a préalablement donné son accord.
 2 A la demande d’autorités étrangères, l’autorité de surveillance peut procéder pour
 
 leur compte à des contrôles sur le territoire suisse, à condition que l’Etat requérant
-accorde la réciprocité. L’art. 26, al. 2 et 3, est applicable par analogie.47
+accorde la réciprocité. L’art. 26, al. 2 et 3, est applicable par analogie.49
 3 En tant qu’elles y sont expressément autorisées par une convention internationale
 
 ou moyennant l’accord préalable de l’autorité de surveillance, les autorités étrangères peuvent procéder elles-mêmes à des contrôles sur le territoire suisse, à condition que l’Etat requérant accorde la réciprocité. L’art. 26, al. 2 et 3, est applicable
@@ -990,9 +996,9 @@ l’entreprise concernée peut exiger la présence de l’autorité de surveilla
 4bis Lorsque l’autorité de surveillance procède à des contrôles pour le compte d’autorités étrangères (al. 2) ou qu’elle accompagne des autorités étrangères lors des contrôles que celles-ci opèrent sur le territoire suisse (al. 4), elle dispose des mêmes
 compétences à l’encontre de l’entreprise de révision concernée et des entreprises
 
-46
+48
 
-47
+49
 
 14
 
@@ -1007,7 +1013,7 @@ L sur la surveillance de la révision
 
 221.302
 
-révisées concernées qu’à l’encontre des entreprises de révision soumises à la surveillance de l’Etat et des entreprises révisées par celles-ci.48
+révisées concernées qu’à l’encontre des entreprises de révision soumises à la surveillance de l’Etat et des entreprises révisées par celles-ci.50
 5 Dans les limites des al. 2 et 3, le Conseil fédéral est habilité à régler la collabora-
 
 tion avec les autorités étrangères dans des conventions internationales.
@@ -1025,25 +1031,21 @@ Autorité de surveillance
 lance en matière de révision (autorité de surveillance).
 2 L’autorité de surveillance est un établissement doté d’une personnalité juridique
 
-propre. Elle exerce la surveillance en toute indépendance (art. 38).49
+propre. Elle exerce la surveillance en toute indépendance (art. 38).51
 3 Elle est indépendante dans son organisation et dans la conduite de son exploitation
 
 et tient ses propres comptes.
 4 L’autorité de surveillance est gérée selon les principes de l’économie d’entre-
 
-prise.50
+prise.52
 5 Elle a qualité pour recourir devant le Tribunal fédéral dans le cadre de la présente
 
-loi.51
+loi.53
 Art. 29
 
 Organes
 
 Les organes de l’autorité de surveillance sont:
-
-48
-
-49
 
 50
 
@@ -1051,11 +1053,15 @@ Les organes de l’autorité de surveillance sont:
 
 52
 
+53
+
+54
+
 a.
 
 le conseil d’administration;
 
-b.52
+b.54
 
 la direction;
 
@@ -1082,7 +1088,7 @@ des entreprises de révision et des sociétés d’audit), en vigueur depuis le 
 15
 
 221.302
-Art. 3053
+Art. 3055
 
 Dispositions complémentaires et d’exécution du CO
 
@@ -1106,18 +1112,18 @@ de surveillance.
 nistration pour de justes motifs.
 6 Il fixe les indemnités des membres du conseil d’administration. L’art. 6a, al. 1 à 4,
 
-de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)54 s’applique
+de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)56 s’applique
 aux honoraires des membres du conseil d’administration et aux autres clauses convenues avec ces personnes.
-Art. 30a55
+Art. 30a57
 
 Attributions du conseil d’administration
 
 Le conseil d’administration a les attributions suivantes:
 
-53
-
-54
 55
+
+56
+57
 
 16
 
@@ -1190,7 +1196,7 @@ il approuve le budget;
 
 m. il établit et adopte chaque année un rapport de gestion et en soumet la version définitive à l’approbation du Conseil fédéral; il lui propose simultanément de donner décharge au conseil d’administration et publie le rapport de
 gestion après son approbation par le Conseil fédéral.
-Art. 3156
+Art. 3158
 
 Direction
 
@@ -1232,7 +1238,7 @@ h.
 elle accomplit toutes les tâches que la présente loi ne confie pas à un autre
 organe.
 
-Art. 3257
+Art. 3259
 
 Organe de révision
 
@@ -1240,9 +1246,9 @@ Organe de révision
 2 Les dispositions du droit de la société anonyme s’appliquent par analogie à la
 
 révision et à l’organe de révision.
-56
+58
 
-57
+59
 
 Nouvelle teneur selon le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance
 des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015
@@ -1263,20 +1269,20 @@ Personnel
 1 L’autorité de surveillance engage son personnel sur la base de rapports de droit
 
 privé.
-2 …58
-3 L’art. 6a, al. 1 à 4, LPers59 s’applique par analogie au salaire du directeur ainsi
-qu’à celui des membres du cadre dirigeant et du reste du personnel ayant un traitement comparable ainsi qu’aux autres clauses convenues avec ces personnes.60
+2 …60
+3 L’art. 6a, al. 1 à 4, LPers61 s’applique par analogie au salaire du directeur ainsi
+qu’à celui des membres du cadre dirigeant et du reste du personnel ayant un traitement comparable ainsi qu’aux autres clauses convenues avec ces personnes.62
 
-Art. 33a61
+Art. 33a63
 
 Caisse de pension
 
 1 Les membres de la direction et le personnel sont assurés auprès de PUBLICA
 
-conformément aux art. 32a à 32m LPers62.
+conformément aux art. 32a à 32m LPers64.
 2 L’autorité de surveillance est employeur au sens de l’art. 32b, al. 2, LPers.
 
-Art. 3463
+Art. 3465
 
 Secret de fonction
 
@@ -1290,7 +1296,7 @@ période de fonction.
 
 s’exprimer dans le cadre d’une audition ou d’une procédure judiciaire en tant que
 partie, témoin ou expert sur des faits liés à leur fonction et constatés dans l’accomplissement de leurs tâches que s’il y ont été autorisés par l’autorité de surveillance.
-Art. 34a64
+Art. 34a66
 
 Obligation de dénoncer, droit de dénoncer et protection
 
@@ -1299,17 +1305,17 @@ Obligation de dénoncer, droit de dénoncer et protection
 tion, au Contrôle fédéral des finances ou aux autorités de poursuite pénale tous les
 crimes et délits poursuivis d’office en rapport avec des faits internes au service dont
 
-58
-
-59
 60
 
 61
-
 62
+
 63
 
 64
+65
+
+66
 
 18
 
@@ -1337,7 +1343,7 @@ L sur la surveillance de la révision
 ils ont eu connaissance ou qui leur ont été signalés dans l’exercice de leurs fonctions.
 2 Les personnes qui ont le droit de refuser de déposer ou de témoigner au sens des
 
-art. 113, al. 1, 168 et 169 du code de procédure pénale65 ne sont pas soumises à
+art. 113, al. 1, 168 et 169 du code de procédure pénale67 ne sont pas soumises à
 l’obligation de dénoncer et de témoigner.
 3 Les employés ont le droit de signaler à leurs supérieurs, au conseil d’administration
 
@@ -1347,7 +1353,7 @@ ou au Contrôle fédéral des finances les autres irrégularités dont ils ont e
 dénoncé une infraction ou signalé une irrégularité.
 5 L’obligation de dénoncer des faits externes au service est régie par l’art. 24, al. 3.
 
-Art. 34b66
+Art. 34b68
 
 Rapport de gestion
 
@@ -1363,9 +1369,9 @@ Principes comptables
 1 Le budget et les comptes annuels de l’autorité de surveillance sont séparés du
 
 budget et des comptes de la Confédération.
-2 Les dispositions du CO67 régissant la comptabilité commerciale et la présentation
+2 Les dispositions du CO69 régissant la comptabilité commerciale et la présentation
 
-des comptes s’appliquent par analogie à l’établissement des comptes.68
+des comptes s’appliquent par analogie à l’établissement des comptes.70
 3 L’autorité de surveillance constitue les réserves qui sont nécessaires à l’exercice de
 
 son activité de surveillance; leur montant ne peut pas dépasser un budget annuel.
@@ -1381,11 +1387,11 @@ marché.
 
 marché pour financer sa mise en place et garantir sa capacité de paiement.
 
-65
-66
-
 67
 68
+
+69
+70
 
 RS 312.0
 Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des
@@ -1399,7 +1405,7 @@ des entreprises de révision et des sociétés d’audit), en vigueur depuis le 
 19
 
 221.302
-Art. 36a69
+Art. 36a71
 
 Dispositions complémentaires et d’exécution du CO
 
@@ -1408,7 +1414,7 @@ Responsabilité
 1 La responsabilité de l’autorité de surveillance, de ses organes, de son personnel et
 
 des tiers aux services desquels elle recourt est régie par la loi du 14 mars 1958 sur la
-responsabilité70, sous réserve de l’al. 2.
+responsabilité72, sous réserve de l’al. 2.
 2 La responsabilité de l’autorité de surveillance n’est engagée qu’aux conditions
 
 suivantes:
@@ -1421,14 +1427,14 @@ b.
 le dommage n’a pas été causé par le réviseur, l’expert-réviseur ou l’entreprise de révision qui ont violé leurs obligations.
 
 2bis La responsabilité des sociétés d’audit désignées en vertu de l’art. 24, al. 1, let. a,
-LFINMA71 est régie par le droit de la société anonyme (art. 752 à 760 CO72).73
+LFINMA73 est régie par le droit de la société anonyme (art. 752 à 760 CO74).75
 
 Art. 37
 
 Exemption fiscale
 
 L’autorité de surveillance est exemptée de tout impôt fédéral, cantonal ou communal.
-Art. 3874
+Art. 3876
 
 Indépendance matérielle et surveillance
 
@@ -1468,13 +1474,13 @@ donner décharge au conseil d’administration.
 
 tifs stratégiques et la réalisation de ses tâches.
 
-69
-70
 71
 72
 73
-
 74
+75
+
+76
 
 20
 
@@ -1507,9 +1513,9 @@ Contraventions
 a.
 
 contrevient aux règles concernant l’indépendance au sens de l’art. 11 de la
-présente loi et de l’art. 728 CO75;
+présente loi et de l’art. 728 CO77;
 
-b.76 contrevient à l’obligation de communiquer selon l’art. 15a, al. 2;
+b.78 contrevient à l’obligation de communiquer selon l’art. 15a, al. 2;
 c.
 
 contrevient à l’obligation de communiquer selon l’art. 15, al. 3;
@@ -1526,28 +1532,28 @@ contrevient à une décision ou une mesure qui a été prise par l’autorité d
 2 Si l’auteur agit par négligence, l’amende est de 50 000 francs au plus.
 3 L’autorité de surveillance poursuit et juge ces contraventions conformément aux
 
-dispositions de la loi fédérale sur le droit pénal administratif du 22 mars 197477.
+dispositions de la loi fédérale sur le droit pénal administratif du 22 mars 197479.
 4 La poursuite des contraventions à la présente loi se prescrit par sept ans.
 
-Art. 39a78
+Art. 39a80
 
 Infractions commises dans une entreprise
 
 Il est possible de renoncer à poursuivre les personnes punissables selon l’art. 39 et
 de condamner à leur place l’entreprise au paiement de l’amende aux conditions suivantes:
 
-75
-76
-
 77
 78
 
 79
+80
+
+81
 
 a.
 
 l’enquête rendrait nécessaire à l’égard des personnes punissables selon
-l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif79
+l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif81
 des mesures d’instruction hors de proportion par rapport à la peine encourue;
 et
 
@@ -1577,21 +1583,21 @@ Délits
 
 1 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécu-
 
-niaire quiconque:80
+niaire quiconque:82
 a.
 
 fournit une prestation en matière de révision sans l’agrément requis ou en
 dépit de l’interdiction d’exercer son activité;
 
-abis.81 cite faussement ou passe sous silence des faits importants dans le rapport
+abis.83 cite faussement ou passe sous silence des faits importants dans le rapport
 de révision, le rapport d’audit ou l’attestation d’audit;
-b.82 ne permet pas à l’autorité de surveillance d’accéder à ses locaux (art. 13,
+b.84 ne permet pas à l’autorité de surveillance d’accéder à ses locaux (art. 13,
 al. 2), ne lui transmet pas les informations ou les documents exigés (art. 15a,
 al. 1) ou lui fournit des informations fausses ou incomplètes;
 c.
 
 en tant qu’entreprise de révision soumise à la surveillance de l’Etat contrevient aux obligations de documentation et de conservation des pièces au sens
-de l’art. 730c CO83;
+de l’art. 730c CO85;
 
 d.
 
@@ -1618,12 +1624,12 @@ Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée en annexe.
 
-80
-81
-
 82
-
 83
+
+84
+
+85
 
 22
 
@@ -1670,7 +1676,7 @@ qualité d’entreprise de révision soumise à la surveillance de l’Etat.
 acquise durant une période maximale de deux ans à compter de l’entrée en vigueur
 de la présente loi sous la supervision de personnes qui satisfont aux exigences
 posées dans l’ordonnance du 15 juin 1992 sur les qualifications professionnelles des
-réviseurs particulièrement qualifiés84.
+réviseurs particulièrement qualifiés86.
 5 Est reconnue comme pratique professionnelle au sens de l’art. 5 celle qui aura été
 
 acquise durant une période maximale de deux ans à compter de l’entrée en vigueur
@@ -1681,7 +1687,7 @@ formation prévues à l’art. 4, al. 2.
 professionnelle qui ne remplit pas les conditions prévues par la loi lorsqu’il est
 établit que les prestations en matière de révision peuvent être fournies de manière
 irréprochable sur la base d’une expérience pratique de plusieurs années.
-Art. 43a85
+Art. 43a87
 
 Dispositions transitoires de la modification du 20 juin 2014
 
@@ -1694,11 +1700,11 @@ l’ancien droit jusqu’à un an après l’entrée en vigueur de la modificati
 2 L’autorité de surveillance reprend toutes les procédures ouvertes par la FINMA
 
 contre des sociétés d’audit fournissant des prestations d’audit au sens des lois sur les
-marchés financiers (art. 1, al. 1, LFINMA86) et contre des auditeurs responsables
-84
-85
-
+marchés financiers (art. 1, al. 1, LFINMA88) et contre des auditeurs responsables
 86
+87
+
+88
 
 [RO 1992 1210]
 Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des
@@ -1714,7 +1720,7 @@ Dispositions complémentaires et d’exécution du CO
 
 ouvertes avant l’entrée en vigueur de la modification du 20 juin 2014 et non encore
 entrées en force.
-Art. 43b87
+Art. 43b89
 
 Dispositions transitoires relatives à la modification
 du 30 septembre 2016
@@ -1743,7 +1749,7 @@ Disposition transitoire relative aux voies de droit
 
 Les dispositions générales de la procédure fédérale sont applicables. Par ailleurs,
 jusqu’à l’entrée en vigueur de la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral88, les voies de droit sont réglées comme suit: la commission de recours du
+fédéral90, les voies de droit sont réglées comme suit: la commission de recours du
 DFE statue sur les recours contre les décisions de l’autorité de surveillance.
 Art. 45
 
@@ -1752,20 +1758,20 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur89: 1er septembre 2007
+Date de l’entrée en vigueur91: 1er septembre 2007
 Art. 28, 29, 30, al. 1, 2, 3, let. a à c et e et al. 4, 31, 32, 33, al. 1 et 3, 34, 35, al. 1 et 2, 36, 37 et
 38, al. 1: 1er novembre 2006
-Art. 8, al. 1, let. a, et 2: 1er octobre 201590
-Art. 8, al. 1, let. b, et 3: 1er octobre 201791
-Art. 8, al. 1, let. c et d: n’entrent pas en vigueur92
+Art. 8, al. 1, let. a, et 2: 1er octobre 201592
+Art. 8, al. 1, let. b, et 3: 1er octobre 201793
+Art. 8, al. 1, let. c et d: n’entrent pas en vigueur94
 
-87
-
-88
 89
+
 90
 91
 92
+93
+94
 
 24
 
@@ -1785,9 +1791,9 @@ Annexe
 (art. 42)
 
 Modification du droit en vigueur
-...93
+...95
 
-93
+95
 
 Les mod. peuvent être consultées au RO 2007 3971.
 
