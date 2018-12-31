@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "173.52"
-title: "Dekret über die Verwaltung und die Revision der katholischen Kirchgemeinden"
+title: "Dekret über die Verwaltung von Körperschaften und Einrichtungen des Katholischen Konfessionsteils"
 lang: "de"
-version: "1982-01-01"
-source: "https://www.lexfind.ch/tolv/70863/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/70865/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14032"
 format: "pdf"
 ---
@@ -14,229 +14,208 @@ Gesetzessammlung des Kantons St.Gallen
 173.52
 
 Dekret
-über die Verwaltung und die Revision der katholischen
-Kirchgemeinden (Verwaltungsdekret)
-vom 30. Juni 1981 (Stand 1. Januar 1982)
+über die Verwaltung von Körperschaften und Einrichtungen des
+Katholischen Konfessionsteils (Verwaltungsdekret)
+vom 19. Juni 2018 (Stand 1. Januar 2019)
 
 Das Katholische Kollegium des Kantons St.Gallen
 erlässt
-aufgrund von Art. 24 Abs. 1 der Verfassung des Katholischen Konfessionsteils des
-Kantons St.Gallen vom 18. September 19791 und gestützt auf Art. 2 Abs. 2 des
-kantonalen Gesetzes über die Besorgung der Angelegenheiten des katholischen
-und des evangelischen Konfessionsteiles vom 25. Juni 19232
-als Dekret:3
+gestützt auf Art. 24 Abs. 1 der Verfassung des Katholischen Konfessionsteils des
+Kantons St.Gallen vom 18. September 19791
+als Dekret:2
 
-I. Allgemeine Bestimmung
+I. Allgemeine Bestimmungen
 Art. 1
 
 (1.)
 
+Gegenstand
+
+Dieses Dekret regelt:
+a) das Öffentlichkeitsprinzip, den Datenschutz und das öffentliche Beschaffungswesen;
+b) die Videoüberwachung von Gebäuden des Konfessionsteils und der Kirchgemeinden;
+c) die Verwaltung und Revision von Kirchgemeinden sowie Zweck- und
+Gemeindeverbänden;
+d) Archivierung und Aktenführung.
+1
+
+Soweit dieses Dekret keine Regelung enthält, werden die Vorschriften des kantonalen Rechts sachgemäss angewendet.
+2
+
+Art. 2
+
 Geltungsbereich
 
-Dieses Dekret regelt die Verwaltung der katholischen Kirchgemeinden des
-Kantons St.Gallen und die aufsichtsrechtliche Revision.
+Dieses Dekret gilt für die Körperschaften und Einrichtungen des Katholischen
+Konfessionsteils.
 1
 
-Es ist sachgemäss anzuwenden für die Kapellgenossenschaften sowie die Rechnungsführung und die Revisionen in den der Aufsicht des Administrationsrates
-unterstellten Frauenklöstern und Stiftungen.
 2
 
 1
 2
-3
 
+Für Kirchgemeinden mit Parlament gelten die Bestimmungen sachgemäss.
 sGS 173.5.
-sGS 171.1.
-Vom Katholischen Kollegium erlassen am 30. Juni 1981; nach unbenützter Referendumsfrist
-vom Regierungsrat genehmigt am 22. September 1981; in Vollzug ab 1. Januar 1982.
+Vom Katholischen Kollegium erlassen am 19. Juni 2018; nach unbenützter Referendumsfrist
+rechtsgültig geworden am 21. August 2018; in Vollzug ab 1. Januar 2019.
 
-nGS 16–71
+nGS 2018-063
 
 173.52
 
-II. Behörde und Verwaltung
-Art. 2
+II. Öffentlichkeitsprinzip
+Art. 3
 
 (2.)
 
-Bezeichnungen
+Informationspflicht
 
-Die vollziehende Behörde der Kirchgemeinde heisst «Kirchenverwaltungsrat» 4;
-der Vorsitzende trägt die Bezeichnung «Präsident des Kirchenverwaltungsrates».
-1
-
-Art. 3
-
-Konstituierung
-
-Nach Erneuerungswahlen5 nimmt der neugewählte Rat folgende Wahlen vor:
-a) Wahl des Vizepräsidenten;
-b) Wahl des Pflegers;
-c) Wahl des Aktuars;
-d) Wahl der Beamten;
-e) Wahl der Stimmenzähler für Urnenabstimmungen;
-f) Wahl allfälliger Subkommissionen und Festlegung ihrer Aufgaben und Kompetenzen.
+Die Körperschaften und Einrichtungen des Katholischen Konfessionsteils informieren von sich aus über ihre Tätigkeit, soweit diese von allgemeinem Interesse
+ist.
 1
 
 Art. 4
 
-Amtseid
+Informationszugang
 
-Die Mitglieder des Kirchenverwaltungsrates und der Geschäftsprüfungskommission leisten den Pflichteid vor einem Mitglied des Administrationsrates.
+Jede Person, die ein berechtigtes Interesse nachweisen kann, hat ein Recht auf Informationen über die Tätigkeit der Körperschaften und Einrichtungen des Katholischen Konfessionsteils und auf Zugang zu Dokumenten, soweit keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
 1
 
-Der Aktuar, der Mesmer sowie die Verwaltungsbeamten leisten den Pflichteid vor
-dem Kirchenverwaltungsrat oder einem von ihm beauftragten Mitglied.
-2
-
-3
-
-In Ausnahmefällen ist das Handgelübde zulässig.
-
-4
-
-Der Administrationsrat erlässt nähere Vorschriften.
-
+III. Datenschutz
 Art. 5
-
-Amtsübergabe
-
-Der Präsident des Kirchenverwaltungsrates leitet die Amtsübergabe beim Wechsel des Pflegers, des Aktuars, des Mesmers und der Verwaltungsbeamten.
 1
-
-Tritt im Präsidium ein Wechsel ein, ist die Amtsübergabe vor dem Kirchenverwaltungsrat durchzuführen.
-2
-
-Die Amtsübergabe ist in einem besonderen Protokoll festzuhalten. Das Übergabeprotokoll ist zu archivieren.
-3
-
-4
-5
-
-2
-
-Art. 63 ff. VKK, sGS 173.5.
-Art.8 und 61 lit. b VKK, 173.5.
-
-173.52
-Art. 6
-
-Präsident: Aufgaben und Kompetenzen
-
-Dem Präsidenten des Kirchenverwaltungsrates obliegen insbesondere:
-a) Leitung der Kirchbürgerversammlungen und Urnenabstimmungen;
-b) Einladungen zu Sitzungen des Kirchenverwaltungsrates;
-c) Leitung der Verhandlungen des Kirchenverwaltungsrates;
-d) Durchführung der Beschlüsse des Kirchenverwaltungsrates.
-1
-
-2
-
-Der Präsident und der Aktuar unterzeichnen für den Kirchenverwaltungsrat.
-
-In nicht aufschiebbaren Angelegenheiten ist der Präsident zu Verfügungen berechtigt. Er berichtet an der nächsten Sitzung des Kirchenverwaltungsrates.
-3
-
-Art. 7
-
-Pfleger: Aufgaben und Kompetenzen
-
-Dem Pfleger obliegen insbesondere:
-a) Rechnungsführung für die Kirchgemeinde;
-b) Überwachung des Zahlungseinganges;
-c) Verwaltung der Liegenschaften und Wertschriften;
-d) Führung des Verzeichnisses über das Inventar der Kirchgemeinde;
-e) Überwachung des Versicherungsschutzes;
-f) Führung eines Doppels des Verzeichnisses über die Messstiftungen;
-g) Überwachung des Steuereinzuges.
-1
-
-Der Pfleger verwaltet die Finanzen nach den bestehenden Vorschriften 6, nach den
-Weisungen des Kirchenverwaltungsrates und im Rahmen der durch den Kirchenverwaltungsrat geregelten Zeichnungsberechtigung im Postcheck- und Bankverkehr.
-2
-
-Der Kirchenverwaltungsrat kann dem Pfleger einen Kompetenzkredit für die Besorgung des regelmässigen Gebäudeunterhaltes einräumen.
-3
-
-Der Pfleger ist berechtigt, regelmässig wiederkehrende, im Voranschlag enthaltene Auszahlungen vorzunehmen.
-4
-
-Der Pfleger berichtet dem Kirchenverwaltungsrat über bevorstehende Überschreitungen des Voranschlages.
-5
-
-Der Kirchenverwaltungsrat kann Aufgaben des Pflegers andern Behördemitgliedern oder Dritten übertragen.
-6
-
-6
-
-Dekret über zustimmungsbedürftige Beschlüsse konfessioneller und kirchlicher Organe,
-sGS 173.50; Finanzdekret, sGS 173.51; V des katholischen Konfessionsteils betreffend die
-Förderung und Finanzierung der Seelsorge der fremdsprachigen Ausländer, sGS 173.54; Statut der Pensionskasse des katholischen Konfessionsteils für die Diözese St.Gallen,
-sGS 173.58; R über die Verteilung der staatlichen Ausgleichsbeiträge an die katholischen
-Kirchgemeinden, sGS 813.51.
-
-3
-
-173.52
-Art. 8
-
-Aktuar: Aufgaben und Kompetenzen
-
-Dem Aktuar obliegen insbesondere:
-a) Protokollführung;
-b) Besorgung der Korrespondenz;
-c) Stimmregisterführung;
-d) Archivorganisation.
-1
-
-Ausgenommen die Protokollführung kann der Kirchenverwaltungsrat Aufgaben
-des Aktuars andern Behördemitgliedern oder Dritten übertragen.
-2
-
-Der Aktuar unterzeichnet die Protokolle zusammen mit dem Präsidenten des
-Kirchenverwaltungsrates.
-3
-
-Zu den Protokollen führt der Aktuar ein Nachschlageregister über die behandelten Traktanden.
-4
-
-Art. 9
-
-Anstellungsverträge und Pflichtenhefte
-
-Der Kirchenverwaltungsrat hat für Pastoralassistenten und Mesmer sowie für das
-hauptamtlich tätige Personal schriftliche Anstellungsverträge abzuschliessen und
-Pflichtenhefte zu erstellen.
-1
-
-Art. 10
-
-Entschädigungen bei Vakanzen, Krankheit und Tod
-
-Die Entschädigungen bei Vakanzen pfarramtlicher Stellen sowie bei Krankheit
-und Tod von Priestern erfolgen nach einem vom Administrationsrat erlassenen
-Reglement.
-1
-
-Die Entschädigungen für die Beamten und Angestellten kann der Kirchenverwaltungsrat im Anstellungsvertrag regeln.
-2
-
-III. Haushalt und Rechnungsführung
-Art. 11
 
 (3.)
 
-Grundsätze
+Grundsatz
 
-Der Haushalt der Kirchgemeinde ist nach den Grundsätzen der Rechtmässigkeit
-und der Wirtschaftlichkeit zu führen.
-1
+Der Katholische Konfessionsteil gewährleistet eine Fachstelle für Datenschutz.
 
-Die Buchhaltung muss das finanzielle Ergebnis und die Vermögenslage klar, vollständig und wahrheitsgetreu darstellen sowie jederzeit eine einwandfreie Kontrolle
-ermöglichen.
+Diese erfüllt die Aufgaben des Datenschutzes für die Körperschaften und Einrichtungen des Katholischen Konfessionsteils.
 2
 
-Der Kirchenverwaltungsrat leitet und beaufsichtigt die Kassen- und Rechnungsführung.
+Art. 6
+
+Übertragung der Aufgaben
+
+Der Administrationsrat kann die Aufgaben des Datenschutzes mittels Leistungsvereinbarung übertragen an:
+a) die kantonale Fachstelle für Datenschutz;
+b) die Fachstelle für Datenschutz einer politischen Gemeinde oder die gemeinsame Fachstelle für Datenschutz für mehrere politische Gemeinden;
+c) eine aussenstehende, für die Erfüllung der Aufgaben des Datenschutzes geeignete Person.
+1
+
+Er informiert die Körperschaften und Einrichtungen des Katholischen Konfessionsteils sowie die Öffentlichkeit über die für den Katholischen Konfessionsteil tätige Fachstelle für Datenschutz.
+2
+
+2
+
+173.52
+
+IV. Beschaffungsrecht
+Art. 7
+
+(4.)
+
+Grundsätze
+
+Die Gesetzgebung über das öffentliche Beschaffungswesen wird nicht angewendet, ausgenommen, wenn die öffentliche Hand:
+a) erhebliche Beiträge an ein Vorhaben von Körperschaften oder Einrichtungen
+des Katholischen Konfessionsteils ausrichtet und die Anwendung in der Beitragszusicherung verfügt wird;
+b) Beiträge an ein Vorhaben von Körperschaften oder Einrichtungen des Katholischen Konfessionsteils ausrichtet, die zusammen mehr als die Hälfte der anrechenbaren Kosten betragen.
+1
+
+Der Administrationsrat kann durch Reglement ergänzende Vorschriften über die
+Anwendbarkeit der Gesetzgebung über das öffentliche Beschaffungsrecht sowie im
+Rahmen von Finanzausgleichsbeiträgen abweichende Bestimmungen erlassen.
+2
+
+V. Videoüberwachung
+Art. 8
+
+(5.)
+
+Grundsätze
+
+Der Administrationsrat kann eine Videoüberwachung, die eine Personenidentifikation zulässt, beschliessen, wenn der Einsatz von Videokameras geeignet und erforderlich ist, gewalttätige Ausschreitungen sowie Vandalismus und andere Sachbeschädigungen zu verhindern.
+1
+
+Die Videoüberwachung wird beschränkt:
+a) örtlich auf die allgemein zugänglichen Gebäude des Katholischen Konfessionsteils und der Kirchgemeinden, namentlich auf die Kathedrale und weiteren Gebäude des Stiftsbezirks sowie die Kirchen und weiteren Gebäude der
+Kirchgemeinden, und ihre unmittelbare Umgebung;
+b) zeitlich auf die für die Erreichung des Zwecks notwendige Dauer.
+2
+
+Vor Beschlussfassung über eine beabsichtigte Videoüberwachung:
+a) holt der Administrationsrat die Zustimmung ein:
+1. des Kantons, wenn die Videoüberwachung den Klosterplatz gemäss Umgrenzung nach Art. 6bis des Strassengesetzes vom 12. Juni 19883 oder Teile
+davon miterfasst;
+2. der politischen Gemeinde, wenn die Videoüberwachung öffentlichen
+Raum, insbesondere im Gemeingebrauch stehende Strassen, Wege oder
+Plätze, miterfasst;
+b) informiert der Administrationsrat die Geschäftsprüfungskommission des
+Kollegiums.
+3
+
+3
+
+sGS 732.1.
+
+3
+
+173.52
+Art. 9
+
+Einsatz
+
+Die Öffentlichkeit wird mit Hinweistafeln auf den Einsatz der Videoüberwachung aufmerksam gemacht.
+1
+
+Der Administrationsrat stellt sicher, dass:
+a) durch geeignete technische und organisatorische Massnahmen eine missbräuchliche Verwendung der Daten ausgeschlossen ist;
+b) die Daten spätestens innert 30 Tagen nach Aufzeichnung gelöscht werden.
+Vorbehalten bleibt die Weiterverwendung in einem Strafverfahren.
+2
+
+3
+
+Der Administrationsrat erlässt durch Reglement ergänzende Vorschriften.
+
+VI. Verwaltung von Kirchgemeinden, Zweck- und Gemeindeverbänden
+(6.)
+
+Art. 10
+
+Kirchenverwaltungsrat
+a) Bestand
+
+Der Kirchenverwaltungsrat als vollziehendes Organ der Kirchgemeinde besteht
+aus mindestens drei Mitgliedern.
+1
+
+Die nach dem Dekret über das Personalwesen (Personaldekret) angestellten Mitarbeitenden der Kirchgemeinde mit einem Beschäftigungsgrad von mehr als 20
+Prozent gehören dem Kirchenverwaltungsrat nicht an. Der Administrationsrat
+kann in begründeten Fällen Ausnahmen bewilligen.
+2
+
+Art. 11
+
+b) Funktionen
+
+Die Mitglieder des Kirchenverwaltungsrates üben mindestens die folgenden
+Funktionen aus:
+a) Präsident oder Präsidentin;
+b) Vizepräsident oder Vizepräsidentin;
+c) Leiter oder Leiterin Finanzen.
+1
+
+Die Funktion des Leiters oder der Leiterin Finanzen kann dem Präsidenten oder
+der Präsidentin oder dem Vizepräsidenten oder der Vizepräsidentin übertragen
+werden.
+2
+
+Der Kirchenverwaltungsrat kann die Aufgaben des Rechnungswesens, namentlich die Führung der Buchhaltung, mit Leistungsvereinbarung an aussenstehende
+Dritte übertragen. Der Leiter oder die Leiterin Finanzen überwacht die Aufgabenerfüllung.
 3
 
 4
@@ -244,44 +223,179 @@ Der Kirchenverwaltungsrat leitet und beaufsichtigt die Kassen- und Rechnungsfüh
 173.52
 Art. 12
 
-Gliederung und Darstellung der Jahresrechnung
+Verwaltungsrat von Zweck- oder Gemeindeverband
 
-Der Administrationsrat ordnet in einem Reglement die Gliederung und Darstellung der Jahresrechnung sowie die Führung und Kontrolle des Haushaltes.
+Für den Verwaltungsrat eines Zweck- oder eines Gemeindeverbandes werden die
+Bestimmungen dieses Erlasses über den Kirchenverwaltungsrat sachgemäss angewendet.
 1
 
-IV. Revision durch den Administrationsrat
+Die nach dem Dekret über das Personalwesen (Personaldekret) angestellten Mitarbeitenden des Zweck- oder des Gemeindeverbandes mit einem Beschäftigungsgrad von mehr als 20 Prozent gehören dem Verwaltungsrat nicht an. Der
+Administrationsrat kann in begründeten Fällen Ausnahmen bewilligen.
+2
+
 Art. 13
 
-(4.)
+Geschäftsprüfungskommission
 
-Zeitpunkt
-
-Die Verwaltung der Kirchgemeinden, Kapellgenossenschaften sowie der unter
-der Aufsicht des Administrationsrates stehenden Klöster und Stiftungen wird in
-der Regel alle vier Jahre aufsichtsrechtlich überprüft.
+Die Geschäftsprüfungskommission als kontrollierendes Organ besteht aus mindestens drei Mitgliedern.
 1
+
+Die nach dem Dekret über das Personalwesen (Personaldekret) angestellten Mitarbeitenden der Kirchgemeinde gehören der Geschäftsprüfungskommission nicht
+an.
+2
+
+Der Kirchenverwaltungsrat kann die Rechnungsprüfung in Absprache mit der
+Geschäftsprüfungskommission mit Leistungsvereinbarung an eine externe Revisionsstelle übertragen. Die Geschäftsprüfungskommission bleibt verantwortliches
+Organ für die Rechnungsprüfung.
+3
 
 Art. 14
 
+Kontrollstelle
+
+Für die Kontrollstelle eines Zweck- oder eines Gemeindeverbandes werden die
+Bestimmungen dieses Erlasses über die Geschäftsprüfungskommission sachgemäss
+angewendet.
+1
+
+Die nach dem Dekret über das Personalwesen (Personaldekret) angestellten Mitarbeitenden des Zweck- oder des Gemeindeverbandes gehören der Kontrollstelle
+nicht an.
+2
+
+Der Verwaltungsrat kann die Rechnungsprüfung in Absprache mit der Kontrollstelle mit Leistungsvereinbarung an eine externe Revisionsstelle übertragen. Die
+Kontrollstelle bleibt verantwortliches Organ für die Rechnungsprüfung.
+3
+
+Art. 15
+
+Konstituierung
+
+Nach Erneuerungswahlen nimmt der neu gewählte Rat folgende Wahlen vor:
+a) Wahl des Vizepräsidenten oder der Vizepräsidentin;
+b) Wahl des Leiters oder der Leiterin Finanzen;
+c) Wahl des Aktuars oder der Aktuarin;
+d) Wahl der Stimmenzähler für Bürgerversammlungen und Urnenabstimmungen;
+1
+
+5
+
+173.52
+e)
+
+Wahl allfälliger Delegierter und Kommissionen sowie Festlegung der Aufgaben und Kompetenzen.
+
+Art. 16
+
+Eid
+
+Die Mitglieder des Kirchenverwaltungsrates, der Geschäftsprüfungskommission
+und des Kirchgemeindeparlaments sowie die Mitglieder des Verwaltungsrates von
+Zweck- und Gemeindeverbänden und der Kontrollstelle leisten den Pflichteid vor
+einem Mitglied des Administrationsrates.
+1
+
+2
+
+In Ausnahmefällen ist das Handgelübde zulässig.
+
+Ein einmal geleisteter Eid gilt auch bei Wiederwahl bzw. Wahl in eine andere
+Funktion.
+3
+
+4
+
+Der Administrationsrat erlässt durch Reglement ergänzende Vorschriften.
+
+Art. 17
+
+Amtsübergabe
+
+Die Amtsübergaben sind durch ein Ratsmitglied zu leiten und protokollarisch
+festzuhalten.
+1
+
+Art. 18
+
+Ergänzende Vorschriften
+
+Der Administrationsrat erlässt durch Reglement ergänzende Vorschriften über
+Aufgaben und Kompetenzen von:
+a) Präsidenten und Präsidentinnen;
+b) Leiter und Leiterinnen Finanzen;
+c) Aktuaren und Aktuarinnen.
+1
+
+Art. 19
+
+Haushalt und Rechnungsführung
+
+Der Haushalt der Kirchgemeinde und des Zweck- oder des Gemeindeverbandes
+ist nach den Grundsätzen der Rechtmässigkeit und der Wirtschaftlichkeit zu führen.
+1
+
+Die Buchhaltung muss das finanzielle Ergebnis und die Vermögenslage klar, vollständig und wahrheitsgetreu darstellen sowie jederzeit eine einwandfreie Kontrolle
+ermöglichen.
+2
+
+Die Übertragung von Verwaltungsvermögen in das Finanzvermögen bedarf der
+Zustimmung des Administrationsrates und des Bischofs.
+3
+
+Die Übertragung von Finanzvermögen in das Verwaltungsvermögen bedarf der
+Zustimmung des Administrationsrates.
+4
+
+6
+
+173.52
+Der Kirchenverwaltungsrat bzw. der Verwaltungsrat des Zweck- oder des
+Gemeindeverbandes leitet und beaufsichtigt die Kassen- und Rechnungsführung.
+5
+
+Der Administrationsrat ordnet in einem Reglement die Gliederung und Darstellung der Jahresrechnung sowie die Führung und Kontrolle des Haushalts.
+6
+
+Art. 20
+
+Finanzplan
+
+Der Kirchenverwaltungsrat und der Verwaltungsrat des Zweck- oder des
+Gemeindeverbandes erstellen einen Finanzplan, der mindestens die Zusammenstellung der Investitionsvorhaben für die nächsten vier dem Budget folgenden
+Jahre enthält.
+1
+
+VII. Revision
+Art. 21
+
+(7.)
+
+Aufsichtsrechtliche Prüfung
+
+Die Verwaltung der Kirchgemeinden, der Zweck- und der Gemeindeverbände,
+der Kapellgenossenschaften sowie der unter der Aufsicht des Administrationsrates
+stehenden Klöster und Stiftungen wird in der Regel alle vier Jahre aufsichtsrechtlich überprüft.
+1
+
+Art. 22
+
 Revisionskreise
 
-Das Gebiet des Konfessionsteils wird für die Durchführung der Revisionen in
-sechs Kreise mit folgender Umgrenzung eingeteilt:
-a) St.Gallen/Rorschach, umfassend das Gebiet der politischen Bezirke 7 St.Gallen
-und Rorschach;
-b) Rheintal, umfassend das Gebiet der politischen Bezirke8 Unter- und Oberrheintal;
-c) Werdenberg/Sargans, umfassend das Gebiet der politischen Bezirke 9 Werdenberg und Sargans;
-d) Linthgebiet, umfassend das Gebiet der politischen Bezirke10 Gaster und See;
-e) Toggenburg, umfassend das Gebiet der politischen Bezirke 11 Ober-, Neu- und
-Alttoggenburg;
-f) Wil/Gossau, umfassend das Gebiet der politischen Bezirke 12 Wil, Untertoggenburg und Gossau.
+Das Gebiet des Katholischen Konfessionsteils wird für die Durchführung der Revisionen in sechs Revisionskreise wie folgt eingeteilt:
+a) Revisionskreis St.Gallen-Rorschach;
+b) Revisionskreis Rheintal;
+c) Revisionskreis Sarganserland-Werdenberg;
+d) Revisionskreis Linthgebiet;
+e) Revisionskreis Toggenburg;
+f) Revisionskreis Wil-Gossau.
 1
 
 Der Administrationsrat teilt zu Beginn der Amtsdauer die Revisionskreise seinen
-Mitgliedern zu.
+Mitgliedern zu und bestimmt die Zugehörigkeit von Kirchgemeinden, Zweck- und
+Gemeindeverbänden, Kapellgenossenschaften, Stiftungen und Frauenklöstern zu
+den jeweiligen Revisionskreisen.
 2
 
-Art. 15
+Art. 23
 
 Durchführung
 
@@ -289,66 +403,56 @@ Der Administrationsrat erlässt durch Reglement Vorschriften über die Durchfüh
 1
 
 7
-8
-9
-10
-11
-12
-
-Siehe Anhang zum GG, sGS 151.2.
-Siehe Anhang zum GG, sGS 151.2.
-Siehe Anhang zum GG, sGS 151.2.
-Siehe Anhang zum GG, sGS 151.2.
-Siehe Anhang zum GG, sGS 151.2.
-Siehe Anhang zum GG, sGS 151.2.
-
-5
 
 173.52
 
-V. Schlussbestimmungen
-Art. 16
+VIII. Archivierung und Aktenführung
+Art. 24
 
-(5.)
+(8.)
 
-Anwendung staatlichen Rechts
+Grundsatz
 
-Soweit dieses Dekret keine Regelung enthält, werden die Vorschriften des staatlichen Rechts sachgemäss angewendet, insbesondere das Gemeindegesetz vom
-23. August 1979.13
+Kirchgemeinden, Zweck- und Gemeindeverbände, Kapellgenossenschaften sowie
+unter der Aufsicht des Administrationsrates stehende Klöster und Stiftungen führen je ein eigenes Archiv.
 1
 
-Art. 17
+Vereinbarungen über gemeinsame Archive oder Archivführung durch Dritte bedürfen der Zustimmung des Administrationsrates.
+2
+
+3
+
+Die vollziehenden Organe sind für die Aktenführung verantwortlich.
+
+4
+
+Der Administrationsrat erlässt durch Reglement ergänzende Vorschriften.
+
+IX. Schlussbestimmungen
+Art. 25
+
+(9.)
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung über das Verwaltungs-, Rechnungs- und Revisionswesen in den
-katholischen Kirchgemeinden des Kantons St.Gallen vom 6. Juni 195014 wird aufgehoben.
+Das Dekret über die Verwaltung und die Revision der katholischen Kirchgemeinden (Verwaltungsdekret) vom 30. Juni 1981 wird aufgehoben.
 1
 
-Art. 18
+Art. 26
 
 Fakultatives Referendum
 
-Dieses Dekret über die Verwaltung und die Revision der katholischen Kirchgemeinden wird gemäss Art. 13 Abs. 1 lit. b der Verfassung des Katholischen Konfessionsteils des Kantons St.Gallen vom 18.September 1979 15 dem fakultativen Referendum unterstellt.
+Dieses Dekret untersteht nach Art. 13bis Abs. 1 Bst. a der Verfassung des Katholischen Konfessionsteils des Kantons St.Gallen vom 18. September 1979 dem fakultativen Referendum.
 1
 
-Art. 19
-
-Rechtskraft und Vollzug
-
-Dieses Dekret tritt mit der Genehmigung durch den Regierungsrat in Rechtskraft
-und wird durch den Administrationsrat in Vollzug gesetzt.
+Art. 27
 1
 
-13
-14
-15
+8
 
-6
+Vollzugsbeginn
 
-sGS 151.2.
-In der Gesetzessammlung nicht veröffentlicht.
-sGS 173.5.
+Der Administrationsrat bestimmt den Vollzugsbeginn dieses Dekrets.
 
 173.52
 
@@ -360,24 +464,22 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-16–71
+2018-063
 
 Erlassdatum Vollzugsbeginn
-30.06.1981
-01.01.1982
+19.06.2018
+01.01.2019
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
-30.06.1981
-01.01.1982
-
-Bestimmung
+Erlassdatum Vollzugsbeginn Bestimmung
+19.06.2018
+01.01.2019
 Erlass
 
 Änderungstyp
 Grunderlass
 
 nGS-Fundstelle
-16–71
+2018-063
 
-7
+9
