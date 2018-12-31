@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736"
 title: "Planungs- und Bauverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/60133/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/60135/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11374"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 736
 Planungs- und Bauverordnung
 (PBV)
-vom 29. Oktober 2013 (Stand 1. Januar 2018)
+vom 29. Oktober 2013 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 52 Absatz 3 des Rohrleitungsgesetzes vom 4. Oktober 1963 1, Artikel
@@ -341,16 +341,14 @@ Energiebonus10
 Für Gebäude erhöht sich die zonengemässe Überbauungsziffer um 5 Prozent, wenn
 a.
 bei Neubauten
-1.
-der Zielwert der Schweizer Norm SN 520 380/1 (Ausgabe 2009) zur thermischen Energie im Hochbau oder
+1. * der Zielwert der Schweizer Norm SN 520 380/1 (Ausgabe 2016) zum Heizwärmebedarf oder
 2.
 eine Zertifizierung des Labels Minergie mit dem Zusatz P oder A erreicht
 wird,
 b.
 bei Umbauten
-1.
-der Neubaugrenzwert der Schweizer Norm SN 520 380/1 (Ausgabe 2009)
-zur thermischen Energie im Hochbau oder
+1. * der Neubaugrenzwert der Schweizer Norm SN 520 380/1 (Ausgabe 2016)
+zum Heizwärmebedarf oder
 2.
 eine Zertifizierung des Labels Minergie erreicht wird.
 2
@@ -1303,9 +1301,8 @@ ein Plan über die Umgebungsgestaltung im Massstab 1:100, in dem namentlich
 die Abstellflächen für Fahrzeuge, die interne Erschliessung, die vorhandenen und
 geplanten Leitungen und die Spielplätze und Freizeitanlagen eingezeichnet und
 vermasst sind,
-d.
-der Nachweis des genügenden Wärmeschutzes und die dazu erforderlichen Angaben für die Berechnung des Wärmeschutzes, nach den Vorgaben der Dienststelle
-Umwelt und Energie,
+d. * der Nachweis der energetischen Massnahmen gemäss den §§ 11–18 des Kantonalen Energiegesetzes vom 14. Dezember 201727 (Energienachweis); liegen diese
+Unterlagen, die den Vorgaben der Dienststelle Umwelt und Energie zu entsprechen haben, noch nicht vor, sind sie spätestens vor Baubeginn nachzureichen,
 e.
 die Pläne für die Abwasseranlagen im Massstab 1:100 mit Vermassung, Höhenkoten und Angaben zum Gefälle und dem verwendeten Material,
 f.
@@ -1317,7 +1314,7 @@ Beilagen,
 h. * Brandschutzpläne für Bauten, die infolge ihrer Nutzung ein erhöhtes Risiko aufweisen, nach den Vorgaben der Gebäudeversicherung,
 i. * detaillierte Berechnungen zum Nachweis der Einhaltung der vorgeschriebenen
 Bauziffern,
-j. * Nachweis der Bodenverwertung gemäss eidgenössischer Abfallverordnung 27,
+j. * Nachweis der Bodenverwertung gemäss eidgenössischer Abfallverordnung 28,
 k. * Angaben über die Art, die Qualität und die Menge der anfallenden Abfälle und
 über die vorgesehene Verwertung und Entsorgung nach den Vorgaben der Dienststelle Umwelt und Energie.
 3
@@ -1326,25 +1323,29 @@ Die Gemeinde kann weitere für die Prüfung und Beurteilung des Bauvorhabens not
 
 Bei Um-, An- und Ausbauten oder anderen Änderungen sind bestehende Bauteile
 schwarz oder grau, neue rot und abzubrechende gelb zu kennzeichnen.
-5
 
-Die Beilagen sind zu datieren und die Pläne mit einer Nummer zu versehen. Beilagen
-und Pläne sind von der Bauherrschaft, den Verfasserinnen und Verfassern sowie den
-Grundeigentümerinnen und -eigentümern zu unterzeichnen.
 27
+28
 
+SRL Nr. 773
 SR 814.600
 
 Nr. 736
 
 25
 
+5
+
+Die Beilagen sind zu datieren und die Pläne mit einer Nummer zu versehen. Beilagen
+und Pläne sind von der Bauherrschaft, den Verfasserinnen und Verfassern sowie den
+Grundeigentümerinnen und -eigentümern zu unterzeichnen.
+
 § 56
 
 Unterzeichnung des Baugesuchs
 Das Baugesuch ist eigenhändig zu unterzeichnen. Das allenfalls zusätzlich elektronisch
 eingereichte Baugesuch ist mit elektronischer Unterschrift nach Artikel 14 Absatz 2 bis
-des Schweizerischen Obligationenrechts vom 30. März 191128 zu versehen.
+des Schweizerischen Obligationenrechts vom 30. März 191129 zu versehen.
 1
 
 2
@@ -1385,20 +1386,20 @@ Einsicht bereitzustellen, sofern sie über die nötige Infrastruktur verfügt.
 In der Bekanntmachung ist auf die Einsprachemöglichkeit während der Auflagefrist
 hinzuweisen.
 
-§ 59
-
-Vernehmlassung
-Den interessierten kantonalen Stellen und, bei Bauten im Sinn von § 157 PBG, der Beratungsstelle für behindertengerechtes Bauen ist mit Beginn der öffentlichen Bekanntmachung Gelegenheit zu geben, zum Baugesuch innert der gesetzten Frist Stellung zu
-nehmen.
-1
-
-28
+29
 
 SR 220
 
 26
 
 Nr. 736
+
+§ 59
+
+Vernehmlassung
+Den interessierten kantonalen Stellen und, bei Bauten im Sinn von § 157 PBG, der Beratungsstelle für behindertengerechtes Bauen ist mit Beginn der öffentlichen Bekanntmachung Gelegenheit zu geben, zum Baugesuch innert der gesetzten Frist Stellung zu
+nehmen.
+1
 
 § 60
 
@@ -1445,16 +1446,16 @@ Kann die Baubewilligung oder eine der weiteren in der gleichen Sache erforderlic
 Bewilligungen oder Verfügungen wegen offensichtlicher Rechtsverletzung nicht erteilt
 werden, entscheidet die Baubewilligungs- oder die kantonale Leit- oder Entscheidsbehörde darüber vorweg mit separater Verfügung.
 
+Nr. 736
+
+27
+
 § 62
 
 Entscheid
 Der Entscheid über das Baugesuch und die Einsprachen oder, wenn in der gleichen Sache weitere Bewilligungen und Verfügungen erforderlich sind, alle Entscheide gleichzeitig und gemeinsam sind der Dienststelle Raum und Wirtschaft in der jeweils verlangten
 Anzahl, mindestens aber dreifach zuzustellen.
 1
-
-Nr. 736
-
-27
 
 2
 
@@ -1497,24 +1498,22 @@ Einsprache zurückgezogen wird.
 3
 
 Im Übrigen gilt für die Kostenfreiheit und -ermässigung § 200 des Gesetzes über die
-Verwaltungsrechtspflege vom 3. Juli 197229.
+Verwaltungsrechtspflege vom 3. Juli 197230.
+
+30
+
+SRL Nr. 40
+
+28
+
+Nr. 736
 
 § 65
 
 Gebühren
 Die kantonalen Behörden erheben für Vorabklärungen, Stellungnahmen und Auskünfte
-in Bau- und Planungssachen Gebühren gemäss § 2 des Gebührentarifs und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 198230.
+in Bau- und Planungssachen Gebühren gemäss § 2 des Gebührentarifs und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 198231.
 1
-
-29
-30
-
-SRL Nr. 40
-SRL Nr. 681
-
-28
-
-Nr. 736
 
 1bis
 
@@ -1533,40 +1532,33 @@ Franken. *
 
 Aufhebung eines Erlasses
 
-Die Planungs- und Bauverordnung vom 27. November 200131 wird aufgehoben.
+Die Planungs- und Bauverordnung vom 27. November 200132 wird aufgehoben.
 
 § 67
 
 Änderung von Erlassen
 
-Die folgenden Erlasse werden gemäss Anhang32 zu dieser Totalrevision geändert:
+Die folgenden Erlasse werden gemäss Anhang33 zu dieser Totalrevision geändert:
 a.
-Umweltschutzverordnung vom 15. Dezember 199833,
+Umweltschutzverordnung vom 15. Dezember 199834,
 b.
-Verordnung zum Schutze des Mauensees und seiner Ufer vom 28. Mai 1962 34,
+Verordnung zum Schutze des Mauensees und seiner Ufer vom 28. Mai 1962 35,
 c.
-Verordnung über Grundeigentümer-Beiträge an öffentliche Werke (Perimeterverordnung) vom 16. Oktober 196935,
+Verordnung über Grundeigentümer-Beiträge an öffentliche Werke (Perimeterverordnung) vom 16. Oktober 196936,
 d.
-Strassenverordnung vom 19. Januar 199636,
-e.
-Reglement über die Wasserversorgung in St. Urban vom 15. Juni 201237,
-f.
-Energieverordnung vom 11. Dezember 199038,
-g.
-Verordnung zum Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht (Gastgewerbeverordnung) vom 30. Januar 1998 39.
+Strassenverordnung vom 19. Januar 199637,
 1
 
 31
 32
-
 33
+
 34
 35
 36
 37
-38
-39
 
+SRL Nr. 681
 G 2001 385 (SRL Nr. 736)
 Die Erlassänderungen, die der Regierungsrat am 29. Oktober 2013 zusammen mit der Planungsund Bauverordnung beschlossen hat, bilden gemäss § 67 einen Bestandteil dieser Verordnung. Sie
 wurden in einem Anhang wiedergegeben, der am 16. November 2013 in der Gesetzessammlung
@@ -1576,26 +1568,50 @@ SRL Nr. 701
 SRL Nr. 711b
 SRL Nr. 732
 SRL Nr. 756
-SRL Nr. 771a
-SRL Nr. 774
-SRL Nr. 981
 
 Nr. 736
 
 29
 
+Reglement über die Wasserversorgung in St. Urban vom 15. Juni 201238,
+Energieverordnung vom 11. Dezember 199039,
+Verordnung zum Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht (Gastgewerbeverordnung) vom 30. Januar 1998 40.
+
+e.
+f.
+g.
+
 § 68
 
 Übergangsbestimmung
-Die §§ 8–19, 23–26 und 42 der Planungs- und Bauverordnung vom 27. November
-2001, Stand 1. Oktober 2011, haben in den einzelnen Gemeinden bis zum Inkrafttreten
-der Bestimmungen gemäss § 69 Absatz 2 weiterhin Geltung. Sie sind im Anhang zu dieser Verordnung aufgeführt.
+Die §§ 8–10 Absatz 1, 11–19, 23–26 und 42 der Planungs- und Bauverordnung vom
+27. November 2001, Stand 1. Oktober 2011, haben in den einzelnen Gemeinden bis zum
+Inkrafttreten der Bestimmungen gemäss § 69 Absatz 2 weiterhin Geltung. Sie sind im
+Anhang zu dieser Verordnung aufgeführt. *
 1
 
 2
 
 Das Recht auf Realisierung übertragener Ausnützung im Sinn von § 14 der aufgehobenen Planungs- und Bauverordnung verwirkt mit der gemeindeweisen Einführung der
 Überbauungsziffer. *
+3
+
+Bis zur gemeindeweisen Inkraftsetzung der neuen Bestimmungen gemäss § 69 Absatz
+2 werden bei der Berechnung der Ausnützungsziffer 5 Prozent der anrechenbaren Geschossflächen nicht angerechnet, wenn *
+a.
+bei Neubauten
+1.
+der Zielwert der Schweizer Norm SN 520 380/1 (Ausgabe 2016) zum Heizwärmebedarf oder
+2.
+eine Zertifizierung des Labels Minergie mit dem Zusatz P oder A erreicht
+wird,
+b.
+bei Umbauten
+1.
+der Neubaugrenzwert der Schweizer Norm SN 520 380/1 (Ausgabe 2016)
+zum Heizwärmebedarf oder
+2.
+eine Zertifizierung des Labels Minergie erreicht wird.
 
 § 69
 
@@ -1606,11 +1622,27 @@ Die Verordnung tritt mit Ausnahme der in Absatz 2 angeführten Paragrafen am 1. 
 2
 
 Die §§ 11–18 sowie 34–36 werden mit separatem Beschluss gemeindeweise in Kraft
-gesetzt.40
+gesetzt.41
+
+38
+39
+40
+41
+
+SRL Nr. 771a
+SRL Nr. 774
+SRL Nr. 981
+Die Gemeinden, in denen diese Bestimmungen in Kraft sind, sind mit dem Zeitpunkt des jeweiligen
+Inkrafttretens im Beschluss SRL Nr. 736a aufgeführt. Der Regierungsrat erlässt den Beschluss mit der
+Bezeichnung der ersten Gemeinde, in der die neuen Bestimmungen gelten.
+
+30
+
+Nr. 736
 
 Anhang 1: Weiter geltende Bestimmungen der
 aufgehobenen Planungs- und Bauverordnung
-gemäss § 6841
+gemäss § 6842
 § A1-8
 1
 
@@ -1618,22 +1650,6 @@ Berechnung
 Die Ausnützungsziffer wird wie folgt berechnet:
 
 Ausnützungsziffer = anrechenbare Geschossflächen / anrechenbare Grundstücksfläche
-
-40
-
-41
-
-Die Gemeinden, in denen diese Bestimmungen in Kraft sind, sind mit dem Zeitpunkt des jeweiligen
-Inkrafttretens im Beschluss SRL Nr. 736a aufgeführt. Der Regierungsrat erlässt den Beschluss mit der
-Bezeichnung der ersten Gemeinde, in der die neuen Bestimmungen gelten.
-Der Kanton Luzern trat auf den 1. Januar 2014 der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB) vom 22. September 2005 [SRL Nr. 737 (G 2013 481)] bei und passte
-auf dieses Datum hin das Planungs- und Baugesetz (PBG) (K 2013 1885 und G 2013 490) und mittels Neuerlass die Planungs- und Bauverordnung (PBV) (G 2013 523) an diese Vereinbarung an. Gemäss § 68 PBV vom 29. Oktober 2013 gelten für die Gemeinden die folgenden älteren Bestimmungen der PBV, Stand 1. Oktober 2011, bis zu ihrer gemeindeweisen Aufhebung beziehungsweise der
-gemeindeweisen Inkraftsetzung von neuen Bestimmungen durch den Regierungsrat (vgl. SRL
-Nr. 736a) weiter.
-
-30
-
-Nr. 736
 
 § A1-9
 
@@ -1663,21 +1679,33 @@ Untergeschosse der durch eine Staffelung versetzten, mindestens zweigeschossigen
 c.
 Brennstofflager- und Heizräume sowie Wärmespeicher in Untergeschossen, die
 gemäss § 138 Absatz 1 PBG nicht zu den Vollgeschossen zählen,
+1
+
+42
+
+Der Kanton Luzern trat auf den 1. Januar 2014 der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB) vom 22. September 2005 [SRL Nr. 737 (G 2013 481)] bei und passte
+auf dieses Datum hin das Planungs- und Baugesetz (PBG) (K 2013 1885 und G 2013 490) und mittels Neuerlass die Planungs- und Bauverordnung (PBV) (G 2013 523) an diese Vereinbarung an. Gemäss § 68 PBV vom 29. Oktober 2013 gelten für die Gemeinden die folgenden älteren Bestimmungen der PBV, Stand 1. Oktober 2011, bis zu ihrer gemeindeweisen Aufhebung beziehungsweise der
+gemeindeweisen Inkraftsetzung von neuen Bestimmungen durch den Regierungsrat (vgl. SRL
+Nr. 736a) weiter.
+
+Nr. 736
 d.
+
+e.
+f.
+g.
+2
+…*
+
+31
+
 verglasten Balkone, Veranden und Wintergärten bis zu 15 Prozent der anrechenbaren Geschossflächen der zugehörigen Wohnung; sie dürfen keine heiztechnischen
 Einrichtungen haben und müssen gegenüber den anrechenbaren Räumen abgeschlossen sein,
-e.
 Räume für Velos und Motorfahrräder sowie für Kinderwagen,
-f.
 in der Baubewilligung vorgeschriebenen Pflichtabstellflächen für Motorfahrzeuge,
 soweit sie nicht gewerblichen Zwecken dienen, sowie der Eingänge und Zufahrten
 dazu,
-g.
 Dachgeschosse, soweit ihre lichte Raumhöhe weniger als 1,5 m beträgt.
-2
-Ist ein Gebäude Minergie-zertifiziert oder werden mindestens 75 Prozent des Wärmebedarfs für Heizungen und Warmwasser mit erneuerbaren Energien gedeckt, werden 5
-Prozent der anrechenbaren Geschossflächen nicht angerechnet.
-1
 
 § A1-11
 
@@ -1692,17 +1720,11 @@ Umbauten,
 2.
 5 m² pro Geschoss für den Lift bei Erweiterungen und neubauähnlichen
 Umbauten,
-1
-
-Nr. 736
 b.
-c.
-
-31
-
 bei grösseren industriellen und gewerblichen Bauten und Anlagen
 1.
 1,5 m² für das WC bei Erweiterungen und neubauähnlichen Umbauten,
+c.
 bei Mehrfamilienhäusern
 1.
 5 m² pro Geschoss für den Lift bei Erweiterungen und neubauähnlichen
@@ -1712,6 +1734,7 @@ Umbauten und bei Neubauten, die bis zu drei Geschosse aufweisen,
 aufweisen,
 3.
 1 m² pro Wohnung für das Badezimmer oder das WC bei Neubauten, Erweiterungen und neubauähnlichen Umbauten.
+1
 
 § A1-12
 
@@ -1730,6 +1753,10 @@ Wälder und Gewässer.
 Die für die Erschliessung notwendigen Zu- und Wegfahrten, die Wohnstrassen, die
 Fusswege und die offenen Pflichtabstellflächen für Fahrzeuge werden angerechnet.
 1
+
+32
+
+Nr. 736
 
 3
 
@@ -1759,10 +1786,6 @@ anderes Baugrundstück übertragen werden, wenn die beiden Grundstücke benachba
 sind, in der gleichen Bauzone liegen und der Zonencharakter gewahrt bleibt.
 1
 
-32
-
-Nr. 736
-
 2
 
 Im Bereich der Grundstücksgrenze liegende Privatstrassen und Wege sowie kleinere
@@ -1789,10 +1812,14 @@ Ein- und Zweizimmerwohnungen und von insgesamt mindestens 7 m² für Mieterinnen
 und Mieter grösserer Wohnungen aufzuweisen.
 1
 
+Nr. 736
+
+33
+
 § A1-16
 
 Bestehende anrechenbare Geschossflächen
-Bestehende, am 1. Januar 1996 mit der Änderung der Vollzugsverordnung zum Planungs- und Baugesetz vom 19. Dezember 199542 anrechenbar gewordene Geschossflächen dürfen genutzt oder benutzbar gemacht werden, auch wenn infolge dieser Änderung die massgebliche Ausnützungsziffer überschritten ist.
+Bestehende, am 1. Januar 1996 mit der Änderung der Vollzugsverordnung zum Planungs- und Baugesetz vom 19. Dezember 199543 anrechenbar gewordene Geschossflächen dürfen genutzt oder benutzbar gemacht werden, auch wenn infolge dieser Änderung die massgebliche Ausnützungsziffer überschritten ist.
 1
 
 § A1-17
@@ -1813,14 +1840,6 @@ das gewachsene, tiefer gelegte oder aufgeschüttete Terrain nicht oder um wenige
 m überragen, sind bei der überbaubaren Grundfläche so weit mitzuberücksichtigen, wie
 sie natürlich belichtete Wohn- und Arbeitsräume enthalten.
 1
-
-42
-
-G 1995 540
-
-Nr. 736
-
-33
 
 2
 
@@ -1854,6 +1873,13 @@ Für das Verbot der mehrfachen Berücksichtigung der gleichen Grundstücksfläch
 
 Für die Übertragung des Rechts auf die nicht beanspruchte überbaubare Grundfläche
 eines Grundstücks auf ein anderes Baugrundstück gilt sinngemäss § 14.
+43
+
+G 1995 540
+
+34
+
+Nr. 736
 
 § A1-23
 1
@@ -1884,10 +1910,6 @@ Berechnung
 Der Versiegelungsanteil wird wie folgt berechnet:
 
 Versiegelungsanteil = versiegelte Flächen / ganze Grundstücksfläche
-
-34
-
-Nr. 736
 
 § A1-26
 
@@ -1923,6 +1945,8 @@ Ingress
 § 13 Abs. 1, b.
 § 13 Abs. 1, c.
 § 13a
+§ 14 Abs. 1, a., 1.
+§ 14 Abs. 1, b., 1.
 § 14a
 § 16 Abs. 1
 § 16 Abs. 2
@@ -1944,13 +1968,17 @@ Titel 3a
 § 54 Abs. 2, ibis.
 § 54 Abs. 2, l.
 § 54 Abs. 2, m.
+§ 55 Abs. 2, d.
 § 55 Abs. 2, h.
 § 55 Abs. 2, i.
 § 55 Abs. 2, j.
 § 55 Abs. 2, k.
 § 65 Abs. 1bis
 § 65 Abs. 2
+§ 68 Abs. 1
 § 68 Abs. 2
+§ 68 Abs. 3
+§ A1-10 Abs. 2
 
 Beschlussdatum
 29.10.2013
@@ -1963,6 +1991,8 @@ Beschlussdatum
 28.06.2016
 28.06.2016
 28.06.2016
+25.09.2018
+25.09.2018
 28.06.2016
 01.12.2017
 01.12.2017
@@ -1984,13 +2014,17 @@ Beschlussdatum
 01.12.2017
 24.11.2015
 24.11.2015
+25.09.2018
 01.12.2017
 01.12.2017
 01.12.2017
 01.12.2017
 17.02.2017
 17.02.2017
+25.09.2018
 28.06.2016
+25.09.2018
+25.09.2018
 
 Inkrafttreten
 01.01.2014
@@ -2003,6 +2037,8 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
+01.01.2019
+01.01.2019
 01.08.2016
 01.01.2018
 01.01.2018
@@ -2024,13 +2060,17 @@ Inkrafttreten
 01.01.2018
 01.01.2016
 01.01.2016
+01.01.2019
 01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
 01.03.2017
 01.03.2017
+01.01.2019
 01.08.2016
+01.01.2019
+01.01.2019
 
 Änderung
 Erstfassung
@@ -2043,34 +2083,40 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
 eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
 geändert
 geändert
 eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
 geändert
 geändert
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
+aufgehoben
 
 Fundstelle G
 G 2013 523
@@ -2083,6 +2129,8 @@ G 2016 120
 G 2016 120
 G 2016 120
 G 2016 120
+G 2018-056
+G 2018-056
 G 2016 120
 G 2017-105
 G 2017-105
@@ -2104,13 +2152,17 @@ G 2017-105
 G 2017-105
 G 2015 346
 G 2015 346
+G 2018-056
 G 2017-105
 G 2017-105
 G 2017-105
 G 2017-105
 G 2017-044
 G 2017-044
+G 2018-056
 G 2016 120
+G 2018-056
+G 2018-056
 
 36
 
@@ -2156,6 +2208,12 @@ Beschlussdatum
 01.12.2017
 01.12.2017
 01.12.2017
+25.09.2018
+25.09.2018
+25.09.2018
+25.09.2018
+25.09.2018
+25.09.2018
 
 Inkrafttreten
 01.01.2014
@@ -2196,6 +2254,12 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
@@ -2236,6 +2300,12 @@ Titel 3a
 § 55 Abs. 2, i.
 § 55 Abs. 2, j.
 § 55 Abs. 2, k.
+§ 14 Abs. 1, a., 1.
+§ 14 Abs. 1, b., 1.
+§ 55 Abs. 2, d.
+§ 68 Abs. 1
+§ 68 Abs. 3
+§ A1-10 Abs. 2
 
 Änderung
 Erstfassung
@@ -2276,6 +2346,12 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
 
 Fundstelle G
 G 2013 523
@@ -2316,3 +2392,9 @@ G 2017-105
 G 2017-105
 G 2017-105
 G 2017-105
+G 2018-056
+G 2018-056
+G 2018-056
+G 2018-056
+G 2018-056
+G 2018-056
