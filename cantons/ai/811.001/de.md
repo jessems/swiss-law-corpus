@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "811.001"
 title: "Standeskommissionsbeschluss über die medizinischen Berufe"
 lang: "de"
-version: "2016-05-24"
-source: "https://www.lexfind.ch/tolv/2898/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/244202/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/926"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ Kanton Appenzell Innerrhoden
 
 Standeskommissionsbeschluss über die
 medizinischen Berufe
-vom 27. Juni 2000 (Stand 24. Mai 2016)
+vom 4. Dezember 2018 (Stand 1. Januar 2019)
 Die Standeskommission des Kantons Appenzell I.Rh.,
-gestützt auf Art. 1 Abs. 3 der Verordnung zum Gesundheitsgesetz vom
-27. März 2000, *
+gestützt auf Art. 14 Abs. 1 und 2 sowie Art. 16a des Gesundheitsgesetzes
+vom 26. April 1998,
 beschliesst:
 
 I. Allgemeine Bestimmungen
@@ -32,190 +32,203 @@ Dieser Beschluss regelt:
 a)
 b)
 c)
-d)
 
-die selbstständige Ausübung der medizinischen Berufe;
-Zulassung von Stellvertretern1) und Assistenten;
-die Führung einer Privatapotheke;
-die Übertragung von Befugnissen auf den Kantonsarzt, den Kantonstierarzt und den Kantonsapotheker.
+Art. 2
 
-Art. 2 *
+die Ausübung der medizinischen Berufe in eigener fachlicher Verantwortung;
+die Ersatzabgabe bei einer Befreiung vom Notfalldienst;
+die Übertragung von Befugnissen auf die Kantonsärztin oder den
+Kantonsarzt, die Kantonstierärztin oder den Kantonstierarzt und die
+Kantonsapothekerin oder den Kantonsapotheker.
+Berufsausübung in eigener fachlicher Verantwortung
 
-Mitteilungspflicht
-
-Eröffnung, Verlegung und Aufgabe der Praxen und Apotheken sind dem
-Gesundheits- und Sozialdepartement (nachfolgend Departement genannt)
-mitzuteilen.
+Als Medizinalperson in eigener fachlicher Verantwortung tätig sein darf,
+wer die Berufsausübungsbewilligung des Kantons besitzt.
 1
 
-Art. 3 *
+Art. 3
 
-1)
+Bewilligungsvoraussetzungen
 
-…*
+Für die Erteilung der Berufsausübungsbewilligung sind die Voraussetzungen der Bundesgesetzgebung über die universitären Medizinalberufe
+massgebend.
+1
 
-Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+Zusätzlich muss der Nachweis der für die Ausübung des Berufes notwendigen Infrastruktur, wie Räumlichkeiten, Einrichtungen und Apparate gemäss
+den Richtlinien der anerkannten Berufsverbände, erbracht werden.
+2
 
 1
 * vgl. Änderungstabelle am Schluss des Erlasses
 
 811.001
-
-Kanton Appenzell Innerrhoden
-
-II. Ärzte
 Art. 4
 
-Praxisführung
+Kanton Appenzell Innerrhoden
+Sprachkenntnisse
 
-Der Arzt darf in einer Einzel- oder Gemeinschaftspraxis selbstständig tätig
-sein, wenn er über die Bewilligung zur selbstständigen Berufsausübung verfügt und vorwiegend selber in der Praxis arbeitet. Ausgenommen sind
-Betriebe von Kranken- und Kuranstalten. *
+Die gesuchstellende Person hat, sofern die Aus- und Weiterbildung nicht
+mehrheitlich in der deutschen Sprache erfolgt sind, ein international anerkanntes Sprachdiplom in Deutsch der Niveaustufe B2 gemäss dem gemeinsamen europäischen Referenzrahmen für Sprachen nachzuweisen.
 1
 
+Art. 5
+
+Anstellung von Mitarbeitenden
+
+Bewilligungsinhaberinnen und Bewilligungsinhaber dürfen keine Gesundheitsfachpersonen, die eine der Bewilligungspflicht unterstellte Tätigkeit ausüben, anstellen:
+1
+
+a)
+b)
+c)
+
+welche die bundesrechtlichen und kantonalen Bewilligungsvoraussetzungen zur Berufsausübung in eigener fachlicher Verantwortung
+nicht erfüllen;
+denen die Berufsausübungsbewilligung in einem Kanton oder in einem anderen Land entzogen wurde;
+denen gegenüber ein Berufsausübungsverbot ausgesprochen wurde.
+
+Ausgenommen sind Anstellungen für die Dauer der Erlangung eines eidgenössischen oder gesamtschweizerisch anerkannten Diploms, eines eidgenössischen Weiterbildungstitels oder der eidgenössischen Anerkennung des
+ausländischen Diploms oder Weiterbildungstitels.
 2
-
-Die Auskündigung darf zu keinen Täuschungen Anlass geben.
-
-Art. 5 *
-
-Meldungen
-
-Der Arzt meldet dem Kantonsarzt unverzüglich übertragbare Krankheiten
-im Rahmen der Verordnung des EDI über die Meldung von Beobachtungen
-übertragbarer Krankheiten des Menschen vom 1. Dezember 2015 sowie
-weitere Feststellungen von besonderem gesundheitspolizeilichen Interesse.
-1
 
 Art. 6
 
-Krankengeschichte
+Berufsausübung unter fachlicher Verantwortung
 
-Der Arzt führt über die Patienten eine Krankengeschichte, welche Auskunft
-über die Diagnose, die Behandlung und die verordneten Heilmittel gibt.
+Medizinalpersonen ohne Berufsausübungsbewilligung dürfen bewilligungspflichtige Tätigkeiten ausüben, wenn die Verantwortung für ihre Tätigkeit
+wahrgenommen wird:
 1
-
-Sie muss während mindestens zehn Jahren aufbewahrt werden. In begründeten Fällen kann der Kantonsarzt im Einvernehmen mit dem Departement
-und gegen Übernahme der Kosten die amtliche Aufbewahrung verfügen.
-2
-
-Vorbehalten bleiben bundesrechtliche Bestimmungen betreffend die Aufbewahrung von medizinischen Daten. *
-3
-
-Art. 7
-
-Stellvertreter *
-
-Ist ein praktizierender Arzt wegen Krankheit, Militär-, Zivil- und Zivilschutzdienst, Ferien oder aus einem anderen wichtigen Grunde vorübergehend
-verhindert, seinen Beruf auszuüben, so ist er befugt, sich unter Meldung an
-das Departement auf seine Verantwortung vertreten zu lassen.
-1
-
-2
-
-Der Stellvertreter wird zugelassen, wenn er:
 
 a)
 b)
 
+bei Human-Ärztinnen und Human-Ärzten von einer Person, die über
+einen Facharzttitel in dem Fachgebiet verfügt, in dem sie die Verantwortung für die Tätigkeit für eine Ärztin oder einen Arzt übernimmt.
+bei den übrigen Medizinalpersonen von einer Person des gleichen
+Berufs.
+
+Die die Verantwortung wahrnehmende Person muss über die Berufsausübungsbewilligung des Kantons verfügen. Die Verantwortungsübernahme
+muss vor Tätigkeitsbeginn schriftlich festgehalten werden.
 2
 
-die Voraussetzungen für die selbstständige Berufsausübung erfüllt,
-oder
-an einer schweizerischen medizinischen Fakultät immatrikuliert ist
-und wenigstens die Hälfte des Wahlstudienjahres abgeschlossen hat.
-In diesem Fall wird die Zulassung für längstens drei Monate erteilt.
+Art. 5 dieses Erlasses ist sinngemäss anwendbar, auch wenn kein Arbeitsverhältnis zwischen der unterstellten Person und der die Verantwortung
+wahrnehmenden Person besteht. Die Verantwortung wahrnehmende Person
+ist für die Einhaltung dieser Voraussetzungen verantwortlich.
+3
+
+2
 
 Kanton Appenzell Innerrhoden
+Art. 7
 
 811.001
 
-Dauert die Vertretung länger als sechs Monate, so ist die Bewilligung des
-Departementes einzuholen.
+Besondere Berufspflicht fachverantwortlicher Personen
+
+Wer die Verantwortung für die Tätigkeit von anderen Personen übernimmt,
+hat dafür zu sorgen, dass die unterstellten Personen ihren Beruf sorgfältig
+und gewissenhaft ausüben, sich an die Grenzen ihrer Kompetenzen halten,
+die ihnen übertragenen Tätigkeiten beherrschen und die beruflichen Kenntnisse, Fähigkeiten und Fertigkeiten durch ihrem Tätigkeitsgebiet entsprechende Fortbildung vertiefen, erweitern und verbessern.
+1
+
+Es dürfen nur Verrichtungen übertragen werden, zu deren Beaufsichtigung
+die übertragende Person befähigt ist und die nicht durch sie persönlich verrichtet werden müssen.
+2
+
+Die verantwortliche Medizinalperson oder ihre Stellvertretung hat in der Regel während der Öffnungszeiten des Betriebes oder der Praxis anwesend zu
+sein und muss auch bei ihrer Abwesenheit eine genügende Aufsicht sicherstellen.
 3
 
-Art. 8 *
+Art. 8
 
-Assistenten
+Ankündigung
 
-Praxisberechtigte Ärzte sind befugt, unter Meldung an das Departement
-auf ihre Verantwortung Assistenten anzustellen, sofern diese die an einen
-Vertreter gestellten Anforderungen gemäss Art. 10 und 11 des Gesundheitsgesetzes vom 26. April 1998 (nachfolgend Gesetz genannt) erfüllen.
+Bei der Ankündigung der Leistungserbringung durch Medizinalpersonen
+dürfen keine Heilversprechen abgegeben werden.
 1
+
+Es dürfen nur die vom Bundesrecht anerkannten Berufsbezeichnungen
+und Titel verwendet werden.
+2
 
 Art. 9
 
-Verweigerung
+Patientendokumentation
 
-Die Zulassung oder Bewilligung kann verweigert werden, wenn der Arzt
-wiederholt oder in schwerer Weise seine Aufsichtspflichten gegenüber Stellvertretern im Sinne von Art. 7 Abs. 2 lit. b dieses Beschlusses oder Assistenten verletzt hat.
+Von jeder Patientin und jedem Patienten ist eine laufend nachzuführende
+Dokumentation anzulegen. Daraus muss unmittelbar ersichtlich sein, welche
+Person einen Eintrag vorgenommen oder veranlasst hat.
 1
 
-Art. 10
-
-Fortführung der Praxis im Todesfall
-
-Die Erben eines verstorbenen Arztes sind berechtigt, dessen Praxis mit
-Bewilligung des Departementes durch einen gemäss Art. 10 und 11 des Gesetzes zur Vertretung berechtigten Arztes während sechs Monaten weiterführen zu lassen. Diese Frist kann aus wichtigen Gründen verlängert werden.
-1
-
-III. Tierärzte
-Art. 11
-
-Praxisführung
-
-Der Tierarzt darf in einer Einzel- oder Gemeinschaftspraxis selbstständig
-tätig sein, wenn er über die Bewilligung zur selbstständigen Berufsausübung
-verfügt und vorwiegend selber in der Praxis arbeitet. *
-1
-
+Die Patientendokumentation kann schriftlich oder elektronisch geführt werden. Sie gibt insbesondere Auskunft über Untersuchungen, Diagnose,
+Therapie, Pflege und Behandlungsmassnahmen.
 2
 
-Die Auskündigung darf zu keinen Täuschungen Anlass geben.
+Die Dokumentation ist während mindestens 10 Jahren nach Abschluss der
+letzten Behandlung aufzubewahren.
+3
+
+Die Bewilligungsinhaberin oder der Bewilligungsinhaber sorgt dafür, dass
+die Dokumentation auch nach ihrem oder seinem Tod oder nach der Aufgabe des Berufs oder Betriebs für die Patientinnen und Patienten unter Wahrung des Berufsgeheimnisses zugänglich bleibt.
+4
 
 3
 
 811.001
-Art. 12
 
 Kanton Appenzell Innerrhoden
-Stellvertreter *
 
-Ist ein praktizierender Tierarzt wegen Krankheit, Militär-, Zivil- und Zivilschutzdienst, Ferien oder aus einem anderen wichtigen Grunde vorübergehend verhindert, seinen Beruf auszuüben, so ist er befugt, sich unter Meldung an das Departement auf seine Verantwortung vertreten zu lassen.
+Stirbt eine Bewilligungsinhaberin oder ein Bewilligungsinhaber oder wird
+ein Betrieb geschlossen, kann die Dokumentation dem Gesundheits- und
+Sozialdepartment gegen eine Gebühr zur Aufbewahrung übergeben werden.
+Die Gebühr ist vom Nachlass der verstorbenen Person oder vom Betrieb zu
+tragen.
+5
+
+Art. 10
+
+Pflichten gegenüber der Aufsichtsbehörde
+
+Bewilligungsinhaberinnen und Bewilligungsinhaber sowie ihre Hilfspersonen haben dem Departement und den von ihm beauftragten Dritten jederzeit
+zwecks Durchführung von Kontrollen den Zugang zu den Räumlichkeiten,
+Einrichtungen und Aufzeichnungen zu gewähren sowie die notwendigen
+Auskünfte zu erteilen.
 1
 
-Als Stellvertreter wird zugelassen, wer die Voraussetzungen für die selbstständige Berufsausübung erfüllt.
-2
+Art. 11
 
-Dauert die Vertretung länger als sechs Monate, so ist die Bewilligung des
-Departementes einzuholen.
-3
+Amtliche Verrichtungen
+
+Medizinalpersonen, die über eine Berufsausübungsbewilligung des
+Kantons verfügen, können verpflichtet werden, amtsärztliche und andere
+amtlich angeordnete gesundheitspolizeiliche Verrichtungen vorzunehmen.
+1
+
+Art. 12
+
+Mitteilungspflicht
+
+Die Inhaberin oder der Inhaber einer Berufsausübungsbewilligung meldet
+dem Departement:
+1
+
+a)
+b)
+c)
+
+jede Änderung einer für die Erteilung der Bewilligung massgebenden
+Tatsache;
+wesentliche Änderungen der betrieblichen Einrichtungen;
+die Eröffnung, Verlegung und Aufgabe der Praxis oder der Apotheke.
 
 Art. 13
 
-Assistenten
+Ersatzabgabe
 
-Praxisberechtigte Tierärzte sind befugt, unter Meldung an das Departement auf ihre Verantwortung Assistenten anzustellen, sofern diese die an
-einen Vertreter gestellten Anforderungen gemäss Art. 10 und 11 des Gesetzes erfüllen.
-1
-
-Assistenten und Praxisvertreter dürfen nur mit Bewilligung des Kantonstierarztes amtliche Tätigkeiten ausüben.
-2
-
-Art. 14
-
-Verweigerung
-
-Die Zulassung oder Bewilligung kann verweigert werden, wenn der Tierarzt
-wiederholt oder in schwerer Weise seine Aufsichtspflichten gegenüber Stellvertretern oder Assistenten verletzt hat.
-1
-
-Art. 15
-
-Fortführung der Praxis im Todesfall
-
-Die Erben eines verstorbenen Tierarztes sind berechtigt, dessen Praxis mit
-Bewilligung des Departementes durch einen gemäss Art. 10 und 11 des Gesetzes berechtigten Tierarzt während sechs Monaten weiterführen zu lassen. Diese Frist kann aus wichtigen Gründen verlängert werden.
+Die volle Grundersatzabgabe bei einer Befreiung von der Mitwirkung am
+Notfalldienst gemäss Art. 16ff. Gesundheitsgesetz darf durch die zuständige
+Standesorganisation auf einen Betrag von Fr. 4'000.-- bis Fr. 6'000.-- pro
+Jahr festgesetzt werden.
 1
 
 4
@@ -224,166 +237,68 @@ Kanton Appenzell Innerrhoden
 
 811.001
 
-IV. Zahnärzte
-Art. 16
+II. Besondere Bestimmungen für Ärztinnen und Ärzte
+Art. 14
 
-Praxisführung
+Meldungen
 
-Der Zahnarzt darf in einer Einzel- oder Gemeinschaftspraxis selbstständig
-tätig sein, wenn er über die Bewilligung zur selbstständigen Berufsausübung
-verfügt und vorwiegend selber in der Praxis arbeitet. *
+Die Meldung von Beobachtungen übertragbarer Krankheiten des Menschen gemäss Bundesgesetzgebung sowie weitere Feststellungen von besonderem gesundheitspolizeilichen Interesse müssen unverzüglich der Kantonsärztin oder dem Kantonsarzt gemeldet werden.
 1
 
-2
-
-Die Auskündigung darf zu keinen Täuschungen Anlass geben.
-
-Art. 17
-
-Krankengeschichte
-
-Der Zahnarzt führt über die Patienten eine Krankengeschichte. Sie gibt
-Auskunft über die Diagnose, Behandlung und verordnete Heilmittel. Sie
-muss während mindestens zehn Jahren aufbewahrt werden. In begründeten
-Fällen kann der Kantonsarzt im Einvernehmen mit dem Departement und
-gegen Übernahme der Kosten die amtliche Aufbewahrung verfügen.
-1
-
-Art. 18
-
-Stellvertreter *
-
-Ist ein praktizierender Zahnarzt wegen Krankheit, Militär-, Zivil- und Zivilschutzdienst, Ferien oder aus einem anderen wichtigen Grunde vorübergehend verhindert, seinen Beruf auszuüben, so ist er befugt, sich unter Meldung an das Departement auf seine Verantwortung vertreten zu lassen.
-1
-
-Als Stellvertreter wird zugelassen, wer die Voraussetzungen für die selbstständige Berufsausübung erfüllt.
-2
-
-Dauert die Vertretung länger als sechs Monate, so ist die Bewilligung des
-Departementes einzuholen.
-3
-
-Art. 19
-
-Assistenten
-
-Praxisberechtigte Zahnärzte können unter Meldung an das Departement
-auf ihre Verantwortung Assistenten anstellen, sofern diese die an einen Vertreter gestellten Anforderungen gemäss Art. 10 und 11 des Gesetzes erfüllen.
-1
-
-Studierende der Zahnheilkunde dürfen höchstens auf die Dauer von sechs
-Monaten angestellt werden.
-2
-
-5
-
-811.001
-Art. 20
-
-Kanton Appenzell Innerrhoden
-Verweigerung
-
-Die Zulassung oder Bewilligung kann verweigert werden, wenn der Zahnarzt wiederholt oder in schwerer Weise seine Aufsichtspflichten gegenüber
-Stellvertretern oder Assistenten verletzt hat.
-1
-
-Art. 21 *
-
-…
-
-Art. 22
-
-Fortführung der Praxis im Todesfall
-
-Die Erben eines verstorbenen Zahnarztes sind berechtigt, dessen Praxis
-mit Bewilligung des Departementes durch eine gemäss Art. 10 und 11 des
-Gesetzes zur Vertretung befugte Person während sechs Monaten weiterführen zu lassen. Diese Frist kann aus wichtigen Gründen verlängert werden,
-sofern der Vertreter ein eidgenössisch diplomierter oder gleichgestellter
-Zahnarzt ist.
-1
-
-V. Apotheker
-Art. 23 *
-
-…
-
-Art. 24 *
-
-…
-
-Art. 25
-
-Stellvertreter *
-
-1
-
-Als Stellvertreter wird zugelassen, wer:
-
-a)
-b) *
-c) *
-
-die Voraussetzungen für die selbstständige Berufsausübung erfüllt;
-…
-…
-
-Der Stellvertreter nimmt die gleiche fachliche Verantwortung wie der Apotheker wahr.
-2
-
-Art. 26
-
-Verweigerung
-
-Die Zulassung kann verweigert werden, wenn der Apotheker wiederholt
-oder in schwerer Weise seine Aufsichtspflichten gegenüber Stellvertretern
-verletzt hat.
-1
-
-6
-
-Kanton Appenzell Innerrhoden
-Art. 27 *
-
-…
-
-Art. 28
+III. Besondere Bestimmungen für Apothekerinnen und
+Apotheker
+Art. 15
 
 Einbezug einer Drogerie
 
-811.001
-
-Die Apotheke kann ohne zusätzliche Bewilligung als Apotheke und Drogerie geführt werden.
+Eine Apotheke kann ohne zusätzliche Bewilligung als Apotheke und Drogerie geführt werden.
 1
 
-Art. 29
+Art. 16
 
-Anwesenheit
+Impfungen
 
-Der verantwortliche Apotheker oder sein Stellvertreter hat in der Regel
-während der Öffnungszeiten des Betriebes oder der Praxis anwesend zu
-sein.
+Apothekerinnen und Apotheker dürfen ohne ärztliche Verschreibung impfen, wenn:
 1
-
-Art. 30
-1
-
-Überwachung
-
-Der Apotheker überwacht:
 
 a)
 b)
 c)
+d)
+e)
+2
 
-Herstellung und Abgabe von Arzneimitteln im Bereich der Rezeptur;
-Abgabe apothekenpflichtiger Arzneimittel;
-Beratung über Arzneimittel.
+sie über eine Bewilligung zur Berufsausübung verfügen;
+sie eine schweizerisch anerkannte spezifische Impfausbildung absolviert haben;
+die zu impfende Personen mindestens 16 Jahre alt sind;
+die zu impfenden Personen kein besonderes Impfrisiko aufweisen;
+und
+sie über eine Haftpflichtversicherung verfügen, die das spezifische
+Risiko der Impfungen abdeckt.
 
-Art. 31
+Sie dürfen folgende Impfungen vornehmen:
 
+a)
+b)
+
+Impfungen gegen Grippe;
+Impfungen gegen Frühsommer-Meningoezephalitis (FSME).
+
+Apothekerinnen und Apotheker, die impfen möchten, müssen sich vor Aufnahme der Impftätigkeit beim Departement melden und belegen, dass sie alle Voraussetzungen hierfür erfüllen.
+3
+
+Das Departement kann ergänzende Weisungen, insbesondere zu Dokumentation, Hygiene und Infrastruktur erlassen.
+4
+
+5
+
+811.001
+Art. 17
+
+Kanton Appenzell Innerrhoden
 Rezept Ausführung
 
-Ärztliche, zahnärztliche und tierärztliche Rezepte dürfen nur von Apotheken ausgeführt werden. Besondere Bestimmungen des Tierarzneimittelrechts des Bundes bleiben vorbehalten. *
+Ärztliche, zahnärztliche und tierärztliche Rezepte dürfen nur von Apotheken ausgeführt werden. Besondere Bestimmungen des Tierarzneimittelrechts des Bundes bleiben vorbehalten.
 1
 
 2
@@ -395,45 +310,40 @@ b)
 c)
 d)
 
-Name, Praxisadresse und eigenhändige Unterschrift des Arztes oder
-Zahnarztes;
-Name und Jahrgang des Patienten;
+Name, Praxisadresse und eigenhändige Unterschrift der Ärztin oder
+des Arztes oder der Zahnärztin oder des Zahnarztes;
+Name und Jahrgang der Patientin oder des Patienten;
 Art und Menge sowie Dosierungsvorschriften des verordneten Arzneimittels;
 Datum.
 
-Art. 32
+Art. 18
 
 Etikettierung
 
-Werden Arzneimittel auf Rezept hergestellt oder auf Verlangen des Arztes
-nicht in der Originalpackung abgegeben, so ist die Verpackung mit folgenden Angaben zu versehen:
+Werden Arzneimittel auf Rezept hergestellt oder auf Verlangen der Ärztin
+oder des Arztes nicht in der Originalpackung abgegeben, so ist die Verpackung mit folgenden Angaben zu versehen:
 1
 
 a)
-
-Name und Adresse der Apotheke;
-7
-
-811.001
 b)
 c)
 d)
 e)
 f)
 
-Kanton Appenzell Innerrhoden
-
-Name des Patienten;
+Name und Adresse der Apotheke;
+Name des Patienten oder der Patientin;
 ärztliche Gebrauchsanweisung;
 Rezeptnummer oder Chargennummer;
 soweit notwendig Verfalldatum und Aufbewahrungshinweise;
 Abgabedatum.
 
-Art. 33
+Art. 19
 
 Wiederholung
 
-Das Rezept kann wiederholt ausgeführt werden. Der Apotheker gibt bei jeder Ausführung an:
+Das Rezept kann wiederholt ausgeführt werden. Die Apothekerin oder der
+Apotheker gibt bei jeder Ausführung an:
 1
 
 a)
@@ -441,68 +351,124 @@ b)
 c)
 2
 
-Name und Adresse der Apotheke;
-Menge des Arzneimittels;
-Datum.
-
 Die Wiederholung ist unzulässig, wenn:
 
 a)
 b)
 
-der Arzt die Wiederholung durch schriftlichen Vermerk ausschliesst;
+6
+
+Name und Adresse der Apotheke;
+Menge des Arzneimittels;
+Datum.
+die Ärztin oder der Arzt die Wiederholung durch schriftlichen Vermerk
+ausschliesst;
 Betäubungsmittel oder verschärft rezeptpflichtige Arzneimittel abgegeben werden.
-
-Lassen Wiederholungen auf Missbrauch schliessen, so setzt der Apotheker
-den Arzt in Kenntnis.
-3
-
-Art. 34
-
-Sicherheitsmassnahme
-
-Rezepte für Mittel, die der verschärften Rezeptpflicht unterstehen oder
-nach Anordnung des Arztes nicht wiederholt abgegeben werden dürfen, sind
-zurückzubehalten oder zu entwerten.
-1
-
-Andere Rezepte dürfen zum wiederholten Gebrauch zurückgegeben werden.
-2
-
-VI. Gesundheitspolizeiliche Organe
-Art. 35
-
-Kantonsarzt / Kantonsapotheker / Kantonstierarzt / Kantonschemiker
-
-Die Aufgaben und Kompetenzen des Kantonsarztes, Kantonsapothekers,
-Kantonstierarztes und des Kantonschemikers werden in einem separaten
-Beschluss geregelt.
-1
-
-8
 
 Kanton Appenzell Innerrhoden
 
 811.001
 
-Das Departement kann im Rahmen seiner Zuständigkeit den Organen der
-Gesundheitspolizei selbstständige Befugnisse übertragen.
+Lassen Wiederholungen auf Missbrauch schliessen, so setzt die Apothekerin oder der Apotheker den Arzt oder die Ärztin in Kenntnis.
+3
+
+Art. 20
+
+Sicherheitsmassnahme
+
+Rezepte für Mittel, die der verschärften Rezeptpflicht unterstehen oder
+nach Anordnung der Ärztin oder des Arztes nicht wiederholt abgegeben werden dürfen, sind zurückzubehalten oder zu entwerten.
+1
+
+Andere Rezepte dürfen zum wiederholten Gebrauch zurückgegeben werden.
 2
 
-VII. Schlussbestimmung
-Art. 36 *
+IV. Gesundheitspolizeiliche Organe
+Art. 21
+1
 
-…
+Kantonsärztin oder Kantonsarzt
 
-Art. 37
+Der Kantonsärztin oder dem Kantonsarzt obliegen insbesondere:
+
+a)
+b)
+c)
+
+die Beratung der Behörden in allen humanmedizinischen Fragen;
+der Vollzug der durch die eidgenössische und die kantonale Gesetzgebung erforderlichen Massnahmen;
+die Ergreifung und Anordnung von Massnahmen gegen übertragbare
+Krankheiten.
+
+Das Departement kann im Rahmen seiner Zuständigkeit der Kantonsärztin
+oder dem Kantonsarzt selbstständige Befugnisse übertragen.
+2
+
+Art. 22
+1
+
+Kantonstierärztin oder Kantonstierarzt
+
+Der Kantonstierärztin oder dem Kantonstierarzt obliegen insbesondere:
+
+a)
+b)
+
+die Beratung der Behörden in veterinärmedizinischen Fragen;
+der Vollzug der durch die eidgenössische und die kantonale Gesetzgebung erforderlichen Massnahmen.
+
+Das Departement kann im Rahmen seiner Zuständigkeit der Kantonstierärztin oder dem Kantonstierarzt selbstständige Befugnisse übertragen.
+2
+
+7
+
+811.001
+Art. 23
+
+Kanton Appenzell Innerrhoden
+Kantonsapothekerin oder Kantonsapotheker
+
+Der Kantonsapothekerin oder dem Kantonsapotheker obliegen insbesondere:
+1
+
+a)
+b)
+c)
+
+die Beratung der Behörden in Heilmittelfragen;
+die Kontrolle von Betrieben für die Herstellung, den Verkehr und die
+Abgabe von Heilmitteln;
+weitere, ihr oder ihm aufgrund der eidgenössischen und der kantonalen Gesetzgebung übertragene, unmittelbar mit dem Vollzug des
+Heilmittelrechts in Zusammenhang stehende Aufgaben.
+
+Das Departement kann im Rahmen seiner Zuständigkeit der Kantonsapothekerin oder dem Kantonsapotheker selbstständige Befugnisse übertragen.
+2
+
+V. Übergangs- und Schlussbestimmungen
+Art. 24
+
+Übergangsbestimmung
+
+Für neu der Bewilligungspflicht unterstellte Tätigkeiten ist innerhalb von einem Jahr seit Inkrafttreten dieses Standeskommissionsbeschlusses ein Bewilligungsgesuch einzureichen. Wird kein Bewilligungsgesuch eingereicht
+oder wird ihm nicht entsprochen, ist die weitere Ausübung der Tätigkeit untersagt.
+1
+
+Art. 25
+
+Aufhebung bisherigen Rechts
+
+Der Standeskommissionsbeschluss über die medizinischen Berufe vom 27.
+Juni 2000 wird aufgehoben.
+1
+
+Art. 26
+1
+
+8
 
 Inkrafttreten
 
-Dieser Beschluss tritt nach Annahme durch die Standeskommission in
-Kraft.
-1
-
-9
+Dieser Beschluss tritt am 1. Januar 2019 in Kraft.
 
 811.001
 
@@ -519,267 +485,17 @@ Element
 
 cGS Publikation
 
-27.06.2000
+04.12.2018
 
-27.06.2000
+01.01.2019
 
 Erlass
 
 Erstfassung
 
--
+--
 
-16.08.2004
-
-16.08.2004
-
-Ingress
-
-geändert
-
--
-
-16.08.2004
-
-16.08.2004
-
-Art. 2
-
-geändert
-
--
-
-16.08.2004
-
-16.08.2004
-
-Art. 3
-
-Titel geändert
-
--
-
-16.08.2004
-
-16.08.2004
-
-Art. 3 Abs. 1
-
-geändert
-
--
-
-16.08.2004
-
-16.08.2004
-
-Art. 4 Abs. 1
-
-geändert
-
--
-
-16.08.2004
-
-16.08.2004
-
-Art. 5
-
-geändert
-
--
-
-16.08.2004
-
-16.08.2004
-
-Art. 6 Abs. 3
-
-geändert
-
--
-
-16.08.2004
-
-16.08.2004
-
-Art. 7
-
-Titel geändert
-
--
-
-16.08.2004
-
-16.08.2004
-
-Art. 8
-
-geändert
-
--
-
-16.08.2004
-
-16.08.2004
-
-Art. 11 Abs. 1
-
-geändert
-
--
-
-16.08.2004
-
-16.08.2004
-
-Art. 12
-
-Titel geändert
-
--
-
-16.08.2004
-
-16.08.2004
-
-Art. 16 Abs. 1
-
-geändert
-
--
-
-16.08.2004
-
-16.08.2004
-
-Art. 18
-
-Titel geändert
-
--
-
-16.08.2004
-
-16.08.2004
-
-Art. 21
-
-aufgehoben
-
--
-
-16.08.2004
-
-16.08.2004
-
-Art. 23
-
-aufgehoben
-
--
-
-16.08.2004
-
-16.08.2004
-
-Art. 25
-
-Titel geändert
-
--
-
-16.08.2004
-
-16.08.2004
-
-Art. 25 Abs. 1, c)
-
-geändert
-
--
-
-16.08.2004
-
-16.08.2004
-
-Art. 36
-
-aufgehoben
-
--
-
-16.12.2008
-
-01.01.2009
-
-Art. 3
-
-aufgehoben
-
--
-
-16.12.2008
-
-01.01.2009
-
-Art. 24
-
-aufgehoben
-
--
-
-16.12.2008
-
-01.01.2009
-
-Art. 25 Abs. 1, b)
-
-aufgehoben
-
--
-
-16.12.2008
-
-01.01.2009
-
-Art. 25 Abs. 1, c)
-
-aufgehoben
-
--
-
-16.12.2008
-
-01.01.2009
-
-Art. 27
-
-aufgehoben
-
--
-
-16.12.2008
-
-01.01.2009
-
-Art. 31 Abs. 1
-
-geändert
-
--
-
-24.05.2016
-
-24.05.2016
-
-Art. 5
-
-geändert
-
--
-
-10
+9
 
 811.001
 
@@ -798,262 +514,12 @@ cGS Publikation
 
 Erlass
 
-27.06.2000
+04.12.2018
 
-27.06.2000
+01.01.2019
 
 Erstfassung
 
--
+--
 
-Ingress
-
-16.08.2004
-
-16.08.2004
-
-geändert
-
--
-
-Art. 2
-
-16.08.2004
-
-16.08.2004
-
-geändert
-
--
-
-Art. 3
-
-16.08.2004
-
-16.08.2004
-
-Titel geändert
-
--
-
-Art. 3
-
-16.12.2008
-
-01.01.2009
-
-aufgehoben
-
--
-
-Art. 3 Abs. 1
-
-16.08.2004
-
-16.08.2004
-
-geändert
-
--
-
-Art. 4 Abs. 1
-
-16.08.2004
-
-16.08.2004
-
-geändert
-
--
-
-Art. 5
-
-16.08.2004
-
-16.08.2004
-
-geändert
-
--
-
-Art. 5
-
-24.05.2016
-
-24.05.2016
-
-geändert
-
--
-
-Art. 6 Abs. 3
-
-16.08.2004
-
-16.08.2004
-
-geändert
-
--
-
-Art. 7
-
-16.08.2004
-
-16.08.2004
-
-Titel geändert
-
--
-
-Art. 8
-
-16.08.2004
-
-16.08.2004
-
-geändert
-
--
-
-Art. 11 Abs. 1
-
-16.08.2004
-
-16.08.2004
-
-geändert
-
--
-
-Art. 12
-
-16.08.2004
-
-16.08.2004
-
-Titel geändert
-
--
-
-Art. 16 Abs. 1
-
-16.08.2004
-
-16.08.2004
-
-geändert
-
--
-
-Art. 18
-
-16.08.2004
-
-16.08.2004
-
-Titel geändert
-
--
-
-Art. 21
-
-16.08.2004
-
-16.08.2004
-
-aufgehoben
-
--
-
-Art. 23
-
-16.08.2004
-
-16.08.2004
-
-aufgehoben
-
--
-
-Art. 24
-
-16.12.2008
-
-01.01.2009
-
-aufgehoben
-
--
-
-Art. 25
-
-16.08.2004
-
-16.08.2004
-
-Titel geändert
-
--
-
-Art. 25 Abs. 1, b)
-
-16.12.2008
-
-01.01.2009
-
-aufgehoben
-
--
-
-Art. 25 Abs. 1, c)
-
-16.08.2004
-
-16.08.2004
-
-geändert
-
--
-
-Art. 25 Abs. 1, c)
-
-16.12.2008
-
-01.01.2009
-
-aufgehoben
-
--
-
-Art. 27
-
-16.12.2008
-
-01.01.2009
-
-aufgehoben
-
--
-
-Art. 31 Abs. 1
-
-16.12.2008
-
-01.01.2009
-
-geändert
-
--
-
-Art. 36
-
-16.08.2004
-
-16.08.2004
-
-aufgehoben
-
--
-
-11
+10
