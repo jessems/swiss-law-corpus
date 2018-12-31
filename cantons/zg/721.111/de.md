@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "721.111"
 title: "Verordnung zum Planungs- und Baugesetz"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/101730/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/101734/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19794"
 format: "pdf"
 ---
@@ -14,460 +14,981 @@ Kanton Zug
 721.111
 
 Verordnung
-zum Planungs- und Baugesetz
+zum Planungs­ und Baugesetz
 (V PBG)
-Vom 16. November 1999 (Stand 1. Juli 2012)
+Vom 20. November 2018 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Zug,
-gestützt auf § 3 Abs. 2 und § 62 Planungs- und Baugesetz vom 26. November 19981),
+gestützt auf § 47 Abs. 1 Bst. d der Verfassung des Kantons Zug vom 31. Ja­
+nuar 18941) sowie auf § 3 Abs. 2 und § 62 des Planungs­ und Baugesetzes
+vom 26. November 19982),
 beschliesst:
 
-1. Allgemeine Bestimmungen *
-§ 1*
-Kantonale Fach- und Koordinationsstelle
+1. Allgemeine Bestimmungen
+§ 1
+Kantonale Fach­ und Koordinationsstelle
 1
-Das Amt für Raumplanung ist die kantonale Fachstelle für Raumplanung
-und die Koordinationsstelle in planungs- und baurechtlichen Verfahren mit
-kantonaler Beteiligung.
-§ 2*
-Beizug der Kommission für Natur- und Landschaftsschutz
+Das Amt für Raum und Verkehr ist die kantonale Fachstelle für Raumpla­
+nung und die Koordinationsstelle in planungs­ und baurechtlichen Verfah­
+ren mit kantonaler Beteiligung.
+§ 2
+Beizug der Kommission für Natur­ und Landschaftsschutz
 1
 Behörden von Kanton und Gemeinden können in wichtigen Fragen des
-Vollzugs des Natur- und Landschaftsschutzrechts an die Kommission für
-Natur- und Landschaftsschutz gelangen und eine schriftliche Stellungnahme
+Vollzugs des Natur­ und Landschaftsschutzrechts an die Kommission für
+Natur­ und Landschaftsschutz gelangen und eine schriftliche Stellungnahme
 einholen.
 
-2. Ablauf von gemeindlichen Sondernutzungsplanungen *
-§ 3*
-Vorentscheid für Erschliessungs-, Baulinien- und Strassenpläne
-1
-Der Gemeinderat leitet die Erschliessungs-, Baulinien- oder Strassenplanung durch Beschluss ein und bestimmt die Verfahrensschritte.
-
 1)
+2)
 
+BGS 111.1
 BGS 721.11
 
-GS 26, 449
+GS 2018/056
 
 1
 
 721.111
-2
-
-Ersuchen Dritte um die Erschliessungs-, Baulinien- oder Strassenplanung,
-trifft der Gemeinderat dazu einen Vorentscheid innert 30 Tagen seit Eingang
-des Gesuches. Stimmt er dem Ersuchen zu, legt er die Verfahrensschritte
-fest und kann die Ersuchenden mit Planungsarbeiten beauftragen. Die Überwälzung der Planungs- auf die Werkkosten und der Rechtsschutz bleiben
-vorbehalten.
-3
-In einfachen Fällen und bei Änderungen bestehender Erschliessungs-,
-Baulinien- und Strassenplänen kann der Gemeinderat davon absehen, einen
-einleitenden Beschluss zu fällen bzw. einen Vorentscheid zu treffen.
-§ 3a *
-Vorentscheid im Verfahren für Bebauungspläne
+2. Ablauf von gemeindlichen Sondernutzungsplanungen
+§ 3
+Vorentscheid für Erschliessungs­, Baulinien­ und Strassenpläne
 1
-Der Gemeinderat leitet die Bebauungsplanung durch Beschluss ein und
-umschreibt darin den Ablauf der Planung.
+Der Gemeinderat leitet die Erschliessungs­, Baulinien­ oder Strassenpla­
+nung durch Beschluss ein und bestimmt die Verfahrensschritte.
 2
-Ersuchen Dritte um die Bebauungsplanung, trifft der Gemeinderat dazu
-einen Vorentscheid innert 30 Tagen seit Eingang des Gesuches. Stimmt er
-dem Ersuchen zu,
+Ersuchen Dritte um die Erschliessungs­, Baulinien­ oder Strassenplanung,
+trifft der Gemeinderat dazu einen Vorentscheid innert 30 Tagen seit Ein­
+gang des Gesuchs. Stimmt er dem Ersuchen zu, legt er die Verfahrensschrit­
+te fest und kann die Ersuchenden mit Planungsarbeiten beauftragen. Die
+Überwälzung der Planungs­ auf die Werkkosten und der Rechtsschutz blei­
+ben vorbehalten.
+3
+In einfachen Fällen und bei Änderungen bestehender Erschliessungs­,
+Baulinien­ und Strassenplänen kann der Gemeinderat davon absehen, einen
+einleitenden Beschluss zu fällen bzw. einen Vorentscheid zu treffen.
+§ 4
+Vorentscheid im Verfahren für ordentliche Bebauungspläne
+1
+Der Gemeinderat leitet das Verfahren zum Erlass von ordentlichen Bebau­
+ungsplänen durch Beschluss ein und umschreibt darin den Ablauf der Pla­
+nung.
+2
+Ersuchen Dritte um die ordentliche Bebauungsplanung, trifft der Gemein­
+derat dazu einen Vorentscheid innert 30 Tagen seit Eingang des Gesuchs.
+Stimmt er dem Ersuchen zu:
 a) umschreibt er den Ablauf der Planung;
 b) kann er die Ersuchenden mit Planungsarbeiten beauftragen;
-c) begleitet er die Planung mit einer Vertretung der Gemeinde aus Behörde oder Verwaltung;
-d) legt er die Grundsätze der Planung und die Finanzierung fest.
-3
-In einfachen Fällen und bei Änderungen von Bebauungsplänen kann der
-Gemeinderat auf Beschluss bzw. Vorentscheid verzichten.
+c) begleitet er die Planung mit einer Vertretung der Gemeinde aus Be­
+hörde oder Verwaltung;
+d) legt er die Grundsätze der Planung fest;
+e) regelt er die Finanzierung der Ausarbeitung des ordentlichen Bebau­
+ungsplans, wobei er folgende Grundsätze zu beachten hat:
+1.
+Die im qualitätssichernden Konkurrenzverfahren teilnehmenden
+Teams sind zu entschädigen.
+2.
+Die Kosten der Ausarbeitung des Bebauungsplans samt den not­
+wendigen Unterlagen übernimmt die Gemeinde.
+3.
+Nimmt die Gemeinde die Planung nicht fristgerecht an die Hand
+oder fehlt ein entsprechender Budgetkredit, ist es den Grundei­
+gentümerschaften zu gestatten, die Bebauungsplanung dem
+Gemeinwesen zu bevorschussen.
 
-3. Baurechtliche Begriffe *
-3.1. Bauten und Anlagen *
-§ 4*
+2
+
+721.111
+4.
+
+Der Gemeinderat kann sämtliche Kosten für die Erarbeitung ei­
+nes ordentlichen Bebauungsplans nach dessen Rechtskraft mit
+den darauf fussenden Baubewilligungen auf die Gesuchstellen­
+den nach Massgabe des jeweils beanspruchten Nutzungsmasses
+überwälzen.
+3
+In einfachen Fällen und bei Änderungen von ordentlichen Bebauungsplä­
+nen kann der Gemeinderat auf Beschluss bzw. Vorentscheid verzichten.
+
+3. Baurechtliche Begriffe und Vorschriften
+3.1. Allgemeine Bestimmungen
+§ 5
+IVHB
+1
+Die Baubegriffe und Messweisen der Interkantonalen Vereinbarung über
+die Harmonisierung der Baubegriffe (IVHB) vom 22. September 20051)
+werden mit dieser Verordnung im kantonalen Recht, samt Ergänzungen so­
+wie Skizzen im Anhang2) der IVHB, umgesetzt.
+§ 6
+Wohnhygiene
+1
+Wohn­, Schlaf­ und Arbeitsräume müssen eine lichte Höhe von mindes­
+tens 2,40 m und eine Fensterfläche von insgesamt je mindestens 10 % der
+Bodenfläche aufweisen.
+2
+Räume mit Dachschrägen haben auf einer Bodenfläche von mindestens
+8 m² eine lichte Höhe von 2,40 m aufzuweisen.
+§ 7
+Naturgefahren
+1
+Mit der Baueingabe ist bei Bauvorhaben in im Zonenplan bezeichneten
+Gefahrenzonen nachzuweisen, mit welchen Massnahmen allfälligen Gefah­
+ren begegnet wird.
+§ 8
+Bauausführung
+1
+Bauten und Anlagen sind nach den anerkannten Regeln der Baukunde und
+der Technik zu erstellen.
+
+1)
+2)
+
+BGS 721.7
+BGS 721.7­A1/BGS 721.7­A2
+
+3
+
+721.111
+3.2. Bauten und Anlagen
+§ 9
 Allgemeines
 1
 Bauten und Anlagen sind künstlich geschaffene und auf Dauer angelegte
-Einrichtungen, die den Raum äusserlich erheblich verändern, die Erschliessung belasten oder die Umwelt beeinträchtigen.
+Einrichtungen, die den Raum äusserlich erheblich verändern, die Erschlies­
+sung belasten oder die Umwelt beeinträchtigen.
 2
 Namentlich sind es unter oder über dem Boden errichtete Gebäude und
-Anlagen aller Art, einschliesslich An-, Um- und Aufbauten, Keller, Strassen,
-Parkplätze, Mauern und Terrainveränderungen und dergleichen. Ferner sind
-es Fahrnisbauten und provisorische Bauten.
-
-2
-
-721.111
-§ 4a *
-Kleinbauten
-1
-Kleinbauten sind eingeschossige, nicht Wohn- oder Gewerbezwecken dienende selbständige Nebengebäude von höchstens 50 m² Grundfläche,
-3.50 m Gebäudehöhe und 5 m Firsthöhe.
-§ 4b *
+Anlagen aller Art, einschliesslich An­, Um­ und Aufbauten, Keller,
+Strassen, Parkplätze, Mauern und Terrainveränderungen und dergleichen.
+Ferner sind es Fahrnisbauten und provisorische Bauten.
+§ 10
 Einkaufszentren
 1
-Als Einkaufszentren und ihnen gleichgestellte Anlagen gelten Verkaufslokale für Produkte und Dienstleistungen,
+Als Einkaufszentren und ihnen gleichgestellte Anlagen gelten Verkaufslo­
+kale für Produkte und Dienstleistungen:
 a) die in räumlicher Nähe zueinander angeordnet sind oder sonstwie eine
-bauliche oder planerische Einheit bilden, und
-b) * deren Verkaufsfläche zusammen mindestens 7500 m² beträgt.
-2
-... *
-§ 4c *
-Gewachsenes Terrain
+bauliche oder planerische Einheit bilden; und
+b) deren Verkaufsfläche zusammen mindestens 7500 m² beträgt.
+§ 11
+Massgebendes Terrain
 1
-Das gewachsene Terrain entspricht dem natürlichen Verlauf des Bodens.
-Kleine Geländeunebenheiten innerhalb der Gebäudefassade werden vernachlässigt.
+Als massgebendes Terrain gilt der natürlich gewachsene Geländeverlauf1).
 2
-Veränderungen des natürlichen Verlaufs des Bodens sind unbeachtlich,
-wenn sie über 15 Jahre zurückliegen oder geringfügig sind.
-§ 5
-Unterniveaubauten
-1
-Unterniveaubauten enthalten unterirdisch angelegte Räume und überragen
-das gewachsene, in besonderen Fällen das neue Terrain an keinem Punkt in
-erheblichem Masse.
-
-3.2. Gebäude *
-§ 6*
-Gebäudeabmessung
-1
-Die Gebäudelängen werden an den Seiten des flächenkleinsten Rechtecks
-gemessen, welches das Gebäude umfasst. *
-2
-An das Gebäude angebaute selbständige Kleinbauten und auskragende Gebäudeteile wie Dachvorsprünge, Vordächer, Balkone usw. werden nicht berücksichtigt. *
+Kann dieser infolge früherer Abgrabungen und Aufschüttungen nicht mehr
+festgestellt werden, ist vom natürlichen Geländeverlauf der Umgebung aus­
+zugehen2).
 3
-An Hanglagen werden Untergeschosse bei der Ermittlung der Gebäudelänge berücksichtigt, wenn sie in erheblichem Masse aus dem gewachsenen
-Terrain ragen und anzurechnende Geschossflächen enthalten. *
+Lässt sich auch der natürliche Geländeverlauf in der Umgebung nicht
+mehr ermitteln, so ist das Terrain, wie es seit mehr als 15 Jahren besteht,
+massgebend.
+4
+Aus planerischen oder erschliessungstechnischen Gründen kann das
+massgebende Terrain in einem Planungs­ oder im Baubewilligungsverfah­
+ren abweichend festgelegt werden3), namentlich aus Gründen des Hochwas­
+serschutzes, zur Gewährleistung einer Erschliessung mit angemessenen
+Steigungen, zur Minderung von Immissionen oder zur besseren Einordnung
+in das Ortsbild.
 
-3
+1)
+2)
+3)
 
-721.111
-§ 7*
-Vollgeschoss
-1
-Als Vollgeschoss zählt das Erdgeschoss und jedes Stockwerk, das über
-dem Erdgeschoss und unter dem Dachgeschoss liegt.
-2
-Die Geschosshöhe wird «OK-OK fertig Boden» gemessen.
-§ 8*
-Untergeschoss, Dachgeschoss
-1
-Untergeschosse liegen ganz oder teilweise unter dem Erdgeschoss. Das
-Untergeschoss zählt als Vollgeschoss, wenn seine anzurechnende Geschossfläche mehr als 60 % der darüber liegenden anzurechnenden Geschossfläche ausmacht. *
-2
-Ein Dachgeschoss liegt über einem Flach- oder unter einem Mansardenoder Tonnendach. Das Dachgeschoss zählt als Vollgeschoss, wenn *
-a) * dessen Grundfläche samt verglasten Terrassen mehr als 60 % der
-Grundfläche des obersten Vollgeschosses, einschliesslich allfälliger
-verglaster Balkone, ausmacht;
-b) * seine Dachfläche mehr als 80 % der Deckenfläche des obersten Vollgeschosses beträgt.
-3
-Bei Gebäuden mit Schrägdächern zählt das Dachgeschoss als Vollgeschoss, wenn der Kniestock, gemessen ab der Oberkante des Dachgeschossbodens bis OK Fusspfette, mehr als 50 cm beträgt.
-
-3.3. Abstände und Höhen
-§ 9*
-Grenzabstand
-1
-Der Grenzabstand ist die kürzeste Entfernung zwischen der Fassade und
-der Grundstücksgrenze.
-2
-Wo zwischen einem grossen und kleinen Grenzabstand unterschieden
-wird, ist der grosse Abstand rechtwinklig von der Fassade mit der Hauptwohnrichtung aus, der kleine von allen übrigen Fassaden aus einzuhalten.
-3
-Bei steilem Gelände muss das Untergeschoss mit der Hauptwohnrichtung
-den grossen Grenzabstand nur einhalten, wenn es anzurechnende Geschossflächen, ausgenommen Erschliessungsflächen, enthält.
-§ 10 *
-Gebäudeabstand
-1
-Der Gebäudeabstand entspricht der Summe der Grenzabstände.
-2
-Der Gebäudeabstand ist die kürzeste Entfernung zwischen zwei Gebäudefassaden.
 4
 
-721.111
-3
+IVHB 1.1
+IVHB 1.1
+IVHB 1.1
 
-Bei Gebäuden auf demselben Grundstück, ausgenommen bei Kleinbauten,
-wird der Gebäudeabstand gemessen, wie wenn eine Grenze dazwischen
-läge.
-§ 11 *
-Näherbau
-1
-Der Näherbau ist die Unterschreitung oder Aufhebung von Grenzabständen, sei es aufgrund nachbarlicher Zustimmung oder gestützt auf ein bestehendes Näher- oder Grenzbaurecht. Vorbehalten bleiben feuerpolizeiliche
-und wohnhygienische Vorschriften oder andere öffentliche Interessen.
+721.111
 § 12
-Gebäudehöhe
+Terrainveränderungen ohne Stützmauern
 1
-Die Gebäudehöhe ergibt sich aus der Summe der einzelnen, in der Höhe
-begrenzten Vollgeschosse. Sie wird gemessen ab der Oberkante des Erdgeschossfussbodens bis Oberkante der Decke des obersten Vollgeschosses,
-ohne Wärmedämmung und Dachbegrünung. *
-§ 13
-Fassaden- und Firsthöhe
-1
-Die Fassadenhöhe ist der senkrecht gemessene Abstand zwischen der
-Fussbodenhöhe des Erdgeschosses und dem Schnittpunkt der Fassade mit
-der Unterkante der Dachkonstruktion. *
+Wenn das Terrain verändert wird, dürfen die Terrainveränderungen erst in
+einem Abstand von 0,50 m zur Grundstücksgrenze beginnen.
 2
-Die Firsthöhe ist der senkrecht gemessene Abstand zwischen der Fussbodenhöhe des Erdgeschosses und dem obersten Punkt des Daches.
+Abgrabungen und Aufböschungen im Grenzbereich dürfen höchstens im
+Verhältnis 1:1 erstellt werden.
 3
-…*
-§ 14
-Höhenlage des Erdgeschosses
+Wenn die Nachbarschaft zustimmt, darf von den Vorschriften in
+Abs. 1 und 2 abgewichen werden.
+§ 13
+Terrainveränderungen mit Stützmauern
 1
-Der Fussboden des Erdgeschosses liegt entweder höchstens 1,2 m über
-dem tiefsten oder 0,3 m über dem höchsten Punkt des gewachsenen Terrains
-längs der Gebäudefassade. Liegt der Fussboden des Erdgeschosses höher als
-3 m über dem tiefsten Punkt des gewachsenen Terrains längs der Gebäudefassade, zählt das Erdgeschoss als zwei Geschosse.
+Stützmauern mit Hinterfüllungen mit einer maximalen Höhe von 1,20 m
+dürfen an die Grenze gestellt werden. Höhere Stützmauern sind um das
+Mehrmass von der Grenze zurückzusetzen.
 2
-Bei besonderem Geländeverlauf kann die Höhenlage der angrenzenden
-Strassen und Wege berücksichtigt werden. Allfällige Niveaulinien bleiben
-vorbehalten. *
+Bei Abgrabungen müssen Stützmauern mindestens 0,50 m von der Grenze
+entfernt und dürfen maximal 2,50 m hoch sein. Höhere Stützmauern sind
+um das Mehrmass von der Grenze zurückzusetzen.
+3
+Stützt eine Mauer gleichzeitig eine Hinterfüllung und eine Abgrabung,
+darf sie innerhalb des kleinen Grenzabstands für Bauten die Höhe von 3 m
+nicht überschreiten.
+4
+Wenn die Nachbarschaft zustimmt, darf von den Vorschriften in
+Abs. 1, 2 und 3 abgewichen werden.
+§ 14
+Einfriedungen
+1
+Für lebendige und tote Einfriedungen gelten die Höhen­ und Grenzab­
+standsvorschriften des Einführungsgesetzes zum Zivilgesetzbuch vom
+17. August 19111).
+
+3.3. Gebäude
+§ 15
+Gebäude
+1
+Gebäude sind ortsfeste Bauten, die zum Schutz von Menschen, Tieren
+oder Sachen eine feste Überdachung und in der Regel weitere Abschlüsse
+aufweisen2).
+
+1)
+2)
+
+BGS 211.1
+IVHB 2.1
 
 5
 
 721.111
-3.4. Baudichte
-§ 15
-Ausnützungsziffer
-1
-Die Ausnützungsziffer (AZ) ist die Verhältniszahl zwischen der anzurechnenden Geschossfläche der Gebäude und der anzurechnenden Landfläche.
 § 16
-Anzurechnende Geschossfläche
-1
-Bei der Berechnung der Ausnützungsziffer sind als Geschossfläche anzurechnen: *
-a) * Sämtliche Flächen des Erdgeschosses und der darüber liegenden Geschosse, einschliesslich der Treppenhäuser und Laubengänge, soweit
-sie der Erschliessung dienen, nicht aber soweit es sich um Not- oder
-Fluchttreppen handelt;
-b) * Die Querschnittsflächen von innen liegenden Mauern und Wänden sowie die Lufträume bei Treppenhäusern und Lifts;
-c) * Die Flächen unterhalb des Erdgeschosses, soweit sie Wohn- oder
-Gewerbezwecken dienen können, jedoch ohne die Erschliessungsflächen.
-2
-Nicht anzurechnen sind
-a) * die Querschnittsflächen von Aussenwänden, bei zusammengebauten
-Gebäuden auch jene der innen liegenden Trennwände;
-b) Flächen von Räumen über dem obersten Geschoss, wenn sie unter einem Dach mit gegenseitiger Neigung liegen und ein allfälliger Kniestock an keiner Stelle des Daches höher als 50 cm ist;
-c) Flächen von Räumen, wenn sie auf einem Flach- oder unter einem
-Mansarden- oder Tonnendach angeordnet sind, nicht mehr als 50 %
-der darunterliegenden anrechenbaren Geschossfläche beanspruchen
-und auf einer Ebene liegen. Eine das Mass von 50 % übersteigende
-Mehrfläche zählt zur anrechenbaren Geschossfläche;
-d) Flächen von bergseitig gelegenen Keller-, Heizungs-, Wasch- und Trockenräumen bei steilem Gelände, soweit diese Räume nicht zugleich
-Wohn- oder Gewerbezwecken dienen können;
-e) * Flächen von Gemeinschaftsräumen in Wohnhäusern mit mehr als drei
-Wohnungen; von nicht gewerblichen Einstellräumen für Fahrzeuge;
-von offenen Erdgeschosshallen und offenen überdeckten Dachterrassen; von ein- und vorspringenden Balkonen; von verglasten Veranden,
-Vorbauten, Balkonen und Terrassen, sofern sie weniger als 15 % der
-Summe aller anrechenbaren Geschossflächen ausmachen und heiztechnische Installationen fehlen;
-6
-
-721.111
-f) * gewerbliche Lagerräume in Untergeschossen ohne ständige
-Arbeitsplätze und ohne Publikumsverkehr.
-3
-Die Gemeinden können in ihren Bauordnungen die Nichtanrechenbarkeit
-von Flächen gemäss Abs. 2 Bst. b und c hievor einschränken oder aufheben. *
-§ 17 *
-Nutzungsanteile für Wohnen, Gewerbe usw.
-1
-Wo Mindestnutzungsanteile gelten, sind sie pro Gebäude als Verhältnis der
-zweckbestimmten Geschossflächen zur gesamten anzurechnenden Geschossfläche zu ermitteln. Für diese Berechnung allein sind die Dachgeschossflächen anrechenbar. Wo die Baumassenziffer gilt, sind die Mindestnutzungsanteile nach dem Bauvolumen in Kubikmetern zu bestimmen.
-2
-Die Übertragung von Nutzungsanteilen innerhalb eines Quartiers ist zulässig, sofern keine öffentlichen Interessen entgegen stehen. Erfolgt sie unter
-Einbezug zweier oder mehrerer Grundstücke, müssen diese Zonen gleicher
-Nutzung angehören.
-3
-Der Gemeinderat kann bei besonderen Verhältnissen die Mindestnutzungsanteile reduzieren oder auf sie verzichten.
-§ 18 *
-Anzurechnende Landfläche
-1
-Die anzurechnende Landfläche ist die vom Baugesuch, auch als Gesuch
-für eine Arealbebauungsbewilligung, erfasste, in einer Bauzone gelegene
-Fläche.
-2
-Nicht anzurechnen sind die Fahrbahnen und unmittelbar anstossenden
-Gehwege von öffentlichen Strassen und die Fahrbahnen von Radstrecken,
-auch als projektierte Anlagen, für deren Festlegung die Sondernutzungsplanung eingeleitet oder durchgeführt ist.
-3
-Benötigt das Gemeinwesen für den Bau oder Ausbau von öffentlichen
-Strassen, Radstrecken oder Wegen Land von der dem Baugesuch zugrundeliegenden Fläche, so kann der für diese öffentlichen Anlagen beanspruchte
-Teil des Baugrundstücks im Ausmass von max. 25 % der dem Baugesuch
-zugrundeliegenden Fläche zur anzurechnenden Landfläche gezählt werden.
-Dies gilt auch für zukünftige Baugesuche sowie bei der Übernahme von
-Strassen und Wegen durch das Gemeinwesen, sofern eine entsprechende
-Vereinbarung zwischen der Bauherrschaft und der Gemeinde vorliegt.
-
-7
-
-721.111
-§ 19 *
-Ausnützungsübertragung
-1
-Die Ausnützungsübertragung ist der vertragliche Verzicht einer Eigentümerin/eines Eigentümers auf Ausschöpfung der Ausnützungsziffer zu Gunsten einer Eigentümerin/eines Eigentümers in der Nachbarschaft. Der Vertrag
-muss folgende Voraussetzungen erfüllen:
-a) auf dem begünstigten Grundstück darf die zulässige Ausnützungsziffer
-um höchstens einen Viertel erhöht werden;
-b) die Grundstücke müssen der gleichen Zonenart, jedoch nicht einer
-Zone mit dem gleichen Nutzungsmass angehören;
-c) die übrigen Bauvorschriften gehen dem Anspruch auf Ausschöpfung
-der Ausnützungsziffer vor.
-2
-Im Bereich der Grundstücksgrenze liegende Wege, Erschliessungsstrassen
-und Fliessgewässer hindern die Ausnützungsübertragung nicht.
-§ 20
-Baumassenziffer
-1
-Die Baumassenziffer (BZ) bestimmt das Verhältnis des nach neuem Verlauf des Bodens ermittelten oberirdischen Bauvolumens zur anrechenbaren
-Landfläche gemäss § 18. Im Einzelnen sind Treppenhäuser und Laubengänge, soweit sie der Erschliessung dienen und nicht Fluchttreppen darstellen,
-Teil dieses Volumens, nicht aber die Aussenwände.
-2
-Nicht angerechnet werden Räume, die als öffentliche Fahrbahn-, Fusswegund Trottoirflächen benützt werden oder sich im Witterungsbereich unter
-vorspringenden, freitragenden Bauteilen befinden.
-3
-Paragraf 19 gilt sinngemäss.
-§ 21
-Freiflächenziffer
-1
-Die Freiflächenziffer (FZ) ist das Verhältnis der offenen Flächen für Spielund Ruheplätze, Parks und Gärten zur anrechenbaren Landfläche.
-§ 22
-Niveaulinien
-1
-Niveaulinien bestimmen die Höhe der Strassen- oder Wegachse.
-2
-Sie sind für die zulässige Erdgeschosskote von Gebäuden massgebend. Bei
-Strassen und Wegen mit Gefälle gilt die Höhe der Niveaulinie in der Mitte
-der Strassenfassade des Gebäudes. Bei Bauten und Anlagen von über 25 m
-Länge gelten je die Höhen der Niveaulinien im ersten und letzten Drittel der
-Strassenfassade des Gebäudes. Bei zusammengesetzten Gebäuden ist die
-Niveaulinie für jeden Gebäudeteil gesondert zu ermitteln.
-
-8
-
-721.111
-§ 23 *
 Mehrfamilienhaus
 1
-Als Mehrfamilienhäuser gelten Gebäude mit drei und mehr Wohneinheiten. Andere Wohngebäude, Reiheneinfamilienhäuser und Terrassenhäuser
-gelten nicht als Mehrfamilienhäuser, auch wenn sie mehr als eine Wohneinheit enthalten.
-§ 24 *
+Als Mehrfamilienhäuser gelten Gebäude mit drei und mehr Wohneinhei­
+ten. Andere Wohngebäude, Reiheneinfamilienhäuser und Terrassenhäuser
+gelten nicht als Mehrfamilienhäuser, auch wenn sie mehr als eine Wohnein­
+heit enthalten.
+§ 17
 Terrassenhaus
 1
 Als Terrassenhäuser gelten am Hang gelegene Gebäude, deren Geschosse
 um mindestens 3 m horizontal versetzt sind.
-
-4. Behindertengerechtes Bauen *
-§ 25
-Bauliche Anforderungen *
+§ 18
+Kleinbauten und Anbauten
 1
-Die Normen über das behindertengerechte Bauen sind wegleitend für die
-baulichen Anforderungen an die Bauten und Anlagen. Die Normen sind verhältnisgerecht anzuwenden. *
-
-5. Bauanzeige; Baubewilligungsverfahren *
-§ 25a *
-Gesuchsunterlagen
-1
-Die Bauanzeige muss einen aktuellen Situationsplan mit Darstellung des
-vermassten Vorhabens sowie einen Beschrieb in Stichworten enthalten und
-ist vom Grundeigentümer bzw. der Grundeigentümerin zu unterzeichnen.
-§ 26
-Baugesuch, Unterlagen im Allgemeinen
-1
-Das Baugesuch leitet das Baubewilligungsverfahren ein. Die Unterlagen
-sind in der Regel in vierfacher Ausfertigung bei der Gemeindeverwaltung
-einzureichen. Sie umfassen insbesondere Folgendes: *
-a) Das vollständig ausgefüllte Baugesuchsformular, mit Angabe der Koordinaten zur Publikation eines allfälligen Standortes ausserhalb der
-Bauzonen;
-b) Sämtliche Pläne und Beilagen gemäss § 27 und Berechnungen von
-Nutzungsziffern;
-c) Die weiteren Angaben bzw. Formulare namentlich zum Vollzug des
-Umweltrechts, des Energierechts und der Brandschutzvorschriften.
+Kleinbauten sind freistehende Gebäude, enthalten nur Nebennutzflächen1).
 2
-Die Baubehörde leitet das Baugesuch an die zuständigen Dienststellen
-weiter, soweit sie Entscheide koordinieren muss. *
+Anbauten sind mit einem anderen Gebäude zusammengebaut und enthal­
+ten nur Nebennutzflächen2).
+3
+Klein­ und Anbauten dürfen maximal 50 m² Grundfläche, bei Schrägdä­
+chern maximal 3,50 m traufseitige Fassadenhöhe und bei allen Dachformen
+maximal 5 m Gesamthöhe aufweisen.
+4
+Die Dachflächen von Klein­ und Anbauten dürfen nicht begehbar sein, es
+sei denn, die betroffene Nachbarschaft einigt sich einvernehmlich.
+§ 19
+Unterirdische Bauten und Unterniveaubauten
+1
+Unterirdische Bauten sind Gebäude, die mit Ausnahme der Erschliessung
+sowie der Geländer und Brüstungen vollständig unter dem massgebenden
+respektive unter dem tiefer gelegten Terrain liegen3).
+2
+Unterniveaubauten sind Gebäude, die mit Ausnahme der notwendigen
+Erschliessung (Zugang und Zufahrt) sowie der Geländer und Brüstungen
+höchstens 1 m über das massgebende Terrain und bei Abgrabungen über
+das tiefer gelegte Terrain hinausragen4).
+
+1)
+2)
+3)
+4)
+
+6
+
+IVHB 2.2
+IVHB 2.3
+IVHB 2.4
+Mass f bei Figur 2.5 im Anhang IVHB, IVHB 2.5
+
+721.111
+§ 20
+Gebäudeteile, Fassadenflucht und Fassadenlinie
+1
+Die Fassadenflucht ist die Mantelfläche, gebildet aus den lotrechten Gera­
+den durch die äussersten Punkte des Baukörpers über dem massgebenden
+Terrain. Vorspringende und unbedeutende rückspringende Gebäudeteile
+werden nicht berücksichtigt1).
+2
+Die Fassadenlinie ist die Schnittlinie von Fassadenflucht und massgeben­
+dem Terrain2).
+3
+Die projizierte Fassadenlinie ist die Projektion der Fassadenlinie auf die
+Ebene der amtlichen Vermessung3).
+§ 21
+Vor­ und rückspringende Gebäudeteile
+1
+Vorspringende Gebäudeteile ragen höchstens 1,50 m, bei Klein­ und An­
+bauten höchstens 0,60 m über die Fassadenflucht hinaus4) und dürfen – mit
+Ausnahme von Dachvorsprüngen – pro Geschoss gesamthaft nicht breiter
+sein als ein Drittel des zugehörigen Fassadenabschnitts5).
+2
+Rückspringende Gebäudeteile sind gegenüber der Hauptfassade zurück­
+versetzt6). Sie sind dann unbedeutend und werden bei der Ermittlung der
+Fassadenlinie nicht berücksichtigt, wenn sie pro Geschoss gesamthaft nicht
+breiter als ein Drittel des zugehörigen Fassadenabschnitts sind7).
+§ 22
+Vollgeschosse
+1
+Vollgeschosse sind alle Geschosse von Gebäuden, ausser Unter­, Dach­
+und Attikageschosse. Bei zusammengebauten Gebäuden und bei Gebäuden,
+die in der Höhe oder in der Situation gestaffelt sind, wird die Vollgeschoss­
+zahl für jeden Gebäudeteil bzw. für jedes Gebäude separat ermittelt8).
+§ 23
+Untergeschosse
+1
+Untergeschosse sind Geschosse, bei denen die Oberkante (OK) des ferti­
+gen Bodens, gemessen in der Fassadenflucht, im Mittel höchstens 1 m über
+die Fassadenlinie hinausragt9).
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+
+IVHB 3.1
+IVHB 3.2
+IVHB 3.3
+Mass a bei Figur 3.4 im Anhang IVHB
+Mass b bei Figur 3.4 im Anhang IVHB, IVHB 3.4
+IVHB 3.5
+Mass b bei Figur 3.5 im Anhang IVHB
+IVHB 6.1
+Mass b bei Figur 6.2 im Anhang IVHB, IVHB 6.2
+
+7
+
+721.111
+§ 24
+Dachgeschosse
+1
+Dachgeschosse sind Geschosse, deren Kniestockhöhen die folgenden Mas­
+se nicht überschreiten1):
+a) Die Kniestockhöhe (Mass b) darf nicht mehr als 1,20 m betragen.
+b) Bei einem asymmetrischen Dach darf die grosse Kniestockhöhe
+(Mass d) nicht mehr als 4,50 m betragen. Die Gesamthöhe eines
+asymmetrischen Dachs darf die Gesamthöhe eines symmetrischen
+Dachs nicht überragen.
+2
+Dachdurchbrüche dürfen insgesamt nicht breiter als die Hälfte der Fassa­
+denlänge sein. Vorbehalten sind Regelungen für Ortsbildschutzzonen sowie
+der Denkmalschutz.
+3
+Als Dachdurchbrüche gelten Dachaufbauten, die der Vergrösserung der
+Nutzfläche dienen, Dacheinschnitte, Dachflächenfenster und spezielle Gie­
+belkonstruktionen. Bei dreieckigen Dachaufbauten wird die Breite auf ei­
+nem Drittel der Höhe gemessen.
+§ 25
+Attikageschosse
+1
+Attikageschosse sind auf Flachdächern aufgesetzte, zusätzliche Geschosse.
+Das Attikageschoss muss in Bezug auf seine Grundfläche auf mindestens
+einer Gebäudelängs­ oder Gebäudebreitseite um mindestens 1 m gegenüber
+dem darunter liegenden Geschoss zurückversetzt sein2).
+2
+Die Grundfläche eines Attikageschosses darf samt verglasten Terrassen
+höchstens 60 % der Fläche des darunter liegenden Vollgeschosses ein­
+schliesslich allfälliger verglaster Balkone oder Loggien betragen.
+3
+Die Dachfläche des Attikageschosses darf 80 % der Deckenfläche des
+obersten Vollgeschosses nicht übersteigen.
+
+3.4. Abstände, Längen und Höhen
+§ 26
+Grenzabstand
+1
+Der Grenzabstand ist die Entfernung zwischen der projizierten Fassadenli­
+nie und der Parzellengrenze3).
+
+1)
+2)
+3)
+
+8
+
+IVHB 6.3
+IVHB 6.4
+IVHB 7.1
+
+721.111
+2
+
+Wo ein grosser Grenzabstand gilt, ist dieser senkrecht vor der Hauptwohn­
+seite einzuhalten. Kriterien für die Bestimmung der Hauptwohnseite sind
+namentlich die Flächen der Hauptwohnräume und die Grösse der Fenster­
+flächen. Untergeschosse müssen den grossen Grenzabstand nur einhalten,
+wenn in ihnen Wohn­ oder Arbeitsnutzungen bestehen.
+3
+Unterniveau­ und unterirdische Bauten müssen einen Grenzabstand von
+mindestens 1 m einhalten.
+4
+Kleinbauten und Anbauten müssen einen Grenzabstand von mindestens
+2 m einhalten.
+5
+In Zonen des öffentlichen Interesses für Bauten und Anlagen müssen zu
+den Grundstücken in den angrenzenden Zonen die Grenz­ und Gebäudeab­
+stände dieser Zonen eingehalten werden.
+6
+Sämtliche Grenzabstände sind auch gegenüber den Nichtbauzonen einzu­
+halten, selbst wenn diese keine Grundstücksgrenzen bilden. Ausserhalb der
+Bauzonen gilt gegenüber der Bauzonengrenze der Grenzabstand der angren­
+zenden Bauzone.
+7
+Für Pflanzungen, lebendige und tote Einfriedungen und die Anlage von
+neuen Waldungen gelten die Grenzabstandsvorschriften des Einführungsge­
+setzes zum Zivilgesetzbuch vom 17. August 19111).
+§ 27
+Baulinien und Baubereiche
+1
+Der Baubereich umfasst den bebaubaren Bereich, der abweichend von Ab­
+standsvorschriften und Baulinien in einem Nutzungsplanverfahren festge­
+legt wird2).
+2
+Vorspringende Gebäudeteile dürfen höchstens 1,50 m in den Baulinien­
+raum hinein­ oder über den Baubereich hinausragen.
+§ 28
+Gebäudeabstand
+1
+Der Gebäudeabstand ist die Entfernung zwischen den projizierten Fassa­
+denlinien zweier Gebäude3). Der Gebäudeabstand entspricht der Summe der
+Grenzabstände.
+
+1)
+2)
+3)
+
+BGS 211.1
+IVHB 7.4; die Baulinien, IVHB 7.3, sind kantonalrechtlich in § 34 PBG geregelt
+IVHB 7.2
+
 9
 
 721.111
-§ 27
-Baugesuch, Pläne und Beilagen im Besonderen
-1
-Dem Baugesuch sind folgende Pläne in der Regel in vierfacher Ausfertigung, gefalzt im Format A4 (210 × 297 mm) beizulegen: *
-a) Grundbuchplankopie (wo noch nicht erhältlich, ein Situationsplan) mit
-Angaben der Lage und Abstände der Bauten gegenüber Strassen,
-Nachbargrundstücken und Gebäuden sowie Baulinien; der strassenmässigen Erschliessung, der Baulinien, der Abwasserbeseitigung;
-b) Projektpläne im Massstab von mindestens 1:100, bestehend aus den
-Grundrissen aller Geschosse, sämtlichen Fassaden, der Dachaufsicht
-bei Flachdachgebäuden, allen zum Verständnis notwendigen Schnitten, den Plänen für die Erschliessung und die Ver- und Entsorgung sowie den zugehörigen Strassenplänen. Bei Grossbauten kann die Baubehörde einen kleineren Massstab bewilligen.
-Die Pläne müssen vollständige Angaben enthalten über die Ausmasse, die
-wichtigsten Mauerstärken, Boden- und Fensterflächen, die Zweckbestimmung der Räume, den längs der Gebäudeaussenseite bestehenden und
-projektierten Terrainverlauf samt den wichtigsten Höhenkoten und Fixpunkten, die Niveaulinien, Abstellplätze für Motorfahrzeuge und Fahrräder sowie die Gestaltung der Umgebung und der Fussgängerverbindungen. Ferner
-sind im Baugesuch die vorgesehenen Materialien und Farben anzugeben,
-soweit sie nach aussen in Erscheinung treten. Bei Veränderung bestehender
-Bauten sind im Plan alte Bauteile grau, abzubrechende gelb und neue Bauteile rot anzulegen.
-2
-Die Pläne sind je von Bauherr, Grundeigentümer und Projektverfasser zu
-unterzeichnen.
-3
-Die Baubehörde kann ergänzende Unterlagen verlangen.
-§ 28
-Baugespann
-1
-Vor der Publikation des Baugesuches hat der Gesuchsteller bzw. die Gesuchstellerin bei Gebäuden Profile zu errichten, welche das künftige Volumen, insbesondere die Umrisse und die First- sowie die Gebäudehöhe erkennen lassen und die Erdgeschosskote deutlich sichtbar bezeichnen. Andere Bauten und Anlagen sind je nach Möglichkeit im Gelände abzustecken.
-2
-Die Profile dürfen nur mit Zustimmung der Baubehörde beseitigt werden.
-Wenn der Entscheid rechtskräftig ist, sind sie binnen Monatsfrist zu entfernen. *
 § 29
-Prüfung durch die Baubehörde *
+Näherbau­ und Grenzbaurecht
 1
-Die Baubehörde prüft die Gesuchsunterlagen auf ihre Vollständigkeit. *
+Die Grenzabstände dürfen – mit Ausnahme gegenüber der Nichtbauzone –
+unter Wahrung des Gebäudeabstands durch Vereinbarung eines Näherbau­
+oder Grenzbaurechts durch die betroffenen Nachbarn reduziert oder aufge­
+hoben werden.
+2
+In Zonen mit einer maximalen Gebäudelänge dürfen Grenzabstände:
+a) mit Unterschreitung des Gebäudeabstands durch Vereinbarung eines
+Näherbaurechts der beiden direkt betroffenen Nachbarschaften redu­
+ziert werden, sofern die Reduktion des jeweiligen Grenzabstands zur
+einen Grundstücksgrenze auf der gegenüber liegenden Grundstücks­
+grenze im gleichen Umfang kompensiert wird;
+b) durch Vereinbarung eines gegenseitigen Grenzbaurechts durch die
+betroffene Nachbarschaft aufgehoben werden.
+§ 30
+Gebäudelänge und ­breite
+1
+Die Gebäudelänge ist die längere Seite des flächenkleinsten Rechtecks,
+welches die projizierte Fassadenlinie umfasst 1).
+2
+Die Gebäudebreite ist die kürzere Seite des flächenkleinsten Rechtecks,
+welches die projizierte Fassadenlinie umfasst 2).
+3
+Bei der Bemessung der Gebäudelänge und der Gebäudebreite bleiben un­
+berücksichtigt:
+a) Anbauten, ausser sie verbinden zwei Gebäude;
+b) Unterniveaubauten und Untergeschosse.
+§ 31
+Höhen
+1
+Die Gesamthöhe ist der grösste Höhenunterschied zwischen dem höchsten
+Punkt der Dachkonstruktion und den lotrecht darunter liegenden Punkten
+auf dem massgebenden Terrain3). Ist der höchste Punkt der Dachkonstrukti­
+on an mehreren Orten des Dachs derselbe, namentlich bei Flachdächern, ist
+das Lot ab demjenigen höchsten Punkt der Dachkonstruktion zu messen,
+welcher über dem tiefsten Punkt des massgebenden Terrains liegt.
+2
+Die Oberkante der Dachfläche mit Isolation und Dachhaut darf senkrecht
+zur Dachfläche gemessen höchstens 0,50 m, Brüstungen höchstens 1 m über
+den für die Gesamthöhe massgebenden höchsten Punkten der Dachkon­
+struktion liegen. Technische Dachaufbauten sind vorbehalten.
+1)
+2)
+3)
+
 10
 
-721.111
-2
+IVHB 4.1
+IVHB 4.2
+IVHB 5.1
 
-Sind die Unterlagen vollständig, publiziert sie das Baugesuch umgehend. *
-Sie leitet das Baugesuch an die kantonale Koordinationsstelle weiter, soweit ihr Entscheid mit Entscheiden des Bundes oder des Kantons zu koordinieren ist. *
+721.111
 3
 
-§ 30 *
-Stellungnahmen von kantonalen Behörden und Fachstellen
+Die Gesamthöhe bei Gebäuden mit Schrägdächern ist um 2 m höher als
+diejenige bei Gebäuden mit Flachdächern.
+4
+Die Fassadenhöhe ist der grösste Höhenunterschied zwischen der Schnitt­
+linie der Fassadenflucht mit der Oberkante der Dachkonstruktion und der
+dazugehörigen Fassadenlinie1).
+5
+Nicht um mindestens 1 m ab der Fassade zurückversetzte Geländer und
+Brüstungen auf begehbaren Flachdächern zählen zur Fassadenhöhe. Die
+Gemeinden dürfen zwischen giebel­, trauf­, berg­ und talseitigen Fassaden­
+höhen unterscheiden.
+6
+Bei Gebäudeensembles wie Terrassen­, Reihenhäuser, an Hanglagen ver­
+setzte Mehrfamilienhäuser und dergleichen, die in der Höhe gestaffelt sind,
+werden die Gesamt­ und die Fassadenhöhe bei jedem Gebäudeteil einzeln
+gemessen.
+7
+Die Kniestockhöhe ist der Höhenunterschied zwischen der Oberkante des
+Dachgeschossbodens im Rohbau und der Schnittlinie der Fassadenflucht
+mit der Oberkante der Dachkonstruktion2).
+8
+Die lichte Höhe ist der Höhenunterschied zwischen der Oberkante des fer­
+tigen Bodens und der Unterkante der fertigen Decke bzw. Balkenlage, wenn
+die Nutzbarkeit eines Geschosses durch die Balkenlage bestimmt wird3).
+§ 32
+Niveaulinien
 1
-Die kantonalen Behörden und Fachstellen prüfen ein Bauvorhaben auf seine Vereinbarkeit mit den öffentlich-rechtlichen Vorschriften, für die sie zuständig sind.
+Niveaulinien bestimmen die Höhe der Strassen­ oder Wegachse.
 2
-In den Entscheiden und Stellungnahmen zuhanden der kantonalen Koordinationsstelle ist festzuhalten, ob
-a) das Bauvorhaben zu bewilligen oder zu verweigern ist;
-b) Nebenbestimmungen in den kantonalen Gesamtentscheid aufzunehmen sind;
-c) eine Ausnahmebewilligung erteilt werden soll.
-§ 30a *
-Fristen und Fristenunterbruch
+Sie sind für die Festlegung des massgebenden Terrains von Gebäuden re­
+levant. Bei Strassen und Wegen mit Gefälle gilt die Höhe der Niveaulinie in
+der Mitte der Strassenfassade des Gebäudes. Bei Bauten und Anlagen von
+über 25 m Länge gelten je die Höhen der Niveaulinien im ersten und letzten
+Drittel der Strassenfassade des Gebäudes. Bei zusammengesetzten Gebäu­
+den ist die Niveaulinie für jeden Gebäudeteil gesondert zu ermitteln.
+§ 33
+Geschosshöhe
 1
-Die Fristen für die Behandlung von Baugesuchen beginnen zu laufen,
-wenn die Baugesuchsunterlagen vollständig und die Einsprachefrist abgelaufen sind.
-2
-Die Zeit für die Ergänzung von Baugesuchsunterlagen und für Fristerstreckungen wird nicht an die Verfahrensdauer angerechnet.
-§ 30b *
-Verfahrensvorschriften bei Einspracheverfahren
-1
-Werden gegen ein Baugesuch Einsprachen erhoben, so stellt die Baubehörde die Einsprachen den Gesuchstellenden zu. Ist für das Baugesuch ein
-kantonaler Entscheid erforderlich, so sind die Einsprachen auch der kantonalen Koordinationsstelle zuzustellen.
-2
-Auf Ersuchen der Gesuchstellenden setzt die Baubehörde diesen eine Frist
-für eine Stellungnahme zu den Einsprachen.
-§ 30c *
-Kantonaler Gesamtentscheid
-1
-Das Amt für Raumplanung führt die Entscheide und Stellungnahmen von
-kantonalen Behörden und Fachstellen zuhanden der gemeindlichen Baubehörde in einem kantonalen Gesamtentscheid zusammen. Widersprechen sich
-einzelne kantonale Entscheide, so fällt der Regierungsrat den kantonalen
-Gesamtentscheid.
+Die Geschosshöhe ist die Höhe von Oberkante bis Oberkante der fertigen
+Böden, bei einem Dachgeschoss mit gegenseitiger und einseitiger (Pult­
+dach) Neigung, von einem Masardendach oder einem Tonnendach von
+Oberkante des fertigen Bodens bis zum höchsten Punkt der Dachkonstrukti­
+on.
+1)
+2)
+3)
+
+IVHB 5.2
+IVHB 5.3
+IVHB 5.4
 
 11
 
 721.111
-§ 30d *
+2
+
+Wird für eine Zone die Geschosszahl, nicht aber die Gesamthöhe oder
+Fassadenhöhe festgelegt, beträgt:
+a) die Höhe der nicht gewerblich genutzten Vollgeschosse im Durch­
+schnitt höchstens 3,20 m;
+b) die Höhe des am tiefsten gelegenen, gewerblich genutzten Vollge­
+schosses höchstens 4,50 m;
+c) die Höhe des Attikageschosses höchstens 3,70 m bzw. die Höhe des
+Dachgeschosses mit gegenseitiger und einseitiger (Pultdach) Neigung,
+mit einem Mansardendach oder einem Tonnendach höchstens 5,70 m.
+3
+Unter Einhaltung der Vorgaben von Abs. 2 sind die effektiven Geschoss­
+höhen frei bestimmbar.
+
+3.5. Baudichte
+§ 34
+Ausnützungsziffer
+1
+Die Ausnützungsziffer ist die Verhältniszahl zwischen der anzurechnen­
+den Geschossfläche der Gebäude und der anzurechnenden Landfläche.
+§ 35
+Anzurechnende Geschossfläche
+1
+Bei der Berechnung der Ausnützungsziffer sind als Geschossfläche anzu­
+rechnen:
+a) sämtliche Flächen des Erdgeschosses und der darüber liegenden Ge­
+schosse, einschliesslich der Treppenhäuser und Laubengänge, soweit
+sie der Erschliessung dienen, nicht aber soweit es sich um Not­ oder
+Fluchttreppen handelt;
+b) die Querschnittsflächen von innen liegenden Mauern und Wänden so­
+wie die Lufträume bei Treppenhäusern und Lifts;
+c) die Flächen unterhalb des Erdgeschosses, soweit sie Wohn­ oder
+Gewerbezwecken dienen können, jedoch ohne die Erschliessungsflä­
+chen.
+2
+Nicht anzurechnen sind:
+a) die Querschnittsflächen von Aussenwänden, auch bei bodenebenen
+Fenstern, bei zusammengebauten Gebäuden auch jene der innen lie­
+genden Trennwände;
+b) Flächen von Räumen mit einer lichten Höhe von weniger als 1,50 m
+über dem obersten Geschoss, wenn sie unter einem Dach mit Neigung
+liegen;
+c) der Luftraum von überhöhten Wohnräumen;
+12
+
+721.111
+d)
+
+e)
+f)
+g)
+h)
+i)
+
+j)
+
+beheizte Flächen von im Untergeschoss gelegenen oder bei steilem
+Gelände von bergseitig gelegenen Abstell­ und Fitnessräumen, sofern
+sie weniger als 15 % der Summe aller anrechenbaren Geschossflächen
+ausmachen und die Belichtung des einzelnen Raums kleiner als 5 %
+seiner Grundfläche ist;
+Flächen von bergseitig gelegenen Keller­, Heizungs­, Wasch­ und
+Trockenräumen bei steilem Gelände, soweit diese Räume nicht zu­
+gleich Wohn­ oder Gewerbezwecken dienen können;
+Flächen von Gemeinschaftsräumen in Wohnhäusern mit mehr als drei
+Wohnungen;
+Flächen von nicht gewerblichen Einstellräumen für Fahrzeuge, von
+Klein­ und Anbauten;
+Flächen von offenen Erdgeschosshallen und offenen überdeckten
+Dachterrassen;
+Flächen von ein­ und vorspringenden Balkonen, von verglasten Ve­
+randen, Vorbauten, Balkonen und Terrassen, sofern sie weniger als
+15 % der Summe aller anrechenbaren Geschossflächen ausmachen
+und heiztechnische Installationen fehlen;
+gewerbliche Lagerräume in Untergeschossen ohne ständige
+Arbeitsplätze und ohne Publikumsverkehr.
+
+§ 36
+Anzurechnende Landfläche für Ausnützungsziffer
+1
+Die anzurechnende Landfläche ist die vom Baugesuch erfasste, in einer
+Bauzone gelegene Fläche.
+2
+Nicht anzurechnen sind die Fahrbahnen und unmittelbar anstossenden
+Gehwege von öffentlichen Strassen und die Fahrbahnen von Radstrecken,
+auch als projektierte Anlagen, für deren Festlegung die Sondernutzungspla­
+nung eingeleitet oder durchgeführt ist.
+3
+Benötigt das Gemeinwesen für den Bau oder Ausbau von öffentlichen
+Strassen, Radstrecken oder Wegen Land von der dem Baugesuch zugrunde
+liegenden Fläche, so kann der für diese öffentlichen Anlagen beanspruchte
+Teil des Baugrundstücks im Ausmass von maximal 25 % der dem Bauge­
+such zugrunde liegenden Fläche zur anzurechnenden Landfläche gezählt
+werden. Dies gilt auch für zukünftige Baugesuche sowie bei der Übernahme
+von Strassen und Wegen durch das Gemeinwesen, sofern eine entsprechen­
+de Vereinbarung zwischen der Bauherrschaft und der Gemeinde vorliegt.
+
+13
+
+721.111
+§ 37
+Baumassenziffer
+1
+Die Baumassenziffer (BMZ) ist das Verhältnis des Bauvolumens über dem
+massgebenden Terrain (BVm) zur anrechenbaren Grundstücksfläche. Als
+Bauvolumen über dem massgebenden Terrain gilt das Volumen des Bau­
+körpers in seinen Aussenmassen. Die Volumen offener Gebäudeteile, die
+weniger als zur Hälfte durch Abschlüsse (beispielsweise Wände) umgrenzt
+sind, werden nicht angerechnet1).
+2
+Vor­ und Rücksprünge wie übliche Vordächer, Kamine, Brüstungen und
+dergleichen (zusätzlich zu IVHB 3.3) werden nicht angerechnet.
+§ 38
+Grünflächenziffer
+1
+Die Grünflächenziffer (GZ) ist das Verhältnis der anrechenbaren Grünflä­
+che (aGrF) zur anrechenbaren Grundstücksfläche2). Als anrechenbare Grün­
+fläche gelten natürliche und/oder bepflanzte Bodenflächen eines Grund­
+stücks, die nicht versiegelt sind und die nicht als Abstellflächen dienen3).
+§ 39
+
+Anrechenbare Grundstücksfläche für Baumassen­ und
+Grünflächenziffer
+1
+Zur anrechenbaren Grundstücksfläche (aGSF) gehören die in der entspre­
+chenden Bauzone liegenden Grundstücksflächen bzw. Grundstücksteile. Die
+Flächen der Hauszufahrten werden angerechnet. Nicht angerechnet werden
+die Flächen der Grund­, Grob­ und Feinerschliessung4).
+2
+Hauszufahrten sind Fahr­ und Gehwege, welche ausschliesslich die auf der
+Grundstücksfläche stehenden Gebäude erschliessen.
+§ 40
+Nutzungsübertragung
+1
+Die Nutzungsübertragung ist der vertragliche Verzicht einer Eigentümerin
+bzw. eines Eigentümers auf Ausschöpfung der Baudichte zu Gunsten einer
+Eigentümerin bzw. eines Eigentümers in der Nachbarschaft. Der Vertrag
+muss folgende Voraussetzungen erfüllen:
+a) Auf dem begünstigten Grundstück darf die zulässige Baudichte um
+höchstens einen Viertel erhöht werden.
+1)
+
+2)
+3)
+
+4)
+
+14
+
+IVHB 8.3 [IVHB Skizze 8.3 ist nicht anwendbar], Baumassenziffer = Bauvolumen über
+massgebendem Terrain / anrechenbare Grundstücksfläche BMZ = BVm / aGSF
+Vgl. § 39 Abs. 1 V PBG
+IVHB 8.5, Grünflächenziffer = anrechenbare Grünfläche / anrechenbare Grundstücksfläche
+GZ = aGrF / aGSF
+IVHB 8.1
+
+721.111
+b)
+
+Die Grundstücke müssen der gleichen Zonenart, jedoch nicht einer
+Zone mit dem gleichen Nutzungsmass angehören.
+c) Die übrigen Bauvorschriften gehen dem Anspruch auf Ausschöpfung
+der Baudichte vor.
+2
+Im Bereich der Grundstücksgrenze liegende Wege, Erschliessungsstrassen,
+Nachbargrundstücke und Fliessgewässer hindern die Übertragung der Bau­
+dichte nicht.
+§ 41
+Übertragung von Nutzungsanteilen für Wohnen, Gewerbe usw.
+1
+Wo Mindestnutzungsanteile gelten, sind sie pro Gebäude als Verhältnis
+der zweckbestimmten Geschossflächen zur gesamten anzurechnenden Ge­
+schossfläche zu ermitteln. Wo die Baumassenziffer gilt, sind die Mindest­
+nutzungsanteile nach dem Bauvolumen in Kubikmetern zu bestimmen.
+2
+Die Übertragung von Nutzungsanteilen innerhalb eines Quartiers ist zuläs­
+sig, sofern keine öffentlichen Interessen entgegen stehen. Erfolgt sie unter
+Einbezug zweier oder mehrerer Grundstücke, müssen diese Zonen gleicher
+Nutzung angehören.
+3
+Der Gemeinderat kann bei besonderen Verhältnissen die Mindestnut­
+zungsanteile reduzieren oder auf sie verzichten.
+§ 42
+
+Abschliessende kantonale Regelungen und Abweichungen von
+den kantonalen Vorschriften
+1
+Die Gemeinden dürfen in den nachfolgenden Bereichen keine weiteren
+Regelungen in ihre Bauordnungen aufnehmen:
+a) Wohnhygiene (§ 6);
+b) sämtliche Bereiche dieser Verordnung, soweit nachfolgend nicht aus­
+drücklich Abweichungen zugelassen sind.
+2
+Die Gemeinden können bei den nachfolgenden Bestimmungen dieser Ver­
+ordnung in Berücksichtigung ihrer topographischen Besonderheiten in ihren
+Bauordnungen abweichende Vorschriften erlassen:
+a) Terrainveränderungen ohne Stützmauern (§ 12);
+b) Terrainveränderungen mit Stützmauern (§ 13).
+
+15
+
+721.111
+4. Behindertengerechtes Bauen
+§ 43
+Bauliche Anforderungen
+1
+Die Normen über das behindertengerechte Bauen sind wegleitend für die
+baulichen Anforderungen an die Bauten und Anlagen. Die Normen sind
+verhältnisgerecht anzuwenden.
+
+5. Bauanzeige; Baubewilligungspflicht und ­verfahren
+§ 44
+Baubewilligungsfreie Vorhaben
+1
+Unter Vorbehalt des Bundesrechts und anderer notwendiger Bewilligun­
+gen bedürfen ausserhalb der Bauzone in der Regel folgende Bauten und An­
+lagen keiner Baubewilligung, jedoch einer Bauanzeige:
+a) Heizungs­, Lüftungs­ und Klimatisierungsanlagen innerhalb des Ge­
+bäudes, sofern damit keine Änderung der Nutzung sowie des Nut­
+zungsmasses einhergeht;
+b) Fahrnisbauten wie Festhütten, Zelte, Tribünen sowie Materiallager bis
+zu einer Dauer von höchstens vier Monaten;
+c) sämtliche Baustelleninstallationen von bewilligten Bauten und Anla­
+gen.
+2
+Unter Vorbehalt des Bundesrechts und anderer notwendiger Bewilligun­
+gen bedürfen zusätzlich zu den obgenannten Bauten und Anlagen innerhalb
+der Bauzonen folgende Bauten und Anlagen keiner Baubewilligung, jedoch
+einer Bauanzeige:
+a) Erdwärmenutzungsanlagen bis 500 m unter Terrain ausserhalb des
+Strassenabstands und ausserhalb des Baulinienraums von Strassen;
+b) ein kleines Dachflächenfenster mit einer Grösse von maximal 0,5 m²
+pro Hauptdachfläche, ausser in ortsbildgeschützten Gebieten oder an
+inventarisierten, schützenswerten oder geschützten Gebäuden;
+c) Umbauten im Gebäudeinnern ohne Eingriff in die tragende Gebäude­
+struktur, ohne Beanspruchung zusätzlicher Ausnützung oder Baumas­
+se und ohne Änderung des Nutzungsanteils oder der Hauptwohnrich­
+tung;
+d) der Gebäudehülle und der Umgebung angepasste kleine Parabolanten­
+nen;
+
+16
+
+721.111
+e)
+
+nicht gewerblichen Zwecken dienende bauliche Anlagen der Garten­
+oder Aussenraumgestaltung wie Pergolen ohne Gebäudecharakter bis
+zu einer Grösse von 20 m², Gartenwege und ­treppen, Sitzplatzbefesti­
+gungen, Sandkästen und saisonal aufgestellte Gartenpools und derglei­
+chen;
+f)
+Mauern und Einfriedungen bis zu einer Höhe von 1,20 m ab massge­
+bendem Terrain;
+g) Terrainveränderungen wie Böschungen, Abgrabungen und Aufschüt­
+tungen bis 1,20 m Höhe ab massgebendem Terrain, welche nicht mehr
+als 50 m³ umfassen;
+h) Kleinstbauvorhaben wie Treib­ und Gartenhäuschen mit maximal
+4 m² Grundfläche, Werkzeugtruhen, einzelne Automaten;
+i)
+das Aufstellen von Reklamen für örtliche Veranstaltungen sowie für
+Wahlen und Abstimmungen.
+3
+Die obgenannten Bauten und Anlagen gemäss Abs. 2 Bst. e bis i bedürfen
+dennoch einer Baubewilligung, wenn sie in den Wald­ bzw. in den Gewäs­
+serabstand zu liegen kommen sollen oder aus Gründen der Verkehrssicher­
+heit problematisch sind.
+§ 45
+Gesuchsunterlagen für Bauanzeigen
+1
+Die Bauanzeige muss einen aktuellen Situationsplan mit Darstellung des
+vermassten Vorhabens sowie einen Beschrieb in Stichworten enthalten und
+ist vom Grundeigentümer bzw. der Grundeigentümerin zu unterzeichnen.
+§ 46
+Baugesuch, Unterlagen im Allgemeinen
+1
+Das Baugesuch leitet das Baubewilligungsverfahren ein. Die Unterlagen
+sind in der Regel in mindestens zweifacher Ausfertigung bei der Gemeinde­
+verwaltung einzureichen. Sie umfassen insbesondere Folgendes:
+a) das vollständig ausgefüllte Baugesuchsformular, mit Angabe der Ko­
+ordinaten zur Publikation eines allfälligen Standorts ausserhalb der
+Bauzonen;
+b) sämtliche Pläne und Beilagen gemäss § 47 sowie die Berechnungen
+von Nutzungsziffern;
+c) die weiteren Angaben bzw. Formulare namentlich zum Vollzug des
+Umweltrechts, des Energierechts und der Brandschutzvorschriften.
+2
+Die Baubehörde leitet das Baugesuch an die zuständigen Dienststellen
+weiter, soweit sie Entscheide koordinieren muss.
+
+17
+
+721.111
+§ 47
+Baugesuch, Pläne und Beilagen im Besonderen
+1
+Dem Baugesuch sind folgende Pläne entweder elektronisch oder – wenn in
+Papierform – in mindestens zweifacher Ausfertigung, gefalzt im Format A4
+beizulegen:
+a) Grundbuchplankopie (wo noch nicht erhältlich, ein Situationsplan) mit
+Angaben der Lage und Abstände der Bauten gegenüber Strassen,
+Nachbargrundstücken und Gebäuden sowie Baulinien, der strassen­
+mässigen Erschliessung, der Baulinien, der Abwasserbeseitigung;
+b) Projektpläne im Massstab von mindestens 1:100, bestehend aus den
+Grundrissen aller Geschosse, sämtlichen Fassaden, der Dachaufsicht
+bei Flachdachgebäuden, allen zum Verständnis notwendigen Schnit­
+ten, den Plänen für die Erschliessung und die Ver­ und Entsorgung so­
+wie den zugehörigen Strassenplänen. Bei Grossbauten kann die Bau­
+behörde einen kleineren Massstab bewilligen.
+2
+Die Pläne müssen vollständige Angaben enthalten über die Ausmasse, die
+wichtigsten Mauerstärken, Boden­ und Fensterflächen, die Zweckbestim­
+mung der Räume, den längs der Gebäudeaussenseite bestehenden und
+projektierten Terrainverlauf samt den wichtigsten Höhenkoten und Fix­
+punkten, die Niveaulinien, Abstellplätze für Motorfahrzeuge und Fahrräder
+sowie die Gestaltung der Umgebung und der Fussgängerverbindungen. Fer­
+ner sind im Baugesuch die vorgesehenen Materialien und Farben anzuge­
+ben, soweit sie nach aussen in Erscheinung treten. Bei Veränderung beste­
+hender Bauten sind im Plan alte Bauteile grau, abzubrechende gelb und
+neue Bauteile rot anzulegen.
+3
+Die Pläne sind je von der Bauherrschaft, der Grundeigentümerschaft und
+den Projektverfassenden zu unterzeichnen.
+4
+Die Baubehörde kann ergänzende Unterlagen verlangen.
+§ 48
+Baugespann
+1
+Vor der Publikation des Baugesuchs hat der Gesuchsteller bzw. die Ge­
+suchstellerin bei Gebäuden Profile zu errichten, welche das künftige Volu­
+men, insbesondere die Umrisse und die First­ sowie die Gebäudehöhe er­
+kennen lassen und die Erdgeschosskote deutlich sichtbar bezeichnen. Ande­
+re Bauten und Anlagen sind je nach Möglichkeit im Gelände abzustecken.
+2
+Die Profile dürfen nur mit Zustimmung der Baubehörde beseitigt werden.
+Wenn der Entscheid rechtskräftig ist, sind sie binnen Monatsfrist zu entfer­
+nen.
+
+18
+
+721.111
+§ 49
+Prüfung durch die Baubehörde
+1
+Die Baubehörde prüft die Gesuchsunterlagen auf ihre Vollständigkeit.
+2
+Geht sie davon aus, dass die Unterlagen vollständig sind, publiziert sie das
+Baugesuch umgehend.
+3
+Sie leitet das Baugesuch an die kantonale Koordinationsstelle weiter, so­
+weit ihr Entscheid mit Entscheiden des Bundes oder des Kantons zu koordi­
+nieren ist.
+§ 50
+Stellungnahmen von kantonalen Behörden und Fachstellen
+1
+Die kantonalen Behörden und Fachstellen prüfen ein Bauvorhaben auf sei­
+ne Vereinbarkeit mit den öffentlich­rechtlichen Vorschriften, für die sie zu­
+ständig sind.
+2
+In den Entscheiden und Stellungnahmen zuhanden der kantonalen Koordi­
+nationsstelle ist festzuhalten, ob:
+a) das Bauvorhaben zu bewilligen oder zu verweigern ist;
+b) Nebenbestimmungen in den kantonalen Gesamtentscheid aufzuneh­
+men sind;
+c) eine Ausnahmebewilligung erteilt werden soll.
+§ 51
+Fristen und Fristenunterbruch
+1
+Die Fristen für die Behandlung von Baugesuchen beginnen zu laufen,
+wenn die Baugesuchsunterlagen vollständig und die Einsprachefrist abge­
+laufen sind.
+2
+Die Zeit für die Ergänzung von Baugesuchsunterlagen und für gewährte
+Fristerstreckungen an die Bauherrschaft wird nicht an die Verfahrensdauer
+angerechnet.
+§ 52
+Verfahrensvorschriften bei Einspracheverfahren
+1
+Werden gegen ein Baugesuch Einsprachen erhoben, so stellt die Baube­
+hörde die Einsprachen den Gesuchstellenden zu. Ist für das Baugesuch ein
+kantonaler Entscheid erforderlich, so sind die Einsprachen auch der kanto­
+nalen Koordinationsstelle zuzustellen.
+2
+Auf Ersuchen der Gesuchstellenden setzt die Baubehörde diesen eine Frist
+für eine Stellungnahme zu den Einsprachen.
+
+19
+
+721.111
+§ 53
+Kantonaler Gesamtentscheid
+1
+Das Amt für Raum und Verkehr führt die Entscheide und Stellungnahmen
+von kantonalen Behörden und Fachstellen zuhanden der gemeindlichen
+Baubehörde in einem kantonalen Gesamtentscheid zusammen. Widerspre­
+chen sich einzelne kantonale Entscheide, so fällt der Regierungsrat den
+kantonalen Gesamtentscheid.
+§ 54
 Entscheid der Baubehörde
 1
 Die Baubehörde prüft das Baugesuch auf die Übereinstimmung mit den
-Vorschriften des öffentlichen Rechts. Sie entscheidet nicht über zivilrechtliche Verhältnisse.
+Vorschriften des öffentlichen Rechts. Sie entscheidet nicht über zivilrechtli­
+che Verhältnisse.
 2
-Über das Baugesuch und allfällige Einsprachen entscheidet die Baubehörde gleichzeitig. Die Baubewilligung und der Einspracheentscheid sind zusammen mit dem kantonalen Gesamtentscheid allen Verfahrensbeteiligten
+Über das Baugesuch und allfällige Einsprachen entscheidet die Baubehör­
+de gleichzeitig. Die Baubewilligung und der Einspracheentscheid sind zu­
+sammen mit dem kantonalen Gesamtentscheid allen Verfahrensbeteiligten
 gleichzeitig zuzustellen.
-§ 30e *
+§ 55
 Bauten und Anlagen im Wald
 1
 Bauanzeigen und Baugesuche für Bauten und Anlagen im Wald sind bei
@@ -475,124 +996,154 @@ der Direktion des Innern einzureichen.
 2
 Die Vorschriften für das gemeindliche Baubewilligungsverfahren gelten
 sinngemäss auch für Bauten und Anlagen im Wald.
-§ 30f *
+§ 56
 Technische Bewilligungen
 1
-In der Baubewilligung können technische Bewilligungen wie der Energienachweis oder die Brandschutzbewilligung vorbehalten werden.
+In der Baubewilligung können technische Bewilligungen wie der Ener­
+gienachweis oder die Brandschutzbewilligung vorbehalten werden.
 2
-Technische Bewilligungen sind ergänzende Konkretisierungen der Baubewilligung, welche Erschliessung, Lage, Dimension und Erscheinung eines
+Technische Bewilligungen sind ergänzende Konkretisierungen der Baube­
+willigung, welche Erschliessung, Lage, Dimension und Erscheinung eines
 Bauvorhabens nicht verändern.
 3
 In der Baubewilligung ist festzulegen, welche technischen Bewilligungen
 vor Baubeginn vorliegen müssen.
-§ 31
+§ 57
 Ausnahmebewilligung
 1
 Die zuständige Baubehörde kann Ausnahmebewilligungen erteilen. Die
 Ausnahmebewilligung ist Teil der Baubewilligung. Sie erfolgt dann, wenn
-gemeindliche Bauvorschriften im Einzelfall zu einer offensichtlich unzweckmässigen Lösung führen oder eine unbillige Härte bedeuten würden
+gemeindliche Bauvorschriften im Einzelfall zu einer offensichtlich un­
+zweckmässigen Lösung führen oder eine unbillige Härte bedeuten würden
 und nachbarliche Interessen nicht erheblich beeinträchtigt werden.
-2
-Von Bauvorschriften, welche die Baudichte (Ausnützungsziffer, Baumassenziffer usw.) bestimmen, gibt es keine Ausnahmen.
-§ 32
-Baukontrollen
-1
-Die ordentlichen Baukontrollen sind mit der Baubewilligung im Voraus für
-bestimmte Bauabschnitte festzulegen.
 
-12
+20
 
 721.111
-6. Landumlegung und Grenzbereinigung *
-6.1. Landumlegung *
-§ 33
+2
+
+Von Bauvorschriften, welche die Baudichte, namentlich Ausnützungszif­
+fer und Baumassenziffer bestimmen, gibt es keine Ausnahmen.
+§ 58
+Baukontrollen
+1
+Die ordentlichen Baukontrollen sind mit der Baubewilligung im Voraus
+für bestimmte Bauabschnitte festzulegen.
+
+6. Landumlegung und Grenzbereinigung
+6.1. Landumlegung
+§ 59
 Einleitung des Landumlegungsverfahrens
 1
 Will die zuständige Behörde die Landumlegung einleiten, lässt sie ihren
-Entscheid während 30 Tagen auf der betreffenden Gemeindekanzlei auflegen und gewährt den Betroffenen das Einspracherecht. Sie weist im Amtsblatt zweimal auf die Auflage hin.
+Entscheid während 30 Tagen auf der betreffenden Gemeindekanzlei aufle­
+gen und gewährt den Betroffenen das Einspracherecht. Sie weist im Amts­
+blatt zweimal auf die Auflage hin.
 2
-Wollen Grundeigentümerinnen und Grundeigentümer ein Verfahren einleiten, reichen sie dem Gemeinderat vorbereitende Unterlagen zur Vorprüfung
-ein. Der Gemeinderat lässt die vorbereitenden Unterlagen für die Beteiligten
-auf der Gemeindekanzlei zur Einsichtnahme während 30 Tagen auflegen
-und lädt die Grundeigentümerinnen und Grundeigentümer zu einer beschlussfassenden Versammlung mit dem Hinweis darauf ein (Art. 703 des
-Schweizerischen Zivilgesetzbuches vom 10. Dezember 19071)), dass
-a) die Stimmen der an der beschlussfassenden Versammlung nicht erscheinenden, sich der Stimme enthaltenden oder nicht vorschriftsgemäss vertretenen Grundeigentümerinnen und Grundeigentümer als zustimmend gezählt werden;
+Wollen Grundeigentümerinnen und Grundeigentümer ein Verfahren ein­
+leiten, reichen sie dem Gemeinderat vorbereitende Unterlagen zur Vorprü­
+fung ein. Der Gemeinderat lässt die vorbereitenden Unterlagen für die Be­
+teiligten auf der Gemeindekanzlei zur Einsichtnahme während 30 Tagen
+auflegen und lädt die Grundeigentümerinnen und Grundeigentümer zu einer
+beschlussfassenden Versammlung mit dem Hinweis darauf ein (Art. 703 des
+Schweizerischen Zivilgesetzbuches vom 10. Dezember 19071)), dass:
+a) die Stimmen der an der beschlussfassenden Versammlung nicht er­
+scheinenden, sich der Stimme enthaltenden oder nicht vorschriftsge­
+mäss vertretenen Grundeigentümerinnen und Grundeigentümer als zu­
+stimmend gezählt werden;
 b) für jedes gemeinschaftliche Eigentum nur eine Stimme abgegeben
 werden kann; Gesamteigentümerinnen und Gesamteigentümer haben
-sich auf eine gemeinsame Stimmabgabe zu einigen, Miteigentümerinnen und Miteigentümer stimmen nach ihren Anteilen;
-c) Stellvertretung aufgrund schriftlicher Ermächtigung möglich ist, soweit sie höchstens zwei Stimmen umfasst.
-§ 34
+sich auf eine gemeinsame Stimmabgabe zu einigen, Miteigentümerin­
+nen und Miteigentümer stimmen nach ihren Anteilen;
+c) Stellvertretung aufgrund schriftlicher Ermächtigung möglich ist, so­
+weit sie höchstens zwei Stimmen umfasst.
+
+1)
+
+SR 210
+
+21
+
+721.111
+§ 60
 
 Beschlussfassende Versammlung der Grundeigentümerinnen
 und Grundeigentümer
 1
-An der beschlussfassenden Versammlung führt ein Mitglied des Gemeinderates den Vorsitz. Das Protokoll verfasst eine Urkundsperson.
-§ 35
+An der beschlussfassenden Versammlung führt ein Mitglied des Gemein­
+derats den Vorsitz. Das Protokoll verfasst eine Urkundsperson.
+§ 61
 Ausführungskommission
 1
 Soll eine Ausführungskommission das weitere Verfahren durchführen, ist
 sie mit drei oder fünf Mitgliedern zu bestellen, von denen die Mehrheit und
 namentlich der Präsident bzw. die Präsidentin kein persönliches Interesse an
 der Landumlegung haben darf.
-1)
-
-SR 210
-
-13
-
-721.111
 2
-
-Die Wahl der Ausführungskommission erfolgt an der Grundeigentümerversammlung mit einfachem Mehr der Anwesenden.
+Die Wahl der Ausführungskommission erfolgt an der Grundeigentümer­
+versammlung mit einfachem Mehr der Anwesenden.
 3
 Die Ausführungskommission stellt die Finanzierung ihrer eigenen Arbeit
 und der Landumlegung sicher.
-§ 36
+§ 62
 Unterlagen im Landumlegungsverfahren
 1
 Die Unterlagen umfassen:
-a) das Verzeichnis aller vom Landumlegungsverfahren erfassten Grundstücke sowie die Liegenschaftsbeschreibung;
+a) das Verzeichnis aller vom Landumlegungsverfahren erfassten Grund­
+stücke sowie die Liegenschaftsbeschreibung;
 b) das Verzeichnis der Grundeigentümerinnen und Grundeigentümer;
 c) das Verzeichnis der eingetragenen Dienstbarkeiten, Grundlasten und
 Grundpfandrechte sowie der Vormerkungen und Anmerkungen;
-d) die Bestimmung der Grundsätze für die Verteilung von übrig bleibenden Flächen;
-e) die Bewertung des alten Besitzstandes bzw. die Festsetzung der für
+d) die Bestimmung der Grundsätze für die Verteilung von übrig bleiben­
+den Flächen;
+e) die Bewertung des alten Besitzstands bzw. die Festsetzung der für
 Geldausgleiche und Entschädigungen massgebenden Landpreise.
 2
-Die für die Umlegung wesentlichen öffentlich-rechtlichen Eigentumsbeschränkungen (Zonenpläne, Sondernutzungspläne usw.) sind zu belegen.
-
-14
-
-721.111
-§ 37
+Die für die Umlegung wesentlichen öffentlich­rechtlichen Eigentumsbe­
+schränkungen (Zonenpläne, Sondernutzungspläne usw.) sind zu belegen.
+§ 63
 Neuzuteilung
 1
-Das durchführende Organ erstellt einen Umlegungsplan mit Zuteilungsplan und Darstellung der alten und neuen Grundstücke, Umlegungsverzeichnis unter Berücksichtigung der Verfahrensgrundlagen gemäss § 29,
-Plan der Dienstbarkeiten und Angabe der Geldausgleiche und Entschädigungen sowie ihrer Bemessungen.
+Das durchführende Organ erstellt einen Umlegungsplan mit Zuteilungs­
+plan und Darstellung der alten und neuen Grundstücke, ein Umlegungsver­
+zeichnis unter Berücksichtigung der Verfahrensgrundlagen gemäss § 49,
+einen Plan der Dienstbarkeiten und macht Angaben betreffend der Geldaus­
+gleiche und Entschädigungen sowie ihrer Bemessungen.
 2
-Zuteilungen von Restflächen sind zulässig, wenn keine übermässige Belastung entsteht.
+Zuteilungen von Restflächen sind zulässig, wenn keine übermässige Be­
+lastung entsteht.
+
+22
+
+721.111
 3
+
 Dienstbarkeiten, Grundlasten sowie vorgemerkte und angemerkte Rechte
 sind zu bereinigen und können aufgehoben, abgeändert, auf die neuen
-Grundstücke verlegt oder neu begründet werden. Art. 802 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 19071) bleiben vorbehalten.
+Grundstücke verlegt oder neu begründet werden. Artikel 802 ff. des
+Schweizerischen Zivilgesetzbuches vom 10. Dezember 19071) bleiben vor­
+behalten.
 4
 Wird ein beschränktes dingliches oder ein vorgemerktes Recht aufgehoben
 oder abgeändert, so ist ein Schaden nach den Grundsätzen der formellen
 Enteignung zu entschädigen.
 5
 Mit schriftlicher Zustimmung der Eigentümerinnen und Eigentümer kann
-gemeinschaftliches Eigentum geteilt oder in Form von Miteigentum neu gebildet werden.
-§ 38
+gemeinschaftliches Eigentum geteilt oder in Form von Miteigentum neu ge­
+bildet werden.
+§ 64
 Neuer Rechtszustand, Änderungen im Grundbuch
 1
 Mit der Rechtskraft der Neuzuteilung aufgrund des Umlegungsplans hat
 das Durchführungsorgan die Änderungen im Grundbuch zu erwirken und
 den Geldausgleich sowie die Entschädigungen auszurichten.
 2
-Ergibt die Vermessung flächenmässige Abweichungen vom Umlegungsplan, ist dieser vom Durchführungsorgan ohne weiteres Verfahren zu ersetzen, soweit die Differenzen der üblichen Toleranz entsprechen.
+Ergibt die Vermessung flächenmässige Abweichungen vom Umlegungs­
+plan, ist dieser vom Durchführungsorgan ohne weiteres Verfahren zu erset­
+zen, soweit die Differenzen der üblichen Toleranz entsprechen.
 
-6.2. Grenzbereinigung *
-§ 39
+6.2. Grenzbereinigung
+§ 65
 Grenzbereinigung
 1
 Der von der zuständigen Behörde erstellte Bereinigungsplan enthält:
@@ -602,26 +1153,26 @@ b) bei Änderung von Dienstbarkeiten und Grundlasten, Vormerkungen
 und Anmerkungen ein Verzeichnis derselben nach altem und neuem
 Zustand;
 c) die erforderlichen Bewertungen.
+2
+Im Übrigen gelten sinngemäss die Bestimmungen über die Landumlegung.
+
 1)
 
 SR 210
 
-15
+23
 
 721.111
-2
-
-Im Übrigen gelten sinngemäss die Bestimmungen über die Landumlegung.
-
-7. Enteignung *
-§ 40
+7. Enteignung
+§ 66
 Vorbereitung
 1
-Personen, die Liegenschaften besitzen, haben die vorbereitenden Handlungen, wie Begehungen, Planaufnahmen, Bodenproben, Aussteckungen und
+Personen, die Liegenschaften besitzen, haben die vorbereitenden Handlun­
+gen wie Begehungen, Planaufnahmen, Bodenproben, Aussteckungen und
 Vermessungen nach vorgängiger Benachrichtigung zu dulden.
 2
-Für Schäden hat der Enteigner Ersatz zu leisten.
-§ 41
+Für Schäden hat der Enteigner bzw. die Enteignerin Ersatz zu leisten.
+§ 67
 Einleitung der Enteignung
 1
 Um Einleitung der Enteignung und Festsetzung der Entschädigung ist bei
@@ -630,1003 +1181,233 @@ der Schätzungskommission nachzusuchen.
 Der Präsident bzw. die Präsidentin der Schätzungskommission lässt die
 Werkpläne, Enteignungspläne und Erwerbstabellen (Angaben über die
 Grundstücke, die beschränkten dinglichen Rechte, die Nachbarrechte, die
-vorgemerkten persönlichen Rechte, usw.) während 30 Tagen bei der zuständigen Gemeindekanzlei öffentlich auflegen. Er bzw. sie kann anordnen, dass
-der Enteigner Veränderungen im Gelände markiert und profiliert.
+vorgemerkten persönlichen Rechte usw.) während 30 Tagen bei der zustän­
+digen Gemeindekanzlei öffentlich auflegen. Er bzw. sie kann anordnen,
+dass der Enteigner bzw. die Enteignerin Veränderungen im Gelände mar­
+kiert und profiliert.
 3
-Der Enteigner muss Personen, deren Rechte voraussichtlich in Anspruch
-genommen werden, vor Beginn der öffentlichen Auflage benachrichtigen.
+Der Enteigner bzw. die Enteignerin muss Personen, deren Rechte voraus­
+sichtlich in Anspruch genommen werden, vor Beginn der öffentlichen Auf­
+lage benachrichtigen.
 4
-Die Präsidentin oder der Präsident der Schätzungskommission kann die öffentliche Auflage durch persönliche, schriftliche Anzeigen ersetzen, wenn
-der Kreis der Betroffenen genau bestimmbar ist. *
-§ 42
+Die Präsidentin bzw. der Präsident der Schätzungskommission kann die
+öffentliche Auflage durch persönliche, schriftliche Anzeigen ersetzen, wenn
+der Kreis der Betroffenen genau bestimmbar ist.
+§ 68
 Eingaben der Betroffenen, namentlich Einsprachen
 1
 Innert der Auflagefrist sind bei der Schätzungskommission zuhanden des
-Enteigners einzureichen:
-a) Einsprachen gegen die Enteignung oder deren Umfang sowie Begehren um Planänderung;
+Enteigners bzw. der Enteignerin einzureichen:
+a) Einsprachen gegen die Enteignung oder deren Umfang sowie Begeh­
+ren um Planänderung;
 b) Entschädigungsforderungen;
 c) Begehren um Ausdehnung der Enteignung;
 d) Begehren um Sachleistung.
 2
-Betroffene Rechte, die sich aus der Erwerbstabelle ergeben oder sonst offenkundig sind, werden von Amtes wegen berücksichtigt.
+Betroffene Rechte, die sich aus der Erwerbstabelle ergeben oder sonst of­
+fenkundig sind, werden von Amtes wegen berücksichtigt.
 
-16
+24
 
 721.111
-§ 43
+§ 69
 Nachträgliche Forderungen
 1
 Enteignete Personen können nachträgliche Forderungen und Begehren bei
-der Schätzungskommission geltend machen, wenn
-a) ihnen der Bestand eines beanspruchten Rechtes erst nach der Auflagefrist zur Kenntnis gelangt oder ihnen die Geltendmachung ihrer Ansprüche wegen unverschuldeter Hindernisse unmöglich gewesen ist;
-b) der Enteigner ein Recht in Anspruch nimmt, das in den Unterlagen
-nicht als Gegenstand der Enteignung aufgeführt war;
-c) ein Schaden erst während oder nach Erstellung des Werkes oder als
-Folge seines Gebrauches erkennbar wird.
+der Schätzungskommission geltend machen, wenn:
+a) ihnen der Bestand eines beanspruchten Rechts erst nach der Auflage­
+frist zur Kenntnis gelangt oder ihnen die Geltendmachung ihrer An­
+sprüche wegen unverschuldeter Hindernisse unmöglich gewesen ist;
+b) der Enteigner bzw. die Enteignerin ein Recht in Anspruch nimmt, das
+in den Unterlagen nicht als Gegenstand der Enteignung aufgeführt
+war;
+c) ein Schaden erst während oder nach Erstellung des Werks oder als
+Folge seines Gebrauchs erkennbar wird.
 2
-Nachträgliche Forderungen und Begehren sind innerhalb von sechs Monaten geltend zu machen, seit die enteignete Person vom Bestand oder von der
-Inanspruchnahme oder der Schädigung des Rechtes Kenntnis erhalten hat.
-Sie erlöschen jedenfalls zehn Jahre nach Vollendung des Werkes.
-§ 44
+Nachträgliche Forderungen und Begehren sind innerhalb von sechs Mona­
+ten geltend zu machen, seit die enteignete Person vom Bestand oder von der
+Inanspruchnahme oder der Schädigung des Rechts Kenntnis erhalten hat.
+Sie erlöschen jedenfalls zehn Jahre nach Vollendung des Werks.
+§ 70
 Verteilung der Entschädigung
 1
-Mit Zustimmung der betroffenen Berechtigten aus beschränkten dinglichen sowie vorgemerkten persönlichen Rechten ist die Entschädigung für
+Mit Zustimmung der betroffenen Berechtigten aus beschränkten dingli­
+chen sowie vorgemerkten persönlichen Rechten ist die Entschädigung für
 das enteignete Recht und für den Minderwert des verbleibenden Teils den
 Eigentümerinnen bzw. Eigentümern zu leisten.
 2
 Entschädigungen für sonstige, den Eigentümerinnen bzw. Eigentümern
 verursachten Nachteile sowie Entschädigungen an Mieterinnen und Mieter,
-Pächterinnen und Pächter sind ohne weiteres an die Berechtigten auszuzahlen.
+Pächterinnen und Pächter sind ohne weiteres an die Berechtigten auszuzah­
+len.
 3
 Zur Auszahlung von Entschädigungen für enteignete Dienstbarkeiten an
-die Berechtigten ist die Zustimmung der Grundpfand- und Grundlastberechtigten erforderlich.
-§ 45
+die Berechtigten ist die Zustimmung der Grundpfand­ und Grundlastberech­
+tigten erforderlich.
+§ 71
 Verteilungsplan für die Entschädigung
 1
-Können sich die Parteien über die Auszahlung der Entschädigung nicht einigen, entwirft die Schätzungskommission unter Beizug des Grundbuchund Vermessungsamtes einen Verteilungsplan. Die Vorschriften über den
-Verteilungsplan bei der Zwangsverwertung von Grundstücken sind sinngemäss anzuwenden. *
+Können sich die Parteien über die Auszahlung der Entschädigung nicht ei­
+nigen, entwirft die Schätzungskommission unter Beizug des Amts für
+Grundbuch und Geoinformation (AGG) einen Verteilungsplan. Die Vor­
+schriften über den Verteilungsplan bei der Zwangsverwertung von Grund­
+stücken sind sinngemäss anzuwenden. *
 2
 Die Schätzungskommission legt den Verteilungsplan während 30 Tagen
-unter Anzeige an die Beteiligten auf. Diese können während der Auflagefrist Einsprache erheben.
-3
-Die Schätzungskommission entscheidet über die Einsprachen und den Verteilungsplan.
-17
+unter Anzeige an die Beteiligten auf. Diese können während der Auflage­
+frist Einsprache erheben.
+
+25
 
 721.111
-§ 46
+3
+
+Die Schätzungskommission entscheidet über die Einsprachen und den
+Verteilungsplan.
+§ 72
 Auszahlung von Enteignungsentschädigungen an Gläubiger
 1
-Die Auszahlung an Grundpfand-, Grundlast- und Nutzniessungsberechtigte setzt voraus, dass sie die Forderungsurkunden der Schätzungskommission
+Die Auszahlung an Grundpfand­, Grundlast­ und Nutzniessungsberechtig­
+te setzt voraus, dass sie die Forderungsurkunden der Schätzungskommission
 eingereicht haben. Auf nicht eingereichte Titel entfallende Beträge werden,
-unter Anzeige an die Berechtigten, bei der Zuger Kantonalbank in Zug hinterlegt.
+unter Anzeige an die Berechtigten, bei der Zuger Kantonalbank in Zug hin­
+terlegt.
 2
-Werden Grundpfandverschreibungen und Schuldbriefe vollständig gelöscht, lässt die Schätzungskommission durch das Grundbuch- und Vermessungsamt bei der Verteilung allen Pfandgläubigern für den ungedeckt bleibenden Betrag ihrer Forderungen einen Pfandausfallschein ausstellen. *
-§ 47
-Grundbuch- und Titelbereinigung
+Werden Grundpfandverschreibungen und Schuldbriefe vollständig ge­
+löscht, lässt die Schätzungskommission durch das Amt für Grundbuch und
+Geoinformation (AGG) bei der Verteilung allen Pfandgläubigern für den
+ungedeckt bleibenden Betrag ihrer Forderungen einen Pfandausfallschein
+ausstellen. *
+§ 73
+Grundbuch­ und Titelbereinigung
 1
-Nach der Verteilung nimmt das Grundbuch- und Vermessungsamt die notwendigen Änderungen und Löschungen im Grundbuch sowie die Berichtigung oder Entkräftung der Pfandtitel vor. *
+Nach der Verteilung nimmt das Amt für Grundbuch und Geoinformation
+(AGG) die notwendigen Änderungen und Löschungen im Grundbuch sowie
+die Berichtigung oder Entkräftung der Pfandtitel vor. *
 2
 Ist ein Pfandtitel nicht eingereicht worden, so erfolgen die erforderlichen
 Löschungen oder Abänderungen im Grundbuch trotzdem. Diese sind durch
 einmalige Publikation im kantonalen Amtsblatt zu veröffentlichen und den
-Gläubigern, sofern Name und Wohnort bekannt sind, durch eingeschriebenen Brief zur Kenntnis zu bringen, mit der Anzeige, dass die Veräusserung
-oder Verpfändung des Pfandtitels ohne Berücksichtigung der erfolgten Löschung oder Abänderung strafbar wäre.
+Gläubigern, sofern Name und Wohnort bekannt sind, durch eingeschriebe­
+nen Brief zur Kenntnis zu bringen mit der Anzeige, dass die Veräusserung
+oder Verpfändung des Pfandtitels ohne Berücksichtigung der erfolgten Lö­
+schung oder Abänderung strafbar wäre.
 
-8. Schluss- und Übergangsbestimmungen *
-§ 48 *
-
-Beitritt zur Interkantonalen Vereinbarung über die
-Harmonisierung der Baubegriffe (IVHB)
-1
-Der Regierungsrat erklärt den Beitritt des Kantons Zug zur IVHB per
-1. Januar 2015.
-§ 49 *
+8. Schluss­ und Übergangsbestimmungen
+§ 74
 Übergangsrecht
 1
-Nach bisherigem Recht werden Baugesuche beurteilt, die im Zeitpunkt des
-Inkrafttretens der geänderten Verordnung zum PBG hängig sind, es sei
-denn, für die Gesuchstellenden sei eine Beurteilung nach neuem Recht
-günstiger.
+Baugesuche und bisherige Sondernutzungspläne jener Gemeinden, welche
+ihre Nutzungspläne und Bauordnung noch nicht an diese Verordnung ange­
+passt haben, werden nach bisherigem Recht1) beurteilt.
 
-18
+1)
+
+26
+
+V PBG, gültig bis 31. Dezember 2018
 
 721.111
 2
 
-Die Regelung gemäss Abs. 1 gilt sinngemäss auch für Sondernutzungspläne, welche bereits öffentlich aufgelegt wurden sowie für Rechtsmittelverfahren, die im Zeitpunkt des Inkrafttretens der geänderten Verordnung zum
-PBG hängig sind.
-§ 50 *
-
-…
-
-§ 51
-Aufhebung bisherigen Rechts
+Im Gegensatz zu bisherigen Sondernutzungsplänen (§ 71a Abs. 1 Bst. b
+PBG1)) sind neue Sondernutzungspläne spätestens bis zur Anpassung der
+Nutzungspläne und der Bauordnung an diese Verordnung, längstens jedoch
+bis 2025 mit Ausnahme der Berechnung der Ausnützung nach neuem Recht
+zu beurteilen.
+3
+Das bisherige Recht findet Anwendung auf Baugesuche, die im Zeitpunkt
+des Inkrafttretens der an diese Verordnung angepassten Nutzungspläne und
+Bauvorschriften vollständig eingereicht und hängig sind, es sei denn, für die
+Bauherrschaft ist eine Beurteilung nach neuem Recht günstiger.
+4
+Die Gemeinden geben bekannt, ab wann Baugesuche elektronisch einge­
+reicht werden können. Sie richten bis spätestens 2025 eine entsprechende
+Plattform ein.
+§ 75
+Altrechtliche Sondernutzungspläne
 1
-Die Vollziehungsverordnung zum Baugesetz vom 29. März 19881) wird
-aufgehoben.
-2
-Der Regierungsratsbeschluss über die Planung und den Bau von Einkaufszentren vom 26. Februar 19742) wird aufgehoben.
-§ 52
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2000 in Kraft.
+So lange Sondernutzungspläne, insbesondere Bebauungspläne, nicht an
+die Baubegriffe und Messweisen der IVHB 2) sowie die neuen kommunalen
+Bauordnungen angepasst sind, sind die zulässigen Bauten und Nutzungen
+des Sondernutzungsplans nach bisherigem Recht3) zu beurteilen.
 
 1)
 2)
+3)
 
-GS 23, 101
-GS 20, 373
+BGS 721.11
+BGS 721.7­A1
+V PBG, gültig bis 31. Dezember 2018
 
-19
+27
 
 721.111
 
-Änderungstabelle - Nach Beschluss
+Änderungstabelle ­ Nach Beschluss
 Beschluss
-16.11.1999
-01.06.2004
-01.06.2004
-01.06.2004
-01.06.2004
-01.06.2004
-01.06.2004
-01.06.2004
-01.06.2004
-01.06.2004
-01.06.2004
-29.08.2006
-29.08.2006
-29.08.2006
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
+20.11.2018
+02.10.2018
+02.10.2018
+02.10.2018
 
-20
+28
 
 Inkrafttreten
-01.01.2000
-01.07.2004
-01.07.2004
-01.07.2004
-01.07.2004
-01.07.2004
-01.07.2004
-01.07.2004
-01.07.2004
-01.07.2004
-01.07.2004
-01.01.2007
-01.01.2007
-01.01.2007
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
-§6
-§7
-§8
-§9
-§ 10
-§ 11
-§ 16 Abs. 1
-§ 17
-§ 23
-§ 24
-§ 45 Abs. 1
-§ 46 Abs. 2
-§ 47 Abs. 1
-Titel 1.
-§1
-§2
-Titel 2.
-§3
-§ 3a
-Titel 3.
-Titel 3.1.
-§4
-§ 4a
-§ 4b
-§ 4b Abs. 1, b)
-§ 4b Abs. 2
-§ 4c
-Titel 3.2.
-§ 6 Abs. 1
-§ 6 Abs. 2
-§ 6 Abs. 3
-§ 8 Abs. 1
-§ 8 Abs. 2
-§ 8 Abs. 2, a)
-§ 8 Abs. 2, b)
-
-Änderung
-Erstfassung
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-geändert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-totalrevidiert
-eingefügt
-geändert
-geändert
-totalrevidiert
-eingefügt
-eingefügt
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-
-GS Fundstelle
-GS 26, 449
-GS 28, 95
-GS 28, 95
-GS 28, 95
-GS 28, 95
-GS 28, 95
-GS 28, 95
-GS 28, 95
-GS 28, 95
-GS 28, 95
-GS 28, 95
-GS 28, 771
-GS 28, 771
-GS 28, 771
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-
-721.111
-Beschluss
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-
-Inkrafttreten
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-
-Element
-§ 12 Abs. 1
-§ 13 Abs. 1
-§ 13 Abs. 3
-§ 14 Abs. 2
-§ 16 Abs. 1
-§ 16 Abs. 1, a)
-§ 16 Abs. 1, b)
-§ 16 Abs. 1, c)
-§ 16 Abs. 2, a)
-§ 16 Abs. 2, e)
-§ 16 Abs. 2, f)
-§ 16 Abs. 3
-§ 18
-§ 19
-Titel 4.
-§ 25
-§ 25 Abs. 1
-Titel 5.
-§ 25a
-§ 26 Abs. 1
-§ 26 Abs. 2
-§ 27 Abs. 1
-§ 28 Abs. 2
-§ 29
-§ 29 Abs. 1
-§ 29 Abs. 2
-§ 29 Abs. 3
-§ 30
-§ 30a
-§ 30b
-§ 30c
-§ 30d
-§ 30e
-§ 30f
-Titel 6.
-Titel 6.1.
-Titel 6.2.
-Titel 7.
-§ 41 Abs. 4
-
-Änderung
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-totalrevidiert
-totalrevidiert
-eingefügt
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-eingefügt
-totalrevidiert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-
-21
-
-721.111
-Beschluss
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-
-22
-
-Inkrafttreten
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-
-Element
-Titel 8.
-§ 48
-§ 49
-§ 50
-
-Änderung
-geändert
-totalrevidiert
-totalrevidiert
-aufgehoben
-
-GS Fundstelle
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-
-721.111
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Titel 1.
-§1
-§2
-Titel 2.
-§3
-§ 3a
-Titel 3.
-Titel 3.1.
-§4
-§ 4a
-§ 4b
-§ 4b Abs. 1, b)
-§ 4b Abs. 2
-§ 4c
-Titel 3.2.
-§6
-§ 6 Abs. 1
-§ 6 Abs. 2
-§ 6 Abs. 3
-§7
-§8
-§ 8 Abs. 1
-§ 8 Abs. 2
-§ 8 Abs. 2, a)
-§ 8 Abs. 2, b)
-§9
-§ 10
-§ 11
-§ 12 Abs. 1
-§ 13 Abs. 1
-§ 13 Abs. 3
-§ 14 Abs. 2
-§ 16 Abs. 1
-§ 16 Abs. 1
-§ 16 Abs. 1, a)
-
-Beschluss
-16.11.1999
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-01.06.2004
-19.06.2012
-19.06.2012
-19.06.2012
-01.06.2004
-01.06.2004
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-01.06.2004
-01.06.2004
-01.06.2004
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-01.06.2004
-19.06.2012
-19.06.2012
-
-Inkrafttreten
-01.01.2000
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2004
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2004
-01.07.2004
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2004
-01.07.2004
-01.07.2004
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2004
-01.07.2012
-01.07.2012
+§ 71 Abs. 1
+§ 72 Abs. 2
+§ 73 Abs. 1
 
 Änderung
 Erstfassung
 geändert
-totalrevidiert
-totalrevidiert
-geändert
-totalrevidiert
-eingefügt
 geändert
 geändert
-totalrevidiert
-eingefügt
-eingefügt
-geändert
-aufgehoben
-eingefügt
-geändert
-totalrevidiert
-geändert
-geändert
-eingefügt
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-eingefügt
-eingefügt
-totalrevidiert
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
 
 GS Fundstelle
-GS 26, 449
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 28, 95
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 28, 95
-GS 28, 95
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 28, 95
-GS 28, 95
-GS 28, 95
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 28, 95
-GS 31, 539
-GS 31, 539
-
-23
+GS 2018/056
+GS 2018/060
+GS 2018/060
+GS 2018/060
 
 721.111
-Element
-§ 16 Abs. 1, b)
-§ 16 Abs. 1, c)
-§ 16 Abs. 2, a)
-§ 16 Abs. 2, e)
-§ 16 Abs. 2, f)
-§ 16 Abs. 3
-§ 17
-§ 18
-§ 19
-§ 23
-§ 24
-Titel 4.
-§ 25
-§ 25 Abs. 1
-Titel 5.
-§ 25a
-§ 26 Abs. 1
-§ 26 Abs. 2
-§ 27 Abs. 1
-§ 28 Abs. 2
-§ 29
-§ 29 Abs. 1
-§ 29 Abs. 2
-§ 29 Abs. 3
-§ 30
-§ 30a
-§ 30b
-§ 30c
-§ 30d
-§ 30e
-§ 30f
-Titel 6.
-Titel 6.1.
-Titel 6.2.
-Titel 7.
-§ 41 Abs. 4
-§ 45 Abs. 1
-§ 46 Abs. 2
-§ 47 Abs. 1
 
-24
+Änderungstabelle ­ Nach Artikel
+Element
+Erlass
+§ 71 Abs. 1
+§ 72 Abs. 2
+§ 73 Abs. 1
 
 Beschluss
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-01.06.2004
-19.06.2012
-19.06.2012
-01.06.2004
-01.06.2004
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-29.08.2006
-29.08.2006
-29.08.2006
+20.11.2018
+02.10.2018
+02.10.2018
+02.10.2018
 
 Inkrafttreten
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2004
-01.07.2012
-01.07.2012
-01.07.2004
-01.07.2004
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.01.2007
-01.01.2007
-01.01.2007
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Änderung
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-eingefügt
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-eingefügt
-totalrevidiert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
+Erstfassung
 geändert
 geändert
 geändert
 
 GS Fundstelle
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 28, 95
-GS 31, 539
-GS 31, 539
-GS 28, 95
-GS 28, 95
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 28, 771
-GS 28, 771
-GS 28, 771
+GS 2018/056
+GS 2018/060
+GS 2018/060
+GS 2018/060
 
-721.111
-Element
-Titel 8.
-§ 48
-§ 49
-§ 50
-
-Beschluss
-19.06.2012
-19.06.2012
-19.06.2012
-19.06.2012
-
-Inkrafttreten
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-
-Änderung
-geändert
-totalrevidiert
-totalrevidiert
-aufgehoben
-
-GS Fundstelle
-GS 31, 539
-GS 31, 539
-GS 31, 539
-GS 31, 539
-
-25
+29
