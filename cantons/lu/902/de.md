@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "902"
 title: "Kantonales Landwirtschaftsgesetz"
 lang: "de"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/57464/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/57467/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10878"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 902
 Kantonales Landwirtschaftsgesetz
 (KLwG)
-vom 12. September 1995 (Stand 1. Juni 2015)
+vom 12. September 1995 (Stand 1. Januar 2019)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 16. August 1994 1,
@@ -450,7 +450,15 @@ im Grundbuch angemerkt werden. *
 
 2
 
+5
+
 Vorbehalten bleiben Ansprüche aus enteignungsähnlichen Eigentumsbeschränkungen.
+
+SR 210. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+
+Nr. 902
+
+9
 
 2.2.5 Güterstrassen
 § 41
@@ -460,16 +468,6 @@ Rechtsverweis
 Für Güterstrassen gilt das Strassengesetz 6, soweit dieses nicht besondere Regelungen
 vorbehält.
 1
-
-5
-6
-
-SR 210. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
-SRL Nr. 755
-
-Nr. 902
-
-9
 
 2.2.6 Besondere Bestimmungen für landwirtschaftliche
 Güterzusammenlegungen
@@ -481,7 +479,7 @@ Der Regierungsrat regelt das Verfahren bei Güterzusammenlegungen.
 
 2
 
-Er ernennt für die Güterzusammenlegungen eine Schätzungskommission, eine Güter-zusammenlegungskommission und eine Kostenverteilerkommission.
+Er ernennt für die Güterzusammenlegungen eine Schätzungskommission, eine Güterzusammenlegungskommission und eine Kostenverteilerkommission.
 
 § 43 *
 
@@ -510,13 +508,17 @@ Für die Erstellung von Güterstrassen, Bewirtschaftungswegen und andern für di
 Der Landbedarf für öffentliche Zwecke sowie für Schutzzonen und ökologische Ausgleichsflächen ist durch einen freihändigen Erwerb oder Einwurf andern Landes zu decken. Soweit dies nicht möglich ist, ist der Regierungsrat berechtigt, vom eingeworfenen
 Wert des Bodens einen weiteren prozentualen Abzug zu machen, der zum Verkehrswert
 zu entschädigen ist.
-3
+6
 
-Die Kostentragung richtet sich nach den Bestimmungen der Natur- und Landschaftsschutzgesetzgebung.
+SRL Nr. 755
 
 10
 
 Nr. 902
+
+3
+
+Die Kostentragung richtet sich nach den Bestimmungen der Natur- und Landschaftsschutzgesetzgebung.
 
 2.2.7 Vorkaufsrecht
 § 46
@@ -690,10 +692,11 @@ die Gemeinde für die Anmerkung im Grundbuch nach Artikel 86 BGBB.
 § 58
 
 Landwirtschaftliches Gewerbe12
-Als landwirtschaftliches Gewerbe gilt eine Gesamtheit von landwirtschaftlichen
-Grundstücken, Bauten und Anlagen, die als Grundlage der landwirtschaftlichen Produktion dient und die im Berggebiet und in der Voralpinen Hügelzone gemäss Eidgenössischem Landwirtschaftlichem Produktionskataster mindestens zwei Fünftel Arbeitskraft
-einer bäuerlichen Familie, in den übrigen Zonen mindestens die halbe Arbeitskraft einer
-bäuerlichen Familie beansprucht.
+Als landwirtschaftliches Gewerbe im Sinn der Artikel 5 Unterabsatz a und 7 BGBB
+gelten landwirtschaftliche Betriebe mit einem Arbeitsaufkommen von mindestens *
+a. * 0,6 Standardarbeitskräften (SAK) im Berggebiet,
+b. * 0,8 SAK in der Hügelzone,
+c. * 1,0 SAK in der Talzone.
 1
 
 2.4.2 Landwirtschaftliche Pacht
@@ -709,10 +712,10 @@ b. * die Gemeinde als einspracheberechtigte Behörde.
 § 60
 
 Vorpachtrecht14
+1
 Die Nachkommen des Verpächters eines landwirtschaftlichen Gewerbes, welche dieses
 selber bewirtschaften wollen und dafür geeignet sind, haben das Vorpachtrecht im Sinn
 des landwirtschaftlichen Pachtrechts.
-1
 
 3 Produktionsgestaltung
 3.1 Landwirtschaft und Umwelt
@@ -1255,6 +1258,10 @@ Titel 2.1.4
 § 56
 § 57
 § 57 Abs. 1, c.
+§ 58 Abs. 1
+§ 58 Abs. 1, a.
+§ 58 Abs. 1, b.
+§ 58 Abs. 1, c.
 § 59
 § 59 Abs. 1, b.
 § 61
@@ -1264,10 +1271,6 @@ Titel 2.1.4
 § 69
 § 72
 § 72 Abs. 2
-§ 73
-§ 74
-§ 78
-§ 79
 
 Beschlussdatum
 12.09.1995
@@ -1317,6 +1320,10 @@ Beschlussdatum
 19.01.2004
 19.01.2004
 19.03.2007
+22.10.2018
+22.10.2018
+22.10.2018
+22.10.2018
 19.01.2004
 19.03.2007
 19.01.2004
@@ -1326,10 +1333,6 @@ Beschlussdatum
 19.01.2004
 19.01.2004
 03.11.2014
-19.01.2004
-19.01.2004
-19.01.2004
-19.01.2004
 
 Inkrafttreten
 01.01.1996
@@ -1379,6 +1382,10 @@ Inkrafttreten
 01.04.2004
 01.04.2004
 01.01.2008
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.04.2004
 01.01.2008
 01.04.2004
@@ -1388,10 +1395,6 @@ Inkrafttreten
 01.04.2004
 01.04.2004
 01.06.2015
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
 
 Änderung
 Erstfassung
@@ -1442,13 +1445,13 @@ aufgehoben
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 eingefügt
-geändert
-aufgehoben
-aufgehoben
-geändert
 geändert
 aufgehoben
 aufgehoben
@@ -1503,6 +1506,10 @@ G 2004 150
 G 2004 150
 G 2004 150
 G 2007 108
+G 2018-102
+G 2018-102
+G 2018-102
+G 2018-102
 G 2004 150
 G 2007 108
 G 2004 150
@@ -1512,13 +1519,13 @@ G 2007 342
 G 2004 150
 G 2004 150
 G 2015 1
-G 2004 150
-G 2004 150
-G 2004 150
-G 2004 150
 
 24
 Element
+§ 73
+§ 74
+§ 78
+§ 79
 § 80 Abs. 1
 § 80 Abs. 2
 § 87 Abs. 2
@@ -1530,6 +1537,10 @@ Element
 
 Nr. 902
 Beschlussdatum
+19.01.2004
+19.01.2004
+19.01.2004
+19.01.2004
 30.06.1998
 30.06.1998
 19.01.2004
@@ -1540,6 +1551,10 @@ Beschlussdatum
 30.06.1998
 
 Inkrafttreten
+01.04.2004
+01.04.2004
+01.04.2004
+01.04.2004
 01.01.1999
 01.01.1999
 01.04.2004
@@ -1553,6 +1568,10 @@ Inkrafttreten
 aufgehoben
 aufgehoben
 geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -1560,6 +1579,10 @@ geändert
 eingefügt
 
 Fundstelle G
+G 2004 150
+G 2004 150
+G 2004 150
+G 2004 150
 G 1998 304
 G 1998 304
 G 2004 150
@@ -1894,6 +1917,10 @@ Beschlussdatum
 10.09.2007
 03.11.2014
 03.11.2014
+22.10.2018
+22.10.2018
+22.10.2018
+22.10.2018
 
 Nr. 902
 Inkrafttreten
@@ -1905,6 +1932,10 @@ Inkrafttreten
 01.01.2008
 01.06.2015
 01.06.2015
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 § 33 Abs. 4, c .
@@ -1915,6 +1946,10 @@ Element
 § 68
 § 40 Abs. 1
 § 72 Abs. 2
+§ 58 Abs. 1
+§ 58 Abs. 1, a.
+§ 58 Abs. 1, b.
+§ 58 Abs. 1, c.
 
 Änderung
 aufgehoben
@@ -1925,6 +1960,10 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2007 342
@@ -1935,3 +1974,7 @@ G 2007 342
 G 2007 342
 G 2015 1
 G 2015 1
+G 2018-102
+G 2018-102
+G 2018-102
+G 2018-102
