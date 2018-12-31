@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "550.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/132751/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/132754/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23646"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ c. Abwehr von unmittelbar drohenden Gefahren für Menschen,
 Tiere, Umwelt und Gegenstände sowie zur Beseitigung entsprechender Störungen.
 3 Stellt sie dabei strafbare Handlungen fest, ermittelt sie nach
 Art. 306 f. StPO13.18
-1. 4. 18 - 100
+1. 1. 19 - 103
 
 1
 
@@ -140,7 +140,7 @@ a. die Gefahr nur durch sofortigen Einsatz unmittelbaren Zwangs
 abgewendet werden kann oder
 b. es offensichtlich ist, dass der Einsatz unmittelbaren Zwangs bevorsteht.
 
-1. 4. 18 - 100
+1. 1. 19 - 103
 
 3
 
@@ -226,7 +226,7 @@ erheblichen Schwierigkeiten vorgenommen werden können oder wenn
 zweifelhaft ist, ob die Angaben richtig oder die Ausweis- und Bewilligungspapiere echt sind.
 4 Die Beherbergungsbetriebe führen eine Gästekontrolle und stellen Meldescheine aus. Diese sind der Polizei zum Zweck der Identitätsfeststellung zur Verfügung zu stellen.21
 
-1. 4. 18 - 100
+1. 1. 19 - 103
 
 5
 
@@ -315,7 +315,7 @@ behörde (KESB) angeordneten Aufsicht entzieht,
 Personen
 b. an Orten aufhält, wo ihr eine Gefahr für ihre körperliche, sexuelle
 oder psychische Integrität droht.
-1. 4. 18 - 100
+1. 1. 19 - 103
 
 7
 
@@ -406,7 +406,7 @@ und der Abschluss von Scheingeschäften und Testkäufen.
 Legende ausstatten. Herstellung, Veränderung und Gebrauch von amtlichen Dokumenten wie Pässe, Identitätskarten und Führerausweise
 bedürfen der Genehmigung durch das Zwangsmassnahmengericht.
 
-1. 4. 18 - 100
+1. 1. 19 - 103
 
 9
 
@@ -492,7 +492,7 @@ vorgenommen, es sei denn, die Massnahme ertrage keinen Aufschub.
 3 Für weitergehende körperliche Untersuchungen beauftragt die
 Polizei eine Ärztin oder einen Arzt oder anderes medizinisches Fachpersonal.
 
-1. 4. 18 - 100
+1. 1. 19 - 103
 
 11
 
@@ -579,7 +579,7 @@ Kostenersatz
 In dringenden Fällen kann von der Androhung abgesehen werden.
 2 Die Rückgabe kann von der Zahlung der Kosten abhängig gemacht werden.
 
-1. 4. 18 - 100
+1. 1. 19 - 103
 
 13
 
@@ -661,7 +661,7 @@ Hilfskräfte eine persönliche Haftung zur Folge, so werden sie gemäss
 § 28 des Haftungsgesetzes vom 14. September 19694 wie bei Einsätzen
 im Kanton Zürich schadlos gehalten.
 
-1. 4. 18 - 100
+1. 1. 19 - 103
 
 15
 
@@ -744,7 +744,7 @@ seit Eintritt der Rechtskraft mit.
 gespeicherten Daten in der Regel alle zwei Jahre und aus besonderem
 Anlass.
 
-1. 4. 18 - 100
+1. 1. 19 - 103
 
 17
 
@@ -822,6 +822,10 @@ c. Schutzdiensten für Personen und Güter mit erhöhter Gefährdung,
 d. Sicherheitstransporten von Personen, Gütern und Wertsachen.
 2 Nicht darunter fallen Kontroll-, Aufsichts- und Verkehrsdienste
 von untergeordneter Bedeutung, namentlich Ticketkontrollen, Kassadienste, Besucherleitdienste und Besucherbetreuungsdienste.
+§ 59 b.26 1 Natürliche und juristische Personen, die gewerbsmässig BewilligungsSicherheitsdienstleistungen erbringen (Sicherheitsunternehmen), benö- pflicht
+tigen eine Betriebsbewilligung des Kantons.
+2 Sicherheitsunternehmen, die über eine Bewilligung eines anderen
+Kantons verfügen, sind von der Bewilligungspflicht ausgenommen.
 § 59 c.22 1 Sicherheitsunternehmen wird die Bewilligung erteilt, Bewilligungswenn die gesuchstellende bzw. bei juristischen Personen die geschäfts- voraussetzungen
 führende Person nachweist, dass
 a. sie Schweizer Staatsangehörige, Staatsangehörige eines Mitgliedstaates der Europäischen Union oder der Europäischen Freihandelsassoziation oder Inhaberin einer Niederlassungsbewilligung ist
@@ -829,12 +833,8 @@ und Wohnsitz in der Schweiz hat,
 b. sie handlungsfähig ist,
 c. keine Verurteilung wegen eines Verbrechens oder Vergehens in
 ihrem Strafregisterauszug für Privatpersonen erscheint,
-d. sie mit Blick auf ihr Vorleben und ihr Verhalten für diese Tätigkeit
-als geeignet erscheint,
-e. gegen sie keine Verlustscheine bestehen,
-f. sie über eine Betriebshaftpflichtversicherung mit einer Deckungssumme von mindestens 3 Mio. Franken je Schadenereignis verfügt.
 
-1. 4. 18 - 100
+1. 1. 19 - 103
 
 19
 
@@ -842,12 +842,15 @@ f. sie über eine Betriebshaftpflichtversicherung mit einer Deckungssumme von mi
 
 Polizeigesetz (PolG)
 
+d. sie mit Blick auf ihr Vorleben und ihr Verhalten für diese Tätigkeit
+als geeignet erscheint,
+e. gegen sie keine Verlustscheine bestehen,
+f. sie über eine Betriebshaftpflichtversicherung mit einer Deckungssumme von mindestens 3 Mio. Franken je Schadenereignis verfügt.
 2 Zur Abklärung der Voraussetzung gemäss Abs. 1 lit. d können
 polizeiliche Berichte zur Person gemäss § 43 eingeholt werden.
 3 Die Bewilligung kann unter Auflagen erteilt werden.
 4 Für die Behandlung der Bewilligungsgesuche sind kostendeckende
 Gebühren zu entrichten.
-
 Angestellte von
 Sicherheitsunternehmen
 
@@ -885,12 +888,6 @@ Sanktionen
 wenn
 a. die Voraussetzungen gemäss § 59 c nicht mehr erfüllt sind oder
 b. Bestimmungen dieses Gesetzes oder Auflagen verletzt wurden.
-2 Personen kann verboten werden, in Sicherheitsunternehmen tätig
-zu sein, wenn
-a. sie wegen eines Verbrechens oder Vergehens verurteilt worden sind,
-b. sie wiederholt gegen die Verhaltenspflichten nach § 59 f verstossen
-haben,
-c. die öffentliche Sicherheit und Ordnung dies erfordert.
 
 20
 
@@ -898,6 +895,12 @@ Polizeigesetz (PolG)
 
 550.1
 
+2 Personen kann verboten werden, in Sicherheitsunternehmen tätig
+zu sein, wenn
+a. sie wegen eines Verbrechens oder Vergehens verurteilt worden sind,
+b. sie wiederholt gegen die Verhaltenspflichten nach § 59 f verstossen
+haben,
+c. die öffentliche Sicherheit und Ordnung dies erfordert.
 3 Erscheint ein Entzug gemäss Abs. 1 oder ein Berufsverbot gemäss
 Abs. 2 nicht als angemessen, kann eine Verwarnung ausgesprochen
 werden.
@@ -924,20 +927,20 @@ c. in schwerwiegender Weise Verhaltenspflichten gemäss § 59 f verletzt.
 besondere über
 a. die Zwangsanwendung,
 b. die polizeiliche Bearbeitung von Daten, das Betreiben von entsprechenden Datensystemen und deren Nachführung, den Datenund Informationsaustausch mit anderen Polizeistellen und Behörden und die Aufbewahrungsdauer der Daten,
+1. 1. 19 - 103
+
+21
+
+550.1
+
+Polizeigesetz (PolG)
+
 c. den Inhalt der Gästekontrolle von Beherbergungsbetrieben und
 den elektronischen Abruf der Daten.
 2 Die Verordnung über die zulässigen Einsatzmittel, Waffen und
 Munitionstypen gemäss § 13 Abs. 2 untersteht der Genehmigung des
 Kantonsrates.
-
-1. 4. 18 - 100
-
-21
-
-550.1
 Änderung bisherigen Rechts
-
-Polizeigesetz (PolG)
 
 § 61. Die nachstehenden Gesetze werden wie folgt geändert:
 a. Das Gesetz über die Haftung des Staates und der Gemeinden
@@ -973,8 +976,6 @@ seit 1. März 2013.
 seit 1. März 2013.
 20 Aufgehoben durch Urteil des Bundesgerichts vom 1. Oktober 2014 (1C_653/
 2012) (OS 69, 476).
-21 Eingefügt durch Gesetz über das Meldewesen und die Einwohnerregister vom
-11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016.
 2
 
 22
@@ -983,9 +984,11 @@ Polizeigesetz (PolG)
 
 550.1
 
-22
+21
 
-Eingefügt durch G über die Anforderungen an private Sicherheitsdienstleistungen vom 4. April 2016 (OS 72, 141; ABl 2015-11-13). In Kraft seit 1. Januar
+Eingefügt durch Gesetz über das Meldewesen und die Einwohnerregister vom
+11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016.
+22 Eingefügt durch G über die Anforderungen an private Sicherheitsdienstleistungen vom 4. April 2016 (OS 72, 141; ABl 2015-11-13). In Kraft seit 1. Januar
 2018.
 23 Fassung gemäss G über die Anforderungen an private Sicherheitsdienstleistungen vom 4. April 2016 (OS 72, 141; ABl 2015-11-13). In Kraft seit 1. Januar
 2018.
@@ -993,6 +996,8 @@ Eingefügt durch G über die Anforderungen an private Sicherheitsdienstleistunge
 2018.
 25 Fassung gemäss G vom 24. Oktober 2016 (OS 73, 140; ABl 2016-01-29). In Kraft
 seit 1. April 2018.
-1. 4. 18 - 100
+26 Eingefügt durch G über die Anforderungen an private Sicherheitsdienstleistungen vom 4. April 2016 (OS 72, 141; ABl 2015-11-13). In Kraft seit 1. Januar
+2019.
+1. 1. 19 - 103
 
 23
