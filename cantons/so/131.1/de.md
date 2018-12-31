@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.1"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/131.1/versions/4561/show_as_json"
+version: "2019-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/131.1/versions/4796/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15770"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gemeindegesetz
 
 (GG)
 
-Vom 16.02.1992 (Stand 01.01.2017)
+Vom 16.02.1992 (Stand 01.01.2019)
 
 Der Kantonsrat von Solothurn
 
@@ -1472,6 +1472,8 @@ beschliesst:
 
 <sup>3</sup> Die Delegierten haben Instruktionen der Verbandsgemeinden zu befolgen und ihnen Bericht zu erstatten.\*
 
+<sup>4</sup> In den Statuten kann vorgesehen werden, dass eine Delegierte oder ein Delegierter mehrere Stimmen einer Verbandsgemeinde vertreten kann.\*
+
 ###### § 176\* 3. Vorstand
 
 <sup>1</sup> Der Vorstand hat sinngemäss die Stellung und die Befugnisse des Gemeinderates bei der ausserordentlichen Gemeindeorganisation. Seine Mitglieder, mit Ausnahme des Präsidenten oder der Präsidentin, dürfen nicht der Delegiertenversammlung angehören.
@@ -2034,6 +2036,7 @@ GS 92, 325
 | 05.11.2014 | 01.01.2016 | § 219 | Sachüberschrift geändert | GS 2014, 61 |
 | 30.11.2014 | 01.01.2016 | § 190<sup>bis</sup> Abs. 3 | geändert | GS 2014, 67 |
 | 11.05.2016 | 01.01.2017 | § 31<sup>bis</sup> | eingefügt | GS 2016, 17 |
+| 12.09.2018 | 01.01.2019 | § 175 Abs. 4 | eingefügt | GS 2018, 20 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -2195,6 +2198,7 @@ GS 92, 325
 | § 170 Abs. 1 | 26.01.2005 | 01.06.2005 | geändert | - |
 | § 171 Abs. 1, b), 3. | 05.11.2014 | 01.01.2016 | geändert | GS 2014, 61 |
 | § 175 Abs. 3 | 26.01.2005 | 01.06.2005 | eingefügt | - |
+| § 175 Abs. 4 | 12.09.2018 | 01.01.2019 | eingefügt | GS 2018, 20 |
 | § 176 | 26.01.2005 | 01.06.2005 | totalrevidiert | - |
 | § 180 Abs. 2 | 05.11.2014 | 01.01.2016 | geändert | GS 2014, 61 |
 | § 181 | 26.01.2005 | 01.06.2005 | aufgehoben | - |
