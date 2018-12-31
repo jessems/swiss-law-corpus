@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.16"
 title: "Gesetz über das Kantonsspital Winterthur"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/813.16-099.html"
+version: "2019-01-01"
+source: "https://zh.odat.ch/cc/813.16-104.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23367"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -55,33 +55,44 @@ Das Kantonsspital Winterthur kann mit Genehmigung des Regierungsrates und unter 
 
 ## I. Kantonale Behörden
 
-###### § 7 Kantonsrat
+###### § 7[^6] Kantonsrat
 
 Der Kantonsrat
 
 - 1. übt die Oberaufsicht aus,
-- 2. [^3] beschliesst das Leistungsgruppenbudget,
-- 3. [^3] genehmigt den Geschäftsbericht, die Jahresrechnung und die Verwendung des Gewinns oder die Deckung des Verlusts,
-- 4. genehmigt die Wahl des Spitalrates,
-- 5. [^3] genehmigt Entscheide gemäss § 6 Ziff. 1.
+- 2. beschliesst auf Antrag des Regierungsrates über die Erhöhung oder Senkung des Dotationskapitals und über finanzielle Beiträge gemäss § 15 Abs. 2,
+- 3. genehmigt den Geschäftsbericht, die Jahresrechnung und die Verwendung des Gewinns oder die Deckung des Verlusts,
+- 4. genehmigt die Wahl der Präsidentin oder des Präsidenten und der einzelnen Mitglieder des Spitalrates,
+- 5. genehmigt die Eigentümerstrategie und den Bericht über deren Umsetzung,
+- 6. genehmigt Entscheide gemäss § 6 Ziff. 1.
 
-###### § 8 Regierungsrat
+###### § 8[^6] Regierungsrat
 
 Der Regierungsrat
 
-- 1. legt die Leistungsaufträge für das Kantonsspital Winterthur fest,
-- 2. übt die allgemeine Aufsicht über das Kantonsspital Winterthur aus,
-- 3. [^3] entscheidet bei Uneinigkeit der Vertragspartner endgültig über Leistungsvereinbarungen gemäss § 3 Abs. 2,
-- 4. [^3] stellt Antrag zum Leistungsgruppenbudget,
-- 5. [^3] verabschiedet den Geschäftsbericht, die Jahresrechnung und den Antrag zur Verwendung des Gewinns oder zur Deckung des Verlusts zuhanden des Kantonsrates,
-- 6. wählt die Präsidentin oder den Präsidenten sowie die weiteren Mitglieder des Spitalrates und legt deren Entschädigung fest,
-- 7. genehmigt das Spitalstatut, das Personalreglement und das Finanzreglement,
-- 8. genehmigt die von der für das Gesundheitswesen zuständigen Direktion des Regierungsrates ausgehandelten Vereinbarungen mit ausserkantonalen Hoheitsträgern über Leistungsaufträge für das Kantonsspital Winterthur,
-- 9. genehmigt Beteiligungen, Auslagerungen und Gesellschaftsgründungen gemäss § 6.
+- 1. übt die allgemeine Aufsicht aus,
+- 2. legt die Leistungsaufträge fest,
+- 3. entscheidet bei Uneinigkeit der Vertragspartner endgültig über Leistungsvereinbarungen gemäss § 3 Abs. 2,
+- 4. legt die Eigentümerstrategie fest, die insbesondere folgende Inhalte umfasst:
+  - a. mittelfristige Ziele des Kantons als Eigentümer und Vorgaben zu deren Erreichung,
+  - b. finanzielle Zielwerte, insbesondere zum Eigenkapital, zur Rendite und zur zulässigen Verschuldung,
+  - c. Vorgaben zum Rechnungslegungsstandard, zur Berichterstattung und zum Risikocontrolling,
+  - d. Vorgaben zu einer zweckgebundenen Investitions- und Immobilienplanung (Immobilienstrategie),
+- 5. stellt Antrag an den Kantonsrat für die Erhöhung oder Senkung des Dotationskapitals sowie für finanzielle Beiträge gemäss § 15 Abs. 2,
+- 6. verabschiedet den Geschäftsbericht, die Jahresrechnung und den Antrag zur Verwendung des Gewinns oder zur Deckung des Verlusts zuhanden des Kantonsrates,
+- 7. wählt die Präsidentin oder den Präsidenten sowie die weiteren Mitglieder des Spitalrates und legt deren Entschädigung fest,
+- 8. genehmigt
+  - a. das Spitalstatut und das Personalreglement,
+  - b. den Bericht der für das Gesundheitswesen zuständigen Direktion des Regierungsrates über die Umsetzung der Eigentümerstrategie,
+  - c. die von der für das Gesundheitswesen zuständigen Direktion des Regierungsrates ausgehandelten Vereinbarungen mit ausserkantonalen Hoheitsträgern über Leistungsaufträge für das Kantonsspital Winterthur,
+  - d. Beteiligungen, Auslagerungen und Gesellschaftsgründungen gemäss § 6,
+  - e. den Entschädigungsbericht,
+- 9. legt dem Kantonsrat den Bericht zur Umsetzung der Eigentümerstrategie zur Genehmigung vor,
+- 10. überprüft die Eigentümerstrategie mindestens alle vier Jahre und führt sie nach.
 
 ## II. Organe des Kantonsspitals Winterthur
 
-###### § 9 Spitalrat – 1. Zusammensetzung
+###### § 9 Spitalrat – a. Zusammensetzung
 
 <sup>1</sup> Der Spitalrat besteht aus sieben bis neun Mitgliedern. Der Regierungsrat bestimmt die Mitgliederzahl. Ein Mitglied kann von der Stadt Winterthur, ein weiteres von den übrigen der Spitalregion Winterthur zugeteilten Gemeinden vorgeschlagen werden.
 
@@ -91,19 +102,19 @@ Der Regierungsrat
 
 <sup>4</sup> Die Spitaldirektion nimmt in der Regel an den Sitzungen des Spitalrates mit beratender Stimme teil und hat das Antragsrecht.
 
-###### § 10 2. Funktion und Aufgaben
+###### § 10[^6] b. Funktion und Aufgaben
 
-<sup>1</sup> Der Spitalrat ist das oberste Führungsorgan des Kantonsspitals Winterthur.
+<sup>1</sup> Der Spitalrat ist das oberste Führungsorgan.
 
-<sup>2</sup> Er ist verantwortlich für die Erfüllung der kantonalen Leistungsaufträge.[^3]
+<sup>2</sup> Er ist verantwortlich für die Erfüllung der kantonalen Leistungsaufträge und die Umsetzung der Eigentümerstrategie.
 
 <sup>3</sup> Der Spitalrat
 
 - 1. schliesst Leistungsvereinbarungen mit den zuständigen Direktionen des Regierungsrates ab,
 - 2. regelt die Zusammenarbeit mit Hochschulen und schliesst Verträge ab,
-- 3. [^3] stellt bei der für das Gesundheitswesen zuständigen Direktion des Regierungsrates Antrag zum Leistungsgruppenbudget,
-- 4. verabschiedet den Entwicklungs- und Finanzplan zur Kenntnisnahme an den Regierungsrat,
-- 5. [^3] verabschiedet den Geschäftsbericht, die Jahresrechnung und den Antrag zur Verwendung des Gewinns oder zur Deckung des Verlusts zuhanden des Regierungsrates,
+- 3. erstattet der für das Gesundheitswesen zuständigen Direktion des Regierungsrates Bericht über die Umsetzung der Eigentümerstrategie des Regierungsrates,
+- 4. stellt zuhanden des Regierungsrates Antrag für die Erhöhung oder Senkung des Dotationskapitals sowie für finanzielle Beiträge gemäss § 15 Abs. 2,
+- 5. verabschiedet zuhanden des Regierungsrates den Geschäftsbericht, die Jahresrechnung und den Antrag zur Verwendung des Gewinns oder zur Deckung des Verlusts,
 - 6. erlässt sein Organisationsreglement,
 - 7. erlässt das Spitalstatut, das Personalreglement, das Finanzreglement, die Taxordnung sowie weitere Reglemente,
 - 8. legt die Unternehmensstrategie fest,
@@ -112,7 +123,8 @@ Der Regierungsrat
 - 11. [^3] ernennt die Klinik- und Institutsdirektorinnen und -direktoren,
 - 12. übt die Aufsicht über die mit der Geschäftsführung betrauten Personen aus,
 - 13. behandelt Rekurse gegen Anordnungen der Spitaldirektion,
-- 14. regelt die erstinstanzliche Entscheidbefugnis der Organe und Organisationseinheiten des Kantonsspitals Winterthur.
+- 14. regelt die erstinstanzliche Entscheidbefugnis der Organe und Organisationseinheiten des Kantonsspitals Winterthur,
+- 15. sorgt für ein angemessenes Risikomanagement und ein internes Kontrollsystem.
 
 ###### § 11 Spitaldirektion
 
@@ -120,7 +132,7 @@ Der Regierungsrat
 
 <sup>2</sup> Sie besteht aus der Leiterin oder dem Leiter der Verwaltung, des Pflegedienstes und des ärztlichen Dienstes. Sie kann mit Vertreterinnen oder Vertretern weiterer Bereiche erweitert werden. Der Spitalrat legt den Vorsitz und dessen Kompetenzen fest.
 
-<sup>3</sup> Die Spitaldirektion[^6]
+<sup>3</sup> Die Spitaldirektion[^7]
 
 - 1. stellt die Wirtschaftlichkeit der Betriebsführung sicher,
 - 2. [^3] erstellt den Geschäftsbericht, die Jahresrechnung und den Antrag zur Verwendung des Gewinns oder zur Deckung des Verlusts zuhanden des Spitalrates,
@@ -137,23 +149,23 @@ Der Regierungsrat
 
 <sup>2</sup> Für das öffentlich-rechtlich angestellte Personal gelten die für das Staatspersonal anwendbaren Bestimmungen. Das Personalreglement kann von den für das Staatspersonal geltenden Bestimmungen abweichen, soweit dies aus betrieblichen Gründen erforderlich ist.
 
-###### § 13[^6] Ärztliche Zusatzhonorare
+###### § 13[^7] Ärztliche Zusatzhonorare
 
-Die Erwirtschaftung und die Verwendung von ärztlichen Zusatzhonoraren richten sich nach dem Gesetz über die ärztlichen Zusatzhonorare[^7].
+Die Erwirtschaftung und die Verwendung von ärztlichen Zusatzhonoraren richten sich nach dem Gesetz über die ärztlichen Zusatzhonorare[^8].
 
 ###### § 14 Berufliche Vorsorge
 
-<sup>1</sup> Das Personal wird bei der BVK Personalvorsorge des Kantons Zürich versichert.[^8]
+<sup>1</sup> Das Personal wird bei der BVK Personalvorsorge des Kantons Zürich versichert.[^9]
 
 <sup>2</sup> Die Assistenz- und Oberärzte sowie die Assistenten und Oberassistenten werden in der Regel bei der Vorsorgestiftung Verband Schweizerischer Assistenz- und Oberärzte (VSAO) versichert.
 
 # D. Mittel
 
-###### § 15 Dotationskapital
+###### § 15[^6] Dotationskapital und weitere Mittel
 
-<sup>1</sup> Der Kanton stellt dem Kantonsspital Winterthur ein bar eingelegtes Dotationskapital von mindestens 2 Mio. und höchstens 20 Mio. Franken zu den Selbstkosten zur Verfügung.[^3]
+<sup>1</sup> Der Kanton stellt dem Kantonsspital Winterthur ein Dotationskapital zur Verfügung.
 
-<sup>2</sup> 2 Mio. Franken werden dem Kantonsspital Winterthur auf den Zeitpunkt der Verselbstständigung zur Verfügung gestellt. Der Rest kann auf Antrag des Spitalrates vom Regierungsrat schrittweise freigegeben werden.
+<sup>2</sup> Der Kanton kann dem Kantonsspital Winterthur für bestimmte Zwecke weitere Mittel zur Verfügung stellen. Sie gelten als neue Ausgabe gemäss § 37 Abs. 1 des Gesetzes über Controlling und Rechnungslegung vom 9. Januar 2006[^10].
 
 ###### § 16[^5]
 
@@ -163,39 +175,43 @@ Die Erfüllung weiterer Leistungen gemäss § 3 Abs. 3 finanziert das Kantonsspi
 
 §§ 18–20.[^5]
 
-###### § 21[^9] Liegenschaften
+###### § 21[^6] Baurechte
 
-Der Kanton stellt dem Kantonsspital Winterthur die Bauten gemäss § 40 a des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 6. Juni 2005[^10] zur Verfügung.
+<sup>1</sup> Der Kanton räumt dem Kantonsspital Winterthur an den von ihm für die Erfüllung des gesetzlichen Zweckes gemäss § 2 benötigten Grundstücken Baurechte ein.
 
-###### § 22[^5]
+<sup>2</sup> Der Regierungsrat bezeichnet die betroffenen Grundstücke und regelt die Einzelheiten der Baurechte vertraglich.
 
-###### § 23[^3] Fremdmittel
+<sup>3</sup> Das Baurecht endet an denjenigen Grundstücken vorzeitig, die für die Erfüllung des gesetzlichen Auftrags und des Leistungsauftrags des Kantonsspitals Winterthur nicht mehr benötigt werden.
 
-Das Kantonsspital Winterthur darf ausser zur Beschaffung betriebsnotwendiger Mobilien keine Fremdmittel aufnehmen.
+<sup>4</sup> Die Übertragung eines Baurechts auf Dritte ist nur in Ausnahmefällen zulässig. Sie unterliegt der Genehmigung durch den Regierungsrat und den Kantonsrat.
 
-# E. Finanzhaushalt und Rechnungsführung
+<sup>5</sup> Die Vermietung von Bauten an Dritte ist in der Investitions- und Immobilienplanung auszuweisen.
 
-###### § 24 Finanzhaushalt
+###### § 22[^5][^11] Strategische Koordination
 
-<sup>1</sup> Für die Haushaltführung gelten die Vorschriften über den kantonalen Finanzhaushalt[^11].
+Das Kantonsspital Winterthur koordiniert die Planung seiner Immobilien mit jener des Regierungsrates.
 
-<sup>2</sup> Das Finanzreglement kann Abweichungen vom Finanzhaushaltsrecht vorsehen, soweit die betrieblichen Verhältnisse dies erfordern.
+###### § 23[^6] Fremdmittel
 
-###### § 25 Entwicklungs- und Finanzplan
+Das Kantonsspital Winterthur darf in dem in der Eigentümerstrategie festgelegten Rahmen Fremdmittel aufnehmen.
 
-<sup>1</sup> Das Kantonsspital Winterthur erstellt einen Entwicklungs- und Finanzplan. Dieser umfasst alle Unternehmensbereiche, die in der Jahresrechnung konsolidiert werden.
+# E. Rechnungslegung und Rechnungsführung[^6]
 
-<sup>2</sup> Der Entwicklungs- und Finanzplan gibt Auskunft über die mittelfristige Entwicklung der Leistungen und Ressourcen. Er ist an die Vorgaben der integrierten Planung des Kantons gebunden und wird jährlich aktualisiert.
+###### § 24[^6] Rechnungslegung
 
-<sup>3</sup> Der Entwicklungs- und Finanzplan des Kantonsspitals Winterthur wird dem Antrag an den Regierungsrat zum Leistungsgruppenbudget zur Kenntnisnahme beigefügt.[^3]
+Das Kantonsspital Winterthur führt seine Rechnung nach einem anerkannten Rechnungslegungsstandard. Der Regierungsrat legt den Standard fest.
+
+###### § 25[^6] Finanzplanung
+
+Das Kantonsspital Winterthur erstellt jährlich eine mittelfristige Planerfolgsrechnung und eine mittelfristige Planbilanz und informiert den Regierungsrat darüber.
 
 ###### § 26 Drittmittel
 
 Für jeden Drittmittelkredit wird eine separate Rechnung geführt.
 
-###### § 27 Jahresrechnung
+###### § 27 Konsolidierte Jahresrechnung
 
-<sup>1</sup> Die Jahresrechnung wird nach den geltenden gesetzlichen Bestimmungen konsolidiert. Das Finanzreglement bestimmt die Einzelheiten.
+<sup>1</sup> Das Kantonsspital Winterthur wird in der konsolidierten Rechnung des Kantons erfasst. Es liefert die Unterlagen gemäss den Vorgaben der für das Finanzwesen zuständigen Direktion des Regierungsrates.[^6]
 
 <sup>2</sup> Bei der Genehmigung von Beteiligungen, Auslagerungen und Gesellschaftsgründungen gemäss § 6 kann der Regierungsrat weitere Auflagen betreffend die Jahresrechnung machen.
 
@@ -238,16 +254,40 @@ Anordnungen des Spitalrates können mit Beschwerde beim Verwaltungsgericht angef
 
 Bis zum Erlass neuer Regelungen gelten die bisherigen Verordnungen und Reglemente.
 
+# Übergangsbestimmungen zur Änderung vom 29. Oktober 2018
+
+(OS 74, 75)
+
+*Bewertung der Immobilien*
+
+- I. Die zum Zeitpunkt der Einräumung der Baurechte gemäss § 21 auf den betroffenen Grundstücken stehenden Bauten und Anlagen werden zu Buchwerten in das Eigentum des Kantonsspitals Winterthur übertragen.
+
+*Eröffnungsbilanz*
+
+- II.
+
+<sup>1</sup> Auf den Zeitpunkt der Übertragung der Bauten und Anlagen auf das Kantonsspital Winterthur legt der Regierungsrat für dieses eine Eröffnungsbilanz mit einer Eigenkapitalquote von höchstens 60% fest.
+
+<sup>2</sup> Die auf das Kantonsspital Winterthur übergehenden Werte werden bis zum Erreichen dieser Eigenkapitalquote, höchstens aber bis zum Buchwert, als Dotationskapital eingebracht oder der Reserve zugewiesen. Im Übrigen werden sie gegen eine Darlehensforderung des Kantons übertragen.
+
+*Verzinsung und Amortisation*
+
+- III. <sup>1</sup> Das Darlehen gemäss Ziff. II Abs. 2 wird zum internen Zinssatz des Kantons verzinst.
+
+<sup>2</sup> Die jährliche Amortisation des Darlehens hat mindestens dem Wertverlust der Bauten und Anlagen bei Anwendung branchenüblicher Abschreibungssätze zu entsprechen. Darüber hinausgehende Amortisationen sind unter Einhaltung einer Kündigungsfrist von 30 Tagen auf Ende eines Monats möglich.
+
 [^1]: OS 61, 436. Inkrafttreten: 1. Januar 2007.
 [^2]: ABl 2003, 185.
 [^3]: Fassung gemäss Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
 [^4]: LS 813.20.
 [^5]: Aufgehoben durch Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
-[^6]: Fassung gemäss G vom 14. Januar 2008 (OS 63, 201; ABl 2007, 1607). In Kraft seit 1. Januar 2008.
-[^7]: LS 813.14.
-[^8]: Fassung gemäss G über die Nachführung des Personalrechts im Hinblick auf die Verselbstständigung der Versicherungskasse für das Staatspersonal vom 20. Oktober 2014 (OS 70, 83; ABl 2013-12-27). In Kraft seit 1. Mai 2015.
-[^9]: Fassung gemäss G über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 2. November 2015 (OS 71, 153; ABl 2015-03-27). In Kraft seit 1. Januar 2018.
-[^10]: LS 172.1.
-[^11]: LS 611.
+[^6]: Fassung gemäss G vom 29. Oktober 2018 (OS 74, 75; ABl 2017-10-06). In Kraft seit 1. Januar 2019.
+[^7]: Fassung gemäss G vom 14. Januar 2008 (OS 63, 201; ABl 2007, 1607). In Kraft seit 1. Januar 2008.
+[^8]: LS 813.14.
+[^9]: Fassung gemäss G über die Nachführung des Personalrechts im Hinblick auf die Verselbstständigung der Versicherungskasse für das Staatspersonal vom 20. Oktober 2014 (OS 70, 83; ABl 2013-12-27). In Kraft seit 1. Mai 2015.
+[^10]: LS 611.
+[^11]: Eingefügt durch G vom 29. Oktober 2018 (OS 74, 75; ABl 2017-10-06). In Kraft seit 1. Januar 2019.
 [^12]: LS 175.2.
 [^13]: LS 813.13.
+[^14]: LS 172.1.
+[^15]: Fassung gemäss G über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 2. November 2015 (OS 71, 153; ABl 2015-03-27). In Kraft seit 1. Januar 2018.
