@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "831.21.1"
 title: "RÈGLEMENT d'application de la loi du 13 novembre 2007 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/118432/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/118436/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21494"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2008 (Actuelle)
+Entrée en vigueur dès le 01.01.2019 (Actuelle)
 
 RÈGLEMENT
 831.21.1
@@ -334,12 +334,14 @@ des frais résultant de l’invalidité en matière de prestations complémentai
 
 Art. 17
 
-Frais de traitement dentaire
+Frais de traitement dentaire 1
 
 1 Les frais de traitement dentaire sont soumis à une procédure d'estimation et de
 
 remboursement fixée dans le cadre d'une convention passée entre le département et les
-instances représentant les médecins-dentistes du canton de Vaud.
+médecins-dentistes du canton de Vaud. Un arrêté du Conseil d'Etat fixe les modalités de
+remboursement applicables pour les frais de traitements dentaires dispensés par des
+médecins-dentistes n'ayant pas adhéré à la convention précitée.
 2 Le montant des frais soumis à la présentation d'un devis peut être inférieur à celui fixé
 
 par l'article 8, alinéa 3 OMPC [J] . Les frais admis sont fixés dans un référentiel annexé à
@@ -352,12 +354,14 @@ déterminations fondent les décisions de la Caisse, y compris pour les médecin
 traitement dentaire aux médecins-dentistes. Les frais sont remboursés à l'ayant droit
 lorsque son médecin-dentiste n'est pas signataire de la convention.
 
+1 Modifié par le Règlement du 27.03.2019 entré en vigueur le 01.01.2019
+
+6
+
 [J] Ordonnance du 29.12.1997 relative au remboursement des frais de maladie et
 
 des frais résultant de l’invalidité en matière de prestations complémentaires (RS
 831.301.1)
-
-6
 
 Art. 18
 
@@ -413,13 +417,13 @@ le justifient.
 
 directement aux assureurs-maladie les frais dus au titre de la participation aux coûts
 selon l'article 64 de la loi fédérale sur l'assurance-maladie du 18 mars 1994 [K] .
+7
+
 [A] Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI
 
 (RS 831.30)
 
 [K] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-
-7
 
 Chapitre V
 Art. 21
