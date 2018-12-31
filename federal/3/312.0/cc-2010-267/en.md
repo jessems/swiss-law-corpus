@@ -4,8 +4,8 @@ sr: "312.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/267"
 title: "Schweizerische Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO)"
 lang: "en"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20180301/en/pdf-a/fedlex-data-admin-ch-eli-cc-2010-267-20180301-en-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/267/20190101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2010-267-20190101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ provided for information purposes only and has no legal force.
 
 Swiss Criminal Procedure Code
 (Criminal Procedure Code, CrimPC)
-of 5 October 2007 (Status as of 1 March 2018)
+of 5 October 2007 (Status as of 1 January 2019)
 
 The Federal Assembly of the Swiss Confederation,
 on the basis of Article 123 paragraph 1 of the Federal Constitution1,
@@ -523,8 +523,8 @@ criminal organisation as defined in Article 260ter SCC, if the offences:
 
 9
 
-Amended by Annex No II 1 of the Fixed Penalties Act of 18 March 2016, in force since 1
-Jan. 2018 (AS 2017 6559; BBl 2015 959).
+Amended by Annex No II 1 of the Fixed Penalties Act of 18 March 2016, in force since
+1 Jan. 2018 (AS 2017 6559; BBl 2015 959).
 Amended by No I 3 of the FA of 18 June 2010 on the Amendment of Federal Legislation
 in Implementation of the Rome Statute of the International Criminal Court, in force since
 1 Jan. 2011 (AS 2010 4963; BBl 2008 3863).
@@ -1164,10 +1164,8 @@ c.
 
 the court of appeal if the matter relates to the objections authority or individual members of the court of appeal;
 
-d.
-
-the Federal Criminal Court if the matter relates to the entire court of appeal.
-
+d.14 the Federal Criminal Court if the matter relates to an entire cantonal court of
+appeal.
 2 The decision shall be issued in writing and with a statement of reasons.
 3 Until the decision is issued, the person concerned shall continue to exercise his
 
@@ -1191,6 +1189,12 @@ nal justice authority.
 
 the provisions on the review of cases apply.
 
+14
+
+Amended by No II 3 of the FA of 17 March 2017 (Creation of an Appeals Chamber in the
+Federal Criminal Court), in force since 1 Jan. 2019 (AS 2017 5769; BBl 2013 7109,
+2016 6199).
+
 17
 
 312.0
@@ -1199,7 +1203,7 @@ Criminal Procedure Law
 
 Chapter 7
 
-Director of Proceedings14
+Director of Proceedings15
 
 Art. 61
 
@@ -1263,7 +1267,7 @@ penalty fine of up to 1000 francs.
 2 Fixed penalty fines imposed by the public prosecutor and the courts of first instance may be challenged before the objections authority within 10 days. Its decision
 is final.
 
-14
+15
 
 18
 
@@ -1443,7 +1447,7 @@ knowledge in the exercise of their official duties.
 2 The director of proceedings may require private claimants and other persons in-
 
 volved in the proceedings and their legal agents, under caution as to Article 292
-SCC15, to maintain confidentiality with regard to the proceedings and the persons
+SCC16, to maintain confidentiality with regard to the proceedings and the persons
 concerned if the object of the proceedings or a private interest so requires. A time
 limit must be placed on this obligation.
 Art. 74
@@ -1480,7 +1484,7 @@ personal privacy of the persons concerned must be observed.
 
 the victim or provide information that enables his or her identification outside public
 court proceedings if:
-15
+16
 
 SR 311.0
 
@@ -1507,13 +1511,15 @@ Communications with other authorities
 
 nal justice authorities shall inform the authorities responsible for the execution of
 sentences or measures of any new criminal proceedings and any decisions issued.
-2 The criminal justice authorities shall inform the social services and guardianship
+2 The criminal justice authorities shall inform the social services and child and adult
 
-authorities16 of any criminal proceedings that have been initiated and of any decisions in criminal proceedings if this is required for the protection of an accused or a
-person suffering harm or his or her next-of-kin.
-3 If they establish in the prosecution of offences in which minors17 are involved that
+protection authorities of any criminal proceedings that have been initiated and of any
+decisions in criminal proceedings if this is required for the protection of an accused
+or a person suffering harm or his or her next-of-kin.17
+3 If they establish in the prosecution of offences in which minors are involved that
 
-further measures are required, they shall inform the guardianship authorities18 immediately.
+further measures are required, they shall inform the child protection authorities
+immediately.18
 3bis The director of proceedings shall notify the Defence Group of pending criminal
 proceedings against members of the armed forces or potential conscripts if there are
 serious indications or other evidence that the person concerned could use a firearm
@@ -1539,33 +1545,30 @@ er or translator shall confirm the accuracy of the record.
 3 The director of proceedings is responsible for ensuring that procedural acts are
 
 completely and correctly recorded.
+4 He or she may order that an audio or video recording of all or part of a procedural
 
-16
+act be made, in addition to its being recorded in writing. He or she shall give those
+present advance notice of such a recording.
 17
 18
 19
 
 22
 
-Since the commencement of the FA of 19 Dec. 2008 (Adult Protection, Law on Persons
-and Children; AS 2011 725) on 1 Jan. 2013: Child Protection Authorities.
-Footnote not relevant to English version.
-Since the commencement of the FA of 19 Dec. 2008 (Adult Protection, Law on Persons
-and Children; AS 2011 725) on 1 Jan. 2013: Child Protection Authorities.
+Amended by Annex No 2 of the FA of 15 Dec. 2017 (Child Protection), in force since
+1 Jan. 2019 (AS 2018 2947; BBl 2015 3431).
+Amended by Annex No 2 of the FA of 15 Dec. 2017 (Child Protection), in force since
+1 Jan. 2019 (AS 2018 2947; BBl 2015 3431).
 Inserted by No I 2 of the FA of 25 Sept. 2015 on Improving the Exchange of Information
 between Authorities in relation to Weapons, (AS 2016 1831; BBl 2014 303). Amended by
-Annex No 3 of the FA of 18 March 2016, in force since 1 Jan. 2018 (AS 2016 4277, 2017
-2297; BBl 2014 6955).
+Annex No 3 of the FA of 18 March 2016, in force since 1 Jan. 2018 (AS 2016 4277,
+2017 2297; BBl 2014 6955).
 
 Criminal Procedure Code
 
-312.0
-
-4 He or she may order that an audio or video recording of all or part of a procedural
-
-act be made, in addition to its being recorded in writing. He or she shall give those
-present advance notice of such a recording.
 Art. 77
+
+312.0
 
 Records of proceedings
 
@@ -1628,6 +1631,13 @@ read or sign the record, the refusal and reasons given for doing so shall be not
 the record.
 5bis If the examination in the main hearing is recorded using technical aids, the court
 may dispense with reading the transcript back to the person examined and or giving
+that person the transcript to read and sign. The recordings are placed in the case
+files.20
+
+20
+
+Inserted by No I 2 of the FA of 28 Sept. 2012 (Transcription Regulations), in force since
+1 May 2013 (AS 2013 851; BBl 2012 5707 5719).
 
 23
 
@@ -1635,8 +1645,6 @@ may dispense with reading the transcript back to the person examined and or givi
 
 Criminal Procedure Law
 
-that person the transcript to read and sign. The recordings are placed in the case
-files.20
 6 In the case of hearings by means of video conference, the person examined shall
 
 make an oral declaration that he or she understands the content of the record instead
@@ -1685,20 +1693,13 @@ Content of final judgments
 
 1 Judgments and other decisions concluding proceedings contain:
 
-a.
-20
 21
 
 24
 
+a.
+
 an introduction;
-
-Inserted by No I 2 of the FA of 28 Sept. 2012 (Transcription Regulations), in force since
-1 May 2013 (AS 2013 851; BBl 2012 5707 5719).
-Amended by No I 2 of the FA of 28 Sept. 2012 (Transcription Regulations), in force since
-1 May 2013 (AS 2013 851; BBl 2012 5707 5719).
-
-Criminal Procedure Code
 
 b.
 
@@ -1711,6 +1712,11 @@ conclusions;
 d.
 
 if subject to appeal: instructions on appellate remedies.
+
+Amended by No I 2 of the FA of 28 Sept. 2012 (Transcription Regulations), in force since
+1 May 2013 (AS 2013 851; BBl 2012 5707 5719).
+
+Criminal Procedure Code
 
 312.0
 
@@ -1792,16 +1798,6 @@ incarceration under Article 64 SCC22, treatment in terms of Article 59 paragraph
 2 The court shall provide the parties retrospectively with a written judgment stating
 
 the grounds if:
-22
-
-SR 311.0
-
-25
-
-312.0
-
-Criminal Procedure Law
-
 a.
 
 a party requests the same within 10 days of service of the conclusions;
@@ -1813,6 +1809,16 @@ a party files an appeal.
 3 If it is only the private claimant who requests a written judgment stating the
 
 grounds or who appeals, the court shall provide a statement of grounds only to the
+22
+
+SR 311.0
+
+25
+
+312.0
+
+Criminal Procedure Law
+
 extent that this relates to the criminal conduct to the prejudice of the private claimant
 and to his or her civil claims.
 4 In the appellate proceedings, the court may refer to the grounds stated by the lower
@@ -1865,19 +1871,19 @@ of the judgment in which their applications are mentioned.
 5 The criminal justice authority shall give notice of simple procedural decrees or
 
 rulings to the parties in writing or orally.
-
-26
-
-Criminal Procedure Code
-
-312.0
-
 6 Notice of decisions shall be given to other authorities in accordance with federal
 
 and cantonal law, notice of appeal decisions shall also be given to the lower court,
 and notice of legally binding decisions shall if necessary be given to the authorities
 responsible for the execution of sentences and measures and to the authorities responsible for the register of convictions.
+
+26
+
+Criminal Procedure Code
+
 Art. 85
+
+312.0
 
 Form and service of communications
 
@@ -1907,7 +1913,7 @@ Art. 8623
 
 Electronic service
 
-1 T With the consent of the person concerned, communications may be served elec-
+1 With the consent of the person concerned, communications may be served elec-
 
 tronically. They must bear an electronic signature in accordance with the Federal
 Act of 18 March 201624 on Electronic Signatures.
@@ -1937,6 +1943,14 @@ Address for service
 1 Communications must be served on addressees at their domicile, their habitual
 
 place of residence or their registered office.
+2 Parties and legal agents whose domicile, habitual place of residence or registered
+
+office is abroad must provide an address for service in Switzerland; provisions of
+international agreements under which communications may be served directly are
+reserved.
+3 Communications address to parties who have appointed a legal agent are validly
+
+served if sent to the agent.
 
 23
 24
@@ -1951,14 +1965,6 @@ SR 943.03
 
 Criminal Procedure Law
 
-2 Parties and legal agents whose domicile, habitual place of residence or registered
-
-office is abroad must provide an address for service in Switzerland; provisions of
-international agreements under which communications may be served directly are
-reserved.
-3 Communications address to parties who have appointed a legal agent are validly
-
-served if sent to the agent.
 4 Where a party is required to appear personally at a hearing or must personally
 
 carry out a procedural act, the related communication shall be served directly on that
@@ -2011,13 +2017,6 @@ begin to run from the following day.
 2 If the time limit is due to expire on a Saturday, a Sunday or a public holiday recog-
 
 nised under federal or cantonal law, it shall expire on the next working day. The
-
-28
-
-Criminal Procedure Code
-
-312.0
-
 matter shall be determined by the law of the canton in which the party or his or her
 legal agent is resident or has its registered office.25
 Art. 91
@@ -2027,8 +2026,19 @@ Compliance with time limits
 1 The time limit is complied with if the procedural act is carried out to the satisfac-
 
 tion of the competent authority on the day of expiry at the latest.
-2 Submissions must be delivered on the day of expiry of the time limit at the latest to
 
+25
+
+28
+
+Amended by Annex No II 7 of the Criminal Justice Authorities Act of 19 March 2010, in
+force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+
+Criminal Procedure Code
+
+312.0
+
+2 Submissions must be delivered on the day of expiry of the time limit at the latest to
 the criminal justice authority or handed for delivery to SwissPost, a Swiss diplomatic or consular representation or, in the case of persons in custody, the governor of
 the institution.
 3 In case of electronic submission, the relevant time for compliance with a time limit
@@ -2067,11 +2077,16 @@ failure to comply with the time limit.
 2 The application must be made in writing with a statement of reasons and submitted
 
 within 30 days of the reason for default ceasing to apply to the authority before
-25
+which the relevant procedural act should have been carried out. The relevant procedural act must be carried out within the same time limit.
+3 The application only has suspensive effect if the competent authority grants the
+
+same.
+4 The criminal justice authority shall decide on the application in written proceed-
+
+ings.
+
 26
 
-Amended by Annex No II 7 of the Criminal Justice Authorities Act of 19 March 2010, in
-force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 Amended by Annex No II 7 of the FA of 18 March 2016 on Electronic Signatures, in
 force since 1 Jan. 2017 (AS 2016 4651; BBl 2014 1001).
 
@@ -2081,13 +2096,6 @@ force since 1 Jan. 2017 (AS 2016 4651; BBl 2014 1001).
 
 Criminal Procedure Law
 
-which the relevant procedural act should have been carried out. The relevant procedural act must be carried out within the same time limit.
-3 The application only has suspensive effect if the competent authority grants the
-
-same.
-4 The criminal justice authority shall decide on the application in written proceed-
-
-ings.
 5 Paragraphs 1–4 apply mutatis mutandis in the event of failure to attend a hearing.
 
 If a new hearing is granted, the director of proceedings shall fix a new date. The
@@ -2139,6 +2147,16 @@ Rights to information in the case of pending proceedings
 As long as proceedings are pending, the parties and the other participants in the
 proceedings have, in accordance with their right to inspect case documents, the right
 to information on personal data relating to them that has been processed.
+Art. 98
+
+Correction of data
+
+1 Where personal data proves to be incorrect, the relevant criminal justice authorities
+
+shall correct it immediately.
+2 They shall immediately notify authorities to which they have communicated the
+
+incorrect data of the corrections.
 27
 28
 29
@@ -2154,19 +2172,9 @@ Information Systems, in force since 1 Jan. 2011 (AS 2008 4989; BBl 2006 5061).
 
 Criminal Procedure Code
 
-Art. 98
+Art. 99
 
 312.0
-
-Correction of data
-
-1 Where personal data proves to be incorrect, the relevant criminal justice authorities
-
-shall correct it immediately.
-2 They shall immediately notify authorities to which they have communicated the
-
-incorrect data of the corrections.
-Art. 99
 
 Processing and retention of personal data after conclusion of the
 proceedings
@@ -2221,6 +2229,10 @@ most important evidence by the public prosecutor; Article 108 is reserved.
 
 purposes of pending civil, criminal or administrative proceedings and inspection is
 not contrary to any overriding public or private interests.
+3 Third parties may inspect the case documents if they claim to have an academic or
+
+other legitimate interest in doing so and inspection is not contrary to any overriding
+public or private interests.
 
 31
 32
@@ -2237,10 +2249,6 @@ Information Systems, in force since 1 Jan. 2011 (AS 2008 4989; BBl 2006 5061).
 
 Criminal Procedure Law
 
-3 Third parties may inspect the case documents if they claim to have an academic or
-
-other legitimate interest in doing so and inspection is not contrary to any overriding
-public or private interests.
 Art. 102
 
 Procedure relating to applications to inspect case documents
@@ -2312,8 +2320,6 @@ b.
 
 the person who has reported the offence;
 
-Criminal Procedure Code
-
 c.
 
 witnesses;
@@ -2321,6 +2327,8 @@ witnesses;
 d.
 
 persons providing information;
+
+Criminal Procedure Code
 
 e.
 
@@ -2401,15 +2409,15 @@ personal cause for imposing a restriction.
 
 authorities may base their decisions on files that have not been disclosed to a party
 only if that party has been informed of the essential content thereof.
+5 If the reason for the restriction has ceased to apply, the right to be heard must be
+
+granted in a suitable form retrospectively.
+
 33
 
 312.0
 
 Criminal Procedure Law
-
-5 If the reason for the restriction has ceased to apply, the right to be heard must be
-
-granted in a suitable form retrospectively.
 
 Section 2
 
@@ -2473,6 +2481,7 @@ a procedural act carried out by a criminal justice authority.
 
 whom it is intended to bring new proceedings following abandonment or a judgment
 in accordance with Article 323 or Articles 410–415.
+
 34
 35
 
@@ -2930,8 +2939,9 @@ a.
 
 in the event of mandatory appointment of a defence lawyer:
 1. the accused, despite being requested to do so by the director of proceedings, fails to appoint a defence lawyer of choice, or
-Amended by Annex No 5 of the FA of 20 March 2015 (Implementation of Art. 121 para.
-3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain criminal offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
+Amended by Annex No 5 of the FA of 20 March 2015 (Implementation of Art. 121
+para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain
+criminal offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
 
 Criminal Procedure Code
 
@@ -3688,11 +3698,7 @@ f.
 
 the accused's foster parents, foster children and foster siblings;
 
-g.
-
-a person appointed to act as guardian, official legal advisor or deputy41 for
-the accused.
-
+g.41 a person appointed to act as guardian or deputy for the accused.
 2 The right to refuse to testify under paragraph 1 letters a and f remains valid if the
 
 marriage is dissolved or if in the case of a foster family42, the foster relationship no
@@ -3741,8 +3747,8 @@ relate to his or her private domain.
 43
 44
 
-Since commencement of the FA of 19 Dec. 2008 (Adult Protection, Law of Persons and
-Children; AS 2011 725) am 1. Jan. 2013: as guardian or deputy.
+Amended by Annex No 2 of the FA of 15 Dec. 2017 (Child Protection), in force since
+1 Jan. 2019 (AS 2018 2947; BBl 2015 3431).
 Art. 4–11 of the Ordinance of 19 Oct. 1977 on the Placement of Children in Foster Care
 and for Adoption (SR 211.222.338).
 Amended by No III of the FA of 30 Sept. 2011, in force since 1 July 2012
@@ -3877,8 +3883,6 @@ Decision on permitting a person to refuse to testify
 
 1 The decision on whether to allow a person to refuse to testify is made by:
 
-a.
-
 49
 50
 51
@@ -3891,12 +3895,19 @@ a.
 58
 59
 
+a.
+
 the authority conducting the examination hearing in the preliminary proceedings;
+
+b.
+
+the court after charges have been brought.
 
 SR 311.0
 Amended by Annex No 2 of the Federal Decree of 27 Sept. 2013 (Lanzarote Convention),
 in force since 1 July 2014 (AS 2014 1159; BBl 2012 7571).
-AS 2011 4487
+Correction by the Federal Assembly Drafting Committee dated 19 Sept. 2014, published
+on 4 Oct. 2014 (AS 2011 4487).
 SR 812.121
 SR 311.0
 SR 210. This Art. has now been repealed.
@@ -3904,17 +3915,15 @@ SR 857.5
 Amended by Annex No II 7 of the Criminal Justice Authorities Act of 19 March 2010, in
 force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 SR 312.5
-AS 2011 4487
+Correction by the Federal Assembly Drafting Committee dated 19 Sept. 2014, published
+on 4 Oct. 2014 (AS 2011 4487).
 SR 812.121
 
 53
 
 312.0
-b.
 
 Criminal Procedure Law
-
-the court after charges have been brought.
 
 2 The witness may request a review by the objections authority immediately after
 
@@ -4793,8 +4802,8 @@ location and stop the person located there.
 63
 
 Amended by Annex No 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and
-Contact Prohibition and Exclusion Orders, in force since 1 Jan. 2015
-(AS 2014 2055; BBl 2012 8819).
+Contact Prohibition and Exclusion Orders, in force since 1 Jan. 2015 (AS 2014 2055;
+BBl 2012 8819).
 
 65
 
@@ -5892,7 +5901,7 @@ Criminal Procedure Code
 312.0
 
 c.70 items and documents used in communications between the accused and persons who may refuse to testify in accordance with Articles 170–173 and who
-are not accused of an offence relating to the same case.
+are not accused of an offence relating to the same case;
 d.71 items and documents used in communications between another person and
 his or her lawyer provided the lawyer is entitled to represent clients before
 Swiss courts in accordance with the Lawyers Act of 23 June 200072 and is
@@ -6124,14 +6133,13 @@ h.
 
 Goods Control Act of 13 December 199687: Article 14 paragraph 2;
 
-i.88 Sport Promotion Act of 17 June 201189: Article 22 paragraph 2;
+i.88 Sport Promotion Act of 17 June 201189: Article 22 paragraphs 2 and 25a
+paragraph 3;
 j.90 Financial Market Infrastructure Act of 19 June 201591: Articles 154 and 155;
-k.92 Weapons Act of 20 June 199793: Article 33 paragraph 3.
-3 If the adjudication an offence subject to military jurisdiction is assigned to the
-
-jurisdiction of the civil courts, the surveillance of post and telecommunications may
-also be ordered in the investigation of the offences under Article 70 paragraph 2 of
-the Military Criminal Procedure Code of 23 March 197994.
+k.92 Weapons Act of 20 June 199793: Article 33 paragraph 3;
+l.94 Medicinal Products Act of 15 December 200095: Article 86 paragraphs 2 and
+3;
+m.96 Gambling Act of 29 September 201797: Article 130 paragraph 2 for the offences under Article 130 paragraph 1 letter a.
 
 80
 81
@@ -6142,6 +6150,7 @@ the Military Criminal Procedure Code of 23 March 197994.
 86
 87
 88
+
 89
 90
 
@@ -6150,6 +6159,9 @@ the Military Criminal Procedure Code of 23 March 197994.
 
 93
 94
+95
+96
+97
 
 84
 
@@ -6158,27 +6170,39 @@ Amended by No II of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013
 BBl 2011 5905).
 SR 514.51
 SR 732.1
-AS 2011 4487
+Correction by the Federal Assembly Drafting Committee dated 19 Sept. 2014, published
+on 4 Oct. 2014 (AS 2011 4487).
 SR 812.121
 SR 814.01
 SR 946.202
-Inserted by Art. 34 No 2 of the Sport Promotion Act of 17 June 2012, in force since
-1 Oct. 2012 (AS 2012 3953; BBl 2009 8189).
+Inserted by Art. 34 No 2 of the Sport Promotion Act of 17 June 2011 (AS 2012 3953; BBl
+2009 8189). Amended by Annex No II 2 of the Gambling Act of 29 Sept. 2017, in force
+since 1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
 SR 415.0
-Inserted by No II 4 of the FA of 28. Sept. 2012 (AS 2013 1105; BBl 2011 6875). Amended by Annex No 4 of the Financial Market Infrastructure Act of 19 June 2015, in force
+Inserted by No II 4 of the FA of 28 Sept. 2012 (AS 2013 1105; BBl 2011 6875). Amended by Annex No 4 of the Financial Market Infrastructure Act of 19 June 2015, in force
 since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 SR 958.1
 Inserted by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and
-Telecommunications Traffic, in force since 1 March 2018
-(AS 2018 117; BBl 2013 2683).
+Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013
+2683).
 SR 514.54
-SR 322.1
+Inserted by Annex No 1 of the FD of 29 Sept. 2017 (Medicrime Convention), in force
+since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
+SR 812.21
+Inserted by Annex No II 2 of the Gambling Act of 29 Sept. 2017, in force since
+1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
+SR 935.51
 
 Criminal Procedure Code
 
-Art. 269bis 95
-
 312.0
+
+3 If the adjudication an offence subject to military jurisdiction is assigned to the
+
+jurisdiction of the civil courts, the surveillance of post and telecommunications may
+also be ordered in the investigation of the offences under Article 70 paragraph 2 of
+the Military Criminal Procedure Code of 23 March 197998.
+Art. 269bis 99
 
 Use of special technical devices for the surveillance of
 telecommunications
@@ -6204,7 +6228,7 @@ to use these devices at the time of use.
 2 The public prosecutor shall keep statistics on the use of these forms of surveil-
 
 lance. The Federal Council shall regulate the details.
-Art. 269ter 96
+Art. 269ter 100
 
 Use of special software for the surveillance of
 telecommunications
@@ -6237,21 +6261,14 @@ b.
 
 the non-public spaces that may have to be entered in order to introduce special software into the relevant data processing system.
 
-3 Data not covered by paragraph that is collected when using such software must be
+98
+99
 
-destroyed immediately. No use may be made of information obtained from such
-data.
-4 The public prosecutor shall keep statistics on these forms of surveillance. The
-Federal Council shall regulate the details.
-
-95
-
-96
-
+SR 322.1
 Inserted by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and
-Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117;
-BBl 2013 2683).
-Inserted by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and
+Telecommunications Traffic, in force since 1 March 2018
+(AS 2018 117; BBl 2013 2683).
+100 Inserted by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and
 Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117;
 BBl 2013 2683).
 
@@ -6261,7 +6278,14 @@ BBl 2013 2683).
 
 Criminal Procedure Law
 
-Art. 269quater 97
+3 Data not covered by paragraph that is collected when using such software must be
+
+destroyed immediately. No use may be made of information obtained from such
+data.
+4 The public prosecutor shall keep statistics on these forms of surveillance. The
+Federal Council shall regulate the details.
+
+Art. 269quater 101
 
 Requirements applicable to special software for the surveillance
 of telecommunications
@@ -6279,7 +6303,7 @@ Art. 270
 
 Subject matter of surveillance
 
-The post and telecommunications of the following persons may be monitored:98
+The post and telecommunications of the following persons may be monitored:102
 a.
 
 the accused;
@@ -6287,11 +6311,11 @@ the accused;
 b.
 
 third parties if there is reason to believe based on specific information that:
-1.99 the accused uses the postal address or the telecommunications service
+1.103 the accused uses the postal address or the telecommunications service
 of the third party, or
 2. the third party receives certain communications on behalf of the accused or passes on communications from the accused to another person.
 
-Art. 271100
+Art. 271104
 
 Preservation of professional confidentiality
 
@@ -6303,29 +6327,18 @@ is relevant, in order to guarantee that no professional secrets come to the know
 of the criminal justice authority. The separated data must be destroyed immediately;
 it may not be evaluated.
 2 Information under paragraph 1 need not be separated beforehand if:
-
-97
-
-a.
-
-there is a strong suspicion that the person subject to professional confidentiality is guilty of an offence; and
-
-b.
-
-there are specific reasons justifying the direct interception of communications.
+101
 
 Inserted by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and
 Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117;
 BBl 2013 2683).
-98
-Amended by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal
+102 Amended by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal
 and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117;
 BBl 2013 2683).
-99
-Amended by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal
+103 Amended by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal
 and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117;
 BBl 2013 2683).
-100 Amended by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal
+104 Amended by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal
 and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117;
 BBl 2013 2683).
 
@@ -6334,6 +6347,14 @@ BBl 2013 2683).
 Criminal Procedure Code
 
 312.0
+
+a.
+
+there is a strong suspicion that the person subject to professional confidentiality is guilty of an offence; and
+
+b.
+
+there are specific reasons justifying the direct interception of communications.
 
 3 In the surveillance of other persons, as soon as it is established that they have links
 
@@ -6353,36 +6374,32 @@ compulsory measures court.
 communications service regularly, the compulsory measures court may by way of
 exception authorise the surveillance of all identified services used by the person
 under surveillance for telecommunications so that authorisation is not required in
-each individual case (general authorisation).101 The public prosecutor shall submit a
+each individual case (general authorisation).105 The public prosecutor shall submit a
 report to the compulsory measures court for approval every month and on conclusion of the surveillance.
 3 If during the surveillance of a service in terms of a general authorisation, measures
 
 are required to protect professional confidentiality and such measures are not mentioned in the general authorisation, an application for authorisation for the individual
 surveillance operation concerned must be submitted to the compulsory measures
-court.102
-Art. 273103
+court.106
+Art. 273107
 
 Subscriber information, location identification and technical
 transmission features
 
 1 If there is a strong suspicion that a felony or misdemeanour or a contravention in
 
-terms of Article 179septies SCC104 has been committed, and if the requirements of
+terms of Article 179septies SCC108 has been committed, and if the requirements of
 Article 269 paragraph 1 letters b and c of this Code are met, the public prosecutor
 may request metadata relating to telecommunications in accordance with Article 8
-letter b of the Federal Act of 18 March 2016105 on the Surveillance of Postal and
-Telecommunications Traffic (SPTA) and metadata relating to post in accordance
-with Article 19 paragraph 1 letter b SPTA relating to the person under surveillance.
-2 The order requires the approval of the compulsory measures court.
-
-101
-
-102
-
-103
-
-104
+letter b of the Federal Act of 18 March 2016109 on the Surveillance of Postal and
 105
+
+106
+
+107
+
+108
+109
 
 Amended by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal
 and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117;
@@ -6402,6 +6419,9 @@ SR 780.1
 
 Criminal Procedure Law
 
+Telecommunications Traffic (SPTA) and metadata relating to post in accordance
+with Article 19 paragraph 1 letter b SPTA relating to the person under surveillance.
+2 The order requires the approval of the compulsory measures court.
 3 The information mentioned in paragraph 1 may be requested irrespective of the
 
 duration of surveillance and for up to 6 months thereafter.
@@ -6429,7 +6449,7 @@ further information or investigations.
 3 The compulsory measures court shall give notice of the decision immediately to
 
 the public prosecutor and to the Post and Telecommunications Surveillance Bureau
-in terms of Article 3 SPTA106.107
+in terms of Article 3 SPTA110.111
 4 The authorisation shall expressly state:
 
 a.
@@ -6439,7 +6459,7 @@ which measures must be taken to protect professional confidentiality;
 b.
 
 whether non-public spaces may be entered in order to introduce special
-software into the relevant data processing system.108
+software into the relevant data processing system.112
 
 5 The
 
@@ -6453,6 +6473,9 @@ Conclusion of surveillance
 
 1 The public prosecutor shall stop surveillance immediately if:
 
+110
+111
+
 a.
 
 the requirements are no longer fulfilled; or
@@ -6461,18 +6484,11 @@ b.
 
 the authorisation or its extension is refused.
 
-2 In cases under paragraph 1 letter a, the public prosecutor shall notify the compulso-
-
-ry measures court that surveillance has been concluded.
-
-106
-107
-
 SR 780.1
 Amended by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal
 and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117;
 BBl 2013 2683).
-108 Amended by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal
+112 Amended by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal
 and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117;
 BBl 2013 2683).
 
@@ -6480,9 +6496,12 @@ BBl 2013 2683).
 
 Criminal Procedure Code
 
-Art. 276
-
 312.0
+
+2 In cases under paragraph 1 letter a, the public prosecutor shall notify the compulso-
+
+ry measures court that surveillance has been concluded.
+Art. 276
 
 Results not required
 
@@ -6510,37 +6529,31 @@ surveillance order come to light, these findings may be used against the accused
 provided surveillance would have been permitted in the investigation of the offences
 concerned.
 1bis If offences come to light during surveillance operations in terms of Articles 35
-and 36 SPTA109, the findings may be used subject to the requirements specified in
-paragraphs 2 and 3.110
+and 36 SPTA113, the findings may be used subject to the requirements specified in
+paragraphs 2 and 3.114
 2 Findings relating to offences committed by a person who is not named as a suspect
 
 in the surveillance order may be used if the requirements for the surveillance of this
 person are fulfilled.
 3 In cases under paragraphs 1, 1bis and 2, the public prosecutor shall order surveil-
 
-lance immediately and begin the authorisation procedure.111
+lance immediately and begin the authorisation procedure.115
 4 Records that may not be used as accidental finds must be stored separately from
 
 the case documents and destroyed on conclusion of the proceedings.
 5 Any findings made in a surveillance operation may be used to trace wanted per-
 
 sons.
-Art. 279
 
-Notice
-
-1 The public prosecutor shall notify the suspect under surveillance and third parties
-
-under surveillance in terms of Article 270 letter b of the reason for and form and
-109
-110
+113
+114
 
 SR 780.1
 Inserted by Annex No II 7 of the Criminal Justice Authorities Act of 19 March 2010
 (AS 2010 3267; BBl 2008 8125). Amended by Annex No II 1 of the FA of 18 March
 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since
 1 March 2018 (AS 2018 117; BBl 2013 2683).
-111 Amended by Annex No II 7 of the Criminal Justice Authorities Act of 19 March 2010, in
+115 Amended by Annex No II 7 of the Criminal Justice Authorities Act of 19 March 2010, in
 force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 
 89
@@ -6549,6 +6562,13 @@ force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 
 Criminal Procedure Law
 
+Art. 279
+
+Notice
+
+1 The public prosecutor shall notify the suspect under surveillance and third parties
+
+under surveillance in terms of Article 270 letter b of the reason for and form and
 duration of the surveillance operation on conclusion of the preliminary proceedings
 at the latest.
 2 With the consent of the compulsory measures court, notice may be deferred or
@@ -6565,7 +6585,7 @@ or private interests.
 
 3 Persons whose post or telecommunications have been under surveillance or who
 
-have used a postal address or telecommunications service that has been under surveillance may file an objection under Articles 393–397.112 The period for filing the
+have used a postal address or telecommunications service that has been under surveillance may file an objection under Articles 393–397.116 The period for filing the
 objection begins on receipt of the notice.
 
 Section 2
@@ -6612,7 +6632,7 @@ monitor premises or vehicles of a third party who belongs to one of the professi
 
 279.
 
-112
+116
 
 90
 
@@ -6699,14 +6719,15 @@ a.
 
 it could be convicted of a criminal offence; or
 
-b.
-
-it could be held liable under civil law and if the interest to be protected outweighs the interest in prosecution.
 91
 
 312.0
 
 Criminal Procedure Law
+
+b.
+
+it could be held liable under civil law and if the interest to be protected outweighs the interest in prosecution.
 
 3 The account holder shall be notified of the measure after it has been carried out in
 
@@ -6716,8 +6737,8 @@ accordance with of Article 279 paragraphs 1 and 2.
 accordance with Articles 393–397. The period for filing the objection begins on
 receipt of the notice.
 
-Section 5113 Undercover Investigations
-Art. 285a114
+Section 5117 Undercover Investigations
+Art. 285a118
 
 Definition
 
@@ -6747,7 +6768,7 @@ would otherwise have no prospect of success or be made unreasonably complicated.
 2 An undercover investigation is permitted in respect of offences under the following
 
 Articles:
-a.115 SCC116: Articles 111–113, 122, 124, 129, 135, 138–140, 143 paragraph 1,
+a.119 SCC120: Articles 111–113, 122, 124, 129, 135, 138–140, 143 paragraph 1,
 144 paragraph 3, 144bis number 1 paragraph 2 and number 2 paragraph 2,
 146 paragraphs 1 and 2, 147 paragraphs 1 and 2, 148, 156, 160, 182–185,
 187, 188 number 1, 189 paragraphs 1 and 3, 190 paragraphs 1 and 3, 191,
@@ -6755,18 +6776,16 @@ a.115 SCC116: Articles 111–113, 122, 124, 129, 135, 138–140, 143 paragraph 1
 number 1, 224 paragraph 1, 227 number 1 paragraph 1, 228 number 1 paragraph 1, 230bis, 231 number 1, 232 number 1, 233 number 1, 234 paragraph
 1, 237 number 1, 238 paragraph 1, 240 paragraph 1, 242, 244 paragraph 2,
 251 number 1, 260bis–260quinquies, 264–267, 271, 272 number 2, 273, 274
-number 1 paragraph 2, 301, 305bis number 2, 310, 322ter, 322quater and
-322septies;
-113
-114
+117
+118
 
 Originally before Art. 286.
 Inserted by No I of the FA of 14 Dec. 2012 on Undercover Investigations and Enquiries,
 in force since 1 May 2013 (AS 2013 1051; BBl 2012 5591 5609).
-115 Amended by Annex 2 No 1 of the Federal Decree of 18 Dec. 2015 on the Approval and
+119 Amended by Annex 2 No 2 of the Federal Decree of 18 Dec. 2015 on the Approval and
 Implementation of the International Convention for the Protection of All Persons from
 Enforced Disappearance, in force since 1 Jan. 2017 (AS 2016 4687; BBl 2014 453).
-116 SR 311.0
+120 SR 311.0
 
 92
 
@@ -6774,33 +6793,93 @@ Criminal Procedure Code
 
 312.0
 
-b.117 Federal Act of 16. December 2005118 on Foreign Nationals: Articles 116
+number 1 paragraph 2, 301, 305bis number 2, 310, 322ter, 322quater and
+322septies;
+b.121 Federal Act of 16. December 2005122 on Foreign Nationals: Articles 116
 paragraph 3 and 118 paragraph 3;
 c.
 
-Federal Act of 22. June 2001119 on the Hague Convention on Adoption and
+Federal Act of 22. June 2001123 on the Hague Convention on Adoption and
 on Measures to Protect Children in International Adoption Cases: Article 24;
 
-d.120 War Material Act of 13 December 1996121: Articles 33 paragraph 2 and 34–
+d.124 War Material Act of 13 December 1996125: Articles 33 paragraph 2 and 34–
 35b;
 e.
 
-Nuclear Energy Act of 21 March 2003122: Articles 88 paragraphs 1 and 2, 89
+Nuclear Energy Act of 21 March 2003126: Articles 88 paragraphs 1 and 2, 89
 paragraphs 1 and 2 and 90 paragraph 1;
 
-f.123 Narcotics Act of 3 October 1951124: Articles 19 number 1 second sentence
+f.127 Narcotics Act of 3 October 1951128: Articles 19 number 1 second sentence
 and number 2, and 20 number 1 second sentence;
 g.
 
-Goods Control Act of 13 December 1996125: Article 14 paragraph 2;
+Goods Control Act of 13 December 1996129: Article 14 paragraph 2;
 
-h.126 Sport Promotion Act of 17 June 2011127: Article 22 paragraph 2;
-i.128 Weapons Act of 20 June 1997129: Article 33 paragraph 3.
+h.130 Sport Promotion Act of 17 June 2011131: Articles 22 paragraph 2 and 25a
+paragraph 3;
+i.132 Weapons Act of 20 June 1997133: Article 33 paragraph 3;
+j.134 Medicinal Products Act of 15 December 2000135: Article 86 paragraphs 2
+and 3;
+k.136 Gambling Act of 29 September 2017137: Article 130 paragraph 2 for the offences under Article 130 paragraph 1 letter a.
+
+121
+122
+123
+124
+125
+126
+127
+128
+129
+130
+
+131
+132
+
+133
+134
+135
+136
+137
+
+Amended by Annex No II 7 of the Criminal Justice Authorities Act of 19 March 2010, in
+force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+SR 142.20
+SR 211.221.31
+Amended by No II of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295;
+BBl 2011 5905).
+SR 514.51
+SR 732.1
+Correction by the Federal Assembly Drafting Committee dated 19 Sept. 2014, published
+on 4 Oct. 2014 (AS 2011 4487).
+SR 812.121
+SR 946.202
+Inserted by Art. 34 No. 2 of the Sport Promotion Act of 17 June 2012 (AS 2012 3953;
+BBl 2009 8189). Amended by Annex No II 2 of the Gambling Act of 29 Sept. 2017, in
+force since 1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
+SR 415.0
+Inserted by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and
+Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013
+2683).
+SR 514.54
+Inserted by Annex No 1 of the FD of 29 Sept. 2017 (Medicrime Convention), in force
+since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
+SR 812.21
+Inserted by Annex No II 2 of the Gambling Act of 29 Sept. 2017, in force since
+1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
+SR 935.51
+
+93
+
+312.0
+
+Criminal Procedure Law
+
 3 If the adjudication an offence subject to military jurisdiction is assigned to the
 
 jurisdiction of the civil courts, an undercover investigation may also be ordered in
 respect of offences under Article 70 paragraph 2 of the Military Criminal Procedure
-Code of 23 March 1979130.
+Code of 23 March 1979138.
 Art. 287
 
 Requirements for the persons deployed
@@ -6816,49 +6895,6 @@ b.
 persons employed temporarily on police duties even if they have not received police training.
 
 2 Only members of a police force may be deployed as command staff.
-
-117
-118
-119
-120
-121
-122
-123
-124
-125
-126
-127
-128
-
-129
-130
-
-Amended by Annex No II 7 of the Criminal Justice Authorities Act of 19 March 2010, in
-force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-SR 142.20
-SR 211.221.31
-Amended by No II of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295;
-BBl 2011 5905).
-SR 514.51
-SR 732.1
-AS 2011 4487
-SR 812.121
-SR 946.202
-Inserted by Art. 34 No. 2 of the Sport Promotion Act of 17 June 2012, in force since
-1 Oct. 2012 (AS 2012 3953; BBl 2009 8189).
-SR 415.0
-Inserted by Annex No II 1 of the FA of 18 March 2016 on the Surveillance of Postal and
-Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117;
-BBl 2013 2683).
-SR 514.54
-SR 322.1
-
-93
-
-312.0
-
-Criminal Procedure Law
-
 3 If members of a foreign police force are deployed, they are normally led by their
 regular commander.
 
@@ -6866,11 +6902,11 @@ Art. 288
 
 Cover and guarantee of anonymity
 
-1 The police shall provide undercover investigators with a cover.131
+1 The police shall provide undercover investigators with a cover.139
 2 The public prosecutor may guarantee to undercover investigators that their true
 
 identity will not be revealed even if they appear in court proceedings as a person
-providing information or as a witness.132
+providing information or as a witness.140
 2 It may guarantee to undercover investigators that their true identity will not be
 
 disclosed even if they appear in court proceedings as persons providing information
@@ -6900,6 +6936,21 @@ a statement of the reasons and the case documents relevant for authorisation.
 3 The compulsory measures court shall decide and provide a brief statement of the
 
 reasons within 5 days of the undercover investigation being ordered. It may grant
+138
+139
+
+SR 322.1
+Amended by No I of the FA of 14 Dec. 2012 on Undercover Investigations and Enquiries,
+in force since 1 May 2013 (AS 2013 1051; BBl 2012 5591 5609).
+140 Amended by No I of the FA of 14 Dec. 2012 on Undercover Investigations and Enquiries,
+in force since 1 May 2013 (AS 2013 1051; BBl 2012 5591 5609).
+
+94
+
+Criminal Procedure Code
+
+312.0
+
 authorisation subject to a time limit or other conditions, or request further information or investigations.
 4 The authorisation shall expressly state whether it is permitted:
 
@@ -6921,19 +6972,6 @@ compulsory measures court shall grant authorisation for a maximum of
 12 months. Authorisation may be extended on one or more occasions for a maximum of 6 months at a time. If an extension is required, the public prosecutor shall
 file an application for the extension, stating the reasons therefor, before expiry of the
 current authorisation.
-
-131
-
-Amended by No I of the FA of 14 Dec. 2012 on Undercover Investigations and Enquiries,
-in force since 1 May 2013 (AS 2013 1051; BBl 2012 5591 5609).
-132 Amended by No I of the FA of 14 Dec. 2012 on Undercover Investigations and Enquiries,
-in force since 1 May 2013 (AS 2013 1051; BBl 2012 5591 5609).
-
-94
-
-Criminal Procedure Code
-
-312.0
 
 6 If authorisation is not granted or no authorisation has been obtained, the public
 
@@ -6984,6 +7022,12 @@ and in line with their instructions.
 2 They shall report to their commanding officer regularly and in full on their activi-
 
 ties and their findings.
+95
+
+312.0
+
+Criminal Procedure Law
+
 Art. 293
 
 Scope of influence permitted
@@ -6998,13 +7042,6 @@ specific offence.
 3 If required in order to bring about the main transaction, they may make trial pur-
 
 chases or provide evidence of their ability to pay.
-
-95
-
-312.0
-
-Criminal Procedure Law
-
 4 If the undercover investigator exceeds the remit of the authorised operation, the
 
 court must take due account of this in assessing the sentence imposed on the person
@@ -7014,7 +7051,7 @@ Art. 294
 Deployment in investigations under the Narcotics Act
 
 Undercover investigators may not be convicted of an offence under Articles 19 and
-20–22 of the Narcotics Act of 3 October 1951133 if they are acting in the course of
+20–22 of the Narcotics Act of 3 October 1951141 if they are acting in the course of
 an authorised undercover investigation.
 Art. 295
 
@@ -7050,8 +7087,16 @@ Conclusion of the operation
 1 The public prosecutor shall terminate the operation immediately if:
 
 a.
+141
+
+96
 
 the requirements are no longer met;
+SR 812.121
+
+Criminal Procedure Code
+
+312.0
 
 b.
 
@@ -7068,17 +7113,7 @@ compulsory measures court of the termination of the operation.
 
 investigator nor any third parties involved in the investigation are exposed to any
 avoidable risks.
-133
-
-96
-
-SR 812.121
-
-Criminal Procedure Code
-
 Art. 298
-
-312.0
 
 Notice
 
@@ -7103,7 +7138,7 @@ or private interests.
 objection in accordance with Articles 393–397. The period for filing the objection
 begins on receipt of notice of the investigation.
 
-Section 5a134 Undercover Enquiries
+Section 5a142 Undercover Enquiries
 Art. 298a
 
 Definition
@@ -7124,8 +7159,17 @@ Requirements
 
 er enquiries if:
 a.
+142
 
 it is suspected that a felony or misdemeanour has been committed; and
+Inserted by No I of the FA of 14 Dec. 2012 on Undercover Investigations and Enquiries,
+in force since 1 May 2013 (AS 2013 1051; BBl 2012 5591 5609).
+
+97
+
+312.0
+
+Criminal Procedure Law
 
 b.
 
@@ -7142,18 +7186,6 @@ Requirements for the persons deployed and conduct
 1 Article 287 applies mutatis mutandis to the persons deployed. The deployment of
 
 persons in accordance with Article 287 paragraph 1 letter b is not permitted.
-
-134
-
-Inserted by No I of the FA of 14 Dec. 2012 on Undercover Investigations and Enquiries,
-in force since 1 May 2013 (AS 2013 1051; BBl 2012 5591 5609).
-
-97
-
-312.0
-
-Criminal Procedure Law
-
 2 Articles 291–294 apply by analogy to the status, duties and obligations of the
 
 undercover agents and their commanding officers.
@@ -7208,8 +7240,11 @@ the public prosecutor.
 committed, enquiries shall be carried out and evidence gathered in order to establish
 whether:
 a.
+98
 
 a summary penalty order should be issued to the accused;
+
+Criminal Procedure Code
 
 b.
 
@@ -7221,11 +7256,11 @@ the proceedings should be abandoned.
 
 Art. 300
 
+312.0
+
 Commencement
 
 1 Preliminary proceedings commence when:
-
-98
 
 a.
 
@@ -7234,10 +7269,6 @@ enquiries are begun by the police;
 b.
 
 an investigation is opened by the public prosecutor.
-
-Criminal Procedure Code
-
-312.0
 
 2 The commencement of preliminary proceedings may not be contested unless the
 
@@ -7281,6 +7312,13 @@ thorisation, preliminary proceedings shall be commenced only if a criminal compl
 2 The competent authority may act to secure evidence beforehand where this cannot
 
 be delayed.
+
+99
+
+312.0
+
+Criminal Procedure Law
+
 Art. 304
 
 Form of the criminal complaint
@@ -7292,21 +7330,14 @@ authority responsible for prosecuting contraventions.
 2 Where a person waives the right to file a complaint or withdraws a complaint, the
 
 same form is required.
+Art. 305143
 
-99
-
-312.0
-
-Criminal Procedure Law
-
-Art. 305135
-
-Information and referral for the victim136
+Information and referral for the victim144
 
 1 The police and the public prosecutor shall inform the victim in full at their first
 
 examination hearing of his or her rights and obligations in the criminal proceedings.
-2 They shall at the same time inform the victim of:137
+2 They shall at the same time inform the victim of:145
 
 a.
 
@@ -7320,7 +7351,7 @@ c.
 
 the time limit for the filing claims for damages and satisfaction;
 
-d.138 the right under Article 92a SCC to request information on the decisions and
+d.146 the right under Article 92a SCC to request information on the decisions and
 and circumstances of the execution of penalties and measure in relation to
 the offender.
 3 If the victim agrees, they shall pass his or her name and address on to a counselling
@@ -7353,32 +7384,31 @@ b.
 
 identify and interview persons suffering harm and suspects;
 
-c.
-
-if necessary, stop and arrest or attempt to trace suspects.
-
-3 Their activities are governed by the regulations on investigations, evidence and
-
-compulsory measures, subject to the special provisions of this Code.
-
-135
+143
 
 Amended by Annex No II 7 of the Criminal Justice Authorities Act of 19 March 2010, in
 force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-136 Amended by No I 3 of the FA of 26 Sept. 2014 on Victims’ Right to Information, in force
+144 Amended by No I 3 of the FA of 26 Sept. 2014 on Victims’ Right to Information, in force
 since 1 Jan. 2016 (AS 2015 1623; BBl 2014 889 913).
-137 Amended by No I 3 of the FA of 26. Sept. 2014 on Victims’ Right to Information, in
-force since 1 Jan. 2016 (AS 2015 1623; BBl 2014 889 913).
-138 Inserted by No I 3 of the FA of 26. Sept. 2014 on Victims’ Right to Information, in force
+145 Amended by No I 3 of the FA of 26 Sept. 2014 on Victims’ Right to Information, in force
+since 1 Jan. 2016 (AS 2015 1623; BBl 2014 889 913).
+146 Inserted by No I 3 of the FA of 26 Sept. 2014 on Victims’ Right to Information, in force
 since 1 Jan. 2016 (AS 2015 1623; BBl 2014 889 913).
 
 100
 
 Criminal Procedure Code
 
-Art. 307
+c.
 
 312.0
+
+if necessary, stop and arrest or attempt to trace suspects.
+
+3 Their activities are governed by the regulations on investigations, evidence and
+
+compulsory measures, subject to the special provisions of this Code.
+Art. 307
 
 Cooperation with the public prosecutor
 
@@ -7443,18 +7473,16 @@ it intends to order compulsory measures;
 c.
 
 it has received information from the police in terms of Article 307 paragraph 1.
-
-2 It may return police reports and criminal complaints that do not contain clear
-
-indications that an offence has been committed to the police so that they may carry
-out additional enquiries.
-
 101
 
 312.0
 
 Criminal Procedure Law
 
+2 It may return police reports and criminal complaints that do not contain clear
+
+indications that an offence has been committed to the police so that they may carry
+out additional enquiries.
 3 It shall open the investigation by issuing a ruling in which it shall name the ac-
 
 cused and the offence that he or she is suspected of committing. The ruling need not
@@ -7520,17 +7548,16 @@ Taking evidence for civil claims
 1 The public prosecutor shall gather the evidence required to assess the civil claim
 
 provided the proceedings are not unduly extended or delayed thereby.
-2 It may the make the gathering of evidence that primarily serves to further the civil
-
-claim conditional on an advance payment by the private claimant to cover costs.
-
 102
 
 Criminal Procedure Code
 
-Art. 314
-
 312.0
+
+2 It may the make the gathering of evidence that primarily serves to further the civil
+
+claim conditional on an advance payment by the private claimant to cover costs.
+Art. 314
 
 Suspension
 
@@ -7589,13 +7616,9 @@ the public prosecutor may summon the complainant and the accused to a hearing
 with the aim of achieving a settlement. If the complainant fails to attend, the complaint is deemed to have been withdrawn.
 2 If consideration is being given to an exemption from punishment due to reparation
 
-being made in accordance with Article 53 SCC139, the public prosecutor shall invite
-the person suffering harm and the accused to a hearing with the aim of agreeing on
-reparation.
-3 If an agreement is reached, this shall be placed on record and signed by those
+being made in accordance with Article 53 SCC147, the public prosecutor shall invite
 
-involved. The public prosecutor shall then abandon the proceedings.
-139
+147
 
 SR 311.0
 
@@ -7605,6 +7628,11 @@ SR 311.0
 
 Criminal Procedure Law
 
+the person suffering harm and the accused to a hearing with the aim of agreeing on
+reparation.
+3 If an agreement is reached, this shall be placed on record and signed by those
+
+involved. The public prosecutor shall then abandon the proceedings.
 4 If the accused fails to attend a hearing in accordance with paragraphs 1 or 2 or if no
 
 agreement is reached, the public prosecutor shall immediately proceed with the
@@ -7663,6 +7691,12 @@ b.
 
 the conduct does not fulfil the elements of an offence;
 
+104
+
+Criminal Procedure Code
+
+312.0
+
 c.
 
 grounds justifying the conduct mean that it does not constitute an offence;
@@ -7671,13 +7705,7 @@ d.
 
 it is impossible to fulfil the procedural requirements or procedural impediments have arisen;
 
-104
-
-Criminal Procedure Code
-
 e.
-
-312.0
 
 a statutory regulation applies that permit the public prosecutor to dispense
 with bringing charges or imposing a penalty.
@@ -7747,6 +7775,13 @@ ceedings be approved by the Office of the Chief Cantonal Prosecutor.
 2 The parties may contest the ruling abandoning proceedings with the objections
 
 authority within 10 days.
+
+105
+
+312.0
+
+Criminal Procedure Law
+
 Art. 323
 
 Reopening of proceedings
@@ -7754,12 +7789,6 @@ Reopening of proceedings
 1 The public prosecutor shall order the reopening of proceedings that have been
 
 abandoned by a legally-binding ruling if it obtains new evidence or information that:
-105
-
-312.0
-
-Criminal Procedure Law
-
 a.
 
 indicates that the accused is guilty of a criminal offence; and
@@ -7844,6 +7873,12 @@ c.
 
 the seized property and assets;
 
+106
+
+Criminal Procedure Code
+
+312.0
+
 d.
 
 the costs incurred in the investigation;
@@ -7851,12 +7886,6 @@ the costs incurred in the investigation;
 e.
 
 if deemed necessary, its application for preventive detention;
-
-106
-
-Criminal Procedure Code
-
-312.0
 
 f.
 
@@ -7934,7 +7963,6 @@ the procedural requirements are fulfilled;
 c.
 
 there are any procedural impediments.
-
 107
 
 312.0
@@ -8321,7 +8349,7 @@ the private claimant;
 
 c.
 
-third parties affected by an application for forfeiture (Art. 69–73 SCC140);
+third parties affected by an application for forfeiture (Art. 69–73 SCC148);
 
 d.
 
@@ -8357,7 +8385,7 @@ Additional evidence
 
 If the court is not yet in a position to issue a judgment in the case, it may decide to
 take additional evidence and the reopen the party hearing.
-140
+148
 
 SR 311.0
 
@@ -8413,24 +8441,24 @@ b.
 
 a monetary penalty of no more than 180 daily penalty units;
 
-c.141 …
+c.149 …
 d.
 
 a custodial sentence of no more than 6 months.
 
 2 Any of these sentences may be combined with a measure in accordance with
 
-Articles 66 and 67e–73 SCC142.143
+Articles 66 and 67e–73 SCC150.151
 3 Sentences in accordance with paragraph 1 letters b–d may be combined with each
 
 other provided the total sentence imposed corresponds to a custodial sentence of no
 more than 6 months. A fine may always be combined with any another sentence.
 
-141
+149
 
 Repealed by Annex No 3 of the FA of 19 June 2015 (Amendments to the Law of Criminal Sanctions), with effect from 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-142 SR 311.0
-143 Amended by Annex No 5 of the FA of 20 March 2015 (Implementation of Art. 121 para.
+150 SR 311.0
+151 Amended by Annex No 5 of the FA of 20 March 2015 (Implementation of Art. 121 para.
 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain criminal offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
 
 114
@@ -8932,7 +8960,7 @@ Art. 372
 
 Requirements and jurisdiction
 
-1 If it is not competent to order a good behaviour bond in terms of Article 66 SCC144
+1 If it is not competent to order a good behaviour bond in terms of Article 66 SCC152
 
 in the course of the criminal proceedings against the accused, separate proceedings
 shall be held.
@@ -8950,7 +8978,7 @@ Procedure
 1 The public prosecutor shall question the persons involved and then pass the files to
 
 the compulsory measures court. The court shall order the measures mentioned in
-Article 66 SCC145. The person concerned may file an objection against an order of
+Article 66 SCC153. The person concerned may file an objection against an order of
 detention with the objections authority.
 2 The person threatened has the same rights as a private claimant. He or she may
 
@@ -8961,8 +8989,8 @@ and for damages.
 
 the state, a ruling thereon shall be issued in application of Article 240.
 
-144
-145
+152
+153
 
 SR 311.0
 SR 311.0
@@ -8987,10 +9015,10 @@ Requirements and procedure
 
 1 If an accused is not legally responsible due to a mental disorder and if the applica-
 
-tion of Article 19 paragraph 4 or 263 SCC146 is not an option, the public prosecutor
+tion of Article 19 paragraph 4 or 263 SCC154 is not an option, the public prosecutor
 shall make a written application to the court of first instance for a measure in accordance with Articles 59–61, 63, 64, 67 or 67b or 67e SCC, without abandoning the
 proceedings beforehand due to the accused not being legally responsible due to a
-mental disorder.147
+mental disorder.155
 2 The court of first instance may in consideration of the accused's state of health or
 
 to protect the accused's privacy:
@@ -9024,15 +9052,15 @@ sponsible or that he or she committed the offences while lacking such mental cap
 becomes legally binding, the preliminary proceedings against the accused shall be
 continued.
 
-146
-147
+154
+155
 
 122
 
 SR 311.0
 Amended by Annex No 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and
-Contact Prohibition and Exclusion Orders, in force since 1 Jan. 2015
-(AS 2014 2055; BBl 2012 8819).
+Contact Prohibition and Exclusion Orders, in force since 1 Jan. 2015 (AS 2014 2055;
+BBl 2012 8819).
 
 Criminal Procedure Code
 
@@ -9133,7 +9161,7 @@ may seek an appellate remedy.
 2 A private claimant may not contest a decision on a sanction that has been imposed.
 3 In the event of the death of the accused, the person convicted or a private claimant
 
-the next-of-kin in terms of Article 110 paragraph 1 SCC148 and in accordance with
+the next-of-kin in terms of Article 110 paragraph 1 SCC156 and in accordance with
 their ranking under the law of succession may seek an appellate remedy or continue
 the appellate proceedings provided their legitimate interests are affected.
 Art. 383
@@ -9180,7 +9208,7 @@ b.
 
 what grounds there are for reaching a different decision;
 
-148
+156
 
 124
 
@@ -9425,6 +9453,11 @@ Form and time limit
 2 There is no time limit for filing an objection alleging a denial of justice or unjusti-
 
 fied delay.
+Art. 397
+
+Procedure and decision
+
+1 An objection shall be dealt with by written proceedings.
 
 127
 
@@ -9432,11 +9465,6 @@ fied delay.
 
 Criminal Procedure Law
 
-Art. 397
-
-Procedure and decision
-
-1 An objection shall be dealt with by written proceedings.
 2 If the authority upholds the objection, it shall make a new decision or quash the
 
 contested decision and refer the case back to the lower court for a new decision.
@@ -9500,15 +9528,15 @@ instance shall transmit the notice together with the files to the court of appea
 
 petition with the court of appeal within 20 days of receiving the written judgment
 stating the grounds. In the petition, he or she must indicate:
+a.
+
 128
+
+whether he or she is contesting the judgment in its entirety or only in part;
 
 Criminal Procedure Code
 
 312.0
-
-a.
-
-whether he or she is contesting the judgment in its entirety or only in part;
 
 b.
 
@@ -9689,7 +9717,7 @@ only an award of costs, damages or satisfaction is being contested;
 
 e.
 
-only measures under Article 66–73 SCC149 are being contested.
+only measures under Article 66–73 SCC157 are being contested.
 
 2 With the consent the parties, the director of proceedings may also order written
 
@@ -9752,7 +9780,7 @@ Quashing the judgment and remitting the case
 1 If the proceedings in the first instance were so seriously flawed that they cannot be
 
 rectified by the appeal proceedings, the court of appeal shall quash the contested
-149
+157
 
 SR 311.0
 
@@ -9799,7 +9827,7 @@ it has been proven in other criminal proceedings that the result of proceedings 
 is not possible to conduct criminal proceedings, proof may be adduced in
 another way.
 
-2 The review of a case due to a violation of the Convention of 4 November 1950150
+2 The review of a case due to a violation of the Convention of 4 November 1950158
 
 for the Protection of Human Rights and Fundamental Freedoms (ECHR) may be
 requested if:
@@ -9825,7 +9853,7 @@ after the case becomes time-barred.
 civil procedure law applicable at the place of jurisdiction would allow a review of a
 case.
 
-150
+158
 
 132
 
@@ -10050,9 +10078,9 @@ Principles
 1 The procedural costs shall be borne by the Confederation or the canton that con-
 
 ducts the proceedings, unless otherwise provided in this Code.
-2 and 3 …151
+2 and 3 …159
 
-151
+159
 
 Repealed by Annex No II 7 of the Criminal Justice Authorities Act of 19 March 2010,
 with effect from 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
@@ -10423,12 +10451,12 @@ Execution of sentences and measures
 1 The Confederation and the cantons shall determine the authorities responsible for
 
 the execution of sentences and measures as well as the relevant procedure; special
-regulations in this Code and in the SCC152 are reserved.
+regulations in this Code and in the SCC160 are reserved.
 2 The executive authority shall issue an execution order.
 3 Legally-binding
 
 immediately:
-152
+160
 
 140
 
@@ -10497,7 +10525,7 @@ financial payments
 1 Procedural costs, monetary penalties, fines and other financial payments to be
 
 made in connection with criminal proceedings shall be collected in accordance with
-the provisions of the DEBA153.
+the provisions of the DEBA161.
 2 Claims in respect of procedural costs must be filed within 10 years of the date on
 which the decision on costs becomes legally binding. Default interest amounts to 5
 per cent.
@@ -10505,7 +10533,7 @@ per cent.
 
 financial payments.
 
-153
+161
 
 SR 281.1
 
@@ -10524,7 +10552,7 @@ Art. 443
 Enforcement of criminal judgments on civil matters
 
 Insofar as the judgment relates to civil claims, it shall be enforced in accordance
-with the civil procedure law applicable at the place of execution and the DEBA154.
+with the civil procedure law applicable at the place of execution and the DEBA162.
 Art. 444
 
 Official notices
@@ -10574,7 +10602,7 @@ Applicable law
 1 Proceedings that are pending when this Code comes into force shall be continued
 
 in accordance with the new law unless the following provisions provide otherwise.
-154
+162
 
 142
 
@@ -10686,7 +10714,7 @@ Criminal Procedure Code
 
 312.0
 
-Section 5155
+Section 5163
 Transitional Provision to the Amendment of 28 September 2012
 Art. 456a
 In proceedings that are pending when the Amendment of 28 September 2012 to this
@@ -10701,13 +10729,13 @@ Art. 457
 1 This Code is subject to an optional referendum.
 2 The Federal Council shall determine the commencement date.
 
-Commencement date: 1 January 2011156
+Commencement date: 1 January 2011164
 
-155
+163
 
 Inserted by No I 2 of the FA of 28 Sept. 2012 (Transcription Regulations), in force since
 1 May 2013 (AS 2013 851; BBl 2012 5707 5719).
-156 Federal Council Decree of 31 March 2010
+164 Federal Council Decree of 31 March 2010
 
 145
 
@@ -10723,27 +10751,27 @@ I
 The following Federal Acts are repealed:
 1.
 
-Federal Act of 15 June 1934157 on the Administration of Federal Criminal
+Federal Act of 15 June 1934165 on the Administration of Federal Criminal
 Justice;
 
 2.
 
-Federal Act of 20 June 2003158 on Covert Investigations.
+Federal Act of 20 June 2003166 on Covert Investigations.
 
 II
 The federal acts below are amended as follows:
-…159
+…167
 
-157
+165
 
 [BS 3 303; AS 1971 777 No III 4, 1974 1857 Annex No. 2, 1978 688 Art. 88 No. 4,
 1979 1170, 1992 288 Annex No. 15 2465 Annex No. 2, 1993 1993, 1997 2465 Annex
 No. 7, 2000 505 No I 3 2719 No II 3 2725 No II, 2001 118 No I 3 3071 No II 1 3096 Annex No. 2 3308, 2003 2133 Annex No. 9, 2004 1633 No I 4, 2005 5685 Annex
 No. 19, 2006 1205 Annex No. 10, 2007 6087, 2008 1607 Annex No. 1 4989 Annex 1
 No. 6 5463 Annex No. 3, 2009 6605 Annex No II 3]
-158 [AS 2004 1409, 2006 2197 Annex No. 29, 2007 5437 Annex No II 6, 2006 5437 Art. 2
+166 [AS 2004 1409, 2006 2197 Annex No. 29, 2007 5437 Annex No II 6, 2006 5437 Art. 2
 No. 2. AS 2010 1881 Annex 1 No I 2]
-159 The amendments may be consulted under AS 2010 1881.
+167 The amendments may be consulted under AS 2010 1881.
 
 146
 
@@ -10756,8 +10784,8 @@ Annex 2
 
 Coordination Provisions
 1. Coordination of Article 305 paragraph 2 letter b of the Criminal
-Procedure Code with the new Victim Support Act160
-Irrespective of whether the new Victim Support Act of 23 March 2007161 (new VSA)
+Procedure Code with the new Victim Support Act168
+Irrespective of whether the new Victim Support Act of 23 March 2007169 (new VSA)
 comes into force before or after the Criminal Procedure Code of 5 October 2007
 (CPC), on commencement of whichever comes into force later or if both come into
 force at the same time, Article 305 paragraph 2 letter b CPC shall be amended as
@@ -10772,7 +10800,7 @@ same time Number 9 of Annex 1 of the CPC shall cease to have effect and the new
 VSA shall be amended in accordance with number 10 of Annex 1 of the CPC.
 
 3. Coordination of the Military Criminal Procedure Code of
-23 March 1979162 (Annex 1 number 12) with the new VSA
+23 March 1979170 (Annex 1 number 12) with the new VSA
 Irrespective of whether the new VSA comes into force before or after the CPC, on
 commencement of whichever comes into force later or if both come into force at the
 same time Articles 84a, 104 paragraph 3 and 118 paragraph 2 shall be amended by
@@ -10784,14 +10812,14 @@ Decree of 18 December 2015 on the Adoption and Implementation of
 the International Convention for the Protection of All Persons from
 Enforced Disappearance
 Irrespective of whether the present amendment to the Criminal Procedure Code or
-the Amendment of 18 December 2015163 comes into force first, on commencement of
+the Amendment of 18 December 2015171 comes into force first, on commencement of
 whichever comes into force later or if both come into force at the same time, the
 following provision shall be worded as follows:
 …
-160
-161
-162
-163
+168
+169
+170
+171
 
 The new VSA came into force on 1 Jan. 2009.
 SR 312.5
@@ -10807,8 +10835,9 @@ Criminal Procedure Law
 Table of Contents
 
 Title 1 Scope of Application and Principles
-Chapter 1 Scope of Application and the
-Administration of Criminal Justice
+Chapter 1
+Scope of Application and the Administration of
+Criminal Justice
 Scope of application ...................................................................... Art. 1
 Administration of criminal justice ................................................. Art. 2
 
@@ -10825,7 +10854,10 @@ Prohibition of double jeopardy .................................................
 
 Title 2 Criminal Justice Authorities
 Chapter 1 Powers
-Section 1 General Provisions
+Section 1
+
+General Provisions
+
 Prosecution authorities................................................................. Art. 12
 Courts ........................................................................................... Art. 13
 Titles and organisation of the criminal justice authorities ........... Art. 14
@@ -10835,7 +10867,10 @@ Police .........................................................................
 Public prosecutor ......................................................................... Art. 16
 Authorities responsible for prosecuting contraventions .............. Art. 17
 
-Section 3 Courts
+Section 3
+
+Courts
+
 Compulsory measures court ........................................................ Art. 18
 Court of first instance .................................................................. Art. 19
 Objections authority..................................................................... Art. 20
@@ -10858,13 +10893,16 @@ Multiple jurisdiction ..........................................................
 Jurisdiction over the initial enquiries ...........................................Art. 27
 Conflicts .......................................................................................Art. 28
 
-Section 2 Jurisdiction where two or more Offences
-coincide
+Section 2
+Jurisdiction where two or more Offences coincide
 Principle of unity of proceedings .................................................Art. 29
 Exceptions ....................................................................................Art. 30
 
 Chapter 3 Place of Jurisdiction
-Section 1 Principles
+Section 1
+
+Principles
+
 Place of jurisdiction of the place of commission..........................Art. 31
 Place of jurisdiction for offences committed abroad or at
 an unknown location.....................................................................Art. 32
@@ -10894,7 +10932,10 @@ Common provisions...............................................................
 Criminal Procedure Law
 
 Chapter 4 Domestic Mutual Assistance
-Section 1 General Provisions
+Section 1
+
+General Provisions
+
 Scope of application and definition ............................................. Art. 43
 Obligation to provide mutual assistance ...................................... Art. 44
 Support ......................................................................................... Art. 45
@@ -10902,8 +10943,9 @@ Direct communication ...........................................................
 Costs ............................................................................................ Art. 47
 Disputes ....................................................................................... Art. 48
 
-Section 2 Procedural Acts at the Request of the
-Confederation or of another Canton
+Section 2
+Procedural Acts at the Request of the Confederation or of
+another Canton
 Principles ..................................................................................... Art. 49
 Request for compulsory measures ............................................... Art. 50
 Right to participate ...................................................................... Art. 51
@@ -10931,15 +10973,15 @@ Disciplinary measures ..........................................................
 Right of appeal against procedural orders issued by the
 court ............................................................................................. Art. 65
 
-Chapter 8 General Procedural Regulations
-Section 1 Requirement of Oral Proceedings; Language
-Requirement of oral proceedings ................................................. Art. 66
 150
 
 Criminal Procedure Code
 
 312.0
 
+Chapter 8 General Procedural Regulations
+Section 1 Requirement of Oral Proceedings; Language
+Requirement of oral proceedings..................................................Art. 66
 Language of the proceedings ........................................................Art. 67
 Translation and interpretation.......................................................Art. 68
 
@@ -10949,19 +10991,26 @@ Restrictions on and exclusion of public access ............................Art. 
 Video and audio recordings ..........................................................Art. 71
 Court reporting .............................................................................Art. 72
 
-Section 3 Confidentiality, Information to the Public,
+Section 3
+Confidentiality, Information to the Public,
 Communications to Authorities
 Duty of confidentiality .................................................................Art. 73
 Information to the public ..............................................................Art. 74
 Communications with other authorities........................................Art. 75
 
-Section 4 Records
+Section 4
+
+Records
+
 General Provisions........................................................................Art. 76
 Records of proceedings ................................................................Art. 77
 Records of hearings ......................................................................Art. 78
 Corrections ...................................................................................Art. 79
 
-Section 5 Decisions
+Section 5
+
+Decisions
+
 Form .............................................................................................Art. 80
 Content of final judgments ...........................................................Art. 81
 Limitations to the duty to state grounds .......................................Art. 82
@@ -10974,19 +11023,22 @@ Electronic service .............................................................
 Address for service .......................................................................Art. 87
 Public notice .................................................................................Art. 88
 
-Section 7 Time Limits and Deadlines
+Section 7
+
+Time Limits and Deadlines
+
 General Provisions........................................................................Art. 89
 Commencement and calculation of time limits ............................Art. 90
 Compliance with time limits ........................................................Art. 91
-Extension of time limits and postponement of hearings ..............Art. 92
-Default ..........................................................................................Art. 93
-New time limit ..............................................................................Art. 94
-
 151
 
 312.0
 
 Criminal Procedure Law
+
+Extension of time limits and postponement of hearings .............. Art. 92
+Default ......................................................................................... Art. 93
+New time limit ............................................................................. Art. 94
 
 Section 8 Data Processing
 Obtaining personal data ............................................................... Art. 95
@@ -10996,18 +11048,21 @@ Correction of data .............................................................
 Processing and retention of personal data after conclusion
 of the proceedings ........................................................................ Art. 99
 
-Section 9 Management, Inspection and Retention of Case
-Files
+Section 9
+Management, Inspection and Retention of Case Files
 File management ........................................................................ Art. 100
 Inspection of case documents in pending proceedings .............. Art. 101
 Procedure relating to applications to inspect case
 documents .................................................................................. Art. 102
 Retention of case documents ..................................................... Art. 103
 
-Title 3 Parties and Other Persons involved in the
-Proceedings
+Title 3
+Parties and Other Persons involved in the Proceedings
 Chapter 1 General Provisions
-Section 1 Definition and Status
+Section 1
+
+Definition and Status
+
 Parties ........................................................................................ Art. 104
 Other persons involved in the proceedings ................................ Art. 105
 Capacity to act ........................................................................... Art. 106
@@ -11024,17 +11079,22 @@ Criminal proceedings against corporate undertakings ............... Art. 112
 Status.......................................................................................... Art. 113
 Fitness to plead .......................................................................... Art. 114
 
-Chapter 3 Persons suffering Harm, Victims and
-Private Claimants
-Section 1 Persons suffering Harm
-................................................................................................... Art. 115
 152
 
 Criminal Procedure Code
 
 312.0
 
-Section 2 Victims
+Chapter 3
+Persons suffering Harm, Victims and Private
+Claimants
+Section 1 Persons suffering Harm
+....................................................................................................Art. 115
+
+Section 2
+
+Victims
+
 Definitions ..................................................................................Art. 116
 Status ..........................................................................................Art. 117
 
@@ -11052,10 +11112,16 @@ Security for the claims against the private claimant ...................Art. 125
 Decision ......................................................................................Art. 126
 
 Chapter 4 Legal Agents
-Section 1 Principles
+Section 1
+
+Principles
+
 ....................................................................................................Art. 127
 
-Section 2 Defence Lawyers
+Section 2
+
+Defence Lawyers
+
 Status ..........................................................................................Art. 128
 Right to choose a defence lawyer ...............................................Art. 129
 Mandatory appointment of a defence lawyer .............................Art. 130
@@ -11070,17 +11136,18 @@ Requirements ...................................................................
 Appointment, dismissal and change ...........................................Art. 137
 Fees and allocation of costs ........................................................Art. 138
 
-Title 4 Evidence
-Chapter 1 General Provisions
-Section 1 Taking Evidence and Admissibility of Evidence
-Principles ....................................................................................Art. 139
-Prohibited methods of taking evidence ......................................Art. 140
 153
 
 312.0
 
 Criminal Procedure Law
 
+Title 4 Evidence
+Chapter 1 General Provisions
+Section 1
+Taking Evidence and Admissibility of Evidence
+Principles ................................................................................... Art. 139
+Prohibited methods of taking evidence...................................... Art. 140
 Admissibility of unlawfully obtained evidence ......................... Art. 141
 
 Section 2 Examination Hearings
@@ -11092,7 +11159,8 @@ Written reports ................................................................
 Examination of two or more persons and confrontation
 hearings ...................................................................................... Art. 146
 
-Section 3 Rights to Participate in the Taking of Evidence
+Section 3
+Rights to Participate in the Taking of Evidence
 General provisions ..................................................................... Art. 147
 In mutual assistance proceedings............................................... Art. 148
 
@@ -11115,19 +11183,23 @@ the offence ....................................................................
 Investigation of personal circumstances at the preliminary
 proceedings stage ....................................................................... Art. 161
 
-Chapter 3 Witnesses
-Section 1 General Provisions
-Definition ................................................................................... Art. 162
-Capacity and duty to testify ....................................................... Art. 163
-Enquiries relating to witnesses .................................................. Art. 164
-Witness's duty of confidentiality ............................................... Art. 165
-Interview with the person suffering harm .................................. Art. 166
-Compensation ............................................................................ Art. 167
 154
 
 Criminal Procedure Code
 
 312.0
+
+Chapter 3 Witnesses
+Section 1
+
+General Provisions
+
+Definition ....................................................................................Art. 162
+Capacity and duty to testify ........................................................Art. 163
+Enquiries relating to witnesses ...................................................Art. 164
+Witness's duty of confidentiality ................................................Art. 165
+Interview with the person suffering harm...................................Art. 166
+Compensation .............................................................................Art. 167
 
 Section 2 Rights to Refuse to Testify
 Right to refuse to testify due to a personal relationship .............Art. 168
@@ -11161,22 +11233,21 @@ Appointment and instructions....................................................
 Preparation of the report .............................................................Art. 185
 In-patient assessment ..................................................................Art. 186
 Form of the expert report ............................................................Art. 187
-Right of the parties to comment .................................................Art. 188
-Additions and improvements to the report .................................Art. 189
-Fees .............................................................................................Art. 190
-Neglect of duty ...........................................................................Art. 191
-
-Chapter 6 Material Evidence
-Items of evidence ........................................................................Art. 192
-Inspection ...................................................................................Art. 193
-Consultation of case files............................................................Art. 194
-
 155
 
 312.0
 
 Criminal Procedure Law
 
+Right of the parties to comment................................................. Art. 188
+Additions and improvements to the report ................................ Art. 189
+Fees ............................................................................................ Art. 190
+Neglect of duty .......................................................................... Art. 191
+
+Chapter 6 Material Evidence
+Items of evidence ....................................................................... Art. 192
+Inspection ................................................................................... Art. 193
+Consultation of case files ........................................................... Art. 194
 Obtaining reports and information............................................. Art. 195
 
 Title 5 Compulsory Measures
@@ -11187,9 +11258,13 @@ Competence .....................................................................
 Notice of the order ..................................................................... Art. 199
 Use of force................................................................................ Art. 200
 
-Chapter 2 Summonses, Enforced Appearances and
-Tracing of Wanted Persons or Property
-Section 1 Summonses
+Chapter 2
+Summonses, Enforced Appearances and Tracing of
+Wanted Persons or Property
+Section 1
+
+Summonses
+
 Form and content ....................................................................... Art. 201
 Time limit .................................................................................. Art. 202
 Exceptions.................................................................................. Art. 203
@@ -11198,25 +11273,20 @@ Duty to appear, circumstances preventing appearance and
 failure to appear ......................................................................... Art. 205
 Police summonses ...................................................................... Art. 206
 
-Section 2 Appearance enforced by the Police
+Section 2
+
+Appearance enforced by the Police
+
 Requirements and competence .................................................. Art. 207
 Form of the order ....................................................................... Art. 208
 Procedure ................................................................................... Art. 209
 
-Section 3 Tracing of Wanted Persons or Property
+Section 3
+
+Tracing of Wanted Persons or Property
+
 Principles ................................................................................... Art. 210
 Assistance from the public......................................................... Art. 211
-
-Chapter 3 Deprivation of Liberty, Remand and
-Preventive Detention
-Section 1 General Provisions
-Principles ................................................................................... Art. 212
-Access to premises ..................................................................... Art. 213
-Notification ................................................................................ Art. 214
-
-Section 2 Police Powers to Stop and of Pursuit
-Police power to stop................................................................... Art. 215
-Pursuit ........................................................................................ Art. 216
 
 156
 
@@ -11224,20 +11294,41 @@ Criminal Procedure Code
 
 312.0
 
-Section 3 Arrest
+Chapter 3
+Deprivation of Liberty, Remand and Preventive
+Detention
+Section 1
+
+General Provisions
+
+Principles ....................................................................................Art. 212
+Access to premises .....................................................................Art. 213
+Notification .................................................................................Art. 214
+
+Section 2 Police Powers to Stop and of Pursuit
+Police power to stop ...................................................................Art. 215
+Pursuit .........................................................................................Art. 216
+
+Section 3
+
+Arrest
+
 By the police ...............................................................................Art. 217
 By private individuals.................................................................Art. 218
 Police procedure .........................................................................Art. 219
 
-Section 4 Remand and Preventive Detention: General
-Provisions
+Section 4
+Remand and Preventive Detention: General Provisions
 Definitions ..................................................................................Art. 220
 Requirements ..............................................................................Art. 221
 Appellate remedies .....................................................................Art. 222
 Communications with the defence in detention
 proceedings .................................................................................Art. 223
 
-Section 5 Remand
+Section 5
+
+Remand
+
 Remand proceedings before the public prosecutor.....................Art. 224
 Detention proceedings before the compulsory measures
 court ............................................................................................Art. 225
@@ -11253,19 +11344,6 @@ Preventive detention following the judgment of the court
 of first instance ...........................................................................Art. 231
 Preventive detention during proceedings before the court
 of appeal .....................................................................................Art. 232
-Application for release from detention during proceedings
-before the court of appeal ...........................................................Art. 233
-
-Section 7 Execution of Remand and Preventive Detention
-Detention centre..........................................................................Art. 234
-Conditions of detention ..............................................................Art. 235
-Accelerated execution of sentences and measures .....................Art. 236
-
-Section 8 Alternative Measures
-General Provisions......................................................................Art. 237
-Payment of money bail ...............................................................Art. 238
-Return of the bail payment .........................................................Art. 239
-Forfeiture of the bail payment ....................................................Art. 240
 
 157
 
@@ -11273,8 +11351,26 @@ Forfeiture of the bail payment .................................................
 
 Criminal Procedure Law
 
+Application for release from detention during proceedings
+before the court of appeal .......................................................... Art. 233
+
+Section 7
+Execution of Remand and Preventive Detention
+Detention centre ......................................................................... Art. 234
+Conditions of detention.............................................................. Art. 235
+Accelerated execution of sentences and measures .................... Art. 236
+
+Section 8 Alternative Measures
+General Provisions ..................................................................... Art. 237
+Payment of money bail .............................................................. Art. 238
+Return of the bail payment ........................................................ Art. 239
+Forfeiture of the bail payment ................................................... Art. 240
+
 Chapter 4 Searches and Examinations
-Section 1 General Provisions
+Section 1
+
+General Provisions
+
 Authorisation ............................................................................. Art. 241
 Conduct of searches ................................................................... Art. 242
 Accidental finds ......................................................................... Art. 243
@@ -11283,12 +11379,18 @@ Section 2 Searches of Premises
 Principle ..................................................................................... Art. 244
 Conduct of searches ................................................................... Art. 245
 
-Section 3 Search of Records and Recordings
+Section 3
+
+Search of Records and Recordings
+
 Principle ..................................................................................... Art. 246
 Conduct ...................................................................................... Art. 247
 Sealing of evidence .................................................................... Art. 248
 
-Section 4 Searches of Persons and Property
+Section 4
+
+Searches of Persons and Property
+
 Principle ..................................................................................... Art. 249
 Conduct ...................................................................................... Art. 250
 
@@ -11296,32 +11398,36 @@ Section 5 Examination of Persons
 Principle ..................................................................................... Art. 251
 Conduct of physical examinations ............................................. Art. 252
 
-Section 6 Examination of Dead Bodies
+Section 6
+
+Examination of Dead Bodies
+
 Unnatural deaths ........................................................................ Art. 253
 Exhumation ................................................................................ Art. 254
 
-Chapter 5 DNA Analyses
-General requirements ................................................................. Art. 255
-Mass testing ............................................................................... Art. 256
-Convicted persons ...................................................................... Art. 257
-Taking samples .......................................................................... Art. 258
-Application of the DNA Profiling Act....................................... Art. 259
-
-Chapter 6 Recording Identification Data,
-Handwriting and Voice Samples
-Recording identification data ..................................................... Art. 260
-Retention and use of identifying documents ............................. Art. 261
-Handwriting and voice samples ................................................. Art. 262
-
-Chapter 7 Seizure
-Principle ..................................................................................... Art. 263
-Restrictions ................................................................................ Art. 264
 158
 
 Criminal Procedure Code
 
 312.0
 
+Chapter 5 DNA Analyses
+General requirements..................................................................Art. 255
+Mass testing ................................................................................Art. 256
+Convicted persons ......................................................................Art. 257
+Taking samples ...........................................................................Art. 258
+Application of the DNA Profiling Act .......................................Art. 259
+
+Chapter 6
+Recording Identification Data, Handwriting and
+Voice Samples
+Recording identification data .....................................................Art. 260
+Retention and use of identifying documents ..............................Art. 261
+Handwriting and voice samples..................................................Art. 262
+
+Chapter 7 Seizure
+Principle ......................................................................................Art. 263
+Restrictions .................................................................................Art. 264
 Duty to hand over items or assets ...............................................Art. 265
 Procedure ....................................................................................Art. 266
 Decision on seized property and assets ......................................Art. 267
@@ -11345,31 +11451,34 @@ Authorisation procedure ........................................................
 Conclusion of surveillance .........................................................Art. 275
 Results not required ....................................................................Art. 276
 Use of the results of unauthorised surveillance operations ........Art. 277
-Accidental finds ..........................................................................Art. 278
-Notice .........................................................................................Art. 279
-
-Section 2 Surveillance using Technical Surveillance
-Devices
-Permitted use ..............................................................................Art. 280
-Requirements and conduct .........................................................Art. 281
-
-Section 3 Observation
-Requirements ..............................................................................Art. 282
-Notice .........................................................................................Art. 283
-
-Section 4 Surveillance of Banking Transactions
-Principle ......................................................................................Art. 284
-Conduct.......................................................................................Art. 285
-
-Section 5 Undercover Investigations
-Definition ..................................................................................Art. 285a
-Requirements ..............................................................................Art. 286
 159
 
 312.0
 
 Criminal Procedure Law
 
+Accidental finds ......................................................................... Art. 278
+Notice ......................................................................................... Art. 279
+
+Section 2
+Surveillance using Technical Surveillance Devices
+Permitted use ............................................................................. Art. 280
+Requirements and conduct ......................................................... Art. 281
+
+Section 3
+
+Observation
+
+Requirements ............................................................................. Art. 282
+Notice ......................................................................................... Art. 283
+
+Section 4 Surveillance of Banking Transactions
+Principle ..................................................................................... Art. 284
+Conduct ...................................................................................... Art. 285
+
+Section 5 Undercover Investigations
+Definition ................................................................................. Art. 285a
+Requirements ............................................................................. Art. 286
 Requirements for the persons deployed ..................................... Art. 287
 Cover and guarantee of anonymity ............................................ Art. 288
 Authorisation procedure ............................................................ Art. 289
@@ -11383,46 +11492,53 @@ Accidental finds ...............................................................
 Conclusion of the operation ....................................................... Art. 297
 Notice ......................................................................................... Art. 298
 
-Section 5a Undercover Enquiries
+Section 5a
+
+Undercover Enquiries
+
 Definition ................................................................................. Art. 298a
 Requirements ........................................................................... Art. 298b
 Requirements for the persons deployed and conduct ...............Art. 298c
 Termination and notification ................................................... Art. 298d
 
-Title 6 Preliminary Proceedings
+Title 6
+
+Preliminary Proceedings
+
 Chapter 1 General Provisions
 Definition and purpose .............................................................. Art. 299
 Commencement ......................................................................... Art. 300
-Right to report an offence .......................................................... Art. 301
-Duty to report ............................................................................. Art. 302
-Offences prosecuted on complaint or with official
-authorisation .............................................................................. Art. 303
-Form of the criminal complaint ................................................. Art. 304
-Information and referral for the victim164.................................. Art. 305
-
-Chapter 2 Police Enquiries
-Duties of the police .................................................................... Art. 306
-Cooperation with the public prosecutor ..................................... Art. 307
-
-Chapter 3 Investigation by the Public Prosecutor
-Section 1 Duties of the Public Prosecutor
-Definition and purpose of the investigation............................... Art. 308
-
-164
-
 160
-
-Amended by No I 3 of the FA of 26 Sept. 2014 on Victims’ Right to Information, in force
-since 1 Jan. 2016 (AS 2015 1623; BBl 2014 889 913).
 
 Criminal Procedure Code
 
 312.0
 
+Right to report an offence ...........................................................Art. 301
+Duty to report .............................................................................Art. 302
+Offences prosecuted on complaint or with official
+authorisation ...............................................................................Art. 303
+Form of the criminal complaint ..................................................Art. 304
+Information and referral for the victim .......................................Art. 305
+
+Chapter 2 Police Enquiries
+Duties of the police .....................................................................Art. 306
+Cooperation with the public prosecutor .....................................Art. 307
+
+Chapter 3
+Section 1
+
+Investigation by the Public Prosecutor
+Duties of the Public Prosecutor
+
+Definition and purpose of the investigation ...............................Art. 308
 Opening the investigation ...........................................................Art. 309
 No-proceedings order .................................................................Art. 310
 
-Section 2 Conduct of the Investigation
+Section 2
+
+Conduct of the Investigation
+
 Gathering of evidence and extending the investigation .............Art. 311
 Assignments given by the public prosecutor to the police .........Art. 312
 Taking evidence for civil claims ................................................Art. 313
@@ -11436,8 +11552,8 @@ Section 4 Conclusion of the Investigation
 Final examination hearing ..........................................................Art. 317
 Conclusion ..................................................................................Art. 318
 
-Chapter 4 Abandoning Proceedings and Bringing
-Charges
+Chapter 4
+Abandoning Proceedings and Bringing Charges
 Section 1 Abandoning Proceedings
 Grounds ......................................................................................Art. 319
 Ruling abandoning proceedings .................................................Art. 320
@@ -11447,30 +11563,32 @@ Reopening of proceedings .......................................................
 
 Section 2 Bringing Charges
 Principles ....................................................................................Art. 324
-Content of the indictment ...........................................................Art. 325
-Further information and applications .........................................Art. 326
-Service of the indictment ............................................................Art. 327
-
-Title 7 Main Proceedings of First Instance
-Chapter 1 Pending Status, Preparation for the Main
-Hearing, General Provisions on the Main Hearing
-Pending status .............................................................................Art. 328
-Examination of the indictment; suspension and
-abandonment of the proceedings ................................................Art. 329
-Preparation for the main hearing ................................................Art. 330
-Scheduling the main hearing ......................................................Art. 331
-Preliminary hearings ...................................................................Art. 332
 161
 
 312.0
 
 Criminal Procedure Law
 
+Content of the indictment .......................................................... Art. 325
+Further information and applications......................................... Art. 326
+Service of the indictment ........................................................... Art. 327
+
+Title 7 Main Proceedings of First Instance
+Chapter 1
+Pending Status, Preparation for the Main Hearing,
+General Provisions on the Main Hearing
+Pending status ............................................................................ Art. 328
+Examination of the indictment; suspension and
+abandonment of the proceedings ............................................... Art. 329
+Preparation for the main hearing ............................................... Art. 330
+Scheduling the main hearing ..................................................... Art. 331
+Preliminary hearings .................................................................. Art. 332
 Amending and adding charges................................................... Art. 333
 Transfer ...................................................................................... Art. 334
 
 Chapter 2 Conduct of the Main Hearing
-Section 1 Court and Persons involved in the Proceedings
+Section 1
+Court and Persons involved in the Proceedings
 Composition of the court ........................................................... Art. 335
 Accused, duty defence lawyer and mandatory defence
 lawyer ........................................................................................ Art. 336
@@ -11488,31 +11606,34 @@ Taking of evidence .............................................................
 Differences in legal assessment ................................................. Art. 344
 Conclusion of the procedure for taking evidence ...................... Art. 345
 
-Section 4 Party Submissions and Conclusion of the Party
-Hearing
+Section 4
+Party Submissions and Conclusion of the Party Hearing
 Party submissions ...................................................................... Art. 346
 Conclusion of the party hearing ................................................. Art. 347
-
-Section 5 Judgment
-Deliberations on the judgment ................................................... Art. 348
-Additional evidence ................................................................... Art. 349
-Latitude in assessing the charge; Basis for the judgment .......... Art. 350
-Decision on and notice of the judgment .................................... Art. 351
-
-Title 8 Special Procedures
-Chapter 1 Summary Penalty Order Procedure,
-Contravention Procedure
-Section 1 Summary Penalty Order Procedure
-Requirements ............................................................................. Art. 352
-Content and notice of the summary penalty order ..................... Art. 353
-Rejection .................................................................................... Art. 354
-Procedure for rejection .............................................................. Art. 355
 162
 
 Criminal Procedure Code
 
+Section 5
+
 312.0
 
+Judgment
+
+Deliberations on the judgment....................................................Art. 348
+Additional evidence ....................................................................Art. 349
+Latitude in assessing the charge; Basis for the judgment ...........Art. 350
+Decision on and notice of the judgment .....................................Art. 351
+
+Title 8 Special Procedures
+Chapter 1
+Summary Penalty Order Procedure, Contravention
+Procedure
+Section 1 Summary Penalty Order Procedure
+Requirements ..............................................................................Art. 352
+Content and notice of the summary penalty order......................Art. 353
+Rejection .....................................................................................Art. 354
+Procedure for rejection ...............................................................Art. 355
 Procedure before the court of first instance ................................Art. 356
 
 Section 2 Contravention Proceedings
@@ -11525,43 +11646,52 @@ Indictment .....................................................................
 Main hearing ...............................................................................Art. 361
 Judgment or rejection of application ..........................................Art. 362
 
-Chapter 3 Procedure for Separate Subsequent Court
-Decisions
+Chapter 3
+Procedure for Separate Subsequent Court Decisions
 Jurisdiction .................................................................................Art. 363
 Procedure ....................................................................................Art. 364
 Decision ......................................................................................Art. 365
 
 Chapter 4 Procedure in the Absence of the Accused
-Section 1 Requirements and Conduct
+Section 1
+
+Requirements and Conduct
+
 Requirements ..............................................................................Art. 366
 Conduct and decision .................................................................Art. 367
 
-Section 2 Re-assessment
+Section 2
+
+Re-assessment
+
 Application for a re-assessment..................................................Art. 368
-Procedure ....................................................................................Art. 369
-New judgment ............................................................................Art. 370
-Relationship to an appeal............................................................Art. 371
-
-Chapter 5 Separate Measures Procedures
-Section 1 Good Behaviour Bond Order
-Requirements and jurisdiction ....................................................Art. 372
-Procedure ....................................................................................Art. 373
-
-Section 2 Procedure where the Accused is not legally
-responsible due to a Mental Disorder
-Requirements and procedure ......................................................Art. 374
-Decision ......................................................................................Art. 375
-
-Section 3 Separate Forfeiture Proceedings
-Requirements ..............................................................................Art. 376
-Procedure ....................................................................................Art. 377
-
 163
 
 312.0
 
 Criminal Procedure Law
 
+Procedure ................................................................................... Art. 369
+New judgment ............................................................................ Art. 370
+Relationship to an appeal ........................................................... Art. 371
+
+Chapter 5 Separate Measures Procedures
+Section 1
+
+Good Behaviour Bond Order
+
+Requirements and jurisdiction ................................................... Art. 372
+Procedure ................................................................................... Art. 373
+
+Section 2
+Procedure where the Accused is not legally responsible
+due to a Mental Disorder
+Requirements and procedure ..................................................... Art. 374
+Decision ..................................................................................... Art. 375
+
+Section 3 Separate Forfeiture Proceedings
+Requirements ............................................................................. Art. 376
+Procedure ................................................................................... Art. 377
 Use for the benefit of the person suffering harm ....................... Art. 378
 
 Title 9 Appellate Remedies
@@ -11585,29 +11715,35 @@ Extending the application of successful appellate remedies...... Art. 392
 Chapter 2 Objections
 Admissibility and grounds ......................................................... Art. 393
 Inadmissibility of the objection ................................................. Art. 394
-Collegial court as objections authority ...................................... Art. 395
-Form and time limit ................................................................... Art. 396
-Procedure and decision .............................................................. Art. 397
-
-Chapter 3 Appeals
-Section 1 General Provisions
-Admissibility and grounds ......................................................... Art. 398
-Notice of intention to appeal and appeal petition ...................... Art. 399
-Preliminary examination ............................................................ Art. 400
-Joint appeal ................................................................................ Art. 401
-Effect of the appeal .................................................................... Art. 402
-
-Section 2 Procedure
-Decision to consider the substance of the appeal ...................... Art. 403
-Extent of consideration .............................................................. Art. 404
-Oral procedure ........................................................................... Art. 405
-Written procedure ...................................................................... Art. 406
 164
 
 Criminal Procedure Code
 
 312.0
 
+Collegial court as objections authority .......................................Art. 395
+Form and time limit ....................................................................Art. 396
+Procedure and decision ...............................................................Art. 397
+
+Chapter 3 Appeals
+Section 1
+
+General Provisions
+
+Admissibility and grounds ..........................................................Art. 398
+Notice of intention to appeal and appeal petition .......................Art. 399
+Preliminary examination ............................................................Art. 400
+Joint appeal .................................................................................Art. 401
+Effect of the appeal .....................................................................Art. 402
+
+Section 2
+
+Procedure
+
+Decision to consider the substance of the appeal .......................Art. 403
+Extent of consideration ...............................................................Art. 404
+Oral procedure ............................................................................Art. 405
+Written procedure .......................................................................Art. 406
 Default by the parties..................................................................Art. 407
 
 Section 3 Appeal Decision
@@ -11632,29 +11768,29 @@ parties ........................................................................
 Liability to pay costs of persons not legally responsible
 due to a mental disorder .............................................................Art. 419
 Legal action ................................................................................Art. 420
-Decision on costs ........................................................................Art. 421
-
-Chapter 2 Procedural Costs
-Definition ....................................................................................Art. 422
-Principles ....................................................................................Art. 423
-Calculation and fees ...................................................................Art. 424
-Deferment and remission ............................................................Art. 425
-Liability to pay costs of the accused and parties to separate
-measures proceedings .................................................................Art. 426
-Liability to pay costs of the private claimant and the
-complainant ................................................................................Art. 427
-Allocation of costs in appellate proceedings ..............................Art. 428
-
-Chapter 3 Damages and Satisfaction
-Section 1 Accused
-Claims .........................................................................................Art. 429
-Reduction or refusal of damages or satisfaction.........................Art. 430
 165
 
 312.0
 
 Criminal Procedure Law
 
+Decision on costs ....................................................................... Art. 421
+
+Chapter 2 Procedural Costs
+Definition ................................................................................... Art. 422
+Principles ................................................................................... Art. 423
+Calculation and fees ................................................................... Art. 424
+Deferment and remission ........................................................... Art. 425
+Liability to pay costs of the accused and parties to separate
+measures proceedings ................................................................ Art. 426
+Liability to pay costs of the private claimant and the
+complainant................................................................................ Art. 427
+Allocation of costs in appellate proceedings ............................. Art. 428
+
+Chapter 3 Damages and Satisfaction
+Section 1 Accused
+Claims ........................................................................................ Art. 429
+Reduction or refusal of damages or satisfaction ........................ Art. 430
 Unlawfully applied compulsory measures................................. Art. 431
 Rights in relation to the private claimant and the
 complainant................................................................................ Art. 432
@@ -11667,42 +11803,47 @@ Section 3 Special Provisions
 Time limits ................................................................................. Art. 435
 Damages and satisfaction in appellate proceedings................... Art. 436
 
-Title 11 Legal Effect and Execution of Decisions in
-Criminal Proceedings
+Title 11
+Legal Effect and Execution of Decisions in Criminal
+Proceedings
 Chapter 1 Legal Effect
 Entry into force .......................................................................... Art. 437
 Notification of legal effect ......................................................... Art. 438
 
-Chapter 2 Enforcement of Decisions in Criminal
-Proceedings
+Chapter 2
+Enforcement of Decisions in Criminal Proceedings
 Execution of sentences and measures ........................................ Art. 439
 Preventive detention .................................................................. Art. 440
 Time limit for enforcement ........................................................ Art. 441
-Enforcement of decisions on procedural costs and other
-financial payments ..................................................................... Art. 442
-Enforcement of criminal judgments on civil matters ................ Art. 443
-Official notices........................................................................... Art. 444
-
-Title 12 Final Provisions
-Chapter 1 Implementing Provisions
-................................................................................................... Art. 445
-
-Chapter 2 Amendment of Legislation
-Repeal and amendment of current legislation ........................... Art. 446
-Coordination provisions............................................................. Art. 447
-
-Chapter 3 Transitional Provisions
-Section 1 General Procedural Provisions
-Applicable law ........................................................................... Art. 448
-Jurisdiction ................................................................................. Art. 449
-
 166
 
 Criminal Procedure Code
 
 312.0
 
-Section 2 Main Proceedings of First Instance and Special
+Enforcement of decisions on procedural costs and other
+financial payments ......................................................................Art. 442
+Enforcement of criminal judgments on civil matters .................Art. 443
+Official notices ...........................................................................Art. 444
+
+Title 12 Final Provisions
+Chapter 1 Implementing Provisions
+....................................................................................................Art. 445
+
+Chapter 2 Amendment of Legislation
+Repeal and amendment of current legislation ............................Art. 446
+Coordination provisions .............................................................Art. 447
+
+Chapter 3 Transitional Provisions
+Section 1
+
+General Procedural Provisions
+
+Applicable law ............................................................................Art. 448
+Jurisdiction .................................................................................Art. 449
+
+Section 2
+Main Proceedings of First Instance and Special
 Proceedings
 Main proceedings of first instance .............................................Art. 450
 Separate subsequent court decisions ..........................................Art. 451
@@ -11712,25 +11853,30 @@ Section 3 Appellate Proceedings
 Decisions made before this Code comes into force....................Art. 453
 Decision made after this Code comes into force ........................Art. 454
 
-Section 4 Rejections of Summary Penalty Orders; Private
+Section 4
+Rejections of Summary Penalty Orders; Private
 Prosecutions
 Rejections of summary penalty orders .......................................Art. 455
 Private prosecutions....................................................................Art. 456
 
-Section 5 Transitional Provision to the Amendment of 28
+Section 5
+Transitional Provision to the Amendment of 28
 September 2012
 ..................................................................................................Art. 456a
-
-Chapter 4 Referendum and Commencement
-....................................................................................................Art. 457
-
-Annex 1
-Annex 2
 
 167
 
 312.0
 
-168
-
 Criminal Procedure Law
+
+Chapter 4 Referendum and Commencement
+................................................................................................... Art. 457
+
+Repeal and Amendment of Current Legislation
+................................................................................................... Annex 1
+
+Coordination Provisions
+................................................................................................... Annex 2
+
+168
