@@ -5,470 +5,285 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/521"
 title: "Verordnung vom 25. Juni 2008 über die Zulagen und die Datenerfassung im Milchbereich (Milchpreisstützungsverordnung, MSV)"
 short: "MSV"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-521-20150101-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2008-521-20190101-de-xml-1.xml"
+format: "akn"
 ---
 
 916.350.2
-Verordnung
-über die Zulagen und die Datenerfassung im Milchbereich
+
+Verordnung <br>über die Zulagen und die Datenerfassung im Milchbereich
+
 (Milchpreisstützungsverordnung, MSV)
-vom 25. Juni 2008 (Stand am 1. Januar 2015)
+
+vom 25. Juni 2008 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 28 Absatz 2, 38 Absatz 2, 39 Absatz 2, 43 Absatz 1 und 177
-des Landwirtschaftsgesetzes vom 29. April 19981 (LwG),
+
+gestützt auf die Artikel 28 Absatz 2, 38 Absatz 2, 39 Absatz 2, 40 Absatz 2, <br>43 Absatz 1 und 177 des Landwirtschaftsgesetzes vom 29. April 1998[^1] (LwG),[^2]
+
 verordnet:
 
-1. Abschnitt: Zulagen
-Art. 12
+# 1. Abschnitt:[^3] Begriffe
 
-Zulage für verkäste Milch
+###### Art. 1[^4] Milchverwerter und Milchverwerterinnen
 
-1 Die Zulage für verkäste Kuh-, Schaf- und Ziegenmilch beträgt 15 Rappen pro
+<sup>1</sup> Als Milchverwerter und Milchverwerterinnen gelten natürliche und juristische Personen sowie Personengesellschaften, die Milch bei Milchproduzenten und Milchproduzentinnen kaufen und zu Milchprodukten verarbeiten oder weiterverkaufen.
 
-Kilogramm Milch.
-2 Sie wird den Produzenten und Produzentinnen ausgerichtet, wenn die Milch verar-
+<sup>2</sup> Als Milchverwerter und Milchverwerterinnen gelten auch Direktvermarkter, Direktvermarkterinnen sowie Verwerter und Verwerterinnen, welche Milch oder Milchbestandteile zur Herstellung von Milchprodukten von anderen Milchverwertern und Milchverwerterinnen zukaufen.
 
-beitet wird zu:
-a.
+###### Art. 1a Direktvermarkter und Direktvermarkterinnen
 
-Käse, der:
-1. die Anforderungen an Käse erfüllt, die das Eidgenössische Departement
-des Innern (EDI) gestützt auf die Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 20053 in den Ausführungsbestimmungen im Bereich der Lebensmittel tierischer Herkunft erlässt,
-und
-2. einen Fettgehalt in der Trockenmasse von mindestens 150 g/kg aufweist;
+Als Direktvermarkter und Direktvermarkterinnen gelten Milchproduzenten und Milchproduzentinnen, die eigene Produkte direkt Verbrauchern und Verbraucherinnen verkaufen.
 
-b.
+###### Art. 1b Verkehrsmilch
 
-Rohziger als Rohstoff für Glarner Schabziger; oder
+Als Verkehrsmilch gilt Milch, die:
 
-c.
+- a. zum Frischkonsum oder zur Verarbeitung vom Betrieb oder vom Sömmerungsbetrieb weggeführt wird;
+- b. im eigenen Betrieb oder Sömmerungsbetrieb zu Produkten verarbeitet wird, die nicht der Selbstversorgung dienen.
 
-Werdenberger Sauerkäse, Liechtensteiner Sauerkäse oder Bloderkäse.
+# 1a. Abschnitt: Zulagen[^5]
 
-3 Keine Zulage wird ausgerichtet für Milch, die zu Quark oder Frischkäsegallerte
+###### Art. 1c[^6] Zulage für verkäste Milch
 
-verarbeitet wird.
-4 Wird in einem Verarbeitungsbetrieb sämtliche Milch vor der Verkäsung mittels
+<sup>1</sup> Die Zulage für verkäste Kuh-, Schaf- und Ziegenmilch beträgt 15 Rappen pro Kilogramm Milch abzüglich des Betrags der Zulage für Verkehrsmilch nach Artikel 2*a*.
 
-Zentrifugieren auf einen bestimmten Fettgehalt eingestellt, so wird die Zulage entsprechend dem Fettgehalt mit dem Faktor nach dem Anhang multipliziert.
+<sup>2</sup>
 
-AS 2008 3839
-1
-SR 910.1
-2
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3993).
-3
-SR 817.02
+Sie wird den Milchproduzenten und Milchproduzentinnen ausgerichtet, wenn die Milch verarbeitet wird zu:
 
-1
+- a.
+  Käse, der:
+  - 1. die Anforderungen an Käse erfüllt, die das Eidgenössische Departement des Innern (EDI) gestützt auf die Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^7] (LGV) in den Ausführungsbestimmungen im Bereich der Lebensmittel tierischer Herkunft erlässt, und
+  - 2. einen Fettgehalt in der Trockenmasse von mindestens 150 g/kg aufweist;
+- b. Rohziger als Rohstoff für Glarner Schabziger; oder
+- c. Werdenberger Sauerkäse, Liechtensteiner Sauerkäse oder Bloderkäse.
 
-916.350.2
-Art. 2
+<sup>3</sup> Keine Zulage wird ausgerichtet für Milch, die zu Quark oder Frischkäsegallerte verarbeitet wird.
 
-Landwirtschaftliche Produktion
+<sup>4</sup> Wird in einem Verarbeitungsbetrieb sämtliche Milch vor der Verkäsung mittels Zentrifugieren auf einen bestimmten Fettgehalt eingestellt, so wird die Zulage entsprechend dem Fettgehalt mit dem Faktor nach dem Anhang multipliziert.
 
-Zulage für Fütterung ohne Silage
+###### Art. 2 Zulage für Fütterung ohne Silage
 
-1 Für Milch, die von Kühen, Schafen und Ziegen ohne Silagefütterung stammt,
+<sup>1</sup>
 
-richtet der Bund den Produzenten und Produzentinnen zusätzlich eine Zulage von
-3 Rappen je Kilogramm verkäster Milch aus, wenn:
-a.
+Für Milch, die von Kühen, Schafen und Ziegen ohne Silagefütterung stammt, richtet der Bund den Milchproduzenten und Milchproduzentinnen zusätzlich eine Zulage von 3 Rappen je Kilogramm verkäster Milch aus, wenn:[^8]
 
-diese verarbeitet wird zu Käse einer der folgenden Festigkeitsstufe nach den
-Bestimmungen, die das EDI gestützt auf die Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 20054 im Bereich der Lebensmittel tierischer Herkunft erlässt:
-1. extra hart,
-2. hart,
-3. halbhart,
-4. weich, sofern der Käse vom Bundesamt für Landwirtschaft (BLW) als
-geschützte Ursprungsbezeichnung (GUB) eingetragen ist und das
-Pflichtenheft eine silagefreie Milchviehfütterung vorschreibt; und
+- a.
+  diese zu Käse einer der folgenden Festigkeitsstufen nach den Bestimmungen, die das EDI gestützt auf die LGV[^9] im Bereich der Lebensmittel tierischer Herkunft erlässt, verarbeitet wird:[^10]
+  - 1. extra hart,
+  - 2. hart,
+  - 3. halbhart,
+  - 4. weich, sofern der Käse vom Bundesamt für Landwirtschaft (BLW) als geschützte Ursprungsbezeichnung (GUB) eingetragen ist und das Pflichtenheft eine silagefreie Milchviehfütterung vorschreibt; und
+- b. der Käse mindestens einen Fettgehalt in der Trockenmasse von 150 g/kg aufweist.[^11]
 
-b.
+<sup>2</sup> Wird in einem Verarbeitungsbetrieb sämtliche Milch vor der Verkäsung mittels Zentrifugieren auf einen bestimmten Fettgehalt eingestellt, so wird die Zulage entsprechend dem Fettgehalt mit dem betreffenden Faktor nach dem Anhang multipliziert.
 
-der Käse mindestens einen Fettgehalt in der Trockenmasse von 150 g/kg
-aufweist.5
+<sup>3</sup> Die Zulage wird nur für Milch ausgerichtet, die ohne Zusatzstoffe gemäss Lebensmittelgesetzgebung mit Ausnahme von Kulturen, Lab und Salz und ohne Behandlungsmethoden wie Pasteurisation, Baktofugation oder andere Verfahren mit gleicher Wirkung verarbeitet wurde.
 
-2 Wird in einem Verarbeitungsbetrieb sämtliche Milch vor der Verkäsung mittels
+###### Art. 2a[^12] Zulage für Verkehrsmilch
 
-Zentrifugieren auf einen bestimmten Fettgehalt eingestellt, so wird die Zulage entsprechend dem Fettgehalt mit dem betreffenden Faktor nach dem Anhang multipliziert.
-3 Die Zulage wird nur für Milch ausgerichtet, die ohne Zusatzstoffe gemäss Lebens-
+<sup>1</sup> Für Verkehrsmilch, die von Kühen stammt, richtet das BLW den Milchproduzenten und Milchproduzentinnen eine Zulage von 4,5 Rappen je Kilogramm aus.
 
-mittelgesetzgebung mit Ausnahme von Kulturen, Lab und Salz und ohne Behandlungsmethoden wie Pasteurisation, Baktofugation oder andere Verfahren mit gleicher Wirkung verarbeitet wurde.
+<sup>2</sup> Es kann die Höhe der Zulage unter Berücksichtigung der Mengenentwicklung und im Rahmen der bewilligten Mittel anpassen.
 
-2. Abschnitt: Verfahren
-Art. 3
+# 2. Abschnitt: Verfahren
 
-Gesuche
+###### Art. 3 Gesuche
 
-1 Gesuche um Ausrichtung der Zulagen sind von den Milchverwertern und Milch-
+<sup>1</sup> Gesuche um Ausrichtung der Zulagen nach den Artikeln 1*c* und 2 sind von den Milchverwertern und Milchverwerterinnen zu stellen. Sie müssen bei der Administrationsstelle nach Artikel 12 monatlich eingereicht werden.[^13]
 
-verwerterinnen zu stellen. Sie müssen bei der Administrationsstelle nach Artikel 12
-monatlich eingereicht werden.
-2 Gesuche
+<sup>2</sup> Gesuche von Sömmerungsbetrieben sind der Administrationsstelle mindestens jährlich einmal einzureichen.
 
-von Sömmerungsbetrieben sind der Administrationsstelle mindestens
-jährlich einmal einzureichen.
+<sup>3</sup> Gesuche um Ausrichtung der Zulage nach Artikel 2*a* sind von den Milchproduzenten und Milchproduzentinnen zu stellen. Sie müssen bei der Administrationsstelle nach Artikel 12 eingereicht werden.[^14]
 
-4
-5
+<sup>4</sup> Der Milchproduzent oder die Milchproduzentin kann den Milchverwerter oder die Milchverwerterin ermächtigen, ein Gesuch nach Artikel 3 Absatz 3 zu stellen.[^15]
 
-2
+<sup>5</sup>
 
-SR 817.02
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3993).
+Er oder sie muss der Administrationsstelle melden:
 
-Milchpreisstützungsverordnung
+- a. die Erteilung einer Ermächtigung;
+- b. die in der Milchdatenbank vorhandene Identifikationsnummer der beauftragten Personen;
+- c. den Entzug einer Ermächtigung.[^16]
 
-Art. 46
-
-916.350.2
-
-Zulagenperiode
+###### Art. 4[^17] Zulagenperiode
 
 Zulagen werden für die Periode vom 1. November des Vorjahres bis zum 31. Oktober des laufenden Jahres ausgerichtet.
-Art. 4a7
 
-Später eingereichte Gesuche
+###### Art. 4a[^18] Später eingereichte Gesuche
 
-1 Für nach dem 15. Dezember des laufenden Jahres eingereichte Gesuche werden
+<sup>1</sup> Für nach dem 15. Dezember des laufenden Jahres eingereichte Gesuche werden keine Zulagen ausgerichtet.
 
-keine Zulagen ausgerichtet.
-2 Für Gesuche der Direktvermarkter und Direktvermarkterinnen nach Artikel 10
+<sup>2</sup> …[^19]
 
-Absatz 2, die nach dem 15. Februar des Folgejahres eingereicht werden, werden
-keine Zulagen ausgerichtet.
-Art. 58
+###### Art. 5[^20] Ausrichtung der Zulagen
 
-Ausrichtung der Zulagen
+<sup>1</sup> Das BLW entscheidet über die Gesuche.
 
-1 Das BLW entscheidet über die Gesuche.
-2 Es zahlt die Zulagen aus.
+<sup>2</sup> Es zahlt die Zulagen aus.
 
-Art. 6
+###### Art. 6[^21] Auszahlungs- und Buchführungspflicht
 
-Auszahlungs- und Buchführungspflicht
+Die Milchverwerter und Milchverwerterinnen sind verpflichtet, die Zulagen nach den Artikeln 1*c* und 2:
 
-Die Milchverwerter und Milchverwerterinnen sind verpflichtet, die Zulagen nach
-den Artikeln 1 und 2:
-a.
+- a. innert Monatsfrist den Produzenten und Produzentinnen, von denen sie die zu Käse verarbeitete Milch gekauft haben, weiterzugeben;
+- b. in der Abrechnung über den Milchkauf separat auszuweisen und die Buchhaltung so zu gestalten, dass ersichtlich ist, welche Beiträge sie für die Zulagen erhalten und ausbezahlt haben.
 
-innert Monatsfrist den Produzenten und Produzentinnen, von denen sie die
-zu Käse verarbeitete Milch gekauft haben, weiterzugeben;
+# 3. Abschnitt: Aufzeichnung, Meldung und Aufbewahrung von Milchdaten
 
-b.
+###### Art. 7[^22]
 
-in der Abrechnung über den Milchkauf separat auszuweisen und die Buchhaltung so zu gestalten, dass ersichtlich ist, welche Beiträge sie für die Zulagen erhalten und ausbezahlt haben.
+###### Art. 8 Aufzeichnung und Meldung der Produktionsdaten
 
-3. Abschnitt:
-Aufzeichnung, Meldung und Aufbewahrung von Milchdaten
-Art. 79
-Art. 8
+<sup>1</sup> Die Milchverwerter und Milchverwerterinnen müssen die Milchmengen, die ihnen die Produzenten und Produzentinnen liefern, täglich aufzeichnen, getrennt nach Betrieb und Sömmerungsbetrieb.[^23]
 
-Aufzeichnung und Meldung der Produktionsdaten
+<sup>2</sup> Sie müssen der Administrationsstelle bis zum 10. Tag des folgenden Monats die pro Monat je Produzentin und Produzent gelieferte Menge, getrennt nach Betrieb und Sömmerungsbetrieb, melden.[^24]
 
-1 Die Milchverwerter und Milchverwerterinnen müssen die Milchmengen, die ihnen
+<sup>3</sup> Die Produktionsdaten von Sömmerungsbetrieben müssen der Administrationsstelle nach Ablauf der Sömmerungsperiode, spätestens aber bis zum 15. Dezember, gemeldet werden.
 
-die Produzenten und Produzentinnen liefern, täglich aufzeichnen, getrennt nach
-Betrieb und Sömmerungsbetrieb.10
-6
-7
-8
-9
+###### Art. 9 Aufzeichnung und Meldung der Verwertungsdaten
 
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3993).
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3993).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3993).
-Aufgehoben durch Ziff. I der V vom 29. Okt. 2014, mit Wirkung seit 1. Jan. 2015
-(AS 2014 4049).
+<sup>1</sup>
 
-3
+Die Milchverwerter und Milchverwerterinnen haben eine tägliche Verwertungskontrolle zu führen und diese den Inspektionsorganen des BLW auf Verlangen vorzuweisen. Aus der Verwertungskontrolle muss ersichtlich sein, welche Rohstoffmengen:
 
-916.350.2
+- a. zugekauft wurden;
+- b unverarbeitet verkauft wurden;
+- c. im Betrieb verarbeitet wurden.
 
-Landwirtschaftliche Produktion
+<sup>2</sup>
 
-2 Sie müssen der Administrationsstelle bis zum 10. Tag des folgenden Monats die
+Für die im Betrieb verarbeitete Rohstoffmenge sind anzugeben:
 
-pro Monat je Produzentin und Produzent gelieferte Menge, getrennt nach Betrieb
-und Sömmerungsbetrieb, melden.11
-3 Die Produktionsdaten von Sömmerungsbetrieben müssen der Administrationsstelle
+- a. die Menge der verarbeiteten Rohstoffe;
+- b. die Art der hergestellten Produkte;
+- c. die Menge der hergestellten Produkte.
 
-nach Ablauf der Sömmerungsperiode, spätestens aber bis zum 15. Dezember, gemeldet werden.
-Art. 9
+<sup>3</sup> Die Milchverwerter und Milchverwerterinnen müssen der Administrationsstelle monatlich bis zum 10. Tag des folgenden Monats melden, wie sie die Rohstoffe verwertet haben. Die Meldung muss sich nach der vorgegebenen Struktur der Administrationsstelle richten.[^25]
 
-Aufzeichnung und Meldung der Verwertungsdaten
+<sup>4</sup> Die Verwertungsdaten von Sömmerungsbetrieben müssen der Administrationsstelle nach Ablauf der Sömmerungsperiode, spätestens aber bis zum 15. Dezember, gemeldet werden.
 
-1 Die Milchverwerter und Milchverwerterinnen haben eine tägliche Verwertungs-
+###### Art. 10 Aufzeichnung und Meldung der Direktvermarktung
 
-kontrolle zu führen und diese den Inspektionsorganen des BLW auf Verlangen
-vorzuweisen. Aus der Verwertungskontrolle muss ersichtlich sein, welche Rohstoffmengen:
-a.
+<sup>1</sup> Die Direktvermarkter und Direktvermarkterinnen müssen die Milchmenge, die sie für die Direktvermarktung verwenden, täglich in Kilogramm aufzeichnen und die Menge pro Monat und deren Verwertung bis zum 10. Tag des folgenden Monats der Administrationsstelle melden.
 
-zugekauft wurden;
+<sup>2</sup> Sie können die Milchmenge und deren Verwertung halbjährlich, jeweils bis zum 10. Mai und bis zum 10. November, melden, wenn während eines Monats weniger als 600 kg vermarktet werden.[^26]
 
-b
+<sup>3</sup> Sömmerungsbetriebe mit Direktvermarktung müssen die Verwertungsdaten nach Artikel 9 sowie die als Vollmilch direkt verkaufte Milch melden.[^27]
 
-unverarbeitet verkauft wurden;
+###### Art. 11[^28] Aufbewahrung der Daten
 
-c.
+Die Milchverwerter und Milchverwerterinnen, die Direktvermarkter und Direktvermarkterinnen sowie die Milchproduzenten und Milchproduzentinnen müssen die zur Inspektion nötigen Aufzeichnungen, Rapporte und Belege betreffend verkäste Milchmenge und Verkehrsmilchmenge mindestens fünf Jahre aufbewahren.
 
-im Betrieb verarbeitet wurden.
+# 4. Abschnitt: Administrationsstelle
 
-2 Für die im Betrieb verarbeitete Rohstoffmenge sind anzugeben:
+###### Art. 12 Aufgaben der Administrationsstelle[^29]
 
-a.
+<sup>1</sup> Das BLW bezeichnet für die Verwaltung der Zulagen und der Meldung der Milchdaten eine verwaltungsexterne Stelle (Administrationsstelle). Die Administrationsstelle muss rechtlich, organisatorisch und finanziell von den einzelnen milchwirtschaftlichen Organisationen und Unternehmen unabhängig sein.
 
-die Menge der verarbeiteten Rohstoffe;
+<sup>2</sup>
 
-b.
+Die Administrationsstelle hat namentlich folgende Aufgaben:
 
-die Art der hergestellten Produkte;
+- a. Sie bearbeitet die Gesuche um Zulagen.
+- b. Sie übermittelt dem BLW die Daten, die dieses für den Entscheid über die Gesuche und zur Auszahlung benötigt.
+- c. Sie erstellt je Gesuchsperiode zuhanden jedes Gesuchstellers und jeder Gesuchstellerin eine detaillierte Abrechnung über die auszuzahlenden Zulagen.
+- d. Sie führt über die Zulagen eine Datenbank.
+- e. Sie erhebt weitere Produktions- und Verwertungsdaten.
+- f.[^30] Sie stellt dem BLW die Produktions- und Verwertungsdaten zur Verfügung.
+- g.[^31] Sie verfügt Verwaltungsmassnahmen nach Artikel 169 Absatz 1 Buchstabe a oder h LwG, wenn Meldepflichtige nach den Artikeln 8–10 die Daten trotz Mahnung nicht melden.
 
-c.
+<sup>3</sup> Die Administrationsstelle untersteht der Aufsicht des BLW.
 
-die Menge der hergestellten Produkte.
+###### Art. 13 Leistungsvereinbarung
 
-3 Die Milchverwerter und Milchverwerterinnen müssen der Administrationsstelle
+<sup>1</sup> Das BLW legt die Aufgaben der Administrationsstelle in einer Leistungsvereinbarung fest. Umfang, Verfahren, Bedingungen und Abgeltung der verlangten Leistungen sind in dieser Vereinbarung zu regeln.
 
-monatlich bis zum 10. Tag des folgenden Monats melden, wie sie die Rohstoffe
-verwertet haben. Die Meldung muss sich nach der vorgegebenen Struktur der Administrationsstelle richten.12
-4 Die
+<sup>2</sup> Die Leistungsvereinbarung wird nach dem Bundesgesetz vom 16. Dezember 1994[^32] über das öffentliche Beschaffungswesen vergeben.
 
-Verwertungsdaten von Sömmerungsbetrieben müssen der Administrationsstelle nach Ablauf der Sömmerungsperiode, spätestens aber bis zum 15. Dezember,
-gemeldet werden.
-Art. 10
+# 5. Abschnitt: Schlussbestimmungen
 
-Aufzeichnung und Meldung der Direktvermarktung
+###### Art. 14 Vollzug
 
-1 Die Direktvermarkter und Direktvermarkterinnen müssen die Milchmenge, die sie
+<sup>1</sup> Das BLW vollzieht diese Verordnung, soweit damit nicht die Administrationsstelle betraut ist.
 
-für die Direktvermarktung verwenden, täglich in Kilogramm aufzeichnen und die
-Menge pro Monat und deren Verwertung bis zum 10. Tag des folgenden Monats der
-Administrationsstelle melden.
+<sup>2</sup> Es führt stichprobenweise Inspektionen durch, eröffnet bei Verdacht auf Widerhandlungen eine Untersuchung und verfügt Verwaltungsmassnahmen.[^33]
 
-10
-11
-12
+<sup>3</sup> …[^34]
 
-4
-
-Fassung gemäss Ziff. I der V vom 19. Jan. 2011, in Kraft seit 1. Jan. 2011
-(AS 2011 497).
-Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5883).
-Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5883).
-
-Milchpreisstützungsverordnung
-
-916.350.2
-
-2 Sie können die Milchmenge und deren Verwertung halbjährlich, bis zum 10. Juli
-
-und bis zum 10. Januar, melden, wenn während eines Monats weniger als 600 kg
-vermarktet wurden.13
-3 Sömmerungsbetriebe mit Direktvermarktung müssen die Verwertungsdaten nach
-
-Artikel 9 sowie die als Vollmilch direkt verkaufte Milch melden.14
-Art. 1115
-
-Aufbewahrung der Daten
-
-Die Milchverwerter und Milchverwerterinnen und die Direktvermarkter und Direktvermarkterinnen müssen die zur Inspektion nötigen Aufzeichnungen, Rapporte und
-Belege betreffend Zulagen mindestens fünf Jahre aufbewahren.
-
-4. Abschnitt: Administrationsstelle
-Art. 12
-
-Aufgaben der Administrationsstelle16
-
-1 Das BLW bezeichnet für die Verwaltung der Zulagen und der Meldung der Milch-
-
-daten eine verwaltungsexterne Stelle (Administrationsstelle). Die Administrationsstelle muss rechtlich, organisatorisch und finanziell von den einzelnen milchwirtschaftlichen Organisationen und Unternehmen unabhängig sein.
-2 Die Administrationsstelle hat namentlich folgende Aufgaben:
-
-a.
-
-Sie bearbeitet die Gesuche um Zulagen.
-
-b.
-
-Sie übermittelt dem BLW die Daten, die dieses für den Entscheid über die
-Gesuche und zur Auszahlung benötigt.
-
-c.
-
-Sie erstellt je Gesuchsperiode zuhanden jedes Gesuchstellers und jeder Gesuchstellerin eine detaillierte Abrechnung über die auszuzahlenden Zulagen.
-
-d.
-
-Sie führt über die Zulagen eine Datenbank.
-
-e.
-
-Sie erhebt weitere Produktions- und Verwertungsdaten.
-
-f.17
-
-Sie stellt dem BLW die Produktions- und Verwertungsdaten zur Verfügung.
-
-g.18 Sie verfügt Verwaltungsmassnahmen nach Artikel 169 Absatz 1 Buchstabe a
-oder h LwG, wenn Meldepflichtige nach den Artikeln 8–10 die Daten trotz
-Mahnung nicht melden.
-3 Die Administrationsstelle untersteht der Aufsicht des BLW.
-13
-14
-15
-16
-17
-18
-
-Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5883).
-Eingefügt durch Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2603).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3993).
-Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3993).
-Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4049).
-Eingefügt durch Ziff. I der V vom 6. Mai 2009 (AS 2009 2603). Fassung gemäss Ziff. I
-der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4049).
-
-5
-
-916.350.2
-Art. 13
-
-Landwirtschaftliche Produktion
-
-Leistungsvereinbarung
-
-1 Das BLW legt die Aufgaben der Administrationsstelle in einer Leistungsvereinba-
-
-rung fest. Umfang, Verfahren, Bedingungen und Abgeltung der verlangten Leistungen sind in dieser Vereinbarung zu regeln.
-2 Die
-
-Leistungsvereinbarung wird nach dem Bundesgesetz vom 16. Dezember
-199419 über das öffentliche Beschaffungswesen vergeben.
-
-5. Abschnitt: Schlussbestimmungen
-Art. 14
-
-Vollzug
-
-1 Das BLW vollzieht diese Verordnung, soweit damit nicht die Administrationsstelle
-
-betraut ist.
-2 Es führt stichprobenweise Inspektionen durch, eröffnet bei Verdacht auf Wider-
-
-handlungen eine Untersuchung und verfügt Verwaltungsmassnahmen.20
-3 …21
-
-Art. 15
-
-Aufhebung bisherigen Rechts
+###### Art. 15 Aufhebung bisherigen Rechts
 
 Die folgenden Verordnungen werden aufgehoben:
-1.
 
-Verordnung vom 7. Dezember 199822 über Zulagen und Beihilfen im Milchbereich,
+- 1. Verordnung vom 7. Dezember 1998[^35] über Zulagen und Beihilfen im Milchbereich,
+- 2. Verordnung des EVD vom 7. Dezember 1998[^36] über die Höhe der Beihilfen für Milchprodukte und Vorschriften für die Einfuhr von Vollmilchpulver.
 
-2.
+###### Art. 16 Inkrafttreten
 
-Verordnung des EVD vom 7. Dezember 199823 über die Höhe der Beihilfen
-für Milchprodukte und Vorschriften für die Einfuhr von Vollmilchpulver.
+<sup>1</sup> Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2009 in Kraft.
 
-Art. 16
+<sup>2</sup> Die Artikel 7, 8 und 10 treten am 1. Mai 2009 in Kraft.
 
-Inkrafttreten
+Anhang
 
-1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2009 in Kraft.
-2 Die Artikel 7, 8 und 10 treten am 1. Mai 2009 in Kraft.
+(Art. 1*c* Abs. 4 und 2 Abs. 2)
 
-19
-20
-21
-22
-23
+# Umrechnungsfaktoren für die Zulagen für Milch, <br>die mittels Zentrifugieren auf einen bestimmten Fettgehalt <br>eingestellt wird
 
-6
+| Fettgehalt <br>in Gramm Fett je Kilogramm Milch | Faktor |
+|---|---|
+| 0–5 | 1.120 |
+| >5–10 | 1.103 |
+| >10–15 | 1.086 |
+| >15–20 | 1.069 |
+| >20–25 | 1.051 |
+| >25–30 | 1.034 |
+| >30–31 | 1.031 |
+| >31–32 | 1.027 |
+| >32–33 | 1.024 |
+| >33–34 | 1.021 |
+| >34–35 | 1.017 |
+| >35–36 | 1.014 |
+| >36–37 | 1.010 |
+| >37–38 | 1.007 |
+| >38–39 | 1.003 |
+| >39 | 1.000 |
 
-SR 172.056.1
-Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2603).
-Eingefügt durch Ziff. I der V vom 25. Mai 2011 (AS 2011 2411). Aufgehoben durch Ziff.
-I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 3993).
-[AS 1999 1226, 2000 406, 2001 842, 2002 213 3050, 2003 5491, 2005 2545, 2006 893,
-2007 1469 Anhang 4 Ziff. 57]
-[AS 1999 1220, 2002 1100, 2003 5495, 2004 4979, 2007 6433]
-
-916.350.2
-
-Milchpreisstützungsverordnung
-
-Anhang24
-(Art. 1 Abs. 4 und 2 Abs. 2)
-
-Umrechnungsfaktoren für die Zulagen für Milch,
-die mittels Zentrifugieren auf einen bestimmten Fettgehalt
-eingestellt wird
-Fettgehalt
-in Gramm Fett je Kilogramm Milch
-
-Faktor
-
-0–5
->5–10
->10–15
->15–20
->20–25
->25–30
->30–31
->31–32
->32–33
->33–34
->34–35
->35–36
->36–37
->37–38
->38–39
->39
-
-1.120
-1.103
-1.086
-1.069
-1.051
-1.034
-1.031
-1.027
-1.024
-1.021
-1.017
-1.014
-1.010
-1.007
-1.003
-1.000
-
-24
-
-Bereinigt gemäss Ziff. II der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3993).
-
-7
-
-916.350.2
-
-8
-
-Landwirtschaftliche Produktion
+[^1]: SR 910.1
+[^2]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
+[^3]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
+[^4]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
+[^5]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
+[^6]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
+[^7]: SR 817.02
+[^8]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
+[^9]: SR 817.02
+[^10]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
+[^11]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3993).
+[^12]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
+[^13]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
+[^14]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
+[^15]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
+[^16]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
+[^17]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3993).
+[^18]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3993).
+[^19]: Aufgehoben durch Ziff. I der V vom 21. Sept. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 3955).
+[^20]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3993).
+[^21]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
+[^22]: Aufgehoben durch Ziff. I der V vom 29. Okt. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4049).
+[^23]: Fassung gemäss Ziff. I der V vom 19. Jan. 2011, in Kraft seit 1. Jan. 2011 (AS 2011 497).
+[^24]: Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5883).
+[^25]: Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5883).
+[^26]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
+[^27]: Eingefügt durch Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2603).
+[^28]: Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3955).
+[^29]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3993).
+[^30]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4049).
+[^31]: Eingefügt durch Ziff. I der V vom 6. Mai 2009 (AS 2009 2603). Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4049).
+[^32]: SR 172.056.1
+[^33]: Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2603).
+[^34]: Eingefügt durch Ziff. I der V vom 25. Mai 2011 (AS 2011 2411). Aufgehoben durch Ziff. I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 3993).
+[^35]: [AS 1999 1226, 2000 406, 2001 842, 2002 213 3050, 2003 5491, 2005 2545, 2006 893, 2007 1469 Anhang 4 Ziff. 57]
+[^36]: [AS 1999 1220, 2002 1100, 2003 5495, 2004 4979, 2007 6433]
