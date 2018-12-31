@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511"
 title: "Règlement général d'application de la loi sur le statut de la fonction publique"
 lang: "fr"
-version: "2018-10-01"
-source: "https://www.lexfind.ch/tolv/55311/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/55316/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10413"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ d'application de la loi sur le statut de la fonction publique
 (RSt)
 
 Etat au
-er
-1 octobre 2018
+1er janvier 2019
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -34,8 +33,10 @@ Disposition générale
 Champ
 d'application
 
-Article premier2) 1Sous réserve
-d'autres dispositions
+Article premier2) 1Sous
+réserve
+d'autres
+dispositions
 légales
 ou
 réglementaires, le présent règlement est applicable aux fonctionnaires de
@@ -72,15 +73,10 @@ des aspirant-e-s et des assistant-e-s de police.
 
 Le service des ressources humaines est informé des engagements conclus.
 
-o
-
-FO 2012 N 20
-1)
-RSN 152.510
-2)
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-3)
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+FO 2012 No 20
+1) RSN 152.510
+2) Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+3) Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
 
 1
 
@@ -124,7 +120,7 @@ sein du service.
 Partage de poste
 
 Art. 6a6) Pour autant que la bonne marche du service ne s’y oppose pas, un
-poste peut être reparti entre deux ou plusieurs personnes à temps partiel
+poste peut être réparti entre deux ou plusieurs personnes à temps partiel
 assumant complémentairement la même fonction.
 
 Offre publique
@@ -135,13 +131,13 @@ Art. 77) 1Le descriptif complet de l’offre publique d’emploi est diffusé su
 sites Intranet et Internet de l’Etat.
 2
 
-Les caractéristiques principales de l'offre publique d'emploi sont en outre
-publiées dans les principaux quotidiens du canton.
-3
-
+Les caractéristiques principales de l'offre publique d'emploi peuvent en outre
+être publiées dans le principal quotidien du canton.
 La publication peut s’étendre à des médias hors canton, notamment lors de la
 mise au concours de postes exigeant des qualifications particulières ou pour
 assurer une meilleure visibilité de l’offre publique d’emploi.
+3
+
 4
 
 Le service des ressources humaines est seul compétent pour ordonner la
@@ -158,9 +154,9 @@ dispositions légales contraires.
 Abrogé par A du 21 décembre 2005 (FO 2005 N° 100)
 Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
 Introduit par A du 19 décembre 2007 (FO 2007 N° 97)
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100), A du 28 septembre 2009 (FO 2009
-er
-N° 39) et A du 10 février 2016 (FO 2016 N° 6) avec effet au 1 mars 2016
+Teneur selon A du 28 septembre 2009 (FO 2009 N° 39), A du 10 février 2016 (FO 2016 N°
+6) avec effet au 1er mars 2016 et A du 5 novembre 2018 (FO 2018 N° 45) avec effet au 1 er
+janvier 2019
 
 152.511
 2. Contenu
@@ -178,7 +174,7 @@ b) décliner systématiquement au masculin et au féminin et en toutes lettres l
 fonction;
 c) indiquer, pour les postes à responsabilités, que les candidatures féminines
 sont vivement encouragées;
-d) Abrogée.
+d) abrogée.
 2
 
 Lorsque le poste sera vraisemblablement pourvu par voie d'appel, l'offre
@@ -319,8 +315,7 @@ complémentaire se modifient en cours d'année, les titulaires de fonctions
 
 RSN 152.130
 RS 210
-12)
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+12) Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
 11)
 
 4
@@ -367,9 +362,9 @@ dernières années.
 
 Le montant de la prime de fidélité calculée selon les modalités ci-dessus
 s’élève à 80% en 2019, à 60% en 2020, à 40% en 2021.
-5
-
 Dès 2022, le montant maximum de la prime de fidélité s’élève à 2.000 francs.
+
+5
 
 Modalités
 d'application
@@ -396,9 +391,7 @@ autres conditions du versement de la prime.
 13)
 14)
 
-er
-
-Teneur selon A du 4 juillet 2018 (FO 2018 N° 27) avec effet au 1 août 2018
+Teneur selon A du 4 juillet 2018 (FO 2018 N° 27) avec effet au 1 er août 2018
 Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
 
 5
@@ -489,8 +482,7 @@ particulières par voie de directives.
 6
 
 Teneur selon A du 21 décembre 2005 (FO 2005 N° 100) et A du 4 juillet 2018 (FO 2018
-er
-N° 27) avec effet au 1 août 2018
+N° 27) avec effet au 1er août 2018
 
 152.511
 CHAPITRE 7
@@ -525,13 +517,25 @@ exceptionnellement être accordés par le ou la chef-fe de département.
 Congés de longue
 durée
 
-Art. 31 L'autorité de nomination est compétente pour accorder des congés
+Art. 3118) 1L'autorité de nomination est compétente pour accorder des congés
 payés ou non payés de plus longue durée. Elle en fixe les modalités.
+Après cinq années d’activité ininterrompue, les titulaires de fonction publique
+ont en principe droit à un congé non payé d’une durée maximale de 12 mois.
+2
 
+Pour garantir la bonne marche du service, l’autorité de nomination peut
+différer ou refuser l’octroi d’un tel congé.
+2bis
+
+2ter
+
+Pour les congés de plus de deux mois, la demande doit être présentée au
+ou à la chef-fe de service au plus tard douze mois avant la date à laquelle le
+ou la titulaire de fonction publique souhaite bénéficier du congé.
 Congé de
 maternité
 
-Art. 3218) 1Le congé de maternité d'une durée de quatre mois, soit 122 jours,
+Art. 3219) 1Le congé de maternité d'une durée de quatre mois, soit 122 jours,
 qui inclut les jours fériés qui y sont liés, est fixé par le ou la chef-fe de service.
 Celle-ci ou celui-ci prend en considération les propositions de l'intéressée.
 2
@@ -550,43 +554,40 @@ maximum.
 
 Sous réserve de celles qui sont dues à de graves complications médicales
 reconnues de cas en cas par le/la médecin cantonal-e, les absences pour
-cause de maladie survenant dans les 24 jours précédant l'accouchement sont
-imputées au congé de maternité lorsqu'elles sont dues à la grossesse.
-Congé parental
-
-Art. 32a19) 1Le congé parental est fixé d’entente avec le ou la chef-fe de
-service qui en définit les modalités en prenant en considération les
-propositions du ou de la titulaire de fonction publique et en veillant à ce que la
-bonne marche du service soit assurée.
-²Le congé est ininterrompu et ne peut être échelonné.
 
 16)
 
 Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) et A du 30 mai 2012 (FO 2012 N°
-er
-22) avec effet au 1 juin 2012
-17)
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-18)
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-19)
-Introduit par A du 9 avril 2008 (FO 2008 N° 16)
+22) avec effet au 1er juin 2012
+17) Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+18) Teneur selon A du 12 décembre 2018 (FO 2018 N° 50) avec effet au 1er janvier 2019
+19) Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
 
 7
 
 152.511
+cause de maladie survenant dans les 24 jours précédant l'accouchement sont
+imputées au congé de maternité lorsqu'elles sont dues à la grossesse.
+Congé parental
+
+Art. 32a20) 1Le congé parental est fixé d’entente avec le ou la chef-fe de
+service qui en définit les modalités en prenant en considération les
+propositions du ou de la titulaire de fonction publique et en veillant à ce que la
+bonne marche du service soit assurée.
+²Le congé est ininterrompu et ne peut être échelonné.
 ³La demande de congé parental doit être présentée au ou à la chef-fe de
 service au plus tard trois mois avant la date à laquelle le ou la titulaire de
 fonction publique souhaite bénéficier du congé.
+
 Congé en cas
 d'hospitalisation
 prolongée du
 nouveau-né
 
-Art. 32b20) 1En cas d'hospitalisation prolongée du nouveau-né, au sens de la
+Art. 32b21) 1En cas d'hospitalisation prolongée du nouveau-né, au sens de la
 loi fédérale sur les allocations pour perte de gain en cas de service et de
 maternité (loi sur les allocations pour perte de gain, LAPG), du 25 septembre
-195221), l'autorité compétente accorde à la mère dès la fin de son congé
+195222), l'autorité compétente accorde à la mère dès la fin de son congé
 maternité un congé payé d'une durée équivalente à celle de l'hospitalisation,
 mais de 4 mois au maximum.
 2
@@ -596,7 +597,7 @@ partagé avec le père pour autant que la mère y consente et que la part de son
 propre congé soit d'au moins 8 semaines
 Congé d'adoption
 
-Art. 3322) 1Le congé d'adoption, d'une durée de quatre mois et qui inclut les
+Art. 3323) 1Le congé d'adoption, d'une durée de quatre mois et qui inclut les
 jours fériés qui y sont liés, débute dès la prise en charge effective de l'enfant.
 2
 
@@ -612,7 +613,7 @@ Autres dispositions
 Logement de
 fonction
 
-Art. 3523) 1Lorsque l'occupation d'un logement déterminé est imposée à un ou
+Art. 3524) 1Lorsque l'occupation d'un logement déterminé est imposée à un ou
 une titulaire de fonction publique, le montant à payer est fixé dans chaque cas,
 lors de la nomination ou de l'engagement, par le Département de la justice, de
 la sécurité et de la culture.
@@ -628,41 +629,34 @@ loyers dans la région ou de travaux de réfection ou de rénovation.
 
 Le logement doit être évacué au plus tard au moment où les rapports de
 service cessent définitivement.
-Assistance
-juridique et
-psychologique
-
-Art. 35a24) 1Lorsqu’un-e titulaire de fonction publique est victime d’une
-infraction ou qu'il est lui-même ou qu’elle est elle-même l'objet d'une plainte, en
-raison d’un acte grave et significatif survenu dans l’exercice de ses fonctions,
-il-elle peut se voir octroyer, sur requête et au vu des circonstances, la prise en
-charge d’une assistance psychologique et juridique.
-2
-
-Le Conseil d’État charge le service des ressources humaines d'édicter les
-directives y relatives et de statuer sur la prise en charge de l'assistance.
 
 20)
 
-er
-
-Introduit par A du 4 mai 2011 (FO 2011 N° 18) avec effet au 1 juin 2011
-RS 834.1
-22)
-Teneur selon A du 9 avril 2008 (FO 2008 N° 16)
-23)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+Introduit par A du 9 avril 2008 (FO 2008 N° 16)
+Introduit par A du 4 mai 2011 (FO 2011 N° 18) avec effet au 1 er juin 2011
+22) RS 834.1
+23) Teneur selon A du 9 avril 2008 (FO 2008 N° 16)
+24) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
-24)
-er
-Introduit par A du 20 juin 2018 (FO 2018 N° 25) avec effet au 1 octobre 2018
+(FO 2013 N° 31), avec effet au 1er août 2013.
 21)
 
 8
 
 152.511
+Assistance
+juridique et
+psychologique
+
+Art. 35a25) 1Lorsqu’un-e titulaire de fonction publique est victime d’une
+infraction ou qu'il est lui-même ou qu’elle est elle-même l'objet d'une plainte, en
+raison d’un acte grave et significatif survenu dans l’exercice de ses fonctions,
+il-elle peut se voir octroyer, sur requête et au vu des circonstances, la prise en
+charge d’une assistance psychologique et juridique.
+Le Conseil d’État charge le service des ressources humaines d'édicter les
+directives y relatives et de statuer sur la prise en charge de l'assistance.
+2
+
 Réglementation
 
 Art. 36 Les titulaires de fonctions publiques peuvent obtenir du service des
@@ -674,7 +668,7 @@ Dispositions finales
 Abrogation
 
 Art. 37 Le règlement général d'application de la loi sur le statut de la fonction
-publique, du 15 janvier 199625), est abrogé.
+publique, du 15 janvier 199626), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -687,7 +681,9 @@ Il sera publié dans la Feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 
 25)
+26)
 
+Introduit par A du 20 juin 2018 (FO 2018 N° 25) avec effet au 1 er octobre 2018
 FO 1996 N° 5
 
 9
