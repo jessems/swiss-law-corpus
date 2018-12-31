@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "310.120"
 title: "Verordnung über die Fachpersonen und Betriebe im Gesundheitswesen"
 lang: "de"
-version: "2018-09-01"
-source: "https://www.lexfind.ch/tolv/18877/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/18879/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4394"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Bewilligungsverordnung
 
 Verordnung über die Fachpersonen und Betriebe im
 Gesundheitswesen (Bewilligungsverordnung)
-Vom 6. Dezember 2011 (Stand 1. September 2018)
+Vom 6. Dezember 2011 (Stand 1. Januar 2019)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf die §§ 21 bis 49 und § 65 des Gesundheitsgesetzes
 (GesG) vom 21. September 2011 1) und Art. 34ff. des Bundesgesetzes
@@ -60,19 +60,19 @@ II.3. Bewilligungsbehörden
 Medizinische Dienste 4)
 
 Die Medizinischen Dienste erteilen die Bewilligung zur Berufsausübung für: 5)
-a) 6) Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Chiropraktorinnen und Chiropraktoren sowie Apothekerinnen und
-Apotheker;
-b) 7) die Berufe und Tätigkeiten in den Gebieten Augenoptik (Optometrie), Drogerie, Ergotherapie, Ernährungsberatung, Logopädie, medizinische Massage, Physiotherapie, Podologie,
-Psychotherapie, Geburtshilfe, Dentalhygiene, Zahnprothetik
-sowie des Rettungswesens;
+a) 6) Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Chiropraktorinnen und Chiropraktoren sowie Apothekerinnen
+und Apotheker;
+b) 7) die Berufe und Tätigkeiten in den Gebieten Augenoptik
+(Optometrie), Drogerie, Ergotherapie, Ernährungsberatung,
+Logopädie, medizinische Massage, Physiotherapie, Podologie, Psychotherapie, Geburtshilfe, Dentalhygiene, Zahnprothetik sowie des Rettungswesens;
 c)
 das Führen eines medizinischen Laboratoriums;
 d)
 nicht ärztliche alternativ- und komplementärmedizinische
 Berufe und Tätigkeiten;
 e)
-das Erbringen von medizinischen Ferndienstleistungen für die
-in den Bst. a bis d genannten Gebiete vom Kanton BaselStadt aus.
+das Erbringen von medizinischen Ferndienstleistungen für
+die in den Bst. a bis d genannten Gebiete vom Kanton BaselStadt aus.
 2
 Die Medizinischen Dienste erteilen die Betriebsbewilligung an: 8)
 a)
@@ -132,8 +132,9 @@ Kantonales Veterinäramt 10)
 Das kantonale Veterinäramt erteilt die Bewilligung zur Berufsausübung für: 11)
 a) 12) Tierärztinnen und Tierärzte;
 b) 13) …
-c) 14) das Erbringen von medizinischen Ferndienstleistungen für die
-im Bst. a genannten Gebiete vom Kanton Basel-Stadt aus.
+c) 14) das Erbringen von medizinischen Ferndienstleistungen für
+die im Bst. a genannten Gebiete vom Kanton Basel-Stadt
+aus.
 2
 Das kantonale Veterinäramt erteilt die Betriebsbewilligung an: 15)
 a)
@@ -243,10 +244,9 @@ Für Meldungen gemäss Abs. 1 gilt § 11 sinngemäss. 24)
 3
 … 25)
 4
-Für universitäre Medizinalpersonen sowie Psychotherapeutinnen und
-Psychotherapeuten, welche in ausserkantonalen Betrieben im Sinne
-von § 36 Abs. 1 GesG in der medizinischen oder fachlichen Leitung
-tätig sind, gelten die Abs. 1 und 2 sinngemäss. 26)
+Für universitäre Medizinalpersonen sowie Psychotherapeutinnen
+und Psychotherapeuten, welche in ausserkantonalen Betrieben im
+Sinne von § 36 Abs. 1 GesG in der medizinischen oder fachlichen Leitung tätig sind, gelten die Abs. 1 und 2 sinngemäss. 26)
 1
 
 Fassung vom 24. April 2018, in Kraft seit 1. Mai 2018 (KB 28.04.2018)
@@ -284,7 +284,8 @@ IV.2. Urkunden und Angaben
 
 Allgemeine Urkunden
 
-Dem Gesuch um Erteilung einer Bewilligung sind folgende Urkunden beizulegen, welche die fachliche und persönliche Eignung der Gesuchstellerin oder des Gesuchstellers oder der Mitglieder der medizinischen oder fachlichen Leitung des Betriebs nachweisen:
+Dem Gesuch um Erteilung einer Bewilligung sind folgende Urkunden beizulegen, welche die fachliche und persönliche Eignung der
+Gesuchstellerin oder des Gesuchstellers oder der Mitglieder der medizinischen oder fachlichen Leitung des Betriebs nachweisen:
 a)
 Zertifikate der absolvierten Aus- und Weiterbildungen;
 b)
@@ -311,8 +312,9 @@ der medizinischen oder fachlichen Leitung die beantragte Tätigkeit
 bereits in einem anderen Kanton oder Staat aus, so sind die Bewilligung zur Berufsausübung und eine Unbedenklichkeitsbescheinigung
 der zuständigen Aufsichtsbehörde beizubringen. 28)
 4
-Für Zertifikate nach Abs. 1 Bst. a, welche im Ausland erworben wurden, und Berufsbildungsabschlüsse nach altrechtlichen Standards ist
-die Anerkennung der zuständigen Behörde oder Organisation beizubringen.
+Für Zertifikate nach Abs. 1 Bst. a, welche im Ausland erworben
+wurden, und Berufsbildungsabschlüsse nach altrechtlichen Standards
+ist die Anerkennung der zuständigen Behörde oder Organisation beizubringen.
 5
 Ausländerinnen und Ausländer legen zudem ihre Aufenthalts-, Niederlassungs- oder Grenzgängerbewilligung vor, die zur Ausübung der
 Erwerbstätigkeit berechtigt.
@@ -352,11 +354,10 @@ Stellenplan, der die Personalsituation aufzeigt.
 Weitere Urkunden
 
 Die zuständige Behörde kann bei Bedarf Urkunden einfordern, die
-den Nachweis einer Bewilligungsvoraussetzung gemäss den §§ 32 oder
-36 Abs. 2 GesG sowie gemäss MedBG oder PsyG erbringen können,
-insbesondere: 29)
-a) 30) Nachweis über genügende Kenntnisse der deutschen Sprache;
-die Spracherfordernisse des PsyG bleiben vorbehalten;
+den Nachweis einer Bewilligungsvoraussetzung gemäss den §§ 32
+oder 36 Abs. 2 GesG sowie gemäss MedBG oder PsyG erbringen
+können, insbesondere: 29)
+a) 30) Nachweis über genügende Kenntnisse der deutschen Sprache; die Spracherfordernisse des PsyG bleiben vorbehalten;
 b)
 Arztzeugnis, das sich über den Gesundheitszustand der Gesuchstellerin oder des Gesuchstellers oder der Mitglieder der
 medizinischen oder fachlichen Leitung eines Betriebs im Hinblick auf die Berufsausübung ausspricht;
@@ -417,7 +418,8 @@ eine Fachexpertin oder einen Fachexperten beizuziehen.
 Unvollständig eingereichte Gesuche sind innert einer von der zuständigen Behörde angesetzten Nachfrist zu vervollständigen.
 4
 Die Bewilligung für Apothekerinnen und Apotheker, für Berufe und
-Tätigkeiten auf dem Gebiet der Drogerie sowie an Spitäler, Pflegeheime, Apotheken und Drogerien wird erst nach einer Kontrolle oder Inspektion des Qualitätssicherungssystems und der Räumlichkeiten,
+Tätigkeiten auf dem Gebiet der Drogerie sowie an Spitäler, Pflegeheime, Apotheken und Drogerien wird erst nach einer Kontrolle oder
+Inspektion des Qualitätssicherungssystems und der Räumlichkeiten,
 Einrichtungen und Ausrüstungen erteilt.
 5
 Das Gesundheitsdepartement kann für die Durchführung von
@@ -440,9 +442,10 @@ Registereintragungen werden von den Bewilligungsbehörden veranlasst.
 IV.4. Einfaches, rasches und kostenloses Verfahren
 § 17
 Gesuche für eine Bewilligung zur Berufsausübung oder für eine
-Betriebsbewilligung von Personen oder Organisationen, die bereits im
-Besitz einer entsprechenden Bewilligung eines anderen Kantons sind,
-werden in einem einfachen, raschen und kostenlosen Verfahren behandelt. 33)
+Betriebsbewilligung von Personen oder Organisationen, die bereits
+im Besitz einer entsprechenden Bewilligung eines anderen Kantons
+sind, werden in einem einfachen, raschen und kostenlosen Verfahren
+behandelt. 33)
 1
 
 32)
@@ -469,8 +472,7 @@ Die Bewilligung wird entzogen, wenn ein in § 34 Abs. 1 GesG oder
 IV.6. Gebühren und Kosten
 § 19
 Die Erteilung einer Bewilligung, die Erteilung einer eingeschränkten
-Bewilligung und die Entgegennahme und Bearbeitung von Meldungen
-sind gebührenpflichtig.
+Bewilligung und die Entgegennahme und Bearbeitung von Meldungen sind gebührenpflichtig.
 2
 Kosten für Inspektionen und Kontrollen tragen die betroffenen
 Fachpersonen oder Betriebe.
@@ -481,7 +483,9 @@ Die Gebühren werden in einer separaten Verordnung geregelt.
 V. Änderung der Verhältnisse und Überprüfung
 V.1. Änderung der Verhältnisse
 § 20
-Anstehende Änderungen der Verhältnisse sind unter Beilage der erforderlichen Urkunden zwei Monate im Voraus zu melden; nicht planbare Änderungen sind sofort nach Eintritt der Veränderung zu melden.
+Anstehende Änderungen der Verhältnisse sind unter Beilage der erforderlichen Urkunden zwei Monate im Voraus zu melden; nicht
+planbare Änderungen sind sofort nach Eintritt der Veränderung zu
+melden.
 2
 Veränderte Verhältnisse sind insbesondere:
 a)
@@ -489,8 +493,8 @@ Umbau der Praxis- oder Betriebsräumlichkeiten;
 b)
 Wechsel in der medizinischen oder fachlichen Leitung eines
 Betriebs;
-c) 34) Eröffnung, Übernahme oder Adresswechsel einer Praxis oder
-eines Betriebs.
+c) 34) Eröffnung, Übernahme oder Adresswechsel einer Praxis
+oder eines Betriebs.
 3
 Wesentlich ändernde Verhältnisse erfordern die Ausstellung einer
 neuen Bewilligung; als wesentlich geändert gelten Verhältnisse insbesondere wenn:
@@ -532,9 +536,9 @@ oder Funktionsträger oder die Organe der Kantonspolizei beizuziehen.
 VI. Pflichten der Fachpersonen und Betriebe
 VI.1. Anwesenheitspflicht
 § 22
-Während den Öffnungszeiten der Praxis oder des Betriebs ist die Bewilligungsinhaberin oder der Bewilligungsinhaber oder mindestens ein
-Mitglied der medizinischen oder fachlichen Leitung des Betriebs oder
-eine Stellvertretung gemäss §§ 28 f. in der Regel anwesend.
+Während den Öffnungszeiten der Praxis oder des Betriebs ist die Bewilligungsinhaberin oder der Bewilligungsinhaber oder mindestens
+ein Mitglied der medizinischen oder fachlichen Leitung des Betriebs
+oder eine Stellvertretung gemäss §§ 28 f. in der Regel anwesend.
 1
 
 VI.2. Berufsausübung
@@ -668,9 +672,8 @@ Die Stellvertretungstätigkeit in Spitälern ist von der Bewilligungsund Meldepf
 
 Eingeschränkte Stellvertretung in Apotheken
 
-Für die Stellvertretung in Apotheken kann auf die Anforderungen an
-die praktische Weiterbildung gemäss § 35 Abs. 1 verzichtet werden,
-sofern folgende Nachweise alternativ erbracht werden:
+Für die Stellvertretung in Apotheken kann auf die Anforderungen
+an die praktische Weiterbildung gemäss § 35 Abs. 1 verzichtet werden, sofern folgende Nachweise alternativ erbracht werden:
 a)
 Nachweis der Tätigkeit in einer öffentlichen Apotheke von
 mindestens sechs Monaten in einem Pensum von 100 Stellenprozenten;
@@ -802,8 +805,7 @@ d)
 Ausbildungsstätte für höhere Berufsbildung für Berufe und
 Tätigkeiten im Gebiet Medizinische Massage (eidgenössischer Fachausweis);
 e)
-höheren Fachschule für Berufe und Tätigkeiten in den Gebieten Dentalhygiene, Drogerie, Podologie, Gesundheits- und
-Krankenpflege oder des Rettungswesens (Diplom HF);
+höheren Fachschule für Berufe und Tätigkeiten in den Gebieten Dentalhygiene, Drogerie, Podologie, Gesundheitsund Krankenpflege oder des Rettungswesens (Diplom HF);
 f)
 vom Gesundheitsdepartement anerkannten Ausbildungsstätte für Berufe und Tätigkeiten im Gebiet Zahnprothetik (Diplom).
 2
@@ -849,8 +851,8 @@ c)
 Alternativ- und Komplementärmedizin.
 3
 Sofern diese Verordnung nichts anderes bestimmt, hat die fachliche
-Anleitung und Aufsicht durch eine Fachperson zu erfolgen, welche die
-Bewilligungsvoraussetzungen gemäss § 32 GesG für die entsprechende Tätigkeit erfüllt.
+Anleitung und Aufsicht durch eine Fachperson zu erfolgen, welche
+die Bewilligungsvoraussetzungen gemäss § 32 GesG für die entsprechende Tätigkeit erfüllt.
 4
 Fachpersonen, welche ein Zertifikat gemäss § 34 Abs. 2 oder 3 besitzen, können verpflichtet werden, eine praktische unselbstständige Tätigkeit im Sinne von Abs. 2 auszuüben, bevor ihnen die selbstständige
 Berufsausübung oder die Mitgliedschaft in der medizinischen oder
@@ -895,8 +897,7 @@ die Führung des jeweiligen Betriebs.
 
 IX.3. Spitäler und Pflegeheime
 § 38
-Die zweckentsprechende pharmazeutische
-Versorgung ist
+Die zweckentsprechende pharmazeutische Versorgung ist
 gewährleistet, wenn der Heilmittelbedarf des Spital- oder Pflegeheimbetriebs gedeckt ist und die massgeblichen Vorschriften der Heilmittelgesetzgebung erfüllt werden.
 2
 Die fachliche Verantwortung für die pharmazeutische Versorgung
@@ -905,8 +906,7 @@ trägt eine Apothekerin oder ein Apotheker, die oder der die Voraussetzungen zur
 Die Bewilligungsbehörde zieht zur Beurteilung der pharmazeutischen Versorgung die Kantonsapothekerin oder den Kantonsapotheker bei.
 1
 
-X. Weitere Bestimmungen zu einzelnen Berufen und
-Tätigkeiten
+X. Weitere Bestimmungen zu einzelnen Berufen und Tätigkeiten
 X.1. Universitäre Medizinalberufe gemäss Art. 2 MedBG
 § 39
 
@@ -960,7 +960,8 @@ der Berufs- oder Tätigkeitsaufnahme.
 
 X.3. Drogerie
 § 43
-Die zur Bewilligungserteilung erforderliche Inspektion der Drogerieräumlichkeiten, Einrichtungen und Ausrüstungen beachtet die Vorschriften der Heilmittelgesetzgebung.
+Die zur Bewilligungserteilung erforderliche Inspektion der Drogerieräumlichkeiten, Einrichtungen und Ausrüstungen beachtet die
+Vorschriften der Heilmittelgesetzgebung.
 1
 
 X.4. Logopädie
@@ -1138,7 +1139,7 @@ XI.1. Gebühren
 
 XI.2. Stellvertretung Drogerie
 § 55
-Während sieben Jahren nach Wirksamkeit dieses Erlasses können
+Während acht Jahren nach Wirksamkeit dieses Erlasses können
 Stellvertretungen in Drogerien während 40% der allgemein üblichen
 Wochenöffnungszeiten von Drogistinnen oder Drogisten mit eidgenössischem Fähigkeitszeugnis ausgeübt werden, wenn sie den Nachweis einer zweijährigen praktischen unselbstständigen Tätigkeit erbringen und eine von der Kantonsapothekervereinigung Schweiz anerkannte Zusatzausbildung besucht haben, welche dazu befähigt, befristet die fachtechnische Verantwortung in einer Drogerie zu übernehmen. 68)
 2
@@ -1157,8 +1158,8 @@ Aufgehoben am 24. April 2018, in Kraft seit 1. Mai 2018 (KB 28.04.2018)
 § 54 aufgehoben durch § 17 Abs. 1 lit. a der Verordnung über die Gebühren
 im Gesundheitswesen vom 22. 10. 2013 (wirksam seit 27. 10. 2013).
 68)
-Fassung vom 14. November 2017, in Kraft seit 1. Januar 2018 (KB
-18.11.2017)
+Fassung vom 27. November 2018, in Kraft seit 1. Januar 2019 (KB
+01.12.2018)
 69)
 Aufgehoben am 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
 64)
@@ -1198,8 +1199,8 @@ c)
 Verordnung über die Ausübung nicht-ärztlicher Medizinalberufe (Nicht-ärztliche Medizinalberufe-Verordnung) vom 5.
 Januar 1999;
 d)
-Verordnung über die Ausübung der nicht-ärztlichen Komplementärmedizin (Komplementärmedizin-Verordnung) vom 22.
-Juni 1999;
+Verordnung über die Ausübung der nicht-ärztlichen Komplementärmedizin (Komplementärmedizin-Verordnung) vom
+22. Juni 1999;
 e)
 Verordnung betreffend die Zahnärzte vom 27. Juni 1945;
 f)
@@ -1212,8 +1213,7 @@ Verordnung betreffend Prüfärztinnen und Prüfärzte bei der
 Durchführung von klinischen Studien mit Arzneimitteln vom
 22. Juni 1999;
 i)
-Verordnung betreffend Betrieb medizinisch-chemischer, hämatologischer und ähnlicher Laboratorien vom 15. November
-1960;
+Verordnung betreffend Betrieb medizinisch-chemischer, hämatologischer und ähnlicher Laboratorien vom 15. November 1960;
 j)
 Verordnung betreffend den Betrieb von Alters- und Pflegeheimen (Alters- und Pflegeheimverordnung) vom 11. Dezember 1990;
 k)
@@ -1258,8 +1258,8 @@ Fachgebiet (200 Stunden).
 Der Nachweis der medizinischen Grundlagenprüfung gilt als erbracht bei erfolgreichem Abschluss eines eidgenössischen oder eidgenössisch anerkannten universitären Medizinalberufes sowie bei Vorweisen eines Zertifikats im Gebiet der Physiotherapie gemäss § 34
 Abs. 1 lit. c) oder im Gebiet der Gesundheits- und Krankenpflege gemäss § 34 Abs.1 lit. e).
 3
-Auf die Nachweise gemäss Abs. 1 kann verzichtet werden, wenn eine
-Registrierung im entsprechenden Fach bei einer von den Medizinischen Diensten diesbezüglich anerkannten Institution vorliegt.
+Auf die Nachweise gemäss Abs. 1 kann verzichtet werden, wenn
+eine Registrierung im entsprechenden Fach bei einer von den Medizinischen Diensten diesbezüglich anerkannten Institution vorliegt.
 4
 Diese Übergangsbestimmung gilt nicht für die Tätigkeit im Bereich
 Osteopathie.
