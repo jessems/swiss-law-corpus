@@ -1,19 +1,19 @@
 ---
 jurisdiction: "OW"
 number: "213.812"
-title: "Regierungsratsbeschluss über die Förderungsorte und die Verteilung der Bewilligungen betreffend den Erwerb von Grundstücken durch Personen im Ausland für die Jahre 2017/2018"
+title: "Regierungsratsbeschluss über die Förderungsorte und die Verteilung der Bewilligungen betreffend den Erwerb von Grundstücken durch Personen im Ausland für die Jahre 2019/2020"
 lang: "de"
-version: "2017-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/213.812/versions/1145/show_as_json"
+version: "2019-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/213.812/versions/1321/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13392"
 format: "lexwork"
 ---
 
 213.812
 
-Regierungsratsbeschluss<br>über die Förderungsorte und die Verteilung der Bewilligungen betreffend den Erwerb von Grundstücken durch Personen im Ausland für die Jahre 2017/2018
+Regierungsratsbeschluss<br>über die Förderungsorte und die Verteilung der Bewilligungen betreffend den Erwerb von Grundstücken durch Personen im Ausland für die Jahre 2019/2020
 
-vom 08.11.2016 (Stand 01.01.2017)
+vom 11.12.2018 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -39,23 +39,23 @@ beschliesst:
 
 ###### Art. 3 Gültigkeitsdauer
 
-<sup>1</sup> Dieser Beschluss gilt ab 1. Januar 2017 bis 31. Dezember 2018.
+<sup>1</sup> Dieser Beschluss gilt ab 1. Januar 2019 bis 31. Dezember 2020.
 
 <sup>2</sup> Er ist dem Bundesamt für Justiz zur Kenntnis zu bringen[^4].
 
-OGS 2016, 66
+OGS 2018, 43
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 08.11.2016 | 01.01.2017 | Erlass | Erstfassung | OGS 2016, 66 |
+| 11.12.2018 | 01.01.2019 | Erlass | Erstfassung | OGS 2018, 43 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 08.11.2016 | 01.01.2017 | Erstfassung | OGS 2016, 66 |
+| Erlass | 11.12.2018 | 01.01.2019 | Erstfassung | OGS 2018, 43 |
 
 [^1]: GDB 213.81
 [^2]: SR 211.412.41
