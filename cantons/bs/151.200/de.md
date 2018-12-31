@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "151.200"
 title: "Gesetz über Publikationen im Kantonsblatt und über die Gesetzessammlung des Kantons Basel-Stadt"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/151.200/versions/4080/show_as_json"
+version: "2019-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/151.200/versions/4656/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5248"
 format: "lexwork"
 ---
@@ -15,11 +15,7 @@ Gesetz über Publikationen im Kantonsblatt und über die Gesetzessammlung des Ka
 
 (Publikationsgesetz)
 
-Vom 19. Oktober 2016 (Stand 1. April 2017)
-
-*Vorwort*
-
-*Am 19. Oktober 2016 hat der Grosse Rat das Gesetz über Publikationen im Kantonsblatt und über die Gesetzessammlung des Kantons Basel-Stadt (Publikationsgesetz) verabschiedet. Mit Ausnahme der §§ 5, 10, 11 und 12 des Publikationsgesetzes hat der Regierungsrat die Wirksamkeit auf den 1. April 2017 festgelegt. Es sind nachfolgend die wirksamen Bestimmungen publiziert.*
+Vom 19. Oktober 2016 (Stand 1. Januar 2019)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -47,7 +43,11 @@ beschliesst:
 
 <sup>2</sup> Bei rechtsetzenden Erlassen der Gemeinden findet lediglich eine Prüfung in redaktioneller und gesetzestechnischer Hinsicht statt.
 
-###### § 5 …
+###### § 5 \* Form und Massgeblichkeit
+
+<sup>1</sup> Das Kantonsblatt und die Gesetzessammlung werden in elektronischer Form veröffentlicht.
+
+<sup>2</sup> Massgeblich ist die im Kantonsblatt in elektronischer Form publizierte Fassung.
 
 ###### § 6 Inkrafttreten
 
@@ -75,11 +75,23 @@ beschliesst:
 
 <sup>1</sup> Das Kantonsblatt, die Gesetzessammlungen des Kantons und des Bundes sowie die im ausserordentlichen Verfahren veröffentlichten Erlasse des Bundes (Art. 7 Abs. 3[^2] des Bundesgesetzes über die Sammlungen des Bundesrechts und das Bundesblatt vom 18. Juni 2004[^3]) können beim zuständigen Departement eingesehen werden.
 
-###### § 10 …
+###### § 10 \* Sicherheitsanforderungen
 
-###### § 11 …
+<sup>1</sup> Der Regierungsrat stellt durch geeignete Massnahmen sicher, dass die Authentizität, Integrität und Archivierung der elektronisch publizierten Inhalte gewährleistet ist.
 
-###### § 12 …
+###### § 11 \* Datenschutz
+
+<sup>1</sup> Publikationen, die Personendaten enthalten, dürfen im Internet nicht länger zugänglich sein und nicht mehr Informationen enthalten, als es ihr Zweck erfordert.
+
+<sup>2</sup> Der Regierungsrat legt die weiteren notwendigen Massnahmen fest, um bei der Veröffentlichung in elektronischer Form den Schutz von Personendaten sicherzustellen.
+
+###### § 12 \* Kosten und Gebühren
+
+<sup>1</sup> Die Kosten für die Publikationen im Kantonsblatt werden dem Auftraggeber auferlegt. Spezialgesetzliche Regelungen bleiben vorbehalten.
+
+<sup>2</sup> Die Einsicht in das Kantonsblatt und die Gesetzessammlung in elektronischer Form ist unentgeltlich.
+
+<sup>3</sup> Für Publikationen in gedruckter Form setzt der Regierungsrat angemessene Gebühren nach Aufwand fest.
 
 ###### § 13 Ausführungsbestimmungen
 
@@ -89,20 +101,28 @@ beschliesst:
 
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit.
 
-KB 22.10.2016
+KB 15.12.2018
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 19.10.2016 | 01.04.2017 | Erlass | Erstfassung | KB 22.10.2016 |
+| 19.10.2016 | 01.01.2019 | Erlass | Erstfassung | KB 15.12.2018 |
+| 19.10.2016 | 01.01.2019 | § 5 | eingefügt | KB 22.10.2016, KB 15.12.2018 |
+| 19.10.2016 | 01.01.2019 | § 10 | eingefügt | KB 22.10.2016, KB 15.12.2018 |
+| 19.10.2016 | 01.01.2019 | § 11 | eingefügt | KB 22.10.2016, KB 15.12.2018 |
+| 19.10.2016 | 01.01.2019 | § 12 | eingefügt | KB 22.10.2016, KB 15.12.2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 19.10.2016 | 01.04.2017 | Erstfassung | KB 22.10.2016 |
+| Erlass | 19.10.2016 | 01.01.2019 | Erstfassung | KB 15.12.2018 |
+| § 5 | 19.10.2016 | 01.01.2019 | eingefügt | KB 22.10.2016, KB 15.12.2018 |
+| § 10 | 19.10.2016 | 01.01.2019 | eingefügt | KB 22.10.2016, KB 15.12.2018 |
+| § 11 | 19.10.2016 | 01.01.2019 | eingefügt | KB 22.10.2016, KB 15.12.2018 |
+| § 12 | 19.10.2016 | 01.01.2019 | eingefügt | KB 22.10.2016, KB 15.12.2018 |
 
-[^1]: SG 111.100
+[^1]: SG 111.100.
 [^2]: Infolge Änderung des Bundesgesetzes jetzt Art. 18.
 [^3]: SR 170.512.
