@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.511"
 title: "Direktionsverordnung über den Finanzhaushalt der Gemeinden"
 lang: "de"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/122579/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/122584/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22101"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Direktionsverordnung
 über den Finanzhaushalt der Gemeinden (FHDV)
-vom 23.02.2005 (Stand 01.05.2016)
+vom 23.02.2005 (Stand 01.01.2019)
 
 Die Justiz-, Gemeinde- und Kirchendirektion des Kantons Bern,
 gestützt auf Artikel 161 des Gemeindegesetzes vom 16. März 1998 (GG) 1) und
@@ -416,21 +416,55 @@ Art. 24
 Tabelle «Ergebnisse der Finanzplanung»
 1
 Die Tabelle «Ergebnisse der Finanzplanung» stellt die Entwicklung für das
-Basisjahr und die Prognoseperiode dar von mindestens
-a
+Basisjahr und die Prognoseperiode von mindestens folgenden Werten dar: *
+a*
 b*
 c*
-d
+d*
 
-Aufwand und Ertrag, Ausgaben und Einnahmen,
 Bilanzüberschuss oder Bilanzfehlbetrag,
-Ergebnis der Erfolgsrechnung
-Finanzkennzahlen (nur für Einwohner- und gemischte Gemeinden).
+Reserven,
+Bilanzüberschuss oder Bilanzfehlbetrag
+Abschreibungen,
+Jahresergebnis (Allgemeiner Haushalt),
+
+einschliesslich
+
+zusätzliche
 
 170.511
 
 8
 
+e*
+
+Einlage in finanzpolitische Reserve oder Entnahme aus finanzpolitischer
+Reserve,
+f * Jahresergebnis vor Einlage in finanzpolitische Reserve oder Entnahme
+aus finanzpolitischer Reserve,
+g * Steuerertrag Natürliche Personen,
+h * Steuerertrag Juristische Personen,
+i * Bruttoschulden,
+k * Nettoinvestitionen (Allgemeiner Haushalt).
+2
+Sie enthält zudem folgende Kennzahlen: *
+a
+b
+c
+d
+e
+f
+g
+
+Selbstfinanzierungsgrad (Allgemeiner Haushalt),
+Bilanzüberschussquotient (Allgemeiner Haushalt),
+Selbstfinanzierungsanteil (Gesamthaushalt),
+Kapitaldienstanteil (Gesamthaushalt),
+Nettoschuld pro Einwohner (Gesamthaushalt),
+Massgebliches Eigenkapital pro Einwohner (Gesamthaushalt),
+Steueranlage.
+3
+Gesamtkirchgemeinden und Kirchgemeinden erfassen die Werte gemäss Absatz 1 und die Kennzahlen gemäss Absatz 2 Buchstaben a, b und g. *
 Art. 25
 Investitionsprogramm
 1
@@ -453,7 +487,13 @@ diese Vorgaben erfüllt sind,
 die Bilanz keinen Bilanzfehlbetrag aufweist und
 der Gemeinderat während der nächsten fünf Jahre keine Investitionen
 ausserhalb seiner Ausgabenkompetenz plant.
+
+9
+
+170.511
+
 2
+
 Plant eine Kleinstkörperschaft in den nächsten fünf Jahren Investitionen, welche die Finanzkompetenz des Gemeinderates überschreiten, oder weist sie
 einen Bilanzfehlbetrag auf, muss sie einen einfachen Finanzplan in Tabellenform erstellen. Dieser muss vom zuständigen Organ beschlossen werden und
 besteht wenigstens aus Vorbericht, Prognose der Erfolgsrechnung und Folgekostentabelle der Investitionen. *
@@ -464,21 +504,18 @@ Der Finanzplan mit Sanierungsmassnahmen enthält zusätzlich zu den Finanzplanun
 «Sanierungsmassnahmen».
 2
 
+Die Beilage «Sanierungsmassnahmen» enthält
+
 a
 b
 c
 d
 
-Die Beilage «Sanierungsmassnahmen» enthält
 die vom Gemeinderat ergriffenen und die geplanten Sanierungsmassnahmen,
 eindeutige Bezeichnungen und kurze Umschreibungen dieser Massnahmen,
 die zur Bewilligung dieser Massnahmen zuständigen Organe,
 die finanziellen Auswirkungen jeder Massnahme, pro Jahr über die ganze
 Prognoseperiode dargestellt.
-
-9
-
-170.511
 
 4 Budget *
 Art. 29 *
@@ -500,6 +537,11 @@ bei Einwohner- und gemischten Gemeinden zusätzlich die Übersicht über
 das Budget.
 2
 Diese Vorgaben gelten nicht für Gemeinden, die ganz oder teilweise nach einem wirkungsorientierten Steuerungsmodell geführt werden; diese beschliessen ihr Budget oder Teile davon als Produktbudget.
+
+170.511
+
+10
+
 3
 
 Das Budget ist jeweils vergleichend mit den Daten des Budgets des laufenden Jahres und der Jahresrechnung des Vorjahres darzustellen.
@@ -518,18 +560,6 @@ c*
 d*
 e*
 f*
-
-Inhaltsverzeichnis,
-Berichterstattung einschliesslich Nachkredite und gebührenfinanzierte
-Spezialfinanzierungen,
-Eckdaten bestehend aus Übersicht, Selbstfinanzierung und gestuftem Erfolgsausweis nach Gesamtem Haushalt, Allgemeinem Haushalt und je gebührenfinanzierte Spezialfinanzierung nach übergeordnetem Recht,
-Zusammenzug der Bilanz,
-Zusammenzug der Erfolgsrechnung und der Investitionsrechnung nach
-Funktionen,
-Zusammenzug der Erfolgsrechnung und der Investitionsrechnung nach
-Sachgruppen,
-
-170.511
 g*
 h*
 i*
@@ -538,11 +568,18 @@ l*
 m
 n*
 
-10
-
+Inhaltsverzeichnis,
+Berichterstattung einschliesslich Nachkredite und gebührenfinanzierte
+Spezialfinanzierungen,
+Eckdaten bestehend aus Übersicht, Selbstfinanzierung und gestuftem Erfolgsausweis nach Gesamthaushalt, Allgemeinem Haushalt und je gebührenfinanzierte Spezialfinanzierung nach übergeordnetem Recht,
+Zusammenzug der Bilanz,
+Zusammenzug der Erfolgsrechnung und der Investitionsrechnung nach
+Funktionen,
+Zusammenzug der Erfolgsrechnung und der Investitionsrechnung nach
+Sachgruppen,
 Geldflussrechnung,
-Finanzkennzahlen nach Gesamtem Haushalt, Allgemeinem Haushalt und
-je gebührenfinanzierte Spezialfinanzierung nach übergeordnetem Recht,
+Finanzkennzahlen nach Gesamthaushalt, Allgemeinem Haushalt und je
+gebührenfinanzierte Spezialfinanzierung nach übergeordnetem Recht,
 Antrag der Exekutive,
 Bestätigungsbericht des Rechnungsprüfungsorgans,
 Genehmigung der Jahresrechnung,
@@ -564,6 +601,10 @@ Finanzkennzahlen,
 …
 Zusammenzüge von Erfolgsrechnung (sofern nur eine Funktion geführt
 wird), Investitionsrechnung und Bilanz.
+
+11
+
+170.511
 
 Art. 32
 Aufbewahrung
@@ -589,11 +630,6 @@ der Investitionstätigkeit und
 der Finanzierungstätigkeit.
 2
 Sie weist zusätzlich die Veränderung der flüssigen Mittel am Ende des Rechnungsjahres aus.
-
-11
-
-170.511
-
 3
 
 Kleinstkörperschaften nach Artikel 64a Absatz 2 GV und Gesamtkirchgemeinden und Kirchgemeinden, welche die in Artikel 64a Absatz 2 GV festgelegten
@@ -608,12 +644,16 @@ Art. 32c * 2. Regelwerk
 1
 Das Regelwerk für die Rechnungslegung ist das Harmonisierte Rechnungslegungsmodell 2 (HRM2).
 2
+3
 
 Abweichungen von HRM2 sind im Anhang zur Jahresrechnung auszuweisen.
 
-3
-
 Das Amt für Gemeinden und Raumordnung (AGR) erstellt eine Liste der Abweichungen der bernischen Gesetzgebung von HRM2 sowie eine Musterformulierung für die Aufnahme in die Jahresrechnung.
+
+170.511
+
+12
+
 Art. 32d * 3. Grundsätze der Bilanzierung und Bewertung
 1
 Für folgende Bereiche sind die angewendeten Grundsätze der Bilanzierung
@@ -632,30 +672,23 @@ Der Eigenkapitalnachweis zeigt Anfangsbestand, Veränderung und Schlussbestand d
 Er enthält mindestens
 
 a
-b*
-c
-d
-e
-f
-g
-h
 
 die Verpflichtungen oder Vorschüsse der Spezialfinanzierungen und das
 Jahr der erstmaligen Bilanzierung,
-…
+b* …
+c
 die Aufwertungsreserve nach Artikel 85a GV,
+d
 die Neubewertungsreserve Finanzvermögen,
+e
 die kumulierten Ergebnisse der Vorjahre (Bilanzüberschüsse und Bilanzfehlbeträge),
+f
 das Jahresergebnis,
+g
 das Total des Eigenkapitals und
+h
 den Kommentar zu den wesentlichen Veränderungen.
-
-170.511
-
-12
-
 3
-
 Gemeinden, die ihre Verwaltung ganz oder teilweise nach wirkungsorientierten Steuerungsmodellen führen und über ein Reglement für die Kreditübertragung auf das neue Finanzhaushaltsjahr nach Artikel 118 Absatz 4 GV verfügen,
 haben zusätzlich die Rücklagen aus den Globalbudgets auszuweisen.
 Art. 32f * 5. Rückstellungsspiegel
@@ -679,6 +712,10 @@ den Stand der Rückstellungen am Ende des laufenden Jahres in Franken,
 den Kommentar zur Veränderung der Rückstellung und
 die Begründung des Weiterbestandes der Rückstellung.
 
+13
+
+170.511
+
 Art. 32g * 6. Beteiligungsspiegel
 1
 Im Beteiligungsspiegel sind aufzuführen
@@ -697,53 +734,52 @@ vertragliche Beziehungen, die zur Erfüllung von Gemeindeaufgaben eingegangen wo
 Die Gemeinden haben eingegangene Verpflichtungen nach Absatz 1 Buchstaben b bis e nur dann in den Beteiligungsspiegel aufzunehmen, wenn sie wesentlich sind.
 3
 
+Der Beteiligungsspiegel enthält pro Organisation
+
 a
 b
 c
 d
 e
+f
+g
+h
+i*
 
-Der Beteiligungsspiegel enthält pro Organisation
 Name, Sitz und Rechtsform,
 Tätigkeiten und zu erfüllende öffentliche Aufgaben,
 ausgewiesenes Eigenkapital und Anteil der Gemeinde,
 Anschaffungswert und Buchwert der Beteiligung,
 Stimmenanteil der Gemeinde,
-
-13
-
-170.511
-
-f
-g
-
 wesentliche weitere Beteiligte,
 wesentliche eigene Beteiligungen der Organisation und Aussagen zur
 konsolidierten Jahresrechnung,
 Zahlungsströme im Berichtsjahr zwischen Gemeinde und Organisation
 und
-Aussagen zu den spezifischen Risiken, einschliesslich Eventual- und Gewährleistungsverpflichtungen der Organisation.
-
-h
-i
+Aussagen zu den spezifischen Risiken einschliesslich Eventual- und Gewährleistungsverpflichtungen der Organisation.
 
 Art. 32h * 7. Gewährleistungsspiegel
 1
 Der Gewährleistungsspiegel umfasst insbesondere
 a
+b
 
 Eventualverpflichtungen, bei denen die Gemeinde zugunsten Dritter eine
 Verpflichtung eingeht, insbesondere Bürgschaften, Garantieverpflichtungen und Defizitgarantien, sowie
-b
 sonstige Sachverhalte mit Eventualcharakter, falls diese nicht als Rückstellungen verbucht sind.
+
+170.511
 2
-Der Gewährleistungsspiegel enthält pro Verbindlichkeit
+
 a
 b
 c
 d
 e
 
+14
+
+Der Gewährleistungsspiegel enthält pro Verbindlichkeit
 die Namen der Empfängerinnen und Empfänger, der Vertragspartnerin
 oder des Vertragspartners,
 die Bezeichnung der Rechtsbeziehung,
@@ -760,24 +796,18 @@ die Anschaffungskosten, die Abschreibungen und Wertberichtigungen sowie ergänze
 
 Die Angaben gemäss Absatz 1 sind nach folgenden Anlagekategorien auszuweisen:
 a
-b
-c
-d
-e*
-f
-
 Sachanlagen
+b
 immaterielle Anlagen
+c
 Anlagen im Bau
+d
 Investitionsbeiträge
-…
+e* …
+f
 Finanzvermögen.
-
-170.511
 3
-
 Die Veränderungen sind wie folgt auszuweisen:
-
 a
 b
 c
@@ -790,8 +820,6 @@ Wertberichtigungen des Finanzvermögens,
 ordentliche Abschreibungen und
 Wertberichtigungen.
 
-14
-
 Art. 32k * 9. zusätzliche Angaben
 1
 Als zusätzliche Angaben für die Beurteilung der Vermögens- und Ertragslage,
@@ -803,6 +831,10 @@ c
 die Verpflichtungskreditkontrolle,
 die Nachkredittabelle und
 weitere massgebende Angaben.
+
+15
+
+170.511
 
 6 Konsolidierung *
 Art. 33 *
@@ -847,10 +879,6 @@ die Investitionen,
 die Geldflussrechnung und
 der Anhang.
 
-15
-
-170.511
-
 Art. 36 *
 Finanzkennzahlen
 1
@@ -873,6 +901,10 @@ Art. 38 *
 Art. 39 *
 
 …
+
+170.511
+
+16
 
 Art. 40 *
 Beschlüsse
@@ -904,11 +936,6 @@ Die Formulare für die obligatorischen und für die weiteren Prüfungshandlungen
 Für Kleinstkörperschaften (Art. 64a Abs. 2 GV) ohne Bilanzfehlbetrag und
 ohne Investitionstätigkeit sind nur die speziell markierten obligatorischen und
 weiteren Prüfungshandlungen verbindlich vorgeschrieben.
-
-170.511
-
-16
-
 4
 
 Mit Ausnahme von Kleinstkörperschaften sind die weiteren Prüfungshandlungen in allen gemeinderechtlichen Körperschaften so zu planen, dass alle wesentlichen Gebiete mindestens alle vier Jahre geprüft werden.
@@ -920,6 +947,11 @@ amtliche Berichtsformular zu verwenden.
 2
 
 Eine Kopie des Berichtsformulars ist unmittelbar nach Vornahme der unangemeldeten Zwischenrevision dem Gemeinderat zuzustellen.
+
+17
+
+170.511
+
 Art. 45
 Prüfungsplanung
 1
@@ -954,26 +986,27 @@ beschlossen wird. *
 
 Eine Kopie des Bestätigungsberichts mit Einschränkungen oder Rückweisungsantrag ist vom Rechnungsprüfungsorgan unmittelbar nach Abschluss der
 Prüfung dem AGR und dem Regierungsstatthalteramt einzureichen. *
-
-17
-
-170.511
-
 Art. 46a * Bescheinigung der Gemeinde zur Jahresrechnung *
 1
 Die «Bescheinigung der Gemeinde zur Jahresrechnung» von Einwohnergemeinden und gemischten Gemeinden enthält folgende Punkte: *
 a
 b
 c
+d
+e
 
 Vollständigkeitserklärung des Gemeinderates,
 Bestätigung des Vorhandenseins eines Internen Kontrollsystems (IKS),
 Bestätigung von Befähigung und Unabhängigkeit des Rechnungsprüfungsorgans,
-d
 Bestätigung über die Durchführung von Plausibilitätskontrollen,
-e
 Bestätigung über die Durchführung der Zwischenrevision,
+
+170.511
+
+18
+
 f
+
 Bestätigung über die Durchführung der Revision und Erstellung des Bestätigungsberichts,
 g * Angabe zusätzlicher Abschreibungen einschliesslich Höhe ordentlicher
 Abschreibungen und Nettoinvestitionen für die Berechnung,
@@ -1011,10 +1044,6 @@ Das AGR prüft das Gesuch innert 60 Tagen seit vollständiger Gesuchseinreichung
 
 Die Bewilligung kann befristet werden.
 
-170.511
-
-18
-
 4
 
 Sie kann widerrufen werden, wenn die Voraussetzungen für die ordnungsgemässe Durchführung des wirkungsorientierten Steuerungsmodells nicht mehr
@@ -1025,20 +1054,27 @@ Inhalt des Gesuchs
 Die Gemeinden beschreiben in ihrem Gesuch
 a
 b
-c
-d
-e
-f
-g
 
 das Projekt, dessen Umfang, Organisation und zeitlicher Ablauf,
 die Produkte, die sie mit dem wirkungsorientierten Steuerungsmodell anbieten wollen,
+
+19
+
+170.511
+
+c
+
 die Indikatoren und Standards, mit welchen die Qualität und die Quantität
 der Wirkungen und Leistungen gemessen werden,
 das Konzept, wie die Aufwendungen bzw. Kosten und die Erträge bzw. Erlöse der einzelnen Produkte erfasst werden,
 das Controlling-Konzept,
 das Verfahren zur Prüfung der Ergebnisse,
 die Informationsgrundsätze.
+
+d
+e
+f
+g
 
 Art. 49
 Produkte
@@ -1074,11 +1110,6 @@ Art. 51
 Standards
 1
 Die Standards geben die zu erreichenden Werte vor.
-
-19
-
-170.511
-
 Art. 52
 Kosten und Erlöse
 1
@@ -1093,6 +1124,10 @@ Die Gemeinden zeigen in ihrem Konzept auf,
 wie die Aufwendungen und Erträge in der Finanzbuchhaltung ermittelt
 oder
 wie die Kosten und Erlöse mittels einer Kostenrechnung erfasst werden.
+
+170.511
+
+20
 
 Art. 53
 Controlling-Konzept
@@ -1136,16 +1171,17 @@ Art. 57
 1
 Diese Verordnung tritt am 1. Mai 2005 in Kraft.
 
-170.511
-
-20
-
 T1 Übergangsbestimmungen der Änderung vom 18.10.2012 *
 Art. T1-1 * Darstellung der Abschreibungsfristen von bestehendem Verwaltungsvermögen nach den Übergangsbestimmungen T2-4 Absatz
 1 Ziffer 2 und T2-4 Absatz 1 Ziffer 4 GV
 1
 Die angewendeten Abschreibungsfristen des bestehenden Verwaltungsvermögens gemäss den Übergangsbestimmungen T2-4 Absatz 1 Ziffer 2 und T2-4
 Absatz 1 Ziffer 4 GV sind im Anhang zur Jahresrechnung darzustellen.
+
+21
+
+170.511
+
 Art. T1-2 * Einführungszeitpunkt
 1
 Der Einführungszeitpunkt von HRM2 für die öffentlich-rechtlichen Körperschaften richtet sich nach den Übergangsbestimmungen zur Änderung vom 17.
@@ -1156,9 +1192,9 @@ Bern, 23. Februar 2005
 Der Justiz-, Gemeinde- und Kirchendirektor:
 Luginbühl
 
-21
-
 170.511
+
+22
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1381,7 +1417,7 @@ BAG-Fundstelle
 12-95
 12-95
 
-170.511
+23
 Beschluss
 18.10.2012
 18.10.2012
@@ -1429,7 +1465,7 @@ Beschluss
 18.10.2012
 18.10.2012
 
-22
+170.511
 Inkrafttreten
 01.01.2013
 01.01.2013
@@ -1618,9 +1654,9 @@ BAG-Fundstelle
 12-95
 12-95
 
-23
-
 170.511
+
+24
 
 Beschluss
 18.10.2012
@@ -1748,6 +1784,21 @@ Anhang 3
 
 Anhang 4
 
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Art. 24 Abs. 1
+Art. 24 Abs. 1, a
+Art. 24 Abs. 1, b
+Art. 24 Abs. 1, c
+
 Änderung
 eingefügt
 Inhalt geändert
@@ -1790,6 +1841,10 @@ Name und Inhalt
 geändert
 Name und Inhalt
 geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 12-95
@@ -1831,10 +1886,86 @@ BAG-Fundstelle
 16-028
 16-028
 16-028
+18-051
+18-051
+18-051
+18-051
+
+25
+Beschluss
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+
+170.511
+Inkrafttreten
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Element
+Art. 24 Abs. 1, d
+Art. 24 Abs. 1, e
+Art. 24 Abs. 1, f
+Art. 24 Abs. 1, g
+Art. 24 Abs. 1, h
+Art. 24 Abs. 1, i
+Art. 24 Abs. 1, k
+Art. 24 Abs. 2
+Art. 24 Abs. 3
+Art. 30 Abs. 1, c
+Art. 30 Abs. 1, h
+Art. 32g Abs. 3, i
+
+Änderung
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+18-051
+18-051
+18-051
+18-051
+18-051
+18-051
+18-051
+18-051
+18-051
+18-051
+18-051
+18-051
 
 170.511
 
-24
+26
 
 Änderungstabelle - nach Artikel
 Element
@@ -2057,15 +2188,28 @@ BAG-Fundstelle
 12-95
 16-028
 
-25
+27
 Element
 Art. 18 Abs. 2
 Art. 19
 Art. 20
 Art. 21 Abs. 1, c
 Art. 23 Abs. 1
+Art. 24 Abs. 1
+Art. 24 Abs. 1, a
+Art. 24 Abs. 1, b
 Art. 24 Abs. 1, b
 Art. 24 Abs. 1, c
+Art. 24 Abs. 1, c
+Art. 24 Abs. 1, d
+Art. 24 Abs. 1, e
+Art. 24 Abs. 1, f
+Art. 24 Abs. 1, g
+Art. 24 Abs. 1, h
+Art. 24 Abs. 1, i
+Art. 24 Abs. 1, k
+Art. 24 Abs. 2
+Art. 24 Abs. 3
 Art. 27 Abs. 1
 Art. 27 Abs. 1, b
 Art. 27 Abs. 2
@@ -2077,10 +2221,12 @@ Art. 30
 Art. 30
 Art. 30 Abs. 1, b
 Art. 30 Abs. 1, c
+Art. 30 Abs. 1, c
 Art. 30 Abs. 1, d
 Art. 30 Abs. 1, e
 Art. 30 Abs. 1, f
 Art. 30 Abs. 1, g
+Art. 30 Abs. 1, h
 Art. 30 Abs. 1, h
 Art. 30 Abs. 1, i
 Art. 30 Abs. 1, k
@@ -2089,21 +2235,6 @@ Art. 30 Abs. 1, n
 Art. 31 Abs. 1
 Art. 31 Abs. 1, a
 Art. 31 Abs. 1, b
-Art. 31 Abs. 1, c
-Art. 31 Abs. 1, d
-Art. 32 Abs. 1
-Art. 32a
-Art. 32b
-Art. 32c
-Art. 32d
-Art. 32e
-Art. 32e Abs. 2, b
-Art. 32f
-Art. 32g
-Art. 32h
-Art. 32i
-Art. 32i Abs. 2, e
-Art. 32k
 
 170.511
 Beschluss
@@ -2112,34 +2243,21 @@ Beschluss
 18.10.2012
 17.03.2016
 18.10.2012
+19.06.2018
+19.06.2018
 18.10.2012
+19.06.2018
 18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-17.03.2016
-18.10.2012
-18.10.2012
-17.03.2016
-17.03.2016
-17.03.2016
-17.03.2016
-17.03.2016
-17.03.2016
-17.03.2016
-17.03.2016
-17.03.2016
-17.03.2016
-17.03.2016
-17.03.2016
-18.10.2012
-17.03.2016
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
 18.10.2012
 18.10.2012
 18.10.2012
@@ -2148,7 +2266,20 @@ Beschluss
 17.03.2016
 18.10.2012
 18.10.2012
-18.10.2012
+17.03.2016
+17.03.2016
+17.03.2016
+19.06.2018
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+19.06.2018
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
 18.10.2012
 17.03.2016
 18.10.2012
@@ -2159,34 +2290,21 @@ Inkrafttreten
 01.01.2013
 01.05.2016
 01.01.2013
+01.01.2019
+01.01.2019
 01.01.2013
+01.01.2019
 01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.05.2016
-01.01.2013
-01.01.2013
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.01.2013
-01.05.2016
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2013
 01.01.2013
 01.01.2013
@@ -2195,7 +2313,20 @@ Inkrafttreten
 01.05.2016
 01.01.2013
 01.01.2013
-01.01.2013
+01.05.2016
+01.05.2016
+01.05.2016
+01.01.2019
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.01.2019
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
 01.01.2013
 01.05.2016
 01.01.2013
@@ -2208,6 +2339,19 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -2230,22 +2374,9 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
 
 BAG-Fundstelle
 12-95
@@ -2253,34 +2384,21 @@ BAG-Fundstelle
 12-95
 16-028
 12-95
+18-051
+18-051
 12-95
+18-051
 12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-16-028
-12-95
-12-95
-16-028
-16-028
-16-028
-16-028
-16-028
-16-028
-16-028
-16-028
-16-028
-16-028
-16-028
-16-028
-12-95
-16-028
-12-95
-12-95
-12-95
-12-95
+18-051
+18-051
+18-051
+18-051
+18-051
+18-051
+18-051
+18-051
+18-051
+18-051
 12-95
 12-95
 12-95
@@ -2289,16 +2407,42 @@ BAG-Fundstelle
 16-028
 12-95
 12-95
-12-95
+16-028
+16-028
+16-028
+18-051
+16-028
+16-028
+16-028
+16-028
+16-028
+18-051
+16-028
+16-028
+16-028
+16-028
 12-95
 16-028
 12-95
 
 170.511
-
-26
-
 Element
+Art. 31 Abs. 1, c
+Art. 31 Abs. 1, d
+Art. 32 Abs. 1
+Art. 32a
+Art. 32b
+Art. 32c
+Art. 32d
+Art. 32e
+Art. 32e Abs. 2, b
+Art. 32f
+Art. 32g
+Art. 32g Abs. 3, i
+Art. 32h
+Art. 32i
+Art. 32i Abs. 2, e
+Art. 32k
 Titel 6
 Art. 33
 Art. 34
@@ -2328,6 +2472,201 @@ Art. 46a Abs. 3
 Art. 46a Abs. 4
 Art. 55
 Titel T1
+
+28
+Beschluss
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+17.03.2016
+18.10.2012
+18.10.2012
+19.06.2018
+18.10.2012
+18.10.2012
+17.03.2016
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+26.08.2010
+26.08.2010
+26.08.2010
+18.10.2012
+17.03.2016
+18.10.2012
+17.03.2016
+17.03.2016
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+17.03.2016
+17.03.2016
+17.03.2016
+26.08.2010
+18.10.2012
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.05.2016
+01.01.2013
+01.01.2013
+01.01.2019
+01.01.2013
+01.01.2013
+01.05.2016
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.11.2010
+01.11.2010
+01.11.2010
+01.01.2013
+01.05.2016
+01.01.2013
+01.05.2016
+01.05.2016
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.05.2016
+01.05.2016
+01.05.2016
+01.11.2010
+01.01.2013
+
+Änderung
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+
+BAG-Fundstelle
+12-95
+12-95
+12-95
+12-95
+12-95
+12-95
+12-95
+12-95
+16-028
+12-95
+12-95
+18-051
+12-95
+12-95
+16-028
+12-95
+12-95
+12-95
+12-95
+12-95
+12-95
+12-95
+12-95
+12-95
+12-95
+12-95
+12-95
+10-69
+10-69
+10-69
+12-95
+16-028
+12-95
+16-028
+16-028
+12-95
+12-95
+12-95
+12-95
+12-95
+16-028
+16-028
+16-028
+10-69
+12-95
+
+29
+
+170.511
+
+Element
 Art. T1-1
 Art. T1-2
 Anhang 1
@@ -2341,35 +2680,6 @@ Beschluss
 18.10.2012
 18.10.2012
 18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-26.08.2010
-26.08.2010
-26.08.2010
-18.10.2012
-17.03.2016
-18.10.2012
-17.03.2016
-17.03.2016
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-17.03.2016
-17.03.2016
-17.03.2016
-26.08.2010
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
 17.03.2016
 18.10.2012
 17.03.2016
@@ -2377,35 +2687,6 @@ Beschluss
 17.03.2016
 
 Inkrafttreten
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.11.2010
-01.11.2010
-01.11.2010
-01.01.2013
-01.05.2016
-01.01.2013
-01.05.2016
-01.05.2016
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.05.2016
-01.05.2016
-01.05.2016
-01.11.2010
-01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -2425,35 +2706,6 @@ Anhang 4
 01.05.2016
 
 Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
 eingefügt
 eingefügt
 Inhalt geändert
@@ -2468,35 +2720,6 @@ Name und Inhalt
 geändert
 
 BAG-Fundstelle
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-10-69
-10-69
-10-69
-12-95
-16-028
-12-95
-16-028
-16-028
-12-95
-12-95
-12-95
-12-95
-12-95
-16-028
-16-028
-16-028
-10-69
-12-95
 12-95
 12-95
 12-95

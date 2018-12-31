@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.511"
 title: "Direktionsverordnung über den Finanzhaushalt der Gemeinden"
 lang: "fr"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/122579/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/122584/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22101"
 format: "pdf"
 ---
@@ -15,14 +15,11 @@ format: "pdf"
 
 Ordonnance de Direction
 sur la gestion financière des communes (ODGFCo)
-du 23.02.2005 (état au 01.05.2016)
+du 23.02.2005 (état au 01.01.2019)
 
-La Direction de la justice, des affaires communales et des affaires
-ecclésiastiques du canton de Berne,
-vu l’article 161 de la loi du 16 mars 1998 sur les communes (LCo) 1) et les
-articles 60, alinéa 2, 64, alinéa 5, 66, alinéa 5, 67, alinéa 2, 71, alinéa 2, 79b,
-alinéa 3, 80f, 95, alinéa 4, 114, 116, alinéa 2 et 122, alinéa 4 de l’ordonnance
-du 16 décembre 1998 sur les communes (OCo)2), *
+La Direction de la justice, des affaires communales et des affaires ecclésiastiques du canton de Berne,
+vu l’article 161 de la loi du 16 mars 1998 sur les communes (LCo) 1) et les articles 60, alinéa 2, 64, alinéa 5, 66, alinéa 5, 67, alinéa 2, 71, alinéa 2, 79b, alinéa 3, 80f, 95, alinéa 4, 114, 116, alinéa 2 et 122, alinéa 4 de l’ordonnance du
+16 décembre 1998 sur les communes (OCo)2), *
 arrête:
 
 1 Généralités
@@ -37,12 +34,9 @@ Le conseil communal veille à ce que
 
 a
 
-les tâches, les devoirs, les compétences et les suppléances soient
-précisés par écrit pour chaque poste de l'administration des finances;
+les tâches, les devoirs, les compétences et les suppléances soient précisés par écrit pour chaque poste de l'administration des finances;
 b
-le supérieur ou la supérieure ainsi que le successeur d'une personne
-assumant des responsabilités financières soient présents lors de chaque
-remise des pouvoirs;
+le supérieur ou la supérieure ainsi que le successeur d'une personne assumant des responsabilités financières soient présents lors de chaque remise des pouvoirs;
 c
 les remises des pouvoirs soient consignées dans un procès-verbal.
 3
@@ -103,8 +97,7 @@ f
 g
 
 les droits de signature,
-les compétences d'adopter les crédits d'engagement et d'utiliser les
-crédits autorisés,
+les compétences d'adopter les crédits d'engagement et d'utiliser les crédits autorisés,
 la compétence d'adopter les crédits supplémentaires,
 le droit d'ordonner les paiements,
 le droit de viser les pièces,
@@ -119,15 +112,13 @@ communal et la personne responsable de l'administration des finances. *
 2
 
 Les inventaires et les registres qui ne font pas partie intégrante des comptes
-annuels sont signés par la personne responsable de l'administration des
-finances ou du service qui dresse l'inventaire. *
+annuels sont signés par la personne responsable de l'administration des finances ou du service qui dresse l'inventaire. *
 
 2 Comptabilité
 Art. 4
 Principes de comptabilité
 1
-Les principes suivants doivent être observés en sus de ceux énoncés aux
-articles 61 à 63 OCo1):
+Les principes suivants doivent être observés en sus de ceux énoncés aux articles 61 à 63 OCo1):
 a
 b*
 c*
@@ -200,8 +191,7 @@ Le rapport entre les écritures collectives et les affaires qu'elles concernent
 doit être justifiable immédiatement.
 4
 
-Toute écriture comptable requiert une pièce justificative. Les écritures
-comptables et les pièces justificatives doivent correspondre à la réalité.
+Toute écriture comptable requiert une pièce justificative. Les écritures comptables et les pièces justificatives doivent correspondre à la réalité.
 5
 
 Les écritures comptables erronées du grand livre ne peuvent être corrigées
@@ -209,9 +199,7 @@ qu'au moyen d'une contre-passation.
 Art. 7
 3. Tenue de la comptabilité
 1
-Les opérations d'ouverture et de clôture de la comptabilité doivent
-correspondre aux résultats attestés des comptes ainsi qu'aux éléments
-effectifs. *
+Les opérations d'ouverture et de clôture de la comptabilité doivent correspondre aux résultats attestés des comptes ainsi qu'aux éléments effectifs. *
 
 170.511
 
@@ -219,11 +207,8 @@ effectifs. *
 
 2
 
-Lorsque le logiciel de comptabilité autorise l'enregistrement d'écritures
-comptables provisoires pouvant être corrigées sans journalisation, le journal
-doit être comptabilisé définitivement au moins chaque trimestre et lors de la
-révision intermédiaire. Il n'est pas admis de gérer un journal d'écritures
-comptables provisoires au-delà de trois mois. *
+Lorsque le logiciel de comptabilité autorise l'enregistrement d'écritures comptables provisoires pouvant être corrigées sans journalisation, le journal doit être
+comptabilisé définitivement au moins chaque trimestre et lors de la révision intermédiaire. Il n'est pas admis de gérer un journal d'écritures comptables provisoires au-delà de trois mois. *
 3
 
 La comptabilité doit être contrôlable en tout temps (trace de contrôle). *
@@ -232,36 +217,29 @@ Art. 8
 4. Avoirs en caisse
 1
 Toute personne responsable d'une caisse doit comparer périodiquement les
-avoirs en caisse et les avoirs comptables. Les écarts éventuels sont
-comptabilisés sur la base d'une pièce justificative.
+avoirs en caisse et les avoirs comptables. Les écarts éventuels sont comptabilisés sur la base d'une pièce justificative.
 2
 
-Les espèces et les titres au porteur de la commune ne doivent pas être
-mélangés avec des fonds privés.
+Les espèces et les titres au porteur de la commune ne doivent pas être mélangés avec des fonds privés.
 3
 
 Seuls les avoirs comptabilisés peuvent être conservés dans la caisse et le
-coffre-fort. Cette règle ne s’applique toutefois pas aux biens pupillaires
-administrés par la commune. *
+coffre-fort. Cette règle ne s’applique toutefois pas aux biens pupillaires administrés par la commune. *
 Art. 9
 Clôture du compte des investissements
 1
-Les dépenses et les recettes du compte des investissements sont
-comptabilisées de manière brute (en particulier par le biais du compte
-9990.5900 des recettes reportées au bilan et du compte 9990.6900 des
-dépenses reportées au bilan). *
+Les dépenses et les recettes du compte des investissements sont comptabilisées de manière brute (en particulier par le biais du compte 9990.5900 des recettes reportées au bilan et du compte 9990.6900 des dépenses reportées au
+bilan). *
 Art. 10 *
 Classification fonctionnelle
 1
-La classification fonctionnelle du compte de résultats et du compte des
-investissements, ainsi que la désignation des fonctions sont fixées de manière
+La classification fonctionnelle du compte de résultats et du compte des investissements, ainsi que la désignation des fonctions sont fixées de manière
 contraignante à l’annexe 2. *
 Art. 11 *
 Groupes de matières
 1
-Les groupes de matières du compte de résultats et du compte des
-investissements sont fixés de manière contraignante aux annexes 3 et 4.
-L’introduction d’autres groupes de matières est interdite.
+Les groupes de matières du compte de résultats et du compte des investissements sont fixés de manière contraignante aux annexes 3 et 4. L’introduction
+d’autres groupes de matières est interdite.
 Art. 12 *
 Bilan
 1
@@ -281,14 +259,12 @@ Art. 13
 Cadre comptable, exceptions
 1
 Les syndicats de communes constitués à la seule fin d’exploiter un foyer
-tiennent leur comptabilité selon le plan comptable harmonisé à l’échelle
-nationale de l’Association des homes et institutions sociales suisses
-(CURAVIVA Suisse). *
+tiennent leur comptabilité selon le plan comptable harmonisé à l’échelle nationale de l’Association des homes et institutions sociales suisses (CURAVIVA
+Suisse). *
 2
 
-Les dispositions relatives à la présentation des comptes annuels des
-communes et à la vérification des comptes s’appliquent par analogie aux
-foyers au sens de l’alinéa 1. *
+Les dispositions relatives à la présentation des comptes annuels des communes et à la vérification des comptes s’appliquent par analogie aux foyers au
+sens de l’alinéa 1. *
 3
 
 …*
@@ -297,9 +273,7 @@ Art. 14
 Placements financiers sûrs *
 1
 L'organe communal compétent effectue les placements financiers de manière
-sûre. Sauf disposition réglementaire contraire, la compétence en la matière
-appartient au conseil communal, sauf dans le cas des placements
-immobiliers. *
+sûre. Sauf disposition réglementaire contraire, la compétence en la matière appartient au conseil communal, sauf dans le cas des placements immobiliers. *
 2
 
 Sont réputés placements financiers sûrs au sens de l'article 113 OCo1) *
@@ -315,8 +289,7 @@ les créances garanties en 1er rang par une cédule hypothécaire,
 les prêts octroyés à des collectivités de droit communal,
 les placements immobiliers du patrimoine financier, et
 les autres placements financiers conformes à l’ordonnance fédérale du 18
-avril 1984 sur la prévoyance professionnelle vieillesse, survivants et
-invalidité (OPP)2).
+avril 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité (OPP)2).
 
 Art. 15
 Crédits d'engagement, arrêté de compte et contrôle
@@ -325,6 +298,7 @@ Un crédit d'engagement destiné à un investissement fait l'objet d'un arrêté
 compte lorsque *
 a
 b
+c
 
 1)
 2)
@@ -332,7 +306,7 @@ b
 les dépenses et les recettes y relatives ont été comptabilisées;
 l'autorité qui accorde la subvention a approuvé le décompte et le montant
 définitif de cette dernière a été promis;
-
+les contributions éventuelles des propriétaires fonciers ont été fixées définitivement et valablement.
 RSB 170.111
 RS 831.441.1
 
@@ -340,14 +314,10 @@ RS 831.441.1
 
 6
 
-c
-
-les contributions éventuelles des propriétaires fonciers ont été fixées
-définitivement et valablement.
 2
+
 Les crédits d'engagement destinés à des investissements sont inscrits dans
-un contrôle des crédits d'engagement qui fait partie intégrante des comptes
-annuels. Il mentionne au moins *
+un contrôle des crédits d'engagement qui fait partie intégrante des comptes annuels. Il mentionne au moins *
 a
 la date de la décision d'octroi du crédit,
 b
@@ -374,10 +344,8 @@ les subventions d’investissement.
 Art. 16
 Exigences relatives aux pièces justificatives
 1
-La pièce justificative atteste de l'exactitude de l'écriture comptable et
-mentionne au moins la date, le service émetteur, le ou la bénéficiaire de la
-prestation, le détail de cette dernière, le montant ainsi que les indications
-exigées par la législation concernant la taxe sur la valeur ajoutée.
+La pièce justificative atteste de l'exactitude de l'écriture comptable et mentionne au moins la date, le service émetteur, le ou la bénéficiaire de la prestation, le détail de cette dernière, le montant ainsi que les indications exigées par
+la législation concernant la taxe sur la valeur ajoutée.
 2
 
 La commune complète la pièce justificative en application de son système de
@@ -391,10 +359,8 @@ Art. 17
 Biens-fonds du patrimoine financier *
 1
 La fonction 9630 (biens-fonds du patrimoine financier) comprend, en plus des
-charges en espèces, les charges de personnel et les biens, services et
-marchandises imputés, les charges d'intérêt standard ainsi que les éventuelles
-attributions au financement spécial destiné à couvrir la dépréciation découlant
-de l'usage et l'entretien apériodique. *
+charges en espèces, les charges de personnel et les biens, services et marchandises imputés, les charges d'intérêt standard ainsi que les éventuelles attributions au financement spécial destiné à couvrir la dépréciation découlant de
+l'usage et l'entretien apériodique. *
 Art. 18
 Financements spéciaux
 1
@@ -409,8 +375,7 @@ de matières 4510/4893 (revenus) exclusivement. *
 2
 
 En l'absence de prescriptions cantonales, les communes comptabilisent les
-imputations internes des amortissements et des intérêts en rapport avec les
-financements spéciaux prévus par une loi ou un règlement selon des directives
+imputations internes des amortissements et des intérêts en rapport avec les financements spéciaux prévus par une loi ou un règlement selon des directives
 uniformes qu'elles auront édictées. *
 3
 
@@ -435,11 +400,9 @@ a
 l'évolution des finances de la commune au cours des quatre à huit années
 à venir;
 b
-les investissements prévus, leurs répercussions sur l'équilibre des
-finances, la capacité de la commune à les supporter, les coûts induits et
-les modalités de financement;
-c * l'évolution des charges et des revenus, des dépenses et des recettes
-ainsi que des éléments du bilan.
+les investissements prévus, leurs répercussions sur l'équilibre des finances, la capacité de la commune à les supporter, les coûts induits et les
+modalités de financement;
+c * l'évolution des charges et des revenus, des dépenses et des recettes ainsi que des éléments du bilan.
 2
 Il est adopté par l'organe compétent.
 Art. 22
@@ -460,10 +423,7 @@ Art. 23
 Rapport préliminaire
 1
 Le rapport préliminaire commente les prévisions et les bases sur lesquelles
-se fonde le plan financier, l’excédent du bilan ou le découvert du bilan, le
-programme des investissements, les coûts induits et les revenus des
-investissements, la capacité de la commune à supporter ces derniers, ainsi
-que l'évolution des finances. *
+se fonde le plan financier, l’excédent du bilan ou le découvert du bilan, le programme des investissements, les coûts induits et les revenus des investissements, la capacité de la commune à supporter ces derniers, ainsi que l'évolution des finances. *
 
 170.511
 
@@ -473,18 +433,42 @@ Art. 24
 Tableau des «résultats de la planification financière»
 1
 Le tableau des «résultats de la planification financière» présente l'évolution,
-durant la période de base et la période de planification, en tous les cas
-a
+durant la période de base et la période de planification, en tous les cas *
+a*
 b*
 c*
-d
 
-des charges et des revenus ainsi que des dépenses et des recettes,
 de l’excédent ou du découvert du bilan,
-du résultat du compte de résultats,
-des indicateurs financiers (seulement dans le cas des communes
-municipales et des communes mixtes).
+des réserves,
+de l’excédent ou du découvert du bilan, y compris les amortissements
+supplémentaires,
+d * du résultat annuel (compte général),
+e * des attributions à la réserve de politique financière et des prélèvements
+sur cette réserve,
+f * du résultat annuel avant les attributions à la réserve de politique financière ou les prélèvements sur cette réserve,
+g * du revenu de l'impôt des personnes physiques,
+h * du revenu de l'impôt des personnes morales,
+i * des dettes brutes,
+k * des investissements nets (compte général).
+2
+Il mentionne en outre les indicateurs financiers suivants: *
+a
+b
+c
+d
+e
+f
+g
 
+degré d'autofinancement (compte général),
+quotient de l’excédent du bilan (compte général),
+quotité d’autofinancement (compte global),
+quotité de la charge financière (compte global),
+endettement net par habitant (compte global),
+capitaux propres déterminants par habitant (compte global),
+quotité d'impôt.
+3
+Les paroisses générales et les paroisses présentent leurs valeurs selon l'alinéa 1 et les indicateurs financiers selon l'alinéa 2, lettres a, b et g. *
 Art. 25
 Programme des investissements
 1
@@ -494,8 +478,12 @@ Art. 26
 Bases de calcul
 1
 Les bases de calcul font état des données nécessaires à l'élaboration du plan
-financier, qui dépendent du type de la commune et du volume de ses
-transactions.
+financier, qui dépendent du type de la commune et du volume de ses transactions.
+
+9
+
+170.511
+
 Art. 27
 Petites collectivités
 1
@@ -508,27 +496,20 @@ c
 
 que les limites sont respectées;
 que le bilan ne comptabilise aucun découvert, et
-qu'il ne planifie aucun investissement d'un montant supérieur à sa
-compétence en matière de dépenses pour les cinq ans à venir.
+qu'il ne planifie aucun investissement d'un montant supérieur à sa compétence en matière de dépenses pour les cinq ans à venir.
 2
-Lorsqu'une petite collectivité planifie pour les cinq ans à venir des
-investissements d'un montant supérieur à la compétence du conseil communal
-en matière de dépenses ou que son bilan comptabilise un découvert, elle
-établit un plan financier simple sous forme de tableau. Ce plan doit être adopté
-par l'organe compétent et contenir au moins un rapport préliminaire, des
-prévisions sur l'évolution du compte de résultats ainsi qu'un tableau des coûts
-induits par les investissements. *
+Lorsqu'une petite collectivité planifie pour les cinq ans à venir des investissements d'un montant supérieur à la compétence du conseil communal en matière de dépenses ou que son bilan comptabilise un découvert, elle établit un
+plan financier simple sous forme de tableau. Ce plan doit être adopté par l'organe compétent et contenir au moins un rapport préliminaire, des prévisions
+sur l'évolution du compte de résultats ainsi qu'un tableau des coûts induits par
+les investissements. *
 Art. 28
 Plan financier assorti de mesures d'assainissement
 1
 Le plan financier assorti de mesures d'assainissement comporte, outre les
 éléments usuels, une annexe au rapport préliminaire sous forme de tableau
 des «mesures d'assainissement».
-
-9
 2
 
-170.511
 Le tableau intitulé «mesures d'assainissement»
 
 a
@@ -555,12 +536,16 @@ propres, les changements importants par rapport au budget précédent et
 aux derniers comptes annuels ainsi que les principaux investissements
 prévus pour l'exercice concerné, et énonçant les propositions du conseil
 communal à l'organe compétent,
+
+170.511
+
+10
+
 b
-de l'aperçu du budget du compte de résultats et du compte des
-investissements selon les fonctions,
+
+de l'aperçu du budget du compte de résultats et du compte des investissements selon les fonctions,
 c
-du budget du compte de résultats et du compte des investissements
-détaillés par comptes,
+du budget du compte de résultats et du compte des investissements détaillés par comptes,
 d
 dans le cas des communes municipales et des communes mixtes, en
 outre, de l'aperçu du budget.
@@ -584,10 +569,6 @@ Postes et ordre
 Les comptes annuels des communes municipales et des communes mixtes
 contiennent, dans l’ordre défini ci-après, les postes suivants:
 a
-
-table des matières,
-
-170.511
 b*
 c*
 
@@ -599,18 +580,11 @@ h*
 i*
 k*
 l*
-m
-n*
 
-10
-
-rapport traitant également des crédits supplémentaires et des
-financements spéciaux alimentés par des émoluments,
-données principales, à savoir une vue d’ensemble, l’indication de
-l’autofinancement ainsi qu’une présentation échelonnée des résultats du
-compte global, du compte général et de chacun des financements
-spéciaux alimentés par des émoluments qui sont imposés par le droit
-supérieur,
+table des matières,
+rapport traitant également des crédits supplémentaires et des financements spéciaux alimentés par des émoluments,
+données principales, à savoir une vue d’ensemble, l’indication de l’autofinancement ainsi qu’une présentation échelonnée des résultats du compte
+global, du compte général et de chacun des financements spéciaux alimentés par des émoluments qui sont imposés par le droit supérieur,
 aperçu du bilan,
 aperçu du compte de résultats et du compte des investissements selon
 les fonctions,
@@ -618,11 +592,18 @@ aperçu du compte de résultats et du compte des investissements selon
 les groupes de matières,
 tableau des flux de trésorerie,
 indicateurs financiers pour le compte global, le compte général et chacun
-des financements spéciaux alimentés par des émoluments qui sont
-imposés par le droit supérieur,
+des financements spéciaux alimentés par des émoluments qui sont imposés par le droit supérieur,
 proposition de l’organe exécutif,
 rapport succinct de l'organe de vérification des comptes,
 approbation des comptes annuels,
+
+11
+
+170.511
+
+m
+n*
+
 annexe,
 présentation détaillée des comptes, composés du bilan ainsi que du
 compte de résultats et du compte des investissements selon les fonctions
@@ -641,19 +622,13 @@ d*
 indicateurs financiers,
 …
 …
-aperçu du compte de résultats selon les fonctions (s’il n’y a qu’une
-fonction), du compte des investissements et du bilan.
+aperçu du compte de résultats selon les fonctions (s’il n’y a qu’une fonction), du compte des investissements et du bilan.
 
 Art. 32
 Conservation
 1
 Les comptes annuels reliés ou agrafés doivent être conservés durablement et
 de manière sûre en application de l’alinéa 3. *
-
-11
-
-170.511
-
 2
 
 Les autres documents comptables (tels que les pièces justificatives, les fiches
@@ -681,6 +656,11 @@ de l’activité de financement.
 2
 Il indique en outre les changements intervenus dans les disponibilités à la fin
 de l’exercice.
+
+170.511
+
+12
+
 3
 
 Les petites collectivités au sens de l’article 64a, alinéa 2 OCo ainsi que les
@@ -699,25 +679,17 @@ Les règles applicables à la présentation des comptes sont celles du modèle
 comptable harmonisé 2 (MCH2).
 2
 
-Les dérogations au MCH2 doivent figurer dans l’annexe aux comptes
-annuels.
+Les dérogations au MCH2 doivent figurer dans l’annexe aux comptes annuels.
 3
 
 L’Office des affaires communales et de l’organisation du territoire (OACOT)
 établit une liste des dérogations au MCH2 prévues par la législation bernoise
 ainsi qu’un modèle de formulation pour l’inscription dans les comptes annuels.
-
-170.511
-
-12
-
 Art. 32d *
 
-3. Principes essentiels de l’établissement du bilan et de son
-évaluation
+3. Principes essentiels de l’établissement du bilan et de son évaluation
 1
-L’annexe aux comptes annuels doit énoncer les principes essentiels de
-l’établissement du bilan et de son évaluation dans les cas suivants:
+L’annexe aux comptes annuels doit énoncer les principes essentiels de l’établissement du bilan et de son évaluation dans les cas suivants:
 a
 b
 
@@ -735,22 +707,29 @@ de l’exercice.
 Il comprend au moins
 
 a
+b*
+c
+d
+e
 
 les engagements envers les financements spéciaux ou les avances à de
 tels financements, ainsi que l’année de la première inscription au bilan,
-b* …
-c
+…
 la réserve de revalorisation au sens de l’article 85a OCo,
-d
 la réserve liée à la réévaluation du patrimoine financier,
-e
 les résultats cumulés des exercices précédents (excédents ou découverts
 du bilan),
+
+13
+
+170.511
+
 f
-le résultat de l’exercice,
 g
-le total des capitaux propres et
 h
+
+le résultat de l’exercice,
+le total des capitaux propres et
 un commentaire des changements essentiels.
 3
 Les communes administrées entièrement ou partiellement selon des principes
@@ -764,23 +743,18 @@ Le tableau des provisions énumère individuellement toutes les provisions
 existantes.
 2
 
-Les provisions doivent être classées en deux catégories: celle des
-«provisions à court terme» et celle des «provisions à long terme».
+Les provisions doivent être classées en deux catégories: celle des «provisions à court terme» et celle des «provisions à long terme».
 3
 
 a
-
-Le tableau des provisions indique
-la désignation du type de provision selon le groupe de comptes à quatre
-chiffres,
-
-13
 b
 c
 d
 e
 
-170.511
+Le tableau des provisions indique
+la désignation du type de provision selon le groupe de comptes à quatre
+chiffres,
 l’état de la provision en francs à la fin de l’exercice précédent,
 l’état de la provision en francs à la fin de l’exercice en cours,
 un commentaire sur l’évolution de la provision et
@@ -806,9 +780,14 @@ les rapports contractuels conclus en vue de l’accomplissement de tâches
 communales.
 2
 Les communes ne doivent inscrire les engagements contractés au sens de
-l’alinéa 1, lettres b à e dans le tableau des participations que s’ils sont
-importants.
+l’alinéa 1, lettres b à e dans le tableau des participations que s’ils sont importants.
+
+170.511
 3
+
+14
+
+Le tableau des participations indique pour chaque organisation
 
 a
 b
@@ -818,9 +797,8 @@ e
 f
 g
 h
-i
+i*
 
-Le tableau des participations indique pour chaque organisation
 le nom, le siège et la forme juridique,
 les activités et les tâches publiques à effectuer,
 les capitaux propres déclarés de l’organisation et la part de la commune,
@@ -829,8 +807,7 @@ le pourcentage de voix dont dispose la commune,
 les principaux autres détenteurs de participations,
 les participations propres de l’organisation revêtant de l’importance et les
 modalités de consolidation des comptes annuels,
-les flux financiers intervenus pendant l’année de référence entre la
-commune et l’organisation, ainsi que
+les flux financiers intervenus pendant l’année de référence entre la commune et l’organisation, ainsi que
 les risques spécifiques, y compris les engagements conditionnels et les
 obligations de garantie de l’organisation.
 
@@ -842,13 +819,7 @@ a
 les engagements conditionnels lorsque la commune s’engage au profit de
 tiers, en particulier les cautionnements, les garanties et les garanties de
 déficit;
-
-170.511
-
-14
-
 b
-
 les autres états de fait ayant un caractère conditionnel, à condition qu’ils
 ne soient pas pris en considération en tant que provisions.
 2
@@ -869,19 +840,23 @@ Art. 32i * 8. Tableau des immobilisations
 1
 Le tableau des immobilisations indique la somme des valeurs comptables des
 immobilisations au début et à la fin de l’exercice, ainsi que les raisons des
-changements intervenus. Il mentionne les coûts d’acquisition, les
-amortissements et les rectifications, ainsi que des informations
-complémentaires.
+changements intervenus. Il mentionne les coûts d’acquisition, les amortissements et les rectifications, ainsi que des informations complémentaires.
 2
 
 Les indications requises à l’alinéa 1 doivent être fournies pour chacune des
 catégories d’immobilisations suivantes:
 a
-immobilisations corporelles,
 b
-immobilisations incorporelles,
 c
+
+immobilisations corporelles,
+immobilisations incorporelles,
 immobilisations en cours de construction,
+
+15
+
+170.511
+
 d
 subventions d’investissement,
 e* …
@@ -914,17 +889,12 @@ contrôle des crédits d’engagement,
 tableau des crédits supplémentaires,
 autres indications importantes.
 
-15
-
-170.511
-
 6 Consolidation *
 Art. 33 *
 Principe
 1
-Toutes les comptabilités séparées au sens de l’article 95 OCo doivent être
-intégrées dans le budget et les comptes annuels conformément aux
-dispositions ci-après.
+Toutes les comptabilités séparées au sens de l’article 95 OCo doivent être intégrées dans le budget et les comptes annuels conformément aux dispositions
+ci-après.
 2
 
 La consolidation au sens de l’article 95, alinéa 2 OCo a lieu selon la méthode
@@ -936,8 +906,7 @@ la méthode de la mise en équivalence ou selon la méthode de la consolidation
 globale.
 4
 
-Les dispositions ci-après sont applicables à la consolidation au sens des
-alinéas 2 et 3.
+Les dispositions ci-après sont applicables à la consolidation au sens des alinéas 2 et 3.
 Art. 34 *
 Budget
 1
@@ -947,6 +916,10 @@ b
 
 le compte de résultats,
 les investissements.
+
+170.511
+
+16
 
 Art. 35 *
 Comptes annuels
@@ -971,12 +944,10 @@ Les indicateurs financiers doivent être calculés aussi bien séparément que d
 manière consolidée.
 2
 
-Dans les comptes annuels, la présentation séparée et la présentation
-consolidée sont contraignantes.
+Dans les comptes annuels, la présentation séparée et la présentation consolidée sont contraignantes.
 3
 
-Dans le budget et dans le plan financier, une seule présentation est
-obligatoire.
+Dans le budget et dans le plan financier, une seule présentation est obligatoire.
 Art. 37 *
 
 …
@@ -985,17 +956,14 @@ Art. 38 *
 
 …
 
-170.511
 Art. 39 *
 
-16
 …
 
 Art. 40 *
 Arrêtés
 1
-L’organe communal compétent arrête le budget consolidé et les comptes
-annuels consolidés.
+L’organe communal compétent arrête le budget consolidé et les comptes annuels consolidés.
 Art. 41 *
 Nature et étendue de la consolidation
 1
@@ -1005,31 +973,29 @@ Le rapport préliminaire informe sur la nature et l’étendue de la consolidati
 Art. 42
 Cours sur la vérification des comptes
 1
-Toute personne membre de l'organe de vérification des comptes d'une
-collectivité de droit communal doit avoir suivi au moins une fois le cours sur la
-vérification des comptes organisé par l'OACOT. *
+Toute personne membre de l'organe de vérification des comptes d'une collectivité de droit communal doit avoir suivi au moins une fois le cours sur la vérification des comptes organisé par l'OACOT. *
+
+17
+
+170.511
+
 Art. 43
 Vérifications obligatoires et autres vérifications
 1
 Les formulaires officiels doivent être utilisés pour les vérifications obligatoires
-et les autres vérifications des comptes de toutes les collectivités de droit
-communal.
+et les autres vérifications des comptes de toutes les collectivités de droit com munal.
 2
 
-Les vérifications obligatoires et les autres vérifications prévues par les
-formulaires peuvent être étendues, mais pas réduites.
+Les vérifications obligatoires et les autres vérifications prévues par les formulaires peuvent être étendues, mais pas réduites.
 3
 
 Dans le cas de petites collectivités (art. 64a, al. 2 OCo 1)) sans découvert du
 bilan ni dépenses d'investissement, les vérifications obligatoires et les autres
-vérifications peuvent se limiter aux éléments mis en évidence dans les
-formulaires.
+vérifications peuvent se limiter aux éléments mis en évidence dans les formulaires.
 4
 
-Les autres vérifications doivent être planifiées de telle sorte que tous les
-domaines importants fassent l'objet d'un examen au moins quadriennal dans
-toutes les collectivités de droit communal, exception faite des petites
-collectivités.
+Les autres vérifications doivent être planifiées de telle sorte que tous les domaines importants fassent l'objet d'un examen au moins quadriennal dans
+toutes les collectivités de droit communal, exception faite des petites collectivités.
 Art. 44
 Révision intermédiaire sans avis préalable
 1
@@ -1037,55 +1003,48 @@ L'utilisation du formulaire officiel de révision intermédiaire sans avis préa
 est obligatoire.
 2
 
-Le conseil communal est immédiatement informé du déroulement de la
-révision intermédiaire par le biais d'une copie du formulaire.
-1)
-
-RSB 170.111
-
-17
-
-170.511
-
+Le conseil communal est immédiatement informé du déroulement de la révision intermédiaire par le biais d'une copie du formulaire.
 Art. 45
 Planification de la vérification
 1
 Les collectivités de droit communal, à l'exception des petites collectivités (art.
-64a, al. 2 OCo2)), établissent un plan annuel et un plan pluriannuel de
-vérification qu'elles actualisent régulièrement, mais au moins une fois par
-année.
+64a, al. 2 OCo2)), établissent un plan annuel et un plan pluriannuel de vérification qu'elles actualisent régulièrement, mais au moins une fois par année.
 Art. 46
 Rapport succinct
 1
-Le rapport succinct doit correspondre au formulaire officiel. La teneur
-normalisée du rapport succinct ne peut être modifiée qu'en présence de justes
-motifs.
+Le rapport succinct doit correspondre au formulaire officiel. La teneur normalisée du rapport succinct ne peut être modifiée qu'en présence de justes motifs.
 2
 
 L'organe de vérification des comptes peut formuler des remarques oralement
 ou par écrit, en dehors du rapport succinct. Il peut s'agir de recommandations
-concernant l'organisation, la comptabilité, ou encore l'élimination de défauts
-mineurs.
+concernant l'organisation, la comptabilité, ou encore l'élimination de défauts mineurs.
 3
 
 L'organe de vérification des comptes peut formuler des réserves dans les cas
 importants.
+1)
+2)
+
+RSB 170.111
+RSB 170.111
+
+170.511
+
+18
+
 4
 
-Le rapport succinct propose le renvoi des comptes annuels lorsque les
-défauts sont graves ou qu'ils faussent fondamentalement l'impression
-d'ensemble de l'état des finances communales.
+Le rapport succinct propose le renvoi des comptes annuels lorsque les défauts sont graves ou qu'ils faussent fondamentalement l'impression d'ensemble
+de l'état des finances communales.
 5
 
 S’il a émis des réserves ou proposé le renvoi des comptes annuels, l’organe
 de vérification des comptes participe obligatoirement à l’assemblée ou à la
-séance de l’organe communal compétent dont l’ordre du jour prévoit
-l’approbation des comptes annuels. *
+séance de l’organe communal compétent dont l’ordre du jour prévoit l’approbation des comptes annuels. *
 6
 
 Immédiatement après l’examen, l’organe de vérification des comptes remet à
-l’OACOT et à la préfecture une copie de son rapport succinct contenant des
-réserves ou une proposition de renvoi. *
+l’OACOT et à la préfecture une copie de son rapport succinct contenant des réserves ou une proposition de renvoi. *
 Art. 46a * Attestation de la commune relative aux comptes annuels *
 1
 L’«attestation de la commune relative aux comptes annuels» des communes
@@ -1093,24 +1052,15 @@ municipales et des communes mixtes contient les points suivants: *
 a
 b
 c
-d
-e
-2)
 
 déclaration d’intégralité du conseil communal,
 attestation de l’existence d’un système de contrôle interne (SCI),
-attestation de la qualification et de l’indépendance de l’organe de
-vérification des comptes,
+attestation de la qualification et de l’indépendance de l’organe de vérification des comptes,
+d
 attestation de l’organisation de contrôles de plausibilité,
+e
 attestation de l’organisation d’une révision intermédiaire,
-RSB 170.111
-
-170.511
-
-18
-
 f
-
 attestation de l’organisation de la révision et de la rédaction du rapport à
 ce sujet,
 g * montant des amortissements supplémentaires, y compris le montant des
@@ -1126,14 +1076,16 @@ m * remarques et
 n * signatures du conseil communal et de l’organe de vérification des
 comptes.
 2
-L'attestation des paroisses générales et des paroisses contient en outre
-différents postes extraits des comptes annuels. *
+L'attestation des paroisses générales et des paroisses contient en outre différents postes extraits des comptes annuels. *
 3
 
 L'attestation des autres collectivités de droit communal contient les données
-prévues à l'alinéa 1; des commentaires sur la planification financière
-remplacent cependant les données mentionnées à la lettre g. *
+prévues à l'alinéa 1; des commentaires sur la planification financière remplacent cependant les données mentionnées à la lettre g. *
+
+19
 4
+
+170.511
 
 L’attestation est établie au moyen du formulaire officiel de l’OACOT. *
 
@@ -1162,30 +1114,22 @@ Contenu de la demande
 1
 Dans sa demande, la commune expose
 a
-
-le projet, sa portée, son organisation et son calendrier,
-
-19
-
-170.511
-
 b
-
-les produits qu'elle entend offrir en application de principes de nouvelle
-gestion publique,
-les indicateurs et les valeurs cibles permettant d'apprécier les effets et les
-prestations aux plans qualitatif et quantitatif,
-la conception selon laquelle les charges ou coûts et les revenus ou
-rentrées financières seront enregistrés,
-la conception du controlling,
-la procédure d'examen des résultats,
-les principes d'information.
-
 c
 d
 e
 f
 g
+
+le projet, sa portée, son organisation et son calendrier,
+les produits qu'elle entend offrir en application de principes de nouvelle
+gestion publique,
+les indicateurs et les valeurs cibles permettant d'apprécier les effets et les
+prestations aux plans qualitatif et quantitatif,
+la conception selon laquelle les charges ou coûts et les revenus ou rentrées financières seront enregistrés,
+la conception du controlling,
+la procédure d'examen des résultats,
+les principes d'information.
 
 Art. 49
 Produits
@@ -1193,17 +1137,19 @@ Produits
 Un produit doit satisfaire aux critères suivants:
 a
 
-il est livré à des clients et clientes extérieurs à l'unité qui fournit la
-prestation (tiers, autres services communaux) afin de couvrir leurs
-besoins;
+il est livré à des clients et clientes extérieurs à l'unité qui fournit la prestation (tiers, autres services communaux) afin de couvrir leurs besoins;
 b
 les prestations réunies le cas échéant en un produit sont en corrélation
 les unes avec les autres;
 c
 le prix est calculable.
 2
-Les effets à atteindre et les prestations à fournir doivent être décrits de
-manière quantifiable (définition du produit).
+Les effets à atteindre et les prestations à fournir doivent être décrits de manière quantifiable (définition du produit).
+
+170.511
+
+20
+
 Art. 50
 Indicateurs
 1
@@ -1213,8 +1159,7 @@ b
 c
 d
 
-ils quantifient des valeurs importantes s'agissant des effets et des
-prestations;
+ils quantifient des valeurs importantes s'agissant des effets et des prestations;
 ils ont une portée générale et répondent exactement aux besoins;
 leur saisie est aussi simple et économique que possible;
 ils sont disponibles en temps opportun.
@@ -1226,20 +1171,14 @@ Les valeurs cibles sont les valeurs à atteindre.
 Art. 52
 Coûts et rentrées financières
 1
-Les charges ou coûts et les revenus ou rentrées financières liés à la
-fourniture de prestations doivent être quantifiables.
+Les charges ou coûts et les revenus ou rentrées financières liés à la fourniture de prestations doivent être quantifiables.
 2
 
 a
+b
 
 La commune indique dans sa conception les modalités selon lesquelles
 les charges et les revenus sont calculés dans la comptabilité financière ou
-
-170.511
-b
-
-20
-
 les coûts et les rentrées financières sont saisis dans une comptabilité
 analytique.
 
@@ -1273,23 +1212,22 @@ Art. 55 *
 
 …
 
+21
+
+170.511
+
 9 Disposition transitoire
 Art. 56
 1
 Une base réglementaire doit être créée d'ici au 31 décembre 2010 au plus
-tard pour les financements spéciaux destinés à couvrir la dépréciation
-découlant de l'usage et l'entretien apériodique des immeubles du patrimoine
-financier (FS «maintien de la valeur des immeubles du patrimoine financier»,
-FS MVE) qui ont été institués sur la base du classeur NMC de 1992.
+tard pour les financements spéciaux destinés à couvrir la dépréciation découlant de l'usage et l'entretien apériodique des immeubles du patrimoine financier
+(FS «maintien de la valeur des immeubles du patrimoine financier», FS MVE)
+qui ont été institués sur la base du classeur NMC de 1992.
 
 10 Entrée en vigueur
 Art. 57
 1
 La présente ordonnance entre en vigueur le 1er mai 2005.
-
-21
-
-170.511
 
 T1 Dispositions transitoires de la modification du 18.10.2012 *
 Art. T1-1 * Indication des délais d'amortissement du patrimoine administratif
@@ -1359,8 +1297,7 @@ Décision
 18.10.2012
 18.10.2012
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.05.2005
 01.11.2010
 01.11.2010
@@ -1583,8 +1520,7 @@ Décision
 18.10.2012
 
 170.511
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2013
 01.01.2013
 01.01.2013
@@ -1822,8 +1758,7 @@ Référence ROB
 17.03.2016
 17.03.2016
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2013
 01.01.2013
 01.01.2013
@@ -1953,6 +1888,12 @@ Annexe 3
 
 Annexe 4
 
+19.06.2018
+
+01.01.2019
+
+Art. 24 al. 1
+
 introduit
 introduit
 introduit
@@ -1996,12 +1937,104 @@ Titre et contenu
 modifiés
 Titre et contenu
 modifiés
+modifié
 
 16-028
+18-051
 
 25
+Décision
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
 
 170.511
+Entrée en vigueur
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 24 al. 1, a
+Art. 24 al. 1, b
+Art. 24 al. 1, c
+Art. 24 al. 1, d
+Art. 24 al. 1, e
+Art. 24 al. 1, f
+Art. 24 al. 1, g
+Art. 24 al. 1, h
+Art. 24 al. 1, i
+Art. 24 al. 1, k
+Art. 24 al. 2
+Art. 24 al. 3
+Art. 30 al. 1, c
+Art. 30 al. 1, h
+Art. 32g al. 3, i
+
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+
+18-051
+18-051
+18-051
+18-051
+18-051
+18-051
+18-051
+18-051
+18-051
+18-051
+18-051
+18-051
+18-051
+18-051
+18-051
+
+170.511
+
+26
 
 Tableau des modifications par disposition
 Elément
@@ -2092,8 +2125,7 @@ Art. 18 al. 1
 18.10.2012
 18.10.2012
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.05.2005
 01.01.2013
 01.01.2013
@@ -2224,9 +2256,9 @@ modifié
 12-95
 12-95
 
-170.511
+27
 
-26
+170.511
 
 Elément
 
@@ -2238,8 +2270,21 @@ Art. 19
 Art. 20
 Art. 21 al. 1, c
 Art. 23 al. 1
+Art. 24 al. 1
+Art. 24 al. 1, a
+Art. 24 al. 1, b
 Art. 24 al. 1, b
 Art. 24 al. 1, c
+Art. 24 al. 1, c
+Art. 24 al. 1, d
+Art. 24 al. 1, e
+Art. 24 al. 1, f
+Art. 24 al. 1, g
+Art. 24 al. 1, h
+Art. 24 al. 1, i
+Art. 24 al. 1, k
+Art. 24 al. 2
+Art. 24 al. 3
 Art. 27 al. 1
 Art. 27 al. 1, b
 Art. 27 al. 2
@@ -2251,31 +2296,18 @@ Art. 30
 Art. 30
 Art. 30 al. 1, b
 Art. 30 al. 1, c
+Art. 30 al. 1, c
 Art. 30 al. 1, d
 Art. 30 al. 1, e
 Art. 30 al. 1, f
 Art. 30 al. 1, g
+Art. 30 al. 1, h
 Art. 30 al. 1, h
 Art. 30 al. 1, i
 Art. 30 al. 1, k
 Art. 30 al. 1, l
 Art. 30 al. 1, n
 Art. 31 al. 1
-Art. 31 al. 1, a
-Art. 31 al. 1, b
-Art. 31 al. 1, c
-Art. 31 al. 1, d
-Art. 32 al. 1
-Art. 32a
-Art. 32b
-Art. 32c
-Art. 32d
-Art. 32e
-Art. 32e al. 2, b
-Art. 32f
-Art. 32g
-Art. 32h
-Art. 32i
 
 17.03.2016
 18.10.2012
@@ -2283,34 +2315,21 @@ Art. 32i
 18.10.2012
 17.03.2016
 18.10.2012
+19.06.2018
+19.06.2018
 18.10.2012
+19.06.2018
 18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-17.03.2016
-18.10.2012
-18.10.2012
-17.03.2016
-17.03.2016
-17.03.2016
-17.03.2016
-17.03.2016
-17.03.2016
-17.03.2016
-17.03.2016
-17.03.2016
-17.03.2016
-17.03.2016
-17.03.2016
-18.10.2012
-17.03.2016
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
+19.06.2018
 18.10.2012
 18.10.2012
 18.10.2012
@@ -2319,45 +2338,44 @@ Art. 32i
 17.03.2016
 18.10.2012
 18.10.2012
-18.10.2012
+17.03.2016
+17.03.2016
+17.03.2016
+19.06.2018
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+19.06.2018
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
 18.10.2012
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.05.2016
 01.01.2013
 01.01.2013
 01.01.2013
 01.05.2016
 01.01.2013
+01.01.2019
+01.01.2019
 01.01.2013
+01.01.2019
 01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.05.2016
-01.01.2013
-01.01.2013
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.01.2013
-01.05.2016
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2013
 01.01.2013
 01.01.2013
@@ -2366,7 +2384,20 @@ vigueur
 01.05.2016
 01.01.2013
 01.01.2013
-01.01.2013
+01.05.2016
+01.05.2016
+01.05.2016
+01.01.2019
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.01.2019
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
 01.01.2013
 
 Modification
@@ -2381,6 +2412,19 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 modifié
 modifié
 modifié
@@ -2403,20 +2447,7 @@ modifié
 modifié
 modifié
 modifié
-abrogé
-abrogé
 modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-abrogé
-introduit
-introduit
-introduit
-introduit
 
 16-028
 12-95
@@ -2424,34 +2455,21 @@ introduit
 12-95
 16-028
 12-95
+18-051
+18-051
 12-95
+18-051
 12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-16-028
-12-95
-12-95
-16-028
-16-028
-16-028
-16-028
-16-028
-16-028
-16-028
-16-028
-16-028
-16-028
-16-028
-16-028
-12-95
-16-028
-12-95
-12-95
-12-95
-12-95
+18-051
+18-051
+18-051
+18-051
+18-051
+18-051
+18-051
+18-051
+18-051
+18-051
 12-95
 12-95
 12-95
@@ -2460,17 +2478,46 @@ introduit
 16-028
 12-95
 12-95
+16-028
+16-028
+16-028
+18-051
+16-028
+16-028
+16-028
+16-028
+16-028
+18-051
+16-028
+16-028
+16-028
+16-028
 12-95
-12-95
-
-27
 
 170.511
+
+28
 
 Elément
 
 Décision
 
+Art. 31 al. 1, a
+Art. 31 al. 1, b
+Art. 31 al. 1, c
+Art. 31 al. 1, d
+Art. 32 al. 1
+Art. 32a
+Art. 32b
+Art. 32c
+Art. 32d
+Art. 32e
+Art. 32e al. 2, b
+Art. 32f
+Art. 32g
+Art. 32g al. 3, i
+Art. 32h
+Art. 32i
 Art. 32i al. 2, e
 Art. 32k
 Titre 6
@@ -2499,6 +2546,200 @@ Art. 46a al. 1, m
 Art. 46a al. 1, n
 Art. 46a al. 2
 Art. 46a al. 3
+
+17.03.2016
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+17.03.2016
+18.10.2012
+18.10.2012
+19.06.2018
+18.10.2012
+18.10.2012
+17.03.2016
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+26.08.2010
+26.08.2010
+26.08.2010
+18.10.2012
+17.03.2016
+18.10.2012
+17.03.2016
+17.03.2016
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+18.10.2012
+17.03.2016
+17.03.2016
+
+Entrée en vigueur
+01.05.2016
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.05.2016
+01.01.2013
+01.01.2013
+01.01.2019
+01.01.2013
+01.01.2013
+01.05.2016
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.11.2010
+01.11.2010
+01.11.2010
+01.01.2013
+01.05.2016
+01.01.2013
+01.05.2016
+01.05.2016
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.05.2016
+01.05.2016
+
+Modification
+
+Référence ROB
+
+modifié
+abrogé
+abrogé
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+abrogé
+introduit
+introduit
+modifié
+introduit
+introduit
+abrogé
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+titre modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+
+16-028
+12-95
+12-95
+12-95
+12-95
+12-95
+12-95
+12-95
+12-95
+12-95
+16-028
+12-95
+12-95
+18-051
+12-95
+12-95
+16-028
+12-95
+12-95
+12-95
+12-95
+12-95
+12-95
+12-95
+12-95
+12-95
+12-95
+12-95
+12-95
+10-69
+10-69
+10-69
+12-95
+16-028
+12-95
+16-028
+16-028
+12-95
+12-95
+12-95
+12-95
+12-95
+16-028
+16-028
+
+29
+
+170.511
+
+Elément
+
+Décision
+
 Art. 46a al. 4
 Art. 55
 Titre T1
@@ -2512,34 +2753,6 @@ Annexe 3
 Annexe 3
 
 17.03.2016
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-26.08.2010
-26.08.2010
-26.08.2010
-18.10.2012
-17.03.2016
-18.10.2012
-17.03.2016
-17.03.2016
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-18.10.2012
-17.03.2016
-17.03.2016
-17.03.2016
 26.08.2010
 18.10.2012
 18.10.2012
@@ -2551,36 +2764,7 @@ Annexe 3
 18.10.2012
 17.03.2016
 
-Entrée en
-vigueur
-01.05.2016
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.11.2010
-01.11.2010
-01.11.2010
-01.01.2013
-01.05.2016
-01.01.2013
-01.05.2016
-01.05.2016
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.05.2016
-01.05.2016
+Entrée en vigueur
 01.05.2016
 01.11.2010
 01.01.2013
@@ -2606,34 +2790,6 @@ Modification
 
 Référence ROB
 
-abrogé
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-titre modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
 modifié
 abrogé
 introduit
@@ -2650,34 +2806,6 @@ Contenu modifié
 Titre et contenu
 modifiés
 
-16-028
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-12-95
-10-69
-10-69
-10-69
-12-95
-16-028
-12-95
-16-028
-16-028
-12-95
-12-95
-12-95
-12-95
-12-95
-16-028
-16-028
 16-028
 10-69
 12-95
