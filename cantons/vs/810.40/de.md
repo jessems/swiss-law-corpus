@@ -3,1112 +3,417 @@ jurisdiction: "VS"
 number: "810.40"
 title: "Verordnung über das Walliser Gesundheitsobservatorium"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/100474/de"
+version: "2019-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/810.40/versions/2492/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19602"
-format: "pdf"
+format: "lexwork"
 ---
 
 810.40
 
-Verordnung
-über das Walliser Gesundheitsobservatorium
-vom 01.10.2014 (Stand 01.01.2017)
+Verordnung<br>über das Walliser Gesundheitsobservatorium
+
+vom 01.10.2014 (Stand 01.01.2019)
 
 Der Staatsrat des Kantons Wallis
+
 eingesehen Artikel 13a des Gesundheitsgesetzes vom 14. Februar 2008;
+
 eingesehen Artikel 19 des Gesetzes über die Krankenanstalten und -institutionen vom 13. März 2014 (GKAI);
+
 auf Antrag des Departements für Gesundheit, Soziales und Kultur,
-verordnet: 1)
 
-1 Allgemeine Bestimmungen
-Art. 1
+verordnet:[^1]
 
-Zweck und Geltungsbereich
+# 1 Allgemeine Bestimmungen
 
-Die vorliegende Verordnung präzisiert und vervollständigt die Bestimmungen des Gesundheitsgesetzes vom 14. Februar 2008 über die Organisation
-und Arbeitsweise des Walliser Gesundheitsobservatoriums (nachfolgend:
-WGO) und die Bestimmungen des Gesetzes über die Krankenanstalten
-und -institutionen vom 13. März 2014 (GKAI).
-1
+###### Art. 1 Zweck und Geltungsbereich
 
-2 Organisationsform und Aufgaben
-Art. 2
+<sup>1</sup> Die vorliegende Verordnung präzisiert und vervollständigt die Bestimmungen des Gesundheitsgesetzes vom 14. Februar 2008 über die Organisation und Arbeitsweise des Walliser Gesundheitsobservatoriums (nachfolgend: WGO) und die Bestimmungen des Gesetzes über die Krankenanstalten und -institutionen vom 13. März 2014 (GKAI).
 
-Statut
+# 2 Organisationsform und Aufgaben
 
-Das WGO ist eine öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit und Sitz in Sitten.
-1
+###### Art. 2 Statut
 
-Die wissenschaftliche Unabhängigkeit der Arbeiten des WGO ist garantiert. *
-1bis
+<sup>1</sup> Das WGO ist eine öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit und Sitz in Sitten.
 
-2
+<sup>1<sup>bis</sup></sup> Die wissenschaftliche Unabhängigkeit der Arbeiten des WGO ist garantiert. \*
 
-…*
+<sup>2</sup> … \*
 
-1)
+<sup>3</sup> Das WGO ist im Handelsregister eingetragen.
 
-In der vorliegenden Verordnung gilt jede Bezeichnung der Person, des Status oder der
-Funktion in gleicher Weise für Mann oder Frau.
-* Änderungstabellen am Schluss des Erlasses
+###### Art. 3 Aufgaben
 
-1
+<sup>1</sup> Das WGO erhebt und analysiert Daten zum Gesundheitswesen. Es ist insbesondere mit den eidgenössischen und kantonalen Gesundheitserhebungen beauftragt.
 
-810.40
-3
+<sup>2</sup> Die gesammelten Informationen werden den Behörden, den Fachpersonen und der Öffentlichkeit zur Verfügung gestellt.
 
-Das WGO ist im Handelsregister eingetragen.
+<sup>3</sup> Das WGO arbeitet nicht gewinnorientiert und ist gemeinnützig anerkannt.
 
-Art. 3
+<sup>4</sup> Die staatlich subventionierten Tätigkeiten des WGO gehören zu den delegierten Tätigkeiten im Sinne von Artikel 19 GKAI.
 
-Aufgaben
+# 3 Organisation
 
-Das WGO erhebt und analysiert Daten zum Gesundheitswesen. Es ist
-insbesondere mit den eidgenössischen und kantonalen Gesundheitserhebungen beauftragt.
-1
+###### Art. 3a \* Staatsrat
 
-Die gesammelten Informationen werden den Behörden, den Fachpersonen und der Öffentlichkeit zur Verfügung gestellt.
-2
+<sup>1</sup> Der Staatsrat übt folgende Kompetenzen gegenüber dem WGO aus:
 
-3
+- a) er erteilt den Leistungsauftrag für die delegierten Aufgaben;
+- b) er ernennt die Mitglieder des Verwaltungsrates sowie seinen Präsidenten für die Dauer einer Administrativperiode, unter Beachtung einer ausgeglichenen Vertretung der Regionen im Kanton;
+- c) er verabschiedet die Entlohnung der Mitglieder des Verwaltungsrates und genehmigt die Entlohnung der Direktionsmitglieder.
 
-Das WGO arbeitet nicht gewinnorientiert und ist gemeinnützig anerkannt.
+###### Art. 4 Organe
 
-Die staatlich subventionierten Tätigkeiten des WGO gehören zu den delegierten Tätigkeiten im Sinne von Artikel 19 GKAI.
-4
+<sup>1</sup> Das WGO verfügt über folgende Organe:
 
-3 Organisation
-Art. 3a *
-1
+- a) Verwaltungsrat;
+- b) Direktion;
+- c) Revisionsstelle.
 
-Der Staatsrat übt folgende Kompetenzen gegenüber dem WGO aus:
+<sup>2</sup> Ein Beirat wird gebildet, um eine wissenschaftliche Unterstützung der Aktivitäten des WGO zu gewähren (nachfolgend: wissenschaftlicher Beirat). \*
 
-a)
-b)
+- a) \* …
+- b) \* …
 
-c)
+###### Art. 5 Verwaltungsrat a) Zusammensetzung
 
-er erteilt den Leistungsauftrag für die delegierten Aufgaben;
-er ernennt die Mitglieder des Verwaltungsrates sowie seinen Präsidenten für die Dauer einer Administrativperiode, unter Beachtung einer ausgeglichenen Vertretung der Regionen im Kanton;
-er verabschiedet die Entlohnung der Mitglieder des Verwaltungsrates
-und genehmigt die Entlohnung der Direktionsmitglieder.
+<sup>1</sup> Der Verwaltungsrat setzt sich aus sieben Mitgliedern zusammen. \*
 
-Art. 4
-1
+<sup>2</sup> Er vereint insbesondere medizinische, pflegerische, volksgesundheitliche, statistische und juristische Kompetenzen. \*
 
-Staatsrat
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
+- e) \* …
 
-Organe
+<sup>3</sup> … \*
 
-Das WGO verfügt über folgende Organe:
+###### Art. 6 b) Zuständigkeit \*
 
-a)
-b)
-c)
+<sup>1</sup> Der Verwaltungsrat führt insbesondere nachfolgende Aufgaben aus: \*
 
-Verwaltungsrat;
-Direktion;
-Revisionsstelle.
+- a) \* er definiert die Strategie und die Mehrjahresplanung der Aktivitäten und der Finanzierung des WGO unter Beachtung der guten Ausführung der vom Kanton delegierten Aufgaben;
+- b) \* er definiert seine Arbeitsweise, die er dem Staatsrat zur Genehmigung unterbreitet;
+- c) \* er stellt die gute Ausführung der delegierten Aufgaben sicher;
+- d) \* er ernennt die Direktion und definiert sein Pflichtenheft; er unterbreitet die Ernennung des Direktors vorgängig dem Staatsrat zur Genehmigung;
+- e) \* er ernennt die Kader;
+- f) \* er ernennt die Mitglieder des wissenschaftlichen Beirats, definiert sein Pflichtenheft und seine Arbeitsweise;
+- g) \* er ernennt die Revisionsstelle;
+- h) \* er genehmigt auf Vorschlag der Direktion die Budgets und die Rechnung sowie den Geschäftsbericht;
+- i) \* er genehmigt das Organigramm und definiert die Organisation des WGO;
+- j) \* er legt die Befugnisse der Direktion bezüglich vertraglicher Verpflichtungen fest, namentlich die Erbringung von Leistungen für Dritte im Bereich des Gesundheitswesens oder der Gesundheitsökomonie; er gewährleistet, dass diese Verpflichtungen keinen Interessenkonflikt mit den delegierten Aufgaben darstellen.
 
-Ein Beirat wird gebildet, um eine wissenschaftliche Unterstützung der Aktivitäten des WGO zu gewähren (nachfolgend: wissenschaftlicher Beirat). *
-2
+###### Art. 7 c) Arbeitsweise
 
-a) * …
-b) * …
+<sup>1</sup> Der Verwaltungsrat tritt so oft es die Geschäfte erfordern, jedoch mindestens zweimal jährlich zusammen.
 
-2
+<sup>2</sup> Der Verwaltungsrat ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist. Bei Beschlussunfähigkeit wird eine neue Sitzung einberufen, bei der der Verwaltungsrat unabhängig von der Anzahl anwesender Mitglieder beschlussfähig ist.
 
-810.40
-Art. 5
-1
-
-Verwaltungsrat
-a) Zusammensetzung
-
-Der Verwaltungsrat setzt sich aus sieben Mitgliedern zusammen. *
+<sup>3</sup> Alle Entscheide werden durch die Mehrheit der anwesenden Mitglieder getroffen. Bei Stimmengleichheit entscheidet der Präsident/-in.
 
-Er vereint insbesondere medizinische, pflegerische, volksgesundheitliche,
-statistische und juristische Kompetenzen. *
-2
+<sup>4</sup> Die Beratungen und Beschlüsse des Verwaltungsrats werden in einem Protokoll festgehalten
 
-a) *
-b) *
-c) *
-d) *
-e) *
-3
+<sup>5</sup> Der Direktor/-in des WGO nimmt grundsätzlich mit beratender Stimme an den Sitzungen teil.
 
-…
-…
-…
-…
-…
+###### Art. 8 Direktion
 
-…*
+<sup>1</sup> Die Direktion ist für die Geschäftsführung und die Vertretung des WGO nach aussen zuständig, gemäss dem vom Verwaltungsrat erstellten Pflichtenheft.
 
-Art. 6
-1
+<sup>2</sup> Die Direktion übernimmt insbesondere folgende Aufgaben und Pflichten:
 
-b) Zuständigkeit *
+- a) ernennt oder entlässt gegebenenfalls Mitarbeiterinnen und Mitarbeiter;
+- b) trifft die Entscheide zu allen Fragen und Massnahmen für das Wahrnehmen der institutionellen Aufgaben und der Geschäftsführung, unter Vorbehalt der Zuständigkeiten des Verwaltungsrats;
+- c) vertritt das WGO gegenüber Dritten innerhalb der vom Verwaltungsrat gesetzten Grenzen;
+- d) bereitet die Dossiers für die Verwaltungsratssitzungen vor und setzt dessen Beschlüsse um;
+- e) informiert den Verwaltungsrat über alle Vorhaben, die in seinen Aufgabenbereich fallen.
 
-Der Verwaltungsrat führt insbesondere nachfolgende Aufgaben aus: *
+###### Art. 9 Wissenschaftlicher Beirat
 
-a) * er definiert die Strategie und die Mehrjahresplanung der Aktivitäten
-und der Finanzierung des WGO unter Beachtung der guten Ausführung der vom Kanton delegierten Aufgaben;
-b) * er definiert seine Arbeitsweise, die er dem Staatsrat zur Genehmigung unterbreitet;
-c) * er stellt die gute Ausführung der delegierten Aufgaben sicher;
-d) * er ernennt die Direktion und definiert sein Pflichtenheft; er unterbreitet
-die Ernennung des Direktors vorgängig dem Staatsrat zur Genehmigung;
-e) * er ernennt die Kader;
-f) * er ernennt die Mitglieder des wissenschaftlichen Beirats, definiert sein
-Pflichtenheft und seine Arbeitsweise;
-g) * er ernennt die Revisionsstelle;
-h) * er genehmigt auf Vorschlag der Direktion die Budgets und die Rechnung sowie den Geschäftsbericht;
-i) * er genehmigt das Organigramm und definiert die Organisation des
-WGO;
-j) * er legt die Befugnisse der Direktion bezüglich vertraglicher Verpflichtungen fest, namentlich die Erbringung von Leistungen für Dritte im
-Bereich des Gesundheitswesens oder der Gesundheitsökomonie; er
-gewährleistet, dass diese Verpflichtungen keinen Interessenkonflikt
-mit den delegierten Aufgaben darstellen.
-3
+<sup>1</sup> Der wissenschaftliche Beirat unterstützt und berät das WGO bei Fragestellungen zu Epidemiologie, öffentliche Gesundheit sowie Sozial- und Präventivmedizin, insbesondere im Rahmen der Zusammenarbeit mit Universitäten und Forschungsinstituten in diesen Bereichen.
 
-810.40
-Art. 7
+<sup>2</sup> … \*
 
-c) Arbeitsweise
+<sup>3</sup> Er erbringt seine Unterstützung zur Kohärenz und Weiterführung der Informationen innerhalb des Gesundheitsinformationssystems des WGO. \*
 
-Der Verwaltungsrat tritt so oft es die Geschäfte erfordern, jedoch mindes tens zweimal jährlich zusammen.
-1
+<sup>4</sup> Er berät das WGO hinsichtlich der Ethik und des Datenschutzes. \*
 
-Der Verwaltungsrat ist beschlussfähig, wenn die Mehrheit der Mitglieder
-anwesend ist. Bei Beschlussunfähigkeit wird eine neue Sitzung einberufen,
-bei der der Verwaltungsrat unabhängig von der Anzahl anwesender Mitglieder beschlussfähig ist.
-2
+###### Art. 10 \* …
 
-Alle Entscheide werden durch die Mehrheit der anwesenden Mitglieder
-getroffen. Bei Stimmengleichheit entscheidet der Präsident/-in.
-3
+###### Art. 11 Verantwortlichkeiten
 
-Die Beratungen und Beschlüsse des Verwaltungsrats werden in einem
-Protokoll festgehalten
-4
+<sup>1</sup> Die Verantwortlichkeiten der Mitglieder des Verwaltungsrats, der Direktion und des Personals werden in Anlehnung zum Gesetz über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger vom 15. Mai 1978 geregelt.
 
-Der Direktor/-in des WGO nimmt grundsätzlich mit beratender Stimme an
-den Sitzungen teil.
-5
+<sup>2</sup> Das WGO haftet primär gegenüber einer geschädigten Person. Der Staat haftet subsidiär gegenüber der geschädigten Person, für die das WGO nicht aufkommen kann.
 
-Art. 8
+<sup>3</sup> Das WGO bzw. der Staat steht gemäss Artikel 14 und folgende des Gesetzes über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger der Rückgriff auf den Urheber des Schadens zu.
 
-Direktion
+<sup>4</sup> Die Mitglieder der Organe und des Personals, die in Absatz 1 aufgeführt sind, die das WGO oder den Staat direkt schädigen, übernehmen diesen gegenüber die primäre Haftung gemäss Artikel 13 des Gesetzes über die Verantwortlichkeiten der öffentlichen Gemeinwesen und ihrer Amtsträger. Ist der Staat der Geschädigte, haftet das WGO subsidiär.
 
-Die Direktion ist für die Geschäftsführung und die Vertretung des WGO
-nach aussen zuständig, gemäss dem vom Verwaltungsrat erstellten Pflichtenheft.
-1
+# 4 Tätigkeiten
 
-2
+###### Art. 12 Delegierte Aufgaben \*
 
-Die Direktion übernimmt insbesondere folgende Aufgaben und Pflichten:
+<sup>1</sup> Das WGO führt insbesondere folgende Aufgaben aus, die in einem Leistungsauftrag formalisiert werden: \*
 
-a)
-b)
+- a) \* statistische Erhebungen des Bundesamts für Statistik und des Kantons gemäss den geltenden gesetzlichen Richtlinien durchführen (KVG, Bundesstatistikgesetz, GKAI);
+- b) \* Schaffung von Gesundheitsindikatoren;
+- c) \* spezifische Studien im Auftrag des Kantons realisieren, insbesondere unter Beizug des Tumorregisters;
+- d) \* die wissenschaftliche Unterstützung der kantonalen Behörden hinsichtlich des Gesundheitswesens insbesondere die Bewertung der Qualitätsindikatoren.
+- e) \* …
+- f) \* …
 
-c)
-d)
-e)
+<sup>2</sup> Der Staatsrat kann andere Tätigkeiten im Rahmen des Leistungsauftrags delegieren. \*
 
-ernennt oder entlässt gegebenenfalls Mitarbeiterinnen und Mitarbeiter;
-trifft die Entscheide zu allen Fragen und Massnahmen für das Wahrnehmen der institutionellen Aufgaben und der Geschäftsführung, unter Vorbehalt der Zuständigkeiten des Verwaltungsrats;
-vertritt das WGO gegenüber Dritten innerhalb der vom Verwaltungsrat
-gesetzten Grenzen;
-bereitet die Dossiers für die Verwaltungsratssitzungen vor und setzt
-dessen Beschlüsse um;
-informiert den Verwaltungsrat über alle Vorhaben, die in seinen Aufgabenbereich fallen.
+<sup>3</sup> … \*
 
-Art. 9
+<sup>4</sup> … \*
 
-Wissenschaftlicher Beirat
+###### Art. 12a \* Andere Aufgaben
 
-Der wissenschaftliche Beirat unterstützt und berät das WGO bei Fragestellungen zu Epidemiologie, öffentliche Gesundheit sowie Sozial- und Präventivmedizin, insbesondere im Rahmen der Zusammenarbeit mit Universitäten und Forschungsinstituten in diesen Bereichen.
-1
+<sup>1</sup> Unter Vorbehalt von Interessenkonflikten kann das WGO mit Dritten oder mit dem Kanton Abkommen abschliessen, die sich auf der Erbringung von Leistungen im Bereich des Gesundheitswesens oder der Gesundheitsökonomie beziehen. Diese Vereinbarungen bedürfen der vorherigen Genehmigung durch die Dienststelle für Gesundheitswesen. \*
 
-4
+<sup>2</sup> Das WGO lädt prinzipiell alljährlich die Akteure des Walliser Gesundheitswesens an einer Informations- und Austauschtagung über seine Aktivitäten ein.
 
-810.40
-2
+# 5 Finanzierung der delegierten Aufgaben \*
 
-…*
+###### Art. 13 Finanzielle Mittel
 
-Er erbringt seine Unterstützung zur Kohärenz und Weiterführung der Informationen innerhalb des Gesundheitsinformationssystems des WGO. *
-3
+<sup>1</sup> Die berücksichtigten Betriebs- und Investitionsausgaben des WGO, die mit dem Leistungsauftrag zusammenhängen, werden vom Kanton im Rahmen des für die Gesundheit zuständigen Departements (nachfolgend: Departement) gewährten Budgets übernommen. \*
 
-4
+<sup>2</sup> Die kantonalen Subventionen werden monatlich überwiesen.
 
-Er berät das WGO hinsichtlich der Ethik und des Datenschutzes. *
+###### Art. 14 Leistungsvertrag
 
-Art. 10 *
+<sup>1</sup> Das WGO schliesst jährlich mit dem Departement einen Leistungsvertrag ab, welcher den Leistungsauftrag präzisiert, und regelt namentlich folgendes: \*
 
-…
+- a) die zu erbringenden Leistungen;
+- b) die vereinbarten quantitativen und qualitativen Ziele;
+- c) die Indikatoren zur Messung und Evaluation der Qualität, Relevanz und Wirtschaftlichkeit der erhobenen Gesundheitsdaten;
+- d) \* die erforderliche personelle und finanzielle Mittel;
+- e) \* die Finanzierungs- und Subventionierungsmodalitäten;
+- f) \* die Controlling- und Evaluationsmassnahmen;
+- g) \* das Schlichtungs- und Mediationsverfahren.
 
-Art. 11
+<sup>2</sup> … \*
 
-Verantwortlichkeiten
+###### Art. 15 Umlaufvermögen
 
-Die Verantwortlichkeiten der Mitglieder des Verwaltungsrats, der Direktion
-und des Personals werden in Anlehnung zum Gesetz über die Verantwort lichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger vom 15. Mai
-1978 geregelt.
-1
+<sup>1</sup> Das Departement gewährt Sicherheiten bis maximal in der Höhe von 30 Prozent des Jahresbudgets des WGO.
 
-Das WGO haftet primär gegenüber einer geschädigten Person. Der Staat
-haftet subsidiär gegenüber der geschädigten Person, für die das WGO
-nicht aufkommen kann.
-2
+###### Art. 16 Eigenkapital und Ergebnis \*
 
-Das WGO bzw. der Staat steht gemäss Artikel 14 und folgende des Gesetzes über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer
-Amtsträger der Rückgriff auf den Urheber des Schadens zu.
-3
+<sup>1</sup> Die Ertragsüberschüsse werden dem Eigenkapital des WGO zugewiesen, bis maximal in der Höhe von 10 Prozent des jährlichen Betriebsbudgets. \*
 
-Die Mitglieder der Organe und des Personals, die in Absatz 1 aufgeführt
-sind, die das WGO oder den Staat direkt schädigen, übernehmen diesen
-gegenüber die primäre Haftung gemäss Artikel 13 des Gesetzes über die
-Verantwortlichkeiten der öffentlichen Gemeinwesen und ihrer Amtsträger.
-Ist der Staat der Geschädigte, haftet das WGO subsidiär.
-4
+<sup>2</sup> Erbrachte Dienstleistungen für Institutionen, die direkt oder indirekt von der Walliser öffentlichen Hand subventioniert werden, werden grundsätzlich zum Selbstkostenpreis verrechnet. Allfällige Ertragsüberschüsse werden von den Subventionen des Kantons abgezogen. \*
 
-4 Tätigkeiten
-Art. 12
+<sup>3</sup> Die Zuweisung des Ergebnisses des WGO muss vorab vom Departement genehmigt werden. \*
 
-Delegierte Aufgaben *
+<sup>4</sup> Die Verwendung des Ergebnisvortrages des WGO wird dem Departement im Rahmen des Budgetverfahrens des Kantons unterbreitet. \*
 
-Das WGO führt insbesondere folgende Aufgaben aus, die in einem Leistungsauftrag formalisiert werden: *
-1
+###### Art. 17 Geschäftsbericht und Jahresrechnung
 
-a) * statistische Erhebungen des Bundesamts für Statistik und des
-Kantons gemäss den geltenden gesetzlichen Richtlinien durchführen
-(KVG, Bundesstatistikgesetz, GKAI);
-b) * Schaffung von Gesundheitsindikatoren;
-c) * spezifische Studien im Auftrag des Kantons realisieren, insbesondere
-unter Beizug des Tumorregisters;
-5
+<sup>1</sup> Das WGO erstattet dem Staatsrat jeweils am 30. April des Kalenderjahres den Geschäftsbericht mit der Jahresrechnung und dem Bericht der Revisionsstelle. \*
 
-810.40
-d) * die wissenschaftliche Unterstützung der kantonalen Behörden hinsichtlich des Gesundheitswesens insbesondere die Bewertung der
-Qualitätsindikatoren.
-e) * …
-f) * …
-Der Staatsrat kann andere Tätigkeiten im Rahmen des Leistungsauftrags
-delegieren. *
-2
+# 6 Personalstatut
 
-3
+###### Art. 18 Arbeitsverhältnisse
 
-…*
+<sup>1</sup> Die Arbeitsverhältnisse der Angestellten des WGO werden privatrechtlich geregelt, in Anlehnung der Bestimmungen über die Arbeitsverhältnisse bezüglich der Direktion, der leitenden Angestellten und des Personals des Spitals Wallis.
 
-4
+<sup>2</sup> Der Verwaltungsrat präzisiert die Anwendung der Sozial- und Lohnbedingungen und regelt besondere Fälle.
 
-…*
+# 7 Datenverarbeitung
 
-Art. 12a * Andere Aufgaben
-Unter Vorbehalt von Interessenkonflikten kann das WGO mit Dritten oder
-mit dem Kanton Abkommen abschliessen, die sich auf der Erbringung von
-Leistungen im Bereich des Gesundheitswesens oder der Gesundheitsökonomie beziehen.
-1
+###### Art. 19 Datenschutz und Vertraulichkeit
 
-Das WGO lädt prinzipiell alljährlich die Akteure des Walliser Gesundheitswesens an einer Informations- und Austauschtagung über seine Aktivitäten
-ein.
-2
+<sup>1</sup> Grundsätzlich erhebt und analysiert das WGO anonymisierte Daten.
 
-5 Finanzierung der delegierten Aufgaben *
-Art. 13
+<sup>2</sup> Wenn persönliche Daten behandelt werden, achtet es auf die strikte Einhaltung des Datenschutzes, des Berufsgeheimnisses sowie des Amtsgeheimnisses.
 
-Finanzielle Mittel
+<sup>3</sup> Das WGO arbeitet bezüglich der Einhaltung der Datenschutzgesetzgebung eng mit den kantonalen Datenschutzbehörden zusammen.
 
-Die berücksichtigten Betriebs- und Investitionsausgaben des WGO, die
-mit dem Leistungsauftrag zusammenhängen, werden vom Kanton im Rahmen des für die Gesundheit zuständigen Departements (nachfolgend: Departement) gewährten Budgets übernommen. *
-1
+###### Art. 20 Datenkommunikation
 
-2
+<sup>1</sup> Das WGO stellt die von ihm im Auftrag des Kantons oder im Rahmen von Vereinbarungen mit Dritten erbrachten Leistungen zur Verfügung.
 
-Die kantonalen Subventionen werden monatlich überwiesen.
+<sup>2</sup> Es liefert Daten ausschliesslich an Vertragspartner: es erstellt eine Kopie der erbrachten Leistungen und archiviert diese.
 
-Art. 14
+# 8 Aufsicht
 
-Leistungsvertrag
+###### Art. 21 Aufsichtsbehörde
 
-Das WGO schliesst jährlich mit dem Departement einen Leistungsvertrag
-ab, welcher den Leistungsauftrag präzisiert, und regelt namentlich folgendes: *
-1
+<sup>1</sup> Das WGO untersteht der Aufsicht des Staatsrates.
 
-a)
-b)
-6
+<sup>2</sup> Die Aufsichtsbehörde achtet auf die ordnungsgemässe Aufgabenerfüllung durch das WGO gemäss Zweckartikel und eidgenössischer und kantonaler Gesetzgebung.
 
-die zu erbringenden Leistungen;
-die vereinbarten quantitativen und qualitativen Ziele;
+<sup>3</sup> Der Eingriff der Aufsichtsbehörde befreit die Organe des WGO nicht von ihrer Verantwortlichkeit.
 
-810.40
-c)
+# 9 Übergangs- und Schlussbestimmungen
 
-die Indikatoren zur Messung und Evaluation der Qualität, Relevanz
-und Wirtschaftlichkeit der erhobenen Gesundheitsdaten;
-d) * die erforderliche personelle und finanzielle Mittel;
-e) * die Finanzierungs- und Subventionierungsmodalitäten;
-f) * die Controlling- und Evaluationsmassnahmen;
-g) * das Schlichtungs- und Mediationsverfahren.
-2
+###### Art. 22 Übertragung Arbeitsverhältnisse
 
-…*
+<sup>1</sup> Das Arbeitsverhältnis der Angestellten des WGO wird auf den 1. Januar 2015 auf die neue Einheit übertragen.
 
-Art. 15
+<sup>2</sup> Die Einstufung des überführten Personals wird nicht verändert und die zum Zeitpunkt der Überführung erreichte Gehaltshöhe (Bruttolohn) bleibt gewährleistet.
 
-Umlaufvermögen
+###### Art. 23 Lohnanspruch bei Krankheit, Unfall, Mutterschaft, Adoption, Militär- oder Zivilschutzdienst
 
-Das Departement gewährt Sicherheiten bis maximal in der Höhe von 30
-Prozent des Jahresbudgets des WGO.
-1
+<sup>1</sup> Das Arbeitsverhältnis von Angestellten, die wegen Krankheit, Unfall, Mutterschaft, Adoption, Militär- oder Zivilschutzdienst nicht arbeiten können, wird ebenfalls übertragen.
 
-Art. 16
+<sup>2</sup> Allfällige Leistungen Dritter (Versicherungen, Ausgleichskasse usw.), die dem ZIWS ausbezahlt werden, werden dem WGO überwiesen.
 
-Eigenkapital
+<sup>3</sup> Besondere Fälle werden in einer Vereinbarung zwischen dem WGO und dem ZIWS geregelt.
 
-Ausserhalb der staatlichen Finanzierung erwirtschafteter Einnahmenüberschuss wird dem Eigenkapital des WGO zugewiesen, bis maximal in der
-Höhe von 20 Prozent des jährlichen Betriebsbudgets.
-1
+###### Art. 24 Ferienanspruch und Zeitguthaben
 
-Das Eigenkapital kann für die in Artikel 3 aufgeführten Zwecke benutzt
-werden.
-2
+<sup>1</sup> Die Mitglieder des überführten Personals können den erworbenen Ferienanspruch innert vier Monaten ab dem Zeitpunkt der Überführung geltend machen. Nach dieser Frist verfallen die nicht bezogenen Ferien und werden nicht kompensiert.
 
-Art. 17
+<sup>2</sup> Das monatliche Zeitguthaben und die Überstunden am 31. Dezember 2014 müssen innerhalb von vier Monaten ab dem Zeitpunkt der Überführung abgebaut werden. Nach dieser Frist verfällt das nicht bezogene Zeitguthaben.
 
-Geschäftsbericht und Jahresrechnung
+###### Art. 25 Berufliche Vorsorge und vorzeitiger Ruhestand
 
-Das WGO erstattet dem Staatsrat jeweils am 30. April des Kalenderjahres
-den Geschäftsbericht mit der Jahresrechnung und dem Bericht der Revisionsstelle. *
-1
+<sup>1</sup> Das WGO schliesst mit der PRESV und der RETASV eine Anschlussvereinbarung für die Versicherung seines Personals ab.
 
-6 Personalstatut
-Art. 18
+<sup>2</sup> Die Beibehaltung der erworbenen Rechte des überführten Personals ist gewährleistet.
 
-Arbeitsverhältnisse
+###### Art. 26 Übertragung der Einrichtung
 
-Die Arbeitsverhältnisse der Angestellten des WGO werden privatrechtlich
-geregelt, in Anlehnung der Bestimmungen über die Arbeitsverhältnisse bezüglich der Direktion, der leitenden Angestellten und des Personals des
-Spitals Wallis.
-1
+<sup>1</sup> Das ZIWS überträgt die verfügbare Einrichtung an das WGO zum Buchwert am Tag der Übertragung aufgrund eines Inventars, das von beiden Parteien unterzeichnet wird.
 
-Der Verwaltungsrat präzisiert die Anwendung der Sozial- und Lohnbedingungen und regelt besondere Fälle.
-2
+###### Art. 27 Vollzug und Inkrafttreten
 
-7
+<sup>1</sup> Das Department ist mit dem Vollzug der vorliegenden Verordnung beauftragt.
 
-810.40
-7 Datenverarbeitung
-Art. 19
-1
+<sup>2</sup> Die vorliegende Verordnung wird im Amtsblatt veröffentlicht und tritt gleichzeitig mit dem Gesetz über die Krankenanstalten und -institutionen vom 13. März 2014 (GKAI) in Kraft.
 
-Datenschutz und Vertraulichkeit
+CSW BO/Abl. 39/2014, 41/2014
 
-Grundsätzlich erhebt und analysiert das WGO anonymisierte Daten.
+# Änderungstabelle - Nach Beschluss
 
-Wenn persönliche Daten behandelt werden, achtet es auf die strikte Einhaltung des Datenschutzes, des Berufsgeheimnisses sowie des Amtsgeheimnisses.
-2
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 01.10.2014 | 01.01.2015 | Erlass | Erstfassung | BO/Abl. 39/2014, 41/2014 |
+| 07.12.2016 | 01.01.2017 | Art. 2 Abs. 1<sup>bis</sup> | eingefügt | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 2 Abs. 2 | aufgehoben | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 3a | eingefügt | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 4 Abs. 2 | geändert | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 4 Abs. 2, a) | aufgehoben | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 4 Abs. 2, b) | aufgehoben | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 5 Abs. 1 | geändert | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 5 Abs. 2 | geändert | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 5 Abs. 2, a) | aufgehoben | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 5 Abs. 2, b) | aufgehoben | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 5 Abs. 2, c) | aufgehoben | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 5 Abs. 2, d) | aufgehoben | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 5 Abs. 2, e) | aufgehoben | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 5 Abs. 3 | aufgehoben | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 6 | Titel geändert | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 6 Abs. 1 | geändert | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 6 Abs. 1, a) | geändert | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 6 Abs. 1, b) | geändert | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 6 Abs. 1, c) | geändert | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 6 Abs. 1, d) | geändert | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 6 Abs. 1, e) | geändert | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 6 Abs. 1, f) | geändert | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 6 Abs. 1, g) | geändert | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 6 Abs. 1, h) | geändert | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 6 Abs. 1, i) | geändert | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 6 Abs. 1, j) | eingefügt | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 9 Abs. 2 | aufgehoben | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 9 Abs. 3 | eingefügt | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 9 Abs. 4 | eingefügt | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 10 | aufgehoben | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 12 | Titel geändert | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 12 Abs. 1 | geändert | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 12 Abs. 1, a) | geändert | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 12 Abs. 1, b) | geändert | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 12 Abs. 1, c) | geändert | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 12 Abs. 1, d) | geändert | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 12 Abs. 1, e) | aufgehoben | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 12 Abs. 1, f) | aufgehoben | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 12 Abs. 2 | geändert | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 12 Abs. 3 | aufgehoben | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 12 Abs. 4 | aufgehoben | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 12a | eingefügt | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Titel 5 | geändert | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 13 Abs. 1 | geändert | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 14 Abs. 1 | geändert | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 14 Abs. 1, d) | geändert | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 14 Abs. 1, e) | geändert | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 14 Abs. 1, f) | geändert | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 14 Abs. 1, g) | geändert | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 14 Abs. 2 | aufgehoben | BO/Abl. 51/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 17 Abs. 1 | geändert | BO/Abl. 51/2016 |
+| 13.02.2019 | 01.01.2019 | Art. 12a Abs. 1 | geändert | RO/AGS 2019-016 |
+| 13.02.2019 | 01.01.2019 | Art. 16 | Titel geändert | RO/AGS 2019-016 |
+| 13.02.2019 | 01.01.2019 | Art. 16 Abs. 1 | geändert | RO/AGS 2019-016 |
+| 13.02.2019 | 01.01.2019 | Art. 16 Abs. 2 | geändert | RO/AGS 2019-016 |
+| 13.02.2019 | 01.01.2019 | Art. 16 Abs. 3 | eingefügt | RO/AGS 2019-016 |
+| 13.02.2019 | 01.01.2019 | Art. 16 Abs. 4 | eingefügt | RO/AGS 2019-016 |
 
-Das WGO arbeitet bezüglich der Einhaltung der Datenschutzgesetzgebung eng mit den kantonalen Datenschutzbehörden zusammen.
-3
+# Änderungstabelle - Nach Artikel
 
-Art. 20
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 01.10.2014 | 01.01.2015 | Erstfassung | BO/Abl. 39/2014, 41/2014 |
+| Art. 2 Abs. 1<sup>bis</sup> | 07.12.2016 | 01.01.2017 | eingefügt | BO/Abl. 51/2016 |
+| Art. 2 Abs. 2 | 07.12.2016 | 01.01.2017 | aufgehoben | BO/Abl. 51/2016 |
+| Art. 3a | 07.12.2016 | 01.01.2017 | eingefügt | BO/Abl. 51/2016 |
+| Art. 4 Abs. 2 | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
+| Art. 4 Abs. 2, a) | 07.12.2016 | 01.01.2017 | aufgehoben | BO/Abl. 51/2016 |
+| Art. 4 Abs. 2, b) | 07.12.2016 | 01.01.2017 | aufgehoben | BO/Abl. 51/2016 |
+| Art. 5 Abs. 1 | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
+| Art. 5 Abs. 2 | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
+| Art. 5 Abs. 2, a) | 07.12.2016 | 01.01.2017 | aufgehoben | BO/Abl. 51/2016 |
+| Art. 5 Abs. 2, b) | 07.12.2016 | 01.01.2017 | aufgehoben | BO/Abl. 51/2016 |
+| Art. 5 Abs. 2, c) | 07.12.2016 | 01.01.2017 | aufgehoben | BO/Abl. 51/2016 |
+| Art. 5 Abs. 2, d) | 07.12.2016 | 01.01.2017 | aufgehoben | BO/Abl. 51/2016 |
+| Art. 5 Abs. 2, e) | 07.12.2016 | 01.01.2017 | aufgehoben | BO/Abl. 51/2016 |
+| Art. 5 Abs. 3 | 07.12.2016 | 01.01.2017 | aufgehoben | BO/Abl. 51/2016 |
+| Art. 6 | 07.12.2016 | 01.01.2017 | Titel geändert | BO/Abl. 51/2016 |
+| Art. 6 Abs. 1 | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
+| Art. 6 Abs. 1, a) | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
+| Art. 6 Abs. 1, b) | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
+| Art. 6 Abs. 1, c) | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
+| Art. 6 Abs. 1, d) | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
+| Art. 6 Abs. 1, e) | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
+| Art. 6 Abs. 1, f) | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
+| Art. 6 Abs. 1, g) | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
+| Art. 6 Abs. 1, h) | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
+| Art. 6 Abs. 1, i) | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
+| Art. 6 Abs. 1, j) | 07.12.2016 | 01.01.2017 | eingefügt | BO/Abl. 51/2016 |
+| Art. 9 Abs. 2 | 07.12.2016 | 01.01.2017 | aufgehoben | BO/Abl. 51/2016 |
+| Art. 9 Abs. 3 | 07.12.2016 | 01.01.2017 | eingefügt | BO/Abl. 51/2016 |
+| Art. 9 Abs. 4 | 07.12.2016 | 01.01.2017 | eingefügt | BO/Abl. 51/2016 |
+| Art. 10 | 07.12.2016 | 01.01.2017 | aufgehoben | BO/Abl. 51/2016 |
+| Art. 12 | 07.12.2016 | 01.01.2017 | Titel geändert | BO/Abl. 51/2016 |
+| Art. 12 Abs. 1 | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
+| Art. 12 Abs. 1, a) | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
+| Art. 12 Abs. 1, b) | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
+| Art. 12 Abs. 1, c) | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
+| Art. 12 Abs. 1, d) | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
+| Art. 12 Abs. 1, e) | 07.12.2016 | 01.01.2017 | aufgehoben | BO/Abl. 51/2016 |
+| Art. 12 Abs. 1, f) | 07.12.2016 | 01.01.2017 | aufgehoben | BO/Abl. 51/2016 |
+| Art. 12 Abs. 2 | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
+| Art. 12 Abs. 3 | 07.12.2016 | 01.01.2017 | aufgehoben | BO/Abl. 51/2016 |
+| Art. 12 Abs. 4 | 07.12.2016 | 01.01.2017 | aufgehoben | BO/Abl. 51/2016 |
+| Art. 12a | 07.12.2016 | 01.01.2017 | eingefügt | BO/Abl. 51/2016 |
+| Art. 12a Abs. 1 | 13.02.2019 | 01.01.2019 | geändert | RO/AGS 2019-016 |
+| Titel 5 | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
+| Art. 13 Abs. 1 | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
+| Art. 14 Abs. 1 | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
+| Art. 14 Abs. 1, d) | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
+| Art. 14 Abs. 1, e) | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
+| Art. 14 Abs. 1, f) | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
+| Art. 14 Abs. 1, g) | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
+| Art. 14 Abs. 2 | 07.12.2016 | 01.01.2017 | aufgehoben | BO/Abl. 51/2016 |
+| Art. 16 | 13.02.2019 | 01.01.2019 | Titel geändert | RO/AGS 2019-016 |
+| Art. 16 Abs. 1 | 13.02.2019 | 01.01.2019 | geändert | RO/AGS 2019-016 |
+| Art. 16 Abs. 2 | 13.02.2019 | 01.01.2019 | geändert | RO/AGS 2019-016 |
+| Art. 16 Abs. 3 | 13.02.2019 | 01.01.2019 | eingefügt | RO/AGS 2019-016 |
+| Art. 16 Abs. 4 | 13.02.2019 | 01.01.2019 | eingefügt | RO/AGS 2019-016 |
+| Art. 17 Abs. 1 | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
 
-Datenkommunikation
-
-Das WGO stellt die von ihm im Auftrag des Kantons oder im Rahmen von
-Vereinbarungen mit Dritten erbrachten Leistungen zur Verfügung.
-1
-
-Es liefert Daten ausschliesslich an Vertragspartner: es erstellt eine Kopie
-der erbrachten Leistungen und archiviert diese.
-2
-
-8 Aufsicht
-Art. 21
-1
-
-Aufsichtsbehörde
-
-Das WGO untersteht der Aufsicht des Staatsrates.
-
-Die Aufsichtsbehörde achtet auf die ordnungsgemässe Aufgabenerfüllung
-durch das WGO gemäss Zweckartikel und eidgenössischer und kantonaler
-Gesetzgebung.
-2
-
-Der Eingriff der Aufsichtsbehörde befreit die Organe des WGO nicht von
-ihrer Verantwortlichkeit.
-3
-
-9 Übergangs- und Schlussbestimmungen
-Art. 22
-
-Übertragung Arbeitsverhältnisse
-
-Das Arbeitsverhältnis der Angestellten des WGO wird auf den 1. Januar
-2015 auf die neue Einheit übertragen.
-1
-
-8
-
-810.40
-Die Einstufung des überführten Personals wird nicht verändert und die
-zum Zeitpunkt der Überführung erreichte Gehaltshöhe (Bruttolohn) bleibt
-gewährleistet.
-2
-
-Art. 23
-
-Lohnanspruch bei Krankheit, Unfall, Mutterschaft, Adoption, Militär- oder Zivilschutzdienst
-
-Das Arbeitsverhältnis von Angestellten, die wegen Krankheit, Unfall, Mutterschaft, Adoption, Militär- oder Zivilschutzdienst nicht arbeiten können,
-wird ebenfalls übertragen.
-1
-
-Allfällige Leistungen Dritter (Versicherungen, Ausgleichskasse usw.), die
-dem ZIWS ausbezahlt werden, werden dem WGO überwiesen.
-2
-
-Besondere Fälle werden in einer Vereinbarung zwischen dem WGO und
-dem ZIWS geregelt.
-3
-
-Art. 24
-
-Ferienanspruch und Zeitguthaben
-
-Die Mitglieder des überführten Personals können den erworbenen Ferienanspruch innert vier Monaten ab dem Zeitpunkt der Überführung geltend
-machen. Nach dieser Frist verfallen die nicht bezogenen Ferien und werden nicht kompensiert.
-1
-
-Das monatliche Zeitguthaben und die Überstunden am 31. Dezember
-2014 müssen innerhalb von vier Monaten ab dem Zeitpunkt der Überführung abgebaut werden. Nach dieser Frist verfällt das nicht bezogene Zeitguthaben.
-2
-
-Art. 25
-
-Berufliche Vorsorge und vorzeitiger Ruhestand
-
-Das WGO schliesst mit der PRESV und der RETASV eine Anschlussvereinbarung für die Versicherung seines Personals ab.
-1
-
-Die Beibehaltung der erworbenen Rechte des überführten Personals ist
-gewährleistet.
-2
-
-Art. 26
-
-Übertragung der Einrichtung
-
-Das ZIWS überträgt die verfügbare Einrichtung an das WGO zum Buchwert am Tag der Übertragung aufgrund eines Inventars, das von beiden
-Parteien unterzeichnet wird.
-1
-
-9
-
-810.40
-Art. 27
-
-Vollzug und Inkrafttreten
-
-Das Department ist mit dem Vollzug der vorliegenden Verordnung beauftragt.
-1
-
-Die vorliegende Verordnung wird im Amtsblatt veröffentlicht und tritt
-gleichzeitig mit dem Gesetz über die Krankenanstalten und -institutionen
-vom 13. März 2014 (GKAI) in Kraft.
-2
-
-10
-
-810.40
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-01.10.2014
-
-Inkrafttreten
-01.01.2015
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-
-Art. 2 Abs. 1bis
-Art. 2 Abs. 2
-Art. 3a
-Art. 4 Abs. 2
-Art. 4 Abs. 2, a)
-Art. 4 Abs. 2, b)
-Art. 5 Abs. 1
-Art. 5 Abs. 2
-Art. 5 Abs. 2, a)
-Art. 5 Abs. 2, b)
-Art. 5 Abs. 2, c)
-Art. 5 Abs. 2, d)
-Art. 5 Abs. 2, e)
-Art. 5 Abs. 3
-Art. 6
-Art. 6 Abs. 1
-Art. 6 Abs. 1, a)
-Art. 6 Abs. 1, b)
-Art. 6 Abs. 1, c)
-Art. 6 Abs. 1, d)
-Art. 6 Abs. 1, e)
-Art. 6 Abs. 1, f)
-Art. 6 Abs. 1, g)
-Art. 6 Abs. 1, h)
-Art. 6 Abs. 1, i)
-Art. 6 Abs. 1, j)
-Art. 9 Abs. 2
-Art. 9 Abs. 3
-Art. 9 Abs. 4
-Art. 10
-Art. 12
-Art. 12 Abs. 1
-Art. 12 Abs. 1, a)
-Art. 12 Abs. 1, b)
-Art. 12 Abs. 1, c)
-Art. 12 Abs. 1, d)
-Art. 12 Abs. 1, e)
-Art. 12 Abs. 1, f)
-Art. 12 Abs. 2
-Art. 12 Abs. 3
-Art. 12 Abs. 4
-Art. 12a
-Titel 5
-Art. 13 Abs. 1
-Art. 14 Abs. 1
-Art. 14 Abs. 1, d)
-Art. 14 Abs. 1, e)
-Art. 14 Abs. 1, f)
-Art. 14 Abs. 1, g)
-
-eingefügt
-aufgehoben
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Quelle Publikation
-BO/Abl. 39/2014,
-41/2014
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-
-11
-
-810.40
-Beschluss
-07.12.2016
-07.12.2016
-
-12
-
-Inkrafttreten
-01.01.2017
-01.01.2017
-
-Element
-Art. 14 Abs. 2
-Art. 17 Abs. 1
-
-Änderung
-aufgehoben
-geändert
-
-Quelle Publikation
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-
-810.40
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-01.10.2014
-
-Inkrafttreten
-01.01.2015
-
-Änderung
-Erstfassung
-
-Art. 2 Abs. 1bis
-Art. 2 Abs. 2
-Art. 3a
-Art. 4 Abs. 2
-Art. 4 Abs. 2, a)
-Art. 4 Abs. 2, b)
-Art. 5 Abs. 1
-Art. 5 Abs. 2
-Art. 5 Abs. 2, a)
-Art. 5 Abs. 2, b)
-Art. 5 Abs. 2, c)
-Art. 5 Abs. 2, d)
-Art. 5 Abs. 2, e)
-Art. 5 Abs. 3
-Art. 6
-Art. 6 Abs. 1
-Art. 6 Abs. 1, a)
-Art. 6 Abs. 1, b)
-Art. 6 Abs. 1, c)
-Art. 6 Abs. 1, d)
-Art. 6 Abs. 1, e)
-Art. 6 Abs. 1, f)
-Art. 6 Abs. 1, g)
-Art. 6 Abs. 1, h)
-Art. 6 Abs. 1, i)
-Art. 6 Abs. 1, j)
-Art. 9 Abs. 2
-Art. 9 Abs. 3
-Art. 9 Abs. 4
-Art. 10
-Art. 12
-Art. 12 Abs. 1
-Art. 12 Abs. 1, a)
-Art. 12 Abs. 1, b)
-Art. 12 Abs. 1, c)
-Art. 12 Abs. 1, d)
-Art. 12 Abs. 1, e)
-Art. 12 Abs. 1, f)
-Art. 12 Abs. 2
-Art. 12 Abs. 3
-Art. 12 Abs. 4
-Art. 12a
-Titel 5
-Art. 13 Abs. 1
-Art. 14 Abs. 1
-Art. 14 Abs. 1, d)
-Art. 14 Abs. 1, e)
-Art. 14 Abs. 1, f)
-Art. 14 Abs. 1, g)
-
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-07.12.2016
-
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-
-eingefügt
-aufgehoben
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Quelle Publikation
-BO/Abl. 39/2014,
-41/2014
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-BO/Abl. 51/2016
-
-13
-
-810.40
-Element
-Art. 14 Abs. 2
-Art. 17 Abs. 1
-
-14
-
-Beschluss
-07.12.2016
-07.12.2016
-
-Inkrafttreten
-01.01.2017
-01.01.2017
-
-Änderung
-aufgehoben
-geändert
-
-Quelle Publikation
-BO/Abl. 51/2016
-BO/Abl. 51/2016
+[^1]: In der vorliegenden Verordnung gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann oder Frau.
