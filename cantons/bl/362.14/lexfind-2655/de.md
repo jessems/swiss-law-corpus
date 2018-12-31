@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362.14"
 title: "Verordnung über die Finanzierung von Pflegeleistungen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/9534/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/9536/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2655"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Finanzierung von Pflegeleistungen
-Vom 22. Februar 2011 (Stand 1. Januar 2018)
+Vom 22. Februar 2011 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kanton Basel-Landschaft,
 gestützt auf § 74 der Verfassung des Kantons Basel-Landschaft vom 17. Mai
@@ -26,24 +26,24 @@ beschliesst:
 Anrechenbare Normkosten für Alters- und Pflegeheime
 1
 Die anrechenbaren Normkosten gemäss § 15c EG KVG betragen für Pflegeleistungen in Alters- und Pflegeheimen pro Tag:
-a. * in der Pflegebedarfsstufe 1 CHF 23.15,
-b. * in der Pflegebedarfsstufe 2 CHF 34.70,
-c. * in der Pflegebedarfsstufe 3 CHF 57.85,
-d. * in der Pflegebedarfsstufe 4 CHF 80.95,
-e. * in der Pflegebedarfsstufe 5 CHF 104.10,
-f. * in der Pflegebedarfsstufe 6 CHF 127.25,
-g. * in der Pflegebedarfsstufe 7 CHF 150.35,
-h. * in der Pflegebedarfsstufe 8 CHF 173.50,
-i. * in der Pflegebedarfsstufe 9 CHF 196.65,
-j. * in der Pflegebedarfsstufe 10 CHF 219.75,
-k. * in der Pflegebedarfsstufe 11 CHF 242.90,
-l. * in der Pflegebedarfsstufe 12 CHF 266.05.
+a. * in der Pflegebedarfsstufe 1 CHF 25.95,
+b. * in der Pflegebedarfsstufe 2 CHF 38.95,
+c. * in der Pflegebedarfsstufe 3 CHF 64.90,
+d. * in der Pflegebedarfsstufe 4 CHF 90.85,
+e. * in der Pflegebedarfsstufe 5 CHF 116.80,
+f. * in der Pflegebedarfsstufe 6 CHF 142.75,
+g. * in der Pflegebedarfsstufe 7 CHF 168.70,
+h. * in der Pflegebedarfsstufe 8 CHF 194.65,
+i. * in der Pflegebedarfsstufe 9 CHF 220.60,
+j. * in der Pflegebedarfsstufe 10 CHF 246.55,
+k. * in der Pflegebedarfsstufe 11 CHF 272.50,
+l. * in der Pflegebedarfsstufe 12 CHF 298.45.
 § 1bis *
 Erhöhter Pflegebedarf
 1
 Der Pflegebedarf einer Bewohnerin oder eines Bewohners eines Alters- und
 Pflegeheims, welcher 240 Minuten pro Tag übersteigt, wird nach Aufwand mit
-CHF 69.40 pro Stunde abgegolten. *
+CHF 77.85 pro Stunde abgegolten. *
 2
 Der Kanton trägt die dadurch entstehenden Kosten, abzüglich des Beitrags
 des Krankenversicherers und der versicherten Person. *
@@ -547,6 +547,136 @@ geändert
 
 GS 2018.035
 
+13.11.2018
+
+01.01.2019
+
+§ 1 Abs. 1, lit. a.
+
+geändert
+
+GS 2018.072
+
+13.11.2018
+
+01.01.2019
+
+§ 1 Abs. 1, lit. b.
+
+geändert
+
+GS 2018.072
+
+13.11.2018
+
+01.01.2019
+
+§ 1 Abs. 1, lit. c.
+
+geändert
+
+GS 2018.072
+
+13.11.2018
+
+01.01.2019
+
+§ 1 Abs. 1, lit. d.
+
+geändert
+
+GS 2018.072
+
+13.11.2018
+
+01.01.2019
+
+§ 1 Abs. 1, lit. e.
+
+geändert
+
+GS 2018.072
+
+13.11.2018
+
+01.01.2019
+
+§ 1 Abs. 1, lit. f.
+
+geändert
+
+GS 2018.072
+
+13.11.2018
+
+01.01.2019
+
+§ 1 Abs. 1, lit. g.
+
+geändert
+
+GS 2018.072
+
+13.11.2018
+
+01.01.2019
+
+§ 1 Abs. 1, lit. h.
+
+geändert
+
+GS 2018.072
+
+13.11.2018
+
+01.01.2019
+
+§ 1 Abs. 1, lit. i.
+
+geändert
+
+GS 2018.072
+
+13.11.2018
+
+01.01.2019
+
+§ 1 Abs. 1, lit. j.
+
+geändert
+
+GS 2018.072
+
+13.11.2018
+
+01.01.2019
+
+§ 1 Abs. 1, lit. k.
+
+geändert
+
+GS 2018.072
+
+13.11.2018
+
+01.01.2019
+
+§ 1 Abs. 1, lit. l.
+
+geändert
+
+GS 2018.072
+
+13.11.2018
+
+01.01.2019
+
+§ 1bis Abs. 1
+
+geändert
+
+GS 2018.072
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0396
@@ -626,6 +756,16 @@ geändert
 
 GS 2018.035
 
+§ 1 Abs. 1, lit. a.
+
+13.11.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.072
+
 § 1 Abs. 1, lit. b.
 
 01.12.2015
@@ -645,6 +785,16 @@ GS 2015.077
 geändert
 
 GS 2018.035
+
+§ 1 Abs. 1, lit. b.
+
+13.11.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.072
 
 § 1 Abs. 1, lit. c.
 
@@ -666,6 +816,16 @@ geändert
 
 GS 2018.035
 
+§ 1 Abs. 1, lit. c.
+
+13.11.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.072
+
 § 1 Abs. 1, lit. d.
 
 01.12.2015
@@ -685,6 +845,16 @@ GS 2015.077
 geändert
 
 GS 2018.035
+
+§ 1 Abs. 1, lit. d.
+
+13.11.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.072
 
 § 1 Abs. 1, lit. e.
 
@@ -706,6 +876,16 @@ geändert
 
 GS 2018.035
 
+§ 1 Abs. 1, lit. e.
+
+13.11.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.072
+
 § 1 Abs. 1, lit. f.
 
 01.12.2015
@@ -725,6 +905,16 @@ GS 2015.077
 geändert
 
 GS 2018.035
+
+§ 1 Abs. 1, lit. f.
+
+13.11.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.072
 
 § 1 Abs. 1, lit. g.
 
@@ -746,6 +936,16 @@ geändert
 
 GS 2018.035
 
+§ 1 Abs. 1, lit. g.
+
+13.11.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.072
+
 § 1 Abs. 1, lit. h.
 
 01.12.2015
@@ -765,6 +965,16 @@ GS 2015.077
 geändert
 
 GS 2018.035
+
+§ 1 Abs. 1, lit. h.
+
+13.11.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.072
 
 § 1 Abs. 1, lit. i.
 
@@ -786,6 +996,16 @@ geändert
 
 GS 2018.035
 
+§ 1 Abs. 1, lit. i.
+
+13.11.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.072
+
 § 1 Abs. 1, lit. j.
 
 01.12.2015
@@ -805,6 +1025,16 @@ GS 2015.077
 geändert
 
 GS 2018.035
+
+§ 1 Abs. 1, lit. j.
+
+13.11.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.072
 
 § 1 Abs. 1, lit. k.
 
@@ -826,6 +1056,16 @@ geändert
 
 GS 2018.035
 
+§ 1 Abs. 1, lit. k.
+
+13.11.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.072
+
 § 1 Abs. 1, lit. l.
 
 01.12.2015
@@ -836,6 +1076,23 @@ geändert
 
 GS 2015.077
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0396
+
+362.14
+
+6
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 1 Abs. 1, lit. l.
 
 22.05.2018
@@ -845,6 +1102,16 @@ GS 2015.077
 geändert
 
 GS 2018.035
+
+§ 1 Abs. 1, lit. l.
+
+13.11.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.072
 
 § 1bis
 
@@ -875,6 +1142,16 @@ GS 2018.020
 geändert
 
 GS 2018.035
+
+§ 1bis Abs. 1
+
+13.11.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.072
 
 § 1bis Abs. 2
 
@@ -945,23 +1222,6 @@ GS 2015.078
 geändert
 
 GS 2015.078
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0396
-
-362.14
-
-6
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 1a Abs. 2
 
