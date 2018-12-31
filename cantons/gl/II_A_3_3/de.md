@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/1807/show_as_json"
+version: "2019-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/2075/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Organisation des Regierungsrates und der Verwaltung
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.01.2016)
+Vom 21.03.2006 (Stand 01.01.2019)
 
 Der Regierungsrat,
 
@@ -629,6 +629,7 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
 
 - a. Departementssekretariat
   -  Beschwerdewesen
+  -  Zivilstandsinspektorat
 - b. Hauptabteilung Kantonspolizei
   -  Abteilung Spezialdienste
   -  Abteilung Regionalpolizei
@@ -645,7 +646,8 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
   -  Abteilung Migration und Passbüro
   -  Strassenverkehrs- und Schifffahrtsamt
   -  Betreibungs- und Konkursamt
-  -  Zivilstandsamt und Zivilstands- und Bürgerrechtsdienst (Zivilstandsinspektorat)
+  -  Zivilstands- und Bürgerrechtsdienst
+  -  Zivilstandsamt
 - e. Hauptabteilung Staats- und Jugendanwaltschaft (gemäss Art. 25 Abs. 1 RVOG administrativ zugewiesen)
   -  Abteilung Allgemeines
   -  Abteilung Verkehr und Übertretungen
@@ -717,6 +719,9 @@ SBE IX/6 318
 | 24.06.2015 | 01.01.2016 | Art. A2-5 Abs. 1, c., 2.2. | geändert | SBE 2015 36 |
 | 02.07.2015 | 01.08.2015 | Art. A1-3 Abs. 1, q. | eingefügt | SBE 2015 25 |
 | 02.07.2015 | 01.08.2015 | Art. A2-3 Abs. 1, b., 0.5. | eingefügt | SBE 2015 25 |
+| 18.12.2018 | 01.01.2019 | Art. A2-6 Abs. 1, a., 0.2. | eingefügt | SBE 2018 51 |
+| 18.12.2018 | 01.01.2019 | Art. A2-6 Abs. 1, d., 5. | geändert | SBE 2018 51 |
+| 18.12.2018 | 01.01.2019 | Art. A2-6 Abs. 1, d., 5.1. | eingefügt | SBE 2018 51 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -775,6 +780,9 @@ SBE IX/6 318
 | Art. A2-5 Abs. 1, d., 4. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 | Art. A2-6 | 25.01.2011 | 01.02.2011 | totalrevidiert | SBE XII/1 8 |
 | Art. A2-6 | 10.01.2013 | 01.01.2013 | totalrevidiert | SBE 2013 01 |
+| Art. A2-6 Abs. 1, a., 0.2. | 18.12.2018 | 01.01.2019 | eingefügt | SBE 2018 51 |
+| Art. A2-6 Abs. 1, d., 5. | 18.12.2018 | 01.01.2019 | geändert | SBE 2018 51 |
+| Art. A2-6 Abs. 1, d., 5.1. | 18.12.2018 | 01.01.2019 | eingefügt | SBE 2018 51 |
 | Art. A2-6 Abs. 1, f., 0.3. | 05.11.2013 | 01.01.2014 | geändert | SBE 2013 42 |
 | Art. A2-6 Abs. 1, f., 0.4. | 05.11.2013 | 01.01.2014 | geändert | SBE 2013 42 |
 
