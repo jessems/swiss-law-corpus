@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "632.1"
 title: "Steuergesetz"
 lang: "de"
-version: "2017-11-11"
-source: "https://www.lexfind.ch/tolv/107098/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/107103/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20298"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Kanton Zug
 632.1
 
 Steuergesetz
-Vom 25. Mai 2000 (Stand 11. November 2017)
+Vom 25. Mai 2000 (Stand 1. Januar 2019)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 15 und § 74 der Kantonsverfassung1), *
@@ -225,9 +225,9 @@ hafte Eheteil für sein gesamtes Einkommen und Vermögen steuerpflichtig;
 vorbehalten bleiben auch in diesen Fällen die auf eine ausserkantonale Lie­
 genschaft oder Betriebsstätte entfallenden Einkommens­ und Vermögens­
 werte oder eine Einschränkung durch ein Doppelbesteuerungsabkommen.
-Für den Steuersatz ist unter Anwendung des Verheiratetentarifs und der So­
-zialabzüge für Verheiratete auf das gesamte eheliche Einkommen und Ver­
-mögen abzustellen.
+Für den Steuersatz ist unter Anwendung des Verheiratetentarifs und der
+Sozialabzüge für Verheiratete auf das gesamte eheliche Einkommen und
+Vermögen abzustellen.
 3
 Einkommen und Vermögen von Kindern unter elterlicher Sorge werden
 bis zum Beginn des Jahres, in dem sie volljährig werden, der Inhaberin oder
@@ -4032,10 +4032,10 @@ Die von der kantonalen Steuerverwaltung bei der Einkommens­ oder
 Gewinnsteuerveranlagung festgelegten Grundlagen sind für die Veranla­
 gung der Grundstückgewinnsteuer verbindlich.
 4
-Das Grundbuch­ und Vermessungsamt hat aus seinen Akten Auskunft zu
-erteilen. Es meldet dem zuständigen Grundstückgewinnsteueramt diejeni­
-gen Rechtsgeschäfte, die nicht durch eine gemeindliche Urkundsperson ver­
-urkundet wurden. *
+Das Amt für Grundbuch und Geoinformation (AGG) hat aus seinen Akten
+Auskunft zu erteilen. Es meldet dem zuständigen Grundstückgewinnsteuer­
+amt diejenigen Rechtsgeschäfte, die nicht durch eine gemeindliche Ur­
+kundsperson verurkundet wurden. *
 § 188
 Grundstücke
 1
@@ -6049,22 +6049,27 @@ GS 2015/042
 Beschluss
 31.08.2017
 31.08.2017
+02.10.2018
 
 Inkrafttreten
 11.11.2017
 11.11.2017
+01.01.2019
 
 Element
 § 138
 § 138 Abs. 3
+§ 187 Abs. 4
 
 Änderung
 Titel geändert
 eingefügt
+geändert
 
 GS Fundstelle
 GS 2017/047
 GS 2017/047
+GS 2018/060
 
 109
 
@@ -6899,6 +6904,7 @@ Element
 § 171 Abs. 2
 § 187 Abs. 4
 § 187 Abs. 4
+§ 187 Abs. 4
 § 189 Abs. 2, b)
 § 189 Abs. 2, c)
 § 190 Abs. 1, c)
@@ -6927,7 +6933,6 @@ Element
 § 231 Abs. 2
 § 231 Abs. 3
 § 243bis
-§ 243ter
 
 114
 
@@ -6942,6 +6947,7 @@ Beschluss
 30.03.2006
 30.03.2006
 29.08.2006
+02.10.2018
 25.06.2015
 29.05.2008
 30.03.2006
@@ -6970,7 +6976,6 @@ Beschluss
 25.08.2011
 25.08.2011
 30.03.2006
-25.08.2011
 
 Inkrafttreten
 01.01.2016
@@ -6983,6 +6988,7 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2007
+01.01.2019
 01.01.2016
 01.01.2009
 01.01.2007
@@ -7011,7 +7017,6 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2007
-01.01.2012
 
 Änderung
 geändert
@@ -7019,6 +7024,7 @@ aufgehoben
 eingefügt
 totalrevidiert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -7052,7 +7058,6 @@ eingefügt
 geändert
 geändert
 eingefügt
-eingefügt
 
 GS Fundstelle
 GS 2015/042
@@ -7065,6 +7070,7 @@ GS 28, 859
 GS 28, 859
 GS 28, 859
 GS 28, 779
+GS 2018/060
 GS 2015/042
 GS 29, 989
 GS 28, 859
@@ -7093,26 +7099,30 @@ GS 31, 289
 GS 31, 289
 GS 31, 289
 GS 28, 859
-GS 31, 289
 
 632.1
 Element
+§ 243ter
 § 243quater
 § 243quinquies
 
 Beschluss
 25.08.2011
+25.08.2011
 25.06.2015
 
 Inkrafttreten
+01.01.2012
 01.01.2012
 01.01.2016
 
 Änderung
 eingefügt
 eingefügt
+eingefügt
 
 GS Fundstelle
+GS 31, 289
 GS 31, 289
 GS 2015/042
 
