@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "740.3"
 title: "Gesetz über die Wasserbaumassnahmen an der Sarneraa Alpnach"
 lang: "de"
-version: "2016-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/740.3/versions/1231/show_as_json"
+version: "2019-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/740.3/versions/1341/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13929"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Wasserbaumassnahmen an der Sarneraa Alpnach
 
-vom 27.05.2015 (Stand 01.01.2016)
+vom 27.05.2015 (Stand 01.01.2019)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -103,9 +103,15 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat wird ermächtigt, im Rahmen des Kostenvoranschlags bauliche Änderungen zu beschliessen, soweit sie aus betrieblichen oder anderen Gründen notwendig sind.
 
+###### Art. 10a \* Finanzierung
+
+<sup>1</sup> Die Finanzierung des Gesamtprojekts Sarneraa Alpnach erfolgt aus den Mitteln, welche mit der zweckgebundenen Staatssteuer von 0,1 Einheiten für das Projekt Hochwassersicherheit Sarneraatal erhoben werden; Art. 8 des Gesetzes über die Planung, den Bau und die Finanzierung des Projekts Hochwassersicherheit Sarneraatal[^9] gilt sinngemäss auch für die Finanzierung der Wasserbaumassnahmen an der Sarneraa Alpnach.
+
+<sup>2</sup> Die Finanzierungskosten richten sich nach Art. 8 Abs. 3 des Gesetzes über die Planung, den Bau und die Finanzierung des Projekts Hochwassersicherheit Sarneraatal.
+
 ###### Art. 11 Ergänzendes Recht
 
-<sup>1</sup> Für die Durchführung des Gesamtprojekts gelten die Bestimmungen des Wasserbaugesetzes[^9] und der Wasserbauverordnung[^10] sinngemäss.
+<sup>1</sup> Für die Durchführung des Gesamtprojekts gelten die Bestimmungen des Wasserbaugesetzes[^10] und der Wasserbauverordnung[^11] sinngemäss.
 
 <sup>2</sup> Der Regierungsrat regelt die erforderlichen Einzelheiten in Ausführungsbestimmungen.
 
@@ -121,6 +127,10 @@ Ursprüngliches Inkraftreten: 1. Januar 2016 (OGS 2015, 40)
 
 Berichtigung von Art. 1 Abs. 1 und 2 gestützt auf Art. 11b des Publikationsgesetzes durch die Redaktionskommission vom 12. Juni 2017 (OGS 2017, 38)
 
+Geändert durch:
+
+- Nachtrag vom 27. Dezember 2018 (OGS 2018, 50), Botschaft und Vorlage des Regierungsrats vom 13. November 2018, Kantonsratssitzungen vom 5. und 17. Dezember 2018 (22.18.12), in Kraft seit 1. Januar 2019 (OGS 2019, 8)
+
 OGS 2015, 29
 
 # Änderungstabelle - Nach Beschluss
@@ -128,12 +138,14 @@ OGS 2015, 29
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 27.05.2015 | 01.01.2016 | Erlass | Erstfassung | OGS 2015, 29 |
+| 27.12.2018 | 01.01.2019 | Art. 10a | eingefügt | OGS 2018, 50 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.05.2015 | 01.01.2016 | Erstfassung | OGS 2015, 29 |
+| Art. 10a | 27.12.2018 | 01.01.2019 | eingefügt | OGS 2018, 50 |
 
 [^1]: GDB 101.0
 [^2]: Änderung des Ausdrucks "naturnaher" in "zweckmässig" aufgrund der Berichtigung der Redaktionskommission vom 12. Juni 2017 (OGS 2017, 38 = ABl 2017, 1016)
@@ -143,5 +155,6 @@ OGS 2015, 29
 [^6]: Konzession zur Ausnützung der Wasserkraft der Sarneraa in Sarnen und Alpnach (Kraftwerk Sarneraa) vom 21. Dezember 2004 (GDB 752.52)
 [^7]: GDB 740.1
 [^8]: GDB 740.11
-[^9]: GDB 740.1
-[^10]: GDB 740.11
+[^9]: GDB 740.2
+[^10]: GDB 740.1
+[^11]: GDB 740.11
