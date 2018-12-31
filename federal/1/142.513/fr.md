@@ -4,8 +4,8 @@ sr: "142.513"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/303"
 title: "Ordonnance du 12 avril 2006 sur le système d'information central sur la migration (Ordonnance SYMIC)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20180101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 sur le système d’information central sur la migration
 (Ordonnance SYMIC)
-du 12 avril 2006 (Etat le 1er janvier 2018)
+du 12 avril 2006 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 20 juin 2003 sur le système d’information commun aux
@@ -61,11 +61,9 @@ a.
 
 données du domaine des étrangers: les données qui sont traitées dans le
 cadre de l’exécution des tâches conformément aux actes législatifs suivants:
-1.2 la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)3,
+1.2 la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration
+(LEI)3,
 2.4 la loi du 20 juin 2014 sur la nationalité suisse (LN)5,
-3. l’accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la
-Communauté européenne et ses Etats membres, d’autre part, sur la libre
-circulation des personnes6,
 
 RO 2006 1945
 1
@@ -74,7 +72,9 @@ RS 142.51
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5615).
 3
-RS 142.20
+RS 142.20. Le titre a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la
+LF du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de
+cette mod. dans tout le texte.
 4
 Nouvelle teneur selon le ch. II 3 de l’annexe à l’O du 17 juin 2016 sur la nationalité, en
 vigueur depuis le 1er janv. 2018 (RO 2016 2577).
@@ -84,12 +84,16 @@ RS 141.0
 1
 
 142.513
+3.
 4.
 5.8
 b.
 
 Migration
 
+l’accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la
+Communauté européenne et ses Etats membres, d’autre part, sur la libre
+circulation des personnes6,
 l’accord du 21 juin 2001 modifiant la Convention instituant l’Association européenne de Libre-Echange (AELE)7,
 les accords d’association à Schengen et à Dublin; ces accords sont mentionnés à l’annexe 4;
 
@@ -131,10 +135,6 @@ Structure du SYMIC
 a.13 …
 b.
 
-un système de gestion électronique de dossiers personnels et de la documentation (eDossier).
-
-2 La recherche dans le SYMIC induit une consultation en ligne du RIPOL.14
-
 6
 7
 8
@@ -145,6 +145,8 @@ un système de gestion électronique de dossiers personnels et de la documentati
 13
 
 2
+
+un système de gestion électronique de dossiers personnels et de la documentation (eDossier).
 
 RS 0.142.112.681
 RS 0.632.31
@@ -163,6 +165,7 @@ visas et sur le système national d’information sur les visas, avec effet au 2
 
 O SYMIC
 
+2 La recherche dans le SYMIC induit une consultation en ligne du RIPOL.14
 3 A des fins de facturation, le SYMIC dispose d’une interface avec le système
 
 d’informations financières utilisé par le Secrétariat d’Etat aux migrations (SEM).15
@@ -195,11 +198,8 @@ b.
 
 le numéro personnel;
 
-c.16
-
-le numéro d’assuré au sens de l’art. 50c de la loi fédérale du 20 décembre
+c.16 le numéro d’assuré au sens de l’art. 50c de la loi fédérale du 20 décembre
 1946 sur l’assurance-vieillesse et survivants17 (numéro d’assuré AVS).
-
 3 L’annexe 1 définit de manière exhaustive les données traitées dans le SYMIC ainsi
 
 que les droits et les niveaux d’accès.
@@ -218,6 +218,7 @@ Annonce des autorités cantonales et communales
 1 Les autorités cantonales et communales chargées des questions relatives aux étran-
 
 gers annoncent sans tarder:
+a.
 
 14
 
@@ -226,13 +227,7 @@ gers annoncent sans tarder:
 17
 18
 
-a.
-
 les autorisations initiales de séjour ainsi que leur renouvellement, leur modification ou leur révocation;
-
-b.
-
-les transformations des autorisations de courte durée;
 
 Nouvelle teneur selon le ch. I 6 de l’O du 15 oct. 2008 sur les adaptations découlant de la
 LF sur les systèmes d’information de police de la Confédération, en vigueur depuis le
@@ -250,6 +245,10 @@ Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 
 142.513
 
 Migration
+
+b.
+
+les transformations des autorisations de courte durée;
 
 c.
 
@@ -289,10 +288,7 @@ k.
 
 les changements et les rectifications d’identité;
 
-l.19
-
-…
-
+l.19 …
 m. les travailleurs détachés au sens de l’art. 1 de la loi fédérale du 8 octobre
 1999 sur les travailleurs détachés20, ainsi que les autres travailleurs et les
 indépendants qui ne doivent pas justifier d’une autorisation de séjour ou de
@@ -333,7 +329,6 @@ Annonce de données personnelles par d’autres services
 19
 20
 21
-22
 
 4
 
@@ -342,8 +337,6 @@ Abrogée par le ch. I 1 de l’O du 22 oct. 2008 (Schengen et Dublin), avec effe
 RS 823.20
 Nouvelle teneur du renvoi selon le ch. I 1 de l’O du 22 oct. 2008 (Schengen et Dublin), en
 vigueur depuis le 12 déc. 2008 (RO 2008 5421).
-Nouvelle teneur selon le ch. I 1 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur
-depuis le 12 déc. 2008 (RO 2008 5421).
 
 142.513
 
@@ -352,11 +345,11 @@ O SYMIC
 a.23 le Secrétariat d’Etat du Département fédéral des affaires étrangères (DFAE),
 les représentations suisses à l’étranger ainsi que les missions: conformément
 aux directives du SEM, les données personnelles relatives aux visas délivrés
-pour autant que ces données soient nécessaires à l’exécution des tâches prescrites par la LEtr et les accords d’association à Schengen;
+pour autant que ces données soient nécessaires à l’exécution des tâches prescrites par la LEI24 et les accords d’association à Schengen;
 b.
 
 les postes frontière: les données personnelles relatives aux refoulements et à
-l’octroi de visas exceptionnels; le SEM24 édicte les directives à ce sujet;
+l’octroi de visas exceptionnels; le SEM25 édicte les directives à ce sujet;
 
 c.
 
@@ -367,7 +360,7 @@ séjour est nécessaire.
 2 Le SEM peut recueillir des informations sur les étrangers qui ont quitté la Suisse
 ou n’y ont aucun lieu de résidence connu et qui ne s’acquittent pas de leurs obligations de droit public ou de leurs dettes alimentaires.
 
-Art. 6a25
+Art. 6a26
 Art. 7
 
 Procédure d’annonce et enregistrement des données
@@ -392,17 +385,22 @@ sous la forme papier au moyen d’un formulaire d’annonce.
 
 être communiquées par voie informatique et de quelle manière elles doivent être
 vérifiées avant leur transmission en ligne (tests de plausibilité).
-3 Il enregistre immédiatement les données communiquées dans le SYMIC.26
+3 Il enregistre immédiatement les données communiquées dans le SYMIC.27
 
+22
 23
 24
-
 25
 
 26
 
+27
+
+Nouvelle teneur selon le ch. I 1 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur
+depuis le 12 déc. 2008 (RO 2008 5421).
 Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 15 avr. 2017
 (RO 2017 2177).
+RS 142.20
 La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
 l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
@@ -415,7 +413,7 @@ Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1e
 5
 
 142.513
-Art. 827
+Art. 828
 
 Migration
 
@@ -436,14 +434,14 @@ Données relevant du domaine des étrangers
 Le SEM peut accorder aux autorités ci-après un accès direct par procédure d’appel
 aux données relevant du domaine des étrangers:
 
-27
-
 28
+
 29
 30
-
 31
+
 32
+33
 
 6
 
@@ -458,12 +456,12 @@ dans le domaine des étrangers, ainsi que les autorités cantonales et communale
 b.
 
 les services suivants de l’Office fédéral de la police (fedpol):
-1.28 le Service juridique, exclusivement pour décider de mesures d’éloignement pour sauvegarder la sûreté intérieure et extérieure de la Suisse
+1.29 le Service juridique, exclusivement pour décider de mesures d’éloignement pour sauvegarder la sûreté intérieure et extérieure de la Suisse
 conformément à la loi fédérale du 21 mars 1997 instituant des mesures
-visant au maintien de la sûreté intérieure (LMSI)29;
-2.30 le service chargé de la gestion du RIPOL, exclusivement pour l’identification des personnes dans le cadre du contrôle des saisies RIPOL au
-sens de l’ordonnance RIPOL du 15 oct. 200831,
-3.32 les services chargés de la correspondance Interpol et la division Centrale d’engagement, exclusivement pour l’identification de personnes
+visant au maintien de la sûreté intérieure (LMSI)30;
+2.31 le service chargé de la gestion du RIPOL, exclusivement pour l’identification des personnes dans le cadre du contrôle des saisies RIPOL au
+sens de l’ordonnance RIPOL du 15 oct. 200832,
+3.33 les services chargés de la correspondance Interpol et la division Centrale d’engagement, exclusivement pour l’identification de personnes
 dans le domaine de l’échange d’informations policières aux niveaux
 intercantonal et international, notamment dans le cadre de la coopération avec l’office européen de police (Europol), et pour l’examen des
 mesures d’éloignement destinées à sauvegarder la sûreté intérieure et
@@ -486,7 +484,7 @@ O SYMIC
 
 142.513
 
-4.33 les services compétents de la Police judiciaire fédérale, exclusivement:
+4.34 les services compétents de la Police judiciaire fédérale, exclusivement:
 – pour l’identification des personnes dans le cadre de l’entraide
 administrative, lors d’enquêtes de la police de sûreté et de la police
 judiciaire, et dans le domaine de l’échange intercantonal et international d’informations policières,
@@ -495,23 +493,22 @@ d’un programme de protection des témoins et pour l’établissement
 d’une analyse des risques,
 5. le service compétent en matière de documents d’identité et de recherches de personnes disparues, exclusivement pour les recherches
 concernant la résidence des personnes,
-6.34 le service chargé de la gestion d’AFIS, exclusivement pour l’identification de personnes au sens de l’art. 102, al. 1 LEtr35,
+6.35 le service chargé de la gestion d’AFIS, exclusivement pour l’identification de personnes au sens de l’art. 102, al. 1 LEI36,
 7. le service en charge du Bureau de communication en matière de blanchiment d’argent, exclusivement en vue de l’identification des personnes et de leur statut légal en relation avec ses obligations légales de
 lutte contre le blanchiment d’argent, la criminalité organisée et le financement du terrorisme selon l’art. 23 de la loi fédérale du 10 octobre
-1997 sur le blanchiment d’argent36;
-c.37 les services suivants de l’Office fédéral de la justice (OFJ):
+1997 sur le blanchiment d’argent37;
+c.38 les services suivants de l’Office fédéral de la justice (OFJ):
 1. la Division de l’entraide judiciaire internationale, en relation avec la
 procédure d’entraide judiciaire internationale conformément à la loi
 fédérale du 20 mars 1981 sur l’entraide internationale en matière
-pénale38,
+pénale39,
 2. le Domaine de direction Droit privé, en relation avec la procédure régie
 par la loi fédérale du 21 décembre 2007 sur l’enlèvement international
 d’enfants et les Conventions de La Haye sur la protection des enfants et
-des adultes (LF-EEA)39;
-d.40 le Tribunal administratif fédéral pour l’instruction des recours conformément à la LEtr;
+des adultes (LF-EEA)40;
+d.41 le Tribunal administratif fédéral pour l’instruction des recours conformément à la LEI;
 e.
 
-33
 34
 35
 36
@@ -519,6 +516,7 @@ e.
 38
 39
 40
+41
 
 les postes frontière des polices cantonales et le Corps des gardes-frontière
 pour qu’ils puissent procéder aux contrôles d’identité et à l’établissement de
@@ -547,7 +545,7 @@ les représentations suisses à l’étranger et les missions, pour qu’elles p
 procéder à l’examen des demandes de visa et accomplir les tâches qui leur
 incombent en vertu du droit de la nationalité;
 
-g.41 le Secrétariat d’Etat, la Direction politique et la Direction consulaire du
+g.42 le Secrétariat d’Etat, la Direction politique et la Direction consulaire du
 DFAE, pour qu’ils puissent procéder à l’examen des demandes de visa relevant de la compétence du département;
 h.
 
@@ -563,25 +561,24 @@ j.
 
 les commissions tripartites prévues comme organes de contrôle et visées à
 l’art. 7, al. 1, let. b, de la loi fédérale du 8 octobre 1999 sur les travailleurs
-détachés42, pour les tâches définies à l’art. 11 de l’ordonnance du 21 mai
-2003 sur les travailleurs détachés en Suisse43;
+détachés43, pour les tâches définies à l’art. 11 de l’ordonnance du 21 mai
+2003 sur les travailleurs détachés en Suisse44;
 
-k.44 les offices de l’état civil, les autorités cantonales de surveillance de l’état
+k.45 les offices de l’état civil, les autorités cantonales de surveillance de l’état
 civil et l’Office fédéral de l’état civil, à des fins d’identification des personnes en relation avec des événements de l’état civil, en vue de la célébration d’un mariage ou de l’enregistrement d’un partenariat et pour empêcher
-le contournement du droit des étrangers visé aux art. 97a, al. 1, du code civil45 et 6, al. 2, de la loi du 18 juin 2004 sur le partenariat46;
+le contournement du droit des étrangers visé aux art. 97a, al. 1, du code civil46 et 6, al. 2, de la loi du 18 juin 2004 sur le partenariat47;
 l.
 
 les services cantonaux de coordination asile et réfugiés, exclusivement pour
-l’octroi de l’aide sociale en vertu de la LAsi47;
+l’octroi de l’aide sociale en vertu de la LAsi48;
 
-m.48 les services chargés des registres au sens de l’art. 2 de la loi du 23 juin 2006
-sur l’harmonisation de registres49 dans le cadre de l’harmonisation des registres et de la mise à jour du numéro d’assuré AVS;
-n.50 le Service de renseignement de la Confédération (SRC): exclusivement pour
+m.49 les services chargés des registres au sens de l’art. 2 de la loi du 23 juin 2006
+sur l’harmonisation de registres50 dans le cadre de l’harmonisation des registres et de la mise à jour du numéro d’assuré AVS;
+n.51 le Service de renseignement de la Confédération (SRC): exclusivement pour
 examiner des mesures d’éloignement en vue de sauvegarder la sûreté intérieure et extérieure de la Suisse, conformément à la LMSI.
 
-41
-
 42
+
 43
 44
 45
@@ -590,6 +587,7 @@ examiner des mesures d’éloignement en vue de sauvegarder la sûreté intérie
 48
 49
 50
+51
 
 8
 
@@ -613,7 +611,7 @@ de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
 
 O SYMIC
 
-o.51 l’Administration fédérale des contributions pour qu’elle puisse accomplir les
+o.52 l’Administration fédérale des contributions pour qu’elle puisse accomplir les
 tâches liées:
 1. au prélèvement de la taxe sur la valeur ajoutée portant sur les prestations que les assujettis fournissent à titre onéreux sur le territoire suisse
 (impôt grevant les opérations réalisées sur le territoire suisse) et sur
@@ -622,15 +620,16 @@ prestations fournies par une entreprise ayant son siège à l’étranger
 (impôt sur les acquisitions), ainsi qu’à l’application de l’impôt anticipé,
 2. à l’exécution de procédures pénales, ainsi que de procédures d’entraide
 administrative et judiciaire;
-p.52 l’Administration fédérale des douanes pour qu’elle puisse accomplir les
-tâches liées au prélèvement de la taxe sur la valeur ajoutée portant sur
-l’importation de biens (impôt sur les importations);
-q.53 la Section antifraude douanière, dans le cadre de l’accomplissement de ses
-tâches exclusivement liées à l’identification des personnes;
-r.54 l’Office fédéral des assurances sociales, pour qu’il puisse accomplir les
+p.53 l’Administration fédérale des douanes (AFD) pour accomplir les tâches
+liées:
+1. au prélèvement de la taxe sur la valeur ajoutée portant sur l’importation
+de biens (impôt sur les importations),
+2. à l’identification des personnes dans le domaine de la division principale Antifraude douanière;
+q.54 …
+r.55 l’Office fédéral des assurances sociales, pour qu’il puisse accomplir les
 tâches qui lui incombent:
 1. en tant qu’autorité compétente en matière d’entraide administrative
-conformément à l’art. 76, par. 2, du règlement (CE) no 883/200455,
+conformément à l’art. 76, par. 2, du règlement (CE) no 883/200456,
 2. en tant qu’organisme de liaison dans la mise en œuvre de l’entraide
 administrative en matière de prestations familiales conformément aux
 art. 67 à 69 du règlement (CE) no 883/2004.
@@ -643,24 +642,22 @@ Le SEM peut accorder aux autorités ci-après un accès direct par procédure d�
 aux données relevant du domaine de l’asile:
 a.
 
-51
 52
 53
 54
 55
+56
 
 les autorités cantonales et communales chargées des questions relatives aux
 étrangers, les autorités cantonales et communales de police et les services de
 coordination asile et réfugiés ainsi que les autorités compétentes en matière
 d’emploi, pour qu’ils puissent accomplir les tâches qui leur incombent dans
-le domaine de l’asile, ainsi que les autorités cantonales et communales de
-police, pour qu’elles puissent procéder à l’identification de personnes;
 Introduite par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011
 (RO 2011 5197).
-Introduite par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011
-(RO 2011 5197).
-Introduite par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011
-(RO 2011 5197).
+Introduite par le ch. I de l’O du 16 nov. 2011 (RO 2011 5197). Nouvelle teneur selon le
+ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4569).
+Introduite par le ch. I de l’O du 16 nov. 2011 (RO 2011 5197). Abrogée par le ch. I de
+l’O du 21 nov. 2018, avec effet au 1er janv. 2019 (RO 2018 4569).
 Introduite par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015
 (RO 2015 3047).
 Règlement (CE) no 883/2004 du Parlement européen et du Conseil du 29 avril 2004
@@ -671,21 +668,24 @@ p. 27.
 9
 
 142.513
-b.
 
 Migration
 
+le domaine de l’asile, ainsi que les autorités cantonales et communales de
+police, pour qu’elles puissent procéder à l’identification de personnes;
+b.
+
 les services suivants de fedpol:
-1.56 le Service juridique, exclusivement pour décider de mesures d’éloignement pour sauvegarder la sûreté intérieure et extérieure de la Suisse
+1.57 le Service juridique, exclusivement pour décider de mesures d’éloignement pour sauvegarder la sûreté intérieure et extérieure de la Suisse
 conformément à la LMSI;
-2.57 le service chargé de la gestion du RIPOL, exclusivement pour l’identification des personnes dans le cadre du contrôle des saisies RIPOL au
-sens de l’ordonnance RIPOL du 15 octobre 200858,
+2.58 le service chargé de la gestion du RIPOL, exclusivement pour l’identification des personnes dans le cadre du contrôle des saisies RIPOL au
+sens de l’ordonnance RIPOL du 15 octobre 200859,
 3. les services chargés de la correspondance Interpol et la centrale
 d’engagement, exclusivement pour l’identification des personnes dans
 le cadre de tâches relatives à l’échange intercantonal et international
 d’informations policières, notamment dans le cadre de la collaboration
 avec Europol,
-4.59 les services compétents de la Police judiciaire fédérale, exclusivement:
+4.60 les services compétents de la Police judiciaire fédérale, exclusivement:
 – pour l’identification des personnes dans le cadre de l’entraide
 administrative, lors d’enquêtes de la police de sûreté et de la police
 judiciaire, et dans le domaine de l’échange intercantonal et international d’informations policières,
@@ -694,22 +694,20 @@ d’un programme de protection des témoins et pour l’établissement
 d’une analyse des risques,
 5. le service compétent en matière de documents d’identité et de recherches de personnes disparues, exclusivement pour les recherches
 concernant la résidence des personnes,
-6. le service chargé de la gestion d’AFIS, exclusivement pour l’identification de personnes au sens de l’art. 99 LAsi60,
+6. le service chargé de la gestion d’AFIS, exclusivement pour l’identification de personnes au sens de l’art. 99 LAsi61,
 7. le service en charge du Bureau de communication en matière de blanchiment d’argent, exclusivement en vue de l’identification des personnes et de leur statut légal, en relation avec ses obligations légales de
 lutte contre le blanchiment d’argent, la criminalité organisée et le financement du terrorisme selon l’art. 23 de la loi fédérale du 10 octobre
-1997 sur le blanchiment d’argent61;
+1997 sur le blanchiment d’argent62;
 
-c.62 les services suivants de l’Office fédéral de la justice (OFJ):
-1. la Division de l’entraide judiciaire internationale, en relation avec la
-procédure d’entraide judiciaire internationale conformément à la loi
-56
+c.63 les services suivants de l’Office fédéral de la justice (OFJ):
 57
-
 58
+
 59
 60
 61
 62
+63
 
 10
 
@@ -727,15 +725,20 @@ Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1e
 
 O SYMIC
 
+142.513
+
+1.
+
+la Division de l’entraide judiciaire internationale, en relation avec la
+procédure d’entraide judiciaire internationale conformément à la loi
+fédérale du 20 mars 1981 sur l’entraide internationale en matière
+pénale64;
+le Domaine de direction Droit privé, en relation avec la procédure régie
+par la LF-EEA65;
+
 2.
 
-142.513
-fédérale du 20 mars 1981 sur l’entraide internationale en matière
-pénale63;
-le Domaine de direction Droit privé, en relation avec la procédure régie
-par la LF-EEA64;
-
-d.65 le Tribunal administratif fédéral, pour l’instruction des recours conformément à la LAsi;
+d.66 le Tribunal administratif fédéral, pour l’instruction des recours conformément à la LAsi;
 e.
 
 les postes frontière des polices cantonales et le Corps des gardes-frontière,
@@ -757,26 +760,25 @@ h.
 les autorités fiscales cantonales, pour qu’elles puissent accomplir les tâches
 liées au prélèvement de l’impôt à la source;
 
-i.66 les offices de l’état civil, les autorités cantonales de surveillance de l’état
+i.67 les offices de l’état civil, les autorités cantonales de surveillance de l’état
 civil et l’Office fédéral de l’état civil, à des fins d’identification des personnes en relation avec des événements de l’état civil, en vue de la célébration d’un mariage ou de l’enregistrement d’un partenariat et pour empêcher
-le contournement du droit des étrangers visé aux art. 97a, al. 1, du code civil67 et 6, al. 2, de la loi du 18 juin 2004 sur le partenariat68;
-j.69 les services chargés des registres au sens de l’art. 2 de la loi du 23 juin 2006
-sur l’harmonisation de registres70 dans le cadre de l’harmonisation des registres et de la mise à jour du numéro d’assuré AVS;
-k.71 le SRC: exclusivement pour examiner des mesures d’éloignement en vue de
+le contournement du droit des étrangers visé aux art. 97a, al. 1, du code civil68 et 6, al. 2, de la loi du 18 juin 2004 sur le partenariat69;
+j.70 les services chargés des registres au sens de l’art. 2 de la loi du 23 juin 2006
+sur l’harmonisation de registres71 dans le cadre de l’harmonisation des registres et de la mise à jour du numéro d’assuré AVS;
+k.72 le SRC: exclusivement pour examiner des mesures d’éloignement en vue de
 sauvegarder la sûreté intérieure et extérieure de la Suisse, conformément à la
 LMSI.
-l.72 l’Administration fédérale des contributions pour qu’elle puisse accomplir les
-tâches liées:
-63
+
 64
 65
-
 66
+
 67
 68
 69
 70
 71
+72
 
 RS 351.1
 RS 211.222.32
@@ -797,28 +799,26 @@ de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
 11
 
 142.513
-1.
-
-2.
 
 Migration
 
-au prélèvement de la taxe sur la valeur ajoutée portant sur les prestations que les assujettis fournissent à titre onéreux sur le territoire suisse
+l.73 l’Administration fédérale des contributions pour qu’elle puisse accomplir les
+tâches liées:
+1. au prélèvement de la taxe sur la valeur ajoutée portant sur les prestations que les assujettis fournissent à titre onéreux sur le territoire suisse
 (impôt grevant les opérations réalisées sur le territoire suisse) et sur
 l’acquisition, par un destinataire se trouvant sur le territoire suisse, de
 prestations fournies par une entreprise ayant son siège à l’étranger
 (impôt sur les acquisitions), ainsi qu’à l’application de l’impôt anticipé,
-à l’exécution de procédures pénales, ainsi que de procédures d’entraide
+2. à l’exécution de procédures pénales, ainsi que de procédures d’entraide
 administrative et judiciaire;
-
-m.73 l’Administration fédérale des douanes pour qu’elle puisse accomplir les
-tâches liées au prélèvement de la taxe sur la valeur ajoutée portant sur
-l’importation de biens (impôt sur les importations);
-n.74 la Section antifraude douanière, dans le cadre de l’accomplissement de ses
-tâches exclusivement liées à l’identification des personnes;
-o.75 les représentations suisses à l’étranger et les missions, pour qu’elles puissent
+m.74 l’AFD pour l’accomplissement des tâches liées:
+1. au prélèvement de la taxe sur la valeur ajoutée portant sur l’importation
+de biens (impôt sur les importations),
+2. pour l’identification des personnes dans le domaine de la division principale Antifraude douanière;
+n.75 …
+o.76 les représentations suisses à l’étranger et les missions, pour qu’elles puissent
 vérifier s’il existe une procédure d’asile concernant un requérant;
-p.76 le Secrétariat d’Etat, la Direction politique et la Direction consulaire du
+p.77 le Secrétariat d’Etat, la Direction politique et la Direction consulaire du
 DFAE, pour qu’ils puissent vérifier s’il existe une procédure d’asile concernant un requérant.
 Art. 11
 
@@ -835,13 +835,28 @@ que les tiers mandatés lui donnent des informations sur les mesures de sécurit
 adoptées.
 3 Le SEM détermine notamment:
 
-72
 73
 74
 75
 76
+77
 
 12
+
+Introduite par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011
+(RO 2011 5197).
+Introduite par le ch. I de l’O du 16 nov. 2011 (RO 2011 5197). Nouvelle teneur selon le
+ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4569).
+Introduite par le ch. I de l’O du 16 nov. 2011 (RO 2011 5197). Abrogée par le ch. I de
+l’O du 21 nov. 2018, avec effet au 1er janv. 2019 (RO 2018 4569).
+Introduite par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015
+(RO 2015 3047).
+Introduite par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015
+(RO 2015 3047).
+
+142.513
+
+O SYMIC
 
 a.
 
@@ -855,20 +870,6 @@ la manière d’utiliser les données;
 c.
 
 le choix des personnes habilitées à les traiter;
-Introduite par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011
-(RO 2011 5197).
-Introduite par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011
-(RO 2011 5197).
-Introduite par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011
-(RO 2011 5197).
-Introduite par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015
-(RO 2015 3047).
-Introduite par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015
-(RO 2015 3047).
-
-142.513
-
-O SYMIC
 
 d.
 
@@ -911,7 +912,7 @@ les tiers mandatés visés à l’art. 11 LDEA;
 c.
 
 l’Organisation suisse d’aide aux réfugiés, pour qu’elle puisse coordonner les
-tâches confiées en vertu de la LAsi77 aux œuvres d’entraide autorisées;
+tâches confiées en vertu de la LAsi78 aux œuvres d’entraide autorisées;
 
 d.
 
@@ -923,14 +924,9 @@ d’éventuel remboursement des cotisations AVS minimales pour les requérants d
 données personnelles mentionnées à l’annexe 2.
 3 Les livraisons de données effectuées en application de l’ordonnance du 30 juin
 
-1993 concernant l’exécution des relevés statistiques fédéraux78 et de l’ordonnance
-du 21 novembre 2007 sur l’harmonisation de registres79 se font via sedex ou au
-moyen de supports électroniques de données.80
-4 Les données visées à l’art. 5, al. 2, let. a, sont communiquées de manière continue
-
-sous forme de fichiers électroniques au registre IDE de l’OFS.81
-
-77
+1993 concernant l’exécution des relevés statistiques fédéraux79 et de l’ordonnance
+du 21 novembre 2007 sur l’harmonisation de registres80 se font via sedex ou au
+moyen de supports électroniques de données.81
 78
 79
 80
@@ -941,15 +937,17 @@ RS 431.012.1
 RS 431.021
 Introduit par le ch. 1 de l’annexe à l’O du 21 nov. 2007 sur l’harmonisation des registres,
 en vigueur depuis le 1er janv. 2008 (RO 2007 6719).
-Introduit par le ch. 1 de l’annexe à l’O du 26 janv. 2011 sur le numéro d’identification des
-entreprises, en vigueur depuis le 1er avr. 2011 (RO 2011 533).
 
 13
 
 142.513
-Art. 14
 
 Migration
+
+4 Les données visées à l’art. 5, al. 2, let. a, sont communiquées de manière continue
+
+sous forme de fichiers électroniques au registre IDE de l’OFS.82
+Art. 14
 
 A des fins de planification, d’étude scientifique et de statistiques
 
@@ -1006,7 +1004,7 @@ requérant rend vraisemblable que l’étranger concerné a refusé le renseigne
 le but de se soustraire à des prétentions fondées en droit ou d’empêcher la sauvegarde d’autres intérêts dignes de protection. Le SEM invite la personne concernée à
 se prononcer au préalable, dans la mesure où cela est possible et raisonnablement
 admissible.
-Art. 15a82
+Art. 15a83
 
 Communication des données biométriques
 
@@ -1014,16 +1012,13 @@ Communication des données biométriques
 
 aux fins de l’identification de victimes d’accidents, de catastrophes naturelles et
 d’actes de violence ainsi que de personnes disparues, il peut chercher les données
-dans le SYMIC sur la base des nom et prénom de la personne, d’un numéro de
-référence SEM ou du numéro du titre de séjour.
-2 Les données biométriques sont communiquées aux autorités qui sont chargées de
-
-l’identification des personnes.
-
 82
+83
 
 14
 
+Introduit par le ch. 1 de l’annexe à l’O du 26 janv. 2011 sur le numéro d’identification des
+entreprises, en vigueur depuis le 1er avr. 2011 (RO 2011 533).
 Introduit par le ch. 2 de l’annexe à l’O du 17 déc. 2010, en vigueur depuis le
 24 janv. 2011 (RO 2011 99).
 
@@ -1031,6 +1026,11 @@ Introduit par le ch. 2 de l’annexe à l’O du 17 déc. 2010, en vigueur depui
 
 O SYMIC
 
+dans le SYMIC sur la base des nom et prénom de la personne, d’un numéro de
+référence SEM ou du numéro du titre de séjour.
+2 Les données biométriques sont communiquées aux autorités qui sont chargées de
+
+l’identification des personnes.
 3 Les données sont détruites par les autorités mentionnées à l’al. 2 sitôt que la com-
 
 paraison a été effectuée.
@@ -1060,12 +1060,12 @@ Sécurité informatique
 
 1 La sécurité des données est régie par les dispositions de l’ordonnance du 14 juin
 
-1993 relative à la loi fédérale sur la protection des données83, la section 3 de
-l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédérale84 ainsi que par les recommandations de l’organe stratégique de la Confédération.
+1993 relative à la loi fédérale sur la protection des données84, la section 3 de
+l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédérale85 ainsi que par les recommandations de l’organe stratégique de la Confédération.
 2 Le SEM, les autorités visées aux art. 9 et 10, l’Office fédéral de la statistique,
 
 l’Organisation suisse d’aide aux réfugiés, les tiers mandatés pour la gestion des
-comptes de sûreté en vertu de la LAsi85, la Caisse suisse de compensation et les
+comptes de sûreté en vertu de la LAsi86, la Caisse suisse de compensation et les
 caisses cantonales de compensation prennent, chacun dans leur secteur, les mesures
 organisationnelles et techniques propres à assurer la sécurité des données.
 Art. 18
@@ -1077,14 +1077,10 @@ Archivage, radiation et restriction de l’accès
 
 données que les Archives fédérales jugent sans valeur archivistique sont radiées.
 2 Les données relevant du domaine de l’asile sont archivées dans tous les cas.
-3 Deux ans après la naturalisation en Suisse d’une personne, ses données ne sont
 
-accessibles qu’aux collaborateurs du SEM compétents dans le domaine de la nationalité. Toutes les données relevant du domaine de la nationalité sont proposées aux
-Archives fédérales lorsque 50 ans se sont écoulés depuis la naturalisation de
-l’étranger ou la dernière demande de naturalisation.
-83
 84
 85
+86
 
 RS 235.11
 [RO 2003 3687, 2007 3401 art. 22 al. 2, 2010 635 annexe ch. 2, 2011 449. RO 2011 6093
@@ -1097,6 +1093,11 @@ RS 142.31
 
 Migration
 
+3 Deux ans après la naturalisation en Suisse d’une personne, ses données ne sont
+
+accessibles qu’aux collaborateurs du SEM compétents dans le domaine de la nationalité. Toutes les données relevant du domaine de la nationalité sont proposées aux
+Archives fédérales lorsque 50 ans se sont écoulés depuis la naturalisation de
+l’étranger ou la dernière demande de naturalisation.
 4 Le SEM radie les données personnelles du SYMIC qui sont sans valeur archivis-
 
 tique, selon la règlementation suivante:
@@ -1121,11 +1122,11 @@ d.
 
 quinze ans après la fin du séjour en Suisse;
 
-e.86 les données sur l’engagement visées aux art. 19, al. 4, let. b, et 34 de
+e.87 les données sur l’engagement visées aux art. 19, al. 4, let. b, et 34 de
 l’ordonnance du 24 octobre 2007 relative à l’admission, au séjour et à
-l’exercice d’une activité lucrative (OASA)87 sont radiées après dix ans;
-f.88 les déclarations d’engagement sont radiées après cinq ans;
-g.89 les données biométriques propres au titre de séjour sont effacées lors de
+l’exercice d’une activité lucrative (OASA)88 sont radiées après dix ans;
+f.89 les déclarations d’engagement sont radiées après cinq ans;
+g.90 les données biométriques propres au titre de séjour sont effacées lors de
 chaque nouvelle saisie des données biométriques ou, au plus tard, cinq ans
 après la saisie de ces données.
 5 Si une mesure d’éloignement figure dans un cas visé à l’al. 4, let. d, les données
@@ -1139,14 +1140,9 @@ Droits des personnes concernées
 1 Les droits des personnes concernées, notamment le droit d’accès, le droit d’être
 
 informé sur la collecte de données personnelles et le droit de rectifier et de supprimer les données, sont régis par les dispositions de la loi fédérale du 19 juin 1992 sur
-la protection des données (LPD)90, et de la loi fédérale du 20 décembre 1968 sur la
-procédure administrative91 et par les art. 111e à 111g LEtr92.93
-2 Si une personne concernée veut faire valoir des droits, elle doit justifier de son
+la protection des données (LPD)91, et de la loi fédérale du 20 décembre 1968 sur la
+procédure administrative92 et par les art. 111e à 111g LEI93.94
 
-identité et présenter une demande écrite au SEM.
-3 Les données inexactes doivent être corrigées d’office.
-
-86
 87
 88
 89
@@ -1167,12 +1163,15 @@ Introduite par le ch. 2 de l’annexe à l’O du 17 déc. 2010, en vigueur depu
 RS 235.1
 RS 172.021
 RS 142.20
-Nouvelle teneur selon le ch. I 1 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur
-depuis le 12 déc. 2008 (RO 2008 5421).
 
 142.513
 
 O SYMIC
+
+2 Si une personne concernée veut faire valoir des droits, elle doit justifier de son
+
+identité et présenter une demande écrite au SEM.
+3 Les données inexactes doivent être corrigées d’office.
 
 Section 7
 
@@ -1189,10 +1188,10 @@ des données enregistrées dans le SYMIC. Les statistiques ne peuvent en aucun c
 servir à reconstituer des données personnelles par recoupement.
 2 Il communique aux autorités de la Confédération, des cantons et des communes les
 
-statistiques dont elles ont besoin pour accomplir les tâches prescrites par la LEtr94, la
-LAsi95, la LN96, l’accord sur la libre circulation des personnes avec la CE97 et la
-Convention instituant l’AELE98 ainsi que les accords d’association à Schengen99 et
-les accords d’association à Dublin100.101
+statistiques dont elles ont besoin pour accomplir les tâches prescrites par la LEI95, la
+LAsi96, la LN97, l’accord sur la libre circulation des personnes avec la CE98 et la
+Convention instituant l’AELE99 ainsi que les accords d’association à Schengen100 et
+les accords d’association à Dublin101.102
 3 Il publie les statistiques les plus importantes.
 4 Il peut, sur demande et pour répondre à leurs besoins, fournir des statistiques
 
@@ -1201,7 +1200,20 @@ leur établir des statistiques spéciales.
 5 Il collabore à l’établissement de la statistique fédérale annuelle de l’effectif de la
 
 population, de la migration et de l’activité lucrative. Pour permettre à l’Office fédéral de la statistique d’accomplir ses tâches conformément à l’ordonnance du 30 juin
-1993 sur les relevés statistiques102, il lui fournit:
+1993 sur les relevés statistiques103, il lui fournit:
+
+94
+95
+96
+97
+98
+99
+100
+101
+102
+103
+104
+
 a.
 
 à intervalles réguliers, les données relatives à l’effectif des étrangers enregistrés dans le SYMIC et à son évolution;
@@ -1209,7 +1221,28 @@ a.
 b.
 
 les données relatives aux requérants d’asile, aux personnes admises à titre
-provisoire et aux réfugiés, qui sont nécessaires à l’établissement de la statistique de l’aide sociale.103
+provisoire et aux réfugiés, qui sont nécessaires à l’établissement de la statistique de l’aide sociale.104
+
+Nouvelle teneur selon le ch. I 1 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur
+depuis le 12 déc. 2008 (RO 2008 5421).
+RS 142.20
+RS 142.31
+RS 141.0
+RS 0.142.112.681
+RS 0.632.31
+Ces Ac. sont mentionnés à l’annexe 4, ch. 1.
+Ces Ac. sont mentionnés à l’annexe 4, ch. 2.
+Nouvelle teneur selon le ch. I 1 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur
+depuis le 12 déc. 2008 (RO 2008 5421).
+RS 431.012.1
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011
+(RO 2011 5197).
+
+17
+
+142.513
+
+Migration
 
 6 Il peut autoriser les services ayant un accès en ligne au SYMIC d’établir des statis-
 
@@ -1221,35 +1254,6 @@ Contrôles
 1 Avec l’aide du SYMIC, le SEM contrôle périodiquement les autorisations déli-
 
 vrées ainsi que l’effectif de la population étrangère.
-
-94
-95
-96
-97
-98
-99
-100
-101
-
-RS 142.20
-RS 142.31
-RS 141.0
-RS 0.142.112.681
-RS 0.632.31
-Ces Ac. sont mentionnés à l’annexe 4, ch. 1.
-Ces Ac. sont mentionnés à l’annexe 4, ch. 2.
-Nouvelle teneur selon le ch. I 1 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur
-depuis le 12 déc. 2008 (RO 2008 5421).
-102 RS 431.012.1
-103 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011
-(RO 2011 5197).
-
-17
-
-142.513
-
-Migration
-
 2 Les autorités cantonales chargées des questions relatives aux étrangers ainsi que les
 
 services chargés du contrôle des étrangers dans les communes collaborent aux
@@ -1263,7 +1267,7 @@ Taxes
 Art. 22
 1 Le SEM perçoit une taxe de 40 francs pour une demande d’adresse présentée par
 
-un particulier ou par une organisation privée au sens de l’art. 15, al. 2.104
+un particulier ou par une organisation privée au sens de l’art. 15, al. 2.105
 2 Il perçoit une taxe couvrant ses frais:
 
 a.
@@ -1280,9 +1284,9 @@ résulte des frais ou une charge de travail importants.
 3 Si une personne provoque la saisie de données incorrecte, les frais de rectification
 
 peuvent lui être facturés.
-4 Pour le reste, les dispositions générales du Tarif des émoluments LEtr du 24 oc-
+4 Pour le reste, les dispositions générales du Tarif des émoluments LEI du 24 oc-
 
-tobre 2007105 sont applicables.106
+tobre 2007106 sont applicables.107
 
 Section 9
 
@@ -1292,22 +1296,16 @@ Art. 23
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 23 novembre 1994 sur le Registre central des étrangers107 est
+L’ordonnance du 23 novembre 1994 sur le Registre central des étrangers108 est
 abrogée.
-Art. 24
-
-Modification du droit en vigueur
-
-La modification du droit en vigueur est réglée à l’annexe 3.
-
-104
+105
 
 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011
 (RO 2011 5197).
-105 RS 142.209
-106 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+106 RS 142.209
+107 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5615).
-107 [RO 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 art. 35 ch. 3, 2003 1380
+108 [RO 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 art. 35 ch. 3, 2003 1380
 art. 18 ch. 1, 2004 1569 ch. II 3 4813 annexe ch. 4, 2005 1321]
 
 18
@@ -1316,6 +1314,11 @@ art. 18 ch. 1, 2004 1569 ch. II 3 4813 annexe ch. 4, 2005 1321]
 
 O SYMIC
 
+Art. 24
+
+Modification du droit en vigueur
+
+La modification du droit en vigueur est réglée à l’annexe 3.
 Art. 25
 
 Règlementation transitoire en cas de pannes majeures dans la phase
@@ -1328,23 +1331,23 @@ fonction du Registre central des étrangers (RCE) et du système d’enregistrem
 automatisé des personnes (AUPER), les ordonnances suivantes demeurent applicables dans la version actuelle:
 a.
 
-l’ordonnance du 23 novembre 1994 sur le Registre central des étrangers108;
+l’ordonnance du 23 novembre 1994 sur le Registre central des étrangers109;
 
 b.
 
 l’ordonnance 3 du 11 août 1999 sur l’asile relative au traitement de données
-personnelles109;
+personnelles110;
 
 c.
 
-l’ordonnance du 18 novembre 1992 sur le système d’enregistrement automatisé des personnes AUPER110.
+l’ordonnance du 18 novembre 1992 sur le système d’enregistrement automatisé des personnes AUPER111.
 
 2 Les systèmes d’information RCE et AUPER doivent être mis hors fonction au plus
 tard six mois après la mise en service de SYMIC. Toutes les données enregistrées
 dans ces systèmes doivent être radiées ou déposées aux Archives fédérales (art. 21
-LPD111).112
+LPD112).113
 
-Art. 25a113
+Art. 25a114
 
 Dispositions transitoires relatives à la modification du
 21 novembre 2007
@@ -1352,11 +1355,20 @@ Dispositions transitoires relatives à la modification du
 1 La modification du 21 novembre 2007 entre en vigueur en même temps que les
 
 art. 6, let. a, et 13, al. 1, et que les ch. 1 à 3 de l’annexe de la loi du 23 juin 2006 sur
-l’harmonisation de registres114.
+l’harmonisation de registres115.
 2 Le numéro d’assuré AVS des personnes déjà enregistrées dans SYMIC au moment
 
 de la première attribution globale et de la communication du numéro d’assuré AVS
 est saisi
+
+109
+110
+111
+112
+113
+114
+115
+
 a.
 
 s’il s’agit de personnes de nationalité étrangère titulaires d’une autorisation
@@ -1366,19 +1378,6 @@ b.
 
 s’il s’agit de personnes relevant du domaine de l’asile dont le dossier n’est
 pas encore fini d’être traité.
-
-3 La procédure de première mise à jour complète et de communication du numéro
-
-d’assuré AVS à SYMIC est réglée par les art. 133bis et 134quater du règlement du
-31 octobre 1947 sur l’assurance-vieillesse et survivants115.
-108
-109
-110
-111
-112
-113
-114
-115
 
 [RO 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 art. 35 ch. 3, 2003 1380
 art. 18 ch. 1, 2004 1569 ch. II 3 4813 annexe ch. 4, 2005 1321]
@@ -1391,14 +1390,18 @@ Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1e
 Introduit par le ch. 1 de l’annexe à l’O du 21 nov. 2007 sur l’harmonisation des registres,
 en vigueur depuis le 1er janv. 2008 (RO 2007 6719).
 RS 431.02
-RS 831.101
 
 19
 
 142.513
-Art. 26
 
 Migration
+
+3 La procédure de première mise à jour complète et de communication du numéro
+
+d’assuré AVS à SYMIC est réglée par les art. 133bis et 134quater du règlement du
+31 octobre 1947 sur l’assurance-vieillesse et survivants116.
+Art. 26
 
 Entrée en vigueur
 
@@ -1406,6 +1409,8 @@ Entrée en vigueur
 2 Les champs de données suivants de l’annexe 1 entrent en vigueur le 1er janvier
 
 2007:
+
+116
 
 20
 
@@ -1429,11 +1434,13 @@ Entrée en vigueur
 
 «Partenaire enregistré est suisse (ch. IV., 2., i.).
 
+RS 831.101
+
 142.513
 
 O SYMIC
 
-Annexe 1116
+Annexe 1117
 (art. 4, al. 3)
 
 Niveaux d’accès et autorisations de traitement des données
@@ -1466,7 +1473,7 @@ Administration fédérale des contributions
 
 AFD
 
-Administration fédérale des douanes (y compris Section antifraude douanière, entraide administrative et judiciaire internationale)
+Administration fédérale des douanes divison principale Antifraude douanière comprise
 
 CdC
 
@@ -1483,7 +1490,7 @@ autorités cantonales et communales de contrôle des habitants
 COM
 
 commissions tripartites selon l’art. 7, al. 1, let. b, de la loi du 8 octobre
-1999 sur les travailleurs détachés117
+1999 sur les travailleurs détachés118
 
 CP
 
@@ -1521,11 +1528,12 @@ de communication en matière de blanchiment d’argent (MROS)
 Section RIPOL, Recherche de personnes, Section RIPOL, Recherche
 d’objets/Infractions non élucidées et Section Systèmes de police
 
-116
+117
 
 Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 15 avr. 2017
-(RO 2017 2177).
-117 RS 823.20
+(RO 2017 2177). Mise à jour selon le ch. II de l’O du 21 nov. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 4569).
+118 RS 823.20
 
 21
 
@@ -2048,8 +2056,11 @@ A
 
 A
 
-B A
-B A
+B
+B
+
+A
+A
 
 B
 B
@@ -2250,9 +2261,9 @@ Utilisateur eARB
 B B B B B B B
 Date de la demande
 B B B B B B B
-118
 119
 120
+121
 
 24
 
@@ -2394,8 +2405,8 @@ Date d’ouverture
 Date d’annulation
 Classe d’archivage
 2. Informations sur le document
-Catégorie (LEtr118, LAsi119,
-LN120)
+Catégorie (LEI119, LAsi120,
+LN121)
 Désignation
 Date du document
 Collaborateur compétent
@@ -3374,30 +3385,18 @@ A
 A
 A
 
+A A A
+A A A
+A A A
+A A
+A A
+
+A
 A A
 A A
 A A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
+A A
+A A
 
 OFAS
 
@@ -3913,16 +3912,6 @@ A
 A
 A
 
-A
-A
-A
-A A
-
-A
-A
-A
-A
-
 OFAS
 
 A
@@ -4166,6 +4155,11 @@ A
 A
 
 A
+
+A A
+A A
+A A
+A A A
 
 A
 
@@ -4517,7 +4511,7 @@ A A
 
 Migration
 
-121
+122
 
 30
 
@@ -4818,7 +4812,7 @@ Jours de prestation de service
 déjà accomplis
 Décision négative concernant
 l’activité lucrative indépendante
-conformément à l’OLCP121
+conformément à l’OLCP122
 Salaire
 i. Données sur l’entreprise
 Numéro SYMIC
@@ -4841,32 +4835,24 @@ Champs de données SYMIC
 A
 A
 
-A
+A A
+A A A
+A A A
 A A
 A A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
+A A
+A A
 
 A
 A
 
 Ordonnance du 22 mai 2002 sur l’introduction de la libre circulation des personnes, RS 142.203
+
+A
+A
+
+A
+A
 
 A
 A
@@ -6964,21 +6950,13 @@ B
 B
 B
 
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
+A B
+A B
+A B
+A B
+A B
+A B
+A B
 
 A
 A
@@ -7002,54 +6980,22 @@ A
 A
 A
 A
+A
+
+II
+
+III
+
+IV
+
+A
+
+A
+
 A
 
 A A
 
-B
-
-B
-
-A
-
-A
-
-B
-
-A
-
-B
-
-A
-
-A
-
-B
-
-A
-
-B
-
-A
-
-B A
-B A
-B A
-B A
-B A
-B A
-B A
-
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
 A
 A
 A
@@ -7057,19 +7003,9 @@ A
 A
 
 A
-
 A
-
 A
-
 A
-
-A
-
-A
-
-A
-
 A
 
 A
@@ -7114,7 +7050,90 @@ A
 
 A
 
+A
+
+A
+A
+A
+A
+A
+
+A
+
 A A
+A A
+A A
+A A
+A A
+A
+A A
+
+A A
+A A
+A A
+A A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+
+A
+
+A A
+
+B
+
+B
+
+A
+
+A
+
+B
+
+A
+
+B
+
+A
 
 A
 
@@ -7138,6 +7157,14 @@ A
 
 A
 
+B
+
+A
+
+B
+
+A
+
 A
 
 A
@@ -7160,6 +7187,14 @@ A
 
 A
 
+B
+B
+B
+B
+B
+B
+B
+
 A
 A
 A
@@ -7167,6 +7202,14 @@ A
 A
 A
 A
+
+B
+B
+B
+B
+B
+B
+B
 
 A
 A
@@ -7245,6 +7288,16 @@ A
 A
 A
 A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
 
 A
 A
@@ -7252,21 +7305,6 @@ A
 A
 A
 A
-A
-
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-
 A
 
 A
@@ -7279,95 +7317,21 @@ A
 
 OFAS
 
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-
 AFD
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
 
 AFC
 
-A
-A
-A
-A
-
-A A
-
 CdH
-
-A
-A
-A
-A
-
-A
 
 IC
 
-A
-A
-A
-A
-A
-
-IV
-
-A
-
 AS
-
-A
-A
-A
-A
-A
-A
-A
-
-III
 
 CDF
 
 A
 
-II
-
-A
-
 NAT
-
-A
-
-I
 
 A
 
@@ -7376,6 +7340,10 @@ COM
 DFAE
 
 RSE
+
+A
+
+I
 
 A
 
@@ -7392,6 +7360,11 @@ A
 A
 A
 A
+A
+A
+A
+A
+
 A
 A
 A
@@ -7818,7 +7791,7 @@ Champs de données SYMIC
 
 Migration
 
-Annexe 2122
+Annexe 2123
 (art. 13, al. 2)
 
 Catalogue des données qui peuvent être communiquées aux
@@ -7886,7 +7859,7 @@ Etat de la procédure
 Canton d’attribution
 Date de l’entrée de l’affaire
 
-122
+123
 
 40
 
@@ -7908,9 +7881,9 @@ Annexe 3
 (art. 24)
 
 Modification du droit en vigueur
-…123
+…124
 
-123
+124
 
 Les mod. peuvent être consultées au RO 2006 1945.
 
@@ -7920,21 +7893,21 @@ Les mod. peuvent être consultées au RO 2006 1945.
 
 Migration
 
-Annexe 4124
+Annexe 4125
 (art. 2, let. a, ch. 5)
 
 Accords d’association à Schengen et à Dublin
 1. Accords d’association à Schengen
 Les accords d’association à Schengen comprennent les accords suivants:
 
-124
-
 125
+
 126
 127
 128
 129
 130
+131
 
 42
 
@@ -7942,20 +7915,20 @@ a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération
 suisse à la mise en œuvre, à l’application et au développement de l’acquis de
-Schengen125;
+Schengen126;
 
 b.
 
 Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil
 de l’Union européenne et la Confédération suisse concernant les Comités qui
-assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs126;
+assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs127;
 
 c.
 
 Arrangement du 22 septembre 2011 entre l’Union européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et
 la Confédération suisse sur la participation de ces Etats aux travaux des
 comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du
-développement de l’acquis de Schengen127;
+développement de l’acquis de Schengen128;
 
 d.
 
@@ -7963,19 +7936,19 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège128;
+d’asile introduite en Suisse, en Islande ou en Norvège129;
 
 e.
 
 Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de
 Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité
-instituant la Communauté européenne129;
+instituant la Communauté européenne130;
 
 f.
 
 Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur
 l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au
-développement de l’acquis de Schengen130.
+développement de l’acquis de Schengen131.
 Introduite par le ch. I 1 de l’O du 22 oct. 2008 (Schengen et Dublin) (RO 2008 5421).
 Nouvelle teneur selon le ch. I de l’O du 18 sept. 2015, en vigueur depuis le 15 oct. 2015
 (RO 2015 3731).
@@ -7993,17 +7966,17 @@ O SYMIC
 2. Accords d'association à Dublin
 Les accords d’association à Dublin comprennent les accords suivants:
 
-131
 132
 133
 134
+135
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté
 européenne relatif aux critères et aux mécanismes permettant de déterminer
 l’Etat responsable de l’examen d’une demande d’asile introduite dans un
-Etat membre ou en Suisse131;
+Etat membre ou en Suisse132;
 
 b.
 
@@ -8011,21 +7984,21 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège132;
+d’asile introduite en Suisse, en Islande ou en Norvège133;
 
 c.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes
 de détermination de l’Etat responsable de l’examen d’une demande d’asile
-présentée dans un Etat membre ou en Suisse133;
+présentée dans un Etat membre ou en Suisse134;
 
 d.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein relatif à l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de
 l’Etat responsable de l’examen d’une demande d’asile présentée dans un
-Etat membre ou en Suisse134.
+Etat membre ou en Suisse135.
 
 RS 0.142.392.68
 RS 0.362.32
