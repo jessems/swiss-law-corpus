@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.20"
 title: "Règlement relatif à l’adaptation des traitements au coût de la vie"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/176621/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/176622/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31527"
 format: "pdf"
 ---
@@ -16,22 +16,27 @@ au coût de la vie
 B 5 15.20
 
 Tableau historique
-du 27 novembre 2013
-(Entrée en vigueur : 1 er janvier 2014)
+du 5 décembre 2018
+(Entrée en vigueur : 1 er janvier 2019)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 2 et 14 de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers,
 du 21 décembre 1973,
 arrête :
-Art. 1 Echelle des traitements 2014
-L'échelle des traitements au 1 er janvier 2014 est fixée conformément au tableau suivant :
+Art. 1 Echelle des traitements 2019
+L'échelle des traitements au 1 er janvier 2019 est fixée conformément au tableau suivant :
 Classe
 
 Minimum
 
-Maximum Augmentations annuelles
+Maximum
 
-Pos. 1 à 3 et 12 à 22 Pos. 4 à 11
+Augmentations annuelles
+
+Pos. 1 à 3 et 12 à 22
+
+Pos. 4 à 11
+
 fr.
 
 fr.
@@ -340,13 +345,13 @@ fr.
 
 4 976
 
-Art. 2 Heures supplémentaires effectuées en 2013
-Dans le cas où des heures supplémentaires effectuées en 2013 doivent être versées à des personnes ne travaillant plus au 1 er janvier 2014, le montant versé est celui en vigueur en
-2013.
+Art. 2 Heures supplémentaires effectuées en 2018
+Dans le cas où des heures supplémentaires effectuées en 2018 doivent être versées à des personnes ne travaillant plus au 1 er janvier 2019, le montant versé est celui en vigueur en
+2018.
 Art. 3 Clause abrogatoire
-Le règlement relatif à l'adaptation des traitements au coût de la vie, du 7 décembre 2011, est abrogé.
+Le règlement relatif à l'adaptation des traitements au coût de la vie, du 27 novembre 2013, est abrogé.
 Art. 4 Entrée en vigueur
-Le présent règlement entre en vigueur le 1 er janvier 2014.
+Le présent règlement entre en vigueur le 1 er janvier 2019.
 
 RSG
 
@@ -359,7 +364,7 @@ R relatif à l'adaptation des traitements au coût de la vie
 Modification : néant
 
 Date d'adoption
-27.11.2013
+05.12.2018
 
 Entrée en vigueur
-01.01.2014
+01.01.2019
