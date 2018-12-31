@@ -4,8 +4,8 @@ sr: "910.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498"
 title: "Ordinanza del 22 settembre 1997 sull'agricoltura biologica e la designazione dei prodotti e delle derrate alimentari ottenuti biologicamente (Ordinanza sull'agricoltura biologica)"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-20180101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ biologicamente1
 910.18
 
 (Ordinanza sull’agricoltura biologica)
-del 22 settembre 1997 (Stato 1° gennaio 2018)
+del 22 settembre 1997 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 14 capoverso 1 lettera a, 15 e 177 della legge del 29 aprile 19982
@@ -77,11 +77,9 @@ Promovimento dell’agricoltura in generale
 2 Essa si applica anche ai lieviti utilizzati come derrate alimentari o come alimenti
 
 per animali.8
-
 3 Essa non si applica agli insetti giusta la legislazione sulle derrate alimentari né ai
 
 prodotti della caccia, della pesca e dell’acquacoltura.9
-
 Art. 210
 
 Designazione
@@ -109,7 +107,6 @@ d.
 romancio: biologic.11
 
 3 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)12
-
 può stabilire un segno da usare facoltativamente per la designazione dei prodotti
 corrispondenti alle disposizioni della presente ordinanza. Per prodotti ottenuti in
 Svizzera esso può stabilire un proprio segno.
@@ -120,6 +117,7 @@ siano stati ottenuti secondo le norme della produzione biologica, a meno che le 
 alimentari o negli alimenti per animali o che esse non abbiano manifestamente alcun
 legame con il modo di produzione.13
 5 La designazione può essere utilizzata soltanto se il rispetto delle esigenze richieste
+
 nella produzione, nella preparazione, nell’importazione, nell’esportazione, nell’immagazzinamento e nella commercializzazione dei prodotti è stato certificato.14
 
 8
@@ -142,7 +140,7 @@ Nuovo testo giusta il n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4891).
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937),
 con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5347).
@@ -317,7 +315,6 @@ dalla detenzione di animali da reddito e nelle quali la produzione risponde
 alle esigenze della presente ordinanza.
 
 2 Sono equiparate alle aziende biologiche le imprese che non sono aziende ai sensi
-
 dell’articolo 6 OTerm, che fabbricano prodotti in modo indipendente dal suolo e
 nelle quali la produzione risponde alle esigenze della presente ordinanza.
 
@@ -338,12 +335,9 @@ gestite in modo non biologico, sempre che per dette superfici venga fornita la p
 che le esigenze ecologiche sono rispettate secondo gli articoli 11–25 dell’ordinanza
 del 23 ottobre 201337 sui pagamenti diretti (OPD).38
 2 All’interno di un’azienda gestita in modo non biologico, le superfici con colture
-
 perenni possono essere gestite in modo biologico, sempre che per dette superfici
 venga fornita la prova che le esigenze ecologiche sono rispettate secondo gli articoli 11–25 OPD.39
-3 Le superfici con colture perenni di cui ai capoversi 1 e 2 devono rimanere le mede-
-
-sime per almeno cinque anni.
+3 Le superfici con colture perenni di cui ai capoversi 1 e 2 devono rimanere le medesime per almeno cinque anni.
 
 34
 35
@@ -408,12 +402,13 @@ f.
 assicura che il proprio flusso di merci non si incroci mai con quello della
 parte dell’azienda gestita in modo non biologico.41
 
-6 Prima del riconoscimento l’ente di certificazione richiede al Cantone sul cui territorio è ubicata l’azienda un parere scritto su quanto disposto dal capoverso 5 lettere a–d.42
+6 Prima del riconoscimento l’ente di certificazione richiede al Cantone sul cui ter-
+
+ritorio è ubicata l’azienda un parere scritto su quanto disposto dal capoverso 5 lettere a–d.42
 7 Le imprese secondo l’articolo 5 capoverso 2, parallelamente alla produzione biolo-
 
 gica, possono produrre anche in modo non biologico a condizione che esista un
 flusso di merci separato tra i settori di produzione.43
-
 8 Il DEFR può autorizzare singole aziende a derogare al principio della globalità
 
 aziendale a scopo di ricerca.44
@@ -429,7 +424,6 @@ aziende che si sono convertite alla produzione biologica sono considerate
 durante due anni aziende di conversione. Un periodo di conversione di due anni è
 applicabile alle superfici utili, anche a quelle acquisite dall’azienda gestita in modo
 biologico. Si considera data di conversione il 1° gennaio.45
-
 40
 41
 42
@@ -505,7 +499,6 @@ rispetto delle ulteriori esigenze secondo l’allegato 1.
 della detenzione di animali da reddito, l’ente di certificazione può permettere
 all’azienda di convertire detta detenzione entro tre anni per tappe e secondo le categorie di animali.50
 5 La produzione parallela è vietata nei casi seguenti:
-
 46
 47
 48
@@ -621,7 +614,6 @@ l’ordinanza del 18 maggio 200554 sui prodotti fitosanitari.55
 3 I prodotti fitosanitari possono essere utilizzati soltanto in caso di immediata minac-
 
 cia per le colture.
-
 4 L’impiego di regolatori della crescita, di prodotti per il disseccamento e di erbicidi
 
 non è permesso.
@@ -686,7 +678,6 @@ vigore dal 1° gen. 2014 (RU 2013 4145).
 Promovimento dell’agricoltura in generale
 
 5 Per attivare la composta o il suolo possono essere utilizzati adeguati mezzi a base
-
 di microrganismi o di vegetali, come i preparati biodinamici nonché le farine di roccia.
 6 Si possono effettuare soltanto forniture di concimi aziendali da e per le aziende che
 
@@ -699,18 +690,14 @@ moltiplicazione
 1 Le sementi, il materiale di moltiplicazione e il materiale vegetativo di moltiplica-
 
 zione devono provenire da aziende biologiche.
-
 2 La pianta madre da cui provengono le sementi e la pianta genitrice da cui proviene
 
 il materiale di moltiplicazione vegetativo devono essere prodotte secondo il presente
 capitolo, durante almeno una generazione e, nel caso di colture perenni, durante due
 cicli vegetativi.
-
 3 In deroga al capoverso 1, può essere utilizzato materiale vegetativo moltiplicato in
-
 vitro e certificato secondo l’ordinanza del 7 dicembre 199862 sulle sementi.63
 3bis Il DEFR stabilisce una lista di specie o di sottogruppi di specie di cui esiste in
-
 Svizzera una quantità sufficiente di sementi e di materiale vegetativo di moltiplicazione di produzione biologica e un numero sufficiente di varietà di produzione
 biologica.64
 4 Sono fatte salve le esigenze stabilite nell’ordinanza sulle sementi.
@@ -734,9 +721,7 @@ che nessun offerente è in grado di fornire sementi o materiale vegetativo di
 moltiplicazione prima della semina o della piantagione, nonostante la loro
 ’ordinazione sia stata fatta a tempo debito.
 
-2 L’estratto
-
-dell’offerta disponibile registrata nel sistema d’informazione di cui
+2 L’estratto dell’offerta disponibile registrata nel sistema d’informazione di cui
 all’articolo 33a è considerato alla stregua di una prova ai sensi del capoverso 1.
 
 61
@@ -778,11 +763,11 @@ sono essere impiegati sementi e materiale vegetativo di moltiplicazione non biol
 soltanto se tali sementi e tale materiale servono a scopo di ricerca, a prove sul campo
 su piccole superfici o alla preservazione di una varietà.
 6 Sementi e patate da semina non biologiche possono essere utilizzate soltanto se
+
 non sono state trattate con prodotti fitosanitari; sono fatti salvi i trattamenti con
 prodotti fitosanitari omologati per la coltura biologica e i trattamenti chimici che, per
 ragioni di ordine fitosanitario, sono stati prescritti per tutte le varietà di una specie
 determinata nella regione di coltivazione.67
-
 Art. 14
 
 Raccolta di piante selvatiche
@@ -801,7 +786,9 @@ la raccolta non danneggia la stabilità dell’ambiente naturale e la conservazi
 
 2 L’area di raccolta deve essere geograficamente delimitata.
 3 La raccolta deve essere accuratamente documentata.
-4 La procedura di controllo prevista per le aziende biologiche è applicabile per analogia.
+4 La procedura di controllo prevista per le aziende biologiche è applicabile per ana-
+
+logia.
 
 66
 67
@@ -919,8 +906,8 @@ devono essere utilizzati.
 
 per alimenti per animali, nonché di determinati metodi di trasformazione.80
 3 In deroga al principio di cui all’articolo 3 lettera c, esso può autorizzare additivi e
-
 coadiuvanti tecnologici per alimenti per animali ottenuti mediante organismi geneticamente modificati, se:
+
 a.
 
 non possono essere sostituiti da altre sostanze; e
@@ -934,10 +921,10 @@ dell’azienda è autorizzato. Gli alimenti acquistati devono provenire dalla co
 biologica e possibilmente provenire dalla stessa regione. Per motivi di adeguamento
 alla rispettiva legislazione dell’Unione europea, il DEFR può prevedere che una
 parte limitata di alimenti non biologici per animali possa essere acquistata.82
+
 4
 
 5 L’incorporamento di alimenti provenienti da aziende in conversione è autorizzato
-
 in media a concorrenza del 30 per cento della materia secca della razione alimentare
 di ogni categoria di animali. Quando questi alimenti provengono dall’azienda, questa
 
@@ -951,8 +938,8 @@ di ogni categoria di animali. Quando questi alimenti provengono dall’azienda, 
 82
 
 Introdotto dal n. I dell’O del 7 nov. 2001 (RU 2001 3542). Nuovo testo giusta il n. 14
-dell’all. 9 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU
-2013 4145).
+dell’all. 9 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014
+(RU 2013 4145).
 RS 910.13
 Nuovo testo giusta il n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2491).
@@ -985,13 +972,11 @@ in accordo con la natura e consumare poca energia. Gli alimenti per animali non
 devono contenere tracce di organismi geneticamente modificati o dei loro prodotti
 derivati, in un tenore maggiore ai limiti superiori fissati per le impurità inevitabili
 nella legislazione relativa agli alimenti per animali.
-
 8 Gli animali in mandrie transumanti e gli animali estivati possono temporaneamente
 
 pascolare su superfici coltivate in modo non biologico. La quantità di foraggio
 assunta in tale occasione non deve superare il 10 per cento della razione annua
 complessiva, calcolata sulla sostanza secca.85
-
 9 La quota degli alimenti per animali non provenienti dalla coltura biologica può
 
 raggiungere per i cavalli in pensione il 10 per cento del consumo totale.86
@@ -1002,15 +987,12 @@ Prescrizioni specifiche in materia di alimentazione degli animali
 1 Almeno il 60 per cento della sostanza secca che compone la razione dei ruminanti
 
 deve provenire da foraggi grezzi, freschi, essiccati o insilati.
-
 2 I giovani mammiferi devono essere nutriti con latte non alterato, di preferenza
-
 materno. Tutti i mammiferi devono essere nutriti con latte non alterato durante un
 periodo minimo. Detto periodo è funzione della categoria di animali. Esso è di tre
 mesi per i bovini (comprese le specie Bubalus e Bison) e gli equini, di 35 giorni per
 gli ovini e i caprini e di 40 giorni per i suini.
 3 Nel caso del pollame in fase di ingrasso, il 65 per cento almeno degli alimenti deve
-
 essere di grani di cereali e di leguminose a granelli (i loro prodotti e sottoprodotti),
 nonché di semi oleosi ( i loro prodotti e sottoprodotti).
 
@@ -1042,19 +1024,18 @@ Allevamento
 
 nonché la qualità dei prodotti animali con la scelta di razze e di metodi di allevamento adeguati.
 2 La riproduzione degli animali da reddito deve essere basata su metodi naturali.
-
 3 L’inseminazione artificiale è autorizzata. Altre forme di riproduzione artificiale o
 
 assistita (per esempio il trasferimento di embrioni) sono vietate. Per conservare le
 risorse genetiche minacciate sono possibili deroghe previo consenso scritto dell’ente
 di certificazione. Gli animali interessati e i loro prodotti non devono essere commercializzati sotto una designazione che si riferisca all’agricoltura biologica.89
 4 È vietato stabulare animali provenienti da un trasferimento di embrioni. Fanno
+
 eccezione i bovini oggetto di un contratto di allevamento con un’azienda gestita in
 modo non biologico. In questo caso gli animali devono ritornare nuovamente
 nell’azienda di provenienza dopo un periodo stabilito contrattualmente. Animali
 provenienti da un trasferimento di embrioni che erano già detenuti nell’azienda
 prima della sua conversione possono essere detenuti fino alla loro partenza conformemente alle disposizioni della presente ordinanza.90
-
 Art. 16d91
 
 Salute degli animali
@@ -1084,7 +1065,6 @@ evitare sovraffollamenti e i relativi problemi per la salute degli animali.
 2 Se un animale si ammala o si ferisce, deve essere curato immediatamente, se
 
 necessario in condizioni di isolamento e in locali adeguati.
-
 3 L’utilizzazione di medicamenti veterinari nella detenzione biologica di animali
 
 deve rispettare i principi seguenti:
@@ -1119,11 +1099,8 @@ se i prodotti di cui alla lettera a si rivelano inefficaci per combattere la mal
 sofferenze all’animale, è lecito ricorrere a medicamenti veterinari allopatici
 ottenuti per sintesi chimica o a antibiotici, sotto la responsabilità di un veterinario;
 
-c.92 l’utilizzazione di coccidiostatici e l’utilizzazione di ormoni o di altre
-sostanze analoghe in vista di controllare la riproduzione (p. es. induzione o
-sincronizzazione del calore) o per altri scopi sono vietate; tuttavia, gli
-ormoni possono essere somministrati a un singolo animale nell’ambito di un
-trattamento veterinario terapeutico;
+c.92 l’utilizzazione di coccidiostatici e l’utilizzazione di ormoni o di altre sostanze analoghe in vista di controllare la riproduzione (p. es. induzione o sincronizzazione del calore) o per altri scopi sono vietate; tuttavia, gli ormoni possono essere somministrati a un singolo animale nell’ambito di un trattamento
+veterinario terapeutico;
 d.
 
 la somministrazione profilattica di medicamenti veterinari allopatici ottenuti
@@ -1134,11 +1111,8 @@ per sintesi chimica o di antibiotici è vietata.
 tipo di prodotto (precisandone i principi attivi), nonché i dettagli della diagnosi, il
 modo di somministrazione, la durata del trattamento nonché il termine di attesa
 legale prescritto.
-5 Gli animali trattati sono in ogni momento chiaramente identificabili, individual-
-
-mente nel caso di grossi animali, individualmente o per effettivi nel caso del pollame
+5 Gli animali trattati sono in ogni momento chiaramente identificabili, individualmente nel caso di grossi animali, individualmente o per effettivi nel caso del pollame
 e dei piccoli animali.
-
 6 Se la salute degli animali è in pericolo, sono autorizzati la vaccinazione e i tratta-
 
 menti vermifughi.
@@ -1148,7 +1122,6 @@ menti vermifughi.
 medicamenti allopatici veterinari ottenuti per sintesi chimica a un animale e la produzione di derrate alimentari provenienti da questo animale nell’agricoltura biologica è raddoppiato in rapporto al termine di attesa legale prescritto. Fanno eccezione
 i prodotti destinati alla messa in asciutta delle vacche che soffrono di un’affezione
 alla mammella.
-
 9 Se un animale o un gruppo di animali riceve in un anno più di tre trattamenti a base
 di medicamenti veterinari allopatici ottenuti per sintesi chimica o di antibiotici (o più
 di un trattamento terapeutico se il loro ciclo di vita produttiva è inferiore a un anno),
@@ -1178,13 +1151,14 @@ Provvedimenti zootecnici
 1 Occorre ridurre al minimo le operazioni zootecniche. Esse devono essere effettuate
 
 all’età più appropriata degli animali da personale qualificato.
-
 2 La recisione della coda e dei denti, la spuntatura del becco, la recisione delle un-
 
 ghie e delle ali del pollame, la castrazione, la decornazione di animali adulti e
 l’utilizzazione di anelli nasali e l’applicazione di graffe e fili metallici nel grugno dei
 suini sono vietate.96
-2bis In casi fondati è ammessa la decornazione di animali adulti per ragioni di sicurezza, per quanto sia effettuata a regola d’arte da un veterinario, sotto anestesia, e
+2bis In casi fondati è ammessa la decornazione di animali adulti per ragioni di sicu-
+
+rezza, per quanto sia effettuata a regola d’arte da un veterinario, sotto anestesia, e
 non nei mesi di maggio, giugno, luglio e agosto.97
 3 Per determinati animali, sono autorizzati gli interventi seguenti:
 
@@ -1202,10 +1176,7 @@ verro
 nei effettuati nelle aziende biologiche nell’ambito della vaccinazione contro l’odore
 di verro, segnatamente per approfondire questioni riguardanti l’etologia, l’efficienza,
 la redditività e la qualità dei prodotti.
-
-2 Le domande relative a esperimenti possono essere presentate da un istituto scienti-
-
-fico indipendente, che si assume la responsabilità dell’esperimento. Nella domanda
+2 Le domande relative a esperimenti possono essere presentate da un istituto scientifico indipendente, che si assume la responsabilità dell’esperimento. Nella domanda
 sono esposti gli obiettivi e la metodologia dell’esperimento e sono indicate le aziende biologiche e il numero di animali interessati.
 3 La commercializzazione degli animali vaccinati deve essere documentata senza
 
@@ -1247,11 +1218,10 @@ Origine degli animali
 che. Sono eccettuati i cavalli da sella e da traino, gli animali per il tempo libero nonché i bovini oggetto di un contratto di allevamento con un’azienda gestita in modo
 non biologico. In questo caso gli animali devono ritornare nuovamente nell’azienda
 di provenienza dopo un periodo stabilito contrattualmente.102
-
 2 Gli animali da reddito non provenienti da aziende biologiche stabulati dopo l’inizio
-
 della conversione devono essere tenuti secondo le norme della presente ordinanza,
 durante almeno:
+
 a.
 
 12 mesi e in ogni caso durante almeno i tre quarti della loro vita se si tratta
@@ -1274,7 +1244,7 @@ e.
 
 sei settimane almeno per il pollame destinato alla produzione d’uova.
 
-3 …103
+3 ...103
 4 Onde completare l’accrescimento naturale e assicurare il rinnovo dell’effettivo,
 
 giovani animali femmine nullipari provenienti da allevamenti non biologici possono
@@ -1283,9 +1253,7 @@ concorrenza di un massimo del 10 per cento dell’effettivo di equini o di bovin
 (comprese le specie Bubalus e Bison) e del 20 per cento dell’effettivo di suini, ovini
 o caprini adulti, se gli animali provenienti da allevamenti biologici non sono disponibili in quantità sufficiente. Nelle aziende biologiche che detengono meno di dieci bovini o equini o meno di cinque suini, ovini o caprini il rinnovo è limitato a un
 animale all’anno.
-5 Previo consenso scritto dell’ente di certificazione, un’azienda può stabulare anima-
-
-li provenienti da aziende non biologiche a concorrenza di un massimo del 40 per
+5 Previo consenso scritto dell’ente di certificazione, un’azienda può stabulare animali provenienti da aziende non biologiche a concorrenza di un massimo del 40 per
 cento dell’effettivo, per quanto animali provenienti da aziende biologiche non siano
 disponibili in numero sufficiente e nei casi seguenti:
 
@@ -1324,6 +1292,7 @@ e.
 rischio che una determinata razza sia perduta per l’agricoltura.104
 
 6 In caso di mortalità elevata dovuta a un’epizoozia o a una catastrofe e previo
+
 consenso scritto dell’ente di certificazione è possibile il rinnovo o la ricostituzione
 dell’effettivo con animali che non provengono da allevamenti biologici per quanto
 non siano disponibili in numero sufficiente animali provenienti da allevamenti
@@ -1443,7 +1412,6 @@ Prescrizioni per la produzione di derrate alimentari biologiche
 trasformate
 
 1 La produzione di derrate alimentari biologiche trasformate è separata nel tempo o
-
 nello spazio da quella di derrate alimentari non biologiche.
 2 Le derrate alimentari biologiche trasformate devono soddisfare le esigenze seguen-
 
@@ -1488,19 +1456,19 @@ il prodotto e i suoi ingredienti non devono essere stati sottoposti a radiazioni
 ionizzanti.
 
 3 Non è consentita l’utilizzazione di sostanze né l’applicazione di procedure volte a
-
 restituire al prodotto caratteristiche perse in seguito alla trasformazione e alla conservazione di derrate alimentari biologiche o volte a correggere i risultati di una
 trasformazione negligente oppure che potrebbero indurre in errore quanto alle caratteristiche effettive del prodotto.
+
 Art. 16k
 
 Criteri per l’autorizzazione alla trasformazione di prodotti e sostanze
 di cui all’articolo 16j capoverso 2 lettere b e c
 
 1 Il DEFR, d’intesa con il Dipartimento federale dell’interno, stabilisce i prodotti e le
-
 sostanze di cui all’articolo 16j capoverso 2 lettere b e c che sono autorizzate per la
 trasformazione. Autorizza i prodotti e le sostanze, se sono soddisfatte le condizioni
 seguenti:
+
 a.
 
 non sono disponibili soluzioni alternative idonee conformemente alla presente ordinanza;
@@ -1585,20 +1553,15 @@ Prescrizioni per la produzione di alimenti biologici trasformati per
 animali
 
 1 La produzione di alimenti biologici trasformati per animali è separata nel tempo o
-
 nello spazio dalla produzione di alimenti non biologici trasformati per animali.
-
 2 Una materia prima biologica di alimenti per animali non può essere utilizzata
 
 insieme alla stessa materia prima prodotta secondo metodi non biologici.
-
 2bis Le materie prime di alimenti per animali utilizzate per la produzione di alimenti
 
 biologici per animali o trasformate a tale scopo devono essere ottenute senza
 l’impiego di solventi chimico-sintetici.115
-
 3 Non è consentita l’utilizzazione di sostanze né l’applicazione di procedure volte a
-
 restituire al prodotto caratteristiche perse in seguito alla trasformazione e alla conservazione di alimenti biologici per animali o volte a correggere i risultati di una
 
 113
@@ -1681,10 +1644,8 @@ Abrogata dal n. I dell’O del 18 nov. 2009, con effetto dal 1° gen. 2010 (RU 2
 Promovimento dell’agricoltura in generale
 
 2 Il DEFR può emanare prescrizioni supplementari relative agli alimenti per animali,
-
 al materiale vegetativo di moltiplicazione e alle sementi per la coltura.122
-
-3 …123
+3 ...123
 
 Art. 18124
 
@@ -1701,15 +1662,12 @@ b.
 
 almeno il 95 per cento del peso degli ingredienti di origine agricola è biologico.
 
-2 Le
-
-designazioni secondo l’articolo 2 capoverso 2 possono essere utilizzate
+2 Le designazioni secondo l’articolo 2 capoverso 2 possono essere utilizzate
 nell’elenco degli ingredienti se la derrata alimentare soddisfa le esigenze previste
 dall’articolo 16j capoversi 1 e 2 lettere a, b e d–f.
-3 Le
-
-designazioni secondo l’articolo 2 capoverso 2 possono essere utilizzate
+3 Le designazioni secondo l’articolo 2 capoverso 2 possono essere utilizzate
 nell’elenco degli ingredienti e nello stesso campo visivo della denominazione specifica se:
+
 a.
 
 l’ingrediente principale è un prodotto della caccia o della pesca;
@@ -1729,11 +1687,10 @@ la derrata alimentare soddisfa le esigenze previste dall’articolo 16j capovers
 do di produzione biologico può comparire solo in relazione agli ingredienti biologici. L’elenco degli ingredienti deve includere un’indicazione della percentuale totale
 di ingredienti biologici in proporzione alla quantità totale di ingredienti di origine
 agricola.
-
 6 Le designazioni e l’indicazione della percentuale di cui al capoverso 5 compaiono
+
 con lo stesso colore, la stessa grandezza e gli stessi caratteri impiegati per le altre
 indicazioni nell’elenco degli ingredienti.
-
 Art. 19125
 
 122
@@ -1762,11 +1719,9 @@ Prodotti provenienti da aziende in conversione126
 2 I prodotti provenienti da aziende in conversione possono essere designati come
 
 prodotti biologici soltanto quattro mesi dopo la data di conversione.
-
 3 Questi prodotti non devono dare l’impressione di provenire da un’azienda intera-
 
 mente convertita all’agricoltura biologica.
-
 4 La menzione di conversione non deve essere più vistosa della denominazione spe-
 
 cifica per quanto concerne il colore, la grandezza e i caratteri. Le parole «agricoltura
@@ -1774,7 +1729,6 @@ biologica» non devono risaltare maggiormente delle parole «prodotto nel quadro
 della conversione»; le indicazioni concernenti l’agricoltura biologica non devono
 essere più vistose della menzione di conversione per quanto concerne il colore, la
 grandezza e i caratteri.
-
 5 Gli ingredienti di origine agricola provenienti dalle aziende in conversione possono
 
 essere designati come tali per mezzo della menzione di conversione nelle indicazioni
@@ -1802,8 +1756,7 @@ a.
 130
 131
 
-l’alimento trasformato per animali è conforme alle disposizioni della presente ordinanza, in particolare agli articoli 16a, 16kbis e 16l, nonché alle sue
-disposizioni esecutive;
+l’alimento trasformato per animali è conforme alle disposizioni della presente ordinanza, in particolare agli articoli 16a, 16kbis e 16l, nonché alle sue disposizioni esecutive;
 
 Introdotta dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
 Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010
@@ -1833,10 +1786,10 @@ almeno il 95 per cento della materia secca del prodotto consiste in materie
 prime di alimenti per animali provenienti dalla coltura biologica.
 
 2 Per gli alimenti trasformati per animali che non soddisfano una delle esigenze di
-
 cui al capoverso 1 lettera b o c può essere utilizzata solo l’indicazione «può essere
 impiegato nell’agricoltura biologica conformemente all’ordinanza sull’agricoltura
 biologica».
+
 Art. 21b
 
 Esigenze complementari in materia di designazione degli alimenti
@@ -1929,9 +1882,7 @@ controllo al di fuori dell’elenco dei Paesi
 controllo attivi nei Paesi che non figurano nell’elenco di cui all’articolo 23, con un
 inserimento nell’elenco, se gli enti di certificazione e le autorità di controllo provano
 che i prodotti interessati soddisfano le condizioni di cui all’articolo 22.
-2 Le domande vanno inoltrare all’UFAG. La documentazione contiene tutte le in-
-
-formazioni necessarie per verificare se gli enti di certificazione e le autorità di controllo soddisfano le condizioni di cui all’articolo 22.
+2 Le domande vanno inoltrare all’UFAG. La documentazione contiene tutte le informazioni necessarie per verificare se gli enti di certificazione e le autorità di controllo soddisfano le condizioni di cui all’articolo 22.
 3 Per ogni ente di certificazione e autorità di controllo il DEFR indica nell’elenco i
 
 rispettivi Paesi, i numeri di codice, le categorie di prodotti, le deroghe ed eventualmente la durata di validità.
@@ -1941,8 +1892,7 @@ modificare le voci e indicarne la durata di validità.
 
 a.
 
-inviare, su richiesta, qualsiasi informazione supplementare che l’UFAG
-ritiene necessaria;
+inviare, su richiesta, qualsiasi informazione supplementare che l’UFAG ritiene necessaria;
 
 b.
 
@@ -1965,15 +1915,11 @@ dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6083).
 
 Promovimento dell’agricoltura in generale
 
-6 L’UFAG può effettuare controlli saltuari presso gli enti di certificazione e le auto-
-
-rità di controllo.
-
+6 L’UFAG può effettuare controlli saltuari presso gli enti di certificazione e le autorità di controllo.
 7 Gli enti di certificazione e le autorità di controllo devono rendere accessibile, in
 
 formato elettronico, alle cerchie interessate un elenco di tutte le imprese da loro
 controllate e dei prodotti certificati e aggiornarlo regolarmente.
-
 8 Devono presentare all’UFAG entro il 31 marzo un rapporto annuale.
 
 Art. 24138
@@ -1987,19 +1933,15 @@ giusta il regolamento (CE) n. 1235/2008139. Se l’invio è suddiviso in diverse
 prima della tassazione, per ogni partita risultante dalla suddivisione dev’essere
 allestito un certificato di controllo parziale in Traces.
 2 La Svizzera usa il sistema d’informazione Traces dell’UE.
-
-3 L’UFAG concede i diritti d’accesso a Traces agli enti di certificazione e alle im-
-
-prese in Svizzera. A tal fine si basa sulla verifica svolta dagli enti di certificazione in
+3 L’UFAG concede i diritti d’accesso a Traces agli enti di certificazione e alle imprese in Svizzera. A tal fine si basa sulla verifica svolta dagli enti di certificazione in
 relazione all’identità delle imprese che hanno a contratto. L’UFAG può attribuire i
 diritti d’accesso a Traces ad altre autorità della Confederazione e dei Cantoni se ciò
 è necessario per l’adempimento dei loro compiti.
 4 Nei casi in cui il sistema d’informazione Traces non funzioni, è possibile rilasciare
-
 certificati di controllo e certificati di controllo parziali provvisti di una rispettiva
 indicazione senza utilizzare Traces.
-
 5 Il DEFR può semplificare o sopprimere l’obbligo del certificato di controllo per
+
 importazioni provenienti da Paesi di cui all’articolo 23 o certificate da enti di cui
 all’articolo 23a.
 6 Il DEFR disciplina i certificati di controllo e i certificati di controllo parziali in
@@ -2012,8 +1954,7 @@ Art. 24a140
 Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
 (RU 2017 6083).
 139 Regolamento (CE) n. 1235/2008 della Commissione, dell’8 dicembre 2008, recante
-modalità di applicazione del regolamento (CE) n. 834/2007 del Consiglio per quanto
-riguarda il regime di importazione di prodotti biologici dai paesi terzi, GU L 334 del
+modalità di applicazione del regolamento (CE) n. 834/2007 del Consiglio per quanto riguarda il regime di importazione di prodotti biologici dai paesi terzi, GU L 334 del
 12.12.2008, pag. 25; modificato da ultimo dal regolamento di esecuzione (UE) 2017/1473
 GU L 210 del 15.8.2017, pag. 4.
 140 Introdotto dal n. I dell’O del 26 giu. 2002 (RU 2002 1939). Abrogato dal n. I dell’O del
@@ -2067,10 +2008,9 @@ accettare di informare immediatamente l’ente di certificazione interessato di
 qualsiasi irregolarità o infrazione che compromette la qualificazione biologica del suo prodotto o dei prodotti biologici ricevuti da altre imprese o da altri
 appaltatori.
 
-2 L’impresa deve dichiarare per scritto che adempie gli obblighi di cui al capo-
-
-verso 1. La dichiarazione contiene inoltre la descrizione e i provvedimenti di cui
+2 L’impresa deve dichiarare per scritto che adempie gli obblighi di cui al capoverso 1. La dichiarazione contiene inoltre la descrizione e i provvedimenti di cui
 all’allegato 1 numero 1.1 capoverso 1.
+
 Art. 25
 
 Produttori
@@ -2143,6 +2083,7 @@ gli spazi di produzione, mettere a sua disposizione la contabilità, le pezze
 giustificative necessarie e i certificati di importazione e dargli tutte le informazioni utili.
 
 2 L’impresa di importazione o di esportazione deve poter documentare nei confronti
+
 dell’ente di certificazione ogni invio importato o esportato.
 3 Per il resto sono applicabili le disposizioni dell’allegato 1.
 
@@ -2196,9 +2137,7 @@ Esigenze specifiche per il controllo di prodotti d’origine animale
 produzione dalla macellazione, passando per il trinciamento e qualsiasi altra preparazione fino alla vendita al consumatore, necessari per provare, nella misura in cui la
 tecnica lo permetta, la tracciabilità dei prodotti animali lungo la catena di produzione, trasformazione e preparazione, dall’unità di produzione degli animali fino
 all’unità responsabile del condizionamento finale e /o etichettatura.
-2 Per i prodotti animali diversi dalla carne, altre disposizioni che permettono di pro-
-
-varne la tracciabilità sono fissate nell’allegato 1.
+2 Per i prodotti animali diversi dalla carne, altre disposizioni che permettono di provarne la tracciabilità sono fissate nell’allegato 1.
 
 Sezione 2: Esigenze per gli enti di certificazione149
 Art. 28150
@@ -2258,20 +2197,17 @@ essere indipendenti ed esenti da conflitti di interesse in relazione alle attivi
 di controllo e di certificazione secondo la presente ordinanza.
 
 2 Devono inoltre adempiere i compiti di cui all’allegato 1 nonché gli obblighi di cui
-
 agli articoli 30–30e.
-
 3 Gli enti di certificazione devono permettere all’UFAG di accedere ai loro locali e
 
 impianti e fornire informazioni e sostegno necessari all’UFAG per l’adempimento
 dei suoi compiti. Questo include la collaborazione nel quadro dell’ispezione del
 sistema svizzero di controllo o della verifica da parte delle autorità estere (peer
 review).
-
 4 L’UFAG può sospendere o revocare l’autorizzazione di un ente di certificazione se
-
 questi non adempie le esigenze e gli oneri. Informa immediatamente il Servizio
 d’accreditamento svizzero (SAS) della decisione.
+
 Art. 29152
 
 Enti di certificazione esteri
@@ -2331,11 +2267,9 @@ concordare precedentemente con l’UFAG qualsiasi modifica dei fatti importanti 
 
 e.
 
-contrarre un’assicurazione responsabilità civile appropriata o costituire
-riserve sufficienti.
+contrarre un’assicurazione responsabilità civile appropriata o costituire riserve sufficienti.
 
 6 L’UFAG può annullare il riconoscimento se le esigenze, gli obblighi e gli oneri
-
 non sono adempiuti.
 
 Sezione 3: Obblighi degli enti di certificazione156
@@ -2348,7 +2282,6 @@ Controlli
 versione per tappe, almeno due controlli annui per impresa. Verificano se tutte le
 imprese che sottostanno all’obbligo di certificazione soddisfano integralmente le
 prescrizioni della presente ordinanza.
-
 2 Gli enti di certificazione effettuano inoltre controlli saltuari. La frequenza dei
 
 controlli saltuari dipende dalla valutazione dei rischi riguardanti le imprese secondo
@@ -2367,8 +2300,8 @@ i prodotti o le tecniche di produzione non autorizzati nella produzione biologic
 eventuali contaminazioni da parte di questi, se vi è il sospetto che siffatti prodotti o
 tecniche di produzione siano stati utilizzati.
 2 L’ente di certificazione può prelevare e analizzare campioni anche in qualsiasi altra
-circostanza.
 
+circostanza.
 156
 157
 
@@ -2401,8 +2334,7 @@ l’intensità dei controlli annuali annunciati o senza preavviso;
 
 b.
 
-presso quali imprese sotto contratto effettuare ulteriori controlli saltuari
-secondo l’articolo 30 capoverso 2;
+presso quali imprese sotto contratto effettuare ulteriori controlli saltuari secondo l’articolo 30 capoverso 2;
 
 c.
 
@@ -2421,7 +2353,6 @@ tipo o della gamma dei prodotti nonché del periodo di validità del certificato
 2 Il certificato può essere rilasciato anche in forma elettronica se la sua autenticità è
 
 provata con modalità elettroniche a prova di manomissione.
-
 3 Gli enti di certificazione sono obbligati a pubblicare un elenco comune aggiornato
 
 dei certificati validi. L’UFAG può prescrivere dove i certificati devono essere pubblicati.
@@ -2485,14 +2416,16 @@ c.
 nel caso di aziende biologiche, tutte le particelle e il momento in cui prodotti
 non autorizzati sono stati utilizzati per l’ultima volta su di esse.
 
-2 Gli enti di certificazione trasmettono all’UFAG e agli organi del controllo cantonale delle derrate alimentari al più tardi ogni anno il 31 gennaio l’elenco delle imprese
+2 Gli enti di certificazione trasmettono all’UFAG e agli organi del controllo cantona-
+
+le delle derrate alimentari al più tardi ogni anno il 31 gennaio l’elenco delle imprese
 che erano sottoposte al loro controllo il 31 dicembre dell’anno precedente e di quelle
 iscritte per l’anno in corso e gli presentano annualmente un rapporto di sintesi vertente segnatamente sugli accordi relativi alle deroghe previste negli articoli 16a
 capoverso 6, 16c capoverso 3, 16e capoverso 2, 16f capoversi 5 e 6. L’UFAG può
 emanare istruzioni in proposito.
 3 Il DEFR può emanare prescrizioni in materia di trasmissione dei dati secondo i
-capoversi 1 e 2.164
 
+capoversi 1 e 2.164
 Art. 30e165
 
 Obbligo di notifica e scambio di informazioni
@@ -2501,7 +2434,6 @@ Obbligo di notifica e scambio di informazioni
 
 da terzi incaricati dagli enti di certificazione, gli enti di certificazione interessati si
 scambiano, o scambiano con i terzi incaricati, le informazioni pertinenti alle operazioni soggette al loro controllo.
-
 2 L’ente
 
 di certificazione comunica immediatamente all’UFAG e ai competenti
@@ -2530,10 +2462,7 @@ Promovimento dell’agricoltura in generale
 
 elementi pertinenti del fascicolo di controllo dell’impresa interessata e i rapporti di
 cui all’allegato 1 numero 1.1.4.
-
-4 Il nuovo ente di certificazione garantisce che l’impresa abbia risolto o stia risol-
-
-vendo le situazioni di non conformità indicate nel rapporto dall’ente di certificazione
+4 Il nuovo ente di certificazione garantisce che l’impresa abbia risolto o stia risolvendo le situazioni di non conformità indicate nel rapporto dall’ente di certificazione
 precedente.
 4bis L’ente di certificazione comunica all’UFAG e alle competenti autorità cantonali
 
@@ -2560,7 +2489,7 @@ possono esigere di ottenere dall’ente di certificazione qualsiasi altra inform
 sulle irregolarità o infrazioni. L’ente di certificazione trasmette immediatamente
 queste informazioni.
 
-Capitoli 6 e 7: 167 …
+Capitoli 6 e 7: 167 ...
 Capitolo 8: Disposizioni finali
 Sezione 1: Esecuzione
 Art. 31168
@@ -2586,8 +2515,7 @@ procedura di controllo;
 
 b.
 
-tiene un elenco degli enti di certificazione accreditati o riconosciuti nel
-campo d’applicazione della presente ordinanza;
+tiene un elenco degli enti di certificazione accreditati o riconosciuti nel campo d’applicazione della presente ordinanza;
 
 Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6083).
 Abrogati dal n. I dell’O del 7 dic. 1998, con effetto dal 1° gen. 1999 (RU 1999 399).
@@ -2621,22 +2549,20 @@ Vigilanza sugli enti di certificazione
 
 a.
 
-una valutazione delle procedure interne degli enti di certificazione riguardanti i controlli, la gestione e l’esame dei fascicoli di controllo per quanto
-attiene al rispetto delle esigenze fissate nella presente ordinanza;
+una valutazione delle procedure interne degli enti di certificazione riguardanti i controlli, la gestione e l’esame dei fascicoli di controllo per quanto attiene al rispetto delle esigenze fissate nella presente ordinanza;
 
 b.
 
-la verifica del trattamento delle non conformità nonché dei ricorsi e dei
-reclami.
+la verifica del trattamento delle non conformità nonché dei ricorsi e dei reclami.
 
 2 L’UFAG concorda la sua attività di vigilanza con l’attività del SAS.
 3 Nel quadro delle sue attività di vigilanza, assicura il rispetto delle esigenze di cui
+
 agli articoli 28 e 29 capoverso 2.
 4 ...170
-5 Può emanare istruzioni destinate all’ente di certificazione. Le istruzioni compren-
-
-dono anche un elenco di misure per l’armonizzazione delle procedure degli enti di
+5 Può emanare istruzioni destinate all’ente di certificazione. Le istruzioni comprendono anche un elenco di misure per l’armonizzazione delle procedure degli enti di
 certificazione in caso di irregolarità.
+
 Art. 33171
 
 Ispezione annuale degli enti di certificazione
@@ -2683,18 +2609,16 @@ Promovimento dell’agricoltura in generale
 
 Art. 33a173
 
-lo svolgimento del controllo iniziale e dei successivi controlli delle
-imprese soggette al suo controllo,
-l’applicazione e il seguito delle misure prese secondo l’articolo 32
-capoverso 5 in caso di irregolarità o infrazioni,
+lo svolgimento del controllo iniziale e dei successivi controlli delle imprese soggette al suo controllo,
+l’applicazione e il seguito delle misure prese secondo l’articolo 32 capoverso 5 in caso di irregolarità o infrazioni,
 il rispetto delle prescrizioni della legge federale del 19 giugno 1992172
 sulla protezione dei dati.
 Sistema d’informazione sulle sementi e sul materiale vegetativo di
 moltiplicazione biologici
 
 1 L’Istituto di ricerche dell’agricoltura biologica di Frick (IRAB) gestisce il sistema
-
 d’informazione «OrganicXseeds» sulle sementi e sul materiale vegetativo di moltiplicazione di produzione biologica. Tale sistema d’informazione consente di:
+
 a.
 
 registrare il materiale di moltiplicazione di produzione biologica; la richiesta
@@ -2705,7 +2629,6 @@ b.
 provare che il materiale di moltiplicazione di produzione biologica è disponibile.
 
 2 Gli utenti possono accedere gratuitamente al sistema d’informazione e scaricare
-
 informazioni sulla disponibilità di materiale di moltiplicazione di produzione biologica.
 3 Il DEFR disciplina segnatamente:
 
@@ -2724,19 +2647,17 @@ Cantoni
 1 L’esecuzione della presente ordinanza secondo la legislazione sulle derrate alimen-
 
 tari spetta agli organi cantonali di controllo delle derrate alimentari.
-
 2 I servizi veterinari cantonali verificano il rispetto nei macelli delle disposizioni
+
 della presente ordinanza nel quadro dei controlli in base alle norme veterinarie.
 3 Se gli organi cantonali di controllo delle derrate alimentari o i servizi veterinari
 
 cantonali constatano infrazioni ne informano l’UFAG e gli enti di certificazione.
-
 4 In caso di infrazione alle prescrizioni in materia di protezione degli animali, di
 
 protezione delle acque, di protezione dell’ambiente nonché di protezione della
 natura e del paesaggio, gli organi di esecuzione interessati informano gli enti di
 certificazione e gli organi cantonali di controllo delle derrate alimentari.
-
 5 La mancata osservanza di prescrizioni della legislazione in materia di protezione
 
 delle acque, di protezione dell’ambiente nonché di protezione della natura e del
@@ -2764,14 +2685,12 @@ Esecuzione nel caso di alimenti per animali
 
 sente ordinanza spetta all’UFAG in tutte le fasi della produzione, della trasformazione e della distribuzione degli alimenti per animali nel quadro della regolamentazione
 di cui all’articolo 70 dell’ordinanza del 26 ottobre 2011176 sugli alimenti per animali.
-2 Se l’UFAG constata infrazioni concernenti alimenti per animali adotta le necessa-
-
-rie misure amministrative. Informa il competente organo cantonale di controllo delle
+2 Se l’UFAG constata infrazioni concernenti alimenti per animali adotta le necessarie misure amministrative. Informa il competente organo cantonale di controllo delle
 derrate alimentari e gli enti di certificazione.
 
 Sezione 2: Modifica del diritto vigente
 Art. 35
-…177
+...177
 
 Sezione 3: Disposizioni transitorie
 Art. 36178
@@ -2826,7 +2745,6 @@ parcelle alle medesime condizioni ancora fino al 31 dicembre 2011.184
 
 mente per quanto concerne i flussi di merci e i residui delle materie ausiliarie non
 autorizzate. Il DEFR può fissare le esigenze minime concernenti questi provvedimenti.
-
 4 L’ente di certificazione notifica all’UFAG le aziende di cui al capoverso 1 imme-
 
 diatamente dopo l’inizio della procedura di controllo.186
@@ -2849,9 +2767,9 @@ Art. 39d190
 
 Stabulazione fissa
 
-1 D’intesa con l’ente di certificazione, i caprini possono essere tenuti attaccati fino al
+1 I caprini possono essere tenuti attaccati fino al 31 dicembre 2022 negli edifici
 
-31 dicembre 2018 negli edifici costruiti prima del 1° gennaio 2001, per quanto:191
+costruiti prima del 1° gennaio 2001, per quanto:191
 a.
 
 le prescrizioni sulle uscite regolari degli animali all’aria aperta siano rispettate; e
@@ -2884,9 +2802,9 @@ Introdotti dal n. I dell’O del 23 ago. 2000 (RU 2000 2491). Abrogati dal n. I 
 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5347).
 Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
 Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
-Nuovo testo giusta il n. 14 dell’all. 9 dell’O del 23 ott. 2013 sui pagamenti diretti, in
-vigore dal 1° gen. 2014 (RU 2013 4145).
-Introdotto dal n. I dell’O del 7 nov. 2001 (RU 2001 549). Abrogato dal n. I dell’O del
+Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4181).
+Introdotto dal n. I dell’O del 7 nov. 2001 (RU 2001 542). Abrogato dal n. I dell’O del
 30 ott. 2002, con effetto dal 1° gen. 2003 (RU 2002 3731).
 
 O sull’agricoltura biologica
@@ -2925,7 +2843,6 @@ Designazione degli alimenti per animali
 
 31 dicembre 2014.
 2 Le scorte di alimenti per animali presenti il 1° gennaio 2015 designate secondo il
-
 diritto anteriore possono essere vendute fino a esaurimento o utilizzate per l’alimentazione degli animali fino alla scadenza della data di conservabilità.
 
 193
@@ -2975,12 +2892,10 @@ Disposizioni transitorie della modifica del 18 ottobre 2017
 1 Fino al 31 dicembre 2018 i certificati di controllo possono essere rilasciati ancora
 
 in base al diritto anteriore.
-
 2 L’inclusione nell’elenco degli enti di certificazione e delle autorità di controllo
 
 riconosciuti secondo l’articolo 23a sostituisce il precedente riconoscimento mediante
 decisione.
-
 3 Gli enti svizzeri di certificazione già attivi prima dell’entrata in vigore della modi-
 
 fica del 18 ottobre 2017 nel quadro della presente ordinanza e accreditati secondo
