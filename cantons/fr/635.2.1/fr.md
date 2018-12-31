@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.2.1"
 title: "Gesetz über die Erbschafts- und Schenkungssteuer"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.2.1/versions/5308/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.2.1/versions/6361/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6128"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur l'impôt sur les successions et les donations
 
 (LISD)
 
-du 14.09.2007 (version entrée en vigueur le 01.01.2018)
+du 14.09.2007 (version entrée en vigueur le 01.01.2019)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -110,6 +110,8 @@ Décrète:
 <sup>3</sup> Pour les personnes morales exonérées selon l'alinéa 2 let. a, l'impôt sera prélevé s'il est donné à l'objet de la libéralité une destination différente dans les dix ans qui suivent le transfert.
 
 <sup>4</sup> Les institutions établies hors du canton sont exonérées de l'impôt lorsqu'elles sont exonérées dans le canton où se trouve leur siège ou pourraient l'être selon la présente loi.
+
+<sup>5</sup> Le Service cantonal des contributions publie une liste des personnes morales qui ont leur siège dans le canton de Fribourg et qui sont exonérées de l'impôt en raison de leurs buts de service public ou d'utilité publique en vertu de l'alinéa 2 let. a. Toute personne morale concernée peut demander à ne pas y figurer en adressant un courrier au Service cantonal des contributions.
 
 ###### Art. 9 Privilège fiscal
 
@@ -655,8 +657,8 @@ La modification du 08.09.2011 a été approuvée par le Département fédéral d
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 14.09.2007 | Acte | acte de base | 01.01.2008 | 2007_090 |
-| 14.11.2007 | Art. 45 | modifié | 01.01.2008 | 2007_107 + 2008_001 |
-| 07.03.2008 | Art. 56 | modifié | 01.01.2008 | 2007_090a (d) |
+| 08.01.2008 | Art. 45 | modifié | 01.01.2008 | 2008_001 |
+| 07.03.2008 | Art. 56 | modifié | 01.01.2008 | 2007_090a |
 | 31.05.2010 | Art. 59 | abrogé | 01.01.2011 | 2010_066 |
 | 31.05.2010 | Art. 69 | modifié | 01.01.2011 | 2010_066 |
 | 08.09.2011 | Art. 53 | modifié | 01.01.2012 | 2011_107 |
@@ -678,7 +680,8 @@ La modification du 08.09.2011 a été approuvée par le Département fédéral d
 | 11.10.2017 | Art. 51 | modifié | 01.01.2018 | 2017_086 |
 | 11.10.2017 | Art. 54 | modifié | 01.01.2018 | 2017_086 |
 | 11.10.2017 | Art. 67 | modifié | 01.01.2018 | 2017_086 |
-| 11.10.2017 | Art. 69 | modifié | 01.01.2018 | 2017_086 (f) |
+| 11.10.2017 | Art. 69 | modifié | 01.01.2018 | 2017_086 |
+| 07.11.2018 | Art. 8 al. 5 | introduit | 01.01.2019 | 2018_099 |
 
 # Tableau des modifications – Par article
 
@@ -686,6 +689,7 @@ La modification du 08.09.2011 a été approuvée par le Département fédéral d
 |---|---|---|---|---|
 | Acte | acte de base | 14.09.2007 | 01.01.2008 | 2007_090 |
 | Art. 4 | modifié | 15.06.2012 | 01.01.2013 | 2012_052 |
+| Art. 8 al. 5 | introduit | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 27 | modifié | 16.06.2015 | 01.01.2016 | 2015_054 |
 | Art. 27 | abrogé | 11.10.2017 | 01.01.2018 | 2017_086 |
 | Art. 28 | modifié | 11.10.2017 | 01.01.2018 | 2017_086 |
@@ -696,22 +700,22 @@ La modification du 08.09.2011 a été approuvée par le Département fédéral d
 | Art. 37 | modifié | 11.10.2017 | 01.01.2018 | 2017_086 |
 | Art. 40 | abrogé | 11.10.2017 | 01.01.2018 | 2017_086 |
 | Art. 41 | modifié | 11.10.2017 | 01.01.2018 | 2017_086 |
-| Art. 45 | modifié | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 45 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 45 | modifié | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 50 | modifié | 11.10.2017 | 01.01.2018 | 2017_086 |
 | Art. 51 | modifié | 11.10.2017 | 01.01.2018 | 2017_086 |
 | Art. 53 | modifié | 08.09.2011 | 01.01.2012 | 2011_107 |
 | Art. 53 | modifié | 10.02.2012 | 01.01.2013 | 2012_016 |
 | Art. 54 | modifié | 11.10.2017 | 01.01.2018 | 2017_086 |
-| Art. 56 | modifié | 07.03.2008 | 01.01.2008 | 2007_090a (d) |
+| Art. 56 | modifié | 07.03.2008 | 01.01.2008 | 2007_090a |
 | Art. 56 | modifié | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 59 | abrogé | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 67 | modifié | 11.10.2017 | 01.01.2018 | 2017_086 |
 | Art. 69 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
-| Art. 69 | modifié | 11.10.2017 | 01.01.2018 | 2017_086 (f) |
+| Art. 69 | modifié | 11.10.2017 | 01.01.2018 | 2017_086 |
 
 [^1]: Actuellement: Service de l'agriculture.
-[^2]: Actuellement: Service des forêts et de la faune.
+[^2]: Actuellement: Service des forêts et de la nature.
 [^3]: Actuellement: Direction des finances.
 [^4]: Actuellement: Direction de l'économie et de l'emploi.
 [^5]: Actuellement: Direction des finances.
