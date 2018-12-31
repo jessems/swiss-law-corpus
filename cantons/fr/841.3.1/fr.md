@@ -3,19 +3,18 @@ jurisdiction: "FR"
 number: "841.3.1"
 title: "Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/28527/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/28530/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6057"
 format: "pdf"
 ---
 
 841.3.1
 Loi sur les prestations complémentaires à l'assurancevieillesse, survivants et invalidité
-du 16.11.1965 (version entrée en vigueur le 01.01.2016)
+du 16.11.1965 (version entrée en vigueur le 01.01.2019)
 
 Le Grand Conseil du canton de Fribourg
-Vu la loi fédérale du 19 mars 1965 sur les prestations complémentaires à
-l'assurance-vieillesse, survivants et invalidité et ses dispositions d'exécution;
+Vu la loi fédérale du 19 mars 1965 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité et ses dispositions d'exécution;
 Vu le message du Conseil d'Etat, du 5 octobre 1965;
 Sur la proposition de cette autorité,
 
@@ -27,14 +26,14 @@ Dispositions générales
 Art. 1
 Cercle des ayants droit
 1
-Les personnes qui ont leur domicile dans le canton de Fribourg et qui remplissent les conditions de la loi fédérale ont droit aux prestations complé mentaires à l'AVS et à l'AI.
+Les personnes qui ont leur domicile dans le canton de Fribourg et qui remplissent les conditions de la loi fédérale ont droit aux prestations complémentaires à l'AVS et à l'AI.
 2
-Le séjour dans un home, un hôpital ou tout autre établissement ne fonde
-aucune nouvelle compétence. Il en va de même du placement d'une personne dans une famille décidé par une autorité.
+Le séjour dans un home, un hôpital ou tout autre établissement ne fonde aucune nouvelle compétence. Il en va de même du placement d'une personne
+dans une famille décidé par une autorité.
 Art. 2
 Compétences conférées au canton par la législation fédérale
 1
-En vertu des compétences reconnues ou attribuées au canton par la législa tion fédérale, le Conseil d'Etat, par voie d'ordonnance:
+En vertu des compétences reconnues ou attribuées au canton par la législation fédérale, le Conseil d'Etat, par voie d'ordonnance:
 a) peut, selon l'article 10 al. 2 let. a de la loi fédérale, limiter les frais à
 prendre en considération en raison du séjour dans un home simple, un
 établissement médico-social (EMS), un hôpital ou tout autre établissement;
@@ -51,9 +50,8 @@ Prestations complémentaires à l'AVS/AI – L
 
 d)
 
-précise, selon l'article 14 al. 2 de la loi fédérale, quels frais sont rem boursés et peut, selon l'alinéa 3 de cette disposition fédérale, fixer des
-montants maximaux pour le remboursement des frais de maladie et
-d'invalidité.
+précise, selon l'article 14 al. 2 de la loi fédérale, quels frais sont remboursés et peut, selon l'alinéa 3 de cette disposition fédérale, fixer des
+montants maximaux pour le remboursement des frais de maladie et d'invalidité.
 
 Art. 2bis
 
@@ -67,7 +65,7 @@ Art. 4
 Nature juridique du droit
 1
 Le droit aux prestations est incessible, ne peut être donné en gage et est
-soustrait à l'exécution forcée. Toute cession ou mise en gage est nulle. L'ar ticle 8 est réservé.
+soustrait à l'exécution forcée. Toute cession ou mise en gage est nulle. L'article 8 est réservé.
 Art. 5
 
 …
@@ -87,7 +85,8 @@ Art. 7
 Art. 8
 Versement des prestations
 1
-Les prestations complémentaires sont, en règle générale, versées mensuel lement à l'ayant droit par la poste. Les prescriptions de la législation fédé rale en matière d'AVS sur le paiement des rentes sont applicables par analogie.
+Les prestations complémentaires sont, en règle générale, versées mensuellement à l'ayant droit par la poste. Les prescriptions de la législation fédérale en
+matière d'AVS sur le paiement des rentes sont applicables par analogie.
 Art. 9
 
 …
@@ -104,6 +103,12 @@ Art. 11
 Organisme cantonal
 1
 L'application de la présente loi est confiée à la Caisse cantonale de compensation AVS (ci-après: la Caisse AVS).
+Art. 12
+
+Requête et décision
+
+La requête doit être déposée auprès de la Caisse AVS, qui vérifie si les renseignements donnés sont exacts et complets.
+1
 
 2
 
@@ -111,20 +116,19 @@ L'application de la présente loi est confiée à la Caisse cantonale de compens
 
 Prestations complémentaires à l'AVS/AI – L
 
-Art. 12
-Requête et décision
-1
-La requête doit être déposée auprès de la Caisse AVS, qui vérifie si les ren seignements donnés sont exacts et complets.
+La Caisse AVS rend la décision et la notifie. Le Conseil d'Etat fixe par voie
+d'ordonnance qui est en droit de recevoir une copie de la décision et d'autres
+éléments du dossier.
 2
-La Caisse AVS rend la décision et la notifie. Le Conseil d'Etat fixe par
-voie d'ordonnance qui est en droit de recevoir une copie de la décision et
-d'autres éléments du dossier.
+
 Art. 13
 Obligation de renseigner et de garder le secret
 1
-Celui qui, pour lui-même ou pour un tiers, demande une prestation com plémentaire ou en reçoit une, doit fournir aux organes chargés de l'application de la présente loi tous renseignements et pièces justificatives nécessaires à l'examen de la requête. Le bénéficiaire est tenu de leur signaler im médiatement toute modification intervenue dans sa situation personnelle et
-économique. La même obligation incombe au représentant légal ou, le cas
-échéant, au tiers à qui la prestation est versée.
+Celui qui, pour lui-même ou pour un tiers, demande une prestation complémentaire ou en reçoit une, doit fournir aux organes chargés de l'application de
+la présente loi tous renseignements et pièces justificatives nécessaires à l'examen de la requête. Le bénéficiaire est tenu de leur signaler immédiatement
+toute modification intervenue dans sa situation personnelle et économique.
+La même obligation incombe au représentant légal ou, le cas échéant, au tiers
+à qui la prestation est versée.
 2
 Les autorités administratives et judiciaires du canton et des communes, les
 employeurs et toutes les institutions publiques ou privées ont l'obligation de
@@ -136,8 +140,8 @@ Service cantonal des contributions relatives aux conditions de revenu et de
 fortune nécessaires au calcul du revenu déterminant des requérants, dans le
 respect des règles découlant de la protection des données.
 3
-Les organes chargés de l'application de la présente loi sont tenus de garder
-à l'égard des tiers le secret sur leurs constatations.
+Les organes chargés de l'application de la présente loi sont tenus de garder à
+l'égard des tiers le secret sur leurs constatations.
 4
 
 Financement
@@ -154,7 +158,10 @@ Part de l'Etat et des communes
 1
 L'Etat prend en charge 75 % de la contribution prévue à l'article 14 let. b.
 2
-Le solde de la contribution est pris en charge par l'ensemble des communes. La répartition entre les communes s'opère au prorata de leur population dite légale, sur la base des derniers chiffres arrêtés par le Conseil d'Etat.
+Le solde de la contribution est pris en charge par l'ensemble des communes.
+La répartition entre les communes s'opère au prorata de leur population dite
+légale, sur la base des derniers chiffres arrêtés par le Conseil d'Etat.
+
 3
 
 841.3.1
@@ -172,7 +179,8 @@ Art. 16
 Art. 17
 Voies de droit
 1
-Le Tribunal cantonal connaît des recours contre les décisions sur opposition de la Caisse cantonale de compensation AVS.
+Le Tribunal cantonal connaît des recours contre les décisions sur opposition
+de la Caisse cantonale de compensation AVS.
 2
 Sous réserve des dispositions du droit fédéral, la procédure est régie par le
 code de procédure et de juridiction administrative.
@@ -192,16 +200,19 @@ Dispositions complémentaires, transitoires et finales
 Art. 20
 Dispositions complémentaires
 1
-Le Conseil d'Etat édicte les dispositions d'exécution nécessaires, notam ment pour l'organisation, la procédure de fixation, de versement et de resti tution des prestations complémentaires, ainsi que pour le contrôle de la
-Caisse AVS.
+Le Conseil d'Etat édicte les dispositions d'exécution nécessaires, notamment
+pour l'organisation, la procédure de fixation, de versement et de restitution
+des prestations complémentaires, ainsi que pour le contrôle de la Caisse
+AVS.
 Art. 21
 Abrogation
 1
-La loi du 8 mai 1962 sur l'aide complémentaire à la vieillesse et aux survi vants, modifiée et complétée par la loi du 13 novembre 1963 sur l'aide complémentaire aux invalides, est abrogée.
+La loi du 8 mai 1962 sur l'aide complémentaire à la vieillesse et aux survivants, modifiée et complétée par la loi du 13 novembre 1963 sur l'aide complémentaire aux invalides, est abrogée.
 Art. 22
 Disposition transitoire
 1
-Jusqu'au 31 décembre 2018, l'Etat prend en charge 100 % de la contribution prévue à l'article 14 let. b.
+Jusqu'au 31 décembre 2021, l'Etat prend en charge 100 % de la contribution
+prévue à l'article 14 al. 1 let. b.
 2
 Durant cette période, l'application des dispositions de l'article 15 est suspendue.
 Art. 23
@@ -228,7 +239,6 @@ Les modifications suivantes ont été approuvées:
 841.3.1
 
 Prestations complémentaires à l'AVS/AI – L
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
@@ -273,13 +283,14 @@ Elément touché
 10.10.2007
 10.10.2007
 10.10.2007
-14.11.2007
+08.01.2008
 16.11.2009
 11.11.2010
 15.06.2012
 17.11.2015
 17.11.2015
 17.11.2015
+13.12.2018
 
 Acte
 Art. 1
@@ -327,6 +338,7 @@ Art. 1
 Art. 12
 Art. 13
 Art. 22
+Art. 22 al. 1
 
 Type de
 modification
@@ -376,8 +388,7 @@ modifié
 modifié
 modifié
 modifié
-
-6
+modifié
 
 Entrée en
 vigueur
@@ -427,6 +438,9 @@ vigueur
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2019
+
+6
 
 Source (ROF depuis 2002)
 BL/AGS 1965 f 192 / d 195
@@ -468,18 +482,18 @@ BL/AGS 1994 f 68 / d 70
 2007_097
 2007_097
 2007_097
-2007_107 + 2008_001
+2008_001
 2009_123
 2010_123
 2012_052
 2015_113
 2015_113
 2015_113
+2018_123
 
 841.3.1
 
 Prestations complémentaires à l'AVS/AI – L
-
 Tableau des modifications – Par article
 Elément touché
 Acte
@@ -528,6 +542,7 @@ Art. 22
 Art. 22
 Art. 22
 Art. 22
+Art. 22 al. 1
 
 Type de
 modification
@@ -577,6 +592,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 
 Adoption
 16.11.1965
@@ -614,7 +630,7 @@ Adoption
 25.09.1991
 25.09.1991
 10.10.2007
-14.11.2007
+08.01.2008
 11.11.1970
 25.09.1991
 10.10.2007
@@ -625,6 +641,7 @@ Adoption
 12.06.2007
 11.11.2010
 17.11.2015
+13.12.2018
 
 7
 
@@ -676,6 +693,7 @@ vigueur
 01.01.2008
 01.01.2011
 01.01.2016
+01.01.2019
 
 Source (ROF depuis 2002)
 BL/AGS 1965 f 192 / d 195
@@ -713,7 +731,7 @@ BL/AGS 1970 f 97 / d 101
 BL/AGS 1991 f 448 / d 455
 BL/AGS 1991 f 448 / d 455
 2007_097
-2007_107 + 2008_001
+2008_001
 BL/AGS 1970 f 97 / d 101
 BL/AGS 1991 f 448 / d 455
 2007_097
@@ -724,3 +742,4 @@ BL/AGS 1970 f 97 / d 101
 2007_066
 2010_123
 2015_113
+2018_123
