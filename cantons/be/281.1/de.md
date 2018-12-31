@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "281.1"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/120151/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/120153/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21750"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und
 Konkurs (EGSchKG)
-vom 16.03.1995 (Stand 01.01.2011)
+vom 16.03.1995 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung der Artikel 1, 2 Absatz 5, 3, 13 Absatz 1, 20a Absatz 3, 23 und 24
@@ -55,8 +55,8 @@ Zur Durchführung der Betreibungen und Konkurse können die Betreibungsund Konku
 
 4
 
-Ordnet die kantonale Aufsichtsbehörde oder ein Betreibungs- und Konkursamt nichts anderes an, sind alle Begehren, Anfragen und Korrespondenzen
-an die gemäss Artikel 46ff. SchKG örtlich zuständige Dienststelle zu richten. *
+Ordnet die kantonale Aufsichtsbehörde oder ein Betreibungs- und Konkursamt nichts anderes an, sind alle Begehren, Anfragen und Korrespondenzen an
+die gemäss Artikel 46ff. SchKG örtlich zuständige Dienststelle zu richten. *
 1)
 
 SR 281.1
@@ -97,18 +97,8 @@ Stellvertretung
 1
 Die Justiz-, Gemeinde- und Kirchendirektion bestimmt für jede Betreibungsund Konkursbeamtin und jeden Betreibungs- und Konkursbeamten eine Stellvertreterin oder einen Stellvertreter. *
 Art. 7 *
-Vollzugshilfe *
-1
-Das Betreibungs- und Konkursamt besorgt durch seine Angestellten den
-Vollzug von Erkenntnissen auf ein Tun, wenn es in einem richterlichen Erkenntnis dazu bestimmt wird. Es kann die Hilfe der zuständigen Behörden in Anspruch nehmen.
-2
 
-Auf Antrag des Betreibungs- und Konkursamtes verfügt das anordnende Gericht insbesondere weitere Kosten zulasten der Gesuchstellerin oder des Gesuchstellers, wenn bei der Vollstreckung Kosten entstehen, die im ersten, die
-Vollstreckung anordnenden Erkenntnis nicht bereits enthalten sind.
-
-3
-
-281.1
+…*
 
 Art. 8
 Verfahren in Haftungsfällen *
@@ -124,6 +114,14 @@ richten sich nach dem Personalgesetz. *
 Die Rückgriffsforderungen des Kantons gegenüber anderen im SchKG vorgesehenen Organen, insbesondere externen Sachwalterinnen und Sachwaltern,
 Liquidatorinnen und Liquidatoren und ausseramtlichen Konkursverwaltungen,
 richten sich nach dem Zivilrecht. *
+1)
+
+BSG 153.01
+
+3
+
+281.1
+
 Art. 9
 Sprache
 1
@@ -154,15 +152,6 @@ Beschwerden
 1
 Beschwerden und Gesuche nach den Vorschriften des Bundesgesetzes sind
 der kantonalen Aufsichtsbehörde schriftlich einzureichen. *
-
-1)
-
-BSG 153.01
-
-281.1
-
-4
-
 2
 
 Erweist sich eine Beschwerde nicht als offensichtlich unzulässig oder unbegründet, holt sie die Stellungnahme des betroffenen Betreibungs- und Konkursamtes respektive der betroffenen Dienststelle ein. Der Entscheid erfolgt ohne
@@ -172,13 +161,21 @@ Parteiverhandlung. *
 Im Übrigen richtet sich das Beschwerdeverfahren nach den Artikeln 17 bis 21
 SchKG und den Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG1)). *
 
+1)
+
+BSG 155.21
+
+281.1
+
+4
+
 3 Gerichtliches Verfahren
 Art. 12
 Regionalgericht *
 1
 Das Regionalgericht entscheidet als Einzelgericht in allen Fällen, in denen
 das Bundesrecht den Gerichten eine Entscheidung oder Verfügung zuweist,
-sofern nicht das SchKG, die Schweizerische Zivilprozessordnung oder das Einführungsgesetz vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ) 2) etwas anderes bestimmen. *
+sofern nicht das SchKG, die Schweizerische Zivilprozessordnung oder das Einführungsgesetz vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ) 1) etwas anderes bestimmen. *
 Art. 13
 Nachlassverfahren
 1
@@ -191,9 +188,6 @@ a
 b
 c
 
-1)
-2)
-
 rechtskräftige Verfügungen und Entscheide von Behörden im Sinne von
 Artikel 2 des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege,
 rechtskräftige Bussenverfügungen bernischer Polizeibehörden,
@@ -201,13 +195,6 @@ die unter das Konkordat über die Gewährung gegenseitiger Rechtshilfe
 zur Vollstreckung öffentlich-rechtlicher Ansprüche fallenden Ansprüche
 anderer Kantone und ausserkantonaler Gemeinden sowie der von ihnen
 errichteten Körperschaften, Anstalten und Zweckverbände.
-
-BSG 155.21
-BSG 271.1
-
-5
-
-281.1
 
 4 Verschiedenes
 Art. 15
@@ -227,6 +214,14 @@ Art. 17 *
 
 …
 
+1)
+
+BSG 271.1
+
+5
+
+281.1
+
 Art. 18
 Meldung von Verlustscheinen
 1
@@ -245,7 +240,8 @@ Einsichtnahme
 1
 Kollokationspläne, Inventare, Lastenverzeichnisse und dergleichen werden
 sowohl auf dem Betreibungs- und Konkursamt als auch auf der Dienststelle
-derjenigen Verwaltungsregion aufgelegt, in der sich der Betreibungs- oder Konkursort befindet. *
+derjenigen Verwaltungsregion aufgelegt, in der sich der Betreibungs- oder
+Konkursort befindet. *
 
 5 Übergangs- und Schlussbestimmungen
 Art. 21
@@ -256,10 +252,6 @@ werden unabhängig vom Verfahrensstand durch die jeweils zuständigen regionalen
 2
 
 Über Ausnahmen entscheidet die Justiz-, Gemeinde- und Kirchendirektion.
-
-281.1
-
-6
 
 Art. 22
 Aufhebung eines Erlasses
@@ -272,6 +264,10 @@ Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 2
 
 Das Inkrafttreten kann zeitlich gestaffelt erfolgen.
+
+281.1
+
+6
 
 T1 Übergangsbestimmungen der Änderung vom 01.01.1997 *
 Art. T1-1 *
@@ -338,6 +334,7 @@ Beschluss
 11.06.2009
 09.06.2010
 27.10.2010
+05.09.2017
 
 Inkrafttreten
 01.01.1997
@@ -380,6 +377,7 @@ Inkrafttreten
 01.01.2010
 01.01.2011
 01.01.2011
+01.01.2019
 
 Element
 Erlass
@@ -422,6 +420,7 @@ Art. 17
 Art. 3 Abs. 2
 Art. 18 Abs. 1
 Art. 13 Abs. 1
+Art. 7
 
 Änderung
 Erstfassung
@@ -464,6 +463,7 @@ aufgehoben
 geändert
 geändert
 geändert
+aufgehoben
 
 BAG-Fundstelle
 95-67
@@ -506,6 +506,7 @@ BAG-Fundstelle
 09-148, 10-5
 10-115
 10-109
+18-015
 
 281.1
 
@@ -528,6 +529,7 @@ Art. 4
 Art. 5
 Art. 5 Abs. 1
 Art. 6 Abs. 1
+Art. 7
 Art. 7
 Art. 7
 Art. 8
@@ -572,6 +574,7 @@ Beschluss
 11.06.2009
 11.06.2009
 11.06.2009
+05.09.2017
 19.03.1996
 19.03.1996
 11.06.2009
@@ -614,6 +617,7 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2010
+01.01.2019
 01.01.1997
 01.01.1997
 01.01.2010
@@ -654,8 +658,9 @@ aufgehoben
 geändert
 geändert
 geändert
-geändert
 Titel geändert
+geändert
+aufgehoben
 Titel geändert
 geändert
 geändert
@@ -698,6 +703,7 @@ BAG-Fundstelle
 09-148 | 10-5
 09-148 | 10-5
 09-148 | 10-5
+18-015
 96-62
 96-62
 09-148 | 10-5
@@ -721,3 +727,7 @@ BAG-Fundstelle
 08-134 | 09-90
 96-62
 96-62
+
+9
+
+281.1
