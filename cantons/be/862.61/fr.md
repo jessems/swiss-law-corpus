@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "862.61"
 title: "Verordnung über die kantonalen pädagogischen und sozialpädagogischen Institutionen der Gesundheits- und Fürsorgedirektion"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/101866/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/101871/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19806"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Ordonnance
 sur les institutions pédagogiques et socio-pédagogiques cantonales de
 la Direction de la santé publique et de la prévoyance sociale *
 (Ordonnance sur les institutions pédagogiques, OIPS)
-du 08.02.2006 (état au 01.08.2013)
+du 08.02.2006 (état au 01.01.2019)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 19 de la loi du 19 mars 1992 sur l'école obligatoire 1) et l'article 60,
@@ -34,22 +34,18 @@ sont des unités administratives de la Direction de la santé publique et de la
 prévoyance sociale du canton de Berne: *
 a
 
-Centre pédagogique de logopédie et d’entraînement auditif de
-Münchenbuchsee (CPLEAM),
+Centre pédagogique de logopédie et d’entraînement auditif de Münchenbuchsee (CPLEAM),
 b
 Foyer scolaire du Château de Cerlier (FSCC),
 c
 Centre de pédagogie spécialisée Landorf Köniz – Schlössli Kehrsatz
 (CPSKK).
 2
-Ils sont rattachés administrativement à l'Office des personnes âgées et
-handicapées.
+Ils sont rattachés administrativement à l'Office des personnes âgées et handicapées.
 Art. 2
 Tâches
 1
-Le FSCC et le CPSKK ont pour but d'assurer l'encadrement
-sociopédagogique et le soutien pédagogique spécialisé d'enfants et
-d'adolescents inadaptés et socialement défavorisés. *
+Le FSCC et le CPSKK ont pour but d'assurer l'encadrement sociopédagogique et le soutien pédagogique spécialisé d'enfants et d'adolescents inadaptés et socialement défavorisés. *
 
 1)
 
@@ -65,10 +61,9 @@ RSB 860.1
 
 2
 
-Le CPLEAM assure l'encadrement sociopédagogique et le soutien
-pédagogique spécialisé d'enfants et d'adolescents présentant des troubles du
-langage ou de l'audition, ainsi que la conduite du service audiopédagogique du
-canton de Berne. *
+Le CPLEAM assure l'encadrement sociopédagogique et le soutien pédagogique spécialisé d'enfants et d'adolescents présentant des troubles du langage
+ou de l'audition, ainsi que la conduite du service audiopédagogique du canton
+de Berne. *
 3
 
 En leur qualité de centres de compétences, les institutions pédagogiques et
@@ -94,16 +89,14 @@ dans un programme.
 Art. 4
 Surveillance
 1
-Les institutions sont placées sous la haute surveillance de l'Office des
-personnes âgées et handicapées. *
+Les institutions sont placées sous la haute surveillance de l'Office des personnes âgées et handicapées. *
 2
 
 Le directeur ou la directrice de la santé publique et de la prévoyance sociale
 
 a*
 
-propose au Conseil-exécutif la nomination des directeurs ou des
-directrices;
+propose au Conseil-exécutif la nomination des directeurs ou des directrices;
 b
 nomme les membres des comités;
 c * approuve, sur proposition du comité, le règlement, l'organigramme, le plan
@@ -126,8 +119,7 @@ l'autorité de surveillance contre les organes des institutions. *
 Art. 5
 Principe
 1
-Un comité composé de cinq à neuf membres est constitué pour chaque
-institution. *
+Un comité composé de cinq à neuf membres est constitué pour chaque institution. *
 2
 
 Il constitue l'autorité supérieure des institutions et est habilité à soumettre des
@@ -138,13 +130,11 @@ Les membres du comité ont accès aux locaux de l'institution et aux dossiers
 nécessaires à l'accomplissement de leurs tâches.
 4
 
-L'organisation et la marche des affaires du comité sont définies dans un
-règlement.
+L'organisation et la marche des affaires du comité sont définies dans un rè glement.
 Art. 6
 Tâches
 1
-Le comité assure la conduite stratégique et la surveillance directe des
-institutions. *
+Le comité assure la conduite stratégique et la surveillance directe des institutions. *
 2
 
 Le comité
@@ -159,38 +149,32 @@ g*
 h*
 
 i*
+j
 
-élabore son règlement intérieur et le soumet pour approbation à la
-Direction de la santé publique et de la prévoyance sociale,
+élabore son règlement intérieur et le soumet pour approbation à la Direction de la santé publique et de la prévoyance sociale,
 approuve le règlement, l'organigramme, le plan directeur et le programme
-de l'institution, à l’intention du directeur ou de la directrice de la santé
-publique et de la prévoyance sociale,
+de l'institution, à l’intention du directeur ou de la directrice de la santé publique et de la prévoyance sociale,
 approuve le budget à l'intention de la Direction de la santé publique et de
 la prévoyance sociale,
 prend connaissance des comptes annuels,
 élabore la description du poste de directeur ou de directrice de l’institution
 et la soumet pour approbation au directeur ou à la directrice de la santé
 publique et de la prévoyance sociale,
-soumet au directeur ou à la directrice de la santé publique et de la
-prévoyance sociale deux propositions pour la nomination du directeur ou
-de la directrice de chaque institution ainsi que sa prise de position,
+soumet au directeur ou à la directrice de la santé publique et de la pré voyance sociale deux propositions pour la nomination du directeur ou de
+la directrice de chaque institution ainsi que sa prise de position,
 nomme le suppléant ou la suppléante du directeur ou de la directrice sur
 proposition de ce dernier ou de cette dernière,
-soutient et conseille la direction de l'établissement pour toute question
-relative à la conduite de l'institution, au mandat pédagogique ou à
-l'administration, et rend un avis à l'intention de la Direction de la santé
-publique et de la prévoyance sociale sur les affaires relevant des
-domaines précités,
+soutient et conseille la direction de l'établissement pour toute question relative à la conduite de l'institution, au mandat pédagogique ou à l'administration, et rend un avis à l'intention de la Direction de la santé publique et
+de la prévoyance sociale sur les affaires relevant des domaines précités,
 évalue périodiquement la direction de l'institution,
+assume le rôle de médiateur en cas de conflit,
 
 862.61
 
 4
 
-j
 k*
 
-assume le rôle de médiateur en cas de conflit,
 représente l’institution auprès de tiers, pour autant que cette tâche n’ait
 pas été déléguée au directeur ou à la directrice ou qu’elle ne relève pas
 des compétences de la Direction de la santé publique et de la prévoyance
@@ -199,15 +183,11 @@ l * élabore et signe, avec le directeur ou la directrice, les conventions de
 prestations que le directeur ou la directrice de la santé publique et de la
 prévoyance sociale conclut avec les institutions.
 3
-Le comité fait des propositions à la Direction de la santé publique et de la
-prévoyance sociale concernant la mise à disposition et l'assainissement des
-bâtiments et des équipements.
+Le comité fait des propositions à la Direction de la santé publique et de la prévoyance sociale concernant la mise à disposition et l'assainissement des bâtiments et des équipements.
 Art. 7
 Composition, élection
 1
-Peuvent être nommés au comité, selon un quota assurant un nombre
-équitable d'hommes et de femmes, des spécialistes, des représentants et des
-représentantes de la région dans laquelle se trouvent les foyers scolaires et
+Peuvent être nommés au comité, selon un quota assurant un nombre équitable d'hommes et de femmes, des spécialistes, des représentants et des représentantes de la région dans laquelle se trouvent les foyers scolaires et
 l'Ecole de logopédie ainsi que d'autres personnes compétentes.
 2
 
@@ -226,8 +206,7 @@ Art. 9 *
 Surveillance et enseignement
 1
 La surveillance est régie par les dispositions de l’ordonnance du 8 mai 2013
-sur les mesures de pédagogie spécialisée (ordonnance sur la pédagogie
-spécialisée, OPSpéc)2), par analogie.
+sur les mesures de pédagogie spécialisée (ordonnance sur la pédagogie spécialisée, OPSpéc)2), par analogie.
 2
 
 Pour toute question touchant à l’enseignement spécialisé, les dispositions de
@@ -264,17 +243,14 @@ La direction assure la conduite opérationnelle des institutions. *
 2
 
 Elle élabore, conjointement avec le comité, la convention de prestations
-conclue avec le directeur ou la directrice de la santé publique et de la
-prévoyance sociale, et la cosigne avec le président ou la présidente du
-comité. *
+conclue avec le directeur ou la directrice de la santé publique et de la prévoyance sociale, et la cosigne avec le président ou la présidente du comité. *
 3
 
 a
 b
 
 Elle élabore à l'intention du comité *
-le règlement, l'organigramme, le plan directeur et le programme de
-l'institution,
+le règlement, l'organigramme, le plan directeur et le programme de l'institution,
 la proposition de budget.
 
 3.2 Enfants et adolescents
@@ -286,9 +262,8 @@ enfants et adolescents qui leur sont confiés. *
 2
 
 Les droits et les devoirs des enfants et des adolescents, de leurs parents et
-des organismes ordonnant le placement sont régis par les conventions
-passées entre les institutions d'une part et les parents et les organismes
-ordonnant le placement d'autre part. *
+des organismes ordonnant le placement sont régis par les conventions passées entre les institutions d'une part et les parents et les organismes ordonnant
+le placement d'autre part. *
 
 3.3 Personnel
 Art. 13
@@ -310,8 +285,7 @@ Art. 14
 Recours, procédure
 1
 Les décisions prises par la direction des institutions peuvent donner lieu à un
-recours auprès de la Direction de la santé publique et de la prévoyance
-sociale. *
+recours auprès de la Direction de la santé publique et de la prévoyance sociale. *
 2
 
 La procédure est définie par les dispositions de la loi du 23 mai 1989 sur la
@@ -355,8 +329,7 @@ Décision
 29.10.2008
 01.06.2011
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.04.2006
 01.01.2009
 01.07.2011
@@ -390,6 +363,14 @@ vigueur
 01.06.2011
 01.06.2011
 08.05.2013
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
 
 01.07.2011
 01.07.2011
@@ -420,6 +401,14 @@ vigueur
 01.07.2011
 01.07.2011
 01.08.2013
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Elément
 
@@ -429,8 +418,7 @@ Référence ROB
 
 Texte législatif
 Art. 14 al. 1
-Titre de l'acte
-législatif
+Titre de l'acte législatif
 Art. 1 al. 1
 Art. 2 al. 1
 Art. 2 al. 2
@@ -460,6 +448,14 @@ Art. 12 al. 1
 Art. 12 al. 2
 Art. 14 al. 1
 Art. 9
+Art. 4 al. 2, a
+Art. 4 al. 2, c
+Art. 5 al. 2
+Art. 6 al. 2, e
+Art. 6 al. 2, f
+Art. 6 al. 2, g
+Art. 6 al. 2, h
+Art. 6 al. 2, i
 
 première version
 modifié
@@ -469,6 +465,14 @@ modifié
 08-122
 11-57
 
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -528,10 +532,68 @@ modifié
 11-57
 11-57
 13-42
+18-073
+18-073
+18-073
+18-073
+18-073
+18-073
+18-073
+18-073
 
 862.61
+Décision
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
+24.10.2018
 
 8
+Entrée en vigueur
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 6 al. 2, k
+Art. 6 al. 2, l
+Art. 10 al. 1
+Art. 10 al. 3
+Art. 11 al. 1
+Art. 11 al. 3
+Art. 14 al. 1
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+18-073
+18-073
+18-073
+18-073
+18-073
+18-073
+18-073
+
+9
+
+862.61
 
 Tableau des modifications par disposition
 Elément
@@ -545,14 +607,12 @@ Référence ROB
 08.02.2006
 01.06.2011
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.04.2006
 01.07.2011
 
 Texte législatif
-Titre de l'acte
-législatif
+Titre de l'acte législatif
 Art. 1 al. 1
 Art. 2 al. 1
 Art. 2 al. 2
@@ -560,29 +620,37 @@ Art. 2 al. 3
 Art. 3
 Art. 4 al. 1
 Art. 4 al. 2, a
+Art. 4 al. 2, a
+Art. 4 al. 2, c
 Art. 4 al. 2, c
 Art. 4 al. 2, e
 Art. 4 al. 3
 Art. 5 al. 1
 Art. 5 al. 2
+Art. 5 al. 2
 Art. 6 al. 1
 Art. 6 al. 2, e
+Art. 6 al. 2, e
+Art. 6 al. 2, f
 Art. 6 al. 2, f
 Art. 6 al. 2, g
+Art. 6 al. 2, g
+Art. 6 al. 2, h
 Art. 6 al. 2, h
 Art. 6 al. 2, i
+Art. 6 al. 2, i
 Art. 6 al. 2, k
+Art. 6 al. 2, k
+Art. 6 al. 2, l
 Art. 6 al. 2, l
 Art. 9
 Art. 10 al. 1
+Art. 10 al. 1
+Art. 10 al. 3
 Art. 10 al. 3
 Art. 11 al. 1
+Art. 11 al. 1
 Art. 11 al. 2
-Art. 11 al. 3
-Art. 12 al. 1
-Art. 12 al. 2
-Art. 14 al. 1
-Art. 14 al. 1
 
 première version
 modifié
@@ -597,84 +665,192 @@ modifié
 01.06.2011
 01.06.2011
 01.06.2011
+24.10.2018
+01.06.2011
+24.10.2018
 01.06.2011
 01.06.2011
 01.06.2011
 01.06.2011
+24.10.2018
 01.06.2011
 01.06.2011
+24.10.2018
 01.06.2011
+24.10.2018
 01.06.2011
+24.10.2018
 01.06.2011
+24.10.2018
 01.06.2011
+24.10.2018
 01.06.2011
+24.10.2018
 01.06.2011
-01.06.2011
+24.10.2018
 08.05.2013
 01.06.2011
+24.10.2018
 01.06.2011
+24.10.2018
 01.06.2011
+24.10.2018
 01.06.2011
+
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2019
+01.07.2011
+01.01.2019
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2019
+01.07.2011
+01.07.2011
+01.01.2019
+01.07.2011
+01.01.2019
+01.07.2011
+01.01.2019
+01.07.2011
+01.01.2019
+01.07.2011
+01.01.2019
+01.07.2011
+01.01.2019
+01.07.2011
+01.01.2019
+01.08.2013
+01.07.2011
+01.01.2019
+01.07.2011
+01.01.2019
+01.07.2011
+01.01.2019
+01.07.2011
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+11-57
+11-57
+11-57
+11-57
+11-57
+11-57
+11-57
+18-073
+11-57
+18-073
+11-57
+11-57
+11-57
+11-57
+18-073
+11-57
+11-57
+18-073
+11-57
+18-073
+11-57
+18-073
+11-57
+18-073
+11-57
+18-073
+11-57
+18-073
+11-57
+18-073
+13-42
+11-57
+18-073
+11-57
+18-073
+11-57
+18-073
+11-57
+
+862.61
+
+10
+
+Elément
+
+Décision
+
+Art. 11 al. 3
+Art. 11 al. 3
+Art. 12 al. 1
+Art. 12 al. 2
+Art. 14 al. 1
+Art. 14 al. 1
+Art. 14 al. 1
+
 01.06.2011
+24.10.2018
 01.06.2011
 01.06.2011
 29.10.2008
 01.06.2011
+24.10.2018
 
+Entrée en vigueur
 01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.08.2013
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
+01.01.2019
 01.07.2011
 01.07.2011
 01.01.2009
 01.07.2011
+01.01.2019
 
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
+Modification
+
+Référence ROB
+
 modifié
 modifié
 modifié
@@ -684,32 +860,9 @@ modifié
 modifié
 
 11-57
-11-57
-11-57
-11-57
-11-57
-11-57
-11-57
-11-57
-11-57
-11-57
-11-57
-11-57
-11-57
-11-57
-11-57
-11-57
-11-57
-11-57
-11-57
-11-57
-13-42
-11-57
-11-57
-11-57
-11-57
-11-57
+18-073
 11-57
 11-57
 08-122
 11-57
+18-073
