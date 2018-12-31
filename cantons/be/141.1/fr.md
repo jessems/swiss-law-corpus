@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.1"
 title: "Gesetz über die politischen Rechte"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/129269/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/129274/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22992"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur les droits politiques (LDP)
-du 05.06.2012 (état au 01.01.2018)
+du 05.06.2012 (état au 01.01.2019)
 
 Le Grand Conseil du canton de Berne,
 en application des articles 55 à 63, 73 et 85 de la Constitution cantonale 1) et vu
@@ -2436,7 +2436,7 @@ Ferenbalm,
 9
 Fraubrunnen,
 10 Frauenkappelen,
-11 Golaten,
+11 * …
 12 Gurbrü,
 13 Iffwil,
 14 Ittigen,
@@ -2558,6 +2558,7 @@ Décision
 22.11.2017
 22.11.2017
 22.11.2017
+28.11.2018
 
 Entrée en vigueur
 01.11.2013
@@ -2568,6 +2569,7 @@ Entrée en vigueur
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2019
 
 Elément
 
@@ -2583,8 +2585,10 @@ Art. A2-1 al. 1, 7
 Art. A2-1 al. 1, 25
 Art. A2-1 al. 1, 30
 Art. A2-1 al. 1, 41
+Art. A1-1 al. 1, 11
 
 première version
+abrogé
 abrogé
 abrogé
 abrogé
@@ -2601,6 +2605,7 @@ abrogé
 17-062
 17-062
 17-062
+18-100
 
 51
 
@@ -2612,6 +2617,7 @@ Elément
 Décision
 
 Texte législatif
+Art. A1-1 al. 1, 11
 Art. A1-1 al. 1, 25
 Art. A1-1 al. 1, 29
 Art. A2-1 al. 1, 7
@@ -2621,6 +2627,7 @@ Art. A2-1 al. 1, 41
 Art. A2-1 al. 1, 43
 
 05.06.2012
+28.11.2018
 05.06.2012
 05.06.2012
 22.11.2017
@@ -2631,6 +2638,7 @@ Art. A2-1 al. 1, 43
 
 Entrée en vigueur
 01.11.2013
+01.01.2019
 01.11.2013
 01.11.2013
 01.01.2018
@@ -2651,8 +2659,10 @@ abrogé
 abrogé
 abrogé
 abrogé
+abrogé
 
 13-68
+18-100
 13-68
 13-68
 17-062

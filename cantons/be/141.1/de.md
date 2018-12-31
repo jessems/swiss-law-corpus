@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.1"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/129269/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/129274/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22992"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die politischen Rechte (PRG)
-vom 05.06.2012 (Stand 01.01.2018)
+vom 05.06.2012 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 55 bis 63 sowie Artikel 73 und 85 der Kantonsverfassung1) und gestützt auf Artikel 6, Artikel 7 Absatz 1, 2 und 4, Artikel 8 Absatz 1,
@@ -2397,7 +2397,7 @@ Ferenbalm,
 9
 Fraubrunnen,
 10 Frauenkappelen,
-11 Golaten,
+11 * …
 12 Gurbrü,
 13 Iffwil,
 14 Ittigen,
@@ -2549,6 +2549,10 @@ Inkrafttreten
 
 01.01.2018
 
+28.11.2018
+
+01.01.2019
+
 Element
 Erlass
 Art. A1-1 Abs. 1,
@@ -2564,6 +2568,8 @@ Art. A2-1 Abs. 1,
 30
 Art. A2-1 Abs. 1,
 41
+Art. A1-1 Abs. 1,
+11
 
 Änderung
 Erstfassung
@@ -2595,6 +2601,10 @@ aufgehoben
 
 17-062
 
+aufgehoben
+
+18-100
+
 51
 
 141.1
@@ -2602,6 +2612,8 @@ aufgehoben
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. A1-1 Abs. 1,
+11
 Art. A1-1 Abs. 1,
 25
 Art. A1-1 Abs. 1,
@@ -2618,11 +2630,11 @@ Art. A2-1 Abs. 1,
 
 Beschluss
 05.06.2012
-05.06.2012
+28.11.2018
 
 Inkrafttreten
 01.11.2013
-01.11.2013
+01.01.2019
 
 Änderung
 Erstfassung
@@ -2630,6 +2642,14 @@ aufgehoben
 
 BAG-Fundstelle
 13-68
+18-100
+
+05.06.2012
+
+01.11.2013
+
+aufgehoben
+
 13-68
 
 05.06.2012
