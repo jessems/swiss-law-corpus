@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.17"
 title: "Verordnung über die Klassifizierung, die Veröffentlichung und die Archivierung von Dokumenten zu Regierungsratsgeschäften"
 lang: "fr"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/132581/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/132583/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23615"
 format: "pdf"
 ---
@@ -17,15 +17,15 @@ Ordonnance
 sur la classification, la publication et l'archivage des documents relatifs
 aux affaires du Conseil-exécutif (Ordonnance sur la classification,
 OCACE)
-du 13.03.2013 (état au 01.10.2013)
+du 13.03.2013 (état au 01.01.2019)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 36, alinéa 1 de la loi du 2 novembre 1993 sur l’information du public
-(loi sur l’information; LIn)1), l’article 50, lettre a de la loi du 20 juin 1995 sur
-l’organisation du Conseil-exécutif et de l’administration (loi d’organisation,
-LOCA)2) et l’article 38 de la loi du 19 février 1986 sur la protection des données
-(LCPD)3),
-sur proposition de la Chancellerie d’Etat,
+(loi sur l’information; LIn)1), l’article 50, alinéa 1, lettre a de la loi du 20 juin 1995
+sur l’organisation du Conseil-exécutif et de l’administration (loi d’organisation,
+LOCA)2), l’article 38 de la loi du 19 février 1986 sur la protection des données
+(LCPD)3) et l'article 27, alinéa 1, lettre a de la loi du 31 mars 2009 sur l'archivage (LArch)4),
+sur proposition de la Chancellerie d’Etat, *
 arrête:
 
 1 Objet et but
@@ -36,15 +36,11 @@ l’archivage des documents relatifs aux affaires du Conseil-exécutif, et règl
 l’accès du public à ceux-ci.
 2
 
-Dans les limites de la législation sur la protection de l’information et sur la
-protection des données, elle garantit l’accès du public aux documents relatifs
-aux affaires du Conseil-exécutif et assure la protection des informations non
-destinées au public, notamment des données personnelles, et la protection du
-principe de collégialité.
+Dans les limites de la législation sur la protection de l’information et sur la protection des données, elle garantit l’accès du public aux documents relatifs aux
+affaires du Conseil-exécutif et assure la protection des informations non destinées au public, notamment des données personnelles, et la protection du principe de collégialité.
 3
 
-Constituent une affaire du Conseil-exécutif tous les arrêtés du Conseilexécutif, les documents qui servent à justifier les propositions et les autres
-documents éventuels qui concernent l’affaire.
+Constituent une affaire du Conseil-exécutif tous les arrêtés du Conseil-exécutif, les documents qui servent à justifier les propositions et les autres documents éventuels qui concernent l’affaire.
 
 1)
 
@@ -52,6 +48,8 @@ RSB 107.1
 RSB 152.01
 3)
 RSB 152.04
+4)
+RSB 108.1
 * Tableaux des modifications à la fin du document
 13-19
 2)
@@ -75,8 +73,7 @@ c
 «confidentiel»,
 «interne».
 2
-Des catégories de classification différentes peuvent être appliquées à
-l’intérieur d’une même affaire si le besoin de protection diffère d’un document à
+Des catégories de classification différentes peuvent être appliquées à l’intérieur d’une même affaire si le besoin de protection diffère d’un document à
 l’autre.
 Art. 3
 Documents secrets
@@ -92,8 +89,7 @@ b
 sa révélation à des personnes non autorisées pourrait compromettre
 considérablement la sécurité publique ou la sécurité de particuliers;
 c
-les documents contiennent des informations boursières sur des
-entreprises dont le canton détient des participations, ou
+les documents contiennent des informations boursières sur des entreprises dont le canton détient des participations, ou
 d
 sa révélation à des personnes non autorisées pourrait d’autres manières
 encore causer des dommages considérables.
@@ -111,7 +107,7 @@ cantonales et communales ont classés dans une catégorie comparable.
 Art. 4
 Documents confidentiels
 1
-Sont classés confidentiels les documents relatifs aux affaires du Conseilexécutif
+Sont classés confidentiels les documents relatifs aux affaires du Conseil-exécutif
 a
 
 dont la révélation à des personnes non autorisées pourrait sensiblement
@@ -124,11 +120,9 @@ conforme aux objectifs de mesures concrètes décidées par une autorité;
 
 b
 
-dont la révélation à des personnes non autorisées compromettrait la
-sécurité publique ou la sécurité de particuliers;
+dont la révélation à des personnes non autorisées compromettrait la sécurité publique ou la sécurité de particuliers;
 c
-qui contiennent des données personnelles particulièrement dignes de
-protection au sens de l’article 3 LCPD;
+qui contiennent des données personnelles particulièrement dignes de protection au sens de l’article 3 LCPD;
 d
 qui contiennent des données dignes de protection sur la situation familiale
 ou financière de particuliers;
@@ -153,16 +147,13 @@ Documents internes
 1
 Sont classés internes les documents relatifs aux affaires du Conseil-exécutif
 qui ne relèvent ni de la catégorie «secret», ni de la catégorie «confidentiel»,
-mais dont le contenu n’est pas publiable en raison d’intérêts dignes de
-protection.
+mais dont le contenu n’est pas publiable en raison d’intérêts dignes de protection.
 2
 
 Les documents qui servent à motiver la proposition faite au Conseil-exécutif
 et à forger l’avis de ses membres sont en principe classés au minimum dans la
 catégorie «interne» et ne sont pas publiés. En font en particulier partie la fiche
-signalétique signée par le membre du Conseil-exécutif compétent, les
-éventuelles lettres d’accompagnement et l’ensemble des documents du
-corapport.
+signalétique signée par le membre du Conseil-exécutif compétent, les éventuelles lettres d’accompagnement et l’ensemble des documents du corapport.
 3
 
 La classification de documents dans la catégorie «interne» tient compte des
@@ -172,17 +163,17 @@ Documents non classifiés
 1
 Les documents relatifs aux affaires du Conseil-exécutif non classifiés ou dont
 la classification, limitée dans le temps, est échue sont publics.
-
-152.17
-
-4
-
 Art. 7
 Compétences
 1
 Les Directions et la Chancellerie d’Etat sont responsables de la classification
 et du marquage des documents relatifs aux affaires du Conseil-exécutif dans
-leurs domaines de compétences respectifs. Elles proposent au Conseilexécutif un marquage approprié des documents.
+leurs domaines de compétences respectifs. Elles proposent au Conseil-exécutif un marquage approprié des documents.
+
+152.17
+
+4
+
 2
 
 Elles définissent leurs compétences de classification dans leur règlement et
@@ -195,53 +186,76 @@ incombe à la Direction en charge.
 Art. 8
 Prescriptions de traitement
 1
-Les Directions et la Chancellerie d’Etat indiquent la catégorie de classification
-sur les documents relatifs aux affaires du Conseil-exécutif. Les documents non
-classifiés ne portent aucune marque distinctive.
+La Direction compétente ou la Chancellerie d’Etat classifie les affaires du
+Conseil-exécutif et leurs documents avant leur inscription à l'ordre du jour. Les
+documents non classifiés ne portent aucune marque distinctive. *
 2
 
-Les documents secrets sont remis aux membres du Conseil-exécutif et au
-chancelier ou à la chancelière sous forme d’exemplaires numérotés, dans une
-enveloppe scellée, libellée à leur nom.
+Les documents et affaires du Conseil-exécutif classés secrets sont remis
+sous forme d’exemplaires numérotés, dans une enveloppe scellée et adressée
+aux personnes suivantes: *
+a * les membres du Conseil-exécutif,
+b * le chancelier ou la chancelière.
 3
+Les documents et affaires du Conseil-exécutif classés confidentiels sont remis
+au format électronique à l’aide d’un système respectant les mesures de sécurité informatique appropriées aux personnes suivantes: *
+a*
+b*
+c*
+d*
+e*
+f*
 
-Les documents confidentiels sont remis aux membres du Conseil-exécutif, au
-secrétaire général ou à la secrétaire générale, au chancelier ou à la
-chancelière, au vice-chancelier ou à la vice-chancelière et au chef ou à la
-cheffe de l’Office de la communication soit au format électronique à l’aide d’un
-système respectant les mesures de sécurité informatique appropriées, soit sur
-papier, dans une enveloppe scellée, libellée à leur nom.
-4
+les membres du Conseil-exécutif,
+les secrétaires généraux ou secrétaires générales,
+le chancelier ou la chancelière,
+les vice-chanceliers ou vice-chancelières,
+le chef ou la cheffe de l’Office de la communication, et
+tous les collaborateurs ou collaboratrices auxquels les Directions ou la
+Chancellerie d'Etat ont accordé un droit d'accès pour la préparation et le
+suivi des affaires du Conseil-exécutif.
+3a
+Les documents et affaires du Conseil-exécutif peuvent être classés confidentiels / distribution limitée. Ils sont remis uniquement aux personnes suivantes: *
+a
+b
+c
+d
+e
+f
 
-L’établissement de documents relatifs aux affaires du Conseil-exécutif secrets
-ou confidentiels, leur communication et le fait de les rendre accessibles doivent
-être limités à un strict minimum. Les personnes habilitées à recevoir ces
-documents les transmettent avec retenue et sous leur propre responsabilité.
-5
-
-Les documents internes relatifs aux affaires du Conseil-exécutif peuvent,
-d’après la législation sur la protection des données, être modifiés, transmis et
-conservés dans la mesure où la préparation et le suivi des affaires du Conseilexécutif l’exigent. Les autorités compétentes au sens de l’article 7 fixent la
-répartition et les droits d’accès dans leurs domaines de responsabilités.
-6
-
-La Chancellerie d’Etat peut fixer des prescriptions
-supplémentaires dans des instructions internes.
-
-de
-
-traitement
+les membres du Conseil-exécutif,
+les secrétaires généraux ou secrétaires générales,
+le chancelier ou la chancelière,
+le chef ou la cheffe de l'Office de la communication,
+le responsable ou la responsable des affaires du Conseil-exécutif et du
+Grand Conseil,
+le chef ou la cheffe du Service central de traduction.
 
 5
 
 152.17
 
+4
+
+L'établissement de documents et d'affaires du Conseil-exécutif classés secrets ou confidentiels, leur communication et leur mise à disposition doivent
+être limités au strict minimum. Les personnes habilitées à les recevoir les
+transmettent avec retenue et sous leur propre responsabilité. *
+5
+
+Les documents et affaires du Conseil-exécutif classés internes peuvent, dans
+les limites de la législation sur la protection des données, être traités, transmis
+et conservés dans la mesure où la préparation et le suivi des affaires du
+Conseil-exécutif l'exigent. Les autorités compétentes au sens de l’article 7
+fixent la répartition et les droits d’accès dans leurs domaines de responsabilités. *
+6
+
+La Chancellerie d’Etat peut fixer des prescriptions de traitement supplémentaires dans des instructions internes.
+
 3 Publication et consultation
 Art. 9
 Principe
 1
-Les documents relatifs aux affaires du Conseil-exécutif non classifiés sont
-accessibles sur Internet après la décision.
+Les documents relatifs aux affaires du Conseil-exécutif non classifiés sont accessibles sur Internet après la décision.
 2
 
 Le Conseil-exécutif peut, sur proposition de la Direction compétente ou de la
@@ -260,21 +274,21 @@ Art. 10
 Délai de communicabilité
 1
 Lorsque le contenu de documents non classifiés est digne de protection pour
-une durée définie après la décision, un délai de communicabilité doit être
-prévu.
+une durée définie après la décision, un délai de communicabilité doit être prévu.
 Art. 11
 Protection des données
 1
 Avant la classification de documents relatifs aux affaires du Conseil-exécutif
-contenant des données personnelles, les services compétents au sens de
-l’article 7 vérifient si la publication sur Internet pourrait engendrer un risque
-particulier pour les personnes concernées. Il sera renoncé à la publication si
-une personne concernée rend préalablement vraisemblable un intérêt privé ou
-public prépondérant qui s’y oppose.
+contenant des données personnelles, les services compétents au sens de l’article 7 vérifient si la publication sur Internet pourrait engendrer un risque particulier pour les personnes concernées. Il sera renoncé à la publication si une
+personne concernée rend préalablement vraisemblable un intérêt privé ou public prépondérant qui s’y oppose.
+
+152.17
+
+6
+
 2
 
-Les personnes concernées peuvent faire valoir leurs droits au sens des
-articles 13 et 20 ss LCPD, notamment le droit de blocage, le droit d’accès et le
+Les personnes concernées peuvent faire valoir leurs droits au sens des articles 13 et 20 ss LCPD, notamment le droit de blocage, le droit d’accès et le
 droit d’exiger la rectification de données inexactes.
 Art. 12
 Compétences
@@ -286,17 +300,11 @@ Les Directions sont responsables de la préparation, pour leur publication sur
 Internet, des documents relatifs aux affaires du Conseil-exécutif qui relèvent de
 leurs domaines de compétences. Elles mettent les documents à disposition de
 la Chancellerie d’Etat au format électronique.
-
-152.17
-
-6
-
 Art. 13
 Consultation
 1
-La consultation des documents relatifs aux affaires du Conseil-exécutif
-classifiés est régie par les dispositions sur la consultation des dossiers (Art. 27
-ss LIn).
+La consultation des documents relatifs aux affaires du Conseil-exécutif classifiés est régie par les dispositions sur la consultation des dossiers (Art. 27 ss
+LIn).
 2
 
 Le droit de consulter les documents relatifs aux affaires du Conseil-exécutif
@@ -326,6 +334,15 @@ Conseil-exécutif sur support papier, à l’exception des arrêtés classés se
 
 La conservation permanente des arrêtés du Conseil-exécutif est régie par la
 législation sur l’archivage.
+1)
+2)
+
+RSB 107.111
+RSB 152.040.1
+
+7
+
+152.17
 
 5 Dispositions finales
 Art. 16
@@ -335,36 +352,27 @@ Les textes législatifs suivants sont modifiés:
 1.
 2.
 
-1)
-2)
-3)
-4)
-
-Ordonnance du 26 juin 1996 sur les procédures de consultation et de
-corapport (OPC)3)):
+Ordonnance du 26 juin 1996 sur les procédures de consultation et de corapport (OPC)2)):
 Ordonnance du 18 octobre 1995 sur l’organisation du Conseil-exécutif
-(Ordonnance d’organisation CE; OO CE)4):
-RSB 107.111
-RSB 152.040.1
-RSB 152.025
-RSB 152.11
-
-7
-
-152.17
+(Ordonnance d’organisation CE; OO CE)3):
 
 Art. 17
 Abrogation d’un acte législatif
 1
-L’ordonnance du 16 décembre 2009 sur la classification, la publication et
-l’archivage des arrêtés du Conseil-exécutif et des rapports y relatifs
-(ordonnance sur la classification, OCACE) (RSB 152.17) est abrogée.
+L’ordonnance du 16 décembre 2009 sur la classification, la publication et l’archivage des arrêtés du Conseil-exécutif et des rapports y relatifs (ordonnance
+sur la classification, OCACE) (RSB 152.17) est abrogée.
 Art. 18
 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er octobre 2013.
 
 Berne, le 13 mars 2013
+
+2)
+3)
+
+RSB 152.025
+RSB 152.11
 
 Au nom du Conseil-exécutif,
 le président: Rickenbacher
@@ -377,10 +385,39 @@ le chancelier: Nuspliger
 Tableau des modifications par date de décision
 Décision
 13.03.2013
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.10.2013
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Elément
 
@@ -389,10 +426,55 @@ Modification
 Référence ROB
 
 Texte législatif
+Préambule
+Art. 8 al. 1
+Art. 8 al. 2
+Art. 8 al. 2, a
+Art. 8 al. 2, b
+Art. 8 al. 3
+Art. 8 al. 3, a
+Art. 8 al. 3, b
+Art. 8 al. 3, c
+Art. 8 al. 3, d
+Art. 8 al. 3, e
+Art. 8 al. 3, f
+Art. 8 al. 3a
+Art. 8 al. 4
+Art. 8 al. 5
 
 première version
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
 
 13-19
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
 
 9
 
@@ -404,17 +486,91 @@ Elément
 Décision
 
 Texte législatif
+Préambule
+Art. 8 al. 1
+Art. 8 al. 2
+Art. 8 al. 2, a
+Art. 8 al. 2, b
+Art. 8 al. 3
+Art. 8 al. 3, a
+Art. 8 al. 3, b
+Art. 8 al. 3, c
+Art. 8 al. 3, d
+Art. 8 al. 3, e
+Art. 8 al. 3, f
+Art. 8 al. 3a
+Art. 8 al. 4
+Art. 8 al. 5
 
 13.03.2013
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.10.2013
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
 
 13-19
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
