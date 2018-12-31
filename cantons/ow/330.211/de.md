@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "330.211"
 title: "Ausführungsbestimmungen zur Gefängnisordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/330.211/versions/1183/show_as_json"
+version: "2019-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/330.211/versions/1615/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12597"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>zur Gefängnisordnung
 
-vom 06.12.2010 (Stand 01.01.2013)
+vom 06.12.2010 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -31,11 +31,11 @@ beschliesst:
 
 <sup>1</sup> Die Ausführungsbestimmungen gelten für das Gefängnis Sarnen und sinngemäss für die Polizeizellen in Engelberg.
 
-<sup>2</sup> Das Sicherheits- und Justizdepartement kann für die Polizeizellen in Engelberg abweichende Weisungen erlassen.
+<sup>2</sup> Das Sicherheits- und Sozialdepartement[^4] kann für die Polizeizellen in Engelberg abweichende Weisungen erlassen.
 
 ###### Art. 3 Gefängnisverwaltung
 
-<sup>1</sup> Die Gefängnisverwaltung untersteht dem Amt Kantonspolizei[^4]. Zuständig für die Gefängnisverwaltung ist die Dienststelle[^5] Straf- und Massnahmenvollzug; sie führt das Gefängnis.
+<sup>1</sup> Die Gefängnisverwaltung untersteht dem Amt Kantonspolizei[^5]. Zuständig für die Gefängnisverwaltung ist die Dienststelle[^6] Straf- und Massnahmenvollzug; sie führt das Gefängnis.
 
 <sup>2</sup> Bei Abwesenheit der Dienststellenleitung erfolgt die Vertretung durch das Betreuungspersonal. \*
 
@@ -221,7 +221,7 @@ beschliesst:
 
 ###### Art. 24 Strafvollzug
 
-<sup>1</sup> Im Normalvollzug und tageweisen Vollzug beträgt das Kostgeld bei (Beträge in Fr. pro Tag):
+<sup>1</sup> Im Normalvollzug beträgt das Kostgeld bei (Beträge in Fr. pro Tag): \*
 
 - a. Einweisung durch kantonale Amtsstelle
 - b. \* Einweisung durch ausserkantonale Amtsstelle
@@ -231,7 +231,11 @@ beschliesst:
 - a. Einweisung durch kantonale Amtsstelle
 - b. Einweisung durch ausserkantonale Amtsstelle
 
-<sup>3</sup> An die Kosten der Halbgefangenschaft, auch bei Einweisung in eine ausserkantonale Institution, hat die betroffene Person der einweisenden Amtsstelle einen Beitrag von Fr. 35.– pro Tag zu bezahlen. In Härtefällen kann die betroffene Person ganz oder teilweise von der Beitragspflicht entbunden werden.
+<sup>3</sup> An die Kosten der Halbgefangenschaft, auch bei Einweisung in eine ausserkantonale Institution, hat die betroffene Person der einweisenden Amtsstelle einen Beitrag von Fr. 40.– pro Tag zu bezahlen. \*
+
+<sup>4</sup> An die Kosten des Vollzugs durch Elektronische Überwachung (Electronic Monitoring, EM), auch bei ausserkantonaler Durchführung des Vollzugs, hat die betroffene Person der anordnenden Amtsstelle einen Beitrag von Fr. 40.– pro Tag zu bezahlen. \*
+
+<sup>5</sup> In Härtefällen kann die betroffene Person ganz oder teilweise von der Beitragspflicht gemäss Absatz 3 und 4 entbunden werden. \*
 
 ###### Art. 25 \* Ausländerrechtliche Zwangsmassnahmen
 
@@ -287,7 +291,7 @@ beschliesst:
 
 ###### Art. 32 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Ausführungsbestimmungen über die Aufenthalts- und Verpflegungskosten der Gefängnisinsassen vom 26. November 1991[^6] werden aufgehoben.
+<sup>1</sup> Die Ausführungsbestimmungen über die Aufenthalts- und Verpflegungskosten der Gefängnisinsassen vom 26. November 1991[^7] werden aufgehoben.
 
 ###### Art. 33 Inkrafttreten
 
@@ -301,7 +305,8 @@ geändert durch
 
 - Nachtrag zu den Ausführungsbestimmungen über die Aufgaben und Gliederung der Departemente vom 31. Januar 2012, in Kraft seit 1. April 2012 (OGS 2012, 8),
 - die AB zur V betreffend die Einführung des Kindes- und Erwachsenenschutzrechts vom 26. Juni 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 48),
-- Nachtrag vom 4. Dezember 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 77)
+- Nachtrag vom 4. Dezember 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 77),
+- Nachtrag vom 13. November 2018, in Kraft seit 1. Januar 2019 (OGS 2018, 40)
 
 OGS 2010, 90
 
@@ -316,6 +321,10 @@ OGS 2010, 90
 | 04.12.2012 | 01.01.2013 | Art. 23 Abs. 1, b. | geändert | OGS 2012, 77 |
 | 04.12.2012 | 01.01.2013 | Art. 24 Abs. 1, b. | geändert | OGS 2012, 77 |
 | 04.12.2012 | 01.01.2013 | Art. 25 | totalrevidiert | OGS 2012, 77 |
+| 13.11.2018 | 01.01.2019 | Art. 24 Abs. 1 | geändert | OGS 2018, 40 |
+| 13.11.2018 | 01.01.2019 | Art. 24 Abs. 3 | geändert | OGS 2018, 40 |
+| 13.11.2018 | 01.01.2019 | Art. 24 Abs. 4 | eingefügt | OGS 2018, 40 |
+| 13.11.2018 | 01.01.2019 | Art. 24 Abs. 5 | eingefügt | OGS 2018, 40 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -326,12 +335,17 @@ OGS 2010, 90
 | Art. 14 Abs. 3 | 04.12.2012 | 01.01.2013 | geändert | OGS 2012, 77 |
 | Art. 16 Abs. 1 | 26.06.2012 | 01.01.2013 | geändert | OGS 2012, 48 |
 | Art. 23 Abs. 1, b. | 04.12.2012 | 01.01.2013 | geändert | OGS 2012, 77 |
+| Art. 24 Abs. 1 | 13.11.2018 | 01.01.2019 | geändert | OGS 2018, 40 |
 | Art. 24 Abs. 1, b. | 04.12.2012 | 01.01.2013 | geändert | OGS 2012, 77 |
+| Art. 24 Abs. 3 | 13.11.2018 | 01.01.2019 | geändert | OGS 2018, 40 |
+| Art. 24 Abs. 4 | 13.11.2018 | 01.01.2019 | eingefügt | OGS 2018, 40 |
+| Art. 24 Abs. 5 | 13.11.2018 | 01.01.2019 | eingefügt | OGS 2018, 40 |
 | Art. 25 | 04.12.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 77 |
 
 [^1]: GDB 101.0
 [^2]: GDB 330.21
 [^3]: GDB 330.11
-[^4]: Die Amtsstellenbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) am 1. November 2016 angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen
+[^4]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf den 1. Juli 2022 (OGS 2022, 20) angepasst
 [^5]: Die Amtsstellenbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) am 1. November 2016 angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen
-[^6]: OGS 1981, 89, OGS 1997, 61, OGS 2005, 7
+[^6]: Die Amtsstellenbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) am 1. November 2016 angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen
+[^7]: OGS 1981, 89, OGS 1997, 61, OGS 2005, 7
