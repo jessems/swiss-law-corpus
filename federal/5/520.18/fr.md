@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/690"
 title: "Ordonnance du 17 octobre 2007 sur la Centrale nationale d'alarme (OCENAL)"
 short: "OCENAL"
 lang: "fr"
-version: "2018-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/690/20180401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-690-20180401-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/690/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-690-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la Centrale nationale d’alarme
 520.18
 
 (OCENAL)
-du 17 octobre 2007 (Etat le 1er avril 2018)
+du 17 octobre 2007 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 75, al. 1, de la loi fédérale du 4 octobre 2002 sur la protection de la
@@ -85,7 +85,6 @@ Protection de la population et protection civile
 
 tion, les exploitants d’infrastructures critiques, les autorités et les services spécialisés
 des cantons et de l’étranger, ainsi que les points de contact internationaux.6
-
 4 Elle a notamment les tâches suivantes:
 
 a.
@@ -118,7 +117,6 @@ la population (OEMFP)10.11
 2 Les compétences lors des différents événements extraordinaires sont réglées par les
 
 actes suivants:12
-
 a.13 en cas de danger dû à l’augmentation de la radioactivité, par l’OEMFP;
 
 6
@@ -163,8 +161,8 @@ c.
 en cas de danger d’inondation dû à une rupture de barrage ou au débordement des eaux d’un barrage, par l’ordonnance du 7 décembre 1998 sur la sécurité des ouvrages d’accumulation15.
 
 3 La CENAL informe, en cas d’événements extraordinaires, l’état-major de conduite
-de l’armée, et, en cas de mobilisation partielle ou générale de l’armée, le commandement de l’armée.
 
+de l’armée, et, en cas de mobilisation partielle ou générale de l’armée, le commandement de l’armée.
 Art. 3
 
 Organisation
@@ -231,9 +229,11 @@ Moyens
 
 l’installation C-CENAL et les instruments de mesure et de communication de la
 Confédération. Une organisation de prélèvement et de mesure est mise à la disposition de la CENAL pour faire le point sur la situation radiologique.18
+2 La
 
-2 La CENAL pourvoit à l’entretien des parties concernées de l’installation
+CENAL pourvoit à l’entretien des parties concernées de l’installation
 C-CENAL et des autres instruments qui sont à sa disposition.
+
 3 Le Département fédéral de la défense, de la protection de la population et des
 
 sports (DDPS) peut recourir aux services spécialisés cantonaux et à des tiers pour
@@ -248,7 +248,6 @@ Organisation de prélèvement et de mesure
 la surveillance permanente de la radioactivité de l’air et des réseaux de stations de
 mesure pour la surveillance permanente de la contamination du territoire, notamment le NADAM et le Réseau automatique de surveillance du débit de dose au
 voisinage des centrales nucléaires (MADUK).
-
 2 La CENAL peut compléter cette organisation par:
 
 a.
@@ -279,7 +278,6 @@ cantons, à ce que des organisations de prélèvement cantonales, des laboratoir
 mesure cantonaux et privés et leurs organisations de mesure soient prêts à intervenir.
 Les laboratoires de la Confédération et des EPF sont à disposition, conformément à
 une réglementation spéciale.
-
 4 En cas d’événement, la CENAL engage l’organisation de prélèvement et de me-
 
 sure.
@@ -386,10 +384,8 @@ avec la Chancellerie fédérale;
 
 b.25 les services spécialisés de la Confédération et des cantons et les exploitants
 d’infrastructures critiques, pour des questions techniques;
-c.
-
-les organes militaires compétents, pour déterminer la situation ABC;
-
+c.26 les organes militaires compétents, pour déterminer la situation ABC et la
+mise à disposition de capacités de transport;
 d.
 
 des services spécialisés étrangers, notamment des pays voisins et des organisations internationales, pour la réception, la diffusion et la transmission de
@@ -414,7 +410,7 @@ Art. 8
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 3 décembre 1990 sur la Centrale nationale d’alarme26 est abrogée.
+L’ordonnance du 3 décembre 1990 sur la Centrale nationale d’alarme27 est abrogée.
 Art. 9
 
 Entrée en vigueur
@@ -423,9 +419,12 @@ La présente ordonnance entre en vigueur le 1er novembre 2007.
 
 25
 26
+27
 
 6
 
 Nouvelle teneur selon le ch. II 2 de l’annexe 3 à l’O du 2 mars 2018 sur l’État-major
 fédéral Protection de la population, en vigueur depuis le 1er avr. 2018 (RO 2018 1093).
+Nouvelle teneur selon le ch. II 2 de l’annexe 5 à l’O du 14 nov. 2018 sur la protection
+d’urgence, en vigueur depuis le 1er janv. 2019 (RO 2018 4953).
 [RO 1991 735, 1996 3027 art. 18 ch. 1, 1999 4 art. 28 al. 2]

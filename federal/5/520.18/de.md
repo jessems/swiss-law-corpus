@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/690"
 title: "Verordnung vom 17. Oktober 2007 über die Nationale Alarmzentrale (VNAZ)"
 short: "VNAZ"
 lang: "de"
-version: "2018-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/690/20180401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-690-20180401-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/690/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-690-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 520.18
 
 (VNAZ)
-vom 17. Oktober 2007 (Stand am 1. April 2018)
+vom 17. Oktober 2007 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 75 Absatz 1 des Bevölkerungs- und Zivilschutzgesetzes
@@ -59,7 +59,6 @@ ten Ereignissen.
 
 Bundesstellen, der Betreiberinnen kritischer Infrastrukturen, der Behörden und
 Fachstellen der Kantone und des Auslands sowie der internationalen Kontaktstellen.6
-4 Sie hat insbesondere folgende Aufgaben:
 
 AS 2007 4953
 1
@@ -84,6 +83,8 @@ Bevölkerungsschutz, in Kraft seit 1. April 2018 (AS 2018 1093).
 
 Bevölkerungs- und Zivilschutz
 
+4 Sie hat insbesondere folgende Aufgaben:
+
 a.
 
 Sie überprüft regelmässig die Sicherheit der entsprechenden Informationsund Datenkanäle sowie der Meldewege.
@@ -92,8 +93,11 @@ b.
 
 …7
 
-c.8 Sie sammelt die Ereignisdaten, wertet sie aus und stellt sie den Fachstellen
+c.8
+
+Sie sammelt die Ereignisdaten, wertet sie aus und stellt sie den Fachstellen
 des Bundes, der Kantone und des Auslands sowie den Betreiberinnen kritischer Infrastrukturen zur Verfügung.
+
 d.9 Sie stellt eine elektronische Lagedarstellung zur Verfügung.
 5 Der Bundesrat kann der NAZ auch Aufgaben bei Gefährdung durch andere ausser-
 
@@ -111,20 +115,7 @@ Bevölkerungsschutz (VBSTB).11
 2 Die Zuständigkeiten betreffend die einzelnen ausserordentlichen Ereignisse sind in
 
 den folgenden Erlassen geregelt:
-
 a.12 bei Gefährdung durch erhöhte Radioaktivität in der VBSTB;
-b.
-
-bei Gefährdung durch Störfälle mit chemischen Stoffen oder Organismen in
-der Verordnung vom 27. Februar 199113 über den Schutz vor Störfällen;
-
-c.
-
-bei Gefährdung durch Überflutung infolge von Talsperrenbruch oder Überschwappen von Talsperren in der Stauanlagenverordnung vom 7. Dezember
-199814.
-
-3 Die NAZ informiert bei ausserordentlichen Ereignissen den Führungsstab der
-Armee, nach einer Teil- oder allgemeinen Mobilmachung der Armee das Armeekommando.
 
 7
 8
@@ -136,6 +127,16 @@ Armee, nach einer Teil- oder allgemeinen Mobilmachung der Armee das Armeekommand
 14
 
 2
+
+b.
+
+bei Gefährdung durch Störfälle mit chemischen Stoffen oder Organismen in
+der Verordnung vom 27. Februar 199113 über den Schutz vor Störfällen;
+
+c.
+
+bei Gefährdung durch Überflutung infolge von Talsperrenbruch oder Überschwappen von Talsperren in der Stauanlagenverordnung vom 7. Dezember
+199814.
 
 Aufgehoben durch Anhang 2 Ziff. II 2 der ABCN-Einsatzverordnung vom 20. Okt. 2010,
 mit Wirkung seit 1. Jan. 2011 (AS 2010 5395).
@@ -153,9 +154,13 @@ SR 814.012
 
 Nationale Alarmzentrale. V
 
-Art. 3
-
 520.18
+
+3 Die
+
+NAZ informiert bei ausserordentlichen Ereignissen den Führungsstab der
+Armee, nach einer Teil- oder allgemeinen Mobilmachung der Armee das Armeekommando.
+Art. 3
 
 Organisation
 
@@ -175,7 +180,6 @@ das Pikett; es ist das ständig erreichbare Fachorgan der NAZ; es beurteilt anha
 
 dieser kann auch für Vorbereitungsarbeiten beigezogen werden. Bei einem Ereignis
 mit erhöhter Radioaktivität wird die NAZ zusätzlich von weiteren Verwaltungsstellen, von Fachleuten aus Wissenschaft und Wirtschaft sowie von den Eidgenössischen Kommissionen für Strahlenschutz15 sowie für nukleare Sicherheit unterstützt.16
-
 4 Das Bundesamt für Meteorologie und Klimatologie (MeteoSchweiz):
 
 a.
@@ -202,16 +206,9 @@ Mittel
 KNAZ sowie Mess- und Kommunikationsmittel des Bundes. Zur Erfassung der
 radiologischen Lage steht der NAZ eine Probenahme- und Messorganisation zur
 Verfügung.17
-
 2 Die NAZ sorgt für den Unterhalt der entsprechenden Teile der Anlage KNAZ und
 
 der ihr zur Verfügung stehenden übrigen Mittel.
-
-3 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
-
-(VBS) kann kantonale Fachstellen und Dritte zur Unterstützung der NAZ beiziehen.
-Es regelt den Einsatz militärischer Mittel zugunsten der NAZ.
-
 15
 
 16
@@ -230,6 +227,10 @@ Kraft seit 1. Jan. 2011 (AS 2010 5395).
 
 Bevölkerungs- und Zivilschutz
 
+3 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
+
+(VBS) kann kantonale Fachstellen und Dritte zur Unterstützung der NAZ beiziehen.
+Es regelt den Einsatz militärischer Mittel zugunsten der NAZ.
 Art. 4a18
 
 Probenahme- und Messorganisation
@@ -291,15 +292,6 @@ b.
 
 Name, Vorname, Geschäfts-E-Mail, Geschäftstelefonnummer und Geschäftsfaxnummer der Kontaktperson der am Lageverbund BREL teilnehmenden Organisation;
 
-c.
-
-Name und Zustand des Betriebs, von dem eine akute ABC- oder technische
-Gefahr für die Bevölkerung ausgeht;
-
-d.
-
-Zustand einer Infrastruktur bei einem bevölkerungsschutzrelevanten Ereignis.
-
 Eingefügt durch Anhang 2 Ziff. II 2 der ABCN-Einsatzverordnung vom 20. Okt. 2010, in
 Kraft seit 1. Jan. 2011 (AS 2010 5395).
 Eingefügt durch Anhang 3 Ziff. II 2 der V vom 2. März 2018 über den Bundesstab
@@ -309,9 +301,18 @@ Bevölkerungsschutz, in Kraft seit 1. April 2018 (AS 2018 1093).
 
 Nationale Alarmzentrale. V
 
-Art. 4d21
-
 520.18
+
+c.
+
+Name und Zustand des Betriebs, von dem eine akute ABC- oder technische
+Gefahr für die Bevölkerung ausgeht;
+
+d.
+
+Zustand einer Infrastruktur bei einem bevölkerungsschutzrelevanten Ereignis.
+
+Art. 4d21
 
 Datenbeschaffung
 
@@ -342,10 +343,8 @@ Alarmierungsaufträgen und Verhaltensanweisungen nach Absprache mit der
 Bundeskanzlei;
 
 b.24 den Fachstellen des Bundes und der Kantone sowie den Betreiberinnen kritischer Infrastrukturen für fachtechnische Belange;
-c.
-
-den zuständigen militärischen Stellen für die Erfassung der ABC-Lage;
-
+c.25 den zuständigen militärischen Stellen für die Erfassung der ABC-Lage und
+die Bereitstellung von Transportkapazität;
 d.
 
 ausländischen Fachstellen, insbesondere der Nachbarstaaten und internationaler Organisationen, für die Entgegennahme, Abgabe und Weiterleitung
@@ -353,19 +352,11 @@ von Meldungen und Informationen aufgrund bestehender zwischenstaatlicher Abkomme
 
 2 Die Kantone geben der NAZ ihre Fachstelle bekannt.
 
-Art. 6
-
-Ausbildung
-
-1 Zur Ausbildung werden regelmässig Übungen durchgeführt.
-2 Die NAZ arbeitet zu diesem Zweck mit den Fachstellen des Bundes sowie der
-
-Kantone zusammen und nimmt an den Übungen teil.
-
 21
 22
 23
 24
+25
 
 Eingefügt durch Anhang 3 Ziff. II 2 der V vom 2. März 2018 über den Bundesstab
 Bevölkerungsschutz, in Kraft seit 1. April 2018 (AS 2018 1093).
@@ -375,13 +366,23 @@ Eingefügt durch Anhang 3 Ziff. II 2 der V vom 2. März 2018 über den Bundessta
 Bevölkerungsschutz, in Kraft seit 1. April 2018 (AS 2018 1093).
 Fassung gemäss Anhang 3 Ziff. II 2 der V vom 2. März 2018 über den Bundesstab
 Bevölkerungsschutz, in Kraft seit 1. April 2018 (AS 2018 1093).
+Fassung gemäss Anhang 5 Ziff. II 2 der Notfallschutzverordnung vom 14. Nov. 2018, in
+Kraft seit 1. Jan. 2019 (AS 2018 4953).
 
 5
 
 520.18
-Art. 7
+Art. 6
 
 Bevölkerungs- und Zivilschutz
+
+Ausbildung
+
+1 Zur Ausbildung werden regelmässig Übungen durchgeführt.
+2 Die NAZ arbeitet zu diesem Zweck mit den Fachstellen des Bundes sowie der
+
+Kantone zusammen und nimmt an den Übungen teil.
+Art. 7
 
 Vollzug
 
@@ -390,7 +391,7 @@ Art. 8
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 3. Dezember 199025 über die Nationale Alarmzentrale wird
+Die Verordnung vom 3. Dezember 199026 über die Nationale Alarmzentrale wird
 aufgehoben.
 Art. 9
 
@@ -398,7 +399,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. November 2007 in Kraft.
 
-25
+26
 
 6
 

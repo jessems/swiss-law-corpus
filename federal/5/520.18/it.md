@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/690"
 title: "Ordinanza del 17 ottobre 2007 sulla Centrale nazionale d'allarme (OCENAL)"
 short: "OCENAL"
 lang: "it"
-version: "2018-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/690/20180401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-690-20180401-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/690/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-690-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla Centrale nazionale d’allarme
 520.18
 
 (OCENAL)
-del 17 ottobre 2007 (Stato 1° aprile 2018)
+del 17 ottobre 2007 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 visto l’articolo 75 capoverso 1 della legge federale del 4 ottobre 20021 sulla
@@ -106,9 +106,7 @@ circa il comportamento da adottare. Nel limite del possibile, la popolazione e l
 autorità vengono informate d’intesa con la Cancelleria federale. In caso di eventi con
 aumento della radioattività, si basa sulla Strategia dei provvedimenti in funzione
 delle dosi di cui all’allegato 2 dell’ordinanza del 2 marzo 201810 sullo Stato maggiore federale Protezione della popolazione (OSMFP).11
-
 2 Le competenze concernenti i singoli eventi straordinari sono disciplinate nelle
-
 seguenti ordinanze:
 
 a.12 in caso di pericolo dovuto all’aumento della radioattività, nell’OSMFP;
@@ -124,7 +122,6 @@ in caso di pericolo dovuto a inondazione in seguito a rottura di uno sbarramento
 3 In caso di eventi straordinari la CENAL informa lo Stato maggiore di condotta
 
 dell’esercito, oppure, dopo una mobilitazione militare parziale o generale, il comando dell’esercito.
-
 7
 8
 9
@@ -205,10 +202,11 @@ K CENAL, come pure mezzi di misurazione e di comunicazione della Confederazione.
 
 CENAL provvede alla manutenzione delle suddette parti dell’impianto K
 CENAL e degli altri mezzi messi a sua disposizione.
+
 3 Il Dipartimento federale della difesa, della protezione della popolazione e dello
+
 sport (DDPS) può ricorrere ai servizi tecnici cantonali e a terzi per sostenere la
 CENAL. Esso disciplina l’impiego dei mezzi militari a favore della CENAL.
-
 15
 
 16
@@ -268,8 +266,8 @@ i Cantoni, alla prontezza operativa delle organizzazioni cantonali incaricate de
 prelievi e dei laboratori di misurazione cantonali e privati nonché delle loro organizzazioni incaricate delle misurazioni. I laboratori della Confederazione e dei politecnici federali sono a disposizione della CENAL secondo una regolamentazione
 speciale.
 4 In caso di evento la CENAL impiega l’organizzazione incaricata dei prelievi e
-
 delle misurazioni.
+
 Art. 4b19
 
 Sistema d’informazione «PES Protezione della popolazione»
@@ -352,20 +350,14 @@ per diffondere ordini d’allarme e istruzioni di comportamento;
 
 b.24 ai servizi tecnici federali e cantonali e ai gestori di infrastrutture critiche per
 le questioni di ordine tecnico;
-c.
+c.25 agli organi militari competenti per il rilevamento della situazione NBC e la
+preparazione della capacità di trasporto;
 
-agli organi militari competenti per il rilevamento della situazione NBC;
-
-d.
-
-ai servizi tecnici esteri, in particolare a quelli degli Stati limitrofi e delle organizzazioni internazionali, per ricevere, diffondere e trasmettere comunicati
-e informazioni in virtù di accordi internazionali vigenti.
-
-2 I Cantoni comunicano alla CENAL quali sono i loro servizi tecnici competenti.
 21
 22
 23
 24
+25
 
 Introdotto dal n. II 2 dell’all. 3 all’O del 2 mar. 2018 sullo Stato maggiore federale
 Protezione della popolazione, in vigore dal 1° apr. 2018 (RU 2018 1093).
@@ -375,13 +367,22 @@ Introdotto dal n. II 2 dell’all. 3 all’O del 2 mar. 2018 sullo Stato maggior
 Protezione della popolazione, in vigore dal 1° apr. 2018 (RU 2018 1093).
 Nuovo testo giusta il n. II 2 dell’all. 3 all’O del 2 mar. 2018 sullo Stato maggiore federale
 Protezione della popolazione, in vigore dal 1° apr. 2018 (RU 2018 1093).
+Nuovo testo giusta il n. II 2 dell’all. 5 all’O del 14 nov. 2018 sulla protezione
+d’emergenza, in vigore dal 1° gen. 2019 (RU 2018 4953).
 
 5
 
 520.18
-Art. 6
+d.
 
 Protezione della popolazione e protezione civile
+
+ai servizi tecnici esteri, in particolare a quelli degli Stati limitrofi e delle organizzazioni internazionali, per ricevere, diffondere e trasmettere comunicati
+e informazioni in virtù di accordi internazionali vigenti.
+
+2 I Cantoni comunicano alla CENAL quali sono i loro servizi tecnici competenti.
+
+Art. 6
 
 Istruzione
 
@@ -398,14 +399,14 @@ Art. 8
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 3 dicembre 199025 sulla Centrale nazionale d’allarme è abrogata.
+L’ordinanza del 3 dicembre 199026 sulla Centrale nazionale d’allarme è abrogata.
 Art. 9
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° novembre 2007.
 
-25
+26
 
 6
 
