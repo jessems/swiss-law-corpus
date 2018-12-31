@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "881b"
 title: "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/62428/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/237192/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11799"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 881b
 Verordnung
 über die Vergütung von Krankheits- und
 Behinderungskosten bei den Ergänzungsleistungen
-vom 3. Dezember 2010 (Stand 1. Januar 2016)
+vom 3. Dezember 2010 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 6 Absatz 2 des Gesetzes über die Ergänzungsleistungen zur AHV/IV vom
@@ -63,8 +63,8 @@ Die Kosten werden frühestens ab Beginn des Anspruchs auf Ergänzungsleistungen 
 
 Auszahlung
 In Rechnung gestellte Krankheits-, Behinderungs- und Hilfsmittelkosten, die noch
-nicht bezahlt sind, kann die Ausgleichskasse Luzern direkt dem Rechnungssteller oder
-der Rechnungsstellerin vergüten.
+nicht bezahlt sind, kann das Sozialversicherungszentrum direkt dem Rechnungssteller
+oder der Rechnungsstellerin vergüten. *
 1
 
 2
@@ -74,8 +74,7 @@ Kosten von total weniger als 50 Franken werden halbjährlich vergütet.
 § 4
 
 Verhältnis zu Leistungen anderer Versicherungen
-Ein Anspruch auf die Vergütung von Krankheits-, Behinderungs- und Hilfsmittelkosten
-besteht nur, soweit nicht andere Versicherungen für die Kosten aufkommen.
+Ein Anspruch auf die Vergütung von Krankheits-, Behinderungs- und Hilfsmittelkosten besteht nur, soweit nicht andere Versicherungen für die Kosten aufkommen.
 1
 
 2
@@ -94,9 +93,10 @@ Kosten abgezogen.
 2
 
 Erhöht sich bei zu Hause lebenden Personen mit einem Anspruch auf Hilflosenentschädigung der IV oder der Unfallversicherung für mittelschwere oder schwere Hilflosigkeit
-der Betrag der Kostenvergütung nach Artikel 14 Absatz 4 ELG oder Artikel 19b der Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV) vom 15. Januar 19713, wird die Hilflosenentschädigung der IV und der
-Unfallversicherung von den ausgewiesenen Pflege- und Betreuungskosten abgezogen.
-Der Mindestbetrag nach Artikel 14 Absatz 3a ELG darf jedoch nicht unterschritten werden.
+der Betrag der Kostenvergütung nach Artikel 14 Absatz 4 ELG oder Artikel 19b der
+Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV) vom 15. Januar 19713, wird die Hilflosenentschädigung der IV und
+der Unfallversicherung von den ausgewiesenen Pflege- und Betreuungskosten abgezogen. Der Mindestbetrag nach Artikel 14 Absatz 3a ELG darf jedoch nicht unterschritten
+werden.
 3
 
 Für Bezügerinnen und Bezüger einer Hilflosenentschädigung der AHV, die vorher eine
@@ -126,7 +126,8 @@ vergütet.
 
 2
 
-Im Ausland entstandene Kosten werden ausnahmsweise vergütet, wenn sie während eines Auslandaufenthaltes notwendig werden oder wenn die medizinisch indizierten Massnahmen nur im Ausland durchgeführt werden können.
+Im Ausland entstandene Kosten werden ausnahmsweise vergütet, wenn sie während eines Auslandaufenthaltes notwendig werden oder wenn die medizinisch indizierten
+Massnahmen nur im Ausland durchgeführt werden können.
 3
 
 Im Ausland entstandene Kosten für Bade- und Erholungskuren werden nicht vergütet.
@@ -187,22 +188,21 @@ Zahnbehandlungen
 Kosten für Zahnbehandlungen werden vergütet, soweit sie einer einfachen, wirtschaftlichen und zweckmässigen Behandlung und Ausführung im Sinn der Behandlungsempfehlungen der Vereinigung der Kantonszahnärzte und Kantonszahnärztinnen der
 Schweiz im Bereich Ergänzungsleistungen entsprechen und von einem Zahnarzt oder einer Zahnärztin erbracht werden, der oder die über eine kantonale Bewilligung zur selbständigen Berufsausübung verfügt und dem Tarifvertrag zwischen der Schweizerischen
 Zahnärzte-Gesellschaft (SSO) und der Unfall-, Militär- und Invalidenversicherung
-(UV/MV/IV-Tarif) 6 beigetreten ist. Die Absätze 3–5 bleiben vorbehalten. *
+(UV/MV/IV-Tarif)6 beigetreten ist. Die Absätze 3–5 bleiben vorbehalten. *
 1
 
 2
 
-Für die Vergütung sind der UV/MV/IV-Tarif über die Honorierung zahnärztlicher Leistungen und der UV/MV/IV-Tarif für zahntechnische Arbeiten massgebend. Rechnungen
-und Kostenvoranschläge sind nach den entsprechenden Tarifpositionen zu gliedern. Sie
-haben den Namen des behandelnden Zahnarztes oder der behandelnden Zahnärztin zu
-enthalten. *
+Für die Vergütung sind der UV/MV/IV-Tarif über die Honorierung zahnärztlicher
+Leistungen und der UV/MV/IV-Tarif für zahntechnische Arbeiten massgebend. Rechnungen und Kostenvoranschläge sind nach den entsprechenden Tarifpositionen zu gliedern. Sie haben den Namen des behandelnden Zahnarztes oder der behandelnden Zahnärztin zu enthalten. *
 3
 
 Liegen die Kosten einer Zahnbehandlung (inkl. Labor) voraussichtlich höher als 600
-Franken, ist der Ausgleichskasse Luzern vor der Behandlung ein detaillierter Kostenvoranschlag (inkl. Labor) einzureichen. Wurde eine Behandlung von über 600 Franken
-ohne genehmigten Kostenvoranschlag durchgeführt, werden höchstens 600 Franken vergütet. Eine höhere Vergütung ist möglich, wenn der oder die Versicherte nachweisen
-kann, dass eine höhere Vergütung aufgrund einer notwendigen, zweckmässigen und
-wirtschaftlichen Behandlung gerechtfertigt war. *
+Franken, ist dem Sozialversicherungszentrum vor der Behandlung ein detaillierter
+Kostenvoranschlag (inkl. Labor) einzureichen. Wurde eine Behandlung von über 600
+Franken ohne genehmigten Kostenvoranschlag durchgeführt, werden höchstens 600
+Franken vergütet. Eine höhere Vergütung ist möglich, wenn der oder die Versicherte
+nachweisen kann, dass eine höhere Vergütung aufgrund einer notwendigen, zweckmässigen und wirtschaftlichen Behandlung gerechtfertigt war. *
 4
 
 Kieferorthopädische Behandlungen bei Kindern und Jugendlichen bis zu 18 Jahren
@@ -210,8 +210,9 @@ können vergütet werden, wenn die Kriterien der Behandlungsempfehlungen der Ver
 werden nicht vergütet. *
 5
 
-Die Ausgleichskasse Luzern kann die Vergütung um maximal 20 Prozent kürzen, wenn
-die Zahnbehandlung auf wiederholte Vernachlässigung der üblichen Prophylaxe zurückzuführen ist.
+Das Sozialversicherungszentrum kann die Vergütung um maximal 20 Prozent kürzen,
+wenn die Zahnbehandlung auf wiederholte Vernachlässigung der üblichen Prophylaxe
+zurückzuführen ist. *
 
 § 11
 
@@ -316,8 +317,8 @@ Kosten nach Artikel 25a Absatz 5 KVG sind den Pflegekosten gleichgestellt.
 
 3
 
-Bei einem nach den Einkommens- oder Vermögensverhältnissen abgestuften Tarif wird
-nur der tiefste Tarif angerechnet.
+Bei einem nach den Einkommens- oder Vermögensverhältnissen abgestuften Tarif
+wird nur der tiefste Tarif angerechnet.
 4
 
 Für die notwendige hauswirtschaftliche Hilfe und Betreuung werden höchstens 48
@@ -329,13 +330,11 @@ nicht im gleichen Haushalt lebt oder
 b.
 nicht über eine anerkannte Spitex-Organisation eingesetzt wird.
 5
-Die Ausgleichskasse Luzern kann zur Prüfung der Notwendigkeit und des Umfangs der
-hauswirtschaftlichen Hilfe und Betreuung Zusatzabklärungen veranlassen.
+Das Sozialversicherungszentrum kann zur Prüfung der Notwendigkeit und des Umfangs der hauswirtschaftlichen Hilfe und Betreuung Zusatzabklärungen veranlassen. *
 6
 
-Eine Vergütung setzt voraus, dass für die pflegende oder betreuende Person Beiträge an
-die obligatorischen Sozialversicherungen (AHV, IV, EO, ALV, FAK, UV, BV) abgerechnet werden. Die Beiträge der gepflegten oder betreuten Person an die obligatorischen
-Sozialversicherungen werden im Rahmen des Höchstbetrages vergütet.
+Eine Vergütung setzt voraus, dass für die pflegende oder betreuende Person Beiträge
+an die obligatorischen Sozialversicherungen (AHV, IV, EO, ALV, FAK, UV, BV) abgerechnet werden. Die Beiträge der gepflegten oder betreuten Person an die obligatorischen Sozialversicherungen werden im Rahmen des Höchstbetrages vergütet.
 
 § 16
 
@@ -359,9 +358,8 @@ die Fachperson nicht beigezogen oder werden deren Vorgaben nicht eingehalten, we
 keine Kosten vergütet.
 4
 
-Eine Vergütung setzt voraus, dass für die pflegende oder betreuende Person Beiträge an
-die obligatorischen Sozialversicherungen (AHV, IV, EO, ALV, FAK, UV, BV) abgerechnet werden. Die Beiträge der gepflegten oder betreuten Person an die obligatorischen
-Sozialversicherungen werden im Rahmen des Höchstbetrages vergütet.
+Eine Vergütung setzt voraus, dass für die pflegende oder betreuende Person Beiträge
+an die obligatorischen Sozialversicherungen (AHV, IV, EO, ALV, FAK, UV, BV) abgerechnet werden. Die Beiträge der gepflegten oder betreuten Person an die obligatorischen Sozialversicherungen werden im Rahmen des Höchstbetrages vergütet.
 
 Nr. 881b
 
@@ -391,9 +389,8 @@ Eine vom Gesundheits- und Sozialdepartement bezeichnete Fachperson legt die Pfle
 Als Familienangehörige gelten die Eltern, die Kinder, die Geschwister und die Schwiegerkinder der gepflegten oder betreuten Person.
 4
 
-Eine Vergütung setzt voraus, dass für die pflegende oder betreuende Person Beiträge an
-die obligatorischen Sozialversicherungen (AHV, IV, EO, ALV, FAK, UV, BV) abgerechnet werden. Die Beiträge der gepflegten oder betreuten Person an die obligatorischen
-Sozialversicherungen werden im Rahmen des Höchstbetrages vergütet.
+Eine Vergütung setzt voraus, dass für die pflegende oder betreuende Person Beiträge
+an die obligatorischen Sozialversicherungen (AHV, IV, EO, ALV, FAK, UV, BV) abgerechnet werden. Die Beiträge der gepflegten oder betreuten Person an die obligatorischen Sozialversicherungen werden im Rahmen des Höchstbetrages vergütet.
 
 § 18
 
@@ -407,8 +404,9 @@ b.
 Personen, die eine Altersrente beziehen; angerechnet werden Kosten bis höchstens
 100 Franken pro Aufenthaltstag.
 1bis
-Von der Vergütung werden ein angemessener Betrag für den Lebensunterhalt in Form
-der Beträge für die Verpflegung nach Artikel 11 Absatz 2 AHVV sowie allfällige Leistungen Dritter abgezogen. *
+Von der Vergütung werden ein angemessener Betrag für den Lebensunterhalt in
+Form der Beträge für die Verpflegung nach Artikel 11 Absatz 2 AHVV sowie allfällige
+Leistungen Dritter abgezogen. *
 1
 
 2
@@ -423,8 +421,8 @@ in Heimen oder Spitälern lebenden Personen nach Artikel 10 Absatz 2 ELG.
 
 Betreutes Wohnen
 Die Kosten für betreutes Wohnen werden vergütet, sofern die Betreuung durch eine
-von der Ausgleichskasse Luzern anerkannte öffentliche oder gemeinnützige Institution
-erfolgt. Pro Kalenderjahr werden maximal 4800 Franken vergütet.
+vom Sozialversicherungszentrum anerkannte öffentliche oder gemeinnützige Institution
+erfolgt. Pro Kalenderjahr werden maximal 4800 Franken vergütet. *
 1
 
 8
@@ -440,10 +438,9 @@ Notfalltransport oder durch eine notwendige Verlegung entstanden sind.
 
 2
 
-Vergütet werden auch ausgewiesene Kosten für Transporte zum nächstgelegenen medizinischen Behandlungsort. Vergütet werden die Kosten, die den Preisen der öffentlichen
-Transportmittel für Fahrten auf dem direkten Weg entsprechen. Ist die versicherte Person
-wegen ihrer Behinderung auf die Benützung eines anderen Transportmittels angewiesen,
-werden diese Kosten vergütet. Tagesstrukturen nach § 18 sind den medizinischen Behandlungsorten gleichgestellt.
+Vergütet werden auch ausgewiesene Kosten für Transporte zum nächstgelegenen medizinischen Behandlungsort. Vergütet werden die Kosten, die den Preisen der öffentlichen Transportmittel für Fahrten auf dem direkten Weg entsprechen. Ist die versicherte
+Person wegen ihrer Behinderung auf die Benützung eines anderen Transportmittels
+angewiesen, werden diese Kosten vergütet. Tagesstrukturen nach § 18 sind den medizinischen Behandlungsorten gleichgestellt.
 3
 
 Bei der Benützung von Personenwagen wird pro Kilometer maximal die Kilometerpauschale gemäss kantonalem Steuerrecht vergütet.
@@ -489,8 +486,8 @@ Nr. 881b
 § 22
 
 Hilfsmittel AHV
-Hilfsmittel, die im Anhang der Verordnung über die Abgabe von Hilfsmitteln durch die
-Altersversicherung (HVA) vom 28. August 197810 aufgeführt sind und an welche die
+Hilfsmittel, die im Anhang der Verordnung über die Abgabe von Hilfsmitteln durch
+die Altersversicherung (HVA) vom 28. August 197810 aufgeführt sind und an welche die
 AHV einen Kostenbeitrag geleistet hat, werden in der Höhe eines Drittels des Kostenbeitrages der AHV vergütet.
 1
 
@@ -526,8 +523,8 @@ Für die Rücknahme, Einlagerung und Weiterverwendung von Hilfsmitteln und Pfleg
 
 Inkrafttreten
 
-Die Verordnung tritt unter Vorbehalt der Genehmigung des Bundes12 am 1. Januar 2011
-in Kraft. Sie ist zu veröffentlichen.
+Die Verordnung tritt unter Vorbehalt der Genehmigung des Bundes12 am 1. Januar
+2011 in Kraft. Sie ist zu veröffentlichen.
 1
 
 10
@@ -545,39 +542,54 @@ Nr. 881b
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 3 Abs. 1
 § 10 Abs. 1
 § 10 Abs. 2
 § 10 Abs. 3
+§ 10 Abs. 3
 § 10 Abs. 4
+§ 10 Abs. 5
 § 15 Abs. 1
 § 15 Abs. 1bis
 § 15 Abs. 4
+§ 15 Abs. 5
 § 17 Abs. 2bis
 § 18 Abs. 1bis
+§ 19 Abs. 1
 
 Beschlussdatum
 03.12.2010
+20.11.2018
 10.11.2015
 10.11.2015
 10.11.2015
+20.11.2018
+10.11.2015
+20.11.2018
 10.11.2015
 10.11.2015
 10.11.2015
+20.11.2018
 10.11.2015
 10.11.2015
-10.11.2015
+20.11.2018
 
 Inkrafttreten
 01.01.2011
+01.01.2019
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2019
+01.01.2016
+01.01.2019
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2019
 01.01.2016
 01.01.2016
-01.01.2016
+01.01.2019
 
 Änderung
 Erstfassung
@@ -586,22 +598,32 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
+geändert
 
 Fundstelle G
 G 2010 331
+G 2018-090
 G 2015 321
 G 2015 321
 G 2015 321
+G 2018-090
+G 2015 321
+G 2018-090
 G 2015 321
 G 2015 321
 G 2015 321
+G 2018-090
 G 2015 321
 G 2015 321
-G 2015 321
+G 2018-090
 
 Nr. 881b
 
@@ -619,6 +641,11 @@ Beschlussdatum
 10.11.2015
 10.11.2015
 10.11.2015
+20.11.2018
+20.11.2018
+20.11.2018
+20.11.2018
+20.11.2018
 
 Inkrafttreten
 01.01.2011
@@ -631,6 +658,11 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
@@ -643,6 +675,11 @@ Erlass
 § 15 Abs. 4
 § 17 Abs. 2bis
 § 18 Abs. 1bis
+§ 3 Abs. 1
+§ 10 Abs. 3
+§ 10 Abs. 5
+§ 15 Abs. 5
+§ 19 Abs. 1
 
 Änderung
 Erstfassung
@@ -655,6 +692,11 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2010 331
@@ -667,6 +709,11 @@ G 2015 321
 G 2015 321
 G 2015 321
 G 2015 321
+G 2018-090
+G 2018-090
+G 2018-090
+G 2018-090
+G 2018-090
 
 Nr. 881b-A1
 
