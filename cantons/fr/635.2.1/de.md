@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.2.1"
 title: "Gesetz über die Erbschafts- und Schenkungssteuer"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.2.1/versions/5308/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.2.1/versions/6361/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6128"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Erbschafts- und Schenkungssteuer
 
 (ESchG)
 
-vom 14.09.2007 (Fassung in Kraft getreten am 01.01.2018)
+vom 14.09.2007 (Fassung in Kraft getreten am 01.01.2019)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -110,6 +110,8 @@ beschliesst:
 <sup>3</sup> Die nach Absatz 2 Bst. a von der Steuer befreiten juristischen Personen werden steuerpflichtig, wenn die Zuwendung innert zehn Jahren nach der Übertragung eine andere Zweckbestimmung erhält.
 
 <sup>4</sup> Ausserkantonale Institutionen sind steuerbefreit, wenn sie im Sitzkanton steuerbefreit sind oder nach diesem Gesetz von der Steuer befreit werden könnten.
+
+<sup>5</sup> Die Kantonale Steuerverwaltung veröffentlicht ein Verzeichnis der juristischen Personen mit Sitz im Kanton Freiburg, die wegen Verfolgung öffentlicher oder gemeinnütziger Zwecke gemäss Absatz 2 Bst. a von der Steuerpflicht befreit sind. Jede betroffene juristische Person kann mit einem Schreiben an die Kantonale Steuerverwaltung verlangen, nicht in diesem Verzeichnis aufgeführt zu werden.
 
 ###### Art. 9 Steuererleichterung
 
@@ -655,8 +657,8 @@ Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeideparte
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 14.09.2007 | Erlass | Grunderlass | 01.01.2008 | 2007_090 |
-| 14.11.2007 | Art. 45 | geändert | 01.01.2008 | 2007_107 + 2008_001 |
-| 07.03.2008 | Art. 56 | geändert | 01.01.2008 | 2007_090a (d) |
+| 08.01.2008 | Art. 45 | geändert | 01.01.2008 | 2008_001 |
+| 07.03.2008 | Art. 56 | geändert | 01.01.2008 | 2007_090a |
 | 31.05.2010 | Art. 59 | aufgehoben | 01.01.2011 | 2010_066 |
 | 31.05.2010 | Art. 69 | geändert | 01.01.2011 | 2010_066 |
 | 08.09.2011 | Art. 53 | geändert | 01.01.2012 | 2011_107 |
@@ -678,7 +680,8 @@ Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeideparte
 | 11.10.2017 | Art. 51 | geändert | 01.01.2018 | 2017_086 |
 | 11.10.2017 | Art. 54 | geändert | 01.01.2018 | 2017_086 |
 | 11.10.2017 | Art. 67 | geändert | 01.01.2018 | 2017_086 |
-| 11.10.2017 | Art. 69 | geändert | 01.01.2018 | 2017_086 (f) |
+| 11.10.2017 | Art. 69 | geändert | 01.01.2018 | 2017_086 |
+| 07.11.2018 | Art. 8 Abs. 5 | eingefügt | 01.01.2019 | 2018_099 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -686,6 +689,7 @@ Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeideparte
 |---|---|---|---|---|
 | Erlass | Grunderlass | 14.09.2007 | 01.01.2008 | 2007_090 |
 | Art. 4 | geändert | 15.06.2012 | 01.01.2013 | 2012_052 |
+| Art. 8 Abs. 5 | eingefügt | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 27 | geändert | 16.06.2015 | 01.01.2016 | 2015_054 |
 | Art. 27 | aufgehoben | 11.10.2017 | 01.01.2018 | 2017_086 |
 | Art. 28 | geändert | 11.10.2017 | 01.01.2018 | 2017_086 |
@@ -696,22 +700,22 @@ Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeideparte
 | Art. 37 | geändert | 11.10.2017 | 01.01.2018 | 2017_086 |
 | Art. 40 | aufgehoben | 11.10.2017 | 01.01.2018 | 2017_086 |
 | Art. 41 | geändert | 11.10.2017 | 01.01.2018 | 2017_086 |
-| Art. 45 | geändert | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 45 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 45 | geändert | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 50 | geändert | 11.10.2017 | 01.01.2018 | 2017_086 |
 | Art. 51 | geändert | 11.10.2017 | 01.01.2018 | 2017_086 |
 | Art. 53 | geändert | 08.09.2011 | 01.01.2012 | 2011_107 |
 | Art. 53 | geändert | 10.02.2012 | 01.01.2013 | 2012_016 |
 | Art. 54 | geändert | 11.10.2017 | 01.01.2018 | 2017_086 |
-| Art. 56 | geändert | 07.03.2008 | 01.01.2008 | 2007_090a (d) |
+| Art. 56 | geändert | 07.03.2008 | 01.01.2008 | 2007_090a |
 | Art. 56 | geändert | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 59 | aufgehoben | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 67 | geändert | 11.10.2017 | 01.01.2018 | 2017_086 |
 | Art. 69 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
-| Art. 69 | geändert | 11.10.2017 | 01.01.2018 | 2017_086 (f) |
+| Art. 69 | geändert | 11.10.2017 | 01.01.2018 | 2017_086 |
 
 [^1]: Heute: Amt für Landwirtschaft.
-[^2]: Heute: Amt für Wald, Wild und Fischerei.
+[^2]: Heute: Amt für Wald und Natur.
 [^3]: Heute: Finanzdirektion.
 [^4]: Heute: Volkswirtschaftsdirektion.
 [^5]: Heute: Finanzdirektion.
