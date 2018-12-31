@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Erwerbsersatzverordnung vom 24. November 2004 (EOV)"
 short: "EOV"
 lang: "de"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20160701-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Erwerbsersatzgesetz
 834.11
 
 (EOV)
-vom 24. November 2004 (Stand am 1. Juli 2016)
+vom 24. November 2004 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
@@ -369,7 +369,7 @@ den aufbietenden Stellen des Zivilschutzes;
 
 c.
 
-der Vollzugsstelle des Bundes für den Zivildienst sowie ihren Vollzugsbeauftragten;
+der Vollzugsstelle des Bundes für den Zivildienst7 sowie ihren Vollzugsbeauftragten;
 
 d.
 
@@ -391,7 +391,7 @@ Bescheinigung der Diensttage
 1 Die Rechnungsführer der militärischen Stäbe und Einheiten und der aufbietenden
 
 Stellen des Zivilschutzes bescheinigen die Zahl der besoldeten Diensttage.
-2 Die Vollzugsstelle des Bundes für den Zivildienst und ihre Vollzugsbeauftragten
+2 Die Vollzugsstelle des Bundes für den Zivildienst8 und ihre Vollzugsbeauftragten
 
 bescheinigen die Zahl der anrechenbaren Diensttage.
 3 Der Organisator der eidgenössischen und kantonalen Kaderbildung von Jugend
@@ -401,7 +401,7 @@ und Sport (J+S) und der Jungschützenleiterkurse bescheinigt die entschädigungs
 5 Wurde ein falsches Anmeldeformular abgegeben oder ist das Anmeldeformular
 
 verloren gegangen, so stellt die zuständige Ausgleichkasse ein Ersatzformular aus.
-Sie bescheinigt darauf anhand des Dienstbüchleins, des Ausweises über den Kursbesuch oder eines Auszugs aus dem Informationssystem des Zivildiensts die entschädigungsberechtigten Diensttage.7
+Sie bescheinigt darauf anhand des Dienstbüchleins, des Ausweises über den Kursbesuch oder eines Auszugs aus dem Informationssystem des Zivildiensts die entschädigungsberechtigten Diensttage.9
 Art. 17
 
 Lohnbescheinigung durch den Arbeitgeber
@@ -410,25 +410,30 @@ Lohnbescheinigung durch den Arbeitgeber
 Wird eine Dienst leistende Person als Arbeitnehmer oder Arbeitnehmerin entschädigt, so hat der Arbeitgeber auf dem Anmeldeformular den für die Berechnung der
 Entschädigung massgebenden Lohn, den Lohn während der Dienstleistung sowie die
 Dauer der Beschäftigung zu bescheinigen.
+
+7
+8
+9
+
+6
+
+Seit 1.1.2019: Bundesamt für Zivildienst.
+Seit 1.1.2019: Bundesamt für Zivildienst.
+Fassung gemäss Ziff. III 2 der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016
+(AS 2016 1897).
+
+Erwerbsersatzgesetz. V
+
 Art. 18
+
+834.11
 
 Geltendmachung des Entschädigungsanpruchs durch Dritte
 (Art. 17 Abs. 1 EOG)
 
 1 Angehörige und Arbeitgeber der Dienst leistenden Person, die dazu nach Arti-
 
-kel 17 Absatz 1 EOG befugt sind, machen den Entschädigungsanspruch bei der zu7
-
-6
-
-Fassung gemäss Ziff. III 2 der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016
-(AS 2016 1897).
-
-Erwerbsersatzgesetz. V
-
-834.11
-
-ständigen Ausgleichskasse geltend und holen, soweit nötig, die Bescheinigung über
+kel 17 Absatz 1 EOG befugt sind, machen den Entschädigungsanspruch bei der zuständigen Ausgleichskasse geltend und holen, soweit nötig, die Bescheinigung über
 die anspruchsberechtigten Diensttage und die Lohnbescheinigung selbst ein. Die
 Artikel 15–17 gelten sinngemäss.
 2 Besteht Anspruch auf eine Betriebszulage für ein mitarbeitendes Familienmitglied
@@ -493,7 +498,7 @@ Auszahlung der Entschädigung
 
 1 Nach Eingang des Anmeldeformulars zahlt die Ausgleichskasse oder der Arbeit-
 
-geber unverzüglich den entsprechenden Betrag aus oder verrechnet ihn nach Artikel 19 Absatz 2 ATSG oder Artikel 20 Absatz 2 AHVG8.
+geber unverzüglich den entsprechenden Betrag aus oder verrechnet ihn nach Artikel 19 Absatz 2 ATSG oder Artikel 20 Absatz 2 AHVG10.
 2 Artikel 19 Absatz 2 ATSG ist auch anwendbar, wenn der Dienst ganz oder teil-
 
 weise in die Freizeit der Arbeitnehmerin oder des Arbeitnehmers fällt oder der
@@ -517,7 +522,7 @@ Franken festgesetzt.
 2 Die Auszahlung der Entschädigung erfolgt in der Währung des Wohnsitzstaates.
 
 Für die Umrechnung in die Fremdwährung gilt Artikel 20 Absatz 2 der Verordnung
-vom 26. Mai 19619 über die freiwillige Alters- Hinterlassenen- und Invalidenversicherung sinngemäss.
+vom 26. Mai 196111 über die freiwillige Alters- Hinterlassenen- und Invalidenversicherung sinngemäss.
 
 2. Kapitel: Entschädigung bei Mutterschaft
 1. Abschnitt: Beginn und Ende des Anspruchs auf Entschädigung
@@ -545,8 +550,8 @@ Spitalaufenthalt des Neugeborenen
 
 a.
 
-8
-9
+10
+11
 
 8
 
@@ -584,10 +589,10 @@ Zur Bestimmung der Mindestversicherungsdauer gemäss Artikel 16b Absatz 1
 Buchstabe a EOG werden auch Zeiten berücksichtigt, während der die anspruchsberechtigte Mutter obligatorisch in einem Staat versichert war:
 a.
 
-für den das Abkommen vom 21. Juni 199910 zwischen der Schweizerischen
+für den das Abkommen vom 21. Juni 199912 zwischen der Schweizerischen
 Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren
 Mitgliedstaaten andererseits über die Freizügigkeit, sein Anhang II und die
-Verordnungen Nr. 1408/71 und Nr. 574/7211 in ihrer angepassten Fassung12
+Verordnungen Nr. 1408/71 und Nr. 574/7213 in ihrer angepassten Fassung14
 gelten;
 
 b.
@@ -602,10 +607,10 @@ Herabsetzung der Mindestversicherungsdauer bei vorzeitiger Geburt
 Bei vorzeitiger Geburt wird die in Artikel 16b Absatz 1 Buchstabe a EOG festgesetzte Versicherungsdauer herabgesetzt:
 a.
 
-10
-11
-
 12
+13
+
+14
 
 auf 8 Monate, wenn die Geburt zwischen dem 8. und 9. Schwangerschaftsmonat erfolgt;
 
@@ -642,10 +647,10 @@ Anrechnung ausländischer Beschäftigungszeiten
 Zur Bestimmung der Mindesterwerbsdauer gemäss Artikel 16b Absatz 1 Buchstabe b EOG werden auch Zeiten berücksichtigt, während der die anspruchsberechtigte Mutter in einem Staat erwerbstätig war:
 a.
 
-für den das Abkommen vom 21. Juni 199913 zwischen der Schweizerischen
+für den das Abkommen vom 21. Juni 199915 zwischen der Schweizerischen
 Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren
 Mitgliedstaaten andererseits über die Freizügigkeit, sein Anhang II und die
-Verordnung Nr. 1408/71 und Nr. 574/7214 in ihrer angepassten Fassung15
+Verordnung Nr. 1408/71 und Nr. 574/7216 in ihrer angepassten Fassung17
 gelten;
 
 b.
@@ -661,12 +666,12 @@ Eine Mutter, die im Zeitpunkt der Geburt arbeitslos ist oder infolge Arbeitslosi
 die erforderliche Mindesterwerbsdauer nach Artikel 16b Absatz 1 Buchstabe b EOG
 nicht erfüllt, hat Anspruch auf die Entschädigung, wenn sie:
 
-13
-14
-
 15
-
 16
+
+17
+
+18
 
 10
 
@@ -676,7 +681,7 @@ bis zur Geburt ein Taggeld der Arbeitslosenversicherung bezog; oder
 
 b.
 
-am Tag der Geburt die für den Bezug eines Taggeldes nach dem Arbeitslosenversicherungsgesetz vom 25. Juni 198216 erforderliche Beitragsdauer
+am Tag der Geburt die für den Bezug eines Taggeldes nach dem Arbeitslosenversicherungsgesetz vom 25. Juni 198218 erforderliche Beitragsdauer
 erfüllt.
 
 SR 0.142.112.681
@@ -802,24 +807,24 @@ anwendbar.
 2 Die Entschädigung wird monatlich nachschüssig ausgerichtet. Beträgt die monat-
 
 liche Entschädigung weniger als 200 Franken, so wird sie nach Beendigung des
-Anspruchs ausgerichtet. Vorbehalten bleibt die Verrechnung nach Artikel 19 Absatz 2 ATSG oder Artikel 20 Absatz 2 AHVG17.
+Anspruchs ausgerichtet. Vorbehalten bleibt die Verrechnung nach Artikel 19 Absatz 2 ATSG oder Artikel 20 Absatz 2 AHVG19.
 3 Für die Ausrichtung der Entschädigung gilt Artikel 21 Absätze 3 und 4 sinnge-
 
 mäss.
 
 3. Kapitel: Gemeinsame Bestimmungen
-Art. 3618
+Art. 3620
 
 Beitragssatz
 (Art. 27 EOG)
 
 1 Der Beitrag vom Erwerbseinkommen beträgt 0,45 Prozent. Im Bereich der sinken-
 
-den Skala nach Artikel 21 AHVV19 werden die Beiträge wie folgt berechnet:
+den Skala nach Artikel 21 AHVV21 werden die Beiträge wie folgt berechnet:
 
-17
-18
 19
+20
+21
 
 12
 
@@ -837,44 +842,44 @@ von mindestens
 
 aber weniger als
 
-9 400
-17 200
-21 900
-24 200
-26 500
-28 800
-31 100
-33 400
-35 700
-38 000
-40 300
-42 600
+9 500
+17 300
+20 900
+23 300
+25 700
+28 100
+30 500
+32 900
+35 300
+37 700
+40 100
+42 500
 44 900
-47 200
-49 500
-51 800
-54 100
+47 300
+49 700
+52 100
+54 500
 
-17 200
-21 900
-24 200
-26 500
-28 800
-31 100
-33 400
-35 700
-38 000
-40 300
-42 600
+17 300
+20 900
+23 300
+25 700
+28 100
+30 500
+32 900
+35 300
+37 700
+40 100
+42 500
 44 900
-47 200
-49 500
-51 800
-54 100
-56 400
+47 300
+49 700
+52 100
+54 500
+56 900
 
-Beitragsansatz in Prozenten
-des Erwerbseinkommens
+Beitragsansatz in Prozenten des
+Erwerbseinkommens
 
 0,242
 0,248
@@ -892,7 +897,7 @@ des Erwerbseinkommens
 0,375
 0,392
 0,410
-0,427
+0,427.22
 
 2 Nichterwerbstätige entrichten einen Beitrag von 21–1050 Franken im Jahr. Die
 
@@ -913,15 +918,16 @@ den Erwerbsersatz und die Arbeitslosenversicherung oder schreibt ihm diese Beitr
 3 Sie vergütet dem Arbeitgeber zusammen mit der Entschädigung den darauf entfal-
 
 lenden Arbeitgeberbeitrag für landwirtschaftliche Arbeitnehmer nach Artikel 18
-Absatz 1 FLG20 oder schreibt ihm diesen Beitrag gut. Sie belastet den entsprechenden Betrag dem Konto der Beitragseinnahmen gemäss FLG.
+Absatz 1 FLG23 oder schreibt ihm diesen Beitrag gut. Sie belastet den entsprechenden Betrag dem Konto der Beitragseinnahmen gemäss FLG.
 4 Von den Entschädigungen, welche die Ausgleichskasse Arbeitnehmerinnen und
 
 Arbeitnehmern direkt oder einem nicht beitragspflichtigen Arbeitgeber auszahlt,
 zieht sie die Arbeitnehmerbeiträge für die AHV, die Invalidenversicherung, den
-Erwerbsersatz und die Arbeitslosenversicherung ab. Sie trägt die beitragspflichtige
+22
+23
 
-20
-
+Fassung gemäss Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 bis zum
+31. Dez. 2020 (AS 2018 3539).
 SR 836.1
 
 13
@@ -930,11 +936,12 @@ SR 836.1
 
 Erwerbsersatz
 
+Erwerbsersatz und die Arbeitslosenversicherung ab. Sie trägt die beitragspflichtige
 Entschädigung im individuellen Konto der versicherten Person als Erwerbseinkommen ein.
 5 Von der Zulage für Betreuungskosten werden keine Arbeitnehmerbeiträge abge-
 
 zogen.
-6 Artikel 34d AHVV21 über den geringfügigen Lohn ist nicht anwendbar.22
+6 Artikel 34d AHVV24 über den geringfügigen Lohn ist nicht anwendbar.25
 
 Art. 38
 
@@ -947,7 +954,7 @@ und Nichterwerbstätige
 Invalidenversicherung und den Erwerbsersatz zum gleichen Ansatz wie für Arbeitnehmerinnen und Arbeitnehmer ab. Sie trägt die beitragspflichtige Entschädigung
 im individuellen Konto der versicherten Person als Erwerbseinkommen ein.
 2 Von der Zulage für Betreuungskosten werden keine Beiträge abgezogen.
-3 Artikel 19 AHVV23 über die geringfügigen Entgelte aus Nebenerwerb ist nicht anwendbar.
+3 Artikel 19 AHVV26 über die geringfügigen Entgelte aus Nebenerwerb ist nicht anwendbar.
 
 Art. 39
 
@@ -960,7 +967,7 @@ Art. 40
 Uneinbringliche Rückerstattungen
 (Art. 20 EOG)
 
-Für uneinbringliche Rückerstattungen ist Artikel 79bis AHVV24 anwendbar.
+Für uneinbringliche Rückerstattungen ist Artikel 79bis AHVV27 anwendbar.
 Art. 41
 
 Deckung der Verwaltungskosten
@@ -973,10 +980,10 @@ Nichterwerbstätigen gelten die gleichen Ansätze wie in der Alters- und Hinterl
 
 waltungskosten der Ausgleichskassen werden durch das Eidgenössische Departement des Innern festgesetzt.
 
-21
-22
-23
 24
+25
+26
+27
 
 14
 
@@ -996,7 +1003,7 @@ Anwendbare Bestimmungen
 
 Soweit im EOG und in dieser Verordnung nichts Abweichendes bestimmt wird,
 gelten die Vorschriften des Vierten Abschnittes sowie die Artikel 34–43, 200–203,
-205–211, 212bis und 213 AHVV25 sinngemäss.
+205–211, 212bis und 213 AHVV28 sinngemäss.
 
 4. Kapitel: Schlussbestimmungen
 Art. 43
@@ -1006,9 +1013,9 @@ Vollzug
 1 Das Eidgenössische Departement des Innern ist mit dem Vollzug beauftragt.
 2 Es kann Ausführungsbestimmungen für die Durchführungsstellen, sowie, im Ein-
 
-vernehmen mit dem Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport und dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung26, Weisungen an die Rechnungsführer der Armee und des
+vernehmen mit dem Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport und dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung29, Weisungen an die Rechnungsführer der Armee und des
 Zivilschutzes, die Organisatoren der Kaderbildung von Jugend und Sport (J+S) und
-die Vollzugsstellen des Zivildienstes erlassen.
+die Vollzugsstellen des Zivildienstes30 erlassen.
 Art. 44
 
 Aufhebung bisherigen Rechts
@@ -1016,18 +1023,18 @@ Aufhebung bisherigen Rechts
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Verordnung vom 24. Dezember 195927 zur Erwerbsersatzordnung (EOV)
+Verordnung vom 24. Dezember 195931 zur Erwerbsersatzordnung (EOV)
 
 2.
 
-Verordnung vom 31. Juli 197228 über die Erwerbsausfallentschädigung an
+Verordnung vom 31. Juli 197232 über die Erwerbsausfallentschädigung an
 Teilnehmer der Leiterkurse von «Jugend und Sport»
 
 Art. 45
 
 Änderung bisherigen Rechts
 
-…29
+…33
 Art. 46
 
 Übergangsbestimmung
@@ -1036,17 +1043,19 @@ Die tägliche Grundentschädigung für zivildienstleistende Personen, die am 31.
 EOG geleistet haben, wird während der restlichen Diensttage nach Artikel 10 EOG
 berechnet.
 
-25
-26
-
-27
-
 28
 29
 
+30
+31
+
+32
+33
+
 SR 831.101
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
+Seit 1.1.2019: Bundesamt für Zivildienst.
 [AS 1959 2143, 1964 337, 1969 315, 1973 2153, 1976 63, 1981 1020 Art. 5,
 1983 919 Art. 5, 1987 1397, 1992 1842, 1994 2177, 1996 2685 Anhang 3 Ziff. 9,
 1999 1854, 2002 723 Anhang 2 Ziff. 8 3350 3942, 2003 5215 Ziff. II, 2004 4377]
