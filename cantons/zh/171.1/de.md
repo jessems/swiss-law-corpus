@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "171.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/122773/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/122776/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22118"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ und des Volkes zu schützen und die Einheit und Würde des Staates zu
 wahren. Die Pflichten meines Amtes will ich gewissenhaft erfüllen.»23
 3 Das Amtsgelübde kann auch durch schriftliche Erklärung abgelegt werden.
 
-1. 1. 18 - 99
+1. 7. 19 - 105
 
 1
 
@@ -132,7 +132,7 @@ der Beratung. Ist die Ausstandspflicht strittig, entscheidet der Rat.
 Kantonsrat die Öffentlichkeit für die Behandlung eines einzelnen
 Geschäftes ausschliessen.
 
-1. 1. 18 - 99
+1. 7. 19 - 105
 
 3
 
@@ -222,7 +222,7 @@ Geschäftsreglementes des Kantonsrates6 oder auf die Organisation der
 Ratsarbeit, wird die Geschäftsleitung verpflichtet, eine entsprechende
 Vorlage vorzulegen.
 
-1. 1. 18 - 99
+1. 7. 19 - 105
 
 5
 
@@ -314,7 +314,7 @@ innert fünf Wochen schriftlich begründet Stellung. Der Kantonsrat diskutiert u
 erklärten Postulat innert einem Jahr Bericht über das Ergebnis der
 Prüfung.
 
-1. 1. 18 - 99
+1. 7. 19 - 105
 
 7
 
@@ -411,7 +411,7 @@ rendumsfrist, ob er das Referendum ergreifen möchte.
 tonsrates, der zuständigen Kommission und dem Regierungsrat nach
 Einreichung des Begehrens mit.
 
-1. 1. 18 - 99
+1. 7. 19 - 105
 
 9
 
@@ -426,6 +426,14 @@ Einreichung
 über Angelegenheiten der staatlichen Verwaltung verlangen.
 2 Interpellationen bedürfen zu ihrer Gültigkeit der Unterstützung
 von mindestens 20 Ratsmitgliedern.
+
+Anfragen
+an Gerichte
+
+§ 30 a.65 1 An die obersten kantonalen Gerichte können Anfragen
+zum Geschäftsgang und zur Geschäftsführung der Justizverwaltung gestellt werden. Ausgeschlossen sind Anfragen zu richterlichen Urteilen
+in tatsächlicher und rechtlicher Hinsicht sowie zu laufenden Verfahren.
+2 §§ 30 und 31–33 gelten sinngemäss.
 
 Beantwortung
 
@@ -466,22 +474,19 @@ Erklärungen im folgenden KEF um.
 2 Lehnt er die Umsetzung ab, erstattet er dem Kantonsrat innert
 vier Monaten seit dessen Beschlussfassung schriftlich Bericht.
 
-Finanzmotion
-a. Ausarbeitung
-und
-Überweisung
-
-§ 33 c.60 1 Die Finanzkommission prüft auf der Grundlage des Berichts gemäss § 33 b Abs. 2, ob sie eine Finanzmotion ausarbeiten und
-einreichen will.
-2 Der Kantonsrat beschliesst über die Finanzmotion im Rahmen
-der Budgetberatung.
-
 10
 
 Kantonsratsgesetz (KRG)
 
 171.1
 
+§ 33 c.60 1 Die Finanzkommission prüft auf der Grundlage des Be- Finanzmotion
+richts gemäss § 33 b Abs. 2, ob sie eine Finanzmotion ausarbeiten und a. Ausarbeitung
+und
+einreichen will.
+Überweisung
+2 Der Kantonsrat beschliesst über die Finanzmotion im Rahmen
+der Budgetberatung.
 § 34.61 1 Überweist der Kantonsrat die Finanzmotion dem Regie- b. Umsetzung
 rungsrat, unterbreitet dieser dem Kantonsrat auf den folgenden Budgetentwurf eine Vorlage mit Bericht und Antwort zur Umsetzung der Erklärung.
 2 Der Regierungsrat kann eine einmalige Fristverlängerung um längstens ein halbes Jahr beantragen. Der Antrag ist bis zum letzten Montag
@@ -509,16 +514,16 @@ beratenden Kommissionen zu den traktandierten Verhandlungsgegenständen vorgeleg
 Amtsgeheimnis unterstehen.
 2 Sie verfügen bei der Ausübung ihrer parlamentarischen Tätigkeit
 gegenüber der Verwaltung über Auskunfts- und Einsichtsrechte.
-3 Soweit Rats- und Kommissionsmitglieder sowie übrige Teilnehmende von Kommissionssitzungen Kenntnis von Äusserungen oder
-Akten erhalten, die dem Amtsgeheimnis unterstehen, sind sie ihrerseits an dieses gebunden.53
-
-1. 1. 18 - 99
+1. 7. 19 - 105
 
 11
 
 171.1
 
 Kantonsratsgesetz (KRG)
+
+3 Soweit Rats- und Kommissionsmitglieder sowie übrige Teilnehmende von Kommissionssitzungen Kenntnis von Äusserungen oder
+Akten erhalten, die dem Amtsgeheimnis unterstehen, sind sie ihrerseits an dieses gebunden.53
 
 Kommissionen
 a. Allgemein
@@ -546,11 +551,11 @@ Bereiches der Oberaufsicht überdies53
 a.53 beim Regierungsrat beziehungsweise bei der zuständigen obersten Justizbehörde, beim zuständigen Anstaltsorgan oder bei der
 Finanzkontrolle die Herausgabe aller mit der Beurteilung des
 Finanzhaushaltes beziehungsweise der Geschäftsführung im Zusammenhang stehenden Akten verlangen,
-b. unter Wahrung der in Abs. 3 genannten besonderen schutzwürdigen Interessen ohne Einvernehmen mit dem zuständigen Organ
-und ohne dessen Teilnahme in der Verwaltung Besichtigungen vornehmen sowie jede Person in der Verwaltung anhören und befragen.
+b. unter Wahrung der in Abs. 3 genannten besonderen schutzwürdigen
+Interessen ohne Einvernehmen mit dem zuständigen Organ und
+ohne dessen Teilnahme in der Verwaltung Besichtigungen vornehmen sowie jede Person in der Verwaltung anhören und befragen.
 2 Das Amtsgeheimnis zum Schutze überwiegender öffentlicher Interessen kann gegenüber den Aufsichtskommissionen nicht geltend
 gemacht werden.
-
 12
 
 Kantonsratsgesetz (KRG)
@@ -582,7 +587,7 @@ sein. Die Finanzkommission, die Geschäftsprüfungskommission, die
 Justizkommission und die Aufsichtskommissionen über die selbstständigen Anstalten können einen solchen Antrag aufgrund ihrer Untersuchungen ohne vorangehende Interpellation zur Verhandlung bringen.
 4 Die Einsetzung einer Untersuchungskommission hindert die Durchführung anderer rechtlich geordneter Verfahren, namentlich von Disziplinarverfahren, nicht, soweit die Arbeit der Untersuchungskommission dadurch nicht erschwert oder verunmöglicht wird.
 5 Der Kantonsrat kann Mitglieder der Kommission und das Präsidium aus wichtigen Gründen absetzen.
-1. 1. 18 - 99
+1. 7. 19 - 105
 
 13
 
@@ -666,7 +671,7 @@ vor der Untersuchungskommission gilt sinngemäss § 34 k.
 tersuchungskommission dem Kantonsrat einen schriftlichen Bericht. Untersuchung
 Die Einstellung der Untersuchung und die Auflösung der Untersuchungskommission erfolgen durch Beschluss des Kantonsrates.
 
-1. 1. 18 - 99
+1. 7. 19 - 105
 
 15
 
@@ -760,7 +765,7 @@ der anwesenden Mitglieder die Immunität aufgehoben hat.
 2 Einen solchen Antrag kann jedes Mitglied des Kantonsrates und
 des Regierungsrates stellen.
 3 Die geschädigte Person kann ein entsprechendes Begehren einreichen, das dem Rat mit einem Antrag der Geschäftsleitung unterbreitet wird.23
-1. 1. 18 - 99
+1. 7. 19 - 105
 
 17
 
@@ -846,7 +851,7 @@ b. dem Ratssekretariat,
 c. den Präsidentinnen und Präsidenten der Fraktionen,
 d. den weiteren Mitgliedern.
 
-1. 1. 18 - 99
+1. 7. 19 - 105
 
 19
 
@@ -935,7 +940,7 @@ aus früheren Verfahren Gebühren oder Kosten oder hat sie ihren Wohnsitz ausser
 und Rechnungslegung (CRG)10 und den Ausführungserlassen des Re- und Rechnungslegung
 gierungsrates zu diesem Gesetz unterstellt.
 
-1. 1. 18 - 99
+1. 7. 19 - 105
 
 21
 
@@ -1021,7 +1026,7 @@ c. die Jahresrechnung und die konsolidierte Rechnung.
 Sachkommissionen. Sie kann eine Vertretung an deren Sitzungen delegieren, wenn die Leistungsgruppenbudgets, Nachtragskreditbegehren,
 die Rechnung oder Geschäfte mit erheblichen finanziellen Auswirkungen beraten werden.
 
-1. 1. 18 - 99
+1. 7. 19 - 105
 
 23
 
@@ -1104,7 +1109,7 @@ Vorlagen des Regierungsrates ohne Verzug.
 zu einer Fraktion zusammenschliessen.
 2 Jedes Mitglied des Kantonsrates kann nur einer Fraktion angehören.
 
-1. 1. 18 - 99
+1. 7. 19 - 105
 
 25
 
@@ -1206,7 +1211,7 @@ Kraft seit 1. Juli 2001 (OS 56, 500).
 2002 (OS 57, 186).
 2
 
-1. 1. 18 - 99
+1. 7. 19 - 105
 
 27
 
@@ -1300,7 +1305,9 @@ In Kraft seit 1. April 2017.
 2014-11-07). In Kraft seit 1. Januar 2018.
 64 Fassung gemäss Publikationsgesetz vom 30. November 2015 (OS 72, 527; ABl
 2014-11-07). In Kraft seit 1. Januar 2018.
+65 Eingefügt durch G vom 26. November 2018 (OS 74, 201; ABl 2018-04-27). In
+Kraft seit 1. Juni 2019.
 
-1. 1. 18 - 99
+1. 7. 19 - 105
 
 29
