@@ -4,8 +4,8 @@ sr: "412.101.220.59"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/666"
 title: "Verordnung des SBFI vom 11. Juli 2007 über die berufliche Grundbildung Büroassistentin/Büroassistent mit eidgenössischem Berufsattest (EBA)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/666/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2007-666-20130101-de-xml.xml"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/666/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2007-666-20190101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,12 +13,10 @@ format: "akn"
 
 Verordnung des SBFI**<sup>[^1]</sup>** <br>über die berufliche Grundbildung <br>Büroassistentin/Büroassistent mit eidgenössischem <br>Berufsattest (EBA)
 
-vom 11. Juli 2007 (Stand am 1. Januar 2013)
+vom 11. Juli 2007 (Stand am 1. Januar 2019)
 
-| 68103 | Büroassistentin EBA/Büroassistent EBA |
+| 68103 | Büroassistentin EBA/Büroassistent EBA Assistante de bureau AFP/Assistant de bureau AFP Assistente d’ufficio CFP |
 |---|---|
-|  | Assistante de bureau AFP/Assistant de bureau AFP |
-|  | Assistente d’ufficio CFP |
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
@@ -58,7 +56,7 @@ Büroassistentinnen und Büroassistenten EBA beherrschen namentlich folgende Tä
 
 Die Fachkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden Bereichen:
 
-- a. Umgang mit Kunden;
+- a.[^4] Kommunikation im Betrieb und Umgang mit Kundinnen und Kunden;
 - b. Erstellen von Dokumenten;
 - c. Arbeiten in betrieblichen Abläufen;
 - d. Terminplanung;
@@ -67,29 +65,25 @@ Die Fachkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden Bereichen:
 - g. Verstehen von Zusammenhängen in Wirtschaft und Gesellschaft;
 - h. Beherrschen der Standardsprache und der verschiedenen Formen der Kommunikation.
 
-###### Art. 5 Methodenkompetenz
+###### Art. 5[^5] Methodenkompetenz
 
 Die Methodenkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden Bereichen:
 
-- a. Arbeitsmethodik/Umgang mit Informationsquellen;
-- b. Präsentationstechnik;
-- c. Setzen von Zielen und Prioritäten.
+- a. effizientes und systematisches Arbeiten;
+- b. vernetztes Denken und Handeln;
+- c. erfolgreiches Beraten und Verhandeln;
+- d. wirksames Präsentieren.
 
-###### Art. 6 Sozial- und Selbstkompetenz
+###### Art. 6[^6] Sozial- und Selbstkompetenz
 
 Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden Bereichen:
 
-- a. Erkennen und Reflektieren eigener Fähigkeiten;
+- a. Leistungsbereitschaft;
 - b. Kommunikationsfähigkeit;
-- c. Konfliktfähigkeit/Umgang mit Kritik;
-- d. kundenorientiertes Verhalten;
-- e. Lernbereitschaft;
-- f. Motivation/Leistungsbereitschaft;
-- g. Selbständigkeit;
-- h. Teamfähigkeit/Zusammenarbeit;
-- i. ökonomisches und ökologisches Verhalten;
-- j. Umgangsformen/Auftreten/Äussere Erscheinung;
-- k. Zuverlässigkeit/Termineinhaltung/Auftragserfüllung.
+- c. Teamfähigkeit;
+- d. Umgangsformen;
+- e. Lernfähigkeit;
+- f. ökologisches Bewusstsein.
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
 
@@ -105,9 +99,9 @@ Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden
 
 <sup>1</sup> Die Bildung in beruflicher Praxis erfolgt über die ganze Dauer der beruflichen Grundbildung im Durchschnitt an 3,5 Tagen pro Woche.
 
-<sup>2</sup> Die schulische Bildung im obligatorischen Unterricht erfolgt in 820 Lektionen. Davon entfallen auf den Sportunterricht 100 Lektionen.
+<sup>2</sup> Die schulische Bildung im obligatorischen Unterricht erfolgt in 820 Lektionen. Davon entfallen auf den Sportunterricht 80 Lektionen.[^7]
 
-<sup>3</sup> Die überbetrieblichen Kurse umfassen insgesamt mindestens 4 und höchstens 6 Tage zu 8 Stunden.
+<sup>3</sup> Die überbetrieblichen Kurse umfassen 7 Tage zu 8 Stunden.[^8]
 
 ###### Art. 9 Unterrichtssprache
 
@@ -119,7 +113,7 @@ Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden
 
 ###### Art. 10 Bildungsplan
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der verantwortlichen Organisation der Arbeitswelt erarbeitet und vom SBFI genehmigt ist.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^9] der zuständigen Organisation der Arbeitswelt vor.[^10]
 
 <sup>2</sup>
 
@@ -143,7 +137,7 @@ Der Bildungsplan legt überdies fest:
 
 ###### Art. 11 Allgemeinbildung
 
-<sup>1</sup> Für den allgemein bildenden Unterricht gelten die Inhalte und Ziele der Allgemeinbildung gemäss der Verordnung des SBFI vom 27. April 2006[^4] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>1</sup> Für den allgemein bildenden Unterricht gelten die Inhalte und Ziele der Allgemeinbildung gemäss der Verordnung des SBFI vom 27. April 2006[^11] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> Der allgemein bildende Unterricht berücksichtigt das spezifische Berufsbild der Büroassistentinnen und Büroassistenten EBA und ihre beruflichen Bedürfnisse und Erfahrungen; die Inhalte werden im Bildungsplan entsprechend konkretisiert.
 
@@ -156,29 +150,24 @@ Die Inhalte des allgemein bildenden Unterrichts werden in folgenden Fächern ver
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten Grundbildung
 
-###### Art. 12 Fachliche Mindestanforderungen an Berufsbildnerinnen <br>und Berufsbildner
+###### Art. 12 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^12]
 
-Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:
+Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^13]
 
 - a. Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis und mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
 - b. eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den notwendigen Berufskenntnissen im Bereich Büroassistentin EBA/Büroassistent EBA und mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
 - c. einschlägiger Abschluss der höheren Berufsbildung auf der Tertiärstufe;
 - d. einschlägiger Hochschulabschluss auf der Tertiärstufe und mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet.
 
-###### Art. 13 Höchstzahl der Lernenden
+###### Art. 13[^14] Höchstzahl der Lernenden
 
-<sup>1</sup>
+<sup>1</sup> Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.
 
-In einem Betrieb darf eine lernende Person ausgebildet werden, wenn:
+<sup>2</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von zwei Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
 
-- a. eine entsprechend qualifizierte Berufsbildnerin oder ein entsprechend qualifizierter Berufsbildner zu 100 Prozent beschäftigt wird; oder
-- b. zwei entsprechend qualifizierte Berufsbildnerinnen oder entsprechend qualifizierte Berufsbildner zu je mindestens 60 Prozent beschäftigt werden.
+<sup>3</sup> Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössisches Fähigkeitszeugnis, ein eidgenössisches Berufsattest oder über eine gleichwertige Qualifikation verfügt.
 
-<sup>2</sup> Tritt eine lernende Person in das letzte Jahr der beruflichen Grundbildung ein, so kann eine weitere lernende Person ihre Bildung beginnen.
-
-<sup>3</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von 2 Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
-
-<sup>4</sup> Als Fachkraft gilt, wer über ein eidgenössisches Fähigkeitszeugnis oder über ein eidgenössisches Berufsattest im Fachbereich der lernenden Person oder über eine gleichwertige Qualifikation verfügt.
+<sup>4</sup> In Betrieben, die nur eine lernende Person ausbilden dürfen, kann eine zweite lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der beruflichen Grundbildung eintritt.
 
 <sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
 
@@ -194,7 +183,7 @@ Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesen
 
 <sup>2</sup> Die Berufsbildnerin oder der Berufsbildner hält semesterweise die Leistungen der lernenden Person in der Form von Kompetenznachweisen im Formular «Kompetenzendiagramm» fest.
 
-<sup>3</sup> Diese Kompetenznachweise werden in 3 Stufen ausgedrückt. Die Anzahl Punkte, die pro Leistungsziel und Stufe erreicht werden kann, ist im Bildungsplan festgelegt.
+<sup>3</sup> Für diese Kompetenznachweise gibt es vier Stufen. Die Anzahl Punkte, die pro Leistungsziel und Stufe erreicht werden kann, ist im Bildungsplan festgelegt.[^15]
 
 <sup>4</sup> Die Bewertung nach Absatz 3 fliesst ein in die Bewertung des Qualifikationsbereiches «Berufliche Praxis» (Art. 21 Abs. 1 Bst. a).
 
@@ -202,13 +191,11 @@ Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesen
 
 Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
 
-###### Art. 17 In den überbetrieblichen Kursen
+###### Art. 17[^16] In den überbetrieblichen Kursen
 
-<sup>1</sup> Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der lernenden Person in der Form von Kompetenznachweisen im Formular «Kompetenzendiagramm».
+<sup>1</sup> Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der lernenden Person in der Form von Kompetenznachweisen, ausgedrückt in Punkten; diese Kompetenznachweise werden im Bildungsplan festgelegt.
 
-<sup>2</sup> Diese Kompetenznachweise werden in 3 Stufen ausgedrückt. Die Anzahl Punkte, die pro Leistungsziel und Stufe erreicht werden kann, ist im Bildungsplan festgelegt.
-
-<sup>3</sup> Die Bewertung nach Absatz 2 fliesst ein in die Bewertung des Qualifikationsbereiches «Berufliche Praxis» (Art. 21 Abs. 1 Bst. a).
+<sup>2</sup> Die Bewertung fliesst ein in die Bewertung des Qualifikationsbereichs «Berufliche Praxis» (Art. 21 Abs. 2).
 
 ###### Art. 18 Lernortkooperation im Hinblick auf einen Übertritt <br>in eine EFZ-Bildung
 
@@ -243,7 +230,7 @@ Zum Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung erw
 In der Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie folgt geprüft:
 
 - a. berufliche Praxis: Qualifikationsgespräch im Umfang von 30 Minuten. Dabei werden die Kompetenznachweise des Lehrbetriebs und der überbetrieblichen Kurse und die damit verbundene berufliche Entwicklung der lernenden Person überprüft;
-- b. begleitete fächerübergreifende Arbeit. Die lernende Person schreibt eine Arbeit basierend auf den schulischen Leistungszielen der Fächer «Information/Kommunikation/Administration», «Wirtschaft und Gesellschaft» und «Standardsprache», bewertet werden der Prozess der Erarbeitung, das Produkt und die mündliche Leistung im Umfang von max. 30 Minuten[^5];
+- b. begleitete fächerübergreifende Arbeit. Die lernende Person schreibt eine Arbeit basierend auf den schulischen Leistungszielen der Fächer «Information/Kommunikation/Administration», «Wirtschaft und Gesellschaft» und «Standardsprache», bewertet werden der Prozess der Erarbeitung, das Produkt und die mündliche Leistung im Umfang von max. 30 Minuten;[^17]
 - c.
   schulische Bildung in Form schriftlicher Schlussprüfungen von je 60 Minuten in den Fächern:
   - 1. «Information/Kommunikation/Administration»,
@@ -261,33 +248,37 @@ Das Qualifikationsverfahren ist bestanden, wenn:
 
 <sup>2</sup> Das Prädikat für den Qualifikationsbereich «Berufliche Praxis» ergibt sich aus der Summe der erreichten Punkte
 
-- a. der Kompetenznachweise im Lehrbetrieb;
+- a. der Kompetenznachweise imLehrbetrieb;
 - b. der Kompetenznachweise in den überbetrieblichen Kursen;
 - c. des Qualifikationsgesprächs.
 
 <sup>3</sup>
 
-Die schulische Schlussnote ist das auf eine Dezimalstelle gerundete Mittel folgender einfach gewichteter Noten:
+Die schulische Schlussnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe folgender Noten mit nachstehender Gewichtung:
 
-- a. Note für die «begleitete fächerübergreifende Arbeit»,
-- b. auf eine Dezimalstelle gerundetes Mittel der einfach gewichteten Noten der drei schriftlichen Schlussprüfungen des Qualifikationsbereichs «schulische Bildung»,
-- c. Erfahrungsnote.
+- a. Note für die «begleitete fächerübergreifende Arbeit»: 30 %;
+- b. auf eine Dezimalstelle gerundetes Mittel aus der Summe der einfach gewichteten Noten der drei schriftlichen Schlussprüfungen des Qualifikationsbereichs «Schulische Bildung»: 30 %;
+- c. Erfahrungsnote: 40 %.[^18]
 
-<sup>4</sup> Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe aller Semesterzeugnisnoten der Fächer «Information/Kommunikation/ Administration», «Wirtschaft und Gesellschaft» und «Standardsprache».
+<sup>4</sup> Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der vier Semesterzeugnisnoten der schulischen Bildung.[^19]
 
-###### Art. 22 Wiederholungen
+###### Art. 22[^20] Wiederholungen
 
-<sup>1</sup> Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV. Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit zu wiederholen.
+<sup>1</sup> Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV.
 
-<sup>2</sup> Wird im Falle einer Wiederholung die berufliche Grundbildung um mindestens zwei Semester verlängert, so zählen für den Qualifikationsbereich «Berufliche Praxis» die neuen Beurteilungen des Qualifikationsgesprächs und der Kompetenznachweise im Formular «Kompetenzendiagramm». Wird die berufliche Grundbildung nicht verlängert, so wird für den Qualifikationsbereich «Berufliche Praxis» eine mündliche Ersatzprüfung von 60 Minuten[^6] durchgeführt. Die Ersatzprüfung ersetzt die Kompetenznachweise und das Qualifkationsgespräch.
+<sup>2</sup> Muss ein Qualifikationsbereich wiederholt werden, so ist er unter Vorbehalt von Absatz 3 in seiner Gesamtheit zu wiederholen.
 
-<sup>3</sup> Wird das Qualifikationsverfahren ohne erneuten Besuch der Berufsfachschule wiederholt, so wird die bisherige Erfahrungsnote beibehalten. Wird der schulische Unterricht während mindestens 2 Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote lediglich die neuen Noten.
+<sup>3</sup> Ist die schulische Schlussnote ungenügend, so müssen bei einer ungenügenden Note im Qualifikationsbereich «Schulische Bildung» nur die ungenügenden Fächer wiederholt werden.
+
+<sup>4</sup> Wird im Falle einer Wiederholung die berufliche Grundbildung um mindestens zwei Semester verlängert, so zählen für den Qualifikationsbereich «Berufliche Praxis» die neuen Beurteilungen des Qualifikationsgesprächs und der Kompetenznachweise im Formular «Kompetenzendiagramm». Wird die berufliche Grundbildung nicht verlängert, so wird für den Qualifikationsbereich «Berufliche Praxis» eine mündliche Ersatzprüfung von 45 Minuten durchgeführt. Die Ersatzprüfung ersetzt die Kompetenznachweise und das Qualifikationsgespräch.
+
+<sup>5</sup> Wird das Qualifikationsverfahren ohne erneuten Besuch der Berufsfachschule wiederholt, so wird die bisherige Erfahrungsnote beibehalten. Wird der schulische Unterricht während mindestens zwei Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
 
 ###### Art. 23 Spezialfall
 
 Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen Grundbildung nach dieser Verordnung erworben, so gilt Folgendes:
 
-- a. Anstelle des Qualifikationsbereiches «Berufliche Praxis» tritt eine mündliche Ersatzprüfung von 60 Minuten[^7].
+- a.[^21] Anstelle des Qualifikationsbereichs «Berufliche Praxis» tritt eine mündliche Ersatzprüfung von 45 Minuten.
 - b. Statt der Erfahrungsnote zählt der Qualifikationsbereich «Schulische Bildung» doppelt.
 
 # 9. Abschnitt: Ausweise und Titel
@@ -317,19 +308,26 @@ Die Schweizerische Kommission für Berufsentwicklung und Qualität für Büroass
 - a. 4 Vertreterinnen oder Vertretern der Interessengemeinschaft Kaufmännischer Grundbildung (IGKG Schweiz);
 - b. 2 Vertreterinnen oder Vertretern der Schweizerischen Konferenz kaufmännischer Ausbildungs- und Prüfungsbranchen (SKKAB);
 - c. 2–3 Vertreterinnen oder Vertretern der Schweizerischen Konferenz kaufmännischer Berufsschulen (SKKBS);
-- d. 1 Vertreterin oder 1 Vertreter des Verbands Schweizerischer Handelsschulen (VSH)
+- d.[^22] …
 - e. je mindestens 1 Vertreterin oder 1 Vertreter des Bundes und der Kantone.
 
-<sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
+<sup>2</sup>
 
-<sup>3</sup> Die Kommission konstituiert sich selbst[^8].
+Für die Zusammensetzung gilt überdies:
+
+- a. Eine paritätische Vertretung beider Geschlechter ist anzustreben.
+- b. Die Sprachregionen müssen gebührend vertreten sein.[^23]
+
+<sup>3</sup> Die Kommission konstituiert sich selbst.[^24]
 
 <sup>4</sup>
 
-Die Kommission hat folgende Aufgaben:
+Sie hat insbesondere folgende Aufgaben:
 
-- a. Sie passt den Bildungsplan nach Artikel 10 den wirtschaftlichen, technologischen, ökologischen[^9] und didaktischen Entwicklungen laufend, mindestens aber alle 5 Jahre an. Dabei trägt sie allfälligen neuen organisatorischen Aspekten der beruflichen Grundbildung Rechnung. Die Anpassungen bedürfen der Zustimmung der Vertreterinnen und Vertreter des Bundes und der Kantone.
-- b. Sie beantragt dem SBFI Änderungen dieser Verordnung, sofern die beobachteten Entwicklungen Regelungen dieser Verordnung, namentlich die Kompetenzen nach den Artikeln 4–6 betreffen.
+- a. Sie überprüft diese Verordnung und den Bildungsplan mindestens alle fünf Jahre auf wirtschaftliche, technologische, ökologische und didaktische Entwicklungen; dabei berücksichtigt sie allfällige neue organisatorische Aspekte der beruflichen Grundbildung.
+- b. Beobachtet sie Entwicklungen, die eine Änderung dieser Verordnung erfordern, so ersucht sie die zuständige Organisation der Arbeitswelt, dem SBFI die entsprechende Änderung zu beantragen.
+- c. Beobachtet sie Entwicklungen, die eine Anpassung des Bildungsplans erfordern, so stellt sie der zuständigen Organisation der Arbeitswelt Antrag auf Anpassung des Bildungsplans.
+- d. Sie nimmt Stellung zu den Instrumenten zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität, insbesondere zu den Ausführungsbestimmungen zum Qualifikationsverfahren mit Abschlussprüfung.[^25]
 
 # 11. Abschnitt: Schlussbestimmungen
 
@@ -337,16 +335,41 @@ Die Kommission hat folgende Aufgaben:
 
 Lernende, die ihre Bildung als Büropraktikerin/Büropraktiker oder Büroassistentin/Büroassistent vor dem 1. Januar 2008 begonnen und im Rahmen des SBFI-Pilotprojekts «Zweijährige kaufmännische Grundbildung mit Berufsattest einen kantonalen Ausweis erworben haben, erhalten von der kantonalen Behörde auf Antrag das eidgenössische Berufsattest «Büroassistentin EBA/Büroassistent EBA».
 
+###### Art. 26a[^26] Übergangsbestimmungen zur Änderung vom 20. Juni 2018 und erstmalige Anwendung einzelner geänderter Bestimmungen
+
+<sup>1</sup> Lernende, die ihre Bildung als Büroassistentin oder Büroassistent EBA vor dem Inkrafttreten der Änderung vom 20. Juni 2018 begonnen haben, schliessen sie nach bisherigem Recht ab, längstens jedoch bis zum 31. Dezember 2022.
+
+<sup>2</sup> Kandidierende, die das Qualifikationsverfahren mit Abschlussprüfung für Büroassistentin oder Büroassistent EBA bis zum 31. Dezember 2022 wiederholen, werden nach bisherigem Recht beurteilt. Auf ihren schriftlichen Antrag hin werden sie nach neuem Recht beurteilt.
+
+<sup>3</sup> Die Änderungen in den Artikeln 21, 22 und 23 kommen ab dem 1. Januar 2021 zur Anwendung.
+
 ###### Art. 27 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
 [^2]: SR 412.10
 [^3]: SR 412.101
-[^4]: SR 412.101.241
-[^5]: Fassung vom 5. Mai 2010
-[^6]: Fassung vom 28. November 2011
-[^7]: Fassung vom 28. November 2011
-[^8]: Fassung vom 5. Mai 2010
-[^9]: Fassung vom 5. Mai 2010
+[^4]: Fassung gemäss Ziff. I der V des SBFI vom 20. Juni 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2953).
+[^5]: Fassung gemäss Ziff. I der V des SBFI vom 20. Juni 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2953).
+[^6]: Fassung gemäss Ziff. I der V des SBFI vom 20. Juni 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2953).
+[^7]: Fassung gemäss Ziff. I der V des SBFI vom 20. Juni 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2953).
+[^8]: Fassung gemäss Ziff. I der V des SBFI vom 20. Juni 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2953).
+[^9]: Der Bildungsplan vom 20. Juni 2018 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe von A–Z.
+[^10]: Fassung gemäss Ziff. I der V des SBFI vom 20. Juni 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2953).
+[^11]: SR 412.101.241
+[^12]: Fassung gemäss Ziff. I der V des SBFI vom 20. Juni 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2953).
+[^13]: Fassung gemäss Ziff. I der V des SBFI vom 20. Juni 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2953).
+[^14]: Fassung gemäss Ziff. I der V des SBFI vom 20. Juni 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2953).
+[^15]: Fassung gemäss Ziff. I der V des SBFI vom 20. Juni 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2953).
+[^16]: Fassung gemäss Ziff. I der V des SBFI vom 20. Juni 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2953).
+[^17]: Fassung vom 5. Mai 2010
+[^18]: Fassung gemäss Ziff. I der V des SBFI vom 20. Juni 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2953).
+[^19]: Fassung gemäss Ziff. I der V des SBFI vom 20. Juni 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2953).
+[^20]: Fassung gemäss Ziff. I der V des SBFI vom 20. Juni 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2953).
+[^21]: Fassung gemäss Ziff. I der V des SBFI vom 20. Juni 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2953).
+[^22]: Aufgehoben durch Ziff. I der V des SBFI vom 20. Juni 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 2953).
+[^23]: Fassung gemäss Ziff. I der V des SBFI vom 20. Juni 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2953).
+[^24]: Fassung vom 5. Mai 2010
+[^25]: Fassung gemäss Ziff. I der V des SBFI vom 20. Juni 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2953).
+[^26]: Eingefügt durch Ziff. I der V des SBFI vom 20. Juni 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2953).

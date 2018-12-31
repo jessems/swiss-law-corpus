@@ -4,25 +4,23 @@ sr: "412.101.220.59"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/666"
 title: "Ordonnance du SEFRI du 11 juillet 2007 sur la formation professionnelle initiale d'assistante de bureau/assistant de bureau avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/666/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-666-20130101-fr-xml.xml"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/666/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-666-20190101-fr-xml-1.xml"
 format: "akn"
 ---
 
 412.101.220.59
 
-Ordonnance du SEFRI**<sup>[^1]</sup>**<br>sur la formation professionnelle initiale<br>Assistante de bureau/Assistant de bureau avec attestation fédérale de formation professionnelle (AFP)
+Ordonnance du SEFRI**<sup>[^1]</sup>**<br>sur la formation professionnelle initiale<br>d’assistante de bureau/assistant de bureau avec attestation fédérale de formation professionnelle (AFP)**[^2]***
 
-du 11 juillet 2007 (Etat le 1<sup>er</sup> janvier 2013)
+du 11 juillet 2007 (Etat le 1<sup>er</sup> janvier 2019)
 
-| 68103 | Assistante de bureau AFP/Assistant de bureau AFP |
+| 68103 | Assistante de bureau AFP/Assistant de bureau AFP Büroassistentin EBA/Büroassistent EBA Assistente d’ufficio CFP |
 |---|---|
-|  | Büroassistentin EBA/Büroassistent EBA |
-|  | Assistente d’ufficio CFP |
 
 Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)[^2], <br>vu l’art. 12 de l’ordonnance correspondante du 19 novembre 2003 (OFPr)[^3],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)[^3], <br>vu l’art. 12 de l’ordonnance correspondante du 19 novembre 2003 (OFPr)[^4],
 
 arrête:
 
@@ -58,7 +56,7 @@ Les assistants de bureau AFP maîtrisent notamment les activités suivantes et s
 
 Les compétences professionnelles concernent les connaissances et les aptitudes relatives aux domaines suivants:
 
-- a. contact avec la clientèle;
+- a.[^5] communication dans l’entreprise et contact avec la clientèle;
 - b. élaboration de documents;
 - c. activités dans le cadre de processus de travail;
 - d. planification des délais;
@@ -67,29 +65,25 @@ Les compétences professionnelles concernent les connaissances et les aptitudes 
 - g. connaissance du contexte économique et social;
 - h. maîtrise de la langue principale et des différentes formes de communication.
 
-###### Art. 5 Compétences méthodologiques
+###### Art. 5[^6] Compétences méthodologiques
 
 Les compétences méthodologiques concernent les connaissances et les aptitudes relatives aux domaines suivants:
 
-- a. méthodes de travail/gestion des sources d’information;
-- b. techniques de présentation;
-- c. définition d’objectifs et de priorités.
+- a. travail efficace et systématique;
+- b. approche et action interdisciplinaires;
+- c. aptitude au conseil et à la négociation;
+- d. présentation efficace.
 
-###### Art. 6 Compétences sociales et personnelles
+###### Art. 6[^7] Compétences sociales et personnelles
 
 Les compétences sociales et personnelles concernent les connaissances et les aptitudes relatives aux domaines suivants:
 
-- a. identification et analyse de ses propres capacités;
+- a. disposition à la performance;
 - b. capacité à communiquer;
-- c. capacité à gérer les conflits et les critiques;
-- d. souci de satisfaire la clientèle;
-- e. volonté d’apprendre;
-- f. motivation/goût du travail;
-- g. autonomie;
-- h. aptitude au travail en équipe/collaboration;
-- i. comportement économique et écologique;
-- j. civilité/présentation;
-- k. conscience professionnelle/respect des délais/exécution des tâches.
+- c. aptitude au travail en équipe;
+- d. civilité;
+- e. aptitude à l’apprentissage;
+- f. conscience écologique.
 
 # Section 3 Sécurité au travail, protection de la santé et protection <br>de l’environnement
 
@@ -105,9 +99,9 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 
 <sup>1</sup> La formation à la pratique professionnelle s’étend sur toute la durée de la formation professionnelle initiale, en moyenne à raison de 3 jours et demi par semaine.
 
-<sup>2</sup> L’enseignement obligatoire dispensé à l’école professionnelle comprend 820 périodes d’enseignement. Parmi celles-ci, 100 périodes sont consacrées à l’enseignement du sport.
+<sup>2</sup> L’enseignement obligatoire dispensé à l’école professionnelle comprend 820 périodes d’enseignement. Parmi celles-ci, 80 périodes sont consacrées à l’enseignement du sport.[^8]
 
-<sup>3</sup> Les cours interentreprises comprennent au total 4 jours de cours au minimum et 6 au maximum, à raison de 8 heures de cours par jour.
+<sup>3</sup> Les cours interentreprises comprennent 7 jours de cours, à raison de 8 heures de cours par jour.[^9]
 
 ###### Art. 9 Langue d’enseignement
 
@@ -119,7 +113,7 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 
 ###### Art. 10 Plan de formation
 
-<sup>1</sup> Un plan de formation, élaboré par l’organisation compétente du monde du travail et approuvé par le SEFRI, est disponible au moment de l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^10] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.[^11]
 
 <sup>2</sup>
 
@@ -143,7 +137,7 @@ En outre, le plan de formation fixe:
 
 ###### Art. 11 Culture générale
 
-<sup>1</sup> L’enseignement de la culture générale est régi par les contenus et les objectifs de la culture générale définis dans l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^4].
+<sup>1</sup> L’enseignement de la culture générale est régi par les contenus et les objectifs de la culture générale définis dans l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^12].
 
 <sup>2</sup> L’enseignement de la culture générale se base sur le profil spécifique à la profession d’assistant de bureau AFP en tenant compte des besoins et expériences requis pour cette profession; les contenus sont précisés dans le plan de formation.
 
@@ -156,31 +150,26 @@ Les contenus de l’enseignement de la culture générale sont transmis dans les
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
-###### Art. 12 Exigences minimales posées aux formateurs
+###### Art. 12 Exigences posées aux formateurs[^13]
 
-Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, let. a et b, OFPr, sont remplies par:
+Les personnes ci-après remplissent les exigences posées aux formateurs:[^14]
 
 - a. les employés de commerce titulaires d’un CFC et justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation;
 - b. les personnes de professions apparentées titulaires d’un CFC et justifiant des connaissances professionnelles requises propres aux assistants de bureau AFP et d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation;
 - c. les personnes titulaires d’un titre correspondant du niveau de la formation professionnelle supérieure (degré tertiaire);
 - d. les personnes titulaires d’un diplôme correspondant d’une haute école (degré tertiaire) et justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation.
 
-###### Art. 13 Nombre maximal de personnes en formation
+###### Art. 13[^15] Nombre maximal de personnes en formation
 
-<sup>1</sup>
+<sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.
 
-Une personne peut être formée dans une entreprise si:
+<sup>2</sup> Une autre personne peut être formée pour chaque professionnel supplémentaire occupé à 100 % ou pour chaque groupe supplémentaire de deux professionnels occupés chacun au moins à 60 %.
 
-- a. un formateur qualifié à cette fin est occupé à 100 %, ou
-- b. deux formateurs qualifiés à cette fin sont occupés chacun au moins à 60 %.
+<sup>3</sup> Sont réputés professionnels les titulaires d’un certificat fédéral de capacité, d’une attestation fédérale de formation professionnelle ou d’une qualification équivalente dans le domaine de la personne en formation.
 
-<sup>2</sup> Lorsqu’une personne entre dans sa dernière année de formation professionnelle initiale, une seconde personne peut commencer sa formation.
+<sup>4</sup> Dans les entreprises qui ne sont autorisées à former qu’une seule personne, une seconde personne peut commencer sa formation si la première entame sa dernière année de formation professionnelle initiale.
 
-<sup>3</sup> Une autre personne peut être formée pour chaque professionnel occupé à 100 % ou pour chaque groupe de deux professionnels occupés chacun au moins à 60 % dans l’entreprise.
-
-<sup>4</sup> Sont réputés professionnels les titulaires d’un certificat fédéral de capacité ou d’une attestation fédérale de formation professionnelle dans le domaine de formation correspondant ou les titulaires d’une qualification équivalente.
-
-<sup>5</sup> Dans des cas particuliers, les autorités cantonales peuvent autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
+<sup>5</sup> Dans des cas particuliers, l’autorité cantonale peut autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
 
 # Section 7 Dossier de formation, dossier des prestations et coopération <br>entre les lieux de formation
 
@@ -194,7 +183,7 @@ La personne en formation constitue un dossier de formation dans lequel elle insc
 
 <sup>2</sup> Le formateur consigne chaque semestre les prestations de la personne en formation dans le formulaire «Diagramme de compétences» sous la forme de contrôles de compétence.
 
-<sup>3</sup> Ces contrôles de compétence comportent trois niveaux. Le nombre de points qui peut être obtenu par objectif évaluateur et par niveau est défini dans le plan de formation.
+<sup>3</sup> Ces contrôles de compétence comportent 4 niveaux. Le nombre de points qui peut être obtenu par objectif évaluateur et par niveau est défini dans le plan de formation.[^16]
 
 <sup>4</sup> L’évaluation au sens de l’al. 2 est prise en compte pour l’évaluation du domaine de qualification «pratique professionnelle» (art. 21, al. 1, let. a).
 
@@ -202,15 +191,11 @@ La personne en formation constitue un dossier de formation dans lequel elle insc
 
 Les prestataires de la formation scolaire et ceux de la formation initiale en école documentent les prestations de la personne en formation dans les domaines enseignés et ils établissent un bulletin à son intention au terme de chaque semestre.
 
-###### Art. 17 Cours interentreprises
+###### Art. 17[^17] Cours interentreprises
 
-<sup>1</sup> Les prestataires des cours interentreprises documentent les prestations de la personne en formation dans le formulaire «Diagramme de compétences» sous la forme de contrôles de compétence.
+<sup>1</sup> Les prestataires des cours interentreprises documentent les prestations de la personne en formation sous la forme de contrôles de compétence, exprimés en points; ces contrôles sont définis dans le plan de formation.
 
-<sup>2</sup> Ces contrôles de compétence comportent trois niveaux.
-
-Le nombre de points qui peut être obtenu par objectif évaluateur et par niveau est défini dans le plan de formation.
-
-<sup>3</sup> L’évaluation au sens de l’al. 2 est prise en compte pour l’évaluation du domaine de qualification «pratique professionnelle» (art. 21, al. 1, let. a).
+<sup>2</sup> L’évaluation des contrôles de compétence est prise en compte pour l’évaluation du domaine de qualification «pratique professionnelle» (art. 21, al. 2).
 
 ###### Art. 18 Coopération entre les lieux de formation en vue de l’intégration dans une formation CFC
 
@@ -245,7 +230,7 @@ Est admise à la procédure de qualification la personne qui a suivi la formatio
 L’examen final porte sur les domaines de qualification ci-après selon les modalités suivantes:
 
 - a. pratique professionnelle: entretien de qualification d’une durée de 30 minutes. Cet entretien porte, d’une part, sur les contrôles de compétence réalisés par l’entreprise formatrice et dans le cadre des cours interentreprises et, d’autre part, sur le développement professionnel de la personne en formation qui en découle;
-- b. travail interdisciplinaire avec encadrement. La personne en formation rédige un travail en se basant sur les objectifs évaluateurs scolaires des disciplines «information/communication/administration», «économie et société» et «langue principale», l’évaluation portant sur le processus d’élaboration, le produit final et la prestation orale d’une durée maximale de 30 minutes[^5];
+- b. travail interdisciplinaire avec encadrement. La personne en formation rédige un travail en se basant sur les objectifs évaluateurs scolaires des disciplines «information/communication/administration», «économie et société» et «langue principale», l’évaluation portant sur le processus d’élaboration, le produit final et la prestation orale d’une durée maximale de 30 minutes[^18];
 - c.
   formation scolaire sous la forme d’un examen final écrit d’une durée de 60 minutes dans chacune des disciplines suivantes:
   - 1. information/communication/administration,
@@ -266,27 +251,31 @@ L’examen final porte sur les domaines de qualification ci-après selon les mod
 
 <sup>3</sup>
 
-La note scolaire finale correspond à la moyenne, arrondie à la première décimale, des notes de coefficient 1 suivantes:
+La note scolaire finale correspond à la moyenne, arrondie à la première décimale, des notes ci-après pondérées de la manière suivante:
 
-- a. note pour le «travail interdisciplinaire avec encadrement»;
-- b. moyenne, arrondie à la première décimale, des notes de coefficient 1 obtenues dans le cadre des trois examens finaux écrits du domaine de qualification «formation scolaire»;
-- c. note d’expérience.
+- a. la note du «travail interdisciplinaire avec encadrement»: 30 %;
+- b. la moyenne, arrondie à la première décimale, des notes de coefficient 1 obtenues dans le cadre des trois examens finaux écrits du domaine de qualifi-cation «formation scolaire»: 30 %;
+- c. la note d’expérience: 40 %.[^19]
 
-<sup>4</sup> La note d’expérience correspond à la moyenne, arrondie à une note entière ou à une demi-note, des notes des bulletins semestriels obtenues dans les disciplines «information/communication/administration», «économie et société» et «langue principale».
+<sup>4</sup> La note d’expérience correspond à la moyenne, arrondie à une note entière ou à une demi-note, des quatre notes semestrielles de la formation scolaire.[^20]
 
-###### Art. 22 Répétitions
+###### Art. 22[^21] Répétitions
 
-<sup>1</sup> La répétition de la procédure de qualification est régie par l’art. 33 OFPr. Si un domaine de qualification doit être répété, il doit l’être dans sa globalité.
+<sup>1</sup> La répétition de la procédure de qualification est régie par l’art. 33 OFPr.
 
-<sup>2</sup> Pour les personnes qui répètent la procédure de qualification et suivent à nouveau la formation professionnelle initiale pendant 2 semestres au minimum, les nouvelles évaluations de l’entretien de qualification et des contrôles de compétence consignées dans le formulaire «Diagramme de compétences» sont prises en compte pour le domaine de qualification «pratique professionnelle». Si la formation n’est pas prolongée, un examen de remplacement orale de 60 minutes[^6] est organisé pour le domaine de qualification «pratique professionnelle». Cet examen remplace les contrôles de compétence et l’entretien de qualification.
+<sup>2</sup> Si un domaine de qualification doit être répété, il doit l’être dans sa globalité sous réserve de l’al. 3.
 
-<sup>3</sup> Pour les personnes qui répètent la procédure de qualification et qui ne fréquentent plus l’école professionnelle, l’ancienne note d’expérience est prise en compte. Pour les personnes qui suivent à nouveau l’enseignement scolaire pendant 2 semestres au minimum, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.
+<sup>3</sup> Si la note scolaire finale est insuffisante et que la note du domaine de qualification «formation scolaire» est insuffisante, seules les disciplines où les prestations ont été insuffisantes doivent être répétées.
+
+<sup>4</sup> Pour les personnes qui répètent la procédure de qualification et suivent à nouveau la formation professionnelle initiale pendant 2 semestres au minimum, les nouvelles évaluations de l’entretien de qualification et des contrôles de compétence consignées dans le formulaire «Diagramme de compétences» sont prises en compte pour le domaine de qualification «pratique professionnelle». Si la formation n’est pas prolongée, un examen de remplacement oral de 45 minutes est organisé pour le domaine de qualification «pratique professionnelle». Cet examen remplace les contrôles de compétence et l’entretien de qualification.
+
+<sup>5</sup> Pour les personnes qui répètent l’examen final et qui ne suivent plus l’enseignement scolaire, l’ancienne note d’expérience est prise en compte. Pour les personnes qui suivent à nouveau l’enseignement scolaire pendant 2 semestres au minimum, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.
 
 ###### Art. 23 Cas particulier
 
 Pour les personnes qui ont suivi la formation préalable hors du cadre de la formation professionnelle initiale régie par la présente ordonnance, les dispositions suivantes s’appliquent:
 
-- a. un examen de remplacement orale de 60 minutes[^7] est substitué au domaine de qualification «pratique professionnelle»;
+- a.[^22] un examen oral de 45 minutes remplace le domaine de qualification «pratique professionnelle»;
 - b. le domaine de qualification «formation scolaire» remplace la note d’expérience et compte double.
 
 # Section 9 Certificat et titre
@@ -316,19 +305,26 @@ La Commission suisse pour le développement professionnel et la qualité de la f
 - a. quatre représentants de la Communauté d’intérêts Formation commerciale de base Suisse (CIFC Suisse);
 - b. deux représentants de la Conférence suisse des branches commerciales de formation et d’examen (CSBCF);
 - c. deux à trois représentants de la Conférence suisse des écoles professionnelles commerciales (CSEPC);
-- d. un représentant de l’association «Verband Schweizerischer Handelsschulen» (VSH);
+- d.[^23] …
 - e. au moins un représentant de la Confédération et au moins un représentant des cantons.
 
-<sup>2</sup> Les régions linguistiques sont représentées équitablement.
+<sup>2</sup>
 
-<sup>3</sup> La commission s’auto-constitue[^8].
+La composition de la commission doit également:
+
+- a. tendre à une représentation paritaire des sexes;
+- b. garantir une représentation équitable des régions linguistiques.[^24]
+
+<sup>3</sup> La commission se constitue elle-même.[^25]
 
 <sup>4</sup>
 
-La commission est chargée des tâches suivantes:
+Elle est notamment chargée des tâches suivantes:
 
-- a. adapter régulièrement, au moins tous les 5 ans, le plan de formation décrit à l’art. 10 aux développements économiques, technologiques, écologiques[^9] et didactiques. Intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale. Toute modification requiert l’approbation des représentants de la Confédération et des cantons;
-- b. proposer au SEFRI toute modification de la présente ordonnance induite par des développements constatés, pour autant que ceux-ci touchent aux dispositions de la présente ordonnance, notamment à celles concernant les compétences décrites aux art. 4 à 6.
+- a. examiner la présente ordonnance et le plan de formation au moins tous les 5 ans en fonction des développements économiques, technologiques, écologiques et didactiques; intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale;
+- b. identifier les développements qui requièrent une modification de l’ordonnance et demander à l’organisation du monde du travail compétente de proposer au SEFRI les modifications voulues;
+- c. identifier les développements qui requièrent une adaptation du plan de formation et proposer à l’organisation du monde du travail compétente d’effectuer les adaptations voulues;
+- d. prendre position sur les instruments servant à garantir et à mettre en œuvre la formation professionnelle initiale et à en promouvoir la qualité, en particulier les dispositions d’exécution relatives à la procédure de qualification avec examen final.[^26]
 
 # Section 11 Dispositions finales
 
@@ -336,16 +332,42 @@ La commission est chargée des tâches suivantes:
 
 Toute personne qui a commencé sa formation de Büropraktikerin/Büropraktiker ou d’assistante de bureau/assistant de bureau avant le 1<sup>er</sup> janvier 2008 et obtenu un titre cantonal dans le cadre du projet pilote du SEFRI visant à mettre sur pied une formation commerciale de base sur deux ans sanctionnée par une attestation fédérale se voit délivrer l’attestation fédérale de formation professionnelle d’assistante de bureau AFP/assistant de bureau AFP après avoir déposé une demande auprès de l’autorité cantonale compétente.
 
+###### Art. 26a[^27] Dispositions transitoires relatives à la modification du 20 juin 2018 et première application de dispositions particulières modifiées
+
+<sup>1</sup> Les personnes qui ont commencé leur formation d’assistant de bureau avec AFP avant l’entrée en vigueur de la modification du 20 juin 2018 l’achèvent selon l’ancien droit, mais au plus tard le 31 décembre 2022.
+
+<sup>2</sup> Les candidats qui répètent la procédure de qualification avec examen final d’assistant de bureau avec AFP jusqu’au 31 décembre 2022 voient leurs prestations appréciées selon l’ancien droit. Sur demande écrite, ils sont évalués selon le nouveau droit.
+
+<sup>3</sup> Les modifications des art. 21, 22 et 23 sont applicables au 1<sup>er</sup> janvier 2021.
+
 ###### Art. 27 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2008.
 
-[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-[^2]: RS 412.10
-[^3]: RS 412.101
-[^4]: RS 412.101.241
-[^5]: Version du 5 mai 2010
-[^6]: Version du 28 novembre 2011
-[^7]: Version du 28 novembre 2011
-[^8]: Version du 5 mai 2010
-[^9]: Version du 5 mai 2010
+[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^2]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^3]: RS 412.10
+[^4]: RS 412.101
+[^5]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 juin 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2953).
+[^6]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 juin 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2953).
+[^7]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 juin 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2953).
+[^8]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 juin 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2953).
+[^9]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 juin 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2953).
+[^10]: Le plan de formation du 20 juin 2018 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^11]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 juin 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2953).
+[^12]: RS 412.101.241
+[^13]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 juin 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2953).
+[^14]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 juin 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2953).
+[^15]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 juin 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2953).
+[^16]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 juin 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2953).
+[^17]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 juin 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2953).
+[^18]: Version du 5 mai 2010
+[^19]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 juin 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2953).
+[^20]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 juin 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2953).
+[^21]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 juin 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2953).
+[^22]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 juin 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2953).
+[^23]: Abrogée par le ch. I de l’O du SEFRI du 20 juin 2018, avec effet au 1er janv. 2019 (RO 2018 2953).
+[^24]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 juin 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2953).
+[^25]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 juin 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2953).
+[^26]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 juin 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2953).
+[^27]: Introduit par le ch. I de l’O du SEFRI du 20 juin 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2953).
