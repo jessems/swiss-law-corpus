@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Verordnung des WBF vom 22. September 1997 über die biologische Landwirtschaft"
 lang: "en"
-version: "2018-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20180401/en/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20180401-en-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20190101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20190101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,14 +15,14 @@ provided for information purposes only and has no legal force.
 
 EAER Ordinance
 on Organic Farming
-of 22 September 1997 (Status as of 1 April 2018)
+of 22 September 1997 (Status as of 1 January 2019)
 
 The Federal Department of Economic Affairs, Education and Research (EAER)1,
-on the basis of Articles 11 paragraph 2, 12 paragraph 2, 13 paragraph 3bis, 15
-paragraph 2, 16a paragraphs 1–4, 16h, 16k paragraphs 1 and 2bis, 16n paragraph 1,
-17 paragraph 2, 23 paragraph 1, 23a paragraph 1, 30d paragraph 3 and 33a
-paragraph 3 of the Organic Farming Ordinance of 22 September 19972,
-in agreement with the Federal Department of Home Affairs, (FDFA)3
+on the basis of Articles 11 paragraph 2, 12 paragraph 2, 13 paragraph 3bis,
+15 paragraph 2, 16a paragraphs 1–4, 16h, 16k paragraphs 1 and 2bis, 16n
+paragraph 1, 17 paragraph 2, 23 paragraph 1, 23a paragraph 1, 30d paragraph 3
+and 33a paragraph 3 of the Organic Farming Ordinance of 22 September 19972,
+in agreement with the Federal Department of Home Affairs (FDFA),3
 ordains:
 
 Section 1
@@ -33,7 +33,7 @@ Art. 15
 
 Plant protection products
 
-The plant protection products authorised for used in organic farming and the special
+The plant protection products authorised for uses in organic farming and the special
 directions for their use are laid down in Annex 1.
 Art. 2
 
@@ -50,17 +50,17 @@ has been made throughout the text.
 2
 SR 910.18
 3
-Amended by No I of the EAER Ordinance of 18 Oct. 2017, in force since Jan. 2018
+Amended by No I of the EAER O of 18 Oct. 2017, in force since 1 Jan. 2018
 (AS 2017 6349).
 4
-Inserted by No I of the EAER Ordinance of 7 Nov. 2001, in force since 1 Jan. 2002
+Inserted by No I of the EAER O of 7 Nov. 2001, in force since 1 Jan. 2002
 (AS 2002 228).
 5
-Amended by No I of the EAER Ordinance of 1 Sept. 2016, in force since 1 Oct. 2016
+Amended by No I of the EAER O of 1 Sept. 2016, in force since 1 Oct. 2016
 (AS 2016 3183).
 6
-Term in accordance with No I of the EAER Ordinance of 13 March 2001, in force since
-1. Apr. 2001 (AS 2001 1322). This amendment has been made throughout the text.
+Term in accordance with No I of the EAER O of 13 March 2001, in force since
+1 April 2001 (AS 2001 1322). This amendment has been made throughout the text.
 
 1
 
@@ -74,8 +74,8 @@ Use of products and substances under Article 16j paragraph 2 letter b
 and c of the Organic Farming Ordinance in processing foodstuffs
 
 1 The following may be used for processing foodstuffs, with the exception of yeast
-
 and wine:8
+
 a.9 products and substances laid down in Annex 3;
 b.
 
@@ -85,8 +85,7 @@ additives, must be listed in Annex 3 Section A;
 
 c.10 Products and substances laid down in Article 2 paragraph 1 letter b and c of
 the FDHA Flavourings Ordinance of 16 December 201611 which are listed
-as ‘natural flavouring substances’ or ‘flavouring preparations’ under Article
-10 of the Flavourings Ordinance;
+as «natural flavouring substances» or «flavouring preparations» under Article 10 of the Flavourings Ordinance;
 d.
 
 drinking water and salts (mainly of sodium or potassium chloride), which
@@ -114,7 +113,29 @@ the column for the additive code, shall not be included as ingredients of agricu
 
 3 This applies without prejudice to the provisions of the legislation on foodstuffs.
 
+7
+8
+9
+10
+11
+
+2
+
+Amended by No I of the EAER O of 18 Nov. 2009, in force since 1 Jan. 2010
+(AS 2009 6337).
+Amended by No I of the EAER O of 31 Oct. 2012, in force since 1 Jan. 2013
+(AS 2012 6357).
+Amended by No I of the EAER O of 31 Oct. 2012, in force since 1 Jan. 2013
+(AS 2012 6357).
+Amended by No I of the EAER O of 18 Oct. 2017, in force since 1 Jan. 2018
+(AS 2017 6349).
+SR 817.022.41
+
+Organic Farming. EAER O
+
 Art. 3a12
+
+910.181
 
 Use of products and substances under Article 16j paragraph 2 letter b
 and c of the Organic Farming Ordinance in the processing of yeast
@@ -122,31 +143,6 @@ and c of the Organic Farming Ordinance in the processing of yeast
 1 The following substances may be used for the production, preparation and formu-
 
 lation of organic yeast:13
-7
-8
-9
-10
-11
-12
-
-2
-
-Amended by No I of the EAER Ordinance of 18 Nov. 2009, in force since 1 Jan. 2010
-(AS 2001 1322). This amendment is included in the whole ordinance).
-Amended by No I of the EAER Ordinance of 31 Oct. 2012, in force since 1 Jan. 2013
-(AS 2012 6357).
-Amended by No I of the EAER Ordinance of 31 Oct. 2012, in force since 1 Jan. 2013
-(AS 2012 6357).
-Amended by No I of the EAER Ordinance of 18 Oct. 2017, in force since Jan. 2018
-(AS 2017 6349).
-SR 817.022.41
-Inserted by No I of the EAER Ordinance of 18 Nov. 2009, in force since 1 Jan. 2010
-(AS 2009 6337).
-
-Organic Farming. EAER Ordinance
-
-910.181
-
 a.14 substances laid down in Annex 3a;
 b.
 
@@ -162,19 +158,19 @@ Use of products and substances in accordance with Article 16j para
 paragraph 2 letter b and c of the Organic Farming Ordinance in the
 production of wine
 
-Products and substances laid down in Annex 3b Section A may be used for the
-production of wine.
+Products and substances laid down in Annex 3b may be used for the production of
+wine.
 Art. 3c16
 
 Oenological practices and processes
 
-1 Oenological practices and processes shall be permitted subject to paragraphs 2-4 if
+1 Oenological practices and processes shall be permitted if they are authorised under
 
-they are authorised under Annex 9 of the FDHA Ordinance of 16 December 201617
-on Beverages.
+Annex 9 of the FDHA Ordinance of 16 December 201617 on Beverages and if the
+substances used are authorised under Annex 3b.
 2 The use of the following oenological practices and processes shall be permitted
-
 only under the following conditions:
+
 a.
 
 In the case of thermal processes in accordance with Annex 9 paragraph 2 of
@@ -188,16 +184,35 @@ Beverages, the pore size must not be smaller than 0.2 micrometres.
 
 3 The use of the following oenological practices and processes shall be prohibited:
 
+a.
+
+12
 13
 14
 15
 16
 17
 
-a.
-
 partial cold concentration in accordance with Annex 9 paragraph 14 letter B
-number 1c of the FDHA Ordinance on Beverages;
+number 1 letter c of the FDHA Ordinance on Beverages;
+
+Inserted by No I of the EAER O of 18 Nov. 2009, in force since 1 Jan. 2010
+(AS 2009 6337).
+Amended by No I of the EAER O of 31 Oct. 2012, in force since 1 Jan. 2013
+(AS 2012 6357).
+Amended by No I of the EAER O of 31 Oct. 2012, in force since 1 Jan. 2013
+(AS 2012 6357).
+Inserted by No I of the EAER O of 31 Oct. 2012 (AS 2012 6357). Amended by No I of
+the EAER O of 31 Oct. 2018, in force since 1 Jan. 2019 (AS 2018 4367).
+Inserted by No I of the EAER O of 31 Oct. 2012 (AS 2012 6357). Amended by No I of
+the EAER O of 31 Oct. 2018, in force since 1 Jan. 2019 (AS 2018 4367).
+SR 817.022.12
+
+3
+
+910.181
+
+General Support for Agriculture
 
 b.
 
@@ -214,22 +229,7 @@ d.
 partial dealcoholisation of wine in accordance with Annex 9 paragraph 37
 of the FDHA Ordinance on Beverages;
 
-Amended by No I of the EAER Ordinance of 31 Oct. 2012, in force since 1 Jan. 2013
-(AS 2012 6357).
-Amended by No I of the EAER Ordinance of 31 Oct. 2012, in force since 1 Jan. 2013
-(AS 2012 6357).
-Inserted by No I of the EAER Ordinance of 31 Oct. 2012, in force since 1 Jan. 2013
-(AS 2012 6357).
-Inserted by No I of the EAER Ordinance of 31 Oct. 2012 (AS 2012 6357). Amended by
-No I of the EAER Ordinance of 18 Oct. 2017, in force since Jan. 2018 (AS 2017 6349).
-SR 817.022.12
-
-3
-
-910.181
 e.
-
-General Support for Agriculture
 
 cation exchange process for tartrate stabilisation of the wine in accordance
 with Annex 9 paragraph 40 of the FDHA Ordinance on Beverages
@@ -250,7 +250,7 @@ outside the list of countries
 
 The certification bodies and inspection authorities recognised under Article 23a of
 the Organic Farming Ordinance are listed in Annex 4a.
-Art. 4abis19
+Art. 4abis 19
 
 Species-related requirements for organic stockfarming
 
@@ -266,6 +266,12 @@ Prohibited animal feed additives, technical aids and
 processing methods
 
 1 The following animal feed additives and technical aids shall be prohibited:
+
+18
+19
+20
+
+4
 
 a.
 
@@ -283,6 +289,17 @@ d.
 
 amino acids and their salts and similar products;
 
+Inserted by No I of the EAER O of 18 Oct. 2017, in force since 1 Jan. 2018
+(AS 2017 6349).
+Originally Art. 4a. Inserted by No I of the EAER O of 23 Aug. 2000, in force since
+1 Jan. 2001 (AS 2000 2508).
+Originally Art. 4abis. Inserted by No I of the EAER O of 31 Oct. 2012, in force since
+1 Jan. 2013 (AS 2012 6357).
+
+Organic Farming. EAER O
+
+910.181
+
 e.
 
 non-protein nitrogen compounds (NPN-compounds);
@@ -293,31 +310,10 @@ substances and production methods which could be misleading with regard
 to the actual quality of the product.
 
 2 Where no natural sources are available, chemically synthesised additives which are
-
 essential for a required ration composition shall be permitted.
-
-18
-19
-
-20
-
-4
-
-Inserted by No I of the EAER Ordinance of 18 Oct. 2017, in force since Jan. 2018
-(AS 2017 6349).
-Originally Art. 4a. Inserted by No I of the EAER Ordinance of 23 Aug. 2000, in force
-since 1 Jan. 2001
-(AS 2000 2508).
-Originally Art. 4abis. Inserted by No I of the EAER Ordinance of 31 Oct. 2012, in force
-since 1 Jan. 2013 (AS 2012 6357).
-
-Organic Farming. EAER Ordinance
-
-910.181
-
 3 Extraction with organic solvents except for ethanol, hydrogenation and refining by
-
 a chemical process shall be prohibited.
+
 Art. 4b21
 
 Use of animal feed materials and animal feed additives
@@ -371,15 +367,14 @@ Cleaning agents and disinfectants
 
 The cleaning agents and disinfectants laid down in Annex 8 shall be authorised for
 use in organic stockfarming.
-
 21
 22
 23
 
-Inserted by No I of the EAER Ordinance of 23 Aug. 2000 (AS 2000 2508). Amended by
-No I of the EAER Ordinance of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6357).
+Inserted by No I of the EAER O of 23 Aug. 2000 (AS 2000 2508). Amended by No I of
+the EAER O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6357).
 SR 916.307
-Inserted by No I of the EAER Ordinance of 23 Aug. 2000, in force since 1 Jan. 2001
+Inserted by No I of the EAER O of 23 Aug. 2000, in force since 1 Jan. 2001
 (AS 2000 2508).
 
 5
@@ -417,10 +412,9 @@ Principle of total organic production
 1 When an operator runs several apiaries in the same area, all the units must comply
 
 with the requirements of this Ordinance.
-2 Individual apiaries may be kept on sites which do not comply with the require-
-
-ments laid down in Article 10, provided that the other provisions are fulfilled. Their
+2 Individual apiaries may be kept on sites which do not comply with the requirements laid down in Article 10, provided that the other provisions are fulfilled. Their
 products may not be labelled as organic products.
+
 Art. 7
 
 Conversion
@@ -434,21 +428,19 @@ with reference to being under conversion to organic farming is not permitted.
 ments laid down in Article 16.
 
 24
-
 25
 26
 
 6
 
-Inserted by No I of the EAER Ordinance of 18 Nov. 2009 (AS 2009 6337). Repealed by
-No I of the EAER Ordinance of 27 Oct. 2010, with effect from 1 Jan. 2011
-(AS 2010 5863).
-Inserted by No I of the EAER Ordinance of 29 Oct. 2014, in force since 1 Jan. 2015
+Inserted by No I of the EAER O of 18 Nov. 2009 (AS 2009 6337). Repealed by No I of
+the EAER O of 27 Oct. 2010, with effect from 1 Jan. 2011 (AS 2010 5863).
+Inserted by No I of the EAER O of 29 Oct. 2014, in force since 1 Jan. 2015
 (AS 2014 3979).
-Inserted by No I of the EAER Ordinance of 7 Nov. 2001, in force since 1 Jan. 2002
+Inserted by No I of the EAER O of 7 Nov. 2001, in force since 1 Jan. 2002
 (AS 2002 228).
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
 Art. 8
 
@@ -461,7 +453,6 @@ Origin of the bees
 to local conditions, their vitality and their resistance to disease. Preference shall be
 given to the use of European breeds of Apis mellifera and their local ecotypes.
 2 For the renovation of the apiaries 10 per cent per year of the queen bees and
-
 swarms not complying with this Ordinance can be incorporated into the organicproduction unit provided that the queen bees and swarms are placed in hives with
 combs or comb foundations coming from organic-production units. In this case, the
 conversion period does not apply.
@@ -470,12 +461,11 @@ conversion period does not apply.
 may be kept on an organic holding provided they are placed in hives with combs or
 comb foundations coming from organic production units. In this case, the conversion
 period does not apply.28
-3 In case of high mortality of animals caused by health or catastrophic circumstanc-
-
-es, with the prior written agreement of the certification body, an apiary may be
+3 In case of high mortality of animals caused by health or catastrophic circumstances, with the prior written agreement of the certification body, an apiary may be
 reconstituted by the acquisition of conventional colonies, when colonies which
 comply with the provisions of this Ordinance are not available; in this case the
 conversion period of one year applies.29
+
 Art. 9
 
 Siting of the apiaries
@@ -488,12 +478,12 @@ sources consist essentially of organically produced crops and/or spontaneous
 vegetation according to Chapter 2 of the Organic Farming Ordinance, and
 crops not subject to the provisions of this Ordinance, but treated with agricultural production methods complying with the ecological requirements of
 the Confederation and which cannot significantly affect the qualification of
-beekeeping production as being organic.
+beekeeping production as being organic;
 
 b.30 maintain enough distance from any non-agricultural production sources possibly leading to contamination, for example urban centres, motorways, industrial areas, waste dumps, waste incinerators etc. The certification body
 shall establish measures to ensure this requirement. The requirements of this
 letter do not apply to areas where flowering is not taking place or when the
-hives are dormant.
+hives are dormant;
 c.
 
 27
@@ -503,16 +493,17 @@ c.
 
 ensure enough natural nectar, honeydew and pollen sources for bees and access to water.
 SR 916.310
-Inserted by No I of the EAER Ordinance of 27 Oct. 2010, in force since 1 Jan. 2011
+Inserted by No I of the EAER O of 27 Oct. 2010, in force since 1 Jan. 2011
 (AS 2010 5863).
-Inserted by No I of the EAER Ordinance of 10 Nov. 2004, in force since 1 Jan. 2005
+Inserted by No I of the EAER O of 10 Nov. 2004, in force since 1 Jan. 2005
 (AS 2004 4895).
-Amended by No I of the EAER Ordinance of 29 Oct. 2014, in force since 1 Jan. 2015
+Amended by No I of the EAER O of 29 Oct. 2014, in force since 1 Jan. 2015
 (AS 2014 3979).
 
 7
 
 910.181
+
 Art. 10
 
 General Support for Agriculture
@@ -529,8 +520,8 @@ the Organic Farming Ordinance, the operator must provide the certification body
 with appropriate documentation and evidence, including suitable analyses if necessary, that the areas accessible to his colonies meet the conditions required in this
 Ordinance.31
 2 The certification body must be informed of the relocation of hives (e.g. register of
-
 movements) within an agreed period.
+
 Art. 11
 
 Colony register
@@ -543,7 +534,8 @@ location of the hives;
 
 b.
 
-information for identification of the colonies (in accordance with the Ordinance of 27 June 199532 on Livestock Epidemics – stock control of the colonies);
+information for identification of the colonies (in accordance with the O of 27
+June 199532 on Livestock Epidemics – stock control of the colonies);
 
 c.
 
@@ -569,30 +561,27 @@ organically-produced feeding paste can be used instead of organically-produced
 honey in artificial feeding, in particular when it is required by climatic conditions
 that provoke crystallisation of honey (e.g. due to formation of melicitose honey).33
 4 Artificial feeding may be carried out only between the last honey harvest and 15
-
 days before the start of the next nectar or honeydew flow period.
-
+5 The following information shall be entered in the register of the apiaries with
+regard to artificial feeding: type of product, dates, quantities and hives where it is
+used.
 31
 32
 33
 
 8
 
-Amended by No I of the EAER Ordinance of 10 Nov. 2004, in force since 1 Jan 2005
+Amended by No I of the EAER O of 10 Nov. 2004, in force since 1 Jan 2005
 (AS 2004 4895).
 SR 916.401
-Amended by No I of the EAER Ordinance of 10 Nov. 2004, in force since 1 Jan. 2005
+Amended by No I of the EAER O of 10 Nov. 2004, in force since 1 Jan. 2005
 (AS 2004 4895).
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
+
+Art. 13
 
 910.181
-
-5 The following information shall be entered in the register of the apiaries with
-
-regard to artificial feeding: type of product, dates, quantities and hives where it is
-used.
-Art. 13
 
 Disease prevention
 
@@ -619,13 +608,13 @@ Veterinary treatment
 1 Colonies which have become sick or infested shall be treated immediately in
 
 accordance with the Ordinance on Livestock Epidemics of 27 June 199534; if necessary they shall be placed in isolation apiaries.
-2 Only veterinary medicinal products which are authorised by the ‘Interkantonale
-Kontrollstelle für Heilmittel’ (IKS) (Intercantonal Control Agency for Medicines)
+2 Only veterinary medicinal products which are authorised by the «Interkantonale
+
+Kontrollstelle für Heilmittel» (IKS) (Intercantonal Control Agency for Medicines)
 shall be used. By way of derogation, formic acid, lactic acid, acetic acid and oxalic
 acid, and the substances menthol, thymol, eucalyptol and camphor may be used to
 control Varroa jacobsoni.
 3 Only phytotherapeutic and homeopathic products shall be used to control disease
-
 and infestation, unless the use of these products should prove or is unlikely to be
 effective to eradicate a disease or infestation which risks destroying colonies.
 Treatments using allopathic chemically synthesised medicinal products shall be used
@@ -642,6 +631,9 @@ eucalyptol and camphor to control Varroa jacobsoni.
 
 cluding the indication of the active pharmacological substance) together with details
 of the diagnosis, the posology (dosage), the method of administration, the duration
+of the treatment and the legal withdrawal period must be recorded clearly and declared to the certification body, which must authorise the labelling of the relevant
+products as organic products.
+
 34
 
 SR 916.401
@@ -652,8 +644,6 @@ SR 916.401
 
 General Support for Agriculture
 
-of the treatment and the legal withdrawal period must be recorded clearly and declared to the certification body, which must authorise the labelling of the relevant
-products as organic products.
 6 In addition the guidelines for control of bee diseases laid down by the Swiss Centre
 
 for Bee Research of the Dairy Research Station must be followed.
@@ -670,13 +660,9 @@ ucts is prohibited.
 2 Mutilation such as clipping the wings of queen bees is prohibited except for clip-
 
 ping the wings of queen bees for performance testing under Article 4 of the Ordinance of 14 November 200735 on Animal Husbandry.36
-3 The replacement of the queen bees involving the killing of the old queen is permit-
-
-ted. Preference shall be given to natural breeding and reproduction processes. Account shall be taken of the swarming instinct. The use of genetically modified bees
+3 The replacement of the queen bees involving the killing of the old queen is permitted. Preference shall be given to natural breeding and reproduction processes. Account shall be taken of the swarming instinct. The use of genetically modified bees
 is not permitted.37
-4 The practice of destroying the drone brood is permitted only as a means of contain-
-
-ing infestation with Varroa jacobsoni.
+4 The practice of destroying the drone brood is permitted only as a means of containing infestation with Varroa jacobsoni.
 5 The use of chemical synthetic repellents is prohibited during honey extraction
 
 operations.
@@ -685,8 +671,8 @@ operations.
 of beekeeping products. All the measures to comply with this requirement shall be
 recorded.
 7 The removal of the supers and the honey extraction operations must be entered in
-
 the register of the apiary.
+
 Art. 16
 
 Characteristics of hives and materials used in beekeeping
@@ -702,6 +688,8 @@ substances such as propolis, wax and plant oils may be used in the hives.
 with the certification body, in particular in the case of new installations or during the
 conversion period, beeswax not coming from organic production units may be used
 where organically-produced beeswax is not available.
+4 The use of combs which contain broods is prohibited for honey extraction.
+
 35
 36
 37
@@ -709,25 +697,23 @@ where organically-produced beeswax is not available.
 10
 
 SR 916.310
-Amended by No I of the EAER Ordinance of 27 Oct. 2010, in force since 1 Jan. 2011
+Amended by No I of the EAER O of 27 Oct. 2010, in force since 1 Jan. 2011
 (AS 2010 5863).
-Amended by No I of the EAER Ordinance of 27 Oct. 2010, in force since 1 Jan. 2011
+Amended by No I of the EAER O of 27 Oct. 2010, in force since 1 Jan. 2011
 (AS 2010 5863).
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
 910.181
 
-4 The use of combs which contain broods is prohibited for honey extraction.
 5 For the purposes of protecting materials (frames, hives, combs), in particular from
-
 pests, only products listed in Annex 1 are permitted.
 6 Physical treatments such as steam or direct flame are permitted.
 7 Only the appropriate substances listed in Annex 8 are permitted for cleaning and
 
 disinfecting materials, buildings, equipment, utensils or products used in beekeeping.
 
-Section 2a:38 Certificate of Inspection for Imports
+Section 2a38 Certificate of Inspection for Imports
 Art. 16a39
 
 Administration of access rights to TRACES
@@ -779,11 +765,11 @@ b.
 depending on its risk assessment, if necessary have made a physical check of
 the consignment concerned;
 
-Inserted by No I of the EAER Ordinance of 25 Nov. 2002, in force since 1 Jan. 2003
+Inserted by No I of the EAER O of 25 Nov. 2002, in force since 1 Jan. 2003
 (AS 2002 4292).
-Amended by No I of the EAER Ordinance of 18 Oct. 2017, in force since Jan. 2018
+Amended by No I of the EAER O of 18 Oct. 2017, in force since 1 Jan. 2018
 (AS 2017 6349).
-Amended by No I of the EAER Ordinance of 18 Oct. 2017, in force since Jan. 2018
+Amended by No I of the EAER O of 18 Oct. 2017, in force since 1 Jan. 2018
 (AS 2017 6349).
 
 11
@@ -820,7 +806,7 @@ check of the goods.
 
 certificate of inspection certifying that the product concerned has been produced in
 accordance with the provisions of the Organic Farming Ordinance or of the EC
-Regulation No. 834/200741.
+Regulation No 834/200741.
 Art. 16c
 
 Requirements for the certificate of inspection
@@ -828,16 +814,14 @@ Requirements for the certificate of inspection
 1 The certificate of inspection must be drawn up in accordance with the provisions
 
 laid down in Annex 9 Section A or with the model in Annex V of Commission
-Regulation (EC) No. 1235/200842. It shall be drawn up in German, French, Italian or
+Regulation (EC) No 1235/200842. It shall be drawn up in German, French, Italian or
 English.43
 2 Subsequent alterations must be certified by the issuing authority or certification
-
 body.
 3 The certificate of inspection shall be made in one single original. The first con-
 
-signee or the importer may make a copy for the purpose of informing the certification body. Each copy shall carry the indication ‘COPY’ or ‘DUPLICATE’ printed
+signee or the importer may make a copy for the purpose of informing the certification body. Each copy shall carry the indication «COPY» or «DUPLICATE» printed
 on it.
-4 The following shall be considered to be the original of the certificate of inspection:
 
 41
 
@@ -847,20 +831,21 @@ on it.
 
 12
 
-Council Regulation (EC) No. 834/2007 of 28 June 2007 on organic production and
-labelling of organic products and repealing Regulation (EEC) No 2092/91, OJ. L 189 of
+Council Regulation (EC) No 834/2007 of 28 June 2007 on organic production and labelling of organic products and repealing Regulation (EEC) No 2092/91, OJ. L 189 of
 20.7.2007, p. 1; last amended by Regulation (EU) No 517/2013, OJ. L 158 of 10.6.2013,
 p. 1.
-Commission Regulation (EC) No. 1235/2008 of 8 December 20081 laying down detailed
-rules for implementation of Council Regulation (EC) No. 834/2007 as regards the arrangements for imports of organic products from third countries, OJ. L 334 of
+Commission Regulation (EC) No 1235/2008 of 8 December 20081 laying down detailed
+rules for implementation of Council Regulation (EC) No 834/2007 as regards the arrangements for imports of organic products from third countries, OJ. L 334 of
 12.12.2008, p. 25; last amended by Implementing Regulation (EU) 2017/1473, OJ. L 210
 of 15.8.2017, p. 4.
-Amended by No I of the EAER Ordinance of 18 Oct. 2017, in force since Jan. 2018
+Amended by No I of the EAER O of 18 Oct. 2017, in force since 1 Jan. 2018
 (AS 2017 6349).
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
 910.181
+
+4 The following shall be considered to be the original of the certificate of inspection:
 
 a.
 
@@ -875,11 +860,11 @@ Regulation (EU) 910/201445 or an electronic signature which provides
 equivalent guarantees with regard to the functions assigned to a signature.46
 
 5 If the original of the certificate of inspection is a printed copy signed by hand of
-
 the certificate completed in TRACES, the authority or certification body in the third
 country, the certification body which carries out the check in accordance with Article 16d and the first receiver in each phase of issuing and provision of the certificate
 of inspection shall check by means of a stamp and its presentation whether the
 signed copy matches the information in TRACES.47
+
 Art. 16d48
 
 Verification of the certificate of inspection and the consignment
@@ -891,7 +876,6 @@ of inspection. Verification of the consignment by the certification body consist
 systematic documentary check, spot identity checks to establish whether the information in the accompanying documents matches the consignment, and physical
 checks of the goods based on a risk assessment.
 2 Every person who has access to TRACES must immediately inform the competent
-
 authority via TRACES of any irregularities and infringements.
 3 The first consignee shall, on receipt of the consignment, complete the declaration
 
@@ -906,18 +890,20 @@ has been carried out in accordance with Annex 1 Number 8.5 of the Organic Farmin
 48
 
 SR 943.03
-Regulation (EU) No 910/2014 of the European Parliament and of the Council of 23 July
-2014 on electronic identification and trust services for electronic transactions in the internal market and repealing Directive 1999/93/EC (OJ. L 257 of 28.8.2014, p. 73)
-Inserted by No I of the EAER Ordinance of 18 Oct. 2017, in force since Jan. 2018
+Regulation (EU) No 910/2014 of the European Parliament and of the Council of
+23 July 2014 on electronic identification and trust services for electronic transactions in
+the internal market and repealing Directive 1999/93/EC, OJ. L 257 of 28.8.2014, p. 73.
+Inserted by No I of the EAER O of 18 Oct. 2017, in force since 1 Jan. 2018
 (AS 2017 6349).
-Inserted by No I of the EAER Ordinance of 18 Oct. 2017, in force since Jan. 2018
+Inserted by No I of the EAER O of 18 Oct. 2017, in force since 1 Jan. 2018
 (AS 2017 6349).
-Amended by No I of the EAER Ordinance of 18 Oct. 2017, in force since Jan. 2018
+Amended by No I of the EAER O of 18 Oct. 2017, in force since 1 Jan. 2018
 (AS 2017 6349).
 
 13
 
 910.181
+
 Art. 16e49
 
 General Support for Agriculture
@@ -939,22 +925,17 @@ Splitting of a consignment before customs clearance
 clearance , the procedure laid down in Article 16d paragraph 1 must be completed
 before the splitting is carried out.
 2 For each of the batches which results from the splitting, the importer shall also
-
 provide the certification body with an extract of the certificate of inspection via
 TRACES.50
 3 The extract of the certificate of inspection must be drawn up in accordance with
-
 the provisions laid down in Annex 9 Section B.51
 4 The competent certification body of the importer shall complete the declaration in
-
 box 13 certifying that the extract of the certificate of inspection corresponds to the
 certificate of inspection mentioned in box 3.52
 5 A copy of each extract of the certificate of inspection shall be kept together with
-
-the original certificate of inspection by the importer. The copy shall carry the indication ‘COPY’ or ‘DUPLICATE’ printed on it.
+the original certificate of inspection by the importer. The copy shall carry the indication «COPY» or «DUPLICATE» printed on it.
 6 …53
 7 On receipt of a batch, the consignee of the batch shall complete the declaration in
-
 box 14 of the extract of the certificate of inspection certifying that the receipt of the
 batch has been carried out in accordance with Annex 1 Number 8.5 of the Organic
 Farming Ordinance. The consignee shall keep the extract of the certificate of inspection for not less than two years.54
@@ -968,20 +949,20 @@ Farming Ordinance. The consignee shall keep the extract of the certificate of in
 
 14
 
-Amended by No I of the EAER Ordinance of 18 Oct. 2017, in force since Jan. 2018
+Amended by No I of the EAER O of 18 Oct. 2017, in force since 1 Jan. 2018
 (AS 2017 6349).
-Amended by No I of the EAER Ordinance of 18 Oct. 2017, in force since Jan. 2018
+Amended by No I of the EAER O of 18 Oct. 2017, in force since 1 Jan. 2018
 (AS 2017 6349).
-Amended by No I of the EAER Ordinance of 18 Oct. 2017, in force since Jan. 2018
+Amended by No I of the EAER O of 18 Oct. 2017, in force since 1 Jan. 2018
 (AS 2017 6349).
-Amended by No I of the EAER Ordinance of 18 Oct. 2017, in force since Jan. 2018
+Amended by No I of the EAER O of 18 Oct. 2017, in force since 1 Jan. 2018
 (AS 2017 6349).
-Repealed by No I of the EAER Ordinance of 18 Oct. 2017, with effect from 1 Jan. 2018
+Repealed by No I of the EAER O of 18 Oct. 2017, with effect from 1 Jan. 2018
 (AS 2017 6349).
-Amended by No I of the EAER Ordinance of 18 Oct. 2017, in force since Jan. 2018
+Amended by No I of the EAER O of 18 Oct. 2017, in force since 1 Jan. 2018
 (AS 2017 6349).
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
 910.181
 
@@ -1054,12 +1035,13 @@ f.
 the name and/or code number of the inspection authority or body responsible
 for inspection of the operator.
 
-Inserted by No I of the EAER Ordinance of 26 Nov. 2003, in force since 1 Jan. 2004
+Inserted by No I of the EAER O of 26 Nov. 2003, in force since 1 Jan. 2004
 (AS 2003 5357).
 
 15
 
 910.181
+
 Art. 16i
 
 General Support for Agriculture
@@ -1086,8 +1068,8 @@ Annual report
 Article 13a paragraph 3 of the Ordinance of 22 September 1997 and must pass on
 the related information to the FOAG in an annual report.
 2 For each species for which documentary evidence is requested under Article 16k
-
 paragraph 1 the report must contain the following information:
+
 a.
 
 the scientific name of the species, the sub-species and the varietal description;
@@ -1123,13 +1105,13 @@ This Ordinance shall enter into force on 1 January 1998.
 
 16
 
-Inserted by No I of the EAER Ordinance of 7 Nov. 2001, in force since 1 Jan. 2002
+Inserted by No I of the EAER O of 7 Nov. 2001, in force since 1 Jan. 2002
 (AS 2002 228).
-Repealed by No V 16 of the Ordinance of 22 Aug. 2007 on the Formal Revision of
-Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
+Repealed by No V 16 of the O of 22 Aug. 2007 on the Formal Revision of Federal
+Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
 Formerly Art. 5.
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
 910.181
 
@@ -1139,9 +1121,7 @@ on 31 December 2007 may still be delivered until depleted.
 
 Transitional provisions to the Amendment of 1 December 201160
 Transitional provisions to the Amendment of 31 October 201261
-1 If feedingstuffs have to be purchased for non-ruminants to supplement the hold-
-
-ing’s own feed stocks and if sufficient quantities of organic feedingstuffs are not
+1 If feedingstuffs have to be purchased for non-ruminants to supplement the holding’s own feed stocks and if sufficient quantities of organic feedingstuffs are not
 available, non-organic protein feed may be purchased with the agreement of the
 certification body until 31 December 2015. The proportion of non-organically produced protein feed, as a ratio of dry matter, may total no more than 5 per cent per
 year of the total feed consumption for pigs and poultry. Animal feed materials in
@@ -1154,8 +1134,9 @@ accordance with Annex 7 Section A 2 shall be deemed to be protein feed.
 factured in accordance with existing legislation, may continue to be sold until stocks
 run out or may be fed to animals until the expiry date.
 4 The time limit given in paragraph 1 shall be extended until 31 December 2018.62
+5 The time limit given in paragraph 4 shall be extended until 31 December 2020.63
 
-Transitional provisions of the Amendment of 1 September 201663
+Transitional provisions of the Amendment of 1 September 201664
 1 The following may be used for the production of processed foodstuffs until 31
 
 December 2018:
@@ -1165,6 +1146,7 @@ December 2018:
 61
 62
 63
+64
 
 a.
 
@@ -1179,41 +1161,54 @@ raw materials;
 c.
 
 Vegetable oils laid down in Annex 3 Section B 1 not produced organically;
-
-d.
-
-Carnauba wax for the preparation of foodstuffs of plant origin laid down in
-Annex 3 Section B 1 from non-organic raw materials.
-
 AS 2006 5165
-AS 2011 5975. Repealed by No I of the EAER Ordinance of 31 Oct. 2012, with effect
-from 1 Jan. 2013 (AS 2012 6357).
+AS 2011 5975. Repealed by No I of the EAER O of 31 Oct. 2012, with effect from
+1 Jan. 2013 (AS 2012 6357).
 AS 2012 6357
-Inserted by No I of the EAER Ordinance of 28 Oct. 2015, in force since 1 Jan. 2016
+Inserted by No I of the EAER O of 28 Oct. 2015, in force since 1 Jan. 2016
 (AS 2015 4519).
+Inserted by No I of the EAER O of 31 Oct. 2018, in force since 1 Jan. 2019
+(AS 2018 4367).
 AS 2016 3183
 
 17
 
 910.181
 
+d.
+
 General Support for Agriculture
 
-2 Vegetable oils laid down in Annex 3a not produced organically may be used for
+Carnauba wax for the preparation of foodstuffs of plant origin laid down in
+Annex 3 Section B 1 from non-organic raw materials.
+
+2
+
+Vegetable oils laid down in Annex 3a not produced organically may be used for
 the production of yeast and yeast products until 31 December 2018.
+
+3
+The time limit given in paragraph 1 shall be extended until 31 December 2019 for
+the food additives and the technical aids in accordance with paragraph 1 letter b, c
+and d.65
+
+65
 
 18
 
+Inserted by No I of the EAER O of 31 Oct. 2018, in force since 1 Jan. 2019
+(AS 2018 4367).
+
 910.181
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
-Annex 164
-(Art. 1)
+Annex 166
+(Art. 1 and 16 para. 5)
 
 Authorised plant protection products and conditions for use
 All listed plant protection products shall be subject to the directions for use laid
-down in the Ordinance of 12 May 201065 on Plant Protection Products (PPPO).
+down in the Ordinance of 12 May 201067 on Plant Protection Products (PPPO).
 Stricter directions for use for organic production are given in the second column of
 each table.
 
@@ -1227,11 +1222,11 @@ Azadirachtin extracted from Azadirachta
 indica (Neem tree))
 Beeswax
 Only as pruning agent/wound protectant.
-Substances not to be used as herbicides, but
 Raw materials which are listed in Annex 1
+Substances not to be used as herbicides, but
 Section D of the PPPO and are deemed to be only for the control of pests and diseases.
 foodstuffs under the Foodstuffs Act of 20 June
-201466 (FSA) and are of animal or plant
+201468 (FSA) and are of animal or plant
 origin
 Hydrolysed protein, apart from gelatins
 Only as attractant for permitted uses in conjunction with other suitable products contained
@@ -1240,8 +1235,8 @@ Laminarin
 Only to stimulate immune defence in crops.
 The seaweed must be organically produced or
 sustainably harvested.
-No genetically modified organisms
 Lecithins
+No genetically modified organisms
 Pheromone
 Only as insect control using traps or dispensers
 e.g. confusion technique, marking pheromones
@@ -1257,14 +1252,14 @@ against infestation with Bactrocera oleae and
 Ceratitis capitata (Wied)
 Quassia extract obtained from Quassia amara Only as insecticide, repellent.
 
-64
-
-65
 66
 
-Amended by No III para. 1 of the EAER Ordinance of 1 Sept. 2016 (AS 2016 3183).
-Revised by No II para. 1 of the EAER Ordinance of 18 Oct. 2017, in force since
-1 Jan. 2018 (AS 2017 6349).
+67
+68
+
+Amended by No III para. 1 of the EAER O of 1 Sept. 2016 (AS 2016 3183). Revised by
+No II para. 1 of the EAER O of 18 Oct. 2017 (AS 2017 6349) and of 31 Oct. 2018, in
+force since 1 Jan. 2019 (AS 2018 4367).
 SR 916.161
 SR 817.0
 
@@ -1304,6 +1299,7 @@ Name
 
 Aluminium silicate (Kaolin)
 Calcium hydroxide
+COS-OGA
 Ferric phosphate (iron (III) orthophosphate)
 Ethylene
 
@@ -1327,7 +1323,8 @@ Potassium hydrogen carbonate (aka potassium
 bicarbonate) (Potassium bicarbonate)
 Lime preparations
 Only as pruning agent/wound protectant.
-Only as fungicide, insecticide and acaricide
+Only
+as fungicide, insecticide and acaricide
 Lime sulphur (calcium polysulfide)
 Kieselgur (diatomaceous earth)
 Carbon dioxide
@@ -1335,9 +1332,7 @@ Copper compounds in the form of copper
 hydroxide, copper oxychloride, (tribasic)
 copper sulphate, copper oxide, (Bordeaux
 mixture)
-Mechanical control devices such as e.g. crop
-protection nets, spiral barriers, glue-coated
-plastic traps, sticky bands
+Maltodextrin
 
 20
 
@@ -1346,8 +1341,9 @@ per ha
 Viticulture: annual maximum amount of 6 kg
 copper metal per ha; within 5 consecutive years
 maximum 20 kg copper metal per ha
+Only as insecticide and acaricide
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
 Name
 
@@ -1356,6 +1352,9 @@ Name
 Description, compositional requirement, conditions for
 use
 
+Mechanical control devices such as e.g. crop
+protection nets, spiral barriers, glue-coated
+plastic traps, sticky bands
 Natural enemies such as e.g. parasitical hymenoptera, predatory mites, reduviids, gall midges, ladybirds, nematoda
 Liquid paraffin
 Quartz sand
@@ -1371,14 +1370,14 @@ Aluminium oxide preparations
 
 General Support for Agriculture
 
-Annex 267
+Annex 269
 (Art. 2)
 
 Authorised fertilisers, preparations and substrata
 Fertilisers and preparations may be identified as bio-dynamic if they have been
 produced according to the guidelines for bio-dynamic farming.
-The provisions of the Fertiliser Ordinance of 10 January 201668 and of the EAER
-Fertiliser Book Ordinance of 16 November 200769 are reserved.
+The provisions of the Fertiliser Ordinance of 10 January 200170 and of the EAER
+Fertiliser Book Ordinance of 16 November 200771 are reserved.
 Indication
 
 Description; requirements concerning composition;
@@ -1407,40 +1406,40 @@ magnesian chalk, magnesian, limestone meal,
 dolomite etc.)
 Industrial limestone from sugar production
 (Ricokalk)*
-Only of natural origin.
 Magnesium sulphate (e.g. kieserite)*
+Only of natural origin.
 Leaf treatment in case of proven calcium
 Calcium chloride solution *
 deficiency.
-67
 
-68
 69
+
+70
+71
 
 22
 
-Amended by No I of the EAER Ordinance of 7 Dec. 1998 (AS 1999 292), No I para. 1 of
-the EAER Ordinance of 14 Dec. 2000 (AS 2001 252), Art. 9 of the EFD Fertilisers Book
-Ordinance of 28 Feb. 2001 (SR 916.171.1; AS 2001 722), No I of the EAER Ordinance
-of 13 March 2001 (AS 2001 1322), Annex 3 of the EFD Fertiliser Book Ordinance of
-16 Nov. 2007 (AS 2007 6311), No II para. 1 of the EAER Ordinance of 27 Oct. 2010, in
-force since 1 Jan. 2011 (AS 2010 5863), No II para. 2 of the Ordinance of 29 Oct. 2014,
-(AS 2014 3979) and No II para. 1 of the EAER Ordinance of 18 Oct. 2017, in force since
-Jan. 2018 (AS 2017 6349).
+Amended by No I of the EAER O of 7 Dec. 1998 (AS 1999 292), No I para. 1 of the
+EAER O of 14 Dec. 2000 (AS 2001 252), Art. 9 of the EFD Fertilisers Book Ordinance
+of 28 Feb. 2001 (AS 2001 722), No I of the EAER O of 13 March 2001 (AS 2001 1322),
+Annex 3 of the EFD Fertiliser Book Ordinance of 16 Nov. 2007 (AS 2007 6311), No II
+para. 1 of the EAER O of 27 Oct. 2010, in force since 1 Jan. 2011 (AS 2010 5863), No II
+para. 2 of the O of 29 Oct. 2014 (AS 2014 3979) and No II para. 1 of the EAER O of
+18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6349).
 SR 916.171
 SR 916.171.1
 
 910.181
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
 Indication
 
 Description; requirements concerning composition;
 directions for use
 
-Only of natural origin.
 Calcium sulphate (gypsum)
+Only of natural origin.
 Elementary sulphur*
 Sodium chloride*
 Only rock salt.
@@ -1454,11 +1453,11 @@ Mixture of animal excrement and plant material (litter).
 Animal species must be given.
 Dried dung and dried poultry droppings*
 Animal species must be given.
-Animal species must be given.
-Compost of animal excrement, including poultry droppings*
-Use after controlled fermentation and/or
-Liquid animal excrement (liquid maappropriate dilution.
+Compost of animal excrement, includAnimal species must be given.
+ing poultry droppings*
+Liquid animal excrement (liquid maUse after controlled fermentation and/or
 nure, urine)*
+appropriate dilution.
 Composted or fermented household waste*
 Product obtained from source-separated household waste, which has been submitted to
 composting or to anaerobic fermentation for
@@ -1478,10 +1477,11 @@ Excrement of worms (worm compost)
 and insects
 Guano*
 Animal species and origin must be given.
-Composted or fermented mixtures of vegetable Submitted to composting or to anaerobic
-matter and/or animal excrement, which are
+Composted or fermented mixtures of
+Submitted to composting or to anaerobic
+vegetable matter and/or animal excrement,
 fermentation for biogas production.
-listed in this Annex.
+which are listed in this Annex.
 Not to be used on edible parts of the plant.
 
 23
@@ -1524,8 +1524,8 @@ as e.g.:
 – coconut fibre and coconut cake
 – vinasse, molasses
 – pomace
-Of Swiss origin, no ammonia pot ale
 Pot ale and pot ale extract
+Of Swiss origin, no ammonia pot ale
 Seaweeds and seaweed products*
 Only and directly obtained from:
 a. physical treatments, incl. drying, freezing
@@ -1533,12 +1533,13 @@ and grinding;
 b. extraction with water or acid and/or alkali
 aqueous solutions; or
 c. fermentation.
-Chitin (polysaccharide obtained from the shell Only products from sustainable fisheries
-of crustaceans)
-Only obtained as by-product from mining
+Chitin (polysaccharide obtained from the
+Only products from sustainable fisheries
+shell of crustaceans)
 Leonardite (organic sediment with a
-operations
+Only obtained as by-product from mining
 high content of humic acids)
+operations
 Organic sediment from inland waters, formed Only organic sediment obtained as by-product
 in the absence of oxygen (e.g. sludge)
 from the inland waters industry or from former
@@ -1553,8 +1554,8 @@ Maximum concentration in mg/kg dry matter:
 cadmium: 0.7; copper: 70; nickel: 25; lead: 45;
 zinc: 200; mercury: 0.4; chromium (total): 70;
 chromium (VI):0**
-Of wood not treated chemically.
 Sawdust and shavings
+Of wood not treated chemically.
 Bark compost
 Of wood not treated chemically.
 
@@ -1562,7 +1563,7 @@ Of wood not treated chemically.
 
 910.181
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
 Indication
 
@@ -1582,8 +1583,8 @@ Vegetable carbon***
 Trace elements*
 
 2.4. Cultures of micro-organisms for soil treatment
-No genetically modified micro- organisms.
 Preparations of micro-organisms (fungi,
+No genetically modified micro- organisms.
 bacteria)*
 3. Preparations
 Plant extracts
@@ -1619,14 +1620,14 @@ Dung
 Mixture of animal excrement and plant material (litter). Animal species must be given.
 Dried dung and dried poultry droppings
 Animal species must be given.
-Animal species must be given.
-Compost of dung from animal excrement, including poultry dung
+Compost of dung from animal excreAnimal species must be given.
+ment, including poultry dung
 Liquid animal excrement (liquid manure,
 Use after controlled fermentation and/or
 urine)
 appropriate dilution.
-From organic holdings.
 5.3 Other products of agricultural origin
+From organic holdings.
 (e.g. straw)
 
 25
@@ -1661,9 +1662,9 @@ Only products which are authorised according to the ordinance on fertilisers of
 
 910.181
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
-Annex 370
+Annex 372
 (Art. 3)
 
 Products and substances for use in production of processed food
@@ -1672,7 +1673,7 @@ Section A
 Authorised food additives, including carriers
 
 All additives are subject to the application restrictions laid down in the Ordinance on
-Additives of 25 November 201371.
+Additives of 25 November 201373.
 Code
 
 Indication
@@ -1724,14 +1725,14 @@ In the case of fruit wine:
 to the total amount contained in all ingredients,
 expressed in mg/l SO2
 
-70
+72
 
-71
+73
 
-Amended by No III para. 2 of the EAER Ordinance of 31 Oct. 2012 (AS 2012 6357).
-Revised by No II of the EAER Ordinance of 28 Oct. 2015 (AS 2015 4519), No III
-para. 2 of the EAER Ordinance of 1 Sept. 2016 (AS 2016 3183) and No II para. 1 of the
-EAER Ordinance of 18 Oct. 2017, in force since Jan. 2018 (AS 2017 6349).
+Amended by No III para. 2 of the EAER O of 31 Oct. 2012 (AS 2012 6357). Revised by
+No II of the EAER O of 28 Oct. 2015 (AS 2015 4519), No III para. 2 of the EAER O of
+1 Sept. 2016 (AS 2016 3183), No II para. 1 of the EAER O of 18 Oct. 2017 (AS 2017
+6349) and of 31 Oct. 2018, in force since 1 Jan. 2019 (AS 2018 4367).
 SR 817.022.31
 
 27
@@ -1853,6 +1854,20 @@ E 400
 
 Alginic acid
 
+E 401
+
+Sodium alginate
+
+E 402
+
+Potassium alginate
+
+E 406
+
+Agar-Agar
+
+28
+
 permitted
 permitted
 permitted
@@ -1861,43 +1876,25 @@ permitted
 permitted
 Only permitted as raising
 agent for self raising flour
-Only from organic
+Only from organic producOnly from organic
 production
+tion
 permitted
-
-E 401
-
-Sodium alginate
-
-permitted
-
-E 402
-
-Potassium alginate
-
-permitted
-
-E 406
-
-Agar-Agar
-
-permitted
-
-28
-
-Only from organic production
 Only permitted for milk
 products
+permitted
 Only permitted for milk
 products
+permitted
 Only permitted for milk
 products
+permitted
 Only permitted for milk
 and meat products
 
 910.181
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
 Code
 
@@ -2026,7 +2023,7 @@ beekeeping only
 As a glazing agent for
 confectionary only.
 Only when derived from
-organic raw material’
+organic raw material
 permitted
 permitted
 permitted
@@ -2085,8 +2082,8 @@ Only when derived from
 Only when derived from
 organic production
 organic production without
-without using ion exchange using ion exchange techtechnology’
-nology’
+without using ion exchange using ion exchange techtechnology
+nology
 
 * For the calculation purposes laid down in Article 18 paragraph 1 letter b of the Organic
 Farming Ordinance, food additives marked with an asterisk shall be included as ingredients
@@ -2116,7 +2113,7 @@ Lactic acid
 
 Citric acid
 
-72
+74
 
 30
 
@@ -2126,7 +2123,7 @@ of animal origin
 
 Drinking water as defined Drinking water as defined
 in the FDHA Ordinance of in the FDHA Ordinance of
-16 December 201672 on 16 December 2016 on
+16 December 201674 on 16 December 2016 on
 Drinking Water and Water Drinking Water and Water
 in Public Baths and Show- in Public Baths and Shower
 er Facilities
@@ -2138,14 +2135,14 @@ permitted
 not permitted
 permitted
 not permitted
-not permitted
-Only permitted as
-coagulant
 Only permitted as
 not permitted
 coagulant
+Only permitted as
 not permitted
+coagulant
 Only permitted for
+not permitted
 drying grapes
 permitted
 permitted
@@ -2159,7 +2156,7 @@ Permitted
 
 910.181
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
 Indication
 
@@ -2171,6 +2168,8 @@ of animal origin
 For sugar(s) production.
 For oil production
 excluding olive oil
+production
+Only permitted for sugar
 production
 Only permitted for sugar
 production
@@ -2202,12 +2201,9 @@ Perlite
 
 permitted
 
-Hazel-nut shells
-
-permitted
-
 Sodium hydroxide
 
+Natural gypsum
 Sulphuric acid
 Hydrochloric acid
 
@@ -2227,6 +2223,8 @@ Silicon dioxide as gel or colloidal
 solution
 Activated carbon
 Talc
+
+not permitted
 
 Only permitted for gelatine
 production
@@ -2249,8 +2247,8 @@ Permitted
 permitted
 Permitted
 Only permitted as solvent Only permitted as solvent
-not permitted
 Only permitted as
+not permitted
 filtration aid
 permitted
 not permitted
@@ -2260,12 +2258,12 @@ permitted
 not permitted
 permitted
 not permitted
-Greasing, releasing or antiGreasing, releasing or
+Greasing, releasing or
+Greasing, releasing or antianti-foaming agent.
 foaming agent. Only when
-anti-foaming agent.
 Only when derived from derived from organic
-production
 organic production
+production
 permitted
 not permitted
 
@@ -2277,7 +2275,6 @@ Only permitted for gelatine
 production
 Only permitted for gelatine
 production
-not permitted
 
 31
 
@@ -2285,6 +2282,7 @@ not permitted
 
 Indication
 
+Hazel-nut shells
 Rice flour
 Beeswax
 Carnauba wax
@@ -2295,8 +2293,6 @@ Thiamin hydrochloride
 Diammonium phosphate
 Wood fibre
 
-32
-
 General Support for Agriculture
 
 Directions for use for the preparation of foodstuffs
@@ -2305,6 +2301,7 @@ of plant origin
 of animal origin
 
 permitted
+permitted
 Only permitted as anticaking agent
 Releasing agent.
 Only when derived from
@@ -2312,6 +2309,7 @@ organic raw material.
 Only permitted as anticaking agent
 not permitted
 
+not permitted
 not permitted
 not permitted
 not permitted
@@ -2338,17 +2336,13 @@ harvested wood. Wood
 Wood used must not
 used must not contain
 contain toxic components
-toxic components
 (post-harvest treatment,
+toxic components
 (post-harvest treatment, naturally occurring toxins
 naturally occurring
 or toxins from microtoxins or toxins from
 organisms)
 micro-organisms)
-
-910.181
-
-Organic Farming. EAER Ordinance
 
 2. Indirectly used technical aids and other products which may
 be used in the processing of organically produced ingredients of
@@ -2365,10 +2359,19 @@ Sticking labels to cheese bodies
 Natural colourings under Article 95
 Colouring egg shells
 of the FDHA Ordinance of 16 December
-201673 on Foodstuffs of Animal Origin
+201675 on Foodstuffs of Animal Origin
 Shellac
+75
+
+32
+
+SR 817.022.108
 
 Coating for eggs
+
+910.181
+
+Organic Farming. EAER O
 
 Calcium and magnesium silicate
 
@@ -2409,15 +2412,6 @@ Water-cress (Nasturtium officinale)
 1.3. Miscellaneous
 Seaweeds including eel-grass, which may be used for the production of conventional
 foodstuffs.
-73
-
-SR 817.022.108
-
-33
-
-910.181
-
-General Support for Agriculture
 
 2. Plant products
 2.1. Fats and oils, refined or unrefined, but not chemically modified,
@@ -2431,6 +2425,11 @@ Rape (Brassica napus, rapa)
 Safflower (Cartamus tinctoris)
 Sesame (Sesamum indicum)
 Soya (Glycine max)
+33
+
+910.181
+
+General Support for Agriculture
 
 2.2. Sugar, starch, other products from cereals and bulbs
 Fructose
@@ -2454,9 +2453,9 @@ Natural intestines
 
 910.181
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
-Annex 3a74
+Annex 3a76
 (Art. 3a)
 
 Substances which may be used for the production of yeast and
@@ -2475,7 +2474,7 @@ Potato starch
 Sodium carbonates
 Vegetable oils
 
-74
+76
 
 Primary yeast
 
@@ -2511,9 +2510,8 @@ Only permitted as lubricants,
 anti-caking agents, or antifoaming agents
 Only from organic production
 
-Inserted by No III para. 3 of the EAER Ordinance of 31 Oct. 2012 (AS 2012 6357).
-Revised by No III para. 2 of the EAER Ordinance of 1 Sept. 2016, in force since
-1. Oct. 2016 (AS 2016 3183).
+Inserted by No III para. 3 of the EAER O of 31 Oct. 2012 (AS 2012 6357). Revised by
+No III para. 2 of the EAER O of 1 Sept. 2016, in force since 1 Oct. 2016 (AS 2016 3183).
 
 35
 
@@ -2521,18 +2519,15 @@ Revised by No III para. 2 of the EAER Ordinance of 1 Sept. 2016, in force since
 
 General Support for Agriculture
 
-Annex 3b75
+Annex 3b77
 (Art. 3b and 3c para. 4)
 
-Products and substances, practices and processes for wine production
-Section A
-Permitted products and substances in accordance with Annex 2 of the FDHA Ordinance on Alcoholic Beverages of 29
-November 201376 (AlcBO)
-Type of process in accordance with Annex 2 of the AlcBO
+Products and substances permitted for wine production
+Practice and process in accordance with Annex 9 of the FDHA Ordinance of 16 December 201678 on Beverages
 
 Indication of products or substances
 
-Number 1: Use of aeration or oxygen enrichment
+No 1:
 
 –
 –
@@ -2545,15 +2540,15 @@ Number 1: Use of aeration or oxygen enrichment
 –
 –
 –
+–
 
-Number 3: Centrifugation or filtration
-Number 4: Use to produce an inert atmosphere and for
-anaerobic handling of the product
-Numbers 5, 14 and 20: Use
-Number 6: Use
+No 3:
+No 4:
+No 5, 13 und 19:
+No 6:
 
-75
-76
+77
+78
 
 36
 
@@ -2568,150 +2563,122 @@ Argon
 Yeasts(1)
 Diammonium phosphate
 Thiamine-dichlorhydrate
+Yeast autolysate
 
 Directions for use
 
 Use only as inert filtration aid
 
-Inserted by No III para. 3 of the EAER Ordinance of 31 Oct. 2012 (AS 2012 6357). Revised by No II para. 2 of the EAER Ordinance of 29 Oct. 2014 (AS 2014
-3979) and No II para. 1 of the EAER Ordinance of 18 Oct. 2017, in force since Jan. 2018 (AS 2017 6349).
-SR 817.022.110
+Inserted by No III para. 3 of the EAER O of 31 Oct. 2012 (AS 2012 6357). Amended by No II para. 2 of the EAER O of 31 Oct. 2018, in force since
+1 Jan. 2019 (AS 2018 4367).
+SR 817.022.12
 
 910.181
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
-Type of process in accordance with Annex 2 of the AlcBO
+Practice and process in accordance with Annex 9 of the FDHA Ordinance of 16 December 2016 on Beverages
 
 Indication of products or substances
 
 Directions for use
 
-Number 7: Use
+No 7:
 
 – Sulphur dioxide
 – Potassium disulfite or potassium metabisulfite
 
 a. The maximum amount of sulphur dioxide for
-red wine must not exceed 100 mg/l with a residual sugar content of less than 2 g/l;
+red wine must not exceed 100 mg/l with a residual sugar content of less than 2 g/l.
 b. The maximum amount of sulphur dioxide for
 white wine and rosé must not exceed 150 mg/l
-with a residual sugar content of less than 2 g/l;
+with a residual sugar content of less than 2 g/l.
 c. For all other wines, the maximum amount of
-sulphur dioxide laid down in Annex 9 paragraph 9 of the FDHA Ordinance of 16 December 2016 on Beverages as at 1.5.2017, reduced by 30 mg/l in each case, applies.
+sulphur dioxide laid down in Annex 9 paragraph 9 of the FDHA Ordinance of 16 December 2016 on Beverages as at 1 May 2017,
+reduced by 30 mg/l in each case, applies.
 
-Number 9: Use
-Number 10: Clarification
+No 9:
+No 10:
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
+– Oenological charcoal (activated carbon)
+– Edible gelatine(2)
+– Protein of plant origin from wheat, peas(2) or
+potatoes(2)
+– Isinglass(2)
+– Yeast protein extracts
+– Egg albumen(2)
+– Tannins(2)
+– Casein
+– Potassium caseinate
+– Silicon dioxide
+– Bentonite
+– Pectolytic enzymes
+– Chitosan obtained from Aspergillus niger
+– L(+)-tartric acid
+– Calcium carbonate
+– Neutral potassium tartrate
+– Potassium bicarbonate
+– Lactic acid bacteria
+– L-ascorbic acid
 
-Number 12: Use for acidification
-Number 13: Use for deacidification
+No 12:
 
-Number 16: Use
-Number 18: Addition
-Number 21: Use for aeration
+No 15:
+No 17:
 
 37
-
-Oenological charcoal (activated carbon)
-Edible gelatine(2)
-Proteins of plant origin from wheat or peas(2)
-Isinglass(2)
-Egg albumen(2)
-Tannins(2)
-Casein
-Potassium caseinate
-Silicon dioxide
-Bentonite
-Pectolytic enzymes
-Lactic acid
-L-(+)-tartric acid
-L-(+)-tartric acid
-Calcium carbonate
-Neutral potassium tartrate
-Potassium bicarbonate
-Lactic acid bacteria
-L-ascorbic acid
-Nitrogen
 
 910.181
 
 General Support for Agriculture
 
-Type of process in accordance with Annex 2 of the AlcBO
+Practice and process in accordance with Annex 9 of the FDHA Ordinance of 16 December 2016 on Beverages
+
+No 20:
+No 21:
+No 22:
+No 23:
+No 25:
+No 26:
+No 28:
+No 29:
+No 32:
+No 35:
+No 36:
+No 41:
+No 49:
+No 51:
 
 Indication of products or substances
 
-Number 22: Addition
-Number 23: Addition to stablise the wine
-Number 24:Addition
-Number 26: Addition
-Number 27: Use
-Number 29: Use
-Number 30: Use
-Number 30: Use
-Number 36: Use
-Number 37: Use
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-Carbon dioxide
-Citric acid
-Tannins(2)
-Metatartaric acid
-Gum arabic
-Potassium bitartrate
-Cupric citrate
-Copper sulphate
-Pieces of oak wood
-Potassium alginate
-
+– Nitrogen
+– Carbon dioxide
+– Citric acid
+– Tannins(2)
+– Metatartric acid
+– Gum arabic(2)
+– Potassium bitartrate
+– Cupric citrate
+– Yeast mannoproteins
+– Pieces of oak wood
+– Potassium alginate
+– Chitosan obtained from Aspergillus niger
+– Inactivated yeast
+– Lactic acid
+– L(+)-tartric acid
 (1) For the individual yeast strains: if available, obtained from organic raw materials.
 (2) If available, obtained from organic raw materials.
-
-Section B: …
 
 38
 
 Directions for use
 
-Permitted until 31 July 2015
-
 910.181
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
-Annex 477
-(Art. 4 and 16a number 1a)
+Annex 479
+(Art. 4 and 16b para. 2 let. a)
 
 List of countries
 1
@@ -2721,7 +2688,7 @@ Introduction
 Product categories
 
 The product categories shall be identified by the following codes in accordance with
-Regulation (EC) 1235/200878:
+Regulation (EC) 1235/200880:
 Product categories
 
 Unprocessed crop products
@@ -2753,18 +2720,20 @@ F
 1
 
 In Switzerland not regulated in the Organic Farming Ordinance (Art. 1
-paragraph 3 Organic Farming Ordinance). FINE
+paragraph 3 Organic Farming Ordinance).
 
 1.2
+
 Exclusion from recognition of products during the conversion
 period
+
 Animals and animal products produced during the conversion period shall be excluded from recognition with regard to product categories B and D for all third
 countries listed in this Annex.
 
 2
 Countries
 Argentina
-1. Product categories
+1. Product categories:
 Product categories
 
 Code
@@ -2778,13 +2747,14 @@ products
 
 B
 
-77
-78
+79
+80
 
-Amended by No II para. 2 of the EAER Ordinance of 18 Oct. 2017, in force since
-1 Jan. 2018 (AS 2017 6349).
-Commission Regulation (EC) No. 1235/2008 of 8 December 20081 laying down detailed
-rules for implementation of Council Regulation (EC) No. 834/2007 as regards the arrangements for imports of organic products from third countries, OJ. L 334 of
+Amended by No II para. 2 of the EAER O of 18 Oct. 2017 (AS 2017 6349). Revised by
+No II para. 1 of the EAER O of 31 Oct. 2018, in force since 1 Jan. 2019 (AS 2018 4367).
+Commission Regulation (EC) No 1235/2008 of 8 December 20081 laying down detailed
+rules for implementation of Council Regulation (EC) No 834/2007 as regards the
+arrangements for imports of organic products from third countries, OJ. L 334 of
 12.12.2008, Annex IV; last amended by Implementing Regulation (EU) 2017/872, OJ. L
 134 of 23.5.2017, p. 6.
 
@@ -2794,11 +2764,17 @@ rules for implementation of Council Regulation (EC) No. 834/2007 as regards the 
 
 General Support for Agriculture
 
+Product categories
+
+Code
+
 Processed agricultural products for use as D
 food1
 Vegetative propagating material and seeds F
 for cultivation
-1 Wine, yeast not included
+1
+
+Wine, yeast not included
 
 2. Origin:
 products of categories A, B and F that have been grown in Argentina and products
@@ -2821,7 +2797,8 @@ AR-BIO-002
 
 Food Safety S.A.
 Instituto Argentino para la Certificación y
-Promoción de Productos Agropecuarios Orgánicos S.A. (Argencert)
+Promoción de Productos Agropecuarios
+Orgánicos S.A. (Argencert)
 Letis S.A.
 Organización Internacional Agropecuaria
 (OIA)
@@ -2836,10 +2813,10 @@ www.letis.org
 www.oia.com.ar
 
 6. Body issuing certificate of inspection: as mentioned under Number 5.
-7. Date limit for inclusion: until 31 December 2020
+7. Date limit for inclusion: until 31 December 2020.
 
 Australia
-1. Product categories
+1. Product categories:
 Product categories
 
 Code
@@ -2849,12 +2826,14 @@ Unprocessed crop products
 A
 
 Processed agricultural products for use as D
-feed
+feed1
 Vegetative propagating material and seeds F
 for cultivation
-1 Wine, yeast not included
+1
 
 40
+
+Wine, yeast not included
 
 Limitations
 
@@ -2863,7 +2842,7 @@ ingredients of plant origin.
 
 910.181
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
 2. Origin:
 Products of categories A and F that have been grown in Australia and products of
@@ -2871,13 +2850,13 @@ category D processed in Australia with organically grown ingredients that have b
 grown in Australia;
 3. Production standards:
 National standard for organic and bio-dynamic produce
-4. Competent authority
+4. Competent authority:
 Department of Agriculture,
 organic-bio-dynamic
 
 www.agriculture.gov.au/export/controlled-goods/
 
-5. Certification bodies
+5. Certification bodies:
 Code number
 
 Name
@@ -2903,7 +2882,7 @@ www.organicfoodchain.com.au
 www.ausqual.com.au
 
 6. Body issuing certificate of inspection: as mentioned under Number 5.
-7. Date limit for inclusion: until 31 December 2020
+7. Date limit for inclusion: until 31 December 2020.
 
 Costa Rica
 1. Product categories:
@@ -2916,7 +2895,7 @@ Unprocessed crop products
 A
 
 Processed agricultural products for use
-as feed
+as feed1
 
 D
 
@@ -2924,6 +2903,8 @@ Vegetative propagating material and
 seeds for cultivation
 
 F
+
+1
 
 Limitations
 
@@ -2954,31 +2935,28 @@ Name
 
 Internet address
 
-CR-BIO-001
-
-Servicio Fitosanitario del Estado, Ministerio de Agricultura y Ganadería
-Kiwa BCS Öko-Garantie GmbH
-Eco-LOGICA
-Control unión Perú S.A.C.
-Primus Labs. Esta
-
-www.protecnet.go.cr/SFE/
-Organica.htm
-www.bcs-oeko.com
-www.eco-logica.com
-www.cuperu.com
-www.primuslabs.com
-
 CR-BIO-002
 CR-BIO-003
 CR-BIO-004
 CR-BIO-006
+CR-BIO-007
 
-6. Body issuing certificate of inspection: Servicio Fitosanitario del Estado, Ministerio de Agricultura y Ganadería www.sfe.go.cr
+Kiwa BCS Öko-Garantie GmbH
+www.bcs-oeko.com
+Eco-LOGICA
+www.eco-logica.com
+Control unión Perú S.A.C.
+www.cuperu.com
+Primus Labs. Esta
+www.primuslabs.com
+Primus Auditing Operations de Costa Rica S.A.www.primusauditingops.com
+
+6. Body issuing certificate of inspection: as mentioned under Number 5.
 7. Date limit for inclusion: until 31 December 2020.
+
 EU Member States
 1. Product categories:
-Erzeugniskategorie
+Product category
 
 Code
 
@@ -3013,37 +2991,46 @@ F
 Products of categories A and F, which were produced in the EU, and products of
 categories D and E, which were processed in the EU with organic ingredients, which
 were produced in the EU or imported into the EU:
-a.
+
+81
 
 42
 
+a.
+
 either from Switzerland; or
+
+b.
+
+from a third country recognised under Article 33 (2), Article 38 (d) and Article 40 of Regulation (EC) No 834/2007281 in conjunction with Annex III of
+
+Council Regulation (EC) No 834/2007 of 28 June 2007 on organic production and labelling of organic products and repealing Regulation (EEC) No 2092/91, OJ. L 189 of
+20.7.2007, p. 1; last amended by Regulation (EU) No 517/2013, OJ. L 158 of 10.6.2013,
+p. 1.
 
 910.181
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
-b.
-from a third country recognised under Article 33 (2), Article 38 (d) and
-Article 40 of Regulation (EC) No. 834/2007279 in conjunction with Annex III of
-Regulation (EC) No. 1235/2008380, provided this recognition applies to the product
-in question; or
+Regulation (EC) No 1235/2008382, provided this recognition applies to the
+product in question; or
 c.
 
 from a third country; the products must be certified by an inspection authority or inspection body recognised as equivalent by the EU in accordance with
-Article 33 (3) of Regulation (EC) No. 834/2007 in conjunction with Annex
-IV of Regulation (EC) No. 1235/2008, and this recognition must apply for
+Article 33 (3) of Regulation (EC) No 834/2007 in conjunction with Annex
+IV of Regulation (EC) No 1235/2008, and this recognition must apply for
 the product category concerned and the geographical scope.
 
 3. Production standards:
-Council Regulation (EC) No. 834/2007 of 28 June 2007
+Council Regulation (EC) No 834/2007 of 28 June 2007
 4. Competent authority:
 European Commission, Agriculture Directorate-General, Unit H3
 5. Certification bodies:
-Inspection bodies or authorities laid down in Article 27 of Regulation (EC) No.
+Inspection bodies or authorities laid down in Article 27 of Regulation (EC) No
 834/2007.
 6. Body issuing certificate of inspection: No certificate of inspection is required.
 7. Date limit for inclusion: until 31 December 2020.
+
 India
 1. Product categories:
 Product categories
@@ -3065,19 +3052,16 @@ Limitations
 Products of categories A and F that have been grown in India.
 3. Production standards:
 National Programme for Organic Production
+4. Competent authority:
+Agricultural and Processed Food Export Development Authority (APEDA),
+www.apeda.gov.in/apedawebsite/index.asp
 
-79
+82
 
-80
-
-Council Regulation (EC) No. 834/2007 of 28 June 2007 on organic production and
-labelling of organic products and repealing Regulation (EEC) No 2092/91, OJ. L 189 of
-20.7.2007, p. 1; last amended by Regulation (EU) No 517/2013, OJ. L 158 of 10.6.2013,
-p. 1.
-Commission Regulation (EC) No. 1235/2008 of 8 December 20081 laying down detailed
-rules for implementation of Council Regulation (EC) No. 834/2007 as regards the arrangements for imports of organic products from third countries, OJ. L 334 of
+Commission Regulation (EC) No 1235/2008 of 8 December 20081 laying down detailed
+rules for implementation of Council Regulation (EC) No 834/2007 as regards the arrangements for imports of organic products from third countries, OJ. L 334 of
 12.12.2008, p. 25; last amended by Implementing Regulation (EU) 2017/1473, OJ. L 210
-of 15.8.2017, p. 4-13
+of 15.8.2017, p. 4-13.
 
 43
 
@@ -3085,9 +3069,6 @@ of 15.8.2017, p. 4-13
 
 General Support for Agriculture
 
-4. Competent authority:
-Agricultural and Processed Food Export Development Authority (APEDA),
-www.apeda.gov.in/apedawebsite/index.asp
 5. Certification bodies:
 Code number
 
@@ -3115,14 +3096,14 @@ Food Cert India Pvt. Ltd.
 www.foodcert.in
 IMO Control Private Limited
 www.imocontrol.in
-www.indocert.org
-Indian Organic Certification Agency (Indocert)
-ISCOP (Indian Society for Certification
+Indian Organic Certification Agency (Inwww.indocert.org
+docert)
 www.iscoporganiccertification.
+ISCOP (Indian Society for Certification
 of Organic Products)
 org
-www.laconindia.com
 Lacon Quality Certification Pvt. Ltd.
+www.laconindia.com
 Natural Organic Certification Agro Pvt. Ltd. www.nocaagro.com
 OneCert Asia Agri Certification Pvt. Ltd.
 www.onecertasia.in
@@ -3131,8 +3112,8 @@ www.sgsgroup.in
 Uttarakhand State Organic Certification Agen- www.organicuttarakhand.org/
 cy (USOCA)
 certification.html
-www.vediccertification.com
 Vedic Organic Certification Agency
+www.vediccertification.com
 Rajasthan Organic Certification Agency
 www.krishi.rajasthan.gov.in
 (ROCA)
@@ -3172,18 +3153,17 @@ IN-ORG-026
 
 Internet address
 
-6. Body issuing certificate of inspection: as mentioned under Number 57. Date limit
-for inclusion: until 31 December 2020
-
-Israel
-1. Product categories:
+6. Body issuing certificate of inspection: as mentioned under Number 5.
+7. Date limit for inclusion: until 31 December 2020.
 
 44
 
 910.181
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
+Israel
+1. Product categories:
 Product categories
 
 Code
@@ -3192,12 +3172,12 @@ Unprocessed crop products
 
 A
 
-Limitations
-
 Processed agricultural products for use D
 as food
 Vegetative propagating material and
 seeds for cultivation
+
+Limitations
 
 With the exception of livestock products, or
 their processing products.
@@ -3219,7 +3199,7 @@ from a third country according to this Annex.
 Law for the Regulation of Organic Produce, 5765-2005, and its relevant Regulations.
 4. Competent authority:
 Plant Protection and Inspection Services (PPIS), www.ppis.moag.gov.il
-5. Certification bodies
+5. Certification bodies:
 Code number
 
 Name
@@ -3245,8 +3225,14 @@ IL-ORG-004
 www.iqc.co.il
 www.ppis.moag.gov.il
 
-6. Body issuing certificate of inspection: as mentioned under Number 5
+6. Body issuing certificate of inspection: as mentioned under Number 5.
 7. Date limit for inclusion: until 31 December 2020.
+
+45
+
+910.181
+
+General Support for Agriculture
 
 Japan
 1. Product categories:
@@ -3259,7 +3245,7 @@ Unprocessed crop products
 A
 
 Processed agricultural products for use as
-food
+food1
 
 D
 
@@ -3270,20 +3256,15 @@ ingredients of plant origin.
 
 Vegetative propagating material and seeds F
 for cultivation
-
-45
-
-910.181
-
-General Support for Agriculture
+1
 
 Wine not included
 
 2. Origin:
+Products of categories A and F that have been grown in Japan and products of category D processed in Japan with organically grown ingredients that have been grown
+in Japan or that have been imported into Japan:
+a.
 
-Products of categories A and F that have been grown in Japan and products
-of category D processed in Japan with organically grown ingredients
-that have been grown in Japan or that have been imported into Japan: a.
 Switzerland; or
 
 b.
@@ -3293,13 +3274,13 @@ produced and controlled in that third country in accordance with the rules
 equivalent to those laid down in the Japanese legislation.
 
 3. Production standards:
-Japanese Agricultural Standard for Organic Plants (Notification No. 1605 of the
-MAFF of October 27, 2005) and Japanese Agricultural Standard for Organic Processed Foods (Notification No. 1606 of MAFF of October 27, 2005).
+Japanese Agricultural Standard for Organic Plants (Notification No 1605 of the
+MAFF of October 27, 2005) and Japanese Agricultural Standard for Organic Processed Foods (Notification No 1606 of MAFF of October 27, 2005).
 4. Competent authority:
 Food Manufacture Affairs Division, Food Industry Affairs Bureau, Ministry of
 Agriculture, Forestry and Fisheries, www.maff.go.jp/j/jas/index.html and Food and
 Agricultural Materials Inspection Center (FAMIC), www.famic.go.jp
-5. Certification bodies
+5. Certification bodies:
 Code number
 
 Name
@@ -3312,28 +3293,17 @@ AFAS Certification Center Co., Ltd.
 www.afasseq.com
 NPO Kagoshima Organic Agriculture Associa- www.koaa.or.jp
 tion
-www.yu-ki.or.jp
 Center of Japan Organic Farmers Group
+www.yu-ki.or.jp
 Japan Organic & Natural Foods Association http://jona-japan.org/english/
-http://ecocert.co.jp
 Ecocert Japan Ltd.
+http://ecocert.co.jp
 Bureau Veritas Japan, Inc.
 http://certification.
 bureauveritas.jp/cer-business/
 jas/ nintei_list.html
 OCIA Japan
 www.ocia-jp.com
-Overseas Merchandise Inspection Co. Ltd.
-http://www.omicnet.com/
-omicnet/services-en/organiccertification-en.html
-Organic Farming Promotion Association
-http://yusuikyo.web.fc2.com/
-ASAC Stands for Axis’ System for Auditing www.axis-asac.net
-and Certification and Association for Sustainable Agricultural Certification
-www.epfnetwork.org/okome
-Environmentally Friendly Rice Network
-Ooita Prefecture Organic Agricultural Rewww.d-b.ne.jp/oitayuki
-search Center
 
 JP-BIO-002
 JP-BIO-003
@@ -3342,11 +3312,6 @@ JP-BIO-005
 JP-BIO-006
 JP-BIO-007
 JP-BIO-008
-JP-BIO-009
-JP-BIO-010
-JP-BIO-011
-JP-BIO-012
-JP-BIO-013
 
 46
 
@@ -3354,7 +3319,7 @@ Internet address
 
 910.181
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
 Code number
 
@@ -3362,45 +3327,85 @@ Name
 
 Internet address
 
-JP-BIO-014
+JP-BIO-009
 
+Overseas Merchandise Inspection Co. Ltd.
+
+JP-BIO-010
+JP-BIO-011
+
+www.omicnet.com/
+omicnet/services-en/organiccertification-en.html
+http://yusuikyo.web.fc2.com/
+www.axis-asac.net
+
+Organic Farming Promotion Association
+ASAC Stands for Axis’ System for Auditing
+and Certification and Association for Sustainable Agricultural Certification
+Environmentally Friendly Rice Network
+www.epfnetwork.org/okome
+Ooita Prefecture Organic Agricultural Rewww.d-b.ne.jp/oitayuki
+search Center
 AINOU
-
-JP-BIO-015
-
+www.ainou.or.jp/ainohtm/
+disclosure/nintei-kouhyou.htm
 SGS Japan Incorporation
-
-JP-BIO-016
-
+www.jp.sgs.com/ja/
+home_jp_v2.htm
 Ehime Organic Agricultural Association
+www12.ocn.ne.jp/~aiyuken/
+ninntei20110201.html
+Center for Eco-design Certification Co. Ltd. www.eco-de.co.jp/ list.html
+Organic Certification Association
+http://yuukinin.org
+Japan Eco-system Farming Association
+www.npo-jefa.com
+Hiroshima Environment and Health Associa- www.kanhokyo.or.jp/jigyo/
+tion
+jigyo_05A.html
+Assistant Center of Certification and Inspec- www.accis.jp
+tion for Sustainability
+Organic Certification Organization Co. Ltd.
+www.oco45.net
+Rice Research Organic Food Institute
+http://inasaku.or.tv
+Aya town miyazaki, Japan
+www.town.aya. miyazaki.jp/
+ayatown/ organicfarming/
+index.html
+Tokushima Organic Certified Association
+www.tokukaigi.or.jp/ yuuki/
+Association of Certified Organic Hokkaido
+www.acohorg.org/
+NPO Kumamoto Organic Agriculture Asso- www.kumayuken.org/jas/
+ciation
+certification/index.html
+Hokkaido Organic Promoters Association
+www.hosk.jp/CCP.html
+Association of organic agriculture certificawww8.ocn.ne.jp/~koaa/ jissetion Kochi corporation NPO
+ki.html
+LIFE Co., Ltd.
+www.life-silver.com/jas/"
+Wakayama Organic Certified Association
+www.vaw.ne.jp/aso/woca
+Shimane Organic Agriculture Association
+www.shimane-yuki.or.jp/
+index.html
+The Mushroom Research Institute of Japan
+www.kinoko.or.jp
+International Nature Farming Research Center www.infrc.or.jp
+Organic Certification Center
+www.organic-cert.or.jp
 
+JP-BIO-012
+JP-BIO-013
+JP-BIO-014
+JP-BIO-015
+JP-BIO-016
 JP-BIO-017
 JP-BIO-018
 JP-BIO-019
 JP-BIO-020
-
-Center for Eco-design Certification Co. Ltd.
-Organic Certification Association
-Japan Eco-system Farming Association
-Hiroshima Environment and Health Association
-Assistant Center of Certification and Inspection for Sustainability
-Organic Certification Organization Co. Ltd.
-Rice Research Organic Food Institute
-Aya town miyazaki, Japan
-
-www.ainou.or.jp/ainohtm/
-disclosure/nintei-kouhyou.htm
-www.jp.sgs.com/ja/
-home_jp_v2.htm
-www12.ocn.ne.jp/~aiyuken/
-ninntei20110201.html
-www.eco-de.co.jp/ list.html
-http://yuukinin.org
-www.npo-jefa.com
-www.kanhokyo.or.jp/jigyo/
-jigyo_05A.html
-www.accis.jp
-
 JP-BIO-021
 JP-BIO-022
 JP-BIO-023
@@ -3417,38 +3422,15 @@ JP-BIO-033
 JP-BIO-034
 JP-BIO-035
 
-www.oco45.net
-http://inasaku.or.tv
-www.town.aya. miyazaki.jp/
-ayatown/ organicfarming/
-index.html
-Tokushima Organic Certified Association
-www.tokukaigi.or.jp/ yuuki/
-Association of Certified Organic Hokkaido
-www.acohorg.org/
-NPO Kumamoto Organic Agriculture Asso- www.kumayuken.org/jas/
-ciation
-certification/index.html
-Hokkaido Organic Promoters Association
-www.hosk.jp/CCP.html
-www8.ocn.ne.jp/~koaa/
-Association of organic agriculture certificajisseki.html
-tion Kochi corporation NPO
-LIFE Co., Ltd.
-www.life-silver.com/jas/"
-www.vaw.ne.jp/aso/woca
-Wakayama Organic Certified Association
-Shimane Organic Agriculture Association
-www.shimane-yuki.or.jp/
-index.html
-The Mushroom Research Institute of Japan
-www.kinoko.or.jp
-International Nature Farming Research Center www.infrc.or.jp
-Organic Certification Center
-www.organic-cert.or.jp
-
-6. Body issuing certificate of inspection: as mentioned under Number 5
+6. Body issuing certificate of inspection: as mentioned under Number 5.
 7. Date limit for inclusion: until 31 December 2020.
+
+47
+
+910.181
+
+General Support for Agriculture
+
 Canada
 1. Product categories:
 Product categories
@@ -3466,12 +3448,6 @@ B
 
 Limitations
 
-47
-
-910.181
-
-General Support for Agriculture
-
 Processed agricultural products for use D
 as food
 Processed agricultural products for use E
@@ -3480,8 +3456,6 @@ Vegetative propagating material and
 seeds for cultivation
 
 F
-
-Wine, yeast not included
 
 2. Origin:
 The products of categories A, B and F must have been produced in Canada. The
@@ -3492,53 +3466,44 @@ Canadian legislation
 Organic Products Regulation
 4. Competent authority:
 Canadian Food Inspection Agency (CFIA), www.inspection.gc.ca
-5. Certification bodies
+5. Certification bodies:
 Code number
 
 Name
 
-Internet address
-
-CA-ORG-002 British Columbia Association for Regenera- www.certifiedorganic.bc.ca
-tive Agriculture (BCARA)
+CA-ORG-002 British Columbia Association for Regenerative Agriculture (BCARA)
 CA-ORG-003 CCOF Certification Services
-www.ccof.org
 CA-ORG-004 Centre for Systems Integration (CSI)
-www.csi-ics.com
-CA-ORG-005 Consorzio per il Controllo dei Prodotti Biolog- www.ccpb.it
-ici Società a responsabilità limitata (CCPB
+CA-ORG-005 Consorzio per il Controllo dei Prodotti Biologici Società a responsabilità limitata (CCPB
 SRL)
 CA-ORG-006 Ecocert Canada
-www.ecocertcanada.com
-CA-ORG-007 Fraser Valley Organic Producers Association www.fvopa.ca
+CA-ORG-007 Fraser Valley Organic Producers Association
 (FVOPA)
-www.goa-online.org
 CA-ORG-008 Global Organic Alliance
-CA-ORG-009 International Certification Services Incorpo- www.ics-intl.com
-rated (ICS)
+CA-ORG-009 International Certification Services Incorporated (ICS)
 CA-ORG-010 LETIS SA
-www.letis.org
 CA-ORG-011 Oregon Tilth Incorporated (OTCO)
-http://tilth.org
 CA-ORG-012 Organic Certifiers
-www.organiccertifiers.com
-www.ocia.org
-CA-ORG-013 Organic Crop Improvement Association
-(OCIA)
-www.opam-mb.com
-CA-ORG-014 Organic Producers Association of Manitoba
-Cooperative Incorporated (OPAM)
-CA-ORG-015 Pacific Agricultural Certification Society
-www.pacscertifiedorganic.ca
-(PACS)
-www.ocpro.ca
-CA-ORG-016 Pro-Cert Organic Systems Ltd (Pro-Cert)
 
 48
 
+Internet address
+
+www.certifiedorganic.bc.ca
+www.ccof.org
+www.csi-ics.com
+www.ccpb.it
+www.ecocertcanada.com
+www.fvopa.ca
+www.goa-online.org
+www.ics-intl.com
+www.letis.org
+http://tilth.org
+www.organiccertifiers.com
+
 910.181
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
 Code number
 
@@ -3546,6 +3511,13 @@ Name
 
 Internet address
 
+CA-ORG-013 Organic Crop Improvement Association
+(OCIA)
+CA-ORG-014 Organic Producers Association of Manitoba
+Cooperative Incorporated (OPAM)
+CA-ORG-015 Pacific Agricultural Certification Society
+(PACS)
+CA-ORG-016 Pro-Cert Organic Systems Ltd (Pro-Cert)
 CA-ORG-017 Quality Assurance International Incorporated
 (QAI)
 CA-ORG-018 Quality Certification Services (QCS)
@@ -3554,15 +3526,20 @@ CA-ORG-019 Organisme de Certification Québec Vrai
 CA-ORG-021 TransCanada Organic Certification Services
 (TCO Cert)
 
+www.ocia.org
+www.opam-mb.com
+www.pacscertifiedorganic.ca
+www.ocpro.ca
 www.qai-inc.com
 www.qcsinfo.org
 www.quebecvrai.org
 www.tcocert.ca
 
-6. Body issuing certificate of inspection: as mentioned under Number 5
+6. Body issuing certificate of inspection: as mentioned under Number 5.
 7. Date limit for inclusion: until 31 December 2020.
+
 New Zealand
-1. Product categories
+1. Product categories:
 Product categories
 
 Code
@@ -3577,7 +3554,7 @@ product
 B
 
 Processed agricultural products for use as D
-food
+food1
 
 Limitations
 
@@ -3585,6 +3562,8 @@ Limitations
 
 Vegetative propagating material and seeds F
 for cultivation
+1
+
 Yeast not included
 
 2. Origin:
@@ -3601,23 +3580,22 @@ a third country recognised under this Annex; or
 
 c.
 
-a third country whose production and inspection regulations have been recognised as being equivalent to the MPI „Food Official Organic Assurance
-Programme“ on the basis of the guarantees and information provided by the
+a third country whose production and inspection regulations have been recognised as being equivalent to the MPI «Food Official Organic Assurance
+Programme» on the basis of the guarantees and information provided by the
 competent authorities of the country in question in accordance with the provisions laid down by the MPI. Only organically produced ingredients which
-are intended to be contained in the products of the category C processed in
-New Zealand with a maximum percentage of 5% of the products of agricultural origin may be imported.
-
 49
 
 910.181
 
 General Support for Agriculture
 
+are intended to be contained in the products of the category C processed in
+New Zealand with a maximum percentage of 5% of the products of agricultural origin may be imported.
 3. Production standards:
 MPI Official Organic Assurance Programme Technical Rules for Organic Production
 4. Competent authority:
-New Zealand Ministry for Primary Industries (MPI), www.mpi.govt.nz
-5. Certification bodies
+Ministry for Primary Industries (MPI), www.mpi.govt.nz/exporting/food/organics
+5. Certification bodies:
 Code number
 
 Name
@@ -3631,16 +3609,17 @@ New Zealand Ministry for Primary Industries
 AsureQuality Ltd.
 BioGro New Zealand
 
-http://www.foodsafety.govt.nz/
+www.foodsafety.govt.nz/
 industry/ sectors/organics
-http://www.asurequality.com
+www.asurequality.com
 www.biogro.co.nz
 
 NZ-BIO-002
 NZ-BIO-003
 
-6. Body issuing certificate of inspection: as mentioned under Number 4
+6. Body issuing certificate of inspection: as mentioned under Number 4.
 7. Date limit for inclusion: until 31 December 2020.
+
 Tunisia
 1. Product categories
 Product categories
@@ -3674,16 +3653,17 @@ grown in Tunisia.
 Loi No. 99-30 du 5 avril 1999, relative à l’agriculture biologique; Arrêté du ministre
 de l’agriculture du 28 février 2001, portant approbation du cahier des charges type
 de la production végétale selon le mode biologique.
-4. Competent authority:
-Direction générale de l’Agriculture Biologique (Ministère de l’Agriculture et de
-l’Environnement), www.agriculture.tn and www.onagri.tn
-5. Certification bodies:
+
 50
 
 910.181
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
+4. Competent authority:
+Ministère de l’Agriculture, des Ressources Hydrauliques et de la Pêche,
+www.agriculture.tn and www.onagri.tn
+5. Certification bodies:
 Code number
 
 Name
@@ -3691,28 +3671,29 @@ Name
 Internet address
 
 TN-BIO-001
-TN-BIO-003
-TN-BIO-006
+TN-BIO-007
 
-Ecocert S.A. en Tunisie
-Kiwa BCS Öko-Garantie GmbH
+Ecocert S.A.
 Institut National de la Normalisation et
 de la Propriété Intellectuelle (INNORPI)
-Suolo e Salute
 CCPB Srl
+CERES GmbH
+Kiwa BCS Öko-Garantie GmbH
 
 www.ecocert.com
-www.bcs-oeko.com
 www.innorpi.tn
 
-TN-BIO-007
 TN-BIO-008
+TN-BIO-009
+TN-BIO-010
 
-www.suoloesalute.it
 www.ccpb.it
+www.ceres-cert.com
+www.bcs-oeko.com
 
 6. Body issuing certificate of inspection: as mentioned under Number 5.
-7. Date limit for inclusion: until 31 December 2020
+7. Date limit for inclusion: until 31 December 2020.
+
 United States of America
 1. Product categories:
 Product categories
@@ -3756,19 +3737,6 @@ United States and processed or packaged in the United States in accordance with 
 legislation.
 3. Production standards:
 Organic Foods Production Act of 1990 (7 U.S.C 65 et seq.), National Organic Program (7 CFR 205)
-4. Competent authority:
-United States Department of Agriculture (USDA), Agricultural Marketing Service
-(AMS), www.usda.gov
-5. Certification bodies
-Code number
-
-Name
-
-US-ORG-001 A Bee Organic
-
-Internet address
-
-www.abeeorganic.com
 
 51
 
@@ -3776,17 +3744,23 @@ www.abeeorganic.com
 
 General Support for Agriculture
 
+4. Competent authority:
+United States Department of Agriculture (USDA), Agricultural Marketing Service
+(AMS), www.usda.gov
+5. Certification bodies:
 Code number
 
 Name
 
 Internet address
 
+US-ORG-001
 US-ORG-002
 US-ORG-003
 US-ORG-004
 US-ORG-005
 
+A Bee Organic
 Agricultural Services
 Baystate Organic Certifiers
 Kiwa BCS Öko-Garantie GmbH
@@ -3814,6 +3788,7 @@ Global Culture
 Global Organic Alliance, Inc.
 Global Organic Certification Services
 
+www.abeeorganic.com
 www.ascorganic.com
 www.baystateorganic.org
 www.bcs-oeko.com
@@ -3856,17 +3831,13 @@ US-ORG-026
 US-ORG-027
 US-ORG-028
 
+52
+
 Mayacert S.A.
 Midwest Organic Services Association, Inc.
 Minnesota Crop Improvement Association
 MOFGA Certification Services, LLC
 Montana Department of Agriculture
-
-US-ORG-029 Monterey County Certified Organic
-US-ORG-030 Natural Food Certifiers
-US-ORG-031 Nature’s International Certification Services
-
-52
 
 www.kyagr.com/marketing/
 plantmktg/organic/index.htm
@@ -3882,19 +3853,18 @@ www.mncia.org
 www.mofga.org/
 www.agr.mt.gov.organic/
 Program.asp
-www.ag.co.monterey.ca.us/
-pages/organics
-www.nfccertification.com
-www.naturesinternational.com/
 
 910.181
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
 Code number
 
 Name
 
+US-ORG-029 Monterey County Certified Organic
+US-ORG-030 Natural Food Certifiers
+US-ORG-031 Nature’s International Certification Services
 US-ORG-033 New Hampshire Department of Agriculture,
 Division of Regulatory Services,
 US-ORG-034 New Jersey Department of Agriculture
@@ -3908,17 +3878,7 @@ US-ORG-040
 US-ORG-041
 US-ORG-042
 US-ORG-043
-
-NOFA—New York Certified Organic, LLC
-Ohio Ecological Food and Farm Association
-American International (AI)
-Oklahoma Department of Agriculture
-OneCert
-Oregon Department of Agriculture
-Oregon Tilth Certified Organic
-Organic Certifiers, Inc.
-
-US-ORG-044 Organic Crop Improvement Association
+US-ORG-044
 US-ORG-046
 US-ORG-047
 US-ORG-048
@@ -3931,6 +3891,15 @@ US-ORG-054
 US-ORG-055
 US-ORG-056
 
+NOFA—New York Certified Organic, LLC
+Ohio Ecological Food and Farm Association
+American International (AI)
+Oklahoma Department of Agriculture
+OneCert
+Oregon Department of Agriculture
+Oregon Tilth Certified Organic
+Organic Certifiers, Inc.
+Organic Crop Improvement Association
 Organizacion Internacional Agropecuraria
 Pennsylvania Certified Organic
 Primuslabs.com
@@ -3952,6 +3921,10 @@ US-ORG-061 Basin and Range Organics (BARO)
 
 Internet address
 
+www.ag.co.monterey.ca.us/
+pages/organics
+www.nfccertification.com
+www.naturesinternational.com/
 http://agriculture.nh.gov/
 divisions/markets/
 organic_certification.htm
@@ -3959,15 +3932,14 @@ www.state.nj.us/agriculture/
 http://nmdaweb.nmsu.edu/
 organics-program/
 Organic%20Program.html
-http://www.nofany.org
+www.nofany.org
 www.oeffa.org
 www.americertorganic.com
 www.oda.state.ok.us
 www.onecert.com
 www.oregon.gov/ODA/CID
 www.tilth.org
-http://www.organiccertifiers.
-com
+www.organiccertifiers.com
 www.ocia.org
 www.oia.com.ar
 www.paorganic.org
@@ -3982,7 +3954,7 @@ http://demeter-usa.org/
 www.agr.state.tx.us
 http://ag.utah.gov/divisions/
 plant/organic/index.html
-http://www.nofavt.org
+www.nofavt.org
 http://agr.wa.gov/FoodAnimal?
 Organic/default.htm
 www.yolocounty.org/
@@ -3991,24 +3963,24 @@ http://imo.ch/
 https://basinandrangeorganics.
 org/
 
-6. Body issuing certificate of inspection: as mentioned under Number 5
+6. Body issuing certificate of inspection: as mentioned under Number 5.
 7. Date limit for inclusion: until 31 December 2020.
-
 53
 
 910.181
 
 General Support for Agriculture
 
-Annex 4a81
+Annex 4a83
 (Art. 4a)
 
 List of Recognized Certification Bodies and Inspection
 Authorities outside the list of countries
-1 Introduction
+1
+Introduction
 Product categories
 The product categories shall be identified by the following codes in accordance with
-Regulation (EC) 1235/200882:
+Regulation (EC) 1235/200884:
 Product categories
 
 Unprocessed crop products
@@ -4035,27 +4007,35 @@ Vegetative propagating material and seeds for cultivation
 
 F
 
-1 In accordance with Article 1 paragraph 3 of the Organic Farming Ordinance,
+1
 
+In accordance with Article 1 paragraph 3 of the Organic Farming Ordinance,
 aquaculture is not included within the scope of this provision.
 
-2 Recognized Certification Bodies and Inspection Authorities
-Agreco R.F. Göderz GmbH
-1. Address: Mündener Strasse 19, 37218 Witzenhausen, Germany
-2. Internet address: www.agrecogmbh.de
-3. Countries, code numbers and product categories concerned:
+2
+List
+A CERT European Organization for Certification S.A.
+1. Address: 2 Tilou Street, 54638 Thessaloniki, Greece
+2. Internet address: www.a-cert.org
+3. Countries, Code numbers and Product categories:
 Country
+
+Albania
+Azerbaijan
+Bhutan
+83
+84
+
+54
 
 Code number
 
-Category of products
+AL-BIO-171
+AZ-BIO-171
+BT-BIO-171
+
+Product category
 A
-
-81
-
-82
-
-54
 
 B
 
@@ -4067,183 +4047,119 @@ E
 
 F
 
-Inserted by No II para. 3 of the EAER Ordinance of 18 Oct. 2017, in force since
-(AS 2017 6349). Corrected by No I of the FOAG Ordinance of 26 Feb. 2018, in force
-since 1 April 2018 (AS 2018 1111).
-Commission Regulation (EC) No. 1235/2008 of 8 December 20081 laying down detailed
-rules for implementation of Council Regulation (EC) No. 834/2007 as regards the arrangements for imports of organic products from third countries, OJ. L 334 of
+X
+X
+X
+
+–
+–
+–
+
+–
+–
+–
+
+X
+X
+X
+
+–
+–
+–
+
+–
+–
+–
+
+Inserted by No II para. 3 of the EAER O of 18 Oct. 2017 (AS 2017 6349). Amended by
+No II para. 2 of the EAER O of 31 Oct. 2018, in force since 1 Jan. 2019 (AS 2018 4367).
+Commission Regulation (EC) No 1235/2008 of 8 December 20081 laying down detailed
+rules for implementation of Council Regulation (EC) No 834/2007 as regards the arrangements for imports of organic products from third countries, OJ. L 334 of
 12.12.2008, p. 25; last amended by Implementing Regulation (EU) 2017/872, OJ. L 134
 of 23.5.2017, p. 6.
 
 910.181
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
-Azerbaijan
+Country
 
-AZ-BIO-151
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Cameroon
-
-CM-BIO-151
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Ghana
-
-GH-BIO-151
-
-X
-
--
-
--
-
-X
-
--
-
--
-
+Belarus
+Chile
+China
+Dominican Republic
+Ecuador
+Egypt
+Ethiopia
+Grenada
+Georgia
+Indonesia
+Iran
+Jamaica
+Jordan
+Kenya
+Kazakhstan
+Lebanon
 Morocco
-
-MA-BIO-151
-
-X
-
--
-
--
-
-X
-
--
-
--
-
 Moldova
-
-MD-BIO-151
-
-X
-
--
-
--
-
-X
-
--
-
--
-
+F.Y.R. Macedonia
+Papua New Guinea
+Philippines
+Pakistan
+Serbia
+Russia
+Rwanda
+Saudi Arabia
+Thailand
+Turkey
+Taiwan
+Tanzania
 Ukraine
+Uganda
+South Africa
 
-UA-BIO-151
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-4. Exceptions: in-conversion products, wine
-5. Production standard: Agreco Equivalence Standard (equivalent to Regulation
-(EC) 834/2007)
-Albinspekt
-1. Address: Sheshi Hari Trumen‘, Nd. 1, Hy. 25, Ap. 10, 1016 Tirana, Albania
-2. Internet address: www.albinspekt.com
-3. Countries, code numbers and product categories concerned:
-Code num- Category of products
-Country
-ber
-C
-A
-B
-D
-E
-F
-Albania
-
-AL-BIO-139 X
-
-X
-
--
-
-X
-
--
-
--
-
-Kosovo
-
-XK-BIO-139 X
-
-X
-
--
-
-X
-
--
-
--
-
-4. Exceptions: in-conversion products, wine
-5. Production standard: Albinspekt Organic Standard (equivalent to Regulation (EC)
-834/2007)
-Argencert SA
-1. Address: Bouchard 644, 6ºA, C1106ABJ, Buenos Aires, Argentina
-2. Internet address: www.argencert.com.ar
-3. Countries, code numbers and product categories concerned:
-Category of products
-Country
 Code number
 
-Argentina
+BY-BIO-171
+CL-BIO-171
+CN-BIO-171
+DO-BIO-171
+EC-BIO-171
+EG-BIO-171
+ET-BIO-171
+GD-BIO-171
+GE-BIO-171
+ID-BIO-171
+IR-BIO-171
+JM-BIO-171
+JO-BIO-171
+KE-BIO-171
+KZ-BIO-171
+LB-BIO-171
+MA-BIO-171
+MD-BIO-171
+MK-BIO-171
+PG-BIO-171
+PH-BIO-171
+PK-BIO-171
+RS-BIO-171
+RU-BIO-171
+RW-BIO-171
+SA-BIO-171
+TH-BIO-171
+TR-BIO-171
+TW-BIO-171
+TZ-BIO-171
+UA-BIO-171
+UG-BIO-171
+ZA-BIO-171
 
-AR-BIO-138
-
+Product category
 A
 
 B
 
--
-
--
-
 C
--
 
 D
 
@@ -4252,10 +4168,211 @@ E
 F
 
 X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
 
--
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
--
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+4. Exceptions: in-conversion products and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
 
 55
 
@@ -4263,364 +4380,387 @@ X
 
 General Support for Agriculture
 
-Chile
-
-CL-BIO-138
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Paraguay
-
-PY-BIO-138
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Uruguay
-
-UY-BIO-138
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-4. Exceptions: in-conversion products and products covered by Annex 4 of the
-EAER Ordinance on Organic Farming (SR 910.181)
-5. Production standard: Argencert Organic Standard (equivalent to Regulation (EC)
-834/2007)
-Australian Certified Organic
-1. Address: PO Box 810, 18 Eton Street, Nundah QLD 4012, Australia
-2. Internet address: www.aco.net.au
-3. Countries, code numbers and product categories concerned:
-Category of products
+Agreco R.F. Göderz GmbH
+1. Address: Mündener Strasse 19, 37218 Witzenhausen, Germany
+2. Internet address: www.agrecogmbh.de
+3. Countries, Code numbers and Product categories:
 Country
-Code number
-A
 
-B
-
-C
-
-D
-
-E
-
-F
-
-Australia
-
-AU-BIO-107
-
--
-
-X
-
--
-
-X
-
--
-
--
-
-Cook Islands
-
-CK-BIO-107
-
-X
-
--
-
--
-
--
-
--
-
--
-
-China
-
-CN-BIO-107
-
-X
-
--
-
--
-
-X
-
--
-
--
-
+Azerbaijan
+Bosnia and Herzegovina
+Burkina Faso
+Bolivia
+Cameroon
+Colombia
+Cuba
+Cape Verde
+Dominican Republic
+Ecuador
+Egypt
+Ethiopia
 Fiji
-
-FJ-BIO-107
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Falkland Islands
-
-FK-BIO-107
-
--
-
-X
-
--
-
--
-
--
-
--
-
-Hong Kong
-
-HK-BIO-107
-
-X
-
--
-
--
-
-X
-
--
-
--
-
+Georgia
+Ghana
+Guatemala
+Honduras
 Indonesia
-
-ID-BIO-107
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-South Korea
-
-KR-BIO-107
-
--
-
--
-
--
-
-X
-
--
-
--
-
+Iran
+Kenya
+Kyrgyzstan
+Cambodia
+Kazakhstan
+Sri Lanka
+Morocco
+Moldova
+Montenegro
 Madagascar
-
-MG-BIO-107
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Myanmar
-
-MM-BIO-107
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Malaysia
-
-MY-BIO-107
-
-X
-
--
-
--
-
-X
-
--
-
--
+F.Y.R. Macedonia
+Mali
+Mexico
+Nigeria
+Nicaragua
+Nepal
 
 56
 
+Code number
+
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+AZ-BIO-151
+
+X
+
+–
+
+–
+
+X
+
+–
+
+–
+
+BA-BIO-151
+
+X
+
+–
+
+–
+
+X
+
+–
+
+–
+
+BF–BIO–151
+BO–BIO–151
+CM–BIO–151
+CO–BIO–151
+CU–BIO–151
+CV–BIO–151
+DO–BIO–151
+EC–BIO–151
+EG–BIO–151
+ET–BIO–151
+FJ–BIO–151
+GE–BIO–151
+GH–BIO–151
+GT–BIO–151
+HN–BIO–151
+ID–BIO–151
+IR–BIO–151
+KE–BIO–151
+KG–BIO–151
+KG–BIO–151
+KZ–BIO–151
+LK–BIO–151
+MA–BIO–151
+MD–BIO–151
+ME–BIO–151
+MG–BIO–151
+MK–BIO–151
+ML–BIO–151
+MX–BIO–151
+NG–BIO–151
+NI–BIO–151
+NP–BIO–151
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+–
+X
+X
+–
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
 910.181
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
-Papua New
-Guinea
-
-PG-BIO-107
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Singapore
-
-SG-BIO-107
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Thailand
-
-TH-BIO-107
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Tonga
-
-TO-BIO-107
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Vanuatu
-
-VU-BIO-107
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-4. Exceptions: in-conversion products, products covered by Annex 4 of the EAER
-Ordinance on Organic Farming (SR 910.181)
-5. Production standard: ACO Standard 2013 (equivalent to Regulation (EC)
-834/2007)
-Balkan Biocert Skopje
-1. Address: Frederik Sopen Str. 2/9, 1000 Skopje, Republic of Macedonia
-2. Internet address: www.balkanbiocert.mk
-3. Countries, code numbers and product categories concerned:
-Category of products
 Country
+
+Peru
+Papua New Guinea
+Philippines
+Paraguay
+Serbia
+Russia
+Solomon Islands
+Senegal
+Suriname
+El Salvador
+Togo
+Thailand
+Turkmenistan
+Tonga
+Tuvalu
+Tanzania
+Ukraine
+Uganda
+Uruguay
+Uzbekistan
+Venezuela
+Vietnam
+Samoa
+South Africa
+
 Code number
 
-Macedonia
+PE–BIO–151
+PG–BIO–151
+PH–BIO–151
+PY–BIO–151
+RS–BIO–151
+RU–BIO–151
+SB–BIO–151
+SN–BIO–151
+SR–BIO–151
+SV–BIO–151
+TG–BIO–151
+TH–BIO–151
+TM–BIO–151
+TO–BIO–151
+TV–BIO–151
+TZ–BIO–151
+UA–BIO–151
+UG–BIO–151
+UY–BIO–151
+UZ–BIO–151
+VE–BIO–151
+VN–BIO–151
+WS–BIO–151
+ZA–BIO–151
 
+Product category
 A
 
 B
 
-MK-BIO-157 X
-
-X
-
 C
--
 
 D
 
@@ -4629,39 +4769,176 @@ E
 F
 
 X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
 
--
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
--
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+–
+X
+X
+–
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
 4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
-EAER Ordinance on Organic Farming (SR 910.181)
-5. Production standard: International Accredited Certification Bodies Equivalent
-European Union Organic Production Standard for Third Countries (equivalent to
-Regulation (EC) 834/2007)
-Bioagricert Srl
-1. Address: Via dei Macabraccia, 8/3-4-5, 40033 Casalecchio di Reno (BO), Italy
-2. Internet address: www.bioagricert.org
-3. Countries, code numbers and product categories concerned:
-Country
+EAER Ordinance on Organic Farming (SR 910.181).
 
-Albanien
+Agricert – Certificação de Produtos Alimentares LDA
+1. Address: Rua Alfredo Mirante, 1, R/c Esq., 7350-154 Elvas, Portugal
+2. Internet address: www.agricert.pt
+3. Countries, Code numbers and Product categories:
+Country
 
 Code number
 
-AL-BIO-132
+Angola
+AO-BIO-172
+Sao Tomé and Principe ST-BIO-172
 
-Category of products
+Product category
 A
 
 B
 
-X
-
--
-
 C
--
 
 D
 
@@ -4670,10 +4947,21 @@ E
 F
 
 X
-
 X
 
 -
+
+–
+–
+
+X
+X
+
+–
+–
+
+–
+–
 
 57
 
@@ -4681,391 +4969,24 @@ X
 
 General Support for Agriculture
 
-Bangladesh
-
-BD-BIO-132
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Brazil
-
-BR-BIO-132
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-China
-
-CN-BIO-132
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Ecuador
-
-EC-BIO-132
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Indonesien
-
-ID-BIO-132
-
-X
-
--
-
--
-
--
-
--
-
--
-
-India
-
-IN-BIO-132
-
--
-
--
-
--
-
-X
-
--
-
--
-
-Iran
-
-IR-BIO-132
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Cambodia
-
-KH-BIO-132
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-South Korea
-
-KR-BIO-132
-
-X
-
--
-
--
-
--
-
--
-
--
-
-Laos
-
-LA-BIO-132
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Morocco
-
-MA-BIO-132
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Myanmar
-
-MM-BIO-132
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Mexico
-
-MX-BIO-132
-
-X
-
-X
-
--
-
-X
-
--
-
--
-
-Nepal
-
-NP-BIO-132
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-French Polynesia
-
-PF-BIO-132
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Serbia
-
-RS-BIO-132
-
-X
-
-X
-
--
-
--
-
--
-
--
-
-San Marino
-
-SM-BIO-132
-
--
-
--
-
--
-
-X
-
--
-
--
-
-Senegal
-
-SN-BIO-132
-
-X
-
--
-
--
-
--
-
--
-
--
-
-Togo
-
-TG-BIO-132
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Thailand
-
-TH-BIO-132
-
-X
-
-X
-
--
-
-X
-
-X
-
--
-
-58
-
-910.181
-
-Organic Farming. EAER Ordinance
-
-Turkey
-
-TR-BIO-132
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Ukraine
-
-UA-BIO-132
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Vietnam
-
-VN-BIO-132
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-4. Exceptions: in-conversion products and products covered by Annex 4 of the
-EAER Ordinance on Organic Farming (SR 910.181)
-Specification: category of products B: only products from beekeeping recognized.
-5. Production standard: BAC EU Equivalent Organic Standard (equivalent to Regulation (EC) 834/2007)
-Bio.inspecta AG
-1. Address: Ackerstrasse, 5070 Frick, Switzerland
-2. Internet address: www.bio-inspecta.ch
-3. Countries, code numbers and product categories concerned:
-Category of products
+4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
+
+Albinspekt
+1. Address: Sheshi Hari Trumen’, Nd. 1, Hy. 25, Ap. 10, 1016 Tirana, Albania
+2. Internet address: www.albinspekt.com
+3. Countries, Code numbers and Product categories:
 Country
+
 Code number
+
+Albania
+Kosovo
+
+AL-BIO-139
+XK-BIO-139
+
+Product category
 A
 
 B
@@ -5078,181 +4999,305 @@ E
 
 F
 
-United Arab Emirates
+X
+X
 
-AE-BIO-161
+X
+X
+
+–
+–
+
+X
+X
+
+–
+–
+
+–
+–
+
+4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
+
+Argencert SA
+1. Address: Bouchard 644, 6ºA, C1106ABJ, Buenos Aires, Argentina
+2. Internet address: www.argencert.com.ar
+3. Countries, Code numbers and Product categories:
+Country
+
+Argentina
+Chile
+Paraguay
+Uruguay
+
+Code number
+
+AR-BIO-138
+CL-BIO-138
+PY-BIO-138
+UY-BIO-138
+
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+–
+X
+X
+X
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+X
+X
+X
+X
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+4. Exceptions: in-conversion products and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
+
+Australian Certified Organic
+1. Address: PO Box 810, 18 Eton Street, Nundah QLD 4012, Australia
+2. Internet address: www.aco.net.au
+
+58
+
+910.181
+
+Organic Farming. EAER O
+
+3. Countries, Code numbers and Product categories:
+Land
+
+Code number
+
+Australia
+Cook Island
+China
+Fiji
+Falkland Islands
+Hong Kong
+Indonesia
+South Korea
+Madagascar
+Myanmar
+Malaysia
+Papua New Guinea
+Singapore
+Thailand
+Taiwan
+Tonga
+Vanuatu
+
+AU-BIO-107
+CK-BIO-107
+CN-BIO-107
+FJ-BIO-107
+FK-BIO-107
+HK-BIO-107
+ID-BIO-107
+KR-BIO-107
+MG-BIO-107
+MM-BIO-107
+MY-BIO-107
+PG-BIO-107
+SG-BIO-107
+TH-BIO-107
+TW-BIO-107
+TO-BIO-107
+VU-BIO-107
+
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+–
+X
+X
+X
+–
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+X
+–
+X
+–
+X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+4. Exceptions: in-conversion products and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
+
+Balkan Biocert Skopje
+1. Address: Frederik Sopen Str. 2/9, 1000 Skopje, Republic of Macedonia
+2. Internet address: www.balkanbiocert.mk
+3. Countries, Code numbers and Product categories:
+Country
+
+F.Y.R Macedonia
+
+Code number
+
+MK–BIO–157
+
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
 
 X
 
--
+X
 
--
+–
 
 X
 
--
+–
 
--
+–
 
-Albania
-
-AL-BIO-161
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Armenia
-
-AM-BIO-161
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Azerbaijan
-
-AZ-BIO-161
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Bosnia and Herzegovina
-
-BA-BIO-161
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Burkina Faso
-
-BF-BIO-161
-
-X
-
--
-
--
-
--
-
--
-
--
-
-Benin
-
-BJ-BIO-161
-
-X
-
--
-
--
-
--
-
--
-
--
-
-Brazil
-
-BR-BIO-161
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Cuba
-
-CU-BIO-161
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Dominican Republic
-
-DO-BIO-161
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Ethiopia
-
-ET-BIO-161
-
-X
-
--
-
--
-
-X
-
--
-
--
+4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
 
 59
 
@@ -5260,374 +5305,247 @@ X
 
 General Support for Agriculture
 
-Georgia
+Bioagricert Srl
+1. Address: Via dei Macabraccia, 8/3–4–5, 40033 Casalecchio di Reno (BO), Italy
+2. Internet address: www.bioagricert.org
+3. Countries, Code numbers and Product categories:
+Country
 
-GE-BIO-161
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Ghana
-
-GH-BIO-161
-
-X
-
--
-
--
-
-X
-
--
-
--
-
+Albania
+Bangladesh
+Brazil
+China
+Ecuador
 Indonesia
-
-ID-BIO-161
-
-X
-
--
-
--
-
-X
-
--
-
--
-
+India
 Iran
-
-IR-BIO-161
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Kenya
-
-KE-BIO-161
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Kyrgyzstan
-
-KG-BIO-161
-
-X
-
--
-
--
-
-X
-
--
-
--
-
+Cambodia
 South Korea
-
-KR-BIO-161
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Kazakhstan
-
-KZ-BIO-161
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Lebanon
-
-LB-BIO-161
-
-X
-
--
-
--
-
-X
-
--
-
--
-
+Laos
 Morocco
-
-MA-BIO-161
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Moldova
-
-MD-BIO-161
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Philippines
-
-PH-BIO-161
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Russia
-
-RU-BIO-161
-
-X
-
--
-
--
-
-X
-
--
-
--
-
+Myanmar
+Mexico
+Nepal
+French Polynesia
+Serbia
+San Marino
 Senegal
-
-SN-BIO-161
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Tajikistan
-
-TJ-BIO-161
-
-X
-
--
-
--
-
-X
-
--
-
--
-
+Togo
+Thailand
 Turkey
-
-TR-BIO-161
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Tanzania
-
-TZ-BIO-161
-
-X
-
--
-
--
-
-X
-
--
-
--
-
 Ukraine
-
-UA-BIO-161
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Uzbekistan
-
-UZ-BIO-161
-
-X
-
--
-
--
-
-X
-
--
-
--
-
 Vietnam
 
-VN-BIO-161
+Code number
+
+AL–BIO–132
+BD–BIO–132
+BR–BIO–132
+CN–BIO–132
+EC–BIO–132
+ID–BIO–132
+IN–BIO–132
+IR–BIO–132
+KH–BIO–132
+KR–BIO–132
+LA–BIO–132
+MA–BIO–132
+MM–BIO–132
+MX–BIO–132
+NP–BIO–132
+PF–BIO–132
+RS–BIO–132
+SM–BIO–132
+SN–BIO–132
+TG–BIO–132
+TH–BIO–132
+TR–BIO–132
+UA–BIO–132
+VN–BIO–132
+
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
 
 X
-
--
-
--
-
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
 X
 
--
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+X
+–
+–
+X
+–
+–
+–
+X
+–
+–
+–
 
--
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+–
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+–
+X
+–
+X
+X
+X
+X
+X
+
+X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+X
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
+Specification: product category B: only products from beekeeping recognized.
+
+BIO CERTIFICADORA SERVICIOS LIMITADA
+1. Address: Vegas de Saldías 57, Chillán, Chile
+2. Internet address: www.bioaudita.cl
 
 60
 
 910.181
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
-Kosovo
-
-XK-BIO-161
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-South Africa
-
-ZA-BIO-161
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-4. Exceptions: in-conversion products, wine.
-5. Production standard: Austria Bio Garantie-Production Standard (ABG-PS)
-(equivalent to Regulation (EC) 834/2007)
-Bio Latina Certificadora (Biolatina)
-1. Address: Jr. Domingo Millán 852, Jesús Maria, Lima 11, Lima, Peru
-2. Internet address: www.biolatina.com
-3. Countries, code numbers and product categories concerned:
-Category of products
+3. Countries, Code numbers and Product categories:
 Country
+
 Code number
+
+Prouduct category
 A
 
 B
@@ -5640,226 +5558,286 @@ E
 
 F
 
-Bolivia
+Chile
 
-BO-BIO-118
-
-X
-
-X
-
--
-
-X
-
--
-
--
-
-Colombia
-
-CO-BIO-118
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Guatemala
-
-GT-BIO-118
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Honduras
-
-HN-BIO-118
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Mexico
-
-MX-BIO-118 X
-
--
-
--
-
-X
-
--
-
--
-
-Nicaragua
-
-NI-BIO-118
+CL-BIO-010
 
 X
 
 X
 
--
+–
 
 X
 
--
-
--
-
-Panama
-
-PA-BIO-118
+–
 
 X
 
--
+4. Exceptions: in-conversion products and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
+Specification: product category B: only honey is recognized.
+
+Bio.inspecta AG
+1. Address: Ackerstrasse, 5070 Frick, Switzerland
+2. Internet address: www.bio–inspecta.ch
+3. Countries, Code numbers and Product categories:
+Country
+
+Code number
+
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+United Arab Emirates
+Albania
+Armenia
+Azerbaijan
+Bosnia and Herzegovina
+Burkina Faso
+Benin
+Brazil
+Ivory Coast
+Cuba
+Dominican Republic
+Ethiopia
+Georgia
+Ghana
+Indonesia
+Iran
+Kenya
+Kyrgyzstan
+South Korea
+Kazakhstan
+Lebanon
+Morocco
+Moldova
+
+AE–BIO–161
+AL–BIO–161
+AM–BIO–161
+AZ–BIO–161
+BA–BIO–161
 
 X
-
--
-
--
-
-Peru
-
-PE-BIO-118
-
+X
+X
+X
 X
 
-X
+–
+–
+–
+–
+–
 
--
-
-X
-
--
-
--
-
-El Slavador
-
-SV-BIO-118
+–
+–
+–
+–
+–
 
 X
-
--
-
--
-
+X
+X
+X
 X
 
--
+–
+–
+–
+–
+–
 
--
+–
+–
+–
+–
+–
 
-Venezuela
-
-VE-BIO-118
+BF–BIO–161
+BJ–BIO–161
+BR–BIO–161
+CI–BIO–161
+CU–BIO–161
+DO–BIO–161
+ET–BIO–161
+GE–BIO–161
+GH–BIO–161
+ID–BIO–161
+IR–BIO–161
+KE–BIO–161
+KG –BIO–161
+KR–BIO–161
+KZ–BIO–161
+LB–BIO–161
+MA–BIO–161
+MD–BIO–161
 
 X
-
--
-
--
-
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
 X
 
--
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
--
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
-4. Exceptions: in-conversion products, wine
-Specification: category of products B: only products from beekeeping recognized.
-5. Production standard: Normas basicas para la agricultura organica de Bio Latina
-(equivalent to Regulation (EC) 834/2007)
-Bolicert Ltd.
+–
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
 61
 
 910.181
 
+Country
+
+Philippines
+Russia
+Senegal
+Tajikistan
+Turkey
+Tanzania
+Ukraine
+Uzbekistan
+Vietnam
+Kosovo
+South Africa
+
 General Support for Agriculture
 
-1. Address: Colon Street 756, floor 2, office 2A, Edificio Valdivia, Casilla 13030,
-La Paz, Bolivia
-2. Internet address: http://www.bolicert.org
-3. Countries, code numbers and product categories concerned:
-Code num- Category of products
-Country
-ber
-C
-A
-B
-D
-E
-F
-Bolivia
-
-BO-BIO-126 X
-
--
-
--
-
-X
-
--
-
--
-
-4. Exceptions: in-conversion products, wine
-5. Production standard: ACB Equivalent European Union Organic Production &
-Processing Standard for Third Countries (equivalent to Regulation (EC) 834/2007)
-Caucascert Ltd.
-1. Address: 2, Marshal Gelovani Street, 5th floor, Suite 410, Tbilisi 0159, Georgia
-2. Internet address: www.caucascert.ge
-3. Countries, code numbers and product categories concerned:
-Category of products
-Country
 Code number
 
-Georgia
+PH–BIO–161
+RU–BIO–161
+SN–BIO–161
+TJ–BIO–161
+TR–BIO–161
+TZ–BIO–161
+UA–BIO–161
+UZ–BIO–161
+VN–BIO–161
+XK –BIO–161
+ZA–BIO–161
 
-GE-BIO-117
-
+Product category
 A
 
 B
 
-X
-
--
-
 C
--
 
 D
 
@@ -5868,66 +5846,209 @@ E
 F
 
 X
-
--
-
--
-
-4. Exceptions: in-conversion products
-5. Production standard: Green Caucasus “Standard for Production, Processing,
-Labelling and Marketing of Organically Produced Foods”, equivalent to Regulation
-(EC) 834/2007
-CCOF Certification Services (CCOF)
-1. Address: 2155 Delaware Avenue, Suite 150, Santa Cruz, CA 95060, USA
-2. Internet address: www.ccof.org
-3. Countries, code numbers and product categories concerned:
-Category of products
-Country
-Code number
-
-Mexico
-
-A
-
-B
-
-MX-BIO-105 X
-
--
-
-C
--
-
-D
-
-E
-
-F
-
+X
+X
+X
+X
+X
+X
+X
+X
+X
 X
 
--
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
--
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
 4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
-EAER Ordinance on Organic Farming (SR 910.181)
-5. Production standard: CCOF Manual Three Global Market Access Program
-(equivalent to Regulation (EC) 834/2007)
+EAER Ordinance on Organic Farming (SR 910.181).
+
+Bio Latina Certificadora (Biolatina)
+1. Address: Jr. Domingo 852, Jesús Maria, Lima 11, Lima, Peru
+2. Internet address: www.biolatina.com
+3. Countries, Code numbers and Product categories:
+Country
+
+Bolivia
+Colombia
+Guatemala
+Honduras
+Mexico
+Nicaragua
+Panama
+Peru
+El Salvador
+Venezuela
+
+Code number
+
+BO-BIO-118
+CO-BIO-118
+GT-BIO-118
+HN-BIO-118
+MX-BIO-118
+NI-BIO-118
+PA-BIO-118
+PE-BIO-118
+SV-BIO-118
+VE-BIO-118
+
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+X
+–
+–
+–
+–
+X
+–
+X
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
+Specification: product category B: only products from beekeeping recognized.
 
 62
 
 910.181
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
-CCPB Srl
-1. Address: Viale Masini 36, 40126 Bologna, Italy
-2. Internet address: www.ccpb.it
-3. Countries, code numbers and product categories concerned:
-Category of products
+Bolicert Ltd.
+1. Address: Colon Street 756, floor 2, office 2A, Edificio Valdivia, Casilla 13030,
+La Paz, Bolivia
+2. Internet address: www.bolicert.org
+3. Countries, Code numbers and Product categories:
 Country
+
 Code number
+
+Product category
 A
 
 B
@@ -5939,155 +6060,104 @@ D
 E
 
 F
-
-China
-CN-BIO-102 X
-X
-Egypt
-EG-BIO-102 X
-X
-X
-Iraq
-IQ-BIO-102
-X
-Lebanon
-LB-BIO-102 X
-X
-X
-Morocco
-MA-BIO-102 X
-X
-Philippines
-PH-BIO-102 X
-X
-San Marino
-SM-BIO-102 X
-X
-X
-Syria
-SY-BIO-102 X
-Tunisia
-TN-BIO-102 X
-Turkey
-TR-BIO-102 X
-X
-4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
-EAER Ordinance on Organic Farming (SR 910.181)
-5. Production standard: CCPB Organic Production Standards (equivalent to Regulation (EC) 834/2007)
-CERES Certification of Environmental Standards GmbH
-1. Address: Vorderhaslach 1, 91230 Happurg, Deutschland
-2. Internet address: www.ceres-cert.com
-3. Countries, code numbers and product categories concerned:
-Category of products
-Country
-Code number
-A
-
-B
-
-C
-
-D
-
-E
-
-F
-
-Albania
-
-AL-BIO-140
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Azerbaijan
-
-AZ-BIO-140
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Burkina Faso
-
-BF-BIO-140
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Benin
-
-BJ-BIO-140
-
-X
-
--
-
--
-
-X
-
--
-
--
 
 Bolivia
 
-BO-BIO-140
+BO-BIO-126
 
 X
 
--
+–
 
--
-
-X
-
--
-
--
-
-Brazil
-
-BR-BIO-140
+–
 
 X
 
+–
+
+–
+
+4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
+
+Caucascert Ltd.
+1. Address: 2, Marshal Gelovani Street, 5th floor, Suite 410, Tbilisi 0159, Georgia
+2. Internet address: www.caucascert.ge
+3. Countries, Code numbers and Product categories:
+Country
+
+Georgia
+
+Code number
+
+GE–BIO–117
+
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
 X
 
--
+X
+
+–
 
 X
 
--
+–
 
--
+X
+
+4. Exceptions: in-conversion products.
+
+CCOF Certification Services (CCOF)
+1. Address: 2155 Delaware Avenue, Suite 150, Santa Cruz, CA 95060, USA
+2. Internet address: www.ccof.org
+3. Countries, Code numbers and Product categories:
+Country
+
+Mexico
+
+Code number
+
+MX–BIO–105
+
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+X
+
+–
+
+–
+
+X
+
+–
+
+–
+
+4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
 
 63
 
@@ -6095,517 +6165,94 @@ X
 
 General Support for Agriculture
 
-Chile
+CCPB Srl
+1. Address: Viale Masini 36, 40126 Bologna, Italy
+2. Internet address: www.ccpb.it
+3. Countries, Code numbers and Product categories:
+Country
 
-CL-BIO-140
-
-X
-
-X
-
--
-
-X
-
--
-
--
-
+United Arab Emirates
+Afghanistan
+Albania
+Armenia
+Azerbaijan
+Belarus
 China
-
-CN-BIO-140
-
-X
-
-X
-
--
-
-X
-
--
-
--
-
-Colombia
-
-CO-BIO-140
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Dominican Republic DO-BIO-140
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Ecuador
-
-EC-BIO-140
-
-X
-
--
-
--
-
-X
-
--
-
--
-
+Algeria
 Egypt
-
-EG-BIO-140
-
-X
-
-X
-
--
-
-X
-
--
-
--
-
 Ethiopia
-
-ET-BIO-140
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Grenada
-
-GD-BIO-140
-
-X
-
--
-
--
-
-X
-
--
-
--
-
+Georgia
 Ghana
-
-GH-BIO-140
-
-X
-
--
-
--
-
--
-
--
-
--
-
-Indonesia
-
-ID-BIO-140
-
-X
-
--
-
--
-
-X
-
--
-
--
-
+Iraq
 Iran
-
-IR-BIO-140
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Jamaica
-
-JM-BIO-140
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Kenia
-
-KE-BIO-140
-
-X
-
--
-
--
-
-X
-
--
-
--
-
+Jordan
 Kyrgyzstan
-
-KG-BIO-140
-
-X
-
--
-
--
-
-X
-
--
-
--
-
 Kazakhstan
-
-KZ-BIO-140
-
-X
-
--
-
--
-
-X
-
--
-
--
-
+Lebanon
 Morocco
-
-MA-BIO-140 X
-
--
-
--
-
-X
-
--
-
--
-
 Moldova
-
-MD-BIO-140 X
-
--
-
--
-
-X
-
--
-
--
-
-The former Yugoslav
-Republic of Mace- MK-BIO-140 X
-donia
-
--
-
--
-
-X
-
--
-
--
-
 Mali
-
-ML-BIO-140
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Mexico
-
-MX-BIO-140 X
-
-X
-
--
-
-X
-
--
-
--
+Nigeria
+Philippines
+Qatar
+Serbia
+Russia
+Saudi Arabia
+San Marino
+Senegal
+Syria
+Thailand
+Tajikistan
+Turkmenistan
+Tunisia
+Turkey
 
 64
 
-910.181
-
-Organic Farming. EAER Ordinance
-
-Peru
-
-PE-BIO-140
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Papua New Guinea PG-BIO-140
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Philippines
-
-PH-BIO-140
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Paraguay
-
-PY-BIO-140
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Serbia
-
-RS-BIO-140
-
-X
-
-X
-
--
-
-X
-
--
-
--
-
-Russia
-
-RU-BIO-140
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Rwanda
-
-RW-BIO-140 X
-
--
-
--
-
-X
-
--
-
--
-
-Saudi Arabia
-
-SA-BIO-140
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Senegal
-
-SN-BIO-140
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Togo
-TG-BIO-140 X
-X
-Thailand
-TH-BIO-140 X
-X
-X
-Turkey
-TR-BIO-140 X
-X
-Taiwan
-TW-BIO-140 X
-Tanzania
-TZ-BIO-140 X
-X
-Ukraina
-UA-BIO-140 X
-X
-Uganda
-UG-BIO-140 X
-X
-Uzbekistan
-UZ-BIO-140 X
-X
-Vietnam
-VN-BIO-140 X
-X
-South Africa
-ZA-BIO-140 X
-X
-X
-4. Exceptions: in-conversion products, wine
-5. Production standard: Policy on Certification in Third Countries (equivalent to
-Regulation (EC) 834/2007)
-Certificadora Mexicana de Productos y Procesos Ecológicos S.C. (CERTIMEX)
-1. Address: Calle 16 de Septiembre N° 204, Ejido Guadalupe Victoria, Oaxaca, C.P.
-68026, Mexico
-2. Internet address: www.certimexsc.com
-3. Countries, code numbers and product categories concerned:
-Category of products
-Country
 Code number
 
-Mexico
+AE–BIO–102
+AF–BIO–102
+AL–BIO–102
+AM–BIO–102
+AZ–BIO–102
+BY–BIO–102
+CN–BIO–102
+DZ–BIO–102
+EG–BIO–102
+ET–BIO–102
+GE–BIO–102
+GH–BIO–102
+IQ–BIO–102
+IR–BIO–102
+JO–BIO–102
+KG–BIO–102
+KZ–BIO–102
+LB–BIO–102
+MA–BIO–102
+MD–BIO–102
+ML–BIO–102
+NG–BIO–102
+PH–BIO–102
+QA–BIO–102
+RS–BIO–102
+RU–BIO–102
+SA–BIO–102
+SM–BIO–102
+SN–BIO–102
+SY–BIO–102
+TH–BIO–102
+TJ–BIO–102
+TM–BIO–102
+TN–BIO–102
+TR–BIO–102
 
+Product category
 A
 
 B
 
-MX-BIO-104 X
-
-X
-
 C
--
 
 D
 
@@ -6614,110 +6261,563 @@ E
 F
 
 X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
 
--
+X
+–
+X
+–
+X
+–
+X
+X
+X
+–
+X
+–
+X
+X
+X
+X
+–
+X
+X
+–
+X
+–
+X
+X
+–
+–
+X
+X
+–
+X
+–
+–
+–
+X
+X
 
--
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+X
+–
+X
+–
+X
+X
+X
+X
+X
+–
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+–
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+
+X
+–
+X
+–
+–
+–
+X
+X
+X
+–
+X
+–
+X
+X
+X
+–
+–
+X
+X
+–
+X
+–
+X
+–
+–
+–
+X
+X
+–
+X
+–
+–
+–
+–
+X
+
+910.181
+
+Organic Farming. EAER O
+
+Country
+
+Code number
+
+Product category
+
+Ukraine
+Uganda
+Uzbekistan
+South Africa
+
+UA–BIO–102
+UG–BIO–102
+UZ–BIO–102
+ZA–BIO–102
+
+X
+X
+X
+X
+
+X
+–
+–
+X
+
+–
+–
+–
+–
+
+X
+–
+X
+X
+
+X
+–
+–
+X
+
+–
+–
+–
+X
+
+4. Exceptions: in-conversion products and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
+
+CERES Certification of Environmental Standards GmbH
+1. Address: Vorderhaslach 1, 91230 Happurg, Germany
+2. Internet address: www.ceres-cert.com
+3. Countries, Code numbers and Product categories:
+Country
+
+United Arab Emirates
+Albania
+Armenia
+Azerbaijan
+Burkina Faso
+Benin
+Bolivia
+Brazil
+Bhutan
+Belarus
+Democratic Republic
+of Congo
+Chile
+Cameroon
+China
+Colombia
+Dominican Republic
+Ecuador
+Egypt
+Ethiopia
+Grenada
+Ghana
+Guatemala
+Honduras
+Indonesia
+
+Code number
+
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+AE-BIO-140
+AL-BIO-140
+AM-BIO-140
+AZ-BIO-140
+BF-BIO-140
+BJ-BIO-140
+BO-BIO-140
+BR-BIO-140
+BT-BIO-140
+BY-BIO-140
+CD-BIO-140
+
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+X
+X
+–
+–
+–
+X
+X
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+CL-BIO-140
+CM-BIO-140
+CN-BIO-140
+CO-BIO-140
+DO-BIO-140
+EC-BIO-140
+EG-BIO-140
+ET-BIO-140
+GD-BIO-140
+GH-BIO-140
+GT-BIO-140
+HN-BIO-140
+ID-BIO-140
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
 65
 
 910.181
 
-General Support for Agriculture
-
-4. Exceptions: in-conversion products, wine
-Specification: category of products B: only products from beekeeping recognized.
-5. Production standard: Certimex Normas para la Produccion, el Procesamiento y la
-Comercializacion de Productos Ecologicos (equivalent to Regulation (EC)
-834/2007)
-Certisys
-1. Address: Rue de l’Escrime/Schermlaan 85, B-1150 Brussels, Belgium
-2. Internet address: www.certisys.eu
-3. Countries, code numbers and product categories concerned:
-Category of products
 Country
-Code number
-A
 
-B
-
-C
-
-D
-
-E
-
-F
-
-Burkina Faso
-BF-BIO-128 X
-X
-Burundi
-BI-BIO-128
-X
-X
-Benin
-BJ-BIO-128
-X
-X
-Democratic Republic
-CD-BIO-128 X
-X
-of Congo
-Ivory Coast
-CI-BIO-128
-X
-X
-Cameroon
-CM-BIO-128 X
-X
-Ghana
-GH-BIO-128 X
-X
+Iran
+Jamaica
+Kenya
+Kyrgyzstan
+Cambodia
+Kazakhstan
+Laos
+St. Lucia
+Morocco
+Moldova
+Montenegro
+Madagascar
+F.Y.R. Macedonia
 Mali
-ML-BIO-128 X
-X
-Rwanda
-RW-BIO-128 X
-X
-Senegal
-SN-BIO-128 X
-X
-Togo
-TG-BIO-128 X
-X
-Tanzania
-TZ-BIO-128 X
-X
-Uganda
-UG-BIO-128 X
-X
-4. Exceptions: in-conversion products, wine
-5. Production standard: Certisys Standard for Organic Production in Non-EU countries (equivalent to Regulation (EC) 834/2007)
-Company of Organic Agriculture in Palestine
-1. Address: Ramallah-AL-Masioun-sabat building 2nd floor, P.O.BOX: 4504,
-Palestine
-2. Internet address: http://coap.org.ps
-3. Countries, code numbers and product categories concerned:
-Category of products
-Country
-Code numbe
-
+Myanmar/Burma
+Malawi
+Mexico
+Malaysia
+Mozambique
+Namibia
+Nigeria
+Nicaragua
+Nepal
+Panama
+Peru
+Papua New Guinea
+Philippines
+Pakistan
 Occupied Palestinian
-Territory
+Territories
+Paraguay
+Serbia
+Russia
+Ruanda
+Saudi Arabia
+Singapore
+Sierra Leone
+Senegal
+Somalia
+El Salvador
+Togo
 
 66
 
+General Support for Agriculture
+
+Code number
+
+Product category
 A
 
 B
 
-PS-BIO-163 X
-
--
-
 C
--
 
 D
 
@@ -6725,31 +6825,341 @@ E
 
 F
 
+IR-BIO-140
+JM-BIO-140
+KE-BIO-140
+KG-BIO-140
+KH-BIO-140
+KZ-BIO-140
+LA-BIO-140
+LC-BIO-140
+MA-BIO-140
+MD-BIO-140
+ME-BIO-140
+MG-BIO-140
+MK-BIO-140
+ML-BIO-140
+MM-BIO-140
+MW-BIO-140
+MX-BIO-140
+MY-BIO-140
+MZ-BIO-140
+NA-BIO-140
+NG-BIO-140
+NI-BIO-140
+NP-BIO-140
+PA-BIO-140
+PE-BIO-140
+PG-BIO-140
+PH-BIO-140
+PK-BIO-140
+PS-BIO-140
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
 X
 
--
+–
+X
+X
+–
+–
+–
+–
+X
+X
+X
+–
+–
+X
+–
+X
+–
+X
+–
+–
+–
+X
+X
+–
+–
+X
+X
+X
+–
+–
 
--
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+PY-BIO-140
+RS-BIO-140
+RU-BIO-140
+RW-BIO-140
+SA-BIO-140
+SG-BIO-140
+SL-BIO-140
+SN-BIO-140
+SO-BIO-140
+SV-BIO-140
+TG-BIO-140
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+X
+X
+X
+X
+X
+X
+–
+–
+–
+X
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+X
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
 910.181
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
-4.
-5.
-
-Exceptions: in-conversion products, wine and products covered by Annex 4 of
-the EAER Ordinance on Organic Farming (SR 910.181)
-Production standard: European Union Organic Production and Processing
-Standard for Third Countries (equivalent to Regulation (EC) 834/2007)
-
-Control Union Certifications
-1. Address: Meeuwenlaan 4-6, P.O.Box 161, 8000 AD, Zwolle, Netherland
-2. Internet address: http://certification.controlunion.com
-3. Countries, code numbers and product categories concerned:
-Category of products
 Country
+
+Thailand
+Tajikistan
+East Timor
+Turkey
+Taiwan
+Tanzania
+Ukraine
+Uganda
+Uruguay
+Uzbekistan
+Venezuela
+Vietnam
+Samoa
+South Africa
+Zimbabwe
+
 Code number
+
+TH-BIO-140
+TJ-BIO-140
+TL-BIO-140
+TR-BIO-140
+TW-BIO-140
+TZ-BIO-140
+UA-BIO-140
+UG-BIO-140
+UY-BIO-140
+UZ-BIO-140
+VE-BIO-140
+VN-BIO-140
+WS-BIO-140
+ZA-BIO-140
+ZW-BIO-140
+
+Product category
 A
 
 B
@@ -6762,230 +7172,178 @@ E
 
 F
 
-United Arab
-Emirates
-
-AE-BIO-149
-
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
 X
 
 X
+–
+–
+X
+X
+X
+X
+X
+X
+X
+–
+X
+–
+X
+–
 
--
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
 X
-
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
 X
 
-X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
-Albania
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
-AL-BIO-149
+4. Exceptions: in-conversion products and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
 
-X
-
-X
-
--
-
-X
-
-X
-
-X
-
-Ivory Coast
-
-CI-BIO-149
-
-X
-
-X
-
--
-
-X
-
-X
-
-X
-
-China
-
-CN-BIO-149
-
-X
-
-X
-
--
-
-X
-
-X
-
-X
+Certificadora Mexicana de Productos y Procesos Ecológicos S.C.
+(CERTIMEX)
+1. Address: Calle 16 de Septiembre N° 204, Ejido Guadalupe Victoria, Oaxaca, C.P.
+68026, Mexico
+2. Internet address: www.certimexsc.com
+3. Countries, Code numbers and Product categories:
+Country
 
 Colombia
+Dominican Republic
+Guatemala
+Mexico
+El Salvador
 
-CO-BIO-149
+Code number
 
-X
+CO–BIO–104
+DO–BIO–104
+GT–BIO–104
+MX–BIO–104
+SV–BIO–104
 
-X
+Product category
+A
 
--
+B
 
-X
+C
 
-X
+D
 
-X
+E
 
-Costa Rica
-
-CR-BIO-149
-
--
-
-x
-
--
-
--
-
-X
-
--
-
-Dom. Republic
-
-DO-BIO-149
+F
 
 X
-
+X–
+X
+X
 X
 
--
+–
+–
+–
+X
+–
+
+–
+–
+–
+–
+–
 
 X
-
+–
+–
 X
+–
 
-X
+–
+–
+–
+–
+–
 
-Ecuador
+–
+–
+–
+–
+–
 
-EC-BIO-149
-
-X
-
-X
-
--
-
-X
-
-X
-
-X
-
-Egypt
-
-EG-BIO-149
-
-X
-
-X
-
--
-
-X
-
-X
-
-X
-
-Ethiopia
-
-ET-BIO-149
-
-X
-
-X
-
--
-
-X
-
-X
-
-X
-
-Ghana
-
-GH-BIO-149
-
-X
-
-X
-
--
-
-X
-
-X
-
-X
-
-Hong Kong
-
-HK-BIO-149
-
-X
-
-X
-
--
-
-X
-
-X
-
-X
-
-Honduras
-
-HN-BIO-149
-
-X
-
-X
-
--
-
-X
-
-X
-
-X
-
-Indonesia
-
-ID-BIO-149
-
-X
-
-X
-
--
-
-X
-
-X
-
-X
+4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
 
 67
 
@@ -6993,584 +7351,506 @@ X
 
 General Support for Agriculture
 
-Israel
-
-IL-BIO-149
-
--
-
-X
-
--
-
--
-
-X
-
--
-
-India
-
-IN-BIO-149
-
--
-
-x
-
--
-
-X
-
-X
-
--
-
-Iran
-
-IR-BIO-149
-
-X
-
-X
-
--
-
-X
-
-X
-
-X
-
-Japan
-
-JP-BIO-149
-
--
-
-X
-
--
-
--
-
-X
-
--
-
-Kyrgyzstan
-
-KG-BIO-149
-
-X
-
-X
-
--
-
-X
-
-X
-
-X
-
-South Corea
-
-KR-BIO-149
-
-X
-
-X
-
--
-
-X
-
-X
-
-X
-
-Sri Lanka
-
-LK-BIO-149
-
-X
-
-X
-
--
-
-X
-
-X
-
-X
-
-Moldova
-
-MD-BIO-149 X
-
-X
-
--
-
-X
-
-X
-
-X
-
-Macedonia
-
-MK-BIO-149 X
-
-X
-
--
-
-X
-
-X
-
-X
-
+Certisys
+1. Address: Rue de l’Escrime/Schermlaan 85, B–1150 Brüssel, Belgium
+2. Internet address: www.certisys.eu
+3. Countries, Code numbers and Product categories:
+Country
+
+Burkina Faso
+Burundi
+Benin
+Democratic Republic
+of the Congo
+Ivory Coast
+Cameroon
+Ghana
 Mali
+Rwanda
+Senegal
+Togo
+Tanzania
+Uganda
 
-ML-BIO-149
+Code number
+
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+BF–BIO–128
+BI–BIO–128
+BJ–BIO–128
+CD–BIO–128
+
+X
+X
+X
+X
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+X
+X
+X
+X
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+CI–BIO–128
+CM–BIO–128
+GH–BIO–128
+ML–BIO–128
+RW–BIO–128
+SN–BIO–128
+TG–BIO–128
+TZ–BIO–128
+UG–BIO–128
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
+
+Company of Organic Agriculture in Palestine
+1. Address: Ramallah–AL–Masioun–sabat building 2nd floor, P.O.BOX: 4504,
+Palestine
+2. Internet address: www.coap.org.ps
+3. Countries, Code numbers and Product categories:
+Country
+
+Occupied Palestinian
+Territories
+
+Code number
+
+PS–BIO–163
+
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
 
 X
 
-X
+–
 
--
-
-X
+–
 
 X
 
-X
+–
 
-Mauritius
+–
 
-MU-BIO-149 X
-
-X
-
--
-
-X
-
-X
-
-X
-
-Mexico
-
-MX-BIO-149 X
-
-X
-
--
-
-X
-
-X
-
-X
-
-Malaysia
-
-MY-BIO-149 X
-
-X
-
--
-
-X
-
-X
-
-X
-
-Mozambique
-
-MZ-BIO-149
-
-X
-
-X
-
--
-
-X
-
-X
-
-X
-
-Nigeria
-
-NG-BIO-149
-
-X
-
-X
-
--
-
-X
-
-X
-
-X
-
-Nepal
-
-NP-BIO-149
-
-X
-
-X
-
--
-
-X
-
-X
-
-X
-
-Panama
-
-PA-BIO-149
-
-X
-
-X
-
--
-
-X
-
-X
-
-X
-
-Peru
-
-PE-BIO-149
-
-X
-
-X
-
--
-
-X
-
-X
-
-X
-
-Philippines
-
-PH-BIO-149
-
-X
-
-X
-
--
-
-X
-
-X
-
-X
-
-Pakistan
-
-PK-BIO-149
-
-X
-
-X
-
--
-
-X
-
-X
-
-X
+4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
 
 68
 
 910.181
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
-Occupied Palestinian
-PS-BIO-149
-Territory
+Control Union Certifications
+1. Address: Meeuwenlaan 4–6, 8011 BZ, Zwolle, The Netherlands
+2. Internet address: http://certification.controlunion.com/
+3. Countries, Code numbers and Product categories:
+Country
 
-X
+United Arab Emirates
+Afghanistan
+Albania
+Armenia
+Angola
+Azerbaijan
+Bangladesh
+Burkina Faso
+Burundi
+Benin
+Bermuda
+Bolivia
+Brazil
+Bhutan
+Botswana
+Belarus
+Canada
+Democratic Republic
+of the Congo
+Ivory Coast
+Chile
+Cameroon
+China
+Colombia
+Costa Rica
+Cuba
+Cape Verde
+Curaçao
+Djibouti
+Dominican Republic
+Algeria
+Ecuador
+Egypt
+Eritrea
+Ethiopia
 
-X
+Code number
 
--
+Product category
+A
 
-X
+B
 
-X
+C
 
-X
+D
 
-Paraguay
+E
 
-PY-BIO-149
+F
 
-X
+AE–BIO–149
+AF–BIO–149
+AL–BIO–149
+AM––BIO–149
+AO–BIO–149
+AZ–BIO–149
+BD–BIO–149
+BF–BIO–149
+BI–BIO–149
+BJ–BIO–149
+BM–BIO–149
+BO–BIO–149
+BR–BIO–149
+BT–BIO–149
+BW–BIO–149
+BY–BIO–149
+CA–BIO–149
+CD–BIO–149
 
 X
-
--
-
 X
-
 X
-
 X
-
-Serbia
-
-RS-BIO-149
-
 X
-
 X
-
--
-
+–
 X
-
 X
-
 X
-
-Rwanda
-
-RW-BIO-149 X
-
 X
-
--
-
 X
-
 X
-
 X
-
-Singapore
-
-SG-BIO-149
-
 X
-
 X
-
--
-
+–
 X
 
 X
-
 X
-
-Syria
-
-SY-BIO-149
-
 X
-
 X
-
--
-
 X
-
 X
-
 X
-
-Thailand
-
-TH-BIO-149
-
 X
-
 X
-
--
-
+–
 X
-
 X
-
 X
-
-Timor (Leste)
-
-TL-BIO-149
-
 X
-
+–
 X
+–
+X
 
--
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
 X
-
 X
-
 X
-
-Turkey
-
-TR-BIO-149
-
 X
-
 X
-
--
-
 X
-
 X
-
 X
-
-Tanzania
-
-TZ-BIO-149
-
 X
-
 X
-
--
-
 X
-
 X
-
 X
-
-Ukraine
-
-UA-BIO-149
-
 X
-
 X
-
--
-
 X
-
+–
 X
 
 X
-
-Uganda
-
-UG-BIO-149
-
 X
-
 X
-
--
-
 X
-
 X
-
 X
-
-Uruguay
-
-UY-BIO-149
-
 X
-
 X
-
--
-
 X
-
+–
 X
-
+–
 X
-
-Uzbekistan
-
-UZ-BIO-149
-
 X
-
+–
 X
-
--
-
+–
 X
 
 X
-
 X
-
-Vietnam
-
-VN-BIO-149
-
 X
-
 X
-
--
-
 X
-
 X
-
 X
-
-South Africa
+X
+X
+X
+X
+–
+X
+X
+X
+X
+–
+X
 
-ZA-BIO-149
+CI–BIO–149
+CL–BIO–149
+CM–BIO–149
+CN–BIO–149
+CO–BIO–149
+CR–BIO–149
+CU–BIO–149
+CV–BIO–149
+CW–BIO–149
+DJ–BIO–149
+DO–BIO–149
+DZ–BIO–149
+EC–BIO–149
+EG–BIO–149
+ER–BIO–149
+ET–BIO–149
 
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
 X
 
 X
+X
+–
+X
+X
+X
+–
+–
+–
+X
+X
+–
+X
+X
+X
+X
 
--
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
 X
-
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
 X
+X
+X
 
+X
+–
+–
+X
+X
+X
+–
+–
+–
+X
+X
+–
+X
+X
+X
 X
 
-4. Exceptions: in-conversion products and products covered by Annex 4 of the
-EAER Ordinance on Organic Farming (SR 910.181)
-Specification: category of products B: only products from beekeeping recognized.
-5. Production standard: Control Union Certifications Productions Standards (equivalent to Regulation (EC) 834/2007)
-Ecocert SA
-1. Address: Lieu dit Lamothe, BP 47, 32600 L'Isle Jourdain, France
-2. Internet address: www.ecocert.com
-3. Countries, code numbers and product categories concerned:
+X
+–
+X
+X
+X
+–
+X
+–
+X
+X
+X
+–
+X
+X
+X
+X
 
 69
 
@@ -7578,11 +7858,97 @@ Ecocert SA
 
 Country
 
+Fiji
+Ghana
+The Gambia
+Guinea
+Guatemala
+Hong Kong
+Honduras
+Haiti
+Indonesia
+Israel
+India
+Iraq
+Iran
+Japan
+Kenya
+Kyrgyzstan
+Cambodia
+South Korea
+Kazakhstan
+Laos
+Sri Lanka
+Liberia
+Lesotho
+Morocco
+Moldova
+Madagascar
+F.Y.R Macedonia
+Mali
+Myanmar
+Mongolia
+Mauritius
+Maldives
+Malawi
+Mexico
+Malaysia
+Mozambique
+Namibia
+Niger
+Nigeria
+Nicaragua
+Nepal
+
+70
+
 General Support for Agriculture
 
 Code number
 
-Category of products
+FJ–BIO–149
+GH–BIO–149
+GM–BIO–149
+GN–BIO–149
+GT–BIO–149
+HK–BIO–149
+HN–BIO–149
+HT–BIO–149
+ID–BIO–149
+IL–BIO–149
+IN–BIO–149
+IQ–BIO–149
+IR–BIO–149
+JP–BIO–149
+KE–BIO–149
+KG–BIO–149
+KH–BIO–149
+KR–BIO–149
+KZ–BIO–149
+LA–BIO–149
+LK–BIO–149
+LR–BIO–149
+LS–BIO–149
+MA–BIO–149
+MD–BIO–149
+MG–BIO–149
+MK–BIO–149
+ML–BIO–149
+MM–BIO–149
+MN–BIO–149
+MU–BIO–149
+MV–BIO–149
+MW–BIO–149
+MX–BIO–149
+MY–BIO–149
+MZ–BIO–149
+NA–BIO–149
+NE–BIO–149
+NG–BIO–149
+NI–BIO–149
+NP–BIO–149
+
+Product category
 A
 
 B
@@ -7595,609 +7961,590 @@ E
 
 F
 
-Andorra
-
-AD-BIO-154
-
 X
-
--
-
--
-
 X
-
--
-
--
-
-United Arab Emirates
-
-AE-BIO-154
-
 X
-
--
-
--
-
 X
-
 X
-
--
-
-Afghanistan
-
-AF-BIO-154
-
 X
-
 X
-
--
-
 X
-
--
-
--
-
-Albania
-
-AL-BIO-154
-
 X
-
--
-
--
-
+–
+–
 X
-
--
-
--
-
-Armenia
-
-AM-BIO-154 X
-
--
-
--
-
 X
-
--
-
--
-
-Azerbaijan
-
-AZ-BIO-154
-
+–
 X
-
--
-
--
-
 X
-
--
-
--
-
-Bosnia and Herzegovina
-
-BA-BIO-154
-
 X
-
--
-
--
-
 X
-
--
-
--
-
-Bangladesh
-
-BD-BIO-154
-
 X
-
--
-
--
-
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
 X
 
 X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+–
+–
+X
+X
+X
+X
+X
+–
+X
+–
+–
+X
+X
+X
+–
+X
+X
+X
+X
 
--
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
-Burkina Faso
-
-BF-BIO-154
-
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+–
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
 X
 
 X
-
--
-
+X
+–
+X
+–
+X
+X
+–
+X
+X
+X
+–
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+–
+–
+X
+X
+X
+X
+X
+–
+X
+–
+–
+X
+X
+X
+–
+X
+X
+–
 X
 
 X
-
 X
-
-Bahrain
-
-BH-BIO-154
-
--
-
--
-
--
-
+–
 X
-
--
-
--
-
-Burundi
-
-BI-BIO-154
-
+–
 X
-
--
-
--
-
 X
-
--
-
--
-
-Benin
-
-BJ-BIO-154
-
 X
-
 X
-
--
-
+–
+–
 X
-
--
-
--
-
-Mali
-
-BL-BIO-154
-
 X
-
--
-
--
-
+–
 X
-
--
-
--
-
-Brazil
-
-BR-BIO-154
-
 X
-
 X
-
--
-
 X
-
 X
-
 X
-
-Bahamas
-
-BS-BIO-154
-
 X
-
--
-
--
-
 X
-
--
-
--
-
-Botswana
-
-BW-BIO-154 X
-
--
-
--
-
--
-
--
-
--
-
-Belarus
-
-BY-BIO-154
-
 X
-
--
-
--
-
 X
-
--
-
--
-
-Belize
-
-BZ-BIO-154
-
 X
-
--
-
--
-
 X
-
--
-
--
-
-70
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+–
+X
 
 910.181
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
-Democratic Republic
-CD-BIO-154
-of Congo
-Central African
-CF-BIO-154
-Republic
-Republic of the
-CG-BIO-154
-Congo
+Country
 
-X
+Panama
+Peru
+Philippines
+Pakistan
+Occupied Palestinian
+Territories
+Paraguay
+Serbia
+Russia
+Rwanda
+Sudan
+Singapore
+Sierra Leone
+Senegal
+Somalia
+Suriname
+South Sudan
+El Salvador
+Syria
+Swaziland
+Chad
+Togo
+Thailand
+East Timor
+Turkey
+Taiwan
+Tanzania
+Ukraine
+Uganda
+United States of
+America
+Uruguay
+Uzbekistan
+Vietnam
+Kosovo
+South Africa
+Zambia
+Zimbabwe
 
--
+Code number
 
--
+Product category
+A
 
-X
+B
 
--
+C
 
--
+D
 
-X
+E
 
--
+F
 
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Ivory Coast
-
-CI-BIO-154
-
-X
-
-X
-
--
-
-X
-
--
-
--
-
-Chile
-
-CL-BIO-154
+PA–BIO–149
+PE–BIO–149
+PH–BIO–149
+PK–BIO–149
+PS–BIO–149
 
 X
-
 X
-
--
-
 X
-
--
-
 X
-
-Cameroon
-
-CM-BIO-154
-
 X
 
 X
-
--
-
+X
+X
+X
 X
 
--
-
--
-
-China
-
-CN-BIO-154
+–
+–
+–
+–
+–
 
 X
-
 X
-
--
-
+X
+X
 X
 
 X
-
 X
-
-Colombia
-
-CO-BIO-154
-
+X
+X
 X
 
 X
+X
+X
+X
+X
 
--
+PY–BIO–149
+RS–BIO–149
+RU–BIO–149
+RW–BIO–149
+SD–BIO–149
+SG–BIO–149
+SL–BIO–149
+SN–BIO–149
+SO–BIO–149
+SR–BIO–149
+SS–BIO–149
+SV–BIO–149
+SY–BIO–149
+SZ–BIO–149
+TD–BIO–149
+TG–BIO–149
+TH–BIO–149
+TL–BIO–149
+TR–BIO–149
+TW–BIO–149
+TZ–BIO–149
+UA–BIO–149
+UG–BIO–149
+US–BIO–149
 
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+
+X
+X
+X
+X
+X
+X
+X
+–
+X
+–
+X
+X
+X
+–
+X
+–
+X
+X
+X
+–
+X
+X
+X
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+
+X
+X
+X
+X
+–
+X
+X
+–
+X
+–
+X
+–
+X
+–
+X
+–
+X
+X
+X
+–
+X
+X
+X
+–
+
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+
+UY–BIO–149
+UZ–BIO–149
+VN–BIO–149
+XK–BIO–149
+ZA–BIO–149
+ZM–BIO–149
+ZW–BIO–149
+
+X
+X
+X
+X
+X
+X
 X
 
 X
+X
+X
+X
+X
+X
+–
+
+–
+–
+–
+–
+–
+–
+–
 
 X
-
-Cuba
-
-CU-BIO-154
-
 X
-
--
-
--
-
 X
-
 X
-
--
-
-Cape Verde
-
-CV-BIO-154
-
 X
-
--
-
--
-
 X
-
--
-
--
-
-Dominican Republic DO-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Algeria
-
-DZ-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Ecuador
-
-EC-BIO-154
-
 X
 
 X
-
--
+X
+X
+X
+X
+X
+–
 
 X
-
 X
-
--
-
-Ethiopia
-
-ET-BIO-154
-
 X
-
 X
-
--
-
 X
-
--
-
--
-
-Fiji
-
-FJ-BIO-154
-
 X
-
--
-
--
-
 X
-
--
-
--
-
-Georgia
-
-GE-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Ghana
-
-GH-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Equatorial Guinea
-
-GQ-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Guatemala
-
-GT-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Guinea Bissau
-
-GW-BIO-154 X
-
--
-
--
-
-X
-
--
-
--
 
 71
 
@@ -8205,1276 +8552,1205 @@ X
 
 General Support for Agriculture
 
-Guyana
-
-GY-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Hongkong
-
-HK-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Honduras
-
-HN-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Haiti
-
-HT-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Indonesia
-
-ID-BIO-154
-
-X
-
-X
-
--
-
-X
-
--
-
--
-
-India
-
-IN-BIO-154
-
--
-
--
-
--
-
-X
-
-X
-
--
-
-Iran
-
-IR-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Jordan
-
-JO-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Japan
-
-JP-BIO-154
-
--
-
--
-
--
-
-X
-
--
-
--
-
-Kenya
-
-KE-BIO-154
-
-X
-
-X
-
--
-
-X
-
-X
-
--
-
-Cambodia
-
-KH-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Kyrgyzstan
-
-KK-BIO-154
-
-X
-
--
-
--
-
-X
-
-X
-
--
-
-Comoros
-
-KM-BIO-154 X
-
--
-
--
-
-X
-
--
-
--
-
-South Korea
-
-KR-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Kuwait
-
-KW-BIO-154 X
-
--
-
--
-
-X
-
--
-
--
-
-Kazakhstan
-
-KZ-BIO-154
-
-X
-
--
-
--
-
-X
-
-X
-
--
-
-Laos
-
-LA-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Liechtenstein
-
-LI-BIO-154
-
-X
-
--
-
--
-
--
-
--
-
--
-
-Sri Lanka
-
-LK-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Liberia
-
-LR-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
+4. Exceptions: in-conversion products and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
+
+Ecocert SA
+1. Address: Lieu dit Lamothe, BP 47, 32600 L’Isle Jourdain, France
+2. Internet address: www.ecocert.com
+3. Countries, Code numbers and Product categories:
+Country
+
+Code number
+
+Andorra
+AD–BIO–154
+United Arab Emirates AE–BIO–154
+Afghanistan
+AF–BIO–154
+Albania
+AL–BIO–154
+Armenia
+AM–BIO–154
+Argentina
+AR–BIO–145
+Azerbaijan
+AZ–BIO–154
+Bosnia and HerzeBA–BIO–154
+govina
+Bangladesh
+BD–BIO–154
+Burkina Faso
+BF–BIO–154
+Bahrain
+BH–BIO–154
+Burundi
+BI–BIO–154
+Benin
+BJ–BIO–154
+Brazil
+BR–BIO–154
+The Bahamas
+BS–BIO–154
+Botswana
+BW–BIO–154
+Belarus
+BY–BIO–154
+Belize
+BZ–BIO–154
+Democratic Republic CD–BIO–154
+of the Congo
+Central African
+CF–BIO–154
+Republic
+Republic of the Congo CG–BIO–154
+Ivory Coast
+CI–BIO–154
+Chile
+CL–BIO–154
+Cameroon
+CM–BIO–154
+China
+CN–BIO–154
+Colombia
+CO–BIO–154
+Cuba
+CU–BIO–154
+Cape Verde
+CV–BIO–154
+Dominican Republic DO–BIO–154
 
 72
 
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+X
+X
+X
+X
+X
+–
+X
+X
+
+–
+–
+X
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+X
+–
+–
+–
+X
+–
+X
+
+–
+–
+–
+–
+–
+–
+–
+X
+
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+X
+–
+–
+X
+X
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+X
+X
+–
+–
+–
+X
+–
+–
+–
+–
+–
+
+–
+X
+–
+–
+–
+X
+–
+–
+–
+–
+–
+
+X
+
+–
+
+–
+
+X
+
+–
+
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+X
+X
+X
+X
+X
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+X
+X
+X
+–
+–
+
+–
+–
+X
+–
+X
+X
+–
+–
+–
+
 910.181
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
+Country
+
+Algeria
+Ecuador
+Egypt
+Ethiopia
+Fiji
+Georgia
+Ghana
+The Gambia
+Guinea
+Equatorial Guinea
+Guatemala
+Guinea–Bissau
+Guyana
+Hong Kong
+Honduras
+Haiti
+Indonesia
+India
+Iran
+Jordan
+Japan
+Kenya
+Cambodia
+Kyrgyzstan
+Comoros
+South Korea
+Kuwait
+Kazakhstan
+Laos
+Liechtenstein
+Sri Lanka
+Liberia
 Lesotho
-
-LS-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
 Morocco
-
-MA-BIO-154 X
-
-X
-
--
-
-X
-
-X
-
-X
-
 Monaco
-
-MC-BIO-154
-
-X
-
-X
-
--
-
-X
-
-X
-
--
-
 Moldova
-
-MD-BIO-154 X
-
--
-
--
-
-X
-
--
-
--
-
 Montenegro
-
-ME-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
 Madagascar
+F.Y.R Macedonia
+Mali
+Myanmar
 
-MG-BIO-154 X
+Code number
 
-X
+DZ–BIO–154
+EC–BIO–154
+EG–BIO–154
+ET–BIO–154
+FJ–BIO–154
+GE–BIO–154
+GH–BIO–154
+GM–BIO–154
+GN–BIO–154
+GQ–BIO–154
+GT–BIO–154
+GW–BIO–154
+GY–BIO–154
+HK–BIO–154
+HN–BIO–154
+HT–BIO–154
+ID–BIO–154
+IN–BIO–154
+IR–BIO–154
+JO–BIO–154
+JP–BIO–154
+KE–BIO–154
+KH–BIO–154
+KK–BIO–154
+KM–BIO–154
+KR–BIO–154
+KW–BIO–154
+KZ–BIO–154
+LA–BIO–154
+LI–BIO–154
+LK–BIO–154
+LR–BIO–154
+LS–BIO–154
+MA–BIO–154
+MC–BIO–154
+MD–BIO–154
+ME–BIO–154
+MG–BIO–154
+MK–BIO–154
+ML–BIO–154
+MM–BIO–154
 
--
+Product category
+A
 
-X
+B
 
-X
+C
 
-X
+D
 
-Macedonia
+E
 
-MK-BIO-154 X
-
--
-
--
-
-X
-
--
-
-X
-
-Myanmar/Burma
-
-MM-BIO-154 X
-
--
-
--
-
-X
-
--
-
--
-
-Mongolia
-
-MN-BIO-154 X
-
--
-
--
-
-X
-
--
-
--
-
-Mauritania
-
-MR-BIO-154
-
-X
-
--
-
--
+F
 
 X
-
--
-
--
-
-Mauritius
-
-MU-BIO-154 X
-
--
-
--
-
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
 X
 
--
+–
+X
+X
+X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+X
+–
+–
+–
+X
+X
+–
+X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+X
+X
+–
+–
+X
+–
+–
+–
 
--
-
-Malawi
-
-MW-BIO-154 X
-
--
-
--
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
 X
-
--
-
--
-
-Mexico
-
-MX-BIO-154 X
-
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
 X
 
--
-
+–
 X
-
+–
+–
+–
 X
-
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 X
-
-Malaysia
-
-MY-BIO-154 X
-
+–
+–
+–
 X
-
--
-
+–
 X
-
--
-
--
-
-Mozambique
-
-MZ-BIO-154
-
+–
+–
+–
 X
-
--
-
--
-
+–
+–
+–
+–
+–
 X
-
--
-
--
-
-Namibia
-
-NA-BIO-154
-
 X
-
+–
+–
 X
+–
+–
+–
 
--
-
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 X
-
+–
+–
+–
 X
-
--
-
-Niger
-
-NE-BIO-154
-
 X
-
--
-
--
-
-X
-
--
-
--
-
-Nigeria
-
-NG-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Nicaragua
-
-NI-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Nepal
-
-NP-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
+–
+–
 
 73
 
 910.181
 
+Country
+
 General Support for Agriculture
 
+Code number
+
+Mongolia
+MN–BIO–154
+Mauritania
+MR–BIO–154
+Mauritius
+MU–BIO–154
+Malawi
+MW–BIO–154
+Mexico
+MX–BIO–154
+Malaysia
+MY–BIO–154
+Mozambique
+MZ–BIO–154
+Namibia
+NA–BIO–154
+Niger
+NE–BIO–154
+Nigeria
+NG–BIO–154
+Nicaragua
+NI–BIO–154
+Nepal
+NP–BIO–154
 Oman
-
-OM-BiO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
+OM–BIO–154
 Panama
-
-PA-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
+PA–BIO–154
 Peru
-
-PE-BIO-154
-
-X
-
-X
-
--
-
-X
-
-X
-
-X
-
+PE–BIO–154
 French Polynesia
-
-PF-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
+PF–BIO–154
 Philippines
-
-PH-BIO-154
-
-X
-
-X
-
--
-
-X
-
-X
-
-X
-
+PH–BIO–154
 Pakistan
-
-PK-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
-X
-
-Occupied Palestinian
-PS-BIO-154
-Territory
-
-X
-
--
-
--
-
-X
-
--
-
--
-
+PK–BIO–154
+Occupied Palestinian PS–BIO–154
+Territories
 Paraguay
-
-PY-BIO-154
-
-X
-
-X
-
--
-
-X
-
-X
-
--
-
+PY–BIO–154
 Serbia
-
-RS-BIO-154
-
-X
-
-X
-
--
-
-X
-
--
-
-X
-
+RS–BIO–154
 Russia
-
-RU-BIO-154
-
-X
-
--
-
--
-
-X
-
-X
-
--
-
+RU–BIO–154
 Rwanda
-
-RW-BIO-154 X
-
--
-
--
-
-X
-
--
-
--
-
+RW–BIO–154
 Saudi Arabia
-
-SA-BIO-154
-
-X
-
--
-
--
-
-X
-
-X
-
-X
-
+SA–BIO–154
 Seychelles
-
-SC-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
+SC–BIO–154
 Sudan
-
-SD-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
+SD–BIO–154
 Singapore
-
-SG-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
+SG–BIO–154
+Sierra Leone
+SL–BIO–154
 Senegal
-
-SN-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
+SN–BIO–154
 Somalia
-
-SO-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
+SO–BIO–154
 Suriname
-
-SR-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Sao Tome and PrinST-BIO-154
-cipe
-
-X
-
--
-
--
-
-X
-
--
-
--
-
+SR–BIO–154
+São Tomé and Príncipe ST–BIO–154
 El Salvador
-
-X
-
--
-
--
-
-X
-
--
-
--
+SV–BIO–154
+Syria
+SY–BIO–154
+Swaziland
+SZ–BIO–154
+Chad
+TD–BIO–154
+Togo
+TG–BIO–154
+Thailand
+TH–BIO–154
+Tajikistan
+TJ–BIO–154
+East Timor
+TL–BIO–154
 
 74
 
-SV-BIO-154
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+X
+X
+X
+X
+–
+–
+–
+–
+–
+–
+X
+–
+X
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+X
+–
+X
+X
+–
+–
+–
+–
+–
+–
+X
+–
+X
+–
+–
+
+–
+–
+–
+–
+X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+X
+–
+X
+X
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+X
+X
+–
+–
+–
+–
+–
+–
+X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+X
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+X
+–
+X
+–
+X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+X
+–
+–
+–
+X
+–
+–
+
+X
+X
+–
+–
+X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+X
+–
+–
 
 910.181
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
-Syria
-
-SY-BIO-154
-
-X
-
--
-
--
-
-X
-
-X
-
--
-
-Swaziland
-
-SZ-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Chad
-
-TD-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Togo
-
-TG-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Thailand
-
-TH-BIO-154
-
-X
-
-X
-
--
-
-X
-
-X
-
-X
-
-Tajikistan
-
-TJ-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Timor (Leste)
-
-TL-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
+Country
 
 Turkmenistan
-
-TM-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
 Tunisia
-
-TN-BIO-154
-
--
-
--
-
--
-
-X
-
--
-
--
-
 Turkey
-
-TR-BIO-154
-
-X
-
-X
-
--
-
-X
-
-X
-
-X
-
 Taiwan
-
-TW-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
 Tanzania
-
-TZ-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
 Ukraine
-
-UA-BIO-154
-
-X
-
-X
-
--
-
-X
-
-X
-
--
-
 Uganda
-
-UG-BIO-154
-
-X
-
-X
-
--
-
-X
-
-X
-
--
-
 Uruguay
-
-UY-BIO-154
-
-X
-
-X
-
--
-
-X
-
-X
-
--
-
 Uzbekistan
-
-UZ-BIO-154
-
-X
-
--
-
--
-
-X
-
-X
-
--
-
 Venezuela
-
-VE-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
--
-
 Vietnam
-
-VN-BIO-154
-
-X
-
-X
-
--
-
-X
-
--
-
--
-
 Vanuatu
-
-VU-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
-X
-
 Samoa
+South Africa
+Zambia
+Zimbabwe
 
-WS-BIO-154
+Code number
+
+TM–BIO–154
+TN–BIO–154
+TR–BIO–154
+TW–BIO–154
+TZ–BIO–154
+UA–BIO–154
+UG–BIO–154
+UY–BIO–154
+UZ–BIO–154
+VE–BIO–154
+VN–BIO–154
+VU–BIO–154
+WS–BIO–154
+ZA–BIO–154
+ZM–BIO–154
+ZW–BIO–154
+
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+X
+X
+–
+–
+X
+X
+X
+–
+–
+X
+–
+–
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+X
+–
+X
+–
+–
+X
+X
+X
+X
+–
+–
+–
+–
+X
+X
+–
+
+–
+–
+X
+–
+–
+–
+–
+–
+–
+–
+–
+X
+–
+X
+–
+X
+
+4. Exceptions: in-conversion products and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
+
+Ecocert Chile S.A.
+1. Address: Av. Santa María 0112 Of. J - Providencia. Santiago, Chile
+2. Internet address: www.ecocert.cl
+3. Countries, Code numbers and Product categories:
+Country
+
+Chile
+
+Code number
+
+CL-BIO-001
+
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
 
 X
 
--
+X
 
--
+–
 
 X
 
--
+–
 
--
+X
+
+4. Exceptions: in-conversion products and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
+Specification: product category B: only honey is recognized.
+
+Ecoglobe LLC
+1. Address: 1, A. Khachaturyan Str., apt. 66, 0033 Yerevan, Armenia
+2. Internet address: www.ecoglobe.am
 
 75
 
@@ -9482,65 +9758,38 @@ X
 
 General Support for Agriculture
 
-South Africa
-
-ZA-BIO-154
-
-X
-
-X
-
--
-
-X
-
-X
-
-X
-
-Zambia
-
-ZM-BIO-154
-
-X
-
-X
-
--
-
-X
-
-X
-
--
-
-Zimbabwe
-
-ZW-BIO-154
-
-X
-
--
-
--
-
-X
-
--
-
-X
-
-4. Exceptions: in-conversion products and products covered by Annex 4 of the
-EAER Ordinance on Organic Farming (SR 910.181)
-5. Production standard: Ecocert Organic Standard (equivalent to Regulation (EC)
-834/2007)
-Ecoglobe LLC
-1. Address: 1, A. Khachaturyan Str., apt. 66, 0033 Yerevan, Armenia
-2. Internet address: http://www.ecoglobe.am
-3. Countries, code numbers and product categories concerned:
-Category of products
+3. Countries, Code numbers and Product categories:
 Country
+
 Code number
+
+Afghanistan
+Armenia
+Belarus
+Iran
+Kyrgyzstan
+Kazakhstan
+Pakistan
+Russia
+Tajikistan
+Turkmenistan
+Ukraine
+Uzbekistan
+
+AF–BIO–112
+AM–BIO–112
+BY–BIO–112
+IR–BIO–112
+KG–BIO–112
+KZ–BIO–112
+PK–BIO–112
+RU–BIO–112
+TJ–BIO–112
+TM–BIO–112
+UA–BIO–112
+UZ–BIO–112
+
+Product category
 A
 
 B
@@ -9549,113 +9798,259 @@ C
 
 D
 
-E
+D
 
 F
 
-Armenia
-AM-BIO-112 X
-X
-Belarus
-BY-BIO-112 X
-X
-Iran
-IR-BIO-112
 X
 X
-Pakistan
-PK-BIO-112 X
 X
-Russia
-RU-BIO-112 X
 X
-Ukraine
-UA-BIO-112 X
 X
-4. Exceptions: in-conversion products, wine
-5. Production standard: Green Causasus Standard (equivalent to Regulation (EC)
-834/2007)
-Florida Certified Organic Growers and Consumers, Inc. (FOG), DBA as Quality Certification Services (QCS)
-1. Address: P.O.Box 12311, Gainesville, FL 32604, USA
-2. Internet address: www.qcsinfo.org
-3. Countries, code numbers and product categories concerned:
+X
+X
+X
+X
+X
+X
+X
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+4. Exceptions: in-conversion products and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
+
+Ekoagros
+1. Address: K. Donelaičio g. 33, 44240 Kaunas, Lithuania
+2. Internet address: www.ekoagros.lt
+3. Countries, Code numbers and Product categories:
 Country
+
+Belarus
+Kazakhstan
+Russia
+Tajikistan
+Ukraine
+
+Code number
+
+BY–BIO–170
+KZ–BIO–170
+RU–BIO–170
+TJ–BIO–170
+UA–BIO–170
+
+Product category
+A
+
+B
+
+C
+
+D
+
+D
+
+F
+
+X
+X
+X
+X
+X
+
+X
+–
+–
+–
+X
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+X
+–
+
+–
+–
+–
+–
+–
+
+–
+X
+–
+–
+–
+
+4. Exceptions: in-conversion products and wine.
+
+76
+
+910.181
+
+Organic Farming. EAER O
+
+Florida Certified Organic Growers and Consumers, Inc. (FOG), DBA
+as Quality Certification Services (QCS)
+1. Address: P.O. Box 12311, Gainesville, FL 32604, USA
+2. Internet address: www.qcsinfo.org
+3. Countries, Code numbers and Product categories:
+Country
+
+Code number
+
+Product category
+A
+
+B
+
+C
+
+D
+
+D
+
+F
 
 Dominican Republic
 Ecuador
 Guatemala
-
-76
-
-Code number
-
-Category of products
-A
-
-B
-
-DO-BIO-144
-
-X
-
--
-
-EC-BIO-144
-GT-BIO-144
-
-X
-X
-
--
-
-C
-
-D
-
-E
-
-F
-
--
-
-X
-
--
-
--
-
--
-
-X
-X
-
--
-
--
-
-910.181
-
-Organic Farming. EAER Ordinance
-
 Honduras
-HN-BIO-144
-X
-X
 Mexico
-MX-BIO-144
+
+DO–BIO–144
+EC–BIO–144
+GT–BIO–144
+HN–BIO–144
+MX–BIO–144
+
 X
 X
-4. Exceptions: in-conversion products, wine
-5. Production standard: QCS EU Equivalency Standards, equivalent to Regulation
-(EC) 834/2007
+X
+X
+X
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
+
 IBD Certificações Ltda.
-1. Address: Rua Amando de Barros, 2275, Centro, CEP: 18602-150, Botucatu/SP,
-Brazil
+1. Address: Rua Amando de Barros, 2275, Centro, CEP: 18602–150, Botucatu/SP,
+Brasil
 2. Internet address: www.ibd.com.br
-3. Countries, code numbers and product categories concerned:
-Category of products
+3. Countries, Code numbers and Product categories:
 Country
+
 Code number
+
+Brasil
+China
+Mexico
+
+BR–BIO–122
+CN–BIO–122
+MX–BIO–122
+
+Product category
 A
 
 B
@@ -9664,137 +10059,41 @@ C
 
 D
 
-E
+D
 
 F
 
-Brazil
-BR-BIO-122 X
+X
+X
+–
+
+X
+–
+–
+
+–
+–
+–
+
 X
 X
 X
-China
-CN-BIO-122 X
+
 X
 X
-Mexico
-MX-BIO-122 X
-4. Exceptions: in-conversion products, wine
-Specification: category of products B: only products from beekeeping recognized.
-5. Production standard: IBD Organic Quality Standard, equivalent to Regulation
-(EC) 834/2007
-IMO Cert Latinoamérica Ltda.
+–
+
+–
+–
+–
+
+4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
+Specification: product category B: only products from beekeeping recognized.
+
+IMOcert Latinoamérica Ltda.
 1. Address: Calle Pasos Kanki 2134, Cochabamba, Bolivia
 2. Internet address: http://imocert.bio/
-3. Countries, code numbers and product categories concerned:
-Category of products
-Country
-Code number
-A
-
-B
-
-C
-
-D
-
-E
-
-F
-
-Bolivia
-
-BO-BIO-123
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Colombia
-
-CO-BIO-123
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Dominican Republic DO-BIO-123
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Ecuador
-
-EC-BIO-123
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Guatemala
-
-GT-BIO-123
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Haiti
-
-HT-BIO-123
-
-X
-
--
-
--
-
-X
-
--
-
--
 
 77
 
@@ -9802,110 +10101,62 @@ X
 
 General Support for Agriculture
 
+3. Countries, Code numbers and Product categories:
+Country
+
+Code number
+
+Argentina
+Bolivia
+Brazil
+Belize
+Chile
+Colombia
+Costa Rica
+Cuba
+Dominican Republic
+Ecuador
+Guatemala
+Guyana
+Honduras
+Haiti
 Mexico
-
-MX-BIO-123 X
-
--
-
--
-
-X
-
--
-
--
-
 Nicaragua
-
-NI-BIO-123
-
-X
-
--
-
--
-
-X
-
--
-
--
-
+Panama
 Peru
-
-PE-BIO-123
-
-X
-
--
-
--
-
-X
-
--
-
--
-
 Paraguay
-
-PY-BIO-123
-
-X
-
--
-
--
-
-X
-
--
-
--
-
+Suriname
 El Salvador
-
-SV-BIO-123
-
-X
-
--
-
--
-
-X
-
--
-
--
-
+Trinidad and Tobago
+Uruguay
 Venezuela
 
-VE-BIO-123
+AR–BIO–123
+BO–BIO–123
+BR–BIO–123
+BZ–BIO–123
+CL–BIO–123
+CO–BIO–123
+CR–BIO–123
+CU–BIO–123
+DO–BIO–123
+EC–BIO–123
+GT–BIO–123
+GY–BIO–123
+HN–BIO–123
+HT–BIO–123
+MX–BIO–123
+NI–BIO–123
+PA–BIO–123
+PE–BIO–123
+PY–BIO–123
+SR–BIO–123
+SV–BIO–123
+TT–BIO–123
+UY–BIO–123
+VE–BIO–123
 
-X
-
--
-
--
-
-X
-
--
-
--
-
-4. Exceptions: in-conversion products, wine
-5. Production standard: Reglamento sobre Produccion y Etiquetado de Productos
-Ecologicos en Latinoamérica y el Caribe (equivalent to Regulation (EC) 834/2007)
-IMO Control Private Limited
-1. Address: No. 3627, 1st Floor, 7th Cross, 13th “G” Main, H.A.L. 2nd Stage, Bangalore 560 008, India
-2. Internet address: www.imocontrol.in
-3. Countries, code numbers and product categories concerned:
-Category of products
-Country
-Code number
+Product category
 A
 
 B
@@ -9918,293 +10169,343 @@ E
 
 F
 
-Afghanistan
-
-AF-BIO-147
-
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
 X
 
--
-
--
-
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+–
+X
 X
 
--
-
--
-
-Bangladesh
-
-BD-BIO-147
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Bhutan
-
-BT-BIO-147
-
-X
-
--
-
--
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
 X
-
--
-
--
-
-Indonesia
-
-ID-BIO-147
-
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
 X
 
--
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
--
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
-X
+4. Exceptions: in-conversion products and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
 
--
-
--
-
-India
-
-IN-BIO-147
-
--
-
--
-
--
-
-X
-
--
-
--
-
-Iran
-
-IR-BIO-147
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Sri Lanka
-
-LK-BIO-147
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Malaysia
-
-MY-BIO-147 X
-
--
-
--
-
-X
-
--
-
--
+IMO Control Private Limited
+1. Address: No 3627, 1st Floor, 7th Cross, 13th «G» Main, H.A.L. 2nd Stage, Bangalore 560 008, India
+2. Internet address: www.imocontrol.in
 
 78
 
 910.181
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
+3. Countries, Code numbers and Product categories:
+Country
+
+Code number
+
+Afghanistan
+Bangladesh
+Bhutan
+Indonesia
+India
+Iran
+Laos
+Sri Lanka
+Maldives
+Malaysia
 Nepal
-
-NP-BIO-147
-
-X
-
--
-
--
-
-X
-
--
-
--
-
+Papua New Guinea
 Philippines
-
-PH-BIO-147
-
-X
-
--
-
--
-
-X
-
--
-
--
-
 Pakistan
-
-PK-BIO-147
-
-X
-
--
-
--
-
-X
-
--
-
--
-
 Thailand
-
-TH-BIO-147
-
-X
-
--
-
--
-
-X
-
--
-
--
-
 Vietnam
 
-VN-BIO-147
+AF–BIO–147
+BD–BIO–147
+BT–BIO–147
+ID–BIO–147
+IN–BIO–147
+IR–BIO–147
+LA–BIO–147
+LK–BIO–147
+MV–BIO–147
+MY–BIO–147
+NP–BIO–147
+PG–BIO–147
+PH–BIO–147
+PK–BIO–147
+TH–BIO–147
+VN–BIO–147
+
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
 
 X
-
--
-
--
-
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
 X
 
--
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
--
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
 4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
-EAER Ordinance on Organic Farming (SR 910.181)
-5. Production standard: IMO IN Organic Standard, equivalent to Regulation (EC)
-834/2007
+EAER Ordinance on Organic Farming (SR 910.181).
+
 Indocert
 1. Address: Thottumugham P.O., Aluva – 683 105, Kerala, India
 2. Internet address: www.indocert.org
-3. Countries, code numbers and product categories concerned:
-Category of products
+3. Countries, Code numbers and Product categories:
 Country
-Code number
-A
 
-B
+Code number
 
 India
-
-IN -BIO-148
-
--
-
--
-
 Cambodia
-
-KH -BIO-148 X
-
--
-
 Sri Lanka
 
-LK -BIO-148
+IN–BIO–148
+KH–BIO–148
+LK–BIO–148
 
--
-
-X
-
-C
--
-
-D
-
-E
-
-F
-
-X
-
-X
-
--
-
--
-
--
-
--
-
--
-
--
-
--
-
-4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
-EAER Ordinance on Organic Farming (SR 910.181)
-5. Production standard: Indocert Organic Standards for non EU Country Operators
-(equivalent to Regulation (EC) 834/2007)
-Istituto Certificazione Etica e Ambientale (ICEA)
-1. Address: Via G. Brugnoli 15, 40122 Bologna, Italy
-2. Internet address: www.icea.info
-3. Countries, code numbers and product categories concerned:
-Category of products
-Country
-Code number
+Product category
 A
 
 B
@@ -10216,6 +10517,33 @@ D
 E
 
 F
+
+–
+X
+X
+
+–
+–
+–
+
+–
+–
+–
+
+X
+–
+–
+
+X
+–
+–
+
+–
+–
+–
+
+4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
 
 79
 
@@ -10223,385 +10551,262 @@ F
 
 General Support for Agriculture
 
+Istituto Certificazione Etica e Ambientale (ICEA)
+1. Address: Via G. Brugnoli 15, 40122 Bologna, Italy
+2. Internet address: www.icea.info
+3. Countries, Code numbers and Product categories:
+Country
+
 United Arab Emirates
-
-AE-BIO-115
-
-X
-
-X
-
 Albania
-
-AL-BIO-115
-
-X
-
--
-
 Armenia
-
-AM-BIO-115 -
-
--
-
+Ivory Coast
 Ecuador
-
-EC-BIO-115
-
-X
-
--
-
 Ethiopia
-
-ET-BIO-115
-
-X
-
--
-
 Iran
-
-IR-BIO-115
-
-X
-
--
-
 Japan
-
-JP-BIO-115
-
-X
-
--
-
 Kazakhstan
-
-KZ-BIO-115
-
-X
-
 Lebanon
-
-LB-BIO-115
-
 Sri Lanka
-
-LK-BIO-115
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
--
-
--
-
--
-
-X
-
--
-
--
-
--
-
-X
-
--
-
--
-
--
-
--
-
--
-
--
-
--
-
--
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
 Moldova
-
-MD-BIO-115 X
-
--
-
--
-
-X
-
--
-
--
-
 Madagascar
-
-MG-BIO-115 X
-
--
-
--
-
-X
-
--
-
--
-
 Mexico
-
-MX-BIO-115 X
-
-X
-
--
-
-X
-
--
-
--
-
 Malaysia
-
-MY-BIO-115 -
-
--
-
--
-
-X
-
--
-
--
-
 Russia
-
-RU-BIO-115
-
-X
-
-X
-
--
-
-X
-
--
-
--
-
 San Marino
-
-SM-BIO-115
-
--
-
--
-
--
-
-X
-
--
-
--
-
 Senegal
-
-SN-BIO-115
-
-X
-
--
-
--
-
-X
-
--
-
--
-
 Syria
-
-SY-BIO-115
-
-X
-
--
-
--
-
-X
-
--
-
--
-
 Thailand
-
-TH-BIO-115
-
--
-
--
-
--
-
-X
-
--
-
--
-
 Turkey
+Ukraine
+Uruguay
+Uzbekistan
+Vietnam
 
-TR-BIO-115
+Code number
+
+AE–BIO–115
+AL–BIO–115
+AM–BIO–115
+CI–BIO–115
+EC–BIO–115
+ET–BIO–115
+IR–BIO–115
+JP–BIO–115
+KZ–BIO–115
+LB–BIO–115
+LK–BIO–115
+MD–BIO–115
+MG–BIO–115
+MX–BIO–115
+MY–BIO–115
+RU–BIO–115
+SM–BIO–115
+SN–BIO–115
+SY–BIO–115
+TH–BIO–115
+TR–BIO–115
+UA–BIO–115
+UY–BIO–115
+ZU–BIO–115
+VN–BIO–115
+
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
 
 X
-
--
-
--
+X
+–
+X
+X
+X
+X
+–
+X
+–
+X
+X
+X
+X
+–
+X
+–
+X
+X
+–
+X
+X
+X
+X
+–
 
 X
+–
+X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+X
+–
+X
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
--
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
--
+X
+X
+X
+X
+X
+–
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
+
+Japan Organic and Natural Foods Association
+1. Address: Takegashi Bldg. 3rd floor, 3–5–3 Kyobashi, Chuo–ku, Tokyo, Japan
+2. Internet address: www.jona–japan.org
 
 80
 
--
-
 910.181
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
-Ukraine
-
-UA-BIO-115
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Uruguay
-
-UY-BIO-115
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Uzbekistan
-
-UZ-BIO-115
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Vietnam
-
-VN-BIO-115
-
--
-
--
-
--
-
-X
-
--
-
--
-
-4. Exceptions: in-conversion products, wine
-5. Production standard: Equivalent European Union Organic Production & Processing Standard for Third Countries (equivalent to Regulation (EC) 834/2007)
-Japan Organic and Natural Foods Association
-1. Address: Takegashi Bldg. 3rd floor, 3-5-3 Kyobashi, Chuo-ku,Tokyo, Japan
-2. Internet address: www.jona-japan.org
-3. Countries, code numbers and product categories concerned:
-Category of products
+3. Countries, Code numbers and Product categories:
 Country
+
 Code number
+
+China
+Japan
+Taiwan
+
+CN–BIO–145
+JP–BIO–145
+TW–BIO–145
+
+Product category
 A
 
 B
@@ -10614,74 +10819,90 @@ E
 
 F
 
-China
-
-CN-BIO-145
-
+X
+–
 X
 
--
+–
+–
+–
 
--
-
-X
-
--
-
--
-
-Japan
-
-JP-BIO-145
+–
+–
+–
 
 X
-
--
-
--
-
+X
 X
 
--
+–
+–
+–
 
--
-
-Taiwan
-
-TW-BIO-145
-
-X
-
--
-
--
-
-X
-
--
-
--
+–
+–
+–
 
 4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
-EAER Ordinance on Organic Farming (SR 910.181)
-5. Production standard: JONA Organic Standard 2013, equivalent to Regulation
-(EC) 834/2007
-Kiwa BCS Öko-Garantie GmbH
-1. Address: Marientorgraben 3-5, 90402 Nürnberg, Deutschland
+EAER Ordinance on Organic Farming (SR 910.181).
+
+Kiwa BCS Öko–Garantie GmbH
+1. Address: Marientorgraben 3–5, 90402 Nürnberg, Germany
 2. Internet address: www.bcs-oeko.com
-3. Countries, code numbers and product categories concerned:
-Category of products
+3. Countries, Code numbers and Product categories:
 Country
+
 Code number
 
 United Arab Emirates
+Albania
+Armenia
+Angola
+Azerbaijan
+Bangladesh
+Benin
+Bolivia
+Brazil
+Bhutan
+Botswana
+Belarus
+Ivory Coast
+Chile
+China
+Colombia
+Costa Rica
+Cuba
+Dominican Republic
+Algeria
+Ecuador
+Egypt
+Ethiopia
 
-AE-BIO-141
+AE–BIO–141
+AL–BIO–141
+AM–BIO–141
+AO–BIO–141
+AZ–BIO–141
+BD–BIO–141
+BJ–BIO–141
+BO–BIO–141
+BR–BIO–141
+BT–BIO–141
+BW–BIO–141
+BY–BIO–141
+CI–BIO–141
+CL–BIO–141
+CN–BIO–141
+CO–BIO–141
+CR–BIO–141
+CU–BIO–141
+DO–BIO–141
+DZ–BIO–141
+EC–BIO–141
+EG–BIO–141
+ET–BIO–141
 
-Albanien
-
-AL-BIO-141
-
+Product category
 A
 
 B
@@ -10695,1150 +10916,246 @@ E
 F
 
 X
-
--
-
--
-
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
 X
 
--
-
--
-
+X
+–
+–
+–
+–
+–
+–
+–
+X
+–
+–
+–
+–
+X
+X
+X
+–
+X
+–
+–
+X
+–
 X
 
--
-
--
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
 X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
 
--
+X
+–
+–
+–
+–
+X
+–
+–
+–
+–
+–
+–
+–
+–
+X
+–
+–
+–
+–
+–
+–
+–
+X
 
--
+–
+–
+–
+–
+–
+X
+–
+–
+–
+X
+–
+–
+–
+X
+X
+X
+–
+–
+–
+–
+–
+–
+–
 
 81
 
 910.181
 
-General Support for Agriculture
+Country
 
-Armenia
-
-AM-BIO-141
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Angola
-
-AO-BIO-141
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Azerbaijan
-
-AZ-BIO-141
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Bolivia
-
-BO-BIO-141
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Brazil
-
-BR-BIO-141
-
-X
-
-X
-
--
-
-X
-
--
-
--
-
-Botswana
-
-BW-BIO-141
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Belarus
-
-BY-BIO-141
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Ivory Coast
-
-CI-BIO-141
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Chile
-
-CL-BIO-141
-
-X
-
-X
-
--
-
-X
-
--
-
-X
-
-China
-
-CN-BIO-141
-
-X
-
-X
-
--
-
-X
-
--
-
-X
-
-Colombia
-
-CO-BIO-141
-
-X
-
-X
-
--
-
-X
-
--
-
--
-
-Cuba
-
-CU-BIO-141
-
-X
-
-X
-
--
-
-X
-
--
-
--
-
-Dominican Republic
-
-DO-BIO-141
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Algeria
-
-DZ-BIO-141
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Ecuador
-
-EC-BIO-141
-
-X
-
-X
-
--
-
-X
-
--
-
--
-
-Egypt
-
-EG-BIO-141
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Ethiopia
-
-ET-BIO-141
-
-X
-
--
-
--
-
-X
-
--
-
--
-
+Fiji
 Georgia
-
-GE-BIO-141
-
-X
-
--
-
--
-
-X
-
--
-
--
-
 Ghana
-
-GH-BIO-141
-
-X
-
--
-
--
-
-X
-
--
-
--
-
+The Gambia
 Guatemala
-
-GT-BIO-141
-
-X
-
--
-
--
-
-X
-
--
-
--
+Guinea–Bissau
+Hong Kong
+Honduras
+Haiti
+Indonesia
+India
+Iran
+Japan
+Kenya
+Kyrgyzstan
+Cambodia
+South Korea
+Kazakhstan
+Laos
+Sri Lanka
+Liberia
+Lesotho
+Morocco
+Moldova
+Montenegro
+F.Y.R Macedonia
+Myanmar
+Mongolia
+Malawi
+Mexico
+Malaysia
+Mozambique
+Namibia
+Nicaragua
+Nepal
+Oman
+Panama
+Peru
+French Polynesia
+Papua New Guinea
+Philippines
 
 82
 
-910.181
-
-Organic Farming. EAER Ordinance
-
-Hong Kong
-
-HK-BIO-141
-
-Honduras
-
-HN-BIO-141
-
-Haiti
-
-HT-BIO-141
-
-Indonesia
-
-ID-BIO-141
-
-Iran
-
-IR-BIO-141
-
-Japan
-
-JP-BIO-141
-
-Kenya
-
-KE-BIO-141
-
-Kyrgyztan
-
-KG-BIO-141
-
-Cambodia
-
-KH-BIO-141
-
-South Korea
-
-KR-BIO-141
-
-Laos
-
-LA-BIO-141
-
-Sri Lanka
-
-LK-BIO-141
-
-Lesotho
-
-LS-BIO-141
-
-Moldova
-
-MD-BIO-141
-
-Montenegro
-
-ME-BIO-141
-
-Macedonia
-
-MK-BIO-141
-
-Myanmar
-
-MM-BIO-141
-
-Malawi
-
-MW-BIO-141
-
-Mexico
-
-MX-BIO-141
-
-Mozambique
-
-MZ-BIO-141
-
-X
-
--
-
--
-
--
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
-X
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
-X
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-83
-
-910.181
-
 General Support for Agriculture
 
-Namibia
-
-NA-BIO-141
-
-Nicaragua
-
-NI-BIO-141
-
-Oman
-
-OM-BIO-141
-
-Panama
-
-PA-BIO-141
-
-Peru
-
-PE-BIO-141
-
-French Polynesia
-
-PF-BIO-141
-
-Philippines
-
-PH-BIO-141
-
-Paraguay
-
-PY-BIO-141
-
-Serbia
-
-RS-BIO-141
-
-Russia
-
-RU-BIO-141
-
-Saudi Arabia
-
-SA-BIO-141
-
-Sudan
-
-SD-BIO-141
-
-Senegal
-
-SN-BIO-141
-
-El Salvador
-
-SV-BIO-141
-
-Swaziland
-
-SZ-BIO-141
-
-Chad
-
-TD-BIO-141
-
-Thailand
-
-TH-BIO-141
-
-Turkey
-
-TR-BIO-141
-
-Taiwan
-
-TW-BIO-141
-
-Tanzania
-
-TZ-BIO-141
-
-84
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
-X
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
-X
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
-X
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
-X
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
-X
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-910.181
-
-Organic Farming. EAER Ordinance
-
-Ukraine
-
-UA-BIO-141
-
-Uganda
-
-UG-BIO-141
-
-Uruguay
-
-UY-BIO-141
-
-Venezuela
-
-VE-BIO-141
-
-Kosovo
-
-XK-BIO-141
-
-South Africa
-
-ZA-BIO-141
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
-X
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-X
-
-X
-
--
-
-X
-
--
-
--
-
-4. Exceptions: in-conversion products, wine
-Specification: category of products B - Cuba: only products from beekeeping recognized.
-5. Production standard: BCS Organic Production Standards (equivalent to Regulation (EC) 834/2007)
-LACON GmbH
-1. Address: Moltkestrasse 4, 77654 Offenburg, Germany
-2. Internet address: www.lacon-institut.com
-3. Countries, code numbers and product categories concerned:
-Category of products
-Country
 Code number
 
-United Arab Emir- AE-BIO-134
-ates
-Azerbaijan
-AZ-BIO-134
-Bosnia and HerzeBA-BIO-134
-govina
-Bangladesh
-BD-BIO-134
-Burkina Faso
-BF-BIO-134
-Brazil
-BR-BIO-134
-Bhutan
-BT-BIO-134
-Chile
-CL-BIO-134
-Cuba
-CU-BIO-134
-Dominican Republic DO-BIO-134
-Ethiopia
-ET-BIO-134
-Ghana
-GH-BIO-134
-Indonesia
-ID-BIO-134
-India
-IN-BIO-134
-Kenya
-KE-BIO-134
+FJ–BIO–141
+GE–BIO–141
+GH–BIO–141
+GM–BIO–141
+GT–BIO–141
+GW–BIO–141
+HK–BIO–141
+HN–BIO–141
+HT–BIO–141
+ID–BIO–141
+IN–BIO–141
+IR–BIO–141
+JP–BIO–141
+KE–BIO–141
+KG–BIO–141
+KH–BIO–141
+KR–BIO–141
+KZ–BIO–141
+LA–BIO–141
+LK–BIO–141
+LR–BIO–141
+LS–BIO–141
+MA–BIO–141
+MD–BIO–141
+ME–BIO–141
+MK–BIO–141
+MM–BIO–141
+MN–BIO–141
+MW–BIO–141
+MX–BIO–141
+MY–BIO–141
+MZ–BIO–141
+NA–BIO–141
+NI–BIO–141
+NP–BIO–141
+OM–BIO–141
+PA–BIO–141
+PE–BIO–141
+PF–BIO–141
+PG–BIO–141
+PH–BIO–141
 
+Product category
 A
 
 B
@@ -11852,37 +11169,18 @@ E
 F
 
 X
-
--
-
--
-
 X
-
--
-
--
-
 X
-
--
-
--
-
 X
-
--
-
--
-
 X
-
 X
-
--
-
 X
-
+X
+X
+X
+–
+X
+–
 X
 X
 X
@@ -11894,17 +11192,11 @@ X
 X
 X
 X
-
 X
 X
 X
 X
 X
-X
--
-
--
-
 X
 X
 X
@@ -11918,7 +11210,1026 @@ X
 X
 X
 
--
+–
+–
+–
+–
+X
+–
+–
+–
+–
+–
+–
+X
+–
+X
+X
+–
+–
+–
+X
+–
+–
+–
+–
+–
+–
+–
+X
+X
+–
+X
+–
+–
+–
+X
+–
+–
+–
+X
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+X
+X
+–
+X
+X
+
+X
+–
+–
+–
+–
+X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+X
+–
+–
+–
+–
+X
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+X
+–
+X
+–
+–
+–
+X
+–
+X
+–
+X
+–
+–
+–
+
+910.181
+
+Organic Farming. EAER O
+
+Country
+
+Pakistan
+Paraguay
+Serbia
+Russia
+Saudi Arabia
+Sudan
+Singapore
+Senegal
+El Salvador
+Swaziland
+Chad
+Thailand
+Tajikistan
+Turkmenistan
+Turkey
+Taiwan
+Tanzania
+Ukraine
+Uganda
+Uruguay
+Uzbekistan
+Venezuela
+Vietnam
+Kosovo
+South Africa
+Zambia
+
+Code number
+
+PK–BIO–141
+PY–BIO–141
+RS–BIO–141
+RU–BIO–141
+SA–BIO–141
+SD–BIO–141
+SG–BIO–141
+SN–BIO–141
+SV–BIO–141
+SZ–BIO–141
+TD–BIO–141
+TH–BIO–141
+TJ–BIO–141
+TM–BIO–141
+TR–BIO–141
+TW–BIO–141
+TZ–BIO–141
+UA–BIO–141
+UG–BIO–141
+UY–BIO–141
+ZU–BIO–141
+VE–BIO–141
+VN–BIO–141
+XK–BIO–141
+ZA–BIO–141
+ZM–BIO–141
+
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+X
+–
+X
+X
+–
+–
+–
+X
+–
+–
+X
+–
+–
+X
+–
+–
+–
+–
+X
+–
+–
+X
+–
+X
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+X
+–
+X
+X
+–
+–
+–
+X
+–
+–
+X
+–
+–
+X
+–
+–
+X
+–
+X
+–
+–
+–
+X
+X
+–
+
+–
+–
+–
+–
+–
+–
+X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+X
+–
+
+–
+–
+–
+
+4. Exceptions: in-conversion products and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
+
+LACON GmbH
+1. Address: Moltkestrasse 4, 77654 Offenburg, Germany
+2. Internet address: www.lacon–institut.com
+3. Countries, Code numbers and Product categories:
+Country
+
+Code number
+
+United Arab Emirates AE–BIO–134
+Azerbaijan
+AZ–BIO–134
+
+Product category
+A
+
+B
+
+C
+
+D
+
+D
+
+F
+
+X
+X
+
+–
+–
+
+–
+–
+
+X
+X
+
+–
+–
+
+–
+–
+
+83
+
+910.181
+
+Country
+
+Bosnia and Herzegovina
+Bangladesh
+Burkina Faso
+Brazil
+Bhutan
+Chile
+Cuba
+Dominican Republic
+Ethiopia
+Ghana
+Indonesia
+India
+Kenya
+Kazakhstan
+Sri Lanka
+Morocco
+Madagascar
+F.Y.R Macedonia
+Mali
+Mauritius
+Mexico
+Namibia
+Nigeria
+Nepal
+Serbia
+Russia
+Senegal
+Swaziland
+Togo
+Turkey
+Tanzania
+Ukraine
+Uganda
+South Africa
+Zimbabwe
+
+General Support for Agriculture
+
+Code number
+
+Product category
+A
+
+B
+
+C
+
+D
+
+D
+
+F
+
+BA–BIO–134
+
+X
+
+X
+
+–
+
+X
+
+–
+
+–
+
+BD–BIO–134
+BF–BIO–134
+BR–BIO–134
+BT–BIO–134
+CL–BIO–134
+CU–BIO–134
+DO–BIO–134
+ET–BIO–134
+GH–BIO–134
+ID–BIO–134
+IN–BIO–134
+KE–BIO–134
+KZ–BIO–134
+LK–BIO–134
+MA–BIO–134
+MG–BIO–134
+MK–BIO–134
+ML–BIO–134
+MU–BIO–134
+MX–BIO–134
+NA–BIO–134
+NG–BIO–134
+NP–BIO–134
+RS–BIO–134
+RU–BIO–134
+SN–BIO–134
+SZ–BIO–134
+TG–BIO–134
+TR–BIO–134
+TZ–BIO–134
+UA–BIO–134
+UG–BIO–134
+ZA–BIO–134
+ZW–BIO–134
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+X
+X
+–
+X
+X
+–
+X
+–
+–
+X
+–
+–
+–
+X
+X
+X
+–
+–
+X
+–
+–
+–
+X
+–
+X
+–
+–
+–
+X
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+–
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+4. Exceptions: in-conversion products and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
+Specification: product category B: only products from beekeeping recognized.
+
+84
+
+910.181
+
+Organic Farming. EAER O
+
+Letis S.A.
+1. Address: San Lorenzo 2261, S2000KPA, Rosario, Santa Fe, Argentina
+2. Internet address: www.letis.org
+3. Countries, Code numbers and Product categories:
+Country
+
+Argentina
+Bolivia
+Ecuador
+Cayman Islands
+Mexico
+Peru
+Paraguay
+Uruguay
+
+Code number
+
+AR–BIO–135
+BO–BIO–135
+EC–BIO–135
+KY–BIO–135
+MX–BIO–135
+PE–BIO–135
+PY–BIO–135
+UY–BIO–135
+
+Product category
+A
+
+B
+
+C
+
+D
+
+D
+
+F
+
+–
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+–
+–
+X
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+
+4. Exceptions: in-conversion products and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
+
+Mayacert
+1. Address: 18 Calle 7–25, Colonia Mariscal zona 11, 01011 Guatemala City, Guatemala
+2. Internet address: www.mayacert.com
+3. Countries, Code numbers and Product categories:
+Country
+
+Code number
+
+Belize
+Colombia
+Dominican Republic
+Guatemala
+Honduras
+Mexico
+Nicaragua
+Peru
+El Salvador
+
+BZ–BIO–169
+CO–BIO–169
+DO–Bio–169
+GT–BIO–169
+HN–BIO–169
+MX–BIO–169
+NI–BIO–169
+PE–BIO–169
+SV–BIO–169
+
+Product category
+A
+
+B
+
+C
+
+D
+
+D
+
+F
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+X
+X
+X
+X
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
 
 85
 
@@ -11926,227 +12237,41 @@ X
 
 General Support for Agriculture
 
-Kazakhstan
-KZ-BIO-134 X
-Sri Lanka
-LK-BIO-134 X
-X
-Morocco
-MA-BIO-134 X
-X
-X
-Madagascar
-MG-BIO-134 X
-X
-X
-Macedonia
-MK-BIO-134 X
-X
-X
-Mali
-ML-BIO-134 X
-X
-Mauritius
-MU-BIO-134 X
-X
-Mexico
-MX-BIO-134 X
-X
-Namibia
-NA-BIO-134 X
-X
-Nigeria
-NG-BIO-134 X
-X
-Nepal
-NP-BIO-134 X
-X
-Serbia
-RS-BIO-134 X
-X
-Russia
-RU-BIO-134 X
-Senegal
-SN-BIO-134 X
-X
-X
-Swaziland
-SZ-BIO-134 X
-X
-Togo
-TG-BIO-134 X
-X
-Turkey
-TR-BIO-134 X
-X
-Tanzania
-TZ-BIO-134 X
-X
-X
-Ukraine
-UA-BIO-134 X
-Uganda
-UG-BIO-134 X
-X
-South Africa
-ZA-BIO-134 X
-X
-Zimbabwe
-ZW-BIO-134 X
-X
-4. Exceptions: in-conversion products and products covered by Annex 4 of the
-EAER Ordinance on Organic Farming (SR 910.181)
-Specification: category of products B: only products from beekeeping recognized.
-5. Production standard: Lacon GmbH production standards and control measures
-(equivalent to Regulation (EC) 834/2007)
-Mayacert
-1. Address: 18 Calle 7-25, Colonia Mariscal zona 11, 01011 Guatemala City, Guatemala
-2. Internet address: www.mayacert.com
-3. Countries, code numbers and product categories concerned:
-Category of products
-Country
-Code number
-A
-
-B
-
-C
-
-D
-
-E
-
-F
-
-Colombia
-
-CO-BIO-169
-
--
-
--
-
--
-
-X
-
--
-
--
-
-Dominican Republic
-
-DO-BIO-169
-
--
-
--
-
--
-
-X
-
--
-
--
-
-Guatemala
-
-GT-BIO-169
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-86
-
-910.181
-
-Organic Farming. EAER Ordinance
-
-Honduras
-
-HN-BIO-169
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Mexico
-
-MX-BIO-169
-
-X
-
-X
-
--
-
-X
-
--
-
--
-
-Nicaragua
-
-NI-BIO-169
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-El Salvador
-
-SV-BIO-169
-
--
-
--
-
--
-
-X
-
--
-
--
-
-4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
-EAER Ordinance on Organic Farming (SR 910.181)
-5. Production standard: Ecological Standards of Mayacert in equivalence with the
-regulations (CE) 834/2007 y (CE) 889/2008 of the European Union
 NASAA Certified Organic Pty Ltd.
 1. Address: Unit 7/3 Mount Barker Road, Stirling SA 5152, Australia
 2. Internet address: www.nasaa.com.au
-3. Countries, code numbers and product categories concerned:
-Category of products
+3. Countries, Code numbers and Product categories:
 Country
+
+Australia
+China
+Indonesia
+Sri Lanka
+Malaysia
+Nepal
+Papua New Guinea
+Solomon Islands
+Singapore
+East Timor
+Tonga
+Samoa
+
 Code number
+
+AU–BIO–119
+CN–BIO.119
+ID–BIO–119
+LK–BIO–119
+MY–BIO–119
+NP–BIO–119
+PG–BIO–119
+SB–BIO–119
+SG–BIO–119
+TL–BIO–119
+TO–BIO–119
+WS–BIO–119
+
+Product category
 A
 
 B
@@ -12155,57 +12280,98 @@ C
 
 D
 
-E
+D
 
 F
 
-Australia
-AU-BIO-119 X
-Indonesia
-ID-BIO-119
+–
 X
 X
-Sri Lanka
-LK-BIO-119 X
 X
-Malaysia
-MY-BIO-119 X
 X
-Nepal
-NP-BIO-119 X
 X
-Papua
-PG-BIO-119 X
 X
-New Guinea
-Solomon Islands
-SB-BIO-119 X
 X
-Singapore
-SG-BIO-119 X
 X
-Timor-Leste
-TL-BIO-119 X
 X
-Tonga
-TO-BIO-119 X
 X
-Samoa
-WS-BIO-119 X
 X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
 4. Exceptions: in-conversion products and products covered by Annex 4 of the
-EAER Ordinance on Organic Farming (SR 910.181)
-5. Production standard: NASAA Organic Standard (equivalent to Regulation (EC)
-834/2007)
+EAER Ordinance on Organic Farming (SR 910.181).
+
 OneCert International Private Limited
-1. Address: H-8, Mansarovar Industrial Area, Mansarovar, Jaipur-302020, Rajasthan, India
+1. Address: H–8, Mansarovar Industrial Area, Mansarovar, Jaipur–302020, Rajasthan, India
 2. Internet address: www.onecert.com
-3. Countries, code numbers and product categories concerned:
-87
-
-910.181
-
+3. Countries, Code numbers and Product categories:
 Country
+
+Code number
 
 United Arab Emirates
 Bangladesh
@@ -12216,6 +12382,98 @@ India
 Cambodia
 Laos
 Sri Lanka
+
+AE–BIO–152
+BD–BIO–152
+CN–BIO–152
+ET–BIO–152
+GH–BIO–152
+IN–BIO–152
+KH–BIO–152
+LA–BIO–152
+LK–BIO–152
+
+86
+
+Product category
+A
+
+B
+
+C
+
+D
+
+D
+
+F
+
+–
+X
+X
+X
+X
+–
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+910.181
+
+Organic Farming. EAER O
+
+Country
+
 Myanmar
 Mozambique
 Nepal
@@ -12229,11 +12487,22 @@ Uganda
 Vietnam
 Samoa
 
-General Support for Agriculture
-
 Code number
 
-Category of products
+MM–BIO–152
+MZ–BIO–152
+NP–BIO–152
+OM–BIO–152
+RU–Bio–152
+SA–BIO–152
+SG–BIO–152
+TH–BIO–152
+TZ–BIO–152
+UG–BIO–152
+VN–BIO–152
+WS–BIO–152
+
+Product category
 A
 
 B
@@ -12242,67 +12511,48 @@ C
 
 D
 
-E
+D
 
 F
 
-AE-BIO-152
-
--
-
--
-
--
-
-X
-
--
-
--
-
-BD-BIO-152
-CN-BIO-152
-ET-BIO-152
-GH-BIO-152
-IN-BIO-152
-KH-BIO-152
-LA-BIO-152
-LK-BIO-152
-MM-BIO-152
-MZ-BIO-152
-NP-BIO-152
-OM-BIO-152
-RU-Bio-152
-SA-BIO-152
-SG-BIO-152
-TH-BIO-152
-TZ-BIO-152
-UG-BIO-152
-VN-BIO-152
-WS-BIO-152
-
 X
 X
 X
 X
 X
 X
-X
-X
-X
-X
-X
-X
-X
+–
 X
 X
 X
 X
 X
 
--
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
--
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
 X
 X
@@ -12316,81 +12566,149 @@ X
 X
 X
 X
-X
-X
-X
-X
-X
-X
-X
-X
 
--
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
--
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
 4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
-EAER Ordinance on Organic Farming (SR 910.181)
-5. Production standard: International Organic Standards (equivalent to Regulation
-(EC) 834/2007)
+EAER Ordinance on Organic Farming (SR 910.181).
+
 Oregon Tilth
-1. Address: Oregon Tilth Main Office 2525 SE 3rd Street, Corvallis, OR97333,
-USA
+1. Address: Oregon Tilth Main Office, 2525 SE 3rd Street, Corvallis, OR 97333,
+USA.
 2. Internet address: www.tilth.org
-3. Countries, code numbers and product categories concerned:
-Code num- Category of products
+3. Countries, Code numbers and Product categories:
 Country
-ber
-C
-A
-B
-D
-E
-F
+
 Bolivia
 Chile
 China
-88
+Honduras
+Mexico
+Panama
 
-BO-BIO-116 X
-CL-BIO-116 X
-CN-BIO-116 -
+Code number
 
--
+BO–BIO–116
+CL–BIO–116
+CN–BIO–116
+HN–BIO–116
+MX–BO–116
+PN–BIO–116
 
--
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
 
 X
 X
+–
+–
+X
+X
 
--
+–
+–
+–
+–
+–
+–
 
--
+–
+–
+–
+–
+–
+–
+
+–
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+X
+–
+
+–
+–
+–
+–
+–
+–
+
+4. Exceptions: in-conversion products and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
+
+87
 
 910.181
 
-Organic Farming. EAER Ordinance
+General Support for Agriculture
 
-Honduras
-HN-BIO-116 X
-Mexico
-MX-BO-116 X
-X
-Panama
-PN-BIO-116 X
-X
-4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
-EAER Ordinance on Organic Farming (SR 910.181)
-5. Production standard: ACB EU Equivalency Standard (equivalent to Regulation
-(EC) 834/2007)
 Organic Agriculture Certification Thailand (ACT)
 1. Address: 801/21 Soi Ngamwongwan 27, Ngamwongwan Rd. Tambon Bangkhen,
 Muang, District, Nonthaburi 11000, Thailand
 2. Internet address: www.actorganic-cert.or.th
-3. Countries, code numbers and product categories concerned:
-Category of products
+3. Countries, Code numbers and Product categories:
 Country
+
 Code number
+
+Indonesia
+Laos
+Myanmar
+Malaysia
+Nepal
+Thailand
+Vietnam
+
+ID–BIO–121
+LA–BIO–121
+MM–BIO–121
+MY–BIO–121
+NP–BIO–121
+TH–BIO–121
+VN–BIO–121
+
+Product category
 A
 
 B
@@ -12403,123 +12721,66 @@ E
 
 F
 
-Indonesia
-
-ID-BIO-121
-
+X
+X
+–
+–
+–
+X
 X
 
--
+–
+–
+–
+–
+–
+–
+–
 
--
-
-X
-
--
-
--
-
-Laos
-
-LA-BIO-121
-
-X
-
--
-
--
+–
+–
+–
+–
+–
+–
+–
 
 X
-
--
-
--
-
-Myanmar
-
-MM-BIO-121 -
-
--
-
--
-
+X
+X
+X
+X
+X
 X
 
--
+–
+–
+–
+–
+–
+–
+–
 
--
+–
+–
+–
+–
+–
+–
+–
 
-Malaysia
+4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
 
-MY-BIO-121 -
-
--
-
--
-
-X
-
--
-
--
-
-Nepal
-
-NP-BIO-121
-
--
-
--
-
--
-
-X
-
--
-
--
-
-Thailand
-
-TH-BIO-121
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Vietnam
-
-VN-BIO-121
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-4. Exceptions: in-conversion products, wine
-5. Production standard: ACT Organic Agriculture Standard (equivalent to Regulation (EC) 834/2007)
 Organic Control System
 1. Address: Trg cara Jovana Nenada 15, 24000 Subotica, Serbia
 2. Internet address: www.organica.rs
-3. Countries, code numbers and product categories concerned:
-Code num- Category of products
+3. Countries, Code numbers and Product categories:
 Country
-ber
+
+Code number
+
+Product category
 A
 
 B
@@ -12531,58 +12792,289 @@ D
 E
 
 F
+
+Bosnia and Herzegovina
+Montenegro
+Serbia
+
+BA–BIO–162
+
+X
+
+–
+
+–
+
+X
+
+–
+
+–
+
+ME–BIO–162
+RS–BIO–162
+
+X
+X
+
+–
+–
+
+–
+–
+
+X
+X
+
+–
+–
+
+–
+–
+
+4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
+
+Organic crop improvement association international
+1. Address: 1340 North Cotner Boulevard, Lincoln, NE 68505–1838, USA
+2. Internet address: www.ocia.org
+
+88
+
+910.181
+
+Organic Farming. EAER O
+
+3. Countries, Code numbers and Product categories:
+Country
+
+Code number
+
+Guatemala
+Japan
+Mexico
+Nicaragua
+Peru
+El Salvador
+
+GT–BIO–120
+JP–BIO–120
+MX–BIO–120
+NI–BIO–120
+PE–BIO–120
+SV–BIO–120
+
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+X
+–
+X
+X
+X
+X
+
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+
+4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
+
+Organic Standard
+1. Address: 38–B Velyka Vasylkivska St, office 20, Kyiv city, 01004 Ukraine
+2. Internet address: www.organicstandard.com.ua
+3. Countries, Code numbers and Product categories:
+Country
+
+Armenia
+Azerbaijan
+Belarus
+Georgia
+Kyrgyzstan
+Kazakhstan
+Moldova
+Russia
+Ukraine
+Uzbekistan
+
+Code number
+
+AM–BIO–108
+AZ–BIO–108
+BY–BIO–108
+GE–BIO–108
+KG–BIO–108
+KZ–BIO–108
+MD–BIO–108
+RU–Bio–108
+UA–BIO–108
+UZ–BIO–108
+
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+X
+X
+–
+–
+–
+–
+X
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+X
+–
+–
+X
+–
+–
+X
+–
+
+–
+–
+X
+–
+–
+–
+–
+–
+X
+–
+
+4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
+
+Organización Internacional Agropecuaria
+1. Address: Av. Santa Fe 830, B1641ABN Acassuso, Buenos Aires, Argentina
+2. Internet address: www.oia.com.ar
 
 89
 
 910.181
 
-Serbia
-
 General Support for Agriculture
 
-RS-BIO-162 X
-
--
-
--
-
-X
-
--
-
--
-
-4. Exceptions: in-conversion products, wine
-5. Production standard: Organic Control System - Organic Production Standards
-(equivalent to Regulation (EC) 834/2007)
-Organic Standard
-1. Address: 38-B Velyka Vasylkivska St, office 20, Kyiv city, 01004 Ukraine
-2. Internet address: www.organicstandard.com.ua
-3. Countries, code numbers and product categories concerned:
-Category of products
+3. Countries, Code numbers and Product categories:
 Country
+
 Code number
+
+Argentina
+Bolivia
+Brazil
+Chile
+Ecuador
+Mexico
+Panama
+Peru
+Paraguay
+Uruguay
+
+AR–BIO–110
+BO–BIO–110
+BR–BIO–110
+CL–BIO–110
+EC_BIO–110
+MX–BIO–110
+PA–BIO–110
+PE–BIO–110
+PY–BIO–110
+UY–BIO–110
+
+Product category
 A
 
 B
-
-Armenia
-
-AM-BIO-108 X
-
--
-
-Azerbaijan
-
-AZ-BIO-108
-
-X
-
-Belarus
-
-BY-BIO-108
-
-Georgia
 
 C
 
@@ -12592,269 +13084,240 @@ E
 
 F
 
--
-
+–
+X
+X
+X
+X
+X
+X
+X
+X
 X
 
--
-
--
-
--
-
--
-
+–
+–
+–
+–
+–
+–
+–
+–
+–
 X
 
--
-
--
-
-X
-
-X
-
--
-
-X
-
-X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
 X
-
-GE-BIO-108
-
+X
+X
+X
+X
+X
+X
+X
+X
 X
 
-X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
--
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
-X
+4. Exceptions: in-conversion products and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
 
--
-
--
-
-Kyrghystan
-
-KG-BIO-108
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Kazakhstan
-
-KZ-BIO-108
-
-X
-
--
-
--
-
-X
-
-X
-
--
-
-Moldova
-
-MD-BIO-108 X
-
--
-
--
-
-X
-
--
-
--
-
-Russia
-
-RU-Bio-108
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Ukraine
-
-UA-BIO-108
-
-X
-
-X
-
--
-
-X
-
-X
-
-X
-
-Uzbekistan
-
-UZ-BIO-108
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-4. Exceptions: in-conversion products, wine
-5. Production standard: ACB standard (equivalent to Regulation (EC) 834/2007)
-Organización Internacional Agropecuaria
-1. Address: Av. Santa Fe 830, B1641ABN Acassuso, Buenos Aires, Argentina
-2. Internet address: www.oia.com.ar
-3. Countries, code numbers and product categories concerned:
-Category of products
+Organska Kontrola (OK)
+1. Address: Dzemala Bijedića br. 2, 71000 Sarajevo, Bosnia and Herzegovina
+2. Internet address: www.organskakontrola.ba
+3. Countries, Code numbers and Product categories:
 Country
+
+Bosnia and Herzegovina
+Montenegro
+Serbia
+
 Code number
+
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+BA–BIO–101
+
+X
+
+X
+
+–
+
+X
+
+–
+
+–
+
+ME–BIO–101
+RS–BIO–101
+
+X
+X
+
+X
+X
+
+–
+–
+
+X
+X
+
+–
+–
+
+–
+–
+
+4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
+
+ORSER KONTROL VE SERTIFIKASYON LTD STI
+1. Address: Prof. Dr. Ahmet Taner Kislasi Mah. 2842. sok. No:4, 06810, Cayyolu
+Cankaya, ANKARA, Turkey
+2. Internet address: www.orser.com.tr
+
 90
 
 910.181
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
-A
-
-B
-
-C
-
-D
-
-E
-
-F
-
-Argentina
-
-AR-BIO-110
-
--
-
--
-
--
-
-X
-
--
-
--
-
-Bolivia
-
-BO-BIO-110
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Brazil
-BR-BIO-110 X
-X
-Chile
-CL-BIO-110 X
-X
-Ecuador
-EC-BIO-110 X
-X
-Mexico
-MX-BIO-110 X
-X
-Panama
-PA-BIO-110 X
-X
-Peru
-PE-BIO-110 X
-X
-Paraguay
-PY-BIO-110 X
-X
-Uruguay
-UY-BIO-110 X
-X
-X
-4. Exceptions: in-conversion products
-5. Production standard: Accredited Certification Bodies Equivalent European Union
-Organic Production & Processing Standard for Third Countries, equivalent to Regulation (EC) 834/2007
-Organska Kontrola (OK)
-1. Address: Dzemala Bijedića br. 2; 71000 Sarajevo, Bosnia and Herzegovina
-2. Internet address: www.organskakontrola.ba
-3. Countries, code numbers and product categories concerned:
-Code num- Category of products
+3. Countries, Code numbers and Product categories:
 Country
-ber
-C
+
+Code number
+
+Product category
 A
+
 B
+
+C
+
 D
+
 E
+
 F
-Bosnia and HerzeBA-BIO-101 X
+
+Turkey
+
+TR–BIO–166
+
 X
-govina
-4. Exceptions: in-conversion products, wine
-5. Production standard: OK Standard (equivalent to Regulation (EC) 834/2007)
+
+–
+
+–
+
+X
+
+–
+
+–
+
+4. Exceptions: in-conversion products and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
+
+Overseas Merchandising Inspection Co., Ltd.
+1. Address: 15–6 Nihonbashi Kabuto–cho, Chuo–ku, Tokio 103–0026, Japan
+2. Internet address: www.omicnet.com
+3. Countries, Code numbers and Product categories:
+Country
+
+Japan
+
+Code number
+
+JP–BIO–167
+
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+–
+
+–
+
+–
+
+X
+
+–
+
+–
+
+4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
+
 Quality Assurance International (QAI)
 1. Address: 9191 Town Centre Drive, Suite 200, San Diego, CA 92122, USA
 2. Internet address: www.qai-inc.com
-3. Countries, code numbers and product categories concerned:
-Category of products
+3. Countries, Code numbers and Product categories:
 Country
+
 Code number
 
-Mexico
-
+Product category
 A
 
 B
 
-MX-BIO-113 X
-
--
-
 C
--
 
 D
 
@@ -12862,11 +13325,28 @@ E
 
 F
 
+Mexico
+
+MX–BIO–113
+
 X
 
--
+–
 
--
+–
+
+X
+
+–
+
+–
+
+4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
+
+Soil Association Certification Ltd.
+1. Address: South Plaza, Marlborough Street, Bristol, BS1 3NX, United Kingdom
+2. Internet address: www.soilassociation.org
 
 91
 
@@ -12874,16 +13354,12 @@ X
 
 General Support for Agriculture
 
-4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
-EAER Ordinance on Organic Farming (SR 910.181)
-5. Production standard: Equivalent European Union Organic Production & Processing Standard for Third Countries (equivalent to Regulation (EC) 834/2007)
-Soil Association Certification Ltd.
-1. Address: South Plaza, Marlborough Street, Bristol, BS1 3NX, United Kingdom
-2. Internet address: www.soilassociation.org
-3. Countries, code numbers and product categories concerned:
-Category of products
+3. Countries, Code numbers and Product categories:
 Country
+
 Code number
+
+Product category
 A
 
 B
@@ -12896,134 +13372,167 @@ E
 
 F
 
-Bahamas
-
-BS-BIO-142
-
-X
-
--
-
--
-
-X
-
--
-
--
-
+The Bahamas
 Belize
 Cameroon
 Colombia
-
-BZ-BIO-142
-CM-BIO-142
-CO-BIO-142
-
-X
--
-
-X
--
-
--
-
-X
-X
-X
-
--
-
--
-
 Algeria
-
-DZ-BIO-142
-
-X
-
--
-
--
-
-X
-
--
-
--
-
-Egypt
-EG-BIO-142 X
-X
 Ghana
-GH-BIO-142 X
-X
 Hong Kong
-HK-BIO-142 X
-X
-Iran
-IR-BIO-142
-X
-X
 Kenya
-KE-BIO-142 X
-X
 Malawi
-MW-BIO-142 X
-X
 Singapore
-SG-BIO-142 X
-X
 Thailand
-TH-BIO-142 X
-X
 Uganda
-UG-BIO-142 X
-X
 Venezuela
-VE-BIO-142 X
 Vietnam
-VN-BIO-142 X
-X
 Samoa
-WS-BIO-142 X
-X
 South Africa
-ZA-BIO-142 X
+
+BS–BIO–142
+BZ–BIO–142
+CM–BIO–142
+CO–BIO–142
+DZ–BIO–142
+GH–BIO–142
+HK–BIO–142
+KE–BIO–142
+MW–BIO–142
+SG–BIO–142
+TH–BIO–142
+UG–BIO–142
+VE–BIO–142
+VN–BIO–142
+WS–BIO–142
+ZA–BIO–142
+
 X
 X
-4. Exceptions: in-conversion products, wine
-Specification: category of products B: only products from beekeeping recognized.
-5. Production standard: Soil Association Organic Standards (equivalent to Regulation (EC) 834/2007)
+–
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+4. Exceptions: in-conversion products and wine.
+Specification: product category B: only products from beekeeping recognized.
+
 Suolo e Salute Srl
-1. Address: Via Paolo Borsellino 23/B, I-61032 Fano (PU)
+1. Address: Via Paolo Borsellino 23/B, 61032 Fano (PU), Italy
 2. Internet address: www.suoloesalute.it
-3. Countries, code numbers and product categories concerned:
-Code num- Category of products
+3. Countries, Code numbers and Product categories:
 Country
-ber
-92
 
-910.181
-
-Organic Farming. EAER Ordinance
+Code number
 
 San Marino
 Senegal
 Ukraine
 
+SM–BIO–150
+SN–BIO–150
+UA–BIO–150
+
+Product category
 A
 
 B
 
-SM-BIO-150 X
-SN-BIO-150 X
-UA-BIO-150 X
-
--
-
 C
--
 
 D
 
@@ -13031,13 +13540,199 @@ E
 
 F
 
--
+X
+X
+X
 
--
+–
+–
+–
 
--
+–
+–
+–
 
-4. Exceptions: in-conversion products
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
+
+92
+
+910.181
+
+Organic Farming. EAER O
+
+TÜV Nord Integra
+1. Address: Statiestraat 164, 2600 Berchem (Antwerpen), Belgium
+2. Internet address: www.tuv–nord–integra.com
+3. Countries, Code numbers and Product categories:
+Country
+
+Burkina Faso
+Ivory Coast
+Cameroon
+Curaçao
+Egypt
+Jordan
+Morocco
+Madagascar
+Mali
+Senegal
+
+Code number
+
+BF–BIO–160
+CI–BIO–160
+CM–BIO–160
+CW–BIO–160
+EG–BIO–160
+JO–BIO–160
+MA–BIO–160
+MG–BIO–160
+ML–BIO–160
+SN–BIO–160
+
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
+
+Valsts SIA‚ Sertifikācijas un testēšanas centrs'
+1. Address: Dārza iela 12, Priekuļi, Priekuļu pagasts, Priekuļu novads, LV–4126,
+Latvia
+2. Internet address: www.stc.lv
+3. Countries, Code numbers and Product categories:
+Country
+
+Russia
+Ukraine
+
+Code number
+
+RU–BIO–173
+UA–BIO–173
+
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+X
+X
+
+X
+X
+
+–
+–
+
+X
+X
+
+X
+X
+
+X
+X
+
+4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
 
 93
 
@@ -13045,22 +13740,12 @@ F
 
 General Support for Agriculture
 
-5. Production standard: Suolo e Salute - Regulations for the Control and
-Certification of Organic Products in Third Countries (equivalent to Regulation (EC)
-834/2007)
-
-94
-
-910.181
-
-Organic Farming. EAER Ordinance
-
-Annex 583
+Annex 585
 (Art. 4a para. 1)
 
 Species-specific requirements for livestock production
 The requirements of the RAUS-Programme of the Ordinance on Direct Payments of
-23 October 201384 (DZV) must be complied with. The requirements apply mutatis
+23 October 201386 (DZV) must be complied with. The requirements apply mutatis
 mutandis to animals of the goat and sheep species which do not fall under Article 73
 letter c and d of the DZV.
 
@@ -13101,6 +13786,23 @@ Porcine species shall be kept in groups, except during the rutting season
 (maximum 10 days), a few days before farrowing and during the suckling
 period. Piglets shall not be kept in flat deck systems or cages. Free range areas must be provided to allow the animals to excrete and root. Various materials may be used for rooting.
 
+85
+
+86
+
+94
+
+Inserted by No II of the EAER O of 23 Aug. 2000 (AS 2000 2508). Revised by No II
+para. I of the EAER O of 9 Nov. 2005 (AS 2005 5531), No I of the EAER O of 26 May
+2008 (AS 2008 2907), No I para. 1 of the EAER O of 12 Nov. 2008 (AS 2008 5829),
+No III para. 1 of the EAER O of 31 Oct. 2012 (AS 2012 6357) and No III para. 2 of the
+EAER O of 1 Sept. 2016, in force since 1 Oct. 2016 (AS 2016 3183).
+SR 910.13
+
+Organic Farming. EAER O
+
+910.181
+
 13
 
 Poultry
@@ -13108,32 +13810,11 @@ Poultry
 1.
 
 Buildings for poultry must meet the following minimum conditions:
-
-83
-
-84
-
-Inserted by No II of the EAER Ordinance of 23 Aug. 2000 (AS 2000 2508). Revised by
-No II para. I of the EAER Ordinance of 9 Nov. 2005 (AS 2005 5531), No I of the EAER
-Ordinance of 26 May 2008 (AS 2008 2907) and No I para. 1 of the EAER Ordinance of
-12 Nov. 2008 (AS 2008 5829), No III para. 1 of the EAER Ordinance of 31 Oct. 2012
-(AS 2012 6357) and No III para. 2 of the EAER Ordinance of 1 Sept. 2016, in force since
-1. Oct. 2016 (AS 2016 3183).
-SR 910.13
-
-95
-
-910.181
-
-General Support for Agriculture
-
-a.
-
-at least one third of the floor area (accessible area) must be solid, that is
+a. at least one third of the floor area (accessible area) must be solid, that is
 not of slatted or of grid construction. It must be covered with sufficient
 litter material;
-guinea fowl must have perches of at least 20 cm per bird;
-each poultry house must not contain more than
+b. guinea fowl must have perches of at least 20 cm per bird;
+c. each poultry house must not contain more than
 4800 broilers
 3000 laying hens
 5200 guinea fowl
@@ -13141,12 +13822,8 @@ each poultry house must not contain more than
 3200 male Muscovy or Peking ducks
 3200 other ducks
 2500 geese or turkeys;
-the total usable area of poultry houses for meat production on any single production unit must not exceed 1,600 m2.
+d. the total usable area of poultry houses for meat production on any single production unit must not exceed 1,600 m2.
 
-b.
-c.
-
-d.
 2.
 
 The stocking density in housing shall be no more than 5 birds per m2 of
@@ -13194,6 +13871,12 @@ conditions permit.
 Poultry must have access to outdoor runs for at least one third of their life as
 far as weather conditions permit.
 
+95
+
+910.181
+
+General Support for Agriculture
+
 2
 
 Animal feeding
@@ -13202,12 +13885,6 @@ Animal feeding
 
 The daily ration for pigs shall contain roughage, fresh or dried fodder, or
 silage.
-
-96
-
-Organic Farming. EAER Ordinance
-
-910.181
 
 2.
 
@@ -13241,20 +13918,20 @@ The products listed in Annex 7 Section B 1b (antioxidant agents), Section B
 Feedingstuffs, feed materials, compound feedingstuffs, feed additives,
 processing aids used in feedingstuffs and certain products used in animal nutrition shall not be produced using genetically modified organisms or derivatives thereof nor shall they contain them.
 
-97
+96
 
 910.181
 
-General Support for Agriculture
+Organic Farming. EAER O
 
-Annex 685
+Annex 687
 (Art. 4a para. 2)
 
 Requirements laid down for outdoor runs and outdoor climate
 areas
 1. Outdoor runs for animals of the bovine species and water buffaloes,
 sheep and goats (milk and meat production)
-The requirements laid down in Annex 6, letter E, paragraph 3, 4 and 5 of the DZV86
+The requirements laid down in Annex 6, letter E, paragraph 3, 4 and 5 of the DZV88
 must be complied with. The requirements apply mutatis mutandis to animals of the
 goat and sheep species which do not fall under Article 73 letter c and d of the DZV.
 
@@ -13292,22 +13969,21 @@ Weaned piglets
 3. Outdoor climate areas for productive poultry
 The requirements laid down in Annex 6, letter B of the DZV must be complied with.
 
-85
+87
+88
 
-86
-
-98
-
-Inserted by No II of the EAER Ordinance of 23 Aug. 2000 (AS 2000 2508). Amended by
-No III para. 2 of the EAER Ordinance of 1 Sept. 2016, in force since 1 Oct. 2016
-(AS 2016 3183).
+Inserted by No II of the EAER O of 23 Aug. 2000 (AS 2000 2508). Amended by No III
+para. 2 of the EAER O of 1 Sept. 2016, in force since 1 Oct. 2016 (AS 2016 3183).
 SR 910.13
 
-Organic Farming. EAER Ordinance
+97
 
 910.181
-Annex 787
-(Art. 4b)
+
+General Support for Agriculture
+
+Annex 789
+(Art. 4b par. 1 lett. b and c)
 
 Animal feed materials and animal feed additives
 Section A
@@ -13397,18 +14073,16 @@ Potassium chloride
 Products and by-products of the fermentation of microorganisms whose cells have
 been deactivated or killed:
 
-87
+89
 
-Inserted by No II of the EAER Ordinance of 23 Aug. 2000 (AS 2000 2508). Amended by
-No III para. 2 of the EAER Ordinance of 31 Oct. 2012 (AS 2012 6357). Revised by No II
-para. 2 of the EAER Ordinance of 29 Oct. 2014 (AS 2014 3979) and No III para. 2 of the
-EAER Ordinance of 1 Sept. 2016, in force since 1 Oct. 2016 (AS 2016 3183).
+98
 
-99
+Inserted by No II of the EAER O of 23 Aug. 2000 (AS 2000 2508). Amended by No III
+para. 2 of the EAER O of 31 Oct. 2012 (AS 2012 6357). Revised by No II para. 2 of the
+EAER O of 29 Oct. 2014 (AS 2014 3979) and No III para. 2 of the EAER O of
+1 Sept. 2016, in force since 1 Oct. 2016 (AS 2016 3183).
 
-910.181
-
-General Support for Agriculture
+Organic Farming. EAER O
 
 –
 
@@ -13420,10 +14094,12 @@ Saccharomyces carlsbergiensis
 
 Section B
 
+910.181
+
 Animal feed additives
 
-All additives are subject to the requirements of the Ordinance on Animal Feedingstuffs of 26 October 201188. The categories and function groups are taken from
-Annexes 2 and 6.1 of the Feedingstuffs Book Ordinance of 26 October 201189.
+All additives are subject to the requirements of the Ordinance on Animal Feedingstuffs of 26 October 201190. The categories and function groups are taken from
+Annexes 2 and 6.1 of the Feedingstuffs Book Ordinance of 26 October 201191.
 
 Category 1 Technological additives
 Function group: a) Preservatives:
@@ -13490,6 +14166,10 @@ E 535
 
 Sodium ferrocyanide
 
+Maximum content: 20 mg/kg
+NaCl (calculated as ferrocyanide
+anion)
+
 E 551b
 E 551c
 
@@ -13498,14 +14178,6 @@ E 551c
 
 1m558
 E 559
-E 560
-
-1
-1
-1
-
-E 561
-E 562
 
 1
 1
@@ -13515,24 +14187,18 @@ Kieselgur (purified diatomaceous
 earth)
 Bentonite
 Kaolinite clays, asbestos free
-Natural mixtures of steatites and
-chlorite
-Vermiculite
-Sepiolite
 
-Maximum content: 20 mg/kg
-NaCl (calculated as ferrocyanide
-anion)
-
-88
-89
-
-100
+90
+91
 
 SR 916.307
 SR 916.307.1
 
-Organic Farming. EAER Ordinance
+99
+
+910.181
+
+General Support for Agriculture
 
 Code
 
@@ -13540,6 +14206,12 @@ Category/
 Substance
 function group
 
+E 560
+
+1
+
+E 561
+E 562
 E 566
 1g568
 E 599
@@ -13547,11 +14219,15 @@ E 599
 1
 1
 1
-
-910.181
+1
+1
 
 Description, conditions for use
 
+Natural mixtures of steatites and
+chlorite
+Vermiculite
+Sepiolite
 Natrolite-phonolite
 Klinoptilith of sedimentary origin
 Perlite
@@ -13590,16 +14266,12 @@ products
 
 Flavourings
 
-101
-
-910.181
-
-General Support for Agriculture
-
 Category 3 Nutritional additives
 Function group: a) Vitamins, pro-vitamins and chemically well-defined substances
 having similar effect
 Code
+
+100
 
 Category/
 Substance
@@ -13621,6 +14293,10 @@ are identical to vitamins obtained from agricultural
 products may be used for ruminants
 
 Vitamins and provitamins
+
+Organic Farming. EAER O
+
+910.181
 
 Function group: b) Trace elements
 Code
@@ -13661,23 +14337,27 @@ Copper
 
 3b
 
+–
+–
+–
+–
+–
+
 E5
 Manganese
 E6
 Zinc
 
 3b
-
-102
-
-–
-–
-–
-–
-–
-
 3b
 
+3b
+E7
+Molybdenum
+E8
+3b
+Selenium
+
 –
 –
 –
@@ -13685,6 +14365,9 @@ Zinc
 –
 –
 –
+–
+
+Description, conditions for use
 
 Ferric oxide
 Ferrous carbonate
@@ -13713,29 +14396,8 @@ Zinc oxide
 Zinc sulphate monohydrate
 Zinc sulphate heptahydrate
 Zinc chloride hydroxide monohydrate (TBZC)
+Sodium Molybdate
 
-Description, conditions for use
-
-Organic Farming. EAER Ordinance
-
-Code
-
-Category/
-Substance
-function group
-
-E7
-3b
-Molybdenum
-E8
-3b
-Selenium
-
-910.181
-
-Description, conditions for use
-
-– Sodium Molybdate
 – Sodium selenite
 – Sodium selenate
 Selenimum in organic form from
@@ -13756,13 +14418,13 @@ Description, conditions for use
 Enzymes and microorganism in the
 category of Zootechnical additives
 
-103
+101
 
 910.181
 
 General Support for Agriculture
 
-Annex 890
+Annex 892
 (Art. 4c)
 
 Pure substances for cleaning and disinfection of livestock
@@ -13840,26 +14502,24 @@ Iodine-based products as disinfection products for teats
 –
 
 Products for cleaning and sterilization of dairy utensils, which are authorised
-in the list of biocidal products for cleaning and sterilization of milking machines91.
+in the list of biocidal products for cleaning and sterilization of milking machines93.
 
-90
+92
+93
 
-91
+102
 
-104
-
-Inserted by No II of the EAER Ordinance of 23 Aug. 2000 (AS 2000 2508). Revised by
-No II para. 1 of the EAER Ordinance of 27 Oct. 2010, in force since 1 Jan. 2011
-(AS 2010 5863).
+Inserted by No II of the EAER O of 23 Aug. 2000 (AS 2000 2508). Revised by No II
+para. 1 of the EAER O of 27 Oct. 2010, in force since 1 Jan. 2011 (AS 2010 5863).
 The list of notified active ingredients can be obtained for a fee from the Anmeldestelle für
 Chemikalien, 3003 Bern, or downloaded free of charge from the Internet address
 www.cheminfo.ch.
 
 910.181
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
-Annex 992
+Annex 994
 (Art. 16c and 16f)
 
 Section A:
@@ -13906,21 +14566,29 @@ number)
 12. First consignee in Switzerland (name and
 address)
 
-Tariff heading Trade name Number of packages Lot number Net weight
+Tariff heading
+
+Trade name
+
 14. Container number
 
-92
+94
+
+Number of packages
+
+Lot number
 
 15. Customs seal
 number
 
+Net weight
+
 16. Total gross weight
 
-Inserted by No II para. 3 of the EAER Ordinance of 25 Nov. 2002 (AS 2002 4292)
-Amended by No II para. 2 of the EAER Ordinance of 18 Oct. 2017, in force since
-1 Jan. 2018 (AS 2017 6349).
+Inserted by No II para. 3 of the EAER O of 25 Nov. 2002 (AS 2002 4292). Amended by
+No II para. 2 of the EAER O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6349).
 
-105
+103
 
 910.181
 
@@ -13933,7 +14601,7 @@ International transport document
 18. Declaration of control authority or control body issuing the certificate referred to in box 1
 This is to certify that this certificate has been issued on the basis of inspections in accordance
 with Article 16d paragraph 1, and that the products have been produced in accordance with
-the provisions of the Organic Farming Ordinance or Regulation (EC) No. 834/200793.
+the provisions of the Organic Farming Ordinance or Regulation (EC) No 834/200795.
 Date:
 Name and signature of authorised person
 Stamp of issuing authority or body
@@ -13941,22 +14609,20 @@ Stamp of issuing authority or body
 
 Inward processing □
 
-Name and address of operator::
+Name and address of operator
 Certification body or authority (name, address and code number)
-Customs Declaration Reference Number for customs warehousing or inward processing:
+Customs Declaration Reference Number for customs warehousing or inward processing
 20. Inspection of the consignment by the competent Swiss certification body
 Import registration (customs receipt number, date of import and customs office of customs
 declaration)
-Date
+Date:
 Name and signature of authorised person
 
+95
+
+104
+
 Stamp
-
-21. Declaration of the first consignee
-
-93
-
-106
 
 Council Regulation (EC) No 834/2007 of 28 June 2007 on organic production and labelling of organic products and repealing Regulation (EEC) No 2092/91, OJ. L 189 of
 20.7.2007, p. 1; last amended by Council Regulation (EC) No 967/2008 of 29 Sept. 2008,
@@ -13964,8 +14630,9 @@ OJ. L 264 of 3.10.2008, p. 1.
 
 910.181
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
+21. Declaration of the first consignee
 This is to certify that the goods have been accepted in accordance with Annex 1 figure 8.5 of
 the Organic Farming Ordinance.
 Name of the company
@@ -13976,11 +14643,10 @@ Name and signature of the authorised person
 
 Section B: Extract of the certificate of inspection
 Swiss Confederation
-Extract No…………. of the certificate of inspection
+Extract No …… of the certificate of inspection
 1. Certification body or authority having
 2. Import under:
-issued the underlying certificate of inspection
-Organic Farming Ordinance, Article 23
+issued the underlying certificate of inspection Organic Farming Ordinance, Article 23
 (name, address and code number)
 (list of countries)
 □
@@ -13993,8 +14659,8 @@ of inspection
 
 4. Operator having split the original consignment into batches (name and address)
 
-56. Inspection body or authority (name
-,address and code number)
+56. Inspection body or authority (name,
+address and code number)
 
 6. Name and address of the importer of the
 original consignment
@@ -14004,7 +14670,9 @@ original consignment
 8. Country of export
 
 9. Country of clearance/Point of entry
+
 10. Country of destination
+
 11. Consignee of the batch obtained from splitting (name and address)
 12. Description of products
 Tariff heading
@@ -14013,17 +14681,17 @@ Number of packages
 
 Net weight of the batch and net weight of the original consignment
 
+105
+
+910.181
+
+General Support for Agriculture
+
 13. Declaration of the competent certification body
 
 This certificate extract is valid for the batch described above which results from the splitting
 of a consignment which is covered by an original certificate of inspection with the serial
 number given in box 3.
-
-107
-
-910.181
-
-General Support for Agriculture
 
 Date:
 
@@ -14041,44 +14709,44 @@ Date:
 
 Name and signature of the authorised person
 
-108
+106
+
+Organic Farming. EAER O
 
 910.181
 
-Organic Farming. EAER Ordinance
-
-Annex 1094
+Annex 1096
 (Art. 16i)
 
 List of seeds available in sufficient quantities
 No entry to date.
 
-94
+96
 
-Inserted by No II para. 3 of the EAER Ordinance of 26 Oct. 2003, in force since
-1 Jan. 2004 (AS 2003 5357).
+Inserted by No II para. 3 of the EAER O of 26 Oct. 2003, in force since 1 Jan. 2004
+(AS 2003 5357).
 
-109
+107
 
 910.181
 
 General Support for Agriculture
 
-Annex 1195
+Annex 1197
 
-95
+97
 
-110
+108
 
-Inserted by No II para. 3 of the EAER Ordinance of 18 Nov. 2009 (AS 2009 6337).
-Repealed by No II para. 2 of the EAER Ordinance of 27 Nov. 2010, with effect from
-1 Jan. 2011 (AS 2010 5863).
+Inserted by No II para. 3 of the EAER O of 18 Nov. 2009 (AS 2009 6337). Repealed by
+No II para. 2 of the EAER O of 27 Nov. 2010, with effect from 1 Jan. 2011 (AS 2010
+5863).
 
 910.181
 
-Organic Farming. EAER Ordinance
+Organic Farming. EAER O
 
-Annex 1296
+Annex 1298
 (Art. 4e)
 
 Standard form for the certification bodies’ annual report on inspections in the organic production sector
@@ -14086,9 +14754,9 @@ Standard form for the certification bodies’ annual report on inspections in th
 
 Certification body
 
-96
+98
 
-111
+109
 
 Number of unannounced inspections
 
@@ -14116,7 +14784,7 @@ Processors**
 Importers Exporters Other
 operators***
 
-Inserted by No II para. 3 of the EAER Ordinance of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3979).
+Inserted by No II para. 3 of the EAER O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3979).
 
 Processors**
 
@@ -14128,7 +14796,7 @@ Importers
 
 Processors**
 
-Agricultual producers*
+Agricultural producers*
 
 Total inspections
 
@@ -14140,7 +14808,7 @@ Importers
 
 Processors**
 
-Agricultual producers*
+Agricultural producers*
 
 Number of additional risk-based
 inspections
@@ -14156,9 +14824,9 @@ ers*
 
 Agricultural produc-
 
-Number of regular inspections
-
 Other operators***
+
+Number of regular inspections
 
 Exporters
 
@@ -14191,7 +14859,7 @@ Certification body
 **
 ***
 
-112
+110
 
 Number of noted irregularities or infringements(1)
 
@@ -14228,19 +14896,7 @@ When an irregularity concerning compliance with the provisions of this Ordinance
 organic production occurs in the labelling and advertising for the whole of the party or product affected by the irregularity.
 When a serious infringement or an infringement with long-term effects is established, where the certification body prohibits the operator in question from
 marketing products with a reference to organic production in the labelling and advertising for a period agreed with the authority responsible for enforcement.
-‘Agricultural producers’ include producers that are producers only, producers that are also processors, producers that are also importers and other mixed
+«Agricultural producers» include producers that are producers only, producers that are also processors, producers that are also importers and other mixed
 producers not elsewhere classified.
-‘Processors’ include processors that are processors only, processors that are also importers and other mixed processors not elsewhere classified.
-‘Other operators’ include traders (wholesalers, retailers) and other operators not elsewhere classified.
-
-Organic Farming. EAER Ordinance
-
-113
-
-910.181
-
-General Support for Agriculture
-
-114
-
-910.181
+«Processors» include processors that are processors only, processors that are also importers and other mixed processors not elsewhere classified.
+«Other operators» include traders (wholesalers, retailers) and other operators not elsewhere classified.
