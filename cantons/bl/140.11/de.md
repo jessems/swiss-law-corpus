@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.11"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/15874/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/183085/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3700"
 format: "pdf"
 ---
@@ -18,12 +18,10 @@ zum Regierungs- und Verwaltungsorganisationsgesetz
 Basel-Landschaft (Regierungs- und
 Verwaltungsorganisationsverordnung Basel-Landschaft,
 RVOV BL)
-Vom 19. Dezember 2017 (Stand 1. Juli 2018)
+Vom 19. Dezember 2017 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 24 des Gesetzes vom 28. September 20171) über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft
-(Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG
-BL),
+gestützt auf § 24 des Gesetzes vom 28. September 20171) über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL),
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -51,22 +49,19 @@ Behindertenangebote.
 c.
 Finanz- und Kirchendirektion: Finanzen, Personal, Soziales, Gemeinden,
 Kirchen, Informatik.
-d.
-Sicherheitsdirektion: Polizei, Bevölkerungsschutz, Motorfahrzeuge, Strafverfolgung und -vollzug, Migration, Zivilrecht.
-1) GS 2017.083, SGS 140
+d. * Sicherheitsdirektion: Polizei, Bevölkerungsschutz, Motorfahrzeuge, Strafverfolgung und -vollzug, Migration, Einbürgerungen, Zivilrecht.
+e.
+Volkswirtschafts- und Gesundheitsdirektion: Wirtschaftliche Entwicklung,
+Arbeit, Landwirtschaft, Wald und Wild, Gesundheit, Geoinformation.
+1) SGS 140
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.086
 
-2
-
 140.11
 
-e.
-
-Volkswirtschafts- und Gesundheitsdirektion: Wirtschaftliche Entwicklung,
-Arbeit, Landwirtschaft, Wald und Wild, Gesundheit, Geoinformation.
+2
 
 § 2
 Organisation der Direktionen
@@ -83,11 +78,11 @@ die Bereiche;
 b.
 die Dienststellen, die keinem Bereich zugeordnet sind.
 2
-Die Dienststellen, die einem Bereich zugeordnet sind, sind der Bereichsleite rin oder dem Bereichsleiter unmittelbar unterstellt.
+Die Dienststellen, die einem Bereich zugeordnet sind, sind der Bereichsleiterin oder dem Bereichsleiter unmittelbar unterstellt.
 § 4
 Organisation und Zuständigkeiten der Dienststellen
 1
-Der Regierungsrat regelt in Dienstordnungen für jede Direktion die Organisa tion und die Aufgaben der Dienststellen.
+Der Regierungsrat regelt in Dienstordnungen für jede Direktion die Organisation und die Aufgaben der Dienststellen.
 2
 Die Direktionen können die Zuständigkeiten der Dienststellen und ihrer Abteilungen zusätzlich in Reglementen regeln.
 § 5
@@ -103,16 +98,6 @@ engsten sachlichen Zusammenhang aufweisen.
 2
 In Zweifelsfällen entscheidet der Regierungsrat über die Zuordnung.
 
-1) GS 29.276, SGS 100
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.086
-
-3
-
-140.11
-
 2 Gliederung der Direktionen
 § 7
 Bau- und Umweltschutzdirektion (BUD)
@@ -124,6 +109,16 @@ b.
 Amt für Industrielle Betriebe;
 c.
 Amt für Raumplanung;
+1) SGS 100
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.086
+
+140.11
+
+3
+
 d.
 Amt für Umweltschutz und Energie;
 e.
@@ -132,17 +127,15 @@ f.
 Hochbauamt;
 g.
 Lufthygieneamt beider Basel;
-h.
-Sicherheitsinspektorat;
+h. * …
 i.
 Tiefbauamt.
 2
 Die Dienststellen sind folgenden Bereichen zugeordnet:
 a.
 Bereich Generalsekretariat;
-b.
-Bereich Umwelt und Energie: umfassend das Amt für Umweltschutz und
-Energie, das Lufthygieneamt beider Basel und das Sicherheitsinspektorat;
+b. * Bereich Umwelt und Energie: umfassend das Amt für Umweltschutz und
+Energie sowie das Lufthygieneamt beider Basel;
 c.
 Bereich Infrastruktur und Mobilität: umfassend das Tiefbauamt und das
 Amt für Industrielle Betriebe;
@@ -173,14 +166,6 @@ i.
 Schul- und Büromaterialverwaltung und Verlag des Kantons Basel-Landschaft;
 j.
 Sportamt.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.086
-
-140.11
-
-4
 § 9
 Finanz- und Kirchendirektion (FKD)
 1
@@ -197,7 +182,15 @@ e.
 Statistisches Amt;
 f.
 Steuerverwaltung;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.086
+
+140.11
+
+4
 g.
+
 Zentrale Informatik.
 
 § 10
@@ -206,8 +199,8 @@ Sicherheitsdirektion (SID)
 Die Sicherheitsdirektion umfasst folgende Dienststellen:
 a.
 Generalsekretariat;
-b.
-Amt für Migration;
+abis. * Amt für Justizvollzug;
+b. * Amt für Migration und Bürgerrecht;
 c.
 Amt für Militär und Bevölkerungsschutz;
 d.
@@ -225,26 +218,20 @@ Staatsanwaltschaft;
 j.
 Zivilrechtsverwaltung.
 2
-Die Dienststellen, ausgenommen der Rechtsdienst von Regierungsrat und
-Landrat, sind folgenden Bereichen zugeordnet:
-a.
-Bereich Generalsekretariat;
-b.
-Bereich Polizei: umfassend die Polizei Basel-Landschaft;
-c.
-Bereich Sicherheit 1: umfassend das Amt für Migration, das Amt für Militär und Bevölkerungsschutz und die Motorfahrzeugkontrolle;
-d.
-Bereich Sicherheit 2: umfassend die Jugendanwaltschaft und das Massnahmenzentrum für junge Erwachsene Arxhof;
-e.
-Bereich Zivilrecht: umfassend die Zivilrechtsverwaltung;
-f.
-Bereich Staatsanwaltschaft.
+…*
 § 11
 Volkswirtschafts- und Gesundheitsdirektion (VGD)
 1
 Die Volkswirtschafts- und Gesundheitsdirektion umfasst folgende Dienststellen:
 a. * Generalsekretariat (GS);
 b. * Standortförderung Baselland (StaFö Baselland);
+c. * Amt für Industrie, Gewerbe und Arbeit (KIGA Baselland);
+d. * Amt für Geoinformation (AGI);
+e. * Amt für Wald beider Basel (AfW beider Basel);
+f. * Ebenrain-Zentrum für Landwirtschaft, Natur und Ernährung (Ebenrain);
+g. * Amt für Lebensmittelsicherheit und Veterinärwesen (ALV);
+h. * Amt für Gesundheit (AfG).
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.086
@@ -252,27 +239,6 @@ GS 2017.086
 140.11
 
 5
-c. *
-d. *
-e. *
-f. *
-g. *
-h. *
-
-Amt für Industrie, Gewerbe und Arbeit (KIGA Baselland);
-Amt für Geoinformation (AGI);
-Amt für Wald beider Basel (AfW beider Basel);
-Ebenrain-Zentrum für Landwirtschaft, Natur und Ernährung (Ebenrain);
-Amt für Lebensmittelsicherheit und Veterinärwesen (ALV);
-Amt für Gesundheit (AfG).
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.086
-
-140.11
-
-6
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -295,6 +261,26 @@ Erstfassung
 
 GS 2017.086
 
+20.03.2018
+
+01.01.2019
+
+§ 10 Abs. 1, lit. abis.
+
+eingefügt
+
+GS 2018.024
+
+20.03.2018
+
+01.01.2019
+
+§ 10 Abs. 2, lit. d.
+
+geändert
+
+GS 2018.024
+
 10.04.2018
 
 01.07.2018
@@ -314,6 +300,56 @@ GS 2018.026
 geändert
 
 GS 2018.026
+
+10.04.2018
+
+01.01.2019
+
+§ 7 Abs. 1, lit. h.
+
+aufgehoben
+
+GS 2018.027
+
+10.04.2018
+
+01.01.2019
+
+§ 7 Abs. 2, lit. b.
+
+geändert
+
+GS 2018.027
+
+05.06.2018
+
+01.01.2019
+
+§ 1 Abs. 2, lit. d.
+
+geändert
+
+GS 2018.040
+
+05.06.2018
+
+01.01.2019
+
+§ 10 Abs. 1, lit. b.
+
+geändert
+
+GS 2018.040
+
+05.06.2018
+
+01.01.2019
+
+§ 10 Abs. 2, lit. c.
+
+geändert
+
+GS 2018.040
 
 26.06.2018
 
@@ -395,13 +431,23 @@ geändert
 
 GS 2018.048
 
+27.11.2018
+
+01.01.2019
+
+§ 10 Abs. 2
+
+aufgehoben
+
+GS 2018.075
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.086
 
 140.11
 
-7
+6
 
 Änderungstabelle - Nach Artikel
 Element
@@ -424,6 +470,36 @@ Erstfassung
 
 GS 2017.086
 
+§ 1 Abs. 2, lit. d.
+
+05.06.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.040
+
+§ 7 Abs. 1, lit. h.
+
+10.04.2018
+
+01.01.2019
+
+aufgehoben
+
+GS 2018.027
+
+§ 7 Abs. 2, lit. b.
+
+10.04.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.027
+
 § 8 Abs. 1, lit. b.
 
 10.04.2018
@@ -443,6 +519,56 @@ GS 2018.026
 geändert
 
 GS 2018.026
+
+§ 10 Abs. 1, lit. abis.
+
+20.03.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.024
+
+§ 10 Abs. 1, lit. b.
+
+05.06.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.040
+
+§ 10 Abs. 2
+
+27.11.2018
+
+01.01.2019
+
+aufgehoben
+
+GS 2018.075
+
+§ 10 Abs. 2, lit. c.
+
+05.06.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.040
+
+§ 10 Abs. 2, lit. d.
+
+20.03.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.024
 
 § 11 Abs. 1, lit. a.
 
