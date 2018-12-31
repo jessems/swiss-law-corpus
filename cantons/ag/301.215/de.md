@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.215"
 title: "Pflegeverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/6075/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/6077/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1596"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 301.215
 
 Pflegeverordnung (PflV)
-Vom 21. November 2012 (Stand 1. Januar 2018)
+Vom 21. November 2012 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 4, 6 Abs. 8, 12 Abs. 3, 12c Abs. 3, 13 Abs. 4, 14a Abs. 5,
@@ -188,8 +188,8 @@ Es muss ein Vertrag zur pharmazeutischen Betreuung inklusive Notfallkonzept und
 Pensenplan vorliegen.
 7
 Baute, Anlage und Ausstattung müssen derart sein, dass eine einwandfreie Pflege
-und Betreuung jederzeit gewährleistet ist. Sie sind nach Massgabe der Norm SIA 500 «Hindernisfreie Bauten», Ausgabe 2009, des Schweizerischen Ingenieur- und
-Architektenvereins (SIA) 1) hindernisfrei zu erstellen und haben zudem die
+und Betreuung jederzeit gewährleistet ist. Sie sind nach Massgabe der Norm
+SIA 500 «Hindernisfreie Bauten», Ausgabe 2009, des Schweizerischen Ingenieurund Architektenvereins (SIA) 1) hindernisfrei zu erstellen und haben zudem die
 baulichen und betrieblichen Vorgaben für stationäre Pflegeeinrichtungen sowie Tages- oder Nachtstrukturen mit Pflegeangebot (Anhang 1) zu erfüllen. Enthalten sowohl die Norm SIA 500 als auch der Anhang 1 Bestimmungen über einen Regelungsgegenstand, gehen die Bestimmungen des Anhangs 1 der Norm SIA 500 vor. *
 § 9
 Gesuch
@@ -209,10 +209,7 @@ Stellenplan inklusive Angaben zu Stellenprozenten und Qualifikation des
 Personals,
 e)
 Anzahl Plätze,
-f)
-Bestätigungen über die Erfüllung der bau-, feuer- und lebensmittelpolizeilichen Anforderungen,
-g)
-Angaben zur ärztlichen, pharmazeutischen und pflegerischen Betreuung inklusive Notfallkonzept,
+
 1)
 
 4
@@ -220,6 +217,11 @@ Angaben zur ärztlichen, pharmazeutischen und pflegerischen Betreuung inklusive 
 Die SIA-Normen können bezogen werden bei www.webnorm.ch
 
 301.215
+f)
+
+Bestätigungen über die Erfüllung der bau-, feuer- und lebensmittelpolizeilichen Anforderungen,
+g)
+Angaben zur ärztlichen, pharmazeutischen und pflegerischen Betreuung inklusive Notfallkonzept,
 h)
 Angaben zu weiteren Dienstleistungen der stationären Pflegeeinrichtung,
 i)
@@ -285,7 +287,6 @@ Restkostenanspruch generieren.
 Für die Bedarfsberechnung und die Angebotsplanung können sich Regionalplanungsgruppen gemäss § 16 zu einer Versorgungsregion zusammenschliessen.
 § 14
 Gesuch
-1
 Das Gesuch um Aufnahme auf die Pflegeheimliste ist dem Departement schriftlich
 einzureichen und muss folgende Angaben und Unterlagen enthalten:
 a)
@@ -308,14 +309,17 @@ schriftlich zu informieren.
 Bestehen Anzeichen, dass das Projekt nicht oder nur mit erheblicher Verzögerung
 realisiert wird oder unterbleibt die Information gemäss Absatz 3, trifft das Departement geeignete Massnahmen. Insbesondere kann es die provisorische Zusicherung
 widerrufen.
+1
+
 § 15
 Zuständigkeit
-1
 Das Departement erlässt die Pflegeheimliste im Rahmen der vom Regierungsrat
 erstellten Pflegeheimkonzeption.
 2
 Das Departement wird damit beauftragt, dem Regierungsrat ein Mal im Jahr über
 Änderungen der Pflegeheimliste Bericht zu erstatten.
+1
+
 6
 
 301.215
@@ -338,8 +342,8 @@ Ferienbetten eingehalten werden.
 § 18
 Bedarfserfassungssystem
 1
-Für die Bedarfserfassung sind die Bedarfsabklärungssysteme BESA LK 2005 oder
-2010 oder RAI/RUG CH-Index massgebend.
+Für die Bedarfserfassung sind die Bedarfsabklärungssysteme BESA LK 2010 oder
+RAI/RUG CH-Index 2016 massgebend. *
 2
 Ohne zugelassenes Bedarfseinstufungssystem besteht grundsätzlich kein Anrecht
 zur Geltendmachung der Restkostenfinanzierung. Die ungedeckten Kosten dürfen
@@ -352,9 +356,9 @@ und Positionen (Pflegetarif, Pensionstaxe, Betreuungstaxe, weitere Leistungen) g
 2
 Der Pflegetarif deckt die Pflegeleistungen gemäss Art. 7 der Verordnung des EDI
 über Leistungen in der obligatorischen Krankenpflegeversicherung (KrankenpflegeLeistungsverordnung, KLV) vom 29. September 1995 1) ab. An den Pflegekosten
-beteiligten sich gemäss Art. 25a Abs. 5 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 2) die Krankenversicherer im Rahmen von Art.
-7a KLV, die anspruchsberechtigte Person mit der Patientenbeteiligung (§ 14a Abs. 1
-PflG) und die zuständige Gemeinde im Rahmen der Restkosten.
+beteiligten sich gemäss Art. 25a Abs. 5 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 2) die Krankenversicherer im Rahmen von
+Art. 7a KLV, die anspruchsberechtigte Person mit der Patientenbeteiligung (§ 14a
+Abs. 1 PflG) und die zuständige Gemeinde im Rahmen der Restkosten.
 3
 Die Pensionstaxe beinhaltet Hotellerieleistungen mit Vollpension.
 4
@@ -390,9 +394,8 @@ dazu erlassen.
 
 § 21
 Revision
-Die Leistungserbringer können vom Departement verpflichtet werden, die Revision auf die Kostenrechnung und die Frage nach der Kostenbasierung der Taxen auszuweiten.
-
 1
+Die Leistungserbringer können vom Departement verpflichtet werden, die Revision auf die Kostenrechnung und die Frage nach der Kostenbasierung der Taxen auszuweiten.
 
 3.6. Ausrichtung Restkosten; zuständige Gemeinde
 § 22
@@ -493,13 +496,12 @@ Rechnungslegung und -stellung, Revision
 Es gelten die Regelungen für stationäre Pflegeeinrichtungen gemäss den §§ 19 ff.
 § 27
 Zahlungsverkehr
+1
 Die Restkosten gemäss der kantonalen Tarifordnung in Anhang 2 werden den Leistungserbringern auf Rechnung hin direkt von der kantonalen Clearingstelle vergütet,
 die diese ihrerseits der zuständigen Gemeinde weiterverrechnet (Forderungsabtretung).
 2
 Die Leistungserbringer sind verpflichtet, der Clearingstelle die monatliche Abrechnung der Restkosten bis zum Ende des jeweils folgenden Monats gemäss den
 Vorgaben des Departements einzureichen. Verspätete Abrechnungen sind zu begründen. *
-1
-
 10
 
 301.215
@@ -603,6 +605,7 @@ a) * dezentraler Leistungserbringung durch Organisationen der Krankenpflege und
 Hilfe zu Hause,
 b) * räumlich begrenzter Leistungserbringung durch Organisationen der Krankenpflege und Hilfe zu Hause,
 c) * Leistungserbringung durch selbständig tätige Pflegefachpersonen.
+
 12
 
 301.215
@@ -755,6 +758,7 @@ Es sorgt für die Veröffentlichung von Tarifen und Taxen und stellt diese so da
 dass ein Vergleich zwischen den Leistungserbringern möglich ist. Es kann gegenüber den Leistungserbringern Standards, Indikatoren und Kriterien für die Benchmark-Vergleiche vorgeben.
 3
 Das Departement teilt den betroffenen Leistungserbringern Vorgaben und Richtlinien sowie allfällige Änderungen rechtzeitig in geeigneter Form mit. *
+
 15
 
 301.215
@@ -1044,11 +1048,20 @@ Anhang 1
 
 08.11.2017
 08.11.2017
+04.07.2018
+04.07.2018
+04.07.2018
 
 01.01.2018
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
 
 Anhang 3
+Anhang 3
+§ 18 Abs. 1
+Anhang 2
 Anhang 3
 
 Änderung
@@ -1109,6 +1122,9 @@ Name und Inhalt
 geändert
 Inhalt geändert
 Inhalt geändert
+geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2013/7-24
@@ -1165,8 +1181,11 @@ AGS 2017/9-24
 AGS 2017/9-24
 AGS 2017/9-24
 AGS 2018/1-8
-AGS 2017/9-24
 AGS 2018/1-8
+AGS 2017/9-24
+AGS 2018/6-2
+AGS 2018/6-2
+AGS 2018/6-2
 
 19
 
@@ -1181,6 +1200,7 @@ Ingress
 § 8 Abs. 7
 § 8 Abs. 7
 § 9 Abs. 2
+§ 18 Abs. 1
 § 19 Abs. 6
 § 24 Abs. 1, lit. b)
 § 24 Abs. 2, lit. a)
@@ -1230,6 +1250,7 @@ Beschluss
 04.11.2015
 08.11.2017
 08.11.2017
+04.07.2018
 04.11.2015
 06.11.2013
 06.11.2013
@@ -1279,6 +1300,7 @@ Inkrafttreten
 01.01.2016
 01.01.2018
 01.01.2018
+01.01.2019
 01.01.2016
 01.01.2014
 01.01.2014
@@ -1324,6 +1346,8 @@ Anhang 2
 Anhang 2
 Anhang 2
 Anhang 2
+Anhang 2
+Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
@@ -1334,27 +1358,32 @@ Anhang 3
 10.09.2014
 12.08.2015
 10.08.2016
+04.07.2018
 06.11.2013
 12.08.2015
 10.08.2016
 08.11.2017
 08.11.2017
+04.07.2018
 
 01.01.2014
 01.01.2015
 01.01.2016
 01.01.2017
+01.01.2019
 01.01.2014
 01.01.2016
 01.01.2017
 01.01.2018
 01.01.2018
+01.01.2019
 
 20
 
 Änderung
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1410,6 +1439,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2015/6-19
@@ -1419,6 +1450,7 @@ AGS 2013/7-24
 AGS 2015/6-21
 AGS 2017/9-24
 AGS 2017/9-24
+AGS 2018/6-2
 AGS 2015/6-21
 AGS 2013/7-24
 AGS 2013/7-24
@@ -1463,11 +1495,13 @@ AGS 2013/7-24
 AGS 2014/5-7
 AGS 2015/5-3
 AGS 2016/6-6
+AGS 2018/6-2
 AGS 2013/7-24
 AGS 2015/5-3
 AGS 2016/6-6
-AGS 2017/9-24
 AGS 2018/1-8
+AGS 2017/9-24
+AGS 2018/6-2
 
 301.215
 
@@ -1719,22 +1753,26 @@ abgeschlossenen Leistungsvertrags festgelegt (§ 4 Abs. 4 PflG in Verbindung mit
 
 301.215
 
-ANHANG 2 1 (Stand 1. Januar 2017)
+ANHANG 2 1 (Stand 1. Januar 2019)
 Kantonale Tarifordnung für stationäre Pflegeeinrichtungen und Einrichtungen mit dem Angebot Tages- oder Nachtstrukturen
-Gültig ab 1. Januar 2017 bis 31. Dezember 2018
+Gültig ab 1. Januar 2019
 Pflegebedarfsstufe
 
 Zeitwert
 (Minuten)
 
-Bewohner
-(in Franken)
-
-Restkosten Gemeinde
-(in Franken)
-
-Preis pro Stufe*
-(in Franken)
+1-a
+2-b
+3-c
+4-d
+5-e
+6-f
+7-g
+8-h
+9-i
+10-j
+11-k
+12-l-a
 
 bis 20
 21-40
@@ -1765,21 +1803,21 @@ gem. Art. 7a Abs. 3 KLV
 99.00
 108.00
 
-1-a
-2-b
-3-c
-4-d
-5-e
-6-f
-7-g
-8-h
-9-i
-10-j
-11-k
-12-l-a
+Bewohner
+(in Franken)
 
-1.60
-13.70
+Restkosten Gemeinde
+(in Franken)
+
+Preis pro Stufe*
+(in Franken)
+
+davon MiGeL***
+(von Preis pro Stufe)
+(in Franken)
+
+1.80
+14.30
 21.60
 21.60
 21.60
@@ -1793,29 +1831,42 @@ gem. Art. 7a Abs. 3 KLV
 
 0.00
 0.00
+5.20
+17.70
+30.20
+42.70
+55.20
+67.70
+80.20
+92.70
+105.20
+117.70
+
+10.80
+32.30
+53.80
+75.30
+96.80
+118.30
+139.80
+161.30
+182.80
+204.30
+225.80
+247.30
+
+0.20
+0.60
+1.00
+1.40
+1.80
+2.20
+2.60
+3.00
+3.40
+3.80
 4.20
-16.30
-28.40
-40.50
-52.60
-64.70
-76.80
-88.90
-101.00
-113.10
-
-10.60
-31.70
-52.80
-73.90
-95.00
-116.10
-137.20
-158.30
-179.40
-200.50
-221.60
-242.70
+4.60
 
 12-l-b (121) BESA
 12-l-b (122) BESA
@@ -1841,55 +1892,53 @@ ab 321
 21.60
 21.60
 
-134.20
-155.30
-176.40
-197.50
+139.20
+160.70
+182.20
+203.70
 nach Aufwand
 
-263.80
-284.90
-306.00
-327.10
+268.80
+290.30
+311.80
+333.30
 **
 
+5.00
+5.40
+5.80
+6.20
+***
+
 12-l-b (126) RAI / RMC
-12-l-b (127) RAI / SE2
 12-l-b (128) RAI / SE3
 
-246
-282
-422
+251
+301
 
-108.00
 108.00
 108.00
 
 21.60
 21.60
-21.60
 
-129.90
-167.90
-315.60
+140.20
+194.00
 
-259.50
-297.50
-445.20
+269.80
+323.60
 
-* Stundensatz von Fr. 63.30
-** Der Preis pro Stufe ergibt sich aus dem ermittelten Pflegebedarf und dem Stundensatz von Fr. 63.30
+5.02
+6.02
+
+* Stundensatz von Fr. 64.50
+** Der Preis pro Stufe ergibt sich aus dem ermittelten Pflegebedarf und dem Stundensatz von Fr. 64.50
+*** Der Anteil MiGeL ergibt sich aus dem ermittelten Pflegebedarf und dem Stundensatz von Fr. 1.20
 1
 
 Anhang 2 zur Pflegeverordnung (PflV) vom 21. November 2012 (SAR 301.215)
 Seite 1 von 2
 
-Zuschlag für die spezialisierte Leistung Demenz
-Stationäre Pflegeeinrichtungen mit einem entsprechenden spezialisierten Angebot erhalten pro an Demenz erkrankter Person und pro Tag als
-Restkosten einen zusätzlichen Betrag von Fr. 20.–, wenn folgende Voraussetzungen erfüllt sind:
-a) Vorliegen eines Fachkonzepts für die spezialisierte Pflege von an Demenz erkrankten Personen (separativ oder integrativ),
-b) Nachweis der Personalressourcen im Stellenplan im Umfang von 0,2 Stellen pro an Demenz erkrankter Person,
-c) angepasste Infrastruktur für die spezialisierte Pflege von an Demenz erkrankten Personen (separativ oder integrativ).
 Zuschlag für die spezialisierte Leistung Gerontopsychiatrie
 Stationäre Pflegeeinrichtungen mit einem Leistungsauftrag des Kantons für spezialisierte Leistungen der Gerontopsychiatrie erhalten pro
 Person und pro Tag als Restkosten einen zusätzlichen Betrag von Fr. 50.–.
@@ -1900,100 +1949,101 @@ Seite 2 von 2
 
 1
 
-ANHANG 3 (Stand 1. Januar 2017)
-Kantonale Tarifordnung für Leistungserbringer der Pflege zu Hause ohne Leistungsvereinbarung mit Gemeinde (gültig ab 1. Januar 2017)
+ANHANG 3 (Stand 1. Januar 2019)
+Kantonale Tarifordnung für Leistungserbringer der Pflege zu Hause ohne Leistungsvereinbarung mit Gemeinde (gültig ab 1. Januar 2019)
 
 Dezentrale Leistungserbringung durch Organisationen der Krankenpflege und Hilfe zu Hause
 Leistungsart gemäss
+KLV
 
 Normkosten /
+Stunden in Franken
 
 Versichererbeitrag /
+1
 
-Stunden in Franken
+Differenz
+
+2, 3
 
 Stunden in Franken
 
 Art. 7 Abs. 2 lit. a
 
-100.80
+105.10
 
 79.80
 
-21.00
+25.30
 
 Art. 7 Abs. 2 lit. b
 
-91.50
+96.70
 
 65.40
 
-26.10
+31.30
 
 Art. 7 Abs. 2 lit. c
 
-81.00
+84.60
 
 54.60
 
-26.40
-
-KLV
-
-Differenz
-
-1
+30.00
 
 Räumlich begrenzte Leistungserbringung durch Organisationen der Krankenpflege und Hilfe zu
 Hause
 Leistungsart gemäss
+KLV
 
 Normkosten /
+Stunden in Franken
 
 Versichererbeitrag /
+1
 
-Stunden in Franken
+Differenz
+
+2, 3
 
 Stunden in Franken
 
 Art. 7 Abs. 2 lit. a
 
-90.30
+95.00
 
 79.80
 
-10.50
+15.20
 
 Art. 7 Abs. 2 lit. b
 
-78.50
+81.80
 
 65.40
 
-13.10
+16.40
 
 Art. 7 Abs. 2 lit. c
 
-67.80
+80.20
 
 54.60
 
-13.20
-
-KLV
-
-Differenz
-
-1
+25.60
 
 Leistungserbringung durch selbständig tätige Pflegefachpersonen
 Leistungsart gemäss
+KLV
 
 Normkosten /
+Stunden in Franken
 
 Versichererbeitrag /
+1
 
-Stunden in Franken
+Differenz
 
 Stunden in Franken
 
@@ -2021,13 +2071,17 @@ Art. 7 Abs. 2 lit. c
 
 21.40
 
-KLV
-
-Differenz
-
 1
 
-1
+2, 3
+
+Ohne Kosten für Mittel und Gegenstände.
+
+2
+
+Ohne Kosten für Mittel und Gegenstände. Mittel und Gegenstände zur Applikation durch Pflegefachpersonen sind von den
+Gemeinden anhand von Einzelleistungsverrechnungen zusätzlich zu den Restkosten zu übernehmen.
+3
 
 Die Differenz zwischen den Normkosten und dem Beitrag der Versicherer wird durch die anspruchsberechtigte Person und
 die Wohnsitzgemeinde getragen. Die Patientenbeteiligung beträgt 20 % des Beitrags des Versicherers, jedoch höchstens den
