@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "451.11"
 title: "Polizeiverordnung"
 lang: "de"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/72475/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/72478/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14336"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 451.11
 
 Polizeiverordnung
-vom 2. Dezember 1980 (Stand 1. Oktober 2014)
+vom 2. Dezember 1980 (Stand 1. Januar 2019)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 erlassen
@@ -33,7 +33,8 @@ a) im Allgemeinen
 
 Die Kantonspolizei gliedert sich in folgende Hauptabteilungen:*
 a)* …
-b)* Support;
+a)bis* Kommandobereich;
+b)* Technik und Logistik;
 c) Kriminalpolizei;
 d) Verkehrspolizei;
 e) Sicherheitspolizei;
@@ -67,39 +68,40 @@ nGS 15-70
 Es nimmt auf die Interessen der Gemeinden angemessen Rücksicht.
 
 Art. 3*
-
-Führung
-a) Kommandant
-
-Der Kommandant erlässt Stellenbeschreibungen für die Funktionen der Hauptabteilungs- und Abteilungsleiter. Er regelt die Einzelheiten des Dienstbetriebes in
-Dienstvorschriften.*
 1
 
-2
+Führung*
 
-Er kann Verfügungsbefugnisse einem Offizier übertragen.*
+…*
+
+Die Kommandantin oder der Kommandant kann Verfügungsbefugnisse einer
+Offizierin oder einem Offizier übertragen.*
+2
 
 3
 
-Er steht im Rang eines Obersts.
+…*
 
-Die Regierung bezeichnet einen ersten und einen zweiten Stellvertreter des Kommandanten.
+Das Sicherheits- und Justizdepartement bezeichnet zwei Stellvertreterinnen oder
+Stellvertreter der Kommandantin oder des Kommandanten. Die Kommandantin
+oder der Kommandant bezeichnet für jede Leiterin oder jeden Leiter einer Hauptabteilung eine Stellvertreterin oder einen Stellvertreter.*
 4
 
 Art. 4*
+
+…
+
+Art. 4a*
+
+Organisation
+
+Die Kantonspolizei organisiert sich im Rahmen ihrer gesetzlichen Aufgaben und
+vorbehältlich der Bestimmungen dieses Erlasses selbst. Die Kommandantin oder
+der Kommandant erlässt nähere Vorschriften:
+a) im Dienstreglement, das vom Sicherheits- und Justizdepartement zu genehmigen ist, insbesondere über die Organisation der Hauptabteilungen und
+über die Dienstgrade;
+b) in Dienstvorschriften und Ausführungsbestimmungen.
 1
-
-b) Offiziere
-
-Die Hauptabteilungen werden von Offizieren geführt.*
-
-Die Offiziere stehen im Rang von Leutnants, Oberleutnants und Hauptleuten.
-Der erste Stellvertreter des Kommandanten kann zum Oberstleutnant, der zweite
-zum Major ernannt werden.
-2
-
-Der Kommandant bezeichnet für jeden Leiter einer Hauptabteilung einen Stellvertreter.*
-3
 
 Art. 5
 1
@@ -109,34 +111,36 @@ a) im allgemeinen
 
 Das Polizeikommando sorgt für einen durchgehend ausreichenden Polizeidienst.
 
-Polizeibeamte können in besonderen Fällen auch in der dienstfreien Zeit aufgeboten werden.
+Mitarbeiterinnen und Mitarbeiter der Kantonspolizei können in besonderen Fällen auch in der dienstfreien Zeit aufgeboten werden.*
 2
 
 Art. 6*
 
-b) Bereitschaf
+b) Bereitschaft
 
 Das Polizeikommando kann in ausserordentlichen Fällen das ganze Polizeikorps
 oder Teile davon in Bereitschaft stellen.
 1
 
 Die angeordnete Erreichbarkeit über ein mobiles Alarmierungsgerät gilt nicht als
-Bereitschaft. Sie dient der Entgegennahme von Informationen bei besonderen Vorkommnissen.*
+Bereitschaft. Sie dient der Entgegennahme von Informationen bei besonderen
+Vorkommnissen.*
 2
-
-Art. 7
-
-Dienstweg
-
-Die Polizeibeamten haben in dienstlichen Angelegenheiten den Dienstweg einzuhalten.
-1
 
 2
 
 451.11
+Art. 7
+
+Dienstweg
+
+Mitarbeiterinnen und Mitarbeiter der Kantonspolizei haben in dienstlichen
+Angelegenheiten den Dienstweg einzuhalten.*
+1
+
 Art. 8*
 
-Aufräge von Verwaltungsorganen und Gerichten
+Aufträge von Verwaltungsorganen und Gerichten
 
 Bei Anständen entscheidet das Sicherheits- und Juistzdepartement, ob Aufträge
 von Verwaltungsorganen und Gerichten mit dem Polizeidienst vereinbar sind.
@@ -157,23 +161,23 @@ diese Verordnung nichts anderes bestimmt.*
 
 Art. 10*
 
-Polizeischule
-a) Aufnahme
+Polizeiliche Ausbildung
+a) Aufnahme*
 
-In die Polizeischule kann aufgenommen werden, wer:
+Zur polizeilichen Ausbildung kann zugelassen werden, wer:*
 a) das Schweizer Bürgerrecht und einen guten Leumund besitzt;
 b) eine Berufsausbildung mit eidgenössisch anerkanntem Fähigkeitsausweis oder
 eine Mittelschule abgeschlossen hat oder sich über eine andere gleichwertige
 Vorbildung ausweist.
 1
 
-Vor der Aufnahme durchläuft der Bewerber ein Auswahlverfahren. Dabei wird
-auch die psychologische Eignung überprüft. Im Einzelfall kann eine medizinische
-Eignungsprüfung bei einem Vertrauensarzt angeordnet werden.
+Vor der Zulassung durchläuft die Bewerberin oder der Bewerber ein Auswahlverfahren. Dabei wird auch die psychologische Eignung überprüft. Im Einzelfall kann
+eine medizinische Eignungsprüfung bei einem Vertrauensarzt angeordnet werden.*
 2
 
-Das Sicherheits- und Justizdepartement beschliesst auf Antrag des Polizeikommandos über die Aufnahme.
 3
+
+…*
 
 Art. 11*
 1
@@ -182,14 +186,21 @@ b) Dauer und Ausbildungsprogramm
 
 Die Polizeischule dauert ein Jahr.
 
-Im Anschluss an die Polizeischule ist die eidgenössische Berufsprüfung
-Polizist/Polizistin zu absolvieren.
+Im Anschluss an die Polizeischule ist die eidgenössische Berufsprüfung Polizist/
+Polizistin zu absolvieren.
 2
 
 Das Ausbildungsprogramm berücksichtigt die Vorgaben der eidgenössischen
 Berufsprüfung.
 3
 
+4
+
+PersG, sGS 143.1; PersV, sGS 143.11.
+
+3
+
+451.11
 Art. 12
 
 c) Auflösung des Dienstverhältnisses
@@ -198,13 +209,6 @@ Das Dienstverhältnis kann gegenseitig unter Einhaltung einer einmonatigen Frist
 auf Ende eines Monats gekündigt werden.
 1
 
-4
-
-StVG, sGS 140.1; PersG, sGS 143.1; PersV, sGS 143.11; BesV, sGS 143.2.
-
-3
-
-451.11
 Die sofortige Auflösung des Dienstverhältnisses aus wichtigen Gründen und abweichende Vereinbarungen über die Kündigungsfrist bleiben vorbehalten.
 2
 
@@ -212,8 +216,8 @@ Art. 13*
 
 d) Eintritt in das Polizeikorps
 
-Das Sicherheits- und Justizdepartement beschliesst auf Antrag des Polizeikommandos über den Eintritt des Aspiranten in das Polizeikorps. Voraussetzung ist das
-Bestehen der eidgenössischen Berufsprüfung sowie die charakterliche und die
+Das Sicherheits- und Justizdepartement beschliesst auf Antrag des Polizeikommandos über den Eintritt des Aspiranten in das Polizeikorps. Voraussetzung ist
+das Bestehen der eidgenössischen Berufsprüfung sowie die charakterliche und die
 praktische Eignung für den Polizeiberuf. Diese wird durch die Ausbildungsverantwortlichen der Kantonspolizei in Zusammenarbeit mit der Polizeischule beurteilt.
 1
 
@@ -227,15 +231,7 @@ mehreren Jahren bei der Regionalpolizei eingesetzt.
 
 Art. 14*
 
-Offene Stellen
-
-Die im Polizeikorps offenen Stellen werden in der Regel korpsintern zur freien
-Bewerbung ausgeschrieben.
-1
-
-2
-
-Das Polizeikommando weist die Stellen zu.*
+…
 
 Art. 15*
 
@@ -247,7 +243,7 @@ Wohnsitz
 
 1
 
-Die Polizeibeamten können ihren Wohnsitz innerhalb der Schweiz frei wählen.
+Polizistinnen und Polizisten wählen ihren Wohnsitz innerhalb der Schweiz frei.*
 
 Das Polizeikommando kann ausnahmsweise einen Wohnsitz im Fürstentum
 Liechtenstein bewilligen, wenn es der Dienstbetrieb zulässt. Die Wohnsitznahme
@@ -255,8 +251,8 @@ im Fürstentum Liechtenstein begründet keine finanziellen Entschädigungsanspr�
 2
 
 Für die Dauer eines Piketts ist eine Höchstzeit für den Arbeitsweg im Sinn einer
-geforderten Reaktionszeit festzulegen. Das Polizeikommando legt die Höchstzeit in
-einer Dienstvorschrift fest.
+geforderten Reaktionszeit festzulegen. Das Polizeikommando legt die Höchstzeit
+in einer Dienstvorschrift fest.
 3
 
 Art. 17*
@@ -274,13 +270,12 @@ Art. 19
 
 Versetzung
 
-Das Polizeikommando kann einen Polizeibeamten versetzen, wenn wichtige
-dienstliche Interessen es erfordern.
+Das Polizeikommando kann eine Polizistin oder einen Polizisten versetzen, wenn
+wichtige dienstliche Interessen es erfordern.*
 1
 
+Auf die persönlichen Verhältnisse der oder des Betroffenen ist Rücksicht zu nehmen.*
 2
-
-Auf die persönlichen Verhältnisse des Betroffenen ist Rücksicht zu nehmen.
 
 3
 
@@ -311,10 +306,7 @@ Art. 22*
 
 Art. 23*
 
-Tätigkeit des Ehegatten oder Lebenspartners
-
-Das Dienstverhältnis kann aufgelöst werden, wenn die haupt- oder nebenberufliche Tätigkeit des Ehegatten oder des Lebenspartners eines Polizeibeamten mit dessen dienstlichen Pflichten nicht vereinbar ist.
-1
+…
 
 Art. 24*
 
@@ -332,9 +324,6 @@ Bei Nichtbestehen der eidgenössischen Berufsprüfung werden die Ausbildungskost
 Als Ausbildungskosten gelten zwei Drittel der während der Polizeischule ausgerichteten Besoldung, die Schulkosten sowie die Aufwendungen für Ausbildungsmaterial.
 3
 
-5
-
-451.11
 Art. 25
 
 Weiterbildung und körperliche Leistungsfähigkeit
@@ -343,19 +332,22 @@ Das Polizeikommando fördert die fachliche Weiterbildung und die körperliche
 Leistungsfähigkeit.
 1
 
-Es kann Polizeibeamte zum Besuch von Weiterbildungskursen verpflichten und
-vorübergehend zu anderen Amtsstellen abkommandieren.
+5
+
+451.11
+Es kann Polizistinnen und Polizisten zum Besuch von Weiterbildungskursen verpflichten und vorübergehend zu anderen Amtsstellen abkommandieren.*
 2
 
 b) Uniform und Ausrüstung
 Art. 26*
-1
 
 (1.2.2.)
 
 Grundsatz
 
-Der Staat stellt den Polizeibeamten Uniform und Ausrüstung zur Verfügung.
+Der Staat stellt den Polizistinnen und Polizisten, den Sicherheitsassistentinnen
+und Sicherheitsassistenten sowie den Gefangenenbetreuerinnen und Gefangenenbetreuern die Ausrüstung zur Verfügung. Die Uniform ist Bestandteil der Ausrüstung.*
+1
 
 Das Sicherheits- und Justizdepartement bestimmt die Uniform. Es kann das Tragen von Namensschildern anordnen.
 2
@@ -368,10 +360,12 @@ Art. 27
 
 Sorgfaltspflicht
 
-Der Polizeibeamte ist zur sachgemässen Pflege von Uniform und Ausrüstung verpflichtet.
+Polizistinnen und Polizisten, Sicherheitsassistentinnen und Sicherheitsassistenten
+sowie Gefangenenbetreuerinnen und Gefangenenbetreuer sind zur sachgemässen
+Pflege der Ausrüstung verpflichtet.*
 1
 
-Fahrlässig verlorene oder beschädigte Gegenstände werden auf Kosten des Polizeibeamten ersetzt oder instand gestellt.
+Fahrlässig verlorene oder beschädigte Gegenstände werden auf ihre Kosten ersetzt oder instand gestellt.*
 2
 
 3
@@ -382,7 +376,8 @@ Art. 27bis*
 
 Rückgabe
 
-Scheidet der Polizeibeamte aus dem Polizeikorps aus, so hat er alle Uniform stücke und die ihm zur Verfügung gestellte Ausrüstung zurückzugeben.
+Scheidet eine uniformierte Mitarbeiterin oder ein uniformierter Mitarbeiter aus
+dem Dienst in der Kantonspolizei aus, so hat sie oder er Ausrüstung vollständig zurückzugeben.*
 1
 
 2
@@ -392,32 +387,22 @@ Scheidet der Polizeibeamte aus dem Polizeikorps aus, so hat er alle Uniform stü
 c) Entschädigungen und Zulagen
 Art. 28*
 
-(1.2.3.)
+…
 
-Fahrzeuge
-a) Grundpauschale
-
-Polizeibeamten wird für den dienstlichen Gebrauch ihres privaten Autos folgende
-pauschale Entschädigung ausgerichtet:
-a) Fr. 5.– je Tag oder Nacht, wenn sie ihr Auto während der täglichen Dienstzeit
-oder während der Nachtzeit bereit halten müssen;
-b) Fr. 25.–, wenn sie ihr Auto ausserhalb der Bereitschaftszeit nach lit. a für eine
-unvorhergesehene Dienstfahrt benützen müssen.
-1
-
-6
-
-451.11
 Art. 29*
 
 …
 
+6
+
+(1.2.3.)
+
+451.11
 Art. 30*
 
 Kilometerentschädigung
 
-Nach Art. 124 der Personalverordnung vom 13. Dezember 2011 5 werden folgende
-Fahrten mit dem privaten Motorfahrzeug entschädigt:
+Nach Art. 124 der Personalverordnung vom 13. Dezember 2011 5 werden folgende Fahrten mit dem privaten Motorfahrzeug entschädigt:
 a) Fahrten zum Regionalstützpunkt, wenn der Dienst dort beginnt und sich der
 ordentliche Arbeitsplatz an einem anderen Ort befindet.
 b) Dienstfahrten, die nicht mit einem Dienstfahrzeug ausgeführt werden können.
@@ -445,13 +430,7 @@ Art. 34*
 
 Art. 35*
 
-Fahndung
-
-Die jährliche Fahndungsentschädigung beträgt:
-a)* für die Beamten der Abteilung Stadtfahndung sowie der Fahndungs- und Ermittlungselemente der Regionalpolizei: Fr. 1900.–
-b) für die Beamten der Spezialfahndung: Fr. 1200.–
-c) für die Beamten der Polizeistationen und des Detektivbüros des Untersuchungsamtes St.Gallen: Fr. 950.–
-1
+…
 
 Art. 36*
 
@@ -465,15 +444,8 @@ b) den Nachtdienst zwischen 19.00 und 06.30 Uhr;
 c) den Bereitschaftsdienst an dienstfreien halben und ganzen Werktagen.
 1
 
-5
-
-sGS 143.11.
-
-7
-
-451.11
-Die Inkonvenienzentschädigungen werden Polizeibeamten unabhängig ihrer Besoldungsklasse ausgerichtet. Davon ausgenommen sind der Polizeikommandant
-und die Kommandopikett leistenden Polizeioffiziere.
+Die Inkonvenienzentschädigungen werden Mitarbeiterinnen und Mitarbeitern
+der Polizei unabhängig ihrer Referenzfunktion ausgerichtet.*
 2
 
 Im Übrigen werden die Bestimmungen der Personalverordnung vom 13. Dezember 20116 sachgemäss angewendet.
@@ -488,8 +460,17 @@ Art. 37
 
 …*
 
+5
+6
+
 b) besondere Bestimmungen
 
+sGS 143.11.
+sGS 143.11.
+
+7
+
+451.11
 Für den Bereitschaftsdienst an dienstfreien Werktagen wird die Zulage für Bereitschaftsdienst am Samstag ausgerichtet.
 3
 
@@ -518,49 +499,27 @@ Schuhe, Uhren und Brillen, werden angemessen vergütet, wenn diese in Ausübung
 dienstlicher Pflichten beschädigt werden.
 1
 
+Art. 42bis*
+
+Entschädigungen im Zusammenhang mit Sonderfunktionen sowie
+weitere Entschädigungen
+
+Die Kommandantin oder der Kommandant regelt Entschädigungen im Zusammenhang mit Sonderfunktionen sowie Entschädigungen für dienstliche Auslagen,
+für die keine besonderen Ansätze vorgesehen sind, in einer Dienstvorschrift. Diese
+Dienstvorschrift bedarf der Genehmigung des Sicherheits- und Justizdepartementes und des Finanzdepartementes.
+1
+
 Art. 43*
 
-Diensthund
+…
 
-Für einen Diensthund, der die Wesensprüfung bestanden oder die Tauglichkeitsprüfung für Betäubungsmittel-Suchhunde mit wenigstens «teileinsatzfähig» abgelegt hat, werden eine einmalige Entschädigung von Fr. 1035.– und eine jährliche
-Entschädigung für Futter von Fr. 1800.– ausgerichtet.
-1
+Art. 44*
 
-Die jährliche Entschädigung entfällt, wenn der Hund zwei aufeinander folgende
-Prüfungen nicht ablegt oder in zwei aufeinander folgenden Prüfungen die erforderliche Note nicht erreicht.
-2
-
-6
-
-8
-
-sGS 143.11.
-
-451.11
-Die Übernahme von Tierarztkosten zur Erhaltung der Einsatzfähigkeit und die
-Entschädigung für den dienstlichen Gebrauch eines Hundes ausserhalb der Polizeistation werden vom Polizeikommando im Einvernehmen mit dem Personalamt
-festgesetzt.
-3
-
-Art. 44
-
-Weitere Entschädigungen
-
-Das Polizeikommando setzt im Einvernehmen mit dem Personalamt die Entschädigung für dienstliche Auslagen fest, für die keine besonderen Ansätze vorgesehen
-sind. Die Auslagen müssen belegt oder begründet werden.
-1
+…
 
 Art. 45*
 
-Prämien
-
-Das Sicherheits- und Justizdepartement kann für besonders ausgezeichnete
-Dienstleistungen Prämien ausrichten.
-1
-
-2
-
-Über Prämien bis zu Fr. 1000.– entscheidet das Polizeikommando.
+…
 
 Art. 46*
 
@@ -575,6 +534,15 @@ Art. 48*
 
 …
 
+7
+
+8
+
+Art. 17 Abs. 2 PG, sGS 451.1; Art. 3 DG, sGS 161.3.
+
+(1.2.4.)
+
+451.11
 Art. 49*
 
 …
@@ -591,15 +559,6 @@ Art. 52*
 
 …
 
-7
-
-(1.2.4.)
-
-Art. 17 Abs. 2 PG, sGS 451.1; Art. 3 DG, sGS 161.3.
-
-9
-
-451.11
 3. Beanspruchung der Kantonspolizei für gemeindepolizeiliche Aufgaben 8 (1.3.)
 Art. 52bis*
 
@@ -632,14 +591,22 @@ der Betroffene erfolglos zum freiwilligen Erscheinen aufgefordert und die Zufüh
 
 Art. 55*
 
+8
+9
+
 …
 
+Art. 27 PG, sGS 451.1; Überschrift bezieht sich auf Art. 52bis und 53.
+Art 26 Abs. 2 PG, sGS 451.1.
+
+9
+
+451.11
 Art. 56*
+1
 
 Gewahrsam
 a) Durchführung
-
-1
 
 Jedes unnötige Aufsehen ist zu vermeiden.
 
@@ -650,15 +617,6 @@ Die in Gewahrsam genommene Person ist zu überwachen, soweit dies erforderlich e
 
 Sie ist vor Angriffen Dritter zu schützen.
 
-8
-9
-
-10
-
-Art. 27 PG, sGS 451.1; Überschrift bezieht sich auf Art. 52bis und 53.
-Art 26 Abs. 2 PG, sGS 451.1.
-
-451.11
 Art. 57*
 
 b) Abnahme von Gegenständen
@@ -671,8 +629,7 @@ soweit dies aus Sicherheitsgründen erforderlich ist.
 
 Über die abgenommenen Gegenstände wird ein Verzeichnis geführt.
 
-Die Beseitigung oder die Vernichtung von Gegenständen, die mit einer strafbaren
-Handlung in Beziehung stehen, ist zu verhindern.
+Die Beseitigung oder die Vernichtung von Gegenständen, die mit einer strafbaren Handlung in Beziehung stehen, ist zu verhindern.
 3
 
 Art. 58*
@@ -697,8 +654,9 @@ Art. 60*
 
 Durchführung
 
-Die Transporte werden durch die Polizei oder im Auftrag der Polizei durch Gefangenenbetreuer oder aufgrund einer öffentlich-rechtlichen Vereinbarung durch
-Dritte durchgeführt.
+Die Transporte werden durch die Polizei oder im Auftrag der Polizei durch Gefangenenbetreuerinnen und Gefangenenbetreuer, Sicherheitsassistentinnen und
+Sicherheitsassistenten oder aufgrund einer öffentlich-rechtlichen Vereinbarung
+durch Dritte durchgeführt.*
 1
 
 Art. 61*
@@ -709,11 +667,17 @@ Art. 62*
 
 …
 
+10
+
+10
+
+Übereinkunft betreffend die Polizeitransporte vom 23. Juni 1909, SR 354.1.
+
+451.11
 Art. 63*
+1
 
 Fesselung
-
-1
 
 Der Transportierte wird in der Regel gefesselt.
 
@@ -729,36 +693,17 @@ Der Transportierte kann bei Übernahme und Übergabe durchsucht werden.
 
 Die mitgeführten Gegenstände werden auf ihre Vollständigkeit geprüft.
 
-10
-11
-
-Übereinkunft betreffend die Polizeitransporte vom 23. Juni 1909, SR 354.1.
-Art. 31 PG, sGS 451.1.
-
-11
-
-451.11
 3. Polizeilicher Informationsaustausch*
 Art. 64bis*
+
+(2.3.)
 
 …
 
 III. Schlussbestimmungen
 Art. 65*
 
-(2.3.)
-
-(3.)
-
-Dienstreglement
-
-Das Sicherheits- und Justizdepartement erlässt durch Dienstreglement nähere
-Vorschriften, insbesondere über:
-a)* die Organisation der Hauptabteilungen;
-b) Uniform und Ausrüstung;
-c)* die Berechtigung für Fahrzeugpauschalen;
-d) das allgemeine Verhalten von Polizeibeamten.
-1
+…
 
 Art. 66
 
@@ -767,6 +712,8 @@ Art. 66
 Art. 67
 
 Aufhebung bisherigen Rechts
+
+(3.)
 
 Es werden aufgehoben:
 a) die Vollzugsverordnung zum Gesetz über die Kantonspolizei vom 7. Februar
@@ -792,15 +739,17 @@ Vollzugsbeginn
 
 Diese Verordnung wird ab 1. Januar 1981 angewendet.
 
+11
 12
 13
 14
 
-12
-
+Art. 31 PG, sGS 451.1.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 nGS 12–40 (sGS 451.11).
 bGS 2, 368 (sGS 415.15).
+
+11
 
 451.11
 
@@ -810,77 +759,77 @@ Erlass
 Art. 1
 Art. 1, Abs. 1
 Art. 1, Abs. 1, a)
+Art. 1, Abs. 1, a)bis
+Art. 1, Abs. 1, b)
 Art. 1, Abs. 1, b)
 Art. 1, Abs. 2
 Art. 2
 Art. 3
 Art. 3
+Art. 3
+Art. 3, Abs. 1
 Art. 3, Abs. 1
 Art. 3, Abs. 2
+Art. 3, Abs. 2
+Art. 3, Abs. 3
+Art. 3, Abs. 4
+Art. 4
 Art. 4
 Art. 4, Abs. 1
 Art. 4, Abs. 3
+Art. 4a
+Art. 5, Abs. 2
 Art. 6
 Art. 6, Abs. 2
+Art. 7, Abs. 1
 Art. 8
 Art. 9
 Art. 9, Abs. 1
+Art. 9, Abs. 1
 Art. 10
+Art. 10
+Art. 10, Abs. 1
+Art. 10, Abs. 2
+Art. 10, Abs. 3
 Art. 11
 Art. 13
-Art. 14
-Art. 14, Abs. 2
-Art. 15
-Art. 16
-Art. 17
-Art. 18
-Art. 19, Abs. 3
-Art. 20
-Art. 21
-Art. 22
-Art. 23
-Art. 24
-Art. 26
-Art. 27bis
-Art. 27bis, Abs. 2
-Art. 28
-Art. 29
+
+12
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
 aufgehoben
+eingefügt
 geändert
 geändert
 geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+Artikeltitel geändert
 geändert
 aufgehoben
 geändert
-aufgehoben
-aufgehoben
+geändert
 aufgehoben
 geändert
 geändert
 aufgehoben
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
 geändert
 geändert
 aufgehoben
@@ -892,128 +841,157 @@ nGS-Fundstelle
 42-101
 2014-072
 2014-072
+2018-068
 2014-072
+2018-068
 2014-072
 42-101
 42-101
 42-121
-2014-072
-2014-072
-42-121
-2014-072
-2014-072
-40-24
-2014-072
-42-101
-33-107
-2014-072
-47-32
-40-24
-47-32
-42-101
-2014-072
-23-78
-40-24
-33-107
-33-107
-2014-072
-47-32
-47-32
-47-32
-33-107
-40-24
-42-101
-40-24
-2014-017
-35-60
-35-60
+2018-068
 
 Erlassdatum
 02.12.1980
 30.10.2007
 09.09.2014
 09.09.2014
+09.10.2018
 09.09.2014
-09.09.2014
-30.10.2007
-30.10.2007
-30.10.2007
-09.09.2014
+09.10.2018
 09.09.2014
 30.10.2007
-09.09.2014
-09.09.2014
-22.02.2005
-09.09.2014
 30.10.2007
-17.11.1998
-09.09.2014
-13.12.2011
-22.02.2005
-13.12.2011
 30.10.2007
-09.09.2014
-22.11.1988
-22.02.2005
-17.11.1998
-17.11.1998
-09.09.2014
-13.12.2011
-13.12.2011
-13.12.2011
-17.11.1998
-22.02.2005
-30.10.2007
-22.02.2005
-03.12.2013
-14.11.2000
-14.11.2000
+09.10.2018
 
 Vollzugsbeginn
 01.01.1981
 keine Angabe
 01.10.2014
 01.10.2014
+01.01.2019
 01.10.2014
-01.10.2014
-keine Angabe
-keine Angabe
-keine Angabe
-01.10.2014
-01.10.2014
-keine Angabe
-01.10.2014
-01.10.2014
-keine Angabe
-01.10.2014
-keine Angabe
-keine Angabe
+01.01.2019
 01.10.2014
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-01.10.2014
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.10.2014
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.01.2014
-keine Angabe
-keine Angabe
+01.01.2019
 
-13
+2014-072
+2018-068
+2014-072
+2018-068
+2018-068
+2018-068
+42-121
+2018-068
+2014-072
+2014-072
+2018-068
+2018-068
+40-24
+2014-072
+2018-068
+42-101
+33-107
+2014-072
+2018-068
+47-32
+2018-068
+
+09.09.2014
+09.10.2018
+09.09.2014
+09.10.2018
+09.10.2018
+09.10.2018
+30.10.2007
+09.10.2018
+09.09.2014
+09.09.2014
+09.10.2018
+09.10.2018
+22.02.2005
+09.09.2014
+09.10.2018
+30.10.2007
+17.11.1998
+09.09.2014
+09.10.2018
+13.12.2011
+09.10.2018
+
+01.10.2014
+01.01.2019
+01.10.2014
+01.01.2019
+01.01.2019
+01.01.2019
+keine Angabe
+01.01.2019
+01.10.2014
+01.10.2014
+01.01.2019
+01.01.2019
+keine Angabe
+01.10.2014
+01.01.2019
+keine Angabe
+keine Angabe
+01.10.2014
+01.01.2019
+keine Angabe
+01.01.2019
+
+2018-068
+2018-068
+2018-068
+40-24
+47-32
+
+09.10.2018
+09.10.2018
+09.10.2018
+22.02.2005
+13.12.2011
+
+01.01.2019
+01.01.2019
+01.01.2019
+keine Angabe
+keine Angabe
 
 451.11
 Bestimmung
+Art. 14
+Art. 14
+Art. 14, Abs. 2
+Art. 15
+Art. 16
+Art. 16, Abs. 1
+Art. 17
+Art. 18
+Art. 19, Abs. 1
+Art. 19, Abs. 2
+Art. 19, Abs. 3
+Art. 20
+Art. 21
+Art. 22
+Art. 23
+Art. 23
+Art. 24
+Art. 25, Abs. 2
+Art. 26
+Art. 26, Abs. 1
+Art. 27, Abs. 1
+Art. 27, Abs. 2
+Art. 27bis
+Art. 27bis, Abs. 1
+Art. 27bis, Abs. 2
+Art. 28
+Art. 28
+Art. 29
 Art. 30
 Art. 31
 Art. 31bis
@@ -1023,15 +1001,206 @@ Art. 33
 Art. 33
 Art. 34
 Art. 35
+Art. 35
 Art. 35, Abs. 1, a)
 Art. 36
+Art. 36, Abs. 2
 Art. 37, Abs. 1
 Art. 37, Abs. 2
+
+Änderungstyp
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+
+nGS-Fundstelle
+42-101
+2018-068
+2014-072
+23-78
+40-24
+2018-068
+33-107
+33-107
+2018-068
+2018-068
+2014-072
+47-32
+47-32
+47-32
+33-107
+2018-068
+40-24
+2018-068
+42-101
+2018-068
+2018-068
+2018-068
+40-24
+2018-068
+2014-017
+35-60
+2018-068
+35-60
+47-32
+33-107
+23-78
+33-107
+33-107
+42-54
+2014-072
+33-107
+47-32
+2018-068
+2014-072
+47-32
+2018-068
+19-94
+19-94
+
+Erlassdatum
+30.10.2007
+09.10.2018
+09.09.2014
+22.11.1988
+22.02.2005
+09.10.2018
+17.11.1998
+17.11.1998
+09.10.2018
+09.10.2018
+09.09.2014
+13.12.2011
+13.12.2011
+13.12.2011
+17.11.1998
+09.10.2018
+22.02.2005
+09.10.2018
+30.10.2007
+09.10.2018
+09.10.2018
+09.10.2018
+22.02.2005
+09.10.2018
+03.12.2013
+14.11.2000
+09.10.2018
+14.11.2000
+13.12.2011
+17.11.1998
+22.11.1988
+17.11.1998
+17.11.1998
+13.02.2007
+09.09.2014
+17.11.1998
+13.12.2011
+09.10.2018
+09.09.2014
+13.12.2011
+09.10.2018
+20.11.1984
+20.11.1984
+
+Vollzugsbeginn
+keine Angabe
+01.01.2019
+01.10.2014
+keine Angabe
+keine Angabe
+01.01.2019
+keine Angabe
+keine Angabe
+01.01.2019
+01.01.2019
+01.10.2014
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.01.2019
+keine Angabe
+01.01.2019
+keine Angabe
+01.01.2019
+01.01.2019
+01.01.2019
+keine Angabe
+01.01.2019
+01.01.2014
+keine Angabe
+01.01.2019
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.10.2014
+keine Angabe
+keine Angabe
+01.01.2019
+01.10.2014
+keine Angabe
+01.01.2019
+keine Angabe
+keine Angabe
+
+13
+
+451.11
+Bestimmung
 Art. 38
 Art. 39
 Art. 40
 Art. 41
+Art. 42bis
 Art. 43
+Art. 43
+Art. 44
+Art. 45
 Art. 45
 Art. 46
 Art. 47
@@ -1050,36 +1219,32 @@ Art. 58bis
 Art. 59
 Art. 59, Abs. 1, b)
 Art. 60
+Art. 60, Abs. 1
 Art. 61
 Art. 62
 Art. 63
 Gliederungstitel 2.3.
 Art. 64bis
 Art. 65
+Art. 65
 Art. 65, Abs. 1, a)
+Art. 65, Abs. 1, c)
+Art. 68
+Art. 69
 
 14
 
 Änderungstyp
 geändert
 aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
 geändert
 aufgehoben
 aufgehoben
 geändert
 aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1097,34 +1262,30 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
 eingefügt
 aufgehoben
 geändert
+aufgehoben
 geändert
+geändert
+aufgehoben
+aufgehoben
 
 nGS-Fundstelle
-47-32
-33-107
-23-78
-33-107
-33-107
-42-54
-2014-072
-33-107
-47-32
-2014-072
-47-32
-19-94
-19-94
 21-139
 33-107
 35-46
 35-46
+2018-068
 40-24
+2018-068
+2018-068
 47-32
+2018-068
 33-107
 47-32
 47-32
@@ -1142,34 +1303,30 @@ nGS-Fundstelle
 40-24
 2014-072
 40-24
+2018-068
 40-24
 40-24
 40-24
 33-107
 41-55
 42-101
+2018-068
 2014-072
+2014-072
+33-107
+33-107
 
 Erlassdatum
-13.12.2011
-17.11.1998
-22.11.1988
-17.11.1998
-17.11.1998
-13.02.2007
-09.09.2014
-17.11.1998
-13.12.2011
-09.09.2014
-13.12.2011
-20.11.1984
-20.11.1984
 02.12.1986
 17.11.1998
 13.06.2000
 13.06.2000
+09.10.2018
 22.02.2005
+09.10.2018
+09.10.2018
 13.12.2011
+09.10.2018
 17.11.1998
 13.12.2011
 13.12.2011
@@ -1187,34 +1344,30 @@ Erlassdatum
 22.02.2005
 09.09.2014
 22.02.2005
+09.10.2018
 22.02.2005
 22.02.2005
 22.02.2005
 17.11.1998
 16.05.2006
 30.10.2007
+09.10.2018
 09.09.2014
+09.09.2014
+17.11.1998
+17.11.1998
 
 Vollzugsbeginn
 keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2019
 keine Angabe
+01.01.2019
+01.01.2019
 keine Angabe
-01.10.2014
-keine Angabe
-keine Angabe
-01.10.2014
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
+01.01.2019
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1232,114 +1385,20 @@ keine Angabe
 keine Angabe
 01.10.2014
 keine Angabe
+01.01.2019
 keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2019
 01.10.2014
+01.10.2014
+keine Angabe
+keine Angabe
 
 451.11
-Bestimmung
-Art. 65, Abs. 1, c)
-Art. 68
-Art. 69
-
-Änderungstyp
-geändert
-aufgehoben
-aufgehoben
-
-nGS-Fundstelle
-2014-072
-33-107
-33-107
-
-Erlassdatum
-09.09.2014
-17.11.1998
-17.11.1998
-
-Vollzugsbeginn
-01.10.2014
-keine Angabe
-keine Angabe
-
-Änderungstyp
-Grunderlass
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-
-nGS-Fundstelle
-15-70
-19-94
-19-94
-21-139
-23-78
-23-78
-33-107
-33-107
-33-107
-33-107
-33-107
-33-107
-33-107
-33-107
-33-107
-33-107
-33-107
-33-107
-33-107
-33-107
-35-46
-35-46
-35-60
-35-60
-40-24
-40-24
-40-24
-40-24
-40-24
-40-24
-40-24
-40-24
-40-24
-40-24
-40-24
-
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 02.12.1980
@@ -1377,9 +1436,23 @@ Erlassdatum
 22.02.2005
 22.02.2005
 22.02.2005
+16.05.2006
+13.02.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
 
 Vollzugsbeginn
 01.01.1981
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1451,18 +1524,106 @@ Art. 60
 Art. 61
 Art. 62
 Art. 63
+Art. 64bis
+Art. 33
+Art. 1
+Art. 2
+Art. 3
+Art. 3
+Art. 4
+
+Änderungstyp
+Grunderlass
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+15-70
+19-94
+19-94
+21-139
+23-78
+23-78
+33-107
+33-107
+33-107
+33-107
+33-107
+33-107
+33-107
+33-107
+33-107
+33-107
+33-107
+33-107
+33-107
+33-107
+35-46
+35-46
+35-60
+35-60
+40-24
+40-24
+40-24
+40-24
+40-24
+40-24
+40-24
+40-24
+40-24
+40-24
+40-24
+41-55
+42-54
+42-101
+42-101
+42-121
+42-101
+42-121
 
 15
 
 451.11
 Erlassdatum
-16.05.2006
-13.02.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
 30.10.2007
 30.10.2007
 30.10.2007
@@ -1489,6 +1650,13 @@ Erlassdatum
 13.12.2011
 13.12.2011
 03.12.2013
+09.09.2014
+09.09.2014
+09.09.2014
+09.09.2014
+09.09.2014
+09.09.2014
+09.09.2014
 09.09.2014
 09.09.2014
 09.09.2014
@@ -1528,14 +1696,14 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 01.01.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
 01.10.2014
 01.10.2014
 01.10.2014
@@ -1548,13 +1716,6 @@ keine Angabe
 01.10.2014
 
 Bestimmung
-Art. 64bis
-Art. 33
-Art. 1
-Art. 2
-Art. 3
-Art. 3
-Art. 4
 Art. 8
 Art. 14
 Art. 26
@@ -1591,15 +1752,15 @@ Art. 4, Abs. 1
 Art. 4, Abs. 3
 Art. 6, Abs. 2
 Art. 9, Abs. 1
+Art. 14, Abs. 2
+Art. 19, Abs. 3
+Art. 33
+Art. 35, Abs. 1, a)
+Art. 59, Abs. 1, b)
+Art. 65, Abs. 1, a)
+Art. 65, Abs. 1, c)
 
 Änderungstyp
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -1632,19 +1793,19 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
 geändert
 
 nGS-Fundstelle
-41-55
-42-54
-42-101
-42-101
-42-121
-42-101
-42-121
 42-101
 42-101
 42-101
@@ -1681,51 +1842,204 @@ nGS-Fundstelle
 2014-072
 2014-072
 2014-072
+2014-072
+2014-072
+2014-072
+2014-072
+2014-072
+2014-072
+2014-072
 
 451.11
 Erlassdatum
-09.09.2014
-09.09.2014
-09.09.2014
-09.09.2014
-09.09.2014
-09.09.2014
-09.09.2014
+09.10.2018
+09.10.2018
+09.10.2018
 
 Vollzugsbeginn
-01.10.2014
-01.10.2014
-01.10.2014
-01.10.2014
-01.10.2014
-01.10.2014
-01.10.2014
+01.01.2019
+01.01.2019
+01.01.2019
 
 Bestimmung
-Art. 14, Abs. 2
-Art. 19, Abs. 3
-Art. 33
-Art. 35, Abs. 1, a)
-Art. 59, Abs. 1, b)
-Art. 65, Abs. 1, a)
-Art. 65, Abs. 1, c)
+Art. 1, Abs. 1, a)bis
+Art. 1, Abs. 1, b)
+Art. 3
+
+09.10.2018
+09.10.2018
+09.10.2018
+09.10.2018
+09.10.2018
+09.10.2018
+09.10.2018
+09.10.2018
+09.10.2018
+09.10.2018
+
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Art. 3, Abs. 1
+Art. 3, Abs. 2
+Art. 3, Abs. 3
+Art. 3, Abs. 4
+Art. 4
+Art. 4a
+Art. 5, Abs. 2
+Art. 7, Abs. 1
+Art. 9, Abs. 1
+Art. 10
+
+09.10.2018
+09.10.2018
+09.10.2018
+09.10.2018
+09.10.2018
+09.10.2018
+09.10.2018
+09.10.2018
+09.10.2018
+09.10.2018
+09.10.2018
+09.10.2018
+09.10.2018
+09.10.2018
+09.10.2018
+09.10.2018
+09.10.2018
+09.10.2018
+09.10.2018
+09.10.2018
+09.10.2018
+09.10.2018
+
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Art. 10, Abs. 1
+Art. 10, Abs. 2
+Art. 10, Abs. 3
+Art. 14
+Art. 16, Abs. 1
+Art. 19, Abs. 1
+Art. 19, Abs. 2
+Art. 23
+Art. 25, Abs. 2
+Art. 26, Abs. 1
+Art. 27, Abs. 1
+Art. 27, Abs. 2
+Art. 27bis, Abs. 1
+Art. 28
+Art. 35
+Art. 36, Abs. 2
+Art. 42bis
+Art. 43
+Art. 44
+Art. 45
+Art. 60, Abs. 1
+Art. 65
 
 Änderungstyp
+eingefügt
+geändert
+Artikeltitel geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
 geändert
 aufgehoben
 aufgehoben
 geändert
 geändert
 geändert
+aufgehoben
 geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
 
 nGS-Fundstelle
-2014-072
-2014-072
-2014-072
-2014-072
-2014-072
-2014-072
-2014-072
+2018-068
+2018-068
+2018-068
+2018-068
+2018-068
+2018-068
+2018-068
+2018-068
+2018-068
+2018-068
+2018-068
+2018-068
+2018-068
+2018-068
+2018-068
+2018-068
+2018-068
+2018-068
+2018-068
+2018-068
+2018-068
+2018-068
+2018-068
+2018-068
+2018-068
+2018-068
+2018-068
+2018-068
+2018-068
+2018-068
+2018-068
+2018-068
+2018-068
+2018-068
+2018-068
 
 17
