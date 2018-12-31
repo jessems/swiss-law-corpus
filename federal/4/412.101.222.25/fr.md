@@ -4,1119 +4,458 @@ sr: "412.101.222.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/631"
 title: "Ordonnance du SEFRI du 21 octobre 2016 sur la formation professionnelle initiale des professions dans le champ professionnel «enveloppe des édifices» avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/631/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-631-20180101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/631/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-631-20190101-fr-xml-2.xml"
+format: "akn"
 ---
 
-Ordonnance du SEFRI
-
 412.101.222.25
 
-sur la formation professionnelle initiale
-des professions du champ professionnel Enveloppe des édifices*
-avec attestation fédérale de formation professionnelle (AFP)
-du 21 octobre 2016 (Etat le 1er janvier 2018)
+Ordonnance du SEFRI<br>sur la formation professionnelle initiale des professions du champ professionnel Enveloppe des édifices[^1]* avec attestation fédérale de formation professionnelle (AFP)
 
-51919
+du 21 octobre 2016 (Etat le 1<sup>er</sup> janvier 2019)
 
-Praticienne en étanchéité AFP / Praticien en étanchéité AFP
-Abdichtungspraktikerin EBA / Abdichtungspraktiker EBA
-Addetta alle impermeabilizzazioni CFP / Addetto alle
-impermeabilizzazioni CFP
+| 51919 | Praticienne en étanchéité AFP / Praticien en étanchéité AFP Abdichtungspraktikerin EBA / Abdichtungspraktiker EBA Addetta alle impermeabilizzazioni CFP / Addetto alle impermeabilizzazioni CFP |
+|---|---|
+| 51920 | Praticienne en couverture AFP / Praticien en couverture AFP Dachdeckerpraktikerin EBA / Dachdeckerpraktiker EBA Addetta alla copertura di tetti CFP / Addetto alla copertura di tetti CFP |
+| 51921 | Praticienne en façades AFP / Praticien en façades AFP Fassadenbaupraktikerin EBA / Fassadenbaupraktiker EBA Addetta alla costruzione di facciate CFP / Addetto alla costruzione di facciate CFP |
+| 51922 | Praticienne en échafaudage AFP / Praticien en échafaudage AFP Gerüstbaupraktikerin EBA / Gerüstbaupraktiker EBA Addetta alla costruzione di ponteggi CFP / Addetto alla costruzione di ponteggi CFP |
+| 51923 | Praticienne en stores AFP / Praticien en stores AFP Storenmontagepraktikerin EBA / Storenmontagepraktiker EBA Addetta al montaggio di avvolgibili CFP / Addetto al montaggio di avvolgibili CFP |
 
-51920
+<br>Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-Praticienne en couverture AFP / Praticien en couverture AFP
-Dachdeckerpraktikerin EBA / Dachdeckerpraktiker EBA
-Addetta alla copertura di tetti CFP / Addetto alla copertura
-di tetti CFP
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
-51921
+arrête:*[^5]*
 
-Praticienne en façades AFP / Praticien en façades AFP
-Fassadenbaupraktikerin EBA / Fassadenbaupraktiker EBA
-Addetta alla costruzione di facciate CFP / Addetto alla costruzione
-di facciate CFP
+# Section 1 Objet et durée
 
-51922
+###### Art. 1 Profil de la profession
 
-Praticienne en échafaudage AFP / Praticien en échafaudage AFP
-Gerüstbaupraktikerin EBA / Gerüstbaupraktiker EBA
-Addetta alla costruzione di ponteggi CFP / Addetto alla costruzione
-di ponteggi CFP
+Les spécialistes du champ professionnel Enveloppe des édifices de niveau AFP maîtrisent notamment les activités suivantes et se distinguent par les comportements ci-après:
 
-51923
+- a. ils effectuent des travaux simples sur des enveloppes d’édifices, isolent et étanchéifient sous surveillance des toits pentus, des toits plats et des parties de travaux de génie civil comme des ponts et des tunnels; de même, ils montent en équipe des échafaudages et des systèmes de stores;
+- b. ils disposent du savoir-faire pratique et technique nécessaire à cette fin ainsi que des compétences techniques particulières de la profession concernée;
+- c. ils font preuve de la flexibilité et de l’autonomie requises pour la profession ainsi que d’esprit d’équipe et s’emploient à satisfaire les attentes des clients; ils prennent en compte au moyen de mesures appropriées les aspects suivants: protection de l’environnement, efficacité en matière d’énergie et de ressources, écologie de la construction, protection de la santé et sécurité au travail.
 
-Praticienne en stores AFP / Praticien en stores AFP
-Storenmontagepraktikerin EBA / Storenmontagepraktiker EBA
-Addetta al montaggio di avvolgibili CFP / Addetto al montaggio
-di avvolgibili CFP
+###### Art. 2 Durée et début
 
-RO 2016 3765
-*
-Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+<sup>1</sup> La formation professionnelle initiale dure 2 ans.
 
-1
+<sup>2</sup> Le début de la formation professionnelle initiale est coordonné avec le début de la formation dispensée par l’école professionnelle fréquentée.
 
-412.101.222.25
+# Section 2 Objectifs et exigences
 
-Formation professionnelle
+###### Art. 3 Principes
 
-Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle1,
-vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle
-(OFPr)2,
-vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes
-travailleurs (OLT 5)3,
-arrête:4
+<sup>1</sup> Les objectifs et les exigences de la formation professionnelle initiale sont fixés en termes de compétences opérationnelles, regroupées en domaines de compétences opérationnelles.
 
-Section 1
+<sup>2</sup> Les compétences opérationnelles comprennent des compétences professionnelles, méthodologiques, sociales et personnelles.
 
-Objet et durée
+<sup>3</sup> Tous les lieux de formation contribuent à l’acquisition des compétences opérationnelles par les personnes en formation. Ils coordonnent les contenus de la formation et des procédures de qualification.
 
-Art. 1
+###### Art. 4 Compétences opérationnelles
 
-Profil de la profession
+<sup>1</sup>
 
-Les spécialistes du champ professionnel Enveloppe des édifices de niveau AFP
-maîtrisent notamment les activités suivantes et se distinguent par les comportements
-ci-après:
-a.
+La formation comprend pour toutes les professions les compétences opérationnelles ci-après dans les domaines de compétences opérationnelles (DCO) suivants:
 
-ils effectuent des travaux simples sur des enveloppes d’édifices, isolent et
-étanchéifient sous surveillance des toits pentus, des toits plats et des parties
-de travaux de génie civil comme des ponts et des tunnels; de même, ils montent en équipe des échafaudages et des systèmes de stores;
+- a.
+  Mise en œuvre des prescriptions et des mesures de sécurité au travail, de protection de la santé et de l’environnement (DCO 1):
+  - 1. évaluer les dangers sur le lieu de travail et prendre des mesures,
+  - 2. veiller à la sécurité au travail et à la protection de la santé,
+  - 3. utiliser des substances dangereuses en toute sécurité et de manière respectueuse de l’environnement,
+  - 4. charger, transporter et entreposer des matériaux, des appareils et des machines en toute sécurité,
+  - 5. utiliser et éliminer des matériaux de manière respectueuse de l’environnement;
+- b.
+  Pose des couches et des systèmes sur l’enveloppe de l’édifice (DCO 2):
+  - 1. déterminer l’utilité et la fonction de l’enveloppe de l’édifice,
+  - 2. désigner les interfaces des différents systèmes de l’enveloppe de l’édifice,
+  - 3. mettre en œuvre sous supervision des modes de construction efficaces sur le plan énergétique,
+  - 4. décrire les exigences des systèmes de production d’énergie.
 
-b.
+<sup>2</sup>
 
-ils disposent du savoir-faire pratique et technique nécessaire à cette fin ainsi
-que des compétences techniques particulières de la profession concernée;
+La formation comprend en outre pour les praticiens en étanchéité les compétences opérationnelles ci-après dans les domaines de compétences opérationnelles suivants:
 
-c.
+- [tab]
+  Pose des systèmes d’étanchéité (DCO 3):
+  - 1. prendre en compte les propriétés de la sous-couche;
+  - 2. exécuter des travaux d’étanchéité;
+  - 3. poser des couches de protection et d’usure;
+  - 4. documenter des travaux et établir des rapports à ce propos;
+  - 5. esquisser, dessiner des formes et des surfaces;
+  - 6. entreposer des matériaux et assurer l’entretien des outils.
 
-ils font preuve de la flexibilité et de l’autonomie requises pour la profession
-ainsi que d’esprit d’équipe et s’emploient à satisfaire les attentes des clients;
-ils prennent en compte au moyen de mesures appropriées les aspects suivants: protection de l’environnement, efficacité en matière d’énergie et de
-ressources, écologie de la construction, protection de la santé et sécurité au
-travail.
+<sup>3</sup>
 
-Art. 2
+La formation comprend en outre pour les praticiens en couverture les compétences opérationnelles ci-après dans les domaines de compétences opérationnelles suivants:
 
-Durée et début
+- [tab]
+  Pose des systèmes de toiture (DCO 3):
+  - 1. recourir à des variantes de pose et de fixation;
+  - 2. exécuter des travaux de couverture;
+  - 3. monter et recouvrir des constructions accessoires;
+  - 4. documenter des travaux et établir des rapports à ce propos;
+  - 5. esquisser, dessiner des formes et des surfaces;
+  - 6. entreposer des matériaux et assurer l’entretien des outils.
 
-1 La formation professionnelle initiale dure 2 ans.
-2 Le début de la formation professionnelle initiale est coordonné avec le début de la
+<sup>4</sup>
 
-formation dispensée par l’école professionnelle fréquentée.
+La formation comprend en outre pour les praticiens en façades les compétences opérationnelles ci-après dans les domaines de compétences opérationnelles suivants:
 
-1
-2
-3
-4
+- [tab]
+  Pose des systèmes de construction de façades (DCO 3):
+  - 1. recourir à des variantes de pose et de fixation;
+  - 2. exécuter des travaux de façades;
+  - 3. monter des éléments de raccordement et des constructions accessoires;
+  - 4. documenter des travaux et établir des rapports à ce propos;
+  - 5. esquisser, dessiner des formes et des surfaces;
+  - 6. entreposer des matériaux et assurer l’entretien des outils.
 
-2
+<sup>5</sup>
 
-RS 412.10
-RS 412.101
-RS 822.115
-Nouvelle teneur selon le ch. I 168 de l’O du SEFRI du 24 nov. 2017 concernant la mod.
-d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-
-Formation professionnelle initiale des professions du champ
-professionnel Enveloppe des édifices avec AFP. O du SEFRI
-
-Section 2
-
-Objectifs et exigences
-
-Art. 3
-
-Principes
-
-412.101.222.25
-
-1 Les objectifs et les exigences de la formation professionnelle initiale sont fixés en
-
-termes de compétences opérationnelles, regroupées en domaines de compétences
-opérationnelles.
-2 Les compétences opérationnelles comprennent des compétences professionnelles,
-
-méthodologiques, sociales et personnelles.
-3 Tous les lieux de formation contribuent à l’acquisition des compétences opération-
-
-nelles par les personnes en formation. Ils coordonnent les contenus de la formation
-et des procédures de qualification.
-Art. 4
-
-Compétences opérationnelles
-
-1 La formation comprend pour toutes les professions les compétences opération-
-
-nelles ci-après dans les domaines de compétences opérationnelles (DCO) suivants:
-a.
-
-Mise en œuvre des prescriptions et des mesures de sécurité au travail, de
-protection de la santé et de l’environnement (DCO 1):
-1. évaluer les dangers sur le lieu de travail et prendre des mesures,
-2. veiller à la sécurité au travail et à la protection de la santé,
-3. utiliser des substances dangereuses en toute sécurité et de manière respectueuse de l’environnement,
-4. charger, transporter et entreposer des matériaux, des appareils et des
-machines en toute sécurité,
-5. utiliser et éliminer des matériaux de manière respectueuse de l’environnement;
-
-b.
-
-Pose des couches et des systèmes sur l’enveloppe de l’édifice (DCO 2):
-1. déterminer l’utilité et la fonction de l’enveloppe de l’édifice,
-2. désigner les interfaces des différents systèmes de l’enveloppe de
-l’édifice,
-3. mettre en œuvre sous supervision des modes de construction efficaces
-sur le plan énergétique,
-4. décrire les exigences des systèmes de production d’énergie.
-
-2 La formation comprend en outre pour les praticiens en étanchéité les compétences
-
-opérationnelles ci-après dans les domaines de compétences opérationnelles suivants:
-Pose des systèmes d’étanchéité (DCO 3):
-1. prendre en compte les propriétés de la sous-couche;
-2. exécuter des travaux d’étanchéité;
-3. poser des couches de protection et d’usure;
-4. documenter des travaux et établir des rapports à ce propos;
-5. esquisser, dessiner des formes et des surfaces;
-3
-
-412.101.222.25
-6.
-
-Formation professionnelle
-
-entreposer des matériaux et assurer l’entretien des outils.
-
-3 La formation comprend en outre pour les praticiens en couverture les compétences
-
-opérationnelles ci-après dans les domaines de compétences opérationnelles suivants:
-Pose des systèmes de toiture (DCO 3):
-1. recourir à des variantes de pose et de fixation;
-2. exécuter des travaux de couverture;
-3. monter et recouvrir des constructions accessoires;
-4. documenter des travaux et établir des rapports à ce propos;
-5. esquisser, dessiner des formes et des surfaces;
-6. entreposer des matériaux et assurer l’entretien des outils.
-4 La formation comprend en outre pour les praticiens en façades les compétences
+La formation comprend en outre pour les praticiens en échafaudage les compétences opérationnelles ci-après dans les domaines de compétences opérationnelles suivants:
 
-opérationnelles ci-après dans les domaines de compétences opérationnelles suivants:
-Pose des systèmes de construction de façades (DCO 3):
-1. recourir à des variantes de pose et de fixation;
-2. exécuter des travaux de façades;
-3. monter des éléments de raccordement et des constructions accessoires;
-4. documenter des travaux et établir des rapports à ce propos;
-5. esquisser, dessiner des formes et des surfaces;
-6. entreposer des matériaux et assurer l’entretien des outils.
-5 La formation comprend en outre pour les praticiens en échafaudage les compé-
+- [tab]
+  Montage et démontage des systèmes d’échafaudages (DCO 3):
+  - 1. évaluer les propriétés de la sous-couche;
+  - 2. monter et démonter des échafaudages à cadre et des échafaudages modulaires;
+  - 3. monter et démonter des ascenseurs de chantier;
+  - 4. documenter des travaux et établir des rapports à ce propos;
+  - 5. esquisser, dessiner des formes et des surfaces;
+  - 6. entreposer des matériaux et assurer l’entretien des outils.
 
-tences opérationnelles ci-après dans les domaines de compétences opérationnelles
-suivants:
-Montage et démontage des systèmes d’échafaudages (DCO 3):
-1. évaluer les propriétés de la sous-couche;
-2. monter et démonter des échafaudages à cadre et des échafaudages
-modulaires;
-3. monter et démonter des ascenseurs de chantier;
-4. documenter des travaux et établir des rapports à ce propos;
-5. esquisser, dessiner des formes et des surfaces;
-6. entreposer des matériaux et assurer l’entretien des outils.
-6 La formation comprend en outre pour les praticiens en stores les compétences
+<sup>6</sup>
 
-opérationnelles ci-après dans les domaines de compétences opérationnelles suivants:
-Montage des systèmes de stores (DCO 3):
-1. recourir à des variantes de montage et de fixation;
-2. monter des systèmes de stores;
-3. monter des composants d’installations électriques;
-4. documenter des travaux et établir des rapports à ce propos;
-5. esquisser, dessiner des formes et des surfaces;
-6. entreposer des matériaux et assurer l’entretien des outils.
-4
+La formation comprend en outre pour les praticiens en stores les compétences opérationnelles ci-après dans les domaines de compétences opérationnelles suivants:
 
-Formation professionnelle initiale des professions du champ
-professionnel Enveloppe des édifices avec AFP. O du SEFRI
+- [tab]
+  Montage des systèmes de stores (DCO 3):
+  - 1. recourir à des variantes de montage et de fixation;
+  - 2. monter des systèmes de stores;
+  - 3. monter des composants d’installations électriques;
+  - 4. documenter des travaux et établir des rapports à ce propos;
+  - 5. esquisser, dessiner des formes et des surfaces;
+  - 6. entreposer des matériaux et assurer l’entretien des outils.
 
-412.101.222.25
+# Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-Section 3
-Sécurité au travail, protection de la santé et protection
-de l’environnement
-Art. 55
-1 Dès le début de la formation, les prestataires de la formation remettent et expli-
+###### Art. 5[^6]
 
-quent aux personnes en formation les directives et les recommandations en matière
-de sécurité au travail, de protection de la santé et de protection de l’environnement,
-en particulier celles relatives à la communication des dangers (symboles de danger,
-pictogrammes, signes d’interdiction) dans ces trois domaines.
-2 Les directives et les recommandations précitées font partie intégrante de la forma-
+<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
-tion dispensée dans tous les lieux de formation et elles sont prises en considération
-dans les procédures de qualification.
-3 Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de
-formation, des connaissances en matière de développement durable, notamment en
-ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
-4 En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4,
+<sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
 
-al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur
-niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
-5 La dérogation visée à l’al. 4 présuppose que les personnes en formation soient
+<sup>3</sup> Il est fait en sorte que les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces
-dispositions particulières sont définies dans l’annexe du plan de formation à titre de
-mesures d’accompagnement en matière de sécurité au travail et de protection de la
-santé.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
-Section 4
-Etendue de la formation dans les différents lieux de formation et langue
-d’enseignement
-Art. 6
+<sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies dans l’annexe du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
-Formation à la pratique professionnelle dans l’entreprise et dans
-d’autres lieux de formation comparables
+# Section 4 Etendue de la formation dans les différents lieux de formation et langue d’enseignement
 
-La formation à la pratique professionnelle en entreprise s’étend sur toute la durée de
-la formation professionnelle initiale, en moyenne à raison de 4 jours par semaine.
+###### Art. 6 Formation à la pratique professionnelle dans l’entreprise et dans d’autres lieux de formation comparables
 
-5
+La formation à la pratique professionnelle en entreprise s’étend sur toute la durée de la formation professionnelle initiale, en moyenne à raison de 4 jours par semaine.
 
-Nouvelle teneur selon le ch. II 168 de l’O du SEFRI du 24 nov. 2017 concernant la mod.
-d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+###### Art. 7 Ecole professionnelle
 
-5
+<sup>1</sup> L’enseignement obligatoire dispensé à l’école professionnelle comprend 720 périodes d’enseignement. Celles-ci sont réparties selon le tableau suivant:
 
-412.101.222.25
-Art. 7
+| Enseignement | 1<sup>re</sup> année | 2<sup>e</sup> année | Total |
+|---|---|---|---|
+| a. Connaissances professionnelles |  |  |  |
+| – domaines de compétences opérationnelles pour toutes les professions (DCO 1 et 2) | 200 | 40 | 240 |
+| – domaine de compétences opérationnelles spécifique à chaque profession (DCO 3) | – | 160 | 160 |
+| Total | 200 | 200 | 400 |
+| b. Culture générale | 120 | 120 | 240 |
+| c. Education physique | 40 | 40 | 80 |
+| Total des périodes d’enseignement | 360 | 360 | 720 |
 
-Formation professionnelle
+<sup>2</sup> De légères divergences par rapport au nombre prescrit de périodes d’enseignement par année d’apprentissage au sein d’un domaine de compétences opérationnelles sont possibles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes.
 
-Ecole professionnelle
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
-1 L’enseignement
+<sup>4</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école.
 
-obligatoire dispensé à l’école professionnelle comprend 720
-périodes d’enseignement. Celles-ci sont réparties selon le tableau suivant:
+<sup>5</sup> L’enseignement bilingue est recommandé dans la langue nationale du lieu d’implantation de l’école et dans une autre langue nationale ou en anglais.
 
-Enseignement
+<sup>6</sup> Les cantons peuvent admettre d’autres langues d’enseignement.
 
-a. Connaissances professionnelles
-– domaines de compétences opérationnelles pour
-toutes les professions (DCO 1 et 2)
-– domaine de compétences opérationnelles spécifique à chaque profession (DCO 3)
+###### Art. 8 Cours interentreprises
 
-1re année
+<sup>1</sup> Les cours interentreprises comprennent 20 à 22 jours de cours, à raison de 8 heures de cours par jour.
 
-2e année
+<sup>2</sup> Les jours et les contenus sont répartis sur 6 à 7 cours comme suit:
 
-Total
+|  |  |  |  | Professions |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|
+|  |  |  |  | Praticien en étanchéité | Praticien en couverture | Praticien en façades | Praticien en échafaudage | Praticien en stores |
+| Année | Cours | Domaine de compétences opérationnelles (DCO) | Durée |  |  |  |  |  |
+| 1 | Cours 1 | DCO 1 pour toutes les professions |  | 3 | 3 | 3 | 3 | 3 |
+|  | Cours 2.1 | DCO 2 pour toutes les professions |  | 3 | 3 | 3 | 3 | 3 |
+|  | Cours 2.2 | DCO 2 pour toutes les professions |  | 3 | 3 | 3 | 3 | 3 |
+|  | Cours 3.1 | DCO 3 spécifique à chaque profession |  | 5 | 5 | 4 | 3 | 3 |
+|  | Cours 3.2 | DCO 3 spécifique à chaque profession |  |  |  |  |  | 2 |
+|  |  |  | Nombre de jours | 14 | 14 | 13 | 12 | 14 |
+| 2 | Cours 4 | DCO 3 spécifique à chaque profession |  | 3 | 3 | 3 |  |  |
+|  | Cours 5 | DCO 3 spécifique à chaque profession |  | 5 | 5 | 4 | 4 | 3 |
+|  | Cours 6 | DCO 3 spécifique à chaque profession |  |  |  |  | 5 | 5 |
+|  |  |  | Nombre de jours | 8 | 8 | 7 | 9 | 8 |
+|  | Total | DCO 1+2 pour toutes les professions |  | 9 | 9 | 9 | 9 | 9 |
+|  | Total | DCO 3 spécifique à chaque profession |  | 13 | 13 | 11 | 12 | 16 |
+|  |  |  | Nombre de jours | 22 | 22 | 20 | 21 | 22 |
 
-200
+<sup>3</sup> Aucun cours interentreprises n’a lieu durant le dernier semestre de la formation professionnelle initiale.
 
-40
+# Section 5 Plan de formation
 
-240
+###### Art. 9
 
-–
+<sup>1</sup> Un plan de formation, édicté par l’organisation du monde du travail compétente et approuvé par le SEFRI, est disponible au moment de l’entrée en vigueur de la présente ordonnance.
 
-160
+<sup>2</sup>
 
-160
+Le plan de formation:
 
-Total
+- a.
+  contient le profil de qualification; celui-ci comprend:
+  - 1. le profil de la profession,
+  - 2. la vue d’ensemble des domaines de compétences opérationnelles et des compétences opérationnelles, et
+  - 3. le niveau d’exigences de la profession;
+- b. détaille les contenus de la formation initiale et les dispositions en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, et définit quelles compétences opérationnelles sont transmises et acquises dans chaque lieu de formation.
 
-200
+<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^8]
 
-200
+# Section 6 Exigences minimales posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise
 
-400
+###### Art. 10 Exigences minimales posées aux formateurs
 
-b. Culture générale
-c. Education physique
+Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, let. a et b, OFPr sont remplies par:
 
-120
-40
+- a. les personnes titulaires d’un CFC dans le champ professionnel Enveloppe des édifices justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation qu’elles dispensent;
+- b. les polybâtisseurs CFC justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
+- c. les étancheurs, les couvreurs, les constructeurs de façades, les constructeurs de toitures plates, les monteurs d’échafaudages et les storistes titulaires d’un CFC et justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
+- d. les personnes titulaires d’un CFC dans une profession apparentée et justifiant des connaissances professionnelles requises dans le champ professionnel Enveloppe des édifices de niveau CFC et d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’elles dispensent;
+- e. les personnes titulaires d’un titre correspondant de la formation professionnelle supérieure et justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation qu’elles dispensent.
 
-120
-40
+###### Art. 11 Nombre maximal de personnes en formation
 
-240
-80
+<sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.
 
-Total des périodes d’enseignement
+<sup>2</sup> Une autre personne peut être formée pour chaque professionnel supplémentaire occupé à 100 % ou pour chaque groupe supplémentaire de deux professionnels occupés chacun au moins à 60 %.
 
-360
+<sup>3</sup> Sont réputés professionnels les titulaires d’un certificat fédéral de capacité, d’une attestation fédérale de formation professionnelle dans le domaine de la personne en formation ou d’une qualification équivalente.
 
-360
+<sup>4</sup> Dans des cas particuliers, l’autorité cantonale peut autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
 
-720
+# Section 7 Dossier de formation, rapport de formation et dossier des prestations
 
-2 De légères divergences par rapport au nombre prescrit de périodes d’enseignement
+###### Art. 12 Dossier de formation
 
-par année d’apprentissage au sein d’un domaine de compétences opérationnelles
-sont possibles, en accord avec les autorités cantonales et les organisations du monde
-du travail compétentes.
-3 L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du
+<sup>1</sup> Pendant la formation à la pratique professionnelle, la personne en formation tient un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants concernant les compétences opérationnelles à acquérir.
 
-27 avril 2006 concernant les conditions minimales relatives à la culture générale
-dans la formation professionnelle initiale6.
-4 La
+<sup>2</sup> Au moins une fois par semestre, le formateur contrôle et signe le dossier de formation. Il en discute avec la personne en formation au moins une fois par semestre.
 
-langue d’enseignement est en règle générale la langue nationale du lieu
-d’implantation de l’école.
+###### Art. 13 Rapport de formation
 
-5 L’enseignement
+<sup>1</sup> A la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. A cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
 
-bilingue est recommandé dans la langue nationale du lieu
-d’implantation de l’école et dans une autre langue nationale ou en anglais.
+<sup>2</sup> Le formateur et la personne en formation conviennent si nécessaire de mesures permettant d’atteindre les objectifs de la formation et fixent des délais en conséquence. Ils consignent les décisions et les mesures prises par écrit.
 
-6 Les cantons peuvent admettre d’autres langues d’enseignement.
+<sup>3</sup> A l’issue du délai fixé, le formateur vérifie l’efficacité des mesures prises et fait mention de ses conclusions dans le prochain rapport de formation.
 
-Art. 8
+<sup>4</sup> Si les objectifs liés aux mesures fixées ne sont pas atteints ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
 
-Cours interentreprises
+###### Art. 14 Dossier des prestations fournies à l’école professionnelle
 
-1 Les cours interentreprises comprennent 20 à 22 jours de cours, à raison de 8 heures
+Les écoles professionnelles documentent les prestations de la personne en formation relatives aux domaines de compétences opérationnelles enseignés et à la culture générale, et établissent un bulletin à son intention au terme de chaque semestre.
 
-de cours par jour.
-2 Les jours et les contenus sont répartis sur 6 à 7 cours comme suit:
+# Section 8 Procédures de qualification
 
-6
+###### Art. 15 Admission
 
-6
+Est admise aux procédures de qualification la personne qui a suivi la formation professionnelle initiale:
 
-RS 412.101.241
+- a. conformément à la présente ordonnance;
+- b. dans une institution de formation accréditée par le canton, ou
+- c.
+  dans un autre cadre que celui d’une filière de formation réglementée et qui:
+  - 1. a acquis l’expérience professionnelle nécessaire visée à l’art. 32 OFPr,
+  - 2. a effectué 3 ans au minimum de cette expérience dans le domaine de la profession visée, et
+  - 3. démontre qu’elle satisfait aux exigences de la procédure de qualification.
 
-412.101.222.25
-
-Formation professionnelle initiale des professions du champ
-professionnel Enveloppe des édifices avec AFP. O du SEFRI
-
-1
-
-Cours 1
-Cours 2.1
-Cours 2.2
-Cours 3.1
-Cours 3.2
-
-DCO 1 pour toutes les professions
-DCO 2 pour toutes les professions
-DCO 2 pour toutes les professions
-DCO 3 spécifique à chaque profession
-DCO 3 spécifique à chaque profession
-
-Cours 4
-Cours 5
-Cours 6
-
-DCO 3 spécifique à chaque profession
-DCO 3 spécifique à chaque profession
-DCO 3 spécifique à chaque profession
-Nombre
-de jours
-
-Total
-Total
-
-3
-3
-3
-5
-
-3
-3
-3
-4
-
-3
-3
-3
-3
-
-14
-
-14
-
-13
-
-12
-
-3
-3
-3
-3
-2
-14
-
-3
-5
-
-3
-5
-
-3
-4
-
-8
-
-8
-
-7
-
-4
-5
-9
-
-3
-5
-8
-
-9
-13
-22
-
-9
-13
-22
-
-9
-11
-20
-
-9
-12
-21
-
-9
-16
-22
-
-Praticien en stores
-
-3
-3
-3
-5
-
-Durée
-
-Nombre
-de jours
-2
-
-Praticien en échafaudage
-
-Domaine de compétences opérationnelles
-(DCO)
-
-Praticien en façades
-
-Cours
-
-Praticien en couverture
-
-Année
-
-Praticien en étanchéité
-
-Professions
-
-DCO 1+2 pour toutes les professions
-DCO 3 spécifique à chaque profession
-Nombre
-de jours
-
-3 Aucun cours interentreprises n’a lieu durant le dernier semestre de la formation
-
-professionnelle initiale.
-
-Section 5
-
-Plan de formation
-
-Art. 9
-1 Un plan de formation, édicté par l’organisation du monde du travail compétente et
-
-approuvé par le SEFRI, est disponible au moment de l’entrée en vigueur de la présente ordonnance.
-2 Le plan de formation:
-
-a.
-
-contient le profil de qualification; celui-ci comprend:
-1. le profil de la profession,
-
-7
-
-412.101.222.25
-2.
-3.
-b.
-
-Formation professionnelle
-
-la vue d’ensemble des domaines de compétences opérationnelles et des
-compétences opérationnelles, et
-le niveau d’exigences de la profession;
-
-détaille les contenus de la formation initiale et les dispositions en matière de
-sécurité au travail, de protection de la santé et de protection de l’environnement, et définit quelles compétences opérationnelles sont transmises et
-acquises dans chaque lieu de formation.
-
-3 Le plan de formation est assorti de la liste des instruments servant à promouvoir la
-
-qualité de la formation professionnelle initiale avec indication des sources.7
-
-Section 6
-Exigences minimales posées aux formateurs et nombre maximal de
-personnes en formation dans l’entreprise
-Art. 10
-
-Exigences minimales posées aux formateurs
-
-Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, let. a et b,
-OFPr sont remplies par:
-a.
-
-les personnes titulaires d’un CFC dans le champ professionnel Enveloppe
-des édifices justifiant d’au moins 2 ans d’expérience professionnelle dans le
-domaine de la formation qu’elles dispensent;
-
-b.
-
-les polybâtisseurs CFC justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
-
-c.
-
-les étancheurs, les couvreurs, les constructeurs de façades, les constructeurs
-de toitures plates, les monteurs d’échafaudages et les storistes titulaires d’un
-CFC et justifiant d’au moins 2 ans d’expérience professionnelle dans le
-domaine de la formation qu’ils dispensent;
-
-d.
-
-les personnes titulaires d’un CFC dans une profession apparentée et justifiant des connaissances professionnelles requises dans le champ professionnel Enveloppe des édifices de niveau CFC et d’au moins 3 ans d’expérience
-professionnelle dans le domaine de la formation qu’elles dispensent;
-
-e.
-
-les personnes titulaires d’un titre correspondant de la formation professionnelle supérieure et justifiant d’au moins 2 ans d’expérience professionnelle
-dans le domaine de la formation qu’elles dispensent.
-
-Art. 11
-
-Nombre maximal de personnes en formation
-
-1 Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux forma-
-
-teurs occupés chacun au moins à 60 % peuvent former une personne.
-
-7
-
-8
-
-Nouvelle teneur selon le ch. III 38 de l’O du SEFRI du 24 nov. 2017 concernant la mod.
-d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-
-Formation professionnelle initiale des professions du champ
-professionnel Enveloppe des édifices avec AFP. O du SEFRI
-
-412.101.222.25
-
-2 Une autre personne peut être formée pour chaque professionnel supplémentaire
-
-occupé à 100 % ou pour chaque groupe supplémentaire de deux professionnels
-occupés chacun au moins à 60 %.
-3 Sont réputés professionnels les titulaires d’un certificat fédéral de capacité, d’une
-
-attestation fédérale de formation professionnelle dans le domaine de la personne en
-formation ou d’une qualification équivalente.
-4 Dans des cas particuliers, l’autorité cantonale peut autoriser une entreprise ayant
-
-formé depuis plusieurs années des personnes avec grand succès à dépasser le
-nombre maximal de personnes en formation.
-
-Section 7
-Dossier de formation, rapport de formation et dossier des prestations
-Art. 12
-
-Dossier de formation
-
-1 Pendant la formation à la pratique professionnelle, la personne en formation tient
-
-un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants concernant les compétences opérationnelles à acquérir.
-2 Au moins une fois par semestre, le formateur contrôle et signe le dossier de forma-
-
-tion. Il en discute avec la personne en formation au moins une fois par semestre.
-Art. 13
-
-Rapport de formation
-
-1 A la fin de chaque semestre, le formateur établit un rapport attestant le niveau
-
-atteint par la personne en formation. A cette fin, il se fonde sur les prestations de la
-personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
-2 Le formateur et la personne en formation conviennent si nécessaire de mesures
-
-permettant d’atteindre les objectifs de la formation et fixent des délais en conséquence. Ils consignent les décisions et les mesures prises par écrit.
-3 A l’issue du délai fixé, le formateur vérifie l’efficacité des mesures prises et fait
-
-mention de ses conclusions dans le prochain rapport de formation.
-4 Si les objectifs liés aux mesures fixées ne sont pas atteints ou si les chances de
-
-réussite de la personne en formation sont compromises, le formateur le signale par
-écrit aux parties contractantes et à l’autorité cantonale.
-Art. 14
-
-Dossier des prestations fournies à l’école professionnelle
-
-Les écoles professionnelles documentent les prestations de la personne en formation
-relatives aux domaines de compétences opérationnelles enseignés et à la culture
-générale, et établissent un bulletin à son intention au terme de chaque semestre.
-
-9
-
-412.101.222.25
-
-Formation professionnelle
-
-Section 88
-
-Procédures de qualification
-
-Art. 15
-
-Admission
-
-Est admise aux procédures de qualification la personne qui a suivi la formation
-professionnelle initiale:
-a.
-
-conformément à la présente ordonnance;
-
-b.
-
-dans une institution de formation accréditée par le canton, ou
-
-c.
-
-dans un autre cadre que celui d’une filière de formation réglementée et qui:
-1. a acquis l’expérience professionnelle nécessaire visée à l’art. 32 OFPr,
-2. a effectué 3 ans au minimum de cette expérience dans le domaine de la
-profession visée, et
-3. démontre qu’elle satisfait aux exigences de la procédure de qualification.
-
-Art. 16
-
-Objet
+###### Art. 16 Objet
 
 Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites à l’art. 4 ont été acquises.
-Art. 17
 
-Etendue et organisation de la procédure de qualification avec
-examen final
+###### Art. 17 Etendue et organisation de la procédure de qualification avec examen final
 
-1 La procédure de qualification avec examen final porte sur les compétences opéra-
+<sup>1</sup>
 
-tionnelles dans les domaines de qualification ci-après selon les modalités suivantes:
-a.
+La procédure de qualification avec examen final porte sur les compétences opérationnelles dans les domaines de qualification ci-après selon les modalités suivantes:
 
-travail pratique:
-1. sous la forme d’un travail pratique prescrit (TPP) d’une durée de
-12 heures pour les praticiens en étanchéité, les praticiens en couverture,
-les praticiens en façades et les praticiens en stores. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale.
-La personne en formation doit montrer qu’elle est à même d’exécuter
-les tâches demandées dans les règles de l’art et en fonction des besoins
-et de la situation. Le dossier de formation et les documents relatifs aux
-cours interentreprises peuvent être utilisés comme aides. Ce domaine de
-qualification porte sur les domaines de compétences opérationnelles ciaprès assortis des pondérations suivantes:
-Point
-Domaine de compétences opérationnelles
-d’appréciation
+- a.
+  travail pratique:
+  - 1. sous la forme d’un travail pratique prescrit (TPP) d’une durée de 12 heures pour les praticiens en étanchéité, les praticiens en couverture, les praticiens en façades et les praticiens en stores. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides. Ce domaine de qualification porte sur les domaines de compétences opérationnelles ci-après assortis des pondérations suivantes:
 
-1
+| Point d’appré-ciation | Domaine de compétences opérationnelles | Pondération |
+|---|---|---|
+| 1 | Domaine de compétences opérationnelles 1 (pour toutes les professions) Domaine de compétences opérationnelles 2 (pour toutes les professions) | 50 % |
+| 2 | Domaine de compétences opérationnelles 3 (spécifique à chaque profession) | 50 % |
 
-8
+- 2. sous la forme d’un travail pratique individuel (TPI) d’une durée de 24 à 120 heures pour les praticiens en échafaudage. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides. Ce domaine de qualification porte dans la mesure du possible sur tous les domaines de compétences opérationnelles et englobe les points d’appréciation ci-après assortis des pondérations suivantes:
 
-10
+| Point d’appréciation | Description | Pondération |
+|---|---|---|
+| 1 | Exécution et résultat du travail | 60 % |
+| 2 | Documentation | 10 % |
+| 3 | Présentation | 10 % |
+| 4 | Entretien professionnel | 20 % |
 
-Domaine de compétences opérationnelles 1 (pour toutes les
-professions)
-Domaine de compétences opérationnelles 2 (pour toutes les
-professions)
+- b. connaissances professionnelles d’une durée de 2 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. Il porte sur les domaines de compétences opérationnelles ci-après assortis des pondérations suivantes selon les formes d’examen ci-dessous:
 
-Entre en vigueur le 1er janvier 2019.
+| Point d’appréciation | Domaine de compétences opérationnelles | Forme et durée d’examen | Pondération |
+|---|---|---|---|
+|  |  | écrit |  |
+| 1 | Domaine de compétences opérationnelles 1 (pour toutes les professions) Domaine de compétences opérationnelles 2 (pour toutes les professions) | 60 min | 50 % |
+| 2 | Domaine de compétences opérationnelles 3 (spécifique à chaque profession) | 60 min | 50 % |
 
-Pondération
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
-50 %
+<sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
-412.101.222.25
+###### Art. 18 Conditions de réussite, calcul et pondération des notes
 
-Formation professionnelle initiale des professions du champ
-professionnel Enveloppe des édifices avec AFP. O du SEFRI
+<sup>1</sup>
 
-Point
-Domaine de compétences opérationnelles
-d’appréciation
+La procédure de qualification avec examen final est réussie si:
 
-2
+- a. la note du domaine de qualification «travail pratique» est supérieure ou égale à 4, et
+- b. la note globale est supérieure ou égale à 4.
 
-2.
+<sup>2</sup> La note globale correspond à la moyenne, arrondie à la première décimale, des notes pondérées des domaines de qualification de l’examen final et de la note d’expérience pondérée.
 
-b.
+<sup>3</sup> La note d’expérience correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 4 notes semestrielles de l’enseignement des connaissances professionnelles.
 
-Pondération
+<sup>4</sup>
 
-Domaine de compétences opérationnelles 3 (spécifique à
-chaque profession)
+Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
 
-50 %
+- a. travail pratique: 50 %;
+- b. connaissances professionnelles: 15 %;
+- c. culture générale: 20 %;
+- d. note d’expérience 15 %.
 
-sous la forme d’un travail pratique individuel (TPI) d’une durée de 24 à
-120 heures pour les praticiens en échafaudage. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La
-personne en formation doit montrer qu’elle est à même d’exécuter les
-tâches demandées dans les règles de l’art et en fonction des besoins et
-de la situation. Le dossier de formation et les documents relatifs aux
-cours interentreprises peuvent être utilisés comme aides. Ce domaine de
-qualification porte dans la mesure du possible sur tous les domaines de
-compétences opérationnelles et englobe les points d’appréciation ciaprès assortis des pondérations suivantes:
-Point
-d’appréciation
+###### Art. 19 Répétitions
 
-Description
+<sup>1</sup> La répétition de la procédure de qualification est régie par l’art. 33 OFPr.
 
-1
-2
-3
-4
+<sup>2</sup> Si un domaine de qualification doit être répété, il doit l’être dans sa globalité.
 
-Exécution et résultat du travail
-Documentation
-Présentation
-Entretien professionnel
+<sup>3</sup> Pour les personnes qui répètent l’examen final et qui ne suivent plus l’enseignement des connaissances professionnelles, l’ancienne note d’expérience est prise en compte. Pour les personnes qui suivent à nouveau l’enseignement des connaissances professionnelles pendant 2 semestres au minimum, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.
 
-Pondération
+###### Art. 20 Cas particulier
 
-60 %
-10 %
-10 %
-20 %
+<sup>1</sup> Pour les personnes qui ont suivi la formation préalable hors du cadre de la formation professionnelle initiale réglementée et subi l’examen final régi par la présente ordonnance, il n’y a pas de note d’expérience.
 
-connaissances professionnelles d’une durée de 2 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. Il
-porte sur les domaines de compétences opérationnelles ci-après assortis des
-pondérations suivantes selon les formes d’examen ci-dessous:
-Point
-Domaine de compétences opérationnelles
-d’appréciation
+<sup>2</sup>
 
-Forme et
-durée
-d’examen
+Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
 
-Pondération
+- a. travail pratique: 50 %;
+- b. connaissances professionnelles: 30 %;
+- c. culture générale: 20 %.
 
-écrit
+# Section 9 Certificat et titre
 
-1
+###### Art. 21
 
-2
+<sup>1</sup> La personne qui a réussi une procédure de qualification reçoit l’attestation fédérale de formation professionnelle (AFP).
 
-c.
+<sup>2</sup>
 
-Domaine de compétences opérationnelles 1 (pour
-toutes les professions)
-Domaine de compétences opérationnelles 2 (pour
-toutes les professions)
-Domaine de compétences opérationnelles 3
-(spécifique à chaque profession)
+L’AFP autorise ses titulaires à porter le titre légalement protégé de:
 
-60 min
+- a. «praticienne en étanchéité AFP» / «praticien en étanchéité AFP»;
+- b. «praticienne en couverture AFP» / «praticien en couverture AFP»;
+- c. «praticienne en façades AFP» / «praticien en façades AFP»;
+- d. «praticienne en échafaudage AFP» / «praticien en échafaudage AFP»;
+- e. «praticienne en stores AFP» / «praticien en stores AFP».
 
-50 %
+<sup>3</sup>
 
-60 min
+Si l’AFP a été obtenue par le biais de la procédure de qualification avec examen final, le bulletin de notes mentionne:
 
-50 %
+- a. la note globale;
+- b. les notes de chaque domaine de qualification de l’examen final et, sous réserve de l’art. 20, al. 1, la note d’expérience.
 
-culture générale. Ce domaine de qualification est régi par l’ordonnance du
-SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la
-culture générale dans la formation professionnelle initiale9.
+# Section 10 Développement de la qualité et organisation
 
-2 Dans chaque domaine de qualification, les prestations sont évaluées par au moins
+###### Art. 22 Commission suisse pour le développement de la profession et la qualité de la formation dans le champ professionnel Enveloppe des édifices
 
-deux experts aux examens.
+<sup>1</sup>
 
-9
+La Commission suisse pour le développement de la profession et la qualité de la formation dans le champ professionnel Enveloppe des édifices comprend:
 
-RS 412.101.241
+- a. cinq à sept représentants de l’Association Polybat;
+- b. un représentant du corps des enseignants spécialisés;
+- c. au moins un représentant de la Confédération et au moins un représentant des cantons.
 
-11
+<sup>2</sup> Les régions linguistiques sont représentées équitablement.
 
-412.101.222.25
-Art. 18
+<sup>3</sup> Toutes les professions du champ professionnel Enveloppe des édifices doivent être représentées.
 
-Formation professionnelle
+<sup>4</sup> La commission s’auto-constitue.
 
-Conditions de réussite, calcul et pondération des notes
+<sup>5</sup>
 
-1 La procédure de qualification avec examen final est réussie si:
+Elle est notamment chargée des tâches suivantes:
 
-a.
+- a. examiner régulièrement, au moins tous les 5 ans, l’ordonnance et le plan de formation en fonction des développements économiques, technologiques, écologiques et didactiques; intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale;
+- b. demander à l’organisation du monde du travail compétente de proposer au SEFRI des modifications de l’ordonnance, pour autant que les développements constatés requièrent une adaptation de cette dernière;
+- c. proposer à l’organisation du monde du travail compétente de modifier le plan de formation, pour autant que les développements constatés requièrent une adaptation de ce dernier;
+- d. prendre position sur les instruments de validation des acquis;
+- e. prendre position sur les instruments servant à promouvoir la qualité de la formation professionnelle initiale, en particulier sur les dispositions d’exécution relatives aux procédures de qualification.
 
-la note du domaine de qualification «travail pratique» est supérieure ou égale
-à 4, et
+###### Art. 23 Organe responsable et organisation des cours interentreprises
 
-b.
+<sup>1</sup> L’organe responsable des cours interentreprises est l’Association Polybat.
 
-la note globale est supérieure ou égale à 4.
+<sup>2</sup> Le canton peut, en concertation avec les organisations du monde du travail compétentes, confier l’organisation des cours interentreprises à une autre institution, notamment si la qualité ou l’organisation de ces cours ne peuvent plus être assurées.
 
-2 La note globale correspond à la moyenne, arrondie à la première décimale, des
+<sup>3</sup> Les cantons déterminent l’organisation et le déroulement des cours interentreprises avec l’organe responsable.
 
-notes pondérées des domaines de qualification de l’examen final et de la note
-d’expérience pondérée.
-3 La note d’expérience correspond à la moyenne, arrondie à une note entière ou à
+<sup>4</sup> Les autorités cantonales compétentes ont accès aux cours en tout temps.
 
-une demi-note, des 4 notes semestrielles de l’enseignement des connaissances professionnelles.
-4 Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
+# Section 11 Dispositions finales
 
-a.
+###### Art. 24 Abrogation d’autres actes et révocation d’approbations
 
-travail pratique: 50 %;
+<sup>1</sup> L’ordonnance du SEFRI du 8 novembre 2007 sur la formation professionnelle initiale d’aide-polybâtisseur avec attestation fédérale de formation professionnelle (AFP)[^10] est abrogée.
 
-b.
+<sup>2</sup> L’approbation du plan de formation aide-polybâtisseur AFP du 8 novembre 2007 est révoquée.
 
-connaissances professionnelles: 15 %;
+###### Art. 25 Dispositions transitoires
 
-c.
+<sup>1</sup> Les personnes qui ont commencé leur formation d’aide-polybâtisseur avant le 1<sup>er</sup> janvier 2017 l’achèvent selon l’ancien droit.
 
-culture générale: 20 %;
+<sup>2</sup> Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2020 la procédure de qualification avec examen final d’aide-polybâtisseur verront leurs prestations appréciées selon l’ancien droit.
 
-d.
+###### Art. 26 Entrée en vigueur
 
-note d’expérience 15 %.
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2017, les dispositions de l’al. 2 étant réservées.
 
-Art. 19
+<sup>2</sup> Les dispositions relatives aux procédures de qualification, au certificat et au titre (art. 15 à 21) entrent en vigueur le 1<sup>er</sup> janvier 2019.
 
-Répétitions
-
-1 La répétition de la procédure de qualification est régie par l’art. 33 OFPr.
-2 Si un domaine de qualification doit être répété, il doit l’être dans sa globalité.
-3 Pour les personnes qui répètent l’examen final et qui ne suivent plus l’enseigne-
-
-ment des connaissances professionnelles, l’ancienne note d’expérience est prise en
-compte. Pour les personnes qui suivent à nouveau l’enseignement des connaissances
-professionnelles pendant 2 semestres au minimum, seules les nouvelles notes sont
-prises en compte pour le calcul de la note d’expérience.
-Art. 20
-
-Cas particulier
-
-1 Pour les personnes qui ont suivi la formation préalable hors du cadre de la forma-
-
-tion professionnelle initiale réglementée et subi l’examen final régi par la présente
-ordonnance, il n’y a pas de note d’expérience.
-2 Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
-
-12
-
-a.
-
-travail pratique: 50 %;
-
-b.
-
-connaissances professionnelles: 30 %;
-
-c.
-
-culture générale: 20 %.
-
-Formation professionnelle initiale des professions du champ
-professionnel Enveloppe des édifices avec AFP. O du SEFRI
-
-Section 910
-
-412.101.222.25
-
-Certificat et titre
-
-Art. 21
-1 La personne qui a réussi une procédure de qualification reçoit l’attestation fédérale
-
-de formation professionnelle (AFP).
-2 L’AFP autorise ses titulaires à porter le titre légalement protégé de:
-
-a.
-
-«praticienne en étanchéité AFP» / «praticien en étanchéité AFP»;
-
-b.
-
-«praticienne en couverture AFP» / «praticien en couverture AFP»;
-
-c.
-
-«praticienne en façades AFP» / «praticien en façades AFP»;
-
-d.
-
-«praticienne en échafaudage AFP» / «praticien en échafaudage AFP»;
-
-e.
-
-«praticienne en stores AFP» / «praticien en stores AFP».
-
-3 Si l’AFP a été obtenue par le biais de la procédure de qualification avec examen
-
-final, le bulletin de notes mentionne:
-a.
-
-la note globale;
-
-b.
-
-les notes de chaque domaine de qualification de l’examen final et, sous
-réserve de l’art. 20, al. 1, la note d’expérience.
-
-Section 10
-
-Développement de la qualité et organisation
-
-Art. 22
-
-Commission suisse pour le développement de la profession et la
-qualité de la formation dans le champ professionnel Enveloppe des
-édifices
-
-1 La Commission suisse pour le développement de la profession et la qualité de la
-
-formation dans le champ professionnel Enveloppe des édifices comprend:
-a.
-
-cinq à sept représentants de l’Association Polybat;
-
-b.
-
-un représentant du corps des enseignants spécialisés;
-
-c.
-
-au moins un représentant de la Confédération et au moins un représentant
-des cantons.
-
-2 Les régions linguistiques sont représentées équitablement.
-3 Toutes les professions du champ professionnel Enveloppe des édifices doivent être
-
-représentées.
-4 La commission s’auto-constitue.
-5 Elle est notamment chargée des tâches suivantes:
-
-a.
-
-10
-
-examiner régulièrement, au moins tous les 5 ans, l’ordonnance et le plan de
-formation en fonction des développements économiques, technologiques,
-Entre en vigueur le 1er janvier 2019.
-
-13
-
-412.101.222.25
-
-Formation professionnelle
-
-écologiques et didactiques; intégrer, le cas échéant, de nouveaux aspects
-organisationnels de la formation professionnelle initiale;
-b.
-
-demander à l’organisation du monde du travail compétente de proposer au
-SEFRI des modifications de l’ordonnance, pour autant que les développements constatés requièrent une adaptation de cette dernière;
-
-c.
-
-proposer à l’organisation du monde du travail compétente de modifier le
-plan de formation, pour autant que les développements constatés requièrent
-une adaptation de ce dernier;
-
-d.
-
-prendre position sur les instruments de validation des acquis;
-
-e.
-
-prendre position sur les instruments servant à promouvoir la qualité de la
-formation professionnelle initiale, en particulier sur les dispositions d’exécution relatives aux procédures de qualification.
-
-Art. 23
-
-Organe responsable et organisation des cours interentreprises
-
-1 L’organe responsable des cours interentreprises est l’Association Polybat.
-2 Le canton peut, en concertation avec les organisations du monde du travail compé-
-
-tentes, confier l’organisation des cours interentreprises à une autre institution,
-notamment si la qualité ou l’organisation de ces cours ne peuvent plus être assurées.
-3 Les cantons déterminent l’organisation et le déroulement des cours interentreprises
-
-avec l’organe responsable.
-4 Les autorités cantonales compétentes ont accès aux cours en tout temps.
-
-Section 11
-
-Dispositions finales
-
-Art. 24
-
-Abrogation d’autres actes et révocation d’approbations
-
-1 L’ordonnance du SEFRI du 8 novembre 2007 sur la formation professionnelle
-
-initiale d’aide-polybâtisseur avec attestation fédérale de formation professionnelle
-(AFP)11 est abrogée.
-2 L’approbation du plan de formation aide-polybâtisseur AFP du 8 novembre 2007
-
-est révoquée.
-Art. 25
-
-Dispositions transitoires
-
-1 Les personnes qui ont commencé leur formation d’aide-polybâtisseur avant le
-
-1er janvier 2017 l’achèvent selon l’ancien droit.
-2 Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2020
-
-la procédure de qualification avec examen final d’aide-polybâtisseur verront leurs
-prestations appréciées selon l’ancien droit.
-
-11
-
-14
-
-[RO 2007 7039]
-
-Formation professionnelle initiale des professions du champ
-professionnel Enveloppe des édifices avec AFP. O du SEFRI
-
-Art. 26
-
-412.101.222.25
-
-Entrée en vigueur
-
-1 La présente ordonnance entre en vigueur le 1er janvier 2017, les dispositions de
-
-l’al. 2 étant réservées.
-2 Les dispositions relatives aux procédures de qualification, au certificat et au titre
-
-(art. 15 à 21) entrent en vigueur le 1er janvier 2019.
-
-15
-
-412.101.222.25
-
-16
-
-Formation professionnelle
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: RS 412.10
+[^3]: RS 412.101
+[^4]: RS 822.115
+[^5]: Nouvelle teneur selon le ch. I 168 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^6]: Nouvelle teneur selon le ch. II 168 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^7]: RS 412.101.241
+[^8]: Nouvelle teneur selon le ch. III 38 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^9]: RS 412.101.241
+[^10]: [RO 2007 7039]
