@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.131"
 title: "Verordnung FIND über den Bezug der Steuerforderungen"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/27285/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/27288/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5892"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 631.131
 Ordonnance DFIN relative à la perception des créances
 fiscales
-du 07.11.2014 (version entrée en vigueur le 01.01.2018)
+du 07.11.2014 (version entrée en vigueur le 01.01.2019)
 
 La Direction des finances
 Vu les articles 201 et suivants de la loi du 6 juin 2000 sur les impôts canto naux directs (LICD);
@@ -37,7 +37,7 @@ Le taux de l'intérêt moratoire est fixé à 3,0 %.
 Art. 2
 Intérêt rémunératoire sur les acomptes
 1
-Le taux de l'intérêt rémunératoire bonifié sur les acomptes payés de manière anticipée est fixé à 0,05 %.
+Le taux de l'intérêt rémunératoire bonifié sur les acomptes payés de manière anticipée est fixé à 0 %.
 2
 Pour les acomptes, les taux sont appliqués à partir des dates des échéances
 moyennes.
@@ -109,7 +109,6 @@ Cette ordonnance entre en vigueur le 1 er janvier 2015.
 631.131
 
 Perception des créances fiscales – O
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
@@ -118,14 +117,17 @@ Elément touché
 07.11.2014
 14.12.2016
 15.12.2017
+12.12.2018
 
 Acte
 Art. 2
 Art. 2
+Art. 2 al. 1
 
 Type de
 modification
 acte de base
+modifié
 modifié
 modifié
 
@@ -134,6 +136,7 @@ vigueur
 01.01.2015
 01.01.2017
 01.01.2018
+01.01.2019
 
 Source (ROF depuis 2002)
 
@@ -142,22 +145,26 @@ vigueur
 01.01.2015
 01.01.2017
 01.01.2018
+01.01.2019
 
 Source (ROF depuis 2002)
 
 2014_082
 2016_168
 2017_115
+2018_120
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 2
 Art. 2
+Art. 2 al. 1
 
 Type de
 modification
 acte de base
+modifié
 modifié
 modifié
 
@@ -165,9 +172,11 @@ Adoption
 07.11.2014
 14.12.2016
 15.12.2017
+12.12.2018
 
 4
 
 2014_082
 2016_168
 2017_115
+2018_120
