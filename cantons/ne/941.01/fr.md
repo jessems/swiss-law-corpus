@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.01"
 title: "Loi sur la police du commerce"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/62456/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/62457/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11801"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la police du commerce (LPCom)
 
 Etat au
 er
-1 janvier 2017
+1 janvier 2019
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 5, alinéa 1, lettres b, e, f et h, 26 et 33 de la Constitution de la
@@ -410,11 +410,15 @@ francs.
 
 Le Conseil d'Etat peut réduire les minima et la redevance fixe si le commerce
 n'est qu'occasionnel.
-2. exemption
+2. exceptions
 
-Art. 23 Pour la vente de leur production de vin, les producteurs du canton
-sont exemptés de redevance.
+Art. 233) 1Pour la vente de leur production de boissons fermentées, les
+producteurs du canton sont exemptés de redevance.
+2
 
+Pour la vente de leur production de boissons spiritueuses, les producteurs du
+canton paient une redevance au sens de l’article 22, alinéa 1, lettre a, au taux
+réduit de 1%.
 3. taxation
 
 Art. 24 1L'assujetti est tenu de déclarer au service le chiffre d'affaires soumis
@@ -436,6 +440,18 @@ Loteries:
 Art. 26 Sont autorisés les loteries et paris professionnels conformes au droit
 fédéral y compris les tombolas et lotos.
 
+2)
+3)
+
+6
+
+er
+
+Teneur selon L du 2 décembre 2014 (FO 2014 N° 51) avec effet au 1 janvier 2015
+er
+Teneur selon L du 26 juin 2018 (FO 2018 N° 28) avec effet au 1 janvier 2019
+
+941.01
 2. conventions
 intercantonales
 
@@ -443,15 +459,6 @@ Art. 27 1Le Conseil d'Etat est habilité à conclure avec d'autres cantons des
 conventions ayant notamment pour but:
 a) de coordonner la politique des cantons en matière d'autorisation de grandes
 loteries;
-2)
-
-6
-
-er
-
-Teneur selon L du 2 décembre 2014 (FO 2014 N° 51) avec effet au 1 janvier 2015
-
-941.01
 b) de définir comme grandes loteries celles dont la valeur d'émission dépasse
 100.000 francs;
 c) d'organiser une péréquation des bénéfices d'exploitation des grandes
@@ -498,7 +505,7 @@ organes des grandes loteries.
 Jeux
 
 Art. 30 1Les appareils à sous servant aux jeux d’adresse, au sens de la Loi
-fédérale sur les jeux de hasard et les maisons de jeux, du 18 décembre 19983),
+fédérale sur les jeux de hasard et les maisons de jeux, du 18 décembre 19984),
 et permettant des gains d’argent ou en nature, ne sont autorisés qu'à l'intérieur
 des maisons de jeu.
 2
@@ -513,6 +520,13 @@ itinérant
 
 Art. 31 1Le commerce itinérant ne peut être exercé que durant les heures
 d'ouverture des magasins ou lors de manifestations sur le domaine public.
+4)
+
+RS 935.52
+
+7
+
+941.01
 2
 
 Le commerce itinérant est soumis aux dispositions concernant l'utilisation du
@@ -521,13 +535,6 @@ domaine public.
 
 Les propriétaires et locataires de bien-fonds peuvent y interdire l'exercice du
 commerce itinérant.
-3)
-
-RS 935.52
-
-7
-
-941.01
 Collectes
 
 Art. 32 Le Conseil d'Etat peut conférer à des organismes privés le droit
@@ -606,15 +613,15 @@ munitions
 Art. 41 La police neuchâteloise est l'autorité compétente pour autoriser le
 commerce d'armes et de munitions.
 
+8
+
+941.01
 Métaux précieux
 
 Art. 42 Le Conseil d'Etat peut créer des bureaux de contrôle des métaux
 précieux et des ouvrages en métaux précieux ou autoriser la création de tels
 bureaux.
 
-8
-
-941.01
 Indication des prix
 
 Art. 43
@@ -648,7 +655,7 @@ Inspection et
 prélèvement
 d’échantillons
 
-Art. 454) 1Dans l’accomplissement de leur tâche, les agents du service et
+Art. 455) 1Dans l’accomplissement de leur tâche, les agents du service et
 de la police ont accès, pendant les heures d’exploitation usuelles, aux biensfonds, exploitations, locaux et véhicules.
 2
 
@@ -659,7 +666,7 @@ b) requérir la production de pièces;
 c) prélever des échantillons.
 3
 
-Les dispositions du Code de procédure pénale suisse5) sont réservées.
+Les dispositions du Code de procédure pénale suisse6) sont réservées.
 
 Mesures
 
@@ -685,6 +692,17 @@ requise ou une infraction grave à la présente loi, la police peut procéder
 d'office à la fermeture des locaux ou à l'enlèvement d'installations et apposer
 les scellés; le service notifie une décision écrite dans les cinq jours.
 
+5)
+6)
+
+er
+
+Teneur selon L du 30 août 2016 (RSN 941.70; FO 2016 N° 37) avec effet au 1 janvier 2017
+RS 312.0
+
+9
+
+941.01
 Responsabilité du
 titulaire
 d'autorisation
@@ -696,18 +714,6 @@ leurs tâches et de fournir les renseignements nécessaires.
 
 Le titulaire répond administrativement des actes commis par les membres de
 son personnel ou par ses auxiliaires.
-4)
-5)
-
-er
-
-Teneur selon L du 30 août 2016 (RSN 941.70; FO 2016 N° 37) avec effet au 1 janvier 2017
-RS 312.0
-
-9
-
-941.01
-
 Droits éludés
 
 Art. 49 1Les redevances, émoluments et autres droits éludés pour une
@@ -725,7 +731,7 @@ Recours
 Art. 50 Les décisions rendues par le service en application des législations
 fédérales et cantonales peuvent faire l'objet d'un recours au département puis
 au Tribunal cantonal, conformément à loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19796).
+administratives (LPJA), du 27 juin 19797).
 
 CHAPITRE 12
 Dispositions pénales
@@ -761,6 +767,13 @@ a) au département, lorsqu'elle concerne l'application du droit cantonal;
 b) au Conseil communal intéressé, lorsqu'elle concerne l'application du droit
 communal.
 
+7)
+
+10
+
+RSN 152.130
+
+941.01
 CHAPITRE 13
 Dispositions transitoires et finales
 Autorisations
@@ -769,14 +782,6 @@ délivrées
 Art. 54 1Les autorisations délivrées avant l'entrée en vigueur de la présente
 loi restent valables pour autant qu'elles respectent les exigences de la
 présente loi.
-
-6)
-
-10
-
-RSN 152.130
-
-941.01
 2
 
 Si tel n'est pas le cas, le service invite le titulaire à déposer une nouvelle
@@ -802,12 +807,12 @@ l’entrée en vigueur de la présente loi.
 Abrogation
 
 Art. 56 Sont abrogées:
-a) la loi sur la police du commerce, du 30 septembre 19917);
-b) la loi sur les collectes, du 30 septembre 19918),
+a) la loi sur la police du commerce, du 30 septembre 19918);
+b) la loi sur les collectes, du 30 septembre 19919),
 c) la loi concernant l'exécution de la loi fédérale, du 8 juin 1923, sur les loteries
-et les paris professionnels (LE-LFLot), du 19 mai 19249),
-d) la loi concernant la profession de maître coiffeur, du 18 novembre 194210),
-e) l'article 50, alinéa 5, de la loi de la loi de santé (LS), du 6 février 199511).
+et les paris professionnels (LE-LFLot), du 19 mai 192410),
+d) la loi concernant la profession de maître coiffeur, du 18 novembre 194211),
+e) l'article 50, alinéa 5, de la loi de la loi de santé (LS), du 6 février 199512).
 
 Référendum,
 exécution,
@@ -827,16 +832,16 @@ fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 1er décembre 2014.
 L'entrée en vigueur est fixée avec effet au 1er janvier 2015.
 
-7)
+8)
 
 RLN XVI 559
 RLN XVI 582
-9)
-RLN I 451
 10)
-RLN I 782
+RLN I 451
 11)
+RLN I 782
+12)
 FO 1995 N° 14
-8)
+9)
 
 11
