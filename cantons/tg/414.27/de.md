@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "414.27"
 title: "Personalreglement der Pädagogischen Hochschule Thurgau"
 lang: "de"
-version: "2014-12-13"
-source: "https://www.lexfind.ch/tolv/181173/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/181179/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32127"
 format: "pdf"
 ---
@@ -12,43 +12,47 @@ format: "pdf"
 414.27
 
 Personalreglement der Pädagogischen Hochschule Thurgau
-vom 22. Februar 2010 (Stand 13. Dezember 2014)
+vom 3. September 2018 (Stand 1. Januar 2019)
 
 1. Allgemeines
 § 1
 Geltungsbereich
-1 Dieses Reglement legt die Anstellungsbedingungen für öffentlichrechtlich angestellte Mitarbeiter und Mitarbeiterinnen der Pädagogischen Hochschule Thurgau
-fest.
+1 Dieses Reglement legt die Anstellungsbedingungen der an der Pädagogischen
+Hochschule Thurgau tätigen Mitarbeiter und Mitarbeiterinnen fest.
 2 Mitarbeiter und Mitarbeiterinnen sind namentlich:
 1.
 Rektor oder Rektorin;
 2.
 Verwaltungsdirektor oder Verwaltungsdirektorin;
 3.
-Prorektoren oder Prorektorinnen;
+Prorektoren und Prorektorinnen;
 4.
-Dozenten oder Dozentinnen;
+Dozenten und Dozentinnen;
 5.
 Lehrbeauftragte;
 6.
-Wissenschaftliche Mitarbeiter oder Mitarbeiterinnen;
+Wissenschaftliche Mitarbeiter und Mitarbeiterinnen;
 7.
-Wissenschaftliche Assistenten oder Assistentinnen;
+Wissenschaftliche Assistenten und Assistentinnen;
 8.
-administratives und technisches Personal;
+Fachpersonal;
 9.
-Betriebspersonal;
-10. Lernende.
+Lernende;
+10. Praktikanten und Praktikantinnen.
 § 2
 Ergänzendes Recht
 1 Enthält das Reglement keine Regelung, gelten sinngemäss:
 1.
-die Bestimmungen der Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals1), ausser die §§ 9, 10 und 28,
+die Bestimmungen der Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals (RSV)1), ausser die §§ 9 und 10 sowie 65a,
 2.
-die §§ 6-29 der Verordnung des Grossen Rates über die Besoldung des Staatspersonals2) sowie
+die §§ 6 – 29 der Verordnung des Grossen Rates über die Besoldung des
+Staatspersonals (BesVO)2) sowie
 3.
-die §§ 4-65 der Verordnung des Regierungsrates zur Besoldungsverordnung 3).
-2 Unter Vorbehalt der Bestimmungen in diesem Reglement und im Tertiärbildungsgesetz4) werden Kompetenzen, Rechte und Pflichten gemäss den in Absatz 1 genannten Erlassen wie folgt wahrgenommen:
+die §§ 4 – 65 der Verordnung des Regierungsrates zur Besoldungsverordnung
+(RRV BesVO)3).
+2 Unter Vorbehalt der Bestimmungen dieses Reglements und des Gesetzes über die
+tertiäre Bildung (Tertiärbildungsgesetz) 4) werden Kompetenzen sowie Rechte und
+Pflichten gemäss den in Absatz 1 genannten Erlassen wie folgt wahrgenommen:
 1.
 jene des Kantons durch die Pädagogische Hochschule;
 1)
@@ -66,47 +70,46 @@ jene des Kantons durch die Pädagogische Hochschule;
 1
 
 414.27
+2.
+3.
+4.
 
 Personalreglement PHTG
 
-2.
-3.
+jene des Regierungsrates oder des Departementes durch den Hochschulrat;
+jene der Amts-, Betriebs- oder Anstaltsleiter und -leiterinnen durch die Hochschulleitung;
+jene der Lohnzahlungsstelle, des Lohnbüros und des Personalamts durch die
+Verwaltungsdirektion.
 
-jene des Regierungsrates oder des Departementes durch den Schulrat;
-jene der Amts-, Betriebs- oder Anstaltsleiter oder -leiterinnen durch die Schulleitung;
-4.
-jene der Lohnzahlungsstelle und des Lohnbüros durch den Verwaltungsdirektor oder die Verwaltungsdirektorin.
-3 Die Kompetenzen des Personalamtes gehen in der allgemeinen Controllingbefugnis
-des Schulrates auf.
 § 3
-Delegation von Kompetenzen, Rechten und Pflichten
-1 Sind Kompetenzen, Rechte und Pflichten durch ein Organ mit mehreren Personen
-wahrzunehmen, können sie von diesem einzelnen Mitgliedern oder einem Ausschuss
-zugewiesen werden.
-§ 4
 Allgemeine Personalführung
 1 Unter Vorbehalt abweichender Bestimmungen ist für die allgemeine Personalfüh rung zuständig:
 1.
-der Schulrat gegenüber dem Rektor oder der Rektorin;
+der Hochschulrat gegenüber dem Rektor oder der Rektorin;
 2.
-der Rektor oder die Rektorin gegenüber den übrigen Mitgliedern der Schulleitung;
+der Rektor oder die Rektorin gegenüber den übrigen Mitgliedern der Hochschulleitung;
 3.
-die übrigen Mitglieder der Schulleitung gegenüber allen in ihrem sachlichen
-Zuständigkeitsbereich tätigen Mitarbeitern und Mitarbeiterinnen; in Zweifelsfällen weist die Schulleitung die Zuständigkeit einem Mitglied zu.
+der Rektor oder die Rektorin und die übrigen Mitglieder der Hochschulleitung
+gegenüber allen in ihrem Führungsbereich tätigen Mitarbeitern und Mitarbeiterinnen; in begründeten Fällen kann die Hochschulleitung die Zuständigkeit
+einem Mitglied der Hochschulleitung oder einer Führungsperson mit höchster
+Funktionszulage zuweisen.
+§ 4
+Hochschulleitung
+1 Die Hochschulleitung besteht aus dem Rektor oder der Rektorin, Prorektoren und
+Prorektorinnen und einem Verwaltungsdirektor oder einer Verwaltungsdirektorin.
 § 5
-Schulleitung
-1 Die Schulleitung besteht aus dem Rektor oder der Rektorin, Prorektoren oder Prorektorinnen und einem Verwaltungsdirektor oder einer Verwaltungsdirektorin.
+Dozenten und Dozentinnen sowie Lehrbeauftragte
+1 Dozenten und Dozentinnen sowie Lehrbeauftragte übernehmen in selbstverantwortlicher Weise Lehrverpflichtungen in Aus- und Weiterbildung, Verpflichtungen
+in der Forschung oder Aufträge im Bereich Dienstleistungen. Sie können in mehreren Leistungsbereichen tätig sein.
+2 Sonderaufträge heben den Status als Dozent oder Dozentin sowie als Lehrbeauftragter oder Lehrbeauftragte nicht auf.
 § 6
-Dozent oder Dozentin
-1 Als Dozent oder Dozentin gilt, wer im Rahmen einer unbefristeten Anstellung in
-selbstverantwortlicher Weise Lehrverpflichtungen nachzugehen hat oder sich in
-selbstverantwortlicher Weise mit Forschung beschäftigt. *
-2 Sonderaufträge heben den Status als Dozent oder Dozentin nicht auf.
+Wissenschaftliche Mitarbeiter und Mitarbeiterinnen
+1 Wissenschaftliche Mitarbeiter und Mitarbeiterinnen unterstützen die Lehre in Ausund Weiterbildung, die Forschung und den Bereich Dienstleistungen.
+2 Sie können die Möglichkeit erhalten, während eines Teilpensums ihrer Anstellung
+eine wissenschaftliche Qualifikationsarbeit zu verfassen.
 § 7
-Lehrbeauftragte
-1 Lehrbeauftragte übernehmen befristete Lehrverpflichtungen in Lehre und Weiterbildung. Sie können in weiteren Leistungsbereichen der Hochschule mitwirken.
-2 Für Lehrbeauftragte gelten bei der Anstellung die gleichen Voraussetzungen wie
-für Dozenten und Dozentinnen.
+Wissenschaftliche Assistenten und Assistentinnen
+1 Wissenschaftliche Assistenten und Assistentinnen unterstützen Dozenten und Dozentinnen sowie Lehrbeauftragte in definierten Projekten und Aufträgen.
 
 2
 
@@ -114,40 +117,42 @@ Personalreglement PHTG
 
 414.27
 
-Lehrbeauftragte können wiederholt befristet angestellt werden. Ohne Unterbruch
-können Lehrbeauftragte längstens sechs Jahre angestellt werden.
-3
+Sie können die Möglichkeit erhalten, während eines Teilpensums ihrer Anstellung
+eine wissenschaftliche Qualifikationsarbeit zu verfassen.
+2
 
+2. Entstehung und Beendigung des Anstellungsverhältnisses
 § 8
-Wissenschaftliche Mitarbeiter und Mitarbeiterinnen
-1 Wissenschaftliche Mitarbeiter und Mitarbeiterinnen unterstützen hauptsächlich Tätigkeiten in der Forschung. Sie können in weiteren Leistungsbereichen der Hochschule mitwirken.
-2 Wissenschaftliche Mitarbeiter und Mitarbeiterinnen verfügen über einen Hochschulabschluss auf Masterstufe beziehungsweise über einen gleichwertigen Abschluss.
-3 Sie können die Möglichkeit erhalten, während eines Teilpensums ihrer Anstellung
-eine wissenschaftliche Qualifikationsarbeit zu schreiben.
-4 Die Anstellung ist in der Regel an die Verfügbarkeit von Drittmitteln gebunden.
-§ 9
-Wissenschaftliche Assistenten und Assistentinnen
-1 Wissenschaftliche Assistenten und Assistentinnen unterstützen Dozenten und Dozentinnen in definierten Projekten und Aufträgen.
-2 Wissenschaftliche Assistenten und Assistentinnen verfügen über eine der Aufgabe
-angemessene wissenschaftliche Qualifikation.
-3 Sie können die Möglichkeit erhalten, während eines Teilpensums ihrer Anstellung
-eine wissenschaftliche Qualifikationsarbeit zu schreiben.
-4 Die Anstellung ist in der Regel befristet. Die Schulleitung erlässt ergänzende Richtlinien.
-
-2. Entstehung und Beendigung des Arbeitsverhältnisses
-§ 10
 Stellenausschreibung
-1 Stellen sind in der Regel öffentlich auszuschreiben
+1 Stellen sind in der Regel öffentlich auszuschreiben.
 2 Auf eine Ausschreibung kann namentlich verzichtet werden bei der Besetzung von
 Dauerstellen mit bisher befristet beschäftigtem Personal, in dringenden Fällen oder
-bei der Einsetzung von Dozenten oder Dozentinnen auf dem Berufungsweg.
-§ 11
+bei der Einsetzung von Dozenten und Dozentinnen auf dem Berufungsweg.
+§ 9
 Rechtsnatur, Form
 1 Das Anstellungsverhältnis ist öffentlichrechtlicher Natur.
-2 Anstellung und Kündigung sowie weitere Anordnungen im Sinne von § 4 des Gesetzes über die Verwaltungsrechtspflege 1) erfolgen in Form eines Entscheides.
+2 Anstellung und Kündigung sowie weitere Anordnungen im Sinne von § 4 des Gesetzes über die Verwaltungsrechtspflege (VRG) 1) erfolgen in Form eines Entscheides.
+3 Die Anstellungsbedingungen von Praxislehrpersonen sowie Mentoren und Mentorinnen richten sich nach den §§ 48 ff. RRV BesVO2).
+§ 10
+Zuständigkeit
+1 Die Mitglieder der Hochschulleitung werden vom Hochschulrat angestellt.
+2 Dozenten und Dozentinnen, Lehrbeauftragte, wissenschaftliche Mitarbeiter und
+Mitarbeiterinnen und wissenschaftliche Assistenten und Assistentinnen werden auf
+Antrag des verantwortlichen Mitgliedes der Hochschulleitung vom Rektor oder der
+Rektorin angestellt.
+3 Das übrige Personal wird auf Antrag des oder der Personalverantwortlichen vom
+zuständigen Mitglied der Hochschulleitung angestellt.
+4 Die Anstellungskompetenz beinhaltet auch die Zuständigkeit zur Beendigung des
+Anstellungsverhältnisses.
+§ 11
+Voraussetzungen für Dozenten und Dozentinnen
+1 Dozenten und Dozentinnen verfügen über einen Hochschulabschluss im zu unterrichtenden Fachgebiet, über hochschuldidaktische Qualifikationen sowie in der Regel über ein Lehrdiplom und Unterrichtserfahrung.
+
 1)
+2)
 
 170.1
+177.223
 
 3
 
@@ -155,77 +160,79 @@ Rechtsnatur, Form
 
 Personalreglement PHTG
 
-In betrieblich ausgewiesenen Fällen, namentlich für Praxispersonen oder für Mentoren sowie Mentorinnen, können Verträge abgeschlossen werden. Es kann von diesem Reglement abgewichen werden, insbesondere durch Bezeichnung des Obligationenrechts2) als Vereinbarungsrahmen.
-3
+Die Hochschulleitung kann ergänzende Regelungen erlassen. Sie entscheidet über
+die Gleichwertigkeit von Abschlüssen. Im Übrigen entscheidet der Rektor oder die
+Rektorin.
+2
 
 § 12
-Anstellung
-1 Die Mitglieder der Schulleitung werden vom Schulrat angestellt, andere Mitarbeiter und Mitarbeiterinnen auf Antrag des verantwortlichen Mitgliedes der Schulleitung vom Rektor oder der Rektorin.
-2 Die Anstellungskompetenz beinhaltet auch die Zuständigkeit betreffend die Beendigung des Anstellungsverhältnisses.
+Voraussetzungen für Lehrbeauftragte
+1 Für Lehrbeauftragte gelten bei der Anstellung in der Regel die gleichen Voraussetzungen wie für Dozenten und Dozentinnen.
+2 Die Hochschulleitung erlässt ergänzende Regelungen.
 § 13
-Anstellungsvoraussetzungen für Dozenten und Dozentinnen *
-1 Dozenten und Dozentinnen verfügen über einen schweizerisch anerkannten Hochschulabschluss im zu unterrichtenden Fachgebiet sowie über hochschuldidaktische
-Qualifikationen. *
-2 In den Studiengängen Sekundarstufe I und II verfügen die Dozenten und Dozentinnen für Fachdidaktik darüber hinaus entweder über eine Promotion in Fachdidaktik
-oder über ein Lehrdiplom für die Zielstufe und mehrjährige Unterrichtserfahrung.
-3 In den Studiengängen Vorschulstufe und Primarstufe verfügen die Dozenten und
-Dozentinnen in der Regel über ein Lehrdiplom und Unterrichtserfahrung. Vom
-Hochschul- oder gleichwertigen Abschluss kann insbesondere in den Bereichen Stufen- und Fachdidaktik abgewichen werden, sofern die fachliche Eignung auf andere
-Weise, insbesondere durch mehrjährige erfolgreiche Berufserfahrung im Fachgebiet,
-nachgewiesen wird.
-4 … *
-5 Die Praxislehrpersonen verfügen über ein Lehrdiplom für die Zielstufe sowie über
-eine erfolgreiche mehrjährige Berufserfahrung. Sie werden für ihre Aufgabe ausgebildet.
-6 Die Schulleitung kann ergänzende Richtlinien erlassen und entscheidet über die
-Gleichwertigkeit von Abschlüssen. Im Übrigen entscheidet der Rektor oder die Rektorin.
+Voraussetzungen für Wissenschaftliche Mitarbeiter und Mitarbeiterinnen
+1 Wissenschaftliche Mitarbeiter und Mitarbeiterinnen verfügen über einen Hochschulabschluss auf Masterstufe.
+2 Die Anstellung ist in der Regel an die Verfügbarkeit von Drittmitteln gebunden.
+3 Die Hochschulleitung erlässt ergänzende Regelungen.
 § 14
-Anstellungsvoraussetzungen für Personen mit Forschungsverpflichtung
-1 Personen mit Forschungsverpflichtung verfügen in der Regel über einen schweizerisch anerkannten Hochschulabschluss oder einen gleichwertigen Abschluss im
-Fachgebiet, in dem sie tätig sind.
-
-2)
+Voraussetzungen für Wissenschaftliche Assistenten und Assistentinnen
+1 Wissenschaftliche Assistenten und Assistentinnen verfügen über eine den Aufgaben
+angemessene wissenschaftliche Qualifikation.
+2 Die Hochschulleitung erlässt ergänzende Regelungen.
+§ 15
+Voraussetzungen für Praxislehrpersonen
+1 Die Praxislehrpersonen verfügen über ein Lehrdiplom der jeweiligen Schulstufe, mehrjährige Unterrichtserfahrung sowie eine entsprechende Weiterbildung.
+§ 16
+Beginn und Dauer des Anstellungsverhältnisses
+1 Der Beginn der Anstellung ist im Anstellungsentscheid festzuhalten.
+2 Wo nichts anderes geregelt ist, können Anstellungen befristet oder unbefristet erfolgen.
+3 Befristete Anstellungsverhältnisse sind für nachfolgende Mitarbeiter und Mitarbeiterinnen wie folgt möglich:
+1.
+Fachpersonal und die Mitglieder der Hochschulleitung: Befristete Anstellungsverhältnisse sind insbesondere bei zeitlich eingrenzbaren Projekten, zur
+Überbrückung von ausserordentlichem Arbeitsanfall oder längeren Absenzen
+vorzusehen. Ein befristetes Anstellungsverhältnis ist grundsätzlich für längstens zwei Jahre zulässig.
 
 4
 
-SR 220
-
 Personalreglement PHTG
+
+2.
+
+3.
 
 414.27
 
-Die Schulleitung kann ergänzende Richtlinien erlassen und entscheidet über die
-Gleichwertigkeit von Abschlüssen. Im Übrigen entscheidet der Rektor oder die Rektorin.
-2
+Lehrbeauftragte werden für die Dauer von mindestens einem Semester befristet angestellt. Ohne Unterbruch können Lehrbeauftragte mit einem durchschnittlichen Pensum von mindestens 20 % längstens sechs Jahre angestellt
+werden. Lehrbeauftragte mit einem durchschnittlichen Pensum von weniger
+als 20 % können länger als sechs Jahre befristet angestellt werden. Die Hochschulleitung erlässt ergänzende Regelungen.
+Wissenschaftliche Mitarbeiter und Mitarbeiterinnen sowie Wissenschaftliche
+Assistenten und Assistentinnen werden befristet angestellt. Ohne Unterbruch
+können sie während längstens sechs Jahren angestellt werden.
 
-§ 15
-Beginn
-1 Der Beginn der Anstellung ist im Anstellungsentscheid festzuhalten.
-2 Für Personen, die mit Anstellungsbeginn semestergebundenen Lehrverpflichtungen
-nachzugehen haben, gibt es keine Probezeit.
-3 Für andere Mitarbeiter oder Mitarbeiterinnen richtet sich die Probezeit nach den
-Bestimmungen der Verordnung des Regierungsrates über die Rechtsstellung des
-Staatspersonals1).
-§ 16
-Dauer
-1 Die Anstellungen können befristet oder unbefristet erfolgen.
-2 Die Anstellung erfolgt grundsätzlich befristet für Personen mit Lehrverpflichtung,
-solange sie die Anstellungsvoraussetzungen nicht erfüllen sowie bei fehlender oder
-geringer Unterrichtserfahrung.
 § 17
-Stellenbeschrieb
-1 Mitarbeiter oder Mitarbeiterinnen erhalten einen Stellenbeschrieb. Berufsaufträge,
-Pflichtenhefte oder Leistungsvorgaben können diesen teilweise oder ganz ersetzen.
+Probezeit
+1 Für Dozenten und Dozentinnen sowie für Lehrbeauftragte gilt keine Probezeit.
+2 Die Probezeit für Wissenschaftliche Mitarbeiter und Mitarbeiterinnen sowie für
+Wissenschaftliche Assistenten und Assistentinnen beträgt drei Monate. Sie kann
+durch Vereinbarung verkürzt oder wegbedungen werden.
+3 Die Probezeit für die Mitglieder der Hochschulleitung beträgt sechs Monate. Sie
+kann durch Vereinbarung verkürzt oder wegbedungen werden.
+4 Für das übrige Personal richtet sich die Probezeit nach den Bestimmungen
+der RSV1).
 § 18
-Beendigung bei Personen mit Lehrverpflichtung
-1 Unter Vorbehalt abweichender Vereinbarung können Arbeitsverhältnisse von Personen mit semestergebundener Lehrverpflichtung beidseitig nur auf Ende Januar oder
-Ende Juli aufgelöst werden.
-2 Unter Vorbehalt abweichender Vereinbarung beträgt die Kündigungsfrist für Dozenten und Dozentinnen sechs Monate und für Lehrbeauftragte drei Monate.
-3 Bei Stellvertretungen gilt beidseitig eine Kündigungsfrist von zehn Tagen. Nach
-drei Monaten gilt eine Kündigungsfrist von einem Monat. Es sind keine Kündigungstermine zu beachten. Das Arbeitsverhältnis endet mit Ablauf der Kündigungsfrist.
-4 Bei Stellvertretungen endet die Anstellung überdies mit der Rückkehr der vertretenen Person.
+Stellenbeschrieb
+1 Mitarbeiter und Mitarbeiterinnen erhalten einen Stellenbeschrieb. Berufsaufträge,
+Pflichtenhefte oder Leistungsvorgaben können diesen teilweise oder ganz ersetzen
+oder ergänzen.
 § 19
-Kündigungsfrist für Schulleitungsmitglieder
-1 Die Kündigungsfrist für Schulleitungsmitglieder beträgt sechs Monate.
+Beendigung bei Dozenten und Dozentinnen sowie Lehrbeauftragten
+1 Unter Vorbehalt abweichender Vereinbarungen können Anstellungsverhältnisse
+von Dozenten und Dozentinnen sowie Lehrbeauftragten beidseitig nur auf Ende Januar oder Ende Juli aufgelöst werden.
+2 Unter Vorbehalt abweichender Vereinbarungen beträgt die Kündigungsfrist für Dozenten und Dozentinnen sechs Monate und für Lehrbeauftragte drei Monate.
+§ 20
+Kündigungsfrist für Mitglieder der Hochschulleitung
+1 Die Kündigungsfrist für Mitglieder der Hochschulleitung beträgt sechs Monate.
+
 1)
 
 177.112
@@ -236,82 +243,86 @@ Kündigungsfrist für Schulleitungsmitglieder
 
 Personalreglement PHTG
 
-§ 20
+§ 21
 Kündigungsadressaten
-1 Kündigungen von Schulleitungsmitgliedern sind an den Präsidenten oder die Präsidentin des Schulrates zu richten, Kündigungen anderer Mitarbeiter und Mitarbeiterinnen an den Rektor oder die Rektorin.
+1 Kündigungen sind an folgende Stellen zu richten:
+1.
+Kündigungen von Mitgliedern der Hochschulleitung: an den Präsidenten oder
+die Präsidentin des Hochschulrates;
+2.
+Kündigungen von Dozenten und Dozentinnen, Lehrbeauftragten, wissenschaftlichen Mitarbeitern und Mitarbeiterinnen sowie wissenschaftlichen
+Assistenten und Assistentinnen: an den Rektor oder die Rektorin;
+3.
+Kündigungen des übrigen Personals: an das jeweilige Mitglied der Hochschulleitung.
 
 3. Rechte der Mitarbeiter und Mitarbeiterinnen
-§ 21
+§ 22
 Ferienbezug von Personen mit Lehrverpflichtung
 1 Der Bezug der Ferien hat während der Zeit zu erfolgen, während der für die betreffende Person keine Lehrverpflichtung besteht.
-§ 22
-
-Urlaub aus persönlichen und familiären Gründen für Personen mit Lehrverpflichtung
-1 Personen mit Lehrverpflichtung verrichten persönliche oder familiäre Angelegenheiten ausserhalb ihrer Unterrichtszeiten.
-2 Für die Betreuung eines pflegebedürftigen Kindes kann auf Gesuch hin unbezahlter
-Urlaub gewährt werden.
-3 Im Übrigen gilt § 50 der Verordnung des Regierungsrates über die Rechtsstellung
-des Staatspersonals1) sinngemäss.
 § 23
-Personalförderung von Dozenten und Dozentinnen
-1 Mit Dozenten und Dozentinnen findet regelmässig ein Mitarbeitergespräch statt.
-Der Schulrat erlässt ergänzende Richtlinien.
+Urlaub aus persönlichen und familiären Gründen
+1 Für Personen mit Lehrverpflichtung gilt für die Verrichtung von persönlichen oder
+familiären Angelegenheiten § 33 der Verordnung des Regierungsrates über die
+Rechtsstellung der Lehrpersonen an den Berufsfach- und Mittelschulen (RSV BM) 1)
+sinngemäss.
+2 Für das übrige Personal gilt § 50 RSV2) sinngemäss.
+3 Aus wichtigen persönlichen Gründen kann bei der Hochschulleitung ein Gesuch
+für unbezahlten Urlaub eingereicht werden.
 § 24
+Personalförderung
+1 Mit Mitarbeitern und Mitarbeiterinnen findet regelmässig ein Mitarbeitendengespräch statt.
+2 Der Hochschulrat erlässt ergänzende Richtlinien.
+§ 25
 Weiterbildungssemester
-1 Der Schulrat kann unbefristet angestellten Personen, die an der Pädagogischen
-Hochschule während 10 Jahren, davon die letzten fünf Jahre ohne Unterbruch, für
-durchschnittlich mindestens 50 % als Dozent oder Dozentin, Rektor oder Rektorin,
-Prorektor oder Prorektorin angestellt waren, alle 10 Jahre ein bezahltes Weiterbildungssemester gewähren.
-2 Ein Weiterbildungssemester kann nur eingeräumt werden, wenn
-1.
-ein genehmigungsfähiges Semesterprogramm vorliegt;
-2.
-aufgrund dieses Programms zu erwarten ist, dass die Person in ihren beruflichen Fähigkeiten gefördert wird;
-3.
-sich die Person schon bisher ausreichend fortgebildet hat;
-
+1 Der Hochschulrat kann unbefristet angestellten Personen, die an der Pädagogischen
+Hochschule während mindestens zehn Dienstjahren, davon die letzten fünf Jahre
+ohne Unterbruch, für durchschnittlich mindestens 50 % als Dozent oder Dozentin,
+Rektor oder Rektorin, Prorektor oder Prorektorin angestellt waren, alle zehn Jahre
+ein bezahltes Weiterbildungssemester gewähren.
 1)
+2)
 
 6
 
+413.141
 177.112
 
 Personalreglement PHTG
 
 414.27
 
+Ein Weiterbildungssemester kann nur bewilligt werden, wenn
+1.
+ein genehmigungsfähiges Semesterprogramm vorliegt;
+2.
+aufgrund dieses Programms zu erwarten ist, dass die Person in ihren beruflichen Fähigkeiten gefördert wird;
+3.
+sich die Person schon bisher ausreichend fortgebildet hat;
 4.
-
 sich die Person schriftlich verpflichtet, nach Abschluss des Semesters noch
 mindestens drei weitere Jahre an der Pädagogischen Hochschule tätig zu bleiben;
 5.
 der geordnete Fortbestand des Betriebes sichergestellt ist.
 3 Das Weiterbildungssemester kann in der Regel spätestens bis zum vollendeten
 58. Altersjahr angetreten werden. Es ist in der Regel zusammenhängend zu beziehen. In begründeten Fällen kann eine Aufteilung bewilligt werden.
-4 Massgeblich für die Besoldung ist der durchschnittliche Beschäftigungsgrad der
-letzten zehn geleisteten Jahre an der Pädagogischen Hochschule. Die übrigen Kosten
-für das Weiterbildungssemester tragen die Mitarbeiter und Mitarbeiterinnen selbst.
-5 Für die Pflichtzeit und die Rückzahlung gilt die Regelung über den Bildungsurlaub
-gemäss der Verordnung des Regierungsrates über die Rechtsstellung der Lehrkräfte
-an den Berufs- und Mittelschulen1) sinngemäss. Der Schulrat befindet über Kürzung
-oder Erlass der Rückzahlung.
-6 Der Schulrat kann Richtlinien erlassen, insbesondere zur Regelung der Berechtigung bei Übertritten von Lehrpersonen aus anderen kantonalen Schulen oder aus
-Thurgauer Schulgemeinden, der hierbei zu beachtenden Pensengrenze, der Anrechnung von Dienstjahren oder der Bemessung der Besoldung.
-§ 25
-Anrechnung
-1 Für Dienstaltersgeschenke und Abgangsentschädigungen werden die vor dem
-Übertritt ununterbrochen geleisteten Dienstjahre beim Kanton oder in Thurgauer
-Schulgemeinden angerechnet, für Kündigungsfristen nur, soweit dies der Entscheid
-festhält.
+4 Die Entschädigung während des Weiterbildungssemesters richtet sich nach der aktuellen Besoldung und dem durchschnittlichen Beschäftigungsgrad während der
+letzten zehn anrechenbaren Dienstjahre. Für die Bestimmung der Antragsberechtigung werden bei einer Beschäftigungsdauer von mehr als zehn Jahren die zwanzig
+Semester mit dem höchsten Beschäftigungsgrad genommen und gemittelt.
+5 Die übrigen Kosten für das Weiterbildungssemester tragen die Mitarbeiter und Mitarbeiterinnen selbst.
+6 Für die Pflichtzeit und die Rückzahlung gilt die Regelung über den Bildungsurlaub
+gemäss RSV BM1) sinngemäss. Der Hochschulrat befindet über Kürzung oder Erlass
+der Rückzahlung.
+7 Der Hochschulrat kann ergänzende Richtlinien erlassen, insbesondere zur Regelung der Berechtigung bei Übertritten von Lehrpersonen aus anderen kantonalen
+Schulen oder aus Thurgauer Schulgemeinden, der hierbei zu beachtenden Pensengrenze, der Anrechnung von Dienstjahren oder der Bemessung der Besoldung.
+2
+
 § 26
-Erfindungen, Urheberrechte
-1 Ist nichts anderes vereinbart, stehen Erfindungen sowie Rechte an Werken, die in
-Ausübung der Arbeitstätigkeit gemacht werden, im Eigentum der Pädagogischen
-Hochschule Thurgau. Davon ausgenommen sind Publikationsrechte, die beim Urheber oder der Urheberin liegen.
+Dienstaltersgeschenk
+1 Für Dienstaltersgeschenke werden die vor dem Übertritt ununterbrochen geleisteten Dienstjahre beim Kanton oder in Thurgauer Schulgemeinden angerechnet.
 § 27
-Titel
-1 Der Schulrat kann Dozenten oder Dozentinnen, Rektoren oder Rektorinnen, Prorektoren oder Prorektorinnen den Titel eines Professors oder einer Professorin verleihen.
-2 Der Schulrat regelt das Nähere.
+Erfindungen, Urheberrechte
+1 Der Pädagogischen Hochschule stehen in Bezug auf immaterielle Güter, die in
+Ausübung der dienstlichen Tätigkeit geschaffen werden, das Eigentum an Erfindungen und Designs sowie die ausschliesslichen Nutzungsrechte an urheberrechtlich geschützten Werken zu. In besonderen Fällen sind abweichende Vereinbarungen zulässig.
 
 1)
 
@@ -323,79 +334,80 @@ Titel
 
 Personalreglement PHTG
 
+Die Rechte an wissenschaftlichen Qualifikationsarbeiten verbleiben bei der Urheberin oder dem Urheber.
+3 Die Hochschulleitung kann ergänzende Regelungen erlassen.
+2
+
 § 28
+Titel
+1 Der Hochschulrat kann Dozenten und Dozentinnen, Prorektoren und Prorektorinnen sowie dem Rektor oder der Rektorin den Titel eines Professors oder einer Pro fessorin verleihen.
+2 Der Hochschulrat erlässt ergänzende Richtlinien.
+§ 29
 Rechtsschutz
-1 Gegen Entscheide einzelner Mitglieder der Schulleitung kann innert zehn Tagen
-schriftlich und begründet Einsprache bei der Schulleitung erhoben werden.
-2 Gegen Einspracheentscheide steht der Rekurs beim Departement für Erziehung und
-Kultur offen.
-3 Im Übrigen richtet sich der Rechtsschutz nach dem Tertiärbildungsgesetz 1) und
-dem Gesetz über die Verwaltungsrechtspflege 2).
+1 Gegen personalrechtliche Entscheide einzelner Mitglieder der Hochschulleitung
+kann innert zehn Tagen schriftlich und begründet Einsprache bei der Hochschulleitung erhoben werden.
+2 Gegen Einspracheentscheide steht der Rekurs bei der Personalrekurskommission
+gemäss VRG1) offen.
+3 Im Übrigen richtet sich der Rechtsschutz betreffend personalrechtliche Entscheide
+nach dem VRG.
 
 4. Besoldung
-§ 29
-Besoldungsteile
+§ 30
+Besoldungsteile und Zulagen
 1 Die Besoldung des Personals der Pädagogischen Hochschule besteht aus:
 1.
 Grundbesoldung;
 2.
-Sozialzulagen, bestehend aus Familien-, Kinder- und Ausbildungszulage;
-3. * Entschädigungen für Auslagen zu dienstlichen Zwecken;
-4. * Funktionszulagen für Dozenten und Dozentinnen mit Leitungsaufgaben.
+Sozialzulagen;
+3.
+Entschädigungen für Auslagen zu dienstlichen Zwecken;
+4.
+Funktionszulagen für Dozenten und Dozentinnen mit Leitungsaufgaben.
 2 Als Grundbesoldung gilt der Ansatz nach der Besoldungsklasse.
-§ 30
-Einreihungsgrundsätze
-1 Die Einreihung richtet sich nach den Grundsätzen für das Staatspersonal. Insbesondere sind für Personalkategorien, die an der Pädagogischen Hochschule und beim
-Staatspersonal bestehen, gleiche Einreihungen vorzunehmen.
-2 Der Verwaltungsdirektor oder die Verwaltungsdirektorin stellt den Kontakt zum
-Personalamt sicher.
 § 31
-Einreihung
-1 Es bestehen 27 Besoldungsklassen gemäss Anhang 2 zur Verordnung des Grossen
-Rates über die Besoldung des Staatspersonals3).
-2 Es gelten folgende Zuordnungen:
-1.
-Rektorin oder Rektor:
-Lohnklasse 26 oder 27
-2.
-übrige Mitglieder der Schulleitung:
-Lohnklasse 23 bis 25
-3. * Wissenschaftliche Mitarbeiter und Mitarbeiterinnen:
-Lohnklasse 19 bis 22
-4. * Wissenschaftliche Assistenten und Assistentinnen mit Hochschulabschluss:
-Lohnklasse 17 bis 19
+Einreihungsgrundsätze
+1 Die Einreihung richtet sich vorbehältlich der nachfolgenden Regelungen nach den
+Grundsätzen für das Staatspersonal. Insbesondere sind für Personalkategorien, die an
+der Pädagogischen Hochschule und beim Staatspersonal bestehen, gleiche Einreihungen vorzunehmen.
+2 Die Verwaltungsdirektion stellt den Kontakt zum Personalamt sicher.
 
 1)
-2)
-3)
 
 8
 
-414.2
 170.1
-177.22
 
 Personalreglement PHTG
 
 414.27
 
-5. *
-
-Wissenschaftliche Assistenten und Assistentinnen ohne Hochschulabschluss:
-Lohnklasse 11 bis 12
-6. * …
-7. * …
-2bis Für Dozenten und Dozentinnen sowie Lehrbeauftragte gilt die Lohntabelle gemäss Anhang 1. *
-3 Für das übrige Personal gelten die Grundsätze für das Staatspersonal.
 § 32
+Einreihung
+1 Es bestehen 27 Besoldungsklassen gemäss Anhang 2 BesVO 1).
+2 Es gelten folgende Zuordnungen:
+1.
+Rektor oder Rektorin:
+Lohnklasse 26 oder 27
+2.
+übrige Mitglieder der Hochschulleitung:
+Lohnklasse 23 bis 25
+3.
+Wissenschaftliche Mitarbeiter und Mitarbeiterinnen:
+Lohnklasse 19 bis 22
+4.
+Wissenschaftliche Assistenten und Assistentinnen:
+Lohnklasse 17 bis 18
+3 Für Dozenten und Dozentinnen sowie Lehrbeauftragte gilt die Lohntabelle gemäss
+Anhang 1.
+§ 33
 Anfangsbesoldung
 1 Das anstellende Organ legt die Anfangsbesoldung unter Berücksichtigung von Ausbildung, Berufs- und Lebenserfahrung, besonderen Kenntnissen des Stelleninhabers
 oder der Stelleninhaberin sowie aufgrund eines Vergleichs mit ähnlichen Stellen fest.
 Ebenso sind Branchenüblichkeit und Marktbedingungen zu berücksichtigen.
-2 Bei der erstmaligen Ermittlung der Dienstjahreszahl wird die Erfahrung wie folgt
-angerechnet:
+2 Bei Dozenten und Dozentinnen sowie bei Lehrbeauftragten wird die Erfahrung wie
+folgt angerechnet:
 1.
-Lehrtätigkeit auf Tertiärstufe:
+Lehr- oder Forschungstätigkeit auf Tertiärstufe:
 bis 100 %
 2.
 Assistenztätigkeit auf Tertiärstufe:
@@ -410,19 +422,24 @@ bis 100 %
 Lehrtätigkeit auf Volksschulstufe:
 50 %
 6.
+Schulleitungstätigkeit:
+50 – 75 %
+7.
 anderweitige erziehende oder betreuende Tätigkeit:
-25 - 50 %
-3 In Ausnahmefällen kann die Schulleitung die Erfahrung über diese Grenzwerte hinaus bis zu 100 % anrechnen.
-4 Der Schulrat kann Richtlinien erlassen.
-§ 33
+25 – 50 %
+3 In Ausnahmefällen kann die Erfahrung über diese Grenzwerte hinaus bis zu 100 %
+angerechnet werden.
+4 Der Hochschulrat kann ergänzende Richtlinien erlassen.
+§ 34
 Besoldungsanpassung
-1 Der Schulrat legt im Rahmen des gewährten Budgets die generelle Besoldungsanpassung und den Anteil für die individuelle Anpassung jährlich fest. Er orientiert
-sich an den Vorgaben für das Staatspersonal.
-2 Die individuelle Erhöhung erfolgt im Rahmen der durch Richtlinien des Schulrates
-festgelegten Bandbreite und wird für Mitglieder der Schulleitung durch den Schulrat
-vorgenommen, für das übrige Personal durch das vorgesetzte Mitglied der Schulleitung.
-3 Der Schulrat legt für Dozenten und Dozentinnen ein separates System der lohnwirksamen Qualifikation fest.
-4 Im Übrigen richten sich Anstieg und Senkung nach den Grundsätzen für das Staatspersonal.
+1 Der Hochschulrat legt im Rahmen des gewährten Budgets die generelle Besoldungsanpassung und den Anteil für die individuelle Anpassung jährlich fest. Er orientiert sich an den Vorgaben für das Staatspersonal.
+2 Die individuelle Anpassung für Mitglieder der Hochschulleitung wird durch den
+Hochschulrat vorgenommen, für das übrige Personal durch die Hochschulleitung.
+3 Der Hochschulrat erlässt ergänzende Richtlinien zur lohnwirksamen Qualifikation.
+
+1)
+
+177.22
 
 9
 
@@ -430,115 +447,107 @@ vorgenommen, für das übrige Personal durch das vorgesetzte Mitglied der Schull
 
 Personalreglement PHTG
 
-§ 34
-Leistungsprämien
-1 Im Rahmen von Richtlinien des Schulrates können ausserordentliche Leistungen
-von Teams oder Einzelpersonen mit Leistungsprämien honoriert werden. Diese wer den nicht in die Grundbesoldung eingebaut.
 § 35
-Kompetenzzulagen
-1 Der Schulrat kann zur Gewinnung oder zur Erhaltung besonders qualifizierter Mitarbeiterinnen und Mitarbeiter in Ausnahmefällen eine Besoldungszulage bis zu 15 %
-des Maximums der betreffenden Besoldungsklasse gewähren.
-§ 35a * Funktionszulagen
-1 Der Schulrat erlässt Richtlinien für die Gewährung von Funktionszulagen für Dozenten und Dozentinnen mit Leitungsaufgaben.
-2 Funktionszulagen sind ausschliesslich an eine Rolle mit Leitungsaufgaben und an
-die Dauer ihrer Ausübung gebunden.
+Leistungsprämien
+1 Einmalige Prämien für besondere Einzel- oder Teamleistungen können namentlich
+ausgerichtet werden für anforderungs- und erfolgreiche Projektarbeiten, für Tätigkeiten, die einen überdurchschnittlichen Aufwand oder ein besonderes Engagement
+bedingen, oder für Tätigkeiten und Anforderungen, die weit über das Aufgabenge biet gemäss Stellenbeschreibung hinausgehen.
+2 Der Hochschulrat erlässt ergänzende Richtlinien.
 § 36
-Stellvertretungen mit Lehrverpflichtung
-1 Die Schulleitung regelt für Stellvertretungen die Entschädigung. Sie kann Pauschalen vorsehen.
-2 Die Bemessung der Entschädigung hat namentlich dem Umstand Rechnung zu tragen, dass Stellvertreter und Stellvertreterinnen in der Regel in reduziertem Ausmass
-von Nebenpflichten betroffen sind.
+Kompetenzzulagen
+1 Der Hochschulrat kann zur Gewinnung oder zur Erhaltung besonders qualifizierter Mitarbeiter und Mitarbeiterinnen in Ausnahmefällen eine Besoldungszulage bis
+zu 15 % des Maximums der betreffenden Besoldungsklasse gewähren.
+§ 37
+Funktionszulagen
+1 Funktionszulagen sind ausschliesslich an eine Funktion mit Leitungsaufgaben und
+an die Dauer ihrer Ausübung gebunden.
+2 Der Hochschulrat erlässt ergänzende Richtlinien.
+§ 38
+Inkonvenienzzulagen
+1 Für angeordnete Arbeit an Samstagen und an Ruhetagen oder zwischen 20 Uhr und
+6 Uhr kann die Hochschulleitung für bestimmte Funktionen des Fachpersonals eine
+Zulage von Fr. 6.94 pro Stunde1) oder eine Zeitgutschrift von 16⅔ % vorsehen, sofern diese nicht bereits mit der Grundbesoldung abgegolten wird. Sie kann stattdessen pauschale Entschädigungen festlegen.
 
 5. Pflichten der Mitarbeiter und Mitarbeiterinnen
-§ 37
-Grundsatz
-1 Die Pflichten des Personals richten sich nach dem Anstellungsentscheid, dem Stellenbeschrieb, den Leistungsvorgaben sowie den Leitbildern der Schule und werden
-konkretisiert durch Weisungen der Vorgesetzten.
-2 Unter Vorbehalt abweichender Vereinbarungen sind die Mitarbeiter und Mitarbeiterinnen zur persönlichen Pflichterfüllung verpflichtet.
-§ 38
-Änderung Beschäftigungsgrad für Personen mit Lehrverpflichtung
-1 Personen mit Lehrverpflichtung können unter Beachtung einer Frist von drei Monaten zur Übernahme von zusätzlichen Unterrichtsveranstaltungen im Umfang von
-maximal 20 % einer vollen Beschäftigung verpflichtet werden.
-2 Das Recht zum Beizug solcher Personen zur vorübergehenden Leistung weiterer
-Mehrarbeit wird entsprechend eingeschränkt.
+§ 39
+Aufgaben und Treuepflicht
+1 Die Pflichten der Mitarbeiter und Mitarbeiterinnen richten sich nach dem Anstellungsentscheid, dem Stellenbeschrieb, den Leistungsvorgaben sowie den Leitbildern
+der Hochschule. Sie werden konkretisiert durch Weisungen der Vorgesetzten.
+2 Unter Vorbehalt abweichender Vereinbarungen haben die Mitarbeiter und Mitarbeiterinnen die ihnen übertragenen Aufgaben persönlich zu erfüllen.
+3 Sie sind zu treuer, sorgfältiger und wirtschaftlicher Arbeitsleistung verpflichtet. Dabei haben sie die Interessen der Pädagogischen Hochschule zu wahren sowie alles zu
+unterlassen, was diese beeinträchtigt oder beeinträchtigen könnte.
+1)
 
 10
+
+Indexstand 117.7 (Basis 1993)
 
 Personalreglement PHTG
 
 414.27
 
-Die aus der Übernahme resultierenden Überstunden sind innert dreier Jahre auszugleichen.
-4 In Ausnahmefällen, namentlich beim Austritt aus dem Arbeitsverhältnis, kann eine
-Entschädigung geleistet werden.
-3
+§ 40
 
-§ 39
+Festlegung der Pensen für Dozenten und Dozentinnen sowie Lehrbeauftragte
+1 Für Dozenten und Dozentinnen sowie für Lehrbeauftragte kann ein Fixpensum
+oder eine Pensenbandbreite festgelegt werden.
+2 Liegt der obere Wert des Beschäftigungsgrads unter 50 %, so ist eine Pensenbandbreite festzulegen, zwischen deren oberem und unterem Wert nicht mehr als 20 % einer vollen Anstellung liegen darf.
+3 Liegt der obere Wert des Beschäftigungsgrads zwischen 50 % und 100 %, so ist
+eine Pensenbandbreite festzulegen, zwischen deren oberem und unterem Wert nicht
+mehr als 30 % einer vollen Anstellung liegen darf.
+§ 41
 Weiterbildung
 1 Die Mitarbeiter und Mitarbeiterinnen sind berechtigt und verpflichtet, sich persönlich weiterzubilden, soweit dies für die Erfüllung ihrer Aufgaben erforderlich ist.
-2 Die Planung der Weiterbildung erfolgt in der Regel im Rahmen der jährlichen Vereinbarung der Ziele und Fördermassnahmen.
-3 Vollzeitlich angestellte Dozenten und Dozentinnen sind verpflichtet, sich während
-15 Tagen pro Jahr weiterzubilden. Teilzeitbeschäftigte trifft diese Pflicht anteilmässig. Die Weiterbildung erfolgt in der Regel in der unterrichtsfreien Zeit und kann
-auch in Form geeigneter selbständiger Weiterbildung geschehen.
-4 Die Schulleitung kann für Mitarbeiter oder Mitarbeiterinnen unabhängig von der
-Verpflichtung nach Absatz 2 und ungeachtet des Beschäftigungsgrades Weiterbildungen bis maximal fünf Tage pro Jahr für obligatorisch erklären.
-§ 40
+2 Die Planung der Weiterbildung erfolgt in der Regel im Rahmen der Personalförderung.
+3 Vollzeitlich angestellte Dozenten und Dozentinnen sowie Lehrbeauftragte sind verpflichtet, sich während 15 Tagen pro Jahr weiterzubilden. Für Teilzeitbeschäftigte
+gilt diese Pflicht anteilmässig. Die Weiterbildung ist in der Regel in die Zeit zu le gen, während der für die betreffende Person keine Lehrverpflichtung besteht, und
+kann auch in Form geeigneter selbständiger Weiterbildung erfolgen.
+4 Die Hochschulleitung kann für Mitarbeiter und Mitarbeiterinnen unabhängig von
+der Verpflichtung gemäss den Absätzen 1 bis 3 und ungeachtet des Beschäftigungsgrades Weiterbildungen bis maximal fünf Tage pro Jahr für obligatorisch erklären.
+§ 42
 Kosten der Weiterbildung
 1 Die Pädagogische Hochschule trägt die Kosten für die internen und obligatorischen
-externen Kurse.
-2 Über den Umfang der Kostenbeteiligung von nicht obligatorischen externen
-Kursen entscheidet der Rektor oder die Rektorin.
-3 Der Schulrat kann Richtlinien erlassen zur Pflichtzeit und zur Rückzahlung.
-§ 41
-Arbeitsort von Personen mit Lehrverpflichtung
-1 Personen mit Lehrverpflichtung können von der Schulleitung verpflichtet werden,
-auch Arbeiten über den eigentlichen Unterricht hinaus ganz oder teilweise in den
-Räumlichkeiten der Pädagogischen Hochschule zu verrichten.
+externen Weiterbildungen.
+2 Die Hochschulleitung erlässt ergänzende Regelungen. Sie kann in begründeten Fällen die Pflichtzeit verlängern.
+§ 43
+Arbeitsort
+1 Personen mit Lehrverpflichtung können von der Hochschulleitung verpflichtet
+werden, auch Arbeiten über den eigentlichen Unterricht hinaus ganz oder teilweise
+in den Räumlichkeiten der Pädagogischen Hochschule zu verrichten.
 2 In diesen Fällen sorgt die Pädagogische Hochschule für geeignete Arbeitsplätze.
-§ 42
-Arbeitszeit
-1 Die Pädagogische Hochschule hat Jahresarbeitszeit. Die Schulleitung kann für einzelne Arbeitsverhältnisse, namentlich für Stellvertretungen, Abweichungen vorsehen.
-2 Die jährliche Bruttoarbeitszeit beträgt auf der Basis von 42 Stunden pro Woche und
-bei einem Beschäftigungsgrad von 100 % 2184 Stunden.
-3 Bei Teilzeitbeschäftigten wird die jährliche Arbeitszeit auf Grund des reduzierten
-Beschäftigungsgrades ermittelt.
 
 11
 
 414.27
-4
 
 Personalreglement PHTG
 
-Die Schulleitung erlässt zur Arbeitszeit ergänzende Richtlinien.
+Für das übrige Personal gilt § 73 RSV1). Die Hochschulleitung kann Regelungen
+zur Telearbeit erlassen.
+3
 
-§ 43
-Anrechenbare Arbeitszeit
-1 Im Rahmen der Jahresarbeitszeit werden die zur Erledigung der Pflichten notwendigen Stunden angerechnet.
-2 Die Schulleitung erlässt zur Anrechnung der Arbeitszeit ergänzende Richtlinien.
 § 44
-Anrechnung besonderer Arbeitszeit für Personen mit Lehrverpflichtung
-1 Eine Lektion im Rahmen der Aus- und Weiterbildung wird mit einer bis fünf Stunden angerechnet.
-2 Die Anrechnung einer Lektion umschliesst alle in unmittelbarem Zusammenhang
-mit dem Unterricht stehenden Verrichtungen.
-3 Der Schulrat erlässt ergänzende Richtlinien. Die Schulleitung legt auf dieser
-Grundlage für die verschiedenen Veranstaltungen Faktoren fest.
-
-6. Schlussbestimmungen
+Arbeitszeit
+1 Die jährliche Bruttoarbeitszeit beträgt auf der Basis von 42 Stunden pro Woche und
+bei einem Beschäftigungsgrad von 100 % 2184 Stunden.
+2 Für das Fachpersonal, die Lernenden und Praktikanten und Praktikantinnen gilt das
+Modell der Jahresarbeitszeit gemäss RSV. Die Hochschulleitung kann für einzelne
+Anstellungsverhältnisse Abweichungen vorsehen.
+3 Es gilt die Arbeitszeiterfassungspflicht. Davon ausgenommen sind Dozenten und
+Dozentinnen, Lehrbeauftragte, Wissenschaftliche Mitarbeiter und Mitarbeiterinnen,
+Wissenschaftliche Assistenten und Assistentinnen sowie die Mitglieder der Hochschulleitung.
+4 Die Hochschulleitung erlässt ergänzende Regelungen.
 § 45
-
-...1)
-
-§ 46
-1 Dieses Reglement tritt nach Genehmigung des Regierungsrates mit der Publikation
-im Amtsblatt in Kraft2).
+Anrechnung Arbeitszeit
+1 Der Hochschulrat legt für Personen mit Lehrverpflichtung im Rahmen der Ausund Weiterbildung Richtlinien für die Anrechnung einer Lektion und allen damit in
+Zusammenhang stehenden Arbeiten fest.
+2 Die Hochschulleitung legt auf dieser Grundlage für die verschiedenen Veranstaltungen Faktoren fest.
 
 1)
-2)
 
 12
 
-Aufhebung bisherigen Rechtes, ABl. 2010, Seite 1118.
-Vom Regierungsrat genehmigt am 4. Mai 2010, in Kraft getreten am 8. Mai 2010.
+177.112
 
 414.27
 
@@ -547,88 +556,18 @@ Personalreglement PHTG
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
-§ 6 Abs. 1
-§ 13
-§ 13 Abs. 1
-§ 13 Abs. 4
-§ 29 Abs. 1, 3.
-§ 29 Abs. 1, 4.
-§ 31 Abs. 2, 3.
-§ 31 Abs. 2, 4.
-§ 31 Abs. 2, 5.
-§ 31 Abs. 2, 6.
-§ 31 Abs. 2, 7.
-§ 31 Abs. 2bis
-§ 35a
-Anhang 1
 
 Beschluss
-22.02.2010
-03.12.2014
-03.12.2014
-03.12.2014
-03.12.2014
-03.12.2014
-03.12.2014
-03.12.2014
-03.12.2014
-03.12.2014
-03.12.2014
-03.12.2014
-03.12.2014
-03.12.2014
-03.12.2014
+03.09.2018
 
 Inkrafttreten
-08.05.2010
-13.12.2014
-13.12.2014
-13.12.2014
-13.12.2014
-13.12.2014
-13.12.2014
-13.12.2014
-13.12.2014
-13.12.2014
-13.12.2014
-13.12.2014
-13.12.2014
-13.12.2014
-13.12.2014
+01.01.2019
 
 Änderung
 Erstfassung
-geändert
-Titel geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
 
 Amtsblatt
-ABl. 18/2010
-50/2014
-50/2014
-50/2014
-50/2014
-50/2014
-50/2014
-50/2014
-50/2014
-50/2014
-50/2014
-50/2014
-50/2014
-50/2014
-50/2014
+41/2018
 
 13
 
@@ -659,7 +598,7 @@ Maximum
 91 081
 133 890
 
-Fassung vom 3. Dezember 2014, in Kraft getreten am 13. Dezember 2014.
+Fassung vom 3. September 2018, in Kraft getreten am 1. Januar 2019.
 Diese Beträge basieren auf dem Stand 1. Januar 2015, teilbar durch 13, auf ganze Franken
 gerundet.
 
