@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "423.11"
 title: "Statut der Römisch-Katholischen Synode des Kantons Solothurn"
 lang: "de"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/75496/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/75498/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15039"
 format: "pdf"
 ---
@@ -12,20 +12,21 @@ format: "pdf"
 423.11
 Statut der Römisch-Katholischen Synode
 des Kantons Solothurn
-Vom 24. März 2012 (Stand 1. April 2012)
+Vom 24. März 2012 (Stand 1. Januar 2019)
 
 Die Synodalversammlung
-gestützt auf die Artikel 54, 56 und 57 der Verfassung des Kantons Solothurn (KV) vom 8. Juni 1986 1) sowie auf § 5 Absatz 2 Ziffer 6 des Statuts der
-Römisch-Katholischen Synode des Kantons Solothurn vom 21. Mai 1950 2)
+gestützt auf die Artikel 54, 56 und 57 der Verfassung des Kantons Solothurn (KV) vom 8. Juni 19861) sowie auf § 5 Absatz 2 Ziffer 6 des Statuts der
+Römisch-Katholischen Synode des Kantons Solothurn vom 21. Mai 19502)
 beschliesst:
 § 1
 Name
-1
 Die Römisch-Katholische Synode des Kantons Solothurn (Synode) ist der
 öffentlich-rechtliche Zusammenschluss der römisch-katholischen Kirchgemeinden des Kantons Solothurn nach Artikel 54 Absatz 2 der Kantonsverfassung.
+
+1
+
 § 2
 Zweck
-1
 Die Synode vertritt und fördert die Interessen der römisch-katholischen
 Konfession und der römisch-katholischen Kirchgemeinden des Kantons.
 2
@@ -33,7 +34,7 @@ Sie sorgt für einen Finanzausgleich für die römisch-katholischen Kirchgemeind
 3
 Nach den Grundsätzen der Subsidiarität und der Solidarität unterstützt
 die Synode die Kirchgemeinden in der Erfüllung ihrer Aufgaben, ferner
-kantonale, diözesane und überdiözesane Aufgaben der römisch-katholischen Kirche.
+kantonale, diözesane und überdiözesane Aufgaben der römischkatholischen Kirche.
 4
 Die Synode dient dem konfessionellen Frieden. Sie unterstützt Anliegen
 der Ökumene und arbeitet in sozialen und kulturellen Belangen mit den
@@ -43,9 +44,10 @@ Die Synode kann im Rahmen der Gesetzgebung staatskirchliche Funktionen übernehm
 6
 Die Befugnisse der kirchlichen Behörden in rein religiösen und kirchlichen
 Angelegenheiten bleiben vorbehalten.
+1
+
 § 3
 Organisation
-1
 Die Organe der Synode sind:
 1.
 die Synodalversammlung;
@@ -55,6 +57,8 @@ der Synodalrat;
 die Finanzkommission;
 4.
 die Rechnungsprüfungskommission oder externe Kontrollstelle.
+
+1
 
 1)
 2)
@@ -67,18 +71,17 @@ GS 2012, 20
 1
 
 423.11
+2
 Die Amtsperiode aller Organe beträgt vier Jahre; alle Wahlen erfolgen
 für eine Amtsperiode oder deren Rest. Die Amtsperiode beginnt am 1.
 April des Jahres, das auf die Erneuerungswahl des Kantonsrates folgt.
-2
 
 § 4
 Bestand und Einberufung der Synodalversammlung
 1
-Die Synodalversammlung besteht aus den Abgeordneten der Kirchgemeinden, zwei Personen als Vertretung der solothurnischen Pastoralkonferenz und den frei gewählten Mitgliedern des Synodalrates.
+Die Synodalversammlung besteht aus den Abgeordneten der Kirchgemeinden und den frei gewählten Mitgliedern des Synodalrates.*
 2
-Die Leitung der Bistumsregion „St. Verena“, die vier solothurnischen Dekanate mit je zwei weiteren Abgeordneten der vier Dekanate haben das
-Recht, an der Synodalversammlung mit beratender Stimme Einsitz zu nehmen.
+Die Leitung der Bistumsregion „St. Verena“ und zwei Vertreter der Solothurnischen Pastoralkonferenz haben das Recht, an der Synodalversammlung mit beratender Stimme Einsitz zu nehmen.*
 3
 Kirchgemeinden mit weniger als 1‘500 Seelen ordnen einen, solche bis zu
 3‘000 Seelen zwei und die übrigen Kirchgemeinden drei Vertreter oder
@@ -92,7 +95,6 @@ die Abgeordneten von 10 Kirchgemeinden es schriftlich, unter Bekanntgabe der zu 
 Jedem Teilnehmer und jeder Teilnehmerin steht eine Stimme zu. Der Präsident oder die Präsidentin der Synode führt den Vorsitz.
 § 5
 Befugnisse der Synodalversammlung
-1
 Die Synodalversammlung wählt:
 1.
 sechs Mitglieder des Synodalrates; sie achtet dabei auf eine angemessene regionale Verteilung;
@@ -107,7 +109,10 @@ Die Synodalversammlung hat folgende Befugnisse:
 sie erlässt Verordnungen und Reglemente zur Verwirklichung dieses
 Statuts, inbesondere eine Dienst- und Gehaltsordnung und eine Finanzhaushaltsverordnung;
 2.
-sie beschliesst den gesamten Voranschlag und die Rechnung der Synode; für den Synodalanteil am Finanzausgleich beschliesst sie Globalkredite in Prozent der verfügbaren Mittel und genehmigt die Rechnung;
+sie beschliesst den gesamten Voranschlag und die Rechnung der
+Synode; für den Synodalanteil am Finanzausgleich beschliesst sie
+Globalkredite in Prozent der verfügbaren Mittel und genehmigt die
+Rechnung;
 3.
 sie setzt die Beiträge der Kirchgemeinden fest;
 4.
@@ -119,14 +124,18 @@ sie kann dieses Statut ändern; hiefür ist die Zustimmung von zwei
 Dritteln der anwesen-den Mitglieder erforderlich;
 7.
 sie nimmt von den Legislaturzielen des Synodalrates Kenntnis.
+3
+Die Mitglieder der Synodalversammlung können parlamentarische Vorstösse (Motionen, Postulate, Interpellationen, Kleine Anfragen) zuhanden
+des Synodalrates einreichen; hier gilt das Gemeindegesetz1) sinngemäss.
+1
+
+1)
 
 2
 
-423.11
-Die Mitglieder der Synodalversammlung können parlamentarische Vorstösse (Motionen, Postulate, Interpellationen, Kleine Anfragen) zuhanden
-des Synodalrates einreichen; hier gilt das Gemeindegesetz 1) sinngemäss.
-3
+BGS 131.1.
 
+423.11
 § 6
 Bestand des Synodalrates
 1
@@ -138,7 +147,6 @@ mit beratender Stimme Einsitz zu nehmen.
 Der Präsident oder die Präsidentin der Synode führt den Vorsitz.
 § 7
 Befugnisse des Synodalrates
-1
 Der Synodalrat wählt:
 1.
 die Finanzkommission;
@@ -174,29 +182,25 @@ zu (Ressortsystem).
 4
 Der Synodalrat kann für besondere Aufgaben Kommissionen oder Arbeitsgruppen bestellen; Kommissionen oder Arbeitsgruppen haben keine
 eigene Entscheidbefugnis.
+1
+
 § 8
 Ressortsystem
-1
 Der Synodalrat umschreibt die Sachgebiete (Ressorts), die er einzelnen
 seiner Mitglieder zuweist.
 2
 Die Leiter oder Leiterinnen der Ressorts stellen dem Synodalrat Antrag
 und vertreten die Geschäfte des Ressorts auch vor der Synodalversammlung.
-
-1)
-
-BGS 131.1.
+3
+Der Synodalrat kann den Leitern oder Leiterinnen der Ressorts die Befugnis zur Verwendung bestimmter Kredite im Rahmen des Voranschlages
+und Kompetenzen gemäss Organisationsreglement übertragen.
+1
 
 3
 
 423.11
-Der Synodalrat kann den Leitern oder Leiterinnen der Ressorts die Befugnis zur Verwendung bestimmter Kredite im Rahmen des Voranschlages
-und Kompetenzen gemäss Organisationsreglement übertragen.
-3
-
 § 9
 Finanzkommission
-1
 Die Finanzkommission besteht aus fünf Mitgliedern, von denen höchstens
 eines dem Synodalrat angehört. Der Verwalter oder die Verwalterin hat
 beratende Stimme.
@@ -206,14 +210,66 @@ Synodalrat dazu und zur Verteilung des Synodalanteils am Finanzausgleich
 Antrag.
 3
 Der Synodalrat kann der Finanzkommission weitere Aufgaben übertragen.
+1
+
 § 10
 Rechnungsprüfung
-1
 Die Rechnungsprüfungskommission besteht aus drei Mitgliedern, die
 nicht dem Synodalrat angehören. Die Rechnungsprüfung kann auch durch
 eine externe Kontrollstelle vorgenommen werden.
+
+1
+
 Vom Regierungsrat mit RRB Nr. 2012/872 vom 1. Mai 2012 genehmigt.
 Inkrafttreten am 1. April 2012.
 Publiziert im Amtsblatt vom 11. Mai 2012.
 
 4
+
+423.11
+* Änderungstabelle - Nach Beschluss
+Beschluss
+28.01.2019
+28.01.2019
+
+Inkrafttreten
+01.01.2019
+01.01.2019
+
+Element
+§ 4 Abs. 1
+§ 4 Abs. 2
+
+Änderung
+geändert
+geändert
+
+GS Fundstelle
+GS 2019, 1
+GS 2019, 1
+
+5
+
+423.11
+* Änderungstabelle - Nach Artikel
+Element
+§ 4 Abs. 1
+§ 4 Abs. 2
+
+6
+
+Beschluss
+28.01.2019
+28.01.2019
+
+Inkrafttreten
+01.01.2019
+01.01.2019
+
+Änderung
+geändert
+geändert
+
+GS Fundstelle
+GS 2019, 1
+GS 2019, 1
