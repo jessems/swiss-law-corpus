@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "585.115"
 title: "Beschluss des Interkantonalen Organs Technische Handelshemmnisse (IOTH)"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/6591/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/241664/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1785"
 format: "pdf"
 ---
@@ -13,13 +13,13 @@ format: "pdf"
 
 Beschluss des Interkantonalen Organs Technische
 Handelshemmnisse (IOTH)
-Vom 18. September 2014 (Stand 1. Januar 2015)
+Vom 18. September 2014 (Stand 1. Januar 2019)
 
 Das Interkantonale Organ Technische Handelshemmnisse (IOTH),
-gestützt auf Art. 6 Abs. 1 in Verbindung mit Art. 3 der Interkantonalen Vereinbarung
-zum Abbau technischer Handelshemmnisse (IVTH) vom 23. Oktober 1998 1),
+gestützt auf Art. 6 Abs. 1 in Verbindung mit Art. 3 der Interkantonalen Vereinbarung zum Abbau technischer Handelshemmnisse (IVTH) vom 23. Oktober 1998 1),
 beschliesst:
-Ziffer 1 Die Brandschutzvorschriften der Vereinigung Kantonaler Feuerversicherungen (VKF) vom 18. September 2014 mit den Änderungen vom 17. September 2015 und 22. September 2016 gemäss den Anhängen 1 bis 20 gelten als verbindlich.
+Ziffer 1 Die Brandschutzvorschriften der Vereinigung Kantonaler Feuerversicherungen (VKF) vom 18. September 2014 mit den Änderungen vom 17. September 2015, 22. September 2016 und 20. September 2018 gemäss den
+Anhängen 1 bis 20 gelten als verbindlich. *
 Ziffer 2 Dieser Beschluss tritt am 1. Januar 2015 in Kraft.
 
 Lausanne, 18. September 2014
@@ -35,9 +35,84 @@ Christa Hostettler
 SAR 950.050
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2017/4-1
 
 1
+
+585.115
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+18.09.2014
+20.09.2018
+20.09.2018
+
+Inkrafttreten
+01.01.2015
+01.01.2019
+01.01.2019
+
+Element
+Erlass
+Ziffer 1
+Anhang Anhang 02
+
+20.09.2018
+
+01.01.2019
+
+Anhang Anhang 03
+
+2
+
+Änderung
+Erstfassung
+Titel geändert
+Name und Inhalt geändert
+Name und Inhalt geändert
+
+AGS Fundstelle
+2017/4-01
+2018/7-23
+2018/7-23
+2018/7-23
+
+585.115
+
+Änderungstabelle - Nach Paragraph
+Element
+Erlass
+Ziffer 1
+Anhang Anhang 02
+
+Beschluss
+18.09.2014
+20.09.2018
+20.09.2018
+
+Inkrafttreten
+01.01.2015
+01.01.2019
+01.01.2019
+
+Anhang Anhang 03
+
+20.09.2018
+
+01.01.2019
+
+Änderung
+Erstfassung
+Titel geändert
+Name und Inhalt geändert
+Name und Inhalt geändert
+
+AGS Fundstelle
+2017/4-01
+2018/7-23
+2018/7-23
+2018/7-23
+
+3
 
 585.115
 
@@ -1010,10 +1085,7 @@ BRANDSCHUTZRICHTLINIE
 
 Begriffe und Definitionen
 
-Anhang 2 zum Beschluss des Interkantonalen Organs Technische Handelshemmnisse (IOTH) vom 18. September 2014
-(SAR 585.115)
-
-01.01.2017 / 10-15de
+01.01.2019 / 10-15de
 
 Begriffe und Definitionen / 10-15de
 
@@ -1024,7 +1096,7 @@ BRANDSCHUTZRICHTLINIE
 Hinweise:
 Bestimmungen aus der Brandschutznorm sind in der Brandschutzrichtlinie grau hinterlegt.
 Die aktuelle Ausgabe dieser Brandschutzrichtlinie finden Sie im Internet unter
-www.praever.ch/de/bs/vs
+www.bsvonline.ch/de/vorschriften
 Vom IOTH am 22. September 2016 genehmigte Änderungen:
 - Begriff „Bedachung“ (Seite 13)
 - Begriff „Dachkonstruktionen“ (Seite 18)
@@ -1036,6 +1108,14 @@ Vom IOTH am 22. September 2016 genehmigte Änderungen:
 - Begriff „Raum“ (Seite 31)
 - Begriff „Überhohe Räume“ (Seite 34)
 - Begriff „Verkaufsräume“ (Seite 35)
+Vom IOTH am 20. September 2018 genehmigte Änderungen:
+- Begriff „Übereinstimmungserklärung Brandschutz“ (Seite 34)
+
+Änderungen im Anhang vom 22. September 2016:
+- zu „Aussen angebrachte Gewebe und Folien“ (Seite 40)
+- zu „Bedachung“ (Seite 41)
+- zu „Dachkonstruktionen“ (Seite 42)
+- zu „Raum“ (Seite 48)
 
 Zu beziehen bei:
 Vereinigung Kantonaler Feuerversicherungen
@@ -1047,7 +1127,7 @@ Tel
 Fax
 031 320 22 99
 E-mail
-mail@vkf.ch
+mail@vkg.ch
 Internet www.vkf.ch
 
 2
@@ -1133,7 +1213,7 @@ Bauten und Anlagen
 
 13
 
-Bedachung (siehe Anhang)
+Bedachung1 (siehe Anhang)
 
 13
 
@@ -1278,7 +1358,7 @@ Büro- und Gewerbebauten
 
 18
 
-Dachkonstruktionen (siehe Anhang)
+Dachkonstruktionen1 (siehe Anhang)
 
 18
 
@@ -1304,7 +1384,7 @@ Doppelfassaden (Bauten mit Doppelfassaden) (siehe Anhang)
 
 18
 
-Einliegerwohnung
+Einliegerwohnung1
 
 19
 
@@ -1396,7 +1476,7 @@ Funktionskontrollen
 
 22
 
-Galerie
+Galerie1
 
 22
 
@@ -1422,7 +1502,7 @@ Gefährliche Stoffe
 
 23
 
-Gesamthöhe (siehe Anhang)
+Gesamthöhe1 (siehe Anhang)
 
 23
 
@@ -1510,7 +1590,7 @@ Kennzeichnung von Fluchtwegen und Ausgängen
 
 25
 
-Kindertagesstätten
+Kindertagesstätten1
 
 25
 
@@ -1628,7 +1708,7 @@ Nutzung
 
 29
 
-Nutzungseinheit
+Nutzungseinheit1
 
 29
 
@@ -1698,7 +1778,7 @@ Rauchschutz-Druckanlagen (RDA)
 
 31
 
-Raum (siehe Anhang)
+Raum1 (siehe Anhang)
 
 31
 
@@ -1816,11 +1896,11 @@ Treppenanlagen
 
 34
 
-Übereinstimmungserklärung Brandschutz
+Übereinstimmungserklärung2
 
 34
 
-Überhohe Räume
+Überhohe Räume1
 
 34
 
@@ -1840,7 +1920,7 @@ Verkaufsgeschäfte
 
 35
 
-Verkaufsräume
+Verkaufsräume1
 
 35
 
@@ -1917,6 +1997,10 @@ Weitere Bestimmungen
 Inkrafttreten
 
 37
+
+Anhang
+
+38
 
 10
 
@@ -2962,9 +3046,9 @@ Bei entsprechender Ausgestaltung können diese die Anforderungen eines vertikale
 erfüllen.
 -
 
-Übereinstimmungserklärung Brandschutz
-Mit der Übereinstimmungserklärung Brandschutz bestätigt der Eigentümer rechtsgültig die vollständige und fachgerechte Ausführung der Baute oder Anlage gemäss dem Standardkonzept der
-Brandschutzvorschriften oder des Brandschutzkonzeptes.
+Übereinstimmungserklärung2
+Mit der Übereinstimmungserklärung bescheinigt der QS-Verantwortliche Brandschutz der Eigentümerschaft sowie der Brandschutzbehörde die ordnungsgemässe Umsetzung aller ihm durch die
+Brandschutzvorschriften auferlegten Qualitätssicherungsmassnahmen.
 
 Überhohe Räume1
 Als überhohe Räume gelten z. B. Ausstellungs-, Industrie-, Produktionshallen usw. mit einer Raumhöhe > 6.0 m.
@@ -2976,10 +3060,12 @@ Transportleitungen), Abfüllen (d. h. Umfüllen in Behälter wie Fässer, Kannen
 für motorische Zwecke), Aufbereiten, Verarbeiten, Verwenden, Umpumpen, Mischen, Reinigen,
 Wiedergewinnen, Vernichten und Entsorgen.
 1
+2
 
 34
 
 Fassung gemäss Beschluss IOTH vom 22. September 2016
+Fassung gemäss Beschluss IOTH vom 20. September 2018
 
 BRANDSCHUTZRICHTLINIE
 
@@ -3080,12 +3166,330 @@ Als Zwischenlager gilt ein kurzzeitiges Bereitstellen (maximal 8 Stunden) für e
 
 Weitere Bestimmungen
 Erlasse, Publikationen und „Stand der Technik Papiere“, die ergänzend zu dieser Brandschutzrichtlinie zu beachten sind, werden im periodisch aktualisierten Verzeichnis der TKB-VKF aufgeführt
-(VKF, Postfach, 3001 Bern oder http://www.praever.ch/de/bs/vs).
+(VKF, Postfach, 3001 Bern oder www.bsvonline.ch/de/vorschriften).
 
 Inkrafttreten
 Diese Brandschutzrichtlinie wird mit Beschluss des zuständigen Organs der Interkantonalen Vereinbarung zum Abbau Technischer Handelshemmnisse (IVTH) vom 18. September 2014 für verbindlich erklärt und auf den 1. Januar 2015 in Kraft gesetzt. Die Verbindlichkeit gilt für alle Kantone.
 
 37
+
+Begriffe und Definitionen / 10-15de
+
+BRANDSCHUTZRICHTLINIE
+
+Anhang
+Ausführungen in diesem Anhang erklären einzelne Richtlinienbestimmungen, ohne selbst Eigenständigkeit oder zusätzlich Vorschriftenstatus beanspruchen zu können.
+
+zu
+
+Abwehrender Brandschutz
+
+Im Rahmen von Standard- oder Brandschutzkonzepten sind nur Massnahmen des abwehrenden
+Brandschutzes zu projektieren und umzusetzen, welche einen direkten Zusammenhang mit der
+Baute oder Anlage haben.
+Berücksichtigt werden müssen zum Beispiel:
+a Aufstellungs- und Bewegungsflächen für die Feuerwehr (z. B. für Tanklöschfahrzeug, Autodrehleiter);
+b Zugänglichkeit zu Hydranten, Einspeise- und Entnahmestellen;
+c Zugänglichkeit und Bewegungsfreiheit im Gebäude (z. B. Schlüsselbox, Interventionsöffnungen
+in Fassaden, Feuerwehraufzug);
+d Zugänglichkeit und Bedienung von Einrichtungen des technischen Brandschutzes (z. B. Zugang
+zur Sprinklerzentrale, Platzierung des Feuerwehrbedien- und Anzeigeteils der Brandmeldeanlage, Bedienstelle oder manuelle Bedienung von Rauch- und Wärmeabzugsanlagen);
+e Gebäudefunkanlagen für die Kommunikation der Feuerwehr;
+f Kennzeichnung von Gefahren.
+Aspekte der Feuerwehrorganisation selbst und zur Vorbereitung von Einsätzen (z. B. Einsatzdokumente, Einsatzkonzepte) sind nicht Bestandteil von Standard- oder Brandschutzkonzepten.
+
+38
+
+BRANDSCHUTZRICHTLINIE
+
+zu
+
+Begriffe und Definitionen / 10-15de
+
+Aussenwandkonstruktionen
+
+Verwendung von Baustoffen gemäss der Brandschutzrichtlinie „Verwendung von Baustoffen“,
+Ziffer 3 „Gebäudehülle“, resp. Ziffer 4 „Gebäudeausbau“.
+
+39
+
+Begriffe und Definitionen / 10-15de
+
+zu
+
+BRANDSCHUTZRICHTLINIE
+
+Aussen angebrachte Gewebe und Folien
+
+Aussen angebrachte Gewebe und Folien (kein Bestandteil der Aussenwandkonstruktion):
+ Gewebe und Folien, primär für dekorative Zwecke resp. als Werbeplakat, welche auf der Aussenseite einer Aussenwandkonstruktion angebracht werden, ohne selbst Bestandteil der Aussenwandkonstruktion zu sein.
+
+Gerüstbekleidungen:
+ Netze, Gewebe und Folien, welche auf der Aussenseite eines Gerüstes angebracht werden.
+ Diese stehen in der Regel nur während der Umbaudauer des Gebäudes und haben zur eigentlichen Fassade immer einen Abstand von ≥ 0.8 m.
+
+40
+
+BRANDSCHUTZRICHTLINIE
+
+Begriffe und Definitionen / 10-15de
+
+zu
+
+Bedachung
+
+zu
+
+Beherbergungsbetriebe
+
+Die Brandschutzmassnahmen für abgelegene Beherbergungsbetriebe [c] (Berghütten) sind anwendbar, wenn folgende Bedingungen gleichzeitig erfüllt sind:
+- wenn sie weit entfernt von Siedlungsgebieten liegen;
+- lange Anfahrtswege aufweisen, welche eine rechtzeitige Intervention der Feuerwehr bzw. der
+Rettungskräfte verunmöglichen;
+- keine genügende Löschwasserversorgung zur Verfügung steht (kein Wasservorrat und / oder
+ungenügender Wasserdruck, kein Anschluss an das öffentliche Wasserversorgungsnetz);
+- keine dauernde Stromversorgung gewährleistet ist (keine öffentliche Netzstromversorgung). Photovoltaikanlagen und Notstromaggregate gelten als ungenügend.
+
+zu
+
+Brandbelastung
+
+Mobile Brandbelastung
+Richtwerte für Brandbelastungen bestimmter Nutzungen sind rechnerisch zu ermitteln.
+Immobile Brandbelastung
+Die für die immobile Brandbelastung anzurechnende Menge brennbaren Materials ist insbesondere
+abhängig von dessen Abbrandrate und Heizwert sowie von der geforderten Feuerwiderstandsdauer.
+Definition der Abbrandrate für Holz: Die Abbrandrate ist diejenige Holztiefe, die in der vorgegebenen
+Feuerwiderstandszeit an der Oberfläche von Holzteilen abbrennen kann. Sie ist von der Dichte des
+Holzes abhängig.
+Beispiele für Abbrandraten:
+Tanne / Fichte
+0.7 mm pro Minute
+Eiche
+
+0.5 mm pro Minute
+
+Brandbelastungsstufen
+Es werden folgende Brandbelastungsstufen unterschieden:
+ sehr kleine Brandbelastung:
+bis
+250 MJ/m2
+ kleine Brandbelastung:
+bis
+500 MJ/m2
+ mittlere Brandbelastung:
+bis
+1‘000 MJ/m2
+ grosse Brandbelastung:
+bis
+2‘000 MJ/m2
+ sehr grosse Brandbelastung:
+über 2‘000 MJ/m²
+
+41
+
+Begriffe und Definitionen / 10-15de
+
+zu
+
+BRANDSCHUTZRICHTLINIE
+
+Dachkonstruktionen
+
+Die Abgrenzung Dach / Wand bei ein- und auswärts geneigten Flächen erfolgt gemäss den nachfolgenden Skizzen. Konstruktionen im Neigungsbereich Dach (0° - 80°) sind gemäss Brandschutzrichtlinie
+„Verwendung von Baustoffen“, Ziffer 3.3 zu beurteilen. Konstruktionen im Neigungsbereich Wand (80° 180°) sind gemäss Ziffer 3.2 zu beurteilen.
+Beispiel: Dach
+
+42
+
+Beispiel: geneigte Fassade
+
+BRANDSCHUTZRICHTLINIE
+
+zu
+
+Begriffe und Definitionen / 10-15de
+
+Doppelfassaden (Bauten mit Doppelfassaden)
+
+ Die Doppelfassade ist eine mehrschichtige Aussenwandkonstruktion, welche zwei Fassadenebenen besitzt. Die äussere Ebene (Sekundärfassade) hat die Funktion auftretende Umwelteinwirkungen aufzunehmen. Die innere Ebene (Primärfassade) stellt den Abschluss zu den einzelnen
+Nutzbereichen dar und übernimmt in der Regel auch die Wärmedämmfunktion. Dazwischen entsteht ein Zwischenraum (Zwischenklimazone), welcher in der Regel über mehrere Geschosse in
+offener Verbindung steht.
+ Die Fenster der Primärfassade stehen in Verbindung zur Zwischenklimazone. Bei geöffneten
+Fenstern findet der Luftaustausch zwischen dem Innenraum und der Zwischenklimazone statt.
+
+zu
+
+Gesamthöhe
+
+Bei der Messweise der Gesamthöhe gelten die Bestimmungen der Interkantonalen Vereinbarung
+zur Harmonisierung der Baubegriffe (IVHB).
+
+43
+
+Begriffe und Definitionen / 10-15de
+
+zu
+
+BRANDSCHUTZRICHTLINIE
+
+Hinterlüftete Fassaden
+
+ Dabei ist die Aussenwandbekleidung, welche dem Schutz gegen Schlagregen dient, durch einen
+Hinterlüftungsraum von den dahinterliegenden Schichten getrennt. In Anlehnung an SIA 232-2;
+SN 564232-2:2011 „Hinterlüftete Bekleidungen von Aussenwänden“ setzt sich das Aussenwandbekleidungssystem aus der Aussenwandbekleidung, dem Hinterlüftungsraum, der Aussendämmebene und der Unterkonstruktion zusammen. Voraussetzung ist ein statisch tragender Verankerungsgrund. Die Aussenwandbekleidung kann auch aus dafür geeigneten Folien, Geweben usw.
+bestehen.
+ Fenster: Wetterschutzschicht der Fassade wird zum Fenster hin gezogen (Leibung), sodass
+Fenster in Verbindung mit Aussenklima steht.
+
+44
+
+BRANDSCHUTZRICHTLINIE
+
+zu
+
+Begriffe und Definitionen / 10-15de
+
+Kastenfenster
+
+ Als Kasten-, Verbundfenster, Zweite Haut-Fassadenelement oder Colsed Cavity Fassadenelement werden mehrschichtige Fensterelemente bezeichnet, welche ähnlich einer Doppelfassade
+eine äussere Wetterschutzverglasung, einem Zwischenklimabereich und einer Innenverglasung
+mit Wärmedämmfunktion bestehen. Im Zwischenklimabereich ist in der Regel den Sonnenschutz
+angebracht.
+ Im Gegensatz zu Doppelfassaden ist der Kasten eines jeden Fensterelementes, abgesehen von
+den notwendigen Öffnungen für die bauphysikalische Belüftung des Zwischenklimabereiches, allseitig geschlossen.
+ Kastenfenster öffnen immer als Ganzes, sodass bei geöffnetem Fensterelement der Innenraum
+in direkter Verbindung mit dem Aussenklima steht.
+ Grundsätzlich können Lochfenster und auch Vorhangfassadenelemente als Kastenfenster ausgebildet sein.
+
+45
+
+Begriffe und Definitionen / 10-15de
+
+zu
+
+BRANDSCHUTZRICHTLINIE
+
+Löschgeräte
+
+Handfeuerlöscher werden nach den Löschmitteln benannt:
+ Wasserlöscher
+Löschmittel Wasser mit oder ohne Netzmittel;
+ Schaumlöscher
+Löschmittel Luftschaum oder filmbildender Schaum;
+ Pulverlöscher
+Löschpulver ABC, BC oder D;
+ Kohlesäurelöscher
+Löschmittel Kohlendioxid (CO2).
+Als Treibmittel dienen Löschmittel, Druckgase in Treibmittelbehältern sowie komprimierte Gase im
+Löschmittelbehälter. Nach Art der Brandstoffe werden unterschieden:
+ Brandklasse A
+Brände von festen Stoffen, die unter Glutbildung abbrennen, wie Holz, duroplastische Kunststoffe, Papier, Stroh, Textilien;
+ Brandklasse B
+Brände von flüssigen oder flüssig werdenden Stoffen, wie Lösungsmittel, Benzin, Öle, Fette,
+Wachse, thermoplastische Kunststoffe, Bitumen, Teer;
+ Brandklasse C
+Brände von Gasen wie Erdgas, Propan, Butan, Acetylen, Wasserstoff;
+ Brandklasse D
+Brände von Metallen wie Aluminium, Kalium, Magnesium, Natrium, Titan, Zirconium;
+ Brandklasse F
+Brände von Speiseölen / -fetten (pflanzlichen oder tierischen Ursprungs) in Frittier- und Fettbackgeräten sowie anderen Kücheneinrichtungen.
+
+zu
+
+Lufttechnische Anlagen
+
+Luftart
+Aussenluft
+Zuluft
+Raumluft
+Überströmluft
+Abluft
+Umluft
+Fortluft
+
+46
+
+Definition
+Unbehandelte Luft, welche von aussen in das System oder in eine
+Öffnung eintritt;
+Luft im System nach der Luftbehandlung bis zum Eintritt in den
+versorgten Raum;
+Luft im versorgten Raum;
+Raumluft, welche von einem versorgten Raum in einen zweiten strömt;
+Luft, welche den versorgten Raum oder den Raum, in welchem die Luft
+übergeströmt ist verlässt;
+Abluft, welche wieder der Luftbehandlung zugeführt wird;
+Luft, welche in die Atmosphäre ausgestossen wird.
+
+BRANDSCHUTZRICHTLINIE
+
+zu
+
+Begriffe und Definitionen / 10-15de
+
+Membranfassaden
+
+ Membran-, Textil- oder Folienfassaden sind dünnhäutige, vorgespannte Konstruktionen. Die mechanisch oder pneumatisch vorgespannten Materialien können Belastungen aus Winddruck- und
+Windsog in Primärkonstruktionen abtragen. Textile Membrane aus thermoplastischen Kunststofffasern bzw. Naturfasern wie Leinen, Baumwolle, Seide oder Hanf sind in der Regel Gewebe. Eine zweiseitig aufgebrachte Beschichtung schützt sie vor UV-Strahlung, Witterungseinflüssen und
+Mikroorganismen. Brandeigenschaften werden durch die wasserdichten Beschichtungen verbessert. Neben textilen Membranen werden unter Kunststoff-Folien besonders ETFE-Folien, ein Fluorpolymer-Werkstoff, als pneumatisch vorgespannte Membrankonstruktionen eingesetzt. ETFEFolien werden als transparente, mehrschichtige Ausfachungselemente in Fassadenkonstruktionen verwendet.
+ Kann die Funktion einer normalen Gebäudehülle übernehmen oder ganze (historische) Gebäude
+umhüllen, so dass diese in einer Zwischenklimazone stehen und somit geringere Anforderungen
+an die Wärmedämmung des bestehenden Baukörpers gestellt werden. In letzterem Fall erfolgt
+die Belüftung der Innenräume analog einer Doppelfassade in die Zwischenklimazone.
+
+47
+
+Begriffe und Definitionen / 10-15de
+
+zu
+
+BRANDSCHUTZRICHTLINIE
+
+Pfosten-Riegel-Fassaden
+
+ Wandsystem aus tragenden Pfosten mit eingesetzten Querriegeln. In die dadurch gebildeten
+Einzelfelder sind Isoliergläser, Paneele oder Fensterflügel eingesetzt.
+ Pfosten-Riegel-Fassaden laufen in der Regel über mehrere Geschosse vor der Deckenstirne
+durch (ähnlich Vorhangfassade), können jedoch auch ähnlich einem Lochfenster nur als (geschosshohe) Fensterbänder eingebaut werden.
+
+zu
+
+Raum
+
+Als untergeordnete, abgetrennte Bereiche gelten insbesondere: kleine Putzräume, mehrteilige Sanitärbereiche (z. B. Garderobe / Duschen, WC), kleine Technikräume, begehbare Einbauschränke
+usw.).
+
+zu
+
+Vorhangfassaden
+
+ Fensterelement geschossübergreifend. Fensterelement wird im Bereich der Deckenstirne befestigt und läuft vor der Deckenstirne durch.
+ Fensterelement steht in direkter Verbindung mit dem Aussenklima.
+ Vertikale Brandabschnittsbildung im Bereich der Deckenstirne / Fassadenelementes aufwändig
+zu lösen.
+ Horizontale Brandabschnittsbildung im Bereich des Fassadenelementes aufwändig zu lösen.
+
+48
+
+BRANDSCHUTZRICHTLINIE
+
+zu
+
+Begriffe und Definitionen / 10-15de
+
+Wärmedämmverbundsysteme
+
+ Hohlraumfreies Verbundsystem aus Wand, Wärmedämmschicht (gemäss SN EN 13499:2003
+und / oder SN EN 13500:2003) und Aussenputz.
+ Aussenwand in der Regel vollflächig zwischen den Decken verlaufend. AK Deckenstirne = AK
+Wand.
+ Wärmedämmschicht in der Regel aus brennbaren Baustoffen.
+ Fenster in der Regel als Lochfenster. Fenster steht in Verbindung mit dem Aussenklima.
+
+Die Zeichnungen im Anhang sind urheberrechtlich geschützt. Nachdruck, Vervielfältigungen,
+Aufnahmen auf oder in sonstige Medien oder Datenträger unter Quellenangabe erlaubt.
+49
 
 585.115
 
@@ -3097,10 +3501,7 @@ BRANDSCHUTZRICHTLINIE
 
 Qualitätssicherung im Brandschutz
 
-Anhang 3 zum Beschluss des Interkantonalen Organs Technische Handelshemmnisse (IOTH) vom 18. September 2014
-(SAR 585.115)
-
-01.01.2017 / 11-15de
+01.01.2019 / 11-15de
 
 Qualitätssicherung im Brandschutz / 11-15de
 
@@ -3111,7 +3512,23 @@ BRANDSCHUTZRICHTLINIE
 Hinweise:
 Bestimmungen aus der Brandschutznorm sind in der Brandschutzrichtlinie grau hinterlegt.
 Die aktuelle Ausgabe dieser Brandschutzrichtlinie finden Sie im Internet unter
-www.praever.ch/de/bs/vs
+www.bsvonline.ch/de/vorschriften
+Vom IOTH am 20. September 2018 genehmigte Änderungen:
+- Ziffer 4.1.1, lit. e (Seite 9)
+- Ziffer 4.1.3, lit. e (Seite 10)
+- Ziffer 4.1.4, lit. f (Seite 11)
+- Ziffer 4.1.5, lit. e (Seite 11)
+- Ziffer 4.1.6, lit. c (Seite 11)
+- Ziffer 4.1.7, lit. i (Seite 12)
+
+Änderung im Anhang vom 22. September 2016:
+- zu Ziffer 5, Tabelle (Seite 19)
+Änderungen im Anhang vom 20. September 2018:
+- zu Ziffer 4.1.3 (Seite 18)
+- zu Ziffer 5 (Seiten 18 und 19)
+- zu Ziffer 5.1.4 (Seiten 21 und 22)
+- zu Ziffer 5.2.4 (Seiten 23 und 24)
+- zu Ziffer 5.3.4 (Seiten 25 und 26)
 
 Zu beziehen bei:
 Vereinigung Kantonaler Feuerversicherungen
@@ -3123,7 +3540,7 @@ Tel
 Fax
 031 320 22 99
 E-mail
-mail@vkf.ch
+mail@vkg.ch
 Internet www.vkf.ch
 
 2
@@ -3175,7 +3592,7 @@ Projektorganisation
 Projektprozess
 Anforderungen an Projektbeteiligte
 Anforderungen Gesamtleiter
-Anforderungen QS Verantwortlicher Brandschutz
+Anforderungen QS-Verantwortlicher Brandschutz
 Anforderungen Fachplaner
 Anforderungen Fachplaner technischer Brandschutz
 Anforderungen Errichter
@@ -3211,9 +3628,9 @@ besonderen Brandrisiken
 
 Allgemeine Umsetzung
 Aufgaben der Projektbeteiligten
-Aufgaben Eigentümer- und Nutzerschaft (siehe Anhang)
+Aufgaben Eigentümer- und Nutzerschaft
 Aufgaben Gesamtleiter
-Aufgaben QS Verantwortlicher Brandschutz
+Aufgaben QS-Verantwortlicher Brandschutz (siehe Anhang)
 Aufgaben Fachplaner
 Aufgaben Fachplaner technischer Brandschutz
 Aufgaben Errichter
@@ -3253,25 +3670,25 @@ Aufgaben Brandschutzbehörde
 
 Umsetzung in Abhängigkeit der Qualitätssicherungsstufe (siehe Anhang)
 Qualitätssicherungsstufe 1 (QSS 1)
-Umsetzung QSS 1
+Umsetzung QSS 1 (siehe Anhang)
 Projektorganisation QSS 1 (siehe Anhang)
-Anforderungen QS Verantwortlicher Brandschutz QSS 1
-Leistungsbild QS Verantwortlicher Brandschutz QSS 1 (siehe Anhang)
+Anforderungen QS-Verantwortlicher Brandschutz QSS 1
+Leistungsbild QS-Verantwortlicher Brandschutz QSS 1 (siehe Anhang)
 Qualitätssicherungsstufe 2 (QSS 2)
-Umsetzung QSS 2
+Umsetzung QSS 2 (siehe Anhang)
 Projektorganisation QSS 2 (siehe Anhang)
-Anforderungen QS Verantwortlicher Brandschutz QSS 2
-Leistungsbild QS Verantwortlicher Brandschutz QSS 2 (siehe Anhang)
+Anforderungen QS-Verantwortlicher Brandschutz QSS 2
+Leistungsbild QS-Verantwortlicher Brandschutz QSS 2 (siehe Anhang)
 Qualitätssicherungsstufe 3 (QSS 3)
-Umsetzung QSS 3
+Umsetzung QSS 3 (siehe Anhang)
 Projektorganisation QSS 3 (siehe Anhang)
-Anforderungen QS Verantwortlicher Brandschutz QSS 3
-Leistungsbild QS Verantwortlicher Brandschutz QSS 3 (siehe Anhang)
+Anforderungen QS-Verantwortlicher Brandschutz QSS 3
+Leistungsbild QS-Verantwortlicher Brandschutz QSS 3 (siehe Anhang)
 Qualitätssicherungsstufe 4 (QSS 4)
-Umsetzung QSS 4
+Umsetzung QSS 4 (siehe Anhang)
 Projektorganisation QSS 4 (siehe Anhang)
-Anforderungen QS Verantwortlicher Brandschutz QSS 4
-Leistungsbild QS Verantwortlicher Brandschutz QSS 4 (siehe Anhang)
+Anforderungen QS-Verantwortlicher Brandschutz QSS 4
+Leistungsbild QS-Verantwortlicher Brandschutz QSS 4 (siehe Anhang)
 
 12
 12
@@ -3330,7 +3747,11 @@ Inkrafttreten
 
 17
 
+Anhang
+
 4
+
+18
 
 BRANDSCHUTZRICHTLINIE
 
@@ -3340,8 +3761,8 @@ Qualitätssicherung im Brandschutz / 11-15de
 
 Geltungsbereich
 Diese Brandschutzrichtlinie definiert die minimalen Massnahmen zur Qualitätssicherung im
-Brandschutz über alle Phasen von Bauten und Anlagen. Sie definiert Prozesse und regelt
-die Zusammenarbeit zwischen allen Betroffenen und der Brandschutzbehörde.
+Brandschutz über alle Phasen von Bauten und Anlagen. Sie definiert Prozesse und regelt die
+Zusammenarbeit zwischen allen Betroffenen und der Brandschutzbehörde.
 
 2
 
@@ -3350,7 +3771,7 @@ Grundsätze
 2.1
 
 Qualitätssicherungspflicht
-1 Alle betroffenen Personen haben während dem gesamten Lebenszyklus der Baute oder
+1 Alle betroffenen Personen haben während des gesamten Lebenszyklus der Baute oder
 Anlage eine wirkungsvolle Qualitätssicherung im Brandschutz sicherzustellen.
 2 Die Massnahmen zur Qualitätssicherung im Brandschutz sind regelmässig zu überprüfen
 und im Bedarfsfall anzupassen.
@@ -3359,26 +3780,25 @@ und im Bedarfsfall anzupassen.
 2.2
 
 Dokumentationspflicht
-1 Zur Wahrung der Unterhaltspflicht sind der Eigentümerschaft von Bauten und Anlagen mit
+1 Zur Wahrung der Unterhaltspflicht sind der Eigentümerschaft einer Baute oder Anlage mit
 dem Bezug alle dazu erforderlichen Dokumente abzugeben.
 2 Die entsprechenden Dokumente sind durch die Eigentümer- und Nutzerschaft bei wesentlichen Änderungen nachzuführen.
-3 Die Eigentümerschaft hat die entsprechenden Dokumente bis zum abgeschlossenen
-Rückbau einer Baute oder Anlage aufzubewahren und der Brandschutzbehörde bei Bedarf
-zur Verfügung zu stellen.
+3 Die Eigentümerschaft hat die entsprechenden Dokumente bis zum abgeschlossenen Rückbau einer Baute oder Anlage aufzubewahren und der Brandschutzbehörde bei Bedarf zur Verfügung zu stellen.
 
 2.3
 
 Qualitätssicherungsstufe (QSS)
 1 Neubauten sowie bauliche oder nutzungsbezogene Änderungen an allen Bauten und Anlagen werden in eine der vier Qualitätssicherungsstufen (QSS) eingeteilt.
 2 Die Anforderungen an die Qualitätssicherung richten sich nach den Kriterien für Brandschutzanforderungen, Einrichtungen für den technischen Brandschutz sowie verwendeter
-Nachweisverfahren im Brandschutz. Die Einstufung erfolgt nach Nutzung, Gebäudegeometrie (Gebäudehöhe, Ausdehnung), Bauweise und besonderen Brandrisiken.
-3 Bei möglicher unterschiedlicher Einstufung, ist die jeweils höhere Qualitätssicherungsstufe (QSS) für die gesamte Baute oder Anlage massgebend. Bei klar abgegrenzten Gebäudeteilen mit unterschiedlichen Einstufungen ist die Festlegung von mehreren Qualitätssicherungsstufen (QSS) möglich.
-4 Die Brandschutzbehörde legt die Qualitätssicherungsstufe (QSS 1 bis 4) fest. Sie kann
-bei gravierenden Gründen oder Projektänderungen, für eine gesamte Baute oder Anlage
-respektive für einen Teilbereich davon, eine höhere oder tiefere Qualitätssicherungsstufe
-festlegen.
-5 Die Brandschutzbehörde kann zusätzliche branchenspezifische Qualitätssicherungsmassnahmen für eine gesamte Baute oder Anlage respektive für einen Teilbereich davon,
-verlangen (z. B. Holzbau, dämmschichtbildendes Brandschutzsystem, Explosionsschutz).
+Nachweisverfahren im Brandschutz. Die Einstufung erfolgt nach Nutzung, Gebäudegeometrie
+(Gebäudehöhe, Ausdehnung), Bauweise und besonderen Brandrisiken.
+3 Bei möglicher unterschiedlicher Einstufung ist die jeweils höhere Qualitätssicherungsstufe
+(QSS) für die gesamte Baute oder Anlage massgebend. Bei klar abgegrenzten Gebäudeteilen
+mit unterschiedlichen Einstufungen ist die Festlegung von mehreren Qualitätssicherungsstufen (QSS) möglich.
+4 Die Brandschutzbehörde legt die Qualitätssicherungsstufe (QSS 1 bis 4) fest. Sie kann bei
+gravierenden Gründen oder Projektänderungen für eine gesamte Baute oder Anlage respektive für einen Teilbereich davon eine höhere oder tiefere Qualitätssicherungsstufe festlegen.
+5 Die Brandschutzbehörde kann zusätzliche, branchenspezifische Qualitätssicherungsmassnahmen für eine gesamte Baute oder Anlage respektive für einen Teilbereich davon verlangen
+(z. B. Holzbau, dämmschichtbildendes Brandschutzsystem, Explosionsschutz).
 
 5
 
@@ -3400,13 +3820,11 @@ BRANDSCHUTZRICHTLINIE
 
 1 Für alle Neubau-, Mieterausbau-, Umbau-, Sanierungs- und Umnutzungsprojekte ist eine
 entsprechende Projektorganisation aufzubauen.
-2 Die Aufgaben der Projektorganisation sind das Koordinieren, Terminieren, Planen, Dokumentieren, Steuern und Kontrollieren aller Leistungen der Personen, die bei Planung und
-Ausführung der Baute oder Anlage tätig sind.
+2 Die Aufgaben der Projektorganisation sind Koordinieren, Terminieren, Planen, Dokumentieren, Steuern und Kontrollieren aller Leistungen der Personen, die bei Planung und Ausführung der Baute oder Anlage tätig sind.
 3.1.2
 
 Projektprozess
-1 Alle erforderlichen Arbeitsschritte und deren Dokumentation für die Gewährleistung der
-Brandsicherheit sind phasengerecht und rechtzeitig von den Verantwortlichen zu erbringen.
+1 Alle erforderlichen Arbeitsschritte und deren Dokumentation zur Gewährleistung der Brandsicherheit sind phasengerecht und rechtzeitig von den Verantwortlichen zu erbringen.
 2 Die Arbeitsschritte sind projekt- und objektspezifisch festzulegen und die Verantwortlichkeiten und die Zuweisung der Aufgaben klar zu regeln.
 
 3.2
@@ -3416,31 +3834,31 @@ Anforderungen an Projektbeteiligte
 3.2.1
 
 Anforderungen Gesamtleiter
-Qualitätsmanagement und hohe Leitungskompetenz, breites Fachwissen in Planung und
-Ausführung in allen beteiligten Disziplinen und deren Schnittstellen.
+Qualitätsmanagement und hohe Leitungskompetenz, breites Fachwissen in Planung und Ausführung in allen beteiligten Disziplinen und deren Schnittstellen.
 
 3.2.2
 
-Anforderungen QS Verantwortlicher Brandschutz
-1 Angewandtes Fachwissen Qualitätssicherung bei Projektierung, Ausschreibung und Realisation von Bauten und Anlagen. Der Qualitätssicherungsstufe entsprechende Kenntnisse
-der Brandschutzvorschriften, der behördlichen Abläufe und für das Erstellen oder Prüfen auf
-Plausibilität von Dokumenten (z. B. Brandschutzkonzepte, Brandschutzpläne, Brandschutznachweise).
-2 In Abhängigkeit der Qualitätssicherungsstufe muss der QS Verantwortliche Brandschutz
-über eine Anerkennung zum Brandschutzfachmann VKF, respektive Brandschutzexperten
+Anforderungen QS-Verantwortlicher Brandschutz
+1 Angewandtes Fachwissen Qualitätssicherung bei Projektierung, Ausschreibung und Realisierung von Bauten und Anlagen. Der Qualitätssicherungsstufe entsprechende Kenntnisse
+der Brandschutzvorschriften, der behördlichen Abläufe und Kenntnisse für das Erstellen oder
+Prüfen auf Plausibilität von Dokumenten (z. B. Brandschutzkonzepte, Brandschutzpläne,
+Brandschutznachweise).
+2 In Abhängigkeit der Qualitätssicherungsstufe muss der QS-Verantwortliche Brandschutz
+über eine Anerkennung zum Brandschutzfachmann VKF respektive Brandschutzexperten
 VKF oder über eine gleichwertige Ausbildung verfügen.
 
 3.2.3
 
 Anforderungen Fachplaner
-Gute Kenntnisse der Brandschutzvorschriften, der Normen und des Stand der Technik im
+Gute Kenntnisse der Brandschutzvorschriften, der Normen und des Standes der Technik im
 jeweiligen Fachgebiet für die Fachplanung und die Fachbauleitung.
 
 3.2.4
 
 Anforderungen Fachplaner technischer Brandschutz
-1 Sehr gute Kenntnisse der Brandschutzvorschriften, der Normen und des Stand der Technik im jeweiligen Fachgebiet des technischen Brandschutzes für die Fachplanung und Fachbauleitung.
-2 Teilweise ist eine VKF-Anerkennung als Fachplaner für die Planung von Einrichtungen
-des technischen Brandschutzes (z. B. für BMA, SPA) erforderlich.
+1 Sehr gute Kenntnisse der Brandschutzvorschriften, der Normen und des Standes der Technik im jeweiligen Fachgebiet des technischen Brandschutzes für die Fachplanung und Fachbauleitung.
+2 Teilweise ist eine VKF-Anerkennung als Fachplaner für die Planung von Einrichtungen des
+technischen Brandschutzes (z. B. für BMA, SPA) erforderlich.
 
 6
 
@@ -3451,9 +3869,9 @@ BRANDSCHUTZRICHTLINIE
 Qualitätssicherung im Brandschutz / 11-15de
 
 Anforderungen Errichter
-1 Kenntnisse der Brandschutzvorschriften, der Normen und des Stand der Technik im jeweiligen Fachgebiet für die Ausführung.
-2 Teilweise ist eine VKF-Anerkennung als Fachfirmen für die Erstellung von Einrichtungen
-des technischen Brandschutzes (z. B. für BMA, SPA) erforderlich.
+1 Kenntnisse der Brandschutzvorschriften, der Normen und des Standes der Technik im jeweiligen Fachgebiet für die Ausführung.
+2 Teilweise ist eine VKF-Anerkennung als Fachfirma für die Erstellung von Einrichtungen des
+technischen Brandschutzes (z. B. für BMA, SPA) erforderlich.
 
 3.3
 
@@ -3461,8 +3879,7 @@ Qualitätssicherungsstufen (QSS) für bestimmte Nutzungen
 
 3.3.1
 
-Tabelle zur Bestimmung der QSS für Bauten und Anlagen mit bestimmten
-Nutzungen
+Tabelle zur Bestimmung der QSS für Bauten und Anlagen mit bestimmten Nutzungen
 Objektspezifisch kann die Brandschutzbehörde eine höhere oder tiefere QSS festlegen.
 
 Gebäudehöhenkategorie
@@ -3479,7 +3896,7 @@ Hochhäuser
 – Schule
 – Parking (über Terrain, im 1. UG oder 2. UG)
 – Landwirtschaft
-– Industrie- und Gewerbe mit q bis 1‘000 MJ/m2
+– Industrie und Gewerbe mit q bis 1'000 MJ/m2
 
 1
 
@@ -3491,7 +3908,7 @@ Hochhäuser
 – Räume mit grosser Personenbelegung (> 300)
 – Verkaufsgeschäfte
 – Parking (unter Terrain im 3. UG oder tiefer)
-– Industrie- und Gewerbe mit q über 1‘000 MJ/m2
+– Industrie- und Gewerbe mit q über 1'000 MJ/m2
 – Hochregallager
 
 2
@@ -3521,10 +3938,9 @@ Qualitätssicherungsstufen (QSS) für Teilbereiche mit besonderen Brandrisiken
 
 3.4.1
 
-Tabelle zur Bestimmung der QSS für Bauten und Anlagen mit Teilbereichen mit
-besonderen Brandrisiken
-Objektspezifisch kann die Brandschutzbehörde, für eine gesamte Baute respektive für einen
-klar abgegrenzten Gebäudeteil davon, eine höhere oder tiefere QSS festlegen.
+Tabelle zur Bestimmung der QSS für Bauten und Anlagen mit Teilbereichen mit besonderen Brandrisiken
+Objektspezifisch kann die Brandschutzbehörde für eine gesamte Baute respektive für einen
+klar abgegrenzten Gebäudeteil davon eine höhere oder tiefere QSS festlegen.
 
 Besondere Brandrisiken
 Ausdehnung, Bauweise, Brandlast
@@ -3535,8 +3951,7 @@ geringer Höhe mittlerer Höhe
 
 Hochhäuser
 
-– Aussenwand: Bekleidungen und / oder Wärmedämmungen in Aussenwandbekleidungen mit brennbaren
-Bauprodukten
+– Aussenwand: Bekleidungen und/oder Wärmedämmungen in Aussenwandbekleidungen mit brennbaren Bauprodukten
 
 1
 
@@ -3554,11 +3969,12 @@ brennbaren Bauprodukten oder mit Kapselung
 3
 
 – Tragwerke oder brandabschnittsbildende Bauteile mit
-Brandschutz-Spritzputz oder mit dämmschichtbildenden Brandschutzsystemen
-– Gefährliche Stoffe (brennbare Gase bis 1‘000 kg;
-leichtbrennbare Flüssigkeiten bis 2‘000 l; Pneulager bis
-60 t; Feuerwerkskörper bis 300 kg; Stoffe, die im
-Brandfall eine Gefahr für Mensch und Umwelt darstellen bis zur Störfallgrenze)
+Brandschutz-Spritzputz oder mit dämmschichtbildenden
+Brandschutzsystemen
+– Gefährliche Stoffe (brennbare Gase bis 1'000 kg;
+leichtbrennbare Flüssigkeiten bis 2'000 l; Pneulager bis
+60 t; Feuerwerkskörper bis 300 kg; Stoffe, die im Brandfall eine Gefahr für Mensch und Umwelt darstellen bis
+zur Störfallgrenze)
 – Explosionsgefährdete Räume oder Zonen
 
 2
@@ -3567,18 +3983,17 @@ Brandfall eine Gefahr für Mensch und Umwelt darstellen bis zur Störfallgrenze)
 
 3
 
-– Bauten mit Atrien
+– Bauten mit Atrium
 – Bauten mit Doppelfassade
-– Brandabschnittsfläche über 7‘200 m2
+– Brandabschnittsfläche über 7'200 m2
 – Summe der Brandabschnittsfläche über 12'000 m2
 – Nachweis unter Anwendung von Nachweisverfahren im
-Brandschutz (innerhalb eines Standardkonzeptes der
+Brandschutz (innerhalb eines Standardkonzepts der
 Brandschutzvorschriften)
-– Hoher Anteil an technischem und / oder betrieblichen
+– Hoher Anteil an technischen und/oder betrieblichen
 Brandschutzmassnahmen
 – Umbau-, Sanierungs- und Umnutzungsprojekte unter
-Weiterführung der Nutzung bei Räumen mit grosser
-Personenbelegung (> 300)
+Weiterführung der Nutzung bei Räumen mit grosser Personenbelegung (> 300)
 
 2
 
@@ -3586,10 +4001,11 @@ Personenbelegung (> 300)
 
 3
 
-– Gefährliche Stoffe (brennbare Gase über 1‘000 kg;
-leichtbrennbare Flüssigkeiten über 2‘000 I; Pneulager
-über 60 t; Feuerwerkskörper über 300 kg; Stoffe, die
-im Brandfall eine Gefahr für Mensch und Umwelt darstellen über der Störfallgrenze)
+– Gefährliche Stoffe (brennbare Gase über 1'000 kg;
+leichtbrennbare Flüssigkeiten über 2'000 I; Pneulager
+über 60 t; Feuerwerkskörper über 300 kg; Stoffe, die im
+Brandfall eine Gefahr für Mensch und Umwelt darstellen
+über der Störfallgrenze)
 
 3
 
@@ -3606,13 +4022,11 @@ im Brandfall eine Gefahr für Mensch und Umwelt darstellen über der Störfallgr
 3
 
 [1] Keine Anwendung gemäss der Brandschutzrichtlinie „Verwendung von Baustoffen“.
-[2] Ist objektspezifisch von der Brandschutzbehörde festzulegen.
+[2] Objektspezifisch von der Brandschutzbehörde festzulegen.
 
 8
 
 BRANDSCHUTZRICHTLINIE
-
-Qualitätssicherung im Brandschutz / 11-15de
 
 4
 
@@ -3624,105 +4038,118 @@ Aufgaben der Projektbeteiligten
 
 4.1.1
 
-Aufgaben Eigentümer- und Nutzerschaft (siehe Anhang)
+Aufgaben Eigentümer- und Nutzerschaft
+
+Qualitätssicherung im Brandschutz / 11-15de
+
 Die Eigentümer- und Nutzerschaft von Bauten und Anlagen:
-a haben während dem gesamten Lebenszyklus der Baute oder Anlage eine wirkungsvolle
-Qualitätssicherung im Brandschutz sicherzustellen;
-b definieren die Projektziele und legen insbesondere die geplante Nutzung der Baute oder
-Anlage im Rahmen der Nutzungsvereinbarung fest;
-c stellen die projekt- und objektspezifische Organisation sicher und beauftragen Personen
-mit der erforderlichen Fachkompetenz im Bereich Brandschutz, Projektmanagement und
+a hat während des gesamten Lebenszyklus der Baute oder Anlage eine wirkungsvolle Qualitätssicherung im Brandschutz sicherzustellen;
+b definiert die Projektziele und legt insbesondere die geplante Nutzung der Baute oder Anlage im Rahmen der Nutzungsvereinbarung fest;
+c stellt die projekt- und objektspezifische Organisation sicher und beauftragt Personen mit
+der erforderlichen Fachkompetenz in den Bereichen Brandschutz, Projektmanagement und
 Qualitätssicherung;
-d beauftragen auf Verlangen der Brandschutzbehörde Experten und Fachingenieure sowie
-ein Kontrollorgan Brandschutz;
-e unterzeichnen rechtsgültig vor Bezug der Baute oder Anlage die Übereinstimmungserklärung Brandschutz und bestätigen der Brandschutzbehörde die vollständige und mängelfreie Umsetzung aller geplanten und erforderlichen Brandschutzmassnahmen (verfügt sie
-nicht über das notwendige Fachwissen, stützt sie sich auf die Übereinstimmungserklärung des QS Verantwortlichen Brandschutz);
+d beauftragt auf Verlangen der Brandschutzbehörde Experten und Fachingenieure sowie ein
+Kontrollorgan Brandschutz;
+e
+
+1
+
 f
 
-sorgen für den Erhalt der entsprechenden Dokumente zur Wahrung der Unterhaltspflicht
-und sind für die Nachführung bei wesentlichen Änderungen verantwortlich;
+sorgt für den Erhalt der entsprechenden Dokumente zur Wahrung der Unterhaltspflicht und
+ist für die Nachführung bei wesentlichen Änderungen verantwortlich;
 
-g sind dafür verantwortlich, dass Einrichtungen für den baulichen, technischen und abwehrenden Brandschutz sowie haustechnische Anlagen bestimmungsgemäss in Stand gehalten und jederzeit betriebsbereit sind;
-h sorgen für die Durchführung von Funktionskontrollen, integralen Tests, Wartung und Instandsetzung von Einrichtungen für den baulichen, technischen und abwehrenden Brandschutz während der gesamten Nutzungsdauer und dokumentieren dies im Gebäudekontrollbuch;
+g ist dafür verantwortlich, dass Einrichtungen für den baulichen, technischen und abwehrenden Brandschutz sowie haustechnische Anlagen bestimmungsgemäss in Stand gehalten
+werden und jederzeit betriebsbereit sind;
+h sorgt für die Durchführung von Funktionskontrollen, integralen Tests, Wartung und Instandsetzung von Einrichtungen für den baulichen, technischen und abwehrenden Brandschutz
+während der gesamten Nutzungsdauer und dokumentiert dies im Gebäudekontrollbuch;
 
 4.1.2
 
 i
 
-haben organisatorisch und personell die zur Gewährleistung der Brandsicherheit notwendigen Massnahmen zu treffen;
+hat organisatorisch und personell die zur Gewährleistung der Brandsicherheit notwendigen
+Massnahmen zu treffen;
 
 j
 
-stellen bei Umbau-, Sanierungs- oder Umnutzungsprojekten alle verfügbaren Dokumente
-wie Pläne, Brandschutz Revisionsunterlagen und Gebäudekontrollbuch zur Verfügung
-oder sorgen für eine detaillierte Bestandsaufnahme des vorhandenen Brandschutzes.
+stellt bei Umbau-, Sanierungs- oder Umnutzungsprojekten alle verfügbaren Dokumente wie
+Pläne, Revisionsunterlagen Brandschutz und das Gebäudekontrollbuch zur Verfügung oder sorgt für eine detaillierte Bestandsaufnahme des vorhandenen Brandschutzes.
 
 Aufgaben Gesamtleiter
 Der Gesamtleiter:
-a ist verantwortlich für die Erfüllung der Ziele in der Projektierung und Realisation von Bauten und Anlagen;
-b ist verantwortlich für die Qualitätssicherung bei der Projektierung und Realisation von
+a ist verantwortlich für die Erfüllung der Ziele in der Projektierung und Realisierung von Bauten und Anlagen;
+b ist verantwortlich für die Qualitätssicherung bei der Projektierung und Realisierung von
 Bauten und Anlagen;
-c stellt die Kommunikation mit der Eigentümer- und Nutzerschaft sowie der Behörde sicher,
-organisiert und koordiniert den Informationsfluss zwischen allen Projektbeteiligten;
+c stellt die Kommunikation mit der Eigentümer- und Nutzerschaft sowie der Brandschutzbehörde sicher und organisiert und koordiniert den Informationsfluss zwischen allen Projektbeteiligten;
 d ist verantwortlich für integrale Tests und behördliche Zwischen- und Endabnahmen von
 Bauten und Anlagen;
+e stellt sicher, dass die Mieterausbauten auf das übergeordnete Brandschutzkonzept des
+Grundausbaus abgestimmt sind;
+
+1 Fassung gemäss Beschluss IOTH vom 20. September 2018
 
 9
 
 Qualitätssicherung im Brandschutz / 11-15de
 
-BRANDSCHUTZRICHTLINIE
-
-e stellt sicher, dass die Mieterausbauten auf das übergeordnete Brandschutzkonzept des
-Grundausbaus abgestimmt sind;
 f
 
 4.1.3
 
-ist für die vollständige und fachgerechte Planung, Ausschreibung, Ausführung und Instruktion der Eigentümer- und Nutzerschaft verantwortlich. Einzelne Teilbereiche können
-zur Bearbeitung und Überwachung an Fachpersonen oder Errichter übertragen werden.
-Die Hauptverantwortung, insbesondere bezüglich der Schnittstellen zwischen den einzelnen Gewerken, bleibt beim Gesamtleiter.
+BRANDSCHUTZRICHTLINIE
 
-Aufgaben QS Verantwortlicher Brandschutz
-Der QS Verantwortliche Brandschutz:
-a ist für die Qualitätssicherung bei der Projektierung, Ausschreibung und Realisation aller
-baulichen, technischen, organisatorischen und abwehrenden Brandschutzmassnahmen
-verantwortlich;
+ist für die vollständige und fachgerechte Planung, Ausschreibung und Ausführung sowie
+die Instruktion der Eigentümer- und Nutzerschaft verantwortlich. Einzelne Teilbereiche können zur Bearbeitung und Überwachung an Fachpersonen oder Errichter übertragen werden. Die Hauptverantwortung, insbesondere bezüglich der Schnittstellen zwischen den einzelnen Gewerken, bleibt beim Gesamtleiter.
+
+Aufgaben QS-Verantwortlicher Brandschutz (siehe Anhang)
+Der QS-Verantwortliche Brandschutz:
+a ist für die Qualitätssicherung im Rahmen der Projektierung, Ausschreibung und Realisierung aller baulichen, technischen, organisatorischen und abwehrenden Brandschutzmassnahmen verantwortlich;
 b ist erster Ansprechpartner gegenüber der Brandschutzbehörde und verantwortlich für die
-Erstellung und Eingabe aller erforderlichen Dokumente für den Teil Brandschutz z. B. für
+Erstellung und Eingabe aller erforderlichen Dokumente für den Teil Brandschutz, z. B. für
 die Baueingabe, die Baufreigabe, die Bezugsfreigabe, für brandschutztechnische Bewilligungen und Genehmigungen. Einzelne Teilbereiche können zur Bearbeitung an Fachpersonen oder Errichter übertragen werden;
 c organisiert, plant und führt integrale Tests und behördliche Zwischen- und Endabnahmen
 von Bauten und Anlagen für den Teil Brandschutz durch;
 d ist zuständig für die Abstimmung der Mieterausbauten auf das übergeordnete Brandschutzkonzept des Grundausbaus;
-e bescheinigt vor Bezug der Baute oder Anlage der Eigentümerschaft sowie der Brandschutzbehörde die vollständige und mängelfreie Umsetzung aller geplanten und erforderlichen Brandschutzmassnahmen mit einer Übereinstimmungserklärung;
+e
+
+1
+
 f
 
-sorgt vor Bezug der Baute resp. vor Inbetriebnahme der Anlage für den Teil Brandschutz
+sorgt vor Bezug der Baute bzw. vor Inbetriebnahme der Anlage für den Teil Brandschutz
 für die erforderliche Instruktion der Eigentümer- und Nutzerschaft (ggf. des Sicherheitsbeauftragten Brandschutz) bezüglich Betrieb, Wartung und Unterhalt der Baute oder Anlage;
 
-g unterstützt die Eigentümer- und Nutzerschaft bei der Planung der organisatorischen
-Brandschutzmassnahmen, sowie der Organisation ihrer Unterhaltspflicht;
-h stellt die zur Erstellung der Einsatzdokumente notwendigen Unterlagen in geeigneter
-Form der Feuerwehrorganisation zur Verfügung;
+bescheinigt vor Bezug der Baute bzw. Inbetriebnahme der Anlage der Eigentümerschaft
+sowie der Brandschutzbehörde die ordnungsgemässe Umsetzung aller ihm durch die
+Brandschutzvorschriften auferlegten Qualitätssicherungsmassnahmen mit einer Übereinstimmungserklärung;
+
+g unterstützt die Eigentümer- und Nutzerschaft bei der Planung der organisatorischen Brandschutzmassnahmen sowie der Organisation ihrer Unterhaltspflicht;
+h stellt die zur Erstellung der Einsatzdokumente notwendigen Unterlagen in geeigneter Form
+der Feuerwehrorganisation zur Verfügung;
 
 4.1.4
 
 i
 
-ist für die Abgabe der nachgeführten Brandschutzpläne zu Händen der Brandschutzbehörde und Feuerwehrorganisation verantwortlich;
+ist für die Abgabe der nachgeführten Brandschutzpläne zuhanden der Brandschutzbehörde
+und Feuerwehrorganisation verantwortlich;
 
 j
 
-ist für die Abgabe der Revisionsunterlagen Brandschutz zu Händen der Eigentümerschaft
+ist für die Abgabe der Revisionsunterlagen Brandschutz zuhanden der Eigentümerschaft
 zur Wahrnehmung ihrer Unterhaltspflicht verantwortlich.
 
 Aufgaben Fachplaner
 Die Fachplaner:
-a bearbeiten ihr Fachgebiet unter Einbezug der Schnittstellen und in Absprache mit den übrigen Fachplanern und Gewerken auf Grundlage des Projektes;
-b unterstützen den QS Verantwortlichen Brandschutz bei der Erstellung von Dokumenten;
-c erstellen alle erforderlichen Unterlagen für die Ausführung und überwachen die Umsetzung in ihrem Fachgebiet (Fachbauleitung);
+a bearbeiten ihr Fachgebiet unter Einbezug der Schnittstellen und in Absprache mit den übrigen Fachplanern und Gewerken auf Grundlage des Projekts;
+b unterstützen den QS-Verantwortlichen Brandschutz bei der Erstellung von Dokumenten;
+c erstellen alle erforderlichen Unterlagen für die Ausführung und überwachen die Umsetzung
+in ihrem Fachgebiet (Fachbauleitung);
 d organisieren, planen und führen unternehmerspezifische Einzeltests in ihrem Fachgebiet
 durch;
+
+1 Fassung gemäss Beschluss IOTH vom 20. September 2018
 
 10
 
@@ -3730,45 +4157,64 @@ BRANDSCHUTZRICHTLINIE
 
 Qualitätssicherung im Brandschutz / 11-15de
 
-e unterstützen den QS Verantwortlichen Brandschutz bei der Vorbereitung und nehmen an
+e unterstützen den QS-Verantwortlichen Brandschutz bei der Vorbereitung und nehmen an
 integralen Tests und behördlichen Abnahmen teil;
 f
 
-stellen die erforderlichen Unterlagen ihres Fachgebietes für die Übereinstimmungserklärung der Eigentümer- und Nutzerschaft und Revisionsunterlagen Brandschutz dem
-QS Verantwortlichen Brandschutz vollständig und in geeigneter Form zur Verfügung;
+1
 
-g organisieren vor Bezug der Baute resp. vor Inbetriebnahme der Anlage die erforderliche
+stellen dem QS-Verantwortlichen Brandschutz für die Erstellung der Übereinstimmungserklärung die erforderlichen Unterlagen ihres Fachgebietes sowie die Revisionsunterlagen
+Brandschutz vollständig und in geeigneter Form zur Verfügung;
+
+g organisieren vor Bezug der Baute bzw. vor Inbetriebnahme der Anlage die erforderliche
 Instruktion der Eigentümer- und Nutzerschaft (ggf. des Sicherheitsbeauftragten Brandschutz) bezüglich Betrieb, Wartung und Unterhalt der projektierten Anlage.
 4.1.5
 
 Aufgaben Fachplaner technischer Brandschutz
 Die Fachplaner technischer Brandschutz:
-a konzipieren eine für sich stehende Einrichtung des technischen oder abwehrenden
-Brandschutzes unter Einbezug der Schnittstellen und in Absprache mit den übrigen
-Fachplanern und Gewerken auf Grundlage eines Standardkonzepts der Brandschutzvorschriften oder eines Brandschutzkonzepts;
+a konzipieren eine für sich stehende Einrichtung des technischen oder abwehrenden Brandschutzes unter Einbezug der Schnittstellen und in Absprache mit den übrigen Fachplanern
+und Gewerken auf Grundlage eines Standardkonzepts der Brandschutzvorschriften oder
+eines Brandschutzkonzepts;
 b erstellen alle erforderlichen Unterlagen für die Genehmigung der Brandschutznachweise
 und die Ausführung und überwachen die Umsetzung in ihrem Fachgebiet (Fachbauleitung);
 c organisieren, planen und führen unternehmerspezifische Einzeltests in ihrem Fachgebiet
 durch;
-d unterstützen den QS Verantwortlichen Brandschutz bei der Vorbereitung und nehmen an
+d unterstützen den QS-Verantwortlichen Brandschutz bei der Vorbereitung und nehmen an
 integralen Tests und behördlichen Abnahmen teil;
-e stellen die erforderlichen Unterlagen ihres Fachgebietes für die Übereinstimmungserklärung der Eigentümer- und Nutzerschaft und die Revisionsunterlagen Brandschutz dem
-QS Verantwortlichen Brandschutz vollständig und in geeigneter Form zur Verfügung;
-f
 
 4.1.6
 
-organisieren vor Bezug der Baute resp. vor Inbetriebnahme der Anlage für die erforderliche Instruktion der Eigentümer- und Nutzerschaft (ggf. des Sicherheitsbeauftragten
-Brandschutz) bezüglich Betrieb, Wartung und Unterhalt der projektierten Anlage.
+e
+
+1
+
+f
+
+organisieren vor Bezug der Baute bzw. vor Inbetriebnahme der Anlage die erforderliche
+Instruktion der Eigentümer- und Nutzerschaft (ggf. des Sicherheitsbeauftragten Brandschutz) bezüglich Betrieb, Wartung und Unterhalt der projektierten Anlage.
+
+stellen dem QS-Verantwortlichen Brandschutz für die Erstellung der Übereinstimmungserklärung die erforderlichen Unterlagen ihres Fachgebietes sowie die Revisionsunterlagen
+Brandschutz vollständig und in geeigneter Form zur Verfügung;
 
 Aufgaben Errichter
 Die Errichter:
-a setzen die beauftragte Arbeit des baulichen oder technischen Brandschutzes unter Einbezug der Schnittstellen und in Absprache mit den übrigen Gewerken auf Grundlage des
-Projektes fachmännisch und vorschriftsgemäss um;
-b wirken an unternehmerspezifischen Einzeltests sowie an integralen Tests und behördlichen Abnahmen mit;
-c stellen die erforderlichen Unterlagen ihres Gewerkes für die Übereinstimmungserklärung
-der Eigentümer- und Nutzerschaft und die Revisionsunterlagen Brandschutz dem Fachplaner, dem Fachplaner technischer Brandschutz oder dem QS Verantwortlichen Brandschutz vollständig und in geeigneter Form zur Verfügung;
-d instruieren vor Bezug der Baute resp. vor Inbetriebnahme der Anlage die Eigentümerund Nutzerschaft (ggf. des Sicherheitsbeauftragten Brandschutz) bezüglich Betrieb, Wartung und Unterhalt der Baute oder Anlage.
+a setzen die beauftragte Arbeit des baulichen oder technischen Brandschutzes unter Einbezug der Schnittstellen und in Absprache mit den übrigen Gewerken auf Grundlage des Projektes fachmännisch und vorschriftsgemäss um;
+b wirken an unternehmerspezifischen Einzeltests sowie an integralen Tests und behördlichen
+Abnahmen mit;
+c
+
+1
+
+stellen die erforderlichen Unterlagen ihres Gewerkes für die Übereinstimmungserklärung
+des QS-Verantwortlichen Brandschutz und die Revisionsunterlagen Brandschutz dem
+Fachplaner, dem Fachplaner technischer Brandschutz oder dem QS-Verantwortlichen
+Brandschutz vollständig und in geeigneter Form zur Verfügung;
+
+d instruieren vor Bezug der Baute bzw. vor Inbetriebnahme der Anlage die Eigentümer- und
+Nutzerschaft (ggf. des Sicherheitsbeauftragten Brandschutz) bezüglich Betrieb, Wartung
+und Unterhalt der Baute oder Anlage.
+
+1 Fassung gemäss Beschluss IOTH vom 20. September 2018
 
 11
 
@@ -3780,28 +4226,31 @@ BRANDSCHUTZRICHTLINIE
 
 Aufgaben Brandschutzbehörde
 Die Brandschutzbehörde:
-a überwacht die Einhaltung der Brandschutzvorschriften und prüft die brandschutzrelevanten Konzepte und Nachweise auf Vollständigkeit, Nachvollziehbarkeit und Plausibilität;
+a überwacht die Einhaltung der Brandschutzvorschriften und prüft die brandschutzrelevanten
+Konzepte und Nachweise auf Vollständigkeit, Nachvollziehbarkeit und Plausibilität;
 b legt die Qualitätssicherungsstufe (QSS) fest und verlangt die zur Genehmigung einzureichenden Brandschutznachweise;
-c nimmt Stellung zu Anfragen, genehmigt Brandschutzkonzepte und Brandschutznachweise und kann brandschutztechnische Bewilligungen ausstellen;
+c nimmt Stellung zu Anfragen, genehmigt Brandschutzkonzepte und Brandschutznachweise
+und kann brandschutztechnische Bewilligungen ausstellen;
 d kann die Eingabe der Brandschutznachweise an Bedingungen und Zeitpunkte knüpfen;
 e kann brandschutztechnische Zwischen- und Endabnahmen durchführen und integrale
 Tests verlangen;
 f
 
-kann ein unabhängiges Kontrollorgan Brandschutz verlangen z. B. für besondere Brandund Explosionsrisiken, für Zustandsanalysen von bestehenden Bauten und Anlagen, bei
+kann ein unabhängiges Kontrollorgan Brandschutz verlangen, z. B. für besondere Brandund Explosionsrisiken, für Zustandsanalysen von bestehenden Bauten und Anlagen, bei
 speziellen Brandschutzkonzepten oder Nachweisverfahren unter Anwendung von Nachweisverfahren im Brandschutz;
 
-g kann je nach Bauweise einen Experten / Fachingenieur für fachspezifische Kontrollen verlangen, z. B. für dämmschichtbildende Brandschutzsysteme im Stahlbau oder für Holzbauten oder Holzfassaden mit entsprechender Komplexität;
+g kann je nach Bauweise einen Experten/Fachingenieur für fachspezifische Kontrollen verlangen, z. B. für dämmschichtbildende Brandschutzsysteme im Stahlbau oder für Holzbauten oder Holzfassaden mit entsprechender Komplexität;
 h kann weitere branchenspezifische Qualitätssicherungsmassnahmen verlangen;
 i
 
-kann von Systemhaltern bei von der VKF-anerkannten Baustoffen, Bauteilen, Systemen
-oder Konstruktionen in Einzelfällen Stellungnahmen mit z. B. Prüfberichten, Einbaubestimmungen, Detailplänen, Beurteilungen zu Abweichungen, gutachterliche Stellungnahmen der Prüfanstalten, Prüfungen, Abnahmen und den Nachweis der Qualitätssicherung
-verlangen;
+1
 
 j
 
 unterstützt die Eigentümer- und Nutzerschaft bei der Wahrnehmung ihrer Eigenverantwortung bezüglich Brandsicherheit;
+
+kann für Baustoffe, Bauteile, Systeme oder Konstruktionen in Einzelfällen Stellungnahmen mit z. B. Prüfberichten, Einbaubestimmungen, Detailplänen, Beurteilungen zu Abweichungen, gutachterliche Stellungnahmen der Prüfanstalten, Prüfungen, Abnahmen und
+den Nachweis der Qualitätssicherung verlangen;
 
 k kann Bauten und Anlagen kontrollieren und Aufgaben an Dritte (Fachstellen oder Fachpersonen) delegieren.
 
@@ -3814,16 +4263,18 @@ Umsetzung in Abhängigkeit der Qualitätssicherungsstufe
 
 Qualitätssicherungsstufe 1 (QSS 1)
 Bauten und Anlagen der Qualitätssicherungsstufe 1:
-a sind klein, einfach und mit wenigen Nutzungseinheiten;
+a sind klein, einfach und haben wenige Nutzungseinheiten;
 b weisen keine erhöhten Brandrisiken durch Nutzung oder Bauweise auf.
 
 5.1.1
 
-Umsetzung QSS 1
+Umsetzung QSS 1 (siehe Anhang)
 1 Die Brandsicherheit wird durch das Standardkonzept der Brandschutzvorschriften gewährleistet.
 2 Es sind einfache Brandschutzpläne zu erstellen.
 3 Bei Einfamilienhäusern, Nebenbauten, landwirtschaftlichen Bauten und Gebäuden mit geringen Abmessungen müssen Brandschutzpläne nur auf Verlangen der Brandschutzbehörde
 erstellt werden.
+
+1 Fassung gemäss Beschluss IOTH vom 20. September 2018
 
 12
 
@@ -3840,41 +4291,42 @@ erforderlichen Anzahl in geeigneter Form zur Verfügung zu stellen.
 
 Projektorganisation QSS 1 (siehe Anhang)
 1 In der Projektorganisation QSS 1 nimmt üblicherweise der Gesamtleiter die Aufgaben des
-QS Verantwortlichen Brandschutz gemäss Ziffer 3.2.2 wahr und ist für die Qualitätssicherung im Brandschutz verantwortlich.
-2 Zur Unterstützung des QS Verantwortlichen Brandschutz sind wo notwendig, projektspezifisch Fachplaner und Fachplaner des technischen Brandschutzes hinzuzuziehen.
+QS-Verantwortlichen Brandschutz gemäss Ziffer 3.2.2 wahr und ist für die Qualitätssicherung
+im Brandschutz verantwortlich.
+2 Zur Unterstützung des QS-Verantwortlichen Brandschutz sind, wo notwendig, projektspezifisch Fachplaner und Fachplaner des technischen Brandschutzes hinzuzuziehen.
 
 5.1.3
 
-Anforderungen QS Verantwortlicher Brandschutz QSS 1
-1 Angewandtes Wissen in Qualitätssicherung bei Projektierung und Realisation.
+Anforderungen QS-Verantwortlicher Brandschutz QSS 1
+1 Angewandtes Wissen betreffend die Qualitätssicherung bei Projektierung und Realisierung.
 2 Gute Kenntnisse der Brandschutzvorschriften und der behördlichen Abläufe.
 3 Fachkenntnisse für das Erstellen von Brandschutzplänen und die projektspezifische Umsetzung der Brandschutzvorschriften.
 
 5.1.4
 
-Leistungsbild QS Verantwortlicher Brandschutz QSS 1 (siehe Anhang)
-1 Die Leistungen in der Qualitätssicherungsstufe QSS 1 werden aufgeteilt in Grundleistungen und besonderen Leistungen.
-2 Das Leistungsbild ist auf die objektspezifischen Anforderungen der Baute oder Anlage
-anzupassen.
+Leistungsbild QS-Verantwortlicher Brandschutz QSS 1 (siehe Anhang)
+1 Die Leistungen in der Qualitätssicherungsstufe QSS 1 werden aufgeteilt in Grundleistungen und besondere Leistungen.
+2 Das Leistungsbild ist auf die objektspezifischen Anforderungen der Baute oder Anlage anzupassen.
 
 5.2
 
 Qualitätssicherungsstufe 2 (QSS 2)
 Bauten und Anlagen der Qualitätssicherungsstufe 2:
-a sind klein bis mittelgross, mit mehreren, verschiedenen oder ausgedehnten Nutzungen;
+a sind klein bis mittelgross; mit mehreren, verschiedenen oder ausgedehnten Nutzungen;
 b können erhöhte Brandrisiken durch Nutzung oder Bauweise aufweisen.
 
 5.2.1
 
-Umsetzung QSS 2
-1 Die Brandsicherheit wird durch das Standardkonzept der Brandschutzvorschriften oder
-ein Brandschutzkonzept gewährleistet.
-2 Es sind Brandschutzpläne und – sofern vom Standardkonzept der Brandschutzvorschriften abgewichen wird – ein Brandschutzkonzept zu erstellen.
+Umsetzung QSS 2 (siehe Anhang)
+1 Die Brandsicherheit wird durch das Standardkonzept der Brandschutzvorschriften oder ein
+Brandschutzkonzept gewährleistet.
+2 Es sind Brandschutzpläne und – sofern vom Standardkonzept der Brandschutzvorschriften
+abgewichen wird – ein Brandschutzkonzept zu erstellen.
 3 Einzelne, unabhängige Brandschutznachweise können unter Anwendung von Nachweisverfahren im Brandschutz geführt werden.
 4 Vor Bezug ist der Eigentümerschaft mindestens ein Vorabzug der Revisionsunterlagen
 Brandschutz abzugeben.
 5 Auf Verlangen der Brandschutzbehörde sind die nachgeführten Brandschutzpläne in der
-erforderlichen Anzahl in geeigneter Form zur Verfügung zu stellen.
+erforderlichen Anzahl und in geeigneter Form zur Verfügung zu stellen.
 
 13
 
@@ -3886,47 +4338,47 @@ BRANDSCHUTZRICHTLINIE
 
 Projektorganisation QSS 2 (siehe Anhang)
 1 In der Projektorganisation QSS 2 nimmt ein Brandschutzfachmann VKF oder eine Person
-mit einer gleichwertigen Ausbildung die Aufgaben des QS Verantwortlichen Brandschutz
-gemäss Ziffer 3.2.2 wahr und ist für die Qualitätssicherung im Brandschutz verantwortlich.
-2 Zur Unterstützung des QS Verantwortlichen Brandschutz sind wo notwendig, projektspezifisch Fachplaner und Fachplaner des technischen Brandschutzes hinzuzuziehen.
+mit einer gleichwertigen Ausbildung die Aufgaben des QS-Verantwortlichen Brandschutz gemäss Ziffer 3.2.2 wahr und ist für die Qualitätssicherung im Brandschutz verantwortlich.
+2 Zur Unterstützung des QS-Verantwortlichen Brandschutz sind, wo notwendig, projektspezifisch Fachplaner und Fachplaner des technischen Brandschutzes hinzuzuziehen.
 3 Für die Erstellung von Brandschutznachweisen unter Anwendung von Nachweisverfahren
 im Brandschutz ist ein Brandschutzexperte VKF oder eine Person mit einer gleichwertigen
 Ausbildung erforderlich.
-4 Je nach Brandschutzkonzept oder Bauweise können branchenspezifisch weitere Experten oder Fachingenieure erforderlich sein.
+4 Je nach Brandschutzkonzept oder Bauweise können branchenspezifisch weitere Experten
+oder Fachingenieure erforderlich sein.
 
 5.2.3
 
-Anforderungen QS Verantwortlicher Brandschutz QSS 2
-1 Hohes angewandtes Wissen in Qualitätssicherung bei Projektierung und Realisation.
+Anforderungen QS-Verantwortlicher Brandschutz QSS 2
+1 Hohes angewandtes Wissen betreffend die Qualitätssicherung bei Projektierung und Realisierung.
 2 Sehr gute Kenntnisse der Brandschutzvorschriften und der behördlichen Abläufe.
-3 Sehr gute Fachkenntnisse für das Erstellen von Brandschutzplänen, ggf. eines Brandschutzkonzeptes, die projektspezifische Umsetzung der Brandschutzvorschriften und Prüfen
-von Brandschutznachweisen, ggf. unter Anwendung von Nachweisverfahren im Brandschutz, bezüglich Plausibilität und Vorgaben aus dem Brandschutzkonzept.
-4 Der QS Verantwortliche Brandschutz ist eine als Brandschutzfachmann VKF anerkannte
+3 Sehr gute Fachkenntnisse für das Erstellen von Brandschutzplänen, ggf. eines Brandschutzkonzepts, der projektspezifischen Umsetzung der Brandschutzvorschriften und des
+Prüfens von Brandschutznachweisen, ggf. unter Anwendung von Nachweisverfahren im
+Brandschutz, bezüglich Plausibilität und Vorgaben aus dem Brandschutzkonzept.
+4 Der QS-Verantwortliche Brandschutz ist eine als Brandschutzfachmann VKF anerkannte
 Person oder kann eine gleichwertige Ausbildung vorweisen.
 
 5.2.4
 
-Leistungsbild QS Verantwortlicher Brandschutz QSS 2 (siehe Anhang)
-1 Die Leistungen in der Qualitätssicherungsstufe QSS 2 werden aufgeteilt in Grundleistungen und besonderen Leistungen.
-2 Das Leistungsbild ist auf die objektspezifischen Anforderungen der Baute oder Anlage
-anzupassen.
+Leistungsbild QS-Verantwortlicher Brandschutz QSS 2 (siehe Anhang)
+1 Die Leistungen in der Qualitätssicherungsstufe QSS 2 werden aufgeteilt in Grundleistungen und besondere Leistungen.
+2 Das Leistungsbild ist auf die objektspezifischen Anforderungen der Baute oder Anlage anzupassen.
 
 5.3
 
 Qualitätssicherungsstufe 3 (QSS 3)
 Bauten und Anlagen der Qualitätssicherungsstufe 3:
-a sind mittelgross bis gross mit vielen, verschiedenen oder ausgedehnten Nutzungen;
+a sind mittelgross bis gross; mit vielen, verschiedenen oder ausgedehnten Nutzungen;
 b weisen erhöhte Brandrisiken durch Nutzung oder Bauweise auf.
 
 5.3.1
 
-Umsetzung QSS 3
-1 Die Brandsicherheit wird durch das Standardkonzept der Brandschutzvorschriften oder
-ein Brandschutzkonzept ggf. unter Anwendung von Nachweisverfahren im Brandschutz gewährleistet.
+Umsetzung QSS 3 (siehe Anhang)
+1 Die Brandsicherheit wird durch das Standardkonzept der Brandschutzvorschriften oder ein
+Brandschutzkonzept, ggf. unter Anwendung von Nachweisverfahren im Brandschutz, gewährleistet.
 2 Es sind Brandschutzpläne und ggf. ein Brandschutzkonzept zu erstellen.
 3 Brandschutznachweise, auch mit gegenseitiger Abhängigkeit, können unter Anwendung
 von Nachweisverfahren im Brandschutz geführt werden.
-4 Vor Bezug ist der Eigentümerschaft mindestens einen Vorabzug der Revisionsunterlagen
+4 Vor Bezug ist der Eigentümerschaft mindestens ein Vorabzug der Revisionsunterlagen
 Brandschutz abzugeben.
 5 Auf Verlangen der Brandschutzbehörde sind die nachgeführten Brandschutzpläne in der
 erforderlichen Anzahl in geeigneter Form zur Verfügung zu stellen.
@@ -3940,49 +4392,51 @@ BRANDSCHUTZRICHTLINIE
 Qualitätssicherung im Brandschutz / 11-15de
 
 Projektorganisation QSS 3 (siehe Anhang)
-1 In der Projektorganisation QSS 3 nimmt ein Brandschutzexperte VKF oder eine Person
-mit einer gleichwertigen Ausbildung die Aufgaben des QS Verantwortlichen Brandschutz
-gemäss Ziffer 3.2.2 wahr und ist für die Qualitätssicherung im Brandschutz verantwortlich.
-2 Zur Unterstützung des QS Verantwortlichen Brandschutz sind wo notwendig, projektspezifisch Fachplaner und Fachplaner des technischen Brandschutzes hinzuzuziehen.
-3 Je nach Brandschutzkonzept oder Bauweise können branchenspezifisch weitere Experten oder Fachingenieure erforderlich sein.
+1 In der Projektorganisation QSS 3 nimmt ein Brandschutzexperte VKF oder eine Person mit
+einer gleichwertigen Ausbildung die Aufgaben des QS-Verantwortlichen Brandschutz gemäss
+Ziffer 3.2.2 wahr und ist für die Qualitätssicherung im Brandschutz verantwortlich.
+2 Zur Unterstützung des QS-Verantwortlichen Brandschutz sind, wo notwendig, projektspezifisch Fachplaner und Fachplaner des technischen Brandschutzes hinzuzuziehen.
+3 Je nach Brandschutzkonzept oder Bauweise können branchenspezifisch weitere Experten
+oder Fachingenieure erforderlich sein.
 
 5.3.3
 
-Anforderungen QS Verantwortlicher Brandschutz QSS 3
-1 Sehr hohes angewandtes Wissen in Qualitätssicherung bei Projektierung und Realisation.
+Anforderungen QS-Verantwortlicher Brandschutz QSS 3
+1 Sehr hohes angewandtes Wissen betreffend die Qualitätssicherung bei Projektierung und
+Realisierung.
 2 Sehr gute Kenntnisse der Brandschutzvorschriften, der den Vorschriften zugrunde liegenden Schutzziele und der behördlichen Abläufe.
-3 Sehr gute Fachkenntnisse für das Erstellen von Brandschutzplänen und eines Brandschutzkonzeptes und die projektspezifische Umsetzung der Brandschutzvorschriften. Erstellen von Brandschutznachweisen ggf. unter Anwendung von Nachweisverfahren im Brandschutz resp. Prüfen von Brandschutznachweisen, ggf. unter Anwendung von Nachweisverfahren im Brandschutz bezüglich Plausibilität und Vorgaben aus dem Brandschutzkonzept.
-4 Der QS Verantwortliche Brandschutz ist eine als Brandschutzexperte VKF-anerkannte
-Person oder kann eine gleichwertige Ausbildung nachweisen.
+3 Sehr gute Fachkenntnisse für das Erstellen von Brandschutzplänen und eines Brandschutzkonzepts und die projektspezifische Umsetzung der Brandschutzvorschriften. Erstellen
+von Brandschutznachweisen, ggf. unter Anwendung von Nachweisverfahren im Brandschutz,
+bzw. Prüfen von Brandschutznachweisen, ggf. unter Anwendung von Nachweisverfahren im
+Brandschutz, bezüglich Plausibilität und Vorgaben aus dem Brandschutzkonzept.
+4 Der QS-Verantwortliche Brandschutz ist eine als Brandschutzexperte VKF-anerkannte Person oder kann eine gleichwertige Ausbildung nachweisen.
 
 5.3.4
 
-Leistungsbild QS Verantwortlicher Brandschutz QSS 3 (siehe Anhang)
+Leistungsbild QS-Verantwortlicher Brandschutz QSS 3 (siehe Anhang)
 1 Die Leistungen in der Qualitätssicherungsstufe QSS 3 werden aufgeteilt in Grundleistungen und besondere Leistungen.
-2 Das Leistungsbild ist auf die objektspezifischen Anforderungen der Baute oder Anlage
-anzupassen.
+2 Das Leistungsbild ist auf die objektspezifischen Anforderungen der Baute oder Anlage anzupassen.
 
 5.4
 
 Qualitätssicherungsstufe 4 (QSS 4)
 Bauten und Anlagen der Qualitätssicherungsstufe 4:
-a sind gross mit vielen, verschiedenen und ausgedehnten Nutzungen;
+a sind gross; mit vielen, verschiedenen und ausgedehnten Nutzungen;
 b weisen hohe Brandrisiken durch Nutzung und Bauweise auf.
 
 5.4.1
 
-Umsetzung QSS 4
-1 Die Brandschutzbehörde kann in Abhängigkeit der Nutzungen, der Personenbelegung,
-der brandschutztechnischen Komplexität und des Brandrisikos die Brandsicherheit teilweise
-oder ganz durch ein unabhängiges Kontrollorgan Brandschutz prüfen lassen.
-2 Die Brandschutzbehörde legt den Prüfungsumfang fest und stimmt einem vorgeschlagenen Kontrollorgan Brandschutz und dem detaillierten Leistungsbild des Kontrollorgans
-Brandschutz zu.
-3 Die Brandsicherheit wird durch das Standardkonzept der Brandschutzvorschriften oder
-ein Brandschutzkonzept ggf. unter Anwendung von Nachweisverfahren im Brandschutz gewährleistet.
+Umsetzung QSS 4 (siehe Anhang)
+1 Die Brandschutzbehörde kann in Abhängigkeit der Nutzungen, der Personenbelegung, der
+brandschutztechnischen Komplexität und des Brandrisikos die Brandsicherheit teilweise oder
+ganz durch ein unabhängiges Kontrollorgan Brandschutz prüfen lassen.
+2 Die Brandschutzbehörde legt den Prüfungsumfang fest und stimmt einem vorgeschlagenen
+Kontrollorgan Brandschutz und dem detaillierten Leistungsbild des Kontrollorgans Brandschutz zu.
+3 Die Brandsicherheit wird durch das Standardkonzept der Brandschutzvorschriften oder ein
+Brandschutzkonzept, ggf. unter Anwendung von Nachweisverfahren im Brandschutz, gewährleistet.
 4 Es sind Brandschutzpläne und ein Brandschutzkonzept zu erstellen.
 5 Brandschutznachweise, auch mit gegenseitiger Abhängigkeit, können unter Anwendung
 von Ingenieurmethoden im Brandschutz geführt werden.
-
 15
 
 Qualitätssicherung im Brandschutz / 11-15de
@@ -3995,29 +4449,28 @@ Brandschutz abzugeben.
 5.4.2
 
 Projektorganisation QSS 4 (siehe Anhang)
-1 In der Projektorganisation QSS 4 nimmt ein Brandschutzexperte die Aufgaben des QS
-Verantwortlichen Brandschutz gemäss Ziffer 3.2.2 wahr und ist für die Qualitätssicherung im
+1 In der Projektorganisation QSS 4 nimmt ein Brandschutzexperte die Aufgaben des QSVerantwortlichen Brandschutz gemäss Ziffer 3.2.2 wahr und ist für die Qualitätssicherung im
 Brandschutz verantwortlich.
-2 Zur Unterstützung des QS Verantwortlichen Brandschutz sind wo notwendig, projektspezifisch Fachplaner und Fachplaner des technischen Brandschutzes hinzuzuziehen.
+2 Zur Unterstützung des QS-Verantwortlichen Brandschutz sind, wo notwendig, projektspezifisch Fachplaner und Fachplaner des technischen Brandschutzes hinzuzuziehen.
 3 Ein unabhängiges Kontrollorgan Brandschutz prüft die Brandsicherheit einer Baute oder
-Anlage gemäss festgelegtem Prüfungsumfang und verfasst den Bericht zu Händen der Eigentümerschaft und der Brandschutzbehörde.
-4 Je nach Brandschutzkonzept oder Bauweise können branchenspezifisch weitere Experten oder Fachingenieure erforderlich sein.
+Anlage gemäss festgelegtem Prüfungsumfang und verfasst den Bericht zuhanden der Eigentümerschaft und der Brandschutzbehörde.
+4 Je nach Brandschutzkonzept oder Bauweise können branchenspezifisch weitere Experten
+oder Fachingenieure erforderlich sein.
 
 5.4.3
 
-Anforderungen QS Verantwortlicher Brandschutz QSS 4
-1 Sehr hohes angewandtes Wissen in Qualitätssicherung bei Projektierung und Realisation.
+Anforderungen QS-Verantwortlicher Brandschutz QSS 4
+1 Sehr hohes angewandtes Wissen betreffend die Qualitätssicherung bei Projektierung und
+Realisierung.
 2 Sehr gute Kenntnisse der Brandschutzvorschriften, der den Vorschriften zugrunde liegenden Schutzziele und der behördlichen Abläufe.
-3 Sehr gute Fachkenntnisse für das Erstellen von Brandschutzplänen und eines Brandschutzkonzeptesund die projektspezifische Umsetzung der Brandschutzvorschriften. Erstellen von Brandschutznachweisen ggf. unter Anwendung von Nachweisverfahren im Brandschutz resp. Prüfen von Brandschutznachweisen, ggf. unter Anwendung von Nachweisverfahren im Brandschutz bezüglich Plausibilität und Vorgaben aus dem Brandschutzkonzept.
-4 Der QS Verantwortliche Brandschutz ist eine als Brandschutzexperte VKF-anerkannte
-Person oder kann eine gleichwertige Ausbildung nachweisen.
+3 Sehr gute Fachkenntnisse betreffend das Erstellen von Brandschutzplänen und Brandschutzkonzepten sowie der projektspezifischen Umsetzung der Brandschutzvorschriften. Erstellen von Brandschutznachweisen, ggf. unter Anwendung von Nachweisverfahren im Brandschutz, bzw. Prüfen von Brandschutznachweisen, ggf. unter Anwendung von Nachweisverfahren im Brandschutz bezüglich Plausibilität und Vorgaben aus dem Brandschutzkonzept.
+4 Der QS-Verantwortliche Brandschutz ist eine als Brandschutzexperte VKF anerkannte Person oder kann eine gleichwertige Ausbildung nachweisen.
 
 5.4.4
 
-Leistungsbild QS Verantwortlicher Brandschutz QSS 4 (siehe Anhang)
+Leistungsbild QS-Verantwortlicher Brandschutz QSS 4 (siehe Anhang)
 1 Die Leistungen in der Qualitätssicherungsstufe QSS 4 werden aufgeteilt in Grundleistungen und besondere Leistungen.
-2 Das Leistungsbild ist auf die objektspezifischen Anforderungen der Baute oder Anlage
-anzupassen.
+2 Das Leistungsbild ist auf die objektspezifischen Anforderungen der Baute oder Anlage anzupassen.
 
 5.4.5
 
@@ -4025,8 +4478,7 @@ Anforderungen Kontrollorgan Brandschutz QSS 4
 1 Expertenwissen im verlangten Spezialgebiet und für die brandschutztechnisch komplexe
 Aufgabenstellung nachweislich entsprechend geeignet.
 2 Sehr gute Kenntnisse der Brandschutzvorschriften, der den Vorschriften zugrunde liegenden Schutzziele und der behördlichen Abläufe.
-3 Ist im Sinne eines Sachverständigen von der Brandschutzbehörde sowie den Betroffenen
-(gemäss Brandschutznorm, Artikel 3) rechtlich unabhängige Person.
+3 Ist eine im Sinne eines Sachverständigen von der Brandschutzbehörde sowie den Betroffenen (gemäss Brandschutznorm, Artikel 3) rechtlich unabhängige Person.
 
 16
 
@@ -4038,17 +4490,17 @@ Qualitätssicherung im Brandschutz / 11-15de
 
 Leistungsbild Kontrollorgan QSS 4
 Das Kontrollorgan Brandschutz:
-a prüft nach dem festgelegten Leistungsbild gesamte Bauten oder Anlagen oder Teilbereiche davon z. B. Zustandsanalysen, Brandschutzkonzepte oder Brandschutznachweise
-unter Anwendung von Nachweisverfahren im Brandschutz;
-b bewertet auf Basis der Schutzziele objektspezifische Brandschutzkonzepte und erteilt
-Empfehlungen, zeigt Mängel auf und weist auf Verbesserungsmöglichkeiten hin;
+a prüft nach dem festgelegten Leistungsbild gesamte Bauten oder Anlagen oder Teilbereiche
+davon, z. B. Zustandsanalysen, Brandschutzkonzepte oder Brandschutznachweise, unter
+Anwendung von Nachweisverfahren im Brandschutz;
+b bewertet auf Basis der Schutzziele objektspezifische Brandschutzkonzepte, spricht Empfehlungen aus, zeigt Mängel auf und weist auf Verbesserungsmöglichkeiten hin;
 c führt auf Verlangen der Brandschutzbehörde Rohbau- und Endkontrollen durch und begleitet die integralen Tests und behördlichen Abnahmen;
 d erstellt seine Kontrollberichte und Protokolle zuhanden des Eigentümers und der Brandschutzbehörde.
 
 6
 
 Weitere Bestimmungen
-Erlasse, Publikationen und „Stand der Technik Papiere“, die ergänzend zu dieser Brandschutzrichtlinie zu beachten sind, werden im periodisch aktualisierten Verzeichnis der TKBVKF aufgeführt (VKF, Postfach, 3001 Bern oder http://www.praever.ch/de/bs/vs).
+Erlasse, Publikationen und „Stand der Technik Papiere“, die ergänzend zu dieser Brandschutzrichtlinie zu beachten sind, werden im periodisch aktualisierten Verzeichnis der TKBVKF aufgeführt (VKF, Postfach, 3001 Bern oder www.bsvonline.ch/de/vorschriften).
 
 7
 
@@ -4061,13 +4513,660 @@ alle Kantone.
 8
 
 Übergangsbestimmungen
-Für den Nachweis der Qualifikation als QS Verantwortlichen Brandschutz gelten nach in
-Kraftsetzung folgende Übergangszeiten:
+Für den Nachweis der Qualifikation als QS-Verantwortlicher Brandschutz gelten nach Inkraftsetzung folgende Übergangszeiten:
 a 5 Jahre für die Anerkennung als Brandschutzfachmann VKF (Ziffer 5.2.3, Abs. 4);
 b 5 Jahre für die Anerkennung als Brandschutzexperte VKF (Ziffer 5.3.3, Abs. 4 und 5.4.3,
 Abs. 4).
 
 17
+
+Qualitätssicherung im Brandschutz / 11-15de
+
+BRANDSCHUTZRICHTLINIE
+
+Anhang
+Ausführungen im Anhang erklären einzelne Richtlinienbestimmungen, ohne selbst Eigenständigkeit
+oder zusätzlich Vorschriftenstatus beanspruchen zu können.
+
+zu Ziffer 4.1.3 – Aufgaben QS-Verantwortlicher Brandschutz
+Konkretes Leistungsbild QS-Verantwortlicher Brandschutz
+Der detaillierte Umfang des Leistungsbildes des QS-Verantwortlichen Brandschutz ergibt sich aus
+den Anforderungen des konkreten Bauprojektes. Dessen Auftrag und Einbindung in das Bauprojekt
+ist so zu fassen, dass er seine Aufgabe in Bezug auf die entsprechende QS-Stufe ungehindert und
+umfassend wahrnehmen kann.
+Übereinstimmungserklärung
+Die Übereinstimmungserklärung dient der Nachvollziehbarkeit der Qualitätssicherung. Mit ihr bestätigt
+der QS-Verantwortliche Brandschutz die korrekte Erfüllung der ihm durch die Brandschutzvorschriften
+auferlegten Pflichten. Eine Aussage zu Tätigkeiten Dritter lässt sich hieraus nur dann und soweit ableiten, als deren Planung, Begleitung, Überwachung oder Kontrolle im Aufgabenbereich des QS-Verantwortlichen Brandschutz lag.
+Der QS-Verantwortliche Brandschutz kann sich auf die Dokumentationen Dritter (z. B. Ausführungsbestätigungen, Konformitätserklärungen, Installationsatteste) beziehen. Seine Verantwortung wird
+hierdurch nicht eingeschränkt.
+Auf Verlangen der Brandschutzbehörde sind dieser die der Übereinstimmungserklärung zugrunde
+liegenden Dokumentationen vorzuweisen.
+
+zu Ziffer 5 – Umsetzung in Abhängigkeit der Qualitätssicherungsstufe
+Die aufgeführten QS-Massnahmen für die einzelnen Qualitätssicherungsstufen erstrecken sich über
+den gesamten Lebenszyklus von Bauten und Anlagen. In deren einzelnen Lebensphasen sind die
+aufgeführten QS-Massnahmen durch die Eigentümer- und Nutzerschaft, die Bauherrschaft, die Planer
+oder die ausführenden Unternehmungen zu erbringen. Die Zuweisung der Verantwortlichkeiten kann
+z.B. in einem QS-Konzept oder in einer Verantwortlichkeitsmatrix erfolgen. Die nachfolgende Tabelle
+stellt eine Anwendungshilfe dar. Sie ist nicht abschliessend und muss objektbezogen entsprechend
+angepasst werden.
+Anwendungshilfe zur Umsetzung der QualitätssiQSS 1
+QSS 2
+cherungsstufe
+– Gesamtleiter
+[1]
+
+– QS-Verantwortlicher Brandschutz
+[1]
+
+– Brandschutzfachmann VKF
+
+
+– Brandschutzexperte VKF
+– Kontrollorgan Brandschutz
+– Fachplaner
+
+
+– Fachplaner technischer Brandschutz
+[2]
+[2]
+– SiBe Brandschutz
+
+– Nutzungsvereinbarung
+
+
+
+– Qualitätssicherungskonzept Brandschutz
+
+
+– Konzept für Revisionsunterlagen Brandschutz
+
+– Brandschutzpläne
+[4]
+
+
+
+– Brandschutzkonzept (Bericht)
+– Brandschutzkonzept unter Anwendung von Nachweisverfahren
+nicht zulässig nicht zulässig
+im Brandschutz
+18
+
+QSS 3
+
+QSS 4
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[2]
+[3]
+
+
+
+
+
+
+zulässig
+
+zulässig
+
+
+
+
+[2]
+[3]
+
+
+
+
+
+BRANDSCHUTZRICHTLINIE
+
+Qualitätssicherung im Brandschutz / 11-15de
+
+Anwendungshilfe zur Umsetzung der QualitätssiQSS 1
+QSS 2
+cherungsstufe
+– Stichproben Kontrolle Ausschreibung
+
+– Systematische Kontrolle Ausschreibung
+
+
+
+– Detaillierte Kontrolle Ausschreibung
+– Brandschutznachweise
+
+
+– Brandschutznachweise unter Anwendung von Nachweisverfahnicht zulässig zulässig [5]
+ren im Brandschutz
+– Konzept Brandsicherheit auf der Baustelle
+[6]
+
+– Stichproben Kontrolle Ausführung
+
+– Systematische Kontrolle Ausführung
+
+
+
+– Detaillierte Kontrolle Ausführung
+– Matrix für Brandfallsteuerungen
+
+
+– Einzeltests haustechnische Anlagen
+
+
+– Einzeltests der Einrichtungen des technischen Brandschutzes
+
+
+– Integrale Tests
+
+
+– Instruktion haustechnische Anlagen
+
+
+– Instruktion der Einrichtungen des technischen Brandschutzes
+
+
+– Revisionsunterlagen Brandschutz
+[4]
+
+– Revisionspläne Brandschutz
+[4]
+
+[7]
+– Flucht- und Rettungswegepläne
+
+
+– Einsatzdokumente für Feuerwehr
+– Kontrollbericht Brandschutz
+– Kontrollbericht des Kontrollorgans Brandschutz
+– Übereinstimmungserklärung
+
+
+– Gebäudekontrollbuch
+
+
+– Qualitätssicherung Brandschutz über gesamte Nutzungsdauer
+
+
+
+– Pflichtenheft SiBe Brandschutz
+– Wartung, Unterhalt und Instandhaltung der Einrichtungen des
+
+
+technischen Brandschutzes
+– Wartungsverträge der Einrichtungen des technischen
+
+
+Brandschutzes
+– Wartung, Unterhalt und Instandhaltung haustechnischer Anlagen
+
+
+
+– Wartungsverträge haustechnische Anlagen
+
+
+QSS 3
+
+QSS 4
+
+
+
+
+
+
+
+zulässig
+
+zulässig
+
+[6]
+
+[6]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[7]
+
+[7]
+
+[3]
+
+[3]
+
+
+
+
+
+
+
+
+
+[3]
+
+
+
+
+
+[3]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Anmerkungen:
+○ empfehlenswert
+● erforderlich
+[1] In QSS 1 ist der Gesamtleiter normalerweise auch der QS-Verantwortliche Brandschutz.
+[2] Teilweise sind von der VKF anerkannte Fachplaner/Fachfirmen (z. B. für BMA, SPA) für Einrichtungen des technischen Brandschutzes erforderlich.
+[3] Auf Verlangen der zuständigen Behörde.
+[4] Nur auf Verlangen der zuständigen Behörde bei Einfamilienhäusern, Nebenbauten, landwirtschaftlichen Bauten und Gebäuden mit geringen Abmessungen.
+[5] Brandschutznachweise unter Anwendung von Nachweisverfahren im Brandschutz ohne gegenseitige Abhängigkeit.
+[6] Kann durch die zuständige Behörde bei Umbau-, Sanierungs- und Umnutzungsprojekten unter
+Weiterführung der Nutzung verlangt werden.
+[7] Erforderlich auf Verlangen der Brandschutzbehörde (z. B. Beherbergungsbetriebe).
+
+19
+
+Qualitätssicherung im Brandschutz / 11-15de
+
+BRANDSCHUTZRICHTLINIE
+
+zu Ziffer 5.1.1, 5.2.1, 5.3.1 und 5.4.1 – Umsetzung QSS 1, QSS 2, QSS 3 und QSS 4
+Die vollständigen und aktualisierten Revisionsunterlagen Brandschutz sind spätestens 3 Monate
+nach Bezug der Eigentümerschaft zu übergeben.
+
+zu Ziffer 5.1.2 – Projektorganisation QSS 1
+Das Organigramm zeigt mögliche vertragliche und fachliche Unterstellungen sowie Kommunikationsbeziehungen zwischen den Beteiligten:
+Eigentümerund Nutzerschaft
+
+Brandschutzbehörde
+
+QS-Verantwortlicher
+Brandschutz
+(Gesamtleiter)
+
+Fachplaner technischer
+Brandschutz
+
+Fachplaner
+
+Errichter
+Legende:
+Mögliche vertragliche und fachliche Unterstellung sowie Kommunikationsbeziehung
+Kommunikationsbeziehung
+
+Die Projektorganisation ist anzupassen bei:
+a einfachen Bauvorhaben: Die Projektorganisation kann reduziert werden. Eine Person kann auch
+mehrere Funktionen beim gleichen Projekt ausüben;
+
+b Bauvorhaben mit technischen Brandschutzeinrichtungen (z. B. BMA, SPA): Die erforderlichen
+Fachplaner sind in die Projektorganisation einzubeziehen (im Organigramm gestrichelt dargestellt);
+
+c Bauvorhaben mit branchenspezifischer Qualitätssicherung (z. B. Holzbau, dämmschichtbildende
+Brandschutzsysteme): Die erforderlichen Fachpersonen sind in die Projektorganisation einzubeziehen.
+
+zu Ziffer 5.1.4 – Leistungsbild QS-Verantwortlicher Brandschutz QSS 1
+Übliche Grundleistungen QSS 1
+1 Überprüfen der Bedürfnisformulierung und der Lösungsstrategie der Eigentümer- und Nutzerschaft, Klären der Aufgabenstellung und der baulichen, organisatorischen und rechtlichen Machbarkeit. Mithilfe bei der Definition der Nutzungen, der Schutzziele und des Projektumfangs im baulichen,
+technischen, organisatorischen und abwehrenden Brandschutz.
+2 Unterstützung der Eigentümer- und Nutzerschaft beim Aufbau der Projektorganisation, beim Definieren der Aufgaben und Festlegen der Zuständigkeiten für die Planung und Ausführung der baulichen, technischen, organisatorischen und abwehrenden Brandschutzmassnahmen.
+3 Erstellen des Vorprojekts unter Einbezug der übergeordneten Ziele und Rahmenbedingungen und
+unter Beachtung der Kriterien für Brandschutzanforderungen. Darstellen und Bewerten der Varianten
+für die objektspezifische Umsetzung der Brandschutzmassnahmen und Erstellen der Brandschutzpläne als Grundlage für die weitere Planung.
+20
+
+BRANDSCHUTZRICHTLINIE
+
+Qualitätssicherung im Brandschutz / 11-15de
+
+4 Festlegen des Qualitätssicherungskonzepts und Analysieren der Qualitätssicherungsschwerpunkte in Projektierung und Ausführung. Ausarbeiten des Konzepts für die Brandsicherheit auf der
+Baustelle.
+5 Stichprobenweises Überprüfen und Bereinigen der integralen Umsetzung der Fachplanerkonzepte
+unter Beachtung der wichtigsten Schnittstellen und der Brandschutzpläne.
+6 Erstellen der Unterlagen für das Baubewilligungsverfahren inkl. ggf. der Brandschutzpläne. Koordination zwischen den Projektbeteiligten und erster Ansprechpartner gegenüber den Brandschutzbehörden.
+7 Erstellen oder stichprobenweises Überprüfen der Ausschreibungsunterlagen bezüglich wichtigster
+Schnittstellen und der wesentlichen Brandschutzanforderungen. Prüfen der Unternehmervarianten
+bezüglich Umsetzung der Brandschutzmassnahmen und verwendeter Produkte.
+8 Erstellen des Ablauf- und Terminprogramms für die Planung und Ausführung inkl. der erforderlichen Zeit für behördliche Bewilligungen, Inbetriebnahmen von Anlagen, integrale Tests, Mängelbehebung und behördliche Abnahmen.
+9 Festlegen der Qualitätssicherungsmassnahmen auf Basis des Qualitätssicherungskonzepts und
+der Qualitätssicherungsschwerpunkte. Erstellen des Konzepts für die Revisionsunterlagen Brandschutz.
+10 Mindestens stichprobenweises Überprüfen der Umsetzung der wesentlichen Brandschutzbedingungen in der Ausführungs- und Detailplanung, Koordinieren und Abstimmen der Fachplaner bzw.
+der Errichter der einzelnen Gewerke. Erstellen und Einreichen der erforderlichen Brandschutznachweise und Gesuche für brandschutztechnische Bewilligungen zuhanden der Brandschutzbehörde.
+11 Mindestens stichprobenweise Überwachung und Kontrolle der Bauausführung, insbesondere bezüglich planmässiger und fachgerechter Ausführung der wichtigsten Brandschutzmassnahmen und
+der korrekten Verwendung von Baustoffen, Bauteilen, Systemen und Konstruktionen.
+12 Organisation, Planung und Durchführung der Inbetriebnahmen, integralen Tests, Mängelbehebungen und behördlichen Abnahmen. Aufbereiten und Übergabe der Revisionsunterlagen Brandschutz
+und des Gebäudekontrollbuchs an die Eigentümerschaft.
+13 Sicherstellen, dass die Eigentümer- und Nutzerschaft über die Wartungs- und Unterhaltsarbeiten
+des baulichen Brandschutzes, der Anlagen des technischen Brandschutzes und der haustechnischen
+Anlagen instruiert worden ist und/oder die Wartung über Wartungsverträge gewährleistet ist.
+14 Erstellen und Unterzeichnen der Übereinstimmungserklärung zuhanden der Brandschutzbehörde.
+Besondere Leistungen QSS 1
+1 Sichtung und Auswertung von Bauwerksakten, Bestandsaufnahmen, Zustandsanalysen und Erhebungen.
+2 Festlegen von objektspezifischen Schutzzielen im Brandschutz in Absprache mit der Eigentümerund Nutzerschaft und ggf. der Brandschutzbehörde.
+3 Kontrolle und Abstimmung der Mieterausbauten auf das übergeordnete Brandschutzkonzept des
+Grundausbaus.
+4 Unterstützung bei der Erstellung der Einsatzdokumente für die Feuerwehr in Zusammenarbeit mit
+Eigentümer- und Nutzerschaft und der zuständigen Behörde. Prüfen der erforderlichen Dokumente
+wie Objektdaten, Adressliste, Zufahrtsplan, Gebäudepläne oder Lagerlisten.
+5 Erstellen des Brandschutzkonzepts, der Brandschutzpläne, Einsatzdokumente oder Flucht- und
+Rettungswegpläne.
+6 Systematische oder detaillierte Überprüfung der Ausschreibungsunterlagen und Kontrolle der Ausführungsplanung der Fachplaner bezüglich Schnittstellen und Brandschutzmassnahmen sowie der
+korrekten Verwendung von Baustoffen, Bauteilen, Systemen und Konstruktionen.
+
+21
+
+Qualitätssicherung im Brandschutz / 11-15de
+
+BRANDSCHUTZRICHTLINIE
+
+7 Unterstützung der Bauleitung bei der Mängelprävention, z. B. durch Sensibilisierung der Fachplaner, Schulung der Bauleitung und der Errichter oder Erstellen eines Ausführungsleitfadens Brandschutz.
+8 Unterstützung der Bauleitung bei der Mängelprävention bei den Mieterausbauten, z. B. durch Sensibilisierung der Fachplaner, Schulung der Bauleitung und der Errichter, Erstellen eines Ausführungsleitfadens Brandschutz für die Mieterausbauten.
+9 Erstellen der erforderlichen Unterlagen und Einholen von Zustimmungen für die Anwendung im
+Einzelfall bei der Brandschutzbehörde für Baustoffe, Bauteile, Systeme oder Konstruktionen.
+10 Prüfen von Funktionsbeschreibungen des anlagetechnischen Brandschutzes, Erstellen des Konzepts und der Matrix für Brandfallsteuerungen.
+11 Systematische oder detaillierte Überwachung und Kontrolle der Bauausführung, insbesondere bezüglich planmässiger und fachgerechter Ausführung der Brandschutzmassnahmen und der korrekten
+Verwendung von Baustoffen, Bauteilen, Systemen und Konstruktionen.
+12 Erstellen des Pflichtenhefts für Einrichtungen für die Feuerwehr wie Bedienstellen, Freihalte-, Bewegungs- und Aufstellflächen, Gebäudefunk usw.
+Ggf. sind objektspezifisch weitere Leistungen erforderlich.
+
+zu Ziffer 5.2.2 – Projektorganisation QSS 2
+Das Organigramm zeigt mögliche vertragliche und fachliche Unterstellungen sowie Kommunikationsbeziehungen zwischen den Beteiligten:
+Eigentümerund Nutzerschaft
+
+Brandschutzbehörde
+
+Gesamtleiter
+
+QS-Verantwortlicher
+Brandschutz
+(Brandschutzfachmann)
+
+Fachplaner technischer
+Brandschutz
+
+Fachplaner
+
+Errichter
+Legende:
+Mögliche vertragliche und fachliche Unterstellung sowie Kommunikationsbeziehung
+Kommunikationsbeziehung
+
+Die Projektorganisation ist anzupassen bei:
+a einfacheren Bauvorhaben: Die Projektorganisation kann reduziert werden. Eine Person kann auch
+mehrere Funktionen beim gleichen Projekt ausüben;
+b Bauvorhaben mit einzelnen Brandschutznachweisen ohne gegenseitige Abhängigkeit, welche unter Anwendung von Nachweisverfahren im Brandschutz geführt werden: Der erforderliche Brandschutzexperte VKF oder eine Person mit einer gleichwertigen Ausbildung ist in die Projektorganisation einzubeziehen;
+c Bauvorhaben mit branchenspezifischer Qualitätssicherung (z. B. Holzbau, dämmschichtbildende
+Brandschutzsysteme): Die erforderlichen Fachpersonen sind in die Projektorganisation einzubeziehen.
+22
+
+BRANDSCHUTZRICHTLINIE
+
+Qualitätssicherung im Brandschutz / 11-15de
+
+zu Ziffer 5.2.4 – Leistungsbild QS-Verantwortlicher Brandschutz QSS 2
+Übliche Grundleistungen QSS 2
+1 Überprüfen der Bedürfnisformulierung und der Lösungsstrategie der Eigentümer- und Nutzerschaft, Klären der Aufgabenstellung und der baulichen, organisatorischen und rechtlichen Machbarkeit. Definieren der Nutzungen, der Schutzziele und des Projektumfangs im baulichen, technischen,
+organisatorischen und abwehrenden Brandschutz.
+2 Unterstützung der Eigentümer- und Nutzerschaft beim Aufbau der Projektorganisation, beim Definieren der Aufgaben und Festlegen der Zuständigkeiten für die Planung und Ausführung der baulichen, technischen, organisatorischen und abwehrenden Brandschutzmassnahmen.
+3 Erstellen des Vorprojekts für den Teil Brandschutz unter Einbezug der übergeordneten Ziele und
+Rahmenbedingungen und unter Beachtung der Kriterien für Brandschutzanforderungen. Darstellen
+und Bewerten der Varianten für die objektspezifische Umsetzung der Brandschutzmassnahmen und
+Erstellen der Brandschutzpläne oder des Brandschutzkonzepts mit Brandschutzplänen als Grundlage
+für die weitere Planung.
+4 Unterstützung der Bauleitung bei der Festlegung des Qualitätssicherungskonzepts und Analysieren der Qualitätssicherungsschwerpunkte in Projektierung und Ausführung. Ausarbeiten des Konzepts für die Brandsicherheit auf der Baustelle.
+5 Mindestens stichprobenweises Überprüfen und Bereinigen der integralen Umsetzung der Fachplanerkonzepte unter Beachtung der Schnittstellen und des Brandschutzkonzepts und/oder der
+Brandschutzpläne.
+6 Erstellen der Unterlagen für den Teil Brandschutz im Baubewilligungsverfahren inkl. der Brandschutzpläne oder des Brandschutzkonzepts mit Brandschutzplänen. Koordination zwischen den Projektbeteiligten und Funktion als erster Ansprechpartner gegenüber den Brandschutzbehörden.
+7 Systematisches Überprüfen der Ausschreibungsunterlagen bezüglich Schnittstellen und der wesentlichen Brandschutzanforderungen. Prüfen von Unternehmervarianten bezüglich Umsetzung der
+Brandschutzmassnahmen und verwendeter Produkte.
+8 Unterstützung der Bauleitung beim Erstellen des Ablauf- und Terminprogramms für die Planung
+und Ausführung inkl. der erforderlichen Zeit für behördliche Bewilligungen, Inbetriebnahmen von Anlagen, integrale Tests, Mängelbehebung und behördliche Abnahmen.
+9 Festlegen der Qualitätssicherungsmassnahmen für den Teil Brandschutz auf Basis des Qualitätssicherungskonzepts und der Qualitätssicherungsschwerpunkte. Erstellen des Konzepts für die Revisionsunterlagen Brandschutz.
+10 Mindestens stichprobenweises Überprüfen der Umsetzung der Brandschutzbedingungen in der
+Ausführungs- und Detailplanung, Koordinieren und Abstimmen der Fachplaner bzw. der Errichter der
+einzelnen Gewerke. Erstellen und Einreichen der erforderlichen Brandschutznachweise und Gesuche
+für brandschutztechnische Bewilligungen zuhanden der Brandschutzbehörde.
+11 Prüfen von Funktionsbeschreibungen des anlagetechnischen Brandschutzes und der Matrix für
+Brandfallsteuerungen.
+12 Überwachung und systematische Kontrolle der Bauausführung, insbesondere bezüglich planmässiger und fachgerechter Ausführung der Brandschutzmassnahmen und der korrekten Verwendung
+von Baustoffen, Bauteilen, Systemen und Konstruktionen.
+13 Organisation, Planung und Durchführung der Inbetriebnahmen, integralen Tests, Mängelbehebungen und behördlichen Abnahmen. Aufbereiten und Übergabe der Revisionsunterlagen Brandschutz
+und des Gebäudekontrollbuchs an die Eigentümer- und Nutzerschaft.
+14 Sicherstellen, dass die Eigentümer- und Nutzerschaft über die Wartungs- und Unterhaltsarbeiten
+des baulichen Brandschutzes, der Anlagen des technischen Brandschutzes und der haustechnischen
+Anlagen instruiert worden ist und/oder die Wartung über Wartungsverträge gewährleistet ist.
+15 Erstellen und Unterzeichnen der Übereinstimmungserklärung zuhanden der Brandschutzbehörde.
+23
+
+Qualitätssicherung im Brandschutz / 11-15de
+
+BRANDSCHUTZRICHTLINIE
+
+Besondere Leistungen QSS 2
+1 Sichtung und Auswertung von Bauwerksakten, Bestandsaufnahmen, Zustandsanalysen und Erhebungen.
+2 Festlegen von objektspezifischen Brandschutz-Schutzzielen in Absprache mit der Eigentümer- und
+Nutzerschaft und ggf. der Brandschutzbehörde.
+3 Kontrolle und Abstimmung der Mieterausbauten auf das übergeordnete Brandschutzkonzept des
+Grundausbaus.
+4 Erstellen von Konzepten für besondere Brand- und Explosionsrisiken. Erstellen spezieller Entrauchungsnachweise oder Unterlagen für brandschutztechnische Bewilligungen, z. B. für die Lagerung
+gefährlicher Stoffe oder brennbarer Flüssigkeiten.
+5 Unterstützung bei der Erstellung der Einsatzdokumente für die Feuerwehr in Zusammenarbeit mit
+Eigentümer- und Nutzerschaft und der zuständigen Behörde. Prüfen der erforderlichen Dokumente,
+wie Objektdaten, Adressliste, Zufahrtsplan, Gebäudepläne oder Lagerlisten.
+6 Erstellen der Einsatzdokumente oder der Flucht- und Rettungswegpläne.
+7 Detaillierte Überprüfung der Ausschreibungsunterlagen und Kontrolle der Ausführungsplanung der
+Fachplaner bezüglich Schnittstellen und Brandschutzmassnahmen sowie der korrekten Verwendung
+von Baustoffen, Bauteilen, Systemen und Konstruktionen.
+8 Unterstützung der Bauleitung bei der Mängelprävention, z. B. durch Sensibilisierung der Fachplaner, Schulung der Bauleitung und der Errichter, Erstellen eines Ausführungsleitfadens Brandschutz.
+9 Unterstützung der Bauleitung bei der Mängelprävention bei den Mieterausbauten, z. B. durch Sensibilisierung der Fachplaner, Schulung der Bauleitung und der Errichter, Erstellen eines Ausführungsleitfadens Brandschutz für die Mieterausbauten.
+10 Erstellen der erforderlichen Unterlagen und Einholen von Zustimmungen für die Anwendung im
+Einzelfall bei der Brandschutzbehörde.
+11 Erstellen des Konzepts und der Matrix für Brandfallsteuerungen.
+12 Erstellen eines Konzeptes Brandsicherheit auf der Baustelle und der erforderlichen Unterlagen zur
+Sicherstellung der Personensicherheit bei Umbau-, Sanierungs- oder Umnutzungsprojekten unter
+Weiterführung der Nutzung.
+13 Detaillierte Überwachung und Kontrolle der Bauausführung, insbesondere bezüglich planmässiger
+und fachgerechter Ausführung der Brandschutzmassnahmen und der korrekten Verwendung von
+Baustoffen, Bauteilen, Systemen und Konstruktionen.
+14 Erstellen des Pflichtenheftes für Einrichtungen für die Feuerwehr wie Bedienstellen, Freihalte-, Bewegungs- und Aufstellflächen, Gebäudefunk usw.
+15 Kontrollbericht Brandschutz für Eigentümer- und Nutzerschaft bzw. für die Brandschutzbehörde.
+Ggf. sind objektspezifisch weitere Leistungen erforderlich.
+
+24
+
+BRANDSCHUTZRICHTLINIE
+
+Qualitätssicherung im Brandschutz / 11-15de
+
+zu Ziffer 5.3.2 – Projektorganisation QSS 3
+Das Organigramm zeigt mögliche vertragliche und fachliche Unterstellungen sowie Kommunikationsbeziehungen zwischen den Beteiligten:
+Eigentümerund Nutzerschaft
+
+Brandschutzbehörde
+
+Gesamtleiter
+
+QS-Verantwortlicher
+Brandschutz
+(Brandschutzexperte)
+
+SiBe Brandschutz
+
+Fachplaner technischer
+Brandschutz
+
+Fachplaner
+
+Errichter
+Legende:
+Mögliche vertragliche und fachliche Unterstellung sowie Kommunikationsbeziehung
+Kommunikationsbeziehung
+
+Die Projektorganisation ist anzupassen bei:
+a Bauvorhaben mit erforderlichem Sicherheitsbeauftragten Brandschutz: Der verantwortliche SiBe
+Brandschutz ist für die Bau- respektive Nutzungsphase in die Projektorganisation einzubeziehen
+(im Organigramm gestrichelt dargestellt);
+b Bauvorhaben mit branchenspezifischer Qualitätssicherung (z. B. Holzbau, dämmschichtbildende
+Brandschutzsysteme): Die erforderlichen Fachpersonen sind in die Projektorganisation einzubeziehen.
+
+zu Ziffer 5.3.4 – Leistungsbild QS-Verantwortlicher Brandschutz QSS 3
+Übliche Grundleistungen QSS 3
+1 Überprüfen der Bedürfnisformulierung und der Lösungsstrategie der Eigentümer- und Nutzerschaft, Klären der Aufgabenstellung und der baulichen, organisatorischen und rechtlichen Machbarkeit. Definieren der Nutzungen, der Schutzziele und des Projektumfangs im baulichen, technischen,
+organisatorischen und abwehrenden Brandschutz. Festlegen von objektspezifischen Schutzzielen im
+Brandschutz in Absprache mit der Eigentümer- und Nutzerschaft und ggf. der Brandschutzbehörde.
+2 Unterstützung der Eigentümer- und Nutzerschaft beim Aufbau der Projektorganisation, beim Definieren der Aufgaben und Festlegen der Zuständigkeiten für die Planung und Ausführung der baulichen, technischen, organisatorischen und abwehrenden Brandschutzmassnahmen.
+3 Erstellen des Vorprojekts für den Teil Brandschutz unter Einbezug der übergeordneten Ziele und
+Rahmenbedingungen und unter Beachtung der Kriterien für Brandschutzanforderungen. Darstellen
+und Bewerten der Varianten für die objektspezifische Umsetzung der Brandschutzmassnahmen und
+Erstellen der Brandschutzpläne und ggf. des Brandschutzkonzepts, als Grundlage für die weitere Planung.
+4 Erstellen von Konzepten für besondere Brand- und Explosionsrisiken oder für Anlagen des technischen Brandschutzes.
+
+25
+
+Qualitätssicherung im Brandschutz / 11-15de
+
+BRANDSCHUTZRICHTLINIE
+
+5 Unterstützung der Bauleitung bei der Festlegung des Qualitätssicherungskonzepts und der Qualitätssicherungsstufe sowie Analysieren der Qualitätssicherungsschwerpunkte in Projektierung und
+Ausführung. Ausarbeiten des Konzepts für die Brandsicherheit auf der Baustelle.
+6 Detailliertes Überprüfen und Bereinigen der integralen Umsetzung der Fachplanerkonzepte unter
+Beachtung der Schnittstellen und des Brandschutzkonzepts und der Brandschutzpläne.
+7 Erstellen der Unterlagen für den Teil Brandschutz im Baubewilligungsverfahren inkl. eines Brandschutzkonzepts mit Brandschutzplänen. Koordination zwischen den Projektbeteiligten und erster Ansprechpartner gegenüber den Brandschutzbehörden.
+8 Detailliertes Überprüfen der Ausschreibungsunterlagen bezüglich Schnittstellen und der wesentlichen Brandschutzanforderungen. Prüfen von Unternehmervarianten bezüglich Umsetzung der Brandschutzmassnahmen und verwendeter Produkte.
+9 Unterstützung der Bauleitung bei der Mängelprävention, z. B. durch Sensibilisierung der Fachplaner, Schulung der Bauleitung und der Errichter.
+10 Unterstützung der Bauleitung beim Erstellen des Ablauf- und Terminprogramms für die Planung
+und Ausführung inkl. der erforderlichen Zeit für behördliche Bewilligungen, Inbetriebnahmen von Anlagen, integrale Tests, Mängelbehebung und behördliche Abnahmen.
+11 Festlegen der Qualitätssicherungsmassnahmen für den Teil Brandschutz auf Basis des Qualitätssicherungskonzepts und der Qualitätssicherungsschwerpunkte. Erstellen des Konzepts für die Revisionsunterlagen Brandschutz.
+12 Detailliertes Überprüfen der Umsetzung der Brandschutzbedingungen in der Ausführungs- und Detailplanung, Koordinieren und Abstimmen der Fachplaner bzw. der Errichter der einzelnen Gewerke.
+Erstellen und Einreichen der erforderlichen Brandschutznachweise und Gesuche für brandschutztechnische Bewilligungen zuhanden der Brandschutzbehörde.
+13 Erstellen oder Prüfen von Funktionsbeschreibungen des anlagetechnischen Brandschutzes und
+des Konzepts und der Matrix für Brandfallsteuerungen.
+14 Erstellen des Pflichtenhefts für Einrichtungen für die Feuerwehr wie Bedienstellen, Freihalte-, Bewegungs- und Aufstellflächen, Gebäudefunk usw.
+15 Unterstützung bei der Erstellung der Einsatzdokumente für die Feuerwehr in Zusammenarbeit mit
+Eigentümer- und Nutzerschaft und der zuständigen Behörde.
+16 Überwachung und detaillierte Kontrolle der Bauausführung, insbesondere bezüglich planmässiger
+und fachgerechter Ausführung der Brandschutzmassnahmen und der korrekten Verwendung von
+Baustoffen, Bauteilen, Systemen und Konstruktionen.
+17 Organisation, Planung und Durchführung der Inbetriebnahmen, integralen Tests, Mängelbehebungen und behördlichen Abnahmen. Aufbereiten und Übergabe der Revisionsunterlagen Brandschutz
+und des Gebäudekontrollbuchs an die Eigentümer- und Nutzerschaft.
+18 Sicherstellen, dass die Eigentümer- und Nutzerschaft über die Wartungs- und Unterhaltsarbeiten
+des baulichen Brandschutzes, der Anlagen des technischen Brandschutzes und der haustechnischen
+Anlagen instruiert worden ist und/oder die Wartung über Wartungsverträge gewährleistet ist.
+19 Erstellen und Unterzeichnen der Übereinstimmungserklärung zuhanden der Brandschutzbehörde.
+
+26
+
+BRANDSCHUTZRICHTLINIE
+
+Qualitätssicherung im Brandschutz / 11-15de
+
+Besondere Leistungen QSS 3
+1 Sichtung und Auswertung von Bauwerksakten, Bestandsaufnahmen, Zustandsanalysen und Erhebungen.
+2 Kontrolle und Abstimmung der Mieterausbauten auf das übergeordnete Brandschutzkonzept des
+Grundausbaus.
+3 Erstellen von Konzepten und Nachweisen unter Anwendung von Nachweisverfahren im Brandschutz.
+4 Erstellen der Einsatzdokumente für die Feuerwehr in Zusammenarbeit mit Eigentümer- und Nutzerschaft und der zuständigen Behörde. Prüfen oder Erstellen der erforderlichen Dokumente wie Objektdaten, Adressliste, Zufahrtsplan, Gebäudepläne oder Lagerlisten.
+5 Erstellen der Flucht- und Rettungswegpläne.
+6 Erstellen eines Ausführungsleitfadens Brandschutz zur Unterstützung der Bauleitung bei der Mängelprävention.
+7 Unterstützung der Bauleitung bei der Mängelprävention bei den Mieterausbauten, z. B. durch Sensibilisierung der Fachplaner, Schulung der Bauleitung und der Errichter, Erstellen eines Ausführungsleitfadens Brandschutz für die Mieterausbauten.
+8 Erstellen der erforderlichen Unterlagen und Einholen von Zustimmungen für die Anwendung im
+Einzelfall bei der Brandschutzbehörde.
+9 Erstellen eines Konzepts Brandsicherheit auf der Baustelle und der erforderlichen Unterlagen zur
+Sicherstellung der Personensicherheit bei Umbau-, Sanierungs- oder Umnutzungsprojekten unter
+Weiterführung der Nutzung.
+10 Kontrollbericht Brandschutz für Eigentümer- und Nutzerschaft bzw. für die Brandschutzbehörde.
+Ggf. sind objektspezifisch weitere Leistungen erforderlich.
+
+27
+
+Qualitätssicherung im Brandschutz / 11-15de
+
+BRANDSCHUTZRICHTLINIE
+
+zu Ziffer 5.4.2 – Projektorganisation QSS 4
+Das Organigramm zeigt mögliche vertragliche und fachliche Unterstellungen sowie Kommunikationsbeziehungen zwischen den Beteiligten:
+Eigentümerund Nutzerschaft
+SiBe Brandschutz
+
+Brandschutzbehörde
+
+Kontrollorgan Brandschutz
+
+Gesamtleiter
+
+Fachplaner technischer
+Brandschutz
+
+QS-Verantwortlicher
+Brandschutz
+(Brandschutzexperte)
+
+Fachplaner
+
+Errichter
+Legende:
+Mögliche vertragliche und fachliche Unterstellung sowie Kommunikationsbeziehung
+Kommunikationsbeziehung
+
+Die Projektorganisation ist anzupassen bei:
+a Bauvorhaben mit erforderlichem Sicherheitsbeauftragten Brandschutz: Der verantwortliche SiBe
+Brandschutz ist für die Bau- respektive Nutzungsphase in die Projektorganisation einzubeziehen
+(im Organigramm gestrichelt dargestellt);
+b Bauvorhaben mit branchenspezifischer Qualitätssicherung (z. B. Holzbau, dämmschichtbildende
+Brandschutzsysteme): Die erforderlichen Fachpersonen sind in die Projektorganisation einzubeziehen.
+
+zu Ziffer 5.4.4 – Leistungsbild QS-Verantwortlicher Brandschutz QSS 4
+Übliche Grundleistungen QSS 4
+Siehe Anhang zu Ziffer 5.3.4 Übliche Grundleistungen QSS 3.
+Besondere Leistungen QSS 4
+Siehe Anhang zu Ziffer 5.3.4 Besondere Leistungen QSS 3.
+
+Die Ausführungen im Anhang sind urheberrechtlich geschützt. Nachdruck, Vervielfältigungen, Aufnahmen auf oder in sonstige Medien oder Datenträger unter Quellenangabe erlaubt.
+
+28
 
 585.115
 
