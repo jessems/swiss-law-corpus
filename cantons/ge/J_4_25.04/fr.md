@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 25.04"
 title: "Règlement relatif aux prestations complémentaires familiales"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/180067/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/180069/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31906"
 format: "pdf"
 ---
@@ -146,7 +146,7 @@ directives fédérales concernant les prestations complémentaires à l'AVS et �
 b) un montant équivalent aux allocations de formation professionnelle lorsqu'un jeune adulte âgé de plus de 16 ans, mais de moins de 18 ans, ne poursuit aucune formation ou
 études.
 Art. 20 Montants destinés à couvrir les besoins vitaux
-1 En application de l'article 36B de la loi, le revenu minimum cantonal d'aide sociale garanti s'élève à 25 661 F par année. (3)
+1 En application de l’article 36B de la loi, le revenu minimum cantonal d’aide sociale garanti s’élève à 25 874 francs par année. (4)
 2 Ce montant est multiplié par :
 a) 1,53 pour 2 personnes;
 b) 1,86 pour 3 personnes;
@@ -155,11 +155,11 @@ d) 2,42 pour 5 personnes;
 e) 0,28 par personne supplémentaire au-delà de 5 personnes.
 Art. 21 Loyer et charges
 1 Le loyer et les charges locatives sont pris en compte, par année, jusqu'à concurrence des montants maximaux suivants :
-a) jusqu'à 18 000 F pour un adulte avec un enfant, ainsi que pour un couple avec un enfant;
-b) jusqu'à 19 800 F pour un adulte avec deux enfants, ainsi que pour un couple avec deux enfants;
-c) jusqu'à 21 600 F pour un adulte avec trois enfants, ainsi que pour un couple avec trois enfants;
-d) pour un groupe familial comprenant plus de trois enfants à charge, un montant de 1 800 F par an par enfant supplémentaire est pris en compte.
-2 Le montant annuel maximal reconnu au titre du loyer et des charges locatives est de 32 400 F.
+a) jusqu'à 18 000 francs pour un adulte avec 1 enfant, ainsi que pour un couple avec 1 enfant;
+b) jusqu'à 19 800 francs pour un adulte avec 2 enfants, ainsi que pour un couple avec 2 enfants;
+c) jusqu'à 21 600 francs pour un adulte avec 3 enfants, ainsi que pour un couple avec 3 enfants;
+d) pour un groupe familial comprenant plus de 3 enfants à charge, un montant de 1 800 francs par an par enfant supplémentaire est pris en compte.
+2 Le montant annuel maximal reconnu au titre du loyer et des charges locatives est de 32 400 francs.
 3 Lorsque les personnes sont propriétaires de leur logement, usufruitières ou titulaires d'un droit d'habitation sur l'immeuble qu'elles habitent, les frais pouvant être pris en compte
 comme dépenses, à savoir le montant forfaitaire prévu pour les charges par les dispositions d'exécution de la loi fédérale, ajouté à la valeur locative de l'immeuble, ne peuvent excéder
 les montants prévus à l'alinéa 1.
@@ -169,8 +169,8 @@ a) les familles d'accueil à la journée;
 b) les garderies ou jardins d'enfants;
 c) les crèches familiales;
 d) les crèches et autres lieux d'accueil agréés;
-e) les frais d'animation parascolaire, y compris les repas, après réception de la décision de réduction accordée par l'organisme en charge du parascolaire;
-f) les camps de vacances, à concurrence de 500 F par année et par enfant.
+e) les frais d'animation parascolaire, y compris les repas, après réception de la décision de réduction accordée par l'organisme chargé du parascolaire;
+f) les camps de vacances, à concurrence de 500 francs par année et par enfant.
 2 Les frais mentionnés aux lettres a à d, de l'année civile en cours, sont pris en charge selon les tarifs de référence indiqués par les services compétents pour les prestations agréées.
 3 Un droit au remboursement n'existe que dans la mesure où ces frais ne sont pas pris en charge par une autre entité publique ou privée.
 4 Les frais doivent être présentés au service dans un délai de 6 mois à compter de la date de facturation. Pour les nouveaux dossiers, le délai commence à courir dès la notification de
@@ -253,12 +253,15 @@ Entrée en vigueur
 14.11.2012
 15.05.2014
 26.11.2014
+21.11.2018
 
 01.01.2013
 15.05.2014
 01.01.2015
+01.01.2019
 
 Modifications :
 1. n.t. : 20/1
 2. n.t. : rectification selon 7C/1, B 2 05 (6/1, 7)
 3. n.t. : 20/1
+4. n.t. : 20/1
