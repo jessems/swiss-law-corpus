@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "312.11"
 title: "Vollzugsverordnung zum Gesetz über die Volksschule"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/181201/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/181207/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32129"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ Entschädigungspflicht
 
 Die Eltern sind für die mutwillige Beschädigung oder den Verlust von
 Lehrmitteln und Schulmaterial entschädigungspflichtig.
-Stand: 1. August 2017
+Stand: 1. März 2019
 
 1
 
@@ -140,7 +140,7 @@ Rechtliches Gehör
 Bei Streitigkeiten zwischen Schülerinnen oder Schülern, Eltern oder Drittpersonen einerseits und Lehrpersonen andererseits hat die zuständige
 Instanz vor ihrem Entscheid die Parteien anzuhören.
 
-Stand: 1. August 2017
+Stand: 1. März 2019
 
 3
 
@@ -249,7 +249,7 @@ Tägliche Unterrichtszeit
 1 Beginn und Schluss des Unterrichts am Vor- und Nachmittag werden
 für die einzelnen Schulen und Klassen von der Schulbehörde festgelegt.
 2 Am Vormittag sowie an Nachmittagen mit mehr als drei Lektionen Unterrichtszeit ist jeweils eine Pause von mindestens 15 Minuten vorzusehen.
-Stand: 1. August 2017
+Stand: 1. März 2019
 
 5
 
@@ -352,7 +352,7 @@ Gespräch zwischen Eltern und Schulbehörde;
 2. bei Vorliegen medizinischer oder psychologischer Fachgutachten.
 2 Die Eltern sowie die Schulbehörden können einen Bericht des Schulpsychologischen Dienstes einholen.
 
-Stand: 1. August 2017
+Stand: 1. März 2019
 
 7
 
@@ -492,7 +492,7 @@ Fächern Deutsch, Mathematik sowie Natur, Mensch, Gesellschaft.
 
 § 28
 
-Alternierender Unterricht, individuelle Förderung 17
+Alternierender Unterricht, individuelle Förderung17
 
 1 In der 1. bis 4. Klasse kann der Unterricht in einzelnen Lektionen alterniert werden. Der Umfang des alternierenden Unterrichts beträgt in der
 1. und 2. Klasse maximal fünf Lektionen, in der 3. und 4. Klasse zwei
@@ -553,7 +553,7 @@ Bezeichnung der Niveaus
 Im Niveau A werden erhöhte Leistungsanforderungen, im Niveau B
 Grundanforderungen gestellt.
 
-Stand: 1. August 2017
+Stand: 1. März 2019
 
 9
 
@@ -741,7 +741,7 @@ Unterricht angerechnet werden.
 
 Je Tag können höchstens vier Lektionen angerechnet werden.
 
-Stand: 1. August 2017
+Stand: 1. März 2019
 
 11
 
@@ -790,22 +790,24 @@ Aufgaben
 
 1 Die Heilpädagogische Schule führt Lerngruppen für geistig- und mehrfachbehinderte Kinder und Jugendliche.
 2 Sie berät und unterstützt die Gemeinden bei der integrierten Sonderschulung im Rahmen der Gemeindeschulen.
-§ 35f
-Schulkommission
-1 Die Schulkommission für die Heilpädagogische Schule begleitet und
-berät die Schulleitung.
 
 12
 
 Volksschulverordnung, VSV
 
+§ 35f
+
+312.11
+
+Schulkommission
+
+1 Die Schulkommission für die Heilpädagogische Schule begleitet und
+berät die Schulleitung.
 2
 
 1.
 2.
 3.
-
-312.11
 
 Sie hat insbesondere folgende Aufgaben:
 Genehmigung des Leitbildes und der Konzepte;
@@ -845,7 +847,7 @@ Klassen;
 
 1.
 
-Stand: 1. August 2017
+Stand: 1. März 2019
 
 13
 
@@ -951,7 +953,7 @@ ausgeprägter Begabung.
 2 Inwieweit eine Schülerin oder ein Schüler mit einem besonderen pädagogischen Bedürfnis in der Regelklasse unterrichtet werden kann, ist
 nach den konkreten Umständen zu beurteilen.
 
-Stand: 1. August 2017
+Stand: 1. März 2019
 
 15
 
@@ -973,7 +975,7 @@ folgenden Merkmale aus:
 oder den Lebenslauf des Kindes oder des Jugendlichen.
 3 Verstärkte sonderpädagogische Massnahmen werden als separative
 Sonderschulung durchgeführt. Integrierte Sonderschulung wird nur für
-Lernende mit geistiger oder körperlicher Behinderung oder mit einer Sehoder Hörbehinderung durchgeführt.
+Lernende mit einer geistigen oder körperlichen Behinderung oder mit einer Seh-, Sprach- oder Hörbehinderung durchgeführt.32
 
 § 36d
 
@@ -1039,7 +1041,7 @@ und der Schulleitung, sowie mit den übrigen Beteiligten. Sie wird dabei
 von der Förderlehrperson unterstützt.
 3 Für die Zusammenarbeit werden den beteiligten Regel- und Förderlehrpersonen eine oder mehrere Lektionen zur Verfügung gestellt. Der
 
-Stand: 1. August 2017
+Stand: 1. März 2019
 
 17
 
@@ -1113,6 +1115,8 @@ mindestens zur Hälfte der wöchentlichen Unterrichtszeit am Regelklassenunterri
 einer Behinderung stehen als verstärkte Massnahme höchstens 10 Lektionen Unterstützung je Woche zur Verfügung. Diese Unterstützung kann
 Schulische Heilpädagogik, Therapie (Logopädie und Psychomotorik) und
 persönliche Assistenz beinhalten.25
+3 Für die Koordination bei der Integration von Schülerinnen und Schülern, welche nach dem Modell der integrierten Sonderschulung in den
+Gemeindeschulen unterrichtet werden, wird den betroffenen Klassenlehrpersonen eine Lektion im Rahmen der Unterrichtsverpflichtung angerechnet. Die Kosten dieser Lektion trägt der Kanton.32
 
 § 36n
 
@@ -1128,26 +1132,23 @@ von der Gemeinde angestellt. Die Kosten trägt der Kanton.
 4 Lektionen für die persönliche Assistenz werden bei der Berechnung
 von verstärkten Massnahmen als halbe Lektionen gezählt.
 
+Stand: 1. März 2019
+
+19
+
+312.11
 § 36o
+
+Volksschulverordnung, VSV
 
 4. Audio- und Visiopädagogik
 
 In der Audio- beziehungsweise Visiopädagogik werden hör- oder sehbehinderte Kinder und Jugendliche in schulischer, sozialer, psychischer und
 behindertenspezifischer Hinsicht begleitet.
-
-Stand: 1. August 2017
-
-19
-
-312.11
 C.
-
-Volksschulverordnung, VSV
-
-Schulische Fördermassnahmen
-
 § 36p
 
+Schulische Fördermassnahmen
 Begabungsförderung
 
 Als Massnahmen der Begabungsförderung gelten insbesondere:
@@ -1165,7 +1166,6 @@ Deutsch als Zweitsprache
 
 Schülerinnen und Schüler mit Deutsch als Zweitsprache und mangelnden
 Kenntnissen erhalten eine Förderung in Deutsch. Während der Dauer eines halben Jahres erfolgt eine intensive Förderung im Umfang von wöchentlich vier bis acht Lektionen. Danach wird die Förderung in angemessener Intensität fortgeführt.
-
 IV.
 
 BEURTEILUNG UND PROMOTION
@@ -1179,7 +1179,14 @@ Beurteilung
 Grundsatz
 
 Die Beurteilung der Schülerinnen und Schüler erfolgt ganzheitlich.
+
+20
+
+Volksschulverordnung, VSV
+
 § 38
+
+312.11
 
 Standortgespräch28
 1. Zweck
@@ -1187,17 +1194,11 @@ Standortgespräch28
 1 Das Standortgespräch zwischen der Klassenlehrperson und den Eltern dient dem Austausch von Informationen über die schulische Entwicklung, die Leistungsanforderungen, den Leistungsstand, den Leistungsfortschritt, das Arbeitsverhalten und das Sozialverhalten.
 2
 
-20
-
 Es findet in der Regel im Beisein der Schülerin oder des Schülers statt.
 
-Volksschulverordnung, VSV
+§ 36
 
-§ 39
-
-312.11
-
-2. Durchführung31
+§ 39 2. Durchführung31
 
 1 In der 1. bis 6. Klasse findet jeweils mindestens ein Standortgespräch
 im Verlauf des Schuljahres statt; bei Bedarf werden weitere Standortgespräche durchgeführt.
@@ -1222,6 +1223,15 @@ Lehrpersonen, welche die Klasse unterrichten, in die Beurteilung ein.
 Zeugnisse
 
 1 Zeugnisse geben Auskunft über die erbrachten schulischen Leistungen, über die Schullaufbahn sowie über das Arbeits- und Sozialverhalten.28
+
+Stand: 1. März 2019
+
+21
+
+312.11
+
+Volksschulverordnung, VSV
+
 2 Für die Zeugnisse sind die von der Bildungsdirektion bestimmten
 Zeugnisformulare zu verwenden.
 
@@ -1231,29 +1241,16 @@ Schulstufe, Schulart und Klasse;
 die integrierte sonderpädagogische Förderung und pädagogischtherapeutische Massnahmen;
 4. das Datum des Standortgesprächs in der 1. und 2. Klasse;
 5. die Beurteilung der Leistungen;
+6. die Beurteilung des Arbeits- und Sozialverhaltens;
+7. Bemerkungen;
+8. der Promotionsentscheid;
+9. die Stammklasse und das Niveau der betreffenden Fächer in der
+Orientierungsschule.28
 3
 
 1.
 2.
 3.
-
-Stand: 1. August 2017
-
-21
-
-312.11
-6.
-7.
-8.
-9.
-
-Volksschulverordnung, VSV
-
-die Beurteilung des Arbeits- und Sozialverhaltens;
-Bemerkungen;
-der Promotionsentscheid;
-die Stammklasse und das Niveau der betreffenden Fächer in der
-Orientierungsschule.28
 
 4 Gegen den Promotionsentscheid kann bei der Schulbehörde Einsprache erhoben werden.30
 
@@ -1263,9 +1260,9 @@ Zeugnisabgabe28
 
 1 In der 1. und 2. Klasse wird das Zeugnis am Ende des Schuljahres
 abgegeben.
+2 In der 3. bis 9. Klasse wird das Zeugnis jeweils am Ende des 1. und
+des 2. Semesters abgegeben.
 
-In der 3. bis 9. Klasse wird das Zeugnis jeweils am Ende des 1. und des
-2. Semesters abgegeben.
 § 43
 
 Einsichtnahme ins Zeugnis
@@ -1283,6 +1280,12 @@ Beurteilung in der 1. und 2. Klasse28
 
 Das Zeugnis für die 1. und 2. Klasse bestätigt lediglich den Schulbesuch
 sowie den Promotionsentscheid. Die eigentliche Beurteilung der Leistungen, des Arbeits- und Sozialverhaltens sowie der schulischen Entwicklung findet in der 1. und 2. Klasse anlässlich der Standortgespräche statt.
+22
+
+312.11
+
+Volksschulverordnung, VSV
+
 § 45
 
 …28
@@ -1293,20 +1296,10 @@ Bewertung im Zeugnis28
 
 1 In der 3. bis 9. Klasse werden die Leistungen in den Fächern zusammenfassend mit Noten bewertet. Die Bewertung erfolgt mit den Ziffern 6
 bis 1 sowie mit halben Noten (5.5; 4.5; 3.5; 2.5; 1.5).
-2
-
-22
-
-Bedeutung der Noten:
-
-312.11
-
-Volksschulverordnung, VSV
-
+2 Bedeutung der Noten:
 6 sehr gut
-5 gut
-
 4 genügend
+5 gut
 3 ungenügend
 
 2 schwach
@@ -1336,6 +1329,15 @@ benotet, sondern mit einem Sternvermerk gekennzeichnet. In der Rubrik
 Bemerkungen erfolgt der Eintrag: „Persönliche Lernziele, spezielle Förderung“.28
 3 Fremdsprachige Kinder können während der ersten zwei Jahre nach
 ihrem Zuzug in einzelnen Fächern aufgrund individueller Massstäbe beurteilt werden. Im Zeugnis werden diese Fächer mit folgendem Vermerk
+
+Stand: 1. März 2019
+
+23
+
+312.11
+
+Volksschulverordnung, VSV
+
 gekennzeichnet „Fremdsprachigkeit. Die Beurteilung beruht auf persönlichen Lernzielen“.
 4 Schülerinnen und Schüler der Kleinklassen erhalten das Zeugnis der
 Primarschule mit dem Vermerk: "Kleinklasse".
@@ -1345,14 +1347,7 @@ Orientierungsschule mit dem Vermerk: "Werkschule".
 
 …28
 
-Stand: 1. August 2017
-
-23
-
-312.11
 § 49
-
-Volksschulverordnung, VSV
 
 …28
 
@@ -1384,9 +1379,16 @@ Grundsatz
 1 Massgebend für die Promotion ist die Beurteilung der Leistungen in
 den Promotionsbereichen.
 
-2
-2 Den Promotionsentscheid gemäss Art. 31 des Volksschulgesetzes
+Den Promotionsentscheid gemäss Art. 31 des Volksschulgesetzes2
 bereitet die Klassenlehrperson vor.
+2
+
+24
+
+Volksschulverordnung, VSV
+
+312.11
+
 3 Die Klassenlehrperson trägt den Promotionsentscheid am Ende des
 Schuljahres ins Zeugnis ein.
 
@@ -1397,14 +1399,7 @@ Primarstufe
 
 Auf der Primarstufe gibt es die Promotionsbereiche Deutsch, Mathematik
 sowie Natur, Mensch, Gesellschaft.
-
-24
-
-Volksschulverordnung, VSV
-
 § 55
-
-312.11
 
 2. Beförderung in die nächste Klasse
 
@@ -1441,20 +1436,23 @@ In der Orientierungsschule gibt es die Promotionsbereiche Deutsch,
 Fremdsprachen, Mathematik sowie Natur, Mensch, Gesellschaft. Dabei
 umfasst:
 1. der Promotionsbereich Deutsch das Fach Deutsch;
-2. der Promotionsbereich Fremdsprachen die Fächer Englisch und
-Französisch;
-3. der Promotionsbereich Mathematik das Fach Mathematik;
-4. der Promotionsbereich Natur, Mensch, Gesellschaft die Fächergruppe Geografie, Geschichte sowie Natur und Technik.
-
-Stand: 1. August 2017
+Stand: 1. März 2019
 
 25
 
 312.11
+2.
+3.
+4.
+
 § 58
 
 Volksschulverordnung, VSV
 
+der Promotionsbereich Fremdsprachen die Fächer Englisch und
+Französisch;
+der Promotionsbereich Mathematik das Fach Mathematik;
+der Promotionsbereich Natur, Mensch, Gesellschaft die Fächergruppe Geografie, Geschichte sowie Natur und Technik.
 2. Beförderung in die nächste Klasse
 
 1 Schülerinnen und Schüler der Orientierungsschule, die am Ende des
@@ -1492,19 +1490,19 @@ Gemeinsame Bestimmungen
 Ist die Promotion gefährdet, sind die Eltern durch die Schulleitung und die
 Klassenlehrperson spätestens drei Monate vor Ende des Schuljahres
 schriftlich darüber zu informieren.
-§ 61
-
-2. Rückversetzung
-
-Eine Rückversetzung in die nächsttiefere Klasse ist im gegenseitigen Einvernehmen jederzeit möglich.
 
 26
 
 Volksschulverordnung, VSV
 
-§ 62
+§ 61
 
 312.11
+
+2. Rückversetzung
+
+Eine Rückversetzung in die nächsttiefere Klasse ist im gegenseitigen Einvernehmen jederzeit möglich.
+§ 62
 
 3. Nichtpromotion
 
@@ -1541,7 +1539,14 @@ Grundsatz
 2 Der Zuweisungsentscheid ist in enger Zusammenarbeit zwischen den
 Eltern, den Lehrpersonen sowie den Schülerinnen und Schülern zu treffen.
 
+Stand: 1. März 2019
+
+27
+
+312.11
 § 65
+
+Volksschulverordnung, VSV
 
 Kantonale Übertrittskommission
 
@@ -1550,20 +1555,12 @@ setzt sich zusammen aus Vertreterinnen und Vertretern des Amtes für
 Volksschulen sowie aus Lehrpersonen aller am Übertrittsverfahren beteiligten Schulen.
 2
 
-Die Übertrittskommission hat folgende Aufgaben:
-
-Stand: 1. August 2017
-
-27
-
-312.11
 1.
 2.
 3.
 4.
 
-Volksschulverordnung, VSV
-
+Die Übertrittskommission hat folgende Aufgaben:
 sie legt jährlich den Zeitplan für das Übertrittsverfahren fest;
 sie begleitet das Übertrittsverfahren;
 sie berät die zuständige Schulleitung;
@@ -1592,7 +1589,14 @@ Möglichkeit zu berücksichtigen.
 Privatschulen
 Für den Übertritt von Schülerinnen und Schülern, die eine Privatschule
 besucht haben, richtet sich das Verfahren sinngemäss nach § 63 - § 82.
+
+28
+
+Volksschulverordnung, VSV
+
 2.
+
+312.11
 
 Übertrittsverfahren
 
@@ -1601,14 +1605,7 @@ Zeitplan
 Die Anmeldetermine und der Zeitplan für das Übertrittsverfahren werden
 von der Übertrittskommission jeweils vor Schuljahresbeginn festgelegt
 und den Schulgemeinden sowie der Mittelschule mitgeteilt.
-
-28
-
-Volksschulverordnung, VSV
-
 § 71
-
-312.11
 
 Elterninformation27
 
@@ -1645,22 +1642,20 @@ Ausnahme
 
 Schülerinnen und Schüler, die durch Deutschunterricht für Fremdsprachige gefördert werden und die Voraussetzungen für den Übertritt nicht
 erfüllen, können durch Entscheid der Klassenlehrperson und der Schulleitung dennoch an die Orientierungsschule übertreten.
+Stand: 1. März 2019
+
+29
+
+312.11
 § 76
+
+Volksschulverordnung, VSV
 
 Zuweisung zu den Stammklassen der Kooperativen
 Orientierungsschule31
 
 1 Für den Eintritt in die Stammklasse A sind die Fächer Deutsch sowie
 Natur, Mensch, Gesellschaft massgebend.
-
-Stand: 1. August 2017
-
-29
-
-312.11
-
-Volksschulverordnung, VSV
-
 2 Der Durchschnitt der doppelt gewichteten Deutschnote und der Note
 für Natur, Mensch, Gesellschaft der beiden massgebenden Semesterzeugnisse muss mindestens 4.8 ergeben.
 3 Schülerinnen und Schüler, die diese Bedingung nicht erfüllen, treten in
@@ -1696,11 +1691,6 @@ Verfahren bei Uneinigkeit
 
 1 Die Anmeldung wird von der Schulleitung an das Amt für Volksschulen
 zuhanden der kantonalen Übertrittskommission weitergeleitet, wenn:
-1. die Eltern ihr Kind für einen anderen Schultyp anmelden als für den
-von der Lehrperson empfohlenen (Integrierte beziehungsweise kooperative Orientierungsschule an Stelle der Werkschule oder
-Stammklassenunterschied); oder
-2. die Schulleitung mit der Zuweisungsempfehlung der Lehrperson und
-der Anmeldung der Eltern nicht einverstanden ist.
 
 30
 
@@ -1708,9 +1698,15 @@ Volksschulverordnung, VSV
 
 312.11
 
+1.
+
+die Eltern ihr Kind für einen anderen Schultyp anmelden als für den
+von der Lehrperson empfohlenen (Integrierte beziehungsweise kooperative Orientierungsschule an Stelle der Werkschule oder
+Stammklassenunterschied); oder
+2. die Schulleitung mit der Zuweisungsempfehlung der Lehrperson und
+der Anmeldung der Eltern nicht einverstanden ist.
 2 Der Übertrittskommission sind die Kopien der Zeugnisse der letzten
 drei Schuljahre sowie ein Bericht der Lehrperson beizulegen.
-
 § 81
 2. kantonale Übertrittskommission
 1 Die Übertrittskommission stellt der Schulbehörde nach Anhörung der
@@ -1728,15 +1724,14 @@ oder in die Werkschule den Schulpsychologischen Dienst beiziehen;
 3. einen allfälligen Zuweisungsantrag der kantonalen Übertrittskommission.
 2 Der Zuweisungsentscheid ist den Eltern schriftlich mitzuteilen.
 § 83
-Zuweisung zu den Niveaus in einzelnen Fächern 20
+Zuweisung zu den Niveaus in einzelnen Fächern20
 1 Auf Beginn der Orientierungsschule erfolgt die Zuweisung zu den Niveaus in folgenden Fächern:
 1. Mathematik in der Kooperativen und Integrierten Orientierungsschule;
 2. Deutsch in der Integrierten Orientierungsschule;
 3. Französisch und Englisch in der Kooperativen und Integrierten Orientierungsschule.
 2 Für die Zuweisung zum Niveau A ist die Note 4.8 erforderlich. Massgebend sind die gemittelten Zeugnisnoten der beiden letzten vor dem
-Übertrittsentscheid ausgestellten Semesterzeugnisse. Wer diese Leistungen nicht erfüllt, wird dem Niveau B zugewiesen.27
 
-Stand: 1. August 2017
+Stand: 1. März 2019
 
 31
 
@@ -1744,6 +1739,7 @@ Stand: 1. August 2017
 
 Volksschulverordnung, VSV
 
+Übertrittsentscheid ausgestellten Semesterzeugnisse. Wer diese Leistungen nicht erfüllt, wird dem Niveau B zugewiesen.27
 § 84
 Rückmeldegespräche
 Gegen Ende des 1. Semesters führen die Lehrpersonen der 1. Klasse
@@ -1774,8 +1770,10 @@ sehr gute Leistungen im betreffenden Fach im Niveau B während mindestens zehn S
 
 2. Gesuch
 
-1 Das Gesuch kann durch die Eltern oder die zuständige Lehrperson jeweils in der zweiten Hälfte des Monats November, beim Zeugnistermin
+Das Gesuch kann durch die Eltern oder die zuständige Lehrperson jeweils in der zweiten Hälfte des Monats November, beim Zeugnistermin
 im Januar sowie am Ende des Schuljahres mündlich gestellt werden.
+1
+
 2 Über das Gesuch entscheidet die Klassenlehrperson nach Absprache
 mit den betroffenen Lehrpersonen.
 3 Wird der probeweise Wechsel abgelehnt, können die Eltern Einsprache bei der Schulbehörde erheben.30
@@ -1792,15 +1790,15 @@ Die Probezeit dauert acht bis zehn Schulwochen.
 
 Sie ist bestanden, wenn die Leistungen im Niveau A genügend sind.
 
-3
-
-Die Schulleitung entscheidet über den Wechsel.30
-
 32
 
 Volksschulverordnung, VSV
 
+3
+
 312.11
+
+Die Schulleitung entscheidet über den Wechsel.30
 
 4 Gegen den Entscheid kann bei der Schulbehörde Einsprache erhoben
 werden.30
@@ -1837,7 +1835,7 @@ Fach Deutsch und in der Fächergruppe Geografie, Geschichte sowie Natur und Tech
 2 Im Übrigen gelten für das Gesuch, die Probezeit und den Entscheid
 § 87 und § 88 sinngemäss.
 
-Stand: 1. August 2017
+Stand: 1. März 2019
 
 33
 
@@ -1943,7 +1941,7 @@ Dienst die Überweisung von Schülerinnen und Schülern in Spezialschulen oder i
 6. bilden sich weiter.
 2
 
-Stand: 1. August 2017
+Stand: 1. März 2019
 
 35
 
@@ -2044,7 +2042,7 @@ Schulärztliche Gesundheitsberatung im 9. Schuljahr18
 1 Im Verlauf des ersten Semesters des 9. Schuljahres führt die Schulärztin oder der Schularzt in Zusammenarbeit mit der Klassenlehrperson
 während einer Doppellektion eine Gesundheitsberatung durch.
 
-Stand: 1. August 2017
+Stand: 1. März 2019
 
 37
 
@@ -2151,7 +2149,7 @@ behandelt worden sind.
 3 Eltern, welche ihr Kind innerhalb des vorgegebenen Zeitraums keiner
 Behandlung zugeführt haben, werden von der Schulleitung oder der Klassenlehrperson auf die Notwendigkeit einer Behandlung gemäss dem Befund im Zahnpflegeheft hingewiesen.
 
-Stand: 1. August 2017
+Stand: 1. März 2019
 
 39
 
@@ -2257,7 +2255,7 @@ Anzeige18
 Widerhandlungen gegen die Bestimmungen des Absenzenwesens, die
 Dispensation sowie die schulärztliche und die schulzahnärztliche Untersuchungspflicht zeigt die Schulbehörde beim Verhöramt an.
 
-Stand: 1. August 2017
+Stand: 1. März 2019
 
 41
 
@@ -2336,7 +2334,7 @@ schulzahnärztlichen Dienste10;
 das Reglement vom 12. März 1996 betreffend die Fort- und Weiterbildung der Volksschullehrerinnen und –lehrer11;
 das Reglement vom 1. Dezember 2000 über die Unterrichtsorganisation der Volksschule12;
 das Reglement vom 23. April 2001 betreffend die Beratung von
-Lehrpersonen während der Berufseinführung und der Ausbildung 13;
+Lehrpersonen während der Berufseinführung und der Ausbildung13;
 die Weisungen vom 17. September 2002 zum Zeugnis der Primarschule und der Kleinklasse14;
 die Weisungen vom 17. September 2002 zum Zeugnis der Orientierungsschule15.
 
@@ -2395,7 +2393,7 @@ Fassung gemäss Regierungsratsbeschluss vom 24. Juni 2008, A 2008, 1527; in Kraf
 seit: 1. August 2008
 2
 
-Stand: 1. August 2017
+Stand: 1. März 2019
 
 43
 
@@ -2431,6 +2429,9 @@ Kraft seit 1. Januar 2016
 31
 Fassung gemäss Regierungsratsbeschluss vom 19. Januar 2016, A 2016, 151; in Kraft
 seit 1. August 2017
+32
+Fassung gemäss Regierungsratsbeschluss vom 13. November 2018, 1963; in Kraft seit
+1. Januar 2019
 23
 
 44
