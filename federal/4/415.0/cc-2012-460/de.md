@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/460"
 title: "Bundesgesetz vom 17. Juni 2011 über die Förderung von Sport und Bewegung (Sportförderungsgesetz, SpoFöG)"
 short: "SpoFöG"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-460-20180101-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-460-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 415.0
 
 (Sportförderungsgesetz, SpoFöG)
-vom 17. Juni 2011 (Stand am 1. Januar 2018)
+vom 17. Juni 2011 (Stand am 1. Januar 2019)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 68 der Bundesverfassung1,
@@ -569,6 +569,85 @@ sorgen, dass die von ihr übermittelten Daten nicht an unberechtigte Dritte weit
 Persönlichkeitsrechten droht, insbesondere wenn die Stelle, die die Daten erhält,
 keinen angemessenen Schutz der Daten gewährleisten kann.
 
+3. Abschnitt:5 Massnahmen gegen Wettkampfmanipulation
+Art. 25a
+
+Strafbestimmung
+
+1 Wer einer Person, die an einem Sportwettkampf eine Funktion ausübt, auf den
+
+Sportwetten angeboten werden, für die Verfälschung des Ablaufs dieses Sportwettkampfs zu deren Gunsten oder zugunsten einer Drittperson einen nicht gebührenden
+Vorteil anbietet, verspricht oder gewährt (indirekte Wettkampfmanipulation), wird
+mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
+2 Wer an einem Sportwettkampf eine Funktion ausübt, auf den Sportwetten angebo-
+
+ten werden, und für die Verfälschung des Ablaufs dieses Sportwettkampfs für sich
+oder eine Drittperson einen nicht gebührenden Vorteil fordert, sich versprechen lässt
+oder annimmt (direkte Wettkampfmanipulation), wird mit Freiheitsstrafe bis zu drei
+Jahren oder mit Geldstrafe bestraft.
+3 In schweren Fällen ist die Strafe Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe;
+
+mit der Freiheitsstrafe wird eine Geldstrafe verbunden. Ein schwerer Fall liegt namentlich vor, wenn die Täterin oder der Täter:
+a.
+
+als Mitglied einer Bande handelt, die sich zur fortgesetzten Ausübung der
+indirekten oder direkten Wettkampfmanipulation zusammengefunden hat;
+
+b.
+
+durch gewerbsmässiges Handeln einen grossen Umsatz oder einen erheblichen Gewinn erzielt.
+
+Art. 25b
+
+Strafverfolgung
+
+1 Die zuständigen Strafverfolgungsbehörden können die interkantonale Aufsichts-
+
+und Vollzugsbehörde nach Artikel 105 des Geldspielgesetzes vom 29. September
+20176 (BGS) zur Untersuchung beiziehen.
+5
+6
+
+Eingefügt durch Anhang Ziff. II 3 des Geldspielgesetzes vom 29. Sept. 2017, in Kraft seit
+1. Jan. 2019 (AS 2018 5103; BBl 2015 8387).
+SR 935.51
+
+9
+
+415.0
+
+Sport und Bewegung
+
+2 Bei einem Verdacht auf eine Manipulation eines Sportwettkampfs, auf den Sport-
+
+wetten angeboten werden, informiert die interkantonale Aufsichts- und Vollzugsbehörde nach Artikel 105 BGS die zuständigen Strafverfolgungsbehörden und leitet
+sämtliche Unterlagen an diese weiter.
+3 Der nach Artikel 105 BGS bezeichneten interkantonalen Aufsichts- und Vollzugs-
+
+behörde stehen in den Verfahren wegen Verstössen gegen Artikel 25a die folgenden
+Parteirechte zu:
+a.
+
+die Beschwerde gegen die Nichtanhandnahme- und Einstellungsverfügungen;
+
+b.
+
+die Einsprache gegen Strafbefehle;
+
+c.
+
+die Berufung und Anschlussberufung im Strafpunkt gegen Urteile.
+
+Art. 25c
+
+Informationen
+
+1 Die zuständigen Strafverfolgungs- und Gerichtsbehörden informieren die interkan-
+
+tonale Aufsichts- und Vollzugsbehörde nach Artikel 105 BGS7 über Strafverfahren,
+die sie wegen Verstössen nach Artikel 25a einleitet, sowie über ihre Entscheide.
+2 Der Bundesrat legt fest, welche Informationen weitergegeben werden.
+
 6. Kapitel: Organisation und Finanzen
 1. Abschnitt: Organisation
 Art. 26
@@ -580,7 +659,7 @@ BASPO
 erwachsen, soweit nicht andere Bundesstellen damit befasst sind.
 2 Es ist verantwortlich für die Informationssysteme nach dem Bundesgesetz vom
 
-17. Juni 20115 über die Informationssysteme des Bundes im Bereich Sport.
+17. Juni 20118 über die Informationssysteme des Bundes im Bereich Sport.
 3 Es führt die Eidgenössische Hochschule für Sport sowie je ein Kurs- und Ausbil-
 
 dungszentrum in Magglingen und in Tenero.
@@ -594,6 +673,19 @@ Beteiligung an Organisationen und Errichtung von Organisationen
 Der Bund kann sich zur Erfüllung seiner Aufgaben an privaten oder öffentlichen
 Organisationen beteiligen oder besondere Organisationen errichten.
 
+7
+8
+
+10
+
+SR 935.51
+[AS 2012 4639. AS 2016 3541 Art. 37]. Siehe heute: das BG vom 19. Juni 2015 (SR
+415.1).
+
+Sportförderungsgesetz
+
+415.0
+
 2. Abschnitt: Finanzen
 Art. 28
 
@@ -602,18 +694,6 @@ Finanzierung von Programmen und Projekten
 1 Der Bund kann für die Bestellung und Finanzierung von Mehrjahresprogrammen
 
 und Projekten Leistungsaufträge abschliessen.
-
-5
-
-[AS 2012 4639. AS 2016 3541 Art. 37]. Siehe heute: das BG vom 19. Juni 2015 (SR
-415.1).
-
-9
-
-415.0
-
-Sport und Bewegung
-
 2 Sofern dieses Gesetz nichts anderes vorsieht, beteiligen sich Kantone und Private
 
 angemessen an der Finanzierung. Der Bund strebt partnerschaftliche Lösungen an.
@@ -675,7 +755,11 @@ Zuständigkeiten des VBS
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 (VBS):
 
-10
+11
+
+415.0
+
+Sport und Bewegung
 
 a.
 
@@ -691,11 +775,7 @@ c.
 
 legt die Voraussetzungen für den Materialverleih fest und regelt die Kostenbeteiligung;
 
-Sportförderungsgesetz
-
 d.
-
-415.0
 
 legt die Studiengänge und die Studien- und Prüfungsgebühren an der Eidgenössischen Hochschule für Sport fest;
 
@@ -737,7 +817,7 @@ nachkommen.
 Organisationen können von der weiteren Förderung ausgeschlossen
 
 werden.
-3 Die Artikel 37–39 des Subventionsgesetzes vom 5. Oktober 19906 sind in Fällen
+3 Die Artikel 37–39 des Subventionsgesetzes vom 5. Oktober 19909 sind in Fällen
 
 nach Absatz 1 Buchstabe c nicht anwendbar.
 
@@ -746,34 +826,33 @@ Art. 33
 
 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 17. März 19727 über die Förderung von Turnen und Sport
+Das Bundesgesetz vom 17. März 197210 über die Förderung von Turnen und Sport
 wird aufgehoben.
+
+9
+10
+
+12
+
+SR 616.1
+[AS 1972 897, 1987 107, 1994 1390, 1995 1458, 2000 1891 Ziff. V 2, 2001 2790 Anhang
+Ziff. 1, 2007 5779 Ziff. II 6]
+
+Sportförderungsgesetz
+
 Art. 34
+
+415.0
 
 Änderung bisherigen Rechts
 
-…8
+…11
 Art. 35
 
 Übergangsbestimmungen
 
 Bis zum Inkrafttreten der Gesetzgebung über die Förderung der Hochschulen und
 die Koordination im schweizerischen Hochschulbereich gelten für die Eidgenössische Hochschule für Sport folgende Bestimmungen:
-6
-7
-8
-
-SR 616.1
-[AS 1972 897, 1987 107, 1994 1390, 1995 1458, 2000 1891 Ziff. V 2, 2001 2790 Anhang
-Ziff. 1, 2007 5779 Ziff. II 6]
-Die Änderungen können unter AS 2012 3953 konsultiert werden.
-
-11
-
-415.0
-
-Sport und Bewegung
-
 a.
 
 Die Eidgenössische Hochschule für Sport arbeitet mit bestehenden Fachhochschulen zusammen. Das VBS ist zuständig für den Abschluss der entsprechenden Vereinbarungen.
@@ -788,9 +867,9 @@ Art. 36
 Koordination von Artikel 367 Absatz 2quinquies StGB mit der
 Änderung vom 19. März 2010 des Militärgesetzes
 
-Unabhängig davon, ob die Änderung vom 19. März 20109 des Militärgesetzes vom
-3. Februar 199510 oder die vorliegende Änderung zuerst in Kraft tritt, wird mit
-Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten Artikel 367 Absatz 2quinquies des Strafgesetzbuchs (StGB)11 zu Artikel 367
+Unabhängig davon, ob die Änderung vom 19. März 201012 des Militärgesetzes vom
+3. Februar 199513 oder die vorliegende Änderung zuerst in Kraft tritt, wird mit
+Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten Artikel 367 Absatz 2quinquies des Strafgesetzbuchs (StGB)14 zu Artikel 367
 Absatz 2sexies StGB.
 Art. 37
 
@@ -799,16 +878,24 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 201212
+Datum des Inkrafttretens: 1. Oktober 201215
 
-9
-10
 11
 12
+13
+14
+15
 
-12
-
+Die Änderungen können unter AS 2012 3953 konsultiert werden.
 AS 2010 6015 und 2011 487
 SR 510.10
 SR 311.0
 BRB vom 23. Mai 2012
+
+13
+
+415.0
+
+14
+
+Sport und Bewegung
