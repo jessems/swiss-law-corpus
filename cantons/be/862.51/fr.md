@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "862.51"
 title: "Verordnung über die Betreuung und Pflege von Personen in Heimen und privaten Haushalten"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/101924/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/101927/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19810"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les foyers et les ménages privés prenant en charge des personnes
 tributaires de soins (Ordonnance sur les foyers, OFoy)
-du 18.09.1996 (état au 01.01.2018)
+du 18.09.1996 (état au 01.01.2019)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 65 de la loi du 11 juin 2001 sur l'aide sociale (loi sur l'aide sociale,
@@ -104,8 +104,8 @@ Autorités délivrant les autorisations
 Les autorisations d'exploiter sont délivrées par l'Office des personnes âgées
 et handicapées de la Direction de la santé publique et de la prévoyance sociale
 pour les institutions accueillant des personnes âgées et handicapées ainsi que
-pour les foyers pour enfants et adolescents et par l'Office des affaires sociales
-pour les institutions ainsi que les ménages privés hébergeant des toxicomanes. *
+pour les foyers pour enfants et adolescents et par l'Office des hôpitaux pour les
+institutions ainsi que les ménages privés hébergeant des toxicomanes. *
 2
 
 Lorsque le foyer demande simultanément une autorisation d'exploiter et un
@@ -144,6 +144,7 @@ Si l'autorisation est délivrée à une personne physique, celle-ci assume la re
 3
 
 L'autorisation peut également être délivrée à deux personnes physiques assumant conjointement la responsabilité du foyer.
+
 1)
 2)
 3)
@@ -979,6 +980,7 @@ Décision
 08.11.2017
 08.11.2017
 08.11.2017
+24.10.2018
 
 16
 Entrée en vigueur
@@ -989,6 +991,7 @@ Entrée en vigueur
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2019
 
 Elément
 
@@ -1003,6 +1006,7 @@ Art. 2 al. 1, c
 Art. 2 al. 1, d
 Art. 2 al. 2
 Art. 5 al. 1
+Art. 6 al. 1
 
 modifié
 introduit
@@ -1011,6 +1015,7 @@ introduit
 introduit
 modifié
 modifié
+modifié
 
 17-056
 17-056
@@ -1019,6 +1024,7 @@ modifié
 17-056
 17-056
 17-056
+18-073
 
 17
 
@@ -1040,6 +1046,7 @@ Art. 2 al. 2
 Art. 4
 Art. 4 al. 1, e
 Art. 5 al. 1
+Art. 6 al. 1
 Art. 6 al. 1
 Art. 6 al. 2
 Art. 6 al. 3
@@ -1069,7 +1076,6 @@ Art. 34 al. 3
 Art. 35
 Art. 36
 Art. 38
-Art. 39
 
 18.09.1996
 24.10.2001
@@ -1083,6 +1089,7 @@ Art. 39
 26.10.2016
 08.11.2017
 24.10.2001
+24.10.2018
 24.01.2001
 24.01.2001
 20.10.2004
@@ -1111,7 +1118,6 @@ Art. 39
 24.10.2001
 24.10.2001
 24.10.2001
-24.01.2001
 
 Entrée en vigueur
 01.01.1997
@@ -1126,6 +1132,7 @@ Entrée en vigueur
 01.01.2017
 01.01.2018
 01.01.2002
+01.01.2019
 01.02.2001
 01.02.2001
 01.01.2005
@@ -1154,7 +1161,6 @@ Entrée en vigueur
 01.01.2002
 01.01.2002
 01.01.2002
-01.02.2001
 
 Modification
 
@@ -1179,17 +1185,18 @@ modifié
 modifié
 modifié
 modifié
-introduit
-modifié
-introduit
-modifié
-modifié
 modifié
 introduit
 modifié
 introduit
 modifié
 modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
 abrogé
 modifié
 modifié
@@ -1200,7 +1207,6 @@ modifié
 abrogé
 abrogé
 abrogé
-modifié
 
 96-71
 01-78
@@ -1214,6 +1220,7 @@ modifié
 16-070
 17-056
 01-78
+18-073
 01-15
 01-15
 04-79
@@ -1242,7 +1249,6 @@ modifié
 01-78
 01-78
 01-78
-01-15
 
 862.51
 
@@ -1252,6 +1258,7 @@ Elément
 
 Décision
 
+Art. 39
 Art. 40 al. 1
 Art. 42
 Art. 45
@@ -1260,6 +1267,7 @@ Art. T1-1
 Titre T2
 Art. T2-1
 
+24.01.2001
 24.10.2001
 24.10.2001
 26.04.2006
@@ -1269,6 +1277,7 @@ Art. T2-1
 26.10.2016
 
 Entrée en vigueur
+01.02.2001
 01.01.2002
 01.01.2002
 01.01.2007
@@ -1282,6 +1291,7 @@ Modification
 Référence ROB
 
 modifié
+modifié
 abrogé
 modifié
 introduit
@@ -1289,6 +1299,7 @@ introduit
 introduit
 introduit
 
+01-15
 01-78
 01-78
 06-56
