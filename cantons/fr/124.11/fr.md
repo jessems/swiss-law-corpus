@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "124.11"
 title: "Reglement über die Veröffentlichung der Erlasse"
 lang: "fr"
-version: "2011-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/124.11/versions/5057/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/124.11/versions/8394/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5020"
 format: "lexwork"
 ---
@@ -15,152 +15,208 @@ Règlement sur la publication des actes législatifs
 
 (RPAL)
 
-du 11.12.2001 (version entrée en vigueur le 01.01.2011)
+du 27.11.2018 (version entrée en vigueur le 01.01.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
-Vu la loi du 16 octobre 2001 sur la publication des actes législatifs (LPAL);
+Vu la loi du 16 octobre 2001 sur la publication des actes législatifs (LPAL), telle que modifiée par la loi du 3 novembre 2016 (primauté de la version électronique);
 
-Sur la proposition de la Direction de la justice, de la police et des affaires militaires et de la Chancellerie d'Etat,
+Sur la proposition de la Chancellerie d'Etat,
 
 Arrête:
 
-###### Art. 1 Organes d'application
+# 1 Organe d'application
+
+###### Art. 1
 
 <sup>1</sup> La Chancellerie d'Etat est chargée de la publication des actes législatifs.
 
-<sup>2</sup> Le Service de législation collabore à la gestion des publications officielles. Il assume, en particulier, la gestion du Recueil systématique de la législation fribourgeoise (RSF) et celle de la Banque de données de la législation fribourgeoise (BDLF).
+<sup>2</sup> Elle administre la Banque de données de la législation fribourgeoise (BDLF) et assume la responsabilité de l'application informatique qui sert à sa gestion.
 
-###### Art. 2 Concours des Directions
+# 2 Recueils de lois (art. 6, 7, 21 et 21a LPAL[^1])
 
-<sup>1</sup> Les Directions concourent à la publication des actes législatifs conformément aux instructions de la Chancellerie d'Etat et du Service de législation.
+###### Art. 2 Publication du ROF
 
-<sup>2</sup> Elles utilisent une application informatique commune de suivi des processus législatifs.
+<sup>1</sup> Sauf cas d'urgence, le Recueil officiel fribourgeois (ROF) est publié le même jour que la Feuille officielle.
 
-###### Art. 3 Elaboration des actes
+###### Art. 3 Insertion dans le ROF d'actes non législatifs
 
-<sup>1</sup> L'élaboration des actes législatifs est régie par un règlement séparé.
-
-###### Art. 4 Droit intercantonal (art. 2 al. 3 LPAL)
-
-<sup>1</sup> Les Directions transmettent avec diligence aux organes chargés des publications officielles les informations relatives à la validité et au champ d'application des conventions intercantonales qui concernent leurs domaines de compétence.
-
-###### Art. 5 Actes non législatifs (art. 4 LPAL)
-
-<sup>1</sup> Les décrets soumis au referendum sont insérés dans le Recueil officiel fribourgeois (ROF) selon les règles applicables aux actes législatifs.
+<sup>1</sup> Les décrets soumis au referendum sont insérés dans le ROF selon les règles applicables aux actes législatifs.
 
 <sup>2</sup> Un décret simple n'est publié dans le ROF que si la législation spéciale le prévoit ou si le décret le mentionne explicitement.
 
-###### Art. 6 RSF (art. 7 LPAL) – Contenu
+###### Art. 4 Contenu du RSF
 
-<sup>1</sup> Sont publiés dans le RSF:
+<sup>1</sup> Sont publiés dans le Recueil systématique de la législation fribourgeoise (RSF), dans la mesure où ils l'ont été dans le ROF:
 
 - a) la Constitution cantonale;
 - b) les actes législatifs du Grand Conseil, du Conseil d'Etat et des autres autorités cantonales;
 - c) les conventions, notamment intercantonales, auxquelles le canton est partie et qui ont une portée générale;
-- d) d'autres actes dans la mesure où ils présentent un intérêt général suffisant.
+- d) d'autres actes, s'ils présentent un intérêt général suffisant.
 
 <sup>2</sup> Ne sont, en principe, pas publiés dans le RSF:
 
 - a) les décrets;
 - b) les actes internes tels que directives et instructions, plans d'études ou règlements de maison;
-- c) les actes qui sont pris par les organes d'établissements ou de corporations.
+- c) les actes qui sont pris par les organes d'établissements ou de corporations;
+- d) les actes intercantonaux de niveau réglementaire.
 
-###### Art. 7 RSF (art. 7 LPAL) – Dates de référence
+###### Art. 5 Mise à jour du RSF
 
-<sup>1</sup> Les dates ordinaires de référence pour les mises à jour du RSF sont le 1<sup>er</sup> janvier et le 1<sup>er</sup> juillet.
+<sup>1</sup> Le RSF est tenu à jour en permanence.
 
-###### Art. 8 Publications électroniques (art. 8 LPAL) – ROF
+###### Art. 6 Foi publique
 
-<sup>1</sup> La version électronique du ROF est disponible sur Internet, autant que possible le jour de parution de la version imprimée.
+<sup>1</sup> Seules font foi de leur contenu:
 
-###### Art. 9 Publications électroniques (art. 8 LPAL) – BDLF
+- a) la version des textes du ROF et du RSF publiée dans la BDLF au format PDF et munie de la signature électronique mentionnée à l'article 11 al. 1 let. a;
+- b) les informations complémentaires relatives à la validité formelle des actes (exercice des droits politiques, approbations, entrées en vigueur) et à leur rectification qui sont publiées dans la BDLF.
 
-<sup>1</sup> La BDLF permet de trouver la version consolidée d'un acte législatif dans sa teneur à la date de départ de cette banque de données (1<sup>er</sup> juillet 1996) et à chaque modification juridique ultérieure.
+<sup>2</sup> Les tableaux des modifications figurant à la fin des actes ne font pas foi de leur contenu.
 
-<sup>2</sup> Elle contient également les versions des actes législatifs qui ne sont pas publiées dans le RSF en raison de leur faible durée de validité.
+<sup>3</sup> Les règles sur la foi publique ne s'appliquent pas aux conventions intercantonales ou internationales (art. 21 al. 2 LPAL[^2]).
 
-<sup>3</sup> La BDLF est mise à jour autant que possible en continu, mais au moins six fois par an.
+###### Art. 7 Archivage
 
-###### Art. 10 Publications électroniques (art. 8 LPAL) – Consultation
+<sup>1</sup> Les textes du ROF et du RSF sont versés périodiquement aux Archives de l'Etat dans un format électronique adéquat.
 
-<sup>1</sup> Les publications électroniques doivent permettre une consultation aisée des données législatives; elles sont notamment pourvues d'instruments facilitant la recherche et la consultation.
+# 3 Banque de données de la législation fribourgeoise (art. 8, 8a et 8b LPAL[^3])
 
-###### Art. 11 Formes des actes du Grand Conseil
+###### Art. 8 Instruments de recherche
 
-<sup>1</sup> La forme des actes du Grand Conseil est fixée par la Constitution cantonale et par les articles 87 et 88 de la loi du 6 septembre 2006 sur le Grand Conseil.
+<sup>1</sup> Les textes de la BDLF sont accessibles par un moteur de recherche.
 
-###### Art. 12 Formes des actes des autorités administratives
+<sup>2</sup> Les textes du RSF sont également accessibles:
 
-<sup>1</sup> Les actes législatifs du Conseil d'Etat, des Directions et des autres autorités administratives revêtent la forme d'une ordonnance.
+- a) par un plan systématique;
+- b) par un accès direct au moyen de leur numéro RSF ou de leur abréviation.
 
-<sup>2</sup> Les actes du Conseil d'Etat peuvent toutefois revêtir la forme d'un règlement, notamment lorsqu'ils groupent les dispositions d'exécution d'une loi.
+###### Art. 9 Instruments de consultation
 
-###### Art. 13 Formes des actes des autorités judiciaires
+<sup>1</sup> La BDLF offre également des instruments de consultation, en particulier:
 
-<sup>1</sup> Les actes législatifs des autorités judiciaires revêtent, en principe, la forme d'un règlement.
+- a) des fonctionnalités permettant un passage rapide d'une langue à l'autre ainsi que, pour les actes du RSF, l'affichage en parallèle des textes français et allemand;
+- b) pour chaque acte du RSF, des tableaux récapitulant son historique, des liens directs avec les actes du ROF qui lui sont liés ainsi que ses versions consolidées successives (depuis la date de départ de la BDLF le 1<sup>er</sup> juillet 1996);
+- c) un outil de comparaison des différentes versions consolidées des actes du RSF;
+- d) des instruments favorisant l'accessibilité sans barrière des textes.
 
-###### Art. 14 Consultation du droit fédéral (art. 10 al. 4 LPAL)
+<sup>2</sup> Elle facilite dans toute la mesure du possible la recherche des travaux préparatoires.
 
-<sup>1</sup> La consultation des publications officielles du droit fédéral a lieu auprès de la Chancellerie d'Etat selon les mêmes modalités que pour le droit cantonal, sous réserve de règles fédérales contraires.
+###### Art. 10 Externalisation
 
-###### Art. 15 Prix des publications (art. 11 LPAL)
+<sup>1</sup> L'hébergement, la maintenance et l'assistance de la BDLF sont confiés au fournisseur de l'application informatique qui sert à sa gestion.
 
-<sup>1</sup> Le prix des publications officielles des actes législatifs est fixé par une ordonnance séparée.
+<sup>2</sup> Les données du ROF et du RSF doivent toutefois:
 
-###### Art. 16 Publication extraordinaire (art. 15 LPAL) – Formes et contenu
+- a) être hébergées exclusivement en Suisse;
+- b) être copiées à intervalles réguliers sur des supports de données appartenant à l'Etat dans des formats permettant leur réutilisation et leur versement aux archives historiques.
+
+###### Art. 11 Mesures de sécurité
+
+<sup>1</sup> L'intégrité et l'authenticité des textes du ROF et du RSF sont assurées notamment par:
+
+- a) l'apposition d'une signature électronique;
+- b) l'utilisation d'un protocole de transfert hypertexte sécurisé (https);
+- c) la sécurisation de l'accès aux systèmes de rédaction et de gestion des textes de la BDLF par une procédure d'authentification et de contrôle des accès ne reconnaissant que les postes de travail (adresses IP) appartenant à l'Etat.
+
+<sup>2</sup> La Chancellerie d'Etat veille à l'adoption des mesures nécessaires pour assurer la disponibilité des données.
+
+# 4 Textes imprimés (art. 3 al. 4 et 8c LPAL[^4])
+
+###### Art. 12 Commercialisation
+
+<sup>1</sup> L'Etat ne commercialise pas d'édition imprimée du ROF et du RSF.
+
+<sup>2</sup> Les textes imprimés du ROF et du RSF peuvent être commandés à l'unité contre émolument auprès de la Chancellerie d'Etat.
+
+<sup>3</sup> Le prix des textes imprimés est fixé par la Chancellerie d'Etat en fonction de leur nombre de pages. Les frais d'emballage et d'expédition sont facturés en sus.
+
+###### Art. 13 Exemplaires de sécurité
+
+<sup>1</sup> Trois exemplaires au moins du ROF sont imprimés à des fins de sécurité.
+
+<sup>2</sup> Un exemplaire est conservé aux Archives de l'Etat et les deux autres sont entreposés et conservés dans des bâtiments distincts.
+
+# 5 Publication extraordinaire (art. 15 LPAL[^5])
+
+###### Art. 14 Formes et contenu
 
 <sup>1</sup> La publication extraordinaire peut prendre notamment les formes suivantes:
 
 - a) dépôt d'une copie de l'acte auprès des préfectures et des communes;
 - b) affichage public ou circulaires;
-- c) envoi d'une copie de l'acte aux personnes concernées, pour autant que l'on puisse les désigner nommément;
-- d) notification directe quand l'acte doit être appliqué immédiatement;
+- c) envoi d'une copie de l'acte aux personnes concernées, dans la mesure où elles peuvent être désignées nommément;
+- d) notification directe lorsque l'acte doit être appliqué immédiatement;
 - e) diffusion par des moyens de télécommunication;
 - f) communications aux médias.
 
 <sup>2</sup> La publication extraordinaire reproduit intégralement le texte de l'acte ou en donne un résumé.
 
-###### Art. 17 Publication extraordinaire (art. 15 LPAL) – Choix des formes
+###### Art. 15 Choix des formes
 
 <sup>1</sup> A défaut de mention particulière dans l'acte, la Chancellerie d'Etat choisit les formes de la publication extraordinaire.
 
 <sup>2</sup> Si les circonstances le justifient, elle est habilitée à utiliser d'autres formes en complément de celles qui sont mentionnées dans l'acte.
 
-###### Art. 18 Publication extraordinaire (art. 15 LPAL) – Communication d'office
+###### Art. 16 Communication d'office
 
 <sup>1</sup> La Chancellerie d'Etat transmet sans tarder aux Directions, aux préfectures et aux communes concernées les actes qui font l'objet d'une publication extraordinaire.
 
-###### Art. 19 Entrée en vigueur et publication
+# 6 Dispositions diverses
 
-<sup>1</sup> Le présent règlement entre en vigueur le 1<sup>er</sup> janvier 2002.
+###### Art. 17 Droit intercantonal (art. 2 al. 3 LPAL[^6])
 
-<sup>2</sup> Il est publié dans la Feuille officielle et inséré dans le Bulletin des lois.
+<sup>1</sup> Les Directions transmettent avec diligence aux organes chargés des publications officielles les informations relatives à la validité et au champ d'application des conventions intercantonales qui concernent leurs domaines de compétence.
 
-BL/AGS 2001 f 676 / d 689
+###### Art. 18 Consultation du droit fédéral
+
+<sup>1</sup> La consultation de la plate-forme des publications officielles de la Confédération prévue par la législation fédérale sur les publications officielles a lieu auprès des mêmes organes et selon les mêmes modalités que pour le droit cantonal.
+
+<sup>2</sup> Toutefois, la consultation des publications extraordinaires et l'obtention d'une version imprimée des textes de la plate-forme ont lieu en principe auprès de la Chancellerie d'Etat.
+
+<sup>3</sup> La fourniture d'une version imprimée des textes de la plate-forme est soumise aux mêmes émoluments que celle des textes de la BDLF.
+
+# 7 Dispositions finales
+
+###### Art. 19 Droit transitoire
+
+<sup>1</sup> Les règles sur la foi publique (art. 6) ne s'appliquent pas aux actes et informations publiés dans la BDLF avant l'entrée en vigueur du présent règlement.
+
+###### Art. 20 Abrogations
+
+<sup>1</sup> Sont abrogés:
+
+- a) le règlement du 11 décembre 2001 sur la publication des actes législatifs (RSF 124.11);
+- b) l'ordonnance du 11 novembre 2008 fixant les prix des publications officielles (RSF 124.16).
+
+###### Art. 21 Modification du droit existant
+
+<sup>1</sup> Sont modifiés selon les dispositions figurant dans l'annexe, qui fait partie intégrante du présent règlement:
+
+- a) le règlement du 24 mai 2005 sur l'élaboration des actes législatifs (RSF 122.0.21);
+- b) l'ordonnance du 21 décembre 2010 concernant la Feuille officielle (RSF 124.21).
+
+###### Art. 22 Entrée en vigueur
+
+<sup>1</sup> Le présent règlement entre en vigueur en même temps que la loi du 3 novembre 2016 modifiant la législation sur la publication des actes législatifs (primauté de la version électronique), soit le 1<sup>er</sup> janvier 2019.
+
+2018_110
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 11.12.2001 | Acte | acte de base | 01.01.2002 | BL/AGS 2001 f 676 / d 689 |
-| 14.11.2002 | Art. 1 | modifié | 01.01.2003 | 2002_120 (f) |
-| 14.11.2002 | Art. 2 | modifié | 01.01.2003 | 2002_120 (f) |
-| 14.11.2002 | Art. 4 | modifié | 01.01.2003 | 2002_120 (f) |
-| 14.11.2006 | Art. 5 | modifié | 01.01.2007 | 2006_143 |
-| 14.11.2006 | Art. 6 | modifié | 01.01.2007 | 2006_143 |
-| 14.11.2006 | Art. 11 | modifié | 01.01.2007 | 2006_143 |
-| 14.12.2010 | Art. 4 | modifié | 01.01.2011 | 2010_138 |
+| 27.11.2018 | Acte | acte de base | 01.01.2019 | 2018_110 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 11.12.2001 | 01.01.2002 | BL/AGS 2001 f 676 / d 689 |
-| Art. 1 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
-| Art. 2 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
-| Art. 4 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
-| Art. 4 | modifié | 14.12.2010 | 01.01.2011 | 2010_138 |
-| Art. 5 | modifié | 14.11.2006 | 01.01.2007 | 2006_143 |
-| Art. 6 | modifié | 14.11.2006 | 01.01.2007 | 2006_143 |
-| Art. 11 | modifié | 14.11.2006 | 01.01.2007 | 2006_143 |
+| Acte | acte de base | 27.11.2018 | 01.01.2019 | 2018_110 |
+
+[^1]: RSF 124.1
+[^2]: RSF 124.1
+[^3]: RSF 124.1
+[^4]: RSF 124.1
+[^5]: RSF 124.1
+[^6]: RSF 124.1
