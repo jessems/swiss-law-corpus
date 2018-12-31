@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "250.311"
 title: "Haft-, Straf- und Massnahmevollzugsverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/84695/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/84699/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17172"
 format: "pdf"
 ---
@@ -17,20 +17,20 @@ Haft-, Straf- und Massnahmevollzugsverordnung (HSMV)
 (Vom 19. Dezember 2006)
 
 Der Regierungsrat des Kantons Schwyz, 2
-gestützt Art. 372 ff. des Schweizerischen Strafgesetzbuches vom 21. Dezember
-1937 (StGB), 3 Art. 73 ff. des Bundesgesetzes über die Ausländerinnen und
-Ausländer vom 16. Dezember 2005 (AuG) 4 sowie Art. 115 des Asylgesetzes vom
-26. Juni 1998 (AsylG), 5 Art. 28 ff. und 189 ff. des Militärstrafgesetzes vom
-13. Juni 1927 (MStG), 6 Art. 49 des Bundesgesetzes über internationale
-Rechtshilfe in Strafsachen vom 20. März 1981 (IRSG), 7 Art. 234 Abs. 2,
-Art. 235 Abs. 5, Art. 237, Art. 439 Abs. 1 und Art. 442 Abs. 3 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (StPO), 8 §§ 114, 116 und
-122 des Justizgesetzes vom 18. November 2009 (JV) 9 und § 4 des Gesetzes
-über den kantonalen Sicherheitsstützpunkt Biberbrugg vom 17. März 1999
-(SSBG), 10
+gestützt auf Art. 372 ff. des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (StGB),3 Art. 73 ff. des Bundesgesetzes über die Ausländerinnen
+und Ausländer vom 16. Dezember 2005 (AuG)4 sowie Art. 115 des Asylgesetzes
+vom 26. Juni 1998 (AsylG),5 Art. 28 ff. und 189 ff. des Militärstrafgesetzes vom
+13. Juni 1927 (MStG),6 Art. 49 des Bundesgesetzes über internationale
+Rechtshilfe in Strafsachen vom 20. März 1981 (IRSG),7 Art. 234 Abs. 2,
+Art. 235 Abs. 5, Art. 237, Art. 439 Abs. 1 und Art. 442 Abs. 3 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (StPO),8 §§ 114, 116, 116a
+Abs. 3 und 122 des Justizgesetzes vom 18. November 2009 (JG)9 und § 4 des
+Gesetzes über den kantonalen Sicherheitsstützpunkt Biberbrugg vom 17. März
+1999 (SSBG)10,11
 
 beschliesst:
+
 I. Allgemeine Bestimmungen
-§ 1 11
+§ 1 12
 
 Geltungsbereich
 
@@ -45,13 +45,10 @@ Vorbehalten bleiben die besonderen Bestimmungen des Militärstraf- und Jugendstr
 3
 Wo sie innerhalb des Strafvollzugskonkordats verbindlich erklärt sind oder
 wo im kantonalen Recht nichts anderes bestimmt ist, gelten die Richtlinien
-des Strafvollzugskonkordats der Nordwest- und Innerschweiz (Konkordatsrichtlinien). 12
-4
-Personenbezeichnungen in diesem Erlass beziehen sich in gleicher Weise auf
-Männer wie auf Frauen.
+des Strafvollzugskonkordats der Nordwest- und Innerschweiz (Konkordatsrichtlinien).13
 1
 
-§ 2 13
+§ 2 14
 
 Organisation und Aufsicht
 
@@ -59,21 +56,20 @@ Das Amt für Justizvollzug führt und beaufsichtigt den Strafvollzug, den Bewäh
 2
 Die von den Bezirken bezeichneten Vollzugsbehörden vollziehen die strafrechtlichen Sanktionen, die durch die Strafverfolgungs- und Gerichtsbehörden der
 Bezirke ausgefällt worden sind, nach den Vorschriften dieser Verordnung.
-1
+3
+Zur Durchsetzung und Erfüllung der Vollzugsaufgaben nach dieser Verordnung
+können im Rahmen der Amtshilfe andere Behörden sowie Polizeiorgane zugezo1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2019
 
 1
 
 250.311
-Zur Durchsetzung und Erfüllung der Vollzugsaufträge können im Rahmen der
-Amtshilfe die Polizeiorgane zugezogen oder Private (Arztdienste, Seelsorge usw.)
-unter Vertrag genommen und eingesetzt werden.
+gen oder Private (Arztdienste, Seelsorge usw.) unter Vertrag genommen und
+eingesetzt werden.
 4
 Die Amtsleitung erlässt die notwendigen organisatorischen und betrieblichen
 Weisungen und führt Inspektionen durch.
-3
-
 II. Durchführung von Freiheitsentzug im Kantonsgefängnis
 
 A. Allgemeine Bestimmungen
@@ -85,7 +81,7 @@ Das Kantonsgefängnis dient dem Vollzug von:
 a) Polizei-, Untersuchungs-, Sicherheits- und Auslieferungshaft sowie prozessualem Freiheitsentzug;
 b) Freiheits- und Ersatzfreiheitsstrafen an Erwachsenen und Freiheitsentzug an
 Jugendlichen;
-c) Arreststrafen gemäss Militärstrafgesetzgebung; 14
+c) Arreststrafen gemäss Militärstrafgesetzgebung;15
 d) Vorbereitungs-, Ausschaffungs- und Durchsetzungshaft sowie kurzfristige
 Festhaltungen gemäss Ausländer- und Asylgesetzgebung.
 2
@@ -97,16 +93,14 @@ Nordwest- und Innerschweiz.
 Für die von der Kantonspolizei betriebenen Postenzellen gelten die Bestimmungen dieser Verordnung analog.
 1
 
-§ 4 15
+§ 4 16
 
-Führung des Kantonsgefängnisses, Hausordnung
+Führung des Kantonsgefängnisses, Gefängnisordnung
 
-1
-Die Amtsleitung führt das Kantonsgefängnis nach den Vollzugsgrundsätzen von
-Art. 74 ff. StGB, den Spezialgesetzen und dieser Verordnung.
+Das Kantonsgefängnis wird nach den Vollzugsgrundsätzen von Art. 74 ff. StGB,
+den Spezialgesetzen und dieser Verordnung geführt.
 2
-Das Sicherheitsdepartement erlässt eine Hausordnung, welche für jede Haftart
-insbesondere regelt:
+Das Sicherheitsdepartement erlässt eine Gefängnisordnung, welche insbesondere regelt:
 a) den Eintritt und die Unterbringung;
 b) allgemeine Verhaltensregeln (wie Tages- und Zellenordnung, Rauchen, Einkauf);
 c) die Bewegung im Freien und die Freizeitgestaltung (Sport, Lesen, Medienkonsum, PC);
@@ -115,15 +109,17 @@ e) Soziales (Gruppenvollzug, Gesundheit, Religion und Fürsorge);
 f) Verkehr mit der Aussenwelt (insbesondere Besuche, Geschenke, erhaltene
 Gegenstände, Post, Telefonverkehr);
 g) das Urlaubs- und Disziplinarwesen.
+h) Massnahmen zur Sicherheit und zum Schutz der Inhaftierten und des Personals sowie zur Gewährleistung des ordentlichen Gefängnisbetriebes, namentlich die technische Überwachung und die damit verbundene Datenbearbeitung.
 3
 Das Sicherheitsdepartement legt die gemäss § 5 f. SSBG erforderlichen Parameter zur Betriebsrechnung fest.
+1
 
 2
 
 250.311
 
 B. Durchführung von Freiheitsentzug
-§ 5 16
+§ 5 17
 
 Aufnahme, Einweisung
 
@@ -131,11 +127,10 @@ Die Aufnahme ins Kantonsgefängnis erfolgt aufgrund:
 a) der Anordnung einer Strafverfolgungs- oder Gerichtsbehörde;
 b) des Festnahmerapportes der Kantonspolizei Schwyz oder eines andern Polizeikorps;
 c) des Auslieferungshaftbefehls des zuständigen Bundesamtes;
-d) des Vollzugsauftrages des Amtes für Justizvollzug oder der Vollzugsbehörden
-der Bezirke;
+d) des Vollzugsauftrages der Vollzugsbehörden des Kantons oder der Bezirke;
 e) des Vollzugsauftrages des Amtes für Justizvollzug gemäss MStG oder Verfügung der zuständigen militärischen Behörde;
 f) der Einweisungsverfügung einer Administrativbehörde.
-§ 6 17
+§ 6 18
 
 Eintritt
 
@@ -169,7 +164,7 @@ Fachpersonal erfolgen im Auftrag der einweisenden Behörde, die darüber auch
 entscheidet.
 1
 
-§ 8 18
+§ 8 19
 
 Entlassung, Versetzung
 
@@ -179,12 +174,12 @@ schriftlich Datum und Zeitpunkt der Entlassung oder Versetzung.
 Das Kantonsgefängnis kann mittellosen Inhaftierten, die in die Freiheit entlassen werden, bei Bedarf ein geringes Handgeld oder ein Billett zum nächstgelegenen Verbindungsort zur Verfügung stellen.
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2019
 
 3
 
 250.311
-§ 9 19
+§ 9 20
 
 Einzelhaft, Gemeinschaftshaft
 
@@ -197,7 +192,7 @@ sowie nach Geschlecht in getrennten Bereichen unterzubringen.
 1
 2
 
-§ 10 20
+§ 10 21
 
 Sicherungsmassnahmen
 
@@ -222,7 +217,7 @@ Gründliche Durchsuchungen von Zelle und persönlichen Effekten oder Kontrollen 
 Die Entgegennahme von Geschenken und Gegenständen Dritter kann beschränkt werden, wenn deren Umfang eine genügende Kontrolle erheblich erschwert.
 1
 
-§ 10a 21
+§ 10a 22
 
 Medizinische Behandlungen ausserhalb des Kantonsgefängnisses
 
@@ -257,7 +252,7 @@ Soziale Betreuung, Seelsorge
 
 Die Gefängnisleitung kann einem Inhaftierten auf dessen Wunsch soziale Betreuung und nach Möglichkeit religiöse Betreuung durch einen Seelsorger seines
 Glaubens vermitteln.
-§ 14 22
+§ 14 23
 
 Besuche
 
@@ -273,10 +268,15 @@ Die Zulassung von Besuchern wird davon abhängig gemacht, dass sich diese
 einer Durchsuchung ihrer Kleider und mitgebrachter Effekten unterziehen und
 korrekt verhalten.
 5
-Die Besuche erfolgen hinter Trennscheibe. Ausnahmen gestattet die Gefängnisleitung nach Rücksprache mit der einweisenden Behörde.
+Bei Inhaftierten in Untersuchungs- und Sicherheitshaft erfolgen die Besuche
+hinter einer Trennscheibe. Nach Rücksprache mit der einweisenden Behörde
+entscheidet die Gefängnisleitung über:
+a) Besuche ohne Trennscheibe bei Untersuchungs- und Sicherheitshaft, wenn
+eine begründete Ausnahme vorliegt;
+Besuche mit Trennscheibe bei anderen Haftarten, wenn die Gefahr von Gewaltanwendung oder Missbrauch besteht.
 1
 
-§ 15
+§ 15 24
 
 Korrespondenz und Massenmedien
 
@@ -291,18 +291,18 @@ Inhaftierte wird darüber informiert.
 3
 Briefe an Rechtsvertreter oder die Rechtsmittelbehörden werden unkontrolliert
 an die zuständige Instanz weitergeleitet.
-4
-Der Konsum von Zeitungen und Zeitschriften, Radio/Television ist gemäss
-Hausordnung im üblichen Umfang möglich. Bei Polizei- und Untersuchungsinhaftierten ist zudem die Bewilligung der für den Freiheitsentzug zuständigen
-Instanz vorausgesetzt.
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2019
 
 5
 
 250.311
-§ 16 23
+4
+Der Konsum von Zeitungen und Zeitschriften, Radio/Television ist gemäss
+Gefängnisordnung im üblichen Umfang möglich. Bei Polizei- und Untersuchungs-inhaftierten ist zudem die Bewilligung der für den Freiheitsentzug zuständigen Instanz vorausgesetzt.
+
+§ 16 25
 
 Arbeit
 
@@ -317,45 +317,49 @@ die Haft zuständigen Behörde Arbeiten verrichten.
 Die Inhaftierten dürfen keine Arbeitsutensilien, -materialien und -produkte aus
 den Arbeitsräumen mitnehmen. Die Gefängnisleitung führt entsprechende Kontrollen durch. Widerhandlungen werden disziplinarisch sanktioniert.
 5
-Die Hausordnung regelt die Verfügbarkeit, Kautionierung und Verwendung des
-Arbeitsentgelts.
+Die Gefängnisordnung regelt die Verfügbarkeit, Kautionierung und Verwendung
+des Arbeitsentgelts.
 1
 2
 
 C. Disziplinar- und Beschwerdewesen
-§ 17
+§ 17 26
 
 Disziplin
 
-Die Inhaftierten haben die Hausordnung einzuhalten, sich anständig zu verhalten und den Anordnungen der Leitung und der Funktionäre des Kantonsgefängnisses Folge zu leisten.
-§ 18 24
+Die Inhaftierten haben die Gefängnisordnung einzuhalten, sich anständig zu
+verhalten und den Anordnungen der Leitung und der Funktionäre des Kantonsgefängnisses Folge zu leisten.
+§ 18 27
 
 Disziplinarsanktionen
 
 Gegen Inhaftierte, die schuldhaft gegen Strafvollzugsvorschriften wie diese
-Verordnung, ihren Vollzugsplan, die Hausordnung oder gegen Anordnungen der
-Gefängnisleitung verstossen, sind in Anwendung von Art. 91 StGB folgende
+Verordnung, ihren Vollzugsplan, die Gefängnisordnung oder gegen Anordnungen
+der Gefängnisleitung verstossen, sind in Anwendung von Art. 91 StGB folgende
 Disziplinarsanktionen zulässig:
 a) der Verweis;
-b) Beschränkung oder Entzug der Verfügung über die Geldmittel bis zu drei
-Monaten;
+b) Beschränkung oder Entzug der Verfügung über die Geldmittel bis auf die
+Dauer von zwei, im Wiederholungsfall drei Monaten;
 c) Beschränkung oder Entzug der Freizeitbeschäftigung der Inhaftierten bis auf
-die Dauer von zwei, im Wiederholungsfalle von vier Monaten (insbesondere
+die Dauer von zwei, im Wiederholungsfall von drei Monaten (insbesondere
 Empfang oder Besitz schriftlicher oder elektronischer Medien, Sport, Rauchen, Einkauf);
 d) Beschränkung oder Entzug des Besuchs- und Korrespondenzrechts bis auf
-die Dauer von drei Monaten, ausgenommen den Verkehr mit dem Rechtsbeistand und mit den Behörden und vorbehältlich anders lautender Anordnungen der für die Untersuchungs- oder Sicherheitshaft zuständigen Behörde;
+die Dauer von zwei, im Wiederholungsfall drei Monaten, ausgenommen den
+Verkehr mit dem Rechtsbeistand und mit den Behörden und vorbehältlich
+anders lautender Anordnungen der für die Untersuchungs- oder Sicherheitshaft zuständigen Behörde.
 e) Beschränkung oder Entzug des Rechts auf Urlaub und Entgegennahme von
 Geschenken und Gegenständen Dritter bis auf die Dauer von drei Monaten;
-f) Busse bis Fr. 500.--.
-2
-Mit Arrest bis 20 Tage werden schwere Disziplinarvergehen bestraft, insbesondere:
-a) Tätlichkeiten und Drohungen gegen Gefängnisfunktionäre, Dritte oder Mitinhaftierte;
-b) wiederholte Widersetzlichkeit und Ungehorsam gegenüber von Gefängnisfunktionären;
+
 1
 
 6
 
 250.311
+f) Busse bis Fr. 500.--.
+2
+Mit Arrest bis 14 Tage werden schwere Disziplinarvergehen bestraft, insbesondere:
+a) Tätlichkeiten und Drohungen gegen Gefängnisfunktionäre, Dritte oder Mitinhaftierte;
+b) wiederholte Widersetzlichkeit und Ungehorsam gegenüber von Gefängnisfunktionären;
 c) Ausbruch, Entweichung oder Versuch dazu;
 d) Nichtrückkehr ins Kantonsgefängnis oder Rückkehr unter Drogen- oder massgeblichem Alkoholeinfluss;
 e) Einführen, Herstellen, Besitzen, Weitergeben, Handeln nicht erlaubter Waren wie Alkohol, Drogen, Bargeld oder Waffen;
@@ -380,7 +384,7 @@ Strafzumessung
 
 Bei der Ausfällung einer Disziplinarmassnahme sind das Verschulden, die bisherige Führung im Strafvollzug, die persönlichen Verhältnisse sowie mildernde
 Umstände zu berücksichtigen. Art. 47 und 48 StGB sind sinngemäss anwendbar.
-§ 20 25
+§ 20 28
 
 Zuständigkeit und Verfahren
 
@@ -394,7 +398,12 @@ Sie erlässt die Disziplinarverfügung schriftlich mit kurzer Begründung und
 Rechtsmittelbelehrung.
 1
 
-§ 21
+SRSZ 1.2.2019
+
+7
+
+250.311
+§ 21 29
 
 Vollzug von Arrest und Busse
 
@@ -403,19 +412,12 @@ in jedem Fall frei.
 2
 Die Gefängnisleitung kann Erleichterungen vorsehen, wenn besondere Gründe
 dies erfordern.
-1
-
-SRSZ 1.1.2015
-
-7
-
-250.311
-Bei Arreststrafen von mehr als fünf Tagen Dauer erhält der Inhaftierte jeden
-dritten Tag, erstmals am fünften Tag, Gelegenheit zum Einzelspaziergang.
+3
+Der Inhaftierte erhält täglich Gelegenheit zum Einzelspaziergang von mindestens einer Stunde.
 4
 Die Busse wird vom Arbeitsentgelt oder ab den Bargeldkonti des Inhaftierten
 bezogen und der Staatskasse überwiesen.
-3
+1
 
 § 22
 
@@ -423,7 +425,7 @@ Sicherstellung und Verwertung
 
 Gegenstände, die bei der Begehung von Disziplinarverstössen verwendet, mitgeführt oder erlangt wurden, werden sichergestellt und zu den Effekten des Eigentümers gelegt. Ist dies nicht möglich oder kann ein Gegenstand nur rechtswidrig
 gebraucht werden, wird er zu Gunsten der Staatskasse verwertet resp. vernichtet.
-§ 23 26
+§ 23 30
 
 Beschwerden der Inhaftierten
 
@@ -442,34 +444,36 @@ mit Beschwerde anfechtbar. Die Beschwerde hat keine aufschiebende Wirkung,
 die jedoch von der Rechtsmittelinstanz in begründeten Fällen auf Antrag gewährt werden kann.
 1
 
-III. Vollzug von strafrechtlichen Sanktionen 27
+III. Vollzug von strafrechtlichen Sanktionen 31
 
-A. Allgemeine Bestimmungen 28
-§ 23a 29
+A. Allgemeine Bestimmungen 32
+§ 23a 33
 
 Zuständigkeit, Zustellung der Entscheide und Abtretung
 
-Strafrechtliche Sanktionen werden vollzogen:
-a) durch das Amt für Justizvollzug, wenn sie von kantonalen Strafverfolgungsoder Gerichtsbehörden ausgefällt wurden;
-b) durch die Vollzugsbehörden der Bezirke, wenn sie von Strafverfolgungs- oder
-Gerichtsbehörden der Bezirke ausgefällt wurden.
+Das Amt für Justizvollzug vollzieht die Strafen und Massnahmen gemäss § 114
+Abs. 1 JG.
 2
-Die Strafverfolgungs- und Gerichtsbehörden stellen der zuständigen Vollzugsbehörde ihre rechtskräftigen Entscheide umgehend zu.
-3
-Treten die Bezirke dem Kanton Vollzugsaufträge einzelfallweise oder generell
-gemäss § 114 Abs. 3 JV ab, wird der Umfang der Abtretung und die Kostenvergütung in einer Vereinbarung zwischen den zuständigen Vollzugsbehörden geregelt.
+Die Strafverfolgungs- und Gerichtsbehörden stellen der zuständigen Vollzugsbehörde gemäss § 114 JG ihre rechtskräftigen Entscheide umgehend zu.
 1
 
 8
 
 250.311
-§ 23b 30
+Treten die Bezirke dem Kanton Vollzugsaufträge einzelfallweise oder generell
+gemäss § 114 Abs. 3 JG ab, wird der Umfang der Abtretung und die Kostenvergütung in einer Vereinbarung zwischen den zuständigen Vollzugsbehörden geregelt.
+4
+Das Sicherheitsdepartement ist zuständig für Entscheide betreffend die Überstellung von verurteilten Personen zum Strafvollzug ins Ausland oder in die
+Schweiz.
+3
+
+§ 23b 34
 
 Aktenbeizug
 
 Die zuständige Vollzugsbehörde kann bei den Strafverfolgungs- und Gerichtsbehörden die für die Durchführung des Vollzugs notwendigen Strafakten mittels
 Gesuch anfordern.
-§ 23c 31
+§ 23c 35
 
 Geschäftsführung
 
@@ -489,7 +493,7 @@ Jedes Geschäft erhält eine eindeutige Geschäfts- und Archivnummer. Die
 Archivierung erfolgt chronologisch nach diesen Nummern.
 1
 
-§ 23d 32
+§ 23d 36
 
 Geschäftskontrolle
 
@@ -499,7 +503,7 @@ b) die Geschäftsnummer;
 c) die zu vollziehenden Mandate;
 d) das Urteils- und Verjährungsdatum;
 e) den aktuellen Vollzugsstand.
-§ 23e 33
+§ 23e 37
 
 Controlling
 
@@ -509,8 +513,14 @@ Stand des Vollzugsverfahrens informieren.
 Die zuständige Vollzugsbehörde teilt den Strafverfolgungs- und Gerichtsbehörden den Abschluss der Vollzugsaufträge schriftlich oder elektronisch mit.
 1
 
-B. Einzug von Geldstrafen, Bussen und Verfahrenskosten 34
-§ 24 35
+SRSZ 1.2.2019
+
+9
+
+250.311
+
+B. Einzug von Geldstrafen, Bussen und Verfahrenskosten 38
+§ 24 39
 
 Zuständigkeiten
 
@@ -518,28 +528,21 @@ Rechtskräftige Geldstrafen, Bussen und Verfahrenskosten werden eingezogen:
 a) durch das Amt für Justizvollzug, wenn sie von kantonalen Strafverfolgungsoder Gerichtsbehörden ausgefällt wurden;
 b) durch die Vollzugsbehörden der Bezirke, wenn sie von Strafverfolgungs- oder
 Gerichtsbehörden der Bezirke ausgefällt wurden.
-
-1
-
-SRSZ 1.1.2015
-
-9
-
-250.311
+2
 Entscheidet das Kantonsgericht in einem Berufungsverfahren ganz oder teilweise in der Sache, werden die ausgefällten Bussen und Geldstrafen vom Amt
 für Justizvollzug eingezogen. Die Verfahrenskosten des erstinstanzlichen Verfahrens werden von den Vollzugsbehörden der Bezirke eingezogen.
 3
 Vorbehalten bleibt die Verordnung betreffend den Vollzug des Bundesgesetzes
-über Ordnungsbussen im Strassenverkehr vom 27. November 1972. 36
+über Ordnungsbussen im Strassenverkehr vom 27. November 1972.40
 4
 Erweist sich die Vollstreckung der Verfahrenskosten wegen Zahlungsunfähigkeit
 von vorneherein als aussichtslos, kann auf deren Einzug verzichtet werden.
-2
+1
 
 C. Vollzug von Freiheits- und Ersatzfreiheitsstrafen
 1. Einleitung und Beendigung des Vollzugsverfahrens
-§ 25 37
-§ 26 38
+§ 25 41
+§ 26 42
 
 Vorprüfung und Einleitung des Vollzugs
 
@@ -554,94 +557,99 @@ Ist die Verbüssung in verschiedenen Vollzugsformen möglich, orientiert die
 zuständige Vollzugsbehörde die verurteilte Person und setzt ihr Frist zur Gesuchsstellung betreffend Vollzugsform.
 4
 Die zuständige Vollzugsbehörde legt zusammen mit dem Entscheid zur Hafterstehungsfähigkeit in einem Vollzugsbefehl den Strafantritt und die Modalitäten
-für den tageweisen Vollzug, die Halbgefangenschaft, den offenen oder geschlossenen Vollzug, den Massnahmevollzug oder allenfalls den Vollzug in einer abweichenden Form gemäss Art. 80 StGB fest.
+für die besonderen Vollzugsformen, den offenen oder geschlossenen Vollzug, den
+Massnahmevollzug oder allenfalls den Vollzug in einer abweichenden Form
+gemäss Art. 80 StGB fest.
 5
 Der verurteilten Person kann eine angemessene Zeit für die Regelung der beruflichen und persönlichen Angelegenheiten eingeräumt werden, sofern weder
 der Vollzug der Strafe in Frage steht noch erhöhte Sicherheitsrisiken entstehen.
 1
 
-§ 27 39
-
-Gemeingefährlichkeit
-
-Das Sicherheitsdepartement und die Vollzugsbehörden der Bezirke stellen
-gemäss den Konkordatsrichtlinien und nach Anhörung der Fachkommission die
-Gemeingefährlichkeit von Verurteilten oder Veränderungen bei dieser Einstufung
-fest.
-2
-Urlaub und andere Vollzugserleichterungen werden solchen Verurteilten nur
-gewährt, wenn die Beurteilung ergibt, dass keine Gemeingefährlichkeit mehr
-besteht oder Dritte vor einer allenfalls verbleibenden Gefahr durch begleitende
-Massnahmen ausreichend geschützt werden können.
-1
-
+§ 27 43
 10
 
 250.311
-§ 28 40
+§ 28 44
 
 Bedingte Entlassung
 
-Das Sicherheitsdepartement und die Vollzugsbehörden der Bezirke entscheiden
-in Beachtung der Konkordatsrichtlinien über die bedingte Entlassung des Inhaftierten.
+Die zuständige Vollzugsbehörde entscheidet in Beachtung der Konkordatsrichtlinien über die bedingte Entlassung (Art. 86 StGB).
+§ 28a 45
+
+Beizug der Oberstaatsanwaltschaft
+a) Wesentliche Vollzugsöffnungen
+
+Wesentliche Vollzugsöffnungen im Sinne von § 116a JG sind:
+a) der regelmässige externe Aufenthalt im Rahmen des geschlossenen Vollzugs;
+b) die erstmalige Gewährung des begleiteten und unbegleiteten Ausgangs sowie
+des begleiteten und unbegleiteten Urlaubs;
+c) die Versetzung in eine offene Abteilung und in den offenen Vollzug;
+d) die Bewilligung des Arbeitsexternats und des Wohn- und Arbeitsexternats;
+e) die bedingte Entlassung.
+2
+Unter den Voraussetzungen von § 116a Abs. 1 JG kann die zuständige Behörde
+die Oberstaatsanwaltschaft vor der Gewährung von weiteren Vollzugsöffnungen
+anhören.
+1
+
+§ 28b 46
+
+b) Verfahren
+
+Die zuständige Behörde hört die Oberstaatsanwaltschaft schriftlich an. Sie
+stellt ihr zusammen mit den Akten den Verfügungsentwurf zu.
+2
+Sind innerhalb von 12 Monaten mehrere Vollzugsöffnungen geplant, kann die
+zuständige Behörde die Oberstaatsanwaltschaft zu diesen gemeinsam anhören.
+1
+
 2. Normalvollzug
-§ 29 41
+§ 29 47
 
 Strafbeginn und Vollzug im Kantonsgefängnis, Strafunterbruch,
 externer Strafvollzug
 
 Die Strafe ist im Kantonsgefängnis anzutreten und dort oder gemäss den Vorschriften und Richtlinien des Strafvollzugskonkordats der Nordwest- und Innerschweiz in einer Straf- oder Massnahmevollzugsanstalt zu vollziehen.
 2
-Das Sicherheitsdepartement auf Antrag des Amtes für Justizvollzug und die
-Vollzugsbehörden der Bezirke entscheiden über den Strafunterbruch gemäss Art.
-92 StGB.
+Die zuständige Vollzugsbehörde entscheidet über den Strafunterbruch gemäss
+Art. 92 StGB.
 3
 Die zuständige Vollzugsbehörde kann die Vollzugsprogressionsstufen Arbeitsexternat sowie Wohn- und Arbeitsexternat nach Art. 77a StGB laut den Konkordatsrichtlinien gewähren.
 1
 
-3. Tageweiser Strafvollzug
-§ 30 42
+§ 30 48
 
-Voraussetzungen und Durchführung
-
-Freiheitsstrafen bis zu vier Wochen mit Ausnahme des militärischen Arrestes
-können auf Gesuch der verurteilten Person tageweise vollzogen werden.
-2
-Die zuständige Vollzugsbehörde teilt die Freiheitsstrafen in höchstens vier
-Vollzugsabschnitte auf, die auf Ruhe- oder Ferientage der verurteilten Person
-entfallen.
-3
-Der tageweise Vollzug ist innert dreier Monate zu beenden.
-1
-
-4. Halbgefangenschaft
-§ 31 43
-
-Voraussetzungen und Durchführung
-
-In den gesetzlich vorgesehenen Fällen werden Freiheits- und Ersatzfreiheitsstrafen in Form von Halbgefangenschaft vollzogen (Art. 77b und Art. 79 StGB).
-2
-Massgeblich für die Zulassung ist die vom Richter ausgesprochene Gesamtstrafe ohne Abzug von Untersuchungshaft oder bereits erstandenen Teilstrafen,
-vorbehalten bleiben Reststrafen gemäss Art. 79 Abs. 1 StGB. Beim gemeinsamen Vollzug mehrerer Strafen wird auf die Gesamtdauer abgestellt.
-3
-Halbgefangenschaft ist, allenfalls unter Auflagen, von der für der Freiheitsentzug zuständigen Behörde zu gewähren, wenn
-a) keine Flucht- oder Fortsetzungsgefahr besteht;
-b) die verurteilte Person nachweist, dass sie für die Dauer der Halbgefangenschaft ihre bisherige Arbeit oder anerkannte Ausbildung mit einem Beschäftigungsgrad von wenigstens 50 % fortsetzen kann;
-1
-
-SRSZ 1.1.2015
+SRSZ 1.2.2019
 
 11
 
 250.311
-c) die verurteilte Person ein Aufenthaltsrecht in der Schweiz hat;
-d) die verurteilte Person Gewähr bietet, dass sie die Rahmenbedingungen der
-Halbgefangenschaft und die Hausordnung des Kantonsgefängnisses einhält.
-4
-Halbgefangenschaft wird vollzogen, indem der Inhaftierte ausserhalb des Kantonsgefängnisses seiner bisherigen Arbeit oder Ausbildung nachgeht, jedoch die
-Ruhe- und Freizeit in der Anstalt verbringt. Die weiteren Modalitäten des Vollzugs richten sich nach der Hausordnung des Kantonsgefängnisses, jene des
-Abbruchs nach den Konkordatsrichtlinien.
-§ 32 44
+3. Besondere Vollzugsformen bei Freiheits- und Ersatzfreiheitsstrafen49
+§ 31 50
+
+Voraussetzungen und Durchführung
+
+Die zuständige Vollzugsbehörde prüft auf Gesuch hin, ob beim Vollzug von
+Freiheits- und Ersatzfreiheitsstrafen die Voraussetzungen für folgende besonderen Vollzugsformen erfüllt sind:
+a) Halbgefangenschaft (Art. 77b StGB);
+b) gemeinnützige Arbeit (Art. 79a StGB);
+c) elektronische Überwachung (Art. 79b StGB).
+2
+Der Vollzug richtet sich nach der Konkordatsrichtlinie betreffend die besonderen Vollzugsformen (gemeinnützige Arbeit, elektronische Überwachung, Halbgefangenschaft), insbesondere in Bezug auf:
+a) die zeitlichen und persönlichen Voraussetzungen;
+b) das Bewilligungsverfahren, die Aufgaben der Bewilligungsbehörde und die
+einzureichenden Gesuchsunterlagen;
+c) den Vollzugsplan und die Vollzugsöffnungen;
+d) das Vorgehen bei Regelverstössen oder Nichteinhalten des Vollzugsplans;
+e) die Änderungen der Zulassungsvoraussetzungen nach erteilter Bewilligung
+oder während des Vollzugs;
+f) den Abbruch des Vollzugs;
+g) die Beendigung des Vollzugs.
+3
+Für die gemeinnützige Arbeit bleiben §§ 34 ff. dieser Verordnung vorbehalten.
+1
+
+§ 32 51
 
 Kostgeld
 
@@ -651,27 +659,28 @@ Kostgeld zu entrichten. Dieses ist bei Strafantritt mit einer oder mehreren Barb
 Die zuständige Vollzugsbehörde legt in Übereinstimmung mit den Konkordatsrichtlinien die Höhe des Kostgeldes sowie der Barbevorschussung fest.
 3
 Die zuständige Vollzugsbehörde kann die verurteilte Person auf Gesuch hin
-gemäss § 121 Abs. 2 JV ganz oder teilweise von der Zahlung des Kostgelds und
+gemäss § 121 Abs. 2 JG ganz oder teilweise von der Zahlung des Kostgelds und
 der Leistung des Barvorschusses befreien.
 1
 
-§ 33 45
+§ 33 52
 
 Vollzugserleichterungen
 
 Dem Inhaftierten können bei klaglosem Verhalten im Vollzug und am Arbeitsplatz von der zuständigen Vollzugsbehörde Vollzugserleichterungen im Rahmen
 der Konkordatsrichtlinien gewährt werden.
 
-D. Vollzug von Massnahmen 46
-§ 33a 47
+D. Vollzug von Massnahmen 53
+§ 33a 54
 
 Allgemeines
 
-Die Bestimmungen über die Gemeingefährlichkeit, den Strafunterbruch, den
-externen Vollzug, Vollzugserleichterungen und die bedingte Entlassung beim
-Vollzug von Freiheits- und Ersatzfreiheitsstrafen gelten sinngemäss auch beim
-Vollzug von Massnahmen.
-§ 33b 48
+Die Bestimmungen über den Strafunterbruch, den externen Vollzug, die Vollzugserleichterungen, die bedingte Entlassung beim Vollzug von Freiheits- und
+Ersatzfreiheitsstrafen und den Beizug der Oberstaatsanwaltschaft bei Vollzugsöffnungen gelten sinngemäss auch beim Vollzug von Massnahmen.
+12
+
+250.311
+§ 33b 55
 
 Stationäre Massnahmen
 
@@ -683,10 +692,7 @@ Die Vollzugsregelung richtet sich nach dem Therapiekonzept der Einrichtung.
 Bei Vorliegen besonderer Gründe können weitere Anweisungen gegeben werden.
 1
 
-12
-
-250.311
-§ 33c 49
+§ 33c 56
 
 Ambulante Massnahmen
 
@@ -699,12 +705,12 @@ Vollzugsregelung einen Behandlungsvertrag ab, der Ziele, Form und Ablauf der
 Therapie sowie die Entbindung des Behandlungspersonals von der Schweigepflicht regelt. Dies gilt in der Regel auch für freiwillige, deliktpräventiv ausgerichtete Therapien während oder unabhängig von einem Freiheitsentzug.
 1
 
-§ 33d 50
+§ 33d 57
 
 Entbindung von der Schweigepflicht
 
 Mit der Aufnahme der Therapie entbindet die verurteilte Person die therapeutische Fachperson von der Schweigepflicht gegenüber der zuständigen Vollzugsbehörde.
-§ 33e 51
+§ 33e 58
 
 Kontrolle und Berichterstattung
 
@@ -721,44 +727,45 @@ in Frage stellen, und über wiederholtes Nichteinhalten von Abmachungen durch
 die verurteilte Person.
 1
 
-§ 33f 52
+§ 33f 59
 
 Massnahmekosten
 
 Die von der behandelnden Einrichtung oder Fachperson in Rechnung gestellten Kosten der ambulanten oder stationären Massnahme werden von der Trägerschaft der zuständigen Vollzugsbehörde getragen, soweit sie nicht von Dritten zu
 übernehmen sind oder der verurteilten Person auferlegt werden können.
 
-E. Vollzug von Weisungen 53
-§ 33g 54
-
-Zuständigkeit
-
-Die zuständige Vollzugsbehörde vollzieht auf geeignete Weise die von den Strafverfolgungs- und Gerichtsbehörden angeordneten Weisungen.
-SRSZ 1.1.2015
+SRSZ 1.2.2019
 
 13
 
 250.311
-§ 33h 55
+
+E. Vollzug von Weisungen 60
+§ 33g 61
+
+Zuständigkeit
+
+Die zuständige Vollzugsbehörde vollzieht auf geeignete Weise die von den Strafverfolgungs- und Gerichtsbehörden angeordneten Weisungen.
+§ 33h 62
 
 Ärztliche Kontrollen und Therapien
 
 Bilden ärztliche Kontrollen wie die Einhaltung von Alkohol- oder Drogenabstinenz oder psychiatrische und psychologische Therapien Gegenstand einer Weisung, gelten die Bestimmungen über den Vollzug von ambulanten Massnahmen
 sinngemäss.
-§ 33i 56
+§ 33i 63
 
 Weisungskosten
 
 Die Kosten der Durchführung einer Weisung sind von der Trägerschaft der zuständigen Vollzugsbehörde zu übernehmen, soweit sie nicht von Dritten zu tragen sind oder der verurteilten Person auferlegt werden können.
 
-F. Vollzug von gemeinnütziger Arbeit 57
-§ 34 58
+F. Vollzug von gemeinnütziger Arbeit 64
+§ 34 65
 
-Einleitung, Verfahren und Kosten
+Einleitung und Verfahren
 
 Nach Eingang des Vollzugsauftrages setzt das Amt für Justizvollzug der verurteilten Person eine Frist, innert der sie sich zu melden hat.
 2
-Fristversäumnis gilt als Verzicht auf diese Sanktion und wird der Strafverfolgungs- oder Gerichtsbehörde mitgeteilt, welche die gemeinnützige Arbeit angeordnet hat.
+Fristversäumnis gilt als Verzicht auf diese Vollzugsform und wird der Vollzugsbehörde mitgeteilt, welche die gemeinnützige Arbeit angeordnet hat.
 3
 Das Amt für Justizvollzug regelt die Vollzugsmodalitäten.
 4
@@ -766,18 +773,18 @@ Die verurteilte Person hat bei der Suche nach einer geeigneten Arbeit innerhalb
 der festgelegten Vorgaben mitzuwirken.
 1
 
-§ 35
+§ 35 66
 
 Dauer des Vollzugs
 
 Pro Woche sind in der Regel mindestens acht Stunden gemeinnützige Arbeit zu
-leisten. Sie ist innerhalb einer Frist von längstens zwei Jahren, bei Übertretungen innert einem Jahr zu leisten. Die Frist beginnt mit dem ersten Arbeitstag.
+leisten.
 2
 Die gemeinnützige Arbeit wird neben der normalen Arbeitstätigkeit erbracht.
 Dabei dürfen insbesondere die Vorschriften über Arbeitssicherheit und Gesundheitsschutz nicht unterlaufen werden.
 1
 
-§ 36 59
+§ 36 67
 
 Vereinbarung, Überwachung
 
@@ -785,17 +792,17 @@ Das Verhältnis zwischen dem Amt für Justizvollzug, der verurteilten Person und
 der arbeitgebenden Institution wird mit einer Vereinbarung geregelt. Diese enthält insbesondere:
 a) den Namen der verurteilten Person;
 b) den Namen der arbeitgebenden Institution;
-c) Art und Dauer der unentgeltlichen, gemeinnützigen Arbeit;
-d) Vollzugsbeginn und Arbeitszeit;
-e) die Erklärung der verantwortlichen Leitung der Institution, die gemeinnützige
-Arbeit zu überwachen sowie die Verletzung der Arbeitspflicht oder andere
-Unregelmässigkeiten sowie den Abschluss umgehend zu melden;
 
 1
 
 14
 
 250.311
+c) Art und Dauer der unentgeltlichen, gemeinnützigen Arbeit;
+d) Vollzugsbeginn und Arbeitszeit;
+e) die Erklärung der verantwortlichen Leitung der Institution, die gemeinnützige
+Arbeit zu überwachen sowie die Verletzung der Arbeitspflicht oder andere
+Unregelmässigkeiten sowie den Abschluss umgehend zu melden;
 f) die Schweigepflicht der Institution und die Folgen deren Verletzung;
 g) die Erklärung des Kantons, für Schäden aufzukommen, die eine verurteilte
 Person während der gemeinnützigen Arbeit verursacht.
@@ -816,16 +823,17 @@ einschliesslich des direkten Weges zu und von der Arbeit durch den Kanton
 gegen Unfall versichert, sofern keine andere Unfallversicherung leistungspflichtig wird.
 1
 
-§ 38 60
+§ 38 68
 
 Zusätzliche Leistungen der verurteilten Person
 
 Die verurteilte Person trägt selber die persönlichen Aufwendungen zur Erbringung der gemeinnützigen Arbeit, wie namentlich die Auslagen für Arbeitsweg,
 Verpflegung und allfällige Übernachtung.
-§ 39 61
+§ 39 69
 
 Aussetzung
 
+1
 Die arbeitgebende Institution oder das Amt für Justizvollzug können die gemeinnützige Arbeit für höchstens sechs Monate vorläufig aussetzen, wenn die
 verurteilte Person durch ihr Verhalten dazu Anlass gibt oder wenn andere Gründe
 das Erbringen der gemeinnützigen Arbeit behindern.
@@ -834,55 +842,44 @@ Das Amt für Justizvollzug entscheidet über das weitere Vorgehen. Es kann die
 verurteilte Person insbesondere formell verwarnen, Wiederaufnahme der Arbeit
 bei der gleichen Institution, Wechsel des Arbeitsplatzes oder den Abbruch der
 gemeinnützigen Arbeit verfügen.
-1
 
-§ 40 62
-
-Abbruch der gemeinnützigen Arbeit, Folgen
-
-Der Abbruch der gemeinnützigen Arbeit wird vom Amt für Justizvollzug insbesondere angeordnet, wenn die verurteilte Person:
-a) die Weiterführung der gemeinnützigen Arbeit verweigert oder auf sie verzichtet, wobei die Verzichtserklärung unwiderruflich ist,
-b) den Einsatzplan mit der Institution trotz Mahnung nicht einhält,
-c) die gemeinnützige Arbeit trotz Mahnung nicht entsprechend den Abmachungen oder Auflagen leistet,
-d) sich länger als sechs Monate in Untersuchungshaft befindet.
-2
-Bei Abbruch der gemeinnützigen Arbeit beantragt das Amt für Justizvollzug bei
-der zuständigen Justizbehörde die Umwandlung.
-1
-
-SRSZ 1.1.2015
-
-15
-
-250.311
-§ 41 63
+§ 40 70
+§ 41 71
 
 Beendigung der gemeinnützigen Arbeit
 
 Die arbeitgebende Institution stellt dem Amt für Justizvollzug eine Bescheinigung über die ordentliche Beendigung der gemeinnützigen Arbeit sowie auf Verlangen weitere statistische Angaben aus.
+SRSZ 1.2.2019
 
-G. Berufsverbot 64
-§ 42 65
+15
+
+250.311
+
+G. Tätigkeits-, Kontakt- und Rayonverbot72
+§ 42 73
 
 Zuständigkeit
 
-Die zuständige Vollzugsbehörde vollzieht auf geeignete Weise die von den Strafverfolgungs- und Gerichtsbehörden angeordneten Berufsverbote nach Art. 67
-StGB.
+Die zuständige Vollzugsbehörde vollzieht auf geeignete Weise die von den
+Strafverfolgungs- und Gerichtsbehörden angeordneten Tätigkeits-, Kontakt- und
+Rayonverbote nach Art. 67 und 67b StGB.
+2
+Die mit der Überwachung betraute Behörde meldet der zuständigen Vollzugsbehörde oder dem Gericht unverzüglich, wenn der Verurteilte:
+a) ein Tätigkeits-, Kontakt- oder Rayonverbot missachtet;
+b) sich der damit verbundenen Bewährungshilfe entzieht, diese undurchführbar
+oder nicht mehr erforderlich ist.
+1
 
-IV. Vollzug von Ersatzmassnahmen anstelle von Untersuchungs- oder Sicherheitshaft 66
-§ 43 67
+IV. Vollzug von Ersatzmassnahmen anstelle von Untersuchungs- oder Sicherheitshaft 74
+§ 43 75
 
 Zuständigkeit
 
 Das Amt für Justizvollzug vollzieht auf geeignete Weise die vom zuständigen
 Gericht anstelle der Untersuchungs- oder Sicherheitshaft angeordneten Ersatzmassnahmen gemäss Art. 237 StPO.
-2
-Zur Durchsetzung und Erfüllung dieser Vollzugsaufträge können im Rahmen
-der Amtshilfe andere Behörden und Polizeiorgane zugezogen werden.
-1
 
-V. Weisungen und Ersatzmassnahmen bei häuslicher Gewalt 68
-§ 44 69
+V. Weisungen und Ersatzmassnahmen bei häuslicher Gewalt 76
+§ 44 77
 
 Zuständigkeit, Abtretung und Kostenvergütung
 
@@ -902,17 +899,17 @@ Vorbehalten bleiben die vom Regierungsrat abgeschlossenen interkantonalen
 Vereinbarungen über die Zusammenarbeit bei der Durchführung von Pflichtberatungen und Lernprogrammen.
 1
 
-16
-
-250.311
-VI. Bewährungshilfe und soziale Betreuung 70
+VI. Bewährungshilfe und soziale Betreuung 78
 § 45
 
 Freiwillige soziale Betreuung
 
 Die freiwillige soziale Betreuung wird vom Beginn der Strafuntersuchung bis
-zum Ablauf der Probezeit angeboten. Die Strafverfolgungs- und Vollzugsbehörden informieren rechtzeitig über den Bedarf und machen auf das Angebot aufmerksam.
-§ 46 71
+zum Ablauf der Probezeit angeboten. Die Strafverfolgungs- und Vollzugsbehör16
+
+250.311
+den informieren rechtzeitig über den Bedarf und machen auf das Angebot aufmerksam.
+§ 46 79
 
 Bewährungshilfe
 
@@ -922,14 +919,14 @@ In einzelnen Fällen können Sozialberatungen auch nach Beendigung des gesetzlic
 Person weitergeführt werden, wenn die Weiterführung zur Sicherung der Resozialisierung angezeigt und keine andere Fachstelle zuständig ist.
 1
 
-§ 47 72
+§ 47 80
 
 Sozialbericht
 
 Der Bewährungsdienst kann von den Strafverfolgungs-, Gerichts- und Strafvollzugsbehörden für die Abklärung einer sozialen Situation oder eine notwendige
 Betreuung beigezogen werden. Über die Ergebnisse wird in geeigneter Form
 Bericht erstattet.
-§ 48 73
+§ 48 81
 
 Bezugspersonensystem
 
@@ -944,37 +941,38 @@ Die Führung der Bewährungshilfe kann im Patronat an einen anderen Kanton
 übertragen werden.
 1
 
-§ 49 74
+§ 49 82
 
 Akteneinsicht
 
 Die Strafverfolgungs-, Gerichts- und Strafvollzugsbehörden gewähren dem Bewährungsdienst im Rahmen ihrer Aufgabe Akteneinsicht.
-§ 50 75
+§ 50 83
 
 Besuchsrecht
 
 Mitarbeitende des Bewährungsdienstes und die von ihm bezeichneten freiwilligen Bezugspersonen können die betreuten Personen in den Vollzugsanstalten
 besuchen; vorbehalten bleiben Weisungen während der Untersuchungs- und
-Sicherheitshaft und die Regelungen der Hausordnung.
-SRSZ 1.1.2015
-
-17
-
-250.311
+Sicherheitshaft und die Regelungen der Gefängnisordnung.
 § 51
 
 Entschädigung
 
 Freiwillige Mitarbeitende leisten ihre Betreuungsarbeit ehrenamtlich, haben
 jedoch Anspruch auf Spesenentschädigung nach den kantonalen Ansätzen.
-§ 52 76
+
+SRSZ 1.2.2019
+
+17
+
+250.311
+§ 52 84
 
 Ausschreibung
 
 Ist der Aufenthalt einer zu betreuenden Person unbekannt oder entzieht sie sich
 beharrlich der Bewährungshilfe und besteht die Gefahr, dass sie straffällig wird,
 kann der Bewährungsdienst eine polizeiliche Ausschreibung veranlassen.
-§ 53 77
+§ 53 85
 
 Betreuungsbericht
 
@@ -1001,28 +999,30 @@ Anderweitige laufende Verfahren werden nach bisherigem Recht zu Ende geführt, w
 Aufhebung bisheriger Erlasse
 
 Mit dem Inkrafttreten dieser Verordnung werden folgende Erlasse aufgehoben:
-a) Gefängnisordnung, vom 18. August 1981; 78
-b) Verordnung über den Vollzug kurzer Freiheitsstrafen, vom 10. Juni 1987; 79
+a) Gefängnisordnung, vom 18. August 1981;86
+b) Verordnung über den Vollzug kurzer Freiheitsstrafen, vom 10. Juni 1987;87
 c) Verordnung über den Vollzug kurzer Freiheitsstrafen durch gemeinnützige
-Arbeit, vom 30. Juni 1992; 80
+Arbeit, vom 30. Juni 1992;88
 d) Verordnung über die Bewährungshilfe im Kanton Schwyz, vom 5. Dezember
-1989. 81
+1989.89
 § 56
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 2007 in Kraft. 82 Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+Diese Verordnung tritt am 1. Januar 2007 in Kraft.90 Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+
+1
+GS 21-106 mit Änderungen vom 18. Dezember 2007 (VzBG über die Ausländerinnen und
+Ausländer und zum Asylgesetz; GS 21-169a), vom 17. Juni 2008 (Departementsreform, GS 2222i), vom 7. Dezember 2010 (GS 22-130) und vom 27. November 2018 (GS 25-37).
+2
+Ingress in der Fassung vom 7. Dezember 2010.
+
 18
 
 250.311
-1
-GS 21-106 mit Änderungen vom 18. Dezember 2007 (VzBG über die Ausländerinnen und
-Ausländer und zum Asylgesetz; GS 21-169a), vom 17. Juni 2008 (Departementsreform, GS 2222i) und vom 7. Dezember 2010 (GS 22-130).
-2
-Ingress in der Fassung vom 7. Dezember 2010.
 3
+
 SR 311.0.
-4
 SR 142.20.
 5
 SR 142.31.
@@ -1031,108 +1031,118 @@ SR 321.0.
 7
 SR 351.1.
 8
-AS 2010 1881ff.
+SR 312.0.
 9
 SRSZ 231.110.
 10
-SRSZ 250.110.
+SRSZ 250.100.
 11
-Abs. 1 und 2 in der Fassung vom 7. Dezember 2010.
+Ingress in der Fassung vom 27. November 2018.
 12
-SRSZ 250.210 und 250.210.1; www.prison.ch/int/handbuch.html.
+Abs. 1 und 2 in der Fassung vom 7. Dezember 2010; Abs. 4 aufgehoben am 27. November
+2018.
 13
-Abs. 2 neu eingefügt am 7. Dezember 2010; bisherige Abs. 2 und 3 werden zu Abs. 3 und 4.
+SRSZ 250.210 und 250.210.1; www.prison.ch/int/handbuch.html.
 14
-SR 321.0 und 322.2.
+Abs. 2 neu eingefügt am 7. Dezember 2010, bisherige Abs. 2 und 3 werden zu Abs. 3 und 4;
+Abs. 3 in der Fassung vom 27. November 2018.
 15
-Abs. 1, 2 (ohne Bst. d und f) und 3 in der Fassung vom 17. Juni 2008; Abs. 2 Bst. d und f in
-der Fassung vom 7. Dezember 2010.
+SR 321.0 und 322.2.
 16
-Fassung vom 7. Dezember 2010.
+Abs. 2 (ohne Bst. d und f) in der Fassung vom 17. Juni 2008; Abs. 2 Bst. d und f in der
+Fassung vom 7. Dezember 2010; Überschrift, Abs. 1 und 2 (Einleitungssatz) in der Fassung vom
+und Abs. 2 Bst. h neu eingefügt am 27. November 2018.
 17
-Abs. 3 neu eingefügt am 7. Dezember 2010; bisherige Abs. 3 und 4 werden zu Abs. 4 und 5.
+Fassung vom 7. Dezember 2010 (ohne Bst. d); Bst d in der Fassung vom 27. November 2018.
 18
-Abs. 2 in der Fassung vom 7. Dezember 2010.
+Abs. 3 neu eingefügt am 7. Dezember 2010; bisherige Abs. 3 und 4 werden zu Abs. 4 und 5.
 19
-Abs. 2 und 3 in der Fassung vom 7. Dezember 2010.
-20
-Abs. 4 und 5 in der Fassung vom 7. Dezember 2010.
-21
-Neu eingefügt am 7. Dezember 2010.
-22
-Abs. 1 in der Fassung vom 17. Juni 2008 und Abs. 3 und 4 in der Fassung vom 7. Dezember
-2010; bisheriger Abs. 4 wird zu Abs. 5.
-23
-Abs. 1 bis 5 (neu) in der Fassung vom 7. Dezember 2010.
-24
-Abs. 1 Bst. e und Abs. 2 Bst. a, i, j und k (neu) sowie Abs. 4 (neu) in der Fassung vom 7.
-Dezember 2010.
-25
-Abs. 1 Bst. b in der Fassung vom 17. Juni 2008.
-26
-Abs. 1 Bst. b Ziff. 1 in der Fassung vom 7. Dezember 2010.
-27
-Fassung vom 7. Dezember 2010.
-28
-Fassung vom 7. Dezember 2010.
-29
-Neu eingefügt am 7. Dezember 2010.
-30
-Neu eingefügt am 7. Dezember 2010.
-31
-Neu eingefügt am 7. Dezember 2010.
-32
-Neu eingefügt am 7. Dezember 2010.
-33
-Neu eingefügt am 7. Dezember 2010.
-34
-Fassung vom 7. Dezember 2010.
-35
-Fassung vom 7. Dezember 2010.
-36
-SRSZ 233.411.
-37
-Aufgehoben am 7. Dezember 2010.
-38
-Abs. 1 bis 5 (neu) in der Fassung vom 7. Dezember 2010.
-39
-Abs. 1 und 2 in der Fassung vom 7. Dezember 2010.
-40
-Fassung vom 7. Dezember 2010.
-41
-Abs 2 und 3 in der Fassung vom 7. Dezember 2010.
-42
 Abs. 2 in der Fassung vom 7. Dezember 2010.
-43
-Abs. 1 in der Fassung vom 7. Dezember 2010.
-44
+20
 Abs. 2 und 3 in der Fassung vom 7. Dezember 2010.
+21
+Abs. 4 und 5 in der Fassung vom 7. Dezember 2010.
+22
+Neu eingefügt am 7. Dezember 2010.
+23
+Abs. 1 in der Fassung vom 17. Juni 2008 und Abs. 3 und 4 in der Fassung vom 7. Dezember
+2010; bisheriger Abs. 4 wird zu Abs. 5; Abs. 5 in der Fassung vom 27. November 2018.
+24
+Abs. 4 in der Fassung vom 27. November 2018.
+25
+Abs. 1 bis 4 in der Fassung vom 7. Dezember 2010, Abs. 5 in der Fassung vom 27. November
+2018.
+26
+Fassung vom 27. November 2018.
+27
+Abs. 1 Bst. e und Abs. 2 Bst. a, i, j und k (neu) sowie Abs. 4 (neu) in der Fassung vom 7.
+Dezember 2010; Abs. 1 (Einleitungssatz), Abs. 2 Bst. b bis d und Abs. 2 (Einleitungssatz) in der
+Fassung vom 27. November 2018.
+28
+Abs. 1 Bst. b in der Fassung vom 17. Juni 2008.
+29
+Abs. 3 in der Fassung vom 27. November 2018.
+30
+Abs. 1 Bst. b Ziff. 1 in der Fassung vom 7. Dezember 2010.
+31
+Fassung vom 7. Dezember 2010.
+32
+Fassung vom 7. Dezember 2010.
+33
+Abs. 1 bis 3 in der Fassung vom und Abs. 4 neu eingefügt am 27. November 2018.
+34
+Neu eingefügt am 7. Dezember 2010.
+35
+Neu eingefügt am 7. Dezember 2010.
+36
+Neu eingefügt am 7. Dezember 2010.
+37
+Neu eingefügt am 7. Dezember 2010.
+38
+Fassung vom 7. Dezember 2010.
+39
+Fassung vom 7. Dezember 2010.
+40
+SRSZ 233.411.
+41
+Aufgehoben am 7. Dezember 2010.
+42
+Abs. 1 bis 3 und Abs. 5 (neu) in der Fassung vom 7. Dezember 2010; Abs. 4 in der Fassung
+vom 27. November 2018.
+4
 
-SRSZ 1.1.2015
+SRSZ 1.2.2019
 
 19
 
 250.311
-45
+43
 
-Fassung vom 7. Dezember 2010.
-Neu eingefügt am 7. Dezember 2010.
+Aufgehoben am 27. November 2018.
+Fassung vom 27. November 2018.
+45
+Neu eingefügt am 27. November 2018.
+46
+Neu eingefügt am 27. November 2018.
 47
-Neu eingefügt am 7. Dezember 2010.
+Abs. 3 in der Fassung vom 7. Dezember 2010; Abs. 2 in der Fassung vom 27. November
+2018.
 48
-Neu eingefügt am 7. Dezember 2010.
+Aufgehoben am 27. November 2018; Gliederungstitel vor § 30 aufgehoben am 27. November
+2018.
 49
-Neu eingefügt am 7. Dezember 2010.
+Gliederungstitel in der Fassung vom 27. November 2018.
 50
-Neu eingefügt am 7. Dezember 2010.
+Abs. 1 bis 3 in der Fassung vom und Abs. 4 aufgehoben am 27. November 2018.
 51
-Neu eingefügt am 7. Dezember 2010.
+Abs. 2 in der Fassung vom 7. Dezember 2010; Abs. 3 in der Fassung vom 27. November
+2018.
 52
-Neu eingefügt am 7. Dezember 2010.
+Fassung vom 7. Dezember 2010.
 53
 Neu eingefügt am 7. Dezember 2010.
 54
-Neu eingefügt am 7. Dezember 2010.
+Fassung vom 27. November 2018.
 55
 Neu eingefügt am 7. Dezember 2010.
 56
@@ -1140,57 +1150,81 @@ Neu eingefügt am 7. Dezember 2010.
 57
 Neu eingefügt am 7. Dezember 2010.
 58
-Fassung vom 7. Dezember 2010.
+Neu eingefügt am 7. Dezember 2010.
 59
-Abs. 1, 2 und 3 in der Fassung vom 7. Dezember 2010.
+Neu eingefügt am 7. Dezember 2010.
 60
-Fassung vom 7. Dezember 2010.
+Neu eingefügt am 7. Dezember 2010.
 61
-Abs. 1 und 2 in der Fassung vom 7. Dezember 2010.
+Neu eingefügt am 7. Dezember 2010.
 62
-Abs. 1 und 2 in der Fassung vom 7. Dezember 2010.
+Neu eingefügt am 7. Dezember 2010.
 63
-Fassung vom 7. Dezember 2010.
+Neu eingefügt am 7. Dezember 2010.
 64
-Neu eigefügt am 7. Dezember 2010.
+Neu eingefügt am 7. Dezember 2010.
 65
-Fassung vom 7. Dezember 2010.
+Abs. 1, 3 und in der Fassung vom 7. Dezember 2010; Überschrift und Abs. 2 in der Fassung
+vom 27. November 2018.
 66
-Fassung vom 7. Dezember 2010.
+Abs. 1 in der Fassung vom 27. November 2018.
 67
-Fassung vom 7. Dezember 2010.
+Abs. 1, 2 und 3 in der Fassung vom 7. Dezember 2010.
 68
 Fassung vom 7. Dezember 2010.
 69
-Fassung vom 7. Dezember 2010.
+Abs. 1 und 2 in der Fassung vom 7. Dezember 2010.
 70
-Fassung vom 7. Dezember 2010.
+Aufgehoben am 27. November 2018.
 71
-Abs. 1 in der Fassung vom 7. Dezember 2010.
+Fassung vom 7. Dezember 2010.
 72
-Fassung vom 7. Dezember 2010.
+Gliederungstitel in der Fassung vom 27. November 2018.
 73
-Abs. 2 in der Fassung vom 7. Dezember 2010.
+Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 27. November 2018.
 74
-Fassung vom 17. Juni 2008.
-75
 Fassung vom 7. Dezember 2010.
+75
+Abs. 1 in der Fassung vom 7. Dezember 2010; Abs. 2 aufgehoben am 27. November 2018.
 76
-Fassung vom 17. Juni 2008.
+Fassung vom 7. Dezember 2010.
 77
-Fassung vom 17. Juni 2008.
+Fassung vom 7. Dezember 2010.
 78
-SRSZ 250.311; GS 17-311.
+Fassung vom 7. Dezember 2010.
 79
-SRSZ 250.411; GS 17-673.
+Abs. 1 in der Fassung vom 7. Dezember 2010.
 80
-SRSZ 250.412; GS 18-263.
+Fassung vom 7. Dezember 2010.
 81
-SRSZ 250.511; GS 17-870.
+Abs. 2 in der Fassung vom 7. Dezember 2010.
 82
-Änderungen vom 18. Dezember 2007 sind am 1. Januar 2008 (Abl 2008 33), vom 17. Juni
-2008 am 1. Juli 2008 (Abl 2008 1339) und vom 7. Dezember 2010 am 1. Januar 2011 (Abl
-2010 2705) in Kraft getreten.
-46
+Fassung vom 17. Juni 2008.
+83
+Fassung vom 27. November 2018.
+84
+Fassung vom 17. Juni 2008.
+85
+Fassung vom 17. Juni 2008.
+86
+SRSZ 250.311; GS 17-311.
+44
 
 20
+
+250.311
+87
+
+SRSZ 250.411; GS 17-673.
+SRSZ 250.412; GS 18-263.
+89
+SRSZ 250.511; GS 17-870.
+90
+Änderungen vom 18. Dezember 2007 sind am 1. Januar 2008 (Abl 2008 33), vom 17. Juni
+2008 am 1. Juli 2008 (Abl 2008 1339), vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010
+2705) und vom 27. November 2018 am 1. Januar 2019 (Abl 2018 2714) in Kraft getreten.
+88
+
+SRSZ 1.2.2019
+
+21
