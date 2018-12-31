@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "832.300"
-title: "Règlement provisoire d'exécution de la loi sur le financement des établissements médico - sociaux"
+title: "Règlement provisoire d'exécution de la loi sur le financement des établissements médico-sociaux"
 lang: "fr"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/64431/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/64433/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12348"
 format: "pdf"
 ---
@@ -16,16 +16,15 @@ décembre
 
 Règlement
 provisoire d'exécution de la loi sur le financement des
-établissements médico-sociaux
+établissements médico-sociaux (RELFinEMS)1)
 
 Etat au
-er
-1 juillet 2018
+1er janvier 2019
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le financement des établissements médico-sociaux (LFinEMS), du
-28 septembre 20101);
-vu la loi de santé (LS), du 6 février 19952);
+28 septembre 20102);
+vu la loi de santé (LS), du 6 février 19953);
 sur la proposition de la conseillère d'Etat, cheffe du Département de la santé et
 des affaires sociales,
 arrête:
@@ -59,21 +58,20 @@ Durée
 
 Art. 4 1Un contrat de prestations est conclu pour une durée de 5 ans, à moins
 qu'il n'en soit disposé autrement dans le contrat de prestation.
-2
 
-Le contrat de prestations peut être modifié en tout temps d'un commun accord
-entre les parties pour le début d'un mois.
-o
+1 Teneur selon A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1 er janvier 2019
 
-FO 2012 N 51
-1
-RSN 832.30
-2
-RSN 800.1
+FO 2012 No 51
+2 RSN 832.30
+3 RSN 800.1
 
 1
 
 832.300
+2
+
+Le contrat de prestations peut être modifié en tout temps d'un commun accord
+entre les parties pour le début d'un mois.
 3
 
 Il peut être dénoncé dans les délais et formes prévus à l'art. 5 du présent
@@ -137,11 +135,11 @@ Les prestations socio-hôtelières comprennent:
 a) la prestation socio-hôtelière de base;
 b) le supplément pour chambre individuelle;
 c) la prestation journalière loyer;
-d) Le supplément majoration CCT Santé 21 ou le supplément majoration CGT.
 
 2
 
 832.300
+d) Le supplément majoration CCT Santé 21 ou le supplément majoration CGT.
 2
 
 Pour autant qu'elles figurent dans le contrat de prestations, elles constituent le
@@ -150,7 +148,7 @@ a) Prestation
 socio-hôtelière
 de base
 
-Art. 10 1La prestation socio-hôtelière de base comprend toutes les
+Art. 104) 1La prestation socio-hôtelière de base comprend toutes les
 prestations fournies aux résidants par les EMS, hormis celles spécifiquement
 réglées dans le présent règlement.
 2
@@ -159,13 +157,12 @@ Elle est facturée au résidant selon un montant forfaitaire journalier fixé de
 manière uniforme pour tous les EMS au bénéfice d'un contrat de prestations.
 3
 
-Le Conseil d'Etat fixe chaque année, par voie d'arrêté, le montant de la
-prestation socio-hôtelière journalière de base.
+Le Conseil d'Etat fixe, par voie d'arrêté, le montant de la prestation sociohôtelière journalière de base. Ce montant est revu régulièrement.
 b) Supplément
 pour chambre
 individuelle
 
-Art. 11 1L'hébergement des résidants dans des chambres individuelles
+Art. 115) 1L'hébergement des résidants dans des chambres individuelles
 autorise la perception d'un supplément forfaitaire journalier.
 2
 
@@ -173,36 +170,32 @@ L'attribution des chambres individuelles est effectuée conformément aux
 critères définis par les associations d'EMS.
 3
 
-Le Conseil d'Etat fixe chaque année, par voie d'arrêté, le montant journalier
-du supplément pour chambre individuelle.
+Le Conseil d'Etat fixe, par voie d'arrêté, le montant journalier du supplément
+pour chambre individuelle. Ce montant est revu régulièrement.
 c) Prestation
-Art. 123)
-journalière loyer
+Art. 126) 1Tant que le Conseil d'Etat n'a pas fait usage des compétences qui
+journalière loyer lui sont conférées dans le cadre du chapitre 5 de la LFinEMS, la prestation
 
-1
-
-Tant que le Conseil d'Etat n'a pas fait usage des compétences qui
-lui sont conférées dans le cadre du chapitre 5 de la LFinEMS, la prestation
 journalière loyer se calcule en principe en fonction des informations
 comptables les plus récentes de chaque EMS.
 2
 
 Dans le cadre de la phase de préparation de l'établissement du tarif journalier,
 le département édicte des directives.
-3
-
 Le département peut constituer une commission chargée de l’évaluation des
 infrastructures. Il en définit la composition, les tâches et les règles de
 fonctionnement.
-4
+3
 
 Le département fixe une procédure pour l’évaluation des infrastructures.
 
-5
+4
 
 Le département est l’autorité compétente pour prendre une décision finale en
 matière de tarif pour la rémunération de la prestation journalière loyer, basé
 sur l’évaluation des infrastructures.
+5
+
 d) CCT santé 21
 
 Art. 13 1L'application des conventions collectives de travail du secteur de la
@@ -219,27 +212,23 @@ association professionnelle d'EMS et reconnues par le département donne
 droit à une majoration de la prestation socio-hôtelière de base, cette
 majoration étant toutefois inférieure à celle prévue à l'article 13.
 
-2. Prestations
-journalières
-LAMal
+4 Teneur selon A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1 er janvier 2019
+5 Teneur selon A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1 er janvier 2019
+6)
 
-Art. 154) 1Les prestations journalières LAMal sont rémunérées dans les EMS
-bénéficiant d'une reconnaissance LAMal au sens de l'article 8, alinéa 1
-LFinEMS et selon les dispositions prévues dans le règlement sur le
-financement résiduel des soins en cas de maladie (RFRS), du 9 juillet 2018.
-
-3)
-4)
-
-er
-
-Teneur selon A du 21 décembre 2016 (FO 2016 N° 51) avec effet au 1 janvier 2017
-er
-Teneur selon R du 9 juillet 2018 (RSN 821.107 ; FO 2018 N° 28) avec effet au 1 juillet 2018
+Teneur selon A du 21 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017
 
 3
 
 832.300
+2. Prestations
+journalières
+LAMal
+
+Art. 157) 1Les prestations journalières LAMal sont rémunérées dans les EMS
+bénéficiant d'une reconnaissance LAMal au sens de l'article 8, alinéa 1
+LFinEMS et selon les dispositions prévues dans le règlement sur le
+financement résiduel des soins en cas de maladie (RFRS), du 9 juillet 2018.
 2
 
 La part à charge du résidant s'ajoute au prix de pension journalier facturable
@@ -247,13 +236,16 @@ au sens du présent règlement.
 3. Prestations
 spécifiques
 
-Art. 16 1Le Conseil d'Etat fixe chaque année, par voie d'arrêté, le montant de
-la taxe d'entrée ainsi que la liste et les tarifs des prestations spécifiques qui
-peuvent être facturées à l'acte aux résidants.
+Art. 168) 1Le Conseil d'Etat fixe, par voie d'arrêté, le montant de la taxe
+d'entrée ainsi que la liste et les tarifs des prestations spécifiques qui peuvent
+être facturées à l'acte aux résidants.
 2
 
 La taxe d'entrée couvre tous les frais liés à l'admission d'un résidant et ne
 peut être perçue qu'une seule fois par séjour et par EMS.
+3
+
+Le montant de la taxe d'entrée et les tarifs sont revus régulièrement.
 
 Prestations d'intérêt public
 Liste
@@ -268,16 +260,16 @@ des prestations particulières.
 Conditions de
 rémunération
 
-Art. 18 1Les prestations d'intérêt public donnent droit à une indemnité dans la
-mesure où elles sont prévues dans le contrat de prestations.
+Art. 189) 1Les prestations d'intérêt public donnent droit à une indemnité dans
+la mesure où elles sont prévues dans le contrat de prestations.
 2
 
 Chaque type de prestation d'intérêt public est rémunéré sur la base d'un
 montant forfaitaire fixé de manière uniforme pour tous les EMS
 3
 
-Le Conseil d'Etat fixe chaque année, par voie d'arrêté, le montant des
-indemnités.
+Le Conseil d'Etat fixe, par voie d'arrêté, le montant des indemnités. Ce
+montant est revu régulièrement.
 
 Section 3 : Utilisation des bénéfices et contrôle des revenus
 Principe
@@ -302,6 +294,17 @@ réserves légales.
 
 Le bénéfice dépassant le montant admis à l'alinéa 1 doit être attribué dans
 des provisions pour les exercices futurs ou dans des réserves affectées.
+
+7)
+
+Teneur selon R du 9 juillet 2018 (RSN 821.107 ; FO 2018 N° 28) avec effet au 1er juillet 2018
+
+8 Teneur selon A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1 er janvier 2019
+9 Teneur selon A du 19 juin 2019 (FO 2019 N° 25) avec effet rétroactif au 1er janvier 2019
+
+4
+
+832.300
 Contrôle des
 revenus
 
@@ -312,10 +315,6 @@ b) les membres de la direction;
 c) les personnes ayant investi dans l'EMS;
 d) les membres de l'autorité supérieure de l'institution, tels que les membres
 du conseil d'administration ou du conseil de fondation;
-
-4
-
-832.300
 2
 
 Ils doivent être intégralement détaillés dans le rapport de contrôle des
@@ -341,11 +340,11 @@ visé à l'alinéa 2.
 Art. 24 1Les indemnités versées aux membres des conseils d'administration
 ou autres organes exécutifs des EMS doivent être approuvées par le
 département.
-2
-
 Les intérêts sur fonds propres et prêts de tiers sont autorisés lorsqu’ils sont
 calculés sur des montants figurant clairement au bilan, à l’exclusion du compte
 privé, des provisions, des réserves et des fonds d’amortissement.
+2
+
 3
 
 Le rendement des fonds propres ne pourra pas dépasser le taux de référence
@@ -377,6 +376,9 @@ EMS au bénéfice d'un contrat de prestations.
 
 Elles sont journalières et ne sont dues qu'à partir du jour d'entrée et jusqu'au
 jour de la sortie ou du décès.
+5
+
+832.300
 4
 
 En cas de réservation de la chambre, elles sont dues conformément aux
@@ -387,10 +389,6 @@ l'AVS/AI.
 Les EMS au bénéfice d'un contrat de prestations annoncent à la caisse les
 prix de pension facturables de chaque résidant, déterminés dans le contrat de
 prestations.
-
-5
-
-832.300
 Obligation des
 résidants
 
