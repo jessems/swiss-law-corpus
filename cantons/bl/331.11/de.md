@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2018-12-01"
-source: "https://www.lexfind.ch/tolv/9972/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/9976/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2748"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Steuergesetz
-Vom 13. Dezember 2005 (Stand 1. Dezember 2018)
+Vom 13. Dezember 2005 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 197 des Gesetzes vom 7. Februar 19741) über die Staats- und
@@ -507,9 +507,7 @@ Altersgruppe 3 (über 80 Jahre)
 Für die nach dem 1. Januar 1983 erstellten Neubauten gelten in allen
 Gemeinden die Höchstsätze.
 § 9a *
-
-Berechnung der Verkehrswertes vor 20 Jahren (§ 77 Abs. 3
-StG)
+Berechnung des Verkehrswerts vor 20 Jahren (§ 77 Abs. 3 StG)
 1
 In Fällen, in denen der Notar bzw. die Notarin als Zahl- und Treuhandstelle
 zur Sicherstellung der Grundstückgewinnsteuer eingesetzt wird, können basellandschaftliche Notare und Notarinnen den Verkehrswert von Liegenschaften
@@ -876,9 +874,19 @@ Gemeinden die Höchstsätze.
 § 19 *
 Vergütungs- und Verzugszins (§§ 135a und 135b StG)
 1
-Der Vergütungszins für das Kalenderjahr 2018 beträgt 0,2%. *
+Der Vergütungszins beträgt: *
+a. * für das Kalenderjahr 2018
+0,2 %.
+b. * für das Kalenderjahr 2019
+0,2 %.
 2
-Der Verzugszins für das Kalenderjahr 2018 beträgt 6,0%. *
+Der Verzugszins beträgt: *
+a. * für das Kalenderjahr 2018
+6,0 %.
+*
+b.
+für das Kalenderjahr 2019
+6,0 %.
 3
 Die Berechnung der Zinsen gemäss den Absätzen 1 und 2 wird auf der Basis
 eines Kalenderjahres mit 365 bzw. 366 Tagen vorgenommen. *
@@ -897,10 +905,6 @@ Vergütung für Bezug (§ 138 Absatz 2 StG)
 Die Vergütung gemäss § 138 Absatz 2 des Steuergesetzes für den Bezug der
 Gemeindesteuer durch die kantonale Steuerverwaltung beträgt CHF 20 pro
 veranlagtem Steuerpflichtigen und Steuerjahr.
-§ 22
-Weisungen (§ 197 StG)
-1
-Die Finanzdirektion bzw. mit deren Einverständnis die kantonale Steuerverwaltung erlässt die näheren mit dem Vollzug und der Anwendung des Steuergesetzes erforderlichen materiellen und organisatorischen Weisungen.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -910,6 +914,10 @@ GS 35.0784
 
 331.11
 
+§ 22
+Weisungen (§ 197 StG)
+1
+Die Finanzdirektion bzw. mit deren Einverständnis die kantonale Steuerverwaltung erlässt die näheren mit dem Vollzug und der Anwendung des Steuergesetzes erforderlichen materiellen und organisatorischen Weisungen.
 § 23
 Aufhebung bisherigen Rechts
 1
@@ -1280,6 +1288,46 @@ eingefügt
 
 GS 2018.074
 
+11.12.2018
+
+01.01.2019
+
+§ 19 Abs. 1
+
+geändert
+
+GS 2018.081
+
+11.12.2018
+
+01.01.2019
+
+§ 19 Abs. 1, lit. a.
+
+eingefügt
+
+GS 2018.081
+
+11.12.2018
+
+01.01.2019
+
+§ 19 Abs. 1, lit. b.
+
+eingefügt
+
+GS 2018.081
+
+11.12.2018
+
+01.01.2019
+
+§ 19 Abs. 2
+
+geändert
+
+GS 2018.081
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0784
@@ -1287,6 +1335,43 @@ GS 35.0784
 331.11
 
 16
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+11.12.2018
+
+01.01.2019
+
+§ 19 Abs. 2, lit. a.
+
+eingefügt
+
+GS 2018.081
+
+11.12.2018
+
+01.01.2019
+
+§ 19 Abs. 2, lit. b.
+
+eingefügt
+
+GS 2018.081
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0784
+
+331.11
+
+17
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1579,6 +1664,36 @@ geändert
 
 GS 2017.070
 
+§ 19 Abs. 1
+
+11.12.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.081
+
+§ 19 Abs. 1, lit. a.
+
+11.12.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.081
+
+§ 19 Abs. 1, lit. b.
+
+11.12.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.081
+
 § 19 Abs. 2
 
 18.11.2014
@@ -1618,6 +1733,53 @@ GS 2016.059
 geändert
 
 GS 2017.070
+
+§ 19 Abs. 2
+
+11.12.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.081
+
+§ 19 Abs. 2, lit. a.
+
+11.12.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.081
+
+§ 19 Abs. 2, lit. b.
+
+11.12.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.081
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0784
+
+331.11
+
+18
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 19 Abs. 3
 
