@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "215.35"
 title: "Gesetz über den Gebührentarif im Grundbuchwesen"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/215.35/versions/906/show_as_json"
+version: "2019-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/215.35/versions/1898/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20204"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Gebührentarif im Grundbuchwesen
 
 (Grundbuchgebührentarif)
 
-Vom 27. September 2007 (Stand 1. Januar 2012)
+Vom 27. September 2007 (Stand 1. Januar 2019)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -27,17 +27,17 @@ beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Dieses Gesetz regelt die Erhebung von Grundbuchgebühren für die Dienstleistungen des Grundbuch- und Vermessungsamtes und für die Benützung des Grundbuches sowie den Ersatz von Auslagen.
+<sup>1</sup> Dieses Gesetz regelt die Erhebung von Grundbuchgebühren für die Dienstleistungen des Amts für Grundbuch und Geoinformation (AGG) und für die Benützung des Grundbuches sowie den Ersatz von Auslagen. \*
 
 ###### § 2 Grundbuchgebühren
 
-<sup>1</sup> Grundbuchgebühren sind Gebühren für die Dienstleistungen des Grundbuch- und Vermessungsamtes und die Inanspruchnahme des Grundbuches.
+<sup>1</sup> Grundbuchgebühren sind Gebühren für die Dienstleistungen des Amts für Grundbuch und Geoinformation (AGG) und die Inanspruchnahme des Grundbuches. \*
 
 <sup>2</sup> Die Gebühren bemessen sich nach dem Aufwand und der Bedeutung des Geschäfts.
 
 ###### § 3 Auslagen
 
-<sup>1</sup> Auslagen sind Kosten, die dem Grundbuch- und Vermessungsamt bei der Erfüllung seiner Aufgaben erwachsen. Darunter fallen insbesondere die Kosten für Übersetzungen, Abklärungen, Porti und Telefongespräche.
+<sup>1</sup> Auslagen sind Kosten, die dem Amt für Grundbuch und Geoinformation (AGG) bei der Erfüllung seiner Aufgaben erwachsen. Darunter fallen insbesondere die Kosten für Übersetzungen, Abklärungen, Porti und Telefongespräche. \*
 
 <sup>2</sup> Auslagen sind separat zu ersetzen.
 
@@ -74,7 +74,7 @@ beschliesst:
 - a) wenn für die gebührenpflichtige Person ein Härtefall vorliegt;
 - b) wenn die Dienstleistung oder die Benützung des Grundbuches im öffentlichen Interesse liegt und keine wirtschaftlichen Interessen verfolgt werden.
 
-<sup>2</sup> Bei Verrichtungen von geringfügiger Bedeutung kann das Grundbuch- und Vermessungsamt auf die Erhebung von Gebühren verzichten.
+<sup>2</sup> Bei Verrichtungen von geringfügiger Bedeutung kann das Amt für Grundbuch und Geoinformation (AGG) auf die Erhebung von Gebühren verzichten. \*
 
 ###### § 7 Kostenvorschuss
 
@@ -88,15 +88,15 @@ beschliesst:
 
 ###### § 9 Auskunfts- und Mitwirkungspflicht
 
-<sup>1</sup> Die Parteien, die Urkundspersonen und das Handelsregisteramt haben dem Grundbuch- und Vermessungsamt die für die Berechnung der Gebühren erforderlichen Auskünfte zu erteilen und die von diesem gewünschten Urkunden auszuhändigen.
+<sup>1</sup> Die Parteien, die Urkundspersonen und das Handelsregisteramt haben dem Amt für Grundbuch und Geoinformation (AGG) die für die Berechnung der Gebühren erforderlichen Auskünfte zu erteilen und die von diesem gewünschten Urkunden auszuhändigen. \*
 
 ###### § 10 Rechnungsstellung und Inkasso
 
-<sup>1</sup> Das Grundbuch- und Vermessungsamt ist für die Berechnung der Gebühren zuständig. \*
+<sup>1</sup> Das Amt für Grundbuch und Geoinformation (AGG) ist für die Berechnung der Gebühren zuständig. \*
 
 ###### § 11 Verjährung
 
-<sup>1</sup> Die Gebührenforderung entsteht mit dem Vollzug der Dienstleistung durch das Grundbuch- und Vermessungsamt und verjährt nach zehn Jahren.
+<sup>1</sup> Die Gebührenforderung entsteht mit dem Vollzug der Dienstleistung durch das Amt für Grundbuch und Geoinformation (AGG) und verjährt nach zehn Jahren. \*
 
 ###### § 12 Beschwerde
 
@@ -164,13 +164,27 @@ GS 29, 577
 |---|---|---|---|---|
 | 27.09.2007 | 22.12.2007 | Erlass | Erstfassung | GS 29, 577 |
 | 25.08.2011 | 01.01.2012 | § 10 Abs. 1 | geändert | GS 31, 289 |
+| 02.10.2018 | 01.01.2019 | § 1 Abs. 1 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 2 Abs. 1 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 3 Abs. 1 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 6 Abs. 2 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 9 Abs. 1 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 10 Abs. 1 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 11 Abs. 1 | geändert | GS 2018/060 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.09.2007 | 22.12.2007 | Erstfassung | GS 29, 577 |
+| § 1 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 2 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 3 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 6 Abs. 2 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 9 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
 | § 10 Abs. 1 | 25.08.2011 | 01.01.2012 | geändert | GS 31, 289 |
+| § 10 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 11 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
 
 [^1]: SR 210
 [^2]: BGS 111.1
