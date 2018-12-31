@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.16"
 title: "Verordnung über das Schulgeld und die Einschreibegebühr an den Schulen der Sekundarstufe 2"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/29336/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/29337/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6178"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 412.0.16
 Ordonnance fixant les écolages et les taxes d'inscription des
 écoles du secondaire du deuxième degré
-du 27.06.1995 (version entrée en vigueur le 01.01.2014)
+du 27.06.1995 (version entrée en vigueur le 01.01.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 67 et 68 de la loi du 11 avril 1991 sur l'enseignement secon daire supérieur (LESS);
@@ -30,13 +30,11 @@ Arrête:
 Art. 1
 Champ d'application
 1
-La présente ordonnance s'applique aux écoles suivantes: les Collèges can tonaux Saint-Michel, Sainte-Croix, de Gambach et du Sud ainsi que l'Ecole
-de culture générale de Fribourg.
-Art. 2
-Ecolages – Parents domiciliés dans le canton
-1
-Pour les élèves fréquentant les écoles précitées et dont les parents sont do miciliés dans le canton de Fribourg, l'écolage annuel est fixé à 375 francs et
-à 1200 francs pour le cours préparatoire à l'examen complémentaire permettant l'accès aux hautes écoles universitaires.
+La présente ordonnance s'applique à toutes les écoles du secondaire du
+deuxième degré de l'Etat de Fribourg ainsi qu'aux élèves dont les parents
+sont domiciliés dans le canton de Fribourg et qui fréquentent, moyennant
+une prise en charge financière par la Direction de l'instruction publique, de
+la culture et du sport, une école extracantonale.
 
 1
 
@@ -44,6 +42,16 @@ Ecoles du secondaire du deuxième degré, écolages – O
 
 412.0.16
 
+Art. 2
+Ecolages – Parents domiciliés dans le canton
+1
+Pour les élèves fréquentant les écoles précitées et dont les parents sont do miciliés dans le canton de Fribourg, l'écolage annuel est fixé à 375 francs et
+à 1200 francs pour le cours préparatoire à l'examen complémentaire permettant l'accès aux hautes écoles universitaires.
+2
+Pour les élèves dont les parents sont domiciliés dans le canton de Fribourg
+et qui fréquentent, moyennant une prise en charge financière par la Direction de l'instruction publique, de la culture et du sport, une école extracantonale, un écolage annuel de 375 francs pour les formations du secondaire du
+deuxième degré et de 1200 francs pour les passerelles entre le secondaire du
+deuxième degré et le tertiaire est perçu.
 Art. 3
 Ecolages – Parents domiciliés dans un canton conventionné
 1
@@ -76,6 +84,12 @@ Art. 5a
 Taxe d'inscription
 1
 La taxe d'inscription aux écoles précitées est fixée à 100 francs.
+2
+
+Ecoles du secondaire du deuxième degré, écolages – O
+
+412.0.16
+
 Art. 6
 Indexation
 1
@@ -85,13 +99,6 @@ Exemption
 1
 En cas de circonstances exceptionnelles, la Direction de l'instruction publique, de la culture et du sport peut accorder l'exemption du paiement de
 l'écolage ou de la taxe d'inscription, en tout ou en partie.
-
-2
-
-Ecoles du secondaire du deuxième degré, écolages – O
-
-412.0.16
-
 Art. 8
 Facturation
 1
@@ -118,7 +125,6 @@ et imprimée en livrets.
 412.0.16
 
 Ecoles du secondaire du deuxième degré, écolages – O
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
@@ -147,6 +153,8 @@ Elément touché
 27.08.2013
 27.08.2013
 27.08.2013
+15.01.2019
+15.01.2019
 
 Acte
 Art. 1
@@ -171,6 +179,8 @@ Art. 5a
 Art. 6
 Art. 7
 Art. 8
+Art. 1 al. 1
+Art. 2 al. 2
 
 Type de
 modification
@@ -197,6 +207,8 @@ introduit
 modifié
 modifié
 modifié
+modifié
+introduit
 
 Entrée en
 vigueur
@@ -223,6 +235,8 @@ vigueur
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2019
+01.01.2019
 
 Source (ROF depuis 2002)
 
@@ -235,17 +249,15 @@ vigueur
 01.01.2003
 01.09.2004
 01.07.2008
+01.01.2019
 01.09.2004
 01.06.2010
 01.04.2012
 01.01.2014
+01.01.2019
 01.09.2004
 01.06.2010
 01.09.2004
-01.06.2010
-01.09.2004
-01.01.2014
-01.06.2010
 
 Source (ROF depuis 2002)
 
@@ -272,6 +284,8 @@ BL/AGS 1995 f 263 / d 264
 2013_067
 2013_067
 2013_067
+2019_001
+2019_001
 
 Tableau des modifications – Par article
 Elément touché
@@ -282,17 +296,15 @@ Art. 1
 Art. 1
 Art. 1
 Art. 1
+Art. 1 al. 1
 Art. 2
 Art. 2
 Art. 2
 Art. 2
+Art. 2 al. 2
 Art. 3
 Art. 3
 Art. 4
-Art. 4
-Art. 5
-Art. 5a
-Art. 6
 
 Type de
 modification
@@ -308,11 +320,9 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
 introduit
+modifié
+modifié
 modifié
 
 Adoption
@@ -323,17 +333,15 @@ Adoption
 04.02.2003
 30.09.2003
 20.08.2008
+15.01.2019
 30.09.2003
 08.06.2010
 13.12.2011
 27.08.2013
+15.01.2019
 30.09.2003
 08.06.2010
 30.09.2003
-08.06.2010
-30.09.2003
-27.08.2013
-08.06.2010
 
 4
 
@@ -344,22 +352,24 @@ BL/AGS 1995 f 263 / d 264
 2003_029
 2003_120
 2008_091
+2019_001
 2003_120
 2010_065
 2011_141
 2013_067
+2019_001
 2003_120
 2010_065
 2003_120
-2010_065
-2003_120
-2013_067
-2010_065
 
 412.0.16
 
 Ecoles du secondaire du deuxième degré, écolages – O
 Elément touché
+Art. 4
+Art. 5
+Art. 5a
+Art. 6
 Art. 6
 Art. 7
 Art. 7
@@ -370,11 +380,19 @@ Type de
 modification
 modifié
 modifié
+introduit
+modifié
+modifié
+modifié
 modifié
 modifié
 introduit
 
 Adoption
+08.06.2010
+30.09.2003
+27.08.2013
+08.06.2010
 27.08.2013
 14.11.2002
 27.08.2013
@@ -385,6 +403,10 @@ Adoption
 
 Entrée en
 vigueur
+01.06.2010
+01.09.2004
+01.01.2014
+01.06.2010
 01.01.2014
 01.01.2003
 01.01.2014
@@ -392,6 +414,10 @@ vigueur
 01.06.2010
 
 Source (ROF depuis 2002)
+2010_065
+2003_120
+2013_067
+2010_065
 2013_067
 2002_120
 2013_067

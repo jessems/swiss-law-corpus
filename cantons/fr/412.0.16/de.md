@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.16"
 title: "Verordnung über das Schulgeld und die Einschreibegebühr an den Schulen der Sekundarstufe 2"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/29336/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/29337/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6178"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 412.0.16
 Verordnung über das Schulgeld und die Einschreibegebühr
 an den Schulen der Sekundarstufe 2
-vom 27.06.1995 (Fassung in Kraft getreten am 01.01.2014)
+vom 27.06.1995 (Fassung in Kraft getreten am 01.01.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 67 und 68 des Gesetzes vom 11. April 1991 über den
@@ -30,8 +30,8 @@ beschliesst:
 Art. 1
 Geltungsbereich
 1
-Diese Verordnung gilt für folgende Schulen: die Kollegien St. Michael,
-Heilig Kreuz, Gambach und das Kollegium des Südens sowie die Fachmittelschule Freiburg.
+Diese Verordnung gilt für alle Freiburger Schulen der Sekundarstufe 2 sowie für Schülerinnen und Schüler, deren Eltern im Kanton Freiburg wohnhaft sind und die mit Kostengutsprache der Direktion für Erziehung, Kultur
+und Sport eine ausserkantonale Schule besuchen.
 Art. 2
 Schulgeld – Eltern mit Wohnsitz im Kanton
 1
@@ -43,7 +43,13 @@ Eltern im Kanton Freiburg wohnhaft sind, beträgt das Schulgeld 375 Franken im J
 412.0.16
 
 Schulen der Sekundarstufe 2, Schulgeld – V
+2
 
+Für Schülerinnen und Schülern, deren Eltern im Kanton Freiburg wohnhaft
+sind und die mit Kostengutsprache der Direktion für Erziehung, Kultur und
+Sport eine ausserkantonale Schule besuchen, wird ein jährliches Schulgeld
+von 375 Franken für Bildungsgänge der Sekundarstufe 2 und von
+1200 Franken für Passerellen-Lehrgänge zwischen Sekundarstufe 2 und Tertiärstufe erhoben.
 Art. 3
 Schulgeld – Eltern mit Wohnsitz in einem Abkommenskanton
 1
@@ -72,6 +78,13 @@ Art. 5a
 Einschreibegebühr
 1
 Die Einschreibegebühr an den oben genannten Schulen beträgt 100 Franken.
+
+2
+
+412.0.16
+
+Schulen der Sekundarstufe 2, Schulgeld – V
+
 Art. 6
 Indexierung
 1
@@ -82,12 +95,6 @@ Art. 7
 Befreiung
 1
 Bei ausserordentlichen Umständen kann die Direktion für Erziehung, Kultur und Sport die vollständige oder teilweise Befreiung von der Schulgeldund/oder der Einschreibegebührpflicht gewähren.
-2
-
-412.0.16
-
-Schulen der Sekundarstufe 2, Schulgeld – V
-
 Art. 8
 Rechnung
 1
@@ -112,7 +119,6 @@ aufgenommen und im Sonderdruck herausgegeben.
 412.0.16
 
 Schulen der Sekundarstufe 2, Schulgeld – V
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 27.06.1995
@@ -138,6 +144,8 @@ Beschluss
 27.08.2013
 27.08.2013
 27.08.2013
+15.01.2019
+15.01.2019
 
 Berührtes Element
 Erlass
@@ -163,6 +171,8 @@ Art. 5a
 Art. 6
 Art. 7
 Art. 8
+Art. 1 Abs. 1
+Art. 2 Abs. 2
 
 Änderungstyp
 Grunderlass
@@ -188,6 +198,8 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+eingefügt
 
 Inkrafttreten
 01.09.1995
@@ -213,6 +225,8 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2019
+01.01.2019
 
 Quelle (ASF seit 2002)
 BL/AGS 1995 f 263 / d 264
@@ -238,6 +252,8 @@ BL/AGS 1995 f 263 / d 264
 2013_067
 2013_067
 2013_067
+2019_001
+2019_001
 
 Inkrafttreten
 01.09.1995
@@ -247,19 +263,17 @@ Inkrafttreten
 01.01.2003
 01.09.2004
 01.07.2008
+01.01.2019
 01.09.2004
 01.06.2010
 01.04.2012
 01.01.2014
+01.01.2019
 01.09.2004
 01.06.2010
 01.09.2004
 01.06.2010
 01.09.2004
-01.01.2014
-01.06.2010
-01.01.2014
-01.01.2003
 
 Quelle (ASF seit 2002)
 BL/AGS 1995 f 263 / d 264
@@ -269,19 +283,17 @@ BL/AGS 1995 f 263 / d 264
 2003_029
 2003_120
 2008_091
+2019_001
 2003_120
 2010_065
 2011_141
 2013_067
+2019_001
 2003_120
 2010_065
 2003_120
 2010_065
 2003_120
-2013_067
-2010_065
-2013_067
-2002_120
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -292,19 +304,17 @@ Art. 1
 Art. 1
 Art. 1
 Art. 1
+Art. 1 Abs. 1
 Art. 2
 Art. 2
 Art. 2
 Art. 2
+Art. 2 Abs. 2
 Art. 3
 Art. 3
 Art. 4
 Art. 4
 Art. 5
-Art. 5a
-Art. 6
-Art. 6
-Art. 7
 
 Änderungstyp
 Grunderlass
@@ -319,11 +329,9 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -336,19 +344,17 @@ Beschluss
 04.02.2003
 30.09.2003
 20.08.2008
+15.01.2019
 30.09.2003
 08.06.2010
 13.12.2011
 27.08.2013
+15.01.2019
 30.09.2003
 08.06.2010
 30.09.2003
 08.06.2010
 30.09.2003
-27.08.2013
-08.06.2010
-27.08.2013
-14.11.2002
 
 4
 
@@ -356,16 +362,28 @@ Beschluss
 
 Schulen der Sekundarstufe 2, Schulgeld – V
 Berührtes Element
+Art. 5a
+Art. 6
+Art. 6
+Art. 7
 Art. 7
 Art. 8
 Art. 8a
 
 Änderungstyp
+eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
 
 Beschluss
+27.08.2013
+08.06.2010
+27.08.2013
+14.11.2002
 27.08.2013
 27.08.2013
 08.06.2010
@@ -374,10 +392,18 @@ Beschluss
 
 Inkrafttreten
 01.01.2014
+01.06.2010
+01.01.2014
+01.01.2003
+01.01.2014
 01.01.2014
 01.06.2010
 
 Quelle (ASF seit 2002)
+2013_067
+2010_065
+2013_067
+2002_120
 2013_067
 2013_067
 2010_065
