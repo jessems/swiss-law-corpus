@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "831.2"
 title: "Sozialverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/831.2/versions/4696/show_as_json"
+version: "2019-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/831.2/versions/4803/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16394"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialverordnung
 
 (SV)
 
-Vom 29.10.2007 (Stand 01.01.2018)
+Vom 29.10.2007 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -792,6 +792,29 @@ Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der S
 
 <sup>3</sup> An die Kosten von Fahrten für Menschen mit Behinderungen mit zivilrechtlichem Wohnsitz im Kanton zwischen ihrem ausserkantonalen Wohnheim und dem Wohnort ihrer nächsten Angehörigen leistet der Kanton einen maximalen Beitrag von 500 Franken pro Monat. Das Departement regelt die Einzelheiten.
 
+## 4.6. Pflege\*
+
+###### § 91<sup>ter</sup>\* Daten zur Abrechnung ambulanter Pflegeleistungen
+
+<sup>1</sup> Die ambulanten Dienstleister stellen beim Einreichen der Abrechnungen über erbrachte Pflegeleistungen folgende Daten über die gepflegten Personen zu:
+
+- a) Name und Vorname;
+- b) Adresse am zivilrechtlichen Wohnsitz;
+- c) AHV-Nummer;
+- d) Anzahl verrechnete Stunden pro Leistungskategorie gemäss Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 1995[^23].
+
+<sup>2</sup> Wurden für verrechnete Leistungen gemäss KLV vonseiten der Krankenversicherer keine Beiträge ausgerichtet, sind diese in der nächstmöglichen Abrechnung gegenüber dem Departement zu deklarieren. Dieses kann Kontrollen durchführen.
+
+###### § 91<sup>quater</sup>\* Meldung von Aufenthalten ausserhalb des zivilrechtlichen Wohnsitzes
+
+<sup>1</sup> Bei Aufenthalten mit Pflegeversorgung ausserhalb des zivilrechtlichen Wohnsitzes haben die ambulanten Dienstleister folgende Daten über die gepflegte Person zu melden:
+
+- a) Name und Vorname;
+- b) Adresse am zivilrechtlichen Wohnsitz;
+- c) Adresse am Aufenthaltsort;
+- d) Zeitraum und voraussichtliche Dauer des Aufenthaltes;
+- e) ambulanter Dienstleister am Aufenthaltsort.
+
 # 5. Sozialhilfe
 
 ###### § 92 Amt für soziale Sicherheit
@@ -855,24 +878,24 @@ Für junge Erwachsene, welche mit eigenen Kindern zusammenleben, gelten die gena
 
 <sup>1</sup> Alle dieser Verordnung widersprechenden Bestimmungen sind aufgehoben, insbesondere:
 
-- a) die Verordnung über die Ehe- und Familienberatung vom 24. September 1991[^23];
-- b) die Vollzugsverordnung zum Gesetz über Vorschüsse für den Unterhalt von Kindern vom 16. November 1999[^24];
-- c) die Verordnung über die Verwendung des Alkoholzehntels vom 27. Juni 1939[^25];
-- d) die Pflegekinderverordnung vom 2. Juni 1987[^26];
-- e) die Verordnung über die vorläufige Einführung des neuen Obligationenrechts über die Miete und die nicht landwirtschaftliche Pacht vom 29. Mai 1990[^27];
-- f) die Verordnung über das Bestattungswesen vom 13. Juni 1969[^28];
-- g) die Verordnung zum Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung (VV AHV/IV-SO) vom 10. Juni 1997[^29];
-- h) die Verordnung über das Schiedsgericht in der Invalidenversicherung vom 29. September 1987[^30];
-- i) die Verordnung zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 7. Januar 1966[^31];
-- j) die Verordnung über die Prämienverbilligung in der Krankenversicherung vom 1. September 1997[^32];
-- k) die Verordnung zum Bundesgesetz über die Unfallversicherung vom 6. Dezember 1983[^33];
-- l) die Vollzugsverordnung zum Kinderzulagengesetz vom 12. Juni 1979[^34];
-- m) die Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung sowie zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (EG AVIG/AVG) vom 14. Dezember 2004[^35];
-- n) die Vollzugsverordnung zum Gesetz über die öffentliche Sozialhilfe vom 23. Oktober 1995[^36];
-- o) die Vollzugsverordnung zum Gesetz über die Staats- und Gemeindebeiträge an den Bau und Betrieb von Jugendheimen, Eingliederungszentren und Geschützten Werkstätten vom 5. Juli 1971[^37];
-- p) die Verordnung über die Jugendförderung vom 24. März 1992[^38];
-- q) die Verordnung über die Organisation der kantonalen Behindertendienste vom 13. Januar 1997[^39];
-- r) die Vollzugsverordnung zum Alters- und Pflegeheimgesetz vom 23. September 2002[^40].
+- a) die Verordnung über die Ehe- und Familienberatung vom 24. September 1991[^24];
+- b) die Vollzugsverordnung zum Gesetz über Vorschüsse für den Unterhalt von Kindern vom 16. November 1999[^25];
+- c) die Verordnung über die Verwendung des Alkoholzehntels vom 27. Juni 1939[^26];
+- d) die Pflegekinderverordnung vom 2. Juni 1987[^27];
+- e) die Verordnung über die vorläufige Einführung des neuen Obligationenrechts über die Miete und die nicht landwirtschaftliche Pacht vom 29. Mai 1990[^28];
+- f) die Verordnung über das Bestattungswesen vom 13. Juni 1969[^29];
+- g) die Verordnung zum Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung (VV AHV/IV-SO) vom 10. Juni 1997[^30];
+- h) die Verordnung über das Schiedsgericht in der Invalidenversicherung vom 29. September 1987[^31];
+- i) die Verordnung zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 7. Januar 1966[^32];
+- j) die Verordnung über die Prämienverbilligung in der Krankenversicherung vom 1. September 1997[^33];
+- k) die Verordnung zum Bundesgesetz über die Unfallversicherung vom 6. Dezember 1983[^34];
+- l) die Vollzugsverordnung zum Kinderzulagengesetz vom 12. Juni 1979[^35];
+- m) die Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung sowie zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (EG AVIG/AVG) vom 14. Dezember 2004[^36];
+- n) die Vollzugsverordnung zum Gesetz über die öffentliche Sozialhilfe vom 23. Oktober 1995[^37];
+- o) die Vollzugsverordnung zum Gesetz über die Staats- und Gemeindebeiträge an den Bau und Betrieb von Jugendheimen, Eingliederungszentren und Geschützten Werkstätten vom 5. Juli 1971[^38];
+- p) die Verordnung über die Jugendförderung vom 24. März 1992[^39];
+- q) die Verordnung über die Organisation der kantonalen Behindertendienste vom 13. Januar 1997[^40];
+- r) die Vollzugsverordnung zum Alters- und Pflegeheimgesetz vom 23. September 2002[^41].
 
 ###### § 98 Übergangsbestimmungen 1. Private Familienausgleichskassen (§ 20)
 
@@ -1001,6 +1024,9 @@ GS 102, 237
 | 19.09.2017 | 01.01.2018 | § 3<sup>bis</sup> | eingefügt | GS 2017, 43 |
 | 19.09.2017 | 01.01.2018 | § 3<sup>ter</sup> | eingefügt | GS 2017, 43 |
 | 19.09.2017 | 01.01.2018 | § 3<sup>quater</sup> | eingefügt | GS 2017, 43 |
+| 04.12.2018 | 01.01.2019 | Titel 4.6. | eingefügt | GS 2018, 27 |
+| 04.12.2018 | 01.01.2019 | § 91<sup>ter</sup> | eingefügt | GS 2018, 27 |
+| 04.12.2018 | 01.01.2019 | § 91<sup>quater</sup> | eingefügt | GS 2018, 27 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1071,6 +1097,9 @@ GS 102, 237
 | § 70 Abs. 2 | 31.10.2011 | 01.01.2012 | geändert | GS 2011, 54 |
 | Titel 4.5. | 05.01.2010 | 01.04.2010 | eingefügt | - |
 | § 91<sup>bis</sup> | 05.01.2010 | 01.04.2010 | eingefügt | - |
+| Titel 4.6. | 04.12.2018 | 01.01.2019 | eingefügt | GS 2018, 27 |
+| § 91<sup>ter</sup> | 04.12.2018 | 01.01.2019 | eingefügt | GS 2018, 27 |
+| § 91<sup>quater</sup> | 04.12.2018 | 01.01.2019 | eingefügt | GS 2018, 27 |
 | § 93 | 16.09.2014 | 01.01.2015 | Sachüberschrift geändert | GS 2014, 41 |
 | § 93 Abs. 1 | 16.09.2014 | 01.01.2015 | geändert | GS 2014, 41 |
 | § 93 Abs. 1, a) | 16.09.2014 | 01.01.2015 | geändert | GS 2014, 41 |
@@ -1119,21 +1148,22 @@ GS 102, 237
 [^20]: BGS 831.1.
 [^21]: SR 220.
 [^22]: SR 221.213.11.
-[^23]: GS 92, 223 (BGS 212.217).
-[^24]: GS 94, 960 (BGS 212.222.1).
-[^25]: GS 74, 545 (BGS 212.233.12).
-[^26]: GS 90, 875 (BGS 121.239).
-[^27]: GS 91, 657 (BGS 212.575).
-[^28]: GS 84, 304 (BGS 512.61).
-[^29]: GS 94, 154 (BGS 831.12).
-[^30]: GS 90, 988 (BGS 831.25).
-[^31]: GS 83, 265 (BGS 831.32).
-[^32]: GS 94, 222 (BGS 832.213).
-[^33]: GS 89, 387 (BGS 832.32).
-[^34]: GS 88, 130 (BGS 833.12).
-[^35]: GS 99, 235 (BGS 834.13).
-[^36]: GS 93, 808 (BGS 835.222).
-[^37]: GS 85, 626 (BGS 837.12).
-[^38]: GS 92, 436 (BGS 837.23).
-[^39]: GS 94, 8 (BGS 837.41).
-[^40]: GS 97, 244 (BGS 838.12).
+[^23]: SR 832.112.31.
+[^24]: GS 92, 223 (BGS 212.217).
+[^25]: GS 94, 960 (BGS 212.222.1).
+[^26]: GS 74, 545 (BGS 212.233.12).
+[^27]: GS 90, 875 (BGS 121.239).
+[^28]: GS 91, 657 (BGS 212.575).
+[^29]: GS 84, 304 (BGS 512.61).
+[^30]: GS 94, 154 (BGS 831.12).
+[^31]: GS 90, 988 (BGS 831.25).
+[^32]: GS 83, 265 (BGS 831.32).
+[^33]: GS 94, 222 (BGS 832.213).
+[^34]: GS 89, 387 (BGS 832.32).
+[^35]: GS 88, 130 (BGS 833.12).
+[^36]: GS 99, 235 (BGS 834.13).
+[^37]: GS 93, 808 (BGS 835.222).
+[^38]: GS 85, 626 (BGS 837.12).
+[^39]: GS 92, 436 (BGS 837.23).
+[^40]: GS 94, 8 (BGS 837.41).
+[^41]: GS 97, 244 (BGS 838.12).
