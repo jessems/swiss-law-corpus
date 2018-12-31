@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/792"
 title: "Ordonnance du 7 novembre 2007 sur la péréquation financière et la compensation des charges (OPFCC)"
 short: "OPFCC"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/792/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-792-20180101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/792/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-792-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et la compensation des charges
 613.21
 
 (OPFCC)
-du 7 novembre 2007 (Etat le 1er janvier 2018)
+du 7 novembre 2007 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral,
 vu la loi fédérale du 3 octobre 2003 sur la péréquation financière et la compensation
@@ -106,11 +106,10 @@ multiplié par le facteur 100, de la division du potentiel de ressources du cant
 habitant par le potentiel de ressources de la Suisse par habitant.
 2 …3
 3 L’indice suisse des ressources équivaut à 100 points.
-
 4 Les cantons dont l’indice des ressources dépasse la valeur de 100 sont réputés
+
 cantons à fort potentiel de ressources. Les autres cantons sont réputés cantons à
 faible potentiel de ressources.
-
 Art. 5
 
 Recettes fiscales et taux fiscal standardisés
@@ -119,7 +118,6 @@ Recettes fiscales et taux fiscal standardisés
 
 ressources entrant en ligne de compte des cantons. Ils résultent de l’application d’un
 taux fiscal proportionnel uniforme (taux fiscal standardisé) sur le potentiel de ressources.4
-
 2 Les recettes fiscales standardisées de la Suisse comprennent:5
 
 a.
@@ -163,8 +161,9 @@ Péréquation financière et compensation des charges. O
 4 L’indice des recettes fiscales standardisées par habitant est égal à l’indice des
 
 ressources.
+5 Le
 
-5 Le calcul des recettes fiscales standardisées et le taux fiscal standardisé sont
+calcul des recettes fiscales standardisées et le taux fiscal standardisé sont
 déterminés à l’annexe 1.8
 
 Section 2
@@ -178,14 +177,12 @@ Base de calcul applicable aux personnes physiques
 1 Le revenu déterminant d’une personne physique assujettie est égal à son revenu
 
 imposable au sens de la LIFD9, déduction faite d’une franchise uniforme.
-
 2 La franchise correspond au seuil d’imposition des couples selon l’art. 214, al. 2 et
 
 3, LIFD d’une année de calcul donnée.
-
 3 Lorsque le revenu imposable d’une personne assujettie est inférieur à la franchise,
-son revenu déterminant est nul.
 
+son revenu déterminant est nul.
 Art. 7
 
 Base de calcul applicable aux cantons
@@ -267,7 +264,6 @@ Base de calcul
 1 La fortune déterminante des personnes physiques est calculée à partir de l’assiette
 
 fiscale de l’impôt cantonal sur la fortune.
-
 2 Le calcul comprend:
 
 a.
@@ -319,11 +315,10 @@ Péréquation financière et compensation des charges. O
 
 3 …16
 4 Le facteur de pondération alpha est fixé pour une période péréquative de quatre ans
-
 conformément à l’art. 5, al. 1, PFCC.
+5 Le Département fédéral des finances (DFF) édicte des instructions sur les modali-
 
-5 Le Département fédéral des finances (DFF) édicte des instructions sur les modalités de calcul et les données à utiliser.
-
+tés de calcul et les données à utiliser.
 Art. 14
 
 Fortune déterminante des personnes physiques des cantons
@@ -341,7 +336,6 @@ Base de calcul applicable aux personnes morales
 
 bénéfice net imposable au sens de l’art. 58 LIFD17, déduction faite du rendement net
 des participations au sens de la LIFD.
-
 2 Lorsque le rendement net des participations est supérieur au bénéfice net impo-
 
 sable, le bénéfice déterminant est nul.
@@ -408,6 +402,7 @@ Calcul des facteurs bêta
 l’art. 28, al. 2 à 4, LHID20. Les facteurs bêta figurent à l’annexe 6.
 2 Les facteurs bêta sont identiques pour tous les cantons.
 3 Les facteurs bêta sont fixés pour une période péréquative de quatre ans. Ils sont
+
 établis sur la base des chiffres des années de calcul de la période péréquative antérieure.
 4 Les facteurs bêta sont la somme d’un facteur de base et d’un facteur de majoration.
 5 Dans le cas des personnes morales jouissant d’un statut fiscal spécial et faisant
@@ -415,10 +410,9 @@ l’art. 28, al. 2 à 4, LHID20. Les facteurs bêta figurent à l’annexe 6.
 l’objet d’une taxation non définitive, le facteur bêta est égal à 1, sauf si la qualité des
 données provisoires fournies est équivalente à celle des données définitives après
 taxation.21
-
 6 La qualité des données provisoires est équivalente à celle des données définitives
-si, au moment de la collecte des données d’une année de calcul, les revenus imposables selon l’art. 17 sont connus sur la base de la déclaration d’impôt.22
 
+si, au moment de la collecte des données d’une année de calcul, les revenus imposables selon l’art. 17 sont connus sur la base de la déclaration d’impôt.22
 Art. 20
 
 Facteur de base et facteur de majoration
@@ -474,8 +468,8 @@ Répartitions fiscales déterminantes
 
 Art. 21
 1 Le montant de la répartition fiscale déterminante attribué à chaque canton figure à
-l’annexe 7. Il est équivalent au solde pondéré:
 
+l’annexe 7. Il est équivalent au solde pondéré:
 a.
 
 de la somme des bonifications de l’impôt fédéral direct qui ont été comptabilisées en sa faveur dans d’autres cantons durant les années de calcul; et
@@ -509,7 +503,6 @@ Contribution de la Confédération
 1 La Confédération verse pour la première année d’une période quadriennale une
 
 contribution de base à la péréquation des ressources fixée par l’Assemblée fédérale.
-
 2 Le Conseil fédéral adapte, pour chacune des trois années qui suivent, la contribu-
 
 tion de la Confédération en fonction de l’évolution du potentiel de ressources de la
@@ -532,7 +525,6 @@ Part totale des cantons à fort potentiel de ressources
 
 année d’une période quadriennale est égale à la contribution de base à la péréquation
 des ressources, fixée par l’Assemblée fédérale.
-
 2 Le Conseil fédéral adapte, pour chacune des trois années qui suivent, la part des
 
 cantons ayant un fort potentiel de ressources durant l’année concernée, en fonction
@@ -550,7 +542,6 @@ Contributions des cantons à fort potentiel de ressources
 
 tionnelle à l’écart qui sépare son indice des ressources et l’indice des ressources de
 l’ensemble de la Suisse.
-
 2 Les contributions sont calculées conformément à l’annexe 8.
 
 Art. 26
@@ -559,10 +550,8 @@ Contributions versées aux cantons à faible potentiel de ressources
 (répartition)
 
 1 La contribution par habitant versée à un canton à faible potentiel de ressources
-
 augmente progressivement en fonction de l’écart qui sépare l’indice des ressources
 de l’ensemble de la Suisse et son indice des ressources.
-
 2 L’augmentation progressive de la contribution est fixée de sorte que:
 
 a.
@@ -577,6 +566,7 @@ habitant auxquelles s’ajoute la contribution par habitant versée au titre de 
 péréquation des ressources, ne soit pas modifié.
 
 3 Les montants des contributions versés aux cantons à faible potentiel de ressources
+
 sont calculés conformément à l’annexe 9.
 
 8
@@ -659,16 +649,15 @@ Indice des charges et charges excessives déterminantes
 1 Un indice des charges ainsi que les charges excessives déterminantes de chaque
 
 canton sont calculés pour chaque indicateur.
-
 2 L’indice des charges d’un canton est égal au résultat, multiplié par le facteur 100,
 
 de la division de la valeur de l’indicateur du canton par la valeur de l’indicateur de
 l’ensemble de la Suisse. Il est arrondi au premier chiffre après la virgule.
-
 3 L’indice des charges de l’ensemble de la Suisse équivaut à 100 points.
-4 Les charges excessives déterminantes d’un canton sont égales à la différence
-pondérée entre son indice des charges et celui de l’ensemble de la Suisse. Les pondérations diffèrent selon l’indicateur utilisé et sont les suivantes:
+4 Les
 
+charges excessives déterminantes d’un canton sont égales à la différence
+pondérée entre son indice des charges et celui de l’ensemble de la Suisse. Les pondérations diffèrent selon l’indicateur utilisé et sont les suivantes:
 a.30 pour l’altitude: la population résidante permanente du canton vivant à plus
 de 800 mètres d’altitude;
 b.
@@ -696,6 +685,7 @@ Détermination
 
 montant total de la compensation des charges dues à des facteurs géo-topographiques est égal à la contribution de base fixée par l’Assemblée fédérale.
 2 Le Conseil fédéral adapte, pour chacune des trois années qui suivent, le montant de
+
 la compensation en fonction du taux de croissance de l’indice national des prix à la
 consommation.
 3 Il procède également à cette adaptation pour la cinquième et la sixième année, si
@@ -793,9 +783,10 @@ RS 431.012.1
 11
 
 613.21
-a.
 
 Péréquation financière
+
+a.
 
 l’aide sociale liée à la situation économique selon les lois cantonales sur
 l’aide sociale;
@@ -844,7 +835,6 @@ Indice des charges et charges excessives déterminantes
 pondération pour former un seul indice des charges. Les pondérations sont fixées à
 l’aide d’une analyse en composantes principales et réexaminées chaque année. Le
 calcul est réglé à l’annexe 13.
-
 2 L’indice des charges d’un canton est arrondi au troisième chiffre après la virgule.
 3 L’indice des charges d’un canton sert au calcul d’un coefficient de charges par
 
@@ -916,12 +906,12 @@ standardisés. Le calcul est réglé à l’annexe 14.
 
 des charges de ses communes. La population résidante permanente des communes
 sert de facteur de pondération. L’indice des charges du canton est arrondi au troisième chiffre après la virgule.
-
 3 L’indice des charges d’un canton sert au calcul d’un coefficient de charges par
 
 habitant du canton. Ce coefficient est égal à la différence entre l’indice des charges
 du canton et celui du canton présentant l’indice le plus faible.
 4 Les charges excessives déterminantes des villes-centres supportées par un canton
+
 sont égales à la différence, pondérée par la population résidante permanente, entre
 les charges par habitant de ce canton et la moyenne correspondante des charges par
 habitant de l’ensemble des cantons. Lorsqu’un canton présente des charges par
@@ -955,7 +945,6 @@ Péréquation financière
 
 la compensation en fonction du taux de croissance de l’indice national des prix à la
 consommation.
-
 3 Il procède également à cette adaptation pour la cinquième et la sixième année, si
 
 l’arrêté fédéral prévu à l’art. 9, al. 1, PFCC n’entre pas en vigueur comme prévu.
@@ -982,7 +971,6 @@ Contributions allouées aux cantons
 
 structure de la population et des villes-centres sont proportionnelles à sa part dans
 l’ensemble des charges excessives des cantons.
-
 2 Les montants des contributions allouées aux cantons figurent à l’annexe 15.
 
 Titre 3
@@ -1028,7 +1016,6 @@ Péréquation financière et compensation des charges. O
 
 inexploitables, l’Office fédéral de la statistique (OFS) procède aux corrections ou
 estimations requises avec le concours de l’AFF.
-
 3 Les constatations relatives à la qualité des données et les mesures prises sont
 
 communiquées au canton concerné et à la Conférence des directeurs cantonaux des
@@ -1040,8 +1027,7 @@ Correction rétroactive des paiements compensatoires
 
 1 Les paiements compensatoires sont corrigés rétroactivement si l’erreur constatée
 
-par habitant dans un canton représente au moins 0,17 % du potentiel de ressources
-moyen par habitant de la Suisse (montant minimal).
+desdits paiements par habitant dans un canton représente au moins 0,17 % du potentiel de ressources moyen par habitant de la Suisse (montant minimal).43
 2 Le calcul du montant minimal s’effectue sur la base du potentiel de ressources de
 
 l’année de référence concernée par l’erreur.
@@ -1079,17 +1065,17 @@ de deux représentants des cantons à fort potentiel de ressources et des canton
 
 canton subissant des charges excessives dues à des facteurs géo-topographiques et
 d’un canton subissant des charges excessives dues à des facteurs socio-démographiques.
-
 4 Le Contrôle fédéral des finances est représenté au sein du groupe technique par un
 
 observateur.
-5 Le secrétaire de la Conférence des directeurs cantonaux des finances siège au sein
 
-du groupe technique en tant qu’observateur.
 42
+43
 
 Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 5823).
+Nouvelle teneur selon le ch. I de l’O du 7 nov. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4653).
 
 15
 
@@ -1097,6 +1083,9 @@ Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 
 
 Péréquation financière
 
+5 Le secrétaire de la Conférence des directeurs cantonaux des finances siège au sein
+
+du groupe technique en tant qu’observateur.
 6 Le groupe technique est dirigé par un représentant des cantons selon l’al. 2, let. c.
 7 L’AFF assure le secrétariat.
 
@@ -1161,7 +1150,6 @@ des cantons à fort potentiel de ressources dans la péréquation horizontale de
 2 Il peut contenir des recommandations portant sur le réexamen des bases de calcul
 
 de la péréquation des ressources et de la compensation des charges.
-
 16
 
 Péréquation financière et compensation des charges. O
@@ -1172,12 +1160,12 @@ Péréquation financière et compensation des charges. O
 
 intercantonale assortie d’une compensation des charges au sens de l’art. 18, al. 3,
 PFCC en relation avec l’art. 11 PFCC.
-
 4 Le
 
 rapport sur l’évaluation de l’efficacité est basé notamment, s’agissant de
 l’évaluation des buts, sur les critères figurant à l’annexe 17; il tient compte des
 normes reconnues en matière d’évaluation.
+
 5 Il signale les opinions divergentes exprimées au sein du groupe technique.
 
 Art. 47
@@ -1253,7 +1241,7 @@ Les facteurs bêta de la première période quadriennale selon l’art. 5, al. 1
 s’élèvent à:
 a.
 
-2,4 % pour les personnes morales au sens de l’art. 28, al. 2, LHID43;
+2,4 % pour les personnes morales au sens de l’art. 28, al. 2, LHID44;
 
 b.
 
@@ -1263,7 +1251,7 @@ c.
 
 17,0 % pour les personnes morales au sens de l’art. 28, al. 4, LHID.
 
-Art. 5444
+Art. 5445
 
 Section 2
 
@@ -1282,23 +1270,23 @@ des tâches entre la Confédération et les cantons (RPT).
 tion des charges financières nettes de la Confédération et des cantons découlant,
 pour la moyenne des années 2004 et 2005:
 
-43
 44
 45
 46
+47
 
 18
 
 a.
 
 de l’arrêté fédéral du 3 octobre 2003 concernant la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons45,
+financière et de la répartition des tâches entre la Confédération et les cantons46,
 
 b.
 
 de la loi fédérale du 6 octobre 2006 concernant l’adoption et la modification
 d’actes dans le cadre de la réforme de la péréquation financière et de la
-répartition des tâches entre la Confédération et les cantons46, et
+répartition des tâches entre la Confédération et les cantons47, et
 
 RS 642.14
 Abrogé par le ch. I de l’O du 4 nov. 2015, avec effet au 1er janv. 2016 (RO 2015 4753).
@@ -1326,7 +1314,6 @@ exprimée en pourcentage de ses recettes fiscales standardisées, soit au moins 
 
 les années 2004 et 2005 et du montant total disponible pour la compensation des cas
 de rigueur. Elle est calculée selon l’annexe 18.
-
 3 Les cantons pour lesquels la moyenne de l’indice de ressources pour les années
 
 2004 et 2005 est inférieure à 100 points et dont l’allégement net dans le bilan global
@@ -1335,6 +1322,7 @@ reçoivent pour les années 2008 à 2015 une contribution égale à la différen
 l’allégement net et la valeur limite (annexe 18). Les autres cantons ne reçoivent
 aucune contribution.
 4 Dès la neuvième année à compter de l’entrée en vigueur de la présente ordonnance,
+
 la contribution diminue chaque année de 5 % du montant initial.
 5 Un canton perd son droit à la compensation des cas de rigueur dès l’année de
 
@@ -1361,10 +1349,10 @@ Abrogation du droit en vigueur
 Les ordonnances suivantes sont abrogées:
 1.
 
-47
+48
 
 ordonnance du 21 décembre 1973 réglant l’échelonnement des subventions
-fédérales d’après la capacité financière des cantons47;
+fédérales d’après la capacité financière des cantons48;
 
 [RO 1974 146]
 
@@ -1378,12 +1366,12 @@ Art. 59
 Péréquation financière
 
 ordonnance du 27 novembre 1989 réglant la péréquation financière au
-moyen de la quote-part cantonale au produit de l’impôt fédéral direct48.
+moyen de la quote-part cantonale au produit de l’impôt fédéral direct49.
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-48
+49
 
 20
 
@@ -1393,7 +1381,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2008.
 
 Péréquation financière et compensation des charges. O
 
-Annexe 149
+Annexe 150
 (art. 1 à 5)
 
 Potentiel de ressources et recettes fiscales standardisées
@@ -1401,7 +1389,7 @@ Potentiel de ressources et recettes fiscales standardisées
 
 Potentiel de ressources
 
-Valeurs cantonales pour l’année de référence 2018
+Valeurs cantonales pour l’année de référence 2019
 Canton
 
 Zurich
@@ -1428,127 +1416,132 @@ Tessin
 Vaud
 Valais
 Neuchâtel
-
-49
+Genève
+50
 
 Potentiel de ressources
 Population
-en 2018 résidante permanente et
+en 2019 résidante permanente et
 (en milliers de francs) non permanente moyenne
-(moyenne 2012 à 2014)
+(moyenne 2013 à 2015)
 
-56 708 054
-24 898 074
-11 537 456
-813 674
-8 621 432
-1 239 751
-2 213 982
-940 719
-9 572 876
-7 771 684
-6 449 333
-9 458 189
-8 883 519
-2 426 578
-1 518 895
-444 900
-12 861 746
-5 562 262
-17 896 771
-6 780 948
-11 117 136
-24 697 059
-7 321 720
-5 494 471
+58 824 312
+26 129 799
+11 852 700
+859 728
+8 908 389
+1 488 219
+2 273 344
+965 386
+10 072 084
+8 132 290
+6 504 822
+9 720 874
+9 170 591
+2 466 623
+1 555 073
+476 003
+13 194 346
+5 712 466
+18 236 644
+6 972 062
+11 459 269
+25 648 429
+7 509 537
+5 431 722
+23 351 807
 
-1 430 939
-1 004 930
-391 300
-36 220
-151 974
-36 739
-42 054
-40 108
-118 958
-296 596
-262 250
-191 715
-279 282
-79 136
-53 859
-15 838
-492 934
-202 875
-636 686
-260 478
-346 333
-752 043
-332 645
-176 864
+1 450 187
+1 013 157
+395 832
+36 425
+153 538
+37 045
+42 344
+40 284
+120 816
+302 305
+264 773
+193 220
+281 425
+79 926
+54 176
+15 916
+497 213
+203 696
+646 231
+264 242
+350 414
+764 900
+337 517
+178 204
+477 338
 
 Potentiel de
 ressources par
-habitant en 2018
+habitant en 2019
 (en francs)
 
 Indice des
 ressources
-2018
+2019
 
-39 630
-24 776
-29 485
-22 465
-56 730
-33 745
-52 647
-23 455
-80 473
-26 203
-24 592
-49 335
-31 808
-30 663
-28 201
-28 090
-26 092
-27 417
-28 109
-26 033
-32 100
-32 840
-22 011
-31 066
+40 563
+25 790
+29 944
+23 603
+58 021
+40 173
+53 688
+23 965
+83 367
+26 901
+24 568
+50 310
+32 586
+30 861
+28 704
+29 908
+26 537
+28 044
+28 220
+26 385
+32 702
+33 532
+22 249
+30 480
+48 921
 
-120.2
-75.2
-89.5
-68.2
-172.1
-102.4
-159.7
+120.5
+76.6
+89.0
+70.1
+172.4
+119.3
+159.5
 71.2
-244.1
-79.5
-74.6
-149.7
-96.5
-93.0
-85.6
-85.2
-79.2
-83.2
+247.7
+79.9
+73.0
+149.5
+96.8
+91.7
 85.3
-79.0
-97.4
+88.8
+78.8
+83.3
+83.8
+78.4
+97.1
 99.6
-66.8
-94.3
+66.1
+90.5
+145.3
 
 Nouvelle teneur selon le ch. I 1 de l’O du 5 nov. 2014 (RO 2014 3825). Mise à jour selon
 le ch. II al. 2 de l’O du 4 nov. 2015 (RO 2015 4753), le ch. I 2 des O du 2 nov. 2016
-(RO 2016 3819) et du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6287).
+(RO 2016 3819), du 15 nov. 2017 (RO 2017 6287) et le ch. II al. 2 de l’O du 7 nov. 2018,
+en vigueur depuis le 1er janv. 2019 (RO 2018 4653).
 
 21
 
@@ -1560,45 +1553,39 @@ Canton
 
 Potentiel de ressources
 Population
-en 2018 résidante permanente et
+en 2019 résidante permanente et
 (en milliers de francs) non permanente moyenne
-(moyenne 2012 à 2014)
+(moyenne 2013 à 2015)
+
+Jura
+Tous les cantons
+
+2.
 
 Potentiel de
 ressources par
-habitant en 2018
+habitant en 2019
 (en francs)
 
 Indice des
 ressources
-2018
+2019
 
-Genève
-Jura
+1 589 731
 
-22 672 980
-1 559 633
+72 395
 
-470 812
-71 776
+21 959
 
-48 157
-21 729
+65.2
 
-146.1
-65.9
+278 506 249
 
-Tous les cantons
+8 273 516
 
-269 463 841
-
-8 175 340
-
-32 961
+33 662
 
 100.0
-
-2.
 
 Recettes fiscales standardisées
 
@@ -1609,8 +1596,8 @@ somme entre d’une part les recettes fiscales totales des cantons et des commun
 diminuées des pertes sur débiteurs et d’autre part le produit de l’impôt fédéral direct
 revenant aux cantons (17 %).
 Le taux fiscal standardisé est identique pour tous les cantons et se base sur le potentiel de ressources et les recettes fiscales de l’ensemble des cantons.
-Valeur du taux fiscal standardisé pour l’année de référence 2018
-Taux fiscal standardisé pour l’année de référence 2018 = 26,3 %
+Valeur du taux fiscal standardisé pour l’année de référence 2019
+Taux fiscal standardisé pour l’année de référence 2019 = 26,1 %
 
 22
 
@@ -1618,16 +1605,16 @@ Taux fiscal standardisé pour l’année de référence 2018 = 26,3 %
 
 Péréquation financière et compensation des charges. O
 
-Annexe 250
+Annexe 251
 (art. 7)
 
 Revenu déterminant des personnes physiques
-Valeurs cantonales pour l’année de référence 2018
-(années de calcul 2012, 2013 et 2014)
+Valeurs cantonales pour l’année de référence 2019
+(années de calcul 2013, 2014 et 2015)
 Canton
 
 Revenu déterminant des personnes physiques
-en 2018 (en milliers de francs)
+en 2019 (en milliers de francs)
 
 Zurich
 Berne
@@ -1656,41 +1643,41 @@ Neuchâtel
 Genève
 Jura
 
-35 825 414
-16 172 049
-6 878 007
-488 746
-5 676 885
-753 796
-1 280 854
-590 542
-4 717 949
-4 800 964
-4 591 088
-4 716 572
-6 529 820
-1 301 685
-935 578
-284 697
-7 683 891
-3 337 072
-12 052 504
-4 435 820
-6 500 794
-16 131 759
-4 823 338
-2 781 656
-12 775 344
-930 907
+36 936 030
+16 610 647
+7 092 449
+508 236
+5 749 853
+982 498
+1 304 161
+605 989
+4 794 582
+4 985 628
+4 704 389
+4 876 255
+6 716 428
+1 341 095
+956 923
+302 186
+7 893 638
+3 400 019
+12 313 742
+4 602 970
+6 666 702
+16 561 211
+4 928 190
+2 844 225
+13 243 007
+958 885
 
 Tous les cantons
 
-166 997 732
+171 879 940
 
-50
+51
 
-Nouvelle teneur selon le ch. I 1 de l’O du 15 nov. 2017, en vigueur depuis le
-1er janv. 2018 (RO 2017 6287).
+Nouvelle teneur selon le ch. II al. 1 de l’O du 7 nov. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 4653).
 
 23
 
@@ -1698,7 +1685,7 @@ Nouvelle teneur selon le ch. I 1 de l’O du 15 nov. 2017, en vigueur depuis le
 
 Péréquation financière
 
-Annexe 351
+Annexe 352
 (art. 9 et 10)
 
 Revenu déterminant pour l’imposition à la source
@@ -1708,8 +1695,7 @@ Définition des variables et des paramètres
 
 BQA
 
-Revenu brut moyen des étrangers résidants et des conseils d’administration
-étrangers au cours des années de calcul
+Revenu brut moyen des étrangers résidants et des conseillers d’administration étrangers au cours des années de calcul
 
 BQB
 
@@ -1762,32 +1748,30 @@ Berne, Soleure, Bâle-Ville, Bâle-Campagne, Vaud, Valais et Neuchâtel
 
 TG
 
-Part des recettes fiscales brutes provenant des frontaliers partiellement
-assujettis qui est rétrocédée à l’Italie en vertu de l’art. 14a CDI-I et de
-l’accord conclu par les cantons des Grisons, du Tessin et du Valais avec
-l’Italie
+Part des recettes fiscales brutes provenant des frontaliers assujettis de façon
+limitée qui est rétrocédée à l’Italie en vertu de l’art. 14a CDI-I et de l’accord
+conclu par les cantons des Grisons, du Tessin et du Valais avec l’Italie
 
 SSTV Taux fiscal standardisé pour l’année précédant l’année de référence
-
-51
-
-24
-
-Nouvelle teneur selon le ch. II de l’O du 16 nov. 2011 (RO 2011 5823). Mise à jour selon
-le ch. I 2 des O du 2 nov. 2016 (RO 2016 3819) et du 15 nov. 2017, en vigueur depuis le
-1er janv. 2018 (RO 2017 6287).
-
-Péréquation financière et compensation des charges. O
-
-613.21
-
 γ
 
 Facteur gamma: rapport arrondi à trois décimales entre le revenu moyen
 déterminant des personnes physiques de Suisse et le revenu primaire moyen
 des ménages privés de Suisse pour les années de calcul
 
+52
+
+Nouvelle teneur selon le ch. II de l’O du 16 nov. 2011 (RO 2011 5823). Mise à jour selon
+le ch. I 2 des O du 2 nov. 2016 (RO 2016 3819), du 15 nov. 2017 (RO 2017 6287) et le
+ch. II al. 2 de l’O du 7 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4653).
+
+24
+
+Péréquation financière et compensation des charges. O
+
 δ
+
+613.21
 
 Facteur delta: facteur utilisé pour pondérer les paramètres BQB, BQC, BQD,
 BQE, BQF et BQG
@@ -1799,53 +1783,54 @@ Formules de calcul
 (1)
 
 Revenu déterminant pour l’imposition à la source des étrangers résidants et
-des conseils d’administration étrangers d’un canton:
+des conseillers d’administration étrangers d’un canton:
 γ · BQA
 
 (2)
 
 Revenu déterminant pour l’imposition à la source des frontaliers d’un canton
 assujettis de façon illimitée:
-γ · δ ·BQB
 
 (3)
 
 Revenu déterminant pour l’imposition à la source des frontaliers autrichiens
 assujettis de façon limitée:
 
-(1 − TC) ⋅ γ ⋅ δ ⋅ BQC
+γ · δ ·BQB
+
+1  TC      BQC
 (4)
 
 Revenu déterminant pour l’imposition à la source des frontaliers allemands
 assujettis de façon limitée:
 
 TD
-⋅ δ ⋅ BQD
+   BQD
 SSTV
 (5)
 
 Revenu déterminant pour l’imposition à la source des frontaliers français
 assujettis de façon limitée et imposés par le canton de Genève:
 
-γ ⋅ δ ⋅ BQE −
+    BQE 
 (6)
 
 TE
-⋅ δ ⋅ BQE
+   BQE
 SSTV
 
 Revenu déterminant pour l’imposition à la source des frontaliers français
 assujettis de façon limitée et imposés par la France:
 
 TF
-⋅ δ ⋅ BQF
+   BQF
 SSTV
 (7)
 
 Revenu déterminant pour l’imposition à la source des frontaliers italiens
 assujettis de façon limitée:
 
-(1 − TG)⋅ γ ⋅ δ ⋅ BQG
+1  TG     BQG
 
 25
 
@@ -1855,15 +1840,15 @@ assujettis de façon limitée:
 
 Péréquation financière
 
-Valeur des paramètres pour l’année de référence 2018
+Valeur des paramètres pour l’année de référence 2019
 
 Paramètre
 
 Valeur
 
-γ2012
 γ2013
 γ2014
+γ2015
 δ
 SSTV
 TC
@@ -1872,11 +1857,11 @@ TE
 TF
 TG
 
-0.352
-0.354
-0.361
-0.75
-0.266
+0.357
+0.363
+0.368
+0.750
+0.263
 0.125
 0.045
 0.035
@@ -1891,11 +1876,11 @@ Le revenu déterminant pour l’imposition à la source est composé du revenu d
 étrangers résidants et des membres étrangers de conseils d’administration (BQA), du
 revenu des frontaliers assujettis de façon illimitée (BQB) ainsi que du revenu des
 frontaliers assujettis de façon limitée (BQC, BQD, BQE, BQF et BQG).
-Sont enregistrés les revenus bruts correspondants. Le facteur γ sert à convertir les
+Sont enregistrés les revenus bruts correspondants. Le facteur  sert à convertir les
 revenus bruts en une valeur comparable au revenu imposable. Dans le cas des étrangers résidants et des membres étrangers de conseils d'administration, il suffit pour
 obtenir le revenu déterminant de multiplier les revenus bruts correspondants par le
-facteur γ [formule de calcul (1)].
-Les salaires bruts des frontaliers ne sont plus seulement pondérés par le facteur γ,
+facteur  [formule de calcul (1)].
+Les salaires bruts des frontaliers ne sont plus seulement pondérés par le facteur ,
 mais également par le facteur δ, qui s'élève à 0,75. Par conséquent, ces salaires
 pondérés par le facteur δ ne sont pris en compte qu'à raison de 75 % dans le calcul
 des revenus déterminants imposés à la source. Cela vaut pour toutes les catégories
@@ -1903,7 +1888,7 @@ de frontaliers.
 –
 
 Formule (2), frontaliers assujettis de façon illimitée: le revenu imposable
-déterminant est calculé selon la formule γ ⋅ δ . BQB.
+déterminant est calculé selon la formule γ  δ . BQB.
 
 Les formules de calcul (3) à (7) servent à convertir les revenus de frontaliers imposables de façon limitée sur la base des conventions de double imposition correspondantes conclues avec l’Autriche, l’Allemagne, la France et l’Italie.
 
@@ -1913,14 +1898,14 @@ Les formules de calcul (3) à (7) servent à convertir les revenus de frontalier
 
 Formule (3), frontaliers autrichiens: les revenus bruts sont imposés par la
 Suisse, qui rétrocède à l’Autriche 12,5 % de ses recettes fiscales. Le revenu
-imposable déterminant, γ ⋅ δ . BQC, est corrigé à hauteur de la part revenant
+imposable déterminant, γ  δ . BQC, est corrigé à hauteur de la part revenant
 à l’Autriche, soit TC.
 
 –
 
 Formule (4), frontaliers allemands: les revenus bruts des frontaliers sont
 imposés à un taux de 4,5 % au maximum. La part du revenu imposable en
-Suisse s’obtient en divisant les recettes fiscales, TD ⋅ δ . BQD, par le taux
+Suisse s’obtient en divisant les recettes fiscales, TD  δ . BQD, par le taux
 fiscal standardisé de l’année précédente, SSTV.
 
 Péréquation financière et compensation des charges. O
@@ -1931,9 +1916,9 @@ Péréquation financière et compensation des charges. O
 
 Formule (5), frontaliers français à Genève: l’imposition est effectuée en
 Suisse, avec une rétrocession à la France de 3,5 % de la masse salariale
-brute. La part devant être remise à la France est déduite du revenu déterminant imposé entièrement par le canton de Genève, γ ⋅ δ . BQE. Pour calculer
+brute. La part devant être remise à la France est déduite du revenu déterminant imposé entièrement par le canton de Genève, γ  δ . BQE. Pour calculer
 cette part, on divise l’impôt devant être effectivement remis à la France, soit
-TE ⋅ δ . BQE, par le taux fiscal standardisé de l’année précédente, SSTV, ce
+TE  δ . BQE, par le taux fiscal standardisé de l’année précédente, SSTV, ce
 qui permet d’obtenir par extrapolation une valeur comparable au revenu
 imposable.
 
@@ -1942,13 +1927,13 @@ imposable.
 Formule (6), frontaliers français (sans les frontaliers français à Genève):
 l’imposition est effectuée par la France, la Suisse recevant au maximum
 4,5 % du revenu brut. La part du revenu exploitée fiscalement en Suisse
-s’obtient en divisant les recettes fiscales, TF ⋅ δ . BQF, par le taux fiscal
+s’obtient en divisant les recettes fiscales, TF  δ . BQF, par le taux fiscal
 standardisé de l’année précédente, SSTV.
 
 –
 
 Formule (7), frontaliers italiens: rétrocession de 40 % des recettes fiscales à
-l’Italie. Le revenu imposable déterminant, γ ⋅ δ . BQG, est corrigé à hauteur
+l’Italie. Le revenu imposable déterminant, γ  δ . BQG, est corrigé à hauteur
 de la part revenant à l’Italie, soit TG.
 
 27
@@ -1959,13 +1944,14 @@ de la part revenant à l’Italie, soit TG.
 
 Péréquation financière
 
-Valeurs cantonales pour l’année de référence 2018
+Valeurs cantonales pour l’année de référence 2019
 
-(années de calcul 2012, 2013 et 2014)
+(années de calcul 2013, 2014 et 2015)
+
 Canton
 
 Revenu déterminant pour l’imposition à la
-source en 2018 (en milliers de francs)
+source en 2019 (en milliers de francs)
 
 Zurich
 Berne
@@ -1994,36 +1980,36 @@ Neuchâtel
 Genève
 Jura
 
-2 024 686
-657 777
-269 362
-29 558
-136 439
-32 496
-33 065
-47 310
-218 651
-238 011
-157 008
-689 738
-380 956
-160 001
-39 449
-9008
-522 613
-385 946
-609 291
-280 975
-904 882
-1 299 814
-411 106
-263 693
-2 388 126
-95 211
+2 157 092
+651 572
+277 307
+31 508
+145 212
+34 579
+36 256
+47 653
+225 938
+247 311
+164 455
+761 890
+399 440
+160 613
+38 564
+9 525
+505 827
+398 063
+654 263
+289 002
+971 279
+1 340 957
+432 091
+284 191
+2 423 542
+101 993
 
 Tous les cantons
 
-12 285 169
+12 790 121
 
 28
 
@@ -2031,13 +2017,13 @@ Tous les cantons
 
 Péréquation financière et compensation des charges. O
 
-Annexe 452
+Annexe 453
 (art. 13 et 14)
 
 Fortune déterminante des personnes physiques
-Valeurs cantonales pour l’année de référence 2018
-(années de calcul 2012, 2013 et 2014)
-Facteur α = 1,5 %
+Valeurs cantonales pour l’année de référence 2019
+(années de calcul 2013, 2014 et 2015)
+Facteur  = 1,5 %
 Canton
 
 Zurich
@@ -2063,40 +2049,38 @@ Thurgovie
 Tessin
 Vaud
 Valais
-Neuchâtel
 
-52
+53
 
 Fortune déterminante des personnes
-physiques en 2018 (en milliers de francs)
+physiques en 2019 (en milliers de francs)
 
-5 743 768
-2 316 474
-1 120 580
-92 056
-1 473 799
-160 398
-415 399
-104 616
-871 842
-424 216
-357 221
-810 352
-606 530
-187 391
-197 893
-66 027
-1 418 148
-828 759
-1 611 469
-733 142
-835 288
-1 951 701
-674 945
-260 275
+5 758 616
+2 408 559
+1 189 756
+95 644
+1 575 387
+174 849
+430 856
+109 092
+891 981
+442 259
+378 320
+847 097
+639 295
+191 608
+206 163
+70 358
+1 488 259
+870 767
+1 676 560
+777 661
+886 942
+2 058 920
+718 665
 
-Nouvelle teneur selon le ch. I 1 de l’O du 15 nov. 2017, en vigueur depuis le
-1er janv. 2018 (RO 2017 6287).
+Nouvelle teneur selon le ch. II al. 1 de l’O du 7 nov. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 4653).
 
 29
 
@@ -2107,17 +2091,19 @@ Canton
 Péréquation financière
 
 Fortune déterminante des personnes
-physiques en 2018 (en milliers de francs)
+physiques en 2019 (en milliers de francs)
 
+Neuchâtel
 Genève
 Jura
 
-1 590 340
-99 901
+273 816
+1 697 796
+105 213
 
 Tous les cantons
 
-24 952 532
+25 964 437
 
 30
 
@@ -2125,13 +2111,13 @@ Tous les cantons
 
 Péréquation financière et compensation des charges. O
 
-Annexe 553
+Annexe 554
 (art. 16)
 
 Bénéfices déterminants des personnes morales
 sans statut fiscal spécial
-Valeurs cantonales pour l’année de référence 2018
-(années de calcul 2012, 2013 et 2014)
+Valeurs cantonales pour l’année de référence 2019
+(années de calcul 2013, 2014 et 2015)
 Canton
 
 Zurich
@@ -2157,41 +2143,39 @@ Thurgovie
 Tessin
 Vaud
 Valais
-Neuchâtel
 
-53
+54
 
 Bénéfices déterminants des personnes
-morales sans statut fiscal spécial en 2018
+morales sans statut fiscal spécial en 2019
 (en milliers de francs)
 
-12 756 339
-5 913 424
-3 146 213
-203 888
-1 224 348
-281 804
-456 789
-168 320
-2 491 675
-1 901 788
-1 303 690
-1 612 364
-1 233 036
-433 673
-341 402
-82 548
-2 979 490
-874 313
-3 614 290
-1 292 182
-2 623 319
-3 600 925
-1 269 283
-911 777
+13 490 480
+6 386 718
+3 239 001
+225 300
+1 305 576
+284 008
+471 360
+172 589
+2 867 836
+2 067 273
+1 253 774
+1 662 071
+1 277 230
+373 488
+345 901
+89 198
+3 013 633
+916 424
+3 538 374
+1 268 893
+2 621 698
+3 961 221
+1 308 773
 
-Nouvelle teneur selon le ch. I 1 de l’O du 15 nov. 2017, en vigueur depuis le
-1er janv. 2018 (RO 2017 6287).
+Nouvelle teneur selon le ch. II al. 1 de l’O du 7 nov. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 4653).
 
 31
 
@@ -2202,18 +2186,20 @@ Canton
 Péréquation financière
 
 Bénéfices déterminants des personnes
-morales sans statut fiscal spécial en 2018
+morales sans statut fiscal spécial en 2019
 (en milliers de francs)
 
+Neuchâtel
 Genève
 Jura
 
-4 737 104
-406 339
+928 114
+4 794 993
+398 729
 
 Tous les cantons
 
-55 860 323
+58 262 657
 
 32
 
@@ -2221,7 +2207,7 @@ Tous les cantons
 
 Péréquation financière et compensation des charges. O
 
-Annexe 654
+Annexe 655
 (art. 18 à 20)
 
 Revenu déterminant des personnes morales jouissant
@@ -2253,14 +2239,14 @@ SST2015 Taux fiscal standardisé pour l’année de référence 2015
 Calcul des facteurs de majoration
 
 Les facteurs de majoration selon l’art. 20, al. 2, sont calculés selon la formule suivante:
-π⋅
+
 
-(
+
 
-)
+
 
 TDBG
-⋅ 1 − β ∗ ⋅ (1 − ϖ )
+ 1     1   
 SST2015
 
 3.
@@ -2281,13 +2267,14 @@ SST2015
 0.277
 0.5
 
-54
+55
 
 4
 
 Nouvelle teneur selon le ch. II de l’O du 16 nov. 2011 (RO 2011 5823). Mise à jour selon
 le ch. II al. 2 de l’O du 4 nov. 2015 (RO 2015 4753), le ch. I 2 des O du 2 nov. 2016
-(RO 2016 3819) et du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6287).
+(RO 2016 3819), du 15 nov. 2017 (RO 2017 6287) et le ch. II al. 2 de l’O du 7 nov. 2018,
+en vigueur depuis le 1er janv. 2019 (RO 2018 4653).
 RS 642.11
 
 33
@@ -2302,8 +2289,6 @@ Facteurs bêta pour les années de référence 2016 à 2019
 Facteur de base β*
 
 Facteur de majoration
-
-Facteur β
 
 sociétés holding
 
@@ -2331,21 +2316,24 @@ sociétés mixtes
 
 5.
 
+Facteur β
+
 Commentaire du calcul des facteurs de majoration
 
 Les facteurs bêta sont calculés à partir d’un facteur de base β* et d’un facteur de
 majoration. Le facteur de majoration est calculé de la façon suivante. Dans un
 premier temps le taux de l’impôt fédéral direct prélevé sur le bénéfice, TDBG, est
 multiplié par la part cantonale, π (TDBG π). Une correction est ensuite effectuée à
-hauteur de la part déjà contenue dans le facteur de base (1–β*). Une nouvelle correction (1–ϖ) tient compte du fait que la part cantonale à l’impôt fédéral direct équivaut, du moins en partie, à une commission de perception accordée aux cantons.
+hauteur de la part déjà contenue dans le facteur de base (1–β*). Une nouvelle correction (1–) tient compte du fait que la part cantonale à l’impôt fédéral direct équivaut, du moins en partie, à une commission de perception accordée aux cantons.
 Dans une dernière étape, ce taux fiscal corrigé est divisé par le taux fiscal standardisé de l’année 2015, SST2015, pour obtenir par extrapolation un facteur applicable
 aux bénéfices.
 
 6.
 
-Valeurs cantonales pour l’année de référence 2018
+Valeurs cantonales pour l’année de référence 2019
 
-(années de calcul 2012, 2013 et 2014)
+(années de calcul 2013, 2014 et 2015)
+
 Canton
 
 Zurich
@@ -2365,24 +2353,24 @@ Schaffhouse
 Appenzell Rh.-Ext.
 34
 
-Bénéfices déterminants des personnes morales jouissant d’un statut spécial en 2018
+Bénéfices déterminants des personnes morales jouissant d’un statut spécial en 2019
 (en milliers de francs)
 
-538 905
-123 137
-103 879
-843
-115 323
-11 782
-23 958
-25 677
-1 260 540
-457 933
-31 596
-1 645 698
-153 988
-328 927
-10 638
+694 726
+166 702
+134 613
+888
+137 607
+14 846
+24 858
+25 938
+1 272 501
+459 595
+42 129
+1 601 201
+156 538
+378 935
+13 848
 
 613.21
 
@@ -2390,7 +2378,7 @@ Péréquation financière et compensation des charges. O
 
 Canton
 
-Bénéfices déterminants des personnes morales jouissant d’un statut spécial en 2018
+Bénéfices déterminants des personnes morales jouissant d’un statut spécial en 2019
 (en milliers de francs)
 
 Appenzell Rh.-Int.
@@ -2405,21 +2393,21 @@ Neuchâtel
 Genève
 Jura
 
-2360
-236 298
-25 115
-35 695
-22 518
-168 103
-1 720 852
-9628
-1 218 126
-1 113 613
-10 974
+1 945
+268 343
+21 931
+37 208
+20 446
+237 166
+1 757 511
+8 871
+1 046 406
+1 084 236
+11 539
 
 Tous les cantons
 
-9 396 106
+9 620 530
 
 35
 
@@ -2427,16 +2415,16 @@ Tous les cantons
 
 Péréquation financière
 
-Annexe 755
+Annexe 756
 (art. 21)
 
 Répartition fiscale déterminante de l’impôt fédéral direct
-Valeurs cantonales pour l’année de référence 2018
-(années de calcul 2012, 2013 et 2014)
+Valeurs cantonales pour l’année de référence 2019
+(années de calcul 2013, 2014 et 2015)
 Canton
 
 Répartition fiscale déterminante
-de l’impôt fédéral direct en 2018
+de l’impôt fédéral direct en 2019
 (en milliers de francs)
 
 Zurich
@@ -2466,51 +2454,51 @@ Neuchâtel
 Genève
 Jura
 
-–181 058
-–284 786
-19 416
-–1416
-–5362
-–525
-3917
-4 254
-12 220
-–51 228
-8730
-–16 535
-–20 811
-14 900
-–6065
-259
-21 305
-111 056
-–26 477
-16 311
-84 750
-–7991
-133 419
-58 943
-68 452
-16 301
+–212 632
+–94 399
+–80 426
+–1 849
+–5 245
+–2 561
+5 852
+4 125
+19 245
+–69 776
+–38 246
+–27 640
+–18 340
+20 884
+–6 325
+2 791
+24 646
+105 263
+16 497
+13 089
+75 482
+–31 390
+112 945
+54 969
+108 234
+13 372
 
 Tous les cantons
 
-–28 020
+–11 435
 
-55
+56
 
 36
 
-Nouvelle teneur selon le ch. I 1 de l’O du 15 nov. 2017, en vigueur depuis le
-1er janv. 2018 (RO 2017 6287).
+Nouvelle teneur selon le ch. II al. 1 de l’O du 7 nov. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 4653).
 
 Péréquation financière et compensation des charges. O
 
 613.21
-Annexe 856
+Annexe 857
 (art. 25)
 
-Contribution versées par les cantons à fort potentiel
+Contributions versées par les cantons à fort potentiel
 de ressources
 1.
 
@@ -2544,23 +2532,23 @@ Calcul
 La contribution de q, canton à fort potentiel de ressources, est calculée de la manière
 suivante:
 
-Aq =
+Aq 
 
 A
 n
 
- [(RI − 100)⋅ e ]
+ RI  100 e 
 q
 
-(
+
 
-)
+
 
-⋅ RI q − 100 ⋅ e q
+ RI q  100  e q
 
 q
 
-q =1
+q 1
 
 3.
 
@@ -2573,10 +2561,10 @@ ensuite mise en relation avec la somme des valeurs de tous les cantons n à fort
 potentiel de ressources,
 n
 
- [(RI − 100)⋅ e ]
+ RI  100 e 
 q
 
-q =1
+q 1
 
 q
 
@@ -2585,11 +2573,11 @@ q
 Ainsi s’obtient sa part à A, la contribution totale des cantons à fort potentiel de
 ressources.
 
-56
+57
 
 Mise à jour selon le ch. II al. 2 de l’O du 4 nov. 2015 (RO 2015 4753), le ch. I 2 des O du
-2 nov. 2016 (RO 2016 3819) et du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6287).
+2 nov. 2016 (RO 2016 3819), du 15 nov. 2017 (RO 2017 6287) et le ch. II al. 2 de l’O du
+7 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4653).
 
 37
 
@@ -2599,15 +2587,15 @@ Mise à jour selon le ch. II al. 2 de l’O du 4 nov. 2015 (RO 2015 4753), le ch
 
 Péréquation financière
 
-Montants versés pour l’année 2018
+Montants versés pour l’année 2019
 
 Canton
 
 Indice des
-ressources 2018
+ressources 2019
 
 Contributions
-pour 2018
+pour 2019
 en francs
 
 Zurich
@@ -2637,49 +2625,45 @@ Neuchâtel
 Genève
 Jura
 
-120.2
-75.2
-89.5
-68.2
-172.1
-102.4
-159.7
+120.5
+76.6
+89.0
+70.1
+172.4
+119.3
+159.5
 71.2
-244.1
-79.5
-74.6
-149.7
-96.5
-93.0
-85.6
-85.2
-79.2
-83.2
+247.7
+79.9
+73.0
+149.5
+96.8
+91.7
 85.3
-79.0
-97.4
+88.8
+78.8
+83.3
+83.8
+78.4
+97.1
 99.6
-66.8
-94.3
-146.1
-65.9
+66.1
+90.5
+145.3
+65.2
 
-525 847 071
+546 882 556
 0
 0
 0
-199 037 438
-1 587 890
-45 615 981
+204 375 420
+13 180 634
+46 338 194
 0
-311 423 696
-0
-0
-172 968 585
+328 161 730
 0
 0
-0
-0
+175 779 244
 0
 0
 0
@@ -2688,14 +2672,18 @@ Jura
 0
 0
 0
-394 228 249
+0
+0
+0
+0
+398 019 593
 0
 
 Tous les cantons
 
 100.0
 
-1 650 708 910
+1 712 737 371
 
 38
 
@@ -2703,10 +2691,10 @@ Tous les cantons
 
 Péréquation financière et compensation des charges. O
 
-Annexe 957
+Annexe 958
 (art. 26)
 
-Contributions versées aux cantons à faible potentiel
+Contributions reçues par les cantons à faible potentiel
 de ressources
 1.
 
@@ -2754,28 +2742,28 @@ Calcul
 
 La contribution à verser à r, canton à faible potentiel de ressources, est calculée de la
 manière suivante:
-Br =
+Br 
 
 B
 
- [(100 − RI ) ⋅ e ]
+ 100  RI   e 
 m
 
 r
 
-1+ p
+1 p
 
-⋅ (100 − RI r )1+ p ⋅ e r
+ 100  RI r 1 p  e r
 
 r
 
-r =1
+r 1
 
 La valeur du paramètre p sera fixée en fonction de l’équation suivante:
 
-[
+
 
-]
+
 
 1
 
@@ -2783,24 +2771,25 @@ m
 
 p
 
-(100 − RIr )1+ p ⋅ e r 
- SSE CH r =1
+100  RIr 1 p  er 
+ SSE CH r 1
 
-⋅
-= 100 − RI min
+
+ 100  RI min
 
-(1 + p)⋅ B ⋅100 
+1  p  B 100 
  eCH
 
 
 
 
 
-57
+58
 
 Mise à jour selon le ch. III de l’O du 16 nov. 2011 (RO 2011 5823), le ch. II al. 2 de l’O
-du 4 nov. 2015 (RO 2015 4753), le ch. I 2 des O du 2 nov. 2016 (RO 2016 3819) et du
-15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6287).
+du 4 nov. 2015 (RO 2015 4753), le ch. I 2 des O du 2 nov. 2016 (RO 2016 3819), du
+15 nov. 2017 (RO 2017 6287) et le ch. II al. 2 de l’O du 7 nov. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 4653).
 
 39
 
@@ -2817,16 +2806,16 @@ population résidante permanente et non permanente moyenne du canton, et mis en
 relation avec la somme correspondante de tous les cantons à faible potentiel de
 ressources,
 
- [(100 − RI ) ⋅ e ]
+ 100  RI   e 
 m
 
 r
 
-1+ p
+1 p
 
 r
 
-r =1
+r 1
 
 Ainsi s’obtient sa part à B, la contribution totale versée aux cantons à faible potentiel
 de ressources.
@@ -2841,7 +2830,7 @@ paramètre p est fixé au moyen d’une procédure d’itération.
 
 4.
 
-Montants reçus pour l’année 2018
+Montants reçus pour l’année 2019
 
 Canton
 
@@ -2861,77 +2850,76 @@ Bâle-Campagne
 Schaffhouse
 40
 
-Péréquation des ressources 2018 en francs
-
 Indice des
 ressources
-2018
+2019
 
+Péréquation des ressources 2019 en francs
 horizontal
 
 vertical
 
 total
 
-120.2
-75.2
-89.5
-68.2
-172.1
-102.4
-159.7
+120.5
+76.6
+89.0
+70.1
+172.4
+119.3
+159.5
 71.2
-244.1
-79.5
-74.6
-149.7
-96.5
-93.0
+247.7
+79.9
+73.0
+149.5
+96.8
+91.7
 
 0
-486 878 145
-51 317 307
-25 646 128
+454 276 777
+56 929 373
+23 687 741
 0
 0
 0
-24 416 464
+24 781 085
 0
-107 275 331
-131 430 914
+107 636 796
+147 775 910
 0
-6 793 945
-5 517 931
+6 175 882
+7 480 063
 
 0
-714 771 895
-75 337 473
-37 650 348
+664 326 984
+83 252 591
+34 640 568
 0
 0
 0
-35 845 114
+36 239 457
 0
-157 487 848
-192 949 969
+157 406 303
+216 105 092
 0
-9 973 996
-8 100 717
+9 031 510
+10 938 722
 
 0
-1 201 650 040
-126 654 780
-63 296 476
+1 118 603 761
+140 181 964
+58 328 309
 0
 0
 0
-60 261 578
+61 020 542
 0
-264 763 179
-324 380 883
+265 043 099
+363 881 002
 0
-16 767 941
-13 618 648
+15 207 392
+18 418 785
 
 613.21
 
@@ -2939,14 +2927,13 @@ Péréquation financière et compensation des charges. O
 
 Canton
 
-Péréquation des ressources 2018 en francs
-
 Indice des
 ressources
-2018
+2019
 
 horizontal
 
+Péréquation des ressources 2019 en francs
 vertical
 
 total
@@ -2964,67 +2951,67 @@ Neuchâtel
 Genève
 Jura
 
-85.6
-85.2
-79.2
-83.2
 85.3
-79.0
-97.4
+88.8
+78.8
+83.3
+83.8
+78.4
+97.1
 99.6
-66.8
-94.3
-146.1
-65.9
+66.1
+90.5
+145.3
+65.2
 
-11 410 712
-3 475 378
-182 763 126
-54 239 644
-138 883 073
-97 855 351
-5 402 256
-584 578
-251 270 041
-9 189 523
+12 051 569
+2 322 329
+191 697 284
+54 769 335
+165 576 987
+105 178 056
+6 470 823
+686 332
+265 783 684
+20 236 509
 0
-56 359 064
+59 220 836
 
-16 751 740
-5 102 103
-268 309 324
-79 627 671
-203 890 271
-143 658 645
-7 930 897
-858 202
-368 882 369
-13 490 876
+17 624 019
+3 396 137
+280 334 996
+80 093 787
+242 137 099
+153 810 682
+9 462 826
+1 003 681
+388 677 744
+29 593 542
 0
-82 739 132
+86 603 589
 
-28 162 452
-8 577 481
-451 072 450
-133 867 315
-342 773 344
-241 513 997
-13 333 153
-1 442 779
-620 152 410
-22 680 399
+29 675 588
+5 718 466
+472 032 280
+134 863 122
+407 714 086
+258 988 738
+15 933 649
+1 690 013
+654 461 428
+49 830 051
 0
-139 098 196
+145 824 425
 
 Tous les cantons
 
 100.0
 
-1 650 708 910
+1 712 737 371
 
-2 423 358 591
+2 504 679 329
 
-4 074 067 501
+4 217 416 700
 
 41
 
@@ -3032,13 +3019,13 @@ Tous les cantons
 
 Péréquation financière
 
-Annexe 1058
+Annexe 1059
 (art. 29)
 
 Définition de la notion de territoire des agglomérations
 principales et base de données
 
-58
+59
 
 42
 
@@ -3064,9 +3051,9 @@ Nouvelle teneur selon le ch. II de l’O du 30 oct. 2013, en vigueur depuis le 1
 
 Péréquation financière et compensation des charges. O
 
-Annexe 1159
+Annexe 1160
 
-59
+60
 
 Abrogée par le ch. II al. 3 de l’O du 4 nov. 2015, avec effet au 1er janv. 2016
 (RO 2015 4753).
@@ -3077,12 +3064,12 @@ Abrogée par le ch. II al. 3 de l’O du 4 nov. 2015, avec effet au 1er janv. 20
 
 Péréquation financière
 
-Annexe 1260
+Annexe 1261
 (art. 33)
 
 Compensation des charges dues à des facteurs
 géo-topographiques: paiements effectués au titre
-de la péréquation pour 2018
+de la péréquation pour 2019
 Canton
 
 Paiements péréquatifs en francs
@@ -3119,167 +3106,167 @@ Genève
 Jura
 
 0
-1 877 801
+1 910 618
 0
-535 837
-2 295 040
-470 551
-0
-0
-0
-1 805 937
+529 614
+2 385 316
+476 662
 0
 0
 0
-0
-16 773 792
-4 980 337
-0
-39 778 905
+1 818 460
 0
 0
 0
-67 687
-28 912 131
-21 254 562
 0
-892 420
+17 154 252
+5 040 134
+0
+39 792 441
+0
+0
+0
+81 411
+29 046 529
+21 464 752
+0
+901 972
 
 0
-1 264 190
+1 347 133
 0
-5 645 287
-2 075 817
-2 829 640
-522 314
-3 285 139
-0
-0
+5 687 786
+2 076 185
+2 859 531
+530 722
+3 305 735
 0
 0
 0
 0
-198 273
-372 378
-0
-62 427 436
 0
 0
-9 770 807
+193 577
+373 921
 0
-29 162 712
-2 091 009
+62 934 937
+0
+0
+9 814 478
+0
+29 386 045
+2 092 112
 0
 0
 
 0
-20 045 186
-6 087 983
-1 604 145
-1 753 380
-1 669 135
-460 092
-8 463
+20 876 176
+6 067 234
+1 671 857
+1 574 995
+1 430 719
+465 911
+61 233
 0
-6 477 213
-0
-0
+6 379 066
 0
 0
-2 233 942
-2 519 038
-1 878 595
-8 957 873
-0
-3 885 043
 0
 0
-363 254
-16 020
+2 083 498
+2 642 500
+2 065 871
+9 094 008
 0
-1 863 140
+3 776 354
+0
+0
+452 249
+0
+0
+1 659 411
 
 0
-3 822 861
+3 900 571
 0
-3 759 003
-601 345
-1 284 494
-274 731
-2 038 188
+3 786 683
+605 127
+1 293 707
+282 984
+2 056 959
 0
-612 695
-0
-0
+599 051
 0
 0
 0
-389 945
-0
-25 662 616
 0
 0
-4 471 057
+395 917
 0
-14 905 267
+25 840 503
 0
 0
-2 000 298
+4 522 696
+0
+14 996 422
+0
+0
+2 020 459
 
 0
-27 010 038
-6 087 983
-11 544 271
-6 725 582
-6 253 820
-1 257 137
-5 331 790
+28 034 498
+6 067 233
+11 675 940
+6 641 623
+6 060 619
+1 279 617
+5 423 928
 0
-8 895 845
-0
-0
+8 796 577
 0
 0
-19 206 007
-8 261 698
-1 878 595
-136 826 831
 0
-3 885 043
-14 241 864
-67 687
-73 343 364
-23 361 591
 0
-4 755 858
+19 431 327
+8 452 471
+2 065 871
+137 661 890
+0
+3 776 354
+14 337 174
+81 411
+73 881 245
+23 556 864
+0
+4 581 842
 
 Tous les cantons
 
-119 645 001 119 645 001
+120 602 161 120 602 161
 
-59 822 501
+60 301 081
 
-59 822 501
+60 301 081
 
-358 935 004
+361 806 484
 
-60
+61
 
 44
 
 Structure Faible densité
 de l’habitat démographique
 
-Nouvelle teneur selon le ch. I 1 de l’O du 15 nov. 2017, en vigueur depuis le
-1er janv. 2018 (RO 2017 6287).
-
 Total
+
+Nouvelle teneur selon le ch. II al. 1 de l’O du 7 nov. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 4653).
 
 613.21
 
 Péréquation financière et compensation des charges. O
 
-Annexe 1361
+Annexe 1362
 (art. 35)
 
 Charges excessives déterminantes liées à la structure
@@ -3324,6 +3311,8 @@ ZSAk
 
 Indicateur standardisé «pauvreté» du canton k
 
+Ecart standard entre les indicateurs «intégration des étrangers» des cantons
+
 ZSSk
 
 Indicateur standardisé «structure d’âge» du canton k
@@ -3340,8 +3329,6 @@ Pondération de l’indicateur standardisé «pauvreté»
 
 Pondération de l’indicateur standardisé «structure d’âge»
 
-Ecart standard entre les indicateurs «intégration des étrangers» des cantons
-
 µZSI
 
 Pondération de l’indicateur standardisé «intégration des étrangers»
@@ -3351,33 +3338,33 @@ LSk
 Indice des charges excessives liées à la structure de la population du canton k
 
 b) Les indicateurs standardisés sont calculés de la manière suivante:
-ZSA k =
-ZSSk =
+ZSA k 
+ZSSk 
 
-61
+62
 
-TSA k − TSA
-s TSA
-TSSk − TSS
-sTSS
+TSA k  TSA
+sTSA
+TSSk  TSS
+s TSS
 
 ,
 
 ,
 
 Mise à jour selon le ch. II al. 2 de l’O du 4 nov. 2015 (RO 2015 4753), le ch. I 2 des O du
-2 nov. 2016 (RO 2016 3819) et du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6287).
+2 nov. 2016 (RO 2016 3819), du 15 nov. 2017 (RO 2017 6287) et le ch. II al. 2 de l’O du
+7 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4653).
 
 45
 
 613.21
 
-ZSI k =
+ZSIk 
 
 Péréquation financière
 
-TSI k − TSI
+TSI k  TSI
 s TSI
 
 .
@@ -3387,27 +3374,30 @@ indicateurs et la moyenne suisse correspondante.
 c) L’indice des charges excessives liées à la structure de la population d’un canton k
 est calculé de la manière suivante:
 
-LSk = μ ZSA ⋅ ZSA k + μ ZSS ⋅ ZSSk + μ ZSI ⋅ ZSI k
+LSk   ZSA  ZSA k   ZSS  ZSSk   ZSI  ZSI k
 d) Les pondérations sont calculées à l’aide d’une analyse en composantes principales. La formule suivante s’utilise par conséquent pour les diverses pondérations:
-μ ZSA 
  x ZSA 
+ ZSA 
 1
 
 
 
 
-⋅  x ZSS 
- μ ZSS  =
-λ
+
+
+
+ x ZSS 
+ ZSS 
+
 ZS  x
- μ ZSI 
 
+  ZSI 
 ZSI 
-
+
 
 
 
-
+
 
 
 μ ZS
@@ -3429,22 +3419,26 @@ xZS
 
 vecteur propre de la valeur propre λZS
 
-e) Pondérations pour l’année 2018:
-µZSA
-µZSS
-µZSI
-
-46
+e) Pondérations pour l’année 2019:
+μZSA
 
 0.55
-0.27
-0.44
+
+μZSS
+
+0.28
+
+μZSI
+
+0.43
+
+46
 
 613.21
 
 Péréquation financière et compensation des charges. O
 
-Annexe 1462
+Annexe 1463
 (art. 37)
 
 Charges excessives déterminantes des villes-centres
@@ -3519,25 +3513,21 @@ Indice des charges excessives de la commune g liées à la problématique
 des villes-centres
 
 b) Les indicateurs standardisés sont calculés de la manière suivante:
-ZFG g =
-ZFSg =
+ZFGg 
 
-62
+63
 
-TFG k − TFG
-s TFG
-TFSk − TFS
-s TFS
-
-,
+TFG k  TFG
+sTFG
 
 ,
 
 Mise à jour selon le ch. III de l’O du 16 nov. 2011 (RO 2011 5823), le ch. I 2 de l’O du
 4 nov. 2012 (RO 2012 6505), le ch. III de l’O du 30 oct. 2013 (RO 2013 3809), le ch. I 2
 de l’O du 5 nov. 2014 (RO 2014 3825), le ch. II al. 2 de l’O du 4 nov. 2015
-(RO 2015 4753), le ch. I 2 des O du 2 nov. 2016 (RO 2016 3819) et du 15 nov. 2017, en
-vigueur depuis le 1er janv. 2018 (RO 2017 6287).
+(RO 2015 4753), le ch. I 2 des O du 2 nov. 2016 (RO 2016 3819), du 15 nov. 2017
+(RO 2017 6287) et le ch. II al. 2 de l’O du 7 nov. 2018, en vigueur depuis le 1er janv.
+2019 (RO 2018 4653).
 
 47
 
@@ -3545,9 +3535,15 @@ vigueur depuis le 1er janv. 2018 (RO 2017 6287).
 
 Péréquation financière
 
-ZFBg =
+ZFSg 
+ZFBg 
 
-TFBk − TFB
+TFSk  TFS
+s TFS
+
+,
+
+TFBk  TFB
 s TFB
 
 .
@@ -3557,29 +3553,31 @@ indicateurs et la moyenne suisse correspondante.
 c) L’indice des charges excessives liées à la problématique des villes-centres d’une
 commune est calculé de la manière suivante:
 
-LFg = μ ZFG ⋅ ZFG g + μ ZFS ⋅ ZFSg + μ ZFB ⋅ ZFBg
+LFg   ZFG  ZFG g   ZFS  ZFSg   ZFB  ZFBg
 d) Les pondérations sont calculées à l’aide d’une analyse en composantes principales.
 La formule suivante s’utilise par conséquent pour les diverses pondérations:
-μ ZFG 
+ ZFG 
  x ZFG 
 1
 
 
 
 
-μ
-=
-⋅
+
+
+
  ZFS 
  x ZFS 
-λ ZF 
- μ ZFB 
-x ZFB 
-
+
+ZF  x
+  ZFB 
+
+ZFB 
+
 
 
 
-
+
 
 
 μ ZF
@@ -3601,16 +3599,19 @@ xZF
 
 vecteur propre de la valeur propre λZF
 
-e) Pondérations pour l’année 2018:
+e) Pondérations pour l’année 2019:
 µZFG
 µZFS
 µZFB
+
+2.
 
 0.47
 0.49
 0.34
 
-2. Calcul de l’indice des charges des cantons
+Calcul de l’indice des charges des cantons
+
 a) Variables et paramètres:
 LFg,k
 
@@ -3642,14 +3643,14 @@ b) Calcul
 L’indice des charges d’un canton correspond à la moyenne, pondérée par la population, des indices des charges de ses communes. Il s’obtient en divisant par la population résidante permanente du canton la somme des indices des charges des communes du canton multipliés par leur population résidante permanente.
 Gk
 
- (LF ⋅ e )
+ LF  e 
 g,k
 
-LFk =
+LFk 
 
 g,k
 
-g , k =1
+g , k 1
 
 ek
 
@@ -3659,12 +3660,12 @@ ek
 
 Péréquation financière
 
-Annexe 1563
+Annexe 1564
 (art. 40)
 
 Compensation des charges dues à des facteurs
 socio-démographiques: paiements effectués au titre
-de la péréquation pour l’année 2018
+de la péréquation pour l’année 2019
 Canton
 
 Paiements péréquatifs en francs
@@ -3703,8 +3704,8 @@ Neuchâtel
 Genève
 Jura
 
-15 929 418
-12 530 321
+9 317 805
+10 985 028
 0
 0
 0
@@ -3713,24 +3714,24 @@ Jura
 0
 0
 0
-3 886 535
-33 137 831
-0
-1 250 353
-0
-0
+6 647 582
+35 025 790
+725 769
+1 718 527
 0
 0
 0
 0
-17 978 771
-64 414 012
-5 935 792
-14 563 925
-69 387 134
-275 911
+0
+0
+16 678 179
+68 497 419
+5 401 006
+14 570 723
+71 006 749
+629 746
 
-65 117 655
+66 163 973
 0
 0
 0
@@ -3741,7 +3742,7 @@ Jura
 0
 0
 0
-18 306 193
+18 210 577
 0
 0
 0
@@ -3751,14 +3752,14 @@ Jura
 0
 0
 0
-3 636 461
+3 744 211
 0
 0
-32 584 693
+32 483 400
 0
 
-81 047 072
-12 530 321
+75 481 778
+10 985 028
 0
 0
 0
@@ -3767,43 +3768,43 @@ Jura
 0
 0
 0
-3 886 535
-51 444 024
-0
-1 250 353
-0
-0
+6 647 582
+53 236 367
+725 769
+1 718 527
 0
 0
 0
 0
-17 978 771
-68 050 472
-5 935 792
-14 563 925
-101 971 827
-275 911
+0
+0
+16 678 179
+72 241 630
+5 401 006
+14 570 723
+103 490 149
+629 746
 
 Tous les cantons
 
-239 290 003
+241 204 323
 
-119 645 001
+120 602 161
 
-358 935 004
+361 806 484
 
-63
+64
 
 50
 
-Nouvelle teneur selon le ch. I 1 de l’O du 15 nov. 2017, en vigueur depuis le
-1er janv. 2018 (RO 2017 6287).
+Nouvelle teneur selon le ch. II al. 1 de l’O du 7 nov. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 4653).
 
 613.21
 
 Péréquation financière et compensation des charges. O
 
-Annexe 1664
+Annexe 1665
 (art. 42)
 
 Estimation du potentiel de ressources en cas de données
@@ -3854,7 +3855,7 @@ ENk,T
 Nombre d’étrangers titulaires d’une autorisation d’établissement du canton
 k pour l’année T
 
-γX
+X
 k ,T
 
 Pondération du revenu brut des frontaliers en provenance de l’Etat voisin X
@@ -3869,7 +3870,7 @@ RVk,T
 
 Fortune nette par habitant du canton k pour l’année T
 
-64
+65
 
 Mise à jour selon le ch. III de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 5823).
@@ -3953,48 +3954,48 @@ déterminant des
 personnes
 physiques
 
-log ME k ,t = a + b ⋅ log ME k ,t −1 + c ⋅ GME t + v k + u k ,t
+log ME k ,t  a  b  log ME k ,t 1  c  GME t  v k  u k ,t
 
 2
 
-(
+
 
 pour
 
-)
+
 
-(
+
 
-)
+
 
-t = (T − 10,..., T )
+t  T  10,..., T 
 
 Revenus
-RM k ,T = a + b ⋅ REVk ,T + c ⋅ REB k ,T + d ⋅ IME k ,T + u k ,T
+RM k ,T  a  b  REVk ,T  c  REB k ,T  d  IME k ,T  u k ,T
 déterminants
-EA k ,T + EK k ,T
+EA k ,T  EK k ,T
 soumis à l’impôt à
-avec REVk ,T =
+avec REVk ,T 
 la source
-ECH + EN
+ECH  EN
 k ,T
 
-REB k ,T =
+REB k ,T 
 
-γ k ,T =
+ k ,T 
 
 k ,T
 
-γ k ,T ⋅ EG k ,T
-ECH k ,T + EN k ,T
+ k ,T  EG k ,T
+ECH k ,T  EN k ,T
 
- γ ⋅ BQ
+   BQ
 
 X
 k ,T
-X = A , D , F, I
+X  A , D , F, I
 
-(
+
 
  BQ
 
@@ -4004,11 +4005,11 @@ k ,T
 X
 k ,T
 
-X = A , D , F, I
+X  A , D , F, I
 
-)
+
 
-IME k ,T = ME k ,T −1
+IME k ,T  ME k ,T 1
 3
 
 4
@@ -4018,59 +4019,59 @@ déterminante des
 personnes
 physiques
 
-RVk ,T = a + b ⋅ SKVk ,T + c ⋅ WAIk ,T + u k ,T
+RVk ,T  a  b  SKVk ,T  c  WAIk ,T  u k ,T
 avec
 
-SKVk ,T = EVk ,T tv k ,T
+SKVk ,T  EVk ,T tv k ,T
 
-(
+
 
-)
+
 
-WAIk ,T = ME k ,T ⋅ tv k ,T −1
+WAIk ,T  ME k ,T  tv k ,T 1
 
 Bénéfices
 1re étape:
 déterminants des
 0.5
-+ u k ,T
-personnes morales GK k ,T = a + b ⋅ EJPk ,T + c ⋅ TPk ,T
+ u k ,T
+personnes morales GK k ,T  a  b  EJPk ,T  c  TPk ,T
 
-(
+
 
 avec
 
-)
+
 
-TPk ,T = EJPk ,T GDB k ,T
+TPk ,T  EJPk ,T GDBk ,T
 
 2e étape:
 
-(
+
 
 g
-MJ k ,T = GK k ,T + βT ⋅ GDBk ,T − GK k ,T
+MJ k ,T  GK k ,T  T  GDBk ,T  GK k ,T
 5
 
 Bénéfices
 selon l’impôt
 fédéral direct
 
-(
+
 
-)
+
 
-(
+
 
-)
+
 
-)
+
 
-log GDBk ,t = a + b ⋅ log GDBk ,t −1 + c ⋅ WGDBt + v k + u k ,t
+log GDB k ,t  a  b  log GDB k ,t 1  c  WGDBt  v k  u k ,t
 
 pour
 
-t = (T − 10,..., T )
+t  T  10,..., T 
 
 53
 
@@ -4084,12 +4085,12 @@ Annexe 17
 Rapport sur l’évaluation de l’efficacité
 Critères et paramètres utilisés
 
-–
-
-65
 66
+67
 
 54
+
+–
 
 Rapport entre les transferts financiers affectés et les transferts financiers non
 affectés de la Confédération aux cantons
@@ -4146,7 +4147,7 @@ l’échelle nationale et internationale
 –
 
 Allégements fiscaux au sens de la loi fédérale du 6 octobre 1995 en faveur
-des zones économiques en redéploiement («Lex Bonny»)65
+des zones économiques en redéploiement («Lex Bonny»)66
 
 –
 
@@ -4159,7 +4160,7 @@ cantons, en comparaison nationale et internationale
 
 –
 
-Nombre de sociétés de domicile au sens de l’art. 28, al. 3 et 4, LHID66
+Nombre de sociétés de domicile au sens de l’art. 28, al. 3 et 4, LHID67
 
 –
 
@@ -4193,7 +4194,7 @@ des charges et part liée à l’indemnisation des effets d’externalités terr
 
 Péréquation financière
 
-Annexe 1867
+Annexe 1868
 (art. 56)
 
 Compensation des cas de rigueur
@@ -4249,9 +4250,10 @@ compensation des cas de rigueur
 
 La valeur limite déterminante pour la perception de la compensation des cas de
 rigueur est calculée de la manière suivante:
-gw k = ε ⋅
 
-(RI − 100)+ (RI − 100)
+gw k   
+
+RI  100 RI  100
 04
 k
 
@@ -4261,17 +4263,17 @@ k
 2
 
 La valeur limite déterminante d’un canton s’obtient en multipliant le facteur epsilon,
-ε, par l’écart moyen entre l’indice cantonal de ressources et la moyenne suisse des
+, par l’écart moyen entre l’indice cantonal de ressources et la moyenne suisse des
 années 2004 et 2005. Les valeurs négatives indiquent un allégement, les valeurs
 positives une charge supplémentaire. La formule employée fait que la valeur limite
 sera négative, et donc qu’un allégement est visé pour les cantons affichant un potentiel de ressources plus faible que la moyenne.
-
-67
+68
 
 56
 
-Mise à jour selon le ch. I 2 des O du 2 nov. 2016 (RO 2016 3819) et du 15 nov. 2017, en
-vigueur depuis le 1er janv. 2018 (RO 2017 6287).
+Mise à jour selon le ch. I 2 des O du 2 nov. 2016 (RO 2016 3819), du 15 nov. 2017
+(RO 2017 6287) et le ch. II al. 2 de l’O du 7 nov. 2018, en vigueur depuis le 1er janv.
+2019 (RO 2018 4653).
 
 613.21
 
@@ -4283,14 +4285,14 @@ Résultat net en pourcentage des recettes fiscales standardisées
 
 Le résultat net du bilan global d’un canton, en pourcentage de ses recettes fiscales
 standardisées, est calculé de la manière suivante:
-nes k =
+nes k 
 
 05
 NE 04
-k + NE k
+k  NE k
 05
 SSE 04
-k + SSE k
+k  SSE k
 
 Les valeurs négatives indiquent un allégement net, les valeurs positives une charge
 supplémentaire.
@@ -4307,37 +4309,34 @@ Compensation des cas de rigueur (alors …)
 
 05
 RI 04
-k + RI k
-> 100
+k  RI k
+ 100
 2
 
 HAk = 0
 
 05
 RI 04
-k + RI k
-< 100
+k  RI k
+ 100
 2
 
 nesk ≤ gwk
-
-HAk = 0
-
 nesk > gwk
 
-HA k = (nes k − gw k )
+HAk = 0
+HA k  nes k  gw k 
 
 05
 SSE 04
-k + SSE k
+k  SSE k
 2
 
 Condition 1: Si la moyenne de l’indice de ressources pour les années 2004 et 2005
 est supérieure à la moyenne suisse,
 05
 RI 04
-k + RI k
-> 100
+k  RI k  100
 2
 ,
 
@@ -4346,8 +4345,8 @@ Condition 2: Si la valeur moyenne de l’indice de ressources pour les années 2
 2005 est inférieure à la moyenne suisse,
 05
 RI04
-k + RI k
-< 100
+k  RI k
+ 100
 2
 ,
 
@@ -4367,26 +4366,26 @@ aura droit à la compensation des cas de rigueur à hauteur de la différence en
 résultat net et la valeur limite, multipliée par la valeur moyenne de ses recettes
 fiscales standardisées pour les années 2004 et 2005:
 
-HA k = (nesk − gw k )
+HA k  nesk  gw k 
 
 5.
 
 05
 SSE 04
-k + SSE k
+k  SSE k
 2
 
 Détermination du facteur epsilon
 
-Le facteur ε est déterminé de façon à ce que la somme de tous les paiements effectués au titre de la péréquation au nombre h de cantons z, ayant droit à la compensation des cas de rigueur, soit égale à H, le montant total à disposition pour la compensation des cas de rigueur:
+Le facteur  est déterminé de façon à ce que la somme de tous les paiements effectués au titre de la péréquation au nombre h de cantons z, ayant droit à la compensation des cas de rigueur, soit égale à H, le montant total à disposition pour la compensation des cas de rigueur:
 h
 
 
 
- nes − ε ⋅
+ nes   
 z
 
-(RI − 100)+ (RI − 100) ⋅ SSE + SSE = H
+RI  100 RI  100  SSE  SSE  H
 04
 z
 
@@ -4398,9 +4397,9 @@ z
 
 2
 
-z =1
+z 1
 
-
+
 
 05
 z
@@ -4413,9 +4412,10 @@ Le paramètre z désigne les cantons à faible potentiel de ressources qui ont d
 compensation des cas de rigueur, soit tous les cantons k pour lesquels le résultat net
 en pourcentage des recettes fiscales standardisées affiche une valeur supérieure à la
 valeur limite:
-nes k > ε ⋅
 
-(RI − 100)+ (RI − 100)
+nesk   
+
+RI  100 RI  100
 04
 k
 
@@ -4426,7 +4426,7 @@ k
 
 .
 
-Le facteur ε est déterminé à l’aide d’une procédure d’itération.
+Le facteur  est déterminé à l’aide d’une procédure d’itération.
 
 6.
 
@@ -4469,7 +4469,6 @@ Berne
 Lucerne
 Uri
 Schwyz
-
 58
 
 Montant de
@@ -4591,8 +4590,6 @@ Tous les cantons
 
 100.0
 
-7.
-
 Montant de
 Résultat net du Différence entre
 bilan global le résultat net du péréquation en francs
@@ -4671,67 +4668,36 @@ standardisées)
 19 387 554
 430 454 285
 
-Contributions pour l’année 2018: actualisation du droit à l’octroi
-sur la base de l’indice des ressources pour 2018
+59
+
+613.21
+
+7.
+
+Péréquation financière
+
+Contributions pour l’année 2019: actualisation du droit à l’octroi
+sur la base de l’indice des ressources pour 2019
 
 + = charge pour le canton;
 Canton
+
+– = allégement pour le canton
+Indice des
+ressources
+2019
+
+Compensation actualisée des cas de rigueur pour 2019 en francs
+Montants reçus
+
+Montants versés
+
+Solde
 
 Zurich
 Berne
 Lucerne
 Uri
-
-– = allégement pour le canton
-Indice des
-ressources
-2018
-
-120.2
-75.2
-89.5
-68.2
-
-Compensation actualisée des cas de rigueur pour 2018 en francs
-Montants reçus
-
-Montants versés
-
-Solde
-
-0
-–44 314 461
-–20 138 259
-0
-
-16 760 670
-13 077 544
-4 741 614
-475 311
-
-16 760 670
-–31 236 917
-–15 396 645
-475 311
-59
-
-613.21
-
-Canton
-
-Péréquation financière
-
-Indice des
-ressources
-2018
-
-Compensation actualisée des cas de rigueur pour 2018 en francs
-Montants reçus
-
-Montants versés
-
-Solde
-
 Schwyz
 Obwald
 Nidwald
@@ -4755,106 +4721,122 @@ Neuchâtel
 Genève
 Jura
 
-172.1
-102.4
-159.7
+120.5
+76.6
+89.0
+70.1
+172.4
+119.3
+159.5
 71.2
-244.1
-79.5
-74.6
-149.7
-96.5
-93.0
-85.6
-85.2
-79.2
-83.2
+247.7
+79.9
+73.0
+149.5
+96.8
+91.7
 85.3
-79.0
-97.4
+88.8
+78.8
+83.3
+83.8
+78.4
+97.1
 99.6
-66.8
-94.3
-146.1
-65.9
+66.1
+90.5
+145.3
+65.2
 
 0
-0
-0
-–6 943 444
-0
-–116 688 025
+–41 707 728
+–18 953 655
 0
 0
 0
 0
+–6 535 006
 0
-0
-0
+–109 824 024
 0
 0
 0
 0
 0
 0
-–92 507 817
 0
-–16 479 421
+0
+0
+0
+0
+0
+0
+–87 066 181
+0
+–15 510 043
 
-1 754 716
-441 586
-506 482
-526 132
-1 347 339
-3 255 796
-3 330 464
-2 642 180
-3 529 277
-1 005 998
-732 973
-200 891
-6 156 013
-2 588 864
-7 421 412
-3 122 485
-4 214 666
-8 624 064
-3 748 313
-2 287 622
-5 604 492
-926 905
+15 774 748
+12 308 277
+4 462 696
+447 351
+1 651 498
+415 610
+476 689
+495 183
+1 268 084
+3 064 279
+3 134 554
+2 486 758
+3 321 673
+946 822
+689 857
+189 074
+5 793 894
+2 436 577
+6 984 858
+2 938 809
+3 966 745
+8 116 766
+3 527 824
+2 153 056
+5 274 816
+872 381
 
-1 754 716
-441 586
-506 482
-–6 417 312
-1 347 339
-–113 432 229
-3 330 464
-2 642 180
-3 529 277
-1 005 998
-732 973
-200 891
-6 156 013
-2 588 864
-7 421 412
-3 122 485
-4 214 666
-8 624 064
-3 748 313
-–90 220 195
-5 604 492
-–15 552 516
+15 774 748
+–29 399 451
+–14 490 959
+447 351
+1 651 498
+415 610
+476 689
+–6 039 823
+1 268 084
+–106 759 745
+3 134 554
+2 486 758
+3 321 673
+946 822
+689 857
+189 074
+5 793 894
+2 436 577
+6 984 858
+2 938 809
+3 966 745
+8 116 766
+3 527 824
+–84 913 125
+5 274 816
+–14 637 662
 
 Tous les cantons
 
 100.0
 
-–297 071 427
+–279 596 637
 
-99 023 809
+93 198 879
 
-–198 047 618
+–186 397 758
 
 60
