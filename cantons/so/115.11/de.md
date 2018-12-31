@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "115.11"
 title: "Verordnung zum Gesetz über die wirkungsorientierte Verwaltungsführung"
 lang: "de"
-version: "2015-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/115.11/versions/4397/show_as_json"
+version: "2019-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/115.11/versions/4760/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14983"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Gesetz über die wirkungsorientierte Verwaltungsführung
 
 (WoV-VO)
 
-Vom 06.07.2004 (Stand 01.07.2015)
+Vom 06.07.2004 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -295,7 +295,9 @@ beschliesst:
 
 <sup>1</sup> Wer über einen Verpflichtungskredit nach § 56 Abs.1 lit. a) WoVG verfügt, führt eine Verpflichtungskreditkontrolle.
 
-<sup>2</sup> Der Verpflichtungskredit ist brutto abzurechnen, sobald das Vorhaben abgeschlossen ist und die Beiträge Dritter eingegangen sind, das Vorhaben aufgegeben oder innert 5 Jahren nach Beschluss des Kantonsrates keine Verpflichtungen eingegangen worden sind.
+<sup>2</sup> Der Verpflichtungskredit ist unter Vorbehalt von Absatz 2<sup>bis</sup> brutto abzurechnen, sobald das Vorhaben abgeschlossen ist und die Beiträge Dritter eingegangen sind, das Vorhaben aufgegeben oder innert 5 Jahren nach Beschluss des Kantonsrates keine Verpflichtungen eingegangen worden sind.\*
+
+<sup>2<sup>bis</sup></sup> Ein Verpflichtungskredit für Kleinprojekte der Investitionsrechnung muss nicht abgerechnet werden.\*
 
 <sup>3</sup> Der Regierungsrat genehmigt die Abrechnung.
 
@@ -338,6 +340,16 @@ beschliesst:
 ###### § 46 Annahme von Schenkungen und Legaten
 
 <sup>1</sup> Der Regierungsrat beschliesst über die Annahme von Schenkungen und Legaten.
+
+## 5.5<sup>bis</sup>. Staatsbeiträge\*
+
+###### § 46<sup>bis</sup>\* Arten von Staatsbeiträgen
+
+<sup>1</sup> Staatsbeiträge werden als Finanzhilfe oder Abgeltung gewährt.
+
+<sup>2</sup> Eine Finanzhilfe ist ein geldwerter Vorteil, der einer Empfängerin oder einem Empfänger ausserhalb der kantonalen Verwaltung gewährt wird, um freiwillig erbrachte Leistungen im öffentlichen Interesse zu erhalten oder zu fördern.
+
+<sup>3</sup> Eine Abgeltung ist eine Entschädigung, welche die finanziellen Lasten mildern oder ausgleichen soll, die sich aus der Erfüllung gesetzlich vorgeschriebener Aufgaben ergeben, die auf eine Empfängerin oder einen Empfänger ausserhalb der kantonalen Verwaltung übertragen werden.
 
 # 6. Übergangs- und Schlussbestimmungen
 
@@ -390,6 +402,10 @@ GS 99, 210
 | 31.03.2015 | 01.07.2015 | § 10 Abs. 1 | geändert | GS 2015, 12 |
 | 31.03.2015 | 01.07.2015 | § 10 Abs. 2 | geändert | GS 2015, 12 |
 | 31.03.2015 | 01.07.2015 | § 10 Abs. 3 | aufgehoben | GS 2015, 12 |
+| 18.09.2018 | 01.01.2019 | § 39 Abs. 2 | geändert | GS 2018, 21 |
+| 18.09.2018 | 01.01.2019 | § 39 Abs. 2<sup>bis</sup> | eingefügt | GS 2018, 21 |
+| 18.09.2018 | 01.01.2019 | Titel 5.5<sup>bis</sup>. | eingefügt | GS 2018, 21 |
+| 18.09.2018 | 01.01.2019 | § 46<sup>bis</sup> | eingefügt | GS 2018, 21 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -417,11 +433,15 @@ GS 99, 210
 | § 33 Abs. 1 | 31.10.2011 | 01.01.2012 | aufgehoben | GS 2011, 55 |
 | § 33 Abs. 5 | 31.10.2011 | 01.01.2012 | aufgehoben | GS 2011, 55 |
 | § 35 Abs. 1 | 31.10.2011 | 01.01.2012 | geändert | GS 2011, 55 |
+| § 39 Abs. 2 | 18.09.2018 | 01.01.2019 | geändert | GS 2018, 21 |
+| § 39 Abs. 2<sup>bis</sup> | 18.09.2018 | 01.01.2019 | eingefügt | GS 2018, 21 |
 | § 40 | 02.03.2009 | 01.05.2009 | totalrevidiert | - |
 | § 42 Abs. 3 | 02.03.2009 | 01.05.2009 | geändert | - |
 | § 44 | 02.03.2009 | 01.05.2009 | totalrevidiert | - |
 | § 44 Abs. 1 | 31.10.2011 | 01.01.2012 | geändert | GS 2011, 55 |
 | § 45 Abs. 3 | 02.03.2009 | 01.05.2009 | eingefügt | - |
+| Titel 5.5<sup>bis</sup>. | 18.09.2018 | 01.01.2019 | eingefügt | GS 2018, 21 |
+| § 46<sup>bis</sup> | 18.09.2018 | 01.01.2019 | eingefügt | GS 2018, 21 |
 
 [^1]: BGS 115.1.
 [^2]: BGS121.2.
