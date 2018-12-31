@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341.1"
 title: "Kantonale Verordnung über die amtliche Vermessung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/120768/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/120771/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21847"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 215.341.1
 
 Kantonale Verordnung über die amtliche Vermessung (KVAV)
-vom 05.03.1997 (Stand 01.01.2016)
+vom 05.03.1997 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 12, Artikel 13 Absatz 2, Artikel 17 Absatz 2, Artikel 23 Absatz
@@ -641,6 +641,7 @@ Beschluss
 11.11.2015
 11.11.2015
 11.11.2015
+21.11.2018
 
 10
 Inkrafttreten
@@ -666,6 +667,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2019
 
 Element
 Art. 7
@@ -690,6 +692,7 @@ Art. 16d
 Art. 17 Abs. 1
 Anhang 1
 Anhang 2
+Anhang 1
 
 Änderung
 aufgehoben
@@ -712,6 +715,7 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
@@ -738,6 +742,7 @@ BAG-Fundstelle
 15-94
 15-94
 15-94
+18-098
 
 11
 
@@ -986,6 +991,7 @@ Art. T2-1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 Anhang 2
 Anhang 2
 
@@ -1011,6 +1017,7 @@ Beschluss
 24.10.2001
 02.03.2011
 11.11.2015
+21.11.2018
 02.03.2011
 11.11.2015
 
@@ -1035,6 +1042,7 @@ Inkrafttreten
 01.01.2002
 01.06.2011
 01.01.2016
+01.01.2019
 01.06.2011
 01.01.2016
 
@@ -1056,6 +1064,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1083,6 +1092,7 @@ BAG-Fundstelle
 01-73
 11-28
 15-94
+18-098
 11-28
 15-94
 
@@ -1091,7 +1101,7 @@ BAG-Fundstelle
 215.341.1-A1
 
 Anhang 1 zu Artikel 15 Absatz 1
-(Stand 01.01.2016)
+(Stand 01.01.2019)
 
 1. Tarifpositionen
 1.1 Preisbildende Elemente
@@ -1724,8 +1734,10 @@ kumulativ angewendet werden.
 
 Aufsuchen vorhandener bzw. wegfallender GP
 – Aufsuchen bzw. Suchen ohne Hilfsmittel
-– Suchen mit Hilfsmitteln wie Messband, Instrument usw.
-Bei notwendigem Suchen mit Instrument: zusätzliches Verrechnen der Pos. 20.14
+– Suchen mit Hilfsmitteln wie Messband,
+Instrument usw.
+Bei notwendigem Suchen mit Instrument:
+zusätzliches Verrechnen der Pos. 20.14
 Rekonstruktion fehlender GP
 inkl. Kontrolle und Beurteilung allfälliger Differenzen
 Kontrolle vorhandener GP
@@ -1752,7 +1764,8 @@ Messung
 inkl. Kontrolle
 Aufnahme der nach 21.211 und 21.212 festgelegten GP inkl. Kontrolle
 Wegfallende GP
-– Entfernen wegfallende GP, siehe unter Versicherung
+– Entfernen wegfallende GP, siehe unter
+Versicherung
 Situationspunkte inkl. Gebäudepunkte
 Neue Situation
 
@@ -2124,11 +2137,13 @@ AV-Datensatz
 NBIdent, Lage- und Höhengenauigkeit, Lageund Höhenzuverlässigkeit, Punktzeichen (Artcode), Protokoll, Nummer
 40.216 – Nachführung der LFP-Pläne
 40.22 Bestimmen neuer Lagepunkt ohne Versicherung (LFP4)
-40.221 – Studium der Netzänderung/-ergänzung (analog Pos. 40.211)
+40.221 – Studium der Netzänderung/-ergänzung
+(analog Pos. 40.211)
 40.222 – Koordinatenberechnung mit oder ohne Höhe
 (analog Pos. 40.212)
 40.23 Freie Station für die Aufnahme von GP
-40.231 – Studium der Netzänderung/-ergänzung (analog Pos. 40.211, nur Hälfte)
+40.231 – Studium der Netzänderung/-ergänzung
+(analog Pos. 40.211, nur Hälfte)
 40.232 – Berechnung Abriss (analog Pos. 40.11)
 40.233 – Koordinatenberechnung ohne Höhen (analog
 Pos. 40.212)
@@ -2179,7 +2194,8 @@ FP
 
 18.0
 
-40.242 – Koordinatenberechnung mit oder ohne Höhen (analog Pos. 40.212, nur Hälfte)
+40.242 – Koordinatenberechnung mit oder ohne
+Höhen (analog Pos. 40.212, nur Hälfte)
 40.3
 Wegfallende LFP
 40.31 Wegfallende LFP
@@ -2272,7 +2288,8 @@ Pos. 41.211 bis 41.213 sind alternativ anzuwenden.
 Schnittpunkt, Mittelpunkt)
 41.22 Erfassen projektierter GP
 Bearbeitung projektierter GP inkl. Nachführung der Dateien
-41.221 – Berechnung von GP-Koordinaten nach Projekt
+41.221 – Berechnung von GP-Koordinaten nach
+Projekt
 41.222 – Einpassung für Digitalisierung
 41.223 – Bestimmung der Koordinaten durch Abgriff
 41.224 – Berechnung der Absteckungselemente
@@ -3131,6 +3148,7 @@ a = r / v * 60
 b = 25
 c = 2a + b
 z = 492
+D = c / z * 100
 
 U = Umfang des Gemeindegebietes in km
 r = mittlerer Radius des Gemeindegebietes in km
@@ -3140,12 +3158,11 @@ b = Integration in Verkehr, Parking, Verschiebung Mittagszeit
 b = in Minuten
 c = Dislokationszeit in Minuten
 z = tägliche Arbeitszeit in Minuten (41-Stunden-Woche)
+D = Dislokationszuschlag in %
 
 19
-D = c / z * 100
 
 215.341.1-A1
-D = Dislokationszuschlag in %
 
 Die Berechnung des Dislokationszuschlages für jede Gemeinde erfolgt durch die Vermessungsaufsicht.
 
@@ -3156,19 +3173,13 @@ Folgende Verrichtungen werden nach Zeitaufwand entschädigt:
 2.1.1 Mit Funktionslöhnen:
 – Verrichtungen, die nicht in den Arbeitspositionen umschrieben sind;
 – grossräumige Umnummerierungen von Gebäuden;
-– kleinere
-Rekonstruktionen
-von
-Grenzzeichen
-mit
-500 Taxpunkten.
+– kleinere Rekonstruktionen von Grenzzeichen mit weniger als 500 Taxpunkten.
 
 2.1.2 Mit Zeitmitteltarif:
 – reine Kulturgrenzmutationen
 – Grossmutationen und -rekonstruktionen (mehr als 25 000 Taxpunkte).
 
-2.2 Umschreibung der Funktionen, der Stufen
-und der Stundenansätze
+2.2 Umschreibung der Funktionen, der Stufen und der Stundenansätze
 2.2.1 Funktion
 1
 
@@ -3197,6 +3208,11 @@ G
 Technisches Hilfspersonal
 G
 Kaufmännisches Personal, qualifiziertes Sekretariatspersonal –
+Sekretariatspersonal
+G
+Sekretariatshilfspersonal
+G
+Hilfspersonal
 
 Stufen
 2
@@ -3224,44 +3240,32 @@ D
 F
 G
 E
+F
+G
 
 E
 F
 D
-
-weniger
-
-als
+E
+F
 
 20
 
-Sekretariatspersonal
-Sekretariatshilfspersonal
-Hilfspersonal
+215.341.1-A1
+1
+
 Qualifizierte Messassistentin oder qualifizierter Messassistent
 Messassistentin oder Messassistent
 Lernende 1. bis 2. Lehrjahr
 Lernende 3. bis 4. Lehrjahr
 
-215.341.1-A1
-1
+G
+G
 
 Stufen
 2
 
 3
-
-G
-G
-
-F
-G
-
-E
-F
-
-G
-G
 
 F
 E
@@ -3291,13 +3295,40 @@ erfolgt bei entsprechendem Nachweis, sonst in der Regel nach zehnjähriger
 Praxis.
 
 2.2.3 Stundenansätze
-Die Stundenansätze A bis G entsprechen den jährlich von der Koordinationskonferenz der
-Bau- und Liegenschaftsorgane der öffentlichen Bauherren KBOB festgelegten
-Stundenansätzen für das Honorar nach Zeitaufwand.
+Kategorie
+
+Taxpunkte pro Stunde
+
+A
+
+195.8
+
+B
+
+152.9
+
+C
+
+131.9
+
+D
+
+111.8
+
+E
+
+93.3
+
+F
+
+84.9
+
+G
+
+81.5
 
 2.3 Stundenansätze und Anforderungsfaktoren für Zeitmitteltarif
-Der Stundenansatz für den Zeitmitteltarif ZMT entspricht dem jährlich von der KBOB
-festgelegten Mittelansatz.
+Der Stundenansatz für den Zeitmitteltarif ZMT beträgt 136.1 Taxpunkte.
 Anforderungsfaktoren:
 reine Kulturgrenzmutationen
 Grossmutationen und -rekonstruktionen
@@ -3320,8 +3351,6 @@ GRUDA-AV
 BE-GID
 EGID
 EDID
-AV
-AVR
 
 Höhenfixpunkt
 Nummerierungsbereich-Identifikator
@@ -3333,13 +3362,6 @@ Erneuerte GRUDA, Version 2010
 Kantonaler Gebäudeidentifikator
 Eidgenössischer Gebäudeidentifikator
 Eidgenössischer Eingangsidentifikator
-Amtliche Vermessung
-Amtliche Vermessung mit reduziertem Inhalt (Geoprodukt)
-Amt für Geoinformation
-Datenformat (Interlis)
-
-AGI
-ITF
 
 22
 
@@ -3349,13 +3371,23 @@ Abkürzung
 
 Beschreibung
 
+AV
+AVR
+
+Amtliche Vermessung
+Amtliche Vermessung mit reduziertem Inhalt (Geoprodukt)
+Amt für Geoinformation
+Datenformat (Interlis)
+Datenformate marktgängiger GIS-Software
+
+AGI
+ITF
 DXF, DWG,
 DGN
 SN 612010
 DM.01
 GRUDIS
 
-Datenformate marktgängiger GIS-Software
 Schweizer Norm Nr. 612’010
 Datenmodell 2001 der amtlichen Vermessung
 Grundstückdateninformationssystems des Kantons Bern
