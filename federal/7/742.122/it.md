@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/142"
 title: "Ordinanza del 25 novembre 1998 concernente l'accesso alla rete ferroviaria (OARF)"
 short: "OARF"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/142/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-142-20170101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/142/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-142-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’accesso alla rete ferroviaria
 742.122
 
 (OARF)
-del 25 novembre 1998 (Stato 1° gennaio 2017)
+del 25 novembre 1998 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 9a capoversi 3 e 6, 9b capoverso 4, 9c capoverso 4 e 97 della legge
@@ -98,9 +98,50 @@ finanziari per almeno un anno.
 2 Se la capacità finanziaria è insufficiente, ma è in atto un risanamento finanziario,
 
 l’UFT può rilasciare un’autorizzazione provvisoria per un massimo di sei mesi.
-3 Le indicazioni sulla capacità finanziaria sono definite nell’allegato.
+3 Le indicazioni sulla capacità finanziaria sono definite nell’allegato 1.5
 
-Art. 5a
+Art. 5a6
+
+Garanzie finanziarie per i gestori dell’infrastruttura
+(art. 8d cpv. 1 lett. b Lferr)
+
+L’UFT può autorizzare un gestore dell’infrastruttura a esigere da un’impresa di
+trasporto ferroviario una garanzia finanziaria sotto forma di pagamento anticipato o
+di garanzia bancaria per i prezzi delle tracce concernenti i due mesi successivi, se
+l’impresa di trasporto ferroviario non dispone di una garanzia bancaria o di una
+fideiussione di cui all’allegato 1 numero 4 e:
+
+4
+5
+6
+
+2
+
+a.
+
+è in mora rispetto a due scadenze fra cui intercorre un periodo di almeno 30
+giorni;
+
+b.
+
+richiede nuovamente l’accesso alla rete dopo che il gestore dell’infrastruttura
+ha denunciato per mora la convenzione sull’accesso alla rete; o
+
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1651).
+Nuovo testo giusta il n. I dell’O del 5 set. 2018, in vigore dal 1° gen. 2019
+(RU 2018 3277).
+Introdotto dal n. I dell’O del 5 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3277).
+
+Accesso alla rete ferroviaria. O
+
+c.
+
+742.122
+
+secondo una valutazione della solvibilità effettuata da un organismo di verifica indipendente è molto probabile che non paghi il prezzo della traccia entro i termini.
+
+Art. 5b7
 
 Copertura assicurativa
 (art. 8d cpv. 1 lett. b Lferr)
@@ -111,24 +152,12 @@ se attesta di essere assicurata contro le conseguenze della responsabilità civi
 importo pari ad almeno 100 milioni di franchi per sinistro oppure presenta garanzie
 equivalenti.
 2 Se il contratto d’assicurazione si estingue prima della data indicata nel certificato
-
 assicurativo, la compagnia d’assicurazione s’impegna nondimeno a coprire le pretese di risarcimento secondo le disposizioni del contratto fino al momento della revoca
 dell’autorizzazione, ma al massimo per 15 giorni dopo che l’UFT è stato informato
 della fine del contratto. Come data della revoca vale il giorno in cui è passata in
 giudicato la decisione di revoca.
 
-4
-
-2
-
-Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1651).
-
-Accesso alla rete ferroviaria. O
-
 Art. 6
-
-742.122
 
 Affidabilità dei responsabili della direzione
 (art. 8d cpv.1 lett. c Lferr)
@@ -144,8 +173,7 @@ un crimine;
 
 b.
 
-infrazioni gravi o ripetute contro le prescrizioni applicabili al settore professionale in materia di retribuzione, assicurazioni sociali e condizioni di
-lavoro, in particolare la durata del lavoro e i periodi di riposo;
+infrazioni gravi o ripetute contro le prescrizioni applicabili al settore professionale in materia di retribuzione, assicurazioni sociali e condizioni di lavoro, in particolare la durata del lavoro e i periodi di riposo;
 
 c.
 
@@ -168,7 +196,17 @@ del settore
 L’impresa di trasporto ferroviario presenta il contratto collettivo di lavoro. Se non vi
 è un contratto collettivo di lavoro, deve sottoporre all’UFT almeno le indicazioni sui
 salari, sulla durata della settimana lavorativa e sul diritto alle vacanze.
+
+7
+
+Originario art. 5a.
+
+3
+
+742.122
 Art. 8
+
+Ferrovie
 
 Sede in Svizzera
 (art. 8d cpv. 1 lett. e Lferr)
@@ -176,24 +214,16 @@ Sede in Svizzera
 L’impresa di trasporto ferroviario deve essere iscritta nel registro di commercio.
 
 Sezione 3: Accesso alla rete per le imprese estere
-Art. 95
+Art. 98
 Le autorizzazioni estere di accesso alla rete possono essere riconosciute per le corse
 su tratte in prossimità della frontiera senza che a tale scopo sia necessario un accordo
 internazionale sul riconoscimento reciproco delle autorizzazioni di accesso alla rete.
 
-5
-
-Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1651).
-
-3
-
-742.122
-
-Ferrovie
-
-Sezione 3a:6 Piano di utilizzazione della rete
+Sezione 3a:9 Piano di utilizzazione della rete
 Art. 9a
+
+Contenuto10
+
 1 Il piano di utilizzazione della rete contiene un grafico reticolare e in particolare i
 
 dati concernenti:
@@ -220,11 +250,37 @@ e.
 le limitazioni dovute a chiusure di tratta prolungate.
 
 2 Se necessario, contiene dati sugli orari previsti di arrivo, partenza e transito.
-3 Il gestore dell’infrastruttura deve predisporre con sei anni di anticipo il piano di
+3 ... 11
 
-utilizzazione della rete per un anno d’orario e, se del caso, adeguare i piani di utilizzazione della rete per gli anni d’orario precedenti.
+Art. 9b12
 
-Sezione 4: Attribuzione delle tracce7
+Obblighi dei gestori dell’infrastruttura
+
+1 Nel predisporre un nuovo piano di utilizzazione della rete, i gestori dell’infra-
+
+struttura adeguano, se del caso, i piani di utilizzazione della rete esistenti.
+2 Pubblicano il piano di utilizzazione della rete in forma elettronica.
+
+8
+9
+10
+11
+12
+
+4
+
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1651).
+Introdotta dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4163).
+Introdotto dal n. I dell’O del 5 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3277).
+Abrogato dal n. I dell’O del 5 set. 2018, con effetto dal 1° gen. 2019 (RU 2018 3277).
+Introdotto dal n. I dell’O del 5 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3277).
+
+Accesso alla rete ferroviaria. O
+
+742.122
+
+Sezione 4: Attribuzione delle tracce13
 Art. 10
 
 Obblighi del gestore dell’infrastruttura
@@ -247,30 +303,13 @@ c.
 non impone alcuna condizione tecnica che non sia prevista in una legge o in
 un’ordinanza;
 
-d.8 pubblica le condizioni fondamentali dell’accesso alla rete che non sono
+d.14 pubblica le condizioni fondamentali dell’accesso alla rete che non sono
 esplicitate nella presente ordinanza e le caratteristiche tecniche essenziali
 della tratta quali il profilo (pendenza), i raggi delle curve, la lunghezza dei
 binari di scambio, le lunghezze dei marciapiedi, la classe della tratta e il dispositivo di sicurezza;
-
-6
-7
-8
-
-4
-
-Introdotta dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4163).
-Nuovo testo giusta il n. I dell’O del 16 nov. 2016 in vigore dal 1° gen. 2017
-(RU 2016 4163).
-Nuovo testo giusta il n. I dell’O del 31 ago. 2011, in vigore dal 1° ott. 2011
-(RU 2011 4331).
-
-Accesso alla rete ferroviaria. O
-
-742.122
-
-e.9 offre prestazioni supplementari (art. 22), se ciò è possibile con l’infrastruttura e il personale disponibili.
+e.15 offre prestazioni supplementari (art. 22), se ciò è possibile con l’infrastruttura e il personale disponibili.
 2 L’UFT stabilisce le modalità delle pubblicazioni.
-3 ...10
+3 …16
 
 Art. 11
 
@@ -281,7 +320,6 @@ Scadenze per la richiesta di tracce
 di orario. L’UFT fissa le scadenze per la richiesta delle tracce e la procedura
 d’attribuzione unitamente a quelle per la procedura in materia di orario.
 2 Chi richiede una traccia al di fuori delle scadenze previste al capoverso 1, ma
-
 almeno 60 giorni prima della prima corsa, è informato entro 30 giorni se la traccia
 desiderata è libera.
 3 L’ultima scadenza per richiedere la traccia scade:
@@ -298,38 +336,17 @@ b.
 4 Il gestore dell’infrastruttura può fissare a una data successiva l’ultima scadenza
 
 possibile per la richiesta.
-5 Al momento dell’attribuzione delle tracce non è necessario esibire l’autorizzazione
-
-di accesso alla rete e il certificato di sicurezza.
-Art. 11a11
-
-Cessione di tracce
-
-È vietato agli utenti della rete cedere le tracce loro attribuite a terzi.
-Art. 11b12
-
-Chiusura di tratte a causa di lavori di costruzione13
-
-1 Se a causa di lavori di costruzione una tratta deve essere temporaneamente chiusa
-
-al traffico, il gestore dell’infrastruttura deve annunciare la riduzione della disponibilità alle imprese di trasporto ferroviario interessate e ai raccordati due mesi prima
-della scadenza del termine per la richiesta di tracce orarie. Deve annunciare le chiusure durante i fine settimana e le chiusure notturne prolungate tre mesi prima. Può
-convenire a breve scadenza con le imprese di trasporto ferroviario e con i raccordati
-le chiusure che non hanno ripercussioni sulla garanzia delle coincidenze nell’ambito
-
-9
-10
-11
-12
 13
+14
+15
+16
 
+Nuovo testo giusta il n. I dell’O del 16 nov. 2016 in vigore dal 1° gen. 2017
+(RU 2016 4163).
+Nuovo testo giusta il n. I dell’O del 31 ago. 2011, in vigore dal 1° ott. 2011
+(RU 2011 4331).
 Introdotta dal n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1651).
 Abrogato dal I dell’O del 29 mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1651).
-Introdotto dal n. I dell’O del 16 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 2479).
-Introdotto dal n. I dell’O del 31 ago. 2011 (RU 2011 4331). Nuovo testo giusta il n. I
-dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1651).
-Nuovo testo giusta il n. I dell’O del 13 ago. 2014, in vigore dal 1° set. 2014
-(RU 2014 2603).
 
 5
 
@@ -337,16 +354,76 @@ Nuovo testo giusta il n. I dell’O del 13 ago. 2014, in vigore dal 1° set. 201
 
 Ferrovie
 
+5 Al momento dell’attribuzione delle tracce non è necessario esibire l’autorizzazione
+
+di accesso alla rete e il certificato di sicurezza.
+Art. 11a17
+
+Cessione di tracce
+
+È vietato agli utenti della rete cedere le tracce loro attribuite a terzi.
+Art. 11b18
+
+Chiusura di tratte a causa di lavori di costruzione19
+
+1 Se a causa di lavori di costruzione una tratta deve essere temporaneamente chiusa
+
+al traffico, il gestore dell’infrastruttura deve annunciare la riduzione della disponibilità alle imprese di trasporto ferroviario interessate e ai raccordati due mesi prima
+della scadenza del termine per la richiesta di tracce orarie. Deve annunciare le chiusure durante i fine settimana e le chiusure notturne prolungate tre mesi prima. Può
+convenire a breve scadenza con le imprese di trasporto ferroviario e con i raccordati
+le chiusure che non hanno ripercussioni sulla garanzia delle coincidenze nell’ambito
 del trasporto di viaggiatori e le chiusure per le quali sussiste la possibilità di deviare
-il traffico merci su altre tratte.14
-2 In caso di annuncio tempestivo il gestore dell’infrastruttura si assume i costi sup-
+il traffico merci su altre tratte.20
+2 Dopo aver consultato le imprese di trasporto ferroviario e i committenti del traffico
 
-plementari causati all’impresa di trasporto ferroviario o al raccordato dai servizi
-sostitutivi o dalle deviazioni. In caso di annuncio non tempestivo si assume inoltre
-gli oneri d’esercizio e la perdita di proventi causati all’impresa di trasporto ferroviario o al raccordato dalla chiusura della tratta. Se sono di lieve entità, i costi supplementari, gli oneri e la perdita di proventi non sono rimborsati.15
-3 L’UFT regola i dettagli in una direttiva.
+viaggiatori concessionario, il gestore dell’infrastruttura definisce il servizio sostitutivo e le deviazioni. Le catene di trasporto devono essere garantite. Gli orari adeguati
+vanno pubblicati almeno due mesi prima. I costi supplementari non possono essere
+trasferiti su viaggiatori, speditori e destinatari.21
+3 Il prezzo della traccia si basa sulle prestazioni effettivamente fornite.22
+4 Nel traffico viaggiatori concessionario su tratte a scartamento normale il gestore
 
-Art. 1216
+dell’infrastruttura si assume i propri costi e i costi del servizio sostitutivo di quello
+ferroviario. Le imprese di trasporto ferroviario si assumono i propri costi.23
+5 Nel rimanente traffico il gestore dell’infrastruttura indennizza le imprese di tra-
+
+sporto ferroviario per i costi supplementari delle prestazioni chilometriche connesse
+con la deviazione. L’UFT disciplina il calcolo dell’indennizzo.24
+6 Se non annuncia tempestivamente la chiusura di una tratta, il gestore dell’infra-
+
+struttura indennizza con un importo forfettario le imprese di trasporto ferroviario per
+
+17
+18
+19
+20
+21
+22
+23
+24
+
+6
+
+Introdotto dal n. I dell’O del 16 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 2479).
+Introdotto dal n. I dell’O del 31 ago. 2011 (RU 2011 4331). Nuovo testo giusta il n. I
+dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1651).
+Nuovo testo giusta il n. I dell’O del 13 ago. 2014, in vigore dal 1° set. 2014
+(RU 2014 2603).
+Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4163).
+Nuovo testo giusta il n. I dell’O del 5 set. 2018, in vigore dal 1° gen. 2019
+(RU 2018 3277).
+Nuovo testo giusta il n. I dell’O del 5 set. 2018, in vigore dal 1° gen. 2019
+(RU 2018 3277).
+Introdotto dal n. I dell’O del 5 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3277).
+Introdotto dal n. I dell’O del 5 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3277).
+
+Accesso alla rete ferroviaria. O
+
+742.122
+
+i costi supplementari e le perdite di proventi causati. L’UFT disciplina il calcolo
+dell’importo forfettario.25
+Art. 1226
 
 Attribuzione delle tracce
 
@@ -367,13 +444,13 @@ dell’infrastruttura può attribuire la traccia a un altro richiedente.
 5 Le
 
 tracce riservate ai corridoi europei per il trasporto ferroviario delle merci
-(art. 9a cpv. 1 lett. a) sono ordinate e attribuite secondo le disposizioni del regolamento n. 913/2010/UE17.
+(art. 9a cpv. 1 lett. a) sono ordinate e attribuite secondo le disposizioni del regolamento n. 913/2010/UE27.
 
 6 Sono fatte salve le disposizioni inerenti ai trasporti nell’ambito della cooperazione
 
-nazionale per la sicurezza (art. 41 della legge del 20 marzo 200918 sul trasporto di
+nazionale per la sicurezza (art. 41 della legge del 20 marzo 200928 sul trasporto di
 viaggiatori).
-Art. 12a19
+Art. 12a29
 
 Tratte saturate
 
@@ -381,32 +458,6 @@ Tratte saturate
 
 di attribuzione delle tracce a causa della capacità insufficiente della tratta, dichiara
 saturata tale tratta.
-
-14
-15
-16
-17
-
-18
-19
-
-6
-
-Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4163).
-Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4163).
-Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4163).
-Regolamento (UE) n. 913/2010 del Parlamento europeo e del Consiglio, del
-22 settembre 2010, relativo alla rete ferroviaria europea per un trasporto merci competitivo, GU L 276 del 20.10.2010, pag. 22.
-RS 745.1
-Introdotto dal n. I dell’O del 16 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 2479).
-
-Accesso alla rete ferroviaria. O
-
-742.122
-
 2 Se sono disponibili tratte alternative non saturate, queste vanno offerte a titolo
 
 sostitutivo.
@@ -415,33 +466,54 @@ sostitutivo.
 sopprimere le tracce già attribuite a treni facoltativi e di non riproporle, a condizione
 che questo contribuisca ad aumentare la capacità.
 4 In caso di saturazione di una tratta, il gestore dell’infrastruttura esegue un’analisi
-
 della capacità nella quale stabilisce le cause della saturazione e presenta misure a
 breve e medio termine per porvi rimedio. Sottopone questa analisi della capacità
-all’UFT entro tre mesi dal giorno in cui la tratta è stata dichiarata saturata. Su richiesta del gestore dell’infrastruttura l’UFT può dichiarare vincolanti per gli utenti le
-misure presentate nell’analisi della capacità.20
+all’UFT entro tre mesi dal giorno in cui la tratta è stata dichiarata saturata. Su richie-
+
+25
+26
+27
+
+28
+29
+
+Introdotto dal n. I dell’O del 5 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3277).
+Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4163).
+Regolamento (UE) n. 913/2010 del Parlamento europeo e del Consiglio, del
+22 settembre 2010, relativo alla rete ferroviaria europea per un trasporto merci competitivo, GU L 276 del 20.10.2010, pag. 22.
+RS 745.1
+Introdotto dal n. I dell’O del 16 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 2479).
+
+7
+
+742.122
+
+Ferrovie
+
+sta del gestore dell’infrastruttura l’UFT può dichiarare vincolanti per gli utenti le
+misure presentate nell’analisi della capacità.30
 5 Entro sei mesi dalla conclusione dell’analisi della capacità, il gestore dell’infra-
 
-struttura deve presentare all’UFT un piano per aumentare la capacità.21
+struttura deve presentare all’UFT un piano per aumentare la capacità.31
 6 L’UFT sottopone il piano agli utenti della tratta saturata. Approva il piano o ne
 
-richiede la modifica.22
-Art. 12b23
+richiede la modifica.32
+Art. 12b33
 
 Accordi quadro
 
 1 Il gestore dell’infrastruttura e le imprese interessate a svolgere il trasporto ferrovia-
 
 rio (art. 9a cpv. 4 Lferr) possono concludere un accordo quadro sull’accesso alla
-rete. L’accordo specifica le caratteristiche delle tracce da attribuire.24
+rete. L’accordo specifica le caratteristiche delle tracce da attribuire.34
 2 Gli accordi quadro sono conclusi di regola per due periodi di vigenza di un orario,
-
 al massimo tuttavia per un periodo di dieci anni.
 3 Gli accordi quadro non possono assicurare alcun diritto esclusivo all’utilizzazione.
 4 L’accordo quadro può essere denunciato dal gestore dell’infrastruttura per consen-
 
 tire un migliore utilizzo della tratta. L’accordo può prevedere il versamento di indennità per questi casi.
-Art. 12c25
+Art. 12c35
 
 Regole per la soluzione dei conflitti
 
@@ -449,13 +521,6 @@ Regole per la soluzione dei conflitti
 
 dell’infrastruttura cerca una soluzione di comune intesa.
 2 Se non si perviene a una soluzione, valgono i seguenti principi:
-
-20
-21
-22
-23
-24
-25
 
 a.
 
@@ -466,21 +531,7 @@ b.
 l’UFT può definire un ordine di priorità per richieste che non sono presentate
 sulla base di un accordo quadro;
 
-Nuovo testo giusta il n. I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2017
-(RU 2015 2475).
-Introdotto dal n. I dell’O del 31 ago. 2011, con effetto dal 1° ott. 2011 (RU 2011 4331).
-Introdotto dal n. I dell’O del 31 ago. 2011, con effetto dal 1° ott. 2011 (RU 2011 4331).
-Introdotto dal n. I dell’O del 16 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 2479).
-Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1651).
-Introdotto dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4163).
-
-7
-
-742.122
 c.
-
-Ferrovie
 
 in caso di richieste dello stesso rango, il gestore dell’infrastruttura esegue
 una vendita all’asta.
@@ -493,7 +544,30 @@ Indicazioni relative all’impresa di trasporto ferroviario
 
 I nomi e gli indirizzi degli utenti della rete e le indicazioni contenute negli orari di
 servizio sono pubblici.
-Art. 1426
+
+30
+31
+32
+33
+34
+35
+
+8
+
+Nuovo testo giusta il n. I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2017
+(RU 2015 2475).
+Introdotto dal n. I dell’O del 31 ago. 2011, con effetto dal 1° ott. 2011 (RU 2011 4331).
+Introdotto dal n. I dell’O del 31 ago. 2011, con effetto dal 1° ott. 2011 (RU 2011 4331).
+Introdotto dal n. I dell’O del 16 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 2479).
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1651).
+Introdotto dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4163).
+
+Accesso alla rete ferroviaria. O
+
+Art. 1436
+
+742.122
 
 Perturbazioni dell’esercizio
 
@@ -508,32 +582,21 @@ materiale.
 più giorni, il gestore dell’infrastruttura definisce le tratte alternative, le tracce e il
 servizio sostitutivo (orario d’emergenza) d’intesa con le imprese di trasporto ferroviario interessate. Pubblica l’orario d’emergenza con le modalità adeguate.
 3 L’orario d’emergenza assicura il miglior grado di utilizzo possibile della capacità
+
 disponibile. Esso garantisce le coincidenze previste nell’ambito del trasporto di
 viaggiatori.
 4 Se a causa della perturbazione una tratta deve essere chiusa presumibilmente per
 
-più di 30 giorni, il gestore dell’infrastruttura determina la quota di traffico merci
+più di tre giorni, il gestore dell’infrastruttura determina la quota di traffico merci
 detenuta dalle diverse imprese di trasporto ferroviario sulla tratta interessata dalla
-chiusura e sulla tratta alternativa. Attribuisce le tracce sulla tratta alternativa a ogni
+chiusura e sulla tratta alternativa.37 Attribuisce le tracce sulla tratta alternativa a ogni
 impresa di trasporto ferroviario in funzione della rispettiva quota di traffico detenuta
 sulla tratta interessata dalla chiusura e sulla tratta alternativa. Può procedere alla
 revoca di tracce già attribuite al traffico viaggiatori e al traffico merci se ciò serve ad
 assicurare il miglior grado di utilizzo possibile della capacità.
 5 Se la tratta alternativa attraversa le reti di più gestori dell’infrastruttura, questi
-
 istituiscono uno stato maggiore d’emergenza comune che assolve i compiti di cui ai
 capoversi 2–4.
-
-26
-
-8
-
-Nuovo testo giusta il n. I dell’O del 13 ago. 2014, in vigore dal 1° set. 2014
-(RU 2014 2603).
-
-Accesso alla rete ferroviaria. O
-
-742.122
 
 Sezione 5: Convenzione sull’accesso alla rete
 Art. 15
@@ -542,9 +605,13 @@ Forma e contenuto
 
 1 La convenzione sull’accesso alla rete (art. 9b cpv. 2 Lferr) deve essere stipulata tra
 
-il gestore dell’infrastruttura e l’impresa di trasporto ferroviario.27 Essa dev’essere
+il gestore dell’infrastruttura e l’impresa di trasporto ferroviario.38 Essa dev’essere
 stipulata in una lingua ufficiale svizzera o in inglese per scritto e in duplice copia.
 2 Essa stabilisce per lo meno:
+
+36
+37
+38
 
 a.
 
@@ -554,7 +621,20 @@ b.
 
 l’ammissibilità di ricorrere a subappaltatori o a imprese consociate e le informazioni da scambiare in questo caso;
 
-c.28 …
+Nuovo testo giusta il n. I dell’O del 13 ago. 2014, in vigore dal 1° set. 2014
+(RU 2014 2603).
+Nuovo testo giusta il n. I dell’O del 5 set. 2018, in vigore dal 1° gen. 2019
+(RU 2018 3277).
+Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4163).
+
+9
+
+742.122
+
+Ferrovie
+
+c.39 …
 d.
 
 la durata della convenzione;
@@ -580,7 +660,7 @@ i.
 
 la/e lingua/e ufficiale/i che il personale deve utilizzare;
 
-j.29
+j.40
 
 i diritti e i doveri relativi al controllo dei treni mediante appositi dispositivi.
 
@@ -593,11 +673,6 @@ Art. 16
 Diritto complementare
 
 Se la convenzione non prevede altrimenti, valgono le seguenti disposizioni:
-
-27
-28
-29
-
 a.
 
 la convenzione è trasferita senza altre formalità a un eventuale successore di diritto;
@@ -607,17 +682,7 @@ b.
 le deroghe temporali e territoriali alla traccia definita sono ammesse soltanto
 in caso di forza maggiore.
 
-Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4163).
-Abrogata dal n. I dell’O del 16 giu. 2003, con effetto dal 1° gen. 2004 (RU 2003 2479).
-Introdotta dal n. I dell’O del 31 ago. 2011, in vigore dal 1° ott. 2011 (RU 2011 4331).
-
-9
-
-742.122
-Art. 1730
-
-Ferrovie
+Art. 1741
 
 Utilizzo della propria infrastruttura
 
@@ -625,14 +690,33 @@ Se circola sulla propria infrastruttura, l’impresa deve previamente fornire al
 indicazioni ai sensi dell’articolo 15 capoverso 2 lettere e–g e j.
 
 Sezione 6: Prezzi delle tracce
-Art. 1831
+Art. 1842
 
 Principio
 
 1 La rimunerazione di cui all’articolo 9c Lferr (prezzo delle tracce) si compone del
 
-prezzo per le prestazioni di base e dei prezzi per le prestazioni supplementari.32
+prezzo per le prestazioni di base e dei prezzi per le prestazioni supplementari.43
 2 Il prezzo per le prestazioni di base si compone:
+
+39
+40
+41
+42
+43
+
+10
+
+Abrogata dal n. I dell’O del 16 giu. 2003, con effetto dal 1° gen. 2004 (RU 2003 2479).
+Introdotta dal n. I dell’O del 31 ago. 2011, in vigore dal 1° ott. 2011 (RU 2011 4331).
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1651).
+Nuovo testo giusta il n. I dell’O del 31 ago. 2011, in vigore dal 1° gen. 2013
+(RU 2011 4331).
+Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4163).
+
+Accesso alla rete ferroviaria. O
 
 a.
 
@@ -646,16 +730,16 @@ c.
 
 del prezzo dell’energia elettrica.
 
-3 Il
+742.122
 
-prezzo delle tracce per una tratta deve essere fissato senza discriminazioni
-secondo le stesse tariffe.
+3 Il prezzo delle tracce per una tratta deve essere fissato senza discriminazioni se-
 
+condo le stesse tariffe.
 4 Non sono ammessi differenziazioni e sconti che vanno oltre quelli stabiliti negli
 
 articoli 19−22. Sono ammesse convenzioni che semplificano il conteggio; dev’essere
 però possibile provare in ogni momento che terzi non ne sono svantaggiati.
-Art. 1933
+Art. 1944
 
 Prezzo di base
 
@@ -663,42 +747,40 @@ Prezzo di base
 
 conto dei diversi costi infrastrutturali che concernono la rete, della domanda e
 dell’impatto ambientale dei veicoli.
-2 L’UFT stabilisce il prezzo di base per ogni categoria di tratta in base ai dati forniti
+2 La rimunerazione in caso di disdetta corrisponde al prezzo di base per traccia di cui
 
-dai gestori dell’infrastruttura e lo suddivide in base al principio di causalità dei costi
-secondo:
+all’articolo 19 capoverso 3 lettere a–c moltiplicato per i seguenti fattori:
 a.
 
-i treni-chilometri (prezzo di base per traccia);
+0,2 in caso di rinuncia con preavviso superiore a 60 giorni;
 
 b.
 
-il treno, in funzione dell’usura causata dai veicoli del treno (prezzo di base in
-funzione dell’usura).
+0,5 in caso di rinuncia con preavviso compreso tra 60 e 31 giorni;
+
+c.
+
+0,7 in caso di rinuncia con preavviso compreso tra 30 e 5 giorni;
+
+d.
+
+0,8 in caso di rinuncia con preavviso compreso tra 4 giorni e le 24 ore precedenti la partenza prevista;
+
+e.
+
+1 in caso di rinuncia durante le 24 ore precedenti la partenza prevista;
+
+f.
+
+2 in caso di rinuncia dopo l’ora di partenza prevista.45
 
 3 Il prezzo di base per traccia viene differenziato applicando i seguenti fattori di
 
-prezzo, supplementi e sconti:34
-30
-31
-32
-33
-34
+prezzo, supplementi e sconti:46
 
-10
-
-Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1651).
-Nuovo testo giusta il n. I dell’O del 31 ago. 2011, in vigore dal 1° gen. 2013
-(RU 2011 4331).
-Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4163).
-Nuovo testo giusta il n. I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2017
-(RU 2015 2475).
-Nuovo testo giusta il n. I dell’O del 4 dic. 2015, in vigore dal 1° gen. 2017 al 31 dic. 2021
-(RU 2015 157).
-
-Accesso alla rete ferroviaria. O
+44
+45
+46
 
 a.
 
@@ -707,8 +789,6 @@ un fattore di prezzo per traccia stabilito in funzione della domanda;
 b.
 
 un fattore di prezzo per traccia stabilito in funzione della qualità;
-
-742.122
 
 c.
 
@@ -726,14 +806,26 @@ uno sconto per corse effettuate su tratte equipaggiate con il sistema di control
 f.
 
 uno sconto per trazioni che permettono di ottenere un miglior grado di utilizzo della capacità di una tratta;
+Nuovo testo giusta il n. I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2017
+(RU 2015 2475).
+Nuovo testo giusta il n. I dell’O del 5 set. 2018, in vigore dal 1° gen. 2019
+(RU 2018 3277).
+Nuovo testo giusta il n. I dell’O del 4 dic. 2015, in vigore dal 1° gen. 2017 al 31 dic. 2021
+(RU 2016 157).
 
-g.35 uno sconto di 10 centesimi per asse a partire dal quinto asse motore per tracce di treni merci transalpini sulle seguenti tratte:
+11
+
+742.122
+
+Ferrovie
+
+g.47 uno sconto di 10 centesimi per asse a partire dal quinto asse motore per tracce di treni merci transalpini sulle seguenti tratte:
 1. Brig–Iselle,
 2. Altdorf–Bellinzona.
 4 L’UFT stabilisce le trazioni e gli sconti di cui al capoverso 3 lettera f.
 5 Può incaricare terzi di esaminare il calcolo dell’usura causata dai veicoli.
 
-Art. 19a36
+Art. 19a48
 
 Fattori di prezzo, supplementi e sconti
 
@@ -745,55 +837,53 @@ considerata molto sollecitata una tratta sulla quale, nelle ore di punta, circol
 almeno sei treni ogni ora e per chilometro del binario principale. L’UFT pubblica un
 elenco di queste tratte.
 2 Il fattore di prezzo per traccia stabilito in funzione della qualità moltiplica il prezzo
-
 di base per:
+
 a.
 
-1,25 per le tracce del traffico viaggiatori concessionario a lunga distanza
-(categoria A);
+1,25 per le tracce del traffico viaggiatori concessionario a lunga distanza (categoria A);
 
 b.
 
 1 per le tracce del rimanente traffico viaggiatori concessionario (categoria B);
 
-c.37 0,7 per le tracce del traffico viaggiatori non concessionario, le corse a vuoto
+c.49 0,7 per le tracce del traffico viaggiatori non concessionario, le corse a vuoto
 del traffico viaggiatori e le tracce del traffico merci (categoria C);
-d.38 0,6 per le tracce (categoria D):
+d.50 0,6 per le tracce (categoria D):
 1. di treni di locomotive,
-
-35
-36
-37
-38
-
-Introdotta dal n. I dell’O del 4 dic. 2015, in vigore dal 1° gen. 2017 al 31 dic. 2021
-(RU 2015 157).
-Introdotto dal n. I dell’O del 31 ago. 2011, in vigore dal 1° gen. 2013 (RU 2011 4331).
-Nuovo testo giusta il n. I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2017
-(RU 2015 2475).
-Nuovo testo giusta il n. I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2017
-(RU 2015 2475).
-
-11
-
-742.122
-2.
-3.
-
-Ferrovie
-
-su cui, a pari velocità massima, il tempo di viaggio totale ha una durata
+2. su cui, a pari velocità massima, il tempo di viaggio totale ha una durata
 più lunga di almeno 15 minuti rispetto alla traccia più rapida,
-di treni trattori e di treni merci locali nel traffico a carri singoli.
-
+3. di treni trattori e di treni merci locali nel traffico a carri singoli.
 3 Alle tracce della tratta di base del Lötschberg si applica il fattore 1 per la catego-
 
-ria C e il fattore 0,7 per la categoria D.39
+ria C e il fattore 0,7 per la categoria D.51
 4 Il supplemento per le fermate stabilito in funzione della domanda ammonta a
 
 2 franchi per fermata sulle tratte con traffico misto composto da traffico regionale e
 almeno dodici treni del traffico viaggiatori a lunga distanza o del traffico merci
 interregionale al giorno. L’UFT pubblica un elenco di queste tratte.
+47
+48
+49
+50
+51
+
+12
+
+Introdotta dal n. I dell’O del 4 dic. 2015, in vigore dal 1° gen. 2017 al 31 dic. 2021
+(RU 2016 157).
+Introdotto dal n. I dell’O del 31 ago. 2011, in vigore dal 1° gen. 2013 (RU 2011 4331).
+Nuovo testo giusta il n. I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2017
+(RU 2015 2475).
+Nuovo testo giusta il n. I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2017
+(RU 2015 2475).
+Nuovo testo giusta il n. I dell’O del 4 dic. 2015, in vigore dal 1° gen. 2017 al 31 dic. 2021
+(RU 2016 157).
+
+Accesso alla rete ferroviaria. O
+
+742.122
+
 5 I supplementi e gli sconti relativi all’impatto ambientale stabiliti in funzione della
 qualità dei veicoli comprendono:
 
@@ -804,15 +894,15 @@ treni a trazione termica circolanti su tratte elettrificate, fatta eccezione per
 corse di prova, le corse con veicoli d’epoca e i treni di servizio dei gestori
 dell’infrastruttura;
 
-b.40 per i trasporti di merci pericolose, un supplemento di:
+b.52 per i trasporti di merci pericolose, un supplemento di:
 1. 2 centesimi per asse-chilometro per i veicoli non a carrelli,
 2. 4 centesimi per carrello-chilometro per i veicoli a carrelli;
-c.41 uno sconto per veicoli poco rumorosi (buono insonorizzazione).
+c.53 uno sconto per veicoli poco rumorosi (buono insonorizzazione).
 6 L’UFT può semplificare o stabilire forfettariamente i fattori di prezzo, i supple-
 
 menti e gli sconti applicabili alle corse su tratte a scartamento ridotto, sui tronchi di
-confine di cui all’allegato 2 o con veicoli storici.42
-Art. 19b43
+confine di cui all’allegato 2 o con veicoli storici.54
+Art. 19b55
 
 Buono insonorizzazione
 
@@ -820,15 +910,6 @@ Buono insonorizzazione
 
 disco o a tamburo o di ceppi frenanti in materiale sintetico l’impresa di trasporto
 ferroviario ha diritto, su domanda, a un buono insonorizzazione di:
-
-39
-40
-41
-42
-43
-
-12
-
 a.
 
 1 centesimo per asse-chilometro per i veicoli con ruote di diametro inferiore
@@ -843,26 +924,17 @@ c.
 
 3 centesimi per asse-chilometro per i veicoli dotati di freni a disco e di ruote
 con diametro uguale o superiore a 50 centimetri.
-Nuovo testo giusta il n. I dell’O del 4 dic. 2015, in vigore dal 1° gen. 2017 al 31 dic. 2021
-(RU 2015 157).
-Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1651).
-Nuovo testo giusta il n. I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2017
-(RU 2015 2475).
-Introdotto dal n. I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2017 (RU 2015 2475).
-Introdotto dal n. I dell’O del 31 ago. 2011, in vigore dal 1° gen. 2013 (RU 2011 4331).
 
-Accesso alla rete ferroviaria. O
-
-742.122
-
-2 L’UFT stabilisce caso per caso la categoria dei veicoli dotati di sistemi di frenag-
-
-gio combinati o diversi da quelli summenzionati. A questo scopo tiene conto del
+2 L’UFT stabilisce caso per caso la categoria dei veicoli dotati di sistemi di frenaggio combinati o diversi da quelli summenzionati. A questo scopo tiene conto del
 valore attestato nell’omologazione e dei valori di esercizio.
 3 Le domande vanno stilate per un anno civile e inoltrate all’UFT entro la fine di
-
 giugno dell’anno successivo. Esse devono comprendere:
+
+52
+53
+54
+55
+
 a.
 
 un elenco dei veicoli per cui viene richiesto il buono insonorizzazione;
@@ -880,22 +952,36 @@ d.
 ulteriori dati richiesti dall’UFT, che sono necessari per la valutazione della
 domanda.
 
-3bis Se la domanda non è inoltrata entro il termine stabilito, il diritto al buono insonorizzazione decade.44
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1651).
+Nuovo testo giusta il n. I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2017
+(RU 2015 2475).
+Introdotto dal n. I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2017 (RU 2015 2475).
+Introdotto dal n. I dell’O del 31 ago. 2011, in vigore dal 1° gen. 2013 (RU 2011 4331).
+
+13
+
+742.122
+
+Ferrovie
+
+3bis Se la domanda non è inoltrata entro il termine stabilito, il diritto al buono insono-
+
+rizzazione decade.56
 4 Una volta approvate dall’UFT, le domande vanno presentate ai gestori dell’infra-
 
 struttura interessati.
 5 Il buono insonorizzazione è versato dal gestore dell’infrastruttura.
 
-Art. 19c45
+Art. 19c57
 
 Sconto per il sistema di controllo automatico della marcia dei treni
-ETCS46
+ETCS58
 
 1 Su domanda, per le corse effettuate sulle tratte che sono state equipaggiate con il
 
 sistema di controllo automatico della marcia dei treni ETCS è concesso sul prezzo
-della traccia uno sconto di 25 000 franchi per anno e per equipaggiamento dei
-veicoli.47
+della traccia uno sconto di 25 000 franchi per anno e per equipaggiamento dei veicoli.59
 2 Lo sconto è concesso fino al 31 dicembre 2024 per i veicoli messi in servizio prima
 
 del 1° gennaio 2013 che non circolano né sulla tratta Mattstetten–Rothrist né sulle
@@ -906,28 +992,8 @@ zionato dalla Confederazione.
 4 Le domande vanno stilate per un anno civile e inoltrate all’UFT entro la fine di
 
 giugno dell’anno successivo. Se la domanda non è inoltrata entro il termine stabilito,
-il diritto allo sconto decade.48
-
-44
-45
-46
-47
-48
-
-Introdotto dal n. I dell’O del 13 ago. 2014, in vigore dal 1° set. 2014 (RU 2014 2603).
-Introdotto dal n. I dell’O del 31 ago. 2011, in vigore dal 1° gen. 2013 (RU 2011 4331).
-Nuovo testo giusta il n. I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2017
-(RU 2015 2475).
-Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1651).
-Introdotto dal n. I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2017 (RU 2015 2475).
-
-13
-
-742.122
-Art. 19d49
-
-Ferrovie
+il diritto allo sconto decade.60
+Art. 19d61
 
 Rimunerazione in caso di disdetta
 
@@ -939,25 +1005,53 @@ generati e contribuisce alla copertura dei costi fissi.
 2 La rimunerazione in caso di disdetta corrisponde al prezzo di base per traccia di cui
 
 all’articolo 19 capoverso 3 lettere a–c moltiplicato per i seguenti fattori:
+
+56
+57
+58
+59
+60
+61
+
+14
+
 a.
 
-0,2 in caso di rinuncia con preavviso fino a 61 giorni;
+0,2 in caso di rinuncia con preavviso superiore a 60 giorni;
 
 b.
 
-0,5 in caso di rinuncia con preavviso fino a 31 giorni;
+0,5 in caso di rinuncia con preavviso compreso tra 60 e 31 giorni;
 
 c.
 
-0,8 in caso di rinuncia entro le 17.00 del giorno precedente;
+0,7 in caso di rinuncia con preavviso compreso tra 30 e 5 giorni;
 
 d.
 
-1 in caso di rinuncia dopo le 17.00 del giorno precedente;
+0,8 in caso di rinuncia con preavviso compreso tra 4 giorni e le 24 ore precedenti la partenza prevista;
+
+Introdotto dal n. I dell’O del 13 ago. 2014, in vigore dal 1° set. 2014 (RU 2014 2603).
+Introdotto dal n. I dell’O del 31 ago. 2011, in vigore dal 1° gen. 2013 (RU 2011 4331).
+Nuovo testo giusta il n. I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2017
+(RU 2015 2475).
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1651).
+Introdotto dal n. I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2017 (RU 2015 2475).
+Introdotto dal n. I dell’O del 31 ago. 2011 (RU 2011 4331). Nuovo testo giusta il n. I
+dell’O del 24 giu. 2015, in vigore dal 1° gen. 2017 (RU 2015 2475).
+
+Accesso alla rete ferroviaria. O
+
+742.122
 
 e.
 
-2 in caso di rinuncia dopo la partenza del treno secondo orario.
+1 in caso di rinuncia durante le 24 ore precedenti la partenza prevista;
+
+f.
+
+2 in caso di rinuncia dopo l’ora di partenza prevista.62
 
 3 Su tratte saturate (art. 12a) la rimunerazione in caso di disdetta si applica anche per
 
@@ -973,51 +1067,17 @@ tracce ordinate, se l’ordinazione provoca conflitti per gli utenti e il gestor
 dell’infrastruttura ha informato gli utenti interessati da almeno cinque giorni
 lavorativi.
 
-Art. 19e50
-
-Carattere vincolante
-
-1 I piani di utilizzazione della rete sono vincolanti per i gestori dell’infrastruttura e
-
-per le autorità.
-2 Valgono per l’anno d’orario in questione fino all’attribuzione ordinaria delle trac-
-
-ce.
-Art. 19f51
-
-Pubblicazione
-
-I gestori dell’infrastruttura pubblicano i propri piani di utilizzazione della rete in
-forma elettronica.
-Art. 2052
+Art. 19e e 19f63
+Art. 2064
 
 Contributo di copertura
 
 1 Nel traffico viaggiatori non concessionario, il contributo di copertura è fissato a
 
 0,0027 franchi per chilometro dell’offerta, fatta eccezione per le corse a vuoto.
+1bis Nel traffico viaggiatori concessionario, per il calcolo del contributo di copertura
 
-49
-50
-51
-52
-
-14
-
-Introdotto dal n. I dell’O del 31 ago. 2011 (RU 2011 4331). Nuovo testo giusta il n. I
-dell’O del 24 giu. 2015, in vigore dal 1° gen. 2017 (RU 2015 2475).
-Introdotto dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4163).
-Introdotto dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4163).
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5813).
-
-Accesso alla rete ferroviaria. O
-
-742.122
-
-1bis Nel traffico viaggiatori concessionario, il contributo di copertura è calcolato in
-base al ricavo dal traffico. Quest’ultimo comprende i proventi ottenuti dalla vendita
-dei titoli di trasporto, dalle prenotazioni, dai supplementi e dal trasporto di bagagli.53
+sono determinanti i proventi ottenuti dalla vendita dei titoli di trasporto, dalle prenotazioni, dai supplementi e dal trasporto di bagagli.65
 2 Nel traffico viaggiatori concessionario, il contributo di copertura è fissato dal-
 
 l’autorità di concessione nel modo seguente:
@@ -1032,60 +1092,78 @@ b.
 per gli altri tipi di traffico, all’atto del rilascio della concessione in base alla
 domanda e alla proposta dei gestori dell’infrastruttura interessati; se la concessione è rilasciata per più di cinque anni, occorre prevedere un riesame periodico e una rideterminazione del contributo di copertura.
 
-3 I contributi di copertura nel traffico viaggiatori concessionario devono essere pub-
-
-blicati (art. 10).
+3 I contributi di copertura nel traffico viaggiatori concessionario devono essere pubblicati (art. 10).
 4 Fatto salvo il capoverso 5, nel traffico merci non si riscuote alcun contributo di
+copertura.66
 
-copertura.54
+62
+63
+64
+65
+66
+
+Nuovo testo giusta il n. I dell’O del 5 set. 2018, in vigore dal 1° gen. 2019
+(RU 2018 3277).
+Introdotti dal n. I dell’O del 16 nov. 2016 (RU 2016 4163). Abrogati dal n. I dell’O del
+5 set. 2018, con effetto dal 1° gen. 2019 (RU 2018 3277).
+Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5813).
+Introdotto dal n. I dell’O del 31 ago. 2011 (RU 2011 4331). Nuovo testo giusta il n. I
+dell’O del 5 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3277).
+Nuovo testo giusta il n. I dell’O del 31 ago. 2011, in vigore dal 1° ott. 2011
+(RU 2011 4331).
+
+15
+
+742.122
+
+Ferrovie
+
 5 Se il contributo di copertura è fissato nell’ambito di una vendita all’asta di cui
 
-all’articolo 12 capoverso 1, è dovuto l’importo così stabilito.55
+all’articolo 12c capoverso 2 lettera c, è dovuto l’importo così stabilito.67
 6 I capoversi 1bis–3 e 5 si applicano per analogia ai trasporti con autorizzazione
 
-federale.56
-Art. 20a57
+federale.68
+Art. 20a69
 
 Prezzo dell’energia elettrica
 
 1 L’UFT stabilisce il prezzo dell’energia elettrica in base ai dati forniti dai gestori
 
-dell’infrastruttura in modo che, complessivamente, non ne risultino costi non
-coperti.
+dell’infrastruttura in modo che, complessivamente, non ne risultino costi non coperti. Tiene conto dei risultati degli anni precedenti.70
 2 Nelle ore di punta il prezzo dell’energia elettrica è aumentato del 20 per cento,
 
 mentre dalle 22.00 alle 6.00 è ridotto del 40 per cento.
-3 Qualora gli utenti della rete rinuncino all’installazione sui veicoli di apparecchi di
+3 Le imprese di trasporto ferroviario misurano il consumo di energia elettrica con
 
-misurazione del consumo di energia elettrica e alla taratura di tali apparecchi, i
-gestori dell’infrastruttura possono stabilire tariffe per ogni categoria di treno sulla
-base di misurazioni tipo. Nella determinazione delle tariffe devono tener conto del
-consumo di energia elettrica dei dispositivi che migliorano il comfort e dell’efficienza energetica dei veicoli..
+appositi dispositivi installati sui veicoli. Per questi dispositivi devono disporre di
+un certificato di conformità rilasciato sulla base di una valutazione della conformità
+effettuata da un organismo notificato. Se lungo le tratte interoperabili di cui
+all’articolo 15a capoverso 1 dell’ordinanza del 23 novembre 198371 sulle ferrovie
+non misurano il consumo di energia elettrica con questi dispositivi, dal 1° gennaio
+2020 il gestore dell’infrastruttura applica un supplemento del 25 per cento al valore
+di riferimento forfettario stabilito per la categoria di treno corrispondente. L’UFT
+stabilisce i valori di riferimento forfettari in base ai valori medi misurati per ogni
+categoria di treno.72
+4 Per le corse con veicoli motore d’epoca non è applicato alcun supplemento.73
 
-53
-54
-55
-56
-57
-
-Introdotto dal n. I dell’O del 31 ago. 2011, con effetto dal 1° ott. 2011 (RU 2011 4331).
-Nuovo testo giusta il n. I dell’O del 31 ago. 2011, in vigore dal 1° ott. 2011
-(RU 2011 4331).
-Introdotto dal n. I dell’O del 31 ago. 2011, con effetto dal 1° ott. 2011 (RU 2011 4331).
-Introdotto dal n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1651).
-Introdotto dal n. I dell’O del 4 nov. 2009 (RU 2009 5813). Nuovo testo giusta il n. I
-dell’O del 31 ago. 2011, in vigore dal 1° gen. 2013 (RU 2011 4331).
-
-15
-
-742.122
-Art. 2158
-
-Ferrovie
+Art. 2174
 
 Prestazioni di base
 
 1 Le prestazioni di base comprendono:
+
+67
+68
+69
+70
+71
+72
+73
+74
+
+16
 
 a.
 
@@ -1100,12 +1178,28 @@ c.
 
 lo svolgimento sicuro e puntuale dell’esercizio sulla tratta, nelle stazioni di
 transito e nei nodi, incluse le prestazioni di telecomunicazione e informatiche necessarie a tale scopo;
+Introdotto dal n. I dell’O del 31 ago. 2011 (RU 2011 4331). Nuovo testo giusta il n. I
+dell’O del 5 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3277).
+Introdotto dal n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1651).
+Introdotto dal n. I dell’O del 4 nov. 2009 (RU 2009 5813). Nuovo testo giusta il n. I
+dell’O del 31 ago. 2011, in vigore dal 1° gen. 2013 (RU 2011 4331).
+Nuovo testo giusta il n. I dell’O del 5 set. 2018, in vigore dal 1° gen. 2019
+(RU 2018 3277).
+RS 742.141.1
+Nuovo testo giusta il n. I dell’O del 5 set. 2018, in vigore dal 1° gen. 2019
+(RU 2018 3277).
+Introdotto dal n. I dell’O del 5 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3277).
+Nuovo testo giusta il n. I dell’O del 31 ago. 2011, in vigore dal 1° gen. 2013
+(RU 2011 4331).
+
+Accesso alla rete ferroviaria. O
+
+742.122
 
 d.
 
 per i treni viaggiatori, l’utilizzazione di un binario con bordo del marciapiede nelle stazioni di partenza, intermedie e di arrivo dei treni nel rispetto delle
-esigenze del sistema di trasporto, nonché l’accesso dei passeggeri agli
-impianti di tali stazioni destinati al pubblico;
+esigenze del sistema di trasporto, nonché l’accesso dei passeggeri agli impianti di tali stazioni destinati al pubblico;
 
 e.
 
@@ -1124,9 +1218,9 @@ Prestazioni supplementari
 1 I gestori dell’infrastruttura fissano i prezzi delle seguenti prestazioni supplementari
 
 senza discriminazioni e li pubblicano, se tali prestazioni possono essere offerte con
-l’infrastruttura e il personale disponibili (art. 10):59
-a.60 disponibilità di tracce per treni facoltativi;
-b.61 occupazione del binario sulla tratta in caso di periodo d’attesa chiesto
+l’infrastruttura e il personale disponibili (art. 10):75
+a.76 disponibilità di tracce per treni facoltativi;
+b.77 occupazione del binario sulla tratta in caso di periodo d’attesa chiesto
 dall’impresa di trasporto ferroviario, non dovuto al traffico sistematico;
 c.
 
@@ -1136,28 +1230,7 @@ d.
 
 percorsi di manovra;
 
-e.62 approvvigionamento stazionario di treni viaggiatori in acqua ed energia elettrica, eliminazione di rifiuti, feci e acque di rifiuto;
-58
-59
-60
-61
-62
-
-16
-
-Nuovo testo giusta il n. I dell’O del 31 ago. 2011, in vigore dal 1° gen. 2013
-(RU 2011 4331).
-Nuovo testo giusta il n. I dell’O del del 16 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 2479).
-Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1651).
-Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4163).
-Nuovo testo giusta il n. I dell’O del 31 ago. 2011, in vigore dal 1° gen. 2013
-(RU 2011 4331).
-
-Accesso alla rete ferroviaria. O
-
+e.78 approvvigionamento stazionario di veicoli in acqua ed energia elettrica, eliminazione di rifiuti, feci e acque di rifiuto;
 f.
 
 utilizzazione del binario e degli impianti di carico;
@@ -1170,25 +1243,47 @@ h.
 
 liberazione di una tratta al di fuori delle ore d’esercizio abituali;
 
+i.79 prestazioni del servizio manovra, nella misura in cui non sono fornite in stazioni di smistamento;
+j.80 prestazioni supplementari per l’informazione all’utenza;
+
+75
+76
+77
+78
+79
+80
+
+Nuovo testo giusta il n. I dell’O del del 16 giu. 2003, in vigore dal 1° gen. 2004
+(RU 2003 2479).
+Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1651).
+Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4163).
+Nuovo testo giusta il n. I dell’O del 5 set. 2018, in vigore dal 1° gen. 2019
+(RU 2018 3277).
+Introdotta dal n. I dell’O del 16 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 2479).
+Introdotta dal n. I dell’O del 31 ago. 2011, in vigore dal 1° gen. 2013 (RU 2011 4331).
+
+17
+
 742.122
 
-i.63 prestazioni del servizio manovra, nella misura in cui non sono fornite in stazioni di smistamento;
-j.64 prestazioni supplementari per l’informazione all’utenza;
-k. 65 ausili per gli accompagnatori di treni del traffico a lunga distanza volti a
-migliorare la gestione dell’esercizio, in particolare la videosorveglianza dei
+Ferrovie
+
+k. 81 ausili per gli accompagnatori di treni del traffico a lunga distanza volti a migliorare la gestione dell’esercizio, in particolare la videosorveglianza dei
 bordi dei marciapiedi;
-l.66 onere supplementare in caso di ordinazioni di tracce avvenute dopo le ore 17
+l.82 onere supplementare in caso di ordinazioni di tracce avvenute dopo le ore 17
 del giorno precedente (art. 11 cpv. 3 lett. a);
-m.67 onere supplementare in caso di modifiche di tracce già attribuite.
+m.83 onere supplementare in caso di modifiche di tracce già attribuite.
 2 I prezzi di cui al capoverso 1 lettere a, b, c ed f sono fissati secondo l’ubicazione in
 
 funzione della domanda e del valore dell’investimento. Gli altri prezzi sono fissati
 per analogia secondo i principi di cui nell’articolo 19. Inoltre, è possibile far valere
-proporzionalmente i costi del capitale e di ammortamento relativi a impianti utilizzati prevalentemente per la fornitura delle prestazioni supplementari.68
+proporzionalmente i costi del capitale e di ammortamento relativi a impianti utilizzati prevalentemente per la fornitura delle prestazioni supplementari.84
 3 Gli utenti della rete possono acquistare le prestazioni di cui al capoverso 1 lettera i,
 
 a prezzi liberamente negoziabili, anche presso imprese diverse dal gestore dell’infrastruttura. In tal caso, tali prestazioni sono considerate prestazioni di servizio (art.
-23).69
+23).85
 Art. 23
 
 Prestazioni di servizio
@@ -1197,17 +1292,17 @@ Prestazioni di servizio
 
 liberamente negoziabili anche presso imprese diverse dal gestore dell’infrastruttura.
 Non rientrano nell’accesso alla rete e comprendono in particolare:
-a.70 …
+a.86 …
 b.
 
-63
-64
-65
-66
-67
-68
-69
-70
+81
+82
+83
+84
+85
+86
+
+18
 
 prestazioni di distribuzione;
 
@@ -1222,8 +1317,7 @@ intervento per ovviare a difetti non tali da impedire l’esercizio, piccola man
 e.
 
 prestazioni di telecomunicazione e di informatica che non concernono la circolazione dei treni propriamente detta.
-Introdotta dal n. I dell’O del 16 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 2479).
-Introdotta dal n. I dell’O del 31 ago. 2011, in vigore dal 1° gen. 2013 (RU 2011 4331).
+
 Introdotta dal n. I dell’O del 31 ago. 2011, in vigore dal 1° gen. 2013 (RU 2011 4331).
 Introdotta dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4163).
 Introdotta dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4163).
@@ -1232,29 +1326,25 @@ Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
 Introdotto dal n. I dell’O del 16 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 2479).
 Abrogata dal n. I dell’O del 16 giu. 2003, con effetto dal 1° gen. 2004 (RU 2003 2479).
 
-17
+Accesso alla rete ferroviaria. O
 
 742.122
 
-Ferrovie
-
 Sezione 7: Sorveglianza dell’accesso alla rete
-Art. 2471
+Art. 2487
 
 Diritto di controllo del gestore dell’infrastruttura
 
 1 Il gestore dell’infrastruttura può effettuare controlli per verificare se le imprese di
 
 trasporto ferroviario rispettano le prescrizioni. I controlli non devono ostacolare
-l’esercizio, salvo in caso di sospetto obiettivamente fondato.72
-2 Il gestore dell’infrastruttura comunica all’UFT le irregolarità constatate in occa-
-
-sione di tali controlli.
+l’esercizio, salvo in caso di sospetto obiettivamente fondato.88
+2 Il gestore dell’infrastruttura comunica all’UFT le irregolarità constatate in occasione di tali controlli.
 3 In caso di rischio evidente per passeggeri, terzi, impianti o altri treni, il gestore
-
 dell’infrastruttura può vietare a un treno di proseguire la corsa. Ne informa l’UFT
 entro tre giorni lavorativi.
-Art. 2573
+
+Art. 2589
 
 Commissione di arbitrato
 
@@ -1266,7 +1356,7 @@ essere necessariamente cittadini svizzeri.
 fine dell’istruttoria e a notificarla alle parti.
 3 Se la Commissione deve giudicare questioni fondamentali che toccano la legge
 
-federale del 6 ottobre 199574 sui cartelli e altre limitazioni della concorrenza, consulta la Commissione della concorrenza. Nella sua decisione, la Commissione di
+federale del 6 ottobre 199590 sui cartelli e altre limitazioni della concorrenza, consulta la Commissione della concorrenza. Nella sua decisione, la Commissione di
 arbitrato menziona il parere della Commissione della concorrenza.
 Art. 26
 
@@ -1282,12 +1372,10 @@ tratta o prevede di percorrerla, può chiedere che gli vengano comunicati i prez
 delle tracce. In caso di contenzioso in merito al diritto di consultazione, decide la
 Commissione di arbitrato.
 
-71
-72
-73
-74
-
-18
+87
+88
+89
+90
 
 Nuovo testo giusta il n. I 4 dell’O del 4 nov. 2009 (prima fase della Riforma delle
 ferrovie 2), in vigore dal 1° gen. 2010 (RU 2009 5959).
@@ -1297,18 +1385,19 @@ Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 201
 (RU 2013 1651).
 RS 251
 
-Accesso alla rete ferroviaria. O
+19
 
 742.122
+
+Ferrovie
 
 Sezione 8: Revoca dell’autorizzazione di accesso alla rete
 Art. 27
 1 L’UFT revoca l’autorizzazione di accesso alla rete se il titolare non adempie più le
-
 condizioni.
 2 Se il titolare di un’autorizzazione estera non adempie più i requisiti di cui agli arti-
 
-coli 4 – 8, l’UFT gli vieta l’accesso alla rete. L’UFT comunica questo divieto al
+coli 4–8, l’UFT gli vieta l’accesso alla rete. L’UFT comunica questo divieto al
 servizio che ha rilasciato l’autorizzazione
 3 La revoca di un’autorizzazione estera riconosciuta in Svizzera vale anche per la
 
@@ -1319,23 +1408,23 @@ Art. 28
 
 Modifica del diritto previgente
 
-…75
+…91
 Art. 29
 
 Disposizioni transitorie
 
-1 Per il traffico commissionato sulla base dell’ordinanza del 18 dicembre 199576
+1 Per il traffico commissionato sulla base dell’ordinanza del 18 dicembre 199592
 
 sulle indennità, i prezzi delle tracce validi all’entrata in vigore della presente ordinanza e le indennità per le attuali stazioni e tratte comuni rimangono in vigore fino
 al cambiamento d’orario nel 1999. Il termine ai sensi dell’articolo 20 capoverso 1
 lettera a è applicato per la prima volta all’anno d’orario 2001/2002.
 2 Per le imprese di trasporto che prima dell’entrata in vigore della presente ordinanza
-
 impiegavano i propri veicoli su tratte estere, la domanda di rilascio di
 un’autorizzazione per l’accesso alla rete è trattata come la domanda di rinnovo di
 detta autorizzazione. L’UFT accorda un termine da sei a 24 mesi per i necessari
 adeguamenti risultanti dal nuovo diritto. Durante questo termine non è ancora necessario un certificato di sicurezza.
-Art. 29a77
+
+Art. 29a93
 
 Disposizioni transitorie della modifica del 29 maggio 2013
 
@@ -1347,10 +1436,12 @@ valide sino alla loro scadenza.
 scartamento normale non necessitano di un’autorizzazione di accesso alla rete fino al
 31 dicembre 2014.
 
-75
-76
+91
+92
 
-77
+93
+
+20
 
 Le mod. possono essere consultate alla RU 1999 1070.
 [RU 1996 443 2747, 1999 1070 art. 28 n. 1. RU 2009 5981 art. 26 lett. a]. Vedi ora
@@ -1358,28 +1449,27 @@ l’O del 14 ott. 2015 sulle concessioni, sulla pianificazione e sul finanziamen
 dell’infrastruttura ferroviaria (RS 742.120).
 Introdotto dal n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1651).
 
-19
+Accesso alla rete ferroviaria. O
 
 742.122
 
-Ferrovie
-
 3 Le imprese di trasporto ferroviario che circolano esclusivamente su proprie tratte a
-
 scartamento ridotto non necessitano di un’autorizzazione di accesso alla rete fino al
 31 dicembre 2015.
+
 Art. 30
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-20
-
-Accesso alla rete ferroviaria. O
+21
 
 742.122
-Allegato 178
+
+Ferrovie
+
+Allegato 194
 (art. 5)
 
 Indicazioni sulla capacità finanziaria
@@ -1426,18 +1516,18 @@ di cui al numero 1.
 disponibili in Svizzera, l’UFT può esigere una garanzia bancaria o una fideiussione
 di un’impresa svizzera solvibile.
 
-78
+94
+
+22
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1651).
 
-21
-
 742.122
 
-Ferrovie
+Accesso alla rete ferroviaria. O
 
-Allegato 279
+Allegato 295
 (art. 19a cpv. 6)
 
 Tronchi di confine
@@ -1451,43 +1541,58 @@ Basel Bad Bf – confine (– Basel Bad Rbf)
 
 3.
 
-Basel Bad Bf – confine d’infrastruttura BEV/FFS – Basel SBB PB/RB
+Basel Bad Bf – confine d’infrastruttura BEV96/FFS – Basel SBB PB97/RB98
 
 4.
 
-Basel Bad Bf – confine (– Grenzach)
+Basel RB-Nordkopf – Basel St. Jakob – Basel GB99 – Basel SBB
 
 5.
 
-Basel Bad Bf – confine (– Lörrach)
+Basel Bad Bf – confine (– Grenzach)
 
 6.
 
-(Kreuzlingen –) confine d’infrastruttura FFS/BEV – confine (– Konstanz)
+Basel Bad Bf – confine (– Lörrach)
 
 7.
 
-(Kreuzlingen Hafen –) confine d’infrastruttura FFS/BEV – confine (– Konstanz)
+(Kreuzlingen –) confine d’infrastruttura FFS/BEV – confine (– Konstanz)
 
 8.
 
-Schaffhausen – confine (– Gottmadingen)
+(Kreuzlingen Hafen –) confine d’infrastruttura FFS/BEV – confine (– Konstanz)
 
 9.
 
-Schaffhausen – confine (– Erzingen [Baden])
+Schaffhausen – confine (– Gottmadingen)
 
-10. St. Margrethen – confine (Austria)
-11. Buchs SG – confine (Principato del Liechtenstein)
-12. Basel SBB – Basel St. Johann – confine (Francia)
-13. Vallorbe – confine (Francia)
-14. Genève-La Praille – La Plaine – confine (Francia)
-15. Genève-Cornavin – La Plaine – confine (Francia)
-16. Chiasso Smistamento – confine (Italia)
+10. Schaffhausen – confine (– Erzingen [Baden])
+11. St. Margrethen – confine (Austria)
+12. Buchs SG – confine (Principato del Liechtenstein)
+13. Basel SBB – Basel St. Johann – confine (Francia)
+14. Vallorbe – confine (Francia)
+15. Genève-La Praille – La Plaine – confine (Francia)
+16. Genève-Cornavin – La Plaine – confine (Francia)
+17. Chiasso Smistamento – confine (Italia)
 
-79
+95
+96
+97
+98
+99
 
-22
+Nuovo testo giusta il n. II dell’O del 5 set. 2018, in vigore dal 1° gen. 2019
+(RU 2018 3277).
+BEV: proprietà delle ferrovie federali tedesche
+PB: stazione viaggiatori
+RB: stazione di smistamento
+GB: stazione merci
 
-Nuovo testo giusta il n. II dell’O del 24 giu. 2015, in vigore dal 1° gen. 2017
-(RU 2015 2475).
+23
+
+742.122
+
+24
+
+Ferrovie
