@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.21"
 title: "Grossratsbeschluss betreffend die Umschreibung der evangelisch-reformierten Kirchgemeinden des Kantons Bern"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/118638/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/118641/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21511"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Arrêté du Grand Conseil
 concernant la circonscription des paroisses réformées évangéliques du
 canton de Berne
-du 06.06.2012 (état au 01.01.2018)
+du 06.06.2012 (état au 01.01.2019)
 
 Le Grand Conseil du canton de Berne,
 vu l’article 108 de la Constitution cantonale 1) et l’article 8 de la loi du 6 mai
@@ -134,6 +134,11 @@ Grandval
 
 Corcelles (BE), Crémines, Eschert, Grandval
 
+Haute-Birse *
+
+Loveresse, Reconvilier, Saicourt, Saules (BE),
+Tavannes
+
 La Ferrière
 
 La Ferrière *
@@ -151,10 +156,9 @@ Nods
 
 Nods
 
-Reconvilier
+... *
 
-Loveresse, Reconvilier, Saicourt (sans Le Fuet
-et Bellelay), Saules (BE)
+…
 
 Renan
 
@@ -180,9 +184,9 @@ Sornetan
 
 Petit-Val, Rebévelier *
 
-Tavannes
+... *
 
-Bellelay (commune de Saicourt), Le Fuet (commune de Saicourt), Tavannes
+…
 
 Tramelan
 
@@ -295,7 +299,7 @@ Brüttelen, Ins, Müntschemier, Treiten
 
 Kallnach-Niederried
 
-Kallnach *
+Kallnach (sans la localité de Golaten) *
 
 Kappelen-Werdt
 
@@ -813,9 +817,10 @@ Ferenbalm (en outre les communes fribourgeoises d'Agriswil, de Ried [en partie],
 
 Bernisch und freiburgisch Kerzers
 
-Golaten, Gurbrü, Wileroltigen (en outre les
+Localité de Golaten de la commune municipale
+de Kallnach, Gurbrü, Wileroltigen (en outre les
 communes fribourgeoises de Chiètres et de
-Frasses)
+Frasses) *
 
 Belp, Belpberg, Toffen
 
@@ -864,8 +869,8 @@ Guggisberg
 
 Jegenstorf-Urtenen
 
-Iffwil, Jegenstorf, Mattstetten, De la localité de
-Scheunen de la commune municipale de Jegenstorf, seulement le hameau de Oberscheunen Urtenen- Schönbühl, Zuzwil (BE) *
+Iffwil, Jegenstorf, Mattstetten, de la localité de
+Scheunen de la commune municipale de Jegenstorf, seulement le hameau de Oberscheunen, Urtenen-Schönbühl, Zuzwil (BE) *
 
 Ittigen
 
@@ -926,7 +931,7 @@ Moosseedorf, Münchenbuchsee, Wiggiswil
 
 Münchenwiler-Clavaleyres, Bernisch Murten
 
-Clavaleyres Münchenwiler
+Clavaleyres, Münchenwiler *
 
 Münsingen
 
@@ -1808,6 +1813,14 @@ Entrée en vigueur
 
 01.01.2018
 
+28.11.2018
+
+01.01.2019
+
+28.11.2018
+
+01.01.2019
+
 Elément
 
 Modification
@@ -1831,6 +1844,8 @@ mixtes"
 Art. A1-5 al. 2, Tableau, "..."
 Art. A1-5 al. 2, Tableau, "SaanenGsteig"
 Art. A1-5 al. 2, Tableau, "SaanenGsteig" / "Communes municipales / communes mixtes"
+Art. A1-1 al. 1, Tableau, "HauteBirse"
+Art. A1-1 al. 1, Tableau, "..."
 
 modifié
 
@@ -1864,9 +1879,81 @@ modifié
 
 17-062
 
+introduit
+
+18-100
+
+abrogé
+
+18-100
+
 29
+Décision
 
 411.21
+
+28.11.2018
+
+Entrée en vigueur
+01.01.2019
+
+28.11.2018
+
+01.01.2019
+
+28.11.2018
+
+01.01.2019
+
+28.11.2018
+
+01.01.2019
+
+28.11.2018
+
+01.01.2019
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A1-1 al. 1, Tableau, "..."
+Art. A1-2 al. 2, Tableau, "KallnachNiederried" /
+"Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Bernisch
+und freiburgisch
+Kerzers" / "Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Jegenstorf-Urtenen" /
+"Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Münchenwiler-Clavaleyres,
+Bernisch
+Murten" / "Communes municipales / communes mixtes"
+
+abrogé
+
+18-100
+
+modifié
+
+18-100
+
+modifié
+
+18-100
+
+modifié
+
+18-100
+
+modifié
+
+18-100
+
+411.21
+
+30
 
 Tableau des modifications par disposition
 Elément
@@ -1889,8 +1976,10 @@ Art. A1-1 al. 1, Tableau, "Bévilard" /
 "Communes municipales / communes mixtes"
 Art. A1-1 al. 1, Tableau, "Diesse" /
 "Communes municipales / communes mixtes"
+Art. A1-1 al. 1, Tableau, "HauteBirse"
 Art. A1-1 al. 1, Tableau, "La Ferrière" / "Communes municipales / communes mixtes"
 Art. A1-1 al. 1, Tableau, "La Ferrière" / "Communes municipales / communes mixtes"
+Art. A1-1 al. 1, Tableau, "..."
 Art. A1-1 al. 1, Tableau, "Rondchâtel" / "Communes
 municipales /
 communes
@@ -1899,9 +1988,6 @@ Art. A1-1 al. 1, Tableau, "Rondchâtel" / "Communes
 municipales /
 communes
 mixtes"
-Art. A1-1 al. 1, Tableau,
-"Sornetan" /
-"Communes municipales / communes mixtes"
 
 première version
 modifié
@@ -1917,6 +2003,14 @@ modifié
 
 13-97
 
+28.11.2018
+
+01.01.2019
+
+introduit
+
+18-100
+
 16.11.2016
 
 01.01.2017
@@ -1932,6 +2026,14 @@ modifié
 modifié
 
 17-062
+
+28.11.2018
+
+01.01.2019
+
+abrogé
+
+18-100
 
 06.11.2013
 
@@ -1949,17 +2051,9 @@ modifié
 
 14-110
 
-12.11.2014
-
-01.01.2015
-
-modifié
-
-14-110
+31
 
 411.21
-
-30
 
 Elément
 
@@ -1969,10 +2063,10 @@ Modification
 
 Référence ROB
 
-16.11.2016
+12.11.2014
 
 Entrée en vigueur
-01.01.2017
+01.01.2015
 
 Art. A1-1 al. 1, Tableau,
 "Sornetan" /
@@ -1980,16 +2074,24 @@ Art. A1-1 al. 1, Tableau,
 Art. A1-1 al. 1, Tableau,
 "Sornetan" /
 "Communes municipales / communes mixtes"
+Art. A1-1 al. 1, Tableau,
+"Sornetan" /
+"Communes municipales / communes mixtes"
+Art. A1-1 al. 1, Tableau, "..."
 Art. A1-2 al. 2, Tableau, "Diessbach" / "Communes municipales / communes mixtes"
 Art. A1-2 al. 2, Tableau, "Grossaffoltern" / "Communes municipales / communes mixtes"
 Art. A1-2 al. 2, Tableau, "KallnachNiederried" /
 "Communes municipales / communes mixtes"
-Art. A1-2 al. 2, Tableau, "Lyss" /
+Art. A1-2 al. 2, Tableau, "KallnachNiederried" /
 "Communes municipales / communes mixtes"
-Art. A1-2 al. 2, Tableau, "Oberwil
-bei Büren" /
-"Communes municipales / communes mixtes"
-Art. A1-2 al. 2, Tableau, "Rapperswil (BE)"
+
+modifié
+
+14-110
+
+16.11.2016
+
+01.01.2017
 
 modifié
 
@@ -2003,6 +2105,22 @@ modifié
 
 17-062
 
+28.11.2018
+
+01.01.2019
+
+abrogé
+
+18-100
+
+06.11.2013
+
+01.01.2014
+
+modifié
+
+13-97
+
 06.11.2013
 
 01.01.2014
@@ -2019,17 +2137,43 @@ modifié
 
 13-97
 
-06.11.2013
+28.11.2018
 
-01.01.2014
+01.01.2019
 
 modifié
 
-13-97
+18-100
+
+411.21
+
+32
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
 
 06.11.2013
 
+Entrée en vigueur
 01.01.2014
+
+Art. A1-2 al. 2, Tableau, "Lyss" /
+"Communes municipales / communes mixtes"
+Art. A1-2 al. 2, Tableau, "Oberwil
+bei Büren" /
+"Communes municipales / communes mixtes"
+Art. A1-2 al. 2, Tableau, "Rapperswil (BE)"
+Art. A1-2 al. 2, Tableau, "Rapperswil (BE)" / "Communes municipales / communes mixtes"
+Art. A1-2 al. 2, Tableau, "Rapperswil (BE)" / "Communes municipales / communes mixtes"
+Art. A1-3 al. 1, Tableau, "Herzogenbuchsee" / "Communes municipales / communes mixtes"
+Art. A1-3 al. 1, Tableau, "Herzogenbuchsee" / "Communes municipales / communes mixtes"
+Art. A1-3 al. 1, Tableau, "Seeberg" /
+"Communes municipales / communes mixtes"
 
 modifié
 
@@ -2051,7 +2195,47 @@ renommé
 
 16-081
 
-31
+06.11.2013
+
+01.01.2014
+
+modifié
+
+13-97
+
+28.10.2015
+
+01.01.2016
+
+modifié
+
+15-88
+
+28.10.2015
+
+01.01.2016
+
+modifié
+
+15-88
+
+16.11.2016
+
+01.01.2017
+
+modifié
+
+16-081
+
+28.10.2015
+
+01.01.2016
+
+modifié
+
+15-88
+
+33
 
 411.21
 
@@ -2063,64 +2247,27 @@ Modification
 
 Référence ROB
 
-06.11.2013
+16.11.2016
 
 Entrée en vigueur
-01.01.2014
+01.01.2017
 
-Art. A1-2 al. 2, Tableau, "Rapperswil (BE)" / "Communes municipales / communes mixtes"
-Art. A1-2 al. 2, Tableau, "Rapperswil (BE)" / "Communes municipales / communes mixtes"
-Art. A1-3 al. 1, Tableau, "Herzogenbuchsee" / "Communes municipales / communes mixtes"
-Art. A1-3 al. 1, Tableau, "Herzogenbuchsee" / "Communes municipales / communes mixtes"
-Art. A1-3 al. 1, Tableau, "Seeberg" /
-"Communes municipales / communes mixtes"
 Art. A1-3 al. 1, Tableau, "Seeberg" /
 "Communes municipales / communes mixtes"
 Art. A1-3 al. 2, Tableau, "Kirchberg"
 / "Communes municipales / communes mixtes"
 Art. A1-4 al. 1
 Art. A1-4 al. 2, Tableau, "Bernisch
+und freiburgisch
+Kerzers" / "Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Bernisch
 Messen" / "Communes municipales / communes mixtes"
-
-modifié
-
-13-97
-
-28.10.2015
-
-01.01.2016
-
-modifié
-
-15-88
-
-28.10.2015
-
-01.01.2016
-
-modifié
-
-15-88
-
-16.11.2016
-
-01.01.2017
-
-modifié
-
-16-081
-
-28.10.2015
-
-01.01.2016
-
-modifié
-
-15-88
-
-16.11.2016
-
-01.01.2017
+Art. A1-4 al. 2, Tableau, "Bernisch
+Messen" / "Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Bernisch
+Messen" / "Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Bernisch
+Messen" / "Communes municipales / communes mixtes"
 
 modifié
 
@@ -2135,48 +2282,28 @@ modifié
 15-88
 
 13.11.2013
-06.11.2013
+28.11.2018
 
 01.01.2014
-01.01.2014
+01.01.2019
 
 modifié
 modifié
 
 13-100
+18-100
+
+06.11.2013
+
+01.01.2014
+
+modifié
+
 13-97
-
-411.21
-
-32
-
-Elément
-
-Décision
-
-Modification
-
-Référence ROB
 
 13.11.2013
 
-Entrée en vigueur
 01.01.2014
-
-Art. A1-4 al. 2, Tableau, "Bernisch
-Messen" / "Communes municipales / communes mixtes"
-Art. A1-4 al. 2, Tableau, "Bernisch
-Messen" / "Communes municipales / communes mixtes"
-Art. A1-4 al. 2, Tableau, "Bernisch
-Messen" / "Communes municipales / communes mixtes"
-Art. A1-4 al. 2, Tableau, "Grafenried" / "Communes municipales / communes mixtes"
-Art. A1-4 al. 2, Tableau, "Grosshöchstetten" /
-"Communes municipales / communes mixtes"
-Art. A1-4 al. 2, Tableau, "Jegenstorf-Urtenen" /
-"Communes municipales / communes mixtes"
-Art. A1-4 al. 2, Tableau,
-"Kirchdorf" /
-"Communes municipales / communes mixtes"
 
 modifié
 
@@ -2198,9 +2325,41 @@ modifié
 
 17-062
 
+411.21
+
+34
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
 11.03.2013
 
+Entrée en vigueur
 01.06.2013
+
+Art. A1-4 al. 2, Tableau, "Grafenried" / "Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Grosshöchstetten" /
+"Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Jegenstorf-Urtenen" /
+"Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Jegenstorf-Urtenen" /
+"Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau,
+"Kirchdorf" /
+"Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau,
+"Kirchdorf" /
+"Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau,
+"Kirchdorf" /
+"Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Limpach" /
+"Communes municipales / communes mixtes"
 
 modifié
 
@@ -2222,6 +2381,14 @@ modifié
 
 13-100
 
+28.11.2018
+
+01.01.2019
+
+modifié
+
+18-100
+
 06.11.2013
 
 01.01.2014
@@ -2230,7 +2397,31 @@ modifié
 
 13-97
 
-33
+16.11.2016
+
+01.01.2017
+
+modifié
+
+16-081
+
+22.11.2017
+
+01.01.2018
+
+modifié
+
+17-062
+
+06.11.2013
+
+01.01.2014
+
+modifié
+
+13-97
+
+35
 
 411.21
 
@@ -2242,19 +2433,14 @@ Modification
 
 Référence ROB
 
-16.11.2016
+28.11.2018
 
 Entrée en vigueur
-01.01.2017
+01.01.2019
 
-Art. A1-4 al. 2, Tableau,
-"Kirchdorf" /
-"Communes municipales / communes mixtes"
-Art. A1-4 al. 2, Tableau,
-"Kirchdorf" /
-"Communes municipales / communes mixtes"
-Art. A1-4 al. 2, Tableau, "Limpach" /
-"Communes municipales / communes mixtes"
+Art. A1-4 al. 2, Tableau, "Münchenwiler-Clavaleyres,
+Bernisch
+Murten" / "Communes municipales / communes mixtes"
 Art. A1-4 al. 2, Tableau, "Münsingen" / "Communes municipales / communes mixtes"
 Art. A1-4 al. 2, Tableau, "Münsingen" / "Communes municipales / communes mixtes"
 Art. A1-4 al. 2, Tableau, "Oberdiessbach" /
@@ -2265,26 +2451,12 @@ communes
 mixtes"
 Art. A1-5 al. 1a,
 Tableau, "Amsoldingen" / "Communes municipales / communes mixtes"
+Art. A1-5 al. 1a,
+Tableau, "Amsoldingen" / "Communes municipales / communes mixtes"
 
 modifié
 
-16-081
-
-22.11.2017
-
-01.01.2018
-
-modifié
-
-17-062
-
-06.11.2013
-
-01.01.2014
-
-modifié
-
-13-97
+18-100
 
 06.11.2013
 
@@ -2326,9 +2498,17 @@ modifié
 
 13-97
 
+16.11.2016
+
+01.01.2017
+
+modifié
+
+16-081
+
 411.21
 
-34
+36
 
 Elément
 
@@ -2338,13 +2518,11 @@ Modification
 
 Référence ROB
 
-16.11.2016
+06.11.2013
 
 Entrée en vigueur
-01.01.2017
+01.01.2014
 
-Art. A1-5 al. 1a,
-Tableau, "Amsoldingen" / "Communes municipales / communes mixtes"
 Art. A1-5 al. 1a,
 Tableau, "Reutigen" / "Communes municipales / communes mixtes"
 Art. A1-5 al. 1c,
@@ -2356,14 +2534,6 @@ Art. A1-5 al. 4, Tableau,
 "Gadmen" /
 "Communes municipales / communes mixtes"
 Art. A1-5 al. 4, Tableau, "Innertkirchen" / "Communes municipales / communes mixtes"
-
-modifié
-
-16-081
-
-06.11.2013
-
-01.01.2014
 
 modifié
 
