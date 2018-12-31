@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/490"
 title: "Ordonnance du 27 octobre 1999 sur les émoluments en matière d'état civil (OEEC)"
 short: "OEEC"
 lang: "fr"
-version: "2018-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20180201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20180201-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les émoluments en matière d’état civil
 172.042.110
 
 (OEEC)
-du 27 octobre 1999 (Etat le 1er février 2018)
+du 27 octobre 1999 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 48, al. 4 du code civil (CC)1,2
@@ -484,9 +484,10 @@ ch. 2.2 et 2.3
 
 Nouvelle teneur selon le ch. II de l’O du 4 juin 2010 (RO 2010 3037). Mise à jour selon le
 ch. II de l’O du 7 nov. 2012 (RO 2012 6451), le ch. I de l’O du 14 mai 2014
-(RO 2014 1325) et le ch. II de l’O du 26 oct. 2016 (RO 2016 3919 5109) et le ch. II 1 de
+(RO 2014 1325), le ch. II de l’O du 26 oct. 2016 (RO 2016 3919 5109), le ch. II 1 de
 l’annexe à l’O du 8 déc. 2017 sur l’établissement d’actes authentiques électroniques et
-la légalisation électronique, en vigueur depuis le 1er fév. 2018 (RO 2018 89).
+la légalisation électronique (RO 2018 89) et le ch. I de l’O du 31 oct. 2018, en vigueur
+depuis le 1er janv. 2019 (RO 2018 4303).
 RS 211.112.2
 
 7
@@ -622,6 +623,13 @@ l’annonce de la naissance (art. 37, 37a OEC)
 Déclaration concernant le nom au sens de l’art. 14a OEC
 
 75
+
+4.8
+
+Annonce de la venue au monde d’un enfant né sans vie et
+délivrance d’une confirmation par l’office de l’état civil
+
+30
 
 5.
 
