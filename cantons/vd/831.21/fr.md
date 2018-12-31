@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "831.21"
 title: "LOI sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité"
 lang: "fr"
-version: "2016-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/16e9a381-8e52-474c-b52a-cc23f7744c3f/html"
+version: "2019-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/291638f1-1e59-4dfa-806a-42c1c751bdf1/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18532"
 format: "portal-html"
 ---
@@ -41,10 +41,10 @@ décrète
 
 - a. les établissements médico-sociaux ainsi que les lits pour malades chroniques des hôpitaux et des centres de traitement et de réadaptation, tels que définis par les lois sur la santé publique (LSP)[^6] et sur la planification et le financement des établissements sanitaires d'intérêt public et des réseaux de soins (LPFES)[^7] ;
 - b. les établissements socio-éducatifs proposant de l'hébergement et reconnus par la loi sur les mesures d'aide et d'intégration pour les personnes handicapées (LAIH)[^8] ;
-- c. les homes non médicalisés, tels que définis par la loi d'aide aux personnes recourant à l'action médico-sociale (LAPRAMS)[^9] ;
+- c. les homes non médicalisés ainsi que les pensions psycho-sociales, tels que définis par la loi d'aide aux personnes recourant à l'action médico-sociale (LAPRAMS)[^9];
 - d. les institutions relevant de la loi sur la protection des mineurs (LproMin)[^10] .
 
-<sup>2</sup> L'article 25a alinéa 2 de l'OPC-AVS/AI est réservé.
+<sup>2</sup> L'article 25a alinéa 2 de l'OPC-AVS/AI[^2] est réservé.
 
 ###### Art. 3 Compétences du Conseil d'Etat[^11]
 
@@ -57,9 +57,11 @@ décrète
 - e. peut fixer le montant de la fortune prise en compte comme revenu selon l'article 11, alinéa 2, LPC ;
 - f. peut, conformément à l'article 14, alinéas 2 , 3 et 7 LPC, fixer les limites au remboursement des frais de maladie et d'invalidité et désigner les frais directement remboursés au fournisseur. Les prestations prises en considération doivent être économiques et adéquates.
 
+<sup>2</sup> Le Conseil d'Etat peut déléguer au département en charge des affaires sociales les compétences énumérées à l'alinéa 1er, lettre f.
+
 ###### Art. 3a Montant reconnu pour les dépenses personnelles[^12]
 
-<sup>1</sup> Le montant mensuel reconnu pour les dépenses personnelles selon l'article 10, alinéa 2, lettre b, LPC, s'élève au moins à :
+<sup>1</sup> Le montant mensuel reconnu pour les dépenses personnelles selon l'article 10, alinéa 2, lettre b, LPC[^1], s'élève au moins à :
 
 - a. Fr. 400.- pour une personne séjournant dans un établissement socio-éducatif s'occupant du handicap physique, handicap psychique, handicap mental ou polyhandicap ;
 - b. Fr. 400.- pour une personne séjournant dans un établissement médico-social ou home non médicalisé à mission psychiatrique ;
@@ -97,7 +99,7 @@ décrète
 
 <sup>1</sup> La répartition entre l'Etat et les communes des dépenses et des revenus engagés en vertu de la loi s'effectue selon les principes établis dans la loi sur l'organisation et le financement de la politique sociale[^17] .
 
-###### Art. 9a Dispositions transitoires de la loi du 23.09.2014
+###### Art. 9a Dispositions transitoires de la loi du 23.09.2014[^18]
 
 <sup>1</sup> Entre le 1er janvier et le 31 décembre 2015, le montant mensuel pour les dépenses personnelles au sens de l'article 3a, alinéa 1, lettres a et b LVPC s'élève au moins à :
 
@@ -118,7 +120,7 @@ décrète
 [^2]: Ordonnance du 15.01.1971 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (RS 831.301)
 [^3]: Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 [^4]: Loi fédérale du 06.10.2000 sur la partie générale du droit des assurances sociales (RS 830.1)
-[^5]: Historique: Modif. 2 du 23.09.2014 (Modification Al. 1 b; entrée en vigueur au 01.01.2015) / Modif. 3 du 11.12.2018 (Modification Al. 1, c; entrée en vigueur au 01.01.2019; Introduction Art. 3, Al. 2; entrée en vigueur au 01.01.2019)
+[^5]: Historique: Modif. 2 du 23.09.2014 (Modification Al. 1 b; entrée en vigueur au 01.01.2015) / Modif. 3 du 11.12.2018 (Modification Al. 1, c; entrée en vigueur au 01.01.2019)
 [^6]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 [^7]: Loi du 05.12.1978 sur la planification et le financement des établissement sanitaires d'intérêt public (BLV 810.01)
 [^8]: Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées ( BLV 850.61)
