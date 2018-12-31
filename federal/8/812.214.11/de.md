@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern"
 lang: "de"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20180701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20180701-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 des Schweizerischen Heilmittelinstituts
 über den Erlass der Pharmakopöe und die Anerkennung
 von Arzneibüchern1
-vom 9. November 2001 (Stand am 1. Juli 2018)
+vom 9. November 2001 (Stand am 1. Januar 2019)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institutsrat),
 gestützt auf Artikel 52 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 20002
@@ -54,8 +54,8 @@ SR 812.216
 Fassung gemäss Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung
 vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
 6
-Fassung gemäss Ziff. I der V des Institutsrats vom 4. Mai 2018, in Kraft seit 1. Juli 2018
-(AS 2018 2283).
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3233).
 7
 Die Pharmacopoea Europaea wird im Original vom Europarat herausgegeben.
 Die französische Originalausgabe kann beim Bundesamt für Bauten und Logistik (BBL),
@@ -76,7 +76,8 @@ unter der Internet-Adresse www.swissmedic.ch abgerufen werden.
 
 Heilmittel
 
-Pharmacopoea Europaea und Nachtrag 9.5 vom Juni 2017 zur Pharmacopoea Europaea;
+Pharmacopoea Europaea, Nachtrag 9.5 vom Juni 2017 zur Pharmacopoea
+Europaea und Nachtrag 9.6 vom November 2017 zur Pharmacopoea Europaea;
 b.
 
 Pharmacopoea Helvetica, 11. Ausgabe10 (Ph. Helv. 11) vom März 2012,
@@ -118,35 +119,41 @@ Anerkannte Arzneibücher
 Als Arzneibücher oder speziell gekennzeichnete Teile davon sind anerkannt:
 
 12
+
 13
 
 14
+
 15
 
 a.
 
-Aus Deutschland: Homöopathisches Arzneibuch 2005 (HAB 2005), Amtliche Ausgabe, bekannt gemacht vom deutschen Bundesministerium für Gesundheit und Soziale Sicherheit13;
+aus Deutschland: Homöopathisches Arzneibuch 2017 (HAB 2017), amtliche
+Ausgabe, bekannt gemacht vom Bundesinstitut für Arzneimittel und Medizinprodukte13;
 
 b.
 
-Aus Frankreich: Pharmacopée Française, 10e édition (Ph.F) in der Fassung
-vom Oktober 2005, Edition Collection Afssaps; Teil «Monographies de souches pour préparations homéopathiques»14;
+aus Frankreich: Pharmacopée Française, 11e édition (Ph.F.) in der Fassung
+vom Juli 2017, herausgegeben von der Agence nationale de sécurité du
+médicament et des produits de santé (ansm), Teil «Préparations homeopathiques»14;
 
 c.
 
-Aus Grossbritannien: British Homoeopathic Pharmacopoeia 1999
-(B.Hom.P), published by the British Association of Homoeopathic Manufacturers (BAHM) and produced by the Association’s Scientific Committee;
-Herstellungsvorschriften Br. 1, 2, 3, 4, 5a, 5b, 6, 8a, 11 und 1215.
+aus Grossbritannien: British Homoeopathic Pharmacopoeia 1999
+(B.Hom.P), published by the British Association of Homoeopathic Manufacturers (BAHM) and produced by the Association's Scientific Committee;
+Herstellungsvorschrift Br. 1115.
 
 Eingefügt durch Anhang 7 Ziff. II der Komplementär- und Phytoarzneimittelverordnung
-vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
-Dieses Arzneibuch kann beim Deutschen Apotheker Verlag Stuttgart unter
-www.dav-buchhandlung.de oder beim Govi-Verlag/Pharmazeutischer Verlag GmbH
-Eschborn unter www.govi.de bezogen werden.
-Dieses Arzneibuch kann bei Le moniteur des pharmacies et des laboratoires unter der
-www.moniteurpharmacies.com/librairie bezogen werden.
-Dieses Arzneibuch kann bei British Association of Homoeopathic Manufacturers,
-The Old Vicarage, 65 Church Street, Langham, Rutland LE157JE, Grossbritannien bezogen werden (ISBN 0-9521708-1-7).
+vom 22. Juni 2006 (AS 2006 3641). Fassung gemäss Art. 47 der Komplementär- und
+Phytoarzneimittelverordnung vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3675).
+Dieses Arzneibuch kann beim Deutschen Apotheker Verlag Stuttgart unter der Internetadresse www.dav-buchhandlung.de oder beim Govi-Verlag - Pharmazeutischer Verlag
+GmbH Eschborn unter der Internetadresse www.govi.de bezogen werden.
+Dieses Arzneibuch kann kostenlos bei der ansm unter der Internetadresse
+http://ansm.sante.fr/Mediatheque/Publications/Pharmacopee-francaise-Plan-Preambuleindex heruntergeladen werden.
+Dieses Arzneibuch kann bei British Association of Homoeopathic Manufacturers, The
+Old Vicarage, 65 Church Street, Langham, Rutland LEI57JE, Grossbritannien unter ISBN
+0-9521708-1-7 bezogen werden.
 
 3
 
