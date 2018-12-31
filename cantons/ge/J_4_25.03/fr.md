@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 25.03"
 title: "Règlement relatif aux prestations cantonales complémentaires à l'assurance-vieillesse et survivants et à l’assurance-invalidité"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/180105/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/190655/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31912"
 format: "pdf"
 ---
@@ -18,11 +18,11 @@ J 4 25.03
 
 Tableau historique
 du 25 juin 1999
-(Entrée en vigueur : 1 er janvier 1999)
+(Entrée en vigueur : 1er janvier 1999)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'article 47 de la loi sur les prestations complémentaires cantonales, du 25 octobre 1968; (17)
-vu l'ordonnance 15 concernant les adaptations dans le régime des prestations complémentaires à l'AVS/AI, du 15 octobre 2014, (22)
+vu l’ordonnance 19 concernant les adaptations dans le régime des prestations complémentaires à l’AVS/AI, du 21 septembre 2018, (23)
 arrête :
 
 Chapitre I Conditions pour bénéficier des prestations
@@ -45,26 +45,27 @@ départ. Dans le cas contraire, le délai de carence recommence à courir.
 
 Chapitre II Règles pour le calcul des prestations
 Art. 3 Montants
-1 Le revenu minimum cantonal d'aide sociale garanti, dès le 1 er janvier 2015, s'élève à :
-a) 25 661 F, s’il s’agit d’une personne célibataire, veuve, divorcée, dont le partenariat enregistré a été dissous, ou qui vit séparée de son conjoint ou de son partenaire enregistré;
-b) 38 492 F, s’il s’agit d’un couple, dont l’un des conjoints ou des partenaires enregistrés a atteint l’âge de la retraite;
-c) 12 831 F, s’il s’agit d’un orphelin;
-d) 25 661 F, s’il s’agit d’un invalide dont le taux d’invalidité est inférieur à 70%;
-e) 29 510 F, s’il s’agit d’un invalide dont le taux d’invalidité est de 70% ou plus;
-f) 38 492 F, s’il s’agit d’un invalide dont le taux d’invalidité est inférieur à 70% et dont le conjoint ou le partenaire enregistré est soit une personne valide, soit une personne invalide
-dont le taux d’invalidité est inférieur à 70%;
-g) 42 341 F, s’il s’agit d’un invalide dont le taux d’invalidité est de 70% ou plus et dont le conjoint ou le partenaire enregistré est soit une personne valide, soit une personne
-invalide dont le taux d’invalidité est inférieur à 70%;
-h) 44 907 F, s’il s’agit d’un invalide dont le taux d’invalidité est de 70% ou plus et dont le conjoint ou le partenaire enregistré est un invalide dont le taux d’invalidité est de 70% ou
-plus;
-i) 12 831 F, pour le 1 er et 2 e enfant à charge;
-j) 8 468 F, pour le 3 e et 4 e enfant ou orphelin;
-k) 4 234 F, à partir du 5 e enfant ou orphelin et pour les suivants. (22)
+1 Le revenu minimum cantonal d'aide sociale garanti, dès le 1 er janvier 2019, s'élève à :
+a) 25 874 francs, s’il s’agit d’une personne célibataire, veuve, divorcée, dont le partenariat enregistré a été dissous, ou qui vit séparée de son conjoint ou de son partenaire
+enregistré;
+b) 38 811 francs, s’il s’agit d’un couple, dont l’un des conjoints ou des partenaires enregistrés a atteint l’âge de la retraite;
+c) 12 937 francs, s’il s’agit d’un orphelin;
+d) 25 874 francs, s’il s’agit d’une personne invalide dont le taux d’invalidité est inférieur à 70%;
+e) 29 755 francs, s’il s’agit d’une personne invalide dont le taux d’invalidité est de 70% ou plus;
+f) 38 811 francs, s’il s’agit d’une personne invalide dont le taux d’invalidité est inférieur à 70% et dont le conjoint ou le partenaire enregistré est soit une personne valide, soit une
+personne invalide dont le taux d’invalidité est inférieur à 70%;
+g) 42 692 francs, s’il s’agit d’une personne invalide dont le taux d’invalidité est de 70% ou plus et dont le conjoint ou le partenaire enregistré est soit une personne valide, soit une
+personne invalide dont le taux d’invalidité est inférieur à 70%;
+h) 45 279 francs, s’il s’agit d’une personne invalide dont le taux d’invalidité est de 70% ou plus et dont le conjoint ou le partenaire enregistré est une personne invalide dont le taux
+d’invalidité est de 70% ou plus;
+i) 12 937 francs, pour le 1 er et 2 e enfant à charge;
+j) 8 538 francs, pour le 3 e et 4 e enfant ou orphelin;
+k) 4 269 francs, à partir du 5 e enfant ou orphelin et pour les suivants. (23)
 2 Lorsque le bénéficiaire d'une prestation d'invalidité atteint l'âge de la retraite, son revenu minimum cantonal d'aide sociale est calculé avec les montants prévus pour la couverture
 des besoins vitaux des invalides. S'il est marié ou lié par un partenariat enregistré, le montant prévu pour la couverture des besoins vitaux du couple correspond aux montants prévus
 sous lettres g ou h, mentionnés ci-dessus.(5)
-3 Le forfait pour dépenses personnelles s'élève à 3 600 F par an pour les personnes âgées et à 5 400 F par an pour les personnes invalides. Il est versé par mensualités avec la
-prestation. (20)
+3 Le forfait pour dépenses personnelles s'élève à 3 600 francs par an pour les personnes âgées et à 5 400 francs par an pour les personnes invalides. Il est versé par mensualités avec
+la prestation.(20)
 4 Tant qu’une personne invalide séjourne dans un établissement pour personnes handicapées, même lorsqu’elle atteint l’âge de la retraite, son forfait pour dépenses personnelles est
 celui des personnes invalides.(12)
 Art. 4 (8)
@@ -77,7 +78,7 @@ Chapitre III(14)
 Chapitre IIIA(4) Autres avantages sociaux
 Art. 7A (4) Participation financière et modalités pour la remise des abonnements annuels UNIRESO des TPG
 1 La participation financière forfaitaire des bénéficiaires au coût de l'abonnement annuel UNIRESO des Transports publics genevois (ci-après : TPG), valable sur le territoire du canton,
-est de 66 F par année et par abonnement.(16)
+est de 66 francs par année et par abonnement.(16)
 2 Le service (9) communique aux TPG, par voie électronique, la liste des personnes pouvant bénéficier de la remise d'un abonnement.
 3 Les TPG sont chargés de la remise des abonnements aux ayants droit, sur présentation du justificatif du paiement de la participation financière.
 4 Les TPG communiquent au service (9), par voie électronique, la liste des personnes ayant effectivement bénéficié de la remise d'un abonnement et le type d'abonnement délivré.
@@ -88,11 +89,11 @@ Art. 8 Information
 1 Le service (9) pratique une politique d’information à l’égard des ayants droit potentiels.
 2 Périodiquement et lors de modifications légales, il informe les bénéficiaires de leurs droits et de leurs devoirs, notamment en ce qui concerne l’incidence sur la prestation allouée des
 modifications légales et de tout fait nouveau.
+
 Art. 9 Demande
 1 La demande déposée au titre de la loi sur les prestations fédérales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité, du 14 octobre 1965, tient lieu de
 demande pour les prestations complémentaires cantonales.
 2 L'ayant droit, son représentant légal, son conjoint ou son partenaire enregistré, ses parents ou grands-parents, ses enfants ou petits-enfants, ses frères et sœurs, ainsi que le tiers ou
-
 l'autorité au sens de l'article 22 de la loi, sont compétents pour faire la demande. Ils doivent la signer.(5)
 3 L’intéressé qui déclare au service (9) un fait de nature à entraîner le versement de prestations de la loi qui est à la base du présent règlement est dispensé de présenter une nouvelle
 demande, s’il s’agit :
@@ -163,6 +164,7 @@ abrogé.
 Modification du 22 décembre 2004
 
 2 Le règlement relatif à la remise d'abonnements des transports publics, du 5 janvier 1972, est abrogé. (4)
+
 Art. 22(3) Entrée en vigueur
 Le présent règlement entre en vigueur rétroactivement le 1 er janvier 1999.
 Art. 23(3) Dispositions transitoires
@@ -186,6 +188,24 @@ l’assurance-invalidité
 
 01.01.1999
 
+1. n.t. : 3/1, 4/1, 13
+2. n.t. : 1°-2°cons., 3/1; a. : 3°cons.
+3. n. : (d. : 15-17 >> 21-23) 15-20,
+(d. : chap. V >> chap. VI) chap. V;
+n.t. : 9/4, 14, chap. IV
+4. n. : chap. IIIA, 7A, 21/2; n.t. : 3/1, 6
+5. n.t. : 3/1a, 3/1b, 3/1f, 3/1g, 3/1h, 3/2, 9/2
+6. n.t. : 2°cons., 3/1, 3/3
+7. n.t. : rectification selon 7C/1, B 2 05 (1/2)
+8. n.t. : 1°cons., 3/3; a. : 4
+9. n.t. : rectification selon 7C/1, B 2 05 (6/2b, 7A/2, 7A/4, 8/1, 9/3, 11, 14/1, 14/3, 14/4, 17/1, 17/2, 17/3, 18/2, 19/1, 19/2)
+10. n.t. : 2°cons., 3/1
+11. n.t. : 3/3
+12. n. : 3/4
+13. n.t. : 2°cons., 3/1
+14. a. : chap. III, 6, 7
+15. n.t. : rectification selon 7C/1, B 2 05 (20/3)
+
 15.12.2000
 18.12.2002
 20.09.2004
@@ -206,14 +226,6 @@ l’assurance-invalidité
 07.12.2010
 15.12.2010
 01.01.2011
-21.12.2011
-27.06.2012
-01.11.2012
-14.11.2012
-24.04.2013
-05.02.2014
-15.02.2014
-26.11.2014
 
 01.01.2005
 01.01.2007
@@ -227,38 +239,44 @@ l’assurance-invalidité
 01.01.2011
 01.01.2011
 01.01.2011
-01.01.2012
-01.11.2012
-01.11.2012
-01.01.2013
-01.05.2013
-12.02.2014
-15.02.2014
-01.01.2015
 
-Modifications et commentaire :
-1. n.t. : 3/1, 4/1, 13
-2. n.t. : 1°-2°cons., 3/1; a. : 3°cons.
-3. n. : (d. : 15-17 >> 21-23) 15-20,
-(d. : chap. V >> chap. VI) chap. V;
-n.t. : 9/4, 14, chap. IV
-4. n. : chap. IIIA, 7A, 21/2; n.t. : 3/1, 6
-5. n.t. : 3/1a, 3/1b, 3/1f, 3/1g, 3/1h, 3/2, 9/2
-6. n.t. : 2°cons., 3/1, 3/3
-7. n.t. : rectification selon 7C/1, B 2 05 (1/2)
-8. n.t. : 1°cons., 3/3; a. : 4
-9. n.t. : rectification selon 7C/1, B 2 05 (6/2b, 7A/2, 7A/4, 8/1, 9/3, 11, 14/1, 14/3, 14/4, 17/1, 17/2, 17/3, 18/2, 19/1, 19/2)
-10. n.t. : 2°cons., 3/1
-11. n.t. : 3/3
-12. n. : 3/4
-13. n.t. : 2°cons., 3/1
-14. a. : chap. III, 6, 7
-15. n.t. : rectification selon 7C/1, B 2 05 (20/3)
 16. n.t. : 7A/1
 17. n.t. : intitulé du règlement, 1°cons.
 a. changement de la référence du règlement (anc. J 7 15.01)
+
+21.12.2011
+27.06.2012
+01.11.2012
+
+01.01.2012
+01.11.2012
+01.11.2012
+
 18. n.t. : 2°cons., 3/1
 19. n.t. : Remplacement de « service des tutelles d'adultes » par « service de protection de l’adulte » : 1/2
+
+14.11.2012
+24.04.2013
+
+01.01.2013
+01.05.2013
+
 20. n.t. : 3/3
 21. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+
+05.02.2014
+15.02.2014
+
+12.02.2014
+15.02.2014
+
 22. n.t. : 2°cons., 3/1
+23. n.t. : 2°cons., 3/1
+
+26.11.2014
+21.11.2018
+
+01.01.2015
+01.01.2019
+
+Modifications et commentaire :
