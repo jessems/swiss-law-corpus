@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "542i"
 title: "Studien- und Prüfungsordnung (SPO) für den Studiengang Master of Arts in Religionslehre mit Lehrdiplom für Maturitätsschulen im Schulfach Religionslehre (MA Religionslehre)"
 lang: "de"
-version: "2011-02-01"
-source: "https://www.lexfind.ch/tolv/62285/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/184748/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11769"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Studien- und Prüfungsordnung
 (SPO) für den Studiengang Master of Arts in
 Religionslehre mit Lehrdiplom für Maturitätsschulen
 im Schulfach Religionslehre (MA Religionslehre)
-vom 29. April 2009 (Stand 1. Februar 2011)
+vom 29. April 2009 (Stand 1. Januar 2019)
 
 Der Universitätsrat der Universität Luzern,
 gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1,
@@ -54,9 +54,7 @@ Nr. 542i
 
 Das von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK)
 am 25. November 2009 anerkannte Lehrdiplom für Maturitätsschulen im Schulfach Religionslehre wird von der Theologischen Fakultät der Universität Luzern verliehen und
-bescheinigt den erfolgreichen Abschluss einer pädagogisch-didaktischen Grundausbildung für die Lehrtätigkeit im Unterrichtsfach Religionslehre an Maturitätsschulen. Das
-Lehrdiplom qualifiziert zudem zur Lehrtätigkeit in weiteren Unterrichtsfächern mit
-Schwerpunkt Religion und Ethik an Maturitätsschulen und Fachmittelschulen.
+bescheinigt den erfolgreichen Abschluss einer pädagogisch-didaktischen Grundausbildung für die Lehrtätigkeit im Unterrichtsfach Religionslehre an Maturitätsschulen. *
 
 § 3
 
@@ -96,10 +94,6 @@ Die Dekanin oder der Dekan der Theologischen Fakultät der Universität Luzern i
 den Studienbetrieb verantwortlich.
 1
 
-Nr. 542i
-
-3
-
 § 7
 
 Studienleitung
@@ -108,15 +102,18 @@ Lehrdiplomstudiums entscheidet im Regelungsbereich der vorliegenden Studien- und
 Prüfungsordnung über Anträge der Studierenden. Er/sie entscheidet über die Anerkennung bereits erbrachter Studienleistungen.
 1
 
+Nr. 542i
+
+3
+
 § 8
 
 Fakultätsversammlung
 Die Fakultätsversammlung der Theologischen Fakultät der Universität Luzern
 a.
 genehmigt den Studienplan für den Studiengang MA Religionslehre und das Lehrdiplomstudium und allfällige Ausführungsbestimmungen zur vorliegenden SPO,
-b.
-genehmigt die Vergabe von Lehraufträgen für das Lehrdiplomstudium gemäss den
-Qualifikationsanforderungen des Reglements über die Anerkennung der Lehrdiplome für Maturitätsschulen (EDK),
+b. * genehmigt die Vergabe von Lehraufträgen für das Lehrdiplomstudium gemäss den
+Qualifikationsanforderungen des Reglements über die Anerkennung der Lehrdiplome für Maturitätsschulen der EDK,
 c.
 legt mit den Stimmen ihrer Mitglieder, die einen Masterabschluss oder einen
 gleichwertigen Abschluss besitzen, die Noten der Masterarbeiten fest, sofern diese
@@ -259,8 +256,8 @@ Im Bereich iv) Religionswissenschaft sind mindestens sieben Credits durch qualif
 § 14
 
 Studierende mit Bachelordiplom in Religionspädagogik
-Studierende mit Bachelordiplom in Religionspädagogik, mit einem Bachelor-Lehramtsstudium für das Schulfach Religionslehre oder einem integrierten ZweiFach-Bachelordiplom für das Lehramt mit dem Fach Theologie, Religionslehre oder Religionswissenschaft werden zum MA Religionslehre zugelassen. Je nach fachlichem
-Profil können zusätzliche Ergänzungsstudien verlangt werden.
+Studierende mit Bachelordiplom in Religionspädagogik, mit einem BachelorLehramtsstudium für das Schulfach Religionslehre oder einem integrierten Zwei-FachBachelordiplom für das Lehramt mit dem Fach Theologie, Religionslehre oder Religionswissenschaft werden zum MA Religionslehre zugelassen. Je nach fachlichem Profil
+können zusätzliche Ergänzungsstudien verlangt werden.
 1
 
 § 15
@@ -317,15 +314,16 @@ den Ort und das Datum.
 Die Verleihung von Diplomen wird publiziert.
 3
 
-Mit dem Diplom wird der Absolventin oder dem Absolventen ein Diplomzusatz
-gemäss europäischem Standard ausgehändigt. Er enthält eine Liste der erworbenen Credits sowie der Noten und Leistungsbeurteilungen gemäss den Regelungen der Theologischen Fakultät.
+Mit dem Diplom wird der Absolventin oder dem Absolventen ein Diplomzusatz gemäss europäischem Standard ausgehändigt. Er enthält eine Liste der erworbenen Credits
+sowie der Noten und Leistungsbeurteilungen gemäss den Regelungen der Theologischen
+Fakultät.
 
 4 Studium zum Erwerb des Lehrdiploms für
 Maturitätsschulen im Schulfach Religionslehre
 4.1 Allgemeines
 § 18
 
-Umfang und Dauer
+Umfang, Dauer und Ziele *
 Der Studiengang zum Erwerb des Lehrdiploms für Maturitätsschulen im Fach «Religionslehre» umfasst 60 Credit Points (Cr) nach dem European Credit Transfer and Accumulation System (ECTS).
 1
 
@@ -333,6 +331,10 @@ Der Studiengang zum Erwerb des Lehrdiploms für Maturitätsschulen im Fach «Rel
 
 Die Lehrangebote des Lehrdiplomstudiums können parallel zu den Veranstaltungen des
 Studiengangs MA Religionslehre besucht werden.
+3
+
+Die Lehrangebote des Lehrdiplomstudiums richten sich nach den Zielen gemäss Artikel 5 des Reglements über die Anerkennung der Lehrdiplome für Maturitätssschulen der
+EDK (1998/2012). *
 
 § 19
 
@@ -345,16 +347,16 @@ Konferenz der kantonalen Erziehungsdirektoren (EDK) mit Beschluss vom 25. Novemb
 
 Die Verleihung des Lehrdiploms setzt den Abschluss MA Religionslehre voraus.
 
+8
+
+Nr. 542i
+
 4.2 Zulassungs- und Studienvoraussetzungen
 § 20
 
 Zulassungsbedingung
 Zum Lehrdiplomstudium wird nur zugelassen, wer für den Studiengang MA Religionslehre zugelassen und immatrikuliert ist.
 1
-
-8
-
-Nr. 542i
 
 4.3 Struktur des Studiums
 § 21
@@ -402,6 +404,10 @@ Eine Ausschlussverfügung erfolgt durch das Dekanat der Theologischen Fakultät 
 Universität Luzern und kann nach den Bestimmungen von § 24 der SPO angefochten
 werden.
 
+Nr. 542i
+
+9
+
 § 23
 
 Diplom und Diplomurkunde
@@ -416,25 +422,17 @@ a.
 die Bezeichnungen «Universität Luzern» und «Theologische Fakultät»,
 b.
 die Personalien der oder des Diplomierten,
-
-Nr. 542i
 c.
-d.
-e.
-
-9
-
 den Vermerk «Lehrdiplom für Maturitätsschulen»,
+d.
 die Fachbezeichnung «Religionslehre»,
+e.
 die Unterschrift der Dekanin oder des Dekans der Theologischen Fakultät der
 Universität Luzern,
-den Ort und das Datum,
-den Vermerk «Das Diplom ist vom Kanton Luzern und schweizerisch anerkannt
-(Beschluss der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren
-vom 25. November 2009)».
-
 f.
-g.
+den Ort und das Datum,
+g. * den Vermerk «Das Diplom ist schweizerisch anerkannt (Beschluss der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom 25. November
+2009)».
 
 5 Schlussbestimmungen
 § 24
@@ -443,7 +441,7 @@ Rechtsmittel
 Gegen Entscheide der Studienleiterin oder des Studienleiters, der Examinatorinnen und
 Examinatoren, der Dekanin oder des Dekans, der Fakultätsversammlung und weiterer
 Universitätsorgane oder Entscheidungsträger der Pädagogischen Hochschule Zentralschweiz kann nach den Bestimmungen des Universitätsgesetzes 2 und des Gesetzes über
-die Verwaltungsrechtspflege 3 beim zuständigen Departement Verwaltungsbeschwerde
+die Verwaltungsrechtspflege3 beim zuständigen Departement Verwaltungsbeschwerde
 geführt werden.
 1
 
@@ -480,28 +478,53 @@ Nr. 542i
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 2 Abs. 2
 § 5 Abs. 2
+§ 8 Abs. 1, b.
 § 12 Abs. 4
+§ 18
+§ 18 Abs. 3
+§ 23 Abs. 2, g.
 
 Beschlussdatum
 29.04.2009
+19.12.2018
 17.12.2010
+19.12.2018
 17.12.2010
+19.12.2018
+19.12.2018
+19.12.2018
 
 Inkrafttreten
 01.08.2009
+01.01.2019
 01.02.2011
+01.01.2019
 01.02.2011
+01.01.2019
+01.01.2019
+01.01.2019
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+geändert
+Titel geändert
+eingefügt
+geändert
 
 Fundstelle G
 G 2010 43
+G 2018-105
 G 2010 478
+G 2018-105
 G 2010 478
+G 2018-105
+G 2018-105
+G 2018-105
 
 Nr. 542i
 
@@ -512,23 +535,48 @@ Beschlussdatum
 29.04.2009
 17.12.2010
 17.12.2010
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
 
 Inkrafttreten
 01.08.2009
 01.02.2011
 01.02.2011
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
 § 5 Abs. 2
 § 12 Abs. 4
+§ 2 Abs. 2
+§ 8 Abs. 1, b.
+§ 18
+§ 18 Abs. 3
+§ 23 Abs. 2, g.
 
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
+geändert
+Titel geändert
+eingefügt
 geändert
 
 Fundstelle G
 G 2010 43
 G 2010 478
 G 2010 478
+G 2018-105
+G 2018-105
+G 2018-105
+G 2018-105
+G 2018-105
