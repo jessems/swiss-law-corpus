@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "941.11"
 title: "Verordnung über das Mass- und Gewichtswesen"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/99505/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/99507/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19463"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les poids et mesures (OPM)
-du 16.08.2000 (état au 01.01.2018)
+du 16.08.2000 (état au 01.01.2019)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 12, 16, alinéa 1, 17 et 24, alinéa 1 de la loi fédérale du 17 juin
@@ -151,8 +151,10 @@ A2 Annexe 2: Office de vérification BE+3 (à l'art. 3, lit. c) *
 Art. A2-1 * Office de vérification BE+3
 1
 Affoltern i. E., Bern, Bolligen, Bremgarten b. Bern, Clavaleyres, Dürrenroth,
-Ferenbalm, Frauenkappelen, Golaten, Gurbrü, Hasle b. Burgdorf, Ittigen, Kirchlindach, Köniz, Krauchthal, Kriechenwil, Laupen, Lützelflüh, Meikirch, Mühleberg, Münchenwiler, Muri b. Bern, Neuenegg, Oberbalm, Oberburg, Ostermundigen, Rüegsau, Stettlen, Sumiswald, Trachselwald, Vechigen, Wileroltigen,
-Wohlen b. Bern, Zollikofen.
+Ferenbalm, Frauenkappelen, Gurbrü, Hasle b. Burgdorf, Ittigen, Kirchlindach,
+Köniz, Krauchthal, Kriechenwil, Laupen, Lützelflüh, Meikirch, Mühleberg, Münchenwiler, Muri b. Bern, Neuenegg, Oberbalm, Oberburg, Ostermundigen,
+Rüegsau, Stettlen, Sumiswald, Trachselwald, Vechigen, Wileroltigen, Wohlen
+b. Bern, Zollikofen. *
 
 941.11
 
@@ -218,6 +220,7 @@ Décision
 28.10.2015
 16.11.2016
 22.11.2017
+28.11.2018
 
 Entrée en vigueur
 01.01.2001
@@ -259,6 +262,7 @@ Entrée en vigueur
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2019
 
 Elément
 
@@ -305,6 +309,7 @@ Art. 7
 Art. A3-1 al. 1
 Art. A1-1 al. 1
 Art. A1-1 al. 1
+Art. A2-1 al. 1
 
 première version
 modifié
@@ -342,6 +347,7 @@ modifié
 titre modifié
 modifié
 abrogé
+modifié
 modifié
 modifié
 modifié
@@ -385,6 +391,7 @@ modifié
 15-89
 16-082
 17-063
+18-101
 
 941.11
 
@@ -429,6 +436,7 @@ Art. A1-1 al. 1
 Art. A1-1 al. 1
 Titre A2
 Art. A2-1
+Art. A2-1 al. 1
 Titre A3
 Art. A3-1
 Art. A3-1 al. 1
@@ -469,6 +477,7 @@ Art. A3-1 al. 1
 22.11.2017
 16.09.2009
 16.09.2009
+28.11.2018
 16.09.2009
 16.09.2009
 06.11.2013
@@ -510,6 +519,7 @@ Entrée en vigueur
 01.01.2018
 01.01.2010
 01.01.2010
+01.01.2019
 01.01.2010
 01.01.2010
 01.01.2014
@@ -554,6 +564,7 @@ modifié
 modifié
 introduit
 introduit
+modifié
 introduit
 introduit
 modifié
@@ -594,8 +605,13 @@ modifié
 17-063
 09-106
 09-106
+18-101
 09-106
 09-106
 13-98
 13-101
 15-89
+
+7
+
+941.11
