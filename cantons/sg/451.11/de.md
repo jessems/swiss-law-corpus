@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "451.11"
 title: "Polizeiverordnung"
 lang: "de"
-version: "2014-10-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/451.11/versions/1772/show_as_json"
+version: "2019-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/451.11/versions/2475/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14336"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Polizeiverordnung
 
 (PV)
 
-vom 02.12.1980 (Stand 01.10.2014)
+vom 02.12.1980 (Stand 01.01.2019)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -34,7 +34,8 @@ als Verordnung:[^2]
 <sup>1</sup> Die Kantonspolizei gliedert sich in folgende Hauptabteilungen:\*
 
 - a)\* …
-- b)\* Support;
+- a)<sup>bis</sup>\* Kommandobereich;
+- b)\* Technik und Logistik;
 - c) Kriminalpolizei;
 - d) Verkehrspolizei;
 - e) Sicherheitspolizei;
@@ -48,29 +49,30 @@ als Verordnung:[^2]
 
 <sup>2</sup> Es nimmt auf die Interessen der Gemeinden angemessen Rücksicht.
 
-###### Art. 3\* Führung a) Kommandant
+###### Art. 3\* Führung\*
 
-<sup>1</sup> Der Kommandant erlässt Stellenbeschreibungen für die Funktionen der Hauptabteilungs- und Abteilungsleiter. Er regelt die Einzelheiten des Dienstbetriebes in Dienstvorschriften.\*
+<sup>1</sup> …\*
 
-<sup>2</sup> Er kann Verfügungsbefugnisse einem Offizier übertragen.\*
+<sup>2</sup> Die Kommandantin oder der Kommandant kann Verfügungsbefugnisse einer Offizierin oder einem Offizier übertragen.\*
 
-<sup>3</sup> Er steht im Rang eines Obersts.
+<sup>3</sup> …\*
 
-<sup>4</sup> Die Regierung bezeichnet einen ersten und einen zweiten Stellvertreter des Kommandanten.
+<sup>4</sup> Das Sicherheits- und Justizdepartement bezeichnet zwei Stellvertreterinnen oder Stellvertreter der Kommandantin oder des Kommandanten. Die Kommandantin oder der Kommandant bezeichnet für jede Leiterin oder jeden Leiter einer Hauptabteilung eine Stellvertreterin oder einen Stellvertreter.\*
 
-###### Art. 4\* b) Offiziere
+###### Art. 4\* …
 
-<sup>1</sup> Die Hauptabteilungen werden von Offizieren geführt.\*
+###### Art. 4a\* Organisation
 
-<sup>2</sup> Die Offiziere stehen im Rang von Leutnants, Oberleutnants und Hauptleuten. Der erste Stellvertreter des Kommandanten kann zum Oberstleutnant, der zweite zum Major ernannt werden.
+<sup>1</sup> Die Kantonspolizei organisiert sich im Rahmen ihrer gesetzlichen Aufgaben und vorbehältlich der Bestimmungen dieses Erlasses selbst. Die Kommandantin oder der Kommandant erlässt nähere Vorschriften:
 
-<sup>3</sup> Der Kommandant bezeichnet für jeden Leiter einer Hauptabteilung einen Stellvertreter.\*
+- a) im Dienstreglement, das vom Sicherheits- und Justizdepartement zu genehmigen ist, insbesondere über die Organisation der Hauptabteilungen und über die Dienstgrade;
+- b) in Dienstvorschriften und Ausführungsbestimmungen.
 
 ###### Art. 5 Durchgehender Dienstbetrieb a) im allgemeinen
 
 <sup>1</sup> Das Polizeikommando sorgt für einen durchgehend ausreichenden Polizeidienst.
 
-<sup>2</sup> Polizeibeamte können in besonderen Fällen auch in der dienstfreien Zeit aufgeboten werden.
+<sup>2</sup> Mitarbeiterinnen und Mitarbeiter der Kantonspolizei können in besonderen Fällen auch in der dienstfreien Zeit aufgeboten werden.\*
 
 ###### Art. 6\* b) Bereitschaft
 
@@ -80,7 +82,7 @@ als Verordnung:[^2]
 
 ###### Art. 7 Dienstweg
 
-<sup>1</sup> Die Polizeibeamten haben in dienstlichen Angelegenheiten den Dienstweg einzuhalten.
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter der Kantonspolizei haben in dienstlichen Angelegenheiten den Dienstweg einzuhalten.\*
 
 ###### Art. 8\* Aufträge von Verwaltungsorganen und Gerichten
 
@@ -94,16 +96,16 @@ als Verordnung:[^2]
 
 <sup>1</sup> Ergänzend wird die Gesetzgebung über das Staatspersonal[^4] angewendet, soweit diese Verordnung nichts anderes bestimmt.\*
 
-###### Art. 10\* Polizeischule a) Aufnahme
+###### Art. 10\* Polizeiliche Ausbildung a) Aufnahme\*
 
-<sup>1</sup> In die Polizeischule kann aufgenommen werden, wer:
+<sup>1</sup> Zur polizeilichen Ausbildung kann zugelassen werden, wer:\*
 
 - a) das Schweizer Bürgerrecht und einen guten Leumund besitzt;
 - b) eine Berufsausbildung mit eidgenössisch anerkanntem Fähigkeitsausweis oder eine Mittelschule abgeschlossen hat oder sich über eine andere gleichwertige Vorbildung ausweist.
 
-<sup>2</sup> Vor der Aufnahme durchläuft der Bewerber ein Auswahlverfahren. Dabei wird auch die psychologische Eignung überprüft. Im Einzelfall kann eine medizinische Eignungsprüfung bei einem Vertrauensarzt angeordnet werden.
+<sup>2</sup> Vor der Zulassung durchläuft die Bewerberin oder der Bewerber ein Auswahlverfahren. Dabei wird auch die psychologische Eignung überprüft. Im Einzelfall kann eine medizinische Eignungsprüfung bei einem Vertrauensarzt angeordnet werden.\*
 
-<sup>3</sup> Das Sicherheits- und Justizdepartement beschliesst auf Antrag des Polizeikommandos über die Aufnahme.
+<sup>3</sup> …\*
 
 ###### Art. 11\* b) Dauer und Ausbildungsprogramm
 
@@ -127,17 +129,13 @@ als Verordnung:[^2]
 
 <sup>3</sup> Der Polizeibeamte wird in der Regel im Anschluss an die Polizeischule während mehreren Jahren bei der Regionalpolizei eingesetzt.
 
-###### Art. 14\* Offene Stellen
-
-<sup>1</sup> Die im Polizeikorps offenen Stellen werden in der Regel korpsintern zur freien Bewerbung ausgeschrieben.
-
-<sup>2</sup> Das Polizeikommando weist die Stellen zu.\*
+###### Art. 14\* …
 
 ###### Art. 15\* …
 
 ###### Art. 16\* Wohnsitz
 
-<sup>1</sup> Die Polizeibeamten können ihren Wohnsitz innerhalb der Schweiz frei wählen.
+<sup>1</sup> Polizistinnen und Polizisten wählen ihren Wohnsitz innerhalb der Schweiz frei.\*
 
 <sup>2</sup> Das Polizeikommando kann ausnahmsweise einen Wohnsitz im Fürstentum Liechtenstein bewilligen, wenn es der Dienstbetrieb zulässt. Die Wohnsitznahme im Fürstentum Liechtenstein begründet keine finanziellen Entschädigungsansprüche.
 
@@ -149,9 +147,9 @@ als Verordnung:[^2]
 
 ###### Art. 19 Versetzung
 
-<sup>1</sup> Das Polizeikommando kann einen Polizeibeamten versetzen, wenn wichtige dienstliche Interessen es erfordern.
+<sup>1</sup> Das Polizeikommando kann eine Polizistin oder einen Polizisten versetzen, wenn wichtige dienstliche Interessen es erfordern.\*
 
-<sup>2</sup> Auf die persönlichen Verhältnisse des Betroffenen ist Rücksicht zu nehmen.
+<sup>2</sup> Auf die persönlichen Verhältnisse der oder des Betroffenen ist Rücksicht zu nehmen.\*
 
 <sup>3</sup> …\*
 
@@ -167,9 +165,7 @@ als Verordnung:[^2]
 
 ###### Art. 22\* …
 
-###### Art. 23\* Tätigkeit des Ehegatten oder Lebenspartners
-
-<sup>1</sup> Das Dienstverhältnis kann aufgelöst werden, wenn die haupt- oder nebenberufliche Tätigkeit des Ehegatten oder des Lebenspartners eines Polizeibeamten mit dessen dienstlichen Pflichten nicht vereinbar ist.
+###### Art. 23\* …
 
 ###### Art. 24\* Rückerstattung von Ausbildungskosten
 
@@ -186,13 +182,13 @@ als Verordnung:[^2]
 
 <sup>1</sup> Das Polizeikommando fördert die fachliche Weiterbildung und die körperliche Leistungsfähigkeit.
 
-<sup>2</sup> Es kann Polizeibeamte zum Besuch von Weiterbildungskursen verpflichten und vorübergehend zu anderen Amtsstellen abkommandieren.
+<sup>2</sup> Es kann Polizistinnen und Polizisten zum Besuch von Weiterbildungskursen verpflichten und vorübergehend zu anderen Amtsstellen abkommandieren.\*
 
 ### (1.2.2.) b) Uniform und Ausrüstung
 
 ###### Art. 26\* Grundsatz
 
-<sup>1</sup> Der Staat stellt den Polizeibeamten Uniform und Ausrüstung zur Verfügung.
+<sup>1</sup> Der Staat stellt den Polizistinnen und Polizisten, den Sicherheitsassistentinnen und Sicherheitsassistenten sowie den Gefangenenbetreuerinnen und Gefangenenbetreuern die Ausrüstung zur Verfügung. Die Uniform ist Bestandteil der Ausrüstung.\*
 
 <sup>2</sup> Das Sicherheits- und Justizdepartement bestimmt die Uniform. Es kann das Tragen von Namensschildern anordnen.
 
@@ -200,26 +196,21 @@ als Verordnung:[^2]
 
 ###### Art. 27 Sorgfaltspflicht
 
-<sup>1</sup> Der Polizeibeamte ist zur sachgemässen Pflege von Uniform und Ausrüstung verpflichtet.
+<sup>1</sup> Polizistinnen und Polizisten, Sicherheitsassistentinnen und Sicherheitsassistenten sowie Gefangenenbetreuerinnen und Gefangenenbetreuer sind zur sachgemässen Pflege der Ausrüstung verpflichtet.\*
 
-<sup>2</sup> Fahrlässig verlorene oder beschädigte Gegenstände werden auf Kosten des Polizeibeamten ersetzt oder instand gestellt.
+<sup>2</sup> Fahrlässig verlorene oder beschädigte Gegenstände werden auf ihre Kosten ersetzt oder instand gestellt.\*
 
 <sup>3</sup> Verluste und Mängel sind unverzüglich dem Polizeikommando zu melden.
 
 ###### Art. 27<sup>bis</sup>\* Rückgabe
 
-<sup>1</sup> Scheidet der Polizeibeamte aus dem Polizeikorps aus, so hat er alle Uniformstücke und die ihm zur Verfügung gestellte Ausrüstung zurückzugeben.
+<sup>1</sup> Scheidet eine uniformierte Mitarbeiterin oder ein uniformierter Mitarbeiter aus dem Dienst in der Kantonspolizei aus, so hat sie oder er Ausrüstung vollständig zurückzugeben.\*
 
 <sup>2</sup> …\*
 
 ### (1.2.3.) c) Entschädigungen und Zulagen
 
-###### Art. 28\* Fahrzeuge a) Grundpauschale
-
-<sup>1</sup> Polizeibeamten wird für den dienstlichen Gebrauch ihres privaten Autos folgende pauschale Entschädigung ausgerichtet:
-
-- a) Fr. 5.– je Tag oder Nacht, wenn sie ihr Auto während der täglichen Dienstzeit oder während der Nachtzeit bereit halten müssen;
-- b) Fr. 25.–, wenn sie ihr Auto ausserhalb der Bereitschaftszeit nach lit. a für eine unvorhergesehene Dienstfahrt benützen müssen.
+###### Art. 28\* …
 
 ###### Art. 29\* …
 
@@ -240,13 +231,7 @@ als Verordnung:[^2]
 
 ###### Art. 34\* …
 
-###### Art. 35\* Fahndung
-
-<sup>1</sup> Die jährliche Fahndungsentschädigung beträgt:
-
-- a)\* für die Beamten der Abteilung Stadtfahndung sowie der Fahndungs- und Ermittlungselemente der Regionalpolizei: Fr. 1900.–
-- b) für die Beamten der Spezialfahndung: Fr. 1200.–
-- c) für die Beamten der Polizeistationen und des Detektivbüros des Untersuchungsamtes St.Gallen: Fr. 950.–
+###### Art. 35\* …
 
 ###### Art. 36\* Inkonvenienzentschädigungen a) Grundsatz
 
@@ -257,7 +242,7 @@ als Verordnung:[^2]
 - b) den Nachtdienst zwischen 19.00 und 06.30 Uhr;
 - c) den Bereitschaftsdienst an dienstfreien halben und ganzen Werktagen.
 
-<sup>2</sup> Die Inkonvenienzentschädigungen werden Polizeibeamten unabhängig ihrer Besoldungsklasse ausgerichtet. Davon ausgenommen sind der Polizeikommandant und die Kommandopikett leistenden Polizeioffiziere.
+<sup>2</sup> Die Inkonvenienzentschädigungen werden Mitarbeiterinnen und Mitarbeitern der Polizei unabhängig ihrer Referenzfunktion ausgerichtet.\*
 
 <sup>3</sup> Im Übrigen werden die Bestimmungen der Personalverordnung vom 13. Dezember 2011[^6] sachgemäss angewendet.
 
@@ -281,23 +266,15 @@ als Verordnung:[^2]
 
 <sup>1</sup> Auslagen für Reparatur oder Ersatz persönlicher Gegenstände, wie Kleider, Schuhe, Uhren und Brillen, werden angemessen vergütet, wenn diese in Ausübung dienstlicher Pflichten beschädigt werden.
 
-###### Art. 43\* Diensthund
+###### Art. 42<sup>bis</sup>\* Entschädigungen im Zusammenhang mit Sonderfunktionen sowie weitere Entschädigungen
 
-<sup>1</sup> Für einen Diensthund, der die Wesensprüfung bestanden oder die Tauglichkeitsprüfung für Betäubungsmittel-Suchhunde mit wenigstens «teileinsatzfähig» abgelegt hat, werden eine einmalige Entschädigung von Fr. 1035.– und eine jährliche Entschädigung für Futter von Fr. 1800.– ausgerichtet.
+<sup>1</sup> Die Kommandantin oder der Kommandant regelt Entschädigungen im Zusammenhang mit Sonderfunktionen sowie Entschädigungen für dienstliche Auslagen, für die keine besonderen Ansätze vorgesehen sind, in einer Dienstvorschrift. Diese Dienstvorschrift bedarf der Genehmigung des Sicherheits- und Justizdepartementes und des Finanzdepartementes.
 
-<sup>2</sup> Die jährliche Entschädigung entfällt, wenn der Hund zwei aufeinander folgende Prüfungen nicht ablegt oder in zwei aufeinander folgenden Prüfungen die erforderliche Note nicht erreicht.
+###### Art. 43\* …
 
-<sup>3</sup> Die Übernahme von Tierarztkosten zur Erhaltung der Einsatzfähigkeit und die Entschädigung für den dienstlichen Gebrauch eines Hundes ausserhalb der Polizeistation werden vom Polizeikommando im Einvernehmen mit dem Personalamt festgesetzt.
+###### Art. 44\* …
 
-###### Art. 44 Weitere Entschädigungen
-
-<sup>1</sup> Das Polizeikommando setzt im Einvernehmen mit dem Personalamt die Entschädigung für dienstliche Auslagen fest, für die keine besonderen Ansätze vorgesehen sind. Die Auslagen müssen belegt oder begründet werden.
-
-###### Art. 45\* Prämien
-
-<sup>1</sup> Das Sicherheits- und Justizdepartement kann für besonders ausgezeichnete Dienstleistungen Prämien ausrichten.
-
-<sup>2</sup> Über Prämien bis zu Fr. 1000.– entscheidet das Polizeikommando.
+###### Art. 45\* …
 
 ###### Art. 46\* …
 
@@ -370,7 +347,7 @@ als Verordnung:[^2]
 
 ###### Art. 60\* Durchführung
 
-<sup>1</sup> Die Transporte werden durch die Polizei oder im Auftrag der Polizei durch Gefangenenbetreuer oder aufgrund einer öffentlich-rechtlichen Vereinbarung durch Dritte durchgeführt.
+<sup>1</sup> Die Transporte werden durch die Polizei oder im Auftrag der Polizei durch Gefangenenbetreuerinnen und Gefangenenbetreuer, Sicherheitsassistentinnen und Sicherheitsassistenten oder aufgrund einer öffentlich-rechtlichen Vereinbarung durch Dritte durchgeführt.\*
 
 ###### Art. 61\* …
 
@@ -392,14 +369,7 @@ als Verordnung:[^2]
 
 # (3.) III. Schlussbestimmungen
 
-###### Art. 65\* Dienstreglement
-
-<sup>1</sup> Das Sicherheits- und Justizdepartement erlässt durch Dienstreglement nähere Vorschriften, insbesondere über:
-
-- a)\* die Organisation der Hauptabteilungen;
-- b) Uniform und Ausrüstung;
-- c)\* die Berechtigung für Fahrzeugpauschalen;
-- d) das allgemeine Verhalten von Polizeibeamten.
+###### Art. 65\* …
 
 ###### Art. 66 [^12]
 
@@ -428,40 +398,67 @@ nGS 15-70
 | Art. 1 | geändert | 42-101 | 30.10.2007 | *keine Angabe* |
 | Art. 1, Abs. 1 | geändert | 2014-072 | 09.09.2014 | 01.10.2014 |
 | Art. 1, Abs. 1, a) | aufgehoben | 2014-072 | 09.09.2014 | 01.10.2014 |
+| Art. 1, Abs. 1, a)<sup>bis</sup> | eingefügt | 2018-068 | 09.10.2018 | 01.01.2019 |
 | Art. 1, Abs. 1, b) | geändert | 2014-072 | 09.09.2014 | 01.10.2014 |
+| Art. 1, Abs. 1, b) | geändert | 2018-068 | 09.10.2018 | 01.01.2019 |
 | Art. 1, Abs. 2 | geändert | 2014-072 | 09.09.2014 | 01.10.2014 |
 | Art. 2 | geändert | 42-101 | 30.10.2007 | *keine Angabe* |
 | Art. 3 | geändert | 42-101 | 30.10.2007 | *keine Angabe* |
 | Art. 3 | geändert | 42-121 | 30.10.2007 | *keine Angabe* |
+| Art. 3 | Artikeltitel geändert | 2018-068 | 09.10.2018 | 01.01.2019 |
 | Art. 3, Abs. 1 | geändert | 2014-072 | 09.09.2014 | 01.10.2014 |
+| Art. 3, Abs. 1 | aufgehoben | 2018-068 | 09.10.2018 | 01.01.2019 |
 | Art. 3, Abs. 2 | geändert | 2014-072 | 09.09.2014 | 01.10.2014 |
+| Art. 3, Abs. 2 | geändert | 2018-068 | 09.10.2018 | 01.01.2019 |
+| Art. 3, Abs. 3 | aufgehoben | 2018-068 | 09.10.2018 | 01.01.2019 |
+| Art. 3, Abs. 4 | geändert | 2018-068 | 09.10.2018 | 01.01.2019 |
 | Art. 4 | geändert | 42-121 | 30.10.2007 | *keine Angabe* |
+| Art. 4 | aufgehoben | 2018-068 | 09.10.2018 | 01.01.2019 |
 | Art. 4, Abs. 1 | geändert | 2014-072 | 09.09.2014 | 01.10.2014 |
 | Art. 4, Abs. 3 | geändert | 2014-072 | 09.09.2014 | 01.10.2014 |
+| Art. 4a | eingefügt | 2018-068 | 09.10.2018 | 01.01.2019 |
+| Art. 5, Abs. 2 | geändert | 2018-068 | 09.10.2018 | 01.01.2019 |
 | Art. 6 | geändert | 40-24 | 22.02.2005 | *keine Angabe* |
 | Art. 6, Abs. 2 | geändert | 2014-072 | 09.09.2014 | 01.10.2014 |
+| Art. 7, Abs. 1 | geändert | 2018-068 | 09.10.2018 | 01.01.2019 |
 | Art. 8 | geändert | 42-101 | 30.10.2007 | *keine Angabe* |
 | Art. 9 | geändert | 33-107 | 17.11.1998 | *keine Angabe* |
 | Art. 9, Abs. 1 | geändert | 2014-072 | 09.09.2014 | 01.10.2014 |
+| Art. 9, Abs. 1 | geändert | 2018-068 | 09.10.2018 | 01.01.2019 |
 | Art. 10 | geändert | 47-32 | 13.12.2011 | *keine Angabe* |
+| Art. 10 | Artikeltitel geändert | 2018-068 | 09.10.2018 | 01.01.2019 |
+| Art. 10, Abs. 1 | geändert | 2018-068 | 09.10.2018 | 01.01.2019 |
+| Art. 10, Abs. 2 | geändert | 2018-068 | 09.10.2018 | 01.01.2019 |
+| Art. 10, Abs. 3 | aufgehoben | 2018-068 | 09.10.2018 | 01.01.2019 |
 | Art. 11 | geändert | 40-24 | 22.02.2005 | *keine Angabe* |
 | Art. 13 | geändert | 47-32 | 13.12.2011 | *keine Angabe* |
 | Art. 14 | geändert | 42-101 | 30.10.2007 | *keine Angabe* |
+| Art. 14 | aufgehoben | 2018-068 | 09.10.2018 | 01.01.2019 |
 | Art. 14, Abs. 2 | geändert | 2014-072 | 09.09.2014 | 01.10.2014 |
 | Art. 15 | aufgehoben | 23-78 | 22.11.1988 | *keine Angabe* |
 | Art. 16 | geändert | 40-24 | 22.02.2005 | *keine Angabe* |
+| Art. 16, Abs. 1 | geändert | 2018-068 | 09.10.2018 | 01.01.2019 |
 | Art. 17 | aufgehoben | 33-107 | 17.11.1998 | *keine Angabe* |
 | Art. 18 | aufgehoben | 33-107 | 17.11.1998 | *keine Angabe* |
+| Art. 19, Abs. 1 | geändert | 2018-068 | 09.10.2018 | 01.01.2019 |
+| Art. 19, Abs. 2 | geändert | 2018-068 | 09.10.2018 | 01.01.2019 |
 | Art. 19, Abs. 3 | aufgehoben | 2014-072 | 09.09.2014 | 01.10.2014 |
 | Art. 20 | geändert | 47-32 | 13.12.2011 | *keine Angabe* |
 | Art. 21 | geändert | 47-32 | 13.12.2011 | *keine Angabe* |
 | Art. 22 | aufgehoben | 47-32 | 13.12.2011 | *keine Angabe* |
 | Art. 23 | geändert | 33-107 | 17.11.1998 | *keine Angabe* |
+| Art. 23 | aufgehoben | 2018-068 | 09.10.2018 | 01.01.2019 |
 | Art. 24 | geändert | 40-24 | 22.02.2005 | *keine Angabe* |
+| Art. 25, Abs. 2 | geändert | 2018-068 | 09.10.2018 | 01.01.2019 |
 | Art. 26 | geändert | 42-101 | 30.10.2007 | *keine Angabe* |
+| Art. 26, Abs. 1 | geändert | 2018-068 | 09.10.2018 | 01.01.2019 |
+| Art. 27, Abs. 1 | geändert | 2018-068 | 09.10.2018 | 01.01.2019 |
+| Art. 27, Abs. 2 | geändert | 2018-068 | 09.10.2018 | 01.01.2019 |
 | Art. 27<sup>bis</sup> | geändert | 40-24 | 22.02.2005 | *keine Angabe* |
+| Art. 27<sup>bis</sup>, Abs. 1 | geändert | 2018-068 | 09.10.2018 | 01.01.2019 |
 | Art. 27<sup>bis</sup>, Abs. 2 | aufgehoben | 2014-017 | 03.12.2013 | 01.01.2014 |
 | Art. 28 | geändert | 35-60 | 14.11.2000 | *keine Angabe* |
+| Art. 28 | aufgehoben | 2018-068 | 09.10.2018 | 01.01.2019 |
 | Art. 29 | geändert | 35-60 | 14.11.2000 | *keine Angabe* |
 | Art. 30 | geändert | 47-32 | 13.12.2011 | *keine Angabe* |
 | Art. 31 | aufgehoben | 33-107 | 17.11.1998 | *keine Angabe* |
@@ -472,16 +469,22 @@ nGS 15-70
 | Art. 33 | aufgehoben | 2014-072 | 09.09.2014 | 01.10.2014 |
 | Art. 34 | aufgehoben | 33-107 | 17.11.1998 | *keine Angabe* |
 | Art. 35 | geändert | 47-32 | 13.12.2011 | *keine Angabe* |
+| Art. 35 | aufgehoben | 2018-068 | 09.10.2018 | 01.01.2019 |
 | Art. 35, Abs. 1, a) | geändert | 2014-072 | 09.09.2014 | 01.10.2014 |
 | Art. 36 | geändert | 47-32 | 13.12.2011 | *keine Angabe* |
+| Art. 36, Abs. 2 | geändert | 2018-068 | 09.10.2018 | 01.01.2019 |
 | Art. 37, Abs. 1 | aufgehoben | 19-94 | 20.11.1984 | *keine Angabe* |
 | Art. 37, Abs. 2 | aufgehoben | 19-94 | 20.11.1984 | *keine Angabe* |
 | Art. 38 | geändert | 21-139 | 02.12.1986 | *keine Angabe* |
 | Art. 39 | aufgehoben | 33-107 | 17.11.1998 | *keine Angabe* |
 | Art. 40 | aufgehoben | 35-46 | 13.06.2000 | *keine Angabe* |
 | Art. 41 | aufgehoben | 35-46 | 13.06.2000 | *keine Angabe* |
+| Art. 42<sup>bis</sup> | eingefügt | 2018-068 | 09.10.2018 | 01.01.2019 |
 | Art. 43 | geändert | 40-24 | 22.02.2005 | *keine Angabe* |
+| Art. 43 | aufgehoben | 2018-068 | 09.10.2018 | 01.01.2019 |
+| Art. 44 | aufgehoben | 2018-068 | 09.10.2018 | 01.01.2019 |
 | Art. 45 | geändert | 47-32 | 13.12.2011 | *keine Angabe* |
+| Art. 45 | aufgehoben | 2018-068 | 09.10.2018 | 01.01.2019 |
 | Art. 46 | aufgehoben | 33-107 | 17.11.1998 | *keine Angabe* |
 | Art. 47 | aufgehoben | 47-32 | 13.12.2011 | *keine Angabe* |
 | Art. 48 | aufgehoben | 47-32 | 13.12.2011 | *keine Angabe* |
@@ -499,12 +502,14 @@ nGS 15-70
 | Art. 59 | geändert | 40-24 | 22.02.2005 | *keine Angabe* |
 | Art. 59, Abs. 1, b) | geändert | 2014-072 | 09.09.2014 | 01.10.2014 |
 | Art. 60 | geändert | 40-24 | 22.02.2005 | *keine Angabe* |
+| Art. 60, Abs. 1 | geändert | 2018-068 | 09.10.2018 | 01.01.2019 |
 | Art. 61 | aufgehoben | 40-24 | 22.02.2005 | *keine Angabe* |
 | Art. 62 | aufgehoben | 40-24 | 22.02.2005 | *keine Angabe* |
 | Art. 63 | geändert | 40-24 | 22.02.2005 | *keine Angabe* |
 | Gliederungstitel 2.3. | eingefügt | 33-107 | 17.11.1998 | *keine Angabe* |
 | Art. 64<sup>bis</sup> | aufgehoben | 41-55 | 16.05.2006 | *keine Angabe* |
 | Art. 65 | geändert | 42-101 | 30.10.2007 | *keine Angabe* |
+| Art. 65 | aufgehoben | 2018-068 | 09.10.2018 | 01.01.2019 |
 | Art. 65, Abs. 1, a) | geändert | 2014-072 | 09.09.2014 | 01.10.2014 |
 | Art. 65, Abs. 1, c) | geändert | 2014-072 | 09.09.2014 | 01.10.2014 |
 | Art. 68 | aufgehoben | 33-107 | 17.11.1998 | *keine Angabe* |
@@ -599,11 +604,46 @@ nGS 15-70
 | 09.09.2014 | 01.10.2014 | Art. 59, Abs. 1, b) | geändert | 2014-072 |
 | 09.09.2014 | 01.10.2014 | Art. 65, Abs. 1, a) | geändert | 2014-072 |
 | 09.09.2014 | 01.10.2014 | Art. 65, Abs. 1, c) | geändert | 2014-072 |
+| 09.10.2018 | 01.01.2019 | Art. 1, Abs. 1, a)<sup>bis</sup> | eingefügt | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 1, Abs. 1, b) | geändert | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 3 | Artikeltitel geändert | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 3, Abs. 1 | aufgehoben | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 3, Abs. 2 | geändert | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 3, Abs. 3 | aufgehoben | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 3, Abs. 4 | geändert | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 4 | aufgehoben | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 4a | eingefügt | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 5, Abs. 2 | geändert | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 7, Abs. 1 | geändert | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 9, Abs. 1 | geändert | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 10 | Artikeltitel geändert | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 10, Abs. 1 | geändert | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 10, Abs. 2 | geändert | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 10, Abs. 3 | aufgehoben | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 14 | aufgehoben | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 16, Abs. 1 | geändert | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 19, Abs. 1 | geändert | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 19, Abs. 2 | geändert | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 23 | aufgehoben | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 25, Abs. 2 | geändert | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 26, Abs. 1 | geändert | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 27, Abs. 1 | geändert | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 27, Abs. 2 | geändert | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 27<sup>bis</sup>, Abs. 1 | geändert | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 28 | aufgehoben | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 35 | aufgehoben | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 36, Abs. 2 | geändert | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 42<sup>bis</sup> | eingefügt | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 43 | aufgehoben | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 44 | aufgehoben | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 45 | aufgehoben | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 60, Abs. 1 | geändert | 2018-068 |
+| 09.10.2018 | 01.01.2019 | Art. 65 | aufgehoben | 2018-068 |
 
 [^1]: sGS 451.1.
 [^2]: Abgekürzt PV. nGS 15–70; nGS 24–12; nGS 29–23; nGS 34–33; nGS 40–45. In Vollzug ab 1. Januar 1981.
 [^3]: Art. 15 ff. PG, sGS 451.1.
-[^4]: StVG, sGS 140.1; PersG, sGS 143.1; PersV, sGS 143.11; BesV, sGS 143.2.
+[^4]: PersG, sGS 143.1; PersV, sGS 143.11.
 [^5]: sGS 143.11.
 [^6]: sGS 143.11.
 [^7]: Art. 17 Abs. 2 PG, sGS 451.1; Art. 3 DG, sGS 161.3.
