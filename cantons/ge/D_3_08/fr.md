@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 08"
 title: "Loi sur l'imposition des personnes physiques"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/179583/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/179586/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31836"
 format: "pdf"
 ---
@@ -331,7 +331,7 @@ g) la solde du service militaire et l’indemnité de fonction pour service de p
 h) les versements à titre de réparation de tort moral;
 i) les revenus perçus en vertu des législations fédérale et cantonale sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité;
 j) les gains en capital réalisés lors de l’aliénation d’éléments de la fortune privée; l’imposition distincte des gains immobiliers demeure réservée;
-k) les gains provenant des jeux de hasard exploités dans les maisons de jeu au sens de la loi fédérale sur les jeux de hasard et les maisons de jeu, du 18 décembre 1998;
+k) les gains provenant des jeux de hasard exploités dans les maisons de jeu au sens de la loi fédérale sur les jeux d’argent, du 29 septembre 2017; (14)
 l) les gains de loterie ou d’opérations analogues jusqu’à concurrence de 1 000 francs; (4)
 m) la solde des sapeurs-pompiers de milice, jusqu’à concurrence d’un montant annuel de 9 000 francs, pour les activités liées à l’accomplissement de leurs tâches essentielles
 (exercices, services de piquet, cours, inspections et interventions, notamment pour le sauvetage, la lutte contre le feu, la lutte contre les sinistres en général et la lutte contre les
@@ -370,8 +370,8 @@ déficitaire dans le cadre d’un assainissement. Ces principes sont aussi appli
 à l’intérieur de la Suisse;
 g) les versements légaux, les cotisations et les primes aux caisses de compensation, en vertu de la réglementation sur les assurances-vieillesse et survivants, invalidité, perte de
 gain, maternité, et aux caisses d'assurance contre le chômage;
-h) les contributions légales, statutaires ou réglementaires, uniques et périodiques, versées à des institutions de prévoyance en faveur du personnel de l'entreprise, à condition que
 
+h) les contributions légales, statutaires ou réglementaires, uniques et périodiques, versées à des institutions de prévoyance en faveur du personnel de l'entreprise, à condition que
 toute utilisation contraire à leur but soit exclue;
 i) la taxe professionnelle communale;
 j) les intérêts de dettes commerciales ainsi que les intérêts versés sur le financement des participations d'au moins 20% au capital-actions ou au capital social d'une société de
@@ -421,9 +421,9 @@ bâtiments existants. Pour son propre logement, le contribuable peut faire valoi
 ces déductions forfaitaires; (1)
 e) les frais occasionnés par des travaux de restauration de monuments historiques, que le contribuable entreprend en vertu de dispositions légales, en accord avec les autorités
 ou sur leur ordre, pour autant qu'ils ne soient pas subventionnés par ailleurs.
-Art. 35(7) Déduction pour frais de garde des enfants
-Un montant de 4 000 francs au plus par enfant dont la garde est assurée par un tiers est déduit du revenu si l’enfant a moins de 14 ans et vit dans le même ménage que le contribuable
-assurant son entretien et si les frais de garde, documentés, ont un lien de causalité direct avec l’activité lucrative, la formation ou l’incapacité de gain du contribuable.
+Art. 35(13) Déduction pour frais de garde des enfants
+Un montant de 25 000 francs au plus par enfant dont la garde est assurée par un tiers est déduit du revenu si l’enfant a moins de 14 ans et vit dans le même ménage que le
+contribuable assurant son entretien et si les frais de garde, documentés, ont un lien de causalité direct avec l’activité lucrative, la formation ou l’incapacité de gain du contribuable.
 Art. 36 Déduction en cas d’activité lucrative des deux conjoints
 Lorsque les époux vivent en ménage commun, un montant de 500 francs est déduit du produit du travail le plus bas qu'obtient l'un des conjoints pour une activité indépendante de la
 profession, du commerce ou de l'entreprise de l'autre; une déduction analogue est accordée lorsque l'un des conjoints fournit un travail important pour seconder l'autre dans sa
@@ -466,220 +466,156 @@ a) chaque enfant mineur sans activité lucrative ou dont le gain annuel ne dépa
 en assure l’entretien;
 Enfants majeurs
 
-b) chaque enfant majeur, jusqu'à l’âge de 25 ans révolus, qui est apprenti au bénéfice d’un contrat d’apprentissage ou étudiant régulièrement inscrit dans un établissement
-
-d’enseignement secondaire ou supérieur, et dont la fortune ne dépasse pas 87 500 francs, lorsqu’il n’a pas un revenu supérieur à 15 333 francs (charge entière) ou 23 000 francs
-(demi-charge), pour celui des parents qui pourvoit à son entretien;
+b) chaque enfant majeur, jusqu’à l’âge de 25 ans révolus, qui, durant l’année civile, est apprenti au bénéfice d’un contrat d’apprentissage ou étudiant régulièrement inscrit dans un
+établissement d’enseignement secondaire ou supérieur, et dont la fortune ne dépasse pas 87 500 francs, lorsqu’il n’a pas un revenu supérieur à 15 333 francs (charge entière) ou
+23 000 francs (demi-charge), pour celui des parents qui pourvoit à son entretien;(12)
 Proches incapables de subvenir entièrement à leurs besoins
 
 c) les ascendants et descendants (dans les autres cas que ceux visés aux lettres a et b du présent alinéa), frères, sœurs, oncles, tantes, neveux et nièces, incapables de subvenir
 entièrement à leurs besoins, qui n'ont pas une fortune supérieure à 87 500 francs ni un revenu annuel supérieur à 15 333 francs (charge entière) ou à 23 000 francs (demicharge), pour celui de leur proche qui pourvoit à leur entretien.
 Art. 40 Déduction pour bénéficiaires de rentes de l’assurance-vieillesse et survivants ou de l’assurance-invalidité
 1 Les époux vivant en ménage commun dont l'un d'eux remplit les conditions exigées pour bénéficier d’une rente au sens de la loi fédérale sur l’assurance-vieillesse et survivants, du
-20 décembre 1946, ou de la loi fédérale sur l’assurance-invalidité, du 19 juin 1959, ont droit à une déduction d'un montant maximal de 10 000 F. Cette déduction est portée à un
-montant maximal de 11 500 F lorsque l'autre époux est également bénéficiaire d'une rente de l'assurance-vieillesse et survivants ou de l'assurance-invalidité. La déduction est octroyée
-pour autant que le revenu net avant la déduction prévue à l'article 37 n'excède pas 92 000 F, et décroît comme suit :
+20 décembre 1946, ou de la loi fédérale sur l’assurance-invalidité, du 19 juin 1959, ont droit à une déduction d'un montant maximal de 10 000 francs. Cette déduction est portée à un
+montant maximal de 11 500 francs lorsque l'autre époux est également bénéficiaire d'une rente de l'assurance-vieillesse et survivants ou de l'assurance-invalidité. La déduction est
+octroyée pour autant que le revenu net avant la déduction prévue à l'article 37 n'excède pas 92 000 francs, et décroît comme suit :
 Revenu déterminant
 
 Déduction
+
 simple
-
-F
-
-F
-
 majorée
-
 (un époux rentier) (deux époux rentiers)
-F
+0 fr.
 
-F
+à
 
-0 à
+57 500 fr.
 
-57 500
+57 501 fr.
 
-10 000
+à
 
-11 500
+65 200 fr.
 
-57 501 à
+65 201 fr.
 
-65 200
+à
 
-8 000
+73 600 fr.
 
-9 200
+73 601 fr.
 
-65 201 à
+à
 
-73 600
+82 200 fr.
 
-6 000
+82 201 fr.
 
-6 900
+à
 
-73 601 à
+92 000 fr.
 
-82 200
+10 000 fr. 11 500 fr.
+8 000 fr.
 
-4 000
+9 200 fr.
 
-4 600
+6 000 fr.
 
-82 201 à
+6 900 fr.
 
-92 000
+4 000 fr.
 
-2 000
+4 600 fr.
 
-2 300
+2 000 fr.
 
-2 Peuvent faire valoir la même déduction d'un montant maximal de 10 000 F, telle que prévue à l’alinéa 1, les contribuables célibataires, veufs, divorcés, séparés de corps ou de fait
-remplissant les conditions exigées pour bénéficier d’une rente au sens de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, ou de la loi fédérale sur
+2 300 fr.
+
+2 Peuvent faire valoir la même déduction d'un montant maximal de 10 000 francs, telle que prévue à l’alinéa 1, les contribuables célibataires, veufs, divorcés, séparés de corps ou de
+fait remplissant les conditions exigées pour bénéficier d’une rente au sens de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, ou de la loi fédérale sur
 l’assurance-invalidité, du 19 juin 1959, qui font ménage commun avec leurs enfants mineurs ou majeurs ou un proche qui constituent des charges de famille, au sens de l’article 39,
 alinéa 2, et dont ils assurent pour l'essentiel l'entretien.
 3 Pour les autres contribuables remplissant les conditions exigées pour bénéficier d’une rente au sens de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946,
-ou de la loi fédérale sur l’assurance-invalidité, du 19 juin 1959, une déduction d'un montant maximal de 10 000 F est octroyée, pour autant que le revenu déterminant n'excède pas
-80 000 F, et décroît comme suit :
+ou de la loi fédérale sur l’assurance-invalidité, du 19 juin 1959, une déduction d'un montant maximal de 10 000 francs est octroyée, pour autant que le revenu déterminant n'excède pas
+80 000 francs, et décroît comme suit :
 Revenu déterminant Déduction
-F
-
-F
-
-F
-
-0 à
-
-50 000
-
-10 000
-
-50 001 à
-
-56 700
-
-8 000
-
-56 701 à
-
-64 000
-
-6 000
-
-64 001 à
-
-71 500
-
-4 000
-
-71 501 à
-
-80 000
-
-2 000
+0 fr. à 50 000 fr.
+10 000 fr.
+50 001 fr. à 56 700 fr.
+8 000 fr.
+56 701 fr. à 64 000 fr.
+6 000 fr.
+64 001 fr. à 71 500 fr.
+4 000 fr.
+71 501 fr. à 80 000 fr.
+2 000 fr.
 
 Section 5 Calcul de l’impôt
 Art. 41 Taux de l’impôt
 1 L’impôt de base dû pour une année fiscale est calculé, par tranche, selon le barème ci-après :
-Revenu déterminant Taux de la tranche
-F
+Revenu déterminant
 
-F
+Taux de
+la tranche
 
-%
+0 fr. à
 
-0 à
+17 493 fr.
 
-17 493
+0,00%
 
-0,00
+17 494 fr. à
 
-17 494 à
+21 076 fr.
 
-21 076
+8,00%
 
-8,00
+21 077 fr. à
 
-21 077 à
+23 184 fr.
 
-23 184
+9,00%
 
-9,00
+23 185 fr. à
 
-23 185 à
+25 291 fr. 10,00%
 
-25 291
+25 292 fr. à
 
-10,00
+27 399 fr. 11,00%
 
-25 292 à
+27 400 fr. à
 
-27 399
+32 668 fr. 12,00%
 
-11,00
+32 669 fr. à
 
-27 400 à
+36 883 fr. 13,00%
 
-32 668
+36 884 fr. à
 
-12,00
+41 099 fr. 14,00%
 
-32 669 à
+41 100 fr. à
 
-36 883
+45 314 fr. 14,50%
 
-13,00
+45 315 fr. à
 
-36 884 à
+72 713 fr. 15,00%
 
-41 099
+72 714 fr. à 119 081 fr. 15,50%
+119 082 fr. à 160 179 fr. 16,00%
+160 180 fr. à 181 256 fr. 16,50%
+181 257 fr. à 259 238 fr. 17,00%
+259 239 fr. à 276 099 fr. 17,50%
+276 100 fr. à 388 857 fr. 18,00%
+388 858 fr. à 609 103 fr. 18,50%
 
-14,00
+Plus de 609 103 fr.
 
-41 100 à
-
-45 314
-
-14,50
-
-45 315 à
-
-72 713
-
-15,00
-
-72 714 à 119 081
-
-15,50
-
-119 082 à 160 179
-
-16,00
-
-160 180 à 181 256
-
-16,50
-
-181 257 à 259 238
-
-17,00
-
-259 239 à 276 099
-
-17,50
-
-276 100 à 388 857
-
-18,00
-
-388 858 à 609 103
-
-18,50
-
-Plus de 609 103
-
-19,00
+19,00%
 
 2 Pour les époux vivant en ménage commun, le taux appliqué à leur revenu est celui qui correspond à 50% de ce dernier.
 3 L’alinéa 2 est également applicable aux contribuables célibataires, veufs, divorcés, séparés de corps ou de fait, qui font ménage commun avec leurs enfants mineurs ou majeurs ou un
@@ -762,11 +698,11 @@ ventes effectuées à des prix de caractère spéculatif;
 e) les autres immeubles, notamment les villas, parcs, jardins d'agrément, ainsi que les immeubles en copropriété par étage, sont estimés en tenant compte du coût de leur
 construction, de leur état de vétusté, de leur ancienneté, des nuisances éventuelles, de leur situation, des servitudes et autres charges foncières les grevant, de prix d'achats
 récents ou d'attribution ensuite de succession ou de donation et des prix obtenus pour d'autres propriétés de même nature qui se trouvent dans des conditions analogues, à
-
 l'exception des ventes effectuées à des prix de caractère spéculatif.
 Cette estimation est diminuée de 4% par année d'occupation continue par le même propriétaire ou usufruitier, jusqu'à concurrence de 40%. Il est également tenu compte de la
 durée d'occupation continue par le précédent propriétaire, lorsqu'il s'agit, en cas de liquidation du régime matrimonial, de donation, d'acquisition par avancement d'hoirie ou par
 succession, du conjoint, de ses parents en ligne directe ou de ses frères et sœurs.
+
 Le contribuable qui, en remploi d'un bien, acquiert ou fait construire un bien immobilier de remplacement, bénéficie du taux de réduction auquel il aurait eu droit en demeurant
 dans la précédente propriété, mais jusqu'à concurrence seulement du prix de la cession.
 Le propriétaire qui, par des travaux de rénovation, augmente la valeur de l'immeuble bénéficie de l'abattement prévu par le 2 e paragraphe de la lettre e ci-dessus pour le
@@ -837,238 +773,234 @@ Art. 59 Taux de l’impôt sur la fortune
 1 La fortune de chaque contribuable célibataire, veuf, séparé de corps ou de fait ou divorcé est divisée en tranches taxées conformément au tableau suivant. Il en est de même de la
 fortune des époux vivant en ménage commun.
 Tranches
-F
 
 Taux de la tranche Impôt maximum de la tranche Impôt total
-F
 
-‰
+1 fr. à
 
-F
+111 059 fr.
 
-F
+1,75‰
 
-1 à
+194,35 fr.
 
-111 059
+194,35 fr.
 
-1,75
+111 060 fr. à
 
-194,35
+222 117 fr.
 
-194,35
+2,25‰
 
-111 060 à
+249,90 fr.
 
-222 117
+444,25 fr.
 
-2,25
+222 118 fr. à
 
-249,90
+333 176 fr.
 
-444,25
+2,75‰
 
-222 118 à
+305,40 fr.
 
-333 176
+749,65 fr.
 
-2,75
+333 177 fr. à
 
-305,40
+444 234 fr.
 
-749,65
+3,00‰
 
-333 177 à
+333,15 fr.
 
-444 234
+1 082,80 fr.
 
-3,00
+444 235 fr. à
 
-333,15
+666 352 fr.
 
-1 082,80
+3,25‰
 
-444 235 à
+721,90 fr.
 
-666 352
+1 804,70 fr.
 
-3,25
+666 353 fr. à
 
-721,90
+888 469 fr.
 
-1 804,70
+3,50‰
 
-666 353 à
+777,40 fr.
 
-888 469
+2 582,10 fr.
 
-3,50
+888 470 fr. à 1 110 586 fr.
 
-777,40
+3,75‰
 
-2 582,10
+832,95 fr.
 
-888 470 à 1 110 586
+3 415,05 fr.
 
-3,75
+1 110 587 fr. à 1 332 703 fr.
 
-832,95
+4,00‰
 
-3 415,05
+888,45 fr.
 
-1 110 587 à 1 332 703
+4 303,50 fr.
 
-4,00
+1 332 704 fr. à 1 665 879 fr.
 
-888,45
+4,25‰
 
-4 303,50
+1 416,00 fr.
 
-1 332 704 à 1 665 879
+5 719,50 fr.
 
-4,25
+plus de 1 665 879 fr.
 
-1 416,00
-
-5 719,50
-
-plus de 1 665 879
-
-4,50
+4,50‰
 
 2 La fortune de chaque contribuable célibataire, veuf, séparé de corps ou de fait ou divorcé est en outre divisée en tranches soumises à un impôt supplémentaire, conformément au
 tableau suivant. Il en est de même de la fortune des époux vivant en ménage commun.
+
 Tranches
-F
 
-Impôt maximum de la tranche Impôt total Taux de chaque tranche Taux réel du maximum de la tranche
-F
+Impôt maximum
+de la
+tranche
 
-F
+Impôt
+total
 
-F
+Taux de chaque tranche
 
-‰
+Taux
+réel du
+maximum
+de la
+tranche
 
-‰
+1 fr. à
 
-1 à
+111 059 fr.
 
-111 059
+0,00 fr.
 
-0,00
+0,00 fr.
 
-0,00
+0,0000‰
 
-0,0000
+0,0000‰
 
-0,0000
+111 060 fr. à
 
-111 060 à
+222 117 fr.
 
-222 117
+12,50 fr.
 
-12,50
+12,50 fr.
 
-12,50
+0,1125‰
 
-0,1125
+0,0563‰
 
-0,0563
+222 118 fr. à
 
-222 118 à
+333 176 fr.
 
-333 176
+15,25 fr.
 
-15,25
+27,75 fr.
 
-27,75
+0,1375‰
 
-0,1375
+0,0833‰
 
-0,0833
+333 177 fr. à
 
-333 177 à
+444 234 fr.
 
-444 234
+33,30 fr.
 
-33,30
+61,05 fr.
 
-61,05
+0,3000‰
 
-0,3000
+0,1374‰
 
-0,1374
+444 235 fr. à
 
-444 235 à
+666 352 fr.
 
-666 352
+72,20 fr.
 
-72,20
+133,25 fr.
 
-133,25
+0,3250‰
 
-0,3250
+0,2000‰
 
-0,2000
+666 353 fr. à
 
-666 353 à
+888 469 fr.
 
-888 469
+116,60 fr.
 
-116,60
+249,85 fr.
 
-249,85
+0,5250‰
 
-0,5250
+0,2812‰
 
-0,2812
+888 470 fr. à 1 110 586 fr.
 
-888 470 à 1 110 586
+124,95 fr.
 
-124,95
+374,80 fr.
 
-374,80
+0,5625‰
 
-0,5625
+0,3375‰
 
-0,3375
+1 110 587 fr. à 1 332 703 fr.
 
-1 110 587 à 1 332 703
+177,70 fr.
 
-177,70
+552,50 fr.
 
-552,50
+0,8000‰
 
-0,8000
+0,4146‰
 
-0,4146
+1 332 704 fr. à 1 665 879 fr.
 
-1 332 704 à 1 665 879
+283,20 fr.
 
-283,20
+835,70 fr.
 
-835,70
+0,8500‰
 
-0,8500
+0,5017‰
 
-0,5017
+1 665 880 fr. à 3 331 758 fr.
 
-1 665 880 à 3 331 758
+1 874,10 fr.
 
-1 874,10
+2 709,80 fr.
 
-2 709,80
+1,1250‰
 
-1,1250
+0,8133‰
 
-0,8133
+1,3500‰
 
-1,3500
+tendant vers 1,3500‰
 
-tendant vers 1,3500
-
-plus de 3 331 758
+plus de 3 331 758 fr.
 
 Il n'est perçu aucun centime additionnel sur cet impôt supplémentaire sur la fortune.
 
@@ -1121,11 +1053,11 @@ l'assujettissement du conjoint survivant.
 précédant celle au cours de laquelle ces enfants deviennent majeurs.
 
 Chapitre VI Compensation des effets de la progression à froid
-
 Art. 67 Adaptation au renchérissement
 1 Les barèmes prévus aux articles 41 et 59 sont adaptés, chaque année, en fonction de l’évolution de l’indice de renchérissement pour la période fiscale considérée.
 2 Tous les 4 ans, le Conseil d’Etat adapte, en fonction de l’évolution de l’indice de renchérissement pour la période fiscale considérée, les montants en francs prévus aux articles 14,
 alinéa 3, lettre a, 27, lettre m, 29, alinéa 1, lettre a, et alinéa 2, 31, lettre d, 35, 36, 36A, 36B, 39, 40, 47, lettre h, et 58.(10)
+
 3 L’indice de renchérissement pour la période fiscale considérée (année t) correspond à la moyenne des indices mensuels genevois des prix à la consommation de septembre de
 l’année t-2 à août de l’année t-1, arrondie à une décimale.
 4 Le Conseil d’Etat publie chaque année, dans le règlement, l’indice de renchérissement ainsi que les barèmes indexés; les montants adaptés sont publiés tous les 4 ans.
@@ -1189,102 +1121,85 @@ Modification du 17 décembre 2015
 
 13 La première adaptation au renchérissement, selon l’article 67, alinéa 2, du montant prévu à l’article 29, alinéa 1, lettre a, a lieu pour la période fiscale 2017. L’indice de
 renchérissement pour l’année de référence est celui pour l’année 2016.(10)
+Modification du 21 septembre 2018
 
-Date
-d'adoption
+14 La première adaptation au renchérissement, selon l’article 67, alinéa 2, du montant prévu à l’article 35, a lieu pour la période fiscale 2021. L’indice de renchérissement pour l’année
+de référence est celui pour l’année de l’entrée en vigueur du nouveau droit. (13)
 
-Entrée en
-vigueur
+RSG
+
+Intitulé
+
+Date d'adoption Entrée en vigueur
+
+D 3 08
+
+L sur l’imposition des personnes physiques
 
 27.09.2009
 
 01.01.2010
 
-a. ad 19A, 21, 22/3, 44A, 49/3, 60 : (autre date d​entrée en vigueur)
-
 27.09.2009
+07.03.2010
+15.05.2011
+15.05.2011
+29.08.2013
 
 01.01.2011
-
-1. n.t. : 34/d
-
-07.03.2010
-
 05.08.2010
-
-2. n. : 37/2, 72/6
-
-15.05.2011
-
 30.08.2011
-
-3. n.t. : 38/e
-
-15.05.2011
-
 30.08.2011
-
-4. n. : 27/l, 36A, 72/7;
-n.t. : 26/e, 32/b, 37/1, 67/2
-
-29.08.2013
-
 01.01.2014
 
-5. n. : 27/m, 72/8; n.t. : 27/g, 67/2
-
 29.08.2013
-
-01.01.2014
-
-6. n. : 18A, 18B, 18C, 18D, 49A;
-n.t. : 3/2b, 18 (note), 18/1
-
 20.09.2013
 
 01.01.2014
-
-7. n.t. : 35
+01.01.2014
 
 19.09.2014
-
-01.01.2013
-
-8. n. : (d. : 18/2 >> 18/3) 18/2, 30/k, 36B, 72/9, 72/10;
-n.t. : 29, 32/b, 37/1, 67/2;
-a. : 38/b
-
 18.09.2015
 
+01.01.2013
 01.01.2016
-
-9. n. : 72/11, 72/12; n.t. : 14, 67/2
 
 15.10.2015
-
-01.01.2016
-
-10. n. : 72/13; n.t. : 29/1a, 67/2
-Entrée en vigueur de la loi 11685
-
 17.12.2015
 
+01.01.2016
 01.01.2017
 
 04.09.2018
+21.09.2018
+21.09.2018
+13.09.2019
 
 04.09.2018
-
-RSG
-
-D 3 08
-
-Intitulé
-
-L sur l​imposition des personnes physiques
+01.01.2019
+01.01.2019
+01.01.2019
 
 Modifications et commentaires :
-
-le 1er janvier 2017 (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/13/2017 du
-03.08.2017, confirmé par Arrêt TF 2C_735/2017, du 06.02.2018)
+a. ad 19A, 21, 22/3, 44A, 49/3, 60 : (autre date d’entrée en vigueur)
+1. n.t. : 34/d
+2. n. : 37/2, 72/6
+3. n.t. : 38/e
+4. n. : 27/l, 36A, 72/7;
+n.t. : 26/e, 32/b, 37/1, 67/2
+5. n. : 27/m, 72/8; n.t. : 27/g, 67/2
+6. n. : 18A, 18B, 18C, 18D, 49A;
+n.t. : 3/2b, 18 (note), 18/1
+7. n.t. : 35
+8. n. : (d. : 18/2 >> 18/3) 18/2, 30/k, 36B, 72/9, 72/10;
+n.t. : 29, 32/b, 37/1, 67/2;
+a. : 38/b
+9. n. : 72/11, 72/12; n.t. : 14, 67/2
+10. n. : 72/13; n.t. : 29/1a, 67/2
+Entrée en vigueur de la loi 11685
+le 1 er janvier 2017 (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/13/2017 du 03.08.2017, confirmé par Arrêt TF 2C_735/2017, du
+06.02.2018)
 11. n.t. : rectification selon 7C/1, B 2 05 (5/4)
+12. n.t. : 39/2b
+13. n. : 72/14 ; n.t. : 35
+14. n.t. : 27/k
