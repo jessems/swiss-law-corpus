@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.1"
 title: "Gesetz über den Wald und den Schutz vor Naturereignissen"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.1/versions/5826/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.1/versions/6345/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5816"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les forêts et la protection contre les catastrophes naturelles
 
 (LFCN)
 
-du 02.03.1999 (version entrée en vigueur le 01.01.2018)
+du 02.03.1999 (version entrée en vigueur le 01.01.2019)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -37,7 +37,7 @@ Décrète:
 
 <sup>2</sup> Elle vise également:
 
-- a) à favoriser une gestion optimale des forêts;
+- a) à favoriser une gestion optimale des forêts garantissant que celles-ci remplissent durablement leurs fonctions, notamment protectrice, sociale et économique;
 - b) à promouvoir l'utilisation du bois d'origine indigène;
 - c) à assurer un traitement sylvicole adapté aux conditions naturelles et aux fonctions de la forêt.
 
@@ -80,9 +80,17 @@ Décrète:
 
 ###### Art. 6 Direction et Service
 
-<sup>1</sup> La Direction en charge des forêts et des mesures de protection contre les catastrophes naturelles[^1] (ci-après: la Direction), par son Service des forêts et de la faune (ci-après: le Service), est chargée de l'exécution de la présente loi.
+<sup>1</sup> La Direction en charge des forêts et des mesures contre les catastrophes naturelles[^1] (ci-après: la Direction), par son service compétent dans ces domaines[^2] (ci-après: le Service), est chargée de l'exécution de la présente loi.
 
 <sup>2</sup> Sous réserve des tâches qui lui sont confiées par la présente loi, le Service assume les prestations définies par la Direction.
+
+###### Art. 6a Commission consultative pour la forêt
+
+<sup>1</sup> Une commission consultative pour la forêt (ci-après: la Commission) est instituée. Elle est composée de neuf à quinze membres représentant les milieux concernés.
+
+<sup>2</sup> La Commission donne son avis sur les questions de portée générale concernant la politique forestière, en particulier sur le suivi de la mise en œuvre de la planification directrice des forêts (art. 51a) et sur les projets législatifs relevant de sa compétence.
+
+<sup>3</sup> Elle est rattachée administrativement à la Direction et est présidée par le conseiller d'Etat-Directeur ou la conseillère d'Etat-Directrice concerné‑e.
 
 ### 1.2.2 Organisation forestière
 
@@ -104,31 +112,31 @@ Décrète:
 
 <sup>1</sup> Le territoire du canton est divisé en arrondissements forestiers, dont le nombre et l'étendue sont déterminés par le Conseil d'Etat.
 
-<sup>2</sup> Chaque arrondissement est dirigé par un ingénieur forestier ou une ingénieure forestière d'arrondissement.
+<sup>2</sup> Chaque arrondissement est dirigé par un ou une chef‑fe d'arrondissement forestier.
 
-<sup>3</sup> L'ingénieur forestier ou l'ingénieure forestière d'arrondissement dirige, en collaboration avec les autorités concernées, les affaires forestières de l'arrondissement. Il ou elle peut être chargé/e de tâches particulières.
+<sup>3</sup> Le ou la chef‑fe d'arrondissement forestier dirige, en collaboration avec les autorités concernées, les affaires forestières de l'arrondissement. Il ou elle peut être chargé‑e de tâches particulières.
 
-###### Art. 10 Triages forestiers et corporations de triage – Triages
+###### Art. 10 Triages forestiers et unités de gestion – Triages forestiers
 
-<sup>1</sup> Les arrondissements forestiers sont divisés en triages.
+<sup>1</sup> Les arrondissements forestiers sont divisés en triages forestiers (ci-après: les triages).
 
-<sup>2</sup> Ils sont délimités de façon à former une unité de gestion rationnelle pour les forêts publiques qui les composent.
+<sup>2</sup> La délimitation des triages est fixée par le Service. Elle tient compte, dans la mesure du possible, des limites des unités de gestion. Un triage peut couvrir tout ou partie du territoire d'une ou plusieurs unités de gestion.
 
-<sup>3</sup> La délimitation des triages et des unités de gestion est fixée d'un commun accord entre le Service et les propriétaires de forêts publiques concernés. Au besoin, la Direction tranche.
+<sup>3</sup> Les tâches d'autorité sont réparties entre un ou plusieurs forestiers ou forestières de triage selon une organisation territoriale ou selon le domaine de compétence.
 
-<sup>4</sup> Chaque triage est placé sous la responsabilité d'un forestier ou d'une forestière de triage.
+<sup>4</sup> …
 
-###### Art. 11 Triages forestiers et corporations de triage – Corporation de triage
+###### Art. 11 Triages forestiers et unités de gestion – Unités de gestion
 
-<sup>1</sup> Chaque triage forme également une corporation de triage.
+<sup>1</sup> Les propriétaires de forêts publiques s'organisent en unités de gestion rationnelles. La délimitation des unités de gestion est fixée d'un commun accord entre les propriétaires des forêts publiques et le Service. Au besoin, la Direction tranche.
 
-<sup>2</sup> Les propriétaires des forêts publiques qui forment l'unité de gestion se donnent une organisation juridique appropriée. Le Conseil d'Etat édicte les prescriptions minimales et règle la participation de l'Etat au coût des tâches exécutées par la corporation et qui incombent au canton de par la législation fédérale.
+<sup>2</sup> Les propriétaires des forêts publiques qui forment l'unité de gestion se donnent une organisation juridique appropriée. Le Conseil d'Etat édicte les prescriptions minimales et règle la participation de l'Etat au coût des tâches exécutées par l'unité de gestion et incombant au canton de par la législation fédérale.
 
-<sup>3</sup> Une fois constituée, la corporation de triage favorise l'intégration des propriétaires de forêts privées.
+<sup>3</sup> L'unité de gestion favorise l'intégration des propriétaires de forêts privées.
 
-###### Art. 12 Triages forestiers et corporations de triage – Forestier ou forestière de triage
+###### Art. 12 Triages forestiers et unités de gestion – Forestier ou forestière de triage
 
-<sup>1</sup> Le forestier ou la forestière de triage est engagé/e par l'Etat, un ou une autre propriétaire de forêt publique ou par une corporation de triage. Dans sa fonction de forestier ou de forestière de triage, il ou elle est subordonné/e à l'ingénieur forestier ou à l'ingénieure forestière d'arrondissement.
+<sup>1</sup> Le forestier ou la forestière de triage est engagé‑e par l'Etat, par un ou une autre propriétaire de forêt publique ou par une unité de gestion. Dans sa fonction de forestier ou de forestière de triage, il ou elle est subordonné‑e au ou à la chef‑fe d'arrondissement.
 
 ### 1.2.3 Dispositions diverses
 
@@ -150,6 +158,12 @@ Décrète:
 
 <sup>3</sup> Les frais d'exécution sont garantis par une hypothèque légale, inscrite au registre foncier (art. 73 LACC). La Direction en informe préalablement les créanciers et créancières hypothécaires.
 
+###### Art. 15a Garantie financière
+
+<sup>1</sup> Pour garantir l'exécution des obligations liées à l'application de la présente loi, le Service peut exiger des garanties.
+
+<sup>2</sup> Le règlement d'exécution en détermine les modalités de perception.
+
 ###### Art. 16 …
 
 # 2 Protection des forêts contre les atteintes de l'homme
@@ -162,21 +176,23 @@ Décrète:
 
 ###### Art. 18 Défrichement – Procédure
 
-<sup>1</sup> La demande de défrichement doit être adressée au Service.
+<sup>1</sup> La demande de défrichement doit être mise à l'enquête publique simultanément à l'acte qui lance la procédure décisive et durant trente jours.
 
-<sup>2</sup> Le Service publie la demande dans la Feuille officielle et la met à l'enquête publique pendant un délai fixé dans le règlement d'exécution.
+<sup>2</sup> Toute personne justifiant d'un intérêt digne de protection et toute autre personne, organisation ou autorité à laquelle la loi reconnaît le droit de recourir peuvent former opposition pendant la durée de l'enquête publique par dépôt d'un mémoire motivé auprès de l'autorité ou de l'organe chargé de la publication.
 
-<sup>3</sup> Il requiert également l'avis de services intéressés et de la commune concernée.
+<sup>3</sup> Les avis des services intéressés et de la commune concernée sont versés au dossier d'enquête.
 
-<sup>4</sup> Toute personne justifiant d'un intérêt digne de protection et toute autre personne, organisation ou autorité à laquelle la loi reconnaît le droit de recourir peuvent former opposition pendant la durée de l'enquête publique par dépôt d'un mémoire motivé au Service, qui en informe le requérant.
+<sup>4</sup> L'autorité de décision se prononce sur la demande de défrichement et statue sur les oppositions.
 
-<sup>5</sup> L'autorité de décision se prononce sur la demande de défrichement et statue sur les oppositions.
+<sup>5</sup> Le règlement d'exécution fixe les modalités de la procédure d'octroi de l'autorisation de défrichement en l'absence de procédure décisive ainsi que les modalités par lesquelles la coordination des procédures est assurée.
 
-<sup>6</sup> Le règlement d'exécution fixe les modalités par lesquelles la coordination des procédures doit être assurée.
+<sup>6</sup> …
 
-###### Art. 19 Défrichement – Taxe de compensation
+###### Art. 19 Défrichement – Compensation en nature
 
-<sup>1</sup> Le règlement d'exécution détermine les modalités de perception de la taxe de compensation prévue à l'article 8 de la loi fédérale sur les forêts ainsi que son utilisation.
+<sup>1</sup> Sur réquisition du Service, une mention relative à l'obligation de compenser le défrichement en nature au sens de l'article 7 de la loi fédérale sur les forêts est inscrite au registre foncier aux frais du ou de la bénéficiaire, sur toutes les parcelles concernées par la compensation du défrichement.
+
+<sup>2</sup> Lorsque la mesure de compensation est effective, le Service, sur demande du ou de la propriétaire, fait radier la mention au registre foncier.
 
 ###### Art. 20 Défrichement – Contribution de plus-value
 
@@ -190,23 +206,39 @@ Décrète:
 
 <sup>5</sup> La contribution de plus-value n'est pas due lorsque l'autorisation de défrichement octroyée est liée à une mesure d'aménagement prévue à l'article 113a al. 2 let. a de la loi du 2 décembre 2008 sur l'aménagement du territoire et les constructions.
 
-###### Art. 21 Constatation de la nature forestière – Compétence
+###### Art. 21 Constatation de la nature forestière – Constatation d'office
 
-<sup>1</sup> La Direction est compétente pour constater, d'office ou sur demande de toute personne justifiant d'un intérêt digne de protection, la nature forestière d'un bien-fonds.
+<sup>1</sup> La Direction détermine les limites forestières statiques sur l'ensemble du territoire du canton.
+
+<sup>2</sup> Elle procède en principe à cette délimitation dans le cadre de la mensuration officielle, de la mise à jour de celle-ci ou dans le cadre de la révision générale ou de la modification du plan d'aménagement local.
+
+###### Art. 22 Constatation de la nature forestière – Constatation sur demande
+
+<sup>1</sup> La Direction constate, sur demande de toute personne justifiant d'un intérêt digne de protection, la nature forestière d'un bien-fonds.
 
 <sup>2</sup> Lorsque la constatation de la nature forestière est liée à une demande de défrichement, la compétence en revient à l'autorité habilitée à consentir au défrichement.
 
-###### Art. 22 Constatation de la nature forestière – Procédure
+<sup>3</sup> La délimitation des forêts entraîne la mise à jour du plan d'affectation au sens de la législation sur l'aménagement du territoire et les constructions.
 
-<sup>1</sup> La procédure en matière de défrichement est applicable par analogie.
+###### Art. 22a Constatation de la nature forestière – Procédure
 
-<sup>2</sup> La délimitation des forêts par rapport aux zones à bâtir entraîne les modifications suivantes au registre foncier: la mise à jour du plan et l'inscription d'une mention au feuillet des immeubles concernés.
+<sup>1</sup> Le Service met la constatation à l'enquête publique dans la Feuille officielle pendant trente jours.
+
+<sup>2</sup> Une opposition peut être déposée par un mémoire motivé auprès du Service pendant la durée de l'enquête publique. La qualité pour faire opposition est régie par l'article 84 de la loi du 2 décembre 2008 sur l'aménagement du territoire et les constructions.
+
+<sup>3</sup> L'autorité compétente statue sur les oppositions et se prononce sur la constatation de la nature forestière. Le règlement d'exécution précise la forme de la décision de constatation.
+
+<sup>4</sup> Les frais de la procédure de constatation sont, le cas échéant, mis à la charge du requérant ou de la requérante.
+
+###### Art. 22b Constatation de la nature forestière – Cadastre des restrictions de droit public à la propriété foncière
+
+<sup>1</sup> La délimitation des forêts figure au cadastre des restrictions de droit public à la propriété foncière.
 
 ###### Art. 23 Constatation de la nature forestière – Abornement
 
 <sup>1</sup> Le Conseil d'Etat détermine les cas dans lesquels l'abornement des forêts doit être exigé.
 
-<sup>2</sup> Les frais d'abornement sont supportés par le ou la propriétaire concerné/e.
+<sup>2</sup> Les frais d'abornement sont supportés par le requérant ou la requérante.
 
 ## 2.2 Constructions et installations
 
@@ -226,9 +258,14 @@ Décrète:
 
 <sup>1</sup> Aucune construction ou installation non forestière, aucun dépôt permanent ou temporaire ne peut être érigé à moins de 20 mètres de la forêt.
 
-<sup>2</sup> Des dérogations peuvent être accordées par l'autorité compétente pour autoriser la construction. Il sera tenu compte des inconvénients éventuels pour l'exploitation de la forêt, pour la sécurité et la salubrité des constructions et des installations ainsi que pour les fonctions protectrice et sociale de la forêt.
+<sup>2</sup> Des dérogations peuvent être accordées par l'autorité compétente pour autoriser la construction. La demande de dérogation doit être jointe à la demande de permis de construire; elle est accompagnée de l'avis préalable du ou de la propriétaire de la forêt concernée.
 
-<sup>3</sup> La dérogation à la distance minimale peut, dans les limites du droit fédéral, être subordonnée à la signature, par le ou la bénéficiaire, d'une décharge de responsabilité pour le préjudice qu'il ou elle pourrait subir du fait de chutes d'arbres ou de parties d'arbres. Cette décharge fait l'objet d'une mention au registre foncier.
+<sup>3</sup> L'autorité tient compte des inconvénients éventuels pour l'exploitation de la forêt, pour la sécurité et la salubrité des constructions et des installations ainsi que pour les fonctions protectrice et sociale de la forêt.
+
+<sup>4</sup> L'octroi d'une dérogation à la distance minimale est, dans les limites du droit fédéral, subordonné aux conditions suivantes, qui font l'objet d'une mention au registre foncier:
+
+- a) la signature, par le ou la propriétaire du fonds bénéficiaire, d'une décharge de responsabilité pour le préjudice qu'il ou elle pourrait subir du fait de chutes d'arbres ou de parties d'arbres;
+- b) l'obligation, pour le ou la propriétaire du fonds bénéficiaire, de prendre en charge tout ou partie des frais d'entretien de la partie de la lisière de forêt concernée.
 
 ## 2.3 Accès et circulation en forêt
 
@@ -257,6 +294,10 @@ Décrète:
 <sup>1</sup> Le cyclisme, la circulation d'autres véhicules et l'équitation en forêt sont interdits en dehors des routes et des chemins carrossables ainsi qu'en dehors des parcours spécialement réservés.
 
 ## 2.4 Protection des forêts contre d'autres atteintes
+
+###### Art. 30a Atteintes portées au sol
+
+<sup>1</sup> Quiconque construit une installation en forêt ou exploite une forêt est tenu de respecter les prescriptions prévues par l'ordonnance fédérale sur les atteintes portées aux sols.
 
 ###### Art. 31 Exploitations et installations préjudiciables
 
@@ -288,15 +329,15 @@ Décrète:
 
 ###### Art. 36 Principe
 
-<sup>1</sup> L'Etat veille à l'amélioration et au maintien du rôle protecteur des forêts dans les bassins versants et à l'endiguement forestier des torrents.
+<sup>1</sup> L'Etat veille, par des mesures appropriées, à l'amélioration et au maintien du rôle protecteur de la forêt, à la sécurité de la population et des biens de valeur notable.
 
 <sup>2</sup> En cas de catastrophe naturelle, l'Etat avance les moyens financiers nécessaires aux secours de première urgence.
 
 ###### Art. 37 Mesures de prévention
 
-<sup>1</sup> L'Etat définit la politique de lutte contre les dangers naturels. Il assure la coordination des mesures destinées à cette fin. Il dispose à cet effet de la Commission des dangers naturels.
+<sup>1</sup> L'Etat définit la politique de prévention contre les dangers naturels. Il assure la coordination des mesures destinées à cette fin. Il dispose à cet effet de la Commission des dangers naturels.
 
-<sup>2</sup> Le Service participe à l'exécution de ces mesures. Il établit et coordonne le cadastre des dangers naturels. Il collabore à l'établissement des cartes des dangers par unité géographique, notamment par bassin versant.
+<sup>2</sup> Le Service participe à l'exécution de ces mesures. Il établit et coordonne le cadastre des dangers naturels. Il collabore à l'établissement et à la mise à jour des cartes de dangers naturels.
 
 <sup>3</sup> Le plan directeur cantonal en matière d'aménagement du territoire fixe les principes et les mesures passives de prévention et de protection contre les dangers naturels à mettre en œuvre au niveau de l'aménagement local.
 
@@ -304,7 +345,15 @@ Décrète:
 
 <sup>1</sup> Dans l'aménagement de leur territoire et lors de l'exécution des activités liées au terrain, les communes tiennent compte des bases existant en matière de dangers naturels, en particulier des cartes des dangers. Elles associent à leurs travaux les organes et services cantonaux compétents. Le Service des constructions et de l'aménagement coordonne ces mesures.
 
-<sup>2</sup> Les communes adoptent les mesures actives nécessaires pour protéger contre les dangers naturels la population et les biens d'une valeur notable situés dans les secteurs bâtis. Le Service contrôle et coordonne l'exécution de ces tâches.
+<sup>2</sup> Les communes exécutent les mesures appropriées destinées à protéger contre les dangers naturels la population et les biens d'une valeur notable situés dans les secteurs bâtis.
+
+<sup>3</sup> En principe, la commune concernée prend en charge le coût de ces mesures; elle peut demander une participation aux tiers qui en tirent un avantage particulier. Dans les cas qui ne sont pas soumis à la législation sur les améliorations foncières, les articles 102 et 103 de la loi du 2 décembre 2008 sur l'aménagement du territoire et les constructions sont applicables par analogie.
+
+<sup>4</sup> En cas de danger imminent, les communes peuvent prendre des mesures de restriction de droit d'accès.
+
+<sup>5</sup> Le Service contrôle et coordonne l'exécution de ces tâches.
+
+<sup>6</sup> Les autorités cantonales et communales peuvent accéder aux fonds de tiers pour contrôler et entretenir les installations de protection ainsi que pour prendre les mesures appropriées contre les dangers naturels. Au besoin, elles peuvent requérir l'intervention du préfet.
 
 # 4 Entretien et exploitation des forêts
 
@@ -367,88 +416,107 @@ Décrète:
 <sup>2</sup> Elle comprend:
 
 - a) les documents de base;
-- b) le plan forestier régional;
-- c) le plan de gestion forestière.
+- b) la planification directrice des forêts;
+- c) les plans de gestion.
 
 <sup>3</sup> Les propriétaires de forêts, les entreprises et les associations concernées sont tenus de fournir les renseignements nécessaires aux études de base et, au besoin, de répondre à des enquêtes et de tolérer des relevés sur le terrain.
 
 ###### Art. 47 Documents de base
 
-<sup>1</sup> Les documents de base comprennent les informations et les études nécessaires à la planification forestière. Ils portent notamment sur les conditions de station, les fonctions de la forêt ainsi que sur les dangers naturels et les données relatives à la protection de la nature.
+<sup>1</sup> Les documents de base comprennent les informations et les études nécessaires à la planification forestière. Ils portent notamment sur les conditions de station, les fonctions de la forêt, la desserte ainsi que sur les dangers naturels et les données relatives à la protection de la nature.
 
 <sup>2</sup> Ils sont élaborés et tenus à jour par le Service.
 
-###### Art. 48 Plan forestier régional – Buts et contenu
+###### Art. 48 Planification directrice des forêts – Buts et contenu
 
-<sup>1</sup> Le plan forestier régional a pour buts de garantir la pérennité de toutes les fonctions de la forêt et d'assurer la coordination avec l'aménagement du territoire ainsi qu'avec les autres domaines intéressés.
+<sup>1</sup> La planification directrice des forêts a pour buts de garantir la pérennité de toutes les fonctions de la forêt et d'assurer la coordination avec l'aménagement du territoire ainsi qu'avec les autres domaines intéressés.
 
-<sup>2</sup> Il décrit les objectifs principaux de la conservation et du développement des forêts, les méthodes et les conditions cadres de l'exploitation, les critères de contrôle du développement durable, les informations spécifiques sur les surfaces de nature particulière, la coordination des projets, les intérêts en cause et le règlement des conflits.
+<sup>2</sup> Elle décrit les objectifs principaux de la conservation et du développement des forêts, les méthodes et les conditions cadres de l'exploitation, les critères de contrôle du développement durable, les informations spécifiques sur les surfaces de nature particulière, la coordination des projets, les intérêts en cause et le règlement des conflits.
 
-###### Art. 49 Plan forestier régional – Elaboration
+###### Art. 49 Planification directrice des forêts – Elaboration
 
-<sup>1</sup> Le projet de plan forestier régional est élaboré par le Service.
+<sup>1</sup> Le projet de planification directrice des forêts est élaboré par le Service.
 
 <sup>2</sup> Les propriétaires, les représentants et représentantes d'autres milieux intéressés et la population y sont associés.
 
-###### Art. 50 Plan forestier régional – Procédure d'approbation
+###### Art. 50 Planification directrice des forêts – Procédure d'approbation
 
-<sup>1</sup> Le projet de plan fait l'objet d'un examen préalable auprès des services concernés de l'Etat.
+<sup>1</sup> Le projet de planification directrice des forêts fait l'objet d'un examen préalable auprès des services concernés de l'Etat.
 
-<sup>2</sup> Le projet de plan est déposé au Service, à la préfecture et auprès des communes pendant un délai de consultation de deux mois, annoncé dans la Feuille officielle. Le règlement d'exécution fixe les modalités de cette consultation.
+<sup>2</sup> Le projet de planification directrice des forêts est déposé au Service, à la préfecture et auprès des communes pendant un délai de consultation de trois mois, annoncé dans la Feuille officielle. Le règlement d'exécution fixe les modalités de cette consultation.
 
 <sup>3</sup> Pendant le délai de consultation, toute personne intéressée peut adresser par écrit, au conseil communal, à la préfecture ou au Service, des observations et des propositions motivées.
 
-<sup>4</sup> Au terme de la procédure de consultation, le Service établit le projet définitif de plan forestier régional et, dans la mesure où il a subi des modifications importantes, le soumet aux conseils communaux qui prennent position à l'intention du Conseil d'Etat.
+<sup>4</sup> Au terme de la procédure de consultation, le Service établit le projet définitif de planification directrice des forêts.
 
-###### Art. 51 Plan forestier régional – Approbation et effet
+###### Art. 51 Planification directrice des forêts – Approbation et effet
 
-<sup>1</sup> Le Conseil d'Etat adopte le plan forestier régional.
+<sup>1</sup> Le Conseil d'Etat adopte la planification directrice des forêts.
 
-<sup>2</sup> Le plan forestier régional lie les autorités cantonales et communales.
+<sup>2</sup> La planification directrice des forêts lie les autorités cantonales et communales.
 
-###### Art. 52 Plan forestier régional – Modification
+###### Art. 51a Planification directrice des forêts – Suivi de la mise en œuvre
 
-<sup>1</sup> Le plan forestier régional est adapté chaque fois que les circonstances l'exigent. Il est soumis à révision tous les vingt-cinq ans au moins.
+<sup>1</sup> La Commission est l'organe chargé du suivi de la mise en œuvre de la planification directrice des forêts.
 
-###### Art. 53 Plan de gestion forestière – Buts et contenu
+###### Art. 52 Planification directrice des forêts – Modification
 
-<sup>1</sup> Le plan de gestion forestière a pour buts de définir les possibilités d'action de l'unité de gestion forestière et ses marges de manœuvre ainsi que d'en assurer la conduite.
+<sup>1</sup> La planification directrice des forêts est adaptée chaque fois que les circonstances l'exigent. Elle est soumise à révision tous les vingt-cinq ans au moins.
+
+###### Art. 53 Plan de gestion – Buts et contenu
+
+<sup>1</sup> Le plan de gestion a pour buts de définir les possibilités d'action de l'unité de gestion et ses marges de manœuvre ainsi que d'en assurer la conduite.
 
 <sup>2</sup> Il détermine les objectifs de gestion, les mesures et les critères de contrôle nécessaires.
 
-###### Art. 54 Plan de gestion forestière – Elaboration
+<sup>3</sup> Il tient compte des objectifs de la planification directrice des forêts.
 
-<sup>1</sup> Un plan de gestion forestière est élaboré pour toutes les forêts publiques. Le Conseil d'Etat peut prévoir des exceptions pour les petites surfaces.
+###### Art. 54 Plan de gestion – Elaboration
 
-<sup>2</sup> Lorsqu'un intérêt public prépondérant l'exige, un plan de gestion forestière peut être élaboré pour les forêts privées.
+<sup>1</sup> Le ou la propriétaire de forêt publique élabore un plan de gestion pour sa forêt. Le Conseil d'Etat peut prévoir des exceptions pour les petites surfaces.
 
-<sup>3</sup> Tout ou toute propriétaire de forêt privée peut requérir l'élaboration d'un plan de gestion forestière.
+<sup>2</sup> Tout ou toute propriétaire de forêt privée peut élaborer un plan de gestion.
 
-<sup>4</sup> Le projet de plan de gestion forestière est élaboré par le Service et le ou la propriétaire. Si ce dernier ou cette dernière refuse de collaborer, le Service élabore seul le plan.
+<sup>3</sup> Lorsqu'un intérêt public prépondérant l'exige, le Service peut élaborer un plan de gestion pour les forêts privées.
 
-###### Art. 55 Plan de gestion forestière – Procédure d'approbation
+<sup>4</sup> …
 
-<sup>1</sup> La Direction approuve le plan de gestion forestière après avoir entendu le ou la propriétaire.
+###### Art. 55 Plan de gestion – Procédure d'approbation
 
-<sup>2</sup> Le propriétaire forestier ou la propriétaire forestière prend en charge une partie des frais d'élaboration du plan de gestion forestière. Cette participation peut être réduite lorsque la forêt présente un intérêt public prépondérant.
+<sup>1</sup> Le Service approuve le plan de gestion, après avoir notamment vérifié sa compatibilité avec les objectifs de la planification directrice des forêts.
 
-###### Art. 56 Plan de gestion forestière – Effet
+<sup>2</sup> Le ou la propriétaire concerné‑e supporte les frais d'élaboration du plan de gestion. Le Service participe à ces frais en fonction de l'intérêt public du plan de gestion. Il en supporte l'intégralité dans le cas de l'article 54 al. 3.
+
+###### Art. 56 Plan de gestion – Effet
 
 <sup>1</sup> Les mesures qui relèvent de l'intérêt public lient les propriétaires fonciers.
 
-###### Art. 57 Plan de gestion forestière – Modification
+###### Art. 57 Plan de gestion – Modification
 
-<sup>1</sup> Le plan de gestion forestière est adapté chaque fois que les circonstances l'exigent. Il est soumis à révision tous les vingt-cinq ans au moins.
+<sup>1</sup> Le plan de gestion est adapté chaque fois que les circonstances l'exigent. Il est soumis à révision tous les quinze ans au moins.
 
 ## 4.3 Prévention et réparation des dégâts aux forêts
 
 ###### Art. 58 Mesures et surveillance
 
-<sup>1</sup> Le Service est compétent pour prendre les mesures de prévention et de réparation prévues par la législation fédérale. En cas de carence, il peut ordonner l'exécution d'office.
+<sup>1</sup> Le Service est compétent pour prendre les mesures prévues par la législation fédérale visant à prévenir et à réparer les dégâts qui sont causés par des événements naturels ou des organismes nuisibles et qui peuvent mettre gravement en danger les fonctions de la forêt. Le cas échéant, il peut ordonner l'exécution d'office de ces mesures.
 
-<sup>2</sup> Le Service et les propriétaires surveillent l'état de santé des forêts et l'apparition d'organismes nuisibles tels que parasites ou maladies.
+<sup>2</sup> Le Service et les propriétaires surveillent:
+
+- a) en forêt, l'état de santé des peuplements ainsi que l'apparition d'organismes nuisibles tels que parasites ou maladies;
+- b) hors des forêts, l'apparition d'organismes particulièrement dangereux pour les forêts.
 
 <sup>3</sup> Les propriétaires de forêts doivent prendre les mesures propres à empêcher la prolifération d'organismes nuisibles dans la mesure où la conservation et la stabilité des peuplements forestiers sont mises en péril.
+
+<sup>4</sup> Les détenteurs ou détentrices de végétaux et d'autres objets au sens de l'article 27a al. 3 de la loi fédérale sur les forêts sont tenus de prendre les mesures prescrites par la législation fédérale.
+
+<sup>5</sup> En cas d'apparition d'un foyer d'organismes nuisibles particulièrement dangereux pour les forêts, la Direction précise, au besoin, par voie d'ordonnance les mesures de lutte à prendre, les compétences d'exécution et le financement.
+
+<sup>6</sup> Les frais de prévention et de lutte contre les organismes nuisibles particulièrement dangereux pour les forêts sont pris en charge par le canton, qui perçoit alors l'indemnisation fédérale prévue par l'article 37b de la loi fédérale sur les forêts. Pour le reste, l'article 48a de ladite loi est applicable.
+
+###### Art. 58a Changements climatiques
+
+<sup>1</sup> Le Service émet des recommandations sur la création et l'entretien de peuplements stables et diversifiés, aptes à résister aux changements climatiques.
 
 ###### Art. 59 Mesures extraordinaires
 
@@ -462,13 +530,13 @@ Décrète:
 
 ###### Art. 61 Formation professionnelle
 
-<sup>1</sup> L'Etat veille à la formation des forestiers et forestières, des forestiers-bûcherons et forestières-bûcheronnes ainsi qu'à la formation continue et au perfectionnement du personnel forestier.
+<sup>1</sup> L'Etat veille à la formation des forestiers et forestières, des forestiers-bûcherons et forestières-bûcheronnes, des praticiens forestiers et praticiennes forestières ainsi qu'à la formation continue et au perfectionnement du personnel forestier.
 
-<sup>2</sup> L'Etat organise des cours de base pour la main-d'œuvre sans formation forestière, pour les agriculteurs et agricultrices et les autres propriétaires forestiers intéressés. Les cours traitent en particulier des questions relatives à la sécurité au travail.
+<sup>2</sup> Il organise des cours obligatoires de sensibilisation aux dangers des travaux forestiers pour la main-d'œuvre sans formation forestière, pour les agriculteurs et agricultrices et pour les autres propriétaires forestiers intéressés.
 
 <sup>3</sup> Il peut conclure à cet effet des conventions avec d'autres cantons ou des institutions publiques ou privées.
 
-<sup>4</sup> Le Conseil d'Etat peut rendre obligatoire la fréquentation de ces cours.
+<sup>4</sup> …
 
 <sup>5</sup> Une taxe de cours est perçue selon des modalités fixées par le règlement d'exécution.
 
@@ -501,16 +569,16 @@ Décrète:
 - a) la régénération et les soins aux jeunes forêts;
 - b) les mesures liées à la fonction d'accueil du public dans les forêts;
 - c) les mesures destinées à assurer, en forêt, la qualité des nappes phréatiques et des sources d'eau potable;
-- d) la réalisation et la remise en état périodique d'infrastructures forestières en dehors des forêts protectrices;
+- d) la réalisation et la remise en état périodique d'infrastructures forestières;
 - e) les mesures d'amélioration des conditions de gestion de la propriété forestière;
-- f) la prévention et la réparation des dégâts aux forêts non protectrices ainsi que la planification et la réalisation des mesures répondant à l'article 38;
+- f) la planification et la réalisation des mesures répondant à l'article 38;
 - g) la promotion de l'utilisation du bois de provenance indigène comme matière première et source d'énergie;
 - h) la vulgarisation auprès des propriétaires forestiers;
 - i) la signalisation des routes forestières.
 
 ###### Art. 64a Produits fédéraux – Principe
 
-<sup>1</sup> L'Etat octroie des subventions pour des produits soutenus par la Confédération aux conditions posées par les articles 64b à 64e.
+<sup>1</sup> L'Etat octroie des subventions pour des produits soutenus par la Confédération aux conditions posées par les articles 64b à 64f.
 
 ###### Art. 64b Produits fédéraux – Protection contre les catastrophes naturelles
 
@@ -540,8 +608,12 @@ Décrète:
 <sup>1</sup> L'Etat octroie des subventions pour des mesures améliorant la rentabilité de la gestion forestière:
 
 - a) s'il s'agit de mesures au sens de l'article 38a de la loi fédérale sur les forêts, et si
-- b) les mesures prévues à l'article 38a al. 1 let. a, b et d de la loi fédérale sur les forêts correspondent aux objectifs et aux priorités de la convention-programme conclue entre la Confédération et le canton pour la durée de réalisation convenue, ou si
+- b) les mesures prévues à l'article 38a al. 1 let. a, b, d, e, f et g de la loi fédérale sur les forêts correspondent aux objectifs et aux priorités de la convention-programme conclue entre la Confédération et le canton pour la durée de réalisation convenue, ou si
 - c) les mesures prévues à l'article 38a al. 1 let. c de la loi fédérale sur les forêts sont conformes aux conditions posées par la décision de l'autorité fédérale.
+
+###### Art. 64f Mesures contre les dégâts hors forêts protectrices
+
+<sup>1</sup> L'Etat octroie des subventions pour les mesures de prévention et de réparation des dégâts aux forêts hors forêts protectrices au sens des articles 37a et 37b de la loi fédérale sur les forêts.
 
 ###### Art. 65 Conditions
 
@@ -565,7 +637,7 @@ Décrète:
 
 - a) des particularités régionales;
 - b) des difficultés spéciales d'exécution des mesures;
-- c) de la capacité financière des bénéficiaires de la subvention;
+- c) …
 - d) de l'intérêt public inhérent à une mesure.
 
 <sup>3</sup> Sous réserve de la procédure budgétaire, le Service met en œuvre et gère les engagements contractuels relatifs aux mesures d'encouragement prévues par la loi (contrats, conventions-programmes, projets).
@@ -650,6 +722,8 @@ Décrète:
 
 <sup>1</sup> Les décisions prises en vertu de la présente loi sont sujettes à recours conformément au code de procédure et de juridiction administrative.
 
+<sup>1<sup>bis</sup></sup> Les décisions prises par le forestier ou la forestière de triage sont, dans les dix jours, sujettes à réclamation auprès du Service.
+
 <sup>2</sup> Toutefois, les décisions du Service prises en application des articles 28 al. 1, 31, 32 al. 1 et 45 de la présente loi sont sujettes à recours au Tribunal cantonal.
 
 <sup>3</sup> La Direction a qualité pour recourir contre les décisions des préfets et des communes prises en application de la loi sur l'aménagement du territoire et les constructions, relativement aux forêts et à la protection contre les catastrophes naturelles.
@@ -660,7 +734,7 @@ Décrète:
 
 <sup>1</sup> Est passible d'une amende de 20'000 francs au plus et, dans les cas graves, de 50'000 francs au plus la personne qui aura enfreint intentionnellement ou par négligence:
 
-- a) les dispositions des articles 26, 27 al. 2, 28 al. 1, 30, 32 al. 1, 33 al. 1, 44 al. 2 et 58 al. 3 de la présente loi;
+- a) les dispositions des articles 26, 27 al. 2, 28 al. 1 et 58 al. 3 de la présente loi;
 - b) les dispositions énumérées par la réglementation d'exécution.
 
 <sup>2</sup> Toutefois, si les faits reprochés tombent sous le coup des dispositions pénales de la loi fédérale, celles-ci sont seules applicables.
@@ -671,19 +745,49 @@ Décrète:
 
 <sup>5</sup> …
 
+<sup>6</sup> Les contraventions sujettes à la procédure d'amendes d'ordre demeurent réservées.
+
+###### Art. 77a Amendes d'ordre – Principes
+
+<sup>1</sup> Le Conseil d'Etat fixe les cas dans lesquels des contraventions de peu d'importance peuvent être sanctionnées par des amendes d'ordre et détermine le montant forfaitaire de ces amendes.
+
+<sup>2</sup> La limite supérieure du montant des amendes d'ordre correspond à celle qui est prévue par la loi fédérale sur les amendes d'ordre.
+
+###### Art. 77b Amendes d'ordre – Concours de plusieurs contraventions
+
+<sup>1</sup> En cas de contraventions à une ou plusieurs dispositions réprimées par plusieurs amendes d'ordre, celles-ci sont cumulées pour constituer une amende globale.
+
+###### Art. 77c Amendes d'ordre – Compétence et mode de sanction
+
+<sup>1</sup> Outre les agents et agentes de la Police cantonale, le personnel de surveillance du Service, désigné dans une ordonnance particulière, constate les contraventions.
+
+<sup>2</sup> Le cas échéant, ces personnes infligent les amendes d'ordre au moyen de formules officielles.
+
+###### Art. 77d Amendes d'ordre – Paiement ou dénonciation
+
+<sup>1</sup> Le contrevenant ou la contrevenante peut payer l'amende d'ordre immédiatement ou dans les trente jours.
+
+<sup>2</sup> En cas de paiement immédiat, une quittance est établie.
+
+<sup>3</sup> A défaut de paiement immédiat ou dans les trente jours qui suivent, l'infraction est dénoncée au préfet, qui statue conformément à la loi sur la justice.
+
 ###### Art. 78 Procédure
 
-<sup>1</sup> La poursuite et le jugement des infractions ont lieu conformément à la loi sur la justice.
+<sup>1</sup> La poursuite et le jugement des infractions ont lieu conformément à la présente loi et à la loi sur la justice.
 
-<sup>2</sup> Sur demande du ou de la juge, le Service donne son préavis.
+<sup>2</sup> Sur demande de l'autorité pénale, le Service donne son préavis.
 
 <sup>3</sup> Toute décision prise par une autorité pénale en application de la présente loi ou de ses dispositions d'exécution doit être communiquée d'office au Service.
 
-###### Art. 79 Surveillance
+###### Art. 79 Recherche et dénonciation des infractions
 
-<sup>1</sup> Le personnel forestier a l'obligation de rechercher les infractions commises en matière forestière et de les dénoncer.
+<sup>1</sup> Outre les agents et agentes de la Police cantonale, les gardes-faune, les surveillants et surveillantes des réserves naturelles ainsi que les personnes désignées dans le règlement d'exécution ont l'obligation de rechercher les infractions commises en matière forestière ainsi que de les dénoncer.
 
-<sup>2</sup> Toutes les personnes auxquelles la législation confère des attributions de police doivent le seconder dans sa tâche.
+<sup>2</sup> Toutes les personnes auxquelles la législation confère des attributions de police doivent les seconder dans leurs tâches.
+
+###### Art. 79a Prestation de serment
+
+<sup>1</sup> Le personnel de surveillance du Service ainsi que les personnes désignées dans le règlement d'exécution prêtent serment ou font la promesse solennelle devant le préfet du lieu de leur activité principale.
 
 ###### Art. 80 Contraventions commises dans la gestion d'une entreprise
 
@@ -780,7 +884,7 @@ Décrète:
 
 ###### Art. 94 Exécution et entrée en vigueur
 
-<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi dont il fixe la date d'entrée en vigueur.[^2]
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi dont il fixe la date d'entrée en vigueur.[^3]
 
 **Approbation**
 
@@ -796,11 +900,11 @@ BL/AGS 1999 f 58 / d 59
 |---|---|---|---|---|
 | 02.03.1999 | Acte | acte de base | 01.11.1999 | BL/AGS 1999 f 58 / d 59 |
 | 14.11.2002 | Art. 6 | modifié | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 38 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 63 | modifié | 01.01.2003 | 2002_120 |
-| 14.11.2002 | Art. 38 | modifié | 01.01.2003 | 2002_120 (f) |
 | 11.12.2002 | Art. 16 | abrogé | 01.01.2003 | 2002_149 |
 | 06.10.2006 | Art. 77 | modifié | 01.01.2007 | 2006_120 |
-| 14.11.2007 | Art. 76 | modifié | 01.01.2008 | 2007_107 + 2008_001 |
+| 08.01.2008 | Art. 76 | modifié | 01.01.2008 | 2008_001 |
 | 01.07.2008 | Section 6.2.1 | introduit | 01.01.2008 | 2008_079 |
 | 01.07.2008 | Art. 64 | modifié | 01.01.2008 | 2008_079 |
 | 01.07.2008 | Art. 64a | introduit | 01.01.2008 | 2008_079 |
@@ -821,38 +925,265 @@ BL/AGS 1999 f 58 / d 59
 | 08.09.2011 | Art. 15 | modifié | 01.01.2012 | 2011_107 |
 | 10.02.2012 | Art. 15 | modifié | 01.01.2013 | 2012_016 |
 | 15.03.2016 | Art. 20 | modifié | 01.01.2018 | 2016_050 |
+| 12.09.2018 | Art. 1 al. 2, a) | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 6 al. 1 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 6a | introduit | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 9 al. 2 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 9 al. 3 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 10 | titre modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 10 al. 1 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 10 al. 2 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 10 al. 3 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 10 al. 4 | abrogé | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 11 | titre modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 11 al. 1 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 11 al. 2 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 11 al. 3 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 12 | titre modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 12 al. 1 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 15a | introduit | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 18 al. 1 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 18 al. 2 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 18 al. 3 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 18 al. 4 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 18 al. 5 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 18 al. 6 | abrogé | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 19 | titre modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 19 al. 1 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 19 al. 2 | introduit | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 21 | titre modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 21 al. 1 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 21 al. 2 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 22 | titre modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 22 al. 1 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 22 al. 2 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 22 al. 3 | introduit | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 22a | introduit | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 22b | introduit | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 23 al. 2 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 26 al. 2 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 26 al. 3 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 26 al. 4 | introduit | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 30a | introduit | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 36 al. 1 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 37 al. 1 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 37 al. 2 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 38 al. 2 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 38 al. 3 | introduit | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 38 al. 4 | introduit | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 38 al. 5 | introduit | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 38 al. 6 | introduit | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 43 al. 3 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 46 al. 2, b) | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 46 al. 2, c) | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 47 al. 1 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 48 | titre modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 48 al. 1 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 48 al. 2 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 49 | titre modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 49 al. 1 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 50 | titre modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 50 al. 1 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 50 al. 2 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 50 al. 4 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 51 | titre modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 51 al. 1 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 51 al. 2 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 51a | introduit | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 52 | titre modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 52 al. 1 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 53 | titre modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 53 al. 1 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 53 al. 3 | introduit | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 54 | titre modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 54 al. 1 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 54 al. 2 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 54 al. 3 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 54 al. 4 | abrogé | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 55 | titre modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 55 al. 1 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 55 al. 2 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 56 | titre modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 57 | titre modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 57 al. 1 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 58 al. 1 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 58 al. 2 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 58 al. 2, a) | introduit | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 58 al. 2, b) | introduit | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 58 al. 3 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 58 al. 4 | introduit | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 58 al. 5 | introduit | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 58 al. 6 | introduit | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 58a | introduit | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 61 al. 1 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 61 al. 2 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 61 al. 4 | abrogé | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 64 al. 1, d) | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 64 al. 1, f) | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 64a al. 1 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 64e al. 1, b) | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 64f | introduit | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 65 al. 1, g) | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 66 al. 2, c) | abrogé | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 76 al. 1<sup>bis</sup> | introduit | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 77 al. 1, a) | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 77 al. 6 | introduit | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 77a | introduit | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 77b | introduit | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 77c | introduit | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 77d | introduit | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 78 al. 1 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 78 al. 2 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 79 | titre modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 79 al. 1 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 79 al. 2 | modifié | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 79a | introduit | 01.01.2019 | 2018_074 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 02.03.1999 | 01.11.1999 | BL/AGS 1999 f 58 / d 59 |
+| Art. 1 al. 2, a) | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 6 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 6 al. 1 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 6a | introduit | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 9 al. 2 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 9 al. 3 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 10 | titre modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 10 al. 1 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 10 al. 2 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 10 al. 3 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 10 al. 4 | abrogé | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 11 | titre modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 11 al. 1 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 11 al. 2 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 11 al. 3 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 12 | titre modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 12 al. 1 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 15 | modifié | 08.09.2011 | 01.01.2012 | 2011_107 |
 | Art. 15 | modifié | 10.02.2012 | 01.01.2013 | 2012_016 |
+| Art. 15a | introduit | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 16 | abrogé | 11.12.2002 | 01.01.2003 | 2002_149 |
+| Art. 18 al. 1 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 18 al. 2 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 18 al. 3 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 18 al. 4 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 18 al. 5 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 18 al. 6 | abrogé | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 19 | titre modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 19 al. 1 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 19 al. 2 | introduit | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 20 | modifié | 15.03.2016 | 01.01.2018 | 2016_050 |
-| Art. 38 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
+| Art. 21 | titre modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 21 al. 1 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 21 al. 2 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 22 | titre modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 22 al. 1 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 22 al. 2 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 22 al. 3 | introduit | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 22a | introduit | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 22b | introduit | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 23 al. 2 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 26 al. 2 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 26 al. 3 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 26 al. 4 | introduit | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 30a | introduit | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 36 al. 1 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 37 al. 1 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 37 al. 2 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 38 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 38 al. 2 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 38 al. 3 | introduit | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 38 al. 4 | introduit | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 38 al. 5 | introduit | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 38 al. 6 | introduit | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 43 al. 3 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 46 al. 2, b) | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 46 al. 2, c) | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 47 al. 1 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 48 | titre modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 48 al. 1 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 48 al. 2 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 49 | titre modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 49 al. 1 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 50 | titre modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 50 al. 1 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 50 al. 2 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 50 al. 4 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 51 | titre modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 51 al. 1 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 51 al. 2 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 51a | introduit | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 52 | titre modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 52 al. 1 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 53 | titre modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 53 al. 1 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 53 al. 3 | introduit | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 54 | titre modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 54 al. 1 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 54 al. 2 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 54 al. 3 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 54 al. 4 | abrogé | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 55 | titre modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 55 al. 1 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 55 al. 2 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 56 | titre modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 57 | titre modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 57 al. 1 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 58 al. 1 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 58 al. 2 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 58 al. 2, a) | introduit | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 58 al. 2, b) | introduit | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 58 al. 3 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 58 al. 4 | introduit | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 58 al. 5 | introduit | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 58 al. 6 | introduit | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 58a | introduit | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 61 al. 1 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 61 al. 2 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 61 al. 4 | abrogé | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 63 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Section 6.2.1 | introduit | 01.07.2008 | 01.01.2008 | 2008_079 |
 | Art. 64 | modifié | 01.07.2008 | 01.01.2008 | 2008_079 |
+| Art. 64 al. 1, d) | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 64 al. 1, f) | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 64a | introduit | 01.07.2008 | 01.01.2008 | 2008_079 |
+| Art. 64a al. 1 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 64b | introduit | 01.07.2008 | 01.01.2008 | 2008_079 |
 | Art. 64c | introduit | 01.07.2008 | 01.01.2008 | 2008_079 |
 | Art. 64d | introduit | 01.07.2008 | 01.01.2008 | 2008_079 |
 | Art. 64e | introduit | 01.07.2008 | 01.01.2008 | 2008_079 |
+| Art. 64e al. 1, b) | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 64f | introduit | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 65 | modifié | 01.07.2008 | 01.01.2008 | 2008_079 |
+| Art. 65 al. 1, g) | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 66 | modifié | 01.07.2008 | 01.01.2008 | 2008_079 |
+| Art. 66 al. 2, c) | abrogé | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 66a | introduit | 01.07.2008 | 01.01.2008 | 2008_079 |
 | Art. 67 | modifié | 01.07.2008 | 01.01.2008 | 2008_079 |
 | Section 6.2.2 | introduit | 01.07.2008 | 01.01.2008 | 2008_079 |
 | Art. 68 | modifié | 01.07.2008 | 01.01.2008 | 2008_079 |
-| Art. 76 | modifié | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 76 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 76 | modifié | 02.12.2008 | 01.01.2010 | 2008_154 |
+| Art. 76 al. 1<sup>bis</sup> | introduit | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 77 | modifié | 06.10.2006 | 01.01.2007 | 2006_120 |
+| Art. 77 al. 1, a) | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 77 al. 6 | introduit | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 77a | introduit | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 77b | introduit | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 77c | introduit | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 77d | introduit | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 78 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 78 al. 1 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 78 al. 2 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 79 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 79 | titre modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 79 al. 1 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 79 al. 2 | modifié | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 79a | introduit | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 83a | introduit | 01.07.2008 | 01.01.2008 | 2008_079 |
 
 [^1]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
-[^2]: Date d'entrée en vigueur: 1<sup>er</sup> novembre 1999 (ACE 29.06.1999).
+[^2]: Actuellement: Service des forêts et de la nature.
+[^3]: Date d'entrée en vigueur: 1<sup>er</sup> novembre 1999 (ACE 29.06.1999).
