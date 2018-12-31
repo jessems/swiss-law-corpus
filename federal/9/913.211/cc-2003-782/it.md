@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/782"
 title: "Ordinanza dell'UFAG del 26 novembre 2003 concernente gli aiuti agli investimenti e le misure sociali collaterali nell'agricoltura (OIMSC)"
 short: "OIMSC"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/782/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-782-20180101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/782/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-782-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza dell’UFAG
 concernente gli aiuti agli investimenti e le misure sociali
 collaterali nell’agricoltura
 (OIMSC)
-del 26 novembre 2003 (Stato 1° gennaio 2018)
+del 26 novembre 2003 (Stato 1° gennaio 2019)
 
 L’Ufficio federale dell’agricoltura (UFAG),
 visti gli articoli 3 capoverso 3, 3a capoverso 2, 10 capoverso 1, 16a capoverso 3,
@@ -110,14 +110,13 @@ grezzo, gli edifici alpestri e gli edifici di economia rurale per suini e pollam
 dei contributi per provvedimenti edilizi e installazioni tesi a conseguire obiettivi
 ecologici è fissata nell’allegato 4.
 Art. 67
+Art. 7
 
-Importo massimo degli aiuti agli investimenti per edifici
-di economia rurale
+Edifici di economia rurale collettivi
 
-1 Il contributo massimo per azienda per gli edifici di economia rurale è fissato
+1 Due o più aziende che costruiscono un edificio di economia rurale collettivo ven-
 
-nell’allegato 4 cifra III.
-
+gono sostenute finanziariamente se:
 4
 5
 6
@@ -131,28 +130,13 @@ Introdotto dal n. I dell’O dell’UFAG del 23 ott. 2013, in vigore dal 1° gen
 (RU 2013 3919).
 Nuovo testo giusta il n. I dell’O dell’UFAG del 18 ott. 2017, in vigore dal 1° gen. 2018
 (RU 2017 6411).
-Nuovo testo giusta il n. I dell’O dell’UFAG del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6201).
+Abrogato dal n. I dell’O dell’UFAG del 31 ott. 2018, con effetto dal 1° gen. 2019
+(RU 2018 4417).
 
 Aiuti agli investimenti e misure sociali collaterali nell’agricoltura. O dell’UFAG
 
 913.211
 
-2 Per gli aiuti agli investimenti si applica l’importo massimo secondo l’articolo 47
-capoverso 1 OMSt.
-3 Per gli edifici collettivi (comunità aziendali, comunità aziendali settoriali e comu-
-
-nità analoghe) si applica la somma degli importi massimi di cui ai capoversi 1 e 2
-per ogni azienda partecipante alla comunità, calcolando le UBG computabili e
-l’importo massimo degli aiuti agli investimenti proporzionalmente alle quote di
-partecipazione.
-Art. 7
-
-Edifici di economia rurale collettivi
-
-1 Due o più aziende che costruiscono un edificio di economia rurale collettivo ven-
-
-gono sostenute finanziariamente se:
 a.
 
 la comunità è riconosciuta dal competente servizio cantonale;
@@ -190,23 +174,32 @@ c.
 
 gli aiuti agli investimenti sono rimborsati proporzionalmente.
 
-3 Se, in virtù dell’articolo 6 capoverso 2, sono stati erogati aiuti agli investimenti
+2bis Nel caso di edifici collettivi, per ogni azienda partecipante si applica il contribu-
 
-maggiorati ed è stato superato il sostegno individuale secondo l’articolo 6 capoverso
-1, in caso di dimissioni anticipate da parte di un socio, gli aiuti agli investimenti
-vanno rimborsati proporzionalmente.11
+to forfettario di base massimo di cui all’articolo 19 capoverso 2 OMSt, calcolando le
+unità di bestiame grosso (UBG) computabili e l’importo massimo degli aiuti agli
+investimenti proporzionalmente alla partecipazione delle singole aziende.11
+3 Se
+
+è stato superato il sostegno individuale secondo l’articolo 19 capoverso 2
+OMSt, in caso di dimissioni anticipate da parte di un socio gli aiuti agli investimenti
+vanno rimborsati proporzionalmente.12
+
 8
 9
 10
 11
+12
 
 Nuovo testo giusta il n. I dell’O dell’UFAG del 28 ott. 2015, in vigore dal 1° gen. 2016
 (RU 2015 4531).
 RS 910.13
 Nuovo testo giusta il n. I dell’O dell’UFAG del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6201).
-Nuovo testo giusta il n. I dell’O dell’UFAG del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6201).
+Introdotto dal n. I dell’O dell’UFAG del 31 ott. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4417).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 31 ott. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4417).
 
 3
 
@@ -214,7 +207,7 @@ Nuovo testo giusta il n. I dell’O dell’UFAG del 14 nov. 2007, in vigore dal 
 
 Miglioramenti strutturali nell’agricoltura
 
-Sezione 3a:12 Iniziative collettive di produttori
+Sezione 3a:13 Iniziative collettive di produttori
 Art. 7a
 
 Concessione del contributo
@@ -266,7 +259,7 @@ Art. 8
 Se non sono comprovati costi di acquisizione maggiori, sono determinanti i valori
 per il computo dell’utile giusta l’allegato 5.
 
-12
+13
 
 4
 
@@ -345,7 +338,7 @@ Art. 12
 
 Diritto previgente: abrogazione
 
-L’ordinanza dell’UFAG del 7 dicembre 199813 concernente la graduazione delle
+L’ordinanza dell’UFAG del 7 dicembre 199814 concernente la graduazione delle
 aliquote forfettarie per gli aiuti agli investimenti è abrogata.
 Art. 13
 
@@ -353,7 +346,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-13
+14
 
 6
 
@@ -362,12 +355,12 @@ La presente ordinanza entra in vigore il 1° gennaio 2004.
 Aiuti agli investimenti e misure sociali collaterali nell’agricoltura. O dell’UFAG
 
 913.211
-Allegato 114
+Allegato 115
 (art. 1)
 
 Calcolo delle unità standard di manodopera
 1. Per calcolare il numero di unità standard di manodopera per azienda si applicano
-i coefficienti menzionati nell’articolo 3 dell’ordinanza del 7 dicembre 199815 sulla
+i coefficienti menzionati nell’articolo 3 dell’ordinanza del 7 dicembre 199816 sulla
 terminologia agricola.
 2. A completamento del numero 1 si applicano i seguenti coefficienti:
 a.
@@ -462,8 +455,8 @@ per i blocchi, cilindri e contenitori di substrato tridimensionali, il rispettiv
 appoggio, spazi intermedi compresi (aree di passaggio escluse). In installazioni a più
 piani (scaffali) si sommano le superfici dei ripiani.
 
-14
 15
+16
 
 Nuovo testo giusta il n. II cpv. 1 dell’O dell’UFAG del 28 ott. 2015, in vigore dal
 1° gen. 2016 (RU 2015 4531).
@@ -657,7 +650,7 @@ articoli 80 capoverso 2 e 89 capoverso 2 LAgr (RS 910.1)
 
 Miglioramenti strutturali nell’agricoltura
 
-Allegato 316
+Allegato 317
 (art. 3)
 
 Costi aventi diritto ai contributi per il ripristino periodico di
@@ -706,7 +699,7 @@ materiale idoneo per lo strato portante e/o di usura non disponibile in prossimi
 
 Le difficoltà sono elevate se sono dati almeno tre dei criteri indicati di seguito:
 
-16
+17
 
 10
 
@@ -735,12 +728,12 @@ di fuori della regione con conseguenti costi di trasporto elevati.
 Nuovo testo giusta il n. II dell’O dell’UFAG del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6201).
 
-Aiuti agli investimenti e misure sociali collaterali nell’agricoltura. O dell’UFAG
-
 913.211
 
-Allegato 417
-(art. 5 e 6 cpv. 1)
+Aiuti agli investimenti e misure sociali collaterali nell’agricoltura. O dell’UFAG
+
+Allegato 418
+(art. 5)
 
 Graduazione delle aliquote forfettarie per gli aiuti agli
 investimenti e per provvedimenti edilizi e installazioni tesi
@@ -789,21 +782,22 @@ Importo forfettario in franchi
 270 000
 
 Le USM vengono calcolate in virtù dell’articolo 3 dell’ordinanza del 7 dicembre
-199818 sulla terminologia agricola, nonché dell’allegato 1.
+199819 sulla terminologia agricola, nonché dell’allegato 1.
 Un aiuto iniziale al di sotto di 1,0 USM è accordato unicamente nelle regioni di cui
 all’articolo 3a capoverso 1 OMSt.
 In caso di ripresa di un’azienda nel quadro di una comunità aziendale o comunità
 aziendale settoriale riconosciuta, l’aiuto iniziale è calcolato proporzionalmente alla
 quota di partecipazione dell’azienda alla comunità.
 
-17
-
 18
+
+19
 
 Nuovo testo giusta il n. II dell’O c del 14 nov. 2007 (RU 2007 6201). Aggiornato dal n. I
 cpv. 2 dell’O dell’UFAG del 25 mag. 2011 (RU 2011 2391), dai n. II cpv. 2 delle O
-dell’UFAG del 23 ott. 2013 (RU 2013 3919), del 28 ott. 2015 (RU 2015 4531) e dal n. II
-dell’O dell’UFAG del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6411).
+dell’UFAG del 23 ott. 2013 (RU 2013 3919), del 28 ott. 2015 (RU 2015 4531), dai n. II
+delle O dell’UFAG del 18 ott. 2017 (RU 2017 6411) e del 31 ott. 2018, in vigore dal
+1° gen. 2019 (RU 2018 4417).
 RS 910.91
 
 11
@@ -835,7 +829,7 @@ l’importo forfettario massimo per azienda riportato nella tabella.
 III. Aiuti agli investimenti per edifici di economia rurale per animali
 che consumano foraggio grezzo
 1. Contributi
-Elemento
+Elemento (costruzione e trasformazione)
 
 Contributo federale in franchi per unità
 Unità
@@ -846,44 +840,15 @@ zona di montagna I
 Zone di montagna
 II–IV
 
-Contributo massimo per azienda per la costruzione e la trasformazione di edifici
-di economia rurale:
-Contributo forfettario di base
-massimo senza stalla SSRA
-
-Azienda
-
-118 500
-
-172 500
-
-Contributo forfettario di base
-massimo con stalla SSRA
-
-Azienda
-
-133 500
-
-192 500
-
-Costruzione e trasformazione per singolo elemento:
-Stalla
-
 Importo di base
+
+Caso
 
 7 500
 
 10 000
 
-Stalla senza SSRA
-
-UBG
-
-1 250
-
-2 000
-
-Stalla con SSRA
+Stalla
 
 UBG
 
@@ -916,16 +881,16 @@ m2
 
 35,00
 
-12
-
-913.211
-
-Aiuti agli investimenti e misure sociali collaterali nell’agricoltura. O dell’UFAG
-
 2. Crediti d’investimento
 Elemento
+(costruzione e trasformazione)
 
 Unità
+
+Stalla
+Fienile e silo
+
+12
 
 Credito d’investimento in franchi
 Zona di pianura
@@ -936,52 +901,13 @@ zona di montagna I
 Zone di montagna
 II–IV
 
-Credito d’investimento massimo per azienda e UBG per la costruzione
-e la trasformazione di edifici di economia rurale:
-Edificio con stalla
-senza SSRA
-
-UBG
-
-8 000
-
-5 000
-
-5 000
-
-Edificio con stalla
-con SSRA
-
-UBG
-
-9 000
-
-5 660
-
-5 660
-
-Costruzione e trasformazione di edifici di economia rurale per elemento:
-Stalla senza SSRA
-
-UBG
-
-5 000
-
-3 300
-
-3 300
-
-Stalla con SSRA
-
 UBG
 
 6 000
 
-3 960
+4 000
 
-3 960
-
-Fienile e silo
+4 000
 
 m3
 
@@ -990,6 +916,17 @@ m3
 50
 
 50
+
+913.211
+
+Aiuti agli investimenti e misure sociali collaterali nell’agricoltura. O dell’UFAG
+
+Elemento
+(costruzione e trasformazione)
+
+Unità
+
+Credito d’investimento in franchi
 
 Impianto per il deposito
 di concimi aziendali
@@ -1012,12 +949,19 @@ m2
 
 115
 
+Zona di pianura
+
+Zona collinare e
+zona di montagna I
+
+Zone di montagna
+II–IV
+
 3. Disposizioni comuni per i contributi e i crediti d’investimento
 a.
 
-In caso di costruzione di singoli elementi e di trasformazioni, la somma dei
-contributi parziali non può essere superiore all’importo massimo per edifici
-di economia rurale per azienda.
+La somma degli elementi non può essere superiore all’importo massimo per
+edifici di economia rurale per azienda e per UBG secondo gli articoli 19 capoverso 2 e 46 capoverso 2 lettera a OMSt.
 
 b.
 
@@ -1033,19 +977,14 @@ d.
 
 Se vengono sostenuti nuovamente gli stessi edifici o elementi è applicata una
 riduzione in base al patrimonio edilizio ancora utilizzabile (art. 19 cpv. 5 e
-46 cpv. 6 OMSt). Dall’aiuto massimo agli investimenti sono dedotti almeno
-il resto del credito d’investimento per questi provvedimenti e il contributo
-federale pro rata temporis secondo l’articolo 37 capoverso 6 lettera b OMSt.
+46 cpv. 6 OMSt). Dall’importo massimo degli aiuti agli investimenti sono
+dedotti almeno il resto del credito d’investimento per questi provvedimenti e
+il contributo federale pro rata temporis secondo l’articolo 37 capoverso 6
+lettera b OMSt.
 
 e.
 
 Le stalle per conigli sono sostenute con le stesse aliquote applicate agli edifici di economia rurale per animali che consumano foraggio grezzo.
-
-13
-
-913.211
-
-Miglioramenti strutturali nell’agricoltura
 
 IV. Aiuti agli investimenti per edifici alpestri
 Elemento, parte dell’edificio, unità
@@ -1086,6 +1025,17 @@ concimi aziendali per UBG
 770
 
 2 400
+
+13
+
+913.211
+
+Miglioramenti strutturali nell’agricoltura
+
+Elemento, parte dell’edificio, unità
+
+Contributo federale Credito d’investiin franchi
+mento in franchi
 
 Porcile, compreso l’impianto per il deposito di
 concimi aziendali per posta di suini da ingrasso (PSI)
@@ -1148,31 +1098,11 @@ e verri compresi
 Suini da ingrasso e
 suinetti svezzati
 
+UBG
+
 2700
 
 3200
-
-14
-
-Unità
-
-UBG
-
-913.211
-
-Aiuti agli investimenti e misure sociali collaterali nell’agricoltura. O dell’UFAG
-
-Specie animale
-
-Unità
-
-Credito d’investimento
-per unità in franchi
-
-Credito d’investimento
-per unità,
-compreso il supplemento
-SSRA in franchi
 
 Galline ovaiole
 
@@ -1190,6 +1120,14 @@ UBG
 4800
 
 5700
+
+14
+
+Unità
+
+913.211
+
+Aiuti agli investimenti e misure sociali collaterali nell’agricoltura. O dell’UFAG
 
 VI. Contributi per provvedimenti edilizi e installazioni tesi a conseguire
 obiettivi ecologici
@@ -1231,7 +1169,7 @@ I costi che danno diritto ai contributi sono fissati sulla base dell’offerta e
 
 Miglioramenti strutturali nell’agricoltura
 
-Allegato 519
+Allegato 520
 (art. 8)
 
 Rimborso in caso di alienazione con utile
@@ -1274,7 +1212,7 @@ l’art. 7 OMSt)
 
 Per le aziende agricole intere si applica il valore di reddito moltiplicato per 2,5.
 
-19
+20
 
 16
 
