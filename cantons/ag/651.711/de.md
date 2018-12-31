@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.711"
 title: "Verordnung über die Quellensteuer"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/180580/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/180581/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32076"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Quellensteuer (QStV-AG)
-Vom 22. November 2000 (Stand 1. Januar 2018)
+Vom 22. November 2000 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 114 Abs. 1, 119 Abs. 2, 122 Abs. 4, 125 Abs. 3, 136 Abs. 1, 137
@@ -696,6 +696,8 @@ Beschluss
 16.11.2016
 15.11.2017
 15.11.2017
+28.11.2018
+28.11.2018
 
 10
 
@@ -704,8 +706,12 @@ Inkrafttreten
 01.01.2017
 01.01.2018
 01.01.2018
+01.01.2019
+01.01.2019
 
 Element
+Anhang 2
+Anhang 3
 Anhang 2
 Anhang 3
 Anhang 2
@@ -716,12 +722,16 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2016/7-48
 AGS 2016/7-48
 AGS 2017/9-27
 AGS 2017/9-27
+AGS 2018/7-22
+AGS 2018/7-22
 
 651.711
 
@@ -784,7 +794,7 @@ Anhang 2
 Anhang 2
 Anhang 2
 Anhang 2
-Anhang 3
+Anhang 2
 Anhang 3
 Anhang 3
 Anhang 3
@@ -847,10 +857,10 @@ Beschluss
 11.11.2015
 16.11.2016
 15.11.2017
+28.11.2018
 10.11.2010
 09.11.2011
 07.11.2012
-18.12.2013
 
 Inkrafttreten
 01.01.2014
@@ -910,10 +920,10 @@ Inkrafttreten
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2019
 01.01.2011
 01.01.2012
 01.01.2013
-01.01.2014
 
 Änderung
 geändert
@@ -1036,10 +1046,10 @@ AGS 2014/6-19
 AGS 2015/6-25
 AGS 2016/7-48
 AGS 2017/9-27
+AGS 2018/7-22
 AGS 2010/5-27
 AGS 2011/6-23
 AGS 2012/7-32
-AGS 2013/7-35
 
 11
 
@@ -1049,32 +1059,42 @@ Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
+Anhang 3
+Anhang 3
 
 12
 
 Beschluss
+18.12.2013
 19.11.2014
 11.11.2015
 16.11.2016
 15.11.2017
+28.11.2018
 
 Inkrafttreten
+01.01.2014
 01.01.2015
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2019
 
 Änderung
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
+AGS 2013/7-35
 AGS 2014/6-19
 AGS 2015/6-25
 AGS 2016/7-48
 AGS 2017/9-27
+AGS 2018/7-22
 
 651.711
 
@@ -1116,14 +1136,12 @@ Anhang 1
 651.711
 
 Quellensteuer
-2018
+2019
 Monatstarif mit Kirchensteuer (Y)
 
 Anhang 2 zur Verordnung über die
 Quellensteuer vom 22. November 2000
-Gültig ab 1. Januar 2018
-
-2
+Gültig ab 1. Januar 2019
 
 INHALTSVERZEICHNIS
 Seite
@@ -1165,10 +1183,24 @@ Direkte Bundessteuer
 Feuerwehrsteuer
 Kirchensteuer
 
+2
+
 3
 
 ERLÄUTERUNGEN
 1.
+
+3.
+
+Beginn Steuerpflicht
+Die Steuerpflicht für quellensteuerpflichtige Personen (auch minderjährige
+Kinder) beginnt in demjenigen Monat, in welchem Einkünfte erstmals von einer Leistungsschuldnerin oder einem Leistungsschuldner ausgerichtet werden.
+
+4.
+
+Bewertung der Naturalleistungen
+Es sind grundsätzlich die jeweiligen Ansätze der Eidgenössischen Alters- und
+Hinterlassenenversicherung massgebend. Sie betragen gegenwärtig:
 
 Berechnungsbeispiele
 Gratifikationen, 13. Monatslohn, Treueprämien, Nachzahlungen von Teuerungszulagen, Provisionen und ähnliche Leistungen
@@ -1176,6 +1208,7 @@ Massgebend für die Besteuerung der Einmalzahlungen ist der im Tarif abgelesene 
 und Einmalzahlung ergibt. Der so ermittelte Steuersatz ist auf die effektive
 Gesamtauszahlung in der entsprechenden Zahltagsperiode anzuwenden.
 
+Volle freie Station
 BEISPIEL:
 
 Lediger (Tarif A0Y)
@@ -1189,47 +1222,6 @@ Gesamtzahlung
 
 CHF 9125.–
 
-Für den Quellensteuerabzug ist der im Schnittpunkt der Einkommensstufe
-CHF 9101.– bis 9150.– und der Kolonne Alleinstehende (A0Y) aufgeführte
-Steuersatz von 14,1 % anzuwenden. Die Steuer beträgt CHF 1286.65.
-Teilsteuer-Berechnung (angebrochene Zahltagsperiode)
-Bei Ein- und Austritten während der Zahltagsperiode ist eine Teilsteuer-Berechnung vorzunehmen. Mit Hilfe des Prozentsatzes im Tarif lässt sich die
-Teilsteuer genau ermitteln.
-BEISPIEL:
-
-Verheirateter (Ehefrau nicht erwerbstätig)
-2 Kinder (Tarif B2Y)
-Monatslohn
-Teileinkommen in 10 Tagen
-
-CHF 6000.–
-CHF 2000.–
-
-Bei der Einkommensstufe CHF 6000.– und der Kolonne «2 Kinder» ergibt sich
-ein Steuersatz von 2,2 %. Auf das Teileinkommen von CHF 2000.– ergibt sich
-eine Steuer von CHF 44.–.
-2.
-
-4
-
-Kinderabzug
-Der Kinderabzug kann gewährt werden für Kinder, die unter elterlicher Sorge
-stehen (minderjährige Kinder) sowie für volljährige Kinder, die in Ausbildung
-stehen und die steuerpflichtige Person zur Hauptsache für deren Unterhalt
-aufkommt.
-
-3.
-
-Beginn Steuerpflicht
-Die Steuerpflicht für quellensteuerpflichtige Personen (auch minderjährige
-Kinder) beginnt in demjenigen Monat, in welchem Einkünfte erstmals von einer Leistungsschuldnerin oder einem Leistungsschuldner ausgerichtet werden.
-
-4.
-
-Bewertung der Naturalleistungen
-Es sind grundsätzlich die jeweiligen Ansätze der Eidgenössischen Alters- und
-Hinterlassenenversicherung massgebend. Sie betragen gegenwärtig:
-Volle freie Station
 im Tag
 im Monat
 im Jahr
@@ -1243,10 +1235,26 @@ CHF
 11880.00
 
 Falls nicht die volle freie Station gewährt wird, gelten folgende Ansätze:
-für Morgenessen
-für Mittagessen
-für Nachtessen
-für Unterkunft
+Für den Quellensteuerabzug ist der im Schnittpunkt der Einkommensstufe
+CHF 9101.– bis 9150.– und der Kolonne Alleinstehende (A0Y) aufgeführte
+Steuersatz von 14,2 % anzuwenden. Die Steuer beträgt CHF 1295.75.
+Teilsteuer-Berechnung (angebrochene Zahltagsperiode)
+Bei Ein- und Austritten während der Zahltagsperiode ist eine Teilsteuer-Berechnung vorzunehmen. Mit Hilfe des Prozentsatzes im Tarif lässt sich die
+Teilsteuer genau ermitteln.
+BEISPIEL:
+
+Verheirateter (Ehefrau nicht erwerbstätig)
+2 Kinder (Tarif B2Y)
+Monatslohn
+Teileinkommen in 10 Tagen
+
+4
+
+Kinderabzug
+Der Kinderabzug kann gewährt werden für Kinder, die unter elterlicher Sorge
+stehen (minderjährige Kinder) sowie für volljährige Kinder, die in Ausbildung
+stehen und die steuerpflichtige Person zur Hauptsache für deren Unterhalt
+aufkommt.
 
 CHF
 CHF
@@ -1271,6 +1279,20 @@ Besteuerung von echten Grenzgängern aus Deutschland
 Auf den an echte Grenzgänger aus Deutschland bezahlten Bruttolöhnen
 (ohne Spesenanteile) ist eine Quellensteuer zum Einheitssatz von 4,5 % in
 Abzug zu bringen. Echte Grenzgänger sind Personen, die grundsätzlich jeden Tag an ihren deutschen Wohnsitz zurückkehren können.
+
+CHF 6000.–
+CHF 2000.–
+
+Bei der Einkommensstufe CHF 6000.– und der Kolonne «2 Kinder» ergibt sich
+ein Steuersatz von 2,2 %. Auf das Teileinkommen von CHF 2000.– ergibt sich
+eine Steuer von CHF 44.–.
+2.
+
+für Morgenessen
+für Mittagessen
+für Nachtessen
+für Unterkunft
+
 Die echte Grenzgängereigenschaft geht verloren, wenn pro Jahr mehr als
 60 beruflich bedingte Nichtrückkehrtage vorliegen. In diesen Fällen erfolgt
 die Besteuerung nach den ordentlichen Quellensteuertarifen (siehe spezielles
@@ -1288,133 +1310,15 @@ und Nebenleistungen)
 
 Ledige, Getrennte,
 Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
 0 Kinder
 
 1 Kind
 
-A0Y
-
-A1Y
-
-CHF
-
-6
-
-%
-
-CHF
-
-0 – 250
-251 – 300
-301 – 350
-351 – 400
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-401 – 450
-451 – 500
-501 – 550
-551 – 600
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-601 – 650
-651 – 700
-701 – 750
-751 – 800
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-801 – 850
-851 – 900
-901 – 950
-951 – 1000
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1001 – 1050
-1051 – 1100
-1101 – 1150
-1151 – 1200
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1201 – 1250
-1251 – 1300
-1301 – 1350
-1351 – 1400
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1401 – 1450
-1451 – 1500
-1501 – 1550
-1551 – 1600
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-%
-
-Ausgabe 2018
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
-und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
-zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
 2 Kinder
 
 3 Kinder
@@ -1424,6 +1328,10 @@ zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
 5 Kinder
 
 6 Kinder
+
+A0Y
+
+A1Y
 
 A2Y
 
@@ -1437,6 +1345,18 @@ A6Y
 
 CHF
 
+6
+
+Ausgabe 2019
+
+%
+
+CHF
+
+%
+
+CHF
+
 %
 
 CHF
@@ -1453,10 +1373,10 @@ CHF
 
 CHF
 
-2
-2
-2
-2
+0-250
+251-300
+301-350
+351-400
 
 2
 2
@@ -1493,10 +1413,10 @@ CHF
 2
 2
 
-2
-2
-2
-2
+401-450
+451-500
+501-550
+551-600
 
 2
 2
@@ -1533,10 +1453,10 @@ CHF
 2
 2
 
-2
-2
-2
-2
+601-650
+651-700
+701-750
+751-800
 
 2
 2
@@ -1573,6 +1493,21 @@ CHF
 2
 2
 
+801-850
+851-900
+901-950
+951-1000
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
 2
 2
 2
@@ -1592,6 +1527,96 @@ CHF
 2
 2
 2
+
+2
+2
+2
+2
+
+1001-1050
+1051-1100
+1101-1150
+1151-1200
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1201-1250
+1251-1300
+1301-1350
+1351-1400
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1401-1450
+1451-1500
+1501-1550
+1551-1600
 
 2
 2
@@ -1642,28 +1667,73 @@ und Nebenleistungen)
 
 Ledige, Getrennte,
 Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
 0 Kinder
 
 1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
 
 A0Y
 
 A1Y
 
+A2Y
+
+A3Y
+
+A4Y
+
+A5Y
+
+A6Y
+
 CHF
 
 8
 
+Ausgabe 2019
+
 %
 
 CHF
 
 %
 
-1601 – 1650
-1651 – 1700
-1701 – 1750
-1751 – 1800
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+1601-1650
+1651-1700
+1701-1750
+1751-1800
 
 2
 2
@@ -1675,10 +1745,35 @@ CHF
 2
 2
 
-1801 – 1850
-1851 – 1900
-1901 – 1950
-1951 – 2000
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1801-1850
+1851-1900
+1901-1950
+1951-2000
 
 2
 2
@@ -1693,30 +1788,80 @@ CHF
 2
 2
 
-2001 – 2050
-2051 – 2100
-2101 – 2150
-2151 – 2200
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2001-2050
+2051-2100
+2101-2150
+2151-2200
 
 14
 14
 17
-17
+19
 
 0.7
 0.7
 0.8
-0.8
+0.9
 
 2
 2
 2
 2
 
-2201 – 2250
-2251 – 2300
-2301 – 2350
-2351 – 2400
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2201-2250
+2251-2300
+2301-2350
+2351-2400
 
 20
 22
@@ -1733,19 +1878,44 @@ CHF
 2
 2
 
-2401 – 2450
-2451 – 2500
-2501 – 2550
-2551 – 2600
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2401-2450
+2451-2500
+2501-2550
+2551-2600
 
 31
 64
-68
+70
 72
 
 1.3
 2.6
-2.7
+2.8
 2.8
 
 2
@@ -1753,17 +1923,42 @@ CHF
 2
 2
 
-2601 – 2650
-2651 – 2700
-2701 – 2750
-2751 – 2800
+2
+2
+2
+2
 
-76
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2601-2650
+2651-2700
+2701-2750
+2751-2800
+
+78
 80
 84
 88
 
-2.9
+3.0
 3.0
 3.1
 3.2
@@ -1775,18 +1970,43 @@ CHF
 
 0.4
 
-2801 – 2850
-2851 – 2900
-2901 – 2950
-2951 – 3000
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2801-2850
+2851-2900
+2901-2950
+2951-3000
 
 96
-97
+100
 105
 110
 
 3.4
-3.4
+3.5
 3.6
 3.7
 
@@ -1799,198 +2019,6 @@ CHF
 0.5
 0.5
 0.6
-
-Ausgabe 2018
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
-und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
-zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-A2Y
-
-A3Y
-
-A4Y
-
-A5Y
-
-A6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
 
 2
 2
@@ -2031,203 +2059,19 @@ und Nebenleistungen)
 
 10
 
+Ausgabe 2019
+
 Ledige, Getrennte,
 Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
 0 Kinder
 
 1 Kind
 
-A0Y
-
-A1Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-3001 – 3050
-3051 – 3100
-3101 – 3150
-3151 – 3200
-
-124
-129
-134
-139
-
-4.1
-4.2
-4.3
-4.4
-
-18
-21
-25
-28
-
-0.6
-0.7
-0.8
-0.9
-
-3201 – 3250
-3251 – 3300
-3301 – 3350
-3351 – 3400
-
-145
-150
-156
-162
-
-4.5
-4.6
-4.7
-4.8
-
-32
-32
-66
-70
-
-1.0
-1.0
-2.0
-2.1
-
-3401 – 3450
-3451 – 3500
-3501 – 3550
-3551 – 3600
-
-167
-173
-179
-196
-
-4.9
-5.0
-5.1
-5.5
-
-75
-79
-84
-85
-
-2.2
-2.3
-2.4
-2.4
-
-3601 – 3650
-3651 – 3700
-3701 – 3750
-3751 – 3800
-
-203
-205
-212
-218
-
-5.6
-5.6
-5.7
-5.8
-
-94
-95
-100
-105
-
-2.6
-2.6
-2.7
-2.8
-
-3801 – 3850
-3851 – 3900
-3901 – 3950
-3951 – 4000
-
-225
-232
-239
-242
-
-5.9
-6.0
-6.1
-6.1
-
-110
-124
-129
-135
-
-2.9
-3.2
-3.3
-3.4
-
-4001 – 4050
-4051 – 4100
-4101 – 4150
-4151 – 4200
-
-253
-256
-280
-283
-
-6.3
-6.3
-6.8
-6.8
-
-140
-146
-152
-158
-
-3.5
-3.6
-3.7
-3.8
-
-4201 – 4250
-4251 – 4300
-4301 – 4350
-4351 – 4400
-
-291
-299
-307
-310
-
-6.9
-7.0
-7.1
-7.1
-
-164
-171
-177
-179
-
-3.9
-4.0
-4.1
-4.1
-
-Ausgabe 2018
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
-und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
-zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
 2 Kinder
 
 3 Kinder
@@ -2237,6 +2081,10 @@ zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
 5 Kinder
 
 6 Kinder
+
+A0Y
+
+A1Y
 
 A2Y
 
@@ -2268,45 +2116,38 @@ CHF
 
 %
 
-3
-3
-3
-3
+CHF
 
-0.1
-0.1
-0.1
-0.1
+%
 
-3
-3
-3
-3
+CHF
 
-0.1
-0.1
-0.1
-0.1
+%
 
-3
-3
-3
-3
+3001-3050
+3051-3100
+3101-3150
+3151-3200
 
-0.1
-0.1
-0.1
-0.1
+124
+129
+134
+139
 
-3
-3
-3
-3
+4.1
+4.2
+4.3
+4.4
 
-0.1
-0.1
-0.1
-0.1
+18
+21
+25
+28
+
+0.6
+0.7
+0.8
+0.9
 
 3
 3
@@ -2358,6 +2199,31 @@ CHF
 0.1
 0.1
 
+3201-3250
+3251-3300
+3301-3350
+3351-3400
+
+145
+150
+156
+162
+
+4.5
+4.6
+4.7
+4.8
+
+32
+32
+66
+70
+
+1.0
+1.0
+2.0
+2.1
+
 3
 3
 3
@@ -2367,6 +2233,71 @@ CHF
 0.1
 0.1
 0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3401-3450
+3451-3500
+3501-3550
+3551-3600
+
+167
+173
+179
+196
+
+4.9
+5.0
+5.1
+5.5
+
+75
+79
+84
+85
+
+2.2
+2.3
+2.4
+2.4
 
 3
 3
@@ -2417,6 +2348,31 @@ CHF
 0.1
 0.1
 0.1
+
+3601-3650
+3651-3700
+3701-3750
+3751-3800
+
+203
+209
+216
+218
+
+5.6
+5.7
+5.8
+5.8
+
+94
+95
+100
+105
+
+2.6
+2.6
+2.7
+2.8
 
 10
 11
@@ -2468,6 +2424,31 @@ CHF
 0.1
 0.1
 
+3801-3850
+3851-3900
+3901-3950
+3951-4000
+
+225
+232
+239
+246
+
+5.9
+6.0
+6.1
+6.2
+
+110
+127
+133
+135
+
+2.9
+3.3
+3.4
+3.4
+
 19
 23
 23
@@ -2518,6 +2499,31 @@ CHF
 0.1
 0.1
 
+4001-4050
+4051-4100
+4101-4150
+4151-4200
+
+253
+260
+280
+288
+
+6.3
+6.4
+6.8
+6.9
+
+140
+146
+152
+158
+
+3.5
+3.6
+3.7
+3.8
+
 28
 32
 66
@@ -2567,6 +2573,31 @@ CHF
 0.1
 0.1
 0.1
+
+4201-4250
+4251-4300
+4301-4350
+4351-4400
+
+291
+299
+307
+310
+
+6.9
+7.0
+7.1
+7.1
+
+164
+171
+177
+183
+
+3.9
+4.0
+4.1
+4.2
 
 71
 76
@@ -2630,203 +2661,19 @@ und Nebenleistungen)
 
 12
 
+Ausgabe 2019
+
 Ledige, Getrennte,
 Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
 0 Kinder
 
 1 Kind
 
-A0Y
-
-A1Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-4401 – 4450
-4451 – 4500
-4501 – 4550
-4551 – 4600
-
-318
-322
-330
-338
-
-7.2
-7.2
-7.3
-7.4
-
-199
-205
-208
-215
-
-4.5
-4.6
-4.6
-4.7
-
-4601 – 4650
-4651 – 4700
-4701 – 4750
-4751 – 4800
-
-346
-350
-359
-367
-
-7.5
-7.5
-7.6
-7.7
-
-222
-229
-236
-238
-
-4.8
-4.9
-5.0
-5.0
-
-4801 – 4850
-4851 – 4900
-4901 – 4950
-4951 – 5000
-
-376
-385
-394
-402
-
-7.8
-7.9
-8.0
-8.1
-
-246
-253
-261
-283
-
-5.1
-5.2
-5.3
-5.7
-
-5001 – 5050
-5051 – 5100
-5101 – 5150
-5151 – 5200
-
-412
-416
-425
-434
-
-8.2
-8.2
-8.3
-8.4
-
-286
-294
-302
-305
-
-5.7
-5.8
-5.9
-5.9
-
-5201 – 5250
-5251 – 5300
-5301 – 5350
-5351 – 5400
-
-444
-448
-457
-467
-
-8.5
-8.5
-8.6
-8.7
-
-313
-321
-330
-333
-
-6.0
-6.1
-6.2
-6.2
-
-5401 – 5450
-5451 – 5500
-5501 – 5550
-5551 – 5600
-
-477
-481
-491
-501
-
-8.8
-8.8
-8.9
-9.0
-
-341
-350
-359
-367
-
-6.3
-6.4
-6.5
-6.6
-
-5601 – 5650
-5651 – 5700
-5701 – 5750
-5751 – 5800
-
-511
-522
-532
-542
-
-9.1
-9.2
-9.3
-9.4
-
-376
-385
-395
-404
-
-6.7
-6.8
-6.9
-7.0
-
-Ausgabe 2018
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
-und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
-zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
 2 Kinder
 
 3 Kinder
@@ -2836,6 +2683,10 @@ zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
 5 Kinder
 
 6 Kinder
+
+A0Y
+
+A1Y
 
 A2Y
 
@@ -2866,6 +2717,39 @@ CHF
 CHF
 
 %
+
+CHF
+
+%
+
+CHF
+
+%
+
+4401-4450
+4451-4500
+4501-4550
+4551-4600
+
+318
+326
+334
+338
+
+7.2
+7.3
+7.4
+7.4
+
+199
+205
+212
+215
+
+4.5
+4.6
+4.7
+4.7
 
 88
 93
@@ -2917,6 +2801,31 @@ CHF
 0.1
 0.1
 
+4601-4650
+4651-4700
+4701-4750
+4751-4800
+
+346
+355
+363
+367
+
+7.5
+7.6
+7.7
+7.7
+
+222
+229
+236
+243
+
+4.8
+4.9
+5.0
+5.1
+
 111
 112
 127
@@ -2966,6 +2875,31 @@ CHF
 0.1
 0.1
 0.1
+
+4801-4850
+4851-4900
+4901-4950
+4951-5000
+
+381
+385
+394
+402
+
+7.9
+7.9
+8
+8.1
+
+250
+253
+261
+283
+
+5.2
+5.2
+5.3
+5.7
 
 139
 146
@@ -3017,15 +2951,40 @@ CHF
 0.1
 0.1
 
+5001-5050
+5051-5100
+5101-5150
+5151-5200
+
+412
+421
+430
+434
+
+8.2
+8.3
+8.4
+8.4
+
+291
+294
+302
+310
+
+5.8
+5.8
+5.9
+6.0
+
 160
 167
 174
-175
+181
 
 3.2
 3.3
 3.4
-3.4
+3.5
 
 70
 76
@@ -3066,6 +3025,31 @@ CHF
 0.1
 0.1
 0.1
+
+5201-5250
+5251-5300
+5301-5350
+5351-5400
+
+444
+453
+463
+467
+
+8.5
+8.6
+8.7
+8.7
+
+318
+321
+330
+333
+
+6.1
+6.1
+6.2
+6.2
 
 182
 200
@@ -3117,12 +3101,37 @@ CHF
 0.1
 0.1
 
-217
+5401-5450
+5451-5500
+5501-5550
+5551-5600
+
+477
+487
+497
+501
+
+8.8
+8.9
+9.0
+9.0
+
+341
+350
+359
+367
+
+6.3
+6.4
+6.5
+6.6
+
+222
 224
 232
 239
 
-4.0
+4.1
 4.1
 4.2
 4.3
@@ -3167,6 +3176,31 @@ CHF
 0.1
 0.1
 
+5601-5650
+5651-5700
+5701-5750
+5751-5800
+
+517
+527
+532
+542
+
+9.2
+9.3
+9.3
+9.4
+
+382
+391
+400
+404
+
+6.8
+6.9
+7.0
+7.0
+
 247
 255
 263
@@ -3178,12 +3212,12 @@ CHF
 4.9
 
 140
-141
+147
 148
 155
 
 2.5
-2.5
+2.6
 2.6
 2.7
 
@@ -3229,203 +3263,19 @@ und Nebenleistungen)
 
 14
 
+Ausgabe 2019
+
 Ledige, Getrennte,
 Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
 0 Kinder
 
 1 Kind
 
-A0Y
-
-A1Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-5801 – 5850
-5851 – 5900
-5901 – 5950
-5951 – 6000
-
-553
-564
-568
-579
-
-9.5
-9.6
-9.6
-9.7
-
-413
-423
-432
-442
-
-7.1
-7.2
-7.3
-7.4
-
-6001 – 6050
-6051 – 6100
-6101 – 6150
-6151 – 6200
-
-590
-601
-612
-623
-
-9.8
-9.9
-10.0
-10.1
-
-451
-461
-471
-481
-
-7.5
-7.6
-7.7
-7.8
-
-6201 – 6250
-6251 – 6300
-6301 – 6350
-6351 – 6400
-
-628
-640
-651
-663
-
-10.1
-10.2
-10.3
-10.4
-
-491
-495
-512
-516
-
-7.9
-7.9
-8.1
-8.1
-
-6401 – 6450
-6451 – 6500
-6501 – 6550
-6551 – 6600
-
-668
-679
-691
-703
-
-10.4
-10.5
-10.6
-10.7
-
-526
-537
-548
-558
-
-8.2
-8.3
-8.4
-8.5
-
-6601 – 6650
-6651 – 6700
-6701 – 6750
-6751 – 6800
-
-708
-720
-733
-745
-
-10.7
-10.8
-10.9
-11.0
-
-569
-574
-585
-596
-
-8.6
-8.6
-8.7
-8.8
-
-6801 – 6850
-6851 – 6900
-6901 – 6950
-6951 – 7000
-
-750
-763
-775
-788
-
-11.0
-11.1
-11.2
-11.3
-
-607
-618
-623
-634
-
-8.9
-9.0
-9.0
-9.1
-
-7001 – 7050
-7051 – 7100
-7101 – 7150
-7151 – 7200
-
-793
-806
-812
-825
-
-11.3
-11.4
-11.4
-11.5
-
-646
-657
-669
-674
-
-9.2
-9.3
-9.4
-9.4
-
-Ausgabe 2018
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
-und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
-zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
 2 Kinder
 
 3 Kinder
@@ -3435,6 +3285,10 @@ zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
 5 Kinder
 
 6 Kinder
+
+A0Y
+
+A1Y
 
 A2Y
 
@@ -3465,6 +3319,39 @@ CHF
 CHF
 
 %
+
+CHF
+
+%
+
+CHF
+
+%
+
+5801-5850
+5851-5900
+5901-5950
+5951-6000
+
+553
+564
+574
+585
+
+9.5
+9.6
+9.7
+9.8
+
+413
+428
+438
+442
+
+7.1
+7.3
+7.4
+7.4
 
 291
 299
@@ -3516,23 +3403,48 @@ CHF
 0.1
 0.1
 
-319
-328
+6001-6050
+6051-6100
+6101-6150
+6151-6200
+
+596
+607
+612
+623
+
+9.9
+10.0
+10.0
+10.1
+
+451
+467
+471
+481
+
+7.5
+7.7
+7.7
+7.8
+
+325
+334
 336
 345
 
-5.3
 5.4
+5.5
 5.5
 5.6
 
-198
-206
+204
+212
 214
 222
 
-3.3
 3.4
+3.5
 3.5
 3.6
 
@@ -3566,14 +3478,39 @@ CHF
 0.1
 0.1
 
+6201-6250
+6251-6300
+6301-6350
+6351-6400
+
+634
+646
+657
+663
+
+10.2
+10.3
+10.4
+10.4
+
+491
+502
+512
+522
+
+7.9
+8.0
+8.1
+8.2
+
 354
 363
-373
+379
 382
 
 5.7
 5.8
-5.9
+6.0
 6.0
 
 230
@@ -3588,12 +3525,12 @@ CHF
 
 112
 131
-132
+139
 140
 
 1.8
 2.1
-2.1
+2.2
 2.2
 
 24
@@ -3616,6 +3553,31 @@ CHF
 0.1
 0.1
 
+6401-6450
+6451-6500
+6501-6550
+6551-6600
+
+674
+686
+698
+703
+
+10.5
+10.6
+10.7
+10.7
+
+533
+537
+554
+558
+
+8.3
+8.3
+8.5
+8.5
+
 391
 401
 411
@@ -3626,14 +3588,14 @@ CHF
 6.3
 6.4
 
-257
-278
-287
+263
+284
+293
 295
 
-4.0
-4.3
+4.1
 4.4
+4.5
 4.5
 
 147
@@ -3666,6 +3628,31 @@ CHF
 0.1
 0.1
 
+6601-6650
+6651-6700
+6701-6750
+6751-6800
+
+715
+727
+733
+745
+
+10.8
+10.9
+10.9
+11.0
+
+569
+580
+591
+602
+
+8.6
+8.7
+8.8
+8.9
+
 430
 440
 450
@@ -3678,23 +3665,23 @@ CHF
 
 304
 313
-316
-325
+322
+331
 
 4.6
 4.7
-4.7
 4.8
+4.9
 
 172
 180
 201
-203
+210
 
 2.6
 2.7
 3.0
-3.0
+3.1
 
 79
 86
@@ -3716,15 +3703,40 @@ CHF
 0.2
 0.2
 
-470
-474
-484
-495
+6801-6850
+6851-6900
+6901-6950
+6951-7000
 
-6.9
+757
+770
+775
+788
+
+11.1
+11.2
+11.2
+11.3
+
+607
+618
+630
+641
+
+8.9
+9.0
+9.1
+9.2
+
+470
+481
+491
+502
+
 6.9
 7.0
 7.1
+7.2
 
 334
 343
@@ -3749,12 +3761,12 @@ CHF
 102
 110
 110
-125
+132
 
 1.5
 1.6
 1.6
-1.8
+1.9
 
 20
 20
@@ -3766,15 +3778,40 @@ CHF
 0.3
 0.4
 
+7001-7050
+7051-7100
+7101-7150
+7151-7200
+
+800
+806
+819
+832
+
+11.4
+11.4
+11.5
+11.6
+
+653
+657
+669
+681
+
+9.3
+9.3
+9.4
+9.5
+
 505
 516
 527
-530
+538
 
 7.2
 7.3
 7.4
-7.4
+7.5
 
 372
 382
@@ -3786,24 +3823,24 @@ CHF
 5.5
 5.6
 
-238
+245
 247
 256
 265
 
-3.4
+3.5
 3.5
 3.6
 3.7
 
 133
 141
-142
+149
 150
 
 1.9
 2.0
-2.0
+2.1
 2.1
 
 28
@@ -3828,203 +3865,19 @@ und Nebenleistungen)
 
 16
 
+Ausgabe 2019
+
 Ledige, Getrennte,
 Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
 0 Kinder
 
 1 Kind
 
-A0Y
-
-A1Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-7201 – 7250
-7251 – 7300
-7301 – 7350
-7351 – 7400
-
-838
-851
-857
-870
-
-11.6
-11.7
-11.7
-11.8
-
-686
-698
-710
-715
-
-9.5
-9.6
-9.7
-9.7
-
-7401 – 7450
-7451 – 7500
-7501 – 7550
-7551 – 7600
-
-876
-889
-903
-909
-
-11.8
-11.9
-12.0
-12.0
-
-727
-740
-752
-757
-
-9.8
-9.9
-10.0
-10.0
-
-7601 – 7650
-7651 – 7700
-7701 – 7750
-7751 – 7800
-
-922
-928
-942
-956
-
-12.1
-12.1
-12.2
-12.3
-
-770
-782
-787
-800
-
-10.1
-10.2
-10.2
-10.3
-
-7801 – 7850
-7851 – 7900
-7901 – 7950
-7951 – 8000
-
-962
-976
-990
-1004
-
-12.3
-12.4
-12.5
-12.6
-
-813
-819
-832
-845
-
-10.4
-10.4
-10.5
-10.6
-
-8001 – 8050
-8051 – 8100
-8101 – 8150
-8151 – 8200
-
-1011
-1025
-1040
-1054
-
-12.6
-12.7
-12.8
-12.9
-
-850
-864
-877
-882
-
-10.6
-10.7
-10.8
-10.8
-
-8201 – 8250
-8251 – 8300
-8301 – 8350
-8351 – 8400
-
-1061
-1075
-1090
-1105
-
-12.9
-13.0
-13.1
-13.2
-
-896
-901
-915
-929
-
-10.9
-10.9
-11.0
-11.1
-
-8401 – 8450
-8451 – 8500
-8501 – 8550
-8551 – 8600
-
-1112
-1127
-1142
-1149
-
-13.2
-13.3
-13.4
-13.4
-
-935
-949
-963
-977
-
-11.1
-11.2
-11.3
-11.4
-
-Ausgabe 2018
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
-und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
-zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
 2 Kinder
 
 3 Kinder
@@ -4034,6 +3887,10 @@ zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
 5 Kinder
 
 6 Kinder
+
+A0Y
+
+A1Y
 
 A2Y
 
@@ -4065,33 +3922,66 @@ CHF
 
 %
 
-541
-552
+CHF
+
+%
+
+CHF
+
+%
+
+7201-7250
+7251-7300
+7301-7350
+7351-7400
+
+845
+851
+864
+870
+
+11.7
+11.7
+11.8
+11.8
+
+693
+698
+710
+722
+
+9.6
+9.6
+9.7
+9.8
+
+549
+560
 564
 575
 
-7.5
 7.6
+7.7
 7.7
 7.8
 
 411
-414
-424
+421
+432
 435
 
 5.7
-5.7
 5.8
+5.9
 5.9
 
 289
-291
+298
 300
 309
 
 4.0
-4.0
+4.1
 4.1
 4.2
 
@@ -4115,33 +4005,58 @@ CHF
 1.1
 1.1
 
+7401-7450
+7451-7500
+7501-7550
+7551-7600
+
+883
+897
+903
+916
+
+11.9
+12.0
+12.0
+12.1
+
+727
+740
+752
+765
+
+9.8
+9.9
+10.0
+10.1
+
 586
 598
-602
+609
 613
 
 7.9
 8.0
-8.0
+8.1
 8.1
 
 445
 455
 466
-469
+477
 
 6.0
 6.1
 6.2
-6.2
+6.3
 
-311
-321
+319
+328
 331
 340
 
-4.2
 4.3
+4.4
 4.4
 4.5
 
@@ -4165,35 +4080,60 @@ CHF
 1.3
 1.4
 
+7601-7650
+7651-7700
+7701-7750
+7751-7800
+
+922
+936
+950
+956
+
+12.1
+12.2
+12.3
+12.3
+
+770
+782
+795
+808
+
+10.1
+10.2
+10.3
+10.4
+
 625
 637
-641
-653
+648
+660
 
 8.2
 8.3
-8.3
 8.4
+8.5
 
-480
-491
+488
+498
 502
 513
 
-6.3
 6.4
+6.5
 6.5
 6.6
 
 350
 360
 370
-373
+380
 
 4.6
 4.7
 4.8
-4.8
+4.9
 
 221
 230
@@ -4205,95 +4145,145 @@ CHF
 3.1
 3.2
 
-106
-122
+114
+130
 131
 139
 
-1.4
-1.6
+1.5
+1.7
 1.7
 1.8
 
+7801-7850
+7851-7900
+7901-7950
+7951-8000
+
+970
+984
+998
+1004
+
+12.4
+12.5
+12.6
+12.6
+
+813
+826
+840
+845
+
+10.4
+10.5
+10.6
+10.6
+
 665
-669
-681
+677
+689
 693
 
 8.5
-8.5
 8.6
+8.7
 8.7
 
 524
-527
-538
+535
+546
 550
 
 6.7
-6.7
 6.8
 6.9
+6.9
 
-383
+391
 393
 404
 414
 
-4.9
+5.0
 5.0
 5.1
 5.2
 
-250
+258
 259
 285
-287
+295
 
-3.2
+3.3
 3.3
 3.6
-3.6
+3.7
 
 140
 149
 158
-159
+167
 
 1.8
 1.9
 2.0
-2.0
+2.1
+
+8001-8050
+8051-8100
+8101-8150
+8151-8200
+
+1019
+1033
+1048
+1054
+
+12.7
+12.8
+12.9
+12.9
+
+858
+872
+877
+891
+
+10.7
+10.8
+10.8
+10.9
 
 706
-710
-723
+718
+731
 735
 
 8.8
-8.8
 8.9
+9.0
 9.0
 
 561
 573
 585
-588
+596
 
 7.0
 7.1
 7.2
-7.2
+7.3
 
 425
 436
 446
-449
+457
 
 5.3
 5.4
 5.5
-5.5
+5.6
 
 296
 306
@@ -4315,75 +4305,125 @@ CHF
 2.3
 2.5
 
+8201-8250
+8251-8300
+8301-8350
+8351-8400
+
+1069
+1084
+1090
+1105
+
+13.0
+13.1
+13.1
+13.2
+
+904
+910
+924
+929
+
+11.0
+11.0
+11.1
+11.1
+
 748
-753
+761
 765
 778
 
 9.1
-9.1
+9.2
 9.2
 9.3
 
 600
 612
-616
-628
+624
+636
 
 7.3
 7.4
-7.4
 7.5
+7.6
 
 460
 471
 482
-485
+494
 
 5.6
 5.7
 5.8
-5.8
+5.9
 
 329
 339
-341
-351
+349
+360
 
 4.0
 4.1
-4.1
 4.2
+4.3
 
 205
 215
-216
+224
 226
 
 2.5
 2.6
-2.6
+2.7
 2.7
 
-783
-796
+8401-8450
+8451-8500
+8501-8550
+8551-8600
+
+1120
+1135
+1142
+1157
+
+13.3
+13.4
+13.4
+13.5
+
+943
+957
+963
+977
+
+11.2
+11.3
+11.3
+11.4
+
+791
+805
 809
 823
 
-9.3
 9.4
+9.5
 9.5
 9.6
 
 640
 652
-656
-668
+664
+677
 
 7.6
 7.7
-7.7
 7.8
+7.9
 
 497
 508
@@ -4407,12 +4447,12 @@ CHF
 
 235
 245
-247
+255
 257
 
 2.8
 2.9
-2.9
+3.0
 3.0
 
 17
@@ -4427,203 +4467,19 @@ und Nebenleistungen)
 
 18
 
+Ausgabe 2019
+
 Ledige, Getrennte,
 Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
 0 Kinder
 
 1 Kind
 
-A0Y
-
-A1Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-8601 – 8650
-8651 – 8700
-8701 – 8750
-8751 – 8800
-
-1164
-1179
-1186
-1202
-
-13.5
-13.6
-13.6
-13.7
-
-983
-997
-1012
-1026
-
-11.4
-11.5
-11.6
-11.7
-
-8801 – 8850
-8851 – 8900
-8901 – 8950
-8951 – 9000
-
-1217
-1224
-1240
-1247
-
-13.8
-13.8
-13.9
-13.9
-
-1032
-1047
-1062
-1068
-
-11.7
-11.8
-11.9
-11.9
-
-9001 – 9050
-9051 – 9100
-9101 – 9150
-9151 – 9200
-
-1263
-1279
-1286
-1302
-
-14.0
-14.1
-14.1
-14.2
-
-1083
-1098
-1113
-1119
-
-12.0
-12.1
-12.2
-12.2
-
-9201 – 9250
-9251 – 9300
-9301 – 9350
-9351 – 9400
-
-1309
-1326
-1342
-1350
-
-14.2
-14.3
-14.4
-14.4
-
-1134
-1150
-1156
-1171
-
-12.3
-12.4
-12.4
-12.5
-
-9401 – 9450
-9451 – 9500
-9501 – 9550
-9551 – 9600
-
-1366
-1373
-1390
-1397
-
-14.5
-14.5
-14.6
-14.6
-
-1187
-1193
-1209
-1225
-
-12.6
-12.6
-12.7
-12.8
-
-9601 – 9650
-9651 – 9700
-9701 – 9750
-9751 – 9800
-
-1414
-1422
-1439
-1456
-
-14.7
-14.7
-14.8
-14.9
-
-1232
-1248
-1264
-1270
-
-12.8
-12.9
-13.0
-13.0
-
-9801 – 9850
-9851 – 9900
-9901 – 9950
-9951 – 10000
-
-1463
-1481
-1488
-1506
-
-14.9
-15.0
-15.0
-15.1
-
-1287
-1293
-1310
-1326
-
-13.1
-13.1
-13.2
-13.3
-
-Ausgabe 2018
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
-und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
-zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
 2 Kinder
 
 3 Kinder
@@ -4633,6 +4489,10 @@ zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
 5 Kinder
 
 6 Kinder
+
+A0Y
+
+A1Y
 
 A2Y
 
@@ -4664,144 +4524,227 @@ CHF
 
 %
 
-828
-841
-846
-859
+CHF
 
-9.6
+%
+
+CHF
+
+%
+
+8601-8650
+8651-8700
+8701-8750
+8751-8800
+
+1173
+1179
+1195
+1210
+
+13.6
+13.6
+13.7
+13.8
+
+991
+1006
+1012
+1026
+
+11.5
+11.6
+11.6
+11.7
+
+836
+841
+855
+868
+
 9.7
 9.7
 9.8
+9.9
 
 681
 694
-698
+706
 710
 
 7.9
 8.0
-8.0
+8.1
 8.1
 
-534
+543
 546
 558
 570
 
-6.2
+6.3
 6.3
 6.4
 6.5
 
 405
-407
+416
 418
 429
 
 4.7
-4.7
+4.8
 4.8
 4.9
 
 284
 286
 296
-298
+307
 
 3.3
 3.3
 3.4
-3.4
+3.5
+
+8801-8850
+8851-8900
+8901-8950
+8951-9000
+
+1217
+1233
+1249
+1256
+
+13.8
+13.9
+14.0
+14.0
+
+1041
+1056
+1062
+1077
+
+11.8
+11.9
+11.9
+12.0
 
 873
-878
-892
+887
+901
 906
 
 9.9
-9.9
 10.0
+10.1
 10.1
 
 723
-727
-740
+736
+749
 753
 
 8.2
-8.2
 8.3
 8.4
+8.4
 
-573
+582
 585
 597
 610
 
-6.5
+6.6
 6.6
 6.7
 6.8
 
 441
 452
-455
+464
 466
 
 5.0
 5.1
-5.1
+5.2
 5.2
 
 308
 319
-321
+330
 332
 
 3.5
 3.6
-3.6
+3.7
 3.7
 
-911
-925
-930
-945
+9001-9050
+9051-9100
+9101-9150
+9151-9200
 
-10.1
+1272
+1288
+1295
+1312
+
+14.1
+14.2
+14.2
+14.3
+
+1092
+1107
+1113
+1128
+
+12.1
+12.2
+12.2
+12.3
+
+920
+925
+939
+954
+
 10.2
 10.2
 10.3
+10.4
 
-758
-771
+767
+780
 784
 798
 
-8.4
 8.5
+8.6
 8.6
 8.7
 
-613
+622
 626
 638
-642
+651
 
-6.8
+6.9
 6.9
 7.0
-7.0
+7.1
 
 478
 490
-492
+501
 504
 
 5.3
 5.4
-5.4
+5.5
 5.5
 
 342
@@ -4814,205 +4757,305 @@ CHF
 4.0
 4.0
 
+9201-9250
+9251-9300
+9301-9350
+9351-9400
+
+1319
+1335
+1342
+1359
+
+14.3
+14.4
+14.4
+14.5
+
+1143
+1150
+1165
+1181
+
+12.4
+12.4
+12.5
+12.6
+
 959
 973
-979
-993
+988
+1003
 
 10.4
 10.5
-10.5
 10.6
+10.7
 
-802
+811
 816
 829
-834
+843
 
-8.7
+8.8
 8.8
 8.9
-8.9
+9.0
 
 654
 667
 680
-684
+693
 
 7.1
 7.2
 7.3
-7.3
+7.4
 
 516
 528
-531
+540
 543
 
 5.6
 5.7
-5.7
+5.8
 5.8
 
 378
 389
 400
-403
+412
 
 4.1
 4.2
 4.3
-4.3
+4.4
+
+9401-9450
+9451-9500
+9501-9550
+9551-9600
+
+1376
+1383
+1400
+1407
+
+14.6
+14.6
+14.7
+14.7
+
+1187
+1203
+1219
+1225
+
+12.6
+12.7
+12.8
+12.8
 
 1008
-1013
-1028
-1043
+1023
+1038
+1053
 
-10.7
 10.7
 10.8
 10.9
+11.0
 
 848
-852
-866
+862
+876
 880
 
 9.0
-9.0
 9.1
+9.2
 9.2
 
 697
-701
-714
+710
+723
 727
 
 7.4
-7.4
 7.5
+7.6
 7.6
 
 556
-559
-571
+568
+581
 584
 
 5.9
-5.9
 6.0
+6.1
 6.1
 
 414
 426
 438
-440
+450
 
 4.4
 4.5
 4.6
-4.6
+4.7
+
+9601-9650
+9651-9700
+9701-9750
+9751-9800
+
+1424
+1431
+1449
+1456
+
+14.8
+14.8
+14.9
+14.9
+
+1241
+1257
+1264
+1280
+
+12.9
+13.0
+13.0
+13.1
 
 1058
-1064
-1079
+1073
+1089
 1094
 
 11.0
-11.0
 11.1
 11.2
+11.2
 
-885
+895
 899
 914
-918
+928
 
-9.2
+9.3
 9.3
 9.4
-9.4
+9.5
 
 741
-744
-758
+754
+768
 772
 
 7.7
-7.7
 7.8
+7.9
 7.9
 
 596
-599
+609
 612
 625
 
 6.2
-6.2
+6.3
 6.3
 6.4
 
 452
 464
 476
-478
+488
 
 4.7
 4.8
 4.9
-4.9
+5.0
 
-1100
-1115
+9801-9850
+9851-9900
+9901-9950
+9951-10000
+
+1473
+1481
+1498
+1516
+
+15.0
+15.0
+15.1
+15.2
+
+1296
+1303
+1320
+1326
+
+13.2
+13.2
+13.3
+13.3
+
+1110
+1125
 1131
 1147
 
-11.2
 11.3
+11.4
 11.4
 11.5
 
 933
-938
+948
 952
 967
 
 9.5
-9.5
+9.6
 9.6
 9.7
 
-776
+786
 790
 803
-807
+817
 
-7.9
+8.0
 8.0
 8.1
-8.1
+8.2
 
-628
+638
 641
 655
 668
 
-6.4
+6.5
 6.5
 6.6
 6.7
 
 491
 503
-506
-518
+516
+528
 
 5.0
 5.1
-5.1
 5.2
+5.3
 
 19
 
@@ -5026,133 +5069,15 @@ und Nebenleistungen)
 
 Ledige, Getrennte,
 Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
 0 Kinder
 
 1 Kind
 
-A0Y
-
-A1Y
-
-CHF
-
-20
-
-%
-
-CHF
-
-%
-
-10001 – 10500
-10501 – 11000
-11001 – 11500
-11501 – 12000
-
-15.3
-15.8
-16.3
-16.8
-
-13.6
-14.1
-14.6
-15.1
-
-12001 – 12500
-12501 – 13000
-13001 – 13500
-13501 – 14000
-
-17.3
-17.7
-18.1
-18.5
-
-15.6
-16.1
-16.6
-17.1
-
-14001 – 14500
-14501 – 15000
-15001 – 15500
-15501 – 16000
-
-18.9
-19.3
-19.7
-20.1
-
-17.5
-17.9
-18.3
-18.7
-
-16001 – 16500
-16501 – 17000
-17001 – 17500
-17501 – 18000
-
-20.4
-20.7
-21.0
-21.3
-
-19.1
-19.4
-19.7
-20.1
-
-18001 – 18500
-18501 – 19000
-19001 – 19500
-19501 – 20000
-
-21.7
-22.0
-22.3
-22.6
-
-20.4
-20.7
-21.1
-21.4
-
-20001 – 20500
-20501 – 21000
-21001 – 21500
-21501 – 22000
-
-22.8
-23.1
-23.3
-23.6
-
-21.7
-22.0
-22.2
-22.5
-
-22001 – 22500
-22501 – 23000
-23001 – 23500
-23501 – 24000
-
-23.8
-24.0
-24.2
-24.4
-
-22.7
-23.0
-23.2
-23.4
-
-Ausgabe 2018
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
-und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
-zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
 2 Kinder
 
 3 Kinder
@@ -5162,6 +5087,10 @@ zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
 5 Kinder
 
 6 Kinder
+
+A0Y
+
+A1Y
 
 A2Y
 
@@ -5175,6 +5104,18 @@ A6Y
 
 CHF
 
+20
+
+Ausgabe 2019
+
+%
+
+CHF
+
+%
+
+CHF
+
 %
 
 CHF
@@ -5193,180 +5134,285 @@ CHF
 
 %
 
-11.8
-12.4
-13.0
-13.5
+10001-10500
+10501-11000
+11001-11500
+11501-12000
+
+15.4
+15.9
+16.4
+16.9
+
+13.6
+14.2
+14.7
+15.2
+
+11.9
+12.5
+13.1
+13.6
 
 10.1
 10.8
-11.4
-12.0
+11.5
+12.1
 
 8.5
-9.1
-9.8
+9.2
+9.9
 10.5
 
 7.0
-7.6
+7.7
 8.3
-8.9
+9.0
 
 5.6
 6.3
-6.9
-7.5
+7.0
+7.6
 
-14.0
-14.6
-15.1
-15.6
+12001-12500
+12501-13000
+13001-13500
+13501-14000
 
-12.5
-13.0
-13.6
+17.4
+17.8
+18.2
+18.6
+
+15.7
+16.2
+16.7
+17.2
+
+14.1
+14.7
+15.2
+15.7
+
+12.6
+13.1
+13.7
 14.2
 
 11.1
-11.6
-12.2
-12.7
-
-9.6
-10.2
-10.8
-11.4
-
-8.1
-8.8
-9.4
-10.1
-
-16.1
-16.5
-16.9
-17.4
-
-14.7
-15.1
-15.6
-16.0
-
-13.3
-13.8
-14.3
-14.7
-
-11.9
-12.4
-13.0
-13.5
-
-10.6
-11.1
 11.7
 12.2
+12.8
 
-17.8
-18.2
-18.5
-18.9
+9.6
+10.3
+10.9
+11.4
 
-16.4
-16.9
-17.3
-17.7
+8.2
+8.9
+9.5
+10.1
 
-15.2
-15.6
-16.0
-16.5
+14001-14500
+14501-15000
+15001-15500
+15501-16000
 
-13.9
-14.4
-14.8
-15.3
-
-12.7
-13.2
-13.6
-14.1
-
-19.2
+19.1
 19.5
 19.8
 20.2
 
-18.0
-18.3
-18.7
-19.0
-
-16.9
-17.2
 17.6
-17.9
+18.0
+18.4
+18.8
 
+16.2
+16.6
+17.0
+17.5
+
+14.7
+15.2
 15.7
 16.1
-16.5
-16.8
 
+13.3
+13.9
+14.4
+14.8
+
+11.9
+12.5
+13.0
+13.5
+
+10.7
+11.2
+11.7
+12.3
+
+16001-16500
+16501-17000
+17001-17500
+17501-18000
+
+20.5
+20.8
+21.1
+21.4
+
+19.2
+19.5
+19.9
+20.2
+
+17.9
+18.3
+18.6
+19.0
+
+16.5
+17.0
+17.4
+17.8
+
+15.3
+15.7
+16.1
+16.6
+
+14.0
 14.5
 14.9
-15.4
-15.7
+15.3
+
+12.8
+13.3
+13.7
+14.1
+
+18001-18500
+18501-19000
+19001-19500
+19501-20000
+
+21.8
+22.1
+22.4
+22.7
 
 20.5
 20.8
 21.2
-21.4
-
-19.4
-19.7
-20.1
-20.4
-
-18.2
-18.6
-19.0
-19.3
-
-17.2
-17.5
-17.9
-18.2
-
-16.1
-16.5
-16.8
-17.2
-
-21.7
-22.0
-22.2
-22.4
-
-20.7
-20.9
-21.2
 21.5
 
+19.3
 19.6
-19.9
+20.0
+20.3
+
+18.1
+18.5
+18.8
+19.1
+
+17.0
+17.3
+17.7
+18.0
+
+15.8
+16.2
+16.6
+16.9
+
+14.6
+15.0
+15.4
+15.8
+
+20001-20500
+20501-21000
+21001-21500
+21501-22000
+
+23.0
+23.2
+23.5
+23.7
+
+21.8
+22.1
+22.4
+22.6
+
+20.7
+21.0
+21.3
+21.6
+
+19.5
+19.8
 20.2
 20.5
 
-18.6
-18.9
-19.2
-19.5
+18.4
+18.7
+19.1
+19.4
 
-17.5
-17.9
-18.2
-18.5
+17.3
+17.6
+18.0
+18.3
+
+16.2
+16.6
+16.9
+17.2
+
+22001-22500
+22501-23000
+23001-23500
+23501-24000
+
+23.9
+24.2
+24.4
+24.5
+
+22.9
+23.1
+23.3
+23.6
+
+21.8
+22.1
+22.3
+22.6
+
+20.8
+21.1
+21.3
+21.6
+
+19.7
+20.0
+20.3
+20.6
+
+18.7
+19.0
+19.3
+19.6
+
+17.6
+18.0
+18.3
+18.6
 
 21
 
@@ -5380,127 +5426,15 @@ und Nebenleistungen)
 
 Ledige, Getrennte,
 Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
 0 Kinder
 
 1 Kind
 
-A0Y
-
-A1Y
-
-CHF
-
-22
-
-%
-
-CHF
-
-%
-
-24001 – 24500
-24501 – 25000
-25001 – 25500
-25501 – 26000
-
-24.6
-24.8
-25.0
-25.1
-
-23.6
-23.8
-24.0
-24.2
-
-26001 – 26500
-26501 – 27000
-27001 – 27500
-27501 – 28000
-
-25.3
-25.4
-25.6
-25.7
-
-24.4
-24.6
-24.7
-24.9
-
-28001 – 28500
-28501 – 29000
-29001 – 29500
-29501 – 30000
-
-25.9
-26.0
-26.1
-26.3
-
-25.0
-25.2
-25.3
-25.5
-
-30001 – 35000
-35001 – 40000
-40001 – 45000
-45001 – 50000
-
-26.9
-27.9
-28.7
-29.3
-
-26.2
-27.3
-28.1
-28.8
-
-50001 – 55000
-55001 – 60000
-60001 – 65000
-65001 – 70000
-
-29.8
-30.2
-30.6
-30.9
-
-29.4
-29.8
-30.2
-30.5
-
-70001 – 75000
-75001 – 80000
-80001 – 85000
-85001 – 90000
-
-31.1
-31.3
-31.4
-31.5
-
-30.8
-31.0
-31.1
-31.2
-
-90001 – 95000
-95001 – 100000
-
-31.6
-31.6
-
-31.3
-31.4
-
-Ausgabe 2018
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
-und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
-zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
 2 Kinder
 
 3 Kinder
@@ -5510,6 +5444,10 @@ zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
 5 Kinder
 
 6 Kinder
+
+A0Y
+
+A1Y
 
 A2Y
 
@@ -5523,6 +5461,18 @@ A6Y
 
 CHF
 
+22
+
+Ausgabe 2019
+
+%
+
+CHF
+
+%
+
+CHF
+
 %
 
 CHF
@@ -5540,171 +5490,270 @@ CHF
 CHF
 
 %
+
+24001-24500
+24501-25000
+25001-25500
+25501-26000
+
+24.7
+24.9
+25.1
+25.3
+
+23.8
+24.0
+24.2
+24.4
+
+22.8
+23.0
+23.2
+23.5
+
+21.9
+22.1
+22.3
+22.5
+
+20.9
+21.1
+21.4
+21.6
+
+19.9
+20.2
+20.5
+20.7
+
+19.0
+19.3
+19.5
+19.8
+
+26001-26500
+26501-27000
+27001-27500
+27501-28000
+
+25.4
+25.6
+25.7
+25.9
+
+24.5
+24.7
+24.9
+25.0
+
+23.6
+23.8
+24.0
+24.2
+
+22.8
+23.0
+23.2
+23.3
+
+21.9
+22.1
+22.3
+22.5
+
+21.0
+21.2
+21.4
+21.7
+
+20.1
+20.3
+20.6
+20.8
+
+28001-28500
+28501-29000
+29001-29500
+29501-30000
+
+26.0
+26.2
+26.3
+26.4
+
+25.2
+25.3
+25.5
+25.6
+
+24.4
+24.5
+24.7
+24.8
+
+23.5
+23.7
+23.9
+24.0
 
 22.7
 22.9
 23.1
 23.3
 
-21.7
-22.0
-22.2
-22.4
+21.9
+22.1
+22.3
+22.5
 
-20.8
 21.0
 21.3
 21.5
-
-19.8
-20.1
-20.3
-20.6
-
-18.8
-19.1
-19.4
-19.7
-
-23.5
-23.7
-23.9
-24.1
-
-22.6
-22.8
-23.0
-23.2
-
 21.7
-22.0
-22.2
-22.4
 
-20.9
-21.1
-21.3
-21.5
+30001-35000
+35001-40000
+40001-45000
+45001-50000
 
-20.0
-20.2
-20.5
-20.7
-
-24.2
-24.4
-24.5
-24.7
-
-23.4
-23.6
-23.7
-23.9
-
-22.6
-22.8
-23.0
-23.1
-
-21.7
-22.0
-22.2
-22.3
-
-20.9
-21.2
-21.4
-21.6
-
-25.4
-26.6
-27.6
-28.3
-
-24.7
-26.0
 27.0
-27.8
-
-24.0
-25.4
-26.4
-27.3
-
-23.3
-24.7
-25.9
-26.8
-
-22.6
-24.1
-25.3
-26.3
-
+28.1
 28.9
-29.4
-29.8
-30.2
-
-28.5
-29.0
-29.4
-29.8
-
-28.0
-28.6
-29.1
 29.5
 
+26.3
+27.4
+28.3
+29.0
+
+25.6
+26.8
+27.7
+28.5
+
+24.9
+26.1
+27.2
+28.0
+
+24.1
+25.5
+26.6
 27.5
+
+23.4
+24.9
+26.0
+26.9
+
+22.7
+24.2
+25.5
+26.4
+
+50001-55000
+55001-60000
+60001-65000
+65001-70000
+
+30.0
+30.4
+30.8
+31.1
+
+29.5
+30.0
+30.4
+30.7
+
+29.1
+29.6
+30.0
+30.3
+
+28.6
+29.2
+29.6
+30.0
+
 28.2
 28.7
-29.1
+29.2
+29.6
 
-27.1
 27.7
 28.3
 28.8
+29.3
 
-30.5
+27.2
+27.9
+28.4
+28.9
+
+70001-75000
+75001-80000
+80001-85000
+85001-90000
+
+31.3
+31.4
+31.6
+31.7
+
+31.0
+31.1
+31.3
+31.4
+
 30.7
 30.8
-30.9
+31.0
+31.1
 
-30.2
-30.4
+30.3
 30.5
 30.7
+30.9
 
-29.8
-30.1
-30.3
-30.4
-
-29.5
-29.8
 30.0
 30.2
+30.4
+30.6
 
-29.2
-29.5
 29.7
 29.9
+30.2
+30.3
 
-31.1
+29.3
+29.6
+29.9
+30.1
+
+90001-95000
+95001-100000
+
+31.7
+31.8
+
+31.5
+31.6
+
 31.2
+31.3
 
-30.8
+31.0
+31.1
+
+30.7
 30.9
 
-30.6
-30.7
-
-30.3
 30.5
+30.6
 
-30.1
 30.2
+30.4
 
 23
 
@@ -5714,135 +5763,16 @@ BruttoMonatseinkommen
 sämtliche Zulagen wie Kinderzulagen
 und Nebenleistungen)
 
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
 VERHEIRATETE
 Alleinverdiener
 0 Kinder
 
 1 Kind
 
-B0Y
-
-B1Y
-
-CHF
-
-24
-
-%
-
-CHF
-
-0 – 250
-251 – 300
-301 – 350
-351 – 400
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-401 – 450
-451 – 500
-501 – 550
-551 – 600
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-601 – 650
-651 – 700
-701 – 750
-751 – 800
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-801 – 850
-851 – 900
-901 – 950
-951 – 1000
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1001 – 1050
-1051 – 1100
-1101 – 1150
-1151 – 1200
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1201 – 1250
-1251 – 1300
-1301 – 1350
-1351 – 1400
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1401 – 1450
-1451 – 1500
-1501 – 1550
-1551 – 1600
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-%
-
-Ausgabe 2018
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-Gilt auch für eingetragene Partnerschaften.
 2 Kinder
 
 3 Kinder
@@ -5852,6 +5782,10 @@ Gilt auch für eingetragene Partnerschaften.
 5 Kinder
 
 6 Kinder
+
+B0Y
+
+B1Y
 
 B2Y
 
@@ -5865,6 +5799,18 @@ B6Y
 
 CHF
 
+24
+
+Ausgabe 2019
+
+%
+
+CHF
+
+%
+
+CHF
+
 %
 
 CHF
@@ -5881,10 +5827,10 @@ CHF
 
 CHF
 
-2
-2
-2
-2
+0-250
+251-300
+301-350
+351-400
 
 2
 2
@@ -5921,10 +5867,10 @@ CHF
 2
 2
 
-2
-2
-2
-2
+401-450
+451-500
+501-550
+551-600
 
 2
 2
@@ -5961,10 +5907,10 @@ CHF
 2
 2
 
-2
-2
-2
-2
+601-650
+651-700
+701-750
+751-800
 
 2
 2
@@ -6001,6 +5947,21 @@ CHF
 2
 2
 
+801-850
+851-900
+901-950
+951-1000
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
 2
 2
 2
@@ -6020,6 +5981,96 @@ CHF
 2
 2
 2
+
+2
+2
+2
+2
+
+1001-1050
+1051-1100
+1101-1150
+1151-1200
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1201-1250
+1251-1300
+1301-1350
+1351-1400
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1401-1450
+1451-1500
+1501-1550
+1551-1600
 
 2
 2
@@ -6066,28 +6117,74 @@ BruttoMonatseinkommen
 sämtliche Zulagen wie Kinderzulagen
 und Nebenleistungen)
 
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
 VERHEIRATETE
 Alleinverdiener
 0 Kinder
 
 1 Kind
 
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
 B0Y
 
 B1Y
+
+B2Y
+
+B3Y
+
+B4Y
+
+B5Y
+
+B6Y
 
 CHF
 
 26
 
+Ausgabe 2019
+
 %
 
 CHF
 
-1601 – 1650
-1651 – 1700
-1701 – 1750
-1751 – 1800
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+1601-1650
+1651-1700
+1701-1750
+1751-1800
 
 2
 2
@@ -6099,10 +6196,20 @@ CHF
 2
 2
 
-1801 – 1850
-1851 – 1900
-1901 – 1950
-1951 – 2000
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
 
 2
 2
@@ -6114,10 +6221,10 @@ CHF
 2
 2
 
-2001 – 2050
-2051 – 2100
-2101 – 2150
-2151 – 2200
+1801-1850
+1851-1900
+1901-1950
+1951-2000
 
 2
 2
@@ -6129,10 +6236,75 @@ CHF
 2
 2
 
-2201 – 2250
-2251 – 2300
-2301 – 2350
-2351 – 2400
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2001-2050
+2051-2100
+2101-2150
+2151-2200
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2201-2250
+2251-2300
+2301-2350
+2351-2400
 
 2
 4
@@ -6148,10 +6320,35 @@ CHF
 2
 2
 
-2401 – 2450
-2451 – 2500
-2501 – 2550
-2551 – 2600
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2401-2450
+2451-2500
+2501-2550
+2551-2600
 
 7
 7
@@ -6168,10 +6365,35 @@ CHF
 2
 2
 
-2601 – 2650
-2651 – 2700
-2701 – 2750
-2751 – 2800
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2601-2650
+2651-2700
+2701-2750
+2751-2800
 
 10
 10
@@ -6188,10 +6410,35 @@ CHF
 2
 2
 
-2801 – 2850
-2851 – 2900
-2901 – 2950
-2951 – 3000
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2801-2850
+2851-2900
+2901-2950
+2951-3000
 
 28
 31
@@ -6202,200 +6449,6 @@ CHF
 1.1
 1.1
 1.2
-
-2
-2
-2
-2
-
-%
-
-Ausgabe 2018
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-Gilt auch für eingetragene Partnerschaften.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-B2Y
-
-B3Y
-
-B4Y
-
-B5Y
-
-B6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
 
 2
 2
@@ -6439,16 +6492,41 @@ und Nebenleistungen)
 
 28
 
+Ausgabe 2019
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
 VERHEIRATETE
 Alleinverdiener
 0 Kinder
 
 1 Kind
 
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
 B0Y
 
 B1Y
 
+B2Y
+
+B3Y
+
+B4Y
+
+B5Y
+
+B6Y
+
 CHF
 
 %
@@ -6457,10 +6535,30 @@ CHF
 
 %
 
-3001 – 3050
-3051 – 3100
-3101 – 3150
-3151 – 3200
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+3001-3050
+3051-3100
+3101-3150
+3151-3200
 
 36
 36
@@ -6482,10 +6580,60 @@ CHF
 0.1
 0.2
 
-3201 – 3250
-3251 – 3300
-3301 – 3350
-3351 – 3400
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3201-3250
+3251-3300
+3301-3350
+3351-3400
 
 45
 52
@@ -6507,19 +6655,69 @@ CHF
 0.2
 0.3
 
-3401 – 3450
-3451 – 3500
-3501 – 3550
-3551 – 3600
+3
+3
+3
+3
 
-58
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3401-3450
+3451-3500
+3501-3550
+3551-3600
+
+61
 62
-63
+66
 67
 
-1.7
 1.8
 1.8
+1.9
 1.9
 
 10
@@ -6532,35 +6730,135 @@ CHF
 0.7
 0.7
 
-3601 – 3650
-3651 – 3700
-3701 – 3750
-3751 – 3800
+3
+3
+3
+3
 
-68
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3601-3650
+3651-3700
+3701-3750
+3751-3800
+
+72
 73
-74
+78
 79
 
-1.9
 2.0
 2.0
+2.1
 2.1
 
 29
 29
-29
+33
 33
 
 0.8
 0.8
-0.8
+0.9
 0.9
 
-3801 – 3850
-3851 – 3900
-3901 – 3950
-3951 – 4000
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3801-3850
+3851-3900
+3901-3950
+3951-4000
 
 87
 89
@@ -6582,10 +6880,60 @@ CHF
 1.0
 1.0
 
-4001 – 4050
-4051 – 4100
-4101 – 4150
-4151 – 4200
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+4001-4050
+4051-4100
+4101-4150
+4151-4200
 
 100
 105
@@ -6607,20 +6955,70 @@ CHF
 1.3
 1.3
 
-4201 – 4250
-4251 – 4300
-4301 – 4350
-4351 – 4400
+4
+8
+8
+8
+
+0.1
+0.2
+0.2
+0.2
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4201-4250
+4251-4300
+4301-4350
+4351-4400
 
 118
-119
+123
 125
-135
+140
 
 2.8
-2.8
 2.9
-3.1
+2.9
+3.2
 
 59
 59
@@ -6631,350 +7029,6 @@ CHF
 1.4
 1.5
 1.5
-
-Ausgabe 2018
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-Gilt auch für eingetragene Partnerschaften.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-B2Y
-
-B3Y
-
-B4Y
-
-B5Y
-
-B6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-4
-8
-8
-8
-
-0.1
-0.2
-0.2
-0.2
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
 
 8
 8
@@ -7036,203 +7090,17 @@ und Nebenleistungen)
 
 30
 
+Ausgabe 2019
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
 VERHEIRATETE
 Alleinverdiener
 0 Kinder
 
 1 Kind
 
-B0Y
-
-B1Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-4401 – 4450
-4451 – 4500
-4501 – 4550
-4551 – 4600
-
-141
-143
-149
-155
-
-3.2
-3.2
-3.3
-3.4
-
-70
-71
-72
-77
-
-1.6
-1.6
-1.6
-1.7
-
-4601 – 4650
-4651 – 4700
-4701 – 4750
-4751 – 4800
-
-157
-163
-165
-171
-
-3.4
-3.5
-3.5
-3.6
-
-83
-88
-89
-95
-
-1.8
-1.9
-1.9
-2.0
-
-4801 – 4850
-4851 – 4900
-4901 – 4950
-4951 – 5000
-
-173
-180
-187
-189
-
-3.6
-3.7
-3.8
-3.8
-
-96
-102
-103
-109
-
-2.0
-2.1
-2.1
-2.2
-
-5001 – 5050
-5051 – 5100
-5101 – 5150
-5151 – 5200
-
-195
-197
-205
-207
-
-3.9
-3.9
-4.0
-4.0
-
-110
-116
-117
-124
-
-2.2
-2.3
-2.3
-2.4
-
-5201 – 5250
-5251 – 5300
-5301 – 5350
-5351 – 5400
-
-214
-216
-223
-231
-
-4.1
-4.1
-4.2
-4.3
-
-135
-137
-138
-145
-
-2.6
-2.6
-2.6
-2.7
-
-5401 – 5450
-5451 – 5500
-5501 – 5550
-5551 – 5600
-
-233
-240
-243
-250
-
-4.3
-4.4
-4.4
-4.5
-
-146
-153
-154
-161
-
-2.7
-2.8
-2.8
-2.9
-
-5601 – 5650
-5651 – 5700
-5701 – 5750
-5751 – 5800
-
-253
-261
-263
-271
-
-4.5
-4.6
-4.6
-4.7
-
-163
-170
-177
-179
-
-2.9
-3.0
-3.1
-3.1
-
-Ausgabe 2018
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-Gilt auch für eingetragene Partnerschaften.
 2 Kinder
 
 3 Kinder
@@ -7242,6 +7110,10 @@ Gilt auch für eingetragene Partnerschaften.
 5 Kinder
 
 6 Kinder
+
+B0Y
+
+B1Y
 
 B2Y
 
@@ -7272,6 +7144,39 @@ CHF
 CHF
 
 %
+
+CHF
+
+%
+
+CHF
+
+%
+
+4401-4450
+4451-4500
+4501-4550
+4551-4600
+
+141
+147
+149
+155
+
+3.2
+3.3
+3.3
+3.4
+
+70
+71
+76
+77
+
+1.6
+1.6
+1.7
+1.7
 
 26
 26
@@ -7323,6 +7228,31 @@ CHF
 0.1
 0.1
 
+4601-4650
+4651-4700
+4701-4750
+4751-4800
+
+157
+163
+165
+171
+
+3.4
+3.5
+3.5
+3.6
+
+87
+88
+89
+95
+
+1.9
+1.9
+1.9
+2.0
+
 32
 37
 37
@@ -7372,6 +7302,31 @@ CHF
 0.1
 0.1
 0.1
+
+4801-4850
+4851-4900
+4901-4950
+4951-5000
+
+173
+180
+187
+189
+
+3.6
+3.7
+3.8
+3.8
+
+96
+102
+103
+109
+
+2.0
+2.1
+2.1
+2.2
 
 43
 43
@@ -7423,6 +7378,31 @@ CHF
 0.1
 0.1
 
+5001-5050
+5051-5100
+5101-5150
+5151-5200
+
+195
+197
+205
+212
+
+3.9
+3.9
+4.0
+4.1
+
+110
+116
+117
+124
+
+2.2
+2.3
+2.3
+2.4
+
 55
 60
 61
@@ -7473,6 +7453,31 @@ CHF
 0.1
 0.1
 
+5201-5250
+5251-5300
+5301-5350
+5351-5400
+
+214
+221
+223
+231
+
+4.1
+4.2
+4.2
+4.3
+
+135
+137
+143
+145
+
+2.6
+2.6
+2.7
+2.7
+
 67
 68
 74
@@ -7485,12 +7490,12 @@ CHF
 
 26
 26
-26
+31
 32
 
 0.5
 0.5
-0.5
+0.6
 0.6
 
 5
@@ -7522,6 +7527,31 @@ CHF
 0.1
 0.1
 0.1
+
+5401-5450
+5451-5500
+5501-5550
+5551-5600
+
+233
+240
+243
+250
+
+4.3
+4.4
+4.4
+4.5
+
+146
+153
+154
+161
+
+2.7
+2.8
+2.8
+2.9
 
 75
 87
@@ -7572,6 +7602,31 @@ CHF
 0.1
 0.1
 0.1
+
+5601-5650
+5651-5700
+5701-5750
+5751-5800
+
+258
+261
+269
+271
+
+4.6
+4.6
+4.7
+4.7
+
+168
+170
+177
+179
+
+3.0
+3.0
+3.1
+3.1
 
 95
 102
@@ -7633,203 +7688,17 @@ und Nebenleistungen)
 
 32
 
+Ausgabe 2019
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
 VERHEIRATETE
 Alleinverdiener
 0 Kinder
 
 1 Kind
 
-B0Y
-
-B1Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-5801 – 5850
-5851 – 5900
-5901 – 5950
-5951 – 6000
-
-279
-287
-290
-298
-
-4.8
-4.9
-4.9
-5.0
-
-186
-193
-195
-203
-
-3.2
-3.3
-3.3
-3.4
-
-6001 – 6050
-6051 – 6100
-6101 – 6150
-6151 – 6200
-
-307
-309
-318
-327
-
-5.1
-5.1
-5.2
-5.3
-
-204
-212
-214
-222
-
-3.4
-3.5
-3.5
-3.6
-
-6201 – 6250
-6251 – 6300
-6301 – 6350
-6351 – 6400
-
-329
-338
-347
-357
-
-5.3
-5.4
-5.5
-5.6
-
-224
-232
-240
-242
-
-3.6
-3.7
-3.8
-3.8
-
-6401 – 6450
-6451 – 6500
-6501 – 6550
-6551 – 6600
-
-359
-369
-378
-381
-
-5.6
-5.7
-5.8
-5.8
-
-250
-252
-261
-263
-
-3.9
-3.9
-4.0
-4.0
-
-6601 – 6650
-6651 – 6700
-6701 – 6750
-6751 – 6800
-
-390
-393
-403
-413
-
-5.9
-5.9
-6.0
-6.1
-
-271
-280
-282
-291
-
-4.1
-4.2
-4.2
-4.3
-
-6801 – 6850
-6851 – 6900
-6901 – 6950
-6951 – 7000
-
-416
-426
-429
-439
-
-6.1
-6.2
-6.2
-6.3
-
-293
-302
-311
-313
-
-4.3
-4.4
-4.5
-4.5
-
-7001 – 7050
-7051 – 7100
-7101 – 7150
-7151 – 7200
-
-449
-452
-463
-473
-
-6.4
-6.4
-6.5
-6.6
-
-323
-332
-334
-344
-
-4.6
-4.7
-4.7
-4.8
-
-Ausgabe 2018
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-Gilt auch für eingetragene Partnerschaften.
 2 Kinder
 
 3 Kinder
@@ -7839,6 +7708,10 @@ Gilt auch für eingetragene Partnerschaften.
 5 Kinder
 
 6 Kinder
+
+B0Y
+
+B1Y
 
 B2Y
 
@@ -7870,14 +7743,47 @@ CHF
 
 %
 
+CHF
+
+%
+
+CHF
+
+%
+
+5801-5850
+5851-5900
+5901-5950
+5951-6000
+
+279
+287
+290
+298
+
+4.8
+4.9
+4.9
+5.0
+
+186
+193
+195
+203
+
+3.2
+3.3
+3.3
+3.4
+
 110
 117
-118
+124
 131
 
 1.9
 2.0
-2.0
+2.1
 2.2
 
 58
@@ -7890,12 +7796,12 @@ CHF
 1.1
 1.1
 
-5
+11
 11
 11
 23
 
-0.1
+0.2
 0.2
 0.2
 0.4
@@ -7919,6 +7825,31 @@ CHF
 0.1
 0.1
 0.1
+
+6001-6050
+6051-6100
+6101-6150
+6151-6200
+
+307
+315
+318
+327
+
+5.1
+5.2
+5.2
+5.3
+
+204
+212
+220
+222
+
+3.4
+3.5
+3.6
+3.6
 
 138
 139
@@ -7970,25 +7901,50 @@ CHF
 0.1
 0.1
 
+6201-6250
+6251-6300
+6301-6350
+6351-6400
+
+336
+338
+347
+357
+
+5.4
+5.4
+5.5
+5.6
+
+230
+232
+240
+242
+
+3.7
+3.7
+3.8
+3.8
+
 155
 156
 164
-165
+172
 
 2.5
 2.5
 2.6
-2.6
+2.7
 
-87
 87
 94
-95
+94
+102
 
 1.4
-1.4
 1.5
 1.5
+1.6
 
 37
 37
@@ -8020,6 +7976,31 @@ CHF
 0.1
 0.1
 
+6401-6450
+6451-6500
+6501-6550
+6551-6600
+
+359
+369
+378
+381
+
+5.6
+5.7
+5.8
+5.8
+
+250
+252
+261
+269
+
+3.9
+3.9
+4.0
+4.1
+
 173
 181
 182
@@ -8031,12 +8012,12 @@ CHF
 2.9
 
 102
-103
+110
 110
 118
 
 1.6
-1.6
+1.7
 1.7
 1.8
 
@@ -8070,14 +8051,39 @@ CHF
 0.1
 0.1
 
+6601-6650
+6651-6700
+6701-6750
+6751-6800
+
+390
+400
+403
+413
+
+5.9
+6.0
+6.0
+6.1
+
+271
+280
+282
+291
+
+4.1
+4.2
+4.2
+4.3
+
 192
 200
-201
+208
 210
 
 2.9
 3.0
-3.0
+3.1
 3.1
 
 119
@@ -8120,6 +8126,31 @@ CHF
 0.1
 0.1
 
+6801-6850
+6851-6900
+6901-6950
+6951-7000
+
+423
+426
+436
+439
+
+6.2
+6.2
+6.3
+6.3
+
+300
+302
+311
+313
+
+4.4
+4.4
+4.5
+4.5
+
 218
 220
 228
@@ -8133,12 +8164,12 @@ CHF
 143
 151
 152
-153
+160
 
 2.1
 2.2
 2.2
-2.2
+2.3
 
 75
 75
@@ -8169,6 +8200,31 @@ CHF
 0.1
 0.1
 0.1
+
+7001-7050
+7051-7100
+7101-7150
+7151-7200
+
+449
+459
+463
+473
+
+6.4
+6.5
+6.5
+6.6
+
+323
+332
+342
+344
+
+4.6
+4.7
+4.8
+4.8
 
 238
 240
@@ -8230,203 +8286,17 @@ und Nebenleistungen)
 
 34
 
+Ausgabe 2019
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
 VERHEIRATETE
 Alleinverdiener
 0 Kinder
 
 1 Kind
 
-B0Y
-
-B1Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-7201 – 7250
-7251 – 7300
-7301 – 7350
-7351 – 7400
-
-484
-487
-498
-501
-
-6.7
-6.7
-6.8
-6.8
-
-354
-356
-366
-376
-
-4.9
-4.9
-5.0
-5.1
-
-7401 – 7450
-7451 – 7500
-7501 – 7550
-7551 – 7600
-
-512
-523
-534
-537
-
-6.9
-7.0
-7.1
-7.1
-
-378
-388
-391
-401
-
-5.1
-5.2
-5.2
-5.3
-
-7601 – 7650
-7651 – 7700
-7701 – 7750
-7751 – 7800
-
-549
-560
-563
-575
-
-7.2
-7.3
-7.3
-7.4
-
-411
-414
-424
-427
-
-5.4
-5.4
-5.5
-5.5
-
-7801 – 7850
-7851 – 7900
-7901 – 7950
-7951 – 8000
-
-579
-590
-602
-606
-
-7.4
-7.5
-7.6
-7.6
-
-438
-448
-459
-462
-
-5.6
-5.7
-5.8
-5.8
-
-8001 – 8050
-8051 – 8100
-8101 – 8150
-8151 – 8200
-
-617
-621
-633
-637
-
-7.7
-7.7
-7.8
-7.8
-
-473
-484
-487
-498
-
-5.9
-6.0
-6.0
-6.1
-
-8201 – 8250
-8251 – 8300
-8301 – 8350
-8351 – 8400
-
-649
-653
-666
-678
-
-7.9
-7.9
-8.0
-8.1
-
-509
-513
-524
-536
-
-6.2
-6.2
-6.3
-6.4
-
-8401 – 8450
-8451 – 8500
-8501 – 8550
-8551 – 8600
-
-682
-694
-699
-711
-
-8.1
-8.2
-8.2
-8.3
-
-539
-550
-554
-565
-
-6.4
-6.5
-6.5
-6.6
-
-Ausgabe 2018
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-Gilt auch für eingetragene Partnerschaften.
 2 Kinder
 
 3 Kinder
@@ -8436,6 +8306,10 @@ Gilt auch für eingetragene Partnerschaften.
 5 Kinder
 
 6 Kinder
+
+B0Y
+
+B1Y
 
 B2Y
 
@@ -8467,15 +8341,48 @@ CHF
 
 %
 
+CHF
+
+%
+
+CHF
+
+%
+
+7201-7250
+7251-7300
+7301-7350
+7351-7400
+
+484
+487
+498
+508
+
+6.7
+6.7
+6.8
+6.9
+
+354
+363
+366
+376
+
+4.9
+5.0
+5.0
+5.1
+
 260
 261
 271
-272
+280
 
 3.6
 3.6
 3.7
-3.7
+3.8
 
 180
 189
@@ -8510,12 +8417,37 @@ CHF
 7
 7
 7
-7
+14
 
 0.1
 0.1
 0.1
-0.1
+0.2
+
+7401-7450
+7451-7500
+7501-7550
+7551-7600
+
+512
+523
+534
+545
+
+6.9
+7.0
+7.1
+7.2
+
+378
+388
+398
+401
+
+5.1
+5.2
+5.3
+5.3
 
 282
 291
@@ -8548,12 +8480,12 @@ CHF
 1.9
 
 66
-67
+74
 75
 75
 
 0.9
-0.9
+1.0
 1.0
 1.0
 
@@ -8567,14 +8499,39 @@ CHF
 0.4
 0.4
 
+7601-7650
+7651-7700
+7701-7750
+7751-7800
+
+549
+560
+563
+575
+
+7.2
+7.3
+7.3
+7.4
+
+411
+422
+424
+435
+
+5.4
+5.5
+5.5
+5.6
+
 305
 314
-316
+324
 326
 
 4.0
 4.1
-4.1
+4.2
 4.2
 
 221
@@ -8617,14 +8574,39 @@ CHF
 0.5
 0.5
 
-328
+7801-7850
+7851-7900
+7901-7950
+7951-8000
+
+586
+590
+602
+614
+
+7.5
+7.5
+7.6
+7.7
+
+438
+448
+459
+470
+
+5.6
+5.7
+5.8
+5.9
+
+336
 338
-340
+348
 350
 
-4.2
 4.3
 4.3
+4.4
 4.4
 
 242
@@ -8667,24 +8649,49 @@ CHF
 0.7
 0.7
 
-353
+8001-8050
+8051-8100
+8101-8150
+8151-8200
+
+617
+629
+633
+645
+
+7.7
+7.8
+7.8
+7.9
+
+473
+484
+495
+498
+
+5.9
+6.0
+6.1
+6.1
+
+361
 363
-365
+373
 376
 
-4.4
 4.5
 4.5
+4.6
 4.6
 
 264
 274
-276
+284
 286
 
 3.3
 3.4
-3.4
+3.5
 3.5
 
 192
@@ -8697,12 +8704,12 @@ CHF
 2.5
 2.5
 
-112
+120
 121
 130
 138
 
-1.4
+1.5
 1.5
 1.6
 1.7
@@ -8710,19 +8717,44 @@ CHF
 56
 64
 65
-65
+73
 
 0.7
 0.8
 0.8
-0.8
+0.9
 
-378
+8201-8250
+8251-8300
+8301-8350
+8351-8400
+
+649
+662
+666
+678
+
+7.9
+8.0
+8.0
+8.1
+
+509
+521
+524
+536
+
+6.2
+6.3
+6.3
+6.4
+
+386
 388
 391
 402
 
-4.6
+4.7
 4.7
 4.7
 4.8
@@ -8760,12 +8792,37 @@ CHF
 74
 74
 74
-83
+92
 
 0.9
 0.9
 0.9
-1.0
+1.1
+
+8401-8450
+8451-8500
+8501-8550
+8551-8600
+
+690
+694
+707
+711
+
+8.2
+8.2
+8.3
+8.3
+
+547
+550
+562
+565
+
+6.5
+6.5
+6.6
+6.6
 
 404
 415
@@ -8789,12 +8846,12 @@ CHF
 
 235
 237
-238
+247
 248
 
 2.8
 2.8
-2.8
+2.9
 2.9
 
 160
@@ -8809,12 +8866,12 @@ CHF
 
 92
 93
-93
+102
 102
 
 1.1
 1.1
-1.1
+1.2
 1.2
 
 35
@@ -8827,203 +8884,17 @@ und Nebenleistungen)
 
 36
 
+Ausgabe 2019
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
 VERHEIRATETE
 Alleinverdiener
 0 Kinder
 
 1 Kind
 
-B0Y
-
-B1Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-8601 – 8650
-8651 – 8700
-8701 – 8750
-8751 – 8800
-
-715
-728
-741
-745
-
-8.3
-8.4
-8.5
-8.5
-
-577
-581
-593
-596
-
-6.7
-6.7
-6.8
-6.8
-
-8801 – 8850
-8851 – 8900
-8901 – 8950
-8951 – 9000
-
-758
-772
-776
-789
-
-8.6
-8.7
-8.7
-8.8
-
-608
-621
-624
-637
-
-6.9
-7.0
-7.0
-7.1
-
-9001 – 9050
-9051 – 9100
-9101 – 9150
-9151 – 9200
-
-794
-807
-821
-825
-
-8.8
-8.9
-9.0
-9.0
-
-640
-653
-657
-669
-
-7.1
-7.2
-7.2
-7.3
-
-9201 – 9250
-9251 – 9300
-9301 – 9350
-9351 – 9400
-
-839
-844
-857
-862
-
-9.1
-9.1
-9.2
-9.2
-
-673
-686
-690
-703
-
-7.3
-7.4
-7.4
-7.5
-
-9401 – 9450
-9451 – 9500
-9501 – 9550
-9551 – 9600
-
-876
-890
-895
-909
-
-9.3
-9.4
-9.4
-9.5
-
-716
-720
-733
-746
-
-7.6
-7.6
-7.7
-7.8
-
-9601 – 9650
-9651 – 9700
-9701 – 9750
-9751 – 9800
-
-914
-928
-933
-948
-
-9.5
-9.6
-9.6
-9.7
-
-750
-764
-778
-782
-
-7.8
-7.9
-8.0
-8.0
-
-9801 – 9850
-9851 – 9900
-9901 – 9950
-9951 – 10000
-
-953
-967
-972
-987
-
-9.7
-9.8
-9.8
-9.9
-
-795
-799
-813
-827
-
-8.1
-8.1
-8.2
-8.3
-
-Ausgabe 2018
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-Gilt auch für eingetragene Partnerschaften.
 2 Kinder
 
 3 Kinder
@@ -9033,6 +8904,10 @@ Gilt auch für eingetragene Partnerschaften.
 5 Kinder
 
 6 Kinder
+
+B0Y
+
+B1Y
 
 B2Y
 
@@ -9064,14 +8939,47 @@ CHF
 
 %
 
+CHF
+
+%
+
+CHF
+
+%
+
+8601-8650
+8651-8700
+8701-8750
+8751-8800
+
+724
+728
+741
+754
+
+8.4
+8.4
+8.5
+8.6
+
+577
+589
+593
+605
+
+6.7
+6.8
+6.8
+6.9
+
 431
 442
-444
+453
 456
 
 5.0
 5.1
-5.1
+5.2
 5.2
 
 345
@@ -9114,44 +9022,69 @@ CHF
 1.3
 1.4
 
+8801-8850
+8851-8900
+8901-8950
+8951-9000
+
+758
+772
+785
+789
+
+8.6
+8.7
+8.8
+8.8
+
+608
+621
+624
+637
+
+6.9
+7.0
+7.0
+7.1
+
 467
-470
+479
 481
 493
 
 5.3
-5.3
+5.4
 5.4
 5.5
 
 370
 372
-374
+383
 385
 
 4.2
 4.2
-4.2
+4.3
 4.3
 
-273
+282
 284
-285
+294
 296
 
-3.1
 3.2
 3.2
+3.3
 3.3
 
 202
 204
-205
+214
 215
 
 2.3
 2.3
-2.3
+2.4
 2.4
 
 132
@@ -9164,34 +9097,59 @@ CHF
 1.6
 1.6
 
-496
+9001-9050
+9051-9100
+9101-9150
+9151-9200
+
+803
+807
+821
+834
+
+8.9
+8.9
+9.0
+9.1
+
+640
+653
+666
+669
+
+7.1
+7.2
+7.3
+7.3
+
+505
 508
 520
-522
+532
 
-5.5
+5.6
 5.6
 5.7
-5.7
+5.8
 
-388
+397
 399
 401
 412
 
-4.3
+4.4
 4.4
 4.4
 4.5
 
-297
+306
 308
-310
+319
 321
 
-3.3
 3.4
 3.4
+3.5
 3.5
 
 216
@@ -9214,6 +9172,31 @@ CHF
 1.7
 1.8
 
+9201-9250
+9251-9300
+9301-9350
+9351-9400
+
+839
+853
+857
+871
+
+9.1
+9.2
+9.2
+9.3
+
+682
+686
+699
+703
+
+7.4
+7.4
+7.5
+7.5
+
 535
 547
 550
@@ -9234,14 +9217,14 @@ CHF
 4.6
 4.7
 
-322
+332
 333
-335
+345
 346
 
-3.5
 3.6
 3.6
+3.7
 3.7
 
 239
@@ -9255,23 +9238,48 @@ CHF
 2.7
 
 166
-166
+176
 177
 178
 
 1.8
-1.8
+1.9
 1.9
 1.9
 
-565
+9401-9450
+9451-9500
+9501-9550
+9551-9600
+
+876
+890
+904
+909
+
+9.3
+9.4
+9.5
+9.5
+
+716
+729
+733
+746
+
+7.6
+7.7
+7.7
+7.8
+
+574
 577
-581
+590
 593
 
-6.0
 6.1
 6.1
+6.2
 6.2
 
 442
@@ -9297,12 +9305,12 @@ CHF
 263
 265
 276
-277
+287
 
 2.8
 2.8
 2.9
-2.9
+3.0
 
 188
 189
@@ -9314,15 +9322,40 @@ CHF
 2.1
 2.1
 
-596
+9601-9650
+9651-9700
+9701-9750
+9751-9800
+
+924
+928
+943
+948
+
+9.6
+9.6
+9.7
+9.7
+
+760
+764
+778
+791
+
+7.9
+7.9
+8.0
+8.1
+
+606
 609
 622
-625
+635
 
-6.2
+6.3
 6.3
 6.4
-6.4
+6.5
 
 471
 483
@@ -9337,12 +9370,12 @@ CHF
 375
 387
 389
-391
+400
 
 3.9
 4.0
 4.0
-4.0
+4.1
 
 288
 290
@@ -9356,23 +9389,48 @@ CHF
 
 211
 212
-213
+223
 224
 
 2.2
 2.2
-2.2
+2.3
 2.3
 
+9801-9850
+9851-9900
+9901-9950
+9951-10000
+
+962
+967
+982
+987
+
+9.8
+9.8
+9.9
+9.9
+
+795
+809
+813
+827
+
+8.1
+8.2
+8.2
+8.3
+
 638
-641
+651
 655
-658
+668
 
 6.5
-6.5
 6.6
 6.6
+6.7
 
 501
 513
@@ -9407,12 +9465,12 @@ CHF
 225
 237
 238
-239
+249
 
 2.3
 2.4
 2.4
-2.4
+2.5
 
 37
 
@@ -9422,135 +9480,16 @@ BruttoMonatseinkommen
 sämtliche Zulagen wie Kinderzulagen
 und Nebenleistungen)
 
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
 VERHEIRATETE
 Alleinverdiener
 0 Kinder
 
 1 Kind
 
-B0Y
-
-B1Y
-
-CHF
-
-38
-
-%
-
-CHF
-
-%
-
-10001 – 10500
-10501 – 11000
-11001 – 11500
-11501 – 12000
-
-10.2
-10.7
-11.2
-11.7
-
-8.6
-9.1
-9.6
-10.1
-
-12001 – 12500
-12501 – 13000
-13001 – 13500
-13501 – 14000
-
-12.1
-12.6
-13.1
-13.6
-
-10.6
-11.1
-11.6
-12.1
-
-14001 – 14500
-14501 – 15000
-15001 – 15500
-15501 – 16000
-
-14.0
-14.5
-15.0
-15.5
-
-12.6
-13.0
-13.5
-14.0
-
-16001 – 16500
-16501 – 17000
-17001 – 17500
-17501 – 18000
-
-16.0
-16.5
-16.9
-17.3
-
-14.5
-15.0
-15.5
-15.9
-
-18001 – 18500
-18501 – 19000
-19001 – 19500
-19501 – 20000
-
-17.7
-18.0
-18.4
-18.7
-
-16.4
-16.8
-17.1
-17.5
-
-20001 – 20500
-20501 – 21000
-21001 – 21500
-21501 – 22000
-
-19.0
-19.3
-19.6
-19.9
-
-17.9
-18.2
-18.5
-18.8
-
-22001 – 22500
-22501 – 23000
-23001 – 23500
-23501 – 24000
-
-20.2
-20.5
-20.7
-21.0
-
-19.1
-19.4
-19.7
-19.9
-
-Ausgabe 2018
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-Gilt auch für eingetragene Partnerschaften.
 2 Kinder
 
 3 Kinder
@@ -9560,6 +9499,10 @@ Gilt auch für eingetragene Partnerschaften.
 5 Kinder
 
 6 Kinder
+
+B0Y
+
+B1Y
 
 B2Y
 
@@ -9573,6 +9516,18 @@ B6Y
 
 CHF
 
+38
+
+Ausgabe 2019
+
+%
+
+CHF
+
+%
+
+CHF
+
 %
 
 CHF
@@ -9590,181 +9545,286 @@ CHF
 CHF
 
 %
+
+10001-10500
+10501-11000
+11001-11500
+11501-12000
+
+10.2
+10.7
+11.3
+11.7
+
+8.6
+9.1
+9.7
+10.2
 
 7.0
 7.6
-8.1
-8.6
+8.2
+8.7
 
 5.5
-6.0
+6.1
 6.7
-7.2
+7.3
 
 4.5
-4.9
+5.0
 5.4
-5.8
+5.9
 
 3.6
 4.0
-4.4
+4.5
 4.9
 
 2.7
-3.1
+3.2
 3.6
 4.0
 
+12001-12500
+12501-13000
+13001-13500
+13501-14000
+
+12.2
+12.7
+13.1
+13.6
+
+10.7
+11.2
+11.7
+12.2
+
 9.2
 9.7
-10.2
+10.3
 10.7
 
 7.8
 8.3
-8.8
+8.9
 9.4
 
 6.4
 7.0
 7.5
-8.0
+8.1
 
 5.3
 5.7
-6.2
+6.3
 6.8
 
 4.4
 4.8
-5.2
+5.3
 5.7
+
+14001-14500
+14501-15000
+15001-15500
+15501-16000
+
+14.1
+14.5
+15.1
+15.6
+
+12.6
+13.1
+13.6
+14.1
 
 11.2
 11.7
-12.1
-12.6
+12.2
+12.7
 
-9.8
-10.3
-10.8
-11.3
+9.9
+10.4
+10.9
+11.4
 
 8.6
-9.0
-9.5
-10.0
+9.1
+9.6
+10.1
 
 7.3
 7.8
-8.3
+8.4
 8.8
 
 6.1
 6.6
-7.1
-7.6
+7.2
+7.7
+
+16001-16500
+16501-17000
+17001-17500
+17501-18000
+
+16.1
+16.5
+17.0
+17.4
+
+14.6
+15.1
+15.6
+16.0
 
 13.1
-13.6
-14.1
-14.6
+13.7
+14.2
+14.7
 
 11.8
-12.2
-12.7
+12.3
+12.8
 13.3
 
-10.5
+10.6
 11.0
-11.4
-11.9
+11.5
+12.0
 
 9.3
 9.8
-10.2
-10.7
+10.3
+10.8
 
 8.1
 8.6
 9.1
-9.5
+9.6
 
-15.1
-15.5
-15.9
-16.3
+18001-18500
+18501-19000
+19001-19500
+19501-20000
+
+17.8
+18.1
+18.5
+18.8
+
+16.5
+16.9
+17.2
+17.6
+
+15.2
+15.6
+16.0
+16.4
 
 13.8
-14.2
-14.7
-15.1
+14.3
+14.8
+15.2
 
 12.5
 13.0
-13.4
-13.9
+13.5
+14.0
 
 11.2
-11.7
-12.2
-12.7
+11.8
+12.3
+12.8
 
-10.0
+10.1
 10.5
 11.0
-11.5
+11.6
 
-16.7
-17.0
-17.4
-17.7
+20001-20500
+20501-21000
+21001-21500
+21501-22000
 
-15.5
-15.9
-16.2
-16.6
+19.1
+19.4
+19.7
+20.0
 
-14.3
-14.7
-15.1
-15.5
-
-13.2
-13.6
-14.0
-14.4
-
-12.0
-12.4
-12.9
-13.3
-
-18.0
+17.9
 18.3
 18.6
 18.9
 
-16.9
-17.2
-17.6
-17.9
-
-15.8
-16.2
-16.5
 16.8
+17.1
+17.5
+17.8
 
+15.6
+16.0
+16.3
+16.7
+
+14.4
 14.8
 15.2
-15.5
-15.8
+15.6
 
+13.2
 13.7
 14.1
 14.5
-14.8
+
+12.0
+12.5
+13.0
+13.4
+
+22001-22500
+22501-23000
+23001-23500
+23501-24000
+
+20.3
+20.6
+20.8
+21.1
+
+19.2
+19.5
+19.8
+20.0
+
+18.1
+18.4
+18.7
+19.0
+
+17.0
+17.3
+17.7
+18.0
+
+15.9
+16.3
+16.6
+16.9
+
+14.9
+15.2
+15.6
+15.9
+
+13.8
+14.2
+14.6
+14.9
 
 39
 
@@ -9774,129 +9834,17 @@ BruttoMonatseinkommen
 sämtliche Zulagen wie Kinderzulagen
 und Nebenleistungen)
 
+Ausgabe 2019
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
 VERHEIRATETE
 Alleinverdiener
 0 Kinder
 
 1 Kind
 
-B0Y
-
-B1Y
-
-CHF
-
-40
-
-%
-
-CHF
-
-%
-
-24001 – 24500
-24501 – 25000
-25001 – 25500
-25501 – 26000
-
-21.2
-21.4
-21.6
-21.9
-
-20.2
-20.4
-20.7
-20.9
-
-26001 – 26500
-26501 – 27000
-27001 – 27500
-27501 – 28000
-
-22.1
-22.2
-22.4
-22.6
-
-21.1
-21.3
-21.5
-21.7
-
-28001 – 28500
-28501 – 29000
-29001 – 29500
-29501 – 30000
-
-22.8
-23.0
-23.1
-23.3
-
-21.9
-22.1
-22.3
-22.4
-
-30001 – 35000
-35001 – 40000
-40001 – 45000
-45001 – 50000
-
-24.0
-25.3
-26.2
-27.0
-
-23.3
-24.6
-25.6
-26.5
-
-50001 – 55000
-55001 – 60000
-60001 – 65000
-65001 – 70000
-
-27.6
-28.1
-28.5
-29.0
-
-27.1
-27.7
-28.1
-28.6
-
-70001 – 75000
-75001 – 80000
-80001 – 85000
-85001 – 90000
-
-29.3
-29.7
-29.9
-30.2
-
-29.0
-29.3
-29.6
-29.9
-
-90001 – 95000
-95001 – 100000
-
-30.3
-30.5
-
-30.1
-30.2
-
-Ausgabe 2018
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-Gilt auch für eingetragene Partnerschaften.
 2 Kinder
 
 3 Kinder
@@ -9906,6 +9854,10 @@ Gilt auch für eingetragene Partnerschaften.
 5 Kinder
 
 6 Kinder
+
+B0Y
+
+B1Y
 
 B2Y
 
@@ -9937,170 +9889,272 @@ CHF
 
 %
 
-19.2
-19.4
-19.7
-20.0
+CHF
 
-18.2
-18.5
-18.7
-19.0
+%
 
-17.2
-17.5
-17.8
-18.0
+CHF
 
-16.2
-16.5
-16.8
-17.1
+%
 
-15.2
-15.5
-15.8
-16.1
+24001-24500
+24501-25000
+25001-25500
+25501-26000
 
-20.2
-20.4
-20.6
+21.3
+21.5
+21.8
+22.0
+
+20.3
+20.5
 20.8
+21.0
 
 19.3
 19.5
-19.7
-20.0
+19.8
+20.1
 
 18.3
 18.6
 18.8
 19.1
 
-17.4
-17.7
-17.9
-18.2
-
-16.5
-16.7
-17.0
 17.3
+17.6
+17.8
+18.1
 
-21.0
+16.2
+16.6
+16.9
+17.2
+
+15.3
+15.6
+15.9
+16.2
+
+26001-26500
+26501-27000
+27001-27500
+27501-28000
+
+22.2
+22.4
+22.6
+22.7
+
 21.2
 21.4
 21.6
+21.8
 
-20.2
-20.4
-20.6
-20.8
+20.3
+20.5
+20.7
+21.0
 
-19.3
-19.5
+19.4
+19.6
 19.8
-20.0
+20.1
 
 18.4
 18.7
 18.9
-19.1
+19.2
 
-17.6
+17.5
 17.8
-18.1
+18.0
 18.3
 
-22.5
-23.9
-25.1
-25.9
+16.5
+16.8
+17.1
+17.4
 
-21.8
-23.3
-24.5
-25.4
+28001-28500
+28501-29000
+29001-29500
+29501-30000
 
-21.0
+22.9
+23.1
+23.2
+23.4
+
+22.0
+22.2
+22.4
 22.6
-23.9
-24.9
+
+21.2
+21.4
+21.5
+21.7
 
 20.3
-21.9
-23.3
-24.3
+20.5
+20.7
+20.9
 
-19.5
-21.2
-22.7
-23.8
+19.4
+19.6
+19.9
+20.1
 
+18.5
+18.8
+19.0
+19.2
+
+17.7
+17.9
+18.2
+18.4
+
+30001-35000
+35001-40000
+40001-45000
+45001-50000
+
+24.2
+25.4
+26.4
+27.1
+
+23.4
+24.7
+25.8
 26.6
-27.2
-27.7
-28.2
 
-26.2
-26.8
+22.6
+24.1
+25.2
+26.1
+
+21.9
+23.4
+24.6
+25.5
+
+21.1
+22.7
+24.0
+25.0
+
+20.4
+22.0
+23.4
+24.5
+
+19.6
+21.4
+22.8
+23.9
+
+50001-55000
+55001-60000
+60001-65000
+65001-70000
+
+27.7
+28.3
+28.7
+29.1
+
 27.3
 27.8
-
-25.7
-26.3
-26.9
-27.4
-
-25.2
-25.9
-26.5
-27.0
-
-24.7
-25.5
-26.1
-26.6
-
-28.6
-29.0
-29.3
-29.6
-
 28.3
 28.7
-29.0
-29.3
 
+26.8
+27.4
 27.9
 28.3
-28.7
-29.0
 
+26.3
+26.9
 27.5
-28.0
-28.4
-28.7
+27.9
 
-27.2
+25.8
+26.5
+27.1
 27.6
-28.1
-28.4
 
+25.3
+26.0
+26.7
+27.2
+
+24.8
+25.6
+26.2
+26.8
+
+70001-75000
+75001-80000
+80001-85000
+85001-90000
+
+29.5
+29.8
+30.1
+30.3
+
+29.1
+29.5
 29.8
 30.0
 
+28.8
+29.1
 29.5
-29.7
+29.8
 
+28.4
+28.8
 29.2
-29.4
+29.5
 
-29.0
+28.0
+28.5
+28.8
 29.2
 
-28.7
+27.7
+28.1
+28.5
 28.9
+
+27.3
+27.8
+28.2
+28.6
+
+90001-95000
+30.5
+30.2
+30.0
+29.7
+29.4
+29.1
+28.9
+95001-100000
+30.6
+30.4
+30.1
+29.9
+29.6
+29.3
+29.1
+
+40
 
 41
 
@@ -10110,28 +10164,74 @@ BruttoMonatseinkommen
 sämtliche Zulagen wie Kinderzulagen
 und Nebenleistungen)
 
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
 VERHEIRATETE
 Doppelverdiener
 0 Kinder
 
 1 Kind
 
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
 C0Y
 
 C1Y
+
+C2Y
+
+C3Y
+
+C4Y
+
+C5Y
+
+C6Y
 
 CHF
 
 42
 
+Ausgabe 2019
+
 %
 
 CHF
 
-0 – 250
-251 – 300
-301 – 350
-351 – 400
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+0-250
+251-300
+301-350
+351-400
 
 2
 2
@@ -10143,10 +10243,20 @@ CHF
 2
 2
 
-401 – 450
-451 – 500
-501 – 550
-551 – 600
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
 
 2
 2
@@ -10158,10 +10268,10 @@ CHF
 2
 2
 
-601 – 650
-651 – 700
-701 – 750
-751 – 800
+401-450
+451-500
+501-550
+551-600
 
 2
 2
@@ -10173,10 +10283,20 @@ CHF
 2
 2
 
-801 – 850
-851 – 900
-901 – 950
-951 – 1000
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
 
 2
 2
@@ -10188,10 +10308,10 @@ CHF
 2
 2
 
-1001 – 1050
-1051 – 1100
-1101 – 1150
-1151 – 1200
+601-650
+651-700
+701-750
+751-800
 
 2
 2
@@ -10203,10 +10323,115 @@ CHF
 2
 2
 
-1201 – 1250
-1251 – 1300
-1301 – 1350
-1351 – 1400
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+801-850
+851-900
+901-950
+951-1000
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1001-1050
+1051-1100
+1101-1150
+1151-1200
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1201-1250
+1251-1300
+1301-1350
+1351-1400
 
 2
 3
@@ -10222,10 +10447,35 @@ CHF
 2
 2
 
-1401 – 1450
-1451 – 1500
-1501 – 1550
-1551 – 1600
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1401-1450
+1451-1500
+1501-1550
+1551-1600
 
 12
 14
@@ -10242,15 +10492,57 @@ CHF
 3
 3
 
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+0.2
+0.2
+
 %
 
-0.2
-0.2
+43
 
-Ausgabe 2018
+CY
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+44
+
+Ausgabe 2019
 Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
 Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
 wird auch angewandt bei eingetragenen Partnerschaften.
+
+VERHEIRATETE
+Doppelverdiener
+0 Kinder
+
+1 Kind
+
 2 Kinder
 
 3 Kinder
@@ -10260,6 +10552,10 @@ wird auch angewandt bei eingetragenen Partnerschaften.
 5 Kinder
 
 6 Kinder
+
+C0Y
+
+C1Y
 
 C2Y
 
@@ -10289,223 +10585,20 @@ CHF
 
 CHF
 
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
 %
 
-43
-
-CY
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-44
-
-VERHEIRATETE
-Doppelverdiener
-0 Kinder
-
-1 Kind
-
-C0Y
-
-C1Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-1601 – 1650
-1651 – 1700
-1701 – 1750
-1751 – 1800
+1601-1650
+1651-1700
+1701-1750
+1751-1800
 
 21
-25
+26
 29
 31
 
 1.3
-1.5
+1.6
 1.7
 1.8
 
@@ -10519,10 +10612,35 @@ CHF
 0.3
 0.4
 
-1801 – 1850
-1851 – 1900
-1901 – 1950
-1951 – 2000
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1801-1850
+1851-1900
+1901-1950
+1951-2000
 
 34
 37
@@ -10544,10 +10662,35 @@ CHF
 0.9
 1.0
 
-2001 – 2050
-2051 – 2100
-2101 – 2150
-2151 – 2200
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2001-2050
+2051-2100
+2101-2150
+2151-2200
 
 48
 51
@@ -10559,20 +10702,50 @@ CHF
 2.6
 2.7
 
-20
+22
 24
 27
 30
 
-1.0
+1.1
 1.2
 1.3
 1.4
 
-2201 – 2250
-2251 – 2300
-2301 – 2350
-2351 – 2400
+4
+4
+6
+6
+
+0.2
+0.2
+0.3
+0.3
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2201-2250
+2251-2300
+2301-2350
+2351-2400
 
 66
 70
@@ -10593,203 +10766,6 @@ CHF
 1.6
 1.7
 1.9
-
-2401 – 2450
-2451 – 2500
-2501 – 2550
-2551 – 2600
-
-82
-86
-90
-95
-
-3.4
-3.5
-3.6
-3.7
-
-46
-49
-53
-56
-
-1.9
-2.0
-2.1
-2.2
-
-2601 – 2650
-2651 – 2700
-2701 – 2750
-2751 – 2800
-
-99
-104
-109
-113
-
-3.8
-3.9
-4.0
-4.1
-
-65
-69
-73
-74
-
-2.5
-2.6
-2.7
-2.7
-
-2801 – 2850
-2851 – 2900
-2901 – 2950
-2951 – 3000
-
-115
-120
-125
-130
-
-4.1
-4.2
-4.3
-4.4
-
-79
-83
-87
-92
-
-2.8
-2.9
-3.0
-3.1
-
-Ausgabe 2018
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-C2Y
-
-C3Y
-
-C4Y
-
-C5Y
-
-C6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-4
-4
-6
-6
-
-0.2
-0.2
-0.3
-0.3
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
 
 13
 15
@@ -10820,6 +10796,31 @@ CHF
 2
 2
 2
+
+2401-2450
+2451-2500
+2501-2550
+2551-2600
+
+82
+86
+90
+95
+
+3.4
+3.5
+3.6
+3.7
+
+48
+51
+55
+59
+
+2.0
+2.1
+2.2
+2.3
 
 21
 22
@@ -10855,12 +10856,37 @@ CHF
 2
 2
 
-31
+2601-2650
+2651-2700
+2701-2750
+2751-2800
+
+99
+104
+109
+113
+
+3.8
+3.9
+4.0
+4.1
+
+65
+69
+73
+77
+
+2.5
+2.6
+2.7
+2.8
+
+34
 34
 38
 44
 
-1.2
+1.3
 1.3
 1.4
 1.6
@@ -10889,6 +10915,31 @@ CHF
 2
 2
 2
+
+2801-2850
+2851-2900
+2901-2950
+2951-3000
+
+118
+120
+125
+130
+
+4.2
+4.2
+4.3
+4.4
+
+79
+83
+87
+92
+
+2.8
+2.9
+3.0
+3.1
 
 45
 48
@@ -10928,6 +10979,12 @@ CHF
 0.2
 0.2
 
+CHF
+
+%
+
+CHF
+
 %
 
 45
@@ -10940,203 +10997,17 @@ und Nebenleistungen)
 
 46
 
+Ausgabe 2019
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
 VERHEIRATETE
 Doppelverdiener
 0 Kinder
 
 1 Kind
 
-C0Y
-
-C1Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-3001 – 3050
-3051 – 3100
-3101 – 3150
-3151 – 3200
-
-136
-141
-150
-155
-
-4.5
-4.6
-4.8
-4.9
-
-96
-101
-106
-111
-
-3.2
-3.3
-3.4
-3.5
-
-3201 – 3250
-3251 – 3300
-3301 – 3350
-3351 – 3400
-
-161
-167
-172
-178
-
-5.0
-5.1
-5.2
-5.3
-
-116
-121
-123
-128
-
-3.6
-3.7
-3.7
-3.8
-
-3401 – 3450
-3451 – 3500
-3501 – 3550
-3551 – 3600
-
-184
-191
-197
-200
-
-5.4
-5.5
-5.6
-5.6
-
-133
-139
-144
-150
-
-3.9
-4.0
-4.1
-4.2
-
-3601 – 3650
-3651 – 3700
-3701 – 3750
-3751 – 3800
-
-206
-213
-219
-226
-
-5.7
-5.8
-5.9
-6.0
-
-155
-161
-167
-173
-
-4.3
-4.4
-4.5
-4.6
-
-3801 – 3850
-3851 – 3900
-3901 – 3950
-3951 – 4000
-
-233
-240
-247
-254
-
-6.1
-6.2
-6.3
-6.4
-
-175
-182
-188
-194
-
-4.6
-4.7
-4.8
-4.9
-
-4001 – 4050
-4051 – 4100
-4101 – 4150
-4151 – 4200
-
-261
-264
-272
-279
-
-6.5
-6.5
-6.6
-6.7
-
-197
-203
-210
-217
-
-4.9
-5.0
-5.1
-5.2
-
-4201 – 4250
-4251 – 4300
-4301 – 4350
-4351 – 4400
-
-287
-294
-302
-310
-
-6.8
-6.9
-7.0
-7.1
-
-223
-226
-233
-240
-
-5.3
-5.3
-5.4
-5.5
-
-Ausgabe 2018
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
 2 Kinder
 
 3 Kinder
@@ -11146,6 +11017,10 @@ wird auch angewandt bei eingetragenen Partnerschaften.
 5 Kinder
 
 6 Kinder
+
+C0Y
+
+C1Y
 
 C2Y
 
@@ -11177,6 +11052,39 @@ CHF
 
 %
 
+CHF
+
+%
+
+CHF
+
+%
+
+3001-3050
+3051-3100
+3101-3150
+3151-3200
+
+136
+141
+150
+155
+
+4.5
+4.6
+4.8
+4.9
+
+96
+101
+106
+111
+
+3.2
+3.3
+3.4
+3.5
+
 60
 67
 71
@@ -11187,15 +11095,15 @@ CHF
 2.3
 2.4
 
-30
+33
 33
 37
-38
+41
 
-1.0
+1.1
 1.1
 1.2
-1.2
+1.3
 
 6
 15
@@ -11226,6 +11134,31 @@ CHF
 0.1
 0.1
 0.1
+
+3201-3250
+3251-3300
+3301-3350
+3351-3400
+
+161
+167
+172
+178
+
+5.0
+5.1
+5.2
+5.3
+
+116
+121
+126
+128
+
+3.6
+3.7
+3.8
+3.8
 
 77
 81
@@ -11248,12 +11181,12 @@ CHF
 1.6
 
 19
-19
+22
 26
 27
 
 0.6
-0.6
+0.7
 0.8
 0.8
 
@@ -11276,6 +11209,31 @@ CHF
 0.1
 0.1
 0.1
+
+3401-3450
+3451-3500
+3501-3550
+3551-3600
+
+184
+191
+197
+203
+
+5.4
+5.5
+5.6
+5.7
+
+137
+139
+144
+150
+
+4.0
+4.0
+4.1
+4.2
 
 95
 100
@@ -11327,12 +11285,37 @@ CHF
 0.1
 0.1
 
-112
+3601-3650
+3651-3700
+3701-3750
+3751-3800
+
+206
+213
+219
+226
+
+5.7
+5.8
+5.9
+6.0
+
+155
+161
+167
+173
+
+4.3
+4.4
+4.5
+4.6
+
+116
 117
 122
 128
 
-3.1
+3.2
 3.2
 3.3
 3.4
@@ -11377,24 +11360,49 @@ CHF
 0.1
 0.1
 
+3801-3850
+3851-3900
+3901-3950
+3951-4000
+
+233
+240
+247
+254
+
+6.1
+6.2
+6.3
+6.4
+
+179
+182
+188
+194
+
+4.7
+4.7
+4.8
+4.9
+
 133
 139
 145
-147
+151
 
 3.5
 3.6
 3.7
-3.7
+3.8
 
 95
 100
-102
+105
 107
 
 2.5
 2.6
-2.6
+2.7
 2.7
 
 57
@@ -11427,34 +11435,59 @@ CHF
 0.4
 0.4
 
-152
+4001-4050
+4051-4100
+4101-4150
+4151-4200
+
+261
+268
+276
+283
+
+6.5
+6.6
+6.7
+6.8
+
+201
+203
+210
+217
+
+5.0
+5.0
+5.1
+5.2
+
+156
 158
 165
 171
 
-3.8
+3.9
 3.9
 4.0
 4.1
 
 112
 118
-119
+123
 125
 
 2.8
 2.9
-2.9
+3.0
 3.0
 
 76
 81
-82
+86
 87
 
 1.9
 2.0
-2.0
+2.1
 2.1
 
 44
@@ -11477,13 +11510,38 @@ CHF
 0.5
 0.6
 
+4201-4250
+4251-4300
+4301-4350
+4351-4400
+
+291
+294
+302
+310
+
+6.9
+6.9
+7.0
+7.1
+
+223
+230
+233
+240
+
+5.3
+5.4
+5.4
+5.5
+
 177
-179
+183
 185
 192
 
 4.2
-4.2
+4.3
 4.3
 4.4
 
@@ -11520,12 +11578,12 @@ CHF
 29
 29
 34
-35
+39
 
 0.7
 0.7
 0.8
-0.8
+0.9
 
 47
 
@@ -11537,203 +11595,17 @@ und Nebenleistungen)
 
 48
 
+Ausgabe 2019
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
 VERHEIRATETE
 Doppelverdiener
 0 Kinder
 
 1 Kind
 
-C0Y
-
-C1Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-4401 – 4450
-4451 – 4500
-4501 – 4550
-4551 – 4600
-
-318
-326
-334
-338
-
-7.2
-7.3
-7.4
-7.4
-
-247
-255
-262
-269
-
-5.6
-5.7
-5.8
-5.9
-
-4601 – 4650
-4651 – 4700
-4701 – 4750
-4751 – 4800
-
-346
-355
-363
-372
-
-7.5
-7.6
-7.7
-7.8
-
-277
-285
-292
-300
-
-6.0
-6.1
-6.2
-6.3
-
-4801 – 4850
-4851 – 4900
-4901 – 4950
-4951 – 5000
-
-381
-390
-398
-407
-
-7.9
-8.0
-8.1
-8.2
-
-308
-312
-320
-328
-
-6.4
-6.4
-6.5
-6.6
-
-5001 – 5050
-5051 – 5100
-5101 – 5150
-5151 – 5200
-
-417
-426
-430
-439
-
-8.3
-8.4
-8.4
-8.5
-
-336
-345
-353
-362
-
-6.7
-6.8
-6.9
-7.0
-
-5201 – 5250
-5251 – 5300
-5301 – 5350
-5351 – 5400
-
-449
-458
-468
-478
-
-8.6
-8.7
-8.8
-8.9
-
-370
-379
-388
-397
-
-7.1
-7.2
-7.3
-7.4
-
-5401 – 5450
-5451 – 5500
-5501 – 5550
-5551 – 5600
-
-482
-492
-497
-507
-
-8.9
-9.0
-9.0
-9.1
-
-401
-410
-419
-423
-
-7.4
-7.5
-7.6
-7.6
-
-5601 – 5650
-5651 – 5700
-5701 – 5750
-5751 – 5800
-
-517
-522
-532
-537
-
-9.2
-9.2
-9.3
-9.3
-
-433
-442
-446
-456
-
-7.7
-7.8
-7.8
-7.9
-
-Ausgabe 2018
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
 2 Kinder
 
 3 Kinder
@@ -11743,6 +11615,10 @@ wird auch angewandt bei eingetragenen Partnerschaften.
 5 Kinder
 
 6 Kinder
+
+C0Y
+
+C1Y
 
 C2Y
 
@@ -11774,6 +11650,39 @@ CHF
 
 %
 
+CHF
+
+%
+
+CHF
+
+%
+
+4401-4450
+4451-4500
+4501-4550
+4551-4600
+
+318
+326
+334
+343
+
+7.2
+7.3
+7.4
+7.5
+
+247
+255
+262
+269
+
+5.6
+5.7
+5.8
+5.9
+
 199
 201
 208
@@ -11784,12 +11693,12 @@ CHF
 4.6
 4.7
 
-150
+154
 156
 162
 169
 
-3.4
+3.5
 3.5
 3.6
 3.7
@@ -11824,35 +11733,60 @@ CHF
 1.1
 1.1
 
+4601-4650
+4651-4700
+4701-4750
+4751-4800
+
+351
+359
+368
+377
+
+7.6
+7.7
+7.8
+7.9
+
+277
+285
+292
+300
+
+6.0
+6.1
+6.2
+6.3
+
 222
-224
+229
 231
 238
 
 4.8
-4.8
+4.9
 4.9
 5.0
 
 175
-177
+182
 184
 191
 
 3.8
-3.8
+3.9
 3.9
 4.0
 
 129
 135
 141
-143
+148
 
 2.8
 2.9
 3.0
-3.0
+3.1
 
 92
 98
@@ -11874,22 +11808,47 @@ CHF
 1.4
 1.5
 
+4801-4850
+4851-4900
+4901-4950
+4951-5000
+
+381
+390
+398
+407
+
+7.9
+8.0
+8.1
+8.2
+
+308
+316
+325
+333
+
+6.4
+6.5
+6.6
+6.7
+
 246
-248
+253
 256
 263
 
 5.1
-5.1
+5.2
 5.2
 5.3
 
-193
+197
 199
 206
 213
 
-4.0
+4.1
 4.1
 4.2
 4.3
@@ -11905,12 +11864,12 @@ CHF
 3.4
 
 110
-112
+117
 118
 124
 
 2.3
-2.3
+2.4
 2.4
 2.5
 
@@ -11924,22 +11883,47 @@ CHF
 1.7
 1.7
 
+5001-5050
+5051-5100
+5101-5150
+5151-5200
+
+417
+426
+435
+445
+
+8.3
+8.4
+8.5
+8.6
+
+336
+345
+353
+362
+
+6.7
+6.8
+6.9
+7.0
+
 271
-274
+279
 281
 289
 
 5.4
-5.4
+5.5
 5.5
 5.6
 
-216
+221
 223
 230
 238
 
-4.3
+4.4
 4.4
 4.5
 4.6
@@ -11947,12 +11931,12 @@ CHF
 170
 177
 184
-186
+191
 
 3.4
 3.5
 3.6
-3.6
+3.7
 
 125
 131
@@ -11974,34 +11958,59 @@ CHF
 1.9
 2.0
 
-292
-300
-308
+5201-5250
+5251-5300
+5301-5350
+5351-5400
+
+454
+458
+468
+478
+
+8.7
+8.7
+8.8
+8.9
+
+370
+379
+388
+397
+
+7.1
+7.2
+7.3
+7.4
+
+297
+305
+314
 317
 
-5.6
 5.7
 5.8
 5.9
+5.9
 
-240
+245
 247
 255
 263
 
-4.6
+4.7
 4.7
 4.8
 4.9
 
 193
 200
-202
+207
 209
 
 3.7
 3.8
-3.8
+3.9
 3.9
 
 151
@@ -12024,6 +12033,31 @@ CHF
 2.2
 2.3
 
+5401-5450
+5451-5500
+5501-5550
+5551-5600
+
+488
+492
+502
+507
+
+9.0
+9.0
+9.1
+9.1
+
+406
+410
+419
+429
+
+7.5
+7.5
+7.6
+7.7
+
 325
 333
 337
@@ -12034,12 +12068,12 @@ CHF
 6.1
 6.2
 
-265
+271
 273
 276
 284
 
-4.9
+5.0
 5.0
 5.0
 5.1
@@ -12047,21 +12081,21 @@ CHF
 217
 219
 226
-228
+234
 
 4.0
 4.0
 4.1
-4.1
+4.2
 
-168
+173
 175
-176
+182
 183
 
-3.1
 3.2
 3.2
+3.3
 3.3
 
 124
@@ -12074,24 +12108,49 @@ CHF
 2.4
 2.5
 
+5601-5650
+5651-5700
+5701-5750
+5751-5800
+
+517
+527
+532
+542
+
+9.2
+9.3
+9.3
+9.4
+
+433
+442
+452
+456
+
+7.7
+7.8
+7.9
+7.9
+
 354
-357
+363
 366
 375
 
 6.3
-6.3
+6.4
 6.4
 6.5
 
-286
+292
 295
-297
+303
 306
 
-5.1
 5.2
 5.2
+5.3
 5.3
 
 236
@@ -12114,12 +12173,12 @@ CHF
 3.5
 3.5
 
-140
+146
 147
 154
 155
 
-2.5
+2.6
 2.6
 2.7
 2.7
@@ -12134,203 +12193,17 @@ und Nebenleistungen)
 
 50
 
+Ausgabe 2019
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
 VERHEIRATETE
 Doppelverdiener
 0 Kinder
 
 1 Kind
 
-C0Y
-
-C1Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-5801 – 5850
-5851 – 5900
-5901 – 5950
-5951 – 6000
-
-547
-558
-562
-573
-
-9.4
-9.5
-9.5
-9.6
-
-466
-470
-479
-483
-
-8.0
-8.0
-8.1
-8.1
-
-6001 – 6050
-6051 – 6100
-6101 – 6150
-6151 – 6200
-
-578
-589
-594
-605
-
-9.6
-9.7
-9.7
-9.8
-
-494
-504
-508
-518
-
-8.2
-8.3
-8.3
-8.4
-
-6201 – 6250
-6251 – 6300
-6301 – 6350
-6351 – 6400
-
-610
-621
-632
-637
-
-9.8
-9.9
-10.0
-10.0
-
-522
-533
-543
-548
-
-8.4
-8.5
-8.6
-8.6
-
-6401 – 6450
-6451 – 6500
-6501 – 6550
-6551 – 6600
-
-648
-653
-665
-670
-
-10.1
-10.1
-10.2
-10.2
-
-558
-563
-574
-585
-
-8.7
-8.7
-8.8
-8.9
-
-6601 – 6650
-6651 – 6700
-6701 – 6750
-6751 – 6800
-
-682
-687
-699
-711
-
-10.3
-10.3
-10.4
-10.5
-
-589
-600
-605
-616
-
-8.9
-9.0
-9.0
-9.1
-
-6801 – 6850
-6851 – 6900
-6901 – 6950
-6951 – 7000
-
-716
-728
-734
-746
-
-10.5
-10.6
-10.6
-10.7
-
-627
-632
-644
-648
-
-9.2
-9.2
-9.3
-9.3
-
-7001 – 7050
-7051 – 7100
-7101 – 7150
-7151 – 7200
-
-751
-764
-769
-782
-
-10.7
-10.8
-10.8
-10.9
-
-660
-665
-676
-681
-
-9.4
-9.4
-9.5
-9.5
-
-Ausgabe 2018
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
 2 Kinder
 
 3 Kinder
@@ -12340,6 +12213,10 @@ wird auch angewandt bei eingetragenen Partnerschaften.
 5 Kinder
 
 6 Kinder
+
+C0Y
+
+C1Y
 
 C2Y
 
@@ -12371,13 +12248,46 @@ CHF
 
 %
 
+CHF
+
+%
+
+CHF
+
+%
+
+5801-5850
+5851-5900
+5901-5950
+5951-6000
+
+547
+558
+568
+573
+
+9.4
+9.5
+9.6
+9.6
+
+466
+475
+479
+489
+
+8.0
+8.1
+8.1
+8.2
+
 384
-387
+393
 396
 406
 
 6.6
-6.6
+6.7
 6.7
 6.8
 
@@ -12391,12 +12301,12 @@ CHF
 5.5
 5.5
 
-256
+262
 264
 272
 274
 
-4.4
+4.5
 4.5
 4.6
 4.6
@@ -12414,22 +12324,47 @@ CHF
 163
 164
 171
-173
+179
 
 2.8
 2.8
 2.9
-2.9
+3.0
 
-409
+6001-6050
+6051-6100
+6101-6150
+6151-6200
+
+584
+589
+600
+605
+
+9.7
+9.7
+9.8
+9.8
+
+494
+504
+514
+518
+
+8.2
+8.3
+8.4
+8.4
+
+415
 419
 428
-432
+438
 
-6.8
+6.9
 6.9
 7.0
-7.0
+7.1
 
 337
 340
@@ -12442,24 +12377,24 @@ CHF
 5.7
 
 283
-285
+291
 294
-296
+302
 
 4.7
-4.7
 4.8
 4.8
+4.9
 
 228
-230
+236
 238
-240
+247
 
 3.8
-3.8
 3.9
 3.9
+4.0
 
 180
 188
@@ -12471,35 +12406,60 @@ CHF
 3.1
 3.2
 
+6201-6250
+6251-6300
+6301-6350
+6351-6400
+
+616
+627
+632
+643
+
+9.9
+10.0
+10.0
+10.1
+
+529
+539
+543
+554
+
+8.5
+8.6
+8.6
+8.7
+
 441
 451
-455
+461
 465
 
 7.1
 7.2
-7.2
+7.3
 7.3
 
 361
-363
+370
 373
 382
 
 5.8
-5.8
+5.9
 5.9
 6.0
 
 305
-307
+313
 316
-318
+325
 
 4.9
-4.9
 5.0
 5.0
+5.1
 
 249
 257
@@ -12521,15 +12481,40 @@ CHF
 3.3
 3.4
 
+6401-6450
+6451-6500
+6501-6550
+6551-6600
+
+648
+660
+665
+677
+
+10.1
+10.2
+10.2
+10.3
+
+558
+569
+580
+585
+
+8.7
+8.8
+8.9
+8.9
+
 475
-479
+485
 489
-493
+499
 
 7.4
-7.4
 7.5
 7.5
+7.6
 
 391
 394
@@ -12542,62 +12527,87 @@ CHF
 6.3
 
 327
-330
+336
 339
 348
 
 5.1
-5.1
+5.2
 5.2
 5.3
 
-269
+276
 278
 287
 289
 
-4.2
+4.3
 4.3
 4.4
 4.4
 
 218
 226
-228
+234
 236
 
 3.4
 3.5
-3.5
 3.6
+3.6
+
+6601-6650
+6651-6700
+6701-6750
+6751-6800
+
+682
+694
+699
+711
+
+10.3
+10.4
+10.4
+10.5
+
+596
+600
+611
+616
+
+9.0
+9.0
+9.1
+9.1
 
 503
 513
-517
+524
 528
 
 7.6
 7.7
-7.7
+7.8
 7.8
 
-417
+424
 427
-430
-440
+437
+447
 
-6.3
 6.4
 6.4
 6.5
+6.6
 
 351
-353
+360
 363
 372
 
 5.3
-5.3
+5.4
 5.4
 5.5
 
@@ -12611,85 +12621,135 @@ CHF
 4.6
 4.6
 
-238
+245
 246
 248
 257
 
-3.6
+3.7
 3.7
 3.7
 3.8
 
+6801-6850
+6851-6900
+6901-6950
+6951-7000
+
+723
+728
+740
+746
+
+10.6
+10.6
+10.7
+10.7
+
+627
+639
+644
+655
+
+9.2
+9.3
+9.3
+9.4
+
 539
-543
+550
 554
-558
+564
 
 7.9
-7.9
 8.0
 8.0
+8.1
 
 450
-453
+460
 463
 474
 
 6.6
-6.6
+6.7
 6.7
 6.8
 
 375
-378
+385
 387
 397
 
 5.5
-5.5
+5.6
 5.6
 5.7
 
 320
 323
 332
-334
+341
 
 4.7
 4.7
 4.8
-4.8
+4.9
 
-259
+266
 268
-270
+277
 279
 
-3.8
 3.9
 3.9
 4.0
+4.0
+
+7001-7050
+7051-7100
+7101-7150
+7151-7200
+
+758
+764
+776
+782
+
+10.8
+10.8
+10.9
+10.9
+
+660
+672
+676
+688
+
+9.4
+9.5
+9.5
+9.6
 
 569
 580
-584
+591
 595
 
 8.1
 8.2
-8.2
+8.3
 8.3
 
 484
 488
 498
-502
+509
 
 6.9
 6.9
 7.0
-7.0
+7.1
 
 400
 410
@@ -12702,14 +12762,14 @@ CHF
 5.9
 
 344
-346
+353
 356
-358
+365
 
 4.9
-4.9
 5.0
 5.0
+5.1
 
 288
 290
@@ -12731,203 +12791,17 @@ und Nebenleistungen)
 
 52
 
+Ausgabe 2019
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
 VERHEIRATETE
 Doppelverdiener
 0 Kinder
 
 1 Kind
 
-C0Y
-
-C1Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-7201 – 7250
-7251 – 7300
-7301 – 7350
-7351 – 7400
-
-787
-800
-805
-818
-
-10.9
-11.0
-11.0
-11.1
-
-693
-705
-710
-722
-
-9.6
-9.7
-9.7
-9.8
-
-7401 – 7450
-7451 – 7500
-7501 – 7550
-7551 – 7600
-
-824
-837
-842
-848
-
-11.1
-11.2
-11.2
-11.2
-
-727
-740
-744
-757
-
-9.8
-9.9
-9.9
-10.0
-
-7601 – 7650
-7651 – 7700
-7701 – 7750
-7751 – 7800
-
-861
-867
-880
-886
-
-11.3
-11.3
-11.4
-11.4
-
-762
-775
-787
-793
-
-10.0
-10.1
-10.2
-10.2
-
-7801 – 7850
-7851 – 7900
-7901 – 7950
-7951 – 8000
-
-899
-905
-919
-925
-
-11.5
-11.5
-11.6
-11.6
-
-798
-811
-824
-829
-
-10.2
-10.3
-10.4
-10.4
-
-8001 – 8050
-8051 – 8100
-8101 – 8150
-8151 – 8200
-
-938
-944
-958
-964
-
-11.7
-11.7
-11.8
-11.8
-
-834
-847
-861
-866
-
-10.4
-10.5
-10.6
-10.6
-
-8201 – 8250
-8251 – 8300
-8301 – 8350
-8351 – 8400
-
-978
-984
-999
-1005
-
-11.9
-11.9
-12.0
-12.0
-
-871
-885
-890
-904
-
-10.6
-10.7
-10.7
-10.8
-
-8401 – 8450
-8451 – 8500
-8501 – 8550
-8551 – 8600
-
-1019
-1025
-1040
-1046
-
-12.1
-12.1
-12.2
-12.2
-
-909
-923
-929
-943
-
-10.8
-10.9
-10.9
-11.0
-
-Ausgabe 2018
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
 2 Kinder
 
 3 Kinder
@@ -12937,6 +12811,10 @@ wird auch angewandt bei eingetragenen Partnerschaften.
 5 Kinder
 
 6 Kinder
+
+C0Y
+
+C1Y
 
 C2Y
 
@@ -12968,43 +12846,76 @@ CHF
 
 %
 
-599
+CHF
+
+%
+
+CHF
+
+%
+
+7201-7250
+7251-7300
+7301-7350
+7351-7400
+
+794
+800
+813
+818
+
+11.0
+11.0
+11.1
+11.1
+
+700
+705
+717
+722
+
+9.7
+9.7
+9.8
+9.8
+
+606
 611
-615
+622
 626
 
-8.3
 8.4
 8.4
+8.5
 8.5
 
 512
 523
-527
+534
 538
 
 7.1
 7.2
-7.2
+7.3
 7.3
 
-426
+433
 436
-439
+446
 449
 
-5.9
 6.0
 6.0
 6.1
+6.1
 
 368
-371
+378
 380
 383
 
 5.1
-5.1
+5.2
 5.2
 5.2
 
@@ -13018,35 +12929,60 @@ CHF
 4.4
 4.4
 
+7401-7450
+7451-7500
+7501-7550
+7551-7600
+
+831
+837
+850
+855
+
+11.2
+11.2
+11.3
+11.3
+
+735
+740
+752
+757
+
+9.9
+9.9
+10.0
+10.0
+
 638
-642
+650
 654
-659
+666
 
 8.6
-8.6
 8.7
 8.7
+8.8
 
 549
-553
+560
 564
-568
+575
 
-7.4
 7.4
 7.5
 7.5
+7.6
 
-452
-463
+460
+470
 474
-477
+484
 
-6.1
 6.2
 6.3
 6.3
+6.4
 
 393
 396
@@ -13059,23 +12995,48 @@ CHF
 5.4
 
 334
-336
+343
 346
-348
+356
 
 4.5
-4.5
 4.6
 4.6
+4.7
+
+7601-7650
+7651-7700
+7701-7750
+7751-7800
+
+869
+874
+888
+894
+
+11.4
+11.4
+11.5
+11.5
+
+770
+782
+787
+800
+
+10.1
+10.2
+10.2
+10.3
 
 671
 683
-687
+695
 699
 
 8.8
 8.9
-8.9
+9.0
 9.0
 
 579
@@ -13090,12 +13051,12 @@ CHF
 
 488
 498
-502
+509
 513
 
 6.4
 6.5
-6.5
+6.6
 6.6
 
 419
@@ -13109,104 +13070,154 @@ CHF
 5.6
 
 358
-360
+368
 370
-373
+380
 
-4.7
 4.7
 4.8
 4.8
+4.9
 
-704
+7801-7850
+7851-7900
+7901-7950
+7951-8000
+
+899
+913
+927
+933
+
+11.5
+11.6
+11.7
+11.7
+
+805
+819
+824
+837
+
+10.3
+10.4
+10.4
+10.5
+
+712
 716
-721
+729
 733
 
-9.0
 9.1
 9.1
 9.2
+9.2
 
-610
+618
 622
-626
+634
 638
 
-7.8
 7.9
 7.9
 8.0
+8.0
 
 524
-527
+535
 538
-542
+550
 
 6.7
-6.7
 6.8
 6.8
+6.9
 
 446
-448
+456
 459
-462
+470
 
 5.7
-5.7
 5.8
 5.8
+5.9
 
 383
-385
+393
 396
 398
 
 4.9
-4.9
+5.0
 5.0
 5.0
 
-738
+8001-8050
+8051-8100
+8101-8150
+8151-8200
+
+938
+952
+966
+972
+
+11.7
+11.8
+11.9
+11.9
+
+842
+855
+861
+874
+
+10.5
+10.6
+10.6
+10.7
+
+746
 750
 763
-768
+776
 
-9.2
+9.3
 9.3
 9.4
-9.4
+9.5
 
 650
 654
 666
-670
+678
 
 8.1
 8.1
 8.2
-8.2
+8.3
 
 553
 565
-568
+576
 580
 
 6.9
 7.0
-7.0
+7.1
 7.1
 
 473
 476
 487
-490
+498
 
 5.9
 5.9
 6.0
-6.0
+6.1
 
 409
 411
@@ -13218,104 +13229,154 @@ CHF
 5.2
 5.2
 
+8201-8250
+8251-8300
+8301-8350
+8351-8400
+
+978
+993
+999
+1013
+
+11.9
+12.0
+12.0
+12.1
+
+880
+893
+899
+912
+
+10.7
+10.8
+10.8
+10.9
+
 781
-786
+794
 799
-804
+812
 
 9.5
-9.5
 9.6
 9.6
+9.7
 
 682
-686
+695
 699
 711
 
 8.3
-8.3
+8.4
 8.4
 8.5
 
-583
+592
 595
 607
-611
+619
 
-7.1
+7.2
 7.2
 7.3
-7.3
+7.4
 
 501
 504
 516
-519
+527
 
 6.1
 6.1
 6.2
-6.2
+6.3
 
-427
+435
 438
-441
+449
 452
 
-5.2
 5.3
 5.3
 5.4
+5.4
+
+8401-8450
+8451-8500
+8501-8550
+8551-8600
+
+1019
+1033
+1040
+1054
+
+12.1
+12.2
+12.2
+12.3
+
+918
+932
+937
+951
+
+10.9
+11.0
+11.0
+11.1
 
 817
-822
+830
 835
-840
+848
 
-9.7
 9.7
 9.8
 9.8
+9.9
 
-716
+724
 728
-733
+741
 746
 
-8.5
 8.6
 8.6
 8.7
+8.7
 
 623
-627
+635
 639
 651
 
 7.4
-7.4
+7.5
 7.5
 7.6
 
 530
-533
+542
 545
 557
 
 6.3
-6.3
+6.4
 6.4
 6.5
 
-454
+463
 466
-468
+477
 480
 
-5.4
 5.5
 5.5
+5.6
 5.6
 
 53
@@ -13328,203 +13389,17 @@ und Nebenleistungen)
 
 54
 
+Ausgabe 2019
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
 VERHEIRATETE
 Doppelverdiener
 0 Kinder
 
 1 Kind
 
-C0Y
-
-C1Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-8601 – 8650
-8651 – 8700
-8701 – 8750
-8751 – 8800
-
-1060
-1067
-1073
-1088
-
-12.3
-12.3
-12.3
-12.4
-
-948
-962
-968
-982
-
-11.0
-11.1
-11.1
-11.2
-
-8801 – 8850
-8851 – 8900
-8901 – 8950
-8951 – 9000
-
-1094
-1109
-1115
-1130
-
-12.4
-12.5
-12.5
-12.6
-
-988
-1002
-1008
-1023
-
-11.2
-11.3
-11.3
-11.4
-
-9001 – 9050
-9051 – 9100
-9101 – 9150
-9151 – 9200
-
-1137
-1152
-1158
-1174
-
-12.6
-12.7
-12.7
-12.8
-
-1028
-1043
-1049
-1064
-
-11.4
-11.5
-11.5
-11.6
-
-9201 – 9250
-9251 – 9300
-9301 – 9350
-9351 – 9400
-
-1180
-1196
-1202
-1209
-
-12.8
-12.9
-12.9
-12.9
-
-1070
-1085
-1091
-1106
-
-11.6
-11.7
-11.7
-11.8
-
-9401 – 9450
-9451 – 9500
-9501 – 9550
-9551 – 9600
-
-1225
-1231
-1247
-1254
-
-13.0
-13.0
-13.1
-13.1
-
-1112
-1127
-1133
-1149
-
-11.8
-11.9
-11.9
-12.0
-
-9601 – 9650
-9651 – 9700
-9701 – 9750
-9751 – 9800
-
-1260
-1277
-1283
-1300
-
-13.1
-13.2
-13.2
-13.3
-
-1155
-1161
-1176
-1182
-
-12.0
-12.0
-12.1
-12.1
-
-9801 – 9850
-9851 – 9900
-9901 – 9950
-9951 – 10000
-
-1306
-1323
-1329
-1346
-
-13.3
-13.4
-13.4
-13.5
-
-1198
-1204
-1220
-1226
-
-12.2
-12.2
-12.3
-12.3
-
-Ausgabe 2018
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
 2 Kinder
 
 3 Kinder
@@ -13534,6 +13409,10 @@ wird auch angewandt bei eingetragenen Partnerschaften.
 5 Kinder
 
 6 Kinder
+
+C0Y
+
+C1Y
 
 C2Y
 
@@ -13565,355 +13444,538 @@ CHF
 
 %
 
+CHF
+
+%
+
+CHF
+
+%
+
+8601-8650
+8651-8700
+8701-8750
+8751-8800
+
+1060
+1075
+1081
+1096
+
+12.3
+12.4
+12.4
+12.5
+
+957
+971
+977
+982
+
+11.1
+11.2
+11.2
+11.2
+
 853
-858
+867
 872
-877
+886
 
-9.9
 9.9
 10.0
 10.0
+10.1
 
-750
+759
 763
-767
+776
 780
 
-8.7
 8.8
 8.8
+8.9
 8.9
 
 655
 667
-671
+680
 684
 
 7.6
 7.7
-7.7
+7.8
 7.8
 
-560
+569
 572
-575
+584
 587
 
-6.5
 6.6
 6.6
 6.7
+6.7
 
-483
+491
 494
-497
+506
 508
 
-5.6
 5.7
 5.7
 5.8
+5.8
+
+8801-8850
+8851-8900
+8901-8950
+8951-9000
+
+1103
+1118
+1124
+1130
+
+12.5
+12.6
+12.6
+12.6
+
+997
+1011
+1017
+1023
+
+11.3
+11.4
+11.4
+11.4
 
 891
-896
+905
 910
-915
+924
 
 10.1
-10.1
 10.2
 10.2
+10.3
 
 794
-798
+807
 812
-816
+825
 
-9.0
 9.0
 9.1
 9.1
+9.2
 
-688
+697
 701
-705
+714
 718
 
-7.8
 7.9
 7.9
 8.0
+8.0
 
 600
-603
+612
 615
-619
+628
 
-6.8
 6.8
 6.9
 6.9
+7.0
 
-511
+520
 523
-526
+535
 538
 
-5.8
 5.9
 5.9
 6.0
+6.0
+
+9001-9050
+9051-9100
+9101-9150
+9151-9200
+
+1146
+1152
+1168
+1174
+
+12.7
+12.7
+12.8
+12.8
+
+1037
+1052
+1058
+1064
+
+11.5
+11.6
+11.6
+11.6
 
 929
-934
+943
 949
-954
+963
 
 10.3
-10.3
 10.4
 10.4
+10.5
 
 830
-834
+843
 848
-853
+862
 
 9.2
-9.2
 9.3
 9.3
+9.4
 
 731
-735
+744
 748
-752
+761
 
 8.1
-8.1
 8.2
 8.2
+8.3
 
 631
-635
+644
 647
 660
 
 7.0
-7.0
+7.1
 7.1
 7.2
 
-541
+550
 553
-556
+565
 568
 
-6.0
 6.1
 6.1
 6.2
+6.2
+
+9201-9250
+9251-9300
+9301-9350
+9351-9400
+
+1190
+1196
+1212
+1218
+
+12.9
+12.9
+13.0
+13.0
+
+1079
+1085
+1100
+1106
+
+11.7
+11.7
+11.8
+11.8
 
 968
-973
+983
 988
-993
+1003
 
 10.5
-10.5
 10.6
 10.6
+10.7
 
 867
-871
+881
 885
-890
+900
 
 9.4
-9.4
 9.5
 9.5
+9.6
 
 765
-769
+779
 783
 796
 
 8.3
-8.3
+8.4
 8.4
 8.5
 
 664
 677
-680
+690
 693
 
 7.2
 7.3
-7.3
+7.4
 7.4
 
 571
 584
 587
-590
+600
 
 6.2
 6.3
 6.3
-6.3
+6.4
+
+9401-9450
+9451-9500
+9501-9550
+9551-9600
+
+1225
+1241
+1247
+1263
+
+13.0
+13.1
+13.1
+13.2
+
+1121
+1127
+1143
+1149
+
+11.9
+11.9
+12.0
+12.0
 
 1008
-1013
+1023
 1028
-1034
+1043
 
 10.7
-10.7
 10.8
 10.8
+10.9
 
 904
-909
+919
 923
-928
+938
 
 9.6
-9.6
 9.7
 9.7
+9.8
 
 801
 814
-819
+828
 833
 
 8.5
 8.6
-8.6
+8.7
 8.7
 
-697
+706
 710
 723
 727
 
-7.4
+7.5
 7.5
 7.6
 7.6
 
 603
 615
-619
+628
 631
 
 6.4
 6.5
-6.5
+6.6
 6.6
 
+9601-9650
+9651-9700
+9701-9750
+9751-9800
+
+1270
+1286
+1293
+1309
+
+13.2
+13.3
+13.3
+13.4
+
+1164
+1170
+1186
+1192
+
+12.1
+12.1
+12.2
+12.2
+
 1049
-1054
+1064
 1069
-1075
+1085
 
 10.9
-10.9
 11.0
 11.0
+11.1
 
 943
-948
+957
 962
-967
+977
 
-9.8
 9.8
 9.9
 9.9
+10.0
 
-837
+847
 851
-855
+865
 869
 
-8.7
 8.8
 8.8
+8.9
 8.9
 
 741
-744
+754
 758
-762
+772
 
-7.7
 7.7
 7.8
 7.8
+7.9
 
-635
+644
 648
 661
-664
+674
 
-6.6
+6.7
 6.7
 6.8
-6.8
+6.9
+
+9801-9850
+9851-9900
+9901-9950
+9951-10000
+
+1316
+1323
+1339
+1346
+
+13.4
+13.4
+13.5
+13.5
+
+1208
+1214
+1220
+1236
+
+12.3
+12.3
+12.3
+12.4
 
 1090
-1096
+1106
 1111
-1117
+1127
 
 11.1
-11.1
 11.2
 11.2
+11.3
 
 982
-987
+997
 1002
-1007
+1017
 
-10.0
 10.0
 10.1
 10.1
+10.2
 
-874
+884
 888
-893
+903
 907
 
-8.9
 9.0
 9.0
 9.1
+9.1
 
 776
-780
+790
 794
 807
 
 7.9
-7.9
+8.0
 8.0
 8.1
 
 677
-681
+691
 694
-698
+708
 
 6.9
-6.9
 7.0
 7.0
+7.1
 
 55
 
@@ -13923,135 +13985,16 @@ BruttoMonatseinkommen
 sämtliche Zulagen wie Kinderzulagen
 und Nebenleistungen)
 
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
 VERHEIRATETE
 Doppelverdiener
 0 Kinder
 
 1 Kind
 
-C0Y
-
-C1Y
-
-CHF
-
-56
-
-%
-
-CHF
-
-%
-
-10001 – 10500
-10501 – 11000
-11001 – 11500
-11501 – 12000
-
-13.7
-14.1
-14.6
-15.1
-
-12.6
-13.0
-13.5
-13.9
-
-12001 – 12500
-12501 – 13000
-13001 – 13500
-13501 – 14000
-
-15.5
-16.0
-16.5
-16.9
-
-14.4
-14.9
-15.4
-15.9
-
-14001 – 14500
-14501 – 15000
-15001 – 15500
-15501 – 16000
-
-17.3
-17.7
-18.0
-18.4
-
-16.3
-16.7
-17.1
-17.5
-
-16001 – 16500
-16501 – 17000
-17001 – 17500
-17501 – 18000
-
-18.7
-19.0
-19.4
-19.7
-
-17.8
-18.2
-18.5
-18.8
-
-18001 – 18500
-18501 – 19000
-19001 – 19500
-19501 – 20000
-
-19.9
-20.2
-20.5
-20.7
-
-19.1
-19.4
-19.7
-20.0
-
-20001 – 20500
-20501 – 21000
-21001 – 21500
-21501 – 22000
-
-21.0
-21.2
-21.4
-21.6
-
-20.3
-20.5
-20.8
-21.0
-
-22001 – 22500
-22501 – 23000
-23001 – 23500
-23501 – 24000
-
-21.9
-22.1
-22.2
-22.4
-
-21.2
-21.4
-21.6
-21.8
-
-Ausgabe 2018
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
 2 Kinder
 
 3 Kinder
@@ -14061,6 +14004,10 @@ wird auch angewandt bei eingetragenen Partnerschaften.
 5 Kinder
 
 6 Kinder
+
+C0Y
+
+C1Y
 
 C2Y
 
@@ -14074,6 +14021,18 @@ C6Y
 
 CHF
 
+56
+
+Ausgabe 2019
+
+%
+
+CHF
+
+%
+
+CHF
+
 %
 
 CHF
@@ -14091,10 +14050,75 @@ CHF
 CHF
 
 %
+
+10001-10500
+10501-11000
+11001-11500
+11501-12000
+
+13.8
+14.2
+14.7
+15.1
+
+12.6
+13.1
+13.5
+14.0
 
 11.5
+12.0
+12.5
+12.9
+
+10.5
+10.9
+11.4
 11.9
-12.4
+
+9.4
+9.9
+10.4
+10.9
+
+8.4
+8.9
+9.4
+9.9
+
+7.4
+7.9
+8.4
+8.9
+
+12001-12500
+12501-13000
+13001-13500
+13501-14000
+
+15.6
+16.1
+16.6
+17.0
+
+14.5
+15.0
+15.5
+16.0
+
+13.4
+13.9
+14.4
+14.9
+
+12.3
+12.8
+13.3
+13.8
+
+11.3
+11.8
+12.3
 12.8
 
 10.4
@@ -14104,168 +14128,208 @@ CHF
 
 9.4
 9.9
-10.3
-10.8
-
-8.3
-8.9
-9.3
-9.8
-
-7.3
-7.9
-8.4
-8.9
-
-13.3
-13.8
-14.3
-14.8
-
-12.3
-12.8
-13.3
-13.7
-
-11.3
-11.8
-12.2
-12.7
-
-10.3
-10.8
-11.3
-11.8
-
-9.4
-9.9
 10.4
-10.8
+10.9
 
-15.3
-15.8
-16.2
-16.6
+14001-14500
+14501-15000
+15001-15500
+15501-16000
 
-14.3
-14.8
-15.2
-15.7
-
-13.2
-13.8
-14.2
-14.7
-
-12.2
-12.7
-13.3
-13.8
-
-11.3
-11.8
-12.3
-12.8
-
-17.0
-17.3
-17.7
-18.0
-
-16.1
-16.5
-16.8
-17.2
-
-15.2
-15.6
-16.0
-16.4
-
-14.2
-14.7
-15.1
-15.5
-
-13.3
-13.8
-14.2
-14.7
-
-18.3
-18.7
-19.0
-19.3
-
-17.5
-17.9
-18.2
+17.4
+17.8
+18.1
 18.5
 
-16.7
-17.1
-17.4
-17.7
+16.4
+16.8
+17.2
+17.6
 
-15.9
+15.4
+15.8
 16.3
-16.6
-17.0
+16.7
 
-15.1
-15.5
-15.9
-16.2
+14.3
+14.8
+15.3
+15.7
 
-19.5
-19.8
-20.1
-20.3
+13.3
+13.8
+14.3
+14.8
+
+12.3
+12.8
+13.3
+13.8
+
+11.4
+11.9
+12.4
+12.8
+
+16001-16500
+16501-17000
+17001-17500
+17501-18000
 
 18.8
 19.1
-19.4
-19.6
+19.5
+19.8
 
-18.1
-18.4
-18.7
-19.0
-
-17.3
-17.6
-18.0
+17.9
 18.3
+18.6
+18.9
 
+17.1
+17.4
+17.8
+18.1
+
+16.2
 16.6
 16.9
-17.2
-17.6
+17.3
 
+15.2
+15.7
+16.1
+16.4
+
+14.3
+14.8
+15.2
+15.6
+
+13.4
+13.9
+14.3
+14.8
+
+18001-18500
+18501-19000
+19001-19500
+19501-20000
+
+20.1
+20.3
 20.6
 20.8
-21.0
-21.2
-
-19.9
-20.1
-20.4
-20.6
 
 19.2
 19.5
-19.7
-20.0
+19.8
+20.1
 
-18.6
+18.4
 18.8
 19.1
-19.3
+19.4
 
-17.9
+17.6
+18.0
+18.3
+18.6
+
+16.8
+17.2
+17.5
+17.8
+
+16.0
+16.4
+16.7
+17.1
+
+15.2
+15.6
+15.9
+16.3
+
+20001-20500
+20501-21000
+21001-21500
+21501-22000
+
+21.1
+21.3
+21.5
+21.8
+
+20.4
+20.6
+20.9
+21.1
+
+19.6
+19.9
+20.2
+20.4
+
+18.9
+19.2
+19.5
+19.7
+
 18.2
+18.5
+18.8
+19.1
+
+17.4
+17.7
+18.1
 18.4
-18.7
+
+16.7
+17.0
+17.3
+17.7
+
+22001-22500
+22501-23000
+23001-23500
+23501-24000
+
+22.0
+22.2
+22.4
+22.5
+
+21.3
+21.5
+21.7
+21.9
+
+20.7
+20.9
+21.1
+21.3
+
+20.0
+20.2
+20.5
+20.7
+
+19.3
+19.6
+19.8
+20.1
+
+18.6
+18.9
+19.2
+19.5
+
+18.0
+18.3
+18.5
+18.8
 
 57
 
@@ -14275,129 +14339,16 @@ BruttoMonatseinkommen
 sämtliche Zulagen wie Kinderzulagen
 und Nebenleistungen)
 
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
 VERHEIRATETE
 Doppelverdiener
 0 Kinder
 
 1 Kind
 
-C0Y
-
-C1Y
-
-CHF
-
-58
-
-%
-
-CHF
-
-%
-
-24001 – 24500
-24501 – 25000
-25001 – 25500
-25501 – 26000
-
-22.6
-22.8
-22.9
-23.1
-
-22.0
-22.2
-22.4
-22.6
-
-26001 – 26500
-26501 – 27000
-27001 – 27500
-27501 – 28000
-
-23.3
-23.4
-23.6
-23.7
-
-22.7
-22.9
-23.0
-23.2
-
-28001 – 28500
-28501 – 29000
-29001 – 29500
-29501 – 30000
-
-23.8
-24.0
-24.1
-24.3
-
-23.3
-23.5
-23.6
-23.8
-
-30001 – 35000
-35001 – 40000
-40001 – 45000
-45001 – 50000
-
-25.0
-26.0
-26.8
-27.4
-
-24.5
-25.6
-26.4
-27.1
-
-50001 – 55000
-55001 – 60000
-60001 – 65000
-65001 – 70000
-
-28.0
-28.4
-28.8
-29.2
-
-27.7
-28.2
-28.6
-29.0
-
-70001 – 75000
-75001 – 80000
-80001 – 85000
-85001 – 90000
-
-29.6
-29.9
-30.1
-30.3
-
-29.4
-29.7
-30.0
-30.1
-
-90001 – 95000
-95001 – 100000
-
-30.4
-30.6
-
-30.3
-30.4
-
-Ausgabe 2018
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
 2 Kinder
 
 3 Kinder
@@ -14407,6 +14358,10 @@ wird auch angewandt bei eingetragenen Partnerschaften.
 5 Kinder
 
 6 Kinder
+
+C0Y
+
+C1Y
 
 C2Y
 
@@ -14420,6 +14375,18 @@ C6Y
 
 CHF
 
+58
+
+Ausgabe 2019
+
+%
+
+CHF
+
+%
+
+CHF
+
 %
 
 CHF
@@ -14438,59 +14405,59 @@ CHF
 
 %
 
-21.4
-21.6
-21.8
-22.0
+24001-24500
+24501-25000
+25001-25500
+25501-26000
 
-20.8
-21.0
-21.2
-21.4
+22.7
+22.9
+23.1
+23.2
 
-20.2
-20.4
-20.6
-20.9
-
-19.6
-19.8
-20.1
-20.3
-
-19.0
-19.2
-19.5
-19.7
-
-22.2
+22.1
 22.3
 22.5
 22.7
 
-21.6
-21.8
-22.0
+21.5
+21.7
+21.9
 22.1
 
-21.1
-21.3
-21.4
-21.6
-
-20.5
-20.7
 20.9
 21.1
+21.3
+21.5
 
+20.3
+20.5
+20.8
+21.0
+
+19.7
 19.9
 20.2
 20.4
-20.6
+
+19.1
+19.3
+19.6
+19.8
+
+26001-26500
+26501-27000
+27001-27500
+27501-28000
+
+23.4
+23.5
+23.7
+23.8
 
 22.8
 23.0
-23.1
+23.2
 23.3
 
 22.3
@@ -14498,95 +14465,197 @@ CHF
 22.6
 22.8
 
-21.8
-22.0
+21.7
+21.9
 22.1
 22.3
 
-21.3
-21.5
+21.2
+21.4
 21.6
-21.8
+21.7
 
+20.6
 20.8
 21.0
+21.2
+
+20.0
+20.3
+20.5
+20.7
+
+28001-28500
+28501-29000
+29001-29500
+29501-30000
+
+24.0
+24.1
+24.3
+24.4
+
+23.4
+23.6
+23.7
+23.9
+
+22.9
+23.1
+23.2
+23.4
+
+22.4
+22.6
+22.7
+22.9
+
+21.9
+22.1
+22.3
+22.4
+
+21.4
+21.6
+21.8
+21.9
+
+20.9
 21.1
 21.3
+21.4
 
-24.1
+30001-35000
+35001-40000
+40001-45000
+45001-50000
+
+25.1
+26.1
+26.9
+27.6
+
+24.6
+25.7
+26.6
+27.3
+
+24.2
+25.3
+26.3
+27.0
+
+23.7
+25.0
+25.9
+26.7
+
+23.3
+24.6
+25.6
+26.4
+
+22.8
+24.2
 25.2
 26.1
-26.8
 
-23.6
-24.8
+22.3
+23.8
+24.9
 25.8
-26.5
 
-23.2
-24.4
-25.4
-26.2
+50001-55000
+55001-60000
+60001-65000
+65001-70000
 
-22.7
-24.0
-25.1
-25.9
-
-22.2
-23.6
-24.8
-25.6
-
-27.4
-27.9
-28.4
-28.8
-
-27.2
-27.7
 28.1
 28.6
+29.0
+29.4
 
-26.9
-27.4
-27.9
-28.4
-
-26.6
-27.2
-27.7
-28.2
-
-26.4
-26.9
-27.4
-27.9
-
+27.8
+28.3
+28.8
 29.2
+
+27.6
+28.1
+28.5
+29.0
+
+27.3
+27.8
+28.3
+28.7
+
+27.0
+27.6
+28.1
+28.5
+
+26.8
+27.3
+27.8
+28.3
+
+26.5
+27.1
+27.6
+28.1
+
+70001-75000
+75001-80000
+80001-85000
+85001-90000
+
+29.7
+30.0
+30.3
+30.5
+
+29.5
+29.8
+30.1
+30.3
+
+29.3
+29.7
+30.0
+30.2
+
+29.1
 29.5
 29.8
 30.0
 
-29.0
+28.9
 29.3
 29.6
 29.8
 
-28.8
+28.7
 29.1
 29.4
 29.7
 
-28.6
-29.0
+28.5
+28.9
 29.3
 29.5
 
-28.4
-28.8
-29.1
-29.4
+90001-95000
+95001-100000
+
+30.6
+30.7
+
+30.5
+30.6
+
+30.3
+30.5
 
 30.2
 30.3
@@ -14595,13 +14664,10 @@ CHF
 30.2
 
 29.9
-30.0
+30.1
 
 29.7
 29.9
-
-29.6
-29.8
 
 59
 
@@ -14611,135 +14677,16 @@ BruttoMonatseinkommen
 sämtliche Zulagen wie Kinderzulagen
 und Nebenleistungen)
 
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
+
 HALBFAMILIEN
 Alleinerziehende
 1 Kind
 
 2 Kinder
 
-H1Y
-
-H2Y
-
-CHF
-
-60
-
-%
-
-CHF
-
-0 – 250
-251 – 300
-301 – 350
-351 – 400
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-401 – 450
-451 – 500
-501 – 550
-551 – 600
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-601 – 650
-651 – 700
-701 – 750
-751 – 800
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-801 – 850
-851 – 900
-901 – 950
-951 – 1000
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1001 – 1050
-1051 – 1100
-1101 – 1150
-1151 – 1200
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1201 – 1250
-1251 – 1300
-1301 – 1350
-1351 – 1400
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1401 – 1450
-1451 – 1500
-1501 – 1550
-1551 – 1600
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-%
-
-Ausgabe 2018
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
 3 Kinder
 
 4 Kinder
@@ -14747,6 +14694,10 @@ im gleichen Haushalt zusammen leben (Alleinerziehende).
 5 Kinder
 
 6 Kinder
+
+H1Y
+
+H2Y
 
 H3Y
 
@@ -14758,6 +14709,14 @@ H6Y
 
 CHF
 
+60
+
+Ausgabe 2019
+
+%
+
+CHF
+
 %
 
 CHF
@@ -14770,10 +14729,14 @@ CHF
 
 CHF
 
-2
-2
-2
-2
+%
+
+CHF
+
+0-250
+251-300
+301-350
+351-400
 
 2
 2
@@ -14805,10 +14768,10 @@ CHF
 2
 2
 
-2
-2
-2
-2
+401-450
+451-500
+501-550
+551-600
 
 2
 2
@@ -14840,10 +14803,10 @@ CHF
 2
 2
 
-2
-2
-2
-2
+601-650
+651-700
+701-750
+751-800
 
 2
 2
@@ -14875,10 +14838,115 @@ CHF
 2
 2
 
+801-850
+851-900
+901-950
+951-1000
+
 2
 2
 2
 2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1001-1050
+1051-1100
+1101-1150
+1151-1200
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1201-1250
+1251-1300
+1301-1350
+1351-1400
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1401-1450
+1451-1500
+1501-1550
+1551-1600
 
 2
 2
@@ -14920,138 +14988,16 @@ BruttoMonatseinkommen
 sämtliche Zulagen wie Kinderzulagen
 und Nebenleistungen)
 
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
+
 HALBFAMILIEN
 Alleinerziehende
 1 Kind
 
 2 Kinder
 
-H1Y
-
-H2Y
-
-CHF
-
-62
-
-%
-
-CHF
-
-1601 – 1650
-1651 – 1700
-1701 – 1750
-1751 – 1800
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1801 – 1850
-1851 – 1900
-1901 – 1950
-1951 – 2000
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2001 – 2050
-2051 – 2100
-2101 – 2150
-2151 – 2200
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2201 – 2250
-2251 – 2300
-2301 – 2350
-2351 – 2400
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2401 – 2450
-2451 – 2500
-2501 – 2550
-2551 – 2600
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2601 – 2650
-2651 – 2700
-2701 – 2750
-2751 – 2800
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2801 – 2850
-2851 – 2900
-2901 – 2950
-2951 – 3000
-
-2
-2
-5
-5
-
-2
-2
-2
-2
-
-0.2
-0.2
-
-%
-
-Ausgabe 2018
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
 3 Kinder
 
 4 Kinder
@@ -15059,6 +15005,327 @@ im gleichen Haushalt zusammen leben (Alleinerziehende).
 5 Kinder
 
 6 Kinder
+
+H1Y
+
+H2Y
+
+H3Y
+
+H4Y
+
+H5Y
+
+H6Y
+
+CHF
+
+62
+
+Ausgabe 2019
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+1601-1650
+1651-1700
+1701-1750
+1751-1800
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1801-1850
+1851-1900
+1901-1950
+1951-2000
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2001-2050
+2051-2100
+2101-2150
+2151-2200
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2201-2250
+2251-2300
+2301-2350
+2351-2400
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2401-2450
+2451-2500
+2501-2550
+2551-2600
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2601-2650
+2651-2700
+2701-2750
+2751-2800
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2801-2850
+2851-2900
+2901-2950
+2951-3000
+
+2
+2
+5
+5
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+0.2
+0.2
+
+%
+
+63
+
+HY
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+64
+
+Ausgabe 2019
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
+
+HALBFAMILIEN
+Alleinerziehende
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+H1Y
+
+H2Y
 
 H3Y
 
@@ -15082,167 +15349,7 @@ CHF
 
 CHF
 
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
 %
-
-63
-
-HY
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-64
-
-HALBFAMILIEN
-Alleinerziehende
-1 Kind
-
-2 Kinder
-
-H1Y
-
-H2Y
 
 CHF
 
@@ -15252,10 +15359,10 @@ CHF
 
 %
 
-3001 – 3050
-3051 – 3100
-3101 – 3150
-3151 – 3200
+3001-3050
+3051-3100
+3101-3150
+3151-3200
 
 6
 6
@@ -15277,10 +15384,50 @@ CHF
 0.1
 0.1
 
-3201 – 3250
-3251 – 3300
-3301 – 3350
-3351 – 3400
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3201-3250
+3251-3300
+3301-3350
+3351-3400
 
 9
 9
@@ -15302,10 +15449,50 @@ CHF
 0.1
 0.1
 
-3401 – 3450
-3451 – 3500
-3501 – 3550
-3551 – 3600
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3401-3450
+3451-3500
+3501-3550
+3551-3600
 
 27
 31
@@ -15327,10 +15514,50 @@ CHF
 0.1
 0.1
 
-3601 – 3650
-3651 – 3700
-3701 – 3750
-3751 – 3800
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3601-3650
+3651-3700
+3701-3750
+3751-3800
 
 36
 36
@@ -15352,10 +15579,50 @@ CHF
 0.1
 0.1
 
-3801 – 3850
-3851 – 3900
-3901 – 3950
-3951 – 4000
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3801-3850
+3851-3900
+3901-3950
+3951-4000
 
 42
 50
@@ -15377,10 +15644,50 @@ CHF
 0.2
 0.2
 
-4001 – 4050
-4051 – 4100
-4101 – 4150
-4151 – 4200
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+4001-4050
+4051-4100
+4101-4150
+4151-4200
 
 60
 61
@@ -15402,306 +15709,70 @@ CHF
 0.6
 0.6
 
-4201 – 4250
-4251 – 4300
-4301 – 4350
-4351 – 4400
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4201-4250
+4251-4300
+4301-4350
+4351-4400
 
 71
 72
-73
+77
 78
 
 1.7
 1.7
-1.7
+1.8
 1.8
 
 29
 29
 30
-30
+35
 
 0.7
 0.7
 0.7
-0.7
-
-Ausgabe 2018
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-H3Y
-
-H4Y
-
-H5Y
-
-H6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
+0.8
 
 4
 4
@@ -15753,203 +15824,17 @@ und Nebenleistungen)
 
 66
 
+Ausgabe 2019
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
+
 HALBFAMILIEN
 Alleinerziehende
 1 Kind
 
 2 Kinder
 
-H1Y
-
-H2Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-4401 – 4450
-4451 – 4500
-4501 – 4550
-4551 – 4600
-
-88
-89
-90
-96
-
-2.0
-2.0
-2.0
-2.1
-
-35
-35
-40
-41
-
-0.8
-0.8
-0.9
-0.9
-
-4601 – 4650
-4651 – 4700
-4701 – 4750
-4751 – 4800
-
-97
-102
-103
-109
-
-2.1
-2.2
-2.2
-2.3
-
-41
-42
-51
-52
-
-0.9
-0.9
-1.1
-1.1
-
-4801 – 4850
-4851 – 4900
-4901 – 4950
-4951 – 5000
-
-110
-117
-118
-129
-
-2.3
-2.4
-2.4
-2.6
-
-57
-58
-64
-64
-
-1.2
-1.2
-1.3
-1.3
-
-5001 – 5050
-5051 – 5100
-5101 – 5150
-5151 – 5200
-
-135
-137
-143
-144
-
-2.7
-2.7
-2.8
-2.8
-
-70
-71
-71
-77
-
-1.4
-1.4
-1.4
-1.5
-
-5201 – 5250
-5251 – 5300
-5301 – 5350
-5351 – 5400
-
-151
-152
-154
-161
-
-2.9
-2.9
-2.9
-3.0
-
-78
-89
-90
-91
-
-1.5
-1.7
-1.7
-1.7
-
-5401 – 5450
-5451 – 5500
-5501 – 5550
-5551 – 5600
-
-168
-169
-176
-178
-
-3.1
-3.1
-3.2
-3.2
-
-97
-98
-104
-105
-
-1.8
-1.8
-1.9
-1.9
-
-5601 – 5650
-5651 – 5700
-5701 – 5750
-5751 – 5800
-
-185
-192
-194
-202
-
-3.3
-3.4
-3.4
-3.5
-
-112
-113
-120
-132
-
-2.0
-2.0
-2.1
-2.3
-
-Ausgabe 2018
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
 3 Kinder
 
 4 Kinder
@@ -15957,6 +15842,10 @@ im gleichen Haushalt zusammen leben (Alleinerziehende).
 5 Kinder
 
 6 Kinder
+
+H1Y
+
+H2Y
 
 H3Y
 
@@ -15982,6 +15871,39 @@ CHF
 
 %
 
+CHF
+
+%
+
+CHF
+
+%
+
+4401-4450
+4451-4500
+4501-4550
+4551-4600
+
+88
+89
+95
+96
+
+2.0
+2.0
+2.1
+2.1
+
+35
+35
+40
+41
+
+0.8
+0.8
+0.9
+0.9
+
 4
 4
 4
@@ -16021,6 +15943,31 @@ CHF
 0.1
 0.1
 0.1
+
+4601-4650
+4651-4700
+4701-4750
+4751-4800
+
+97
+102
+108
+109
+
+2.1
+2.2
+2.3
+2.3
+
+41
+42
+51
+52
+
+0.9
+0.9
+1.1
+1.1
 
 4
 4
@@ -16061,6 +16008,31 @@ CHF
 0.1
 0.1
 0.1
+
+4801-4850
+4851-4900
+4901-4950
+4951-5000
+
+115
+117
+123
+134
+
+2.4
+2.4
+2.5
+2.7
+
+57
+58
+64
+64
+
+1.2
+1.2
+1.3
+1.3
 
 9
 9
@@ -16102,6 +16074,31 @@ CHF
 0.1
 0.1
 
+5001-5050
+5051-5100
+5101-5150
+5151-5200
+
+135
+137
+143
+144
+
+2.7
+2.7
+2.8
+2.8
+
+70
+71
+71
+77
+
+1.4
+1.4
+1.4
+1.5
+
 25
 30
 30
@@ -16141,6 +16138,31 @@ CHF
 0.1
 0.1
 0.1
+
+5201-5250
+5251-5300
+5301-5350
+5351-5400
+
+151
+152
+159
+161
+
+2.9
+2.9
+3.0
+3.0
+
+78
+89
+90
+91
+
+1.5
+1.7
+1.7
+1.7
 
 31
 36
@@ -16182,6 +16204,31 @@ CHF
 0.1
 0.1
 
+5401-5450
+5451-5500
+5501-5550
+5551-5600
+
+168
+169
+176
+178
+
+3.1
+3.1
+3.2
+3.2
+
+97
+98
+104
+105
+
+1.8
+1.8
+1.9
+1.9
+
 43
 43
 49
@@ -16221,6 +16268,31 @@ CHF
 0.1
 0.1
 0.1
+
+5601-5650
+5651-5700
+5701-5750
+5751-5800
+
+185
+192
+194
+202
+
+3.3
+3.4
+3.4
+3.5
+
+112
+119
+120
+132
+
+2.0
+2.1
+2.1
+2.3
 
 56
 62
@@ -16272,203 +16344,17 @@ und Nebenleistungen)
 
 68
 
+Ausgabe 2019
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
+
 HALBFAMILIEN
 Alleinerziehende
 1 Kind
 
 2 Kinder
 
-H1Y
-
-H2Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-5801 – 5850
-5851 – 5900
-5901 – 5950
-5951 – 6000
-
-203
-211
-213
-221
-
-3.5
-3.6
-3.6
-3.7
-
-133
-141
-142
-149
-
-2.3
-2.4
-2.4
-2.5
-
-6001 – 6050
-6051 – 6100
-6101 – 6150
-6151 – 6200
-
-228
-230
-238
-240
-
-3.8
-3.8
-3.9
-3.9
-
-150
-157
-165
-166
-
-2.5
-2.6
-2.7
-2.7
-
-6201 – 6250
-6251 – 6300
-6301 – 6350
-6351 – 6400
-
-249
-251
-259
-267
-
-4.0
-4.0
-4.1
-4.2
-
-174
-175
-183
-191
-
-2.8
-2.8
-2.9
-3.0
-
-6401 – 6450
-6451 – 6500
-6501 – 6550
-6551 – 6600
-
-269
-278
-280
-289
-
-4.2
-4.3
-4.3
-4.4
-
-192
-200
-202
-210
-
-3.0
-3.1
-3.1
-3.2
-
-6601 – 6650
-6651 – 6700
-6701 – 6750
-6751 – 6800
-
-298
-307
-309
-318
-
-4.5
-4.6
-4.6
-4.7
-
-212
-220
-221
-230
-
-3.2
-3.3
-3.3
-3.4
-
-6801 – 6850
-6851 – 6900
-6901 – 6950
-6951 – 7000
-
-327
-336
-339
-348
-
-4.8
-4.9
-4.9
-5.0
-
-232
-240
-242
-251
-
-3.4
-3.5
-3.5
-3.6
-
-7001 – 7050
-7051 – 7100
-7101 – 7150
-7151 – 7200
-
-358
-360
-370
-373
-
-5.1
-5.1
-5.2
-5.2
-
-259
-261
-270
-272
-
-3.7
-3.7
-3.8
-3.8
-
-Ausgabe 2018
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
 3 Kinder
 
 4 Kinder
@@ -16476,6 +16362,10 @@ im gleichen Haushalt zusammen leben (Alleinerziehende).
 5 Kinder
 
 6 Kinder
+
+H1Y
+
+H2Y
 
 H3Y
 
@@ -16500,6 +16390,39 @@ CHF
 CHF
 
 %
+
+CHF
+
+%
+
+CHF
+
+%
+
+5801-5850
+5851-5900
+5901-5950
+5951-6000
+
+203
+211
+219
+221
+
+3.5
+3.6
+3.7
+3.7
+
+133
+141
+148
+149
+
+2.3
+2.4
+2.5
+2.5
 
 69
 70
@@ -16541,24 +16464,49 @@ CHF
 0.1
 0.1
 
-84
+6001-6050
+6051-6100
+6101-6150
+6151-6200
+
+228
+230
+238
+240
+
+3.8
+3.8
+3.9
+3.9
+
+156
+157
+165
+166
+
+2.6
+2.6
+2.7
+2.7
+
+90
 91
 91
 98
 
-1.4
+1.5
 1.5
 1.5
 1.6
 
 36
 36
-36
+42
 43
 
 0.6
 0.6
-0.6
+0.7
 0.7
 
 6
@@ -16581,14 +16529,39 @@ CHF
 0.1
 0.1
 
+6201-6250
+6251-6300
+6301-6350
+6351-6400
+
+249
+251
+259
+267
+
+4.0
+4.0
+4.1
+4.2
+
+174
+175
+183
+191
+
+2.8
+2.8
+2.9
+3.0
+
 99
 106
-107
+113
 114
 
 1.6
 1.7
-1.7
+1.8
 1.8
 
 43
@@ -16621,24 +16594,49 @@ CHF
 0.1
 0.1
 
-115
+6401-6450
+6451-6500
+6501-6550
+6551-6600
+
+269
+278
+287
+295
+
+4.2
+4.3
+4.4
+4.5
+
+192
+200
+202
+210
+
+3.0
+3.1
+3.1
+3.2
+
+122
 129
 137
 138
 
-1.8
+1.9
 2.0
 2.1
 2.1
 
 64
 64
-65
+71
 72
 
 1.0
 1.0
-1.0
+1.1
 1.1
 
 12
@@ -16661,14 +16659,39 @@ CHF
 0.1
 0.1
 
+6601-6650
+6651-6700
+6701-6750
+6751-6800
+
+298
+307
+316
+318
+
+4.5
+4.6
+4.7
+4.7
+
+212
+220
+221
+230
+
+3.2
+3.3
+3.3
+3.4
+
 145
 146
-147
+154
 155
 
 2.2
 2.2
-2.2
+2.3
 2.3
 
 72
@@ -16701,6 +16724,31 @@ CHF
 0.1
 0.1
 
+6801-6850
+6851-6900
+6901-6950
+6951-7000
+
+327
+336
+339
+348
+
+4.8
+4.9
+4.9
+5.0
+
+238
+240
+249
+251
+
+3.5
+3.5
+3.6
+3.6
+
 163
 165
 173
@@ -16713,12 +16761,12 @@ CHF
 
 95
 96
-96
+103
 104
 
 1.4
 1.4
-1.4
+1.5
 1.5
 
 40
@@ -16741,6 +16789,31 @@ CHF
 0.1
 0.1
 
+7001-7050
+7051-7100
+7101-7150
+7151-7200
+
+358
+360
+370
+380
+
+5.1
+5.1
+5.2
+5.3
+
+259
+261
+270
+272
+
+3.7
+3.7
+3.8
+3.8
+
 182
 183
 192
@@ -16753,22 +16826,22 @@ CHF
 
 112
 113
-114
+121
 121
 
 1.6
 1.6
-1.6
+1.7
 1.7
 
 56
 56
-57
+64
 64
 
 0.8
 0.8
-0.8
+0.9
 0.9
 
 7
@@ -16791,203 +16864,17 @@ und Nebenleistungen)
 
 70
 
+Ausgabe 2019
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
+
 HALBFAMILIEN
 Alleinerziehende
 1 Kind
 
 2 Kinder
 
-H1Y
-
-H2Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-7201 – 7250
-7251 – 7300
-7301 – 7350
-7351 – 7400
-
-382
-392
-395
-405
-
-5.3
-5.4
-5.4
-5.5
-
-281
-283
-293
-302
-
-3.9
-3.9
-4.0
-4.1
-
-7401 – 7450
-7451 – 7500
-7501 – 7550
-7551 – 7600
-
-415
-418
-428
-439
-
-5.6
-5.6
-5.7
-5.8
-
-304
-313
-316
-325
-
-4.1
-4.2
-4.2
-4.3
-
-7601 – 7650
-7651 – 7700
-7701 – 7750
-7751 – 7800
-
-442
-452
-463
-466
-
-5.8
-5.9
-6.0
-6.0
-
-327
-337
-339
-349
-
-4.3
-4.4
-4.4
-4.5
-
-7801 – 7850
-7851 – 7900
-7901 – 7950
-7951 – 8000
-
-477
-488
-491
-502
-
-6.1
-6.2
-6.2
-6.3
-
-352
-362
-364
-374
-
-4.5
-4.6
-4.6
-4.7
-
-8001 – 8050
-8051 – 8100
-8101 – 8150
-8151 – 8200
-
-513
-516
-528
-539
-
-6.4
-6.4
-6.5
-6.6
-
-377
-387
-390
-400
-
-4.7
-4.8
-4.8
-4.9
-
-8201 – 8250
-8251 – 8300
-8301 – 8350
-8351 – 8400
-
-542
-554
-557
-569
-
-6.6
-6.7
-6.7
-6.8
-
-403
-413
-416
-427
-
-4.9
-5.0
-5.0
-5.1
-
-8401 – 8450
-8451 – 8500
-8501 – 8550
-8551 – 8600
-
-581
-584
-596
-608
-
-6.9
-6.9
-7.0
-7.1
-
-438
-449
-451
-463
-
-5.2
-5.3
-5.3
-5.4
-
-Ausgabe 2018
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
 3 Kinder
 
 4 Kinder
@@ -16995,6 +16882,10 @@ im gleichen Haushalt zusammen leben (Alleinerziehende).
 5 Kinder
 
 6 Kinder
+
+H1Y
+
+H2Y
 
 H3Y
 
@@ -17020,15 +16911,48 @@ CHF
 
 %
 
+CHF
+
+%
+
+CHF
+
+%
+
+7201-7250
+7251-7300
+7301-7350
+7351-7400
+
+390
+392
+402
+405
+
+5.4
+5.4
+5.5
+5.5
+
+281
+291
+293
+302
+
+3.9
+4.0
+4.0
+4.1
+
 202
-203
+210
 212
-213
+221
 
 2.8
-2.8
 2.9
 2.9
+3.0
 
 137
 138
@@ -17060,15 +16984,40 @@ CHF
 0.4
 0.4
 
+7401-7450
+7451-7500
+7501-7550
+7551-7600
+
+415
+426
+428
+439
+
+5.6
+5.7
+5.7
+5.8
+
+304
+313
+316
+325
+
+4.1
+4.2
+4.2
+4.3
+
 222
 231
 233
-234
+242
 
 3.0
 3.1
 3.1
-3.1
+3.2
 
 148
 156
@@ -17100,15 +17049,40 @@ CHF
 0.5
 0.5
 
+7601-7650
+7651-7700
+7701-7750
+7751-7800
+
+442
+452
+463
+474
+
+5.8
+5.9
+6.0
+6.1
+
+327
+337
+347
+349
+
+4.3
+4.4
+4.5
+4.5
+
 244
-245
+253
 254
-256
+264
 
 3.2
-3.2
 3.3
 3.3
+3.4
 
 167
 176
@@ -17121,12 +17095,12 @@ CHF
 2.4
 
 99
-99
+107
 108
 108
 
 1.3
-1.3
+1.4
 1.4
 1.4
 
@@ -17139,6 +17113,31 @@ CHF
 0.7
 0.7
 0.7
+
+7801-7850
+7851-7900
+7901-7950
+7951-8000
+
+477
+488
+499
+502
+
+6.1
+6.2
+6.3
+6.3
+
+359
+362
+372
+374
+
+4.6
+4.6
+4.7
+4.7
 
 266
 275
@@ -17180,14 +17179,39 @@ CHF
 0.8
 0.9
 
+8001-8050
+8051-8100
+8101-8150
+8151-8200
+
+513
+524
+528
+539
+
+6.4
+6.5
+6.5
+6.6
+
+385
+387
+398
+400
+
+4.8
+4.8
+4.9
+4.9
+
 288
 298
-300
+308
 310
 
 3.6
 3.7
-3.7
+3.8
 3.8
 
 208
@@ -17200,12 +17224,12 @@ CHF
 2.7
 2.8
 
-136
+144
 145
 146
 155
 
-1.7
+1.8
 1.8
 1.8
 1.9
@@ -17220,25 +17244,50 @@ CHF
 1.0
 1.1
 
-312
+8201-8250
+8251-8300
+8301-8350
+8351-8400
+
+551
+554
+566
+577
+
+6.7
+6.7
+6.8
+6.9
+
+403
+413
+424
+427
+
+4.9
+5.0
+5.1
+5.1
+
+320
 322
-324
+333
 335
 
-3.8
 3.9
 3.9
+4.0
 4.0
 
 230
 239
 241
-242
+251
 
 2.8
 2.9
 2.9
-2.9
+3.0
 
 156
 165
@@ -17260,23 +17309,48 @@ CHF
 1.2
 1.2
 
-337
+8401-8450
+8451-8500
+8501-8550
+8551-8600
+
+581
+593
+596
+608
+
+6.9
+7.0
+7.0
+7.1
+
+438
+449
+451
+463
+
+5.2
+5.3
+5.3
+5.4
+
+345
 347
-349
+358
 360
 
-4.0
 4.1
 4.1
 4.2
+4.2
 
 252
-254
+262
 264
 274
 
 3.0
-3.0
+3.1
 3.1
 3.2
 
@@ -17310,203 +17384,17 @@ und Nebenleistungen)
 
 72
 
+Ausgabe 2019
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
+
 HALBFAMILIEN
 Alleinerziehende
 1 Kind
 
 2 Kinder
 
-H1Y
-
-H2Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-8601 – 8650
-8651 – 8700
-8701 – 8750
-8751 – 8800
-
-612
-624
-628
-640
-
-7.1
-7.2
-7.2
-7.3
-
-474
-477
-488
-491
-
-5.5
-5.5
-5.6
-5.6
-
-8801 – 8850
-8851 – 8900
-8901 – 8950
-8951 – 9000
-
-644
-656
-669
-673
-
-7.3
-7.4
-7.5
-7.5
-
-503
-514
-517
-529
-
-5.7
-5.8
-5.8
-5.9
-
-9001 – 9050
-9051 – 9100
-9101 – 9150
-9151 – 9200
-
-685
-689
-702
-706
-
-7.6
-7.6
-7.7
-7.7
-
-541
-544
-556
-559
-
-6.0
-6.0
-6.1
-6.1
-
-9201 – 9250
-9251 – 9300
-9301 – 9350
-9351 – 9400
-
-719
-732
-736
-750
-
-7.8
-7.9
-7.9
-8.0
-
-571
-584
-587
-600
-
-6.2
-6.3
-6.3
-6.4
-
-9401 – 9450
-9451 – 9500
-9501 – 9550
-9551 – 9600
-
-763
-767
-781
-785
-
-8.1
-8.1
-8.2
-8.2
-
-603
-615
-628
-631
-
-6.4
-6.5
-6.6
-6.6
-
-9601 – 9650
-9651 – 9700
-9701 – 9750
-9751 – 9800
-
-798
-812
-816
-830
-
-8.3
-8.4
-8.4
-8.5
-
-644
-648
-661
-664
-
-6.7
-6.7
-6.8
-6.8
-
-9801 – 9850
-9851 – 9900
-9901 – 9950
-9951 – 10000
-
-835
-849
-863
-867
-
-8.5
-8.6
-8.7
-8.7
-
-677
-681
-694
-708
-
-6.9
-6.9
-7.0
-7.1
-
-Ausgabe 2018
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
 3 Kinder
 
 4 Kinder
@@ -17514,6 +17402,10 @@ im gleichen Haushalt zusammen leben (Alleinerziehende).
 5 Kinder
 
 6 Kinder
+
+H1Y
+
+H2Y
 
 H3Y
 
@@ -17539,12 +17431,45 @@ CHF
 
 %
 
-362
+CHF
+
+%
+
+CHF
+
+%
+
+8601-8650
+8651-8700
+8701-8750
+8751-8800
+
+621
+624
+636
+640
+
+7.2
+7.2
+7.3
+7.3
+
+474
+485
+488
+500
+
+5.5
+5.6
+5.6
+5.7
+
+370
 373
 375
 386
 
-4.2
+4.3
 4.3
 4.3
 4.4
@@ -17560,12 +17485,12 @@ CHF
 3.4
 
 198
-199
+208
 209
 210
 
 2.3
-2.3
+2.4
 2.4
 2.4
 
@@ -17579,15 +17504,40 @@ CHF
 1.6
 1.6
 
+8801-8850
+8851-8900
+8901-8950
+8951-9000
+
+653
+656
+669
+682
+
+7.4
+7.4
+7.5
+7.6
+
+511
+514
+526
+529
+
+5.8
+5.8
+5.9
+5.9
+
 388
 399
 401
-403
+412
 
 4.4
 4.5
 4.5
-4.5
+4.6
 
 300
 310
@@ -17619,15 +17569,40 @@ CHF
 1.7
 1.8
 
+9001-9050
+9051-9100
+9101-9150
+9151-9200
+
+685
+698
+702
+715
+
+7.6
+7.7
+7.7
+7.8
+
+541
+553
+556
+568
+
+6.0
+6.1
+6.1
+6.2
+
 415
-417
+426
 428
-431
+440
 
 4.6
-4.6
 4.7
 4.7
+4.8
 
 324
 335
@@ -17639,14 +17614,14 @@ CHF
 3.7
 3.8
 
-234
+243
 245
-246
+255
 256
 
-2.6
 2.7
 2.7
+2.8
 2.8
 
 162
@@ -17658,6 +17633,31 @@ CHF
 1.9
 1.9
 2.0
+
+9201-9250
+9251-9300
+9301-9350
+9351-9400
+
+719
+732
+746
+750
+
+7.8
+7.9
+8.0
+8.0
+
+571
+584
+596
+600
+
+6.2
+6.3
+6.4
+6.4
 
 442
 454
@@ -17672,40 +17672,65 @@ CHF
 350
 361
 363
-365
+375
 
 3.8
 3.9
 3.9
-3.9
+4.0
 
 258
 268
-270
+279
 281
 
 2.8
 2.9
-2.9
+3.0
 3.0
 
 184
 194
 195
-196
+206
 
 2.0
 2.1
 2.1
-2.1
+2.2
+
+9401-9450
+9451-9500
+9501-9550
+9551-9600
+
+763
+776
+781
+794
+
+8.1
+8.2
+8.2
+8.3
+
+612
+615
+628
+631
+
+6.5
+6.5
+6.6
+6.6
 
 471
-473
+483
 485
 497
 
 5.0
-5.0
+5.1
 5.1
 5.2
 
@@ -17721,12 +17746,12 @@ CHF
 
 282
 293
-295
+304
 306
 
 3.0
 3.1
-3.1
+3.2
 3.2
 
 207
@@ -17739,24 +17764,49 @@ CHF
 2.3
 2.3
 
+9601-9650
+9651-9700
+9701-9750
+9751-9800
+
+798
+812
+826
+830
+
+8.3
+8.4
+8.5
+8.5
+
+644
+657
+661
+674
+
+6.7
+6.8
+6.8
+6.9
+
 500
-503
+512
 515
-518
+527
 
 5.2
-5.2
 5.3
 5.3
+5.4
 
 404
 406
-408
+418
 420
 
 4.2
 4.2
-4.2
+4.3
 4.3
 
 308
@@ -17771,32 +17821,57 @@ CHF
 
 231
 232
-233
+243
 244
 
 2.4
 2.4
-2.4
 2.5
+2.5
+
+9801-9850
+9851-9900
+9901-9950
+9951-10000
+
+844
+849
+863
+877
+
+8.6
+8.6
+8.7
+8.8
+
+677
+691
+694
+708
+
+6.9
+7.0
+7.0
+7.1
 
 530
 543
-545
+555
 558
 
 5.4
 5.5
-5.5
+5.6
 5.6
 
-422
+432
 434
-436
+446
 448
 
-4.3
 4.4
 4.4
+4.5
 4.5
 
 334
@@ -17827,135 +17902,16 @@ BruttoMonatseinkommen
 sämtliche Zulagen wie Kinderzulagen
 und Nebenleistungen)
 
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
+
 HALBFAMILIEN
 Alleinerziehende
 1 Kind
 
 2 Kinder
 
-H1Y
-
-H2Y
-
-CHF
-
-74
-
-%
-
-CHF
-
-%
-
-10001 – 10500
-10501 – 11000
-11001 – 11500
-11501 – 12000
-
-9.0
-9.5
-10.1
-10.6
-
-7.4
-8.0
-8.5
-9.1
-
-12001 – 12500
-12501 – 13000
-13001 – 13500
-13501 – 14000
-
-11.1
-11.6
-12.1
-12.6
-
-9.6
-10.1
-10.6
-11.1
-
-14001 – 14500
-14501 – 15000
-15001 – 15500
-15501 – 16000
-
-13.0
-13.5
-14.0
-14.5
-
-11.6
-12.1
-12.6
-13.1
-
-16001 – 16500
-16501 – 17000
-17001 – 17500
-17501 – 18000
-
-15.1
-15.5
-16.0
-16.4
-
-13.6
-14.1
-14.6
-15.1
-
-18001 – 18500
-18501 – 19000
-19001 – 19500
-19501 – 20000
-
-16.8
-17.2
-17.6
-17.9
-
-15.5
-16.0
-16.4
-16.7
-
-20001 – 20500
-20501 – 21000
-21001 – 21500
-21501 – 22000
-
-18.3
-18.6
-18.9
-19.2
-
-17.1
-17.4
-17.8
-18.1
-
-22001 – 22500
-22501 – 23000
-23001 – 23500
-23501 – 24000
-
-19.5
-19.8
-20.0
-20.3
-
-18.4
-18.7
-19.0
-19.3
-
-Ausgabe 2018
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
 3 Kinder
 
 4 Kinder
@@ -17963,6 +17919,10 @@ im gleichen Haushalt zusammen leben (Alleinerziehende).
 5 Kinder
 
 6 Kinder
+
+H1Y
+
+H2Y
 
 H3Y
 
@@ -17974,6 +17934,14 @@ H6Y
 
 CHF
 
+74
+
+Ausgabe 2019
+
+%
+
+CHF
+
 %
 
 CHF
@@ -17987,19 +17955,38 @@ CHF
 CHF
 
 %
+
+CHF
+
+%
+
+10001-10500
+10501-11000
+11001-11500
+11501-12000
+
+9.0
+9.6
+10.1
+10.7
+
+7.4
+8.0
+8.6
+9.1
 
 5.9
 6.5
 7.1
-7.6
+7.7
 
-4.7
+4.8
 5.2
-5.6
-6.2
+5.7
+6.3
 
 3.8
-4.2
+4.3
 4.7
 5.1
 
@@ -18008,125 +17995,215 @@ CHF
 3.8
 4.2
 
-8.2
-8.7
-9.2
-9.8
+12001-12500
+12501-13000
+13001-13500
+13501-14000
 
-6.8
-7.3
-7.9
-8.4
+11.1
+11.6
+12.1
+12.6
 
-5.5
-6.0
-6.6
-7.1
-
-4.6
-5.0
-5.5
-5.9
-
+9.6
 10.2
 10.7
 11.2
-11.7
 
-8.9
-9.4
-9.9
-10.4
+8.2
+8.8
+9.3
+9.8
+
+6.8
+7.4
+7.9
+8.5
+
+5.5
+6.1
+6.6
+7.2
+
+4.7
+5.1
+5.5
+5.9
+
+14001-14500
+14501-15000
+15001-15500
+15501-16000
+
+13.1
+13.6
+14.1
+14.6
+
+11.7
+12.2
+12.6
+13.1
+
+10.3
+10.8
+11.3
+11.8
+
+9.0
+9.5
+10.0
+10.5
 
 7.7
 8.2
 8.7
 9.2
 
-6.4
+6.5
 7.0
 7.5
 8.0
 
-12.2
-12.7
-13.2
-13.7
+16001-16500
+16501-17000
+17001-17500
+17501-18000
 
-10.9
+15.1
+15.6
+16.1
+16.5
+
+13.7
+14.2
+14.7
+15.2
+
+12.3
+12.8
+13.3
+13.8
+
+11.0
 11.4
 11.9
-12.4
+12.5
 
 9.7
 10.2
-10.6
-11.1
+10.7
+11.2
 
 8.5
 9.0
-9.4
-9.9
+9.5
+10.0
 
-14.2
-14.7
-15.1
-15.5
+18001-18500
+18501-19000
+19001-19500
+19501-20000
 
-12.9
-13.4
-13.9
+16.9
+17.3
+17.7
+18.0
+
+15.6
+16.0
+16.4
+16.8
+
 14.3
+14.8
+15.2
+15.6
 
-11.6
+13.0
+13.5
+14.0
+14.4
+
+11.7
 12.2
-12.6
-13.1
+12.7
+13.2
 
 10.4
 10.9
-11.4
-11.9
+11.5
+12.0
 
-15.9
-16.3
-16.6
-17.0
+20001-20500
+20501-21000
+21001-21500
+21501-22000
 
-14.7
-15.1
-15.5
-15.9
+18.4
+18.7
+19.0
+19.3
 
-13.6
-14.0
-14.4
-14.8
-
-12.4
-12.8
-13.3
-13.7
-
-17.3
-17.6
+17.2
+17.5
 17.9
 18.2
 
-16.2
-16.6
-16.9
-17.2
+16.0
+16.4
+16.7
+17.1
 
-15.2
-15.5
-15.9
-16.2
-
-14.1
-14.5
 14.8
 15.2
+15.6
+16.0
+
+13.6
+14.1
+14.5
+14.9
+
+12.5
+12.9
+13.4
+13.8
+
+22001-22500
+22501-23000
+23001-23500
+23501-24000
+
+19.6
+19.9
+20.1
+20.4
+
+18.5
+18.8
+19.1
+19.4
+
+17.4
+17.7
+18.0
+18.3
+
+16.3
+16.7
+17.0
+17.3
+
+15.2
+15.6
+15.9
+16.3
+
+14.2
+14.6
+14.9
+15.3
 
 75
 
@@ -18136,135 +18213,18 @@ BruttoMonatseinkommen
 sämtliche Zulagen wie Kinderzulagen
 und Nebenleistungen)
 
+D
+
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
+
 HALBFAMILIEN
 Alleinerziehende
 1 Kind
 
 2 Kinder
 
-H1Y
-
-H2Y
-
-CHF
-
-76
-
-D
-
-%
-
-CHF
-
-%
-
-24001 – 24500
-24501 – 25000
-25001 – 25500
-25501 – 26000
-
-20.6
-20.8
-21.0
-21.2
-
-19.5
-19.8
-20.0
-20.3
-
-26001 – 26500
-26501 – 27000
-27001 – 27500
-27501 – 28000
-
-21.5
-21.7
-21.9
-22.0
-
-20.5
-20.7
-21.0
-21.2
-
-28001 – 28500
-28501 – 29000
-29001 – 29500
-29501 – 30000
-
-22.2
-22.4
-22.6
-22.7
-
-21.4
-21.5
-21.7
-21.9
-
-30001 – 35000
-35001 – 40000
-40001 – 45000
-45001 – 50000
-
-23.5
-24.9
-25.9
-26.6
-
-22.8
-24.2
-25.3
-26.1
-
-50001 – 55000
-55001 – 60000
-60001 – 65000
-65001 – 70000
-
-27.3
-27.8
-28.3
-28.7
-
-26.8
-27.4
-27.9
-28.3
-
-70001 – 75000
-75001 – 80000
-80001 – 85000
-85001 – 90000
-
-29.1
-29.4
-29.7
-30.0
-
-28.7
-29.1
-29.4
-29.7
-
-90001 – 95000
-95001 – 100000
-
-30.2
-30.3
-
-29.9
-30.0
-
-10 % Nebenerwerb
-
-L – P 4.5 %
-
-Ausgabe 2018
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
 3 Kinder
 
 4 Kinder
@@ -18272,6 +18232,10 @@ im gleichen Haushalt zusammen leben (Alleinerziehende).
 5 Kinder
 
 6 Kinder
+
+H1Y
+
+H2Y
 
 H3Y
 
@@ -18283,6 +18247,14 @@ H6Y
 
 CHF
 
+76
+
+Ausgabe 2019
+
+%
+
+CHF
+
 %
 
 CHF
@@ -18297,146 +18269,248 @@ CHF
 
 %
 
-18.5
-18.8
-19.1
-19.3
+CHF
 
-17.5
-17.8
-18.1
-18.4
+%
 
-16.5
-16.8
-17.1
-17.4
+24001-24500
+24501-25000
+25001-25500
+25501-26000
 
-15.5
-15.8
-16.2
-16.5
+20.7
+20.9
+21.1
+21.4
 
 19.6
-19.8
+19.9
 20.1
-20.3
+20.4
 
 18.6
 18.9
 19.2
 19.4
 
-17.7
-18.0
-18.3
+17.6
+17.9
+18.2
 18.5
 
-16.8
-17.1
-17.4
-17.6
+16.6
+16.9
+17.2
+17.5
 
-20.5
-20.7
-20.9
+15.6
+15.9
+16.2
+16.6
+
+26001-26500
+26501-27000
+27001-27500
+27501-28000
+
+21.6
+21.8
+22.0
+22.2
+
+20.6
+20.8
 21.1
+21.3
 
-19.6
-19.8
-20.1
-20.3
+19.7
+19.9
+20.2
+20.4
 
 18.7
 19.0
-19.2
-19.4
+19.3
+19.5
 
-17.9
+17.8
 18.1
-18.4
+18.3
 18.6
 
-22.0
-23.5
-24.7
-25.6
+16.9
+17.2
+17.4
+17.7
 
-21.3
+28001-28500
+28501-29000
+29001-29500
+29501-30000
+
+22.3
+22.5
+22.7
 22.8
-24.1
-25.1
 
-20.5
-22.2
-23.5
-24.5
-
-19.8
 21.5
-22.9
-24.0
+21.7
+21.8
+22.0
 
-26.3
-26.9
-27.5
-27.9
+20.6
+20.8
+21.0
+21.2
 
-25.8
-26.5
-27.1
-27.5
+19.7
+19.9
+20.2
+20.4
 
-25.4
-26.1
-26.6
-27.2
+18.8
+19.1
+19.3
+19.5
 
-24.9
-25.6
-26.2
+18.0
+18.2
+18.5
+18.7
+
+30001-35000
+35001-40000
+40001-45000
+45001-50000
+
+23.7
+25.0
+26.0
 26.8
 
-28.4
-28.8
-29.1
-29.4
+22.9
+24.3
+25.4
+26.3
 
+22.1
+23.6
+24.8
+25.7
+
+21.4
+22.9
+24.2
+25.2
+
+20.6
+22.3
+23.6
+24.6
+
+19.9
+21.6
+23.0
+24.1
+
+50001-55000
+55001-60000
+60001-65000
+65001-70000
+
+27.4
 28.0
 28.4
-28.8
-29.1
+28.9
 
-27.7
+26.9
+27.5
+28.0
+28.5
+
+26.5
+27.1
+27.6
 28.1
-28.5
-28.8
 
+26.0
+26.6
+27.2
+27.7
+
+25.5
+26.2
+26.8
 27.3
-27.8
-28.2
-28.5
 
+25.0
+25.8
+26.4
+26.9
+
+70001-75000
+75001-80000
+80001-85000
+85001-90000
+
+29.2
 29.6
-29.8
+29.9
+30.1
 
+28.9
 29.3
-29.5
+29.6
+29.9
 
-29.1
+28.5
+28.9
+29.3
+29.6
+
+28.2
+28.6
+29.0
 29.3
 
-28.8
+27.8
+28.3
+28.6
 29.0
 
-Echte Grenzgänger aus Deutschland
+27.4
+27.9
+28.3
+28.7
+
+90001-95000
+95001-100000
+
+30.3
+30.5
+
+30.0
+30.2
+
+29.8
+30.0
+
+29.5
+29.7
+
+29.2
+29.4
+
+29.0
+29.2
+
+10 % Nebenerwerb
+
+L – P 4.5 % Echte Grenzgänger aus Deutschland
 
 77
 
 TARIFEINSTUFUNGEN
-
-78
-
 Tarif A
 
 Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende und verwitwete Personen, die nicht mit Kindern im gleichen Haushalt leben. Die Tarife A1 bis A6 dürfen nur nach vorheriger
@@ -18451,6 +18525,8 @@ eingetragene Partnerschaften, bei denen sich die Erwerbstätigkeit auf
 einen Partner beschränkt.
 
 Tarif C
+
+78
 
 Der Tarif C gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben und bei denen beide Ehegatten erwerbstätig sind
 (sogenannte Doppelverdiener). Der Tarif C gilt auch für gleichgeschlechtliche eingetragene Partnerschaften, sofern beide Partner erwerbstätig sind. Ab 1.1.2014 ist der Tarif C auch anzuwenden wenn
@@ -18495,14 +18571,12 @@ quellensteuer@ag.ch
 www.ag.ch/steuern
 
 Quellensteuer
-2018
+2019
 Monatstarif ohne Kirchensteuer (N)
 
 Anhang 2 zur Verordnung über die
 Quellensteuer vom 22. November 2000
-Gültig ab 1. Januar 2018
-
-2
+Gültig ab 1. Januar 2019
 
 INHALTSVERZEICHNIS
 Seite
@@ -18543,10 +18617,24 @@ Kantons- und Gemeindesteuern
 Direkte Bundessteuer
 Feuerwehrsteuer
 
+2
+
 3
 
 ERLÄUTERUNGEN
 1.
+
+3.
+
+Beginn Steuerpflicht
+Die Steuerpflicht für quellensteuerpflichtige Personen (auch minderjährige
+Kinder) beginnt in demjenigen Monat, in welchem Einkünfte erstmals von einer Leistungsschuldnerin oder einem Leistungsschuldner ausgerichtet werden.
+
+4.
+
+Bewertung der Naturalleistungen
+Es sind grundsätzlich die jeweiligen Ansätze der Eidgenössischen Alters- und
+Hinterlassenenversicherung massgebend. Sie betragen gegenwärtig:
 
 Berechnungsbeispiele
 Gratifikationen, 13. Monatslohn, Treueprämien, Nachzahlungen von Teuerungszulagen, Provisionen und ähnliche Leistungen
@@ -18554,6 +18642,7 @@ Massgebend für die Besteuerung der Einmalzahlungen ist der im Tarif abgelesene 
 und Einmalzahlung ergibt. Der so ermittelte Steuersatz ist auf die effektive
 Gesamtauszahlung in der entsprechenden Zahltagsperiode anzuwenden.
 
+Volle freie Station
 BEISPIEL:
 
 Lediger (Tarif A0N)
@@ -18567,48 +18656,6 @@ Gesamtzahlung
 
 CHF 9125.–
 
-Für den Quellensteuerabzug ist der im Schnittpunkt der Einkommensstufe
-CHF 9101.– bis 9150.– und der Kolonne Alleinstehende (A0N) aufgeführte
-Steuersatz von 13,1 % anzuwenden. Die Steuer beträgt CHF 1195.40.
-Teilsteuer-Berechnung (angebrochene Zahltagsperiode)
-Bei Ein- und Austritten während der Zahltagsperiode ist eine Teilsteuer-­
-Berechnung vorzunehmen. Mit Hilfe des Prozentsatzes im Tarif lässt sich die
-Teilsteuer genau ermitteln.
-BEISPIEL:
-
-Verheirateter (Ehefrau nicht erwerbstätig)
-2 Kinder (Tarif B2N)
-Monatslohn
-Teileinkommen in 10 Tagen
-
-CHF 6000.–
-CHF 2000.–
-
-Bei der Einkommensstufe CHF 6000.– und der Kolonne «2 Kinder» ergibt sich
-ein Steuersatz von 2,0 %. Auf das Teileinkommen von CHF 2000.– ergibt sich
-eine Steuer von CHF 40.–.
-2.
-
-4
-
-Kinderabzug
-Der Kinderabzug kann gewährt werden für Kinder, die unter elterlicher Sorge
-stehen (minderjährige Kinder) sowie für volljährige Kinder, die in Ausbildung
-stehen und die steuerpflichtige Person zur Hauptsache für deren Unterhalt
-aufkommt.
-
-3.
-
-Beginn Steuerpflicht
-Die Steuerpflicht für quellensteuerpflichtige Personen (auch minderjährige
-Kinder) beginnt in demjenigen Monat, in welchem Einkünfte erstmals von einer Leistungsschuldnerin oder einem Leistungsschuldner ausgerichtet werden.
-
-4.
-
-Bewertung der Naturalleistungen
-Es sind grundsätzlich die jeweiligen Ansätze der Eidgenössischen Alters- und
-Hinterlassenenversicherung massgebend. Sie betragen gegenwärtig:
-Volle freie Station
 im Tag
 im Monat
 im Jahr
@@ -18622,10 +18669,27 @@ CHF
 11880.00
 
 Falls nicht die volle freie Station gewährt wird, gelten folgende Ansätze:
-für Morgenessen
-für Mittagessen
-für Nachtessen
-für Unterkunft
+Für den Quellensteuerabzug ist der im Schnittpunkt der Einkommensstufe
+CHF 9101.– bis 9150.– und der Kolonne Alleinstehende (A0N) aufgeführte
+Steuersatz von 13,2 % anzuwenden. Die Steuer beträgt CHF 1204.50.
+Teilsteuer-Berechnung (angebrochene Zahltagsperiode)
+Bei Ein- und Austritten während der Zahltagsperiode ist eine Teilsteuer-­
+Berechnung vorzunehmen. Mit Hilfe des Prozentsatzes im Tarif lässt sich die
+Teilsteuer genau ermitteln.
+BEISPIEL:
+
+Verheirateter (Ehefrau nicht erwerbstätig)
+2 Kinder (Tarif B2N)
+Monatslohn
+Teileinkommen in 10 Tagen
+
+4
+
+Kinderabzug
+Der Kinderabzug kann gewährt werden für Kinder, die unter elterlicher Sorge
+stehen (minderjährige Kinder) sowie für volljährige Kinder, die in Ausbildung
+stehen und die steuerpflichtige Person zur Hauptsache für deren Unterhalt
+aufkommt.
 
 CHF
 CHF
@@ -18650,6 +18714,20 @@ Besteuerung von echten Grenzgängern aus Deutschland
 Auf den an echte Grenzgänger aus Deutschland bezahlten Bruttolöhnen
 (ohne Spesenanteile) ist eine Quellensteuer zum Einheitssatz von 4,5 % in
 Abzug zu bringen. Echte Grenzgänger sind Personen, die grundsätzlich jeden Tag an ihren deutschen Wohnsitz zurückkehren können.
+
+CHF 6000.–
+CHF 2000.–
+
+Bei der Einkommensstufe CHF 6000.– und der Kolonne «2 Kinder» ergibt sich
+ein Steuersatz von 2,1 %. Auf das Teileinkommen von CHF 2000.– ergibt sich
+eine Steuer von CHF 42.–.
+2.
+
+für Morgenessen
+für Mittagessen
+für Nachtessen
+für Unterkunft
+
 Die echte Grenzgängereigenschaft geht verloren, wenn pro Jahr mehr als
 60 beruflich bedingte Nichtrückkehrtage vorliegen. In diesen Fällen erfolgt
 die Besteuerung nach den ordentlichen Quellensteuertarifen (siehe spezielles
@@ -18667,133 +18745,15 @@ und Nebenleistungen)
 
 Ledige, Getrennte,
 Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammenleben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
 0 Kinder
 
 1 Kind
 
-A0N
-
-A1N
-
-CHF
-
-6
-
-%
-
-CHF
-
-0 – 250
-251 – 300
-301 – 350
-351 – 400
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-401 – 450
-451 – 500
-501 – 550
-551 – 600
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-601 – 650
-651 – 700
-701 – 750
-751 – 800
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-801 – 850
-851 – 900
-901 – 950
-951 – 1000
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1001 – 1050
-1051 – 1100
-1101 – 1150
-1151 – 1200
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1201 – 1250
-1251 – 1300
-1301 – 1350
-1351 – 1400
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1401 – 1450
-1451 – 1500
-1501 – 1550
-1551 – 1600
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-%
-
-Ausgabe 2018
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
-und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
-zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
 2 Kinder
 
 3 Kinder
@@ -18803,6 +18763,10 @@ zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
 5 Kinder
 
 6 Kinder
+
+A0N
+
+A1N
 
 A2N
 
@@ -18816,6 +18780,18 @@ A6N
 
 CHF
 
+6
+
+Ausgabe 2019
+
+%
+
+CHF
+
+%
+
+CHF
+
 %
 
 CHF
@@ -18832,10 +18808,10 @@ CHF
 
 CHF
 
-2
-2
-2
-2
+0-250
+251-300
+301-350
+351-400
 
 2
 2
@@ -18872,10 +18848,10 @@ CHF
 2
 2
 
-2
-2
-2
-2
+401-450
+451-500
+501-550
+551-600
 
 2
 2
@@ -18912,10 +18888,10 @@ CHF
 2
 2
 
-2
-2
-2
-2
+601-650
+651-700
+701-750
+751-800
 
 2
 2
@@ -18952,6 +18928,21 @@ CHF
 2
 2
 
+801-850
+851-900
+901-950
+951-1000
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
 2
 2
 2
@@ -18971,6 +18962,96 @@ CHF
 2
 2
 2
+
+2
+2
+2
+2
+
+1001-1050
+1051-1100
+1101-1150
+1151-1200
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1201-1250
+1251-1300
+1301-1350
+1351-1400
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1401-1450
+1451-1500
+1501-1550
+1551-1600
 
 2
 2
@@ -19021,28 +19102,73 @@ und Nebenleistungen)
 
 Ledige, Getrennte,
 Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammenleben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
 0 Kinder
 
 1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
 
 A0N
 
 A1N
 
+A2N
+
+A3N
+
+A4N
+
+A5N
+
+A6N
+
 CHF
 
 8
 
+Ausgabe 2019
+
 %
 
 CHF
 
 %
 
-1601 – 1650
-1651 – 1700
-1701 – 1750
-1751 – 1800
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+1601-1650
+1651-1700
+1701-1750
+1751-1800
 
 2
 2
@@ -19054,10 +19180,35 @@ CHF
 2
 2
 
-1801 – 1850
-1851 – 1900
-1901 – 1950
-1951 – 2000
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1801-1850
+1851-1900
+1901-1950
+1951-2000
 
 2
 2
@@ -19072,10 +19223,35 @@ CHF
 2
 2
 
-2001 – 2050
-2051 – 2100
-2101 – 2150
-2151 – 2200
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2001-2050
+2051-2100
+2101-2150
+2151-2200
 
 12
 14
@@ -19092,17 +19268,42 @@ CHF
 2
 2
 
-2201 – 2250
-2251 – 2300
-2301 – 2350
-2351 – 2400
+2
+2
+2
+2
 
-17
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2201-2250
+2251-2300
+2301-2350
+2351-2400
+
+20
 20
 23
 26
 
-0.8
+0.9
 0.9
 1.0
 1.1
@@ -19112,10 +19313,35 @@ CHF
 2
 2
 
-2401 – 2450
-2451 – 2500
-2501 – 2550
-2551 – 2600
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2401-2450
+2451-2500
+2501-2550
+2551-2600
 
 29
 59
@@ -19132,10 +19358,35 @@ CHF
 2
 2
 
-2601 – 2650
-2651 – 2700
-2701 – 2750
-2751 – 2800
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2601-2650
+2651-2700
+2701-2750
+2751-2800
 
 70
 74
@@ -19154,10 +19405,35 @@ CHF
 
 0.3
 
-2801 – 2850
-2851 – 2900
-2901 – 2950
-2951 – 3000
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2801-2850
+2851-2900
+2901-2950
+2951-3000
 
 87
 92
@@ -19178,198 +19454,6 @@ CHF
 0.4
 0.5
 0.5
-
-Ausgabe 2018
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
-und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
-zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-A2N
-
-A3N
-
-A4N
-
-A5N
-
-A6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
 
 2
 2
@@ -19410,203 +19494,19 @@ und Nebenleistungen)
 
 10
 
+Ausgabe 2019
+
 Ledige, Getrennte,
 Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammenleben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
 0 Kinder
 
 1 Kind
 
-A0N
-
-A1N
-
-CHF
-
-%
-
-CHF
-
-%
-
-3001 – 3050
-3051 – 3100
-3101 – 3150
-3151 – 3200
-
-114
-116
-121
-127
-
-3.8
-3.8
-3.9
-4.0
-
-18
-21
-25
-25
-
-0.6
-0.7
-0.8
-0.8
-
-3201 – 3250
-3251 – 3300
-3301 – 3350
-3351 – 3400
-
-132
-137
-142
-148
-
-4.1
-4.2
-4.3
-4.4
-
-29
-29
-63
-64
-
-0.9
-0.9
-1.9
-1.9
-
-3401 – 3450
-3451 – 3500
-3501 – 3550
-3551 – 3600
-
-154
-159
-165
-178
-
-4.5
-4.6
-4.7
-5.0
-
-68
-72
-77
-82
-
-2.0
-2.1
-2.2
-2.3
-
-3601 – 3650
-3651 – 3700
-3701 – 3750
-3751 – 3800
-
-184
-191
-197
-200
-
-5.1
-5.2
-5.3
-5.3
-
-87
-88
-93
-98
-
-2.4
-2.4
-2.5
-2.6
-
-3801 – 3850
-3851 – 3900
-3901 – 3950
-3951 – 4000
-
-206
-213
-219
-226
-
-5.4
-5.5
-5.6
-5.7
-
-103
-116
-121
-123
-
-2.7
-3.0
-3.1
-3.1
-
-4001 – 4050
-4051 – 4100
-4101 – 4150
-4151 – 4200
-
-233
-236
-255
-263
-
-5.8
-5.8
-6.2
-6.3
-
-128
-134
-140
-146
-
-3.2
-3.3
-3.4
-3.5
-
-4201 – 4250
-4251 – 4300
-4301 – 4350
-4351 – 4400
-
-270
-273
-281
-284
-
-6.4
-6.4
-6.5
-6.5
-
-152
-158
-160
-166
-
-3.6
-3.7
-3.7
-3.8
-
-Ausgabe 2018
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
-und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
-zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
 2 Kinder
 
 3 Kinder
@@ -19616,6 +19516,10 @@ zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
 5 Kinder
 
 6 Kinder
+
+A0N
+
+A1N
 
 A2N
 
@@ -19647,45 +19551,38 @@ CHF
 
 %
 
-3
-3
-3
-3
+CHF
 
-0.1
-0.1
-0.1
-0.1
+%
 
-3
-3
-3
-3
+CHF
 
-0.1
-0.1
-0.1
-0.1
+%
 
-3
-3
-3
-3
+3001-3050
+3051-3100
+3101-3150
+3151-3200
 
-0.1
-0.1
-0.1
-0.1
+114
+119
+125
+127
 
-3
-3
-3
-3
+3.8
+3.9
+4.0
+4.0
 
-0.1
-0.1
-0.1
-0.1
+18
+21
+25
+25
+
+0.6
+0.7
+0.8
+0.8
 
 3
 3
@@ -19737,6 +19634,31 @@ CHF
 0.1
 0.1
 
+3201-3250
+3251-3300
+3301-3350
+3351-3400
+
+135
+137
+142
+148
+
+4.2
+4.2
+4.3
+4.4
+
+29
+32
+63
+67
+
+0.9
+1.0
+1.9
+2.0
+
 3
 3
 3
@@ -19746,6 +19668,71 @@ CHF
 0.1
 0.1
 0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3401-3450
+3451-3500
+3501-3550
+3551-3600
+
+154
+159
+165
+182
+
+4.5
+4.6
+4.7
+5.1
+
+68
+72
+77
+82
+
+2.0
+2.1
+2.2
+2.3
 
 3
 3
@@ -19797,6 +19784,31 @@ CHF
 0.1
 0.1
 
+3601-3650
+3651-3700
+3701-3750
+3751-3800
+
+188
+191
+197
+203
+
+5.2
+5.2
+5.3
+5.4
+
+87
+88
+93
+98
+
+2.4
+2.4
+2.5
+2.6
+
 10
 11
 14
@@ -19847,6 +19859,31 @@ CHF
 0.1
 0.1
 
+3801-3850
+3851-3900
+3901-3950
+3951-4000
+
+210
+213
+219
+226
+
+5.5
+5.5
+5.6
+5.7
+
+103
+116
+121
+127
+
+2.7
+3.0
+3.1
+3.2
+
 19
 19
 23
@@ -19896,6 +19933,31 @@ CHF
 0.1
 0.1
 0.1
+
+4001-4050
+4051-4100
+4101-4150
+4151-4200
+
+233
+240
+259
+263
+
+5.8
+5.9
+6.3
+6.3
+
+132
+134
+140
+146
+
+3.3
+3.3
+3.4
+3.5
 
 28
 28
@@ -19946,6 +20008,31 @@ CHF
 0.1
 0.1
 0.1
+
+4201-4250
+4251-4300
+4301-4350
+4351-4400
+
+270
+273
+281
+288
+
+6.4
+6.4
+6.5
+6.6
+
+152
+158
+164
+166
+
+3.6
+3.7
+3.8
+3.8
 
 67
 72
@@ -20009,203 +20096,19 @@ und Nebenleistungen)
 
 12
 
+Ausgabe 2019
+
 Ledige, Getrennte,
 Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammenleben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
 0 Kinder
 
 1 Kind
 
-A0N
-
-A1N
-
-CHF
-
-%
-
-CHF
-
-%
-
-4401 – 4450
-4451 – 4500
-4501 – 4550
-4551 – 4600
-
-292
-299
-303
-311
-
-6.6
-6.7
-6.7
-6.8
-
-181
-187
-194
-196
-
-4.1
-4.2
-4.3
-4.3
-
-4601 – 4650
-4651 – 4700
-4701 – 4750
-4751 – 4800
-
-319
-322
-330
-339
-
-6.9
-6.9
-7.0
-7.1
-
-203
-210
-217
-219
-
-4.4
-4.5
-4.6
-4.6
-
-4801 – 4850
-4851 – 4900
-4901 – 4950
-4951 – 5000
-
-347
-355
-364
-368
-
-7.2
-7.3
-7.4
-7.4
-
-226
-234
-241
-258
-
-4.7
-4.8
-4.9
-5.2
-
-5001 – 5050
-5051 – 5100
-5101 – 5150
-5151 – 5200
-
-376
-385
-394
-398
-
-7.5
-7.6
-7.7
-7.7
-
-266
-268
-276
-284
-
-5.3
-5.3
-5.4
-5.5
-
-5201 – 5250
-5251 – 5300
-5301 – 5350
-5351 – 5400
-
-407
-416
-426
-430
-
-7.8
-7.9
-8.0
-8.0
-
-287
-295
-303
-306
-
-5.5
-5.6
-5.7
-5.7
-
-5401 – 5450
-5451 – 5500
-5501 – 5550
-5551 – 5600
-
-439
-443
-453
-462
-
-8.1
-8.1
-8.2
-8.3
-
-314
-323
-331
-340
-
-5.8
-5.9
-6.0
-6.1
-
-5601 – 5650
-5651 – 5700
-5701 – 5750
-5751 – 5800
-
-472
-482
-492
-496
-
-8.4
-8.5
-8.6
-8.6
-
-348
-357
-366
-375
-
-6.2
-6.3
-6.4
-6.5
-
-Ausgabe 2018
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
-und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
-zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
 2 Kinder
 
 3 Kinder
@@ -20215,6 +20118,10 @@ zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
 5 Kinder
 
 6 Kinder
+
+A0N
+
+A1N
 
 A2N
 
@@ -20246,13 +20153,46 @@ CHF
 
 %
 
+CHF
+
+%
+
+CHF
+
+%
+
+4401-4450
+4451-4500
+4501-4550
+4551-4600
+
+296
+299
+307
+311
+
+6.7
+6.7
+6.8
+6.8
+
+185
+187
+194
+201
+
+4.2
+4.2
+4.3
+4.4
+
 84
-85
+89
 90
 96
 
 1.9
-1.9
+2.0
 2.0
 2.1
 
@@ -20296,13 +20236,38 @@ CHF
 0.1
 0.1
 
+4601-4650
+4651-4700
+4701-4750
+4751-4800
+
+319
+327
+335
+339
+
+6.9
+7.0
+7.1
+7.1
+
+203
+210
+217
+224
+
+4.4
+4.5
+4.6
+4.7
+
 101
-102
+107
 118
 124
 
 2.2
-2.2
+2.3
 2.5
 2.6
 
@@ -20346,6 +20311,31 @@ CHF
 0.1
 0.1
 
+4801-4850
+4851-4900
+4901-4950
+4951-5000
+
+347
+355
+364
+373
+
+7.2
+7.3
+7.4
+7.5
+
+231
+234
+241
+258
+
+4.8
+4.8
+4.9
+5.2
+
 130
 131
 137
@@ -20356,12 +20346,12 @@ CHF
 2.8
 2.9
 
-24
+28
 29
 34
 64
 
-0.5
+0.6
 0.6
 0.7
 1.3
@@ -20395,6 +20385,31 @@ CHF
 0.1
 0.1
 0.1
+
+5001-5050
+5051-5100
+5101-5150
+5151-5200
+
+381
+385
+394
+403
+
+7.6
+7.6
+7.7
+7.8
+
+266
+274
+281
+284
+
+5.3
+5.4
+5.5
+5.5
 
 150
 152
@@ -20446,25 +20461,50 @@ CHF
 0.1
 0.1
 
+5201-5250
+5251-5300
+5301-5350
+5351-5400
+
+412
+416
+426
+435
+
+7.9
+7.9
+8.0
+8.1
+
+292
+295
+303
+311
+
+5.6
+5.6
+5.7
+5.8
+
 172
 184
 191
-193
+198
 
 3.3
 3.5
 3.6
-3.6
+3.7
 
 83
 84
 90
-91
+96
 
 1.6
 1.6
 1.7
-1.7
+1.8
 
 5
 10
@@ -20496,15 +20536,40 @@ CHF
 0.1
 0.1
 
+5401-5450
+5451-5500
+5501-5550
+5551-5600
+
+439
+448
+458
+468
+
+8.1
+8.2
+8.3
+8.4
+
+314
+323
+331
+340
+
+5.8
+5.9
+6.0
+6.1
+
 200
 208
 215
-217
+223
 
 3.7
 3.8
 3.9
-3.9
+4.0
 
 97
 104
@@ -20546,13 +20611,38 @@ CHF
 0.1
 0.1
 
+5601-5650
+5651-5700
+5701-5750
+5751-5800
+
+478
+482
+492
+502
+
+8.5
+8.5
+8.6
+8.7
+
+348
+357
+366
+375
+
+6.2
+6.3
+6.4
+6.5
+
 230
-232
+238
 240
 259
 
 4.1
-4.1
+4.2
 4.2
 4.5
 
@@ -20608,203 +20698,19 @@ und Nebenleistungen)
 
 14
 
+Ausgabe 2019
+
 Ledige, Getrennte,
 Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammenleben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
 0 Kinder
 
 1 Kind
 
-A0N
-
-A1N
-
-CHF
-
-%
-
-CHF
-
-%
-
-5801 – 5850
-5851 – 5900
-5901 – 5950
-5951 – 6000
-
-506
-517
-527
-537
-
-8.7
-8.8
-8.9
-9.0
-
-384
-393
-402
-406
-
-6.6
-6.7
-6.8
-6.8
-
-6001 – 6050
-6051 – 6100
-6101 – 6150
-6151 – 6200
-
-542
-552
-563
-574
-
-9.0
-9.1
-9.2
-9.3
-
-415
-425
-434
-444
-
-6.9
-7.0
-7.1
-7.2
-
-6201 – 6250
-6251 – 6300
-6301 – 6350
-6351 – 6400
-
-578
-589
-600
-612
-
-9.3
-9.4
-9.5
-9.6
-
-454
-458
-468
-478
-
-7.3
-7.3
-7.4
-7.5
-
-6401 – 6450
-6451 – 6500
-6501 – 6550
-6551 – 6600
-
-616
-628
-639
-644
-
-9.6
-9.7
-9.8
-9.8
-
-488
-498
-508
-512
-
-7.6
-7.7
-7.8
-7.8
-
-6601 – 6650
-6651 – 6700
-6701 – 6750
-6751 – 6800
-
-655
-667
-672
-684
-
-9.9
-10.0
-10.0
-10.1
-
-523
-534
-544
-548
-
-7.9
-8.0
-8.1
-8.1
-
-6801 – 6850
-6851 – 6900
-6901 – 6950
-6951 – 7000
-
-696
-708
-713
-725
-
-10.2
-10.3
-10.3
-10.4
-
-559
-570
-581
-585
-
-8.2
-8.3
-8.4
-8.4
-
-7001 – 7050
-7051 – 7100
-7101 – 7150
-7151 – 7200
-
-737
-742
-755
-760
-
-10.5
-10.5
-10.6
-10.6
-
-597
-608
-612
-624
-
-8.5
-8.6
-8.6
-8.7
-
-Ausgabe 2018
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
-und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
-zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
 2 Kinder
 
 3 Kinder
@@ -20814,6 +20720,10 @@ zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
 5 Kinder
 
 6 Kinder
+
+A0N
+
+A1N
 
 A2N
 
@@ -20845,15 +20755,48 @@ CHF
 
 %
 
+CHF
+
+%
+
+CHF
+
+%
+
+5801-5850
+5851-5900
+5901-5950
+5951-6000
+
+512
+522
+533
+537
+
+8.8
+8.9
+9.0
+9.0
+
+384
+393
+402
+412
+
+6.6
+6.7
+6.8
+6.9
+
 267
 276
 284
-286
+292
 
 4.6
 4.7
 4.8
-4.8
+4.9
 
 151
 158
@@ -20868,12 +20811,12 @@ CHF
 69
 70
 77
-77
+83
 
 1.2
 1.2
 1.3
-1.3
+1.4
 
 5
 5
@@ -20894,6 +20837,31 @@ CHF
 0.1
 0.1
 0.1
+
+6001-6050
+6051-6100
+6101-6150
+6151-6200
+
+548
+558
+569
+574
+
+9.1
+9.2
+9.3
+9.3
+
+421
+431
+434
+444
+
+7.0
+7.1
+7.1
+7.2
 
 295
 303
@@ -20907,12 +20875,12 @@ CHF
 
 186
 194
-196
+202
 203
 
 3.1
 3.2
-3.2
+3.3
 3.3
 
 84
@@ -20945,25 +20913,50 @@ CHF
 0.1
 0.1
 
+6201-6250
+6251-6300
+6301-6350
+6351-6400
+
+585
+596
+607
+612
+
+9.4
+9.5
+9.6
+9.6
+
+454
+464
+474
+484
+
+7.3
+7.4
+7.5
+7.6
+
 329
-332
+338
 347
-350
+357
 
 5.3
-5.3
+5.4
 5.5
-5.5
+5.6
 
 211
 219
 227
-229
+235
 
 3.4
 3.5
 3.6
-3.6
+3.7
 
 105
 119
@@ -20978,12 +20971,12 @@ CHF
 18
 25
 25
-25
+31
 
 0.3
 0.4
 0.4
-0.4
+0.5
 
 6
 6
@@ -20995,14 +20988,39 @@ CHF
 0.1
 0.1
 
-359
-369
-378
+6401-6450
+6451-6500
+6501-6550
+6551-6600
+
+623
+634
+639
+650
+
+9.7
+9.8
+9.8
+9.9
+
+488
+498
+508
+519
+
+7.6
+7.7
+7.8
+7.9
+
+366
+375
+384
 387
 
-5.6
 5.7
 5.8
+5.9
 5.9
 
 237
@@ -21045,25 +21063,50 @@ CHF
 0.1
 0.1
 
+6601-6650
+6651-6700
+6701-6750
+6751-6800
+
+662
+667
+679
+691
+
+10.0
+10.0
+10.1
+10.2
+
+530
+534
+544
+555
+
+8.0
+8.0
+8.1
+8.2
+
 397
 407
-410
-420
+416
+426
 
 6.0
 6.1
-6.1
 6.2
+6.3
 
 278
 287
 295
-298
+304
 
 4.2
 4.3
 4.4
-4.4
+4.5
 
 159
 166
@@ -21095,12 +21138,37 @@ CHF
 0.2
 0.2
 
-429
+6801-6850
+6851-6900
+6901-6950
+6951-7000
+
+702
+708
+720
+732
+
+10.3
+10.3
+10.4
+10.5
+
+566
+570
+581
+592
+
+8.3
+8.3
+8.4
+8.5
+
+436
 440
 450
 460
 
-6.3
+6.4
 6.4
 6.5
 6.6
@@ -21116,12 +21184,12 @@ CHF
 4.8
 
 197
-199
+206
 207
 216
 
 2.9
-2.9
+3.0
 3.0
 3.1
 
@@ -21145,33 +21213,58 @@ CHF
 0.3
 0.3
 
-463
-474
+7001-7050
+7051-7100
+7101-7150
+7151-7200
+
+737
+749
+755
+767
+
+10.5
+10.6
+10.6
+10.7
+
+604
+608
+619
+631
+
+8.6
+8.6
+8.7
+8.8
+
+470
+481
 484
 495
 
-6.6
 6.7
+6.8
 6.8
 6.9
 
 344
 353
-356
+363
 365
 
 4.9
 5.0
-5.0
+5.1
 5.1
 
 224
-226
+233
 235
 243
 
 3.2
-3.2
+3.3
 3.3
 3.4
 
@@ -21207,203 +21300,19 @@ und Nebenleistungen)
 
 16
 
+Ausgabe 2019
+
 Ledige, Getrennte,
 Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammenleben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
 0 Kinder
 
 1 Kind
 
-A0N
-
-A1N
-
-CHF
-
-%
-
-CHF
-
-%
-
-7201 – 7250
-7251 – 7300
-7301 – 7350
-7351 – 7400
-
-773
-785
-791
-803
-
-10.7
-10.8
-10.8
-10.9
-
-635
-647
-651
-663
-
-8.8
-8.9
-8.9
-9.0
-
-7401 – 7450
-7451 – 7500
-7501 – 7550
-7551 – 7600
-
-809
-822
-827
-840
-
-10.9
-11.0
-11.0
-11.1
-
-668
-680
-692
-704
-
-9.0
-9.1
-9.2
-9.3
-
-7601 – 7650
-7651 – 7700
-7701 – 7750
-7751 – 7800
-
-846
-859
-872
-878
-
-11.1
-11.2
-11.3
-11.3
-
-709
-721
-733
-738
-
-9.3
-9.4
-9.5
-9.5
-
-7801 – 7850
-7851 – 7900
-7901 – 7950
-7951 – 8000
-
-892
-905
-919
-925
-
-11.4
-11.5
-11.6
-11.6
-
-751
-756
-768
-781
-
-9.6
-9.6
-9.7
-9.8
-
-8001 – 8050
-8051 – 8100
-8101 – 8150
-8151 – 8200
-
-938
-952
-958
-972
-
-11.7
-11.8
-11.8
-11.9
-
-786
-799
-812
-817
-
-9.8
-9.9
-10.0
-10.0
-
-8201 – 8250
-8251 – 8300
-8301 – 8350
-8351 – 8400
-
-987
-993
-1007
-1021
-
-12.0
-12.0
-12.1
-12.2
-
-830
-835
-849
-854
-
-10.1
-10.1
-10.2
-10.2
-
-8401 – 8450
-8451 – 8500
-8501 – 8550
-8551 – 8600
-
-1027
-1042
-1057
-1063
-
-12.2
-12.3
-12.4
-12.4
-
-867
-881
-886
-900
-
-10.3
-10.4
-10.4
-10.5
-
-Ausgabe 2018
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
-und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
-zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
 2 Kinder
 
 3 Kinder
@@ -21413,6 +21322,10 @@ zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
 5 Kinder
 
 6 Kinder
+
+A0N
+
+A1N
 
 A2N
 
@@ -21444,35 +21357,68 @@ CHF
 
 %
 
+CHF
+
+%
+
+CHF
+
+%
+
+7201-7250
+7251-7300
+7301-7350
+7351-7400
+
+780
+785
+798
+803
+
+10.8
+10.8
+10.9
+10.9
+
+635
+647
+659
+663
+
+8.8
+8.9
+9.0
+9.0
+
 505
-509
-520
+516
+527
 531
 
 7.0
-7.0
 7.1
+7.2
 7.2
 
 375
 385
 395
-398
+405
 
 5.2
 5.3
 5.4
-5.4
+5.5
 
-260
+267
 269
 278
-280
+287
 
-3.6
+3.7
 3.7
 3.8
-3.8
+3.9
 
 144
 152
@@ -21487,52 +21433,77 @@ CHF
 65
 72
 73
-73
+81
 
 0.9
 1.0
 1.0
-1.0
+1.1
 
-534
-545
-556
+7401-7450
+7451-7500
+7501-7550
+7551-7600
+
+816
+829
+835
+848
+
+11.0
+11.1
+11.1
+11.2
+
+675
+687
+699
+704
+
+9.1
+9.2
+9.3
+9.3
+
+542
+553
+564
 568
 
-7.2
 7.3
 7.4
 7.5
+7.5
 
-408
-418
+415
+426
 428
 439
 
-5.5
 5.6
+5.7
 5.7
 5.8
 
 289
 299
 308
-310
+318
 
 3.9
 4.0
 4.1
-4.1
+4.2
 
 170
 186
 195
-196
+204
 
 2.3
 2.5
 2.6
-2.6
+2.7
 
 81
 89
@@ -21544,23 +21515,48 @@ CHF
 1.2
 1.3
 
-571
-583
+7601-7650
+7651-7700
+7701-7750
+7751-7800
+
+854
+867
+872
+886
+
+11.2
+11.3
+11.3
+11.4
+
+716
+729
+733
+746
+
+9.4
+9.5
+9.5
+9.6
+
+579
+590
 594
 606
 
-7.5
 7.6
+7.7
 7.7
 7.8
 
-442
-452
+449
+460
 463
 474
 
-5.8
 5.9
+6.0
 6.0
 6.1
 
@@ -21594,32 +21590,57 @@ CHF
 1.6
 1.6
 
-610
+7801-7850
+7851-7900
+7901-7950
+7951-8000
+
+899
+905
+919
+933
+
+11.5
+11.5
+11.6
+11.7
+
+751
+763
+776
+781
+
+9.6
+9.7
+9.8
+9.8
+
+618
 622
 634
-638
+645
 
-7.8
+7.9
 7.9
 8.0
-8.0
+8.1
 
-477
-488
+485
+496
 499
 510
 
-6.1
 6.2
+6.3
 6.3
 6.4
 
-352
+359
 362
 372
 382
 
-4.5
+4.6
 4.6
 4.7
 4.8
@@ -21644,34 +21665,59 @@ CHF
 1.8
 1.9
 
+8001-8050
+8051-8100
+8101-8150
+8151-8200
+
+946
+952
+966
+981
+
+11.8
+11.8
+11.9
+12.0
+
+794
+799
+812
+825
+
+9.9
+9.9
+10.0
+10.1
+
 650
 662
-666
-678
+674
+686
 
 8.1
 8.2
-8.2
 8.3
+8.4
 
-513
-524
+521
+532
 536
 547
 
-6.4
 6.5
+6.6
 6.6
 6.7
 
 393
-395
-406
+403
+414
 416
 
 4.9
-4.9
 5.0
+5.1
 5.1
 
 272
@@ -21694,103 +21740,153 @@ CHF
 2.1
 2.3
 
+8201-8250
+8251-8300
+8301-8350
+8351-8400
+
+987
+1001
+1015
+1021
+
+12.0
+12.1
+12.2
+12.2
+
+830
+844
+849
+862
+
+10.1
+10.2
+10.2
+10.3
+
 690
-695
+703
 707
 720
 
 8.4
-8.4
+8.5
 8.5
 8.6
 
-551
+559
 562
 574
-577
+586
 
-6.7
+6.8
 6.8
 6.9
-6.9
+7.0
 
 427
-430
+438
 441
 452
 
 5.2
-5.2
+5.3
 5.3
 5.4
 
 304
-306
+314
 316
 326
 
 3.7
-3.7
+3.8
 3.8
 3.9
 
 189
 198
-199
+208
 209
 
 2.3
 2.4
-2.4
+2.5
 2.5
 
-724
+8401-8450
+8451-8500
+8501-8550
+8551-8600
+
+1036
+1050
+1057
+1071
+
+12.3
+12.4
+12.4
+12.5
+
+876
+881
+895
+908
+
+10.4
+10.4
+10.5
+10.6
+
+732
 737
 750
-754
+763
 
-8.6
+8.7
 8.7
 8.8
-8.8
+8.9
 
-589
+598
 601
-605
-617
+613
+625
 
-7.0
 7.1
 7.1
 7.2
+7.3
 
 463
-466
+474
 477
 488
 
 5.5
-5.5
+5.6
 5.6
 5.7
 
 337
 347
-349
+358
 360
 
 4.0
 4.1
-4.1
+4.2
 4.2
 
 219
-220
+228
 230
 240
 
 2.6
-2.6
+2.7
 2.7
 2.8
 
@@ -21806,203 +21902,19 @@ und Nebenleistungen)
 
 18
 
+Ausgabe 2019
+
 Ledige, Getrennte,
 Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammenleben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
 0 Kinder
 
 1 Kind
 
-A0N
-
-A1N
-
-CHF
-
-%
-
-CHF
-
-%
-
-8601 – 8650
-8651 – 8700
-8701 – 8750
-8751 – 8800
-
-1078
-1093
-1099
-1114
-
-12.5
-12.6
-12.6
-12.7
-
-914
-919
-933
-947
-
-10.6
-10.6
-10.7
-10.8
-
-8801 – 8850
-8851 – 8900
-8901 – 8950
-8951 – 9000
-
-1120
-1136
-1151
-1157
-
-12.7
-12.8
-12.9
-12.9
-
-961
-967
-981
-987
-
-10.9
-10.9
-11.0
-11.0
-
-9001 – 9050
-9051 – 9100
-9101 – 9150
-9151 – 9200
-
-1173
-1179
-1195
-1201
-
-13.0
-13.0
-13.1
-13.1
-
-1001
-1016
-1022
-1036
-
-11.1
-11.2
-11.2
-11.3
-
-9201 – 9250
-9251 – 9300
-9301 – 9350
-9351 – 9400
-
-1217
-1233
-1240
-1256
-
-13.2
-13.3
-13.3
-13.4
-
-1051
-1057
-1072
-1087
-
-11.4
-11.4
-11.5
-11.6
-
-9401 – 9450
-9451 – 9500
-9501 – 9550
-9551 – 9600
-
-1262
-1279
-1285
-1302
-
-13.4
-13.5
-13.5
-13.6
-
-1093
-1108
-1123
-1129
-
-11.6
-11.7
-11.8
-11.8
-
-9601 – 9650
-9651 – 9700
-9701 – 9750
-9751 – 9800
-
-1309
-1325
-1332
-1348
-
-13.6
-13.7
-13.7
-13.8
-
-1145
-1151
-1167
-1182
-
-11.9
-11.9
-12.0
-12.1
-
-9801 – 9850
-9851 – 9900
-9901 – 9950
-9951 – 10000
-
-1355
-1372
-1379
-1396
-
-13.8
-13.9
-13.9
-14.0
-
-1188
-1204
-1210
-1226
-
-12.1
-12.2
-12.2
-12.3
-
-Ausgabe 2018
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
-und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
-zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
 2 Kinder
 
 3 Kinder
@@ -22012,6 +21924,10 @@ zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
 5 Kinder
 
 6 Kinder
+
+A0N
+
+A1N
 
 A2N
 
@@ -22043,44 +21959,77 @@ CHF
 
 %
 
+CHF
+
+%
+
+CHF
+
+%
+
+8601-8650
+8651-8700
+8701-8750
+8751-8800
+
+1086
+1093
+1108
+1123
+
+12.6
+12.6
+12.7
+12.8
+
+914
+928
+942
+947
+
+10.6
+10.7
+10.8
+10.8
+
 767
-772
-785
+780
+793
 798
 
 8.9
-8.9
 9.0
+9.1
 9.1
 
 629
-633
-645
+641
+654
 658
 
 7.3
-7.3
 7.4
+7.5
 7.5
 
 500
-503
+511
 514
 526
 
 5.8
-5.8
+5.9
 5.9
 6.0
 
 370
 381
-383
+392
 394
 
 4.3
 4.4
-4.4
+4.5
 4.5
 
 258
@@ -22093,304 +22042,454 @@ CHF
 3.1
 3.2
 
-803
+8801-8850
+8851-8900
+8901-8950
+8951-9000
+
+1129
+1144
+1151
+1166
+
+12.8
+12.9
+12.9
+13.0
+
+961
+976
+981
+996
+
+10.9
+11.0
+11.0
+11.1
+
+811
 816
-821
+830
 834
 
-9.1
 9.2
 9.2
 9.3
+9.3
 
-661
-674
+670
+683
 687
-691
+700
 
-7.5
 7.6
 7.7
 7.7
+7.8
 
-529
+538
 541
 553
-556
+565
 
-6.0
+6.1
 6.1
 6.2
-6.2
+6.3
 
 405
 417
-419
+428
 430
 
 4.6
 4.7
-4.7
+4.8
 4.8
 
-282
+291
 292
 303
 305
 
-3.2
+3.3
 3.3
 3.4
 3.4
 
-839
-853
-866
-871
+9001-9050
+9051-9100
+9101-9150
+9151-9200
 
-9.3
+1173
+1188
+1204
+1211
+
+13.0
+13.1
+13.2
+13.2
+
+1010
+1025
+1031
+1045
+
+11.2
+11.3
+11.3
+11.4
+
+848
+862
+866
+880
+
 9.4
 9.5
 9.5
+9.6
 
 703
 716
-720
+730
 734
 
 7.8
 7.9
-7.9
+8.0
 8.0
 
 568
 580
-584
+593
 596
 
 6.3
 6.4
-6.4
+6.5
 6.5
 
 442
-444
+453
 456
 467
 
 4.9
-4.9
+5.0
 5.0
 5.1
 
 315
 326
-328
+337
 339
 
 3.5
 3.6
-3.6
 3.7
+3.7
+
+9201-9250
+9251-9300
+9301-9350
+9351-9400
+
+1226
+1233
+1249
+1256
+
+13.3
+13.3
+13.4
+13.4
+
+1051
+1066
+1081
+1087
+
+11.4
+11.5
+11.6
+11.6
 
 885
 899
-904
-918
+913
+928
 
 9.6
 9.7
-9.7
 9.8
+9.9
 
-738
-751
+747
+760
 764
-768
+778
 
-8.0
 8.1
 8.2
 8.2
+8.3
 
 608
-612
+621
 624
 637
 
 6.6
-6.6
+6.7
 6.7
 6.8
 
-470
+479
 482
 494
-496
+506
 
-5.1
+5.2
 5.2
 5.3
-5.3
+5.4
 
 350
 361
-363
+373
 375
 
 3.8
 3.9
-3.9
+4.0
 4.0
 
+9401-9450
+9451-9500
+9501-9550
+9551-9600
+
+1272
+1279
+1295
+1311
+
+13.5
+13.5
+13.6
+13.7
+
+1102
+1118
+1123
+1139
+
+11.7
+11.8
+11.8
+11.9
+
 933
-938
-952
+947
+962
 967
 
 9.9
-9.9
 10.0
+10.1
 10.1
 
 782
-786
-800
+795
+809
 813
 
 8.3
-8.3
 8.4
 8.5
+8.5
 
-640
+650
 653
 666
-670
+679
 
-6.8
+6.9
 6.9
 7.0
-7.0
+7.1
 
 508
 521
 533
-536
+545
 
 5.4
 5.5
 5.6
-5.6
+5.7
 
 386
-388
+397
 400
 411
 
 4.1
-4.1
+4.2
 4.2
 4.3
 
-972
-986
-1001
-1006
+9601-9650
+9651-9700
+9701-9750
+9751-9800
 
-10.1
+1318
+1335
+1342
+1358
+
+13.7
+13.8
+13.8
+13.9
+
+1155
+1161
+1176
+1182
+
+12.0
+12.0
+12.1
+12.1
+
+981
+996
+1001
+1016
+
 10.2
 10.3
 10.3
+10.4
 
-818
+827
 832
-836
-850
+846
+860
 
-8.5
 8.6
 8.6
 8.7
+8.8
 
 683
-686
-700
+696
+709
 713
 
 7.1
-7.1
 7.2
+7.3
 7.3
 
 548
-551
-564
+561
+573
 576
 
 5.7
-5.7
 5.8
 5.9
+5.9
 
-413
+423
 425
 437
 449
 
-4.3
+4.4
 4.4
 4.5
 4.6
 
-1021
-1036
-1042
-1057
+9801-9850
+9851-9900
+9901-9950
+9951-10000
 
-10.4
+1365
+1382
+1389
+1406
+
+13.9
+14.0
+14.0
+14.1
+
+1198
+1204
+1220
+1236
+
+12.2
+12.2
+12.3
+12.4
+
+1031
+1036
+1052
+1067
+
 10.5
 10.5
 10.6
+10.7
 
-854
-869
+864
+878
 883
-887
+897
 
-8.7
 8.8
 8.9
 8.9
+9.0
 
-717
+727
 730
-734
-748
+744
+758
 
-7.3
 7.4
 7.4
 7.5
+7.6
 
-579
+589
 592
 605
-608
+618
 
-5.9
+6.0
 6.0
 6.1
-6.1
+6.2
 
 451
 464
-466
+476
 478
 
 4.6
 4.7
-4.7
+4.8
 4.8
 
 19
@@ -22405,133 +22504,15 @@ und Nebenleistungen)
 
 Ledige, Getrennte,
 Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammenleben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
 0 Kinder
 
 1 Kind
 
-A0N
-
-A1N
-
-CHF
-
-20
-
-%
-
-CHF
-
-%
-
-10001 – 10500
-10501 – 11000
-11001 – 11500
-11501 – 12000
-
-14.2
-14.6
-15.1
-15.6
-
-12.6
-13.1
-13.5
-14.0
-
-12001 – 12500
-12501 – 13000
-13001 – 13500
-13501 – 14000
-
-16.1
-16.5
-16.9
-17.3
-
-14.5
-15.0
-15.5
-15.9
-
-14001 – 14500
-14501 – 15000
-15001 – 15500
-15501 – 16000
-
-17.7
-18.0
-18.4
-18.7
-
-16.3
-16.7
-17.1
-17.5
-
-16001 – 16500
-16501 – 17000
-17001 – 17500
-17501 – 18000
-
-19.0
-19.3
-19.6
-19.9
-
-17.8
-18.1
-18.4
-18.8
-
-18001 – 18500
-18501 – 19000
-19001 – 19500
-19501 – 20000
-
-20.3
-20.6
-20.8
-21.1
-
-19.1
-19.4
-19.7
-20.0
-
-20001 – 20500
-20501 – 21000
-21001 – 21500
-21501 – 22000
-
-21.4
-21.6
-21.9
-22.1
-
-20.3
-20.6
-20.8
-21.1
-
-22001 – 22500
-22501 – 23000
-23001 – 23500
-23501 – 24000
-
-22.3
-22.5
-22.7
-22.9
-
-21.3
-21.6
-21.8
-22.0
-
-Ausgabe 2018
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
-und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
-zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
 2 Kinder
 
 3 Kinder
@@ -22541,6 +22522,10 @@ zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
 5 Kinder
 
 6 Kinder
+
+A0N
+
+A1N
 
 A2N
 
@@ -22554,6 +22539,18 @@ A6N
 
 CHF
 
+20
+
+Ausgabe 2019
+
+%
+
+CHF
+
+%
+
+CHF
+
 %
 
 CHF
@@ -22572,180 +22569,285 @@ CHF
 
 %
 
-10.9
-11.5
+10001-10500
+10501-11000
+11001-11500
+11501-12000
+
+14.3
+14.7
+15.2
+15.7
+
+12.7
+13.2
+13.6
+14.1
+
+11.0
+11.6
 12.1
-12.5
+12.6
 
-9.3
+9.4
 10.0
 10.6
-11.1
+11.2
 
-7.8
-8.4
+7.9
+8.5
 9.1
 9.7
 
 6.5
 7.1
-7.6
+7.7
 8.3
 
 5.2
 5.8
 6.4
-6.9
+7.0
 
-13.0
-13.5
-14.0
-14.5
+12001-12500
+12501-13000
+13001-13500
+13501-14000
 
-11.6
-12.1
-12.6
+16.2
+16.6
+17.0
+17.4
+
+14.6
+15.1
+15.6
+16.0
+
+13.1
+13.6
+14.1
+14.6
+
+11.7
+12.2
+12.7
 13.2
 
 10.3
-10.8
-11.3
-11.8
+10.9
+11.4
+11.9
 
 8.9
 9.5
-10.0
-10.5
+10.1
+10.6
 
-7.5
+7.6
 8.2
 8.8
-9.3
+9.4
 
-15.0
-15.4
-15.8
-16.2
+14001-14500
+14501-15000
+15001-15500
+15501-16000
 
-13.6
-14.1
-14.5
-14.9
+17.8
+18.1
+18.5
+18.8
 
-12.3
-12.8
-13.3
-13.7
-
-11.0
-11.5
-12.1
-12.5
-
-9.8
-10.3
-10.8
-11.3
-
-16.6
-17.0
-17.3
+16.4
+16.8
+17.2
 17.6
 
-15.3
-15.8
-16.1
-16.5
+15.1
+15.5
+15.9
+16.3
 
-14.1
+13.7
+14.2
 14.6
 15.0
-15.4
 
-13.0
+12.4
+12.9
 13.4
 13.8
-14.2
 
-11.8
-12.3
-12.7
-13.1
+11.1
+11.6
+12.1
+12.6
+
+9.9
+10.4
+10.9
+11.4
+
+16001-16500
+16501-17000
+17001-17500
+17501-18000
+
+19.2
+19.5
+19.8
+20.0
 
 17.9
-18.2
+18.3
 18.6
 18.9
 
-16.8
-17.1
-17.5
-17.8
-
-15.7
-16.1
-16.4
 16.7
+17.1
+17.4
+17.7
 
-14.6
-15.0
 15.4
-15.7
+15.9
+16.2
+16.6
 
+14.2
+14.6
+15.1
+15.5
+
+13.1
 13.5
 13.9
 14.3
-14.7
+
+11.9
+12.4
+12.8
+13.2
+
+18001-18500
+18501-19000
+19001-19500
+19501-20000
+
+20.4
+20.7
+21.0
+21.3
 
 19.2
 19.5
 19.8
 20.1
 
-18.1
-18.5
-18.8
-19.1
+18.0
+18.4
+18.7
+19.0
 
-17.1
-17.4
-17.7
-18.1
+16.9
+17.3
+17.6
+17.9
 
-16.0
-16.4
-16.7
-17.0
+15.8
+16.2
+16.5
+16.8
 
-15.0
-15.4
-15.7
-16.0
+14.7
+15.1
+15.5
+15.8
 
-20.3
-20.6
-20.8
-21.1
+13.6
+14.0
+14.4
+14.8
+
+20001-20500
+20501-21000
+21001-21500
+21501-22000
+
+21.5
+21.8
+22.0
+22.2
+
+20.4
+20.7
+21.0
+21.2
 
 19.3
 19.6
 19.9
-20.1
+20.2
 
-18.4
-18.7
+18.2
+18.6
 18.9
 19.2
 
-17.4
-17.7
-18.0
-18.3
+17.2
+17.5
+17.8
+18.2
 
-16.4
-16.7
-17.0
-17.4
+16.1
+16.5
+16.8
+17.2
+
+15.1
+15.5
+15.8
+16.1
+
+22001-22500
+22501-23000
+23001-23500
+23501-24000
+
+22.4
+22.7
+22.9
+23.0
+
+21.5
+21.7
+21.9
+22.1
+
+20.5
+20.7
+21.0
+21.2
+
+19.5
+19.7
+20.0
+20.2
+
+18.5
+18.8
+19.1
+19.3
+
+17.5
+17.8
+18.1
+18.4
+
+16.5
+16.8
+17.2
+17.5
 
 21
 
@@ -22759,127 +22861,15 @@ und Nebenleistungen)
 
 Ledige, Getrennte,
 Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammenleben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
 0 Kinder
 
 1 Kind
 
-A0N
-
-A1N
-
-CHF
-
-22
-
-%
-
-CHF
-
-%
-
-24001 – 24500
-24501 – 25000
-25001 – 25500
-25501 – 26000
-
-23.1
-23.3
-23.4
-23.6
-
-22.2
-22.4
-22.6
-22.7
-
-26001 – 26500
-26501 – 27000
-27001 – 27500
-27501 – 28000
-
-23.7
-23.9
-24.0
-24.2
-
-22.9
-23.1
-23.2
-23.4
-
-28001 – 28500
-28501 – 29000
-29001 – 29500
-29501 – 30000
-
-24.3
-24.4
-24.6
-24.7
-
-23.5
-23.7
-23.8
-23.9
-
-30001 – 35000
-35001 – 40000
-40001 – 45000
-45001 – 50000
-
-25.3
-26.3
-27.0
-27.6
-
-24.6
-25.7
-26.5
-27.1
-
-50001 – 55000
-55001 – 60000
-60001 – 65000
-65001 – 70000
-
-28.1
-28.5
-28.8
-29.1
-
-27.7
-28.1
-28.5
-28.8
-
-70001 – 75000
-75001 – 80000
-80001 – 85000
-85001 – 90000
-
-29.3
-29.5
-29.6
-29.6
-
-29.0
-29.2
-29.3
-29.4
-
-90001 – 95000
-95001 – 100000
-
-29.7
-29.8
-
-29.5
-29.6
-
-Ausgabe 2018
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
-und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
-zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
 2 Kinder
 
 3 Kinder
@@ -22889,6 +22879,10 @@ zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
 5 Kinder
 
 6 Kinder
+
+A0N
+
+A1N
 
 A2N
 
@@ -22902,6 +22896,18 @@ A6N
 
 CHF
 
+22
+
+Ausgabe 2019
+
+%
+
+CHF
+
+%
+
+CHF
+
 %
 
 CHF
@@ -22919,171 +22925,270 @@ CHF
 CHF
 
 %
+
+24001-24500
+24501-25000
+25001-25500
+25501-26000
+
+23.2
+23.4
+23.6
+23.7
+
+22.3
+22.5
+22.7
+22.9
+
+21.4
+21.6
+21.8
+22.0
+
+20.5
+20.7
+20.9
+21.2
+
+19.6
+19.8
+20.1
+20.3
+
+18.7
+18.9
+19.2
+19.4
+
+17.8
+18.0
+18.3
+18.6
+
+26001-26500
+26501-27000
+27001-27500
+27501-28000
+
+23.9
+24.0
+24.2
+24.3
+
+23.0
+23.2
+23.4
+23.5
+
+22.2
+22.4
+22.6
+22.7
+
+21.4
+21.6
+21.8
+21.9
+
+20.5
+20.7
+20.9
+21.1
+
+19.7
+19.9
+20.1
+20.3
+
+18.8
+19.1
+19.3
+19.5
+
+28001-28500
+28501-29000
+29001-29500
+29501-30000
+
+24.5
+24.6
+24.7
+24.8
+
+23.7
+23.8
+24.0
+24.1
+
+22.9
+23.0
+23.2
+23.3
+
+22.1
+22.3
+22.4
+22.6
 
 21.3
 21.5
 21.7
 21.9
 
-20.4
-20.6
-20.8
-21.0
+20.5
+20.7
+20.9
+21.1
 
-19.5
-19.7
-19.9
-20.2
-
-18.6
-18.8
-19.1
-19.3
-
-17.7
-17.9
-18.2
-18.5
-
-22.1
-22.2
-22.4
-22.6
-
-21.2
-21.4
-21.6
-21.8
-
-20.4
-20.6
-20.8
-21.0
-
-19.6
 19.8
 20.0
 20.2
-
-18.7
-19.0
-19.2
-19.4
-
-22.7
-22.9
-23.1
-23.2
-
-22.0
-22.1
-22.3
-22.5
-
-21.2
-21.4
-21.6
-21.7
-
 20.4
-20.6
-20.8
-21.0
 
-19.6
-19.9
-20.1
-20.2
+30001-35000
+35001-40000
+40001-45000
+45001-50000
 
-23.9
-25.1
-26.0
-26.7
-
-23.2
-24.5
 25.4
-26.2
-
-22.6
-23.9
-24.9
-25.7
-
-21.9
-23.3
-24.4
-25.2
-
-21.2
-22.6
-23.8
-24.8
-
-27.2
-27.7
-28.1
-28.4
-
-26.8
-27.3
-27.7
-28.1
-
 26.4
-26.9
-27.4
+27.2
 27.8
 
-25.9
-26.5
-27.0
-27.4
-
-25.5
-26.1
+24.7
+25.8
 26.6
-27.1
+27.3
 
+24.1
+25.2
+26.1
+26.8
+
+23.4
+24.6
+25.6
+26.3
+
+22.7
+24.0
+25.0
+25.9
+
+22.0
+23.4
+24.5
+25.4
+
+21.3
+22.8
+24.0
+24.9
+
+50001-55000
+55001-60000
+60001-65000
+65001-70000
+
+28.3
 28.7
-28.9
 29.0
-29.2
+29.3
 
-28.4
+27.8
+28.3
+28.6
+28.9
+
+27.4
+27.9
+28.3
+28.6
+
+27.0
+27.5
+27.9
+28.3
+
+26.5
+27.1
+27.5
+27.9
+
+26.1
+26.7
+27.2
+27.6
+
+25.7
+26.3
+26.8
+27.3
+
+70001-75000
+75001-80000
+80001-85000
+85001-90000
+
+29.5
+29.6
+29.7
+29.8
+
+29.2
+29.4
+29.5
+29.6
+
+28.9
+29.1
+29.2
+29.3
+
 28.6
 28.8
 28.9
+29.1
 
-28.1
 28.3
 28.5
 28.7
+28.8
 
-27.8
-28.1
-28.2
-28.4
-
-27.5
-27.8
 28.0
 28.2
+28.4
+28.6
 
-29.3
+27.6
+27.9
+28.2
+28.3
+
+90001-95000
+95001-100000
+
+29.9
+30.0
+
+29.7
+29.8
+
 29.4
+29.5
+
+29.2
+29.3
 
 29.0
 29.1
 
-28.8
+28.7
 28.9
 
-28.6
-28.7
-
-28.3
 28.5
+28.6
 
 23
 
@@ -23093,135 +23198,16 @@ BruttoMonatseinkommen
 sämtliche Zulagen wie Kinderzulagen
 und Nebenleistungen)
 
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
 VERHEIRATETE
 Alleinverdiener
 0 Kinder
 
 1 Kind
 
-B0N
-
-B1N
-
-CHF
-
-24
-
-%
-
-CHF
-
-0 – 250
-251 – 300
-301 – 350
-351 – 400
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-401 – 450
-451 – 500
-501 – 550
-551 – 600
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-601 – 650
-651 – 700
-701 – 750
-751 – 800
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-801 – 850
-851 – 900
-901 – 950
-951 – 1000
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1001 – 1050
-1051 – 1100
-1101 – 1150
-1151 – 1200
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1201 – 1250
-1251 – 1300
-1301 – 1350
-1351 – 1400
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1401 – 1450
-1451 – 1500
-1501 – 1550
-1551 – 1600
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-%
-
-Ausgabe 2018
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-Gilt auch für eingetragene Partnerschaften.
 2 Kinder
 
 3 Kinder
@@ -23231,6 +23217,10 @@ Gilt auch für eingetragene Partnerschaften.
 5 Kinder
 
 6 Kinder
+
+B0N
+
+B1N
 
 B2N
 
@@ -23244,6 +23234,18 @@ B6N
 
 CHF
 
+24
+
+Ausgabe 2019
+
+%
+
+CHF
+
+%
+
+CHF
+
 %
 
 CHF
@@ -23260,10 +23262,10 @@ CHF
 
 CHF
 
-2
-2
-2
-2
+0-250
+251-300
+301-350
+351-400
 
 2
 2
@@ -23300,10 +23302,10 @@ CHF
 2
 2
 
-2
-2
-2
-2
+401-450
+451-500
+501-550
+551-600
 
 2
 2
@@ -23340,10 +23342,10 @@ CHF
 2
 2
 
-2
-2
-2
-2
+601-650
+651-700
+701-750
+751-800
 
 2
 2
@@ -23380,6 +23382,21 @@ CHF
 2
 2
 
+801-850
+851-900
+901-950
+951-1000
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
 2
 2
 2
@@ -23399,6 +23416,96 @@ CHF
 2
 2
 2
+
+2
+2
+2
+2
+
+1001-1050
+1051-1100
+1101-1150
+1151-1200
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1201-1250
+1251-1300
+1301-1350
+1351-1400
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1401-1450
+1451-1500
+1501-1550
+1551-1600
 
 2
 2
@@ -23445,154 +23552,16 @@ BruttoMonatseinkommen
 sämtliche Zulagen wie Kinderzulagen
 und Nebenleistungen)
 
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
 VERHEIRATETE
 Alleinverdiener
 0 Kinder
 
 1 Kind
 
-B0N
-
-B1N
-
-CHF
-
-26
-
-%
-
-CHF
-
-1601 – 1650
-1651 – 1700
-1701 – 1750
-1751 – 1800
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1801 – 1850
-1851 – 1900
-1901 – 1950
-1951 – 2000
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2001 – 2050
-2051 – 2100
-2101 – 2150
-2151 – 2200
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2201 – 2250
-2251 – 2300
-2301 – 2350
-2351 – 2400
-
-2
-4
-4
-4
-
-0.2
-0.2
-0.2
-
-2
-2
-2
-2
-
-2401 – 2450
-2451 – 2500
-2501 – 2550
-2551 – 2600
-
-7
-7
-7
-7
-
-0.3
-0.3
-0.3
-0.3
-
-2
-2
-2
-2
-
-2601 – 2650
-2651 – 2700
-2701 – 2750
-2751 – 2800
-
-10
-10
-24
-24
-
-0.4
-0.4
-0.9
-0.9
-
-2
-2
-2
-2
-
-2801 – 2850
-2851 – 2900
-2901 – 2950
-2951 – 3000
-
-28
-28
-29
-32
-
-1.0
-1.0
-1.0
-1.1
-
-2
-2
-2
-2
-
-%
-
-Ausgabe 2018
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-Gilt auch für eingetragene Partnerschaften.
 2 Kinder
 
 3 Kinder
@@ -23602,6 +23571,10 @@ Gilt auch für eingetragene Partnerschaften.
 5 Kinder
 
 6 Kinder
+
+B0N
+
+B1N
 
 B2N
 
@@ -23615,6 +23588,18 @@ B6N
 
 CHF
 
+26
+
+Ausgabe 2019
+
+%
+
+CHF
+
+%
+
+CHF
+
 %
 
 CHF
@@ -23631,10 +23616,10 @@ CHF
 
 CHF
 
-2
-2
-2
-2
+1601-1650
+1651-1700
+1701-1750
+1751-1800
 
 2
 2
@@ -23671,10 +23656,10 @@ CHF
 2
 2
 
-2
-2
-2
-2
+1801-1850
+1851-1900
+1901-1950
+1951-2000
 
 2
 2
@@ -23711,10 +23696,10 @@ CHF
 2
 2
 
-2
-2
-2
-2
+2001-2050
+2051-2100
+2101-2150
+2151-2200
 
 2
 2
@@ -23751,10 +23736,19 @@ CHF
 2
 2
 
+2201-2250
+2251-2300
+2301-2350
+2351-2400
+
 2
-2
-2
-2
+4
+4
+4
+
+0.2
+0.2
+0.2
 
 2
 2
@@ -23775,6 +23769,121 @@ CHF
 2
 2
 2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2401-2450
+2451-2500
+2501-2550
+2551-2600
+
+7
+7
+7
+7
+
+0.3
+0.3
+0.3
+0.3
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2601-2650
+2651-2700
+2701-2750
+2751-2800
+
+10
+10
+24
+24
+
+0.4
+0.4
+0.9
+0.9
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2801-2850
+2851-2900
+2901-2950
+2951-3000
+
+28
+28
+29
+32
+
+1.0
+1.0
+1.0
+1.1
 
 2
 2
@@ -23818,16 +23927,41 @@ und Nebenleistungen)
 
 28
 
+Ausgabe 2019
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
 VERHEIRATETE
 Alleinverdiener
 0 Kinder
 
 1 Kind
 
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
 B0N
 
 B1N
 
+B2N
+
+B3N
+
+B4N
+
+B5N
+
+B6N
+
 CHF
 
 %
@@ -23836,18 +23970,38 @@ CHF
 
 %
 
-3001 – 3050
-3051 – 3100
-3101 – 3150
-3151 – 3200
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+3001-3050
+3051-3100
+3101-3150
+3151-3200
 
 33
-33
+36
 37
 38
 
 1.1
-1.1
+1.2
 1.2
 1.2
 
@@ -23861,20 +24015,70 @@ CHF
 0.1
 0.2
 
-3201 – 3250
-3251 – 3300
-3301 – 3350
-3351 – 3400
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3201-3250
+3251-3300
+3301-3350
+3351-3400
 
 41
-45
 49
-50
+49
+54
 
 1.3
-1.4
 1.5
 1.5
+1.6
 
 6
 6
@@ -23886,20 +24090,70 @@ CHF
 0.2
 0.2
 
-3401 – 3450
-3451 – 3500
-3501 – 3550
-3551 – 3600
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3401-3450
+3451-3500
+3501-3550
+3551-3600
 
 54
-55
 59
-60
+59
+64
 
 1.6
-1.6
 1.7
 1.7
+1.8
 
 10
 10
@@ -23911,10 +24165,60 @@ CHF
 0.6
 0.7
 
-3601 – 3650
-3651 – 3700
-3701 – 3750
-3751 – 3800
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3601-3650
+3651-3700
+3701-3750
+3751-3800
 
 65
 66
@@ -23936,10 +24240,60 @@ CHF
 0.8
 0.8
 
-3801 – 3850
-3851 – 3900
-3901 – 3950
-3951 – 4000
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3801-3850
+3851-3900
+3901-3950
+3951-4000
 
 80
 81
@@ -23951,20 +24305,70 @@ CHF
 2.2
 2.2
 
-30
+34
 34
 35
 35
 
-0.8
+0.9
 0.9
 0.9
 0.9
 
-4001 – 4050
-4051 – 4100
-4101 – 4150
-4151 – 4200
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+4001-4050
+4051-4100
+4101-4150
+4151-4200
 
 92
 97
@@ -23986,10 +24390,60 @@ CHF
 1.2
 1.2
 
-4201 – 4250
-4251 – 4300
-4301 – 4350
-4351 – 4400
+4
+4
+8
+8
+
+0.1
+0.1
+0.2
+0.2
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4201-4250
+4251-4300
+4301-4350
+4351-4400
 
 109
 111
@@ -24003,357 +24457,13 @@ CHF
 
 54
 55
-56
+60
 61
 
 1.3
 1.3
-1.3
 1.4
-
-Ausgabe 2018
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-Gilt auch für eingetragene Partnerschaften.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-B2N
-
-B3N
-
-B4N
-
-B5N
-
-B6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-8
-8
-
-0.1
-0.1
-0.2
-0.2
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
+1.4
 
 8
 8
@@ -24415,203 +24525,17 @@ und Nebenleistungen)
 
 30
 
+Ausgabe 2019
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
 VERHEIRATETE
 Alleinverdiener
 0 Kinder
 
 1 Kind
 
-B0N
-
-B1N
-
-CHF
-
-%
-
-CHF
-
-%
-
-4401 – 4450
-4451 – 4500
-4501 – 4550
-4551 – 4600
-
-132
-134
-140
-141
-
-3.0
-3.0
-3.1
-3.1
-
-61
-67
-67
-68
-
-1.4
-1.5
-1.5
-1.5
-
-4601 – 4650
-4651 – 4700
-4701 – 4750
-4751 – 4800
-
-143
-149
-151
-157
-
-3.1
-3.2
-3.2
-3.3
-
-78
-79
-85
-85
-
-1.7
-1.7
-1.8
-1.8
-
-4801 – 4850
-4851 – 4900
-4901 – 4950
-4951 – 5000
-
-164
-165
-172
-174
-
-3.4
-3.4
-3.5
-3.5
-
-91
-92
-93
-99
-
-1.9
-1.9
-1.9
-2.0
-
-5001 – 5050
-5051 – 5100
-5101 – 5150
-5151 – 5200
-
-180
-182
-189
-191
-
-3.6
-3.6
-3.7
-3.7
-
-100
-106
-107
-113
-
-2.0
-2.1
-2.1
-2.2
-
-5201 – 5250
-5251 – 5300
-5301 – 5350
-5351 – 5400
-
-198
-200
-207
-209
-
-3.8
-3.8
-3.9
-3.9
-
-125
-126
-127
-134
-
-2.4
-2.4
-2.4
-2.5
-
-5401 – 5450
-5451 – 5500
-5501 – 5550
-5551 – 5600
-
-217
-219
-226
-228
-
-4.0
-4.0
-4.1
-4.1
-
-135
-136
-143
-144
-
-2.5
-2.5
-2.6
-2.6
-
-5601 – 5650
-5651 – 5700
-5701 – 5750
-5751 – 5800
-
-236
-238
-246
-248
-
-4.2
-4.2
-4.3
-4.3
-
-151
-158
-160
-167
-
-2.7
-2.8
-2.8
-2.9
-
-Ausgabe 2018
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-Gilt auch für eingetragene Partnerschaften.
 2 Kinder
 
 3 Kinder
@@ -24621,6 +24545,10 @@ Gilt auch für eingetragene Partnerschaften.
 5 Kinder
 
 6 Kinder
+
+B0N
+
+B1N
 
 B2N
 
@@ -24652,15 +24580,48 @@ CHF
 
 %
 
+CHF
+
+%
+
+CHF
+
+%
+
+4401-4450
+4451-4500
+4501-4550
+4551-4600
+
+132
+134
+140
+141
+
+3.0
+3.0
+3.1
+3.1
+
+61
+67
+67
+73
+
+1.4
+1.5
+1.5
+1.6
+
 26
 26
 27
-27
+32
 
 0.6
 0.6
 0.6
-0.6
+0.7
 
 4
 4
@@ -24701,6 +24662,31 @@ CHF
 0.1
 0.1
 0.1
+
+4601-4650
+4651-4700
+4701-4750
+4751-4800
+
+148
+149
+155
+157
+
+3.2
+3.2
+3.3
+3.3
+
+78
+79
+85
+85
+
+1.7
+1.7
+1.8
+1.8
 
 32
 32
@@ -24752,14 +24738,39 @@ CHF
 0.1
 0.1
 
+4801-4850
+4851-4900
+4901-4950
+4951-5000
+
+164
+165
+172
+174
+
+3.4
+3.4
+3.5
+3.5
+
+91
+92
+98
+99
+
+1.9
+1.9
+2.0
+2.0
+
 38
 39
-44
+49
 49
 
 0.8
 0.8
-0.9
+1.0
 1.0
 
 4
@@ -24801,6 +24812,31 @@ CHF
 0.1
 0.1
 0.1
+
+5001-5050
+5051-5100
+5101-5150
+5151-5200
+
+180
+182
+189
+191
+
+3.6
+3.6
+3.7
+3.7
+
+100
+106
+107
+113
+
+2.0
+2.1
+2.1
+2.2
 
 50
 55
@@ -24852,14 +24888,39 @@ CHF
 0.1
 0.1
 
+5201-5250
+5251-5300
+5301-5350
+5351-5400
+
+198
+200
+207
+209
+
+3.8
+3.8
+3.9
+3.9
+
+125
+126
+127
+134
+
+2.4
+2.4
+2.4
+2.5
+
 62
 63
-63
+69
 69
 
 1.2
 1.2
-1.2
+1.3
 1.3
 
 26
@@ -24902,13 +24963,38 @@ CHF
 0.1
 0.1
 
+5401-5450
+5451-5500
+5501-5550
+5551-5600
+
+217
+219
+226
+228
+
+4.0
+4.0
+4.1
+4.1
+
+135
+142
+143
+144
+
+2.5
+2.6
+2.6
+2.6
+
 70
-76
+82
 82
 83
 
 1.3
-1.4
+1.5
 1.5
 1.5
 
@@ -24951,6 +25037,31 @@ CHF
 0.1
 0.1
 0.1
+
+5601-5650
+5651-5700
+5701-5750
+5751-5800
+
+236
+244
+246
+254
+
+4.2
+4.3
+4.3
+4.4
+
+151
+158
+160
+167
+
+2.7
+2.8
+2.8
+2.9
 
 90
 90
@@ -25012,203 +25123,17 @@ und Nebenleistungen)
 
 32
 
+Ausgabe 2019
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
 VERHEIRATETE
 Alleinverdiener
 0 Kinder
 
 1 Kind
 
-B0N
-
-B1N
-
-CHF
-
-%
-
-CHF
-
-%
-
-5801 – 5850
-5851 – 5900
-5901 – 5950
-5951 – 6000
-
-256
-264
-266
-274
-
-4.4
-4.5
-4.5
-4.6
-
-168
-176
-177
-185
-
-2.9
-3.0
-3.0
-3.1
-
-6001 – 6050
-6051 – 6100
-6101 – 6150
-6151 – 6200
-
-283
-285
-294
-302
-
-4.7
-4.7
-4.8
-4.9
-
-186
-194
-202
-203
-
-3.1
-3.2
-3.3
-3.3
-
-6201 – 6250
-6251 – 6300
-6301 – 6350
-6351 – 6400
-
-305
-313
-322
-325
-
-4.9
-5.0
-5.1
-5.1
-
-205
-213
-221
-223
-
-3.3
-3.4
-3.5
-3.5
-
-6401 – 6450
-6451 – 6500
-6501 – 6550
-6551 – 6600
-
-334
-336
-345
-355
-
-5.2
-5.2
-5.3
-5.4
-
-224
-233
-241
-243
-
-3.5
-3.6
-3.7
-3.7
-
-6601 – 6650
-6651 – 6700
-6701 – 6750
-6751 – 6800
-
-357
-367
-369
-379
-
-5.4
-5.5
-5.5
-5.6
-
-251
-253
-262
-264
-
-3.8
-3.8
-3.9
-3.9
-
-6801 – 6850
-6851 – 6900
-6901 – 6950
-6951 – 7000
-
-389
-391
-401
-404
-
-5.7
-5.7
-5.8
-5.8
-
-273
-275
-283
-292
-
-4.0
-4.0
-4.1
-4.2
-
-7001 – 7050
-7051 – 7100
-7101 – 7150
-7151 – 7200
-
-414
-417
-427
-437
-
-5.9
-5.9
-6.0
-6.1
-
-295
-304
-306
-315
-
-4.2
-4.3
-4.3
-4.4
-
-Ausgabe 2018
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-Gilt auch für eingetragene Partnerschaften.
 2 Kinder
 
 3 Kinder
@@ -25218,6 +25143,10 @@ Gilt auch für eingetragene Partnerschaften.
 5 Kinder
 
 6 Kinder
+
+B0N
+
+B1N
 
 B2N
 
@@ -25249,23 +25178,56 @@ CHF
 
 %
 
+CHF
+
+%
+
+CHF
+
+%
+
+5801-5850
+5851-5900
+5901-5950
+5951-6000
+
+256
+264
+272
+274
+
+4.4
+4.5
+4.6
+4.6
+
+168
+176
+183
+185
+
+2.9
+3.0
+3.1
+3.1
+
 104
 105
 112
-119
+125
 
 1.8
 1.8
 1.9
-2.0
+2.1
 
 52
-52
+58
 59
 59
 
 0.9
-0.9
+1.0
 1.0
 1.0
 
@@ -25299,13 +25261,38 @@ CHF
 0.1
 0.1
 
+6001-6050
+6051-6100
+6101-6150
+6151-6200
+
+283
+291
+294
+302
+
+4.7
+4.8
+4.8
+4.9
+
+192
+194
+202
+203
+
+3.2
+3.2
+3.3
+3.3
+
 126
-127
+133
 134
 135
 
 2.1
-2.1
+2.2
 2.2
 2.2
 
@@ -25320,14 +25307,14 @@ CHF
 1.2
 
 24
-24
+30
 30
 30
 
 0.4
-0.4
 0.5
 0.5
+0.5
 
 6
 6
@@ -25348,6 +25335,31 @@ CHF
 0.1
 0.1
 0.1
+
+6201-6250
+6251-6300
+6301-6350
+6351-6400
+
+311
+313
+322
+331
+
+5.0
+5.0
+5.1
+5.2
+
+211
+213
+221
+223
+
+3.4
+3.4
+3.5
+3.5
 
 143
 144
@@ -25399,15 +25411,40 @@ CHF
 0.1
 0.1
 
+6401-6450
+6451-6500
+6501-6550
+6551-6600
+
+334
+343
+345
+355
+
+5.2
+5.3
+5.3
+5.4
+
+231
+233
+241
+243
+
+3.6
+3.6
+3.7
+3.7
+
 160
 161
 169
-170
+177
 
 2.5
 2.5
 2.6
-2.6
+2.7
 
 96
 97
@@ -25420,14 +25457,14 @@ CHF
 1.6
 
 44
-45
+51
 52
 52
 
 0.7
-0.7
 0.8
 0.8
+0.8
 
 6
 6
@@ -25448,25 +25485,50 @@ CHF
 0.1
 0.1
 0.1
+
+6601-6650
+6651-6700
+6701-6750
+6751-6800
+
+364
+367
+376
+379
+
+5.5
+5.5
+5.6
+5.6
+
+251
+253
+262
+271
+
+3.8
+3.8
+3.9
+4.0
 
 178
-180
+186
 188
-189
+196
 
 2.7
-2.7
 2.8
 2.8
+2.9
 
 112
 120
-121
+127
 128
 
 1.7
 1.8
-1.8
+1.9
 1.9
 
 59
@@ -25499,22 +25561,47 @@ CHF
 0.1
 0.1
 
+6801-6850
+6851-6900
+6901-6950
+6951-7000
+
+389
+391
+401
+411
+
+5.7
+5.7
+5.8
+5.9
+
+273
+281
+283
+292
+
+4.0
+4.1
+4.1
+4.2
+
 197
-199
+206
 207
-209
+216
 
-2.9
 2.9
 3.0
 3.0
+3.1
 
-129
+136
 137
 138
 146
 
-1.9
+2.0
 2.0
 2.0
 2.1
@@ -25548,6 +25635,31 @@ CHF
 0.1
 0.1
 0.1
+
+7001-7050
+7051-7100
+7101-7150
+7151-7200
+
+414
+424
+427
+437
+
+5.9
+6.0
+6.0
+6.1
+
+302
+304
+313
+315
+
+4.3
+4.3
+4.4
+4.4
 
 217
 219
@@ -25572,12 +25684,12 @@ CHF
 84
 91
 92
-93
+100
 
 1.2
 1.3
 1.3
-1.3
+1.4
 
 35
 35
@@ -25609,203 +25721,17 @@ und Nebenleistungen)
 
 34
 
+Ausgabe 2019
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
 VERHEIRATETE
 Alleinverdiener
 0 Kinder
 
 1 Kind
 
-B0N
-
-B1N
-
-CHF
-
-%
-
-CHF
-
-%
-
-7201 – 7250
-7251 – 7300
-7301 – 7350
-7351 – 7400
-
-440
-451
-461
-464
-
-6.1
-6.2
-6.3
-6.3
-
-325
-327
-336
-339
-
-4.5
-4.5
-4.6
-4.6
-
-7401 – 7450
-7451 – 7500
-7501 – 7550
-7551 – 7600
-
-475
-485
-489
-499
-
-6.4
-6.5
-6.5
-6.6
-
-348
-358
-361
-371
-
-4.7
-4.8
-4.8
-4.9
-
-7601 – 7650
-7651 – 7700
-7701 – 7750
-7751 – 7800
-
-503
-514
-525
-528
-
-6.6
-6.7
-6.8
-6.8
-
-373
-383
-393
-396
-
-4.9
-5.0
-5.1
-5.1
-
-7801 – 7850
-7851 – 7900
-7901 – 7950
-7951 – 8000
-
-539
-543
-554
-558
-
-6.9
-6.9
-7.0
-7.0
-
-406
-409
-420
-430
-
-5.2
-5.2
-5.3
-5.4
-
-8001 – 8050
-8051 – 8100
-8101 – 8150
-8151 – 8200
-
-569
-573
-585
-596
-
-7.1
-7.1
-7.2
-7.3
-
-433
-444
-455
-457
-
-5.4
-5.5
-5.6
-5.6
-
-8201 – 8250
-8251 – 8300
-8301 – 8350
-8351 – 8400
-
-600
-612
-616
-628
-
-7.3
-7.4
-7.4
-7.5
-
-468
-471
-482
-494
-
-5.7
-5.7
-5.8
-5.9
-
-8401 – 8450
-8451 – 8500
-8501 – 8550
-8551 – 8600
-
-631
-644
-647
-660
-
-7.5
-7.6
-7.6
-7.7
-
-497
-508
-511
-523
-
-5.9
-6.0
-6.0
-6.1
-
-Ausgabe 2018
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-Gilt auch für eingetragene Partnerschaften.
 2 Kinder
 
 3 Kinder
@@ -25815,6 +25741,10 @@ Gilt auch für eingetragene Partnerschaften.
 5 Kinder
 
 6 Kinder
+
+B0N
+
+B1N
 
 B2N
 
@@ -25845,6 +25775,39 @@ CHF
 CHF
 
 %
+
+CHF
+
+%
+
+CHF
+
+%
+
+7201-7250
+7251-7300
+7301-7350
+7351-7400
+
+447
+451
+461
+472
+
+6.2
+6.2
+6.3
+6.4
+
+325
+334
+336
+346
+
+4.5
+4.6
+4.6
+4.7
 
 238
 240
@@ -25896,25 +25859,50 @@ CHF
 0.1
 0.1
 
+7401-7450
+7451-7500
+7501-7550
+7551-7600
+
+475
+485
+496
+499
+
+6.4
+6.5
+6.6
+6.6
+
+348
+358
+361
+371
+
+4.7
+4.8
+4.8
+4.9
+
 259
-261
+269
 270
-272
+280
 
 3.5
-3.5
 3.6
 3.6
+3.7
 
 185
 194
 195
-196
+204
 
 2.5
 2.6
 2.6
-2.6
+2.7
 
 126
 127
@@ -25946,35 +25934,60 @@ CHF
 0.4
 0.4
 
+7601-7650
+7651-7700
+7701-7750
+7751-7800
+
+510
+514
+525
+536
+
+6.7
+6.7
+6.8
+6.9
+
+381
+383
+393
+396
+
+5.0
+5.0
+5.1
+5.1
+
 282
-283
+291
 293
-295
+303
 
 3.7
-3.7
 3.8
 3.8
+3.9
 
 205
-207
+214
 216
 217
 
 2.7
-2.7
+2.8
 2.8
 2.8
 
 137
 145
 146
-147
+155
 
 1.8
 1.9
 1.9
-1.9
+2.0
 
 76
 84
@@ -25995,6 +26008,31 @@ CHF
 0.4
 0.5
 0.5
+
+7801-7850
+7851-7900
+7901-7950
+7951-8000
+
+539
+551
+554
+566
+
+6.9
+7.0
+7.0
+7.1
+
+406
+409
+420
+430
+
+5.2
+5.2
+5.3
+5.4
 
 305
 307
@@ -26046,6 +26084,31 @@ CHF
 0.6
 0.7
 
+8001-8050
+8051-8100
+8101-8150
+8151-8200
+
+569
+581
+585
+596
+
+7.1
+7.2
+7.2
+7.3
+
+441
+444
+455
+457
+
+5.5
+5.5
+5.6
+5.6
+
 329
 331
 341
@@ -26096,44 +26159,69 @@ CHF
 0.8
 0.8
 
-345
+8201-8250
+8251-8300
+8301-8350
+8351-8400
+
+600
+612
+616
+628
+
+7.3
+7.4
+7.4
+7.5
+
+468
+479
+482
+494
+
+5.7
+5.8
+5.8
+5.9
+
+353
 355
-357
+366
 368
 
-4.2
 4.3
 4.3
+4.4
 4.4
 
 271
 273
-274
+283
 284
 
 3.3
 3.3
-3.3
+3.4
 3.4
 
 197
 198
-199
+208
 209
 
 2.4
 2.4
-2.4
+2.5
 2.5
 
 131
 132
-133
+141
 142
 
 1.6
 1.6
-1.6
+1.7
 1.7
 
 65
@@ -26146,6 +26234,31 @@ CHF
 0.9
 1.0
 
+8401-8450
+8451-8500
+8501-8550
+8551-8600
+
+640
+644
+647
+660
+
+7.6
+7.6
+7.6
+7.7
+
+505
+508
+520
+523
+
+6.0
+6.0
+6.1
+6.1
+
 370
 381
 383
@@ -26156,14 +26269,14 @@ CHF
 4.5
 4.6
 
-286
+294
 296
-298
+306
 308
 
-3.4
 3.5
 3.5
+3.6
 3.6
 
 210
@@ -26206,203 +26319,17 @@ und Nebenleistungen)
 
 36
 
+Ausgabe 2019
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
 VERHEIRATETE
 Alleinverdiener
 0 Kinder
 
 1 Kind
 
-B0N
-
-B1N
-
-CHF
-
-%
-
-CHF
-
-%
-
-8601 – 8650
-8651 – 8700
-8701 – 8750
-8751 – 8800
-
-664
-676
-680
-693
-
-7.7
-7.8
-7.8
-7.9
-
-526
-537
-549
-552
-
-6.1
-6.2
-6.3
-6.3
-
-8801 – 8850
-8851 – 8900
-8901 – 8950
-8951 – 9000
-
-706
-710
-722
-726
-
-8.0
-8.0
-8.1
-8.1
-
-564
-568
-580
-583
-
-6.4
-6.4
-6.5
-6.5
-
-9001 – 9050
-9051 – 9100
-9101 – 9150
-9151 – 9200
-
-740
-744
-757
-761
-
-8.2
-8.2
-8.3
-8.3
-
-595
-598
-611
-614
-
-6.6
-6.6
-6.7
-6.7
-
-9201 – 9250
-9251 – 9300
-9301 – 9350
-9351 – 9400
-
-774
-788
-792
-806
-
-8.4
-8.5
-8.5
-8.6
-
-627
-630
-643
-646
-
-6.8
-6.8
-6.9
-6.9
-
-9401 – 9450
-9451 – 9500
-9501 – 9550
-9551 – 9600
-
-810
-824
-828
-842
-
-8.6
-8.7
-8.7
-8.8
-
-659
-663
-676
-689
-
-7.0
-7.0
-7.1
-7.2
-
-9601 – 9650
-9651 – 9700
-9701 – 9750
-9751 – 9800
-
-847
-861
-865
-879
-
-8.8
-8.9
-8.9
-9.0
-
-693
-706
-719
-723
-
-7.2
-7.3
-7.4
-7.4
-
-9801 – 9850
-9851 – 9900
-9901 – 9950
-9951 – 10000
-
-884
-898
-903
-917
-
-9.0
-9.1
-9.1
-9.2
-
-736
-740
-754
-758
-
-7.5
-7.5
-7.6
-7.6
-
-Ausgabe 2018
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-Gilt auch für eingetragene Partnerschaften.
 2 Kinder
 
 3 Kinder
@@ -26412,6 +26339,10 @@ Gilt auch für eingetragene Partnerschaften.
 5 Kinder
 
 6 Kinder
+
+B0N
+
+B1N
 
 B2N
 
@@ -26443,22 +26374,55 @@ CHF
 
 %
 
+CHF
+
+%
+
+CHF
+
+%
+
+8601-8650
+8651-8700
+8701-8750
+8751-8800
+
+672
+676
+689
+693
+
+7.8
+7.8
+7.9
+7.9
+
+534
+537
+549
+552
+
+6.2
+6.2
+6.3
+6.3
+
 396
-399
+407
 410
 421
 
 4.6
-4.6
+4.7
 4.7
 4.8
 
-310
+319
 320
 322
 333
 
-3.6
+3.7
 3.7
 3.7
 3.8
@@ -26474,12 +26438,12 @@ CHF
 2.8
 
 163
-164
+173
 174
 175
 
 1.9
-1.9
+2.0
 2.0
 2.0
 
@@ -26493,25 +26457,50 @@ CHF
 1.2
 1.2
 
+8801-8850
+8851-8900
+8901-8950
+8951-9000
+
+706
+718
+722
+735
+
+8.0
+8.1
+8.1
+8.2
+
+564
+576
+580
+592
+
+6.4
+6.5
+6.5
+6.6
+
 432
 434
 446
-448
+457
 
 4.9
 4.9
 5.0
-5.0
+5.1
 
 335
-337
+346
 348
-350
+359
 
 3.8
-3.8
 3.9
 3.9
+4.0
 
 255
 257
@@ -26543,13 +26532,38 @@ CHF
 1.4
 1.5
 
+9001-9050
+9051-9100
+9101-9150
+9151-9200
+
+740
+753
+757
+770
+
+8.2
+8.3
+8.3
+8.4
+
+595
+608
+611
+623
+
+6.6
+6.7
+6.7
+6.8
+
 460
-462
+471
 474
 486
 
 5.1
-5.1
+5.2
 5.2
 5.3
 
@@ -26593,34 +26607,59 @@ CHF
 1.6
 1.6
 
+9201-9250
+9251-9300
+9301-9350
+9351-9400
+
+774
+788
+801
+806
+
+8.4
+8.5
+8.6
+8.6
+
+627
+639
+643
+656
+
+6.8
+6.9
+6.9
+7.0
+
 488
 500
-503
+512
 515
 
 5.3
 5.4
-5.4
+5.5
 5.5
 
-378
+387
 389
-391
+400
 403
 
-4.1
 4.2
 4.2
 4.3
+4.3
 
-295
+304
 306
-307
+317
 318
 
-3.2
 3.3
 3.3
+3.4
 3.4
 
 221
@@ -26633,24 +26672,49 @@ CHF
 2.5
 2.5
 
-147
+156
 157
 158
 168
 
-1.6
+1.7
 1.7
 1.7
 1.8
 
-518
+9401-9450
+9451-9500
+9501-9550
+9551-9600
+
+819
+824
+838
+842
+
+8.7
+8.7
+8.8
+8.8
+
+659
+672
+685
+689
+
+7.0
+7.1
+7.2
+7.2
+
+527
 530
-533
+542
 545
 
-5.5
 5.6
 5.6
+5.7
 5.7
 
 405
@@ -26666,12 +26730,12 @@ CHF
 320
 331
 333
-335
+344
 
 3.4
 3.5
 3.5
-3.5
+3.6
 
 245
 246
@@ -26693,25 +26757,50 @@ CHF
 1.9
 1.9
 
-548
+9601-9650
+9651-9700
+9701-9750
+9751-9800
+
+856
+861
+875
+879
+
+8.9
+8.9
+9.0
+9.0
+
+702
+706
+719
+723
+
+7.3
+7.3
+7.4
+7.4
+
+558
 561
 573
 576
 
-5.7
+5.8
 5.8
 5.9
 5.9
 
 433
-435
+445
 447
-449
+459
 
 4.5
-4.5
 4.6
 4.6
+4.7
 
 346
 348
@@ -26723,12 +26812,12 @@ CHF
 3.7
 3.7
 
-259
+269
 270
 272
 283
 
-2.7
+2.8
 2.8
 2.8
 2.9
@@ -26743,32 +26832,57 @@ CHF
 2.1
 2.1
 
+9801-9850
+9851-9900
+9901-9950
+9951-10000
+
+894
+898
+913
+917
+
+9.1
+9.1
+9.2
+9.2
+
+736
+750
+754
+768
+
+7.5
+7.6
+7.6
+7.7
+
 589
 592
-595
+605
 608
 
 6.0
 6.0
-6.0
+6.1
 6.1
 
 461
-464
+474
 476
 478
 
 4.7
-4.7
+4.8
 4.8
 4.8
 
-363
+373
 375
 377
 389
 
-3.7
+3.8
 3.8
 3.8
 3.9
@@ -26776,22 +26890,22 @@ CHF
 284
 296
 297
-299
+309
 
 2.9
 3.0
 3.0
-3.0
+3.1
 
 206
 217
 218
-219
+229
 
 2.1
 2.2
 2.2
-2.2
+2.3
 
 37
 
@@ -26801,135 +26915,16 @@ BruttoMonatseinkommen
 sämtliche Zulagen wie Kinderzulagen
 und Nebenleistungen)
 
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
 VERHEIRATETE
 Alleinverdiener
 0 Kinder
 
 1 Kind
 
-B0N
-
-B1N
-
-CHF
-
-38
-
-%
-
-CHF
-
-%
-
-10001 – 10500
-10501 – 11000
-11001 – 11500
-11501 – 12000
-
-9.4
-9.9
-10.4
-10.8
-
-7.9
-8.4
-8.9
-9.4
-
-12001 – 12500
-12501 – 13000
-13001 – 13500
-13501 – 14000
-
-11.3
-11.7
-12.2
-12.6
-
-9.9
-10.3
-10.8
-11.2
-
-14001 – 14500
-14501 – 15000
-15001 – 15500
-15501 – 16000
-
-13.0
-13.5
-14.0
-14.5
-
-11.7
-12.1
-12.6
-13.0
-
-16001 – 16500
-16501 – 17000
-17001 – 17500
-17501 – 18000
-
-14.9
-15.4
-15.8
-16.2
-
-13.6
-14.0
-14.5
-14.9
-
-18001 – 18500
-18501 – 19000
-19001 – 19500
-19501 – 20000
-
-16.6
-16.9
-17.2
-17.6
-
-15.3
-15.7
-16.1
-16.4
-
-20001 – 20500
-20501 – 21000
-21001 – 21500
-21501 – 22000
-
-17.8
-18.1
-18.4
-18.7
-
-16.7
-17.0
-17.3
-17.6
-
-22001 – 22500
-22501 – 23000
-23001 – 23500
-23501 – 24000
-
-19.0
-19.2
-19.5
-19.7
-
-17.9
-18.2
-18.5
-18.7
-
-Ausgabe 2018
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-Gilt auch für eingetragene Partnerschaften.
 2 Kinder
 
 3 Kinder
@@ -26939,6 +26934,10 @@ Gilt auch für eingetragene Partnerschaften.
 5 Kinder
 
 6 Kinder
+
+B0N
+
+B1N
 
 B2N
 
@@ -26952,6 +26951,18 @@ B6N
 
 CHF
 
+38
+
+Ausgabe 2019
+
+%
+
+CHF
+
+%
+
+CHF
+
 %
 
 CHF
@@ -26969,24 +26980,39 @@ CHF
 CHF
 
 %
+
+10001-10500
+10501-11000
+11001-11500
+11501-12000
+
+9.5
+10.0
+10.4
+10.9
+
+8.0
+8.4
+9.0
+9.4
 
 6.4
 7.0
 7.5
 8.0
 
-5.0
+5.1
 5.6
-6.1
+6.2
 6.7
 
 4.1
-4.5
-4.9
+4.6
+5.0
 5.4
 
 3.3
-3.6
+3.7
 4.1
 4.5
 
@@ -26995,10 +27021,25 @@ CHF
 3.3
 3.7
 
+12001-12500
+12501-13000
+13001-13500
+13501-14000
+
+11.3
+11.8
+12.2
+12.7
+
+9.9
+10.4
+10.8
+11.3
+
 8.5
 9.0
-9.4
-9.9
+9.5
+10.0
 
 7.2
 7.7
@@ -27008,142 +27049,217 @@ CHF
 5.9
 6.4
 6.9
-7.4
+7.5
 
-4.8
-5.2
+4.9
+5.3
 5.7
-6.2
+6.3
 
-4.0
+4.1
 4.4
 4.8
 5.2
 
-10.4
-10.8
-11.3
-11.7
+14001-14500
+14501-15000
+15001-15500
+15501-16000
 
-9.1
+13.1
+13.6
+14.1
+14.6
+
+11.8
+12.2
+12.6
+13.1
+
+10.4
+10.9
+11.3
+11.8
+
+9.2
 9.6
-10.0
+10.1
 10.5
 
 7.9
 8.4
-8.8
+8.9
 9.3
 
-6.7
+6.8
 7.2
 7.7
-8.1
+8.2
 
 5.6
 6.1
 6.6
-7.0
+7.1
+
+16001-16500
+16501-17000
+17001-17500
+17501-18000
+
+15.0
+15.5
+15.9
+16.3
+
+13.6
+14.1
+14.6
+15.0
 
 12.2
-12.7
-13.2
-13.6
+12.8
+13.3
+13.7
 
-10.9
+11.0
 11.4
 11.9
 12.4
 
-9.7
+9.8
 10.2
-10.6
-11.1
+10.7
+11.2
 
 8.6
-9.0
+9.1
 9.5
-9.9
+10.0
 
 7.5
-7.9
+8.0
 8.4
-8.8
+8.9
 
-14.1
-14.5
-14.9
-15.3
+18001-18500
+18501-19000
+19001-19500
+19501-20000
 
-12.8
-13.3
-13.7
-14.1
+16.7
+17.0
+17.3
+17.7
 
-11.6
-12.1
-12.5
-13.0
+15.4
+15.8
+16.1
+16.5
+
+14.2
+14.6
+15.0
+15.4
+
+12.9
+13.4
+13.8
+14.2
+
+11.7
+12.2
+12.6
+13.1
 
 10.4
 10.9
 11.4
-11.8
+11.9
 
 9.3
-9.7
+9.8
 10.2
-10.7
+10.8
 
-15.6
-15.9
-16.3
-16.6
+20001-20500
+20501-21000
+21001-21500
+21501-22000
 
-14.5
-14.9
-15.2
-15.5
+17.9
+18.2
+18.5
+18.8
 
-13.4
-13.8
-14.2
-14.5
-
-12.3
-12.7
-13.1
-13.5
-
-11.2
-11.6
-12.0
-12.4
-
-16.9
-17.2
-17.5
+16.8
+17.1
+17.4
 17.7
 
-15.9
-16.2
-16.5
-16.8
+15.7
+16.0
+16.4
+16.7
 
-14.8
-15.2
-15.5
-15.8
+14.6
+14.9
+15.3
+15.6
 
-13.8
+13.5
+13.9
 14.2
-14.5
-14.8
+14.6
 
+12.3
 12.8
 13.2
 13.5
+
+11.2
+11.7
+12.1
+12.5
+
+22001-22500
+22501-23000
+23001-23500
+23501-24000
+
+19.1
+19.3
+19.6
+19.8
+
+18.0
+18.3
+18.6
+18.8
+
+17.0
+17.3
+17.6
+17.8
+
+15.9
+16.3
+16.6
+16.9
+
+14.9
+15.3
+15.6
+15.9
+
 13.9
+14.3
+14.6
+14.9
+
+12.9
+13.3
+13.6
+14.0
 
 39
 
@@ -27153,129 +27269,16 @@ BruttoMonatseinkommen
 sämtliche Zulagen wie Kinderzulagen
 und Nebenleistungen)
 
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
 VERHEIRATETE
 Alleinverdiener
 0 Kinder
 
 1 Kind
 
-B0N
-
-B1N
-
-CHF
-
-40
-
-%
-
-CHF
-
-%
-
-24001 – 24500
-24501 – 25000
-25001 – 25500
-25501 – 26000
-
-19.9
-20.1
-20.3
-20.6
-
-19.0
-19.2
-19.4
-19.6
-
-26001 – 26500
-26501 – 27000
-27001 – 27500
-27501 – 28000
-
-20.7
-20.9
-21.1
-21.3
-
-19.9
-20.1
-20.3
-20.4
-
-28001 – 28500
-28501 – 29000
-29001 – 29500
-29501 – 30000
-
-21.4
-21.6
-21.7
-21.9
-
-20.6
-20.8
-21.0
-21.1
-
-30001 – 35000
-35001 – 40000
-40001 – 45000
-45001 – 50000
-
-22.6
-23.8
-24.7
-25.4
-
-21.9
-23.2
-24.2
-24.9
-
-50001 – 55000
-55001 – 60000
-60001 – 65000
-65001 – 70000
-
-26.0
-26.5
-26.9
-27.3
-
-25.6
-26.1
-26.5
-26.9
-
-70001 – 75000
-75001 – 80000
-80001 – 85000
-85001 – 90000
-
-27.7
-28.0
-28.2
-28.5
-
-27.3
-27.7
-27.9
-28.2
-
-90001 – 95000
-95001 – 100000
-
-28.6
-28.7
-
-28.3
-28.5
-
-Ausgabe 2018
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-Gilt auch für eingetragene Partnerschaften.
 2 Kinder
 
 3 Kinder
@@ -27285,6 +27288,10 @@ Gilt auch für eingetragene Partnerschaften.
 5 Kinder
 
 6 Kinder
+
+B0N
+
+B1N
 
 B2N
 
@@ -27298,6 +27305,18 @@ B6N
 
 CHF
 
+40
+
+Ausgabe 2019
+
+%
+
+CHF
+
+%
+
+CHF
+
 %
 
 CHF
@@ -27316,170 +27335,269 @@ CHF
 
 %
 
-18.0
-18.3
-18.5
-18.7
+24001-24500
+24501-25000
+25001-25500
+25501-26000
 
-17.1
-17.3
-17.6
-17.8
-
-16.1
-16.4
-16.7
-16.9
-
-15.1
-15.4
-15.7
-16.0
-
-14.2
-14.5
-14.8
-15.1
-
-19.0
-19.2
-19.4
-19.6
-
-18.1
-18.3
-18.5
-18.8
-
-17.2
-17.4
-17.7
-17.9
-
-16.3
-16.6
-16.8
-17.1
-
-15.4
-15.7
-16.0
-16.2
-
-19.8
 20.0
-20.2
 20.3
+20.5
+20.7
 
-19.0
-19.2
-19.4
+19.1
+19.3
 19.5
+19.8
 
 18.1
 18.4
 18.6
-18.8
+18.9
+
+17.1
+17.4
+17.7
+17.9
+
+16.2
+16.5
+16.8
+17.0
+
+15.2
+15.5
+15.8
+16.1
+
+14.3
+14.6
+14.9
+15.2
+
+26001-26500
+26501-27000
+27001-27500
+27501-28000
+
+20.9
+21.0
+21.2
+21.4
+
+20.0
+20.2
+20.4
+20.5
+
+19.1
+19.3
+19.5
+19.7
+
+18.2
+18.4
+18.6
+18.9
 
 17.3
-17.6
+17.5
 17.8
 18.0
 
-16.5
+16.4
 16.7
-17.0
+16.9
 17.2
 
+15.5
+15.8
+16.1
+16.3
+
+28001-28500
+28501-29000
+29001-29500
+29501-30000
+
+21.6
+21.7
+21.9
+22.0
+
+20.7
+20.9
+21.1
 21.2
-22.5
-23.6
-24.4
 
-20.5
-21.9
-23.0
-23.9
+19.9
+20.1
+20.3
+20.4
 
-19.8
-21.3
-22.5
-23.4
+19.1
+19.3
+19.5
+19.7
 
-19.0
-20.6
-21.9
-22.9
+18.2
+18.5
+18.7
+18.9
 
-18.3
-20.0
-21.3
-22.4
+17.4
+17.7
+17.9
+18.1
 
-25.1
-25.7
-26.1
-26.6
+16.6
+16.8
+17.1
+17.3
 
-24.7
-25.3
-25.8
-26.2
+30001-35000
+35001-40000
+40001-45000
+45001-50000
 
-24.2
-24.8
-25.4
-25.8
-
-23.7
-24.4
-25.0
-25.5
-
-23.3
+22.8
 24.0
-24.6
+24.9
+25.6
+
+22.0
+23.3
+24.3
 25.1
 
-27.0
-27.3
-27.6
-27.9
+21.3
+22.7
+23.7
+24.6
 
-26.6
-27.0
-27.3
-27.6
+20.6
+22.0
+23.2
+24.1
 
-26.3
+19.9
+21.4
+22.6
+23.6
+
+19.2
+20.7
+22.0
+23.1
+
+18.4
+20.1
+21.5
+22.5
+
+50001-55000
+55001-60000
+60001-65000
+65001-70000
+
+26.2
 26.7
 27.1
-27.4
-
-26.0
-26.4
-26.8
-27.1
-
-25.6
-26.1
-26.5
-26.8
-
-28.1
-28.2
-
-27.8
-28.0
-
-27.6
-27.8
-
-27.3
 27.5
 
+25.7
+26.2
+26.7
 27.1
-27.3
+
+25.3
+25.8
+26.3
+26.7
+
+24.8
+25.4
+25.9
+26.4
+
+24.3
+25.0
+25.5
+26.0
+
+23.9
+24.6
+25.1
+25.6
+
+23.4
+24.1
+24.7
+25.3
+
+70001-75000
+75001-80000
+80001-85000
+85001-90000
+
+27.8
+28.1
+28.4
+28.6
+
+27.5
+27.8
+28.1
+28.3
+
+27.1
+27.5
+27.8
+28.1
+
+26.8
+27.2
+27.5
+27.8
+
+26.4
+26.9
+27.2
+27.5
+
+26.1
+26.5
+26.9
+27.2
+
+25.8
+26.2
+26.6
+27.0
+
+90001-95000
+95001-100000
+
+28.8
+28.9
+
+28.5
+28.7
+
+28.2
+28.4
+
+28.0
+28.2
+
+27.7
+27.9
+
+27.5
+27.7
+
+27.2
+27.4
 
 41
 
@@ -27489,28 +27607,74 @@ BruttoMonatseinkommen
 sämtliche Zulagen wie Kinderzulagen
 und Nebenleistungen)
 
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
 VERHEIRATETE
 Doppelverdiener
 0 Kinder
 
 1 Kind
 
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
 C0N
 
 C1N
+
+C2N
+
+C3N
+
+C4N
+
+C5N
+
+C6N
 
 CHF
 
 42
 
+Ausgabe 2019
+
 %
 
 CHF
 
-0 – 250
-251 – 300
-301 – 350
-351 – 400
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+0-250
+251-300
+301-350
+351-400
 
 2
 2
@@ -27522,10 +27686,20 @@ CHF
 2
 2
 
-401 – 450
-451 – 500
-501 – 550
-551 – 600
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
 
 2
 2
@@ -27537,10 +27711,10 @@ CHF
 2
 2
 
-601 – 650
-651 – 700
-701 – 750
-751 – 800
+401-450
+451-500
+501-550
+551-600
 
 2
 2
@@ -27552,10 +27726,20 @@ CHF
 2
 2
 
-801 – 850
-851 – 900
-901 – 950
-951 – 1000
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
 
 2
 2
@@ -27567,10 +27751,10 @@ CHF
 2
 2
 
-1001 – 1050
-1051 – 1100
-1101 – 1150
-1151 – 1200
+601-650
+651-700
+701-750
+751-800
 
 2
 2
@@ -27582,10 +27766,115 @@ CHF
 2
 2
 
-1201 – 1250
-1251 – 1300
-1301 – 1350
-1351 – 1400
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+801-850
+851-900
+901-950
+951-1000
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1001-1050
+1051-1100
+1101-1150
+1151-1200
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1201-1250
+1251-1300
+1301-1350
+1351-1400
 
 2
 3
@@ -27601,18 +27890,43 @@ CHF
 2
 2
 
-1401 – 1450
-1451 – 1500
-1501 – 1550
-1551 – 1600
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1401-1450
+1451-1500
+1501-1550
+1551-1600
 
 12
-13
+14
 15
 17
 
 0.9
-0.9
+1.0
 1.0
 1.1
 
@@ -27621,15 +27935,57 @@ CHF
 3
 3
 
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+0.2
+0.2
+
 %
 
-0.2
-0.2
+43
 
-Ausgabe 2018
+CN
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+44
+
+Ausgabe 2019
 Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
 Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
 wird auch angewandt bei eingetragenen Partnerschaften.
+
+VERHEIRATETE
+Doppelverdiener
+0 Kinder
+
+1 Kind
+
 2 Kinder
 
 3 Kinder
@@ -27639,6 +27995,10 @@ wird auch angewandt bei eingetragenen Partnerschaften.
 5 Kinder
 
 6 Kinder
+
+C0N
+
+C1N
 
 C2N
 
@@ -27668,225 +28028,22 @@ CHF
 
 CHF
 
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
 %
 
-43
-
-CN
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-44
-
-VERHEIRATETE
-Doppelverdiener
-0 Kinder
-
-1 Kind
-
-C0N
-
-C1N
-
-CHF
-
-%
-
-CHF
-
-%
-
-1601 – 1650
-1651 – 1700
-1701 – 1750
-1751 – 1800
+1601-1650
+1651-1700
+1701-1750
+1751-1800
 
 19
 23
 27
-28
+30
 
 1.2
 1.4
 1.6
-1.6
+1.7
 
 3
 5
@@ -27898,10 +28055,35 @@ CHF
 0.3
 0.4
 
-1801 – 1850
-1851 – 1900
-1901 – 1950
-1951 – 2000
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1801-1850
+1851-1900
+1901-1950
+1951-2000
 
 31
 33
@@ -27923,10 +28105,35 @@ CHF
 0.9
 0.9
 
-2001 – 2050
-2051 – 2100
-2101 – 2150
-2151 – 2200
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2001-2050
+2051-2100
+2101-2150
+2151-2200
 
 44
 47
@@ -27947,198 +28154,6 @@ CHF
 1.1
 1.2
 1.3
-
-2201 – 2250
-2251 – 2300
-2301 – 2350
-2351 – 2400
-
-60
-63
-67
-71
-
-2.7
-2.8
-2.9
-3.0
-
-31
-34
-34
-40
-
-1.4
-1.5
-1.5
-1.7
-
-2401 – 2450
-2451 – 2500
-2501 – 2550
-2551 – 2600
-
-75
-79
-83
-87
-
-3.1
-3.2
-3.3
-3.4
-
-43
-47
-50
-54
-
-1.8
-1.9
-2.0
-2.1
-
-2601 – 2650
-2651 – 2700
-2701 – 2750
-2751 – 2800
-
-91
-96
-98
-102
-
-3.5
-3.6
-3.6
-3.7
-
-60
-64
-65
-69
-
-2.3
-2.4
-2.4
-2.5
-
-2801 – 2850
-2851 – 2900
-2901 – 2950
-2951 – 3000
-
-107
-112
-114
-119
-
-3.8
-3.9
-3.9
-4.0
-
-73
-77
-81
-86
-
-2.6
-2.7
-2.8
-2.9
-
-Ausgabe 2018
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-C2N
-
-C3N
-
-C4N
-
-C5N
-
-C6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
 
 4
 4
@@ -28170,6 +28185,31 @@ CHF
 2
 2
 
+2201-2250
+2251-2300
+2301-2350
+2351-2400
+
+62
+63
+67
+71
+
+2.8
+2.8
+2.9
+3.0
+
+31
+34
+34
+40
+
+1.4
+1.5
+1.5
+1.7
+
 13
 13
 16
@@ -28199,6 +28239,31 @@ CHF
 2
 2
 2
+
+2401-2450
+2451-2500
+2501-2550
+2551-2600
+
+75
+79
+83
+87
+
+3.1
+3.2
+3.3
+3.4
+
+43
+47
+50
+54
+
+1.8
+1.9
+2.0
+2.1
 
 19
 19
@@ -28234,15 +28299,40 @@ CHF
 2
 2
 
-28
+2601-2650
+2651-2700
+2701-2750
+2751-2800
+
+91
+96
+100
+102
+
+3.5
+3.6
+3.7
+3.7
+
+60
+64
+68
+69
+
+2.3
+2.4
+2.5
+2.5
+
+31
 32
 35
-38
+41
 
-1.1
+1.2
 1.2
 1.3
-1.4
+1.5
 
 13
 13
@@ -28268,16 +28358,41 @@ CHF
 2
 2
 2
+
+2801-2850
+2851-2900
+2901-2950
+2951-3000
+
+107
+112
+117
+121
+
+3.8
+3.9
+4.0
+4.1
+
+73
+77
+81
+86
+
+2.6
+2.7
+2.8
+2.9
 
 42
 46
 49
-50
+53
 
 1.5
 1.6
 1.7
-1.7
+1.8
 
 19
 20
@@ -28307,6 +28422,12 @@ CHF
 0.2
 0.2
 
+CHF
+
+%
+
+CHF
+
 %
 
 45
@@ -28319,203 +28440,17 @@ und Nebenleistungen)
 
 46
 
+Ausgabe 2019
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
 VERHEIRATETE
 Doppelverdiener
 0 Kinder
 
 1 Kind
 
-C0N
-
-C1N
-
-CHF
-
-%
-
-CHF
-
-%
-
-3001 – 3050
-3051 – 3100
-3101 – 3150
-3151 – 3200
-
-124
-129
-137
-142
-
-4.1
-4.2
-4.4
-4.5
-
-90
-92
-96
-101
-
-3.0
-3.0
-3.1
-3.2
-
-3201 – 3250
-3251 – 3300
-3301 – 3350
-3351 – 3400
-
-148
-153
-159
-165
-
-4.6
-4.7
-4.8
-4.9
-
-106
-111
-113
-118
-
-3.3
-3.4
-3.4
-3.5
-
-3401 – 3450
-3451 – 3500
-3501 – 3550
-3551 – 3600
-
-167
-173
-179
-185
-
-4.9
-5.0
-5.1
-5.2
-
-123
-128
-133
-139
-
-3.6
-3.7
-3.8
-3.9
-
-3601 – 3650
-3651 – 3700
-3701 – 3750
-3751 – 3800
-
-192
-194
-201
-207
-
-5.3
-5.3
-5.4
-5.5
-
-141
-147
-152
-158
-
-3.9
-4.0
-4.1
-4.2
-
-3801 – 3850
-3851 – 3900
-3901 – 3950
-3951 – 4000
-
-214
-220
-227
-230
-
-5.6
-5.7
-5.8
-5.8
-
-164
-166
-172
-178
-
-4.3
-4.3
-4.4
-4.5
-
-4001 – 4050
-4051 – 4100
-4101 – 4150
-4151 – 4200
-
-237
-244
-251
-258
-
-5.9
-6.0
-6.1
-6.2
-
-181
-187
-193
-196
-
-4.5
-4.6
-4.7
-4.7
-
-4201 – 4250
-4251 – 4300
-4301 – 4350
-4351 – 4400
-
-266
-273
-276
-284
-
-6.3
-6.4
-6.4
-6.5
-
-202
-209
-216
-218
-
-4.8
-4.9
-5.0
-5.0
-
-Ausgabe 2018
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
 2 Kinder
 
 3 Kinder
@@ -28525,6 +28460,10 @@ wird auch angewandt bei eingetragenen Partnerschaften.
 5 Kinder
 
 6 Kinder
+
+C0N
+
+C1N
 
 C2N
 
@@ -28556,6 +28495,39 @@ CHF
 
 %
 
+CHF
+
+%
+
+CHF
+
+%
+
+3001-3050
+3051-3100
+3101-3150
+3151-3200
+
+127
+132
+137
+142
+
+4.2
+4.3
+4.4
+4.5
+
+90
+95
+96
+101
+
+3.0
+3.1
+3.1
+3.2
+
 54
 61
 65
@@ -28569,12 +28541,12 @@ CHF
 30
 30
 34
-34
+38
 
 1.0
 1.0
 1.1
-1.1
+1.2
 
 6
 12
@@ -28605,6 +28577,31 @@ CHF
 0.1
 0.1
 0.1
+
+3201-3250
+3251-3300
+3301-3350
+3351-3400
+
+148
+153
+159
+165
+
+4.6
+4.7
+4.8
+4.9
+
+106
+111
+116
+118
+
+3.3
+3.4
+3.5
+3.5
 
 70
 75
@@ -28656,14 +28653,39 @@ CHF
 0.1
 0.1
 
+3401-3450
+3451-3500
+3501-3550
+3551-3600
+
+171
+177
+179
+185
+
+5.0
+5.1
+5.1
+5.2
+
+123
+128
+133
+139
+
+3.6
+3.7
+3.8
+3.9
+
 89
 93
-95
+98
 100
 
 2.6
 2.7
-2.7
+2.8
 2.8
 
 54
@@ -28678,12 +28700,12 @@ CHF
 
 27
 31
-31
+35
 35
 
 0.8
 0.9
-0.9
+1.0
 1.0
 
 6
@@ -28705,6 +28727,31 @@ CHF
 0.1
 0.1
 0.1
+
+3601-3650
+3651-3700
+3701-3750
+3751-3800
+
+192
+198
+201
+207
+
+5.3
+5.4
+5.4
+5.5
+
+145
+150
+152
+158
+
+4.0
+4.1
+4.1
+4.2
 
 105
 110
@@ -28728,12 +28775,12 @@ CHF
 
 39
 44
-44
+48
 49
 
 1.1
 1.2
-1.2
+1.3
 1.3
 
 18
@@ -28756,33 +28803,58 @@ CHF
 0.1
 0.1
 
+3801-3850
+3851-3900
+3901-3950
+3951-4000
+
+214
+220
+227
+234
+
+5.6
+5.7
+5.8
+5.9
+
+164
+170
+172
+178
+
+4.3
+4.4
+4.4
+4.5
+
 122
 127
 133
-135
+139
 
 3.2
 3.3
 3.4
-3.4
+3.5
 
 87
-89
+93
 94
 99
 
 2.3
-2.3
+2.4
 2.4
 2.5
 
 53
-58
+62
 62
 67
 
 1.4
-1.5
+1.6
 1.6
 1.7
 
@@ -28796,25 +28868,50 @@ CHF
 0.8
 0.9
 
-3
-11
+7
 11
 15
+15
 
-0.1
-0.3
+0.2
 0.3
 0.4
+0.4
+
+4001-4050
+4051-4100
+4101-4150
+4151-4200
+
+241
+248
+251
+258
+
+6.0
+6.1
+6.1
+6.2
+
+185
+187
+193
+200
+
+4.6
+4.6
+4.7
+4.8
 
 140
 146
 152
-154
+158
 
 3.5
 3.6
 3.7
-3.7
+3.8
 
 104
 105
@@ -28856,6 +28953,31 @@ CHF
 0.5
 0.6
 
+4201-4250
+4251-4300
+4301-4350
+4351-4400
+
+266
+273
+281
+288
+
+6.3
+6.4
+6.5
+6.6
+
+202
+209
+216
+223
+
+4.8
+4.9
+5.0
+5.1
+
 160
 166
 173
@@ -28866,12 +28988,12 @@ CHF
 4.0
 4.0
 
-118
+122
 123
 129
 135
 
-2.8
+2.9
 2.9
 3.0
 3.1
@@ -28916,203 +29038,17 @@ und Nebenleistungen)
 
 48
 
+Ausgabe 2019
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
 VERHEIRATETE
 Doppelverdiener
 0 Kinder
 
 1 Kind
 
-C0N
-
-C1N
-
-CHF
-
-%
-
-CHF
-
-%
-
-4401 – 4450
-4451 – 4500
-4501 – 4550
-4551 – 4600
-
-292
-299
-307
-315
-
-6.6
-6.7
-6.8
-6.9
-
-225
-232
-239
-247
-
-5.1
-5.2
-5.3
-5.4
-
-4601 – 4650
-4651 – 4700
-4701 – 4750
-4751 – 4800
-
-319
-327
-335
-343
-
-6.9
-7.0
-7.1
-7.2
-
-254
-261
-269
-276
-
-5.5
-5.6
-5.7
-5.8
-
-4801 – 4850
-4851 – 4900
-4901 – 4950
-4951 – 5000
-
-352
-360
-369
-378
-
-7.3
-7.4
-7.5
-7.6
-
-279
-287
-295
-303
-
-5.8
-5.9
-6.0
-6.1
-
-5001 – 5050
-5051 – 5100
-5101 – 5150
-5151 – 5200
-
-381
-390
-399
-408
-
-7.6
-7.7
-7.8
-7.9
-
-311
-319
-322
-331
-
-6.2
-6.3
-6.3
-6.4
-
-5201 – 5250
-5251 – 5300
-5301 – 5350
-5351 – 5400
-
-418
-422
-431
-440
-
-8.0
-8.0
-8.1
-8.2
-
-339
-348
-356
-365
-
-6.5
-6.6
-6.7
-6.8
-
-5401 – 5450
-5451 – 5500
-5501 – 5550
-5551 – 5600
-
-450
-454
-464
-468
-
-8.3
-8.3
-8.4
-8.4
-
-374
-377
-386
-390
-
-6.9
-6.9
-7.0
-7.0
-
-5601 – 5650
-5651 – 5700
-5701 – 5750
-5751 – 5800
-
-478
-482
-492
-496
-
-8.5
-8.5
-8.6
-8.6
-
-399
-408
-412
-421
-
-7.1
-7.2
-7.2
-7.3
-
-Ausgabe 2018
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
 2 Kinder
 
 3 Kinder
@@ -29122,6 +29058,10 @@ wird auch angewandt bei eingetragenen Partnerschaften.
 5 Kinder
 
 6 Kinder
+
+C0N
+
+C1N
 
 C2N
 
@@ -29153,23 +29093,57 @@ CHF
 
 %
 
+CHF
+
+%
+
+CHF
+
+%
+
+4401-4450
+4451-4500
+4501-4550
+4551-4600
+
+296
+299
+307
+315
+
+6.7
+6.7
+6.8
+6.9
+
+225
+237
+244
+247
+
+5.1
+5.3
+5.4
+5.4
+
 181
-183
+187
 190
 196
 
 4.1
-4.1
+4.2
 4.2
 4.3
 
 141
-143
+147
 149
+.0
 155
 
 3.2
-3.2
+3.3
 3.3
 3.4
 
@@ -29203,33 +29177,58 @@ CHF
 1.0
 1.0
 
+4601-4650
+4651-4700
+4701-4750
+4751-4800
+
+323
+331
+340
+348
+
+7.0
+7.1
+7.2
+7.3
+
+254
+261
+269
+276
+
+5.5
+5.6
+5.7
+5.8
+
 203
-205
+210
 212
 219
 
 4.4
-4.4
+4.5
 4.5
 4.6
 
-157
+161
 163
 170
-171
+176
 
-3.4
+3.5
 3.5
 3.6
-3.6
+3.7
 
 120
-121
+126
 127
 133
 
 2.6
-2.6
+2.7
 2.7
 2.8
 
@@ -29246,50 +29245,75 @@ CHF
 50
 56
 61
-62
+66
 
 1.1
 1.2
 1.3
-1.3
+1.4
 
-221
+4801-4850
+4851-4900
+4901-4950
+4951-5000
+
+352
+360
+369
+378
+
+7.3
+7.4
+7.5
+7.6
+
+284
+292
+295
+303
+
+5.9
+6.0
+6.0
+6.1
+
+226
 229
 236
 243
 
-4.6
+4.7
 4.7
 4.8
 4.9
 
 178
 185
-187
+192
 194
 
 3.7
 3.8
-3.8
+3.9
 3.9
 
 139
-141
+146
 147
 154
 
 2.9
-2.9
+3.0
 3.0
 3.1
 
 101
-102
+107
 108
 114
 
 2.1
-2.1
+2.2
 2.2
 2.3
 
@@ -29303,73 +29327,123 @@ CHF
 1.5
 1.6
 
+5001-5050
+5051-5100
+5101-5150
+5151-5200
+
+386
+395
+399
+408
+
+7.7
+7.8
+7.8
+7.9
+
+311
+319
+328
+336
+
+6.2
+6.3
+6.4
+6.5
+
 246
 253
-256
+261
 263
 
 4.9
 5.0
-5.0
+5.1
 5.1
 
 201
-203
+208
 210
 217
 
 4.0
-4.0
+4.1
 4.1
 4.2
 
-155
+160
 162
 169
-170
+175
 
-3.1
+3.2
 3.2
 3.3
-3.3
+3.4
 
 115
 121
 128
-129
+134
 
 2.3
 2.4
 2.5
-2.5
+2.6
 
-80
+85
 86
 92
 93
 
-1.6
+1.7
 1.7
 1.8
 1.8
 
+5201-5250
+5251-5300
+5301-5350
+5351-5400
+
+418
+427
+436
+440
+
+8.0
+8.1
+8.2
+8.2
+
+344
+353
+356
+365
+
+6.6
+6.7
+6.7
+6.8
+
 271
 279
-282
-290
+287
+295
 
 5.2
 5.3
-5.3
 5.4
+5.5
 
 224
-226
+232
 234
 241
 
 4.3
-4.3
+4.4
 4.4
 4.5
 
@@ -29385,12 +29459,12 @@ CHF
 
 135
 142
-143
+149
 150
 
 2.6
 2.7
-2.7
+2.8
 2.8
 
 99
@@ -29402,6 +29476,31 @@ CHF
 2.0
 2.0
 2.1
+
+5401-5450
+5451-5500
+5501-5550
+5551-5600
+
+450
+459
+464
+473
+
+8.3
+8.4
+8.4
+8.5
+
+374
+377
+386
+395
+
+6.9
+6.9
+7.0
+7.1
 
 298
 306
@@ -29423,14 +29522,14 @@ CHF
 4.6
 4.7
 
-195
+200
 202
-204
+209
 211
 
-3.6
 3.7
 3.7
+3.8
 3.8
 
 157
@@ -29453,13 +29552,38 @@ CHF
 2.2
 2.3
 
+5601-5650
+5651-5700
+5701-5750
+5751-5800
+
+478
+488
+492
+502
+
+8.5
+8.6
+8.6
+8.7
+
+399
+408
+417
+421
+
+7.1
+7.2
+7.3
+7.3
+
 326
-329
+334
 337
 346
 
 5.8
-5.8
+5.9
 5.9
 6.0
 
@@ -29495,12 +29619,12 @@ CHF
 
 129
 136
-137
+143
 144
 
 2.3
 2.4
-2.4
+2.5
 2.5
 
 49
@@ -29513,203 +29637,17 @@ und Nebenleistungen)
 
 50
 
+Ausgabe 2019
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
 VERHEIRATETE
 Doppelverdiener
 0 Kinder
 
 1 Kind
 
-C0N
-
-C1N
-
-CHF
-
-%
-
-CHF
-
-%
-
-5801 – 5850
-5851 – 5900
-5901 – 5950
-5951 – 6000
-
-506
-511
-521
-525
-
-8.7
-8.7
-8.8
-8.8
-
-425
-434
-444
-448
-
-7.3
-7.4
-7.5
-7.5
-
-6001 – 6050
-6051 – 6100
-6101 – 6150
-6151 – 6200
-
-536
-546
-551
-561
-
-8.9
-9.0
-9.0
-9.1
-
-457
-461
-471
-475
-
-7.6
-7.6
-7.7
-7.7
-
-6201 – 6250
-6251 – 6300
-6301 – 6350
-6351 – 6400
-
-566
-577
-581
-592
-
-9.1
-9.2
-9.2
-9.3
-
-485
-495
-499
-510
-
-7.8
-7.9
-7.9
-8.0
-
-6401 – 6450
-6451 – 6500
-6501 – 6550
-6551 – 6600
-
-597
-608
-613
-624
-
-9.3
-9.4
-9.4
-9.5
-
-514
-524
-528
-539
-
-8.0
-8.1
-8.1
-8.2
-
-6601 – 6650
-6651 – 6700
-6701 – 6750
-6751 – 6800
-
-629
-640
-645
-657
-
-9.5
-9.6
-9.6
-9.7
-
-543
-554
-558
-569
-
-8.2
-8.3
-8.3
-8.4
-
-6801 – 6850
-6851 – 6900
-6901 – 6950
-6951 – 7000
-
-662
-673
-678
-690
-
-9.7
-9.8
-9.8
-9.9
-
-580
-584
-595
-599
-
-8.5
-8.5
-8.6
-8.6
-
-7001 – 7050
-7051 – 7100
-7101 – 7150
-7151 – 7200
-
-695
-707
-712
-724
-
-9.9
-10.0
-10.0
-10.1
-
-611
-615
-627
-631
-
-8.7
-8.7
-8.8
-8.8
-
-Ausgabe 2018
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
 2 Kinder
 
 3 Kinder
@@ -29719,6 +29657,10 @@ wird auch angewandt bei eingetragenen Partnerschaften.
 5 Kinder
 
 6 Kinder
+
+C0N
+
+C1N
 
 C2N
 
@@ -29750,12 +29692,45 @@ CHF
 
 %
 
-349
+CHF
+
+%
+
+CHF
+
+%
+
+5801-5850
+5851-5900
+5901-5950
+5951-6000
+
+506
+517
+521
+531
+
+8.7
+8.8
+8.8
+8.9
+
+431
+434
+444
+454
+
+7.4
+7.4
+7.5
+7.6
+
+355
 358
 367
 370
 
-6.0
+6.1
 6.1
 6.2
 6.2
@@ -29763,12 +29738,12 @@ CHF
 285
 293
 296
-298
+304
 
 4.9
 5.0
 5.0
-5.0
+5.1
 
 238
 240
@@ -29792,43 +29767,68 @@ CHF
 
 151
 152
-154
+159
 161
 
 2.6
 2.6
-2.6
+2.7
 2.7
 
+6001-6050
+6051-6100
+6101-6150
+6151-6200
+
+536
+546
+557
+561
+
+8.9
+9.0
+9.1
+9.1
+
+457
+467
+471
+481
+
+7.6
+7.7
+7.7
+7.8
+
 379
-382
+388
 392
 401
 
 6.3
-6.3
+6.4
 6.4
 6.5
 
 307
-309
+315
 318
-321
+327
 
 5.1
-5.1
 5.2
 5.2
+5.3
 
 259
-261
+267
 269
-271
+277
 
 4.3
-4.3
 4.4
 4.4
+4.5
 
 210
 212
@@ -29840,85 +29840,135 @@ CHF
 3.6
 3.6
 
-162
+168
 170
 177
 179
 
-2.7
+2.8
 2.8
 2.9
 2.9
 
-404
+6201-6250
+6251-6300
+6301-6350
+6351-6400
+
+572
+577
+588
+592
+
+9.2
+9.2
+9.3
+9.3
+
+485
+495
+506
+510
+
+7.8
+7.9
+8.0
+8.0
+
+410
 414
 423
 427
 
-6.5
+6.6
 6.6
 6.7
 6.7
 
 329
-332
+338
 341
 350
 
 5.3
-5.3
+5.4
 5.4
 5.5
 
 280
-282
+288
 290
-293
+299
 
 4.5
-4.5
 4.6
 4.6
+4.7
 
 230
-232
+238
 240
-242
+248
 
-3.7
 3.7
 3.8
 3.8
+3.9
 
-180
+186
 188
 196
 197
 
-2.9
+3.0
 3.0
 3.1
 3.1
 
+6401-6450
+6451-6500
+6501-6550
+6551-6600
+
+603
+608
+619
+624
+
+9.4
+9.4
+9.5
+9.5
+
+520
+524
+535
+539
+
+8.1
+8.1
+8.2
+8.2
+
 436
-440
+446
 450
 460
 
 6.8
-6.8
+6.9
 6.9
 7.0
 
-353
+359
 362
 371
-374
+381
 
-5.5
+5.6
 5.6
 5.7
-5.7
+5.8
 
 301
 304
@@ -29931,64 +29981,89 @@ CHF
 4.8
 
 250
-252
+259
 261
-263
+269
 
-3.9
 3.9
 4.0
 4.0
+4.1
 
-199
+205
 207
-208
+215
 216
 
-3.1
 3.2
 3.2
 3.3
+3.3
 
-463
+6601-6650
+6651-6700
+6701-6750
+6751-6800
+
+636
+640
+652
+657
+
+9.6
+9.6
+9.7
+9.7
+
+549
+554
+564
+575
+
+8.3
+8.3
+8.4
+8.5
+
+470
 473
-477
+484
 487
 
-7.0
 7.1
 7.1
+7.2
 7.2
 
 384
 393
-396
+403
 406
 
 5.8
 5.9
-5.9
+6.0
 6.0
 
 324
 327
-329
+336
 338
 
 4.9
 4.9
-4.9
+5.0
 5.0
 
 271
-273
+280
 282
-284
+291
 
 4.1
-4.1
 4.2
 4.2
+4.3
 
 218
 226
@@ -30000,45 +30075,70 @@ CHF
 3.4
 3.5
 
-491
-501
-505
-516
+6801-6850
+6851-6900
+6901-6950
+6951-7000
 
-7.2
+668
+673
+685
+690
+
+9.8
+9.8
+9.9
+9.9
+
+580
+591
+595
+606
+
+8.5
+8.6
+8.6
+8.7
+
+498
+501
+512
+523
+
 7.3
 7.3
 7.4
+7.5
 
-409
+416
 419
 429
-432
+439
 
-6.0
+6.1
 6.1
 6.2
-6.2
+6.3
 
-341
+348
 350
-353
+360
 362
 
-5.0
 5.1
 5.1
 5.2
+5.2
 
 293
-295
+302
 304
-306
+313
 
 4.3
-4.3
 4.4
 4.4
+4.5
 
 238
 247
@@ -30050,15 +30150,40 @@ CHF
 3.6
 3.7
 
+7001-7050
+7051-7100
+7101-7150
+7151-7200
+
+702
+707
+719
+724
+
+10.0
+10.0
+10.1
+10.1
+
+611
+622
+627
+638
+
+8.7
+8.8
+8.8
+8.9
+
 526
-530
+537
 541
-545
+552
 
 7.5
-7.5
 7.6
 7.6
+7.7
 
 442
 452
@@ -30070,14 +30195,14 @@ CHF
 6.4
 6.5
 
-365
+372
 374
-377
+384
 387
 
-5.2
 5.3
 5.3
+5.4
 5.4
 
 316
@@ -30110,203 +30235,17 @@ und Nebenleistungen)
 
 52
 
+Ausgabe 2019
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
 VERHEIRATETE
 Doppelverdiener
 0 Kinder
 
 1 Kind
 
-C0N
-
-C1N
-
-CHF
-
-%
-
-CHF
-
-%
-
-7201 – 7250
-7251 – 7300
-7301 – 7350
-7351 – 7400
-
-729
-742
-747
-752
-
-10.1
-10.2
-10.2
-10.2
-
-643
-647
-659
-663
-
-8.9
-8.9
-9.0
-9.0
-
-7401 – 7450
-7451 – 7500
-7501 – 7550
-7551 – 7600
-
-764
-769
-782
-787
-
-10.3
-10.3
-10.4
-10.4
-
-675
-680
-692
-696
-
-9.1
-9.1
-9.2
-9.2
-
-7601 – 7650
-7651 – 7700
-7701 – 7750
-7751 – 7800
-
-800
-805
-818
-824
-
-10.5
-10.5
-10.6
-10.6
-
-709
-713
-726
-730
-
-9.3
-9.3
-9.4
-9.4
-
-7801 – 7850
-7851 – 7900
-7901 – 7950
-7951 – 8000
-
-829
-842
-847
-861
-
-10.6
-10.7
-10.7
-10.8
-
-743
-748
-760
-765
-
-9.5
-9.5
-9.6
-9.6
-
-8001 – 8050
-8051 – 8100
-8101 – 8150
-8151 – 8200
-
-866
-880
-885
-899
-
-10.8
-10.9
-10.9
-11.0
-
-778
-783
-796
-801
-
-9.7
-9.7
-9.8
-9.8
-
-8201 – 8250
-8251 – 8300
-8301 – 8350
-8351 – 8400
-
-904
-918
-924
-938
-
-11.0
-11.1
-11.1
-11.2
-
-814
-819
-824
-837
-
-9.9
-9.9
-9.9
-10.0
-
-8401 – 8450
-8451 – 8500
-8501 – 8550
-8551 – 8600
-
-943
-949
-963
-968
-
-11.2
-11.2
-11.3
-11.3
-
-842
-855
-861
-874
-
-10.0
-10.1
-10.1
-10.2
-
-Ausgabe 2018
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
 2 Kinder
 
 3 Kinder
@@ -30316,6 +30255,10 @@ wird auch angewandt bei eingetragenen Partnerschaften.
 5 Kinder
 
 6 Kinder
+
+C0N
+
+C1N
 
 C2N
 
@@ -30347,44 +30290,77 @@ CHF
 
 %
 
+CHF
+
+%
+
+CHF
+
+%
+
+7201-7250
+7251-7300
+7301-7350
+7351-7400
+
+736
+742
+754
+759
+
+10.2
+10.2
+10.3
+10.3
+
+643
+654
+659
+671
+
+8.9
+9.0
+9.0
+9.1
+
 556
-560
+567
 571
-575
+582
 
-7.7
 7.7
 7.8
 7.8
+7.9
 
-469
+476
 480
-483
+490
 494
 
-6.5
 6.6
 6.6
 6.7
+6.7
 
-390
+397
 400
-402
+410
 413
 
-5.4
 5.5
 5.5
+5.6
 5.6
 
 339
 341
-344
+351
 354
 
 4.7
 4.7
-4.7
+4.8
 4.8
 
 281
@@ -30397,42 +30373,67 @@ CHF
 4.0
 4.1
 
-586
+7401-7450
+7451-7500
+7501-7550
+7551-7600
+
+772
+777
+782
+795
+
+10.4
+10.4
+10.4
+10.5
+
+683
+687
+692
+704
+
+9.2
+9.2
+9.2
+9.3
+
+594
 598
-602
+609
 613
 
-7.9
 8.0
 8.0
 8.1
+8.1
 
 504
-508
+515
 519
-522
+530
 
-6.8
 6.8
 6.9
 6.9
+7.0
 
-415
+423
 426
 436
-439
+446
 
-5.6
+5.7
 5.7
 5.8
-5.8
+5.9
 
-356
+363
 366
 368
 378
 
-4.8
+4.9
 4.9
 4.9
 5.0
@@ -30440,102 +30441,152 @@ CHF
 304
 313
 316
-318
+325
 
 4.1
 4.2
 4.2
-4.2
+4.3
 
-617
+7601-7650
+7651-7700
+7701-7750
+7751-7800
+
+800
+813
+818
+831
+
+10.5
+10.6
+10.6
+10.7
+
+709
+721
+726
+738
+
+9.3
+9.4
+9.4
+9.5
+
+625
 629
-633
+641
 645
 
-8.1
 8.2
 8.2
 8.3
+8.3
 
 533
-537
+544
 548
-552
+559
 
 7.0
-7.0
 7.1
 7.1
+7.2
 
 449
-452
+460
 463
 474
 
 5.9
-5.9
+6.0
 6.0
 6.1
 
 381
 391
 393
-396
+404
 
 5.0
 5.1
 5.1
-5.1
+5.2
 
 327
-330
+337
 339
-342
+349
 
-4.3
 4.3
 4.4
 4.4
+4.5
 
-649
+7801-7850
+7851-7900
+7901-7950
+7951-8000
+
+837
+850
+855
+869
+
+10.7
+10.8
+10.8
+10.9
+
+743
+756
+760
+773
+
+9.5
+9.6
+9.6
+9.7
+
+657
 661
-665
+673
 677
 
-8.3
 8.4
 8.4
+8.5
 8.5
 
 563
 574
-578
+586
 590
 
 7.2
 7.3
-7.3
+7.4
 7.4
 
 477
 488
-491
+499
 502
 
 6.1
 6.2
-6.2
+6.3
 6.3
 
 406
-409
+417
 420
-422
+430
 
 5.2
-5.2
 5.3
 5.3
+5.4
 
 352
 354
@@ -30547,155 +30598,230 @@ CHF
 4.6
 4.6
 
-682
-694
-698
-711
+8001-8050
+8051-8100
+8101-8150
+8151-8200
 
-8.5
+874
+880
+893
+899
+
+10.9
+10.9
+11.0
+11.0
+
+778
+791
+796
+809
+
+9.7
+9.8
+9.8
+9.9
+
+690
+694
+706
+719
+
 8.6
 8.6
 8.7
+8.8
 
-593
+601
 605
-609
+617
 621
 
-7.4
 7.5
 7.5
 7.6
+7.6
 
-505
+513
 516
 528
-531
+539
 
-6.3
+6.4
 6.4
 6.5
-6.5
+6.6
 
 433
-436
+444
 446
-449
+457
 
-5.4
 5.4
 5.5
 5.5
+5.6
 
-369
+377
 379
-381
+390
 392
 
-4.6
 4.7
 4.7
 4.8
+4.8
 
-715
+8201-8250
+8251-8300
+8301-8350
+8351-8400
+
+912
+918
+932
+938
+
+11.1
+11.1
+11.2
+11.2
+
+814
+827
+832
+845
+
+9.9
+10.0
+10.0
+10.1
+
+723
 728
-732
-745
+740
+753
 
-8.7
 8.8
 8.8
 8.9
+9.0
 
-625
+633
 637
-641
+649
 653
 
-7.6
 7.7
 7.7
 7.8
+7.8
 
 542
-546
+554
 557
-561
+569
 
 6.6
-6.6
 6.7
 6.7
+6.8
 
 460
 463
-466
+474
 477
 
 5.6
 5.6
-5.6
+5.7
 5.7
 
 394
-397
+405
 407
-410
+418
 
-4.8
 4.8
 4.9
 4.9
+5.0
 
-749
+8401-8450
+8451-8500
+8501-8550
+8551-8600
+
+952
+957
+963
+977
+
+11.3
+11.3
+11.3
+11.4
+
+850
+855
+869
+874
+
+10.1
+10.1
+10.2
+10.2
+
+758
 762
-767
+775
 780
 
-8.9
 9.0
 9.0
 9.1
+9.1
 
-657
+665
 669
 682
-686
+694
 
-7.8
+7.9
 7.9
 8.0
-8.0
+8.1
 
 572
-576
+584
 588
-591
+600
 
-6.8
 6.8
 6.9
 6.9
+7.0
 
-480
+488
 491
 502
-505
+514
 
-5.7
+5.8
 5.8
 5.9
-5.9
+6.0
 
 421
-423
+432
 434
-437
+445
 
 5.0
-5.0
 5.1
 5.1
+5.2
 
 53
 
@@ -30707,203 +30833,17 @@ und Nebenleistungen)
 
 54
 
+Ausgabe 2019
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
 VERHEIRATETE
 Doppelverdiener
 0 Kinder
 
 1 Kind
 
-C0N
-
-C1N
-
-CHF
-
-%
-
-CHF
-
-%
-
-8601 – 8650
-8651 – 8700
-8701 – 8750
-8751 – 8800
-
-983
-988
-1003
-1009
-
-11.4
-11.4
-11.5
-11.5
-
-879
-893
-898
-912
-
-10.2
-10.3
-10.3
-10.4
-
-8801 – 8850
-8851 – 8900
-8901 – 8950
-8951 – 9000
-
-1014
-1029
-1035
-1050
-
-11.5
-11.6
-11.6
-11.7
-
-917
-931
-937
-942
-
-10.4
-10.5
-10.5
-10.5
-
-9001 – 9050
-9051 – 9100
-9101 – 9150
-9151 – 9200
-
-1055
-1070
-1076
-1082
-
-11.7
-11.8
-11.8
-11.8
-
-956
-961
-976
-981
-
-10.6
-10.6
-10.7
-10.7
-
-9201 – 9250
-9251 – 9300
-9301 – 9350
-9351 – 9400
-
-1097
-1103
-1119
-1125
-
-11.9
-11.9
-12.0
-12.0
-
-996
-1001
-1016
-1021
-
-10.8
-10.8
-10.9
-10.9
-
-9401 – 9450
-9451 – 9500
-9501 – 9550
-9551 – 9600
-
-1131
-1146
-1152
-1168
-
-12.0
-12.1
-12.1
-12.2
-
-1027
-1042
-1047
-1062
-
-10.9
-11.0
-11.0
-11.1
-
-9601 – 9650
-9651 – 9700
-9701 – 9750
-9751 – 9800
-
-1174
-1180
-1196
-1202
-
-12.2
-12.2
-12.3
-12.3
-
-1068
-1083
-1089
-1104
-
-11.1
-11.2
-11.2
-11.3
-
-9801 – 9850
-9851 – 9900
-9901 – 9950
-9951 – 10000
-
-1218
-1224
-1240
-1246
-
-12.4
-12.4
-12.5
-12.5
-
-1110
-1115
-1131
-1137
-
-11.3
-11.3
-11.4
-11.4
-
-Ausgabe 2018
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
 2 Kinder
 
 3 Kinder
@@ -30913,6 +30853,10 @@ wird auch angewandt bei eingetragenen Partnerschaften.
 5 Kinder
 
 6 Kinder
+
+C0N
+
+C1N
 
 C2N
 
@@ -30944,25 +30888,58 @@ CHF
 
 %
 
-784
+CHF
+
+%
+
+CHF
+
+%
+
+8601-8650
+8651-8700
+8701-8750
+8751-8800
+
+983
+997
+1003
+1017
+
+11.4
+11.5
+11.5
+11.6
+
+888
+893
+907
+912
+
+10.3
+10.3
+10.4
+10.4
+
+793
 798
-802
+811
 816
 
-9.1
 9.2
 9.2
 9.3
+9.3
 
 698
-702
+711
 715
-719
+728
 
 8.1
-8.1
 8.2
 8.2
+8.3
 
 603
 615
@@ -30975,14 +30952,14 @@ CHF
 7.2
 
 517
-520
+529
 532
-535
+544
 
 6.0
-6.0
 6.1
 6.1
+6.2
 
 448
 451
@@ -30994,303 +30971,453 @@ CHF
 5.3
 5.3
 
-820
+8801-8850
+8851-8900
+8901-8950
+8951-9000
+
+1023
+1038
+1044
+1050
+
+11.6
+11.7
+11.7
+11.7
+
+926
+931
+946
+951
+
+10.5
+10.5
+10.6
+10.6
+
+829
 834
-838
+847
 852
 
-9.3
 9.4
 9.4
 9.5
+9.5
 
 732
-736
+745
 749
-753
+762
 
-8.3
 8.3
 8.4
 8.4
+8.5
 
-635
+644
 647
-651
+660
 664
 
-7.2
 7.3
 7.3
+7.4
 7.4
 
 547
 559
-562
+571
 574
 
 6.2
 6.3
-6.3
+6.4
 6.4
 
 476
 479
-481
+490
 493
 
 5.4
 5.4
-5.4
+5.5
 5.5
 
-857
-871
-876
-880
+9001-9050
+9051-9100
+9101-9150
+9151-9200
 
-9.5
+1064
+1070
+1085
+1091
+
+11.8
+11.8
+11.9
+11.9
+
+965
+971
+985
+990
+
+10.7
+10.7
+10.8
+10.8
+
+866
+871
+885
+889
+
 9.6
 9.6
-9.6
+9.7
+9.7
 
 767
-771
+780
 784
-789
+798
 
-8.5
 8.5
 8.6
 8.6
+8.7
 
-667
+676
 680
-684
+693
 697
 
-7.4
 7.5
 7.5
 7.6
+7.6
 
-577
+586
 589
-593
+602
 605
 
-6.4
 6.5
 6.5
 6.6
+6.6
 
-496
+505
 508
 511
-513
+522
 
-5.5
 5.6
 5.6
 5.6
+5.7
+
+9201-9250
+9251-9300
+9301-9350
+9351-9400
+
+1107
+1113
+1119
+1134
+
+12.0
+12.0
+12.0
+12.1
+
+996
+1010
+1016
+1031
+
+10.8
+10.9
+10.9
+11.0
 
 894
-899
+908
 913
-918
+928
 
 9.7
-9.7
 9.8
 9.8
+9.9
 
 802
-806
+816
 820
-825
+834
 
-8.7
 8.7
 8.8
 8.8
+8.9
 
-701
+710
 714
-718
+727
 731
 
-7.6
 7.7
 7.7
 7.8
+7.8
 
-608
+618
 621
-624
+634
 637
 
-6.6
 6.7
 6.7
 6.8
+6.8
 
 525
-528
+537
 540
 543
 
 5.7
-5.7
 5.8
 5.8
+5.8
+
+9401-9450
+9451-9500
+9501-9550
+9551-9600
+
+1140
+1155
+1162
+1168
+
+12.1
+12.2
+12.2
+12.2
+
+1036
+1051
+1057
+1072
+
+11.0
+11.1
+11.1
+11.2
 
 933
-938
+947
 952
-957
+967
 
-9.9
 9.9
 10.0
 10.0
+10.1
 
-829
+838
 843
-847
+857
 861
 
-8.8
 8.9
 8.9
 9.0
+9.0
 
-735
+744
 748
-752
+762
 766
 
-7.8
 7.9
 7.9
 8.0
+8.0
 
-640
+650
 653
-657
+666
 670
 
-6.8
 6.9
 6.9
 7.0
+7.0
 
 556
-559
+568
 571
-574
+584
 
 5.9
-5.9
 6.0
 6.0
+6.1
+
+9601-9650
+9651-9700
+9701-9750
+9751-9800
+
+1183
+1190
+1205
+1212
+
+12.3
+12.3
+12.4
+12.4
+
+1078
+1083
+1098
+1104
+
+11.2
+11.2
+11.3
+11.3
 
 972
-977
+986
 991
-997
+1006
 
-10.1
 10.1
 10.2
 10.2
+10.3
 
-866
+875
 880
-884
+894
 899
 
-9.0
 9.1
 9.1
 9.2
+9.2
 
-770
+779
 783
-787
+797
 801
 
-8.0
 8.1
 8.1
 8.2
+8.2
 
-673
+683
 686
 700
 703
 
-7.0
+7.1
 7.1
 7.2
 7.2
 
 587
-590
+599
 602
 615
 
 6.1
-6.1
+6.2
 6.2
 6.3
 
-1011
-1017
-1022
-1037
+9801-9850
+9851-9900
+9901-9950
+9951-10000
 
-10.3
-10.3
+1228
+1234
+1240
+1256
+
+12.5
+12.5
+12.5
+12.6
+
+1120
+1125
+1141
+1147
+
+11.4
+11.4
+11.5
+11.5
+
+1011
+1027
+1032
+1047
+
 10.3
 10.4
+10.4
+10.5
 
-903
+913
 918
-923
+932
 937
 
-9.2
 9.3
 9.3
 9.4
+9.4
 
-805
+815
 819
-823
+833
 837
 
-8.2
 8.3
 8.3
+8.4
 8.4
 
 717
 720
 734
-738
+748
 
 7.3
 7.3
 7.4
-7.4
+7.5
 
 618
-622
+632
 635
 648
 
 6.3
-6.3
+6.4
 6.4
 6.5
 
@@ -31302,135 +31429,16 @@ BruttoMonatseinkommen
 sämtliche Zulagen wie Kinderzulagen
 und Nebenleistungen)
 
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
 VERHEIRATETE
 Doppelverdiener
 0 Kinder
 
 1 Kind
 
-C0N
-
-C1N
-
-CHF
-
-56
-
-%
-
-CHF
-
-%
-
-10001 – 10500
-10501 – 11000
-11001 – 11500
-11501 – 12000
-
-12.7
-13.2
-13.6
-14.0
-
-11.7
-12.1
-12.5
-12.9
-
-12001 – 12500
-12501 – 13000
-13001 – 13500
-13501 – 14000
-
-14.5
-14.9
-15.4
-15.8
-
-13.4
-13.9
-14.4
-14.8
-
-14001 – 14500
-14501 – 15000
-15001 – 15500
-15501 – 16000
-
-16.2
-16.6
-16.9
-17.2
-
-15.2
-15.6
-16.0
-16.4
-
-16001 – 16500
-16501 – 17000
-17001 – 17500
-17501 – 18000
-
-17.5
-17.9
-18.1
-18.4
-
-16.7
-17.0
-17.3
-17.7
-
-18001 – 18500
-18501 – 19000
-19001 – 19500
-19501 – 20000
-
-18.7
-19.0
-19.2
-19.5
-
-18.0
-18.2
-18.5
-18.8
-
-20001 – 20500
-20501 – 21000
-21001 – 21500
-21501 – 22000
-
-19.7
-19.9
-20.1
-20.3
-
-19.0
-19.3
-19.5
-19.7
-
-22001 – 22500
-22501 – 23000
-23001 – 23500
-23501 – 24000
-
-20.5
-20.7
-20.9
-21.1
-
-19.9
-20.1
-20.3
-20.5
-
-Ausgabe 2018
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
 2 Kinder
 
 3 Kinder
@@ -31440,6 +31448,10 @@ wird auch angewandt bei eingetragenen Partnerschaften.
 5 Kinder
 
 6 Kinder
+
+C0N
+
+C1N
 
 C2N
 
@@ -31453,6 +31465,18 @@ C6N
 
 CHF
 
+56
+
+Ausgabe 2019
+
+%
+
+CHF
+
+%
+
+CHF
+
 %
 
 CHF
@@ -31471,9 +31495,74 @@ CHF
 
 %
 
-10.6
+10001-10500
+10501-11000
+11001-11500
+11501-12000
+
+12.8
+13.2
+13.7
+14.1
+
+11.7
+12.2
+12.6
+13.0
+
+10.7
 11.1
+11.6
+12.0
+
+9.7
+10.1
+10.6
+11.0
+
+8.7
+9.2
+9.6
+10.1
+
+7.7
+8.2
+8.7
+9.2
+
+6.8
+7.3
+7.8
+8.2
+
+12001-12500
+12501-13000
+13001-13500
+13501-14000
+
+14.6
+15.0
+15.5
+15.9
+
+13.5
+14.0
+14.5
+14.9
+
+12.4
+12.9
+13.4
+13.9
+
 11.5
+11.9
+12.4
+12.9
+
+10.5
+11.0
+11.4
 11.9
 
 9.6
@@ -31481,170 +31570,210 @@ CHF
 10.5
 11.0
 
-8.6
-9.1
-9.6
-10.0
+8.7
+9.2
+9.7
+10.1
 
-7.7
-8.2
-8.6
-9.1
+14001-14500
+14501-15000
+15001-15500
+15501-16000
 
-6.7
-7.2
-7.7
-8.2
+16.3
+16.6
+17.0
+17.3
+
+15.3
+15.7
+16.1
+16.5
+
+14.3
+14.8
+15.2
+15.6
+
+13.4
+13.8
+14.3
+14.7
 
 12.4
-12.8
-13.3
+12.9
+13.4
 13.8
 
 11.4
-11.8
-12.3
-12.8
+11.9
+12.4
+12.9
 
 10.5
-10.9
-11.4
-11.8
+11.0
+11.5
+11.9
 
-9.5
-10.0
-10.5
-10.9
+16001-16500
+16501-17000
+17001-17500
+17501-18000
 
-8.7
-9.1
-9.6
-10.0
+17.6
+18.0
+18.2
+18.5
 
-14.3
-14.7
+16.8
+17.1
+17.4
+17.8
+
+16.0
+16.3
+16.6
+17.0
+
 15.1
 15.5
+15.8
+16.2
+
+14.2
+14.6
+15.0
+15.4
 
 13.3
 13.8
 14.2
 14.6
 
-12.3
-12.8
-13.3
-13.7
+12.4
+12.9
+13.4
+13.8
 
-11.4
-11.8
-12.3
-12.8
+18001-18500
+18501-19000
+19001-19500
+19501-20000
 
-10.5
-11.0
-11.4
-11.9
+18.8
+19.1
+19.3
+19.6
 
-15.9
-16.2
+18.1
+18.3
+18.6
+18.9
+
+17.3
+17.6
+17.9
+18.2
+
 16.5
-16.9
+16.8
+17.1
+17.4
 
-15.0
-15.4
 15.7
 16.1
+16.4
+16.7
 
-14.1
+15.0
+15.3
+15.7
+16.0
+
+14.2
 14.6
 14.9
 15.3
 
-13.3
-13.7
-14.1
-14.5
+20001-20500
+20501-21000
+21001-21500
+21501-22000
 
-12.4
-12.8
-13.3
-13.7
+19.8
+20.0
+20.3
+20.5
 
-17.2
-17.5
-17.8
-18.1
-
-16.4
-16.7
-17.0
-17.3
-
-15.6
-16.0
-16.3
-16.6
-
-14.9
-15.2
-15.6
-15.9
-
-14.1
-14.5
-14.8
-15.2
-
-18.3
-18.6
-18.8
 19.1
+19.4
+19.6
+19.8
 
-17.6
-17.9
-18.2
 18.4
-
-16.9
-17.2
-17.5
-17.8
-
-16.2
-16.5
-16.8
-17.1
-
-15.5
-15.8
-16.2
-16.5
-
-19.3
-19.5
-19.7
-19.9
-
 18.7
 18.9
-19.1
-19.3
+19.2
 
+17.7
 18.0
 18.3
 18.5
-18.8
 
-17.4
-17.7
-17.9
-18.2
-
-16.7
 17.0
 17.3
 17.6
+17.9
+
+16.3
+16.6
+16.9
+17.2
+
+15.6
+15.9
+16.2
+16.5
+
+22001-22500
+22501-23000
+23001-23500
+23501-24000
+
+20.7
+20.8
+21.0
+21.2
+
+20.0
+20.2
+20.4
+20.6
+
+19.4
+19.6
+19.8
+20.0
+
+18.8
+19.0
+19.2
+19.5
+
+18.1
+18.4
+18.6
+18.9
+
+17.5
+17.8
+18.0
+18.3
+
+16.8
+17.1
+17.4
+17.7
 
 57
 
@@ -31654,105 +31783,281 @@ BruttoMonatseinkommen
 sämtliche Zulagen wie Kinderzulagen
 und Nebenleistungen)
 
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
 VERHEIRATETE
 Doppelverdiener
 0 Kinder
 
 1 Kind
 
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
 C0N
 
 C1N
+
+C2N
+
+C3N
+
+C4N
+
+C5N
+
+C6N
 
 CHF
 
 58
 
+Ausgabe 2019
+
 %
 
 CHF
 
 %
 
-24001 – 24500
-24501 – 25000
-25001 – 25500
-25501 – 26000
+CHF
 
-21.3
-21.4
-21.6
-21.7
+%
 
-20.7
-20.9
-21.0
-21.2
+CHF
 
-26001 – 26500
-26501 – 27000
-27001 – 27500
-27501 – 28000
+%
 
-21.9
-22.0
-22.2
-22.3
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+24001-24500
+24501-25000
+25001-25500
+25501-26000
 
 21.4
 21.5
 21.7
-21.8
+21.9
 
-28001 – 28500
-28501 – 29000
-29001 – 29500
-29501 – 30000
+20.8
+21.0
+21.2
+21.3
 
+20.2
+20.4
+20.6
+20.8
+
+19.7
+19.9
+20.1
+20.3
+
+19.1
+19.3
+19.5
+19.7
+
+18.5
+18.7
+18.9
+19.2
+
+17.9
+18.2
+18.4
+18.6
+
+26001-26500
+26501-27000
+27001-27500
+27501-28000
+
+22.0
+22.1
+22.3
 22.4
+
+21.5
+21.6
+21.8
+21.9
+
+21.0
+21.1
+21.3
+21.4
+
+20.4
+20.6
+20.8
+20.9
+
+19.9
+20.1
+20.3
+20.4
+
+19.4
+19.6
+19.8
+19.9
+
+18.8
+19.0
+19.2
+19.4
+
+28001-28500
+28501-29000
+29001-29500
+29501-30000
+
 22.6
 22.7
 22.8
+23.0
 
-21.9
 22.1
 22.2
 22.4
+22.5
 
-30001 – 35000
-35001 – 40000
-40001 – 45000
-45001 – 50000
+21.6
+21.7
+21.9
+22.0
 
+21.1
+21.3
+21.4
+21.5
+
+20.6
+20.8
+20.9
+21.1
+
+20.1
+20.3
+20.5
+20.6
+
+19.6
+19.8
+20.0
+20.2
+
+30001-35000
+35001-40000
+40001-45000
+45001-50000
+
+23.6
+24.6
+25.4
+26.0
+
+23.2
+24.2
+25.1
+25.7
+
+22.8
+23.9
+24.7
+25.4
+
+22.3
 23.5
-24.5
-25.2
-25.9
+24.4
+25.1
 
+21.9
 23.1
 24.1
 24.9
-25.6
 
-50001 – 55000
-55001 – 60000
-60001 – 65000
-65001 – 70000
+21.5
+22.8
+23.8
+24.6
 
-26.4
-26.8
-27.2
-27.6
+21.0
+22.4
+23.4
+24.3
 
-26.1
-26.6
-27.0
-27.4
+50001-55000
+55001-60000
+60001-65000
+65001-70000
 
-70001 – 75000
-75001 – 80000
-80001 – 85000
-85001 – 90000
+26.5
+26.9
+27.3
+27.7
+
+26.3
+26.7
+27.1
+27.5
+
+26.0
+26.5
+26.9
+27.3
+
+25.7
+26.2
+26.7
+27.1
+
+25.5
+26.0
+26.5
+26.9
+
+25.2
+25.8
+26.2
+26.7
+
+25.0
+25.5
+26.0
+26.5
+
+70001-75000
+75001-80000
+80001-85000
+85001-90000
+
+28.0
+28.3
+28.6
+28.7
 
 27.9
 28.2
@@ -31763,184 +32068,6 @@ CHF
 28.0
 28.3
 28.4
-
-90001 – 95000
-95001 – 100000
-
-28.7
-28.8
-
-28.6
-28.7
-
-Ausgabe 2018
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-C2N
-
-C3N
-
-C4N
-
-C5N
-
-C6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-20.1
-20.3
-20.5
-20.7
-
-19.6
-19.8
-19.9
-20.1
-
-19.0
-19.2
-19.4
-19.6
-
-18.4
-18.6
-18.8
-19.1
-
-17.8
-18.1
-18.3
-18.5
-
-20.8
-21.0
-21.2
-21.3
-
-20.3
-20.5
-20.7
-20.8
-
-19.8
-20.0
-20.2
-20.3
-
-19.3
-19.5
-19.7
-19.8
-
-18.7
-18.9
-19.1
-19.3
-
-21.5
-21.6
-21.8
-21.9
-
-21.0
-21.1
-21.3
-21.4
-
-20.5
-20.7
-20.8
-21.0
-
-20.0
-20.2
-20.3
-20.5
-
-19.5
-19.7
-19.9
-20.0
-
-22.6
-23.7
-24.6
-25.3
-
-22.2
-23.4
-24.3
-25.0
-
-21.8
-23.0
-24.0
-24.7
-
-21.3
-22.6
-23.6
-24.4
-
-20.9
-22.3
-23.3
-24.1
-
-25.9
-26.3
-26.8
-27.2
-
-25.6
-26.1
-26.5
-27.0
-
-25.3
-25.9
-26.3
-26.8
-
-25.1
-25.6
-26.1
-26.5
-
-24.8
-25.4
-25.9
-26.3
 
 27.5
 27.8
@@ -31960,27 +32087,31 @@ CHF
 26.9
 27.3
 27.6
-27.8
+27.9
 
-26.8
-27.1
-27.4
-27.7
+90001-95000
+95001-100000
 
-28.4
+28.9
+29.0
+
+28.7
+28.9
+
+28.6
+28.7
+
+28.5
 28.6
 
 28.3
-28.4
+28.5
 
 28.2
 28.3
 
 28.0
 28.2
-
-27.9
-28.0
 
 59
 
@@ -31990,135 +32121,16 @@ BruttoMonatseinkommen
 sämtliche Zulagen wie Kinderzulagen
 und Nebenleistungen)
 
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
+
 HALBFAMILIEN
 Alleinerziehende
 1 Kind
 
 2 Kinder
 
-H1N
-
-H2N
-
-CHF
-
-60
-
-%
-
-CHF
-
-0 – 250
-251 – 300
-301 – 350
-351 – 400
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-401 – 450
-451 – 500
-501 – 550
-551 – 600
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-601 – 650
-651 – 700
-701 – 750
-751 – 800
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-801 – 850
-851 – 900
-901 – 950
-951 – 1000
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1001 – 1050
-1051 – 1100
-1101 – 1150
-1151 – 1200
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1201 – 1250
-1251 – 1300
-1301 – 1350
-1351 – 1400
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1401 – 1450
-1451 – 1500
-1501 – 1550
-1551 – 1600
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-%
-
-Ausgabe 2018
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
 3 Kinder
 
 4 Kinder
@@ -32126,6 +32138,10 @@ im gleichen Haushalt zusammen leben (Alleinerziehende).
 5 Kinder
 
 6 Kinder
+
+H1N
+
+H2N
 
 H3N
 
@@ -32137,6 +32153,14 @@ H6N
 
 CHF
 
+60
+
+Ausgabe 2019
+
+%
+
+CHF
+
 %
 
 CHF
@@ -32149,10 +32173,14 @@ CHF
 
 CHF
 
-2
-2
-2
-2
+%
+
+CHF
+
+0-250
+251-300
+301-350
+351-400
 
 2
 2
@@ -32184,10 +32212,10 @@ CHF
 2
 2
 
-2
-2
-2
-2
+401-450
+451-500
+501-550
+551-600
 
 2
 2
@@ -32219,10 +32247,10 @@ CHF
 2
 2
 
-2
-2
-2
-2
+601-650
+651-700
+701-750
+751-800
 
 2
 2
@@ -32254,10 +32282,115 @@ CHF
 2
 2
 
+801-850
+851-900
+901-950
+951-1000
+
 2
 2
 2
 2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1001-1050
+1051-1100
+1101-1150
+1151-1200
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1201-1250
+1251-1300
+1301-1350
+1351-1400
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1401-1450
+1451-1500
+1501-1550
+1551-1600
 
 2
 2
@@ -32299,138 +32432,16 @@ BruttoMonatseinkommen
 sämtliche Zulagen wie Kinderzulagen
 und Nebenleistungen)
 
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
+
 HALBFAMILIEN
 Alleinerziehende
 1 Kind
 
 2 Kinder
 
-H1N
-
-H2N
-
-CHF
-
-62
-
-%
-
-CHF
-
-1601 – 1650
-1651 – 1700
-1701 – 1750
-1751 – 1800
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1801 – 1850
-1851 – 1900
-1901 – 1950
-1951 – 2000
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2001 – 2050
-2051 – 2100
-2101 – 2150
-2151 – 2200
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2201 – 2250
-2251 – 2300
-2301 – 2350
-2351 – 2400
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2401 – 2450
-2451 – 2500
-2501 – 2550
-2551 – 2600
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2601 – 2650
-2651 – 2700
-2701 – 2750
-2751 – 2800
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2801 – 2850
-2851 – 2900
-2901 – 2950
-2951 – 3000
-
-2
-2
-5
-5
-
-2
-2
-2
-2
-
-0.2
-0.2
-
-%
-
-Ausgabe 2018
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
 3 Kinder
 
 4 Kinder
@@ -32438,6 +32449,327 @@ im gleichen Haushalt zusammen leben (Alleinerziehende).
 5 Kinder
 
 6 Kinder
+
+H1N
+
+H2N
+
+H3N
+
+H4N
+
+H5N
+
+H6N
+
+CHF
+
+62
+
+Ausgabe 2019
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+1601-1650
+1651-1700
+1701-1750
+1751-1800
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1801-1850
+1851-1900
+1901-1950
+1951-2000
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2001-2050
+2051-2100
+2101-2150
+2151-2200
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2201-2250
+2251-2300
+2301-2350
+2351-2400
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2401-2450
+2451-2500
+2501-2550
+2551-2600
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2601-2650
+2651-2700
+2701-2750
+2751-2800
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2801-2850
+2851-2900
+2901-2950
+2951-3000
+
+2
+2
+5
+5
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+0.2
+0.2
+
+%
+
+63
+
+HN
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+64
+
+Ausgabe 2019
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
+
+HALBFAMILIEN
+Alleinerziehende
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+H1N
+
+H2N
 
 H3N
 
@@ -32461,167 +32793,7 @@ CHF
 
 CHF
 
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
 %
-
-63
-
-HN
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-64
-
-HALBFAMILIEN
-Alleinerziehende
-1 Kind
-
-2 Kinder
-
-H1N
-
-H2N
 
 CHF
 
@@ -32631,10 +32803,10 @@ CHF
 
 %
 
-3001 – 3050
-3051 – 3100
-3101 – 3150
-3151 – 3200
+3001-3050
+3051-3100
+3101-3150
+3151-3200
 
 6
 6
@@ -32656,10 +32828,50 @@ CHF
 0.1
 0.1
 
-3201 – 3250
-3251 – 3300
-3301 – 3350
-3351 – 3400
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3201-3250
+3251-3300
+3301-3350
+3351-3400
 
 9
 9
@@ -32681,19 +32893,59 @@ CHF
 0.1
 0.1
 
-3401 – 3450
-3451 – 3500
-3501 – 3550
-3551 – 3600
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3401-3450
+3451-3500
+3501-3550
+3551-3600
 
 27
 27
-28
+31
 32
 
 0.8
 0.8
-0.8
+0.9
 0.9
 
 3
@@ -32706,20 +32958,60 @@ CHF
 0.1
 0.1
 
-3601 – 3650
-3651 – 3700
-3701 – 3750
-3751 – 3800
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3601-3650
+3651-3700
+3701-3750
+3751-3800
 
 32
-33
+36
 37
 37
 
 0.9
-0.9
 1.0
 1.0
+1.0
 
 3
 3
@@ -32731,17 +33023,57 @@ CHF
 0.1
 0.1
 
-3801 – 3850
-3851 – 3900
-3901 – 3950
-3951 – 4000
+3
+3
+3
+3
 
-38
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3801-3850
+3851-3900
+3901-3950
+3951-4000
+
+42
 46
 51
 51
 
-1.0
+1.1
 1.2
 1.3
 1.3
@@ -32756,19 +33088,59 @@ CHF
 0.2
 0.2
 
-4001 – 4050
-4051 – 4100
-4101 – 4150
-4151 – 4200
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+4001-4050
+4051-4100
+4101-4150
+4151-4200
 
 56
 57
-57
+61
 62
 
 1.4
 1.4
-1.4
+1.5
 1.5
 
 8
@@ -32781,10 +33153,50 @@ CHF
 0.5
 0.6
 
-4201 – 4250
-4251 – 4300
-4301 – 4350
-4351 – 4400
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4201-4250
+4251-4300
+4301-4350
+4351-4400
 
 63
 68
@@ -32806,282 +33218,6 @@ CHF
 0.7
 0.7
 
-Ausgabe 2018
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-H3N
-
-H4N
-
-H5N
-
-H6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
 4
 4
 4
@@ -33132,203 +33268,17 @@ und Nebenleistungen)
 
 66
 
+Ausgabe 2019
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
+
 HALBFAMILIEN
 Alleinerziehende
 1 Kind
 
 2 Kinder
 
-H1N
-
-H2N
-
-CHF
-
-%
-
-CHF
-
-%
-
-4401 – 4450
-4451 – 4500
-4501 – 4550
-4551 – 4600
-
-79
-80
-85
-86
-
-1.8
-1.8
-1.9
-1.9
-
-30
-35
-36
-36
-
-0.7
-0.8
-0.8
-0.8
-
-4601 – 4650
-4651 – 4700
-4701 – 4750
-4751 – 4800
-
-92
-93
-99
-100
-
-2.0
-2.0
-2.1
-2.1
-
-37
-42
-47
-47
-
-0.8
-0.9
-1.0
-1.0
-
-4801 – 4850
-4851 – 4900
-4901 – 4950
-4951 – 5000
-
-106
-107
-108
-119
-
-2.2
-2.2
-2.2
-2.4
-
-53
-53
-59
-59
-
-1.1
-1.1
-1.2
-1.2
-
-5001 – 5050
-5051 – 5100
-5101 – 5150
-5151 – 5200
-
-125
-126
-133
-134
-
-2.5
-2.5
-2.6
-2.6
-
-60
-65
-66
-67
-
-1.2
-1.3
-1.3
-1.3
-
-5201 – 5250
-5251 – 5300
-5301 – 5350
-5351 – 5400
-
-135
-142
-143
-145
-
-2.6
-2.7
-2.7
-2.7
-
-73
-79
-85
-86
-
-1.4
-1.5
-1.6
-1.6
-
-5401 – 5450
-5451 – 5500
-5501 – 5550
-5551 – 5600
-
-151
-153
-160
-167
-
-2.8
-2.8
-2.9
-3.0
-
-86
-93
-93
-100
-
-1.6
-1.7
-1.7
-1.8
-
-5601 – 5650
-5651 – 5700
-5701 – 5750
-5751 – 5800
-
-168
-175
-177
-184
-
-3.0
-3.1
-3.1
-3.2
-
-101
-107
-108
-121
-
-1.8
-1.9
-1.9
-2.1
-
-Ausgabe 2018
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
 3 Kinder
 
 4 Kinder
@@ -33336,6 +33286,10 @@ im gleichen Haushalt zusammen leben (Alleinerziehende).
 5 Kinder
 
 6 Kinder
+
+H1N
+
+H2N
 
 H3N
 
@@ -33361,6 +33315,39 @@ CHF
 
 %
 
+CHF
+
+%
+
+CHF
+
+%
+
+4401-4450
+4451-4500
+4501-4550
+4551-4600
+
+79
+80
+85
+86
+
+1.8
+1.8
+1.9
+1.9
+
+30
+35
+36
+36
+
+0.7
+0.8
+0.8
+0.8
+
 4
 4
 4
@@ -33400,6 +33387,31 @@ CHF
 0.1
 0.1
 0.1
+
+4601-4650
+4651-4700
+4701-4750
+4751-4800
+
+92
+93
+99
+100
+
+2.0
+2.0
+2.1
+2.1
+
+37
+42
+47
+52
+
+0.8
+0.9
+1.0
+1.1
 
 4
 4
@@ -33440,6 +33452,31 @@ CHF
 0.1
 0.1
 0.1
+
+4801-4850
+4851-4900
+4901-4950
+4951-5000
+
+106
+107
+113
+119
+
+2.2
+2.2
+2.3
+2.4
+
+53
+53
+59
+59
+
+1.1
+1.1
+1.2
+1.2
 
 9
 9
@@ -33481,6 +33518,31 @@ CHF
 0.1
 0.1
 
+5001-5050
+5051-5100
+5101-5150
+5151-5200
+
+125
+126
+133
+134
+
+2.5
+2.5
+2.6
+2.6
+
+65
+65
+66
+72
+
+1.3
+1.3
+1.3
+1.4
+
 25
 25
 25
@@ -33521,14 +33583,39 @@ CHF
 0.1
 0.1
 
+5201-5250
+5251-5300
+5301-5350
+5351-5400
+
+135
+142
+143
+150
+
+2.6
+2.7
+2.7
+2.8
+
+73
+79
+85
+86
+
+1.4
+1.5
+1.6
+1.6
+
 31
 31
-31
+37
 37
 
 0.6
 0.6
-0.6
+0.7
 0.7
 
 5
@@ -33560,6 +33647,31 @@ CHF
 0.1
 0.1
 0.1
+
+5401-5450
+5451-5500
+5501-5550
+5551-5600
+
+151
+158
+160
+167
+
+2.8
+2.9
+2.9
+3.0
+
+86
+93
+93
+100
+
+1.6
+1.7
+1.7
+1.8
 
 37
 38
@@ -33601,15 +33713,40 @@ CHF
 0.1
 0.1
 
+5601-5650
+5651-5700
+5701-5750
+5751-5800
+
+168
+175
+177
+184
+
+3.0
+3.1
+3.1
+3.2
+
+101
+107
+108
+121
+
+1.8
+1.9
+1.9
+2.1
+
 50
 56
 57
-57
+63
 
 0.9
 1.0
 1.0
-1.0
+1.1
 
 5
 11
@@ -33651,203 +33788,17 @@ und Nebenleistungen)
 
 68
 
+Ausgabe 2019
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
+
 HALBFAMILIEN
 Alleinerziehende
 1 Kind
 
 2 Kinder
 
-H1N
-
-H2N
-
-CHF
-
-%
-
-CHF
-
-%
-
-5801 – 5850
-5851 – 5900
-5901 – 5950
-5951 – 6000
-
-186
-193
-195
-203
-
-3.2
-3.3
-3.3
-3.4
-
-122
-129
-130
-137
-
-2.1
-2.2
-2.2
-2.3
-
-6001 – 6050
-6051 – 6100
-6101 – 6150
-6151 – 6200
-
-204
-212
-214
-222
-
-3.4
-3.5
-3.5
-3.6
-
-138
-145
-147
-154
-
-2.3
-2.4
-2.4
-2.5
-
-6201 – 6250
-6251 – 6300
-6301 – 6350
-6351 – 6400
-
-224
-232
-240
-242
-
-3.6
-3.7
-3.8
-3.8
-
-155
-163
-170
-172
-
-2.5
-2.6
-2.7
-2.7
-
-6401 – 6450
-6451 – 6500
-6501 – 6550
-6551 – 6600
-
-250
-252
-261
-269
-
-3.9
-3.9
-4.0
-4.1
-
-179
-181
-189
-190
-
-2.8
-2.8
-2.9
-2.9
-
-6601 – 6650
-6651 – 6700
-6701 – 6750
-6751 – 6800
-
-271
-280
-289
-291
-
-4.1
-4.2
-4.3
-4.3
-
-198
-200
-208
-210
-
-3.0
-3.0
-3.1
-3.1
-
-6801 – 6850
-6851 – 6900
-6901 – 6950
-6951 – 7000
-
-300
-309
-311
-320
-
-4.4
-4.5
-4.5
-4.6
-
-218
-220
-221
-230
-
-3.2
-3.2
-3.2
-3.3
-
-7001 – 7050
-7051 – 7100
-7101 – 7150
-7151 – 7200
-
-323
-332
-342
-344
-
-4.6
-4.7
-4.8
-4.8
-
-231
-240
-249
-251
-
-3.3
-3.4
-3.5
-3.5
-
-Ausgabe 2018
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
 3 Kinder
 
 4 Kinder
@@ -33855,6 +33806,10 @@ im gleichen Haushalt zusammen leben (Alleinerziehende).
 5 Kinder
 
 6 Kinder
+
+H1N
+
+H2N
 
 H3N
 
@@ -33879,6 +33834,39 @@ CHF
 CHF
 
 %
+
+CHF
+
+%
+
+CHF
+
+%
+
+5801-5850
+5851-5900
+5901-5950
+5951-6000
+
+186
+193
+201
+203
+
+3.2
+3.3
+3.4
+3.4
+
+128
+129
+136
+137
+
+2.2
+2.2
+2.3
+2.3
 
 64
 64
@@ -33920,6 +33908,31 @@ CHF
 0.1
 0.1
 
+6001-6050
+6051-6100
+6101-6150
+6151-6200
+
+210
+212
+220
+222
+
+3.5
+3.5
+3.6
+3.6
+
+138
+145
+147
+154
+
+2.3
+2.4
+2.4
+2.5
+
 78
 85
 85
@@ -33960,6 +33973,31 @@ CHF
 0.1
 0.1
 
+6201-6250
+6251-6300
+6301-6350
+6351-6400
+
+230
+232
+240
+242
+
+3.7
+3.7
+3.8
+3.8
+
+161
+163
+170
+172
+
+2.6
+2.6
+2.7
+2.7
+
 93
 100
 101
@@ -33970,15 +34008,15 @@ CHF
 1.6
 1.7
 
-37
+43
 50
 50
-51
+57
 
-0.6
+0.7
 0.8
 0.8
-0.8
+0.9
 
 6
 6
@@ -33999,16 +34037,41 @@ CHF
 0.1
 0.1
 0.1
+
+6401-6450
+6451-6500
+6501-6550
+6551-6600
+
+250
+252
+261
+269
+
+3.9
+3.9
+4.0
+4.1
+
+179
+181
+189
+190
+
+2.8
+2.8
+2.9
+2.9
 
 109
 123
 123
-124
+131
 
 1.7
 1.9
 1.9
-1.9
+2.0
 
 57
 58
@@ -34020,12 +34083,12 @@ CHF
 1.0
 1.0
 
-6
+12
 19
 26
 26
 
-0.1
+0.2
 0.3
 0.4
 0.4
@@ -34039,6 +34102,31 @@ CHF
 0.1
 0.1
 0.1
+
+6601-6650
+6651-6700
+6701-6750
+6751-6800
+
+278
+280
+289
+298
+
+4.2
+4.2
+4.3
+4.4
+
+198
+200
+208
+210
+
+3.0
+3.0
+3.1
+3.1
 
 132
 133
@@ -34061,12 +34149,12 @@ CHF
 1.2
 
 26
-26
+33
 33
 33
 
 0.4
-0.4
+0.5
 0.5
 0.5
 
@@ -34079,6 +34167,31 @@ CHF
 0.1
 0.1
 0.1
+
+6801-6850
+6851-6900
+6901-6950
+6951-7000
+
+300
+309
+311
+320
+
+4.4
+4.5
+4.5
+4.6
+
+218
+220
+228
+230
+
+3.2
+3.2
+3.3
+3.3
 
 150
 151
@@ -34090,23 +34203,23 @@ CHF
 2.3
 2.3
 
-81
+88
 89
 90
 97
 
-1.2
+1.3
 1.3
 1.3
 1.4
 
 34
-34
+41
 41
 48
 
 0.5
-0.5
+0.6
 0.6
 0.7
 
@@ -34119,6 +34232,31 @@ CHF
 0.1
 0.1
 0.1
+
+7001-7050
+7051-7100
+7101-7150
+7151-7200
+
+330
+332
+342
+351
+
+4.7
+4.7
+4.8
+4.9
+
+238
+240
+249
+251
+
+3.4
+3.4
+3.5
+3.5
 
 168
 169
@@ -34133,20 +34271,20 @@ CHF
 98
 106
 106
-107
+114
 
 1.4
 1.5
 1.5
-1.5
+1.6
 
 49
-49
+56
 57
 57
 
 0.7
-0.7
+0.8
 0.8
 0.8
 
@@ -34170,203 +34308,17 @@ und Nebenleistungen)
 
 70
 
+Ausgabe 2019
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
+
 HALBFAMILIEN
 Alleinerziehende
 1 Kind
 
 2 Kinder
 
-H1N
-
-H2N
-
-CHF
-
-%
-
-CHF
-
-%
-
-7201 – 7250
-7251 – 7300
-7301 – 7350
-7351 – 7400
-
-354
-363
-366
-376
-
-4.9
-5.0
-5.0
-5.1
-
-260
-261
-271
-272
-
-3.6
-3.6
-3.7
-3.7
-
-7401 – 7450
-7451 – 7500
-7501 – 7550
-7551 – 7600
-
-378
-388
-398
-401
-
-5.1
-5.2
-5.3
-5.3
-
-282
-284
-293
-295
-
-3.8
-3.8
-3.9
-3.9
-
-7601 – 7650
-7651 – 7700
-7701 – 7750
-7751 – 7800
-
-411
-414
-424
-435
-
-5.4
-5.4
-5.5
-5.6
-
-305
-307
-316
-318
-
-4.0
-4.0
-4.1
-4.1
-
-7801 – 7850
-7851 – 7900
-7901 – 7950
-7951 – 8000
-
-438
-448
-459
-462
-
-5.6
-5.7
-5.8
-5.8
-
-328
-330
-340
-342
-
-4.2
-4.2
-4.3
-4.3
-
-8001 – 8050
-8051 – 8100
-8101 – 8150
-8151 – 8200
-
-473
-476
-487
-498
-
-5.9
-5.9
-6.0
-6.1
-
-345
-355
-357
-367
-
-4.3
-4.4
-4.4
-4.5
-
-8201 – 8250
-8251 – 8300
-8301 – 8350
-8351 – 8400
-
-501
-513
-516
-527
-
-6.1
-6.2
-6.2
-6.3
-
-370
-372
-382
-393
-
-4.5
-4.5
-4.6
-4.7
-
-8401 – 8450
-8451 – 8500
-8501 – 8550
-8551 – 8600
-
-530
-542
-554
-557
-
-6.3
-6.4
-6.5
-6.5
-
-404
-406
-417
-428
-
-4.8
-4.8
-4.9
-5.0
-
-Ausgabe 2018
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
 3 Kinder
 
 4 Kinder
@@ -34374,6 +34326,10 @@ im gleichen Haushalt zusammen leben (Alleinerziehende).
 5 Kinder
 
 6 Kinder
+
+H1N
+
+H2N
 
 H3N
 
@@ -34399,6 +34355,39 @@ CHF
 
 %
 
+CHF
+
+%
+
+CHF
+
+%
+
+7201-7250
+7251-7300
+7301-7350
+7351-7400
+
+354
+363
+366
+376
+
+4.9
+5.0
+5.0
+5.1
+
+260
+261
+271
+272
+
+3.6
+3.6
+3.7
+3.7
+
 187
 189
 197
@@ -34422,31 +34411,56 @@ CHF
 65
 65
 65
-66
+73
 
 0.9
 0.9
 0.9
-0.9
+1.0
 
 21
-21
+29
 29
 29
 
 0.3
-0.3
+0.4
 0.4
 0.4
 
-200
+7401-7450
+7451-7500
+7501-7550
+7551-7600
+
+386
+388
+398
+401
+
+5.2
+5.2
+5.3
+5.3
+
+282
+291
+293
+295
+
+3.8
+3.9
+3.9
+3.9
+
+207
 209
-210
+218
 219
 
-2.7
 2.8
 2.8
+2.9
 2.9
 
 141
@@ -34462,12 +34476,12 @@ CHF
 74
 82
 82
-83
+90
 
 1.0
 1.1
 1.1
-1.1
+1.2
 
 29
 29
@@ -34478,6 +34492,31 @@ CHF
 0.4
 0.5
 0.5
+
+7601-7650
+7651-7700
+7701-7750
+7751-7800
+
+411
+422
+424
+435
+
+5.4
+5.5
+5.5
+5.6
+
+305
+314
+316
+318
+
+4.0
+4.1
+4.1
+4.1
 
 221
 230
@@ -34519,6 +34558,31 @@ CHF
 0.6
 0.7
 
+7801-7850
+7851-7900
+7901-7950
+7951-8000
+
+446
+448
+459
+462
+
+5.7
+5.7
+5.8
+5.8
+
+328
+330
+340
+342
+
+4.2
+4.2
+4.3
+4.3
+
 242
 252
 253
@@ -34559,6 +34623,31 @@ CHF
 0.8
 0.8
 
+8001-8050
+8051-8100
+8101-8150
+8151-8200
+
+473
+484
+487
+498
+
+5.9
+6.0
+6.0
+6.1
+
+353
+355
+365
+367
+
+4.4
+4.4
+4.5
+4.5
+
 264
 274
 276
@@ -34570,14 +34659,14 @@ CHF
 3.5
 
 192
-193
+201
 203
-204
+212
 
 2.4
-2.4
 2.5
 2.5
+2.6
 
 128
 129
@@ -34598,6 +34687,31 @@ CHF
 0.9
 0.9
 1.0
+
+8201-8250
+8251-8300
+8301-8350
+8351-8400
+
+509
+513
+524
+527
+
+6.2
+6.2
+6.3
+6.3
+
+370
+380
+391
+393
+
+4.5
+4.6
+4.7
+4.7
 
 287
 297
@@ -34639,22 +34753,47 @@ CHF
 1.1
 1.1
 
+8401-8450
+8451-8500
+8501-8550
+8551-8600
+
+539
+542
+554
+565
+
+6.4
+6.4
+6.5
+6.6
+
+404
+406
+417
+428
+
+4.8
+4.8
+4.9
+5.0
+
 311
 322
 323
-325
+334
 
 3.7
 3.8
 3.8
-3.8
+3.9
 
-227
+235
 237
 238
 248
 
-2.7
+2.8
 2.8
 2.8
 2.9
@@ -34689,203 +34828,17 @@ und Nebenleistungen)
 
 72
 
+Ausgabe 2019
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
+
 HALBFAMILIEN
 Alleinerziehende
 1 Kind
 
 2 Kinder
 
-H1N
-
-H2N
-
-CHF
-
-%
-
-CHF
-
-%
-
-8601 – 8650
-8651 – 8700
-8701 – 8750
-8751 – 8800
-
-569
-572
-584
-587
-
-6.6
-6.6
-6.7
-6.7
-
-431
-442
-444
-456
-
-5.0
-5.1
-5.1
-5.2
-
-8801 – 8850
-8851 – 8900
-8901 – 8950
-8951 – 9000
-
-600
-603
-615
-619
-
-6.8
-6.8
-6.9
-6.9
-
-467
-470
-481
-484
-
-5.3
-5.3
-5.4
-5.4
-
-9001 – 9050
-9051 – 9100
-9101 – 9150
-9151 – 9200
-
-631
-644
-647
-660
-
-7.0
-7.1
-7.1
-7.2
-
-496
-499
-511
-522
-
-5.5
-5.5
-5.6
-5.7
-
-9201 – 9250
-9251 – 9300
-9301 – 9350
-9351 – 9400
-
-664
-677
-680
-693
-
-7.2
-7.3
-7.3
-7.4
-
-525
-537
-540
-553
-
-5.7
-5.8
-5.8
-5.9
-
-9401 – 9450
-9451 – 9500
-9501 – 9550
-9551 – 9600
-
-706
-710
-723
-727
-
-7.5
-7.5
-7.6
-7.6
-
-556
-568
-571
-584
-
-5.9
-6.0
-6.0
-6.1
-
-9601 – 9650
-9651 – 9700
-9701 – 9750
-9751 – 9800
-
-741
-744
-758
-772
-
-7.7
-7.7
-7.8
-7.9
-
-587
-599
-612
-615
-
-6.1
-6.2
-6.3
-6.3
-
-9801 – 9850
-9851 – 9900
-9901 – 9950
-9951 – 10000
-
-776
-790
-794
-807
-
-7.9
-8.0
-8.0
-8.1
-
-628
-632
-645
-648
-
-6.4
-6.4
-6.5
-6.5
-
-Ausgabe 2018
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
 3 Kinder
 
 4 Kinder
@@ -34893,6 +34846,10 @@ im gleichen Haushalt zusammen leben (Alleinerziehende).
 5 Kinder
 
 6 Kinder
+
+H1N
+
+H2N
 
 H3N
 
@@ -34918,33 +34875,66 @@ CHF
 
 %
 
+CHF
+
+%
+
+CHF
+
+%
+
+8601-8650
+8651-8700
+8701-8750
+8751-8800
+
+569
+581
+584
+596
+
+6.6
+6.7
+6.7
+6.8
+
+431
+442
+453
+456
+
+5.0
+5.1
+5.2
+5.2
+
 336
-338
+347
 349
 351
 
 3.9
-3.9
+4.0
 4.0
 4.0
 
-250
+258
 260
 261
 272
 
-2.9
+3.0
 3.0
 3.0
 3.1
 
 181
-182
+190
 191
 193
 
 2.1
-2.1
+2.2
 2.2
 2.2
 
@@ -34958,14 +34948,39 @@ CHF
 1.5
 1.5
 
+8801-8850
+8851-8900
+8901-8950
+8951-9000
+
+600
+612
+615
+628
+
+6.8
+6.9
+6.9
+7.0
+
+467
+470
+481
+493
+
+5.3
+5.3
+5.4
+5.5
+
 361
 363
-365
+374
 376
 
 4.1
 4.1
-4.1
+4.2
 4.2
 
 273
@@ -34998,6 +35013,31 @@ CHF
 1.6
 1.6
 
+9001-9050
+9051-9100
+9101-9150
+9151-9200
+
+631
+644
+647
+660
+
+7.0
+7.1
+7.1
+7.2
+
+496
+508
+511
+522
+
+5.5
+5.6
+5.6
+5.7
+
 379
 390
 392
@@ -35011,12 +35051,12 @@ CHF
 297
 308
 310
-311
+321
 
 3.3
 3.4
 3.4
-3.4
+3.5
 
 216
 226
@@ -35038,64 +35078,114 @@ CHF
 1.8
 1.8
 
+9201-9250
+9251-9300
+9301-9350
+9351-9400
+
+664
+677
+690
+693
+
+7.2
+7.3
+7.4
+7.4
+
+525
+537
+550
+553
+
+5.7
+5.8
+5.9
+5.9
+
 405
 417
 419
-421
+431
 
 4.4
 4.5
 4.5
-4.5
+4.6
 
 322
-324
+333
 335
 337
 
 3.5
-3.5
+3.6
 3.6
 3.6
 
 239
 250
 251
-253
+262
 
 2.6
 2.7
 2.7
-2.7
+2.8
 
-166
+175
 176
 177
 187
 
-1.8
+1.9
 1.9
 1.9
 2.0
 
+9401-9450
+9451-9500
+9501-9550
+9551-9600
+
+706
+710
+723
+737
+
+7.5
+7.5
+7.6
+7.7
+
+565
+568
+581
+584
+
+6.0
+6.0
+6.1
+6.1
+
 433
-435
+445
 447
-450
+459
 
-4.6
 4.6
 4.7
 4.7
+4.8
 
-339
+348
 350
-352
+361
 363
 
-3.6
 3.7
 3.7
+3.8
 3.8
 
 263
@@ -35109,14 +35199,39 @@ CHF
 2.9
 
 188
-189
+198
 200
 201
 
 2.0
-2.0
 2.1
 2.1
+2.1
+
+9601-9650
+9651-9700
+9701-9750
+9751-9800
+
+741
+754
+758
+772
+
+7.7
+7.8
+7.8
+7.9
+
+596
+599
+612
+615
+
+6.2
+6.2
+6.3
+6.3
 
 462
 464
@@ -35129,14 +35244,14 @@ CHF
 4.9
 
 365
-367
+377
 379
-381
+391
 
 3.8
-3.8
 3.9
 3.9
+4.0
 
 288
 290
@@ -35150,23 +35265,48 @@ CHF
 
 211
 212
-213
+223
 224
 
 2.2
 2.2
-2.2
 2.3
+2.3
+
+9801-9850
+9851-9900
+9901-9950
+9951-10000
+
+776
+790
+794
+807
+
+7.9
+8.0
+8.0
+8.1
+
+628
+632
+645
+658
+
+6.4
+6.4
+6.5
+6.6
 
 491
 493
 506
-508
+518
 
 5.0
 5.0
 5.1
-5.1
+5.2
 
 393
 395
@@ -35178,25 +35318,25 @@ CHF
 4.1
 4.1
 
-304
+314
 316
 317
 329
 
-3.1
+3.2
 3.2
 3.2
 3.3
 
 225
-227
+237
 238
-239
+249
 
 2.3
-2.3
 2.4
 2.4
+2.5
 
 73
 
@@ -35206,135 +35346,16 @@ BruttoMonatseinkommen
 sämtliche Zulagen wie Kinderzulagen
 und Nebenleistungen)
 
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
+
 HALBFAMILIEN
 Alleinerziehende
 1 Kind
 
 2 Kinder
 
-H1N
-
-H2N
-
-CHF
-
-74
-
-%
-
-CHF
-
-%
-
-10001 – 10500
-10501 – 11000
-11001 – 11500
-11501 – 12000
-
-8.3
-8.8
-9.3
-9.8
-
-6.8
-7.4
-7.9
-8.4
-
-12001 – 12500
-12501 – 13000
-13001 – 13500
-13501 – 14000
-
-10.3
-10.7
-11.2
-11.7
-
-8.9
-9.4
-9.8
-10.3
-
-14001 – 14500
-14501 – 15000
-15001 – 15500
-15501 – 16000
-
-12.1
-12.6
-13.0
-13.6
-
-10.8
-11.2
-11.7
-12.2
-
-16001 – 16500
-16501 – 17000
-17001 – 17500
-17501 – 18000
-
-14.1
-14.5
-15.0
-15.4
-
-12.7
-13.2
-13.7
-14.1
-
-18001 – 18500
-18501 – 19000
-19001 – 19500
-19501 – 20000
-
-15.8
-16.1
-16.5
-16.8
-
-14.5
-14.9
-15.3
-15.7
-
-20001 – 20500
-20501 – 21000
-21001 – 21500
-21501 – 22000
-
-17.1
-17.4
-17.7
-18.0
-
-16.0
-16.3
-16.7
-17.0
-
-22001 – 22500
-22501 – 23000
-23001 – 23500
-23501 – 24000
-
-18.3
-18.6
-18.8
-19.1
-
-17.3
-17.6
-17.8
-18.1
-
-Ausgabe 2018
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
 3 Kinder
 
 4 Kinder
@@ -35342,6 +35363,10 @@ im gleichen Haushalt zusammen leben (Alleinerziehende).
 5 Kinder
 
 6 Kinder
+
+H1N
+
+H2N
 
 H3N
 
@@ -35353,6 +35378,14 @@ H6N
 
 CHF
 
+74
+
+Ausgabe 2019
+
+%
+
+CHF
+
 %
 
 CHF
@@ -35366,16 +35399,35 @@ CHF
 CHF
 
 %
+
+CHF
+
+%
+
+10001-10500
+10501-11000
+11001-11500
+11501-12000
+
+8.4
+8.9
+9.4
+9.9
+
+6.9
+7.4
+7.9
+8.4
 
 5.4
 6.0
-6.5
-7.0
+6.6
+7.1
 
 4.4
 4.8
 5.2
-5.7
+5.8
 
 3.5
 3.9
@@ -35387,18 +35439,33 @@ CHF
 3.5
 3.9
 
-7.5
-8.0
-8.5
-9.0
+12001-12500
+12501-13000
+13001-13500
+13501-14000
 
-6.2
+10.4
+10.8
+11.3
+11.7
+
+8.9
+9.4
+9.9
+10.4
+
+7.6
+8.1
+8.6
+9.1
+
+6.3
 6.8
 7.3
 7.8
 
 5.1
-5.5
+5.6
 6.1
 6.6
 
@@ -35407,19 +35474,34 @@ CHF
 5.0
 5.4
 
+14001-14500
+14501-15000
+15001-15500
+15501-16000
+
+12.2
+12.6
+13.1
+13.6
+
+10.8
+11.3
+11.8
+12.2
+
 9.5
 10.0
-10.4
+10.5
 10.9
 
 8.3
-8.7
-9.2
+8.8
+9.3
 9.7
 
 7.1
 7.6
-8.0
+8.1
 8.5
 
 5.9
@@ -35427,85 +35509,145 @@ CHF
 6.9
 7.4
 
-11.3
-11.8
-12.3
-12.8
+16001-16500
+16501-17000
+17001-17500
+17501-18000
 
-10.1
-10.6
-11.0
-11.5
+14.1
+14.6
+15.0
+15.5
 
-8.9
-9.4
-9.9
-10.3
-
-7.8
-8.3
-8.7
-9.2
-
+12.7
 13.3
 13.7
-14.1
-14.5
+14.2
 
-12.1
-12.5
-13.0
-13.4
+11.4
+11.9
+12.4
+12.9
 
-10.8
-11.3
-11.8
-12.2
-
-9.6
-10.1
+10.2
 10.6
 11.1
+11.6
 
-14.9
-15.3
-15.6
+9.0
+9.5
+9.9
+10.4
+
+7.9
+8.3
+8.8
+9.2
+
+18001-18500
+18501-19000
+19001-19500
+19501-20000
+
 15.9
+16.2
+16.6
+16.9
 
+14.6
+15.0
+15.4
+15.8
+
+13.4
 13.8
 14.2
-14.5
-14.9
+14.6
+
+12.1
+12.6
+13.0
+13.5
+
+10.9
+11.4
+11.9
+12.3
+
+9.7
+10.2
+10.7
+11.2
+
+20001-20500
+20501-21000
+21001-21500
+21501-22000
+
+17.2
+17.5
+17.8
+18.1
+
+16.1
+16.4
+16.8
+17.1
+
+15.0
+15.3
+15.7
+16.0
+
+13.9
+14.2
+14.6
+15.0
 
 12.7
 13.1
 13.5
-13.8
+13.9
 
 11.6
-12.0
-12.4
-12.8
+12.1
+12.5
+12.9
 
+22001-22500
+22501-23000
+23001-23500
+23501-24000
+
+18.4
+18.7
+18.9
+19.2
+
+17.3
+17.6
+17.9
+18.2
+
+16.3
+16.6
+16.9
+17.2
+
+15.3
+15.6
+15.9
 16.2
-16.5
-16.8
-17.1
 
-15.2
-15.5
-15.8
-16.1
-
-14.2
-14.5
+14.3
+14.6
 14.9
-15.2
+15.3
 
-13.2
-13.5
-13.9
-14.2
+13.3
+13.6
+14.0
+14.3
 
 75
 
@@ -35515,135 +35657,18 @@ BruttoMonatseinkommen
 sämtliche Zulagen wie Kinderzulagen
 und Nebenleistungen)
 
+D
+
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
+
 HALBFAMILIEN
 Alleinerziehende
 1 Kind
 
 2 Kinder
 
-H1N
-
-H2N
-
-CHF
-
-76
-
-D
-
-%
-
-CHF
-
-%
-
-24001 – 24500
-24501 – 25000
-25001 – 25500
-25501 – 26000
-
-19.3
-19.5
-19.8
-20.0
-
-18.4
-18.6
-18.8
-19.1
-
-26001 – 26500
-26501 – 27000
-27001 – 27500
-27501 – 28000
-
-20.2
-20.4
-20.6
-20.7
-
-19.3
-19.5
-19.7
-19.9
-
-28001 – 28500
-28501 – 29000
-29001 – 29500
-29501 – 30000
-
-20.9
-21.1
-21.2
-21.4
-
-20.1
-20.3
-20.4
-20.6
-
-30001 – 35000
-35001 – 40000
-40001 – 45000
-45001 – 50000
-
-22.2
-23.4
-24.4
-25.1
-
-21.5
-22.8
-23.8
-24.6
-
-50001 – 55000
-55001 – 60000
-60001 – 65000
-65001 – 70000
-
-25.7
-26.2
-26.7
-27.1
-
-25.3
-25.8
-26.3
-26.7
-
-70001 – 75000
-75001 – 80000
-80001 – 85000
-85001 – 90000
-
-27.4
-27.8
-28.1
-28.3
-
-27.1
-27.4
-27.8
-28.0
-
-90001 – 95000
-95001 – 100000
-
-28.4
-28.6
-
-28.2
-28.3
-
-10 % Nebenerwerb
-
-L – P 4.5 %
-
-Ausgabe 2018
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
 3 Kinder
 
 4 Kinder
@@ -35651,6 +35676,10 @@ im gleichen Haushalt zusammen leben (Alleinerziehende).
 5 Kinder
 
 6 Kinder
+
+H1N
+
+H2N
 
 H3N
 
@@ -35662,6 +35691,14 @@ H6N
 
 CHF
 
+76
+
+Ausgabe 2019
+
+%
+
+CHF
+
 %
 
 CHF
@@ -35676,146 +35713,248 @@ CHF
 
 %
 
-17.4
-17.7
-17.9
-18.2
+CHF
 
-16.4
-16.7
-17.0
-17.3
+%
 
-15.5
-15.8
-16.1
-16.4
+24001-24500
+24501-25000
+25001-25500
+25501-26000
 
-14.5
-14.8
-15.1
-15.5
+19.4
+19.6
+19.9
+20.1
 
-18.4
-18.6
-18.8
-19.1
+18.5
+18.7
+18.9
+19.2
 
 17.5
 17.8
 18.0
-18.2
+18.3
 
-16.6
-16.9
+16.5
+16.8
 17.1
 17.4
 
-15.7
-16.0
-16.3
+15.6
+15.9
+16.2
 16.5
 
-19.3
-19.5
+14.6
+14.9
+15.2
+15.5
+
+26001-26500
+26501-27000
+27001-27500
+27501-28000
+
+20.3
+20.5
+20.7
+20.8
+
+19.4
 19.6
 19.8
+20.0
 
-18.4
+18.5
 18.7
-18.9
 19.0
+19.2
 
 17.6
-17.8
+17.9
 18.1
 18.3
 
-16.8
+16.7
 17.0
-17.3
+17.2
 17.5
 
-20.7
-22.1
-23.2
-24.1
+15.8
+16.1
+16.4
+16.6
 
-20.0
+28001-28500
+28501-29000
+29001-29500
+29501-30000
+
+21.0
+21.2
+21.4
 21.5
-22.7
-23.6
 
-19.3
-20.9
-22.1
-23.1
-
-18.6
 20.2
-21.5
-22.6
+20.4
+20.6
+20.7
 
-24.8
-25.4
-25.9
-26.3
+19.4
+19.6
+19.8
+19.9
 
-24.4
-25.0
-25.5
-26.0
+18.5
+18.8
+19.0
+19.2
 
+17.7
+17.9
+18.2
+18.4
+
+16.9
+17.1
+17.4
+17.6
+
+30001-35000
+35001-40000
+40001-45000
+45001-50000
+
+22.3
+23.5
+24.5
+25.3
+
+21.6
+22.9
 23.9
-24.6
-25.1
-25.6
+24.8
 
+20.9
+22.3
 23.4
 24.2
-24.7
-25.2
 
-26.8
-27.1
-27.5
-27.7
+20.1
+21.6
+22.8
+23.7
 
+19.4
+21.0
+22.2
+23.2
+
+18.7
+20.3
+21.7
+22.7
+
+50001-55000
+55001-60000
+60001-65000
+65001-70000
+
+25.9
 26.4
 26.8
 27.2
-27.5
 
-26.1
+25.4
+26.0
+26.4
+26.9
+
+25.0
+25.5
+26.0
 26.5
-26.9
-27.2
 
+24.5
+25.1
 25.7
-26.2
-26.6
-26.9
+26.1
 
+24.0
+24.7
+25.3
+25.8
+
+23.6
+24.3
+24.9
+25.4
+
+70001-75000
+75001-80000
+80001-85000
+85001-90000
+
+27.6
 27.9
-28.1
+28.2
+28.4
 
-27.7
-27.8
+27.3
+27.6
+27.9
+28.2
 
-27.4
+26.9
+27.3
+27.6
+27.9
+
+26.6
+27.0
+27.3
 27.6
 
-27.2
-27.4
+26.2
+26.6
+27.0
+27.3
 
-Echte Grenzgänger aus Deutschland
+25.9
+26.3
+26.7
+27.1
+
+90001-95000
+95001-100000
+
+28.6
+28.7
+
+28.3
+28.5
+
+28.1
+28.2
+
+27.8
+28.0
+
+27.6
+27.8
+
+27.3
+27.5
+
+10 % Nebenerwerb
+
+L – P 4.5 % Echte Grenzgänger aus Deutschland
 
 77
 
 TARIFEINSTUFUNGEN
-
-78
-
 Tarif A
 
 Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende und verwitwete Personen, die nicht mit Kindern im gleichen Haushalt leben. Die Tarife A1 bis A6 dürfen nur nach vorheriger
@@ -35830,6 +35969,8 @@ eingetragene Partnerschaften, bei denen sich die Erwerbstätigkeit auf
 einen Partner beschränkt.
 
 Tarif C
+
+78
 
 Der Tarif C gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben und bei denen beide Ehegatten erwerbstätig sind
 (sogenannte Doppelverdiener). Der Tarif C gilt auch für gleichgeschlechtliche eingetragene Partnerschaften, sofern beide Partner erwerbstätig sind. Ab 1.1.2014 ist der Tarif C auch anzuwenden wenn
@@ -35882,7 +36023,7 @@ Anhang 3 zur Verordnung über die Quellensteuer vom 22. November 2000
 Tarif
 für die Quellensteuer auf Kapitalleistungen aus Vorsorge an
 Personen mit Wohnsitz im Ausland
-Gültig ab 1. Januar 2018
+Gültig ab 1. Januar 2019
 
 Tarif A
 Alleinstehende:
@@ -35909,7 +36050,7 @@ beim Kantonalen Steueramt, Sektion Quellensteuer, Tellistrasse 67, Postfach 2531
 
 Tarif A
 Alleinstehende
-Ausgabe 2018
+Ausgabe 2019
 
 Kapitalleistung
 CHF
@@ -35961,40 +36102,40 @@ CHF
 20'001
 21'001
 22'001
-24'001
+23'001
 25'001
 26'001
 27'001
-29'001
+28'001
 30'001
-32'001
+31'001
 33'001
 34'001
 36'001
-38'001
-40'001
+37'001
+39'001
 41'001
 43'001
-45'001
-47'001
-49'001
-51'001
-53'001
-55'001
+44'001
+46'001
+48'001
+50'001
+52'001
+54'001
 57'001
-60'001
-62'001
-65'001
-68'001
-71'001
-74'001
-77'001
-80'001
-83'001
-86'001
-90'001
-94'001
-99'001
+59'001
+61'001
+64'001
+67'001
+70'001
+73'001
+76'001
+79'001
+82'001
+85'001
+89'001
+93'001
+97'001
 
 Steuersatz
 bis 16'000
@@ -36003,41 +36144,41 @@ bis 19'000
 bis 20'000
 bis 21'000
 bis 22'000
-bis 24'000
+bis 23'000
 bis 25'000
 bis 26'000
 bis 27'000
-bis 29'000
+bis 28'000
 bis 30'000
-bis 32'000
+bis 31'000
 bis 33'000
 bis 34'000
 bis 36'000
-bis 38'000
-bis 40'000
+bis 37'000
+bis 39'000
 bis 41'000
 bis 43'000
-bis 45'000
-bis 47'000
-bis 49'000
-bis 51'000
-bis 53'000
-bis 55'000
+bis 44'000
+bis 46'000
+bis 48'000
+bis 50'000
+bis 52'000
+bis 54'000
 bis 57'000
-bis 60'000
-bis 62'000
-bis 65'000
-bis 68'000
-bis 71'000
-bis 74'000
-bis 77'000
-bis 80'000
-bis 83'000
-bis 86'000
-bis 90'000
-bis 94'000
-bis 99'000
-bis 103'000
+bis 59'000
+bis 61'000
+bis 64'000
+bis 67'000
+bis 70'000
+bis 73'000
+bis 76'000
+bis 79'000
+bis 82'000
+bis 85'000
+bis 89'000
+bis 93'000
+bis 97'000
+bis 102'000
 
 1.0
 1.1
@@ -36166,46 +36307,47 @@ CHF
 CHF
 CHF
 
-103'001
-107'001
-112'001
-117'001
-122'001
-127'001
-132'001
-137'001
-142'001
-148'001
-153'001
-158'001
-164'001
-170'001
-176'001
-182'001
-189'001
-196'001
-204'001
-212'001
-222'001
-232'001
-243'001
-255'001
-268'001
-283'001
-300'001
-319'001
-339'001
-358'001
-381'001
-406'001
-434'001
-468'001
-506'001
-552'001
-606'001
-673'001
-755'001
-862'001
+102'001
+106'001
+110'001
+115'001
+120'001
+125'001
+130'001
+134'001
+140'001
+145'001
+151'001
+156'001
+162'001
+167'001
+173'001
+179'001
+185'001
+192'001
+200'001
+208'001
+217'001
+227'001
+237'001
+249'001
+261'001
+276'001
+291'001
+309'001
+329'001
+348'001
+368'001
+392'001
+418'001
+448'001
+484'001
+525'001
+573'001
+632'001
+704'001
+794'001
+921'001
 
 Steuersatz
 bis
@@ -36248,47 +36390,49 @@ bis
 bis
 bis
 bis
+bis
 über
 
-107'000
-112'000
-117'000
-122'000
-127'000
-132'000
-137'000
-142'000
-148'000
-153'000
-158'000
-164'000
-170'000
-176'000
-182'000
-189'000
-196'000
-204'000
-212'000
-222'000
-232'000
-243'000
-255'000
-268'000
-283'000
-300'000
-319'000
-339'000
-358'000
-381'000
-406'000
-434'000
-468'000
-506'000
-552'000
-606'000
-673'000
-755'000
-862'000
+106'000
+110'000
+115'000
+120'000
+125'000
+130'000
+134'000
+140'000
+145'000
+151'000
+156'000
+162'000
+167'000
+173'000
+179'000
+185'000
+192'000
+200'000
+208'000
+217'000
+227'000
+237'000
+249'000
+261'000
+276'000
+291'000
+309'000
+329'000
+348'000
+368'000
+392'000
+418'000
+448'000
+484'000
+525'000
+573'000
+632'000
+704'000
+794'000
+921'000
 1'000'000
 1'000'000
 
@@ -36332,7 +36476,8 @@ bis
 8.8
 8.9
 9.0
-9.0
+9.1
+9.1
 
 * Bei Leistungen von weniger als CHF 1'000.- im Kalenderjahr entfällt die Quellensteuerpflicht gemäss Anhang 1
 der Verordnung über die Quellensteuer (QStV-AG) vom 22.11.2000
@@ -36378,10 +36523,11 @@ der Verordnung über die Quellensteuer (QStV-AG) vom 22.11.2000
 %
 %
 %
+%
 
 Tarif B
 Verheiratete / Halbfamilien / Partnerschaften
-Ausgabe 2018
+Ausgabe 2019
 
 Kapitalleistung
 CHF
@@ -36431,38 +36577,38 @@ CHF
 38'001
 40'001
 42'001
-45'001
+44'001
 47'001
-50'001
+49'001
 52'001
 54'001
 56'001
 59'001
-62'001
+61'001
 64'001
 67'001
-70'001
-73'001
-76'001
-79'001
+69'001
+72'001
+75'001
+78'001
 81'001
 84'001
 87'001
-91'001
-94'001
-98'001
-101'001
+90'001
+93'001
+97'001
+100'001
 104'001
-108'001
-112'001
-116'001
-120'001
-125'001
+107'001
+111'001
+115'001
+119'001
+124'001
 128'001
-132'001
-136'001
-141'001
-145'001
+131'001
+135'001
+140'001
+144'001
 
 Steuersatz
 bis
@@ -36511,39 +36657,39 @@ bis
 38'000
 40'000
 42'000
-45'000
+44'000
 47'000
-50'000
+49'000
 52'000
 54'000
 56'000
 59'000
-62'000
+61'000
 64'000
 67'000
-70'000
-73'000
-76'000
-79'000
+69'000
+72'000
+75'000
+78'000
 81'000
 84'000
 87'000
-91'000
-94'000
-98'000
-101'000
+90'000
+93'000
+97'000
+100'000
 104'000
-108'000
-112'000
-116'000
-120'000
-125'000
+107'000
+111'000
+115'000
+119'000
+124'000
 128'000
-132'000
-136'000
-141'000
-145'000
-149'000
+131'000
+135'000
+140'000
+144'000
+148'000
 
 1.0
 1.1
@@ -36667,45 +36813,45 @@ CHF
 CHF
 CHF
 
-149'001
-153'001
-158'001
-162'001
-167'001
-172'001
-177'001
-183'001
-189'001
-195'001
-202'001
-209'001
-216'001
-224'001
-232'001
-240'001
-250'001
-260'001
-271'001
-283'001
-296'001
-310'001
-326'001
-341'001
-357'001
-375'001
-395'001
-417'001
-442'001
-470'001
-501'001
-537'001
-579'001
-628'001
-679'001
-731'001
-791'001
-863'001
-968'001
+148'001
+152'001
+156'001
+161'001
+165'001
+170'001
+175'001
+181'001
+187'001
+193'001
+199'001
+207'001
+213'001
+221'001
+228'001
+237'001
+246'001
+256'001
+266'001
+278'001
+290'001
+304'001
+319'001
+334'001
+350'001
+367'001
+386'001
+407'001
+430'001
+456'001
+485'001
+519'001
+557'001
+601'001
+653'001
+703'001
+758'001
+822'001
+899'001
 
 bis
 bis
@@ -36749,44 +36895,44 @@ bis
 über
 
 Steuersatz
-153'000
-158'000
-162'000
-167'000
-172'000
-177'000
-183'000
-189'000
-195'000
-202'000
-209'000
-216'000
-224'000
-232'000
-240'000
-250'000
-260'000
-271'000
-283'000
-296'000
-310'000
-326'000
-341'000
-357'000
-375'000
-395'000
-417'000
-442'000
-470'000
-501'000
-537'000
-579'000
-628'000
-679'000
-731'000
-791'000
-863'000
-968'000
+152'000
+156'000
+161'000
+165'000
+170'000
+175'000
+181'000
+187'000
+193'000
+199'000
+207'000
+213'000
+221'000
+228'000
+237'000
+246'000
+256'000
+266'000
+278'000
+290'000
+304'000
+319'000
+334'000
+350'000
+367'000
+386'000
+407'000
+430'000
+456'000
+485'000
+519'000
+557'000
+601'000
+653'000
+703'000
+758'000
+822'000
+899'000
 1'000'000
 1'000'000
 
