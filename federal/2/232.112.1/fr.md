@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/611"
 title: "Ordonnance du 2 septembre 2015 sur l'utilisation des indications de provenance suisses pour les denrées alimentaires (OIPSD)"
 short: "OIPSD"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/611/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-611-20180101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/611/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-611-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur l’utilisation des indications de provenance suisses
 pour les denrées alimentaires
 (OIPSD)
-du 2 septembre 2015 (Etat le 1er janvier 2018)
+du 2 septembre 2015 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 48, al. 4, 48b, al. 1 et 4, et 50 de la loi du 28 août 1992 sur la protection
@@ -90,19 +90,17 @@ Calcul de la proportion minimale requise
 
 1 Le calcul de la proportion minimale requise se fonde sur la recette de fabrication.
 2 Les éléments déterminants pour le calcul visé à l’art. 48b, al. 3, LPM figurent dans
-
 l’annexe 1 ainsi que dans l’ordonnance du Département fédéral de l’économie, de la
 formation et de la recherche (DEFR) selon les art. 8 et 9 al. 1.
 3 Si la recette de fabrication mentionne de l’eau, celle-ci est exclue du calcul. L’eau
 
 peut être incluse dans le calcul si elle confère ses caractéristiques essentielles à la
 boisson et ne sert pas à la dilution.
-
 4 Certains produits naturels et les matières premières qui en sont issues ainsi que les
+
 microorganismes, les additifs et les auxiliaires technologiques au sens de l’art. 2,
 al. 1, let. k, l et n, de l’ordonnance du 23 novembre 2005 sur les denrées alimentaires
 et les objets usuels (ODAlOUs)3 peuvent être exclus du calcul:
-
 a.
 
 s’ils ne donnent pas leur nom au produit et ne confèrent pas à la denrée
@@ -124,17 +122,14 @@ Atteinte de la proportion minimale requise
 
 donnée est atteinte, le fabricant peut se fonder sur le flux de marchandises moyen
 d’une année civile.
-
 2 Si les produits semi-finis qui sont inclus dans le calcul comme une seule matière
 
 première remplissent les conditions d’utilisation des indications de provenance
 suisses, ils sont pris en compte à hauteur de 80 % pour déterminer si la proportion
 minimale requise est atteinte.
-
-3 Les
-
-produits naturels qui proviennent de Suisse peuvent toujours être pris en
+3 Les produits naturels qui proviennent de Suisse peuvent toujours être pris en
 compte pour déterminer si la proportion minimale requise est atteinte. Font exception:
+
 a.
 
 l’eau qui ne peut pas être prise en compte dans le calcul de la proportion
@@ -172,7 +167,6 @@ la région ou le lieu de sa provenance lui confère une réputation particulièr
 2 Si une denrée alimentaire se compose de plusieurs produits naturels, les propor-
 
 tions visées à l’art. 48b, al. 2, LPM s’appliquent.
-
 3 Les indications de provenance suisses ne peuvent pas être utilisées pour les denrées
 
 alimentaires se composant exclusivement de produits naturels importés et de
@@ -232,12 +226,10 @@ RS 817.02
 Propriété industrielle
 
 2 Par taux d’auto-approvisionnement, on entend la part de la production suisse à la
-
 consommation indigène. La consommation indigène correspond à la somme de la
 production suisse et des importations de matières premières, déduction faite des
 variations de stocks. La consommation indigène comprend aussi l’utilisation pour la
 fabrication de produits d’exportation.
-
 3 La variation des stocks correspond aux stocks enregistrés à la fin de l’année des-
 
 quels on soustrait ceux enregistrés en début d’année.
@@ -260,6 +252,7 @@ exigences techniques nécessaires à l’utilisation prévue. Il ne peut prévoi
 exclusion que pour une durée limitée. Il inscrit les produits naturels concernés dans
 une ordonnance du DEFR.
 2 Les demandes peuvent être déposées par des organisations du secteur agricole ou
+
 du secteur agroalimentaire qui sont représentatives du produit naturel considéré ou
 des denrées alimentaires qui en sont issues. Ces organisations doivent avoir préalablement consulté d’autres organisations concernées par la demande.
 3 La demande doit notamment comprendre les éléments suivants:
@@ -346,13 +339,13 @@ le riz sauvage
 
 <5
 <5
-59,4
-53,3
+61,2
+49,8
 <5
 <5
 <5
-70,4
-5,9
+85,2
+14,8
 
 Pommes de terre,
 autres racines et
@@ -363,7 +356,7 @@ Racines de chicorée
 Racines et tubercules,
 autres
 
-71,7
+70,6
 <5
 <5
 
@@ -393,21 +386,21 @@ Noix non tropicales Châtaignes
 Noisettes
 Noix
 
-60,2
+56,2
 x
 <5
-27,6
-58,1
+31,7
+54,3
 <5
 <5
 x
 <5
 <5
 <5
-16,0
+15,1
 
-Nouvelle teneur selon le ch. I de l’O du DEFR du 13 nov. 2017, en vigueur depuis le
-1er janv. 2018 (RO 2017 6551).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 7 nov. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 4315).
 
 Utilisation des indications de provenance suisses pour les denrées alimentaires. O
 
@@ -470,8 +463,37 @@ Fruit oléagineux
 Légumes, y compris
 champignons
 
-Légumes-racines et Betteraves rouges
-légumes-tubercules Carottes
+Légumes-racines
+et légumestubercules
+
+Légumes du genre
+Allium
+
+Choux
+
+<5
+
+<5
+83,8
+x
+12,3
+10,7
+x
+x
+7,5
+x
+x
+<5
+<5
+10,4
+<5
+
+Betteraves rouges
+Carottes
+
+95,4
+98,1
+
 Céleris-pommes
 Fenouils
 Navets
@@ -480,45 +502,25 @@ Radis long
 Scorsonères
 Légumes-racines, autres,
 comme le persil racine
-Légumes du genre Ail
-Allium
+Ail
 Oignons
 Poireaux
 Légumes du genre Allium,
 autres
-Choux
 Brocoli
 
+100
+43,1
+96,9
+88,2
+66,5
+78,8
+67,1
 <5
-
-<5
-86,0
-x
-<5
-<5
-x
-x
-6,2
-x
-x
-<5
-<5
-10,3
-<5
-90,6
-91,0
-99,5
-42,1
-96,6
-87,2
-66,7
-82,2
-72,1
-<5
-70,9
-76,9
-39,2
-31,5
+67,8
+76,7
+36,5
+31,7
 
 7
 
@@ -593,43 +595,43 @@ Pois mange-tout
 Taux d’autoapprovisionnement en %
 (art. 7)
 
-93,1
+94,6
 93,2
-27,4
-98,2
-93,9
-76,7
-47,1
-53,6
-38,0
+26,8
+96,1
+97,2
+71,8
+47,5
+54,7
+40,1
 <5
 <5
-38,9
+39,9
 47,8
-60,4
-55,3
-95,0
-78,3
-80,5
-71,1
+59,8
+56,1
+93,6
+77,1
+80,0
+72,6
 100
-6,0
-72,0
-60,1
-92,3
-79,0
-41,7
+5,9
+69,9
+59,1
+92,1
+78,4
+44,1
 
-36,0
-35,9
-56,6
-34,5
+35,3
+36,3
+65,6
+34,6
 <5
 <5
-30,0
-56,9
-46,4
-5,5
+29,4
+57,6
+49,3
+5,1
 
 Utilisation des indications de provenance suisses pour les denrées alimentaires. O
 
@@ -704,35 +706,35 @@ Agrumes
 Agrumes
 x
 
-6,0
-50,2
+<5
+50,1
 <5
 <5
-55,5
-88,9
-99,9
-61,3
-93,3
-81,0
-90,6
-35,5
-53,7
-52,7
-39,4
+49,4
+86,0
+100
+51,9
+74,6
+82,2
+84,0
+29,4
+42,5
+56,8
+30,9
 <5
-65,3
-26,0
-90,7
-34,7
-44,6
-87,0
-86,9
-78,1
-7,0
+59,8
+21,8
+91,2
+31,1
+43,3
+87,6
+86,8
+74,1
+5,3
 <5
 <5
-64,5
-47,0
+64,9
+45,2
 <5
 
 9
@@ -771,8 +773,6 @@ Café
 Cacao
 Thé
 
-<5
-
 Stimulants, autres
 
 Café
@@ -798,27 +798,27 @@ Dinde
 Poulet de chair et poule
 pondeuse
 Volailles, autres, comme
-canard, oie et pintade
+canard, oie, pintade
 Lapin
 Gibier
-Animaux sans les
-poissons, autres
+Animaux sans les poissons, autres
 
 71,0
-9,6
-62,4
+9,4
+63,6
 36,2
-80,6
-97,2
-11,8
-55,3
+79,9
+96,9
+12,9
+56,2
 
 Œufs de poule
 (Gallus domesticus)
 Œufs, autres, comme
-autruche, cailles et canards
+d’autruche, de caille, de
+canard
 
-54,8
+56,2
 
 Animaux
 
@@ -835,6 +835,7 @@ Fruits, autres
 Taux d’autoapprovisionnement en %
 (art. 7)
 
+<5
 x
 x
 <5
@@ -843,18 +844,20 @@ x
 <5
 
 <5
-49,1
-29,2
+45,8
+28,2
 <5
 
-91,1
+81,1
 
 Poissons et animaux
 aquatiques
 
 Poissons d’eau douce
-Poissons et animaux
-aquatiques, autres
+Poissons et animaux aqua- x
+tiques, autres
+
+17,4
 
 Lait (vache, chèvre,
 brebis, bufflonne)
@@ -862,27 +865,38 @@ brebis, bufflonne)
 Lait de vache, chèvre,
 brebis et bufflonne
 
-89,8
-
-Autres
-
-Ethanol
-Maltodextrine
-Sel de cuisine (excepté
-le sel marin)
-
-<5
-<5
-100
+88,8
 
 10
-
-17,3
-x
 
 Utilisation des indications de provenance suisses pour les denrées alimentaires. O
 
 232.112.1
+
+Groupe
+
+Taux d’autoapprovisionnement en %
+(art. 7)
+
+Autres
+
+Sous-groupe
+
+Produit naturel
+
+Ethanol
+Maltodextrine
+Sel de cuisine (excepté le
+sel marin)
+
+Produits
+naturels
+non disponibles
+(art. 6)
+
+<5
+<5
+100
 
 11
 
