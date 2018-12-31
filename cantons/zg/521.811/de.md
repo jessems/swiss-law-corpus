@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "521.811"
 title: "Verordnung über den zugerischen Winkelriedfonds"
 lang: "de"
-version: "2000-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/521.811/versions/766/show_as_json"
+version: "2019-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/521.811/versions/1859/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20228"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über den zugerischen Winkelriedfonds
 
-Vom 6. Dezember 1993 (Stand 1. Januar 2000)
+Vom 6. Dezember 1993 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Zug,
 
-gestützt auf § 47 der Kantonsverfassung,
+gestützt auf § 47 Abs. 1 Bst. d der Kantonsverfassung, \*
 
 beschliesst:
 
@@ -27,40 +27,30 @@ beschliesst:
 
 <sup>1</sup> Der zugerische Winkelriedfonds bezweckt:
 
-- a) die finanzielle Unterstützung von Angehörigen der Armee, des Zivilschutzes und anderer Institutionen der Gesamtverteidigung, welche
-  -  im Instruktions- oder Aktivdienst erkranken oder verunglücken und dadurch in eine Notlage geraten, soweit nicht die eidg. Militärversicherung oder eine andere Institution für die Unterstützung aufkommt,
+- a) \* die finanzielle Unterstützung von Angehörigen der Armee, des Zivilschutzes und der Notorganisation Zug, welche
+  -  im Instruktions- oder Aktivdienst erkranken oder verunglücken und dadurch in eine Notlage geraten, soweit nicht die Militärversicherung oder eine andere Institution für die Unterstützung aufkommt,
   -  durch Instruktions- oder Aktivdienst vorübergehend oder dauernd in Bedrängnis kommen;
-- b) \* die spezielle Unterstützung von Angehörigen der Armee während der Absolvierung von Beförderungsdiensten zum Korporal, Feldweibel, Fourier und Leutnant;
+- b) \* …
 - c) die Hilfe an die nächsten Angehörigen, sofern der Tod des Unterstützungsberechtigten für die Hinterbliebenen eine vorübergehende oder bleibende Notlage verursacht;
-- d) \* die finanzielle Unterstützung von Institutionen mit vergleichbarer Zielsetzung.
+- d) \* die finanzielle Unterstützung von Institutionen und Vereinen der Armee, des Zivilschutzes und der Notorganisation;
+- e) \* die Übernahme der Kosten für die Abgabe des Geschenks und der Verpflegung anlässlich der Entlassung aus der Dienstpflicht der Armee, des Zivilschutzes und der Notorganisation.
 
-###### § 2 Wohnsitz, Einteilung
+###### § 2 Anspruchsberechtigung \*
 
 <sup>1</sup> Beiträge aus dem zugerischen Winkelriedfonds können nur für Unterstützungsberechtigte gewährt werden, welche
 
-- a) unmittelbar vor sowie während der Dienstleistung ihren Wohnsitz im Kanton Zug haben;
-- b) in zugerischen Einheiten, Zivilschutzorganisationen oder in andern Institutionen der Gesamtverteidigung des Kantons Zug eingeteilt sind.
+- a) \* während der Dienstleistung ihren Wohnsitz im Kanton Zug haben;
+- b) \* einer Institution der Armee, des Zivilschutzes oder der Notorganisation angehören, bei der eine Verbindung zum Kanton Zug besteht.
 
-###### § 3 \* Beförderungsdienste
+###### § 3 \* …
 
-<sup>1</sup> In Friedenszeiten können spezielle Beiträge aus dem Winkelriedfonds an die Angehörigen der Armee für die Absolvierung der folgenden Beförderungsdienste ausbezahlt werden:
-
-- a) Unteroffiziersschule und praktischer Dienst als Korporal;
-- b) Feldweibelschule und praktischer Dienst als Feldweibel;
-- c) Fourierschule und praktischer Dienst als Fourier;
-- d) Offiziersschule und praktischer Dienst als Leutnant.
-
-###### § 4 Anspruchsberechtigung
-
-<sup>1</sup> Für Instruktions- oder Aktivdienstleistungen können Personen gemäss § 1 Bst. a und c Gesuche um Ausrichtung eines Unterstützungsbeitrages aus dem Winkelriedfonds einreichen.
-
-<sup>2</sup> Bei Absolvierung von Beförderungsdiensten gemäss § 3 können Angehörige der Armee ein Gesuch um Ausrichtung eines speziellen Beitrages einreichen, wenn ihre monatliche Entschädigung (Lohnzahlung und Erwerbsersatzentschädigung, ohne Sold und Soldzulage) jeweils das Dreissigfache des gültigen Tages-Mindestbetrages der Entschädigung gemäss Erwerbsersatzordnung nicht übersteigt. \*
+###### § 4 \* …
 
 ###### § 5 Höhe der Beiträge
 
-<sup>1</sup> Für die Ausrichtung der speziellen Beiträge bei Beförderungsdiensten gemäss § 3 hat die Verwaltungskommission die Höhe der Beiträge gemäss § 7 festzulegen und periodisch zu aktualisieren. \*
+<sup>1</sup> Das Amt für Zivilschutz und Militär beurteilt die Gesuche nach Konsultation der Sicherheitsdirektion und legt die Höhe der Unterstützungsbeiträge fest. \*
 
-<sup>2</sup> Bei der Festsetzung der Unterstützungsbeiträge für Instruktions- und Aktivdienst gemäss § 1 Bst. a und c hat die Verwaltungskommission die Beiträge unter Berücksichtigung der ausgewiesenen dauernden oder vorübergehenden Notlage sowie der zur Verfügung stehenden Mittel festzulegen.
+<sup>2</sup> Die Unterstützungsbeiträge für Instruktions- und Aktivdienst gemäss § 1 Bst. a und c sind unter Berücksichtigung der ausgewiesenen dauernden oder vorübergehenden Notlage sowie der zur Verfügung stehenden Mittel festzulegen. \*
 
 # 2. Finanzielle Bestimmungen
 
@@ -69,14 +59,14 @@ beschliesst:
 <sup>1</sup> Dem Winkelriedfonds fliessen folgende Mittel zu:
 
 - a) die Fondszinsen;
-- b) allfällige Erlöse aus Aktionen der Verwaltungskommission;
+- b) \* allfällige Erlöse aus Aktionen;
 - c) allfällige Schenkungen.
 
 ###### § 7 Unterstützungslimite
 
-<sup>1</sup> Die Verwaltungskommission verfügt jährlich höchstens über die Zinserträge sowie die anderen Zusatzeinnahmen für die Ausrichtung der Unterstützungsbeiträge.
+<sup>1</sup> Das Amt für Zivilschutz und Militär kann nur über das frei zur Verfügung stehende Kapital verfügen. \*
 
-<sup>2</sup> Das Kapital darf nur in Fällen eines längeren Aktivdienstes oder einer andern ausserordentlichen Situation und mit Ermächtigung des Regierungsrates angegriffen werden.
+<sup>2</sup> Das Stiftungskapital von 1 Million Franken darf nur in Fällen eines längeren Aktivdienstes oder einer andern ausserordentlichen Situation und mit Ermächtigung des Regierungsrates angegriffen werden. \*
 
 # 3. Organisation, Verfahren
 
@@ -84,17 +74,7 @@ beschliesst:
 
 <sup>1</sup> Der Sicherheitsdirektion obliegt die Aufsicht über den zugerischen Winkelriedfonds.
 
-###### § 9 Verwaltungskommission
-
-<sup>1</sup> Die Verwaltungskommission wird von der Sicherheitsdirektion jeweils für eine Legislaturperiode gewählt. Sie hat sieben Mitglieder und setzt sich zusammen aus der Vorsteherin oder dem Vorsteher der Sicherheitsdirektion als Vorsitzende(m) sowie weiteren sechs Mitgliedern, wobei Offiziere, Unteroffiziere und Soldaten vertreten sein müssen. \*
-
-<sup>2</sup> Die Kommissionsmitglieder erfüllen ihre Aufgabe ehrenamtlich.
-
-<sup>3</sup> Der Verwaltungskommission obliegen insbesondere folgende Aufgaben:
-
-- a) die Behandlung der Unterstützungsgesuche sowie der speziellen Beiträge für Beförderungsdienste;
-- b) die Äufnung des Fonds;
-- c) das Erstellen und Aktualisieren der Beitragstabelle für Beförderungsdienste.
+###### § 9 \* …
 
 ###### § 10 Ausführung
 
@@ -126,18 +106,52 @@ GS 24, 321
 | 28.09.1999 | 01.07.1999 | § 5 Abs. 1 | geändert | GS 26, 401 |
 | 23.11.1999 | 01.01.2000 | § 8 | totalrevidiert | GS 26, 471 |
 | 23.11.1999 | 01.01.2000 | § 9 Abs. 1 | geändert | GS 26, 471 |
+| 29.05.2018 | 01.01.2019 | Ingress | geändert | GS 2018/047 |
+| 29.05.2018 | 01.01.2019 | § 1 Abs. 1, a) | geändert | GS 2018/047 |
+| 29.05.2018 | 01.01.2019 | § 1 Abs. 1, a), 1. | geändert | GS 2018/047 |
+| 29.05.2018 | 01.01.2019 | § 1 Abs. 1, b) | aufgehoben | GS 2018/047 |
+| 29.05.2018 | 01.01.2019 | § 1 Abs. 1, d) | geändert | GS 2018/047 |
+| 29.05.2018 | 01.01.2019 | § 1 Abs. 1, e) | eingefügt | GS 2018/047 |
+| 29.05.2018 | 01.01.2019 | § 2 | Titel geändert | GS 2018/047 |
+| 29.05.2018 | 01.01.2019 | § 2 Abs. 1, a) | geändert | GS 2018/047 |
+| 29.05.2018 | 01.01.2019 | § 2 Abs. 1, b) | geändert | GS 2018/047 |
+| 29.05.2018 | 01.01.2019 | § 3 | aufgehoben | GS 2018/047 |
+| 29.05.2018 | 01.01.2019 | § 4 | aufgehoben | GS 2018/047 |
+| 29.05.2018 | 01.01.2019 | § 5 Abs. 1 | geändert | GS 2018/047 |
+| 29.05.2018 | 01.01.2019 | § 5 Abs. 2 | geändert | GS 2018/047 |
+| 29.05.2018 | 01.01.2019 | § 6 Abs. 1, b) | geändert | GS 2018/047 |
+| 29.05.2018 | 01.01.2019 | § 7 Abs. 1 | geändert | GS 2018/047 |
+| 29.05.2018 | 01.01.2019 | § 7 Abs. 2 | geändert | GS 2018/047 |
+| 29.05.2018 | 01.01.2019 | § 9 | aufgehoben | GS 2018/047 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.12.1993 | 01.01.1994 | Erstfassung | GS 24, 321 |
+| Ingress | 29.05.2018 | 01.01.2019 | geändert | GS 2018/047 |
+| § 1 Abs. 1, a) | 29.05.2018 | 01.01.2019 | geändert | GS 2018/047 |
+| § 1 Abs. 1, a), 1. | 29.05.2018 | 01.01.2019 | geändert | GS 2018/047 |
 | § 1 Abs. 1, b) | 28.09.1999 | 01.07.1999 | geändert | GS 26, 401 |
+| § 1 Abs. 1, b) | 29.05.2018 | 01.01.2019 | aufgehoben | GS 2018/047 |
 | § 1 Abs. 1, d) | 28.09.1999 | 01.07.1999 | geändert | GS 26, 401 |
+| § 1 Abs. 1, d) | 29.05.2018 | 01.01.2019 | geändert | GS 2018/047 |
+| § 1 Abs. 1, e) | 29.05.2018 | 01.01.2019 | eingefügt | GS 2018/047 |
+| § 2 | 29.05.2018 | 01.01.2019 | Titel geändert | GS 2018/047 |
+| § 2 Abs. 1, a) | 29.05.2018 | 01.01.2019 | geändert | GS 2018/047 |
+| § 2 Abs. 1, b) | 29.05.2018 | 01.01.2019 | geändert | GS 2018/047 |
 | § 3 | 28.09.1999 | 01.07.1999 | totalrevidiert | GS 26, 401 |
+| § 3 | 29.05.2018 | 01.01.2019 | aufgehoben | GS 2018/047 |
+| § 4 | 29.05.2018 | 01.01.2019 | aufgehoben | GS 2018/047 |
 | § 4 Abs. 2 | 28.09.1999 | 01.07.1999 | geändert | GS 26, 401 |
 | § 5 Abs. 1 | 28.09.1999 | 01.07.1999 | geändert | GS 26, 401 |
+| § 5 Abs. 1 | 29.05.2018 | 01.01.2019 | geändert | GS 2018/047 |
+| § 5 Abs. 2 | 29.05.2018 | 01.01.2019 | geändert | GS 2018/047 |
+| § 6 Abs. 1, b) | 29.05.2018 | 01.01.2019 | geändert | GS 2018/047 |
+| § 7 Abs. 1 | 29.05.2018 | 01.01.2019 | geändert | GS 2018/047 |
+| § 7 Abs. 2 | 29.05.2018 | 01.01.2019 | geändert | GS 2018/047 |
 | § 8 | 23.11.1999 | 01.01.2000 | totalrevidiert | GS 26, 471 |
+| § 9 | 29.05.2018 | 01.01.2019 | aufgehoben | GS 2018/047 |
 | § 9 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 9 Abs. 1 | 23.11.1999 | 01.01.2000 | geändert | GS 26, 471 |
 | § 10 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
