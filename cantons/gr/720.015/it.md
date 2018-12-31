@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.015"
 title: "Ausführungsbestimmungen zur Steuergesetzgebung"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/43141/it"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/43143/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8081"
 format: "pdf"
 ---
@@ -13,9 +13,15 @@ format: "pdf"
 
 Disposizioni esecutive della legislazione sulle imposte
 (DELIG)
-del 27 novembre 2007 (stato 1 gennaio 2018)
+del 27 novembre 2007 (stato 1 gennaio 2019)
 
 emanate dal Governo il 27 novembre 2007
+
+* Tabelle con le modifiche in fondo all'atto normativo
+
+1
+
+720.015
 visti l'art. 182 cpv. 4 della legge federale del 14 dicembre 1990 sull'imposta federale
 diretta (LIFD)1), nonché l'art. 72 cpv. 3 della legge federale del 14 dicembre 1990
 sull'armonizzazione delle imposte dirette dei Cantoni e dei Comuni (LAID) 2), nonché l'art. 73 cpv. 1 della legge federale del 13 ottobre 1965 sull'imposta preventiva
@@ -31,6 +37,16 @@ Art. 1
 1
 In caso di contribuenti tassati separatamente con autorità parentale congiunta, i fattori fiscali del figlio ai sensi dell'articolo 10 capoverso 5 LIG7) vengono assegnati al
 titolare dell'autorità parentale a cui viene concesso lo sgravio conformemente all'articolo 39 capoverso 3 LIG.
+Art. 1a *
+2. Provvigioni di intermediazione (art. 7 cpv. 1 lett. d LIG)
+1
+L'intermediazione di fondi situati nel Cantone comporta un assoggettamento limitato all'obbligo fiscale in virtù di appartenenza economica, se la persona fisica che
+funge da intermediario è priva di domicilio o dimora fiscale in Svizzera.
+Art. 2
+3. Unioni di persone *
+1
+Le unioni di persone senza personalità giuridica che secondo l'articolo 11 capoverso 2 LIG8) vengono tassate come un tutto sono assoggettate all'obbligo fiscale nel
+luogo della sede, dell'amministrazione effettiva o dell'ultimo domicilio del testatore.
 
 1)
 2)
@@ -39,6 +55,9 @@ titolare dell'autorità parentale a cui viene concesso lo sgravio conformemente 
 5)
 6)
 7)
+8)
+
+2
 
 RS 642.11
 RS 642.14
@@ -47,21 +66,13 @@ RS 672.201
 RS 672.933.61
 CSC 110.100
 CSC 720.000
-
-* Tabelle con le modifiche in fondo all'atto normativo
-
-1
+CSC 720.000
 
 720.015
-Art. 2
-2. Unioni di persone
-1
-Le unioni di persone senza personalità giuridica che secondo l'articolo 11 capoverso 2 LIG1) vengono tassate come un tutto sono assoggettate all'obbligo fiscale nel
-luogo della sede, dell'amministrazione effettiva o dell'ultimo domicilio del testatore.
 Art. 2a *
 Imposizione secondo il dispendio (art. 15 cpv. 1 lett. a LIG)
 1
-L'importo minimo conformemente all'articolo 15 capoverso 1 lettera a LIG corrisponde a quello dell'articolo 14 capoverso 3 lettera a LIFD2).
+L'importo minimo conformemente all'articolo 15 capoverso 1 lettera a LIG corrisponde a quello dell'articolo 14 capoverso 3 lettera a LIFD9).
 
 1.2. IMPOSTA SUL REDDITO
 Art. 3
@@ -98,23 +109,21 @@ Art. 6
 b) Persone aventi diritto
 1
 La deduzione per sottoutilizzazione può essere concessa unicamente a quei contribuenti che dispongono involontariamente di un immobile troppo grande.
-1)
-2)
-
 2
-
-CSC 720.000
-RS 642.11 La disposizione dell'art. 14 LIFD entra in vigore con effetto al 1° gennaio 2016;
-cfr. FF 2012 7295
-
-720.015
-2
-
 Chiunque acquista un immobile con una pluralità di locali e lo abita da solo o con
 il suo partner, non può far valere la pretesa di una deduzione per sottoutilizzazione.
 3
 Non si può parlare di una palese sottoutilizzazione se un contribuente solo dispone
 di un'abitazione di quattro locali e una coppia sola di un'abitazione di cinque locali.
+
+9)
+
+RS 642.11 La disposizione dell'art. 14 LIFD entra in vigore con effetto al 1° gennaio 2016;
+cfr. FF 2012 7295
+
+3
+
+720.015
 Art. 7
 c) Spese di conseguimento
 1
@@ -148,10 +157,6 @@ Art. 10 *
 1
 In caso di una sostanza imponibile inferiore a 600 000 franchi il valore locativo
 proprio imponibile può ammontare al massimo al 30 per cento delle entrate in contanti.
-
-3
-
-720.015
 Art. 10a *
 
 4. Spese supplementari necessarie per il vitto e l'alloggio
@@ -161,7 +166,12 @@ Per le spese supplementari legate al vitto fuori casa possono essere effettuate 
 a)
 15 franchi per ogni giorno lavorativo, in caso di vitto continuo fuori casa
 3200 franchi all'anno;
+
+4
+
+720.015
 b)
+
 7.50 franchi per ogni giorno lavorativo, in caso di vitto continuo fuori casa
 1600 franchi all'anno, se per ridurre il prezzo del vitto il datore di lavoro fornisce facilitazioni.
 2
@@ -178,31 +188,60 @@ datore di lavoro fornisce facilitazioni.
 4
 Per le spese supplementari necessarie legate all'alloggio fuori casa possono essere
 dedotte le spese per una camera, conformemente alle pigioni usuali nel luogo di soggiorno. La deduzione ammonta al massimo a 9600 franchi all'anno.
+Art. 10b *
+
+5. Giochi in denaro (art. 30 cpv. 1 lett. m e n, art. 36 cpv. 1 lett. n
+LIG)
+1
+Sono esenti da imposta:
+a)
+le vincite ai giochi da casinò ammessi secondo la legge federale sui giochi in
+denaro (LGD) del 29 settembre 2017 1) realizzate nelle case da gioco, purché
+tali vincite non provengano da un'attività lucrativa indipendente;
+b)
+le singole vincite fino a un milione di franchi ai giochi di grande estensione
+ammessi secondo la LGD e ai giochi da casinò in linea ammessi secondo la
+LGD;
+c)
+le vincite ai giochi di piccola estensione ammessi secondo la LGD;
+d)
+le singole vincite alle lotterie e ai giochi di destrezza destinati a promuovere le
+vendite che secondo l'articolo 1 capoverso 2 lettere d ed e LGD non sottostanno a quest'ultima, purché non superino il limite di 1000 franchi.
+2
+Dalle singole vincite ai giochi in denaro che non sono esentate dall’imposta confor memente al capoverso 1 è dedotto il 5 per cento, ma al massimo 5000 franchi, a titolo di costi delle poste giocate. Dalle singole vincite ai giochi da casinò in linea di cui
+al capoverso 1 lettera b sono dedotte le poste prelevate durante l'anno fiscale dal
+conto in linea del giocatore, ma al massimo 25 000 franchi.
 Art. 11
-5. Gettoni di presenza (art. 31 cpv. 2 LIG) *
+6. Gettoni di presenza (art. 31 cpv. 2 LIG) *
 1
 Per attività accessorie nell'interesse della collettività, a decorrere dal periodo fiscale
 2008 fa stato la seguente normativa:
 a)
 i gettoni di presenza e le entrate analoghe di complessivamente 1000 franchi
 per anno civile sono esenti da imposte;
+
+1)
+
+RS 935.51
+
+5
+
+720.015
 b)
+
 per importi superiori fa stato il 50 per cento, tuttavia al massimo 1000 franchi
 quale spesa di conseguimento forfettaria. Spese di conseguimento superiori
 devono essere comprovate nell'insieme.
+
 Art. 11a *
-6. Ammortamenti e accantonamenti
+7. Ammortamenti e accantonamenti *
 1
 Gli ammortamenti di cui all'articolo 32 capoverso 1 lettera a e all'articolo 81 capoverso 1 lettera b LIG, nonché gli accantonamenti di cui all'articolo 32 capoverso 1
 lettera b e all'articolo 81 capoverso 1 lettera c LIG vengono disciplinati negli allegati
 al presente atto normativo.
-
-4
-
-720.015
 Art. 12
 
-7. Riserve per spese di ricerca e di sviluppo
+8. Riserve per spese di ricerca e di sviluppo
 a) Principio *
 1
 Possono essere costituite riserve per la ricerca e lo sviluppo ai sensi dell'artico lo 32 capoverso 1 lettera c, rispettivamente dell'articolo 81 capoverso 1 lettera d
@@ -223,7 +262,7 @@ Le spese di ricerca e sviluppo per prodotti o progetti per i quali è stata cost
 una riserva devono essere contabilizzate a carico della riserva e non devono essere
 aggiunte al dispendio.
 Art. 15
-8. Sostituzioni di beni *
+9. Sostituzioni di beni *
 1
 Su domanda motivata, il periodo di due anni per l'ammortamento del bene sostituito ai sensi dell'articolo 33 capoverso 3, rispettivamente dell'articolo 84 capoverso 3
 LIG2) può essere esteso per un ulteriore anno. L'autorità di tassazione deve decidere
@@ -232,9 +271,19 @@ in merito entro 60 giorni. Il risultato deve essere comunicato con una decisione
 Le domande a cui non si può dare seguito non sospendono il decorso del periodo di
 due anni secondo l'articolo 33 capoverso 3, rispettivamente l'articolo 84 capoverso 3
 LIG.
+
+1)
+2)
+
+6
+
+CSC 720.000
+CSC 720.000
+
+720.015
 Art. 16
 
-9. Manutenzione di immobili (art. 35 cpv. 2 LIG)
+10. Manutenzione di immobili (art. 35 cpv. 2 LIG)
 a) Deduzione forfetaria *
 1
 Per la deduzione di spese di amministrazione e di manutenzione di immobili privati
@@ -245,28 +294,18 @@ proprio, se l'edificio risale al massimo a dieci anni prima oppure
 b)
 al 20 per cento del reddito locativo lordo, rispettivamente del valore locativo
 proprio, se l'edificio ha più di dieci anni.
-
-1)
-2)
-
-CSC 720.000
-CSC 720.000
-
-5
-
-720.015
 Art. 17
 b) Sottoutilizzazione
 1
 In caso di sottoutilizzazione l'importo forfettario per la manutenzione deve essere
 calcolato partendo dal valore locativo proprio decurtato della deduzione per sottoutilizzazione.
 Art. 18 *
-10. Deduzione per i figli: concubinato (art. 38 cpv. 1 lett. d LIG) *
+11. Deduzione per i figli: concubinato (art. 38 cpv. 1 lett. d LIG) *
 1
 Nei rapporti di concubinato con figli comuni si presume che il concubino con il
 reddito netto maggiore provveda in misura principale al mantenimento dei figli.
 Art. 19
-11. Tariffa per coniugati *
+12. Tariffa per coniugati *
 1
 Se il figlio vive alternamente nell'economia domestica della madre, rispettivamente
 del padre e nessun genitore può dedurre gli alimenti per figli, lo sgravio ai sensi
@@ -291,10 +330,10 @@ in considerazione dei valori d'investimento.
 1)
 2)
 
-6
+CSC 720.000
+CSC 720.000
 
-CSC 720.000
-CSC 720.000
+7
 
 720.015
 1.4. COMPUTO TEMPORALE
@@ -316,8 +355,13 @@ Art. 23
 La data della chiusura dei conti non deve essere spostata per motivi prevalentemen te fiscali.
 
 2. Le imposte delle persone giuridiche
+Art. 23a *
+1. Provvigioni di intermediazione (art. 75 cpv. 1 lett. e LIG)
+1
+L'intermediazione di fondi situati nel Cantone comporta un assoggettamento limitato all'obbligo fiscale in virtù di appartenenza economica, se la sede e l'amministra zione effettiva della persona giuridica che funge da intermediario sono situate
+all'estero.
 Art. 24
-1. Società con entrate passive *
+2. Società con entrate passive *
 1
 Per entrate passive ai sensi dell'articolo 87 capoverso 3 LIG1) si intendono in particolare i redditi di capitale, le tasse di licenze e di patenti, i canoni d'affitto, nonché i
 premi di riassicurazione.
@@ -328,11 +372,11 @@ Art. 24a *
 
 1)
 
-…
+8
 
 CSC 720.000
 
-7
+…
 
 720.015
 3. Imposte alla fonte (art. 105e LIG)
@@ -383,10 +427,10 @@ tariffario O: frontalieri secondo la CDI-D che adempiono le condizioni richieste
 1)
 2)
 
-8
-
 RS 0.642.045.43
 RS 0.672.913.62
+
+9
 
 720.015
 l)
@@ -429,7 +473,7 @@ Art. 27
 La tariffa per attività lucrativa accessoria è applicata: *
 a) * ad attività lucrative accessorie. Un'attività lucrativa accessoria presuppone la
 sussistenza di un reddito da attività lucrativa principale;
-9
+10
 
 720.015
 b)
@@ -469,7 +513,7 @@ Art. 30
 Se il contribuente riceve prestazioni da un debitore all'estero e queste non sono pre se a carico da uno stabilimento d'impresa o da un istituto con sede fissa in Svizzera,
 è tassato secondo la procedura ordinaria.
 
-10
+11
 
 720.015
 Art. 31
@@ -512,7 +556,7 @@ Art. 35
 Se l'imposta alla fonte non viene riscossa perché l'imposizione spetta all'altro Stato
 contraente, il debitore della prestazione imponibile deve farsi confermare per iscritto
 che il domicilio del beneficiario è all'estero e verificare periodicamente questa situazione.
-11
+12
 
 720.015
 Art. 36
@@ -557,10 +601,10 @@ All'imposta alla fonte soggiacciono anche prestazioni che non spettano al contri
 1)
 2)
 
-12
+CSC 720.000
+CSC 720.000
 
-CSC 720.000
-CSC 720.000
+13
 
 720.015
 Art. 40 *
@@ -570,7 +614,7 @@ a) Obblighi procedurali generali
 1
 Il contribuente e il debitore della prestazione imponibile devono, su richiesta, informare l'Amministrazione cantonale delle imposte circa le condizioni determinanti per
 la riscossione dell'imposta alla fonte. Fanno stato per analogia l'articolo 104, nonché
-gli articoli 127 – 132 LIG3).
+gli articoli 127 – 132 LIG1).
 Art. 41
 b) Obblighi procedurali particolari del debitore
 1
@@ -600,17 +644,19 @@ c) Decisione circa l'assoggettamento (art. 133 LIG)
 1
 Qualora il contribuente o il debitore della prestazione imponibile non siano d'accordo con la deduzione dell'imposta, possono chiedere all'Amministrazione cantonale
 delle imposte, entro la fine di marzo dell'anno civile che segue la scadenza della prestazione, una decisione circa la sussistenza e l'estensione dell'assoggettamento.
+Art. 43
 
-3)
+1)
+
+14
 
 CSC 720.000
 
-13
+d) Pagamento degli arretrati e restituzione
 
 720.015
-Art. 43
-d) Pagamento degli arretrati e restituzione
 1
+
 Se il debitore della prestazione imponibile non ha operato, oppure ha operato in
 misura insufficiente la deduzione dell'imposta, è tenuto al pagamento degli arretrati
 più interessi. È fatto salvo il regresso del debitore nei confronti del contribuente.
@@ -656,19 +702,18 @@ LIG.
 3
 Per la distribuzione degli introiti fiscali alle due Chiese di Stato viene applicata la
 stessa chiave utilizzata per la ripartizione dell'imposta di culto.
-
-1)
-
-14
-
-CSC 720.000
-
-720.015
 Art. 45b *
 6. Quote delle Chiese
 1
 Per gli assoggettati all'imposta alla fonte secondo la tariffa A - C nonché F - P
 l'assegnazione alle Chiese avviene in ragione dell'appartenenza alle Chiese degli assoggettati all'imposta alla fonte.
+1)
+
+CSC 720.000
+
+15
+
+720.015
 Art. 46
 7. Istruzioni *
 1
@@ -702,9 +747,6 @@ La dichiarazione d'imposta può essere inoltrata anche in forma elettronica. Il 
 2
 …*
 
-15
-
-720.015
 4.3. RISCOSSIONE E GARANZIA
 Art. 49
 1. Riscossione delle imposte (art. 153 cpv. 1 lett. a LIG)
@@ -713,7 +755,12 @@ La prima rata dell'imposta sul reddito e sulla sostanza per il rispettivo anno f
 deve essere pagata a fine febbraio dell'anno successivo all'anno fiscale.
 2
 La seconda rata dell'imposta sul reddito e sulla sostanza per il rispettivo anno fisca le deve essere pagata a fine aprile dell'anno successivo all'anno fiscale.
+
+16
+
+720.015
 3
+
 La scadenza media dell'imposta sul reddito e sulla sostanza del rispettivo anno fi scale è il 31 marzo dell'anno successivo all'anno fiscale.
 4
 In caso di importi esigui l'Amministrazione delle imposte può rinunciare a emettere
@@ -748,24 +795,25 @@ prestazioni complementari all'assicurazione per la vecchiaia, i superstiti e l'i
 tassazione zero, se la sostanza determinante ammonta a meno di 25 000 franchi (persone sole), rispettivamente 40 000 franchi (coniugati). *
 2
 La sostanza determinante si compone dalla sostanza netta più la differenza tra il va lore fiscale degli immobili e il loro valore venale secondo l'ultima valutazione ufficiale. *
-1)
-2)
-
-16
-
-RS 831.30
-CSC 546.250
-
-720.015
 3
-
 Con la richiesta secondo il capoverso 1, il contribuente rinuncia a far valere il suo
 diritto all'imposta preventiva.
 
 4.4. AUTORITÀ
 Art. 52
+1)
+2)
+
 Amministrazione cantonale delle imposte (art. 104 cpv. 4 LIFD) *
+
+RS 831.30
+CSC 546.250
+
+17
+
+720.015
 1
+
 All'Amministrazione cantonale delle imposte compete:
 a) * la riscossione delle imposte alla fonte secondo LIFD 1)
 b) * …
@@ -799,14 +847,6 @@ Il comune deve tassare almeno 1000 casi per collaboratore comunale. *
 3
 In casi fondati su motivi specifici, l'Amministrazione delle imposte può autorizzare
 delle deroghe.
-
-1)
-
-RS 642.11
-
-17
-
-720.015
 Art. 55
 3. Possibilità di scelta (art. 170 cpv. 2 LIG)
 1
@@ -817,6 +857,14 @@ corrente per l'anno successivo. *
 2
 In casi fondati su motivi specifici, l'Amministrazione delle imposte può accordare
 una quota maggiore, purché non ne consegua una complicazione dei processi lavorativi.
+
+1)
+
+18
+
+RS 642.11
+
+720.015
 Art. 56
 4. Collaborazione alla tassazione (art. 170 cpv. 1 LIG)
 1
@@ -848,10 +896,6 @@ Per il rilevamento preliminare manuale il comune riceve 7 franchi per ogni caso.
 L'indennità non viene versata in aggiunta all'indennità per la tassazione.
 3
 Il rilevamento preliminare effettuato tramite codici a barre o scanner non viene indennizzato.
-
-18
-
-720.015
 Art. 59
 c) Tassazione da parte del comune (art. 171 cpv. 1 LIG)
 1
@@ -869,7 +913,12 @@ e)
 2
 La quota percentuale deve essere calcolata deducendo dal totale dei contribuenti
 coloro che esercitano un'attività lucrativa indipendente.
+
+19
+
+720.015
 3
+
 Qualora le indennità da versare secondo il capoverso 1 superino l'importo a disposizione secondo l'articolo 171 capoverso 1 LIG1) le aliquote ai sensi del capoverso 1
 devono essere ridotte proporzionalmente.
 4
@@ -899,14 +948,6 @@ Per la tassazione delle persone fisiche tassate secondo il dispendio i comuni pa
 3
 Per la scansione e l'archiviazione elettronica degli atti fiscali da parte dell'Amministrazione cantonale delle imposte i comuni versano un indennizzo pari a 2 franchi
 per ciascun contribuente. *
-
-1)
-
-CSC 720.000
-
-19
-
-720.015
 Art. 61
 
 2. Imposta sugli utili da sostanza immobiliare (art. 30 cpv. 1 LImpCC)
@@ -918,7 +959,17 @@ per caso di 90 franchi.
 La forfettaria per caso deve essere pagata anche in caso di una tassazione zero e di
 una sostituzione di beni.
 3
-Un pagamento degli arretrati ai sensi dell'articolo 52 capoverso 2 LIG1) non da diritto a un indennizzo.
+Un pagamento degli arretrati ai sensi dell'articolo 52 capoverso 2 LIG2) non da diritto a un indennizzo.
+
+1)
+2)
+
+20
+
+CSC 720.000
+CSC 720.000
+
+720.015
 Art. 61a *
 3. Imposta alla fonte (art. 165a cpv. 1 lett. f LIG)
 1
@@ -935,7 +986,7 @@ Per la tassazione, la riscossione e il conteggio dell'imposta sugli utili e sul 
 per i comuni nonché dell'imposta di culto, l'Amministrazione cantonale delle imposte riscuote una tassa pari al 2 per cento delle imposte riscosse.
 
 5. Imposta preventiva, computo globale d'imposta, rimborso e
-computo della trattenuta supplementare d'imposta USA2)
+computo della trattenuta supplementare d'imposta USA1)
 Art. 62
 
 1. Rimborso
@@ -948,20 +999,7 @@ b) Decisione
 1
 L'Amministrazione cantonale delle imposte esamina le domande di rimborso ad
 essa pervenute, analizza i fatti, adotta tutte le misure necessarie per il calcolo corret to del diritto di rimborso e prende una decisione.
-
-1)
-2)
-
-20
-
-CSC 720.000
-Cfr. art. 73 cpv. 1 LIP (RS 642.21), art. 15 e segg. dell'ordinanza sul computo globale
-d'imposta (RS 672.201), nonché art. 11 e segg. dell'ordinanza concernente la convenzione
-svizzero-americana di doppia imposizione (RS 672.933.61)
-
-720.015
 2
-
 Nel caso dell'imposta preventiva, l'Amministrazione cantonale delle imposte può
 effettuare un rimborso provvisorio. La relativa decisione non deve essere motivata e
 non è impugnabile.
@@ -971,6 +1009,16 @@ Art. 64
 Il rimborso degli importi computabili (computo globale d'imposta), nonché della
 trattenuta supplementare d'imposta USA avviene in base alla legge cantonale sulle
 imposte.
+
+1)
+
+Cfr. art. 73 cpv. 1 LIP (RS 642.21), art. 15 e segg. dell'ordinanza sul computo globale
+d'imposta (RS 672.201), nonché art. 11 e segg. dell'ordinanza concernente la convenzione
+svizzero-americana di doppia imposizione (RS 672.933.61)
+
+21
+
+720.015
 Art. 65
 3. Addebito al Cantone e ai comuni
 1
@@ -1008,13 +1056,6 @@ b) Imposta comunale sugli utili da sostanza immobiliare
 La tassazione e la riscossione dell'imposta comunale sugli utili da sostanza immobiliare la cui fattispecie causante l'imposizione è avvenuta prima del 1° gennaio
 2009 avvengono da parte del comune competente. Lo stesso vale per decisioni su
 opposizione, su ricorso e altre decisioni.
-1)
-
-RS 672.201
-
-21
-
-720.015
 Art. 69b *
 c) Imposta sugli immobili (art. 19 cpv. 1 LImpCC)
 1
@@ -1023,14 +1064,22 @@ Art. 70
 2. Entrata in vigore
 1
 Le presenti disposizioni esecutive entrano in vigore il 1° gennaio 2008.
-2
-Con l'entrata in vigore delle presenti disposizioni esecutive vengono abrogate le di sposizioni esecutive del 13 febbraio 20011) fatto salvo l'articolo 69.
-
 1)
 
 22
 
+RS 672.201
+
+720.015
+2
+
+Con l'entrata in vigore delle presenti disposizioni esecutive vengono abrogate le di sposizioni esecutive del 13 febbraio 20011) fatto salvo l'articolo 69.
+
+1)
+
 AGS 2001 nel FUC 2001, 914 e modifiche giusta registro AGS
+
+23
 
 720.015
 
@@ -1098,6 +1147,8 @@ Decisione
 15.10.2013
 15.10.2013
 
+24
+
 Entrata in vigore
 01.01.2008
 01.01.2010
@@ -1290,8 +1341,6 @@ introduzione
 Rimando AGS
 -
 
-23
-
 720.015
 Decisione
 15.10.2013
@@ -1327,8 +1376,18 @@ Decisione
 15.02.2016
 15.02.2016
 26.09.2017
-
-24
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
 
 Entrata in vigore
 01.01.2014
@@ -1364,6 +1423,18 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Elemento
 Art. 61a
@@ -1399,6 +1470,18 @@ Art. 61b
 Allegato 1
 Allegato 2
 Art. 51 cpv. 2
+Art. 1a
+Art. 2
+Art. 10b
+Art. 11
+Art. 11a
+Art. 12
+Art. 15
+Art. 16
+Art. 18
+Art. 19
+Art. 23a
+Art. 24
 
 Cambiamento
 introduzione
@@ -1434,6 +1517,18 @@ introduzione
 introduzione
 introduzione
 modifica
+introduzione
+modifica titolo
+introduzione
+modifica titolo
+modifica titolo
+modifica titolo
+modifica titolo
+modifica titolo
+modifica titolo
+modifica titolo
+introduzione
+modifica titolo
 
 Rimando AGS
 2014-019
@@ -1468,26 +1563,52 @@ Rimando AGS
 2016-002
 2016-002
 2017-035
+2018-019
+2018-019
+2018-019
+2018-019
+2018-019
+2018-019
+2018-019
+2018-019
+2018-019
+2018-019
+2018-019
+2018-019
+
+25
 
 720.015
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 1a
+Art. 2
 Art. 2a
 Art. 4
 Art. 10
 Art. 10a
+Art. 10b
+Art. 11
 Art. 11
 Art. 11a
+Art. 11a
+Art. 12
 Art. 12
 Art. 15
+Art. 15
+Art. 16
 Art. 16
 Art. 18
 Art. 18
+Art. 18
+Art. 19
 Art. 19
 Art. 19 cpv. 1
 Art. 20
+Art. 23a
+Art. 24
 Art. 24
 Art. 24a
 Titolo 3.1.
@@ -1522,6 +1643,228 @@ Art. 45 cpv. 2
 Art. 45 cpv. 3
 Art. 45 cpv. 4
 Art. 45 cpv. 5
+
+26
+
+Decisione
+27.11.2007
+11.12.2018
+11.12.2018
+23.09.2014
+01.03.2011
+15.10.2013
+15.02.2016
+11.12.2018
+15.02.2016
+11.12.2018
+15.02.2016
+11.12.2018
+15.02.2016
+11.12.2018
+15.02.2016
+11.12.2018
+15.02.2016
+11.12.2018
+18.12.2012
+15.02.2016
+11.12.2018
+15.02.2016
+11.12.2018
+15.02.2016
+15.10.2013
+11.12.2018
+22.12.2009
+11.12.2018
+01.03.2011
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.02.2016
+15.02.2016
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+18.12.2012
+15.02.2016
+18.12.2012
+01.03.2011
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+
+Entrata in vigore
+01.01.2008
+01.01.2019
+01.01.2019
+01.01.2016
+01.01.2011
+01.01.2014
+01.01.2016
+01.01.2019
+01.01.2016
+01.01.2019
+01.01.2016
+01.01.2019
+01.01.2016
+01.01.2019
+01.01.2016
+01.01.2019
+01.01.2016
+01.01.2019
+01.01.2013
+01.01.2016
+01.01.2019
+01.01.2016
+01.01.2019
+01.01.2016
+01.01.2014
+01.01.2019
+01.01.2010
+01.01.2019
+01.01.2011
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2016
+01.01.2016
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2013
+01.01.2016
+01.01.2013
+01.01.2011
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+
+Cambiamento
+prima versione
+introduzione
+modifica titolo
+introduzione
+abrogazione
+revisione totale
+introduzione
+introduzione
+modifica titolo
+modifica titolo
+introduzione
+modifica titolo
+modifica titolo
+modifica titolo
+modifica titolo
+modifica titolo
+modifica titolo
+modifica titolo
+revisione totale
+modifica titolo
+modifica titolo
+modifica titolo
+modifica titolo
+modifica
+abrogazione
+introduzione
+modifica titolo
+modifica titolo
+abrogazione
+modifica
+modifica
+modifica
+modifica
+introduzione
+modifica
+modifica
+introduzione
+modifica titolo
+modifica titolo
+modifica titolo
+modifica titolo
+modifica
+modifica
+abrogazione
+modifica
+modifica
+modifica
+revisione totale
+modifica
+abrogazione
+modifica
+introduzione
+introduzione
+revisione totale
+modifica
+modifica titolo
+modifica
+modifica
+introduzione
+introduzione
+introduzione
+
+Rimando AGS
+2018-019
+2018-019
+2014-019
+2016-002
+2018-019
+2016-002
+2018-019
+2016-002
+2018-019
+2016-002
+2018-019
+2016-002
+2018-019
+2016-002
+2018-019
+2016-002
+2018-019
+2016-002
+2018-019
+2016-002
+2018-019
+2018-019
+2016-002
+2016-002
+2016-002
+-
+
+720.015
+Elemento
 Art. 45 cpv. 5
 Art. 45a
 Art. 45a
@@ -1534,221 +1877,6 @@ Art. 48a cpv. 1
 Art. 48a cpv. 2
 Art. 49a
 Art. 49b
-
-Decisione
-27.11.2007
-23.09.2014
-01.03.2011
-15.10.2013
-15.02.2016
-15.02.2016
-15.02.2016
-15.02.2016
-15.02.2016
-15.02.2016
-18.12.2012
-15.02.2016
-15.02.2016
-15.02.2016
-15.10.2013
-22.12.2009
-01.03.2011
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.02.2016
-15.02.2016
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-18.12.2012
-15.02.2016
-18.12.2012
-01.03.2011
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.02.2016
-15.10.2013
-15.02.2016
-15.10.2013
-15.10.2013
-15.02.2016
-18.12.2012
-18.12.2012
-15.02.2016
-15.02.2016
-18.12.2012
-18.12.2012
-
-Entrata in vigore
-01.01.2008
-01.01.2016
-01.01.2011
-01.01.2014
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2013
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2014
-01.01.2010
-01.01.2011
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2016
-01.01.2016
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2013
-01.01.2016
-01.01.2013
-01.01.2011
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2016
-01.01.2014
-01.01.2016
-01.01.2014
-01.01.2014
-01.01.2016
-01.01.2013
-01.01.2013
-01.01.2016
-01.01.2016
-01.01.2013
-01.01.2013
-
-Cambiamento
-prima versione
-introduzione
-abrogazione
-revisione totale
-introduzione
-modifica titolo
-introduzione
-modifica titolo
-modifica titolo
-modifica titolo
-revisione totale
-modifica titolo
-modifica titolo
-modifica
-abrogazione
-modifica titolo
-abrogazione
-modifica
-modifica
-modifica
-modifica
-introduzione
-modifica
-modifica
-introduzione
-modifica titolo
-modifica titolo
-modifica titolo
-modifica titolo
-modifica
-modifica
-abrogazione
-modifica
-modifica
-modifica
-revisione totale
-modifica
-abrogazione
-modifica
-introduzione
-introduzione
-revisione totale
-modifica
-modifica titolo
-modifica
-modifica
-introduzione
-introduzione
-introduzione
-abrogazione
-introduzione
-modifica titolo
-introduzione
-modifica titolo
-introduzione
-modifica titolo
-introduzione
-modifica
-abrogazione
-introduzione
-introduzione
-
-Rimando AGS
-2014-019
-2016-002
-2016-002
-2016-002
-2016-002
-2016-002
-2016-002
-2016-002
-2016-002
-2016-002
-2016-002
-2016-002
-2016-002
-2016-002
-2016-002
-2016-002
-2016-002
-2016-002
--
-
-25
-
-720.015
-Elemento
 Art. 50
 Art. 50 cpv. 2
 Art. 51
@@ -1783,9 +1911,19 @@ Art. 69b
 Allegato 1
 Allegato 2
 
-26
-
 Decisione
+15.02.2016
+15.10.2013
+15.02.2016
+15.10.2013
+15.10.2013
+15.02.2016
+18.12.2012
+18.12.2012
+15.02.2016
+15.02.2016
+18.12.2012
+18.12.2012
 18.12.2012
 15.02.2016
 18.12.2012
@@ -1821,6 +1959,18 @@ Decisione
 15.02.2016
 
 Entrata in vigore
+01.01.2016
+01.01.2014
+01.01.2016
+01.01.2014
+01.01.2014
+01.01.2016
+01.01.2013
+01.01.2013
+01.01.2016
+01.01.2016
+01.01.2013
+01.01.2013
 01.01.2013
 01.07.2016
 01.01.2013
@@ -1856,6 +2006,18 @@ Entrata in vigore
 01.01.2016
 
 Cambiamento
+abrogazione
+introduzione
+modifica titolo
+introduzione
+modifica titolo
+introduzione
+modifica titolo
+introduzione
+modifica
+abrogazione
+introduzione
+introduzione
 modifica titolo
 modifica
 modifica titolo
@@ -1892,6 +2054,11 @@ introduzione
 
 Rimando AGS
 2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
 2017-035
 2016-002
 2016-002
@@ -1905,6 +2072,8 @@ Rimando AGS
 2016-002
 2016-002
 2016-002
+
+27
 
 720.015-A1
 
