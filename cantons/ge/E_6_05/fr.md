@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 05"
 title: "Loi sur le notariat"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/178113/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/178114/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31674"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ Art. 4 Incompatibilités
 1 Les fonctions de notaire sont incompatibles avec celles de conseiller d’Etat, d’avocat, d’agent d’affaires, d’huissier judiciaire, de magistrat titulaire ou suppléant du pouvoir judiciaire
 (sauf avec celles de juge de paix suppléant) et de fonctionnaire public salarié, à l’exception de l’exercice de l’enseignement juridique. Pendant tout le temps qu'un notaire revêt une de
 ces fonctions, il est privé de l'exercice du notariat jusqu'au moment où il cesse d'exercer la fonction déclarée incompatible, et la garde de ses minutes est provisoirement confiée à un
-autre notaire désigné par le département de la sécurité(18) (ci‑après : département). (10)
+autre notaire désigné par le département de la sécurité(19) (ci‑après : département). (10)
 2 Il est interdit aux notaires :
 a) d’exercer soit par eux-mêmes, soit par personnes interposées, aucun commerce ou industrie et aucun emploi salarié (sauf le cas de collaborateurs d’autres notaires), à
 l’exception de l’enseignement juridique;
@@ -153,9 +153,7 @@ dépôt lui a été confié; dès que le décès d’un testateur vient à sa co
 successoral, et remplir les formalités prévues par la présente loi.
 
 Chapitre IV Dispositions fiscales
-Art. 32 Timbre
-Les actes notariés doivent être écrits sur papier timbré ou timbrés à l’extraordinaire dans les 3 jours de leur date, exception faite pour les testaments et les pactes successoraux, qui
-peuvent ne l’être qu’au moment de leur enregistrement, et pour les actes que la loi dispense du timbre.
+Art. 32(18)
 Art. 33 Présentation à l’enregistrement
 Les actes notariés soumis à l’enregistrement doivent être présentés au receveur dans les 10 jours de leur date, exception faite pour les testaments et pactes successoraux qui, dans la
 règle, ne sont enregistrés qu’après le décès du testateur, et pour les inventaires, qui peuvent être enregistrés dans le délai de 3 mois.
@@ -177,8 +175,8 @@ Commission en matière d’émoluments et d’honoraires
 3 Tout différend relatif aux émoluments et honoraires peut faire l’objet, sur requête de la partie la plus diligente, d’une tentative de règlement amiable et d’un préavis par une
 commission. (13)
 4 Cette commission, dont le secrétariat est assuré par le département, est composée de 3 membres de formation juridique, dont un notaire, et de 3 suppléants répondant aux qualités
-
 du membre qu’ils suppléent, nommés par le Conseil d’Etat pour une période de 6 ans, après consultation des organisations professionnelles de notaires.(13)
+
 5 La commission siège à huis clos et sans frais. Ses membres sont soumis au secret de fonction. Si nécessaire, le Conseil d’Etat fixe par voie réglementaire les autres modalités de
 fonctionnement de la commission.(13)
 Art. 37 Dépôt préalable
@@ -258,8 +256,8 @@ notaires du canton. Sont désignés en même temps 7 suppléants, nommés de la 
 président.
 3 La commission siège à huis clos. (11)
 4 Lorsqu’elle formule un préavis, la commission de surveillance se prononce au sujet de l’opportunité ou non de la publication des décisions du département dans la Feuille d’avis
-
 officielle.
+
 Art. 52(3) Saisine de la commission
 1 La commission de surveillance est convoquée par le département lorsque celui-ci a des raisons de craindre qu'un notaire a manqué à ses obligations, notamment suite à une
 dénonciation émanant d'un lésé, d'une autorité judiciaire ou administrative, d'un membre de la commission de surveillance ou de la Chambre des notaires. Son instruction peut
@@ -344,6 +342,7 @@ Entrée en vigueur
 11.10.2012
 04.03.2013
 15.05.2014
+27.04.2018
 04.09.2018
 
 31.08.2010
@@ -353,6 +352,7 @@ Entrée en vigueur
 01.01.2013
 04.03.2013
 15.05.2014
+01.01.2019
 04.09.2018
 
 Modifications :
@@ -374,4 +374,5 @@ n.t. : 4/1 phr. 2, 29, 39, 42, 44, 47/1, 48, 49/1, 51, 52/1, 57, 58
 15. n.t. : 40
 16. n.t. : rectification selon 7C/1, B 2 05 (30)
 17. n.t. : rectification selon 7C/1, B 2 05 (4/1)
-18. n.t. : rectification selon 7C/1, B 2 05 (4/1)
+18. a. : 32
+19. n.t. : rectification selon 7C/1, B 2 05 (4/1)
