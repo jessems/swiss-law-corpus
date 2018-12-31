@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "543.12"
 title: "Verordnung über den Swisslos-Fonds"
 lang: "de"
-version: "2014-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/543.12/versions/2424/show_as_json"
+version: "2019-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/543.12/versions/2425/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2197"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Swisslos-Fonds
 
-Vom 29.03.2011 (Stand 01.01.2014)
+Vom 29.03.2011 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -23,7 +23,7 @@ beschliesst:
 
 ###### § 1 \* Zuweisung der Swisslos-Mittel
 
-<sup>1</sup> Dem Swisslos-Fonds werden in den Jahren 2014 bis 2018 71 % des dem Kanton zufallenden Anteils am Reingewinn der Swisslos Interkantonalen Landeslotterie zugewiesen.
+<sup>1</sup> Dem Swisslos-Fonds werden in den Jahren 2019–2020 70 % des dem Kanton zufallenden Anteils am Reingewinn der Swisslos Interkantonale Landeslotterie zugewiesen. \*
 
 ###### § 2 Grundsätze für die Verwendung der Swisslos-Fondsgelder
 
@@ -178,6 +178,7 @@ GS 37.0469
 | 05.02.2013 | 01.03.2013 | § 8 Abs. 1 | geändert | GS 38.58 |
 | 05.02.2013 | 01.03.2013 | § 8 Abs. 1 | geändert | GS 38.58 |
 | 24.06.2014 | 01.01.2014 | § 1 | totalrevidiert | GS 2014.066 |
+| 28.08.2018 | 01.01.2019 | § 1 Abs. 1 | geändert | GS 2018.093 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -185,6 +186,7 @@ GS 37.0469
 |---|---|---|---|---|
 | Erlass | 29.03.2011 | 01.05.2011 | Erstfassung | GS 37.0469 |
 | § 1 | 24.06.2014 | 01.01.2014 | totalrevidiert | GS 2014.066 |
+| § 1 Abs. 1 | 28.08.2018 | 01.01.2019 | geändert | GS 2018.093 |
 | § 2 Abs. 1 | 05.02.2013 | 01.03.2013 | geändert | GS 38.58 |
 | § 2 Abs. 7 | 05.02.2013 | 01.03.2013 | eingefügt | GS 38.58 |
 | § 2 Abs. 8 | 05.02.2013 | 01.03.2013 | eingefügt | GS 38.58 |
