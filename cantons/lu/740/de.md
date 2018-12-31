@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "740"
 title: "Gesetz über den Feuerschutz"
 lang: "de"
-version: "2013-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/740/versions/2429/show_as_json"
+version: "2019-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/740/versions/3331/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11350"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Feuerschutz
 
 (FSG)
 
-vom 05.11.1957 (Stand 01.06.2013)
+vom 05.11.1957 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -518,7 +518,7 @@ beschliesst:
 
 ###### § 104 \* Ersatzabgabe
 
-<sup>1</sup> Feuerwehrpflichtige, die nicht Feuerwehrdienst leisten, haben in der Wohnsitzgemeinde eine jährliche Feuerwehrersatzabgabe zu entrichten, die höchstens 400 Franken, unabhängig vom Einkommen jedoch mindestens 30 Franken beträgt.
+<sup>1</sup> Feuerwehrpflichtige, die nicht Feuerwehrdienst leisten, haben in der Wohnsitzgemeinde eine jährliche Feuerwehrersatzabgabe zu entrichten, die höchstens 500 Franken, unabhängig vom Einkommen jedoch mindestens 50 Franken beträgt. \*
 
 <sup>2</sup> Wer während des Jahres vom Feuerwehrdienst befreit wird, schuldet die Ersatzabgabe ab dem folgenden Jahr.
 
@@ -526,25 +526,33 @@ beschliesst:
 
 ###### § 105 \* Bemessung der Ersatzabgabe
 
-<sup>1</sup> Die Ersatzabgabe wird von der Gemeinde veranlagt. Sie beträgt im Rahmen der Mindest- und Höchstbeträge gemäss § 104 Absatz 1 drei Promille von dem im Kanton Luzern steuerbaren Einkommen. Die Abgabe von in ungetrennter Ehe oder in ungetrennter eingetragener Partnerschaft lebenden Personen wird aufgrund des gemeinsamen Einkommens einmal erhoben. \*
+<sup>1</sup> Die Ersatzabgabe wird von der Gemeinde veranlagt. Sie beträgt im Rahmen der Mindest- und Höchstbeträge gemäss § 104 Absatz 1 zwischen 1,5 und 6 Promille des im Kanton Luzern steuerbaren Einkommens. Die Abgabe von in ungetrennter Ehe oder in ungetrennter eingetragener Partnerschaft lebenden Personen wird aufgrund des gemeinsamen Einkommens einmal erhoben. \*
 
 <sup>2</sup> Leistet eine in ungetrennter Ehe oder in ungetrennter eingetragener Partnerschaft lebende Person Feuerwehrdienst oder ist sie nicht feuerwehrpflichtig, beträgt die Ersatzabgabe ein Drittel der ordentlichen Ansätze. \*
 
-<sup>3</sup> Die Ansätze gemäss den Absätzen 1 und 2 können von der Einwohnergemeinde um höchstens die Hälfte erhöht oder herabgesetzt werden. Für die Herabsetzung ist die Genehmigung des Regierungsrates erforderlich.
+<sup>3</sup> Die Einwohnergemeinde legt den Ansatz gemäss Absatz 1 fest. \*
 
 <sup>4</sup> Ergänzend sind die Vorschriften des Steuergesetzes über die Staatssteuern sinngemäss anzuwenden. \*
 
 <sup>5</sup> Der Ertrag aus der Ersatzabgabe ist für das Feuerwehr- und Löschwesen zu verwenden.
 
+###### § 105a \* Ersatzabgabe quellensteuerpflichtiger Personen
+
+<sup>1</sup> Quellensteuerpflichtigen natürlichen Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton Luzern wird als Ersatzabgabe an der Quelle eine Pauschale in der Höhe von 100 Franken pro Jahr abgezogen. Personen, die nachträglich ordentlich veranlagt werden, entrichten die Ersatzabgabe nach den §§ 104 und 105. Die an der Quelle erhobene Ersatzabgabe wird angerechnet.
+
+<sup>2</sup> Ist die Person mit dem vorgenommenen Abzug der Ersatzabgabe an der Quelle nicht einverstanden, kann sie unter Verwirkungsfolge bis Ende März des folgenden Kalenderjahres bei der Gemeinde eine ordentliche Veranlagung der Ersatzabgabe verlangen. Hat die Gemeinde Kenntnis von einer fehlenden Abgabepflicht, erstattet sie die an der Quelle erhobene Ersatzabgabe im folgenden Kalenderjahr von Amtes wegen zurück.
+
+<sup>3</sup> Im Übrigen gelten die Bestimmungen des Steuergesetzes[^10] sinngemäss.
+
 ###### § 106 \* Befreiung von der Ersatzabgabe
 
-<sup>1</sup> Von der Ersatzabgabe ist befreit, wer wegen einer erheblichen körperlichen, geistigen oder psychischen Behinderung als dienstuntauglich gilt und im Ersatzjahr ein im Kanton Luzern steuerbares Jahreseinkommen von unter 60 000 Franken erzielt.
+<sup>1</sup> Von der Ersatzabgabe ist befreit, wer wegen einer erheblichen körperlichen, geistigen oder psychischen Behinderung als dienstuntauglich gilt und im Ersatzjahr ein im Kanton Luzern steuerbares Jahreseinkommen von unter 60 000 Franken erzielt. Bei quellensteuerpflichtigen Personen wird das massgebende steuerbare Jahreseinkommen aufgrund einer nachträglichen ordentlichen Veranlagung ermittelt. \*
 
 <sup>2</sup> Die Gemeinden können in ihren Feuerwehrreglementen aus dem aktiven Dienst ausgeschiedene Feuerwehrleute nach mindestens fünfzehn Dienstjahren von der Leistung einer Ersatzabgabe ganz oder teilweise befreien.
 
 <sup>3</sup> Die Befreiung von der Ersatzabgabe erfolgt auf Gesuch hin. Das Gesuch um Befreiung von der Ersatzabgabe ist schriftlich und begründet bei der Veranlagungsbehörde einzureichen. Allfällige Beweismittel sind dem Gesuch beizulegen.
 
-<sup>4</sup> Zu befreiende Personen haben auf Verlangen der Veranlagungsbehörde alle Stellen und Personen, namentlich die IV-Stelle Luzern und die im Kanton Luzern ansässigen Träger der obligatorischen Unfallversicherung nach dem Bundesgesetz über die Unfallversicherung vom 20. März 1981[^10], im Einzelfall schriftlich zu denjenigen Auskünften zu ermächtigen, welche für die Abklärung der Befreiung von der Ersatzabgabe erforderlich sind.
+<sup>4</sup> Zu befreiende Personen haben auf Verlangen der Veranlagungsbehörde alle Stellen und Personen, namentlich die IV-Stelle Luzern und die im Kanton Luzern ansässigen Träger der obligatorischen Unfallversicherung nach dem Bundesgesetz über die Unfallversicherung vom 20. März 1981[^11], im Einzelfall schriftlich zu denjenigen Auskünften zu ermächtigen, welche für die Abklärung der Befreiung von der Ersatzabgabe erforderlich sind.
 
 <sup>5</sup> Werden die erforderlichen Beweismittel nach Absatz 3 nicht eingereicht oder die erforderlichen Ermächtigungen nach Absatz 4 nicht erteilt, ist der Anspruch auf Befreiung von der Ersatzabgabe verwirkt. Die Veranlagungsbehörde hat auf die eintretende Verwirkung des Anspruchs hinzuweisen.
 
@@ -552,7 +560,7 @@ beschliesst:
 
 <sup>1</sup> Gegen die Veranlagung der Ersatzabgabe kann der Ersatzpflichtige innert 30 Tagen seit Zustellung der Veranlagungsverfügung beim Gemeinderat Einsprache erheben. \*
 
-<sup>2</sup> Gegen den Einspracheentscheid des Gemeinderates ist innert 30 Tagen seit Zustellung des Entscheids die Verwaltungsgerichtsbeschwerde zulässig. Dem Kantonsgericht[^11] steht auch die Ermessenskontrolle zu. \*
+<sup>2</sup> Gegen den Einspracheentscheid des Gemeinderates ist innert 30 Tagen seit Zustellung des Entscheids die Verwaltungsgerichtsbeschwerde zulässig. Dem Kantonsgericht[^12] steht auch die Ermessenskontrolle zu. \*
 
 ###### § 108 \* Besoldung
 
@@ -652,17 +660,17 @@ beschliesst:
 
 ###### § 127 Vollstreckbarkeit
 
-<sup>1</sup> Die auf Grund dieses Gesetzes über Bussen, Kosten, Gebühren und andere Geldleistungen getroffenen rechtskräftigen Verfügungen und Entscheide stehen vollstreckbaren gerichtlichen Urteilen im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs[^12] gleich.
+<sup>1</sup> Die auf Grund dieses Gesetzes über Bussen, Kosten, Gebühren und andere Geldleistungen getroffenen rechtskräftigen Verfügungen und Entscheide stehen vollstreckbaren gerichtlichen Urteilen im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs[^13] gleich.
 
 # 12 Übergangs- und Schlussbestimmungen
 
 ###### § 128 Inkrafttreten
 
-<sup>1</sup> Das Gesetz tritt am 1. Januar 1958 in Kraft.[^13]
+<sup>1</sup> Das Gesetz tritt am 1. Januar 1958 in Kraft.[^14]
 
 ###### § 129 Aufhebung von Gesetz und Erlassen
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden das Gesetz betreffend die Feuerpolizei vom 4. Dezember 1903[^14] sowie die §§ 8, 13 und 18–41 des Baugesetzes des Kantons Luzern vom 25. Mai 1931[^15] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden das Gesetz betreffend die Feuerpolizei vom 4. Dezember 1903[^15] sowie die §§ 8, 13 und 18–41 des Baugesetzes des Kantons Luzern vom 25. Mai 1931[^16] aufgehoben.
 
 ###### § 130 Vollzug
 
@@ -776,11 +784,16 @@ G XV 328
 | § 102 Abs. 2 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
 | § 103 | 20.10.1992 | 01.01.1993 | geändert | G 1993 8 |
 | § 104 | 20.10.1992 | 01.01.1993 | geändert | G 1993 8 |
+| § 104 Abs. 1 | 10.09.2018 | 01.01.2019 | geändert | G 2018-062 |
 | § 105 | 20.10.1992 | 01.01.1993 | geändert | G 1993 8 |
 | § 105 Abs. 1 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
+| § 105 Abs. 1 | 10.09.2018 | 01.01.2019 | geändert | G 2018-062 |
 | § 105 Abs. 2 | 11.09.2006 | 01.01.2007 | geändert | G 2006 316 |
+| § 105 Abs. 3 | 10.09.2018 | 01.01.2019 | geändert | G 2018-062 |
 | § 105 Abs. 4 | 22.11.1999 | 01.01.2001 | geändert | G 2000 1 |
+| § 105a | 10.09.2018 | 01.01.2019 | eingefügt | G 2018-062 |
 | § 106 | 13.02.2006 | 01.07.2006 | geändert | G 2006 156 |
+| § 106 Abs. 1 | 10.09.2018 | 01.01.2019 | geändert | G 2018-062 |
 | § 107 Abs. 1 | 04.12.1984 | 01.01.1985 | geändert | G 1985 1 |
 | § 107 Abs. 2 | 20.10.1992 | 01.01.1993 | geändert | G 1993 8 |
 | § 108 | 20.10.1992 | 01.01.1993 | geändert | G 1993 8 |
@@ -933,6 +946,11 @@ G XV 328
 | 19.06.2007 | 01.01.2008 | § 117 Abs. 4 | eingefügt | G 2007 271 |
 | 16.06.2008 | 01.01.2009 | § 84 | aufgehoben | G 2008 333 |
 | 16.06.2008 | 01.01.2009 | § 123 | geändert | G 2008 333 |
+| 10.09.2018 | 01.01.2019 | § 104 Abs. 1 | geändert | G 2018-062 |
+| 10.09.2018 | 01.01.2019 | § 105 Abs. 1 | geändert | G 2018-062 |
+| 10.09.2018 | 01.01.2019 | § 105 Abs. 3 | geändert | G 2018-062 |
+| 10.09.2018 | 01.01.2019 | § 105a | eingefügt | G 2018-062 |
+| 10.09.2018 | 01.01.2019 | § 106 Abs. 1 | geändert | G 2018-062 |
 
 [^1]: GR 1956 102
 [^2]: vgl. http://bsvonline.vkf.ch
@@ -943,9 +961,10 @@ G XV 328
 [^7]: Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973, wurde der Ausdruck «Beschwerden» in der Marginalie und im Text durch «Beanstandungen» und «über Beanstandungen» ersetzt.
 [^8]: Gemäss § 45 des Gebäudeversicherungsgesetzes vom 29. Juni 1976, in Kraft seit dem 1. Januar 1977, wurde der Ausdruck «Verwaltung der Brandversicherungsanstalt» durch «Direktion der Gebäudeversicherung» ersetzt.
 [^9]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^10]: SR 832.20
-[^11]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
-[^12]: SR 281.1
-[^13]: Das Gesetz über den Feuerschutz wurde am 9. November 1957 (K 1957 1225) veröffentlicht. Die Referendumsfrist lief am 19. Dezember 1957 unbenützt ab (K 1957 1422).
-[^14]: G VIII 380
-[^15]: G XI 296
+[^10]: SRL Nr. 620
+[^11]: SR 832.20
+[^12]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+[^13]: SR 281.1
+[^14]: Das Gesetz über den Feuerschutz wurde am 9. November 1957 (K 1957 1225) veröffentlicht. Die Referendumsfrist lief am 19. Dezember 1957 unbenützt ab (K 1957 1422).
+[^15]: G VIII 380
+[^16]: G XI 296
