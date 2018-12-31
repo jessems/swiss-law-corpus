@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.611"
 title: "Verordnung des Regierungsrates zum Gesetz über Beitragsleistungen an die Schulgemeinden"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.611/versions/1478/show_as_json"
+version: "2019-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.611/versions/1570/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17853"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Regierungsrates zum Gesetz über Beitragsleistungen an die Schulg
 
 (Beitragsverordnung)
 
-vom 28.09.2010 (Stand 01.01.2018)
+vom 28.09.2010 (Stand 01.01.2019)
 
 # 1. Beiträge an den Besoldungsaufwand
 
@@ -180,6 +180,7 @@ ABl. 39/2010
 | § 2 Abs. 1, 3. | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
 | § 2 Abs. 2 | 20.12.2011 | 01.01.2012 | geändert | 51/2011 |
 | § 2 Abs. 2, 2. | 06.12.2016 | 01.01.2017 | geändert | 49/2016 |
+| § 2 Abs. 2, 2. | 11.12.2018 | 01.01.2019 | geändert | 50/2018 |
 | § 2 Abs. 2, 3. | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
 | § 3 Abs. 3 | 18.12.2012 | 01.01.2013 | geändert | 51/2012 |
 | § 4 Abs. 1 | 12.12.2017 | 01.01.2018 | geändert | 50/2017 |
