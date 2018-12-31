@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "834.410"
 title: "Verordnung über die Krankenversicherung im Kanton Basel-Stadt"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/11638/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/11647/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2997"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Krankenversicherung: Verordnung
 834.410
 
 Verordnung über die Krankenversicherung im Kanton BaselStadt (KVO)
-Vom 25. November 2008 (Stand 1. Juli 2018)
+Vom 25. November 2008 (Stand 1. Januar 2019)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz über die Krankenversicherung im Kanton
 Basel-Stadt (GKV) vom 15. November 1989 1), auf § 8 des Spitalgesetzes vom 26. März 1981 2), auf das Gesetz über die Harmonisierung und
@@ -174,7 +174,9 @@ Förderung ambulanter Untersuchungen und Behandlungen
 Der Regierungsrat bezeichnet elektive Untersuchungen und Behandlungen, welche ambulant in der Regel wirksamer, zweckmässiger
 oder wirtschaftlicher durchgeführt werden können als stationär (Anhang 3).
 2
-Der Kanton beteiligt sich an den Kosten der stationären Durchführung von Untersuchungen und Behandlungen nach Absatz 1 bei erwachsenen Patientinnen und Patienten nur, wenn besondere Umstände eine stationäre Durchführung erfordern. Besondere Umstände liegen insbesondere vor, wenn die Patientin oder der Patient:
+Der Kanton beteiligt sich an den Kosten der stationären Durchführung von Untersuchungen und Behandlungen nach Abs. 1 bei Patientinnen und Patienten nur, wenn besondere Umstände eine stationäre
+Durchführung erfordern. Besondere Umstände liegen insbesondere
+vor, wenn die Patientin oder der Patient: 13)
 a)
 besonders schwer erkrankt ist;
 b)
@@ -183,16 +185,20 @@ c)
 einer besonderen Behandlung oder Betreuung bedarf;
 d)
 unter besonderen sozialen Umständen lebt.
-3
-Das Spital dokumentiert die besonderen Umstände zuhanden des
-Gesundheitsdepartements. Dieses kann Ausnahmen von der Dokumentationspflicht vorsehen.
-4
-Das Gesundheitsdepartement kann jederzeit Einsicht in die Patientenunterlagen nehmen.
+2bis
+Besondere Umstände liegen aufgrund des Alters bei Patientinnen
+oder Patienten, die das 18. Lebensjahr noch nicht oder das
+75. Lebensjahr bereits vollendet haben, bei folgenden Untersuchungen und Behandlungen vor: 14)
+a)
+Katarakt;
 1
 
-12)
-
 Eingefügt am 17. April 2018, in Kraft seit 1. Juli 2018 (KB 28.04.2018)
+Fassung vom 22. Januar 2019, in Kraft seit 1. Januar 2019 (KB 26.01.2019)
+14)
+Eingefügt am 22. Januar 2019, in Kraft seit 1. Januar 2019 (KB 26.01.2019)
+12)
+13)
 
 3
 
@@ -200,6 +206,21 @@ Eingefügt am 17. April 2018, in Kraft seit 1. Juli 2018 (KB 28.04.2018)
 
 Kranken- und Unfallversicherung
 
+b)
+Handchirurgie;
+c)
+Fusschirurgie (exkl. Hallux valgus);
+d)
+Osteosynthesematerialentfernungen (OSME);
+e)
+Zirkumzision;
+f)
+Extrakorporelle Stosswellenlithotripsie (ESWL).
+3
+Das Spital dokumentiert die besonderen Umstände zuhanden des
+Gesundheitsdepartements. Dieses kann Ausnahmen von der Dokumentationspflicht vorsehen.
+4
+Das Gesundheitsdepartement kann jederzeit Einsicht in die Patientenunterlagen nehmen.
 § 5
 
 Betriebsvergleiche
@@ -225,7 +246,7 @@ Ausserkantonale Hospitalisation
 Das Gesundheitsdepartement regelt die Kostenübernahme bei ausserkantonalen Hospitalisationen gemäss Art. 41 KVG nach Rücksprache mit den Kostenträgern.
 1
 
-§ 8 13)
+§ 8 15)
 
 Eigenbeitrag der versicherten Person an die Kosten der
 stationären Pflege
@@ -235,7 +256,7 @@ Abs. 5 KVG an die Kosten der stationären Pflege beträgt 20 Prozent
 des höchsten vom Bundesrat festgesetzten Pflegebeitrages.
 1
 
-§ 8a 14)
+§ 8a 16)
 
 Kantonale Beiträge an die Spital- und Pflegeheimtaxen
 
@@ -245,25 +266,19 @@ Anwendung von Art. 49 Abs. 4 KVG und bezieht die versicherte Person weder eine R
 oder Sozialhilfe, richtet der Kanton bis zum 360. Pflegetag an den
 Aufenthalt der versicherten Person in den Spitälern, welche auf der
 Spitalliste des Kantons aufgeführt sind, auf Gesuch hin Beiträge aus.
-2
-b) Pflegeheim
-Bei Aufenthalt der versicherten Person, welche weder eine Rente der
-AHV oder IV noch ein Taggeld der IV oder Sozialhilfe bezieht, in einem Pflegeheim oder in einer Pflegeabteilung eines Spitals, welche
-auf der Pflegeheimliste des Kantons aufgeführt ist, richtet der Kanton
-bis zum 360. Pflegetag auf Gesuch hin Beiträge aus.
 1
 
-15)
+17)
 
 § 8 samt Titel in der Fassung des RRB vom 23. 11. 2010 (wirksam seit 1. 1.
 2011).
 § 8a eingefügt durch RRB vom 23. 11. 2010 (wirksam seit 1. 1. 2011).
-15)
+17)
 Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder
 -ziffern.
-13)
+15)
 
-14)
+16)
 
 4
 
@@ -271,14 +286,20 @@ Krankenversicherung: Verordnung
 
 834.410
 
+b) Pflegeheim
+Bei Aufenthalt der versicherten Person, welche weder eine Rente der
+AHV oder IV noch ein Taggeld der IV oder Sozialhilfe bezieht, in einem Pflegeheim oder in einer Pflegeabteilung eines Spitals, welche
+auf der Pflegeheimliste des Kantons aufgeführt ist, richtet der Kanton
+bis zum 360. Pflegetag auf Gesuch hin Beiträge aus.
+3
 c) Beitragshöhe
 1. Die Höhe der Beiträge richtet sich nach den für die individuelle
 Prämienverbilligung (IPV) geltenden Einkommensgruppen und entspricht der Differenz zwischen den vom Regierungsrat festgelegten
-oder in Verträgen zwischen dem Regierungsrat und den Leistungserbringern vereinbarten Spital- und Pflegeheimtaxen und der nachfolgend aufgeführten maximalen Eigenleistung der versicherten Person. 16)
-3
+oder in Verträgen zwischen dem Regierungsrat und den Leistungserbringern vereinbarten Spital- und Pflegeheimtaxen und der nachfolgend aufgeführten maximalen Eigenleistung der versicherten Person. 18)
+2
 
 IPV-Einkommensgruppe Max. Eigenleistungen Patient/-in Fr. pro
-Tag 17)
+Tag 19)
 
 1
 
@@ -356,15 +377,11 @@ keine IPV-Anspruch
 
 50
 
-2. Die Beiträge sind zu Leistungen Dritter subsidiär.
-3. Die Beiträge werden nur an Personen mit Wohnsitz im Kanton ausgerichtet.
-4. Keinen Anspruch auf Beiträge gemäss § 8 lit. a und b haben Personen mit einem steuerbaren Vermögen von mehr als Fr. 1'000'000. 18)
-Fassung vom 15. August 2017, in Kraft seit 1. Januar 2018 (KB 19.08.2017)
-Fassung vom 15. August 2017, in Kraft seit 1. Januar 2018 (KB 19.08.2017)
 18)
+19)
+
 Fassung vom 15. August 2017, in Kraft seit 1. Januar 2018 (KB 19.08.2017)
-16)
-17)
+Fassung vom 15. August 2017, in Kraft seit 1. Januar 2018 (KB 19.08.2017)
 
 5
 
@@ -372,10 +389,13 @@ Fassung vom 15. August 2017, in Kraft seit 1. Januar 2018 (KB 19.08.2017)
 
 Kranken- und Unfallversicherung
 
+2. Die Beiträge sind zu Leistungen Dritter subsidiär.
+3. Die Beiträge werden nur an Personen mit Wohnsitz im Kanton ausgerichtet.
+4. Keinen Anspruch auf Beiträge gemäss § 8 lit. a und b haben Personen mit einem steuerbaren Vermögen von mehr als Fr. 1'000'000. 20)
 5. Das Gesundheitsdepartement kann die Beitragsgewährung über
 die genannten 360 Pflegetage hinaus verlängern.
 6. Der Kanton kann die Beiträge auch bei Aufenthalten der versicherten Person in ausserkantonalen Spitälern und Pflegeheimen ausrichten.
-§ 8b 19)
+§ 8b 21)
 
 Eigenbeitrag der versicherten Person an die Kosten der
 ambulanten Pflege
@@ -388,7 +408,7 @@ Stunde anrechenbar; bei kürzerer Leistungsdauer verringert sich der
 anrechenbare Eigenbeitrag anteilmässig (pro rata temporis).
 1
 
-§ 8c 20)
+§ 8c 22)
 
 Kantonale Beiträge an die Kosten der ambulanten Pflege
 
@@ -410,10 +430,12 @@ zu 18 Jahren vom Kanton in der anfallenden Höhe übernommen.
 Die Beiträge werden nur an Personen mit Wohnsitz im Kanton ausgerichtet.
 1
 
+Fassung vom 15. August 2017, in Kraft seit 1. Januar 2018 (KB 19.08.2017)
 § 8b in der Fassung des RRB vom 24. 1. 2012 (wirksam seit 1. 1. 2012, publi ziert am 28. 1. 2012).
-20)
+22)
 § 8c eingefügt durch RRB vom 23. 11. 2010 (wirksam seit 1. 1. 2011).
-19)
+20)
+21)
 
 6
 
@@ -421,7 +443,7 @@ Die Beiträge werden nur an Personen mit Wohnsitz im Kanton ausgerichtet.
 
 Krankenversicherung: Verordnung
 
-§ 8d 21)
+§ 8d 23)
 
 Restfinanzierung durch den Kanton in Anwendung von
 Art. 25a Abs. 5 KVG
@@ -429,8 +451,6 @@ Art. 25a Abs. 5 KVG
 a) Pflegeheime
 1. Die kantonalen Pflegenormkosten ergeben sich aus der Multiplikation der Indexwerte pro Pflegestufe (§ 2 Anhang 1) mit dem Punktwert in Franken (§ 3 Anhang 1).
 Für Nichtvertragsheime reduzieren sich die Normkosten um 10 Prozent.
-Zusätzlich zum Wert gemäss Ziff. 1 erster Satz werden 35 Rappen pro
-Pflegestufe als Pflegenormkosten anerkannt. 22)
 1
 
 Pflegestufe Pflegeaufwand in Minuten pro
@@ -439,7 +459,7 @@ Tag
 Pflegekosten pro Tag
 in Fr.
 
-23)
+24)
 
 …
 
@@ -447,7 +467,7 @@ in Fr.
 
 1
 
-24)
+25)
 
 …
 
@@ -455,27 +475,27 @@ in Fr.
 
 2
 
-25)
+26)
 
 …
 
 …
 
-3 26)
+3
+
+27)
 
 …
 
 …
 
-4 27)
+4 28)
 
 …
 
 …
 
-5
-
-28)
+5 29)
 
 …
 
@@ -483,7 +503,7 @@ in Fr.
 
 6
 
-29)
+30)
 
 …
 
@@ -491,7 +511,7 @@ in Fr.
 
 7
 
-30)
+31)
 
 …
 
@@ -499,7 +519,7 @@ in Fr.
 
 8
 
-31)
+32)
 
 …
 
@@ -507,25 +527,7 @@ in Fr.
 
 9
 
-32)
-
-…
-
-…
-
 33)
-
-…
-
-…
-
-11 34)
-
-…
-
-…
-
-12 35)
 
 …
 
@@ -533,12 +535,30 @@ in Fr.
 
 10
 
+34)
+
+…
+
+…
+
+11
+
+35)
+
+…
+
+…
+
+12 36)
+
+…
+
+…
+
+1.bis Zusätzlich zum Wert gemäss Ziff. 1 erster Satz werden 35 Rappen
+pro Pflegestufe als Pflegenormkosten anerkannt. 37)
+
 § 8d eingefügt durch RRB vom 23. 11. 2010 (wirksam seit 1. 1. 2011).
-Fassung vom 25.September 2018, in Kraft seit 1. Januar 2018 (KB
-29.09.2018)
-23)
-Aufgehoben am 26. Mai 2015, wirksam seit 31. Mai 2015 (KB 30.05.2015)
-24)
 Aufgehoben am 26. Mai 2015, wirksam seit 31. Mai 2015 (KB 30.05.2015)
 25)
 Aufgehoben am 26. Mai 2015, wirksam seit 31. Mai 2015 (KB 30.05.2015)
@@ -562,8 +582,13 @@ Aufgehoben am 26. Mai 2015, wirksam seit 31. Mai 2015 (KB 30.05.2015)
 Aufgehoben am 26. Mai 2015, wirksam seit 31. Mai 2015 (KB 30.05.2015)
 35)
 Aufgehoben am 26. Mai 2015, wirksam seit 31. Mai 2015 (KB 30.05.2015)
-21)
-22)
+36)
+Aufgehoben am 26. Mai 2015, wirksam seit 31. Mai 2015 (KB 30.05.2015)
+37)
+Fassung vom 25. September 2018, in Kraft seit 1. Januar 2018 (KB
+20.03.2019). Aus softwaretechnischen Gründen als formlose Änderung eingefügt.
+23)
+24)
 
 7
 
@@ -576,7 +601,7 @@ den anerkannten Pflegekosten und den Leistungen der Krankenversicherer gemäss A
 (KLV) sowie dem maximalen Eigenbeitrag der versicherten Person
 gemäss § 8. Die Restfinanzierung für versicherte Personen, für die der
 Kanton Basel-Stadt zuständig ist, ist vom Pflegeheim direkt der entsprechenden kantonalen Stelle elektronisch in Rechnung zu stellen.
-Das zuständige Departement regelt die Einzelheiten der elektronischen Abrechnung in einem Reglement. 36)
+Das Gesundheitsdepartement regelt die Einzelheiten der elektronischen Abrechnung in einem Reglement. 38)
 3. Bei Übernahme vertraglicher Verpflichtungen durch die Pflegeheime, insbesondere bei erhöhten Anforderungen an die Qualifikation
 des Personals, an die Qualitätssicherung, an die Ausbildungstätigkeit
 und für Spezialleistungen kann der Regierungsrat höhere Kosten anerkennen. Der Regierungsrat kann entsprechende Verträge abschliessen.
@@ -585,8 +610,8 @@ RUG in der Version gemäss Anhang 1.
 2
 b) Ambulante Pflege
 1. Für die Berechnung der Restfinanzierung durch den Kanton gelten
-die nachfolgenden, anerkannten Pflegekosten. 37) 38)
-Pflegekosten pro Stunde in Fr. 39)
+die nachfolgenden, anerkannten Pflegekosten. 39)
+Pflegekosten pro Stunde in Fr. 40)
 
 erste Stunde ab zweiter Stunde
 
@@ -598,34 +623,41 @@ Bedarfsabklärung
 
 Behandlungspflege
 
-90
+93.35
 
-80
+41)
+
+83.35 42)
 
 Grundpflege
 
-80
+80.50 43)
 
-70
+70.50 44)
 
 2. Die Höhe der Restfinanzierung entspricht der Differenz zwischen
 den anerkannten Pflegekosten und den Leistungen der Krankenversicherer gemäss Art. 7a KLV sowie dem maximalen Eigenbeitrag der
 versicherten Person gemäss § 8b. Die Restfinanzierung für versicherte
 Personen, für die der Kanton Basel-Stadt zuständig ist, ist vom Spitexanbieter direkt bei der entsprechenden kantonalen Stelle elektronisch in Rechnung zu stellen. Diese kann Ausnahmen von der Pflicht
-zur elektronischen Abrechnung vorsehen. Das zuständige Departement regelt die Einzelheiten der elektronischen Abrechnung in einem
-Reglement. 40)
+zur elektronischen Abrechnung vorsehen. Das Gesundheitsdepartement regelt die Einzelheiten der elektronischen Abrechnung in einem
+Reglement. 45)
 
+Fassung vom 12. Februar 2019, in Kraft seit 1. Januar 2019 (KB 16.02.2019)
 Fassung vom 15. August 2017, in Kraft seit 1. Januar 2018 (KB 19.08.2017)
-§ 8d Abs. 2 lit. b + Ziff. 1(ausser Titel der Tabelle) in der Fassung des RRB
-vom 24. 1. 2012 (wirksam seit 1. 1. 2012, publiziert am 28. 1. 2012).
+Fassung vom 15. August 2017, in Kraft seit 1. Januar 2018 (KB 19.08.2017)
+41)
+Fassung vom 12. Februar 2019, in Kraft seit 1. Januar 2019 (KB 16.02.2019)
+42)
+Fassung vom 12. Februar 2019, in Kraft seit 1. Januar 2019 (KB 16.02.2019)
+43)
+Fassung vom 12. Februar 2019, in Kraft seit 1. Januar 2019 (KB 16.02.2019)
+44)
+Fassung vom 12. Februar 2019, in Kraft seit 1. Januar 2019 (KB 16.02.2019)
+45)
+Fassung vom 12. Februar 2019, in Kraft seit 1. Januar 2019 (KB 16.02.2019)
 38)
-Fassung vom 15. August 2017, in Kraft seit 1. Januar 2018 (KB 19.08.2017)
 39)
-Fassung vom 15. August 2017, in Kraft seit 1. Januar 2018 (KB 19.08.2017)
 40)
-Fassung vom 15. August 2017, in Kraft seit 1. Januar 2018 (KB 19.08.2017)
-36)
-37)
 
 8
 
@@ -633,24 +665,26 @@ Krankenversicherung: Verordnung
 
 834.410
 
-3. Bei Übernahme vertraglicher Verpflichtungen durch die Spitexanbieter, insbesondere bei erhöhten Anforderungen an die Qualifikation des Personals, an die Qualitätssicherung, an die Ausbildungstätigkeit, für Spezialleistungen und zur Gewährleistung der Versorgungssicherheit erkennt der Regierungsrat die dadurch entstehenden höheren Kosten an. Der Regierungsrat kann entsprechende Verträge abschliessen. 41)
-§ 8e 42)
+3. Bei Übernahme vertraglicher Verpflichtungen durch die Spitexanbieter, insbesondere bei erhöhten Anforderungen an die Qualifikation des Personals, an die Qualitätssicherung, an die Ausbildungstätigkeit, für Spezialleistungen und zur Gewährleistung der Versorgungssicherheit erkennt der Regierungsrat die dadurch entstehenden höheren Kosten an. Der Regierungsrat kann entsprechende Verträge abschliessen. 46)
+4. Sofern die Kosten für Mittel und Gegenstände, welche durch die
+Pflegefachperson appliziert werden, über einen längeren Zeitraum
+oder die gesamte Pflegedauer durchschnittlich mehr als zehn Prozent
+der höchsten vom Regierungsrat im Bereich der Behandlungspflege
+anerkannten Pflegekosten gemäss Ziffer 1 betragen, werden diese zusätzlich anerkannt. Das Gesundheitsdepartement regelt die Einzelheiten in einem Reglement. 47)
+§ 8e 48)
 
 Zuständigkeit für die Restfinanzierung (Art. 25a Abs. 5
 KVG)
 
-Zuständig für die Ausrichtung der Restfinanzierung ist derjenige
-Kanton oder diejenige ausserkantonale Gemeinde, in welchem oder
-welcher die versicherte Person ihren Wohnsitz hat.
-2
-Bei Aufenthalt in einem Pflegeheim ist derjenige Kanton oder diejenige ausserkantonale Gemeinde zuständig, in welchem oder welcher
-die versicherte Person vor Eintritt ins Pflegeheim ihren letzten Wohnsitz hatte.
+… 49)
+… 50)
 3
 Die innerkantonale Zuständigkeit für die Ausrichtung der Restfinanzierung, der Beiträge an die Spital- und Pflegeheimtaxen, der Beiträge an die Kosten der ambulanten Pflege und der Akut- und Übergangspflege wird in einem Vertrag zwischen dem Kanton Basel-Stadt
-und den Gemeinden Bettingen und Riehen geregelt. 43)
+und den Gemeinden Bettingen und Riehen geregelt. 51)
 1
+2
 
-§ 8f 44)
+§ 8f 52)
 
 Kantonale Beiträge an die Kosten für hauswirtschaftliche
 Leistungen
@@ -660,6 +694,33 @@ hauswirtschaftliche Leistungen entrichten. Die Höhe dieser Beiträge
 richtet sich nach den für die Individuelle Prämienverbilligung (IPV)
 geltenden Prämienverbilligungsstufen.
 1
+
+§ 8d Abs. 2 Ziff. 3 in der Fassung des RRB vom 24. 1. 2012 (wirksam seit 1.
+1. 2012, publiziert am 28. 1. 2012).
+§ 8d Abs. 2 Ziff. 4 in der Fassung des RRB vom 12. 2. 2019 (in Kraft seit 1. 1.
+2018, publiziert am 16. 2. 2019). Aus softwaretechnischen Gründen als formlose Änderung eingefügt.
+48)
+§ 8e eingefügt durch RRB vom 23. 11. 2010 (wirksam seit 1. 1. 2011).
+49)
+Aufgehoben am 2. April 2019, in Kraft seit 1. Januar 2019 (KB 06.04.2019)
+50)
+Aufgehoben am 2. April 2019, in Kraft seit 1. Januar 2019 (KB 06.04.2019)
+51)
+§ 8e Abs. 3: Bettingen: Vertrag über die Zuständigkeit für die Ausrichtung
+der Restfinanzierung im Rahmen der Pflegefinanzierung vom 7. 5. / 24. 4.
+2012; Riehen: Vertrag über die Zuständigkeit für die Ausrichtung der Restfinanzierung im Rahmen der Pflegefinanzierung vom 19. / 6. 3. 2012.
+52)
+Eingefügt am 21. November 2017, in Kraft seit 1. Januar 2018 (KB
+25.11.2017)
+46)
+
+47)
+
+9
+
+834.410
+
+Kranken- und Unfallversicherung
 
 IV. Tarifschutz
 § 9
@@ -671,25 +732,7 @@ den vertraglich oder behördlich festgelegten Tarifen und Preisen zu
 erbringen, muss sie oder er dies schriftlich dem Gesundheitsdepartement melden. Dieses publiziert eine entsprechende Liste.
 1
 
-§ 8d Abs. 2 Ziff. 3 in der Fassung des RRB vom 24. 1. 2012 (wirksam seit 1.
-1. 2012, publiziert am 28. 1. 2012).
-42)
-§ 8e eingefügt durch RRB vom 23. 11. 2010 (wirksam seit 1. 1. 2011).
-43)
-§ 8e Abs. 3: Bettingen: Vertrag über die Zuständigkeit für die Ausrichtung
-der Restfinanzierung im Rahmen der Pflegefinanzierung vom 7. 5. / 24. 4.
-2012; Riehen: Vertrag über die Zuständigkeit für die Ausrichtung der Restfinanzierung im Rahmen der Pflegefinanzierung vom 19. / 6. 3. 2012.
-44)
-Eingefügt am 21. November 2017, in Kraft seit 1. Januar 2018 (KB
-25.11.2017)
-41)
-
-9
-
-834.410
 § 10
-
-Kranken- und Unfallversicherung
 
 Sicherstellung der medizinischen Versorgung
 
@@ -714,12 +757,12 @@ Zusammenarbeit mit den Krankenversicherern
 Bei der Durchführung der Krankenversicherung gemäss KVG koordiniert der Kanton seine Aufgaben mit den zugelassenen Krankenversicherern.
 2
 Er kann zu diesem Zweck eine vertragliche Vereinbarung mit den
-Krankenversicherern unter Berücksichtigung des massgeblichen Bundesrechts treffen. 45)
+Krankenversicherern unter Berücksichtigung des massgeblichen Bundesrechts treffen. 53)
 3
-… 46)
+… 54)
 1
 
-§ 11a 47)
+§ 11a 55)
 
 Revision der Abrechnungen der Krankenversicherer
 nach Art. 64a KVG
@@ -727,7 +770,24 @@ nach Art. 64a KVG
 Als Revisionsstelle gemäss Art. 64a Abs. 3 KVG bestimmt der
 Kanton die Kontrollstelle der Krankenversicherer nach Art. 86 der
 Verordnung des Bundes über die Krankenversicherung (KVV).
-2
+1
+
+§ 11 Abs. 2 in der Fassung des RRB vom 20. 12. 2011 (wirksam seit 1. 1.
+2012).
+§ 11 Abs. 3 aufgehoben durch RRB vom 20. 12. 2011 (wirksam seit 1. 1.
+2012).
+55)
+§ 11a eingefügt durch RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
+53)
+
+54)
+
+10
+
+Krankenversicherung: Verordnung
+
+834.410
+
 Die Revisionsstelle gemäss Abs. 1 bestätigt dem Kanton in ihrem
 jährlichen Bericht nach Art. 64a Abs. 3 KVG,
 a)
@@ -737,30 +797,13 @@ dass bei Nichtbezahlung von Prämien und Kostenbeteiligungen die Mahn- und Betre
 c)
 dass der Versicherer die Verlustscheine und gleichwertigen
 Rechtstitel aktiv bewirtschaftet oder bewirtschaften lässt.
-1
-
-§ 11 Abs. 2 in der Fassung des RRB vom 20. 12. 2011 (wirksam seit 1. 1.
-2012).
-§ 11 Abs. 3 aufgehoben durch RRB vom 20. 12. 2011 (wirksam seit 1. 1.
-2012).
-47)
-§ 11a eingefügt durch RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
-45)
-
-46)
-
-10
-
-Krankenversicherung: Verordnung
-
-834.410
-
+3
 Die Krankenversicherer haben dem Amt für Sozialbeiträge auf Verlangen uneingeschränkte Einsicht in die kasseninternen Betreibungsund Inkassoregelungen zu gewähren und das Amt jährlich über die
 Erträge aus der Verlustscheinbewirtschaftung, deren Verhältnis zum
 Prämienvolumen des Versicherers im Kanton sowie über den Bruttoaufwand der Verlustscheinkosten (vor der Verrechnung mit den Erträgen) zu informieren.
-3
+2
 
-§ 11b 48)
+§ 11b 56)
 
 Einem Verlustschein gleichzusetzende Rechtstitel
 
@@ -769,7 +812,7 @@ entscheidet über die Gleichwertigkeit von Rechtstiteln in den mit der
 Abrechnung der Krankenversicherer eingereichten Unterlagen.
 1
 
-§ 12 49)
+§ 12 57)
 
 Sicherstellung des Versicherungsobligatoriums gemäss
 KVG
@@ -793,18 +836,10 @@ gemäss Vorjahreszahlen ausweisen.
 Das Amt für Sozialbeiträge stellt, zusammen mit dem Einwohneramt, dem Zivilstandsamt und dem Amt für Wirtschaft und Arbeit sicher, dass die in Art. 3 und Art. 6a Abs. 1 KVG genannten Personen
 über die Versicherungspflicht informiert werden. Die genannten Behörden stellen ihm laufend die dazu erforderlichen Personendaten
 elektronisch zur Verfügung).
-3
-Zur Überprüfung der Einhaltung der Versicherungspflicht gemäss
-KVG aller Einwohnerinnen und Einwohner des Kantons Basel-Stadt
-ist das Amt für Sozialbeiträge befugt, die erforderlichen Personendaten des Einwohneramtes elektronisch zu beziehen und mit den Versichertendaten der Krankenversicherer gemäss KVG abzugleichen.
 1
 
-§ 13 50)
-
-48)
-49)
-
-Versicherte Personen mit Leistungsaufschub
+56)
+57)
 
 § 11b eingefügt durch RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
 § 12 in der Fassung des RRB vom 29. 4. 2014 (wirksam seit 1. 7. 2014).
@@ -814,6 +849,15 @@ Versicherte Personen mit Leistungsaufschub
 834.410
 
 Kranken- und Unfallversicherung
+
+Zur Überprüfung der Einhaltung der Versicherungspflicht gemäss
+KVG aller Einwohnerinnen und Einwohner des Kantons Basel-Stadt
+ist das Amt für Sozialbeiträge befugt, die erforderlichen Personendaten des Einwohneramtes elektronisch zu beziehen und mit den Versichertendaten der Krankenversicherer gemäss KVG abzugleichen.
+3
+
+§ 13 58)
+
+Versicherte Personen mit Leistungsaufschub
 
 VI. Kantonale Beiträge an die Krankenversicherungsprämien
 § 14
@@ -844,19 +888,9 @@ Kanton oder aus dem Ausland sowie bei Personen gemäss Art. 65a lit. a bis c KVG
 Bei Zuzug in den Kanton Basel-Stadt aus einem anderen Kanton,
 richtet sich ein allfälliger Anspruch auf Beiträge an die Krankenversicherungsprämien bis zum Ende des entsprechenden Kalenderjahres
 nach dem Recht des Kantons, in dem die versicherte Person am 1. Ja nuar Wohnsitz hatte.
-2
-Bei Zuzug in den Kanton Basel-Stadt aus dem Ausland entsteht der
-Anspruch auf Beiträge an die Krankenversicherungsprämien ab dem
-Monat der Versicherungsdeckung gemäss KVG, sofern der Beitritt zu
-einem gemäss KVG zugelassenen Krankenversicherer und die Anmeldung zum Bezug von Beiträgen an die Krankenversicherungsprämien innert 3 Monaten seit dem Zuzug erfolgte.
-3
-Bei Personen gemäss Art. 65a lit. a bis c KVG entsteht der Anspruch
-auf Beiträge an die Krankenversicherungsprämien ab dem Monat des
-Versicherungsbeginns gemäss KVG, sofern die Anmeldung zum Bezug von Beiträgen an die Krankenversicherungsprämien innerhalb
-von 3 Monaten seit Versicherungsbeginn erfolgte.
 1
 
-50)
+58)
 
 § 13 aufgehoben durch RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
 Abschn. II dieses RRB enthält folgende Übergangsbestimmung: Die Übernahme von ausstehenden Prämien und Kostenbeteiligungen der obligatorischen Krankenpflegeversicherung sowie von Verzugszinsen und Betreibungskosten, welche bis zum 31. Dezember 2011 fällig geworden sind und zu
@@ -866,9 +900,20 @@ einem Leistungsaufschub führten, richtet sich nach bisherigem Recht.
 
 Krankenversicherung: Verordnung
 
-§ 17
-
 834.410
+
+Bei Zuzug in den Kanton Basel-Stadt aus dem Ausland entsteht der
+Anspruch auf Beiträge an die Krankenversicherungsprämien ab dem
+Monat der Versicherungsdeckung gemäss KVG, sofern der Beitritt zu
+einem gemäss KVG zugelassenen Krankenversicherer und die Anmeldung zum Bezug von Beiträgen an die Krankenversicherungsprämien innert 3 Monaten seit dem Zuzug erfolgte.
+3
+Bei Personen gemäss Art. 65a lit. a bis c KVG entsteht der Anspruch
+auf Beiträge an die Krankenversicherungsprämien ab dem Monat des
+Versicherungsbeginns gemäss KVG, sofern die Anmeldung zum Bezug von Beiträgen an die Krankenversicherungsprämien innerhalb
+von 3 Monaten seit Versicherungsbeginn erfolgte.
+2
+
+§ 17
 
 Anspruchsprüfung
 
@@ -882,7 +927,12 @@ Aufforderung des Amtes für Sozialbeiträge, Lohnbescheinigungen
 auszustellen und diesem zuzusenden.
 1
 
+13
+
+834.410
 § 18
+
+Kranken- und Unfallversicherung
 
 Grundlage für die Anspruchsermittlung und -berechnung
 
@@ -894,7 +944,7 @@ Bei versicherten Personen, die Anspruch auf Ergänzungsleistungen
 haben, richtet sich der Anspruch auf Prämienbeiträge abweichend
 von Abs. 1 nach dem ELG, wobei für jede Person, die in der Berechnung der Ergänzungsleistung einbezogen ist, mindestens der Beitrag
 der Prämiengruppe 01 gemäss § 22 Abs. 2 Tabellen 2 und 3 dieser
-Verordnung ausgerichtet wird. 51)
+Verordnung ausgerichtet wird. 59)
 1
 
 § 19
@@ -913,16 +963,7 @@ Das kaufkraftbereinigte anrechenbare Einkommen gemäss Abs. 1
 und 2 wird gemäss den von der Verwaltungskommission der Europäischen Gemeinschaften für die soziale Sicherheit der Wanderarbeitnehmer zur Durchführung der Verordnung (EWG) Nr. 574/72 bekannt gegebenen Währungsumrechnungskursen in Schweizer Franken umgerechnet.
 1
 
-51)
-
-§ 18 Abs. 2 eingefügt durch RRB vom 23. 11. 2010 (wirksam seit 1. 1. 2011).
-
-13
-
-834.410
 § 20
-
-Kranken- und Unfallversicherung
 
 Rechtsmittel gegen Gebühr wegen Meldepflichtverletzung
 (§ 39 SoHaV)
@@ -935,6 +976,16 @@ Tagen nach Eröffnung der Verfügung Rekurs beim Departement für
 Wirtschaft, Soziales und Umwelt anzumelden. Die Rekursbegründung ist innerhalb von 30 Tagen, vom gleichen Zeitpunkt an gerechnet, nachzureichen. Sie muss die Anträge der rekurrierenden Person
 sowie eine Begründung mit Angabe der Beweismittel 2 enthalten.
 1
+
+59)
+
+§ 18 Abs. 2 eingefügt durch RRB vom 23. 11. 2010 (wirksam seit 1. 1. 2011).
+
+14
+
+Krankenversicherung: Verordnung
+
+834.410
 
 2. Massgebende Prämien / Leistungsgrenzen
 § 21
@@ -958,13 +1009,7 @@ als 10 Prozent kann der Regierungsrat angemessene Abstufungen
 vornehmen.
 1
 
-14
-
-Krankenversicherung: Verordnung
-
 § 22
-
-834.410
 
 Leistungsgrenzen und Prämienbeiträge
 
@@ -972,19 +1017,31 @@ Beiträge an die Krankenversicherungsprämien werden nur gewährt,
 wenn das massgebliche Einkommen der Haushaltseinheit gemäss § 6
 Abs. 2 lit. d SoHaG die gemäss § 11 Abs. 2 SoHaV berechnete Leistungsgrenze nicht übersteigt. Bis zu einer Haushaltseinheit von acht
 Personen können die Leistungsgrenzen der unten stehenden Tabelle
-T 1 52) entnommen werden. Für Haushaltseinheiten von neun und
+T 1 60) entnommen werden. Für Haushaltseinheiten von neun und
 mehr Personen erhöhen sich die Leistungsgrenzen, ausgehend von
 der Leistungsgrenze der jeweils vorangehenden Haushaltseinheit, gemäss dem Berechnungsmodus von § 11 Abs. 2 SoHaV, um Fr. 4'000
-pro Person. 53)
-2
+pro Person. 61)
+1
+
+§ 22 Abs. 1: Die Tabelle findet sich aus technischen Gründen am Schluss dieser Verordnung (Anhang zu § 22 Abs. 1).
+61)
+Fassung vom 15. August 2017, in Kraft seit 1. Januar 2018 (KB 19.08.2017)
+60)
+
+15
+
+834.410
+
+Kranken- und Unfallversicherung
+
 Die Prämiengruppe sowie die Höhe der jeweiligen Beiträge an die
 Krankenversicherungsprämien ergeben sich, ausgehend vom jeweils
 massgeblichen Einkommen gemäss § 6 Abs. 2 lit. d SoHaG und unter
 Anwendung von § 21 dieser Verordnung, aus den unten stehenden
-Tabellen T 2 und T 3 54). Die maximale Höhe der Beiträge an die
+Tabellen T 2 und T 3 62). Die maximale Höhe der Beiträge an die
 Krankenversicherungsprämien entspricht höchstens der im konkreten
 Fall tatsächlich geschuldeten Prämie für die obligatorische Krankenversicherung.
-1
+2
 
 3. Finanzierung der Beiträge an die
 Krankenversicherungsprämien / Subrogation
@@ -1007,23 +1064,8 @@ Soweit im Rahmen des Sozialhilfegesetzes vom 29. Juni 2000 Prämien der Krankenv
 Beiträge an die Krankenversicherungsprämien auf die sozialhilfeleistenden Behörden über.
 1
 
-§ 22 Abs. 1: Die Tabelle findet sich aus technischen Gründen am Schluss dieser Verordnung (Anhang zu § 22 Abs. 1).
-Fassung vom 15. August 2017, in Kraft seit 1. Januar 2018 (KB 19.08.2017)
-54)
-§ 22 Abs. 2: Die Tabellen finden sich auch technischen Gründen am Schluss
-dieser Verordnung (Anhang zu § 22 Abs. 2).
-52)
-
-53)
-
-15
-
-834.410
-
-Kranken- und Unfallversicherung
-
 4. Auszahlung der Beiträge an die
-Krankenversicherungsprämien 55)
+Krankenversicherungsprämien 63)
 § 25
 
 Auszahlung der Beiträge an die Krankenversicherungsprämien
@@ -1031,7 +1073,7 @@ Auszahlung der Beiträge an die Krankenversicherungsprämien
 Die Auszahlung der Beiträge an die Krankenversicherungsprämien
 erfolgt an die Krankenversicherer.
 2
-… 56)
+… 64)
 1
 
 § 26
@@ -1039,17 +1081,33 @@ erfolgt an die Krankenversicherer.
 Meldung an die Krankenversicherer / Information der
 versicherten Personen
 
+§ 22 Abs. 2: Die Tabellen finden sich auch technischen Gründen am Schluss
+dieser Verordnung (Anhang zu § 22 Abs. 2).
+Titel 4. in der Fassung des RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
+64)
+§ 25 Abs. 2 aufgehoben durch RRB vom 20. 12. 2011 (wirksam seit 1. 1.
+2012).
+62)
+
+63)
+
+16
+
+Krankenversicherung: Verordnung
+
+834.410
+
 Das Amt für Sozialbeiträge meldet den Krankenversicherern regelmässig, gemäss einheitlichem Datenaustausch nach Bundesrecht, welche ihrer Versicherten Anspruch auf Krankenversicherungsbeiträge
 des Kantons Basel-Stadt haben, und informiert sie gleichzeitig über
-die Höhe desselben. 57)
+die Höhe desselben. 65)
 2
 Im Anschluss orientieren die Krankenversicherer die bei ihnen versicherten anspruchsberechtigten Personen über den gemäss Abs. 1 gemeldeten Anspruch und reduzieren die Krankenversicherungsprämien entsprechend.
 3
 Das Amt für Sozialbeiträge meldet einem im Kanton Basel-Stadt tätigen Krankenversicherer auf Anfrage den gesamten Verfügungsbestand der bei diesem Krankenversicherer nach KVG versicherten
-Personen für den Abgleich der Datenbestände. 58)
+Personen für den Abgleich der Datenbestände. 66)
 1
 
-§ 26a 59)
+§ 26a 67)
 
 Meldungen der Krankenversicherer
 
@@ -1065,26 +1123,7 @@ der Überprüfung der Einhaltung der Versicherungspflicht.
 Die Meldungen gemäss Abs. 1 und Abs. 2 erfolgen mittels einheitlichem Datenaustausch gemäss Verordnung des EDI über den Datenaustausch für die Prämienverbilligung (VDPV-EDI).
 1
 
-Titel 4. in der Fassung des RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
-§ 25 Abs. 2 aufgehoben durch RRB vom 20. 12. 2011 (wirksam seit 1. 1.
-2012).
-57)
-§ 26 Abs. 1 in der Fassung des RRB vom 20. 12. 2011 (wirksam seit 1. 1.
-2012).
-58)
-§ 26 Abs. 3 beigefügt durch RRB vom 29. 4. 2014 (wirksam seit 1. 7. 2014).
-59)
-§ 26a in der Fassung des RRB vom 29. 4. 2014 (wirksam seit 1. 7. 2014).
-55)
-56)
-
-16
-
-Krankenversicherung: Verordnung
-
 § 27
-
-834.410
 
 Auszahlungsmodus
 
@@ -1098,7 +1137,22 @@ Nach Ablauf des Kalenderjahres stellen Krankenversicherer gemäss
 Abs. 1 dem Amt für Sozialbeiträge die Differenz zwischen der reduzierten Krankenversicherungsprämie und der für die obligatorische
 Krankenversicherung tatsächlich geschuldeten Prämie von bei ihnen
 versicherten Personen mit Anspruch auf Krankenversicherungsbeiträge unter Abzug der nach Abs. 1 geleisteten Akontozahlung in Rechnung. Sie stellen dem Amt für Sozialbeiträge dabei alle zur Überprüfung des geltend gemachten Betrags notwendigen Daten und Unterlagen zur Verfügung.
-3
+1
+
+§ 26 Abs. 1 in der Fassung des RRB vom 20. 12. 2011 (wirksam seit 1. 1.
+2012).
+66)
+§ 26 Abs. 3 beigefügt durch RRB vom 29. 4. 2014 (wirksam seit 1. 7. 2014).
+67)
+§ 26a in der Fassung des RRB vom 29. 4. 2014 (wirksam seit 1. 7. 2014).
+65)
+
+17
+
+834.410
+
+Kranken- und Unfallversicherung
+
 Das Amt für Sozialbeiträge bezahlt den nach entsprechender Überprüfung allfällig verbleibenden Betrag nach Abs. 2 bis Ende Juni des
 Folgejahres an die berechtigten Krankenversicherer aus.
 4
@@ -1106,7 +1160,7 @@ Das Amt für Sozialbeiträge kann die Ablehnung oder Einstellung
 von entsprechenden Beiträgen verfügen, wenn die betroffenen Krankenversicherer bei der Feststellung und Überprüfung des Beitragsanspruchs ungenügend mitwirken.
 5
 Ungerechtfertigt ausbezahlte Beiträge können vom Amt für Sozialbeiträge jederzeit zurückgefordert werden.
-1
+3
 
 VII. Vollzug
 § 28
@@ -1128,27 +1182,22 @@ Die Verordnung über die Krankenversicherung im Kanton BaselStadt (KVO) vom 7. N
 Änderung bisherigen Rechts
 
 Die Verordnung zum Gesetz betreffend die öffentliche Zahnpflege
-(Zahnpflegeverordnung) vom 30. Oktober 2001 60) wird wie folgt geändert: 61)
+(Zahnpflegeverordnung) vom 30. Oktober 2001 68) wird wie folgt geändert: 69)
 1
 
-60)
-61)
-
-SG 328.210.
-Die Änderungen werden hier nicht abgedruckt.
-
-17
-
-834.410
 § 31
-
-Kranken- und Unfallversicherung
 
 Wirksamkeit
 
 Diese Verordnung ist zu publizieren. Sie wird auf den 1. Januar 2009
 wirksam.
 1
+
+68)
+69)
+
+SG 328.210.
+Die Änderungen werden hier nicht abgedruckt.
 
 18
 
@@ -1159,14 +1208,14 @@ Anhang 1
 834.410
 
 Anhang 11)
-§ 1.
+§ 1
 
 Bedarfsabklärungsinstrument
 
-Für die Erfassung des Pflegebedarfs der Bewohnerinnen und Bewohner
-gilt für die Pflegeheime, welche auf der kantonalen Pflegeheimliste aufgeführt sind, das Bedarfsabklärungsinstrument RAI/RUG mit dem RUG
-Modell der Version CH-Index 2016.
-§ 2.
+Für die Erfassung des Pflegebedarfs der Bewohnerinnen und Bewohner gilt für die Pflegeheime,
+welche auf der kantonalen Pflegeheimliste aufgeführt sind, das Bedarfsabklärungsinstrument
+RAI/RUG mit dem RUG Modell der Version CH-Index 2016.
+§ 2
 
 CH-Index 2016
 
@@ -1222,7 +1271,7 @@ CH-Index 2016
 
 2.008
 
-§ 3.
+§ 3
 
 RAI-Punktwert
 
@@ -1230,43 +1279,35 @@ Gültig ab
 
 Fr.
 
-1.1.2017
+1. 1. 2017
 
 115.40
 
-1.1.2018
+1. 1. 2018
 
 116.85
 
-1.1.2019
+1. 1. 2019
 
-118.30
+118.65
 
-1.1.2020
+1. 1. 2020
 
-119.75
+120.10
 
-1.1.2021
+1. 1. 2021
 
-121.20
+121.60
 
-1)
-
-Anhang 1 in der Fassung des RRB vom 20. 12. 2016 (wirksam seit 1. 1. 2017).
-1
-
-834.410 Anhang 1
-§ 4.
-
-Kranken- und Unfallversicherung
+§ 4
 
 RUG-Zuordnung gemäss CH-Index 2016
 
 Pflegestufe gemäss
 Art. 7a, Abs. 3 KLV
 
-Pflegeaufwand in
-Minuten pro Tag
+Pflegeaufwand
+in Minuten pro Tag
 
 Zuteilung der RUG
 
@@ -1278,63 +1319,81 @@ PA0
 
 2
 
-21-40
+21 - 40
 
 PA1
 
 3
 
-41-60
+41 - 60
 
 BA1, PA2
 
 4
 
-61-80
+61 - 80
 
 IA1, BA2
 
+1)
+
+Anhang in der Fassung des RRB vom 2. 4. 2019 (in Kraft seit 1. 1. 2019).
+
+1
+
+Krankenversicherung: Verordnung
+
+Anhang 1
+
+834.410
+
+Pflegestufe gemäss
+Art. 7a, Abs. 3 KLV
+
+Pflegeaufwand
+in Minuten pro Tag
+
+Zuteilung der RUG
+
 5
 
-81-100
+81 - 100
 
 PB1, PB2, CA1
 
 6
 
-101-120
+101 - 120
 
-BB1, BB2, IA2, IB1,
-PC1, PC2
+BB1, BB2, IA2, IB1, PC1, PC2
 
 7
 
-121-140
+121 - 140
 
 CA2, IB2, PD1, SE1
 
 8
 
-141-160
+141 - 160
 
 CB1, PD2, RLA, RMA
 
 9
 
-161-180
+161 - 180
 
-CB2, CC1, PE1, RMB,
-SSA
+CB2, CC1, PE1, RMB, SSA
 
 10
 
-181-200
+181 - 200
 
 PE2, RLB
 
 11
 
-201-220
+201 - 220
 
 CC2, SSB, SE2
 
@@ -1346,26 +1405,86 @@ RMC, SE3, SSC
 
 2
 
+Anhang 2 834.410
+
 Krankenversicherung: Verordnung
 
-Anhang 2
-
-834.410
-
-Anhang zu § 22 Abs. 21)
+Anhang zu § 22 Abs. 2 1)
 T1
 
 T2
 
 T3
 
-Leistungsgrenzen - massgebliches Einkommen
-gemäss § 6 Abs. 2 lit. d SoHaG in CHF (pro Jahr)
+Leistungsgrenzen - massgebliches Einkommen gemäss § 6
+Abs. 2 lit. d SoHaG in CHF (pro Jahr)
 
 Gruppe
 
-Beiträge an die Krankenversicherungsprämien
-in CHF (pro Monat)
+Beiträge an die Krankenversicherungsprämien in CHF (pro Monat)
+
+Kinder
+
+Junge
+Erwachsene
+
+Erwachsene
+
+01
+
+132
+
+309
+
+385
+
+75'000
+
+02
+
+124
+
+289
+
+361
+
+73'000
+
+77'000
+
+03
+
+116
+
+271
+
+334
+
+71'000
+
+75'000
+
+79'000
+
+04
+
+108
+
+252
+
+306
+
+73'000
+
+77'000
+
+81'000
+
+05
+
+100
+
+233
 
 1 PH
 
@@ -1383,11 +1502,6 @@ in CHF (pro Monat)
 
 8 PH
 
-Kinder
-
-Junge ErwachErwachsene
-sene
-
 23'125
 
 37'000
@@ -1404,14 +1518,6 @@ sene
 
 73'000
 
-01
-
-129
-
-360
-
-378
-
 24'375
 
 39'000
@@ -1426,16 +1532,6 @@ sene
 
 71'000
 
-75'000
-
-02
-
-121
-
-337
-
-355
-
 25'625
 
 41'000
@@ -1448,18 +1544,6 @@ sene
 
 69'000
 
-73'000
-
-77'000
-
-03
-
-114
-
-316
-
-328
-
 26'875
 
 43'000
@@ -1469,20 +1553,6 @@ sene
 61'000
 
 67'000
-
-71'000
-
-75'000
-
-79'000
-
-04
-
-106
-
-294
-
-301
 
 28'125
 
@@ -1494,19 +1564,7 @@ sene
 
 69'000
 
-73'000
-
-77'000
-
-81'000
-
-05
-
-98
-
-272
-
-277
+282
 
 29'375
 
@@ -1526,11 +1584,11 @@ sene
 
 06
 
-94
+96
 
-251 a
+215
 
-253
+a
 
 30'625
 
@@ -1550,11 +1608,13 @@ sene
 
 07
 
-87
+89
 
-251 a
+215
 
-227
+a
+
+231
 
 31'875
 
@@ -1574,11 +1634,13 @@ sene
 
 08
 
-80
+82
 
-251 a
+215
 
-202
+a
+
+206
 
 33'125
 
@@ -1598,11 +1660,13 @@ sene
 
 09
 
-74
+76
 
-251 a
+215
 
-178
+a
+
+181
 
 34'375
 
@@ -1622,11 +1686,13 @@ sene
 
 10
 
-68
+70
 
-251 a
+215
 
-153
+a
+
+156
 
 35'625
 
@@ -1646,11 +1712,13 @@ sene
 
 11
 
-65
+67
 
-251 a
+215
 
-128
+a
+
+130
 
 36'875
 
@@ -1670,11 +1738,15 @@ sene
 
 12
 
-64 a
+66
 
-251 a
+a
 
-101
+215
+
+a
+
+103
 
 38'125
 
@@ -1694,11 +1766,15 @@ sene
 
 13
 
-64 a
+66
 
-251 a
+a
 
-78
+215
+
+a
+
+79
 
 39'375
 
@@ -1718,11 +1794,15 @@ sene
 
 14
 
-64 a
+66
 
-251 a
+a
 
-53
+215
+
+a
+
+54
 
 40'625
 
@@ -1736,17 +1816,43 @@ sene
 
 93'000
 
-97'000
-
-101'000
+97'000 101'000
 
 15
 
-64 a
+66
 
-251 a
+a
+
+215
+
+a
 
 27
+
+a
+
+215
+
+a
+
+26
+
+a
+
+215
+
+a
+
+25
+
+a
+
+215
+
+a
+
+24
 
 41'875
 
@@ -1760,17 +1866,11 @@ sene
 
 95'000
 
-99'000
-
-103'000
+99'000 103'000
 
 16
 
-64 a
-
-251 a
-
-26
+66
 
 43'125
 
@@ -1784,17 +1884,11 @@ sene
 
 97'000
 
-101'000
-
-105'000
+101'000 105'000
 
 17
 
-64 a
-
-251 a
-
-25
+66
 
 44'375
 
@@ -1808,38 +1902,38 @@ sene
 
 99'000
 
-103'000
-
-107'000
+103'000 107'000
 
 18
 
-64 a
+66
 
-251 a
-
-24
+258
 
 PH = Personenhaushalt
-a = Beitragshöhe entspricht der Hälfte von 90% der erwarteten Durchschnittsprämie der jeweiligen
-Personenkategorie gemäss Art. 21 Abs. 1 dieser Verordnung.
+a
+
+Beitragshöhe entspricht der Hälfte von 90% der erwarteten Durchschnittsprämie der jeweiligen Personenkategorie gemäss
+§ 21 Abs. 1 dieser Verordnung.
 
 1)
 
-Tabelle T3 in der Fassung des RRB vom 17. 10. 2017 (wirksam seit 1. 1. 2018).
-1
+Anhang in der Fassung des RRB vom 16. 10. 2018 (in Kraft seit 1. 1. 2019).
 
 Krankenversicherung: Verordnung
 
-Anhang 3
-
-834.410
+Anhang 3 834.410
 
 Anhang 31)
 Liste ambulant durchzuführender Untersuchungen und Behandlungen
+Gültig ab 1. Januar 2019
+
+Ziffer
 
 Kategorie/
-CHOP 2018
+Bezeichnung
+CHOP
+2019
 
 1
 
@@ -1851,16 +1945,13 @@ Katarakt
 
 1)
 
-Bezeichnung
-
 Z13.1
 
 Intrakapsuläre Extraktion der Linse
 
 Z13.11
 
-Intrakapsuläre Extraktion der Linse durch inferioren
-temporalen Zugang
+Intrakapsuläre Extraktion der Linse durch inferioren temporalen Zugang
 
 Z13.19
 
@@ -1868,13 +1959,11 @@ Intrakapsuläre Extraktion der Linse, sonstige
 
 Z13.2
 
-Extrakapsuläre Extraktion der Linse durch lineares
-Extraktionsverfahren
+Extrakapsuläre Extraktion der Linse durch lineares Extraktionsverfahren
 
 Z13.3
 
-Extrakapsuläre Extraktion der Linse durch einfaches
-Aspirations- (und Irrigations-) Verfahren
+Extrakapsuläre Extraktion der Linse durch einfaches Aspirations- (und Irrigations-) Verfahren
 
 Z13.4
 
@@ -1886,8 +1975,8 @@ Phakoemulsifikation und Aspiration eines Katarakts
 
 Z13.42
 
-Mechanische Phakofragmentation und Aspiration
-eines Katarakts durch posterioren Zugang
+Mechanische Phakofragmentation und Aspiration eines Katarakts durch
+posterioren Zugang
 
 Z13.43
 
@@ -1914,27 +2003,28 @@ Z13.64
 
 Diszision einer Sekundärmembran [nach Katarakt]
 
-Anhang 3 in der Fassung des RRB vom 17. 04. 2018 (in Kraft seit 1. 7. 2018).
-1
-
-834.410 Anhang 3
-
-Kranken- und Unfallversicherung
-
-Kategorie/
-CHOP 2018
-
-Bezeichnung
-
 Z13.65
 
 Exzision einer Sekundärmembran [nach Katarakt]
 
 Z13.66
 
-Mechanische Fragmentation einer Sekundärmembran
-[nach Katarakt]
+Mechanische Fragmentation einer Sekundärmembran [nach Katarakt]
 
+Anhang 3 in der Fassung des RRB vom 22. 1. 2019 (in Kraft seit 1. 1. 2019).
+
+1
+
+Krankenversicherung: Verordnung
+
+Ziffer
+
+Anhang 3 834.410
+
+Kategorie/
+CHOP
+Bezeichnung
+2019
 Z13.69
 
 Sonstige Kataraktextraktion, sonstige
@@ -1946,9 +2036,6 @@ Bewegungsapparat
 2.1
 
 Handchirurgie
-
-2
-
 Z04.43
 
 Entlastung am Karpaltunnel
@@ -1959,7 +2046,7 @@ Detail der Subkategorie 04.43
 
 Z04.43.00
 
-Entlastung am Karpaltunnel, n.n.bez.
+Entlastung am Karpaltunnel, nicht näher bezeichnet
 
 Z04.43.10
 
@@ -1971,7 +2058,8 @@ Entlastung am Karpaltunnel, sonstige
 
 Z04.49
 
-Sonstige Dekompression oder Lösung von Adhäsionen an peripherem Nerv oder Ganglion
+Sonstige Dekompression oder Lösung von Adhäsionen an peripherem Nerv
+oder Ganglion
 
 Z04.49.0
 
@@ -2009,20 +2097,9 @@ Z80.34.0
 
 Detail der Subkategorie 80.34
 
-Krankenversicherung: Verordnung
-
-Anhang 3
-
-834.410
-
-Kategorie/
-CHOP 2018
-
-Bezeichnung
-
 Z80.34.00
 
-Gelenkbiopsie an Hand und Finger, n.n.bez.
+Gelenkbiopsie an Hand und Finger, nicht näher bezeichnet
 
 Z80.34.10
 
@@ -2038,17 +2115,26 @@ Gelenkbiopsie an Hand und Finger, sonstige
 
 Z80.44
 
-Durchtrennung von Gelenkskapsel, Ligament oder
-Knorpel an Hand und Finger
+Durchtrennung von Gelenkskapsel, Ligament oder Knorpel an Hand und Finger
+2
 
+Krankenversicherung: Verordnung
+
+Ziffer
+
+Anhang 3 834.410
+
+Kategorie/
+CHOP
+Bezeichnung
+2019
 Z80.44.0
 
 Detail der Subkategorie 80.44
 
 Z80.44.99
 
-Durchtrennung von Gelenkkapsel, Ligament oder
-Knorpel an Hand und Fingern, sonstige
+Durchtrennung von Gelenkkapsel, Ligament oder Knorpel an Hand und Fingern, sonstige
 
 Z80.74
 
@@ -2060,7 +2146,7 @@ Detail der Subkategorie 80.74
 
 Z80.74.00
 
-Synovektomie an Hand und Finger, n.n.bez.
+Synovektomie an Hand und Finger, nicht näher bezeichnet
 
 Z80.74.10
 
@@ -2072,8 +2158,7 @@ Synovektomie an Hand und Finger, sonstige
 
 Z80.83
 
-Sonstige lokale Exzision oder Destruktion einer
-Gelenksläsion am Handgelenk
+Sonstige lokale Exzision oder Destruktion einer Gelenksläsion am Handgelenk
 
 Z80.83.0
 
@@ -2081,13 +2166,12 @@ Detail der Subkategorie 80.83
 
 Z80.83.00
 
-Sonstige lokale Exzision oder Destruktion einer
-Gelenksläsion am Handgelenk, n.n.bez.
+Sonstige lokale Exzision oder Destruktion einer Gelenksläsion am Handgelenk, nicht näher bezeichnet
 
 Z80.83.10
 
-Arthroskopische lokale Exzision oder Destruktion
-einer Gelenksläsion am Handgelenk
+Arthroskopische lokale Exzision oder Destruktion einer Gelenksläsion am
+Handgelenk
 
 Z80.83.11
 
@@ -2099,21 +2183,11 @@ Zystenexstirpation am Handgelenk
 
 Z80.83.99
 
-Sonstige lokale Exzision oder Destruktion einer
-Gelenksläsion am Handgelenk, sonstige
+Sonstige lokale Exzision oder Destruktion einer Gelenksläsion am Handgelenk, sonstige
 
 Z80.84
 
-Sonstige lokale Exzision oder Destruktion einer
-Gelenksläsion am Handgelenk
-
-3
-
-834.410 Anhang 3
-Kategorie/
-CHOP 2018
-
-Bezeichnung
+Sonstige lokale Exzision oder Destruktion einer Gelenksläsion am Handgelenk
 
 Z80.84.0
 
@@ -2121,8 +2195,8 @@ Detail der Subkategorie 80.83
 
 Z80.84.00
 
-Sonstige lokale Exzision oder Destruktion einer
-Gelenksläsion an Hand und Finger, n.n.bez.
+Sonstige lokale Exzision oder Destruktion einer Gelenksläsion an Hand und
+Finger, nicht näher bezeichnet
 
 Z80.84.10
 
@@ -2130,13 +2204,12 @@ Débridement an Gelenken der Handwurzel
 
 Z80.84.20
 
-Débridement an sonstigen Gelenken der Hand und
-Finger
+Débridement an sonstigen Gelenken der Hand und Finger
 
 Z80.84.99
 
-Sonstige lokale Exzision oder Destruktion einer
-Gelenksläsion an Hand und Finger, sonstige
+Sonstige lokale Exzision oder Destruktion einer Gelenksläsion an Hand und
+Finger, sonstige
 
 Z80.93
 
@@ -2146,9 +2219,19 @@ Z80.93.0
 
 Detail der Subkategorie 80.93
 
+3
+
+Krankenversicherung: Verordnung
+
+Ziffer
+
+Kategorie/
+CHOP
+Bezeichnung
+2019
 Z80.93.00
 
-Sonstige Exzision am Handgelenk, n.n.bez.
+Sonstige Exzision am Handgelenk, nicht näher bezeichnet
 
 Z80.93.10
 
@@ -2172,44 +2255,33 @@ Sonstige Exzision an Hand- und Fingergelenk
 
 Z82.2
 
-Exzision einer Läsion an Muskel, Sehne und Faszie
-der Hand
+Exzision einer Läsion an Muskel, Sehne und Faszie der Hand
 
 Z82.21
 
-Exzision einer Läsion an einer Sehnenscheide der
-Hand
+Exzision einer Läsion an einer Sehnenscheide der Hand
 
 Z86.2A
 
-Chirurgisches Débridement von Wunde, Infektion
-oder Verbrennung durch Exzision von erkranktem
-Gewebe in lokaler Infiltrationsanästhesie, Regionaloder Allgemeinanästhesie
-Chirurgisches Débridement, kleinflächig
+Chirurgisches Débridement von Wunde, Infektion oder Verbrennung durch
+Exzision von erkranktem Gewebe in lokaler Infiltrationsanästhesie, Regionaloder Allgemeinanästhesie
 
 Z86.2A.1
 
-4
-
-Kranken- und Unfallversicherung
+Chirurgisches Débridement, kleinflächig
 
 Z86.2A.16
 
-Chirurgisches Débridement, kleinflächig, an der
-Hand
+2.2
+
+Anhang 3 834.410
+
+Chirurgisches Débridement, kleinflächig, an der Hand
 
 Z86.2B
 
-Débridement von Wunde, Infektion oder Verbrennung, ohne Exzision, ohne lokale Infiltrationsanästhesie, Regional- oder Allgemeinanästhesie
-
-Krankenversicherung: Verordnung
-
-2.2
-
-Kategorie/
-CHOP 2018
-
-Bezeichnung
+Débridement von Wunde, Infektion oder Verbrennung, ohne Exzision, ohne
+lokale Infiltrationsanästhesie, Regional- oder Allgemeinanästhesie
 
 Z86.2B.1
 
@@ -2227,18 +2299,14 @@ Z86.2B.26
 
 Débridement, grossflächig, an der Hand
 
-834.410
-
 Fusschirurgie (exkl. Hallux valgus)
 Z77.5
 
-Plastische Rekonstruktion bei Hallux valgus, Hallux
-rigidus und anderen Deformitäten der Zehen
+Plastische Rekonstruktion bei Hallux valgus, Hallux rigidus und anderen Deformitäten der Zehen
 
 Z77.54
 
-Resektion oder Korrekturosteotomie bei Digitus
-quintus varus
+Resektion oder Korrekturosteotomie bei Digitus quintus varus
 
 Z77.56
 
@@ -2246,24 +2314,35 @@ Plastische Rekonstruktion bei Hammerzehe
 
 Z77.89
 
-Sonstige partielle Knochenresektion an anderen näher
-bezeichneten Knochen, ausser Gesichtsschädelknochen
-Detail der Subkategorie 77.89
+Sonstige partielle Knochenresektion an anderen näher bezeichneten Knochen,
+ausser Gesichtsschädelknochen
 
 Z77.89.0
 
+Detail der Subkategorie 77.89
+
+4
+
+Krankenversicherung: Verordnung
+
+Ziffer
+
 2.3
 
-Anhang 3
+Anhang 3 834.410
 
+Kategorie/
+CHOP
+Bezeichnung
+2019
 Z77.89.40
 
-Sonstige partielle Knochenresektion an Phalangen
-des Fusses
+Sonstige partielle Knochenresektion an Phalangen des Fusses
 
 Z77.99
 
-Totale Knochenresektionen an anderen näher bezeichneten Knochen, ausser Gesichtsschädelknochen
+Totale Knochenresektionen an anderen näher bezeichneten Knochen, ausser
+Gesichtsschädelknochen
 
 Z77.99.0
 
@@ -2280,53 +2359,48 @@ Knochenimplantatentfernung
 
 Z78.60
 
-Knochenimplantatentfernung, ohne Angabe der
-Lokalisation
+Knochenimplantatentfernung, ohne Angabe der Lokalisation
 
 Z78.60.08
 
-Entfernung eines internen Verlängerungs- oder Knochentransportsystems (motorisiert / nicht-motorisiert),
-jede Lokalisation
-Knochenimplantatentfernung, ohne Angabe der
-Lokalisation, sonstige
+Entfernung eines internen Verlängerungs- oder Knochentransportsystems
+(motorisiert / nicht-motorisiert), jede Lokalisation
 
 Z78.60.99
+
+Knochenimplantatentfernung, ohne Angabe der Lokalisation, sonstige
+
 Z78.61
 
-Knochenimplantatentfernung an Skapula, Klavikula,
-Rippen und Sternum
-5
-
-834.410 Anhang 3
-Kategorie/
-CHOP 2018
-
-Bezeichnung
+Knochenimplantatentfernung an Skapula, Klavikula, Rippen und Sternum
 
 Z78.61.00
 
-Knochenimplantatentfernung an Skapula, Klavikula,
-Rippen und Sternum, n.n.bez.
+Knochenimplantatentfernung an Skapula, Klavikula, Rippen und Sternum,
+nicht näher bezeichnet
 
 Z78.61.01
 
 Knochenimplantatentfernung an Skapula und Klavikula, Draht, intramedullärer Draht, Schraube, Zuggurtung/Cerclage, Platte, winkelstabile Platte, Fixateur externe, Blount-Klammern
-Knochenimplantatentfernung an Skapula, Klavikula,
-Rippen und Sternum, Entfernung eines Knochen(teil)ersatzes an Skapula, Klavikula, Rippen und
-Sternum
-Knochenimplantatentfernung an Skapula und Klavikula, sonstiges Osteosynthesematerial
 
 Z78.61.05
 
+Knochenimplantatentfernung an Skapula, Klavikula, Rippen und Sternum,
+Entfernung eines Knochen-(teil)ersatzes an Skapula, Klavikula, Rippen und
+Sternum
+
 Z78.61.08
+
+Knochenimplantatentfernung an Skapula und Klavikula, sonstiges Osteosynthesematerial
+
 Z78.61.11
 
 Knochenimplantatentfernung an Rippen und Sternum
 
 Z78.61.99
 
-Knochenimplantatentfernung an Skapula, Klavikula,
-Rippen und Sternum, sonstige
+Knochenimplantatentfernung an Skapula, Klavikula, Rippen und Sternum,
+sonstige
 
 Z78.63
 
@@ -2334,30 +2408,38 @@ Knochenimplantatentfernung an Radius und Ulna
 
 Z78.63.00
 
-Knochenimplantatentfernung an Radius und Ulna,
-n.n.bez.
+Knochenimplantatentfernung an Radius und Ulna, nicht näher bezeichnet
 
 Z78.63.01
 
-Knochenimplantatentfernung an Radius und Ulna,
-(intramedullärer) Draht, Schraube, Zuggurtung/
-Cerclage, (winkelstabile) Platte, Winkelplatte/
-Kondylenplatte, Marknagel, Verriegelungsnagel,
-Transfixationsnagel, Fixateur externe, Ringfixateur,
-(Blount-) Klammern
-Knochenimplantatentfernung an Radius und Ulna,
-Entfernung eines Knochen(teil)ersatzes an Radius
-und Ulna
-Knochenimplantatentfernung an Radius und Ulna
-(proximal / Schaft / distal), sonstiges
+Knochenimplantatentfernung an Radius und Ulna, (intramedullärer) Draht,
+Schraube, Zuggurtung / Cerclage, (winkelstabile) Platte, Winkelplatte / Kondylenplatte, Marknagel, Verriegelungsnagel, Transfixationsnagel, Fixateur
+externe, Ringfixateur, (Blount-) Klammern
 
 Z78.63.05
 
+Knochenimplantatentfernung an Radius und Ulna, Entfernung eines Knochen(teil)ersatzes an Radius und Ulna
+
+5
+
+Krankenversicherung: Verordnung
+
+Ziffer
+
+Anhang 3 834.410
+
+Kategorie/
+CHOP
+Bezeichnung
+2019
 Z78.63.08
+
+Knochenimplantatentfernung an Radius und Ulna (proximal / Schaft / distal),
+sonstiges
+
 Z78.63.99
 
-Knochenimplantatentfernung an Radius und Ulna,
-sonstige
+Knochenimplantatentfernung an Radius und Ulna, sonstige
 
 Z78.64
 
@@ -2365,31 +2447,17 @@ Knochenimplantatentfernung an Karpalia und Metakarpalia
 
 Z78.64.00
 
-Knochenimplantatentfernung an Karpalia und Metakarpalia, n.n.bez.
+Knochenimplantatentfernung an Karpalia und Metakarpalia, nicht näher bezeichnet
 
 Z78.64.01
 
-Knochenimplantatentfernung an Karpalia und Metakarpalia, (intramedullärer) Draht, Schraube, Zuggurtung/Cerclage, (winkelstabile) Platte, Fixateur
-externe, Ringfixateur, (Blount-)Klammern
-Knochenimplantatentfernung an Karpalia und Metakarpalia, Entfernung eines Knochen(teil)ersatzes an
-Karpalia und Metakarpalia
+Knochenimplantatentfernung an Karpalia und Metakarpalia, (intramedullärer)
+Draht, Schraube, Zuggurtung / Cerclage, (winkelstabile) Platte, Fixateur externe, Ringfixateur, (Blount-)Klammern
 
 Z78.64.05
 
-6
-
-Kranken- und Unfallversicherung
-
-Krankenversicherung: Verordnung
-
-Anhang 3
-
-834.410
-
-Kategorie/
-CHOP 2018
-
-Bezeichnung
+Knochenimplantatentfernung an Karpalia und Metakarpalia, Entfernung eines
+Knochen(teil)ersatzes an Karpalia und Metakarpalia
 
 Z78.64.08
 
@@ -2405,16 +2473,16 @@ Knochenimplantatentfernung an der Patella
 
 Z78.66.00
 
-Knochenimplantatentfernung an der Patella, n.n.bez.
+Knochenimplantatentfernung an der Patella, nicht näher bezeichnet
 
 Z78.66.01
 
-Knochenimplantatentfernung an der Patella, (intramedullärer) Draht, Schraube, Zuggurtung/
-Cerclage, Fixateur externe, (Blount-) Klammern
-Knochenimplantatentfernung an der Patella, sonstiges
-Osteosynthesematerial
+Knochenimplantatentfernung an der Patella, (intramedullärer) Draht, Schraube, Zuggurtung / Cerclage, Fixateur externe, (Blount-) Klammern
 
 Z78.66.08
+
+Knochenimplantatentfernung an der Patella, sonstiges Osteosynthesematerial
+
 Z78.66.99
 
 Knochenimplantatentfernung an der Patella, sonstige
@@ -2425,40 +2493,50 @@ Knochenimplantatentfernung an Tibia und Fibula
 
 Z78.67.00
 
-Knochenimplantatentfernung an Tibia und Fibula,
-n.n.bez.
+Knochenimplantatentfernung an Tibia und Fibula, nicht näher bezeichnet
 
 Z78.67.01
 
-Knochenimplantatentfernung an Tibia und Fibula,
-(intramedullärer) Draht, Schraube, Zuggurtung/
-Cerclage, Fixateur externe, Ringfixateur, (Blount-)
+Knochenimplantatentfernung an Tibia und Fibula, (intramedullärer) Draht,
+Schraube, Zuggurtung / Cerclage, Fixateur externe, Ringfixateur, (Blount-)
 Klammern
-Knochenimplantatentfernung an Tibia und Fibula,
-Entfernung eines Knochen(teil)ersatzes an Tibia und
-Fibula
-Knochenimplantatentfernung an der Tibia, dynamische Kompressionsschraube
 
 Z78.67.05
 
+Knochenimplantatentfernung an Tibia und Fibula, Entfernung eines Knochen(teil)ersatzes an Tibia und Fibula
+
 Z78.67.13
+
+Knochenimplantatentfernung an der Tibia, dynamische Kompressionsschraube
+
 Z78.67.21
 
 Knochenimplantatentfernung an der Fibula, (winkelstabile) Platte
 
 Z78.67.22
 
-Knochenimplantatentfernung an der Fibula, Marknagel, Verriegelungsnagel, Transfixationsnagel
+Knochenimplantatentfernung an der Fibula, Marknagel, Verriegelungsnagel,
+Transfixationsnagel
 
 Z78.67.28
 
-Knochenimplantatentfernung an Tibia und Fibula,
-sonstiges Osteosynthesematerial
+Knochenimplantatentfernung an Tibia und Fibula, sonstiges Osteosynthesematerial
 
+6
+
+Krankenversicherung: Verordnung
+
+Ziffer
+
+Anhang 3 834.410
+
+Kategorie/
+CHOP
+Bezeichnung
+2019
 Z78.67.99
 
-Knochenimplantatentfernung an Tibia und Fibula,
-sonstige
+Knochenimplantatentfernung an Tibia und Fibula, sonstige
 
 Z78.68
 
@@ -2466,92 +2544,99 @@ Knochenimplantatentfernung an Tarsalia und Metatarsalia
 
 Z78.68.00
 
-Knochenimplantatentfernung an Tarsalia und Metatarsalia, n.n.bez.
+Knochenimplantatentfernung an Tarsalia und Metatarsalia, nicht näher bezeichnet
 
-7
-
-834.410 Anhang 3
 Kategorie/
-CHOP 2018
+Ziffer CHOP
+2019
 
 Bezeichnung
 
 Z78.68.01
 
-Knochenimplantatentfernung an Tarsalia und Metatarsalia, (intramedullärer) Draht, Schraube, Zuggurtung/Cerclage, winkelstabile) Platte, Fixateur externe,
-Ringfixateur, (Blount-)Klammern
-Knochenimplantatentfernung an Tarsalia und Metatarsalia, Entfernung eines Knochen(teil)ersatzes an
-sonstigen Tarsalia und Metatarsalia
-Knochenimplantatentfernung an Tarsalia und Metatarsalia, sonstiges Osteosynthesematerial
+Knochenimplantatentfernung an Tarsalia und Metatarsalia, (intramedullärer)
+Draht, Schraube, Zuggurtung/Cerclage, winkelstabile) Platte, Fixateur externe, Ringfixateur, (Blount-)Klammern
 
 Z78.68.06
 
+Knochenimplantatentfernung an Tarsalia und Metatarsalia, Entfernung eines
+Knochen(teil)ersatzes an sonstigen Tarsalia und Metatarsalia
+
 Z78.68.08
+
+Knochenimplantatentfernung an Tarsalia und Metatarsalia, sonstiges Osteosynthesematerial
+
 Z78.68.99
 
 Knochenimplantatentfernung an Tarsalia und Metatarsalia, sonstige
 
 Z78.69
 
-Knochenimplantatentfernung an anderen näher bezeichneten Knochen, ausser Gesichtsschädelknochen
+Knochenimplantatentfernung an anderen näher bezeichneten Knochen, ausser
+Gesichtsschädelknochen
 
 Z78.69.00
 
-Knochenimplantatentfernung an anderen näher bezeichneten Knochen, ausser Gesichtsschädelknochen,
-n.n.bez.
-Knochenimplantatentfernung an Phalangen der Hand,
-(intramedullärer) Draht, Schraube, Zuggurtung/
-Cerclage, (winkelstabile) Platte, Fixateur externe,
-(Blount-)Klammern
-Knochenimplantatentfernung an anderen näher bezeichneten Knochen, ausser Gesichtsschädelknochen,
-Entfernung eines Knochen(teil)ersatzes an Phalangen
-der Hand
-Knochenimplantatentfernung an Phalangen der Hand,
-sonstiges Osteosynthesematerial
+Knochenimplantatentfernung an anderen näher bezeichneten Knochen, ausser
+Gesichtsschädelknochen, nicht näher bezeichnet
 
 Z78.69.11
 
+Knochenimplantatentfernung an Phalangen der Hand, (intramedullärer) Draht,
+Schraube, Zuggurtung/
+Cerclage, (winkelstabile) Platte, Fixateur externe, (Blount-)Klammern
+
 Z78.69.15
 
+Knochenimplantatentfernung an anderen näher bezeichneten Knochen, ausser
+Gesichtsschädelknochen, Entfernung eines Knochen(teil)ersatzes an Phalangen der Hand
+
 Z78.69.18
+
+Knochenimplantatentfernung an Phalangen der Hand, sonstiges Osteosynthesematerial
+
 Z78.69.31
 
+Knochenimplantatentfernung an Talus und Kalkaneus, (intramedullärer)
+Draht, Schraube, Zuggurtung/Cerclage, (winkelstabile) Platte, Fixateur externe, Ringfixateur, (Blount-)Klammern
+
 Z78.69.38
+
+Knochenimplantatentfernung an Talus und Kalkaneus, sonstiges Osteosynthesematerial
+
 Z78.69.41
+
+Knochenimplantatentfernung an Phalangen des Fusses, (intramedullärer)
+Draht, Schraube, Zuggurtung/
+Cerclage, (winkelstabile) Platte, Fixateur externe, (Blount-)Klammern
 
 Z78.69.45
 
+Knochenimplantatentfernung an anderen näher bezeichneten Knochen, ausser
+Gesichtsschädelknochen, Entfernung eines Knochen(teil)ersatzes an Phalangen des Fusses
+
 Z78.69.48
-Z78.69.51
 
-8
-
-Kranken- und Unfallversicherung
-
-Knochenimplantatentfernung an Talus und Kalkaneus, (intramedullärer) Draht, Schraube, Zuggurtung/Cerclage, (winkelstabile) Platte, Fixateur externe, Ringfixateur, (Blount-)Klammern
-Knochenimplantatentfernung an Talus und Kalkaneus, sonstiges Osteosynthesematerial
-Knochenimplantatentfernung an Phalangen des Fusses, (intramedullärer) Draht, Schraube, Zuggurtung/
-Cerclage, (winkelstabile) Platte, Fixateur externe,
-(Blount-)Klammern
-Knochenimplantatentfernung an anderen näher bezeichneten Knochen, ausser Gesichtsschädelknochen,
-Entfernung eines Knochen(teil)ersatzes an Phalangen
-des Fusses
 Knochenimplantatentfernung an Phalangen des Fusses, sonstiges Osteosynthesematerial
-Knochenimplantatentfernung an anderen näher bezeichneten Knochen, Draht, Zuggurtung/Cerclage,
-Blount-Klammern
+
+7
 
 Krankenversicherung: Verordnung
 
+Kategorie/
+Ziffer CHOP
+2019
+
 2.4
 
-Anhang 3
-
-834.410
-
-Kategorie/
-CHOP 2018
+Anhang 3 834.410
 
 Bezeichnung
+
+Z78.69.51
+
+Knochenimplantatentfernung an anderen näher bezeichneten Knochen, Draht,
+Zuggurtung/Cerclage, Blount-Klammern
 
 Z78.69.71
 
@@ -2568,7 +2653,7 @@ Detail der Subkategorie 80.26
 
 Z80.26.00
 
-Arthroskopie des Knies, n.n.bez.
+Arthroskopie des Knies, nicht näher bezeichnet
 
 Z80.26.10
 
@@ -2592,7 +2677,7 @@ Detail der Subkategorie 80.6X
 
 Z80.6X.00
 
-Meniskektomie am Knie, n.n.bez.
+Meniskektomie am Knie, nicht näher bezeichnet
 
 Z80.6X.10
 
@@ -2608,8 +2693,7 @@ Meniskektomie am Knie, sonstige
 
 Z80.86
 
-Sonstige lokale Exzision oder Destruktion einer
-Gelenksläsion am Knie
+Sonstige lokale Exzision oder Destruktion einer Gelenksläsion am Knie
 
 Z80.86.0
 
@@ -2622,16 +2706,6 @@ Débridement am Kniegelenk
 Z80.86.13
 
 Exzision eines Meniskusganglions am Kniegelenk
-
-9
-
-834.410 Anhang 3
-Kategorie/
-CHOP 2018
-
-Kranken- und Unfallversicherung
-
-Bezeichnung
 
 3.
 
@@ -2646,8 +2720,19 @@ Ligatur und Stripping von Varizen
 
 Z38.50
 
-Ligatur und Stripping von Varizen, Lokalisation
-n.n.bez.
+Ligatur und Stripping von Varizen, Lokalisation nicht näher bezeichnet
+
+8
+
+Krankenversicherung: Verordnung
+
+Kategorie/
+Ziffer CHOP
+2019
+
+Anhang 3 834.410
+
+Bezeichnung
 
 Z38.59
 
@@ -2659,68 +2744,85 @@ Detail der Subkategorie 38.59
 
 Z38.59.00
 
-Ligatur und Stripping von Varizen der unteren Extremität, n.n.bez.
+Ligatur und Stripping von Varizen der unteren Extremität, nicht näher bezeichnet
 
 Z38.59.10
 
-Ligatur, Exzision und Stripping von Varizen und Vv.
-perforantes der unteren Extremität (als selbstständiger
-Eingriff)
-Crossektomie und Stripping von Varizen der unteren
-Extremität, n.n.bez.
+Ligatur, Exzision und Stripping von Varizen und Vv. perforantes der unteren
+Extremität (als selbstständiger Eingriff)
 
 Z38.59.20
-exkl. beidseitiger Eingriff 2)
-Z38.59.21
-exkl. beidseitiger Eingriff 2)
-Z38.59.22
-exkl. beidseitiger Eingriff 2)
-Z38.59.23
-exkl. beidseitiger Eingriff 2)
-Z38.59.30
-exkl. beidseitiger Eingriff 2)
-Z38.59.31
-exkl. beidseitiger Eingriff 2)
-Z38.59.32
-exkl. beidseitiger Eingriff 2)
-Z38.59.33
-exkl. beidseitiger Eingriff 2)
-Z38.59.40
-Z38.59.50
+exkl. beidseitiger
+Eingriff 2)
 
-10
+Crossektomie und Stripping von Varizen der unteren Extremität, nicht näher
+bezeichnet
+
+Z38.59.21
+exkl. beidseitiger
+Eingriff 2)
 
 Crossektomie und Stripping, V. saphena magna
 
+Z38.59.22
+exkl. beidseitiger
+Eingriff 2)
+
 Crossektomie und Stripping, V. saphena parva
 
-Crossektomie und Stripping, Vv. saphenae magna et
-parva
-(Isolierte) Crossektomie, n.n.bez.
+Z38.59.23
+exkl. beidseitiger
+Eingriff 2)
+
+Crossektomie und Stripping, Vv. saphenae magna et parva
+
+Z38.59.30
+exkl. beidseitiger
+Eingriff 2)
+
+(Isolierte) Crossektomie, nicht näher bezeichnet
+
+Z38.59.31
+exkl. beidseitiger
+Eingriff 2)
 
 (Isolierte) Crossektomie, V. saphena magna
 
+Z38.59.32
+exkl. beidseitiger
+Eingriff 2)
+
 (Isolierte) Crossektomie, V. saphena parva
+
+Z38.59.33
+exkl. beidseitiger
+Eingriff 2)
 
 (Isolierte) Crossektomie, Vv. saphena magna et parva
 
+Z38.59.40
+
 Lokale Lasertherapie von Varizen
+
+Z38.59.50
+
 Endoluminale Therapie von Varizen
-
-Krankenversicherung: Verordnung
-
-Anhang 3
-
-834.410
-
-Kategorie/
-CHOP 2018
-
-Bezeichnung
 
 Z38.59.51
 
 Endovenöse Lasertherapie von Varizen [EVLT]
+
+9
+
+Krankenversicherung: Verordnung
+
+Kategorie/
+Ziffer CHOP
+2019
+
+Anhang 3 834.410
+
+Bezeichnung
 
 Z38.59.52
 
@@ -2783,11 +2885,11 @@ Detail der Subkategorie 49.46
 
 Z49.46.00
 
-Exzision von Hämorrhoiden, n.n.bez.
+Exzision von Hämorrhoiden, nicht näher bezeichnet
 
 Z49.46.10
 
-Exzision von Hämorrhoiden, StaplerHämorrhoidopexie
+Exzision von Hämorrhoiden, Stapler-Hämorrhoidopexie
 
 Z49.46.11
 
@@ -2796,17 +2898,6 @@ Exzision von Hämorrhoiden, Ligatur einer A. haemorrhoidalis
 Z49.46.12
 
 Exzision von Hämorrhoiden mit plastischer Rekonstruktion
-
-11
-
-834.410 Anhang 3
-
-4.2
-
-Kategorie/
-CHOP 2018
-
-Bezeichnung
 
 Z49.46.99
 
@@ -2824,9 +2915,21 @@ Z49.49.0
 
 Detail der Subkategorie 49.49
 
+10
+
+Krankenversicherung: Verordnung
+
+Kategorie/
+Ziffer CHOP
+2019
+
+4.2
+
+Bezeichnung
+
 Z49.49.00
 
-Sonstige Massnahmen an Hämorrhoiden, n.n.bez.
+Sonstige Massnahmen an Hämorrhoiden, nicht näher bezeichnet
 
 Z49.49.10
 
@@ -2840,8 +2943,7 @@ Z49.49.99
 
 Sonstige Massnahmen an Hämorrhoiden, sonstige
 
-Inguinalhernien exkl. beidseitiger Eingriff und exkl. Eingriffe bei
-Rezidivhernien
+Inguinalhernien exkl. beidseitiger Eingriff und exkl. Eingriffe bei Rezidivhernien
 Z53
 
 Hernienoperationen
@@ -2852,7 +2954,7 @@ Operation einer Inguinalhernie
 
 Z53.00
 
-Operation einer Inguinalhernie, n.n.bez.
+Operation einer Inguinalhernie, nicht näher bezeichnet
 
 Z53.06
 
@@ -2864,14 +2966,16 @@ Detail der Subkategorie 53.06
 
 Z53.06.11
 
-Z53.07
+Operation einer Inguinalhernie, offen
+chirurgisch, ohne Implantation von Membranen oder Netzen
+
+Z53.06.21
 
 Operation einer Inguinalhernie, offen
-chirurgisch, ohne Implantation von Membranen oder
-Netzen
-Operation einer Inguinalhernie, offen
-chirurgisch, mit Implantation von Membranen und
-Netzen
+chirurgisch, mit Implantation von Membranen und Netzen
+
+Z53.07
+
 Operation einer Inguinalhernie, laparoskopisch
 
 Z53.07.0
@@ -2888,28 +2992,12 @@ Z53.07.21
 Operation einer Inguinalhernie, laparoskopisch,
 mit Implantation von Membranen und Netzen
 
-Z53.06.21
-
-12
-
-Kranken- und Unfallversicherung
-
-Krankenversicherung: Verordnung
-
+Z53.09
 4.3
 
-Anhang 3
-
-Kategorie/
-CHOP 2018
-
-Bezeichnung
-
-Z53.09
+Anhang 3 834.410
 
 Operation einer Inguinalhernie, sonstige
-
-834.410
 
 Zirkumzision
 Z64
@@ -2930,6 +3018,19 @@ Eingriffe an der Zervix
 Z67
 
 Operationen an der Cervix uteri
+11
+
+Krankenversicherung: Verordnung
+
+Kategorie/
+Ziffer CHOP
+2019
+
+5.2
+
+Anhang 3 834.410
+
+Bezeichnung
 
 Z67.0
 
@@ -2957,8 +3058,7 @@ Konisation der Zervix
 
 Z67.3
 
-Sonstige Exzision oder Destruktion von Läsion oder
-Gewebe an der Zervix
+Sonstige Exzision oder Destruktion von Läsion oder Gewebe an der Zervix
 
 Z67.31
 
@@ -2974,37 +3074,21 @@ Destruktion einer Läsion an der Zervix durch Kryochirurgie
 
 Z67.34
 
-Destruktion von Läsion oder Gewebe an der Zervix
-durch Elektrokoagulation
+Destruktion von Läsion oder Gewebe an der Zervix durch Elektrokoagulation
 
 Z67.35
 
-Destruktion von Läsion oder Gewebe an der Zervix
-durch Laserkoagulation
+Destruktion von Läsion oder Gewebe an der Zervix durch Laserkoagulation
 
 Z67.39
 
-Sonstige Exzision oder Destruktion von Läsion oder
-Gewebe an der Zervix, sonstige
-
-13
-
-834.410 Anhang 3
-Kategorie/
-CHOP 2018
-5.2
-
-14
-
-Kranken- und Unfallversicherung
-
-Bezeichnung
+Sonstige Exzision oder Destruktion von Läsion oder Gewebe an der Zervix,
+sonstige
 
 Eingriffe am Uterus
 Z68.1
 
-Diagnostische Massnahmen an Uterus und uterinem
-Halteapparat
+Diagnostische Massnahmen an Uterus und uterinem Halteapparat
 
 Z68.11
 
@@ -3012,8 +3096,7 @@ Digitale Untersuchung des Uterus
 
 Z68.12
 
-Diagnostische Endoskopie an Uterus und uterinem
-Halteapparat
+Diagnostische Endoskopie an Uterus und uterinem Halteapparat
 
 Z68.12.0
 
@@ -3021,12 +3104,12 @@ Detail der Subkategorie 68.12
 
 Z68.12.00
 
-Diagnostische Endoskopie an Uterus und uterinem
-Halteapparat, n.n.bez.
+Diagnostische Endoskopie an Uterus und uterinem Halteapparat, nicht näher
+bezeichnet
 
 Z68.12.10
 
-Hysteroskopie, n.n.bez.
+Hysteroskopie, nicht näher bezeichnet
 
 Z68.12.11
 
@@ -3036,14 +3119,25 @@ Z68.12.12
 
 Diagnostische Hysterosalpingoskopie
 
+12
+
+Krankenversicherung: Verordnung
+
+Kategorie/
+Ziffer CHOP
+2019
+
+Anhang 3 834.410
+
+Bezeichnung
+
 Z68.12.19
 
 Hysteroskopie, sonstige
 
 Z68.12.99
 
-Diagnostische Endoskopie an Uterus und uterinem
-Halteapparat, sonstige
+Diagnostische Endoskopie an Uterus und uterinem Halteapparat, sonstige
 
 Z68.15
 
@@ -3054,10 +3148,14 @@ Z68.16
 Geschlossene Biopsie am Uterus
 
 Z68.23
-exkl. chirurgische Endometriumdestruktion
-Z69
+exkl. chirurgische
+Endometriumdestruktion
 
 Endometrium-Abtragung
+
+Z69
+
+Sonstige Operationen an Uterus und uterinem Halteapparat
 
 Z69.0
 
@@ -3065,14 +3163,12 @@ Dilatation und Curettage am Uterus
 
 Z69.01
 
-Dilatation und Curettage zur Beendigung einer
-Schwangerschaft
+Dilatation und Curettage zur Beendigung einer Schwangerschaft
 
 Z69.02
-
-Dilatation und Curettage im Anschluss an Geburt
-oder Abort
-
+exklusive
+Dilatation und Curettage im Anschluss an Geburt oder Abort
+nach Geburt
 Z69.09
 
 Dilatation und Curettage am Uterus, sonstige
@@ -3081,29 +3177,14 @@ Z69.5
 
 Aspirationscurettage am Uterus
 
-Sonstige Operationen an Uterus und uterinem Halteapparat
-
-Krankenversicherung: Verordnung
-
-Anhang 3
-
-834.410
-
-Kategorie/
-CHOP 2018
-
-Bezeichnung
-
 Z69.51
 
-Aspirationscurettage am Uterus zur Beendigung einer
-Schwangerschaft
+Aspirationscurettage am Uterus zur Beendigung einer Schwangerschaft
 
 Z69.52
-
-Aspirationscurettage im Anschluss an Geburt oder
-Abort
-
+Aspirationscurettage im Anschluss an Geburt oder Abort
+exklusive
+nach Geburt
 Z69.59
 
 Aspirationscurettage am Uterus, sonstige
@@ -3121,8 +3202,8 @@ Extrakorporelle Stosswellen-Lithotripsie [ESWL]
 
 Z98.51
 
-Extrakorporelle Stosswellen-Lithotripsie [ESWL]
-von Niere, Ureter und/oder Blase
+Extrakorporelle Stosswellen-Lithotripsie [ESWL] von Niere, Ureter und/oder
+Blase
 
 7.
 
@@ -3131,6 +3212,12 @@ HNO
 7.1
 
 Tonsillotomie und Adenoidektomie
+13
+
+Krankenversicherung: Verordnung
+
+Anhang 3 834.410
+
 Z28.2
 
 Tonsillektomie ohne Adenoidektomie
@@ -3145,18 +3232,16 @@ Detail der Subkategorie 28.2X
 
 Z28.2X.10
 
-Partielle Resektion der Tonsille [Tonsillotomie] ohne
-Adenoidektomie
+Partielle Resektion der Tonsille [Tonsillotomie] ohne Adenoidektomie
 
 Z28.6
 
 Adenoidektomie ohne Tonsillektomie
 
 Erläuterungen
-Die grau unterlegten CHOP-Codes sind Titel und dürfen nicht kodiert
-werden.
+Die grau unterlegten CHOP-Codes sind Titel und dürfen nicht kodiert werden.
 Fussnoten
 2)
 Kodierung mit ICD-Code für Seitigkeit.
 
-15
+14
