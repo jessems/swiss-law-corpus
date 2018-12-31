@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867"
 title: "Ordonnance du 27 juin 1995 sur l'assurance-maladie (OAMal)"
 short: "OAMal"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20180101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance-maladie
 832.102
 
 (OAMal)
-du 27 juin 1995 (Etat le 1er janvier 2018)
+du 27 juin 1995 (Etat le 1er janvier 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale des assurances
@@ -49,8 +49,10 @@ Obligation de s’assurer
 
 a.7 les ressortissants étrangers qui disposent d’une autorisation de courte durée
 ou d’une autorisation de séjour, au sens des art. 32 et 33 de la loi fédérale du
-16 décembre 2005 sur les étrangers (LEtr)8, valable au moins trois mois;
-b.9 les ressortissants étrangers exerçant une activité dépendante et dont l’autorisation de courte durée est valable moins de trois mois, lorsqu’ils ne bénéfiRO 1995 3867
+16 décembre 2005 sur les étrangers et l’intégration (LEI)8, valable au moins
+trois mois;
+
+RO 1995 3867
 1
 RS 830.1
 2
@@ -68,10 +70,9 @@ RS 210
 Nouvelle teneur selon le ch. I 4 de l’O du 24 oct. 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 5627).
 8
-RS 142.20
-9
-Nouvelle teneur selon le ch. I 4 de l’O du 24 oct. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 5627).
+RS 142.20. Le titre a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la
+LF du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de
+cette mod. dans tout le texte.
 
 1
 
@@ -79,18 +80,18 @@ Nouvelle teneur selon le ch. I 4 de l’O du 24 oct. 2007, en vigueur depuis le
 
 Assurance en cas de maladie et d’accidents
 
-cient pas d’une couverture d’assurance équivalente pour les traitements en
+b.9 les ressortissants étrangers exerçant une activité dépendante et dont l’autorisation de courte durée est valable moins de trois mois, lorsqu’ils ne bénéficient pas d’une couverture d’assurance équivalente pour les traitements en
 Suisse;
 c.10 les personnes qui ont déposé une demande d’asile en Suisse conformément à
 l’art. 18 de la loi du 26 juin 1998 sur l’asile (LAsi)11, les personnes qui se
 sont vu accorder la protection provisoire selon l’art. 66 LAsi et les personnes
 pour lesquelles une admission provisoire a été décidée conformément à l’art.
-83 LEtr;
-d.12 les personnes qui résident dans un Etat membre de l’Union européenne et
+83 LEI;
+d.12 les personnes qui résident dans un État membre de l’Union européenne et
 qui sont soumises à l’assurance suisse en vertu de l’Accord du 21 juin 1999
 entre, d’une part, la Confédération suisse et, d’autre part, la Communauté
-européenne et ses Etats membres, sur la libre circulation des personnes
-(Accord sur la libre circulation des personnes)13 et de son annexe II, mentionnés à l’art. 95a, let. a, de la loi;
+européenne et ses États membres, sur la libre circulation des personnes (Accord sur la libre circulation des personnes)13 et de son annexe II, mentionnés
+à l’art. 95a, let. a, de la loi;
 e.14 les personnes qui résident en Islande ou en Norvège et qui sont soumises à
 l’assurance suisse en vertu de l’Accord du 21 juin 2001 amendant la Convention instituant l’Association européenne de libre-échange (Accord
 AELE)15, de son annexe K et de l’appendice 2 de l’annexe K, mentionnés à
@@ -103,6 +104,7 @@ au plus et qui, en vertu de l’Accord sur la libre circulation des personnes ou
 de l’Accord AELE, n’ont pas besoin d’une autorisation de séjour, lorsqu’elles ne bénéficient pas d’une couverture d’assurance équivalente pour
 les traitements en Suisse.
 
+9
 10
 11
 12
@@ -114,6 +116,8 @@ les traitements en Suisse.
 
 2
 
+Nouvelle teneur selon le ch. I 4 de l’O du 24 oct. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 5627).
 Nouvelle teneur selon le ch. I 4 de l’O du 24 oct. 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 5627).
 RS 142.31
@@ -147,14 +151,14 @@ les personnes qui séjournent en Suisse dans le seul but de suivre un traitement
 
 c.20 les personnes qui, en vertu de l’Accord sur la libre circulation des personnes21 et de son annexe II, de l’Accord AELE22, de son annexe K et de
 l’appendice 2 de l’annexe K ou d’une convention sur la sécurité sociale, sont
-soumises aux dispositions légales d’un autre Etat parce qu’elles exercent une
-activité lucrative dans cet Etat;
+soumises aux dispositions légales d’un autre État parce qu’elles exercent une
+activité lucrative dans cet État;
 d.23 les personnes qui, parce qu’elles perçoivent une prestation d’une assurancechômage étrangère en vertu de l’Accord sur la libre circulation des personnes et de son annexe II ou de l’Accord AELE, de son annexe K et de
 l’appendice 2 de l’annexe K, sont assujetties aux dispositions légales d’un
-autre Etat;
+autre État;
 e.24 les personnes qui n’ont pas droit à une rente suisse, mais qui, en vertu de
 l’Accord sur la libre circulation des personnes et de son annexe II, ont droit à
-une rente d’un Etat membre de l’Union européenne ou qui, en vertu de
+une rente d’un État membre de l’Union européenne ou qui, en vertu de
 l’Accord AELE, de son annexe K et de l’appendice 2 de l’annexe K, ont
 droit à une rente islandaise ou norvégienne;
 f.25 les personnes qui sont assurées en tant que membres de la famille des personnes mentionnées aux let. c, d ou e, auprès de l’assurance-maladie étrangère de ces dernières et qui soit ont droit à l’entraide en matière de prestations, soit bénéficient d’une couverture équivalente pour les traitements en
@@ -195,13 +199,13 @@ Introduite par le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 
 Assurance en cas de maladie et d’accidents
 
 2 Sont exceptées sur requête les personnes qui sont obligatoirement assurées contre
-la maladie en vertu du droit d’un Etat avec lequel il n’existe pas de réglementation
+la maladie en vertu du droit d’un État avec lequel il n’existe pas de réglementation
 sur la délimitation de l’obligation de s’assurer, dans la mesure où l’assujettissement
 à l’assurance suisse signifierait une double charge et pour autant qu’elles bénéficient
 d’une couverture d’assurance équivalente pour les traitements en Suisse. La requête
 doit être accompagnée d’une attestation écrite de l’organisme étranger compétent
 donnant tous les renseignements nécessaires.27
-3 …28
+3 ...28
 4 Sont exceptées sur requête les personnes qui séjournent en Suisse dans le cadre
 
 d’une formation ou d’un perfectionnement, telles que les étudiants, les écoliers et les
@@ -212,7 +216,7 @@ Suisse.29 La requête doit être accompagnée d’une attestation écrite de l�
 étranger compétent donnant tous les renseignements nécessaires. L’autorité cantonale compétente peut excepter ces personnes de l’obligation de s’assurer pour trois
 années au plus. Sur requête, l’exception peut être prolongée pour trois autres années
 au plus. L’intéressé ne peut revenir sur l’exception ou la renonciation à une exception sans raisons particulières.30
-4bis …31
+4bis ...31
 5 Sont exceptés sur requête les travailleurs détachés en Suisse qui sont exemptés de
 
 l’obligation de payer les cotisations de l’assurance-vieillesse, survivants et invalidité
@@ -223,11 +227,11 @@ prestations prévues par la LAMal soient assurées pour les traitements en Suiss
 Cette disposition est applicable par analogie aux autres personnes exemptées de
 l’obligation de payer des cotisations de l’AVS/AI par une autorisation exceptionnelle prévue dans une convention internationale en cas de séjour temporaire en
 Suisse. L’intéressé ou son employeur ne peut revenir sur l’exception ou la renonciation à une exception.32
-6 Sont exceptées sur requête les personnes qui résident dans un Etat membre de
+6 Sont exceptées sur requête les personnes qui résident dans un État membre de
 
 l’Union européenne, pour autant qu’elles puissent être exceptées de l’obligation de
 s’assurer en vertu de l’Accord sur la libre circulation des personnes et de son annexe
-II et qu’elles prouvent qu’elles bénéficient dans l’Etat de résidence et lors d’un
+II et qu’elles prouvent qu’elles bénéficient dans l’État de résidence et lors d’un
 27
 28
 29
@@ -255,7 +259,7 @@ Assurance-maladie. O
 
 832.102
 
-séjour dans un autre Etat membre de l’Union européenne et en Suisse d’une couverture en cas de maladie.33
+séjour dans un autre État membre de l’Union européenne et en Suisse d’une couverture en cas de maladie.33
 7 Sont exceptées sur requête les personnes qui disposent d’une autorisation de séjour
 
 pour personnes sans activité lucrative conformément à l’Accord sur la libre circulation des personnes et à l’Accord AELE, pour autant que, pendant toute la durée de
@@ -368,13 +372,13 @@ Personnes jouissant de privilèges en vertu du droit international
 
 1 Les personnes bénéficiaires de privilèges, d’immunités et de facilités visées à
 
-l’art. 2, al. 2, let. a et c, de la loi du 22 juin 2007 sur l’Etat hôte38, à l’exception des
+l’art. 2, al. 2, let. a et c, de la loi du 22 juin 2007 sur l’État hôte38, à l’exception des
 domestiques privés, ne sont pas tenues de s’assurer. Elles peuvent demander à être
 soumises à l’assurance suisse.
 2 Les domestiques privés des personnes bénéficiaires mentionnées à l’al. 1 sont
 
-soumis à l’assurance obligatoire lorsqu’ils ne sont pas assurés dans l’Etat de
-l’employeur ou dans un Etat tiers. Le DFAE règle les modalités d’application de
+soumis à l’assurance obligatoire lorsqu’ils ne sont pas assurés dans l’État de
+l’employeur ou dans un État tiers. Le DFAE règle les modalités d’application de
 cette disposition.
 3 Les personnes qui ont cessé d’exercer leurs fonctions auprès d’un bénéficiaire
 
@@ -383,8 +387,8 @@ institutionnel visé à l’art. 2, al. 1, let. a, b, i ou k, de la loi sur l’
 
 6
 
-Nouvelle teneur selon le ch. 15 de l’annexe à l’O du 7 déc. 2007 sur l’Etat hôte, en
-vigueur depuis le 1er janv. 2008 (RO 2007 6657).
+Nouvelle teneur selon l’annexe ch. 15 de l’O du 7 déc. 2007 sur l’État hôte, en vigueur
+depuis le 1er janv. 2008 (RO 2007 6657).
 RS 192.12
 
 Assurance-maladie. O
@@ -560,8 +564,8 @@ sur la prolongation de l’obligation de s’assurer.
 57
 58
 
-Nouvelle teneur selon le ch. 15 de l’annexe à l’O du 7 déc. 2007 sur l’Etat hôte, en
-vigueur depuis le 1er janv. 2008 (RO 2007 6657).
+Nouvelle teneur selon l’annexe ch. 15 de l’O du 7 déc. 2007 sur l’État hôte, en vigueur
+depuis le 1er janv. 2008 (RO 2007 6657).
 Depuis le 1er janv. 2016: art. 2 et 3 de la loi du 16 sept. 2014 sur la surveillance de
 l’assurance-maladie (RS 832.12).
 RS 0.142.112.681
@@ -617,7 +621,7 @@ les parents de nouveau-nés soient informés en temps utile.
 1bis Les informations sur l’obligation d’assurance des détenteurs d’une autorisation
 de séjour de courte durée, d’une autorisation de séjour et d’une autorisation
 d’établissement valent d’office également pour les membres de la famille résidant
-dans un Etat membre de l’Union européenne, en Islande ou en Norvège.62
+dans un État membre de l’Union européenne, en Islande ou en Norvège.62
 2 L’autorité cantonale compétente statue sur les requêtes prévues aux art. 2, al. 2 à 5,
 
 et 6, al. 3.63
@@ -723,14 +727,14 @@ Titre 2
 Chapitre 1
 
 Organisation
-…
+...
 
 Art. 12 à 1569
 Art. 15a70
 
 Chapitre 2
 
-…
+...
 
 Art. 16 à 1871
 
@@ -749,10 +753,7 @@ d’entraide au lieu de résidence, ou de séjour, des assurés pour lesquels il
 droit, fondé sur l’art. 95a de la loi, à une entraide internationale en matière de prestations. Elle est en outre compétente pour l’exécution de l’entraide en matière de
 prestations et pour les tâches en tant qu’organisme de liaison en vertu d’autres
 accords internationaux.73
-2 L’institution commune assume également les tâches de coordination pour l’exécu-
 
-tion des engagements découlant de l’art. 95a de la loi. Elle assume en particulier les
-tâches suivantes:
 69
 70
 
@@ -762,11 +763,11 @@ tâches suivantes:
 
 12
 
-Abrogés par le ch. 3 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de l’assurancemaladie, avec effet au 1er janv. 2016 (RO 2015 5165).
-Introduit par le ch. I de l’O du 3 juil. 2001 (RO 2002 915). Abrogé par le ch. 3 de
-l’annexe à l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, avec effet au
-1er janv. 2016 (RO 2015 5165).
-Abrogés par le ch. 3 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de l’assurancemaladie, avec effet au 1er janv. 2016 (RO 2015 5165).
+Abrogés par l’annexe ch. 3 de l’O du 18 nov. 2015 sur la surveillance de l’assurancemaladie, avec effet au 1er janv. 2016 (RO 2015 5165).
+Introduit par le ch. I de l’O du 3 juil. 2001 (RO 2002 915). Abrogé par l’annexe ch. 3 de
+l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, avec effet au 1er janv.
+2016 (RO 2015 5165).
+Abrogés par l’annexe ch. 3 de l’O du 18 nov. 2015 sur la surveillance de l’assurancemaladie, avec effet au 1er janv. 2016 (RO 2015 5165).
 Nouvelle teneur selon le ch. I de l’O du 3 juil. 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 915).
 Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
@@ -776,18 +777,21 @@ Assurance-maladie. O
 
 832.102
 
+2 L’institution commune assume également les tâches de coordination pour l’exécu-
+
+tion des engagements découlant de l’art. 95a de la loi. Elle assume en particulier les
+tâches suivantes:
 a.
 
 elle établit les montants par personne que les assureurs doivent prendre en
-considération pour le calcul des primes des assurés résidant dans un Etat
+considération pour le calcul des primes des assurés résidant dans un État
 membre de l’Union européenne ou en Islande ou en Norvège, sur la base des
-statistiques de coûts reconnues de l’organe compétent de l’Union européenne (Commission administrative pour la coordination des régimes de sécurité sociale) ou des statistiques de l’Etat concerné;
+statistiques de coûts reconnues de l’organe compétent de l’Union européenne (Commission administrative pour la coordination des régimes de sécurité sociale) ou des statistiques de l’État concerné;
 
 b.
 
 elle élabore jusqu’au 31 mai un rapport à l’attention de l’OFSP sur l’exécution de l’entraide en matière de prestations indiquant le nombre de cas, les
-coûts totaux et les remboursements arriérés; les données sont présentées
-séparément pour chaque Etat membre de l’Union européenne, pour l’Islande,
+coûts totaux et les remboursements arriérés; les données sont présentées séparément pour chaque État membre de l’Union européenne, pour l’Islande,
 pour la Norvège et pour les assureurs suisses.74
 
 3 Les coûts résultant de l’exécution des tâches que l’institution commune remplit en
@@ -802,42 +806,54 @@ qu’organisme de liaison et les coûts des calculs mentionnés à l’al. 2, le
 à l’art. 42, al. 2, de la loi que l’assureur est le débiteur de la rémunération,
 l’institution commune est alors assimilée, lors de l’entraide en matière de prestations, à un assureur qui a conclu ladite convention.
 Art. 19a76
-Art. 19b77
-Art. 20 et 2178
 
+Répartition de la part cantonale entre les cantons
+
+1 Une fois que les assureurs ont présenté leurs créances conformément à l’art. 36b,
+
+al. 2, 2e phrase, l’institution commune calcule le montant dû par chaque canton au
+titre de la part cantonale visée à l’art. 49a, al. 3bis, 2e phrase, LAMal et demande à
+chaque canton le paiement de ce montant. Les chiffres fournis par le dernier relevé
+démographique de l’Office fédéral de la statistique sur la population résidante permanente moyenne sont déterminants pour le calcul de la population résidante du
+canton.
+2 Après
+
+réception des paiements des cantons, l’institution commune règle les
+créances des assureurs.
+
+3 Les cantons assument en proportion de leur population résidante les coûts que les
+
+tâches prévues par le présent article occasionnent à l’institution commune.
 74
 75
 76
 
-77
-
-78
-
 Nouvelle teneur selon le ch. I de l’O du 2 nov. 2011, en vigueur depuis le 1er avr. 2012
 (RO 2012 955).
 Nouvelle teneur selon le ch. I de l’O du 2 nov. 2011, en vigueur depuis le 1er avr. 2012
 (RO 2012 955).
-Introduit par le ch. I de l’O du 28 sept. 1998 (RO 1998 2634). Abrogé par le ch. 3 de
-l’annexe à l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, avec effet au
-1er janv. 2016 (RO 2015 5165).
-Introduit par le ch. I de l’O du 26 avr. 2006 (RO 2006 1717). Abrogé par le ch. 3 de
-l’annexe à l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, avec effet au
-1er janv. 2016 (RO 2015 5165).
-Abrogés par le ch. 3 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de l’assurancemaladie, avec effet au 1er janv. 2016 (RO 2015 5165).
+Introduit par le ch. I de l’O du 28 sept. 1998 (RO 1998 2634). Nouvelle teneur selon le
+ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2019 (RO 2017 6723).
 
 13
 
 832.102
-Art. 2279
 
 Assurance en cas de maladie et d’accidents
+
+4 Le conseil de fondation de l’institution commune édicte un règlement sur la mise
+
+en œuvre uniforme de la répartition de la part cantonale entre les cantons. Il consulte
+les cantons et les assureurs avant de l’adopter.
+Art. 19b77
+Art. 20 et 2178
+Art. 2279
 
 Contentieux
 
 1 En cas de litige entre l’institution commune et un assureur, l’art. 87 de la loi est
 
-applicable. L’al. 3 et l’art. 15 de l’ordonnance du 12 avril 1995 sur la compensation
-des risques dans l’assurance-maladie80 sont réservés.81
+applicable. L’al. 3 et l’art. 27 de l’ordonnance du 19 octobre 2016 sur la compensation des risques dans l’assurance-maladie80 sont réservés.81
 2 En
 
 cas de litige entre l’institution commune et un fournisseur de prestations,
@@ -845,22 +861,68 @@ l’art. 89 de la loi est applicable.
 
 3 L’institution commune tranche sous la forme d’une décision au sens de l’art. 5 de
 
-la loi fédérale du 20 décembre 1968 sur la procédure administrative82, en cas de
-litige qui l’oppose à un assureur concernant:
+la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)82 les litiges
+qui l’opposent à un assureur concernant:83
+
+77
+
+78
+79
+80
+81
+82
+83
+84
+85
+
+86
+
+14
+
 a.
 
-la redistribution des réserves selon l’art. 19a;
+la redistribution des réserves selon l’art. 43, al. 3, de la loi du 26 septembre
+2014 sur la surveillance de l’assurance-maladie (LSAMal)84;
 
 b.
 
-la perception de contributions au fonds couvrant les cas d’insolvabilité ou le
-paiement de prestations par ce fonds;
+les contributions des assureurs au financement du fonds d’insolvabilité selon
+l’art. 48, let. a, LSAMal;
 
 c.
 
-le versement de l’excédent de recettes au sens de l’art. 67, al. 2ter.83
+les versements issus du fonds d’insolvabilité selon l’art. 51, al. 1, LSAMal;85
 
-4 Les voies de droit sont régies par les dispositions générales de la procédure fédérale.84
+d.86
+
+la répartition de la part cantonale entre les cantons au sens de l’art. 19a.
+
+Introduit par le ch. I de l’O du 26 avr. 2006 (RO 2006 1717). Abrogé par l’annexe ch. 3
+de l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, avec effet au
+1er janv. 2016 (RO 2015 5165).
+Abrogés par l’annexe ch. 3 de l’O du 18 nov. 2015 sur la surveillance de l’assurancemaladie, avec effet au 1er janv. 2016 (RO 2015 5165).
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3908).
+RS 832.112.1
+Nouvelle teneur selon l’art. 31 de l’O du 19 oct. 2016 sur la compensation des risques
+dans l’assurance-maladie, en vigueur depuis le 1er janv. 2020 (RO 2016 4059).
+RS 172.021
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2019
+(RO 2017 6723).
+RS 832.12
+Introduit par le ch. I de l’O du 3 déc. 2004 (RO 2004 5075). Nouvelle teneur selon
+l’art. 31 de l’O du 19 oct. 2016 sur la compensation des risques dans l’assurance-maladie,
+en vigueur depuis le 1er janv. 2020 (RO 2016 4059).
+Introduite par le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2019
+(RO 2017 6723).
+
+Assurance-maladie. O
+
+832.102
+
+3bis Elle tranche sous la forme d’une décision au sens de l’art. 5 PA les litiges qui
+l’opposent à un canton concernant la répartition de la part cantonale entre les cantons au sens de l’art. 19a.87
+4 Les voies de droit sont régies par les dispositions générales de la procédure fédérale.88
 
 Chapitre 4
 
@@ -869,33 +931,40 @@ Promotion de la santé
 Art. 23
 1 Les art. 45 et 46 de la loi du 26 septembre 2014 sur la surveillance de l’assurance-
 
-maladie (LSAMal)85 sont applicables par analogie à la surveillance de l’institution
-visée à l’art. 19, al. 2, LAMal.86
+maladie (LSAMal)89 sont applicables par analogie à la surveillance de l’institution
+visée à l’art. 19, al. 2, LAMal.90
 2 L’institution adresse à l’OFSP, avec les documents requis pour la surveillance, sa
 
 proposition de contribution pour l’année suivante (art. 20, al. 1, LAMal). Cette proposition doit être accompagnée d’un programme d’activité et d’un budget.
-3 Le rapport de gestion est publié.87
+3 Le rapport de gestion est publié.91
 
-79
-80
-81
-82
-83
-84
-85
-86
+Chapitre 5
+Section 1
+
+Surveillance
+...
+
+Art. 24 à 2692
+
+Section 2
+
+Recours de l’OFSP
+
+Art. 2793
+1 Les jugements rendus par les tribunaux cantonaux des assurances (art. 57 LPGA et
+
+87 LAMal), par les tribunaux arbitraux cantonaux (art. 89 LAMal) et par le Tribunal
+
 87
+88
+89
+90
+91
+92
+93
 
-14
-
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3908).
-RS 832.112.1
-Nouvelle teneur selon le ch. I de l’O du 26 avr. 2006, en vigueur depuis le 10 mai 2006
-(RO 2006 1717).
-RS 172.021
-Introduit par le ch. I de l’O du 3 déc. 2004 (RO 2004 5075). Nouvelle teneur selon le ch. I
-de l’O du 26 avr. 2006, en vigueur depuis le 10 mai 2006 (RO 2006 1717).
+Introduit par le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2019
+(RO 2017 6723).
 Introduit par le ch. I de l’O du 26 avr. 2006, en vigueur depuis le 10 mai 2006
 (RO 2006 1717).
 RS 832.12
@@ -903,27 +972,17 @@ Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1e
 (RO 2017 6723).
 Introduit par le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 6723).
+Abrogés par l’annexe ch. 3 de l’O du 18 nov. 2015 sur la surveillance de l’assurancemaladie, avec effet au 1er janv. 2016 (RO 2015 5165).
+Nouvelle teneur selon le ch. II 95 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la
+révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007
+(RO 2006 4705).
 
-Assurance-maladie. O
-
-Chapitre 5
-Section 1
+15
 
 832.102
 
-Surveillance
-…
+Assurance en cas de maladie et d’accidents
 
-Art. 24 à 2688
-
-Section 2
-
-Recours de l’OFSP
-
-Art. 2789
-1 Les jugements rendus par les tribunaux cantonaux des assurances (art. 57 LPGA et
-
-87 LAMal), par les tribunaux arbitraux cantonaux (art. 89 LAMal) et par le Tribunal
 administratif fédéral en matière d’assurance-maladie sociale doivent être communiqués à l’OFSP.
 2 L’OFSP a qualité pour former un recours devant le Tribunal fédéral contre les
 
@@ -933,24 +992,15 @@ Section 3
 
 Données nécessaires à la surveillance
 
-Art. 2890
+Art. 2894
 
 Données des assureurs
 
-1 Les données communiquées par les assureurs conformément à l’art. 35, al. 2, de la
+1 Les
 
-loi du 26 septembre 2014 sur la surveillance de l’assurande-maladie (LSAMal)91
-servent à:92
-a.93 surveiller l’application uniforme de la LAMal et de la LSAMal;
-
-88
-89
-
-90
-91
-92
-93
-
+données communiquées par les assureurs conformément à l’art. 35, al. 2,
+LSAMal95 servent à:96
+a.97 surveiller l’application uniforme de la LAMal et de la LSAMal;
 b.
 
 suivre l’évolution des coûts;
@@ -964,24 +1014,6 @@ d.
 
 garantir l’égalité de traitement des assurés;
 
-Abrogés par le ch. 3 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de l’assurancemaladie, avec effet au 1er janv. 2016 (RO 2015 5165).
-Nouvelle teneur selon le ch. II 95 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la
-révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007
-(RO 2006 4705).
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5097).
-RS 832.12
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de
-l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de
-l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
-
-15
-
-832.102
-
-Assurance en cas de maladie et d’accidents
-
 e.
 
 garantir que les différences de primes correspondent aux différences de
@@ -993,7 +1025,7 @@ f.
 préparer les bases de décision permettant de prendre les mesures ordinaires
 et extraordinaires prévues par la loi en vue de la maîtrise des coûts;
 
-g.94 observer les effets de la loi et de la LSAMal et préparer les bases de décision
+g.98 observer les effets de la loi et de la LSAMal et préparer les bases de décision
 pour les modifications de la loi et des dispositions d’application de la loi qui
 s’avèrent nécessaires.
 2 L’OFSP veille à ce que la communication des données requises occasionne aussi
@@ -1001,10 +1033,35 @@ s’avèrent nécessaires.
 peu de travail que possible aux assureurs. Afin de limiter les coûts, il peut apparier
 ces données avec d’autres sources de données à condition de les avoir rendues
 anonymes. Il met les résultats des relevés de données à la disposition des organes
-participant à l’application de la LAMal et de la LSAMal.95
+participant à l’application de la LAMal et de la LSAMal.99
 3 Les assureurs transmettent à l’OFSP, chaque année et par assuré, notamment les
 
 données suivantes:
+94
+95
+96
+97
+98
+99
+
+16
+
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5097).
+RS 832.12
+Nouvelle teneur selon l’art. 31 de l’O du 19 oct. 2016 sur la compensation des risques
+dans l’assurance-maladie, en vigueur depuis le 1er janv. 2020 (RO 2016 4059).
+Nouvelle teneur selon l’annexe ch. 3 de l’O du 18 nov. 2015 sur la surveillance de
+l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
+Nouvelle teneur selon l’annexe ch. 3 de l’O du 18 nov. 2015 sur la surveillance de
+l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
+Nouvelle teneur selon le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er août 2016
+(RO 2016 2689).
+
+Assurance-maladie. O
+
+832.102
+
 a.
 
 l’âge, le sexe et le lieu de résidence des assurés;
@@ -1031,51 +1088,57 @@ f.
 le montant de la participation aux coûts perçue.
 
 3bis En vue de la prise en charge visée aux art. 71a à 71c, ils transmettent chaque
+
 année à l’OFSP la date de réception de la demande de garantie de prise en charge,
 l’indication, le nom du médicament, le nom du titulaire de l’autorisation, la décision
 relative aux prestations, la date de cette décision et le montant de la prise en charge
-en cas de décision positive.96
+en cas de décision positive.100
 4 Ils fournissent à l’OFSP les données mentionnées aux al. 3 et 3bis au moyen de
 supports de données électroniques. Ils peuvent en être dispensés par l’OFSP, à leur
 demande et pour une période limitée, dans la mesure où ils ne disposent pas des
-moyens techniques nécessaires.97
+moyens techniques nécessaires.101
 5 Ils fournissent les données mentionnées aux al. 3 et 3bis à leurs frais, de manière
 exacte et complète et dans les délais impartis. L’OFSP est responsable de garantir
-94
-95
-96
-97
-
-16
-
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de
-l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
-Nouvelle teneur selon le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er août 2016
-(RO 2016 2689).
-Introduit par le ch. I de l’O du 1er fév. 2017, en vigueur du 1er mars 2017 au 31 déc. 2019
-(RO 2017 623).
-Nouvelle teneur selon le ch. I de l’O du 1er fév. 2017, en vigueur du 1er mars 2017 au
-31 déc. 2019 (RO 2017 623).
-
-Assurance-maladie. O
-
-832.102
-
-l’anonymat des assurés dans le cadre de l’exploitation et de l’appariement des données.98
+l’anonymat des assurés dans le cadre de l’exploitation et de l’appariement des données.102
 6 Ils transmettent à l’OFSP, chaque année et à leurs frais, les données complètes du
 
 registre du code-créanciers.
 7 L’OFSP émet, après avoir consulté les assureurs, des directives sur les mesures à
 
 prendre en vertu des al. 1 à 6.
-Art. 28a99
-Art. 28b100
+Art. 28a103
+Art. 28b104
 
 Publication des données des assureurs
 
 1 L’OFSP publie les données mentionnées à l’art. 28 de façon à ce qu’apparaissent
 
 clairement, notamment, les informations sur les formes d’assurance, les prestations
+100
+101
+102
+103
+
+104
+
+Introduit par le ch. I de l’O du 1er fév. 2017, en vigueur du 1er mars 2017 au 31 déc. 2020
+(RO 2017 623, 2019 4771).
+Nouvelle teneur selon le ch. I de l’O du 1er fév. 2017, en vigueur du 1er mars 2017 au
+31 déc. 2020 (RO 2017 623, 2019 4771).
+Nouvelle teneur selon le ch. I de l’O du 1er fév. 2017, en vigueur du 1er mars 2017 au
+31 déc. 2020 (RO 2017 623, 2019 4771).
+Introduit par le ch. I de l’O du 22 oct. 2008 (RO 2008 5097). Abrogé par l’annexe ch. 3
+de l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, avec effet au
+1er janv. 2016 (RO 2015 5165).
+Introduit par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5097).
+
+17
+
+832.102
+
+Assurance en cas de maladie et d’accidents
+
 d’assurance et les coûts distingués selon l’âge, le sexe et la région ainsi que selon les
 catégories de fournisseurs de prestations, d’établissements et de soins.
 2 L’OFSP publie, par assureur, les chiffres suivants concernant l’assurance-maladie
@@ -1121,33 +1184,14 @@ j.
 
 bilan et compte d’exploitation.
 
-Art. 29101
+Art. 29105
 
 Effectif moyen des assurés
 
 Pour le calcul de l’effectif moyen des assurés qu’il doit communiquer, l’assureur
 additionne les jours d’assurance de tous les assurés pour l’année considérée et divise
 cette somme par le nombre de jours que compte cette année.
-
-98
-
-Nouvelle teneur selon le ch. I de l’O du 1er fév. 2017, en vigueur du 1er mars 2017 au
-31 déc. 2019 (RO 2017 623).
-99
-Introduit par le ch. I de l’O du 22 oct. 2008 (RO 2008 5097). Abrogé par le ch. 3 de
-l’annexe à l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, avec effet au
-1er janv. 2016 (RO 2015 5165).
-100 Introduit par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5097).
-101 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6723).
-
-17
-
-832.102
-Art. 30102
-
-Assurance en cas de maladie et d’accidents
+Art. 30106
 
 Données des fournisseurs de prestations
 
@@ -1156,9 +1200,7 @@ Les fournisseurs de prestations communiquent à l’Office fédéral de la stati
 qu’elles soient nécessaires au contrôle du caractère économique et de la qualité de
 leurs prestations tel que prévu par la LAMal:
 
-102
-
-18
+105
 
 a.
 
@@ -1173,9 +1215,22 @@ b.
 les données sur le personnel (art. 59a, al. 1, let. b, LAMal), notamment:
 1. l’effectif du personnel,
 2. l’offre de formation de base et de formation postgrade,
-3. les données sur le volume d’occupation et la fonction ainsi que les
-caractéristiques sociodémographiques,
-4. les données sur le personnel en formation de base ou en formation postgrade;
+3. les données sur le volume d’occupation et la fonction ainsi que les caractéristiques sociodémographiques,
+
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6723).
+106 Nouvelle teneur selon le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er août 2016
+(RO 2016 2689).
+
+18
+
+Assurance-maladie. O
+
+4.
+
+832.102
+
+les données sur le personnel en formation de base ou en formation postgrade;
 
 c.
 
@@ -1187,8 +1242,7 @@ besoin en soins et les caractéristiques sociodémographiques;
 
 d.
 
-les données concernant les prestations (art. 59a, al. 1, let. d, LAMal),
-notamment:
+les données concernant les prestations (art. 59a, al. 1, let. d, LAMal), notamment:
 1. le genre de prestations, les examens et les traitements,
 2. le volume des prestations;
 
@@ -1211,20 +1265,13 @@ les indicateurs de qualité médicaux (art. 59a, al. 1, let. f, LAMal), notammen
 prestations médicales sont efficaces, efficientes, appropriées, sûres, centrées
 sur les besoins du patient, non discriminatoires et fournies à temps.
 
-Nouvelle teneur selon le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er août 2016
-(RO 2016 2689).
-
-Assurance-maladie. O
-
-Art. 30a103
-
-832.102
+Art. 30a107
 
 Collecte et traitement des données des fournisseurs de prestations
 
 1 Les fournisseurs de prestations doivent transmettre les données en respectant les
 
-variables fixées dans l’annexe de l’ordonnance du 30 juin 1993 sur les relevés statistiques104; ils doivent les transmettre à leurs frais, de manière exacte et complète,
+variables fixées dans l’annexe de l’ordonnance du 30 juin 1993 sur les relevés statistiques108; ils doivent les transmettre à leurs frais, de manière exacte et complète,
 dans les délais impartis et en garantissant l’anonymat des patients.
 2 Ils sont tenus de transmettre les données à l’OFS par voie électronique sous forme
 
@@ -1237,6 +1284,18 @@ trôle préalable formel, portant notamment sur la lisibilité, l’exhaustivit�
 prestations un délai supplémentaire pour livrer des données exactes et complètes. À
 l’expiration du délai, l’OFS prépare les données sans contrôle supplémentaire pour
 leur transmission au destinataire visé à l’art. 30b; il annote les données en conséquence.
+107
+
+Introduit par le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er août 2016
+(RO 2016 2689).
+108 RS 431.012.1
+
+19
+
+832.102
+
+Assurance en cas de maladie et d’accidents
+
 5 Il fixe en accord avec l’OFSP la périodicité et les délais pour la transmission des
 
 données.
@@ -1248,9 +1307,9 @@ pseudonymes.
 
 peut produire des indicateurs de qualité en appariant des données visées à
 l’art. 30 à d’autres sources de données. Les art. 13h à 13n de l’ordonnance du 30 juin
-1993 sur les relevés statistiques105 s’appliquent par analogie, à l’exception des
+1993 sur les relevés statistiques109 s’appliquent par analogie, à l’exception des
 dispositions réglant l’appariement de données sur mandat de tiers.
-Art. 30b106
+Art. 30b110
 
 Transmission des données des fournisseurs de prestations
 
@@ -1267,24 +1326,7 @@ b.
 aux autorités cantonales compétentes:
 1. les données visées à l’art. 30, pour autant qu’elles soient nécessaires
 pour la planification des hôpitaux, des maisons de naissance et des établissements médico-sociaux (art. 39 LAMal),
-
-103
-
-Introduit par le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er août 2016
-(RO 2016 2689).
-104 RS 431.012.1
-105 RS 431.012.1
-106 Introduit par le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er août 2016
-(RO 2016 2689).
-
-19
-
-832.102
-2.
-
-Assurance en cas de maladie et d’accidents
-
-les données visées à l’art. 30, let. a, d et e, pour autant qu’elles soient
+2. les données visées à l’art. 30, let. a, d et e, pour autant qu’elles soient
 nécessaires pour l’évaluation des tarifs (art. 43, 46, al. 4, et 47 LAMal);
 
 c.
@@ -1297,7 +1339,7 @@ d.
 au Surveillant des prix: les données visées à l’art. 30, pour autant qu’elles
 soient nécessaires pour l’examen des prix et des tarifs dans le système de
 santé au sens de l’art. 14 de la loi fédérale du 20 décembre 1985 concernant
-la surveillance des prix107.
+la surveillance des prix111.
 
 2 Il garantit l’anonymat du personnel au sens de l’art. 30, let. b, et celui des patients
 au sens de l’art. 30, let. c, lors de la transmission des données personnelles.
@@ -1306,34 +1348,44 @@ au sens de l’art. 30, let. c, lors de la transmission des données personnelle
 l’ensemble de l’entreprise. Les données visées à l’art. 30, let. b à e et g, sont transmises aux destinataires suivants sous forme de données individuelles:
 a.
 
+109
+110
+
 à l’OFSP;
 
+RS 431.012.1
+Introduit par le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er août 2016
+(RO 2016 2689).
+111 RS 942.20
+
+20
+
+Assurance-maladie. O
+
 b.
+
+832.102
 
 aux autorités cantonales compétentes pour la planification des hôpitaux, des
 maisons de naissance et des établissements médico-sociaux.
 
-Art. 30c108
+Art. 30c112
 
 Règlement de traitement
 
 L’OFS établit en collaboration avec l’OFSP un règlement de traitement au sens de
 l’art. 21 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection
-des données109 pour la collecte, le traitement et la transmission de données visées à
+des données113 pour la collecte, le traitement et la transmission de données visées à
 l’art. 59a LAMal. Les variables au sens de l’art. 30a, al. 1, qui doivent être transmises par les fournisseurs de prestations sont fixées dans le règlement de traitement
 après consultation des milieux concernés.
-Art. 31110
+Art. 31114
 
 Publication des données des fournisseurs de prestations
 
 1 L’OFSP publie la synthèse des données recueillies par l’OFS en vertu de l’art. 59a
 
-LAMal et par l’OFSP en vertu de l’art. 51 de la loi du 23 juin 2006 sur les professions médicales111 de façon à ce qu’apparaissent clairement, notamment, les informations ou les chiffres suivants de l’assurance-maladie sociale, par fournisseur de
+LAMal et par l’OFSP en vertu de l’art. 51 de la loi du 23 juin 2006 sur les professions médicales115 de façon à ce qu’apparaissent clairement, notamment, les informations ou les chiffres suivants de l’assurance-maladie sociale, par fournisseur de
 prestations ou par catégorie de fournisseurs de prestations:
-
-107
-108
-
 a.
 
 offre de prestations des fournisseurs de prestations;
@@ -1341,18 +1393,6 @@ offre de prestations des fournisseurs de prestations;
 b.
 
 diplômes et titres postgrades des fournisseurs de prestations;
-
-RS 942.20
-Introduit par le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er août 2016
-(RO 2016 2689).
-109 RS 235.11
-110 Nouvelle teneur selon le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er août 2016
-(RO 2016 2689).
-111 RS 811.11
-
-20
-
-Assurance-maladie. O
 
 c.
 
@@ -1366,14 +1406,12 @@ e.
 
 évolution des coûts.
 
-832.102
-
 2 Il publie la synthèse des données transmises concernant les hôpitaux et autres
 
 institutions au sens de l’art. 39 LAMal et concernant les organisations de soins et
 d’aide à domicile au sens de l’art. 51 de la présente ordonnance pour chaque institution en indiquant leur nom et leur site. Pour les autres fournisseurs de prestations, il
 publie les données par groupe de fournisseurs de prestations. Les données personnelles concernant les patients et le personnel ne sont pas publiées.
-Art. 31a112
+Art. 31a116
 
 Sécurité et conservation des données
 
@@ -1381,8 +1419,27 @@ Si la conservation, l’effacement et la destruction des données ne sont pas r�
 d’autres dispositions, les autorités auxquelles sont remises les données visées à
 l’art. 59a LAMal doivent respecter les principes suivants:
 a.
+112
+113
+114
+115
+116
 
 protéger les données contre tout traitement non autorisé en prenant les mesures organisationnelles et techniques nécessaires;
+Introduit par le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er août 2016
+(RO 2016 2689).
+RS 235.11
+Nouvelle teneur selon le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er août 2016
+(RO 2016 2689).
+RS 811.11
+Introduit par le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er août 2016
+(RO 2016 2689).
+
+21
+
+832.102
+
+Assurance en cas de maladie et d’accidents
 
 b.
 
@@ -1409,17 +1466,6 @@ garantis et si les objectifs de politique sociale et de concurrence sont atteint
 
 fiques et nommer des groupes d’experts.
 
-112
-
-Introduit par le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er août 2016
-(RO 2016 2689).
-
-21
-
-832.102
-
-Assurance en cas de maladie et d’accidents
-
 Titre 3
 Chapitre 1
 
@@ -1430,15 +1476,18 @@ Art. 33
 
 Prestations générales
 
-Le Département fédéral de l’intérieur (DFI) désigne, après avoir consulté la commission compétente:113
+Le Département fédéral de l’intérieur (DFI) désigne, après avoir consulté la commission compétente:117
 a.
 
 les prestations fournies par les médecins ou les chiropraticiens dont les coûts
 ne sont pas pris en charge par l’assurance obligatoire des soins ou le sont à
 certaines conditions;
 
-b.114 les prestations visées à l’art. 25, al. 2 et 25a, al. 1 et 2, de la loi qui ne sont
+b.118 les prestations visées à l’art. 25, al. 2 et 25a, al. 1 et 2, de la loi qui ne sont
 pas fournies par les médecins ou les chiropraticiens;
+
+117
+
 c.
 
 les prestations nouvelles ou controversées dont l’efficacité, l’adéquation ou
@@ -1456,6 +1505,17 @@ les moyens et appareils au sens de l’art. 52, al. 1, let. a, ch. 3, de la loi 
 doivent être pris en charge par l’assurance obligatoire des soins; il fixe des
 montants maximaux pour leur remboursement;
 
+Nouvelle teneur selon l’annexe ch. 3 de l’O du 18 nov. 2015 sur la surveillance de
+l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
+118 Nouvelle teneur selon le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er janv. 2011
+(RO 2009 3525 6847 ch. II 2).
+
+22
+
+Assurance-maladie. O
+
+832.102
+
 f.
 
 la participation aux frais de cures balnéaires prévue à l’art. 25, al. 2, let. c, de
@@ -1469,28 +1529,10 @@ la contribution aux frais de transport et de sauvetage prévue à l’art. 25, a
 let. g, de la loi; les transports médicalement nécessaires d’un hôpital à l’autre
 font partie du traitement hospitalier;
 
-h.115 la procédure d’évaluation des soins requis;
-i.116 le montant des contributions en fonction du besoin en soins prévues à
+h.119 la procédure d’évaluation des soins requis;
+i.120 le montant des contributions en fonction du besoin en soins prévues à
 l’art. 25a, al. 1 et 4 de la loi.
-
-113
-
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de
-l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
-114 Nouvelle teneur selon le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er janv. 2011
-(RO 2009 3525 6847 ch. II 2).
-115 Introduite par le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er janv. 2011
-(RO 2009 3525 6847 ch. II 2).
-116 Introduite par le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er janv. 2011
-(RO 2009 3525 6847 ch. II 2).
-
-22
-
-Assurance-maladie. O
-
 Art. 34
-
-832.102
 
 Analyses et médicaments
 
@@ -1503,7 +1545,7 @@ Mesures thérapeutiques en cas d’infirmité congénitale
 Les mesures thérapeutiques prodiguées en cas d’infirmité congénitale (art. 52, al. 2,
 LAMal) doivent être prises en charge par l’assurance obligatoire des soins, dès que
 l’assuré atteint l’âge auquel cesse le droit aux prestations de l’assurance-invalidité.
-Art. 35a117
+Art. 35a121
 
 Médecine complémentaire
 
@@ -1520,13 +1562,26 @@ les preuves scientifiques et l’expérience médicale sur lesquelles les presta
 
 c.
 
-la formation postgrade spécifique complémentaire durant laquelle les
-connaissances, les aptitudes et les capacités nécessaires pour fournir les
-prestations sont transmises.
+la formation postgrade spécifique complémentaire durant laquelle les connaissances, les aptitudes et les capacités nécessaires pour fournir les prestations sont transmises.
+
+119
+
+Introduite par le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er janv. 2011
+(RO 2009 3525 6847 ch. II 2).
+120 Introduite par le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er janv. 2011
+(RO 2009 3525 6847 ch. II 2).
+121 Introduit par le ch. I de l’O du 16 juin 2017, en vigueur depuis le 1er août 2017
+(RO 2017 3687).
+
+23
+
+832.102
+
+Assurance en cas de maladie et d’accidents
 
 Chapitre 2
 
-Etendue de la prise en charge
+Étendue de la prise en charge
 
 Art. 36
 
@@ -1547,18 +1602,6 @@ de suivre ce traitement.
 loi, les coûts d’un accouchement ayant eu lieu à l’étranger lorsqu’il constitue le seul
 moyen de procurer à l’enfant la nationalité de la mère ou du père, ou lorsque l’enfant
 serait apatride s’il était né en Suisse.
-
-117
-
-Introduit par le ch. I de l’O du 16 juin 2017, en vigueur depuis le 1er août 2017
-(RO 2017 3687).
-
-23
-
-832.102
-
-Assurance en cas de maladie et d’accidents
-
 4 Les prestations visées aux al. 1 et 2, et les traitements effectués à l’étranger pour
 les frontaliers, les travailleurs détachés et les personnes occupées par un service
 public, ainsi que pour les membres de leur famille (art. 3 à 5), sont pris en charge
@@ -1571,11 +1614,11 @@ al. 2, let. d et e, ne suit pas les règles sur l’entraide internationale en m
 prestations, la prise en charge des coûts s’effectue sur la base des tarifs et des prix
 applicables à leur dernier lieu de résidence ou de travail en Suisse; si aucun de ces
 lieux ne peut être déterminé, la prise en charge s’effectue sur la base des tarifs et des
-prix applicables dans le canton du siège de l’assureur.118 119
+prix applicables dans le canton du siège de l’assureur.122 123
 5 Les dispositions sur l’entraide internationale en matière de prestations demeurent
 
-réservées.120
-Art. 36a121
+réservées.124
+Art. 36a125
 
 Prise en charge des coûts dans le cadre de la coopération
 transfrontalière
@@ -1584,13 +1627,28 @@ transfrontalière
 
 la prise en charge par des assureurs de prestations fournies à l’étranger, dans des
 zones frontières, à des personnes résidant en Suisse.
+122
+
+Phrase introduite par le ch. I de l’O du 3 juil. 2001 (RO 2002 915). Nouvelle teneur selon
+le ch. I de l’O du 22 mai 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1633).
+123 Nouvelle teneur selon le ch. I de l’O du 15 juin 1998, en vigueur depuis le 1er août 1998
+(RO 1998 1818).
+124 Introduit par le ch. I de l’O du 3 juil. 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 915).
+125 Introduit par le ch. I de l’O du 26 avr. 2006 (RO 2006 1717). Nouvelle teneur selon le
+ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6723).
+
+24
+
+Assurance-maladie. O
+
+832.102
+
 2 La demande d’autorisation doit être déposée conjointement par un ou plusieurs
 
 cantons frontaliers et par un ou plusieurs assureurs. Elle doit l’être quatre mois avant
 le début envisagé de la coopération transfrontalière.
 3 Le programme doit remplir les exigences suivantes:
-
-118
 
 a.
 
@@ -1615,21 +1673,6 @@ contenir la liste des fournisseurs de prestations étrangers qui respectent des
 exigences similaires à celles de la loi et qui sont admis à cet titre à pratiquer
 dans le cadre de la coopération transfrontalière;
 
-Phrase introduite par le ch. I de l’O du 3 juil. 2001 (RO 2002 915). Nouvelle teneur selon
-le ch. I de l’O du 22 mai 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1633).
-119 Nouvelle teneur selon le ch. I de l’O du 15 juin 1998, en vigueur depuis le 1er août 1998
-(RO 1998 1818).
-120 Introduit par le ch. I de l’O du 3 juil. 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 915).
-121 Introduit par le ch. I de l’O du 26 avr. 2006 (RO 2006 1717). Nouvelle teneur selon le ch.
-I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6723).
-
-24
-
-Assurance-maladie. O
-
-832.102
-
 e.
 
 prévoir que les tarifs et les prix des prestations fournies à l’étranger doivent
@@ -1643,26 +1686,45 @@ prévoir que les fournisseurs de prestations étrangers doivent respecter les
 tarifs et les prix fixés par convention et ne peuvent exiger de rémunération
 plus élevée pour des prestations visées à la let. c.
 
-Art. 37122
+Art. 36b126
 
-Prise en charge des coûts pour les personnes résidant à l’étranger
+Prise en charge des coûts des assurés résidant à l’étranger
 
-L’assureur prend en charge les forfaits selon l’art. 49, al. 1, de la loi qui sont facturés
-pour le traitement des personnes suivantes dans un hôpital répertorié en Suisse:
-a.
+1 Le canton de référence au sens de l’art. 41, al. 2ter, LAMal est le canton de Berne.
+2 En cas de traitement hospitalier en Suisse suivi par des assurés qui résident dans un
 
-assurés qui résident dans un Etat membre de l’Union européenne, en Islande
-ou en Norvège et qui sont assurés en Suisse;
+État membre de l’Union européenne, en Islande ou en Norvège et qui touchent une
+rente suisse ou par des membres de leur famille, les assureurs remettent à l’hôpital
+leur part ainsi que, à titre de prestation préalable, la part cantonale visée à l’art. 49a,
+al. 3bis, 1re phrase, LAMal. Pour le remboursement de la prestation préalable, les
+assureurs présentent leurs créances envers les cantons à l’institution commune.
+Art. 37127
 
-b.
+Prise en charge des coûts des personnes assurées à l’étranger dans
+le cadre de l’entraide internationale en matière de prestations
 
-assurés qui résident dans un Etat membre de l’Union européenne, en Islande,
-au Liechtenstein ou en Norvège et qui, lors d’un séjour en Suisse, ont droit à
-l’entraide internationale en matière de prestations sur la base de l’art. 95a de
-la loi.
+En cas de traitement hospitalier en Suisse dans un hôpital répertorié suivi par des
+personnes qui résident dans un État membre de l’Union européenne, en Islande, au
+Liechtenstein ou en Norvège lors d’un séjour en Suisse pour lequel elles ont droit à
+126
 
-Chapitre 3123
-Art. 37a124
+Introduit par le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2019
+(RO 2017 6723).
+127 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2019
+(RO 2017 6723).
+
+25
+
+832.102
+
+Assurance en cas de maladie et d’accidents
+
+l’entraide internationale en matière de prestations en vertu de l’art. 95a LAMal,
+l’assureur étranger assume les rémunérations facturées conformément à l’art. 49,
+al. 1, LAMal.
+
+Chapitre 3128
+Art. 37a129
 
 Commissions
 Commissions consultatives
@@ -1681,26 +1743,12 @@ c.
 
 la Commission fédérale des médicaments.
 
-Art. 37b125
+Art. 37b130
+
+Dispositions générales
+
 1 Le Conseil fédéral nomme le président et les autres membres des commissions.
 2 Chaque commission se dote d’un règlement. Ce règlement règle notamment:
-
-122
-
-Nouvelle teneur selon le ch. I de l’O du 2 nov. 2011, en vigueur depuis le 1er avr. 2012
-(RO 2012 955).
-123 Introduit par le ch. I de l’O du 25 juin 1997, en vigueur depuis le 1er janv. 1998
-(RO 1997 1639).
-124 Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 3573).
-125 Nouvelle teneur selon le ch. I 2.10 de l’O du 9 nov. 2011 (Réexamen des commissions
-extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
-
-25
-
-832.102
-
-Assurance en cas de maladie et d’accidents
 
 a.
 
@@ -1726,8 +1774,24 @@ et les autres membres.
 6 L’OFSP assure le secrétariat des commissions et veille à la coordination de leurs
 
 travaux. Il peut charger des tiers d’assurer le secrétariat des commissions.
-Art. 37c126
-Art. 37d127
+
+128
+
+Introduit par le ch. I de l’O du 25 juin 1997, en vigueur depuis le 1er janv. 1998
+(RO 1997 1639).
+129 Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 3573).
+130 Nouvelle teneur selon le ch. I 2.10 de l’O du 9 nov. 2011 (Réexamen des commissions
+extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
+
+26
+
+Assurance-maladie. O
+
+832.102
+
+Art. 37c131
+Art. 37d132
 
 Commission fédérale des prestations générales et des principes
 
@@ -1735,7 +1799,7 @@ Commission fédérale des prestations générales et des principes
 
 pour la désignation des prestations visées à l’art. 33, pour l’élaboration des dispositions à édicter en application des art. 36, al. 1, 77, al. 4, et 104a, al. 4, ainsi que pour
 l’évaluation de principes dans l’assurance-maladie en tenant compte des aspects
-éthiques lors de la désignation des prestations.128
+éthiques lors de la désignation des prestations.133
 2 Elle est chargée en particulier des tâches suivantes:
 
 a.
@@ -1753,9 +1817,6 @@ c.
 al. 3, de la loi et à l’art. 70.
 
 3 Elle se compose de 18 membres, à savoir:
-
-126
-127
 
 a.
 
@@ -1776,16 +1837,6 @@ deux représentants des assureurs-maladie;
 e.
 
 deux médecins-conseil;
-
-Abrogé par le ch. I de l’O du 27 juin 2007, avec effet au 1er janv. 2008 (RO 2007 3573).
-Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 3573).
-128 Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de
-l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
-
-26
-
-Assurance-maladie. O
 
 f.
 
@@ -1809,20 +1860,40 @@ deux représentants de l’éthique médicale;
 
 k.
 
-un représentant de l’industrie de la technique médicale.129
+un représentant de l’industrie de la technique médicale.134
 
 Art. 37e
-
-832.102
 
 Commission fédérale des médicaments
 
 1 La Commission fédérale des médicaments conseille l’OFSP pour l’établissement
 
 de la liste des spécialités prévue par l’art. 34. Elle conseille le DFI dans l’élaboration
+131
+132
+
+Abrogé par le ch. I de l’O du 27 juin 2007, avec effet au 1er janv. 2008 (RO 2007 3573).
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 3573).
+133 Nouvelle teneur selon l’annexe ch. 3 de l’O du 18 nov. 2015 sur la surveillance de
+l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
+134 Nouvelle teneur selon le ch. I 2.10 de l’O du 9 nov. 2011 (Réexamen des commissions
+extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
+
+27
+
+832.102
+
+Assurance en cas de maladie et d’accidents
+
 des dispositions relevant de son domaine qui doivent être édictées en application des
-art. 36, al. 1, 75, 77, al. 4, et 104a, al. 4.130
-2 Elle se compose de 16 membres, dont:131
+art. 36, al. 1, 75, 77, al. 4, et 104a, al. 4. Elle le conseille aussi pour l’attribution de
+principes actifs et de médicaments à un groupe de coûts pharmaceutique (PCG) de la
+liste prévue à l’art. 4 de l’ordonnance du 19 octobre 2016 sur la compensation des
+risques dans l’assurance-maladie135 et pour la détermination des doses quotidiennes
+standard lorsque des médicaments sont admis dans la liste des spécialités pour la
+première fois ou pour une indication supplémentaire.136
+2 Elle se compose de 16 membres, dont:137
 
 a.
 
@@ -1856,45 +1927,28 @@ h.
 
 un représentant de l’Institut suisse des produits thérapeutiques;
 
-i.132 un représentant des cantons.133
+i.138 un représentant des cantons.139
 Art. 37f
 
-Commission fédérale des analyses, moyens et appareils134
+Commission fédérale des analyses, moyens et appareils140
 
 1 La Commission fédérale des analyses, moyens et appareils conseille le DFI pour
 
 l’établissement de la liste des analyses prévue par l’art. 34, dans l’évaluation et la
 détermination du montant du remboursement des moyens et appareils visés à
-
-129
-130
-131
-132
-133
-134
-
-Nouvelle teneur selon le ch. I 2.10 de l’O du 9 nov. 2011 (Réexamen des commissions
-extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de
-l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
-Nouvelle teneur selon le ch. I de l’O du 18 janv. 2012, en vigueur depuis le 1er fév. 2012
-(RO 2012 459).
-Introduite par le ch. I de l’O du 18 janv. 2012, en vigueur depuis le 1er fév. 2012
-(RO 2012 459)
-Nouvelle teneur selon le ch. I 2.10 de l’O du 9 nov. 2011 (Réexamen des commissions
-extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
-Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 3573).
-
-27
-
-832.102
-
-Assurance en cas de maladie et d’accidents
-
 l’art. 33, let. e, ainsi que dans l’élaboration des dispositions relevant de son domaine
-à édicter en application des art. 36, al. 1, 75, 77, al. 4, et 104a, al. 4.135
+à édicter en application des art. 36, al. 1, 75, 77, al. 4, et 104a, al. 4.141
 2 Elle se compose de 15 membres, à savoir:
+
+135
+136
+137
+138
+139
+140
+141
+
+28
 
 a.
 
@@ -1907,6 +1961,23 @@ un médecin;
 c.
 
 un pharmacien;
+RS 832.112.1
+Nouvelle teneur selon l’art. 31 de l’O du 19 oct. 2016 sur la compensation des risques
+dans l’assurance-maladie, en vigueur depuis le 1er janv. 2020 (RO 2016 4059).
+Nouvelle teneur selon le ch. I de l’O du 18 janv. 2012, en vigueur depuis le 1er fév. 2012
+(RO 2012 459).
+Introduite par le ch. I de l’O du 18 janv. 2012, en vigueur depuis le 1er fév. 2012
+(RO 2012 459)
+Nouvelle teneur selon le ch. I 2.10 de l’O du 9 nov. 2011 (Réexamen des commissions
+extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 3573).
+Nouvelle teneur selon l’annexe ch. 3 de l’O du 18 nov. 2015 sur la surveillance de
+l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
+
+Assurance-maladie. O
+
+832.102
 
 d.
 
@@ -1934,20 +2005,20 @@ un représentant des centres de remise des moyens et appareils;
 
 j.
 
-deux représentants des fabricants et des distributeurs de moyens et appareils.136
+deux représentants des fabricants et des distributeurs de moyens et appareils.142
 
-Art. 37g137
+Art. 37g143
 
 Titre 4
 Fournisseurs de prestations
 Chapitre 1 Admission
-Section 1138 Médecins
+Section 1144 Médecins
 Art. 38
 
 Formation postgrade
 
 Les médecins doivent prouver qu’ils détiennent un titre postgrade au sens de
-l’art. 20 de la loi fédérale du 23 juin 2006 sur les professions médicales (LPMéd)139.
+l’art. 20 de la loi fédérale du 23 juin 2006 sur les professions médicales (LPMéd)145.
 Art. 39
 
 Certificats scientifiques équivalents
@@ -1955,52 +2026,51 @@ Certificats scientifiques équivalents
 1 Les
 
 médecins titulaires d’un diplôme étranger reconnu au sens de l’art. 15
-LPMéd140, ont les mêmes droits que les médecins titulaires d’un diplôme fédéral
+LPMéd146, ont les mêmes droits que les médecins titulaires d’un diplôme fédéral
 correspondant.
+2 Les médecins titulaires d’un titre postgrade étranger reconnu au sens de l’art. 21
 
-135
-136
-137
-138
+LPMéd ou d’une autorisation cantonale de pratiquer conformément à l’art. 36, al. 3,
+LPMéd, ont les mêmes droits que les médecins titulaires d’un titre postgrade fédéral
+correspondant.147
 
-139
-140
+142
+143
+144
 
-28
+145
+146
+147
 
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de
-l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
 Nouvelle teneur selon le ch. I 2.10 de l’O du 9 nov. 2011 (Réexamen des commissions
 extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
 Abrogé par le ch. I de l’O du 27 juin 2007, avec effet au 1er janv. 2008 (RO 2007 3573).
 Nouvelle teneur selon l’art. 17 de l’O du 27 juin 2007 concernant les diplômes, la formation universitaire, la formation postgrade et l’exercice des professions médicales universitaires, en vigueur depuis le 1er sept. 2007 (RO 2007 4055).
 RS 811.11
 RS 811.11
+Nouvelle teneur selon le ch. III de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 2705).
 
-Assurance-maladie. O
+29
 
 832.102
 
-2 Les médecins titulaires d’un titre postgrade étranger reconnu au sens de l’art. 21
+Assurance en cas de maladie et d’accidents
 
-LPMéd ou d’une autorisation cantonale de pratiquer conformément à l’art. 36, al. 3,
-LPMéd, ont les mêmes droits que les médecins titulaires d’un titre postgrade fédéral
-correspondant.141
-
-Section 2142 Pharmaciens
-Art. 40143
+Section 2148 Pharmaciens
+Art. 40149
 
 Formation postgrade
 
 Les pharmaciens doivent prouver qu’ils détiennent un titre postgrade au sens de
-l’art. 20 LPMéd144.
-Art. 41145
+l’art. 20 LPMéd150.
+Art. 41151
 
 Certificats scientifiques équivalents
 
 1 Les pharmaciens titulaires d’un diplôme étranger reconnu au sens de l’art. 15
 
-LPMéd146 ont les mêmes droits que les pharmaciens titulaires d’un diplôme fédéral
+LPMéd152 ont les mêmes droits que les pharmaciens titulaires d’un diplôme fédéral
 correspondant.
 2 Les pharmaciens titulaires d’un titre postgrade étranger reconnu au sens de l’art. 21
 
@@ -2008,48 +2078,51 @@ LPMéd ou d’une autorisation cantonale de pratiquer conformément à l’art. 
 LPMéd, ont les mêmes droits que les pharmaciens titulaires d’un titre postgrade
 fédéral correspondant.
 
-Section 3147 Dentistes
+Section 3153 Dentistes
 Art. 42
 
 Admission
 
 Sont admis les dentistes titulaires d’un diplôme fédéral et pouvant justifier d’une
 formation pratique de deux ans dans un cabinet de dentiste ou dans un institut dentaire.
-
-141
-142
-
-143
-144
-145
-146
-147
-
-Nouvelle teneur selon le ch. III de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 2705).
-Nouvelle teneur selon l’art. 17 de l’O du 27 juin 2007 concernant les diplômes, la formation universitaire, la formation postgrade et l’exercice des professions médicales universitaires, en vigueur depuis le 1er sept. 2007 (RO 2007 4055).
-Nouvelle teneur selon le ch. III de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 2705).
-RS 811.11
-Nouvelle teneur selon le ch. III de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 2705).
-RS 811.11
-Nouvelle teneur selon l’art. 17 de l’O du 27 juin 2007 concernant les diplômes, la formation universitaire, la formation postgrade et l’exercice des professions médicales universitaires, en vigueur depuis le 1er sept. 2007 (RO 2007 4055).
-
-29
-
-832.102
-Art. 43148
-
-Assurance en cas de maladie et d’accidents
+Art. 43154
 
 Certificats scientifiques équivalents
 
-Les dentistes titulaires d’un diplôme étranger reconnu au sens de l’art. 15 LPMéd149
+Les dentistes titulaires d’un diplôme étranger reconnu au sens de l’art. 15 LPMéd155
 ou d’une autorisation cantonale de pratiquer conformément à l’art. 36, al. 3, LPMéd,
 ont les mêmes droits que les dentistes titulaires d’un diplôme fédéral correspondant.
 
+148
+
+149
+150
+151
+152
+153
+
+154
+155
+
+30
+
+Nouvelle teneur selon l’art. 17 de l’O du 27 juin 2007 concernant les diplômes, la formation universitaire, la formation postgrade et l’exercice des professions médicales universitaires, en vigueur depuis le 1er sept. 2007 (RO 2007 4055).
+Nouvelle teneur selon le ch. III de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 2705).
+RS 811.11
+Nouvelle teneur selon le ch. III de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 2705).
+RS 811.11
+Nouvelle teneur selon l’art. 17 de l’O du 27 juin 2007 concernant les diplômes, la formation universitaire, la formation postgrade et l’exercice des professions médicales universitaires, en vigueur depuis le 1er sept. 2007 (RO 2007 4055).
+Nouvelle teneur selon le ch. III de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 2705).
+RS 811.11
+
+Assurance-maladie. O
+
 Section 4
+
+832.102
 
 Chiropraticiens
 
@@ -2059,81 +2132,81 @@ Art. 44
 a.
 
 qu’ils ont suivi avec succès une formation au sens des art. 14 et 33
-LPMéd150;
+LPMéd156;
 
 b.
 
 qu’ils ont suivi avec succès une formation postgrade au sens des art. 17 à 19
-LPMéd.151
+LPMéd.157
 
-2 …152
+2 ...158
 3 Sont réservées les dispositions relatives à l’utilisation des radiations ionisantes en
 
 chiropratique, notamment l’art. 182, al. 1, let. d de l’ordonnance du 26 avril 2017 sur
-la radioprotection153 ainsi que ses dispositions d’application émises par le Département fédéral de l’intérieur.154
+la radioprotection159 ainsi que ses dispositions d’application émises par le Département fédéral de l’intérieur.160
 
 Section 5
 
 Sages-femmes
 
-Art. 45155
+Art. 45161
 
-Admission156
+Admission162
 
 1 Les sages-femmes doivent:
 
-a.157 être titulaires du diplôme d’une école de sages-femmes reconnu ou reconnu
-équivalent par l’organisme désigné en commun par les cantons, ou d’un di-
+a.163 être titulaires du diplôme d’une école de sages-femmes reconnu ou reconnu
+équivalent par l’organisme désigné en commun par les cantons, ou d’un diplôme reconnu selon la loi fédérale du 13 décembre 2002 sur la formation
+professionnelle164;
+b.165 avoir exercé pendant deux ans une activité pratique:
+1. auprès d’une sage-femme admise en vertu de la présente ordonnance,
+2. dans la division d’obstétrique d’un hôpital,
+3. dans un cabinet médical spécialisé, ou
 
-148
-149
-150
-151
-152
-
-153
-154
-155
 156
 157
+158
 
-30
+159
+160
+161
+162
+163
+164
+165
 
-Nouvelle teneur selon le ch. III de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 2705).
-RS 811.11
 RS 811.11
 Nouvelle teneur selon le ch. III de l’O du 5 avr. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 2705).
 Abrogé par l’art. 17 de l’O du 27 juin 2007 concernant les diplômes, la formation universitaire, la formation postgrade et l’exercice des professions médicales universitaires, avec
 effet au 1er sept. 2007 (RO 2007 4055).
 RS 814.501
-Nouvelle teneur selon le ch. 7 de l’annexe 11 à l’O du 26 avr. 2017 sur la radioprotection,
-en vigueur depuis le 1er janv. 2018 (RO 2017 4261).
+Nouvelle teneur selon l’annexe 11 ch. 7 de l’O du 26 avr. 2017 sur la radioprotection, en
+vigueur depuis le 1er janv. 2018 (RO 2017 4261).
 Voir aussi les disp. fin. mod. 3 déc. 2004, à la fin du texte.
 Introduit par le ch. I de l’O du 9 déc. 2016, en vigueur depuis le 1er janv. 2017
 (RO 2016 4927).
 Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 5075). Voir aussi les disp. fin. de cette mod. à la fin du texte.
+RS 412.10
+Nouvelle teneur selon le ch. I de l’O du 9 déc. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4927).
 
-Assurance-maladie. O
+31
 
 832.102
-
-plôme reconnu selon la loi fédérale du 13 décembre 2002 sur la formation
-professionnelle158;
-b.159 avoir exercé pendant deux ans une activité pratique:
-1. auprès d’une sage-femme admise en vertu de la présente ordonnance,
-2. dans la division d’obstétrique d’un hôpital,
-3. dans un cabinet médical spécialisé, ou
-4. dans une organisation de sages-femmes sous la direction d’une sagefemme;
+4.
 c.
+
+Assurance en cas de maladie et d’accidents
+
+dans une organisation de sages-femmes sous la direction d’une sagefemme;
 
 être admises en vertu du droit cantonal.
 
-2 …160
+2 ...166
 
-Art. 45a161
+Art. 45a167
 
 Organisations de sages-femmes
 
@@ -2179,22 +2252,6 @@ b.
 
 ergothérapeutes;
 
-158
-159
-
-RS 412.10
-Nouvelle teneur selon le ch. I de l’O du 9 déc. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4927).
-160 Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5075).
-161 Introduit par le ch. I de l’O du 9 déc. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4927).
-
-31
-
-832.102
-
-Assurance en cas de maladie et d’accidents
-
 c.
 
 infirmières et infirmiers;
@@ -2203,24 +2260,42 @@ d.
 
 logopédistes/orthophonistes;
 
-e.162 diététiciens;
-f.163 neuropsychologues.
+e.168 diététiciens;
+f.169 neuropsychologues.
+
+166
+167
+
+Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5075).
+Introduit par le ch. I de l’O du 9 déc. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4927).
+168 Introduite par le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1997
+(RO 1996 3139).
+169 Introduite par le ch. I de l’O du 9 déc. 2016, en vigueur depuis le 1er juil. 2017
+(RO 2016 4927).
+
+32
+
+Assurance-maladie. O
+
+832.102
+
 2 Ces personnes doivent être admises en vertu du droit cantonal et remplir les autres
 
 conditions d’admission fixées dans la présente ordonnance.
-Art. 47164
+Art. 47170
 
 Physiothérapeutes
 
 1 Les physiothérapeutes doivent:
 
-a.165 être titulaires du diplôme d’une école de physiothérapie reconnu ou reconnu
+a.171 être titulaires du diplôme d’une école de physiothérapie reconnu ou reconnu
 équivalent par l’organisme désigné en commun par les cantons, ou d’un diplôme reconnu selon la loi fédérale du 13 décembre 2002 sur la formation
-professionnelle166;
-b.167 avoir exercé pendant deux ans leur activité auprès d’un physiothérapeute ou
+professionnelle172;
+b.173 avoir exercé pendant deux ans leur activité auprès d’un physiothérapeute ou
 d’une organisation de physiothérapie admis en vertu de la présente ordonnance, dans un service hospitalier spécialisé en physiothérapie ou dans un
 cabinet médical spécialisé sous la direction d’un physiothérapeute qui remplit les conditions de la présente ordonnance.
-2 …168
+2 ...174
 
 Art. 48
 
@@ -2228,30 +2303,25 @@ Ergothérapeutes
 
 1 Les ergothérapeutes doivent:
 
-a.169 être titulaires du diplôme d’une école d’ergothérapie reconnu ou reconnu
+a.175 être titulaires du diplôme d’une école d’ergothérapie reconnu ou reconnu
 équivalent par l’organisme désigné en commun par les cantons, ou d’un diplôme reconnu selon la loi fédérale du 13 décembre 2002 sur la formation
-professionnelle170;
+professionnelle176;
 b.
-
-162
-163
-164
-165
-166
-167
-168
-169
-170
-
-32
 
 avoir exercé pendant deux ans leur activité auprès d’un ergothérapeute admis en vertu de la présente ordonnance ou dans un cabinet médical, un hôpital ou une organisation d’ergothérapie sous la direction d’un ergothérapeute
 qui remplit les conditions d’admission de la présente ordonnance.
 
-Introduite par le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1997
-(RO 1996 3139).
-Introduite par le ch. I de l’O du 9 déc. 2016, en vigueur depuis le 1er juil. 2017
-(RO 2016 4927).
+2 ...177
+
+170
+171
+172
+173
+174
+175
+176
+177
+
 Voir aussi les disp. fin. mod. 3 déc. 2004, à la fin du texte.
 Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 5075). Voir aussi les disp. fin. de cette mod. à la fin du texte.
@@ -2262,14 +2332,14 @@ Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 
 Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 5075). Voir aussi les disp. fin. de cette mod. à la fin du texte.
 RS 412.10
+Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5075).
 
-Assurance-maladie. O
+33
 
 832.102
+Art. 49178
 
-2 …171
-
-Art. 49172
+Assurance en cas de maladie et d’accidents
 
 Infirmières et infirmiers
 
@@ -2278,7 +2348,7 @@ a.
 
 être titulaires du diplôme d’une école de soins infirmiers reconnu ou reconnu
 équivalent par l’organisme désigné en commun par les cantons, ou d’un diplôme reconnu selon la loi fédérale du 13 décembre 2002 sur la formation
-professionnelle173;
+professionnelle179;
 
 b.
 
@@ -2308,30 +2378,29 @@ stomatologie),
 psychologie sociale),
 6. droit (législation sociale);
 
-b.174 avoir exercé pendant deux ans une activité pratique en logopédie/orthophonie clinique comportant essentiellement une expérience dans le traitement des adultes, dont:
+b.180 avoir exercé pendant deux ans une activité pratique en logopédie/orthophonie clinique comportant essentiellement une expérience dans le traitement des adultes, dont:
 1. au moins une année dans un hôpital, sous la direction d’un médecin
-spécialisé (oto-rhino-laryngologue, psychiatre, pédopsychiatre, pho171
-172
+spécialisé (oto-rhino-laryngologue, psychiatre, pédopsychiatre, phoniatre ou neurologue) et en compagnie d’un logopédiste/orthophoniste
+qui remplit les conditions d’admission de la présente ordonnance,
 
-Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5075).
+178
+
 Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 5075). Voir aussi les disp. fin. de cette mod. à la fin du texte.
-173 RS 412.10
-174 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2016, en vigueur depuis le 1er janv. 2017
+179 RS 412.10
+180 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2016, en vigueur depuis le 1er janv. 2017
 (RO 2016 4927).
 
-33
+34
 
-832.102
+Assurance-maladie. O
 
 2.
 
-Art. 50a175
+Art. 50a181
 
-Assurance en cas de maladie et d’accidents
+832.102
 
-niatre ou neurologue) et en compagnie d’un logopédiste/orthophoniste
-qui remplit les conditions d’admission de la présente ordonnance,
 une année peut avoir été accomplie dans le cabinet d’un médecin spécialisé ou dans une organisation de logopédistes/orthophonistes admise
 en vertu de la présente ordonnance, sous la direction du médecin spécialisé et en compagnie d’un logopédiste/orthophoniste qui remplit les
 conditions d’admission de la présente ordonnance.
@@ -2339,15 +2408,15 @@ Diététiciens
 
 1 Les diététiciens doivent:
 
-a.176 être titulaires du diplôme d’une école de diététique reconnu ou reconnu équivalent par l’organisme désigné en commun par les cantons, ou d’un diplôme
-reconnu selon la loi fédérale du 13 décembre 2002 sur la formation professionnelle177;
-b.178 avoir exercé pendant deux ans leur activité auprès d’un diététicien ou d’une
+a.182 être titulaires du diplôme d’une école de diététique reconnu ou reconnu équivalent par l’organisme désigné en commun par les cantons, ou d’un diplôme
+reconnu selon la loi fédérale du 13 décembre 2002 sur la formation professionnelle183;
+b.184 avoir exercé pendant deux ans leur activité auprès d’un diététicien ou d’une
 organisation de diététique admis en vertu de la présente ordonnance, ou dans
 un cabinet médical, un hôpital ou une organisation privée ou publique sous
 la direction d’un diététicien qui remplit les conditions d’admission de la présente ordonnance.
-2 …179
+2 ...185
 
-Art. 50b180
+Art. 50b186
 
 Neuropsychologues
 
@@ -2356,7 +2425,7 @@ a.
 
 être titulaires d’un diplôme en psychologie reconnu et d’un titre postgrade
 fédéral en neuropsychologie ou reconnu équivalent selon la loi du 18 mars
-2011 sur les professions de la psychologie (LPsy)181, ou
+2011 sur les professions de la psychologie (LPsy)187, ou
 
 b.
 
@@ -2368,16 +2437,17 @@ Art. 51
 Organisations de soins et d’aide à domicile
 
 Les organisations qui dispensent des soins et de l’aide à domicile sont admises lorsqu’elles:
-175
-176
-177
-178
-179
-180
+a.
 181
+182
+183
+184
+185
+186
+187
 
-34
-
+sont admises en vertu de la législation du canton dans lequel elles exercent
+leur activité;
 Introduit par le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 3139). Voir aussi les disp. fin. de cette mod. à la fin du texte.
 Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005
@@ -2390,19 +2460,16 @@ Introduit par le ch. I de l’O du 9 déc. 2016, en vigueur depuis le 1er juil. 
 (RO 2016 4927).
 RS 935.81
 
-Assurance-maladie. O
-
-a.
+35
 
 832.102
 
-sont admises en vertu de la législation du canton dans lequel elles exercent
-leur activité;
+Assurance en cas de maladie et d’accidents
 
-b.182 ont délimité leur champ d’activité quant au lieu, à l’horaire de leurs interventions, aux soins et aux patients auxquels elles fournissent leurs prestations;
-c.183 disposent du personnel spécialisé nécessaire ayant une formation qui correspond à leur champ d’activité;
-d.184 disposent des équipements nécessaires en raison de leur champ d’activité;
-e.185 participent aux mesures de contrôle de la qualité (art. 77) qui garantissent
+b.188 ont délimité leur champ d’activité quant au lieu, à l’horaire de leurs interventions, aux soins et aux patients auxquels elles fournissent leurs prestations;
+c.189 disposent du personnel spécialisé nécessaire ayant une formation qui correspond à leur champ d’activité;
+d.190 disposent des équipements nécessaires en raison de leur champ d’activité;
+e.191 participent aux mesures de contrôle de la qualité (art. 77) qui garantissent
 qu’elles dispensent, dans leur champ d’activité, des soins adéquats et de
 bonne qualité.
 Art. 52
@@ -2415,27 +2482,33 @@ a.
 sont admises en vertu de la législation du canton dans lequel elles exercent
 leur activité;
 
-b.186 ont délimité leur champ d’activité quant au lieu, à l’horaire de leurs interventions, aux soins et aux patients auxquels elles fournissent leurs prestations;
-c.187 disposent du personnel spécialisé nécessaire ayant une formation qui correspond à leur champ d’activité;
-d.188 disposent des équipements nécessaires en raison de leur champ d’activité;
-e.189 participent aux mesures de contrôle de la qualité (art. 77) qui garantissent
+b.192 ont délimité leur champ d’activité quant au lieu, à l’horaire de leurs interventions, aux soins et aux patients auxquels elles fournissent leurs prestations;
+c.193 disposent du personnel spécialisé nécessaire ayant une formation qui correspond à leur champ d’activité;
+d.194 disposent des équipements nécessaires en raison de leur champ d’activité;
+e.195 participent aux mesures de contrôle de la qualité (art. 77) qui garantissent
 qu’elles dispensent, dans leur champ d’activité, des soins adéquats et de
 bonne qualité.
-Art. 52a190
+Art. 52a196
 
 Organisations de physiothérapie
 
 Les organisations de physiothérapie sont admises lorsqu’elles:
-182
-183
-184
-185
-186
-187
+a.
+
 188
 189
 190
+191
+192
+193
+194
+195
+196
 
+36
+
+sont admises en vertu de la législation du canton dans lequel elles exercent
+leur activité;
 Nouvelle teneur selon le ch. I de l’O du 17 sept. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2272).
 Nouvelle teneur selon le ch. I de l’O du 17 sept. 1997, en vigueur depuis le 1er janv. 1998
@@ -2455,16 +2528,9 @@ Nouvelle teneur selon le ch. I de l’O du 9 déc. 2016, en vigueur depuis le 1e
 Introduit par le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er août 2009
 (RO 2009 3525).
 
-35
+Assurance-maladie. O
 
 832.102
-
-Assurance en cas de maladie et d’accidents
-
-a.
-
-sont admises en vertu de la législation du canton dans lequel elles exercent
-leur activité;
 
 b.
 
@@ -2478,10 +2544,10 @@ d.
 
 disposent des équipements nécessaires en raison de leur champ d’activité;
 
-e.191 participent aux mesures de contrôle de la qualité (art. 77) qui garantissent
+e.197 participent aux mesures de contrôle de la qualité (art. 77) qui garantissent
 qu’elles dispensent, dans leur champ d’activité, des soins adéquats et de
 bonne qualité.
-Art. 52b192
+Art. 52b198
 
 Organisations de diététique
 
@@ -2503,17 +2569,14 @@ d.
 
 disposent des équipements nécessaires en raison de leur champ d’activité;
 
-e.193 participent aux mesures de contrôle de la qualité (art. 77) qui garantissent
+e.199 participent aux mesures de contrôle de la qualité (art. 77) qui garantissent
 qu’elles dispensent, dans leur champ d’activité, des soins adéquats et de
 bonne qualité.
-Art. 52c194
+Art. 52c200
 
 Organisations de logopédistes/orthophonistes
 
 Les organisations de logopédistes/orthophonistes sont admises lorsqu’elles:
-
-191
-
 a.
 
 sont admises en vertu de la législation du canton dans lequel elles exercent
@@ -2531,22 +2594,23 @@ d.
 
 disposent des équipements nécessaires en raison de leur champ d’activité;
 
+197
+
 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2016, en vigueur depuis le 1er janv. 2017
 (RO 2016 4927).
-192 Introduit par le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 1er janv. 2013
+198 Introduit par le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 4089).
-193 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2016, en vigueur depuis le 1er janv. 2017
+199 Nouvelle teneur selon le ch. I de l’O du 9 déc. 2016, en vigueur depuis le 1er janv. 2017
 (RO 2016 4927).
-194 Introduit par le ch. I de l’O du 9 déc. 2016, en vigueur depuis le 1er janv. 2017
+200 Introduit par le ch. I de l’O du 9 déc. 2016, en vigueur depuis le 1er janv. 2017
 (RO 2016 4927).
 
-36
-
-Assurance-maladie. O
-
-e.
+37
 
 832.102
+e.
+
+Assurance en cas de maladie et d’accidents
 
 participent aux mesures de contrôle de la qualité (art. 77) qui garantissent
 qu’elles dispensent, dans leur champ d’activité, des soins adéquats et de
@@ -2578,10 +2642,10 @@ d.
 
 répondent aux autres exigences posées aux laboratoires par la législation fédérale ou cantonale;
 
-e.195 sont autorisés par l’Institut suisse des produits thérapeutiques Swissmedic
+e.201 sont autorisés par l’Institut suisse des produits thérapeutiques Swissmedic
 (institut), lorsqu’ils effectuent des analyses visant à dépister les maladies
 transmissibles;
-ebis.196 sont autorisés par l’OFSP, lorsqu’ils effectuent des analyses cytogénétiques ou moléculaires humaines;
+ebis.202 sont autorisés par l’OFSP, lorsqu’ils effectuent des analyses cytogénétiques ou moléculaires humaines;
 f.
 
 disposent d’installations adéquates et du personnel spécialisé nécessaire;
@@ -2598,29 +2662,29 @@ Conditions d’admission
 
 a.
 
+201
+
 les laboratoires de cabinets médicaux:
 1. si les analyses sont effectuées dans le cadre des soins de base d’après
 l’art. 62, al. 1, let. a, pour les besoins du médecin,
 2. si le résultat des analyses est en principe disponible au cours de la consultation (diagnostic en présence du patient),
 3. si le laboratoire de cabinet médical fait partie intégrante du cabinet du
 médecin traitant, au plan juridique et au plan des locaux,
-4.197 si les analyses sont effectuées dans le laboratoire de cabinet médical ou,
+4.203 si les analyses sont effectuées dans le laboratoire de cabinet médical ou,
 pour les analyses visées au ch. 1 qui sont désignées séparément, à
 l’occasion d’une consultation à domicile;
 
-195
-
 Nouvelle teneur selon l’art. 27 ch. 1 de l’O du 29 avr. 2015 sur les laboratoires de microbiologie, en vigueur depuis le 1er janv. 2016 (RO 2015 1497).
-196 Introduite par l’art. 37 ch. 2 de l’O du 14 fév. 2007 sur l’analyse génétique humaine, en
+202 Introduite par l’art. 37 ch. 2 de l’O du 14 fév. 2007 sur l’analyse génétique humaine, en
 vigueur depuis le 1er avr. 2007 (RO 2007 651).
-197 Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
+203 Introduit par le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 4523).
 
-37
+38
+
+Assurance-maladie. O
 
 832.102
-
-Assurance en cas de maladie et d’accidents
 
 b.
 
@@ -2631,7 +2695,7 @@ c.
 
 les officines de pharmaciens et les laboratoires d’hôpitaux pour les analyses
 qui sont effectuées dans le cadre des soins de base (art. 62, al. 1, let. a) sur
-prescription d’un autre fournisseur de prestations.198
+prescription d’un autre fournisseur de prestations.204
 
 2 Les laboratoires d’hôpitaux qui effectuent des analyses uniquement pour les be-
 
@@ -2647,16 +2711,16 @@ a.
 ils sont placés sous la direction d’un médecin, d’un pharmacien ou d’un responsable ayant une formation universitaire en sciences naturelles reconnue
 par le DFI;
 
-b.199 la personne qui les dirige en vertu de la let. a est titulaire d’un titre postgrade
+b.205 la personne qui les dirige en vertu de la let. a est titulaire d’un titre postgrade
 en médecine de laboratoire délivré par l’association Les laboratoires médicaux de Suisse (FAMH) ou d’un titre reconnu équivalent.
 4 Le DFI peut prévoir pour l’exécution de certaines analyses des exigences supplé-
 
 mentaires quant aux installations, à la qualification et à la formation postgrade de la
 direction et du personnel de laboratoire. Il peut en outre désigner certains établissements pour effectuer des analyses déterminées et les charger de tenir des registres
-d’évaluation.200
-5 Le DFI peut édicter des dispositions d’exécution pour l’al. 1, let. a.201
+d’évaluation.206
+5 Le DFI peut édicter des dispositions d’exécution pour l’al. 1, let. a.207
 
-Art. 54a202
+Art. 54a208
 
 Procédure et émoluments
 
@@ -2669,13 +2733,11 @@ en fonction du temps qui a été consacré au traitement de la demande; il ne pe
 toutefois excéder 3000 francs.
 3 Si des dépenses extraordinaires sont nécessaires, notamment lorsque la demande
 
-est jugée insuffisante ou incomplète et qu’elle est renvoyée au requérant pour amé198
-199
-200
-201
-202
-
-38
+est jugée insuffisante ou incomplète et qu’elle est renvoyée au requérant pour amé204
+205
+206
+207
+208
 
 Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 3249).
@@ -2688,9 +2750,11 @@ Introduit par le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2
 Introduit par le ch. I de l’O du 9 déc. 2016, en vigueur depuis le 1er janv. 2017
 (RO 2016 4927). Voir aussi la disp. trans. à la fin du texte.
 
-Assurance-maladie. O
+39
 
 832.102
+
+Assurance en cas de maladie et d’accidents
 
 lioration, l’émolument peut dépasser le montant maximal fixé à l’al. 2; il ne peut
 toutefois excéder 5000 francs.
@@ -2698,7 +2762,7 @@ toutefois excéder 5000 francs.
 
 requises et de la fonction occupée par le personnel exécutant.
 5 Une avance de frais appropriée peut être facturée.
-6 Au surplus, l’ordonnance générale du 8 septembre 2004 sur les émoluments203 est
+6 Au surplus, l’ordonnance générale du 8 septembre 2004 sur les émoluments209 est
 applicable.
 
 Section 8
@@ -2710,7 +2774,7 @@ Celui qui est admis en vertu du droit cantonal et qui conclut un contrat sur la 
 de moyens et d’appareils diagnostiques ou thérapeutiques avec un assureur-maladie
 est autorisé à exercer son activité à la charge de cet assureur.
 
-Section 8a204 Maisons de naissance
+Section 8a210 Maisons de naissance
 Art. 55a
 Les maisons de naissance sont admises lorsqu’elles:
 a.
@@ -2737,26 +2801,26 @@ Art. 56
 Celui qui est admis en vertu du droit cantonal et qui conclut un contrat sur les transports et le sauvetage avec un assureur-maladie est autorisé à exercer son activité à la
 charge de cet assureur.
 
-203
-204
+209
+210
+
+40
 
 RS 172.041.1
 Introduite par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5097).
 
-39
-
-832.102
-
-Assurance en cas de maladie et d’accidents
+Assurance-maladie. O
 
 Section 10
 
-Etablissements de cure balnéaire
+Établissements de cure balnéaire
 
 Art. 57
 
 En général
+
+832.102
 
 1 Les établissements de cure balnéaire sont admis lorsqu’ils sont placés sous sur-
 
@@ -2779,7 +2843,7 @@ naturelle, exerce ou permet d’attendre un effet curatif scientifiquement recon
 au moyen d’une expertise et réexaminées tous les trois ans au moyen d’analyses de
 contrôle effectuées par l’autorité cantonale compétente.
 
-Section 11205 Critères de planification
+Section 11211 Critères de planification
 Art. 58a
 
 Principe
@@ -2807,20 +2871,20 @@ cantonaux et extra-cantonaux sur la liste visée à l’art. 58e afin que la cou
 besoins soit assurée. Cette offre correspond aux besoins déterminés conformément à
 l’al. 1, déduction faite de l’offre déterminée conformément à l’al. 2.
 
-4 Lors de l’évaluation et du choix de l’offre qui doit être garantie par la liste, les
-
-cantons prennent notamment en compte:
-205
-
-40
+211
 
 Introduite par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5097).
 
-Assurance-maladie. O
+41
 
 832.102
 
+Assurance en cas de maladie et d’accidents
+
+4 Lors de l’évaluation et du choix de l’offre qui doit être garantie par la liste, les
+
+cantons prennent notamment en compte:
 a.
 
 le caractère économique et la qualité de la fourniture de prestations;
@@ -2897,22 +2961,23 @@ blissements cantonaux et extra-cantonaux nécessaires pour garantir l’offre d�
 2 Les listes mentionnent pour chaque hôpital l’éventail de prestations correspondant
 
 au mandat de prestations.
+
+42
+
+Assurance-maladie. O
+
+832.102
+
 3 Les cantons attribuent à chaque établissement sur leur liste un mandat de presta-
 
 tions au sens de l’art. 39, al. 1, let. e de la loi. Celui-ci peut contenir notamment
 l’obligation de disposer d’un service d’urgence.
 
-41
-
-832.102
-
-Assurance en cas de maladie et d’accidents
-
 Chapitre 2
 
 Facturation
 
-Art. 59206
+Art. 59212
 
 Facturation en général
 
@@ -2926,23 +2991,21 @@ les dates de traitement;
 
 b.
 
-les prestations fournies, détaillées comme le prévoit le tarif qui leur est
-applicable;
+les prestations fournies, détaillées comme le prévoit le tarif qui leur est applicable;
 
 c.
 
-les diagnostics et les procédures qui sont nécessaires au calcul du tarif
-applicable;
+les diagnostics et les procédures qui sont nécessaires au calcul du tarif applicable;
 
 d.
 
 le numéro d’identification de la carte d’assuré visé à l’art. 3, al. 1, let. f, de
-l’ordonnance du 14 février 2007 sur la carte d’assuré pour l’assurance obligatoire des soins207;
+l’ordonnance du 14 février 2007 sur la carte d’assuré pour l’assurance obligatoire des soins213;
 
 e.
 
 le numéro d’assuré visé dans la loi fédérale du 20 décembre 1946 sur
-l’assurance-vieillesse et survivants208.
+l’assurance-vieillesse et survivants214.
 
 2 Le fournisseur de prestations doit établir deux factures séparées, l’une pour les
 
@@ -2957,7 +3020,7 @@ d’après l’art. 49 de la loi sont réservés.
 débiteur de la rémunération (système du tiers payant), le fournisseur de prestations
 doit remettre à l’assuré la copie de la facture prévue à l’art. 42, al. 3, de la loi. Il peut
 convenir avec l’assureur que ce dernier transmettra la copie de la facture.
-Art. 59a209
+Art. 59a215
 
 Facturation dans le cas d’un modèle de rémunération de type DRG
 
@@ -2965,30 +3028,30 @@ Facturation dans le cas d’un modèle de rémunération de type DRG
 
 le cas d’un modèle de rémunération de type DRG (Diagnosis Related
 Groups), le fournisseur de prestations doit munir d’un numéro d’identification
-unique les fichiers de données avec les indications administratives et médicales
-visées à l’art 59, al. 1. Le DFI fixe la structure uniforme au niveau suisse des fichiers
-de données.
 
-206
+212
 
 Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 4089).
-207 RS 832.105
-208 RS 831.10
-209 Introduit par le ch. I de l’O du 17 sept. 1997 (RO 1997 2272). Nouvelle teneur selon le
+213 RS 832.105
+214 RS 831.10
+215 Introduit par le ch. I de l’O du 17 sept. 1997 (RO 1997 2272). Nouvelle teneur selon le
 ch. I de l’O du 4 juil. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 4089). Voir
 aussi les disp. trans. de cette mod. à la fin du texte.
 
-42
-
-Assurance-maladie. O
+43
 
 832.102
 
+Assurance en cas de maladie et d’accidents
+
+unique les fichiers de données avec les indications administratives et médicales
+visées à l’art 59, al. 1. Le DFI fixe la structure uniforme au niveau suisse des fichiers
+de données.
 2 Les diagnostics et les procédures visés à l’art 59, al. 1, let. c, doivent être codés
 
 conformément aux classifications mentionnées pour la statistique médicale des
-hôpitaux au ch. 62 de l’annexe à l’ordonnance du 30 juin 1993 sur les relevés statistiques210.
+hôpitaux au ch. 62 de l’annexe à l’ordonnance du 30 juin 1993 sur les relevés statistiques216.
 3 Le fournisseur de prestations transmet simultanément avec la facture les fichiers de
 
 données avec les indications administratives et médicales visées à l’art 59, al. 1, au
@@ -3006,7 +3069,7 @@ l’examen, l’assureur doit informer la personne assurée sur les possibilité
 dispose selon l’art. 42, al. 5, de la loi.
 6 Chaque assureur doit disposer d’un service de réception des données. Ce dernier
 
-doit être certifié au sens de l’art. 11 de la loi fédérale du 19 juin 1992 sur la protection des données211.
+doit être certifié au sens de l’art. 11 de la loi fédérale du 19 juin 1992 sur la protection des données217.
 7 L’assureur informe spontanément le préposé visé à l’art. 26 de la loi fédérale du
 
 19 juin 1992 sur la protection des données de la certification de son service de
@@ -3015,48 +3078,47 @@ exiger à tout moment du service de réception des données ou de l’organisme 
 certification les documents déterminants pour la certification ou le renouvellement
 de la certification. Le préposé publie une liste des services de réception des données
 certifiés.
-Art. 59abis 212 Facturation dans le domaine ambulatoire et le domaine
+Art. 59abis 218 Facturation dans le domaine ambulatoire et le domaine
 de la réadaptation
 Pour le domaine ambulatoire et le domaine de la réadaptation, le DFI édicte des
 dispositions détaillées sur la collecte, le traitement et la transmission des diagnostics
 et des procédures, dans le respect du principe de la proportionnalité. Il y fixe les
 classifications pour le codage applicables dans toute la Suisse.
-Art. 59ater 213 Mesures propres à assurer la sécurité des données et conservation
-1 Pour le traitement des indications médicales visées à l’art. 59, al. 1, les assureurs
-prennent les mesures techniques et organisationnelles propres à assurer la sécurité
-210
-211
-212
+
+216
+217
+218
+
+44
 
 RS 431.012.1
 RS 235.1
 Introduit par le ch. I de l’O du 4 juil. 2012 (RO 2012 4089). Nouvelle teneur selon le ch. I
 de l’O du 25 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6339). Voir aussi
 les disp. trans. de la mod. du 4 juil. 2012 à la fin du texte.
-213 Introduit par le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 4089).
 
-43
+Assurance-maladie. O
 
 832.102
 
-Assurance en cas de maladie et d’accidents
-
+Art. 59ater 219 Mesures propres à assurer la sécurité des données et conservation
+1 Pour le traitement des indications médicales visées à l’art. 59, al. 1, les assureurs
+prennent les mesures techniques et organisationnelles propres à assurer la sécurité
 des données, en particulier celles visées aux art. 21 et 22 de l’ordonnance du 14 juin
-1993 relative à la loi fédérale sur la protection des données214.
+1993 relative à la loi fédérale sur la protection des données220.
 2 Lorsque les indications médicales visées à l’art. 59, al. 1, ne sont pas conservées
 
 sous forme chiffrée, l’identité des assurés doit être protégée au moyen d’un pseudonyme pour la conservation de ces indications. L’utilisation du pseudonyme ou le
-chiffrement peuvent être levés uniquement par le médecin-conseil.215
+chiffrement peuvent être levés uniquement par le médecin-conseil.221
 
 Chapitre 3
 Section 1
 
-Tarifs et prix216
-Principes217
+Tarifs et prix222
+Principes223
 
-Art. 59b218
-Art. 59c219
+Art. 59b224
+Art. 59c225
 
 Tarification
 
@@ -3082,25 +3144,17 @@ si le respect des principes énoncés à l’al. 1, let. a et b, n’est plus ga
 3 L’autorité compétente applique par analogie les al. 1 et 2 lors de la fixation des
 
 tarifs prévus aux art. 43, al. 5, 47, ou 48 de la loi.
-Art. 59d220
 
-Forfaits liés aux prestations
-
-1 Les
-
-partenaires tarifaires doivent soumettre la convention tarifaire au Conseil
-fédéral pour approbation conformément aux art. 46, al. 4, et 49, al. 2, de la loi. La
-
-214
-215
-216
-217
-218
 219
 220
+221
+222
+223
+224
+225
 
-44
-
+Introduit par le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 4089).
 RS 235.11
 Nouvelle teneur selon le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er août 2016
 (RO 2016 2689).
@@ -3112,13 +3166,20 @@ Introduit par le ch. I 8 de l’O du 18 août 2004 (RO 2004 4037). Abrogé par l
 l’O du 29 avr. 2015, avec effet au 1er juin 2015 (RO 2015 1255).
 Introduit par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août. 2007
 (RO 2007 3573).
-Introduit par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5097). Voir aussi les disp. fin. de cette mod. à la fin du texte.
 
-Assurance-maladie. O
+45
 
 832.102
+Art. 59d226
 
+Assurance en cas de maladie et d’accidents
+
+Forfaits liés aux prestations
+
+1 Les
+
+partenaires tarifaires doivent soumettre la convention tarifaire au Conseil
+fédéral pour approbation conformément aux art. 46, al. 4, et 49, al. 2, de la loi. La
 convention tarifaire doit contenir la structure tarifaire uniforme et les modalités
 d’application du tarif. La demande d’approbation doit être accompagnée notamment
 des documents suivants:
@@ -3149,7 +3210,7 @@ modalités d’application du tarif.
 4 Le lien à établir avec la prestation au sens de l’art. 49, al. 1, de la loi, doit permettre
 
 une différenciation du tarif selon la nature et l’intensité de la prestation.
-Art. 59e221
+Art. 59e227
 
 Contribution par cas
 
@@ -3165,19 +3226,21 @@ nouveau au Conseil fédéral pour approbation.
 
 ment de la contribution par cas.
 
-221
+226
 
 Introduit par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5097). Voir aussi les disp. fin. de cette mod. à la fin du texte.
+227 Introduit par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5097). Voir aussi les disp. fin. de cette mod. à la fin du texte.
 
-45
+46
+
+Assurance-maladie. O
 
 832.102
 
-Assurance en cas de maladie et d’accidents
-
-Section 2222 Liste des analyses
-Art. 60223
+Section 2228 Liste des analyses
+Art. 60229
 
 Publication
 
@@ -3197,7 +3260,7 @@ propre chef ou sur proposition de la commission compétente, subordonner l’adm
 3 Les analyses qui ne remplissent plus les conditions d’admission sont radiées de la
 
 liste.
-Art. 62224
+Art. 62230
 
 Désignation séparée d’analyses
 
@@ -3222,35 +3285,35 @@ let. a, de la loi.
 
 quelles le tarif peut être fixé conformément aux art. 46 et 48 de la loi.
 
-Section 3225 Liste des médicaments avec tarif
+Section 3231 Liste des médicaments avec tarif
 Art. 63
 1 La liste des médicaments avec tarif (art. 52, al. 1, let. a, ch. 2, LAMal) paraît en
 
 principe chaque année. Le titre et la référence en sont publiés dans le Recueil officiel
 du droit fédéral.
-222
-223
+228
+229
 
 Anciennement section 1.
 Nouvelle teneur selon le ch. I de l’O du 26 juin 2002, en vigueur depuis le 1er juil. 2002
 (RO 2002 2129).
-224 Nouvelle teneur selon le ch. I de l’O du 23 fév. 2000, en vigueur depuis le 1er avr. 2000
+230 Nouvelle teneur selon le ch. I de l’O du 23 fév. 2000, en vigueur depuis le 1er avr. 2000
 (RO 2000 889).
-225 Anciennement section 2.
+231 Anciennement section 2.
 
-46
-
-Assurance-maladie. O
+47
 
 832.102
+
+Assurance en cas de maladie et d’accidents
 
 2 Les dispositions relatives à la liste des spécialités s’appliquent par analogie à l’ad-
 
 mission dans la liste des médicaments avec tarif.
 
-Section 4226 Liste des spécialités
-Art. 64227
-Art. 64a228
+Section 4232 Liste des spécialités
+Art. 64233
+Art. 64a234
 
 Définitions
 
@@ -3266,31 +3329,32 @@ qu’il possède une substance active, une forme galénique et un dosage identiq
 ne se différencie pas d’un autre médicament autorisé par l’institut (préparation de
 base) sauf par la dénomination et par l’emballage.
 
-Art. 65229
+Art. 65235
 
-Conditions d’admission230
+Conditions d’admission236
 
 1 Un médicament peut être admis dans la liste des spécialités s’il dispose d’une
 
 autorisation valable de l’institut.
 2 Les médicaments qui font l’objet d’une publicité destinée au public, au sens de
 
-l’art. 2, let. b, de l’ordonnance du 17 octobre 2001 sur la publicité pour les médicaments231, ne sont pas admis dans la liste des spécialités.
+l’art. 2, let. b, de l’ordonnance du 17 octobre 2001 sur la publicité pour les médicaments237, ne sont pas admis dans la liste des spécialités.
 3 Les médicaments doivent être efficaces, appropriés et économiques.
 4 Le titulaire de l’autorisation de mise sur le marché d’une préparation originale doit
 
 remettre à l’OFSP, avec la demande d’admission dans la liste des spécialités, le
 numéro des brevets, celui des certificats complémentaires de protection et leur date
-d’expiration.232
-5 L’OFSP peut assortir l’admission de conditions et de charges, notamment:
+d’expiration.238
 
-226
-227
-228
-229
-230
-231
 232
+233
+234
+235
+236
+237
+238
+
+48
 
 Anciennement section 3.
 Abrogé par le ch. I de l’O du 29 avr. 2015, avec effet au 1er juin 2015 (RO 2015 1255).
@@ -3304,11 +3368,11 @@ RS 812.212.5
 Nouvelle teneur selon le ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015
 (RO 2015 1255).
 
-47
+Assurance-maladie. O
 
 832.102
 
-Assurance en cas de maladie et d’accidents
+5 L’OFSP peut assortir l’admission de conditions et de charges, notamment:
 
 a.
 
@@ -3319,17 +3383,17 @@ grande efficacité par rapport aux traitements existants;
 b.
 
 faire obligation au titulaire de l’autorisation d’informer l’OFSP lorsque le
-médicament dépasse un certain chiffre d’affaires sur une période donnée.233
+médicament dépasse un certain chiffre d’affaires sur une période donnée.239
 
-Art. 65a234
+Art. 65a240
 
 Évaluation de l’efficacité
 
 L’évaluation de l’efficacité des médicaments allopathiques doit être fondée sur des
 études cliniques contrôlées.
-Art. 65b235
+Art. 65b241
 
-Évaluation du caractère économique236
+Évaluation du caractère économique242
 
 1 Un
 
@@ -3342,7 +3406,7 @@ a.
 
 comparaison avec les prix pratiqués dans des pays de référence (comparaison avec les prix pratiqués à l’étranger);
 
-b.237 comparaison avec d’autres médicaments (comparaison thérapeutique).
+b.243 comparaison avec d’autres médicaments (comparaison thérapeutique).
 3 La comparaison avec les prix pratiqués à l’étranger porte sur le prix de fabrique. Si
 
 le prix de fabrique n’est pas public, on utilise le prix de revient pour les pharmacies
@@ -3356,23 +3420,16 @@ de fabrique. Le DFI détermine le montant de la déduction. Il peut prévoir que
 rabais effectif est déduit en lieu et place.
 4bis La comparaison thérapeutique examine:
 
-233
-234
-235
-236
-237
-
-48
-
 a.
+
+239
+240
+241
+242
+243
 
 l’efficacité par rapport à d’autres médicaments qui sont utilisés pour traiter
 la même maladie;
-
-b.
-
-le coût du médicament par jour ou par traitement par rapport au coût de
-médicaments qui sont utilisés pour traiter la même maladie.238
 
 Nouvelle teneur selon le ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015
 (RO 2015 1255).
@@ -3385,13 +3442,18 @@ Nouvelle teneur selon le ch. I de l’O du 1er fév. 2017, en vigueur depuis le 
 Nouvelle teneur selon le ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017
 (RO 2017 623).
 
-Assurance-maladie. O
+49
 
 832.102
+b.
+
+Assurance en cas de maladie et d’accidents
+
+le coût du médicament par jour ou par traitement par rapport au coût de médicaments qui sont utilisés pour traiter la même maladie.244
 
 5 Après détermination du prix moyen pratiqué dans les pays de référence par la
 
-comparaison avec les prix pratiqués à l’étranger et du prix moyen d’autres médicaments par la comparaison thérapeutique, ces deux prix comptent chacun pour moitié.239
+comparaison avec les prix pratiqués à l’étranger et du prix moyen d’autres médicaments par la comparaison thérapeutique, ces deux prix comptent chacun pour moitié.245
 6 Lors de l’évaluation du caractère économique d’une préparation originale, les coûts
 
 de recherche et de développement sont également pris en compte, sauf lorsque la
@@ -3399,10 +3461,10 @@ préparation concernée succède à une préparation originale figurant dans la 
 spécialités sans apporter de progrès thérapeutique.
 7 Si le médicament apporte un progrès thérapeutique important, une prime à l’inno-
 
-vation est prise en compte pendant quinze ans au plus dans le cadre de la comparaison thérapeutique.240
-Art. 65c241
+vation est prise en compte pendant quinze ans au plus dans le cadre de la comparaison thérapeutique.246
+Art. 65c247
 
-Evaluation du caractère économique de génériques
+Évaluation du caractère économique de génériques
 
 1 Lors de l’évaluation du caractère économique de génériques, il est tenu compte du
 
@@ -3411,6 +3473,9 @@ originales.
 2 Lors de son admission dans la liste des spécialités, un générique est réputé écono-
 
 mique si son prix de fabrique est inférieur dans les proportions suivantes à la préparation originale avec lequel il est interchangeable:
+
+244
+
 a.
 
 d’au moins 20 %, lorsque le volume de marché en Suisse de la préparation
@@ -3434,47 +3499,46 @@ l’échéance du brevet;
 d.
 
 d’au moins 60 %, lorsque le volume de marché en Suisse de la préparation
-originale et de son médicament en co-marketing se situe entre 16 et 25 millions de francs par an en moyenne durant les trois années précédant
-l’échéance du brevet;
-
-238
+originale et de son médicament en co-marketing se situe entre 16 et 25 mil-
 
 Introduit par le ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017
 (RO 2017 623).
-239 Nouvelle teneur selon le ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017
+245 Nouvelle teneur selon le ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017
 (RO 2017 623).
-240 Nouvelle teneur selon le ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017
+246 Nouvelle teneur selon le ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017
 (RO 2017 623).
-241 Introduit par le ch. I de l’O du 26 avr. 2006 (RO 2006 1717). Nouvelle teneur selon le
+247 Introduit par le ch. I de l’O du 26 avr. 2006 (RO 2006 1717). Nouvelle teneur selon le
 ch. I de l’O du 1er juil. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4245).
 
-49
+50
+
+Assurance-maladie. O
 
 832.102
-e.
 
-Assurance en cas de maladie et d’accidents
+lions de francs par an en moyenne durant les trois années précédant
+l’échéance du brevet;
+e.
 
 d’au moins 70 %, lorsque le volume de marché en Suisse de la préparation
 originale et de son médicament en co-marketing dépasse 25 millions de
 francs par an en moyenne durant les trois années précédant l’échéance du
-brevet.242
+brevet.248
 
 3 Le prix de fabrique de la préparation originale calculé conformément à l’art. 65e
 
-est déterminant pour le calcul du prix de fabrique des génériques.243
-4 Le volume de marché en Suisse par année est calculé sur la base du prix de
+est déterminant pour le calcul du prix de fabrique des génériques.249
+4 Le volume de marché en Suisse par année est calculé sur la base du prix de fa-
 
-fabrique de la préparation originale et de son médicament en co-marketing; il est
+brique de la préparation originale et de son médicament en co-marketing; il est
 déterminé pour chaque forme commerciale d’une même substance active. Lorsqu’il
 répond à la demande d’admission d’un générique dans la liste des spécialités,
-l’OFSP peut exiger du titulaire de l’autorisation qu’il lui indique le volume de marché en Suisse. Celui-ci doit se fonder sur des relevés établis par un institut
-indépendant.244
+l’OFSP peut exiger du titulaire de l’autorisation qu’il lui indique le volume de marché en Suisse. Celui-ci doit se fonder sur des relevés établis par un institut indépendant.250
 5 Les prix des génériques admis dans la liste des spécialités avant le réexamen du
 
 prix de la préparation originale conformément à l’art. 65e, sont adaptés après le
 réexamen du prix de manière à maintenir cet écart.
-Art. 65d245
+Art. 65d251
 
 Réexamen des conditions d’admission tous les trois ans
 
@@ -3496,34 +3560,34 @@ thérapie ou que la taille des emballages est différente.
 ordonne que le prix soit abaissé au niveau maximum calculé conformément aux
 art. 65b, al. 5, et 67, al. 1quater; cette baisse prend effet le 1er décembre de l’année du
 réexamen. Un prix de fabrique fondant le prix maximum en vigueur inférieur au prix
-de fabrique calculé conformément à l’art. 65b, al. 5, ne justifie pas une augmentation
-de prix.
 
-242
+248
 
 Nouvelle teneur selon le ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017
 (RO 2017 623).
-243 Nouvelle teneur selon le ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017
+249 Nouvelle teneur selon le ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017
 (RO 2017 623).
-244 Nouvelle teneur selon le ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017
+250 Nouvelle teneur selon le ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017
 (RO 2017 623).
-245 Introduit par le ch. I de l’O du 1er juil. 2009 (RO 2009 4245). Nouvelle teneur selon le
+251 Introduit par le ch. I de l’O du 1er juil. 2009 (RO 2009 4245). Nouvelle teneur selon le
 ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 623). Voir
 aussi les disp. trans. de cette mod. à la fin du texte.
 
-50
-
-Assurance-maladie. O
+51
 
 832.102
 
+Assurance en cas de maladie et d’accidents
+
+de fabrique calculé conformément à l’art. 65b, al. 5, ne justifie pas une augmentation
+de prix.
 5 Le titulaire de l’autorisation communique toutes les informations nécessaires à
 
 l’OFSP.
 6 L’OFSP informe le titulaire de l’autorisation d’un générique du prix prévu pour la
 
 préparation originale à compter du 1er décembre.
-Art. 65e246
+Art. 65e252
 
 Réexamen des conditions d’admission à l’expiration du brevet
 
@@ -3541,7 +3605,7 @@ réexamen du caractère économique.
 
 est trop élevé, l’OFSP ordonne que le prix soit abaissé au niveau maximum calculé
 conformément aux art. 65b, al. 5, et 67, al. 1quater.
-Art. 65f247
+Art. 65f253
 
 Extension des indications ou modification de la limitation
 
@@ -3562,24 +3626,23 @@ spécialités ou lorsqu’il n’est pas possible d’estimer le chiffre d’aff
 3 Deux ans après l’estimation du chiffre d’affaires total au sens de l’al. 2, chiffre
 
 d’affaires supplémentaire compris, l’OFSP vérifie que cette estimation correspond à
-la réalité. S’il s’avère que le montant estimé a été dépassé, l’OFSP ordonne une
-baisse de prix appropriée.248
-246
+
+252
 
 Introduit par le ch. I de l’O du 1er juil. 2009 (RO 2009 4245 Nouvelle teneur selon le ch. I
 de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 623).
-247 Introduit par le ch. I de l’O du 8 mai 2013 (RO 2013 1353). Nouvelle teneur selon le ch. I
+253 Introduit par le ch. I de l’O du 8 mai 2013 (RO 2013 1353). Nouvelle teneur selon le ch. I
 de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1255). Voir aussi la
 disp. trans. de la mod. du 8 mai 2013 à la fin du texte.
-248 Nouvelle teneur selon le ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017
-(RO 2017 623).
 
-51
+52
+
+Assurance-maladie. O
 
 832.102
 
-Assurance en cas de maladie et d’accidents
-
+la réalité. S’il s’avère que le montant estimé a été dépassé, l’OFSP ordonne une
+baisse de prix appropriée.254
 4 Si
 
 le titulaire de l’autorisation ne fait pas de proposition au sens de l’al. 2,
@@ -3592,7 +3655,7 @@ des documents définis par le DFI pour le réexamen des conditions d’admission
 6 Si les conditions d’admission pour la nouvelle indication ne sont pas remplies,
 
 l’OFSP peut limiter la préparation originale à l’indication admise.
-Art. 65g249
+Art. 65g255
 
 Restriction de l’indication
 
@@ -3610,64 +3673,64 @@ de l’indication ne peut entraîner une augmentation du prix de la préparation
 
 l’institut dans les 30 jours et lui fournit dans les 90 jours les documents définis par le
 DFI.
-Art. 66250
+Art. 66256
 
 Réexamens effectués indépendamment les uns des autres
 
 Les réexamens de prix prévus aux art. 65a à 65g sont effectués indépendamment les
 uns des autres. Le prix peut être abaissé plusieurs fois au cours de la même année
 civile.
-Art. 66a251
+Art. 66a257
 
 Réexamen intermédiaire
 
 L’OFSP peut vérifier à tout moment après l’admission d’un médicament dans la liste
 des spécialités que celui-ci remplit toujours les conditions d’admission.
-Art. 66b252
+
+254
+
+Nouvelle teneur selon le ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017
+(RO 2017 623).
+255 Introduit par le ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015
+(RO 2015 1255).
+256 Nouvelle teneur selon le ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015
+(RO 2015 1255).
+257 Introduit par le ch. I de l’O du 26 avr. 2006 (RO 2006 1717). Nouvelle teneur selon le
+ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 623).
+
+53
+
+832.102
+Art. 66b258
+
+Assurance en cas de maladie et d’accidents
 
 Médicaments en co-marketing et génériques
 
 1 Si une préparation originale visée aux art. 65a à 65g est également la préparation
 
 de base d’un médicament en co-marketing, ce dernier est réexaminé en même temps
-249
-
-Introduit par le ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015
-(RO 2015 1255).
-250 Nouvelle teneur selon le ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015
-(RO 2015 1255).
-251 Introduit par le ch. I de l’O du 26 avr. 2006 (RO 2006 1717). Nouvelle teneur selon le
-ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 623).
-252 Introduit par le ch. I de l’O du 26 avr. 2006 (RO 2006 1717). Nouvelle teneur selon le
-ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1255).
-
-52
-
-Assurance-maladie. O
-
-832.102
-
 que la préparation de base. Un médicament en co-marketing est réputé économique
 si son prix n’excède pas celui de la préparation de base.
 2 Si, lors d’un réexamen au sens des art. 65f ou 65g, une préparation originale fait
 l’objet d’une limitation ou d’une modification de la limitation, l’OFSP ordonne la
 même limitation pour ses génériques et médicaments en co-marketing.
 
-Art. 67253
+Art. 67259
 
 Prix
 
 1 La liste des spécialités contient les prix maximums déterminants pour la remise des
 
 médicaments par les pharmaciens, les médecins, les hôpitaux et les établissements
-médico-sociaux.254
-1bis Le prix maximum se compose du prix de fabrique et de la part relative à la distribution.255
+médico-sociaux.260
+1bis Le prix maximum se compose du prix de fabrique et de la part relative à la distribution.261
 1ter Le prix de fabrique rémunère les prestations, redevances comprises, du fabricant
 
-et du distributeur jusqu’à la sortie de l’entrepôt, en Suisse.256
+et du distributeur jusqu’à la sortie de l’entrepôt, en Suisse.262
 1quater La part relative à la distribution rémunère les prestations logistiques. Elle se
-
 compose:
+
 a.
 
 pour les médicaments qui, selon la classification de l’institut, ne sont remis
@@ -3681,30 +3744,25 @@ transport, d’infrastructure et de personnel;
 b.
 
 pour les médicaments qui, selon la classification de l’institut, sont remis sans
-prescription: d’une prime fixée en fonction du prix de fabrique.257
+prescription: d’une prime fixée en fonction du prix de fabrique.263
 
 2 Les prix fixés dans la liste des spécialités ne peuvent être augmentés que sur auto-
 
 risation de l’OFSP. L’autorisation n’est accordée que si les conditions suivantes sont
 réunies:
-
-253
-254
-255
-256
-257
-
-258
-
 a.
+258
+259
+260
+261
+262
+263
+
+54
 
 le médicament remplit encore les conditions d’admission;
-
-b.
-
-deux années au moins se sont écoulées depuis l’admission du médicament
-dans la liste des spécialités ou depuis la dernière augmentation du prix.258
-
+Introduit par le ch. I de l’O du 26 avr. 2006 (RO 2006 1717). Nouvelle teneur selon le
+ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1255).
 Voir la disp. fin. mod. 2 oct. 2000, à la fin du texte.
 Nouvelle teneur selon le ch. I de l’O du 2 oct. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2835).
@@ -3715,21 +3773,22 @@ Introduit par le ch. I de l’O du 2 oct. 2000, en vigueur depuis le 1er janv. 2
 Introduit par le ch. I de l’O du 2 oct. 2000 (RO 2000 2835). Nouvelle teneur selon le ch. I
 de l’O du 1er juil. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4245). Voir aussi les
 disp. trans. de cette mod. à la fin du texte.
-Nouvelle teneur selon le ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017
-(RO 2017 623).
 
-53
+Assurance-maladie. O
+
+b.
 
 832.102
 
-Assurance en cas de maladie et d’accidents
+deux années au moins se sont écoulées depuis l’admission du médicament
+dans la liste des spécialités ou depuis la dernière augmentation du prix.264
 
-2bis …259
-2ter …260
-3 …261
-4 …262
+2bis ...265
+2ter ...266
+3 ...267
+4 ...268
 
-Art. 67a263
+Art. 67a269
 
 Remboursement de l’excédent de recettes
 
@@ -3743,7 +3802,7 @@ l’admission à l’institution commune prévue à l’art. 18 LAMal.
 2 Le titulaire de l’autorisation est tenu au surplus de rembourser à l’institution com-
 
 mune l’excédent de recettes qu’il a réalisé:
-a.264 pendant la durée d’une procédure de recours, s’il existe une différence entre
+a.270 pendant la durée d’une procédure de recours, s’il existe une différence entre
 le prix en vigueur pendant la procédure de recours et le nouveau prix ayant
 force de chose jugée au terme de cette procédure et que le titulaire de l’autorisation a tiré des recettes supplémentaires de cette différence de prix;
 b.
@@ -3755,29 +3814,24 @@ l’art. 65f, al. 2, 1re phrase, pour autant que le chiffre d’affaires effecti
 plus élevé que le chiffre d’affaires prévu lors de la baisse de prix.
 Radiation
 
-1 Un médicament de la liste des spécialités en est radié:265
+1 Un médicament de la liste des spécialités en est radié:271
 
 a.
 
-s’il ne remplit plus toutes les conditions d’admission;
-
-b.
-
-si le prix indiqué sur la liste en vigueur a été augmenté sans l’accord
-de l’OFSP;
-
-c.266 si le titulaire de l’autorisation de mise sur le marché de la préparation originale ne respecte pas les conditions et les charges prononcées avec l’admission (art. 65, al. 5);
-259
-260
-
-261
-262
-263
 264
 265
+266
 
-54
+267
+268
+269
+270
+271
 
+s’il ne remplit plus toutes les conditions d’admission;
+
+Nouvelle teneur selon le ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017
+(RO 2017 623).
 Introduit par le ch. I de l’O du 26 juin 2002 (RO 2002 2129). Abrogé par le ch. I de l’O
 du 1er juil. 2009, avec effet au 1er oct. 2009 (RO 2009 4245).
 Introduit par le ch. I de l’O du 26 juin 2002 (RO 2002 2129). Abrogé par le ch. I de l’O
@@ -3793,23 +3847,28 @@ Nouvelle teneur selon le ch. I de l’O du 1er fév. 2017, en vigueur depuis le 
 Nouvelle teneur selon le ch. I de l’O du 26 avr. 2006, en vigueur depuis le 10 mai 2006
 (RO 2006 1717).
 
-Assurance-maladie. O
+55
 
 832.102
+b.
 
-d.267 si le titulaire de l’autorisation de mise sur le marché du médicament fait,
-directement ou indirectement, de la publicité destinée au public pour ce
-médicament;
-e.268 si les émoluments ou les frais visés à l’art. 70b ne sont pas payés à temps;
-f.269 si le titulaire de l’autorisation refuse de fournir les documents nécessaires
+Assurance en cas de maladie et d’accidents
+
+si le prix indiqué sur la liste en vigueur a été augmenté sans l’accord
+de l’OFSP;
+
+c.272 si le titulaire de l’autorisation de mise sur le marché de la préparation originale ne respecte pas les conditions et les charges prononcées avec l’admission (art. 65, al. 5);
+d.273 si le titulaire de l’autorisation de mise sur le marché du médicament fait, directement ou indirectement, de la publicité destinée au public pour ce médicament;
+e.274 si les émoluments ou les frais visés à l’art. 70b ne sont pas payés à temps;
+f.275 si le titulaire de l’autorisation refuse de fournir les documents nécessaires
 pour les réexamens visés aux art. 65d à 65g;
-g.270 si le titulaire de l’autorisation refuse de rembourser l’excédent de recettes au
+g.276 si le titulaire de l’autorisation refuse de rembourser l’excédent de recettes au
 sens de l’art. 67a.
 2 La radiation prend effet trois mois après avoir été publiée dans le bulletin de
 
 l’OFSP (art. 72, let. a). Si des motifs particuliers le justifient, elle prend effet en
 même temps que la publication.
-Art. 69271
+Art. 69277
 
 Demandes
 
@@ -3819,27 +3878,24 @@ cialités doivent être déposées auprès de l’OFSP.
 2 Une nouvelle demande doit être déposée pour toute modification d’un médicament
 
 inscrit dans la liste des spécialités ou de son prix. Lorsque la composition des substances actives a été modifiée, l’acte d’autorisation modifié de l’institut doit être joint
-à la demande.272
+à la demande.278
 3 La documentation jointe à la demande doit faire apparaître que les conditions
 
 d’admission sont remplies.
 4 La demande d’admission dans la liste des spécialités ou de modification de la liste
 
 des spécialités peut être déposée lorsque les données en matière d’indications et de
-dosages confirmées par l’institut dans le cadre du préavis visé à l’art. 6 de l’ordonnance du 17 octobre 2001 sur les médicaments273 sont disponibles. L’OFSP examine
-la demande dès que la documentation complète est en sa possession. Le DFI peut
-prévoir dans des cas particuliers que la demande ne peut être déposée qu’après que
-l’institut a donné son autorisation.274
+dosages confirmées par l’institut dans le cadre du préavis visé à l’art. 8 de l’ordon-
 
-266
-267
-268
-269
-270
-271
 272
 273
 274
+275
+276
+277
+278
+
+56
 
 Nouvelle teneur selon le ch. I de l’O du 1er juil. 2009, en vigueur depuis le 1er oct. 2009
 (RO 2009 4245).
@@ -3855,18 +3911,17 @@ Nouvelle teneur selon le ch. I de l’O du 26 juin 2002, en vigueur depuis le 1e
 (RO 2002 2129).
 Nouvelle teneur selon le ch. I de l’O du 26 avr. 2006, en vigueur depuis le 10 mai 2006
 (RO 2006 1717).
-RS 812.212.21
-Nouvelle teneur selon le ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017
-(RO 2017 623).
 
-55
+Assurance-maladie. O
 
 832.102
 
-Assurance en cas de maladie et d’accidents
-
-Art. 69a275
-Art. 70276
+nance du 21 septembre 2018 sur les médicaments279 sont disponibles. L’OFSP
+examine la demande dès que la documentation complète est en sa possession. Le
+DFI peut prévoir dans des cas particuliers que la demande ne peut être déposée
+qu’après que l’institut a donné son autorisation.280
+Art. 69a281
+Art. 70282
 
 Admission non demandée
 
@@ -3874,7 +3929,7 @@ L’OFSP peut admettre ou maintenir dans la liste des spécialités un médicame
 une indication d’un médicament qui ont été autorisés par l’institut, même lorsque le
 titulaire de l’autorisation n’a pas demandé leur admission ou qu’il a demandé leur
 radiation, si le médicament ou l’indication sont d’une grande importance pour garantir les soins médicaux. Il en détermine le prix.
-Art. 70a277
+Art. 70a283
 
 Modalités
 
@@ -3888,38 +3943,31 @@ b.
 les critères permettant de déterminer l’efficacité, l’adéquation et le caractère
 économique;
 
-c.278 la procédure de réexamen des conditions d’admission au sens des art. 65d à
+c.284 la procédure de réexamen des conditions d’admission au sens des art. 65d à
 65g;
-d.279 la procédure de remboursement de l’excédent de recettes au sens de
+d.285 la procédure de remboursement de l’excédent de recettes au sens de
 l’art. 67a.
-Art. 70b280
+Art. 70b286
 
-Emoluments
+Émoluments
 
 1 Des émoluments sont perçus pour les décisions concernant l’inscription dans la
 
 liste des spécialités et pour l’inscription proprement dite. Les montants des émoluments sont fixés dans l’annexe 1.
-2 Les débours extraordinaires, notamment lorsqu’ils sont imputables à des expertises
 
-externes portant sur des questions médicales ou économiques, peuvent être facturés
-en plus. Le tarif horaire s’élève à 200 francs.
-3 Pour ce qui concerne les frais extraordinaires, l’OFSP peut percevoir des émolu-
-
-ments en fonction du temps investi. Le tarif horaire varie de 100 à 250 francs en
-fonction des connaissances requises.
-4 Au surplus, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les
-
-émoluments281 sont applicables.
-275
-276
-277
-278
 279
 280
 281
+282
+283
+284
+285
+286
 
-56
-
+RS 812.212.21. Le renvoi a été adapté en application de l'art. 12 al. 2 de la Loi du 18 juin
+2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
+Nouvelle teneur selon le ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017
+(RO 2017 623).
 Introduit par le ch. I de l’O du 26 juin 2002 (RO 2002 2129). Abrogé par le ch. I de l’O
 du 27 juin 2007, avec effet au 1er août. 2007 (RO 2007 3573).
 Nouvelle teneur selon le ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017
@@ -3932,13 +3980,25 @@ Introduite par le ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 
 (RO 2015 1255).
 Anciennement art. 71. Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur
 depuis le 1er janv. 2014 (RO 2013 1353).
-RS 172.041.1
 
-Assurance-maladie. O
-
-Art. 71282
+57
 
 832.102
+
+Assurance en cas de maladie et d’accidents
+
+2 Les débours extraordinaires, notamment lorsqu’ils sont imputables à des expertises
+
+externes portant sur des questions médicales ou économiques, peuvent être facturés
+en plus. Le tarif horaire s’élève à 200 francs.
+3 Pour ce qui concerne les frais extraordinaires, l’OFSP peut percevoir des émolu-
+
+ments en fonction du temps investi. Le tarif horaire varie de 100 à 250 francs en
+fonction des connaissances requises.
+4 Au surplus, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les
+
+émoluments287 sont applicables.
+Art. 71288
 
 Publications
 
@@ -3948,21 +4008,39 @@ une extension des indications ou à une modification de la limitation au sens de
 l’art. 65f, il publie les éléments sur lesquels reposent l’évaluation de l’efficacité et de
 l’adéquation du médicament, la comparaison thérapeutique (art. 65b, al. 2, let. b) et
 la prime à l’innovation (art. 65b, al. 7), ainsi que le prix de fabrique moyen dans les
-pays de référence (art. 65b, al. 2, let. a).283
+pays de référence (art. 65b, al. 2, let. a).289
 3 Lorsqu’il procède à une admission pour une durée limitée au sens de l’art. 65, al. 5,
 let. a, il publie la durée de l’admission.
 4 Si un recours est formé contre une décision de l’OFSP, celui-ci peut publier le nom
 du médicament concerné.
 5 Une fois qu’il a réexaminé les conditions d’admission à l’expiration du brevet, il
 
-publie le prix de fabrique de la préparation originale.284
+publie le prix de fabrique de la préparation originale.290
 6 Les publications visées aux al. 1 à 5 sont effectuées sur une plate-forme en ligne
 
-publique285.
+publique291.
 
-Section 4a Prise en charge de médicaments dans des cas
-particuliers286
-Art. 71a287
+287
+288
+
+RS 172.041.1
+Introduit par le ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015
+(RO 2015 1255). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+289 Nouvelle teneur selon le ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017
+(RO 2017 623).
+290 Nouvelle teneur selon le ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017
+(RO 2017 623).
+291 Les documents sont disponibles sur le site www.ofsp.admin.ch > Thèmes > Assurancemaladie > Tarifs et prix > Liste des spécialités
+
+58
+
+Assurance-maladie. O
+
+832.102
+
+Section 4a
+Prise en charge de médicaments dans des cas particuliers292
+Art. 71a293
 
 Prise en charge des coûts d’un médicament admis dans la liste des
 spécialités et utilisé pour d’autres indications que celles autorisées
@@ -3974,35 +4052,11 @@ admis dans la liste des spécialités et utilisé pour une autre indication que 
 sens de l’art. 73, si:
 a.
 
-282
-283
-284
-285
-286
-287
-
 l’usage du médicament constitue un préalable indispensable à la réalisation
 d’une autre prestation prise en charge par l’assurance obligatoire des soins et
-que celle-ci est largement prédominante; ou
+que celle-ci est largement prédominante, ou
 
-Introduit par le ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO
-2015 1255). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-Nouvelle teneur selon le ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017
-(RO 2017 623).
-Nouvelle teneur selon le ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017
-(RO 2017 623).
-Les documents sont disponibles sur le site www.ofsp.admin.ch > Thèmes > Assurancemaladie > Tarifs et prix > Liste des spécialités
-Introduit par le ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017
-(RO 2017 623).
-Introduit par le ch. I de l’O du 2 fév. 2011, en vigueur depuis le 1er mars 2011 (RO
-2011 653).
-
-57
-
-832.102
 b.
-
-Assurance en cas de maladie et d’accidents
 
 l’usage du médicament permet d’escompter un bénéfice élevé contre une
 maladie susceptible d’être mortelle pour l’assuré ou de lui causer des problèmes de santé graves et chroniques et que, faute d’alternative thérapeutique, il n’existe pas d’autre traitement efficace autorisé.
@@ -4010,10 +4064,10 @@ maladie susceptible d’être mortelle pour l’assuré ou de lui causer des pro
 2 L’assureur détermine le montant de la prise en charge après avoir consulté le
 
 titulaire de l’autorisation. Ce montant doit être inférieur au prix maximum figurant
-dans la liste des spécialités.288
-3 …289
+dans la liste des spécialités.294
+3 ...295
 
-Art. 71b290
+Art. 71b296
 
 Prise en charge des coûts d’un médicament autorisé par l’institut
 mais ne figurant pas dans la liste des spécialités
@@ -4025,7 +4079,29 @@ conditions mentionnées à l’art. 71a, al. 1, let. a ou b, sont remplies.
 2 L’assureur détermine le montant de la prise en charge après avoir consulté le
 
 titulaire de l’autorisation.
-Art. 71c291
+
+292
+293
+294
+295
+296
+
+Introduit par le ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017
+(RO 2017 623).
+Introduit par le ch. I de l’O du 2 fév. 2011, en vigueur depuis le 1er mars 2011
+(RO 2011 653).
+Nouvelle teneur selon le ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017
+(RO 2017 623).
+Abrogé par le ch. I de l’O du 1er fév. 2017, avec effet au 1er mars 2017 (RO 2017 623).
+Introduit par le ch. I de l’O du 2 fév. 2011 (RO 2011 653). Nouvelle teneur selon le ch. I
+de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 623).
+
+59
+
+832.102
+Art. 71c297
+
+Assurance en cas de maladie et d’accidents
 
 Prise en charge des coûts d’un médicament importé non autorisé
 par l’institut
@@ -4038,7 +4114,7 @@ le marché reconnu par l’institut.
 2 L’assureur prend en charge les coûts auxquels le médicament est importé. Le
 
 fournisseur de prestations veille aux coûts lors du choix du pays d’importation.
-Art. 71d292
+Art. 71d298
 
 Dispositions communes
 
@@ -4048,28 +4124,6 @@ si l’assureur a donné une garantie spéciale après avoir consulté le médec
 2 L’assureur examine si le rapport entre les coûts pris en charge par l’assurance
 
 obligatoire des soins et le bénéfice thérapeutique est approprié.
-288
-289
-290
-291
-292
-
-58
-
-Nouvelle teneur selon le ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017
-(RO 2017 623).
-Abrogé par le ch. I de l’O du 1er fév. 2017, avec effet au 1er mars 2017 (RO 2017 623).
-Introduit par le ch. I de l’O du 2 fév. 2011 (RO 2011 653). Nouvelle teneur selon le ch. I
-de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 623).
-Introduit par le ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017
-(RO 2017 623).
-Introduit par le ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017
-(RO 2017 623).
-
-Assurance-maladie. O
-
-832.102
-
 3 Si la demande de prise en charge des coûts est complète, l’assureur rend sa déci-
 
 sion dans les deux semaines.
@@ -4082,7 +4136,7 @@ relative à la distribution au sens de l’art. 67, 1quater, et de la TVA.
 
 Section 5
 Dispositions communes pour la Liste des analyses,
-la Liste des médicaments avec tarif et la Liste des spécialités293
+la Liste des médicaments avec tarif et la Liste des spécialités299
 Art. 72
 
 Publications dans le bulletin de l’OFSP
@@ -4092,14 +4146,30 @@ a.
 
 les radiations de la liste des spécialités;
 
-b.294 les autres modifications de la liste des spécialités;
+b.300 les autres modifications de la liste des spécialités;
 c.
+
+297
 
 les modifications de la liste des médicaments avec tarif qui ne nécessitent
 pas une nouvelle parution de celle-ci;
 
-d.295 les modifications de la liste des analyses qui prennent effet en dehors des parutions annuelles;
-e.296 les modifications de la liste des moyens et appareils (art. 33, let. e) qui prennent effet en dehors des parutions annuelles.
+Introduit par le ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017
+(RO 2017 623).
+298 Introduit par le ch. I de l’O du 1er fév. 2017, en vigueur depuis le 1er mars 2017
+(RO 2017 623).
+299 Anciennement section 4. Nouvelle teneur selon le ch. I de l’O du 17 sept. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2272).
+300 Nouvelle teneur selon le ch. I de l’O du 2 oct. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2835).
+
+60
+
+Assurance-maladie. O
+
+832.102
+
+d.301 les modifications de la liste des analyses qui prennent effet en dehors des parutions annuelles;
+e.302 les modifications de la liste des moyens et appareils (art. 33, let. e) qui prennent effet en dehors des parutions annuelles.
 Art. 73
 
 Limitations
@@ -4112,23 +4182,7 @@ Demandes et propositions
 L’OFSP peut, après avoir consulté la commission compétente, émettre des directives
 sur la forme, le contenu et le délai de remise des demandes relatives à la liste des
 spécialités et des propositions concernant la liste des analyses ou la liste des médicaments avec tarif.
-
-293
-
-Anciennement section 4. Nouvelle teneur selon le ch. I de l’O du 17 sept. 1997, en vigueur depuis le 1er janv. 1998 (RO 1997 2272).
-294 Nouvelle teneur selon le ch. I de l’O du 2 oct. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2835).
-295 Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 3249).
-296 Introduite par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août. 2007
-(RO 2007 3573).
-
-59
-
-832.102
 Art. 75
-
-Assurance en cas de maladie et d’accidents
 
 Prescriptions de détail
 
@@ -4157,6 +4211,105 @@ c.
 
 d’élaborer des conventions tarifaires.
 
+301
+
+Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 3249).
+302 Introduite par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août. 2007
+(RO 2007 3573).
+
+61
+
+832.102
+Art. 76a303
+
+Assurance en cas de maladie et d’accidents
+
+Répercussion des avantages
+
+1 Conformément à l’art. 42 de la loi, le fournisseur de prestations doit indiquer dans
+
+la facture l’avantage visé à l’art. 56, al. 3, de la loi et le répercuter sur le débiteur de
+la rémunération.
+2 Si les avantages sont déjà intégrés dans le calcul des tarifs et des prix des presta-
+
+tions correspondantes sous la forme de coûts plus bas, il n’est pas nécessaire de les
+indiquer séparément dans la facture.
+Art. 76b304
+
+Convention relative à la répercussion non intégrale des avantages
+
+1 En premier lieu, les conventions visées à l’art. 56, al. 3bis, de la loi sont conclues
+
+entre les organisations des fournisseurs de prestations et celles des assureurs.
+2 Les conventions relatives à la répercussion non intégrale des avantages visées à
+
+l’art. 56, al. 3bis, de la loi doivent être conclues par écrit et contenir notamment les
+indications suivantes:
+a.
+
+la nature et l’ampleur de l’avantage ainsi que les modalités pour assurer la
+transparence dans les justificatifs et les comptes;
+
+b.
+
+l’utilisation prévue de l’avantage non répercuté, y compris le but poursuivi
+en matière d’amélioration de la qualité des traitements;
+
+c.
+
+les modalités pour prouver l’amélioration de la qualité des traitements.
+
+3 Les moyens non répercutés sont utilisés en premier lieu pour des programmes
+
+nationaux d’amélioration de la qualité des traitements.
+4 Les assureurs et les fournisseurs de prestations qui concluent une convention en
+
+informent sans tarder l’OFSP.
+Art. 76c305
+
+Rapport à l’OFSP
+
+1 Les assureurs établissent à l’attention de l’OFSP des rapports attestant du respect
+
+de la convention visée à l’art. 76b. Ils lui présentent le rapport immédiatement après
+l’échéance de la convention. Dans le cas de projets pluriannuels, ils présentent
+chaque année des rapports intermédiaires.
+2 Chaque rapport et chaque rapport intermédiaire contient au moins les indications
+
+suivantes:
+a.
+
+303
+
+la preuve que les avantages non répercutés ont été utilisés pour améliorer la
+qualité des traitements;
+
+Introduit par l’annexe ch. 2 de l’O du 10 avr. 2019 sur l’intégrité et la transparence dans
+le domaine des produits thérapeutiques, en vigueur depuis le 1er janv. 2020
+(RO 2019 1395).
+304 Introduit par l’annexe ch. 2 de l’O du 10 avr. 2019 sur l’intégrité et la transparence dans
+le domaine des produits thérapeutiques, en vigueur depuis le 1er janv. 2020
+(RO 2019 1395).
+305 Introduit par l’annexe ch. 2 de l’O du 10 avr. 2019 sur l’intégrité et la transparence dans
+le domaine des produits thérapeutiques, en vigueur depuis le 1er janv. 2020
+(RO 2019 1395).
+
+62
+
+Assurance-maladie. O
+
+b.
+
+832.102
+
+l’évaluation de l’amélioration de la qualité des traitements obtenue grâce à la
+convention.
+
+3 L’évaluation
+
+doit être effectuée par une organisation indépendante, selon des
+méthodes scientifiques conformes aux normes ou directives reconnues.
 Art. 77
 
 Garantie de la qualité
@@ -4181,59 +4334,57 @@ consulte au préalable les organisations intéressées.
 
 de la commission compétente.
 
-60
+63
 
-Assurance-maladie. O
+832.102
 
 Titre 5
 Chapitre 1
 
-832.102
+Assurance en cas de maladie et d’accidents
 
 Financement
-…
+...
 
-Art. 78297
-Art. 78a à 78c298
-Art. 79299
-Art. 80300
-Art. 80a à 80i301
-Art. 81 à 85302
-Art. 85a303
-Art. 86 à 88304
+Art. 78306
+Art. 78a à 78c307
+Art. 79308
+Art. 80309
+Art. 80a à 80i310
+Art. 81 à 85311
+Art. 85a312
+Art. 86 à 88313
 
-297
-298
+306
+307
 
-299
-300
-301
+308
+309
+310
 
-302
-303
+311
+312
 
-304
+313
 
-Abrogé par le ch. 3 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de l’assurancemaladie, avec effet au 1er janv. 2016 (RO 2015 5165).
-Introduits par le ch. I de l’O du 3 déc. 2010 (RO 2010 6155). Abrogés par le ch. 3 de
-l’annexe à l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, avec effet au
+64
+
+Abrogé par l’annexe ch. 3 de l’O du 18 nov. 2015 sur la surveillance de l’assurancemaladie, avec effet au 1er janv. 2016 (RO 2015 5165).
+Introduits par le ch. I de l’O du 3 déc. 2010 (RO 2010 6155). Abrogés par l’annexe ch. 3
+de l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, avec effet au
 1er janv. 2016 (RO 2015 5165).
-Abrogé par le ch. 3 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de l’assurancemaladie, avec effet au 1er janv. 2016 (RO 2015 5165).
-Abrogé par le ch. 3 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de l’assurancemaladie, avec effet au 1er janv. 2016 (RO 2015 5165).
-Introduits par le ch. I de l’O du 3 déc. 2010 (RO 2010 6155). Abrogés par le ch. 3 de
-l’annexe à l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, avec effet au
+Abrogé par l’annexe ch. 3 de l’O du 18 nov. 2015 sur la surveillance de l’assurancemaladie, avec effet au 1er janv. 2016 (RO 2015 5165).
+Abrogé par l’annexe ch. 3 de l’O du 18 nov. 2015 sur la surveillance de l’assurancemaladie, avec effet au 1er janv. 2016 (RO 2015 5165).
+Introduits par le ch. I de l’O du 3 déc. 2010 (RO 2010 6155). Abrogés par l’annexe ch. 3
+de l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, avec effet au
 1er janv. 2016 (RO 2015 5165).
-Abrogés par le ch. 3 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de l’assurancemaladie, avec effet au 1er janv. 2016 (RO 2015 5165).
-Introduit par le ch. I de l’O du 6 juin 2003 (RO 2003 3249). Abrogé par le ch. 3 de
-l’annexe à l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, avec effet au
+Abrogés par l’annexe ch. 3 de l’O du 18 nov. 2015 sur la surveillance de l’assurancemaladie, avec effet au 1er janv. 2016 (RO 2015 5165).
+Introduit par le ch. I de l’O du 6 juin 2003 (RO 2003 3249). Abrogé par l’annexe ch. 3 de
+l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, avec effet au
 1er janv. 2016 (RO 2015 5165).
-Abrogés par le ch. 3 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de l’assurancemaladie, avec effet au 1er janv. 2016 (RO 2015 5165).
+Abrogés par l’annexe ch. 3 de l’O du 18 nov. 2015 sur la surveillance de l’assurancemaladie, avec effet au 1er janv. 2016 (RO 2015 5165).
 
-61
-
-832.102
-
-Assurance en cas de maladie et d’accidents
+Assurance-maladie. O
 
 Chapitre 2
 Section 1
@@ -4245,8 +4396,10 @@ Art. 89
 
 Indication des primes
 
+832.102
+
 L’assureur doit distinguer clairement, pour chaque assuré, entre les primes:
-a.305 de l’assurance obligatoire des soins, la part de la prime pour le risque d’accident inclus devant être mentionnée séparément;
+a.314 de l’assurance obligatoire des soins, la part de la prime pour le risque d’accident inclus devant être mentionnée séparément;
 b.
 
 de l’assurance d’indemnités journalières;
@@ -4259,12 +4412,12 @@ d.
 
 des autres branches d’assurance.
 
-Art. 90306
+Art. 90315
 
 Paiement des primes
 
 Les primes doivent être payées à l’avance et en principe tous les mois.
-Art. 90a307
+Art. 90a316
 
 Intérêts rémunératoires
 
@@ -4276,9 +4429,9 @@ LAMal, pour autant que la créance dépasse 3000 francs et qu’elle ne soit pas
 2 Le taux des intérêts rémunératoires s’élève à 5 % par année. Les prescriptions de
 
 l’art. 7 de l’ordonnance du 11 septembre 2002 sur la partie générale du droit des
-assurances sociales308 sont applicables par analogie.
-Art. 90b309
-Art. 90c310
+assurances sociales317 sont applicables par analogie.
+Art. 90b318
+Art. 90c319
 
 Prime minimale
 
@@ -4287,14 +4440,12 @@ Prime minimale
 moins 50 % de la prime de l’assurance ordinaire avec couverture des accidents de la
 région de prime et du groupe d’âge de l’assuré.
 
-305
-306
-307
-308
-309
-310
-
-62
+314
+315
+316
+317
+318
+319
 
 Nouvelle teneur selon le ch. I de l’O du 26 avr. 2006, en vigueur depuis le 10 mai 2006
 (RO 2006 1717).
@@ -4308,9 +4459,11 @@ l’O du 24 juin 2009, avec effet au 1er août 2009 (RO 2009 3525).
 Introduit par le ch. I de l’O du 26 avr. 2006, en vigueur depuis le 10 mai 2006
 (RO 2006 1717).
 
-Assurance-maladie. O
+65
 
 832.102
+
+Assurance en cas de maladie et d’accidents
 
 2 Les réductions de primes pour les formes particulières d’assurance visées aux
 
@@ -4319,51 +4472,53 @@ couverture des accidents puisse être accordée sans que la prime atteigne un ni
 inférieur à la prime minimale fixée à l’al. 1.
 Art. 91
 
-Echelonnement des primes
+Échelonnement des primes
 
 1 Un effectif est considéré comme très peu important au sens de l’art. 61, al. 2,
 
 LAMal si les coûts d’un seul assuré ont une influence considérable sur les primes
-des assurés de l’effectif, notamment s’il compte moins de 300 personnes.311
+des assurés de l’effectif, notamment s’il compte moins de 300 personnes.320
 1bis L’assureur qui débute son activité ou qui étend son champ territorial d’activité
 fixe pour les effectifs très peu importants une prime qui n’est pas inférieure à un
-montant minimal déterminé.312
+montant minimal déterminé.321
 1ter Le montant minimal visé à l’al. 1bis correspond à la moyenne de toutes les primes
 
-de l’année en cours, pour la région et le groupe d’âge concernés. L’OFSP communique chaque année ce montant aux assureurs.313
+de l’année en cours, pour la région et le groupe d’âge concernés. L’OFSP communique chaque année ce montant aux assureurs.322
 2 Pour les personnes visées aux art. 4 et 5 qui ne résident ni dans un État membre de
 
 l’Union européenne, ni en Islande ou en Norvège et qui sont assurées en Suisse,
 l’assureur fixe une prime conforme aux coûts avérés. Si le nombre de personnes
 concernées rend l’exercice disproportionné, l’assureur peut aligner le montant de
 leurs primes sur celles qui sont applicables au dernier domicile de l’intéressé en
-Suisse ou au siège de l’assureur.314
+Suisse ou au siège de l’assureur.323
 3 L’échelonnement
 
 des primes selon le groupe d’âge pour les assurés visés à
 l’art. 61, al. 3, de la loi s’effectue d’après l’année de naissance.
-Art. 91a315
+Art. 91a324
 
 Réduction de primes en cas d’assujettissement à une autre assurance
 
-1 …316
+1 ...325
 2 Les assureurs réduisent les primes de l’assurance obligatoire des soins des per-
 
-sonnes qui ont conclu une assurance à titre obligatoire selon la LAA317, et ce, pendant la durée de la couverture des accidents.318
+sonnes qui ont conclu une assurance à titre obligatoire selon la LAA326, et ce, pendant la durée de la couverture des accidents.327
 
-311
-312
-313
-314
-315
-316
-317
-318
+320
+321
+322
+323
+324
+325
+326
+327
 
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de
+66
+
+Nouvelle teneur selon l’annexe ch. 3 de l’O du 18 nov. 2015 sur la surveillance de
 l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
-Introduit par le ch. 3 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de l’assurancemaladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
-Introduit par le ch. 3 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de l’assurancemaladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
+Introduit par l’annexe ch. 3 de l’O du 18 nov. 2015 sur la surveillance de l’assurancemaladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
+Introduit par l’annexe ch. 3 de l’O du 18 nov. 2015 sur la surveillance de l’assurancemaladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 6723).
 Introduit par le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1997
@@ -4373,20 +4528,18 @@ RS 832.20
 Nouvelle teneur selon le ch. I de l’O du 26 avr. 2006, en vigueur depuis le 10 mai 2006
 (RO 2006 1717).
 
-63
+Assurance-maladie. O
 
 832.102
-
-Assurance en cas de maladie et d’accidents
 
 3 Les assureurs peuvent réduire les primes de l’assurance obligatoire des soins des
 
 personnes qui ont conclu une assurance à titre facultatif ou par convention selon la
-LAA, et ce, pendant la durée de la couverture des accidents.319
+LAA, et ce, pendant la durée de la couverture des accidents.328
 4 Les primes peuvent être réduites seulement à hauteur de la part qui correspond à la
 
-couverture des accidents, mais au plus de 7 %.320
-Art. 91b321
+couverture des accidents, mais au plus de 7 %.329
+Art. 91b330
 
 Procédure pour la délimitation des régions de primes
 
@@ -4400,11 +4553,11 @@ primes.
 3 En cas de fusion de communes, le canton fait une proposition au DFI pour la
 
 région de primes à laquelle la nouvelle commune doit être rattachée.
-Art. 92322
+Art. 92331
 
-Section 1a323
-Primes des assurés résidant dans un Etat membre de
-l’Union européenne, en Islande ou en Norvège324
+Section 1a332
+Primes des assurés résidant dans un État membre de
+l’Union européenne, en Islande ou en Norvège333
 Art. 92a
 
 Prélèvement de la prime
@@ -4412,42 +4565,40 @@ Prélèvement de la prime
 Lorsqu’un assuré réside à l’étranger, l’assureur prélève les primes en francs suisses
 ou en Euros. L’assureur peut percevoir les primes par trimestre sans le consentement
 de l’assuré.
-Art. 92b et 92c325
+Art. 92b et 92c334
 
-319
-320
-321
-322
-323
-324
-325
-
-64
+328
+329
+330
+331
+332
+333
+334
 
 Introduit par le ch. I de l’O du 26 avr. 2006, en vigueur depuis le 10 mai 2006
 (RO 2006 1717).
 Introduit par le ch. I de l’O du 26 avr. 2006, en vigueur depuis le 10 mai 2006
 (RO 2006 1717).
-Introduit par le ch. 3 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de l’assurancemaladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
-Abrogé par le ch. 3 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de l’assurancemaladie, avec effet au 1er janv. 2016 (RO 2015 5165).
+Introduit par l’annexe ch. 3 de l’O du 18 nov. 2015 sur la surveillance de l’assurancemaladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
+Abrogé par l’annexe ch. 3 de l’O du 18 nov. 2015 sur la surveillance de l’assurancemaladie, avec effet au 1er janv. 2016 (RO 2015 5165).
 Introduite par le ch. I de l’O du 3 juil. 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 915).
 Nouvelle teneur selon le ch. I de l’O du 2 nov. 2011, en vigueur depuis le 1er avr. 2012
 (RO 2012 955).
-Abrogés par le ch. 3 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de l’assurancemaladie, avec effet au 1er janv. 2016 (RO 2015 5165).
+Abrogés par l’annexe ch. 3 de l’O du 18 nov. 2015 sur la surveillance de l’assurancemaladie, avec effet au 1er janv. 2016 (RO 2015 5165).
 
-Assurance-maladie. O
+67
 
 832.102
 
-Section 1b326
-Primes des bénéficiaires de l’aide d’urgence conformément à
-l’art. 82 LAsi327
-Art. 92d
-1 Les art. 82a LAsi328 et 105a de la LAMal sont applicables par analogie aux bénéfi-
+Assurance en cas de maladie et d’accidents
 
-ciaires de l’aide d’urgence visés à l’art. 82 LAsi.
-2 A la demande du canton et au moment indiqué par celui-ci, l’échéance des primes
+Section 1b335
+Primes des bénéficiaires de l’aide d’urgence conformément à
+l’art. 82 LAsi336
+Art. 92d
+1 Les art. 82a LAsi337 et 105a de la LAMal sont applicables par analogie aux bénéficiaires de l’aide d’urgence visés à l’art. 82 LAsi.
+2 À la demande du canton et au moment indiqué par celui-ci, l’échéance des primes
 
 d’un bénéficiaire de l’aide d’urgence est suspendue.
 3 Lorsqu’une demande de remboursement est adressée à l’assureur et que le canton
@@ -4470,7 +4621,7 @@ coûts et le supplément de prime ne sont pas payés. L’art. 7, al. 4, LAMal e
 primes antérieures dès le 1er jour du mois où un assuré:
 a.
 
-est admis à titre provisoire selon l’art. 83 LEtr329;
+est admis à titre provisoire selon l’art. 83 LEI338;
 
 b.
 
@@ -4491,19 +4642,17 @@ d’assureur aux conditions de l’art. 7 LAMal.
 pour autant que la personne ayant fait l’objet de la décision ait vraisemblablement
 quitté la Suisse.
 
-326
+335
 
 Introduite par le ch. I de l’O du 6 juil. 2011, en vigueur depuis le 1er août 2011
 (RO 2011 3535). Voir aussi la disp. trans. de cette mod. à la fin du texte.
-327 RS 142.31
-328 RS 142.31
-329 RS 142.20
+336 RS 142.31
+337 RS 142.31
+338 RS 142.20
 
-65
+68
 
-832.102
-
-Assurance en cas de maladie et d’accidents
+Assurance-maladie. O
 
 Section 2
 
@@ -4514,13 +4663,15 @@ Art. 93
 Assurance avec franchise à option
 a. Franchises à option
 
+832.102
+
 1 Les assureurs peuvent pratiquer, en plus de l’assurance des soins ordinaire, une
 
 assurance dans laquelle les assurés peuvent choisir une franchise plus élevée que le
 montant fixé à l’art. 103, al. 1 (franchise à option). Les franchises à option se montent à 500, 1000, 1500, 2000 et 2500 francs pour les adultes et les jeunes adultes et à
 100, 200, 300, 400, 500 et 600 francs pour les enfants. Un assureur peut offrir des
 franchises différentes pour les adultes et les jeunes adultes. Les franchises à option
-offertes par l’assureur doivent s’appliquer à l’ensemble du canton.330
+offertes par l’assureur doivent s’appliquer à l’ensemble du canton.339
 2 Le montant maximal annuel de la quote-part correspond à celui qui est prévu à
 
 l’art. 103, al. 2.
@@ -4538,12 +4689,12 @@ ne peut choisir une franchise plus élevée que pour le début d’une année ci
 2 Le passage à une franchise moins élevée ou à une autre forme d’assurance ainsi
 
 que le changement d’assureur sont possibles pour la fin d’une année civile et
-moyennant préavis donné dans les délais fixés à l’art. 7, al. 1 et 2, de la loi.331
+moyennant préavis donné dans les délais fixés à l’art. 7, al. 1 et 2, de la loi.340
 3 Lorsque l’assuré change d’assureur au cours d’une année civile en vertu de l’art. 7,
 
 al. 2, 3 ou 4 de la loi, il garde la franchise choisie auprès de l’ancien assureur pour
 autant que le nouvel assureur pratique cette forme d’assurance. L’art. 103, al. 4,
-s’applique par analogie.332
+s’applique par analogie.341
 Art. 95
 
 c. Primes
@@ -4553,28 +4704,28 @@ c. Primes
 rance ordinaire. Les assureurs veillent à ce que les assurés de ces deux formes d’assurance contribuent, dans la mesure nécessaire selon les principes actuariels, aux
 réserves et à la compensation des risques.
 
-330
+339
 
 Nouvelle teneur selon le ch. I de l’O du 26 mai 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 3437).
-331 Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er oct. 2003
+340 Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er oct. 2003
 (RO 2003 3249).
-332 Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er oct. 2003
+341 Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er oct. 2003
 (RO 2003 3249).
 
-66
-
-Assurance-maladie. O
+69
 
 832.102
 
+Assurance en cas de maladie et d’accidents
+
 1bis Les assureurs fixent le montant dont ils réduisent la prime selon les exigences
 d’assurance. Ils respectent les réductions de primes maximales prescrites à l’al. 2bis
-et à l’art. 90c.333
-2 …334
+et à l’art. 90c.342
+2 ...343
 2bis La réduction de primes par année civile ne doit pas être plus importante que
-70 % du risque de participer aux coûts assumé par les assurés ayant choisi une franchise plus élevée.335
-3 …336
+70 % du risque de participer aux coûts assumé par les assurés ayant choisi une franchise plus élevée.344
+3 ...345
 
 Art. 96
 
@@ -4606,16 +4757,18 @@ année civile.
 2 L’assuré peut passer dans une autre forme d’assurance ou changer d’assureur pour
 
 la fin d’une année civile et moyennant préavis donné dans les délais fixés à l’art. 7,
-al. 1 et 2, de la loi.337
+al. 1 et 2, de la loi.346
 3 Lorsque l’assuré change d’assureur au cours d’une année civile en vertu de l’art. 7,
 
 al. 2, 3 ou 4, de la loi, le nouvel assureur doit, s’il pratique l’assurance avec bonus et
 
-333
-334
-335
-336
-337
+342
+343
+344
+345
+346
+
+70
 
 Introduit par le ch. I de l’O du 23 fév. 2000 (RO 2000 889). Nouvelle teneur selon le ch. I
 de l’O du 26 avr. 2006, en vigueur depuis le 10 mai 2006 (RO 2006 1717).
@@ -4627,13 +4780,11 @@ Abrogé par le ch. I de l’O du 23 fév. 2000, avec effet au 1er janv. 2001 (RO
 Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er oct. 2003
 (RO 2003 3249).
 
-67
-
 832.102
 
-Assurance en cas de maladie et d’accidents
+Assurance-maladie. O
 
-si l’assuré y adhère, prendre en compte la période durant laquelle celui-ci n’a bénéficié d’aucune prestation dans l’assurance avec bonus de l’ancien assureur.338
+si l’assuré y adhère, prendre en compte la période durant laquelle celui-ci n’a bénéficié d’aucune prestation dans l’assurance avec bonus de l’ancien assureur.347
 Art. 98
 
 c. Primes
@@ -4682,27 +4833,26 @@ a. Principe
 assurances impliquant un choix limité des fournisseurs de prestations.
 1bis Les assurances visées à l’al. 1 ne peuvent prévoir une obligation de participer
 
-aux programmes de coopération transfrontalière.339
+aux programmes de coopération transfrontalière.348
 2 Dans les assurances impliquant un choix limité des fournisseurs de prestations,
 
 l’assureur peut renoncer en tout ou en partie au prélèvement de la quote-part et de la
-franchise.340
-338
+franchise.349
+347
 
 Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er oct. 2003
 (RO 2003 3249).
-339 Introduit par le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
+348 Introduit par le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 6723).
-340 Nouvelle teneur selon le ch. I de l’O du 17 sept. 1997, en vigueur depuis le 1er janv. 1998
+349 Nouvelle teneur selon le ch. I de l’O du 17 sept. 1997, en vigueur depuis le 1er janv. 1998
 (RO 1997 2272).
 
-68
-
-Assurance-maladie. O
-
-Art. 100
+71
 
 832.102
+Art. 100
+
+Assurance en cas de maladie et d’accidents
 
 b. Adhésion et sortie
 
@@ -4715,10 +4865,10 @@ fournisseurs de prestations est possible à tout moment.
 3 Le passage à une autre forme d’assurance ainsi que le changement d’assureur ne
 
 sont possibles que pour la fin d’une année civile et moyennant préavis donné dans
-les délais fixés à l’art. 7, al. 1 et 2, de la loi.341
+les délais fixés à l’art. 7, al. 1 et 2, de la loi.350
 4 Le changement d’assureur au cours d’une année civile en vertu de l’art. 7, al. 2, 3
 
-ou 4, de la loi est réservé.342
+ou 4, de la loi est réservé.351
 Art. 101
 
 c. Primes
@@ -4744,25 +4894,26 @@ limité des fournisseurs de prestations fournit ses prestations à des personnes
 auprès de plusieurs assureurs, ceux-ci peuvent fixer une prime uniforme pour lesdits
 assurés.
 
-341
+350
 
 Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er oct. 2003
 (RO 2003 3249).
-342 Introduit par le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er oct. 2003
+351 Introduit par le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er oct. 2003
 (RO 2003 3249).
 
-69
+72
+
+Assurance-maladie. O
+
+Art. 101a352
 
 832.102
-Art. 101a343
-
-Assurance en cas de maladie et d’accidents
 
 Formes particulières d’assurance pour les assurés résidant dans un
-Etat membre de la Communauté européenne, en Islande ou en
+État membre de la Communauté européenne, en Islande ou en
 Norvège
 
-Les assurés résidant dans un Etat membre de l’Union européenne, en Islande ou en
+Les assurés résidant dans un État membre de l’Union européenne, en Islande ou en
 Norvège ne peuvent pas adhérer aux formes particulières d’assurance au sens des
 art. 93 à 101.
 
@@ -4788,10 +4939,10 @@ Franchise et quote-part
 
 1 La franchise prévue à l’art. 64, al. 2, let. a, de la loi s’élève à 300 francs par année
 
-civile.344
+civile.353
 2 Le montant maximal annuel de la quote-part au sens de l’art. 64, al. 2, let. b, de la
 
-loi s’élève à 700 francs pour les adultes et à 350 francs pour les enfants.345
+loi s’élève à 700 francs pour les adultes et à 350 francs pour les enfants.354
 3 La date du traitement est déterminante pour la perception de la franchise et de la
 
 quote-part.
@@ -4805,36 +4956,36 @@ apporte la preuve correspondante.
 adultes dont la couverture d’assurance est prévue pour moins d’une année civile,
 lorsque ces derniers font valoir leur droit à des prestations. Ce forfait se monte à
 250 francs dans une période de 90 jours. Il ne peut pas être proposé en relation avec
-des formes particulières d’assurance au sens des art. 93 à 101a.346
-343
+des formes particulières d’assurance au sens des art. 93 à 101a.355
+352
 
 Introduit par le ch. I de l’O du 3 juil. 2001 (RO 2002 915). Nouvelle teneur selon le ch. I
 de l’O du 2 nov. 2011, en vigueur depuis le 1er avr. 2012 (RO 2012 955).
-344 Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
+353 Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 3249).
-345 Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
+354 Nouvelle teneur selon le ch. I de l’O du 6 juin 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 3249).
-346 Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005
+355 Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 5075). Voir aussi les disp. fin. de cette mod. à la fin du texte.
 
-70
-
-Assurance-maladie. O
+73
 
 832.102
 
+Assurance en cas de maladie et d’accidents
+
 6 Une franchise et une quote-part forfaitaires sont prélevées pour les assurés qui
 
-résident dans un Etat membre de l’Union européenne, en Islande, au Liechtenstein
+résident dans un État membre de l’Union européenne, en Islande, au Liechtenstein
 ou en Norvège et qui, lors d’un séjour en Suisse, ont droit à l’entraide internationale
 en matière de prestations en vertu de l’art. 95a de la loi. Le forfait s’élève à
 92 francs pour les adultes et à 33 francs pour les enfants dans une période de
-30 jours.347
-7 Les al. 1 à 4 sont applicables par analogie aux assurés résidant dans un Etat mem-
+30 jours.356
+7 Les al. 1 à 4 sont applicables par analogie aux assurés résidant dans un État mem-
 
 bre de l’Union européenne, en Islande ou en Norvège et qui sont assurés en
-Suisse.348
-Art. 104349
+Suisse.357
+Art. 104358
 
 Contribution aux frais de séjour hospitalier
 
@@ -4851,9 +5002,9 @@ b.
 
 les jeunes adultes, au sens de l’art. 61, al. 3, de la loi, qui sont en formation;
 
-c.350 les femmes exemptées de la participation aux coûts en vertu de l’art. 64,
+c.359 les femmes exemptées de la participation aux coûts en vertu de l’art. 64,
 al. 7, de la loi.
-Art. 104a351
+Art. 104a360
 
 Participation augmentée, réduite ou supprimée
 
@@ -4871,18 +5022,20 @@ a atteint un volume déterminé.
 
 1bis Le DFI désigne les médicaments pour lesquels une quote-part est plus élevée, au
 
-sens de l’art. 64, al. 6, let. a, de la loi, et fixe le taux de celle-ci.352
+sens de l’art. 64, al. 6, let. a, de la loi, et fixe le taux de celle-ci.361
 2 Lorsque la quote-part est augmentée par rapport à celle qui est fixée à l’art. 64,
 
 al. 2, let. b, de la loi, le montant qui dépasse le taux fixé par la loi ne compte que
 pour moitié dans le calcul du montant maximum prévu à l’art. 103, al. 2.
 
-347
-348
-349
-350
-351
-352
+356
+357
+358
+359
+360
+361
+
+74
 
 Introduit par le ch. I de l’O du 3 juil. 2001 (RO 2002 915). Nouvelle teneur selon le ch. I
 de l’O du 2 nov. 2011, en vigueur depuis le 1er avr. 2012 (RO 2012 955).
@@ -4896,21 +5049,18 @@ Anciennement art. 105.
 Introduit par le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5639).
 
-71
+Assurance-maladie. O
 
 832.102
-
-Assurance en cas de maladie et d’accidents
 
 3 Le DFI désigne les prestations pour lesquelles la participation aux coûts est réduite
 
 ou supprimée, au sens de l’art. 64, al. 6, let. b, de la loi. Il fixe le montant des participations réduites.
 3bis Le DFI désigne les prestations pour lesquelles la franchise est supprimée selon
-l’art. 64, al. 6, let. d, de la loi.353
-4 Avant d’édicter les dispositions visées aux al. 1, 3 et 3bis, le DFI consulte la com-
+l’art. 64, al. 6, let. d, de la loi.362
+4 Avant d’édicter les dispositions visées aux al. 1, 3 et 3bis, le DFI consulte la commission compétente.363
 
-mission compétente.354
-Art. 105355
+Art. 105364
 
 Participation aux coûts en cas de maternité
 
@@ -4924,14 +5074,14 @@ un accouchement.
 
 ment, à minuit.
 
-Chapitre 3a356 Non-paiement des primes et des participations aux coûts
+Chapitre 3a365 Non-paiement des primes et des participations aux coûts
 Art. 105a
 
 Intérêts moratoires
 
 Le taux des intérêts moratoires pour les primes échues selon l’art. 26, al. 1, LPGA
 s’élève à 5 % par année.
-Art. 105b357
+Art. 105b366
 
 Procédure de sommation
 
@@ -4944,13 +5094,11 @@ un paiement effectué à temps, l’assureur peut percevoir des frais administra
 montant approprié, si une telle mesure est prévue par les conditions générales sur les
 droits et les obligations de l’assuré.
 
-353
-354
-355
-356
-357
-
-72
+362
+363
+364
+365
+366
 
 Introduit par le ch. I de l’O du 11 déc. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2001 138).
@@ -4963,21 +5111,22 @@ Introduite par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août
 Nouvelle teneur selon le ch. I de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 3527).
 
-Assurance-maladie. O
-
-Art. 105c358
+75
 
 832.102
+Art. 105c367
+
+Assurance en cas de maladie et d’accidents
 
 Exclusion de la compensation
 
 L’assureur ne peut pas compenser les prestations avec des primes ou des participations aux coûts qui lui sont dues.
-Art. 105d359
+Art. 105d368
 
 Communication de l’autorité cantonale compétente
 
 Le canton communique l’autorité cantonale compétente à l’assureur.
-Art. 105e360
+Art. 105e369
 
 Annonces relatives aux poursuites
 
@@ -4987,21 +5136,21 @@ compétente, il lui communique les données personnelles visées à l’art. 105
 concernant. S’il ne compte pas le débiteur au nombre de ses assurés, il communique
 ces données pour autant qu’il les connaisse. Si la poursuite touche encore d’autres
 personnes, l’assureur communique aussi les données personnelles visées à
-l’art. 105g les concernant.361
+l’art. 105g les concernant.370
 1bis Si l’assuré informe son assureur que ses primes sont payées par une personne
 morale, l’assureur communique à l’autorité cantonale compétente le nom de cette
-personne morale ainsi que le numéro fédéral d’identification des entreprises de celleci, pour autant qu’il le connaisse.362
+personne morale ainsi que le numéro fédéral d’identification des entreprises de celleci, pour autant qu’il le connaisse.371
 2 Le canton peut inviter l’assureur à ne pas continuer la poursuite jusqu’à sa décision
 
 sur la prise en charge des créances relevant de l’assurance obligatoire des soins.
-Art. 105f363
+Art. 105f372
 
 Annonces relatives aux actes de défaut de biens
 
 1 L’assureur informe l’autorité cantonale compétente, dans les deux semaines qui
 
 suivent la fin de chaque trimestre, de l’évolution des actes de défaut de biens établis
-depuis le début de l’année.364
+depuis le début de l’année.373
 2 Il annonce à l’autorité cantonale compétente, le 31 mars au plus tard, le décompte
 
 final des actes de défaut de biens qui ont été délivrés durant l’année précédente, ainsi
@@ -5009,13 +5158,15 @@ que le rapport de révision qui s’y rapporte. Le décompte intègre le récapi
 demandes de prise en charge selon l’art. 64a, al. 3, de la loi et un récapitulatif des
 restitutions selon l’art. 64a, al. 5, de la loi.
 
-358
-359
-360
-361
-362
-363
-364
+367
+368
+369
+370
+371
+372
+373
+
+76
 
 Nouvelle teneur selon le ch. I de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 3527).
@@ -5032,12 +5183,11 @@ Introduit par le ch. I de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 
 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 6723).
 
-73
+Assurance-maladie. O
+
+Art. 105g374
 
 832.102
-Art. 105g365
-
-Assurance en cas de maladie et d’accidents
 
 Données personnelles
 
@@ -5063,13 +5213,13 @@ e.
 
 le numéro d’assuré AVS.
 
-Art. 105h366
+Art. 105h375
 
-Echange de données
+Échange de données
 
 Le DFI peut fixer les modalités techniques et organisationnelles en matière
 d’échange de données entre les cantons et les assureurs.
-Art. 105i367
+Art. 105i376
 
 Titres considérés comme équivalents à un acte de défaut de biens
 
@@ -5077,7 +5227,7 @@ Sont assimilés à des actes de défaut de biens au sens de l’art. 64a, al. 3,
 décisions d’octroi de prestations complémentaires ou des titres équivalents qui
 constatent l’absence de ressources financières propres de l’assuré. Le canton désigne
 les décisions et titres concernés.
-Art. 105j368
+Art. 105j377
 
 Organe de contrôle
 
@@ -5109,24 +5259,24 @@ f.
 la créance est annoncée au canton dans lequel l’acte de défaut de biens a été
 établi.
 
-2 Il vérifie l’exactitude et l’exhaustivité des informations des assureurs concernant:
-
-365
+374
 
 Introduit par le ch. I de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 3527).
-366 Introduit par le ch. I de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 2012
+375 Introduit par le ch. I de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 3527).
-367 Introduit par le ch. I de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 2012
+376 Introduit par le ch. I de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 3527).
-368 Introduit par le ch. I de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 2012
+377 Introduit par le ch. I de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 3527).
 
-74
-
-Assurance-maladie. O
+77
 
 832.102
+
+Assurance en cas de maladie et d’accidents
+
+2 Il vérifie l’exactitude et l’exhaustivité des informations des assureurs concernant:
 
 a.
 
@@ -5135,13 +5285,13 @@ de biens;
 
 b.
 
-les remboursements au canton en vertu de l’art. 64a, al. 5, LAMal.369
+les remboursements au canton en vertu de l’art. 64a, al. 5, LAMal.378
 
 3 Lorsque le canton désigne un autre organe de contrôle que l’organe de révision
 
-visé à l’art. 25 LSAMal370, il prend en charge les frais résultant des activités de
-celui-ci.371
-Art. 105k372
+visé à l’art. 25 LSAMal379, il prend en charge les frais résultant des activités de
+celui-ci.380
+Art. 105k381
 
 Versements des cantons aux assureurs
 
@@ -5159,8 +5309,8 @@ l’assureur rembourse le solde au canton de résidence actuel jusqu’au 30 jui
 l’assureur lui a déjà annoncé dans son décompte final une créance conformément à
 l’art. 64a, al. 3, LAMal, l’assureur rétrocède au canton 85 % de la réduction de
 primes en question. Les créances envers l’assuré sont réduites, sur l’acte de défaut
-de biens ou le titre équivalent, du montant intégral de la réduction de primes.373
-Art. 105l374
+de biens ou le titre équivalent, du montant intégral de la réduction de primes.382
+Art. 105l383
 
 Changement d’assureur en cas de retard de paiement
 
@@ -5174,15 +5324,15 @@ primes, les participations aux coûts et les intérêts moratoires ayant fait l�
 rappel jusqu’au mois précédant l’expiration du délai de changement ou si les frais de
 poursuite en cours jusqu’à ce moment ne sont pas intégralement payés avant
 l’expiration de ce délai.
-3 Si le paiement n’est pas parvenu à temps à l’assureur conformément à l’al. 2, celui-
 
-ci doit informer l’assuré qu’il continue à être assuré auprès de lui et qu’il ne pourra
-369
-370
-371
-372
-373
-374
+378
+379
+380
+381
+382
+383
+
+78
 
 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 6723).
@@ -5196,22 +5346,22 @@ Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1e
 Introduit par le ch. I de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 3527).
 
-75
+Assurance-maladie. O
 
 832.102
 
-Assurance en cas de maladie et d’accidents
+3 Si le paiement n’est pas parvenu à temps à l’assureur conformément à l’al. 2, celui-
 
+ci doit informer l’assuré qu’il continue à être assuré auprès de lui et qu’il ne pourra
 changer d’assureur qu’au prochain terme prévu à l’art. 7, al. 1 et 2, de la loi.
 L’assureur doit également informer le nouvel assureur, dans les 60 jours suivants,
 que l’assuré continue à être assuré auprès de lui.
-Art. 105m375 Assurés résidant dans un Etat membre de l’Union européenne, en
+Art. 105m384 Assurés résidant dans un État membre de l’Union européenne, en
 Islande ou en Norvège
-1 Si le droit d’un Etat membre de l’Union européenne, de l’Islande ou de la Norvège
+1 Si le droit d’un État membre de l’Union européenne, de l’Islande ou de la Norvège
 
-permet à l’assureur suisse de recouvrer les primes et participations aux coûts
-impayées, les dispositions suivantes s’appliquent aux assurés qui résident dans cet
-Etat et ne paient pas des primes ou des participations aux coûts échues:
+permet à l’assureur suisse de recouvrer les primes et participations aux coûts impayées, les dispositions suivantes s’appliquent aux assurés qui résident dans cet État
+et ne paient pas des primes ou des participations aux coûts échues:
 a.
 
 l’art. 64a, al. 1 à 7, de la loi et les art. 105b à 105l aux:
@@ -5228,7 +5378,7 @@ l’art. 64a, al. 1, 2 et 6, de la loi ainsi que les art. 105b et 105l: aux rent
 aux membres de leur famille; l’assureur prend en charge les actes de défaut
 de biens.
 
-2 Si le droit d’un Etat membre de l’Union européenne, de l’Islande ou de la Norvège
+2 Si le droit d’un État membre de l’Union européenne, de l’Islande ou de la Norvège
 
 dans lequel l’assuré réside ne permet pas à l’assureur suisse de recouvrer les primes
 et participations aux coûts impayées, l’assureur envoie à l’assuré qui ne paie pas des
@@ -5241,21 +5391,21 @@ de l’assuré de la suspension. La suspension prend fin dès que les primes et 
 l’assureur a le droit de compenser les prestations d’assurance avec des primes ou des
 participations aux coûts qui lui sont dues.
 
-375
-
-76
+384
 
 Introduit par le ch. I de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 3527).
 
-Assurance-maladie. O
+79
 
 832.102
 
-Chapitre 4376 Réduction des primes par les cantons
+Assurance en cas de maladie et d’accidents
+
+Chapitre 4385 Réduction des primes par les cantons
 Section 1
-Ayants droit à une réduction des primes377
-Art. 106378
+Ayants droit à une réduction des primes386
+Art. 106387
 
 Réduction des primes par les cantons en faveur des assurés au
 bénéfice d’une autorisation de séjour valable au moins trois mois
@@ -5266,8 +5416,8 @@ par le canton.
 Art. 106a
 
 Réduction des primes par les cantons en faveur des assurés qui
-résident dans un Etat membre de l’Union européenne, en Islande ou
-en Norvège 379
+résident dans un État membre de l’Union européenne, en Islande ou
+en Norvège 388
 
 1 La réduction des primes est régie par l’art. 65a de la loi:
 
@@ -5290,15 +5440,17 @@ suisse.
 
 2 Lors de l’examen de la situation économique modeste des assurés résidant dans un
 
-Etat membre de l’Union européenne, en Islande ou en Norvège, les cantons ne sont
+État membre de l’Union européenne, en Islande ou en Norvège, les cantons ne sont
 pas autorisés à prendre en compte le revenu et la fortune nette des membres de la
-famille soumis à la procédure prévue par l’art. 66a de la loi.380
+famille soumis à la procédure prévue par l’art. 66a de la loi.389
 
-376
-377
-378
-379
-380
+385
+386
+387
+388
+389
+
+80
 
 Nouvelle teneur selon le ch. I de l’O du 3 juil. 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 915).
@@ -5311,13 +5463,11 @@ Nouvelle teneur selon le ch. I de l’O du 2 nov. 2011, en vigueur depuis le 1er
 Nouvelle teneur selon le ch. I de l’O du 2 nov. 2011, en vigueur depuis le 1er avr. 2012
 (RO 2012 955).
 
-77
+Assurance-maladie. O
 
 832.102
 
-Assurance en cas de maladie et d’accidents
-
-Section 2381 Exécution de la réduction des primes
+Section 2390 Exécution de la réduction des primes
 Art. 106b
 
 Annonces effectuées par le canton
@@ -5370,37 +5520,33 @@ d’assurance.
 créances de primes restantes pour l’année civile en cours et ses autres créances
 échues ressortissant à l’assurance obligatoire des soins, pour lesquelles il n’existe
 pas d’acte de défaut de biens, sont inférieures:
-
-381
-
 a.
 
-à la réduction des primes octroyée par le canton; demeurent réservées les
-réglementations cantonales qui prévoient que la réduction équivaut au
-maximum au montant total de la prime et que les petits montants ne sont pas
-versés;
+à la réduction des primes octroyée par le canton; demeurent réservées les réglementations cantonales qui prévoient que la réduction équivaut au maximum au montant total de la prime et que les petits montants ne sont pas versés;
 
 b.
 
 au montant forfaitaire octroyé par le canton pour l’assurance obligatoire des
-soins selon l’art. 10, al. 3, let. d, de la loi du 6 octobre 2006 sur les prestations complémentaires382.
+soins selon l’art. 10, al. 3, let. d, de la loi du 6 octobre 2006 sur les prestations complémentaires391.
+
+390
 
 Introduite par le ch. I de l’O du 22 juin 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 3527).
-382 RS 831.30
+391 RS 831.30
 
-78
-
-Assurance-maladie. O
+81
 
 832.102
+
+Assurance en cas de maladie et d’accidents
 
 6 Le canton peut prévoir que l’assureur lui communique les données personnelles
 
 selon l’art. 105g et d’autres données relatives à ses assurés dans le canton concerné.
 Art. 106d
 
-Echange des données
+Échange des données
 
 1 Les annonces au sens des articles 106b et 106c incluent les données personnelles
 
@@ -5419,8 +5565,8 @@ Partie 2
 
 Assurance facultative d’indemnités journalières
 
-Art. 107 et 108383
-Art. 108a384
+Art. 107 et 108392
+Art. 108a393
 
 Paiement des primes, intérêts moratoires et intérêts rémunératoires
 
@@ -5434,17 +5580,17 @@ l’assurance d’indemnités journalières aux mêmes conditions que celles qui
 pour les autres assurés, notamment quant à la durée et au montant de l’indemnité
 journalière, dans la mesure où, selon toute probabilité, il n’en résulte pas de surindemnisation.
 
-383
+392
 
-Abrogés par le ch. 3 de l’annexe à l’O du 18 nov. 2015 sur la surveillance de l’assurancemaladie, avec effet au 1er janv. 2016 (RO 2015 5165).
-384 Introduit par le ch. I de l’O du 11 sept. 2002 (RO 2002 3908). Nouvelle teneur selon le
+Abrogés par l’annexe ch. 3 de l’O du 18 nov. 2015 sur la surveillance de l’assurancemaladie, avec effet au 1er janv. 2016 (RO 2015 5165).
+393 Introduit par le ch. I de l’O du 11 sept. 2002 (RO 2002 3908). Nouvelle teneur selon le
 ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août. 2007 (RO 2007 3573).
 
-79
+82
+
+Assurance-maladie. O
 
 832.102
-
-Assurance en cas de maladie et d’accidents
 
 Partie 3
 Titre 1
@@ -5456,21 +5602,21 @@ Coordination des prestations
 Relations avec les autres assurances sociales
 Délimitation de l’obligation d’allouer les prestations
 
-Art. 110385
+Art. 110394
 
 Principe
 
 Dans la mesure où, dans un cas d’assurance, des prestations de l’assurance-maladie
 sont en concours avec des prestations de même nature de l’assurance-accidents au
-sens de la LAA386, de l’assurance militaire, de l’assurance-vieillesse et survivants,
+sens de la LAA395, de l’assurance militaire, de l’assurance-vieillesse et survivants,
 de l’assurance-invalidité ou de la loi du 25 septembre 1952 sur les allocations pour
-perte de gain387, les prestations de ces autres assurances sociales doivent être allouées en priorité. L’art. 128 de l’ordonnance du 20 décembre 1982 sur l’assuranceaccidents388 est réservé.
+perte de gain396, les prestations de ces autres assurances sociales doivent être allouées en priorité. L’art. 128 de l’ordonnance du 20 décembre 1982 sur l’assuranceaccidents397 est réservé.
 Art. 111
 
 Déclaration d’accident
 
 Les assurés doivent aviser leur assureur-maladie de tout accident non déclaré auprès
-d’un assureur-LAA ou de l’assurance militaire. Ils doivent donner tous les renseignements concernant:389
+d’un assureur-LAA ou de l’assurance militaire. Ils doivent donner tous les renseignements concernant:398
 a.
 
 le moment, le lieu, les circonstances et les suites de l’accident;
@@ -5493,22 +5639,20 @@ En relation avec l’assurance-accidents et l’assurance militaire
 
 1 Si, dans un cas de maladie ou d’accident, il n’est pas certain que l’obligation
 
-d’allouer les prestations incombe à l’assurance-accidents selon la LAA390 ou à
+d’allouer les prestations incombe à l’assurance-accidents selon la LAA399 ou à
 l’assurance militaire, l’assureur-maladie peut avancer spontanément ses prestations,
-sous réserve de son plein droit à restitution.391
+sous réserve de son plein droit à restitution.400
 2 Si une personne est assurée pour des indemnités journalières auprès de plusieurs
 
 assureurs-maladie, chaque assureur est tenu d’avancer des prestations.
 
-385
-386
-387
-388
-389
-390
-391
-
-80
+394
+395
+396
+397
+398
+399
+400
 
 Nouvelle teneur selon l’art. 45 ch. 1 de l’O du 24 nov. 2004 sur les allocations pour perte
 de gain, en vigueur depuis le 1er juil. 2005 (RO 2005 1251).
@@ -5521,22 +5665,23 @@ RS 832.20
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3908).
 
-Assurance-maladie. O
-
-Art. 113
+83
 
 832.102
+Art. 113
+
+Assurance en cas de maladie et d’accidents
 
 En relation avec l’assurance-invalidité
 
 Si l’assuré a demandé des prestations tant à l’assureur-maladie qu’à l’assuranceinvalidité, l’assureur-maladie doit, à titre provisoire, fournir une garantie de paiement ou effectuer les paiements pour les frais de soins jusqu’à ce que soit déterminée l’assurance qui prendra le cas en charge.
-Art. 114392
+Art. 114401
 
 Obligation d’informer
 
 L’assureur-maladie qui avance les prestations attire l’attention de l’assuré sur le
 régime du remboursement visé à l’art. 71 LPGA.
-Art. 115393
+Art. 115402
 Art. 116
 
 Tarifs différents
@@ -5576,17 +5721,17 @@ Conséquences pour les assurés
 à ce que celles-ci soient allouées conformément aux prescriptions qui lui sont applicables. Il en informe l’assuré.
 2 Dans les cas où l’assuré aurait normalement dû recevoir des prestations en espèces
 
-plus élevées que celles qu’il a effectivement reçues, l’assureur tenu au rembourse392
+plus élevées que celles qu’il a effectivement reçues, l’assureur tenu au rembourse401
 
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3908).
-393 Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3908).
+402 Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3908).
 
-81
+84
+
+Assurance-maladie. O
 
 832.102
-
-Assurance en cas de maladie et d’accidents
 
 ment lui verse la différence. Cette règle s’applique également aux cas où le rapport
 d’assurance a pris fin entre-temps.
@@ -5603,7 +5748,7 @@ et le tarif qu’il applique lui-même.
 aurait dû en appliquant les tarifs valables pour l’assureur tenu au remboursement, les
 fournisseurs de prestations doivent lui restituer la différence.
 
-Section 4394 Devoir d’information des assureurs
+Section 4403 Devoir d’information des assureurs
 Art. 120
 
 Information mutuelle
@@ -5616,7 +5761,7 @@ Chapitre 2
 
 Surindemnisation
 
-Art. 122395
+Art. 122404
 1 Il y a surindemnisation dans la mesure où les prestations respectives des assurances
 
 sociales excèdent, pour une même atteinte à la santé, notamment les limites suivantes:
@@ -5634,44 +5779,44 @@ maladie.
 indemnités journalières au sens des art. 67 à 77 de la loi, les limites de la surindemnisation sont celles de l’art. 69, al. 2, LPGA. Si les prestations doivent être réduites,
 chacun de ces assureurs est tenu de verser les prestations en proportion des indemnités journalières qu’il assure par rapport au total des indemnités journalières assurées.
 
-394
+403
 
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3908).
-395 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+404 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3908).
 
-82
-
-Assurance-maladie. O
-
-Titre 2
+85
 
 832.102
 
-…
+Titre 2
 
-Art. 123 à 126396
+Assurance en cas de maladie et d’accidents
+
+...
+
+Art. 123 à 126405
 
 Partie 4
-Décision, frais de communication et de publication des données397
-Art. 127398
+Décision, frais de communication et de publication des données406
+Art. 127407
 
 Décision
 
 Lorsqu’une décision est exigée en vertu de l’art. 51, al. 2, LPGA, l’assureur est tenu
 de la rendre dans les trente jours.
-Art. 128 et 129399
-Art. 130400
+Art. 128 et 129408
+Art. 130409
 
-Frais de communication et de publication de données401
+Frais de communication et de publication de données410
 
 1 Un émolument est perçu dans les cas visés à l’art. 84a, al. 5, de la loi, lorsque la
 
 communication de données nécessite de nombreuses copies ou autres reproductions
 ou des recherches particulières. Le montant de cet émolument équivaut à ceux des
 art. 14 et 16 de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en
-procédure administrative402.
+procédure administrative411.
 2 Un
 
 émolument couvrant les frais est perçu pour les publications au sens de
@@ -5686,16 +5831,18 @@ Titre 1
 Dispositions finales
 Dispositions transitoires
 
-Art. 131403
+Art. 131412
 
-396
-397
-398
-399
-400
-401
-402
-403
+405
+406
+407
+408
+409
+410
+411
+412
+
+86
 
 Abrogés par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3908).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
@@ -5711,12 +5858,11 @@ RS 172.041.0
 Abrogé par le ch. IV 51 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
-83
+Assurance-maladie. O
 
-832.102
 Art. 132
 
-Assurance en cas de maladie et d’accidents
+832.102
 
 Rapports d’assurance existants
 
@@ -5735,11 +5881,11 @@ contrat peut être conclu auprès de la même caisse-maladie ou d’un autre ass
 sens de l’art. 11 de la loi. Le financement des prestations qui correspondent à celles
 de l’assurance obligatoire des soins est régi par les principes de l’assurance-maladie
 sociale. Les rapports d’assurance sont soumis à la loi fédérale du 2 avril 1908 sur le
-contrat d’assurance404.405
+contrat d’assurance413.414
 4 Lorsqu’un traitement commencé avant le 1er janvier 1997 se poursuit après cette
 
-date, la caisse-maladie doit maintenir le rapport d’assurance selon l’ancien droit jusqu’à la fin du traitement.406
-Art. 133407
+date, la caisse-maladie doit maintenir le rapport d’assurance selon l’ancien droit jusqu’à la fin du traitement.415
+Art. 133416
 Art. 134
 
 Fournisseurs de prestations
@@ -5754,25 +5900,25 @@ du droit cantonal dans l’année qui suit l’entrée en vigueur de la loi.
 lement les conditions d’admission de la présente ordonnance, mais qui ont achevé
 leur formation et exercé leur profession de manière indépendante et à leur propre
 compte avant l’entrée en vigueur de la loi, peuvent exercer à la charge de l’assurance-maladie sous le nouveau droit, s’ils sont admis en vertu du droit cantonal dans
-les quatre ans qui suivent l’entrée en vigueur de la loi.408
+les quatre ans qui suivent l’entrée en vigueur de la loi.417
 
-404
-405
+413
+414
 
 RS 221.229.1
 Introduit par le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 3139).
-406 Introduit par le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1997
+415 Introduit par le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 3139).
-407 Abrogé par le ch. I de l’O du 25 juin 1997, avec effet au 1er janv. 1998 (RO 1997 1639).
-408 Nouvelle teneur selon le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1997
+416 Abrogé par le ch. I de l’O du 25 juin 1997, avec effet au 1er janv. 1998 (RO 1997 1639).
+417 Nouvelle teneur selon le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 3139).
 
-84
-
-Assurance-maladie. O
+87
 
 832.102
+
+Assurance en cas de maladie et d’accidents
 
 3 Les laboratoires déjà admis en vertu des art. 53 et 54 comme fournisseurs de pres-
 
@@ -5780,12 +5926,12 @@ tations pour la réalisation d’analyses génétiques peuvent continuer à effe
 telles analyses jusqu’à la décision d’autorisation de l’OFSP:
 a.
 
-s’ils satisfont aux conditions d’admission prévues aux art. 53 et 54; et
+s’ils satisfont aux conditions d’admission prévues aux art. 53 et 54, et
 
 b.
 
 s’ils présentent leur demande d’autorisation dans les trois mois suivant
-l’entrée en vigueur de l’ordonnance du 14 février 2007 sur l’analyse génétique humaine409.410
+l’entrée en vigueur de l’ordonnance du 14 février 2007 sur l’analyse génétique humaine418.419
 
 Art. 135
 
@@ -5793,18 +5939,7 @@ Garantie de la qualité
 
 Les conventions prévues à l’art. 77, al. 1, doivent être conclues jusqu’au
 31 décembre 1997 au plus tard.
-Art. 136411
-
-Solde de la correction des primes
-
-1 Le solde des suppléments de prime au sens de l’art. 106, al. 1, LAMal412 et de la
-
-contribution des assureurs au sens de l’art. 106a, al. 2, LAMal413 est versé au fonds
-d’insolvabilité visé à l’art. 47 LSAMal414 le 31 décembre 2018 au plus tard.
-2 Le solde de la contribution de la Confédération au sens de l’art. 106a, al. 5,
-LAMal415 est affecté à la couverture des coûts que la mise en œuvre de la correction
-des primes occasionne à l’institution commune. L’excédent de ce solde est versé au
-fonds d’insolvabilité visé à l’art. 47 LSAMal le 31 décembre 2018 au plus tard.
+Art. 136420
 
 Titre 2
 
@@ -5813,42 +5948,44 @@ Entrée en vigueur
 Art. 137
 La présente ordonnance entre en vigueur le 1er janvier 1996.
 
-409
-410
-411
-412
-413
-414
-415
+Dispositions finales de la modification du 17 septembre 1997421
+Dispositions finales de la modification du 23 février 2000422
+Disposition finale de la modification du 2 octobre 2000423
+L’OFSP peut, durant cinq ans au plus, renoncer à adapter les prix de certains groupes de médicaments à la structure des prix prévue à l’art. 67 ou prévoir une adaptation échelonnée.
+
+418
+419
+420
+
+421
+422
+423
+
+88
 
 RS 810.122.1; en vigueur depuis le 1er avr. 2007.
 Introduit par l’art. 37 ch. 2 de l’O du 14 fév. 2007 sur l’analyse génétique humaine, en
 vigueur depuis le 1er avr. 2007 (RO 2007 651).
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur du 1er janv. 2018 au
-31 déc. 2018 (RO 2017 6723).
-Dans la version de la modification du 21 mars 2014 (RO 2014 2463)
-Dans la version de la modification du 21 mars 2014 (RO 2014 2463)
-RS 832.12
-Dans la version de la modification du 21 mars 2014 (RO 2014 2463)
+Abrogé par le ch. IV 51 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477). Teneur du 15 nov. 2017 en vigueur
+du 1er janv. au 31 déc. 2018 (RO 2017 6723).
+RO 1997 2272. Abrogées par le ch. IV 51 de l’O du 22 août 2007 relative à la mise à jour
+formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+RO 2000 889. Abrogées par le ch. IV 51 de l’O du 22 août 2007 relative à la mise à jour
+formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+RO 2000 2835
 
-85
+Assurance-maladie. O
 
 832.102
 
-Assurance en cas de maladie et d’accidents
-
-Dispositions finales de la modification du 17 septembre 1997416
-Dispositions finales de la modification du 23 février 2000417
-Disposition finale de la modification du 2 octobre 2000418
-L’OFSP peut, durant cinq ans au plus, renoncer à adapter les prix de certains groupes de médicaments à la structure des prix prévue à l’art. 67 ou prévoir une adaptation échelonnée.
-
-Dispositions finales de la modification du 22 mai 2002419
-Disposition transitoire de la modification du 26 juin 2002420
+Dispositions finales de la modification du 22 mai 2002424
+Disposition transitoire de la modification du 26 juin 2002425
 Les procédures pendantes à l’entrée en vigueur de la présente modification sont
 régies par le nouveau droit.
 
-Dispositions finales de la modification du 6 juin 2003421
-Dispositions finales de la modification du 26 mai 2004422
+Dispositions finales de la modification du 6 juin 2003426
+Dispositions finales de la modification du 26 mai 2004427
 1 Les assureurs doivent informer par écrit chaque assuré, le 31 octobre 2004 au plus
 
 tard, des nouvelles franchises à option qu’ils offrent et des réductions de primes
@@ -5860,33 +5997,8 @@ s’applique à partir du 1er janvier 2005. Si l’ancienne franchise se situe �
 s’applique. Les assurés ayant une franchise à option peuvent cependant choisir une
 autre franchise ou s’affilier à l’assurance ordinaire, moyennant un préavis écrit
 donné à l’assureur le 30 novembre 2004 au plus tard.
-416
-417
-418
-419
-420
-421
-422
 
-86
-
-RO 1997 2272. Abrogées par le ch. IV 51 de l’O du 22 août 2007 relative à la mise à jour
-formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-RO 2000 889. Abrogées par le ch. IV 51 de l’O du 22 août 2007 relative à la mise à jour
-formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-RO 2000 2835
-RO 2002 1633. Abrogées par le ch. IV 51 de l’O du 22 août 2007 relative à la mise à jour
-formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-RO 2002 2129
-RO 2003 3249. Abrogées par le ch. IV 51 de l’O du 22 août 2007 relative à la mise à jour
-formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-RO 2004 3437
-
-Assurance-maladie. O
-
-832.102
-
-Dispositions finales de la modification du 3 décembre 2004423
+Dispositions finales de la modification du 3 décembre 2004428
 1 Sont également reconnus comme diplômes au sens des art. 45, 47 à 49 et 50a les
 diplômes délivrés ou reconnus équivalents par l’organisme désigné en commun par
 les cantons ou par le DFI, avant l’entrée en vigueur de la présente modification.
@@ -5895,20 +6007,44 @@ les cantons ou par le DFI, avant l’entrée en vigueur de la présente modifica
 modification de l’art. 103, al. 5, l’ancienne réglementation est applicable pour la
 durée prévue du contrat, mais au plus tard jusqu’au 31 décembre 2005.
 
-Disposition finale de la modification du 9 novembre 2005424
-Dispositions finales de la modification du 26 avril 2006425
+Disposition finale de la modification du 9 novembre 2005429
+
+424
+425
+426
+427
+428
+429
+
+RO 2002 1633. Abrogées par le ch. IV 51 de l’O du 22 août 2007 relative à la mise à jour
+formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+RO 2002 2129
+RO 2003 3249. Abrogées par le ch. IV 51 de l’O du 22 août 2007 relative à la mise à jour
+formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+RO 2004 3437
+RO 2004 5075
+RO 2005 5639. Abrogées par le ch. IV 51 de l’O du 22 août 2007 relative à la mise à jour
+formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+
+89
+
+832.102
+
+Assurance en cas de maladie et d’accidents
+
+Dispositions finales de la modification du 26 avril 2006430
 1 Les assureurs doivent appliquer les prescriptions de l’art. 6a, d’ici au 1er août 2006.
-2 L’art. 10a s’applique dans son ancienne teneur426 aux assurés dont l’obligation
+2 L’art. 10a s’applique dans son ancienne teneur431 aux assurés dont l’obligation
 
 d’assurance a été suspendue avant le 1er juillet 2006 pour cause de service militaire.
 3 Les art. 65 à 65c ainsi que 66a s’appliquent aux médicaments qui ont été admis sur
 
 la liste des spécialités avant l’entrée en vigueur de la présente modification.
-4 …427
-5 …428
+4 ...432
+5 ...433
 
-Dispositions finales de la modification du 27 juin 2007429
-1 L’art. 65a s’applique dans sa teneur du 26 avril 2006430 aux préparations originales
+Dispositions finales de la modification du 27 juin 2007434
+1 L’art. 65a s’applique dans sa teneur du 26 avril 2006435 aux préparations originales
 admises dans la liste des spécialités avant l’entrée en vigueur de la présente modification.
 2 Les préparations originales et les génériques qui ont été admis dans la liste des
 
@@ -5917,32 +6053,6 @@ d’admission. Le DFI définit la procédure applicable pour le réexamen.
 3 L’art. 66 s’applique également aux médicaments qui ont été admis sur la liste des
 
 spécialités avant le 10 mai 2006.
-
-423
-424
-425
-426
-427
-428
-429
-430
-
-RO 2004 5075
-RO 2005 5639. Abrogées par le ch. IV 51 de l’O du 22 août 2007 relative à la mise à jour
-formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-RO 2006 1717
-RO 2001 138
-Abrogé par le ch. I de l’O du 27 juin 2007, avec effet au 1er août. 2007 (RO 2007 3573).
-Abrogé par le ch. II de l’O du 22 juin 2011, avec effet au 1er janv. 2012 (RO 2011 3449).
-RO 2007 3573
-RO 2006 1717
-
-87
-
-832.102
-
-Assurance en cas de maladie et d’accidents
-
 4 L’art. 105b, al. 1 et 2, ne s’applique pas aux primes échues avant le 1er août 2007,
 
 et aux participations aux coûts des prestations fournies avant le 1er août 2007.
@@ -5954,11 +6064,33 @@ prestations existant au 1er août 2007.
 frais de poursuite impayés qui étaient échus avant le 1er janvier 2006 n’empêchent
 pas un changement d’assureur.
 
-Disposition transitoire relative à la modification du 22 août 2007431
+Disposition transitoire relative à la modification du 22 août 2007436
 Les dispositions de la présente ordonnance concernant l’organe de révision s’appliquent à l’exercice qui commence à la date de l’entrée en vigueur de la présente
 modification ou au premier exercice suivant cette date.
 
-Dispositions finales de la modification du 22 octobre 2008432
+430
+431
+432
+433
+434
+435
+436
+
+90
+
+RO 2006 1717
+RO 2001 138
+Abrogé par le ch. I de l’O du 27 juin 2007, avec effet au 1er août. 2007 (RO 2007 3573).
+Abrogé par le ch. II de l’O du 22 juin 2011, avec effet au 1er janv. 2012 (RO 2011 3449).
+RO 2007 3573
+RO 2006 1717
+RO 2007 3989
+
+Assurance-maladie. O
+
+832.102
+
+Dispositions finales de la modification du 22 octobre 2008437
 1 L’organisation prévue à l’art. 49, al. 2, de la loi, doit commencer son activité au
 
 plus tard le 31 janvier 2009. Les partenaires tarifaires et les cantons informent le
@@ -5969,7 +6101,7 @@ communiquent simultanément les statuts de celle-ci.
 doit être soumise au Conseil fédéral au plus tard le 30 juin 2009. La convention
 tarifaire comprend, outre la structure tarifaire uniforme et les modalités d’application
 du tarif, également une proposition commune des partenaires tarifaires sur les mesures d’accompagnement nécessaires lors de l’introduction des forfaits liés aux
-prestations. A ce titre, ils conviennent notamment des instruments destinés à la
+prestations. À ce titre, ils conviennent notamment des instruments destinés à la
 surveillance de l’évolution des coûts et du volume des prestations (monitoring), ainsi
 que des mesures de correction.
 2bis Le monitoring selon l’al. 2 comprend en particulier, par fournisseur de prestations, l’évolution du nombre de cas, des coûts facturés et, dans le cas d’un modèle de
@@ -5979,22 +6111,8 @@ la loi, y compris les domaines concernés avant et après l’hospitalisation, d
 particulier garantir qu’en plus du mécanisme de correction selon l’al. 2ter des mesures de correction supplémentaires puissent être effectuées par les partenaires tarifaires. Si les partenaires tarifaires ne peuvent s’entendre sur un monitoring correspondant, les fournisseurs de prestations transmettent trimestriellement aux assureurs
 les informations nécessaires à cet effet à partir de la date d’introduction selon l’al. 1
 des dispositions transitoires de la modification du 21 décembre 2007 de la loi et
-jusqu’à l’achèvement des mesures de correction. Les assureurs effectuent en com-
-
-431
-432
-
-88
-
-RO 2007 3989
-RO 2008 5097
-
-Assurance-maladie. O
-
-832.102
-
-mun un monitoring et publient semestriellement une évaluation qui sert de base aux
-mesures de correction des partenaires tarifaires.433
+jusqu’à l’achèvement des mesures de correction. Les assureurs effectuent en commun un monitoring et publient semestriellement une évaluation qui sert de base aux
+mesures de correction des partenaires tarifaires.438
 2ter Si, dans le cas d’un modèle de rémunération de type DRG, les partenaires tari-
 
 faires ne peuvent s’entendre sur des mesures de correction uniformes sur le plan
@@ -6004,60 +6122,51 @@ injustifiée de plus de 2 % du CMI effectif durant l’année de facturation par
 au CMI convenu, que du nombre de cas effectif durant l’année de facturation par
 rapport au nombre de cas pris en compte lors de la fixation par convention du CMI,
 rembourser les recettes supplémentaires l’année suivante d’après la répartition selon
-l’art. 49a de la loi. Les modalités de mise en œuvre sont convenues entre les fournisseurs de prestations et les assureurs.434
+l’art. 49a de la loi. Les modalités de mise en œuvre sont convenues entre les fournisseurs de prestations et les assureurs.439
 3 Les partenaires tarifaires soumettent au Conseil fédéral pour approbation le mon-
 
 tant de la contribution par cas visée à l’art. 59e, au plus tard lors de la première
 demande d’approbation selon l’al. 2.
-4 En dérogation aux dispositions finales de la modification du 22 octobre 2008435 de
-
-l’ordonnance du 3 juillet 2002 sur le calcul des coûts et le classement des prestations
-par les hôpitaux, les maisons de naissance et les établissements médico-sociaux dans
-l’assurance-maladie436, en 2012 les coûts d’utilisation des immobilisations seront
-rémunérés, dans le cas d’un modèle de rémunération de type DRG, par un supplément sur les prix de base négociés dans les conventions tarifaires. Le supplément est
-de 10 %.437
-
-Disposition finale de la modification du 13 mars 2009438
-En collaboration avec l’OFSP, avec les offices préposés au paiement des rentes et
-avec les représentations suisses à l’étranger compétentes, l’institution commune
-informe les rentiers qui résident dans un des nouveaux Etats membres de la Communauté européenne de l’obligation de s’assurer, dans les trois mois au plus tard
-après l’entrée en vigueur du protocole du 27 mai 2008 relatif à l’extension de
-l’accord sur la libre circulation des personnes439, concernant la participation de la
-Bulgarie et de la Roumanie, en tant que parties contractantes, à la suite de leur
-adhésion à l’Union européenne. Ces informations valent d’office pour les membres
-de la famille résidant dans un des nouveaux Etats membres de la communauté européenne. La Confédération prend en charge les frais d’information de l’institution
-commune.
-433
-434
-435
-436
 437
 438
-439
 
+RO 2008 5097
 Introduit par le ch. I de l’O du 2 nov. 2011, en vigueur depuis le 1er déc. 2011
 (RO 2011 5037).
-Introduit par le ch. I de l’O du 2 nov. 2011, en vigueur depuis le 1er déc. 2011
+439 Introduit par le ch. I de l’O du 2 nov. 2011, en vigueur depuis le 1er déc. 2011
 (RO 2011 5037).
-RO 2008 5105
-RS 832.104
-Introduit par le ch. I de l’O du 2 nov. 2011, en vigueur depuis le 1er déc. 2011
-(RO 2011 5037).
-RO 2009 1825
-RS 0.142.112.681.1
 
-89
+91
 
 832.102
 
 Assurance en cas de maladie et d’accidents
 
-Disposition transitoire de la modification du 24 juin 2009440
+4 En dérogation aux dispositions finales de la modification du 22 octobre 2008440 de
+
+l’ordonnance du 3 juillet 2002 sur le calcul des coûts et le classement des prestations
+par les hôpitaux, les maisons de naissance et les établissements médico-sociaux dans
+l’assurance-maladie441, en 2012 les coûts d’utilisation des immobilisations seront
+rémunérés, dans le cas d’un modèle de rémunération de type DRG, par un supplément sur les prix de base négociés dans les conventions tarifaires. Le supplément est
+de 10 %.442
+
+Disposition finale de la modification du 13 mars 2009443
+En collaboration avec l’OFSP, avec les offices préposés au paiement des rentes et
+avec les représentations suisses à l’étranger compétentes, l’institution commune
+informe les rentiers qui résident dans un des nouveaux États membres de la Communauté européenne de l’obligation de s’assurer, dans les trois mois au plus tard
+après l’entrée en vigueur du protocole du 27 mai 2008 relatif à l’extension de
+l’accord sur la libre circulation des personnes444, concernant la participation de la
+Bulgarie et de la Roumanie, en tant que parties contractantes, à la suite de leur
+adhésion à l’Union européenne. Ces informations valent d’office pour les membres
+de la famille résidant dans un des nouveaux États membres de la communauté européenne. La Confédération prend en charge les frais d’information de l’institution
+commune.
+
+Disposition transitoire de la modification du 24 juin 2009445
 Pour les projets pilotes visés à l’art. 36a approuvés avant l’entrée en vigueur de la
 modification du 24 juin 2009, la durée de quatre ans est réduite du temps déjà écoulé
 lors de l’entrée en vigueur de la présente modification.
 
-Dispositions transitoires de la modification du 1er juillet 2009441
+Dispositions transitoires de la modification du 1er juillet 2009446
 1 L’OFSP réexamine si les prix de fabrique des préparations originales inscrites dans
 
 la liste des spécialités entre le 1er janvier 1955 et le 31 décembre 2006, remplissent
@@ -6067,6 +6176,29 @@ les conditions d’admission.
 les prix de fabrique pratiqués en Allemagne, au Danemark, en Grande-Bretagne, aux
 Pays-Bas, en France et en Autriche pour l’emballage le plus vendu en Suisse, en se
 basant sur les réglementations émanant des autorités ou des associations compétentes. Elle fait attester ces prix de fabrique par une personne habilitée dans la filiale
+440
+441
+442
+443
+444
+445
+446
+
+92
+
+RO 2008 5105
+RS 832.104
+Introduit par le ch. I de l’O du 2 nov. 2011, en vigueur depuis le 1er déc. 2011
+(RO 2011 5037).
+RO 2009 1825
+RS 0.142.112.681.1
+RO 2009 3525
+RO 2009 4245
+
+Assurance-maladie. O
+
+832.102
+
 du pays concerné. Il doit être fait état du nombre d’emballages de la préparation
 originale, sous toutes ses formes commerciales, vendus en Suisse durant les 12
 derniers mois et ce nombre doit être certifié par une personne habilitée par
@@ -6100,29 +6232,30 @@ l’al. 3.
 
 de la modification du 1er juillet 2009 sont réexaminés jusqu’au 1er janvier 2010 et
 adaptés au 1er mars 2010. Au titre de ce réexamen extraordinaire des prix, un générique est réputé économique si son prix de fabrique est inférieur d’au moins 10 % au
-440
-441
-
-90
-
-RO 2009 3525
-RO 2009 4245
-
-Assurance-maladie. O
-
-832.102
-
 prix de fabrique moyen de la préparation originale appliqué au 1er octobre 2009 à
 l’étranger. Le prix de fabrique moyen est calculé sur la base des prix pratiqués en
-Allemagne, en Autriche, au Danemark, en France, en Grande-Bretagne et aux PaysBas.442
+Allemagne, en Autriche, au Danemark, en France, en Grande-Bretagne et aux PaysBas.447
 7 La prime relative au prix et la prime par emballage selon l’art. 67, al. 1quater, de
 tous les médicaments admis dans la liste des spécialités jusqu’à l’entrée en vigueur
 de la modification du 1er juillet 2009 sont réexaminées avant le 1er janvier 2010 et
 adaptés le 1er mars 2010.
 
-Dispositions transitoires de la modification du 3 décembre 2010443
+Dispositions transitoires de la modification du 3 décembre 2010448
 1 Les assureurs doivent transmettre à l’OFSP, pour information, leur règlement de
 placement dans l’année qui suit l’entrée en vigueur de la modification du 3 décembre 2010.
+
+447
+
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2009, en vigueur depuis le 1er oct. 2009
+(RO 2009 4759).
+448 RO 2010 6155
+
+93
+
+832.102
+
+Assurance en cas de maladie et d’accidents
+
 2 Ils doivent placer leur fortune conformément aux art. 80 à 80i d’ici à la clôture des
 
 comptes annuels au 31 décembre 2011. Les placements visés à l’art. 80d, al. 1, let. d,
@@ -6132,7 +6265,7 @@ doivent être effectués conformément aux art. 80 à 80i d’ici au 31 décembr
 les placements visés à l’art. 80d, al. 1, let. e, existant au moment de l’entrée en
 vigueur de la modification du 3 décembre 2010.
 
-Dispositions transitoires de la modification du 22 juin 2011444
+Dispositions transitoires de la modification du 22 juin 2011449
 1 Les assureurs veillent à ce que leurs réserves atteignent le niveau minimal prescrit
 
 à l’art. 78a dans les cinq ans qui suivent son entrée en vigueur.
@@ -6141,89 +6274,72 @@ Dispositions transitoires de la modification du 22 juin 2011444
 doivent:
 a.
 
-disposer de la réserve minimale de sécurité selon l’ancien art. 78, al. 4; et
+disposer de la réserve minimale de sécurité selon l’ancien art. 78, al. 4, et
 
 b.
 
 se réassurer dans la mesure où ils comptent moins de 50 000 assurés.
 
-Disposition transitoire de la modification du 6 juillet 2011445
+Disposition transitoire de la modification du 6 juillet 2011450
 Lorsqu’un assureur reçoit une demande de prise en charge de prestations par un
 bénéficiaire de l’aide d’urgence ayant fait l’objet d’une décision en matière d’asile
 entrée en force avant l’entrée en vigueur de la présente modification, les primes et le
 supplément de prime selon la présente modification sont dus avec effet rétroactif dès
 l’entrée en vigueur de la présente modification.
 
-442
-
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2009, en vigueur depuis le 1er oct. 2009
-(RO 2009 4759).
-443 RO 2010 6155
-444 RO 2011 3449
-445 RO 2011 3535
-
-91
-
-832.102
-
-Assurance en cas de maladie et d’accidents
-
-Disposition transitoire de la modification du 2 novembre 2011446
+Disposition transitoire de la modification du 2 novembre 2011451
 L’ancien droit reste applicable à l’Islande, au Liechtenstein et à la Norvège jusqu’à
-l’entrée en vigueur de la modification du …447 de l’annexe K de l’Accord AELE.448
+l’entrée en vigueur de la modification du ...452 de l’annexe K de l’Accord AELE.453
 
-Disposition transitoire de la modification du 4 juillet 2012449
+Disposition transitoire de la modification du 4 juillet 2012454
 1 Chaque assureur doit, en date du 31 décembre 2013 au plus tard, disposer d’un
 
 service de réception des données certifié selon l’art. 59a, al. 6. Aussi longtemps que
 l’assureur ne dispose pas d’un service de réception des données certifié, une transmission systématique selon l’art. 59a, al. 3, d’indications médicales n’est possible
 que si ces indications sont transmises directement au médecin-conseil visé à l’art. 57
 de la loi.
-2 Les fournisseurs de prestations dans le domaine ambulatoire et dans les domaines
-
-de la réadaptation et de la psychiatrie transmettent les diagnostics et les procédures
-selon les modalités et les codes fixés dans les conventions tarifaires applicables
-jusqu’à ce que le DFI fixe les classifications qui leur sont applicables (art. 59abis).450
-
-Disposition transitoire de la modification du 8 mai 2013451
-L’art. 65f est également applicable aux demandes d’extension des indications et aux
-demandes de modification ou de suppression d’une limitation sur lesquelles l’OFSP
-ne s’est pas encore prononcé à l’entrée en vigueur de la présente modification.
-
-Disposition transitoire de la modification du 29 novembre 2013452
-1 Les exemptions à l’obligation de s’assurer accordées par les cantons en vertu de
-
-l’art. 2, al. 4bis, restent valables jusqu’à leur échéance.
-2 L’art. 104, al. 2, let. c, dans la version de la modification du 3 décembre 2010453,
-
-est applicable aux prestations fournies avant le 1er mars 2014. La date déterminante
-est celle du traitement.
-
-446
-447
-448
 449
 450
+451
+452
+453
+454
 
+94
+
+RO 2011 3449
+RO 2011 3535
 RO 2012 955
-RO …
+RO ...
 RS 0.632.31
 RO 2012 4089
-Nouvelle teneur selon le ch. II de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4391, RO 2015 1177).
-451 RO 2013 1353
-452 RO 2013 4523
-453 RO 2010 6161
-
-92
 
 Assurance-maladie. O
 
 832.102
 
-Dispositions transitoires de la modification du 29 avril 2015454
+2 Les fournisseurs de prestations dans le domaine ambulatoire et dans les domaines
+
+de la réadaptation et de la psychiatrie transmettent les diagnostics et les procédures
+selon les modalités et les codes fixés dans les conventions tarifaires applicables
+jusqu’à ce que le DFI fixe les classifications qui leur sont applicables (art. 59abis).455
+
+Disposition transitoire de la modification du 8 mai 2013456
+L’art. 65f est également applicable aux demandes d’extension des indications et aux
+demandes de modification ou de suppression d’une limitation sur lesquelles l’OFSP
+ne s’est pas encore prononcé à l’entrée en vigueur de la présente modification.
+
+Disposition transitoire de la modification du 29 novembre 2013457
+1 Les exemptions à l’obligation de s’assurer accordées par les cantons en vertu de
+
+l’art. 2, al. 4bis, restent valables jusqu’à leur échéance.
+2 L’art. 104, al. 2, let. c, dans la version de la modification du 3 décembre 2010458,
+est applicable aux prestations fournies avant le 1er mars 2014. La date déterminante
+est celle du traitement.
+
+Dispositions transitoires de la modification du 29 avril 2015459
 1 Aucun réexamen des conditions d’admission au sens de l’art. 65d n’est réalisé en
-2016.455
+2016.460
 2 Les dispositions de la modification du 29 avril 2015 sont également applicables
 
 aux demandes sur lesquelles l’OFSP ne s’est pas encore prononcé à l’entrée en
@@ -6239,15 +6355,38 @@ vigueur de la modification du 29 avril 2015.
 en vigueur de la modification du 29 avril 2015 et dont le réexamen des conditions
 d’admission tous les trois ans au sens de l’art. 65d n’avait pas encore eu lieu, le
 remboursement de l’excédent de recettes est évalué lors du prochain réexamen des
+
+455
+456
+457
+458
+459
+460
+
+Nouvelle teneur selon le ch. II de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4391, RO 2015 1177).
+RO 2013 1353
+RO 2013 4523
+RO 2010 6161
+RO 2015 1255
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er mai 2016
+(RO 2016 1175).
+
+95
+
+832.102
+
+Assurance en cas de maladie et d’accidents
+
 conditions d’admission au sens de l’article précité selon les conditions prévues à
 l’art. 67, al. 2ter, de l’ancien droit.
 
-Disposition transitoire de la modification du 9 décembre 2016456
+Disposition transitoire de la modification du 9 décembre 2016461
 Les demandes en reconnaissance de l’équivalence d’un titre postgrade en médecine
 de laboratoire au sens de l’art. 54a qui ont été déposées avant l’entrée en vigueur de
 la modification du 9 décembre 2016 sont régies par l’ancien droit.
 
-Dispositions transitoires de la modification du 1er février 2017457
+Dispositions transitoires de la modification du 1er février 2017462
 1 Les dispositions de la modification du 1er février 2017 sont également applicables
 
 aux demandes sur lesquelles l’OFSP n’a pas encore statué à l’entrée en vigueur de
@@ -6256,62 +6395,49 @@ ladite modification.
 
 2017.
 
-Dispositions transitoires de la modification du 5 avril 2017458
+Dispositions transitoires de la modification du 5 avril 2017463
 1 Les pharmaciens qui, au moment de l’entrée en vigueur de la modification du 5
 
 avril 2017, suivent la formation continue pratique de deux ans dans une pharmacie et
-disposent d’une autorisation cantonale selon l’art. 65, al. 1bis, LPMéd459 peuvent,
-dans un délai de deux ans à compter de la date d’entrée en vigueur de cette modifi454
-455
-456
-457
-458
-459
-
-RO 2015 1255
-Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er mai 2016
-(RO 2016 1175).
-RO 2016 4927
-RO 2017 623
-RO 2017 2705
-RS 811.11
-
-93
-
-832.102
-
-Assurance en cas de maladie et d’accidents
-
-cation, être admis à pratiquer à la charge de l’assurance obligatoire des soins s’ils
+disposent d’une autorisation cantonale selon l’art. 65, al. 1bis, LPMéd464 peuvent,
+dans un délai de deux ans à compter de la date d’entrée en vigueur de cette modification, être admis à pratiquer à la charge de l’assurance obligatoire des soins s’ils
 ont achevé cette formation continue dans ce laps de t emps.
 2 Les pharmaciens qui, à l’entrée en vigueur de la modification du 5 avril 2017
 
 étaient déjà admis à pratiquer à la charge de l’assurance obligatoire des soins le
 restent.
 
-94
+461
+462
+463
+464
+
+96
+
+RO 2016 4927
+RO 2017 623
+RO 2017 2705
+RS 811.11
 
 832.102
 
 Assurance-maladie. O
 
-Annexe 1460
+Annexe 1465
 (art. 70b)
 
-Emoluments perçus pour les inscriptions dans la liste
+Émoluments perçus pour les inscriptions dans la liste
 des spécialités
 en francs
 
-1. Emoluments perçus par forme galénique pour les décisions concernant
+1. Émoluments perçus par forme galénique pour les décisions concernant
 les demandes suivantes:
-a. admission d’un médicament dans la liste des spécialités ou
-modification de la limitation inscrite dans la liste des spécialités, si la
-demande est soumise à la Commission fédérale des médicaments
+a. admission d’un médicament dans la liste des spécialités ou modification de la limitation inscrite dans la liste des spécialités, si la demande
+est soumise à la Commission fédérale des médicaments
 b. admission d’un médicament dans la liste des spécialités, si la demande
 n’est pas soumise à la Commission fédérale des médicaments
-c. admission d’un médicament dans la liste des spécialités ou
-modification de la limitation inscrite dans la liste des spécialités, si la
-demande est traitée en procédure rapide par l’OFSP
+c. admission d’un médicament dans la liste des spécialités ou modification de la limitation inscrite dans la liste des spécialités, si la demande
+est traitée en procédure rapide par l’OFSP
 d. augmentation de prix
 e. modification de la taille de l’emballage
 f. modification du dosage
@@ -6325,89 +6451,84 @@ g. réexamen
 2500
 2500
 
-2. Emolument annuel pour tout médicament et pour tout emballage figurant
+2. Émolument annuel pour tout médicament et pour tout emballage figurant
 dans la liste des spécialités
 
-460
+465
 
 40
 
 Introduite par le ch. II de l’O du 8 mai 2013 (RO 2013 1353). Nouvelle teneur selon le
 ch. III de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1255).
 
-95
+97
 
 832.102
 
 Assurance en cas de maladie et d’accidents
 
-Annexe 2461
+Annexe 2466
 
 Abrogation et modification d’ordonnances fédérales
 1. Sont abrogées:
 
-461
-462
-463
-464
-465
 466
 467
 468
 469
 470
+471
+472
+473
+474
 
-96
+98
 
 a.
 
-l’ordonnance I du 22 décembre 1964462 sur l’assurance-maladie concernant
+l’ordonnance I du 22 décembre 1964467 sur l’assurance-maladie concernant
 la comptabilité et le contrôle des caisses-maladie et des fédérations de réassurance reconnues par la Confédération, ainsi que le calcul des subsides
 fédéraux;
 
 b.
 
-l’ordonnance II du 22 décembre 1964463 sur l’assurance-maladie concernant
+l’ordonnance II du 22 décembre 1964468 sur l’assurance-maladie concernant
 l’assurance collective pratiquée par les caisses-maladie reconnues par la
 Confédération;
 
 c.
 
-l’ordonnance III du 15 janvier 1965464 sur l’assurance-maladie concernant
+l’ordonnance III du 15 janvier 1965469 sur l’assurance-maladie concernant
 les prestations des caisses-maladie et fédérations de réassurance reconnues
 par la Confédération;
 
 d.
 
-l’ordonnance IV du 15 janvier 1965465 sur l’assurance-maladie concernant la
+l’ordonnance IV du 15 janvier 1965470 sur l’assurance-maladie concernant la
 reconnaissance pour l’assurance-maladie des certificats cantonaux de capacité délivrés aux chiropraticiens;
 
 e.
 
-l’ordonnance V du 2 février 1965466 sur l’assurance-maladie concernant la
+l’ordonnance V du 2 février 1965471 sur l’assurance-maladie concernant la
 reconnaissance des caisses-maladie et des fédérations de réassurance, ainsi
 que leur sécurité financière;
 
 f.
 
-l’ordonnance VI du 11 mars 1966467 sur l’assurance-maladie concernant
+l’ordonnance VI du 11 mars 1966472 sur l’assurance-maladie concernant
 l’autorisation donnée au personnel paramédical de pratiquer à la charge de
 l’assurance-maladie;
 
 g.
 
-l’ordonnance VII du 29 mars 1966468 sur l’assurance-maladie concernant
+l’ordonnance VII du 29 mars 1966473 sur l’assurance-maladie concernant
 l’autorisation donnée aux laboratoires d’exercer leur activité à la charge de
 l’assurance-maladie;
 
 h.
 
-l’ordonnance VIII du 30 octobre 1968469 sur l’assurance-maladie concernant
+l’ordonnance VIII du 30 octobre 1968474 sur l’assurance-maladie concernant
 le choix des médicaments et des analyses;
-
-i.
-
-l’ordonnance du 22 novembre 1989470 sur la pratique d’autres branches d’assurance par les caisses-maladie reconnues.
 
 Anciennement annexe.
 [RO 1964 1296, 1974 978, 1986 685, 1990 1675, 1991 609 2547, 1992 1738 art. 18]
@@ -6420,23 +6541,535 @@ Anciennement annexe.
 [RO 1966 519, 1971 1186]
 [RO 1966 590]
 [RO 1968 1366, 1982 2178, 1984 1486, 1986 89, 1988 1563]
+
+Assurance-maladie. O
+
+i.
+
+832.102
+
+l’ordonnance du 22 novembre 1989475 sur la pratique d’autres branches d’assurance par les caisses-maladie reconnues.
+
+2. à 10.
+...476
+
+475
+476
+
 [RO 1989 2430]
+Les mod. peuvent être consultées au RO 1995 3867.
+
+99
+
+832.102
+
+Assurance en cas de maladie et d’accidents
+
+Table des matières
+Partie 1 Assurance obligatoire des soins
+Titre 1 Obligation de s’assurer
+Chapitre 1 Dispositions générales
+Section 1 Personnes tenues de s’assurer
+Obligation de s’assurer .................................................................. Art. 1
+Exceptions à l’obligation de s’assurer ........................................... Art. 2
+Frontaliers ...................................................................................... Art. 3
+Travailleurs détachés ..................................................................... Art. 4
+Personnes relevant d’un service public qui séjournent à
+l’étranger ........................................................................................ Art. 5
+Personnes jouissant de privilèges en vertu du droit
+international ................................................................................... Art. 6
+
+Section 2 Début et fin de l’assurance
+Données du formulaire d’affiliation ............................................ Art. 6a
+Cas particuliers .............................................................................. Art. 7
+Maintien de l’assurance pour personnes non assujetties ............. Art. 7a
+Prolongation de l’obligation de s’assurer .................................... Art. 7b
+Supplément de prime en cas d’affiliation tardive .......................... Art. 8
+Fin des rapports d’assurance .......................................................... Art. 9
+
+Section 3 Tâches des cantons
+..................................................................................................... Art. 10
+
+Chapitre 2 Suspension de l’obligation d’assurance et de
+la couverture des accidents
+Suspension de l’obligation d’assurance ..................................... Art. 10a
+Suspension de la couverture des accidents .................................. Art. 11
+
+Titre 2 Organisation
+Chapitre 1 ...
+Abrogés .................................................................................Art. 12 à 15
+Abrogé........................................................................................ Art. 15a
+
+Chapitre 2 ...
+Abrogés .................................................................................Art. 16 à 18
+
+Chapitre 3 Institution commune
+Exécution des engagements internationaux ................................. Art. 19
+100
 
 Assurance-maladie. O
 
 832.102
 
-2. à 10.
-…471
+Répartition de la part cantonale entre les cantons ......................Art. 19a
+Abrogé ........................................................................................Art. 19b
+Abrogés ................................................................................ Art. 20 et 21
+Contentieux...................................................................................Art. 22
 
-471
+Chapitre 4 Promotion de la santé
+......................................................................................................Art. 23
 
-Les mod. peuvent être consultées au RO 1995 3867.
+Chapitre 5 Surveillance
+Section 1 ...
+Abrogés ................................................................................. Art. 24 à 26
 
-97
+Section 2 Recours de l’OFSP
+......................................................................................................Art. 27
+
+Section 3 Données nécessaires à la surveillance
+Données des assureurs ..................................................................Art. 28
+Abrogé ........................................................................................Art. 28a
+Publication des données des assureurs .......................................Art. 28b
+Effectif moyen des assurés ...........................................................Art. 29
+Données des fournisseurs de prestations ......................................Art. 30
+Collecte et traitement des données des fournisseurs de
+prestations ...................................................................................Art. 30a
+Transmission des données des fournisseurs de prestations ........Art. 30b
+Règlement de traitement ............................................................. Art. 30c
+Publication des données des fournisseurs de prestations .............Art. 31
+Sécurité et conservation des données .........................................Art. 31a
+Analyse des effets .........................................................................Art. 32
+
+Titre 3 Prestations
+Chapitre 1 Désignation des prestations
+Prestations générales ....................................................................Art. 33
+Analyses et médicaments .............................................................Art. 34
+Mesures thérapeutiques en cas d’infirmité congénitale ................Art. 35
+Médecine complémentaire..........................................................Art. 35a
+
+Chapitre 2 Étendue de la prise en charge
+Prestations à l’étranger .................................................................Art. 36
+Prise en charge des coûts dans le cadre de la coopération
+transfrontalière ............................................................................Art. 36a
+Prise en charge des coûts des assurés résidant à l’étranger ........Art. 36b
+
+101
 
 832.102
 
-98
+Assurance en cas de maladie et d’accidents
+
+Prise en charge des coûts des personnes assurées à
+l’étranger dans le cadre de l’entraide internationale en
+matière de prestations .................................................................. Art. 37
+
+Chapitre 3 Commissions
+Commissions consultatives ........................................................ Art. 37a
+Dispositions générales ............................................................... Art. 37b
+Abrogé.........................................................................................Art. 37c
+Commission fédérale des prestations générales et des
+principes ..................................................................................... Art. 37d
+Commission fédérale des médicaments ......................................Art. 37e
+Commission fédérale des analyses, moyens et appareils............ Art. 37f
+Abrogé........................................................................................ Art. 37g
+
+Titre 4 Fournisseurs de prestations
+Chapitre 1 Admission
+Section 1 Médecins
+Formation postgrade .................................................................... Art. 38
+Certificats scientifiques équivalents ............................................ Art. 39
+
+Section 2 Pharmaciens
+Formation postgrade .................................................................... Art. 40
+Certificats scientifiques équivalents ............................................ Art. 41
+
+Section 3 Dentistes
+Admission .................................................................................... Art. 42
+Certificats scientifiques équivalents ............................................ Art. 43
+
+Section 4 Chiropraticiens
+..................................................................................................... Art. 44
+
+Section 5 Sages-femmes
+Admission .................................................................................... Art. 45
+Organisations de sages-femmes ................................................. Art. 45a
+
+Section 6 Personnes prodiguant des soins sur
+prescription médicale et organisations qui les emploient
+En général .................................................................................... Art. 46
+Physiothérapeutes ........................................................................ Art. 47
+Ergothérapeutes ........................................................................... Art. 48
+Infirmières et infirmiers ............................................................... Art. 49
+Logopédistes/orthophonistes ....................................................... Art. 50
+Diététiciens ................................................................................ Art. 50a
+
+102
+
+Assurance-maladie. O
+
+832.102
+
+Neuropsychologues ....................................................................Art. 50b
+Organisations de soins et d’aide à domicile .................................Art. 51
+Organisations d’ergothérapie........................................................Art. 52
+Organisations de physiothérapie.................................................Art. 52a
+Organisations de diététique ........................................................Art. 52b
+Organisations de logopédistes/orthophonistes ........................... Art. 52c
+
+Section 7 Laboratoires
+Principes .......................................................................................Art. 53
+Conditions d’admission ................................................................Art. 54
+Procédure et émoluments ...........................................................Art. 54a
+
+Section 8 Centres de remise de moyens et d’appareils
+......................................................................................................Art. 55
+
+Section 8a Maisons de naissance
+....................................................................................................Art. 55a
+
+Section 9 Entreprises de transport et de sauvetage
+......................................................................................................Art. 56
+
+Section 10 Établissements de cure balnéaire
+En général .....................................................................................Art. 57
+Sources thermales .........................................................................Art. 58
+
+Section 11 Critères de planification
+Principe .......................................................................................Art. 58a
+Planification des besoins en soins ..............................................Art. 58b
+Type de planification .................................................................. Art. 58c
+Coordination intercantonale des planifications ..........................Art. 58d
+Listes et mandats de prestations ................................................. Art. 58e
+
+Chapitre 2 Facturation
+Facturation en général ..................................................................Art. 59
+Facturation dans le cas d’un modèle de rémunération de
+type DRG ....................................................................................Art. 59a
+Facturation dans le domaine ambulatoire et le domaine
+de la réadaptation .................................................................... Art. 59abis
+Mesures propres à assurer la sécurité des données et
+conservation .............................................................................Art. 59ater
+
+Chapitre 3 Tarifs et prix
+Section 1 Principes
+Abrogé ........................................................................................Art. 59b
+
+103
+
+832.102
 
 Assurance en cas de maladie et d’accidents
+
+Tarification .................................................................................Art. 59c
+Forfaits liés aux prestations ....................................................... Art. 59d
+Contribution par cas ....................................................................Art. 59e
+
+Section 2 Liste des analyses
+Publication ................................................................................... Art. 60
+Admission, radiation .................................................................... Art. 61
+Désignation séparée d’analyses ................................................... Art. 62
+
+Section 3 Liste des médicaments avec tarif
+..................................................................................................... Art. 63
+
+Section 4 Liste des spécialités
+Abrogé.......................................................................................... Art. 64
+Définitions ................................................................................. Art. 64a
+Conditions d’admission ............................................................... Art. 65
+Évaluation de l’efficacité ........................................................... Art. 65a
+Évaluation du caractère économique ......................................... Art. 65b
+Évaluation du caractère économique de génériques ...................Art. 65c
+Réexamen des conditions d’admission tous les trois ans .......... Art. 65d
+Réexamen des conditions d’admission à l’expiration du
+brevet ..........................................................................................Art. 65e
+Extension des indications ou modification de la limitation ........ Art. 65f
+Restriction de l’indication.......................................................... Art. 65g
+Réexamens effectués indépendamment les uns des autres .......... Art. 66
+Réexamen intermédiaire ............................................................ Art. 66a
+Médicaments en co-marketing et génériques ............................ Art. 66b
+Prix ............................................................................................... Art. 67
+Remboursement de l’excédent de recettes ................................. Art. 67a
+Radiation ...................................................................................... Art. 68
+Demandes .................................................................................... Art. 69
+Abrogé........................................................................................ Art. 69a
+Admission non demandée ............................................................ Art. 70
+Modalités ................................................................................... Art. 70a
+Émoluments ............................................................................... Art. 70b
+Publications.................................................................................. Art. 71
+
+Section 4a Prise en charge de médicaments dans des cas
+particuliers
+Prise en charge des coûts d’un médicament admis dans la
+liste des spécialités et utilisé pour d’autres indications que
+
+104
+
+Assurance-maladie. O
+
+832.102
+
+celles autorisées dans l’information professionnelle ou
+prévues par la limitation .............................................................Art. 71a
+Prise en charge des coûts d’un médicament autorisé par
+l’institut mais ne figurant pas dans la liste des spécialités .........Art. 71b
+Prise en charge des coûts d’un médicament importé non
+autorisé par l’institut ................................................................... Art. 71c
+Dispositions communes ..............................................................Art. 71d
+
+Section 5 Dispositions communes pour la Liste des
+analyses, la Liste des médicaments avec tarif et la Liste
+des spécialités
+Publications dans le bulletin de l’OFSP .......................................Art. 72
+Limitations ....................................................................................Art. 73
+Demandes et propositions.............................................................Art. 74
+Prescriptions de détail...................................................................Art. 75
+
+Chapitre 4 Contrôle du caractère économique et de la
+qualité des prestations
+Données concernant les prestations fournies ................................Art. 76
+Répercussion des avantages .......................................................Art. 76a
+Convention relative à la répercussion non intégrale des
+avantages ....................................................................................Art. 76b
+Rapport à l’OFSP ....................................................................... Art. 76c
+Garantie de la qualité ....................................................................Art. 77
+
+Titre 5 Financement
+Chapitre 1 ...
+Abrogé ..........................................................................................Art. 78
+Abrogés ............................................................................. Art. 78a à 78c
+Abrogé ..........................................................................................Art. 79
+Abrogé ..........................................................................................Art. 80
+Abrogés .............................................................................. Art. 80a à 80i
+Abrogés ................................................................................. Art. 81 à 85
+Abrogé ........................................................................................Art. 85a
+Abrogés ................................................................................. Art. 86 à 88
+
+Chapitre 2 Primes des assurés
+Section 1 Dispositions générales
+Indication des primes ....................................................................Art. 89
+Paiement des primes .....................................................................Art. 90
+Intérêts rémunératoires ...............................................................Art. 90a
+
+105
+
+832.102
+
+Assurance en cas de maladie et d’accidents
+
+Abrogé........................................................................................ Art. 90b
+Prime minimale ...........................................................................Art. 90c
+Échelonnement des primes .......................................................... Art. 91
+Réduction de primes en cas d’assujettissement à une autre
+assurance .................................................................................... Art. 91a
+Procédure pour la délimitation des régions de primes ............... Art. 91b
+Abrogé.......................................................................................... Art. 92
+
+Section 1a Primes des assurés résidant dans un État
+membre de l’Union européenne, en Islande ou en
+Norvège
+Prélèvement de la prime ............................................................ Art. 92a
+Abrogé.............................................................................. Art. 92b et 92c
+
+Section 1b Primes des bénéficiaires de l’aide d’urgence
+conformément à l’art. 82 LAsi
+................................................................................................... Art. 92d
+
+Section 2 Formes particulières d’assurance
+Assurance avec franchise à option
+a. Franchises à option .................................................................. Art. 93
+b. Adhésion et sortie, changement de franchise .......................... Art. 94
+c. Primes ...................................................................................... Art. 95
+Assurance avec bonus
+a. Principe .................................................................................... Art. 96
+b. Adhésion et sortie .................................................................... Art. 97
+c. Primes ...................................................................................... Art. 98
+Assurances impliquant un choix limité des fournisseurs de
+prestations
+a. Principe .................................................................................... Art. 99
+b. Adhésion et sortie .................................................................. Art. 100
+c. Primes .................................................................................... Art. 101
+Formes particulières d’assurance pour les assurés résidant
+dans un État membre de la Communauté européenne, en
+Islande ou en Norvège ............................................................. Art. 101a
+
+Section 3 Indemnisation de tiers
+................................................................................................... Art. 102
+
+Chapitre 3 Participation aux coûts
+Franchise et quote-part .............................................................. Art. 103
+Contribution aux frais de séjour hospitalier............................... Art. 104
+Participation augmentée, réduite ou supprimée ....................... Art. 104a
+
+106
+
+Assurance-maladie. O
+
+832.102
+
+Participation aux coûts en cas de maternité ................................Art. 105
+
+Chapitre 3a Non-paiement des primes et des
+participations aux coûts
+Intérêts moratoires ....................................................................Art. 105a
+Procédure de sommation ..........................................................Art. 105b
+Exclusion de la compensation .................................................. Art. 105c
+Communication de l’autorité cantonale compétente ................Art. 105d
+Annonces relatives aux poursuites ........................................... Art. 105e
+Annonces relatives aux actes de défaut de biens ...................... Art. 105f
+Données personnelles ...............................................................Art. 105g
+Échange de données .................................................................Art. 105h
+Titres considérés comme équivalents à un acte de défaut
+de biens ..................................................................................... Art. 105i
+Organe de contrôle ................................................................... Art. 105j
+Versements des cantons aux assureurs ..................................... Art. 105k
+Changement d’assureur en cas de retard de paiement .............. Art. 105l
+Assurés résidant dans un État membre de l’Union
+européenne, en Islande ou en Norvège .................................... Art. 105m
+
+Chapitre 4 Réduction des primes par les cantons
+Section 1 Ayants droit à une réduction des primes
+Réduction des primes par les cantons en faveur des assurés
+au bénéfice d’une autorisation de séjour valable au moins
+trois mois ....................................................................................Art. 106
+Réduction des primes par les cantons en faveur des assurés
+qui résident dans un État membre de l’Union européenne,
+en Islande ou en Norvège .........................................................Art. 106a
+
+Section 2 Exécution de la réduction des primes
+Annonces effectuées par le canton ...........................................Art. 106b
+Tâches de l’assureur ................................................................. Art. 106c
+Échange des données ................................................................Art. 106d
+Coûts ......................................................................................... Art. 106e
+
+Partie 2 Assurance facultative d’indemnités
+journalières
+Abrogés ............................................................................ Art. 107 et 108
+Paiement des primes, intérêts moratoires et intérêts
+rémunératoires ..........................................................................Art. 108a
+Adhésion .....................................................................................Art. 109
+
+107
+
+832.102
+
+Assurance en cas de maladie et d’accidents
+
+Partie 3 Règles de coordination
+Titre 1 Coordination des prestations
+Chapitre 1 Relations avec les autres assurances sociales
+Section 1 Délimitation de l’obligation d’allouer les
+prestations
+Principe ...................................................................................... Art. 110
+Déclaration d’accident ............................................................... Art. 111
+
+Section 2 Obligation d’avancer les prestations
+En relation avec l’assurance-accidents et l’assurance
+militaire ...................................................................................... Art. 112
+En relation avec l’assurance-invalidité ...................................... Art. 113
+Obligation d’informer ................................................................ Art. 114
+Abrogé........................................................................................ Art. 115
+Tarifs différents ......................................................................... Art. 116
+
+Section 3 Remboursement de prestations d’autres
+assureurs sociaux
+Principe ...................................................................................... Art. 117
+Conséquences pour les assurés .................................................. Art. 118
+Tarifs différents ......................................................................... Art. 119
+
+Section 4 Devoir d’information des assureurs
+Information mutuelle ................................................................. Art. 120
+Abrogé........................................................................................ Art. 121
+
+Chapitre 2 Surindemnisation
+Abrogé........................................................................................ Art. 122
+
+Titre 2 ...
+Abrogés .............................................................................Art. 123 à 126
+
+Partie 4 Décision, frais de communication et de
+publication des données
+Décision ..................................................................................... Art. 127
+Abrogés ........................................................................... Art. 128 et 129
+Frais de communication et de publication de données .............. Art. 130
+
+Partie 5 Dispositions finales
+Titre 1 Dispositions transitoires
+Abrogé........................................................................................ Art. 131
+108
+
+Assurance-maladie. O
+
+832.102
+
+Rapports d’assurance existants ...................................................Art. 132
+Abrogé ........................................................................................Art. 133
+Fournisseurs de prestations.........................................................Art. 134
+Garantie de la qualité ..................................................................Art. 135
+....................................................................................................Art. 136
+
+Titre 2 Entrée en vigueur
+....................................................................................................Art. 137
+
+Dispositions finales de la modification
+du 17 septembre 1997 ............................................................ Abrogées
+Dispositions finales de la modification
+du 23 février 2000 ................................................................. Abrogées
+Disposition finale de la modification
+du 2 octobre 2000 .................................................................................
+Dispositions finales de la modification
+du 22 mai 2002 ...................................................................... Abrogées
+Disposition transitoire de la modification
+du 26 juin 2002 .....................................................................................
+Dispositions finales de la modification
+du 6 juin 2003 ........................................................................ Abrogées
+Dispositions finales de la modification
+du 26 mai 2004 .....................................................................................
+Dispositions finales de la modification
+du 3 décembre 2004..............................................................................
+Disposition finale de la modification
+du 9 novembre 2005 .............................................................. Abrogées
+Dispositions finales de la modification
+du 26 avril 2006 ....................................................................................
+Dispositions finales de la modification
+du 27 juin 2007 .....................................................................................
+Disposition transitoire relative à la modification
+du 22 août 2007 ....................................................................................
+Dispositions finales de la modification
+du 22 octobre 2008 ...............................................................................
+Disposition finale de la modification
+du 13 mars 2009 ...................................................................................
+
+109
+
+832.102
+
+Assurance en cas de maladie et d’accidents
+
+Disposition transitoire de la modification
+du 24 juin 2009 .....................................................................................
+Dispositions transitoires de la modification
+du 1er juillet 2009 ..................................................................................
+Dispositions transitoires de la modification
+du 3 décembre 2010 ..............................................................................
+Dispositions transitoires de la modification
+du 22 juin 2011 .....................................................................................
+Disposition transitoire de la modification
+du 6 juillet 2011 ....................................................................................
+Disposition transitoire de la modification
+du 2 novembre 2011 .............................................................................
+Disposition transitoire de la modification
+du 4 juillet 2012 ....................................................................................
+Disposition transitoire de la modification
+du 8 mai 2013 .......................................................................................
+Disposition transitoire de la modification
+du 29 novembre 2013 ...........................................................................
+Dispositions transitoires de la modification
+du 29 avril 2015 ....................................................................................
+Disposition transitoire de la modification
+du 9 décembre 2016 ..............................................................................
+Dispositions transitoires de la modification
+du 1er février 2017 .................................................................................
+Dispositions transitoires de la modification
+du 5 avril 2017 ......................................................................................
+
+110
