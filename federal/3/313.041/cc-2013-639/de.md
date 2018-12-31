@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/639"
 title: "Verordnung vom 20. September 2013 über das Informationssystem für Strafsachen des Bundesamts für Zoll und Grenzsicherheit (IStrV-BAZG)"
 short: "IStrV-BAZG"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/639/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-639-20170101-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/639/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-639-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Eidgenössischen Zollverwaltung
 313.041
 
 (IStrV-EZV)
-vom 20. September 2013 (Stand am 1. Januar 2017)
+vom 20. September 2013 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 110 Absatz 3, 112 Absatz 5 und 130 des Zollgesetzes
@@ -109,9 +109,7 @@ die zielgerichtete Ausgestaltung von Zollüberwachungen und Zollprüfungen;
 
 e.
 
-die Zusammenfassung, Visualisierung und statistische Auswertung von
-Informationen im Zusammenhang mit Strafverfahren und Rechts- und
-Amtshilfeverfahren.
+die Zusammenfassung, Visualisierung und statistische Auswertung von Informationen im Zusammenhang mit Strafverfahren und Rechts- und Amtshilfeverfahren.
 
 Art. 5
 
@@ -123,8 +121,7 @@ Das Informationssystem enthält Angaben über:
 
 a.
 
-natürliche Personen (Name, Vornamen, Adresse, Wohnort, Staatsangehörigkeit, Ledigname, Aliasnamen, Geburtsdatum, Geburtsort, Heimatort,
-Geschlecht, Zivilstand, Beruf, Sprache, Signalement, Konfession, Name und
+natürliche Personen (Name, Vornamen, Adresse, Wohnort, Staatsangehörigkeit, Ledigname, Aliasnamen, Geburtsdatum, Geburtsort, Heimatort, Geschlecht, Zivilstand, Beruf, Sprache, Signalement, Konfession, Name und
 Vornamen der Mutter und des Vaters, Name und Vornamen der Ehegattin
 oder des Ehegatten, Name und Vornamen der eingetragenen Partnerin oder
 des eingetragenen Partners, Telefon-, Mobiltelefon- und Telefax-Nummern,
@@ -133,8 +130,7 @@ E-Mail-Adressen, Bankverbindungen, Internet-Adressen, Ausweise);
 b.
 
 juristische Personen und Personenvereinigungen (Name, Firma, Rechtsform,
-Adresse, Sitz, Staat, Vertreter oder Organe, Telefon-, Mobiltelefon- und
-Telefax-Nummern, E-Mail-Adressen, Bankverbindungen, Internet-Adressen,
+Adresse, Sitz, Staat, Vertreter oder Organe, Telefon-, Mobiltelefon- und Telefax-Nummern, E-Mail-Adressen, Bankverbindungen, Internet-Adressen,
 Unternehmensidentifikationsnummer);
 
 c.
@@ -211,8 +207,8 @@ Datenbearbeitung in einem externen Analysesystem
 1 Daten aus dem Informationssystem dürfen in ein externes Analysesystem überge-
 
 führt und dort zur Durchführung eines Analyseauftrags bearbeitet werden. Ein
-solcher Auftrag darf nur von dafür eigens ermächtigten Spezialistinnen und Spezialisten der Sektionen Zollfahndung, des Kommandos Grenzwachtkorps, der Sektion
-Risikoanalyse oder der Abteilung Strafsachen der OZD ausgeführt werden.
+solcher Auftrag darf nur von dafür eigens ermächtigten Spezialistinnen und Spezialisten der Hauptabteilung Zollfahndung, des Kommandos Grenzwachtkorps oder der
+Sektion Risikoanalyse ausgeführt werden.6
 2 Für Datenüberführungen, die über den blossen Zweck der Visualisierung hinaus-
 
 gehen, ist die Zustimmung der Datenschutzberaterin oder des Datenschutzberaters
@@ -224,9 +220,13 @@ Artikel 16 und 17 aufzubewahren und zu vernichten.
 
 5
 
+6
+
 Fassung gemäss Ziff. I 1 der V vom 23. Nov. 2016 über die gegenseitige Wahrnehmung
 von Aufgaben durch Polizeiverbindungsleute und Verbindungsleute der Eidgenössischen
 Zollverwaltung, in Kraft seit 1. Jan. 2017 (AS 2016 4525).
+Fassung gemäss Anhang Ziff. 1 der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4671).
 
 3
 
@@ -239,7 +239,7 @@ Datenaustausch mit anderen Informationssystemen
 
 Der automatisierte Austausch von Daten mit den Informationssystemen Finanzen
 und Rechnungswesen nach Anhang A 2 der Datenbearbeitungsverordnung für die
-EZV vom 4. April 20076 ist zulässig.
+EZV vom 4. April 20077 ist zulässig.
 Art. 9
 
 Statistik
@@ -257,9 +257,9 @@ Zollstellen
 Daten eines Dossiers, welches sie selber eröffnet haben, bearbeiten, solange sie
 dafür zuständig sind.
 2 Ist die Zuständigkeit zur Bearbeitung des Dossiers auf eine übergeordnete Stelle
-übergegangen, dürfen sie zur Feststellung und Verfolgung von Straftaten im
-Zuständigkeitsbereich der EZV (Art. 4 Bst. a) die Daten nach Artikel 5 Buchstaben a, b, d–f, j und m anhand der Personalien (Name, Name und Vorname, Name
-und Geburtsdatum, oder Name und Vorname und Geburtsdatum), anhand des Kontrollschilds oder anhand der Dossiernummer abfragen.
+übergegangen, dürfen sie zur Feststellung und Verfolgung von Straftaten im Zuständigkeitsbereich der EZV (Art. 4 Bst. a) die Daten nach Artikel 5 Buchstaben a, b, d–
+f, j und m anhand der Personalien (Name, Name und Vorname, Name und Geburtsdatum, oder Name und Vorname und Geburtsdatum), anhand des Kontrollschilds
+oder anhand der Dossiernummer abfragen.
 3 In Dossiers, die sie nicht selber eröffnet haben, dürfen die Zollstellen zur Feststel-
 
 lung und Verfolgung von Straftaten im Zuständigkeitsbereich der EZV (Art. 4
@@ -268,7 +268,7 @@ Bst. a) die Daten nach Artikel 5 Buchstaben a, b, d–f und m anhand der Persona
 und Geburtsdatum) oder anhand des Kontrollschilds abfragen.
 4 Abfragen durch Zollstellen sind längstens möglich:
 
-6
+7
 
 4
 
@@ -291,14 +291,13 @@ SR 631.061
 
 Informationssystem für Strafsachen der EZV. V
 
-Art. 11
+Art. 118
 
 313.041
 
-Sektionen Zollfahndung und Abteilung Strafsachen der OZD
+Hauptabteilung Zollfahndung
 
-Die Sektionen Zollfahndung der Zollkreise und die Abteilung Strafsachen der OZD
-dürfen alle Daten abfragen und bearbeiten.
+Die Hauptabteilung Zollfahndung darf alle Daten abfragen und bearbeiten.
 Art. 12
 
 Unterstützungs-, Kontroll- und Wartungsdienste
@@ -308,8 +307,8 @@ Unterstützungs-, Kontroll- und Wartungsdienste
 system.
 2 Der Unterstützungs- und Kontrolldienst und die verwaltungsinternen Dienste oder
 
-Personen, denen die Überprüfung der Einhaltung der Datenschutzvorschriften
-obliegt, dürfen alle Daten im Informationssystem bearbeiten, soweit dies zur Erfüllung ihrer Unterstützungs- oder Kontrollaufgaben erforderlich ist.
+Personen, denen die Überprüfung der Einhaltung der Datenschutzvorschriften obliegt, dürfen alle Daten im Informationssystem bearbeiten, soweit dies zur Erfüllung
+ihrer Unterstützungs- oder Kontrollaufgaben erforderlich ist.
 3 Die mit Wartungsaufgaben betrauten Personen des BIT dürfen Daten im Informa-
 
 tionssystem nur bearbeiten, soweit:
@@ -331,7 +330,7 @@ und m anhand der Personalien (Name, Name und Vorname, Name und Geburtsdatum, ode
 Buchstaben a und b erforderlich ist.
 2 Absatz 1 gilt auch für die Polizeiverbindungsleute von fedpol, wenn sie im Aus-
 
-land Aufgaben von Verbindungsleuten der EZV wahrnehmen.7
+land Aufgaben von Verbindungsleuten der EZV wahrnehmen.9
 
 5. Abschnitt: Datenschutz und Datensicherheit
 Art. 14
@@ -340,17 +339,20 @@ Rechte der betroffenen Personen
 
 1 Die Rechte der betroffenen Personen, insbesondere das Recht auf Auskunft, auf
 
-Berichtigung und auf Vernichtung der Daten, richten sich bei nicht hängigen Strafverfahren nach dem Bundesgesetz vom 19. Juni 19928 über den Datenschutz und
+Berichtigung und auf Vernichtung der Daten, richten sich bei nicht hängigen Strafverfahren nach dem Bundesgesetz vom 19. Juni 199210 über den Datenschutz und
 nach dem VStrR.
 2 Bei
 
 hängigen Strafverfahren richten sich diese Rechte nach Artikel 36 VStrR
 betreffend das Akteneinsichtsrecht.
 
-7
-
 8
+9
 
+10
+
+Fassung gemäss Anhang Ziff. 1 der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4671).
 Eingefügt durch Ziff. I 1 der V vom 23. Nov. 2016 über die gegenseitige Wahrnehmung
 von Aufgaben durch Polizeiverbindungsleute und Verbindungsleute der Eidgenössischen
 Zollverwaltung, in Kraft seit 1. Jan. 2017 (AS 2016 4525).
@@ -364,7 +366,7 @@ Verwaltungsstrafrecht
 
 3 Bei Amtshilfeersuchen richten sich diese Rechte nach den Bestimmungen des
 
-Verwaltungsverfahrensgesetzes vom 20. Dezember 19689, bei Rechtshilfeersuchen
+Verwaltungsverfahrensgesetzes vom 20. Dezember 196811, bei Rechtshilfeersuchen
 nach denjenigen des Rechtshilfegesetzes vom 20. März 1981.
 Art. 15
 
@@ -419,15 +421,15 @@ Archivierung und Vernichtung der Daten
 
 1 Die Ablieferung von Daten aus dem Informationssystem ans Bundesarchiv richtet
 
-sich nach den Bestimmungen des Archivierungsgesetzes vom 26. Juni 199810.
+sich nach den Bestimmungen des Archivierungsgesetzes vom 26. Juni 199812.
 2 Die Daten werden nach Ablieferung ans Bundesarchiv vernichtet. Daten, die nicht
 
 ans Bundesarchiv übergeben werden, werden nach Ablauf der Aufbewahrungsfrist
 vernichtet.
 3 Die Datenübergabe ans Bundesarchiv kann in elektronischer Form erfolgen.
 
-9
-10
+11
+12
 
 6
 
@@ -442,9 +444,9 @@ Art. 18
 
 Datensicherheit
 
-1 Für die Gewährleistung der Datensicherheit gelten die Artikel 20 und 21 VDSG11
+1 Für die Gewährleistung der Datensicherheit gelten die Artikel 20 und 21 VDSG13
 
-und die Bestimmungen der Bundesinformatikverordnung vom 9. Dezember 201112.
+und die Bestimmungen der Bundesinformatikverordnung vom 9. Dezember 201114.
 2 Die Daten, Programme und dazugehörige Dokumentationen sind gegen unbefugtes
 
 Bearbeiten sowie gegen Zerstörung und Entwendung zu schützen. Sie müssen wieder hergestellt werden können.
@@ -461,7 +463,7 @@ Art. 19
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 6. März 200013 über das Informationssystem der Eidgenössischen Zollverwaltung für Strafsachen wird aufgehoben.
+Die Verordnung vom 6. März 200015 über das Informationssystem der Eidgenössischen Zollverwaltung für Strafsachen wird aufgehoben.
 Art. 20
 
 Übergangsbestimmung
@@ -482,9 +484,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. November 2013 in Kraft.
 
-11
-12
 13
+14
+15
 
 SR 235.11
 SR 172.010.58
