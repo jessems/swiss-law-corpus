@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "820.21"
 title: "Reglement über die sozialmedizinischen Leistungen"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/820.21/versions/5791/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/820.21/versions/5792/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6682"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die sozialmedizinischen Leistungen
 
 (SmLR)
 
-vom 23.01.2018 (Fassung in Kraft getreten am 01.01.2018)
+vom 23.01.2018 (Fassung in Kraft getreten am 01.01.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -217,9 +217,11 @@ beschliesst:
 
 <sup>2</sup> Die Kosten der zu Hause erteilten Pflegeleistungen werden in der Ausführungsgesetzgebung über die Neuordnung der Pflegefinanzierung festgelegt.
 
-###### Art. 25 Pflege und Betreuung in den Pflegeheimen (Art. 14 Abs. 2 Bst. a und b und Abs. 3 SmLG)[^1]
+###### Art. 25 Pflege und Betreuung in den Pflegeheimen (Art. 14 Abs. 2 Bst. a und b und Abs. 3 SmLG
 
 <sup>1</sup> Als Pflege- und Betreuungskosten gelten die Personalkosten entsprechend der vom Staatsrat festgelegten Dotation und die weiteren, von der Direktion festgelegten Pflegekosten.
+
+<sup>2</sup> Der Pflege- und Betreuungspreis wird auf der Grundlage der Budgets der Pflegeheime pauschal festgelegt.
 
 <sup>3</sup> Die Differenz zwischen dem in Rechnung gestellten Preis und den subventionierten Pflege- und Betreuungskosten ist Gegenstand einer jährlichen Schlussabrechnung.
 
@@ -402,11 +404,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 23.01.2018 | Erlass | Grunderlass | 01.01.2018 | 2018_006 |
+| 23.01.2018 | Art. 25 Abs. 2 | eingefügt | 01.01.2019 | 2018_006 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 23.01.2018 | 01.01.2018 | 2018_006 |
-
-[^1]: Inkrafttreten des Art. 25 Abs. 2: 1. Januar 2019 (siehe Art. 46).
+| Art. 25 Abs. 2 | eingefügt | 23.01.2018 | 01.01.2019 | 2018_006 |
