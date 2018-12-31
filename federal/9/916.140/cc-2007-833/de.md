@@ -4,16 +4,18 @@ sr: "916.140"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/833"
 title: "Verordnung vom 14. November 2007 über den Rebbau und die Einfuhr von Wein (Weinverordnung)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20180101-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-916.140
 Verordnung
 über den Rebbau und die Einfuhr von Wein
+
+916.140
+
 (Weinverordnung)
-vom 14. November 2007 (Stand am 1. Januar 2018)
+vom 14. November 2007 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 60 Absatz 4, 63 Absätze 2, 4 und 5, 64 Absätze 1, 2 und 4,
@@ -33,9 +35,9 @@ Rebfläche
 1 Als Rebfläche gilt eine zusammenhängend mit Reben bepflanzte und einheitlich
 
 bewirtschaftete Fläche.
+2 Als zusammenhängend bepflanzt gilt die Fläche, wenn der Standraum des einzel-
 
-2 Als zusammenhängend bepflanzt gilt die Fläche, wenn der Standraum des einzelnen Rebstocks höchstens 3 m2 beträgt; in besonderen Fällen, wie bei starken Hanglagen oder speziellen Erziehungsformen, kann der Kanton einen grösseren Standraum vorsehen.
-
+nen Rebstocks höchstens 3 m2 beträgt; in besonderen Fällen, wie bei starken Hanglagen oder speziellen Erziehungsformen, kann der Kanton einen grösseren Standraum vorsehen.
 Art. 2
 
 Neuanpflanzung
@@ -47,6 +49,14 @@ zehn Jahre nicht als Rebfläche bewirtschaftet wurde.
 
 deren Eignung für den Weinbau nachgewiesen wird. Dabei sind insbesondere zu
 berücksichtigen:5
+a.
+
+die Höhenlage;
+
+b.
+
+die Hangneigung und -richtung;
+
 AS 2007 6267
 1
 SR 910.1
@@ -67,14 +77,6 @@ Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 
 Landwirtschaftliche Produktion
 
-a.
-
-die Höhenlage;
-
-b.
-
-die Hangneigung und -richtung;
-
 c.
 
 das Lokalklima;
@@ -94,12 +96,10 @@ die naturschützerische Bedeutung der Fläche.
 3 Der Kanton kann für Neuanpflanzungen, die nicht der Weinerzeugung dienen, die
 
 Bewilligungspflicht durch die Meldepflicht ersetzen.
-
 4 Für einmalige Neuanpflanzungen auf einer Fläche von höchstens 400 m2, deren
 
 Produkte ausschliesslich dem Eigengebrauch der Bewirtschafterin bzw. des Bewirtschafters dienen, ist keine Bewilligung erforderlich, sofern die Bewirtschafterin
 bzw. der Bewirtschafter keine anderen Reben besitzt oder bewirtschaftet. Der Kanton kann jedoch eine kleinere Fläche festlegen und die Meldepflicht vorschreiben.
-
 5 Der Kanton regelt das Bewilligungs- und das Meldeverfahren. Er sieht für das
 
 Bewilligungsverfahren vor, dass die kantonalen Fachstellen für Natur- und Landschaftsschutz angehört werden.
@@ -126,7 +126,6 @@ Rebbaukataster nicht mehr zutreffen.
 2 Die Meldung über die Erneuerung einer Rebfläche muss die Angaben enthalten,
 
 die für den Eintrag im Rebbaukataster erforderlich sind.
-
 3 Erneuerungen von Rebflächen von höchstens 400 m2, deren Produkte ausschliess-
 
 lich dem privaten Eigengebrauch der Bewirtschafterin bzw. des Bewirtschafters
@@ -155,10 +154,6 @@ c.
 
 die Parzellennummer;
 
-916.140
-
-Weinverordnung
-
 d.
 
 die Rebfläche in m2;
@@ -166,6 +161,10 @@ die Rebfläche in m2;
 e.
 
 die Rebsorten und deren Flächenanteile;
+
+916.140
+
+Weinverordnung
 
 f.
 
@@ -176,7 +175,9 @@ g.
 gegebenenfalls den Ausschluss der Rebfläche von der Weinerzeugung.
 
 2 Die Kantone können weitere Daten erheben.
-3 Sie können auf das Erfassen von Rebflächen, die gemäss Artikel 2 Absatz 4 gepflanzt wurden, verzichten.
+3 Sie können auf das Erfassen von Rebflächen, die gemäss Artikel 2 Absatz 4 ge-
+
+pflanzt wurden, verzichten.
 4 Der Rebbaukataster ist jährlich nachzuführen.
 
 Art. 5
@@ -210,10 +211,10 @@ Widerrechtlich gepflanzte Reben
 
 1 Der Kanton verfügt die Beseitigung widerrechtlich angepflanzter Reben.
 2 Die Bewirtschafterin bzw. der Bewirtschafter oder die Grundeigentümerin bzw.
+
 der Grundeigentümer muss die Reben innerhalb von zwölf Monaten nach Erhalt der
 kantonalen Verfügung beseitigen. Nach unbenutztem Ablauf dieser Frist beseitigt
 der Kanton die Reben auf Kosten des Fehlbaren.
-
 Art. 7
 
 Aufnahme in das Rebsortenverzeichnis
@@ -250,6 +251,7 @@ Ausdruck gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 Landwirtschaftliche Produktion
 
 2 Für Rebsorten, die der Weinerzeugung dienen, werden zusätzlich die sensorischen
+
 Eigenschaften der daraus hergestellten Weine geprüft.
 3 Das BLW erlässt die Ausführungsbestimmungen.
 
@@ -265,11 +267,11 @@ Weinspezifische Begriffe
 
 zeichnung und Aufmachung eines Weines mit Ursprung in der Schweiz nur im
 Sinne ihrer Begriffsbestimmung verwendet werden.
+2 Sie
 
-2 Sie sind gegen jede Anmassung, Nachahmung, Anspielung und Übersetzung
+sind gegen jede Anmassung, Nachahmung, Anspielung und Übersetzung
 geschützt, selbst wenn der geschützte spezifische Begriff in Verbindung mit einem
 Ausdruck wie «Art», «Typ», «Fasson», «Nachahmung», «Methode» oder dergleichen verwendet wird.
-
 Art. 20
 
 Weinbaugebiete
@@ -285,7 +287,13 @@ Schwyz, Zug, Luzern, Obwalden, Nidwalden, Appenzell Ausserrhoden und
 Appenzell Innerrhoden, Uri, Graubünden mit Ausnahme des Misox und
 Bern mit Ausnahme der Bielerseeregion;
 c.9 die Region italienische Schweiz mit dem Kanton Tessin und dem Misox.
+Art. 21
 
+Weine mit kontrollierter Ursprungsbezeichnung
+
+1 Weine mit kontrollierter Ursprungsbezeichnung (KUB/AOC) sind Weine, die mit
+
+dem Namen eines Kantons oder eines geografischen Gebiets eines Kantons bezeichnet sind.
 7
 8
 9
@@ -299,17 +307,9 @@ Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Aug. 2010
 Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Aug. 2010
 (AS 2010 733).
 
-916.140
-
 Weinverordnung
 
-Art. 21
-
-Weine mit kontrollierter Ursprungsbezeichnung
-
-1 Weine mit kontrollierter Ursprungsbezeichnung (KUB/AOC) sind Weine, die mit
-
-dem Namen eines Kantons oder eines geografischen Gebiets eines Kantons bezeichnet sind.
+916.140
 
 2 Die Kantone legen die Anforderungen an die kontrollierten Ursprungsbezeichnun-
 
@@ -356,8 +356,8 @@ b.
 wenn die gemeinsame kontrollierte Ursprungsbezeichnung denselben Anforderungen unterliegt.
 
 3bis Das Produktionsgebiet der Trauben kann auf das benachbarte Grenzgebiet der
-
 Schweiz ausgedehnt werden, vorausgesetzt:
+
 a.
 
 ein internationales Abkommen sieht dies vor;
@@ -420,7 +420,6 @@ Region italienische Schweiz
 6 Die von den Kantonen festgelegten Höchsterträge pro Flächeneinheit dürfen die
 
 folgenden Werte nicht überschreiten:
-
 weisse Gewächse
 kg/m2
 
@@ -459,14 +458,13 @@ Die Trauben werden im geografischen Gebiet geerntet, das den Wein bezeichnet.
 
 b.13 Der erforderliche natürliche Mindestzuckergehalt beträgt 14,4 °Brix für
 weisse Gewächse und 15,2 °Brix für rote Gewächse.
-Der Flächenertrag ist für weisse Gewächse auf 1,8 kg/m2 und für rote Gewächse auf 1,6 kg/m2 begrenzt.
-
 c.
 
-2 Die Rebflächen, welche die Bewirtschafterin oder der Bewirtschafter zur Produk-
+Der Flächenertrag ist für weisse Gewächse auf 1,8 kg/m2 und für rote Gewächse auf 1,6 kg/m2 begrenzt.
 
-tion von Landwein nutzen will, muss sie oder er dem Kanton bis spätestens zum
+2 Die Rebflächen, welche die Bewirtschafterin oder der Bewirtschafter zur Produktion von Landwein nutzen will, muss sie oder er dem Kanton bis spätestens zum
 31. Juli des Erntejahres melden.14
+
 Art. 23
 
 Landweine mit eigener traditioneller Bezeichnung
@@ -513,10 +511,9 @@ Tafelweine
 
 erforderlicher natürlicher Mindestzuckergehalt 13,6 °Brix für weisse Gewächse und
 14,4 °Brix für rote Gewächse beträgt.
-2 Die Rebflächen, welche die Bewirtschafterin oder der Bewirtschafter zur Produk-
-
-tion von Tafelwein nutzen will, muss sie oder er dem Kanton bis spätestens zum
+2 Die Rebflächen, welche die Bewirtschafterin oder der Bewirtschafter zur Produktion von Tafelwein nutzen will, muss sie oder er dem Kanton bis spätestens zum
 31. Juli des Erntejahres melden.
+
 Art. 24a17
 
 Grenzübergreifende Produktionszone
@@ -594,7 +591,6 @@ Verzeichnis der kontrollierten Ursprungsbezeichnungen
 1 Das BLW führt und veröffentlicht ein schweizerisches Verzeichnis der kontrollier-
 
 ten Ursprungsbezeichnungen nach Artikel 21.
-
 2 Die Kantone übermitteln dem BLW ihr Verzeichnis der von ihnen geregelten
 
 kontrollierten Ursprungsbezeichnungen und die Fundstellen der einschlägigen
@@ -620,13 +616,11 @@ der Anforderungen an einen Wein mit kontrollierter Ursprungsbezeichnung bzw. an
 einen Landwein nicht entsprechen, werden in die tiefere Klasse eingeteilt, sofern sie
 alle diesbezüglichen Anforderungen erfüllen. Die Bezeichnung der deklassierten
 Traubenposten, Traubenmoste oder Weine wird entsprechend angepasst.
-
 2 Traubenposten und Traubenmoste, welche die Anforderungen an einen Tafelwein
 
 nicht erfüllen, dürfen weder zu Wein verarbeitet noch als solcher vermarktet werden.
 Ein Tafelwein, der nicht die entsprechenden Anforderungen erfüllt, kann nicht als
 solcher vermarktet werden.
-
 19
 
 8
@@ -638,8 +632,134 @@ Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 
 Weinverordnung
 
+3a. Abschnitt:20
+Begriffsbestimmungen und Anforderungen an Schweizer Wein
+Art. 27a
+
+Gewinnung von Weisswein, Rotwein und Roséwein
+
+1 Schweizer Weisswein ist Wein aus weissen Trauben oder aus vollständig süss
+
+gekelterten blauen Trauben.
+2 Schweizer
+
+Rotwein und Schweizer Roséwein sind ausschliesslich aus blauen
+Trauben gewonnene Weine, die mehr oder weniger lang an der Maische vergoren
+werden, bevor sie abgepresst werden. Vorbehalten bleibt Artikel 27d Absatz 6.
+Art. 27b
+
+Alkoholgehalt
+
+Bei Schweizer Wein, der ohne Anreicherungsprozess gewonnen wird, darf der
+Gesamtalkoholgehalt 15 Volumenprozent übersteigen.
+Art. 27c
+
+Süssung von Schweizer Wein mit kontrollierter
+Ursprungsbezeichnung
+
+Die Süssung von Schweizer Wein mit kontrollierter Ursprungsbezeichnung
+(KUB/AOC) ist verboten. Die Kantone können die Süssung von Wein mit
+KUB/AOC zulassen, wenn die Bedingungen nach Anlage 11 zu Anhang 9 der
+Verordnung des EDI vom 16. Dezember 201621 über Getränke erfüllt sind.
+Art. 27d
+
+Verschnitt und Assemblage
+
+1 Verschnitt ist das Mischen von Trauben, Traubenmost oder Wein verschiedenen
+
+Ursprungs oder verschiedener Herkunft.
+2 Assemblage ist das Mischen von Trauben, Traubenmost oder Wein gleichen Ur-
+
+sprungs oder gleicher Herkunft.
+3 Nicht als Verschnitt oder Assemblage gilt:
+
+a.
+
+die Anreicherung;
+
+b.
+
+die Süssung;
+
+c.
+
+bei Schaumwein die Beigabe einer Versanddosage oder einer Fülldosage.
+
+4 Schweizer Wein darf nicht mit ausländischem Wein verschnitten werden.
+5 Er darf nur mit Schweizer Wein verschnitten werden, wenn die folgenden Vor-
+
+schriften eingehalten sind:
+a.
+
+20
+21
+
+Wein mit kontrollierter Ursprungsbezeichnung (KUB/AOC) darf insgesamt
+bis höchstens 10 Prozent mit Wein gleicher Farbe verschnitten werden;
+
+Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4195).
+SR 817.022.12
+
+9
+
+916.140
+b.
+
+Landwirtschaftliche Produktion
+
+Landwein darf insgesamt bis höchstens 15 Prozent mit Wein gleicher Farbe
+verschnitten werden.
+
+6 Schweizer Roséwein mit kontrollierter Ursprungsbezeichnung (KUB/AOC) darf
+
+insgesamt bis höchstens 10 Prozent mit Schweizer Weisswein verschnitten werden,
+wenn die anwendbaren kantonalen Bestimmungen dies zulassen. Die Bestimmungen
+von Anhang 1 bleiben vorbehalten.
+7 Die Einschränkungen nach Absatz 6 gelten nicht für die Erzeugung von Cuvées,
+
+die für die Herstellung von Schweizer Schaum- und Perlwein bestimmt sind.
+Art. 27e
+
+Sachbezeichnung
+
+1 Bei Schweizer Wein muss anstelle der Sachbezeichnung «Wein» die Bezeichnung
+
+der Klasse verwendet werden, der er gemäss Artikel 63 Absatz 1 des Landwirtschaftsgesetzes vom 29. April 1998 angehört.
+2 Auf der Etikette von Schweizer Wein der Klasse «Wein mit kontrollierter Ur-
+
+sprungsbezeichnung» muss zusätzlich der jeweilige geografische Ursprung angegeben werden.
+3 Auf der Etikette von Schweizer Wein der Klasse «Landwein» muss zusätzlich die
+
+jeweilige Herkunftsangabe aufgeführt werden.
+4 Auf der Etikette von Schweizer Wein der Klasse «Tafelwein» muss zusätzlich
+
+«Schweizer» angegeben werden. Zusätzliche Angaben, wie Angaben über Ursprung,
+Herkunft, Weinsorte oder Jahrgang, sind verboten.
+5 Die Absätze 1–4 gelten auch für Schweizer Likörwein.
+
+3b. Abschnitt:22
+Bestimmungen über Schweizer und ausländische Weine, Schaumweine
+und Likörweine
+Art. 27f
+Schweizer und ausländische Weine, Schaumweine und Likörweine müssen bezüglich der Begriffe, der önologischen Verfahren und Behandlungen sowie der Kennzeichnung die Artikel 69–76 und 84–86 der Verordnung des EDI vom 16. Dezember
+201623 über Getränke einhalten.
+
+22
+23
+
+10
+
+Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4195).
+SR 817.022.12
+
+916.140
+
+Weinverordnung
+
 4. Abschnitt: Weinlesekontrolle
-Art. 2820
+Art. 2824
 
 Gegenstand und Grundsatz
 
@@ -650,7 +770,7 @@ von Pflanzungen nach Artikel 2 Absatz 4 stammen.
 2 Die Weinlesekontrolle erfolgt nach dem Grundsatz der Eigenkontrolle durch die
 
 Einkellerin oder den Einkellerer nach Artikel 29 und der Überwachung der Eigenkontrolle durch den Kanton auf der Grundlage einer Risikoanalyse nach den Artikeln 30 und 30a.
-Art. 2921
+Art. 2925
 
 Pflichten der Einkellerinnen und Einkellerer
 
@@ -673,7 +793,7 @@ d.
 
 die Traubenmenge in kg:
 1. bei zugekauften Traubenposten: gewogen,
-2. bei eigenen Traubenposten von Betrieben nach Artikel 35 Absatz 3: geschätzt oder gewogen;
+2.26 bei eigenen Traubenposten von Betrieben nach Artikel 35 Absatz 3: geschätzt oder gewogen, es sei denn, der Kanton schreibt das Wägen vor;
 
 e.
 
@@ -690,24 +810,28 @@ den Namen der geografischen Einheit, wenn sie kleiner als jene gemäss dem
 Traubenpass nach Artikel 24b ist und der Name der Einheit für die Bezeichnung des Weins verwendet wird.
 
 2 Als Einkellerin oder Einkellerer gilt, wer Trauben annimmt und presst.
-3 Die Bewirtschafterinnen und Bewirtschafter haben der Einkellerin oder dem Einkellerer die Angaben nach Absatz 1 Buchstaben a–c und g mitzuteilen.
+3 Die Bewirtschafterinnen und Bewirtschafter haben der Einkellerin oder dem Ein-
+
+kellerer die Angaben nach Absatz 1 Buchstaben a–c und g mitzuteilen.
 4 Die Einkellerin oder der Einkellerer:
 
 a.
 
-20
-21
+24
+25
+26
 
 teilt die einzelnen Traubenposten anhand des dazugehörigen Traubenpasses
 und der Angaben nach Absatz 1 oder aufgrund allfälliger vom Kanton angeordneter Deklassierungen in eine der Weinklassen nach den Artikeln 21–24
 ein;
-
 Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6123).
 Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6123).
+Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4195).
 
-9
+11
 
 916.140
 b.
@@ -722,18 +846,16 @@ Weinerzeugung bestimmt ist.
 5 Sie oder er erfasst die Angaben nach den Absätzen 1 und 4 nach den Vorgaben des
 
 Herkunftskantons des Traubenguts und meldet sie diesem.
-
 6 Sie oder er hält die Angaben nach den Absätzen 1 und 4 den Kontrollbehörden zur
 
 Verfügung. Sie oder er muss die Verwendung eines Namens nach Absatz 1 Buchstabe g belegen können.
-Art. 3022
+Art. 3027
 
 Pflichten der Kantone
 
 1 Die Kantone regeln die Weinlesekontrolle im Rahmen der nachfolgenden Bestim-
 
 mungen.
-
 2 Sie verfügen über ein elektronisches System, das einen automatischen Abgleich
 
 der Traubenposten nach Artikel 29 Absatz 1 mit dem Traubenpass nach Artikel 24b
@@ -750,7 +872,7 @@ jeder Traubenposten den natürlichen Mindestzuckergehalt der jeweils gewählten 
 3 Sie übermitteln der für die Kontrolle des Handels mit Wein zuständigen Stelle
 
 nach Artikel 36 (Kontrollstelle) auf Verlangen die Informationen, die die Kontrollstelle für die korrekte Ausübung ihrer Arbeit benötigt.
-Art. 30a23
+Art. 30a28
 
 Überwachung der Eigenkontrolle durch die Kantone
 
@@ -758,14 +880,14 @@ Art. 30a23
 
 während der Weinlese. Jeder Einkellerungsbetrieb wird mindestens alle sechs Jahre
 kontrolliert.
-
 2 Die Kantone nehmen die Überwachung der Eigenkontrolle durch die Einkellerin
+
 oder den Einkellerer entsprechend den möglichen Risiken vor. Dabei berücksichtigen sie insbesondere:
 
-22
-23
+27
+28
 
-10
+12
 
 a.
 
@@ -803,13 +925,11 @@ die Menge des eingekellerten Traubenguts.
 3 Die Kantone ordnen gegebenenfalls eine Deklassierung der Traubenposten und der
 
 Traubenmoste nach Artikel 27 an.
-
 4 Sie erstellen für jede Einkellerin und jeden Einkellerer, die oder der Traubengut
 
 aus ihrem oder seinem Kantonsgebiet einkellert, eine Zusammenfassung sämtlicher
 Einkellerungen, die von der Einkellerin oder dem Einkellerer erfasst worden sind
 (Kellerblatt).
-
 5 Das Kellerblatt enthält die Erntemengen in kg mindestens pro:
 
 a.
@@ -825,18 +945,19 @@ c.
 Gemeinde, aus der die Trauben stammen, und, wenn es der Kanton vorsieht,
 pro zusätzliche Bezeichnung von geografischen Einheiten, die kleiner als eine Gemeinde sind.
 
-6 Auf dem Kellerblatt muss die Einkellerin oder der Einkellerer über eine der folgenden Nummern eindeutig identifizierbar sein:
+6 Auf dem Kellerblatt muss die Einkellerin oder der Einkellerer über eine der fol-
 
+genden Nummern eindeutig identifizierbar sein:
 a.
 
 Unternehmens-Identifikationsnummer (UID) nach dem Bundesgesetz vom
-18. Juni 201024 über die Unternehmens-Identifikationsnummer;
+18. Juni 201029 über die Unternehmens-Identifikationsnummer;
 
 b.
 
-Nummer des Betriebs- und Unternehmungsregisters (BUR) nach dem Bundesstatistikgesetz vom 9. Oktober 199225.
+Nummer des Betriebs- und Unternehmungsregisters (BUR) nach dem Bundesstatistikgesetz vom 9. Oktober 199230.
 
-Art. 30b26
+Art. 30b31
 
 Von den Kantonen zu übermittelnde Informationen
 
@@ -848,9 +969,9 @@ Verfügung.
 
 lese folgenden Jahres über die Ergebnisse der Weinlesekontrolle, insbesondere über:
 
-24
-25
-26
+29
+30
+31
 
 a.
 
@@ -869,7 +990,7 @@ SR 431.01
 Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6123).
 
-11
+13
 
 916.140
 
@@ -886,12 +1007,11 @@ die Anzahl angeordneter Deklassierungen nach Artikel 30a Absatz 3.
 
 3 Sie teilen dem BLW bis Ende November des laufenden Jahres die Rebflächen nach
 
-dem Anhang Ziffer 156 der Statistikerhebungsverordnung vom 30. Juni 199327 mit.
-
+dem Anhang Ziffer 156 der Statistikerhebungsverordnung vom 30. Juni 199332 mit.
 4 Sie reichen dem BLW bis Ende Januar des auf die Weinlese folgenden Jahres
+
 einen Weinlesebericht ein, der sämtliche statistischen Angaben nach dem Anhang
 Ziffer 156 der Statistikerhebungsverordnung enthält.
-
 Art. 31
 
 Beteiligung des Bundes
@@ -905,12 +1025,11 @@ sich aus einem festen Grundbetrag von 1000 Franken und einem Betrag von
 
 Rebfläche die kumulierte Fläche berücksichtigt; der Grundbetrag wird jedoch nur
 einmal ausgerichtet.
-
 3 Kommt ein Kanton seinen Pflichten gemäss den Artikeln 30–30b nicht nach, so
 
 kann der Bund vom jährlichen Pauschalbeitrag gemäss Absatz 1 ganz oder teilweise
 absehen. Ist der Pauschalbeitrag bereits ausbezahlt worden, so kann er ihn ganz oder
-teilweise zurückfordern.28
+teilweise zurückfordern.33
 Art. 32
 
 Veröffentlichung
@@ -926,17 +1045,16 @@ Gegenstand
 1 Die Weinhandelskontrolle erfasst die Geschäftstätigkeit aller Personen und Be-
 
 triebe (Betriebe), die im Weinhandel tätig sind.
-
 2 Als Handel mit Wein gilt der gewerbsmässige Ankauf und Verkauf von Trauben-
 
 saft, Traubenmost, weinhaltigen Erzeugnissen und Weinerzeugnissen sowie deren
-Behandlung und Lagerung zum Zwecke des Vertriebs oder der Vermarktung.29
+Behandlung und Lagerung zum Zwecke des Vertriebs oder der Vermarktung.34
 
-27
-28
-29
+32
+33
+34
 
-12
+14
 
 SR 431.012.1
 Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
@@ -948,7 +1066,7 @@ Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 
 Weinverordnung
 
-Art. 3430
+Art. 3435
 
 Kontrollpflicht, Befreiung von der Kontrollpflicht
 
@@ -989,7 +1107,7 @@ deren Gesamtproduktion 500 l nicht übersteigt.
 4 Bei Verdacht auf einen Verstoss kann die Tätigkeit der Betriebe nach den Absät-
 
 zen 2 und 3 jederzeit kontrolliert werden.
-Art. 34a31
+Art. 34a36
 
 Pflichten der Betriebe
 
@@ -1012,20 +1130,22 @@ nicht wieder verwendbaren Verschluss versehene Produkte einführen oder in der
 Schweiz einkaufen und die diese Produkte an Personen zu deren Eigengebrauch
 vertreiben oder verkaufen, können von der Kontrollstelle ermächtigt werden, eine
 vereinfachte Kellerbuchhaltung zu führen.
-4 Betriebe nach Artikel 34 Absatz 3 sind von der Pflicht befreit, eine Kellerbuchhaltung zu führen.
+4 Betriebe nach Artikel 34 Absatz 3 sind von der Pflicht befreit, eine Kellerbuchhal-
 
-30
-31
+tung zu führen.
+
+35
+36
 
 Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6123).
 Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6123).
 
-13
+15
 
 916.140
-Art. 34b32
+Art. 34b37
 
 Landwirtschaftliche Produktion
 
@@ -1090,9 +1210,9 @@ können.
 Nachweis für die Bestimmung der geografischen Bezeichnung, des Jahrgangs, der
 Rebsorte sowie jeder anderen zur Kennzeichnung verwendeten Angabe vorzulegen:
 
-32
+37
 
-14
+16
 
 a.
 
@@ -1110,7 +1230,7 @@ Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
 
 Weinverordnung
 
-Art. 34c33
+Art. 34c38
 
 Vereinfachte Kellerbuchhaltung
 
@@ -1130,9 +1250,9 @@ c.
 die Mengen.
 
 2 Die Buchführung ist nach den Vorgaben der Kontrollstelle mit den sachdienlichen
+
 Belegen zu vervollständigen. Aus der Buchführung und den dazugehörigen Belegen
 müssen jederzeit ersichtlich sein:
-
 a.
 
 die Kennzeichnungen und die Bezeichnungen;
@@ -1144,7 +1264,7 @@ die Rebsorten und die Jahrgänge.
 3 Für
 
 ausländische Produkte müssen, sofern relevant, die Nachweise nach Artikel 34b Absatz 4 erbracht werden.
-Art. 34d34
+Art. 34d39
 
 Inventar über die Vorräte an Weinwirtschaftsprodukten
 
@@ -1156,16 +1276,16 @@ geführt werden.
 
 spätestens am 31. Januar des Folgejahres mit der Unterschrift der für das Inventar
 verantwortlichen Person einzureichen.
-Art. 34e35
+Art. 34e40
 
 Unterstützung der Kontrollstelle durch die Betriebe
 
 Die Betriebe müssen der Kontrollstelle die erforderliche Unterstützung bieten. Sie
 müssen:
 
-33
-34
-35
+38
+39
+40
 
 a.
 
@@ -1192,10 +1312,10 @@ Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
 Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6123).
 
-15
+17
 
 916.140
-Art. 3536
+Art. 3541
 
 Landwirtschaftliche Produktion
 
@@ -1258,24 +1378,23 @@ dukte verkaufen und jährlich nicht mehr als 20 hl aus demselben Produktionsgebi
 zukaufen, werden in der Regel in eine tiefe Risikokategorie eingeteilt.
 4 Die Kontrollstelle erhebt amtliche Proben nach den Bestimmungen der Artikel 40–
 
-52 der Verordnung vom 16. Dezember 201637 über den Vollzug der Lebensmittelgesetzgebung. Sie sendet die Proben an Laboratorien nach Artikel 39 der genannten
+52 der Verordnung vom 16. Dezember 201642 über den Vollzug der Lebensmittelgesetzgebung. Sie sendet die Proben an Laboratorien nach Artikel 39 der genannten
 Verordnung.
-5 Sie
+5 Sie verfügt im Beanstandungsfall die erforderlichen Massnahmen und übt das
 
-verfügt im Beanstandungsfall die erforderlichen Massnahmen und übt das
 Antragsrecht gemäss Artikel 172 des Landwirtschaftsgesetzes vom 29. April 1998
 aus.
-Art. 35a38
+Art. 35a43
 
 Weitere Pflichten der Kontrollstelle
 
 Die Kontrollstelle hat ferner die folgenden Pflichten:
 
-36
-37
-38
+41
+42
+43
 
-16
+18
 
 Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6123).
@@ -1321,7 +1440,7 @@ Sie legt dem BLW auf Anfrage weitere gewünschte Berichterstattungen vor
 und übermittelt ihm sämtliche Dokumente, über die sie verfügt oder auf die
 sie Zugriff hat.
 
-Art. 3639
+Art. 3644
 
 Kontrollstelle
 
@@ -1334,9 +1453,9 @@ BLW schliesst mit der Kontrollstelle eine Leistungsvereinbarung ab. Die
 Vereinbarung regelt insbesondere die Pflichten der Kontrollstelle, den Umfang ihrer
 Akkreditierung, die Aufsicht und den Datenschutz sowie Auflagen bezüglich der
 Inspektionen und der Verfügung von Massnahmen.
-Art. 3740
+Art. 3745
 
-Art. 3841
+Art. 3846
 
 Kontrollkosten und Gebühren
 
@@ -1344,13 +1463,14 @@ Kontrollkosten und Gebühren
 
 Kosten für die von der Kontrollstelle vorgenommenen Kontrollen gehen
 zulasten der Kontrollpflichtigen.
+
 2 Die Kontrollstelle erlässt einen Gebührentarif. Dieser bedarf der Genehmigung
 
 durch das Eidgenössische Departement für Wirtschaft, Bildung und Forschung
 (WBF).
-39
-40
-41
+44
+45
+46
 
 Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6123).
@@ -1359,7 +1479,7 @@ Aufgehoben durch Ziff. I der V vom 12. Nov. 2008, mit Wirkung seit 1. Jan. 2009
 Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6123).
 
-17
+19
 
 916.140
 
@@ -1369,8 +1489,8 @@ Landwirtschaftliche Produktion
 
 der Kontrollstelle getragen. Führen die Analysen zu Beanstandungen, so gehen ihre
 Kosten zulasten des kontrollierten Betriebs.
-Art. 3942
-Art. 4043
+Art. 3947
+Art. 4048
 
 Zusammenarbeit zwischen der Kontrollstelle und den Behörden
 
@@ -1378,6 +1498,7 @@ Zusammenarbeit zwischen der Kontrollstelle und den Behörden
 
 nen an die Amtsstellen des Bundes und der Kantone weiter.
 2 Sie meldet alle Beobachtungen über Verstösse gegen das Landwirtschafts- oder
+
 das Lebensmittelrecht den zuständigen Behörden.
 3 Die Eidgenössische Zollverwaltung teilt der Kontrollstelle die Angaben im Zu-
 
@@ -1385,7 +1506,7 @@ sammenhang mit der Zollabfertigung mit, die zum Vollzug dieser Verordnung erford
 4 Die Amtsstellen des Bundes und der Kantone erteilen der Kontrollstelle auf deren
 
 Verlangen die für ihre Tätigkeit sachdienlichen Informationen.
-Art. 4144
+Art. 4149
 
 Aufsicht
 
@@ -1396,7 +1517,6 @@ Art. 42
 1 Für die Bescheinigung der Qualität von Traubenmosten, Traubensäften und Wei-
 
 nen, die zur Ausfuhr bestimmt sind, ist das BLW zuständig.
-
 2 Es regelt das Verfahren und die Methoden zur Untersuchung und Bescheinigung
 
 der Weinqualität.
@@ -1408,11 +1528,11 @@ Ausnahmen von der Einfuhrbewilligungspflicht
 
 Keiner Generaleinfuhrbewilligung (GEB) bedürfen:
 
-42
-43
-44
+47
+48
+49
 
-18
+20
 
 Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018
 (AS 2017 6123).
@@ -1425,21 +1545,21 @@ Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
 
 Weinverordnung
 
-a.45 Einfuhren von Naturweinen der Zolltarifnummern 2204.2221, 2222, 2231,
+a.50 Einfuhren von Naturweinen der Zolltarifnummern 2204.2221, 2222, 2231,
 2232, 2923, 2924, 2933 und 2934 im Rahmen des «contingent particulier »;
 b.
 
 Einfuhren aus dem eigenen Rebberg gemäss Artikel 46;
 
-c.46 Einfuhren von Süssweinen, Weinspezialitäten und Mistellen der Zolltarifnummer 2204.2150.
+c.51 Einfuhren von Süssweinen, Weinspezialitäten und Mistellen der Zolltarifnummer 2204.2150.
 Art. 44
 
 Besondere Voraussetzungen für die Zuteilung
 von Zollkontingentsanteilen
 
 1 Zollkontingentsanteile für Weisswein und Rotwein sowie Traubensaft werden mit
-Ausnahme von Absatz 2 nur Personen zugeteilt, die:
 
+Ausnahme von Absatz 2 nur Personen zugeteilt, die:
 a.
 
 die Einfuhr gewerbsmässig betreiben; und
@@ -1469,16 +1589,18 @@ Zuteilung der Zollkontingentsanteile
 
 für das gemeinsame Zollkontingent für Weisswein und
 Rotwein (ohne das «contingent particulier» nach Absatz 3) werden in der Reihenfolge der Annahme der Einfuhrzollanmeldungen zugeteilt.
+
 2 Auf eine Regelung zur Verteilung des Traubensaftkontingents wird verzichtet.
 3 Zollkontingentsanteile für das «contingent particulier» im Umfang von jährlich
+
 10 000 hl werden gemäss dem Französisch-Schweizerischen Protokoll vom 11. Juni
-196547 betreffend die Verwaltung des für die Belieferung der schweizerischen
+196552 betreffend die Verwaltung des für die Belieferung der schweizerischen
 Privatkundschaft mit französischen Weinen bestimmten Kontingentes zugeteilt. Die
 Einfuhren werden dem Zollkontingent nicht angerechnet.
 
-45
-46
-47
+50
+51
+52
 
 Fassung gemäss Anhang 3 Ziff. 12 der V vom 10. Juni 2016 über die Änderung des
 Zolltarifs, in Kraft seit 1. Jan. 2017 (AS 2016 2445).
@@ -1486,7 +1608,7 @@ Fassung gemäss Anhang 7 Ziff. 8 der Agrareinfuhrverordnung vom 26. Okt. 2011, i
 Kraft seit 1. Jan. 2012 (AS 2011 5325).
 SR 0.946.293.492.1
 
-19
+21
 
 916.140
 Art. 46
@@ -1499,7 +1621,7 @@ Einfuhren aus eigenem Rebberg
 
 können 100 Liter Wein aus eigenem Rebberg der Zolltarifnummern
 2204.2221, 2222, 2231, 2232, 2923, 2924, 2933 und 2934 je Haushalt oder Betrieb
-zum Kontingentszollansatz (KZA) eingeführt werden, wenn:48
+zum Kontingentszollansatz (KZA) eingeführt werden, wenn:53
 a.
 
 die Einfuhren in Behältnissen mit einem Fassungsvermögen von mehr als
@@ -1512,18 +1634,16 @@ dem BLW mit dem Gesuch um Einfuhren zum KZA ein amtlich beglaubigter Eigentumsna
 2 Die Einfuhren werden dem Zollkontingent nicht angerechnet.
 
 8. Abschnitt: Schlussbestimmungen
-Art. 4749
+Art. 4754
 
 Vollzug
 
 1 Das BLW vollzieht diese Verordnung, sofern nicht andere Stellen damit beauftragt
 
 sind.
-
 2 Die Kontrollstelle nach Artikel 36 vollzieht im Rahmen der Weinhandelskontrolle
 
-die Artikel 19, 21–24 und 34–34d.
-
+die Artikel 19, 21–24, 27a–27f und 34–34e.55
 3 Sie erlässt insbesondere die folgenden Massnahmen:
 
 a.
@@ -1545,31 +1665,34 @@ Art. 48
 1 Schweizer Weine aus im Jahr 2007 geernteten Trauben werden nach bisherigem
 
 Recht erzeugt.
-
 2 Schweizer
 
 Weine mit kontrollierter Ursprungsbezeichnung aus im Jahr 2008
 geernteten Trauben dürfen nach den Anforderungen erzeugt werden, welche die
 Kantone nach bisherigem Bundesrecht festgelegt haben.
+
 3 Die Kantone müssen ihre Bestimmungen über die Weine mit kontrollierter Ur-
 
 sprungsbezeichnung bis spätestens zum 1. Juni 2009 anpassen.
 
-48
-49
+53
+54
+55
 
-20
+22
 
 Fassung gemäss Anhang 3 Ziff. 12 der V vom 10. Juni 2016 über die Änderung des
 Zolltarifs, in Kraft seit 1. Jan. 2017 (AS 2016 2445).
 Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6123).
+Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4195).
 
 916.140
 
 Weinverordnung
 
-Art. 48a50
+Art. 48a56
 
 Übergangsbestimmungen zur Änderung vom 18. Oktober 2017
 
@@ -1583,35 +1706,46 @@ nicht erfüllt, gelten für die Einkellerin und den Einkellerer die Pflichten na
 liegenden Kontrollstellen des Weinhandels können ihre Kontrolltätigkeit längstens
 bis zum 31. Dezember 2018 nach bisherigem Bundesrecht ausführen. Die ihnen bis
 jetzt unterstellten Betriebe werden spätestens ab dem 1. Januar 2019 der Kontrollstelle nach Artikel 36 unterstellt.
+Art. 48b57
+
+Übergangsbestimmung zur Änderung vom 31. Oktober 2018
+
+Schweizer Wein mit kontrollierter Ursprungsbezeichnung (KUB/AOC) aus Trauben
+des Jahres 2018 und früherer Jahre muss die Anforderungen betreffend die Süssung
+nach dem bisherigen Bundesrecht und den bisherigen kantonalen Gesetzgebungen
+erfüllen.
 Art. 49
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 28. Mai 199751 über die Kontrolle des Handels mit Wein und
-die Weinverordnung vom 7. Dezember 199852 werden aufgehoben.
+Die Verordnung vom 28. Mai 199758 über die Kontrolle des Handels mit Wein und
+die Weinverordnung vom 7. Dezember 199859 werden aufgehoben.
 Art. 50
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-50
-51
-52
+56
+57
+58
+59
 
 Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6123).
+Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4195).
 [AS 1997 1182, 1999 303 Ziff. I 9, 2002 1382, 2003 1761, 2004 4911, 2006 4705
 Ziff. II 102]
 [AS 1999 86, 2002 1097, 2003 1757 4915, 2005 2159, 2007 1469 Anhang 4 Ziff. 53]
 
-21
+23
 
 916.140
 
 Landwirtschaftliche Produktion
 
-Anhang 153
+Anhang 160
 (Art. 19 Abs. 1)
 
 Weinspezifische Begriffe
@@ -1631,7 +1765,7 @@ de grains nobles
 Wein mit kontrollierter Ursprungsbezeichnung, erzeugt aus
 Trauben mit Edelfäulebefall. Der natürliche Mindestzuckergehalt
 wird von den Kantonen festgelegt. Er beträgt mindestens
-26,0 °Brix54. Jede Anreicherung bzw. Konzentration ist verboten.
+26,0 °Brix61. Jede Anreicherung bzw. Konzentration ist verboten.
 
 Beerli/Beerliwein
 
@@ -1685,11 +1819,11 @@ weissen oder roten, auf Stroh, Horden, Lattenkisten oder nach
 einer anderen geeigneten Methode getrockneten Trauben. Jede
 Anreicherung bzw. Konzentration ist verboten.
 
-53
+60
 
-54
+61
 
-22
+24
 
 Fassung gemäss Ziff. II der V vom 4. Nov. 2009 (AS 2010 733). Bereinigt gemäss Ziff. II
 Abs. 2 der V vom 23. Okt. 2013 (AS 2013 3965) und Anhang Ziff. 4 der Lebensmittelund Gebrauchsgegenständeverordnung vom 16. Dez. 2016 (AS 2017 283) und Ziff. II der
@@ -1763,22 +1897,22 @@ Vorschrift betreffend Produktionsbeschränkung
 und Zuckergehalt. Jede Anreicherung bzw. Konzentration ist
 verboten.
 
-23
+25
 
 916.140
 
 Landwirtschaftliche Produktion
 
-Anhang 255
+Anhang 262
 (Art. 21 Abs. 5)
 
 Tabelle zur Umrechnung von Brixgraden und Oechslegraden
 Oechslegrad nach Massenprozent Saccharose
 Referenztemperatur: 20 °C
 
-55
+62
 
-24
+26
 
 °Brix
 
@@ -2051,7 +2185,7 @@ Fassung gemäss Ziff. II der V vom 4. Nov. 2009, in Kraft seit 1. Aug. 2010
 
 Weinverordnung
 
-Anhang 356
+Anhang 363
 (Art. 23 Abs. 1 Bst. b)
 
 Traditionelle Bezeichnungen
@@ -2067,22 +2201,22 @@ Nostrano (TI und Misox)
 Salvagnin (VD)
 Païen oder Heida (VS)
 
-56
+63
 
 Fassung gemäss Ziff. II der V vom 4. Nov. 2009, in Kraft seit 1. Aug. 2010
 (AS 2010 733).
 
-25
+27
 
 916.140
 
 Landwirtschaftliche Produktion
 
-Anhang 457
+Anhang 464
 
-57
+64
 
-26
+28
 
 Aufgehoben durch Ziff. II Abs. 1 der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014
 (AS 2013 3965).
