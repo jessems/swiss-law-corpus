@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.210"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/115826/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/115837/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21173"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 432.210
 
 Volksschulgesetz (VSG)
-vom 19.03.1992 (Stand 01.08.2017)
+vom 19.03.1992 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 87 der Staatsverfassung1),
@@ -88,12 +88,12 @@ sein.
 
 Der Kindergarten und die Primarstufe entsprechen der Primarstufe im Sinne
 von Artikel 6 der Interkantonalen Vereinbarung vom 27. September 2009 über
-die Harmonisierung der Volksschule (HarmoS-Konkordat) 1) und von Artikel 5
+die Harmonisierung der Volksschule (HarmoS-Konkordat)1) und von Artikel 5
 der Westschweizer Schulvereinbarung vom 8. September 2008 2). *
 Art. 4
 Freiheits- und Elternrechte
 1
-Die öffentliche Volksschule ist konfessionell neutral. Sie darf die Glaubensund Gewissensfreiheit sowie die im Zivilgesetzbuch 3) geordneten Elternrechte
+Die öffentliche Volksschule ist konfessionell neutral. Sie darf die Glaubensund Gewissensfreiheit sowie die im Zivilgesetzbuch3) geordneten Elternrechte
 nicht beeinträchtigen.
 Art. 5
 Träger
@@ -786,7 +786,7 @@ wahren.
 Art. 29
 Mängel in Erziehung und Pflege
 1
-Sind Anzeichen für Mängel in der Erziehung oder Pflege oder für eine ander weitige Gefährdung der Schülerinnen und Schüler vorhanden, informiert die
+Sind Anzeichen für Mängel in der Erziehung oder Pflege oder für eine anderweitige Gefährdung der Schülerinnen und Schüler vorhanden, informiert die
 Lehrerschaft oder die Schulleitung die Eltern. *
 2
 
@@ -1068,8 +1068,9 @@ Art. 48a * Schulsekretariat
 Die Gemeinden stellen den Volksschulen Sekretariatsressourcen zur Verfügung.
 
 9 Kantonsbeiträge
+9.1 Schulbibliotheken und Schulmediatheken *
 Art. 49
-Schulbibliotheken und Schulmediatheken *
+*
 1
 Der Kanton kann den Gemeinden Beiträge an ihre Schulbibliotheken und
 -mediotheken ausrichten. Das Nähere regelt der Regierungsrat durch Verordnung. *
@@ -1084,29 +1085,29 @@ Die Beiträge bewilligt der Regierungsrat unter Vorbehalt der Ausgabenbefugnis d
 
 …*
 
-Art. 49a * Schülertransportkosten
+9.2 Schülertransporte *
+Art. 49a * *
 1
 Der Kanton kann Beiträge leisten an Gemeinden, die durch Schülertransportkosten erheblich belastet sind. Er berücksichtigt dabei insbesondere den Anteil
 der Schülerinnen und Schüler mit unzumutbaren Schulwegen, die topographischen Voraussetzungen und die Siedlungsstruktur.
 2
 
 Die Beiträge betragen 30 bis 50 Prozent der Kosten von effizient durchgeführten Schülertransporten.
-3
-
-In Einzelfällen kann die zuständige Stelle der Erziehungsdirektion die Beiträge erhöhen oder den Kreis der berechtigten Gemeinden ausweiten, wenn
-a
-b
-
-eine Anpassung der Schulstruktur Einsparungen für den Kanton zur Folge
-hat oder
-extreme Verhältnisse bezüglich der Kriterien nach Absatz 1 vorliegen.
 
 21
 
 432.210
 
-4
+3
 
+In Einzelfällen kann die zuständige Stelle der Erziehungsdirektion die Beiträge erhöhen oder den Kreis der berechtigten Gemeinden ausweiten, wenn
+a
+
+eine Anpassung der Schulstruktur Einsparungen für den Kanton zur Folge
+hat oder
+b
+extreme Verhältnisse bezüglich der Kriterien nach Absatz 1 vorliegen.
+4
 Der Kanton kann die Beiträge zur Erhaltung eines ausgeglichenen Finanzhaushalts plafonieren. Eine allfällige Priorisierung richtet sich nach den Kriterien gemäss Absatz 1.
 5
 
@@ -1115,6 +1116,54 @@ Der Regierungsrat bewilligt die Beiträge unter Vorbehalt der Ausgabenbefugnisse
 
 Er regelt die Berechtigung für Beiträge, die Beitragsbemessung und den
 Vollzug durch Verordnung.
+
+9.3 Betreuung während der Ferienzeit *
+Art. 49a1 * Voraussetzungen
+1
+Der Kanton kann Beiträge an die Kosten der anbietenden Gemeinden für die
+Betreuung von volksschulpflichtigen Kindern während der Ferienzeit leisten,
+wenn
+a
+b
+
+die Betreuung ganztags und ausschliesslich tagsüber angeboten wird,
+der Beitrag der anbietenden Gemeinde für Kinder, die dort ihren zivilrechtlichen Wohnsitz haben, mindestens gleich hoch ist wie der Beitrag des
+Kantons und
+c
+die anbietende Gemeinde für die Betreuung bei den Eltern Gebühren erhebt.
+2
+Die Beiträge werden für die volksschulpflichtigen Kinder mit zivilrechtlichem
+Wohnsitz im Kanton Bern geleistet, die das Betreuungsangebot in Anspruch
+nehmen.
+3
+
+Die Beiträge können auch geleistet werden, wenn die Gemeinden untereinander zusammen arbeiten, oder wenn sie die Betreuung ganz oder teilweise an
+Private, insbesondere Tageseltern oder Vereine übertragen und die Aufsicht
+gewährleisten.
+4
+
+Der Regierungsrat regelt die Vorgaben, insbesondere im Bereich der Qualität,
+durch Verordnung.
+
+432.210
+
+22
+
+Art. 49a2 * Bemessung und Zuständigkeit
+1
+Der Beitrag wird pauschaliert und beträgt höchstens 30 Prozent der Normkosten.
+2
+
+Der Regierungsrat
+
+a
+
+bewilligt die Beiträge unter Vorbehalt der Ausgabenbefugnisse der Erziehungsdirektion abschliessend und
+b
+regelt insbesondere die Höhe des Pauschalbeitrags durch Verordnung.
+3
+Die zuständige Stelle der Erziehungsdirektion gewährt die Beiträge des
+Kantons an die einzelnen Gemeinden.
 
 9a Kantonale Schule französischer Sprache *
 Art. 49b * Grundsatz
@@ -1142,9 +1191,9 @@ Art. 49e * Aufnahme
 1
 Die kantonale Schule französischer Sprache nimmt Kinder französisch-, italienisch- oder romanischsprachiger Eltern auf, sofern genügend Plätze vorhanden sind. Sie kann ausnahmsweise von der Voraussetzung der Sprache der Eltern abweichen.
 
-432.210
+23
 
-22
+432.210
 
 2
 
@@ -1194,9 +1243,9 @@ Art. 49i * Bedarfserhebung, Planung und Angebot
 1
 Die zuständige Stelle der Erziehungsdirektion erhebt und analysiert regelmässig den Bedarf an Ausbildungsplätzen.
 
-23
-
 432.210
+
+24
 
 2
 
@@ -1250,9 +1299,9 @@ ergänzt und konkretisiert die Rahmenbedingungen,
 ist verantwortlich für die Umsetzung,
 überprüft die Ergebnisse und trifft die erforderlichen Massnahmen.
 
-432.210
+25
 
-24
+432.210
 
 3
 
@@ -1301,9 +1350,9 @@ Die zuständige Stelle der Erziehungsdirektion vollzieht die Volksschulgesetzgeb
 
 BSG 170.11
 
-25
-
 432.210
+
+26
 
 Art. 54
 Kommunikation und amtliches Publikationsorgan *
@@ -1355,9 +1404,9 @@ Die Artikel 55 und 55a der Änderung vom 16. Juni 1997 des Volksschulgesetzes vo
 1992 (BAG 97-137) werden gar nie in Kraft gesetzt, sondern mit diesem Gesetz bereits wieder
 aufgehoben.
 
-432.210
+27
 
-26
+432.210
 
 11.2 Interkantonaler Schulbesuch *
 Art. 58
@@ -1399,9 +1448,9 @@ Der Regierungsrat kann mit andern Kantonen Vereinbarungen über Schulgeldbeiträ
 
 BSG 439.14
 
-27
-
 432.210
+
+28
 
 11.3 Gesundheits- und Beratungsdienste
 Art. 59
@@ -1454,9 +1503,9 @@ des Kinder- und Jugendpsychiatrischen Dienstes ist Aufgabe des Kantons.
 Die Erziehungsberatung stellt die kinder- und jugendpsychologische sowie die
 schulpsychologische Versorgung in den Volksschulen, in den Berufsfachschulen und den Mittelschulen sicher. Sie fördert alle Massnahmen zur Verbesserung der Erziehungs-, Schulungs- und Entwicklungsverhältnisse. *
 
-432.210
+29
 
-28
+432.210
 
 3
 
@@ -1506,9 +1555,9 @@ Er kann Urheberrechtsabgaben für die diesem Gesetz unterstehenden Volksschulen 
 
 BSG 271.1
 
-29
-
 432.210
+
+30
 
 3
 
@@ -1551,9 +1600,9 @@ Eine andere Unterrichtssprache in einzelnen Fächern kann bewilligt werden,
 wenn die Privatschule gewährleistet, dass die unterrichtenden Personen über
 die notwendigen Qualifikationen verfügen. *
 
-432.210
+31
 
-30
+432.210
 
 Art. 66a * Bewilligungsvoraussetzungen für spezielle Privatschulen
 1
@@ -1607,9 +1656,9 @@ damit eine nachhaltige Nachfrage dokumentieren.
 3
 Die Beiträge sind Finanzhilfen im Sinne der Staatsbeitragsgesetzgebung. *
 
-31
-
 432.210
+
+32
 
 4
 
@@ -1653,9 +1702,9 @@ Wer ohne Bewilligung eine Privatschule führt, wird mit Busse bis 40'000 Franken
 
 Eltern, welche ihre Kinder schuldhaft in eine nicht bewilligte Schule oder Klasse schicken, werden gemäss den Artikeln 32 und 33 bestraft.
 
-432.210
+33
 
-32
+432.210
 
 12.3 Privatunterricht
 Art. 71 *
@@ -1703,9 +1752,9 @@ Die Erziehungsdirektion beurteilt Beschwerden gegen Verfügungen und Beschwerdee
 Mit Beschwerde gegen Zeugnisnoten und Prüfungsergebnisse können nur
 Rechtsfehler gerügt werden. *
 
-33
-
 432.210
+
+34
 
 5
 
@@ -1741,15 +1790,17 @@ Der Regierungsrat erlässt die notwendigen Vollzugsbestimmungen.
 2
 
 Er kann seine Befugnisse gemäss Artikel 12 Absätze 1 und 2, Artikel 12a Absatz 2, Artikel 17 Absatz 3, Artikel 25 Absatz 3, Artikel 26 Absätze 3 und 4, Artikel 27 Absatz 6, Artikel 46 Absatz 4, Artikel 46a Absatz 3, Artikel 47 Absätze 3
-und 4, Artikel 49a Absatz 6, Artikel 49f Absatz 1, Artikel 54 Absatz 2 sowie Artikel 61 Absatz 7 ganz oder teilweise der Erziehungsdirektion übertragen. *
+und 4, Artikel 49a Absatz 6, Artikel 49a1 Absatz 4, Artikel 49a2 Absatz 2, Artikel
+49f Absatz 1, Artikel 54 Absatz 2 sowie Artikel 61 Absatz 7 ganz oder teilweise
+der Erziehungsdirektion übertragen. *
 
 1)
 
 BSG 155.21
 
-432.210
+35
 
-34
+432.210
 
 Art. 75
 Übergangsbestimmungen
@@ -1795,9 +1846,9 @@ Kindergartengesetz vom 23. November 19832):
 Aufgehoben; jetzt Mittelschulgesetz vom 27.3.2007, BSG 433.12
 Aufgehoben durch Änderung vom 21.3.2012 dieses Gesetzes, BAG 12–61
 
-35
-
 432.210
+
+36
 
 Art. 77
 Aufhebung von Erlassen
@@ -1850,9 +1901,9 @@ Die Gemeinden führen die Blockzeiten nach dieser Änderung auf den 1. August 20
 Die Gemeinden passen ihre Bestimmungen spätestens auf den 1. August
 2010 dieser Änderung an. Vorbehalten bleibt Abs. 5.
 
-432.210
+37
 
-36
+432.210
 
 5
 
@@ -1895,10 +1946,10 @@ diese Möglichkeit vorsieht.
 
 Privatschulen haben für den Kindergarten bis am 31. Juli 2014 eine Bewilligung gemäss diesem Gesetz einzuholen.
 
-37
+432.210
 Bern, 10. Juni 2014
 
-432.210
+38
 Im Namen des Grossen Rates
 Die Präsidentin: Struchen
 Der Generalsekretär: Trees
@@ -1926,9 +1977,9 @@ b auf den 1. August 1994: die Artikel 13 bis 13b, 14b, 14e bis 18, 22, 27 bis 32
 c auf den 1. August 1996: die Artikel 1, 10, 14c, 14d, 20, 21, 23 bis 26, 33 bis
 36, 68, 69, 71 bis 74.
 
-432.210
+39
 
-38
+432.210
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -2151,7 +2202,7 @@ BAG-Fundstelle
 97-137
 97-137
 
-39
+432.210
 Beschluss
 16.06.1997
 07.06.2000
@@ -2199,7 +2250,7 @@ Beschluss
 05.09.2001
 05.09.2001
 
-432.210
+40
 Inkrafttreten
 01.01.1998
 01.08.2001
@@ -2388,7 +2439,7 @@ BAG-Fundstelle
 02-22
 02-22
 
-432.210
+41
 Beschluss
 05.09.2001
 05.09.2001
@@ -2436,7 +2487,7 @@ Beschluss
 29.01.2008
 29.01.2008
 
-40
+432.210
 Inkrafttreten
 01.01.2008
 01.01.2008
@@ -2625,7 +2676,7 @@ BAG-Fundstelle
 08-75
 08-75
 
-41
+432.210
 Beschluss
 29.01.2008
 29.01.2008
@@ -2673,7 +2724,7 @@ Beschluss
 29.01.2008
 29.01.2008
 
-432.210
+42
 Inkrafttreten
 01.08.2008
 01.08.2008
@@ -2862,7 +2913,7 @@ BAG-Fundstelle
 08-75
 08-75
 
-432.210
+43
 Beschluss
 29.01.2008
 29.01.2008
@@ -2910,7 +2961,7 @@ Beschluss
 29.01.2008
 29.01.2008
 
-42
+432.210
 Inkrafttreten
 01.08.2008
 01.08.2008
@@ -3099,7 +3150,7 @@ BAG-Fundstelle
 08-75
 08-75
 
-43
+432.210
 Beschluss
 29.01.2008
 29.01.2008
@@ -3147,7 +3198,7 @@ Beschluss
 21.03.2012
 21.03.2012
 
-432.210
+44
 Inkrafttreten
 01.08.2008
 01.08.2008
@@ -3336,7 +3387,7 @@ BAG-Fundstelle
 12-61
 12-61
 
-432.210
+45
 Beschluss
 21.03.2012
 21.03.2012
@@ -3384,7 +3435,7 @@ Beschluss
 21.03.2012
 21.03.2012
 
-44
+432.210
 Inkrafttreten
 01.08.2013
 01.08.2013
@@ -3573,9 +3624,9 @@ BAG-Fundstelle
 12-61
 12-61
 
-45
-
 432.210
+
+46
 
 Beschluss
 21.03.2012
@@ -3812,9 +3863,9 @@ geändert
 12-61
 12-61
 
-432.210
+47
 
-46
+432.210
 
 Beschluss
 21.03.2012
@@ -3882,6 +3933,14 @@ geändert
 19.11.2015
 19.11.2015
 19.11.2015
+29.03.2018
+29.03.2018
+29.03.2018
+29.03.2018
+29.03.2018
+29.03.2018
+29.03.2018
+29.03.2018
 
 01.08.2017
 01.08.2017
@@ -3893,6 +3952,14 @@ geändert
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Art. 1 Abs. 2
 Art. 6a
@@ -3904,6 +3971,14 @@ Art. 73 Abs. 2
 Art. 73 Abs. 3
 Art. 73 Abs. 4
 Art. 73 Abs. 5
+Titel 9.1
+Art. 49
+Titel 9.2
+Art. 49a
+Titel 9.3
+Art. 49a1
+Art. 49a2
+Art. 74 Abs. 2
 
 eingefügt
 aufgehoben
@@ -3915,6 +3990,14 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+Titel geändert
+eingefügt
+Titel geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 
 BAG-Fundstelle
 12-61
@@ -3939,10 +4022,18 @@ Kindergartenoder Schuljahres
 16-068
 16-068
 16-068
-
-47
+18-064
+18-064
+18-064
+18-064
+18-064
+18-064
+18-064
+18-064
 
 432.210
+
+48
 
 Änderungstabelle - nach Artikel
 Element
@@ -4165,7 +4256,7 @@ BAG-Fundstelle
 08-75
 12-61
 
-432.210
+49
 Element
 Art. 9 Abs. 2
 Art. 9 Abs. 3
@@ -4213,7 +4304,7 @@ Art. 14d Abs. 4
 Art. 14d Abs. 5
 Art. 14e
 
-48
+432.210
 Beschluss
 21.03.2012
 21.03.2012
@@ -4402,7 +4493,7 @@ BAG-Fundstelle
 08-75
 08-75
 
-49
+432.210
 Element
 Art. 14f
 Art. 14g
@@ -4450,7 +4541,7 @@ Art. 27 Abs. 2
 Art. 27 Abs. 2
 Art. 27 Abs. 3
 
-432.210
+50
 Beschluss
 29.01.2008
 29.01.2008
@@ -4639,7 +4730,7 @@ BAG-Fundstelle
 12-61
 12-61
 
-432.210
+51
 Element
 Art. 27 Abs. 4
 Art. 27 Abs. 5
@@ -4687,7 +4778,7 @@ Art. 36
 Art. 36 Abs. 1
 Art. 36 Abs. 1
 
-50
+432.210
 Beschluss
 21.03.2012
 29.01.2008
@@ -4876,7 +4967,7 @@ BAG-Fundstelle
 94-47
 08-75
 
-51
+432.210
 Element
 Art. 36 Abs. 1
 Art. 37
@@ -4919,12 +5010,12 @@ Art. 48 Abs. 2
 Art. 48 Abs. 3
 Art. 48 Abs. 5
 Art. 48a
+Titel 9.1
+Art. 49
 Art. 49
 Art. 49 Abs. 1
-Art. 49 Abs. 1
-Art. 49 Abs. 2
 
-432.210
+52
 Beschluss
 21.03.2012
 20.01.1993
@@ -4967,9 +5058,9 @@ Beschluss
 05.09.2001
 29.01.2008
 21.03.2012
+29.03.2018
 29.01.2008
-16.06.1997
-05.09.2001
+29.03.2018
 16.06.1997
 
 Inkrafttreten
@@ -5014,10 +5105,10 @@ Inkrafttreten
 01.01.2002
 01.08.2008
 01.08.2013
+01.01.2019
 01.08.2008
+01.01.2019
 01.08.1998
-01.01.2002
-01.01.1998
 
 Änderung
 geändert
@@ -5061,9 +5152,9 @@ geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
 Titel geändert
-geändert
-geändert
+Titel geändert
 geändert
 
 BAG-Fundstelle
@@ -5108,18 +5199,25 @@ BAG-Fundstelle
 02-22
 08-75
 12-61
+18-064
 08-75
-97-137
-02-22
+18-064
 97-137
 
-432.210
+53
 Element
+Art. 49 Abs. 1
+Art. 49 Abs. 2
 Art. 49 Abs. 2
 Art. 49 Abs. 3
 Art. 49 Abs. 4
 Art. 49 Abs. 4
+Titel 9.2
 Art. 49a
+Art. 49a
+Titel 9.3
+Art. 49a1
+Art. 49a2
 Titel 9a
 Art. 49b
 Art. 49c
@@ -5153,21 +5251,21 @@ Titel 10.2
 Art. 52
 Art. 52
 Art. 52
-Art. 52
-Art. 52a
-Art. 53
-Art. 53 Abs. 1
-Art. 54
-Art. 54
-Art. 54 Abs. 1
 
-52
+432.210
 Beschluss
 05.09.2001
 16.06.1997
+05.09.2001
+16.06.1997
 16.06.1997
 05.09.2001
+29.03.2018
 29.01.2008
+29.03.2018
+29.03.2018
+29.03.2018
+29.03.2018
 29.01.2008
 29.01.2008
 29.01.2008
@@ -5200,21 +5298,21 @@ Beschluss
 29.01.2008
 16.06.1997
 05.09.2001
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-21.03.2012
 29.01.2008
 
 Inkrafttreten
 01.01.2002
 01.01.1998
+01.01.2002
+01.01.1998
 01.01.1998
 01.01.2002
+01.01.2019
 01.08.2008
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.08.2008
 01.08.2008
 01.08.2008
@@ -5248,21 +5346,21 @@ Inkrafttreten
 01.01.1998
 01.08.2002
 01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2013
-01.08.2008
 
 Änderung
 geändert
+geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
 eingefügt
 eingefügt
+Titel geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -5294,21 +5392,21 @@ eingefügt
 geändert
 geändert
 geändert
-geändert
-Titel geändert
-eingefügt
-Titel geändert
-geändert
-Titel geändert
-Titel geändert
 geändert
 
 BAG-Fundstelle
 02-22
 97-137
+02-22
+97-137
 97-137
 02-22
+18-064
 08-75
+18-064
+18-064
+18-064
+18-064
 08-75
 08-75
 08-75
@@ -5341,17 +5439,17 @@ BAG-Fundstelle
 08-75
 97-137
 02-22
-08-75
-08-75
-08-75
-08-75
-08-75
-08-75
-12-61
 08-75
 
-53
+432.210
 Element
+Art. 52
+Art. 52a
+Art. 53
+Art. 53 Abs. 1
+Art. 54
+Art. 54
+Art. 54 Abs. 1
 Art. 54 Abs. 2
 Art. 54 Abs. 2
 Art. 55
@@ -5390,16 +5488,16 @@ Art. 61 Abs. 7, d
 Art. 61a
 Art. 61a
 Art. 61a Abs. 1
-Art. 61a Abs. 1
-Art. 62 Abs. 1
-Art. 62 Abs. 2
-Art. 62 Abs. 3
-Art. 62 Abs. 3
-Art. 64 Abs. 1
-Art. 65
 
-432.210
+54
 Beschluss
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+21.03.2012
+29.01.2008
 29.01.2008
 21.03.2012
 08.09.2004
@@ -5425,6 +5523,13 @@ Beschluss
 
 Inkrafttreten
 01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2013
+01.08.2008
+01.08.2008
 01.08.2013
 01.09.2005
 01.01.1998
@@ -5448,6 +5553,13 @@ Inkrafttreten
 01.08.2013
 
 Änderung
+Titel geändert
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
 eingefügt
 geändert
 aufgehoben
@@ -5472,6 +5584,13 @@ eingefügt
 geändert
 
 BAG-Fundstelle
+08-75
+08-75
+08-75
+08-75
+08-75
+12-61
+08-75
 08-75
 12-61
 05-65
@@ -5510,13 +5629,6 @@ BAG-Fundstelle
 16.06.1997
 11.06.2009
 25.09.2005
-11.06.2009
-21.03.2012
-21.03.2012
-16.06.1997
-05.09.2001
-21.03.2012
-29.01.2008
 
 01.01.2002
 01.01.2002
@@ -5533,13 +5645,6 @@ BAG-Fundstelle
 01.01.1998
 01.01.2011
 01.08.2007
-01.01.2011
-01.08.2013
-01.08.2013
-01.01.1998
-01.08.2002
-01.08.2013
-01.08.2008
 
 eingefügt
 eingefügt
@@ -5555,13 +5660,6 @@ eingefügt
 aufgehoben
 eingefügt
 Titel geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
 geändert
 
 02-22
@@ -5579,19 +5677,19 @@ geändert
 97-137
 09-148
 07-53
-09-148
-12-61
-12-61
-97-137
-02-22
-12-61
-08-75
+
+55
 
 432.210
 
-54
-
 Element
+Art. 61a Abs. 1
+Art. 62 Abs. 1
+Art. 62 Abs. 2
+Art. 62 Abs. 3
+Art. 62 Abs. 3
+Art. 64 Abs. 1
+Art. 65
 Art. 65 Abs. 1
 Art. 66
 Art. 66 Abs. 1
@@ -5622,6 +5720,13 @@ Art. 69 Abs. 1
 Art. 69 Abs. 2
 
 Beschluss
+11.06.2009
+21.03.2012
+21.03.2012
+16.06.1997
+05.09.2001
+21.03.2012
+29.01.2008
 21.03.2012
 29.01.2008
 29.01.2008
@@ -5652,6 +5757,13 @@ Beschluss
 21.03.2012
 
 Inkrafttreten
+01.01.2011
+01.08.2013
+01.08.2013
+01.01.1998
+01.08.2002
+01.08.2013
+01.08.2008
 01.08.2013
 01.08.2008
 01.08.2008
@@ -5682,6 +5794,13 @@ Inkrafttreten
 01.08.2013
 
 Änderung
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
 geändert
 Titel geändert
 geändert
@@ -5720,13 +5839,6 @@ Art. 71a Abs. 1, d
 Art. 71b
 Titel 13
 Art. 72
-Art. 72 Abs. 1
-Art. 72 Abs. 2
-Art. 72 Abs. 3
-Art. 72 Abs. 3
-Art. 72 Abs. 4
-Art. 72 Abs. 5
-Art. 73
 
 14.12.2004
 29.01.2008
@@ -5737,13 +5849,6 @@ Art. 73
 29.01.2008
 29.01.2008
 29.01.2008
-29.01.2008
-29.01.2008
-05.09.2001
-21.03.2012
-29.01.2008
-29.01.2008
-20.01.1993
 
 01.01.2007
 01.08.2008
@@ -5754,13 +5859,6 @@ Art. 73
 01.08.2008
 01.08.2008
 01.08.2008
-01.08.2008
-01.08.2008
-01.08.2002
-01.08.2013
-01.08.2008
-01.08.2008
-01.08.1994
 
 geändert
 geändert
@@ -5771,15 +5869,15 @@ geändert
 eingefügt
 geändert
 Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
 
 BAG-Fundstelle
+09-148
+12-61
+12-61
+97-137
+02-22
+12-61
+08-75
 12-61
 08-75
 08-75
@@ -5817,16 +5915,16 @@ Kindergartenoder Schuljahres
 08-75
 08-75
 08-75
-08-75
-08-75
-02-22
-12-61
-08-75
-08-75
-94-47
 
-55
+432.210
 Element
+Art. 72 Abs. 1
+Art. 72 Abs. 2
+Art. 72 Abs. 3
+Art. 72 Abs. 3
+Art. 72 Abs. 4
+Art. 72 Abs. 5
+Art. 73
 Art. 73
 Art. 73 Abs. 1
 Art. 73 Abs. 1
@@ -5834,6 +5932,7 @@ Art. 73 Abs. 2
 Art. 73 Abs. 3
 Art. 73 Abs. 4
 Art. 73 Abs. 5
+Art. 74 Abs. 2
 Art. 74 Abs. 2
 Art. 74 Abs. 2
 Art. 74 Abs. 2
@@ -5851,8 +5950,15 @@ Art. T2-1
 Titel T3
 Art. T3-1
 
-432.210
+56
 Beschluss
+29.01.2008
+29.01.2008
+05.09.2001
+21.03.2012
+29.01.2008
+29.01.2008
+20.01.1993
 29.01.2008
 21.03.2012
 19.11.2015
@@ -5865,6 +5971,7 @@ Beschluss
 29.01.2008
 01.02.2011
 21.03.2012
+29.03.2018
 20.01.1993
 20.01.1993
 20.01.1993
@@ -5879,6 +5986,13 @@ Beschluss
 
 Inkrafttreten
 01.08.2008
+01.08.2008
+01.08.2002
+01.08.2013
+01.08.2008
+01.08.2008
+01.08.1994
+01.08.2008
 01.08.2013
 01.01.2017
 01.01.2017
@@ -5890,6 +6004,7 @@ Inkrafttreten
 01.08.2008
 01.08.2012
 01.08.2013
+01.01.2019
 01.08.1994
 01.08.1994
 01.08.1994
@@ -5903,6 +6018,13 @@ Inkrafttreten
 01.08.2013
 
 Änderung
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
 eingefügt
 geändert
 geändert
@@ -5911,6 +6033,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -5929,6 +6052,13 @@ eingefügt
 
 BAG-Fundstelle
 08-75
+08-75
+02-22
+12-61
+08-75
+08-75
+94-47
+08-75
 12-61
 16-068
 16-068
@@ -5940,6 +6070,7 @@ BAG-Fundstelle
 08-75
 11-105 | 12-11
 12-61
+18-064
 94-47
 94-47
 94-47
