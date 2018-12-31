@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "881"
 title: "Gesetz über die Ergänzungsleistungen zur AHV/IV"
 lang: "de"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/58161/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/58162/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11001"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 881
 Gesetz
 über die Ergänzungsleistungen zur AHV/IV
-vom 10. September 2007 (Stand 1. März 2017)
+vom 10. September 2007 (Stand 1. Januar 2019)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 13. März 2007 1,
@@ -82,7 +82,7 @@ Spitälern leben, beträgt der Vermögensverzehr ein Fünftel des bundesrechtlic
 Vergütung von Krankheits- und Behinderungskosten
 Krankheits- und Behinderungskosten für Leistungen im Sinn von Artikel 14 Absatz 1
 ELG werden übernommen, wenn die Leistungen wirtschaftlich und zweckmässig sind
-und die Kosten nicht von Versicherungen oder Dritten übernommen wurden. Die Ausgleichskasse Luzern kann die Wirtschaftlichkeit und die Zweckmässigkeit abklären lassen.
+und die Kosten nicht von Versicherungen oder Dritten übernommen wurden. Das Sozialversicherungszentrum des Kantons Luzern kann die Wirtschaftlichkeit und die Zweckmässigkeit abklären lassen. *
 1
 
 2
@@ -93,16 +93,15 @@ Der Regierungsrat regelt die Einzelheiten in einer Verordnung. Insbesondere beze
 § 7
 
 Organisation
-Die Durchführung dieses Gesetzes wird der Ausgleichskasse Luzern übertragen. Der
-Kanton vergütet ihr die daraus entstehenden Verwaltungskosten. Die Gemeinden tragen
-50 Prozent dieser Kosten. Für die Ermittlung des Anteils der einzelnen Gemeinden gilt
-§ 12 Absatz 3 sinngemäss. *
+Die Durchführung dieses Gesetzes wird dem Sozialversicherungszentrum übertragen.
+Der Kanton vergütet ihm die daraus entstehenden Verwaltungskosten. Die Gemeinden
+tragen 50 Prozent dieser Kosten. Für die Ermittlung des Anteils der einzelnen Gemeinden gilt § 12 Absatz 3 sinngemäss. *
 1
 
 2
 
-Die AHV-Zweigstellen nehmen die ihnen von der Ausgleichskasse übertragenen Aufgaben aus diesem Gesetz wahr. Die damit verbundenen Verwaltungskosten trägt die
-Gemeinde.
+Die AHV-Zweigstellen nehmen die ihnen vom Sozialversicherungszentrum übertragenen Aufgaben aus diesem Gesetz wahr. Die damit verbundenen Verwaltungskosten trägt
+die Gemeinde. *
 
 Nr. 881
 
@@ -111,13 +110,15 @@ Nr. 881
 § 8
 
 Information
-Die Ausgleichskasse informiert mögliche anspruchsberechtigte Personen in angemessener Weise über die Ergänzungsleistungen. Kantonale und kommunale Amtsstellen, Sozialdienste, Beratungsstellen und Heime stellen die dazu erforderlichen Daten auf Anfrage kostenlos zur Verfügung.
+Das Sozialversicherungszentrum informiert mögliche anspruchsberechtigte Personen in
+angemessener Weise über die Ergänzungsleistungen. Kantonale und kommunale Amtsstellen, Sozialdienste, Beratungsstellen und Heime stellen die dazu erforderlichen Daten
+auf Anfrage kostenlos zur Verfügung. *
 1
 
 § 9
 
 Anmeldung
-Ergänzungsleistungen sind mit einem Anmeldeformular in der Regel bei der AHVZweigstelle des Wohnsitzes oder bei der Ausgleichskasse geltend zu machen.
+Ergänzungsleistungen sind mit einem Anmeldeformular in der Regel bei der AHVZweigstelle des Wohnsitzes oder beim Sozialversicherungszentrum geltend zu machen. *
 1
 
 § 10
@@ -149,7 +150,8 @@ Aufwands für Ergänzungsleistungen zu einer AHV-Rente. *
 3
 
 Der Anteil der einzelnen Gemeinden am Aufwand berechnet sich nach Massgabe der
-ständigen Wohnbevölkerung.
+ständigen Wohnbevölkerung des Vorjahres gemäss den Erhebungen der Lustat Statistik
+Luzern. *
 
 3
 
@@ -202,25 +204,49 @@ Element
 Erlass
 § 3 Abs. 2
 § 5 Abs. 1
+§ 6 Abs. 1
 § 7 Abs. 1
+§ 7 Abs. 1
+§ 7 Abs. 2
+§ 8 Abs. 1
+§ 9 Abs. 1
 § 12 Abs. 2
+§ 12 Abs. 3
 
 Beschlussdatum
 10.09.2007
 13.09.2010
 01.12.2014
+10.09.2018
 11.03.2013
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
 12.12.2016
+10.09.2018
 
 Inkrafttreten
 01.01.2008
 01.01.2011
 01.01.2016
+01.01.2019
 01.01.2014
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.03.2017
+01.01.2019
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -230,8 +256,14 @@ Fundstelle G
 K 2007 2497 | G 2007 372
 G 2010 276
 G 2015 70
+G 2018-066
 G 2013 231
+G 2018-066
+G 2018-066
+G 2018-066
+G 2018-066
 G 2017-034
+G 2018-066
 
 6
 
@@ -244,6 +276,12 @@ Beschlussdatum
 11.03.2013
 01.12.2014
 12.12.2016
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
 
 Inkrafttreten
 01.01.2008
@@ -251,6 +289,12 @@ Inkrafttreten
 01.01.2014
 01.01.2016
 01.03.2017
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
@@ -258,9 +302,21 @@ Erlass
 § 7 Abs. 1
 § 5 Abs. 1
 § 12 Abs. 2
+§ 6 Abs. 1
+§ 7 Abs. 1
+§ 7 Abs. 2
+§ 8 Abs. 1
+§ 9 Abs. 1
+§ 12 Abs. 3
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -272,3 +328,9 @@ G 2010 276
 G 2013 231
 G 2015 70
 G 2017-034
+G 2018-066
+G 2018-066
+G 2018-066
+G 2018-066
+G 2018-066
+G 2018-066
