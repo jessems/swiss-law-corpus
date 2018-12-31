@@ -4,8 +4,8 @@ sr: "331"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/694"
 title: "Verordnung vom 29. September 2006 über das Strafregister (VOSTRA-Verordnung)"
 lang: "de"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/694/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-694-20170901-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/694/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-694-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 331
 
 (VOSTRA-Verordnung)
-vom 29. September 2006 (Stand am 1. September 2017)
+vom 29. September 2006 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 367 Absätze 3 und 6 des Strafgesetzbuches1 (StGB)
@@ -261,22 +261,17 @@ JStG, Art. 50d Abs. 1 MStG),
 4. die Anordnung eines zusätzlichen oder nachträglichen Verbots
 (Art. 67d Abs. 1 und 2 StGB, Art. 18 und 19 Abs. 4 JStG, Art. 50d
 Abs. 1 und 2 MStG),
-5. die zeitliche Verlängerung des Verbots (Art. 67 Abs. 6 und 67b Abs. 5
-StGB, Art. 18 JStG, Art. 50 Abs. 6 und 50b Abs. 5 MStG),
-6. die Anordnung oder Aufhebung der Bewährungshilfe (Art. 67c Abs. 7
-StGB, Art. 50c Abs. 7 MStG).
-Art. 6
+5.16 die zeitliche Verlängerung des Verbots (Art. 67 Abs. 2bis und 67b
+Abs. 5 StGB, Art. 18 JStG, Art. 50 Abs. 2bis und 50b Abs. 5 MStG),
+6.17 die Anordnung oder Aufhebung der Bewährungshilfe (Art. 67c Abs. 7
+und 7bis StGB, Art. 50c Abs. 7 und 7bis MStG).
 
-Vollzugsentscheide und Vollzugsdaten16
-
-1 In VOSTRA werden folgende Entscheide eingetragen, die den Vollzug der Strafen
-
-oder Massnahmen betreffen:
 12
 13
 14
 15
 16
+17
 
 4
 
@@ -286,20 +281,29 @@ SR 321.0
 SR 311.1
 Fassung gemäss Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 4461).
-Fassung gemäss Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4461).
+Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4779).
+Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4779).
 
 VOSTRA-Verordnung
 
+Art. 6
+
 331
 
+Vollzugsentscheide und Vollzugsdaten18
+
+1 In VOSTRA werden folgende Entscheide eingetragen, die den Vollzug der Strafen
+
+oder Massnahmen betreffen:
 a.
 
 die Entscheide der zuständigen Behörde oder des Gerichts nach den folgenden Bestimmungen:
 1. StGB: Artikel 62 Absätze 1–4, 62a Absätze 1–3 und 5, 62c Absätze 1–4,
 63a Absatz 2, 63b Absätze 2, 4 und 5, 64a Absätze 1–3, 95 Absätze 4
 und 5, 86 (einschliesslich der bedingten Entlassung aus einer Umwandlungsfeiheitsstrafe), 87 und 89 Absatz 2,
-2. JStG17: Artikel 18, 19, 28 Absatz 1, 29 Absätze 1–3 und 31 Absätze 1–3;
+2. JStG19: Artikel 18, 19, 28 Absatz 1, 29 Absätze 1–3 und 31 Absätze 1–3;
 
 b.
 
@@ -307,24 +311,33 @@ die Begnadigung und die Amnestie.
 
 2 Ist gegen eine Person in der Schweiz ein Tätigkeitsverbot oder ein Kontakt- und
 
-Rayonverbot nach StGB oder MStG18 ausgesprochen worden, so muss die für den
+Rayonverbot nach StGB oder MStG20 ausgesprochen worden, so muss die für den
 Vollzug einer Freiheitstrafe oder freiheitsentziehenden Massnahme zuständige
 Vollzugsbehörde das entsprechende Eintritts- und Austrittsdatum in VOSTRA
-eintragen, sofern das Urteil, das die Grundlage für den Freiheitsentzug bildet, ebenfalls in VOSTRA eingetragen werden muss.19
+eintragen, sofern das Urteil, das die Grundlage für den Freiheitsentzug bildet, ebenfalls in VOSTRA eingetragen werden muss.21
 3 Enthält ein Urteil ein Tätigkeitsverbot oder ein Kontakt- und Rayonverbot nach
 
 StGB oder MStG und wurde beim Vollzug dieses Urteils der bedingte Straf- oder
 Massnahmenvollzug widerrufen, so ist die endgültige Entlassung aus der vollständig
 vollzogenen Freiheitsstrafe oder die endgültige Entlassung gemäss Artikel 62b
-Absatz 2 StGB in VOSTRA einzutragen.20
+Absatz 2 StGB in VOSTRA einzutragen.22
 4 Ist gegen eine Person in der Schweiz eine Landesverweisung angeordnet worden,
 
 so muss die zuständige Behörde folgende Vollzugsentscheide und nachträglich
 erhobenen Vollzugsdaten in VOSTRA eintragen oder melden:
+
+18
+19
+20
+21
+22
+23
+24
+
 a.
 
 das effektive oder das von der Vollzugsbehörde festgelegte Ausreisedatum
-nach Artikel 17a der Verordnung vom 19. September 200621 zum Strafgesetzbuch und zum Militärstrafgesetz sowie die Angabe des Ausreisegrundes:
+nach Artikel 17a der Verordnung vom 19. September 200623 zum Strafgesetzbuch und zum Militärstrafgesetz sowie die Angabe des Ausreisegrundes:
 Ausschaffung, Auslieferung, Überstellung zum Zwecke des Sanktionsvollzugs im Ausland, freiwillige Ausreise;
 
 b.
@@ -333,25 +346,10 @@ den Aufschub des Vollzugs der Landesverweisung;
 
 c.
 
-die Aufhebung des Aufschubs des Vollzugs der Landesverweisung.22
+die Aufhebung des Aufschubs des Vollzugs der Landesverweisung.24
 
-Art. 7
-
-Hängige Strafverfahren
-
-In VOSTRA werden eingetragen:
-a.
-
-17
-18
-19
-20
-21
-22
-
-Personen, gegen die in der Schweiz ein Strafverfahren wegen Verbrechen
-oder Vergehen nach Bundesrecht hängig ist; angegeben werden:
-
+Fassung gemäss Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4461).
 SR 311.1
 SR 321.0
 Eingefügt durch Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
@@ -367,15 +365,19 @@ Eingefügt durch Ziff. I 10 der V vom 1. Febr. 2017 über die Einführung der La
 
 Strafregister
 
-1.
-2.
-3.
-4.
+Art. 7
 
-der Personaliendatensatz der beschuldigten Person,
-das Datum, an dem das Strafverfahren eröffnet wurde,
-die zuständige Verfahrensleitung (inkl. Referenzzeichen),
-die der beschuldigten Person vorgeworfenen Straftaten;
+Hängige Strafverfahren
+
+In VOSTRA werden eingetragen:
+a.
+
+Personen, gegen die in der Schweiz ein Strafverfahren wegen Verbrechen
+oder Vergehen nach Bundesrecht hängig ist; angegeben werden:
+1. der Personaliendatensatz der beschuldigten Person,
+2. das Datum, an dem das Strafverfahren eröffnet wurde,
+3. die zuständige Verfahrensleitung (inkl. Referenzzeichen),
+4. die der beschuldigten Person vorgeworfenen Straftaten;
 
 b.
 
@@ -405,21 +407,20 @@ a.
 die Urteile wegen Verstössen gegen Strafbestimmungen des kantonalen
 Rechts;
 
-b.23 die Verurteilungen, bei denen von der Bestrafung abgesehen wird und die
+b.25 die Verurteilungen, bei denen von der Bestrafung abgesehen wird und die
 nicht zugleich eintragungspflichtige Massnahmen umfassen;
-bbis.24 Auslandurteile, die nur eine Landesverweisung enthalten;
+bbis.26 Auslandurteile, die nur eine Landesverweisung enthalten;
 
-23
-24
 25
 26
+27
 
 6
 
 c.
 
 die freisprechenden Urteile, welche einzig eine Veröffentlichung des Urteils
-(Art. 68 StGB und Art. 50b MStG25), eine Einziehung (Art. 69–72 StGB und
+(Art. 68 StGB und Art. 50b MStG27), eine Einziehung (Art. 69–72 StGB und
 Art. 51–52 MStG) oder eine Verwendung zu Gunsten des Geschädigten
 (Art. 73 StGB und Art. 53 MStG) enthalten;
 
@@ -432,20 +433,20 @@ e.
 die Entscheide, welche:
 1. Geldstrafe oder Busse in gemeinnützige Arbeit oder Freiheitsstrafe
 umwandeln,
-2. gemeinnützige Arbeit in Geldstrafe, Busse oder Freiheitsstrafe umwandeln,
-3.26 persönliche Leistung in Busse oder Freiheitsentzug umwandeln,
 Fassung gemäss Ziff. I 10 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 Eingefügt durch Ziff. I 10 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 SR 321.0
-Eingefügt durch Ziff. I 2 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2013
-(AS 2010 5971).
 
 VOSTRA-Verordnung
 
 331
 
-4.27 Busse in persönliche Leistung oder Freiheitsentzug umwandeln,
-5.28 Freiheitsentzug in persönliche Leistung umwandeln;
+2.
+
+gemeinnützige Arbeit in Geldstrafe, Busse oder Freiheitsstrafe umwandeln,
+3.28 persönliche Leistung in Busse oder Freiheitsentzug umwandeln,
+4.29 Busse in persönliche Leistung oder Freiheitsentzug umwandeln,
+5.30 Freiheitsentzug in persönliche Leistung umwandeln;
 f.
 
 die Ordnungs- und Disziplinarstrafen;
@@ -460,7 +461,7 @@ Datensätze und Datenbearbeitungsrechte
 
 1 Die Datensätze und die dazugehörigen Datenfelder von VOSTRA sind in An-
 
-hang 1 geregelt.29
+hang 1 geregelt.31
 2 Die Berechtigungen der Bundesbehörden und der kantonalen Behörden zur Bear-
 
 beitung dieser Daten sind in den Anhängen 2 beziehungsweise 3 tabellarisch dargestellt.
@@ -481,7 +482,7 @@ Strafverfahrens beziehungsweise seit Eintritt der Änderung in VOSTRA einzutrage
 4 Die Eintragung eines hängigen Strafverfahrens kann zurückgestellt werden, so-
 
 lange die Eintragung den Zweck des Strafverfahrens in Frage stellt.
-Art. 11a30
+Art. 11a32
 
 Daten betreffend die Bestellung von Privatauszügen
 und Sonderprivatauszügen
@@ -490,18 +491,15 @@ und Sonderprivatauszügen
 
 Sonderprivatauszügen (Art. 25b) betreffen, werden in VOSTRA sowie in einer
 separaten Hilfsdatenbank eingetragen und verarbeitet.
-2 In
 
-der Hilfsdatenbank werden keine besonders schützenswerten Personendaten
-eingetragen. Die Hilfsdatenbank dient ausschliesslich der Abwicklung der Bestellungen und enthält folgende Daten:
-a.
-
-27
 28
 29
 30
+31
+32
 
-personenbezogene Daten zur Identifizierung und Lokalisierung der bestellenden Person;
+Eingefügt durch Ziff. I 2 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2013
+(AS 2010 5971).
 Eingefügt durch Ziff. I 2 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2013
 (AS 2010 5971).
 Eingefügt durch Ziff. I 2 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2013
@@ -516,6 +514,14 @@ Eingefügt durch Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
 331
 
 Strafregister
+
+2 In
+
+der Hilfsdatenbank werden keine besonders schützenswerten Personendaten
+eingetragen. Die Hilfsdatenbank dient ausschliesslich der Abwicklung der Bestellungen und enthält folgende Daten:
+a.
+
+personenbezogene Daten zur Identifizierung und Lokalisierung der bestellenden Person;
 
 b.
 
@@ -546,7 +552,7 @@ stelle in VOSTRA übernommen.
 Art. 12
 1 Aus VOSTRA werden unverzüglich entfernt:
 
-a.31 Eintragungen in den Fällen nach den Artikeln 369 und 369a StGB;
+a.33 Eintragungen in den Fällen nach den Artikeln 369 und 369a StGB;
 b.
 
 Eintragungen über Personen, deren Tod von einer Behörde gemeldet wird;
@@ -569,18 +575,10 @@ Ersuchen um Auszug aus einem ausländischen Strafregister, sobald die Anfrage vo
 nach den Regeln für die Entfernung bedingter Strafen (Art. 369 Abs. 3 StGB).
 3 Die Entfernungsfristen nach Artikel 369a StGB gelten auch für Berufsverbote
 
-gestützt auf frühere Fassungen des StGB oder des MStG32, die zum Schutz von
+gestützt auf frühere Fassungen des StGB oder des MStG34, die zum Schutz von
 Minderjährigen oder anderen besonders schutzbedürftigen Personen angeordnet
-worden sind.33
-4 Bei Auslandurteilen wird die Dauer eines Tätigkeitsverbots oder eines Kontakt-
+worden sind.35
 
-und Rayonverbots nach der im Urteil angegebenen Dauer berechnet.34
-5 Daten betreffend die Bestellung von Privatauszügen oder Sonderprivatauszügen
-
-(Art. 11a) werden ein Jahr nach der Bestellung der Auszüge entfernt.35
-
-31
-32
 33
 34
 35
@@ -592,19 +590,21 @@ Fassung gemäss Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
 SR 321.0
 Eingefügt durch Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 4461).
-Eingefügt durch Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4461).
-Eingefügt durch Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4461).
 
 VOSTRA-Verordnung
 
 331
 
+4 Bei Auslandurteilen wird die Dauer eines Tätigkeitsverbots oder eines Kontakt-
+
+und Rayonverbots nach der im Urteil angegebenen Dauer berechnet.36
+5 Daten betreffend die Bestellung von Privatauszügen oder Sonderprivatauszügen
+
+(Art. 11a) werden ein Jahr nach der Bestellung der Auszüge entfernt.37
 6 Das Gesuch nach Artikel 369 Absatz 5bis dritter Satz StGB um Berechnung der
 
 Frist zur Entfernung eines Urteils mit Landesverweisung nach Erwerb des Schweizer Bürgerrechts ist zusammen mit der Einbürgerungsbestätigung an das BJ zu
-richten.36
+richten.38
 
 5. Abschnitt: Beteiligte Behörden und ihre Eintragungs-, Melde- und
 Mitwirkungspflichten
@@ -622,8 +622,8 @@ b.
 
 ausländische Urteile gemäss Artikel 3 Absatz 1 Buchstabe e;
 
-c.37 Urteile, die ein Tätigkeitsverbot oder ein Kontakt- und Rayonverbot enthalten;
-d.38 nachträgliche Entscheide gemäss Artikel 5 Buchstabe c.
+c.39 Urteile, die ein Tätigkeitsverbot oder ein Kontakt- und Rayonverbot enthalten;
+d.40 nachträgliche Entscheide gemäss Artikel 5 Buchstabe c.
 2 Es bearbeitet folgende Gesuche um Auszug aus VOSTRA:
 
 a.
@@ -643,30 +643,26 @@ Gesuche ausländischer Behörden.
 einem ausländischen Strafregister.
 4 Es teilt Verurteilungen und nachträgliche Entscheide gegen ausländische Staatsan-
 
-gehörige gestützt auf das Europäische Übereinkommen vom 20. April 195939 über
+gehörige gestützt auf das Europäische Übereinkommen vom 20. April 195941 über
 die Rechtshilfe in Strafsachen und auf die bestehenden Staatsverträge dem Heimatstaat mit, sofern dieser bekannt ist. Das Eidgenössische Justiz- und Polizeidepartement (EJPD) kann Weisungen über die Mitteilungen an Behörden des Auslandes
 erlassen.
-Art. 14
-
-Kantonale Koordinationsstellen
-
-1 Die kantonalen Koordinationsstellen haben folgende Aufgaben:
-
-a.40 Sie tragen die hängigen Strafverfahren, die Urteile, die nachträglichen Entscheide und die Vollzugsentscheide der nicht an VOSTRA angeschlossenen
 36
 37
 38
 39
 40
+41
 
+Eingefügt durch Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4461).
+Eingefügt durch Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4461).
 Eingefügt durch Ziff. I 10 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 Eingefügt durch Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 4461).
 Eingefügt durch Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 4461).
 SR 0.351.1
-Fassung gemäss Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4461).
 
 9
 
@@ -674,6 +670,13 @@ Fassung gemäss Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
 
 Strafregister
 
+Art. 14
+
+Kantonale Koordinationsstellen
+
+1 Die kantonalen Koordinationsstellen haben folgende Aufgaben:
+
+a.42 Sie tragen die hängigen Strafverfahren, die Urteile, die nachträglichen Entscheide und die Vollzugsentscheide der nicht an VOSTRA angeschlossenen
 kantonalen Behörden in VOSTRA ein. Ausgenommen sind die in Artikel 13
 Absatz 1 Buchstaben c und d genannten Fälle.
 b.
@@ -699,7 +702,7 @@ Art. 15
 Koordinationsstelle der Militärjustiz
 
 Die Koordinationsstelle der Militärjustiz hat folgende Aufgaben:
-a.41 Sie trägt die hängigen Strafverfahren, die Urteile, die nachträglichen Entscheide und die Vollzugsentscheide der nicht an VOSTRA angeschlossenen
+a.43 Sie trägt die hängigen Strafverfahren, die Urteile, die nachträglichen Entscheide und die Vollzugsentscheide der nicht an VOSTRA angeschlossenen
 Militärjustizbehörden in VOSTRA ein. Ausgenommen sind die in Artikel 13
 Absatz 1 Buchstaben c und d genannten Fälle.
 b.
@@ -726,8 +729,8 @@ VOSTRA angeschlossen sind:
 
 1
 
-41
 42
+43
 
 10
 
@@ -739,25 +742,23 @@ b.
 
 die Militärjustizbehörden;
 
-c.
-
-die Strafvollzugsbehörden;
-
-d.42
-
-die kantonalen Ausländerbehörden, soweit sie für den Vollzug der Landesverweisung zuständig sind.
-
 Fassung gemäss Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 4461).
-Eingefügt durch Ziff. I 10 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+Fassung gemäss Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4461).
 
 VOSTRA-Verordnung
 
+c.
+
 331
 
+die Strafvollzugsbehörden;
+
+d.44 die kantonalen Ausländerbehörden, soweit sie für den Vollzug der Landesverweisung zuständig sind.
 2 Ausgenommen sind die in Artikel 13 Absatz 1 Buchstaben c und d genannten
 
-Fälle.43
+Fälle.45
 Art. 17
 
 Nicht angeschlossene Behörden, die Daten zur Eintragung melden
@@ -766,17 +767,17 @@ Nicht angeschlossene Behörden, die Daten zur Eintragung melden
 
 Strafjustiz- und Strafvollzugsbehörden sowie die zum Vollzug der
 Landesverweisung zuständigen Ausländerbehörden, die nicht an VOSTRA angeschlossen sind, melden die Daten zur Eintragung in VOSTRA der zuständigen
-kantonalen Koordinationsstelle.44
+kantonalen Koordinationsstelle.46
 
 2 Die Militärjustizbehörden, die nicht an VOSTRA angeschlossen sind, melden ihre
 
 Daten zur Eintragung in VOSTRA der Koordinationsstelle der Militärjustiz. Das
 Oberauditorat regelt die Einzelheiten.
-2bis Die kantonalen Koordinationsstellen und die Koordinationsstelle der Militärjustiz melden Urteile und nachträgliche Entscheide nach Artikel 13 Absatz 1 Buchstaben c und d an das BJ weiter.45
+2bis Die kantonalen Koordinationsstellen und die Koordinationsstelle der Militärjustiz melden Urteile und nachträgliche Entscheide nach Artikel 13 Absatz 1 Buchstaben c und d an das BJ weiter.47
 3 Die Strafjustiz- und die Rechtshilfebehörden des Bundes, die nicht an VOSTRA
 
 angeschlossen sind, sowie die Verwaltungsbehörden des Bundes und der Kantone,
-die Strafentscheide gestützt auf Bundesrecht fällen und nicht an VOSTRA angeschlossen sind, melden die Daten zur Eintragung in VOSTRA dem BJ.46
+die Strafentscheide gestützt auf Bundesrecht fällen und nicht an VOSTRA angeschlossen sind, melden die Daten zur Eintragung in VOSTRA dem BJ.48
 4 Die für die Begnadigung oder die Amnestie zuständigen Behörden des Bundes
 
 melden die Begnadigung oder die Amnestie zur Eintragung in VOSTRA dem BJ.
@@ -793,17 +794,14 @@ schriftsgemäss bearbeitet werden.
 2 Sie vergewissern sich, dass die Daten, die sie in VOSTRA eintragen oder der
 
 zuständigen Stelle melden, vollständig, richtig und nachgeführt sind.
-3 Ergeben sich der eintragenden Behörde Zweifel über die Richtigkeit der Angaben
 
-oder sind diese unvollständig, so sendet sie die Meldung an die meldende Behörde
-zur Nachprüfung zurück oder beschafft sich durch Nachfragen die nötigen Ergänzungen. Sie kann für die Überprüfung einer Eintragung den Strafregisterauszug einer
-Person ausdrucken; dieser Ausdruck ist nach der Überprüfung der eingetragenen
-Daten zu vernichten.
-43
 44
 45
 46
+47
+48
 
+Eingefügt durch Ziff. I 10 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 Eingefügt durch Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 4461).
 Fassung gemäss Ziff. I 10 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
@@ -817,6 +815,12 @@ Fassung gemäss Ziff. I 10 der V vom 1. Febr. 2017 über die Einführung der Lan
 
 Strafregister
 
+3 Ergeben sich der eintragenden Behörde Zweifel über die Richtigkeit der Angaben
+
+oder sind diese unvollständig, so sendet sie die Meldung an die meldende Behörde
+zur Nachprüfung zurück oder beschafft sich durch Nachfragen die nötigen Ergänzungen. Sie kann für die Überprüfung einer Eintragung den Strafregisterauszug einer
+Person ausdrucken; dieser Ausdruck ist nach der Überprüfung der eingetragenen
+Daten zu vernichten.
 4 Die Behörden, die über ein Datenbearbeitungsrecht verfügen, sind nur insoweit zur
 
 Datenbearbeitung berechtigt, als sie diese Daten zur Erfüllung ihrer gesetzlichen
@@ -843,8 +847,8 @@ Meldung über die Nichtbewährung
 1 Stellt die eintragende Behörde bei der Urteilseintragung fest, dass eine bedingt
 
 ausgefällte Strafe widerrufen wurde, ohne dass eine Gesamtstrafe im Sinne von
-Artikel 46 Absatz 1 StGB, Artikel 40 Absatz 1 MStG47 oder Artikel 31 Absatz 2
-JStG48 gebildet wurde, so meldet sie den Widerruf der Behörde, die für den Vollzug
+Artikel 46 Absatz 1 StGB, Artikel 40 Absatz 1 MStG49 oder Artikel 31 Absatz 2
+JStG50 gebildet wurde, so meldet sie den Widerruf der Behörde, die für den Vollzug
 des widerrufenen Urteils zuständig ist.
 2 Stellt das BJ bei der Eintragung eines Auslandurteils fest, dass die im Ausland
 beurteilte Tat in die Probezeit einer bereits eingetragenen bedingt oder teilbedingt
@@ -857,13 +861,9 @@ Nichtbewährung der Vollzugsbehörde.
 Entlassung aus dem Straf- oder Massnahmenvollzug widerrufen wurde, ohne dass
 eine Gesamtstrafe im Sinne von Artikel 62a Absatz 2 oder 89 Absatz 6 StGB oder
 von Artikel 31 Absatz 2 JStG gebildet wurde, so meldet sie den Widerruf der Behörde, die für den Vollzug der durch den Widerruf vollziehbar gewordenen Reststrafe zuständig ist.
-4 Wurde eine Person bedingt begnadigt, so meldet die eintragende Behörde der
 
-zuständigen Begnadigungsbehörde, wenn diese Person wegen einer während der
-Probezeit begangenen strafbaren Handlung verurteilt wird.
-
-47
-48
+49
+50
 
 12
 
@@ -874,6 +874,11 @@ VOSTRA-Verordnung
 
 331
 
+4 Wurde eine Person bedingt begnadigt, so meldet die eintragende Behörde der
+
+zuständigen Begnadigungsbehörde, wenn diese Person wegen einer während der
+Probezeit begangenen strafbaren Handlung verurteilt wird.
+
 6. Abschnitt: Bekanntgabe von Daten
 Art. 21
 
@@ -881,19 +886,16 @@ Einsichtnahme durch Abrufverfahren
 
 1 Die Einsichtnahme durch ein Abrufverfahren richtet sich nach Artikel 367 Absät-
 
-ze 2, 2bis, 2ter und 4 StGB.49
+ze 2, 2bis, 2ter und 4 StGB.51
 2 Überdies kann das Bundesamt für Polizei durch ein Abrufverfahren Einsicht neh-
 
 men in Daten über Urteile nach Artikel 366 Absätze 1, 2, 3 Buchstaben a, b und d
-und 3bis StGB sowie über hängige Strafverfahren, sofern dies zur Erfüllung folgender Aufgaben nötig ist (Art. 367 Abs. 3 StGB):50
-a.51 Verhütung von Straftaten nach Artikel 2 Absätze 1 und 2 des Bundesgesetzes vom 21. März 199752 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS), soweit sie in seinen Zuständigkeitsbereich fällt;
+und 3bis StGB sowie über hängige Strafverfahren, sofern dies zur Erfüllung folgender Aufgaben nötig ist (Art. 367 Abs. 3 StGB):52
+a.53 Verhütung von Straftaten nach Artikel 2 Absätze 1 und 2 des Bundesgesetzes vom 21. März 199754 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS), soweit sie in seinen Zuständigkeitsbereich fällt;
 
-49
-50
 51
 52
 53
-
 54
 
 b.
@@ -922,25 +924,12 @@ f.
 
 Führung der Meldestelle Geldwäscherei;
 
-g.
-
-Verhängung und Aufhebung von Fernhaltemassnahmen gegenüber Ausländerinnen und Ausländern nach dem Bundesgesetz vom 26. März 193153 über
-Aufenthalt und Niederlassung der Ausländer sowie Vorbereitung von Ausweisungsentscheiden gemäss Artikel 121 Absatz 2 der Bundesverfassung54;
-
 Fassung gemäss Ziff. I 10 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 Fassung gemäss Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 4461).
 Fassung gemäss Anhang Ziff. 13 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6305).
 SR 120
-[BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 Abs. 2, 1991 362
-Ziff. II 11 1034 Ziff. III, 1995 146, 1999 1111 2262 Anhang Ziff. 1, 2000 1891 Ziff. IV 2,
-2002 685 Ziff. I 1 701 Ziff. I 1 3988 Anhang Ziff. 3, 2003 4557 Anhang Ziff. II 2, 2004
-1633 Ziff. I 1 4655 Ziff. I 1, 2005 5685 Anhang Ziff. 2, 2006 979 Art. 2 Ziff. 1 1931
-Art. 18 Ziff. 1 2197 Anhang Ziff. 3 3459 Anhang Ziff. 1 4745 Anhang Ziff. 1, 2007 359
-Anhang Ziff. 1. AS 2007 5437 Anhang Ziff. I]. Siehe heute: das BG vom 16. Dez. 2005
-über die Ausländerinnen und Ausländer (SR 142.20).
-SR 101
 
 13
 
@@ -948,62 +937,59 @@ SR 101
 
 Strafregister
 
+g.
+
+Verhängung und Aufhebung von Fernhaltemassnahmen gegenüber Ausländerinnen und Ausländern nach dem Bundesgesetz vom 26. März 193155 über
+Aufenthalt und Niederlassung der Ausländer sowie Vorbereitung von Ausweisungsentscheiden gemäss Artikel 121 Absatz 2 der Bundesverfassung56;
+
 h.
 
 Informationsvermittlung an das Europäische Polizeiamt Europol im Sinne
 von Artikel 355a StGB, sofern diese Daten von Europol für Zwecke gemäss
 den Buchstaben a und b benötigt werden;
 
-i.55 …
-j.56 Informationsvermittlung an ausländische SIRENE-Büros, sofern diese Daten
+i.57 …
+j.58 Informationsvermittlung an ausländische SIRENE-Büros, sofern diese Daten
 zur Koordinierung und Durchführung von Fernhaltemassnahmen von Ausländerinnen und Ausländern benötigt werden.
 3 Ferner können die für die Einbürgerung auf Stufe Kanton zuständigen kantonalen
 Behörden durch ein Abrufverfahren Einsicht nehmen in Daten über Urteile nach
 Artikel 366 Absätze 1, 2, 3 Buchstaben a, b und d und 3bis StGB sowie über hängige
 Strafverfahren, soweit dies für die Durchführung von Einbürgerungsverfahren nötig
-ist (Art. 367 Abs. 3 StGB).57
-4 …58
+ist (Art. 367 Abs. 3 StGB).59
+4 …60
 5 Die
 
 kantonalen Ausländerbehörden können durch ein Abrufverfahren Einsicht
 nehmen in Daten über Urteile nach Artikel 366 Absätze 1, 2, 3 Buchstaben a, b und
 d und 3bis StGB sowie über hängige Strafverfahren, soweit dies für Entscheide
-gemäss dem Ausländergesetz vom 16. Dezember 200559, die anhand von Strafdaten
-getroffen werden müssen, nötig ist.60
+gemäss dem Ausländer- und Integrationsgesetz vom 16. Dezember 200561 62, die
+anhand von Strafdaten getroffen werden müssen, nötig ist.63
 
 6 Behörden nach den Absätzen 2–5 können Urteile, die eine Landesverweisung aus
 
-der Schweiz enthalten, so lange einsehen, als die betroffene Person mit der Landesverweisung belegt ist. Dauert die Frist nach Artikel 369 Absätze 1–5 StGB länger,
-so ist sie für die Dauer der Einsichtsmöglichkeit massgebend.61
-Art. 22
-
-Auszüge für Schweizer Behörden auf schriftliches Gesuch hin
-
-1 Folgende an VOSTRA nicht angeschlossene Behörden können die zur Erfüllung
-
-der nachstehend genannten Aufgaben nötigen Daten über Urteile nach Artikel 366
-Absätze 1, 2, 3 Buchstaben a, b und d und 3bis StGB als Auszug aus VOSTRA
-einholen:62
-a.
+der Schweiz enthalten, so lange einsehen, als die betroffene Person mit der Landes-
 
 55
+
 56
 57
 58
-
 59
 60
+
 61
 62
+63
 
 14
 
-die Behörden nach Artikel 367
-Absatz 2 StGB:
-
-zur Erfüllung ihrer gesetzlichen Aufgaben
-nach Artikel 365 Absatz 2 StGB;
-
+[BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 Abs. 2, 1991 362
+Ziff. II 11 1034 Ziff. III, 1995 146, 1999 1111 2262 Anhang Ziff. 1, 2000 1891 Ziff. IV 2,
+2002 685 Ziff. I 1 701 Ziff. I 1 3988 Anhang Ziff. 3, 2003 4557 Anhang Ziff. II 2, 2004
+1633 Ziff. I 1 4655 Ziff. I 1, 2005 5685 Anhang Ziff. 2, 2006 979 Art. 2 Ziff. 1 1931
+Art. 18 Ziff. 1 2197 Anhang Ziff. 3 3459 Anhang Ziff. 1 4745 Anhang Ziff. 1, 2007 359
+Anhang Ziff. 1. AS 2007 5437 Anhang Ziff. I]. Siehe heute: das Ausländer- und Integrationsgesetz vom 16. Dez. 2005 (SR 142.20).
+SR 101
 Aufgehoben durch Anhang Ziff. 13 der V vom 12. Dez. 2008, mit Wirkung seit
 1. Jan. 2009 (AS 2008 6305).
 Eingefügt durch Ziff. I 10 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
@@ -1012,77 +998,80 @@ der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4461).
 Eingefügt durch Anhang Ziff. 13 der V vom 12. Dez. 2008 (AS 2008 6305). Aufgehoben
 durch Anhang 4 Ziff. II 4 der Nachrichtendienstverordnung vom 16. Aug. 2017, mit Wirkung seit 1. Sept. 2017 (AS 2017 4151).
 SR 142.20
+Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
 Eingefügt durch Ziff. I 10 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-Eingefügt durch Ziff. I 10 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-Fassung gemäss Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4461).
 
 331
 
 VOSTRA-Verordnung
 
+verweisung belegt ist. Dauert die Frist nach Artikel 369 Absätze 1–5 StGB länger,
+so ist sie für die Dauer der Einsichtsmöglichkeit massgebend.64
+Art. 22
+
+Auszüge für Schweizer Behörden auf schriftliches Gesuch hin
+
+1 Folgende an VOSTRA nicht angeschlossene Behörden können die zur Erfüllung
+
+der nachstehend genannten Aufgaben nötigen Daten über Urteile nach Artikel 366
+Absätze 1, 2, 3 Buchstaben a, b und d und 3bis StGB als Auszug aus VOSTRA
+einholen:65
+a.
+
+die Behörden nach Artikel 367
+Absatz 2 StGB:
+
+zur Erfüllung ihrer gesetzlichen Aufgaben
+nach Artikel 365 Absatz 2 StGB;
+
 b.
 
-die Verwaltungsbehörden des für die Durchführung von Strafverfahren;
-Bunddes und der Kantone, die
+die Verwaltungsbehörden des
+Bundes und der Kantone, die
 Strafentscheide gestützt auf
 Bundesrecht fällen:
 
+für die Durchführung von Strafverfahren;
+
 c.
 
-die für die internationale
-für internationale Rechtshilfe- und AusRechtshilfe zuständige Stelle des lieferungsverfahren;
-BJ:
+die für die internationale Rechts- für internationale Rechtshilfe- und Aushilfe zuständige Stelle des BJ: lieferungsverfahren;
 
 d.
 
-die kantonalen und kommunalen für die Verhängung und Aufhebung vorVormundschaftsbehörden63:
-mundschaftlicher Massnahmen64;
+die kantonalen und kommunalen für die Verhängung und Aufhebung vormundschaftlicher Massnahmen67;
+Vormundschaftsbehörden66:
 
-e.65 die für den fürsorgerischen Frei- für die Verhängung und Aufhebung des
-heitsentzug zuständigen
-fürsorgerischen Freiheitsentzuges;
-kantonalen Behörden:
+e.68 die für den fürsorgerischen Frei- für die Verhängung und Aufhebung des
+heitsentzug zuständigen kantona- fürsorgerischen Freiheitsentzuges;
+len Behörden:
 f.
 
 die für die Durchführung von
-Personensicherheitsprüfungen
-zuständigen kantonalen
-Behörden:
-
-für zivile und militärische Sicherheitsprüfungen im Sinne von Artikel 2 Absatz 4
-Buchstabe c BWIS66;
+für zivile und militärische SicherheitsPersonensicherheitsprüfungen prüfungen im Sinne von Artikel 2 Absatz 4
+zuständigen kantonalen Behör- Buchstabe c BWIS69;
+den:
 
 g.
 
-die für die Begnadigung
-zuständigen Behörden des
-Bundes und der Kantone:
+die für die Begnadigung zustän- für die Durchführung von Begnadigungsdigen Behörden des Bundes und verfahren;
+der Kantone:
 
-für die Durchführung von Begnadigungsverfahren;
+h.70 …
 
-h.67 …
-i.
-
-die gemäss Artikel 22 Absatz 1 für die Risikobeurteilung von Personen,
-BWIS für den Personenschutz bei denen Anhaltspunkte bestehen, dass sie
-zuständige Stelle des Bundes: eine Gefahr für schützenswerte Personen
-im Sinne von Artikel 22 Absatz 1 BWIS
-darstellen könnten;
-
-j.68 die Eidgenössische Revisionsaufsichtsbehörde:
-
-63
 64
-
 65
 66
 67
+
 68
+69
+70
 
-für die Erteilung oder den Entzug von Zulassungen von Revisoren und Revisionsexperten sowie die Verhängung von Massnahmen gegenüber natürlichen Personen,
-die für staatlich beaufsichtigte Revisionsunternehmen tätig sind.
-
+Eingefügt durch Ziff. I 10 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+Fassung gemäss Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4461).
 Seit Inkrafttreten des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und
 Kindesrecht; AS 2011 725) am 1. Jan. 2013: Kindes- und Erwachsenenschutzbehörden.
 Seit Inkrafttreten des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und
@@ -1092,8 +1081,6 @@ Kindesrecht; AS 2011 725) am 1. Jan. 2013: ist diese Bestimmung gegenstandslos.
 SR 120
 Aufgehoben durch Ziff. I der V vom 14. Dez. 2007, mit Wirkung seit 15. Febr. 2008
 (AS 2008 51).
-Eingefügt durch Ziff. II der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
-(AS 2012 6071).
 
 15
 
@@ -1101,23 +1088,65 @@ Eingefügt durch Ziff. II der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
 
 Strafregister
 
-1bis Die kantonale Behörde nach Artikel 316 Absatz 1bis des Zivilgesetzbuches69
+i.
+
+die gemäss Artikel 22 Absatz 1 für die Risikobeurteilung von Personen,
+BWIS für den Personenschutz bei denen Anhaltspunkte bestehen, dass sie
+zuständige Stelle des Bundes: eine Gefahr für schützenswerte Personen
+im Sinne von Artikel 22 Absatz 1 BWIS
+darstellen könnten;
+
+j.71 die Eidgenössische Revisionsaufsichtsbehörde:
+
+für die Erteilung oder den Entzug von Zulassungen von Revisoren und Revisionsexperten sowie die Verhängung von Massnahmen gegenüber natürlichen Personen,
+die für staatlich beaufsichtigte Revisionsunternehmen tätig sind.
+
+1bis Die kantonale Behörde nach Artikel 316 Absatz 1bis des Zivilgesetzbuches72
 
 kann zur Prüfung der Eignung künftiger Adoptiveltern nach Artikel 5 Absatz 6 der
-Adoptionsverordnung vom 29. Juni 201170 Daten über Urteile nach Artikel 366
-Absätze 1, 2, 3 Buchstaben a, b und d und 3bis StGB und über hängige Strafverfahren als Auszug aus VOSTRA einholen.71
+Adoptionsverordnung vom 29. Juni 201173 Daten über Urteile nach Artikel 366
+Absätze 1, 2, 3 Buchstaben a, b und d und 3bis StGB und über hängige Strafverfahren als Auszug aus VOSTRA einholen.74
 1ter Die nicht an VOSTRA angeschlossenen Behörden können zur Erfüllung der in
 
 Artikel 367 Absatz 2bis StGB genannten Aufgaben einen Auszug über Urteile nach
-Artikel 366 Absätze 1, 2 , 3 und 3bis StGB einholen.72
+Artikel 366 Absätze 1, 2 , 3 und 3bis StGB einholen.75
 1quater Die nicht an VOSTRA angeschlossenen Behörden nach Artikel 367 Absätze 2
 Buchstaben c–l und 2septies StGB sowie nach Absatz 1 Buchstaben b–j und Absatz 1bis des vorliegenden Artikels können Urteile, die eine Landesverweisung aus
 der Schweiz enthalten, so lange einsehen, als die betroffene Person mit der Landesverweisung belegt ist. Dauert die Frist nach Artikel 369 Absätze 1–5 StGB länger,
-so ist sie für die Dauer der Einsichtsmöglichkeit massgebend.73
+so ist sie für die Dauer der Einsichtsmöglichkeit massgebend.76
 2 Die Behörden reichen dazu ein schriftliches Gesuch beim BJ oder bei der kanto-
 
-nalen Koordinationsstelle ein.74
-Art. 22a75
+nalen Koordinationsstelle ein.77
+
+71
+72
+73
+74
+
+75
+76
+77
+
+16
+
+Eingefügt durch Ziff. II der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6071).
+SR 210
+SR 211.221.36
+Eingefügt durch Anhang Ziff. 2 der Adoptionsverordnung vom 29. Juni 2011
+(AS 2011 3637 5195). Fassung gemäss Ziff. I der V vom 19. Nov. 2014, in Kraft seit
+1. Jan. 2015(AS 2014 4461).
+Eingefügt durch Ziff. I 2 der V vom 3. Dez. 2010 (AS 2010 5971, 2011 5195). Fassung
+gemäss Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4461).
+Eingefügt durch Ziff. I 10 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+Fassung gemäss Anhang Ziff. 2 der Adoptionsverordnung vom 29. Juni 2011, in Kraft
+seit 1. Jan. 2012 (AS 2011 3637).
+
+VOSTRA-Verordnung
+
+Art. 22a78
+
+331
 
 Meldung von Daten an das Staatssekretariat für Migration
 
@@ -1146,45 +1175,18 @@ Gesetz dies vorsieht oder der ersuchende Staat Gegenrecht hält.
 2 Das EJPD kann Weisungen über die Abgabe von Auszügen an ausländische Be-
 
 hörden erlassen.
-69
-70
-71
-
-72
-73
-74
-75
-
-16
-
-SR 210
-SR 211.221.36
-Eingefügt durch Anhang Ziff. 2 der Adoptionsverordnung vom 29. Juni 2011
-(AS 2011 3637 5195). Fassung gemäss Ziff. I der V vom 19. Nov. 2014, in Kraft seit
-1. Jan. 2015(AS 2014 4461).
-Eingefügt durch Ziff. I 2 der V vom 3. Dez. 2010 (AS 2010 5971, 2011 5195). Fassung
-gemäss Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4461).
-Eingefügt durch Ziff. I 10 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-Fassung gemäss Anhang Ziff. 2 der Adoptionsverordnung vom 29. Juni 2011, in Kraft
-seit 1. Jan. 2012 (AS 2011 3637).
-Eingefügt durch Ziff. I 10 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-
-VOSTRA-Verordnung
-
 Art. 24
 
-331
-
-Privatauszug. Grundsätze76
+Privatauszug. Grundsätze79
 
 1 Die Abgabe von Auszügen an Privatpersonen erfolgt ausschliesslich durch das BJ.
 2 Die Privatperson hat sich über ihre Identität auszuweisen.
 3 Auszüge über Dritte dürfen nur mit deren schriftlicher Einwilligung an eine andere
 
-Person abgegeben werden.77
+Person abgegeben werden.80
 Art. 25
 
-Privatauszug. Inhalt78
+Privatauszug. Inhalt81
 
 1 Der Auszug für Privatpersonen enthält in jedem Fall folgende Daten aus dem
 
@@ -1208,8 +1210,28 @@ Adresse (Ziff. 1.10).
 2 Enthält das Strafregister ein Urteil, das gemäss Artikel 371 StGB im Privatauszug
 
 erscheint, so werden folgende Daten aus dem Datensatz über Urteile (Anhang 1
+
+78
+79
+80
+81
+
+Eingefügt durch Ziff. I 10 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+Fassung gemäss Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4461).
+Fassung gemäss Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4461).
+Fassung gemäss Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4461).
+
+17
+
+331
+
+Strafregister
+
 Ziff. 4) oder dem Datensatz über nachträgliche Entscheide, Vollzugsentscheide und
-Vollzugsdaten (Anhang 1 Ziff. 5) aufgeführt:79
+Vollzugsdaten (Anhang 1 Ziff. 5) aufgeführt:82
 1.
 
 Urteils-, Eröffnungs- und Rechtskraftdatum sowie verurteilende Behörde
@@ -1251,33 +1273,13 @@ Bussenbetrag, -währung, Ersatzfreiheitsstrafe (Ziff. 4.14);
 Dauer der Probezeit (Ziff. 4.15);
 
 10. Art der Massnahme (Ziff. 4.16);
-
-76
-77
-78
-79
-
-Fassung gemäss Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4461).
-Fassung gemäss Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4461).
-Fassung gemäss Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4461).
-Fassung gemäss Ziff. I 10 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-
-17
-
-331
-
-Strafregister
-
-11.80 beim Tätigkeitsverbot sowie Kontakt- und Rayonverbot: Inhalt gemäss Urteilsdispositiv, ohne Nennung des Namens derjenigen Person, zu welcher der
+11.83 beim Tätigkeitsverbot sowie Kontakt- und Rayonverbot: Inhalt gemäss Urteilsdispositiv, ohne Nennung des Namens derjenigen Person, zu welcher der
 Kontakt untersagt wird, Beginn (Datum), Dauer gemäss Urteilsdispositiv,
 Angaben zum Ruhen des Verbots (Datum des Antritts des Vollzugs, Datum
 des Austritts aus dem Vollzug), allfälliger Neubeginn des Fristenlaufs (Datum) und voraussichtliches Ende (Datum) des Verbots (Ziff. 4.17);
 12. Angabe, ob Weisung oder Bewährungshilfe (Ziff. 4.19);
 13. Nebenstrafen (Ziff. 4.20);
-13bis.81
+13bis.84
 bei der Landesverweisung: Dauer der Landesverweisung gemäss
 Urteilsdispositiv (Ziff. 4.22);
 14. Entscheiddatum (Ziff. 5.2);
@@ -1287,29 +1289,14 @@ Urteilsdispositiv (Ziff. 4.22);
 18. Strafe vollzogen, nicht vollzogen (Ziff. 5.6);
 19. Massnahme (Aufhebung, Änderung oder neue Massnahme) (Ziff. 5.7);
 20. Dauer der verlängerten Probezeit (Ziff. 5.8);
-21. Angabe, ob Weisung oder Bewährungshilfe (Ziff. 5.9);
-22. Verwarnung (Ziff. 5.10);
-23. Angabe, ob Widerruf oder kein Widerruf (Ziff. 5.11);
-24. Angabe, ob Rückversetzung oder keine Rückversetzung (Ziff. 5.12);
-25. Reststrafe (Ziff. 5.13);
-26. nachträglich bedingter Strafvollzug (Ziff. 5.14);
-27. Begnadigung und Amnestie (Ziff. 5.15);
-28.82 beim Tätigkeitsverbot sowie Kontakt- und Rayonverbot: Angaben gemäss
-Ziffer 11, Angaben des Referenzverbots, neuer Inhalt gemäss Entscheiddispositiv, ohne Nennung des Namens derjenigen Person, zu welcher der Kontakt untersagt wird, Angaben zur neuen Dauer, Datum der Wirksamkeit der
-Änderung, Aufhebungsdatum, Angaben zu Begleitmassnahmen (Ziff. 5.16);
-29.83 bei der Landesverweisung die folgenden nachträglich erhobenen Vollzugsdaten: das effektive Ausreisedatum oder, sofern dieses Datum nicht bekannt
-ist, das von der Vollzugsbehörde festgelegte Ausreisedatum sowie die
-80
-81
 82
 83
+84
 
 18
 
+Fassung gemäss Ziff. I 10 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 Fassung gemäss Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4461).
-Eingefügt durch Ziff. I 10 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-Eingefügt durch Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 4461).
 Eingefügt durch Ziff. I 10 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 
@@ -1317,31 +1304,24 @@ VOSTRA-Verordnung
 
 331
 
-Angabe des Ausreisegrundes: Ausschaffung, Auslieferung, Überstellung
-zum Zwecke des Sanktionsvollzugs im Ausland, freiwillige Ausreise (Ziff.
-5.17).
+21. Angabe, ob Weisung oder Bewährungshilfe (Ziff. 5.9);
+22. Verwarnung (Ziff. 5.10);
+23. Angabe, ob Widerruf oder kein Widerruf (Ziff. 5.11);
+24. Angabe, ob Rückversetzung oder keine Rückversetzung (Ziff. 5.12);
+25. Reststrafe (Ziff. 5.13);
+26. nachträglich bedingter Strafvollzug (Ziff. 5.14);
+27. Begnadigung und Amnestie (Ziff. 5.15);
+28.85 beim Tätigkeitsverbot sowie Kontakt- und Rayonverbot: Angaben gemäss
+Ziffer 11, Angaben des Referenzverbots, neuer Inhalt gemäss Entscheiddispositiv, ohne Nennung des Namens derjenigen Person, zu welcher der Kontakt untersagt wird, Angaben zur neuen Dauer, Datum der Wirksamkeit der
+Änderung, Aufhebungsdatum, Angaben zu Begleitmassnahmen (Ziff. 5.16);
+29.86 bei der Landesverweisung die folgenden nachträglich erhobenen Vollzugsdaten: das effektive Ausreisedatum oder, sofern dieses Datum nicht bekannt
+ist, das von der Vollzugsbehörde festgelegte Ausreisedatum sowie die Angabe des Ausreisegrundes: Ausschaffung, Auslieferung, Überstellung zum
+Zwecke des Sanktionsvollzugs im Ausland, freiwillige Ausreise (Ziff. 5.17).
 3 Enthält das Strafregister kein Urteil oder keines, das gemäss Artikel 371 StGB im
 
 Privatauszug erscheinen müsste, so enthält der Auszug die Aussage: «Ist im Strafregister nicht verzeichnet».
-Art. 25a84
-
-Privatauszug. Berechnung der Erscheinungsdauer im Privatauszug
-nach Artikel 371 Absatz 4 StGB
-
-1 Für ein Urteil, das keine der in Artikel 369 StGB erwähnten Sanktionen enthält,
-
-aber ein Verbot nach Artikel 67 Absatz 2, 3 oder 4 oder nach Artikel 67b StGB oder
-nach Artikel 50 Absatz 2, 3 oder 4 oder nach Artikel 50b MStG85, gilt als Referenzfrist im Sinne von Artikel 369 StGB zehn Jahre nach Eintritt der Rechtskraft. Das
-Urteil erscheint in Anwendung von Artikel 371 Absatz 4 StGB nach Ablauf von fünf
-Jahren nach Rechtskraft nicht mehr im Privatauszug. Artikel 371 Absatz 5 StGB ist
-anwendbar.
-2 Für ein Urteil, das weder eine in Artikel 369 StGB erwähnte Sanktion noch ein
-
-Verbot nach Absatz 1, aber ein Verbot nach Artikel 16a JStG86 enthält, gilt als
-Referenzfrist im Sinne von Artikel 369 StGB sieben Jahre nach Eintritt der Rechtskraft. Das Urteil erscheint in Anwendung von Artikel 371 Absatz 4 StGB, sofern die
-Voraussetzungen nach Artikel 371 Absatz 2 StGB erfüllt sind, nach Ablauf von
-dreieinhalb Jahren nach Rechtskraft nicht mehr im Privatauszug. Artikel 371 Absatz 5 StGB ist anwendbar.
-Art. 25b87
+Art. 25a87
+Art. 25b88
 
 Sonderprivatauszug. Grundsätze
 
@@ -1357,15 +1337,16 @@ Bestätigung nach Artikel 371a Absatz 2 StGB vorzulegen.
 
 Person abgegeben werden.
 
-84
 85
 86
 87
+88
 
 Eingefügt durch Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 4461).
-SR 321.0
-SR 311.1
+Eingefügt durch Ziff. I 10 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+Eingefügt durch Ziff. I der V vom 19. Nov. 2014 (AS 2014 4461). Aufgehoben durch
+Ziff. I der V vom 30. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4779).
 Eingefügt durch Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 4461).
 
@@ -1375,23 +1356,23 @@ Eingefügt durch Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
 
 Strafregister
 
-Art. 25c88
+Art. 25c89
 
-Sonderprivatauszug. Bestätigung des Arbeitgebers
-oder der Organisation
+Sonderprivatauszug. Bestätigung des Arbeitgebers, der Organisation
+oder der Bewilligungsbehörde90
 
-1 Die Bestätigung des Arbeitgebers oder der Organisation, der oder die den Sonder-
+1 Die Bestätigung des Arbeitgebers, der Organisation oder der Bewilligungsbehörde,
 
-privatauszug von der Privatperson verlangt, hat in jedem Fall folgende Daten zu
-enthalten:
+der oder die den Sonderprivatauszug von der Privatperson verlangt, hat in jedem Fall
+folgende Daten zu enthalten:
 a.
 
-Name, Adresse, Telefon und E-Mail-Adresse des Arbeitgebers oder der Organisation;
+Name, Adresse, Telefon und E-Mail-Adresse des Arbeitgebers, der Organisation oder der Bewilligungsbehörde;
 
 b.
 
 Name und Unterschrift einer für die Anstellung mitverantwortlichen Person
-des Arbeitgebers oder der Organisation;
+des Arbeitgebers, der Organisation oder der Bewilligungsbehörde;
 
 c.
 
@@ -1403,24 +1384,37 @@ Nachname, Vorname und Geburtsdatum der Privatperson;
 
 e.
 
-Tätigkeit der Privatperson beim Arbeitgeber oder der Organisation.
+Tätigkeit der Privatperson beim Arbeitgeber, bei der Organisation oder bei
+der Bewilligungsbehörde.91
 
 2 Mit der schriftlichen Bestätigung bescheinigt der Arbeitgeber oder die Organisa-
 
 tion, dass sich die Privatperson bei ihm oder ihr um eine berufliche oder organisierte
 ausserberufliche Tätigkeit bewirbt, die einen regelmässigen Kontakt mit Minderjährigen oder mit anderen besonders schutzbedürftigen Personen umfasst, oder eine
 solche Tätigkeit bei ihm oder ihr ausübt und dafür einen Sonderprivatauszug beibringen muss.
+2bis Mit der schriftlichen Bestätigung bescheinigt die Bewilligungsbehörde, dass die
+Privatperson sie um die Bewilligung zur Ausübung einer Tätigkeit nach Absatz 2
+ersucht und dafür einen Sonderprivatauszug beibringen muss.92
 3 Die Bestätigung ist nach deren Ausstellung drei Monate gültig.
 4 Das BJ überprüft die Bestätigungen stichprobenweise auf deren inhaltliche Kor-
 
 rektheit.
-Art. 25d89
+Art. 25d93
 
 Sonderprivatauszug. Inhalt
 
 1 Der Sonderprivatauszug enthält in jedem Fall folgende Daten aus dem Datensatz
 
 über Personen (Anhang 1 Ziff. 1):
+
+89
+90
+91
+92
+93
+
+20
+
 a.
 
 Nachname, Geburtsname, Vorname (Ziff. 1.2);
@@ -1432,8 +1426,22 @@ Geburtsdatum (Ziff. 1.4);
 c.
 
 Heimatort, Staatsangehörigkeit (Ziff. 1.6);
+Eingefügt durch Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4461).
+Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4779).
+Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4779).
+Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4779).
+Eingefügt durch Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4461).
+
+VOSTRA-Verordnung
 
 d.
+
+331
 
 Adresse (Ziff. 1.10).
 
@@ -1442,83 +1450,21 @@ Adresse (Ziff. 1.10).
 gemäss Absatz 4 im Sonderprivatauszug erscheint, so werden alle im Zusammenhang mit diesem Urteil in Artikel 25 Absatz 2 erwähnten Daten aufgeführt.
 3 Enthält das Strafregister kein Urteil, das gemäss Artikel 371a Absatz 3 StGB oder
 
-gemäss Absatz 4 im Sonderprivatauszug erscheint, so enthält der Auszug die Aussage: «Kein Tätigkeitsverbot und kein Kontakt- und Rayonverbot zum Schutz von
-Minderjährigen oder besonders schutzbedürftigen Personen eingetragen».
-88
-89
+gemäss Absatz 4 im Sonderprivatauszug erscheint, so enthält der Auszug die Aussage: «Kein Berufsverbot und Tätigkeitsverbot sowie kein Kontakt- und Rayonverbot
+zum Schutz von Minderjährigen oder besonders schutzbedürftigen Personen und
+kein Tätigkeitsverbot im Gesundheitsbereich mit direktem Patientenkontakt eingetragen».94
+4 Im Sonderprivatauszug erscheinen auch Urteile, die ein Berufsverbot oder ein
 
-20
-
-Eingefügt durch Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4461).
-Eingefügt durch Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4461).
-
-VOSTRA-Verordnung
-
-331
-
-4 Im Sonderprivatauszug erscheinen auch Urteile, die ein Berufsverbot gestützt auf
-
-frühere Fassungen des StGB oder des MStG90 enthalten, das zum Schutz von Minderjährigen oder anderen besonders schutzbedürftigen Personen angeordnet worden
-ist.
-Art. 25e91
-
-Sonderprivatauszug. Definition der Tätigkeit, für die ein
-Sonderprivatauszug nach Artikel 371a StGB verlangt werden darf
-
-1 Die Begriffe «berufliche Tätigkeit» sowie «organisierte ausserberufliche Tätigkeit»
-werden in Artikel 67a Absatz 1 StGB und Artikel 50a Absatz 1 MStG92 definiert.
-2 Als Tätigkeiten mit regelmässigem Kontakt zu Minderjährigen oder zu anderen
-
-besonders schutzbedürftigen Personen gelten:
-a.
-
-Tätigkeiten, die direkt und spezifisch gegenüber Minderjährigen oder anderen besonders schutzbedürftigen Personen ausgeübt werden, namentlich:
-1. Lehren oder Unterrichten,
-2. Erziehung oder Beratung,
-3. Betreuung oder Aufsicht,
-4. Pflege,
-5. körperliche Untersuchung oder Behandlung,
-6. psychologische Untersuchung oder Behandlung,
-7. Verpflegung,
-8. Transport,
-9. direkter Verkauf oder Verleih oder direkte Vermittlung von spezifisch
-für die Bedürfnisse von Minderjährigen oder anderen besonders schutzbedürftigen Personen bestimmten Objekten, sofern dies die Haupttätigkeit der Privatperson darstellt;
-
-b.
-
-andere Tätigkeiten, die vor allem oder wiederholt in Einrichtungen ausgeübt
-werden, die Dienstleistungen nach Buchstabe a anbieten; ausgenommen sind
-Tätigkeiten, bei denen örtlich oder zeitlich sichergestellt ist, dass kein Kontakt zu Minderjährigen oder anderen besonders schutzbedürften Personen
-stattfinden kann.
-
-3 Als besonders schutzbedürftig im Sinne von Artikel 67 Absatz 2 StGB gelten
-
-Personen, die aufgrund ihres Alters, einer Krankheit oder einer langfristigen körperlichen oder psychischen Beeinträchtigung bei alltäglichen Verrichtungen oder ihrer
-Lebensführung auf fremde Hilfe angewiesen sind.
-
-90
-91
-92
-
-SR 321.0
-Eingefügt durch Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4461).
-SR 321.0
-
-21
-
-331
-
-Strafregister
+Tätigkeitsverbot gestützt auf frühere Fassungen des StGB oder des MStG95 enthalten, das zum Schutz von Minderjährigen oder anderen besonders schutzbedürftigen
+Personen angeordnet worden ist.96
+Art. 25e97
 
 7. Abschnitt: Auskunftsrecht der betroffenen Personen
 Art. 26
 1 Jede Person kann beim BJ Auskunft darüber verlangen, ob in VOSTRA über sie
 
 ein Eintrag besteht. Gegebenenfalls kann sie den vollständigen sie betreffenden Eintrag einsehen; vorbehalten bleiben die Einschränkungen des Auskunftsrechts nach
-Artikel 9 des Bundesgesetzes vom 19. Juni 199293 über den Datenschutz (DSG).
+Artikel 9 des Bundesgesetzes vom 19. Juni 199298 über den Datenschutz (DSG).
 2 Wer sein Auskunftsrecht geltend machen will, hat sich über seine Identität auszu-
 
 weisen und ein schriftliches Gesuch einzureichen.
@@ -1531,6 +1477,27 @@ allen Einträgen einsehen. Dieses Schriftstück darf nicht ausgehändigt werden.
 
 kann sie ihre Ansprüche nach Artikel 25 DSG geltend machen.
 
+94
+95
+96
+97
+98
+
+Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4779).
+SR 321.0
+Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4779).
+Eingefügt durch Ziff. I der V vom 19. Nov. 2014 (AS 2014 4461). Aufgehoben durch
+Ziff. I der V vom 30. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4779).
+SR 235.1
+
+21
+
+331
+
+Strafregister
+
 8. Abschnitt: Datensicherheit und technische Anforderungen
 Art. 27
 
@@ -1540,11 +1507,11 @@ Datensicherheit
 
 a.
 
-die Bundesinformatikverordnung vom 26. September 200394;
+die Bundesinformatikverordnung vom 26. September 200399;
 
 b.
 
-die Verordnung vom 14. Juni 199395 zum Bundesgesetz über den Datenschutz.
+die Verordnung vom 14. Juni 1993100 zum Bundesgesetz über den Datenschutz.
 
 2 Die angeschlossenen Behörden treffen in ihrem Bereich die daraus resultierenden
 
@@ -1568,28 +1535,14 @@ genügen, die für die Informations- und Kommunikationstechnik des Bundes gelten
 
 2 Das EJPD erlässt Weisungen über die Einzelheiten.
 
-93
-94
-95
-
-22
-
-SR 235.1
-SR 172.010.58
-SR 235.11
-
-VOSTRA-Verordnung
-
-331
-
 9. Abschnitt: Gebühren und Aufteilung der Kosten
 Art. 30
 
-Gebühren für Privatauszüge und Sonderprivatauszüge96
+Gebühren für Privatauszüge und Sonderprivatauszüge101
 
 1 Das BJ erhebt für die Ausstellung von Privatauszügen und von Sonderprivatauszü-
 
-gen eine Gebühr von 20 Franken.97
+gen eine Gebühr von 20 Franken.102
 2 Werden über die gleiche Person mehrere Auszüge verlangt, so wird für jeden
 
 Auszug eine Gebühr von 20 Franken erhoben.
@@ -1598,9 +1551,26 @@ Auszug eine Gebühr von 20 Franken erhoben.
 
 gezogene Dritte, die Leistungen im Zahlungsverkehr, beim Inkasso sowie im Bereich der Übermittlung, der Kommunikation und der Abwicklung des Bestellwesens
 erbringen.
+99
+
+[AS 2003 3687, 2007 3401 Art. 22 Abs. 2, 2010 635 Anhang Ziff. 2, 2011 4491.
+AS 2011 6093 Art. 29 Abs. 1]. Siehe heute: die Bundesinformatikverordnung vom
+9. Dez. 2011 (SR 172.010.58).
+100 SR 235.11
+101 Fassung gemäss Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4461).
+102 Fassung gemäss Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4461).
+
+22
+
+VOSTRA-Verordnung
+
+331
+
 5 Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom
 
-8. September 200498.
+8. September 2004103.
 Art. 31
 
 Aufteilung der Kosten zwischen Bund und Kantonen
@@ -1621,7 +1591,7 @@ Art. 32
 Anwendbares Recht
 
 Die Bearbeitung von Personendaten aus VOSTRA zu Zwecken der Forschung,
-Planung und Statistik richtet sich nach Artikel 22 DSG99.
+Planung und Statistik richtet sich nach Artikel 22 DSG104.
 Art. 33
 
 Datenbekanntgabe
@@ -1632,30 +1602,13 @@ Forschung, Planung und Statistik ist das BJ.
 2 Das BJ stellt dem Bundesamt für Statistik die für dessen Aufgabenerfüllung erfor-
 
 derlichen Daten aus VOSTRA periodisch in elektronischer Form zur Verfügung.
-96
-97
-98
-99
-
-Fassung gemäss Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4461).
-Fassung gemäss Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4461).
-SR 172.041.1
-SR 235.1
-
-23
-
-331
-
-Strafregister
 
 11. Abschnitt: Schlussbestimmungen
 Art. 34
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 1. Dezember 1999100 über das automatisierte Strafregister
+Die Verordnung vom 1. Dezember 1999105 über das automatisierte Strafregister
 wird aufgehoben.
 Art. 35
 
@@ -1663,18 +1616,22 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-100
+103
+104
+105
 
-24
-
+SR 172.041.1
+SR 235.1
 [AS 1999 3509, 2000 2964, 2003 5267 Anhang Ziff. 1, 2004 4813 Anhang Ziff. 9,
 2006 939]
 
+23
+
 331
 
-VOSTRA-Verordnung
+Strafregister
 
-Anhang 1101
+Anhang 1106
 (Art. 10 Abs. 1)
 
 Datensätze und Datenfelder von VOSTRA
@@ -1782,21 +1739,21 @@ Das von der zuständigen Verfahrensleitung verwendete Referenzzeichen
 
 Beschuldigungen
 
-4.
+106
 
-Datensatz über Urteile
+24
 
-101
+Bereinigt gemäss Ziff. II Abs. 1 der V vom 19. Nov. 2014 (AS 2014 4461), Ziff. I 10 der
+V vom 1. Febr. 2017 über die Einführung der Landesverweisung (AS 2017 563) und
+Ziff. II der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4779).
 
-Bereinigt gemäss Ziff. II Abs. 1 der V vom 19. Nov. 2014 (AS 2014 4461) und Ziff. I 10
-der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März
-2017 (AS 2017 563).
-
-25
+VOSTRA-Verordnung
 
 331
 
-Strafregister
+4.
+
+Datensatz über Urteile
 
 4.1
 
@@ -1867,9 +1824,9 @@ Art der Massnahme
 
 4.17
 
-Beim Tätigkeitsverbot sowie Kontakt- und Rayonverbot: Inhalt gemäss
-Urteilsdispositiv, Beginn (Datum), Dauer gemäss Urteilsdispositiv, Angaben
-zum Ruhen des Verbots (Datum des Antritts des Vollzugs, Datum des Austritts aus dem Vollzug, erfassende Behörde), allfälliger Neubeginn des Fristenlaufs (Datum) und voraussichtliches Ende des Verbots (Datum)
+Beim Berufsverbot und beim Tätigkeitsverbot sowie beim Kontakt- und
+Rayonverbot: Inhalt gemäss Urteilsdispositiv, Beginn (Datum), Dauer gemäss Urteilsdispositiv, Angaben zum Ruhen des Verbots (Datum des Antritts des Vollzugs, Datum des Austritts aus dem Vollzug, erfassende Behörde), allfälliger Neubeginn des Fristenlaufs (Datum) und voraussichtliches
+Ende des Verbots (Datum)
 
 4.18
 
@@ -1893,7 +1850,8 @@ Bei der Landesverweisung: Dauer der Landesverweisung gemäss Urteilsdispositiv
 
 5.
 
-Datensatz über nachträgliche Entscheide, Vollzugsentscheide und Vollzugsdaten
+Datensatz über nachträgliche Entscheide,
+Vollzugsentscheide und Vollzugsdaten
 
 5.1
 
@@ -1902,6 +1860,12 @@ Nummer des Entscheids (fortlaufende Systemnummer)
 5.2
 
 Entscheid-, Eröffnungs- und Rechtskraftdatum
+
+25
+
+331
+
+Strafregister
 
 5.3
 
@@ -1914,12 +1878,6 @@ Entscheidtyp
 5.5
 
 Entlassungsdatum
-
-26
-
-VOSTRA-Verordnung
-
-331
 
 5.6
 
@@ -1963,8 +1921,10 @@ Begnadigung und Amnestie
 
 5.16
 
-Beim Tätigkeitsverbot sowie Kontakt- und Rayonverbot: Angaben gemäss
-Ziffer 4.17, Angaben des Referenzverbots, neuer Inhalt gemäss Entscheiddispositiv, Angaben zur neuen Dauer, Datum der Wirksamkeit der Änderung, Aufhebungsdatum, Angaben zu Begleitmassnahmen
+Beim Berufsverbot und beim Tätigkeitsverbot sowie beim Kontakt- und
+Rayonverbot: Angaben gemäss Ziffer 4.17, Angaben des Referenzverbots,
+neuer Inhalt gemäss Entscheiddispositiv, Angaben zur neuen Dauer, Datum
+der Wirksamkeit der Änderung, Aufhebungsdatum, Angaben zu Begleitmassnahmen
 
 5.17
 
@@ -1996,13 +1956,13 @@ Ersuchende Behörde und Datum des Ersuchens
 
 Ersuchte ausländische Behörde
 
-27
+26
 
 331
 
-Strafregister
+VOSTRA-Verordnung
 
-Anhang 1a102
+Anhang 1a107
 (Art. 11a Abs. 4)
 
 Datensätze und Datenfelder betreffend die Bestellung
@@ -2093,7 +2053,8 @@ Datum und Uhrzeit der gebündelten Übermittlung von Postbestellungen
 
 3.
 
-Datensatz über die Auftragsverarbeitung bei eingegangenem Auftrag
+Datensatz über die Auftragsverarbeitung bei eingegangenem
+Auftrag
 
 3.1
 
@@ -2107,6 +2068,17 @@ Datum und Uhrzeit der elektronischen Erfassung des Eingangs beim BJ
 
 Support-Kommentar
 
+107
+
+Eingefügt durch Ziff. II Abs. 2 der V vom 19. Nov. 2014 (AS 2014 4461). Bereinigt
+gemäss Ziff. II der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4779).
+
+27
+
+331
+
+Strafregister
+
 3.4
 
 Bei Rücksendung: Rücksendegrund
@@ -2114,17 +2086,6 @@ Bei Rücksendung: Rücksendegrund
 3.5
 
 Bei Rücksendung: Datum und Uhrzeit der Rücksendung
-
-102
-
-28
-
-Eingefügt durch Ziff. II Abs. 2 der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4461).
-
-VOSTRA-Verordnung
-
-331
 
 3.6
 
@@ -2216,28 +2177,36 @@ Beglaubigter Ausgang: Datum und Uhrzeit
 
 6.
 
-Datensatz über die Bestätigung des Arbeitgebers oder der Organisation bei
-der Bestellung von Sonderprivatauszügen
+Datensatz über die Bestätigung des Arbeitgebers, der
+Organisation oder der Bewilligungsbehörde bei der Bestellung
+von Sonderprivatauszügen
 
 6.1
 
-Name des Arbeitgebers oder der Organisation
+Name des Arbeitgebers, der Organisation oder der Bewilligungsbehörde
 
 6.2
 
-Adresse des Arbeitgebers oder der Organisation
+Adresse des Arbeitgebers, der Organisation oder der Bewilligungsbehörde
 
 6.3
 
-Telefon des Arbeitgebers oder der Organisation
+Telefon des Arbeitgebers, der Organisation oder der Bewilligungsbehörde
 
 6.4
 
-E-Mail-Adresse des Arbeitgebers oder der Organisation
+E-Mail-Adresse des Arbeitgebers, der Organisation oder der Bewilligungsbehörde
+
+28
+
+VOSTRA-Verordnung
+
+331
 
 6.5
 
-Name der verantwortlichen Person des Arbeitgebers oder der Organisation
+Name der verantwortlichen Person des Arbeitgebers, der Organisation oder
+der Bewilligungsbehörde
 
 6.6
 
@@ -2245,8 +2214,11 @@ Datum der Bestätigung
 
 6.7
 
-Beschreibung der Tätigkeit der Privatperson beim Arbeitgeber oder der
-Organisation
+Beschreibung der Tätigkeit der Privatperson beim Arbeitgeber, der Organisation oder der Bewilligungsbehörde
+
+6.8
+
+Beschreibung der Tätigkeit der Privatperson, welche die Bewilligungsbehörde um eine Bewilligung ersucht
 
 29
 
@@ -2254,7 +2226,7 @@ Organisation
 
 Strafregister
 
-Anhang 2103
+Anhang 2108
 (Art. 8 Abs. 3 und 10 Abs. 2)
 
 Berechtigung zur Bearbeitung von Strafregisterdaten durch Bundesbehörden
@@ -2272,21 +2244,6 @@ Justiz
 behörden Polizei
 Strafregister
 
-1. Datensatz über Personen
-Nummer des
-A
-A
-Datensatzes
-über Personen
-(fortlaufende
-Systemnummer)
-
-103
-
-A
-
-A
-
 Personel- Für
 Nachrich- Staatssek- Staatssek- Staatssek- Vollzugs- Verwaltungsles der
 Personen- tendienst retariat für retariat für retariat für stelle
@@ -2296,12 +2253,12 @@ sicherheits- des
 Migrati- Migration Migration für den
 Zivildienst des
 (FGG 1) prüfungen Bundes
-on104
-AusBürgerBundes,
+on109
+BürgerAusBundes,
 zuständige
-Asylbe- länderrecht
-die StrafPrüfbehörreich
-bereich
+recht
+Asylbe- länderdie StrafPrüfbehörbereich
+reich
 entscheide
 den des
 fällen
@@ -2315,20 +2272,6 @@ A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 Rechtshilfe
 
 Bundessicher- Begnadi- Amnesheitsdienst
@@ -2337,16 +2280,46 @@ hörden hörde
 Eidgenössische Revisionsaufsichtsbehörde
 (RAB)
 
+1. Datensatz über Personen
+A
+Nummer des
+Datensatzes
+über Personen
+(fortlaufende
+Systemnummer)
+
+108
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 A
 
 A
 
 –
 
-Fassung gemäss Anhang 4 Ziff. II 13 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes (AS 2009 6937). Bereinigt gemäss Anhang 3 Ziff. 3
-der V vom 4. März 2011 über die Personensicherheitsprüfungen (AS 2011 1031), Ziff. II der V vom 14. Nov. 2012 (AS 2012 6071), Ziff. II Abs. 3 der V vom
-19. Nov. 2014 (AS 2014 4461), Ziff. I 2 der V vom 3. Dez. 2010 (AS 2010 5971) und Ziff. I 10 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-104 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikatonsverodnung vom 17. Nov. 2004 (AS 2004 4937) auf den
+Fassung gemäss Anhang 4 Ziff. II 13 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes (AS 2009 6937). Bereinigt gemäss Ziff. I 2 der V vom
+3. Dez. 2010 (AS 2010 5971), Anhang 3 Ziff. 3 der V vom 4. März 2011 über die Personensicherheitsprüfungen (AS 2011 1031), Ziff. II der V vom
+14. Nov. 2012 (AS 2012 6071), Ziff. II Abs. 3 der V vom 19. Nov. 2014 (AS 2014 4461), Ziff. I 10 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung (AS 2017 563) und Ziff. II der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4779).
+109 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikatonsverodnung vom 17. Nov. 2004 (AS 2004 4937) auf den
 1. Jan. 2015 angepasst. Die Anpassung wurde im ganzen Erlass berücksichtigt.
 
 30
@@ -3004,10 +2977,12 @@ A
 A
 Nummer des
 Urteils (fortlaufende Systemnummer)
-Urteils-, Eröff- E
-E
 
 33
+
+A
+
+A
 
 Personel- Für
 Nachrich- Staatssek- Staatssek- Staatssek- Vollzugs- Verles der
@@ -3152,6 +3127,30 @@ A
 
 –
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
 Rechtshilfe
 
 Bundessicher- Begnadi- Amnesheitsdienst
@@ -3159,62 +3158,6 @@ gungsbe- tiebe(BSD) und
 hörden hörde
 Eidgenössische Revisionsaufsichtsbehörde
 (RAB)
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
 
 331
 
@@ -3231,6 +3174,7 @@ Justiz
 behörden Polizei
 Strafregister
 
+Urteils-, Eröff- E
 nungs- und
 Rechtskraftdatum sowie
 verurteilende
@@ -3247,12 +3191,11 @@ Vollzugskanton E
 (Militärurteile)
 Tatbestand und E
 Begehungsform
-AlkoholgeE
-wichtspromille
+E
+Alkoholgewichtspromille
 Begehungsda- E
 tum (Datum
 oder Zeitraum)
-Art und Höhe E
 
 34
 
@@ -3346,7 +3289,7 @@ A
 
 –
 
-A
+E
 
 A
 
@@ -3366,7 +3309,7 @@ A
 
 A
 
-A
+E
 
 A
 
@@ -3376,27 +3319,27 @@ A
 
 –
 
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
 A
 
 A
 
 E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 A
 
@@ -3511,6 +3454,7 @@ Justiz
 behörden Polizei
 Strafregister
 
+Art und Höhe E
 sowie Vollzugsform der Hauptstrafe (unbedingt, teilbedingt, bedingt)
 Bei Geldstrafe: E
 Anzahl Tagessätze sowie Betrag und Währung des einzelnen Tagessatzes
@@ -3526,8 +3470,6 @@ Ersatzfreiheitsstrafe
 Dauer der
 E
 Probezeit
-Art der Mass- E
-nahme
 
 35
 
@@ -3726,20 +3668,29 @@ Justiz
 behörden Polizei
 Strafregister
 
-Beim TätigE
-keitsverbot sowie Kontaktund Rayonverbot: Inhalt gemäss Urteilsdispositiv, Beginn
+Art der Mass- E
+nahme
+Beim Berufs- E
+verbot und beim
+Tätigkeitsverbot
+sowie beim
+Kontakt- und
+Rayonverbot:
+Inhalt gemäss
+Urteilsdispositiv, Beginn
 (Datum), Dauer
 gemäss Urteilsdispositiv,
 Angaben zum
-Ruhen des Verbots (Datum des
-Antritts des
+Ruhen des
+Verbots (Datum
+des Antritts des
 Vollzugs, Datum des Austritts aus dem
 Vollzug, erfassende Behörde),
-allfälliger Neubeginn des Fristenlaufs (Datum) und voraussichtliches
-Ende des Verbots (Datum)
-E
-Dauer der
-angerechneten
+allfälliger
+Neubeginn des
+Fristenlaufs
+(Datum) und
+voraussichtli-
 
 36
 
@@ -3773,7 +3724,11 @@ hörden hörde
 Eidgenössische Revisionsaufsichtsbehörde
 (RAB)
 
+E
+
 A
+
+E
 
 A
 
@@ -3789,11 +3744,7 @@ A
 
 A
 
-A
-
-A
-
-A
+E
 
 A
 
@@ -3803,11 +3754,7 @@ A
 
 –
 
-E
-
 A
-
-E
 
 A
 
@@ -3823,7 +3770,11 @@ A
 
 A
 
-E
+A
+
+A
+
+A
 
 A
 
@@ -3848,6 +3799,11 @@ Justiz
 behörden Polizei
 Strafregister
 
+ches Ende des
+Verbots (Datum)
+Dauer der
+E
+angerechneten
 Untersuchungshaft
 Angabe, ob
 E
@@ -3855,8 +3811,8 @@ Weisung oder
 Bewährungshilfe
 Nebenstrafen
 E
-StrafzumesE
-sungsregeln
+E
+Strafzumessungsregeln
 Bei der Landes- E
 verweisung:
 Dauer der Landesverweisung
@@ -3884,169 +3840,6 @@ fällen
 Bundesamt
 für
 Justiz
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
-
-E
-E
-
-A
-A
-
-E
-E
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-E
-E
-
-A
-A
-
-A
-A
-
-A
-A
-
-–
-–
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-A
-
-E
-
-A
-
-A
-
-E
-
-M
-
-5. Datensatz über nachträgliche Entscheide, Vollzugsentscheide und Vollzugsdaten
-A
-A
-A
-A
-A
-A
-A
-A
-A
-Nummer des
-Entscheids
-(fortlaufende
-Systemnummer)
-Entscheid-,
-E
-E
-A
-E
-A
-A
-A
-A
-A
-Eröffnungs- und
-Rechtskraftda-
-
-37
-
 Rechtshilfe
 
 Bundessicher- Begnadi- Amnesheitsdienst
@@ -4054,6 +3847,171 @@ gungsbe- tiebe(BSD) und
 hörden hörde
 Eidgenössische Revisionsaufsichtsbehörde
 (RAB)
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+E
+E
+
+A
+A
+
+E
+E
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+E
+E
+
+A
+A
+
+A
+A
+
+A
+A
+
+–
+–
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+5. Datensatz über nachträgliche Entscheide, Vollzugsentscheide und Vollzugsdaten
+Nummer des
+A
+A
+A
+A
+A
+A
+A
+A
+A
+Entscheids
+(fortlaufende
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+37
 
 331
 
@@ -4070,25 +4028,33 @@ Justiz
 behörden Polizei
 Strafregister
 
-tum
-Entscheidbehörde
+Systemnummer)
+Entscheid-,
+E
+Eröffnungs- und
+Rechtskraftdatum
+EntscheidE
+behörde
 Entscheidtyp
-Entlassungsdatum
-Strafe vollzogen, nicht
+E
+Entlassungsda- E
+tum
+Strafe vollzo- E
+gen, nicht
 vollzogen
 Massnahme
+E
 (Aufhebung,
 Änderung oder
 neue Massnahme)
 Dauer der
+E
 verlängerten
 Probezeit
+E
 Angabe, ob
 Weisung oder
-Bewährungshilfe
-Verwarnung
-Angabe, ob
-Widerruf oder
+Bewährungs-
 
 38
 
@@ -4124,88 +4090,6 @@ Eidgenössische Revisionsaufsichtsbehörde
 
 E
 
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-E
-
-M
-
-E
-E
-
-E
-E
-
-A
-A
-
-E
-E
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-E
-E
-
-A
-A
-
-A
-A
-
-E
-E
-
-M
-M
-
-E
-
-E
-
 A
 
 E
@@ -4236,8 +4120,6 @@ M
 
 E
 
-E
-
 A
 
 E
@@ -4265,73 +4147,6 @@ A
 E
 
 M
-
-E
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-E
-
-M
-
-E
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-E
-
-M
-
-E
-E
 
 E
 E
@@ -4376,6 +4191,126 @@ E
 E
 
 M
+M
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+E
+
+M
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+E
+
+M
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+E
+
+M
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+E
+
 M
 
 VOSTRA-Verordnung
@@ -4393,6 +4328,12 @@ Justiz
 behörden Polizei
 Strafregister
 
+hilfe
+Verwarnung
+E
+Angabe, ob
+E
+Widerruf oder
 kein Widerruf
 E
 Angabe, ob
@@ -4401,22 +4342,22 @@ oder keine
 Rückversetzung
 Reststrafe
 E
-E
 Nachträglich
+E
 bedingter
 Strafvollzug
 Begnadigung
 E
 und Amnestie
-Beim Tätikeits- E
-verbot sowie
+Beim Berufs- E
+verbot und beim
+Tätigkeitsverbot
+sowie beim
 Kontakt- und
 Rayonverbot:
-Angaben gemäss Anhang 1
-Ziff. 4.17, Angaben des Referenzvebots, neuer Inhalt gemäss
-Entscheiddispositiv, Angaben
-zur neuen Dauer, Datum der
-Wirksamkeit
+Angaben
+gemäss Anhang 1 Ziff.
+4.17, Angaben
 
 39
 
@@ -4451,6 +4392,51 @@ Eidgenössische Revisionsaufsichtsbehörde
 (RAB)
 
 E
+E
+
+A
+A
+
+E
+E
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+E
+E
+
+A
+A
+
+A
+A
+
+E
+E
+
+M
+M
+
+E
 
 A
 
@@ -4600,15 +4586,22 @@ Justiz
 behörden Polizei
 Strafregister
 
-der Änderung,
-Aufhebungsdatum, Angaben
-zu Begleitmassnahmen
+des Referenzverbots, neuer
+Inhalt gemäss
+Entscheiddispositiv, Angaben
+zur neuen
+Dauer, Datum
+der Wirksamkeit der Änderung, Aufhebungsdatum,
+Angaben zu
+Begleitmassnahmen
 Nachträglich er- E
 hobene Vollzugsdaten bei
 der Landesverweisung:
 effektives Ausreisedatum oder
 verfügtes Ausreisedatum sowie Angabe des
 Ausreisegrundes
+
+40
 
 A
 
@@ -4641,7 +4634,67 @@ Justiz
 
 A
 
+E
+
 A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+Rechtshilfe
+
+Bundessicher- Begnadi- Amnesheitsdienst
+gungsbe- tiebe(BSD) und
+hörden hörde
+Eidgenössische Revisionsaufsichtsbehörde
+(RAB)
+
+A
+
+A
+
+–
+
+VOSTRA-Verordnung
+
+Datenfeldname
+
+331
+
+mit direktem Zugriff (online)
+Bundes- StrafBundes- Militäramt für justizamt für justiz
+Justiz
+behörden Polizei
+Strafregister
+
+auf schriftlichem Weg
+Personel- Für
+Nachrich- Staatssek- Staatssek- Staatssek- Vollzugs- Verles der
+Personen- tendienst retariat für retariat für retariat für stelle
+waltungsArmee
+sicherheits- des
+Migration Migration Migration für den
+behörden
+(FGG 1) prüfungen Bundes
+Zivildienst des
+Asylbe- AusBürgerzuständige
+Bundes,
+reich
+länderrecht
+Prüfbehördie Strafbereich
+den des
+entscheide
+Bundes
+fällen
 
 6. Datensatz über Ersuchen an ausländische Strafregister
 E
@@ -4669,134 +4722,27 @@ E
 –
 –
 Haftsache
-
-40
-
-A
-
-Rechtshilfe
-
-Bundessicher- Begnadi- Amnesheitsdienst
-gungsbe- tiebe(BSD) und
-hörden hörde
-Eidgenössische Revisionsaufsichtsbehörde
-(RAB)
-
-A
-
-A
-
-A
-
-A
-
-A
-
 E
-
-A
-
-A
-
-–
-
 E
-
+–
 E
-
 –
-
 –
-
-–
-
-–
-
-–
-
-–
-
-–
-
-E
-
-E
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-E
-
-E
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-VOSTRA-Verordnung
-
-Datenfeldname
-
-331
-
-mit direktem Zugriff (online)
-
-auf schriftlichem Weg
-
-Bundes- StrafBundes- Militäramt für justizamt für justiz
-Justiz
-behörden Polizei
-Strafregister
-
 Ersuchende
 Behörde und
 Datum des
 Ersuchens
 Ersuchte
+E
+E
+–
+E
+–
+–
 ausländische
 Behörde
 
 41
-
-Personel- Für
-Nachrich- Staatssek- Staatssek- Staatssek- Vollzugs- Verles der
-Personen- tendienst retariat für retariat für retariat für stelle
-waltungsArmee
-sicherheits- des
-Migration Migration Migration für den
-behörden
-(FGG 1) prüfungen Bundes
-Zivildienst des
-Asylbe- AusBürgerzuständige
-Bundes,
-reich
-länderrecht
-Prüfbehördie Strafbereich
-den des
-entscheide
-Bundes
-fällen
 
 Bundesamt
 für
@@ -4815,18 +4761,6 @@ E
 
 –
 
-E
-
-–
-
-–
-
-E
-
-E
-
-–
-
 –
 
 –
@@ -4845,7 +4779,49 @@ E
 
 –
 
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
 E
+
+E
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+E
+
+E
+
+–
+
+–
+
+–
+
+–
+
+–
 
 –
 
@@ -4873,7 +4849,7 @@ E
 
 Strafregister
 
-Anhang 3105
+Anhang 3110
 (Art. 8 Abs. 3 und 10 Abs. 2)
 
 Berechtigung zur Bearbeitung von Strafregisterdaten durch kantonale Behörden
@@ -4896,7 +4872,7 @@ Vorname
 Ehemalige Namen
 E
 
-105
+110
 
 auf schriftlichem Weg
 
@@ -4911,14 +4887,14 @@ Kanton
 Strassenverkehrsämter
 
 Für den fürVormundschaftsbehör- sorgerischen
-Freiheitsden106 und
+Freiheitsden111 und
 Adoptionsbe- entzug
 hörden
 zuständige
-Behörden107
+Behörden112
 
 Nach
-BegnadiBWIS108
+BegnadiBWIS113
 gungsbehörfür Personen- den
 sicherheitsprüfungen
 zuständige
@@ -4987,11 +4963,11 @@ A
 –
 
 Fassung gemäss Ziff. II der V vom 14. Dez. 2007 (AS 2008 51). Bereinigt gemäss Anhang Ziff. 2 der Adoptionsverordnung vom 29. Juni 2011
-(AS 2011 3637), Ziff. II Abs. 3 der V vom 19. Nov. 2014 (AS 2014 4461) und Ziff. I 10 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung,
-in Kraft seit 1. März 2017 (AS 2017 563).
-106 Seit Inkrafttreten des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht; AS 2011 725) am 1. Jan. 2013: Kindes- und Erwachsenenschutzbehörden.
-107 Seit Inkrafttreten des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht; AS 2011 725) am 1. Jan. 2013: ist diese Spalte gegenstandslos.
-108 SR 120
+(AS 2011 3637), Ziff. II Abs. 3 der V vom 19. Nov. 2014 (AS 2014 4461), Ziff. I 10 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung
+(AS 2017 563) und Ziff. II der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4779).
+111 Seit Inkrafttreten des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht; AS 2011 725) am 1. Jan. 2013: Kindes- und Erwachsenenschutzbehörden.
+112 Seit Inkrafttreten des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht; AS 2011 725) am 1. Jan. 2013: ist diese Spalte gegenstandslos.
+113 SR 120
 
 42
 
@@ -5825,22 +5801,28 @@ E
 Art der Massnahme
 E
 A
-Beim Tätigkeitsverbot
-sowie Kontakt- und Rayonverbot: Inhalt gemäss Urteilsdispositiv, Beginn (Datum), Dauer gemäss Urteilsdispositiv, Angaben zum
-Ruhen des Verbots (Datum
-des Antritts des Vollzugs,
-Datum des Austritts aus
-dem Vollzug, erfassende
-Behörde), allfälliger Neubeeginn des Fristenlaufs (Datum) und voraussichtliches
-Ende des Verbots (Datum)
+Beim Berufsverbot und
+beim Tätigkeitsverbot
+sowie beim Kontakt- und
+Rayonverbot: Inhalt gemäss
+Urteilsdispositiv, Beginn
+(Datum), Dauer gemäss
+Urteilsdispositiv, Angaben
+zum Ruhen des Verbots
+(Datum des Antritts des
+Vollzugs, Datum des
+Austritts aus dem Vollzug,
+erfassende Behörde),
+allfälliger Neubeginn des
+Fristenlaufs (Datum) und
+voraussichtliches Ende des
+Verbots (Datum)
 Dauer der angerechneten
 E
 Untersuchungshaft
+E
 Angabe, ob Weisung
-E
 oder Bewährungshilfe
-Nebenstrafen
-E
 
 46
 
@@ -5969,26 +5951,6 @@ A
 
 –
 
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
 VOSTRA-Verordnung
 
 Datenfeldname
@@ -5998,15 +5960,16 @@ mit direktem Zugriff (online)
 Koordinationsstellen
 (KOST)
 
+Nebenstrafen
+E
 Strafzumessungsregeln
 E
 Bei der Landesverweisung: E
 Dauer der Landesverweisung gemäss Urteilsdispositiv, Beginn der Landesverweisung (Datum),
 voraussichtliches Ende der
-Landesverweisung
-(Datum), die Gutheissung
-des Gesuchs nach Art. 369
-Abs. 5bis Satz 3 StGB
+Landesverweisung (Datum), die Gutheissung des
+Gesuchs nach Art. 369 Abs.
+5bis Satz 3 StGB
 
 auf schriftlichem Weg
 
@@ -6035,41 +5998,38 @@ Amnestiebehörden
 
 E
 E
+E
 
 A
-A
-
-A
-A
-
 A
 A
 
 A
 A
-
-A
 A
 
 A
 A
+A
 
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
 A
 A
 
 –
 –
-
-A
-
-A
-
-A
-
-A
-
-A
-
 –
 
 A
@@ -6080,39 +6040,13 @@ A
 
 A
 
-E
-
-M
-
-A
-A
-A
 A
 
 A
-A
-A
-A
+
+–
 
 A
-A
-A
-A
-
-A
-A
-A
-A
-
-E
-E
-E
-E
-
-M
-M
-M
-M
 
 A
 
@@ -6128,9 +6062,58 @@ M
 
 A
 A
-
-5. Datensatz über nachträgliche Entscheide, Vollzugsentscheide und Vollzugsdaten
 A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+E
+E
+E
+E
+
+M
+M
+M
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+M
+
+A
+A
+A
+
+5. Datensatz über nachträgliche Entscheide und Vollzugsentscheide
 A
 A
 A
@@ -6141,40 +6124,33 @@ Entscheid-, EröffnungsE
 E
 E
 E
-A
 und Rechtskraftdatum
 Entscheidbehörde
 E
 E
 E
 E
-A
 Entscheidtyp
 E
 E
 E
 E
-A
 Entlassungsdatum
 E
 E
 E
-A
 A
 Strafe vollzogen,
 E
 E
 E
 A
-A
 nicht vollzogen
-E
-E
-E
-A
-A
 Massnahme (Aufhebung,
-Änderung oder
+E
+E
+E
+A
 
 47
 
@@ -6188,12 +6164,13 @@ mit direktem Zugriff (online)
 Koordinationsstellen
 (KOST)
 
+Änderung oder
 neue Massnahme)
 Dauer der verlängerten
 E
 Probezeit
-Angabe, ob Weisung
 E
+Angabe, ob Weisung
 oder Bewährungshilfe
 Verwarnung
 E
@@ -6207,17 +6184,18 @@ E
 Nachträglich bedingter
 E
 Strafvollzug
-Begnadigung und
-E
-Amnestie
+Begnadigung und Amnestie E
 A
-Beim Tätigkeitsverbot
-sowie Kontakt- und Rayonverbot: Angaben gemäss
-Anhang 1 Ziff. 4.17,
-Angaben des Referenzverbots, neuer Inhalt gemäss
-Entscheiddispositiv, Angaben zur neuen Dauer,
+Beim Berufsverbot und
+beim Tätigkeitsverbot
+sowie beim Kontakt- und
+Rayonverbot: Angaben
+gemäss Anhang 1 Ziff.
+4.17, Angaben des Referenzverbots, neuer Inhalt
+gemäss Entscheiddispositiv,
+Angaben zur neuen Dauer,
 Datum der Wirksamkeit der
-Änderung, Aufhebungsdatum, Angaben zu Begleit-
+Änderung, Aufhebungsda-
 
 48
 
@@ -6367,50 +6345,40 @@ M
 M
 
 A
-
 A
 
 A
-
 A
 
 A
-
 A
 
 A
+A
 
+A
+A
+
+A
+A
+
+A
+A
+
+A
 A
 
 E
+A
 
 M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 –
 
 VOSTRA-Verordnung
 
 Datenfeldname
 
-massnahmen
+tum, Angaben zu Begleitmassnahmen
 Nachträglich erhobene
 Vollzugsdaten bei der
 Landesverweisung: effektives Ausreisedatum oder
@@ -6535,10 +6503,10 @@ E
 –
 
 6. Datensatz über Ersuchen an ausländische Strafregister
+E
+E
+E
 Datensatz über Personen
-E
-E
-E
 gemäss Ziffer 1
 Grund des Ersuchens
 E
