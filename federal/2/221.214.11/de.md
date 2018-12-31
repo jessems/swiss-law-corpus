@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/594"
 title: "Verordnung vom 6. November 2002 zum Konsumkreditgesetz (VKKG)"
 short: "VKKG"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/594/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-594-20180101-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/594/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-594-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Konsumkreditgesetz
 221.214.11
 
 (VKKG)
-vom 6. November 2002 (Stand am 1. Januar 2018)
+vom 6. November 2002 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 14, 23 Absatz 3 und 40 Absatz 3 des Bundesgesetzes vom
@@ -48,11 +48,10 @@ SR 221.214.1
 Fassung gemäss Ziff. I der V vom 11. Dez. 2015, in Kraft seit 1. Juli 2016
 (AS 2016 273).
 3
-Der Höchstzinssatz beträgt vom 1. Jan. 2018 bis zum 31. Dez. 2018 auf laufendem Konto
-und Kredit- und Kundenkarten mit Kreditoption 10 Prozent und für Überziehungskredite
-für Barkredite, Verträge zur Finanzierung des Erwerbs von Waren oder Dienstleistungen
-und Leasingverträge 12 Prozent (Art. 1 der V des EJPD vom 29. Nov. 2017 über den
-Höchstzinssatz für Konsumkredite; AS 2017 7317).
+Der Höchstzinssatz beträgt vom 1. Jan. 2019 bis zum 31. Dez. 2019 für Barkredite,
+Verträge zur Finanzierung des Erwerbs von Waren oder Dienstleistungen und Leasingverträge 10 Prozent sowie für Überziehungskredite auf laufendem Konto und Kredit- und
+Kundenkarten mit Kreditoption 12 Prozent (Art. 1 der V des EJPD vom 7. Nov. 2018
+über den Höchstzinssatz für Konsumkredite; AS 2018 4581).
 
 1
 

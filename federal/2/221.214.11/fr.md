@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/594"
 title: "Ordonnance du 6 novembre 2002 relative à la loi fédérale sur le crédit à la consommation (OLCC)"
 short: "OLCC"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/594/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-594-20180101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/594/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-594-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 relative à la loi fédérale sur le crédit à la consommation
 (OLCC)
-du 6 novembre 2002 (Etat le 1er janvier 2018)
+du 6 novembre 2002 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral,
 vu les art. 14, 23, al. 3, et 40, al. 3, de la loi fédérale du 23 mars 2001 sur le crédit à
@@ -60,12 +60,12 @@ RS 221.214.1
 Nouvelle teneur selon le ch. I de l’O du 11 déc. 2015, en vigueur depuis le 1er juil. 2016
 (RO 2016 273).
 3
-Le taux d’intérêt maximal s’élève, du 1er janv. 2018 au 31 déc. 2018 à 10 % pour les
+Le taux d’intérêt maximal s’élève, du 1er janv. 2019 au 31 déc. 2019 à 10 % pour les
 crédits au comptant, les contrats portant sur le financement de biens ou de services et les
 contrats de leasing et à 12 % pour les crédits consentis sous la forme d’une avance sur
 compte courant ou sur compte lié à une carte de crédit ou à une carte de client avec une
-option de crédit (art. 1 de l’O du DFJP du 29 nov. 2017 sur le taux d’intérêt maximal pour
-les crédits à la consommation; RO 2017 7317).
+option de crédit (art. 1 de l’O du DFJP du 7 nov. 2018 sur le taux d’intérêt maximal pour
+les crédits à la consommation; RO 2018 4581).
 
 1
 
@@ -359,8 +359,7 @@ Donneur de crédit qui octroie ou a octroyé un crédit
 D2
 
 Donneur de crédit qui demande des informations sur les crédits existants
-contractés par un consommateur, en vue d’examiner sa capacité de
-contracter un crédit
+contractés par un consommateur, en vue d’examiner sa capacité de contracter un crédit
 
 Personnes autorisées à accéder
 
