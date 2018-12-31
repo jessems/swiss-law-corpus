@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "217.11"
 title: "Gesetz über die Universität St.Gallen"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/217.11/versions/2076/show_as_json"
+version: "2019-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/217.11/versions/2450/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14137"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Universität St.Gallen\*
 
 (UG)
 
-vom 26.05.1988 (Stand 01.06.2016)
+vom 26.05.1988 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -39,7 +39,9 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die Universität lehrt und forscht in Wirtschafts-, Rechts- und Sozialwissenschaften sowie in ergänzenden Wissenschaften. Im besonderen setzt sie sich auf der Grundlage der geschichtlichen Entwicklung mit gegenwärtigen und zukünftigen Problemen von Wirtschaft, Gesellschaft, Staat, Umwelt und internationaler Zusammenarbeit auseinander.
 
-<sup>2</sup> Sie fördert das Verantwortungsbewusstsein der Universitätsangehörigen gegenüber Mensch und Umwelt und bereitet den Studenten darauf vor, in Wirtschaft, Öffentlichkeit, Schule und Forschung nach wissenschaftlichen Methoden und Erkenntnissen sowie nach ethischen Grundsätzen zu handeln.
+<sup>1<sup>bis</sup></sup> Die Universität kann in Kooperation mit anderen Hochschulen in Humanmedizin lehren und forschen.\*
+
+<sup>2</sup> Sie fördert das Verantwortungsbewusstsein der Universitätsangehörigen gegenüber Mensch und Umwelt und bereitet die Studierenden darauf vor, in Wirtschaft, Öffentlichkeit, Schule und Forschung nach wissenschaftlichen Methoden und Erkenntnissen sowie nach ethischen Grundsätzen zu handeln.\*
 
 <sup>3</sup> Sie erfüllt Aufgaben der Weiterbildung, führt öffentliche kulturelle und wissenschaftliche Veranstaltungen durch und arbeitet mit anderen Universitäten und Hochschulen zusammen.
 
@@ -143,7 +145,8 @@ als Gesetz:[^3]
 - g) Aufsicht über die anderen Universitätsorgane;
 - h) Festsetzung der Gebühren;[^15]
 - i) Erlass der Besoldungsrichtlinien der wissenschaftlichen Assistenten;
-- k) Genehmigung der Entwicklungsplanung.
+- k)\* Genehmigung der Entwicklungsplanung;
+- l)\* Abschluss von Kooperationsvereinbarungen nach Art. 50<sup>ter</sup> dieses Erlasses.
 
 <sup>2</sup> Dem Universitätsrat obliegt der Erlass weiterer Vorschriften, soweit nicht andere Organe zuständig sind.\*
 
@@ -187,6 +190,7 @@ als Gesetz:[^3]
 - a) der Rektor;
 - b) die Prorektoren;
 - c) die Abteilungsvorstände;
+- c<sup>bis</sup>)\* der Leiter der School of Medicine;
 - d) der Verwaltungsdirektor;
 - e)\* Angehörige von Mittelbau und Studentenschaft nach Universitätsstatut.[^18]
 
@@ -311,20 +315,27 @@ als Gesetz:[^3]
 
 ###### Art. 30<sup>bis</sup>\* b) Beschränkung
 
-<sup>1</sup> Die Studentenzahl kann beschränkt werden, wenn die Gesamtzahl der Studienplätze an Universitäten in der Schweiz nicht genügt und die Träger anderer Universitäten in der Schweiz in den an der Universität St.Gallen gelehrten Studienrichtungen die Studentenzahl beschränken.
+<sup>1</sup> Die Zahl der Studierenden kann beschränkt werden, wenn die Gesamtzahl der Studienplätze an Universitäten in der Schweiz nicht genügt und die Träger anderer Universitäten in der Schweiz in den an der Universität St.Gallen gelehrten Studienrichtungen die Zahl der Studierenden beschränken.\*
 
 <sup>2</sup> Werden für die Aufnahme von Studienbewerbern nicht in allen Universitäten in der Schweiz einheitliche Kriterien angewendet, wird in erster Linie auf die Eignung für das vorgesehene Studium abgestellt.
 
-<sup>3</sup> Die Zahl der ausländischen Studenten mit Wohnsitz im Ausland kann beschränkt werden. Der Universitätsrat setzt den Anteil im Verhältnis zur Zahl der immatrikulierten Studenten fest, wenn keine Beschränkung nach Abs. 1 dieser Bestimmung erlassen wurde.
+<sup>3</sup> Die Zahl der ausländischen Studierenden mit Wohnsitz im Ausland kann beschränkt werden. Der Universitätsrat setzt den Anteil im Verhältnis zur Zahl der immatrikulierten Studierenden fest, wenn keine Beschränkung nach Abs. 1 dieser Bestimmung erlassen wurde.\*
+
+<sup>4</sup> Der Universitätsrat kann für die Ausbildung in Humanmedizin:\*
+
+- a) die Zahl der Studierenden abweichend von Abs. 1 bis 3 dieser Bestimmung und Art. 7 Abs. 2 Bst. a<sup>bis</sup> dieses Erlasses beschränken;
+- b) die Zahl der ausländischen Studierenden mit Wohnsitz im Ausland beschränken.
 
 ###### Art. 31 Immatrikulation
 
-<sup>1</sup> Als Student wird immatrikuliert, wer:
+<sup>1</sup> Als Studierende oder Studierender wird immatrikuliert, wer:\*
 
 - a) ein durch den Bund oder durch einen Kanton anerkanntes Maturitätszeugnis oder einen gleichwertigen Ausweis besitzt;
 - b)\* als Bewerber mit Wohnsitz im Ausland die vom Universitätsrat bestimmten Voraussetzungen erfüllt.
 
 <sup>2</sup> …\*
+
+<sup>3</sup> Als Studierende oder Studierender in Humanmedizin kann immatrikuliert werden, wer die Bedingungen für die Zulassung zu einem Masterstudium in Humanmedizin erfüllt.\*
 
 ###### Art. 32 Vorschriften
 
@@ -341,11 +352,13 @@ als Gesetz:[^3]
 
 <sup>2</sup> Gebühren nach Abs. 1 Bst. b dieser Bestimmung erreichen höchstens:
 
-- 1. für Schweizer Studenten einen Drittel des Betrags nach Art. 12 oder, wenn sie höher liegt, die Höchstgrenze für individuelle Studiengebühren nach Art. 15 der Interkantonalen Universitätsvereinbarung vom 20. Februar 1997;[^31]
-- 2. für ausländische Studenten, die zur Zeit der Erlangung des anerkannten Maturitätszeugnisses oder gleichwertigen Ausweises[^32] Wohnsitz in der Schweiz oder im Fürstentum Liechtenstein hatten, einen Drittel des Betrags nach Art. 12 oder, wenn sie höher liegt, die Höchstgrenze für individuelle Studiengebühren nach Art. 15 der Interkantonalen Universitätsvereinbarung vom 20. Februar 1997;[^33]
-- 3. für ausländische Studenten, die zur Zeit der Erlangung des anerkannten Maturitätszeugnisses oder gleichwertigen Ausweises[^34] Wohnsitz ausserhalb der Schweiz oder des Fürstentums Liechtenstein hatten oder einen damaligen Wohnsitz in der Schweiz oder im Fürstentum Liechtenstein nicht nachweisen können, den Beitrag nach Art. 12 der Interkantonalen Universitätsvereinbarung vom 20. Februar 1997.[^35]
+- 1.\* für Schweizer Studierende einen Drittel des Betrags nach Art. 12 oder, wenn sie höher liegt, die Höchstgrenze für individuelle Studiengebühren nach Art. 15 der Interkantonalen Universitätsvereinbarung vom 20. Februar 1997;[^31]
+- 2.\* für ausländische Studierende, die zur Zeit der Erlangung des anerkannten Maturitätszeugnisses oder gleichwertigen Ausweises[^32] Wohnsitz in der Schweiz oder im Fürstentum Liechtenstein hatten, einen Drittel des Betrags nach Art. 12 oder, wenn sie höher liegt, die Höchstgrenze für individuelle Studiengebühren nach Art. 15 der Interkantonalen Universitätsvereinbarung vom 20. Februar 1997;[^33]
+- 3.\* für ausländische Studierende, die zur Zeit der Erlangung des anerkannten Maturitätszeugnisses oder gleichwertigen Ausweises[^34] Wohnsitz ausserhalb der Schweiz oder des Fürstentums Liechtenstein hatten oder einen damaligen Wohnsitz in der Schweiz oder im Fürstentum Liechtenstein nicht nachweisen können, den Beitrag nach Art. 12 der Interkantonalen Universitätsvereinbarung vom 20. Februar 1997.[^35]
 
 <sup>3</sup> Gebühren nach Abs. 1 Bst. c und d dieser Bestimmung können kostendeckend bemessen werden.
+
+<sup>4</sup> Der Universitätsrat kann für Studierende in Humanmedizin eine von den anderen Studiengängen abweichende Regelung der Gebühren nach Abs. 1 bis 3 dieser Bestimmung erlassen.\*
 
 # (6.) VI. Disziplinarrecht
 
@@ -515,6 +528,24 @@ als Gesetz:[^3]
 
 <sup>1</sup> Der Staat kann interkantonalen Vereinbarungen über universitäre Koordination beitreten.
 
+# (9<sup>ter</sup>.) IXter. Ausbildung in Humanmedizin\*
+
+###### Art. 50<sup>ter</sup>\* Kooperationen
+
+<sup>1</sup> Die Universität St.Gallen kann mit einer anderen Hochschule und dem Kantonsspital St.Gallen Kooperationsvereinbarungen für die Ausbildung in Humanmedizin auf Masterstufe abschliessen.
+
+###### Art. 50<sup>quater</sup>\* Leistungsauftrag und Staatsbeitrag
+
+<sup>1</sup> Für die Erbringung der Leistungen der Universität im Zusammenhang mit der Ausbildung in Humanmedizin werden ein separater Leistungsauftrag erteilt und ein separater Staatsbeitrag beschlossen. Die allgemeinen Bestimmungen dieses Erlasses betreffend Leistungsauftrag und Staatsbeitrag gelten sachgemäss.
+
+###### Art. 50<sup>quinquies</sup>\* School of Medicine
+
+<sup>1</sup> An der Universität St.Gallen wird für die Ausbildung in Humanmedizin im Rahmen der Kooperationsvereinbarung mit einer anderen Hochschule die School of Medicine errichtet. Sie hat die Stellung eines wissenschaftlichen Instituts mit besonderem Auftrag.
+
+<sup>2</sup> Die Organisation der School of Medicine wird durch deren Satzung bestimmt.
+
+<sup>3</sup> In fachlichen Angelegenheiten stehen der School of Medicine die Rechte und Pflichten einer Abteilung der Universität St.Gallen zu.
+
 # (10.) X. Verhältnis zur Pädagogischen Hochschule
 
 ###### Art. 51 Zusammenarbeit
@@ -557,6 +588,8 @@ nGS 30–94
 | Ingress | geändert | 30-74 | 06.04.1995 | *keine Angabe* |
 | Art. 1 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 2 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
+| Art. 2, Abs. 1<sup>bis</sup> | eingefügt | 2018-064 | 10.06.2018 | 01.01.2019 |
+| Art. 2, Abs. 2 | geändert | 2018-064 | 10.06.2018 | 01.01.2019 |
 | Art. 4 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 5 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 6 | Artikeltitel geändert | 2015-081 | 28.04.2015 | 01.01.2016 |
@@ -582,9 +615,12 @@ nGS 30–94
 | Art. 8, Abs. 3 | eingefügt | 2016-044 | 04.08.2015 | 01.06.2016 |
 | Art. 8, Abs. 4 | eingefügt | 2016-044 | 04.08.2015 | 01.06.2016 |
 | Art. 9, Abs. 1 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
+| Art. 9, Abs. 1 | geändert | 2018-064 | 10.06.2018 | 01.01.2019 |
 | Art. 9, Abs. 1, a) | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 9, Abs. 1, c) | geändert | 30-74 | 06.04.1995 | *keine Angabe* |
 | Art. 9, Abs. 1, f) | aufgehoben | 2015-081 | 28.04.2015 | 01.01.2016 |
+| Art. 9, Abs. 1, k) | geändert | 2018-064 | 10.06.2018 | 01.01.2019 |
+| Art. 9, Abs. 1, l) | eingefügt | 2018-064 | 10.06.2018 | 01.01.2019 |
 | Art. 9, Abs. 2 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 10 | aufgehoben | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 10<sup>bis</sup> | eingefügt | 2015-081 | 28.04.2015 | 01.01.2016 |
@@ -592,6 +628,7 @@ nGS 30–94
 | Art. 11, Abs. 2, b) | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 12, Abs. 1 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 13 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
+| Art. 14, Abs. 1, c<sup>bis</sup>) | eingefügt | 2018-064 | 10.06.2018 | 01.01.2019 |
 | Art. 14, Abs. 1, e) | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 15 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 16, Abs. 2 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
@@ -613,9 +650,18 @@ nGS 30–94
 | Art. 28, Abs. 3 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 30 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 30<sup>bis</sup> | eingefügt | 30–74 | 06.04.1995 | *keine Angabe* |
+| Art. 30<sup>bis</sup>, Abs. 1 | geändert | 2018-064 | 10.06.2018 | 01.01.2019 |
+| Art. 30<sup>bis</sup>, Abs. 3 | geändert | 2018-064 | 10.06.2018 | 01.01.2019 |
+| Art. 30<sup>bis</sup>, Abs. 4 | eingefügt | 2018-064 | 10.06.2018 | 01.01.2019 |
+| Art. 31, Abs. 1 | geändert | 2018-064 | 10.06.2018 | 01.01.2019 |
 | Art. 31, Abs. 1, b) | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 31, Abs. 2 | aufgehoben | 30–74 | 06.04.1995 | *keine Angabe* |
+| Art. 31, Abs. 3 | eingefügt | 2018-064 | 10.06.2018 | 01.01.2019 |
 | Art. 33 | geändert | 47-42 | 31.01.2012 | *keine Angabe* |
+| Art. 33, Abs. 2, 1. | geändert | 2018-064 | 10.06.2018 | 01.01.2019 |
+| Art. 33, Abs. 2, 2. | geändert | 2018-064 | 10.06.2018 | 01.01.2019 |
+| Art. 33, Abs. 2, 3. | geändert | 2018-064 | 10.06.2018 | 01.01.2019 |
+| Art. 33, Abs. 4 | eingefügt | 2018-064 | 10.06.2018 | 01.01.2019 |
 | Art. 34 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 35, Abs. 2, a) | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 35, Abs. 2, b) | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
@@ -646,6 +692,10 @@ nGS 30–94
 | Art. 50 | aufgehoben | 2015-081 | 28.04.2015 | 01.01.2016 |
 | Gliederungstitel 9<sup>bis</sup>. | eingefügt | 35-54 | 09.11.2000 | *keine Angabe* |
 | Art. 50<sup>bis</sup> | eingefügt | 35–54 | 09.11.2000 | *keine Angabe* |
+| Gliederungstitel 9<sup>ter</sup>. | eingefügt | 2018-064 | 10.06.2018 | 01.01.2019 |
+| Art. 50<sup>ter</sup> | eingefügt | 2018-064 | 10.06.2018 | 01.01.2019 |
+| Art. 50<sup>quater</sup> | eingefügt | 2018-064 | 10.06.2018 | 01.01.2019 |
+| Art. 50<sup>quinquies</sup> | eingefügt | 2018-064 | 10.06.2018 | 01.01.2019 |
 | Art. 51, Abs. 1 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 51, Abs. 3 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 55 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
@@ -753,6 +803,25 @@ nGS 30–94
 | 04.08.2015 | 01.06.2016 | Art. 8, Abs. 2, b) | eingefügt | 2016-044 |
 | 04.08.2015 | 01.06.2016 | Art. 8, Abs. 3 | eingefügt | 2016-044 |
 | 04.08.2015 | 01.06.2016 | Art. 8, Abs. 4 | eingefügt | 2016-044 |
+| 10.06.2018 | 01.01.2019 | Art. 2, Abs. 1<sup>bis</sup> | eingefügt | 2018-064 |
+| 10.06.2018 | 01.01.2019 | Art. 2, Abs. 2 | geändert | 2018-064 |
+| 10.06.2018 | 01.01.2019 | Art. 9, Abs. 1 | geändert | 2018-064 |
+| 10.06.2018 | 01.01.2019 | Art. 9, Abs. 1, k) | geändert | 2018-064 |
+| 10.06.2018 | 01.01.2019 | Art. 9, Abs. 1, l) | eingefügt | 2018-064 |
+| 10.06.2018 | 01.01.2019 | Art. 14, Abs. 1, c<sup>bis</sup>) | eingefügt | 2018-064 |
+| 10.06.2018 | 01.01.2019 | Art. 30<sup>bis</sup>, Abs. 1 | geändert | 2018-064 |
+| 10.06.2018 | 01.01.2019 | Art. 30<sup>bis</sup>, Abs. 3 | geändert | 2018-064 |
+| 10.06.2018 | 01.01.2019 | Art. 30<sup>bis</sup>, Abs. 4 | eingefügt | 2018-064 |
+| 10.06.2018 | 01.01.2019 | Art. 31, Abs. 1 | geändert | 2018-064 |
+| 10.06.2018 | 01.01.2019 | Art. 31, Abs. 3 | eingefügt | 2018-064 |
+| 10.06.2018 | 01.01.2019 | Art. 33, Abs. 2, 1. | geändert | 2018-064 |
+| 10.06.2018 | 01.01.2019 | Art. 33, Abs. 2, 2. | geändert | 2018-064 |
+| 10.06.2018 | 01.01.2019 | Art. 33, Abs. 2, 3. | geändert | 2018-064 |
+| 10.06.2018 | 01.01.2019 | Art. 33, Abs. 4 | eingefügt | 2018-064 |
+| 10.06.2018 | 01.01.2019 | Gliederungstitel 9<sup>ter</sup>. | eingefügt | 2018-064 |
+| 10.06.2018 | 01.01.2019 | Art. 50<sup>ter</sup> | eingefügt | 2018-064 |
+| 10.06.2018 | 01.01.2019 | Art. 50<sup>quater</sup> | eingefügt | 2018-064 |
+| 10.06.2018 | 01.01.2019 | Art. 50<sup>quinquies</sup> | eingefügt | 2018-064 |
 
 [^1]: ABl 1987, 1861.
 [^2]: nGS 25–61 (sGS 111.1).
