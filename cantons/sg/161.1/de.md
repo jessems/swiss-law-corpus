@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "161.1"
 title: "Gesetz über die Haftung der öffentlich-rechtlichen Körperschaften und Anstalten und die Verantwortlichkeit der Behörden und öffentlichen Angestellten"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/161.1/versions/1360/show_as_json"
+version: "2019-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/161.1/versions/2465/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14786"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Haftung der öffentlich-rechtlichen Körperschaften und Anst
 
 (VG)
 
-vom 07.12.1959 (Stand 01.01.2013)
+vom 07.12.1959 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -114,7 +114,7 @@ als Gesetz:[^3]
 - c) den Handelsregisterführer und seine Aufsichtsbehörden,
 - d) …
 
-<sup>3</sup> Der katholische und der evangelische Konfessionsteil können im Rahmen ihrer Autonomie abweichende Vorschriften erlassen.
+<sup>3</sup> Die als öffentlich-rechtliche Körperschaft anerkannten Religionsgemeinschaften können im Rahmen ihrer Autonomie abweichende Vorschriften erlassen.\*
 
 ###### Art. 13<sup>bis</sup>\* Klage
 
@@ -187,6 +187,7 @@ nGS 35–36
 | Art. 12, Abs. 1 | geändert | 15-60 | 04.12.1980 | *keine Angabe* |
 | Art. 13 | geändert | 35–35 | 26.05.2000 | *keine Angabe* |
 | Art. 13, Abs. 2, b) | aufgehoben | 47–149 | 24.04.2012 | 01.01.2013 |
+| Art. 13, Abs. 3 | geändert | 2018-062 | 14.08.2018 | 01.01.2019 |
 | Art. 13<sup>bis</sup> | eingefügt | 35–35 | 26.05.2000 | *keine Angabe* |
 | Art. 14 | aufgehoben | 26-39 | 20.12.1990 | *keine Angabe* |
 | Gliederungstitel 3<sup>bis</sup>. | geändert | 47-31 | 25.01.2011 | *keine Angabe* |
@@ -221,6 +222,7 @@ nGS 35–36
 | 25.01.2011 | *keine Angabe* | Gliederungstitel 3<sup>bis</sup>. | geändert | 47-31 |
 | 25.01.2011 | *keine Angabe* | Art. 14<sup>bis</sup> | geändert | 47–31 |
 | 24.04.2012 | 01.01.2013 | Art. 13, Abs. 2, b) | aufgehoben | 47–149 |
+| 14.08.2018 | 01.01.2019 | Art. 13, Abs. 3 | geändert | 2018-062 |
 
 [^1]: Aufgehoben; nGS 25–61 (sGS 111.1).
 [^2]: SR 220.
