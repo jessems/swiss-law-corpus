@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "722.11"
 title: "Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/103196/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/103199/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19921"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Gesetz
 über die Gebäudeversicherung
 (Gebäudeversicherungsgesetz; GebVG)
-Vom 25. August 2016 (Stand 1. Januar 2018)
+Vom 25. August 2016 (Stand 1. Januar 2019)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 14 und § 41 Abs. 1 Bst. b der Kantonsverfassung1),
@@ -331,10 +331,10 @@ Baukosten wesentlich verändern.
 § 20
 Weitergabe von Daten
 1
-Die Einwohnergemeinden, das Grundbuch­ und Vermessungsamt und
-die Gebäudeversicherung Zug stellen sich gegenseitig kostenlos diejenigen
-Personen­, Grundstücks­, Gebäude­ und Vermessungsdaten zur Verfügung,
-welche sie für die Erfüllung ihrer Aufgaben benötigen.
+Die Einwohnergemeinden, das Amt für Grundbuch und Geoinformation
+(AGG) und die Gebäudeversicherung Zug stellen sich gegenseitig kostenlos
+diejenigen Personen­, Grundstücks­, Gebäude­ und Vermessungsdaten zur
+Verfügung, welche sie für die Erfüllung ihrer Aufgaben benötigen. *
 2
 Die Einwohnergemeinden orientieren die Gebäudeversicherung Zug um­
 gehend über die von ihnen erteilten Baubewilligungen.
@@ -656,37 +656,47 @@ BGS 162.1
 Änderungstabelle ­ Nach Beschluss
 Beschluss
 25.08.2016
+02.10.2018
 
 14
 
 Inkrafttreten
 01.01.2018
+01.01.2019
 
 Element
 Erlass
+§ 20 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 GS Fundstelle
 GS 2017/070
+GS 2018/060
 
 722.11
 
 Änderungstabelle ­ Nach Artikel
 Element
 Erlass
+§ 20 Abs. 1
 
 Beschluss
 25.08.2016
+02.10.2018
 
 Inkrafttreten
 01.01.2018
+01.01.2019
 
 Änderung
 Erstfassung
+geändert
 
 GS Fundstelle
 GS 2017/070
+GS 2018/060
 
 15
