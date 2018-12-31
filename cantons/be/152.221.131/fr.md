@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131"
 title: "Verordnung über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/127305/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/127309/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22728"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Ordonnance
 sur l'organisation et les tâches de la Direction de la justice, des affaires
 communales et des affaires ecclésiastiques (Ordonnance d'organisation
 JCE, OO JCE)
-du 18.10.1995 (état au 01.01.2018)
+du 18.10.1995 (état au 01.01.2019)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, 25, 29 et 50, lettre b de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA) 1),
@@ -467,27 +467,39 @@ RSB 153.01
 
 Art. 16
 Office des assurances sociales (OAS) *
-a* …
-b* …
-c* …
+1
+L'Office des assurances sociales *
+a*
+b*
+c*
 d
+
+e*
+f
+g
+h
+i*
+
+k*
+
+…
+…
+…
 met en œuvre le régime de l'assurance-maladie obligatoire selon l'article
 6 de la loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal) [RS
 832.10] et la réduction des primes des caisses-maladie selon l'article 65
 LAMal;1)
-e* …
-f
+…
 prépare les affaires relevant des assurances sociales à l'intention de la Direction;2)
-g
 prépare la législation dans son domaine;3)
-h
 s'occupe, dans son domaine d'activité, de la planification des tâches et
 des ressources, de leur exécution et des rapports y relatifs; 4)
-i
 exécute les tâches du canton dans les domaines de l'assurance-vieillesse
 et survivants (AVS), de l'assurance-invalidité (AI), des prestations complémentaires à l'AVS et à l'AI ainsi que des allocations familiales dans l'agri culture pour autant que la législation ne confie pas ces tâches à la Caisse
 de compensation du canton de Berne ou à l'Office AI du canton de Berne,
-et met à disposition les moyens destinés à indemniser la Caisse de compensation du canton de Berne pour les tâches qui lui sont déléguées. 5)
+et met à disposition les moyens destinés à indemniser la Caisse de compensation du canton de Berne pour les tâches qui lui sont déléguées; 5)
+mène la procédure de compensation des charges entre les caisses de
+compensation pour allocations familiales.
 
 5 Personnel
 Art. 17
@@ -497,9 +509,6 @@ a
 b*
 c
 d
-e*
-f*
-g
 1)
 2)
 3)
@@ -511,10 +520,6 @@ deux suppléants ou suppléantes du secrétaire général ou de la secrétaire
 générale,
 un délégué ou une déléguée aux affaires ecclésiastiques,
 cinq chefs d'office,
-…
-…
-un directeur ou une directrice de la Station d'observation pour adolescents
-de Bolligen.
 
 Ancienne lettre c
 Anciennes lettres e à h
@@ -526,8 +531,15 @@ Anciennes lettres e à h
 
 10
 
-1a
+e*
+f*
+g
 
+…
+…
+un directeur ou une directrice de la Station d'observation pour adolescents
+de Bolligen.
+1a
 Elle compte cinq présidents ou présidentes des directoires de l’administration
 décentralisée. *
 2
@@ -906,12 +918,21 @@ Annexe 1
 
 13.12.2017
 13.12.2017
+14.11.2018
+14.11.2018
+14.11.2018
 
 01.01.2018
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
 
 Art. 13 al. 1, k
 Art. 13 al. 1, q
+Art. 16 al. 1
+Art. 16 al. 1, i
+Art. 16 al. 1, k
 
 abrogé
 abrogé
@@ -945,9 +966,15 @@ Titre et contenu
 modifiés
 abrogé
 modifié
+modifié
+modifié
+introduit
 
 17-069
 17-069
+18-081
+18-081
+18-081
 
 13
 
@@ -1202,10 +1229,13 @@ Art. 14 al. 1, k
 Art. 15
 Art. 16
 Art. 16 al. 1
+Art. 16 al. 1
 Art. 16 al. 1, a
 Art. 16 al. 1, b
 Art. 16 al. 1, c
 Art. 16 al. 1, e
+Art. 16 al. 1, i
+Art. 16 al. 1, k
 Art. 17 al. 1, b
 Art. 17 al. 1, e
 Art. 17 al. 1, f
@@ -1234,10 +1264,13 @@ Annexe 1
 19.02.2014
 26.10.2011
 26.10.2011
+14.11.2018
 26.10.2011
 26.10.2011
 26.10.2011
 26.10.2011
+14.11.2018
+14.11.2018
 19.02.2014
 22.10.2008
 19.02.2014
@@ -1267,10 +1300,13 @@ Entrée en vigueur
 01.03.2014
 01.01.2012
 01.01.2012
+01.01.2019
 01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2019
+01.01.2019
 01.03.2014
 01.01.2009
 01.03.2014
@@ -1303,10 +1339,13 @@ introduit
 abrogé
 titre modifié
 modifié
+modifié
 abrogé
 abrogé
 abrogé
 abrogé
+modifié
+introduit
 modifié
 abrogé
 abrogé
@@ -1336,10 +1375,13 @@ modifiés
 14-28
 11-129
 11-129
+18-081
 11-129
 11-129
 11-129
 11-129
+18-081
+18-081
 14-28
 08-119
 14-28
