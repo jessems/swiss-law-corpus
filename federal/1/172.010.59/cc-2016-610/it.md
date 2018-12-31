@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/610"
 title: "Ordinanza del 19 ottobre 2016 sui sistemi di gestione delle identità e sui servizi di elenchi della Confederazione (OIAM)"
 short: "OIAM"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-610-20180101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-610-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,15 @@ Ordinanza
 sui sistemi di gestione delle identità e sui servizi di elenchi
 della Confederazione
 (OIAM)
-del 19 ottobre 2016 (Stato 1° gennaio 2018)
+del 19 ottobre 2016 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 vista la legge del 21 marzo 19971 sull’organizzazione del Governo e
 dell’Amministrazione (LOGA);
-visti gli articoli 27 capoverso 2 lettera c e 27a capoverso 6 della legge
-del 24 marzo 20002 sul personale federale (LPers),
+visto l’articolo 27 capoversi 5 e 6 della legge del 24 marzo 20002 sul
+personale federale;
+visti gli articoli 2a capoverso 2 e 186 della legge federale del 3 ottobre 20083
+sui sistemi d’informazione militari (LSIM),4
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -31,7 +33,7 @@ Oggetto
 
 La presente ordinanza disciplina le competenze, il trattamento e la comunicazione di
 dati personali e i requisiti in materia di sicurezza delle informazioni per i sistemi di
-gestione delle identità (sistemi IAM3), i servizi di elenchi e l’archivio centralizzato
+gestione delle identità (sistemi IAM5), i servizi di elenchi e l’archivio centralizzato
 delle identità della Confederazione.
 Art. 2
 
@@ -39,7 +41,7 @@ Campo d’applicazione
 
 1 La presente ordinanza si applica alle unità amministrative dell’Amministrazione
 
-federale centrale di cui all’articolo 7 dell’ordinanza del 25 novembre 19984
+federale centrale di cui all’articolo 7 dell’ordinanza del 25 novembre 19986
 sull’organizzazione del Governo e dell’Amministrazione (OLOGA).
 2 Fatte salve disposizioni di diverso tenore previste dal diritto federale in materia di
 organizzazione, le autorità e i servizi seguenti possono impegnarsi mediante un
@@ -50,6 +52,27 @@ a.
 unità dell’Amministrazione federale decentralizzata di cui all’articolo 7a
 OLOGA;
 
+RU 2016 3623
+1
+RS 172.010
+2
+RS 172.220.1
+3
+RS 510.91
+4
+Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4739).
+5
+IAM = Identity and Access Management
+6
+RS 172.010.1
+
+1
+
+172.010.59
+
+Consiglio federale e Amministrazione federale
+
 b.
 
 altre autorità federali;
@@ -58,22 +81,7 @@ c.
 
 organizzazioni e persone di diritto pubblico o privato al di fuori dell’Amministrazione federale alle quali sono però attribuiti compiti dell’Amministrazione federale (art. 2 cpv. 4 LOGA);
 
-RU 2016 3623
-1
-RS 172.010
-2
-RS 172.220.1
-3
-IAM = Identity and Access Management
-4
-RS 172.010.1
-
-1
-
-172.010.59
 d.
-
-Consiglio federale e Amministrazione federale
 
 istituzioni con scopi pubblici vicine alla Confederazione, se i loro sistemi
 devono essere collegati a quelli dell’Amministrazione federale.
@@ -119,12 +127,21 @@ b.
 la Direzione delle risorse del Dipartimento federale degli affari esteri
 (DFAE) per il sistema IAM gestito dall’unità Informatica DFAE;
 
-c.
+c.7 la Segreteria generale del Dipartimento federale della difesa, della protezione della popolazione e dello sport per il sistema IAM gestito dalla Base
+d’aiuto alla condotta (BAC) dell’Esercito svizzero;
 
-lo Stato maggiore dell’esercito per il sistema IAM gestito presso la Base
-d’aiuto alla condotta (BAC);
+7
+
+2
+
+Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4739).
+
+Sistemi di gestione delle identità e servizi di elenchi della Confederazione. O
 
 d.
+
+172.010.59
 
 la Segreteria generale del Dipartimento federale dell’economia, della formazione e della ricerca (DEFR) per il sistema IAM gestito presso il Centro servizi informatici DEFR (CSIeco).
 
@@ -136,12 +153,6 @@ Art. 6
 Servizi di elenchi
 
 Gli organi federali responsabili dei servizi di elenchi esterni ai sistemi IAM sono:
-2
-
-Sistemi di gestione delle identità e servizi di elenchi della Confederazione. O
-
-172.010.59
-
 a.
 
 l’ODIC per i servizi standard;
@@ -182,14 +193,12 @@ Persone registrate in sistemi IAM e in servizi di elenchi
 
 seguenti persone:
 
-5
-6
-7
+8
 
 a.
 
 collaboratori dell’Amministrazione federale centrale secondo l’articolo 7
-OLOGA5;
+OLOGA8;
 
 b.
 
@@ -198,22 +207,9 @@ collaboratori dell’Amministrazione federale decentralizzata secondo l’artico
 c.
 
 membri dell’Assemblea federale e collaboratori dei Servizi del Parlamento
-secondo il titolo quarto, capitolo 7 della legge del 13 dicembre 20026 sul
+secondo il titolo quarto, capitolo 7 della legge del 13 dicembre 20029 sul
 Parlamento;
-
-d.
-
-persone elette dall’Assemblea federale secondo l’articolo 168 della Costituzione federale7;
-
-e.
-
-collaboratori del Tribunale federale, del Tribunale amministrativo federale,
-del Tribunale penale federale e del Tribunale federale dei brevetti, sempre
-che la legislazione non preveda diversamente;
-
 RS 172.010.1
-RS 171.10
-RS 101
 
 3
 
@@ -221,15 +217,26 @@ RS 101
 
 Consiglio federale e Amministrazione federale
 
+d.
+
+persone elette dall’Assemblea federale secondo l’articolo 168 della Costituzione federale10;
+
+e.
+
+collaboratori del Tribunale federale, del Tribunale amministrativo federale,
+del Tribunale penale federale e del Tribunale federale dei brevetti, sempre
+che la legislazione non preveda diversamente;
+
 f.
 
-collaboratori del Ministero pubblico della Confederazione secondo gli articoli 7–22 della legge del 19 marzo 20108 sull’organizzazione delle autorità
+collaboratori del Ministero pubblico della Confederazione secondo gli articoli 7–22 della legge del 19 marzo 201011 sull’organizzazione delle autorità
 penali (LOAP);
 
 g.
 
-collaboratori della segreteria dell’autorità di vigilanza sul Ministero pubblico della Confederazione secondo l’articolo 27 capoverso 2 LOAP.
+collaboratori della segreteria dell’autorità di vigilanza sul Ministero pubblico della Confederazione secondo l’articolo 27 capoverso 2 LOAP;
 
+h.12 militari e militi della protezione civile.
 2 Inoltre possono essere trattati dati di collaboratori delle seguenti imprese a condi-
 
 zione che essi siano regolarmente in contatto con i servizi di cui al capoverso 1:
@@ -284,6 +291,23 @@ Persone registrate nei servizi di elenchi
 
 Oltre ai dati di cui all’articolo 8, nei servizi di elenchi possono essere trattati dati di
 collaboratori di autorità cantonali o comunali nonché di altre imprese vicine alla
+
+9
+10
+11
+12
+
+4
+
+RS 171.10
+RS 101
+RS 173.71
+Introdotta dal n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4739).
+
+Sistemi di gestione delle identità e servizi di elenchi della Confederazione. O
+
+172.010.59
+
 Confederazione diverse da quelle menzionate nell’articolo 8 capoverso 2, che utilizzano un certificato digitale della Confederazione.
 Art. 11
 
@@ -296,16 +320,6 @@ cui all’articolo 13 possono essere trattati dati personali conformemente all�
 3 In assenza di una base legale specifica in materia, in questi sistemi non possono
 
 essere trattati dati personali degni di particolare protezione.
-8
-
-4
-
-RS 173.71
-
-Sistemi di gestione delle identità e servizi di elenchi della Confederazione. O
-
-172.010.59
-
 4 I dati riguardanti persone secondo l’articolo 8 che nell’allegato sono contrassegnati
 
 con un asterisco possono essere pubblicati in un elenco di persone accessibile a tutti
@@ -317,11 +331,11 @@ Ottenimento di dati personali
 1 I sistemi IAM e i servizi di elenchi possono ottenere automaticamente dati delle
 
 persone registrate nel sistema d’informazione per la gestione dei dati del personale
-(SIGDP) conformemente all’articolo 34 dell’ordinanza del 22 novembre 20179 sulla
-protezione dei dati personali del personale federale.10
+(SIGDP) conformemente all’articolo 34 dell’ordinanza del 22 novembre 201713
+sulla protezione dei dati personali del personale federale.14
 2 Possono ottenere automaticamente dai rispettivi servizi di cui all’articolo 8 dati di
 
-persone non registrate in SIGDP11, a condizione che il gruppo di persone interessato
+persone non registrate in SIGDP15, a condizione che il gruppo di persone interessato
 necessiti di principio l’accesso a sistemi d’informazione o ad altre risorse della
 Confederazione.
 3 Possono ottenere automaticamente dai singoli sistemi d’informazione dati di per-
@@ -341,6 +355,24 @@ responsabile è l’ODIC.
 all’archivio centralizzato delle identità. Tutti i dati personali ottenuti automaticamente dalla SIGDP sono distribuiti mediante questo archivio. Fanno eccezione i dati
 personali di base nel sistema SAP standard ottenuti direttamente per i sistemi SAP
 autorizzati.
+
+13
+14
+15
+
+RS 172.220.111.4
+Nuovo testo giusta il n. II 1 dell’all. 8 all’O del 22 nov. 2017 sulla protezione dei dati
+personali del personale federale, in vigore dal 1° gen. 2018 (RU 2017 7271).
+Nuova espr. giusta il n. II 1 dell’all. 8 all’O del 22 nov. 2017 sulla protezione dei dati
+personali del personale federale, in vigore dal 1° gen. 2018 (RU 2017 7271). Di detta
+mod. è tenuto conto in tutto il presente testo.
+
+5
+
+172.010.59
+
+Consiglio federale e Amministrazione federale
+
 3 I dati personali secondo l’articolo 8 capoverso 1 lettera c e capoverso 3 sono messi
 a disposizione dei Servizi del Parlamento affinché possano essere ripresi e armonizzati.
 4I
@@ -349,44 +381,30 @@ dati possono essere messi a disposizione automaticamente di altri sistemi
 d’informazione interni alla Confederazione per essere ripresi e armonizzati a condizione che il sistema interessato:
 a.
 
-9
-10
-11
-
-12
-
 sia dotato di una base legale e di un regolamento per il trattamento secondo
-l’articolo 21 dell’ordinanza del 14 giugno 199312 relativa alla legge sulla
+l’articolo 21 dell’ordinanza del 14 giugno 199316 relativa alla legge sulla
 protezione dei dati (OLPD); e
 
-RS 172.220.111.4
-Nuovo testo giusta il n. II 1 dell’all. 8 all’O del 22 nov. 2017 sulla protezione dei dati
-personali del personale federale, in vigore dal 1° gen. 2018 (RU 2017 7271).
-Nuova espr. giusta il n. II 1 dell’all. 8 all’O del 22 nov. 2017 sulla protezione dei dati
-personali del personale federale, in vigore dal 1° gen. 2018 (RU 2017 7271). Di detta
-mod. è tenuto conto in tutto il presente testo.
-RS 235.11
-
-5
-
-172.010.59
 b.
-
-Consiglio federale e Amministrazione federale
 
 sia notificato all’Incaricato federale della protezione dei dati e della trasparenza oppure non sottostia all’obbligo di notifica conformemente all’articolo 18 OLPD.
 
 5 I dati necessari per la pubblicazione nell’Annuario federale secondo l’articolo 5
 
-dell’ordinanza del 29 ottobre 200813 sull’organizzazione della Cancelleria federale
+dell’ordinanza del 29 ottobre 200817 sull’organizzazione della Cancelleria federale
 sono trasmessi regolarmente alla Cancelleria federale.
 Art. 14
 
 Termine di conservazione di dati personali
 
-Se una persona non rientra più nel campo d’applicazione della presente ordinanza, i
-suoi dati nei sistemi IAM e nei servizi di elenchi sono distrutti al più tardi dopo due
+1 Se una persona non rientra più nel campo d’applicazione della presente ordinanza,
+
+i suoi dati nei sistemi IAM e nei servizi di elenchi sono distrutti al più tardi dopo due
 anni.
+2 Sono
+
+fatte salve le disposizioni sulla distruzione di dati biometrici secondo
+l’articolo 2a LSIM.18
 
 Sezione 5: Comunicazione di dati in relazione ai sistemi IAM
 Art. 15
@@ -409,6 +427,20 @@ Comunicazione di dati in caso di un singolo accesso
 
 Il sistema IAM autentica persone, macchine o sistemi che richiedono l’accesso a un
 sistema d’informazione a valle, verifica i dati necessari concernenti l’identità e le
+16
+17
+18
+
+6
+
+RS 235.11
+RS 172.210.10
+Introdotto dal n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4739).
+
+Sistemi di gestione delle identità e servizi di elenchi della Confederazione. O
+
+172.010.59
+
 altre proprietà e attestazioni necessarie e trasmette al sistema a valle il risultato di
 tale verifica con i dati concernenti l’identità, le proprietà e le attestazioni rilevati.
 Art. 17
@@ -428,16 +460,6 @@ centralizzato delle identità o da sistemi IAM.
 
 che necessita l’accesso al sistema d’informazione esterno formula una richiesta
 scritta, specificando le persone interessate, e la invia tramite il responsabile per la
-13
-
-6
-
-RS 172.210.10
-
-Sistemi di gestione delle identità e servizi di elenchi della Confederazione. O
-
-172.010.59
-
 protezione dei dati competente all’organo federale responsabile del sistema
 d’informazione che fornisce i dati richiesti.
 3 Nella
@@ -459,7 +481,7 @@ Requisiti in materia di sicurezza delle informazioni
 
 direttive documentate sulla sicurezza delle informazioni e sulla gestione dei rischi.
 In particolare, ogni organo responsabile di un sistema secondo la presente ordinanza
-emana un regolamento per il trattamento secondo l’articolo 21 OLPD14.
+emana un regolamento per il trattamento secondo l’articolo 21 OLPD19.
 2 I sistemi IAM che non sono gestiti da servizi secondo l’articolo 2 o su loro man-
 
 dato, possono essere collegati a sistemi IAM interni alla Confederazione solo se
@@ -470,7 +492,16 @@ possono esigere il rispetto di requisiti più severi e la presenza di determinat
 4 L’ODIC disciplina in istruzioni i requisiti in materia di sicurezza e le procedure da
 rispettare.
 
+19
+
+RS 235.11
+
+7
+
+172.010.59
 Art. 19
+
+Consiglio federale e Amministrazione federale
 
 Trattamento dei dati nell’emissione di strumenti di identificazione
 elettronici
@@ -486,16 +517,6 @@ firme già memorizzate nel sistema per confrontarle con il documento d’identit
 
 mento di identificazione. Se i requisiti in materia di sicurezza concernenti lo strumento di identificazione interessato lo esigono, può essere salvata anche una copia
 dei documenti d’identità utilizzati per l’identificazione.
-
-14
-
-RS 235.11
-
-7
-
-172.010.59
-
-Consiglio federale e Amministrazione federale
 
 Sezione 7: Rete di sistemi IAM
 Art. 20
@@ -541,6 +562,8 @@ a un sistema IAM della Confederazione all’organo federale responsabile secondo
 l’articolo 5.
 2 La richiesta contiene in particolare:
 
+8
+
 a.
 
 lo scopo del collegamento;
@@ -548,6 +571,10 @@ lo scopo del collegamento;
 b.
 
 le basi legali e le altre regolamentazioni relative al sistema da collegare;
+
+Sistemi di gestione delle identità e servizi di elenchi della Confederazione. O
+
+172.010.59
 
 c.
 
@@ -574,13 +601,6 @@ Decisione in merito al collegamento di sistemi IAM esterni
 1 La decisione in merito alla richiesta di collegamento spetta all’organo federale
 
 responsabile del sistema IAM della Confederazione interessato.
-
-8
-
-Sistemi di gestione delle identità e servizi di elenchi della Confederazione. O
-
-172.010.59
-
 2 Se il sistema IAM esterno deve essere collegato, oltre al sistema IAM direttamente
 
 collegato, anche ad altri sistemi IAM della Confederazione, per l’approvazione della
@@ -622,6 +642,12 @@ d’intesa con l’organo responsabile per il corrispondente sistema IAM, e peri
 
 base di un trattato internazionale a condizione che sia garantito il rispetto dei requisiti in materia di sicurezza delle informazioni.
 
+9
+
+172.010.59
+
+Consiglio federale e Amministrazione federale
+
 Sezione 8: Verbalizzazione, statistiche e documentazione
 Art. 25
 
@@ -636,13 +662,7 @@ sicura e ordinata dei propri sistemi e dei sistemi a valle.
 
 un’archiviazione dei dati protocollati concernenti gli accessi a un determinato
 sistema d’informazione se lo prevede su una base legale particolare.
-
-9
-
-172.010.59
 Art. 26
-
-Consiglio federale e Amministrazione federale
 
 Trasmissione di dati verbalizzati da sistemi IAM
 
@@ -693,6 +713,12 @@ tutti i sistemi IAM con cui è collegato il proprio sistema IAM.
 
 presente ordinanza, devono essere conservati almeno finché sono validi.
 
+10
+
+Sistemi di gestione delle identità e servizi di elenchi della Confederazione. O
+
+172.010.59
+
 Sezione 9: Disposizioni finali
 Art. 29
 
@@ -704,24 +730,17 @@ Art. 30
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 6 dicembre 201315 sui servizi di elenchi della Confederazione è
+L’ordinanza del 6 dicembre 201320 sui servizi di elenchi della Confederazione è
 abrogata.
-
-15
-
-10
-
-[RU 2013 4553]
-
-Sistemi di gestione delle identità e servizi di elenchi della Confederazione. O
-
 Art. 31
-
-172.010.59
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2017.
+
+20
+
+[RU 2013 4553]
 
 11
 
@@ -729,14 +748,27 @@ La presente ordinanza entra in vigore il 1° gennaio 2017.
 
 Consiglio federale e Amministrazione federale
 
-Allegato
+Allegato21
 (art. 11 cpv. 1 e 4 nonché 13 cpv. 1 e 2)
 
 Categorie di dati
 
+a. Dati personali
+1. Cognome(i) attuale(i)*
+2. Nome(i) attuale(i)*
+3. Data di nascita
+4. Sesso
+5. Appellativo*
+6. Titolo*
+7. Iniziali*
+8. Identificativi personali locali
+9. Denominazione della professione*
+10. Lingua per la corrispondenza*
+11. Immagine del viso per documenti d’identificazione
 b. Dati relativi al rapporto con il datore di lavoro/mandante
 1. Rapporto di lavoro (interno / esterno)*
-2. Unità organizzativa*
+2. Informazioni concernenti l’organizzazione e i posti
+in organico*
 3. Futura attribuzione a un’unità organizzativa
 4. Categoria di personale
 5. Numero personale (anche cantonale)
@@ -745,9 +777,8 @@ b. Dati relativi al rapporto con il datore di lavoro/mandante
 8. Identificazione del sistema d’informazione
 concernente il personale (fonte)
 9. Data di entrata / data di partenza
-c. Dati di contatto
-1. Luogo di lavoro e indirizzo postale professionale*
-2. Numero dell’ufficio*
+10. Numero del documento d’identità e/o del badge
+21
 
 12
 
@@ -761,24 +792,47 @@ x
 x
 x
 x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+
 x
 x
 
 Sistemi IAM con
 persone secondo l'art. 9
 lett. b
-
-a. Dati personali
-1. Cognome(i) attuale(i)*
-2. Nome(i) attuale(i)*
-3. Data di nascita
-4. Sesso
-5. Appellativo*
-6. Titolo*
-7. Iniziali*
-8. Identificativi personali locali
-9. Denominazione della professione*
-10. Lingua per la corrispondenza*
 
 Sistemi IAM con
 persone secondo gli
@@ -801,107 +855,83 @@ x
 x
 
 x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
 
 x
 
-x
-
-x
-x
-
-x
-
-x
-
-x
+Aggiornatao dal n. II dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4739).
 
 172.010.59
-
-Sistemi IAM con
-persone secondo gli
-art. 8 e 9 lett. a
 
 Sistemi IAM con
 persone secondo l'art. 9
 lett. b
 
+x
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+Servizi di elenchi
+
+Sistemi IAM con
+persone secondo gli
+art. 8 e 9 lett. a
+
+Sistemi di gestione delle identità e servizi di elenchi della Confederazione. O
+
+c. Dati di contatto
+1. Luogo di lavoro e indirizzo postale professionale*
+2. Numero dell’ufficio*
 3. Elementi dell’indirizzo professionale* come indirizzo
 di posta elettronica*, numeri di telefono*, numero di
 fax*, indirizzo VOIP*
 4. Elementi dell’indirizzo esterno* (per collaboratori e
 incaricati*) o elementi dell’indirizzo privato
-
-Servizi di elenchi
-
-Sistemi di gestione delle identità e servizi di elenchi della Confederazione. O
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-
 d. Dati sulle funzioni professionali
 1. Iscrizioni registrate in albi professionali ufficiali
 (medico, pubblico ufficiale rogatore, avvocato ecc.)
@@ -919,6 +949,13 @@ collegamenti ecc.
 8. Ultimo login
 9. Tentativi di login falliti
 10. Status (attivo/passivo)
+f. Dati sui controlli di sicurezza relativi alle persone, se
+l’esito di quest’ultimi è una dichiarazione di sicurezza
+non vincolata o se l’autorità decisionale ha emanato
+una decisione positiva
+1. Livello di controllo
+2. Data della prossima ripetizione del controllo
+di sicurezza
 
 x
 x
@@ -927,10 +964,37 @@ x
 x
 x
 
+x
+x
+
+g. Dati che possono essere trattati soltanto nel sistema
+IAM gestito dalla Base d’aiuto alla condotta (BAC)
+dell’Esercito svizzero (art. 5 cpv. 1 lett. c)
 13
 
-172.010.59
+1. Numero d’assicurato AVS (art. 2 cpv. 1 lett. b LSIM)
+2. Particolari caratteristiche biometriche personali:
+scansione dell’iride, scansione delle vene, impronte
+digitali, impronta della mano, caratteristiche della
+forma del viso e profilo vocale (art. 2a LSIM)
 
 14
 
+x
+x
+
+Sistemi IAM con
+persone secondo l'art. 9
+lett. b
+
+Sistemi IAM con
+persone secondo gli
+art. 8 e 9 lett. a
+
 Consiglio federale e Amministrazione federale
+
+Servizi di elenchi
+
+172.010.59
+
+x

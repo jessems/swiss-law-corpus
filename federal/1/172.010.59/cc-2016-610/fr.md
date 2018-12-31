@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/610"
 title: "Ordonnance du 19 octobre 2016 sur les systèmes de gestion des données d'identification et les services d'annuaires de la Confédération (OIAM)"
 short: "OIAM"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-610-20180101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-610-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,15 @@ Ordonnance
 sur les systèmes de gestion des données d’identification et
 les services d’annuaires de la Confédération
 (OIAM)
-du 19 octobre 2016 (Etat le 1er janvier 2018)
+du 19 octobre 2016 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
 vu la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration
 (LOGA)1,
-vu les art. 27, al. 2, let. c, et 27a, al. 6, de la loi du 24 mars 2000 sur le personnel de
-la Confédération (LPers)2,
+vu l’art. 27, al. 5 et 6, de la loi du 24 mars 2000 sur le personnel de
+la Confédération2,
+vu les art. 2a, al. 2, et 186 de la loi fédérale du 3 octobre 2008 sur les systèmes
+d’informations de l’armée (LSIA)3,4
 arrête:
 
 Section 1
@@ -34,7 +36,7 @@ Objet
 
 La présente ordonnance régit les compétences, le traitement et la publication de
 données personnelles ainsi que les exigences concernant la sécurité de l’information
-pour les systèmes de gestion des données d’identification (systèmes IAM3), les
+pour les systèmes de gestion des données d’identification (systèmes IAM5), les
 services d’annuaires et la base centralisée des identités de la Confédération.
 Art. 2
 
@@ -43,7 +45,7 @@ Champ d’application
 1 La présente ordonnance s’applique aux unités de l’administration fédérale centrale
 
 au sens de l’art. 7 de l’ordonnance du 25 novembre 1998 sur l’organisation du
-gouvernement et de l’administration (OLOGA)4.
+gouvernement et de l’administration (OLOGA)6.
 2 Les autorités et services suivants peuvent, sous réserve d’autres dispositions du
 
 droit fédéral en matière d’organisation, s’engager par une convention à respecter la
@@ -57,26 +59,32 @@ b.
 
 d’autres autorités fédérales;
 
-c.
-
-des organisations et des personnes de droit public ou privé qui sont extérieures à l’administration fédérale, mais auxquelles des tâches de l’administration fédérale peuvent être confiées (art. 2, al. 4, LOGA);
-
 RO 2016 3623
 1
 RS 172.010
 2
 RS 172.220.1
 3
-IAM = Identity and Access Management (gestion des identités et des accès)
+RS 510.91
 4
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4739).
+5
+IAM = Identity and Access Management (gestion des identités et des accès)
+6
 RS 172.010.1
 
 1
 
 172.010.59
-d.
 
 Conseil fédéral et administration fédérale
+
+c.
+
+des organisations et des personnes de droit public ou privé qui sont extérieures à l’administration fédérale, mais auxquelles des tâches de l’administration fédérale peuvent être confiées (art. 2, al. 4, LOGA);
+
+d.
 
 des institutions proches de la Confédération qui poursuivent un but d’intérêt
 public, si leurs systèmes sont reliés à ceux de l’administration fédérale.
@@ -120,6 +128,8 @@ Systèmes IAM
 
 1 Les organes de la Confédération responsables des systèmes IAM sont:
 
+2
+
 a.
 
 l’Unité de pilotage informatique de la Confédération (UPIC), pour tous les
@@ -131,11 +141,14 @@ b.
 la Direction des ressources du Département fédéral des affaires étrangères
 (DFAE), pour le système IAM exploité par l’unité Informatique DFAE;
 
-c.
+Systèmes de gestion des données d’identification et services d’annuaires
+de la Confédération. O
 
-l’Etat-major de l’armée, pour le système IAM exploité par la Base d’aide au
-commandement (BAC);
+172.010.59
 
+c.7 le Secrétariat général du Département fédéral de la défense, de la protection
+de la population et des sports, pour le système IAM exploité par la Base
+d’aide au commandement (BAC) de l’armée suisse;
 d.
 
 le Secrétariat général du Département fédéral de l’économie, de la formation
@@ -145,15 +158,7 @@ services informatiques du DEFR (ISCeco).
 2 Le service technique compétent demeure responsable du système en aval, et en
 
 particulier de l’accès à celui-ci.
-
-2
-
-Systèmes de gestion des données d’identification et services d’annuaires
-de la Confédération. O
-
 Art. 6
-
-172.010.59
 
 Services d’annuaires
 
@@ -200,13 +205,20 @@ Personnes gérées dans les systèmes IAM et les services d’annuaires
 
 systèmes IAM et les services d’annuaires:
 
-5
-6
 7
+
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4739).
+
+3
+
+172.010.59
+
+Conseil fédéral et administration fédérale
 
 a.
 
-membres de l’administration fédérale centrale au sens de l’art. 7 OLOGA5;
+membres de l’administration fédérale centrale au sens de l’art. 7 OLOGA8;
 
 b.
 
@@ -216,21 +228,11 @@ OLOGA;
 c.
 
 membres de l’Assemblée fédérale et des Services du Parlement au sens du
-titre 4, chap. 7, de la loi du 13 décembre 2002 sur le Parlement6;
+titre 4, chap. 7, de la loi du 13 décembre 2002 sur le Parlement9;
 
 d.
 
-personnes élues par l’Assemblée fédérale au sens de l’art. 168 de la Constitution7;
-
-RS 172.010.1
-RS 171.10
-RS 101
-
-3
-
-172.010.59
-
-Conseil fédéral et administration fédérale
+personnes élues par l’Assemblée fédérale au sens de l’art. 168 de la Constitution10;
 
 e.
 
@@ -241,13 +243,14 @@ la législation;
 f.
 
 membres du Ministère public de la Confédération au sens des art. 7 à 22 de
-la loi du 19 mars 2010 sur l’organisation des autorités pénales (LOAP)8;
+la loi du 19 mars 2010 sur l’organisation des autorités pénales (LOAP)11;
 
 g.
 
 membres du Secrétariat de l’Autorité de surveillance du Ministère public de
-la Confédération au sens de l’art. 27, al. 2, LOAP.
+la Confédération au sens de l’art. 27, al. 2, LOAP;
 
+h.12 les militaires et les membres de la protection civile.
 2 Peuvent en outre être traitées les données concernant les membres des entreprises
 
 suivantes, pour autant que ceux-ci soient régulièrement en contact avec des organes
@@ -286,6 +289,27 @@ Art. 9
 Personnes gérées dans les systèmes IAM
 
 Les données concernant les personnes suivantes peuvent être traitées dans les systèmes IAM en plus des données au sens de l’art. 8:
+
+8
+9
+10
+11
+12
+
+4
+
+RS 172.010.1
+RS 171.10
+RS 101
+RS 173.71
+Introduite par le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4739).
+
+Systèmes de gestion des données d’identification et services d’annuaires
+de la Confédération. O
+
+172.010.59
+
 a.
 
 membres d’autorités cantonales ou communales, si ces personnes utilisent
@@ -303,19 +327,7 @@ Personnes gérées dans les services d’annuaires
 Les données des membres d’autorités cantonales ou communales et d’autres entreprises liées à la Confédération que celles mentionnées à l’art. 8, al. 2, qui utilisent un
 certificat numérique de la Confédération peuvent être traitées dans les services
 d’annuaires en plus des données au sens de l’art. 8.
-
-8
-
-4
-
-RS 173.71
-
-Systèmes de gestion des données d’identification et services d’annuaires
-de la Confédération. O
-
 Art. 11
-
-172.010.59
 
 Catégories de données personnelles
 
@@ -339,12 +351,32 @@ Obtention de données personnelles
 
 données relatives aux personnes gérées dans le système d’information pour la gestion des données du personnel (IGDP) au sens de l’art. 34 de l’ordonnance du 22
 novembre 2017 concernant la protection des données personnelles du personnel de
-la Confédération9.10
+la Confédération13.14
 2 Ils peuvent obtenir automatiquement auprès des organes concernés au sens de
 
-l’art. 8 les données des personnes ne figurant pas dans IGDP11, dans la mesure où
+l’art. 8 les données des personnes ne figurant pas dans IGDP15, dans la mesure où
 ces groupes de personnes ont besoin d’accéder à des systèmes d’information ou à
 d’autres ressources de la Confédération.
+
+13
+14
+
+15
+
+RS 172.220.111.4
+Nouvelle teneur selon le ch. II 1 de l’annexe 8 à l’O du 22 nov. 2017 concernant la
+protection des données personnelles du personnel de la Confédération, en vigueur depuis
+le 1er janv. 2018 (RO 2017 7271).
+Nouvelle expression selon le ch. II 1 de l’annexe 8 à l’O du 22 nov. 2017 concernant la
+protection des données personnelles du personnel de la Confédération, en vigueur depuis
+le 1er janv. 2018 (RO 2017 7271). Il a été tenu compte de cette mod. dans tout le texte.
+
+5
+
+172.010.59
+
+Conseil fédéral et administration fédérale
+
 3 Ils peuvent obtenir automatiquement auprès des systèmes d’information concernés
 
 les données des personnes externes qui accèdent régulièrement aux ressources de la
@@ -364,25 +396,6 @@ tionnées dans l’annexe, pour autant que ces dernières soient disponibles. To
 obtention automatique de données personnelles depuis IGDP est réalisée grâce à ce
 distributeur, à l’exception de l’obtention directe des données de base du personnel
 dans l’environnement SAP pour les systèmes SAP autorisés.
-9
-10
-
-11
-
-RS 172.220.111.4
-Nouvelle teneur selon le ch. II 1 de l’annexe 8 à l’O du 22 nov. 2017 concernant la
-protection des données personnelles du personnel de la Confédération, en vigueur depuis
-le 1er janv. 2018 (RO 2017 7271).
-Nouvelle expression selon le ch. II 1 de l’annexe 8 à l’O du 22 nov. 2017 concernant la
-protection des données personnelles du personnel de la Confédération, en vigueur depuis
-le 1er janv. 2018 (RO 2017 7271). Il a été tenu compte de cette mod. dans tout le texte.
-
-5
-
-172.010.59
-
-Conseil fédéral et administration fédérale
-
 3 Les données personnelles au sens de l’art. 8, al. 1, let. c, et 3, sont transmises aux
 
 Services du Parlement pour y être reprises et harmonisées.
@@ -394,7 +407,7 @@ a.
 
 dispose d’une base légale et d’un règlement de traitement au sens de l’art. 21
 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection
-des données (OLPD)12, et
+des données (OLPD)16, et
 
 b.
 
@@ -402,15 +415,33 @@ ait été annoncé au Préposé fédéral à la protection des données et à la
 
 5 Les données nécessaires à la publication de l’Annuaire fédéral au sens de l’art. 5 de
 
-l’ordonnance du 29 octobre 2008 sur l’organisation de la Chancellerie fédérale13
+l’ordonnance du 29 octobre 2008 sur l’organisation de la Chancellerie fédérale17
 sont transmises régulièrement à cette dernière.
 Art. 14
 
 Délai de conservation des données personnelles
 
-Lorsqu’une personne n’est plus soumise à la présente ordonnance, ses données
+1 Lorsqu’une personne n’est plus soumise à la présente ordonnance, ses données
+
 figurant dans les systèmes IAM et les services d’annuaires sont détruites au plus tard
 après deux ans.
+2 Les dispositions de l’art. 2a LSIA relatives à la destruction de données biométriques sont réservées.18
+
+16
+17
+18
+
+6
+
+RS 235.11
+RS 172.210.10
+Introduit par le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4739).
+
+Systèmes de gestion des données d’identification et services d’annuaires
+de la Confédération. O
+
+172.010.59
 
 Section 5
 
@@ -435,21 +466,7 @@ Communication de données en cas d’accès individuel
 
 Le système IAM authentifie les personnes, les machines ou les systèmes qui demandent l’accès à un système d’information en aval; il vérifie les données d’identification requises ainsi que d’autres caractéristiques et attestations nécessaires et
 transmet au système en aval le résultat de la vérification, avec les données d’identification, les caractéristiques et les attestations déterminées.
-
-12
-13
-
-6
-
-RS 235.11
-RS 172.210.10
-
-Systèmes de gestion des données d’identification et services d’annuaires
-de la Confédération. O
-
 Art. 17
-
-172.010.59
 
 Communication de données personnelles à un exploitant externe
 
@@ -470,6 +487,12 @@ respecter la législation fédérale sur la protection des données, à utiliser
 exclusivement dans le but prévu et à les protéger conformément à l’état de la technique. Un droit d’inspection doit être accordé à l’organe de la Confédération responsable du système d’information fournissant les données requises.
 4 Les personnes concernées doivent être informées au préalable.
 
+7
+
+172.010.59
+
+Conseil fédéral et administration fédérale
+
 Section 6
 
 Mesures de protection des systèmes IAM
@@ -483,7 +506,7 @@ Exigences concernant la sécurité de l’information
 des instructions clairement documentées sur la sécurité de l’information et la gestion
 des risques. En particulier, chaque organe responsable d’un système au sens de la
 présente ordonnance établit un règlement de traitement conformément à l’art. 21
-OLPD14.
+OLPD19.
 2 Les systèmes IAM qui ne sont pas gérés par des organes au sens de l’art. 2 ou sur
 
 mandat de ces derniers peuvent être raccordés à des systèmes IAM internes à
@@ -494,17 +517,7 @@ et des certifications précises afin d’accorder l’accès à certains systèm
 4 L’UPIC fixe dans des directives les exigences en matière de sécurité et les procé-
 
 dures à respecter.
-
-14
-
-RS 235.11
-
-7
-
-172.010.59
 Art. 19
-
-Conseil fédéral et administration fédérale
 
 Traitement des données pour émettre des moyens d’identification
 électroniques
@@ -533,7 +546,19 @@ Interconnexion de systèmes IAM de la Confédération
 Les systèmes IAM de l’administration fédérale peuvent être reliés entre eux et avec
 les systèmes IAM des Services du Parlement ou de l’armée pour former un système
 global.
+
+19
+
+8
+
+RS 235.11
+
+Systèmes de gestion des données d’identification et services d’annuaires
+de la Confédération. O
+
 Art. 21
+
+172.010.59
 
 Conditions pour le raccordement de systèmes IAM externes
 
@@ -571,16 +596,10 @@ IAM de la Confédération.
 2 La demande comprend notamment:
 
 a.
-8
 
 le but du raccordement;
 
-Systèmes de gestion des données d’identification et services d’annuaires
-de la Confédération. O
-
 b.
-
-172.010.59
 
 les bases légales et les autres réglementations relatives au système à raccorder;
 
@@ -618,6 +637,12 @@ requiert l’accord de l’UPIC.
 
 demandeur, informe l’UPIC et mandate le fournisseur de prestations concerné en
 vue du raccordement.
+9
+
+172.010.59
+
+Conseil fédéral et administration fédérale
+
 4 Les demandes de modification ou de déconnexion sont traitées de manière ana-
 
 logue aux demandes de raccordement.
@@ -648,13 +673,6 @@ systèmes d’information prédéfinis.
 2 L’UPIC fixe dans des directives les exigences à respecter en matière de sécurité, en
 
 accord avec l’organe responsable du système IAM correspondant, et vérifie régulièrement si ces exigences sont satisfaites.
-
-9
-
-172.010.59
-
-Conseil fédéral et administration fédérale
-
 3 Il est également possible de participer à une fédération internationale d’identités
 
 sur la base d’un traité international, à condition que le respect des exigences concernant la sécurité de l’information soit garanti.
@@ -680,7 +698,15 @@ sont pas archivées.
 
 tion plus longue ou un archivage des procès-verbaux concernant les accès à un
 système d’information précis en raison d’une base légale particulière.
+
+10
+
+Systèmes de gestion des données d’identification et services d’annuaires
+de la Confédération. O
+
 Art. 26
+
+172.010.59
 
 Transmission des données des procès-verbaux établis par
 les systèmes IAM
@@ -712,14 +738,8 @@ Inventaire et documentation
 
 autre système d’information en vertu de la présente ordonnance tient un inventaire:
 a.
-10
 
 de ses systèmes IAM et services d’annuaires;
-
-Systèmes de gestion des données d’identification et services d’annuaires
-de la Confédération. O
-
-172.010.59
 
 b.
 
@@ -748,67 +768,106 @@ Exécution
 
 L’UPIC édicte les directives administratives et techniques concernant la mise en
 place et l’exploitation des systèmes IAM de la Confédération.
+
+11
+
+172.010.59
 Art. 30
+
+Conseil fédéral et administration fédérale
 
 Abrogation d’un autre acte
 
 L’ordonnance du 6 décembre 2013 sur les services d’annuaires de la Confédération
-exploités par l’OFIT15 est abrogée.
+exploités par l’OFIT20 est abrogée.
 Art. 31
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2017
 
-15
+20
+
+12
 
 [RO 2013 4553]
 
-11
-
 172.010.59
 
-Conseil fédéral et administration fédérale
+Systèmes de gestion des données d’identification et services d’annuaires
+de la Confédération. O
 
-Annexe
+Annexe21
 (art. 11, al. 1 et 4, et 13, al. 1 et 2)
 
 Catégories de données
 
-b. Données relatives au rapport avec l’employeur/le mandant
-1. Rapports de travail (interne/externe)*
-2. Unité d’organisation*
-3. Futur rattachement à une unité d’organisation
-4. Catégorie de personnel
-5. Numéro personnel (y c. cantonal)
-6. Fonction*
-7. Poste*
-8. Identification du système d’information
-du personnel (source)
-9. Date d’entrée et date de départ
-c. Données de contact
-1. Adresse du lieu de travail et adresse postale
-professionnelle*
-2. Numéro du bureau*
-
-12
-
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
 Systèmes IAM avec
 des personnes au sens
 de l'art. 9, let. b
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+
+x
+
+Services d'annuaires
+
+Systèmes IAM avec
+des personnes au sens
+des art. 8 et 9, let. a
+
+Remarque préliminaire: pour la signification des astérisques (*), voir l’art. 11,
+al. 4.
 
 a. Données relatives à la personne
 1. Nom(s) de famille actuel(s)*
@@ -821,76 +880,40 @@ a. Données relatives à la personne
 8. Identificateurs personnels locaux
 9. Profession*
 10. Langue de correspondance*
+11. Image du visage pour pièces d’identité
+b. Données relatives au rapport avec l’employeur/le mandant
+1. Rapports de travail (interne/externe)*
+2. Informations relatives à l’unité d’organisation et aux
+postes de travail*
+3. Futur rattachement à une unité d’organisation
+4. Catégorie de personnel
+5. Numéro personnel (y c. cantonal)
+6. Fonction*
+7. Poste*
+8. Identification du système d’information
+du personnel (source)
+9. Date d’entrée et date de départ
+21
 
-Systèmes IAM avec
-des personnes au sens
-des art. 8 et 9, let. a
-
-Services d'annuaires
-
-Remarque préliminaire: pour la signification des astérisques (*), voir l’art. 11,
-al. 4.
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
 x
 x
 
 x
 
-x
+Mise à jour selon le ch. II de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4739).
 
-x
-
-x
-
-x
-
-x
-
-x
-
-172.010.59
-
-Systèmes IAM avec
-des personnes au sens
-des art. 8 et 9, let. a
+13
 
 Systèmes IAM avec
 des personnes au sens
 de l'art. 9, let. b
 
+10. Numéro de pièce d’identité et/ou de badge
+c. Données de contact
+1. Adresse du lieu de travail et adresse postale
+professionnelle*
+2. Numéro du bureau*
 3. Composantes de l’adresse professionnelle* telles
 qu’adresse électronique*, numéro de téléphone*,
 numéro de fax*, adresse VoIP*
@@ -898,11 +921,29 @@ numéro de fax*, adresse VoIP*
 (pour les collaborateurs et les mandataires*)
 ou de l’adresse privée
 
+Systèmes IAM avec
+des personnes au sens
+des art. 8 et 9, let. a
+
+Conseil fédéral et administration fédérale
+
 Services d'annuaires
 
-Systèmes de gestion des données d’identification et services d’annuaires
-de la Confédération. O
+172.010.59
 
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
 x
 
 x
@@ -975,11 +1016,51 @@ etc.
 8. Dernière ouverture de session
 9. Echecs lors d’ouvertures de session
 10. Statut (actif/passif)
+f. Données relatives au contrôle de sécurité relatif aux
+personnes, si celui-ci a abouti à une déclaration de sécurité
+sans réserve ou si l’autorité décisionnelle a rendu une
+décision positive
+1. Degré de contrôle
 
-13
+14
+
+x
+
+g. Données qui ne peuvent être traitées que dans le système
+IAM exploité par la Base d’aide au commandement de
+l’armée suisse (art. 5, al. 1, let. c)
+1. Numéro d’assuré AVS (art. 2, al. 1, let. b, LSIA)
+2. Caractéristiques biométriques personnelles particulières: scan de l’iris, scan des veines, empreinte digitale, empreinte de la main, caractéristiques de la
+forme du visage et profil de la voix (art. 2a LSIA)
+
+Systèmes IAM avec
+des personnes au sens
+des art. 8 et 9, let. a
+
+Services d'annuaires
+
+2. Date de la prochaine répétition du contrôle
+
+Systèmes IAM avec
+des personnes au sens
+de l'art. 9, let. b
 
 172.010.59
 
-14
+Systèmes de gestion des données d’identification et services d’annuaires
+de la Confédération. O
+
+x
+
+x
+x
+
+x
+
+15
+
+172.010.59
+
+16
 
 Conseil fédéral et administration fédérale
