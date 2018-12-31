@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/629"
 title: "Ordonnance du 1<sup>er</sup> juin 2012 les fonds propres et la répartition des risques des banques et des maisons de titres (Ordonnance sur les fonds propres, OFR)"
 short: "OFR"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-629-20180101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-629-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ banques et des négociants en valeurs mobilières
 952.03
 
 (Ordonnance sur les fonds propres, OFR)
-du 1er juin 2012 (Etat le 1er janvier 2018)
+du 1er juin 2012 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 3, al. 2, let. b, 3g, 4, al. 2 et 4, 4bis, al. 2, et 56 de la loi
@@ -98,8 +98,7 @@ Au sens de la présente ordonnance, on entend par:
 a.
 
 bourse régulée: un établissement réglementé et surveillé de manière appropriée conformément aux critères internationaux reconnus, qui a pour but
-l’achat et la vente simultanée de valeurs mobilières entre plusieurs négociants en valeurs mobilières et qui garantit ces transactions grâce à une
-liquidité de marché suffisante;
+l’achat et la vente simultanée de valeurs mobilières entre plusieurs négociants en valeurs mobilières et qui garantit ces transactions grâce à une liquidité de marché suffisante;
 
 b.
 
@@ -134,11 +133,9 @@ instrument de taux d’intérêt qualifié: un instrument de taux d’intérêt:
 1. bénéficiant d’une notation des classes 1 à 4, accordée par au moins
 deux agences de notation reconnues,
 2. bénéficiant d’une notation des classes 1 à 4 accordée par une agence de
-notation reconnue, à condition qu’aucune autre agence de notation
-reconnue par la FINMA n’ait attribué une notation d’une classe inférieure,
+notation reconnue, à condition qu’aucune autre agence de notation reconnue par la FINMA n’ait attribué une notation d’une classe inférieure,
 3. sans notation d’une agence de notation reconnue, mais avec un rendement à l’échéance et une durée résiduelle comparables aux titres disposant d’une notation des classes 1 à 4, dans la mesure où des titres de cet
-émetteur sont négociés auprès d’une bourse régulée ou d’un marché
-représentatif sur lequel au moins trois teneurs de marché indépendants
+émetteur sont négociés auprès d’une bourse régulée ou d’un marché représentatif sur lequel au moins trois teneurs de marché indépendants les
 
 RS 954.1
 
@@ -152,13 +149,12 @@ Art. 5
 
 952.03
 
-les uns des autres offrent en règle générale quotidiennement des cours
-qui sont publiés régulièrement, ou
-sans notation externe d’une agence de notation reconnue (notation
-externe), mais avec une notation interne de la banque correspondant
-aux classes 1 à 4, dans la mesure où les titres de cet émetteur sont négociés auprès d’une bourse régulée ou d’un marché sur lequel au moins
-trois teneurs de marché indépendants les uns des autres offrent en règle
-générale quotidiennement des cours qui sont publiés régulièrement;
+uns des autres offrent en règle générale quotidiennement des cours qui
+sont publiés régulièrement, ou
+sans notation externe d’une agence de notation reconnue (notation externe), mais avec une notation interne de la banque correspondant aux
+classes 1 à 4, dans la mesure où les titres de cet émetteur sont négociés
+auprès d’une bourse régulée ou d’un marché sur lequel au moins trois
+teneurs de marché indépendants les uns des autres offrent en règle générale quotidiennement des cours qui sont publiés régulièrement;
 
 standards minimaux de Bâle: les documents du Comité de Bâle sur le contrôle bancaire déterminants pour calculer les fonds propres nécessaires3.
 Portefeuille de négoce
@@ -185,7 +181,7 @@ de détenir les positions à court terme;
 
 b.
 
-de profiter des fluctuations à court terme des prix du marché; ou
+de profiter des fluctuations à court terme des prix du marché, ou
 
 c.
 
@@ -219,7 +215,7 @@ matière de rémunération et les principales caractéristiques de ses notations
 
 e.
 
-elle dispose de ressources suffisantes; et
+elle dispose de ressources suffisantes, et
 
 f.
 
@@ -230,8 +226,7 @@ elle est crédible, comme ses notations.
 3
 
 Les standards minimaux de Bâle actuels peuvent être consultés à l’adresse
-www.bis.org/bcbs ou demandés à la Banque des règlements internationaux,
-Centralbahnplatz 2, 4002 Bâle.
+www.bis.org/bcbs ou demandés à la Banque des règlements internationaux, Centralbahnplatz 2, 4002 Bâle.
 
 3
 
@@ -262,8 +257,7 @@ les banques (OB)4, exception faite:5
 a.
 
 des participations dans le domaine de l’assurance, qui ne sont consolidées,
-sous réserve de l’art. 12, que dans le cadre des prescriptions relatives à la
-répartition des risques;
+sous réserve de l’art. 12, que dans le cadre des prescriptions relatives à la répartition des risques;
 
 b.
 
@@ -293,8 +287,7 @@ banque peut opter pour la consolidation selon la méthode de l’intégration gl
 méthode de l’intégration proportionnelle ou l’approche de déduction correspondante.
 3 En présence de participations minoritaires de 20 % au moins dans des entreprises à
 
-consolider sur lesquelles la banque exerce, directement ou indirectement, une
-influence dominante avec d’autres détenteurs, la banque peut choisir la méthode de
+consolider sur lesquelles la banque exerce, directement ou indirectement, une influence dominante avec d’autres détenteurs, la banque peut choisir la méthode de
 l’intégration proportionnelle ou l’approche de déduction correspondante.
 4
 5
@@ -401,7 +394,7 @@ dépend et qui est déjà soumis à la surveillance de la FINMA.
 tion de consolidation, notamment:
 a.
 
-lorsque les sociétés du groupe sont actives exclusivement en Suisse; et
+lorsque les sociétés du groupe sont actives exclusivement en Suisse, et
 
 b.
 
@@ -431,12 +424,11 @@ cadre d’un assainissement ou du sauvetage d’une entreprise;
 b.
 
 lorsque des valeurs mobilières ont été reprises pour la durée normale d’une
-opération d’émission; ou
+opération d’émission, ou
 
 c.
 
-lorsque la différence entre la valeur comptable et la limite maximale applicable aux participations est entièrement couverte par des fonds propres
-librement disponibles.
+lorsque la différence entre la valeur comptable et la limite maximale applicable aux participations est entièrement couverte par des fonds propres librement disponibles.
 
 Chapitre 3
 Justification et publication de l’adéquation des fonds propres
@@ -497,7 +489,7 @@ si elles peuvent ainsi éviter des coûts disproportionnés;
 
 b.
 
-si elles garantissent que la gestion des risques est adaptée à leur activité opérationnelle; et
+si elles garantissent que la gestion des risques est adaptée à leur activité opérationnelle, et
 
 c.
 
@@ -622,17 +614,15 @@ les réserves apparentes;
 
 c.
 
-les réserves pour risques bancaires généraux après déduction des impôts
-latents, en l’absence de provision suffisante;
+les réserves pour risques bancaires généraux après déduction des impôts latents, en l’absence de provision suffisante;
 
 d.
 
 le bénéfice reporté;
 
 e.9 le bénéfice de l’exercice en cours, limité au montant net après déduction de
-la part prévisible des dividendes, dans la mesure où une revue succincte
-satisfaisant aux exigences de la FINMA a été effectuée et qu’elle porte sur
-un compte de résultat complet au sens des dispositions d’exécution de la
+la part prévisible des dividendes, dans la mesure où une revue succincte satisfaisant aux exigences de la FINMA a été effectuée et qu’elle porte sur un
+compte de résultat complet au sens des dispositions d’exécution de la
 FINMA fondées sur l’art. 42 OB10 ou selon un standard international reconnu par la FINMA.
 2 Les parts de fonds propres détenues par des minorités dans des entreprises régle-
 
@@ -699,7 +689,7 @@ s’ils remplissent les conditions définies à l’al. 1;
 b.
 
 s’ils répondent des pertes au même titre que le capital social sous forme de
-fonds propres de base durs; et
+fonds propres de base durs, et
 
 c.
 
@@ -730,7 +720,7 @@ de dotation des banques de droit public, celui-ci ne peut être pris en compte a
 de fonds propres de base durs si l’échéance:
 a.
 
-vise à pouvoir redéfinir les conditions; et
+vise à pouvoir redéfinir les conditions, et
 
 b.
 
@@ -756,7 +746,7 @@ la FINMA;
 b.
 
 s’ils ne sont rémunérés ou ne donnent droit à une participation au gain qu’en
-cas de bénéfice suffisant au terme de l’exercice; et
+cas de bénéfice suffisant au terme de l’exercice, et
 
 c.
 
@@ -796,7 +786,7 @@ n’aura lieu que si les fonds propres restants de la banque satisfont aux exige
 
 a.
 
-s’appliquer de la même manière à tous les détenteurs de parts sociales; et
+s’appliquer de la même manière à tous les détenteurs de parts sociales, et
 
 b.
 
@@ -806,7 +796,7 @@ b.
 
 a.
 
-d’une institution publique ou d’une institution privée exonérée d’impôts; ou
+d’une institution publique ou d’une institution privée exonérée d’impôts, ou
 
 b.12 d’un organisme central au sens de l’art. 17 OB13, si la banque faisant l’objet
 de la liquidation est affiliée à cet organisme central.
@@ -835,9 +825,7 @@ s’il satisfait aux exigences définies aux art. 20 et 29;
 
 b.
 
-s’il est à durée illimitée et que la banque, à l’émission, ne suscite aucun
-espoir de remboursement ou d’accord de l’autorité de surveillance en ce
-sens;
+s’il est à durée illimitée et que la banque, à l’émission, ne suscite aucun espoir de remboursement ou d’accord de l’autorité de surveillance en ce sens;
 
 c.
 
@@ -869,7 +857,7 @@ ce soit une augmentation du capital social de la banque;
 f.
 
 à condition que les distributions aux bailleurs de fonds par la banque soient
-volontaires et n’aient lieu que si des réserves distribuables sont disponibles;
+volontaires et n’aient lieu que si des réserves distribuables sont disponibles,
 et
 
 g.
@@ -887,7 +875,7 @@ plus tard lors du passage sous un seuil inférieur à 5,125 % des fonds propres 
 durs, par:
 a.
 
-une réduction de créance; ou
+une réduction de créance, ou
 
 b.
 
@@ -903,7 +891,7 @@ de la banque au moment de la réduction de créance.
 
 a.
 
-l’événement défini par contrat, mentionné à l’al. 3; et
+l’événement défini par contrat, mentionné à l’al. 3, et
 
 b.
 
@@ -941,7 +929,7 @@ conversion. Dans ce cas, les créances des créanciers seront amorties en totali
 venir au plus tard:
 a.
 
-avant le recours à une aide des pouvoirs publics; ou
+avant le recours à une aide des pouvoirs publics, ou
 
 b.
 
@@ -1012,9 +1000,8 @@ les banques de droit public;
 
 b.
 
-les apports de capital des associés indéfiniment responsables de banques
-privées envers celles-ci qui ne satisfont pas aux exigences formulées à
-l’art. 25; et
+les apports de capital des associés indéfiniment responsables de banques privées envers celles-ci qui ne satisfont pas aux exigences formulées à l’art. 25;
+et
 
 c.
 
@@ -1037,7 +1024,7 @@ anticipés de l’imposition peuvent être pris en compte pour réduire la corre
 a.
 
 si le passif fiscal et la position correspondante s’éteignent automatiquement
-au même moment; ou
+au même moment, ou
 
 b.
 
@@ -1098,8 +1085,7 @@ d.
 
 les créances fiscales latentes «deferred tax assets, DTA» dont la réalisation
 dépend de la rentabilité future, une compensation avec des engagements fiscaux latents correspondants n’étant autorisée que dans le cadre de la même
-compétence fiscale géographique et matérielle, font exception les DTA
-résultant d’écarts temporels «temporary differences»;
+compétence fiscale géographique et matérielle, font exception les DTA résultant d’écarts temporels «temporary differences»;
 
 e.
 
@@ -1126,29 +1112,26 @@ i.
 les participations qualifiées au capital d’une autre société du secteur financier, dans la mesure où celle-ci participe également au capital de la banque
 «reciprocal holdings»;
 
-j.
-
-dans le cadre du calcul par établissement: les positions nettes longues en participations détenues directement dans des sociétés opérant dans le secteur
-financier, qui sont calculées selon l’art. 52 et doivent être consolidées;
-
+j.16 dans le cadre du calcul par établissement si la FINMA n’autorise pas la pondération des risques selon l’annexe 4, ch. 1.6 ou 1.7: les positions nettes
+longues, calculées selon l’art. 52, en participations détenues directement
+dans des sociétés à consolider opérant dans le secteur financier;
 k.
+
+Art. 33
 
 les déductions résultant d’une option correspondante choisie par la banque
 dans le cadre des dispositions relatives à la consolidation figurant à aux
 art. 7, al. 4, 8, al. 2 et 3, et 9, al. 1 et 3.
-
-Art. 33
-
 Approche de la déduction correspondante
 
 1 Si la banque détient des instruments de capitaux propres dans une société du sec-
 
-teur financier, les déductions doivent être effectuées selon l’approche de la déduction correspondante. La valeur de ces instruments sera déduite de la composante des
-fonds propres de la banque qui correspond à la composante au niveau correspondant
-de l’entreprise tierce.
-15
+teur financier, les déductions doivent être effectuées selon l’approche de la déduc15
+16
 
 Internal Ratings-based Approach
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 5241).
 
 15
 
@@ -1156,6 +1139,13 @@ Internal Ratings-based Approach
 
 Banques et caisses d’épargne
 
+tion correspondante. La valeur de ces instruments sera déduite de la composante des
+fonds propres de la banque qui correspond à la composante au niveau correspondant
+de l’entreprise tierce.
+1bis S’agissant des exigences de la présente section, les instruments de dette qui ont
+été émis par des banques d’importance systémique actives au niveau international
+pour absorber les pertes lors de mesures en cas d’insolvabilité et qui sont visés à
+l’art. 126a, al. 1, sont traités comme des instruments de fonds propres complémentaires.17
 2 Si la banque ne dispose d’aucun capital ou dispose d’un capital suffisant dans la
 
 composante correspondante des fonds propres pris en compte pour procéder à la
@@ -1195,8 +1185,22 @@ et 2).
 
 adaptations réglementaires, y compris la déduction du montant dépassant ce seuil
 selon l’art. 40, al. 1, le montant restant des trois positions ne dépasse pas 15 % des
-fonds propres de base durs.16
+fonds propres de base durs.18
+17
+18
+
+16
+
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 5241).
+Nouvelle teneur selon le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
+vigueur depuis le 1er janv. 2015 (RO 2014 1269).
+
+O sur les fonds propres
+
 Art. 36
+
+952.03
 
 Approche de la déduction déterminante pour les instruments de
 capitaux propres
@@ -1205,20 +1209,8 @@ capitaux propres
 
 s’agissant des instruments de capitaux propres que la banque détient dans une entreprise du secteur financier, est déterminée par le pourcentage, calculé selon l’art. 52,
 des titres de participation que la banque détient directement ou indirectement dans
-
-16
-
-16
-
-Nouvelle teneur selon le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
-vigueur depuis le 1er janv. 2015 (RO 2014 1269).
-
-O sur les fonds propres
-
-952.03
-
 une telle entreprise ainsi que d’autres formes d’investissement dans de tels titres qui,
-synthétiquement, présentent le même risque (titres détenus).17
+synthétiquement, présentent le même risque (titres détenus).19
 2 L’approche conformément à l’art. 38, al. 1, s’applique aux instruments de capitaux
 
 propres dans une société que la banque détient sous forme de fonds propres de base
@@ -1235,7 +1227,7 @@ société du secteur financier sous forme de fonds propres de base durs, déduit
 composantes de fonds propres la part dépassant le seuil 1 des valeurs inscrites au
 bilan de tous les instruments de capitaux propres qu’elle détient au total dans toutes
 les sociétés du secteur financier. Cette disposition s’applique également si la banque
-détient, dans une société du secteur financier, uniquement des instruments de capitaux propres qui ne constituent pas des fonds propres durs.18
+détient, dans une société du secteur financier, uniquement des instruments de capitaux propres qui ne constituent pas des fonds propres durs.20
 2 Le montant à déduire selon l’al. 1 est réparti selon l’approche de la déduction
 
 correspondante en fonction du rapport initial entre tous les instruments de capitaux
@@ -1254,17 +1246,11 @@ supérieur à 10 %
 secteur financier sous forme de fonds propres de base durs, est tenue de traiter sans
 seuil, selon l’approche de la déduction correspondante, tous les instruments des
 fonds propres de base supplémentaires et des fonds propres complémentaires qu’elle
-détient dans cette même société.19
-2 Elle doit déduire de ses fonds propres de base durs, tant au niveau du calcul par
+détient dans cette même société.21
 
-établissement individuel que sur le plan consolidé, la part de la somme des valeurs
-inscrites au bilan pour toutes les parts détenues directement ou indirectement dans
-les fonds propres de base durs de telles sociétés en dehors du domaine de consolidation qui dépasse le seuil 2.
-3 Si le montant calculé selon l’al. 2 est inférieur au seuil, il est traité selon l’art. 40.
-
-17
-18
 19
+20
+21
 
 Nouvelle teneur selon le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
 vigueur depuis le 1er janv. 2015 (RO 2014 1269).
@@ -1279,6 +1265,13 @@ vigueur depuis le 1er janv. 2015 (RO 2014 1269).
 
 Banques et caisses d’épargne
 
+2 Elle doit déduire de ses fonds propres de base durs, tant au niveau du calcul par
+
+établissement individuel que sur le plan consolidé, la part de la somme des valeurs
+inscrites au bilan pour toutes les parts détenues directement ou indirectement dans
+les fonds propres de base durs de telles sociétés en dehors du domaine de consolidation qui dépasse le seuil 2.
+3 Si le montant calculé selon l’al. 2 est inférieur au seuil, il est traité selon l’art. 40.
+
 Art. 39
 
 Autres déductions selon le seuil 2
@@ -1288,7 +1281,7 @@ Autres déductions selon le seuil 2
 dépassant le seuil 2 dans le cas:
 a.
 
-des droits de gestion hypothécaire «mortgage servicing rights»; et
+des droits de gestion hypothécaire «mortgage servicing rights», et
 
 b.
 
@@ -1329,13 +1322,27 @@ b.
 
 du volant de fonds propres;
 
-c.20 du volant anticyclique;
-cbis.21 du volant anticyclique étendu, et
+c.22 du volant anticyclique;
+cbis.23 du volant anticyclique étendu, et
 d.
+
+22
+23
+
+18
 
 des fonds propres supplémentaires.
 
+Nouvelle teneur selon le ch. I de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1725).
+Introduite par le ch. I de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1725).
+
+O sur les fonds propres
+
 Art. 42
+
+952.03
 
 Fonds propres minimaux
 
@@ -1344,24 +1351,7 @@ Fonds propres minimaux
 au total un niveau minimum de fonds propres équivalant à 8,0 % des positions
 pondérées. Au moins 4,5 % des positions pondérées doivent être couvertes sous
 forme de fonds propres de base durs et au moins 6,0 % sous forme de fonds propres
-de base.22
-20
-21
-22
-
-18
-
-Nouvelle teneur selon le ch. I de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1725).
-Introduite par le ch. I de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1725).
-Nouvelle teneur selon le ch. I de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1725).
-
-O sur les fonds propres
-
-952.03
-
+de base.24
 2 Les positions pondérées comprennent:
 
 a.
@@ -1409,7 +1399,7 @@ Volant de fonds propres
 
 aux fonds propres minimaux jusqu’à ce que le ratio total de fonds propres selon les
 prescriptions de l’annexe 8 soit atteint. Sont réservées les exigences particulières
-plus élevées applicables aux banques d’importance systémique visées au titre 5.23
+plus élevées applicables aux banques d’importance systémique visées au titre 5.25
 2 Les banques dont le volant de fonds propres est temporairement inférieur aux
 
 exigences en raison de circonstances particulières imprévisibles comme une crise du
@@ -1418,25 +1408,12 @@ aux fonds propres.
 3 Lorsque le volant de fonds propres est inférieur aux exigences, la FINMA fixe un
 
 délai pour remédier à cette situation.
-Art. 44
 
-Volant anticyclique
+24
+25
 
-1 La Banque nationale suisse peut demander au Conseil fédéral de contraindre les
-
-banques à conserver également en Suisse, sous forme de fonds propres de base durs,
-un volant anticyclique correspondant, au plus, à 2,5 % des positions pondérées afin:
-
-23
-
-a.
-
-de renforcer la résistance du secteur bancaire face aux risques d’une croissance excessive du crédit; ou
-
-b.
-
-de lutter contre les risques d’une croissance excessive du crédit.
-
+Nouvelle teneur selon le ch. I de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1725).
 Nouvelle teneur selon le ch. I de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
 (RO 2016 1725).
 
@@ -1446,17 +1423,32 @@ Nouvelle teneur selon le ch. I de l’O du 11 mai 2016, en vigueur depuis le 1er
 
 Banques et caisses d’épargne
 
+Art. 44
+
+Volant anticyclique
+
+1 La Banque nationale suisse peut demander au Conseil fédéral de contraindre les
+
+banques à conserver également en Suisse, sous forme de fonds propres de base durs,
+un volant anticyclique correspondant, au plus, à 2,5 % des positions pondérées afin:
+a.
+
+de renforcer la résistance du secteur bancaire face aux risques d’une croissance excessive du crédit; ou
+
+b.
+
+de lutter contre les risques d’une croissance excessive du crédit.
+
 2 Elle consulte la FINMA avant de remettre sa demande et informe dans le même
 
-temps le Département fédéral des finances. Si le Conseil fédéral approuve la
-demande, il modifie, en annexe, la présente ordonnance dans le sens de la demande.
+temps le Département fédéral des finances. Si le Conseil fédéral approuve la demande, il modifie, en annexe, la présente ordonnance dans le sens de la demande.
 3 Le volant anticyclique peut se limiter à certaines positions de crédit. Il est sup-
 
 primé ou adapté aux nouvelles circonstances si les critères déterminants pour
 l’ordonner ne sont plus remplis. La procédure est régie par les al. 1 et 2.
 4 L’art. 43, al. 2 et 3, s’applique par analogie au volant anticyclique.
 
-Art. 44a24
+Art. 44a26
 
 Volant anticyclique étendu
 
@@ -1489,19 +1481,24 @@ l’art. 44. Le volant visé à l’art. 44 est pris en compte pour le volant an
 al. 3, n’est pas pris en considération pour le volant anticyclique étendu.
 6 L’art. 43, al. 2 et 3, s’applique par analogie.
 
-Art. 4525
+26
+
+20
+
+Introduit par le ch. I de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1725).
+
+O sur les fonds propres
+
+Art. 4527
+
+952.03
 
 Fonds propres supplémentaires
 
 La FINMA peut, dans des circonstances particulières et au cas par cas, exiger que
 les banques détiennent des fonds propres supplémentaires si le niveau minimum de
 fonds propres fixé à l’art. 42 et le volant de fonds propres fixé à l’art. 43 ne garantissent pas une sécurité suffisante, notamment en ce qui concerne:
-
-24
-25
-
-20
-
 a.
 
 les activités commerciales;
@@ -1509,13 +1506,6 @@ les activités commerciales;
 b.
 
 les risques encourus;
-
-Introduit par le ch. I de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1725).
-Nouvelle teneur selon le ch. I de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1725).
-
-O sur les fonds propres
 
 c.
 
@@ -1529,9 +1519,7 @@ e.
 
 le niveau de développement des techniques utilisées.
 
-Art. 4626
-
-952.03
+Art. 4628
 
 Ratio d’endettement maximal (leverage ratio)
 
@@ -1547,7 +1535,7 @@ Calculs parallèles en cas d’utilisation d’approches des modèles
 
 La FINMA peut exiger des banques qui déterminent leurs fonds propres nécessaires
 à l’aide d’approches des modèles soumises à autorisation (approche IRB, méthode
-des modèles EPE27, approche des modèles relative aux risques de marché, ou approche spécifique aux établissements) un calcul parallèle des fonds propres nécessaires selon une approche standard qu’elle juge appropriée.
+des modèles EPE29, approche des modèles relative aux risques de marché, ou approche spécifique aux établissements) un calcul parallèle des fonds propres nécessaires selon une approche standard qu’elle juge appropriée.
 
 Chapitre 2
 Section 1
@@ -1559,16 +1547,36 @@ Art. 48
 
 Définition
 
-La notion de risque de crédit, dans le cadre du calcul des fonds propres nécessaires,
+1 La notion de risque de crédit, dans le cadre du calcul des fonds propres nécessaires,
+
 désigne le risque de perte qui survient:
 a.
 
-lorsqu’une contrepartie n’est pas en mesure d’honorer ses engagements contractuels; ou
+27
+28
+29
 
+lorsqu’une contrepartie n’est pas en mesure d’honorer ses engagements contractuels, ou
+
+Nouvelle teneur selon le ch. I de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1725).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7625).
+Expected-Positive-Exposure
+
+21
+
+952.03
 b.
+
+Banques et caisses d’épargne
 
 lorsque des instruments financiers émis par des tiers, notamment des titres
 de participation, des instruments de taux d’intérêt et des parts à des placements collectifs de capitaux, subissent une dépréciation de valeur.
+
+2 Dans le cas de dérivés, d’opérations de mise en pension ou d’opérations similaires,
+est réputé risque de crédit de contrepartie le risque de crédit envers la contrepartie et
+non le risque de crédit lié aux instruments financiers sous-jacents.30
 
 Art. 49
 
@@ -1579,19 +1587,6 @@ Positions à pondérer en fonction du risque
 risque de crédit et qu’aucune déduction des fonds propres au sens des art. 31 à 40
 n’est prévue.
 2 Le terme positions désigne:
-
-26
-27
-
-Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 7625).
-Expected-Positive-Exposure
-
-21
-
-952.03
-
-Banques et caisses d’épargne
 
 a.
 
@@ -1634,7 +1629,7 @@ minimaux nécessaires au titre des risques de crédit selon l’art. 42, al. 2, 
 effectuée selon une des approches suivantes:
 a.
 
-l’approche standard internationale (AS-BRI, art. 63 à 75); ou
+l’approche standard internationale (AS-BRI, art. 63 à 75), ou
 
 b.
 
@@ -1647,6 +1642,14 @@ fixe les conditions de l’autorisation.
 4 Elle édicte les dispositions d’application techniques relatives aux risques de crédit
 
 et aux opérations de titrisation.
+30
+
+22
+
+Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2019
+(RO 2017 7625).
+
+O sur les fonds propres
 
 Section 2
 
@@ -1656,13 +1659,12 @@ Art. 51
 
 Position nette
 
+952.03
+
 1 Les positions nettes sont calculées comme suit:
 
 stock physique, plus les prétentions portant sur la restitution des titres prêtés,
 déduction faite des engagements de restituer les titres empruntés
-
-22
-
 +
 
 achats au comptant et à terme non exécutés (y compris les «financial futures» et les «swaps»)
@@ -1675,10 +1677,6 @@ ventes au comptant et à terme non exécutées (y compris les «financial future
 
 engagements fermes de reprise liés aux émissions, déduction faite des sousparticipations accordées et des souscriptions fermes, dans la mesure où elles
 éliminent le risque de prix encouru par la banque
-
-O sur les fonds propres
-
-952.03
 
 +
 
@@ -1732,6 +1730,11 @@ jours ouvrables ou moins
 +
 
 prétentions à la livraison liées à l’achat de «calls» pondérés au facteur delta
+23
+
+952.03
+
+Banques et caisses d’épargne
 
 ./.
 
@@ -1750,22 +1753,12 @@ prétentions à la cession liées à l’achat de «puts» pondérés au facteur
 
 propres ou des instruments par l’intermédiaire desquels des instruments de capitaux
 propres sont détenus indirectement ou synthétiquement, exception faite des propres
-instruments de capitaux propres, la compensation de positions longues et de positions courtes est autorisée uniquement si:28
+instruments de capitaux propres, la compensation de positions longues et de positions courtes est autorisée uniquement si:31
 a.
-
-28
 
 les positions longues et les positions courtes se rapportent au même instrument de fonds propres; et
 
-Nouvelle teneur selon le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
-vigueur depuis le 1er janv. 2015 (RO 2014 1269).
-
-23
-
-952.03
 b.
-
-Banques et caisses d’épargne
 
 la position courte de l’instrument a la même durée que la position longue ou
 que sa durée résiduelle est d’un an au minimum.
@@ -1805,8 +1798,19 @@ Engagements conditionnels et engagements irrévocables
 1 L’équivalent-crédit
 
 des engagements conditionnels et des engagements irrévocables est obtenu, dans l’AS-BRI, par la multiplication de la valeur nominale ou de
-la valeur actualisée de chaque transaction par son facteur de conversion en équivalent-crédit selon l’annexe 1.
 
+31
+
+24
+
+Nouvelle teneur selon le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
+vigueur depuis le 1er janv. 2015 (RO 2014 1269).
+
+O sur les fonds propres
+
+952.03
+
+la valeur actualisée de chaque transaction par son facteur de conversion en équivalent-crédit selon l’annexe 1.
 2 Les engagements conditionnels pour lesquels la banque a cédé des sous-participa-
 
 tions peuvent, dans les limites de la sous-participation, être traités comme des
@@ -1819,22 +1823,15 @@ Risque d’éventuels ajustements de valeur de dérivés
 
 art. 50 et 56, les banques doivent aussi couvrir par des fonds propres minimaux le
 risque de perte sur la valeur de marché au moyen d’ajustements de valeur de dérivés
-fondée sur le risque de crédit de la contrepartie.
+fondés sur le risque de crédit de contrepartie.32
 2 La FINMA définit la méthode de calcul pour les fonds propres minimaux corres-
 
 pondants compte tenu de la méthode de calcul retenue pour les équivalents-crédit
 (art. 56) et pour les risques de marché (art. 82). Elle se fonde à cet égard sur les
 standards minimaux de Bâle.
-
-24
-
-O sur les fonds propres
-
-952.03
-
 3 Elle propose une méthode de calcul simplifiée conservatrice aux banques n’ayant
 
-pas opté pour une méthode des modèles selon l’art. 56 ou selon l’art. 82.
+pas opté pour une approche des modèles selon l’art. 56 ou selon l’art. 82.33
 Art. 56
 
 Méthode de calcul des dérivés
@@ -1849,7 +1846,7 @@ l’approche standard;
 b.
 
 la méthode des modèles relative à l’exposition positive attendue (méthode
-des modèles EPE).29
+des modèles EPE).34
 
 2 L’utilisation de la méthode des modèles EPE requiert l’autorisation de la FINMA.
 
@@ -1860,18 +1857,38 @@ juridique ou contractuelle selon l’art. 61 impliquant plus de deux parties.
 4 Ces méthodes de calcul s’appliquent à tous les dérivés, qu’ils soient négociés en
 
 bourse ou hors bourse.
-Art. 5730
+Art. 5735
 
 Approche standard
 
 1 Le calcul des équivalents-crédit des dérivés selon l’approche standard est effectué
 
-en multipliant, par le facteur 1,4, la somme des coûts de remplacement fixés conformément au droit de surveillance et du montant de l’augmentation de valeur potentielle future.
+en multipliant, par le facteur 1,4, la somme des coûts de remplacement fixés con32
+33
+34
+35
+
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2019
+(RO 2017 7625).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2019
+(RO 2017 7625).
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4683).
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4683).
+
+25
+
+952.03
+
+Banques et caisses d’épargne
+
+formément au droit de surveillance et du montant de l’augmentation de valeur potentielle future.
 2 La
 
 FINMA édicte les dispositions d’exécution techniques selon les standards
 minimaux de Bâle.
-Art. 5831
+Art. 5836
 
 Art. 59
 
@@ -1891,22 +1908,6 @@ Instruments de taux d’intérêt et titres de participation
 
 de capitaux propres d’une entreprise active dans le secteur financier, la position nette
 est déterminée conformément à l’art. 52.
-29
-30
-31
-
-Nouvelle teneur selon le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4683).
-Nouvelle teneur selon le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4683).
-Abrogé par le ch. I de l’O du 23 nov. 2016, avec effet au 1er janv. 2017 (RO 2016 4683).
-
-25
-
-952.03
-
-Banques et caisses d’épargne
-
 2 La position nette en instruments de taux d’intérêt et titres de participation non
 
 alloués au portefeuille de négoce, d’un même émetteur, dont la pondération en
@@ -1935,7 +1936,7 @@ les garanties;
 
 c.
 
-les dérivés de crédit; et
+les dérivés de crédit, et
 
 d.
 
@@ -1946,7 +1947,17 @@ les autres sûretés.
 que les mesures visant à atténuer le risque ont force de loi dans les différentes juridictions concernées.
 3 La FINMA précise les mesures visant à atténuer le risque.
 
+36
+
+26
+
+Abrogé par le ch. I de l’O du 23 nov. 2016, avec effet au 1er janv. 2017 (RO 2016 4683).
+
+O sur les fonds propres
+
 Art. 62
+
+952.03
 
 Transactions adossées à des sûretés
 
@@ -1955,7 +1966,7 @@ Transactions adossées à des sûretés
 libre appréciation selon:
 a.
 
-l’approche simple; ou
+l’approche simple, ou
 
 b.
 
@@ -1970,18 +1981,7 @@ sée aux sûretés. La position nette demeure dans la classe de positions initia
 4 La FINMA précise les approches.
 5 Le calcul des équivalents-crédit selon les art. 56 à 59 doit tenir compte de toutes
 
-les sûretés éligibles émises ou reçues par la banque en garantie des dérivés.32
-
-32
-
-26
-
-Introduit par le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4683).
-
-O sur les fonds propres
-
-952.03
+les sûretés éligibles émises ou reçues par la banque en garantie des dérivés.37
 
 Section 3
 
@@ -2026,6 +2026,9 @@ les entreprises.
 3 Les classes de positions suivantes ne peuvent pas être pondérées au moyen des
 
 notations externes:
+
+37
+
 a.
 
 les personnes physiques et les petites entreprises (positions «retail»);
@@ -2042,15 +2045,20 @@ d.
 
 les positions subordonnées;
 
+Introduit par le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4683).
+
+27
+
+952.03
 e.
+
+Banques et caisses d’épargne
 
 les positions en souffrance;
 
-f.33
-
-les titres de participation;
-
-fbis.34 les parts de patrimoines gérés collectivement;
+f.38 les titres de participation;
+fbis.39 les parts de patrimoines gérés collectivement;
 g.
 Art. 64
 
@@ -2067,27 +2075,10 @@ notation et détermine la pondération-risque qui leur est applicable.
 3 L’utilisation des notations externes doit être appliquée de façon cohérente par les
 
 établissements selon un concept précis et spécifique.
-33
-34
-
-Nouvelle teneur selon le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4683).
-Introduite par le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4683).
-
-27
-
-952.03
-
-Banques et caisses d’épargne
-
 4 Lorsqu’une banque pondère les positions en utilisant les notations des agences
 
-externes, toutes les positions, à part celles appartenant à la classe de positions
-«entreprises», doivent en principe être pondérées sur la base des dites notations
-externes. Lorsqu’elle pondère également les positions de la classe de position
-«entreprises» avec les notations externes, l’ensemble des positions de cette classe
-doit en principe être pondéré au moyen des notations externes.
+externes, toutes les positions, à part celles appartenant à la classe de positions «entreprises», doivent en principe être pondérées sur la base des dites notations externes. Lorsqu’elle pondère également les positions de la classe de position «entreprises» avec les notations externes, l’ensemble des positions de cette classe doit en
+principe être pondéré au moyen des notations externes.
 5 Lorsqu’une banque pondère les positions sans utiliser les notations externes ou
 
 lorsqu’aucune notation d’une agence reconnue n’est disponible, il y a lieu d’utiliser
@@ -2113,7 +2104,21 @@ sont pondérées selon l’annexe 3.
 pondérées selon l’annexe 4.
 3bis Les positions attribuées à la classe de positions selon l’art. 63, al. 3, let. fbis, sont
 pondérées conformément aux dispositions d’exécution techniques de la FINMA. La
-FINMA se fonde à cet égard sur les standards minimaux de Bâle.35
+FINMA se fonde à cet égard sur les standards minimaux de Bâle.40
+38
+39
+
+28
+
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4683).
+Introduite par le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4683).
+
+O sur les fonds propres
+
+952.03
+
 4 Les positions nettes en instruments de taux d’intérêt selon l’art. 60 sont attribuées à
 
 la classe de positions de l’émetteur et pondérées en conséquence.
@@ -2132,18 +2137,7 @@ Lorsque l’autorité de surveillance d’un autre Etat prescrit que les positio
 sont habilitées à pondérer de telles positions de manière analogue si ces positions
 sont refinancées dans la monnaie locale du pays concerné et pour autant que la
 surveillance bancaire locale soit appropriée. Cette pondération analogue n’est applicable qu’à la tranche de cette position refinancée en monnaie locale.
-35
-
-28
-
-Introduit par le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4683).
-
-O sur les fonds propres
-
 Art. 68
-
-952.03
 
 Banques et négociants en valeurs mobilières
 
@@ -2157,7 +2151,7 @@ tranche d’échéances la plus courte des positions compensées.
 3 Les positions envers des banques sans notation externe (hormis les lettres de crédit
 
 commercial à court terme à dénouement automatique pour le financement du commerce) ne peuvent recevoir une pondération-risque qui soit inférieure à celle des
-créances envers l’Etat du domicile.36
+créances envers l’Etat du domicile.41
 Art. 69
 
 Bourses et chambres de compensation
@@ -2177,6 +2171,20 @@ grâce à cette contrepartie centrale.
 
 3 Ce système de couverture est particulièrement approprié et complet lorsque:
 
+40
+41
+
+Introduit par le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4683).
+Introduit par le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en vigueur
+depuis le 1er janv. 2015 (RO 2014 1269).
+
+29
+
+952.03
+
+Banques et caisses d’épargne
+
 a.
 
 les contrats sont évalués quotidiennement au prix du marché et les marges
@@ -2185,7 +2193,7 @@ sont adaptées chaque jour;
 b.
 
 les modifications de valeur attendues pour la journée suivante sont en outre
-couvertes en permanence, avec un niveau de confiance élevé; et
+couvertes en permanence, avec un niveau de confiance élevé, et
 
 c.
 
@@ -2206,18 +2214,6 @@ centrale pour des dérivés négociés en bourse ou hors bourse et pour des opé
 de mise en pension et opérations similaires, la FINMA définit la méthode de détermination des fonds propres minimaux pour les risques résultant des engagements de
 garantie explicites et implicites envers la contrepartie centrale. Elle se fonde à cet
 égard sur les standards minimaux de Bâle.
-
-36
-
-Introduit par le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en vigueur
-depuis le 1er janv. 2015 (RO 2014 1269).
-
-29
-
-952.03
-
-Banques et caisses d’épargne
-
 2 Les contreparties centrales sont des chambres de compensation qui interviennent
 comme cocontractant entre les contreparties de contrats et garantissent l’exécution
 de ces contrats pendant toute leur durée.
@@ -2251,8 +2247,14 @@ aux objets d’habitation situés en Suisse est assurée.
 
 4 Les avoirs de prévoyance nantis et les prétentions de prestations de prévoyance
 
-nanties selon les art. 30b de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)37 et 4 de l’ordonnance du
-13 novembre 1985 sur les déductions admises fiscalement pour les cotisations versées à des formes reconnues de prévoyance38 sont pris en considération comme
+nanties selon les art. 30b de la loi fédérale du 25 juin 1982 sur la prévoyance pro30
+
+O sur les fonds propres
+
+952.03
+
+fessionnelle vieillesse, survivants et invalidité (LPP)42 et 4 de l’ordonnance du
+13 novembre 1985 sur les déductions admises fiscalement pour les cotisations versées à des formes reconnues de prévoyance43 sont pris en considération comme
 fonds propres du créancier lors du calcul de la position déterminante pour la pondération des risques selon l’annexe 3:
 a.
 
@@ -2261,7 +2263,7 @@ créance garantie par gage immobilier;
 
 b.
 
-s’il s’agit d’un objet d’habitation affecté à l’usage propre du preneur de crédit; et
+s’il s’agit d’un objet d’habitation affecté à l’usage propre du preneur de crédit, et
 
 c.
 
@@ -2271,21 +2273,8 @@ si les exigences minimales selon l’al. 5 sont remplies.
 
 l’annexe 3 est de 100 % si le crédit ne répond pas aux exigences minimales d’une
 autorégulation à laquelle la FINMA reconnaît une valeur de standard minimal en
-
-37
-38
-
-30
-
-RS 831.40
-RS 831.461.3
-
-952.03
-
-O sur les fonds propres
-
 vertu de l’art. 7, al. 3, de la loi du 22 juin 2007 sur la surveillance des marchés
-financiers39. Ces exigences minimales doivent prévoir:
+financiers44. Ces exigences minimales doivent prévoir:
 a.
 
 une part minimale adéquate de fonds propres apportés par le preneur de crédit qui ne doivent pas provenir d’une mise en gage ou d’un versement anticipé en vertu des art. 30b et 30c LPP;
@@ -2303,7 +2292,7 @@ exclues les quotes-parts de positions nettes qui:
 a.
 
 sont déductibles des composantes de fonds propres conformément aux
-art. 31 à 40; ou
+art. 31 à 40, ou
 
 b.
 
@@ -2321,9 +2310,23 @@ Art. 75
 Opérations de prêt, de mise en pension et opérations similaires sur
 des valeurs mobilières
 
-Les opérations de prêt, de mise en pension et les opérations similaires sur des
-valeurs mobilières peuvent être traitées selon l’approche simple, l’approche globale
-ou la méthode des modèles EPE, en fonction des classes de positions correspondantes des diverses positions.
+Les opérations de prêt, de mise en pension et les opérations similaires sur des valeurs mobilières peuvent être traitées selon l’approche simple, l’approche globale ou
+la méthode des modèles EPE, en fonction des classes de positions correspondantes
+des diverses positions.
+42
+43
+44
+
+RS 831.40
+RS 831.461.3
+RS 956.1
+
+31
+
+952.03
+
+Banques et caisses d’épargne
+
 Art. 76
 
 Positions découlant de transactions non exécutées
@@ -2349,16 +2352,6 @@ Pondération-risque
 625 %
 937,5 %
 1250 %
-
-39
-
-RS 956.1
-
-31
-
-952.03
-
-Banques et caisses d’épargne
 
 2 Les positions découlant de transactions non exécutées, dont le règlement est effec-
 
@@ -2390,7 +2383,7 @@ du risque et déterminer les fonds propres nécessaires pour couvrir les risques
 crédit ont le choix entre:
 a.
 
-l’IRB simple («foundation IRB»; F-IRB); ou
+l’IRB simple («foundation IRB»; F-IRB), ou
 
 b.
 
@@ -2403,6 +2396,10 @@ de Bâle.
 
 applicables par analogie.
 
+32
+
+O sur les fonds propres
+
 Chapitre 3
 
 Risques sans contrepartie
@@ -2410,6 +2407,8 @@ Risques sans contrepartie
 Art. 78
 
 Définition
+
+952.03
 
 La notion de risques sans contrepartie désigne un risque de perte provenant de
 changements de valeurs ou de la liquidation d’actifs non liés à des contreparties tels
@@ -2423,15 +2422,9 @@ Pondération
 sans contrepartie:
 a.
 
-32
-
 les immeubles;
 
-O sur les fonds propres
-
 b.
-
-952.03
 
 les autres immobilisations corporelles et les actifs à amortir comptabilisés
 sous les autres actifs, dans la mesure où ils ne sont pas déductibles des fonds
@@ -2476,11 +2469,17 @@ l’approche de minimis;
 
 b.
 
-l’approche standard relative aux risques de marché; ou
+l’approche standard relative aux risques de marché, ou
 
 c.
 
 l’approche des modèles relative aux risques de marché.
+
+33
+
+952.03
+
+Banques et caisses d’épargne
 
 2 Lorsque plusieurs approches selon l’al. 1 sont utilisées, les fonds propres mini-
 
@@ -2497,12 +2496,6 @@ Art. 83
 fonds propres minimaux pour les instruments de taux d’intérêt et les titres de participation du portefeuille de négoce selon les art. 66 à 76. Elles appliquent, ce faisant,
 les dispositions régissant l’approche choisie pour couvrir les risques de crédit.
 2 La FINMA fixe les valeurs-limites.
-
-33
-
-952.03
-
-Banques et caisses d’épargne
 
 Section 3
 
@@ -2544,7 +2537,14 @@ Positions en devises
 Les fonds propres minimaux requis pour couvrir le risque de marché des positions
 en devises s’élèvent à 8 % de la somme des positions nettes longues ou de la somme
 des positions nettes courtes. La somme la plus élevée est déterminante.
+
+34
+
+O sur les fonds propres
+
 Art. 87
+
+952.03
 
 Positions en or et matières premières
 
@@ -2564,14 +2564,8 @@ Art. 88
 1 L’utilisation de l’approche des modèles relative aux risques de marché requiert
 
 l’autorisation de la FINMA. Cette dernière fixe les conditions d’autorisation.
-
-34
-
-O sur les fonds propres
-
-952.03
-
 2 La FINMA précise le mode de calcul des fonds propres minimaux selon l’approche
+
 des modèles relative aux risques de marché. Elle se fonde à cet égard sur les standards minimaux de Bâle.
 3 Elle
 
@@ -2612,15 +2606,20 @@ l’approche standard;
 
 c.
 
-les approches spécifiques aux établissements («Advanced Measurement
-Approaches»; AMA).
+les approches spécifiques aux établissements («Advanced Measurement Approaches»; AMA).
 
 2 L’utilisation d’une approche spécifique à l’établissement requiert l’autorisation de
 
 la FINMA.
-3 La FINMA édicte les dispositions techniques applicables aux approches citées à
+35
 
+952.03
+
+Banques et caisses d’épargne
+
+3 La FINMA édicte les dispositions techniques applicables aux approches citées à
 l’al. 1.
+
 Art. 91
 
 Indicateur des revenus
@@ -2631,26 +2630,15 @@ opérationnels au moyen de l’approche de l’indicateur de base ou de l’appr
 standard doivent calculer à cet effet un indicateur des revenus pour chacune des trois
 dernières années. Cet indicateur correspond à la somme des positions suivantes du
 compte de résultat:
-a.40 le résultat brut des opérations d’intérêts;
-
-40
-
-Nouvelle teneur selon le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
-vigueur depuis le 1er janv. 2015 (RO 2014 1269).
-
-35
-
-952.03
+a.45 le résultat brut des opérations d’intérêts;
 b.
-
-Banques et caisses d’épargne
 
 le résultat des opérations de commissions et des prestations de service;
 
-c.41 le résultat des opérations de négoce et de l’option de la juste valeur;
+c.46 le résultat des opérations de négoce et de l’option de la juste valeur;
 d.
 
-le résultat des participations non consolidées; et
+le résultat des participations non consolidées, et
 
 e.
 
@@ -2684,6 +2672,21 @@ indicateur positif des revenus sont prises en compte.
 2 La FINMA peut subordonner l’utilisation de l’approche de l’indicateur de base à
 
 des exigences qualitatives supplémentaires en matière de gestion des risques.
+
+45
+46
+
+36
+
+Nouvelle teneur selon le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
+vigueur depuis le 1er janv. 2015 (RO 2014 1269).
+Nouvelle teneur selon le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
+vigueur depuis le 1er janv. 2015 (RO 2014 1269).
+
+952.03
+
+O sur les fonds propres
+
 Art. 93
 
 Approche standard
@@ -2697,30 +2700,16 @@ pour chaque segment d’affaires et chacune des trois dernières années;
 
 b.
 
-les valeurs des sommes annuelles ainsi obtenues sont additionnées; les
-valeurs négatives de segments spécifiques peuvent toutefois être compensées
+les valeurs des sommes annuelles ainsi obtenues sont additionnées; les valeurs négatives de segments spécifiques peuvent toutefois être compensées
 avec les valeurs positives d’autres segments;
 
 c.
 
-les fonds propres minimaux correspondent au montant moyen des trois
-années; les sommes éventuellement négatives sont mises à zéro lors de la
-détermination de la moyenne.
+les fonds propres minimaux correspondent au montant moyen des trois années; les sommes éventuellement négatives sont mises à zéro lors de la détermination de la moyenne.
 
 2 Les activités sont réparties dans les segments d’affaires ci-après et multipliées par
 
 les taux suivants:
-41
-
-36
-
-Nouvelle teneur selon le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
-vigueur depuis le 1er janv. 2015 (RO 2014 1269).
-
-952.03
-
-O sur les fonds propres
-
 a.
 
 financement et conseil d’entreprise
@@ -2783,6 +2772,12 @@ permettant de quantifier les risques opérationnels par l’utilisation de donn�
 pertes internes et externes, d’analyses de scénarios et des facteurs déterminants de
 l’environnement des affaires et du système de contrôle interne.
 
+37
+
+952.03
+
+Banques et caisses d’épargne
+
 Titre 4
 Chapitre 1
 Section 1
@@ -2791,146 +2786,243 @@ Répartition des risques
 Dispositions générales
 Objet
 
-Art. 95
+Art. 9547
 
-Gros risque
+Gros risques et autres risques de crédit élevés
 
-1 Un gros risque apparait lorsque la position globale envers une contrepartie ou
+1 Il y a gros risque lorsque la position globale envers une contrepartie ou un groupe
 
-un groupe de contreparties liées atteint ou excède 10 % des fonds propres pris en
+de contreparties liées atteint ou excède 10 % des fonds propres de base pris en
 compte, corrigés selon les art. 31 à 40.
-2 Les banques doivent limiter et surveiller les gros risques.
+2 Les banques doivent identifier et surveiller les gros risques et les autres risques de
 
-Art. 96
+crédit élevés envers une contrepartie ou un groupe de contreparties liées, et respecter
+les obligations correspondantes en matière d’annonce.
+Art. 9648
 
-Risques de marché
+Positions à prendre en compte et position globale
 
-Chaque banque doit prévoir des limitations internes appropriées de tous les risques
-de marché significatifs pour son activité. Ces limitations doivent également englober
-les immeubles à l’usage de la banque ainsi que les autres immeubles.
+1 Lors de l’identification et de la surveillance des gros risques, il faut prendre en
 
-37
+compte toutes les positions au bilan et hors bilan du portefeuille de la banque ou du
+portefeuille de négoce, liées à des risques de crédit ou à des risques de crédit de
+contrepartie, vis-à-vis d’une contrepartie ou d’un groupe de contreparties liées.
+2 Les positions prises en compte doivent être agrégées en une position globale.
+3 Lors du calcul de la position globale, les positions ci-après ne doivent pas être
 
-952.03
+prises en compte:
+a.
 
-Banques et caisses d’épargne
+les positions déduites des fonds propres de base selon les art. 31 à 40: à hauteur de la déduction;
+
+b.
+
+les positions intrajournalières envers les banques.
+
+4 Les positions auxquelles s’applique une pondération de risque de 1250 % lors de la
+
+détermination des fonds propres minimaux doivent être intégrées dans la position
+globale.
+5 La position globale envers un groupe de contreparties liées résulte de la somme des
+
+positions globales envers les contreparties individuelles.
 
 Section 2
 
 Limites maximales applicables aux gros risques
 
-Art. 97
+Art. 9749
 
 Limite maximale autorisée par gros risque
 
-Un gros risque ne peut excéder 25 % des fonds propres pris en compte, corrigés
-selon les art. 31 à 40.
-Art. 98
+1 Un gros risque ne peut excéder 25 % des fonds propres de base pris en compte,
 
-Dépassements de la limite maximale
+corrigés selon les art. 31 à 40.
+47
+48
+49
 
-1 La limite maximale applicable à un gros risque ne peut être dépassée que:
-
-a.
-
-si le montant excédentaire est couvert par des fonds propres librement disponibles; ou
-
-b.
-
-si le dépassement est uniquement la conséquence du rapprochement de contreparties jusqu’alors indépendantes ou du rapprochement de la banque avec
-d’autres entreprises du secteur financier.
-
-2 Lorsque des fonds propres sont utilisés pour couvrir un dépassement résultant d’un
-
-gros risque, cela doit ressortir de l’état des fonds propres selon l’art. 14.
-3 Le montant excédant la limite maximale du fait d’un rapprochement selon l’al. 1,
-
-let. d, ne peut pas augmenter. Le dépassement doit être résorbé dans le délai de deux
-ans après l’accomplissement juridique du rapprochement.
-Art. 99
-
-Positions internes du groupe
-
-1 Lorsqu’une banque fait partie d’un groupe financier ou d’un conglomérat financier
-
-soumis à une surveillance consolidée appropriée, les positions internes du groupe
-peuvent totalement être exclues de la limite maximale selon l’art. 97 lorsque les
-sociétés concernées sont incluses intégralement dans la consolidation des fonds
-propres et de la répartition des risques (consolidation intégrale) et:
-a.
-
-si elles sont soumises individuellement à une surveillance appropriée; ou
-
-b.
-
-si elles n’ont en qualité de contrepartie que des sociétés du groupe soumises
-individuellement à une surveillance appropriée.
-
-2 La FINMA est habilitée à restreindre de façon appropriée dans des dispositions
-
-d’exécution l’exception générale applicable aux positions internes du groupe prévue
-à l’al. 1.
-3 Les positions internes envers d’autres sociétés du groupe sont soumises, sur une
-
-base agrégée, à la limite maximale ordinaire de 25 % des fonds propres pris en
-compte, corrigés selon les art. 31 à 40.
-
-Section 3
-
-Obligation d’annoncer en matière de gros risques
-
-Art. 100
-
-Annonce des gros risques
-
-1 La banque est tenue d’annoncer trimestriellement à son organe préposé à la haute
-
-direction, à la surveillance et au contrôle et, dans le délai d’un mois, à la société
 38
+
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2019
+(RO 2017 7625).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2019
+(RO 2017 7625).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2019
+(RO 2017 7625).
 
 O sur les fonds propres
 
 952.03
 
-d’audit bancaire instituée par la loi, sur la base d’un formulaire établi par la FINMA,
-un inventaire de tous les gros risques existant au niveau individuel aux échéances
-choisies.
-2 En sus, une annonce sur une base consolidée doit être effectuée semestriellement,
+2 Cette limite maximale ne s’applique pas:
 
-dans un délai de six semaines.
-3 Les gros risques selon l’art. 97 doivent être annoncés avant déduction de la tranche
+a.
 
-couverte par des fonds propres librement disponibles (art. 98, al. 1, let. a).
-4 Lorsqu’un gros risque concerne un membre des organes ou un participant qualifié
+aux positions envers les banques centrales et les gouvernements centraux;
+
+b.
+
+aux positions bénéficiant d’une garantie explicite de contreparties selon la
+let. a;
+
+c.
+
+aux positions garanties par des sûretés financières de contreparties selon la
+let. a;
+
+d.
+
+aux positions envers les contreparties centrales qualifiées provenant de services en matière de compensation (services de clearing).
+
+3 Les positions sont déterminées sur la base de l’art. 119, al. 3.
+
+Art. 9850
+
+Limite maximale applicable aux gros risques envers les banques
+et les négociants en valeurs mobilières
+
+En dérogation à l’art. 97, al. 1, la limite maximale applicable aux gros risques envers
+chaque banque et négociant en valeurs mobilières s’élève, pour les banques des
+catégories 4 et 5 selon l’annexe 3 de l’OB51, à 100 % des fonds propres de base pris
+en compte, corrigés selon les art. 31 à 40, pour autant qu’il ne s’agisse pas de
+banques ou de groupes financiers considérés comme étant d’importance systémique
+selon l’art. 8, al. 3, LB ou l’art. 136, al. 2, let. b.
+Art. 9952
+
+Dépassement de la limite maximale
+
+1 La
+
+limite maximale applicable à un gros risque ne peut pas être dépassée, à
+l’exception des cas décrits aux al. 2 et 3.
+
+2 Un dépassement est autorisé s’il est lié à l’exécution d’opérations de paiement de
+
+la clientèle et s’il ne dure pas plus de cinq jours ouvrables bancaires.
+3 Un dépassement est en outre autorisé s’il est uniquement la conséquence du rap-
+
+prochement de contreparties jusqu’alors indépendantes ou du rapprochement de la
+banque avec d’autres entreprises du secteur financier.
+4 Le montant excédant la limite maximale du fait d’un rapprochement selon l’al. 3
+
+ne peut pas être augmenté. Le dépassement doit être résorbé dans un délai de deux
+ans après l’accomplissement juridique du rapprochement.
+
+50
+51
+52
+
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2019
+(RO 2017 7625).
+RS 952.02
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2019
+(RO 2017 7625).
+
+39
+
+952.03
+
+Banques et caisses d’épargne
+
+Section 353
+Obligations d’annoncer en matière de gros risques et d’autres risques
+de crédit élevés
+Art. 100
+
+Annonce de gros risques et d’autres risques de crédit élevés
+
+1 La banque est tenue d’annoncer à son organe préposé à la haute direction, à la
+
+surveillance et au contrôle, tous les gros risques et autres risques de crédit élevés:
+a.
+
+trimestriellement, sur une base individuelle;
+
+b.
+
+semestriellement, sur une base consolidée.
+
+2 Les annonces doivent être transmises à la société d’audit bancaire et à la Banque
+
+nationale suisse dans un délai de six semaines après la fin du trimestre ou du semestre, sur le formulaire établi par la FINMA.
+3 Les échéances des annonces sont les suivantes:
+
+a.
+
+position globale: dernier jour des trimestre et semestre en cours;
+
+b.
+
+fonds propres de base: dernier jour des trimestre et semestre en cours ou
+écoulés.
+
+4 Doivent notamment être annoncés:
+
+a.
+
+tous les gros risques;
+
+b.
+
+toutes les positions qui, sans application des instruments d’atténuation du
+risque selon l’art. 119, al. 1, représentent au moins 10 % des fonds propres
+de base pris en compte;
+
+c.
+
+toutes les positions globales qui sont exclues de la limite maximale et représentent au moins 10 % des fonds propres de base pris en compte.
+
+5 Doivent en outre être annoncées chaque année les 20 plus grandes positions glo-
+
+bales, qu’il s’agisse ou non de gros risques, excepté les positions globales envers les
+banques centrales et les gouvernements centraux.
+6 La valeur des positions énumérées aux al. 4 et 5 doit être indiquée avant et après
+
+application des instruments d’atténuation du risque selon l’art. 119, al. 1.
+7 Lorsqu’un gros risque concerne un membre des organes ou un participant qualifié
 
 au sens de l’art. 3, al. 2, let. cbis, LB, ou une personne ou une société qui leur est
-proche, le gros risque doit être signalé dans le relevé sous la rubrique générale
-«affaires avec les organes».
-5 Lorsqu’un gros risque concerne d’autres sociétés du groupe, il doit être signalé
+proche, il doit être signalé dans les annonces sous la rubrique générale «affaires avec
+les organes».
+8 Lorsqu’un gros risque concerne une société du groupe, il doit être signalé dans les
 
-dans le relevé sous la rubrique générale «affaires du groupe». Les composantes de la
-position-risque «affaires du groupe» qui, conformément aux art. 99, al. 1, et 112,
-al. 2, let. d, sont exclues de la limite maximale, doivent aussi être annoncées.
-6 La
+annonces sous la rubrique générale «affaires du groupe». Les composantes de la
+position «affaires du groupe» qui, conformément aux art. 111a, al. 1, et 112, al. 2,
+let. d, sont exclues de la limite maximale, doivent aussi être annoncées.
+9 La société d’audit évalue les contrôles internes mis en œuvre pour assurer la dé-
 
-société d’audit vérifie le contrôle interne des gros risques et en apprécie
-l’évolution.
+termination et l’annonce correctes des risques et apprécie l’évolution des risques.
+53
+
+40
+
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2019
+(RO 2017 7625).
+
+O sur les fonds propres
+
 Art. 101
+
+952.03
 
 Annonce de dépassements non autorisés
 
 Lorsque la banque constate qu’un gros risque dépasse la limite maximale, sans qu’il
-s’agisse d’une exception selon l’art. 98, al. 1, elle doit en informer immédiatement la
-société d’audit et la FINMA.
+s’agisse d’une exception selon l’art. 99, elle doit en informer immédiatement la
+société d’audit et la FINMA et résorber le dépassement dans un bref délai. Le délai
+doit être approuvé par la FINMA. Les dépassements de la limite maximale qui
+découlent de l’application du principe de la date de conclusion et qui portent sur des
+opérations commerciales réglées en date valeur dans les deux jours ouvrables bancaires suivants ne doivent pas être annoncés.
 Art. 102
 
 Annonce de positions internes du groupe
 
-La banque doit établir trimestriellement, en même temps que l’inventaire des gros
-risques, un tableau des positions internes du groupe selon l’art. 99 et le remettre à la
-société d’audit et à l’organe préposé à la haute direction, à la surveillance et au
-contrôle. Une distinction doit être opérée entre les sociétés du groupe selon l’art. 99,
-al. 1 et 3.
+La banque doit effectuer trimestriellement, en même temps que l’annonce des gros
+risques prévue à l’art. 100, une annonce des positions internes du groupe selon
+l’art. 111a et la remettre à la société d’audit, à la Banque nationale suisse et à
+l’organe préposé à la haute direction, à la surveillance et au contrôle. Une distinction
+doit être opérée entre les sociétés du groupe selon l’art. 111a, al. 1 et 3.
 
 Section 4
 
@@ -2944,145 +3036,75 @@ Les positions spécifiques aux émetteurs concernant les engagements fermes de
 reprise résultant d’émissions doivent être calculées comme suit:
 a.
 
-les sous-participations accordées et les souscriptions fermes peuvent être
-déduites des engagements fermes de reprise de titres de dette et de participation émis, dans la mesure où elles éliminent le risque de marché correspondant encouru par la banque;
+les sous-participations accordées et les souscriptions fermes peuvent être déduites des engagements fermes de reprise de titres de dette et de participation émis, dans la mesure où elles éliminent le risque de marché correspondant encouru par la banque;
 
 b.
 
 le montant résiduel doit être multiplié par l’un des facteurs de conversion
 ci-après:
-39
+1. 0,05 dès le jour où l’engagement ferme de reprise a été irrévocablement
+souscrit,
+2. 0,1 le jour de la libération de l’émission,
+3. 0,25 les deuxième et troisième jours ouvrables après la libération de
+l’émission,
+4. 0,5 le quatrième jour ouvrable après la libération de l’émission,
+5. 0,75 le cinquième jour ouvrable après la libération de l’émission,
+6. 1 dès le sixième jour ouvrable après la libération de l’émission.
+
+41
 
 952.03
 
 Banques et caisses d’épargne
 
-1.
-2.
-3.
-4.
-5.
-6.
-Art. 104
-
-0,05 dès le jour où l’engagement ferme de reprise a été irrévocablement
-souscrit,
-0,1 le jour de la libération de l’émission,
-0,25 les deuxième et troisième jours ouvrables après la libération de
-l’émission,
-0,5 le quatrième jour ouvrable après la libération de l’émission,
-0,75 le cinquième jour ouvrable après la libération de l’émission,
-1 dès le sixième jour ouvrable après la libération de l’émission.
-Titres de participation et titres de créance subordonnés
-
-Les instruments de capitaux propres déductibles des fonds propres selon les art. 31
-à 40 ne doivent pas être pris en compte lors du calcul de la position globale.
-Art. 105
-
-Correctifs de valeurs individuels et provisions spécifiques
-
-Les correctifs de valeurs individuels ainsi que les provisions individuelles constitués
-sur les positions, les opérations hors bilan et les positions nettes longues doivent être
-déduits avant la pondération individuelle des positions.
+Art. 104 et 105 54
 Art. 106
 
 Positions résultant de transactions non exécutées
 
 Les transactions non exécutées après le cinquième jour ouvrable (art. 76) doivent
 être intégrées dans la position globale à leur valeur de créance.
-Art. 107
-
-Dérivés
-
-1 Les dérivés sont convertis en leur équivalent-crédit selon les art. 56 à 59.
-2 Lorsque la conversion est effectuée selon l’approche standard visée à l’art. 56, al.
-
-1, let. a, et à l’art. 57, les banques des catégories 1 à 3 visées à l’annexe 3 OB42
-doivent en informer la FINMA, en indiquant les conséquences qui en découlent pour
-les gros risques.43
-Art. 108
-
-Compensation
-
-La compensation légale et contractuelle («netting») de créances avec des engagements envers des contreparties est admise dans une mesure identique à celle du
-calcul des fonds propres.
-Art. 109
+Art. 107 et 108 55
+Art. 10956
 
 Groupe de contreparties liées
 
-1 La position globale envers un groupe de contreparties liées résulte de la somme des
+1 Des contreparties constituent un groupe de contreparties liées:
 
-positions globales des contreparties individuelles.
-42
-43
-
-40
-
-RS 952.02
-Introduit par le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4683).
-
-O sur les fonds propres
-
-952.03
-
-2 Tout ensemble composé d’au moins deux personnes physiques ou morales est
-
-réputé constituer un groupe de contreparties liées et doit être traité comme une seule
-entité:
 a.
 
-lorsque l’une d’entre elles détient directement ou indirectement dans l’autre
-une participation de plus de la moitié des voix ou exerce de toute autre
-manière une influence dominante sur elle;
+lorsqu’il existe entre elles une relation de contrôle ou de dépendance économique;
 
 b.
 
-lorsqu’il existe entre elles des liens économiques apparents tels qu’il est probable que, si l’une d’entre elles rencontrait des problèmes financiers, les
-autres connaîtraient des difficultés de paiement;
+lorsqu’elles sont détenues à titre de participation ou dominées par la même
+personne, que ce soit directement ou indirectement, ou
 
 c.
 
-lorsqu’elles sont détenues à titre de participation ou dominées par la même
-personne;
+lorsqu’elles forment un consortium.
 
-d.
+2 Un groupe de contreparties liées doit être traité comme une seule entité.
+3 Si la position globale envers une contrepartie dépasse 5 % des fonds propres de
 
-lorsqu’elles forment un consortium; ou
+base pris en compte, la dépendance économique entre les contreparties doit être
+vérifiée dans un délai de trois mois et, par la suite, à des intervalles appropriés.
+4 Des contreparties centrales ne sont pas réputées constituer un groupe de contrepar-
 
-e.
+ties liées si les positions envers ces contreparties sont liées à des services de clearing.
+5 Des entreprises juridiquement indépendantes en mains publiques ne sont pas consi-
 
-lorsque les contreparties sont liées entre elles par une source de refinancement commune.
-
-3 Plusieurs consortiums ne sont pas considérés comme des contreparties liées entre
-
-elles en cas d’identité d’un ou de tous les consorts; de même, les autres positions sur
-les consorts individuels ne doivent pas être additionnées.
-4 Des
-
-entreprises juridiquement indépendantes en mains publiques ne sont pas
-considérées comme formant avec la collectivité de droit public qui les domine des
-contreparties liées:
+dérées comme formant avec la corporation de droit public qui les domine un groupe
+de contreparties liées:
 a.
 
-si la collectivité de droit public n’est pas tenue légalement de répondre des
-engagements de l’entreprise; ou
+si la corporation de droit public n’est pas tenue légalement de répondre des
+engagements de l’entreprise, ou
 
 b.
 
-s’il s’agit d’une banque.
+si l’entreprise est une banque.
 
-5 En cas de créances découlant de positions de titrisation, de parts à une fortune
-
-investie ou d’autres créances adossées à des valeurs patrimoniales, la banque détermine le ou les preneurs de crédit en tenant compte de la substance économique et
-des risques structurels inhérents aux opérations, notamment de la concentration
-potentielle des risque.
-6 Les placements collectifs de capitaux et, chaque segment lors de placements col-
-
-lectifs de capitaux à compartiments (fonds «umbrella»), sont réputés constituer une
-contrepartie indépendante. Lorsqu’une banque dispose d’informations récentes sur la
-composition des placements, elle peut à titre alternatif attribuer les composantes
-correspondantes aux positions globales des émetteurs respectifs.
 Art. 110
 
 Positions sur un consortium
@@ -3095,320 +3117,223 @@ de leur quote-part.
 compte de celui des consorts dont la solvabilité a été la mieux classée lors de la
 décision d’octroi de crédit.
 
-41
+54
+55
+56
 
-952.03
+42
 
-Banques et caisses d’épargne
+Abrogés par le ch. I de l’O du 22 nov. 2017, avec effet au 1er janv. 2019 (RO 2017 7625).
+Abrogés par le ch. I de l’O du 22 nov. 2017, avec effet au 1er janv. 2019 (RO 2017 7625).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2019
+(RO 2017 7625).
+
+O sur les fonds propres
 
 Art. 111
+
+952.03
 
 Positions des sociétés du groupe
 
 Les sociétés du groupe constituent pour chaque banque du groupe ou du conglomérat financier un groupe de contreparties liées.
+Art. 111a57
+
+Positions internes du groupe
+
+1 Lorsqu’une banque fait partie d’un groupe financier ou d’un conglomérat financier
+
+soumis à une surveillance consolidée appropriée, les positions internes du groupe
+envers des sociétés du groupe incluses intégralement dans la consolidation des fonds
+propres et de la répartition des risques peuvent être exclues de la limite maximale
+selon l’art. 97 si les sociétés concernées:
+a.
+
+sont soumises individuellement à une surveillance appropriée, ou
+
+b.
+
+n’ont en qualité de contrepartie que des sociétés du groupe soumises individuellement à une surveillance appropriée.
+
+2 La FINMA est habilitée à restreindre de façon appropriée dans des dispositions
+
+d’exécution l’exception applicable aux positions internes du groupe prévue à l’al. 1.
+3 Les positions internes envers d’autres sociétés du groupe sont soumises, sur une
+
+base agrégée, à la limite maximale ordinaire de 25 % des fonds propres de base pris
+en compte, corrigés selon les art. 31 à 40.
 
 Section 5
 
 Allégements et renforcements
 
-Art. 112
-1 La FINMA peut, dans certains cas, octroyer des allégements ou ordonner des
+Art. 11258
+1 La FINMA règle dans quelle mesure il est possible de prévoir, pour les banques
 
-renforcements.
-2 Elle peut notamment:
+des catégories 4 et 5 selon l’annexe 3 OB59, des allégements en matière de respect
+des prescriptions sur la répartition des risques.
+2 En outre, elle peut dans certains cas alléger ou renforcer ces prescriptions. Elle
+peut notamment:
+
+57
+58
+59
 
 a.
 
-imposer des limites d’annonce ou des limites maximales plus faibles pour
+imposer des limites d’annonce ou des limites maximales plus basses pour
 des positions globales spécifiques;
 
 b.
 
-prescrire des limites maximales pour les immeubles détenus de manière
-directe ou indirecte par une banque;
+prescrire des limites maximales pour les immeubles détenus de manière directe ou indirecte par une banque;
 
 c.
 
-autoriser sur demande préalable des dépassements à court terme de la limite
+autoriser sur demande préalable des dépassements temporaires de la limite
 maximale;
 
 d.
 
-déclarer non applicable l’exception de l’art. 99, al. 1, relative à la limite
+déclarer non applicable l’exception de l’art. 111a, al. 1, relative à la limite
 maximale pour certaines ou la totalité des sociétés du groupe ou l’étendre à
-certaines sociétés du groupe qui ne remplissent pas les conditions de
-l’art. 99, al. 1;
 
-e.
+Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2019
+(RO 2017 7625).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2019
+(RO 2017 7625).
+RS 952.02
 
-libérer des sociétés du groupe non actives dans le secteur financier de
-l’intégration dans la position agrégée selon l’art. 99, al. 1 et 3;
-
-f.
-
-libérer des participations non englobées dans la consolidation, selon l’art. 9,
-al. 1, let. a, de l’intégration dans la position agrégée selon l’art. 99, al. 1 et 3;
-
-g.
-
-abaisser ou augmenter les pondérations-risque applicables à une contrepartie
-déterminée;
-
-h.
-
-fixer un autre délai que celui prévu à l’art. 98, al. 3.
-
-Chapitre 2
-
-Position globale et pondération
-
-Art. 113
-
-Position globale
-
-1 La position globale d’une contrepartie résulte de la somme des positions suivantes:
-
-42
-
-a.
-
-les positions pondérées selon l’art. 115, sous réserve des exceptions de
-l’art. 114;
-
-b.
-
-les positions selon les art. 117 et 118;
-
-c.
-
-les opérations hors bilan converties en leur équivalent-crédit (art. 119);
-
-d.
-
-les positions de prêt, de mise en pension et les opérations similaires portant
-sur des valeurs mobilières (art. 122);
-
-O sur les fonds propres
-
-e.
-
-952.03
-
-les positions nettes longues en valeurs mobilières (art. 123).
-
-2 Lors du calcul de la position globale, il y a lieu d’inclure au moins les limites de
-
-crédit irrévocables communiquées à la contrepartie.
-Art. 114
-
-Exclusions de la position globale
-
-Les positions ci-après sont exclues du calcul de la position globale d’une contrepartie:
-a.
-
-les positions sur:
-1. les banques centrales et les gouvernements centraux qui sont pondérées
-à 0 %, et
-2. la BRI, le FMI et certaines banques multilatérales de développement
-désignées comme telles par la FINMA;
-
-b.
-
-les positions bénéficiant d’une garantie explicite de contreparties selon la
-let. a;
-
-c.
-
-les positions en lettres de gage suisses;
-
-d.
-
-les positions garanties par des droits de gages immobiliers sur des objets
-d’habitation en Suisse et à l’étranger, utilisés par le preneur de crédit ou
-loués, n’excédant pas 50 % de la valeur vénale de l’immeuble gagé;
-
-e.
-
-les positions couvertes par le nantissement, ou une autre forme de sûreté de
-qualité au moins équivalente, de dépôts de fonds auprès de la banque;
-
-f.
-
-les positions couvertes par des titres de dette émis par la banque, nantis ou
-déposés auprès d’elle;
-
-g.
-
-les positions sur une contrepartie centrale selon l’art. 69, al. 2 et 3.
-
-Art. 115
-
-Pondération-risque
-
-1 Les positions sur une contrepartie sont pondérées à 100 %.
-2 Les positions sur les corporations de droit public des classes de notations 1 et 2
-
-sont pondérées au taux de 20 %.
-Art. 116
-
-Limites maximales applicables aux gros risques envers les banques
-et les négociants en valeurs mobilières
-
-En dérogation à l’art. 97, la limite maximale applicable aux gros risques envers
-chaque banque et négociant en valeurs mobilières, pour autant qu’il ne s’agisse pas
-de banques ou de groupes financiers considérés comme d’importance systémique à
-l’échelon national ou international, s’élève à:
-a.
-
-100 % des fonds propres pris en compte, corrigés selon les art. 31 à 40, dans
-la mesure où ceux-ci sont inférieurs à 250 millions de francs suisses;
-
-b.
-
-250 millions de francs suisses, dans la mesure où le montant des fonds
-propres ajustés pris en compte, corrigés selon les art. 31 à 40, se situe entre
-250 et 1000 millions de francs suisses.
 43
 
 952.03
 
 Banques et caisses d’épargne
 
-Art. 117
+certaines sociétés du groupe qui ne remplissent pas les conditions de
+l’art. 111a, al. 1;
+e.
 
-Positions adossées à des sûretés
+libérer certaines sociétés du groupe non actives dans le secteur financier de
+l’intégration dans la position agrégée selon l’art. 111a, al. 1 et 3;
 
-1 Une banque peut attribuer la partie couverte des positions garanties à la position
+f.
 
-globale de la partie tierce ou à celle de la contrepartie lorsque les conditions prévues
-à l’art. 61 sont remplies et que la position est garantie par l’un des instruments
-suivants:
+libérer des participations non englobées dans la consolidation selon l’art. 9,
+al. 1, let. a, de l’intégration dans la position agrégée selon l’art. 111a, al. 1
+et 3;
+
+g.
+
+abaisser ou augmenter les pondérations applicables à une contrepartie déterminée;
+
+h.
+
+fixer un autre délai que celui prévu à l’art. 99, al. 4;
+
+i.
+
+autoriser, dans des conditions particulières motivées par la banque, à ne pas
+considérer les parties concernées comme un groupe de contreparties liées,
+même si celles-ci remplissent les conditions de l’art. 109, al. 1;
+
+j.
+
+autoriser à ne pas considérer les contreparties comme un groupe de contreparties liées, pour autant que la banque prouve qu’une contrepartie est en
+mesure de remédier aux problèmes financiers ou à la défaillance d’une contrepartie qui lui est étroitement liée sur le plan économique et de trouver
+dans un délai approprié d’autres partenaires commerciaux ou bailleurs de
+fonds.
+
+Chapitre 260 Calcul de la position globale
+Section 1
+Pondération
+Art. 113
+1 Les positions envers une contrepartie sont pondérées en principe au taux de 100 %.
+2 Sont pondérées différemment:
+
+60
+61
+
+44
+
 a.
 
-des titres de dette ou de participation émis par des tiers et des parts de placements collectifs de capitaux;
+les positions envers les cantons des classes de notation 1 et 2: au taux de
+20 %;
 
 b.
 
-des placements fiduciaires auprès de tiers;
+les positions en lettres de gage suisses émises conformément à la loi du
+25 juin 1930 sur l’émission de lettres de gage61: au taux de 10 %;
 
 c.
 
-des garanties de tiers, pour autant que les risques liés à d’éventuelles asymétries de durée et de monnaie soient limités de manière appropriée.
+les positions en titres de créance garantis au sens de l’art. 118, al. 1, let. c: au
+taux minimal de 20 %.
 
-2 Lorsque la garantie est constituée par des titres de créance ou de participation émis
-
-par des tiers, par des parts de placements collectifs de capitaux ou par des placements fiduciaires effectués auprès de tiers, la banque peut également calculer les
-diverses positions selon l’art. 118.
-Art. 118
-
-Prise en compte des sûretés
-
-1 Les banques qui appliquent l’approche simple conformément à l’art. 62, al. 1,
-
-let. a, dans le cadre de l’AS-BRI peuvent prendre en compte les sûretés selon
-l’approche décrite à l’art. 117, al. 1.
-2 Les banques qui appliquent l’approche globale selon l’art. 62, al. 1, let. b, dans le
-
-cadre de l’AS-BRI ou la F-IRB doivent calculer les valeurs des positions entièrement adaptées, selon l’art. 62, al. 3, lorsque celles-ci sont adossées à des sûretés.
-3 Les banques qui appliquent l’A-IRB peuvent calculer les positions adossées à des
-sûretés selon l’al. 2 ou utiliser à cet effet leurs propres estimations de pertes («loss
-given default; LGD») et valeurs de positions («exposure at default; EAD»), lorsque:
-
-a.
-
-les impacts des sûretés financières peuvent être estimés de manière fiable,
-indépendamment des autres aspects qui ont un impact sur le LGD;
-
-b.
-
-la procédure correspond à celle de l’approche utilisée pour déterminer les
-exigences de fonds propres.
-
-4 Les sûretés peuvent être prises en compte selon la procédure décrite aux al. 2 ou 3
-
-lorsque les risques de concentration qui en résultent sont limités et surveillés de
-manière adéquate. Dans le cas contraire, il y a lieu d’appliquer la procédure définie à
-l’art. 117, al. 1.
-5 Les procédures selon les al. 2 et 3 ne peuvent s’appliquer que si la banque effectue
-des tests de résistance périodiques («stresstests») concernant ses concentrations de
-risque de crédit, y compris les valeurs réalisables de toutes les sûretés prises en
-compte à cet égard.
-
-44
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2019
+(RO 2017 7625).
+RS 211.423.4
 
 O sur les fonds propres
 
-Art. 119
+Section 2
 
 952.03
 
-Opérations hors bilan
+Addition
 
-Les opérations hors bilan doivent être converties en leur équivalent-crédit selon les
-art. 120 et 121 et pondérées avec les taux applicables à la contrepartie selon
-l’art. 115.
-Art. 120
+Art. 114
+Pour déterminer la position globale envers une contrepartie, il faut additionner les
+positions correspondantes du portefeuille de négoce et les positions du portefeuille
+de la banque. Une compensation entre les positions courtes du portefeuille de négoce
+et les positions longues du portefeuille de la banque n’est pas autorisée.
 
-Engagements conditionnels et engagements irrévocables
+Section 3
 
-1 L’équivalent-crédit des engagements conditionnels est obtenu par la multiplication
+Calcul des positions en général
 
-de la valeur nominale ou de la valeur actualisée de chaque transaction par son facteur de conversion en équivalent-crédit selon les art. 53, al. 2, ou 54, al. 1.
-2 En dérogation à ce qui précède, la valeur nominale de chaque engagement irrévo-
+Art. 115
 
-cable est multipliée par le facteur de conversion en équivalent-crédit de 1,0.
-3 Les engagements de crédit irrévocables émis dans le cadre d’un crédit syndiqué
+Dérivés, prêts, opérations de mise en pension et opérations similaires
+portant sur des valeurs mobilières et autres instruments comportant
+un risque de crédit de contrepartie
+
+1 Les valeurs des positions de dérivés détenues dans le portefeuille de la banque et le
+
+portefeuille de négoce sont calculées selon l’art. 57 en ce qui concerne le risque de
+crédit de contrepartie.
+2 Pour les dérivés non linéaires détenus dans le portefeuille de négoce, le calcul des
+
+valeurs des positions tient également compte du risque de crédit des actifs sousjacents (underlyings) sur la base d’une dépréciation totale.
+3 Les valeurs des positions de prêts, d’opérations de mise en pension et d’opérations
+
+similaires portant sur des valeurs mobilières, qui sont détenues dans le portefeuille
+de la banque et le portefeuille de négoce, sont calculées selon l’approche simple ou
+l’approche globale pour le calcul des fonds propres minimaux; les approches des
+modèles ne doivent pas être utilisées. La FINMA édicte les dispositions d’exécution.
+Art. 116
+
+Autres positions du bilan
+
+Pour les positions du bilan détenues dans le portefeuille de la banque et non visées
+par l’art. 115, la valeur comptable définie selon les règles régissant l’établissement
+des comptes est déterminante. Les correctifs de valeurs et les provisions constitués
+sur des positions du bilan peuvent être déduits. La banque peut également utiliser la
+valeur brute sans déduction de correctifs de valeurs et d’ajustements de valeur.
+Art. 117
+
+Positions hors bilan
+
+1 Les positions hors bilan détenues dans le portefeuille de la banque sont converties
+
+en leur équivalent-crédit au moyen des facteurs de conversion indiqués à l’annexe 1.
+Les correctifs de valeurs et les provisions constitués sur des positions hors bilan
+peuvent être déduits. En ce qui concerne les positions de l’annexe 1, ch. 1.3, il faut
+utiliser un facteur de conversion de 0,1 au lieu de 0,0.
+2 Les engagements de crédit irrévocables émis dans le cadre d’un crédit syndiqué
 
 sont soumis aux facteurs de conversion en équivalent-crédit suivants:
-a.
-
-0,0 depuis le moment de l’émission de l’engagement par la banque jusqu’à
-son acceptation et confirmation par la contrepartie;
-
-b.
-
-0,5 depuis le moment où la contrepartie a accepté l’engagement de la banque
-et jusqu’au moment du lancement de la phase de syndication;
-
-c.
-
-0,5 de la part non syndiquée pendant la phase de syndication et 1 de la part
-destinée à rester en mains propres;
-
-d.
-
-1,0 de l’intégralité de la part non syndiquée après 90 jours (risque résiduel).
-
-4 Les engagements conditionnels et les engagements irrévocables pour lesquels la
-
-banque a cédé des sous-participations sont traités de manière analogue à l’art. 117,
-al. 1.
-Art. 121
-
-Dérivés
-
-1 Les dérivés sont traités conformément à l’art. 107.
-2 Les règles de l’art. 106 sont applicables lorsqu’une opération sur dérivés n’est pas
-
-exécutée à l’échéance.
-Art. 122
-
-Opérations de prêt, de mise en pension et opérations similaires
-portant sur des valeurs mobilières
-
-Les opérations de prêt, de mise en pension et les opérations similaires portant sur des
-valeurs mobilières sont traitées conformément à l’art. 118.
-Art. 12344
-
-Position globale inhérente à l'émetteur
-
-Sous réserve des exceptions de l’art. 114, les positions nettes longues de chaque
-émetteur se calculent séparément pour les titres de dette et de participation, du
-portefeuille de négoce et du portefeuille de banque, selon les art. 51 et 52. Les
-44
-
-Nouvelle teneur selon le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
-vigueur depuis le 1er janv. 2015 (RO 2014 1269).
 
 45
 
@@ -3416,30 +3341,122 @@ vigueur depuis le 1er janv. 2015 (RO 2014 1269).
 
 Banques et caisses d’épargne
 
-engagements fermes de reprise résultant d’émissions peuvent être traités selon
-l’art. 103. La somme des diverses positions nettes longues correspond à la position
-globale inhérente à l’émetteur.
+a.
+
+0,1 depuis le moment de l’émission de l’engagement par la banque jusqu’à
+son acceptation et confirmation par la contrepartie;
+
+b.
+
+0,5 depuis le moment où la contrepartie a accepté l’engagement de la banque
+jusqu’au moment du lancement de la phase de syndication;
+
+c.
+
+0,5 pour la part non syndiquée pendant la phase de syndication et 1 pour la
+part destinée à rester en mains propres;
+
+d.
+
+1,0 pour l’intégralité de la part non syndiquée après 90 jours (risque résiduel).
+
+Art. 118
+
+Dispositions d’exécution de la FINMA relatives au calcul
+des différentes positions
+
+1 La FINMA règle le calcul:
+
+a.
+
+des positions du portefeuille de négoce;
+
+b.
+
+des positions envers les contreparties centrales;
+
+c.
+
+des positions de titres de créance garantis;
+
+d.
+
+des positions de placements collectifs, titrisations et autres structures d’investissement;
+
+e.
+
+des autres positions.
+
+2 Elle se fonde à cet égard sur les standards minimaux de Bâle.
+
+Section 4
+
+Atténuation du risque
+
+Art. 119
+1 Lors du calcul des positions globales, on peut prendre en compte:
+
+a.
+
+la compensation au bilan (netting);
+
+b.
+
+les garanties;
+
+c.
+
+les dérivés de crédit;
+
+d.
+
+les sûretés reconnues selon l’AS-BRI.
+
+2 Sur demande, les banques doivent démontrer à la société d’audit ou à la FINMA
+
+que ces instruments visant à atténuer le risque ont force de loi dans les différentes
+juridictions concernées.
+3 La FINMA édicte des dispositions d’exécution techniques. Elle se fonde à cet
+
+égard sur les standards minimaux de Bâle.
+Art. 120 à 123
+Abrogés
+
+46
+
+O sur les fonds propres
+
+952.03
 
 Titre 5
 Dispositions applicables aux banques d’importance systémique
 Chapitre 1 Dispositions générales
-Art. 124
+Art. 12462
 
 Principe
 
-1 Outre les exigences applicables à toutes les banques en matière de fonds propres et
+1 Les banques d’importance systémique doivent satisfaire non seulement aux exi-
 
-de répartition des risques selon les titres 3 et 4 de cette ordonnance, les exigences
-particulières du présent titre s’appliquent, en plus, aux banques d’importance systémique.
-2 Ces exigences particulières en matière de fonds propres doivent, sous réserve de
+gences applicables à toutes les banques en matière de fonds propres et de répartition
+des risques selon les titres 2 à 4, mais aussi aux exigences particulières du présent
+titre.
+2 Le niveau des exigences particulières doit être défini à l’échelon le plus élevé du
 
-l’art. 125, être satisfaites à l’échelon du groupe financier et à celui des établissements individuels, si les établissements individuels exercent des fonctions d’importance systémique du groupe financier.45
-3 Le niveau des exigences doit être défini à l’échelon le plus élevé du groupe finan-
+groupe financier.
+3 Les exigences particulières doivent être satisfaites au niveau du groupe financier et
 
-cier. Il est déterminant pour fixer les fonds propres nécessaires au groupe financier
-et à chacun des établissements individuels qui exercent des fonctions d’importance
-systémique.46
-Art. 124a47
+à celui de chaque établissement individuel titulaire d’une autorisation selon la LB ou
+la loi du 24 mars 1995 sur les bourses63 par toutes les entités qui exercent des fonctions d’importance systémique. La FINMA peut accorder des dérogations aux entités:
+a.
+
+dont la part directe aux fonctions d’importance systémique du groupe financier au niveau national ne dépasse pas 5 % au total, ou
+
+b.
+
+dont l’importance pour la poursuite des fonctions d’importance systémique
+du groupe financier au niveau national est de toute autre manière négligeable.
+
+Art. 124a64
 
 Banques d’importance systémique actives au niveau international et
 banques d’importance systémique non actives au niveau
@@ -3457,110 +3474,31 @@ l’étranger.
 
 au niveau international.
 
-45
-46
-47
+62
+63
+64
 
-46
-
-Nouvelle teneur selon le ch. I de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1725).
-Introduit par le ch. I de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1725).
-Introduit par le ch. I de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1725).
-
-O sur les fonds propres
-
-Art. 125
-
-952.03
-
-Assouplissements pour les groupes financiers et les
-établissements individuels
-
-1 La FINMA accorde des assouplissements à l’échelon de l’établissement individuel
-
-lorsque:
-a.
-
-les exigences à l’échelon de l’établissement individuel conduisent à élever le
-niveau d’exigences à l’échelon du groupe financier; et que
-
-b.
-
-à l’échelon du groupe financier, la banque a pris les mesures qui peuvent raisonnablement être attendues d’elle pour éviter l’élévation du niveau des exigences.
-
-2 Ne sont pas considérées comme raisonnablement exigibles les mesures qui impo-
-
-sent l’adoption d’une structure de groupe ou d’une organisation précises.
-3 En cas de changements dans la structure de son groupe ou dans son organisation, la
-
-banque n’a droit à des assouplissements que si les conditions citées à l’al. 1 sont
-remplies.
-3bis Des assouplissements ne sont accordés aux établissements individuels que si leur
-part directe aux fonctions d’importance systémique du groupe financier au niveau
-national ne dépasse pas 5 % au total ou si leur importance pour la poursuite des
-fonctions d’importance systémique du groupe financier au niveau national est d’une
-autre manière négligeable.48
-3ter Les exigences en matière de fonds propres à l’échelon de l’établissement indivi-
-
-duel doivent au moins respecter les standards minimaux de Bâle malgré les assouplissements.49
-4 Peuvent notamment être accordés séparément ou conjointement les assouplisse-
-
-ments suivants au sens de l’al. 1:
-a.
-
-les exigences en matière de fonds propres pour les établissements individuels peuvent être fixées au-dessous des exigences pour le groupe financier;
-les fonds propres des établissements d’importance systémique doivent, dans
-tous les cas, se monter à 14 % au moins des positions pondérées en fonction
-des risques;
-
-b.
-
-les déductions des participations peuvent être réduites;
-
-c.
-
-les exigences internes de couverture par des fonds propres peuvent être
-réduites au sein du groupe;
-
-d.
-
-le financement du groupe peut être facilité.
-
-5 Les exigences particulières à l’échelon du groupe financier et de l’établissement
-
-individuel d’importance systémique, ainsi que les assouplissements accordés sont
-publiés par:
-a.
-48
-49
-
-la FINMA, pour ce qui est des grandes lignes; et
-Introduit par le ch. I de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1725).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 5241).
+RS 954.1
 Introduit par le ch. I de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
 (RO 2016 1725).
 
 47
 
 952.03
-b.
 
 Banques et caisses d’épargne
 
-la banque concernée ou le groupe financier, dans le cadre du compte-rendu
-ordinaire de ses activités, en indiquant le ratio de fonds propres.
-
-Art. 125a50
+Art. 12565
+Art. 125a66
 
 Chapitre 2
 Capital convertible et instruments de dette destinés à absorber les
-pertes en présence de mesures en cas d’insolvabilité51
+pertes en présence de mesures en cas d’insolvabilité67
 Art. 126
 
-Capital convertible52
+Capital convertible68
 
 1 Sont considérés comme du capital convertible le capital au sens de l’art. 11, al. 1,
 
@@ -3583,7 +3521,7 @@ c.
 
 une autre société de groupe avec l’autorisation de la FINMA.
 
-Art. 126a53
+Art. 126a69
 
 Instruments de dette destinés à absorber les pertes en présence de
 mesures en cas d’insolvabilité
@@ -3594,10 +3532,11 @@ cas d’insolvabilité (bail-in bonds) peuvent être utilisés pour satisfaire a
 fixées au chapitre 4 pour les fonds supplémentaires destinés à absorber les pertes
 uniquement lorsqu’ils remplissent les conditions suivantes:
 
-50
-51
-52
-53
+65
+66
+67
+68
+69
 
 48
 
@@ -3615,6 +3554,7 @@ ils sont soumis au droit et au for juridique suisses; dans des cas justifiés, l
 FINMA peut accorder des dérogations s’il est prouvé qu’une conversion ou
 une réduction de créance ordonnée par elle est applicable dans les juridictions concernées;
 
+Abrogé par le ch. I de l’O du 21 nov. 2018, avec effet au 1er janv. 2019 (RO 2018 5241).
 Introduit par le ch. I de l’O du 11 mai 2016 (RO 2016 1725). Abrogé par le ch. I de l’O
 du 22 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 7625).
 Nouvelle teneur selon le ch. I de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
@@ -3669,19 +3609,23 @@ ils ont été émis avec l’approbation de la FINMA et ne peuvent être rembour
 
 2 La FINMA peut assimiler à des bail-in bonds les prêts remplissant les critères
 énumérés à l’al. 1.
-3 La FINMA doit être informée du remboursement des instruments de dette visés
+3 Elle doit être informée du remboursement des bail-in bonds ou des prêts visés aux
 
-aux al. 1 et 2 qui ont été émis avec son approbation et doivent être remboursés avant
-l’échéance sans son approbation.
+al. 1 et 2 qui ont été émis avec son approbation et doivent être remboursés avant
+l’échéance sans son approbation.70
 Art. 127
 
-Prise en compte du capital convertible54
+Prise en compte du capital convertible71
 
 1 Le capital convertible peut être pris en compte à concurrence de la part des compo-
 
 santes des fonds propres contribuant à l’absorption des pertes en cas de survenance
 d’un événement déclencheur («trigger»). Les pertes sont absorbées sous les formes
 suivantes:
+
+70
+71
+
 a.
 
 réduction de créance suite à un abandon de créances;
@@ -3690,12 +3634,8 @@ b.
 
 conversion en fonds propres de base durs de la banque.
 
-2 En vertu de l’art. 11, al. 4, LB, la FINMA n’approuve la prise en compte que si la
-
-banque prouve que les effets prévus par la LB et ses ordonnances d’exécution inter-
-
-54
-
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 5241).
 Nouvelle teneur selon le ch. I de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
 (RO 2016 1725).
 
@@ -3705,11 +3645,13 @@ Nouvelle teneur selon le ch. I de l’O du 11 mai 2016, en vigueur depuis le 1er
 
 Banques et caisses d’épargne
 
-viendront et que les exigences relevant du droit des sociétés et du marché des capitaux sont satisfaites.
+2 En vertu de l’art. 11, al. 4, LB, la FINMA n’approuve la prise en compte que si la
+
+banque prouve que les effets prévus par la LB et ses ordonnances d’exécution interviendront et que les exigences relevant du droit des sociétés et du marché des capitaux sont satisfaites.
 3 Avant conversion, le capital convertible doit satisfaire au minimum aux exigences
 
 en matière de capital complémentaire au sens de l’art. 30 de la présente ordonnance.
-Art. 127a55
+Art. 127a72
 
 Prise en compte des bail-in bonds
 
@@ -3736,7 +3678,7 @@ créance d’autres banques ni des bail-in bonds d’autres banques suisses ou �
 d’importance systémique. Sont exclues les positions en rapport avec la fixation de
 cours acheteur et vendeur en tant que teneur de marché ainsi que les positions détenues à court terme en rapport avec des opérations d’émission.
 
-Chapitre 356
+Chapitre 373
 Fonds propres nécessaires pour poursuivre l’exploitation
 ordinaire de la banque
 Art. 128
@@ -3748,19 +3690,13 @@ Principe
 pour poursuivre leur activité même en cas de pertes importantes.
 2 Elles doivent détenir des fonds propres en fonction:
 
-55
-56
+a.
+72
+73
 
 50
 
-a.
-
 du leverage ratio, et
-
-b.
-
-de la part des positions pondérées en fonction des risques (part RWA).
-
 Introduit par le ch. I de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
 (RO 2016 1725).
 Nouvelle teneur selon le ch. I de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
@@ -3768,9 +3704,13 @@ Nouvelle teneur selon le ch. I de l’O du 11 mai 2016, en vigueur depuis le 1er
 
 O sur les fonds propres
 
-Art. 129
+b.
 
 952.03
+
+de la part des positions pondérées en fonction des risques (part RWA).
+
+Art. 129
 
 Exigence totale
 
@@ -3792,8 +3732,7 @@ part RWA: 12,86 %.
 
 aux tranches (buckets) correspondant à leur part de marché et à leur engagement
 total. Les valeurs déterminantes à cet égard et les suppléments sont définis à
-l’annexe 9. Les suppléments sont calculés chaque année à la fin du deuxième
-trimestre.
+l’annexe 9. Les suppléments sont calculés chaque année à la fin du deuxième trimestre.
 4 La part de marché correspond à la plus élevée des parts de marché moyennes
 
 calculées pour les activités de crédit et de dépôt au niveau suisse, au jour de référence de la fin de l’année précédente, telles qu’elles ressortent des enquêtes statistiques de la Banque nationale suisse.
@@ -3837,9 +3776,6 @@ a.
 exigence concernant le leverage ratio:
 1. fonds propres minimaux: fonds propres de base durs; pour satisfaire à
 cette exigence, au maximum 1,5 % peut être utilisé en tant que fonds
-propres de base supplémentaires sous forme de capital convertible dont
-la conversion est déclenchée lorsque les fonds propres de base durs pris
-
 51
 
 952.03
@@ -3849,6 +3785,8 @@ Banques et caisses d’épargne
 2.
 b.
 
+propres de base supplémentaires sous forme de capital convertible dont
+la conversion est déclenchée lorsque les fonds propres de base durs pris
 en compte passent en dessous de 7 % pour la part RWA (capital convertible à seuil de déclenchement élevé),
 volant de fonds propres: fonds propres de base durs;
 
@@ -3874,54 +3812,105 @@ Fonds propres supplémentaires
 Sur la base des critères de l’art. 45, la FINMA peut, dans des circonstances particulières et au cas par cas, exiger des fonds propres supplémentaires ou une qualité
 plus élevée.
 
-Chapitre 457 Fonds supplémentaires destinés à absorber les pertes
-Art. 132
+Chapitre 474 Fonds supplémentaires destinés à absorber les pertes
+Art. 13275
 
-Fonds supplémentaires destinés à absorber les pertes des banques
-d’importance systémique actives au niveau international
+Principe
 
-1 Les banques d’importance systémique actives au niveau international au sens de
+1 Les banques d’importance systémique doivent détenir en permanence des fonds
 
-l’art. 124a doivent détenir en permanence des fonds supplémentaires pour garantir
-un éventuel assainissement ou une éventuelle liquidation selon les chapitres 11 et 12
-de la LB.
-2 Le montant de ces fonds supplémentaires correspond à l’exigence totale compre-
+supplémentaires pour garantir un éventuel assainissement ou une éventuelle liquidation selon les chap. 11 et 12 LB.
+2 L’exigence concernant ces fonds supplémentaires est déterminée en fonction de
 
-nant les exigences de base et les suppléments selon l’art. 129.
-3 Sous réserve des al. 4 et 5, les fonds supplémentaires sont détenus sous forme de
+l’exigence totale comprenant les exigences de base et les suppléments selon
+l’art. 129. Elle s’élève à:
+a.
 
-bail-in bonds satisfaisant aux exigences fixées à l’art. 126a.
-4 Si une banque détient des fonds supplémentaires sous forme de capital convertible,
-
-dont la conversion est déclenchée lorsque les fonds propres de base durs pris en
-compte passent en dessous de 5,125 % pour la part RWA (capital convertible à seuil
-de déclenchement bas), ce capital convertible est pris en compte de façon privilégiée
-57
+74
+75
 
 52
 
+100 % de l’exigence totale, sous réserve d’une remise accordée selon
+l’art. 133, pour une banque d’importance systémique active au niveau international;
 Nouvelle teneur selon le ch. I de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
 (RO 2016 1725).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 5241).
 
 O sur les fonds propres
 
+b.
+
 952.03
 
-jusqu’à hauteur de 2 % pour le leverage ratio et de 5,8 % pour la part RWA. En
-fonction de ce capital convertible, l’exigence énoncée à l’al. 1 est réduite d’un
-facteur 0,5.
-5 Les fonds propres qui ne sont pas utilisés par une banque pour satisfaire aux exi-
+40 % de l’exigence totale pour une banque d’importance systémique non active au niveau international.
 
-gences fixées aux art. 128 à 131 peuvent être pris en compte, dans le cadre des
-standards internationaux, pour satisfaire aux exigences fixées dans le présent
-chapitre.
+3 Les fonds supplémentaires sont détenus sous forme de bail-in bonds satisfaisant
+
+aux exigences fixées à l’art. 126a. Les al. 4 à 7 et l’art. 132a sont réservés.
+4 Si une banque d’importance systémique détient des fonds supplémentaires sous
+
+forme de fonds propres de base durs ou de capital convertible satisfaisant aux exigences applicables aux fonds propres de base supplémentaires, les exigences de
+l’al. 2 sont réduites d’un facteur 0,5 à hauteur de ces fonds supplémentaires. La
+réduction maximale des exigences est d’un tiers.
+5 Si une banque d’importance systémique active au niveau international détient des
+
+fonds supplémentaires sous forme de capital tel que défini à l’al. 4, ce capital est pris
+en compte de façon privilégiée au sens de l’al. 4, jusqu’à hauteur de 2 % pour le
+leverage ratio et de 5,8 % pour la part RWA. Les exigences concernant la capacité
+totale d’absorption des pertes selon les recommandations du Conseil de stabilité
+financière76 doivent être respectées.
+6 Les fonds propres détenus par une banque pour satisfaire aux exigences fixées dans
+
+le présent chapitre ne peuvent pas être utilisés en même temps pour satisfaire aux
+exigences énoncées aux art. 128 à 131b.
+7 Si une banque détenait auparavant des fonds propres pour satisfaire aux exigences
+
+fixées dans le présent chapitre, elle ne peut désormais les utiliser, pour satisfaire aux
+exigences énoncées aux art. 128 à 131b, que si les fonds restants permettent de
+satisfaire aux exigences du présent article.
+Art. 132a77
+
+Banques disposant d’une garantie de l’État ou d’un mécanisme
+similaire
+
+Si une banque d’importance systémique non active au niveau international dispose
+d’une garantie explicite du canton (garantie étatique) ou d’un mécanisme similaire,
+l’exigence énoncée à l’art. 132, al. 2, let. b:
+
+76
+77
+
+a.
+
+est considérée comme satisfaite à hauteur du montant garanti jusqu’à la moitié au maximum des 40 % requis;
+
+b.
+
+est considérée comme entièrement satisfaite à hauteur du montant garanti si,
+en cas de crise, les fonds correspondants non grevés sont mis à la disposition
+de la FINMA de manière irrévocable et dans les plus brefs délais; la FINMA
+décide au cas par cas si ces conditions sont remplies.
+
+Total Loss-Absorbing Capacity Term Sheet du 9 novembre 2015
+Introduit par le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 5241).
+
+53
+
+952.03
+
+Banques et caisses d’épargne
+
 Art. 133
 
-Remises
+Remises pour les banques d’importance systémique actives
+au niveau international78
 
 1 La FINMA détermine les remises accordées pour les mesures visant à améliorer la
 
-capacité globale d’assainissement et de liquidation du groupe financier conformément aux art. 65 et 66 OB58, après consultation de la Banque nationale suisse, en
+capacité globale d’assainissement et de liquidation du groupe financier conformément aux art. 65 et 66 OB79, après consultation de la Banque nationale suisse, en
 tenant compte:
 a.
 
@@ -3936,11 +3925,8 @@ des interactions entre les différents groupes de remises.
 inférieur à 3 % pour le leverage ratio ni à 8,6 % pour la part RWA.
 3 Les abaissements ne doivent pas:
 
-a.
-
-en considérant la prise en compte du capital convertible visé à l’art. 132,
-al. 4, entraîner le non-respect des standards internationaux;
-
+a.80 en considérant la prise en compte des fonds propres de base durs ou du capital convertible visés à l’art. 132, al. 4, entraîner le non-respect des normes
+internationales;
 b.
 
 compromettre la mise en œuvre du plan d’urgence.
@@ -3957,41 +3943,64 @@ liquidation du groupe financier en vue de l’abaissement des fonds supplémenta
 Art. 134 et 135
 Abrogés
 
-58
-
-RS 952.02
-
-53
-
-952.03
-
-Banques et caisses d’épargne
-
 Chapitre 5
 
 Prescriptions particulières sur la répartition des risques
 
-Art. 136
+Art. 13681
 
 Gros risque
 
-1 Un gros risque peut représenter 25 % au plus des fonds propres de base durs qui ne
+1 Un gros risque ne peut excéder 25 % des fonds propres de base pris en compte,
 
-sont pas utilisés pour satisfaire aux exigences en matière de fonds destinés à absorber les pertes.59
-2 La limite maximale applicable à un gros risque ne peut être dépassée que si:
+corrigés selon les art. 31 à 40, qui ne sont pas utilisés pour satisfaire aux exigences
+en matière de fonds supplémentaires destinés à absorber les pertes.
 
-a.60 le montant supérieur à la limite est couvert par des fonds propres de base
-durs qui ne sont pas utilisés pour couvrir les fonds propres nécessaires pour
-poursuivre l’exploitation ordinaire de la banque; ou si
+78
+79
+80
+81
+
+54
+
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 5241).
+RS 952.02
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 5241).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2019
+(RO 2017 7625).
+
+O sur les fonds propres
+
+952.03
+
+2 Un gros risque ne peut excéder 15 % des fonds propres de base selon l’al. 1 pour
+
+les positions ci-après:
+a.
+
+les positions envers d’autres banques d’importance systémique au sens de
+l’art. 8, al. 3, LB;
+
 b.
 
-le dépassement est uniquement la conséquence du rapprochement de contreparties jusqu’alors indépendantes ou du rapprochement de la banque avec
-d’autres entreprises du secteur financier.
+les positions envers des banques étrangères d’importance systémique désignées par le Conseil de stabilité financière comme étant des «Global Systemically Important Banks».
 
-3 Lorsque des fonds propres sont utilisés pour couvrir un dépassement lié à un gros
-risque, cela doit ressortir de l’état des fonds propres selon l’art. 14.
-4 Le dépassement selon l’al. 2, let. b, ne doit pas être augmenté. Il doit être éliminé
-dans un délai de deux ans.
+3 La limite maximale selon l’al. 2 doit être respectée au plus tard dans les douze
+
+mois suivant la désignation:
+a.
+
+d’une banque comme ayant une importance systémique au sens de l’art. 8,
+al. 3, LB;
+
+b.
+
+d’une banque étrangère comme étant une «Global Systemically Important
+Bank» selon l’al. 2, let. b.
+
+4 Pour le reste, l’art. 99 s’applique par analogie.
 
 Titre 6
 Chapitre 1
@@ -3999,63 +4008,9 @@ Section 1
 
 Dispositions transitoires et dispositions finales
 Dispositions transitoires
-Dispositions transitoires du 1er juin 201261
+Dispositions transitoires du 1er juin 201282
 
-Art. 137
-
-Couverture par des fonds propres de risques de crédit, de risques
-sans contrepartie et de risques de marché selon l’ancien droit
-
-1 Les banques qui ont pondéré leurs positions au sens de l’ancien droit conformé-
-
-ment aux dispositions applicables à l’approche standard suisse (AS-CH) peuvent
-maintenir cette approche jusqu’au 31 décembre 2018 pour déterminer les positions
-pondérées en fonction de leur risque de crédit (art. 42, al. 2, let. a), à l’exception des
-positions qui sont garanties directement ou indirectement par des gages immobiliers
-portant sur des immeubles d’habitation. Elles peuvent déduire des positions pondérées, pour autant que celles-ci ne soient pas compensées, 75 % des correctifs de
-valeur et provisions inscrits au bilan pour couvrir des positions requérant des fonds
-propres.62
-59
-60
-61
-62
-
-54
-
-Nouvelle teneur selon le ch. I de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1725).
-Nouvelle teneur selon le ch. I de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1725).
-Introduit par le ch. I de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1725).
-Nouvelle teneur selon le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
-vigueur depuis le 1er janv. 2015 (RO 2014 1269). Erratum du 10 nov. 2015
-(RO 2015 4297).
-
-O sur les fonds propres
-
-952.03
-
-2 Les
-
-banques qui font usage de cette possibilité déterminent également selon
-l’ancien droit leurs positions pondérées pour des risques sans contrepartie (art. 42,
-al. 2, let. b) et leurs fonds propres minimaux pour les risques de marché (art. 42,
-al. 2, let. c).
-Art. 138
-
-Autre application de l’approche suisse pour calculer les gros risques
-selon l’ancien droit
-
-1 Les banques appliquant l’AS-CH aux risques de crédit pendant la période transi-
-
-toire selon l’art. 137 peuvent déterminer leurs gros risques selon l’approche suisse
-sur la répartition des risques conformément à l’ancien droit.
-2 Elles doivent toutefois, à partir du 1er janvier 2013, pondérer à 100 % leurs posi-
-
-tions envers des banques et négociants en valeurs mobilières et respecter les limites
-maximales selon l’art. 116, s’appliquant aux gros risques envers les banques et les
-négociants en valeurs mobilières.
+Art. 137 et 138 83
 Art. 139
 
 Entrée en vigueur de la couverture au moyen de fonds propres de
@@ -4078,6 +4033,20 @@ réservé.
 2 Les instruments de capital émis avant le 12 septembre 2010 peuvent faire l’objet
 
 d’une prise en compte dégressive sur une période de dix ans, conformément
+
+82
+83
+
+Introduit par le ch. I de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1725).
+Abrogés par le ch. I de l’O du 22 nov. 2017, avec effet au 1er janv. 2019 (RO 2017 7625).
+
+55
+
+952.03
+
+Banques et caisses d’épargne
+
 à l’art. 141; ils ne sont plus réputés constituer des fonds propres à compter du
 1er janvier 2022 au plus tard.
 3 Les instruments de capital des fonds propres de base supplémentaires et des fonds
@@ -4093,12 +4062,6 @@ complémentaires au sens de l’ancien droit
 
 l’ancien droit que le nouveau droit n’admet pas en tant que fonds propres de base
 durs ou fonds propres de base supplémentaires et qui ont été émis avant le 12 septembre 2010 peuvent être pris en compte selon les al. 6 et 7 pendant 10 ans au plus.
-55
-
-952.03
-
-Banques et caisses d’épargne
-
 En est exclu le capital-participation des banques non organisées en société anonyme,
 lequel peut continuer d’être imputé sur les fonds propres de base durs selon le même
 mécanisme.
@@ -4146,6 +4109,13 @@ limite supérieure du maximum des composantes de fonds propres selon l’ancien
 droit pouvant être pris en compte durant l’année considérée. Le montant pris en
 compte ne doit pas excéder le montant des instruments de capital de qualité adéquate
 dont dispose la banque.
+
+56
+
+O sur les fonds propres
+
+952.03
+
 7 Si un instrument de capital existant ne peut plus être pris en compte en tant que
 
 fonds propres de base supplémentaires en raison de la réduction progressive des
@@ -4160,9 +4130,6 @@ Phase d’introduction des corrections
 
 fonds propres de base durs de manière croissante, par tranches annuelles de 20 %,
 sur une période de 5 ans:
-
-56
-
 a.
 
 20 % du montant déterminant à partir du 1er janvier 2014;
@@ -4175,8 +4142,6 @@ c.
 
 60 % du montant déterminant à partir du 1er janvier 2016;
 
-O sur les fonds propres
-
 d.
 
 80 % du montant déterminant à partir du 1er janvier 2017; et
@@ -4184,8 +4149,6 @@ d.
 e.
 
 100 % du montant déterminant à compter du 1er janvier 2018.
-
-952.03
 
 2 La quote-part des positions selon l’al. 1 non soumise à déduction est prise en
 
@@ -4222,30 +4185,16 @@ e.
 5 La déduction complémentaire selon l’al. 4 est abolie à compter du 1er janvier 2018.
 6 La valeur seuil 3 (art. 35, al. 4) se monte jusqu’au 31 décembre 2017 à 15 % des
 
-fonds propres de base durs après prise en compte de toutes les modifications réglementaires, à l’exception de la déduction du montant dépassant le seuil 3.63
+fonds propres de base durs après prise en compte de toutes les modifications réglementaires, à l’exception de la déduction du montant dépassant le seuil 3.84
 7 Les nouvelles déductions des fonds propres de base supplémentaires et des fonds
 
 propres complémentaires sont introduites selon la même approche par étapes que
 celle décrite aux al. 1 à 5.
-Art. 143 à 14764
-Art. 148
 
-Application du droit actuel aux banques d’importance systémique
-
-Les décisions prises envers les banques d’importance systémique en vertu de
-l’ancien droit, qui portent sur les exigences particulières en matière de fonds propres
-s’appliquent jusqu’au 31 décembre 2018 au plus tard.
-Art. 148a65
-
-63
-64
-65
+84
 
 Nouvelle teneur selon le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
 vigueur depuis le 1er janv. 2015 (RO 2014 1269).
-Abrogés par le ch. I de l’O du 11 mai 2016, avec effet au 1er juil. 2016 (RO 2016 1725).
-Introduit par le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques (RO 2014 1269).
-Abrogé par le ch. I de l’O du 11 mai 2016, avec effet au 1er juil. 2016 (RO 2016 1725).
 
 57
 
@@ -4253,7 +4202,11 @@ Abrogé par le ch. I de l’O du 11 mai 2016, avec effet au 1er juil. 2016 (RO 2
 
 Banques et caisses d’épargne
 
-Section 266
+Art. 143 à 14785
+Art. 14886
+Art. 148a87
+
+Section 288
 Dispositions transitoires relatives à la modification du 11 mai 2016
 Art. 148b
 
@@ -4264,17 +4217,14 @@ Qualité des fonds propres
 santes suivantes sont prises en compte:
 a.
 
-capital convertible à seuil de déclenchement élevé existant à l’entrée en
-vigueur de la présente modification, considéré comme des fonds propres
-complémentaires: pris en compte jusqu’à son échéance ou jusqu’au moment
-du premier appel de fonds, au plus tard jusqu’au 31 décembre 2019, en tant
-que capital convertible à seuil de déclenchement élevé sous forme de fonds
+capital convertible à seuil de déclenchement élevé existant à l’entrée en vigueur de la présente modification, considéré comme des fonds propres complémentaires: pris en compte jusqu’à son échéance ou jusqu’au moment du
+premier appel de fonds, au plus tard jusqu’au 31 décembre 2019, en tant que
+capital convertible à seuil de déclenchement élevé sous forme de fonds
 propres de base supplémentaires;
 
 b.
 
-capital convertible à seuil de déclenchement bas existant à l’entrée en
-vigueur de la présente modification, considéré comme des fonds propres de
+capital convertible à seuil de déclenchement bas existant à l’entrée en vigueur de la présente modification, considéré comme des fonds propres de
 base supplémentaires: pris en compte jusqu’au moment du premier appel de
 fonds en tant que capital convertible à seuil de déclenchement élevé sous
 forme de fonds propres de base supplémentaires;
@@ -4296,18 +4246,30 @@ qu’instrument permettant de respecter les exigences énoncées aux art. 132 et
 
 convertible à seuil de déclenchement de 5 % émis avant l’entrée en vigueur de la
 modification au 1er juillet 2016 est pris en compte comme suit:
+a.
 
-66
+85
+86
+87
+88
 
 58
 
-a.
-
 s’il est considéré comme des fonds propres complémentaires: prise en
 compte jusqu’à son échéance ou jusqu’au moment du premier appel de
-fonds, au plus tard jusqu’au 31 décembre 2019, en tant que capital convertible à seuil de déclenchement élevé sous forme de fonds propres de base
-supplémentaires;
+fonds, au plus tard jusqu’au 31 décembre 2019, en tant que capital converAbrogés par le ch. I de l’O du 11 mai 2016, avec effet au 1er juil. 2016 (RO 2016 1725).
+Abrogé par le ch. I de l’O du 22 nov. 2017, avec effet au 1er janv. 2019 (RO 2017 7625).
+Introduit par le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques (RO 2014 1269).
+Abrogé par le ch. I de l’O du 11 mai 2016, avec effet au 1er juil. 2016 (RO 2016 1725).
+Introduite par le ch. I de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
+(RO 2016 1725).
 
+O sur les fonds propres
+
+952.03
+
+tible à seuil de déclenchement élevé sous forme de fonds propres de base
+supplémentaires;
 b.
 
 s’il est considéré comme des fonds propres de base supplémentaires: prise en
@@ -4320,14 +4282,7 @@ s’il ne peut plus être pris en compte selon les let. a et b: prise en compte
 jusqu’à un an avant l’échéance en tant qu’instrument permettant de respecter
 les exigences énoncées aux art. 132 à 133.
 
-Introduite par le ch. I de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
-(RO 2016 1725).
-
-O sur les fonds propres
-
 Art. 148c
-
-952.03
 
 Fonds propres nécessaires pour poursuivre l’exploitation ordinaire
 de la banque
@@ -4350,7 +4305,7 @@ part RWA.
 4 En 2019, doivent être respectées l’exigence de base énoncée à l’art. 129 pour le
 leverage ratio et l’exigence de base énoncée à l’art. 129 pour la part RWA de même
 que la moitié du supplément lié à la part de marché et la moitié du supplément lié à
-l’engagement total. . Les fonds propres de base supplémentaires détenus sous forme
+l’engagement total. Les fonds propres de base supplémentaires détenus sous forme
 de capital convertible à seuil de déclenchement élevé peuvent être pris en compte au
 maximum à hauteur de 1,3 % pour le leverage ratio et de 3,9 % pour la part RWA.
 
@@ -4369,6 +4324,12 @@ part de marché et un quart du supplément lié à l’engagement total.
 
 et à 8,18 % pour la part RWA, auxquels s’ajoutent la moitié du supplément lié à la
 part de marché et la moitié du supplément lié à l’engagement total.
+59
+
+952.03
+
+Banques et caisses d’épargne
+
 4 En 2019, l’exigence énoncée à l’art. 132 se monte à 3,625 % pour le leverage ratio
 
 et à 10,52 % pour la part RWA, auxquels s’ajoutent les trois quarts du supplément
@@ -4382,15 +4343,7 @@ Bail-in bonds émis avant l’entrée en vigueur de la modification
 du 11 mai 2016
 
 1 La FINMA autorise a posteriori les bail-in bonds qui ont été émis avant l’entrée en
-vigueur de la modification au 1er juillet 2016 par des banques d’importance systé-
-
-59
-
-952.03
-
-Banques et caisses d’épargne
-
-mique actives au niveau international au sens de l’art. 124a si les conditions prévues
+vigueur de la modification au 1er juillet 2016 par des banques d’importance systémique actives au niveau international au sens de l’art. 124a si les conditions prévues
 à l’art. 126a sont remplies.
 2 Jusqu’au 31 décembre 2021, les bail-in bonds émis par une société à but spécial
 peuvent également être autorisés.
@@ -4413,9 +4366,9 @@ c.
 
 1,875 % en 2018.
 
-Section 367
+Section 389
 Disposition transitoire relative à la modification du 23 novembre 2016
-Art. 148g68
+Art. 148g90
 1 Le calcul des équivalents-crédit de dérivés en vue de déterminer les fonds propres
 
 nécessaires doit être effectué selon les art. 56 à 59 au plus tard 36 mois après l’entrée
@@ -4427,17 +4380,10 @@ let. fbis, doit être effectuée au plus tard 36 mois après l’entrée en vigu
 
 intervenant dans le cadre du titre 4 peut également être effectuée selon la méthode
 de la valeur de marché ou la méthode standard visées aux art. 56 à 58 dans leur
-teneur du 1er juillet 201669. La FINMA peut prolonger ce délai.
-
-Section 470
-Disposition transitoire relative à la modification du 22 novembre 2017
-Art. 148h
-Les banques qui attendent ou soupçonnent des dépassements non autorisés de la
-limite maximale applicable aux gros risques (art. 97 à 99) à partir du 1er janvier 2019
-67
-68
-69
-70
+teneur du 1er juillet 201691. La FINMA peut prolonger ce délai.
+89
+90
+91
 
 60
 
@@ -4446,15 +4392,62 @@ Introduite par le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv.
 Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 7625).
 RO 2012 5441
-Introduite par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 7625).
 
 O sur les fonds propres
 
 952.03
 
+Section 492
+Disposition transitoire relative à la modification du 22 novembre 2017
+Art. 148h
+Les banques qui attendent ou soupçonnent des dépassements non autorisés de la
+limite maximale applicable aux gros risques (art. 97 à 99) à partir du 1er janvier 2019
 s’annoncent auprès de la FINMA dans les trois mois suivant l’entrée en vigueur de
 la modification du 22 novembre 2017.
+
+Section 593
+Disposition transitoire relative à la modification du 21 novembre 2018
+Art. 148i
+
+Traitement des participations
+
+Les dispositions transitoires relatives au traitement des participations qui ont été
+édictées au cas par cas par la FINMA avant l’entrée en vigueur de la modification du
+21 novembre 2018 priment les dispositions de l’art. 32, let. j, et de l’annexe 4.
+Art. 148j
+
+Fonds supplémentaires pour les banques d’importance systémique
+non actives au niveau international
+
+L’exigence énoncée à l’art. 132, al. 2, let. b, se monte:
+a.
+
+en 2019, à 0,21 % pour le leverage ratio et à 0,64 % pour la part RWA;
+
+b.
+
+en 2020, à 0,42 % pour le leverage ratio et à 1,28 % pour la part RWA;
+
+c.
+
+en 2021, à 0,63 % pour le leverage ratio et à 1,92 % pour la part RWA;
+
+d.
+
+en 2022, à 0,84 % pour le leverage ratio et 2,56 % pour la part RWA;
+
+e.
+
+en 2023, à 1,05 % pour le leverage ratio et à 3,2 % pour la part RWA;
+
+f.
+
+en 2024, à 1,26 % pour le leverage ratio et à 3,84 % pour la part RWA;
+
+g.
+
+en 2025, à 1,5 % pour le leverage ratio et à 4,5 % pour la part RWA, auxquels s’ajoutent la moitié du supplément lié à la part de marché et la moitié
+du supplément lié à l’engagement total.
 
 Chapitre 2
 
@@ -4464,8 +4457,21 @@ Art. 149
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 29 septembre 2006 sur les fonds propres71 est abrogée.
+L’ordonnance du 29 septembre 2006 sur les fonds propres94 est abrogée.
+92
+93
+
+Introduite par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7625).
+Introduite par le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 5241).
+
+61
+
+952.03
 Art. 150
+
+Banques et caisses d’épargne
 
 Modification du droit en vigueur
 
@@ -4480,21 +4486,21 @@ et 3 du présent article.
 2 L’art. 43 entre en vigueur le 1er janvier 2016.
 3 Les dispositions du titre 5 entrent en vigueur, à l’exception des art. 126 et 127,
 
-sous réserve de leur approbation par l’Assemblée fédérale.72
+sous réserve de leur approbation par l’Assemblée fédérale.95
 
-71
-72
+94
+95
+
+62
 
 [RO 2006 4307, 2008 5363 annexe ch. 8, 2009 6101, 2010 5429 et 2012 3539]
 Approuvée par l’Ass. féd. le 18 sept. 2012 (FF 2012 7771).
 
-61
-
 952.03
 
-O sur les fonds propres
+Banques et caisses d’épargne
 
-Annexe 173
+Annexe 196
 (art. 54, al. 1)
 
 Facteurs de conversion en équivalent-crédit en cas d’application de l’AS-BRI
@@ -4554,9 +4560,9 @@ sur les titres de participation non comptabilisés sous les participations
 sur les titres de participation lorsqu’il s’agit de participations qui ne doivent pas être consolidées
 sur les titres de participation lorsqu’il s’agit de participations à consolider ou de participations dans le secteur des assurances
 
-73
+96
 
-62
+63
 
 1,00
 1,00
@@ -4567,7 +4573,7 @@ Mise à jour selon le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les ban
 
 952.03
 
-Banques et caisses d’épargne
+O sur les fonds propres
 
 Chiffre
 
@@ -4620,13 +4626,13 @@ ultérieur certain [§ 84 (i) des exigences minimales de Bâle].
 2. En cas de promesse portant sur la mise à disposition d’une position hors bilan, les banques peuvent prendre le plus bas des deux facteurs de conversion de crédit
 en équivalents-crédit applicables [§86 des exigences minimales de Bâle].
 
-63
+64
 
 952.03
 
-O sur les fonds propres
+Banques et caisses d’épargne
 
-Annexe 274
+Annexe 297
 (art. 66, al. 1)
 
 Classes de positions de l’AS-BRI lors de l’utilisation des notations externes et des pondérations y relatives
@@ -4660,9 +4666,9 @@ Cantons sans notation
 3.1
 3.2
 
-74
+97
 
-64
+65
 
 BRI, FMI et banques multilatérales de développement
 Banques multilatérales de développement
@@ -4792,7 +4798,7 @@ Mise à jour selon le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les ban
 
 952.03
 
-Banques et caisses d’épargne
+O sur les fonds propres
 
 Chiffre
 
@@ -4810,7 +4816,7 @@ Chiffre
 
 7
 
-65
+66
 
 Classes de positions (AS-BRI) avec possibilité d’utiliser les notations externes
 
@@ -4827,10 +4833,8 @@ Bourses, chambres de compensation et contreparties centrales
 Bourses, chambres de compensation et contreparties centrales
 Contreparties centrales lorsque les risques de crédit découlent
 directement de contrats traités en bourse ou hors bourse par la
-contrepartie centrale qui garantit l’exécution des transactions
-(notamment dérivés, opérations de mise en pension et opérations
-similaires, où la contrepartie centrale garantit l’exécution des
-obligations sur toute la durée).
+contrepartie centrale qui garantit l’exécution des transactions (notamment dérivés, opérations de mise en pension et opérations
+similaires, où la contrepartie centrale garantit l’exécution des obligations sur toute la durée).
 Bourses et chambres de compensation lorsque les risques de crédit
 découlent directement de l’exécution de prestations garanties par
 une contrepartie centrale, dans le cadre de transactions où la contrepartie centrale ne garantit que le traitement (notamment opérations
@@ -4994,7 +4998,7 @@ fixe
 
 952.03
 
-O sur les fonds propres
+Banques et caisses d’épargne
 
 Annexe 3
 (art. 66, al. 2)
@@ -5047,13 +5051,12 @@ Positions subordonnées
 
 4.1
 
-Positions subordonnées sur des corporations de droit public, dont la pondération-risque selon l’annexe 2 (AS-BRI) ne
-dépasse pas 50 %
+Positions subordonnées sur des corporations de droit public, dont la pondération-risque selon l’annexe 2 (AS-BRI) ne dépasse pas 50 %
 Autres positions subordonnées
 
 4.2
 
-66
+67
 
 75 %
 100 %
@@ -5071,7 +5074,7 @@ subordonnées
 
 952.03
 
-Banques et caisses d’épargne
+O sur les fonds propres
 
 Chiffre
 
@@ -5086,12 +5089,9 @@ Positions en souffrance
 
 5.1
 
-Positions selon ch. 3.1, ajustées à concurrence des correctifs de valeurs individuels. Les positions garanties par des gages
-immobiliers selon ch. 3.2 à 3.7 sont réputées non couvertes
-Parts de positions non couvertes, ajustées à concurrence des correctifs de valeurs individuels, dans la mesure où ceux-ci
-représentent au moins 20 % de l’encours
-Parts de positions non couvertes, ajustées à concurrence des correctifs de valeurs individuels, dans la mesure où ceux-ci
-représentent moins de 20 % de l’encours
+Positions selon ch. 3.1, ajustées à concurrence des correctifs de valeurs individuels. Les positions garanties par des gages immobiliers selon ch. 3.2 à 3.7 sont réputées non couvertes
+Parts de positions non couvertes, ajustées à concurrence des correctifs de valeurs individuels, dans la mesure où ceux-ci représentent au moins 20 % de l’encours
+Parts de positions non couvertes, ajustées à concurrence des correctifs de valeurs individuels, dans la mesure où ceux-ci représentent moins de 20 % de l’encours
 
 5.2
 5.3
@@ -5107,7 +5107,7 @@ Liquidités, sans les positions relevant du point 6.2 de l’annexe 2
 Equivalents-crédit résultant des engagements de libérer et de faire des versements supplémentaires
 Autres positions (y.c. les délimitations comptables transitoires)
 
-67
+68
 
 100 %
 100 %
@@ -5119,10 +5119,10 @@ Autres positions (y.c. les délimitations comptables transitoires)
 
 952.03
 
-O sur les fonds propres
+Banques et caisses d’épargne
 
-Annexe 475
-(art. 66, al. 3)
+Annexe 498
+(art. 32, let. j, et 66, al. 3)
 
 Pondération-risque des titres de participation et parts de placements collectifs de capitaux dans l’AS-BRI
 Classe de positions «titres de participation et parts de placements collectifs de capitaux»
@@ -5134,8 +5134,7 @@ AS-BRI
 
 Titres de participations détenus dans les
 immobilisations financières ou, lorsque
-la banque applique l’approche de
-minimis, dans le portefeuille de négoce.
+la banque applique l’approche de minimis, dans le portefeuille de négoce.
 
 1.2
 
@@ -5149,12 +5148,6 @@ minimis, dans le portefeuille de négoce.
 
 Participations en-dehors du secteur
 bancaire, financier et des assurances
-
-1.5
-
-75
-
-68
 
 Traités dans une bourse régulée
 
@@ -5173,11 +5166,32 @@ non
 Participations dans le secteur bancaire, financier et des assurances, pour autant qu’elles ne soient pas déduites des fonds
 propres de base durs ou des fonds propres de base supplémentaires ou pondérées à 250 % selon l’art. 40, al. 2
 
-Mise à jour selon le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4683).
-
 100 %
 150 %
 150 %
+
+1.6
+
+Dans le cadre du calcul par établissement: les positions nettes longues, calculées selon l’art. 52, en participations détenues
+directement ou indirectement dans des sociétés à consolider opérant dans le secteur financier:
+
+1.7
+
+Dans le cadre du calcul par établissement: les positions nettes longues, calculées selon l’art. 52, en instruments de capital
+réglementaire détenus directement ou indirectement dans des sociétés à consolider opérant dans le secteur financier:
+
+siège en Suisse: 250 %
+siège à l’étranger: 400 %
+siège en Suisse: 250 %
+siège à l’étranger: 400 %
+
+1.5
+
+98
+
+69
+
+Mise à jour selon le ch. I de l’O du 23 nov. 2016 (RO 2016 4683) et le ch. II de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5241).
 
 952.03
 
@@ -5195,8 +5209,7 @@ Classe de notation Taux
 Gouvernements 1 ou 2
 centraux et
 3 ou 4
-banques
-centrales
+banques centrales
 
 0,00 %
 0,25 % (durée résiduelle < 6 mois)
@@ -5232,9 +5245,9 @@ Annexe 6
 (art. 150)
 
 Modification du droit en vigueur
-…76
+…99
 
-76
+99
 
 Les mod. peuvent être consultées au RO 2012 5441.
 
@@ -5244,12 +5257,12 @@ Les mod. peuvent être consultées au RO 2012 5441.
 
 Banques et caisses d’épargne
 
-Annexe 777
+Annexe 7100
 (art. 44, al. 2)
 
 Volant anticyclique
 
-77
+100
 
 72
 
@@ -5272,13 +5285,13 @@ ch. I de l’O du 22 janv. 2014, en vigueur depuis le 30 juin 2014 (RO 2014 437)
 
 O sur les fonds propres
 
-Annexe 878
+Annexe 8101
 (art. 43, al. 1)
 
 Fonds propres minimaux, volant de fonds propres et ratio total
 de fonds propres
 (en % des positions pondérées en fonction des risques)
-Catégorie selon l’annexe 3 de l’OB79
+Catégorie selon l’annexe 3 de l’OB102
 
 1 et 2
 
@@ -5311,6 +5324,8 @@ Volant de fonds propres
 4,0 %
 
 3,2 %
+
+2,5 %
 
 – dont CET1
 
@@ -5350,15 +5365,13 @@ Ratio total de fonds propres
 
 10,5 %
 
-78
-79
+2,5 %
 
-2,5 %
-2,5 %
+101
 
 Introduite par le ch. II de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
 (RO 2016 1725).
-RS 952.02
+102 RS 952.02
 
 73
 
@@ -5366,7 +5379,7 @@ RS 952.02
 
 Banques et caisses d’épargne
 
-Annexe 980
+Annexe 9103
 (art. 129)
 
 Suppléments
@@ -5478,7 +5491,7 @@ Pour chaque tranche supplémentaire de 200 milliards de francs d’engagement to
 l’exigence augmente de 0,125 point pour le leverage ratio et de 0,36 point pour la
 part RWA.
 
-80
+103
 
 74
 
