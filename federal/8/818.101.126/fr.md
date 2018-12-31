@@ -4,8 +4,8 @@ sr: "818.101.126"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/892"
 title: "Ordonnance du DFI du 1<sup>er</sup> décembre 2015 sur la déclaration d'observations en rapport avec les maladies transmissibles de l'homme (ODMT)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/892/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-892-20180101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/892/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-892-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance du DFI
 sur la déclaration d’observations en rapport avec
 les maladies transmissibles de l’homme
-du 1er décembre 2015 (Etat le 1er janvier 2018)
+du 1er décembre 2015 (Etat le 1er janvier 2019)
 
 Le Département fédéral de l’intérieur (DFI),
 vu l’art. 19 de l’ordonnance du 29 avril 2015 sur les épidémies (OEp)1,
@@ -2716,8 +2716,8 @@ présumé
 2 heures,
 par téléphone
 
-Mise à jour selon le ch. I de l’O du DFI du 1er mars 2016 (RO 2016 667), les ch. I et II de l’O du DFI du 19 oct. 2016 (RO 2016 3841) et le ch. I de l’O du DFI
-du 10 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6671).
+Mise à jour selon le ch. I de l’O du DFI du 1er mars 2016 (RO 2016 667), les ch. I et II de l’O du DFI du 19 oct. 2016 (RO 2016 3841), le ch. I des O du DFI du
+10 nov. 2017 (RO 2017 6671) et du 15 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 5073).
 
 818.101.126
 
@@ -2865,27 +2865,26 @@ Données sur le résultat des
 analyses de laboratoire
 
 6 Entérobactéries résultat positif
-productrices de
-carbapénèmases (EPC)
+productrices
+de carbapénèmases (EPC)
 
 1 semaine
 
 – résultat avec inter- – initiales du prénom
-prétation: espèce, et
+prétation: espèce et,
 et du nom, lieu de
-si connue caractéridomicile
+si connue, caractéridomicile
 sation phénotypique – date de naissance,
 ou moléculaire
 sexe
 – analyse: matériel,
 méthode
 
-si une caractérisation
-de la résistance n’est
-pas possible, envoyer
-les échantillons au
+envoyer les isolats au
 centre de référence
-désigné par l’OFSP
+désigné par l’OFSP en
+vue de caractériser la
+résistance
 
 7 Virus
 Chikungunya
@@ -3317,7 +3316,7 @@ envoyer les échantillons au centre de
 référence désigné par
 l’OFSP
 
-résultat négatif
+résultat négatif*
 
 24 heures
 
@@ -3330,7 +3329,7 @@ méthode
 adresse; le cas
 échéant: lieu de
 séjour
-- date de naissance,
+– date de naissance,
 sexe
 
 14 Escherichia coli résultat positif
@@ -3341,6 +3340,11 @@ ou STEC)
 34
 
 Remarques
+
+* seulement à la
+demande de l’OFSP
+en vue d’enquêtes
+épidémiologiques
 
 * seulement à la
 demande de l’OFSP
@@ -4207,15 +4211,18 @@ des échantillons
 
 Remarques
 
-envoyer les isolats au
-centre de référence
-désigné par l’OFSP
-
+envoyer les isolats ou
 * seulement à partir
-de matériel normalement stérile tel
+les échantillons avec un
+de matériel normarésultat positif au
+lement stérile tel
+moyens d’une analyse
 que sang, liquide
+PCR à un centre de
 céphalorachidien ou
+référence désigné par
 liquide articulaire;
+l’OFSP
 urine exclue
 
 * les échantillons
