@@ -1,175 +1,159 @@
 ---
 jurisdiction: "LU"
 number: "773"
-title: "Energiegesetz"
+title: "Kantonales Energiegesetz"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/59483/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/184824/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11256"
 format: "pdf"
 ---
 
 Nr. 773
-Energiegesetz
-vom 7. März 1989 (Stand 1. Juni 2013)
+Kantonales Energiegesetz
+(KEnG)
+vom 4. Dezember 2017 (Stand 1. Januar 2019)
 
-Der Grosse Rat des Kantons Luzern,
-nach Einsicht in die Botschaft des Regierungsrates vom 5. Mai 1987 1,
+Der Kantonsrat des Kantons Luzern,
+nach Einsicht in die Botschaft des Regierungsrates vom 23. Mai 2017 1,
 beschliesst:
 
 1 Allgemeine Bestimmungen
 § 1
 
-Zweck
-Das Gesetz bezweckt die Einsparung von Energie, die Verminderung der Umweltbelastung bei der Anwendung von Energie und die Förderung des Einsatzes von erneuerbaren
-Energien.
-1
-
-§ 1a *
-
-Ziel
-Der Kanton Luzern verdoppelt in Koordination mit und in Abhängigkeit von den Massnahmen des Bundes gegenüber 2007 den Anteil der erneuerbaren Energien am Gesamtverbrauch auf dem Kantonsgebiet bis zum Jahr 2030. Er trifft dafür die in seinem Einflussbereich liegenden Massnahmen.
+Ziele und Grundsätze
+Das Gesetz trägt zu einer sicheren, ausreichenden, wirtschaftlichen und umweltverträglichen Energieversorgung und -verteilung bei.
 1
 
 2
 
-Der Regierungsrat erlässt zur Umsetzung des in Absatz 1 formulierten Ziels ein Energiekonzept, welches für die getroffenen und die geplanten Massnahmen folgende Elemente umschreibt:
+Es bezweckt eine sparsame, effiziente und nachhaltige Energienutzung namentlich
+durch
 a.
-die Art der Massnahme,
+eine verstärkte Nutzung von einheimischen und erneuerbaren Energien sowie von
+Abwärme,
 b.
-die Ziele und Indikatoren auf der Leistungs- oder Wirkungsebene,
+Erstellung, Betrieb, Sanierung und Unterhalt von Gebäuden und Anlagen mit
+möglichst geringem Energieeinsatz und möglichst geringen Energieverlusten,
 c.
-die zeitliche Planung und die Prioritäten,
-d.
-die Federführung und Koordination,
-e.
-die Kosten für den Kanton,
-f.
-das Monitoring und die Erfolgskontrolle.
+den Einsatz von Technologien, die dem Stand der Technik entsprechen und
+wirtschaftlich sind.
+3
+Der Kanton verfolgt das langfristige Ziel einer 2000-Watt-Gesellschaft und 1-t-CO2Gesellschaft.
+4
+
+Kanton und Gemeinden setzen sich nach dem Grundsatz der Vorbildfunktion der öffentlichen Hand konkrete Ziele und erlassen Minimalanforderungen an die Energienutzung, insbesondere bei eigenen Bauten, Anlagen und Geräten sowie bei deren Erwerb,
+Bau und Betrieb.
+
 1
 
 *
 
-GR 1987 507
+B 87-2017
 Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 
-K 1989 517 | G 1989 220
+K 2017 3477 | G 2018-055
 
 2
-3
 
 Nr. 773
-Der Regierungsrat passt das Konzept an, wenn die Zielerreichung gefährdet ist.
 
 § 2
 
-Pflichten von Kanton, Gemeindeverbänden und Gemeinden
-Kanton, Gemeindeverbände und Gemeinden berücksichtigen in ihrer Rechtsetzungs-,
-Regierungs- und Verwaltungstätigkeit die Ziele dieses Gesetzes.
+Koordination
+Der Kanton koordiniert seine Energiepolitik mit dem Bund, anderen Kantonen und den
+Gemeinden. Anzustreben ist insbesondere eine Harmonisierung der energetischen Vorschriften und Massnahmen.
 1
+
+2
+
+Der Kanton arbeitet mit den Gemeinden, den regionalen Entwicklungsträgern und privaten Organisationen zusammen.
 
 § 3
 
-Begriff
-Als erneuerbare Energien im Sinne des Gesetzes gelten die Wasserkraft, die Energie
-aus Biomasse einschliesslich Holz, die Energie aus Müll, die Sonnenenergie einschliesslich die Umgebungswärme, die geothermische Energie und die Windenergie.
+Energieeinkauf, -verteilung und -produktion
+Kanton und Gemeinden können, gegebenenfalls zusammen mit Dritten, zum Zweck
+des Energieeinkaufs, der Energieverteilung, der Energiespeicherung oder der Energieproduktion eine öffentlich-rechtliche oder privatrechtliche Organisation bilden oder sich
+an einer solchen beteiligen.
 1
 
+2 Energieplanung
 § 4
 
-Auskunftspflicht
-Wer energieverbrauchende Anlagen und Geräte herstellt, in Verkehr bringt oder betreibt, muss den Behörden die für den Vollzug dieses Gesetzes erforderlichen Auskünfte
-erteilen, die notwendigen Unterlagen zur Verfügung stellen und den Zutritt zu den Anlagen ermöglichen.
+Kantonale Energieplanung
+Der Regierungsrat erstellt zur Umsetzung der Ziele und Grundsätze dieses Gesetzes sowie der energiepolitischen Vorgaben des Bundes ein Energiekonzept, das die kurz-, die
+mittel- und die langfristige Strategie in der Energiepolitik, die Massnahmen und Kosten
+sowie die Erfolgskontrolle aufzeigt.
 1
 
 2
 
-Die Geheimhaltungsinteressen der Betroffenen sind zu wahren.
+Das Energiekonzept enthält eine Beurteilung des künftigen Bedarfs und Angebots an
+Energie im Kanton und legt die anzustrebende Entwicklung der Energieversorgung und
+-nutzung fest. Es zeigt insbesondere auf, wie der Kanton Luzern in Koordination mit
+und in Abhängigkeit von den Massnahmen des Bundes den Anteil erneuerbarer Energien
+am Gesamtenergieverbrauch auf dem Kantonsgebiet bis zum Jahr 2030 auf insgesamt 30
+Prozent erhöht und welche Massnahmen in seinem Einflussbereich dafür erforderlich
+sind.
+3
 
-2 Zuständigkeiten
-§ 5*
+Der Regierungsrat erstattet dem Kantonsrat alle fünf Jahre, erstmals im Jahre 2021, Bericht über den Stand des Vollzugs des Energiegesetzes und passt das Energiekonzept regelmässig an.
 
-Regierungsrat
-Der Regierungsrat kann Richtlinien des Bundes oder von Fachgremien, die den Zielsetzungen des Gesetzes entsprechen, für verbindlich erklären.
+§ 5
 1
-
 2
 
-Er kann für einzelne Sachbereiche beratende Kommissionen einsetzen.
+Kommunale Energieplanung
+Die Gemeinden haben eine kommunale Energieplanung zu führen.
 
-§ 6*
-
-Zuständiges Departement
-Das zuständige Departement führt die Aufsicht über den Vollzug der Energiepolitik
-und trifft die erforderlichen Massnahmen, soweit nicht die Einwohnergemeinden damit
-beauftragt sind.
-1
-
-§ 7*
-
-Zuständige Dienststellen
-Die vom Regierungsrat in der Verordnung als zuständig bezeichneten Dienststellen bearbeiten energiewirtschaftliche und energietechnische Fragen innerhalb der kantonalen
-Verwaltung. Sie koordinieren die Tätigkeiten des Kantons im Bereich der Energie. Sie
-sind Kontaktstelle zu den für die Energie zuständigen Bundesstellen, zu den Gemeinden,
-Fachschulen, privaten Fachorganisationen und zu den Unternehmungen der Energiewirtschaft.
-1
+Der Regierungsrat kann Gemeinden verpflichten, für ihr Gebiet oder Teile davon einen
+kommunalen Richtplan über die Energieversorgung und -nutzung zu erlassen. Er kann
+dabei nach deren Anhörung Vorgaben zu Ziel, Art und Umfang der Planung machen.
 
 Nr. 773
 
 3
 
-§ 8
+3
 
-Einwohnergemeinden
-Die Einwohnergemeinden sind zuständig für Bewilligungen, soweit nicht kantonale
-Dienststellen damit beauftragt sind. *
+Ist eine Koordination notwendig, kann der Regierungsrat Gemeinden zu einer überkommunalen Energieplanung verpflichten.
+
+3 Energieversorgung
+§ 6
+
+Thermische Netze
+Die Gemeinde kann im Einzugsgebiet von thermischen Netzen im Einzelfall oder gestützt auf eine für Grundeigentümerinnen und -eigentümer verbindliche Planung verlangen, dass bestehende oder neue Bauten für die Nutzung von Wärme oder Kälte an diese
+thermischen Netze anzuschliessen sind und dass Durchleitungsrechte gewährt werden.
+Der Anschluss kann nur verfügt werden, wenn er zweckmässig und zumutbar ist.
 1
 
 2
 
-Sie bestimmen einen Energiebeauftragten, der die Tätigkeiten in der Gemeinde im Bereich der Energie koordiniert.
+Bei bestehenden Bauten kann ein Anschluss nur bei Neuinstallation, Ersatz oder wesentlicher Änderung gebäudetechnischer Anlagen zur Aufbereitung und Verteilung von
+Wärme, Kälte und Warmwasser verfügt werden.
 3
 
-Sofern die Gemeinden in ihren rechtsetzenden Erlassen nichts anderes geregelt haben,
-ist die zuständige Stelle der Gemeinde der Gemeinderat. *
+Die Gemeinde überprüft auf Antrag von Energiebezügerinnen und -bezügern die Zumutbarkeit einer Erhöhung der Energiebezugspreise von privaten thermischen Netzen,
+sofern die betreffende Energiebezügerin oder der betreffende Energiebezüger zum Anschluss an das thermische Netz verpflichtet wurde.
+4
 
-3 Energiesparmassnahmen
-§ 9
+Die Gemeinde kann die Rahmenbedingungen zum Bau und Betrieb eines privaten thermischen Netzes in einer Konzession regeln. Diese kann ohne Ausschreibung erteilt werden.
+5
 
-Wärmeisolation von Gebäuden, Ausnützung der Energie
-Die Mindestanforderungen an die Wärmeisolation von Gebäuden und die Ausnützung
-der Energie in Gesamtüberbauungen und Einzelbauten richten sich nach dem Planungsund Baugesetz2.
-1
+Für thermische Netze finden die Bestimmungen des Baubewilligungsverfahrens nach
+dem Planungs- und Baugesetz vom 7. März 19892 Anwendung. Der Regierungsrat kann
+für Durchleitungsrechte das Enteignungsrecht erteilen.
 
-§ 10
+§ 7
 
-Erstellen einer Grobanalyse
-Alle vor 1982 erstellten, nicht ausschliesslich mit erneuerbarer Energie beheizten Gebäude sind innert acht Jahren nach Inkrafttreten dieses Gesetzes bezüglich des Energieverbrauchs einer Grobanalyse zu unterziehen.
-1
-
-2
-
-Die Grobanalyse umfasst die Ermittlung der Energiekennzahl und der installierten
-spezifischen Heizleistung.
-3
-
-Der Kanton kann den Eigentümern finanzielle Beiträge an die Erstellung der Grobanalysen leisten, sofern die Gebäude tatsächlich saniert werden.
-
-§ 11
-
-Heizungs-, Kühl- und Warmwasserbereitungsanlagen
-Heizungen, Kühlanlagen und Anlagen zur Warmwasserbereitung sind so auszulegen,
-zu betreiben und zu unterhalten, dass Energieverbrauch und Umweltbelastung möglichst
-gering bleiben.
+Gemeinsame Heiz- und Kühlanlagen
+Bei Überbauungen mit mehr als 3000 m² Energiebezugsfläche kann die Gemeinde verlangen, dass eine gemeinsame Heiz- oder Kühlanlage erstellt wird.
 1
 
 2
 
-Der Regierungsrat erlässt weitere Vorschriften, insbesondere über Auslegung, Dimensionierung, Wirkungsgrad, Steuerung, Unterhalt und Betrieb der Anlagen.
-3
-
-Die Vorschriften gelten für Neuanlagen und, soweit technisch möglich, für bestehende
-Anlagen, die wesentlich geändert oder erneuert werden.
+Können sich die Beteiligten nicht einigen, verteilt die Gemeinde die Kosten nach
+Massgabe des Interesses auf die Beteiligten.
 
 2
 
@@ -179,475 +163,674 @@ SRL Nr. 735
 
 Nr. 773
 
-§ 12
+4 Energienutzung
+4.1 Allgemein
+§ 8
 
-Klima- und Lüftungsanlagen
-Der Einbau von Klima- und Lüftungsanlagen bedarf einer Bewilligung der Gemeinde. *
-1
-
+Ausführungsvorschriften
+Der Regierungsrat erlässt im Rahmen der nachfolgenden Bestimmungen durch Verordnung die zum Vollzug dieses Gesetzes erforderlichen Ausführungsvorschriften, insbesondere über
+a.
+den Gebäudeenergieausweis (§ 10),
+b.
+den Wärme- und Kälteschutz sowie die Anforderungen an gebäudetechnische Anlagen (§ 11),
+c.
+ortsfeste elektrische Widerstandsheizungen (§ 12),
+d.
+erneuerbare Wärme beim Ersatz des Wärmeerzeugers (§ 13),
+e.
+Elektro-Wassererwärmer (§ 14),
+f.
+die Eigenstromerzeugung bei Neubauten (§ 15),
+g.
+elektrische Energie in Gebäuden (§ 16),
+h.
+die verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung (§ 17),
+i.
+die Anforderungen an die Deckung des Wärmebedarfs von Neubauten (§ 18),
+j.
+die Grossverbraucher (§ 19),
+k.
+die Betriebsoptimierung (§ 20),
+l.
+Heizungen im Freien (§ 24).
 2
-
-Die Bewilligung wird nur erteilt, wenn ein Gebäude wegen seines Verwendungszwecks
-oder Standorts auf eine solche Anlage angewiesen und die Anlage mit Einrichtungen zur
-Wärmerückgewinnung versehen ist.
-3
-
-Bestehende Klima- und Lüftungsanlagen sind bei wesentlichen Änderungen oder Erneuerungen mit Einrichtungen zur Wärmerückgewinnung auszustatten.
-4
-
-Der Regierungsrat erlässt Vorschriften über technische Anforderungen an solche Anlagen.
-5
-
-Anlagen mit geringer Leistung werden von der Bewilligungspflicht befreit und benötigen keine Einrichtungen zur Wärmerückgewinnung. Sie sind vor ihrer Ausführung der
-Gemeinde zu melden. *
-
-§ 13
-
-Beheizte Schwimmbäder
-Die Erstellung und der Ersatz von Heizungen in Freiluft- und Hallenbädern bedürfen
-einer Bewilligung der Gemeinde. *
+Er beachtet dabei den Grundsatz, dass der Aufwand für Massnahmen zur sparsamen
+und effizienten Energienutzung unter Berücksichtigung der externen Kosten wirtschaftlich tragbar sein und in einem angemessenen Verhältnis zur erzielbaren Einsparung stehen soll. Zudem berücksichtigt er den Stand der Technik und stimmt seine Festlegungen
+mit anderen Kantonen ab.
 1
-
-2
-
-Heizungen für Freiluftbäder werden nur bewilligt, wenn die Anlagen mit Sonnenenergie oder nicht anders nutzbarer Abwärme beheizt werden.
-3
-
-Heizungen für neue Hallenbäder werden nur bewilligt, wenn die Anlagen mit Einrichtungen zur Nutzung der Abwärme ausgestattet sind.
-4
-
-Bestehende Hallenbäder sind innert fünf Jahren nach Inkrafttreten dieses Gesetzes mit
-Einrichtungen zur Nutzung der Abwärme auszustatten.
-
-§ 14
-
-Heizungen im Freien
-Das Heizen offener baulicher Anlagen, wie Rampen, Passagen, Brücken und dergleichen, bedarf einer Bewilligung der Gemeinde. *
-1
-
-2
-
-Die Bewilligung wird erteilt, wenn der Gesuchsteller nachweist, dass die Sicherheit einer offenen Anlage mit baulichen Massnahmen nicht erreicht und ohne Heizung nicht
-gewährleistet ist. Dabei sind zumutbare Massnahmen für eine sparsame Energieverwendung, wie automatische Regelung und dergleichen, vorzusehen.
-
-§ 15
-
-Beschneiungsanlagen
-Bau und Betrieb von Beschneiungsanlagen bedürfen einer Bewilligung der Gemeinde. *
-1
-
-2
-
-... *
 
 3
 
-... *
+Der Regierungsrat kann für Energienutzungen, die wesentlich gegen die Ziele und
+Grundsätze dieses Gesetzes verstossen, Vorschriften erlassen, in welchen er bestimmte
+Energienutzungen nötigenfalls einschränken oder verbieten kann.
+
+§ 9
+
+Nutzungsplanung
+Die Gemeinden können für bestimmte, in der Nutzungsplanung bezeichnete Gebiete
+strengere Vorschriften als diejenigen dieses Gesetzes erlassen.
+1
 
 Nr. 773
 
 5
 
-§ 16 *
+4.2 Gebäude
+§ 10
 
-Verbrauchsabhängige Wärmekostenverteilung
-Der Regierungsrat erlässt für zentral beheizte Neubauten mit mehr als sechs Wärmebezügern Vorschriften für den Einbau von Einrichtungen zur Ermittlung und Regulierung
-des Wärmeverbrauchs für Heizung und Warmwasser der einzelnen Bezüger.
+Gebäudeenergieausweis
+Für Neubauten ist ein Gebäudeenergieausweis (Gebäudeenergieausweis der Kantone;
+GEAK), der die Energieeffizienz eines Gebäudes angibt, zu erstellen. Der Regierungsrat
+legt in der Verordnung die GEAK-pflichtigen Gebäudekategorien fest.
 1
 
 2
 
-Die Wärmekosten sind zu einem angemessenen Teil nach dem tatsächlichen Verbrauch
-der einzelnen Bezüger abzurechnen.
-
-§ 17
-
-Abwärmenutzung
-Beim Bau oder bei der Erneuerung von Anlagen in Industrie-, Gewerbe- und Dienstleistungsbetrieben sind die nach dem Stand der Technik möglichen Einrichtungen zur
-Rückgewinnung von Abwärme, soweit sie nutzbar ist, zu installieren.
-1
-
-2
-
-Eine dezentrale Nutzung der Abwärme ist anzustreben.
-
-§ 18
-
-Pflicht zur Abnahme dezentral erzeugter Energie
-Die Elektrizitätsverteilwerke sind zur Abnahme von überschüssiger, dezentral erzeugter Elektrizität, insbesondere solcher aus Kleinwasserkraftwerken oder andern Anlagen,
-verpflichtet.
-1
-
-2
-
-Die Elektrizitätsverteilwerke vergüten dem Erzeuger die gelieferte Energie. Die Vergütung richtet sich nach dem Preis für qualitativ gleichwertige elektrische Energie, die
-das Werk anderweitig aus neueren einheimischen Anlagen beschaffen müsste.
+Wer Finanzhilfen für Sanierungsmassnahmen an der Gebäudehülle beantragt, hat ab einem vom Regierungsrat in der Verordnung festzulegenden Betrag einen Gebäudeenergieausweis mit Beratungsbericht (GEAK Plus) beizubringen. Andere Förderbeiträge
+können ebenfalls an das Vorliegen eines GEAK Plus geknüpft werden. Die Verordnung
+regelt die Einzelheiten.
 3
 
-Um die Betriebssicherheit der elektrischen Versorgungsnetze zu gewährleisten, hat der
-Eigentümer der Energieerzeugungsanlage die Vorschriften des Bundes und der Elektrizitätsverteilwerke einzuhalten.
+Der Gebäudeenergieausweis ist von den Gebäudeeigentümerinnen und -eigentümern
+auf eigene Kosten von einer anerkannten Fachperson erstellen zu lassen.
+4
 
-§ 19
+Die Gebäudeenergieausweise werden in einem öffentlich einsehbaren Register erfasst.
+Das Register soll von Dritten geführt werden.
 
-Öffentliche Gebäude
-Neubauten und grössere Renovationen von Gebäuden des Kantons und der Gemeinden
-sind so auszulegen, dass eine sparsame und rationelle Energieverwendung gewährleistet
-ist. Dabei sind nach Möglichkeit erneuerbare Energien zu verwenden.
+§ 11
+
+Minimalanforderungen an die Energienutzung
+Gebäude und gebäudetechnische Anlagen sind so zu erstellen, zu betreiben und zu unterhalten, dass möglichst wenig Energie verloren geht. Der winterliche und der sommerliche Wärmeschutz, die gebäudetechnischen Anlagen und die Nutzung der Elektrizität in
+Gebäuden haben dem Stand der Technik zu entsprechen.
 1
 
 2
 
-Kanton und Gemeinden erlassen Weisungen über die Raumtemperaturen in ihren öffentlichen Gebäuden. *
+Die Minimalanforderungen an Gebäude und gebäudetechnische Anlagen gemäss Absatz 1 gelten unter Vorbehalt abweichender Regelungen für
+a.
+Neubauten,
+b.
+die Änderung bestehender Bauten, wenn die voraussichtlichen Baukosten 30 Prozent des Gebäudeversicherungswertes überschreiten,
+c.
+die von einem Umbau oder einer Umnutzung betroffenen Bauteile,
+d.
+Neuinstallation, Ersatz oder Änderung gebäudetechnischer Anlagen zur Aufbereitung und Verteilung von Wärme, Kälte, Warmwasser und Raumluft, auch wenn
+diese Massnahmen baurechtlich nicht bewilligungspflichtig sind.
+3
+Die zuständige Dienststelle kann die Minimalanforderungen in den Fällen gemäss Absatz 2b, c und d reduzieren, wenn gewichtige öffentliche Interessen dies gebieten. Sie
+kann für Vorhaben, die für die Energienutzung von geringer Bedeutung sind, Erleichterungen oder die Befreiung von der Einhaltung der Minimalanforderungen vorsehen.
+4
 
-§ 20 *
-
-Ausnahmen
-Die zuständigen Dienststellen können Ausnahmen zulassen, wenn die Einhaltung der
-Vorschriften dieses Gesetzes zu einer unzumutbaren Härte, einem unverhältnismässigen
-Erschwernis oder einem sinnwidrigen Ergebnis führt.
-1
+Für Erleichterungen und Befreiungen von den Anforderungen an den sommerlichen
+und winterlichen Wärmeschutz sind die Gemeinden zuständig.
 
 6
 
 Nr. 773
 
-4 Förderungsmassnahmen
-§ 21
+§ 12
 
-Information, Beratung, Aus- und Weiterbildung
-Der Kanton fördert in Zusammenarbeit mit den Einwohnergemeinden und Fachverbänden die Information, Beratung und Ausbildung über eine sparsame und umweltschonende Energienutzung und die berufliche Weiterbildung von Fachleuten auf dem Gebiet des
-Energiewesens.
-1
-
+Ortsfeste elektrische Widerstandsheizungen
+Verboten ist
+a.
+die Neuinstallation von ortsfesten elektrischen Widerstandsheizungen zur Gebäudebeheizung,
+b.
+der Ersatz von ortsfesten elektrischen Widerstandsheizungen mit Wasserverteilsystem durch ortsfeste elektrische Widerstandsheizungen.
 2
-
-Der Regierungsrat kann zu diesem Zweck, soweit nötig, neutrale Auskunftsstellen für
-Energiefragen unterstützen.
-
-§ 22 *
-
-…
-
-§ 23
-
-Gebührenreduktion
-Private, kleine und umweltschonende Energieerzeugungsanlagen, die dem eigenen
-Betrieb dienen, können auf Gesuch hin ganz oder teilweise von den Konzessionsgebühren und weiteren Abgaben befreit werden.
+Ortsfeste elektrische Widerstandsheizungen dürfen nicht als Zusatzheizung eingesetzt
+werden. Als Notheizungen sind sie in begrenztem Umfang zulässig.
 1
 
-§ 24 *
-
-Energieforschung, Energienutzung
-Der Kanton fördert im Rahmen der verfügbaren Mittel in Zusammenarbeit mit den
-Fachverbänden und der Fachhochschule Zentralschweiz die angewandte Energieforschung.
-1
-
-2
-
-Neben der Erstellung von Pilot- und Demonstrationsanlagen kann er dabei insbesondere Massnahmen zur sparsamen und rationellen Energienutzung sowie zur Nutzung von
-erneuerbaren Energien und Abwärme finanziell unterstützen.
 3
 
-... *
-
+Bestehende ortsfeste elektrische Widerstandsheizungen mit Wasserverteilsystem sind
+innerhalb von 15 Jahren nach Inkrafttreten dieses Gesetzes durch Anlagen zu ersetzen,
+die den Anforderungen dieses Gesetzes entsprechen.
 4
 
-Ausgaben für Massnahmen gemäss Absatz 2 setzen in der Regel die Gewährung finanzieller Mittel durch den Bund voraus.
+Der Regierungsrat kann Ausnahmen von den Absätzen 1 und 3 vorsehen.
 
-5 Schlussbestimmungen
-§ 25
+§ 13
 
-Strafbestimmungen
-Wer vorsätzlich oder fahrlässig die Vorschriften der §§ 10 Absatz 1, 12 Absätze 1, 3
-und 5, 13 Absätze 1 und 4, 14 Absatz 1, 15 Absatz 1, 16 Absatz 2, 17 Absatz 1 und 18
-Absatz 3 dieses Gesetzes und die entsprechenden Vollzugsvorschriften übertritt, wird
-mit Busse bis zu 20 000 Franken bestraft. *
+Erneuerbare Wärme beim Ersatz des Wärmeerzeugers
+Beim Ersatz des Wärmeerzeugers in bestehenden Bauten mit Wohnnutzung hat die
+Bauherrschaft eigenverantwortlich die Umstellung auf erneuerbare Energien zu prüfen.
+Dabei darf der Anteil an nichterneuerbarer Energie 90 Prozent des massgeblichen Bedarfs nicht überschreiten.
 1
 
 2
 
-Anstiftung und Gehilfenschaft sind strafbar.
+Der Ersatz eines Wärmeerzeugers ist zulässig, wenn
+a.
+die fachgerechte Umsetzung einer Standardlösung gewährleistet ist oder
+b.
+die Zertifizierung des Gebäudes nach Minergie-Standard ausgewiesen ist oder
+c.
+gemäss GEAK die Klasse D bei der Gesamtenergieeffizienz erreicht ist oder
+d.
+die Bauherrschaft beim Einsatz von leitungsgebundenem Gas nachweist, dass sie
+über die gesamte Lebensdauer des Wärmeerzeugers mindestens 20 Prozent Biogas
+einsetzt, das in Anlagen im Kanton Luzern oder in angrenzenden Kantonen erzeugt und von diesen ins Gasnetz eingespeist wird.
+3
+Der Ersatz eines Wärmeerzeugers ist meldepflichtig.
+4
+
+Die Verordnung regelt die Berechnungsweise, die Standardlösungen, die Bedingungen
+für den Einsatz von Biogas sowie die Befreiungen.
+
+§ 14
+
+Elektro-Wassererwärmer
+Der Neueinbau oder Ersatz eines Elektro-Wassererwärmers ist in Wohnbauten nur erlaubt, wenn das Warmwasser
+a.
+während der Heizperiode mit dem Wärmeerzeuger für die Raumheizung erwärmt
+oder vorgewärmt wird oder
+b.
+zu mindestens 50 Prozent mittels erneuerbarer Energie oder Abwärme erwärmt
+wird.
+2
+Für den Ersatz von dezentralen Elektro-Wassererwärmern sind die Voraussetzungen
+von Absatz 1 nicht zu erfüllen.
+1
 
 Nr. 773
 
 7
 
-§ 26
-
-Herstellung des rechtmässigen Zustandes
-Unabhängig von einer allfälligen Strafverfolgung hat die zuständige Instanz nach den
-Vorschriften des Verwaltungsrechtspflegegesetzes 3 für die Herstellung des rechtmässigen Zustandes zu sorgen.
-1
-
-§ 27 *
-
-Rechtsmittel
-Alle in Anwendung dieses Gesetzes erlassenen Entscheide und Beschlüsse können innert 20 Tagen mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht 4 angefochten
-werden.
-1
-
-§ 28
-
-Inkrafttreten
-Dieses Gesetz tritt am 1. Januar 1990 in Kraft. Es unterliegt dem fakultativen Referendum5.
-1
-
 3
+
+Bestehende zentrale Elektro-Wassererwärmer, die ausschliesslich direkt elektrisch beheizt werden, sind bei Wohnnutzungen innerhalb von 15 Jahren nach Inkrafttreten dieses
+Gesetzes durch Anlagen so zu ersetzen oder durch andere Einrichtungen so zu ergänzen,
+dass sie den Anforderungen dieses Gesetzes entsprechen.
 4
+
+Der Ersatz eines zentralen Elektro-Wassererwärmers ist meldepflichtig.
 
 5
 
-SRL Nr. 40
-Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
-2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
-Dieses Gesetz wurde am 18. März 1989 im Kantonsblatt veröffentlicht (K 1989 517). Die Referendumsfrist lief am 17. Mai 1989 unbenützt ab.
+Die Verordnung kann Befreiungen vorsehen.
+
+§ 15
+
+Eigenstromerzeugung bei Neubauten
+Für Neubauten, die beheizt, belüftet, gekühlt oder befeuchtet werden, ist ein Teil der
+benötigten Elektrizität auf dem, am oder im Neubau selbst zu erzeugen, oder deren
+Eigentümerinnen und Eigentümer haben eine Ersatzabgabe zu leisten.
+1
+
+2
+
+Die Verordnung regelt die Art und den Umfang der Eigenstromerzeugung sowie die
+Befreiungen. Zu berücksichtigen ist dabei die Energiebezugsfläche als Berechnungsgrundlage für die selbst zu erzeugende Elektrizität.
+3
+
+Die Ersatzabgabe berechnet sich aus der Differenz der minimal zu installierenden Leistung zur effektiv installierten Leistung und beträgt pro kW nicht realisierte Leistung maximal 1000 Franken. Der Regierungsrat legt die weiteren Modalitäten und die Höhe der
+Ersatzabgabe in der Verordnung fest.
+4
+
+Die Gemeinden erheben die Ersatzabgabe und verwenden sie zweckgebunden zur Förderung der nachhaltigen und effizienten Energienutzung und der erneuerbaren Energien.
+
+§ 16
+
+Elektrische Energie in Gebäuden
+Gebäude und Anlagen sowie damit zusammenhängende Ausstattungen und Ausrüstungen sind so zu planen und auszuführen, dass die Elektrizität sparsam und rationell genutzt wird.
+1
+
+§ 17
+
+Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
+Neue Gebäude mit zentraler Wärmeversorgung für fünf oder mehr Nutzeinheiten sind
+mit den nötigen Geräten zur Erfassung des individuellen Wärmeverbrauchs für Warmwasser auszurüsten.
+1
+
+2
+
+Neue Gebäude, welche die Wärme von einer zentralen Wärmeversorgung für eine Gebäudegruppe beziehen, sind mit den nötigen Geräten zur Erfassung des Wärmeverbrauchs für die Heizung pro Gebäude auszurüsten.
+3
+
+Bestehende Gebäude mit zentraler Wärmeversorgung für fünf oder mehr Nutzeinheiten
+sind bei einer Gesamterneuerung des Heizungs- und/oder des Warmwasserverteilsystems mit den nötigen Geräten zur Erfassung des individuellen Wärmeverbrauchs auszurüsten.
 
 8
 
 Nr. 773
 
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-§ 1a
-§5
-§6
-§7
-§ 8 Abs. 1
-§ 8 Abs. 3
-§ 12 Abs. 1
-§ 12 Abs. 5
-§ 13 Abs. 1
-§ 14 Abs. 1
-§ 15 Abs. 1
-§ 15 Abs. 2
-§ 15 Abs. 3
-§ 16
-§ 19 Abs. 2
+4
+
+Bestehende Gebäudegruppen mit zentraler Wärmeversorgung sind mit den nötigen Geräten zur Erfassung des Wärmeverbrauchs für die Heizung pro Gebäude auszurüsten,
+wenn an einem oder mehreren Gebäuden die Gebäudehülle zu über 75 Prozent saniert
+wird.
+
+§ 18
+
+Anforderungen an die Deckung des Wärmebedarfs von Neubauten
+Neubauten und Erweiterungen von bestehenden Gebäuden (Aufstockungen, Anbauten
+u.a.) müssen so gebaut und ausgerüstet werden, dass ihr Bedarf für Heizung, Warmwasser, Lüftung und Klimatisierung nahe bei null liegt.
+1
+
+2
+
+Die Verordnung regelt Art und Umfang der Anforderungen an den Energieeinsatz. Zu
+berücksichtigen sind dabei insbesondere die Wirtschaftlichkeit sowie besondere Verhältnisse wie Klima, Verschattung oder Quartiersituation.
+
+4.3 Verbrauchsoptimierung
+§ 19
+
+Grossverbraucher
+Grossverbraucher mit einem jährlichen Wärmeverbrauch von mehr als 5 GWh oder einem jährlichen Elektrizitätsverbrauch von mehr als 0,5 GWh können durch die zuständige Dienststelle verpflichtet werden, ihren Energieverbrauch zu analysieren und zumutbare Massnahmen zur Verbrauchsoptimierung zu ergreifen.
+1
+
+2
+
+Für Grossverbraucher, die sich verpflichten, allein oder in einer Gruppe von der zuständigen Dienststelle vorgegebene Ziele für die Entwicklung des Energieverbrauchs einzuhalten, kann von den Anforderungen gemäss Absatz 1 abgesehen werden. Überdies kann
+die zuständige Dienststelle sie von der Einhaltung näher zu bezeichnender energietechnischer Vorschriften entbinden.
+3
+
+Der Regierungsrat regelt das Nähere in der Verordnung.
+
 § 20
-§ 22
-§ 24
-§ 24 Abs. 3
-§ 25 Abs. 1
-§ 27
 
-Beschlussdatum
-07.03.1989
-03.03.2008
-19.01.2004
-19.01.2004
-19.01.2004
-19.01.2004
-19.03.2007
-19.03.2007
-19.03.2007
-19.03.2007
-19.03.2007
-19.03.2007
-08.05.2000
-08.05.2000
-08.05.2000
-19.01.2004
-19.01.2004
-22.11.1999
-22.11.1999
-14.06.2004
-11.09.2006
-19.01.2004
+Betriebsoptimierung
+In Nichtwohnbauten ist innerhalb dreier Jahre nach Inbetriebsetzung und danach periodisch eine Betriebsoptimierung für die Heizungs-, Lüftungs-, Klima-, Kälte-, Sanitär-,
+Elektro- und Gebäudeautomationsanlagen vorzunehmen. Ausgenommen sind Bauten
+und Anlagen von Grossverbrauchern, die mit der zuständigen Behörde eine Vereinbarung im Sinn von § 19 abgeschlossen haben.
+1
 
-Inkrafttreten
-01.01.1990
-01.01.2009
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.08.2000
-01.08.2000
-01.08.2000
-01.04.2004
-01.04.2004
-01.01.2001
-01.01.2001
-01.01.2005
-01.01.2007
-01.04.2004
+2
 
-Änderung
-Erstfassung
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
+Die Vornahme der Betriebsoptimierungen liegt in der Eigenverantwortung des Eigentümers. Die Kontrolle durch die Behörden kann stichprobenweise erfolgen.
+3
 
-Fundstelle G
-K 1989 517 | G 1989 220
-G 2008 245
-G 2004 137
-G 2004 137
-G 2004 137
-G 2004 137
-G 2007 108
-G 2007 108
-G 2007 108
-G 2007 108
-G 2007 108
-G 2007 108
-G 2000 268
-G 2000 268
-G 2000 268
-G 2004 137
-G 2004 137
-G 2000 1
-G 2000 1
-G 2004 367
-G 2006 277
-G 2004 137
+Die Verordnung regelt weitere Ausnahmen und die Anforderungen an die Betriebsoptimierung.
 
 Nr. 773
 
 9
 
-Änderungstabelle - nach Beschlussdatum
-Beschlussdatum
-07.03.1989
-22.11.1999
-22.11.1999
-08.05.2000
-08.05.2000
-08.05.2000
-19.01.2004
-19.01.2004
-19.01.2004
-19.01.2004
-19.01.2004
-19.01.2004
-19.01.2004
-14.06.2004
-11.09.2006
-19.03.2007
-19.03.2007
-19.03.2007
-19.03.2007
-19.03.2007
-19.03.2007
-03.03.2008
+4.4 Weitere Vorschriften
+§ 21
 
-Inkrafttreten
-01.01.1990
-01.01.2001
-01.01.2001
-01.08.2000
-01.08.2000
-01.08.2000
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.01.2005
-01.01.2007
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2009
+Wärmenutzung bei Elektrizitätserzeugungsanlagen
+Die Erstellung von Elektrizitätserzeugungsanlagen mit fossilen Brennstoffen wird bewilligt, wenn die im Betrieb entstehende Wärme fachgerecht und vollständig genutzt
+wird. Ausgenommen sind Anlagen, die keine Verbindung zum öffentlichen Elektrizitätsverteilnetz haben.
+1
 
+2
+
+Die Erstellung von Elektrizitätserzeugungsanlagen mit erneuerbaren gasförmigen
+Brennstoffen wird bewilligt, wenn die im Betrieb entstehende Wärme fachgerecht und
+weitgehend genutzt wird. Diese Anforderung gilt nicht, wenn nur ein beschränkter Anteil nichtlandwirtschaftliche Co-Substrate verwertet wird sowie keine Verbindung zum
+öffentlichen Gasverteilnetz besteht und diese mit verhältnismässigem Aufwand auch
+nicht hergestellt werden kann.
+3
+
+Die Erstellung von Elektrizitätserzeugungsanlagen mit erneuerbaren festen oder flüssigen Brennstoffen wird bewilligt, wenn die im Betrieb entstehende Wärme fachgerecht
+und weitgehend genutzt wird.
+4
+
+Die Erstellung von Elektrizitätserzeugungsanlagen zur Notstromerzeugung sowie deren Betrieb für Probeläufe von höchstens 50 Stunden pro Jahr ist ohne Nutzung der im
+Betrieb entstehenden Wärme zulässig.
+
+§ 22
+
+Wärmekraftkopplung und Abwärmenutzung
+Neue Wärmeerzeugungsanlagen, die mit fossiler Energie betrieben werden, sind grundsätzlich als Wärmekraftkopplungsanlagen auszugestalten. Der Regierungsrat legt fest,
+welche Wärmeerzeugungsanlagen von dieser Bestimmung ausgenommen sind.
+1
+
+2
+
+Beim Bau oder bei der Erneuerung von Anlagen in Industrie-, Gewerbe- und Dienstleistungsbetrieben sind Einrichtungen zur Rückgewinnung der Abwärme zu installieren,
+soweit dies technisch und betrieblich möglich und wirtschaftlich tragbar ist.
+3
+
+Im Betrieb nicht benötigte Abwärme ist nach Möglichkeit an Dritte abzugeben.
+
+§ 23
+
+Pflicht zur Abnahme dezentral erzeugter Energie
+Die Elektrizitätsverteilwerke sind zur Abnahme von überschüssiger, dezentral erzeugter Elektrizität verpflichtet.
+1
+
+2
+
+Sie vergüten dem Erzeuger die gelieferte Energie nach den Vorschriften des Bundesrechts.
+3
+
+Um die Betriebssicherheit der elektrischen Versorgungsnetze zu gewährleisten, hat der
+Eigentümer oder die Eigentümerin der Energieerzeugungsanlage die Vorschriften des
+Bundes und der Elektrizitätsverteilwerke einzuhalten.
+
+10
+
+Nr. 773
+
+§ 24
+1
+
+Heizungen im Freien
+Heizungen im Freien sind nicht erlaubt.
+
+2
+
+Ausnahmen für den Bau neuer sowie für den Ersatz und die Änderung bestehender
+Heizungen im Freien können bewilligt werden, wenn
+a.
+die Sicherheit von Personen, Tieren und Sachen oder der Schutz von technischen
+Einrichtungen den Betrieb einer Heizung im Freien erfordert,
+b.
+bauliche Massnahmen (z.B. Überdachungen) und betriebliche Massnahmen (z.B.
+Schneeräumungen) nicht ausführbar oder unverhältnismässig sind und
+c.
+die Heizung im Freien mit einer temperatur- und feuchteabhängigen Regelung
+ausgerüstet ist.
+3
+Der Regierungsrat kann weitere Ausnahmen vorsehen.
+
+§ 25
+
+Beheizte Freiluftbäder
+Der Bau neuer und die Sanierung bestehender beheizter Freiluftbäder sowie der Ersatz
+und die wesentliche Änderung der technischen Einrichtungen zu deren Beheizung sind
+nur zulässig, wenn sie ausschliesslich mit erneuerbaren Energien oder mit nicht anderweitig nutzbarer Abwärme betrieben werden.
+1
+
+2
+
+Wärmepumpen dürfen zur Beheizung von Freiluftbädern eingesetzt werden, wenn eine
+Abdeckung der Wasserfläche gegen Wärmeverluste vorhanden ist.
+3
+
+Sanierung, Ersatz und wesentliche Änderungen von technischen Einrichtungen zur Beheizung von Freiluftbädern sind meldepflichtig.
+
+§ 26
+
+Vorbild öffentliche Hand
+Für Bauten von Kanton und Gemeinden werden die Minimalanforderungen an die
+Energienutzung erhöht. Der Regierungsrat legt einen Standard und die Ausnahmen fest.
+1
+
+2
+
+Die Wärmeversorgung wird bis 2050 zu 100 Prozent ohne fossile Brennstoffe realisiert. Der Stromverbrauch wird bis 2030 gegenüber dem Niveau von 1990 um 20 Prozent gesenkt oder mit neu zugebauten erneuerbaren Energien gedeckt.
+
+5 Förderung
+§ 27
+
+Grundsätze
+Kanton und Gemeinden können im Rahmen der verfügbaren Mittel die effiziente, sparsame, wirtschaftliche und umweltverträgliche Energieversorgung und -nutzung fördern.
+1
+
+2
+
+Der Kanton kann Finanzhilfen gewähren für Abklärungen und Massnahmen betreffend
+a.
+rationelle Energienutzung,
+b.
+Nutzung von erneuerbaren Energien und von Abwärme,
+
+Nr. 773
+
+11
+
+c.
+Forschung und Entwicklung sowie Pilot- und Demonstrationsanlagen,
+d.
+Aus- und Weiterbildung im Energiebereich, insbesondere von Fachleuten,
+e.
+Information, Beratung und Marketing im Energiebereich.
+3
+Der Regierungsrat regelt das Nähere in der Verordnung.
+
+§ 28
+
+Förderprogramme, Finanzhilfen
+Der Kanton kann selber oder zusammen mit dem Bund und anderen Kantonen oder mit
+Dritten Förderprogramme durchführen.
+1
+
+2
+
+Förderbeiträge sind Finanzhilfen und werden nach Massgabe des Staatsbeitragsgesetzes vom 17. September 19963 ausgerichtet, soweit § 35 Absatz 1 nichts anderes regelt.
+3
+
+Der Regierungsrat regelt das Nähere in der Verordnung.
+
+§ 29
+
+Information, Beratung, Aus- und Weiterbildung
+Der Kanton fördert und unterstützt in Zusammenarbeit mit dem Bund, den Gemeinden
+und Fachverbänden die Information, die Aus- und Weiterbildung sowie die Beratung in
+Energiefragen.
+1
+
+2
+
+Er bietet eine neutrale Energieberatung an oder kann Beratungsangebote Dritter unterstützen.
+
+6 Zuständigkeiten, Vollzug und Rechtspflege
+§ 30
+1
+
+Kantonale Stellen
+Der Regierungsrat erlässt die erforderlichen Ausführungsvorschriften.
+
+2
+
+Das Bau-, Umwelt- und Wirtschaftsdepartement führt die Aufsicht über den Vollzug
+der Energiegesetzgebung und die Tätigkeit der damit beauftragten Stellen. Es kann
+Richtlinien erlassen und solche des Bundes oder von Fachgremien, die den Zielsetzungen des Gesetzes entsprechen, für verbindlich erklären.
+3
+
+Die vom Regierungsrat in der Verordnung als zuständig bezeichnete Dienststelle
+a.
+bearbeitet energiewirtschaftliche und energietechnische Fragen innerhalb der
+kantonalen Verwaltung,
+b.
+koordiniert die Tätigkeiten des Kantons im Bereich der Energie, insbesondere die
+Durchführung von Förderprogrammen (§ 28) sowie die Information, Beratung
+und Aus- und Weiterbildung (§ 29),
+c.
+ist Kontaktstelle für die für die Energie zuständigen Behörden des Bundes, der
+Kantone und der Gemeinden sowie für die Privaten,
+
+3
+
+SRL Nr. 601
+
+12
+
+Nr. 773
+
+d.
+
+vollzieht die Regelungen zum GEAK Plus (§ 10 Abs. 2), zum GEAK-Register
+(§ 10 Abs. 4), zu den ortsfesten elektrischen Widerstandsheizungen (§ 12), zu den
+Elektro-Wassererwärmern (§ 14 Abs. 3), zu den Grossverbrauchern (§ 19), zur
+Betriebsoptimierung (§ 20), zur Wärmenutzung bei Elektrizitätserzeugungsanlagen (§ 21), zur Wärmekraftkopplung und Abwärmenutzung (§ 22), zur Pflicht zur
+Abnahme dezentral erzeugter Energie (§ 23) sowie zu den Heizungen im Freien
+(§ 24),
+bewilligt thermische Elektrizitätserzeugungsanlagen (§ 21),
+reduziert die Anforderungen an die Energienutzung und kann Erleichterungen sowie die Befreiung von der Einhaltung der Minimalanforderungen vorsehen (§ 11
+Abs. 3),
+bewilligt Ausnahmen von den Vorschriften dieses Gesetzes, wenn deren Einhaltung zu einer unzumutbaren Härte, einer unverhältnismässigen Erschwernis oder
+einem sinnwidrigen Ergebnis führt.
+
+e.
+f.
+g.
+
+§ 31
+
+Gemeinden
+Soweit nicht eine kantonale Behörde damit beauftragt ist, sind die Gemeinden für den
+Vollzug des Energiegesetzes zuständig.
+1
+
+2
+
+Die Gemeinden vollziehen im Baubewilligungsverfahren insbesondere die Bestimmungen
+a.
+zum Gebäudeenergieausweis bei Neubauten (§ 10 Abs. 1),
+b.
+zu den Minimalanforderungen an die Energienutzung, einschliesslich Erleichterungen und Befreiungen von den Anforderungen an den sommerlichen und winterlichen Wärmeschutz (§ 11 Abs. 1, 2 und 4),
+c.
+zur Eigenstromerzeugung bei Neubauten (§ 15),
+d.
+zur elektrischen Energie in Gebäuden (§ 16),
+e.
+zur verbrauchsabhängigen Heiz- und Warmwasserkostenabrechnung (§ 17),
+f.
+zu den Anforderungen an die Deckung des Wärmebedarfs von Neubauten (§ 18),
+g.
+zu den beheizten Freiluftbädern (§ 25 Abs. 1 und 2).
+3
+Die Gemeinden vollziehen im Rahmen einer Meldepflicht die Bestimmungen
+a.
+zur erneuerbaren Wärme beim Ersatz des Wärmeerzeugers (§ 13 Abs. 3),
+b.
+zum Ersatz zentraler Elektro-Wassererwärmer (§ 14 Abs. 4),
+c.
+zur Beheizung von Freiluftbädern (§ 25 Abs. 3).
+4
+Sofern die Gemeinde in ihren rechtsetzenden Erlassen nichts anderes geregelt hat, ist
+die zuständige Behörde der Gemeinde der Gemeinderat.
+
+§ 32
+
+Vollzugskontrolle
+Die zuständige Behörde kontrolliert nach den Vorgaben des Regierungsrates, ob die
+Anforderungen dieses Gesetzes erfüllt und ob die in den Nachweisen beschriebenen
+Massnahmen realisiert werden.
+1
+
+Nr. 773
+
+13
+
+2
+
+Der Regierungsrat legt in der Verordnung fest, für welche energierelevanten Massnahmen der zuständigen Behörde
+a.
+ein Projektnachweis einzureichen ist, mit dem belegt wird, dass die energierelevanten Vorschriften von Bund und Kanton eingehalten werden,
+b.
+nach Abschluss der Arbeiten eine Ausführungsbestätigung vorgelegt werden muss,
+die belegt, dass gemäss bewilligtem Projektnachweis gebaut wurde.
+3
+Die zuständige Behörde kann Private und private Organisationen zum Vollzug beiziehen und diesen namentlich Prüf-, Kontroll- und Überwachungsaufgaben übertragen.
+4
+
+Der Regierungsrat kann, gegebenenfalls zusammen mit anderen Kantonen, ein System
+der privaten Kontrolle einrichten, mit dem Dritte ermächtigt werden, mit ihren Unterschriften auf Nachweisen oder durch Berichte zu bestätigen, dass die massgebenden Bestimmungen in Projekten oder bei deren Ausführung eingehalten wurden. Die zuständige
+Behörde publiziert periodisch die Namen und Adressen der zum Vollzug beigezogenen
+Dritten.
+5
+
+Im Anwendungsfall der Absätze 3 und 4 erteilt die zuständige Behörde den zum
+Vollzug beigezogenen Dritten Leistungsaufträge und überprüft periodisch deren Tätigkeit. Die Gemeinden gewähren der zuständigen kantonalen Behörde Akteneinsicht.
+
+§ 33
+
+Auskunfts- und Mitwirkungspflicht, Energiestatistik
+Jedermann ist verpflichtet, den Behörden die für den Vollzug erforderlichen Auskünfte
+unentgeltlich zu erteilen, nötigenfalls Abklärungen durchzuführen oder zu dulden.
+1
+
+2
+
+Die Behörden dürfen zur Ausübung ihrer Funktion Liegenschaften betreten und die zu
+kontrollierenden Gebäude und gebäudetechnischen Anlagen prüfen.
+3
+
+Als Grundlage für die Energieplanung und die energiepolitische Berichterstattung führt
+der Kanton eine Energiestatistik und stellt sie den Gemeinden zur Verfügung.
+4
+
+Die Baubewilligungsbehörden erfassen die ihnen mitgeteilten energetisch relevanten
+Daten des Gebäudebestandes auf ihrem Gebiet und leiten die erfassten Daten laufend der
+zuständigen kantonalen Behörde weiter.
+
+§ 34
+
+Strafbestimmungen
+Widerhandlungen gegen die §§ 12 (Verbot von ortsfesten elektrischen Widerstandsheizungen), 24 Absatz 1 (Verbot von Heizungen im Freien) und 33 Absätze 1 und 2 (Auskunfts- und Mitwirkungspflicht) dieses Gesetzes, gegen seine Ausführungsbestimmungen, welche Strafandrohungen vorsehen, und die gestützt darauf erlassenen Verfügungen
+werden nach den Strafbestimmungen des Planungs- und Baugesetzes vom 7. März
+19894 verfolgt.
+1
+
+4
+
+SRL Nr. 735
+
+14
+
+Nr. 773
+
+§ 35
+
+Rechtsmittel
+Gegen Entscheide über Finanzhilfen ist die Einsprache im Sinn des Gesetzes über die
+Verwaltungsrechtspflege vom 3. Juli 19725 und gegen Einspracheentscheide die Verwaltungsgerichtsbeschwerde an das Kantonsgericht zulässig. Mit der Verwaltungsgerichtsbeschwerde können folgende Mängel des angefochtenen Entscheides und des Verfahrens
+gerügt werden:
+a.
+unrichtige oder unvollständige Feststellung des rechtserheblichen Sachverhalts,
+b.
+unrichtige Rechtsanwendung, einschliesslich Überschreitung und Missbrauch des
+Ermessens.
+2
+Alle anderen in Anwendung dieses Gesetzes erlassenen Entscheide und Beschlüsse
+können innert 30 Tagen mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht angefochten werden.
+1
+
+§ 36
+
+Verwaltungsgebühren
+Kanton und Gemeinden erheben für die Erfüllung ihrer Aufgaben nach diesem Gesetz
+Gebühren. Sie können insbesondere auch in den Fällen, in denen diese nicht durch Entscheid zu erledigen sind, Gebühren verlangen.
+1
+
+5
+
+SRL Nr. 40
+
+Nr. 773
+
+15
+
+Änderungstabelle - nach Paragraf
 Element
 Erlass
-§ 22
-§ 24
-§ 15 Abs. 2
-§ 15 Abs. 3
-§ 16
-§5
-§6
-§7
-§ 8 Abs. 1
-§ 19 Abs. 2
-§ 20
-§ 27
-§ 24 Abs. 3
-§ 25 Abs. 1
-§ 8 Abs. 3
-§ 12 Abs. 1
-§ 12 Abs. 5
-§ 13 Abs. 1
-§ 14 Abs. 1
-§ 15 Abs. 1
-§ 1a
+
+Beschlussdatum
+04.12.2017
+
+Inkrafttreten
+01.01.2019
 
 Änderung
 Erstfassung
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
 
 Fundstelle G
-K 1989 517 | G 1989 220
-G 2000 1
-G 2000 1
-G 2000 268
-G 2000 268
-G 2000 268
-G 2004 137
-G 2004 137
-G 2004 137
-G 2004 137
-G 2004 137
-G 2004 137
-G 2004 137
-G 2004 367
-G 2006 277
-G 2007 108
-G 2007 108
-G 2007 108
-G 2007 108
-G 2007 108
-G 2007 108
-G 2008 245
+K 2017 3477 | G 2018055
+
+16
+
+Nr. 773
+
+Änderungstabelle - nach Beschlussdatum
+Beschlussdatum
+04.12.2017
+
+Inkrafttreten
+01.01.2019
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+Fundstelle G
+K 2017 3477 | G 2018055
