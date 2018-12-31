@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "832.501"
 title: "Standeskommissionsbeschluss über die Prämienverbilligung in der Krankenversicherung"
 lang: "de"
-version: "2018-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/832.501/versions/1346/show_as_json"
+version: "2019-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/832.501/versions/1684/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1412"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Standeskommissionsbeschluss über die Prämienverbilligung in der Krankenversicherung
 
-vom 02.04.1996 (Stand 01.01.2018)
+vom 02.04.1996 (Stand 01.01.2019)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
 
@@ -79,12 +79,12 @@ beschliesst:
 
 <sup>4</sup> Für die Berechnung eines Gesamtanspruchs werden die massgebenden Gesamteinkommen zusammengezählt. \*
 
-<sup>5</sup> Die individuelle Prämienverbilligung für Kinder und junge Erwachsene wird auf die Hälfte der Richtprämien angehoben, sofern das massgebende Gesamteinkommen folgende Grenze nicht übersteigt: \*
+<sup>5</sup> Die individuelle Prämienverbilligung wird für Kinder auf 80% und für junge Erwachsene in Ausbildung auf 50% der Richtprämien angehoben, sofern das massgebende Gesamteinkommen Fr. 67'000.-- nicht übersteigt. \*
 
-- a) bei Personen, die einen Alleinanspruch haben
-- b) bei Personen, die zu zweit einen Gesamtanspruch haben
-- c) bei Personen, die zu dritt einen Gesamtanspruch haben
-- d) bei Personen, die mindestens zu viert einen Gesamtanspruch haben
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
 
 <sup>6</sup> Die Prämienverbilligung wird ab einem Anspruch oder Gesamtanspruch von Fr. 100.-- pro Jahr ausgerichtet. \*
 
@@ -97,6 +97,8 @@ beschliesst:
 <sup>3</sup> Liegt das massgebende Gesamteinkommen des Vorjahres, nicht aber jenes des Vorvorjahres über Fr. 12'000.--, wird die Prämienverbilligung auf der Grundlage der rechtskräftigen definitiven Steuerveranlagung des Vorjahres berechnet.
 
 <sup>4</sup> Für die Berechnung des Gesamtanspruchs nach Art. 3 Abs. 3 wird die rechtskräftige definitive Steuerveranlagung des jungen Erwachsenen des Vorjahres zum Anspruchsjahr berücksichtigt. Dementsprechend wird ein allfälliger Gesamtanspruch für alle im Haushalt lebenden Personen erst nach Vorliegen der rechtskräftigen definitiven Steuerveranlagung des jungen Erwachsenen für das Vorjahr geprüft.
+
+<sup>5</sup> Eine erhöhte Prämienverbilligung nach Art. 5 Abs. 5 kann nur geleistet werden, wenn der junge Erwachsene bis zum 31. März des Anspruchsjahres nachgewiesen hat, dass er im Vorjahr zumindest mehrheitlich in Ausbildung war. Die zuständige Amtsstelle informiert die jungen Erwachsenen vorgängig über diese Obliegenheit. \*
 
 ###### Art. 6 \* Sonderfälle
 
@@ -183,7 +185,21 @@ beschliesst:
 
 ###### Art. 15 \* …
 
+###### Art. 15a \* Einsprache
+
+<sup>1</sup> Gegen Verfügungen über Prämienverbilligungen kann innert 30 Tagen nach der Eröffnung beim Gesundheits- und Sozialdepartement schriftlich Einsprache geführt werden.
+
+<sup>2</sup> Die Einsprache ist zu begründen, und allfällige Beweismittel sind beizulegen oder, sofern dies nicht möglich ist, zu nennen.
+
+<sup>3</sup> Gegen Einspracheentscheide kann bei der Standeskommission Rekurs geführt werden.
+
 # V. Schlussbestimmung
+
+###### Art. 15b \* Übergangsbestimmung
+
+<sup>1</sup> Die Frist für den Ausbildungsnachweis gemäss Art. 5a Abs. 5 läuft im Jahr 2019 am 30. Juni ab.
+
+<sup>2</sup> Dieser Artikel gilt per 31. Dezember 2019 als aufgehoben.
 
 ###### Art. 16 \* Inkrafttreten
 
@@ -193,16 +209,16 @@ beschliesst:
 
 ###### Art. A1-1 \*
 
-<sup>1</sup> Für die Ermittlung des Prämienverbilligungsanspruchs im Jahre 2018 gilt:
+<sup>1</sup> Für die Ermittlung des Prämienverbilligungsanspruchs im Jahre 2019 gilt: \*
 
-- 1. Die Richtprämien betragen für das Jahr 2018:
-  -  für Kinder (Jahrgang 2000 und jünger): Fr. 798.--
-  -  für junge Erwachsene (Jahrgang 1993 bis 1999): Fr. 3'447.--
-  -  für Erwachsene (Jahrgang 1992 und älter): Fr. 3'622.--
+- 1. \* Die Richtprämien betragen für das Jahr 2019:
+  -  für Kinder (Jahrgang 2001 und jünger) Fr. 798.--
+  -  für junge Erwachsene (Jahrgang 1994 bis 2000) Fr. 2'626.--
+  -  für Erwachsene (Jahrgang 1993 und älter) Fr. 3'501.--
 - 2. Der eigene Prämienanteil der Versicherten (Selbstbehalt) wird wie folgt festgelegt:
-  -  9% bei einem massgebenden Gesamteinkommen unter Fr. 40'000.--;
-  -  14% bei einem massgebenden Gesamteinkommen von Fr. 80'000.-- und darüber;
-  -  dazwischen steigt der Selbstbehalt schrittweise um 0.125% pro Fr. 1'000.-- von 9% auf 14%.
+  -  8% bei einem massgebenden Gesamteinkommen unter Fr. 40'000.--;
+  -  13% bei einem massgebenden Gesamteinkommen von Fr. 80'000.-- und darüber;
+  -  dazwischen steigt der Selbstbehalt schrittweise um 0.125% pro Fr. 1'000.-- von 8% auf 13%.
 
 cGS -
 
@@ -292,6 +308,23 @@ cGS -
 | 06.12.2016 | 01.01.2017 | Art. A1-1 | geändert | - |
 | 21.11.2017 | 01.01.2018 | Art. A1-1 | geändert | - |
 | 08.05.2018 | 01.01.2018 | Art. 6 | geändert | - |
+| 04.12.2018 | 01.01.2019 | Art. 5 Abs. 5 | geändert | -- |
+| 04.12.2018 | 01.01.2019 | Art. 15a | eingefügt | -- |
+| 04.12.2018 | 01.01.2019 | Art. A1-1 Abs. 1 | geändert | -- |
+| 04.12.2018 | 01.01.2019 | Art. A1-1 Abs. 1, 1. | geändert | -- |
+| 04.12.2018 | 01.01.2019 | Art. A1-1 Abs. 1, 1., a) | geändert | -- |
+| 04.12.2018 | 01.01.2019 | Art. A1-1 Abs. 1, 1., b) | geändert | -- |
+| 04.12.2018 | 01.01.2019 | Art. A1-1 Abs. 1, 1., c) | geändert | -- |
+| 04.12.2018 | 01.01.2019 | Art. A1-1 Abs. 1, 2., a) | geändert | -- |
+| 04.12.2018 | 01.01.2019 | Art. A1-1 Abs. 1, 2., b) | geändert | -- |
+| 04.12.2018 | 01.01.2019 | Art. A1-1 Abs. 1, 2., c) | geändert | -- |
+| 16.04.2019 | 01.01.2019 | Art. 5 Abs. 5 | geändert | 2019-4 |
+| 16.04.2019 | 01.01.2019 | Art. 5 Abs. 5, a) | aufgehoben | 2019-4 |
+| 16.04.2019 | 01.01.2019 | Art. 5 Abs. 5, b) | aufgehoben | 2019-4 |
+| 16.04.2019 | 01.01.2019 | Art. 5 Abs. 5, c) | aufgehoben | 2019-4 |
+| 16.04.2019 | 01.01.2019 | Art. 5 Abs. 5, d) | aufgehoben | 2019-4 |
+| 16.04.2019 | 01.01.2019 | Art. 5a Abs. 5 | eingefügt | 2019-4 |
+| 16.04.2019 | 01.01.2019 | Art. 15b | eingefügt | 2019-4 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -324,8 +357,15 @@ cGS -
 | Art. 5 Abs. 4 | 03.11.2015 | 01.01.2016 | geändert | - |
 | Art. 5 Abs. 5 | 03.11.2015 | 01.01.2016 | geändert | - |
 | Art. 5 Abs. 5 | 01.12.2015 | 01.01.2016 | geändert | - |
+| Art. 5 Abs. 5 | 04.12.2018 | 01.01.2019 | geändert | -- |
+| Art. 5 Abs. 5 | 16.04.2019 | 01.01.2019 | geändert | 2019-4 |
+| Art. 5 Abs. 5, a) | 16.04.2019 | 01.01.2019 | aufgehoben | 2019-4 |
+| Art. 5 Abs. 5, b) | 16.04.2019 | 01.01.2019 | aufgehoben | 2019-4 |
+| Art. 5 Abs. 5, c) | 16.04.2019 | 01.01.2019 | aufgehoben | 2019-4 |
+| Art. 5 Abs. 5, d) | 16.04.2019 | 01.01.2019 | aufgehoben | 2019-4 |
 | Art. 5 Abs. 6 | 01.12.2015 | 01.01.2016 | eingefügt | - |
 | Art. 5a | 03.11.2015 | 01.01.2016 | eingefügt | - |
+| Art. 5a Abs. 5 | 16.04.2019 | 01.01.2019 | eingefügt | 2019-4 |
 | Art. 6 | 18.02.1997 | 18.02.1997 | geändert | - |
 | Art. 6 | 28.05.2002 | 01.06.2002 | geändert | - |
 | Art. 6 | 30.08.2005 | 30.08.2005 | geändert | - |
@@ -353,6 +393,8 @@ cGS -
 | Art. 14 | 30.08.2005 | 30.08.2005 | geändert | - |
 | Art. 15 | 26.08.1997 | 26.08.1997 | geändert | - |
 | Art. 15 | 30.08.2005 | 30.08.2005 | aufgehoben | - |
+| Art. 15a | 04.12.2018 | 01.01.2019 | eingefügt | -- |
+| Art. 15b | 16.04.2019 | 01.01.2019 | eingefügt | 2019-4 |
 | Art. 16 | 30.08.2005 | 30.08.2005 | geändert | - |
 | Art. A1-1 | 18.02.1997 | 18.02.1997 | geändert | - |
 | Art. A1-1 | 18.11.1997 | 18.11.1997 | geändert | - |
@@ -379,5 +421,13 @@ cGS -
 | Art. A1-1 | 03.11.2015 | 03.11.2015 | geändert | - |
 | Art. A1-1 | 06.12.2016 | 01.01.2017 | geändert | - |
 | Art. A1-1 | 21.11.2017 | 01.01.2018 | geändert | - |
+| Art. A1-1 Abs. 1 | 04.12.2018 | 01.01.2019 | geändert | -- |
+| Art. A1-1 Abs. 1, 1. | 04.12.2018 | 01.01.2019 | geändert | -- |
+| Art. A1-1 Abs. 1, 1., a) | 04.12.2018 | 01.01.2019 | geändert | -- |
+| Art. A1-1 Abs. 1, 1., b) | 04.12.2018 | 01.01.2019 | geändert | -- |
+| Art. A1-1 Abs. 1, 1., c) | 04.12.2018 | 01.01.2019 | geändert | -- |
+| Art. A1-1 Abs. 1, 2., a) | 04.12.2018 | 01.01.2019 | geändert | -- |
+| Art. A1-1 Abs. 1, 2., b) | 04.12.2018 | 01.01.2019 | geändert | -- |
+| Art. A1-1 Abs. 1, 2., c) | 04.12.2018 | 01.01.2019 | geändert | -- |
 
 [^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
