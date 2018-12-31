@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "611.11"
 title: "Verordnung des Regierungsrates zum Gesetz über den Finanzhaushalt"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/611.11/versions/1294/show_as_json"
+version: "2019-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/611.11/versions/2175/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17573"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Verordnung des Regierungsrates zum Gesetz über den Finanzhaushalt
 
-vom 29.11.2011 (Stand 01.07.2016)
+(FHV)
+
+vom 29.11.2011 (Stand 01.01.2019)
 
 # 1. Allgemeines und Grundsätze
 
@@ -62,7 +64,7 @@ vom 29.11.2011 (Stand 01.07.2016)
 - 1. Ämter und Betriebe bis
 - 2. Departemente und Staatskanzlei über
 
-Für die Verfügung über Budgetkredite ab Fr. 100 000.– ist grundsätzlich der Regierungsrat zuständig. Er regelt die Einzelheiten.
+Für die Verfügung über Budgetkredite ab Fr. 100'000 ist grundsätzlich der Regierungsrat zuständig. Er regelt die Einzelheiten.
 
 <sup>3</sup> Die Departemente und die Staatskanzlei können die Verfügungsberechtigung ihrer Ämter und Betriebe einschränken oder erhöhen.
 
@@ -92,7 +94,7 @@ Für die Verfügung über Budgetkredite ab Fr. 100 000.– ist grundsätzlich de
 
 ###### § 14 Zuordnung zur Investitionsrechnung
 
-<sup>1</sup> Ausgaben ab einem Gesamtkredit von Fr. 100 000.–, die zu einem Mehrwert mit mehrjähriger Nutzungsdauer führen, sind in der Regel der Investitionsrechnung zuzuordnen.
+<sup>1</sup> Ausgaben ab einem Gesamtkredit von Fr. 100'000, die zu einem Mehrwert mit mehrjähriger Nutzungsdauer führen, sind in der Regel der Investitionsrechnung zuzuordnen.
 
 ###### § 15 Ertrag LSVA
 
@@ -108,12 +110,12 @@ Für die Verfügung über Budgetkredite ab Fr. 100 000.– ist grundsätzlich de
 
 ###### § 17 Ertrag aus Swisslos
 
-<sup>1</sup> Über die zweckgebundenen Erträge von Swisslos entscheidet der Regierungsrat.
+<sup>1</sup> … \*
 
-<sup>2</sup> Der Gesamtertrag wird wie folgt aufgeteilt:
+<sup>2</sup> Der kantonale Anteil am Ertrag der Swisslos Interkantonale Landeslotterie wird wie folgt aufgeteilt: \*
 
-- 1. 81 % an den Lotteriefonds Kultur, Natur, Gesellschaft;
-- 2. 19 % an den Sporttotofonds.
+- 1. \* 78 % an den Lotteriefonds;
+- 2. \* 22 % an den Sportfonds.
 
 <sup>3</sup> Das Departement für Finanzen und Soziales regelt die Einzelheiten des Vollzugs.
 
@@ -133,7 +135,7 @@ Für die Verfügung über Budgetkredite ab Fr. 100 000.– ist grundsätzlich de
 
 ###### § 21 Kreditüberschreitung
 
-<sup>1</sup> Im Geschäftsbericht begründet der Regierungsrat wesentliche Kreditüberschreitungen. Als wesentlich gelten in der Erfolgsrechnung Abweichungen von mehr als 10 % und mindestens Fr. 50 000.–, in der Investitionsrechnung Abweichungen von mehr als 10 % und mindestens Fr. 100 000.–.
+<sup>1</sup> Im Geschäftsbericht begründet der Regierungsrat wesentliche Kreditüberschreitungen. Als wesentlich gelten in der Erfolgsrechnung Abweichungen von mehr als 10 % und mindestens Fr. 50'000, in der Investitionsrechnung Abweichungen von mehr als 10 % und mindestens Fr. 100'000.
 
 # 4. Rechnungslegung
 
@@ -231,7 +233,7 @@ Für die Verfügung über Budgetkredite ab Fr. 100 000.– ist grundsätzlich de
 
 ###### § 34 Forderungsabschreibungen
 
-<sup>1</sup> Die Kompetenz zur Abschreibung von Forderungen liegt beim in der Sache zuständigen Departement und der Staatskanzlei. Soweit die Uneinbringlichkeit ausgewiesen ist, können Beträge bis Fr. 1 000.– durch die zuständigen Ämter und Betriebe abgeschrieben werden. Abgeschriebene Forderungen bleiben pro memoria in den Büchern, bis die Uneinbringlichkeit definitiv feststeht.
+<sup>1</sup> Die Kompetenz zur Abschreibung von Forderungen liegt beim in der Sache zuständigen Departement und der Staatskanzlei. Soweit die Uneinbringlichkeit ausgewiesen ist, können Beträge bis Fr. 1'000 durch die zuständigen Ämter und Betriebe abgeschrieben werden. Abgeschriebene Forderungen bleiben pro memoria in den Büchern, bis die Uneinbringlichkeit definitiv feststeht.
 
 ###### § 35 Teilzahlungen
 
@@ -239,7 +241,7 @@ Für die Verfügung über Budgetkredite ab Fr. 100 000.– ist grundsätzlich de
 
 ###### § 36 Forderungserlasse
 
-<sup>1</sup> Die Zuständigkeit für Forderungserlasse liegt unter dem Vorbehalt spezialrechtlicher Bestimmungen beim Departement für Finanzen und Soziales. Beträge bis Fr. 500.– können von den zuständigen Ämtern und Betrieben erlassen werden. Mit dem Forderungserlass erlischt die Forderung; sie ist gleichzeitig abzuschreiben.
+<sup>1</sup> Die Zuständigkeit für Forderungserlasse liegt unter dem Vorbehalt spezialrechtlicher Bestimmungen beim Departement für Finanzen und Soziales. Beträge bis Fr. 500 können von den zuständigen Ämtern und Betrieben erlassen werden. Mit dem Forderungserlass erlischt die Forderung; sie ist gleichzeitig abzuschreiben.
 
 ###### § 37 Inkasso
 
@@ -290,6 +292,10 @@ ABl. 49/2011
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 29.11.2011 | 01.01.2012 | Erstfassung | ABl. 49/2011 |
+| § 17 Abs. 1 | 21.08.2018 | 01.01.2019 | aufgehoben | 34/2018 |
+| § 17 Abs. 2 | 21.08.2018 | 01.01.2019 | geändert | 34/2018 |
+| § 17 Abs. 2, 1. | 21.08.2018 | 01.01.2019 | geändert | 34/2018 |
+| § 17 Abs. 2, 2. | 21.08.2018 | 01.01.2019 | geändert | 34/2018 |
 | § 23 Abs. 1<sup>bis</sup> | 21.06.2016 | 01.07.2016 | eingefügt | 25/2016 |
 | § 25 | 26.05.2015 | 01.07.2015 | Titel geändert | 22/2015 |
 | § 25 Abs. 1 | 26.05.2015 | 01.07.2015 | geändert | 22/2015 |
@@ -302,5 +308,5 @@ ABl. 49/2011
 | § 33 Abs. 2 | 21.06.2016 | 01.07.2016 | geändert | 25/2016 |
 | § 33 Abs. 3 | 21.06.2016 | 01.07.2016 | eingefügt | 25/2016 |
 
-[^1]: 611.1
-[^2]: 101
+[^1]: RB 611.1
+[^2]: RB 101
