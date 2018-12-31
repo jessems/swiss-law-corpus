@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle dogane (OD-DFF)"
 short: "OD-DFF"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20170101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle dogane
 631.011
 
 (OD-DFF)
-del 4 aprile 2007 (Stato 1° gennaio 2017)
+del 4 aprile 2007 (Stato 1° gennaio 2019)
 
 Il Dipartimento federale delle finanze (DFF),
 visti gli articoli 3 capoverso 5, 8 capoverso 1 lettera b, 73 capoverso 2,
@@ -320,7 +320,6 @@ Art. 1812
 Art. 19
 
 Avviso d’incanto
-
 (art. 87 cpv. 3 LD; art. 221d OD)13
 
 1 L’AFD annuncia l’incanto di un pegno doganale con bando pubblico.
@@ -366,7 +365,6 @@ le persone che possiedono o custodiscono la merce o la cosa.
 Art. 20
 
 Condizioni dell’incanto
-
 (art. 87 cpv. 3 LD; art. 221d OD)15
 
 1 Prima di procedere all’incanto, l’AFD stabilisce le condizioni dello stesso. Esse
@@ -394,7 +392,6 @@ all’importo del credito garantito dal pegno doganale.
 Art. 21
 
 Modo di procedere
-
 (art. 87 cpv. 3 LD; art. 221d OD)17
 
 1 Gli uffici d’esecuzione oppure le autorità o le organizzazioni competenti secondo il
@@ -453,7 +450,6 @@ tratto di vendita sia esigere il prezzo ricorrendo alla garanzia in sue mani.
 Art. 23
 
 Secondo incanto
-
 (art. 87 cpv. 3 LD; art. 221d OD)21
 
 1 Se non vi fu aggiudicazione o se il contratto di vendita fu rescisso, viene ordinato
@@ -516,7 +512,7 @@ Sezione 6: Amministrazione federale delle dogane24
 Art. 27
 
 Funzioni e gradi nel Corpo delle guardie di confine
-(art. 91 cpv. 1 LD; art. 221a cpv. 3 OD)25
+(art. 91 cpv. 1 LD; art. 221 e cpv. 2 OD)25
 
 1 Le funzioni dei membri del Corpo delle guardie di confine e i gradi ad esse asse-
 
@@ -532,10 +528,10 @@ Corpo delle guardie di confine decide se il grado attuale può essere mantenuto.
 grado superiore ai membri del Corpo delle guardie di confine che, nell’esercizio
 della loro funzione, espletano compiti particolarmente impegnativi.26
 Art. 2827
-Art. 29
+Art. 2928
 
 Circondari doganali
-(art. 91 cpv. 1 LD; art. 221a cpv. 2 OD)28
+(art. 91 cpv. 1 LD; art. 221e cpv. 2 OD)
 
 Il territorio della Confederazione è suddiviso nei seguenti circondari doganali:
 
@@ -550,32 +546,32 @@ Il territorio della Confederazione è suddiviso nei seguenti circondari doganali
 a.
 
 primo circondario doganale, con sede a Basilea: comprende i Cantoni di
-Berna, Lucerna, Obvaldo, Nidvaldo, Soletta, Basilea Città, Basilea Campagna, Argovia (ad eccezione dei distretti di Baden e Zurzach) e Giura;
+Berna, Lucerna, Obvaldo, Nidvaldo, Soletta, Basilea Città, Basilea Campagna e Argovia;
 
 b.
 
 secondo circondario doganale, con sede a Sciaffusa: comprende i Cantoni di
-Zurigo, Uri, Svitto, Glarona, Zugo, Sciaffusa, Appenzello Esterno, Appenzello Interno, San Gallo, Grigioni (ad eccezione del distretto di Moesa) e
-Turgovia nonché i distretti argoviesi di Baden e Zurzach;
+Zurigo, Uri, Svitto, Glarona, Zugo, Sciaffusa, Appenzello Esterno, Appenzello Interno, San Gallo, Grigioni e Turgovia;
 
 c.
 
-terzo circondario doganale, con sede a Ginevra: comprende i Cantoni di Friburgo, Vaud, Vallese, Neuchâtel e Ginevra;
+terzo circondario doganale, con sede a Ginevra: comprende i Cantoni di Friburgo, Vaud, Vallese, Neuchâtel, Ginevra e Giura;
 
 d.
 
-quarto circondario doganale, con sede a Lugano: comprende il Cantone Ticino e il distretto grigionese di Moesa.
+quarto circondario doganale, con sede a Lugano: comprende il Cantone
+Ticino.
 
 Nuovo testo giusta il n. I dell’O del DFF del 19 ott. 2016, in vigore dal 1° gen. 2017
 (RU 2016 3681).
-Nuovo testo del rimando giusta il n. I dell’O del DFF del 25 feb. 2011, in vigore dal
-1° apr. 2011 (RU 2011 1073).
+Nuovo testo giusta il n. I dell’O del DFF del 14 nov. 2018, in vigore dal
+1° gen. 2019 (RU 2018 4329).
 Introdotto dal n. I dell’O del DFF del 25 feb. 2011, in vigore dal 1° apr. 2011
 (RU 2011 1073).
 Abrogato dal n. I dell’O del DFF del 19 ott. 2016, con effetto dal 1° gen. 2017
 (RU 2016 3681).
-Nuovo testo del rimando giusta il n. I dell’O del DFF del 25 feb. 2011, in vigore dal
-1° apr. 2011 (RU 2011 1073).
+Nuovo testo giusta il n. I dell’O del DFF del 14 nov. 2018, in vigore dal
+1° gen. 2019 (RU 2018 4329).
 
 Dogane. O del DFF
 
@@ -584,7 +580,7 @@ Art. 29a29
 631.011
 
 Regioni guardie di confine
-(art. 91 cpv. 2 LD; art. 221a cpv. 2 OD)
+(art. 91 cpv. 2 LD; art. 221e cpv. 2 OD)30
 
 Il territorio della Confederazione è costituito dalle sette regioni guardie di confine
 indicate di seguito:
@@ -604,11 +600,7 @@ regione guardie di confine III con sede del comando a Coira: comprende i
 Cantoni di Glarona, Appenzello Esterno, Appenzello Interno, San Gallo e
 Grigioni;
 
-d.
-
-regione guardie di confine IV con sede del comando a Lugano-Paradiso:
-comprende il Cantone Ticino;
-
+d.31 regione guardie di confine IV con sede del comando a Bellinzona: comprende il Cantone Ticino;
 e.
 
 regione guardie di confine V con sede del comando a Losanna: comprende i
@@ -636,9 +628,15 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° maggio 2007.
 
 29
+30
+31
 
 Introdotto dal n. I dell’O del DFF del 25 feb. 2011, in vigore dal 1° apr. 2011
 (RU 2011 1073).
+Nuovo testo giusta il n. I dell’O del DFF del 14 nov. 2018, in vigore dal
+1° gen. 2019 (RU 2018 4329).
+Nuovo testo giusta il n. I dell’O del DFF del 14 nov. 2018, in vigore dal
+1° gen. 2019 (RU 2018 4329).
 
 9
 
@@ -646,7 +644,7 @@ Introdotto dal n. I dell’O del DFF del 25 feb. 2011, in vigore dal 1° apr. 20
 
 Ordinamento generale delle dogane
 
-Allegato 130
+Allegato 132
 (art. 3)
 
 Tariffa doganale per il traffico turistico
@@ -707,7 +705,7 @@ esenti
 
 5
 
-30
+32
 
 10
 
@@ -721,7 +719,7 @@ n. I dell’O del DFF del 5 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5655
 
 Dogane. O del DFF
 
-Allegato 231
+Allegato 233
 (art. 27 cpv. 1)
 
 Funzioni e gradi nel Corpo delle guardie di confine
@@ -791,7 +789,7 @@ Capo del traffico turistico
 Sergente maggiore o sergente nel
 Cgcf
 
-31
+33
 
 Nuovo testo giusta il n. I dell’O del DFF del 17 set. 2015, in vigore dal 1° gen. 2016
 (RU 2015 4039).
@@ -829,50 +827,50 @@ Allegato 3
 Diritto previgente: abrogazione
 I seguenti atti normativi sono abrogati:
 
-32
-33
 34
 35
 36
 37
 38
 39
+40
+41
 
 1.
 
-Ordinanza del DFF del 5 ottobre 195932 concernente la regione di Samnaun
+Ordinanza del DFF del 5 ottobre 195934 concernente la regione di Samnaun
 e di Sampuoir esclusa dal territorio doganale svizzero;
 
 2.
 
-Ordinanza del 24 agosto 197333 concernente la riduzione del dazio sui veicoli a motore importati come masserizie di trasloco;
+Ordinanza del 24 agosto 197335 concernente la riduzione del dazio sui veicoli a motore importati come masserizie di trasloco;
 
 3.
 
-Ordinanza del DFF del 1° marzo 196834 concernente il deposito in transito
+Ordinanza del DFF del 1° marzo 196836 concernente il deposito in transito
 nei porti renani;
 
 4.
 
-Ordinanza del DFF del 31 dicembre 196435 concernente il deposito in transito di cereali e di simili merci di gran consumo nei porti renani;
+Ordinanza del DFF del 31 dicembre 196437 concernente il deposito in transito di cereali e di simili merci di gran consumo nei porti renani;
 
 5.
 
-Ordinanza del 4 aprile 197236 concernente il trattamento doganale del bestiame destinato all’alpeggio e allo svernamento;
+Ordinanza del 4 aprile 197238 concernente il trattamento doganale del bestiame destinato all’alpeggio e allo svernamento;
 
 6.
 
-Ordinanza del DFF del 1° febbraio 200237 concernente la tariffa doganale
+Ordinanza del DFF del 1° febbraio 200239 concernente la tariffa doganale
 per il traffico viaggiatori;
 
 7.
 
-Ordinanza del DFF del 10 dicembre 200238 sulle competenze penali
+Ordinanza del DFF del 10 dicembre 200240 sulle competenze penali
 dell’Amministrazione delle dogane;
 
 8.
 
-Regolamento del 2 dicembre 197139 concernente l’importazione in franchigia di materiale da guerra della Confederazione.
+Regolamento del 2 dicembre 197141 concernente l’importazione in franchigia di materiale da guerra della Confederazione.
 
 [RU 1959 895]
 [RU 1973 1389]
