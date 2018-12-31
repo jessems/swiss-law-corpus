@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "832.71"
 title: "Gesetz über die Familienzulagen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/104133/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/104139/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20006"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die Familienzulagen (KFamZG)
-vom 11.06.2008 (Stand 01.01.2015)
+vom 11.06.2008 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 26 des Bundesgesetzes vom 24. März 2006 über die Familienzulagen (Familienzulagengesetz, FamZG)1),
@@ -199,8 +199,8 @@ des Kantons Bern die Daten des zentralen elektronischen Personenregisters
 (ZPV) durch ein Abrufverfahren zugänglich, die für den Vollzug der Zulagenordnung hinsichtlich Selbstständigerwerbende und Arbeitnehmerinnen und Arbeitnehmer im Sinne von Artikel 11 Absatz 1 Buchstabe b FamZG notwendig sind.
 2
 
-Sie hat den Familienausgleichskassen, denen Selbstständigerwerbende angeschlossen sind, die zum Vollzug der Zulagenordnung hinsichtlich Selbstständigerwerbende notwendigen Daten auf Gesuch hin zur Verfügung zu stellen.
-Sie erhält dafür eine Vergütung nach den Bestimmungen der AHV-Gesetzgebung über die Meldungen der Steuerbehörden.
+Sie hat den Familienausgleichskassen, denen Selbstständigerwerbende
+angeschlossen sind, die zum Vollzug der Zulagenordnung hinsichtlich Selbstständigerwerbende notwendigen Daten auf Gesuch hin zur Verfügung zu stellen. Sie erhält dafür eine Vergütung nach den Bestimmungen der AHV-Gesetzgebung über die Meldungen der Steuerbehörden.
 
 5
 
@@ -224,14 +224,17 @@ Sie entrichten periodisch Beiträge an die Familienausgleichskasse, der sie
 angeschlossen sind.
 3
 
-a
-b
-c
+Mit diesen Beiträgen hat die Familienausgleichskasse *
 
-Mit diesen Beiträgen hat die Familienausgleichskasse
+a
+b*
+c*
+d*
+
 ihre Aufwendungen für obligatorische Familienzulagen zu decken,
-die Schwankungsreserve zu äufnen und
-ihre Verwaltungskosten zu decken.
+die Schwankungsreserve zu äufnen,
+ihre Verwaltungskosten zu decken und
+allfällige Ausgleichszahlungen in den Lastenausgleich zu finanzieren.
 
 Art. 15
 
@@ -258,24 +261,113 @@ die Aufwendungen für diese Leistungen zu decken sowie eine Schwankungsreserve z
 Die Finanzierung der freiwilligen Leistungen kann sichergestellt werden durch
 Beiträge
 a
-b
 1)
 2)
 
 der Arbeitgeber im Sinne von Artikel 11 Absatz 1 Buchstabe a FamZG,
-der Selbstständigerwerbenden,
 SR 831.10
 SR 832.202
 
 832.71
+b
 c
 d
 
 6
 
+der Selbstständigerwerbenden,
 der Arbeitnehmerinnen und Arbeitnehmer nicht AHV-beitragspflichtiger
 Arbeitgeber,
 der Arbeitnehmerinnen und Arbeitnehmer AHV-beitragspflichtiger Arbeitgeber.
+
+2.3a Lastenausgleich *
+Art. 16a * Grundsatz
+1
+Zwischen den im Kanton Bern nach Artikel 14 FamZG zugelassenen Familienausgleichskassen wird pro Kalenderjahr ein Lastenausgleich durchgeführt.
+Art. 16b * Berechnung
+1
+Für den Lastenausgleich ist das Verhältnis zwischen dem durchschnittlichen
+Risikosatz aller Familienausgleichskassen und dem Risikosatz der einzelnen
+Familienausgleichskasse massgebend.
+2
+
+Der durchschnittliche Risikosatz ergibt sich aus dem Verhältnis des Totals der
+von allen Familienausgleichskassen ausgerichteten obligatorischen Familienzulagen (Art. 1) zum Total der
+a
+
+AHV-pflichtigen Lohnsumme aller den Familienausgleichskassen angeschlossenen Arbeitgeber im Sinne von Artikel 11 Absatz 1 Buchstabe a
+FamZG,
+b
+Summe der AHV-pflichtigen Einkommen nach Artikel 15 Absatz 2 aller den
+Familienausgleichskassen angeschlossenen Selbstständigerwerbenden
+und
+c
+AHV-pflichtigen Lohnsumme aller der FKB angeschlossenen Arbeitnehmerinnen und Arbeitnehmer nicht AHV-beitragspflichtiger Arbeitgeber.
+3
+Der Risikosatz der einzelnen Familienausgleichskasse ergibt sich aufgrund
+der Berechnung nach Absatz 2 auf Kassenebene.
+Art. 16c * Ausgleichszahlungen
+1
+Familienausgleichskassen, deren Risikosatz
+a
+b
+
+unter dem durchschnittlichen Risikosatz liegt, zahlen den entsprechenden
+Differenzbetrag in den Lastenausgleich ein,
+über dem durchschnittlichen Risikosatz liegt, erhalten den entsprechenden Differenzbetrag aus dem Lastenausgleich.
+
+7
+
+832.71
+
+2
+
+Die Ausgleichszahlungen in den Lastenausgleich und an die Familienausgleichskassen sind innert 30 Tagen seit Eröffnung der Verfügung zur Zahlung
+fällig.
+3
+
+Nach Ablauf der Fälligkeit ist ein Verzugszins geschuldet.
+
+Art. 16d * Durchführungsstelle
+1
+Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion führt das
+Lastenausgleichsverfahren durch.
+2
+
+Sie berechnet die Lastenanteile und eröffnet sie den Familienausgleichskassen durch Verfügung.
+Art. 16e * Gebühren
+1
+Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion erhebt von
+den Familienausgleichskassen kostendeckende Gebühren für die Durchführung des Lastenausgleichsverfahrens.
+Art. 16f * Meldung der Familienausgleichskassen
+1
+Die einzelnen Familienausgleichskassen melden der zuständigen Stelle der
+Justiz-, Gemeinde- und Kirchendirektion bis spätestens am 30. Juni
+a
+b
+
+das Total der ausgerichteten obligatorischen Familienzulagen (Art. 1) und
+das Total der AHV-pflichtigen Einkommenssummen nach Artikel 16 Absatz
+2 und 4 FamZG der ihr angeschlossenen Arbeitgeber im Sinne von Artikel
+11 Absatz 1 Buchstabe a FamZG, Selbstständigerwerbenden sowie
+Arbeitnehmerinnen und Arbeitnehmer nicht AHV-beitragspflichtiger Arbeitgeber.
+2
+Der Meldung nach Absatz 1 ist eine Bestätigung der Revisionsstelle bezüglich
+der Richtigkeit der angegebenen Zahlen beizulegen.
+Art. 16g * Zurverfügungstellung von Daten
+1
+Die BBSA stellt der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion folgende Daten zur Verfügung:
+a
+
+die Namen und Adressen der im Kanton Bern nach Artikel 14 FamZG zugelassenen Familienausgleichskassen und
+b
+allfällige weitere Kontaktdaten der Familienausgleichskassen nach Buchstabe a.
+2
+Der Aufwand der BBSA wird ihr pauschal abgegolten. Der Regierungsrat regelt die Einzelheiten durch Verordnung.
+
+832.71
+
+8
 
 2.4 Revision, Berichterstattung und Aufsicht
 Art. 17
@@ -284,7 +376,7 @@ Revision
 Die Familienausgleichskassen haben eine Revisionsstelle zu bestimmen.
 2
 
-Die Revisionsstelle hat die Zulassungsbedingungen nach Artikel 165 der Verordnung des Bundesrates vom 31. Oktober 1947 über die Alters- und Hinterlassenenversicherung (AHVV)3) zu erfüllen.
+Die Revisionsstelle hat die Zulassungsbedingungen nach Artikel 165 der Verordnung des Bundesrates vom 31. Oktober 1947 über die Alters- und Hinterlassenenversicherung (AHVV)1) zu erfüllen.
 3
 
 Revision und Arbeitgeberkontrollen sind entsprechend der Bundesgesetzgebung über die AHV durchzuführen.
@@ -316,16 +408,17 @@ a
 b
 c
 
-3)
+1)
 
 das Erteilen von Weisungen an die Organe und an die Revisionsstelle,
 die Ermahnung und die Verwarnung von Organen der Familienausgleichskassen und
 bei Familienausgleichskassen im Sinne von Artikel 14 Buchstabe a FamZG der Entzug der Anerkennung sowie bei Familienausgleichskassen im
 Sinne von Artikel 14 Buchstabe c FamZG der Ausschluss vom Vollzug der
 Zulagenordnung, wenn die Voraussetzungen dafür (Art. 10) vorliegen.
+
 SR 831.101
 
-7
+9
 
 832.71
 
@@ -378,7 +471,7 @@ durch ein Abrufverfahren zugänglich.
 
 832.71
 
-8
+10
 
 3.3 Finanzierung
 Art. 25
@@ -430,7 +523,7 @@ Die rechtskräftigen Verfügungen der Familienausgleichskassen sind vollstreckba
 BSG 631.1
 BSG 155.21
 
-9
+11
 
 832.71
 
@@ -477,7 +570,7 @@ Der Staatsschreiber: Nuspliger
 
 832.71
 
-10
+12
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -489,6 +582,18 @@ Beschluss
 17.03.2014
 17.03.2014
 17.03.2014
+13.06.2018
+13.06.2018
+13.06.2018
+13.06.2018
+13.06.2018
+13.06.2018
+13.06.2018
+13.06.2018
+13.06.2018
+13.06.2018
+13.06.2018
+13.06.2018
 
 Inkrafttreten
 01.01.2009
@@ -499,6 +604,18 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
@@ -509,6 +626,18 @@ Art. 10 Abs. 4
 Art. 18 Abs. 1
 Art. 19 Abs. 1
 Art. 28
+Art. 14 Abs. 3
+Art. 14 Abs. 3, b
+Art. 14 Abs. 3, c
+Art. 14 Abs. 3, d
+Titel 2.3a
+Art. 16a
+Art. 16b
+Art. 16c
+Art. 16d
+Art. 16e
+Art. 16f
+Art. 16g
 
 Änderung
 Erstfassung
@@ -519,6 +648,18 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 08-133
@@ -529,8 +670,20 @@ BAG-Fundstelle
 14-70
 14-70
 14-70
+18-090
+18-090
+18-090
+18-090
+18-090
+18-090
+18-090
+18-090
+18-090
+18-090
+18-090
+18-090
 
-11
+13
 
 832.71
 
@@ -540,6 +693,18 @@ Erlass
 Art. 7 Abs. 1
 Art. 10 Abs. 3
 Art. 10 Abs. 4
+Art. 14 Abs. 3
+Art. 14 Abs. 3, b
+Art. 14 Abs. 3, c
+Art. 14 Abs. 3, d
+Titel 2.3a
+Art. 16a
+Art. 16b
+Art. 16c
+Art. 16d
+Art. 16e
+Art. 16f
+Art. 16g
 Art. 18 Abs. 1
 Art. 19 Abs. 1
 Art. 25 Abs. 1
@@ -550,6 +715,18 @@ Beschluss
 17.03.2014
 17.03.2014
 17.03.2014
+13.06.2018
+13.06.2018
+13.06.2018
+13.06.2018
+13.06.2018
+13.06.2018
+13.06.2018
+13.06.2018
+13.06.2018
+13.06.2018
+13.06.2018
+13.06.2018
 17.03.2014
 17.03.2014
 01.02.2011
@@ -560,6 +737,18 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2015
 01.01.2015
 01.01.2012
@@ -573,6 +762,18 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
 aufgehoben
 
 BAG-Fundstelle
@@ -580,6 +781,18 @@ BAG-Fundstelle
 14-70
 14-70
 14-70
+18-090
+18-090
+18-090
+18-090
+18-090
+18-090
+18-090
+18-090
+18-090
+18-090
+18-090
+18-090
 14-70
 14-70
 11-105
