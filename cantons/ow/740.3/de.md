@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "740.3"
 title: "Gesetz über die Wasserbaumassnahmen an der Sarneraa Alpnach"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/70440/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/70443/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13929"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Gesetz
 über die Wasserbaumassnahmen an der Sarneraa
 Alpnach
-vom 27. Mai 2015 (Stand 1. Januar 2016)
+vom 27. Mai 2015 (Stand 1. Januar 2019)
 Der Kantonsrat des Kantons Obwalden,
 gestützt auf Artikel 31 Absatz 3, Artikel 37, 42, und 60 der Kantonsverfassung vom 19. Mai 19681),
 beschliesst:
@@ -237,6 +237,22 @@ Projektänderungen
 Der Regierungsrat wird ermächtigt, im Rahmen des Kostenvoranschlags
 bauliche Änderungen zu beschliessen, soweit sie aus betrieblichen oder
 anderen Gründen notwendig sind.
+Art. 10a *
+
+Finanzierung
+
+1
+
+Die Finanzierung des Gesamtprojekts Sarneraa Alpnach erfolgt aus den
+Mitteln, welche mit der zweckgebundenen Staatssteuer von 0,1 Einheiten
+für das Projekt Hochwassersicherheit Sarneraatal erhoben werden; Art. 8
+des Gesetzes über die Planung, den Bau und die Finanzierung des
+Projekts Hochwassersicherheit Sarneraatal 9) gilt sinngemäss auch für die
+Finanzierung der Wasserbaumassnahmen an der Sarneraa Alpnach.
+2
+
+Die Finanzierungskosten richten sich nach Art. 8 Abs. 3 des Gesetzes
+über die Planung, den Bau und die Finanzierung des Projekts Hochwassersicherheit Sarneraatal.
 Art. 11
 
 Ergänzendes Recht
@@ -244,11 +260,21 @@ Ergänzendes Recht
 1
 
 Für die Durchführung des Gesamtprojekts gelten die Bestimmungen des
-Wasserbaugesetzes9) und der Wasserbauverordnung10) sinngemäss.
+Wasserbaugesetzes10) und der Wasserbauverordnung11) sinngemäss.
 2
 
 Der Regierungsrat regelt die erforderlichen Einzelheiten in Ausführungsbestimmungen.
 
+9)
+10)
+11)
+
+GDB 740.2
+GDB 740.1
+GDB 740.11
+5
+
+740.3
 Informationen zum Erlass
 Botschaft und Antrag des Regierungsrats vom 3. Februar 2015
 Kantonsratsprotokoll vom 23. April und 27. Mai 2015 (22.14.07)
@@ -256,13 +282,12 @@ Ursprüngliche Fundstelle: OGS 2015, 29
 Ursprüngliches Inkraftreten: 1. Januar 2016 (OGS 2015, 40)
 Berichtigung von Art. 1 Abs. 1 und 2 gestützt auf Art. 11b des Publikationsgesetzes durch die Redaktionskommission vom 12. Juni 2017 (OGS
 2017, 38)
+Geändert durch:
+- Nachtrag vom 27. Dezember 2018 (OGS 2018, 50), Botschaft und Vorlage des Regierungsrats vom 13. November 2018, Kantonsratssitzungen
+vom 5. und 17. Dezember 2018 (22.18.12), in Kraft seit 1. Januar 2019
+(OGS 2019, 8)
 
-9)
-10)
-
-GDB 740.1
-GDB 740.11
-5
+6
 
 740.3
 
@@ -278,16 +303,21 @@ Element
 Fundstelle
 
 27.05.2015
+27.12.2018
 
 01.01.2016
+01.01.2019
 
 Erlass
+Art. 10a
 
 Erstfassung
+eingefügt
 
 OGS 2015, 29
+OGS 2018, 50
 
-6
+7
 
 740.3
 
@@ -303,13 +333,18 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 10a
 
 27.05.2015
+27.12.2018
 
 01.01.2016
+01.01.2019
 
 Erstfassung
+eingefügt
 
 OGS 2015, 29
+OGS 2018, 50
 
-7
+8
