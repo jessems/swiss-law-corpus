@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/102663/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/102677/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les prestations d’insertion sociale (OPIS)
-du 02.11.2011 (état au 01.01.2018)
+du 02.11.2011 (état au 01.01.2019)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 71a, alinéa 2 de la loi du 11 juin 2001 sur l’aide sociale (LA-Soc) 1),
@@ -663,8 +663,8 @@ la compensation des charges et réellement occupées ou effectuées.
 
 Les coûts normatifs par heure et par enfant se montent, pour un maximum de
 neuf heures par jour et de 240 jours par année, *
-a * à 12,15 francs dans les garderies,
-b * à 9,34 francs dans les familles d'accueil.
+a * à 12,24 francs dans les garderies,
+b * à 9,41 francs dans les familles d'accueil.
 3
 Les coûts normatifs peuvent être appliqués dans leur intégralité à condition
 que les garderies soient ouvertes au minimum 11,5 heures par jour pendant au
@@ -924,7 +924,7 @@ Montant maximal des subventions imputables
 Le montant maximal notifié dans les autorisations d’admission à la compensation des charges se compose *
 a*
 
-d'un montant de base de 78,98 francs multiplié par le nombre d'enfants et
+d'un montant de base de 79,53 francs multiplié par le nombre d'enfants et
 d'adolescents jusqu'à l’âge de 20 ans révolus du bassin de population
 considéré,
 b
@@ -949,17 +949,9 @@ prestation n’est proposée dans le bassin de population considéré.
 La SAP peut adapter le montant de base selon l’alinéa 1, lettre a avec effet au
 début d’une année à hauteur de l’augmentation des traitements arrêtée par le
 Conseil-exécutif pour le personnel cantonal.
-Art. 60
-Autres subventions imputables
-1
-Les frais de traitement effectifs des stagiaires suivant une formation reconnue
-peuvent être portés à la compensation des charges en sus, indépendamment
-du montant fixé dans l’autorisation.
-2
+Art. 60 *
 
-Ils sont calculés en prenant comme limite supérieure les rétributions prévues
-par l’ordonnance du 3 septembre 2008 sur les rapports de travail des stagiaires
-(ordonnance sur le travail des stagiaires, OTS)1).
+…
 
 3.4 Procédure
 Art. 61
@@ -987,14 +979,6 @@ Art. 63
 2. Animation de jeunesse
 1
 En 2012, le délai prévu à l’article 61, alinéa 1 court jusqu’au 31 juillet.
-1)
-
-RSB 153.012.1
-
-19
-
-860.113
-
 2
 
 La première période d’autorisation quadriennale dure du 1 er janvier 2013 au
@@ -1008,6 +992,10 @@ de la présente ordonnance à partir du 1er janvier 2013 au plus tard.
 Les autorisations en vigueur restent valables jusqu’à l’établissement d’une
 nouvelle autorisation conformément à la présente ordonnance, mais au plus
 tard jusqu’au 31 décembre 2012.
+
+19
+
+860.113
 
 5 Dispositions finales
 Art. 64
@@ -1048,21 +1036,20 @@ T3 Disposition transitoire de la modification du 09.02.2018 *
 Art. T3-1 *
 1
 Les modifications des articles 25 et 29 s'appliquent à partir du 1 er août 2018.
+
+Berne, le 2 novembre 2011
+
 1)
 
 RSB 103.1
 
-860.113
-Berne, le 2 novembre 2011
-
-20
 Au nom du Conseil-exécutif,
 le président: Pulver
 le chancelier: Nuspliger
 
-21
-
 860.113
+
+20
 
 Tableau des modifications par date de décision
 Décision
@@ -1283,7 +1270,7 @@ introduit
 16-083
 16-083
 
-860.113
+21
 Décision
 16.11.2016
 06.02.2017
@@ -1298,6 +1285,7 @@ Décision
 06.02.2017
 06.02.2017
 21.06.2017
+13.12.2017
 09.02.2018
 09.02.2018
 09.02.2018
@@ -1309,8 +1297,11 @@ Décision
 09.02.2018
 09.02.2018
 09.02.2018
+08.02.2019
+08.02.2019
+08.02.2019
 
-22
+860.113
 Entrée en vigueur
 01.01.2017
 01.01.2017
@@ -1325,6 +1316,7 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.08.2017
+01.01.2019
 01.01.2018
 01.01.2018
 01.01.2018
@@ -1336,6 +1328,9 @@ Entrée en vigueur
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
 
 Elément
 
@@ -1356,6 +1351,7 @@ Art. 59 al. 1, a
 Titre T2
 Art. T2-1
 Art. 19a al. 1
+Art. 60
 Art. 25 al. 1, a
 Art. 25 al. 1, b
 Art. 25 al. 1, c
@@ -1367,6 +1363,9 @@ Art. 37 al. 2, b
 Art. 59 al. 1, a
 Titre T3
 Art. T3-1
+Art. 37 al. 2, a
+Art. 37 al. 2, b
+Art. 59 al. 1, a
 
 introduit
 modifié
@@ -1381,6 +1380,7 @@ modifié
 introduit
 introduit
 modifié
+abrogé
 modifié
 modifié
 modifié
@@ -1392,6 +1392,9 @@ modifié
 modifié
 introduit
 introduit
+modifié
+modifié
+modifié
 
 16-083
 17-014
@@ -1406,6 +1409,7 @@ introduit
 17-014
 17-014
 17-030
+17-071
 18-017
 18-017
 18-017
@@ -1417,10 +1421,13 @@ introduit
 18-017
 18-017
 18-017
-
-23
+19-005
+19-005
+19-005
 
 860.113
+
+22
 
 Tableau des modifications par disposition
 Elément
@@ -1642,9 +1649,9 @@ modifié
 16-010
 17-014
 
-860.113
+23
 
-24
+860.113
 
 Elément
 
@@ -1659,6 +1666,8 @@ Art. 37 al. 2
 Art. 37 al. 2, a
 Art. 37 al. 2, a
 Art. 37 al. 2, a
+Art. 37 al. 2, a
+Art. 37 al. 2, b
 Art. 37 al. 2, b
 Art. 37 al. 2, b
 Art. 37 al. 2, b
@@ -1668,6 +1677,8 @@ Art. 59 al. 1, a
 Art. 59 al. 1, a
 Art. 59 al. 1, a
 Art. 59 al. 1, a
+Art. 59 al. 1, a
+Art. 60
 Titre T1
 Art. T1-1
 Titre T2
@@ -1684,15 +1695,19 @@ Art. T3-1
 25.01.2016
 06.02.2017
 09.02.2018
+08.02.2019
 25.01.2016
 06.02.2017
 09.02.2018
+08.02.2019
 16.11.2016
 03.03.2014
 27.04.2015
 25.01.2016
 06.02.2017
 09.02.2018
+08.02.2019
+13.12.2017
 16.11.2016
 16.11.2016
 06.02.2017
@@ -1710,15 +1725,19 @@ Entrée en vigueur
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2019
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2019
 01.01.2017
 01.01.2014
 01.01.2015
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2019
+01.01.2019
 01.01.2017
 01.01.2017
 01.01.2017
@@ -1748,6 +1767,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+abrogé
 introduit
 introduit
 introduit
@@ -1764,15 +1787,19 @@ introduit
 16-010
 17-014
 18-017
+19-005
 16-010
 17-014
 18-017
+19-005
 16-083
 14-33
 15-38
 16-010
 17-014
 18-017
+19-005
+17-071
 16-083
 16-083
 17-014
