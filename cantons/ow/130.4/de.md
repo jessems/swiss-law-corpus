@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "130.4"
 title: "Gesetz über die Entlöhnung und Entschädigung von Behörden und Kommissionen"
 lang: "de"
-version: "2018-07-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/130.4/versions/1294/show_as_json"
+version: "2019-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/130.4/versions/1653/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12931"
 format: "lexwork"
 ---
@@ -13,9 +13,9 @@ format: "lexwork"
 
 Gesetz<br>über die Entlöhnung und Entschädigung von Behörden und Kommissionen
 
-(Behördengesetz)
+(Behördengesetz, BehG)
 
-vom 03.09.1999 (Stand 01.07.2018)
+vom 03.09.1999 (Stand 01.01.2019)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -77,11 +77,7 @@ beschliesst:
 
 <sup>1</sup> Jedes Mitglied des Regierungsrates tritt der Vorsorgeeinrichtung bei, die für die kantonale Verwaltung bestimmt ist, und erhält im Versicherungsfall deren reglementarische Leistungen.
 
-<sup>2</sup> Mitglieder des Regierungsrates, welche nach dem erfüllten 60. Altersjahr die reglementarischen Leistungen der Vorsorgeeinrichtung gemäss Absatz 1 beziehen, haben bis zur Erreichung der AHV-Altersgrenze Anspruch auf eine Überbrückungsrente im Umfang von 90 Prozent der maximalen einfachen AHV-Altersrente.
-
-<sup>3</sup> Die Überbrückungsrente wird gekürzt, sofern das Gesamteinkommen auf Grund von Ansprüchen gegenüber Sozialversicherungen und haftpflichtigen Dritten oder aus einem Ersatzerwerb zusammen mit der Überbrückungsrente mehr als 90 Prozent des früheren Einkommens als Mitglied des Regierungsrates beträgt.
-
-<sup>4</sup> Beträgt die Amtszeit als Mitglied des Regierungsrates weniger als vier Jahre, wird die Überbrückungsrente gemäss Absatz 2 um 50 Prozent gekürzt.
+<sup>2–4</sup> … \*
 
 ###### Art. 8a \* Sparversicherung
 
@@ -193,7 +189,8 @@ geändert durch:
 - Nachtrag vom 23. Oktober 2008, in Kraft seit 1. Januar 2009 (OGS 2008, 81),
 - Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 und 41)
 - Nachtrag vom 3. November 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 62)
-- Nachtrag vom 26. April 2018, (OGS 2018, 10), Botschaft und Vorlage des Regierungsrates vom 16. Januar 2018, Kantonsratssitzungen vom 15. März 2018 und 26. April 2018 (22.18.01), in Kraft seit 1. Juli 2018 (OGS 2018, 20)
+- Nachtrag vom 26. April 2018, (OGS 2018, 10), Botschaft und Vorlage des Regierungsrates vom 16. Januar 2018, Kantonsratssitzungen vom 15. März 2018 und 26. April 2018 (22.18.01), in Kraft seit 1. Juli 2018 (OGS 2018, 20),
+- Nachtrag vom 17. Dezember 2018 (OGS 2018, 45), Botschaft und Vorlage des Regierungsrats vom 13. November 2018, Kantonsratssitzungen vom 5. und 17. Dezember 2018 (22.18.09), in Kraft seit 1. Januar 2019 (OGS 2019, 4)
 
 OGS 1999, 96
 
@@ -217,6 +214,9 @@ OGS 1999, 96
 | 03.11.2011 | 01.01.2012 | Art. 10 Abs. 4 | eingefügt | OGS 2011, 62 |
 | 03.11.2011 | 01.01.2012 | Art. 10a | eingefügt | OGS 2011, 62 |
 | 26.04.2018 | 01.07.2018 | Art. 9 Abs. 1, d. | eingefügt | OGS 2018, 10 |
+| 17.12.2018 | 01.01.2019 | Art. 8 Abs. 2 | aufgehoben | OGS 2018, 45 |
+| 17.12.2018 | 01.01.2019 | Art. 8 Abs. 3 | aufgehoben | OGS 2018, 45 |
+| 17.12.2018 | 01.01.2019 | Art. 8 Abs. 4 | aufgehoben | OGS 2018, 45 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -226,6 +226,9 @@ OGS 1999, 96
 | Art. 5 | 02.12.2001 | 01.07.2002 | totalrevidiert | OGS 2001, 84 |
 | Art. 5 | 10.04.2003 | 01.01.2003 | totalrevidiert | OGS 2003, 16 |
 | Art. 6 Abs. 1 | 02.12.2001 | 01.07.2002 | geändert | OGS 2001, 84 |
+| Art. 8 Abs. 2 | 17.12.2018 | 01.01.2019 | aufgehoben | OGS 2018, 45 |
+| Art. 8 Abs. 3 | 17.12.2018 | 01.01.2019 | aufgehoben | OGS 2018, 45 |
+| Art. 8 Abs. 4 | 17.12.2018 | 01.01.2019 | aufgehoben | OGS 2018, 45 |
 | Art. 8a | 02.12.2001 | 01.07.2002 | eingefügt | OGS 2001, 84 |
 | Art. 9 | 21.05.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 33 |
 | Art. 9 Abs. 1 | 10.04.2003 | 01.01.2003 | geändert | OGS 2003, 16 |
