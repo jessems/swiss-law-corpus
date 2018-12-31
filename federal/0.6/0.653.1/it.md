@@ -4,8 +4,8 @@ sr: "0.653.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/759"
 title: "Accordo multilaterale del 29 ottobre 2014 tra autorità competenti concernente lo scambio automatico di informazioni relative a conti finanziari (con all.)"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-759-20180101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-759-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Concluso il 29 ottobre 2014
 Approvato dall’Assemblea federale il 18 dicembre 20151
 Entrato in vigore il 1° gennaio 2017
 
-(Stato 1° gennaio 2018)
+(Stato 1° gennaio 2019)
 
 Considerato che le giurisdizioni dei firmatari dell’Accordo multilaterale tra Autorità
 competenti concernente lo scambio automatico di informazioni relative a conti
@@ -1871,46 +1871,40 @@ www.edoeb.admin.ch/datenschutz/00626/00753/index.html?lang=it
 https://secure.edps.europa.eu/EDPSWEB/edps/site/mySite/lang/fr/pid/71#ad
 equacy_decision
 
-Campo d’applicazione il 1° gennaio 20185
-La Svizzera è vincolata dalle disposizioni dell’Accordo multilaterale tra autorità
-competenti concernente lo scambio automatico di informazioni relative a conti
-5
-
 40
-
-RU 2016 4721, 2017 767 e 2018 75. Una versione aggiornata del campo d’applicazione è
-pubblicata sul sito Internet del DFAE (www.dfae.admin.ch/trattati).
 
 Scambio automatico di informazioni relative a conti finanziari.
 Acc. multilaterale tra autorità competenti
 
 0.653.1
 
+Campo d’applicazione il 1° gennaio 20195
+La Svizzera è vincolata dalle disposizioni dell’Accordo multilaterale tra autorità
+competenti concernente lo scambio automatico di informazioni relative a conti
 finanziari verso gli Stati e i territori seguenti conformemente al paragrafo 2.1 della
 sezione 7 del presente Accordo:
 Con effetto dal
 
 Andorra6
-Arabia Saudita7
-Argentina8
-Australia9
-Barbados10
-Belize11
-Bermuda12
-Brasile13
-Canada14
-Cayman, Isole15
-Cile16
-Cina17
-Colombia18
-Cook, Isole19
-Corea20
-Costa Rica21
-Curaçao22
-Faeröer, Isole23
-Giappone24
-Groenlandia25
-Guernesey26
+Anguilla7
+Antigua e Barbuda8
+Arabia Saudita9
+Argentina10
+Aruba11
+Australia12
+Bahamas13
+Bahrein14
+Barbados15
+Belize16
+Bermuda17
+Brasile18
+Canada19
+Cayman, Isole20
+Cile21
+Cina22
+Colombia23
+5
+
 6
 7
 8
@@ -1929,13 +1923,16 @@ Guernesey26
 21
 22
 23
-24
-25
 
 1° gennaio 2018
+1° gennaio 2019*
+1° gennaio 2019
 1° gennaio 2018
 1° gennaio 2018
+1° gennaio 2019
 1° gennaio 2017
+1° gennaio 2019*
+1° gennaio 2019*
 1° gennaio 2018
 1° gennaio 2018
 1° gennaio 2018*
@@ -1945,19 +1942,19 @@ Guernesey26
 1° gennaio 2018
 1° gennaio 2018
 1° gennaio 2018
-1° gennaio 2018
-1° gennaio 2017
-1° gennaio 2018
-1° gennaio 2018
-1° gennaio 2018
-1° gennaio 2017
-1° gennaio 2018
-1° gennaio 2017
 
+RU 2016 4721, 2017 7673, 2018 75 e 2019 87.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 DF del 7 dic. 2017 (RU 2017 7675).
+DF del 13 dic. 2018 (RU 2019 89).
+DF del 5 dic. 2017 (RU 2017 7677).
 DF del 7 dic. 2017 (RU 2017 7745).
 DF del 7 dic. 2017 (RU 2017 7679).
+DF del 5 dic. 2017 (RU 2017 7681).
 DF del 31 mag. 2016 (RU 2016 4795).
+DF del 13 dic. 2018 (RU 2019 91).
+DF del 13 dic. 2018 (RU 2019 93).
 DF del 7 dic. 2017 (RU 2017 7683).
 DF del 7 dic. 2017 (RU 2017 7685).
 DF del 7 dic. 2017 (RU 2017 7687).
@@ -1967,13 +1964,6 @@ DF del 7 dic. 2017 (RU 2017 7693).
 DF del 7 dic. 2017 (RU 2017 7695).
 DF del 7 dic. 2017 (RU 2017 7697).
 DF del 7 dic. 2017 (RU 2017 7717).
-DF del 7 dic. 2017 (RU 2017 7699).
-DF del 12 dic. 2016 (RU 2016 5309).
-DF del 5 dic. 2017 (RU 2017 7701).
-DF del 7 dic. 2017 (RU 2017 7703).
-DF del 7 dic. 2017 (RU 2017 7705).
-DF del 12 dic. 2016 (RU 2016 5317).
-DF del 7 dic. 2017 (RU 2017 7709).
 
 41
 
@@ -1983,54 +1973,31 @@ Scambio automatico di informazioni in materia fiscale
 
 Con effetto dal
 
-India27
-Indonesia28
-Islanda29
-Isola di Man30
-Israele31
-Jersey32
-Liechtenstein33
-Malaysia34
-Maurizio35
-Messico36
-Monaco37
-Montserrat38
-Norvegia39
-Nuova Zelanda40
-Russia41
-Saint Kitts e Nevis42
-Saint Vincent e Grenadine43
-San Marino44
-Santa Lucia45
+Cook, Isole24
+Corea25
+Costa Rica26
+Curaçao27
+Emirati Arabi Uniti28
+Faeröer, Isole29
+Giappone30
+Grenada31
+Groenlandia32
+Guernesey33
+India34
+Indonesia35
+Islanda36
+Isola di Man37
+Israele38
+Jersey39
+Kuwait40
+Liechtenstein41
+Malaysia42
+Marshall, Isole43
+Maurizio44
+Messico45
 
-1° gennaio 2018
-1° gennaio 2018
-1° gennaio 2017
-1° gennaio 2017
-1° gennaio 2018
-1° gennaio 2017
-1° gennaio 2018
-1° gennaio 2018
-1° gennaio 2018
-1° gennaio 2018
-1° gennaio 2018
-1° gennaio 2018
-1° gennaio 2017
-1° gennaio 2018
-1° gennaio 2018
-1° gennaio 2018
-1° gennaio 2018
-1° gennaio 2018
-1° gennaio 2018
-
-Seicelle46
-Sudafrica47
-Turks e Caicos, Isole48
-
-1° gennaio 2018
-1° gennaio 2018
-1° gennaio 2018*
-
+24
+25
 26
 27
 28
@@ -2051,33 +2018,54 @@ Turks e Caicos, Isole48
 43
 44
 45
-46
-47
 
 42
 
+1° gennaio 2018
+1° gennaio 2017
+1° gennaio 2018
+1° gennaio 2018
+1° gennaio 2019*
+1° gennaio 2018
+1° gennaio 2017
+1° gennaio 2019
+1° gennaio 2018
+1° gennaio 2017
+1° gennaio 2018
+1° gennaio 2018
+1° gennaio 2017
+1° gennaio 2017
+1° gennaio 2019
+1° gennaio 2017
+1° gennaio 2019*
+1° gennaio 2018
+1° gennaio 2018
+1° gennaio 2019*
+1° gennaio 2018
+1° gennaio 2018
+
+DF del 7 dic. 2017 (RU 2017 7699).
+DF del 12 dic. 2016 (RU 2016 5309).
+DF del 5 dic. 2017 (RU 2017 7701).
+DF del 7 dic. 2017 (RU 2017 7703).
+DF del 5 dic. 2017 (RU 2017 7755).
+DF del 7 dic. 2017 (RU 2017 7705).
+DF del 12 dic. 2016 (RU 2016 5317).
+DF del 5 dic. 2017 (RU 2017 7707).
+DF del 7 dic. 2017 (RU 2017 7709).
 DF del 12 dic. 2016 (RU 2016 5311).
 DF del 7 dic. 2017 (RU 2017 7711).
 DF del 7 dic. 2017 (RU 2017 7713).
 DF del 12 dic. 2016 (RU 2016 5315).
 DF del 12 dic. 2016 (RU 2016 5313).
-DF del 7 dic. 2017 (RU 2017 7715).
+DF del 5 dic. 2017 (RU 2017 7715, 2019 87).
 DF del 12 dic. 2016 (RU 2016 5319).
+DF del 13 dic. 2018 (RU 2019 97).
 DF del 7 dic. 2017 (RU 2017 7719).
 DF del 7 dic. 2017 (RU 2017 7721).
+DF del 5 dic. 2017 (RU 2017 7723).
 DF del 5 dic. 2017 (RU 2017 7725).
 DF del 7 dic. 2017 (RU 2017 7727).
-DF del 7 dic. 2017 (RU 2017 7729).
-DF del 7 dic. 2017 (RU 2017 7731).
-DF del 12 dic. 2016 (RU 2016 5321).
-DF del 7 dic. 2017 (RU 2017 7733).
-DF del 7 dic. 2017 (RU 2017 7735).
-DF del 7 dic. 2017 (RU 2017 7737).
-DF del 7 dic. 2017 (RU 2017 7741).
-DF del 7 dic. 2017 (RU 2017 7743).
-DF del 7 dic. 2017 (RU 2017 7739).
-DF del 7 dic. 2017 (RU 2017 7747).
-DF del 7 dic. 2017 (RU 2017 7749).
 
 Scambio automatico di informazioni relative a conti finanziari.
 Acc. multilaterale tra autorità competenti
@@ -2086,23 +2074,84 @@ Acc. multilaterale tra autorità competenti
 
 Con effetto dal
 
-Uruguay49
-Vergini Britanniche, Isole50
+Monaco46
+Montserrat47
+Nauru48
+Norvegia49
+Nuova Zelanda50
+Paesi Bassi: Comuni
+d’oltremare Bonaire,
+Saint’Eustachio e Saba51
+Panama52
+Qatar53
+Russia54
+Saint Kitts e Nevis55
+Saint Vincent e Grenadine56
+San Marino57
+Santa Lucia58
+Seicelle59
+Sudafrica60
+Turks e Caicos, Isole61
+Uruguay62
+Vergini Britanniche, Isole63
 
+1° gennaio 2018
+1° gennaio 2018
+1° gennaio 2019*
+1° gennaio 2017
+1° gennaio 2018
+1° gennaio 2019
+1° gennaio 2019
+1° gennaio 2019*
+1° gennaio 2018
+1° gennaio 2018
+1° gennaio 2018
+1° gennaio 2018
+1° gennaio 2018
+1° gennaio 2018
+1° gennaio 2018
+1° gennaio 2018*
 1° gennaio 2018
 1° gennaio 2018*
 
-* Questi Stati e territori applicano sistematicamente lo
-scambio automatico di informazioni in modo non reciproco,
-sulla base di una notifica secondo la sezione 7 punto 1 lett. b
-dell’Acc. multilaterale. Questo significa che non ricevono
-dati relativi a conti finanziari da parte della Svizzera, ma le
-trasmettono tali informazioni.
-
+* Questi Stati e territori applicano sistematicamente lo scambio automatico di informazioni in modo non reciproco, sulla
+base di una notifica secondo la sezione 7 punto 1 lettera b
+dell’Accordo multilaterale. Questo significa che non ricevono dati relativi a conti finanziari da parte della Svizzera,
+ma le trasmettono tali informazioni.
+46
+47
 48
 49
 50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
 
+DF del 7 dic. 2017 (RU 2017 7729).
+DF del 7 dic. 2017 (RU 2017 7731).
+DF del 13 dic. 2018 (RU 2019 99).
+DF del 12 dic. 2016 (RU 2016 5321).
+DF del 7 dic. 2017 (RU 2017 7733).
+DF del 13 dic. 2018 (RU 2019 101).
+DF del 13 dic. 2018 (RU 2019 103).
+DF del 13 dic. 2018 (RU 2019 95).
+DF del 7 dic. 2017 (RU 2017 7735).
+DF del 7 dic. 2017 (RU 2017 7737).
+DF del 7 dic. 2017 (RU 2017 7741).
+DF del 7 dic. 2017 (RU 2017 7743).
+DF del 7 dic. 2017 (RU 2017 7739).
+DF del 7 dic. 2017 (RU 2017 7747).
+DF del 7 dic. 2017 (RU 2017 7749).
 DF del 7 dic. 2017 (RU 2017 7751).
 DF del 7 dic. 2017 (RU 2017 7753).
 DF del 7 dic. 2017 (RU 2017 7691).
