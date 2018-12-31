@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.11"
 title: "Sozialhilfeverordnung"
 lang: "de"
-version: "2018-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/850.11/versions/2167/show_as_json"
+version: "2019-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/850.11/versions/2649/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3436"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Sozialhilfeverordnung
 
 (SHV)
 
-Vom 25.09.2001 (Stand 01.04.2018)
+Vom 25.09.2001 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Absatz 2 der Kantonsverfassung[^1] sowie gestützt auf die §§ 4c Absatz 3, 6 Absatz 3, 7 Absatz 3, 11 Absatz 4, 18 Absatz 1, 33 Absatz 4, 34 Absatz 2 und 42a Absatz 8 des Sozialhilfegesetzes (SHG) vom 21. Juni 2001[^2], \*
+gestützt auf § 74 Abs. 2 der Kantonsverfassung[^1] sowie gestützt auf die §§ 4c Abs. 3, 6 Abs. 3, 7 Abs. 3, 11 Abs. 4, 18 Abs. 1, 33 Abs. 4, 34 Abs. 2 und 42a Abs. 8 des Sozialhilfegesetzes (SHG) vom 21. Juni 2001[^2], \*
 
 beschliesst:
 
@@ -35,7 +35,7 @@ beschliesst:
 
 <sup>1</sup> Die Sozialhilfebehörden vollziehen die Gemeindeaufgaben des Sozialhilfegesetzes.
 
-<sup>2</sup> Das Kantonale Sozialamt (kurz: Amt) vollzieht die Kantonsaufgaben des Sozialhilfegesetzes. Es ist zuständig für den Vollzug des Bundesgesetzes vom 24. Juni 1977[^4] über die Zuständigkeit für die Unterstützung Bedürftiger (Zuständigkeitsgesetz, ZUG) und verkehrt mit den zuständigen ausserkantonalen und ausländischen Stellen. Es behält einen Verwaltungskostenanteil von 5% an den Unterstützungsbeiträgen ein, die der Kanton aufgrund des Zuständigkeitsgesetzes vereinnahmt. \*
+<sup>2</sup> Das Kantonale Sozialamt (kurz: Amt) vollzieht die Kantonsaufgaben des Sozialhilfegesetzes. Es ist zuständig für den Vollzug des Bundesgesetzes vom 24. Juni 1977[^4] über die Zuständigkeit für die Unterstützung Bedürftiger (Zuständigkeitsgesetz, ZUG) und verkehrt mit den zuständigen ausserkantonalen und ausländischen Stellen. Es behält einen Verwaltungskostenanteil von 5 % an den Unterstützungsbeiträgen ein, die der Kanton aufgrund des Zuständigkeitsgesetzes vereinnahmt. \*
 
 <sup>3</sup> ... \*
 
@@ -67,28 +67,28 @@ beschliesst:
 
 ###### § 9 \* Mass des Grundbedarfs bei Haushalt (§ 6 Abs. 3 SHG)
 
-<sup>1</sup> Das Mass der Unterstützungen an die Aufwendungen für den Grundbedarf beträgt monatlich bei einem Haushalt mit \*
+<sup>1</sup> Das Mass der Unterstützungen an die Aufwendungen für den Grundbedarf beträgt monatlich bei einem Haushalt mit: \*
 
-- a. \* 1 Person CHF 986;
-- b. \* 2 Personen CHF 1'509;
-- c. \* 3 Personen CHF 1'834;
-- d. \* 4 Personen CHF 2'110;
-- e. \* 5 Personen CHF 2'386;
-- f. \* pro weitere Person plus CHF 200.
+- a. \* 1 Person CHF 986.–;
+- b. \* 2 Personen CHF 1'509.–;
+- c. \* 3 Personen CHF 1'834.–;
+- d. \* 4 Personen CHF 2'110.–;
+- e. \* 5 Personen CHF 2'386.–;
+- f. \* pro weitere Person plus CHF 200.–.
 - g. \* …
 - h. \* …
 
-<sup>2</sup> Wohnen unterstützte Personen mit einer anderen Person in einem Konkubinat, wird die Unterstützung für den Grundbedarf entsprechend ihrem Anteil an der Haushaltsgrösse gemäss Absatz 1 reduziert (Kopfquote). \*
+<sup>2</sup> Wohnen unterstützte Personen mit einer anderen Person in einem Konkubinat, wird die Unterstützung für den Grundbedarf entsprechend ihrem Anteil an der Haushaltsgrösse gemäss Abs. 1 reduziert (Kopfquote). \*
 
-<sup>2<sup>bis</sup></sup> Wohnen unterstützte Personen mit anderen Personen in einer Wohngemeinschaft, wird die Unterstützung für den Grundbedarf gemäss Absatz 1 Buchstabe a. um 10% gekürzt. \*
+<sup>2<sup>bis</sup></sup> Wohnen unterstützte Personen mit anderen Personen in einer Wohngemeinschaft, wird die Unterstützung für den Grundbedarf gemäss Abs. 1 Bst. a um 10 % gekürzt. \*
 
-<sup>2<sup>ter</sup></sup> Wohnen unterstützte volljährige Kinder im Haushalt der nicht unterstützten Eltern oder umgekehrt, wird die Unterstützung für den Grundbedarf entsprechend ihrem Anteil an der Haushaltsgrösse gemäss Absatz 1 reduziert (Kopfquote) und um 20% gekürzt. \*
+<sup>2<sup>ter</sup></sup> Wohnen unterstützte volljährige Kinder im Haushalt der nicht unterstützten Eltern oder umgekehrt, wird die Unterstützung für den Grundbedarf entsprechend ihrem Anteil an der Haushaltsgrösse gemäss Abs. 1 reduziert (Kopfquote) und um 20 % gekürzt. \*
 
-<sup>3</sup> Wohnen unterstützte Personen, die zwischen 18 und 25 Jahre alt sind, in einem 1-Personen-Haushalt, beträgt die Unterstützung an ihre Aufwendungen für den Grundbedarf in der Regel monatlich CHF 755. \*
+<sup>3</sup> Wohnen unterstützte Personen, die zwischen 18 und 25 Jahre alt sind, in einem 1-Personen-Haushalt, beträgt die Unterstützung an ihre Aufwendungen für den Grundbedarf in der Regel monatlich CHF 755.–. \*
 
 ###### § 10 Mass des Grundbedarfs ohne Haushalt (§ 6 Abs. 2 SHG)
 
-<sup>1</sup> Bei Personen in einem Heim, in einer Klinik oder in einer ähnlichen Einrichtung richtet sich das Mass der Unterstützungen an die Aufwendungen für den Grundbedarf nach den aktuellen Bedürfnissen der unterstützten Person und beträgt monatlich höchstens CHF 360.
+<sup>1</sup> Bei Personen in einem Heim, in einer Klinik oder in einer ähnlichen Einrichtung richtet sich das Mass der Unterstützungen an die Aufwendungen für den Grundbedarf nach den aktuellen Bedürfnissen der unterstützten Person und beträgt monatlich höchstens CHF 360.–.
 
 <sup>2</sup> Bei bedürftigen Personen, die keinen Unterstützungswohnsitz und keinen Aufenthaltsort haben, sowie bei Personen, die sich gemäss § 21 SHG in einer stationären Therapie befinden, richtet sich das Mass der Unterstützung an die Aufwendungen für den Grundbedarf nach deren aktuellen Bedürfnissen. \*
 
@@ -98,13 +98,13 @@ beschliesst:
 
 <sup>2</sup> Die Sozialhilfebehörden teilen dem Amt die angemessenen Wohnungskosten in ihrer Gemeinde mit und aktualisieren die Angaben bei veränderten Verhältnissen.
 
-<sup>3</sup> Wohnen unterstützte Personen mit anderen Personen im selben Haushalt, wird die Unterstützung an ihre Wohnungskosten entsprechend ihrem Anteil an den angemessenen Wohnungskosten gemäss Absatz 1 reduziert (Kopfquote). \*
+<sup>3</sup> Wohnen unterstützte Personen mit anderen Personen im selben Haushalt, wird die Unterstützung an ihre Wohnungskosten entsprechend ihrem Anteil an den angemessenen Wohnungskosten gemäss Abs. 1 reduziert (Kopfquote). \*
 
 <sup>3<sup>bis</sup></sup> Wohnen unterstützte volljährige Kinder im Haushalt der nicht unterstützten Eltern oder umgekehrt, werden grundsätzlich keine Wohnungskosten angerechnet. \*
 
-<sup>4</sup> Wohnen unterstützte Personen, die zwischen 18 und 25 Jahre alt sind, in einem 1-Personen-Haushalt, beträgt die Unterstützung an die Wohnungskosten in der Regel die Hälfte der angemessenen Wohnungskosten gemäss Absatz 1 für einen 2-Personen- Haushalt. \*
+<sup>4</sup> Wohnen unterstützte Personen, die zwischen 18 und 25 Jahre alt sind, in einem 1-Personen-Haushalt, beträgt die Unterstützung an die Wohnungskosten in der Regel die Hälfte der angemessenen Wohnungskosten gemäss Abs. 1 für einen 2-Personen- Haushalt. \*
 
-<sup>5</sup> Übersteigen die effektiven Wohnungskosten die angemessenen Wohnungskosten gemäss Absatz 1, werden in der Regel die effektiven Kosten während 6 Monaten übernommen. \*
+<sup>5</sup> Übersteigen die effektiven Wohnungskosten die angemessenen Wohnungskosten gemäss Abs. 1, werden in der Regel die effektiven Kosten während 6 Monaten übernommen. \*
 
 ###### § 12 Aufwendungen für obligatorische Versicherungen (§ 6 Abs. 1 SHG)
 
@@ -132,19 +132,19 @@ beschliesst:
 
 ###### § 14 Verfahren bei Zahnarztkosten
 
-<sup>1</sup> Für Unterstützungen an die Aufwendungen für Zahnbehandlungen und Zahnsanierungen gemäss § 13 Buchstaben c und d ist der Sozialhilfebehörde ein Kostenvoranschlag einzureichen.
+<sup>1</sup> Für Unterstützungen an die Aufwendungen für Zahnbehandlungen und Zahnsanierungen gemäss § 13 Bst. c und d ist der Sozialhilfebehörde ein Kostenvoranschlag einzureichen.
 
 <sup>2</sup> Die Sozialhilfebehörde reicht den Kostenvoranschlag der zuständigen zahnärztlichen Person zur Plausibilitätsprüfung ein. \*
 
 <sup>3</sup> Die Finanz- und Kirchendirektion und die Volkswirtschafts- und Gesundheitsdirektion bestimmen gemeinsam die für die Sozialhilfebehörden zuständigen zahnärztlichen Personen aus dem Kreis der im Kanton praktizierenden Zahnärztinnen und Zahnärzte. Sie schliessen mit diesen einen Vertrag mit mindestens folgendem Inhalt ab: \*
 
-- a. Vornahme der Prüfung, ob die eingereichten Kostenvoranschläge hinsichtlich der Einhaltung von § 13 Buchstaben c und d in fachlicher und tariflicher Hinsicht plausibel sind;
+- a. Vornahme der Prüfung, ob die eingereichten Kostenvoranschläge hinsichtlich der Einhaltung von § 13 Bst. c und d in fachlicher und tariflicher Hinsicht plausibel sind;
 - b. unentgeltliche Abgabe einer Empfehlung an die Sozialhilfebehörde;
 - c. kantonale Vergütung der Tätigkeit nach Aufwand.
 
 <sup>4</sup> Die Sozialhilfebehörde kann von der gesuchstellenden Person eine Überprüfung des Kostenvoranschlags durch einen Vertrauenszahnarzt ihrer Wahl verlangen. Die Kosten der Überprüfung trägt die Sozialhilfebehörde. \*
 
-<sup>5</sup> Absätze 2 - 4 gelten sinngemäss auch für Rechnungen für notfallmässig erfolgte Zahnbehandlungen gemäss § 13 Buchstabe c.
+<sup>5</sup> Abs. 2–4 gelten sinngemäss auch für Rechnungen für notfallmässig erfolgte Zahnbehandlungen gemäss § 13 Bst. c.
 
 ###### § 14a \* Tagesbetreuung (§ 6 Abs. 1 SHG)
 
@@ -166,7 +166,7 @@ beschliesst:
 - b. zweckmässige Wohnausstattung,
 - c. ausserordentliche Erwerbsunkosten,
 - c<sup>bis</sup>. \* ausserordentliche Aufwendungen für die Teilnahme an einem Förderungsprogramm oder für die Ausübung einer Beschäftigung,
-- d. \* Aufwendungen für Freizeitaktivitäten von Kindern bis maximal CHF 600 pro Kind und Jahr,
+- d. \* Aufwendungen für Freizeitaktivitäten von Kindern bis maximal CHF 600.– pro Kind und Jahr,
 - d<sup>bis</sup>. \* Aufwendungen von Kindern für notwendige schulische Belange,
 - d<sup>ter</sup>. \* Aufwendungen für den Besuch von Spielgruppen,
 - e. \* ...
@@ -180,20 +180,20 @@ beschliesst:
 
 ###### § 16 Freie Einkünfte und freie Vermögensbeträge (§ 7 Abs. 3 SHG)
 
-<sup>1</sup> Als freie Einkünfte gelten
+<sup>1</sup> Als freie Einkünfte gelten:
 
-- a. \* ein die Selbständigkeit und Selbsthilfe erhaltender und fördernder Anteil am Erwerbseinkommen, jedoch pro Monat mindestens CHF 100 und höchstens CHF 400 pro Person oder CHF 700 pro Haushalt;
-- b. \* zusätzlich CHF 3'000 pro Jahr bei Erwerbseinkommen, das Personen ohne eigenen Haushalt bis zum 20. Altersjahr neben der Ausbildung verdienen;
-- c. ein angemessenes Mass von Genugtuungssummen und Integritätsentschädigungen.
+- a. \* ein die Selbständigkeit und Selbsthilfe erhaltender und fördernder Anteil am Erwerbseinkommen, jedoch pro Monat mindestens CHF 100.– und höchstens CHF 400.– pro Person oder CHF 700.– pro Haushalt;
+- b. \* zusätzlich CHF 3'000.– pro Jahr bei Erwerbseinkommen, das Personen ohne eigenen Haushalt bis zum 20. Altersjahr neben der Ausbildung verdienen;
+- c. ein angemessenes Mass von Genugtuungssummen und Integritätsentschädigungen;
 - d. \* Gefälligkeitszuwendungen bei der Teilnahme an einem Förderungsprogramm oder bei der Ausübung einer Beschäftigung.
 
-<sup>2</sup> Die freien Vermögensbeträge betragen für \*
+<sup>2</sup> Die freien Vermögensbeträge betragen für: \*
 
-- a. \* 1 unterstützte Person: CHF 2'200;
-- b. \* 2 unterstützte Personen: CHF 3'400;
-- c. \* 3 unterstützte Personen: CHF 4'200;
-- d. \* 4 unterstützte Personen: CHF 4'700;
-- e. \* 5 und mehr unterstützte Personen: CHF 5'300.
+- a. \* 1 unterstützte Person: CHF 2'200.–;
+- b. \* 2 unterstützte Personen: CHF 3'400.–;
+- c. \* 3 unterstützte Personen: CHF 4'200.–;
+- d. \* 4 unterstützte Personen: CHF 4'700.–;
+- e. \* 5 und mehr unterstützte Personen: CHF 5'300.–.
 
 <sup>3</sup> … \*
 
@@ -203,7 +203,7 @@ beschliesst:
 
 ###### § 17a \* Pflichten der unterstützten Person (§ 11 Abs. 2 SHG)
 
-<sup>1</sup> Die unterstützte Person ist insbesondere verpflichtet,
+<sup>1</sup> Die unterstützte Person ist insbesondere verpflichtet:
 
 - a. die zur Bemessung der Unterstützung benötigten Auskünfte vollständig und wahrheitsgetreu zu geben, Einsicht in die zweckdienlichen Unterlagen zu gewähren sowie die notwendige Vollmacht zu unterzeichnen;
 - b. unaufgefordert Veränderungen der unterstützungsrelevanten Sachverhalte umgehend zu melden;
@@ -219,27 +219,27 @@ beschliesst:
 
 ###### § 18 \* Herabsetzung (§ 11 Abs. 3 SHG)
 
-<sup>1</sup> Die Unterstützung darf aufgrund schuldhafter Verletzung der Pflichten höchstens um 30% des Masses des Grundbedarfs gemäss § 9 herabgesetzt werden. \*
+<sup>1</sup> Die Unterstützung darf aufgrund schuldhafter Verletzung der Pflichten höchstens um 30 % des Masses des Grundbedarfs gemäss § 9 herabgesetzt werden. \*
 
 <sup>2</sup> Die Herabsetzung ist anzudrohen und angemessen zu befristen. \*
 
 <sup>3</sup> Die Unterstützung ist befristet bis maximal 1 Jahr auf Nothilfe herabzusetzen, wenn \*
 
-- a. die Unterstützung aufgrund schuldhafter Pflichtverletzung gemäss Absatz 1 um das Höchstmass herabgesetzt wurde,
+- a. die Unterstützung aufgrund schuldhafter Pflichtverletzung gemäss Abs. 1 um das Höchstmass herabgesetzt wurde,
 - b. die Pflichtverletzung andauert oder erneut Pflichten verletzt werden, und
 - c. die Herabsetzung auf Nothilfe angedroht wurde.
 
-<sup>4</sup> Verletzen unterstützte Personen schuldhaft ihre Pflichten gemäss § 17a Buchstaben c, f, h und i, wird die Unterstützung nach vorgängiger Androhung direkt auf Nothilfe herabgesetzt. \*
+<sup>4</sup> Verletzen unterstützte Personen schuldhaft ihre Pflichten gemäss § 17a Bst. c, f, h und i, wird die Unterstützung nach vorgängiger Androhung direkt auf Nothilfe herabgesetzt. \*
 
-<sup>5</sup> Neben den Wohnungskosten und den Kosten gemäss § 13 umfasst die Nothilfe gemäss den Absätzen 3 und 4 pro Person und Tag CHF 10 für die Aufwendungen an den Lebensunterhalt. \*
+<sup>5</sup> Neben den Wohnungskosten und den Kosten gemäss § 13 umfasst die Nothilfe gemäss den Abs. 3 und 4 pro Person und Tag CHF 10.– für die Aufwendungen an den Lebensunterhalt. \*
 
 <sup>6</sup> Auf besondere Bedürfnisse ist Rücksicht zu nehmen. \*
 
 ###### § 18a \* Nothilfe (§ 4c Abs. 2 SHG)
 
-<sup>1</sup> Die Nothilfe gemäss § 4c SHG umfasst in erster Linie die Kosten der Heimreise.
+<sup>1</sup> Die Nothilfe gemäss § 4c SHG umfasst in 1. Linie die Kosten der Heimreise.
 
-<sup>2</sup> In zweiter Linie umfasst die Nothilfe eine angemessene Unterbringung, medizinische Notversorgung und CHF 8 pro Person und Tag. Diese decken pauschal alle Aufwendungen für den Lebensunterhalt ab und sind nach Möglichkeit in Form von Sachleistungen abzugeben.
+<sup>2</sup> In 2. Linie umfasst die Nothilfe eine angemessene Unterbringung, medizinische Notversorgung und CHF 8.– pro Person und Tag. Diese decken pauschal alle Aufwendungen für den Lebensunterhalt ab und sind nach Möglichkeit in Form von Sachleistungen abzugeben.
 
 <sup>3</sup> Auf besondere Bedürfnisse ist Rücksicht zu nehmen.
 
@@ -251,9 +251,15 @@ beschliesst:
 
 <sup>1</sup> Der Kanton entschädigt die Gemeinden für die Kosten der Unterstützung bedürftiger Personen, die im Kanton weilen und keine Niederlassung im Kanton haben.
 
+<sup>2</sup> Der Kanton entrichtet den Gemeinden die Aufwendungen quartalsweise. \*
+
+<sup>3</sup> Die Abrechnung ist spätestens 3 Monate nach Quartalsende dem Kanton einzureichen. \*
+
+<sup>4</sup> Bei nicht fristgemässer Einreichung verwirkt der Anspruch. \*
+
 ###### § 21 Kantonale Entschädigungen an die Gemeinden für Flüchtlinge
 
-<sup>1</sup> Der Kanton entschädigt die Gemeinden für die Kosten für die anerkannten Flüchtlinge und die Schutzbedürftigen mit Aufenthaltsbewilligung für
+<sup>1</sup> Der Kanton entschädigt die Gemeinden für die Kosten für die anerkannten Flüchtlinge und die Schutzbedürftigen mit Aufenthaltsbewilligung für:
 
 - a. den Grundbedarf,
 - b. die Wohnung,
@@ -263,7 +269,15 @@ beschliesst:
 
 <sup>2</sup> Die Dauer der Entschädigung richtet sich nach der Dauer der erhaltenen Bundesgelder.
 
-<sup>3</sup> Der Kanton entrichtet den Gemeinden jährlich die erhaltenen, nicht verwendeten Bundesgelder, soweit diese eine ständige kantonale Rückbehaltsreserve von CHF 100'000 übersteigen.
+<sup>2<sup>bis</sup></sup> Der Kanton entrichtet den Gemeinden die Aufwendungen quartalsweise. \*
+
+<sup>2<sup>ter</sup></sup> Die Abrechnung ist spätestens 3 Monate nach Quartalsende dem Kanton einzureichen. \*
+
+<sup>2<sup>quater</sup></sup> Bei nicht fristgemässer Einreichung verwirkt der Anspruch. \*
+
+<sup>2<sup>quinquies</sup></sup> Die Entschädigung für die Eingliederung erfolgt unter Vorbehalt einer möglichen Rückerstattungspflicht gegenüber dem Bund. \*
+
+<sup>3</sup> Der Kanton entrichtet den Gemeinden jährlich die erhaltenen, nicht verwendeten Bundesgelder, exkl. Integrationspauschale, soweit diese eine ständige kantonale Rückbehaltsreserve von CHF 100'000.– übersteigen. \*
 
 ###### § 22 Weitere Zahlungen für Spezialfälle
 
@@ -287,7 +301,7 @@ beschliesst:
 
 <sup>3</sup> Für die Rückerstattung wird die Hälfte vom Einkommensüberschuss herangezogen. \*
 
-<sup>4</sup> Anerkannte Einnahmen gemäss Absatz 2 sind: \*
+<sup>4</sup> Anerkannte Einnahmen gemäss Abs. 2 sind: \*
 
 - a. Nettoeinkommen;
 - b. 13. Monatslohn, Bonus und Gratifikation;
@@ -298,7 +312,7 @@ beschliesst:
 - g. Vermögenserträge;
 - h. Unterhaltsansprüche.
 
-<sup>5</sup> Anerkannte Ausgaben gemäss Absatz 2 sind: \*
+<sup>5</sup> Anerkannte Ausgaben gemäss Abs. 2 sind: \*
 
 - a. allgemeiner Lebensbedarf pro Jahr:
   -  alleinstehend
@@ -308,11 +322,11 @@ beschliesst:
   -  jedes weitere Kind
 - b. Mietzins inkl. Nebenkosten;
 - c. Hypothekarzins;
-- d. Nebenkosten bei selbstbewohntem Eigentum im Umfang von jährlich CHF 1‘680;
+- d. Nebenkosten bei selbstbewohntem Eigentum im Umfang von jährlich CHF 1‘680.–;
 - e. Gebäudeunterhaltskosten;
-- f. Gewinnungskosten von maximal CHF 3‘000 pro Jahr;
+- f. Gewinnungskosten von maximal CHF 3‘000.– pro Jahr;
 - g. Grundversicherung der Kranken- und Unfallversicherung;
-- h. weitere Gesundheitskosten, jedoch maximal CHF 2‘500 pro Person/Jahr;
+- h. weitere Gesundheitskosten, jedoch maximal CHF 2‘500.– pro Person/Jahr;
 - i. Fremdbetreuungskosten von Kindern;
 - j. Bundes-, Staats- und Gemeindesteuern.
 
@@ -322,7 +336,7 @@ beschliesst:
 - b. bei Ehepaaren, eingetragener Partnerschaft, gefestigten Konkubinatspaaren
 - c. für jedes Kind zusätzlich
 
-<sup>7</sup> Im Rahmen der Rückerstattungsüberprüfung gilt die Mitwirkungspflicht der unterstützten Person gemäss § 11 Absatz 2 SHG sinngemäss. \*
+<sup>7</sup> Im Rahmen der Rückerstattungsüberprüfung gilt die Mitwirkungspflicht der unterstützten Person gemäss § 11 Ab. 2 SHG sinngemäss. \*
 
 <sup>8</sup> Es kommt das im Zeitpunkt der Überprüfung geltende Recht zur Anwendung. Ausgeschlossen sind Rückforderungen, die nach Massgabe des bis Ende 2015 geltenden Rechts bereits verjährt waren. \*
 
@@ -330,9 +344,9 @@ beschliesst:
 
 ###### § 24a \* Aufwandsentschädigung (§ 33 Abs. 4 SHG) \*
 
-<sup>1</sup> Der Tarif nach Zeitaufwand beträgt CHF 90 pro Stunde. \*
+<sup>1</sup> Der Tarif nach Zeitaufwand beträgt CHF 90.– pro Stunde. \*
 
-<sup>2</sup> Auslagen für Porti und Kopien werden zusätzlich in Rechnung gestellt. Für Fotokopien wird CHF 1 pro Kopie erhoben. Die Auslagen für Porti werden nach effektiven Kosten festgelegt. \*
+<sup>2</sup> Auslagen für Porti und Kopien werden zusätzlich in Rechnung gestellt. Für Fotokopien wird CHF 1.– pro Kopie erhoben. Die Auslagen für Porti werden nach effektiven Kosten festgelegt. \*
 
 # 3 Eingliederung
 
@@ -346,7 +360,7 @@ beschliesst:
 
 ###### § 25a \* Betreuungspauschale (§ 18 Abs. 1 SHG))
 
-<sup>1</sup> Die Betreuungspauschale beträgt monatlich CHF 400.
+<sup>1</sup> Die Betreuungspauschale beträgt monatlich CHF 400.–.
 
 ###### § 25b \* Kantonsvergütungen (§ 34 Abs. 2 SHG))
 
@@ -354,8 +368,14 @@ beschliesst:
 
 <sup>2</sup> Die Obergrenze der Kantonsvergütungen beträgt pro unterstützte Person und Monat:
 
-- a. CHF 900 bei Förderungsprogrammen,
-- b. CHF 300 bei Beschäftigungen.
+- a. CHF 900.– bei Förderungsprogrammen,
+- b. CHF 300.– bei Beschäftigungen.
+
+<sup>3</sup> Der Kanton entrichtet den Gemeinden die Aufwendungen quartalsweise. \*
+
+<sup>4</sup> Die Abrechnung ist spätestens 3 Monate nach Quartalsende dem Kanton einzureichen. \*
+
+<sup>5</sup> Bei nicht fristgemässer Einreichung verwirkt der Anspruch. \*
 
 ###### § 25c \* Kompetenzzentrum
 
@@ -421,7 +441,7 @@ beschliesst:
 - b. eine Beschreibung des Verdachts und die ihn begründenden Tatsachen;
 - c. die Ergebnisse der bereits erfolgten Abklärungen;
 - d. eine klare Umschreibung der erforderlichen Abklärungen und der Beweismittel, die eingesetzt werden dürfen;
-- e. bei Beweismittel gemäss § 42a Absatz 6 SHG) eine zeitliche Begrenzung.
+- e. bei Beweismittel gemäss § 42a Abs. 6 SHG) eine zeitliche Begrenzung.
 
 <sup>4</sup> Treten im Verlauf einer Leistungsabklärung neue Verdachtsmomente auf, die ebenfalls anhand einer Leistungsabklärung abgeklärt werden sollen, so ist dafür ein neuer Auftrag erforderlich.
 
@@ -433,7 +453,11 @@ beschliesst:
 
 <sup>8</sup> Der Bericht enthält Angaben über die Anzahl der Leistungsabklärungen, die Ergebnisse, die Sanktionen, die Dauer und Kosten der Abklärungen, eingereichte Strafanzeigen sowie gegebenenfalls die Namen der beauftragten Dritten.
 
-# 5 Schlussbestimmungen
+# 5 Übergangs- und Schlussbestimmungen \*
+
+###### § 31b \* Übergangsbestimmung der Änderung vom 11. Dezember 2018
+
+<sup>1</sup> Die Gemeinden können dem Kanton noch nicht eingereichte Abrechnungen für die Perioden vor Inkraftsetzung der Verordnungsänderung vom 11. Dezember 2018 gestützt auf die §§ 20, 21 und 25b bis zum 30. Juni 2019 einreichen; widrigenfalls verwirkt der Anspruch.
 
 ###### § 32 Auflösung des Fürsorgevermögens
 
@@ -464,7 +488,7 @@ beschliesst:
 - a. § 1 der Verordnung vom 6. April 1999[^14] über die Zuordnung der Dienststellen,
 - b. §§ 11, 15 und 16 der Kantonalen Asylverordnung vom 20. Februar 2001[^15].
 
-<sup>2</sup> Die Bezeichnung «Kantonales Armensekretariat» wird im Regierungsratsbeschluss vom 9. Februar 1951[^16] betreffend Bezeichnung der zuständigen Behörden gemäss Artikel 217 Ziffer 2 des Schweizerischen Strafgesetzbuches durch «Kantonales Sozialamt» ersetzt.
+<sup>2</sup> Die Bezeichnung «Kantonales Armensekretariat» wird im Regierungsratsbeschluss vom 9. Februar 1951[^16] betreffend Bezeichnung der zuständigen Behörden gemäss Art. 217 Ziff. 2 des Schweizerischen Strafgesetzbuches durch «Kantonales Sozialamt» ersetzt.
 
 ###### § 37 Änderung der Gemeindefinanzverordnung
 
@@ -630,6 +654,19 @@ GS 34.0262
 | 10.01.2017 | 08.04.2017 | § 31 Abs. 1 | geändert | GS 2017.002 |
 | 20.03.2018 | 01.04.2018 | § 24 Abs. 8 | eingefügt | GS 2018.022 |
 | 20.03.2018 | 01.04.2018 | § 24 Abs. 9 | eingefügt | GS 2018.022 |
+| 11.12.2018 | 01.01.2019 | § 20 Abs. 2 | eingefügt | GS 2018.080 |
+| 11.12.2018 | 01.01.2019 | § 20 Abs. 3 | eingefügt | GS 2018.080 |
+| 11.12.2018 | 01.01.2019 | § 20 Abs. 4 | eingefügt | GS 2018.080 |
+| 11.12.2018 | 01.01.2019 | § 21 Abs. 2<sup>bis</sup> | eingefügt | GS 2018.080 |
+| 11.12.2018 | 01.01.2019 | § 21 Abs. 2<sup>ter</sup> | eingefügt | GS 2018.080 |
+| 11.12.2018 | 01.01.2019 | § 21 Abs. 2<sup>quater</sup> | eingefügt | GS 2018.080 |
+| 11.12.2018 | 01.01.2019 | § 21 Abs. 2<sup>quinquies</sup> | eingefügt | GS 2018.080 |
+| 11.12.2018 | 01.01.2019 | § 21 Abs. 3 | geändert | GS 2018.080 |
+| 11.12.2018 | 01.01.2019 | § 25b Abs. 3 | eingefügt | GS 2018.080 |
+| 11.12.2018 | 01.01.2019 | § 25b Abs. 4 | eingefügt | GS 2018.080 |
+| 11.12.2018 | 01.01.2019 | § 25b Abs. 5 | eingefügt | GS 2018.080 |
+| 11.12.2018 | 01.01.2019 | Titel 5 | geändert | GS 2018.080 |
+| 11.12.2018 | 01.01.2019 | § 31b | eingefügt | GS 2018.080 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -719,7 +756,15 @@ GS 34.0262
 | § 18a | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
 | § 19 | 16.10.2007 | 01.01.2008 | aufgehoben | GS 36.308 |
 | § 20 | 27.04.2010 | 01.07.2010 | totalrevidiert | GS 37.66 |
+| § 20 Abs. 2 | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
+| § 20 Abs. 3 | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
+| § 20 Abs. 4 | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
 | § 21 Abs. 1, Bst. e. | 16.10.2007 | 01.01.2008 | geändert | GS 36.308 |
+| § 21 Abs. 2<sup>bis</sup> | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
+| § 21 Abs. 2<sup>ter</sup> | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
+| § 21 Abs. 2<sup>quater</sup> | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
+| § 21 Abs. 2<sup>quinquies</sup> | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
+| § 21 Abs. 3 | 11.12.2018 | 01.01.2019 | geändert | GS 2018.080 |
 | § 23 Abs. 1 | 27.04.2010 | 01.07.2010 | geändert | GS 37.66 |
 | § 23 Abs. 1 | 27.04.2010 | 01.07.2010 | geändert | GS 37.66 |
 | § 23 Abs. 1 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
@@ -746,6 +791,9 @@ GS 34.0262
 | § 25 | 19.11.2013 | 01.01.2014 | totalrevidiert | GS 38.301 |
 | § 25a | 19.11.2013 | 01.01.2014 | totalrevidiert | GS 38.301 |
 | § 25b | 19.11.2013 | 01.01.2014 | eingefügt | GS 38.301 |
+| § 25b Abs. 3 | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
+| § 25b Abs. 4 | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
+| § 25b Abs. 5 | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
 | § 25c | 19.11.2013 | 01.01.2014 | eingefügt | GS 38.301 |
 | § 26 | 19.11.2013 | 01.01.2014 | totalrevidiert | GS 38.301 |
 | § 26 | 24.11.2015 | 01.01.2016 | aufgehoben | GS 2015.072 |
@@ -777,12 +825,14 @@ GS 34.0262
 | § 30 Abs. 1<sup>bis</sup> | 10.01.2017 | 08.04.2017 | eingefügt | GS 2017.002 |
 | § 31 Abs. 1 | 10.01.2017 | 08.04.2017 | geändert | GS 2017.002 |
 | § 31a | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
+| Titel 5 | 11.12.2018 | 01.01.2019 | geändert | GS 2018.080 |
+| § 31b | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
 
-[^1]: GS 29.276, SGS 100
-[^2]: GS 34.143, SGS 850
-[^3]: GS 34.0143, SGS 850
+[^1]: SGS 100
+[^2]: SGS 850
+[^3]: SGS 850
 [^4]: SR 851.1
-[^5]: GS 24.293, SGS 180
+[^5]: SGS 180
 [^6]: Verordnung des Eidgenössischen Departements des Innern vom 29. Dezember 1997 über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen (ELKV), SR 831.301.1.
 [^7]: GS 33.414, SGS 180.10
 [^8]: GS 33.0634, SGS 140.25
@@ -791,11 +841,11 @@ GS 34.0262
 [^11]: GS 34.271
 [^12]: GS 33.1471, SGS 150.11
 [^13]: GS 34.272
-[^14]: GS 33.0641, SGS 140.11
-[^15]: GS 34.49, SGS 850.19
-[^16]: A 1951 I 106, SGS 241.11
-[^17]: GS 33.414, SGS 180.10
+[^14]: GS 33.0641
+[^15]: GS 34.49
+[^16]: A 1951 I 106
+[^17]: GS 33.414
 [^18]: GS 34.272
-[^19]: GS 28.274, SGS 331.14
+[^19]: GS 28.274
 [^20]: GS 34.273
 [^21]: GS 32.950, SGS 851.12
