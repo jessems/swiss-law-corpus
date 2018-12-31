@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/853"
 title: "Legge federale del 19 giugno 2015 sulle infrastrutture del mercato finanziario e il comportamento sul mercato nel commercio di valori mobiliari e derivati (Legge sull'infrastruttura finanziaria, LInFi)"
 short: "LInFi"
 lang: "it"
-version: "2017-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20170801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-853-20170801-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-853-20190101-it-pdf-a-1.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ di valori mobiliari e derivati
 958.1
 
 (Legge sull’infrastruttura finanziaria, LInFi)
-del 19 giugno 2015 (Stato 1° agosto 2017)
+del 19 giugno 2015 (Stato 1° gennaio 2019)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 95 e 98 capoversi 1 e 2 della Costituzione federale1;
@@ -901,7 +901,7 @@ cazioni necessarie alla trasparenza del commercio di valori mobiliari.
 10
 11
 
-L’art. 8, cpv. 1, lett. b a d nonché cpv. 3 non sono ancora in vigore.
+Art. 8 cpv. 1 lett. c e d non sono mai entrati in vigore.
 RS 221.302
 
 13
@@ -1877,6 +1877,7 @@ i mezzi predisposti a tal fine;
 c.
 
 la persona responsabile della liquidazione.
+
 RS 221.302
 RS 956.1
 RS 220
@@ -1919,10 +1920,11 @@ Art. 88
 
 Misure in caso di insolvenza
 
-1 Salvo disposizione contraria della presente legge, alle infrastrutture del mercato
+1 Salvo
 
-finanziario si applicano per analogia gli articoli 24–37 e 37d–37g della legge dell’8
-novembre 193417 sulle banche.
+disposizione contraria della presente legge, alle infrastrutture del mercato finanziario si applicano per analogia gli articoli 24–37 e 37d–37g, eccetto
+l’articolo 37g capoverso 4bis, della legge dell’8 novembre 193417 sulle banche.18
+
 2 Nel caso di infrastrutture del mercato finanziario di rilevanza sistemica, la FINMA
 
 consulta la BNS prima di adottare misure in caso di insolvenza.
@@ -1939,29 +1941,30 @@ sul momento preciso della loro entrata in vigore.
 sistema di pagamento da un partecipante nei confronti del quale è stata ordinata una
 misura applicabile in caso di insolvenza è giuridicamente vincolante ed efficace nei
 confronti di terzi se:
+a.
 
 16
 17
+18
 
 28
 
-a.
-
 è stata impartita prima che fosse ordinata la misura ed è divenuta irrevocabile secondo le regole dell’infrastruttura del mercato finanziario; o
-
-b.
-
-è stata eseguita il giorno operativo, definito secondo le regole dell’infrastruttura del mercato finanziario, durante il quale la misura è stata ordinata, sem-
 
 RS 956.1
 RS 952.0
+Nuovo testo giusta il n. 3 dell’all. alla LF del 16 mar. 2018, in vigore dal 1° gen. 2019
+(RU 2018 3263; FF 2017 3531).
 
 L sull’infrastruttura finanziaria
 
+b.
+
 958.1
 
-pre che l’infrastruttura del mercato finanziario fornisca la prova che non
+è stata eseguita il giorno operativo, definito secondo le regole dell’infrastruttura del mercato finanziario, durante il quale la misura è stata ordinata, sempre che l’infrastruttura del mercato finanziario fornisca la prova che non
 aveva o non doveva avere conoscenza della misura ordinata.
+
 3 Il capoverso 2 si applica se:
 
 a.
@@ -2031,7 +2034,6 @@ conclusi in precedenza tra il partecipante e il partecipante indiretto.
 zazione ad opera del partecipante secondo l’articolo 90 capoverso 1 lettera a e b
 sono scorporate a favore dei clienti del partecipante indiretto e dei suoi partecipanti
 indiretti.
-
 29
 
 958.1
@@ -2065,26 +2067,26 @@ Campo di applicazione
 finanziarie e non finanziarie che hanno la loro sede in Svizzera.
 2 Per controparti finanziarie s’intendono:
 
-18
 19
 20
 21
+22
 
 30
 
 a.
 
 le banche ai sensi dell’articolo 1 capoverso 1 della legge dell’8 novembre
-193418 sulle banche;
+193419 sulle banche;
 
 b.
 
 i commercianti di valori mobiliari ai sensi dell’articolo 2 lettera d della legge
-del 24 marzo 199519 sulle borse;
+del 24 marzo 199520 sulle borse;
 
 c.
 
-le imprese di assicurazione e riassicurazione ai sensi dell’articolo 2 capoverso 1 lettera a della legge del 17 dicembre 200420 sulla sorveglianza degli
+le imprese di assicurazione e riassicurazione ai sensi dell’articolo 2 capoverso 1 lettera a della legge del 17 dicembre 200421 sulla sorveglianza degli
 assicuratori;
 
 d.
@@ -2096,7 +2098,7 @@ e.
 
 le direzioni dei fondi e i gestori patrimoniali di investimenti collettivi di
 capitale di cui all’articolo 13 capoverso 2 lettere a ed f della legge del
-23 giugno 200621 sugli investimenti collettivi;
+23 giugno 200622 sugli investimenti collettivi;
 
 f.
 
@@ -2115,7 +2117,7 @@ g.
 958.1
 
 gli istituti di previdenza e le fondazioni d’investimento di cui agli articoli
-48–53k della legge federale del 25 giugno 198222 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
+48–53k della legge federale del 25 giugno 198223 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
 
 3 Per controparti non finanziarie s’intendono le imprese che non sono controparti
 finanziarie.
@@ -2178,7 +2180,7 @@ le operazioni in derivati su merci che:
 
 tolo se ciò è conforme a standard internazionali riconosciuti.
 
-22
+23
 
 RS 831.40
 
@@ -2465,7 +2467,7 @@ Art. 106
 Conservazione dei documenti giustificativi
 
 Le controparti devono conservare i documenti giustificativi delle loro operazioni in
-derivati conformemente alle disposizioni dell’articolo 958f CO23.
+derivati conformemente alle disposizioni dell’articolo 958f CO24.
 
 Sezione 4: Riduzione dei rischi
 Art. 107
@@ -2478,7 +2480,7 @@ di una controparte centrale autorizzata o riconosciuta dalla FINMA vanno osserva
 gli obblighi della presente sezione.
 2 Tali obblighi non si applicano:
 
-23
+24
 
 RS 220
 
@@ -2696,7 +2698,7 @@ Art. 116
 
 Competenze
 
-1 Gli uffici di revisione di cui agli articoli 727 e 727a CO24 verificano, nel quadro
+1 Gli uffici di revisione di cui agli articoli 727 e 727a CO25 verificano, nel quadro
 
 della loro revisione, l’osservanza delle disposizioni del presente capitolo da parte
 delle controparti.
@@ -2705,7 +2707,7 @@ delle controparti.
 
 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
 
-24
+25
 
 38
 
@@ -2722,7 +2724,7 @@ Rendiconto e avviso
 1 Le società di audit rendono conto alla FINMA.
 2 In presenza di infrazioni agli obblighi del presente capitolo si applicano gli obbli-
 
-ghi di avviso di cui all’articolo 728c capoversi 1 e 2 CO25.
+ghi di avviso di cui all’articolo 728c capoversi 1 e 2 CO26.
 3 Se, nonostante l’avviso da parte dell’ufficio di revisione, l’impresa non adotta
 
 misure adeguate, l’ufficio di revisione segnala le infrazioni al Dipartimento federale
@@ -2777,7 +2779,7 @@ chiuda o ridimensioni le posizioni i cui limiti sono stati superati.
 
 zione e ai loro clienti.
 
-25
+26
 
 RS 220
 
@@ -2962,7 +2964,7 @@ Infrastrutture finanziarie
 società possono stabilire nel loro statuto che l’assuntore non è obbligato a presentare
 un’offerta pubblica d’acquisto secondo gli articoli 135 e 163.
 4 Una società può introdurre in qualsiasi momento nel proprio statuto una disposizione ai sensi del capoverso 3, purché questo non costituisca nei confronti degli
-azionisti un pregiudizio ai sensi dell’articolo 706 CO26.
+azionisti un pregiudizio ai sensi dell’articolo 706 CO27.
 
 Art. 126
 
@@ -3010,11 +3012,11 @@ Verifica dell’offerta
 
 1 Prima della pubblicazione, l’offerente deve sottoporre l’offerta alla verifica di una
 
-società di audit abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9a capoverso 1 LSR27 oppure alla verifica di un commerciante
+società di audit abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9a capoverso 1 LSR28 oppure alla verifica di un commerciante
 di valori mobiliari.
 
-26
 27
+28
 
 42
 
@@ -3064,7 +3066,7 @@ le norme di lealtà in materia di OPA;
 d.
 
 la verifica dell’offerta da parte di una società di audit abilitata dall’Autorità
-federale di sorveglianza dei revisori conformemente all’articolo 9a capoverso 1 LSR28 oppure da parte di un commerciante di valori mobiliari;
+federale di sorveglianza dei revisori conformemente all’articolo 9a capoverso 1 LSR29 oppure da parte di un commerciante di valori mobiliari;
 
 e.
 
@@ -3092,7 +3094,7 @@ esito il consiglio di amministrazione non può compiere negozi giuridici che mod
 decisioni dell’assemblea generale non sottostanno a questa limitazione e possono
 essere eseguite indipendentemente dal fatto che siano state emanate prima o dopo la
 pubblicazione dell’offerta.
-28
+29
 
 RS 221.302
 
@@ -3278,7 +3280,7 @@ Procedura dinanzi alla Commissione
 
 1 Fatte salve le seguenti eccezioni, alla procedura della Commissione si applicano le
 
-disposizioni della legge federale del 20 dicembre 196829 sulla procedura amministrativa.
+disposizioni della legge federale del 20 dicembre 196830 sulla procedura amministrativa.
 2 Nelle procedure concernenti le OPA hanno qualità di parte:
 
 a.
@@ -3317,7 +3319,7 @@ vata. In tale caso la Commissione trasmette i suoi atti alla FINMA.
 3 L’articolo 139 capoversi 1, 4 e 5 si applica alla procedura di ricorso dinanzi alla
 
 FINMA.
-29
+30
 
 46
 
@@ -3334,7 +3336,7 @@ Procedura di ricorso al Tribunale amministrativo federale
 1 Le decisioni della FINMA in materia di OPA possono essere impugnate con ricor-
 
 so al Tribunale amministrativo federale conformemente alla legge del 17 giugno
-200530 sul Tribunale amministrativo federale.
+200531 sul Tribunale amministrativo federale.
 2 Il ricorso deve essere presentato entro un termine di dieci giorni dalla notifica della
 
 decisione. Il ricorso non ha effetto sospensivo.
@@ -3383,7 +3385,7 @@ Manipolazione del mercato
 
 1 Agisce in maniera illecita chiunque:
 
-30
+31
 
 a.
 
@@ -3439,7 +3441,7 @@ Art. 145
 Strumenti di vigilanza secondo la LFINMA
 
 Gli strumenti di vigilanza secondo gli articoli 29 capoverso 1, 30, 32, 34 e 35
-LFINMA31 si applicano a tutte le persone che violano gli articoli 120, 121, 124, 142
+LFINMA32 si applicano a tutte le persone che violano gli articoli 120, 121, 124, 142
 o 143.
 Art. 146
 
@@ -3460,7 +3462,7 @@ Violazione del segreto professionale
 
 que, intenzionalmente:
 
-31
+32
 
 48
 
@@ -3754,11 +3756,11 @@ Art. 164
 
 negoziazione o un sistema organizzato di negoziazione) soltanto se opportuno alla
 luce degli sviluppi internazionali.
-Data dell’entrata in vigore: 1° gennaio 201632
-Art. 112–115: 1° agosto 201733
+Data dell’entrata in vigore: 1° gennaio 201633
+Art. 112–115: 1° agosto 201734
 
-32
 33
+34
 
 DCF del 25 nov. 2015.
 O del 5 lug. 2017 (RU 2017 3713).
@@ -3774,9 +3776,9 @@ Allegato
 
 Modifica di altri atti normativi
 Le leggi qui appresso sono modificate come segue:
-...34
+...35
 
-34
+35
 
 54
 
