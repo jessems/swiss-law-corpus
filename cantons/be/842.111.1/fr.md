@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "842.111.1"
 title: "Kantonale Krankenversicherungsverordnung"
 lang: "fr"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/103294/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/103301/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19920"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 cantonale sur l'assurance-maladie (OCAMal)
-du 25.10.2000 (état au 01.05.2018)
+du 25.10.2000 (état au 01.01.2019)
 
 Le Conseil-exécutif du canton de Berne,
 vu la loi du 6 juin 2000 portant introduction des lois fédérales sur l'assurancemaladie, sur l'assurance-accidents et sur l'assurance militaire (LiLAMAM) 1) ,
@@ -112,10 +112,12 @@ Ne sont pas réputés membres de la famille les personnes qui ont 18 ans révolu
 Art. 6 *
 
 Situation financière
-a Calcul *
+a Calcul pour les personnes soumises à la procédure de taxation
+fiscale ordinaire *
 1
-La situation financière est déterminée sur la base du revenu net au sens des
-articles 30 à 39 de la loi du 21 mai 2000 sur les impôts (LI) 1) ainsi que de la fortune nette au sens des articles 48 à 63 LI. *
+La situation financière des personnes taxées selon la procédure ordinaire est
+déterminée sur la base du revenu net au sens des articles 30 à 39 de la loi du
+21 mai 2000 sur les impôts (LI)1) ainsi que de la fortune nette au sens des articles 48 à 63 LI. *
 2
 
 La fortune en usufruit est réputée élément de la fortune nette de l’usufruitier
@@ -138,8 +140,6 @@ e
 f
 g
 
-h
-
 1)
 2)
 3)
@@ -155,9 +155,6 @@ les excédents de pertes et les pertes au sens de l’article 35 LI sont ajouté
 la déduction accordée aux époux qui exercent tous deux une activité lucrative et la déduction accordée pour le conjoint qui seconde l’autre dans
 son entreprise au sens de l’article 38, alinéa 2 LI ne sont pas prises en
 considération;
-les cotisations de prévoyance professionnelle (2e pilier) qui ne sont pas
-comprises dans le calcul du salaire net II et n’ont pas été comptabilisées
-comme charges sont ajoutées;
 
 RSB 661.11
 Ancien alinéa 4
@@ -167,13 +164,31 @@ Ancien alinéa 2
 
 4
 
+les cotisations de prévoyance professionnelle (2e pilier) qui ne sont pas
+comprises dans le calcul du salaire net II et n’ont pas été comptabilisées
+comme charges sont ajoutées;
+i
 les cotisations de prévoyance individuelle liée (3 e pilier a) jusqu’à concurrence du montant maximal admis par le droit fédéral pour les personnes
 exerçant une activité lucrative dépendante sont ajoutées;
 k * les frais provoqués par la maladie ou les accidents au sens de l’article
 38a, lettre b LI sont ajoutés.
 5
 …*
-i
+h
+
+Art. 6a *
+a1 Calcul pour les personnes imposées à la source
+1
+La situation financière des personnes imposées à la source est déterminée
+sur la base du revenu brut, à hauteur de 75 pour cent de ce dernier.
+2
+
+a
+b
+
+Le revenu brut comprend
+les revenus bruts au sens de l’article 113 LI et
+les éventuels revenus bruts des personnes réputées membres de la famille, obtenus dans un autre canton ou à l‘étranger.
 
 Art. 7 *
 b Calcul du revenu et de la fortune
@@ -195,6 +210,11 @@ des primes, il convient de procéder à une correction rétroactive.
 3
 
 Le revenu net et la fortune nette des personnes venues s’établir dans le canton de Berne depuis un autre canton au cours de l’année précédente sont déterminés, pour la période allant du 1 er janvier au 30 juin, sur la base de la taxation fiscale définitive de la dernière période fiscale.
+
+5
+
+842.111.1
+
 4
 
 Pour les personnes imposées à la source, le revenu et la fortune de l’année
@@ -212,13 +232,7 @@ c
 commence une activité lucrative après l’achèvement d’une formation;
 arrive de l’étranger ou
 cesse de percevoir l’aide sociale.
-
-5
-
-842.111.1
-
 2
-
 Si, lors du calcul de la situation financière, l’OAS s’écarte partiellement ou
 complètement des données fiscales ou si celles-ci ne sont pas disponibles, il
 doit se fonder sur d’autres données fiables. *
@@ -233,13 +247,14 @@ Situation économique *
 La fortune nette est diminuée de 17'000 francs par membre de la famille.
 2
 
-La situation économique est évaluée sur la base du revenu déterminant. Celui-ci se calcule en additionnant le revenu net corrigé (art. 6, al. 4) et cinq pour
-cent de la fortune brute réduite au sens de l’alinéa 1. Le résultat est diminué
-des déductions personnelles ou familiales suivantes:
+La situation économique est évaluée sur la base du revenu déterminant. Celui-ci se calcule en additionnant le revenu net corrigé (art. 6, al. 4) ou le revenu
+au sens de l’article 6a, alinéa 1 et cinq pour cent de la fortune brute réduite au
+sens de l’alinéa 1. Le résultat est diminué des déductions personnelles ou familiales suivantes: *
 a*
 b
 c
 d*
+e*
 
 pour les personnes mariées (par couple): CHF 13'000
 pour les personnes seules qui forment une famille monoparentale avec
@@ -248,7 +263,10 @@ pour les personnes seules qui ne sont pas réputées membres d'une famille au se
 pour les enfants et les jeunes adultes réputés membres de la famille au
 sens de l'article 5 (par personne): CHF 10'000
 
-e*
+842.111.1
+
+6
+
 Art. 10 *
 
 Montants de la réduction des primes
@@ -268,10 +286,6 @@ Pour la période allant du 1er juillet au 31 décembre, le montant de la réduct
 des primes dépend de la commune dans laquelle l’ayant droit était domicilié le
 1er janvier de la même année. *
 a
-
-842.111.1
-
-6
 
 4
 
@@ -332,6 +346,10 @@ d situé entre 25'001 et
 
 56 *
 
+7
+
+842.111.1
+
 2
 
 Les adultes dont la famille comprend de jeunes adultes et des enfants réputés membres au sens de l’article 5 bénéficient de réductions des primes correspondant aux montants mensuels suivants: *
@@ -352,19 +370,14 @@ situé entre 35'001 et
 
 28 *
 
-Art. 10b *
-
 33,50 *
+
+Art. 10b *
 
 3. Jeunes adultes non réputés membres de la famille de leurs parents *
 1
 Les jeunes adultes qui ne sont pas réputés membres de la famille de leurs
 parents au sens de l’article 5 et ne sont pas en formation bénéficient de réductions des primes correspondant aux montants mensuels suivants: *
-
-7
-
-842.111.1
-
 Revenu annuel déter- Région de primes 1:
 minant (art. 9, al. 2)
 en CHF
@@ -439,12 +452,17 @@ Montant
 
 3
 
-Ils bénéficient d’une réduction des primes de 50 pour cent
-
 a
+
+Ils bénéficient d’une réduction des primes de 50 pour cent
+s’ils sont en formation;
+
+842.111.1
+
+8
+
 b
 
-s’ils sont en formation;
 s’ils n’ont pas d’enfants réputés membres de leur famille au sens de l’article 5 et
 c * que leur revenu déterminant ne dépasse pas 35'000 francs.
 4
@@ -459,11 +477,6 @@ c * que leur revenu familial déterminant ne dépasse pas 35'000 francs.
 5
 La prime déterminante pour la réduction au sens des alinéas 3 et 4 est calculée sur la base de la prime moyenne exigée des jeunes adultes l’année précédente par les 20 assureurs les moins chers dans la région dans laquelle le ou
 la jeune adulte est domiciliée au sens de l’article 10.
-
-842.111.1
-
-8
-
 Art. 10c *
 
 4. Jeunes adultes réputés membres de la famille de leurs parents *
@@ -498,6 +511,11 @@ Ils bénéficient d’une réduction des primes de 25 pour cent si le revenu fam
 La prime déterminante pour la réduction est calculée sur la base de la prime
 moyenne exigée des enfants l’année précédente par les 20 assureurs les
 moins chers dans la région dans laquelle l’enfant est domicilié au sens de l’ar ticle 10. *
+
+9
+
+842.111.1
+
 Art. 10e * 6. Adultes résidant à l’étranger *
 1
 Les adultes qui résident à l’étranger et sont assurés obligatoirement dans
@@ -519,16 +537,6 @@ b situé entre 9001 et 17'000 francs *
 c situé entre 17'001 et 25'000 francs *
 
 21,5 pour cent *
-
-9
-
-842.111.1
-
-Revenu annuel déterminant (art. 9, al. 2)
-
-Montants de la réduction des primes (part
-du montant moyen de la prime dans le pays
-de résidence)
 
 d situé entre 25'001 et 35'000 francs *
 
@@ -567,6 +575,10 @@ s’ils sont domiciliés à l’étranger;
 s’ils sont assurés obligatoirement dans l’assurance-maladie suisse et
 si le revenu familial déterminant se situe entre 35'001 et 38'000 francs.
 
+842.111.1
+
+10
+
 Art. 10g *
 
 8. Jeunes adultes résidant à l’étranger et non réputés membres
@@ -587,16 +599,6 @@ a jusqu'à 9000 francs *
 b situé entre 9001 et 17'000 francs *
 
 29,5 pour cent *
-
-842.111.1
-
-10
-
-Revenu annuel déterminant (art. 9, al. 2)
-
-Montants de la réduction des primes (part
-du montant moyen de la prime dans le pays
-de résidence)
 
 c situé entre 17'001 et 25'000 francs *
 
@@ -637,11 +639,15 @@ Ils bénéficient d’une réduction de 50 pour cent du montant moyen de la prim
 dans le pays de résidence
 a
 b
-c*
 
 s’ils sont en formation;
 s’ils ont des enfants réputés membres de leur famille au sens de l’article 5
 et
+
+11
+c*
+
+842.111.1
 que le revenu familial déterminant ne dépasse pas 35'000 francs.
 
 Art. 11 *
@@ -653,11 +659,6 @@ Les personnes qui, dans le canton de Berne, bénéficient de prestations sociale
 ont droit à la réduction ordinaire maximale des primes d’assurance obligatoire
 des soins accordée pour leur âge (art. 4) dans la région de leur commune de
 domicile actuelle. *
-
-11
-
-842.111.1
-
 2
 
 Les jeunes adultes qui, dans le canton de Berne, bénéficient de prestations
@@ -695,6 +696,11 @@ La réduction des primes est incluse dans le calcul de la prestation complément
 
 Le montant mensuel intégral de la réduction des primes est versé, le mois de
 leur décès, aux personnes mentionnées aux alinéas 1 et 2. *
+
+842.111.1
+
+12
+
 Art. 13
 Constatation du droit
 1
@@ -707,14 +713,7 @@ a
 
 les personnes imposées à la source et celles qui l’ont été partiellement
 l’année précédente;
-
-842.111.1
-
-12
-
-b*
-
-les jeunes adultes qui, pendant l’année considérée, perçoivent un revenu
+b * les jeunes adultes qui, pendant l’année considérée, perçoivent un revenu
 au sens de l’article 6, alinéa 4 inférieur à 14'000 francs, ne sont pas répu tés membres de la famille de leurs parents et ne constituent pas euxmêmes une famille au sens de l’article 5;
 c
 les personnes qui n’ont indiqué aucun revenu dans la dernière déclaration
@@ -741,15 +740,7 @@ k * les personnes qui bénéficiaient de l’aide sociale ou de prestations comp
 l * les personnes dont la fortune brute dépasse 750'000 francs.
 3
 …*
-4
 
-La demande de réduction peut être formulée au nom de la personne assurée
-par *
-a * son conjoint ou sa conjointe,
-b * son ou sa partenaire enregistrée,
-c* …
-5
-La demande doit être transmise à l’OAS au moyen du formulaire officiel accompagné des annexes requises. *
 1)
 
 RS 0.142.112.681
@@ -758,6 +749,15 @@ RS 0.142.112.681
 
 842.111.1
 
+4
+
+La demande de réduction peut être formulée au nom de la personne assurée
+par *
+a * son conjoint ou sa conjointe,
+b * son ou sa partenaire enregistrée,
+c* …
+5
+La demande doit être transmise à l’OAS au moyen du formulaire officiel accompagné des annexes requises sur support papier ou sous forme électronique. Elle requiert dans tous les cas une signature autographe sur papier. *
 Art. 14
 Notification du droit
 1
@@ -794,6 +794,10 @@ le revenu a changé (al. 1, lit. b), à compter de la date du changement,
 mais au plus tôt à partir du 1er janvier de l’année au cours de laquelle la
 demande a été formulée.
 
+842.111.1
+
+14
+
 Art. 17 *
 Suspension de la réduction des primes
 1
@@ -813,11 +817,6 @@ lorsque la personne tenue de s’assurer n’a pas prouvé, malgré la sommation
 Art. 17a * Versement du montant de la réduction des primes
 1
 Le montant de la réduction des primes est versé à l'assureur-maladie.
-
-842.111.1
-
-14
-
 2
 
 Il est versé au service communal compétent en faveur des bénéficiaires de
@@ -850,13 +849,19 @@ a
 
 aurait droit à une réduction des primes si elle avait formulé une demande
 à cet égard ou
+
+15
+
+842.111.1
+
 b
+
 aurait droit à une réduction des primes, mais y a renoncé.
-4
 Si la personne concernée n’a pas droit à la réduction des primes au moment
 où la décision en restitution est prononcée, il convient de renoncer à exiger le
 remboursement de la part du montant à restituer qui la conduirait à faire partie
 de la catégorie des ayants droit.
+4
 
 4 Collaboration avec les tiers
 Art. 19 *
@@ -867,11 +872,6 @@ Communes
 Les services compétents des communes mettent gratuitement à la disposition
 de l’OAS toutes les données concernant leurs habitants et les bénéficiaires de
 prestations sociales nécessaires à la mise en œuvre de l’obligation de s’assurer et de la réduction des primes d’assurance obligatoire des soins. *
-
-15
-
-842.111.1
-
 2
 
 Ils sont tenus de communiquer à l’OAS, une semaine au plus après en avoir
@@ -894,6 +894,11 @@ complet et exact et, le cas échéant, communiquer les corrections requises
 dans le délai fixé par l’OAS. Ils doivent également attester que les réductions
 des primes ont été octroyées aux personnes concernées de manière conforme
 au droit. *
+
+842.111.1
+
+16
+
 Art. 19b * 3. Directives
 1
 L’OAS peut, pour ce qui concerne la mise en oeuvre de l’obligation de s’assurer et la réduction des primes d’assurance obligatoire des soins, édicter des
@@ -910,11 +915,6 @@ les données suivantes de toutes les personnes physiques imposables dans le
 canton:
 Nom, prénom, adresse, date de naissance, numéro d'identification cantonal,
 numéro AVS, état civil, dates de l'arrivée dans le canton ou de départ du can ton, structure du ménage, ainsi que données concernant les enfants qui habitent en dehors du canton. *
-
-842.111.1
-
-16
-
 2
 
 L'Intendance cantonale des impôts met, par le biais d'une procédure d'appel,
@@ -939,6 +939,11 @@ Assureurs
 1. Echange de données *
 1
 L'OAS peut, pour la mise en œuvre de l'obligation de s'assurer et de la réduction des primes d'assurance obligatoire des soins, conclure des contrats de collaboration avec les assureurs. *
+
+17
+
+842.111.1
+
 2
 
 Les assureurs mettent gratuitement à la disposition de l'OAS, pour la mise en
@@ -963,11 +968,6 @@ la fin du rapport d’assurance, si un terme a été mis à celui-ci.
 4
 Ils communiquent sur demande à l’OAS les données de tous leurs assurés,
 mentionnées à l’alinéa 3. *
-
-17
-
-842.111.1
-
 5
 
 Ils indiquent sur demande à l’OAS si une personne déterminée est ou a été
@@ -993,6 +993,15 @@ Si un assureur, du fait de l’existence d’un acte de défaut de biens ou d’
 4 LAMal et qu’il annonce ultérieurement un nouvel acte de défaut de biens ou
 un nouveau titre équivalent pour la même créance, il se voit alors rembourser
 au plus les frais de poursuite et les intérêts moratoires nouvellement engendrés.
+
+1)
+
+RS 281.1
+
+842.111.1
+
+18
+
 Art. 22c * 4. Organe de révision
 1
 L’organe de révision selon l’article 64a, alinéa 3 LAMal est en règle générale
@@ -1012,15 +1021,10 @@ Un organe de contrôle indépendant examine périodiquement la mise en
 œuvre de ce système et remet à la JCE un rapport sur les contrôles effectués.
 3
 
-1)
-
 …*
-RS 281.1
 
-842.111.1
 Art. 24 *
 
-18
 …*
 
 6 Disposition transitoire et dispositions finales
@@ -1043,6 +1047,14 @@ sur la taxation fiscale entrée en force ou provisoire pour 1999/2000. *
 4
 
 Les modifications résultant du passage de l'évaluation praenumerando bisannuelle à l'évaluation coïncidente annuelle, en particulier les charges et les revenus extraordinaires, ne sont pas prises en compte.
+1)
+
+RSB 842.114
+
+19
+
+842.111.1
+
 Art. 26
 Modification d'un acte législatif
 1
@@ -1055,17 +1067,7 @@ La présente ordonnance entre en vigueur le 1 er janvier 2001, sous réserve de
 l'alinéa 2.
 2
 
-1)
-2)
-
 L'article 6 n'entre en vigueur que le 1er janvier 2002.
-
-RSB 842.114
-RSB 154.21
-
-19
-
-842.111.1
 
 T1 Dispositions transitoires de la modification du 14.09.2011 *
 Art. T1-1 *
@@ -1084,6 +1086,10 @@ participations aux coûts échues au 31 décembre 2011 qu'ils n'ont pas pu recou
 Berne au moment où ils ont contracté leur dette. *
 
 Berne, le 25 octobre 2000
+
+2)
+
+RSB 154.21
 
 Au nom du Conseil-exécutif,
 la présidente: Andres
@@ -1495,8 +1501,8 @@ modifié
 abrogé
 modifié
 modifié
-modifié
 titre modifié
+modifié
 modifié
 modifié
 titre modifié
@@ -1692,8 +1698,8 @@ Art. 3 al. 2
 Art. 8 al. 1
 Art. 8 al. 2
 
-modifié
 titre modifié
+modifié
 modifié
 modifié
 introduit
@@ -3596,6 +3602,11 @@ Décision
 16.08.2017
 21.03.2018
 21.03.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
 
 38
 Entrée en vigueur
@@ -3605,6 +3616,11 @@ Entrée en vigueur
 01.01.2018
 01.05.2018
 01.05.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Elément
 
@@ -3618,6 +3634,11 @@ Art. 21 al. 1
 Art. 24
 Art. 17b
 Art. 18a
+Art. 6
+Art. 6 al. 1
+Art. 6a
+Art. 9 al. 2
+Art. 13 al. 5
 
 introduit
 introduit
@@ -3625,6 +3646,11 @@ modifié
 abrogé
 introduit
 titre modifié
+titre modifié
+modifié
+introduit
+modifié
+modifié
 
 17-039
 17-039
@@ -3632,6 +3658,11 @@ titre modifié
 17-039
 18-032
 18-032
+18-075
+18-075
+18-075
+18-075
+18-075
 
 39
 
@@ -3661,6 +3692,8 @@ Art. 5 al. 2
 Art. 5 al. 3
 Art. 6
 Art. 6
+Art. 6
+Art. 6 al. 1
 Art. 6 al. 1
 Art. 6 al. 2
 Art. 6 al. 3
@@ -3671,6 +3704,7 @@ Art. 6 al. 4, d
 Art. 6 al. 4, k
 Art. 6 al. 5
 Art. 6 al. 5
+Art. 6a
 Art. 7
 Art. 7
 Art. 7 al. 1
@@ -3680,9 +3714,6 @@ Art. 8 al. 1
 Art. 8 al. 1
 Art. 8 al. 2
 Art. 8a
-Art. 9
-Art. 9
-Art. 9
 
 25.10.2000
 14.09.2011
@@ -3703,7 +3734,9 @@ Art. 9
 30.08.2006
 30.08.2006
 14.09.2011
+31.10.2018
 14.09.2011
+31.10.2018
 14.09.2011
 14.09.2011
 24.10.2001
@@ -3713,6 +3746,7 @@ Art. 9
 24.06.2009
 29.10.2003
 14.09.2011
+31.10.2018
 29.10.2003
 14.09.2011
 30.08.2006
@@ -3722,9 +3756,6 @@ Art. 9
 26.10.2011
 26.10.2011
 29.10.2003
-23.10.2002
-30.08.2006
-14.09.2011
 
 Entrée en vigueur
 01.01.2001
@@ -3746,7 +3777,9 @@ Entrée en vigueur
 01.01.2007
 01.01.2007
 01.01.2012
+01.01.2019
 01.01.2012
+01.01.2019
 01.01.2012
 01.01.2012
 01.01.2002
@@ -3756,6 +3789,7 @@ Entrée en vigueur
 01.01.2010
 01.01.2004
 01.01.2012
+01.01.2019
 01.01.2004
 01.01.2012
 01.01.2007
@@ -3765,9 +3799,6 @@ Entrée en vigueur
 01.01.2012
 01.01.2012
 01.01.2004
-01.01.2003
-01.01.2007
-01.01.2012
 
 Modification
 
@@ -3792,6 +3823,8 @@ modifié
 modifié
 modifié
 titre modifié
+titre modifié
+modifié
 modifié
 introduit
 modifié
@@ -3802,6 +3835,7 @@ modifié
 modifié
 introduit
 abrogé
+introduit
 modifié
 modifié
 modifié
@@ -3811,9 +3845,6 @@ modifié
 modifié
 modifié
 introduit
-titre modifié
-modifié
-titre modifié
 
 00-110
 11-106
@@ -3834,7 +3865,9 @@ titre modifié
 06-92
 06-92
 11-106
+18-075
 11-106
+18-075
 11-106
 11-106
 01-82
@@ -3844,6 +3877,7 @@ titre modifié
 09-72
 03-105
 11-106
+18-075
 03-105
 11-106
 06-92
@@ -3853,9 +3887,6 @@ titre modifié
 11-129
 11-129
 03-105
-02-79
-06-92
-11-106
 
 842.111.1
 
@@ -3869,7 +3900,11 @@ Modification
 
 Référence ROB
 
+23.10.2002
+30.08.2006
 14.09.2011
+14.09.2011
+31.10.2018
 24.10.2001
 23.10.2002
 29.10.2003
@@ -3891,7 +3926,11 @@ Référence ROB
 30.03.2016
 
 Entrée en vigueur
+01.01.2003
+01.01.2007
 01.01.2012
+01.01.2012
+01.01.2019
 01.01.2002
 01.01.2003
 01.01.2004
@@ -3913,6 +3952,10 @@ Entrée en vigueur
 01.07.2016
 
 Art. 9
+Art. 9
+Art. 9
+Art. 9
+Art. 9 al. 2
 Art. 9 al. 2, a
 Art. 9 al. 2, a
 Art. 9 al. 2, d
@@ -3948,10 +3991,11 @@ Art. 10a al. 1, Tableau, "a jusqu'à
 "Région de
 primes 3: en
 CHF"
-Art. 10a al. 1, Tableau, "b situé
-entre 9001 et
-17'000 francs"
 
+titre modifié
+modifié
+modifié
+titre modifié
 modifié
 modifié
 modifié
@@ -3973,7 +4017,11 @@ modifié
 modifié
 renommé
 
+02-79
+06-92
 11-106
+11-106
+18-075
 01-82
 02-79
 03-105
@@ -4018,14 +4066,6 @@ modifié
 
 16-029
 
-30.03.2016
-
-01.07.2016
-
-renommé
-
-16-029
-
 41
 
 842.111.1
@@ -4045,6 +4085,9 @@ Entrée en vigueur
 
 Art. 10a al. 1, Tableau, "b situé
 entre 9001 et
+17'000 francs"
+Art. 10a al. 1, Tableau, "b situé
+entre 9001 et
 17'000 francs" /
 "Région de
 primes 1: en
@@ -4079,61 +4122,58 @@ entre 9001 et
 "Région de
 primes 3: en
 CHF"
-Art. 10a al. 1, Tableau, "c situé
-entre 17'001 et
-25'000 francs"
-
-modifié
-
-16-029
-
-16.08.2017
-
-01.01.2018
-
-modifié
-
-17-039
-
-30.03.2016
-
-01.07.2016
-
-modifié
-
-16-029
-
-16.08.2017
-
-01.01.2018
-
-modifié
-
-17-039
-
-30.03.2016
-
-01.07.2016
-
-modifié
-
-16-029
-
-16.08.2017
-
-01.01.2018
-
-modifié
-
-17-039
-
-30.03.2016
-
-01.07.2016
 
 renommé
 
 16-029
+
+30.03.2016
+
+01.07.2016
+
+modifié
+
+16-029
+
+16.08.2017
+
+01.01.2018
+
+modifié
+
+17-039
+
+30.03.2016
+
+01.07.2016
+
+modifié
+
+16-029
+
+16.08.2017
+
+01.01.2018
+
+modifié
+
+17-039
+
+30.03.2016
+
+01.07.2016
+
+modifié
+
+16-029
+
+16.08.2017
+
+01.01.2018
+
+modifié
+
+17-039
 
 842.111.1
 
@@ -4154,6 +4194,9 @@ Entrée en vigueur
 
 Art. 10a al. 1, Tableau, "c situé
 entre 17'001 et
+25'000 francs"
+Art. 10a al. 1, Tableau, "c situé
+entre 17'001 et
 25'000 francs" /
 "Région de
 primes 1: en
@@ -4188,61 +4231,58 @@ entre 17'001 et
 "Région de
 primes 3: en
 CHF"
-Art. 10a al. 1, Tableau, "d situé
-entre 25'001 et
-35'000 francs"
-
-modifié
-
-16-029
-
-16.08.2017
-
-01.01.2018
-
-modifié
-
-17-039
-
-30.03.2016
-
-01.07.2016
-
-modifié
-
-16-029
-
-16.08.2017
-
-01.01.2018
-
-modifié
-
-17-039
-
-30.03.2016
-
-01.07.2016
-
-modifié
-
-16-029
-
-16.08.2017
-
-01.01.2018
-
-modifié
-
-17-039
-
-02.04.2014
-
-01.07.2014
 
 renommé
 
-14-38
+16-029
+
+30.03.2016
+
+01.07.2016
+
+modifié
+
+16-029
+
+16.08.2017
+
+01.01.2018
+
+modifié
+
+17-039
+
+30.03.2016
+
+01.07.2016
+
+modifié
+
+16-029
+
+16.08.2017
+
+01.01.2018
+
+modifié
+
+17-039
+
+30.03.2016
+
+01.07.2016
+
+modifié
+
+16-029
+
+16.08.2017
+
+01.01.2018
+
+modifié
+
+17-039
 
 43
 
@@ -4256,11 +4296,14 @@ Modification
 
 Référence ROB
 
-30.03.2016
+02.04.2014
 
 Entrée en vigueur
-01.07.2016
+01.07.2014
 
+Art. 10a al. 1, Tableau, "d situé
+entre 25'001 et
+35'000 francs"
 Art. 10a al. 1, Tableau, "d situé
 entre 25'001 et
 35'000 francs"
@@ -4294,13 +4337,14 @@ entre 25'001 et
 "Région de
 primes 3: en
 CHF"
-Art. 10a al. 1, Tableau, "d situé
-entre 25'001 et
-35'000 francs" /
-"Région de
-primes 3: en
-CHF"
-Art. 10a al. 2
+
+renommé
+
+14-38
+
+30.03.2016
+
+01.07.2016
 
 renommé
 
@@ -4343,22 +4387,6 @@ modifié
 01.07.2016
 
 modifié
-
-16-029
-
-16.08.2017
-
-01.01.2018
-
-modifié
-
-17-039
-
-30.03.2016
-
-01.07.2016
-
-introduit
 
 16-029
 
@@ -4379,6 +4407,13 @@ Référence ROB
 Entrée en vigueur
 01.01.2018
 
+Art. 10a al. 1, Tableau, "d situé
+entre 25'001 et
+35'000 francs" /
+"Région de
+primes 3: en
+CHF"
+Art. 10a al. 2
 Art. 10a al. 2, Tableau, "situé entre
 35'001 et 38'000
 francs" / "Région
@@ -4411,14 +4446,21 @@ Art. 10b al. 1, Tableau, "a jusqu'à
 "Région de
 primes 2: en
 CHF"
-Art. 10b al. 1, Tableau, "a jusqu'à
-9000 francs" /
-"Région de
-primes 3: en
-CHF"
 
 modifié
 
+17-039
+
+30.03.2016
+16.08.2017
+
+01.07.2016
+01.01.2018
+
+introduit
+modifié
+
+16-029
 17-039
 
 16.08.2017
@@ -4481,14 +4523,6 @@ modifié
 
 16-029
 
-30.03.2016
-
-01.07.2016
-
-modifié
-
-16-029
-
 45
 
 842.111.1
@@ -4506,6 +4540,11 @@ Référence ROB
 Entrée en vigueur
 01.07.2016
 
+Art. 10b al. 1, Tableau, "a jusqu'à
+9000 francs" /
+"Région de
+primes 3: en
+CHF"
 Art. 10b al. 1, Tableau, "b situé
 entre 9001 et
 17'000 francs"
@@ -4539,12 +4578,14 @@ entre 9001 et
 "Région de
 primes 3: en
 CHF"
-Art. 10b al. 1, Tableau, "b situé
-entre 9001 et
-17'000 francs" /
-"Région de
-primes 3: en
-CHF"
+
+modifié
+
+16-029
+
+30.03.2016
+
+01.07.2016
 
 renommé
 
@@ -4590,14 +4631,6 @@ modifié
 
 16-029
 
-16.08.2017
-
-01.01.2018
-
-modifié
-
-17-039
-
 842.111.1
 
 46
@@ -4610,11 +4643,17 @@ Modification
 
 Référence ROB
 
-30.03.2016
+16.08.2017
 
 Entrée en vigueur
-01.07.2016
+01.01.2018
 
+Art. 10b al. 1, Tableau, "b situé
+entre 9001 et
+17'000 francs" /
+"Région de
+primes 3: en
+CHF"
 Art. 10b al. 1, Tableau, "c situé
 entre 17'001 et
 25'000 francs"
@@ -4648,12 +4687,14 @@ entre 17'001 et
 "Région de
 primes 3: en
 CHF"
-Art. 10b al. 1, Tableau, "c situé
-entre 17'001 et
-25'000 francs" /
-"Région de
-primes 3: en
-CHF"
+
+modifié
+
+17-039
+
+30.03.2016
+
+01.07.2016
 
 renommé
 
@@ -4699,14 +4740,6 @@ modifié
 
 16-029
 
-16.08.2017
-
-01.01.2018
-
-modifié
-
-17-039
-
 47
 
 842.111.1
@@ -4719,47 +4752,55 @@ Modification
 
 Référence ROB
 
-02.04.2014
+16.08.2017
 
 Entrée en vigueur
-01.07.2014
+01.01.2018
 
-Art. 10b al. 1, Tableau, "d situé
-entre 25'001 et
-35'000 francs"
-Art. 10b al. 1, Tableau, "d situé
-entre 25'001 et
-35'000 francs"
-Art. 10b al. 1, Tableau, "d situé
-entre 25'001 et
-35'000 francs" /
-"Région de
-primes 1: en
-CHF"
-Art. 10b al. 1, Tableau, "d situé
-entre 25'001 et
-35'000 francs" /
-"Région de
-primes 1: en
-CHF"
-Art. 10b al. 1, Tableau, "d situé
-entre 25'001 et
-35'000 francs" /
-"Région de
-primes 2: en
-CHF"
-Art. 10b al. 1, Tableau, "d situé
-entre 25'001 et
-35'000 francs" /
-"Région de
-primes 2: en
-CHF"
-Art. 10b al. 1, Tableau, "d situé
-entre 25'001 et
-35'000 francs" /
+Art. 10b al. 1, Tableau, "c situé
+entre 17'001 et
+25'000 francs" /
 "Région de
 primes 3: en
 CHF"
+Art. 10b al. 1, Tableau, "d situé
+entre 25'001 et
+35'000 francs"
+Art. 10b al. 1, Tableau, "d situé
+entre 25'001 et
+35'000 francs"
+Art. 10b al. 1, Tableau, "d situé
+entre 25'001 et
+35'000 francs" /
+"Région de
+primes 1: en
+CHF"
+Art. 10b al. 1, Tableau, "d situé
+entre 25'001 et
+35'000 francs" /
+"Région de
+primes 1: en
+CHF"
+Art. 10b al. 1, Tableau, "d situé
+entre 25'001 et
+35'000 francs" /
+"Région de
+primes 2: en
+CHF"
+Art. 10b al. 1, Tableau, "d situé
+entre 25'001 et
+35'000 francs" /
+"Région de
+primes 2: en
+CHF"
+
+modifié
+
+17-039
+
+02.04.2014
+
+01.07.2014
 
 renommé
 
@@ -4805,14 +4846,6 @@ modifié
 
 17-039
 
-30.03.2016
-
-01.07.2016
-
-modifié
-
-16-029
-
 842.111.1
 
 48
@@ -4825,11 +4858,17 @@ Modification
 
 Référence ROB
 
-16.08.2017
+30.03.2016
 
 Entrée en vigueur
-01.01.2018
+01.07.2016
 
+Art. 10b al. 1, Tableau, "d situé
+entre 25'001 et
+35'000 francs" /
+"Région de
+primes 3: en
+CHF"
 Art. 10b al. 1, Tableau, "d situé
 entre 25'001 et
 35'000 francs" /
@@ -4865,12 +4904,14 @@ Art. 10c al. 1
 Art. 10c al. 2
 Art. 10c al. 2
 Art. 10c al. 2a
-Art. 10d
-Art. 10d al. 1
-Art. 10d al. 1
-Art. 10d al. 1
-Art. 10d al. 1
-Art. 10d al. 2
+
+modifié
+
+16-029
+
+16.08.2017
+
+01.01.2018
 
 modifié
 
@@ -4923,12 +4964,6 @@ modifié
 12.09.2012
 30.10.2013
 30.03.2016
-24.06.2009
-14.09.2011
-30.10.2013
-02.04.2014
-30.03.2016
-14.09.2011
 
 01.01.2014
 01.07.2014
@@ -4945,12 +4980,6 @@ modifié
 01.01.2013
 01.01.2014
 01.07.2016
-01.01.2010
-01.01.2012
-01.01.2014
-01.07.2014
-01.07.2016
-01.01.2012
 
 modifié
 modifié
@@ -4959,20 +4988,14 @@ modifié
 modifié
 modifié
 introduit
-titre modifié
 modifié
+titre modifié
 modifié
 modifié
 modifié
 modifié
 abrogé
 introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
 
 13-96
 14-38
@@ -4989,12 +5012,6 @@ modifié
 12-70
 13-96
 16-029
-09-72
-11-106
-13-96
-14-38
-16-029
-11-106
 
 49
 
@@ -5008,6 +5025,12 @@ Modification
 
 Référence ROB
 
+24.06.2009
+14.09.2011
+30.10.2013
+02.04.2014
+30.03.2016
+14.09.2011
 12.09.2012
 30.10.2013
 30.03.2016
@@ -5020,6 +5043,12 @@ Référence ROB
 30.03.2016
 
 Entrée en vigueur
+01.01.2010
+01.01.2012
+01.01.2014
+01.07.2014
+01.07.2016
+01.01.2012
 01.01.2013
 01.01.2014
 01.07.2016
@@ -5031,6 +5060,12 @@ Entrée en vigueur
 01.01.2014
 01.07.2016
 
+Art. 10d
+Art. 10d al. 1
+Art. 10d al. 1
+Art. 10d al. 1
+Art. 10d al. 1
+Art. 10d al. 2
 Art. 10d al. 2
 Art. 10d al. 2
 Art. 10d al. 2a
@@ -5062,6 +5097,12 @@ Art. 10e al. 1, Tableau, "b situé
 entre 9001 et
 17'000 francs"
 
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 abrogé
 introduit
@@ -5073,6 +5114,12 @@ modifié
 modifié
 renommé
 
+09-72
+11-106
+13-96
+14-38
+16-029
+11-106
 12-70
 13-96
 16-029
@@ -5708,6 +5755,7 @@ Art. 13 al. 4, a
 Art. 13 al. 4, b
 Art. 13 al. 4, c
 Art. 13 al. 5
+Art. 13 al. 5
 Art. 14 al. 1
 Art. 15
 Art. 15
@@ -5725,7 +5773,6 @@ Art. 18
 Art. 18
 Art. 18
 Art. 18
-Art. 18a
 Art. 18a
 
 17.10.2007
@@ -5753,6 +5800,7 @@ Art. 18a
 14.09.2011
 14.09.2011
 16.09.2015
+31.10.2018
 14.09.2011
 29.10.2003
 14.09.2011
@@ -5771,7 +5819,6 @@ Art. 18a
 14.09.2011
 30.10.2013
 14.09.2011
-21.03.2018
 
 Entrée en vigueur
 01.01.2008
@@ -5799,6 +5846,7 @@ Entrée en vigueur
 01.01.2012
 01.01.2012
 01.01.2016
+01.01.2019
 01.01.2012
 01.01.2004
 01.01.2012
@@ -5817,7 +5865,6 @@ Entrée en vigueur
 01.01.2012
 01.01.2014
 01.01.2012
-01.05.2018
 
 Modification
 
@@ -5850,6 +5897,7 @@ abrogé
 introduit
 modifié
 modifié
+modifié
 abrogé
 modifié
 modifié
@@ -5866,7 +5914,6 @@ modifié
 modifié
 abrogé
 introduit
-titre modifié
 
 07-106
 11-106
@@ -5893,6 +5940,7 @@ titre modifié
 11-106
 11-106
 15-70
+18-075
 11-106
 03-105
 11-106
@@ -5911,7 +5959,6 @@ titre modifié
 11-106
 13-96
 11-106
-18-032
 
 842.111.1
 
@@ -5921,6 +5968,7 @@ Elément
 
 Décision
 
+Art. 18a
 Art. 19
 Art. 19
 Art. 19 al. 1
@@ -5964,8 +6012,8 @@ Art. 24 al. 1, a
 Art. 24 al. 1, b
 Art. 24 al. 1, c
 Art. 24 al. 1, d
-Art. 24 al. 1, e
 
+21.03.2018
 17.10.2007
 24.06.2009
 24.06.2009
@@ -6009,9 +6057,9 @@ Art. 24 al. 1, e
 16.09.2015
 16.09.2015
 16.09.2015
-16.09.2015
 
 Entrée en vigueur
+01.05.2018
 01.01.2008
 01.01.2010
 01.01.2010
@@ -6055,12 +6103,12 @@ Entrée en vigueur
 01.01.2016
 01.01.2016
 01.01.2016
-01.01.2016
 
 Modification
 
 Référence ROB
 
+titre modifié
 modifié
 titre modifié
 modifié
@@ -6102,10 +6150,10 @@ abrogé
 modifié
 modifié
 modifié
-introduit
 introduit
 introduit
 
+18-032
 07-106
 09-72
 09-72
@@ -6149,7 +6197,6 @@ introduit
 15-70
 15-70
 15-70
-15-70
 
 57
 
@@ -6159,6 +6206,7 @@ Elément
 
 Décision
 
+Art. 24 al. 1, e
 Art. 24 al. 2
 Art. 24 al. 3
 Art. 25 al. 3
@@ -6169,6 +6217,7 @@ Art. T1-1 al. 3
 
 16.09.2015
 16.09.2015
+16.09.2015
 24.10.2001
 14.09.2011
 14.09.2011
@@ -6176,6 +6225,7 @@ Art. T1-1 al. 3
 26.10.2011
 
 Entrée en vigueur
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2002
@@ -6193,9 +6243,11 @@ introduit
 introduit
 introduit
 introduit
+introduit
 modifié
 modifié
 
+15-70
 15-70
 15-70
 01-82
