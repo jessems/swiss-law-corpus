@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/142"
 title: "Ordonnance du 25 novembre 1998 sur l'accès au réseau ferroviaire (OARF)"
 short: "OARF"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/142/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-142-20170101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/142/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-142-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’accès au réseau ferroviaire
 742.122
 
 (OARF)
-du 25 novembre 1998 (Etat le 1er janvier 2017)
+du 25 novembre 1998 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 9a, al. 3 et 6, 9b, al. 4, 9c, al. 4, et 97 de la loi fédérale du
@@ -45,8 +45,7 @@ les chemins de fer uniquement à crémaillère;
 
 b.
 
-les tronçons dont les caractéristiques excluent l’utilisation par d’autres
-entreprises de transport ferroviaire.
+les tronçons dont les caractéristiques excluent l’utilisation par d’autres entreprises de transport ferroviaire.
 
 c.
 
@@ -109,10 +108,53 @@ an ses obligations financières.
 
 cours, l’OFT peut octroyer une autorisation provisoire pour une période maximale
 de six mois.
-3 Les indications à fournir pour attester de la capacité financière sont définies en
+3 Les indications à fournir pour attester de la capacité financière sont définies à
+l’annexe 1.6
 
-annexe.
-Art. 5a
+Art. 5a7
+
+Garanties financières pour les gestionnaires d’infrastructure
+(art. 8d, al. 1, let. b, LCdF)
+
+L’OFT peut habiliter un gestionnaire d’infrastructure à exiger d’une entreprise de
+transport ferroviaire une garantie financière pour les prix du sillon des deux mois
+suivants sous forme d’un paiement anticipé ou d’une garantie bancaire, si
+l’entreprise de transport ferroviaire ne dispose pas d’une garantie bancaire ou d’une
+caution au sens de l’annexe 1, ch. 4, et qu’elle:
+a.
+4
+5
+6
+7
+
+2
+
+est en retard de paiement pour deux échéances espacées d’au moins 30 jours;
+Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1651).
+Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1651).
+Nouvelle teneur selon le ch. I de l’O du 5 sept. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 3277).
+Introduit par le ch. I de l’O du 5 sept. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 3277).
+
+Accès au réseau ferroviaire. O
+
+742.122
+
+b.
+
+demande à nouveau l’accès au réseau après une résiliation de la convention
+d’accès au réseau par le gestionnaire d’infrastructure en raison d’un retard de
+paiement, ou
+
+c.
+
+ne paiera très vraisemblablement pas le prix du sillon dans les délais, selon
+une évaluation de la solvabilité effectuée par un organisme de contrôle indépendant.
+
+Art. 5b8
 
 Couverture d’assurance
 (art. 8d, al. 1, let. b LCdF)
@@ -126,30 +168,15 @@ d’assurance, la compagnie d’assurance s’engage à couvrir malgré tout les
 du contrat, mais au plus tard pendant les quinze jours à compter de la date à partir de
 laquelle l’OFT a été informé de la fin du contrat. Est réputé jour du retrait celui où la
 décision de retrait est entrée en force.
-
-4
-5
-
-2
-
-Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1651).
-Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1651).
-
-Accès au réseau ferroviaire. O
-
 Art. 6
-
-742.122
 
 Honorabilité des responsables de la gestion
 (art. 8d, al. 1, let. c, LCdF)
 
 1 Au cours des dix années qui précèdent le dépôt de la demande, l’entreprise de
-
 transport ferroviaire et les personnes chargées de sa gestion ne doivent pas avoir été
 condamnées pour:
+
 a.
 
 un crime;
@@ -179,38 +206,36 @@ Prescriptions du droit du travail, conditions de travail de la branche
 
 L’entreprise de transport ferroviaire présente sa convention collective de travail. A
 défaut de convention collective de travail, elle fournit à l’OFT au moins des indications sur les salaires, sur le temps de travail hebdomadaire et sur le droit aux vacances.
+8
+
+Anciennement art. 5a.
+
+3
+
+742.122
 Art. 8
+
+Chemins de fer
 
 Siège en Suisse
 (art. 8d, al. 1, let. e, LCdF)
 
 L’entreprise de transport ferroviaire doit être inscrite au registre du commerce.
 
-Section 36
+Section 39
 
 Accès au réseau pour les entreprises étrangères
 
-Art. 97
+Art. 910
 Pour les courses sur des tronçons limitrophes, les autorisations étrangères d’accès au
 réseau peuvent être reconnues, même sans accord bilatéral relatif à la reconnaissance
 mutuelle d’autorisations d’accès au réseau.
 
-6
-7
-
-Selon le ch. I de l’O du 29 mai 2013, les chapitres ont été remplacés par des sections, avec
-effet au 1er juil. 2013.
-Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1651).
-
-3
-
-742.122
-
-Chemins de fer
-
-Section 3a8 Plan d’utilisation du réseau
+Section 3a11 Plan d’utilisation du réseau
 Art. 9a
+
+Contenu12
+
 1 Chaque plan d’utilisation du réseau comprend un graphique réticulaire et notam-
 
 ment des indications sur:
@@ -239,19 +264,48 @@ les restrictions dues à des fermetures prolongées de tronçon.
 2 Si nécessaire, il contient des indications sur les heures prévues d’arrivée, de départ
 
 et de passage.
-3 Le gestionnaire de l’infrastructure établit le plan d’utilisation du réseau pour une
+3 …13
 
-année de l’horaire six ans à l’avance et il adapte, le cas échéant, les plans d’utilisation du réseau valables pour les années précédentes.
+9
+10
+11
+12
+13
+
+4
+
+Selon le ch. I de l’O du 29 mai 2013, les chapitres ont été remplacés par des sections, avec
+effet au 1er juil. 2013.
+Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1651).
+Introduite par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4163).
+Introduit par le ch. I de l’O du 5 sept. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 3277).
+Abrogé par le ch. I de l’O du 5 sept. 2018, avec effet au 1er janv. 2019 (RO 2018 3277).
+
+Accès au réseau ferroviaire. O
+
+Art. 9b14
+
+742.122
+
+Obligations des gestionnaires d’infrastructure
+
+1 Lors de l’établissement d’un nouveau plan d’utilisation du réseau, les gestionnaires
+
+d’infrastructure adaptent si nécessaire les plans d’utilisation du réseau existants.
+2 Ils publient le plan d’utilisation du réseau sous forme électronique.
 
 Section 4
 
-Attribution des sillons9
+Attribution des sillons15
 
 Art. 10
 
-Obligations du gestionnaire de l’infrastructure
+Obligations du gestionnaire d’infrastructure16
 
-1 Il est admis que le gestionnaire de l’infrastructure accorde un accès non discrimi-
+1 Il est admis que le gestionnaire d’infrastructure accorde un accès non discrimi-
 
 natoire à son réseau
 a.
@@ -265,35 +319,45 @@ b.
 si, dans des conditions équivalentes, les tiers sont traités de la même manière
 lors de l’attribution des sillons et de la fixation de leurs prix;
 
-c.10 s’il n’impose aucune condition technique qui ne soit pas prévue dans une loi
+c.17 s’il n’impose aucune condition technique qui ne soit pas prévue dans une loi
 ou une ordonnance;
-d.11 s’il publie les conditions fondamentales de l’accès au réseau, dans la mesure
+d.18 s’il publie les conditions fondamentales de l’accès au réseau, dans la mesure
 où elles ne sont pas mentionnées dans la présente ordonnance, ainsi que les
-8
-9
-10
-
-4
-
-Introduite par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4163).
-Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4163).
-Nouvelle teneur selon le ch. I de l’O du 31 août 2011, en vigueur depuis le 1er oct. 2011
-(RO 2011 4331).
-
-Accès au réseau ferroviaire. O
-
-742.122
-
 caractéristiques techniques essentielles de la ligne telles que le profil (déclivité), les rayons des courbes, la longueur des voies d’évitement et des quais,
 la classe de la ligne et l’équipement de sécurité;
-e.12 s’il propose des prestations complémentaires (art. 22), dans la mesure où
+e.19 s’il propose des prestations complémentaires (art. 22), dans la mesure où
 l’infrastructure existante et le personnel disponible le permettent.
 2 L’OFT prescrit la manière dont les documents doivent être publiés.
-3 …13
+3 …20
 
+14
+15
+16
+17
+18
+19
+20
+
+Introduit par le ch. I de l’O du 5 sept. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 3277).
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4163).
+Nouvelle expression selon le ch. I de l’O du 5 sept. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 3277). Il a été tenu compte de cette mod. dans tout le texte.
+Nouvelle teneur selon le ch. I de l’O du 31 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4331).
+Nouvelle teneur selon le ch. I de l’O du 31 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4331).
+Introduite par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1651).
+Abrogé par le ch. I de l’O du 29 mai 2013, avec effet au 1er juil. 2013 (RO 2013 1651).
+
+5
+
+742.122
 Art. 11
+
+Chemins de fer
 
 Délais pour la réservation des sillons
 
@@ -315,64 +379,75 @@ b.
 
 30 jours avant la première course dans tous les autres cas.
 
-4 Le gestionnaire de l’infrastructure peut fixer plus tard l’échéance du dernier délai
+4 Le gestionnaire d’infrastructure peut fixer plus tard l’échéance du dernier délai
 
 possible pour la réservation.
 5 L’autorisation d’accès au réseau et le certificat de sécurité ne sont pas nécessaires
 
 lors de l’attribution des sillons.
-Art. 11a14
+Art. 11a21
 
 Transfert de sillons
 
 Les utilisateurs du réseau ne sont pas autorisés à remettre à des tiers les sillons qui
 leur ont été attribués.
+Art. 11b22
 
-11
-12
-13
-14
+Travaux le long de tronçons23
 
-Nouvelle teneur selon le ch. I de l’O du 31 août 2011, en vigueur depuis le 1er oct. 2011
-(RO 2011 4331).
-Introduite par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1651).
-Abrogé par le ch. I de l’O du 29 mai 2013, avec effet au 1er juil. 2013 (RO 2013 1651).
-Introduit par le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 2479).
+1 Si un tronçon doit être fermé temporairement pour des travaux, le gestionnaire
 
-5
-
-742.122
-Art. 11b15
-
-Chemins de fer
-
-Travaux le long de tronçons16
-
-1 Si un tronçon doit être fermé temporairement pour des travaux, le gestionnaire de
-
-l’infrastructure doit communiquer la disponibilité restreinte du tronçon deux mois
+d’infrastructure doit communiquer la disponibilité restreinte du tronçon deux mois
 avant l’expiration du délai pour la réservation des sillons. Il doit communiquer les
 fermetures nocturnes prolongées et les fermetures en fin de semaine trois mois à
 l’avance. Il peut convenir à court terme avec les entreprises de transport ferroviaire
 des fermetures qui n’ont pas de conséquences sur la garantie des correspondances
 pour le transport des voyageurs et pour lesquelles il existe une possibilité de dévier
-le trafic marchandises.17
-2 Lorsque la fermeture a été communiquée dans les délais, le gestionnaire de l’infra-
+le trafic marchandises.24
+2 Le gestionnaire d’infrastructure détermine, après consultation des entreprises de
 
-structure prend en charge les surcoûts de l’entreprise de transport ferroviaire dus au
-transports de remplacement ou aux déviations. Lorsque la fermeture n’a pas été
-communiquée dans les délais, il assume en outre les frais d’exploitation et les pertes
-de recettes occasionnés à l’entreprise de transport ferroviaire. Les surcoûts, frais et
-pertes de recettes minimes ne sont pas compensés.18
-3 L’OFT règle les détails dans une directive.
+transport ferroviaire et des commanditaires du transport concessionnaire de voyageurs, les transports de remplacement et les déviations. Les chaînes de transport
+doivent être garanties. Les horaires adaptés doivent être publiés au moins deux mois
 
-Art. 1219
+21
+22
+23
+24
+
+6
+
+Introduit par le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 2479).
+Introduit par le ch. I de l’O du 31 août 2011(RO 2011 4331). Nouvelle teneur selon le
+ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1651).
+Nouvelle teneur selon le ch. I de l’O du 13 août 2014, en vigueur depuis le 1er sept. 2014
+(RO 2014 2603).
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4163).
+
+Accès au réseau ferroviaire. O
+
+742.122
+
+à l’avance. Aucun coût supplémentaire ne peut être répercuté sur les voyageurs, les
+expéditeurs ou les destinataires.25
+3 Le prix du sillon est fonction des prestations effectivement fournies.26
+4 En transport concessionnaire de voyageurs sur les lignes à voie normale, le ges-
+
+tionnaire d’infrastructure assume ses propres coûts et les coûts de remplacement des
+trains. L’entreprise de transport ferroviaire assume ses propres coûts.27
+5 Dans les autres transports, le gestionnaire d’infrastructure indemnise les entreprises
+de transport ferroviaire à hauteur des surcoûts des prestations de transport liés à la
+déviation. L’OFT règle le calcul de l’indemnité.28
+6 Si le gestionnaire d’infrastructure n’a pas communiqué la fermeture dans les délais,
+
+il indemnise forfaitairement les entreprises de transport ferroviaire des surcoûts et
+des pertes de recettes. L’OFT règle le calcul du forfait.29
+Art. 1230
 
 Attribution des sillons
 
-1 Le gestionnaire de l’infrastructure attribue les sillons selon la stratégie d’utilisation
+1 Le gestionnaire d’infrastructure attribue les sillons selon la stratégie d’utilisation
 
 du réseau en vigueur.
 2 S’il n’attribue pas un sillon ou s’il ne l’attribue pas à l’heure souhaitée, il doit en
@@ -387,86 +462,97 @@ lesquels elle peut influer, exploite un sillon d’une ligne surchargée (art. 1
 une mesure moindre que les conditions d’accès au réseau publiées le définissent, ce
 sillon peut être attribué à un autre requérant.
 5 La commande et l’attribution des sillons des corridors européens de fret (art. 9a,
-al. 1, let. a) sont régies par les dispositions du règlement (UE) no 913/201020.
+al. 1, let. a) sont régies par les dispositions du règlement (UE) no 913/201031.
+6 Les dispositions sur les transports effectués dans le cadre de la coopération natio-
 
-15
-16
-17
-18
-19
-20
+nale en matière de sécurité (art. 41 de la loi du 20 mars 2009 sur le transport de
+voyageurs32) sont réservées.
+25
+26
+27
+28
+29
+30
+31
 
-6
+32
 
-Introduit par le ch. I de l’O du 31 août 2011(RO 2011 4331). Nouvelle teneur selon le
-ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1651).
-Nouvelle teneur selon le ch. I de l’O du 13 août 2014, en vigueur depuis le 1er sept. 2014
-(RO 2014 2603).
-Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4163).
-Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4163).
+Nouvelle teneur selon le ch. I de l’O du 5 sept. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 3277).
+Nouvelle teneur selon le ch. I de l’O du 5 sept. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 3277).
+Introduit par le ch. I de l’O du 5 sept. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 3277).
+Introduit par le ch. I de l’O du 5 sept. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 3277).
+Introduit par le ch. I de l’O du 5 sept. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 3277).
 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
 (RO 2016 4163).
 Règlement (UE) no 913/2010 du Parlement européen et du Conseil du 22 septembre 2010
 relatif au réseau ferroviaire européen pour un fret compétitif, JO L 276 du 20.10.2010,
 p. 22.
+RS 745.1
 
-Accès au réseau ferroviaire. O
+7
 
 742.122
+Art. 12a33
 
-6 Les dispositions sur les transports effectués dans le cadre de la coopération natio-
-
-nale en matière de sécurité (art. 41 de la loi du 20 mars 2009 sur le transport de
-voyageurs21) sont réservées.
-Art. 12a22
+Chemins de fer
 
 Lignes surchargées
 
-1 Le gestionnaire de l’infrastructure déclare que la ligne est surchargée lorsqu’il ne
+1 Le gestionnaire d’infrastructure déclare que la ligne est surchargée lorsqu’il ne
 
 peut pas tenir compte de certaines requêtes d’attribution de sillons en raison de la
 capacité insuffisante de la ligne.
 2 Si des lignes non surchargées sont disponibles, il y a lieu de les offrir à titre de
 
 solution de rechange.
-3 Lorsqu’une ligne est déclarée surchargée, le gestionnaire de l’infrastructure est en
+3 Lorsqu’une ligne est déclarée surchargée, le gestionnaire d’infrastructure est en
 
 droit de supprimer des sillons déjà attribués à des trains circulant facultativement et
 de ne plus proposer ces sillons, pour autant que la capacité de la ligne en soit mieux
 exploitée.
-4 Lorsqu’une ligne est surchargée, le gestionnaire de l’infrastructure recherche les
+4 Lorsqu’une
+
+ligne est surchargée, le gestionnaire d’infrastructure recherche les
 raisons de la surcharge moyennant une analyse des capacités et expose dans celle-ci
 les mesures à court et à moyen terme propres à y remédier. Il remet cette analyse des
-capacités à l’OFT dans un délai de trois mois après que la ligne a été déclarée surchargée. Sur demande du gestionnaire de l’infrastructure, l’OFT peut déclarer obligatoires pour les utilisateurs les mesures exposées dans l’analyse des capacités.23
-5 Le gestionnaire de l’infrastructure soumet à l’OFT un plan d’augmentation des
+capacités à l’OFT dans un délai de trois mois après que la ligne a été déclarée surchargée. Sur demande du gestionnaire d’infrastructure, l’OFT peut déclarer obligatoires pour les utilisateurs les mesures exposées dans l’analyse des capacités.34
 
-capacités dans les six mois qui suivent l’achèvement de l’analyse des capacités.24
+5 Le gestionnaire d’infrastructure soumet à l’OFT un plan d’augmentation des capa-
+
+cités dans les six mois qui suivent l’achèvement de l’analyse des capacités.35
 6 L’OFT soumet ce plan aux utilisateurs de la ligne surchargée. Il l’approuve ou
 
-demande des modifications.25
-Art. 12b26
+demande des modifications.36
+Art. 12b37
 
 Convention-cadre
 
-1 Le gestionnaire de l’infrastructure et les entreprises qui souhaitent effectuer un
+1 Le gestionnaire d’infrastructure et les entreprises qui souhaitent effectuer un trans-
 
-transport (art. 9a, al. 4, LCdF) peuvent conclure une convention-cadre sur l’accès au
-réseau. Cette convention fixe les caractéristiques des sillons à attribuer.27
+port (art. 9a, al. 4, LCdF) peuvent conclure une convention-cadre sur l’accès au
+réseau. Cette convention fixe les caractéristiques des sillons à attribuer.38
 2 La convention-cadre est conclue en général pour deux périodes d’horaire, mais au
 
 maximum pour dix ans.
+3 Elle ne doit pas garantir de droits d’usage exclusifs.
+4 Le gestionnaire d’infrastructure peut la résilier dans la perspective d’une meilleure
 
-21
-22
-23
-24
-25
-26
-27
+exploitation des lignes. La convention peut prévoir des indemnités le cas échéant.
 
-RS 745.1
+33
+34
+35
+36
+37
+38
+
+8
+
 Introduit par le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 2479).
 Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2017
@@ -480,24 +566,17 @@ Introduit par le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er janv. 
 Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1651).
 
-7
+Accès au réseau ferroviaire. O
+
+Art. 12c39
 
 742.122
-
-Chemins de fer
-
-3 Elle ne doit pas garantir de droits d’usage exclusifs.
-4 Le gestionnaire de l’infrastructure peut la résilier dans la perspective d’une meil-
-
-leure exploitation des lignes. La convention peut prévoir des indemnités le cas
-échéant.
-Art. 12c28
 
 Commandes conflictuelles
 
 1 Si un sillon fait l’objet de plusieurs réservations pour le même type de transport, le
 
-gestionnaire de l’infrastructure cherche une solution consensuelle.
+gestionnaire d’infrastructure cherche une solution consensuelle.
 2 Si aucune solution n’est trouvée, les principes ci-après sont applicables:
 
 a.
@@ -511,7 +590,7 @@ effectuées sur la base d’une convention-cadre;
 
 c.
 
-en présence de réservations de même rang, le gestionnaire de l’infrastructure
+en présence de réservations de même rang, le gestionnaire d’infrastructure
 lance une procédure d’appel d’offres.
 
 3 L’OFT règle les détails de la procédure d’offre.
@@ -522,15 +601,14 @@ Indication concernant l’entreprise de transport ferroviaire
 
 Les noms et adresses de l’entreprise de transport ferroviaire sont publics, de même
 que les données figurant dans les horaires de service.
-Art. 1429
+Art. 1440
 
 Perturbations de l’exploitation
 
-1 En cas de perturbations de l’exploitation, le gestionnaire de l’infrastructure est
+1 En cas de perturbations de l’exploitation, le gestionnaire d’infrastructure est habili-
 
-habilité à donner des instructions aux utilisateurs du réseau. Ces derniers et le gestionnaire de l’infrastructure sont tenus de s’informer réciproquement et de se fournir
-mutuellement de l’aide en matière de personnel et de matériel, tant pour remédier
-aux perturbations que pour maintenir les transports publics.
+té à donner des instructions aux utilisateurs du réseau. Ces derniers et le gestionnaire
+d’infrastructure sont tenus de s’informer réciproquement et de se fournir mutuellement de l’aide en matière de personnel et de matériel, tant pour remédier aux perturbations que pour maintenir les transports publics.
 2 Si la perturbation entraîne la fermeture d’un tronçon pendant plusieurs jours, le
 
 gestionnaire d’infrastructure définit, en accord avec les entreprises de transport
@@ -540,27 +618,31 @@ remplacement (horaire d’urgence). Il publie l’horaire d’urgence de manièr
 
 disponibles. Les correspondances en transport de voyageurs indiquées dans l’horaire
 d’urgence doivent être garanties.
-4 Si la perturbation entraîne une fermeture du tronçon qui durera vraisemblablement
+4 Si la perturbation entraîne une fermeture du tronçon qui dure plus de trois jours, le
 
-plus de 30 jours, le gestionnaire d’infrastructure détermine la part de trafic marchan28
-29
+gestionnaire d’infrastructure détermine la part de trafic marchandises des différentes
+entreprises de transport ferroviaire sur le tronçon concerné et sur le tronçon
+d’évitement.41 Il attribue les sillons sur le tronçon d’évitement aux entreprises de
+transport ferroviaire en fonction de leur part de trafic sur le tronçon concerné et sur
 
-8
+39
+40
+41
 
 Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
 (RO 2016 4163).
 Nouvelle teneur selon le ch. I de l’O du 13 août 2014, en vigueur depuis le 1er sept. 2014
 (RO 2014 2603).
+Nouvelle teneur selon le ch. I de l’O du 5 sept. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 3277).
 
-Accès au réseau ferroviaire. O
+9
 
 742.122
 
-dises des différentes entreprises de transport ferroviaire sur le tronçon concerné et
-sur le tronçon d’évitement. Il attribue les sillons sur le tronçon d’évitement aux
-entreprises de transport ferroviaire en fonction de leur part de trafic sur le tronçon
-concerné et sur le tronçon d’évitement. Il peut retirer des sillons déjà attribués au
-transport de voyageurs ou au trafic marchandises si cela sert une exploitation optimale des capacités.
+Chemins de fer
+
+le tronçon d’évitement. Il peut retirer des sillons déjà attribués au transport de voyageurs ou au trafic marchandises si cela sert une exploitation optimale des capacités.
 5 Si le tronçon d’évitement passe par les réseaux de plusieurs gestionnaires d’infra-
 
 structure, ceux-ci mettent en place un état-major d’urgence commun chargé des
@@ -576,7 +658,7 @@ Forme et contenu
 
 1 La convention sur l’accès au réseau (art. 9c, al. 2, LCdF) doit être conclue entre le
 
-gestionnaire de l’infrastructure et l’entreprise de transport ferroviaire.30 Elle sera
+gestionnaire d’infrastructure et l’entreprise de transport ferroviaire.42 Elle sera
 rédigée dans une langue officielle de la Suisse ou en anglais et établie en deux
 exemplaires.
 2 Elle indiquera au moins:
@@ -590,7 +672,7 @@ b.
 l’admissibilité du recours aux sous-traitants ou entreprises partenaires et les
 informations à échanger dans ce cas;
 
-c.31 …
+c.43 …
 d.
 
 la durée de la convention;
@@ -616,15 +698,18 @@ i.
 
 la (les) langue(s) officielle(s) à utiliser par le personnel;
 
-j.32 les droits et les obligations inhérents à la surveillance des trains par les dispositifs de contrôle des trains.
+j.44 les droits et les obligations inhérents à la surveillance des trains par les dispositifs de contrôle des trains.
 3 S’il existe déjà une convention et si sa validité doit être enrichie d’un sillon,
 
 l’entreprise de transport ferroviaire peut, pour confirmer les données visées à l’al. 2,
-let. e et f, envoyer un message électronique à enregistrer par le gestionnaire de
-l’infrastructure.
-30
-31
-32
+let. e et f, envoyer un message électronique à enregistrer par le gestionnaire
+d’infrastructure.
+
+42
+43
+44
+
+10
 
 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
 (RO 2016 4163).
@@ -632,12 +717,11 @@ Abrogée par le ch. I de l’O du 16 juin 2003, avec effet au 1er janv. 2004 (RO
 Introduite par le ch. I de l’O du 31 août 2011, en vigueur depuis le 1er oct. 2011
 (RO 2011 4331).
 
-9
+Accès au réseau ferroviaire. O
 
-742.122
 Art. 16
 
-Chemins de fer
+742.122
 
 Droit complémentaire
 
@@ -651,7 +735,7 @@ b.
 les écarts géographiques et temporels par rapport au sillon défini ne sont
 autorisés qu’en cas de force majeure.
 
-Art. 1733
+Art. 1745
 
 Utilisation de la propre infrastructure
 
@@ -662,13 +746,13 @@ Section 6
 
 Prix des sillons
 
-Art. 1834
+Art. 1846
 
 Principe
 
 1 La redevance visée à l’art. 9c LCdF (prix du sillon) se compose du prix des presta-
 
-tions de base et des prix des prestations complémentaires.35
+tions de base et des prix des prestations complémentaires.47
 2 Le prix des prestations de base se compose:
 
 a.
@@ -690,7 +774,7 @@ selon les mêmes barèmes.
 
 pas autorisés. Il est possible de conclure des conventions simplifiant les décomptes,
 mais il faut pouvoir prouver à tout moment que des tiers ne s’en trouvent pas désavantagés.
-Art. 1936
+Art. 1948
 
 Prix de base
 
@@ -699,12 +783,10 @@ Prix de base
 tifs et tient compte des différents coûts infrastructurels sur le réseau, de la demande
 et de l’impact environnemental des véhicules.
 
-33
-34
-35
-36
-
-10
+45
+46
+47
+48
 
 Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1651).
@@ -715,13 +797,15 @@ Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2017
 (RO 2015 2475).
 
-Accès au réseau ferroviaire. O
+11
 
 742.122
 
+Chemins de fer
+
 2 L’OFT fixe le prix de base par catégorie de tronçon d’après les indications des
 
-gestionnaires de l’infrastructure et le structure en fonction des coûts générés:
+gestionnaires d’infrastructure et le structure en fonction des coûts générés:
 a.
 
 par train-kilomètre (prix de base lié au sillon);
@@ -760,7 +844,7 @@ f.
 un rabais pour les tractions qui permettent un meilleur taux d’utilisation de la
 capacité d’un tronçon;
 
-g.37 sur les sillons des trains du transport de marchandises à travers les Alpes, un
+g.49 sur les sillons des trains du transport de marchandises à travers les Alpes, un
 rabais de 10 centimes par essieu à partir du cinquième essieu moteur sur les
 tronçons suivants:
 1. Brig–Iselle,
@@ -768,7 +852,7 @@ tronçons suivants:
 4 L’OFT fixe les tractions et le rabais visés à l’al. 3, let. f.
 5 Il peut charger des tiers de la vérification de l’usure générée par les véhicules.
 
-Art. 19a38
+Art. 19a50
 
 Coefficients, suppléments et rabais
 
@@ -780,13 +864,14 @@ sollicitée lorsqu’aux heures de pointe, six trains au moins y circulent par k
 de voie principale et par heure. L’OFT publie une liste de ces lignes.
 2 Le coefficient lié à la qualité de chaque sillon multiplie le prix de base par:
 
-37
-38
+49
+50
+
+12
 
 a.
 
-1,25 pour les sillons du transport concessionnaire de voyageurs longues
-distances (catégorie A);
+1,25 pour les sillons du transport concessionnaire de voyageurs longues distances (catégorie A);
 
 b.
 
@@ -797,16 +882,14 @@ Introduite par le ch. I de l’O du 4 déc. 2015, en vigueur du 1er janv. 2017 a
 Introduit par le ch. I de l’O du 31 août 2011, en vigueur depuis le 1er janv. 2013
 (RO 2011 4331).
 
-11
+Accès au réseau ferroviaire. O
 
 742.122
 
-Chemins de fer
-
-c.39 0,7 pour les sillons du transport non concessionnaire de voyageurs, pour les
+c.51 0,7 pour les sillons du transport non concessionnaire de voyageurs, pour les
 sillons des courses à vide du transport de voyageurs et pour les sillons du
 transport de marchandises (catégorie C);
-d.40 0,6 pour les sillons (catégorie D):
+d.52 0,6 pour les sillons (catégorie D):
 1. de trains de locomotives,
 2. de courses impliquant un temps de parcours total dépassant d’au moins
 15 minutes le temps de parcours du sillon le plus rapide, à vitesses
@@ -815,7 +898,7 @@ maximales égales,
 transport par wagons complets isolés.
 3 Pour les sillons de la ligne de base du Loetschberg, les coefficients applicables aux
 
-catégories C et D sont respectivement 1 et 0,7.41
+catégories C et D sont respectivement 1 et 0,7.53
 4 Le supplément pour arrêt lié à la demande est de 2 francs par arrêt sur les tronçons
 
 sur lesquels circule un trafic mixte formé de transport régional et d’au moins douze
@@ -829,25 +912,23 @@ a.
 un supplément de 0,3 centime par tonne brute-kilomètre pour les trains à
 traction thermique qui circulent sur des tronçons électrifiés, à l’exception des
 courses d’essai, des courses de véhicules historiques et des trains de service
-des gestionnaires de l’infrastructure;
+des gestionnaires d’infrastructure;
 
-b.42 pour le transport de marchandises dangereuses, un supplément de:
+b.54 pour le transport de marchandises dangereuses, un supplément de:
 1. 2 centimes par essieu-kilomètre pour les véhicules sans bogies,
 2. 4 centimes par bogie-kilomètre pour les véhicules avec bogies;
-c.43 un rabais pour les véhicules silencieux (bonus-bruit).
+c.55 un rabais pour les véhicules silencieux (bonus-bruit).
 6 Pour les courses sur les tronçons à voie étroite, sur les tronçons d’exploitation
 
 frontalière visés à l’annexe 2 ou avec des véhicules historiques, l’OFT peut prévoir
-des coefficients, suppléments et rabais simplifiés ou forfaitaires.44
+des coefficients, suppléments et rabais simplifiés ou forfaitaires.56
 
-39
-40
-41
-42
-43
-44
-
-12
+51
+52
+53
+54
+55
+56
 
 Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2017
 (RO 2015 2475).
@@ -862,11 +943,12 @@ Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1e
 Introduit par le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2017
 (RO 2015 2475).
 
-Accès au réseau ferroviaire. O
-
-Art. 19b45
+13
 
 742.122
+Art. 19b57
+
+Chemins de fer
 
 Bonus-bruit
 
@@ -916,24 +998,28 @@ d’autres indications que l’OFT exige et qui sont nécessaires pour évaluer 
 demande.
 
 3bis Le droit au bonus-bruit est caduc si le délai de présentation des demandes n’est
-pas respecté.46
-4 Les demandes approuvées par l’OFT sont présentées aux gestionnaires de l’infras-
+pas respecté.58
+4 Les
 
-tructure concernés.
-5 Le bonus-bruit est restitué par les gestionnaires de l’infrastructure.
+demandes approuvées par l’OFT sont présentées aux gestionnaires
+d’infrastructure concernés.
 
-Art. 19c47
+5 Le bonus-bruit est restitué par les gestionnaires d’infrastructure.
 
-Rabais pour dispositif d’arrêt automatique ETCS48
+Art. 19c59
+
+Rabais pour dispositif d’arrêt automatique ETCS60
 
 1 Sur demande, un rabais de 25 000 francs par année et par équipement de véhicule
 
 est accordé sur le prix du sillon pour les courses sur les tronçons équipés du dispositif d’arrêt automatique ETCS.
 
-45
-46
-47
-48
+57
+58
+59
+60
+
+14
 
 Introduit par le ch. I de l’O du 31 août 2011, en vigueur depuis le 1er janv. 2013
 (RO 2011 4331).
@@ -944,11 +1030,9 @@ Introduit par le ch. I de l’O du 31 août 2011, en vigueur depuis le 1er janv.
 Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2017
 (RO 2015 2475).
 
-13
+Accès au réseau ferroviaire. O
 
 742.122
-
-Chemins de fer
 
 2 Le rabais est accordé jusqu’au 31 décembre 2024 pour les véhicules mis en service
 
@@ -960,8 +1044,8 @@ peuvent pas bénéficier du rabais.
 4 Les demandes doivent être établies pour une année civile et présentées à l’OFT au
 
 plus tard à fin juin de l’année suivante. Le droit au rabais est caduc si le délai de
-présentation des demandes n’est pas respecté.49
-Art. 19d50
+présentation des demandes n’est pas respecté.61
+Art. 19d62
 
 Redevance d’annulation
 
@@ -974,27 +1058,37 @@ occasionnés et une partie des frais de mise à disposition.
 
 a.
 
-0,2 en cas de renonciation jusqu’à 61 jours à l’avance;
+0,2 en cas de renonciation 60 jours à l’avance;
 
 b.
 
-0,5 en cas de renonciation jusqu’à 31 jours à l’avance;
+0,5 en cas de renonciation entre 60 et 31 jours à l’avance;
 
 c.
 
-0,8 en cas de renonciation avant 17 heures le jour précédent;
+0,7 en cas de renonciation entre 30 et 5 jours à l’avance;
 
 d.
 
-1 en cas de renonciation après 17 heures le jour précédent;
+0,8 en cas de renonciation entre 4 jours et 24 heures avant l’heure de départ
+prévue du train;
 
 e.
 
-2 en cas de renonciation après l’heure de départ prévue du train.
+1 en cas de renonciation dans les 24 heures précédant l’heure de départ prévue du train;
+
+f.
+
+2 en cas de renonciation après l’heure de départ prévue du train.63
 
 3 Sur les lignes surchargées (art. 12a), la redevance d’annulation est également due
 
 en cas de renonciation à un sillon:
+
+61
+62
+63
+
 a.
 
 attribué provisoirement au moins cinq jours ouvrables à l’avance;
@@ -1002,68 +1096,45 @@ attribué provisoirement au moins cinq jours ouvrables à l’avance;
 b.
 
 commandé, si la commande entraîne des conflits entre les utilisateurs et si le
-gestionnaire de l’infrastructure a informé les utilisateurs concernés de ces
-conflits dans un délai de plus de cinq jours ouvrables.
-
-Art. 19e51
-
-Force obligatoire
-
-1 Les plans d’utilisation du réseau ont force obligatoire pour les gestionnaires de
-
-l’infrastructure et les autorités concernées.
-2 Ils sont valables pour l’année de l’horaire concernée jusqu’à l’attribution réglemen-
-
-taire des sillons.
-
-49
-50
-51
-
-14
+gestionnaire d’infrastructure a informé les utilisateurs concernés de ces conflits dans un délai de plus de cinq jours ouvrables.
 
 Introduit par le ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2017
 (RO 2015 2475).
 Introduit par le ch. I de l’O du 31 août 2011 (RO 2011 4331). Nouvelle teneur selon le
 ch. I de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2017 (RO 2015 2475).
-Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4163).
+Nouvelle teneur selon le ch. I de l’O du 5 sept. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 3277).
 
-Accès au réseau ferroviaire. O
-
-Art. 19f52
+15
 
 742.122
 
-Publication
+Chemins de fer
 
-Les gestionnaires de l’infrastructure publient leurs plans d’utilisation du réseau
-respectifs sous forme électronique.
-Art. 2053
+Art. 19e et 19f 64
+Art. 2065
 
 Contribution de couverture
 
 1 Dans le transport des voyageurs non concessionnaire, la contribution de couverture
 
 s’élève à 0,0027 franc par kilomètre de l’offre, à l’exception des courses à vide.
-1bis Dans le transport concessionnaire de voyageurs, la contribution de couverture se
+1bis En transport concessionnaire de voyageurs, le calcul de la contribution de cou-
 
-calcule en fonction du produit du transport. Ce produit comprend les recettes de la
-vente de titres de transport, de réservations, de suppléments et du transport de
-bagages.54
+verture est déterminé par les recettes de la vente de titres de transport, des réservations, des suppléments et du transport de bagages.66
 2 L’autorité concédante fixe de la manière suivante la contribution de couverture du
 
 transport des voyageurs soumis à concession:
 a.
 
 pour les services commandés, elle est fixée 18 mois avant le début de
-l’année de l’horaire, après consultation des gestionnaires de l’infrastructure,
+l’année de l’horaire, après consultation des gestionnaires d’infrastructure,
 des utilisateurs du réseau et des commanditaires concernés;
 
 b.
 
 pour les autres services, elle est fixée lors de l’octroi de la concession, sur la
-base de la demande et de la proposition des gestionnaires de l’infrastructure
+base de la demande et de la proposition des gestionnaires d’infrastructure
 concernés; si la concession est octroyée pour plus de cinq ans, un contrôle
 périodique et une nouvelle fixation de la contribution de couverture doivent
 être prévus.
@@ -1073,60 +1144,74 @@ périodique et une nouvelle fixation de la contribution de couverture doivent
 doivent être publiées (art. 10).
 4 Sous réserve de l’al. 5, aucune contribution de couverture n’est perçue dans le
 
-trafic marchandises.55
+trafic marchandises.67
 5 Si la contribution de couverture est fixée dans le cadre d’une mise aux enchères
 
-conformément à l’art. 12, al. 1, c’est ce montant qui est dû.56
+conformément à l’art. 12c, al. 2, let. c, c’est ce montant qui est dû.68
 6 Les al. 1bis à 3 et 5 sont applicables par analogie aux services soumis à autorisation
-fédérale.57
 
-52
-53
-54
-55
-56
-57
+fédérale.69
 
-Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4163).
+64
+65
+66
+67
+68
+69
+
+16
+
+Introduits par le ch. I de l’O du 16 nov. 2016 (RO 2016 4163). Abrogés par le ch. I de
+l’O du 5 sept. 2018, avec effet au 1er janv. 2019 (RO 2018 3277).
 Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5813).
-Introduit par le ch. I de l’O du 31 août 2011, en vigueur depuis le 1er oct. 2011
-(RO 2011 4331).
+Introduit par le ch. I de l’O du 31 août 2011 (RO 2011 4331). Nouvelle teneur selon
+le ch. I de l’O du 5 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3277).
 Nouvelle teneur selon le ch. I de l’O du 31 août 2011, en vigueur depuis le 1er oct. 2011
 (RO 2011 4331).
-Introduit par le ch. I de l’O du 31 août 2011, en vigueur depuis le 1er oct. 2011
-(RO 2011 4331).
+Introduit par le ch. I de l’O du 31 août 2011 (RO 2011 4331). Nouvelle teneur selon
+le ch. I de l’O du 5 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3277).
 Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1651).
 
-15
+Accès au réseau ferroviaire. O
+
+Art. 20a70
 
 742.122
-Art. 20a58
-
-Chemins de fer
 
 Prix de l’électricité
 
-1 L’OFT fixe le prix de l’électricité sur la base des indications des gestionnaires de
+1 L’OFT fixe le prix de l’électricité sur la base des indications des gestionnaires
 
-l’infrastructure de sorte qu’il n’en résulte pas de coûts non couverts dans l’ensemble.
+d’infrastructure de sorte qu’il n’en résulte pas de coûts non couverts dans
+l’ensemble. Ce faisant, il tient compte des résultats des années précédentes.71
 2 Le prix de l’électricité est augmenté de 20 % aux heures de pointe et diminué de
-
 40 % de 22 h à 6 h.
-3 Si les utilisateurs du réseau renoncent à équiper les véhicules de dispositifs de
+3 Les entreprises de transport ferroviaire mesurent la consommation d’électricité à
 
-mesure de la consommation d’électricité et à calibrer ceux-ci, les gestionnaires de
-l’infrastructure peuvent fixer des barèmes pour chaque catégorie de train en se
-basant sur des mesures-type. Cela étant, ils tiennent compte de la consommation
-d’électricité des dispositifs destinés au confort et du rendement énergétique des
-véhicules.
-Art. 2159
+l’aide de dispositifs de mesure installés dans les véhicules. Pour ces dispositifs, elles
+doivent disposer d’une preuve de conformité basée sur une évaluation de la conformité réalisée par un organisme notifié. S’ils ne mesurent pas la consommation
+d’électricité avec ces dispositifs sur les lignes interopérables visées à l’art. 15a, al. 1,
+de l’ordonnance du 23 novembre 1983 sur les chemins de fer72, le gestionnaire d’infrastructure perçoit, à partir du 1er janvier 2020, un supplément de 25 % sur le taux
+forfaitaire de la catégorie de train concernée. L’OFT détermine les taux forfaitaires
+en fonction des valeurs moyennes mesurées par catégorie de train.73
+4 Aucun supplément n’est perçu pour les courses avec des véhicules moteurs histo-
+
+riques.74
+Art. 2175
 
 Prestations de base
 
 1 Les prestations de base comprennent:
+
+70
+
+71
+72
+73
+74
+75
 
 a.
 
@@ -1152,6 +1237,24 @@ tenu des exigences du trafic cadencé, et l’accès des voyageurs aux installat
 e.
 
 dans le trafic marchandises, l’utilisation de la voie par un train dont la composition reste inchangée entre les points d’arrivée et de départ convenus.
+Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5813). Nouvelle teneur selon le ch. I de l’O du 31 août 2011, en vigueur depuis
+le 1er janv. 2013 (RO 2011 4331).
+Nouvelle teneur selon le ch. I de l’O du 5 sept. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 3277).
+RS 742.141.1
+Nouvelle teneur selon le ch. I de l’O du 5 sept. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 3277).
+Introduit par le ch. I de l’O du 5 sept. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 3277).
+Nouvelle teneur selon le ch. I de l’O du 31 août 2011, en vigueur depuis le 1er janv. 2013
+(RO 2011 4331).
+
+17
+
+742.122
+
+Chemins de fer
 
 2 Le prix des prestations de base est complété par un système de bonus/malus qui
 
@@ -1163,32 +1266,14 @@ Art. 22
 
 Prestations complémentaires
 
-1 Les gestionnaires de l’infrastructure définissent et publient de manière non discri-
+1 Les gestionnaires d’infrastructure définissent et publient de manière non discri-
 
-minatoire les prix des prestations supplémentaires suivantes, dans la mesure où cel-
-
-58
-
-59
-
-16
-
-Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5813). Nouvelle teneur selon le ch. I de l’O du 31 août 2011, en vigueur depuis
-le 1er janv. 2013 (RO 2011 4331).
-Nouvelle teneur selon le ch. I de l’O du 31 août 2011, en vigueur depuis le 1er janv. 2013
-(RO 2011 4331).
-
-Accès au réseau ferroviaire. O
-
-742.122
-
-les-ci peuvent être proposées avec l’infrastructure existante et avec le personnel disponible (art. 10):60
+minatoire les prix des prestations supplémentaires suivantes, dans la mesure où celles-ci peuvent être proposées avec l’infrastructure existante et avec le personnel disponible (art. 10):76
 a.
 
 réservation de sillons pour les trains facultatifs;
 
-b.61 occupation de la pleine voie en cas d’attente exigée par l’entreprise de transport ferroviaire mais non par le trafic lié à l’horaire;
+b.77 occupation de la pleine voie en cas d’attente exigée par l’entreprise de transport ferroviaire mais non par le trafic lié à l’horaire;
 c.
 
 garage des rames;
@@ -1197,11 +1282,7 @@ d.
 
 voies de circulation destinées au triage;
 
-e.
-
-approvisionnement stationnaire des trains voyageurs en eau et en électricité,
-évacuation des déchets, des matières fécales et des eaux usées;
-
+e.78 approvisionnement stationnaire des véhicules en eau et en électricité, évacuation des déchets, des matières fécales et des eaux usées;
 f.
 
 utilisation de voies et d’installations de chargement;
@@ -1214,65 +1295,58 @@ h.
 
 mise à disposition d’un tronçon en dehors des heures d’exploitation habituelles;
 
-i.62 prestations de service des manœuvres, pour autant qu’elles ne sont pas effectuées dans les gares de triage;
-j.63 information additionnelle de la clientèle;
-k.64 auxiliaires de travail pour les agents de train du trafic longues distances afin
+i.79 prestations de service des manœuvres, pour autant qu’elles ne sont pas effectuées dans les gares de triage;
+j.80 information additionnelle de la clientèle;
+k.81 auxiliaires de travail pour les agents de train du trafic longues distances afin
 d’améliorer le déroulement de l’exploitation, notamment vidéosurveillance
 des bords du quai;
-l.65 surcroît de travail pour les commandes de sillons passées après 17 heures
+l.82 surcroît de travail pour les commandes de sillons passées après 17 heures
 pour le jour suivant (art. 11, al. 3, let. a);
-m.66 surcroît de travail pour la modification de sillons déjà attribués.
-2 Les prix visés à l’al. 1, let. a à c et f doivent être fixés en fonction de la rareté, de la
+76
+77
+78
+79
+80
+81
 
-demande et de la valeur des immobilisations (liée au site). Les autres prix seront
-fixés par analogie selon les principes de l’art. 19. Par ailleurs, il est possible de faire
-valoir au prorata les coûts financiers et d’amortissement d’installations qui servent
-principalement aux prestations complémentaires.67
-
-60
-61
-62
-63
-64
-65
-66
-67
+18
 
 Nouvelle teneur selon le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 2479).
 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
 (RO 2016 4163).
+Nouvelle teneur selon le ch. I de l’O du 5 sept. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 3277).
 Introduite par le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 2479).
 Introduite par le ch. I de l’O du 31 août 2011, en vigueur depuis le 1er janv. 2013
 (RO 2011 4331).
 Introduite par le ch. I de l’O du 31 août 2011, en vigueur depuis le 1er janv. 2013
 (RO 2011 4331).
-Introduite par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4163).
-Introduite par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4163).
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5813).
 
-17
+Accès au réseau ferroviaire. O
 
 742.122
 
-Chemins de fer
+m.83 surcroît de travail pour la modification de sillons déjà attribués.
+2 Les prix visés à l’al. 1, let. a à c et f doivent être fixés en fonction de la rareté, de la
 
+demande et de la valeur des immobilisations (liée au site). Les autres prix seront
+fixés par analogie selon les principes de l’art. 19. Par ailleurs, il est possible de faire
+valoir au prorata les coûts financiers et d’amortissement d’installations qui servent
+principalement aux prestations complémentaires.84
 3 Les utilisateurs du réseau peuvent acheter des prestations telles qu’elles sont défi-
 
 nies à l’al. 1, let. i, auprès d’autres entreprises que les gestionnaires d’infrastructure,
 à des prix librement négociables. Dans ce cas, ces prestations sont considérées
-comme des prestations de service (art. 23).68
+comme des prestations de service (art. 23).85
 Art. 23
 
 Prestations de service
 
-Les prestations de service peuvent aussi être achetées à des prix librement négociables auprès d’autres entreprises que les gestionnaires de l’infrastructure. Elles ne
-font pas partie de l’accès au réseau et comprennent notamment:
-a.69 …
+Les prestations de service peuvent aussi être achetées à des prix librement négociables auprès d’autres entreprises que les gestionnaires d’infrastructure. Elles ne font
+pas partie de l’accès au réseau et comprennent notamment:
+a.86 …
 b.
 
 les prestations de distribution;
@@ -1294,54 +1368,62 @@ Section 7
 
 Surveillance de l’accès au réseau
 
-Art. 2470
+Art. 2487
 
-Droit de contrôle du gestionnaire de l’infrastructure
+Droit de contrôle du gestionnaire d’infrastructure
 
-1 Le gestionnaire de l’infrastructure peut contrôler si les entreprises de transport
+1 Le gestionnaire d’infrastructure peut contrôler si les entreprises de transport ferro-
 
-ferroviaire respectent les prescriptions. A moins de soupçons objectivement fondés,
-les contrôles ne doivent pas entraver l’exploitation.71
-2 Les gestionnaires de l’infrastructure signalent à l’OFT les irrégularités constatées à
+viaire respectent les prescriptions. A moins de soupçons objectivement fondés, les
+contrôles ne doivent pas entraver l’exploitation.88
 
-l’occasion de ces contrôles.
-3 Si des passagers, des tiers, des installations ou d’autres trains sont manifestement
+82
+83
+84
+85
+86
+87
+88
 
-mis en danger, le gestionnaire de l’infrastructure peut interdire à un train de poursuivre sa course. Il en informe l’OFT dans un délai de trois jours ouvrables.
-Art. 2572
-
-Commission d’arbitrage
-
-1 Les membres de la commission d’arbitrage selon l’art. 40a LCdF ne doivent pas
-
-nécessairement être des ressortissants suisses.
-68
-69
-70
-71
-72
-
-18
-
+Introduite par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4163).
+Introduite par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4163).
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5813).
 Introduit par le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 2479).
 Abrogée par le ch. I de l’O du 16 juin 2003, avec effet au 1er janv. 2004 (RO 2003 2479).
 Nouvelle teneur selon le ch. I 4 de l’O du 4 nov. 2009 (1e phase de la réforme des chemins de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
 Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1651).
-Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1651).
 
-Accès au réseau ferroviaire. O
+19
 
 742.122
 
+Chemins de fer
+
+2 Les gestionnaires d’infrastructure signalent à l’OFT les irrégularités constatées à
+
+l’occasion de ces contrôles.
+3 Si des passagers, des tiers, des installations ou d’autres trains sont manifestement
+
+mis en danger, le gestionnaire d’infrastructure peut interdire à un train de poursuivre
+sa course. Il en informe l’OFT dans un délai de trois jours ouvrables.
+Art. 2589
+
+Commission d’arbitrage
+
+1 Les membres de la commission d’arbitrage selon l’art. 40a LCdF ne doivent pas
+
+nécessairement être des ressortissants suisses.
 2 La commission est tenue d’arrêter sa décision dans les deux mois suivant la fin de
 
 l’instruction et de la notifier aux parties.
 3 Lorsqu’elle doit apprécier des questions de principe qui touchent la loi du 6 oc-
 
-tobre 1995 sur les cartels73, elle consulte la commission des cartels. Elle mentionne
+tobre 1995 sur les cartels90, elle consulte la commission des cartels. Elle mentionne
 l’avis de celle-ci dans sa décision.
 Art. 26
 
@@ -1349,8 +1431,9 @@ Consultation des conventions
 
 1 L’OFT
 
-et la commission d’arbitrage peuvent demander au gestionnaire de
-l’infrastructure de leur soumettre les conventions pour consultation.
+et la commission d’arbitrage peuvent demander au gestionnaire
+d’infrastructure de leur soumettre les conventions pour consultation.
+
 2 Celui qui peut justifier d’un intérêt digne de protection, notamment celui qui utilise
 
 un tronçon ou envisage de l’utiliser, peut demander qu’on lui communique les prix
@@ -1371,6 +1454,17 @@ art. 4 à 8, l’OFT lui interdit l’accès au réseau. Il communique cette int
 service qui a délivré l’autorisation.
 3 Le retrait d’une autorisation étrangère reconnue en Suisse vaut aussi pour la Suisse.
 
+89
+90
+
+20
+
+Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1651).
+RS 251
+
+Accès au réseau ferroviaire. O
+
 Section 9
 
 Dispositions finales
@@ -1379,38 +1473,26 @@ Art. 28
 
 Modification du droit en vigueur
 
-…74
+742.122
+
+…91
 Art. 29
 
 Dispositions transitoires
 
 1 Pour les services de transport commandés en vertu de l’ordonnance du 18 décem-
 
-bre 1995 sur les indemnités75, les prix des sillons valables lors de l’entrée en vigueur
+bre 1995 sur les indemnités92, les prix des sillons valables lors de l’entrée en vigueur
 de la présente ordonnance et les indemnités pour les gares et tronçons communs
 actuels resteront en vigueur jusqu’au changement d’horaire de 1999. Le délai mentionné à l’art. 20, al. 1, let. a, s’appliquera la première fois à l’année de l’horaire
 2001/2002.
-73
-74
-75
-
-RS 251
-Les mod. peuvent être consultées au RO 1999 1070.
-RS 742.101.1
-
-19
-
-742.122
-
-Chemins de fer
-
 2 Les entreprises de transport concessionnaires dont les véhicules circulaient sur des
 
 voies étrangères avant l’entrée en vigueur de la présente ordonnance verront leurs
 demandes d’autorisation d’accès au réseau être traitées comme des demandes de
 renouvellement de cette autorisation. L’OFT accordera un délai de 6 à 24 mois pour
 les adaptations nécessaires qui résultent du nouveau droit. Aucun certificat de sécurité n’est nécessaire pendant ce délai.
-Art. 29a76
+Art. 29a93
 
 Dispositions transitoires de la modification du 29 mai 2013
 
@@ -1431,18 +1513,22 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-76
+91
+92
+93
 
-20
-
+Les mod. peuvent être consultées au RO 1999 1070.
+RS 742.101.1
 Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1651).
 
+21
+
 742.122
 
-Accès au réseau ferroviaire. O
+Chemins de fer
 
-Annexe 177
+Annexe 194
 (art. 5)
 
 Indications sur la capacité financière
@@ -1491,70 +1577,82 @@ points visés au ch. 1.
 disponibles à l’intérieur du pays, l’OFT peut exiger une garantie bancaire ou la
 caution d’une entreprise suisse solvable.
 
-77
+94
+
+22
 
 Nouvelle teneur selon le ch. II al. 1 de l’O du 29 mai 2013, en vigueur depuis le
 1er juil. 2013 (RO 2013 1651).
 
-21
+Accès au réseau ferroviaire. O
 
 742.122
-
-Chemins de fer
-
-Annexe 278
+Annexe 295
 (art. 19a, al. 6)
 
-Tronçons d’exploitation frontalière
+Lignes en zone frontalière
 1.
 
-Basel Bad Bf – Frontière (– Weil am Rhein)
+Basel Bad Bf–Frontière (–Weil am Rhein)
 
 2.
 
-Basel Bad Bf – Frontière (– Basel Bad Rbf)
+Basel Bad Bf–Frontière (–Basel Bad Rbf)
 
 3.
 
-Basel Bad Bf – Frontière d’infrastructure BEV/CFF – Basel SBB PB/RB
+Basel Bad Bf–Frontière d’infrastructure BEV96/CFF–Basel SBB PB97/RB98
 
 4.
 
-Basel Bad Bf – Frontière (– Grenzach)
+Basel RB-Nordkopf–Basel St. Jakob–Basel GB99–Basel SBB
 
 5.
 
-Basel Bad Bf – Frontière (– Lörrach)
+Basel Bad Bf–Frontière (–Grenzach)
 
 6.
 
-(Kreuzlingen –) Frontière d’infrastructure CFF/BEV –
-Frontière (– Konstanz)
+Basel Bad Bf–Frontière (–Lörrach)
 
 7.
 
-(Kreuzlingen Hafen –) Frontière d’infrastructure CFF/BEV –
-Frontière (– Konstanz)
+(Kreuzlingen–) Frontière d’infrastructure CFF/BEV–Frontière (–Konstanz)
 
 8.
 
-Schaffhausen – Frontière (– Gottmadingen)
+(Kreuzlingen Hafen–) Frontière d’infrastructure CFF/BEV–Frontière (–Konstanz)
 
 9.
 
-Schaffhausen – Frontière (– Erzingen [Baden])
+Schaffhausen–Frontière (–Gottmadingen)
 
-10. St. Margrethen – Frontière (Autriche)
-11. Buchs SG – Frontière (Principauté du Liechtenstein)
-12. Basel SBB – Basel St. Johann – Frontière (France)
-13. Vallorbe – Frontière (France)
-14. Genève-La Praille – La Plaine – Frontière (France)
-15. Genève-Cornavin – La Plaine – Frontière (France)
-16. Chiasso Smistamento – Frontière (Italie)
+10. Schaffhausen–Frontière (–Erzingen [Baden])
+11. St. Margrethen–Frontière (Autriche)
+12. Buchs SG–Frontière (Principauté du Liechtenstein)
+13. Basel SBB–Basel St. Johann–Frontière (France)
+14. Vallorbe–Frontière (France)
+15. Genève-La Praille–La Plaine–Frontière (France)
+16. Genève-Cornavin–La Plaine–Frontière (France)
+17. Chiasso Smistamento–Frontière (Italie)
 
-78
+95
+96
+97
+98
+99
 
-22
+Nouvelle teneur selon le ch. II de l’O du 5 sept. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 3277).
+BEV: Bundeseisenbahnvermögen (de la République fédérale d’Allemagne)
+PB: Personenbahnhof (gare voyageurs)
+RB: Rangierbahnhof (gare de triage)
+GB: Güterbahnhof (gare marchandises)
 
-Nouvelle teneur selon le ch. II de l’O du 24 juin 2015, en vigueur depuis le 1er janv. 2017
-(RO 2015 2475).
+23
+
+742.122
+
+24
+
+Chemins de fer
