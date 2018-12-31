@@ -1,21 +1,21 @@
 ---
 jurisdiction: "AI"
 number: "810.000"
-title: "Spitalgesetz"
+title: "Gesetz über das Gesundheitszentrum Appenzell"
 lang: "de"
-version: "2003-04-27"
-source: "https://ai.clex.ch/api/de/texts_of_law/810.000/versions/1311/show_as_json"
+version: "2019-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/810.000/versions/1545/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/671"
 format: "lexwork"
 ---
 
 810.000
 
-Spitalgesetz
+Gesetz über das Gesundheitszentrum Appenzell
 
-(SpitG)
+(GGZ)
 
-vom 27.04.2003 (Stand 27.04.2003)
+vom 29.04.2018 (Stand 01.01.2019)
 
 Die Landsgemeinde des Kantons Appenzell I.Rh.,
 
@@ -23,67 +23,80 @@ gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
 
 beschliesst:
 
-###### Art. 1 Grundsätze
+###### Art. 1 Zweck
 
-<sup>1</sup> Der Kanton stellt eine bedarfsgerechte und qualitativ gute Spital- und Pflegeheimversorgung in seinem Gebiet sicher.
+<sup>1</sup> Dieses Gesetz regelt Rechtsform, Aufgaben und Organisation des Gesundheitszentrums Appenzell.
 
-<sup>2</sup> Zu diesem Zwecke führt er ein Spital und Pflegeheim Appenzell (nachfolgend Spital genannt).
+###### Art. 2 Struktur
 
-<sup>3</sup> Er kann die Spital- und Pflegeheimversorgung für bestimmte Kantonsgebiete Dritten übertragen.
+<sup>1</sup> Das Gesundheitszentrum ist eine unselbständige öffentlich-rechtliche Anstalt des Kantons.
 
-<sup>4</sup> Werden Dienstleistungen der obligatorischen Krankenpflegeversicherung nicht am Spital angeboten, sorgt der Kanton dafür, dass diese Dienstleistungen ausser Kanton in Anspruch genommen werden können.
+<sup>2</sup> Das oberste Führungsorgan ist der Verwaltungsrat.
 
-###### Art. 2 Grosser Rat
+###### Art. 3 Aufgaben
 
-<sup>1</sup> Der Grosse Rat erlässt durch Verordnung
+<sup>1</sup> Das Gesundheitszentrum erbringt Leistungen der medizinischen Versorgung und der Langzeitversorgung. Durch Leistungsauftrag können ihm insbesondere folgende Aufgaben übertragen werden:
 
-- a) Grundsätze über Organisationsform und Führungsstruktur des Spitals.
-- b) Grundsätze über die vom Spital zu erbringenden Dienstleistungen (Leistungsauftrag).
+- a) stationäre und ambulante Akutversorgung;
+- b) Wohn-, Betreuungs- und Pflegeangebote;
+- c) gemeinwirtschaftliche Leistungen.
 
-<sup>2</sup> Er bewilligt die zur Sicherstellung des Spitals und der ausserkantonalen Hospitalisationen notwendigen Mittel.
+<sup>2</sup> Soweit dies mit dem Leistungsauftrag und der Eignerstrategie vereinbar ist, ist das Gesundheitszentrum in seiner unternehmerischen Tätigkeit frei.
 
-###### Art. 3 Standeskommission
+###### Art. 4 Grosser Rat
 
-<sup>1</sup> Die Standeskommission genehmigt die jährlichen Zielvereinbarungen mit dem Spital.
+<sup>1</sup> Der Grosse Rat:
 
-<sup>2</sup> Sie schliesst Verträge mit Dritten ausserhalb des Leistungsauftrages Spital ab.
+- a) regelt die Grundsätze der Führungsorganisation des Gesundheitszentrums durch Verordnung;
+- b) bewilligt im Budget die für den Leistungsauftrag erforderlichen Mittel;
+- c) nimmt vom Jahresbericht Kenntnis und genehmigt die Jahresrechnung.
 
-<sup>3</sup> Sie wählt die Leitungsgremien des Spitals und bestimmt deren Zuständigkeiten.
+###### Art. 5 Standeskommission
 
-<sup>4</sup> Sie genehmigt Reglemente und Honorarordnungen für am Spital tätige Ärzte und andere Leistungserbringer.
+<sup>1</sup> Die Standeskommission:
 
-<sup>5</sup> Sie ist für die notwendige Qualitätssicherung der beauftragten Institutionen besorgt.
+- a) wählt den Verwaltungsrat, dessen Präsidium und den Vorsitz der Geschäftsleitung;
+- b) regelt die Entschädigung der Organe des Gesundheitszentrums;
+- c) erteilt dem Gesundheitszentrum unter Berücksichtigung der verfügbaren Mittel den Leistungsauftrag;
+- d) legt die Eignerstrategie des Kantons fest.
 
-###### Art. 4 Gesundheits- und Sozialdepartement
+###### Art. 6 Departement
 
-<sup>1</sup> Das Gesundheits- und Sozialdepartement beobachtet und beurteilt dauernd die Entwicklungen im Spitalwesen sowie der Gesundheitspolitik und schlägt entsprechende Massnahmen vor.
+<sup>1</sup> Das zuständige Departement:
 
-<sup>2</sup> Es übt die Aufsicht über das Spital aus, soweit diese Aufgabe nicht einem anderen Organ übertragen wird.
+- a) beaufsichtigt das Gesundheitszentrum;
+- b) stellt der Standeskommission Antrag.
 
-###### Art. 5 Spital
+###### Art. 7 Personal
 
-<sup>1</sup> Das Spital ist eine unselbständige Anstalt des kantonalen öffentlichen Rechts.
+<sup>1</sup> Für das Personal des Gesundheitszentrums gelten arbeitsrechtlich die gleichen Regelungen wie für die Kantonsangestellten.
 
-<sup>2</sup> Es schliesst Verträge mit Dritten innerhalb des Leistungsauftrages Spital ab.
+<sup>2</sup> Der Verwaltungsrat kann davon durch Reglement abweichen; das Reglement bedarf der Genehmigung der Standeskommission.
 
-<sup>3</sup> Es erfüllt seine Aufgaben nach sozialen und wirtschaftlichen Kriterien.
+###### Art. 8 Übergangsbestimmungen
 
-<sup>4</sup> Das Spitalpersonal wird anstellungsmässig grundsätzlich gleich behandelt wie das übrige Staatspersonal.
+<sup>1</sup> Das Gesundheitszentrum übernimmt den Betrieb des Spitals und Pflegeheims Appenzell und des Bürgerheims Appenzell mit allen Rechten und Pflichten.
 
-###### Art. 6 Inkrafttreten
+<sup>2</sup> Das Gesundheitszentrum übernimmt innert vier Jahren nach Inkrafttreten dieses Gesetzes den Betrieb des Altersheims Torfnest, Oberegg. Die Standeskommission legt für die Übernahme das Erforderliche fest.
 
-<sup>1</sup> Dieses Gesetz tritt nach Annahme durch die Landsgemeinde in Kraft.
+###### Art. 9 Änderung bestehenden Rechts
 
-cGS -
+<sup>1</sup> Das Spitalgesetz vom 27. April 2003 wird aufgehoben.
+
+###### Art. 10 Inkrafttreten
+
+<sup>1</sup> Der Grosse Rat bestimmt das Inkrafttreten dieses Gesetzes.
+
+cGS ---
 
 # Änderungstabelle – Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
 |---|---|---|---|---|
-| 27.04.2003 | 27.04.2003 | Erlass | Erstfassung | - |
+| 29.04.2018 | 01.01.2019 | Erlass | Erstfassung | --- |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
-| Erlass | 27.04.2003 | 27.04.2003 | Erstfassung | - |
+| Erlass | 29.04.2018 | 01.01.2019 | Erstfassung | --- |
