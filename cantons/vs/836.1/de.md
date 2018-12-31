@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "836.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "de"
-version: "2013-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/836.1/versions/2452/show_as_json"
+version: "2019-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/836.1/versions/2470/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18906"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsgesetz zum Bundesgesetz über die Familienzulagen
 
 (AGFamZG)
 
-vom 11.09.2008 (Stand 01.01.2013)
+vom 11.09.2008 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -63,14 +63,20 @@ verordnet:[^1]
 
 <sup>1</sup> Familienzulagen sind einmalige oder periodische Geldleistungen, die ausgerichtet werden, um die finanzielle Belastung durch ein oder mehrere Kinder teilweise auszugleichen.
 
-<sup>2</sup> Die Familienzulagen nach diesem Gesetz umfassen:
+<sup>2</sup> Die Familienzulagen nach dem vorliegenden Gesetz umfassen: \*
 
 - a) die Geburtszulage;
 - b) die Adoptionszulage;
 - c) die Kinderzulage;
 - d) die Ausbildungszulage;
-- e) die Zusatzleistung ab dem dritten Kind;
-- f) die Haushaltszulage des kantonalen Familienfonds.
+- e) \* die Zusatzleistung ab dem dritten Kind.
+- f) \* …
+
+<sup>3</sup> Die Leistungen des kantonalen Familienfonds nach dem vorliegenden Gesetz umfassen: \*
+
+- a) die Haushaltszulage;
+- b) die einmalige Hilfe für ein krankes oder verunfalltes Kind;
+- c) die Geburts- oder Adoptionszulage für Arbeitslose.
 
 ###### Art. 5 Geburtszulage
 
@@ -106,11 +112,19 @@ verordnet:[^1]
 
 <sup>2</sup> Die Zusatzleistung ab dem dritten bezugsberechtigten Kind beträgt 100 Franken pro Monat.
 
-###### Art. 10 Haushaltszulage des kantonalen Familienfonds
+###### Art. 10 Leistungen des kantonalen Familienfonds \*
 
 <sup>1</sup> Die Haushaltszulage des kantonalen Familienfonds ist eine jährliche Leistung, die im Monat Dezember an die Familien mit niedrigem Einkommen und Kinderlasten ausgerichtet wird, die ihren Wohnsitz im Kanton haben.
 
 <sup>2</sup> Die Haushaltszulage beträgt 1'350 Franken.
+
+<sup>3</sup> Die einmalige Hilfe für ein krankes oder verunfalltes Kind ist eine einmalige Leistung zur Unterstützung von Familien, die mit der längeren Pflege oder einem längeren Spitalaufenthalt eines Kindes konfrontiert sind. \*
+
+<sup>4</sup> Die einmalige Hilfe für ein krankes oder verunfalltes Kind wird in Form eines variablen Betrags, der die Mehrkosten und den Erwerbsausfall deckt, gewährt. Sie wird anhand der finanziellen Situation der antragstellenden Familie festgelegt. \*
+
+<sup>5</sup> Die Geburts- oder Adoptionszulage für Arbeitslose ist eine einmalige Leistung für ein Kind, von dem kein Elternteil gemäss den Artikeln 5 Absatz 1 und 6 Absatz 1 zulageberechtigt ist. \*
+
+<sup>6</sup> Die Geburts- oder Adoptionszulage für Arbeitslose entspricht den Beträgen gemäss den Artikeln 5 Absatz 2 und 6 Absatz 2. \*
 
 ###### Art. 11 Ergänzende kommunale Zulage
 
@@ -407,15 +421,28 @@ verordnet:[^1]
 
 <sup>1</sup> Unter der Bezeichnung "Kantonaler Familienfonds" besteht ein Spezialfonds. Dieser Fonds untersteht der Aufsicht des Kantons und bildet Gegenstand der Verordnung.
 
-<sup>2</sup> Der Fonds bezweckt, alleinstehenden Personen oder Ehepaaren mit bescheidenem Einkommen und Kinderlasten, die ihren Wohnsitz im Kanton haben, eine Sozialhilfe in Form einer Haushaltszulage zu gewähren.
+<sup>2</sup> Der Fonds bezweckt, alleinstehenden Personen oder Paaren mit Kinderlasten, die ihren Wohnsitz im Kanton haben, Sozialleistungen in Form von Zulagen oder einmaligen Hilfen zu gewähren. \*
 
-###### Art. 45 Anspruchsberechtigte
+###### Art. 45 Haushaltszulage \*
 
-<sup>1</sup> Zulagen aus dem Fonds können an alleinstehende Personen oder an Ehepaare mit Kinderlasten ausgerichtet werden, die ihren Wohnsitz im Kanton haben und deren Einkommen die vom Staatsrat festgelegten Grenzen nicht übersteigt.
+<sup>1</sup> Haushaltszulagen können an alleinstehende Personen oder Paare mit Kinderlasten ausgerichtet werden, die ihren Wohnsitz im Kanton haben und deren Einkommen die vom Staatsrat festgelegten Grenzen nicht übersteigt. \*
 
 <sup>2</sup> Die Berechnung des massgeblichen Einkommens erfolgt auf gleiche Weise wie für die individuelle Verbilligung der Krankenkassenprämien der Grundversicherung.
 
 <sup>3</sup> Die vom Staatsrat festgelegten Grenzen entsprechen einem Prozentsatz derjenigen die bei der individuellen Verbilligung dieser Krankenkassenprämien der Grundversicherung angewendet werden.
+
+###### Art. 45a \* Einmalige Hilfe für ein krankes oder verunfalltes Kind
+
+<sup>1</sup> Familien mit Wohnsitz im Kanton wird zu folgenden Bedingungen eine einmalige Hilfe gewährt: falls die Anwesenheit eines Elternteils beim kranken oder verunfallten Kind erforderlich ist und wenn dadurch ein Erwerbsausfall erfolgt oder Mehrkosten entstehen.
+
+<sup>2</sup> Der Staatsrat legt die Einzelheiten in der Verordnung fest, namentlich die Altersgrenze des Kindes, die Pflegedauer, den berücksichtigten Erwerbsausfall oder die berücksichtigten Mehrkosten, die Erneuerungsbedingungen für die Hilfe sowie die Einkommensgrenze der Familie.
+
+###### Art. 45b \* Geburts- oder Adoptionszulage für Arbeitslose
+
+<sup>1</sup> Eine Zulage wird zu folgenden Bedingungen gewährt:
+
+- a) für das Kind besteht ein Anspruch auf den Zuschlag für Kinder gemäss dem Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG);
+- b) für dieses Kind kann niemand sonst von Rechts wegen eine Geburts- oder Adoptionszulage geltend machen.
 
 ###### Art. 46 Finanzierung
 
@@ -435,6 +462,10 @@ verordnet:[^1]
 ###### Art. 48 Verwaltung
 
 <sup>1</sup> Die Verwaltung des Fonds wird der Ausgleichskasse des Kantons Wallis übertragen. Sie wird für diese Aufgabe entschädigt.
+
+###### Art. 48a \* Entschädigung der Familienausgleichskassen
+
+<sup>1</sup> Die im Kanton tätigen Familienausgleichskassen, die bei den Arbeitgebern und den Selbstständigerwerbenden die Beiträge an den Familienfonds erheben, werden für diese Aufgabe entschädigt.
 
 # 4 Ausgleichsfonds
 
@@ -495,6 +526,8 @@ verordnet:[^1]
 <sup>1</sup> Die Einspracheentscheide der Zulagekassen gegenüber ihren Versicherten unterstehen der Beschwerde an das Kantonsgericht.
 
 <sup>2</sup> Die Einspracheentscheide des Amtes für Familienzulagen zu Streitfragen betreffend die Kassenzugehörigkeit oder zu Streitfragen zwischen Kassen unterstehen der Beschwerde an das Kantonsgericht.
+
+<sup>3</sup> Die Beschlüsse des Familienfonds zur einmaligen Hilfe für ein krankes oder verunfalltes Kind können mittels Einsprache an den Aufsichtsrat gemäss Artikel 53 angefochten werden. Die Entscheide des Aufsichtsrates gemäss Artikel 53 können mittels Beschwerde an das Kantonsgericht angefochten werden. \*
 
 ###### Art. 56 Schadenersatz
 
@@ -564,6 +597,22 @@ CSW RO/AGS 2009 f 34, 308 | d 36, 324
 | 13.09.2012 | 01.01.2013 | Art. 46 Abs. 1, b) | geändert | BO/Abl. 39/2012, 3/2013 |
 | 13.09.2012 | 01.01.2013 | Art. 49 Abs. 2 | geändert | BO/Abl. 39/2012, 3/2013 |
 | 13.09.2012 | 01.01.2013 | Art. 9 Abs. 1<sup>bis</sup> | eingefügt | BO/Abl. 39/2012; 3/2013 |
+| 15.06.2018 | 01.01.2019 | Art. 4 Abs. 2 | geändert | RO/AGS 2018-062, 2018-063 |
+| 15.06.2018 | 01.01.2019 | Art. 4 Abs. 2, e) | geändert | RO/AGS 2018-062, 2018-063 |
+| 15.06.2018 | 01.01.2019 | Art. 4 Abs. 2, f) | aufgehoben | RO/AGS 2018-062, 2018-063 |
+| 15.06.2018 | 01.01.2019 | Art. 4 Abs. 3 | eingefügt | RO/AGS 2018-062, 2018-063 |
+| 15.06.2018 | 01.01.2019 | Art. 10 | Titel geändert | RO/AGS 2018-062, 2018-063 |
+| 15.06.2018 | 01.01.2019 | Art. 10 Abs. 3 | eingefügt | RO/AGS 2018-062, 2018-063 |
+| 15.06.2018 | 01.01.2019 | Art. 10 Abs. 4 | eingefügt | RO/AGS 2018-062, 2018-063 |
+| 15.06.2018 | 01.01.2019 | Art. 10 Abs. 5 | eingefügt | RO/AGS 2018-062, 2018-063 |
+| 15.06.2018 | 01.01.2019 | Art. 10 Abs. 6 | eingefügt | RO/AGS 2018-062, 2018-063 |
+| 15.06.2018 | 01.01.2019 | Art. 44 Abs. 2 | geändert | RO/AGS 2018-062, 2018-063 |
+| 15.06.2018 | 01.01.2019 | Art. 45 | Titel geändert | RO/AGS 2018-062, 2018-063 |
+| 15.06.2018 | 01.01.2019 | Art. 45 Abs. 1 | geändert | RO/AGS 2018-062, 2018-063 |
+| 15.06.2018 | 01.01.2019 | Art. 45a | eingefügt | RO/AGS 2018-062, 2018-063 |
+| 15.06.2018 | 01.01.2019 | Art. 45b | eingefügt | RO/AGS 2018-062, 2018-063 |
+| 15.06.2018 | 01.01.2019 | Art. 48a | eingefügt | RO/AGS 2018-062, 2018-063 |
+| 15.06.2018 | 01.01.2019 | Art. 55 Abs. 3 | eingefügt | RO/AGS 2018-062, 2018-063 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -571,7 +620,16 @@ CSW RO/AGS 2009 f 34, 308 | d 36, 324
 |---|---|---|---|---|
 | Erlass | 11.09.2008 | 01.01.2009 | Erstfassung | RO/AGS 2009 f 34, 308 \| d 36, 324 |
 | Art. 2 Abs. 1, c) | 13.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012, 3/2013 |
+| Art. 4 Abs. 2 | 15.06.2018 | 01.01.2019 | geändert | RO/AGS 2018-062, 2018-063 |
+| Art. 4 Abs. 2, e) | 15.06.2018 | 01.01.2019 | geändert | RO/AGS 2018-062, 2018-063 |
+| Art. 4 Abs. 2, f) | 15.06.2018 | 01.01.2019 | aufgehoben | RO/AGS 2018-062, 2018-063 |
+| Art. 4 Abs. 3 | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-062, 2018-063 |
 | Art. 9 Abs. 1<sup>bis</sup> | 13.09.2012 | 01.01.2013 | eingefügt | BO/Abl. 39/2012; 3/2013 |
+| Art. 10 | 15.06.2018 | 01.01.2019 | Titel geändert | RO/AGS 2018-062, 2018-063 |
+| Art. 10 Abs. 3 | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-062, 2018-063 |
+| Art. 10 Abs. 4 | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-062, 2018-063 |
+| Art. 10 Abs. 5 | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-062, 2018-063 |
+| Art. 10 Abs. 6 | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-062, 2018-063 |
 | Art. 21 Abs. 1 | 06.05.2010 | 01.01.2011 | geändert | BO/Abl. 27/2010 |
 | Art. 21 Abs. 2 | 06.05.2010 | 01.01.2011 | geändert | BO/Abl. 27/2010 |
 | Art. 21 Abs. 3 | 06.05.2010 | 01.01.2011 | geändert | BO/Abl. 27/2010 |
@@ -584,8 +642,15 @@ CSW RO/AGS 2009 f 34, 308 | d 36, 324
 | Art. 31 | 13.09.2012 | 01.01.2013 | totalrevidiert | BO/Abl. 39/2012, 3/2013 |
 | Art. 31a | 13.09.2012 | 01.01.2013 | eingefügt | BO/Abl. 39/2012, 3/2013 |
 | Art. 41 Abs. 4 | 13.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012, 3/2013 |
+| Art. 44 Abs. 2 | 15.06.2018 | 01.01.2019 | geändert | RO/AGS 2018-062, 2018-063 |
+| Art. 45 | 15.06.2018 | 01.01.2019 | Titel geändert | RO/AGS 2018-062, 2018-063 |
+| Art. 45 Abs. 1 | 15.06.2018 | 01.01.2019 | geändert | RO/AGS 2018-062, 2018-063 |
+| Art. 45a | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-062, 2018-063 |
+| Art. 45b | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-062, 2018-063 |
 | Art. 46 Abs. 1, a) | 13.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012, 3/2013 |
 | Art. 46 Abs. 1, b) | 13.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012, 3/2013 |
+| Art. 48a | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-062, 2018-063 |
 | Art. 49 Abs. 2 | 13.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012, 3/2013 |
+| Art. 55 Abs. 3 | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-062, 2018-063 |
 
 [^1]: Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts oder der Funktion in gleicher Weise für Mann oder Frau.
