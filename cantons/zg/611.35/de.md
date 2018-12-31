@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "611.35"
 title: "Verordnung über die Sicherung und Rückerstattung von Investitionsbeiträgen an Dritte"
 lang: "de"
-version: "2012-07-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/611.35/versions/963/show_as_json"
+version: "2019-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/611.35/versions/1900/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21377"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Sicherung und Rückerstattung von Investitionsbeiträgen
 
 (VSRI)
 
-Vom 27. März 2012 (Stand 1. Juli 2012)
+Vom 27. März 2012 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -39,7 +39,7 @@ beschliesst:
 
 ###### § 3 Sicherung von Beiträgen an Grundstücke
 
-<sup>1</sup> Die zuständige Direktion meldet dem Grundbuch- und Vermessungsamt die Rückerstattungspflicht für jeden Investitionsbeitrag für die Dauer ihrer Geltung zur Anmerkung im Grundbuch an.
+<sup>1</sup> Die zuständige Direktion meldet dem Amt für Grundbuch und Geoinformation (AGG) die Rückerstattungspflicht für jeden Investitionsbeitrag für die Dauer ihrer Geltung zur Anmerkung im Grundbuch an. \*
 
 <sup>2</sup> Die Kosten der Anmerkung gehen zu Lasten der Beitragsempfängerin oder des Beitragsempfängers.
 
@@ -184,12 +184,14 @@ GS 31, 433
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 27.03.2012 | 01.07.2012 | Erlass | Erstfassung | GS 31, 433 |
+| 02.10.2018 | 01.01.2019 | § 3 Abs. 1 | geändert | GS 2018/060 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.03.2012 | 01.07.2012 | Erstfassung | GS 31, 433 |
+| § 3 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
 
 [^1]: BGS 153.1
 [^2]: BGS 611.1
