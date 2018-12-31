@@ -1,10 +1,10 @@
 ---
 jurisdiction: "TI"
 number: "853.320"
-title: "Decreto esecutivo concernente le basi di calcolo per l’applicazione delle riduzioni di premio LAMal per l’anno 2017"
+title: "Decreto esecutivo concernente le basi di calcolo per l’applicazione delle riduzioni di premio LAMal per l’anno 2019"
 lang: "it"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/104559/it"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/104560/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20050"
 format: "pdf"
 ---
@@ -13,42 +13,40 @@ format: "pdf"
 
 Decreto esecutivo
 concernente le basi di calcolo per l’applicazione delle riduzioni
-di premio LAMal per l’anno 2017
-(del 15 novembre 2016)
+di premio LAMal per l’anno 2019
+(del 19 dicembre 2018)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-visti gli art. 40 e 43b della legge cantonale di applicazione della legge federale sull’assicurazione
-malattie (LCAMal);
-in applicazione dell’Ordinanza federale sulla correzione dei premi del 12 settembre 2014;
-considerato che il Consiglio di Stato, con il messaggio n. 7184 del 20 aprile 2016 sul pacchetto di
-misure per il riequilibrio delle finanze cantonali, ha deciso di adeguare i valori di stima della
-sostanza immobiliare a partire dall’anno 2017;
-ritenuto il preavviso dell’Istituto delle assicurazioni sociali;
+vista la legge di applicazione della legge federale sull’assicurazione malattie del 26 giugno 1997
+(LCAMal),
 decreta:
 Art. 1
-Le basi di calcolo per le riduzioni di premio nell’assicurazione malattie per l’anno 2017
+Le basi di calcolo per le riduzioni di premio nell’assicurazione malattie per l’anno 2019
 sono definite come segue:
-a) periodo fiscale per l’accertamento del reddito disponibile di riferimento: classificazioni
-dell’imposta cantonale per l’anno 2014.
-b) premio medio di riferimento:
+a) Periodo fiscale per l’accertamento del reddito disponibile di riferimento: classificazioni
+dell’imposta cantonale per l’anno 2016.
+b) Premio medio di riferimento:
 – adulti:
-fr. 5’261.–
-– giovani adulti di età tra 18 e 25 anni:
-fr. 4’826.–
+fr. 5’766.–
+– giovani adulti: fr. 4’594.–
 – minorenni:
-fr. 1’134.–
-c) costante per il calcolo del reddito disponibile massimo:
-– unità di riferimento senza figli: 3.4
+fr. 1’332.–.
+c) Costante per il calcolo del reddito disponibile massimo:
+– unità di riferimento senza figli:
+3.6;
 – unità di riferimento con figli:
-3.9
-d) per i proprietari o usufruttuari di sostanza immobiliare, ai fini del calcolo del reddito disponibile
+4.5.
+d) Per i proprietari o usufruttuari di sostanza immobiliare, ai fini del calcolo del reddito disponibile
 di riferimento ai sensi dell’art. 30 LCAMal, il valore della sostanza immobiliare registrato nella
 tassazione di riferimento di ciascun membro dell’unità di riferimento è maggiorato con la
 percentuale di adeguamento prevista dall’Ufficio cantonale di stima.
-1Il presente decreto è pubblicato nel Bollettino ufficiale delle leggi.
 Art. 2
-2Esso entra in vigore il 1° gennaio 2017 e mantiene la sua validità fino al 31 dicembre 2017.
+Il decreto esecutivo concernente le basi di calcolo per l’applicazione delle riduzioni di
+premio LAMal per l’anno 2019 del 7 novembre 2018 è abrogato.
+1Il presente decreto è pubblicato nel Bollettino ufficiale delle leggi.
+Art. 3
+2Esso entra in vigore il 1° gennaio 2019 e mantiene la sua validità fino al 31 dicembre 2019.
 
-Pubblicato nel BU 2016, 473.
+Pubblicato nel BU 2018, 470.
 
 1
