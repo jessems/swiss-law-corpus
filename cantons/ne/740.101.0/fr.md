@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.101.0"
 title: "Règlement d’exécution de la loi sur l’approvisionnement en électricité"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/64839/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/64841/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12506"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ d’exécution de la loi sur l’approvisionnement en électricité
 
 État au
 er
-1 janvier 2018
+1 janvier 2019
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'approvisionnement en électricité (LApEI), du 23 mars
@@ -79,19 +79,18 @@ Principe
 
 Cas particuliers
 
-Art. 5 Après consultation de la commune, du gestionnaire de réseau et le cas
-échéant du propriétaire de réseau concernés, le département décide de la
+Art. 55) Après consultation de la commune, du gestionnaire de réseau et le
+cas échéant du propriétaire de réseau concernés, le département décide de la
 répartition des aires de desserte suivante :
-Gestionnaires
+Entreprises :
 
-Aires de desserte des communes
-de :
+Communes :
 
 Eli10 SA
 
-Boudry, Cornaux, Le Landeron,
-Milvignes (localités d'Auvernier et de
-Bôle), Saint-Blaise
+Boudry, Cornaux, Cortaillod, Le
+Landeron, Milvignes (localités
+d'Auvernier et de Bôle), Saint-Blaise
 
 Groupe E SA
 
@@ -107,10 +106,6 @@ Société des forces électriques de La
 Goule SA
 
 Les Brenets
-
-Service technique Cortaillod
-
-Cortaillod
 
 SI La Neuveville
 
@@ -151,9 +146,16 @@ Il transmet au service de la géomatique et du registre foncier les données
 nécessaires pour permettre une représentation graphique sur le site
 d’information du territoire neuchâtelois (SITN).
 
+5)
+
 2
 
+er
+
+Teneur selon A du 28 novembre 2018 (FO 2018 N° 48) avec effet au 1 janvier 2019
+
 740.101.0
+
 Contrat de
 prestations
 
@@ -215,13 +217,12 @@ facturées qui leur reviennent respectivement, conformément aux dispositions
 de la loi.
 
 Section 5 : Exonération des consommateurs conventionnés
-Principe et période Art. 14
+Principe et période Art. 14 1Les consommateurs conventionnés
 d'exonération
-
-1
-
-Les consommateurs conventionnés peuvent, sur requête, être
 exonérés de la redevance cantonale.
+
+peuvent, sur requête, être
+
 2
 
 L'exonération est valable tant que la convention d'objectifs est valide.
@@ -233,11 +234,12 @@ a) le consommateur conventionné doit avoir déposé une convention d'objectifs
 valide auprès des autorités fédérales compétentes ;
 b) il autorise le service à obtenir de la commune, du gestionnaire, de l'agence
 mandatée pour la gestion de la convention d'objectifs et des Offices
-fédéraux compétents tout renseignement sur sa consommation d'électricité
-pour les sites concernés par l'exonération ;
+
 3
 
 740.101.0
+fédéraux compétents tout renseignement sur sa consommation d'électricité
+pour les sites concernés par l'exonération ;
 c) il dépose une requête auprès du service, accompagnée des preuves
 permettant de vérifier le respect des conditions visées aux lettres a et b cidessus.
 Examen et
@@ -301,13 +303,14 @@ de son administration.
 
 Les litiges relatifs aux redevances cantonale et communale sont soumis au
 droit public.
-3
-
-Toute personne qui entend contester une redevance :
 
 4
 
 740.101.0
+3
+
+Toute personne qui entend contester une redevance :
+
 a) cantonale à vocation énergétique dépose une opposition écrite et
 sommairement motivée, dans les trente jours dès réception de la facture,
 auprès du service ;
@@ -342,7 +345,7 @@ effet.
 4
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19795), est applicable.
+19796), est applicable.
 
 Section 8 : Exécution et dispositions finales
 Exécution
@@ -371,18 +374,18 @@ Le service publie, avec l'appui du service des communes, un modèle de
 règlement communal sur la distribution de l'électricité. Il adopte au besoin les
 directives nécessaires à la mise en œuvre de la loi sur l'approvisionnement en
 électricité.
-
-5)
+6)
 
 RSN 152.130
 
 5
 
 740.101.0
+
 Dispositions
 transitoires
 
-Art. 236) 1Pour l'année 2018, l'exonération
+Art. 237) 1Pour l'année 2018, l'exonération
 consommateurs conventionnés débute au plus tôt :
 
 des
@@ -423,7 +426,7 @@ de la différence à réduire.
 Abrogation
 
 Art. 24 L’arrêté d'application de la loi sur l'approvisionnement en énergie
-électrique (ALAEE), du 27 octobre 20047), est abrogé.
+électrique (ALAEE), du 27 octobre 20048), est abrogé.
 
 Entrée en vigueur
 
@@ -438,8 +441,8 @@ Le présent règlement entre en vigueur le 1er janvier 2018.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-6)
 7)
+8)
 
 6
 
