@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.100"
 title: "Polizeiverordnung"
 lang: "it"
-version: "2015-05-21"
-source: "https://www.lexfind.ch/tolv/44083/it"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/44085/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8189"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 613.100
 
 Ordinanza sulla polizia (OPol)
-del 21 giugno 2005 (stato 21 maggio 2015)
+del 21 giugno 2005 (stato 1 gennaio 2019)
 
 emanata dal Governo il 21 giugno 2005
 visto l'art. 39 della legge sulla polizia1) del Cantone dei Grigioni del 20 ottobre 2004
@@ -44,7 +44,8 @@ consultivo. *
 I due supplenti del comandante di polizia vengono reclutati tra i diretti subalterni.
 3
 Per garantire la direzione permanente della polizia il comandante di polizia nomina
-ufficiali di picchetto.
+ufficiali di picchetto. In caso di pericolo imminente, l'ufficiale di picchetto decide in
+merito a misure di cui alla sezione 5a. *
 
 1)
 
@@ -331,59 +332,49 @@ Il comandante di polizia decide sul sostegno reciproco ai sensi dell'articolo 5 
 2
 Un rimborso delle spese secondo l'articolo 5 capoverso 1 della legge sulla polizia è
 escluso se esiste un trasferimento permanente di compiti di polizia convenuto contrattualmente.
-Art. 33
-
-Misure di polizia
-1. Ufficiale di picchetto *
+Art. 32a *
+Servizio delle attività informative
 1
-L'ufficiale di picchetto decide in merito alle seguenti misure di polizia: *
-a)
-fermo conformemente all'articolo 9 capoverso 4 della legge sulla polizia4),
-b)
-custodia di polizia conformemente all'articolo 15 della legge sulla polizia,
-c) * intervento in caso di violenza domestica conformemente all'articolo 16 della
-legge sulla polizia e all'articolo 28b capoverso 4 del Codice civile svizzero5);
-d)
-perquisizione di spazi non pubblici conformemente all'articolo 20 della legge
-sulla polizia,
+Al comandante di polizia compete la funzione di autorità di vigilanza ai sensi
+dell'articolo 82 della legge federale sulle attività informative 4).
+
 1)
 2)
 3)
 4)
-5)
 
 CSC 613.000
 CSC 613.000
 CSC 613.000
-CSC 613.000
-RS 210
+RS 121
 
 7
 
 613.100
-e)
-
-impiego di mezzi tecnici nella sfera segreta conformemente all'articolo 22 capoverso 2 della legge sulla polizia;
-f) * sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni al di fuori di un procedimento penale;
-g) * proroga dell'arresto provvisorio in caso di contravvenzioni, conformemente
-all'articolo 219 capoverso 5 del Codice di diritto processuale penale svizzero 1).
+5a. Misure *
+Art. 33
+Misure di polizia *
+1
+Un ufficiale di polizia decide in merito alle seguenti misure previste dalla legge
+sulla polizia1): *
+a) * fermo conformemente all'articolo 9 capoverso 4;
+b) * custodia di polizia conformemente all'articolo 15;
+c) * intervento in caso di violenza domestica conformemente all'articolo 16;
+d) * perquisizione di spazi non pubblici conformemente all'articolo 20;
+e) * …
+f) * sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni al di fuori di un procedimento penale conformemente all'articolo 22d.
+g) * …
 2
-L'ufficiale di picchetto è competente per le seguenti misure di polizia previste dal
-Concordato sulle misure contro la violenza in occasione di manifestazioni sportive2): *
-a)
-aree vietate conformemente agli articoli 4 e 5 del Concordato;
-b)
-obbligo di presentarsi alla polizia conformemente agli articoli 6 e 7 del Concordato;
-c)
-fermo preventivo di polizia conformemente agli articoli 8 e 9 del Concordato.
+…*
 3
-Contro il fermo preventivo di polizia di cui all'articolo 33 capoverso 2 lettera c può
-essere presentato ricorso giudiziario. *
+…*
 Art. 33a *
-2. Comandante di polizia
+
+Misure del Concordato sulle misure contro la violenza in occasione
+di manifestazioni sportive *
 1
 Il comandante di polizia è l'autorità competente conformemente all'articolo 3a e all'articolo 3b capoverso 2 del Concordato sulle misure contro la violenza in
-occasione di manifestazioni sportive 3). *
+occasione di manifestazioni sportive 2). *
 a) * …
 b) * …
 c) * …
@@ -391,26 +382,88 @@ c) * …
 …*
 3
 …*
+4
+Un ufficiale di polizia decide in merito alle seguenti misure di polizia previste dal
+Concordato sulle misure contro la violenza in occasione di manifestazioni sportive: *
+a)
+aree vietate conformemente all'articolo 4 e all'articolo 5 del Concordato;
+b)
+obbligo di presentarsi alla polizia conformemente all'articolo 6 e all'articolo 7
+del Concordato;
+c)
+fermo preventivo di polizia conformemente all'articolo 8 e all'articolo 9 del
+Concordato.
 Art. 33b *
-Interrogatori di testimoni
+Provvedimenti previsti dal Codice di procedura penale *
 1
 La Polizia cantonale stabilisce quali agenti di polizia possono interrogare dei testimoni su incarico della Procura pubblica.
-Art. 34
-Rimborso delle spese
+
+1)
+2)
+
+8
+
+CSC 613.000
+CSC 613.180
+
+613.100
+2
+
+Un ufficiale di polizia decide in merito ai seguenti provvedimenti coercitivi previsti
+dal Codice di procedura penale1): *
+a)
+proroga dell'arresto provvisorio in caso di contravvenzioni conformemente
+all'articolo 219 capoverso 5;
+b)
+osservazione conformemente all'articolo 282 capoverso 1;
+c)
+indagine in incognito conformemente all'articolo 298b capoverso 1.
+Art. 34 *
+
+…
+
+Art. 34a *
+
+Sorveglianza con acquisizione di immagini e audio senza identificazione di persone
 1
-Le tasse per le prestazioni della Polizia cantonale vengono disciplinate in un'ordi nanza sulle tasse separata4).
+La Polizia cantonale può sorvegliare luoghi accessibili al pubblico con l'acquisizio ne di immagini e audio, se ciò non comporta il rilevamento di dati personali.
+Art. 34b *
+Sorveglianza nascosta di luoghi accessibili al pubblico
+1
+Misure ai sensi dell'articolo 22a della legge sulla polizia2) vengono disposte al fine
+di identificare reati o gli autori di reati.
+Art. 34c *
+Acquisizione di informazioni e sorveglianza riferite a un intervento
+1
+Misure ai sensi dell'articolo 22c della legge sulla polizia 3) vengono disposte dal
+capo intervento.
+Art. 34d *
+
+Apparecchi di registrazione portati sul corpo (bodycam)
+1. Impiego
+1
+Bodycam possono essere impiegate in luoghi accessibili al pubblico se è probabile
+l'uso di coercizione di polizia perché sono già stati commessi reati o è lecito atten dersi che vengano commessi.
+2
+L'inizio e la fine della registrazione rilevano il primo contatto con la persona inte ressata nonché le misure a cui è stata sottoposta.
+3
+Se le circostanze lo permettono, la registrazione deve essere annunciata alla persona interessata. La registrazione può essere richiesta anche dalla persona interessata.
+Art. 34e *
+2. Segnalazione e cancellazione
+1
+Gli agenti di polizia dotati di bodycam nonché le registrazioni in corso devono es sere riconoscibili per le persone interessate.
+2
+La cancellazione della registrazione avviene automaticamente dopo 30 giorni.
 
 1)
 2)
 3)
-4)
-
-8
 
 RS 312.0
-CSC 613.180
-CSC 613.180
-CSC 613.140
+CSC 613.000
+CSC 613.000
+
+9
 
 613.100
 6. Compiti dei comuni
@@ -422,8 +475,8 @@ seguire un corso sulle multe disciplinari presso la Polizia cantonale, nonché u
 sulla segnalazione manuale del traffico presso un corpo di polizia comunale più
 grande.
 2
-Se il servizio si svolge armato, ciò richiede la formazione di agente di polizia con
-attestato professionale federale.
+Se il servizio si svolge armato o al fine di attuare una misura secondo l'articolo 3 capoverso 1ter della legge sulla polizia1), ciò richiede la formazione di agente di
+polizia con attestato professionale federale. *
 3
 Fanno stato le stesse disposizioni transitorie valide per l'introduzione dell'esame federale di professione.2)
 Art. 36
@@ -432,6 +485,22 @@ Definizione della polizia comunale
 Gli organi di polizia comunale devono essere definiti come tali e devono essere
 chiaramente distinguibili dalla Polizia cantonale per quanto riguarda la scritta sui
 veicoli e l'uniforme. Il comandante di polizia decide in merito ad eccezioni.
+Art. 36a *
+Procedura della multa disciplinare
+1
+Le multe disciplinari conformemente all'articolo 36k della legge sulla polizia3) ammontano:
+a)
+per esposizione a pericolo con fuochi d'artificio (art. 36c LPol): a fr. 150.–
+b)
+per comportamento sconveniente, disturbi (art. 36g LPol): a fr. 100.–
+c)
+per insudiciamento di proprietà altrui (art. 36h cpv. 1 LPol): a fr. 100.–
+d)
+per accattonaggio (art. 36j LPol): a fr. 50.–
+2
+I comuni si assumono le spese per lo svolgimento di queste procedure di multa disciplinare.
+3
+Le multe incassate sono destinate alla cassa comunale.
 
 7. Elaborazione di dati personali
 Art. 37
@@ -440,58 +509,55 @@ Campo d'applicazione
 Le disposizioni di questa sezione valgono per l'elaborazione da parte della Polizia
 cantonale di dati personali, riferiti a un caso o a un tema, nel caso in cui essa non sia
 attiva in veste di polizia giudiziaria.
-2
-L'elaborazione di dati di polizia giudiziaria è soggetta alla legge sulla giustizia penale3). Ciò riguarda tutti i dati che vengono rilevati per chiarire un reato.
-3
-Per i dati che vengono elaborati in sistemi della Confederazione, fanno stato le disposizioni del diritto federale.
-Art. 38
-Rilevamento dei dati
-1
-Per adempiere al mandato conferitole dalla legge, la Polizia cantonale può rilevare
-o accettare informazioni e dati da fonti pubbliche, private e ufficiali.
-2
-Essa può accettare o richiedere nella procedura di richiamo dati di autorità di polizia, d'azione penale e amministrative estere, federali e cantonali.
-3
-Gli uffici o le autorità cantonali e comunali, nonché privati soggetti all'obbligo di
-notifica possono rendere accessibili, nella procedura di richiamo, dati rilevanti per la
-Polizia cantonale.
 
+1)
 2)
 
 3)
 
+10
+
+CSC 613.000
 Art. 30 del regolamento dell'ISP sull'esame professionale per agenti di polizia, approvato
 dal DFE
-CSC 350.000
-
-9
+CSC 613.000
 
 613.100
+2
+
+L'elaborazione di dati di polizia giudiziaria è soggetta alla legge sulla giustizia penale1). Ciò riguarda tutti i dati che vengono rilevati per chiarire un reato.
+3
+Per i dati che vengono elaborati in sistemi della Confederazione, fanno stato le disposizioni del diritto federale.
+Art. 38 *
+
+…
+
 Art. 39
 Dati riguardo a persone pronte all’uso della violenza
 1
 I dati riguardo a persone pronte all'uso della violenza secondo l'articolo 28 della
-legge sulla polizia1) vengono elaborati se esiste il sospetto di un reato.
+legge sulla polizia2) vengono elaborati se vi sono indizi riguardo alla commissione,
+alla minaccia o alla ripetizione di un reato indirizzato in particolare contro l'integrità
+fisica, la vita e la libertà. *
 2
-L'esame della predisposizione alla violenza avviene secondo le vie di polizia giudiziaria.
+…*
 Art. 40
 Accesso ai dati
 1
 I collaboratori della Polizia cantonale hanno accesso ai dati nella misura in cui ciò
 è necessario per l'adempimento di compiti di polizia giudiziaria o di sicurezza.
-Art. 41
-Conservazione e cancellazione di dati
-1
-I dati di polizia di sicurezza devono essere distrutti se entro tre anni non vengono
-acquisite nuove informazioni rilevanti per la sicurezza.
 2
-I dati di polizia amministrativa non sono soggetti a termini di cancellazione.
+Accessi a sistemi di elaborazione dati vengono protocollati. *
+Art. 41 *
+
+…
+
 Art. 42
 Diritto di presa in visione
 1
 Chiunque può prendere visione presso la Polizia cantonale dei dati che concernono
 la propria persona. Le restrizioni si conformano alla legge cantonale sulla protezione
-dei dati2).
+dei dati3).
 2
 Se sono salvati dati errati, la persona interessata può esigerne la correzione.
 3
@@ -505,22 +571,26 @@ Art. 43
 Organizzazione e vigilanza
 1
 Per la sicurezza dei dati valgono le prescrizioni dell'Ufficio d'informatica.
+
+1)
+2)
+3)
+
+CSC 350.000
+CSC 613.000
+CSC 171.100
+
+11
+
+613.100
 2
+
 La Polizia cantonale è responsabile per la conservazione e la cura dei dati. Essa
 adotta le misure necessarie per proteggere i dati dall'accesso non autorizzato e dalla
 perdita.
 3
 La Polizia cantonale designa un incaricato della protezione dei dati.
 
-1)
-2)
-
-10
-
-CSC 613.000
-CSC 171.100
-
-613.100
 8. Disposizioni finali
 Art. 44
 Entrata in vigore, abrogazione del diritto previgente
@@ -530,10 +600,10 @@ La presente ordinanza entra in vigore il 1° luglio 2005. Al contempo vengono ab
 1)
 2)
 
+12
+
 AGS 1987, 1827 e modifiche secondo indice AGS
 AGS 1998, 4270 e AGS 2000, 4582
-
-11
 
 613.100
 
@@ -580,8 +650,26 @@ Decisione
 26.05.2015
 26.05.2015
 26.05.2015
-
-12
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
 
 Entrata in vigore
 01.07.2005
@@ -625,6 +713,26 @@ Entrata in vigore
 21.05.2015
 21.05.2015
 21.05.2015
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Elemento
 atto normativo
@@ -668,6 +776,26 @@ Art. 33a cpv. 1, b)
 Art. 33a cpv. 1, c)
 Art. 33a cpv. 2
 Art. 33a cpv. 3
+Art. 3 cpv. 3
+Art. 32a
+Titolo 5a.
+Art. 33
+Art. 33 cpv. 1
+Art. 33 cpv. 1, a)
+Art. 33 cpv. 1, b)
+Art. 33 cpv. 1, c)
+Art. 33 cpv. 1, d)
+Art. 33 cpv. 1, e)
+Art. 33 cpv. 1, f)
+Art. 33 cpv. 1, g)
+Art. 33 cpv. 2
+Art. 33 cpv. 3
+Art. 33a
+Art. 33a cpv. 4
+Art. 33b
+Art. 33b cpv. 2
+Art. 34
+Art. 34a
 
 Cambiamento
 prima versione
@@ -711,6 +839,26 @@ abrogazione
 abrogazione
 abrogazione
 abrogazione
+modifica
+introduzione
+introduzione
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+abrogazione
+abrogazione
+abrogazione
+modifica titolo
+introduzione
+modifica titolo
+introduzione
+abrogazione
+introduzione
 
 Rimando AGS
 2006, 4299
@@ -726,6 +874,96 @@ Rimando AGS
 2015-018
 2015-018
 2015-018
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+
+13
+
+613.100
+Decisione
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+
+14
+
+Entrata in vigore
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Elemento
+Art. 34b
+Art. 34c
+Art. 34d
+Art. 34e
+Art. 35 cpv. 2
+Art. 36a
+Art. 38
+Art. 39 cpv. 1
+Art. 39 cpv. 2
+Art. 40 cpv. 2
+Art. 41
+
+Cambiamento
+introduzione
+introduzione
+introduzione
+introduzione
+modifica
+introduzione
+abrogazione
+modifica
+abrogazione
+introduzione
+abrogazione
+
+Rimando AGS
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
 
 613.100
 
@@ -735,6 +973,7 @@ atto normativo
 Art. 1 cpv. 1
 Art. 2
 Art. 3 cpv. 1
+Art. 3 cpv. 3
 Art. 4 cpv. 2
 Art. 6 cpv. 1
 Art. 6 cpv. 2
@@ -756,13 +995,27 @@ Art. 21 cpv. 4
 Art. 22
 Art. 23
 Art. 24 cpv. 1
+Art. 32a
+Titolo 5a.
+Art. 33
 Art. 33
 Art. 33 cpv. 1
+Art. 33 cpv. 1
+Art. 33 cpv. 1, a)
+Art. 33 cpv. 1, b)
 Art. 33 cpv. 1, c)
+Art. 33 cpv. 1, c)
+Art. 33 cpv. 1, d)
+Art. 33 cpv. 1, e)
+Art. 33 cpv. 1, f)
 Art. 33 cpv. 1, f)
 Art. 33 cpv. 1, g)
+Art. 33 cpv. 1, g)
+Art. 33 cpv. 2
 Art. 33 cpv. 2
 Art. 33 cpv. 3
+Art. 33 cpv. 3
+Art. 33a
 Art. 33a
 Art. 33a cpv. 1
 Art. 33a cpv. 1
@@ -771,13 +1024,19 @@ Art. 33a cpv. 1, b)
 Art. 33a cpv. 1, c)
 Art. 33a cpv. 2
 Art. 33a cpv. 3
+Art. 33a cpv. 4
 Art. 33b
+Art. 33b
+Art. 33b cpv. 2
+Art. 34
+Art. 34a
 
 Decisione
 21.06.2005
 24.10.2006
 05.07.2011
 05.07.2011
+18.12.2018
 05.07.2011
 05.07.2011
 05.07.2011
@@ -799,14 +1058,28 @@ Decisione
 05.07.2011
 05.07.2011
 05.07.2011
+18.12.2018
+18.12.2018
 19.06.2007
+18.12.2018
 05.07.2011
+18.12.2018
+18.12.2018
+18.12.2018
 19.06.2007
+18.12.2018
+18.12.2018
+18.12.2018
 21.12.2010
+18.12.2018
 21.12.2010
+18.12.2018
 26.05.2015
+18.12.2018
 26.05.2015
+18.12.2018
 19.06.2007
+18.12.2018
 21.12.2010
 26.05.2015
 26.05.2015
@@ -814,13 +1087,19 @@ Decisione
 26.05.2015
 26.05.2015
 26.05.2015
+18.12.2018
 21.12.2010
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
 
 Entrata in vigore
 01.07.2005
 01.01.2007
 01.07.2011
 01.07.2011
+01.01.2019
 01.07.2011
 01.07.2011
 01.07.2011
@@ -842,14 +1121,28 @@ Entrata in vigore
 01.07.2011
 01.07.2011
 01.07.2011
+01.01.2019
+01.01.2019
 01.07.2007
+01.01.2019
 01.07.2011
+01.01.2019
+01.01.2019
+01.01.2019
 01.07.2007
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2011
+01.01.2019
 01.01.2011
+01.01.2019
 21.05.2015
+01.01.2019
 21.05.2015
+01.01.2019
 01.07.2007
+01.01.2019
 01.01.2011
 21.05.2015
 21.05.2015
@@ -857,7 +1150,12 @@ Entrata in vigore
 21.05.2015
 21.05.2015
 21.05.2015
+01.01.2019
 01.01.2011
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Cambiamento
 prima versione
@@ -866,6 +1164,7 @@ revisione totale
 modifica
 modifica
 modifica
+modifica
 abrogazione
 revisione totale
 introduzione
@@ -885,36 +1184,143 @@ modifica
 abrogazione
 revisione totale
 modifica
+introduzione
+introduzione
+modifica titolo
 modifica titolo
 modifica
 modifica
 modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+modifica
 introduzione
+abrogazione
 introduzione
+abrogazione
 introduzione
+abrogazione
 introduzione
+modifica titolo
 modifica
 modifica
 abrogazione
 abrogazione
 abrogazione
 abrogazione
+abrogazione
+introduzione
+introduzione
+modifica titolo
+introduzione
 abrogazione
 introduzione
 
 Rimando AGS
 2006, 4299
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
 2010, 4815
+2018-024
+2010, 4815
+2018-024
+2015-018
+2018-024
+2015-018
+2018-024
+2018-024
 2010, 4815
 2015-018
 2015-018
+2015-018
+2015-018
+2015-018
+2015-018
+2018-024
 2010, 4815
-2015-018
-2015-018
-2015-018
-2015-018
-2015-018
-2015-018
-2010, 4815
+2018-024
+2018-024
+2018-024
+2018-024
 
-13
+15
+
+613.100
+Elemento
+Art. 34b
+Art. 34c
+Art. 34d
+Art. 34e
+Art. 35 cpv. 2
+Art. 36a
+Art. 38
+Art. 39 cpv. 1
+Art. 39 cpv. 2
+Art. 40 cpv. 2
+Art. 41
+
+16
+
+Decisione
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+
+Entrata in vigore
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Cambiamento
+introduzione
+introduzione
+introduzione
+introduzione
+modifica
+introduzione
+abrogazione
+modifica
+abrogazione
+introduzione
+abrogazione
+
+Rimando AGS
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
+2018-024
