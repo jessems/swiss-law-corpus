@@ -1,10 +1,10 @@
 ---
 jurisdiction: "OW"
 number: "213.812"
-title: "Regierungsratsbeschluss über die Förderungsorte und die Verteilung der Bewilligungen betreffend den Erwerb von Grundstücken durch Personen im Ausland für die Jahre 2017/2018"
+title: "Regierungsratsbeschluss über die Förderungsorte und die Verteilung der Bewilligungen betreffend den Erwerb von Grundstücken durch Personen im Ausland für die Jahre 2019/2020"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/68635/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/68636/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13392"
 format: "pdf"
 ---
@@ -14,8 +14,8 @@ Regierungsratsbeschluss
 über die Förderungsorte und die Verteilung der
 Bewilligungen betreffend den Erwerb von
 Grundstücken durch Personen im Ausland für die
-Jahre 2017/2018
-vom 8. November 2016 (Stand 1. Januar 2017)
+Jahre 2019/2020
+vom 11. Dezember 2018 (Stand 1. Januar 2019)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 5 Absatz 2 der Vollziehungsverordnung zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland
 vom 2. Juli 19871),
@@ -49,7 +49,7 @@ Engelberg.
 GDB 213.81
 SR 211.412.41
 
-OGS 2016, 66
+OGS 2018, 43
 
 213.812
 Art. 2
@@ -66,7 +66,7 @@ Gültigkeitsdauer
 
 1
 
-Dieser Beschluss gilt ab 1. Januar 2017 bis 31. Dezember 2018.
+Dieser Beschluss gilt ab 1. Januar 2019 bis 31. Dezember 2020.
 
 2
 
@@ -93,15 +93,15 @@ Element
 
 Fundstelle
 
-08.11.2016
+11.12.2018
 
-01.01.2017
+01.01.2019
 
 Erlass
 
 Erstfassung
 
-OGS 2016, 66
+OGS 2018, 43
 
 3
 
@@ -120,12 +120,12 @@ Fundstelle
 
 Erlass
 
-08.11.2016
+11.12.2018
 
-01.01.2017
+01.01.2019
 
 Erstfassung
 
-OGS 2016, 66
+OGS 2018, 43
 
 4
