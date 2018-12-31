@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.51"
 title: "Loi sur la Caisse de pensions de la République et Canton du Jura"
 lang: "fr"
-version: "2016-02-01"
-source: "https://www.lexfind.ch/tolv/50028/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/50030/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9453"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Loi
 sur la Caisse de pensions de la République et Canton du
-Jura
+Jura (LCPJU)7)
 du 2 octobre 2013
 
 Le Parlement de la République et Canton du Jura,
@@ -147,9 +147,9 @@ Art. 10 La Caisse applique un régime en primauté des cotisations.
 Traitement
 cotisant
 
-Art. 11 1 Le traitement cotisant est égal aux 85 % du traitement annuel
+Art. 11 1 Le traitement cotisant est égal aux 90 % du traitement annuel
 réduits d’un montant de coordination correspondant aux 2/3 de la rente
-simple maximale AVS.
+simple maximale AVS.8)
 2
 
 Le traitement annuel pris en considération correspond au salaire
@@ -454,6 +454,10 @@ conformément à l’article 72c LPP.
 Toutefois, si l'Etat doit verser des montants au titre de sa garantie,
 chaque employeur affilié est tenu de lui rembourser ceux-ci
 proportionnellement aux engagements relatifs à ses assurés.
+3 Si des circonstances spéciales le justifient, le Gouvernement peut décider
+
+de renoncer, totalement ou partiellement, au remboursement de la part des
+employeurs affiliés.9)
 Système
 financier
 
@@ -469,20 +473,19 @@ atteindre 75 % au moins.
 4 Au 1er janvier 2052, le taux de couverture des engagements totaux devra
 
 atteindre 80 % au moins.
-au sens de l’article 72a LPP est établi par le
+5 Un plan de financement au sens de l’article 72a LPP est établi par le
+
 conseil en accord avec l’expert agréé en prévoyance professionnelle. Il est
 approuvé par l'autorité de surveillance. Le Gouvernement en est informé.
-5 Un plan de financement
-
-6
-
-Une fois par année, le conseil rend compte au Gouvernement de
-l’exécution du plan de financement.
 
 6
 
 173.51
 
+6
+
+Une fois par année, le conseil rend compte au Gouvernement de
+l’exécution du plan de financement.
 Défaut
 d'exécution
 du plan de
@@ -534,11 +537,12 @@ mandat
 
 Art. 23 1 La durée du mandat des membres du conseil correspond à la
 législature cantonale.
-2 Les membres du conseil sont rééligibles deux fois.
 
 7
 
 173.51
+
+2 Les membres du conseil sont rééligibles deux fois.
 
 3. Compétences
 
@@ -586,14 +590,14 @@ Art. 29 1 L’organe de révision exécute les tâches qui lui sont dévolues pa
 la LPP. Il vérifie notamment chaque année la légalité des comptes annuels,
 des comptes des personnes assurées, de la gestion et des placements de
 la Caisse.
-2 Il établit, à l’intention du conseil, un rapport écrit sur le résultat de ses
-
-vérifications.
 
 8
 
 173.51
 
+2 Il établit, à l’intention du conseil, un rapport écrit sur le résultat de ses
+
+vérifications.
 Expert agréé
 
 Art. 30 1 L’expert agréé selon l’article 52e LPP est chargé de déterminer
@@ -622,9 +626,9 @@ l'exécution du
 plan de
 financement
 
-Art. 32 1 Une cotisation de 1 % du traitement cotisant est perçue aussi
+Art. 32 1 Une cotisation de 2 % du traitement cotisant est perçue aussi
 longtemps qu'elle est nécessaire à l’exécution du plan de financement de la
-Caisse.
+Caisse.8)
 2 Sur préavis de l'expert agréé, le conseil en détermine la durée moyennant
 
 validation de l'autorité de surveillance LPP.
@@ -824,7 +828,9 @@ a) Principes
 Art. 42 1 Afin de permettre à la Caisse de subvenir aux obligations légales
 et aux changements impératifs et de financer les présentes dispositions
 transitoires, la Caisse est recapitalisée à hauteur de 74 millions de francs.
-2 Ce montant est dû à la Caisse par les employeurs affiliés au sens de
+2 Ce montant est dû à la Caisse par les employeurs affiliés au sens
+
+de
 
 l'article 7 au jour de l'entrée en vigueur de la présente loi.
 3 Il doit être payé au plus tard dans les six mois dès l'entrée en vigueur de
@@ -902,11 +908,60 @@ son compte de résultat.
 3 La Caisse répartit ce montant sur les comptes-épargne des membres de
 
 la police cantonale. Le solde est affecté au financement de la rente-pont.6)
-Composition du
-Conseil
+Financement de
+mesures
+conjoncturelles
 
-Art. 46 En dérogation à l'article 22, le nombre maximal de membres du
-conseil est de douze jusqu'au 31 décembre 2014.
+Art. 468) 1 Au jour de l'entrée en vigueur de la présente disposition, afin de
+permettre le respect de son plan de financement réactualisé, un montant de
+44 millions de francs est dû à la Caisse par les employeurs affiliés au sens
+de l'article 7.
+2
+
+Dans ce cadre, l'Etat reconnaît devoir à la Caisse un montant de
+34 millions de francs. Pour le surplus, les articles 42, alinéas 3 et 4 (la
+durée maximale du prêt étant toutefois limitée à quinze ans) et 43, alinéas 3
+à 5, sont applicables par analogie.
+3 Le solde de 10 millions de francs est dû par les autres employeurs affiliés,
+
+en proportion des engagements relatifs à leurs assurés. Pour le surplus, les
+articles 42, alinéas 3 et 4 (la durée maximale du prêt étant toutefois limitée
+à quinze ans) et 44, alinéas 3 et 5, sont applicables par analogie.
+4 Les communes remboursent un montant de 2,5 millions de francs à l'Etat.
+
+Ce montant est réparti entre les communes en fonction de leur population
+résidante. Il est payable en deux tranches au cours des deux années qui
+suivent l'entrée en vigueur de la présente disposition.
+5 Le Gouvernement décide de l'affectation des montants remboursés par
+
+les communes et d'autres entités sur la part assumée par l'Etat au sens de
+l'alinéa 2.
+Provision pour
+le financement
+futur
+d'institutions
+paraétatiques
+
+Art. 46a9) 1 Une provision de 8 millions de francs est constituée. Elle est
+imputée sur les fonds propres de l'Etat sans incidence sur son compte de
+résultat.
+2 Elle est affectée au financement futur des subventions de fonctionnement
+
+en faveur d'institutions paraétatiques affiliées à la Caisse.
+
+14
+
+173.51
+
+Augmentation
+du traitement
+cotisant
+
+Art. 46b9) Dès l'entrée en vigueur de la présente disposition, le taux de
+85 % découlant de l'ancienne teneur de l'article 11, alinéa 1, augmente de
+1 % par année, la première fois au jour de l'entrée en vigueur de la
+présente disposition, puis au 1er janvier de chaque année suivante, jusqu'à
+ce qu'il atteigne 90 %.
 SECTION 9 : Dispositions finales
 
 Règlements
@@ -932,10 +987,6 @@ facultatif
 
 Art. 50 La présente loi est soumise au référendum facultatif.
 
-14
-
-173.51
-
 Entrée en
 vigueur
 
@@ -947,12 +998,22 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : Alain Lachat
 Le secrétaire : Jean-Baptiste Maître
 
+15
+
+173.51
+
 1)
 2)
 3)
 4)
 5)
 6)
+
+7)
+
+8)
+
+9)
 
 RS 831.40
 RSJU 173.11
@@ -961,9 +1022,11 @@ RSJU 175.1
 RS 281.1
 Nouvelle teneur selon le ch. I de la loi du 28 octobre 2015, en vigueur depuis le
 1er février 2016
-
-15
-
-173.51
+Nouvelle teneur du titre selon le ch. I de la loi du 26 septembre 2018, en vigueur depuis
+le 1er janvier 2019
+Nouvelle teneur selon le ch. I de la loi du 26 septembre 2018, en vigueur depuis le
+1er janvier 2019
+Introduit par le ch. I de la loi du 26 septembre 2018, en vigueur depuis le 1er janvier
+2019
 
 16
