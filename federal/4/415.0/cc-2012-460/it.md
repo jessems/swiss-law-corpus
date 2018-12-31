@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/460"
 title: "Legge federale del 17 giugno 2011 sulla promozione dello sport e dell'attività fisica (Legge sulla promozione dello sport, LPSpo)"
 short: "LPSpo"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-460-20180101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-460-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla promozione dello sport e dell’attività fisica
 415.0
 
 (Legge sulla promozione dello sport, LPSpo)
-del 17 giugno 2011 (Stato 1° gennaio 2018)
+del 17 giugno 2011 (Stato 1° gennaio 2019)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 68 della Costituzione federale1;
@@ -559,6 +559,89 @@ affinché i dati da esso trasmessi non vengano inoltrati a terzi non autorizzati
 di comunicare i dati se teme una violazione dei diritti della personalità, in particolare
 se l’organo ricevente non può garantire una protezione adeguata di tali dati.
 
+Sezione 3:5 Misure contro la manipolazione di competizioni
+Art. 25a
+
+Disposizioni penali
+
+1 Chiunque offre, promette o procura un indebito vantaggio a una persona che eser-
+
+cita una funzione nel quadro di una competizione sportiva sulla quale sono proposte
+scommesse, allo scopo di alterare l’andamento della competizione a favore di questa
+persona o di terzi (manipolazione indiretta), è punito con una pena detentiva fino a
+tre anni o con una pena pecuniaria.
+2 Chiunque, in quanto persona che esercita una funzione nel quadro di una competi-
+
+zione sportiva sulla quale sono proposte scommesse, domanda, si fa promettere o
+accetta un indebito vantaggio, per sé o per terzi, allo scopo di alterare l’andamento
+della competizione (manipolazione diretta), è punito con una pena detentiva fino a
+tre anni o con una pena pecuniaria.
+3 In casi gravi la pena è una pena detentiva sino a cinque anni o una pena pecuniaria;
+
+con la pena detentiva è cumulata una pena pecuniaria. Vi è caso grave segnatamente
+se l’autore:
+a.
+
+agisce come membro di una banda costituitasi per esercitare sistematicamente la manipolazione diretta o indiretta delle competizioni;
+
+b.
+
+realizza una grossa cifra d’affari o un guadagno considerevole agendo per
+mestiere.
+
+Art. 25b
+
+Perseguimento penale
+
+1 Le
+
+competenti autorità di perseguimento penale possono far capo all’autorità
+intercantonale di vigilanza e d’esecuzione secondo l’articolo 105 della legge federale del 29 settembre 20176 sui giochi in denaro (LGD).
+
+2 In caso di sospetto di manipolazione di una competizione sportiva sulla quale sono
+
+proposte scommesse, l’autorità intercantonale di vigilanza e d’esecuzione secondo
+
+5
+6
+
+Introdotta dal n. II 3 dell’all. alla LF del 29 set. 2017 sui giochi in denaro, in vigore dal 1°
+gen. 2019 (RU 2018 5103; FF 2015 6849).
+RS 935.51
+
+9
+
+415.0
+
+Sport e attività fisica
+
+l’articolo 105 LGD informa l'autorità di perseguimento penale competente e le
+trasmette tutti gli atti.
+3 L’autorità intercantonale di vigilanza e d’esecuzione secondo l’articolo 105 LGD
+
+dispone dei seguenti diritti di parte nelle procedure condotte per violazione dell’articolo 25a:
+a.
+
+il diritto di impugnare i decreti di non luogo a procedere e di abbandono;
+
+b.
+
+il diritto di fare opposizione contro i decreti d’accusa;
+
+c.
+
+il diritto di interporre appello o appello incidentale contro i punti della sentenza relativi alla pena.
+
+Art. 25c
+
+Informazione
+
+1 Le competenti autorità di perseguimento penale e giudiziarie informano l’autorità
+
+intercantonale di vigilanza e d’esecuzione secondo l’articolo 105 LGD7 in merito ai
+procedimenti penali avviati per violazioni dell’articolo 25a e alle loro decisioni.
+2 Il Consiglio federale stabilisce quali informazioni sono comunicate.
+
 Capitolo 6: Organizzazione e finanze
 Sezione 1: Organizzazione
 Art. 26
@@ -570,7 +653,7 @@ UFSPO
 sente legge sempre che non se ne occupino altri servizi della Confederazione.
 2 È responsabile dei sistemi d’informazione conformemente alla legge federale del
 
-17 giugno 20115 sui sistemi d’informazione della Confederazione nel campo dello
+17 giugno 20118 sui sistemi d’informazione della Confederazione nel campo dello
 sport.
 3 Gestisce la Scuola universitaria federale dello sport e due centri per i corsi e la
 
@@ -583,6 +666,18 @@ Art. 27
 Organizzazioni: istituzione e partecipazione
 
 Per l’adempimento dei propri compiti, la Confederazione può partecipare a organizzazioni private o pubbliche oppure istituire organizzazioni particolari.
+
+7
+8
+
+10
+
+RS 935.51
+[RU 2012 4639. RU 2016 3541 art. 37]. Vedi ora l’O del 19 giu. 2015 (RS 415.1).
+
+L sulla promozione dello sport
+
+415.0
 
 Sezione 2: Finanze
 Art. 28
@@ -597,17 +692,6 @@ quadro di programmi pluriennali gestiti con mandati di prestazioni.
 
 misura adeguata al finanziamento. La Confederazione mira a soluzioni basate sul
 partenariato.
-
-5
-
-[RU 2012 4639. RU 2016 3541 art. 37]. Vedi ora l’O del 19 giu. 2015 (RS 415.1).
-
-9
-
-415.0
-
-Sport e attività fisica
-
 3 L’Assemblea federale stabilisce mediante decreto federale semplice l’ammontare
 
 massimo pluriennale dei mezzi finanziari.
@@ -666,7 +750,11 @@ Competenze del DDPS
 Il Dipartimento federale della difesa, della protezione della popolazione e dello sport
 (DDPS):
 
-10
+11
+
+415.0
+
+Sport e attività fisica
 
 a.
 
@@ -689,11 +777,7 @@ e.
 
 emana prescrizioni sulla gestione dei fondi di terzi;
 
-L sulla promozione dello sport
-
 f.
-
-415.0
 
 decide in merito alla concessione di contributi federali a progetti di ricerca
 nel campo delle scienze dello sport.
@@ -724,7 +808,8 @@ della correttezza e sicurezza nello sport, in particolare nella lotta contro il
 doping.
 
 2 Le organizzazioni inadempienti possono essere escluse da ogni altro sostegno.
-3 Gli articoli 37–39 della legge del 5 ottobre 19906 sui sussidi non sono applicabili
+3 Gli articoli 37–39 della legge del 5 ottobre 19909 sui sussidi non sono applicabili
+
 nei casi di cui al capoverso 1 lettera c.
 
 Capitolo 8: Disposizioni finali
@@ -732,13 +817,29 @@ Art. 33
 
 Diritto previgente: abrogazione
 
-La legge federale del 17 marzo 19727 che promuove la ginnastica e lo sport è abrogata.
+La legge federale del 17 marzo 197210 che promuove la ginnastica e lo sport è
+abrogata.
 Art. 34
 
 Modifica del diritto vigente
 
-…8
+…11
+9
+10
+11
+
+12
+
+RS 616.1
+[RU 1972 1069, 1987 107, 1994 1390, 1995 1458, 2000 1891 n. V 2, 2001 2790 all. n. 1,
+2007 5779 n. II 6]
+Le mod. possono essere consultate alla RU 2012 3953.
+
+L sulla promozione dello sport
+
 Art. 35
+
+415.0
 
 Disposizioni transitorie
 
@@ -747,23 +848,8 @@ coordinamento nel settore universitario svizzero, alla Scuola universitaria fede
 dello sport sono applicabili le disposizioni seguenti:
 a.
 
-6
-7
-8
-
 la Scuola universitaria federale dello sport collabora con le scuole universitarie professionali esistenti. Il DDPS è competente per la conclusione delle
 relative convenzioni;
-
-RS 616.1
-[RU 1972 1069, 1987 107, 1994 1390, 1995 1458, 2000 1891 n. V 2, 2001 2790 all. n. 1,
-2007 5779 n. II 6]
-Le mod. possono essere consultate alla RU 2012 3953.
-
-11
-
-415.0
-
-Sport e attività fisica
 
 b.
 
@@ -776,9 +862,9 @@ Coordinamento dell’articolo 367 capoverso 2quinquies del Codice
 penale con la modifica del 19 marzo 2010 della legge militare
 
 Indipendentemente dal fatto che entri prima in vigore la modifica del 19 marzo
-20109 della legge militare del 3 febbraio 199510 o la presente modifica, alla seconda
+201012 della legge militare del 3 febbraio 199513 o la presente modifica, alla seconda
 di queste entrate in vigore o all’entrata in vigore simultanea delle due leggi,
-l’articolo 367 capoverso 2quinquies del Codice penale11 diviene l’articolo 367 capoverso 2sexies.
+l’articolo 367 capoverso 2quinquies del Codice penale14 diviene l’articolo 367 capoverso 2sexies.
 Art. 37
 
 Referendum ed entrata in vigore
@@ -786,16 +872,22 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 201212
-
-9
-10
-11
-12
+Data dell’entrata in vigore: 1° ottobre 201215
 
 12
+13
+14
+15
 
 RU 2010 6015 e 2011 487
 RS 510.10
 RS 311.0
 DCF del 23 mag. 2012.
+
+13
+
+415.0
+
+14
+
+Sport e attività fisica

@@ -4,8 +4,8 @@ sr: "415.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/460"
 title: "Bundesgesetz vom 17. Juni 2011 über die Förderung von Sport und Bewegung (Sportförderungsgesetz, SpoFöG)"
 lang: "en"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20180101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2012-460-20180101-en-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20190101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2012-460-20190101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ provided for information purposes only and has no legal force.
 Federal Act
 on the Promotion of Sport and Exercise
 (Sport Promotion Act, SpoPA)
-of 17 June 2011 (Status as of 1 January 2018)
+of 17 June 2011 (Status as of 1 January 2019)
 
 The Federal Assembly of the Swiss Confederation,
 based on Article 68 of the Federal Constitution1,
@@ -146,7 +146,7 @@ Programme
 
 adolescents.
 
-2 The ‘Youth and Sport’ programme serves to promote the development of children
+2 The «Youth and Sport» programme serves to promote the development of children
 
 and adolescents and enables them to experience sport in a holistic way.
 
@@ -166,7 +166,8 @@ Cooperation
 
 1 The cantons, communes and private organisations shall participate in conducting
 
-the ‘Youth and Sport’ programme. The Confederation may conclude service agreements.
+the «Youth and Sport» programme. The Confederation may conclude service
+agreements.
 2 The cantons shall designate an authority responsible for conducting the «Youth
 
 and Sport» programme.
@@ -174,7 +175,7 @@ Art. 8
 
 Options
 
-The ‘Youth and Sport’ programme supports courses and camps in the recognised
+The «Youth and Sport» programme supports courses and camps in the recognised
 sports disciplines for various target groups.
 Art. 9
 
@@ -191,7 +192,7 @@ requirements for issue, suspension, withdrawal and the loss of recognition of «
 and Sport» leadership.
 4 The Federal Office of Sport (FOSPO) decides on the issue, suspension, and with-
 
-drawal of recognition as a ‘Youth and Sport’ leader and determines the loss of such
+drawal of recognition as a «Youth and Sport» leader and determines the loss of such
 recognition.
 Art. 10
 
@@ -199,16 +200,16 @@ Exceptional criminal record check
 
 1 If there is specific evidence that a person has committed a criminal offence that is
 
-incompatible with their position as ‘Youth and Sport’ leader, FOSPO shall conduct
+incompatible with their position as «Youth and Sport» leader, FOSPO shall conduct
 checks on the person concerned.
 
 2 If a proceedings are pending against such a person for a criminal offence that is
 
-incompatible with their position as ‘Youth and Sport’ leader, FOSPO shall suspend
+incompatible with their position as «Youth and Sport» leader, FOSPO shall suspend
 their recognition.
 3 If such a person has been convicted of a criminal offence that is incompatible with
 
-their position as a ‘Youth and Sport’ leader and has exhausted any rights of appeal,
+their position as a «Youth and Sport» leader and has exhausted any rights of appeal,
 FOSPO shall refuse or withdraw their recognition.
 
 4 In order to carry out personal checks, FOSPO shall inspect the data on convictions
@@ -226,7 +227,7 @@ Sport and Exercise
 
 a.
 
-such is required for deciding on issue, suspension or withdrawal of recognition as a ‘Youth and Sport’ leader;
+such is required for deciding on issue, suspension or withdrawal of recognition as a «Youth and Sport» leader;
 
 b.
 
@@ -243,9 +244,9 @@ Federal support
 1 The Confederation shall provide financial support for courses, camps and leader
 
 courses organised by the cantons and by private organisations.
-2 The Confederation may provide equipment on loan for conducting ‘Youth and
+2 The Confederation may provide equipment on loan for conducting «Youth and
 
-Sport’ events.
+Sport» events.
 
 Chapter 3
 Section 1
@@ -606,6 +607,86 @@ Sport Promotion Act
 data if it suspects that rights to personal privacy may be violated, in particular if the
 agency receiving the data cannot afford appropriate data protection.
 
+Section 3:5 Measures to combat Competition Rigging
+Art. 25a
+
+Criminal provision
+
+1 Any person who, for his own benefit or for the benefit of a third party, offers,
+
+promises or grants an undue advantage to a person who exercises a function at a
+sports competition at which sports betting is offered in order to falsify the outcome
+of that sports competition (indirect competition rigging) shall be liable to a custodial
+sentence not exceeding three years or to a monetary penalty.
+2 Any person who exercises a function at a sports competition at which sports bet-
+
+ting is offered and who requests, secures the promise of or accepts, for his own
+benefit or for the benefit of a third party, an undue advantage in order to falsify the
+outcome of that sports competition (direct competition rigging) shall be liable to a
+custodial sentence not exceeding three years or to a monetary penalty.
+3 In serious cases, the penalty shall be a custodial sentence not exceeding five years
+
+or a monetary penalty; any custodial sentence shall be combined with a monetary
+penalty. A serious case arises in particular where the offender:
+a.
+
+acts as a member of a group that has been formed for the purpose of the continued conduct of indirect or direct competition rigging;
+
+b.
+
+achieves a large turnover or substantial profit by acting commercially.
+
+Art. 25b
+
+Prosecution
+
+1 The competent prosecution authorities may request the assistance of the inter-
+
+cantonal supervisory and executive authority under Article 105 of the Gambling Act
+of 29 September 20176 (GamblA) with investigations.
+
+2 If it has any suspicion that a sports competition at which sports betting is offered
+
+has been rigged, the inter-cantonal supervisory and executive authority under Article
+105 GamblA shall notify the competent prosecution authorities and pass on all
+relevant documentation to them.
+3 The inter-cantonal supervisory and executive authority under Article 105 GamblA
+
+has the following party rights in proceedings relating to offences under Article 25a:
+a.
+
+5
+6
+
+to object to a no-proceedings order or an order abandoning proceedings;
+
+b.
+
+to reject a summary penalty order;
+
+c.
+
+to file an appeal or joint appeal against judgments on the matter of the sentence.
+Inserted by Annex No II 3 of the Gambling Act of 29 Sept. 2017, in force since
+1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
+SR 935.51
+
+9
+
+415.0
+Art. 25c
+
+Sport and Exercise
+
+Information
+
+1 The competent prosecution and judicial authorities shall notify the inter-cantonal
+
+supervisory and executive authority under Article 105 GamblA7 of any criminal
+proceedings that they have brought in respect of offences under Article 25a, and of
+their decisions.
+2 The Federal Council shall specify what information is passed on.
+
 Chapter 6
 Section 1
 
@@ -621,7 +702,7 @@ BASPO
 Act, to the extent that no other federal offices are involved.
 2 The Confederation is responsible for the information systems in accordance with
 
-the Federal Act of 17 June 20115 on the Federal Information Systems for Sport.
+the Federal Act of 17 June 20118 on the Federal Information Systems for Sport.
 3 It shall organise the Swiss Federal Institute of Sport and a course and training
 centre each in Magglingen and Tenero.
 4 In organising the FOSPO, the Confederation shall take the tasks of the Swiss
@@ -649,12 +730,26 @@ funding multi-year programmes and projects.
 
 appropriate contribution towards funding. The Confederation shall seek partnership
 solutions.
+
 3 The Federal Assembly shall approve the maximum amount of funding for several
 
 years by a simple majority vote.
 4 The Confederation provides financial support within the scope of credits approved.
 
+7
+8
+
+10
+
+SR 935.51
+[AS 2012 4639. AS 2016 3541 art. 37]. See now the Federal Act of 19 June 2015
+(SR 415.1).
+
+Sport Promotion Act
+
 Art. 29
+
+415.0
 
 Commercial services
 
@@ -662,17 +757,8 @@ Commercial services
 
 particular interest in its facilities or services if the services:
 a.
-5
 
 are closely connected to the main tasks of FOSPO;
-[AS 2012 4639. AS 2016 3541 art. 37]. See now the Federal Act of 19 June 2015
-(SR 415.1).
-
-9
-
-415.0
-
-Sport and Exercise
 
 b.
 
@@ -745,6 +831,12 @@ f.
 
 decides on the provision of federal contributions towards sport-related research projects.
 
+11
+
+415.0
+
+Sport and Exercise
+
 Art. 32
 
 Refusal or reclaim of financial support
@@ -752,8 +844,6 @@ Refusal or reclaim of financial support
 1 The Confederation may refuse to provide financial support or claim it back if:
 
 a.
-
-10
 
 it has been obtained by providing false or misleading information;
 
@@ -765,18 +855,14 @@ c.
 
 it is designated but not used for «Youth and Sport»;
 
-Sport Promotion Act
-
 d.
-
-415.0
 
 the umbrella organisation of Swiss Sports Associations or other sports organisations and sponsors of sports events that are funded in accordance with
 this Act fail to fulfil their obligations concerning fair and safe sport, and in
 particular in combating doping.
 
 2 Organisations that fail to meet their obligations may be refused further funding.
-3 Articles 37–39 of the Subsidies Act of 5 October 19906 do not apply to cases under
+3 Articles 37–39 of the Subsidies Act of 5 October 19909 do not apply to cases under
 para 1 letter c.
 
 Chapter 8
@@ -787,13 +873,13 @@ Art. 33
 
 Repeal of current legislation
 
-The Federal Act of 17 March 19727 on the Promotion of Exercise and Sport is
+The Federal Act of 17 March 197210 on the Promotion of Exercise and Sport is
 repealed.
 Art. 34
 
 Amendment of current legislation
 
-…8
+…11
 Art. 35
 
 Transitional provisions
@@ -801,6 +887,13 @@ Transitional provisions
 Until the laws relating to the promotion of universities and coordination of Swiss
 tertiary education come into force, the following provisions apply in relation to the
 Federal Institute of Sport:
+
+9
+10
+11
+
+12
+
 a.
 
 The Federal Institute of Sport shall cooperate with existing vocational
@@ -811,48 +904,49 @@ b.
 The DDPS is responsible for the accreditation of study courses; it may issue
 guidelines.
 
+SR 616.1
+[AS 1972 897, 1987 107, 1994 1390, 1995 1458, 2000 1891 No V 2, 2001 2790 Annex
+let. 1, 2007 5779 let. II 6]
+The amendments may be consulted under AS 2012 3953.
+
+Sport Promotion Act
+
 Art. 36
+
+415.0
 
 Coordination of Article 367 para. 2 quinquies of the Swiss Criminal
 Code with the modifications of 19 March 2010 in the Armed Forces
 Act
 
-Regardless of whether the amendment of 19 March 20109 to the Armed Forces Act
-of 3 February 199510 or the present amendment applies first, on commencement of
+Regardless of whether the amendment of 19 March 201012 to the Armed Forces Act
+of 3 February 199513 or the present amendment applies first, on commencement of
 the act which comes into force later, or even if both come into force at the same
-time, Article 367 para 2quinquies of the Swiss Criminal Code11 becomes 367 Article
+time, Article 367 para 2quinquies of the Swiss Criminal Code14 becomes 367 Article
 2sexies of the Swiss Criminal Code
-6
-7
-8
-9
-10
-11
-
-SR 616.1
-[AS 1972 897, 1987 107, 1994 1390, 1995 1458, 2000 1891 No V 2, 2001 2790 Annex
-let 1, 2007 5779 let. II 6]
-The amendments may be consulted under AS 2012 3953.
-AS 2010 6015 and 2011 487
-SR 510.10
-SR 311.0
-
-11
-
-415.0
 Art. 37
-
-Sport and Exercise
 
 Referendum und commencement
 
 1 This Act is subject to an optional referendum.
 2 The Confederation determines the commencement date.
 
-Commencement date: 1. October 201212
+Commencement date: 1 October 201215
 
 12
+13
+14
+15
 
-12
+AS 2010 6015 and 2011 487
+SR 510.10
+SR 311.0
+FCD of 23 May 2012.
 
-Federal Council Decree of 23 May 2012
+13
+
+415.0
+
+14
+
+Sport and Exercise
