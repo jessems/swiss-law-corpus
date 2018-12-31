@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "800b"
 title: "Verordnung zum Spitalgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/61559/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/61560/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11631"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 800b
 Verordnung
 zum Spitalgesetz
-vom 22. November 2011 (Stand 1. Januar 2018)
+vom 22. November 2011 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 6 Absatz 4, 6c Absätze 2 und 3, 6d Absatz 2, 17 Absatz 4 und
@@ -197,9 +197,9 @@ sowie die Unterstützung bei der Arbeits- und Wohnungssuche oder bei der Geltend
 
 2
 
-Die Beteiligung der Einwohnergemeinden an den Kosten der Leistungen gemäss Absatz 1 beträgt pro Einwohner und Einwohnerin pauschal Fr. 2.50. Massgebend ist die
-mittlere Wohnbevölkerung gemäss der Verordnung über die Bevölkerungsstatistik vom
-22. November 20118 jenes Jahres, für das die Beteiligung zu leisten ist.
+Die Beteiligung der Einwohnergemeinden an den Kosten der Leistungen gemäss Absatz 1 beträgt pro Einwohner und Einwohnerin pauschal Fr. 2.50. Massgebend für den
+jährlichen Gesamtbetrag der Gemeindebeteiligung ist jeweils die mittlere Wohnbevölkerung gemäss der Verordnung über die Bevölkerungsstatistik vom 22. November
+20118 im vorangehenden Jahr. *
 
 3 Kantonale Spitäler
 3.1 Spitalräte
@@ -223,7 +223,6 @@ Spitalrat vorzeitig abberufen.
 
 Amtsdauer
 Die Amtsdauer beträgt zwei Jahre. Die Wiederwahl ist möglich.
-
 SRL Nr. 28d
 
 Nr. 800b
@@ -312,6 +311,7 @@ Erlass
 Ingress
 Titel 2.3
 § 12a
+§ 12a Abs. 2
 § 15 Abs. 1
 § 15 Abs. 1, a.
 § 15 Abs. 1, b.
@@ -326,6 +326,7 @@ Beschlussdatum
 09.01.2018
 09.01.2018
 09.01.2018
+06.11.2018
 15.12.2015
 15.12.2015
 15.12.2015
@@ -340,6 +341,7 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2019
 01.01.2016
 01.01.2016
 01.01.2016
@@ -355,6 +357,7 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -368,6 +371,7 @@ G 2011 340
 G 2018-007
 G 2018-007
 G 2018-007
+G 2018-065
 G 2015 371
 G 2015 371
 G 2015 371
@@ -395,6 +399,7 @@ Beschlussdatum
 09.01.2018
 09.01.2018
 09.01.2018
+06.11.2018
 
 Inkrafttreten
 01.01.2012
@@ -409,6 +414,7 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2019
 
 Element
 Erlass
@@ -423,6 +429,7 @@ Erlass
 Ingress
 Titel 2.3
 § 12a
+§ 12a Abs. 2
 
 Änderung
 Erstfassung
@@ -437,6 +444,7 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
 
 Fundstelle G
 G 2011 340
@@ -451,3 +459,4 @@ G 2015 371
 G 2018-007
 G 2018-007
 G 2018-007
+G 2018-065
