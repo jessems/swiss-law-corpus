@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.1"
 title: "Gesetz über den Wald und den Schutz vor Naturereignissen"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.1/versions/5826/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.1/versions/6345/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5816"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den Wald und den Schutz vor Naturereignissen
 
 (WSG)
 
-vom 02.03.1999 (Fassung in Kraft getreten am 01.01.2018)
+vom 02.03.1999 (Fassung in Kraft getreten am 01.01.2019)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -37,7 +37,7 @@ beschliesst:
 
 <sup>2</sup> Es soll ausserdem:
 
-- a) eine optimale Bewirtschaftung des Waldes begünstigen;
+- a) eine optimale Bewirtschaftung des Waldes begünstigen, damit dieser namentlich seine Schutz-, Nutz- und Wohlfahrtsfunktionen nachhaltig erfüllen kann;
 - b) die Verwendung von einheimischem Holz fördern;
 - c) eine den natürlichen Bedingungen und den Waldfunktionen angepasste Waldbehandlung gewährleisten.
 
@@ -80,9 +80,17 @@ beschliesst:
 
 ###### Art. 6 Direktion und Amt
 
-<sup>1</sup> Die Direktion, die für den Wald und die Schutzmassnahmen gegen Naturkatastrophen zuständig ist[^1] (die Direktion), vollzieht dieses Gesetz über ihr Amt für Wald, Wild und Fischerei (Amt).
+<sup>1</sup> Die Direktion, die für den Wald und die Massnahmen gegen Naturereignisse zuständig ist[^1] (die Direktion), vollzieht dieses Gesetz über ihr für diese Bereiche zuständiges Amt[^2] (das Amt).
 
 <sup>2</sup> Zusätzlich zu den Aufgaben, die ihm durch dieses Gesetz übertragen werden, erbringt das Amt die von der Direktion festgelegten Leistungen.
+
+###### Art. 6a Konsultativkommission für den Wald
+
+<sup>1</sup> Es wird eine Konsultativkommission für den Wald (die Kommission) eingesetzt. Ihr gehören 9 bis 15 Mitgliedern an, welche die betroffenen Kreise vertreten.
+
+<sup>2</sup> Die Kommission nimmt Stellung zu Fragen allgemeiner Tragweite zur Waldpolitik, insbesondere zur Kontrolle der Umsetzung der Waldrichtplanung (Art. 51a) und zu Gesetzgebungsprojekten, die in ihre Zuständigkeit fallen.
+
+<sup>3</sup> Sie ist der Direktion administrativ zugewiesen und wird von der betreffenden Direktionsvorsteherin oder dem betreffenden Direktionsvorsteher präsidiert.
 
 ### 1.2.2 Forstorganisation
 
@@ -104,31 +112,31 @@ beschliesst:
 
 <sup>1</sup> Das Kantonsgebiet ist in Forstkreise unterteilt, deren Anzahl und Grösse der Staatsrat festsetzt.
 
-<sup>2</sup> Jeder Forstkreis wird von einer Kreisforstingenieurin oder einem Kreisforstingenieur geleitet.
+<sup>2</sup> Jeder Forstkreis wird von einer Forstkreisleiterin oder einem Forstkreisleiter geleitet.
 
-<sup>3</sup> Die Kreisforstingenieurin oder der Kreisforstingenieur leitet die forstlichen Angelegenheiten des Kreises in Zusammenarbeit mit den betroffenen Behörden. Sie oder er kann mit besonderen Aufgaben beauftragt werden.
+<sup>3</sup> Die Forstkreisleiterin oder der Forstkreisleiter leitet die forstlichen Angelegenheiten des Kreises in Zusammenarbeit mit den betroffenen Behörden. Sie oder er kann mit besonderen Aufgaben beauftragt werden.
 
-###### Art. 10 Forstreviere und Revierkörperschaften – Reviere
+###### Art. 10 Forstreviere und Betriebseinheiten – Forstreviere
 
-<sup>1</sup> Die Forstkreise sind in Reviere unterteilt.
+<sup>1</sup> Die Forstkreise sind in Forstreviere (die Reviere) unterteilt.
 
-<sup>2</sup> Sie werden so abgegrenzt, dass sie rationelle Betriebseinheiten für die zum Revier gehörenden öffentlichen Wälder bilden.
+<sup>2</sup> Die Grenzen der Reviere werden vom Amt festgelegt. Soweit möglich berücksichtigt es die Grenzen der Betriebseinheiten. Ein Revier kann das ganze Gebiet oder einen Teil des Gebiets einer oder mehrerer Betriebseinheiten abdecken.
 
-<sup>3</sup> Die Grenzen der Reviere und der Betriebseinheiten werden in gegenseitigem Einvernehmen zwischen dem Amt und den Eigentümerinnen und Eigentümern der betreffenden öffentlichen Wälder festgelegt. Gegebenenfalls entscheidet die Direktion.
+<sup>3</sup> Die hoheitlichen Aufgaben werden aufgrund der territorialen Organisation oder nach Kompetenzbereich zwischen einer oder einem oder mehreren Revierförsterinnen oder Revierförstern aufgeteilt.
 
-<sup>4</sup> Jedes Revier wird der Verantwortung einer Revierförsterin oder eines Revierförsters unterstellt.
+<sup>4</sup> …
 
-###### Art. 11 Forstreviere und Revierkörperschaften – Revierkörperschaft
+###### Art. 11 Forstreviere und Betriebseinheiten – Betriebseinheiten
 
-<sup>1</sup> Jedes Revier bildet gleichzeitig eine Revierkörperschaft.
+<sup>1</sup> Die Eigentümerinnen und Eigentümer von öffentlichen Wäldern organisieren sich in rationellen Betriebseinheiten. Die Grenzen der Betriebseinheiten werden in gegenseitigem Einvernehmen zwischen den Eigentümerinnen und Eigentümern der öffentlichen Wälder und dem Amt festgelegt. Gegebenenfalls entscheidet die Direktion.
 
-<sup>2</sup> Die Eigentümerinnen und Eigentümer der öffentlichen Wälder, die eine Betriebseinheit bilden, geben sich die geeignete rechtliche Organisation. Der Staatsrat erlässt Mindestvorschriften und regelt die Beteiligung des Staates an den Kosten der von der Körperschaft wahrgenommenen Aufgaben, für die der Kanton aufgrund der Bundesgesetzgebung zuständig ist.
+<sup>2</sup> Die Eigentümerinnen und Eigentümer der öffentlichen Wälder, die eine Betriebseinheit bilden, geben sich eine geeignete rechtliche Organisation. Der Staatsrat erlässt Mindestvorschriften und regelt die Beteiligung des Staates an den Kosten der von der Betriebseinheit wahrgenommenen Aufgaben, für die aufgrund der Bundesgesetzgebung der Kanton zuständig ist.
 
-<sup>3</sup> Sobald die Revierkörperschaft gegründet ist, unterstützt sie die Integration der Eigentümerinnen und Eigentümer von Privatwäldern.
+<sup>3</sup> Die Betriebseinheit fördert die Aufnahme von Privatwaldeigentümerinnen und ‑eigentümern.
 
-###### Art. 12 Forstreviere und Revierkörperschaften – Revierförsterin oder Revierförster
+###### Art. 12 Forstreviere und Betriebseinheiten – Revierförsterin oder Revierförster
 
-<sup>1</sup> Die Revierförsterinnen und -förster werden vom Staat, von einem anderen Eigentümer von öffentlichem Wald oder von einer Revierkörperschaft angestellt. In ihrer Funktion als Revierförsterinnen und -förster sind sie der Kreisforstingenieurin oder dem Kreisforstingenieur unterstellt.
+<sup>1</sup> Die Revierförsterinnen und ‑förster werden vom Staat, von einer anderen Eigentümerin einem anderen Eigentümer von öffentlichem Wald oder von einer Betriebseinheit angestellt. In ihrer Funktion als Revierförsterinnen und ‑förster sind sie der Leiterin oder dem Leiter des Forstkreises unterstellt.
 
 ### 1.2.3 Verschiedene Bestimmungen
 
@@ -150,6 +158,12 @@ beschliesst:
 
 <sup>3</sup> Die Beseitigungskosten werden durch ein im Grundbuch eingetragenes gesetzliches Grundpfandrecht gesichert (Art. 73 EGZGB). Die Grundpfandgläubiger und -gläubigerinnen werden durch die Direktion vorgängig informiert.
 
+###### Art. 15a Finanzielle Sicherheiten
+
+<sup>1</sup> Um die Wahrnehmung der Pflichten in Zusammenhang mit der Anwendung dieses Gesetzes zu garantieren, kann das Amt Sicherheiten verlangen.
+
+<sup>2</sup> Im Ausführungsreglement werden die Bezugsmodalitäten geregelt.
+
 ###### Art. 16 …
 
 # 2 Schutz des Waldes vor Eingriffen des Menschen
@@ -162,21 +176,23 @@ beschliesst:
 
 ###### Art. 18 Rodung – Verfahren
 
-<sup>1</sup> Das Gesuch um Rodungsbewilligung muss beim Amt eingereicht werden.
+<sup>1</sup> Das Gesuch um Rodungsbewilligung muss gleichzeitig mit der Akte, die das massgebliche Verfahren lanciert, und während 30 Tagen öffentlich aufgelegt werden.
 
-<sup>2</sup> Das Amt veröffentlicht das Gesuch im Amtsblatt des Kantons Freiburg und legt es während einer im Ausführungsreglement festgesetzten Frist öffentlich auf.
+<sup>2</sup> Jede Person, die ein schutzwürdiges Interesse nachweist, und jede andere Person, Organisation oder Behörde, die das Gesetz als beschwerdeberechtigt anerkennt, kann während der Auflage mit einer begründeten Eingabe bei der Behörde oder dem Organ, das mit der Veröffentlichung beauftragt ist, Einsprache erheben.
 
-<sup>3</sup> Es holt zudem die Stellungnahme der interessierten Dienststellen und der betroffenen Gemeinde ein.
+<sup>3</sup> Die Stellungnahmen der interessierten Dienststellen und der betroffenen Gemeinde werden dem Dossier für die öffentliche Auflage beigelegt.
 
-<sup>4</sup> Jede Person, die ein schutzwürdiges Interesse nachweist, und jede andere Person, Organisation oder Behörde, die das Gesetz als beschwerdeberechtigt anerkennt, kann während der Auflage mit einer begründeten Eingabe Einsprache an das Amt erheben, das die Gesuchstellerin oder den Gesuchsteller informiert.
+<sup>4</sup> Die verfügende Behörde entscheidet über das Rodungsgesuch und die Einsprachen.
 
-<sup>5</sup> Die verfügende Behörde entscheidet über das Rodungsgesuch und die Einsprachen.
+<sup>5</sup> In Ermangelung eines massgeblichen Verfahrens werden im Ausführungsreglement die Modalitäten für das Verfahren zur Erteilung der Rodungsbewilligung und diejenigen, welche die Koordination der Verfahren gewährleisten, festgelegt.
 
-<sup>6</sup> Das Ausführungsreglement setzt die Modalitäten fest, durch welche die Koordination der Verfahren gewährleistet werden muss.
+<sup>6</sup> …
 
-###### Art. 19 Rodung – Ersatzabgabe
+###### Art. 19 Rodung – Realersatz
 
-<sup>1</sup> Das Ausführungsreglement regelt die Bezugsmodalitäten und die Verwendung der Ersatzabgabe nach Artikel 8 des Bundesgesetzes über den Wald.
+<sup>1</sup> Auf Antrag des Amts wird die Pflicht zum Realersatz nach Artikel 7 des Bundesgesetzes über den Wald für alle vom Rodungsersatz betroffenen Parzellen auf Kosten der begünstigten Person im Grundbuch angemerkt.
+
+<sup>2</sup> Ist die Ersatzmassnahme ergriffen worden, so lässt das Amt auf Verlangen der Eigentümerin oder des Eigentümers die Anmerkung im Grundbuch löschen.
 
 ###### Art. 20 Rodung – Mehrwertabgabe
 
@@ -190,23 +206,39 @@ beschliesst:
 
 <sup>5</sup> Die Mehrwertabgabe ist nicht geschuldet, wenn die erteilte Rodungsbewilligung mit einer Planungsmassnahme nach Artikel 113a Abs. 2 Bst. a des Raumplanungs- und Baugesetzes vom 2. Dezember 2008 verbunden ist.
 
-###### Art. 21 Waldfeststellung – Zuständigkeit
+###### Art. 21 Waldfeststellung – Von Amtes wegen
 
-<sup>1</sup> Die Direktion stellt von Amtes wegen oder auf Antrag jeder Person, die ein schutzwürdiges Interesse nachweist, fest, ob ein Grundstück Wald ist.
+<sup>1</sup> Die Direktion legt die statischen Waldgrenzen für das ganze Kantonsgebiet fest.
+
+<sup>2</sup> Grundsätzlich legt sie diese Grenzen im Rahmen der amtlichen Vermessung, ihrer Aktualisierung oder im Rahmen einer Gesamtrevision oder Änderung des Ortsplans fest.
+
+###### Art. 22 Waldfeststellung – Feststellung auf Antrag
+
+<sup>1</sup> Die Direktion stellt auf Antrag jeder Person, die ein schutzwürdiges Interesse nachweist, fest, ob ein Grundstück Wald ist.
 
 <sup>2</sup> Ist die Waldfeststellung mit einem Rodungsgesuch verbunden, so ist die Behörde zuständig, die zur Bewilligung der Rodung befugt ist.
 
-###### Art. 22 Waldfeststellung – Verfahren
+<sup>3</sup> Die Festlegung der Waldgrenzen führt zu einer Aktualisierung des Nutzungsplans im Sinne der Raumplanungs- und Baugesetzgebung.
 
-<sup>1</sup> Das für Rodungen geltende Verfahren ist sinngemäss anwendbar.
+###### Art. 22a Waldfeststellung – Verfahren
 
-<sup>2</sup> Die Abgrenzung von Wald und Bauzonen zieht folgende Änderungen im Grundbuch nach sich: die Nachführung des Plans und die Eintragung einer Anmerkung auf dem Blatt des betreffenden Grundstücks.
+<sup>1</sup> Das Amt legt die Feststellung im Amtsblatt des Kantons Freiburg während 30 Tagen öffentlich auf.
+
+<sup>2</sup> Während der Auflage kann mit einer begründeten Eingabe beim Amt Einsprache erhoben werden. Die Einsprachebefugnis wird in Artikel 84 des Raumplanungs- und Baugesetzes vom 2. Dezember 2008 geregelt.
+
+<sup>3</sup> Die zuständige Behörde entscheidet über die Einsprachen und die Waldfeststellung. Die Form der Feststellungsverfügung wird im Ausführungsreglement präzisiert.
+
+<sup>4</sup> Die Kosten des Feststellungsverfahrens gehen gegebenenfalls zu Lasten der antragstellenden Person.
+
+###### Art. 22b Waldfeststellung – Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen
+
+<sup>1</sup> Die Festlegung der Waldgrenzen wird im Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen aufgeführt.
 
 ###### Art. 23 Waldfeststellung – Vermarkung
 
 <sup>1</sup> Der Staatsrat bestimmt, in welchen Fällen die Vermarkung des Waldes gefordert werden muss.
 
-<sup>2</sup> Die Vermarkungskosten gehen zu Lasten der betreffenden Eigentümerinnen und Eigentümer.
+<sup>2</sup> Die Vermarkungskosten gehen zu Lasten der antragstellenden Person.
 
 ## 2.2 Bauten und Anlagen
 
@@ -226,9 +258,14 @@ beschliesst:
 
 <sup>1</sup> Die Errichtung von nichtforstlichen Bauten und Anlagen sowie ständige oder vorübergehende Ablagerungen im Abstand von weniger als 20 m vom Waldrand sind verboten.
 
-<sup>2</sup> Die für die Baubewilligung zuständige Behörde kann Ausnahmen bewilligen. Dabei werden die allfälligen Nachteile für die Nutzung des Waldes, die Sicherheit und Hygiene der Bauten und Anlagen und die Schutz- und Wohlfahrtsfunktion des Waldes berücksichtigt.
+<sup>2</sup> Die für die Baubewilligung zuständige Behörde kann Ausnahmen bewilligen. Das Gesuch um Abweichung ist dem Baubewilligungsgesuch zusammen mit der vorgängigen Stellungnahme der betroffenen Waldeigentümerinnen oder ‑eigentümer beizulegen.
 
-<sup>3</sup> Die Abweichung vom Mindestabstand kann innerhalb der Grenzen des Bundesrechts davon abhängig gemacht werden, dass die begünstigte Person eine Erklärung unterzeichnet, wonach sie auf die Geltendmachung von Haftpflichtansprüchen für Schäden verzichtet, die durch das Umstürzen von Bäumen oder Teilen von Bäumen entstehen könnten. Dieser Verzicht wird im Grundbuch angemerkt.
+<sup>3</sup> Die Behörde berücksichtigt die allfälligen Nachteile für die Nutzung des Waldes, die Sicherheit und Hygiene der Bauten und Anlagen und die Schutz- und Wohlfahrtsfunktion des Waldes.
+
+<sup>4</sup> Die Gewährung einer Abweichung vom Mindestabstand untersteht innerhalb der Grenzen des Bundesrechts den folgenden Bedingungen, die im Grundbuch vermerkt sind:
+
+- a) Die Eigentümerin oder der Eigentümer des begünstigten Grundstücks unterzeichnet eine Erklärung, wonach sie oder er auf die Geltendmachung von Haftpflichtansprüchen für Schäden verzichtet, die durch das Umstürzen von Bäumen oder Teilen von Bäumen entstehen könnten.
+- b) Die Eigentümerin oder der Eigentümer des begünstigten Grundstücks ist verpflichtet, die Unterhaltkosten des Waldrandabschnitts, der von der Abstandreduktion betroffen ist, vollständig oder teilweise zu tragen.
 
 ## 2.3 Betreten und Befahren des Waldes
 
@@ -257,6 +294,10 @@ beschliesst:
 <sup>1</sup> Im Wald ist es abseits der Strassen und Fahrwege und ausserhalb der besonders gekennzeichneten Strecken verboten Rad zu fahren, mit anderen Fahrzeugen zu verkehren oder zu reiten.
 
 ## 2.4 Schutz vor anderen Beeinträchtigungen
+
+###### Art. 30a Bodenbelastung
+
+<sup>1</sup> Wer eine forstliche Anlage erstellt oder den Wald bewirtschaftet ist verpflichtet, die Vorschriften der Bundesverordnung über Belastungen des Bodens einzuhalten.
 
 ###### Art. 31 Nachteilige Nutzungen und Anlagen
 
@@ -288,15 +329,15 @@ beschliesst:
 
 ###### Art. 36 Grundsatz
 
-<sup>1</sup> Der Staat sorgt für die Verbesserung und Erhaltung der Schutzfunktion des Waldes in den Gewässereinzugsgebieten sowie für den forstlichen Bachverbau.
+<sup>1</sup> Der Staat sorgt mit geeigneten Massnahmen für die Verbesserung und Erhaltung der Schutzfunktion des Waldes sowie für die Sicherheit der Menschen und erheblicher Sachwerte.
 
 <sup>2</sup> Bei Naturereignissen streckt der Staat die für erste Sofortmassnahmen erforderlichen finanziellen Mittel vor.
 
 ###### Art. 37 Vorbeugende Massnahmen
 
-<sup>1</sup> Der Staat legt die Politik zur Bekämpfung der Naturgefahren fest. Er gewährleistet die Koordination der einschlägigen Massnahmen. Er verfügt zu diesem Zweck über die Naturgefahrenkommission.
+<sup>1</sup> Der Staat legt die Politik zur Verhütung von Naturgefahren fest. Er gewährleistet die Koordination der einschlägigen Massnahmen. Er verfügt zu diesem Zweck über die Naturgefahrenkommission.
 
-<sup>2</sup> Das Amt beteiligt sich am Vollzug dieser Massnahmen. Es erstellt und koordiniert den Naturgefahrenkataster. Es wirkt bei der Erstellung der Gefahrenkarten nach geografischen Kriterien, insbesondere nach Gewässereinzugsgebieten mit.
+<sup>2</sup> Das Amt beteiligt sich am Vollzug dieser Massnahmen. Es erstellt und koordiniert den Naturgefahrenkataster. Es wirkt bei der Erstellung und der Nachführung der Naturgefahrenkarten mit.
 
 <sup>3</sup> Der kantonale Richtplan im Bereich der Raumplanung setzt die Grundsätze sowie die passiven vorbeugenden Massnahmen und die passiven Schutzmassnahmen gegen Naturgefahren fest, die auf der Ebene der Ortsplanung umzusetzen sind.
 
@@ -304,7 +345,15 @@ beschliesst:
 
 <sup>1</sup> Bei der Raumplanung und der Ausführung von geländebezogenen Tätigkeiten berücksichtigen die Gemeinden die bestehenden Unterlagen in Bezug auf die Naturgefahren, insbesondere die Gefahrenkarten. Sie ziehen die zuständigen kantonalen Organe und Dienststellen zu ihren Arbeiten bei. Das Bau- und Raumplanungsamt koordiniert diese Massnahmen.
 
-<sup>2</sup> Die Gemeinden ergreifen die notwendigen Aktivmassnahmen, um Menschen und erhebliche Sachwerte in bebauten Gebieten vor Naturgefahren zu schützen. Das Amt kontrolliert und koordiniert die Ausführung dieser Aufgaben.
+<sup>2</sup> Die Gemeinden ergreifen die geeigneten Massnahmen, um Menschen und erhebliche Sachwerte in bebauten Gebieten vor Naturgefahren zu schützen.
+
+<sup>3</sup> Grundsätzlich übernimmt die betreffende Gemeinde die Kosten für diese Massnahmen; sie kann von den Drittpersonen, die einen besonderen Vorteil daraus ziehen, eine Beteiligung verlangen. Bei Fällen, die nicht der Gesetzgebung über die Bodenverbesserungen unterstehen, gelten die Artikel 102 und 103 des Raumplanungs- und Baugesetzes vom 2. Dezember 2008 sinngemäss.
+
+<sup>4</sup> Bei unmittelbar drohender Gefahr können die Gemeinden Massnahmen ergreifen, um das Zugangsrecht zu beschränken.
+
+<sup>5</sup> Das Amt kontrolliert und koordiniert die Ausführung dieser Aufgaben.
+
+<sup>6</sup> Die Kantons- und Gemeindebehörden haben Zutritt zu Grundstücken Dritter, um Anlagen zum Schutz vor Naturgefahren zu kontrollieren und zu unterhalten und um geeignete Massnahmen gegen Naturgefahren zu ergreifen. Wenn nötig können sie die Intervention der Oberamtsperson anfordern.
 
 # 4 Pflege und Nutzung des Waldes
 
@@ -342,7 +391,7 @@ beschliesst:
 
 <sup>2</sup> Die Schlagbewilligung kann insbesondere verweigert werden, wenn dies aus phytosanitarischen oder waldbaulichen Gründen, zur Erhaltung angrenzender Bestände oder zum Schutz vor Naturgefahren erforderlich ist, oder wenn frühere Bewilligungsbedingungen nicht eingehalten wurden. Der Absatz 1 bleibt vorbehalten.
 
-<sup>3</sup> Für die Erteilung der Bewilligung ist das Amt zuständig, das für die Anzeichnung der zu fällenden Bäume sorgt. Verfügt eine Bewirtschaftungseinheit über das notwendige qualifizierte Personal, so überträgt ihr das Amt diese Aufgabe. Der Staatsrat regelt die Einzelheiten.
+<sup>3</sup> Für die Erteilung der Bewilligung ist das Amt zuständig, das für die Anzeichnung der zu fällenden Bäume sorgt. Verfügt eine Betriebseinheit über das notwendige qualifizierte Personal, so überträgt ihr das Amt diese Aufgabe. Der Staatsrat regelt die Einzelheiten.
 
 ###### Art. 44 Forstliches Vermehrungsgut
 
@@ -367,70 +416,76 @@ beschliesst:
 <sup>2</sup> Sie umfasst:
 
 - a) die Planungsgrundlagen;
-- b) den regionalen Waldentwicklungsplan;
-- c) den Betriebsplan.
+- b) die Waldrichtplanung;
+- c) die Betriebspläne.
 
 <sup>3</sup> Die Waldeigentümerinnen und -eigentümer und die betroffenen Betriebe und Vereinigungen sind gehalten, die für die Grundlagenerhebungen erforderlichen Auskünfte zu erteilen und gegebenenfalls Untersuchungen und Aufnahmen im Gelände zu dulden.
 
 ###### Art. 47 Planungsgrundlagen
 
-<sup>1</sup> Die Planungsgrundlagen umfassen die für die forstliche Planung notwendigen Informationen und Studien. Sie betreffen insbesondere die Standortbedingungen, die Waldfunktionen, die Naturgefahren und die Angaben in Bezug auf den Naturschutz.
+<sup>1</sup> Die Planungsgrundlagen umfassen die für die forstliche Planung notwendigen Informationen und Studien. Sie betreffen insbesondere die Standortbedingungen, die Waldfunktionen, die Erschliessung, die Naturgefahren und die Angaben in Bezug auf den Naturschutz.
 
 <sup>2</sup> Sie werden vom Amt erstellt und nachgeführt.
 
-###### Art. 48 Regionaler Waldentwicklungsplan – Zweck und Inhalt
+###### Art. 48 Waldrichtplanung – Zweck und Inhalt
 
-<sup>1</sup> Der regionale Waldentwicklungsplan hat zum Zweck, das Fortbestehen aller Waldfunktionen zu gewährleisten und die Koordination mit der Raumplanung und den übrigen betroffenen Bereichen sicherzustellen.
+<sup>1</sup> Die Waldrichtplanung hat zum Zweck, das Fortbestehen aller Waldfunktionen zu gewährleisten und die Koordination mit der Raumplanung und den übrigen betroffenen Bereichen sicherzustellen.
 
-<sup>2</sup> Er beschreibt die wichtigsten Ziele der Walderhaltung und -entwicklung, die Methoden und Rahmenbedingungen der Nutzung, die Kontrollkriterien für die nachhaltige Entwicklung, die näheren Informationen über die Waldflächen besonderer Art, die Koordination der Projekte, die Interessen und die Beilegung von Streitigkeiten.
+<sup>2</sup> Sie beschreibt die wichtigsten Ziele der Walderhaltung und -entwicklung, die Methoden und Rahmenbedingungen der Nutzung, die Kontrollkriterien für die nachhaltige Entwicklung, die näheren Informationen über die Waldflächen besonderer Art, die Koordination der Projekte, die Interessen und die Beilegung von Streitigkeiten.
 
-###### Art. 49 Regionaler Waldentwicklungsplan – Erstellung
+###### Art. 49 Waldrichtplanung – Erstellung
 
-<sup>1</sup> Der Entwurf des regionalen Waldentwicklungsplans wird vom Amt erstellt.
+<sup>1</sup> Der Entwurf der Waldrichtplanung wird vom Amt erstellt.
 
 <sup>2</sup> Die Eigentümerinnen und Eigentümer, die Vertreterinnen und Vertreter anderer interessierter Kreise und die Bevölkerung werden beigezogen.
 
-###### Art. 50 Regionaler Waldentwicklungsplan – Genehmigungsverfahren
+###### Art. 50 Waldrichtplanung – Genehmigungsverfahren
 
-<sup>1</sup> Der Entwurf des Plans wird vorgängig von den betroffenen Dienststellen des Staates geprüft.
+<sup>1</sup> Der Entwurf der Waldrichtplanung wird vorgängig von den betroffenen Dienststellen des Staates geprüft.
 
-<sup>2</sup> Der Entwurf des Plans wird während einer zweimonatigen Vernehmlassung beim Amt, beim Oberamt und bei den Gemeinden aufgelegt; die Vernehmlassungsfrist wird im Amtsblatt bekannt gegeben. Das Ausführungsreglement regelt die Einzelheiten dieser Vernehmlassung.
+<sup>2</sup> Der Entwurf der Waldrichtplanung wird während einer dreimonatigen Vernehmlassung beim Amt, beim Oberamt und bei den Gemeinden aufgelegt; die Vernehmlassungsfrist wird im Amtsblatt bekannt gegeben. Das Ausführungsreglement regelt die Einzelheiten dieser Vernehmlassung.
 
 <sup>3</sup> Während der Vernehmlassung kann jede interessierte Person beim Gemeinderat, beim Oberamt oder beim Amt schriftlich begründete Bemerkungen und Vorschläge einreichen.
 
-<sup>4</sup> Nach der Vernehmlassung erstellt das Amt den endgültigen Entwurf des regionalen Waldentwicklungsplans und unterbreitet ihn, sofern wesentliche Änderungen vorgenommen wurden, den Gemeinderäten, die zuhanden des Staatsrates Stellung nehmen.
+<sup>4</sup> Nach der Vernehmlassung erstellt das Amt den endgültigen Entwurf der Waldrichtplanung.
 
-###### Art. 51 Regionaler Waldentwicklungsplan – Genehmigung und Wirkung
+###### Art. 51 Waldrichtplanung – Genehmigung und Wirkung
 
-<sup>1</sup> Der Staatsrat genehmigt den regionalen Waldentwicklungsplan.
+<sup>1</sup> Der Staatsrat genehmigt die Waldrichtplanung.
 
-<sup>2</sup> Der Waldentwicklungsplan ist für die Kantons- und Gemeindebehörden verbindlich.
+<sup>2</sup> Die Waldrichtplanung ist für die Kantons- und Gemeindebehörden verbindlich.
 
-###### Art. 52 Regionaler Waldentwicklungsplan – Änderung
+###### Art. 51a Waldrichtplanung – Kontrolle der Umsetzung
 
-<sup>1</sup> Der regionale Waldentwicklungsplan wird angepasst, sobald es die Umstände erfordern. Er wird mindestens alle 25 Jahre überprüft.
+<sup>1</sup> Die Kommission ist mit der Kontrolle der Umsetzung der Waldrichtplanung beauftragt.
+
+###### Art. 52 Waldrichtplanung – Änderung
+
+<sup>1</sup> Die Waldrichtplanung wird angepasst, sobald es die Umstände erfordern. Sie wird mindestens alle 25 Jahre überprüft.
 
 ###### Art. 53 Betriebsplan – Zweck und Inhalt
 
-<sup>1</sup> Der Betriebsplan hat zum Zweck, die Handlungsmöglichkeiten und den Handlungsspielraum des Forstbetriebs zu definieren und dessen Führung zu gewährleisten.
+<sup>1</sup> Der Betriebsplan hat zum Zweck, die Handlungsmöglichkeiten und den Handlungsspielraum der Betriebseinheit zu definieren und deren Führung zu gewährleisten.
 
 <sup>2</sup> Er legt die Bewirtschaftungsziele, die Massnahmen und die erforderlichen Kontrollkriterien fest.
 
+<sup>3</sup> Er berücksichtigt die Ziele der Waldrichtplanung.
+
 ###### Art. 54 Betriebsplan – Erstellung
 
-<sup>1</sup> Für alle öffentlichen Wälder wird ein Betriebsplan erstellt. Der Staatsrat kann für kleine Flächen Ausnahmen vorsehen.
+<sup>1</sup> Die Eigentümerin oder der Eigentümer von öffentlichem Wald erstellt einen Betriebsplan für ihren oder seinen Wald. Der Staatsrat kann für kleine Flächen Ausnahmen vorsehen.
 
-<sup>2</sup> Wenn ein überwiegendes öffentliches Interesse dies erfordert, kann ein Betriebsplan für die Privatwälder erstellt werden.
+<sup>2</sup> Alle Eigentümerinnen und Eigentümer von Privatwald können einen Betriebsplan erstellen.
 
-<sup>3</sup> Alle Eigentümerinnen und Eigentümer von Privatwald können um die Erstellung eines Betriebsplans ersuchen.
+<sup>3</sup> Wenn ein überwiegendes öffentliches Interesse dies erfordert, kann das Amt einen Betriebsplan für die Privatwälder erstellen.
 
-<sup>4</sup> Der Entwurf des Betriebsplans wird vom Amt und von der Eigentümerin oder vom Eigentümer erstellt. Wird die Zusammenarbeit verweigert, so erstellt das Amt den Plan allein.
+<sup>4</sup> …
 
 ###### Art. 55 Betriebsplan – Genehmigungsverfahren
 
-<sup>1</sup> Die Direktion genehmigt den Betriebsplan nach Anhören der Eigentümerin oder des Eigentümers.
+<sup>1</sup> Das Amt genehmigt den Betriebsplan, nachdem es namentlich seine Vereinbarkeit mit den Zielen der Waldrichtplanung überprüft hat.
 
-<sup>2</sup> Die Waldeigentümerin oder der Waldeigentümer übernimmt einen Teil der Kosten für die Erstellung des Betriebsplans. Diese Beteiligung kann herabgesetzt werden, wenn der Wald ein überwiegendes öffentliches Interesse aufweist.
+<sup>2</sup> Die betreffende Waldeigentümerin oder der betreffende Waldeigentümer trägt die Kosten für die Erstellung des Betriebsplans. Das Amt beteiligt sich entsprechend dem öffentlichen Interesse des Betriebsplans an diesen Kosten. Es trägt die gesamten Kosten für die Erstellung des Betriebsplans im Falle von Artikel 54 Abs. 3.
 
 ###### Art. 56 Betriebsplan – Wirkung
 
@@ -438,17 +493,30 @@ beschliesst:
 
 ###### Art. 57 Betriebsplan – Änderung
 
-<sup>1</sup> Der Betriebsplan wird angepasst, sobald es die Umstände erfordern. Er wird mindestens alle 25 Jahre überprüft.
+<sup>1</sup> Der Betriebsplan wird angepasst, sobald es die Umstände erfordern. Er wird mindestens alle 15 Jahre überprüft.
 
 ## 4.3 Verhütung und Behebung von Waldschäden
 
 ###### Art. 58 Massnahmen und Aufsicht
 
-<sup>1</sup> Das Amt ergreift die in der Bundesgesetzgebung vorgesehenen Massnahmen zur Verhütung und Behebung von Waldschäden. Werden die Massnahmen nicht ausgeführt, so kann es die Ausführung von Amtes wegen anordnen.
+<sup>1</sup> Das Amt ergreift die in der Bundesgesetzgebung vorgesehenen Massnahmen zur Verhütung und Behebung von Schäden, die durch Naturereignisse oder Schadorganismen verursacht werden und die den Wald in seinen Funktionen erheblich gefährden können. Es kann die Ausführung dieser Massnahmen gegebenenfalls von Amtes wegen anordnen.
 
-<sup>2</sup> Das Amt und die Eigentümerinnen und Eigentümer überwachen den Gesundheitszustand des Waldes und das Auftreten von schädlichen Organismen wie Schädlingen oder Krankheiten.
+<sup>2</sup> Das Amt und die Eigentümerinnen und Eigentümer überwachen:
 
-<sup>3</sup> Die Waldeigentümerinnen und -eigentümer müssen die geeigneten Massnahmen treffen, um die Ausbreitung schädlicher Organismen zu verhindern, sofern die Erhaltung und die Stabilität der Waldbestände gefährdet sind.
+- a) im Wald den Gesundheitszustand der Bestände und das Auftreten von schädlichen Organismen wie Schädlingen oder Krankheiten;
+- b) ausserhalb der Wälder das Auftreten von für die Wälder besonders gefährlichen Organismen.
+
+<sup>3</sup> Die Waldeigentümerinnen und ‑eigentümer müssen die geeigneten Massnahmen treffen, um die Ausbreitung schädlicher Organismen zu verhindern, sofern die Erhaltung und die Stabilität der Waldbestände gefährdet sind.
+
+<sup>4</sup> Besitzerinnen und Besitzer von Pflanzen und weiteren Gegenständen im Sinne von Artikel 27a Abs. 3 des Bundesgesetzes über den Wald sind verpflichtet, die in der Bundesgesetzgebung vorgeschriebenen Massnahmen zu treffen.
+
+<sup>5</sup> Taucht ein für die Wälder besonders gefährlicher Schadorganismus auf, so präzisiert die Direktion wenn nötig in einer Verordnung die Bekämpfungsmassnahmen, die Durchführungsbefugnisse und die Finanzierung.
+
+<sup>6</sup> Die Kosten für die Prävention und die Bekämpfung der für die Wälder besonders gefährlichen Schadorganismen werden vom Kanton übernommen, der die Abfindung des Bundes nach Artikel 37b des Bundesgesetzes über den Wald bezieht. Im Übrigen gilt Artikel 48a dieses Bundesgesetzes.
+
+###### Art. 58a Klimawandel
+
+<sup>1</sup> Das Amt gibt Empfehlungen zur Schaffung und zum Unterhalt von diversifizierten und stabilen Waldbeständen ab, die dem Klimawandel standhalten können.
 
 ###### Art. 59 Ausserordentliche Massnahmen
 
@@ -462,13 +530,13 @@ beschliesst:
 
 ###### Art. 61 Berufsbildung
 
-<sup>1</sup> Der Staat sorgt für die Ausbildung der Försterinnen und Förster und der Forstwartinnen und Forstwarte sowie für die Fort- und Weiterbildung des Forstpersonals.
+<sup>1</sup> Der Staat sorgt für die Ausbildung der Försterinnen und Förster, der Forstwartinnen und Forstwarte und der Forstpraktikerinnen und Forstpraktiker sowie für die Fort- und Weiterbildung des Forstpersonals.
 
-<sup>2</sup> Der Staat organisiert Grundkurse für die ungelernten Waldarbeiterinnen und Waldarbeiter, die Landwirtinnen und Landwirte und die übrigen interessierten Waldeigentümerinnen und -eigentümer. Die Kurse behandeln insbesondere Fragen der Arbeitssicherheit.
+<sup>2</sup> Er organisiert obligatorische Kurse zur Sensibilisierung über die Gefahren von forstlichen Arbeiten für die ungelernten Waldarbeiterinnen und Waldarbeiter, die Landwirtinnen und Landwirte und die übrigen interessierten Waldeigentümerinnen und ‑eigentümer.
 
 <sup>3</sup> Er kann zu diesem Zweck Vereinbarungen mit anderen Kantonen oder mit öffentlichen und privaten Institutionen abschliessen.
 
-<sup>4</sup> Der Staatsrat kann die Kurse für obligatorisch erklären.
+<sup>4</sup> …
 
 <sup>5</sup> Eine Kursgebühr wird gemäss den im Ausführungsreglement festgesetzten Modalitäten erhoben.
 
@@ -501,16 +569,16 @@ beschliesst:
 - a) die Verjüngung und die Jungwaldpflege;
 - b) Massnahmen im Zusammenhang mit der Erholungsfunktion in den Wäldern;
 - c) Massnahmen zur Gewährleistung der Qualität von Grundwasser und Trinkwasserquellen im Wald;
-- d) die Erstellung und regelmässige Instandstellung forstlicher Infrastrukturanlagen ausserhalb von Schutzwäldern;
+- d) die Erstellung und regelmässige Instandstellung forstlicher Infrastrukturanlagen;
 - e) Massnahmen zur Verbesserung der Bewirtschaftungsbedingungen;
-- f) die Verhütung und Behebung von Schäden im Nichtschutzwald sowie die Planung und Verwirklichung der Massnahmen gemäss Artikel 38;
+- f) die Planung und Verwirklichung der Massnahmen gemäss Artikel 38;
 - g) die Förderung der vermehrten Verwendung von einheimischem Holz als Rohstoff und als Energiequelle;
 - h) die Beratung der Waldeigentümerinnen und Waldeigentümer;
 - i) die Signalisation von Waldstrassen.
 
 ###### Art. 64a Produkte des Bundes – Grundsatz
 
-<sup>1</sup> Der Staat gewährt Subventionen für Produkte, die vom Bund nach den Artikeln 64b–64e unterstützt werden.
+<sup>1</sup> Der Staat gewährt Subventionen für Produkte, die vom Bund nach den Artikeln 64b–64f unterstützt werden.
 
 ###### Art. 64b Produkte des Bundes – Schutz vor Naturereignissen
 
@@ -540,8 +608,12 @@ beschliesst:
 <sup>1</sup> Der Staat gewährt Subventionen für Massnahmen, die die Wirtschaftlichkeit der Waldbewirtschaftung verbessern:
 
 - a) wenn es sich um Massnahmen nach Artikel 38a des Bundesgesetzes über den Wald handelt, und wenn
-- b) die Massnahmen nach Artikel 38a Abs. 1 Bst. a, b und d des Bundesgesetzes über den Wald den Zielsetzungen und Prioritäten der Programmvereinbarung zwischen Bund und Kanton für den betreffenden Umsetzungszeitraum entsprechen oder wenn
+- b) die Massnahmen nach Artikel 38a Abs. 1 Bst. a, b, d, e, f und g des Bundesgesetzes über den Wald den Zielsetzungen und Prioritäten der Programmvereinbarung zwischen Bund und Kanton für den betreffenden Umsetzungszeitraum entsprechen oder wenn
 - c) die Massnahmen nach Artikel 38a Abs. 1 Bst. c des Bundesgesetzes über den Wald den Bedingungen der Verfügung der Bundesbehörde entsprechen.
+
+###### Art. 64f Massnahmen gegen Schäden ausserhalb des Schutzwaldes
+
+<sup>1</sup> Der Staat gewährt Subventionen für die Massnahmen zur Verhütung und Behebung von Waldschäden ausserhalb des Schutzwaldes im Sinne der Artikel 37a und 37b des Bundesgesetzes über den Wald.
 
 ###### Art. 65 Bedingungen
 
@@ -553,7 +625,7 @@ beschliesst:
 - d) die Massnahmen der Planung entsprechen;
 - e) die Empfängerinnen und Empfänger nach den Grundsätzen eines Mehrzweckunternehmens im Sinne der Gesetzgebung über die Bodenverbesserungen arbeiten;
 - f) Dritte, insbesondere Nutzniesserinnen und Nutzniesser und Schadenverursacherinnen und -verursacher, zur Mitfinanzierung herangezogen werden;
-- g) die Empfängerinnen und Empfänger der Bewirtschaftungseinheit beitreten oder mit ihr zusammenarbeiten.
+- g) die Empfängerinnen und Empfänger der Betriebseinheit beitreten oder mit ihr zusammenarbeiten.
 
 <sup>2</sup> Der Staatsrat kann vorsehen, dass bestimmte finanzielle Leistungen nur an Empfängerinnen und Empfänger ausgerichtet werden, die sich an Selbsthilfemassnahmen der Wald- und Holzwirtschaft beteiligen oder eine analytische Buchhaltung führen.
 
@@ -565,7 +637,7 @@ beschliesst:
 
 - a) die regionalen Besonderheiten;
 - b) die besonderen Schwierigkeiten bei der Ausführung der Massnahmen;
-- c) die Finanzkraft der Beitragsempfängerinnen und -empfänger;
+- c) …
 - d) das öffentliche Interesse einer Massnahme.
 
 <sup>3</sup> Das Amt erfüllt und verwaltet die vertraglichen Verpflichtungen im Zusammenhang mit den gesetzlichen Förderungsmassnahmen (Verträge, Programmvereinbarungen, Projekte) unter Vorbehalt des Voranschlagsverfahrens.
@@ -650,6 +722,8 @@ beschliesst:
 
 <sup>1</sup> Die aufgrund dieses Gesetzes getroffenen Entscheide können mit Beschwerde im Sinne des Gesetzes über die Verwaltungsrechtspflege angefochten werden.
 
+<sup>1<sup>bis</sup></sup> Die von der Revierförsterin oder vom Revierförster getroffenen Entscheide können innerhalb von zehn Tagen mit Einsprache an das Amt angefochten werden.
+
 <sup>2</sup> Die in Anwendung der Artikel 28 Abs. 1, 31, 32 Abs. 1 und 45 dieses Gesetzes getroffenen Entscheide des Amtes können mit Beschwerde an das Kantonsgericht angefochten werden.
 
 <sup>3</sup> Die Direktion ist befugt, gegen Entscheide der Oberamtspersonen und der Gemeinden bezüglich Wälder und des Schutzes vor Naturereignissen, die in Anwendung des Raumplanungs- und Baugesetzes getroffen wurden, Beschwerde zu erheben.
@@ -660,7 +734,7 @@ beschliesst:
 
 <sup>1</sup> Mit einer Busse bis zu 20'000 Franken und in schweren Fällen bis zu 50'000 Franken wird bestraft, wer vorsätzlich oder fahrlässig gegen:
 
-- a) die Bestimmungen der Artikel 26, 27 Abs. 2, 28 Abs. 1, 30, 32 Abs. 1, 33 Abs. 1, 44 Abs. 2 und 58 Abs. 3 dieses Gesetzes verstösst;
+- a) die Bestimmungen der Artikel 26, 27 Abs. 2, 28 Abs. 1 und 58 Abs. 3 dieses Gesetzes verstösst;
 - b) die Vollzugsbestimmungen verstösst.
 
 <sup>2</sup> Fällt jedoch der fragliche Sachverhalt unter die Strafbestimmungen des Bundesgesetzes, so sind nur diese anwendbar.
@@ -671,19 +745,49 @@ beschliesst:
 
 <sup>5</sup> …
 
+<sup>6</sup> Übertretungen, auf die das Ordnungsbussenverfahren anwendbar ist, bleiben vorbehalten.
+
+###### Art. 77a Ordnungsbussen – Grundsatz
+
+<sup>1</sup> Der Staatsrat bestimmt, in welchen Fällen geringfügige Übertretungen mit Ordnungsbussen geahndet werden können, und setzt den Pauschalbetrag dieser Bussen fest.
+
+<sup>2</sup> Der Höchstbetrag dieser Ordnungsbussen entspricht demjenigen des Ordnungsbussengesetzes des Bundes.
+
+###### Art. 77b Ordnungsbussen – Zusammentreffen mehrerer Übertretungen
+
+<sup>1</sup> Werden durch eine oder mehrere Übertretungen mehrere Ordnungsbussentatbestände erfüllt, so werden die Bussen zusammengezählt und es wird eine Gesamtbusse auferlegt.
+
+###### Art. 77c Ordnungsbussen – Zuständigkeit und Art der Strafe
+
+<sup>1</sup> Neben den Beamtinnen und Beamten der Kantonspolizei stellt das Aufsichtspersonal des Amts, das in einer speziellen Verordnung bezeichnet wird, die Übertretungen fest.
+
+<sup>2</sup> Gegebenenfalls verhängen diese Personen Ordnungsbussen mit offiziellem Formular.
+
+###### Art. 77d Ordnungsbussen – Bezahlung oder Anzeige
+
+<sup>1</sup> Die Person, welche die Übertretung begangen hat, muss die Ordnungsbusse sofort oder innert 30 Tagen bezahlen.
+
+<sup>2</sup> Bei sofortiger Bezahlung wird eine Quittung ausgestellt.
+
+<sup>3</sup> Wird die Busse weder sofort noch während der folgenden 30 Tage bezahlt, so wird die Widerhandlung der Oberamtsperson angezeigt, die gemäss dem Justizgesetz entscheidet.
+
 ###### Art. 78 Verfahren
 
-<sup>1</sup> Widerhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
+<sup>1</sup> Widerhandlungen werden nach diesem Gesetz und nach dem Justizgesetz verfolgt und beurteilt.
 
-<sup>2</sup> Auf Verlangen der Richterin oder des Richters nimmt das Amt Stellung.
+<sup>2</sup> Auf Verlangen der Strafbehörde nimmt das Amt Stellung.
 
 <sup>3</sup> Jeder Entscheid, den eine Strafbehörde in Anwendung dieses Gesetzes oder seiner Vollzugsbestimmungen erlässt, muss dem Amt von Amtes wegen mitgeteilt werden.
 
-###### Art. 79 Aufsicht
+###### Art. 79 Ermittlung und Anzeige von Widerhandlungen
 
-<sup>1</sup> Das Forstpersonal ist verpflichtet, den Widerhandlungen gegen die Waldgesetzgebung nachzugehen und sie anzuzeigen.
+<sup>1</sup> Neben den Beamtinnen und Beamten der Kantonspolizei sind die Wildhüterinnen-Fischereiaufseherinnen und Wildhüter-Fischereiaufseher, die Aufseherinnen und Aufseher in den Naturschutzgebieten und die im Ausführungsreglement bezeichneten Personen verpflichtet, die Widerhandlungen im Waldbereich zu ermitteln und anzuzeigen.
 
-<sup>2</sup> Alle Personen, denen die Gesetzgebung Polizeibefugnisse überträgt, müssen das Forstpersonal bei seiner Aufgabe unterstützen.
+<sup>2</sup> Alle Personen, denen die Gesetzgebung Polizeibefugnisse überträgt, müssen sie bei ihrer Aufgabe unterstützen.
+
+###### Art. 79a Vereidigung
+
+<sup>1</sup> Das Aufsichtspersonal des Amts und die im Ausführungsreglement bezeichneten Personen leisten den Eid oder das feierliche Versprechen vor der Oberamtsperson des Orts ihrer Haupttätigkeit.
 
 ###### Art. 80 Übertretungen des kantonalen Rechts in der Geschäftsführung
 
@@ -780,7 +884,7 @@ beschliesst:
 
 ###### Art. 94 Vollzug und Inkrafttreten
 
-<sup>1</sup> Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^2]
+<sup>1</sup> Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^3]
 
 **Genehmigung**
 
@@ -796,11 +900,11 @@ BL/AGS 1999 f 58 / d 59
 |---|---|---|---|---|
 | 02.03.1999 | Erlass | Grunderlass | 01.11.1999 | BL/AGS 1999 f 58 / d 59 |
 | 14.11.2002 | Art. 6 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 38 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 63 | geändert | 01.01.2003 | 2002_120 |
-| 14.11.2002 | Art. 38 | geändert | 01.01.2003 | 2002_120 (f) |
 | 11.12.2002 | Art. 16 | aufgehoben | 01.01.2003 | 2002_149 |
 | 06.10.2006 | Art. 77 | geändert | 01.01.2007 | 2006_120 |
-| 14.11.2007 | Art. 76 | geändert | 01.01.2008 | 2007_107 + 2008_001 |
+| 08.01.2008 | Art. 76 | geändert | 01.01.2008 | 2008_001 |
 | 01.07.2008 | Abschnitt 6.2.1 | eingefügt | 01.01.2008 | 2008_079 |
 | 01.07.2008 | Art. 64 | geändert | 01.01.2008 | 2008_079 |
 | 01.07.2008 | Art. 64a | eingefügt | 01.01.2008 | 2008_079 |
@@ -821,38 +925,265 @@ BL/AGS 1999 f 58 / d 59
 | 08.09.2011 | Art. 15 | geändert | 01.01.2012 | 2011_107 |
 | 10.02.2012 | Art. 15 | geändert | 01.01.2013 | 2012_016 |
 | 15.03.2016 | Art. 20 | geändert | 01.01.2018 | 2016_050 |
+| 12.09.2018 | Art. 1 Abs. 2, a) | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 6 Abs. 1 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 6a | eingefügt | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 9 Abs. 2 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 9 Abs. 3 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 10 | Titel geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 10 Abs. 1 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 10 Abs. 2 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 10 Abs. 3 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 10 Abs. 4 | aufgehoben | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 11 | Titel geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 11 Abs. 1 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 11 Abs. 2 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 11 Abs. 3 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 12 | Titel geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 12 Abs. 1 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 15a | eingefügt | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 18 Abs. 1 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 18 Abs. 2 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 18 Abs. 3 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 18 Abs. 4 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 18 Abs. 5 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 18 Abs. 6 | aufgehoben | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 19 | Titel geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 19 Abs. 1 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 19 Abs. 2 | eingefügt | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 21 | Titel geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 21 Abs. 1 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 21 Abs. 2 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 22 | Titel geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 22 Abs. 1 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 22 Abs. 2 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 22 Abs. 3 | eingefügt | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 22a | eingefügt | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 22b | eingefügt | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 23 Abs. 2 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 26 Abs. 2 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 26 Abs. 3 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 26 Abs. 4 | eingefügt | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 30a | eingefügt | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 36 Abs. 1 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 37 Abs. 1 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 37 Abs. 2 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 38 Abs. 2 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 38 Abs. 3 | eingefügt | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 38 Abs. 4 | eingefügt | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 38 Abs. 5 | eingefügt | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 38 Abs. 6 | eingefügt | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 43 Abs. 3 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 46 Abs. 2, b) | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 46 Abs. 2, c) | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 47 Abs. 1 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 48 | Titel geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 48 Abs. 1 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 48 Abs. 2 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 49 | Titel geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 49 Abs. 1 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 50 | Titel geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 50 Abs. 1 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 50 Abs. 2 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 50 Abs. 4 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 51 | Titel geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 51 Abs. 1 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 51 Abs. 2 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 51a | eingefügt | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 52 | Titel geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 52 Abs. 1 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 53 | Titel geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 53 Abs. 1 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 53 Abs. 3 | eingefügt | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 54 | Titel geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 54 Abs. 1 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 54 Abs. 2 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 54 Abs. 3 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 54 Abs. 4 | aufgehoben | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 55 | Titel geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 55 Abs. 1 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 55 Abs. 2 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 56 | Titel geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 57 | Titel geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 57 Abs. 1 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 58 Abs. 1 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 58 Abs. 2 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 58 Abs. 2, a) | eingefügt | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 58 Abs. 2, b) | eingefügt | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 58 Abs. 3 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 58 Abs. 4 | eingefügt | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 58 Abs. 5 | eingefügt | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 58 Abs. 6 | eingefügt | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 58a | eingefügt | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 61 Abs. 1 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 61 Abs. 2 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 61 Abs. 4 | aufgehoben | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 64 Abs. 1, d) | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 64 Abs. 1, f) | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 64a Abs. 1 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 64e Abs. 1, b) | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 64f | eingefügt | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 65 Abs. 1, g) | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 66 Abs. 2, c) | aufgehoben | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 76 Abs. 1<sup>bis</sup> | eingefügt | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 77 Abs. 1, a) | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 77 Abs. 6 | eingefügt | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 77a | eingefügt | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 77b | eingefügt | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 77c | eingefügt | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 77d | eingefügt | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 78 Abs. 1 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 78 Abs. 2 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 79 | Titel geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 79 Abs. 1 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 79 Abs. 2 | geändert | 01.01.2019 | 2018_074 |
+| 12.09.2018 | Art. 79a | eingefügt | 01.01.2019 | 2018_074 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 02.03.1999 | 01.11.1999 | BL/AGS 1999 f 58 / d 59 |
+| Art. 1 Abs. 2, a) | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 6 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 6 Abs. 1 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 6a | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 9 Abs. 2 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 9 Abs. 3 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 10 | Titel geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 10 Abs. 1 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 10 Abs. 2 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 10 Abs. 3 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 10 Abs. 4 | aufgehoben | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 11 | Titel geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 11 Abs. 1 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 11 Abs. 2 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 11 Abs. 3 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 12 | Titel geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 12 Abs. 1 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 15 | geändert | 08.09.2011 | 01.01.2012 | 2011_107 |
 | Art. 15 | geändert | 10.02.2012 | 01.01.2013 | 2012_016 |
+| Art. 15a | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 16 | aufgehoben | 11.12.2002 | 01.01.2003 | 2002_149 |
+| Art. 18 Abs. 1 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 18 Abs. 2 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 18 Abs. 3 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 18 Abs. 4 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 18 Abs. 5 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 18 Abs. 6 | aufgehoben | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 19 | Titel geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 19 Abs. 1 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 19 Abs. 2 | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 20 | geändert | 15.03.2016 | 01.01.2018 | 2016_050 |
-| Art. 38 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
+| Art. 21 | Titel geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 21 Abs. 1 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 21 Abs. 2 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 22 | Titel geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 22 Abs. 1 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 22 Abs. 2 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 22 Abs. 3 | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 22a | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 22b | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 23 Abs. 2 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 26 Abs. 2 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 26 Abs. 3 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 26 Abs. 4 | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 30a | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 36 Abs. 1 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 37 Abs. 1 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 37 Abs. 2 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 38 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 38 Abs. 2 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 38 Abs. 3 | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 38 Abs. 4 | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 38 Abs. 5 | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 38 Abs. 6 | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 43 Abs. 3 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 46 Abs. 2, b) | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 46 Abs. 2, c) | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 47 Abs. 1 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 48 | Titel geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 48 Abs. 1 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 48 Abs. 2 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 49 | Titel geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 49 Abs. 1 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 50 | Titel geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 50 Abs. 1 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 50 Abs. 2 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 50 Abs. 4 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 51 | Titel geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 51 Abs. 1 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 51 Abs. 2 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 51a | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 52 | Titel geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 52 Abs. 1 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 53 | Titel geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 53 Abs. 1 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 53 Abs. 3 | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 54 | Titel geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 54 Abs. 1 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 54 Abs. 2 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 54 Abs. 3 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 54 Abs. 4 | aufgehoben | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 55 | Titel geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 55 Abs. 1 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 55 Abs. 2 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 56 | Titel geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 57 | Titel geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 57 Abs. 1 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 58 Abs. 1 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 58 Abs. 2 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 58 Abs. 2, a) | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 58 Abs. 2, b) | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 58 Abs. 3 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 58 Abs. 4 | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 58 Abs. 5 | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 58 Abs. 6 | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 58a | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 61 Abs. 1 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 61 Abs. 2 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 61 Abs. 4 | aufgehoben | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 63 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Abschnitt 6.2.1 | eingefügt | 01.07.2008 | 01.01.2008 | 2008_079 |
 | Art. 64 | geändert | 01.07.2008 | 01.01.2008 | 2008_079 |
+| Art. 64 Abs. 1, d) | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 64 Abs. 1, f) | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 64a | eingefügt | 01.07.2008 | 01.01.2008 | 2008_079 |
+| Art. 64a Abs. 1 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 64b | eingefügt | 01.07.2008 | 01.01.2008 | 2008_079 |
 | Art. 64c | eingefügt | 01.07.2008 | 01.01.2008 | 2008_079 |
 | Art. 64d | eingefügt | 01.07.2008 | 01.01.2008 | 2008_079 |
 | Art. 64e | eingefügt | 01.07.2008 | 01.01.2008 | 2008_079 |
+| Art. 64e Abs. 1, b) | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 64f | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 65 | geändert | 01.07.2008 | 01.01.2008 | 2008_079 |
+| Art. 65 Abs. 1, g) | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 66 | geändert | 01.07.2008 | 01.01.2008 | 2008_079 |
+| Art. 66 Abs. 2, c) | aufgehoben | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 66a | eingefügt | 01.07.2008 | 01.01.2008 | 2008_079 |
 | Art. 67 | geändert | 01.07.2008 | 01.01.2008 | 2008_079 |
 | Abschnitt 6.2.2 | eingefügt | 01.07.2008 | 01.01.2008 | 2008_079 |
 | Art. 68 | geändert | 01.07.2008 | 01.01.2008 | 2008_079 |
-| Art. 76 | geändert | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 76 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 76 | geändert | 02.12.2008 | 01.01.2010 | 2008_154 |
+| Art. 76 Abs. 1<sup>bis</sup> | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 77 | geändert | 06.10.2006 | 01.01.2007 | 2006_120 |
+| Art. 77 Abs. 1, a) | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 77 Abs. 6 | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 77a | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 77b | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 77c | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 77d | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 78 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 78 Abs. 1 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 78 Abs. 2 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 79 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 79 | Titel geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 79 Abs. 1 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 79 Abs. 2 | geändert | 12.09.2018 | 01.01.2019 | 2018_074 |
+| Art. 79a | eingefügt | 12.09.2018 | 01.01.2019 | 2018_074 |
 | Art. 83a | eingefügt | 01.07.2008 | 01.01.2008 | 2008_079 |
 
 [^1]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
-[^2]: Datum des Inkrafttretens: 1. November 1999 (StRB 29.06.1999).
+[^2]: Heute: Amt für Wald und Natur.
+[^3]: Datum des Inkrafttretens: 1. November 1999 (StRB 29.06.1999).
