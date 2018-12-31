@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.31"
 title: "Grossratsbeschluss betreffend die Umschreibung der römisch-katholischen Kirchgemeinden des Kantons Bern"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/118400/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/118405/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21492"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Grossratsbeschluss
 betreffend die Umschreibung der römisch- katholischen Kirchgemeinden
 des Kantons Bern
-vom 06.06.2012 (Stand 01.01.2018)
+vom 06.06.2012 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 108 der Kantonsverfassung (KV) 1), Artikel 8 des Gesetzes
@@ -150,10 +150,10 @@ Verwaltungskreis Seeland
 Kirchgemeinde Seeland-Lyss umfassend:
 a * die Gemeinden Aarberg, Arch, Bargen (BE), Brüttelen, Büetigen,
 Bühl, Büren an der Aare, Ortschaft Busswil (BE) der Einwohnergemeinde Lyss, Diessbach bei Büren, Dotzigen, Epsach, Erlach, Finsterhennen, Gals, Gampelen, Grossaffoltern, Hagneck, Hermrigen,
-Ins, Jens, Kallnach, Kappelen, Leuzigen, Lüscherz, Lyss, Meienried,
-Merzligen, Müntschemier, Oberwil bei Büren, Radelfingen, Rüti bei
-Büren, Schüpfen, Seedorf (BE), Siselen, Studen, Täuffelen, Treiten,
-Tschugg, Vinelz, Walperswil, Wengi und Worben;
+Ins, Jens, Kallnach ohne die Ortschaft Golaten, Kappelen, Leuzigen,
+Lüscherz, Lyss, Meienried, Merzligen, Müntschemier, Oberwil bei
+Büren, Radelfingen, Rüti bei Büren, Schüpfen, Seedorf (BE), Siselen, Studen, Täuffelen, Treiten, Tschugg, Vinelz, Walperswil, Wengi
+und Worben;
 b
 vom Verwaltungskreis Biel/Bienne die Gemeinden Aegerten, Mörigen, Scheuren und Schwadernau.
 
@@ -221,22 +221,23 @@ von der Stadt Bern das Gebiet nördlich der Bahnlinie Bern–Neuenburg von der G
 folgend bis zur Unterführung der Bümplizstrasse (östlich des Bahnhofs Bern-Bümpliz-Nord), der Bümplizstrasse entlang (inkl. gerade
 und ungerade Hausnummern) bis zur Murtenstrasse, dieser bis zur
 Einmündung der Stöckackerstrasse folgend;
-b
-ferner die Einwohnergemeinden Ferenbalm, Frauenkappelen, Golaten, Gurbrü, Mühleberg, Wileroltigen und Wohlen, exklusive die Ortschaften Uettligen und Oberdettigen.
+b * ferner die Einwohnergemeinden Ferenbalm, Frauenkappelen, die
+Ortschaft Golaten der Einwohnergemeinde Kallnach, Gurbrü, Mühleberg, Wileroltigen und Wohlen, exklusive die Ortschaften Uettligen
+und Oberdettigen.
 14.5 Kirchgemeinde Bruderklaus, Bern, umfassend:
 a
 das Stadtgebiet rechts der Aare, ohne die den Kirchgemeinden Dreifaltigkeit, St. Marien und Guthirt, Ostermundigen, zugeteilten Gebiete;
 b
 die Einwohnergemeinde Muri.
-14.6 Kirchgemeinde Guthirt, Ostermundigen, umfassend:
-a
-die Einwohnergemeinde Ostermundigen;
 
 411.31
-b
 
 6
 
+14.6 Kirchgemeinde Guthirt, Ostermundigen, umfassend:
+a
+die Einwohnergemeinde Ostermundigen;
+b
 das Stadtgebiet, das nicht der Kirchgemeinde St. Marien zugeteilt ist
 und im Süden durch die Ostermundigenstrasse zwischen Einmündung Pulverweg und Gemeindegrenze gegen die Kirchgemeinde
 Bruderklaus abgetrennt wird;
@@ -429,6 +430,14 @@ Inkrafttreten
 
 01.01.2018
 
+28.11.2018
+
+01.01.2019
+
+28.11.2018
+
+01.01.2019
+
 Element
 Erlass
 Art. A1-1 Abs. 1,
@@ -467,6 +476,10 @@ Art. A1-6 Abs. 2,
 15.
 Art. A1-7 Abs. 1,
 17., b
+Art. A1-3 Abs. 1,
+9., a
+Art. A1-6 Abs. 1,
+14.4, b
 
 Änderung
 Erstfassung
@@ -544,6 +557,14 @@ geändert
 
 17-062
 
+geändert
+
+18-100
+
+geändert
+
+18-100
+
 411.31
 
 10
@@ -559,10 +580,14 @@ Art. A1-2 Abs. 1,
 7., b
 Art. A1-3 Abs. 1,
 9., a
+Art. A1-3 Abs. 1,
+9., a
 Art. A1-5 Abs. 1,
 12., a
 Art. A1-5 Abs. 1,
 12., b
+Art. A1-6 Abs. 1,
+14.4, b
 Art. A1-6 Abs. 1,
 14.8, a
 Art. A1-6 Abs. 1,
@@ -628,6 +653,14 @@ geändert
 
 13-97
 
+28.11.2018
+
+01.01.2019
+
+geändert
+
+18-100
+
 28.10.2015
 
 01.01.2016
@@ -643,6 +676,14 @@ geändert
 geändert
 
 13-97
+
+28.11.2018
+
+01.01.2019
+
+geändert
+
+18-100
 
 13.11.2013
 
