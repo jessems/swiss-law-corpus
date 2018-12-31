@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/415"
 title: "Ordonnance du 16 juin 2006 relative aux émoluments perçus par l'Office fédéral de l'agriculture (OEmol-OFAG)"
 short: "OEmol-OFAG"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20160101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ par l’Office fédéral de l’agriculture
 910.11
 
 (OEmol-OFAG)
-du 16 juin 2006 (Etat le 1er janvier 2016)
+du 16 juin 2006 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 46a de la loi du 21 mars 1997 sur l’organisation du gouvernement et
@@ -81,10 +81,11 @@ Art. 3
 
 Dérogations au champ d’application
 
-1 Les tarifs des émoluments pour l’attribution et la gestion des importations de
+1 L’art.
 
-produits agricoles avec permis général d’importation (PGI) sont fixés à l’annexe 6
-de l’ordonnance du 26 octobre 2011 sur les importations agricoles8.9
+50 de l’ordonnance du 26 octobre 2011 sur les importations agricoles8
+s’applique au prélèvement d’émoluments pour les importations de produits agricoles.9
+
 2 …10
 3 …11
 
@@ -100,9 +101,15 @@ statistique;
 
 b.
 
-les décisions rendues en matière d’aides financière et de rémunération.
+les décisions rendues en matière d’aides financière et de rémunération;
 
-Art. 413
+c.13
+
+l’utilisation des services électroniques de l’OFAG par des tiers qui agissent
+uniquement en vertu d’un mandat de droit public ou qui soutiennent la mise
+en œuvre du droit de l’UE.
+
+Art. 414
 
 Calcul des émoluments
 
@@ -116,16 +123,9 @@ lieu d’un forfait, les émoluments sont calculés en fonction du temps consacr
 annexes occasionne un travail d’une ampleur inhabituelle, les émoluments sont
 calculés selon l’al. 2.
 4 Si l’établissement d’une mesure administrative au sens des art. 169 à 171a de la loi
-du 29 avril 1998 sur l’agriculture14 nécessite l’inspection de l’exploitation agricole,
+du 29 avril 1998 sur l’agriculture15 nécessite l’inspection de l’exploitation agricole,
 un montant forfaitaire de 200 francs est perçu au titre de frais de déplacement et de
-transport.15
-
-Art. 5
-
-Supplément
-
-L’OFAG peut percevoir des suppléments allant jusqu’à 50 % pour les prestations et
-les décisions sollicitées d’urgence ou en dehors des heures normales de travail.
+transport.16
 8
 9
 10
@@ -134,17 +134,20 @@ les décisions sollicitées d’urgence ou en dehors des heures normales de trav
 13
 14
 15
+16
 
 2
 
 RS 916.01
-Nouvelle teneur selon le ch. 6 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
-agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
+Nouvelle teneur selon le ch. III de l’O du 30 nov. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 4693).
 Abrogé par l’art. 61 ch. 2 de l’O du 27 oct. 2010 sur la protection des végétaux, avec effet
 au 1er janv. 2011 (RO 2010 6167, 2011 1197).
 Abrogé par le ch. I de l’O du 12 mai 2010, avec effet au 1er juil. 2010 (RO 2010 2315).
 Introduit par le ch. I de l’O du 12 mai 2010 (RO 2010 2315). Nouvelle teneur selon le
 ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4491).
+Introduite par l’annexe à l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4279).
 Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010
 (RO 2010 2315).
 RS 910.1
@@ -153,9 +156,15 @@ Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 
 
 Emoluments perçus par l’Office fédéral de l’agriculture. O
 
-Art. 5a16
+Art. 5
 
 910.11
+
+Supplément
+
+L’OFAG peut percevoir des suppléments allant jusqu’à 50 % pour les prestations et
+les décisions sollicitées d’urgence ou en dehors des heures normales de travail.
+Art. 5a17
 
 Acquisition de données laitières et d’évaluations
 
@@ -165,15 +174,15 @@ Art. 6
 Abrogation du droit en vigueur
 
 L’ordonnance du 18 octobre 2000 sur les émoluments perçus par l’Office fédéral de
-l’agriculture17 est abrogée.
+l’agriculture18 est abrogée.
 Art. 7
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2006.
 
-16
 17
+18
 
 Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010
 (RO 2010 2315).
@@ -186,14 +195,14 @@ art. 69 ch. 1]
 
 Promotion de l’agriculture en général
 
-Annexe 118
+Annexe 119
 (art. 4, al. 1)
 Francs
 
 1
 
 Ordonnance du 22 septembre 1997 sur l’agriculture
-biologique19
+biologique20
 
 1.1
 
@@ -218,7 +227,7 @@ Examen de demandes de prolongation d’autorisations délivrées
 
 2
 
-Ordonnance du 7 décembre 1998 sur les zones agricoles20
+Ordonnance du 7 décembre 1998 sur les zones agricoles21
 
 2.1
 
@@ -243,7 +252,7 @@ des limites de zones (art. 6); plusieurs requérants
 
 Ordonnance de l’OFAG du 7 décembre 1998 concernant le
 contrôle des moûts de raisin, jus de raisin et vins destinés à
-l’exportation21
+l’exportation22
 
 3.1
 
@@ -286,17 +295,17 @@ méthanol (GC)
 80
 
 e.
-18
 19
 20
 21
+22
 
 4
 
 80
 
-Nouvelle teneur selon le ch. II de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4491).
+Nouvelle teneur selon le ch. II de l’O du 28 oct. 2015 (RO 2015 4491). Mise à jour selon
+l’annexe à l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4279).
 RS 910.18
 RS 912.1
 RS 916.145.211
@@ -316,7 +325,7 @@ chlorures et sulfates (photométrie)
 4
 
 Ordonnance du 7 décembre 1998 sur le matériel de
-multiplication22
+multiplication23
 
 4.1
 
@@ -352,7 +361,7 @@ autres espèces
 5
 
 Ordonnance du DEFR du 7 décembre 1998 sur les
-semences et plants23
+semences et plants24
 
 5.1
 
@@ -403,16 +412,16 @@ variétale
 6
 
 Ordonnance du 12 mai 2010 sur les produits
-phytosanitaires24
+phytosanitaires25
 
 6.1
 
 Traitement d’une demande d’autorisation d’un produit phytosanitaire pour laquelle les documents visés aux annexes 5 et 6
 doivent être produits (art. 21, al. 1 à 5)
 
-22
 23
 24
+25
 
 2500
 
@@ -475,7 +484,7 @@ Etablissement d’une permission de vente (art. 43)
 
 7
 
-Ordonnance du 10 janvier 2001 sur les engrais25
+Ordonnance du 10 janvier 2001 sur les engrais26
 
 7.1
 
@@ -511,7 +520,7 @@ Cr, Cu, Hg, Ni, Pb, Zn
 8
 
 Ordonnance du 26 octobre 2011 sur la production et la
-mise dans le commerce des aliments pour animaux26
+mise dans le commerce des aliments pour animaux27
 
 8.1
 
@@ -541,8 +550,8 @@ conforme; sinon, l’émolument est calculé selon l’art. 4, al. 2
 
 70
 
-25
 26
+27
 
 6
 
@@ -558,7 +567,7 @@ Francs
 9
 
 Ordonnance du 27 octobre 2010 sur la protection des
-végétaux27
+végétaux28
 
 9.1
 
@@ -590,11 +599,29 @@ b.
 
 10
 
-27
-
 en plus, pour chaque lot partiel
 
+10
+
+Ordonnance du 23 octobre 2013 sur les systèmes
+d’information dans le domaine de l’agriculture29
+
+10.1
+
+Raccordement d’un système d’information externe au système
+IAM du portail Internet Agate (art. 20a, al. 4):
+a. montant forfaitaire unique pour le travail lié au raccordement
+b. montant forfaitaire annuel pour la couverture des frais
+de licence et d’assistance technique
+
+28
+29
+
+1300–3300
+500–2000
+
 RS 916.20
+RS 919.117.71
 
 7
 
@@ -602,7 +629,7 @@ RS 916.20
 
 Promotion de l’agriculture en général
 
-Annexe 228
+Annexe 230
 (art. 4, al. 1, et art. 5a)
 
 Emoluments pour l’acquisition de données laitières
@@ -674,15 +701,15 @@ a. de personnes soumises à annonce qui acquièrent les données
 annoncées par elles;
 b. pour l’acquisition de données laitières selon les annexes 1 et 2
 de l’ordonnance du 30 octobre 2002 sur les interprofessions et
-les organisations de producteurs29.
+les organisations de producteurs31.
 
-28
+30
 
 Introduite par le ch. II al. 1 de l’O du 12 mai 2010 (RO 2010 2315). Mise à jour selon le
 ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5853).
 RS 919.117.72
 
-29
+31
 
 8
 
