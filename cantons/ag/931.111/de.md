@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "931.111"
 title: "Verordnung zum Waldgesetz des Kantons Aargau"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/931.111/versions/2643/show_as_json"
+version: "2019-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/931.111/versions/2666/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1127"
 format: "lexwork"
 ---
@@ -15,71 +15,63 @@ Verordnung<br>zum Waldgesetz des Kantons Aargau
 
 (AWaV)
 
-Vom 16.12.1998 (Stand 01.01.2013)
+Vom 16.12.1998 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die §§ 3 Abs. 3, 9, 11 Abs. 4, 12 Abs. 2, 13 Abs. 2, 15 Abs. 2, 18 Abs. 2, 20 und 29 des Waldgesetzes des Kantons Aargau (AWaG) vom 1. Juli 1997[^1], § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^2] sowie § 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^3], \*
+gestützt auf Art. 16 der Verordnung über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (ÖREBKV) vom 2. September 2009[^1], § 17 Abs. 1 lit. a des Gesetzes über die Geoinformation im Kanton Aargau (Kantonales Geoinformationsgesetz, KGeoIG) vom 24. Mai 2011[^2], § 1 Abs. 2 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011[^3], die §§ 3 Abs. 3, 9, 11 Abs. 4, 12 Abs. 2, 13 Abs. 2, 15 Abs. 2, 18 Abs. 2, 20 und 29 des Waldgesetzes des Kantons Aargau (AWaG) vom 1. Juli 1997[^4], § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^5] sowie § 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^6], \*
 
 beschliesst:
 
-# 1. Waldgrenze und Waldfeststellungsverfahren
+# 1. Waldareal und Waldgrenzenplan \*
 
-###### § 1 Waldgrenze
+###### § 1 Waldareal \*
 
 <sup>1</sup> Die Aussenseite der äussersten Baumstämme und -strünke, die ein Mindestalter von 15 Jahren aufweisen, bestimmt den Verlauf der Stockgrenze. An die Stockgrenze schliesst ein Waldsaum von in der Regel 2 m Breite an, dessen Aussenrand die Waldgrenze bildet. Bei Sträuchern liegt die Waldgrenze in der Regel 1 m ausserhalb der äussersten Stockausschläge.
 
-<sup>2</sup> Innerhalb des Waldsaums[^4] gelten die Pflege- und Bewirtschaftungsgrundsätze gemäss Waldgesetzgebung. Eine dauernde oder intensive landwirtschaftliche Nutzung ist ausgeschlossen.
+<sup>2</sup> Innerhalb des Waldsaums[^7] gelten die Pflege- und Bewirtschaftungsgrundsätze gemäss Waldgesetzgebung. Eine dauernde oder intensive landwirtschaftliche Nutzung ist ausgeschlossen.
 
-<sup>3</sup> Besteht innerhalb des Waldsaumes eine eindeutige, dauernde Abgrenzung, wie eine Mauer oder eine Strasse, so gilt diese als Waldgrenze. Wo Wald an eine Bauzone grenzt, gilt auch eine innerhalb des Waldsaumes gelegene Parzellengrenze als Waldgrenze.
+<sup>3</sup> Besteht innerhalb des Waldsaums eine eindeutige, dauernde Abgrenzung, wie eine Mauer, eine Strasse oder eine Parzellengrenze, gilt diese als Waldgrenze. \*
 
-<sup>4</sup> Wurde Wald, der an eine Bauzone grenzt, im Verfahren gemäss den §§ 2–7 dieser Verordnung rechtskräftig festgestellt, so bestimmt sich die Waldgrenze nach dem entsprechenden Waldgrenzenplan.
+<sup>4</sup> … \*
 
-###### § 2 Zuständigkeit
+###### § 1a \* Waldgrenzenplan a) Zuständigkeit
 
-<sup>1</sup> Die Kreisforstämter sind zuständig für Waldfeststellungen.
+<sup>1</sup> Die Abteilung Wald des Departements Bau, Verkehr und Umwelt legt das Waldareal fest und erlässt den Waldgrenzenplan.
 
-<sup>2</sup> Steht eine Waldfeststellung im Zusammenhang mit einem Rodungsgesuch, so ist die Rodungsbewilligungsbehörde für beides zuständig.
+###### § 1b \* b) Öffentliche Auflage
 
-###### § 3 Bei der Nutzungsplanung a) Waldgrenzenplan
+<sup>1</sup> Die Abteilung Wald des Departements Bau, Verkehr und Umwelt legt den Waldgrenzenplan in den betroffenen Gemeinden während 30 Tagen zur Einsicht auf. Sie macht die Auflage im Amtsblatt und im amtlichen Publikationsorgan der betroffenen Gemeinden bekannt.
 
-<sup>1</sup> Beim Erlass und bei der Revision von Nutzungsplänen nach der Gesetzgebung über die Raumplanung[^5] bezeichnet das Kreisforstamt vorgängig die Waldgrenze im Gelände in jenem Bereich, wo Bauzonen an den Wald grenzen oder in Zukunft grenzen sollen.
+<sup>2</sup> Die betroffenen Gemeinden bestimmen die Form der Einsichtnahme. Diese kann namentlich über einen Internetzugang oder durch gedruckte Auszüge erfolgen.
 
-<sup>2</sup> Die Einwohnergemeinde veranlasst die notwendigen Einmessungen und die Erstellung des Waldgrenzenplanes im Massstab der Grundbuchpläne.
+###### § 1c \* c) Daten und Publikation
 
-###### § 4 b) Publikation und Auflage
+<sup>1</sup> Der Waldgrenzenplan wird in elektronischer Form geführt und im Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen gemäss den §§ 16 ff. KGeoIG eigentümerverbindlich veröffentlicht.
 
-<sup>1</sup> Der Gemeinderat legt den Waldgrenzenplan nach Freigabe durch das Kreisforstamt während 30 Tagen öffentlich auf. Er macht die Auflage im kantonalen Amtsblatt und im amtlichen Publikationsorgan der Gemeinde bekannt.
+###### § 1d \* d) Änderungen des Waldareals
 
-###### § 5 c) Einsprache
+<sup>1</sup> Die Abteilung Wald des Departements Bau, Verkehr und Umwelt meldet dem Vermessungsamt alle rechtskräftigen Änderungen des Waldareals zur Nachführung im Waldgrenzenplan.
 
-<sup>1</sup> Wer ein schutzwürdiges eigenes Interesse geltend macht, kann innerhalb der Auflagefrist beim Kreisforstamt Einsprache erheben.
+<sup>2</sup> Änderungen des Waldareals, bei denen die Lage der Waldgrenzen um höchstens 2 m verschoben wird, lässt das Vermessungsamt im Einvernehmen mit der Abteilung Wald des Departements Bau, Verkehr und Umwelt im Waldgrenzenplan nachführen.
 
-###### § 6 In den übrigen Fällen a) Einleitung des Verfahrens
+###### § 2 \* …
 
-<sup>1</sup> Wer ein schutzwürdiges eigenes Interesse geltend macht, kann im Einzelfall feststellen lassen, ob eine Fläche Wald ist. Das Begehren ist schriftlich an das Kreisforstamt zu richten.
+###### § 3 \* …
 
-<sup>2</sup> Das Kreisforstamt ist befugt, in begründeten Fällen von sich aus ein Waldfeststellungsverfahren durchzuführen.
+###### § 4 \* …
 
-###### § 7 b) Publikation und Verfahrensbeteiligung
+###### § 5 \* …
 
-<sup>1</sup> Das Kreisforstamt macht die Eröffnung des Waldfeststellungsverfahrens im kantonalen Amtsblatt und im amtlichen Publikationsorgan der Gemeinde bekannt.
+###### § 6 \* …
 
-<sup>2</sup> Wer ein schutzwürdiges eigenes Interesse geltend macht, kann innert 30 Tagen seit der Veröffentlichung beim Kreisforstamt die Verfahrensbeteiligung erklären. \*
+###### § 7 \* …
 
-###### § 8 c) Bei Baugesuchen
+###### § 8 \* …
 
-<sup>1</sup> Falls sich bei einem Baugesuch die Frage der Waldeigenschaft einer Fläche stellt, holt der Gemeinderat die Stellungnahme des Kreisforstamtes ein und eröffnet diese den Gesuchstellenden.
+###### § 9 \* …
 
-<sup>2</sup> Wird die Beurteilung des Kreisforstamtes in Bezug auf die Waldeigenschaft der betroffenen Fläche innert einer vom Gemeinderat angesetzten Frist bestritten, so wird ein Waldfeststellungsverfahren gemäss den §§ 6 und 7 dieser Verordnung durchgeführt.
-
-###### § 9 Eintragung der Waldgrenzen in den Nutzungsplänen
-
-<sup>1</sup> Der Gemeinderat lässt die rechtskräftig festgestellten Waldgrenzen als Orientierungsinhalt in den Nutzungsplänen eintragen.
-
-###### § 10 Kosten
-
-<sup>1</sup> Die Einwohnergemeinden tragen die Kosten für Waldfeststellungen zur Abgrenzung von Wald und Bauzonen.
+###### § 10 \* …
 
 ###### § 11 Vorbehalt weiterer Vorschriften
 
@@ -178,7 +170,7 @@ beschliesst:
 
 <sup>1</sup> Die Abteilung Wald des Departementes Bau, Verkehr und Umwelt ist zuständig für Bewilligungen zur Veräusserung von Wald im Eigentum von Gemeinden und Korporationen und zur Teilung von Wald. \*
 
-<sup>2</sup> Bedarf die Veräusserung oder Teilung zugleich einer Bewilligung nach der Gesetzgebung über das bäuerliche Bodenrecht[^6], so erfolgen beide Entscheide gleichzeitig und koordiniert.
+<sup>2</sup> Bedarf die Veräusserung oder Teilung zugleich einer Bewilligung nach der Gesetzgebung über das bäuerliche Bodenrecht[^8], so erfolgen beide Entscheide gleichzeitig und koordiniert.
 
 # 4. Forstliche Planung; Waldbewirtschaftung
 
@@ -256,12 +248,14 @@ beschliesst:
 
 <sup>1</sup> Die zuständigen Revierförsterinnen und Revierförster haben folgende Aufgaben zu erfüllen:
 
-- a) Erteilen von Holzschlagbewilligungen für kleinflächiges Waldeigentum;
-- b) Aufsicht über die Einhaltung der Bestimmungen zum Schutz des Waldes, der Wildtiere und der Pflanzen;
-- c) Mitwirkung bei der Erarbeitung von Planungsgrundlagen und der Erstellung kantonaler Statistiken;
-- d) Mitwirkung bei der Festlegung waldbaulicher und jagdlicher Massnahmen zur Verhütung von Waldschäden;
-- e) Mitwirkung beim Vollzug forstrechtlicher Bewilligungen und Anordnungen;
-- f) Beratung und Unterstützung der Waldeigentümerinnen und Waldeigentümer, namentlich bezüglich der forstlichen Planung und der Vorbereitung von Beitragsgesuchen.
+- a) \* Aufsicht über die Einhaltung der Bestimmungen zur Erhaltung, zum Schutz und zur Aufwertung des Waldes,
+- b) \* Mitwirkung beim Vollzug waldrechtlicher Bewilligungen und Anordnungen,
+- c) \* Mitwirkung bei der Festlegung waldbaulicher und jagdlicher Massnahmen zur Verhütung und Behebung von Waldschäden,
+- d) \* Mitwirkung bei der Erarbeitung von Planungsgrundlagen und der Erstellung kantonaler Statistiken,
+- e) \* Holzanzeichnung und Überwachung der waldbaulichen Massnahmen zur Sicherstellung der nachhaltigen und naturnahen Waldbewirtschaftung,
+- f) \* Erteilen von Holzschlagbewilligungen für kleinflächiges Waldeigentum,
+- g) \* Beratung und Unterstützung der Waldeigentümerinnen und Waldeigentümer für kleinflächiges Waldeigentum, namentlich bezüglich der waldbaulichen Planung und der Bearbeitung von Beitragsgesuchen,
+- h) \* Information der lokalen Bevölkerung über die Bedeutung des Waldes und dessen Funktionen.
 
 <sup>2</sup> Die Abteilung Wald des Departementes Bau, Verkehr und Umwelt erlässt nähere Weisungen zur Erfüllung dieser Aufgaben. \*
 
@@ -273,21 +267,21 @@ beschliesst:
 
 <sup>3</sup> Das Departement Bau, Verkehr und Umwelt legt die Anzahl der Forstkreise fest.
 
-# 6. Schlussbestimmungen
+# 6. Schluss- und Übergangsbestimmungen \*
 
-###### § 32 Rechtsschutz a) Waldfeststellungen und Rodungen
+###### § 32 Rechtsschutz a) \*
 
-<sup>1</sup> Die zuständigen Behörden zeigen den betroffenen Grundeigentümerinnen und Grundeigentümern mit Sitz oder Wohnsitz ausserhalb der Gemeinde die Auflage eines Waldgrenzenplanes, eines Rodungsgesuches oder die Eröffnung eines Waldfeststellungsverfahrens schriftlich an.
+<sup>1</sup> … \*
 
-<sup>2</sup> Einsprachen, Einwendungen und Erklärungen über eine Verfahrensbeteiligung sind schriftlich einzureichen und haben einen Antrag und eine Begründung zu enthalten. \*
+<sup>2</sup> … \*
 
-<sup>3</sup> Wer es unterlässt, Einsprache gegen den Waldgrenzenplan oder Einwendungen gegen das Rodungsgesuch zu erheben oder sich am Waldfeststellungsverfahren zu beteiligen, obwohl Anlass dazu bestanden hätte, kann den ergehenden Entscheid nicht anfechten. Vorbehalten bleiben die Bestimmungen des Verwaltungsrechtspflegegesetzes[^7] über die Wiederherstellung bei unverschuldeter Säumnis. \*
+<sup>3</sup> … \*
 
-<sup>4</sup> Gegen Entscheide der Kreisforstämter über Waldgrenzenpläne und Waldfeststellungen kann beim Departement Bau, Verkehr und Umwelt Beschwerde geführt werden. Dessen Entscheid ist an das Verwaltungsgericht weiterziehbar. \*
+<sup>4</sup> … \*
 
-<sup>5</sup> Entscheide der Abteilung Wald des Departementes Bau, Verkehr und Umwelt über Rodungsgesuche können beim Regierungsrat durch Beschwerde angefochten werden. \*
+<sup>5</sup> … \*
 
-<sup>6</sup> Entscheide der Abteilung Wald des Departementes Bau, Verkehr und Umwelt über die Ausgleichsabgabe können beim Spezialverwaltungsgericht mit Beschwerde angefochten werden. \*
+<sup>6</sup> … \*
 
 ###### § 33 \* b) Veranstaltungen
 
@@ -299,13 +293,13 @@ beschliesst:
 
 ###### § 35 d) Beschwerdeberechtigte Organisationen
 
-<sup>1</sup> Die Einsprache- und Beschwerdeberechtigung von gesamtkantonalen und regionalen Organisationen richtet sich nach § 4 Abs. 3 des Baugesetzes[^8].
+<sup>1</sup> Die Einsprache- und Beschwerdeberechtigung von gesamtkantonalen und regionalen Organisationen richtet sich nach § 4 Abs. 3 des Baugesetzes[^9].
 
 ###### § 36 Publikation, Inkrafttreten
 
 <sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren.
 
-<sup>2</sup> Sie tritt zusammen mit dem Waldgesetz des Kantons Aargau (AWaG) vom 1. Juli 1997[^9] und dem Dekret zum Waldgesetz des Kantons Aargau (Walddekret, AWaD) vom 3. November 1998[^10] am 1. März 1999 in Kraft.
+<sup>2</sup> Sie tritt zusammen mit dem Waldgesetz des Kantons Aargau (AWaG) vom 1. Juli 1997[^10] und dem Dekret zum Waldgesetz des Kantons Aargau (Walddekret, AWaD) vom 3. November 1998[^11] am 1. März 1999 in Kraft.
 
 <sup>3</sup> Für bewilligungspflichtige Veranstaltungen gemäss § 20, welche bis 31. Dezember 1999 durchgeführt werden sollen, gilt ein vereinfachtes Verfahren ohne Auflage und Publikation.
 
@@ -313,10 +307,14 @@ beschliesst:
 
 <sup>1</sup> Durch diese Verordnung werden aufgehoben:
 
-- a) die Verordnung über den Begriff des Waldes sowie die Verfahren betreffend Waldfeststellung und Rodungsbewilligung (Forstverordnung, FoV) vom 16. Februar 1994[^11];
-- b) die Verordnung über Beiträge an ausserordentliche Massnahmen bei Waldschäden vom 24. März 1986[^12];
-- c) die Dienstinstruktion für die Gemeinde-, Korporations- und Gerechtigkeitsförster vom 15. Juli 1950[^13];
-- d) die Verordnung über die Ausbildung von Waldarbeitern vom 18. März 1960[^14].
+- a) die Verordnung über den Begriff des Waldes sowie die Verfahren betreffend Waldfeststellung und Rodungsbewilligung (Forstverordnung, FoV) vom 16. Februar 1994[^12];
+- b) die Verordnung über Beiträge an ausserordentliche Massnahmen bei Waldschäden vom 24. März 1986[^13];
+- c) die Dienstinstruktion für die Gemeinde-, Korporations- und Gerechtigkeitsförster vom 15. Juli 1950[^14];
+- d) die Verordnung über die Ausbildung von Waldarbeitern vom 18. März 1960[^15].
+
+###### § 38 \* Übergangsrecht zur Änderung vom 22. August 2018
+
+<sup>1</sup> Bis zur Veröffentlichung des Waldgrenzenplans im Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen gemäss den §§ 16 ff. KGeoIG sind die Grenzen im Geobasisdatensatz 77-AG mit der Bezeichnung Waldgrenzenplan gemäss Anhang 1 zur Verordnung über die Geoinformation im Kanton Aargau (Kantonale Geoinformationsverordnung, KGeoIV) vom 16. November 2011[^16] eigentümerverbindlich. Bei Bedarf erstellt die Abteilung Wald des Departements Bau, Verkehr und Umwelt beglaubigte Auszüge des Waldgrenzenplans.
 
 Aarau, 16. Dezember 1998
 
@@ -370,6 +368,41 @@ Pfirter
 | 25.05.2011 | 01.09.2011 | § 32 Abs. 3 | geändert | 2011/4-02 |
 | 25.05.2011 | 01.09.2011 | § 32 Abs. 4 | geändert | 2011/4-02 |
 | 27.06.2012 | 01.01.2013 | § 32 Abs. 6 | geändert | 2012/5-09 |
+| 22.08.2018 | 01.01.2019 | Ingress | geändert | 2018/6-05 |
+| 22.08.2018 | 01.01.2019 | Titel 1. | geändert | 2018/6-05 |
+| 22.08.2018 | 01.01.2019 | § 1 | Titel geändert | 2018/6-05 |
+| 22.08.2018 | 01.01.2019 | § 1 Abs. 3 | geändert | 2018/6-05 |
+| 22.08.2018 | 01.01.2019 | § 1 Abs. 4 | aufgehoben | 2018/6-05 |
+| 22.08.2018 | 01.01.2019 | § 1a | eingefügt | 2018/6-05 |
+| 22.08.2018 | 01.01.2019 | § 1b | eingefügt | 2018/6-05 |
+| 22.08.2018 | 01.01.2019 | § 1c | eingefügt | 2018/6-05 |
+| 22.08.2018 | 01.01.2019 | § 1d | eingefügt | 2018/6-05 |
+| 22.08.2018 | 01.01.2019 | § 2 | aufgehoben | 2018/6-05 |
+| 22.08.2018 | 01.01.2019 | § 3 | aufgehoben | 2018/6-05 |
+| 22.08.2018 | 01.01.2019 | § 4 | aufgehoben | 2018/6-05 |
+| 22.08.2018 | 01.01.2019 | § 5 | aufgehoben | 2018/6-05 |
+| 22.08.2018 | 01.01.2019 | § 6 | aufgehoben | 2018/6-05 |
+| 22.08.2018 | 01.01.2019 | § 7 | aufgehoben | 2018/6-05 |
+| 22.08.2018 | 01.01.2019 | § 8 | aufgehoben | 2018/6-05 |
+| 22.08.2018 | 01.01.2019 | § 9 | aufgehoben | 2018/6-05 |
+| 22.08.2018 | 01.01.2019 | § 10 | aufgehoben | 2018/6-05 |
+| 22.08.2018 | 01.01.2019 | Titel 6. | geändert | 2018/6-05 |
+| 22.08.2018 | 01.01.2019 | § 32 | Titel geändert | 2018/6-05 |
+| 22.08.2018 | 01.01.2019 | § 32 Abs. 1 | aufgehoben | 2018/6-05 |
+| 22.08.2018 | 01.01.2019 | § 32 Abs. 2 | aufgehoben | 2018/6-05 |
+| 22.08.2018 | 01.01.2019 | § 32 Abs. 3 | aufgehoben | 2018/6-05 |
+| 22.08.2018 | 01.01.2019 | § 32 Abs. 4 | aufgehoben | 2018/6-05 |
+| 22.08.2018 | 01.01.2019 | § 32 Abs. 5 | aufgehoben | 2018/6-05 |
+| 22.08.2018 | 01.01.2019 | § 32 Abs. 6 | aufgehoben | 2018/6-05 |
+| 22.08.2018 | 01.01.2019 | § 38 | eingefügt | 2018/6-05 |
+| 12.09.2018 | 01.01.2019 | § 30 Abs. 1, lit. a) | geändert | 2018/7-07 |
+| 12.09.2018 | 01.01.2019 | § 30 Abs. 1, lit. b) | geändert | 2018/7-07 |
+| 12.09.2018 | 01.01.2019 | § 30 Abs. 1, lit. c) | geändert | 2018/7-07 |
+| 12.09.2018 | 01.01.2019 | § 30 Abs. 1, lit. d) | geändert | 2018/7-07 |
+| 12.09.2018 | 01.01.2019 | § 30 Abs. 1, lit. e) | geändert | 2018/7-07 |
+| 12.09.2018 | 01.01.2019 | § 30 Abs. 1, lit. f) | geändert | 2018/7-07 |
+| 12.09.2018 | 01.01.2019 | § 30 Abs. 1, lit. g) | eingefügt | 2018/7-07 |
+| 12.09.2018 | 01.01.2019 | § 30 Abs. 1, lit. h) | eingefügt | 2018/7-07 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -377,7 +410,25 @@ Pfirter
 |---|---|---|---|---|
 | Erlass | 16.12.1998 | 01.03.1999 | Erstfassung | 1999 S. 1 |
 | Ingress | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 473 |
+| Ingress | 22.08.2018 | 01.01.2019 | geändert | 2018/6-05 |
+| Titel 1. | 22.08.2018 | 01.01.2019 | geändert | 2018/6-05 |
+| § 1 | 22.08.2018 | 01.01.2019 | Titel geändert | 2018/6-05 |
+| § 1 Abs. 3 | 22.08.2018 | 01.01.2019 | geändert | 2018/6-05 |
+| § 1 Abs. 4 | 22.08.2018 | 01.01.2019 | aufgehoben | 2018/6-05 |
+| § 1a | 22.08.2018 | 01.01.2019 | eingefügt | 2018/6-05 |
+| § 1b | 22.08.2018 | 01.01.2019 | eingefügt | 2018/6-05 |
+| § 1c | 22.08.2018 | 01.01.2019 | eingefügt | 2018/6-05 |
+| § 1d | 22.08.2018 | 01.01.2019 | eingefügt | 2018/6-05 |
+| § 2 | 22.08.2018 | 01.01.2019 | aufgehoben | 2018/6-05 |
+| § 3 | 22.08.2018 | 01.01.2019 | aufgehoben | 2018/6-05 |
+| § 4 | 22.08.2018 | 01.01.2019 | aufgehoben | 2018/6-05 |
+| § 5 | 22.08.2018 | 01.01.2019 | aufgehoben | 2018/6-05 |
+| § 6 | 22.08.2018 | 01.01.2019 | aufgehoben | 2018/6-05 |
+| § 7 | 22.08.2018 | 01.01.2019 | aufgehoben | 2018/6-05 |
 | § 7 Abs. 2 | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
+| § 8 | 22.08.2018 | 01.01.2019 | aufgehoben | 2018/6-05 |
+| § 9 | 22.08.2018 | 01.01.2019 | aufgehoben | 2018/6-05 |
+| § 10 | 22.08.2018 | 01.01.2019 | aufgehoben | 2018/6-05 |
 | § 12 | 23.11.2005 | 01.01.2006 | totalrevidiert | 2005 S. 771 |
 | § 13 Abs. 1 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 771 |
 | § 14 Abs. 1 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 772 |
@@ -399,28 +450,47 @@ Pfirter
 | § 26 Abs. 4 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 773 |
 | § 27 Abs. 3 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 773 |
 | § 29 Abs. 1 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 773 |
+| § 30 Abs. 1, lit. a) | 12.09.2018 | 01.01.2019 | geändert | 2018/7-07 |
+| § 30 Abs. 1, lit. b) | 12.09.2018 | 01.01.2019 | geändert | 2018/7-07 |
+| § 30 Abs. 1, lit. c) | 12.09.2018 | 01.01.2019 | geändert | 2018/7-07 |
+| § 30 Abs. 1, lit. d) | 12.09.2018 | 01.01.2019 | geändert | 2018/7-07 |
+| § 30 Abs. 1, lit. e) | 12.09.2018 | 01.01.2019 | geändert | 2018/7-07 |
+| § 30 Abs. 1, lit. f) | 12.09.2018 | 01.01.2019 | geändert | 2018/7-07 |
+| § 30 Abs. 1, lit. g) | 12.09.2018 | 01.01.2019 | eingefügt | 2018/7-07 |
+| § 30 Abs. 1, lit. h) | 12.09.2018 | 01.01.2019 | eingefügt | 2018/7-07 |
 | § 30 Abs. 2 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 773 |
+| Titel 6. | 22.08.2018 | 01.01.2019 | geändert | 2018/6-05 |
+| § 32 | 22.08.2018 | 01.01.2019 | Titel geändert | 2018/6-05 |
+| § 32 Abs. 1 | 22.08.2018 | 01.01.2019 | aufgehoben | 2018/6-05 |
 | § 32 Abs. 2 | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
+| § 32 Abs. 2 | 22.08.2018 | 01.01.2019 | aufgehoben | 2018/6-05 |
 | § 32 Abs. 3 | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
+| § 32 Abs. 3 | 22.08.2018 | 01.01.2019 | aufgehoben | 2018/6-05 |
 | § 32 Abs. 4 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 473 |
 | § 32 Abs. 4 | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
+| § 32 Abs. 4 | 22.08.2018 | 01.01.2019 | aufgehoben | 2018/6-05 |
 | § 32 Abs. 5 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 774 |
+| § 32 Abs. 5 | 22.08.2018 | 01.01.2019 | aufgehoben | 2018/6-05 |
 | § 32 Abs. 6 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 774 |
 | § 32 Abs. 6 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
+| § 32 Abs. 6 | 22.08.2018 | 01.01.2019 | aufgehoben | 2018/6-05 |
 | § 33 | 21.05.2008 | 01.01.2009 | totalrevidiert | 2008 S. 473 |
 | § 34 | 23.11.2005 | 01.01.2006 | totalrevidiert | 2005 S. 774 |
+| § 38 | 22.08.2018 | 01.01.2019 | eingefügt | 2018/6-05 |
 
-[^1]: SAR 931.100
-[^2]: SAR 271.200
-[^3]: SAR 661.110
-[^4]: Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
-[^5]: SR 700
-[^6]: SR 211.412.11
-[^7]: SAR 271.200
-[^8]: SAR 713.100
-[^9]: AGS 1999 S. 1 (SAR 931.100)
-[^10]: AGS 1999 S. 16 (SAR 931.110)
-[^11]: AGS Bd. 14 S. 557; 1996 S. 2
-[^12]: AGS Bd. 12 S. 33
-[^13]: AGS 1996 S. 308
-[^14]: AGS Bd. 5 S. 5
+[^1]: SR 510.622.4
+[^2]: SAR 740.100
+[^3]: SAR 150.600
+[^4]: SAR 931.100
+[^5]: SAR 271.200
+[^6]: SAR 661.110
+[^7]: Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
+[^8]: SR 211.412.11
+[^9]: SAR 713.100
+[^10]: AGS 1999 S. 1 (SAR 931.100)
+[^11]: AGS 1999 S. 16 (SAR 931.110)
+[^12]: AGS Bd. 14 S. 557; 1996 S. 2
+[^13]: AGS Bd. 12 S. 33
+[^14]: AGS 1996 S. 308
+[^15]: AGS Bd. 5 S. 5
+[^16]: SAR 740.111
