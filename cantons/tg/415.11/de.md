@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "415.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die Förderung von Sport und Bewegung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/415.11/versions/1351/show_as_json"
+version: "2019-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/415.11/versions/1566/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17675"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates zum Gesetz über die Förderung von Sport und Bewegung (Sportförderungsverordnung)
 
-vom 15.05.2012 (Stand 01.01.2017)
+vom 15.05.2012 (Stand 01.01.2019)
 
 # 1. Grundsätze
 
@@ -31,15 +31,11 @@ vom 15.05.2012 (Stand 01.01.2017)
 
 # 2. Sportfonds
 
-###### § 3 Sportfonds
-
-<sup>1</sup> Der Kanton führt einen Sportfonds.
-
-<sup>2</sup> 19 % des Jahresanteils des Kantons an den Ausschüttungen der Swisslos fallen in den Sportfonds.
+###### § 3 \* …
 
 ###### § 4 Verwendungszweck
 
-<sup>1</sup> Beiträge werden namentlich ausgerichtet:
+<sup>1</sup> Beiträge aus dem Sportfonds werden namentlich ausgerichtet: \*
 
 - 1. für den Trainings- und Wettkampfbetrieb;
 - 2. für die Ausbildung von Leitern und Leiterinnen;
@@ -112,6 +108,8 @@ vom 15.05.2012 (Stand 01.01.2017)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 15.05.2012 | 01.06.2012 | Erstfassung | 21/2012 |
+| § 3 | 21.08.2018 | 01.01.2019 | aufgehoben | 34/2018 |
+| § 4 Abs. 1 | 21.08.2018 | 01.01.2019 | geändert | 34/2018 |
 | § 6 Abs. 1 | 13.12.2016 | 01.01.2017 | geändert | 50/2016 |
 | § 6 Abs. 3 | 13.12.2016 | 01.01.2017 | geändert | 50/2016 |
 | § 8 Abs. 1 | 13.12.2016 | 01.01.2017 | geändert | 50/2016 |
