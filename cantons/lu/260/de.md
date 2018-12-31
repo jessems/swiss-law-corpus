@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "260"
 title: "Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 lang: "de"
-version: "2018-04-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/260/versions/3242/show_as_json"
+version: "2019-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/260/versions/3956/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10480"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation der Gerichte und Behörden in Zivil-, Straf- un
 
 (Justizgesetz, JusG)
 
-vom 10.05.2010 (Stand 01.04.2018)
+vom 10.05.2010 (Stand 01.01.2019)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -432,7 +432,7 @@ Veruntreuung (Art. 138 StGB), Diebstahl (Art. 139 StGB), unrechtmässige Entzieh
 - i. als untere Aufsichtsbehörde nach SchKG,
 - j. als einzige Instanz in Schiedsgerichtssachen,
 - k. \* für die Vermittlung in Streitigkeiten bei Kinderbelangen,
-- l. für die Vermittlung, sofern mit dem Begehren um Vermittlung ein Begehren um unentgeltliche Rechtspflege gestellt wird,
+- l. \* für die Vermittlung, sofern mit dem Begehren um Vermittlung ein Gesuch um unentgeltliche Rechtspflege gestellt wird; wird das Gesuch um unentgeltliche Rechtspflege ohne Verhandlung abgewiesen oder wird auf das Gesuch nicht eingetreten, erfolgt nach Rechtskraft des Entscheids die Überweisung des Schlichtungsgesuches an den zuständigen Friedensrichter oder die zuständige Friedensrichterin,
 - m. für alle übrigen Verfahren, sofern nicht die Abteilung zuständig ist.
 
 <sup>2</sup> Der Einzelrichter oder die Einzelrichterin ist in Strafverfahren gegen Erwachsene zuständig
@@ -545,7 +545,7 @@ Veruntreuung (Art. 138 StGB), Diebstahl (Art. 139 StGB), unrechtmässige Entzieh
 
 - a. die Bezirksgerichte in familienrechtlichen Streitigkeiten bei Kinderbelangen,
 - b. die Schlichtungsbehörde Arbeit in Streitigkeiten aus dem privatrechtlichen Arbeitsverhältnis,
-- c. die Bezirksgerichte in Vermittlungsverfahren, in denen mit dem Begehren um Vermittlung ein Begehren um unentgeltliche Rechtspflege gestellt wird,
+- c. \* die Bezirksgerichte für die Vermittlung, sofern mit dem Begehren um Vermittlung ein Gesuch um unentgeltliche Rechtspflege gestellt wird; wird das Gesuch um unentgeltliche Rechtspflege ohne Verhandlung abgewiesen oder wird auf das Gesuch nicht eingetreten, erfolgt nach Rechtskraft des Entscheids die Überweisung des Schlichtungsgesuches an den zuständigen Friedensrichter oder die zuständige Friedensrichterin,
 - d. das Kantonsgericht in Vermittlungsverfahren nach Unterabsatz c, sofern es als einzige kantonale Instanz zuständig ist (Art. 5 ZPO).
 
 ### 2.5.3 Schlichtungsbehörde Miete und Pacht
@@ -762,7 +762,7 @@ Veruntreuung (Art. 138 StGB), Diebstahl (Art. 139 StGB), unrechtmässige Entzieh
 
 <sup>2</sup> Der Oberstaatsanwalt oder die Oberstaatsanwältin orientiert das Justiz- und Sicherheitsdepartement regelmässig über die Geschäftsführung der Staatsanwaltschaft und über die Tätigkeit der Strafverfolgungsbehörden. Er oder sie stellt den Jahresbericht auch dem Kantonsgericht zu.
 
-<sup>3</sup> Das Departement kann weitere Berichte verlangen und Inspektionen oder Expertisen anordnen. Der Regierungsrat ist zur Einleitung einer Administrativuntersuchung im Sinn des Personalrechts befugt und ergreift die entsprechenden -vorsorglichen Massnahmen. Er kann das Nähere zur Ausübung der Aufsicht in einer Verordnung regeln.
+<sup>3</sup> Das Departement kann weitere Berichte verlangen und Inspektionen oder Expertisen anordnen. Der Regierungsrat ist zur Einleitung einer Administrativuntersuchung im Sinn des Personalrechts befugt und ergreift die entsprechenden vorsorglichen Massnahmen. Er kann das Nähere zur Ausübung der Aufsicht in einer Verordnung regeln.
 
 <sup>4</sup> Aufsichtsrechtliche Weisungen zu einer laufenden Strafuntersuchung sind ausgeschlossen.
 
@@ -798,10 +798,10 @@ Veruntreuung (Art. 138 StGB), Diebstahl (Art. 139 StGB), unrechtmässige Entzieh
 
 <sup>1</sup> Ist streitig, ob ein Ausstandsgrund besteht, entscheidet darüber
 
-- a. bei den Schlichtungsbehörden: das Kantonsgericht,
+- a. \* bei den Schlichtungsbehörden: ein Abteilungspräsident oder eine Abteilungspräsidentin des Bezirksgerichtes des betreffenden Gerichtsbezirkes,
 - b. bei Einzelrichterinnen und -richtern oder Mitgliedern der Abteilungen: der Abteilungspräsident oder die Abteilungspräsidentin oder ein präsidierendes Mitglied,
 - c. bei einer ganzen Abteilung: eine andere Abteilung des Gerichts.
-- d. bei einem ganzen erstinstanzlichen Gericht: das Kantonsgericht.
+- d. \* bei einem ganzen erstinstanzlichen Gericht: ein anderes, durch den Präsidenten oder die Präsidentin des Kantonsgerichtes bestimmtes erstinstanzliches Gericht.
 
 ###### § 80 Nebenbegehren
 
@@ -817,9 +817,7 @@ Veruntreuung (Art. 138 StGB), Diebstahl (Art. 139 StGB), unrechtmässige Entzieh
 - d. Wohnungsabnahmen,
 - e. Aufenthaltsnachforschungen.
 
-###### § 82 Vertretung vor Gericht in SchKG-Sachen
-
-<sup>1</sup> Sachwalterinnen und Sachwalter können in Summarverfahren nach Artikel 251 ZPO und im Beschwerdeverfahren nach den Artikeln 17 und 18 SchKG die Parteivertretung übernehmen (Art. 68 Abs. 2c ZPO).
+###### § 82 \* …
 
 ###### § 83 Vertretung vor Gericht in miet- und arbeitsrechtlichen Streitigkeiten
 
@@ -921,9 +919,7 @@ Veruntreuung (Art. 138 StGB), Diebstahl (Art. 139 StGB), unrechtmässige Entzieh
 
 <sup>1</sup> Jede Instanz weist die bei ihr entstandenen Kosten aus.
 
-<sup>2</sup> Mit dem Eingang der Anklageschrift beim zuständigen Gericht vergütet die
-
-Gerichtskasse der Staatsanwaltschaft sämtliche Verfahrenskosten des Vorverfahrens. Die Staatsanwaltschaft überweist der Gerichtskasse alle beschlagnahmten Vermögenswerte. Eine Rückbelastung erfolgt nur im Fall des Nichteintretens.
+<sup>2</sup> Mit dem Eingang der Anklageschrift beim zuständigen Gericht vergütet die Gerichtskasse der Staatsanwaltschaft sämtliche Verfahrenskosten des Vorverfahrens. Die Staatsanwaltschaft überweist der Gerichtskasse alle beschlagnahmten Vermögenswerte. Eine Rückbelastung erfolgt nur im Fall des Nichteintretens.
 
 ###### § 96 Inkasso
 
@@ -1112,11 +1108,13 @@ K 2010 1415 | G 2010 129
 | § 22d | 14.05.2012 | 01.06.2013 | eingefügt | G 2012 189 |
 | § 35 Abs. 1, h. | 13.12.2011 | 01.01.2013 | geändert | G 2012 45 |
 | § 35 Abs. 1, k. | 14.05.2012 | 01.06.2013 | geändert | G 2012 207 |
+| § 35 Abs. 1, l. | 10.09.2018 | 01.01.2019 | geändert | G 2018-063 |
 | § 35 Abs. 2, b. | 12.12.2016 | 01.04.2017 | geändert | G 2017-036 |
 | § 35 Abs. 2<sup>bis</sup> | 12.12.2016 | 01.04.2017 | eingefügt | G 2017-036 |
 | Titel 2.4 | 14.05.2012 | 01.06.2013 | eingefügt | G 2012 189 |
 | § 37a | 14.05.2012 | 01.06.2013 | eingefügt | G 2012 189 |
 | § 39 Abs. 2 | 14.05.2012 | 01.06.2013 | geändert | G 2012 189 |
+| § 46 Abs. 1, c. | 10.09.2018 | 01.01.2019 | geändert | G 2018-063 |
 | Titel 2.6 | 13.09.2010 | 01.01.2011 | geändert | G 2010 252 |
 | § 51 Abs. 1 | 13.09.2010 | 01.01.2011 | geändert | G 2010 252 |
 | § 52 | 13.09.2010 | 01.01.2011 | geändert | G 2010 252 |
@@ -1125,6 +1123,9 @@ K 2010 1415 | G 2010 129
 | § 56 Abs. 3 | 13.09.2010 | 01.01.2011 | geändert | G 2010 252 |
 | § 65 Abs. 3 | 14.05.2012 | 01.09.2012 | geändert | G 2012 209 |
 | Titel 4 | 14.05.2012 | 01.06.2013 | geändert | G 2012 189 |
+| § 79 Abs. 1, a. | 10.09.2018 | 01.01.2019 | geändert | G 2018-063 |
+| § 79 Abs. 1, d. | 10.09.2018 | 01.01.2019 | geändert | G 2018-063 |
+| § 82 | 10.09.2018 | 01.01.2019 | aufgehoben | G 2018-063 |
 | § 87 Abs. 1 | 13.12.2011 | 01.01.2013 | geändert | G 2012 45 |
 | § 87 Abs. 2<sup>bis</sup> | 27.01.2014 | 01.05.2014 | eingefügt | G 2014 166 |
 | § 94 Abs. 1, d. | 14.05.2012 | 01.06.2013 | aufgehoben | G 2012 189 |
@@ -1196,6 +1197,11 @@ K 2010 1415 | G 2010 129
 | 12.12.2016 | 01.04.2017 | § 100<sup>bis</sup> | eingefügt | G 2017-036 |
 | 15.05.2017 | 01.09.2017 | § 21 Abs. 2 | geändert | G 2017-085 |
 | 04.12.2017 | 01.04.2018 | § 4 Abs. 1, c. | eingefügt | G 2018-014 |
+| 10.09.2018 | 01.01.2019 | § 35 Abs. 1, l. | geändert | G 2018-063 |
+| 10.09.2018 | 01.01.2019 | § 46 Abs. 1, c. | geändert | G 2018-063 |
+| 10.09.2018 | 01.01.2019 | § 79 Abs. 1, a. | geändert | G 2018-063 |
+| 10.09.2018 | 01.01.2019 | § 79 Abs. 1, d. | geändert | G 2018-063 |
+| 10.09.2018 | 01.01.2019 | § 82 | aufgehoben | G 2018-063 |
 
 [^1]: KR 2010 534
 [^2]: SR 272 (AS 2010 1739). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
