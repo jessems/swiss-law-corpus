@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "185"
 title: "Finanzausgleichsgesetz"
 lang: "de"
-version: "2018-03-05"
-source: "https://bl.clex.ch/api/de/texts_of_law/185/versions/2299/show_as_json"
+version: "2019-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/185/versions/2750/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2942"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Finanzausgleichsgesetz
 
 (FAG)
 
-Vom 25.06.2009 (Stand 05.03.2018)
+Vom 25.06.2009 (Stand 01.01.2019)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -36,18 +36,13 @@ beschliesst:[^2]
 <sup>1</sup> Dieses Gesetz regelt:
 
 - a. den jährlichen Ressourcenausgleich unter den Einwohnergemeinden;
+- a<sup>bis</sup>. \* die Solidaritätsbeiträge an die Einwohnergemeinden;
 - b. die Härtebeiträge an die Einwohnergemeinden;
 - c. die jährliche Lastenabgeltung an die Einwohnergemeinden;
 - d. die Kompensationsleistungen zwischen dem Kanton und den Einwohnergemeinden;
 - e. die Übergangsbeiträge an die Einwohnergemeinden.
 
-###### § 2a \* Ausgleichsfonds
-
-<sup>1</sup> Es besteht ein kantonaler Fonds für Teile des Ressourcenausgleichs, für die Härtebeiträge und für die Übergangsbeiträge (kurz: Ausgleichsfonds).
-
-<sup>2</sup> Alle Einwohnergemeinden entrichten jährlich einen Beitrag nach Massgabe der Einwohnerzahl in den Ausgleichsfonds. Der Beitrag wird jährlich vom Regierungsrat nach Massgabe des zu erwartenden Bedarfs festgelegt.
-
-<sup>3</sup> Der Regierungsrat legt den Höchstbetrag des Beitrags in der Verordnung fest. Er berücksichtigt dabei die Empfehlungen der Konsultativkommission.
+###### § 2a \* …
 
 ###### § 3 \* Konsultativkommission
 
@@ -59,7 +54,7 @@ beschliesst:[^2]
 
 ###### § 4 Definitionen
 
-<sup>1</sup> Der fiktive Einkommenssteuerfuss ist die Summe der Einkommenssteuererträge der Einwohnergemeinden geteilt durch die Summe ihrer auf 100% hochgerechneten Einkommenssteuererträge.
+<sup>1</sup> Der fiktive Einkommenssteuerfuss ist die Summe der Einkommenssteuererträge der Einwohnergemeinden geteilt durch die Summe ihrer auf 100 % hochgerechneten Einkommenssteuererträge.
 
 <sup>2</sup> Der fiktive Vermögenssteuerfuss sowie die fiktiven Ertrags- und Kapitalsteuersätze sind analog zum fiktiven Einkommenssteuerfuss definiert.
 
@@ -73,39 +68,63 @@ beschliesst:[^2]
 
 <sup>2</sup> Der Regierungsrat legt in der Verordnung die Höhe des Ausgleichsniveaus fest. Er berücksichtigt dabei die Empfehlung der Konsultativkommission. \*
 
-<sup>3</sup> Das Ausgleichsniveau gilt jeweils für 3 Jahre, erstmals für die Jahre 2016 bis 2018.
+<sup>3</sup> Das Ausgleichsniveau gilt jeweils für 3 Jahre, erstmals für die Jahre 2016–2018.
 
 ###### § 6 \* Gebergemeinden
 
-<sup>1</sup> Die Gebergemeinden leisten als Beitrag 15% ihrer Steuerkraft (kurz: Abschöpfungssatz) multipliziert mit ihrer Einwohnerzahl. Vorbehalten bleibt Absatz 2.
+<sup>1</sup> Die Gebergemeinden leisten als Beitrag 15 % ihrer Steuerkraft (kurz: Abschöpfungssatz) multipliziert mit ihrer Einwohnerzahl. Vorbehalten bleibt Abs. 2.
 
-<sup>2</sup> Ist der Abschöpfungssatz grösser als 60% der Differenz zwischen ihrer Steuerkraft und dem Ausgleichsniveau, leistet die Gebergemeinde als Beitrag 60% dieser Differenz multipliziert mit ihrer Einwohnerzahl.
+<sup>2</sup> Ist der Abschöpfungssatz grösser als 60 % der Differenz zwischen ihrer Steuerkraft und dem Ausgleichsniveau, leistet die Gebergemeinde als Beitrag 60 % dieser Differenz multipliziert mit ihrer Einwohnerzahl.
 
 <sup>3</sup> … \*
 
 ###### § 6a \* Empfängergemeinden
 
-<sup>1</sup> Die Empfängergemeinden erhalten die Summe der Beiträge gemäss § 6. Vorbehalten bleibt Absatz 2.
+<sup>1</sup> Die Empfängergemeinden erhalten die Summe der Beiträge gemäss § 6. Vorbehalten bleibt Abs. 2.
 
 <sup>2</sup> Ist die Summe kleiner oder grösser als die Differenz der Steuerkraft der Empfängergemeinden zum Ausgleichsniveau multipliziert mit ihrer Einwohnerzahl, erhalten die Empfängergemeinden einen zusätzlichen bzw. einen reduzierten Beitrag.
 
 ###### § 6b \* Zusatz, Reduktion, Ausgleichsfonds
 
-<sup>1</sup> Der zusätzliche Beitrag beträgt pro Einwohner höchstens die Differenz bis zum Ausgleichsniveau und ist zudem bei demjenigen Wert begrenzt, der einem Abschöpfungssatz von 17% entsprechen würde. Er wird dem Ausgleichsfonds entnommen.
+<sup>1</sup> Der zusätzliche Beitrag beträgt pro Einwohner höchstens die Differenz bis zum Ausgleichsniveau und ist zudem bei demjenigen Wert begrenzt, der einem Abschöpfungssatz von 17 % entsprechen würde. Er wird einem Fonds («Ausgleichsfonds») entnommen. \*
 
 <sup>2</sup> Die Reduktion des Beitrags pro Einwohner entspricht der Differenz bis zum Ausgleichsniveau. Sie wird in den Ausgleichsfonds eingelegt.
 
 ###### § 7 \* …
 
+# 2a Solidaritätsbeiträge \*
+
+###### § 7a \* Solidaritätsbeiträge
+
+<sup>1</sup> Einwohnergemeinden, deren Sozialhilfequote mehr als 130 % des kantonalen Durchschnitts beträgt, erhalten jährliche Beiträge («Solidaritätsbeiträge»). Deren Summe richtet sich nach § 7b Abs. 2.
+
+<sup>2</sup> Der einzelne Solidaritätsbeitrag richtet sich nach der Sozialhilfequote über 130 % des kantonalen Durchschnitts und vermindert sich um 10 % pro CHF 100 Steuerkraft über dem Ausgleichsniveau.
+
+<sup>3</sup> Die Sozialhilfequote ist der Anteil sozialhilfebeziehender Personen an der Einwohnerzahl.
+
+###### § 7b \* Finanzierung
+
+<sup>1</sup> Die Solidaritätsbeiträge werden von den Einwohnergemeinden finanziert.
+
+<sup>2</sup> Der einzelne Gemeindebeitrag beträgt jährlich CHF 10.– pro Einwohner.
+
 # 2<sup>bis</sup> Härtebeitrag \*
 
 ###### § 8 Härtebeitrag \*
 
-<sup>1</sup> Eine Einwohnergemeinde erhält einen Härtebeitrag aus dem Ausgleichsfonds, wenn sie sonst alle oder einzelne ihrer Aufgaben nur bei einer unzumutbaren Belastung erfüllen könnte. \*
+<sup>1</sup> Eine Einwohnergemeinde erhält einen Härtebeitrag aus einem Fonds («Härtefonds»), wenn sie sonst alle oder einzelne ihrer Aufgaben nur bei einer unzumutbaren Belastung erfüllen könnte. \*
 
 <sup>2</sup> Voraussetzungen für die Beitragsausrichtung sind eine angemessene Ausschöpfung der Eigenfinanzierungsmöglichkeiten sowie ein gemäss der Gemeindefinanzverordnung geführtes Rechnungswesen.
 
 ###### § 9 \* …
+
+###### § 9a \* Härtefonds
+
+<sup>1</sup> Alle Einwohnergemeinden entrichten jährlich einen Beitrag in den Härtefonds.
+
+<sup>2</sup> Der Beitrag beträgt höchstens CHF 2.50 pro Einwohner. Er wird jährlich vom Regierungsrat nach Massgabe des zu erwartenden Bedarfs festgelegt. Er berücksichtigt dabei die Empfehlungen der Konsultativkommission.
+
+<sup>3</sup> Aus dem Härtefonds dürfen nicht mehr Härtebeiträge ausgerichtet werden, als Fondsvermögen vorhanden ist.
 
 # 3 Lastenabgeltung \*
 
@@ -139,11 +158,11 @@ beschliesst:[^2]
 
 ###### § 14 \* Gesamtbetrag, Berechnung
 
-<sup>1</sup> Als Beiträge gemäss den §§ 11 bis 13 werden insgesamt CHF 22,68 Millionen ausgeschüttet.
+<sup>1</sup> Als Beiträge gemäss den §§ 11–13 werden insgesamt CHF 22,68 Mio. ausgeschüttet.
 
-<sup>2</sup> Der Regierungsrat legt in der Verordnung für die §§ 11 bis 13 fest:
+<sup>2</sup> Der Regierungsrat legt in der Verordnung für die §§ 11–13 fest:
 
-- a. die Aufteilung der CHF 22,68 Millionen auf die einzelnen Lastenabgeltungen unter Berücksichtigung der Empfehlungen der Konsultativkommission;
+- a. die Aufteilung der CHF 22,68 Mio. auf die einzelnen Lastenabgeltungen unter Berücksichtigung der Empfehlungen der Konsultativkommission;
 - b. die Berechnungsgrundlagen und Berechnungsweisen der Lastenabgeltungen.
 
 ###### § 15 \* …
@@ -152,7 +171,7 @@ beschliesst:[^2]
 
 ###### § 15a \* Leistung der Einwohnergemeinden
 
-<sup>1</sup> Zur Kompensation der Aufgabenverschiebungen «Realschulbautenübernahme» und «Kindes- und Erwachsenenschutzbehörde» leisten die Einwohnergemeinden dem Kanton jährlich CHF 7'550'000. \*
+<sup>1</sup> Zur Kompensation der Aufgabenverschiebungen «Realschulbautenübernahme» und «Kindes- und Erwachsenenschutzbehörde» leisten die Einwohnergemeinden dem Kanton jährlich CHF 7'550'000.–. \*
 
 - a. \* …
 - b. \* …
@@ -166,16 +185,16 @@ beschliesst:[^2]
 
 <sup>1</sup> Zur Kompensation der Aufgabenverschiebung «6. Primarschuljahr» leistet der Kanton den Einwohnergemeinden:
 
-- a. im Jahr 2015 CHF 14'537'500,
-- b. in den folgenden Jahren jährlich CHF 34'890'000.
+- a. im Jahr 2015 CHF 14'537'500.–,
+- b. in den folgenden Jahren jährlich CHF 34'890'000.–.
 
 <sup>2</sup> Der Anteil einer Einwohnergemeinde richtet sich nach deren Anzahl Primarschülerinnen und -schüler.
 
 ###### § 15c \* Leistungen des Kantons, Ergänzungsleistungen
 
-<sup>1</sup> Zur Kompensation der Aufgabenverschiebung «EL-AHV/EL-IV» leistet der Kanton den Einwohnergemeinden jährlich CHF 14,3 Millionen.
+<sup>1</sup> Zur Kompensation der Aufgabenverschiebung «EL-AHV/EL-IV» leistet der Kanton den Einwohnergemeinden jährlich CHF 14,3 Mio.
 
-<sup>1<sup>bis</sup></sup> Zur Kompensation der EL-Entlastung des Kantons durch die kommunale Pflegefinanzierung in den Jahren 2011-2015 erstattet der Kanton den Einwohnergemeinden bis Ende des Jahres 2020 insgesamt CHF 45 Millionen. An diesen Betrag wird die Zahlung von CHF 15 Millionen gemäss Beschluss des Landrats vom 28. Januar 2016 angerechnet. \*
+<sup>1<sup>bis</sup></sup> Zur Kompensation der EL-Entlastung des Kantons durch die kommunale Pflegefinanzierung in den Jahren 2011-2015 erstattet der Kanton den Einwohnergemeinden bis Ende des Jahres 2020 insgesamt CHF 45 Mio. An diesen Betrag wird die Zahlung von CHF 15 Mio. gemäss Beschluss des Landrats vom 28. Januar 2016 angerechnet. \*
 
 <sup>2</sup> Der einzelne Gemeindeanteil richtet sich nach der gewichteten Anzahl hochbetagter Einwohner und Einwohnerinnen sowie nach deren wirtschaftlichen Verhältnissen. Der Regierungsrat regelt die Einzelheiten. \*
 
@@ -183,15 +202,15 @@ beschliesst:[^2]
 
 ###### § 16 Änderung des Gesetzes über den öffentlichen Verkehr
 
-<sup>1</sup> Das Gesetz vom 18. April 1985[^3] zur Förderung des öffentlichen Verkehrs wird wie folgt geändert: ...[^4]
+<sup>1</sup> Das Gesetz zur Förderung des öffentlichen Verkehrs vom 18. April 1985[^3] wird wie folgt geändert: ...[^4]
 
 ###### § 17 Änderung des Ergänzungsleistungsgesetzes
 
-<sup>1</sup> Das Ergänzungsleistungsgesetz vom 15. Februar 1973[^5] zur AHV und zur IV wird wie folgt geändert: ...[^6]
+<sup>1</sup> Das Ergänzungsleistungsgesetz zur AHV und zur IV vom 15. Februar 1973[^5] wird wie folgt geändert: ...[^6]
 
 ###### § 18 Änderung des Sozialhilfegesetzes
 
-<sup>1</sup> Das Gesetz vom 21. Juni 2001[^7] über die Sozial-, die Jugend- und die Behindertenhilfe (Sozialhilfegesetz, SHG) wird wie folgt geändert: ...[^8]
+<sup>1</sup> Das Gesetz über die Sozial-, die Jugend- und die Behindertenhilfe (Sozialhilfegesetz, SHG) vom 21. Juni 2001[^7] wird wie folgt geändert: ...[^8]
 
 ###### § 19 Aufhebung bisherigen Rechts
 
@@ -207,18 +226,22 @@ beschliesst:[^2]
 
 <sup>2</sup> Die Übergangsbeiträge richten sich nach der Differenz zwischen:
 
-- a. den effektiv erhaltenen Finanzausgleichsbeträgen in den Jahren 2010 bis 2014 und
-- b. den nach den neuen Regelungen berechneten, hypothetischen Finanzausgleichsbeträgen in den Jahren 2010 bis 2014.
+- a. den effektiv erhaltenen Finanzausgleichsbeträgen in den Jahren 2010–2014 und
+- b. den nach den neuen Regelungen berechneten, hypothetischen Finanzausgleichsbeträgen in den Jahren 2010–2014.
 
-<sup>3</sup> Die Übergangsbeiträge betragen im Jahr 2016 80%, im Jahr 2017 60%, im Jahr 2018 40% und im Jahr 2019 20% der Differenz gemäss Absatz 2.
+<sup>3</sup> Die Übergangsbeiträge betragen im Jahr 2016 80 %, im Jahr 2017 60 %, im Jahr 2018 40 % und im Jahr 2019 20 % der Differenz gemäss Abs. 2.
 
-<sup>4</sup> In der Verordnung werden die Differenzbeträge gemäss Absatz 2 für die betroffenen Einwohnergemeinden festgeschrieben.
+<sup>4</sup> In der Verordnung werden die Differenzbeträge gemäss Abs. 2 für die betroffenen Einwohnergemeinden festgeschrieben.
+
+###### § 22 \* Übertragung Fondsvermögen
+
+<sup>1</sup> Auf den 1. Januar 2019 hin werden aus dem Ausgleichsfonds CHF 4 Mio. in den Härtefonds übertragen.
 
 GS 36.1176
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4687)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/8551)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -271,6 +294,16 @@ GS 36.1176
 | 15.06.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.046 |
 | 04.03.2018 | 05.03.2018 | § 15c Abs. 1<sup>bis</sup> | eingefügt | GS 2018.057 |
 | 04.03.2018 | 05.03.2018 | Anhang 1 | Inhalt geändert | GS 2018.057 |
+| 27.09.2018 | 01.01.2019 | § 2 Abs. 1, Bst. a<sup>bis</sup>. | eingefügt | GS 2019.014 |
+| 27.09.2018 | 01.01.2019 | § 2a | aufgehoben | GS 2019.014 |
+| 27.09.2018 | 01.01.2019 | § 6b Abs. 1 | geändert | GS 2019.014 |
+| 27.09.2018 | 01.01.2019 | Titel 2a | eingefügt | GS 2019.014 |
+| 27.09.2018 | 01.01.2019 | § 7a | eingefügt | GS 2019.014 |
+| 27.09.2018 | 01.01.2019 | § 7b | eingefügt | GS 2019.014 |
+| 27.09.2018 | 01.01.2019 | § 8 Abs. 1 | geändert | GS 2019.014 |
+| 27.09.2018 | 01.01.2019 | § 9a | eingefügt | GS 2019.014 |
+| 27.09.2018 | 01.01.2019 | § 22 | eingefügt | GS 2019.014 |
+| 27.09.2018 | 01.01.2019 | Anhang 1 | Inhalt geändert | GS 2019.014 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -280,7 +313,9 @@ GS 36.1176
 | Titel 1 | 24.09.2015 | 01.01.2016 | geändert | GS 2015.081 |
 | § 1 Abs. 2 | 24.09.2015 | 01.01.2016 | geändert | GS 2015.081 |
 | § 2 | 24.09.2015 | 01.01.2016 | totalrevidiert | GS 2015.081 |
+| § 2 Abs. 1, Bst. a<sup>bis</sup>. | 27.09.2018 | 01.01.2019 | eingefügt | GS 2019.014 |
 | § 2a | 24.09.2015 | 01.01.2016 | eingefügt | GS 2015.081 |
+| § 2a | 27.09.2018 | 01.01.2019 | aufgehoben | GS 2019.014 |
 | § 3 | 24.09.2015 | 01.01.2016 | totalrevidiert | GS 2015.081 |
 | Titel 2 | 24.09.2015 | 01.01.2016 | geändert | GS 2015.081 |
 | § 4 Abs. 4 | 24.09.2015 | 01.01.2016 | aufgehoben | GS 2015.081 |
@@ -290,11 +325,17 @@ GS 36.1176
 | § 6 Abs. 3 | 17.11.2011 | 01.01.2012 | eingefügt | GS 37.816 |
 | § 6a | 24.09.2015 | 01.01.2016 | eingefügt | GS 2015.081 |
 | § 6b | 24.09.2015 | 01.01.2016 | eingefügt | GS 2015.081 |
+| § 6b Abs. 1 | 27.09.2018 | 01.01.2019 | geändert | GS 2019.014 |
 | § 7 | 24.09.2015 | 01.01.2016 | aufgehoben | GS 2015.081 |
+| Titel 2a | 27.09.2018 | 01.01.2019 | eingefügt | GS 2019.014 |
+| § 7a | 27.09.2018 | 01.01.2019 | eingefügt | GS 2019.014 |
+| § 7b | 27.09.2018 | 01.01.2019 | eingefügt | GS 2019.014 |
 | Titel 2<sup>bis</sup> | 24.09.2015 | 01.01.2016 | eingefügt | GS 2015.081 |
 | § 8 | 24.09.2015 | 01.01.2016 | Titel geändert | GS 2015.081 |
 | § 8 Abs. 1 | 24.09.2015 | 01.01.2016 | geändert | GS 2015.081 |
+| § 8 Abs. 1 | 27.09.2018 | 01.01.2019 | geändert | GS 2019.014 |
 | § 9 | 24.09.2015 | 01.01.2016 | aufgehoben | GS 2015.081 |
+| § 9a | 27.09.2018 | 01.01.2019 | eingefügt | GS 2019.014 |
 | Titel 3 | 24.09.2015 | 01.01.2016 | geändert | GS 2015.081 |
 | § 10 | 24.09.2015 | 01.01.2016 | aufgehoben | GS 2015.081 |
 | § 11 | 24.09.2015 | 01.01.2016 | totalrevidiert | GS 2015.081 |
@@ -318,18 +359,20 @@ GS 36.1176
 | § 15c Abs. 1<sup>bis</sup> | 04.03.2018 | 05.03.2018 | eingefügt | GS 2018.057 |
 | § 15c Abs. 2 | 15.06.2017 | 01.01.2018 | geändert | GS 2017.046 |
 | § 21 | 24.09.2015 | 01.01.2016 | eingefügt | GS 2015.081 |
+| § 22 | 27.09.2018 | 01.01.2019 | eingefügt | GS 2019.014 |
 | Anhang 1 | 18.09.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.119 |
 | Anhang 1 | 24.09.2015 | 01.01.2016 | Inhalt geändert | GS 2015.081 |
 | Anhang 1 | 28.01.2016 | 01.01.2016 | Inhalt geändert | GS 2016.003 |
 | Anhang 1 | 15.06.2017 | 01.01.2018 | Inhalt geändert | GS 2017.046 |
 | Anhang 1 | 04.03.2018 | 05.03.2018 | Inhalt geändert | GS 2018.057 |
+| Anhang 1 | 27.09.2018 | 01.01.2019 | Inhalt geändert | GS 2019.014 |
 
-[^1]: GS 29.276, SGS 100
+[^1]: SGS 100
 [^2]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 27. August 2009.
-[^3]: GS 29.89, SGS 480
+[^3]: SGS 480
 [^4]: GS 36.1180
-[^5]: GS 25.130, SGS 833
+[^5]: SGS 833
 [^6]: GS 36.1180
-[^7]: GS 34.143, SGS 850
+[^7]: SGS 850
 [^8]: GS 36.1180
 [^9]: GS 34.1130, SGS 185
