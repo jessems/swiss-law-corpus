@@ -1,240 +1,120 @@
 ---
 jurisdiction: "NW"
 number: "613.111"
-title: "Kaminfegertarif"
+title: "Gebührentarif Brandschutz"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/65206/de"
+version: "2019-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/613.111/versions/791/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12615"
-format: "pdf"
+format: "lexwork"
 ---
 
 613.111
-Kaminfegertarif
-vom 07. Dezember 19981
 
-De r Regieru ngsr a t von Nidwal den,
-in Ausführung von Art. 24 des Gesetzes vom 29. April über den Feuerschutz,
-b e sch li e s st:
-I.
+Gebührentarif Brandschutz
 
-ALLGEMEINE BESTIMMUNGEN
+vom 03.12.2018 (Stand 01.01.2019)
 
-§1
+Der Verwaltungsrat der Nidwaldner Sachversicherung (NSV),
 
-Zweck
+gestützt auf Art. 19 des Gesetzes vom 13. Dezember 2017 über den Brandschutz und die Feuerwehr (Brandschutz- und Feuerwehrgesetz, BFG)[^1],
 
-Dieser Tarif bezweckt die Abgeltung der Leistungen des Kaminfegers
-für seine Reinigungsarbeiten.
-§2
+beschliesst:
 
-Geltungsbereich
+###### § 1 Anwendungsbereich
 
-Dieser Tarif ordnet die Entschädigung für die dem Kaminfeger von der
-zuständigen Behörde übertragenen Reinigungsarbeiten, einschliesslich
-der mit dieser Aufgabe verbundenen Meldung von feuerpolizeilichen
-Mängeln.
-§3
+<sup>1</sup> Dieser Gebührentarif regelt die Höhe der Gebühren der NSV für die gebührenpflichtigen Amtshandlungen, Dienstleistungen, Verfügungen und Entscheide beim Vollzug des Brandschutzes.
 
-Reinigungsmethode
+###### § 2 Gebühren im Baubewilligungsverfahren 1. Gebäudekategorien
 
-Der Kaminfeger hat jene Reinigungsmethode anzuwenden, welche
-unter den gegebenen Umständen eine fachgemässe Reinigung gewährleistet.
-1
+<sup>1</sup> Die Gebäude werden in vier Kategorien eingeteilt. Dabei sind die Gebäudegeometrie sowie die Nutzung eines Gebäudes massgebend. Nicht ausdrücklich erwähnte Nutzungen fallen in die typenähnlichste Kategorie.
 
-In besonderen Fällen kann die zuständige Behörde die Reinigungsmethode vorschreiben.
-2
+<sup>2</sup> Es bestehen folgende Gebäudekategorien:
 
-II.
-§4
+- 1. Kategorie 1:
+  -  Kleinbauten gemäss Art. 3 des Planungs- und Baugesetzes (PBG)[^2]
+  -  Einfamilienhäuser
+  -  Nebenbauten: eingeschossige Bauten mit einer Grundfläche von höchstens 150 m², die nicht für den dauernden Aufenthalt von Personen bestimmt sind, keine offenen Feuerstellen aufweisen und in denen keine gefährlichen Stoffe in massgebender Menge gelagert werden, wie Fahrzeugunterstände, Garagen, Gartenhäuser, Kleintierställe und Kleinlager
+  -  Landwirtschaftliche Bauten
+  -  Bauliche oder nutzungsbezogene Änderungen, die zu keiner Erhöhung der Brand- oder Explosionsgefahr führen und die Personensicherheit nicht mindern, wie kleine Umbauten und Fassadensanierungen
+  -  Gebäude geringer Abmessungen
+  -  Einstellhallen bis zu 600 m²
+- 2. Kategorie 2:
+  -  Gebäude geringer Höhe bis höchstens 11 m Gesamthöhe mit Brandschutznachweis
+- 3. Kategorie 3:
+  -  Gebäude mittlerer Höhe bis 30 m Gesamthöhe mit Brandschutznachweis
+  -  Gewerbebetriebe
+  -  Schulen
+  -  Gastronomiebetriebe
+  -  Parkhäuser
+  -  Verkaufsgeschäfte bis zu 2'400 m²
+- 4. Kategorie 4:
+  -  Gebäude über 30 m Gesamthöhe mit Brandschutznachweis
+  -  Beherbergungsbetriebe
+  -  Gewerbe- und Industrieparks
+  -  Einkaufszentren
+  -  Gross- und Spezialprojekte
 
-ENTSCHÄDIGUNG
-Bemessung der Entschädigung
+###### § 3 2. Bemessung
 
-Die Entschädigung für Kaminfegerarbeiten bemisst sich nach Vorgabezeiten und Grundtaxe oder nach effektivem Zeitaufwand und Grundtaxe.
-1
+<sup>1</sup> Für die Bearbeitung von Baugesuchen werden Pauschalgebühren wie folgt erhoben (in Franken):
 
-Stand: 1. Januar 2016
+| Bausumme | Kat. 1 | Kat. 2 | Kat. 3 | Kat. 4 |
+|---|---|---|---|---|
+| 0–0.1 Mio. | 25 | 100 | 200 | 300 |
+| 0.1–1 Mio. | 25 | 300 | 400 | 500 |
+| 1–5 Mio. | 25 | 600 | 800 | 1'000 |
+| 5–10 Mio. | 25 | 1'100 | 1'300 | 1'600 |
+| 10–25 Mio. | 25 | 1'900 | 2'200 | 2'600 |
 
-1
+<sup>2</sup> Die Gebühr für Bauvorhaben mit einer Bausumme von mehr als 25 Mio. Franken bemisst sich nach dem Aufwand.
 
-613.111
+<sup>3</sup> Bei der Änderung bereits bewilligter Projekte wird für den Mehraufwand eine zusätzliche Gebühr nach Aufwand erhoben.
 
-Kaminfegertarif
+###### § 4 3. Abnahmen
 
-Der Stundenansatz wird von der kantonalen Behörde für Meister,
-Gesellen und Lehrlinge festgelegt.
-2
+<sup>1</sup> Die Abnahmekontrolle ist in der Bearbeitungsgebühr gemäss § 3 inbegriffen.
 
-Bei der Rechnungsstellung nach Vorgabezeit ist es unerheblich, ob
-die Arbeit durch den Meister, den Gesellen oder den Lehrling ausgeführt
-wird.
-3
+<sup>2</sup> Nachkontrollen und zusätzliche Abnahmen werden nach Aufwand in Rechnung gestellt.
 
-4
+###### § 5 Gebühren ausserhalb des Baubewilligungsverfahrens
 
-Hinzu kommen allfällige Sonderkosten gemäss § 14.
+<sup>1</sup> Die Bearbeitungsgebühr für Brandschutznachweise ausserhalb des Baubewilligungsverfahrens beträgt für wärmetechnische Anlagen und andere brandschutzrelevante Vorhaben Fr. 50.–.
 
-§5
+###### § 6 Zulassung von Fachpersonen
 
-Tarif nach Vorgabezeit
-1. Grundsatz
+<sup>1</sup> Die Gebühr für die Erteilung der Zulassung als Fachperson zur selbständigen Ausführung der sicherheitstechnischen Wartung wärmetechnischer Anlagen beträgt Fr. 200.–.
 
-Mit der Vorgabezeit werden die objektbezogenen Reinigungskosten
-einschliesslich der Benützung von Geräten, Werkzeugen und Maschinen abgegolten. Die Vorgabezeiten entsprechen einem durchschnittlichen Zeitaufwand bei einem normalen Verschmutzungsgrad.
-1
+<sup>2</sup> Abmahnungen wegen Vorschriftsverstössen und Pflichtverletzungen sowie der Entzug der Zulassung bemessen sich nach Aufwand.
 
-Beratung, Inkasso sowie allfällige Feuerpolizeimeldungen gemäss
-§ 2 sind darin eingeschlossen.
-2
+###### § 7 Besonders aufwändige Geschäfte
 
-§6
+<sup>1</sup> Besteht zwischen einer Pauschalgebühr und dem tatsächlichen Aufwand ein Missverhältnis, ist die Gebühr nach Aufwand festzusetzen.
 
-2. Ausnahme
+###### § 8 Gebühr nach Aufwand
 
-Wird die Vorgabezeit aus Gründen, die in der Anlage liegen, um mehr
-als 20 %, mindestens aber 10 Minuten über- oder unterschritten, so ist
-nach effektivem Zeitaufwand und Grundtaxe abzurechnen (§ 7 und 8).
-§7
+<sup>1</sup> Gebühren für Amtshandlungen, Dienstleistungen, Verfügungen und Entscheide, die im Tarif nicht aufgeführt sind, bemessen sich nach Aufwand.
 
-Tarif nach Aufwand
+<sup>2</sup> Der Ansatz für die Präventionsexperten der NSV beträgt Fr. 95.– je Stunde.
 
-Mit dem Tarif nach effektivem Aufwand werden die Reinigungskosten
-nach Zeitaufwand je Person im Objekt für die Arbeiten an der Feuerungsanlage, einschliesslich Beratung und Inkasso sowie allfällige Feuerpolizeimeldungen gemäss § 2 abgegolten.
-1
+###### § 9 Inkrafttreten
 
-Der Tarif nach Aufwand darf nur für Arbeiten angewendet werden, für
-die keine feste Vorgabezeit vorgesehen ist (§ 5 und 6).
-2
+<sup>1</sup> Dieser Gebührentarif tritt unter Vorbehalt der Genehmigung durch den Regierungsrat[^3] am 1. Januar 2019 in Kraft.
 
-§8
+A 2018, 2133
 
-Grundtaxe
+# Änderungstabelle - Nach Beschluss
 
-Mit der Grundtaxe wird ein Teil jener Kosten abgegolten, welche dem
-einzelnen Reinigungsobjekt nicht direkt zugerechnet werden können
-(Arbeitsweg, Reinigungsanzeige, Arbeitsvorbereitung und Arbeitsanweisungen, Feuerpolizeirapportwesen, Bereitstellen und Versorgen der
-Geräte, Fahrzeuge, Werkzeuge und Maschinen, Abrechnung Arbeitspausen und persönliche Reinigung des Kaminfegers gemäss Gesamtarbeitsvertrag).
-1
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 03.12.2018 | 01.01.2019 | Erlass | Erstfassung | A 2018, 2133 |
 
-2
+# Änderungstabelle - Nach Artikel
 
-613.111
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 03.12.2018 | 01.01.2019 | Erstfassung | A 2018, 2133 |
 
-Kaminfegertarif
-
-Die Grundtaxe darf nur einmal je selbständigen Haushalt verrechnet
-werden. Bei Mehrfamilienhäusern mit Einzelfeuerungen, die im gleichen
-Arbeitsgang gereinigt werden, beträgt die Grundtaxe fünf Minuten je
-Wohnung, mindestens aber 15 Minuten je Haus.
-2
-
-§9
-
-Zusatzarbeiten; Grundsatz
-
-Zusatzarbeiten dürfen nur mit dem Einverständnis von Eigentümer,
-Mieter oder Vertretern ausgeführt werden. Zusatzarbeiten sind freiwillig.
-§ 10
-
-Alkalische Heizkesselreinigung
-
-Die alkalische Heizkesselreinigung, die aus Umweltschutz- und Energiespargründen empfohlen wird, erfolgt nur nach Absprache mit dem
-Anlagebesitzer.
-§ 11
-
-Besondere Fälle
-
-Für Arbeiten ausserhalb des ordentlichen Turnus oder des zugeteilten Gebietes kann die Grundtaxe angemessen erhöht werden.
-1
-
-Bei Reinigungsarbeiten in Siedlungen abseits von mit Motorfahrzeugen befahrbaren Strassen kann die entsprechende Fusswegzeit nach
-Aufwand berechnet werden. Die aufgewendete Zeit ist auf die gereinigten Objekte im Verhältnis aufzuteilen. Dasselbe gilt für allfällige Fahrbewilligungsgebühren und Transportkosten.
-2
-
-§ 12
-
-Unmöglichkeit der Reinigung
-
-Kann die ordentlich angekündigte Reinigung aus Verschulden des Eigentümers oder des Mieters nicht erfolgen, kann die Grundtaxe verrechnet werden.
-§ 13
-
-Überzeit
-
-Für vom Kunden angeforderte Arbeiten ausserhalb der ordentlichen
-Arbeitszeit sind über die tarifmässig berechneten Taxen hinaus folgende
-Zuschläge zu entrichten:
-Überzeit
-(18.00 - 20.00, 06.00 - 07.00 Uhr) + 25 %
-Samstags- und Nachtarbeit (20.00 - 06.00 Uhr)
-+ 50 %
-Sonntagsarbeit
-+ 100 %
-
-Stand: 1. Januar 2016
-
-3
-
-613.111
-§ 14
-
-Kaminfegertarif
-
-Sonderkosten
-
-Gesamtarbeitsvertraglich vereinbarte und von der zuständigen Behörde anerkannte Sonderentschädigungen für spezielle Arbeiten (wie
-Einsteigen in Kessel) dürfen zusätzlich verrechnet werden.
-1
-
-Das für die Reinigung benötigte Verbrauchsmaterial ist im Stundenansatz eingeschlossen. Davon ausgenommen sind die objektbezogenen Kosten für Gas, Schlämmmaterial, Konservierungsmittel und dergleichen.
-2
-
-§ 15
-
-Rechnungsstellung
-
-Der Kaminfeger ist verpflichtet, dem Kunden einen detaillierten Arbeitsrapport auszuhändigen. Dieser enthält den Zeitaufwand, den Rechnungsbetrag und die Grundsätze des Tarifs.
-III.
-
-VOLLZUG
-
-§ 16
-
-Vollzug
-
-Die zuständige Behörde kann für die Anwendung dieses Tarifes Weisungen erteilen.
-§ 17
-
-Rechtspflege
-
-Beanstandungen von Rechnungen, die aufgrund dieses Tarifes gestellt worden sind, können innert 20 Tagen seit der Rechnungsstellung
-dem Amt für Feuerschutz unter Beilage der Rechnung zwecks Überprüfung und Schlichtung von Streitigkeiten eingereicht werden.
-1
-
-2
-
-Die Zuständigkeit des Zivilrichters bleibt vorbehalten.
-
-IV.
-
-SCHLUSSBESTIMMUNG
-
-§ 18
-
-Inkrafttreten
-
-Dieser Tarif samt Anhang tritt auf den 1. Januar 1999 in Kraft. Er ist
-im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
-1
-
-Der Kaminfegertarif vom 12. Dezember 19942 ist aufgehoben.
-___________________
-2
-
-1
-2
-
-4
-
-A 1998, 2267
-A 1994, 2563
+[^1]: NG 613.1
+[^2]: NG 611.1
+[^3]: Vom Regierungsrat genehmigt am 18. Dezember 2018
