@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.432"
 title: "DÉCRET accordant au Conseil d'Etat un crédit de CHF 1'440'000'000.- pour diverses mesures permettant la recapitalisation de la Caisse de pensions de l'Etat de Vaud et fixant le montant annuel disponible pour la prise en charge du coût de la rente-pont AVS"
 lang: "fr"
-version: "2014-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/771f17e3-ccd5-4b9e-850e-bade994d43e9/html"
+version: "2019-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/172.432?id=4808dcda-44fe-4640-a6e6-74db253e3cd4"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24306"
 format: "portal-html"
 ---
@@ -29,9 +29,14 @@ décrète
 
 <sup>2</sup> Ce montant est destiné à neutraliser la réduction du taux technique fixé à 3,25% (au lieu de 4% jusqu'au 31.12.2013) et l'introduction des nouvelles bases techniques VZ 2010, à la recapitalisation de la Caisse, ainsi qu'à créer une réserve de fluctuation de valeurs.
 
-<sup>3</sup> Le Conseil d'Etat détermine, d'entente avec le Conseil d'administration de la Caisse, les échéances de versement du montant prévu à l'alinéa 1. Les montants seront versés d'ici le 31 décembre 2020.
+<sup>3</sup> Le montant prévu à l'alinéa 1 sera versé d'ici au 30 septembre 2019.
 
-<sup>4</sup> Le Conseil d'Etat rémunérera annuellement dès le 1er janvier 2012, au taux de 3,75% le solde du montant non encore versé en vertu de l'alinéa 1.
+<sup>3bis</sup> Le solde au 31 décembre 2018 de CHF 319'050'766.10 sera versé à raison de CHF 90'000'000.- aux 31 janvier, 15 avril et 28 juin 2019 et CHF 49'050'766.10 au 30 septembre 2019.
+
+<sup>4</sup> Le Conseil d'Etat rémunérera annuellement comme suit le solde du montant non encore versé en vertu de l'alinéa 1 :
+
+- 3.75 % du 1er janvier 2012 au 31 décembre 2018 ;
+- 3 % du 1er janvier au 30 septembre 2019.
 
 ###### Art. 2
 
