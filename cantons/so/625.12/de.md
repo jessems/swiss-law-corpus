@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "625.12"
 title: "Fischereiverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/625.12/versions/4215/show_as_json"
+version: "2019-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/625.12/versions/4713/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15374"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Fischereiverordnung
 
 (FiVO)
 
-Vom 25.08.2008 (Stand 01.01.2014)
+Vom 25.08.2008 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -123,7 +123,7 @@ beschliesst:
 
 <sup>2</sup> In Fischmigrationshilfen (Fischpässe, Umgehungsgerinne) ist das Fangen von Fischen und anderen Wassertieren verboten.
 
-<sup>3</sup> Vom 1. November bis 31. März ist die Fischerei in der Aare vom Schützenhaus Feldbrunnen bis zum Stauwehr des Kraftwerkes Flumenthal nur vom Ufer aus erlaubt.
+<sup>3</sup> Vom 1. November bis 30. April ist die Fischerei in der Aare vom Schützenhaus Feldbrunnen bis zum Stauwehr des Kraftwerkes Flumenthal nur vom Ufer aus erlaubt.\*
 
 <sup>4</sup> Der Regierungsrat kann in Naturreservaten die Fischerei einschränken oder verbieten, wenn andere überwiegende Interessen dies rechtfertigen.
 
@@ -327,6 +327,7 @@ GS 103, 63
 | 05.11.2012 | 01.01.2014 | § 4 Abs. 7 | eingefügt | GS 2012, 72 |
 | 05.11.2012 | 01.01.2014 | § 5 Abs. 3 | geändert | GS 2012, 72 |
 | 05.11.2012 | 01.01.2014 | § 16 Abs. 2 | geändert | GS 2012, 72 |
+| 11.12.2017 | 01.01.2019 | § 10 Abs. 3 | geändert | GS 2017, 53 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -338,6 +339,7 @@ GS 103, 63
 | § 4 Abs. 7 | 05.11.2012 | 01.01.2014 | eingefügt | GS 2012, 72 |
 | § 5 Abs. 3 | 05.11.2012 | 01.01.2014 | geändert | GS 2012, 72 |
 | § 10 Abs. 1, d) | 26.10.1009 | 01.02.2010 | eingefügt | - |
+| § 10 Abs. 3 | 11.12.2017 | 01.01.2019 | geändert | GS 2017, 53 |
 | § 12 Abs. 4 | 26.10.1009 | 01.02.2010 | aufgehoben | - |
 | § 16 Abs. 2 | 05.11.2012 | 01.01.2014 | geändert | GS 2012, 72 |
 
