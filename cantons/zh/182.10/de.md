@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.10"
 title: "Kirchenordnung der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2018-10-01"
-source: "https://www.lexfind.ch/tolv/133191/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/133201/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23725"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ Art. 1 Die Römisch-katholische Körperschaft des Kantons Zürich Bestand,
 vereinigt die römisch-katholischen Kantonseinwohnerinnen und -ein- Autonomie
 wohner und ihre Kirchgemeinden in einer selbstständigen Körperschaft des öffentlichen Rechts gemäss Art. 130 Abs. 1 lit. b der Verfassung des Kantons Zürich5.
 
-1. 1. 19 - 103
+1. 4. 19 - 104
 
 1
 
@@ -131,7 +131,7 @@ sitze des Schweizer Bürgerrechtes oder der Niederlassungs- oder Aufenthaltsbewi
 sich unter Vorbehalt der Bestimmungen der Kirchenordnung nach
 dem Gesetz über die politischen Rechte (GPR)6.
 
-1. 1. 19 - 103
+1. 4. 19 - 104
 
 3
 
@@ -221,7 +221,7 @@ Angebrochene Amtsdauern werden nicht mitgezählt.
 und den verbleibenden Restwert je ein Mitglied zu.
 4 Die Wahlen finden nach dem Majorzverfahren statt.
 
-1. 1. 19 - 103
+1. 4. 19 - 104
 
 5
 
@@ -300,24 +300,25 @@ a. Beschlüsse über die Kirchenordnung nach Massgabe von Art. 11
 und 12,
 b. Geschäftsordnung der Synode,
 c. Reglement über die Rekurskommission,
-d. Reglement über den Finanzhaushalt und den Finanzausgleich der
-Körperschaft,
+d.24 Finanzordnung9,
 e. Reglement über Baukostenbeiträge an die Kirchgemeinden,
-f. Reglement über die Entschädigung der Organe,
-g. Anstellungsordnung für die Angestellten der Kirchgemeinden und
-der Körperschaft,
+f.
+Reglement über die Entschädigung der Organe,
+g. Anstellungsordnung für die Angestellten der Kirchgemeinden
+und der Körperschaft,
 h. Reglement über die Neuwahl der Pfarrer und die Wahl der Gemeindeleitungen,
-i. weitere Reglemente von grundlegender Bedeutung.
+i.
+weitere Reglemente von grundlegender Bedeutung.
 3 Folgende allgemeine Verwaltungshandlungen:
-21
-a. Zusammenstellung, Bekanntmachung und Erwahrung von Wahl
+a.21 Zusammenstellung, Bekanntmachung und Erwahrung von Wahl
 und Abstimmungsergebnissen in der Körperschaft sowie Behandlung von Rekursen hinsichtlich der Wahlergebnisse der Mitglieder der Synode,
 b. Aufsicht über den Synodalrat,
 c. Genehmigung des Voranschlages und Abnahme von Jahresrechnung und Jahresbericht,
 d. Festsetzung der Beitragssätze für die finanziellen Leistungen der
 Kirchgemeinden an die Zentralkasse,
 e. Beschlussfassung über Neubildung, Namensänderung, Zusammenschluss und Auflösung von Kirchgemeinden,
-1. 1. 19 - 103
+
+1. 4. 19 - 104
 
 7
 
@@ -413,7 +414,7 @@ tätigen Mitgliedern des Seelsorgekapitels steht ein Vorschlagsrecht
 zuhanden der Synode zu.
 Art. 38 1 Die Mitgliedschaft im Synodalrat ist unvereinbar mit Unvereinbarder Mitgliedschaft in der Synode, in einer Kirchenpflege oder im Vor- keit
 stand eines Zweckverbandes von Kirchgemeinden.
-1. 1. 19 - 103
+1. 4. 19 - 104
 
 9
 
@@ -454,11 +455,13 @@ Geschäften des Kantons, welche die Körperschaft betreffen, unter
 Vorbehalt der Befugnisse der Synode,
 g. Verwaltung des Vermögens der Körperschaft,
 h. Leitung der Verwaltung der Körperschaft,
-i. Anstellung der Generalsekretärin oder des Generalsekretärs,
-j. Wahl von Kommissionen, die nicht von der Synode gewählt werden,
+i.
+Anstellung der Generalsekretärin oder des Generalsekretärs,
+j.
+Wahl von Kommissionen, die nicht von der Synode gewählt werden,
 k. Aufsicht über die Dienststellen der Körperschaft und Erlass einer
 Dienststellenordnung,
-l. Vollzug des Finanzausgleichs gemäss Finanzreglement,
+l.24 Vollzug des Finanzausgleichs gemäss Finanzordnung9,
 m. Entscheide über Streitigkeiten zwischen Kirchgemeinden, Kirchgemeinden und Zweckverbänden oder Letzteren,
 n. Oberaufsicht über die Kirchgemeinden und Zweckverbände,
 o. Entscheide über Rekurse zu personalrechtlichen Anordnungen
@@ -512,7 +515,7 @@ V. Die Rekurskommission
 Art. 4321 1 Die Rekurskommission ist die Judikative der Körper- Bestand
 schaft. Sie ist unabhängig und nur dem Recht verpflichtet.
 
-1. 1. 19 - 103
+1. 4. 19 - 104
 
 11
 
@@ -597,7 +600,7 @@ aufgeführt.
 2 Sie umfassen die auf ihrem Gebiet wohnhaften Mitglieder der
 Körperschaft.
 
-1. 1. 19 - 103
+1. 4. 19 - 104
 
 13
 
@@ -692,7 +695,7 @@ gemeinden
 namentlich für die Organisation von Seelsorgeräumen und für die
 Seelsorge Anderssprachiger.
 
-1. 1. 19 - 103
+1. 4. 19 - 104
 
 15
 
@@ -720,9 +723,9 @@ Art. 64 1 Die Kirchgemeinden entrichten jährlich die festgesetzten Beiträge an
 Beiträge
 des Staates
 
-Art. 65 Die Verwendung von Kostenbeiträgen des Staates an die
+Art. 6524 Die Verwendung von Kostenbeiträgen des Staates an die
 Körperschaft richtet sich nach den gesetzlichen Bestimmungen und
-dem Finanzreglement.
+der Finanzordnung9.
 
 Finanzausgleich
 
@@ -736,8 +739,7 @@ der Kirchgemeinden
 
 Art. 67 1 Zur Ermittlung der Zentralkassenbeiträge und Finanzausgleichsleistungen stellen die Kirchgemeinden der Körperschaft die
 erforderlichen Finanzdaten zur Verfügung.
-2 Erfolgt die Datenübergabe nicht innert der im Finanzreglement
-festgelegten Frist, setzt der Synodalrat den Beitrag fest.
+2 Erfolgt die Datenübergabe nicht innert der in der Finanzordnung9 festgelegten Frist, setzt der Synodalrat den Beitrag fest.24
 
 Baukostenbeiträge
 
@@ -754,10 +756,10 @@ Römisch-katholische Körperschaft – Kirchenordnung
 
 Art. 69 1 An Ausgaben, welche die Finanzkraft einer Kirchge- Sonderbeiträge
 meinde übermässig beanspruchen, können Sonderbeiträge ausgerichtet werden.
-2 Das Finanzreglement regelt die Einzelheiten für die Ausrichtung
-von Beiträgen für Sonderaufwendungen.
-Art. 70 Der Synodalrat kann Beiträge der Kirchgemeinden aus Kürzung
-dem Finanzausgleich oder an den Finanzausgleich gemäss den Bestim- von Finanzausgleichsmungen des Finanzreglements kürzen.
+2 Die Finanzordnung9 regelt die Einzelheiten für die Ausrichtung
+von Beiträgen für Sonderaufwendungen.24
+Art. 7024 Der Synodalrat kann Beiträge der Kirchgemeinden aus Kürzung
+dem Finanzausgleich oder an den Finanzausgleich gemäss den Bestim- von Finanzausgleichsmungen der Finanzordnung9 kürzen.
 beiträgen
 Art. 71 Entscheide des Synodalrates über finanzielle Leistungen Rekurs
 der Körperschaft oder über Finanzausgleichsbeiträge an die Kirchgemeinden oder von Kirchgemeinden an die Körperschaft oder an den
@@ -768,22 +770,36 @@ Art. 72 a16 1 Die Finanzkontrolle des Kantons Zürich prüft die Prüfung der
 Zentralkasse und erstattet darüber dem Synodalrat und der Synode Zentralkasse
 schriftlich Bericht.
 2 Die Synode wählt eine andere Revisionsstelle, wenn die Finanzkontrolle diese Aufgabe nicht übernimmt.
-Art. 73 Das Finanzreglement regelt die Führung der Zentral- Finanzkasse und deren Finanzierung sowie die Ausgestaltung des Finanzaus- reglement
-gleichs zwischen den Kirchgemeinden.
+Art. 7324 1 Die Finanzordnung9 regelt für die Römisch-katholische Finanzordnung
+Körperschaft des Kantons Zürich (Körperschaft)
+a. den Finanzhaushalt und die Rechnungslegung,
+b. die Führung der Zentralkasse,
+c. das Ausgabenrecht.
+2 Ausserdem regelt die Finanzordnung für die Körperschaft und
+die Kirchgemeinden
+a. die Beiträge der Kirchgemeinden an die Zentralkasse und deren
+Verwendung,
+b. die Ausgestaltung des Programms über die Tätigkeiten von gesamtgesellschaftlicher Bedeutung,
+c. die Konkretisierung der negativen Zweckbindung der Steuern der
+juristischen Personen,
+d. den Finanzausgleich zwischen den Kirchgemeinden.
 
-VIII. Übergangs- und Schlussbestimmungen
-Art. 74 1 Die Kirchenordnung tritt nach Annahme durch die Inkrafttreten
-Stimmberechtigten und Genehmigung durch den Regierungsrat2 zusammen mit dem neuen kantonalen Kirchengesetz8 in Kraft3.
-2 Sie ersetzt die Kirchenordnung vom 28. November 1982 mit seitherigen Änderungen.
-
-1. 1. 19 - 103
+1. 4. 19 - 104
 
 17
 
 182.10
-Übergangsbestimmung
 
 Römisch-katholische Körperschaft – Kirchenordnung
+
+VIII. Übergangs- und Schlussbestimmungen
+Inkrafttreten
+
+Art. 74 1 Die Kirchenordnung tritt nach Annahme durch die
+Stimmberechtigten und Genehmigung durch den Regierungsrat2 zusammen mit dem neuen kantonalen Kirchengesetz8 in Kraft3.
+2 Sie ersetzt die Kirchenordnung vom 28. November 1982 mit seitherigen Änderungen.
+
+Übergangsbestimmung
 
 Art. 75 1 Die gewählten Organe bleiben bis zum Ablauf der Amtsdauer nach bisherigem Recht im Amt.
 2 Die Rekurskommission wird vor dem Inkrafttreten der neuen
@@ -812,7 +828,17 @@ Vom Regierungsrat genehmigt am 25. November 2009.
 16 Eingefügt durch B vom 4. Dezember 2014 (OS 70, 261). In Kraft seit 1. November 2015.
 17 Fassung gemäss B vom 5. November 2015 (OS 71, 116). In Kraft seit 1. Juli
 2016.
-18 Fassung gemäss B vom 23. Mai 2016 (OS 71, 455; ABl 2016-06-10). In Kraft
+2
+
+18
+
+Römisch-katholische Körperschaft – Kirchenordnung
+
+182.10
+
+18
+
+Fassung gemäss B vom 23. Mai 2016 (OS 71, 455; ABl 2016-06-10). In Kraft
 seit 26. Oktober 2016.
 19 Fassung gemäss B vom 23. Mai 2016 (OS 71, 457; ABl 2016-06-10). In Kraft
 seit 1. Januar 2017.
@@ -824,13 +850,21 @@ seit 1. Januar 2018.
 seit 1. Januar 2018.
 23 Fassung gemäss B vom 27. August 2018 (OS 73, 434; ABl 2018-09-14). In Kraft
 seit 1. Oktober 2018.
-2
+24 Fassung gemäss B vom 12. April 2018 (OS 73, 427; ABl 2018-06-08). In Kraft
+seit 1. Januar 2019.
+25 Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
+26 Die Gemeinden Oberstammheim, Unterstammheim und Waltalingen wurden
+nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar
+2019 aus der Liste entfernt.
+27 Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss
+mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
+1. 4. 19 - 104
 
-18
-
-Römisch-katholische Körperschaft – Kirchenordnung
+19
 
 182.10
+
+Römisch-katholische Körperschaft – Kirchenordnung
 
 Anhang:
 Verzeichnis der römisch-katholischen Kirchgemeinden
@@ -848,13 +882,12 @@ Affoltern a. A.
 Aeugst a. A., Affoltern a. A., Hedingen,
 Obfelden, Ottenbach
 
-Andelfingen-Feuerthalen11
+Andelfingen-Feuerthalen11, 26
 
 Adlikon, Andelfingen, Benken,
 Dachsen, Feuerthalen, Flurlingen,
-Humlikon, Kleinandelfingen, LaufenUhwiesen, Marthalen, Oberstammheim,
-Ossingen, Trüllikon, Truttikon,
-Unterstammheim, Waltalingen
+Humlikon, Kleinandelfingen, LaufenUhwiesen, Marthalen, Ossingen,
+Stammheim, Trüllikon, Truttikon
 
 Bauma15
 
@@ -894,7 +927,9 @@ Egg, Maur, Mönchaltorf, Oetwil a. S.
 
 Elgg
 
-Elgg, Hagenbuch, Hofstetten
+25
+
+Elgg, Hagenbuch
 
 Geroldswil
 
@@ -919,15 +954,13 @@ Hinwil
 
 Hinwil
 
-Hirzel-Schönenberg-Hütten23 Horgen (Gemeindeteil Hirzel),
-Schönenberg, Hütten
-1. 1. 19 - 103
-
-19
-
-182.10
+Hirzel-Schönenberg-Hütten23, 27 Horgen (Gemeindeteil Hirzel),
+Wädenswil (Gemeindeteile Schönenberg und Hütten)
+20
 
 Römisch-katholische Körperschaft – Kirchenordnung
+
+182.10
 
 Hombrechtikon19
 
@@ -986,8 +1019,8 @@ Fehraltorf, Hittnau, Pfäffikon, Russikon
 Pfungen
 
 Berg a. I., Buch a. I., Dättlikon, Dorf,
-Flaach, Henggart, Neftenbach, Pfungen,
-Volken
+Flaach, Henggart, Neftenbach,
+Pfungen, Volken
 
 Regensdorf
 
@@ -1001,8 +1034,9 @@ Rheinau
 Richterswil
 
 Richterswil
+14
 
-Rickenbach-Seuzach14
+Rickenbach-Seuzach
 
 Altikon, Dägerlen, Dinhard, Ellikon
 a. d. Th., Elsau, Hettlingen, Rickenbach,
@@ -1040,11 +1074,13 @@ Turbenthal
 
 Turbenthal, Wila, Wildberg
 
-20
+1. 4. 19 - 104
 
-Römisch-katholische Körperschaft – Kirchenordnung
+21
 
 182.10
+
+Römisch-katholische Körperschaft – Kirchenordnung
 
 Urdorf
 
@@ -1054,9 +1090,10 @@ Uster
 
 Greifensee, Uster, Volketswil
 
-Wädenswil
+Wädenswil27
 
-Wädenswil
+Wädenswil (ohne Gemeindeteile
+Schönenberg und Hütten)
 
 Wald
 
@@ -1075,7 +1112,9 @@ Winterthur
 
 Winterthur
 
-Zell18
+Zell
+
+18
 
 Illnau-Effretikon (Gemeindeteil
 Kyburg), Schlatt, Weisslingen, Zell
@@ -1144,19 +1183,17 @@ Zürich-Maria Lourdes
 Zürich
 (Hauptteil des Quartiers Seebach)
 
+22
+
+Römisch-katholische Körperschaft – Kirchenordnung
+
 Zürich-St. Anton
+
+182.10
 
 Zürich
 (Quartier Hirslanden sowie
 Hauptteil des Quartiers Hottingen)
-
-1. 1. 19 - 103
-
-21
-
-182.10
-
-Römisch-katholische Körperschaft – Kirchenordnung
 
 Zürich-St. Felix und Regula Zürich
 (äusserer Teil des Quartiers Aussersihl)
@@ -1197,4 +1234,6 @@ Zürich-St. Theresia
 
 Zürich (Friesenbergquartier)
 
-22
+1. 4. 19 - 104
+
+23
