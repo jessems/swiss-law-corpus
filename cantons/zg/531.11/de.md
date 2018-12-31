@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "531.11"
 title: "Verordnung zum Einführungsgesetz betreffend Zivilschutz"
 lang: "de"
-version: "2011-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/531.11/versions/565/show_as_json"
+version: "2019-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/531.11/versions/1866/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20834"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Einführungsgesetz betreffend Zivilschutz
 
-Vom 28. Juni 2011 (Stand 1. August 2011)
+Vom 28. Juni 2011 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -65,18 +65,18 @@ beschliesst:
 
 <sup>1</sup> Das Kommando der Zivilschutzorganisation (ZSO) unter der Leitung einer Kommandantin oder eines Kommandanten im Range eines Oberstleutnants führt die Zivilschutzorganisation.
 
-<sup>2</sup> Die ZSO weist einen Sollbestand von 1100 eingeteilten Schutzdienstpflichtigen aus.
+<sup>2</sup> Die ZSO weist einen Sollbestand von 900 eingeteilten Schutzdienstpflichtigen aus. \*
 
 ###### § 8 Einheiten / Gliederung
 
 <sup>1</sup> Folgende Einheiten bilden die Zivilschutzorganisation:
 
 - a) eine Stabskompanie;
-- b) vier Pionierkompanien;
+- b) \* drei Pionierkompanien;
 - c) zwei Betreuungskompanien;
-- d) eine Care- und Betreuungskompanie;
+- d) \* …
 - e) ein Care Team;
-- f) eine Sanitätskompanie;
+- f) \* …
 - g) eine Sicherheitskompanie;
 - h) ein Betreuungsdetachement;
 - i) die Reserve.
@@ -92,6 +92,10 @@ beschliesst:
 - c) stellt die Führungsunterstützung im Kommando der ZSO sowie für den kantonalen und die gemeindlichen Führungsstäbe sicher;
 - d) führt Transportaufträge aus;
 - e) stellt mit den Anlage- und Materialwarten den Unterhalt und Betrieb der Anlagen und die Wartung des Materials sicher;
+- e1) \* unterstützt das Gesundheitswesen;
+- e2) \* stellt Transporthelferinnen und -helfer für das Gesundheitswesen mit Sanitätspersonal;
+- e3) \* stellt Sanitätspersonal für den Betrieb von Sanitätsstellen, Impf- und Isolationszentren;
+- e4) \* stellt den Sanitätsdienst innerhalb der ZSO sicher;
 - f) bietet weitere Stabsdienste an.
 
 ###### § 10 Pionierkompanie
@@ -105,9 +109,9 @@ beschliesst:
 - e) leistet Instandstellungsarbeiten;
 - f) unterstützt das Veterinärwesen in der Tierseuchenbekämpfung.
 
-###### § 11 Care- und Betreuungskompanie
+###### § 11 Betreuungskompanie \*
 
-<sup>1</sup> Die Care- und Betreuungskompanie
+<sup>1</sup> Die Betreuungskompanie \*
 
 - a) betreut schutzsuchende Personen;
 - b) betreut Einsatzkräfte;
@@ -124,14 +128,7 @@ beschliesst:
 - c) unterstützt andere Kantone bei Notlagen in der psychologischen Nothilfe;
 - d) koordiniert die Überführung in die professionelle psychologische Betreuung.
 
-###### § 13 Sanitätskompanie
-
-<sup>1</sup> Die Sanitätskompanie
-
-- a) unterstützt das Gesundheitswesen;
-- b) stellt Transporthelferinnen und -helfer für das Gesundheitswesen;
-- c) stellt Sanitätspersonal für den Betrieb von Impf- und Isolationszentren;
-- d) stellt den Sanitätsdienst innerhalb der ZSO sicher.
+###### § 13 \* …
 
 ###### § 14 Sicherheitskompanie
 
@@ -181,7 +178,7 @@ beschliesst:
 
 <sup>1</sup> Die Zusatzausbildung gilt für Angehörige des Zivilschutzes, die für spezielle Aufgaben als Spezialistinnen und Spezialisten geschult werden. Die Ausbildung dauert eine Woche.
 
-<sup>2</sup> Die Kantonsärztin oder der Kantonsarzt wirkt bei der Ausbildung der Sanitätskompanie mit.
+<sup>2</sup> Die Kantonsärztin oder der Kantonsarzt wirkt bei der Ausbildung des Sanitätspersonals mit. \*
 
 ###### § 20 Aufgebot zu den Kursen
 
@@ -338,11 +335,11 @@ beschliesst:
 <sup>1</sup> An die Milizkader der ZSO werden jährlich folgende Pauschalen entrichtet:
 
 - a) an Kadermitglieder beim Kommando der ZSO
-  -  Kommandant Stellvertreter/in: Fr. 4 500.–
-  -  Offiziere: Fr. 1 000.–
+  -  Kommandant Stellvertreter/in: Fr. 2 500.–
+  -  Offiziere: Fr. 700.–
 - b) an Führungskräfte der Kompanien
-  -  Kommandant/in: Fr. 1 000.–
-  -  Kommandant/in Stellvertreter/in: Fr. 500.–
+  -  Kommandant/in: Fr. 700.–
+  -  Kommandant/in Stellvertreter/in: Fr. 300.–
 
 <sup>2</sup> Damit sind alle mit der entsprechenden Funktion zusammenhängenden Aufwendungen abgegolten, die nicht durch Sold oder über die Erwerbsersatzordnung gedeckt sind.
 
@@ -364,9 +361,9 @@ beschliesst:
 
 ###### § 34 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Vollziehungsverordnung zu den Vorschriften über den Zivilschutz vom 20. September 1965[^14] wird aufgehoben.
+<sup>1</sup> … \*
 
-<sup>2</sup> Die Verordnung über die Ausrichtung von Pauschalvergütungen an das Milizkader der Zivilschutzorganisation vom 10. September 2002[^15] wird aufgehoben.
+<sup>2</sup> … \*
 
 ###### § 35 Inkrafttreten
 
@@ -379,12 +376,48 @@ GS 31, 155
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 28.06.2011 | 01.08.2011 | Erlass | Erstfassung | GS 31, 155 |
+| 16.01.2018 | 01.01.2019 | § 7 Abs. 2 | geändert | GS 2018/052 |
+| 16.01.2018 | 01.01.2019 | § 8 Abs. 1, b) | geändert | GS 2018/052 |
+| 16.01.2018 | 01.01.2019 | § 8 Abs. 1, d) | aufgehoben | GS 2018/052 |
+| 16.01.2018 | 01.01.2019 | § 8 Abs. 1, f) | aufgehoben | GS 2018/052 |
+| 16.01.2018 | 01.01.2019 | § 9 Abs. 1, e1) | eingefügt | GS 2018/052 |
+| 16.01.2018 | 01.01.2019 | § 9 Abs. 1, e2) | eingefügt | GS 2018/052 |
+| 16.01.2018 | 01.01.2019 | § 9 Abs. 1, e3) | eingefügt | GS 2018/052 |
+| 16.01.2018 | 01.01.2019 | § 9 Abs. 1, e4) | eingefügt | GS 2018/052 |
+| 16.01.2018 | 01.01.2019 | § 11 | Titel geändert | GS 2018/052 |
+| 16.01.2018 | 01.01.2019 | § 11 Abs. 1 | geändert | GS 2018/052 |
+| 16.01.2018 | 01.01.2019 | § 13 | aufgehoben | GS 2018/052 |
+| 16.01.2018 | 01.01.2019 | § 19 Abs. 2 | geändert | GS 2018/052 |
+| 16.01.2018 | 01.01.2019 | § 30 Abs. 1, a), 1. | geändert | GS 2018/052 |
+| 16.01.2018 | 01.01.2019 | § 30 Abs. 1, a), 2. | geändert | GS 2018/052 |
+| 16.01.2018 | 01.01.2019 | § 30 Abs. 1, b), 1. | geändert | GS 2018/052 |
+| 16.01.2018 | 01.01.2019 | § 30 Abs. 1, b), 2. | geändert | GS 2018/052 |
+| 16.01.2018 | 01.01.2019 | § 34 Abs. 1 | aufgehoben | GS 2018/052 |
+| 16.01.2018 | 01.01.2019 | § 34 Abs. 2 | aufgehoben | GS 2018/052 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.06.2011 | 01.08.2011 | Erstfassung | GS 31, 155 |
+| § 7 Abs. 2 | 16.01.2018 | 01.01.2019 | geändert | GS 2018/052 |
+| § 8 Abs. 1, b) | 16.01.2018 | 01.01.2019 | geändert | GS 2018/052 |
+| § 8 Abs. 1, d) | 16.01.2018 | 01.01.2019 | aufgehoben | GS 2018/052 |
+| § 8 Abs. 1, f) | 16.01.2018 | 01.01.2019 | aufgehoben | GS 2018/052 |
+| § 9 Abs. 1, e1) | 16.01.2018 | 01.01.2019 | eingefügt | GS 2018/052 |
+| § 9 Abs. 1, e2) | 16.01.2018 | 01.01.2019 | eingefügt | GS 2018/052 |
+| § 9 Abs. 1, e3) | 16.01.2018 | 01.01.2019 | eingefügt | GS 2018/052 |
+| § 9 Abs. 1, e4) | 16.01.2018 | 01.01.2019 | eingefügt | GS 2018/052 |
+| § 11 | 16.01.2018 | 01.01.2019 | Titel geändert | GS 2018/052 |
+| § 11 Abs. 1 | 16.01.2018 | 01.01.2019 | geändert | GS 2018/052 |
+| § 13 | 16.01.2018 | 01.01.2019 | aufgehoben | GS 2018/052 |
+| § 19 Abs. 2 | 16.01.2018 | 01.01.2019 | geändert | GS 2018/052 |
+| § 30 Abs. 1, a), 1. | 16.01.2018 | 01.01.2019 | geändert | GS 2018/052 |
+| § 30 Abs. 1, a), 2. | 16.01.2018 | 01.01.2019 | geändert | GS 2018/052 |
+| § 30 Abs. 1, b), 1. | 16.01.2018 | 01.01.2019 | geändert | GS 2018/052 |
+| § 30 Abs. 1, b), 2. | 16.01.2018 | 01.01.2019 | geändert | GS 2018/052 |
+| § 34 Abs. 1 | 16.01.2018 | 01.01.2019 | aufgehoben | GS 2018/052 |
+| § 34 Abs. 2 | 16.01.2018 | 01.01.2019 | aufgehoben | GS 2018/052 |
 
 [^1]: SR 520.1
 [^2]: BGS 531.1
@@ -399,5 +432,3 @@ GS 31, 155
 [^11]: SR 211.432.2
 [^12]: SR 431.841
 [^13]: Die Änderung ist im entsprechenden Erlass publiziert.
-[^14]: GS 19, 79
-[^15]: GS 27, 509
