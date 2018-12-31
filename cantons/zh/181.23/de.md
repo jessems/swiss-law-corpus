@@ -3,223 +3,174 @@ jurisdiction: "ZH"
 number: "181.23"
 title: "Geschäftsordnung der Rekurskommission der Evangelisch-reformierten Landeskirche des Kantons Zürich"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/133552/de"
+version: "2019-01-01"
+source: "https://zh.odat.ch/cc/181.23-103.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23813"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Rekurskommission der Evangelisch-reformierten Landeskirche
+Geschäftsordnung der Rekurskommission der Evangelisch-reformierten Landeskirche des Kantons Zürich
 
-181.23
+(vom 18. Januar 2011)[^1]
 
-Geschäftsordnung
-der Rekurskommission der Evangelisch-reformierten
-Landeskirche des Kantons Zürich
-(vom 18. Januar 2011)1
-Die Rekurskommission der Evangelisch-reformierten Landeskirche des
-Kantons Zürich (Rekurskommission),
-gestützt auf Art. 226 Abs. 3 der Kirchenordnung der Evangelisch-reformierten Landeskirche des Kantons Zürich vom 17. März 20094,
+Die Rekurskommission der Evangelisch-reformierten Landeskirche des Kantons Zürich (Rekurskommission),
+
+gestützt auf Art. 226 Abs. 3 der Kirchenordnung der Evangelisch-reformierten Landeskirche des Kantons Zürich vom 17. März 2009[^2],
+
 gibt sich folgende Geschäftsordnung:
 
-1. Abschnitt: Organisation
-a.
-b.
-c.
-d.
-e.
+# 1. Abschnitt: Organisation
 
-§ 1. Die Rekurskommission setzt sich zusammen aus:
-dem Plenum,
-der Geschäftsleitung,
-der Präsidentin oder dem Präsidenten,
-der Vizepräsidentin oder dem Vizepräsidenten,
-zwei Abteilungen.
+###### § 1 Organe
 
-Organe
+Die Rekurskommission setzt sich zusammen aus:
 
-§ 2. 1 Die Rekurskommission konstituiert sich in der ersten Sitzung Konstituierung
-ihres Plenums spätestens bis zum 1. September des Wahljahres für eine
-Amtsdauer von vier Jahren.
-2 Das Plenum wählt die Präsidentin oder den Präsidenten, die Vizepräsidentin oder den Vizepräsidenten und die Sekretärin oder den
-Sekretär.
-3 Diese drei Personen bilden die Geschäftsleitung.
-4 Als Spruchkörper im Sinne von Art. 226 Abs. 2 der Kirchenordnung werden zwei Abteilungen zu drei Mitgliedern gebildet, die unter
-der Leitung der Präsidentin oder des Präsidenten bzw. der Vizepräsidentin oder des Vizepräsidenten stehen.
-§ 3. 1 Das Plenum ist beschlussfähig, wenn die Mehrheit der Kom- Plenum
-missionsmitglieder anwesend ist. Es besteht Stimmzwang. Bei Stimmengleichheit zählt die Stimme der oder des Vorsitzenden doppelt.
+- a. dem Plenum,
+- b. der Geschäftsleitung,
+- c. der Präsidentin oder dem Präsidenten,
+- d. der Vizepräsidentin oder dem Vizepräsidenten,
+- e. zwei Abteilungen.
 
-1. 7. 11 - 73
+###### § 2 Konstituierung
 
-1
+<sup>1</sup> Die Rekurskommission konstituiert sich in der ersten Sitzung ihres Plenums spätestens bis zum 1. September des Wahljahres für eine Amtsdauer von vier Jahren.
 
-181.23
+<sup>2</sup> Das Plenum wählt die Präsidentin oder den Präsidenten, die Vizepräsidentin oder den Vizepräsidenten und die Sekretärin oder den Sekretär.
 
-Rekurskommission der Evangelisch-reformierten Landeskirche
+<sup>3</sup> Diese drei Personen bilden die Geschäftsleitung.
 
-2 Das Plenum entscheidet über Ausstandsbegehren gemäss § 15
-Abs. 3.
-3 Das Plenum trägt subsidiär die Verantwortung für den ordnungsgemässen Betrieb der Rekurskommission.
+<sup>4</sup> Als Spruchkörper im Sinne von Art. 226 Abs. 2 der Kirchenordnung werden zwei Abteilungen zu drei Mitgliedern gebildet, die unter der Leitung der Präsidentin oder des Präsidenten bzw. der Vizepräsidentin oder des Vizepräsidenten stehen.
 
-Geschäftsleitung
+###### § 3 Plenum
 
-Präsident/
-Vizepräsident
+<sup>1</sup> Das Plenum ist beschlussfähig, wenn die Mehrheit der Kommissionsmitglieder anwesend ist. Es besteht Stimmzwang. Bei Stimmengleichheit zählt die Stimme der oder des Vorsitzenden doppelt.
 
-Abteilungen
+<sup>2</sup> Das Plenum entscheidet über Ausstandsbegehren gemäss § 15 Abs. 3.
 
-§ 4. Die Geschäftsleitung
-a. besorgt die Justizverwaltung, soweit sie nicht einem anderen Organ
-der Rekurskommission vorbehalten ist,
-b. überwacht den Geschäftsgang,
-c. genehmigt den Jahresbericht vor dessen Kenntnisgabe an die Kommissionsmitglieder und an das Sekretariat des Kirchenrates zuhanden der Kirchensynode (Art. 228 Abs. 4 der Kirchenordnung),
-d. beschliesst über die Eröffnung eines Rekursverfahrens nach §§ 8 f.
-§ 5. 1 Die Präsidentin oder der Präsident
-vertritt die Rekurskommission nach aussen,
-legt der Geschäftsleitung den Jahresbericht vor,
-beruft das Plenum ein,
-leitet eine Eingabe, für deren Behandlung die Rekurskommission
-offensichtlich nicht zuständig ist, an die zuständige Stelle weiter,
-e. trifft, möglichst nach Rücksprache mit der Geschäftsleitung, dringliche Anordnungen prozessleitender und administrativer Art, insbesondere die Rückweisung einer mangelhaften Eingabe zur Verbesserung oder dringliche vorsorgliche Massnahmen,
-f. entscheidet über Ausstandsbegehren, soweit dafür nicht das Plenum
-zuständig ist,
-g. teilt ein Kommissionsmitglied vorübergehend der Geschäftsleitung
-oder derjenigen Abteilung zu, der es nicht angehört, wenn dafür
-ein dringender Bedarf besteht, insbesondere bei einer längeren
-Absenz.
-2 Präsident/in und Vizepräsident/in vertreten sich im Verhinderungsfall gegenseitig.
-a.
-b.
-c.
-d.
+<sup>3</sup> Das Plenum trägt subsidiär die Verantwortung für den ordnungsgemässen Betrieb der Rekurskommission.
 
-§ 6. 1 Die 1. und 2. Abteilung der Rekurskommission erledigen
-die ihnen zugewiesenen Streitigkeiten in Dreierbesetzung.
-2 Die Spruchkörper wirken grundsätzlich entsprechend der Konstituierung nach § 2 Abs. 5. Über begründete, fallweise Änderungen des
-Spruchkörpers entscheidet die Geschäftsleitung.
-3 Die oder der Vorsitzende der Abteilung leitet das Verfahren.
+###### § 4 Geschäftsleitung
 
-2
+Die Geschäftsleitung
 
-Rekurskommission der Evangelisch-reformierten Landeskirche
+- a. besorgt die Justizverwaltung, soweit sie nicht einem anderen Organ der Rekurskommission vorbehalten ist,
+- b. überwacht den Geschäftsgang,
+- c. genehmigt den Jahresbericht vor dessen Kenntnisgabe an die Kommissionsmitglieder und an das Sekretariat des Kirchenrates zuhanden der Kirchensynode (Art. 228 Abs. 4 der Kirchenordnung),
+- d. beschliesst über die Eröffnung eines Rekursverfahrens nach §§ 8f.
 
-181.23
+###### § 5 Präsident/ Vizepräsident
 
-§ 7. 1 Die Sekretärin oder der Sekretär
-Sekretariat
-a. besorgt die Sekretariatsangelegenheiten der Organe der Rekurskommission, soweit damit nicht eine andere Person beauftragt wird,
-b. führt das Register, das Protokoll, die Aktenanlage und das Archiv,
-c. bereitet die Geschäfte vor, redigiert die Verfügungen, Beschlüsse
-und Entscheide und fertigt sie aus,
-d. wirkt beratend mit und hat Antragsrecht, wenn sie/er nicht gleichzeitig in der Eigenschaft als Mitglied der Rekurskommission tätig
-ist,
-e. wird im Verhinderungsfall durch ein Kommissionsmitglied oder
-aus besonderen Gründen durch eine externe Fachperson vertreten,
-die von der Präsidentin oder dem Präsidenten bezeichnet werden.
-2 Die Sekretariatsfunktion in den Abteilungen wird ausgeübt
-a. durch die Sekretärin oder den Sekretär, soweit sie/er der betreffenden Abteilung als gewähltes Mitglied der Rekurskommission angehört,
-b. durch die Sekretärin oder den Sekretär, sofern sie/er derjenigen
-Abteilung, der sie/er nicht als Kommissionsmitglied angehört, als
-vierte Person mit Sekretariatsfunktion zugeteilt wird,
-c. durch ein ordentliches Mitglied, wenn Abs. 2 lit. a oder b nicht angewendet werden.
+<sup>1</sup> Die Präsidentin oder der Präsident
 
-2. Abschnitt: Verfahren
-§ 8. Ist ein Rekursverfahren eröffnet, entscheidet die Geschäfts- Eintreten
-leitung über das vorläufige Eintreten oder das definitive Nichteintreten.
-§ 9. 1 Nach der Vorprüfung gemäss § 5 Abs. 1 lit. d und e und Geschäftsnach dem Beschluss auf vorläufiges Eintreten weist die Geschäftslei- zuteilung
-tung eine Streitsache abwechslungsweise der 1. oder 2. Abteilung der
-Rekurskommission zur Erledigung zu. Massgeblich ist das Datum des
-Rekurseinganges.
-2 In begründeten Fällen kann ausnahmsweise von diesem Zuteilungsturnus abgewichen werden.
-§ 10. 1 Die/der Abteilungsvorsitzende bestimmt für jede Streitsache Verfahrensdie Referentin oder den Referenten und die mit der Sekretariatsfunk- leitung
-tion betraute Person, Letzteres nach Rücksprache mit der Geschäftsleitung.
+- a. vertritt die Rekurskommission nach aussen,
+- b. legt der Geschäftsleitung den Jahresbericht vor,
+- c. beruft das Plenum ein,
+- d. leitet eine Eingabe, für deren Behandlung die Rekurskommission offensichtlich nicht zuständig ist, an die zuständige Stelle weiter,
+- e. trifft, möglichst nach Rücksprache mit der Geschäftsleitung, dringliche Anordnungen prozessleitender und administrativer Art, insbesondere die Rückweisung einer mangelhaften Eingabe zur Verbesserung oder dringliche vorsorgliche Massnahmen,
+- f. entscheidet über Ausstandsbegehren, soweit dafür nicht das Plenum zuständig ist,
+- g. teilt ein Kommissionsmitglied vorübergehend der Geschäftsleitung oder derjenigen Abteilung zu, der es nicht angehört, wenn dafür ein dringender Bedarf besteht, insbesondere bei einer längeren Absenz.
 
-1. 7. 11 - 73
+<sup>2</sup> Präsident/in und Vizepräsident/in vertreten sich im Verhinderungsfall gegenseitig.
 
-3
+###### § 6 Abteilungen
 
-181.23
+<sup>1</sup> Die 1. und 2. Abteilung der Rekurskommission erledigen die ihnen zugewiesenen Streitigkeiten in Dreierbesetzung.
 
-Rekurskommission der Evangelisch-reformierten Landeskirche
+<sup>2</sup> Die Spruchkörper wirken grundsätzlich entsprechend der Konstituierung nach § 2 Abs. 5. Über begründete, fallweise Änderungen des Spruchkörpers entscheidet die Geschäftsleitung.
 
-2 Die/der Abteilungsvorsitzende leitet das Verfahren, insbesondere
-das Einholen von Vernehmlassungen, das Ansetzen von Beweiserhebungen und Parteiverhandlungen.
-3 Soweit ein Geschäft nicht zuvor wegen offensichtlicher Unzuständigkeit an die zuständige Stelle weitergeleitet oder durch einen Nichteintretensentscheid erledigt wurde, ist die/der Abteilungsvorsitzende
-zuständig für die Erledigung eines Rekurses zufolge offensichtlicher
-Unzuständigkeit, Rückzugs oder Gegenstandslosigkeit aus anderen
-Gründen.
+<sup>3</sup> Die oder der Vorsitzende der Abteilung leitet das Verfahren.
 
-Entscheidfindung
+###### § 7 Sekretariat
 
-§ 11. 1 Die Referentin oder der Referent stellt ihren/seinen Antrag betreffend Erledigung des Streitfalles schriftlich und in der Regel
-mit Begründung.
-2 Von anderen Kommissionsmitgliedern kann ein Mitbericht oder
-von externen Personen ein Fachbericht eingeholt werden. Aus besonderen Gründen können Fachpersonen mit beratender Stimme an einzelnen Sitzungen teilnehmen.
-3 Die Abteilung erlässt den Entscheid nach mündlicher Beratung.
-4 Einfache Streitfälle, die von allen Mitgliedern der Abteilung gleich
-beurteilt werden, können ausnahmsweise auf dem Zirkularweg entschieden werden.
+<sup>1</sup> Die Sekretärin oder der Sekretär
 
-Entscheidbegründung
-und Redaktion
+- a. besorgt die Sekretariatsangelegenheiten der Organe der Rekurskommission, soweit damit nicht eine andere Person beauftragt wird,
+- b. führt das Register, das Protokoll, die Aktenanlage und das Archiv,
+- c. bereitet die Geschäfte vor, redigiert die Verfügungen, Beschlüsse und Entscheide und fertigt sie aus,
+- d. wirkt beratend mit und hat Antragsrecht, wenn sie/er nicht gleichzeitig in der Eigenschaft als Mitglied der Rekurskommission tätig ist,
+- e. wird im Verhinderungsfall durch ein Kommissionsmitglied oder aus besonderen Gründen durch eine externe Fachperson vertreten, die von der Präsidentin oder dem Präsidenten bezeichnet werden.
 
-§ 12. 1 Die Verfügungen und Entscheide werden durch die Person
-mit Sekretariatsfunktion aufgrund des Referates, der Instruktion und
-der mündlichen Verhandlung redigiert und ausgefertigt.
-2 Deren Unterzeichnung erfolgt mit Doppelunterschrift der/des
-Vorsitzenden und der die Redaktion vornehmenden Person.
-3 Für verfahrensleitende Verfügungen genügt die Einzelunterschrift
-der vorsitzenden Person oder des Sekretärs oder der Sekretärin.
+<sup>2</sup> Die Sekretariatsfunktion in den Abteilungen wird ausgeübt
 
-Protokoll und
-Akten
+- a. durch die Sekretärin oder den Sekretär, soweit sie/er der betreffenden Abteilung als gewähltes Mitglied der Rekurskommission angehört,
+- b. durch die Sekretärin oder den Sekretär, sofern sie/er derjenigen Abteilung, der sie/er nicht als Kommissionsmitglied angehört, als vierte Person mit Sekretariatsfunktion zugeteilt wird,
+- c. durch ein ordentliches Mitglied, wenn Abs. 2 lit. a oder b nicht angewendet werden.
 
-§ 13. Die Sekretärin oder der Sekretär sorgt dafür, dass für jedes
-Verfahren die Akten angelegt und ein Protokoll geführt werden.
+# 2. Abschnitt: Verfahren
 
-Öffentlichkeit
+###### § 8 Eintreten
 
-§ 14. 1 Die Verhandlungen und Entscheideröffnungen der Rekurskommission sind öffentlich. Die Beratungen finden jedoch unter Ausschluss der Parteien und der Öffentlichkeit statt.
-2 Die Öffentlichkeit kann in begründeten Fällen ausgeschlossen
-werden, insbesondere wo dies zur Wahrung wichtiger öffentlicher oder
-schutzwürdiger privater Interessen geboten ist.
-3 Öffentliche Sitzungen der Rekurskommission werden mindestens
-sieben Tage im Voraus unter Angabe von Ort, Datum und Zeit am Sitz
-der Kirchenratskanzlei bekannt gegeben.
+Ist ein Rekursverfahren eröffnet, entscheidet die Geschäftsleitung über das vorläufige Eintreten oder das definitive Nichteintreten.
 
-4
+###### § 9 Geschäftszuteilung
 
-Rekurskommission der Evangelisch-reformierten Landeskirche
+<sup>1</sup> Nach der Vorprüfung gemäss § 5 Abs. 1 lit. d und e und nach dem Beschluss auf vorläufiges Eintreten weist die Geschäftsleitung eine Streitsache abwechslungsweise der 1. oder 2. Abteilung der Rekurskommission zur Erledigung zu. Massgeblich ist das Datum des Rekurseinganges.
 
-181.23
+<sup>2</sup> In begründeten Fällen kann ausnahmsweise von diesem Zuteilungsturnus abgewichen werden.
 
-4 Geeignete Entscheide der Rekurskommission werden anonymisiert auf der Internetseite der Evangelisch-reformierten Landeskirche
-veröffentlicht.
+###### § 10 Verfahrensleitung
 
-§ 15. 1 Der Ausstand der Kommissionsmitglieder und der an einer Ausstand
-Anordnung mitwirkenden Personen richtet sich nach § 5 a des Verwaltungsrechtspflegegesetzes2. Überdies treten sie in Angelegenheiten der
-eigenen Kirchgemeinde in den Ausstand.
-2 Über Ausstandsbegehren entscheidet die Präsidentin oder der
-Präsident.
-3 Über streitige Ausstandsbegehren und solche gegen mehrere an
-der Entscheidfindung beteiligte Personen entscheidet das Plenum.
-§ 16. 1 Die Kostenerhebung richtet sich nach §§ 13–16 und § 65 a Kosten
-des Verwaltungsrechtspflegegesetzes2 sowie nach der Gebührenverordnung des Verwaltungsgerichts3.
-2 Die Rechnungsstellung und Zahlungskontrolle erfolgen durch die
-Kanzlei des Kirchenrates.
+<sup>1</sup> Die/der Abteilungsvorsitzende bestimmt für jede Streitsache die Referentin oder den Referenten und die mit der Sekretariatsfunktion betraute Person, Letzteres nach Rücksprache mit der Geschäftsleitung.
 
-3. Abschnitt: Schlussbestimmung
-§ 17. Diese Geschäftsordnung tritt am 1. Juli 2011 in Kraft.
+<sup>2</sup> Die/der Abteilungsvorsitzende leitet das Verfahren, insbesondere das Einholen von Vernehmlassungen, das Ansetzen von Beweiserhebungen und Parteiverhandlungen.
 
-Inkrafttreten
+<sup>3</sup> Soweit ein Geschäft nicht zuvor wegen offensichtlicher Unzuständigkeit an die zuständige Stelle weitergeleitet oder durch einen Nichteintretensentscheid erledigt wurde, ist die/der Abteilungsvorsitzende zuständig für die Erledigung eines Rekurses zufolge offensichtlicher Unzuständigkeit, Rückzugs oder Gegenstandslosigkeit aus anderen Gründen.
 
-1
+###### § 11 Entscheidfindung
 
-OS 66, 334; Begründung siehe ABl 2011, 660.
-LS 175.2.
-3 LS 175.252.
-4 LS 181.10.
-2
+<sup>1</sup> Die Referentin oder der Referent stellt ihren/seinen Antrag betreffend Erledigung des Streitfalles schriftlich und in der Regel mit Begründung.
 
-1. 7. 11 - 73
+<sup>2</sup> Von anderen Kommissionsmitgliedern kann ein Mitbericht oder von externen Personen ein Fachbericht eingeholt werden. Aus besonderen Gründen können Fachpersonen mit beratender Stimme an einzelnen Sitzungen teilnehmen.
 
-5
+<sup>3</sup> Die Abteilung erlässt den Entscheid nach mündlicher Beratung.
+
+<sup>4</sup> Einfache Streitfälle, die von allen Mitgliedern der Abteilung gleich beurteilt werden, können ausnahmsweise auf dem Zirkularweg entschieden werden.
+
+###### § 12 Entscheidbegründung und Redaktion
+
+<sup>1</sup> Die Verfügungen und Entscheide werden durch die Person mit Sekretariatsfunktion aufgrund des Referates, der Instruktion und der mündlichen Verhandlung redigiert und ausgefertigt.
+
+<sup>2</sup> Deren Unterzeichnung erfolgt mit Doppelunterschrift der/des Vorsitzenden und der die Redaktion vornehmenden Person.
+
+<sup>3</sup> Für verfahrensleitende Verfügungen genügt die Einzelunterschrift der vorsitzenden Person oder des Sekretärs oder der Sekretärin.
+
+###### § 13 Protokoll und Akten
+
+Die Sekretärin oder der Sekretär sorgt dafür, dass für jedes Verfahren die Akten angelegt und ein Protokoll geführt werden.
+
+###### § 14 Öffentlichkeit
+
+<sup>1</sup> Die Verhandlungen und Entscheideröffnungen der Rekurskommission sind öffentlich. Die Beratungen finden jedoch unter Ausschluss der Parteien und der Öffentlichkeit statt.
+
+<sup>2</sup> Die Öffentlichkeit kann in begründeten Fällen ausgeschlossen werden, insbesondere wo dies zur Wahrung wichtiger öffentlicher oder schutzwürdiger privater Interessen geboten ist.
+
+<sup>3</sup> Öffentliche Sitzungen der Rekurskommission werden mindestens sieben Tage im Voraus unter Angabe von Ort, Datum und Zeit am Sitz der Kirchenratskanzlei bekannt gegeben.
+
+<sup>4</sup> Geeignete Entscheide der Rekurskommission werden anonymisiert auf der Internetseite der Evangelisch-reformierten Landeskirche veröffentlicht.
+
+###### § 15 Ausstand
+
+<sup>1</sup> Der Ausstand der Kommissionsmitglieder und der an einer Anordnung mitwirkenden Personen richtet sich nach § 5 a des Verwaltungsrechtspflegegesetzes[^3].[^4]
+
+<sup>2</sup> Über Ausstandsbegehren entscheidet die Präsidentin oder der Präsident.
+
+<sup>3</sup> Über streitige Ausstandsbegehren und solche gegen mehrere an der Entscheidfindung beteiligte Personen entscheidet das Plenum.
+
+###### § 16 Kosten
+
+<sup>1</sup> Die Kostenerhebung richtet sich nach §§ 13–16 und § 65 a des Verwaltungsrechtspflegegesetzes[^3] sowie nach der Gebührenverordnung des Verwaltungsgerichts[^5].
+
+<sup>2</sup> Die Rechnungsstellung und Zahlungskontrolle erfolgen durch die Kanzlei des Kirchenrates.
+
+# 3. Abschnitt: Schlussbestimmung
+
+###### § 17 Inkrafttreten
+
+Diese Geschäftsordnung tritt am 1. Juli 2011 in Kraft.
+
+[^1]: OS 66, 334; Begründung siehe ABl 2011, 660.
+[^2]: LS 181.10.
+[^3]: LS 175.2.
+[^4]: Fassung gemäss B vom 29. Oktober 2018 (OS 73, 556; ABl 2018-11-09). In Kraft seit 1. Januar 2019.
+[^5]: LS 175.252.
