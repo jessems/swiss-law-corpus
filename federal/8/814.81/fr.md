@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordonnance du 18 mai 2005 sur la réduction des risques liés à l'utilisation de substances, de préparations et d'objets particulièrement dangereux (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)"
 short: "ORRChim"
 lang: "fr"
-version: "2018-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20181201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20181201-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ particulièrement dangereux
 
 (Ordonnance sur la réduction des risques liés aux produits chimiques,
 ORRChim)
-du 18 mai 2005 (Etat le 1er décembre 2018)
+du 18 mai 2005 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 4, 19, 22, al. 2, 24, 38, 39, al. 2, 44, al. 2, 45, al. 2 et 5, et 46, al. 1,
@@ -2753,7 +2753,7 @@ le numéro de l’autorisation d’exportation;
 2 Sur demande du bureau de douane, la personne assujettie à l’obligation de déclarer
 
 doit produire une copie de l’autorisation d’exportation selon la présente annexe.
-3 Lors de sortie d’un entrepôt douanier ouvert, d’un entrepôt de marchandises de
+3 Lors de la sortie d’un entrepôt douanier ouvert, d’un entrepôt de marchandises de
 
 grande consommation ou d’un dépôt franc sous douane, l’entreposeur ou l’entrepositaire est tenu de reporter le numéro de l’autorisation d’exportation dans un
 inventaire.
@@ -6751,17 +6751,21 @@ détaillées au ch. 2.2 sont satisfaites.
 
 2.2
 Exigences concernant la qualité
-2.2.1 Engrais organiques, engrais de recyclage et engrais de ferme
-1 La teneur en polluants des engrais organiques, des engrais de recyclage et des
+2.2.1 Engrais organiques, engrais de recyclage, à l’exception
+des engrais de recyclage minéraux, et engrais de ferme
+1 La
 
-engrais de ferme ne doit pas dépasser les valeurs limites suivantes:
+teneur en polluants des engrais organiques, des engrais de recyclage, à
+l’exception des engrais de recyclage minéraux, et des engrais de ferme ne doit pas
+dépasser les valeurs limites suivantes:
 
 122
 
 Mise à jour selon l’annexe de l’O du 14 nov. 2007 (RO 2007 6295), le ch. 1 de l’annexe 9
 à l’O du 23 oct. 2013 sur les paiements directs (RO 2013 4145), le ch. 2 de l’annexe à
-l’O du 4 nov. 2015 (RO 2015 4791) et le ch. 11 de l’annexe 6 de l’O du 4 déc. 2015 sur
-les déchets, en vigueur depuis le 1er janv. 2016 (RO 2015 5699).
+l’O du 4 nov. 2015 (RO 2015 4791), le ch. 11 de l’annexe 6 de l’O du 4 déc. 2015 sur les
+déchets (RO 2015 5699) et le ch. 2 de l’annexe à l’O du 31 oct. 2018, en vigueur depuis
+le 1er janv. 2019 (RO 2018 4205).
 123 RS 916.171
 
 96
@@ -6878,6 +6882,87 @@ La teneur en polluants des engrais organo-minéraux ne doit pas dépasser les va
 limites fixées au ch. 2.2.1; cependant, avec une part en phosphore de plus de 5 %, la
 valeur limite du cadmium fixée au ch. 2.2.2 doit être appliquée.
 
+2.2.4 Engrais de recyclage minéraux
+1 La teneur en polluants inorganiques des engrais minéraux de recyclage contenant
+
+du phosphore récupéré ne doit pas dépasser les valeurs limites suivantes:
+Polluant
+
+Plomb (Pb)
+
+Valeur limite en grammes par tonne de phosphore (P)
+
+500
+
+Cadmium (Cd)
+
+25
+
+Cuivre (Cu)
+
+3 000
+
+Nickel (Ni)
+
+500
+
+Mercure (Hg)
+
+2
+
+Zinc (Zn)
+
+10 000
+
+Arsenic (As)
+
+100
+
+Chrome (Cr)
+
+1 000
+
+2 La teneur en polluants organiques des engrais minéraux de recyclage contenant du
+
+phosphore récupéré ne doit pas dépasser les valeurs limites suivantes:
+Polluant
+
+Valeur limite
+
+Hydrocarbures aromatiques polycycliques (HAP)
+
+25 grammes par tonne de phosphore (P)1
+
+Biphényles polychlorés (PCB)
+
+0,5 gramme par tonne de phosphore (P)2
+
+98
+
+O sur la réduction des risques liés aux produits chimiques
+
+Dioxines (PCDD) et furanes (PCDF)
+1
+
+2
+3
+
+814.81
+
+120 nanogrammes I-TEQ par kilogramme
+de phosphore (P)3
+
+Somme des 16 composés de HAP ci-après (liste des «priority pollutants» de l’EPA):
+naphthalène, acénaphthylène, acénaphtène, fluorène, phénantrène, anthracène, fluoranthène,
+pyrène, benzo(a)anthracène, chrysène, benzo(b)fluoranthène, benzo(k)fluoranthène, benzo(a)pyrène, indéno(1,2,3-c,d)pyrène, dibenzo(a,h)anthracène et benzo(g,h,i)pérylène
+Somme des 7 congénères selon la liste de l’IRMM (Institute for Reference Materials and
+Measurements), UICPA nos 28, 52, 101, 118, 138, 153 et 180
+I-TEQ = équivalents de toxicité internationaux
+
+3 Les engrais de recyclage minéraux contenant de l’azote ou de la potasse récupérés
+
+ne doivent pas dépasser les valeurs limites figurant au ch. 2.2.1.
+
 3
 3.1
 
@@ -6917,16 +7002,16 @@ Restrictions
 
 où les plantes peuvent absorber l’azote. Si les conditions particulières de la production végétale nécessitent une fumure en dehors de ces périodes, l’épandage de ces
 engrais n’est autorisé que s’ils ne risquent pas de porter atteinte à la qualité des eaux.
-98
-
-O sur la réduction des risques liés aux produits chimiques
-
-814.81
-
 2 L’épandage d’engrais liquides n’est autorisé que si le sol est apte à les absorber. Ils
 
 ne doivent surtout pas être épandus lorsque le sol est saturé d’eau, gelé, couvert de
 neige ou desséché.
+
+99
+
+814.81
+
+Protection de l’équilibre écologique
 
 3.2.2 Compost et digestats
 1 L’épandage autorisé en trois ans est de 25 t au plus par hectare pour le compost et
@@ -6956,8 +7041,6 @@ Interdictions et exceptions
 3.3.1 Interdictions
 1 Il est interdit d’épandre des engrais:
 
-124
-
 a.
 
 dans des régions classées réserves naturelles en vertu de la législation fédérale ou cantonale, à moins que les prescriptions ou les conventions déterminantes en disposent autrement;
@@ -6977,20 +7060,24 @@ dans les eaux superficielles et sur une bande de 3 m de large le long de
 celles-ci, sachant que la bande concernant les cours d’eau pour lesquels un
 espace réservé au cours d’eau au sens de l’art. 41a OEaux124 a été fixé ou
 pour lesquels un espace réservé au cours d’eau n’a expressément pas été
-
-RS 814.201
-
-99
-
-814.81
-
-Protection de l’équilibre écologique
-
 fixé, conformément à l’art. 41a, al. 5, OEaux, se mesure à partir de la ligne
 du rivage et pour les autres cours d’eau et les plans d’eau à partir de la limite
 supérieure de la berge conformément à la brochure «Bordures tampon,
 Comment les mesurer, comment les exploiter?», KIP/PIOCH 2009125;
+
+124
+125
+
+100
+
+RS 814.201
+La brochure peut être obtenue auprès d’Agridea 1000 Lausanne 6.
+
+O sur la réduction des risques liés aux produits chimiques
+
 e.
+
+814.81
 
 dans la zone S1 de protection des eaux souterraines.
 
@@ -7019,6 +7106,9 @@ parvenir dans le captage ou dans l’installation d’alimentation artificielle.
 ch. 3.3.1, al. 1 à 4, l’usage d’engrais en forêt et sur une bande de 3 m de large le long
 de la zone boisée peut être autorisé en dehors des zones de protection des eaux
 souterraines (art. 4 à 6), pour:
+
+4
+
 a.
 
 l’épandage de compost, de digestats solides et d’engrais minéraux:
@@ -7033,24 +7123,11 @@ b.
 l’épandage, sur les pâturages boisés, d’engrais de ferme, de compost et de
 digestats solides ainsi que d’engrais minéraux exempts d’azote.
 
-4
-
 Analyses effectuées par les autorités
 
 1 L’OFEV effectue, à des intervalles appropriés, des analyses de compost et de
 
 digestats pour contrôler leur teneur en HAP, dioxines et furanes. Il publie un résumé
-
-125
-
-100
-
-La brochure peut être obtenue auprès d’Agridea 1000 Lausanne 6.
-
-O sur la réduction des risques liés aux produits chimiques
-
-814.81
-
 des résultats de ses analyses et en fait part au préalable aux autorités cantonales, à
 l’OFAG et aux détenteurs des installations examinées.
 2 Les autorités cantonales déterminent la cause du dépassement des valeurs indica-
