@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "523"
 title: "Verordnung über geschützte zivile sanitätsdienstliche Anlagen (Basisspitäler)"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/126011/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/126013/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22552"
 format: "pdf"
 ---
@@ -90,7 +90,7 @@ Thalwil
 Uster
 Wetzikon
 Zollikerberg (Zollikon)
-1. 1. 18 - 99
+1. 1. 19 - 103
 
 1
 
@@ -157,8 +157,8 @@ Standort der Produktionsstätte fest.
 4 Das Raumprogramm für die Lagerräume und für die Produktionsstätte wird von der Direktion des Gesundheitswesens, der Schutzgrad und der Schutzumfang durch die Sicherheitsdirektion7 festgelegt.
 Die Kosten für den Bau, die Einrichtungen und den Unterhalt gehen
 zu Lasten des Staates.
-§ 6.5 Die Gemeinden8, 9, 10, 11, 12 müssen sich an den Kosten für die
-geschützten Operationsstellen mit Pflegeräumen und für die Notspitäler gemäss nachstehender Tabelle beteiligen:
+§ 6.5 Die Gemeinden8, 9, 10, 11, 12, 13, 14 müssen sich an den Kosten für
+die geschützten Operationsstellen mit Pflegeräumen und für die Notspitäler gemäss nachstehender Tabelle beteiligen:
 Geschützte Operationsstellen
 
 Gemeinden
@@ -207,7 +207,7 @@ Steinmaur
 
 –
 
-1. 1. 18 - 99
+1. 1. 19 - 103
 
 3
 
@@ -360,7 +360,7 @@ Bezirksspital
 Egg
 Fällanden
 
-1. 1. 18 - 99
+1. 1. 19 - 103
 
 523
 
@@ -430,9 +430,7 @@ Thalwil
 
 –
 
-Hütten
 Richterswil
-Schönenberg
 Wädenswil
 
 Wädenswil
@@ -488,15 +486,13 @@ Humlikon
 Kleinandelfingen
 Laufen-Uhwiesen
 Marthalen
-Oberstammheim
 Ossingen
 Rheinau
+Stammheim
 Thalheim
 Trüllikon
 Truttikon
-Unterstammheim
 Volken
-Waltalingen
 
 Andelfingen
 
@@ -507,7 +503,8 @@ Zürich zuzuweisen; die Zuweisung erfolgt im Einvernehmen mit den
 beiden Gemeinden durch das Kantonale Amt für Zivilschutz.
 § 8.5 1 Die Kostenbeteiligung gemäss § 6 bezieht sich bei den Notspitälern ausschliesslich auf die Mehrkosten für den Ausbau der Sanitätshilfsstellen zu Notspitälern, bei den geschützten Operationsstellen
 auf die gesamten Erstellungskosten.
-1. 1. 18 - 99
+
+1. 1. 19 - 103
 
 7
 
@@ -571,8 +568,13 @@ Illnau-Effretikon auf 1. Januar 2016 aus der Tabelle entfernt.
 11 Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
 12 Die Gemeinde Hirzel wurde nach dem Zusammenschluss mit der Gemeinde
 Horgen auf 1. Januar 2018 aus der Liste entfernt.
+13 Die Gemeinden Oberstammheim, Unterstammheim und Waltalingen wurden
+nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar
+2019 aus der Liste entfernt.
+14 Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss
+mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
 2
 
-1. 1. 18 - 99
+1. 1. 19 - 103
 
 9
