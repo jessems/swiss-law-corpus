@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "0.1"
 title: "Gesetz über die Gesetzessammlung und das Amtsblatt"
 lang: "de"
-version: "1990-11-08"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/0.1/versions/1956/show_as_json"
+version: "2019-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/0.1/versions/2462/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16091"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Gesetzessammlung und das Amtsblatt
 
 (GGA)
 
-vom 21.12.1953 (Stand 08.11.1990)
+vom 21.12.1953 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -31,7 +31,7 @@ erlässt als Gesetz:[^2]
 
 - 1. die allgemeinverbindlichen Erlasse des Staates und seiner Anstalten; eingeschlossen sind die allgemeinverbindlichen Vereinbarungen und die gestützt darauf erlassenen Vorschriften, die Normalarbeitsverträge und die Allgemeinverbindlicherklärungen;
 - 2. die dem Referendum unterstellten Ausgaben- und Kreditbeschlüsse des Grossen Rates;[^3]
-- 3. die Erlasse der Konfessionsteile, die vom Grossen Rat oder vom Regierungsrat genehmigt sind.[^4]
+- 3.\* die Erlasse der als öffentlich-rechtliche Körperschaft anerkannten Religionsgemeinschaften über die Grundzüge ihrer Organisation.
 
 ###### Art. 2 Nicht aufzunehmende Erlasse
 
@@ -45,7 +45,7 @@ erlässt als Gesetz:[^2]
 
 ###### Art. 3 2. Bereinigte Gesetzessammlung Herausgabe
 
-<sup>1</sup> Der Regierungsrat gibt eine bereinigte Gesetzessammlung heraus und bestimmt für ihren Abschluss einen Stichtag.[^5]
+<sup>1</sup> Der Regierungsrat gibt eine bereinigte Gesetzessammlung heraus und bestimmt für ihren Abschluss einen Stichtag.[^4]
 
 <sup>2</sup> Die bereinigte Gesetzessammlung enthält alle Erlasse, die am Stichtag in Kraft stehen. Ausgaben- und Kreditbeschlüsse des Grossen Rates, die am Stichtag bereits vollzogen sind, werden nicht aufgenommen.
 
@@ -63,7 +63,7 @@ erlässt als Gesetz:[^2]
 
 <sup>1</sup> Unter Vorbehalt einer anderen Regelung im Erlasse selbst oder durch besonderen Beschluss der zuständigen Behörde beginnt der Vollzug:
 
-- 1. bei Erlassen, die dem Referendum unterstehen[^6], am Tage nach der Annahme durch das Volk oder am Tage nach dem unbenützten Ablauf der Referendumsfrist;
+- 1. bei Erlassen, die dem Referendum unterstehen[^5], am Tage nach der Annahme durch das Volk oder am Tage nach dem unbenützten Ablauf der Referendumsfrist;
 - 2. bei Erlassen, die nicht dem Referendum unterstehen, am Tage nach der Veröffentlichung.
 
 # (2.) II. Amtsblatt
@@ -96,9 +96,9 @@ erlässt als Gesetz:[^2]
 
 ###### Art. 11 1. Vollzugsbeginn
 
-<sup>1</sup> Der Regierungsrat bestimmt, wann der Vollzug dieses Gesetzes beginnt.[^7]
+<sup>1</sup> Der Regierungsrat bestimmt, wann der Vollzug dieses Gesetzes beginnt.[^6]
 
-###### Art. 12 2. Aufhebung bisherigen Rechts[^8]
+###### Art. 12 2. Aufhebung bisherigen Rechts[^7]
 
 nGS GS 20, 382
 
@@ -108,6 +108,7 @@ nGS GS 20, 382
 |---|---|---|---|---|
 | Erlass | Grunderlass | GS 20, 382 | 21.12.1953 | 01.01.1954 |
 | Art. 1 | geändert | 16–35 | 16.05.1965 | *keine Angabe* |
+| Art. 1, Abs. 1, 3. | geändert | 2018-062 | 14.08.2018 | 01.01.2019 |
 | Art. 2, Abs. 1, 3. | geändert | 16–35 | 16.05.1965 | *keine Angabe* |
 | Art. 2, Abs. 1, 4. | eingefügt | 16–35 | 16.05.1965 | *keine Angabe* |
 | Art. 2, Abs. 1, 5. | eingefügt | 26–147 | 08.11.1990 | *keine Angabe* |
@@ -121,12 +122,12 @@ nGS GS 20, 382
 | 16.05.1965 | *keine Angabe* | Art. 2, Abs. 1, 3. | geändert | 16–35 |
 | 16.05.1965 | *keine Angabe* | Art. 2, Abs. 1, 4. | eingefügt | 16–35 |
 | 08.11.1990 | *keine Angabe* | Art. 2, Abs. 1, 5. | eingefügt | 26–147 |
+| 14.08.2018 | 01.01.2019 | Art. 1, Abs. 1, 3. | geändert | 2018-062 |
 
 [^1]: ABl 1953, 183.
 [^2]: Abgekürzt GGA. GS 20, 382; bGS 1, 3; nGS 16–51. Vom Grossen Rat erlassen am 19. November 1953; nach unbenützter Referendumsfrist rechtsgültig geworden am 21. Dezember 1953; in Vollzug ab 1. Januar 1954.
 [^3]: Art. 6 ff. RIG, sGS 125.1.
-[^4]: Art. 3 und 4 KonfG, sGS 171.1.
-[^5]: 1. Januar 1956.
-[^6]: Art. 47, 48 und 114 ff. KV, sGS 111.1; Art. 4 ff. RIG, sGS 125.1.
-[^7]: In Vollzug ab 1. Januar 1954, GS 20, 385.
-[^8]: Überholt; siehe Art. 3 f. dieses G.
+[^4]: 1. Januar 1956.
+[^5]: Art. 47, 48 und 114 ff. KV, sGS 111.1; Art. 4 ff. RIG, sGS 125.1.
+[^6]: In Vollzug ab 1. Januar 1954, GS 20, 385.
+[^7]: Überholt; siehe Art. 3 f. dieses G.
