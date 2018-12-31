@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "550.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2018-04-01"
-source: "https://zh.odat.ch/cc/550.1-100.html"
+version: "2019-01-01"
+source: "https://zh.odat.ch/cc/550.1-103.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23646"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -629,6 +629,12 @@ Fallen bei Sicherstellung, Fernhaltung, Wegschaffung, Aufbewahrung, Vorkehrungen
 
 <sup>2</sup> Nicht darunter fallen Kontroll-, Aufsichts- und Verkehrsdienste von untergeordneter Bedeutung, namentlich Ticketkontrollen, Kassadienste, Besucherleitdienste und Besucherbetreuungsdienste.
 
+###### § 59b[^24] Bewilligungspflicht
+
+<sup>1</sup> Natürliche und juristische Personen, die gewerbsmässig Sicherheitsdienstleistungen erbringen (Sicherheitsunternehmen), benötigen eine Betriebsbewilligung des Kantons.
+
+<sup>2</sup> Sicherheitsunternehmen, die über eine Bewilligung eines anderen Kantons verfügen, sind von der Bewilligungspflicht ausgenommen.
+
 ###### § 59c[^23] Bewilligungsvoraussetzungen
 
 <sup>1</sup> Sicherheitsunternehmen wird die Bewilligung erteilt, wenn die gesuchstellende bzw. bei juristischen Personen die geschäftsführende Person nachweist, dass
@@ -719,13 +725,13 @@ Gerichts- und Verwaltungsbehörden melden der Bewilligungsbehörde Umstände, di
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Das Gesetz über die Haftung des Staates und der Gemeinden sowie ihrer Behörden und Beamten vom 14. September 1969[^19]: . . .[^24]
-- b. Das Polizeiorganisationsgesetz vom 29. November 2004[^14]: . . .[^24]
+- a. Das Gesetz über die Haftung des Staates und der Gemeinden sowie ihrer Behörden und Beamten vom 14. September 1969[^19]: . . .[^25]
+- b. Das Polizeiorganisationsgesetz vom 29. November 2004[^14]: . . .[^25]
 - c. Die
 
 # Strafprozessordnung
 
-vom 4. Mai 1919[^25]: . . .[^24]
+vom 4. Mai 1919[^26]: . . .[^25]
 
 [^1]: OS 64, 324.
 [^2]: Inkrafttreten: 1. Juli 2009.
@@ -750,5 +756,6 @@ vom 4. Mai 1919[^25]: . . .[^24]
 [^21]: LS 170.4.
 [^22]: LS 551.104.
 [^23]: Eingefügt durch G über die Anforderungen an private Sicherheitsdienstleistungen vom 4. April 2016 (OS 72, 141; ABl 2015-11-13). In Kraft seit 1. Januar 2018.
-[^24]: Text siehe OS 64, 324.
-[^25]: Aufgehoben.
+[^24]: Eingefügt durch G über die Anforderungen an private Sicherheitsdienstleistungen vom 4. April 2016 (OS 72, 141; ABl 2015-11-13). In Kraft seit 1. Januar 2019.
+[^25]: Text siehe OS 64, 324.
+[^26]: Aufgehoben.
