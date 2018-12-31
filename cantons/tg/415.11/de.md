@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "415.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die Förderung von Sport und Bewegung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/87065/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/184341/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17675"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des Regierungsrates zum Gesetz über die
 Förderung von Sport und Bewegung
 (Sportförderungsverordnung)
-vom 15. Mai 2012 (Stand 1. Januar 2017)
+vom 15. Mai 2012 (Stand 1. Januar 2019)
 
 1. Grundsätze
 § 1
@@ -31,20 +31,24 @@ Fördermittel
 Gewährung von Beiträgen.
 
 2. Sportfonds
-§ 3
-Sportfonds
-1 Der Kanton führt einen Sportfonds.
-2 19 % des Jahresanteils des Kantons an den Ausschüttungen der Swisslos fallen in
-den Sportfonds.
+§ 3*
+
+…
+
 § 4
 Verwendungszweck
-1 Beiträge werden namentlich ausgerichtet:
+1 Beiträge aus dem Sportfonds werden namentlich ausgerichtet: *
 1.
 für den Trainings- und Wettkampfbetrieb;
 2.
 für die Ausbildung von Leitern und Leiterinnen;
 3.
 als Anerkennung für herausragende Leistungen;
+4.
+für die Errichtung neuer Sportanlagen oder die Erneuerung und Erweiterung
+bestehender Sportanlagen;
+5.
+zur Unterstützung von Sportanlässen von überregionaler, nationaler oder internationaler Bedeutung im Kanton;
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -54,13 +58,8 @@ als Anerkennung für herausragende Leistungen;
 
 Sportförderungsverordnung
 
-4.
-
-für die Errichtung neuer Sportanlagen oder die Erneuerung und Erweiterung
-bestehender Sportanlagen;
-5.
-zur Unterstützung von Sportanlässen von überregionaler, nationaler oder internationaler Bedeutung im Kanton;
 6.
+
 zur Unterstützung von Sportangeboten mit grosser Breitenwirkung für Jugendliche, Familien und Erwachsene;
 7.
 für Materialanschaffungen.
@@ -90,6 +89,9 @@ Kultur.
 Aufgaben der Sportkommission
 1 Die Sportkommission berät das Departement in Fragen der Sport- und Bewegungsförderung und nimmt Stellung zu Beiträgen aus dem Sportfonds von mehr als
 Fr. 200 000.–. *
+2 Sie unterstützt die Zusammenarbeit zwischen den verschiedenen Behörden und
+Verbänden im Bereich der Sport- und Bewegungsförderung.
+
 1)
 
 2
@@ -100,11 +102,9 @@ Sportförderungsverordnung
 
 415.11
 
-Sie unterstützt die Zusammenarbeit zwischen den verschiedenen Behörden und
-Verbänden im Bereich der Sport- und Bewegungsförderung.
-3 Sie erhält Einsicht in die Vergabe der Mittel aus dem Sportfonds und erarbeitet
+Sie erhält Einsicht in die Vergabe der Mittel aus dem Sportfonds und erarbeitet
 Vorschläge für die Kriterien der Vergabe.
-2
+3
 
 § 9
 Sportamt
@@ -130,7 +130,8 @@ Unterstützung der kantonalen Bildungsämter bei der Umsetzung der Bundesvorgabe
 4. Schlussbestimmungen
 § 10
 Aufhebung bisherigen Rechtes
-1 Die Verordnung des Regierungsrates über die Förderung des Sports vom 14. November 1995 und die Verordnung des Regierungsrates über die Verwendung des Anteils am Gewinn der Sport-Toto-Gesellschaft vom 7. Juni 1994 werden aufgehoben.
+1 Die Verordnung des Regierungsrates über die Förderung des Sports vom 14. November 1995 und die Verordnung des Regierungsrates über die Verwendung des
+Anteils am Gewinn der Sport-Toto-Gesellschaft vom 7. Juni 1994 werden aufgehoben.
 § 11
 Inkraftreten
 1 Diese Verordnung und das Gesetz über die Förderung von Sport und Bewegung
@@ -145,6 +146,8 @@ Sportförderungsverordnung
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§3
+§ 4 Abs. 1
 § 6 Abs. 1
 § 6 Abs. 3
 § 8 Abs. 1
@@ -153,24 +156,32 @@ Erlass
 
 Beschluss
 15.05.2012
+21.08.2018
+21.08.2018
 13.12.2016
 13.12.2016
 13.12.2016
 
 Inkrafttreten
 01.06.2012
+01.01.2019
+01.01.2019
 01.01.2017
 01.01.2017
 01.01.2017
 
 Änderung
 Erstfassung
+aufgehoben
+geändert
 geändert
 geändert
 geändert
 
 Amtsblatt
 21/2012
+34/2018
+34/2018
 50/2016
 50/2016
 50/2016
