@@ -1,10 +1,10 @@
 ---
 jurisdiction: "ZG"
 number: "512.4"
-title: "Reglement über die Beförderung der Angehörigen der Zuger Polizei"
+title: "Verordnung über die Dienstgrade und die Beförderung der Angehörigen der Polizei mit hoheitlicher polizeilicher Gewalt"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/109428/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/109432/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20548"
 format: "pdf"
 ---
@@ -13,264 +13,393 @@ Kanton Zug
 
 512.4
 
-Reglement
-über die Beförderung der Angehörigen der Zuger Polizei
-Vom 25. Oktober 1983 (Stand 1. Januar 2004)
+Verordnung
+über die Dienstgrade und die Beförderung der
+Angehörigen der Polizei mit hoheitlicher polizeilicher
+Gewalt
+(VDBAP)
+Vom 13. November 2018 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Zug,
-gestützt auf § 2 des Gesetzes über das Dienstverhältnis und die Besoldung
-der hauptamtlichen Beamten und Angestellten vom 27. Oktober 19601),
+gestützt auf § 47 Abs. 1 Bst. d der Verfassung des Kantons Zug vom 31. Ja­
+nuar 18941) sowie auf § 48 Abs. 3 des Gesetzes über das Arbeitsverhältnis
+des Staatspersonals (Personalgesetz) vom 1. September 19942),
 beschliesst:
 
 1. Allgemeine Bestimmungen
 § 1
 Geltungsbereich
 1
-Dieses Reglement gilt für die Angehörigen der Zuger Polizei mit Ausnahme der Polizeioffiziere. *
+Diese Verordnung gilt für die Mitarbeitenden der Polizei, die Funktionen
+mit hoheitlicher polizeilicher Gewalt innehaben oder vor einem Funktions­
+wechsel innehatten sowie für Auszubildende.
 § 2
+Bezeichnung der Dienstgrade
+1
+Für die Dienstgrade wird die weibliche und männliche Form verwendet,
+mit Ausnahme des Dienstgrads Hauptmann, welcher nur in der männlichen
+Form vorkommt. Hier wird der Zusatz «Frau» vorangestellt.
+§ 3
 Zuständigkeit
 1
-Über Beförderungen von Angehörigen der Zuger Polizei beschliesst die
-Sicherheitsdirektion nach Einholung eines Mitberichtes der Finanzdirektion. *
-§ 3
-Stellenplan
-1
-Die Beförderungsmöglichkeit richtet sich nach dem Stellenplan. Dieser ist
-mit Bezug auf den Mannschaftsbestand, die Personalzuteilung zu den einzelnen Diensten und die für die einzelnen Funktionen vorgesehenen Dienstgrade verbindlich.
-2
-Der auf Antrag des Polizeikommandos errichtete Stellenplan bedarf zu seiner Gültigkeit der Genehmigung durch die Sicherheitsdirektion. *
-
+Die Sicherheitsdirektion entscheidet über Beförderungen auf Antrag der
+Polizeikommandantin oder des Polizeikommandanten sowie nach Rück­
+sprache mit dem Personalamt.
 1)
+2)
 
+BGS 111.1
 BGS 154.21
 
-GS 22, 447
+GS 2018/046
 
 1
 
 512.4
 § 4
-Beförderungsgrundlagen
+Funktionsstellenplan und Gehaltseinreihung
 1
-Die Beförderungen richten sich nach Funktion, Eignung und Leistung der
-Mitarbeiter sowie nach dem Bedarf der Kantonspolizei.
+Die Beförderungsmöglichkeiten richten sich nach dem Funktionsstellen­
+plan und berücksichtigen Eignung und Leistung der Mitarbeitenden sowie
+den Bedarf der Polizei.
 2
-Grundlage für die Beförderung ist ein jährlich bis spätestens drei Monate
-vor dem Beförderungstermin zu erstellender Qualifikationsbericht, der sich
-über Leistung und Verhalten des Polizeibeamten auszusprechen hat. Die Sicherheitsdirektion erlässt ein Reglement über die Erstellung des Qualifikationsberichtes. *
+Der Funktionsstellenplan enthält den bewilligten Personalbestand der Poli­
+zei, die Zuteilung der Personalstellen auf die einzelnen Abteilungen und
+Dienstbereiche sowie die Dienstgrade der einzelnen Funktionen mit dem
+Band der möglichen Gehaltsklassen und Stufen der Belastungszulage.
 3
-Eine Beförderung setzt eine gute Qualifikation voraus.
+Funktionen, die in den Funktionsgruppen des Personalgesetzes nicht gere­
+gelt sind, werden ihren Aufgaben, Kompetenzen und Verantwortungen ent­
+sprechend dieser Verordnung und in Absprache mit dem Personalamt den
+jeweiligen Gehaltsklassen zugeordnet.
+4
+Bei der Anstellung von bereits ausgebildetem Polizeipersonal erfolgt die
+erstmalige Gehaltseinreihung und die Dienstgradeinteilung unter Berück­
+sichtigung der ausgewiesenen Dienstjahre in anderen Polizeikorps. Voll­
+ständig erbrachte Dienstjahre werden als Ganzes angerechnet.
+
+2. Dienstgradsystem und Beförderungsgrundsätze
 § 5
-Beförderungshindernisse
+Dienstgradsystem
 1
-Beförderungshindernisse sind unbefriedigende Eignung und Leistung sowie Disziplinarmassnahmen gemäss den Vorschriften des Verantwortlichkeitsgesetzes.1)
+Das Dienstgradsystem der Polizei enthält Mannschafts­ und Funktions­
+dienstgrade.
 2
-Die Dauer des auf einer Disziplinarmassnahme beruhenden Beförderungshindernisses richtet sich nach der Schwere der Massnahme. Das Hindernis
-entfällt jedoch spätestens drei Jahre nach Ausfällung oder Aufhebung der
-Massnahme.
+Die Mannschaftsdienstgrade sind Ausdruck der Berufserfahrung, der kon­
+tinuierlichen Weiterbildung und guter bis sehr guter Leistungen.
 3
-Ist ein Disziplinarverfahren anhängig, so erfolgt bis zu dessen rechtskräftiger Erledigung keine Beförderung.
+Die Funktionsdienstgrade unterscheiden zwischen Spezialisten­ und Vor­
+gesetztendienstgraden. Sie werden nur verliehen, wenn die fachlichen An­
+forderungen erfüllt und die betreffenden Funktionen ausgeübt werden.
+4
+Bei einem Funktionswechsel wird der im Funktionsstellenplan entspre­
+chende Mannschafts­ oder Funktionsdienstgrad für die neue Funktion über­
+nommen und es erfolgt eine Einreihung im Rahmen der vorgesehenen Ge­
+haltsklassen.
+5
+Bei der Übernahme eines Mannschaftsdienstgrades werden ausgewiesene
+Dienstjahre berücksichtigt, sofern der Funktionsstellenplan für die betref­
+fende Funktion einen entsprechenden Dienstgrad vorsieht.
+
+2
+
+512.4
 § 6
-Anrechnung von Dienstjahren
+Beförderungsgrundsätze
 1
-Die Berechnung der für die Beförderung massgebenden Dienstjahre beginnt mit der Wahl zum Polizeibeamten. Das Polizeischuljahr für die Polizeianwärter gilt nicht als Dienstjahr im Sinne der Beförderungsgrundsätze.
+Dienstgradänderungen können nur bei konstant guten bis sehr guten Leis­
+tungen vorgenommen werden oder wenn eine im Funktionsstellenplan vor­
+gesehene Funktion besetzt wird.
 2
-Polizeibeamten, die aus einem anderen Polizeikorps übertreten oder die
-zur Kantonspolizei zurückkehren, werden die früheren Dienstjahre mindestens zur Hälfte angerechnet. Die Zahl der für die Beförderung anzurechnenden Dienstjahre wird im Wahlbeschluss festgelegt.
+Bei Beförderungen kann auch die Erfüllung anspruchsvoller Nebenaufga­
+ben anerkannt werden.
+3
+Zu Befördernde müssen die fachlichen Mindestanforderungen gemäss
+Stellenbeschreibung erfüllen, andernfalls sie die entsprechenden Funktionen
+nur temporär und ad interim ausüben dürfen.
+4
+Strafverfahren, strafrechtliche Verurteilungen, personalrechtliche Mass­
+nahmen oder Disziplinarmassnahmen können Beförderungshindernisse dar­
+stellen.
+5
+Das Erreichen der für eine Funktion vorgesehenen obersten Gehaltsklasse
+setzt sehr gute Leistungen voraus.
+6
+Es besteht kein Anspruch auf Beförderung.
 § 7
-Überspringen von Dienstgraden
+Anrechnung der Dienstjahre
 1
-Bei Beförderungen können keine Dienstgrade übersprungen werden.
+Als Dienstjahre gelten vollständig geleistete Arbeitsjahre ab Antritt des
+Polizeidienstes bzw. Übernahme der jeweiligen Funktion.
+2
+Dienstjahre in der Grundausbildung werden für Beförderungen nicht ange­
+rechnet.
+3
+Arbeitsjahre in einer Teilzeitbeschäftigung im Umfang von unter 50 Pro­
+zent werden nicht als Dienstjahre angerechnet. Ausgenommen davon sind
+Arbeitsjahre in einer Teilzeitbeschäftigung von mindestens 30 Prozent auf­
+grund von Betreuung der eigenen Kinder, jedoch in Anrechnung von maxi­
+mal fünf Dienstjahren.
 § 8
-Beförderungstermin
+Sicherheitsassistentinnen und ­assistenten
 1
-Die Beförderungen werden in der Regel auf den 1. Januar vorgenommen.
-Sie sind nach Möglichkeit bis zum 1. Dezember bekanntzugeben.
-1)
-
+Sicherheitsassistentinnen und ­assistenten werden nicht gradiert und sind
+in den Gehaltsklassen 8–11 eingereiht.
 2
-
-BGS 154.11
-
-512.4
+Sicherheitsassistentinnen und ­assistenten können jeweils frühestens nach
+fünf Dienstjahren in die nächsthöhere Gehaltsklasse befördert werden.
 § 9
-Verweigerung der nichtfunktionsgebundenen Beförderungen
+Polizeikommissarinnen und ­kommissare
 1
-Unterbleibt eine nichtfunktionsgebundene Beförderung oder die Einreihung in die für den gleichen Dienstgrad bestehende nächsthöhere Gehaltsklasse, obwohl die erforderlichen Dienstjahre erfüllt sind, so sind die Gründe hiefür dem Beamten nach Möglichkeit bis zum 1. Dezember bekanntzugeben.
-
-2. Beförderungsgrundsätze
-§ 10
-Dienstgrade
-1
-Bei der Kantonspolizei bestehen folgende Dienstgrade:
-a) Polizeisoldat (PS)
-b) Polizeigefreiter (Pol-Gfr)
-c) Polizeikorporal (Pol-Kpl)
-d) Polizeiwachtmeister (Pol-Wm)
-e) Polizeiwachtmeister mit besonderer Aufgabe (Pol-WmmbA)
-f)
-Polizeifeldweibel (Pol-Fw)
-§ 11
-Nichtfunktionsgebundene Beförderungen
-1
-Die Beförderung zum Polizeigefreiten und Polizeikorporal ist nicht zwingend mit einer Funktionsänderung verbunden.
-§ 12
-Polizeigefreiter
-1
-Die Beförderung zum Polizeigefreiten erfolgt frühestens nach drei, in der
-Regel nach fünf Dienstjahren.
-§ 13
-Polizeikorporal
-1
-Die Beförderung zum Polizeikorporal erfolgt frühestens nach sechs, in der
-Regel nach zehn Dienstjahren.
-2
-Die Einreihung in die für den Dienstgrad des Polizeikorporals bestehende
-nächsthöhere Gehaltsklasse setzt mindestens acht, in der Regel zwölf
-Dienstjahre als Polizeikorporal voraus.
+Wer ohne polizeiliche Grundausbildung eine Funktion mit hoheitlicher po­
+lizeilicher Gewalt ausübt, kann zur Polizeikommissarin oder zum Polizei­
+kommissar ernannt werden.
 
 3
 
 512.4
-§ 14
-Ausschluss der nichtfunktionsgebundenen Beförderung
-1
-Ist die Beförderung zum Polizeigefreiten bzw. zum Polizeikorporal mangels guter Qualifikationen ausgeschlossen, so kann nach mindestens acht, in
-der Regel nach zwölf Dienstjahren die Einreihung in die für den Dienstgrad
-des Polizeisoldaten bzw. des Polizeigefreiten bestehende nächsthöhere Gehaltsklasse erfolgen.
-§ 15
-Funktionsgebundene Beförderungen
-1
-Die Beförderungen zum Polizeiwachtmeister, zum Polizeiwachtmeister
-mit besonderer Aufgabe und zum Polizeifeldweibel setzen neben der entsprechenden Eignung und Leistung und dem Fehlen von Beförderungshindernissen die Übernahme einer Führungsfunktion oder einer besonderen
-Aufgabe mit erhöhter Verantwortung im Rahmen des Stellenplanes voraus.
-§ 16
-Polizeiwachtmeister
-1
-Die Beförderung zum Polizeiwachtmeister setzt mindestens vier Dienstjahre als Polizeikorporal voraus.
 2
-Die Einreihung in die für den Dienstgrad des Polizeiwachtmeisters bestehende nächsthöhere Gehaltsklasse setzt mindestens acht, in der Regel zwölf
-Dienstjahre als Polizeiwachtmeister voraus.
-§ 17
-Polizeiwachtmeister mit besonderer Aufgabe
+
+Polizeikommissarinnen und ­kommissare werden nicht gradiert und in Ab­
+sprache mit dem Personalamt dem Anspruchsniveau ihrer Funktion entspre­
+chend gehaltsmässig eingereiht.
+3
+Polizeikommissarinnen und ­kommissare können jeweils frühestens nach
+fünf Dienstjahren in die nächsthöhere Gehaltsklasse befördert werden.
+§ 10
+Polizistinnen und Polizisten in Ausbildung
 1
-Die Beförderung zum Polizeiwachtmeister mit besonderer Aufgabe setzt
-mindestens vier Dienstjahre als Polizeiwachtmeister voraus.
+Auszubildende verfügen im ersten Jahr ihrer Grundausbildung noch über
+keine hoheitliche polizeiliche Gewalt. Sie sind in der Gehaltsklasse 8 einge­
+reiht.
 2
-Die Einreihung in die für den Dienstgrad des Polizeiwachtmeisters mit besonderer Aufgabe bestehende nächsthöhere Gehaltsklasse setzt mindestens
-acht, in der Regel zwölf Dienstjahre als Polizeiwachtmeister mit besonderer
-Aufgabe voraus.
-§ 18
-Polizeifeldweibel
+Auszubildende, welche die Einsatzfähigkeit erlangt haben, gelten im zwei­
+ten Jahr bis zur Absolvierung der Berufsprüfung als «Polizistin/Polizist in
+Ausbildung (PA)» und sind in der Gehaltsklasse 9 eingereiht.
+§ 11
+Ausnahmen
 1
-Die Beförderung zum Polizeifeldweibel setzt mindestens vier Dienstjahre
-als Polizeiwachtmeister mit besonderer Aufgabe voraus.
+Nehmen Polizeiangehörige Funktionen ein, bei denen sie keine hoheitliche
+polizeiliche Gewalt mehr innehaben, können sie in begründeten Ausnahme­
+fällen um eine Gehaltsklasse höher eingereiht werden, als dies der Funkti­
+onsstellenplan vorsieht. Der Mannschaftsdienstgrad kann beibehalten wer­
+den.
+
+3. Mannschaftsdienstgrade
+§ 12
+Mannschaftsdienstgrade
+1
+Nach der Absolvierung der Berufsprüfung können mit zunehmender Er­
+fahrung in Wissen und Können die folgenden Mannschaftsdienstgrade ver­
+liehen werden:
+1.
+Polizeisoldatin/Polizeisoldat (PS), Gehaltsklasse 10–11
+2.
+Polizeigefreite/Polizeigefreiter (Gfr), Gehaltsklasse 11–12
+3.
+Polizeikorporalin/Polizeikorporal (Kpl), Gehaltsklassen 12–13
+4.
+Polizeiwachtmeisterin/Polizeiwachtmeister (Wm), Gehaltsklassen 13–
+14
+5.
+Polizeiwachtmeisterin/Polizeiwachtmeister mit besonderen Aufgaben
+(Wm mbA), Gehaltsklassen 14–15
 2
-Die Einreihung in die für den Dienstgrad des Polizeifeldweibels bestehende nächsthöhere Gehaltsklasse setzt mindestens acht, in der Regel zwölf
-Dienstjahre als Polizeifeldweibel voraus.
+Bei Beförderungen dürfen keine Dienstgrade übersprungen werden.
 
 4
 
 512.4
-§ 19
-Ausnahmen von der Mindestdauer
+§ 13
+Polizeisoldatin/Polizeisoldat
 1
-In begründeten Ausnahmefällen kann der Regierungsrat auf Antrag der Sicherheitsdirektion funktionsgebundene Beförderungen (§§ 15–18) beschliessen, ohne an die Mindestdauer von vier Dienstjahren in der bisherigen Funktion gebunden zu sein. *
-
-3. Schlussbestimmung
-§ 20
-Inkrafttreten
+Die Beförderung in den Dienstgrad Polizeisoldatin/Polizeisoldat erfolgt
+nach bestandener Polizeigrundausbildung.
+§ 14
+Polizeigefreite/Polizeigefreiter
 1
-Dieses Reglement tritt auf den 1. Januar 1984 in Kraft.
+Die Beförderung vom Dienstgrad Polizeisoldatin/Polizeisoldat in den
+Dienstgrad Polizeigefreite/Polizeigefreiter erfolgt jeweils nach fünf Dienst­
+jahren.
+2
+Die Einreihung in die für den Dienstgrad Polizeigefreite/Polizeigefreiter
+bestehende nächsthöhere Gehaltsklasse setzt in der Regel zehn Dienstjahre
+als Polizeigefreite/Polizeigefreiter und gute bis sehr gute Leistungen voraus.
+§ 15
+Polizeikorporalin/Polizeikorporal
+1
+Die Beförderung vom Dienstgrad Polizeigefreite/Polizeigefreiter in den
+Dienstgrad Polizeikorporalin/Polizeikorporal erfolgt jeweils nach fünf
+Dienstjahren.
+2
+Die Einreihung in die für den Dienstgrad Polizeikorporalin/Polizeikorporal
+bestehende nächsthöhere Gehaltsklasse setzt in der Regel zehn Dienstjahre
+als Polizeikorporalin/Polizeikorporal und sehr gute Leistungen voraus.
+§ 16
+Polizeiwachtmeisterin/Polizeiwachtmeister
+1
+Die Beförderung in den Dienstgrad Polizeiwachtmeisterin/Polizeiwacht­
+meister kann nach fünf Dienstjahren als Polizeikorporalin/Polizeikorporal
+erfolgen.
+2
+Die Einreihung in die für den Dienstgrad Polizeiwachtmeisterin/Polizei­
+wachtmeister bestehende nächsthöhere Gehaltsklasse setzt in der Regel
+zehn Dienstjahre als Polizeiwachtmeisterin/Polizeiwachtmeister und sehr
+gute Leistungen voraus.
+§ 17
 
+Polizeiwachtmeisterin/Polizeiwachtmeister mit besonderen
+Aufgaben
+1
+Die Beförderung in den Dienstgrad Polizeiwachtmeisterin/Polizeiwacht­
+meister mit besonderen Aufgaben kann nach fünf Dienstjahren als Polizei­
+wachtmeisterin/Polizeiwachtmeister erfolgen.
+2
+Die Einreihung in die für den Dienstgrad Polizeiwachtmeisterin/Polizei­
+wachtmeister mit besonderen Aufgaben bestehende nächsthöhere Gehalts­
+klasse setzt in der Regel zehn Dienstjahre als Polizeiwachtmeisterin/Polizei­
+wachtmeister mit besonderen Aufgaben und sehr gute Leistungen voraus.
 5
 
 512.4
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-25.10.1983
-22.12.1998
-23.11.1999
-23.11.1999
-06.01.2004
-06.01.2004
+4. Funktionsdienstgrade
+§ 18
+Spezialistendienstgrade
+1
+Folgende Spezialistendienstgrade können bei fachlicher Spezialisierung
+verliehen werden:
+1.
+Polizeikorporalin/Polizeikorporal mit besonderen Aufgaben (Kpl
+mbA), Gehaltsklassen 12–13
+2.
+Polizeiwachtmeisterin/Polizeiwachtmeister (Wm), Gehaltsklassen 13–
+14
+3.
+Polizeiwachtmeisterin/Polizeiwachtmeister mit besonderen Aufgaben
+(Wm mbA), Gehaltsklassen 14–15
+4.
+Polizeifeldweibelin/Polizeifeldweibel (Fw), Gehaltsklassen 15–16
+5.
+Polizeiadjutantin/Polizeiadjutant (Adj), Gehaltsklassen 16–17
+6.
+Polizeiadjutantin/Polizeiadjutant mit besonderen Aufgaben (Adj
+mbA), Gehaltsklassen 17–18
+2
+Beförderungen in einen nächsthöheren Spezialistendienstgrad können frü­
+hestens nach vier Dienstjahren erfolgen.
+3
+Die Einreihung in die jeweils für den Dienstgrad vorgesehene nächsthöhe­
+re Gehaltsklasse setzt in der Regel zehn Dienstjahre im bestehenden Dienst­
+grad und sehr gute Leistungen voraus.
+§ 19
+Vorgesetztendienstgrade
+1
+Vorgesetzte, denen Verantwortung und Aufgaben in der Führung von
+Dienst­ und Fachbereichen übertragen sind, nehmen einen der folgenden
+Vorgesetztendienstgrade ein:
+1.
+Polizeiwachtmeisterin/Polizeiwachtmeister mit Vorgesetztenaufgabe
+(Wm mV), Gehaltsklassen 14–15
+2.
+Polizeifeldweibelin/Polizeifeldweibel mit Vorgesetztenaufgabe (Fw
+mV), Gehaltsklassen 15–16
+3.
+Polizeiadjutantin/Polizeiadjutant mit Vorgesetztenaufgabe (Adj mV),
+Gehaltsklassen 16–20
+2
+Wer gesamtbetriebliche Verantwortung und Führungsfunktionen als Ab­
+teilungsleiterin oder ­leiter oder als Unterabteilungsleiterin oder ­leiter und
+als Polizeioffizierin oder ­offizier ausübt, hat einen der folgenden Offiziers­
+dienstgrade inne:
+1.
+Leutnantin/Leutnant (Lt), Gehaltsklassen 18–19
+2.
+Oberleutnantin/Oberleutnant (Oblt), Gehaltsklassen 20–21
+3.
+Hauptmann (Hptm), Gehaltsklassen 22–24
 
 6
 
-Inkrafttreten
-01.01.1984
-01.01.1999
-01.01.2000
-01.01.2000
-01.01.2004
-01.01.2004
+512.4
+3
 
-Element
-Erlass
-§ 19 Abs. 1
-§ 3 Abs. 2
-§ 4 Abs. 2
-§ 1 Abs. 1
-§ 2 Abs. 1
+Wird Abteilungsleiterinnen oder ­leitern die Stellvertretung der Polizei­
+kommandantin oder des Polizeikommandanten übertragen, nehmen sie den
+Dienstgrad Majorin/Major (Maj) mit den Gehaltsklassen 23–24 ein.
+4
+Der Amtsleiterin oder dem Amtsleiter bzw. der Polizeikommandantin oder
+dem Polizeikommandanten kann einer der folgenden Dienstgrade verliehen
+werden:
+1.
+Majorin/Major (Maj), Gehaltsklassen 23–24
+2.
+Oberstleutnantin/Oberstleutnant (Oberstlt), Gehaltsklassen 25–26
+5
+Beförderungen in einen nächsthöheren Vorgesetztendienstgrad können
+frühestens nach vier Dienstjahren erfolgen.
+6
+Die Einreihung in die jeweils für den Dienstgrad vorgesehene nächsthöhe­
+re Gehaltsklasse setzt in der Regel zehn Dienstjahre im bestehenden Dienst­
+grad und sehr gute Leistungen voraus.
+§ 20
+Mindestdienstjahre
+1
+Die Sicherheitsdirektion kann bei Funktionsdienstgraden in begründeten
+Ausnahmefällen sowie nach Rücksprache mit dem Personalamt funktions­
+gebundene Beförderungen beschliessen, ohne dass die Mindestdauer der
+vorgegebenen Dienstjahre eingehalten wird.
 
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
+5. Übergangsbestimmungen und Inkrafttreten
+§ 21
+Übergangsbestimmungen
+1
+Die Zuger Polizei stellt per Inkrafttreten dieser Verordnung sicher, dass
+die Anstellungsverhältnisse mit allen Mitarbeitenden mit hoheitlicher poli­
+zeilicher Gewalt grad­ und gehaltsmässig der neuen Verordnung entspre­
+chend unter Einhaltung einer Übergangsfrist von längstens zwei Jahren ver­
+bindlich geregelt werden.
+2
+In der Umsetzung des neuen Dienstgradsystems ist die Kostenneutralität
+zu wahren.
 
-GS Fundstelle
-GS 22, 447
-GS 26, 191
-GS 26, 471
-GS 26, 471
-GS 28, 7
-GS 28, 7
+7
 
 512.4
 
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-§ 1 Abs. 1
-§ 2 Abs. 1
-§ 3 Abs. 2
-§ 4 Abs. 2
-§ 19 Abs. 1
-
+Änderungstabelle ­ Nach Beschluss
 Beschluss
-25.10.1983
-06.01.2004
-06.01.2004
-23.11.1999
-23.11.1999
-22.12.1998
+13.11.2018
+
+8
 
 Inkrafttreten
-01.01.1984
-01.01.2004
-01.01.2004
-01.01.2000
-01.01.2000
-01.01.1999
+01.01.2019
+
+Element
+Erlass
 
 Änderung
 Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
 
 GS Fundstelle
-GS 22, 447
-GS 28, 7
-GS 28, 7
-GS 26, 471
-GS 26, 471
-GS 26, 191
+GS 2018/046
 
-7
+512.4
+
+Änderungstabelle ­ Nach Artikel
+Element
+Erlass
+
+Beschluss
+13.11.2018
+
+Inkrafttreten
+01.01.2019
+
+Änderung
+Erstfassung
+
+GS Fundstelle
+GS 2018/046
+
+9
