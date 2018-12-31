@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "861.250"
 title: "Verordnung betreffend den Wohnflächenanteil"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/861.250/versions/2990/show_as_json"
+version: "2019-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/861.250/versions/6541/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4373"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung betreffend den Wohnflächenanteil
 
-Vom 20. Juni 1995 (Stand 1. Juli 2014)
+Vom 20. Juni 1995 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -37,7 +37,7 @@ beschliesst:
 
 ###### § 3
 
-<sup>1</sup> Bei Vorhaben, die eine Baubewilligung erfordern, ist der im Wohnanteilplan Nr. 11962 vom 5. Dezember 1994 des Hochbau- und Planungsamtes vorgeschriebene Mindestwohnflächenanteil einzuhalten, wobei die angegebenen Geschosszahlen als Richtzahlen gelten.
+<sup>1</sup> Bei Vorhaben, die eine Baubewilligung erfordern, ist der im Wohnanteilplan Nr. 11962 vom 5. Dezember 1994 des Hochbau- und Planungsamtes[^2] vorgeschriebene Mindestwohnflächenanteil einzuhalten, wobei die angegebenen Geschosszahlen als Richtzahlen gelten.
 
 <sup>2</sup> Innerhalb der Richtzahlen ist den bestehenden Verhältnissen, namentlich den Eigenschaften des Grundstücks und dem Charakter des Quartiers, Rechnung zu tragen.
 
@@ -65,7 +65,7 @@ beschliesst:
 
 <sup>1</sup> … \*
 
-<sup>2</sup> Bewilligungsbehörde ist das Bau- und Gastgewerbeinspektorat. Es setzt den Wohnflächenanteil im Einzelfall aufgrund des Antrags des Hochbau- und Planungsamtes fest. \*
+<sup>2</sup> Bewilligungsbehörde ist das Bau- und Gastgewerbeinspektorat. Es setzt den Wohnflächenanteil im Einzelfall aufgrund des Antrags des Hochbau- und Planungsamtes[^3] fest. \*
 
 <sup>3</sup> … \*
 
@@ -75,9 +75,9 @@ beschliesst:
 
 ###### § 6 \*
 
-<sup>1</sup> Der Wohnanteilplan Nr. 11962 liegt im Bau- und Gastgewerbeinspektorat und im Hochbau- und Planungsamt öffentlich auf.
+<sup>1</sup> Der Wohnanteilplan Nr. 11962 wird im Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen geführt und liegt im Bau- und Gastgewerbeinspektorat sowie im Hochbau- und Planungsamt[^4] öffentlich auf. \*
 
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^2] Auf den gleichen Zeitpunkt wird die Verordnung betreffend den Wohnflächenanteil vom 29. Januar 1985 aufgehoben.
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^5] Auf den gleichen Zeitpunkt wird die Verordnung betreffend den Wohnflächenanteil vom 29. Januar 1985 aufgehoben.
 
 KB 28.06.1995
 
@@ -92,6 +92,7 @@ KB 28.06.1995
 | 17.06.2014 | 01.07.2014 | § 5 Abs. 2 | geändert | - |
 | 17.06.2014 | 01.07.2014 | § 5 Abs. 3 | aufgehoben | - |
 | 17.06.2014 | 01.07.2014 | § 6 | totalrevidiert | - |
+| 22.05.2018 | 01.01.2019 | § 6 Abs. 1 | geändert | KB 26.05.2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -104,6 +105,10 @@ KB 28.06.1995
 | § 5 Abs. 2 | 17.06.2014 | 01.07.2014 | geändert | - |
 | § 5 Abs. 3 | 17.06.2014 | 01.07.2014 | aufgehoben | - |
 | § 6 | 17.06.2014 | 01.07.2014 | totalrevidiert | - |
+| § 6 Abs. 1 | 22.05.2018 | 01.01.2019 | geändert | KB 26.05.2018 |
 
 [^1]: SG 730.100.
-[^2]: Wirksam seit 29. 6. 1995.
+[^2]: umbenannt in: Abteilung Städtebau und Architektur
+[^3]: umbenannt in: Abteilung Städtebau und Architektur
+[^4]: umbenannt in: Abteilung Städtebau und Architektur
+[^5]: Wirksam seit 29. 6. 1995.
