@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/139"
 title: "Vorsorgereglement vom 20. November 2007 für die Angestellten und die Rentenbeziehenden des Vorsorgewerks des Eidgenössischen Hochschulinstituts für Berufsbildung EHB (VR-EHB)"
 short: "VR-EHB"
 lang: "de"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/139/20180501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-139-20180501-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/139/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-139-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für die Angestellten und die Rentenbeziehenden des
 Vorsorgewerks des Eidgenössischen Hochschulinstituts für
 Berufsbildung (EHB)1
 (VR-EHB)
-vom 20. November 2007 (Stand am 1. Mai 2018)
+vom 20. November 2007 (Stand am 1. Januar 2019)
 
 Inkrafttreten: 1. Juli 2012
 
@@ -24,9 +24,8 @@ Inkrafttreten: 1. Juli 2012
 
 Dieses Vorsorgereglement ist Bestandteil des Anschlussvertrages vom 20. Nov. 2007 für
 das Vorsorgewerk EHB (BBl 2008 6003, 2010 9115, 2012 1537). Es wird in der AS nicht
-veröffentlicht (AS 2012 885, 2013 1011, 2014 3455, 2017 3317, 2018 2511) und kann bei
-PUBLICA bezogen werden. Der Text steht auch unter www.publica.ch > Vorsorgewerke
-zur Verfügung.
+veröffentlicht (AS 2012 885, 2013 1011, 2014 3455, 2017 3317, 2018 2511 4759) und
+kann bei PUBLICA bezogen werden. Der Text steht auch unter www.publica.ch > Vorsorgewerke zur Verfügung.
 
 1
 
