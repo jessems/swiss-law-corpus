@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.112"
 title: "Verordnung über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/101168/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/101171/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19718"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft (LKV)
-vom 05.11.1997 (Stand 01.01.2017)
+vom 05.11.1997 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 41, 44, 45 und 51 des Kantonalen Landwirtschaftsgesetzes
@@ -726,6 +726,61 @@ Auslastung und der Betriebskosten der betroffenen Maschine zu berechnen
 sind; die von der Forschungsanstalt Agroscope Reckenholz-Tänikon (ART)
 empfohlenen Ansätze gelten als Richtwerte.
 
+5a. Schutz der Bienenzucht *
+Art. 26c * Schutzobjekte und -massnahmen
+1
+Belegstationen, die der Bienenzucht dienen, können auf Gesuch der Trägerorganisationen geschützt werden.
+2
+
+a
+
+b
+
+1)
+
+Die Fachstelle Bienen kann als Schutzmassnahmen anordnen, dass
+um A-Belegstationen die folgenden beiden Schutzzonen errichtet werden:
+1
+Kernzone, in der nur Drohnenvölker der Belegstation zugelassen
+sind,
+2
+weitere Zone, in der nur Drohnenvölker der von der Belegstation definierten Rassenlinien zugelassen sind;
+um B-Belegstationen eine Schutzzone errichtet wird, in der nur Bienenvölker der gleichen Rasse wie diejenige der Belegstation zugelassen sind.
+SR 916.013
+
+910.112
+
+14
+
+3
+
+Die Fachstelle Bienen veröffentlicht Schutzmassnahmen im Amtsblatt und im
+jeweiligen Amtsanzeiger.
+Art. 26d *
+
+Verfahren
+1. Gesuche
+1
+Gesuche nach Artikel 26c Absatz 1 sind auf dem amtlichen Formular bei der
+Fachstelle Bienen einzureichen.
+2
+
+Für die Behandlung der Gesuche und den Vollzug der verfügten Massnahmen zieht die Fachstelle Bienen den kantonalen Veterinärdienst bei.
+Art. 26e * 2. Fachkommission
+1
+Das LANAT kann für die materielle Vorprüfung der Gesuche eine Fachkommission ernennen.
+2
+
+Die im Kanton tätigen Rassenzuchtorganisationen, die Dachorganisationen
+der Imkervereine beider Sprachregionen sowie die Organisation der Wanderimkerei schlagen hierfür je eine Person vor.
+3
+
+Die Fachstelle Bienen führt das Sekretariat der Fachkommission.
+
+Art. 26f * 3. Überwachung
+1
+Zur Überwachung der angeordneten Schutzmassnahmen sind die Mitarbeiterinnen und Mitarbeiter des LANAT befugt, Grundstücke und Bienenstände jederzeit zur Kontrolle und Probeentnahme zu betreten.
+
 6 Bewirtschaftungsbeiträge
 Art. 27 *
 Grundsatz
@@ -742,13 +797,10 @@ Kulturlandschaften verloren zu gehen drohen.
 2
 Soweit das kantonale Recht keine abweichenden Bestimmungen enthält, gilt
 für die Ausrichtung der Bewirtschaftungsbeiträge die bundesrechtliche Regelung gemäss DZV.
-1)
 
-SR 916.013
+15
 
 910.112
-
-14
 
 Art. 28 *
 Beitragsberechtigte Personen
@@ -797,9 +849,9 @@ Kontrolle der Bewirtschaftung
 1
 Das LANAT integriert die Kontrollen der Bewirtschaftung in die öffentlichrechtlichen Kontrollen nach der Landwirtschaftsgesetzgebung des Bundes.
 
-15
-
 910.112
+
+16
 
 7 Elementarschäden
 Art. 33
@@ -839,9 +891,9 @@ Es stellt sicher, dass die Bewirtschafterinnen und Bewirtschafter mit den für
 die Geltendmachung der Direktzahlungen zugewiesenen Zugangsdaten Zugriff
 auf die von ihnen hinterlegten Betriebsdaten und die Daten der ihnen eröffneten Verfügungen haben.
 
-910.112
+17
 
-16
+910.112
 
 3
 
@@ -906,9 +958,9 @@ Art. 37 *
 
 BSG 155.21
 
-17
-
 910.112
+
+18
 
 Art. 38 *
 
@@ -921,7 +973,7 @@ Art. 39 *
 Art. 40
 Änderung eines Erlasses
 1
-Die Bodenschutzverordnung vom 4. Juli 1990 wird wie folgt geändert: 2)
+Die Bodenschutzverordnung vom 4. Juli 1990 wird wie folgt geändert: 1)
 Art. 41
 Aufhebung von Erlassen
 1
@@ -959,14 +1011,14 @@ Art. T2-1 * …
 
 T3 … *
 Art. T3-1 * …
-2)
+1)
 
 Aufgehoben durch Änderung vom 29. 10. 2008 der V über die Organisation und die Aufgaben
 der Bau-, Verkehrs- und Energiedirektion, BSG 152.221.191, BAG 08–125
 
-910.112
+19
 
-18
+910.112
 
 T4 … *
 Art. T4-1 * …
@@ -1008,17 +1060,17 @@ Zierformen der Gattungen Cydonia Mill. (Quitte) und Pyrus L. (Birne)
 
 SR 916.205.1
 
-19
+910.112
 Bern, 5. November 1997
 
-910.112
+20
 Im Namen des Regierungsrates
 Die Präsidentin: Zölch
 Der Staatsschreiber: Nuspliger
 
-910.112
+21
 
-20
+910.112
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1241,7 +1293,7 @@ BAG-Fundstelle
 06-109
 06-109
 
-21
+910.112
 Beschluss
 18.10.2006
 18.10.2006
@@ -1289,7 +1341,7 @@ Beschluss
 12.03.2008
 12.03.2008
 
-910.112
+22
 Inkrafttreten
 01.01.2007
 01.01.2007
@@ -1478,7 +1530,7 @@ BAG-Fundstelle
 08-39
 08-39
 
-910.112
+23
 Beschluss
 12.03.2008
 12.03.2008
@@ -1526,7 +1578,7 @@ Beschluss
 30.04.2014
 30.04.2014
 
-22
+910.112
 Inkrafttreten
 31.12.2013
 01.06.2008
@@ -1715,7 +1767,7 @@ BAG-Fundstelle
 14-47
 14-47
 
-23
+910.112
 Beschluss
 30.04.2014
 30.04.2014
@@ -1763,7 +1815,7 @@ Beschluss
 14.12.2016
 14.12.2016
 
-910.112
+24
 Inkrafttreten
 01.01.2014
 01.01.2014
@@ -1952,7 +2004,7 @@ BAG-Fundstelle
 17-001
 17-001
 
-910.112
+25
 Beschluss
 14.12.2016
 14.12.2016
@@ -1988,8 +2040,13 @@ Beschluss
 14.12.2016
 14.12.2016
 14.12.2016
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
 
-24
+910.112
 Inkrafttreten
 01.01.2017
 01.01.2017
@@ -2025,6 +2082,11 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Art. 17 Abs. 2
@@ -2061,6 +2123,11 @@ Titel T4
 Art. T4-1
 Titel T6
 Art. T6-1
+Titel 5a.
+Art. 26c
+Art. 26d
+Art. 26e
+Art. 26f
 
 Änderung
 geändert
@@ -2095,6 +2162,11 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 
@@ -2133,10 +2205,15 @@ BAG-Fundstelle
 17-001
 17-001
 17-001
-
-25
+18-079
+18-079
+18-079
+18-079
+18-079
 
 910.112
+
+26
 
 Änderungstabelle - nach Artikel
 Element
@@ -2359,7 +2436,7 @@ BAG-Fundstelle
 08-39
 08-39
 
-910.112
+27
 Element
 Art. 15
 Art. 15
@@ -2407,7 +2484,7 @@ Art. 17a Abs. 2
 Art. 17a Abs. 3
 Art. 18
 
-26
+910.112
 Beschluss
 03.09.2003
 14.12.2016
@@ -2596,7 +2673,7 @@ BAG-Fundstelle
 17-001
 14-47
 
-27
+910.112
 Element
 Art. 18 Abs. 2
 Art. 19
@@ -2644,7 +2721,7 @@ Art. 20m Abs. 1
 Art. 20m Abs. 2
 Art. 20m Abs. 3
 
-910.112
+28
 Beschluss
 14.12.2016
 03.09.2003
@@ -2833,7 +2910,7 @@ BAG-Fundstelle
 14-47
 17-001
 
-910.112
+29
 Element
 Art. 20m Abs. 4
 Art. 20n
@@ -2862,6 +2939,11 @@ Art. 25 Abs. 4
 Art. 26 Abs. 2
 Art. 26a
 Art. 26b
+Titel 5a.
+Art. 26c
+Art. 26d
+Art. 26e
+Art. 26f
 Art. 27
 Art. 27 Abs. 1
 Art. 28
@@ -2875,13 +2957,8 @@ Art. 30
 Art. 30 Abs. 1
 Art. 30 Abs. 1
 Art. 30 Abs. 4
-Art. 31
-Art. 32
-Art. 33 Abs. 4
-Art. 34
-Art. 34 Abs. 3
 
-28
+910.112
 Beschluss
 30.04.2014
 03.09.2003
@@ -2910,6 +2987,11 @@ Beschluss
 18.10.2006
 18.10.2006
 12.03.2008
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
 18.10.2006
 30.04.2014
 18.10.2006
@@ -2923,11 +3005,6 @@ Beschluss
 26.01.2005
 18.10.2006
 29.06.2011
-18.10.2006
-18.10.2006
-22.10.2003
-29.06.2011
-30.04.2014
 
 Inkrafttreten
 01.01.2014
@@ -2957,6 +3034,11 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.06.2008
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2007
 01.01.2014
 01.01.2007
@@ -2970,11 +3052,6 @@ Inkrafttreten
 01.04.2005
 01.01.2007
 01.08.2011
-01.01.2007
-01.01.2007
-01.01.2004
-01.08.2011
-01.01.2014
 
 Änderung
 aufgehoben
@@ -3004,6 +3081,11 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -3014,11 +3096,6 @@ aufgehoben
 geändert
 geändert
 Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -3051,6 +3128,11 @@ BAG-Fundstelle
 06-109
 06-109
 08-39
+18-079
+18-079
+18-079
+18-079
+18-079
 06-109
 14-47
 06-109
@@ -3064,14 +3146,14 @@ BAG-Fundstelle
 05-11
 06-109
 11-64
-06-109
-06-109
-03-97
-11-64
-14-47
 
-29
+910.112
 Element
+Art. 31
+Art. 32
+Art. 33 Abs. 4
+Art. 34
+Art. 34 Abs. 3
 Art. 34 Abs. 3, f
 Art. 34 Abs. 3, f
 Art. 34 Abs. 3, i
@@ -3107,8 +3189,13 @@ Art. T6-1
 Titel A1
 Art. A1-1
 
-910.112
+30
 Beschluss
+18.10.2006
+18.10.2006
+22.10.2003
+29.06.2011
+30.04.2014
 30.04.2014
 14.12.2016
 14.12.2016
@@ -3145,6 +3232,11 @@ Beschluss
 12.03.2008
 
 Inkrafttreten
+01.01.2007
+01.01.2007
+01.01.2004
+01.08.2011
+01.01.2014
 01.01.2014
 01.01.2017
 01.01.2017
@@ -3184,6 +3276,11 @@ Inkrafttreten
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -3217,6 +3314,11 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+06-109
+06-109
+03-97
+11-64
+14-47
 14-47
 17-001
 17-001
