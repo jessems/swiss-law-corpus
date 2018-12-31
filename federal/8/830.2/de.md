@@ -4,459 +4,317 @@ sr: "830.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/820"
 title: "Bundesgesetz vom 16. Juni 2017 über die Anstalt zur Verwaltung der Ausgleichsfonds von AHV, IV und EO (Ausgleichsfondsgesetz)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/820/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-820-20180101-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/820/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2017-820-20190101-de-xml-6.xml"
+format: "akn"
 ---
-
-Bundesgesetz
-über die Anstalt zur Verwaltung der Ausgleichsfonds
-von AHV, IV und EO
 
 830.2
 
+Bundesgesetz<br>über die Anstalt zur Verwaltung der Ausgleichsfonds von AHV, IV und EO
+
 (Ausgleichsfondsgesetz)
-vom 16. Juni 2017 (Stand am 1. Januar 2018)
+
+vom 16. Juni 2017 (Stand am 1. Januar 2019)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 59 Absatz 4, 61 Absatz 4, 112 Absatz 1 sowie
-116 Absätze 3 und 4 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrats vom 18. Dezember 20152,
+
+gestützt auf die Artikel 59 Absatz 4, 61 Absatz 4, 112 Absatz 1 sowie 116 Absätze 3 und 4 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrats vom 18. Dezember 2015[^2],
+
 beschliesst:
 
-1. Abschnitt: Rechtsform, Sitz und Aufgabe
-Art. 1
+# 1. Abschnitt: Rechtsform, Sitz und Aufgabe
 
-Rechtsform und Sitz
+###### Art. 1 Rechtsform und Sitz
 
-1–3 …3
-4 Der Bundesrat bestimmt ihren Sitz.
-5 …4
+<sup>1</sup> Für die Verwaltung der Ausgleichsfonds der AHV, der IV und der EO besteht eine öffentlich-rechtliche Anstalt des Bundes mit eigener Rechtspersönlichkeit.
 
-Art. 25
+<sup>2</sup> Die Anstalt organisiert sich selber, soweit dieses Gesetz nichts anderes vorsieht, und führt eine eigene Rechnung.
 
-2. Abschnitt: …
-Art. 3–56
+<sup>3</sup> Sie wird nach betriebswirtschaftlichen Grundsätzen geführt.
 
-3. Abschnitt: Organisation
-Art. 6
+<sup>4</sup> Der Bundesrat bestimmt ihren Sitz.
 
-Organe
+<sup>5</sup> Die Anstalt wird unter der Bezeichnung «compenswiss (Ausgleichsfonds AHV/IV/EO)» / «compenswiss (Fonds de compensation AVS/AI/APG)» / «compenswiss (Fondi di compensazione AVS/AI/IPG)» / «compenswiss (Fonds da cumpensaziun AVS/AI/ UCG)» im Handelsregister eingetragen.
+
+###### Art. 2 Aufgabe
+
+Die Anstalt verwaltet die folgenden Ausgleichsfonds:
+
+- a. den Ausgleichsfonds der Alters- und Hinterlassenenversicherung (AHV-Ausgleichsfonds) nach Artikel 107 des Bundesgesetzes vom 20. Dezember 1946[^3] über die Alters- und Hinterlassenenversicherung (AHVG);
+- b. den Ausgleichsfonds der Invalidenversicherung (IV-Ausgleichsfonds) nach Artikel 79 des Bundesgesetzes vom 19. Juni 1959[^4] über die Invalidenversicherung (IVG);
+- c. den Ausgleichsfonds der Erwerbsersatzordnung (EO-Ausgleichsfonds) nach Artikel 28 des Erwerbsersatzgesetzes vom 25. September 1952[^5].
+
+# 2. Abschnitt: Vermögensverwaltung, Rechtsgeschäfte und Haftung
+
+###### Art. 3 Vermögensverwaltung
+
+<sup>1</sup> Die Ausgleichsfonds bilden innerhalb der Anstalt getrennte Vermögen. Sie werden gemeinsam verwaltet.
+
+<sup>2</sup> Für jeden Ausgleichsfonds ist ein eigenes Anlage- und Risikoprofil zu erstellen.
+
+<sup>3</sup> Die Vermögen der Ausgleichsfonds werden grundsätzlich gemeinsam angelegt. Die Anteile der Ausgleichsfonds am gemeinsam angelegten Vermögen und am Anlageergebnis richten sich nach ihrer jeweiligen Beteiligung an den einzelnen Anlagen.
+
+<sup>4</sup> Die Aktiven der Ausgleichsfonds sind so zu bewirtschaften, dass für jeden Ausgleichsfonds das bestmögliche Verhältnis zwischen Sicherheit und marktkonformem Ertrag entsprechend seinem Anlage- und Risikoprofil gewährleistet ist.
+
+<sup>5</sup>
+
+Für jeden Ausgleichsfonds ist jederzeit genügend Liquidität bereitzuhalten, um den Ausgleichskassen:
+
+- a. die Abrechnungssaldi zu ihren Gunsten zu vergüten; und
+- b. die zur Erbringung der gesetzlichen Leistungen der AHV, IV und EO nötigen Vorschüsse zu gewähren.
+
+<sup>6</sup> Eine Querfinanzierung zwischen den Ausgleichsfonds ist untersagt; ausgenommen sind kurzfristige Geldflüsse in der Tresorerie.
+
+###### Art. 4 Rechtsgeschäfte
+
+Die Anstalt kann alle zur Erfüllung ihrer Aufgabe nach Artikel 2 notwendigen Rechtsgeschäfte tätigen, insbesondere Effekten und andere Finanzinstrumente sowie Immobilien erwerben und veräussern.
+
+###### Art. 5 Haftung
+
+Die Anstalt haftet für Verbindlichkeiten mit ihrem Gesamtvermögen.
+
+# 3. Abschnitt: Organisation
+
+###### Art. 6 Organe
 
 Die Organe der Anstalt sind:
 
-AS 2017 7563
-1
-SR 101
-2
-BBl 2016 311
-3
-Tritt am 1. Jan. 2019 in Kraft.
-4
-Tritt am 1. Jan. 2019 in Kraft.
-5
-Tritt am 1. Jan. 2019 in Kraft.
-6
-Tritt am 1. Jan. 2019 in Kraft.
+- a. der Verwaltungsrat;
+- b. die Geschäftsleitung;
+- c. die Revisionsstelle.
 
-1
+###### Art. 7 Verwaltungsrat
 
-830.2
+<sup>1</sup> Der Verwaltungsrat ist das oberste Leitungsorgan.
 
-Allgemeiner Teil des Sozialversicherungsrechts
+<sup>2</sup> Er besteht aus elf fachkundigen Mitgliedern; diese müssen Gewähr für eine einwandfreie Geschäftstätigkeit bieten. Die schweizerischen Arbeitgeber- und Arbeitnehmerverbände und der Bund müssen angemessen vertreten sein.
 
-a.
+<sup>3</sup> Der Bundesrat legt das Anforderungsprofil für die Mitglieder des Verwaltungsrats fest.
 
-der Verwaltungsrat;
+<sup>4</sup> Er wählt die Mitglieder für eine Amtsdauer von vier Jahren und bezeichnet die Präsidentin oder den Präsidenten und die Vizepräsidentin oder den Vizepräsidenten. Er kann die Mitglieder zweimal wiederwählen. Er kann sie aus wichtigen Gründen jederzeit abberufen.
 
-b.
+<sup>5</sup> Er legt das Honorar der Mitglieder des Verwaltungsrats und die weiteren Vertragsbedingungen fest.
 
-die Geschäftsleitung;
+<sup>6</sup> Der Vertrag zwischen den Mitgliedern des Verwaltungsrats und der Anstalt untersteht dem öffentlichen Recht. Ergänzend sind die Bestimmungen des Obligationenrechts[^6] sinngemäss anwendbar.
 
-c.
+<sup>7</sup> Die Mitglieder des Verwaltungsrats müssen ihre Aufgaben und Pflichten mit aller Sorgfalt erfüllen und die Interessen der Anstalt in guten Treuen wahren. Sie sind während der Zugehörigkeit zum Verwaltungsrat und nach deren Beendigung zur Verschwiegenheit über amtliche Angelegenheiten verpflichtet.
 
-die Revisionsstelle.
+<sup>8</sup> Sie müssen vor ihrer Wahl dem Bundesrat ihre Interessenbindungen offenlegen und Veränderungen während der Mitgliedschaft unverzüglich melden. Der Verwaltungsrat informiert darüber im Lagebericht (Art. 16 Abs. 1 Bst. b).
 
-Art. 7
+###### Art. 8 Aufgaben des Verwaltungsrats
 
-Verwaltungsrat
+<sup>1</sup>
 
-1 Der Verwaltungsrat ist das oberste Leitungsorgan.
-2 Er besteht aus elf fachkundigen Mitgliedern; diese müssen Gewähr für eine ein-
+Der Verwaltungsrat hat folgende Aufgaben:
 
-wandfreie Geschäftstätigkeit bieten. Die schweizerischen Arbeitgeber- und Arbeitnehmerverbände und der Bund müssen angemessen vertreten sein.
-3 Der Bundesrat legt das Anforderungsprofil für die Mitglieder des Verwaltungsrats
+- a. Er erlässt das Organisationsreglement der Anstalt und unterbreitet dieses dem Eidgenössischen Departement des Innern (EDI) zur Genehmigung.
+- b. Er erlässt das Anlagereglement und legt die strategische Vermögensanlage fest.
+- c. Er erlässt die Personalverordnung der Anstalt und unterbreitet diese dem Bundesrat zur Genehmigung.
+- d. Er trifft die organisatorischen und die vertraglichen Vorkehren zur Wahrung der Interessen der Anstalt und zur Verhinderung von Interessenkollisionen.
+- e. Er bewilligt den Personaletat der Anstalt.
+- f. Er entscheidet über die Begründung, die Änderung und die Auflösung des Arbeitsverhältnisses mit der Direktorin oder dem Direktor und den übrigen Mitgliedern der Geschäftsleitung.
+- g. Er beaufsichtigt die Geschäftsleitung.
+- h. Er sorgt für ein der Anstalt angepasstes internes Kontrollsystem und Risikomanagement.
+- i. Er stellt die Zahlungsbereitschaft der Anstalt als Unternehmen und für jeden Ausgleichsfonds sicher.
+- j. Er legt die Bilanzierungs- und Bewertungsgrundsätze im Rahmen der Vorgaben des Bundesrates nach Artikel 13 Absatz 3 fest.
+- k. Er verabschiedet das Budget für die Betriebs- und Verwaltungsausgaben der Anstalt.
+- l. Er erstellt und verabschiedet den Geschäftsbericht nach Artikel 16; er unterbreitet ihn dem Bundesrat zur Genehmigung und beantragt gleichzeitig seine Entlastung.
+- m. Er veröffentlicht den Geschäftsbericht nach der Genehmigung durch den Bundesrat.
+- n. Er orientiert die Öffentlichkeit über die erzielten Anlageergebnisse der Ausgleichsfonds.
+- o. Er vertritt die Anstalt als Vertragspartei im Sinne von Artikel 32*d* Absatz 2 des Bundespersonalgesetzes vom 24. März 2000[^7] (BPG).
 
-fest.
-4 Er wählt die Mitglieder für eine Amtsdauer von vier Jahren und bezeichnet die
+<sup>2</sup> Der Verwaltungsrat kann die Vorbereitung und Ausführung seiner Beschlüsse einzelnen Ausschüssen zuweisen und ihnen damit zusammenhängende Entscheidungsbefugnisse übertragen. Er hat für eine angemessene Berichterstattung an seine Mitglieder zu sorgen.
 
-Präsidentin oder den Präsidenten und die Vizepräsidentin oder den Vizepräsidenten.
-Er kann die Mitglieder zweimal wiederwählen. Er kann sie aus wichtigen Gründen
-jederzeit abberufen.
-5 Er legt das Honorar der Mitglieder des Verwaltungsrats und die weiteren Vertrags-
+###### Art. 9 Geschäftsleitung
 
-bedingungen fest.
-6 Der Vertrag zwischen den Mitgliedern des Verwaltungsrats und der Anstalt unter-
+<sup>1</sup> Die Geschäftsleitung ist das operative Organ der Anstalt. Sie steht unter der Leitung einer Direktorin oder eines Direktors.
 
-steht dem öffentlichen Recht. Ergänzend sind die Bestimmungen des Obligationenrechts7 sinngemäss anwendbar.
-7 Die Mitglieder des Verwaltungsrats müssen ihre Aufgaben und Pflichten mit aller
+<sup>2</sup>
 
-Sorgfalt erfüllen und die Interessen der Anstalt in guten Treuen wahren. Sie sind
-während der Zugehörigkeit zum Verwaltungsrat und nach deren Beendigung zur
-Verschwiegenheit über amtliche Angelegenheiten verpflichtet.
-8 Sie müssen vor ihrer Wahl dem Bundesrat ihre Interessenbindungen offenlegen
+Die Geschäftsleitung hat insbesondere folgende Aufgaben:
 
-und Veränderungen während der Mitgliedschaft unverzüglich melden. Der Verwaltungsrat informiert darüber im Lagebericht (Art. 16 Abs. 1 Bst. b).
-Art. 8
+- a. Sie führt die Geschäfte.
+- b. Sie bereitet die Geschäfte des Verwaltungsrats sowie der Ausschüsse vor.
+- c. Sie erstellt das Budget für die Betriebs- und Verwaltungsausgaben der Anstalt.
+- d. Sie berichtet dem Verwaltungsrat regelmässig und bei besonderen Ereignissen unverzüglich.
+- e. Sie vertritt die Anstalt nach aussen.
+- f. Sie entscheidet über die Begründung, die Änderung und die Auflösung der Arbeitsverhältnisse mit dem Personal der Anstalt; vorbehalten bleibt Artikel 8 Absatz 1 Buchstabe f.
+- g. Sie erfüllt alle Aufgaben, für die nach diesem Gesetz, nach dem Organisationsreglement oder nach den Vorgaben des Verwaltungsrats kein anderes Organ zuständig ist.
 
-Aufgaben des Verwaltungsrats
+<sup>3</sup> Das Organisationsreglement regelt die Einzelheiten.
 
-1 Der Verwaltungsrat hat folgende Aufgaben:
+<sup>4</sup> Die Direktorin oder der Direktor nimmt an den Sitzungen des Verwaltungsrats mit beratender Stimme teil.
 
-7
+###### Art. 10 Revisionsstelle
 
-2
+<sup>1</sup> Der Bundesrat wählt die Revisionsstelle auf Antrag des Verwaltungsrates. Der Revisionsstelle obliegt die Revision der Anstalt einschliesslich der Jahresrechnungen der AHV, IV und EO. Sie prüft die Jahresrechnung der Vermögensbewirtschaftung und kontrolliert, ob ein internes Kontrollsystem und ein Risikomanagement vorhanden sind; sie prüft auch die Angaben des Lageberichts (Art. 16 Abs. 1 Bst. b) zur Personalentwicklung.
 
-a.
+<sup>2</sup> Die Bestimmungen des Aktienrechts zur ordentlichen Revision sind sinngemäss anwendbar.
 
-Er erlässt das Organisationsreglement der Anstalt und unterbreitet dieses
-dem Eidgenössischen Departement des Innern (EDI) zur Genehmigung.
+<sup>3</sup> Die Revisionsstelle erstattet dem Verwaltungsrat und dem Bundesrat umfassend Bericht über das Ergebnis ihrer Prüfung.
 
-b.
+<sup>4</sup> Die Anstalt hat bei der vertraglichen Ausgestaltung ihrer Geschäftsbeziehungen mit Depotbanken sicherzustellen, dass ihre Revisionsstelle Zugang zu den relevanten Ergebnissen der externen Revision der Depotbanken hat. Sofern dies vertraglich vorgesehen ist, kann die Revisionsstelle der Anstalt die Revisionsstelle der Depotbanken mit zusätzlichen Prüfungen beauftragen.
 
-Er erlässt das Anlagereglement und legt die strategische Vermögensanlage
-fest.
+# 4. Abschnitt: Personal
 
-c.
+###### Art. 11 Anstellungsverhältnisse
 
-Er erlässt die Personalverordnung der Anstalt und unterbreitet diese dem
-Bundesrat zur Genehmigung.
+<sup>1</sup> Die Geschäftsleitung und das übrige Personal unterstehen dem BPG[^8].
 
-d.
+<sup>2</sup> Die Anstalt ist Arbeitgeberin im Sinne von Artikel 3 Absatz 2 BPG.
 
-Er trifft die organisatorischen und die vertraglichen Vorkehren zur Wahrung
-der Interessen der Anstalt und zur Verhinderung von Interessenkollisionen.
+<sup>3</sup> Der Verwaltungsrat regelt in der Personalverordnung der Anstalt insbesondere die Entlöhnung, die Nebenleistungen und die weiteren Vertragsbedingungen.
 
-SR 220
+###### Art. 12 Berufliche Vorsorge
 
-Ausgleichsfondsgesetz
+Die Geschäftsleitung und das übrige Personal sind nach den Artikeln 32*a*–32*m* BPG[^9] bei PUBLICA versichert.
 
-830.2
+# 5. Abschnitt: Rechnung, Verwaltungskosten, Geschäftsbericht und Steuern
 
-e.
+###### Art. 13 Rechnungslegung
 
-Er bewilligt den Personaletat der Anstalt.
+<sup>1</sup> Die Rechnungslegung stellt die Vermögens-, Finanz- und Ertragslage der Anstalt den tatsächlichen Verhältnissen entsprechend dar.
 
-f.
+<sup>2</sup> Sie beachtet die Grundsätze der ordnungsgemässen Rechnungslegung, insbesondere die Wesentlichkeit, die Vollständigkeit, die Verständlichkeit, die Stetigkeit und die Bruttodarstellung.
 
-Er entscheidet über die Begründung, die Änderung und die Auflösung des
-Arbeitsverhältnisses mit der Direktorin oder dem Direktor und den übrigen
-Mitgliedern der Geschäftsleitung.
+<sup>3</sup> Der Bundesrat kann Vorschriften über die Rechnungslegung erlassen.
 
-g.
+<sup>4</sup> Die aus den Rechnungslegungsgrundsätzen abgeleiteten Bilanzierungs- und Bewertungsregeln sind im Anhang zur Bilanz offenzulegen.
 
-Er beaufsichtigt die Geschäftsleitung.
+###### Art. 14 Rechnungsführung
 
-h.
+<sup>1</sup> Die Anstalt ist für die Rechnungsführung der Vermögensbewirtschaftung einschliesslich ihrer dadurch entstehenden Betriebs- und Verwaltungskosten verantwortlich. Sie weist monatlich das Finanzergebnis den drei Ausgleichsfonds anteilsmässig im Verhältnis ihrer Beteiligung an den jeweiligen Anlagen zu.
 
-Er sorgt für ein der Anstalt angepasstes internes Kontrollsystem und Risikomanagement.
+<sup>2</sup> Die Anstalt erstellt eine aggregierte Anstaltsrechnung; sie stützt sich dabei auf die von der Zentralen Ausgleichsstelle nach Artikel 71 Absatz 1<sup>bis</sup> AHVG[^10] erstellten Jahresrechnungen von AHV, IV und EO.
 
-i.
+###### Art. 15 Betriebs- und Verwaltungskosten
 
-Er stellt die Zahlungsbereitschaft der Anstalt als Unternehmen und für jeden
-Ausgleichsfonds sicher.
+Die Betriebs- und Verwaltungskosten der Anstalt werden den drei Ausgleichsfonds im Verhältnis zu ihrem Gesamtvermögen anteilsmässig belastet.
 
-j.
+###### Art. 16 Geschäftsbericht
 
-Er legt die Bilanzierungs- und Bewertungsgrundsätze im Rahmen der Vorgaben des Bundesrates nach Artikel 13 Absatz 3 fest.
+<sup>1</sup>
 
-k.
+Der Geschäftsbericht enthält:
 
-Er verabschiedet das Budget für die Betriebs- und Verwaltungsausgaben der
-Anstalt.
+- a. die Jahresrechnung der Anstalt;
+- b. den Lagebericht der Anstalt;
+- c. die von der Zentralen Ausgleichsstelle nach Artikel 71 Absatz 1<sup>bis</sup> AHVG[^11] erstellten separaten Jahresrechnungen der AHV, IV und EO.
 
-l.–n. …8
-o.
+<sup>2</sup> Die Jahresrechnungen der Anstalt sowie der drei Sozialversicherungen setzen sich zusammen aus der Bilanz, der Erfolgsrechnung und dem Anhang. Die Jahresrechnung der Anstalt gibt insbesondere Auskunft über den Bestand und die Entwicklung der Anlagen.
 
-Er vertritt die Anstalt als Vertragspartei im Sinne von Artikel 32d Absatz 2
-des Bundespersonalgesetzes vom 24. März 20009 (BPG).
+<sup>3</sup> Der Lagebericht der Anstalt enthält insbesondere Angaben über das Risikomanagement, die Personalentwicklung und die Interessenbindungen nach Artikel 7 Absatz 8.
 
-2 Der
+<sup>4</sup> Der Verwaltungsrat schliesst den Geschäftsbericht auf Ende des Kalenderjahres ab.
 
-Verwaltungsrat kann die Vorbereitung und Ausführung seiner Beschlüsse
-einzelnen Ausschüssen zuweisen und ihnen damit zusammenhängende Entscheidungsbefugnisse übertragen. Er hat für eine angemessene Berichterstattung an seine
-Mitglieder zu sorgen.
-Art. 9
+###### Art. 17 Steuern
 
-Geschäftsleitung
+Die Anstalt ist von den direkten Steuern des Bundes, der Kantone und Gemeinden sowie von den Erbschafts- und Schenkungssteuern der Kantone und Gemeinden befreit. Vorbehalten bleibt die Erhebung von Kapitalsteuern für Grundeigentum, das keine notwendige und unmittelbare Beziehung zur Verwaltungstätigkeit der Ausgleichsfonds hat.
 
-1 Die Geschäftsleitung ist das operative Organ der Anstalt. Sie steht unter der Lei-
+# 6. Abschnitt: Aufsicht
 
-tung einer Direktorin oder eines Direktors.
-2 Die Geschäftsleitung hat insbesondere folgende Aufgaben:
+###### Art. 18
 
-8
-9
+<sup>1</sup> Die Anstalt untersteht der administrativen Aufsicht des Bundesrates.
 
-a.
+<sup>2</sup>
 
-Sie führt die Geschäfte.
+Der Bundesrat übt seine Aufsicht insbesondere aus durch:
 
-b.
+- a. die Wahl und Abberufung der Mitglieder des Verwaltungsrats, dessen Präsidentin oder Präsidenten und dessen Vizepräsidentin oder Vizepräsidenten;
+- b. die Genehmigung der Personalverordnung der Anstalt;
+- c. die Genehmigung des Geschäftsberichts;
+- d. die Entlastung des Verwaltungsrats.
 
-Sie bereitet die Geschäfte des Verwaltungsrats sowie der Ausschüsse vor.
+<sup>3</sup> Er kann jederzeit Einsicht in sämtliche Geschäftsunterlagen der Anstalt nehmen und sich über deren Geschäftstätigkeit informieren lassen.
 
-c.
+<sup>4</sup> Das EDI kann bestimmte Sachverhalte durch die Revisionsstelle abklären lassen.
 
-Sie erstellt das Budget für die Betriebs- und Verwaltungsausgaben der Anstalt.
+<sup>5</sup> Die Anstalt verkehrt mit dem Bundesrat über das EDI.
 
-d.
+# 7. Abschnitt: Schlussbestimmungen
 
-Sie berichtet dem Verwaltungsrat regelmässig und bei besonderen Ereignissen unverzüglich.
+###### Art. 19 Errichtung der Anstalt
 
-e.
+<sup>1</sup> Die Ausgleichsfonds der AHV, der IV und der EO werden in die Anstalt überführt und verlieren ihre Rechtspersönlichkeit. Im gleichen Zeitpunkt erlangt die Anstalt eigene Rechtspersönlichkeit. Die Anstalt tritt in die bisher geltenden Rechtsverhältnisse ein und regelt diese neu, wo dies erforderlich ist.
 
-Sie vertritt die Anstalt nach aussen.
+<sup>2</sup> Der Bundesrat bestimmt den Zeitpunkt der Überführung. Er beschliesst die Eröffnungsbilanz der Anstalt, fasst alle für die Überführung notwendigen Beschlüsse und trifft alle weiteren hierzu erforderlichen Vorkehren.
 
-f.
+<sup>3</sup> Die Überführung der drei Ausgleichsfonds und die Errichtung der Anstalt sind von jeglichen direkten und indirekten Steuern des Bundes, der Kantone und der Gemeinden befreit. Eintragungen in das Grundbuch, in das Handelsregister und in andere öffentliche Register im Zusammenhang mit der Umsetzung der Überführung sind steuer- und gebührenfrei.
 
-Sie entscheidet über die Begründung, die Änderung und die Auflösung der
-Arbeitsverhältnisse mit dem Personal der Anstalt; vorbehalten bleibt Artikel 8 Absatz 1 Buchstabe f.
+<sup>4</sup> Auf die Errichtung der Anstalt sind die Bestimmungen des Fusionsgesetzes vom 3. Oktober 2003[^12] nicht anwendbar.
 
-Tritt am 1. Jan. 2019 in Kraft.
-SR 172.220.1
+###### Art. 20 Übergang der Arbeitsverhältnisse
 
-3
+<sup>1</sup> Die Arbeitsverhältnisse des Personals der bisherigen Geschäftsstelle gehen auf den vom Bundesrat festzulegenden Zeitpunkt auf die Anstalt über und sind ab diesem Zeitpunkt ihrem Personalrecht unterstellt.
 
-830.2
+<sup>2</sup> Die Anstalt ersetzt die bisherigen Verträge innerhalb einer angemessenen Frist durch auf die neue Arbeitgeberin lautende Verträge. In diesen darf keine Probezeit vorgesehen werden.
 
-Allgemeiner Teil des Sozialversicherungsrechts
+<sup>3</sup> Es besteht kein Anspruch auf Weiterführung der Funktion, des Arbeitsbereichs, des Arbeitsortes und der organisatorischen Eingliederung. Hingegen besteht während der Dauer eines Jahres Anspruch auf den bisherigen Lohn. Die bei den Ausgleichsfonds der AHV, der IV und der EO vor Inkrafttreten dieses Gesetzes geleisteten Dienstjahre werden angerechnet.
 
-g.
+<sup>4</sup> Beschwerden des Personals, die im Zeitpunkt des Übergangs der Arbeitsverhältnisse hängig sind, werden nach bisherigem Recht beurteilt.
 
-Sie erfüllt alle Aufgaben, für die nach diesem Gesetz, nach dem Organisationsreglement oder nach den Vorgaben des Verwaltungsrats kein anderes
-Organ zuständig ist.
+###### Art. 21 Zuständige Arbeitgeberin
 
-3 Das Organisationsreglement regelt die Einzelheiten.
-4 Die Direktorin oder der Direktor nimmt an den Sitzungen des Verwaltungsrats mit
+<sup>1</sup>
 
-beratender Stimme teil.
-Art. 10
+Die Anstalt gilt als zuständige Arbeitgeberin für die Angestellten sowie die Rentenbezügerinnen und -bezüger:
 
-Revisionsstelle
+- a. die der Geschäftsstelle nach bisherigem Recht zugeordnet sind; und
+- b. deren Alters-, Hinterlassenen- oder Invalidenrenten aus der beruflichen Vorsorge vor dem Inkrafttreten dieses Gesetzes bei PUBLICA zu laufen begonnen haben.
 
-1 Der Bundesrat wählt die Revisionsstelle auf Antrag des Verwaltungsrates. Der
+<sup>2</sup> Die Anstalt gilt ebenfalls als zuständige Arbeitgeberin, wenn eine Invalidenrente nach Inkrafttreten dieses Gesetzes zu laufen beginnt, die Arbeitsunfähigkeit, deren Ursache zur Invalidität geführt hat, aber vor dem Inkrafttreten dieses Gesetzes eingetreten ist.
 
-Revisionsstelle obliegt die Revision der Anstalt einschliesslich der Jahresrechnungen der AHV, IV und EO. Sie prüft die Jahresrechnung der Vermögensbewirtschaftung und kontrolliert, ob ein internes Kontrollsystem und ein Risikomanagement
-vorhanden sind; sie prüft auch die Angaben des Lageberichts (Art. 16 Abs. 1 Bst. b)
-zur Personalentwicklung.
-2 Die Bestimmungen des Aktienrechts zur ordentlichen Revision sind sinngemäss
+###### Art. 22 Schulden des IV-Ausgleichsfonds gegenüber dem AHV‑Ausgleichsfonds
 
-anwendbar.
-3 Die Revisionsstelle erstattet dem Verwaltungsrat und dem Bundesrat umfassend
+<sup>1</sup> Bis zur vollständigen Entschuldung der IV wird der Anteil des Bestands an flüssigen Mitteln und Anlagen des IV-Ausgleichsfonds, der am Ende des Rechnungsjahres 50 Prozent der Jahresausgaben der IV übersteigt, dem AHV-Ausgleichsfonds gutgeschrieben.
 
-Bericht über das Ergebnis ihrer Prüfung.
-4 Die Anstalt hat bei der vertraglichen Ausgestaltung ihrer Geschäftsbeziehungen
+<sup>2</sup> In Abweichung von Artikel 78 IVG[^13] übernimmt der Bund für den Zeitraum vom 1. Januar 2011 bis zum 31. Dezember 2017 den jährlichen Zinsaufwand auf dem IV-Verlustvortrag.
 
-mit Depotbanken sicherzustellen, dass ihre Revisionsstelle Zugang zu den relevanten Ergebnissen der externen Revision der Depotbanken hat. Sofern dies vertraglich
-vorgesehen ist, kann die Revisionsstelle der Anstalt die Revisionsstelle der Depotbanken mit zusätzlichen Prüfungen beauftragen.
+<sup>3</sup> Ab dem 1. Januar 2018 legt der Verwaltungsrat für die Verzinsung der Schulden des IV-Ausgleichsfonds gegenüber dem AHV-Ausgleichsfonds einen Zinssatz zu Marktbedingungen fest.
 
-4. Abschnitt: …
-Art. 11 und 1210
-
-5. Abschnitt:
-Rechnung, Verwaltungskosten, Geschäftsbericht und Steuern
-Art. 13
-
-Rechnungslegung
-
-1 Die Rechnungslegung stellt die Vermögens-, Finanz- und Ertragslage der Anstalt
-
-den tatsächlichen Verhältnissen entsprechend dar.
-2 Sie beachtet die Grundsätze der ordnungsgemässen Rechnungslegung, insbesonde-
-
-re die Wesentlichkeit, die Vollständigkeit, die Verständlichkeit, die Stetigkeit und
-die Bruttodarstellung.
-
-10
-
-4
-
-Tritt am 1. Jan. 2019 in Kraft.
-
-Ausgleichsfondsgesetz
-
-830.2
-
-3 Der Bundesrat kann Vorschriften über die Rechnungslegung erlassen.
-4 Die aus den Rechnungslegungsgrundsätzen abgeleiteten Bilanzierungs- und Be-
-
-wertungsregeln sind im Anhang zur Bilanz offenzulegen.
-Art. 1411
-Art. 15
-
-Betriebs- und Verwaltungskosten
-
-Die Betriebs- und Verwaltungskosten der Anstalt werden den drei Ausgleichsfonds
-im Verhältnis zu ihrem Gesamtvermögen anteilsmässig belastet.
-Art. 1612
-Art. 17
-
-Steuern
-
-Die Anstalt ist von den direkten Steuern des Bundes, der Kantone und Gemeinden
-sowie von den Erbschafts- und Schenkungssteuern der Kantone und Gemeinden
-befreit. Vorbehalten bleibt die Erhebung von Kapitalsteuern für Grundeigentum, das
-keine notwendige und unmittelbare Beziehung zur Verwaltungstätigkeit der Ausgleichsfonds hat.
-
-6. Abschnitt: Aufsicht
-Art. 18
-1 Die Anstalt untersteht der administrativen Aufsicht des Bundesrates.
-2 Der Bundesrat übt seine Aufsicht insbesondere aus durch:
-
-a.
-
-die Wahl und Abberufung der Mitglieder des Verwaltungsrats, dessen Präsidentin oder Präsidenten und dessen Vizepräsidentin oder Vizepräsidenten;
-
-b.
-
-die Genehmigung der Personalverordnung der Anstalt;
-
-c.
-
-die Genehmigung des Geschäftsberichts;
-
-d.
-
-die Entlastung des Verwaltungsrats.
-
-3 Er kann jederzeit Einsicht in sämtliche Geschäftsunterlagen der Anstalt nehmen
-
-und sich über deren Geschäftstätigkeit informieren lassen.
-4 Das EDI kann bestimmte Sachverhalte durch die Revisionsstelle abklären lassen.
-5 Die Anstalt verkehrt mit dem Bundesrat über das EDI.
-
-11
-12
-
-Tritt am 1. Jan. 2019 in Kraft.
-Tritt am 1. Jan. 2019 in Kraft.
-
-5
-
-830.2
-
-Allgemeiner Teil des Sozialversicherungsrechts
-
-7. Abschnitt: Schlussbestimmungen
-Art. 19
-
-Errichtung der Anstalt
-
-1 …13
-2 Der Bundesrat bestimmt den Zeitpunkt der Überführung. Er beschliesst die Eröff-
-
-nungsbilanz der Anstalt, fasst alle für die Überführung notwendigen Beschlüsse und
-trifft alle weiteren hierzu erforderlichen Vorkehren.
-3 Die Überführung der drei Ausgleichsfonds und die Errichtung der Anstalt sind von
-
-jeglichen direkten und indirekten Steuern des Bundes, der Kantone und der Gemeinden befreit. Eintragungen in das Grundbuch, in das Handelsregister und in andere
-öffentliche Register im Zusammenhang mit der Umsetzung der Überführung sind
-steuer- und gebührenfrei.
-4 Auf die Errichtung der Anstalt sind die Bestimmungen des Fusionsgesetzes vom
-
-3. Oktober 200314 nicht anwendbar.
-Art. 20
-
-Übergang der Arbeitsverhältnisse
-
-1 Die Arbeitsverhältnisse des Personals der bisherigen Geschäftsstelle gehen auf den
-
-vom Bundesrat festzulegenden Zeitpunkt auf die Anstalt über und sind ab diesem
-Zeitpunkt ihrem Personalrecht unterstellt.
-2 Die Anstalt ersetzt die bisherigen Verträge innerhalb einer angemessenen Frist
-
-durch auf die neue Arbeitgeberin lautende Verträge. In diesen darf keine Probezeit
-vorgesehen werden.
-3 Es besteht kein Anspruch auf Weiterführung der Funktion, des Arbeitsbereichs,
-
-des Arbeitsortes und der organisatorischen Eingliederung. Hingegen besteht während der Dauer eines Jahres Anspruch auf den bisherigen Lohn. Die bei den Ausgleichsfonds der AHV, der IV und der EO vor Inkrafttreten dieses Gesetzes geleisteten Dienstjahre werden angerechnet.
-4 Beschwerden des Personals, die im Zeitpunkt des Übergangs der Arbeitsverhält-
-
-nisse hängig sind, werden nach bisherigem Recht beurteilt.
-Art. 2115
-Art. 22
-
-Schulden des IV-Ausgleichsfonds gegenüber
-dem AHV-Ausgleichsfonds
-
-1 Bis zur vollständigen Entschuldung der IV wird der Anteil des Bestands an flüs-
-
-sigen Mitteln und Anlagen des IV-Ausgleichsfonds, der am Ende des Rechnungsjahres 50 Prozent der Jahresausgaben der IV übersteigt, dem AHV-Ausgleichsfonds
-gutgeschrieben.
-13
-14
-15
-
-6
-
-Tritt am 1. Jan. 2019 in Kraft.
-SR 221.301
-Tritt am 1. Jan. 2019 in Kraft.
-
-Ausgleichsfondsgesetz
-
-830.2
-
-2 In Abweichung von Artikel 78 IVG16 übernimmt der Bund für den Zeitraum vom
-
-1. Januar 2011 bis zum 31. Dezember 2017 den jährlichen Zinsaufwand auf dem IVVerlustvortrag.
-3 Ab dem 1. Januar 2018 legt der Verwaltungsrat für die Verzinsung der Schulden
-
-des IV-Ausgleichsfonds gegenüber dem AHV-Ausgleichsfonds einen Zinssatz zu
-Marktbedingungen fest.
-Art. 23
-
-Aufhebung und Änderung anderer Erlasse
+###### Art. 23 Aufhebung und Änderung anderer Erlasse
 
 Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt.
-Art. 24
 
-Referendum und Inkrafttreten
+###### Art. 24 Referendum und Inkrafttreten
 
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Datum des Inkrafttretens:17 1. Januar 2018
-Artikel 1 Absätze 1–3 und 5, 2–5, 8 Absatz 1 Buchstaben l–n, 11, 12, 14, 16, 19 Absatz 1, 21
-sowie Anhang Ziffer I, Ziffer II 1 und 3–6: 1. Januar 2019.
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-16
-17
-
-SR 831.20
-BRB vom 22. Nov. 2017
-
-7
-
-830.2
-
-Allgemeiner Teil des Sozialversicherungsrechts
+Datum des Inkrafttretens:[^14] 1. Januar 2018 <br>Artikel 1 Absätze 1*–*3 und 5, 2*–*5, 8 Absatz 1 Buchstaben l*–*n, 11, 12, 14, 16, 19 Absatz 1, 21 sowie Anhang Ziffer I, Ziffer II 1 und 3*–*6: 1. Januar 2019.
 
 Anhang
+
 (Art. 23)
 
-Aufhebung und Änderung anderer Erlasse
+# Aufhebung und Änderung anderer Erlasse
+
 I
-…18
+
+Das Bundesgesetz vom 13. Juni 2008[^15] über die Sanierung der Invalidenversicherung wird aufgehoben.
+
 II
+
 Die nachstehenden Erlasse werden wie folgt geändert:
-…19
 
-18
-19
+…[^16]
 
-8
-
-Tritt am 1. Jan. 2019 in Kraft.
-Die Änderungen können unter AS 2017 7563 konsultiert werden.
+[^1]: SR 101
+[^2]: BBl 2016 311
+[^3]: SR 831.10
+[^4]: SR 831.20
+[^5]: SR 834.1
+[^6]: SR 220
+[^7]: SR 172.220.1
+[^8]: SR 172.220.1
+[^9]: SR 172.220.1
+[^10]: SR 831.10
+[^11]: SR 831.10
+[^12]: SR 221.301
+[^13]: SR 831.20
+[^14]: BRB vom 22. Nov. 2017
+[^15]: [AS 2010 3835 3839]
+[^16]: Die Änderungen können unter AS 2017 7563 konsultiert werden.

@@ -2,491 +2,321 @@
 jurisdiction: "CH"
 sr: "830.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/820"
-title: "Bundesgesetz vom 16. Juni 2017 über die Anstalt zur Verwaltung der Ausgleichsfonds von AHV, IV und EO (Ausgleichsfondsgesetz)"
+title: "Federal Act of 16 June 2017 on the Institution for the Administration of the Swiss Federal Social Security Funds AHV, IV and EO (Social Security Funds Act)"
 lang: "en"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/820/20180101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2017-820-20180101-en-pdf-a.pdf"
-format: "pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/820/20190101/en/xml/fedlex-data-admin-ch-eli-cc-2017-820-20190101-en-xml-6.xml"
+format: "akn"
 ---
 
 830.2
-English is not an official language of the Swiss Confederation. This translation is
-provided for information purposes only and has no legal force.
 
-Federal Act
-on the Institution for the Administration of the Swiss
-Federal Social Security Funds AHV, IV and EO
+English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
+
+Federal Act<br>on the Institution for the Administration of the Swiss Federal Social Security Funds AHV, IV and EO
+
 (Social Security Funds Act)
-of 16 June 2017 (Status as of 1 January 2018)
+
+of 16 June 2017 (Status as of 1 January 2019)
 
 The Federal Assembly of the Swiss Confederation,
-based on Articles 59 paragraph 4, 61 paragraph 4, 112 paragraph 1 and
-116 paragraphs 3 and 4 of the Federal Constitution1,
-and having considered the Federal Council dispatch dated 18 December 20152,
+
+based on Articles 59 paragraph 4, 61 paragraph 4, 112 paragraph 1 and 116 paragraphs 3 and 4 of the Federal Constitution[^1], <br>and having considered the Federal Council dispatch dated 18 December 2015[^2],
+
 decrees:
 
-Section 1
+# Section 1 Legal Form, Seat and Task
 
-Legal Form, Seat and Task
+###### Art. 1 Legal form and seat
 
-Art. 1
+<sup>1</sup> A public law institution with its own legal personality is established by the Confederation to administer the OASI, InvI and LEC (AHV/AVS, IV/AI, EO/APG) social security funds.
 
-Legal form and seat
+<sup>2</sup> The Institution organises itself, unless this Act provides otherwise, and keeps its own accounts.
 
-1–3 …3
-4 The Federal Council determines its (compenswiss [the Instituion] seat.
-5 …4
+<sup>3</sup> It is run in accordance with business management principles.
 
-Art. 25
+<sup>4</sup> The Federal Council determines its seat.
 
-Section 2
+<sup>5</sup> The Institution is entered in the commercial register under the name «compenswiss (Ausgleichsfonds AHV/IV/EO)» / «compenswiss (Fonds de compensation AVS/AI/APG)» / «compenswiss (Fondi di compensazione AVS/AI/IPG)» / «compenswiss (Fonds da cumpensaziun AVS/AI/UCG)».
 
-…
+###### Art. 2 Task
 
-Art. 3–56
+The Institution administers the following social security funds:
 
-AS 2017 7563
-1
-SR 101
-2
-BBl 2016 311
-3
-Comes into force on 1 Jan. 2019.
-4
-Comes into force on 1 Jan. 2019.
-5
-Comes into force on 1 Jan. 2019.
-6
-Comes into force on 1 Jan. 2019.
+- a. the social security fund for old age and survivors’ insurance (the OASI/AHV/AVS Social Security Fund) under Article 107 of the Federal Act of 20 December 1946[^3] on Old-Age and Survivors Insurance (OASIA/AHVG/LAVS);
+- b. the social security fund for invalidity insurance (InvI/IV/AI Social Security Fund) under Article 79 of the Federal Act of 19 June 1959[^4] on Invalidity Insurance (InvIA/IVG/LAI);
+- c. the social security fund for the loss of earnings compensation scheme (LEC/EO/APG Social Security Fund) under Article 28 of the Loss of Earnings Compensation Act of 25 September 1952[^5] (LECA/EOG/LAPG).
 
-1
+# Section 2 Asset Management, Legal Transactions and Liability
 
-830.2
+###### Art. 3 Asset management
 
-General Part of Social Insurance Law
+<sup>1</sup> Each social security fund has its own segregated pool of assets within the Institution. These are managed jointly.
 
-Section 3
+<sup>2</sup> A separate investment and risk profile is to be defined for each social security fund.
 
-Organisation
+<sup>3</sup> As a rule, the assets of the social security funds are jointly invested. The share of each social security fund in the jointly invested assets and in the return on investment is determined by the degree to which it participates in the individual investments.
 
-Art. 6
+<sup>4</sup> The assets of the social security funds must be managed in such a manner that each social security fund is guaranteed the best possible relationship between security and achieving a return consistent with market conditions in accordance with its investment and risk profile.
 
-Management bodies
+<sup>5</sup>
+
+Each social security fund must retain sufficient liquidity at all times in order that the compensation offices:
+
+- a. may be paid the clearing balances in their favour; and
+- b. may receive the advances required to provide the statutory benefits under the OASI/AHV/AVS, InvI/IV/AI and LEC/EO/APG.
+
+<sup>6</sup> Cross-financing between the social security funds is prohibited; the foregoing does not apply to short-term cash flows within the Treasury.
+
+###### Art. 4 Legal transactions
+
+The Institution may carry out any legal transactions required in order to fulfil its tasks under Article 2, and in particular it may acquire and dispose of securities, other financial instruments and real estate.
+
+###### Art. 5 Liability
+
+The Institution is liable for its obligations with its entire assets.
+
+# Section 3 Organisation
+
+###### Art. 6 Management bodies
 
 The management bodies of the Institution are:
-a.
 
-the Board of Directors;
+- a. the Board of Directors;
+- b. the Executive Board;
+- c. the Auditor.
 
-b.
+###### Art. 7 Board of Directors
 
-the Executive Board;
+<sup>1</sup> The Board of Directors is the supreme governing body.
 
-c.
+<sup>2</sup> It comprises eleven qualified members, who must guarantee irreproachable business conduct. Swiss employer and employee associations and the Confederation must be appropriately represented.
 
-the Auditor.
+<sup>3</sup> The Federal Council determines a profile of requirements for holding office on the Board of Directors.
 
-Art. 7
+<sup>4</sup> It appoints the members for a term of office of four years and names the Chair and Vice-Chair. Each member may be reappointed twice and removed at any time for good cause.
 
-Board of Directors
+<sup>5</sup> The Federal Council determines the fee paid to the members of the Board and their other contractual conditions.
 
-1 The Board of Directors is the supreme governing body.
-2 It comprises eleven qualified members, who must guarantee irreproachable busi-
+<sup>6</sup> The contract between the members of the Board of Directors and the Institution is governed by public law. In addition, the provisions of the Code of Obligations[^6] apply by analogy.
 
-ness conduct. Swiss employer and employee associations and the Confederation
-must be appropriately represented.
+<sup>7</sup> The members of the Board of Directors must perform their tasks and duties with all due diligence and safeguard the Institution’s interests in good faith. They are required to observe secrecy on official matters both during their term of office as members of the Board of Directors and after the termination of their mandate.
 
-3 The Federal Council determines a profile of requirements for holding office on the
+<sup>8</sup> They must disclose their interests to the Federal Council prior to their appointment and give immediate notice of any changes during their membership of the Board. The Board of Directors provides information on such interests in the management report (Art. 16 para. 1 let. b).
 
-Board of Directors.
-4 It appoints the members for a term of office of four years and names the Chair and
+###### Art. 8 Tasks of the Board of Directors
 
-Vice-Chair. Each member may be reappointed twice and removed at any time for
-good cause.
-5 The Federal Council determines the fee paid to the members of the Board and their
+<sup>1</sup>
 
-other contractual conditions.
+The Board of Directors has the following tasks:
 
-6 The contract between the members of the Board of Directors and the Institution is
+- a. It issues the Institution’s organisational regulations and submits these to the Federal Department of Home Affairs (FDHA) for approval.
+- b. It issues the investment regulations and determines the investment strategy.
+- c. It issues the Institution’s personnel ordinance and submits it to the Federal Council for approval.
+- d. It takes organisational and contractual measures to safeguard the Institution’s interests and prevent conflicts of interest.
+- e. It approves the Institution’s personnel budget.
+- f. It decides on the establishment, amendment and termination of the employment relationship with the Chief Executive Officer and the other members the Executive Board.
+- g. It supervises the Executive Board.
+- h. It ensures that the Institution has suitable internal control and risk management systems.
+- i. It ensures the solvency of the Institution as an undertaking and of each social security fund.
+- j. It determines the accounting policies based on the requirements laid down by the Federal Council in accordance with Article 13 paragraph 3.
+- k. It adopts the budget for the Institution’s operating and administrative expenses.
+- l. It prepares and adopts the annual report in accordance with Article 16, submits it to the Federal Council for approval and requests its own discharge.
+- m. It publishes the annual report following approval by the Federal Council.
+- n. It provides the general public with information on the investment performance achieved by the social security funds.
+- o. It represents the Institution as a contracting party as defined in Article 32*d* paragraph 2 of the Federal Personnel Act of 24 March 2000[^7] (FPA).
 
-governed by public law. In addition, the provisions of the Code of Obligations7
-apply by analogy.
+<sup>2</sup> The Board of Directors may delegate the preparation and implementation of its decisions to individual committees and assign to them the related decision-making powers. It must ensure that appropriate reports are made to its members.
 
-7 The members of the Board of Directors must perform their tasks and duties with all
+###### Art. 9 Executive Board
 
-due diligence and safeguard the Institution’s interests in good faith. They are required to observe secrecy on official matters both during their term of office as
-members of the Board of Directors and after the termination of their mandate.
+<sup>1</sup> The Executive Board is the Institution’s operational management body. It is headed by a Chief Executive Officer.
 
-8 They must disclose their interests to the Federal Council prior to their appointment
+<sup>2</sup>
 
-and give immediate notice of any changes during their membership of the Board.
-The Board of Directors provides information on such interests in the management
-report (Art. 16 para. 1 let. b).
-Art. 8
+The Executive Board has the following tasks in particular:
 
-Tasks of the Board of Directors
+- a. It conducts the business.
+- b. It prepares the business of the Board of Directors and of the committees.
+- c. It prepares the budget for the Institution’s operating and administrative expenses.
+- d. It reports to the Board of Directors regularly and in the case of special events immediately.
+- e. It represents the Institution externally.
+- f. It decides on the establishment, amendment and termination of the employment relationships with the Institution’s personnel; Article 8 paragraph 1 letter f is reserved.
+- g. It performs all the tasks which are not assigned to another management body under this Act, the organisational regulations or the specifications set by the Board of Directors.
 
-1 The Board of Directors has the following tasks:
+<sup>3</sup> The organisational regulations regulate the details.
 
-7
+<sup>4</sup> The Chief Executive Officer attends the meetings of the Board of Directors in an advisory capacity.
 
-2
+###### Art. 10 Auditor
 
-a.
+<sup>1</sup> The Federal Council appoints the auditor at the request of the Board of Directors. The auditor is responsible for auditing the Institution, including the annual financial statements of the OASI/AHV/AVS, InvI/IV/AI and LEC/EO/APG. It examines the annual financial statements for asset management and confirms that internal control and risk management systems are in place; it also examines the information on personnel development disclosed in the management report (Art. 16 para. 1 let. b).
 
-It issues the Institution’s organisational regulations and submits these to the
-Federal Department of Home Affairs (FDHA) for approval.
+<sup>2</sup> The provisions of company law on ordinary audits apply by analogy.
 
-b.
+<sup>3</sup> The auditor provides the Board of Directors and the Federal Council with a comprehensive report on the results of its audit.
 
-It issues the investment regulations and determines the investment strategy.
+<sup>4</sup> The Institution must ensure that the contractual terms governing its business relationships with custodian banks provide the auditor with access to the relevant results of the external audit conducted in respect of such banks. Provided it has been contractually arranged, the Institution’s auditor may instruct the custodian banks’ auditor to conduct additional audits.
 
-SR 220
+# Section 4 Personnel
 
-Social Security Funds Act
+###### Art. 11 Employment terms
 
-830.2
+<sup>1</sup> The Executive Board and other personnel are subject to the FPA[^8].
 
-c.
+<sup>2</sup> The Institution is an employer as defined in Article 3 paragraph 2 FPA.
 
-It issues the Institution’s personnel ordinance and submits it to the Federal
-Council for approval.
+<sup>3</sup> The Board of Directors regulates in the Institution’s personnel ordinance in particular the salaries, the fringe benefits and the other contractual conditions.
 
-d.
+###### Art. 12 Occupational pension scheme
 
-It takes organisational and contractual measures to safeguard the Institution’s interests and prevent conflicts of interest.
+The Executive Board and other personnel are insured with PUBLICA in accordance with Articles 32*a*–32*m* FPA[^9].
 
-e.
+# Section 5 Accounts, Administrative Expenses, Annual Report and Taxes
 
-It approves the Institution’s personnel budget.
+###### Art. 13 Financial reporting
 
-f.
+<sup>1</sup> The financial statements present a true and fair view of the Institution’s financial position and performance.
 
-It decides on the establishment, amendment and termination of the employment relationship with the Chief Executive Officer and the other members
-the Executive Board.
+<sup>2</sup> They comply with generally accepted accounting standards, and in particular the principles of materiality, completeness, comprehensibility, consistency and gross presentation.
 
-g.
+<sup>3</sup> The Federal Council may issue regulations on financial reporting.
 
-It supervises the Executive Board.
+<sup>4</sup> The accounting polices derived from the accounting standards must be disclosed in the notes to the balance sheet.
 
-h.
+###### Art. 14 Accounting
 
-It ensures that the Institution has suitable internal control and risk management systems.
+<sup>1</sup> The Institution is responsible for keeping accounts for its asset management, including the related operating and administrative expenses. It assigns the financial result to each of the three social security funds on a monthly basis in proportion to their share in the relevant investments.
 
-i.
+<sup>2</sup> The Institution prepares aggregated financial statements; it does so on the basis of the annual financial statements for the OASI/AHV/AVS, InvI/IV/AI and LEC/EO/APG prepared by the Central Compensation Office in accordance with Article 71 paragraph 1<sup>bis</sup> OASIA/AHVG/LAVS[^10].
 
-It ensures the solvency of the Institution as an undertaking and of each social
-security fund.
+###### Art. 15 Operating and administrative expenses
 
-j.
+The Institution’s operating and administrative expenses are charged to the three social security funds in proportion to their total assets.
 
-It determines the accounting policies based on the requirements laid down
-by the Federal Council in accordance with Article 13 paragraph 3.
+###### Art. 16 Annual report
 
-k.
+<sup>1</sup>
 
-It adopts the budget for the Institution’s operating and administrative expenses.
+The annual report contains:
 
-l.–n.8 …
-o.
+- a. the Institution’s annual financial statements;
+- b. the Institution’s management report;
+- c. the separate financial statements for the OASI/AHV/AVS, InvI/IV/AI and LEC/EO/APG prepared by the Central Compensation Office in accordance with Article 71 paragraph 1<sup>bis</sup> OASIA/AHVG/LAVS[^11].
 
-It represents the Institution as a contracting party as defined in Article 32d
-paragraph 2 of the Federal Personnel Act of 24 March 20009 (FPA).
+<sup>2</sup> The annual financial statements of the Institution and the three social insurance schemes comprise the balance sheet, the income statement and the notes. The Institution’s annual financial statements provide information on the status and development of investments in particular.
 
-2 The Board of Directors may delegate the preparation and implementation of its
+<sup>3</sup> The Institution’s management report contains in particular information on risk management, personnel development and the interests of the members of the Board of Directors in accordance with Article 7 paragraph 8.
 
-decisions to individual committees and assign to them the related decision-making
-powers. It must ensure that appropriate reports are made to its members.
-Art. 9
+<sup>4</sup> The Board of Directors completes the annual report at the end of the calendar year
 
-Executive Board
+###### Art. 17 Taxes
 
-1 The Executive Board is the Institution’s operational management body. It is head-
+The Institution is exempt from direct federal, cantonal and communal taxes and from cantonal and communal inheritance and gift taxes. The levying of capital gains tax on real estate that has no necessary and direct relationship with the administrative activities of the social security funds is reserved.
 
-ed by a Chief Executive Officer.
+# Section 6 Supervision
 
-2 The Executive Board has the following tasks in particular:
+###### Art. 18
 
-8
-9
+<sup>1</sup> The Institution is subject to administrative supervision by the Federal Council.
 
-a.
+<sup>2</sup>
 
-It conducts the business.
+The Federal Council exercises its supervision in particular by:
 
-b.
+- a. appointing and removing the members of the Board of Directors, its Chair and Vice-Chair;
+- b. approving the Institution’s personnel ordinance;
+- c. approving the annual report;
+- d. discharging the Board of Directors.
 
-It prepares the business of the Board of Directors and of the committees.
+<sup>3</sup> It may at any time inspect any of the Institution’s business documents and request information on its business operations.
 
-c.
+<sup>4</sup> The FDHA may have specific matters clarified by the Auditor.
 
-It prepares the budget for the Institution’s operating and administrative expenses.
+<sup>5</sup> The Institution communicates with the Federal Council via the FDHA.
 
-d.
+# Section 7 Final Provisions
 
-It reports to the Board of Directors regularly and in the case of special events
-immediately.
+###### Art. 19 Establishment of the Institution
 
-e.
+<sup>1</sup> The OASI/AHV/AVS, InvI/IV/AI and LEC/EO/APG social security funds will be transferred into the Institution and lose their legal personality. At the same time, the Institution will acquire its own legal personality. The Institution will take over the existing legal relationships and amend these where required.
 
-It represents the Institution externally.
+<sup>2</sup> The Federal Council determines the date of transfer. It approves the opening balance sheet of the Institution, makes all the decisions required for the transfer and takes any further measures required to this effect.
 
-Comes into force on 1 Jan. 2019.
-SR 172.220.1
+<sup>3</sup> The transfer of the three social security funds and the establishment of the Institution are exempt from any direct or indirect federal, cantonal or communal taxes. Entries in the land register, commercial register and any other public registers in connection with the carrying out of the transfer are exempt from taxes and fees.
 
-3
+<sup>4</sup> The provisions of the Mergers Act of 3 October 2003[^12] do not apply to the establishment of the Institution.
 
-830.2
+###### Art. 20 Transfer of employment relationships
 
-General Part of Social Insurance Law
+<sup>1</sup> The employment relationships of the personnel of the current management office will be transferred to the Institution on the date determined by the Federal Council and become subject to the legislation governing its personnel from that date.
 
-f.
+<sup>2</sup> The Institution will replace existing contracts with contracts issued in the name of the new employer within a reasonable time. No probationary periods may be included therein.
 
-It decides on the establishment, amendment and termination of the employment relationships with the Institution’s personnel; Article 8 paragraph 1 letter f is reserved.
+<sup>3</sup> There is no right to the continuation of any function, field of work, place of work or position within the organisational system. However, the personnel remain entitled to their current salary for a period of one year. The years of service completed for the OASI/AHV/AVS, InvI/IV/AI and LEC/EO/APG social security funds before this Act comes into force will be taken into account.
 
-g.
+<sup>4</sup> Appeals by the personnel that are pending on the date of transfer of the employment relationships will be judged according to the previous law.
 
-It performs all the tasks which are not assigned to another management body
-under this Act, the organisational regulations or the specifications set by the
-Board of Directors.
+###### Art. 21 Competent employer
 
-3 The organisational regulations regulate the details.
-4 The Chief Executive Officer attends the meetings of the Board of Directors in an
+<sup>1</sup>
 
-advisory capacity.
-Art. 10
+The Institution is deemed to be the responsible employer for employees and beneficiaries of pensions:
 
-Auditor
+- a. who were assigned to the management office under the previous law; and
+- b. who began to draw an old age, survivors’ or invalidity pension from PUBLICA under the occupational pension scheme before this Act entered into force.
 
-1 The Federal Council appoints the auditor at the request of the Board of Directors.
+<sup>2</sup> The Institution is also deemed to be the responsible employer where an invalidity pension is not drawn until after this Act enters into force but where the incapacity to work, the cause of which subsequently led to the invalidity, occurred before this Act entered into force.
 
-The auditor is responsible for auditing the Institution, including the annual financial
-statements of the AHV/AVS, IV/AI and EO/APG. It examines the annual financial
-statements for asset management and confirms that internal control and risk management systems are in place; it also examines the information on personnel development disclosed in the management report (Art. 16 para. 1 let. b).
-2 The provisions of company law on ordinary audits apply by analogy.
-3 The auditor provides the Board of Directors and the Federal Council with a com-
+###### Art. 22 Debts owed by the InvI/IV/AI Social Security Fund to the OASI/AHV/AVS Social Security Fund
 
-prehensive report on the results of its audit.
-4 The Institution must ensure that the contractual terms governing its business relationships with custodian banks provide the auditor with access to the relevant results
-of the external audit conducted in respect of such banks. Provided it has been contractually arranged, the Institution’s auditor may instruct the custodian banks’ auditor to conduct additional audits.
+<sup>1</sup> Until the InvI/IV/AI scheme is completely clear of debt, that portion of cash and cash equivalents and investments held by the IV/AI Social Security Fund which exceeds 50 per cent of its annual expenditure at the end of the financial year will be credited to the OASI/AHV/AVS Social Security Fund.
 
-Section 4
+<sup>2</sup> In derogation of Article 78 InvIA/IVG/LAI[^13], the Confederation will bear the annual interest expense on the InvI/IV/AI losses carried forward for the period from 1 January 2011 until 31 December 2017.
 
-…
+<sup>3</sup> From 1 January 2018, the Board will set a market-based rate of interest for the debts owed by the InvI/IV/AI Social Security Fund to the OASI/AHV/AVS Social Security Fund.
 
-Art. 11 and 1210
-
-Section 5
-Accounts, Administrative Expenses, Annual Report and Taxes
-Art. 13
-
-Financial reporting
-
-1 The financial statements present a true and fair view of the Institution’s financial
-
-position and performance.
-
-10
-
-4
-
-Comes into force on 1 Jan. 2019.
-
-Social Security Funds Act
-
-830.2
-
-2 They comply with generally accepted accounting standards, and in particular the
-
-principles of materiality, completeness, comprehensibility, consistency and gross
-presentation.
-3 The Federal Council may issue regulations on financial reporting.
-4 The accounting polices derived from the accounting standards must be disclosed in
-
-the notes to the balance sheet.
-Art. 1411
-
-Art. 15
-
-Operating and administrative expenses
-
-The Institution’s operating and administrative expenses are charged to the three
-social security funds in proportion to their total assets.
-Art. 1612
-Art. 17
-
-Taxes
-
-The Institution is exempt from direct federal, cantonal and communal taxes and from
-cantonal and communal inheritance and gift taxes. The levying of capital gains tax
-on real estate that has no necessary and direct relationship with the administrative
-activities of the social security funds is reserved.
-
-Section 6
-
-Supervision
-
-Art. 18
-1 The Institution is subject to administrative supervision by the Federal Council.
-2 The Federal Council exercises its supervision in particular by:
-
-a.
-
-appointing and removing the members of the Board of Directors, its Chair
-and Vice-Chair;
-
-b.
-
-approving the Institution’s personnel ordinance;
-
-c.
-
-approving the annual report;
-
-d.
-
-discharging the Board of Directors.
-
-3 It may at any time inspect any of the Institution’s business documents and request
-
-information on its business operations.
-
-4 The FDHA may have specific matters clarified by the Auditor.
-5 The Institution communicates with the Federal Council via the FDHA.
-
-11
-12
-
-Comes into force on 1 Jan. 2019.
-Comes into force on 1 Jan. 2019.
-
-5
-
-830.2
-
-General Part of Social Insurance Law
-
-Section 7
-
-Final Provisions
-
-Art. 19
-
-Establishment of the Institution
-
-1 …13
-2 The Federal Council determines the date of transfer. It approves the opening bal-
-
-ance sheet of the Institution, makes all the decisions required for the transfer and
-takes any further measures required to this effect.
-
-3 The transfer of the three social security funds and the establishment of the Institu-
-
-tion are exempt from any direct or indirect federal, cantonal or communal taxes.
-Entries in the land register, commercial register and any other public registers in
-connection with the carrying out of the transfer are exempt from taxes and fees.
-4 The provisions of the Mergers Act of 3 October 200314 do not apply to the estab-
-
-lishment of the Institution.
-Art. 20
-
-Transfer of employment relationships
-
-1 The employment relationships of the personnel of the current management office
-
-will be transferred to the Institution on the date determined by the Federal Council
-and become subject to the legislation governing its personnel from that date.
-
-2 The Institution will replace existing contracts with contracts issued in the name of
-
-the new employer within a reasonable time. No probationary periods may be included therein.
-3 There is no right to the continuation of any function, field of work, place of work
-
-or position within the organisational system. However, the personnel remain entitled
-to their current salary for a period of one year. The years of service completed for
-the AHV/AVS, IV/AI and EO/APG social security funds before this Act comes into
-force will be taken into account.
-
-4 Appeals by the personnel that are pending on the date of transfer of the employ-
-
-ment relationships will be judged according to the previous law.
-Art. 2115
-Art. 22
-
-Debts owed by the IV/AI Social Security Fund to the AHV/AVS
-Social Security Fund
-
-1 Until the IV/AI scheme is completely clear of debt, that portion of cash and cash
-
-equivalents and investments held by the IV/AI Social Security Fund which exceeds
-50 per cent of its annual expenditure at the end of the financial year will be credited
-to the AHV/AVS Social Security Fund.
-
-13
-14
-15
-
-6
-
-Comes into force on 1 Jan. 2019.
-SR 221.301
-Comes into force on 1 Jan. 2019.
-
-Social Security Funds Act
-
-830.2
-
-2 In derogation of Article 78 IVG/LAI16, the Confederation will bear the annual
-
-interest expense on the IV/AI losses carried forward for the period from 1 January
-2011 until 31 December 2017.
-
-3 From 1 January 2018, the Board will set a market-based rate of interest for the
-
-debts owed by the IV/AI Social Security Fund to the AHV/AVS Social Security
-Fund.
-Art. 23
-
-Repeal and amendment of other legislation
+###### Art. 23 Repeal and amendment of other legislation
 
 The repeal and amendment of other legislation are regulated in the Annex.
-Art. 24
 
-Referendum and commencement
+###### Art. 24 Referendum and commencement
 
-1 This Act is subject to an optional referendum.
-2 The Federal Council determines the date on which this Act comes into force.
+<sup>1</sup> This Act is subject to an optional referendum.
 
-Commencement date:17 1 January 2018
-Article 1 paragraphs 1–3 and 5, 2–5, 8 paragraph 1 letters l–n, 11, 12, 14, 16, 19 paragraph 1,
-21 and Annex Number I, Number II 1 and 3–6: 1 January 2019.
+<sup>2</sup> The Federal Council determines the date on which this Act comes into force.
 
-16
-17
-
-SR 831.20
-Federal Council Decree of 22 Nov. 2017
-
-7
-
-830.2
-
-General Part of Social Insurance Law
+Commencement date:[^14] 1 January 2018 <br>Article 1 paragraphs 1*–*3 and 5, 2*–*5, 8 paragraph 1 letters l*–*n, 11, 12, 14, 16, 19 paragraph 1, 21 and Annex Number I, Number II 1 and 3*–*6: 1 January 2019.
 
 Annex
+
 (Art. 23)
 
-Repeal and amendment of other legislation
+# Repeal and amendment of other legislation
+
 I
-…18
+
+The Federal Act of 13 June 2008[^15] on the Reform of Invalidity Insurance is repealed.
+
 II
+
 The enactments below are amended as follows:
-…19
 
-18
-19
+…[^16]
 
-8
-
-Comes into force on 1 Jan. 2019.
-The amendments may be consulted under AS 2017 7563.
+[^1]: SR 101
+[^2]: BBl 2016 311
+[^3]: SR 831.10
+[^4]: SR 831.20
+[^5]: SR 834.1
+[^6]: SR 220
+[^7]: SR 172.220.1
+[^8]: SR 172.220.1
+[^9]: SR 172.220.1
+[^10]: SR 831.10
+[^11]: SR 831.10
+[^12]: SR 221.301
+[^13]: SR 831.20
+[^14]: FCD of 22 Nov. 2017.
+[^15]: [AS 2010 3835 3839]
+[^16]: The amendments may be consulted under AS 2017 7563.
