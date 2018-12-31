@@ -4,8 +4,8 @@ sr: "818.101.126"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/892"
 title: "Verordnung des EDI vom 1. Dezember 2015 über die Meldung von Beobachtungen übertragbarer Krankheiten des Menschen (VMüK)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/892/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-892-20180101-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/892/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-892-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des EDI
 über die Meldung von Beobachtungen übertragbarer
 Krankheiten des Menschen
-vom 1. Dezember 2015 (Stand am 1. Januar 2018)
+vom 1. Dezember 2015 (Stand am 1. Januar 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 19 der Epidemienverordnung vom 29. April 20151 (EpV),
@@ -2737,8 +2737,8 @@ laboranalytischer Befund
 
 Bemerkungen
 
-Bereinigt gemäss Ziff. I der V des EDI vom 1. März 2016 (AS 2016 667), Ziff. II der V des EDI vom 19. Okt. 2016 (AS 2016 3841) und Ziff. I der V des EDI
-vom 10. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6671).
+Bereinigt gemäss Ziff. I der V des EDI vom 1. März 2016 (AS 2016 667), Ziff. II der V des EDI vom 19. Okt. 2016 (AS 2016 3841), Ziff. I der V des EDI vom
+10. Nov. 2017 (AS 2017 6671) und vom 15. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5073).
 
 818.101.126
 
@@ -2877,17 +2877,15 @@ bildende Enterobacteriaceae
 – Initialen des Vor- und
 Interpretation:
 Nachnamens, Wohnort
-Spezies, und falls – Geburtsdatum, Geschlecht
-bekannt phänotypische oder molekularbiologische
+Spezies und, falls – Geburtsdatum, Geschlecht
+bekannt, phänotypische oder molekularbiologische
 Charakterisierung
 – Untersuchung:
 Material, Methode
 
-Falls eine Resistenz-Charakterisierung nicht möglich
-ist, sind Proben an
-das vom BAG
-bezeichnete Referenzzentrum
-weiterzuleiten.
+Isolate sind zwecks
+Resistenzcharakterisierung an das
+vom BAG bezeichnete Referenzzentrum weiterzuleiten.
 
 7 Chikungunya-Virus
 
@@ -3239,11 +3237,12 @@ Adresse; gegebenenfalls
 Aufenthaltsort
 – Geburtsdatum, Geschlecht
 
-Proben sind an das
-vom BAG bezeichnete Referenzzentrum
+Proben sind an
+das vom BAG
+bezeichnete Referenzzentrum
 weiterzuleiten.
 
-Negativer Befund
+Negativer Befund*
 
 24 Stunden
 
@@ -3288,6 +3287,10 @@ Material, Methode
 34
 
 Bemerkungen
+
+* Nur auf Anfrage des BAG im
+Hinblick auf
+epidemiologische Abklärungen.
 
 * nur von normalerweise sterilem Material
 wie Blut, Liquor, Gelenkflüssigkeit; kein
@@ -3891,8 +3894,6 @@ Angaben zur betroffenen Person
 Weiterleitung von
 Proben
 
-Bemerkungen
-
 34 Neisseria meningitidis Positiver Befund*
 
 24 Stunden
@@ -3909,14 +3910,14 @@ Adresse; gegebenenfalls
 Aufenthaltsort
 – Geburtsdatum, Geschlecht
 
-Isolate sind an
+Isolate oder Proben * Nur von normamit PCR-positivem
+lerweise steriBefund sind an
+lem Material
 das vom BAG
-bezeichnete Referenzzentrum
+wie Blut, Libezeichnete Refequor, Gelenkrenzzentrum
+flüssigkeit;
 weiterzuleiten.
-
-* nur von normalerweise sterilem Material
-wie Blut, Liquor, Gelenkflüssigkeit; kein
-Urin.
+kein Urin.
 
 35 Plasmodium spp.
 
@@ -3965,6 +3966,8 @@ Aufenthaltsort
 Meldekriterien
 
 Positiver Befund
+
+Bemerkungen
 
 * Proben sind
 ausschliesslich
