@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/853"
 title: "Bundesgesetz vom 19. Juni 2015 über die Finanzmarktinfrastrukturen und das Marktverhalten im Effekten- und Derivatehandel (Finanzmarktinfrastrukturgesetz, FinfraG)"
 short: "FinfraG"
 lang: "de"
-version: "2017-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20170801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-853-20170801-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-853-20190101-de-pdf-a-1.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ das Marktverhalten im Effekten- und Derivatehandel
 958.1
 
 (Finanzmarktinfrastrukturgesetz, FinfraG)
-vom 19. Juni 2015 (Stand am 1. August 2017)
+vom 19. Juni 2015 (Stand am 1. Januar 2019)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 95 und 98 Absätze 1 und 2 der Bundesverfassung1,
@@ -835,7 +835,7 @@ Effekten zum Handel. Es legt darin insbesondere fest, welche Informationen zu
 
 SR 954.1
 SR 956.1
-Artikel 8 Abs. 1 Bst. b–d und Abs. 3 sind noch nicht in Kraft.
+Artikel 8 Abs. 1 Bst. c und d sind nie in Kraft getreten.
 SR 221.302
 
 Finanzmarktinfrastrukturgesetz
@@ -1910,10 +1910,11 @@ Art. 88
 
 Insolvenzmassnahmen
 
-1 Für Finanzmarktinfrastrukturen gelten die Artikel 24–37 und 37d–37g des Ban-
+1 Für Finanzmarktinfrastrukturen gelten die Artikel 24–37 und 37d–37g mit Aus-
 
-kengesetzes vom 8. November 193416 sinngemäss, sofern das vorliegende Gesetz
-keine abweichenden Bestimmungen enthält.
+nahme von Artikel 37g Absatz 4bis des Bankengesetzes vom 8. November 193416
+sinngemäss, sofern das vorliegende Gesetz keine abweichenden Bestimmungen
+enthält.17
 2 Im Falle von systemisch bedeutsamen Finanzmarktinfrastrukturen hört die FINMA
 
 die SNB an, bevor sie Insolvenzmassnahmen ergreift.
@@ -1931,23 +1932,27 @@ dessen Verfügungsmacht beschränken, und über den genauen Zeitpunkt des Inkraf
 Weisung eines Teilnehmers, gegen den eine solche Insolvenzmassnahme
 angeordnet wurde, an eine zentrale Gegenpartei, einen Zentralverwahrer oder ein
 Zahlungssystem ist rechtlich verbindlich und Dritten gegenüber wirksam, wenn sie:
-a.
 
 15
 16
+17
 
 28
 
-vor Anordnung der Massnahme eingebracht und nach den Regeln der Finanzmarktinfrastruktur unabänderlich wurde; oder
-
 SR 956.1
 SR 952.0
+Fassung gemäss Anhang Ziff. 3 des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3263; BBl 2017 4125).
 
 Finanzmarktinfrastrukturgesetz
 
-b.
-
 958.1
+
+a.
+
+vor Anordnung der Massnahme eingebracht und nach den Regeln der Finanzmarktinfrastruktur unabänderlich wurde; oder
+
+b.
 
 an dem nach den Regeln der Finanzmarktinfrastruktur definierten Geschäftstag ausgeführt wurde, in dessen Verlauf die Massnahme angeordnet wurde,
 und die Finanzmarktinfrastruktur nachweist, dass sie von der Anordnung der
@@ -2015,10 +2020,6 @@ Teilnehmers
 1 Von Insolvenzmassnahmen, die gegen einen indirekten Teilnehmer einer zentralen
 
 Gegenpartei angeordnet werden, unberührt bleiben im Voraus geschlossene Vereinbarungen im Sinne von Artikel 90 Absatz 1 Buchstaben a-c zwischen dem Teilnehmer und dem indirekten Teilnehmer.
-2 Nach Aufrechnung oder Verwertung durch den Teilnehmer im Sinne von Artikel
-
-90 Absatz 1 Buchstaben a und b verbleibende Ansprüche des indirekten Teilnehmers
-werden zu Gunsten seiner Kunden und indirekten Teilnehmer abgesondert.
 
 29
 
@@ -2026,6 +2027,10 @@ werden zu Gunsten seiner Kunden und indirekten Teilnehmer abgesondert.
 
 Finanzmarktinfrastrukturen
 
+2 Nach Aufrechnung oder Verwertung durch den Teilnehmer im Sinne von Artikel
+
+90 Absatz 1 Buchstaben a und b verbleibende Ansprüche des indirekten Teilnehmers
+werden zu Gunsten seiner Kunden und indirekten Teilnehmer abgesondert.
 3 Absätze
 
 1 und 2 gelten auch bei Insolvenzmassnahmen gegen den indirekten
@@ -2053,27 +2058,27 @@ Geltungsbereich
 elle und Nichtfinanzielle Gegenparteien, die ihren Sitz in der Schweiz haben.
 2 Als Finanzielle Gegenparteien gelten:
 
-17
 18
 19
 20
+21
 
 30
 
 a.
 
 Banken nach Artikel 1 Absatz 1 des Bankengesetzes vom 8. November
-193417;
+193418;
 
 b.
 
 Effektenhändler nach Artikel 2 Buchstabe d des Börsengesetzes vom
-24. März 199518;
+24. März 199519;
 
 c.
 
 Versicherungs- und Rückversicherungsunternehmen nach Artikel 2 Absatz 1
-Buchstabe a des Versicherungsaufsichtsgesetzes vom 17. Dezember 200419;
+Buchstabe a des Versicherungsaufsichtsgesetzes vom 17. Dezember 200420;
 
 d.
 
@@ -2084,13 +2089,12 @@ e.
 
 Fondsleitungen und Vermögensverwalter kollektiver Kapitalanlagen nach
 Artikel 13 Absatz 2 Buchstaben a und f des Kollektivanlagengesetzes vom
-23. Juni 200620;
+23. Juni 200621;
 
 f.
 
 kollektive Kapitalanlagen nach dem Kollektivanlagengesetz vom 23. Juni
 2006;
-
 SR 952.0
 SR 954.1
 SR 961.01
@@ -2102,7 +2106,7 @@ g.
 
 958.1
 
-Vorsorgeeinrichtungen und Anlagestiftungen nach Artikel 48‒53k des Bundesgesetzes vom 25. Juni 198221 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge.
+Vorsorgeeinrichtungen und Anlagestiftungen nach Artikel 48‒53k des Bundesgesetzes vom 25. Juni 198222 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge.
 
 3 Als
 
@@ -2170,21 +2174,21 @@ Derivatgeschäfte in Bezug auf Waren, die:
 
 Bundesrat kann Derivate von Bestimmungen dieses Kapitels ausnehmen,
 wenn dies international anerkannten Standards entspricht.
+Art. 95
 
-21
+Erfüllung von Pflichten unter ausländischem Recht
+
+Die Pflichten dieses Kapitels gelten auch dann als erfüllt, wenn:
+22
 
 SR 831.40
 
 31
 
 958.1
-Art. 95
 
 Finanzmarktinfrastrukturen
 
-Erfüllung von Pflichten unter ausländischem Recht
-
-Die Pflichten dieses Kapitels gelten auch dann als erfüllt, wenn:
 a.
 
 sie unter ausländischem Recht erfüllt werden, das von der FINMA als
@@ -2234,17 +2238,16 @@ berechneten gleitenden Durchschnittsbruttopositionen in den massgebenden aussteh
 2 Übersteigt eine der nach Absatz 1 berechneten Durchschnittsbruttopositionen einer
 
 bestehenden kleinen Nichtfinanziellen Gegenpartei den massgebenden Schwellenwert, so gilt diese Gegenpartei nach vier Monaten ab dem Zeitpunkt des Übersteigens nicht mehr als klein.
+3 Für die Berechnung der Durchschnittsbruttoposition werden Derivatgeschäfte zur
 
+Reduzierung von Risiken nicht einberechnet, wenn sie unmittelbar mit der Geschäftstätigkeit oder der Liquiditäts- oder Vermögensbewirtschaftung der Gegenpartei oder der Gruppe verbunden sind.
 32
 
 Finanzmarktinfrastrukturgesetz
 
-958.1
-
-3 Für die Berechnung der Durchschnittsbruttoposition werden Derivatgeschäfte zur
-
-Reduzierung von Risiken nicht einberechnet, wenn sie unmittelbar mit der Geschäftstätigkeit oder der Liquiditäts- oder Vermögensbewirtschaftung der Gegenpartei oder der Gruppe verbunden sind.
 Art. 99
+
+958.1
 
 Kleine Finanzielle Gegenparteien
 
@@ -2317,11 +2320,6 @@ die mit ihnen verbundenen Gegenparteirisiken.
 trägt dabei anerkannten internationalen Standards und der ausländischen
 Rechtsentwicklung Rechnung. Sie kann die Einführung der Abrechnungspflicht
 nach Derivatkategorie zeitlich staffeln.
-33
-
-958.1
-
-Finanzmarktinfrastrukturen
 
 3 Keine Abrechnungspflicht kann auferlegt werden für:
 
@@ -2329,6 +2327,12 @@ a.
 
 Derivate, die von keiner bewilligten oder anerkannten zentralen Gegenpartei
 abgerechnet werden;
+
+33
+
+958.1
+
+Finanzmarktinfrastrukturen
 
 b.
 
@@ -2392,17 +2396,17 @@ Absatz 2 Buchstaben b und c sinngemäss. Ein Geschäft zwischen kleinen Nichtfin
 4 Wird das Geschäft zentral abgerechnet, so erfolgt die Meldung durch die zentrale
 
 Gegenpartei. Sofern eine anerkannte ausländische zentrale Gegenpartei die Meldungen nicht erstattet, verbleibt die Meldepflicht bei den Gegenparteien.
-34
-
-Finanzmarktinfrastrukturgesetz
-
-958.1
-
 5 Für die Erstattung der Meldung können Dritte beigezogen werden.
 6 Besteht kein Transaktionsregister, so bestimmt der Bundesrat die Stelle, der die
 
 Meldung zu erstatten ist.
+34
+
+Finanzmarktinfrastrukturgesetz
+
 Art. 105
+
+958.1
 
 Zeitpunkt und Inhalt der Meldung
 
@@ -2451,7 +2455,7 @@ Art. 106
 Aufbewahrung der Belege
 
 Gegenparteien müssen die Belege über ihre Derivatgeschäfte nach den Vorschriften
-von Artikel 958f OR22 aufbewahren.
+von Artikel 958f OR23 aufbewahren.
 
 4. Abschnitt: Risikominderung
 Art. 107
@@ -2464,8 +2468,6 @@ anerkannte zentrale Gegenpartei abgerechnet werden müssen, sind die Pflichten
 dieses Abschnitts einzuhalten.
 2 Diese Pflichten gelten nicht bei:
 
-22
-
 a.
 
 Derivatgeschäften mit Gegenparteien nach den Artikeln 93 Absatz 4 und 94
@@ -2474,14 +2476,6 @@ Absatz 1;
 b.
 
 Währungsswaps und -termingeschäften;
-
-SR 220
-
-35
-
-958.1
-
-Finanzmarktinfrastrukturen
 
 c.
 
@@ -2492,6 +2486,16 @@ Gegenpartei abgerechneten Derivatgeschäften.
 
 gung anerkannter internationaler Standards weitere vollumfängliche oder teilweise
 Ausnahmen vorsehen.
+23
+
+SR 220
+
+35
+
+958.1
+
+Finanzmarktinfrastrukturen
+
 Art. 108
 
 Minderung des operationellen Risikos und des Gegenparteirisikos
@@ -2550,17 +2554,14 @@ bestehen.
 
 4 Der Bundesrat regelt die Anforderungen an den Austausch von Sicherheiten.
 
-36
-
-Finanzmarktinfrastrukturgesetz
-
 Art. 111
-
-958.1
 
 Gruppeninterne Geschäfte
 
 Es müssen keine Sicherheiten ausgetauscht werden, wenn:
+
+36
+
 a.
 
 beide Gegenparteien in dieselbe Vollkonsolidierung einbezogen sind;
@@ -2568,6 +2569,10 @@ beide Gegenparteien in dieselbe Vollkonsolidierung einbezogen sind;
 b.
 
 beide Gegenparteien geeigneten zentralisierten Risikobewertungs-, -messund -kontrollverfahren unterliegen;
+
+Finanzmarktinfrastrukturgesetz
+
+958.1
 
 c.
 
@@ -2637,16 +2642,17 @@ a.
 
 Derivate, die von keinem entsprechenden Handelsplatz oder Handelssystem
 zum Handel zugelassen sind;
-37
-
-958.1
-
-Finanzmarktinfrastrukturen
 
 b.
 
 Währungsswaps und -termingeschäfte, soweit sie Zug um Zug (payment
 versus payment) abgewickelt werden.
+
+37
+
+958.1
+
+Finanzmarktinfrastrukturen
 
 Art. 114
 
@@ -2677,7 +2683,7 @@ Art. 116
 
 Zuständigkeiten
 
-1 Die Revisionsstellen nach den Artikeln 727 und 727a OR23 prüfen im Rahmen
+1 Die Revisionsstellen nach den Artikeln 727 und 727a OR24 prüfen im Rahmen
 
 ihrer Revision, ob die Gegenparteien die Bestimmungen dieses Kapitels einhalten.
 2 Bei den Beaufsichtigten richtet sich die Prüfung nach den Finanzmarktgesetzen.
@@ -2691,22 +2697,10 @@ Berichterstattung und Anzeige
 1 Die Prüfgesellschaften erstatten der FINMA Bericht.
 2 Für die Revisionsstellen gelten bei Verstössen gegen Pflichten dieses Kapitels die
 
-Anzeigepflichten nach Artikel 728c Absätze 1 und 2 OR24.
+Anzeigepflichten nach Artikel 728c Absätze 1 und 2 OR25.
 3 Trifft das Unternehmen trotz erfolgter Anzeige durch die Revisionsstelle keine
 
 angemessenen Massnahmen, so meldet die Revisionsstelle die Verstösse dem Eidgenössischen Finanzdepartement.
-
-23
-24
-
-38
-
-SR 220
-SR 220
-
-Finanzmarktinfrastrukturgesetz
-
-958.1
 
 2. Kapitel: Positionslimiten für Warenderivate
 Art. 118
@@ -2717,6 +2711,19 @@ Positionslimiten
 
 Person halten darf, Limiten einführen, soweit dies für eine geordnete Preisbildung
 und Abwicklung sowie für die Herstellung von Konvergenz zwischen den Preisen
+
+24
+25
+
+38
+
+SR 220
+SR 220
+
+Finanzmarktinfrastrukturgesetz
+
+958.1
+
 am Derivatmarkt und denjenigen am Basismarkt notwendig ist. Er berücksichtigt
 dabei anerkannte internationale Standards und die ausländische Rechtsentwicklung.
 2 Er regelt für die Positionslimiten:
@@ -2770,12 +2777,6 @@ oder teilweise in der Schweiz hauptkotiert sind, erwirbt oder veräussert und da
 den Grenzwert von 3, 5, 10, 15, 20, 25, 33⅓, 50 oder 66⅔ Prozent der Stimmrechte,
 ob ausübbar oder nicht, erreicht, unter- oder überschreitet, muss dies der Gesellschaft und den Börsen, an denen die Beteiligungspapiere kotiert sind, melden.
 
-39
-
-958.1
-
-Finanzmarktinfrastrukturen
-
 2 Dieser Meldepflicht unterstehen Finanzintermediäre nicht, die für Rechnung Drit-
 
 ter Aktien oder Erwerbs- oder Veräusserungsrechte erwerben oder veräussern.
@@ -2789,6 +2790,12 @@ Absatz 1 nach freiem Ermessen ausüben kann.
 a.
 
 die erstmalige Kotierung von Beteiligungspapieren;
+
+39
+
+958.1
+
+Finanzmarktinfrastrukturen
 
 b.
 
@@ -2845,8 +2852,6 @@ Kompetenzen der FINMA
 
 1 Die FINMA erlässt Bestimmungen über:
 
-40
-
 a.
 
 den Umfang der Meldepflicht;
@@ -2867,10 +2872,6 @@ e.
 
 die Frist, innerhalb derer eine Gesellschaft Veränderungen der Besitzverhältnisse nach Artikel 120 zu veröffentlichen hat.
 
-Finanzmarktinfrastrukturgesetz
-
-958.1
-
 2 Die FINMA kann aus wichtigen Gründen Ausnahmen oder Erleichterungen von
 
 der Melde- oder Veröffentlichungspflicht vorsehen, insbesondere wenn die Geschäfte:
@@ -2889,7 +2890,13 @@ an Bedingungen geknüpft sind.
 3 Wer Effekten erwerben will, kann über Bestand oder Nichtbestand einer Offen-
 
 legungspflicht einen Entscheid der FINMA einholen.
+40
+
+Finanzmarktinfrastrukturgesetz
+
 Art. 124
+
+958.1
 
 Informationspflicht der Gesellschaft
 
@@ -2931,18 +2938,8 @@ Absatz 1 in ihren Statuten festlegen, dass ein Übernehmer nicht zu einem öffen
 4 Eine Gesellschaft kann jederzeit eine Bestimmung gemäss Absatz 3 in ihre Sta-
 
 tuten aufnehmen, sofern dies nicht eine Benachteiligung der Aktionärinnen und
-Aktionäre im Sinne von Artikel 706 OR25 bewirkt.
-
-25
-
-SR 220
-
-41
-
-958.1
+Aktionäre im Sinne von Artikel 706 OR26 bewirkt.
 Art. 126
-
-Finanzmarktinfrastrukturen
 
 Übernahmekommission
 
@@ -2959,6 +2956,17 @@ sen werden, bedürfen der Genehmigung durch die FINMA.
 öffentliche Kaufangebote (Übernahmesachen) im Einzelfall.
 
 4 Sie berichtet der FINMA einmal jährlich über ihre Tätigkeit.
+
+26
+
+SR 220
+
+41
+
+958.1
+
+Finanzmarktinfrastrukturen
+
 5 Die Übernahmekommission kann von den Parteien in Verfahren in Übernahme-
 
 sachen Gebühren erheben. Der Bundesrat regelt die Gebühren. Er berücksichtigt
@@ -2984,7 +2992,7 @@ Prüfung des Angebots
 
 1 Der Anbieter muss das Angebot vor der Veröffentlichung einer von der Eidgenös-
 
-sischen Revisionsaufsichtsbehörde nach Artikel 9a Absatz 1 RAG26 zugelassenen
+sischen Revisionsaufsichtsbehörde nach Artikel 9a Absatz 1 RAG27 zugelassenen
 Prüfgesellschaft oder einem Effektenhändler zur Prüfung unterbreiten.
 2 Die Prüfstelle prüft, ob das Angebot dem Gesetz und den Ausführungsbestimmun-
 
@@ -2996,18 +3004,7 @@ Rücktrittsrecht der Verkäuferin oder des Verkäufers
 Die Verkäuferin oder der Verkäufer kann von Verträgen zurücktreten oder bereits
 abgewickelte Verkäufe rückgängig machen, wenn diese auf der Grundlage eines
 untersagten Angebots abgeschlossen oder getätigt worden sind.
-
-26
-
-42
-
-SR 221.302
-
-Finanzmarktinfrastrukturgesetz
-
 Art. 130
-
-958.1
 
 Veröffentlichung des Ergebnisses des Angebots und
 Fristverlängerung
@@ -3023,6 +3020,11 @@ Art. 131
 Zusätzliche Bestimmungen
 
 Die Übernahmekommission erlässt zusätzliche Bestimmungen über:
+
+27
+
+42
+
 a.
 
 die Voranmeldung eines Angebots vor seiner Veröffentlichung;
@@ -3032,13 +3034,19 @@ b.
 den Inhalt und die Veröffentlichung des Angebotsprospekts sowie über die
 Bedingungen, denen ein Angebot unterworfen werden kann;
 
+SR 221.302
+
+Finanzmarktinfrastrukturgesetz
+
+958.1
+
 c.
 
 die Regeln der Lauterkeit für öffentliche Kaufangebote;
 
 d.
 
-die Prüfung des Angebots durch eine von der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 9a Absatz 1 RAG27 zugelassene Prüfgesellschaft
+die Prüfung des Angebots durch eine von der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 9a Absatz 1 RAG28 zugelassene Prüfgesellschaft
 oder einen Effektenhändler;
 
 e.
@@ -3070,8 +3078,6 @@ werden, unabhängig davon, ob sie vor oder nach der Veröffentlichung des Angebo
 gefasst wurden.
 3 Die Übernahmekommission erlässt Bestimmungen über:
 
-27
-
 a.
 
 den Bericht des Verwaltungsrates der Zielgesellschaft;
@@ -3079,14 +3085,6 @@ den Bericht des Verwaltungsrates der Zielgesellschaft;
 b.
 
 über die Massnahmen, die unzulässigerweise darauf abzielen, einem Angebot zuvorzukommen oder dessen Erfolg zu verhindern.
-
-SR 221.302
-
-43
-
-958.1
-
-Finanzmarktinfrastrukturen
 
 Art. 133
 
@@ -3107,7 +3105,19 @@ Meldepflicht
 
 über eine Beteiligung von mindestens 3 Prozent der Stimmrechte, ob ausübbar oder
 nicht, der Zielgesellschaft oder gegebenenfalls einer andern Gesellschaft, deren
-Beteiligungspapiere zum Tausch angeboten werden, verfügt, muss von der Veröffentlichung des Angebots bis zum Ablauf der Angebotsfrist der Übernahmekommission und den Börsen, an denen die Papiere kotiert sind, jeden Erwerb oder Verkauf von Beteiligungspapieren dieser Gesellschaft melden.
+Beteiligungspapiere zum Tausch angeboten werden, verfügt, muss von der Veröffentlichung des Angebots bis zum Ablauf der Angebotsfrist der Übernahmekom-
+
+28
+
+SR 221.302
+
+43
+
+958.1
+
+Finanzmarktinfrastrukturen
+
+mission und den Börsen, an denen die Papiere kotiert sind, jeden Erwerb oder Verkauf von Beteiligungspapieren dieser Gesellschaft melden.
 2 Eine
 
 vertraglich oder auf andere Weise organisierte Gruppe untersteht dieser
@@ -3150,18 +3160,15 @@ der höchste Preis, den der Anbieter in den zwölf letzten Monaten für Beteilig
 3 Hat die Gesellschaft mehrere Arten von Beteiligungspapieren ausgegeben, so müs-
 
 sen die Preise für die verschiedenen Arten von Beteiligungspapieren in einem angemessenen Verhältnis zueinander stehen.
-44
-
-Finanzmarktinfrastrukturgesetz
-
-958.1
-
 4 Die FINMA erlässt Bestimmungen über die Angebotspflicht. Die Übernahme-
 
 kommission hat ein Antragsrecht.
 5 Gibt es hinreichende Anhaltspunkte dafür, dass eine Person ihrer Angebotspflicht
 
 nicht nachkommt, so kann die Übernahmekommission bis zur Klärung und gegebenenfalls Erfüllung der Angebotspflicht:
+
+44
+
 a.
 
 das Stimmrecht und die damit zusammenhängenden Rechte dieser Person
@@ -3173,7 +3180,11 @@ dieser Person verbieten, direkt, indirekt oder in gemeinsamer Absprache mit
 Dritten weitere Aktien sowie Erwerbs- oder Veräusserungsrechte bezüglich
 Aktien der Zielgesellschaft zu erwerben.
 
+Finanzmarktinfrastrukturgesetz
+
 Art. 136
+
+958.1
 
 Ausnahmen von der Angebotspflicht
 
@@ -3228,15 +3239,9 @@ Aufgaben der Übernahmekommission
 
 Übernahmekommission trifft die zum Vollzug der Bestimmungen dieses
 Kapitels und seiner Ausführungsbestimmungen notwendigen Verfügungen und
-
-45
-
-958.1
-
-Finanzmarktinfrastrukturen
-
 überwacht die Einhaltung der gesetzlichen und reglementarischen Vorschriften. Sie
 kann die Verfügungen veröffentlichen.
+
 2 Personen und Gesellschaften, die einer Meldepflicht nach Artikel 134 unterstehen,
 
 sowie Personen und Gesellschaften, die nach Artikel 139 Absätze 2 und 3 Parteistellung haben können, müssen der Übernahmekommission alle Auskünfte erteilen und
@@ -3249,6 +3254,12 @@ dieses Kapitels oder von sonstigen Missständen, so sorgt sie für die Wiederher
 die Übernahmekommission Kenntnis von gemeinrechtlichen Verbrechen
 und Vergehen sowie Widerhandlungen gegen dieses Gesetz, so benachrichtigt sie
 unverzüglich die zuständigen Strafverfolgungsbehörden.
+45
+
+958.1
+
+Finanzmarktinfrastrukturen
+
 Art. 139
 
 Verfahren vor der Übernahmekommission
@@ -3256,7 +3267,7 @@ Verfahren vor der Übernahmekommission
 1 Für das Verfahren der Übernahmekommission gelten unter Vorbehalt der nach-
 
 folgenden Ausnahmen die Bestimmungen des Verwaltungsverfahrensgesetzes vom
-20. Dezember 196828.
+20. Dezember 196829.
 2 Im Verfahren in Übernahmesachen haben Parteistellung:
 
 a.
@@ -3297,25 +3308,14 @@ Die Übernahmekommission leitet in diesem Fall ihre Akten der FINMA weiter.
 3 Artikel 139 Absätze 1, 4 und 5 ist auf das Beschwerdeverfahren vor der FINMA
 
 anwendbar.
-
-28
-
-46
-
-SR 172.021
-
-Finanzmarktinfrastrukturgesetz
-
 Art. 141
-
-958.1
 
 Beschwerdeverfahren vor dem Bundesverwaltungsgericht
 
 1 Gegen
 
 Entscheide der FINMA in Übernahmesachen kann nach Massgabe des
-Verwaltungsgerichtsgesetzes vom 17. Juni 200529 beim Bundesverwaltungsgericht
+Verwaltungsgerichtsgesetzes vom 17. Juni 200530 beim Bundesverwaltungsgericht
 Beschwerde geführt werden.
 2 Die Beschwerde ist innerhalb von zehn Tagen nach Eröffnung des Entscheids
 
@@ -3323,6 +3323,18 @@ einzureichen. Sie hat keine aufschiebende Wirkung.
 3 Auf Verfahren in Übernahmesachen vor Bundesverwaltungsgericht sind die ge-
 
 setzlichen Bestimmungen über den Stillstand der Fristen nicht anwendbar.
+
+29
+30
+
+46
+
+SR 172.021
+SR 173.32
+
+Finanzmarktinfrastrukturgesetz
+
+958.1
 
 5. Kapitel: Insiderhandel und Marktmanipulation
 Art. 142
@@ -3366,8 +3378,6 @@ Marktmanipulation
 
 1 Unzulässig handelt, wer:
 
-29
-
 a.
 
 Informationen öffentlich verbreitet, von denen er weiss oder wissen muss,
@@ -3382,14 +3392,6 @@ wissen muss, dass sie falsche oder irreführende Signale für das Angebot, die
 Nachfrage oder den Kurs von Effekten geben, die an einem Handelsplatz in
 der Schweiz zum Handel zugelassen sind.
 
-SR 173.32
-
-47
-
-958.1
-
-Finanzmarktinfrastrukturen
-
 2 Der Bundesrat erlässt Vorschriften über zulässige Verhaltensweisen, insbesondere
 
 im Zusammenhang mit:
@@ -3400,6 +3402,12 @@ Effektengeschäften zum Zweck der Preisstabilisierung;
 b.
 
 Rückkaufprogrammen für eigene Effekten.
+
+47
+
+958.1
+
+Finanzmarktinfrastrukturen
 
 6. Kapitel: Instrumente der Marktaufsicht
 Art. 144
@@ -3425,7 +3433,7 @@ Art. 145
 Aufsichtsinstrumente gemäss FINMAG
 
 Die Aufsichtsinstrumente nach den Artikeln 29 Absatz 1, 30, 32, 34 und 35
-FINMAG30 sind auf sämtliche Personen anwendbar, welche die Artikel 120, 121,
+FINMAG31 sind auf sämtliche Personen anwendbar, welche die Artikel 120, 121,
 124, 142 oder 143 dieses Gesetzes verletzen.
 Art. 146
 
@@ -3443,10 +3451,6 @@ Verletzung des Berufsgeheimnisses
 
 1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:
 
-30
-
-48
-
 a.
 
 ein Geheimnis offenbart, das ihm oder ihr in seiner oder ihrer Eigenschaft
@@ -3457,13 +3461,7 @@ b.
 
 zu einer solchen Verletzung des Berufsgeheimnisses zu verleiten sucht;
 
-SR 956.1
-
-Finanzmarktinfrastrukturgesetz
-
 c.
-
-958.1
 
 ein ihr oder ihm unter Verletzung von Buchstabe a offenbartes Geheimnis
 weiteren Personen offenbart oder für sich oder einen anderen ausnützt.
@@ -3472,6 +3470,16 @@ weiteren Personen offenbart oder für sich oder einen anderen ausnützt.
 
 einem anderen durch eine Handlung nach Absatz 1 Buchstabe a oder c einen Vermögensvorteil verschafft.
 3 Wer fahrlässig handelt, wird mit Geldstrafe bis zu 180 Tagessätzen bestraft.
+31
+
+48
+
+SR 956.1
+
+Finanzmarktinfrastrukturgesetz
+
+958.1
+
 4 Die Verletzung des Berufsgeheimnisses ist auch nach Beendigung des amtlichen
 
 oder dienstlichen Verhältnisses oder der Berufsausübung strafbar.
@@ -3543,18 +3551,19 @@ als Inhaberin oder Inhaber einer qualifizierten Beteiligung an einer Zielgesells
 
 2 Wer fahrlässig handelt, wird mit Busse bis zu 100 000 Franken bestraft.
 
-49
-
-958.1
-
-Finanzmarktinfrastrukturen
-
 Art. 152
 
 Verletzung der Angebotspflicht
 
 Mit Busse bis zu 10 Millionen Franken wird bestraft, wer vorsätzlich einer rechtskräftig festgestellten Pflicht zur Unterbreitung eines Angebots (Art. 135) keine
 Folge leistet.
+
+49
+
+958.1
+
+Finanzmarktinfrastrukturen
+
 Art. 153
 
 Pflichtverletzungen durch die Zielgesellschaft
@@ -3611,14 +3620,15 @@ abgeleitete Derivate einzusetzen.
 
 und sich oder einem anderen einen Vermögensvorteil verschafft, indem er eine
 Insiderinformation oder eine darauf beruhende Empfehlung dazu ausnützt, Effekten,
+die an einem Handelsplatz in der Schweiz zum Handel zugelassen sind, zu erwerben, zu veräussern oder daraus abgeleitete Derivate einzusetzen.
+
 50
 
 Finanzmarktinfrastrukturgesetz
 
-958.1
-
-die an einem Handelsplatz in der Schweiz zum Handel zugelassen sind, zu erwerben, zu veräussern oder daraus abgeleitete Derivate einzusetzen.
 Art. 155
+
+958.1
 
 Kursmanipulation
 
@@ -3664,12 +3674,6 @@ Art. 157
 Art. 158
 Die Änderung anderer Erlasse wird im Anhang geregelt.
 
-51
-
-958.1
-
-Finanzmarktinfrastrukturen
-
 3. Abschnitt: Übergangsbestimmungen
 Art. 159
 
@@ -3679,10 +3683,15 @@ Finanzmarktinfrastrukturen
 
 welche bei Inkrafttreten dieses Gesetzes über eine
 Bewilligung oder Anerkennung verfügen, müssen innert eines Jahres ab Inkrafttreten dieses Gesetzes ein neues Bewilligungs- oder Anerkennungsgesuch stellen. Das
+51
+
+958.1
+
+Finanzmarktinfrastrukturen
+
 Bewilligungs- oder Anerkennungsverfahren beschränkt sich auf die Prüfung der
 neuen Anforderungen. Bis zum Entscheid über die Bewilligung oder Anerkennung
 können sie ihre Tätigkeit fortführen.
-
 2 Finanzmarktinfrastrukturen, die neu diesem Gesetz unterstehen, melden sich innert
 
 sechs Monaten ab Inkrafttreten dieses Gesetzes bei der FINMA. Sie müssen innert
@@ -3725,25 +3734,26 @@ unterbreiten, wenn er Beteiligungspapiere erwirbt und damit den Grenzwert von
 
 immungen über die öffentlichen Kaufangebote erfasst wurden.
 
+4. Abschnitt: Referendum und Inkrafttreten
+Art. 164
+1 Dieses Gesetz untersteht dem fakultativen Referendum.
+2 Der Bundesrat bestimmt das Inkrafttreten unter Vorbehalt von Absatz 3.
+
 52
 
 Finanzmarktinfrastrukturgesetz
 
 958.1
 
-4. Abschnitt: Referendum und Inkrafttreten
-Art. 164
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten unter Vorbehalt von Absatz 3.
 3 Die Artikel 112–115 (Pflicht, über einen Handelsplatz oder ein organisiertes Han-
 
 delssystem zu handeln), setzt er erst in Kraft, wenn dies nach der internationalen
 Entwicklung angezeigt ist.
-Inkrafttreten: 1. Januar 201631
-Art. 112–115: 1. August 201732
+Inkrafttreten: 1. Januar 201632
+Art. 112–115: 1. August 201733
 
-31
 32
+33
 
 BRB vom 25. Nov. 2015
 V vom 5. Juli 2017 (AS 2017 3713).
@@ -3759,9 +3769,9 @@ Anhang
 
 Änderung anderer Erlasse
 Die nachstehenden Erlasse werden wie folgt geändert:
-…33
+…34
 
-33
+34
 
 54
 

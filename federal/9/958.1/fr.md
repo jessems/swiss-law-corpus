@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/853"
 title: "Loi fédérale du 19 juin 2015 sur les infrastructures des marchés financiers et le comportement sur le marché en matière de négociation de valeurs mobilières et de dérivés (Loi sur l'infrastructure des marchés financiers, LIMF)"
 short: "LIMF"
 lang: "fr"
-version: "2017-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20170801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-853-20170801-fr-pdf-a-1.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-853-20190101-fr-pdf-a-2.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ négociation de valeurs mobilières et de dérivés*
 958.1
 
 (Loi sur l’infrastructure des marchés financiers, LIMF)
-du 19 juin 2015 (État le 1er août 2017)
+du 19 juin 2015 (État le 1er janvier 2019)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 95 et 98, al. 1 et 2, de la Constitution1,
@@ -900,7 +900,7 @@ les opérations qu’ils effectuent en indiquant toutes les données nécessaire
 9
 10
 
-L’art. 8, al. 1, let. b à d et al.3 ne sont pas encore en vigueur.
+L’art. 8, al. 1, let. c et d ne sont pas encore en vigueur.
 RS 221.302
 
 13 / 54
@@ -1978,9 +1978,9 @@ Art. 88
 
 Mesures applicables en cas d’insolvabilité
 
-1 Les art. 24 à 37 et 37d à 37g de la loi du 8 novembre 1934 sur les banques16 s’appli-
+1 Les art. 24 à 37 et 37d à 37g, à l’exception de l’art. 37g, al. 4bis, de la loi du 8 no-
 
-quent par analogie aux infrastructures des marchés financiers, sauf disposition contraire de la présente loi.
+vembre 1934 sur les banques16 s’appliquent par analogie aux infrastructures des marchés financiers, sauf disposition contraire de la présente loi.17
 2 En cas d’insolvabilité d’une infrastructure des marchés financiers d’importance sys-
 
 témique, la FINMA consulte la BNS avant de prendre toute mesure.
@@ -1998,29 +1998,31 @@ des mesures.
 
 tème de paiement par un participant contre lequel une mesure applicable en cas d’insolvabilité a été prise sont juridiquement valables et opposables aux tiers dans l’un
 des cas suivants:
+a.
 
 15
 16
-
-a.
+17
 
 ils ont été introduits avant que la mesure ne soit ordonnée et ne sont plus modifiables selon les règles de l’infrastructure des marchés financiers;
 
-b.
-
-ils ont été exécutés le jour ouvrable, défini par les règles de l’infrastructure
-des marchés financiers, où la mesure a été ordonnée, et l’infrastructure des
-
 RS 956.1
 RS 952.0
+Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 16 mars 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 3263; FF 2017 3863).
 
 28 / 54
 
 L sur l’infrastructure des marchés financiers
 
+b.
+
 958.1
 
+ils ont été exécutés le jour ouvrable, défini par les règles de l’infrastructure
+des marchés financiers, où la mesure a été ordonnée, et l’infrastructure des
 marchés financiers prouve qu’elle n’a pas ni n’est censée avoir eu connaissance de cette mesure.
+
 3 L’al. 2 est applicable si l’une des conditions suivantes est remplie:
 
 a.
@@ -2088,9 +2090,6 @@ termes de l’art. 90, al. 1, let. a à c, entre le participant et le participan
 
 let. a et b, les prétentions restantes du participant indirect sont distraites au profit de
 ses clients et participants indirects.
-3 Les al. 1 et 2 s’appliquent également lorsque des mesures applicables en cas d’in-
-
-solvabilité sont prises à l’encontre du participant indirect d’un autre participant indirect.
 
 29 / 54
 
@@ -2098,6 +2097,9 @@ solvabilité sont prises à l’encontre du participant indirect d’un autre pa
 
 Infrastructures des marchés financiers
 
+3 Les al. 1 et 2 s’appliquent également lorsque des mesures applicables en cas d’in-
+
+solvabilité sont prises à l’encontre du participant indirect d’un autre participant indirect.
 4 Les mesures contraires ordonnées par la FINMA dans le cadre de l’ajournement de
 
 la résiliation des contrats sont réservées.
@@ -2127,7 +2129,6 @@ Champ d’application
 parties financières et aux contreparties non financières qui ont leur siège en Suisse.
 2 Sont réputés contreparties financières:
 
-17
 18
 19
 20
@@ -2136,17 +2137,17 @@ parties financières et aux contreparties non financières qui ont leur siège e
 a.
 
 les banques au sens de l’art. 1, al. 1, de la loi du 8 novembre 1934 sur les
-banques17;
+banques18;
 
 b.
 
 les négociants en valeurs mobilières au sens de l’art. 2, let. d, de la loi du
-24 mars 1995 sur les bourses18;
+24 mars 1995 sur les bourses19;
 
 c.
 
 les entreprises d’assurance et de réassurance au sens de l’art. 2, al. 1, let. a, de
-la loi du 17 décembre 2004 sur la surveillance des assurances19;
+la loi du 17 décembre 2004 sur la surveillance des assurances20;
 
 d.
 
@@ -2156,29 +2157,28 @@ financier ou d’assurance;
 e.
 
 les directions de fonds et les gestionnaires de placements collectifs au sens de
-l’art. 13, al. 2, let. a et f, de la loi du 23 juin 2006 sur les placements collectifs20;
+l’art. 13, al. 2, let. a et f, de la loi du 23 juin 2006 sur les placements collectifs21;
 
 f.
 
 les placements collectifs de capitaux conformément à la loi du 23 juin 2006
 sur les placements collectifs;
 
-g.
-
-les institutions de prévoyance et les fondations de placement au sens des
-art. 48 à 53k de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité21.
-
 RS 952.0
 RS 954.1
 RS 961.01
 RS 951.31
-RS 831.40
 
 30 / 54
 
 L sur l’infrastructure des marchés financiers
 
+g.
+
 958.1
+
+les institutions de prévoyance et les fondations de placement au sens des
+art. 48 à 53k de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité22.
 
 3 Sont réputées contreparties non financières les entreprises qui ne constituent pas des
 
@@ -2243,6 +2243,17 @@ les opérations sur dérivés relatifs à des marchandises qui:
 4 Le Conseil fédéral peut soustraire des dérivés aux dispositions du présent chapitre si
 
 cela correspond aux normes internationales reconnues.
+
+22
+
+RS 831.40
+
+31 / 54
+
+958.1
+
+Infrastructures des marchés financiers
+
 Art. 95
 
 Respect des obligations sous une juridiction étrangère
@@ -2252,12 +2263,6 @@ a.
 
 elles le sont sous une juridiction étrangère reconnue comme équivalente par
 la FINMA; et
-
-31 / 54
-
-958.1
-
-Infrastructures des marchés financiers
 
 b.
 
@@ -2312,18 +2317,18 @@ aux seuils applicables.
 
 contrepartie non financière existante dépasse le seuil déterminant, cette contrepartie
 ne sera plus considérée comme petite à l’expiration d’un délai de quatre mois à compter de la date du dépassement.
-3 Les opérations sur dérivés destinées à réduire les risques directement liés aux acti-
-
-vités commerciales ou à la gestion de la trésorerie ou de la fortune de la contrepartie
-ou du groupe ne sont pas prises en compte dans le calcul de la position brute moyenne.
 
 32 / 54
 
 L sur l’infrastructure des marchés financiers
 
-Art. 99
-
 958.1
+
+3 Les opérations sur dérivés destinées à réduire les risques directement liés aux acti-
+
+vités commerciales ou à la gestion de la trésorerie ou de la fortune de la contrepartie
+ou du groupe ne sont pas prises en compte dans le calcul de la position brute moyenne.
+Art. 99
 
 Petites contreparties financières
 
@@ -2395,17 +2400,18 @@ les risques de contrepartie qui leur sont associés.
 2 Elle tient compte des normes internationales reconnues et du développement du droit
 
 étranger. Elle peut échelonner dans le temps l’introduction de l’obligation de compenser par catégorie de dérivés.
+33 / 54
+
+958.1
+
+Infrastructures des marchés financiers
+
 3 Ne sont pas soumis à l’obligation de compenser:
 
 a.
 
 les dérivés qui ne sont compensés par aucune contrepartie centrale autorisée
 ou reconnue;
-33 / 54
-
-958.1
-
-Infrastructures des marchés financiers
 
 b.
 
@@ -2470,10 +2476,6 @@ son siège en Suisse.
 
 plique par analogie. Une opération entre des petites contreparties non financières ne
 doit pas être déclarée.
-4 En cas de compensation centrale de l’opération, la déclaration est assurée par la con-
-
-trepartie centrale. Si une contrepartie centrale étrangère reconnue n’assure pas la déclaration, les contreparties s’en chargent.
-5 Des tiers peuvent être sollicités pour effectuer la déclaration.
 
 34 / 54
 
@@ -2481,6 +2483,10 @@ L sur l’infrastructure des marchés financiers
 
 958.1
 
+4 En cas de compensation centrale de l’opération, la déclaration est assurée par la con-
+
+trepartie centrale. Si une contrepartie centrale étrangère reconnue n’assure pas la déclaration, les contreparties s’en chargent.
+5 Des tiers peuvent être sollicités pour effectuer la déclaration.
 6 S’il n’existe aucun référentiel central, le Conseil fédéral indique l’organe auquel la
 
 déclaration doit être adressée.
@@ -2532,7 +2538,7 @@ Art. 106
 
 Conservation des pièces justificatives
 
-Les contreparties doivent conserver les pièces justificatives relatives à leurs opérations sur dérivés conformément à l’art. 958f CO22.
+Les contreparties doivent conserver les pièces justificatives relatives à leurs opérations sur dérivés conformément à l’art. 958f CO23.
 
 Section 4
 
@@ -2545,9 +2551,18 @@ Obligations
 1 Les opérations sur dérivés de gré à gré qui ne doivent pas être compensées par une
 
 contrepartie centrale autorisée ou reconnue par la FINMA sont soumises aux obligations prévues dans la présente section.
-2 Ces obligations ne s’appliquent pas:
 
-22
+23
+
+RS 220
+
+35 / 54
+
+958.1
+
+Infrastructures des marchés financiers
+
+2 Ces obligations ne s’appliquent pas:
 
 a.
 
@@ -2562,13 +2577,6 @@ c.
 
 aux opérations sur dérivés compensées volontairement par une contrepartie
 centrale autorisée ou reconnue par la FINMA.
-RS 220
-
-35 / 54
-
-958.1
-
-Infrastructures des marchés financiers
 
 3 Le Conseil fédéral peut, pour des raisons de proportionnalité et compte tenu des
 
@@ -2626,18 +2634,18 @@ des garanties appropriées.
 2 Elles doivent être en mesure de séparer de manière appropriée les garanties de leurs
 
 propres actifs.
+36 / 54
+
+L sur l’infrastructure des marchés financiers
+
+958.1
+
 3 Tout accord concernant la valorisation de gré à gré de garanties échangées en vertu
 
 de l’al. 1 dont la valeur peut être déterminée de façon objective reste valable, y compris si le garant fait l’objet d’une procédure d’exécution forcée ou de mesures applicables en cas d’insolvabilité.
 4 Le Conseil fédéral fixe les exigences applicables à l’échange de garanties.
 
-36 / 54
-
-L sur l’infrastructure des marchés financiers
-
 Art. 111
-
-958.1
 
 Opérations intragroupe
 
@@ -2709,18 +2717,16 @@ l’existence d’informations sur la formation du prix dans chaque catégorie;
 e.
 
 les risques de contrepartie qui leur sont associés.
-
-2 Elle tient compte des normes internationales reconnues et du développement du droit
-
-étranger. Elle peut échelonner dans le temps l’introduction de l’obligation de négocier
-sur une plate-forme ou un système de négociation par catégorie de dérivés.
-
 37 / 54
 
 958.1
 
 Infrastructures des marchés financiers
 
+2 Elle tient compte des normes internationales reconnues et du développement du droit
+
+étranger. Elle peut échelonner dans le temps l’introduction de l’obligation de négocier
+sur une plate-forme ou un système de négociation par catégorie de dérivés.
 3 Ne sont pas soumis à l’obligation prévue à l’art. 112:
 
 a.
@@ -2764,7 +2770,7 @@ Art. 116
 
 Compétences
 
-1 Les organes de révision au sens des art. 727 et 727a CO23 vérifient, dans le cadre de
+1 Les organes de révision au sens des art. 727 et 727a CO24 vérifient, dans le cadre de
 
 leur révision, que les contreparties respectent les dispositions du présent chapitre.
 2 L’audit des assujettis est régi par les lois sur les marchés financiers.
@@ -2778,13 +2784,10 @@ Rapports et avis obligatoires
 1 Les sociétés d’audit rendent compte à la FINMA.
 2 Si un organe de révision constate une quelconque infraction aux obligations du pré-
 
-sent chapitre, il s’acquitte des obligations d’avis visées à l’art. 728c, al. 1 et 2, CO24.
-3 Si l’entreprise ainsi dénoncée omet de prendre les mesures qui s’imposent, l’organe
+sent chapitre, il s’acquitte des obligations d’avis visées à l’art. 728c, al. 1 et 2, CO25.
 
-de révision déclare l’infraction au Département fédéral des finances.
-
-23
 24
+25
 
 RS 220
 RS 220
@@ -2794,6 +2797,10 @@ RS 220
 958.1
 
 L sur l’infrastructure des marchés financiers
+
+3 Si l’entreprise ainsi dénoncée omet de prendre les mesures qui s’imposent, l’organe
+
+de révision déclare l’infraction au Département fédéral des finances.
 
 Chapitre 2
 Limites de positions pour les dérivés sur matières premières
@@ -2858,17 +2865,17 @@ Obligation de déclarer
 1 Quiconque, directement, indirectement ou de concert avec des tiers, acquiert ou
 
 aliène des actions ou des droits concernant l’acquisition ou l’aliénation d’actions
-d’une société ayant son siège en Suisse et dont au moins une partie des titres de participation sont cotés en Suisse ou d’une société ayant son siège à l’étranger dont au
-moins une partie des titres de participation sont cotés en Suisse à titre principal, et
-dont la participation, à la suite de cette opération, atteint ou franchit, vers le haut ou
-vers le bas, les seuils de 3, 5, 10, 15, 20, 25, 33⅓, 50 ou 66⅔ % des droits de vote,
-
+d’une société ayant son siège en Suisse et dont au moins une partie des titres de
 39 / 54
 
 958.1
 
 Infrastructures des marchés financiers
 
+participation sont cotés en Suisse ou d’une société ayant son siège à l’étranger dont
+au moins une partie des titres de participation sont cotés en Suisse à titre principal, et
+dont la participation, à la suite de cette opération, atteint ou franchit, vers le haut ou
+vers le bas, les seuils de 3, 5, 10, 15, 20, 25, 33⅓, 50 ou 66⅔ % des droits de vote,
 pouvant être exercés ou non, doit le déclarer à la société et aux bourses auprès desquelles les titres de participation sont cotés.
 2 Ne sont pas soumis à cette obligation les intermédiaires financiers qui acquièrent ou
 
@@ -2949,6 +2956,12 @@ c.
 
 le calcul des droits de vote;
 
+40 / 54
+
+958.1
+
+L sur l’infrastructure des marchés financiers
+
 d.
 
 le délai de déclaration;
@@ -2957,12 +2970,6 @@ e.
 
 le délai imparti aux sociétés pour publier les modifications de l’actionnariat
 au sens de l’art. 120.
-
-40 / 54
-
-958.1
-
-L sur l’infrastructure des marchés financiers
 
 2 La FINMA peut, pour de justes motifs, prévoir des exemptions ou des allégements
 
@@ -3028,24 +3035,24 @@ tenu de présenter une offre publique d’acquisition conformément aux art. 135
 4 Une société peut prévoir en tout temps dans ses statuts une disposition correspondant
 
 à l’al. 3, pour autant qu’il n’en résulte pas pour les actionnaires un préjudice au sens
-de l’art. 706 CO25.
-Art. 126
+de l’art. 706 CO26.
 
-Commission des offres publiques d’acquisition
-
-1 Après consultation des bourses, la FINMA institue une Commission des offres pu-
-
-bliques d’acquisition (commission). Celle-ci se compose d’experts représentant les
-25
+26
 
 RS 220
 
 41 / 54
 
 958.1
+Art. 126
 
 Infrastructures des marchés financiers
 
+Commission des offres publiques d’acquisition
+
+1 Après consultation des bourses, la FINMA institue une Commission des offres pu-
+
+bliques d’acquisition (commission). Celle-ci se compose d’experts représentant les
 négociants, les sociétés cotées en bourse et les investisseurs. L’organisation et la procédure de la commission sont soumises à l’approbation de la FINMA.
 2 Les dispositions édictées par la commission en vertu de la présente loi requièrent
 
@@ -3081,7 +3088,7 @@ Contrôle de l’offre
 1 L’offrant soumet l’offre, avant sa publication, au contrôle d’une société d’audit
 
 agréée par l’Autorité fédérale de surveillance en matière de révision conformément à
-l’art. 9a, al. 1, LSR26 ou d’un négociant.
+l’art. 9a, al. 1, LSR27 ou d’un négociant.
 2 L’organe de contrôle vérifie si l’offre est conforme à la loi et aux dispositions d’exé-
 
 cution.
@@ -3091,16 +3098,8 @@ Droit de retrait du vendeur
 
 Le vendeur peut se retirer d’un contrat ou annuler une vente déjà exécutée si ces actes
 ont été conclus ou effectués sur la base d’une offre interdite.
-Art. 130
 
-Publication du résultat de l’offre et prolongation du délai
-
-1 L’offrant publie le résultat de l’offre à l’expiration du délai de l’offre.
-2 Si les conditions de l’offre sont réunies, l’offrant prolonge le délai de l’offre pour
-
-les propriétaires de titres de participation qui ne l’ont pas encore acceptée.
-
-26
+27
 
 RS 221.302
 
@@ -3108,9 +3107,17 @@ RS 221.302
 
 L sur l’infrastructure des marchés financiers
 
-Art. 131
+Art. 130
 
 958.1
+
+Publication du résultat de l’offre et prolongation du délai
+
+1 L’offrant publie le résultat de l’offre à l’expiration du délai de l’offre.
+2 Si les conditions de l’offre sont réunies, l’offrant prolonge le délai de l’offre pour
+
+les propriétaires de titres de participation qui ne l’ont pas encore acceptée.
+Art. 131
 
 Dispositions additionnelles
 
@@ -3131,7 +3138,7 @@ les règles de loyauté en matière d’OPA;
 d.
 
 le contrôle de l’offre par une société d’audit agréée par l’Autorité fédérale de
-surveillance en matière de révision conformément à l’art. 9a, al. 1, LSR27 ou
+surveillance en matière de révision conformément à l’art. 9a, al. 1, LSR28 ou
 par un négociant;
 
 e.
@@ -3179,11 +3186,7 @@ Offres concurrentes
 1 En cas d’offres concurrentes, les propriétaires de titres de participation de la société
 
 visée doivent pouvoir en choisir une librement.
-2 La commission édicte des dispositions sur les offres concurrentes et leurs effets sur
-
-la première offre.
-
-27
+28
 
 RS 221.302
 
@@ -3193,6 +3196,9 @@ RS 221.302
 
 Infrastructures des marchés financiers
 
+2 La commission édicte des dispositions sur les offres concurrentes et leurs effets sur
+
+la première offre.
 Art. 134
 
 Obligation de déclarer
@@ -3250,17 +3256,17 @@ mission est habilitée à présenter des propositions.
 obligation de présenter une offre, la commission peut prendre les mesures suivantes
 jusqu’à ce que la situation ait été clarifiée et, le cas échéant, jusqu’à ce que la personne
 ait rempli son obligation:
-a.
-
 44 / 54
-
-suspendre son droit de vote et les droits qui en découlent;
 
 L sur l’infrastructure des marchés financiers
 
-b.
-
 958.1
+
+a.
+
+suspendre son droit de vote et les droits qui en découlent;
+
+b.
 
 lui interdire d’acquérir directement, indirectement ou de concert avec des
 tiers, des actions ou des droits concernant l’acquisition ou l’aliénation d’actions de la société visée.
@@ -3328,7 +3334,6 @@ vertu de l’art. 139, al. 2 et 3, ont l’obligation de fournir à la commissio
 
 irrégularités ont été commises, elle veille au rétablissement de l’ordre légal et à la
 suppression des irrégularités.
-
 45 / 54
 
 958.1
@@ -3342,7 +3347,7 @@ Art. 139
 
 Procédure devant la commission
 
-1 La loi du 20 décembre 1968 sur la procédure administrative28 s’applique à la procé-
+1 La loi du 20 décembre 1968 sur la procédure administrative29 s’applique à la procé-
 
 dure devant la commission, sous réserve des exceptions ci-après.
 2 Ont qualité de partie à la procédure en matière d’OPA:
@@ -3389,7 +3394,7 @@ Procédure de recours devant le Tribunal administratif fédéral
 1 Les décisions de la FINMA en matière d’OPA peuvent faire l’objet d’un recours
 
 devant le Tribunal administratif fédéral conformément à la loi du 17 juin 2005 sur le
-Tribunal administratif fédéral29.
+Tribunal administratif fédéral30.
 2 Le recours doit être déposé dans les dix jours qui suivent la notification de la déci-
 
 sion. Il n’a pas d’effet suspensif.
@@ -3397,8 +3402,8 @@ sion. Il n’a pas d’effet suspensif.
 
 matière d’OPA devant le Tribunal administratif fédéral.
 
-28
 29
+30
 
 RS 172.021
 RS 173.32
@@ -3509,7 +3514,7 @@ Art. 145
 Instruments de surveillance prévus par la loi sur la surveillance
 des marchés financiers
 
-Les instruments de surveillance prévus aux art. 29, al. 1, 30, 32, 34 et 35, LFINMA30
+Les instruments de surveillance prévus aux art. 29, al. 1, 30, 32, 34 et 35, LFINMA31
 sont applicables à toute personne qui viole les art. 120, 121, 124, 142 ou 143 de la
 présente loi.
 Art. 146
@@ -3557,7 +3562,7 @@ amende au plus.
 4 La violation du secret professionnel demeure punissable alors même que la charge,
 
 l’emploi ou l’exercice de la profession a pris fin.
-30
+31
 
 RS 956.1
 
@@ -3850,11 +3855,11 @@ L sur l’infrastructure des marchés financiers
 
 de négociation ou un système organisé de négociation) que si le contexte international
 l’exige.
-Date de l’entrée en vigueur: 1er janvier 201631
-Art. 112 à 11532: 1er août 2017
+Date de l’entrée en vigueur: 1er janvier 201632
+Art. 112 à 11533: 1er août 2017
 
-31
 32
+33
 
 ACF du 25 nov. 2015
 O du 5 juil. 2017 (RO 2017 3713).
@@ -3870,9 +3875,9 @@ Annexe
 
 Modification d’autres actes
 Les actes mentionnés ci-après sont modifiés comme suit:
-...33
+…34
 
-33
+34
 
 Les mod. peuvent être consultées au RO 2015 5339.
 
