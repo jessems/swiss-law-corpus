@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.1"
 title: "Gesetz über die direkten Kantonssteuern"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.1/versions/6795/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.1/versions/6796/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32093"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die direkten Kantonssteuern
 
 (DStG)
 
-vom 06.06.2000 (Fassung in Kraft getreten am 01.01.2018)
+vom 06.06.2000 (Fassung in Kraft getreten am 01.01.2019)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -76,7 +76,7 @@ beschliesst:
 - a) Inhaber, Teilhaber oder Nutzniesser von Geschäftsbetrieben im Kanton sind;
 - b) im Kanton Betriebsstätten unterhalten;
 - c) an Grundstücken im Kanton Eigentum, dingliche oder diesen wirtschaftlich gleichkommende persönliche Nutzungsrechte haben;
-- d) im Kanton gelegene Grundstücke vermitteln oder damit handeln.
+- d) mit im Kanton gelegenen Grundstücken handeln.
 
 <sup>2</sup> Als Betriebsstätte gilt eine feste Geschäftseinrichtung, in der die Geschäftstätigkeit eines Unternehmens oder ein freier Beruf ganz oder teilweise ausgeübt wird. Betriebsstätten sind insbesondere Zweigniederlassungen, Fabrikationsstätten, Werkstätten, Verkaufsstellen, ständige Vertretungen, Bergwerke und andere Stätten der Ausbeutung von Bodenschätzen sowie Bau- oder Montagestellen von mindestens 12 Monaten Dauer.
 
@@ -90,7 +90,7 @@ beschliesst:
 - d) Pensionen, Ruhegehälter oder andere Leistungen erhalten, die auf Grund eines früheren öffentlich-rechtlichen Arbeitsverhältnisses von einem Arbeitgeber oder einer Vorsorgeeinrichtung mit Sitz im Kanton ausgerichtet werden;
 - e) Leistungen aus schweizerischen privatrechtlichen Einrichtungen der beruflichen Vorsorge oder aus anerkannten Formen der gebundenen Selbstvorsorge erhalten;
 - f) für Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeuges oder bei einem Transport auf der Strasse Lohn oder andere Vergütungen von einem Arbeitgeber mit Sitz oder Betriebsstätte im Kanton erhalten;
-- g) im Kanton gelegene Grundstücke vermitteln oder damit handeln.
+- g) im Kanton gelegene Grundstücke vermitteln.
 
 <sup>2</sup> Kommen die Vergütungen nicht den genannten Personen, sondern Dritten zu, so sind diese hierfür steuerpflichtig.
 
@@ -343,7 +343,7 @@ beschliesst:
 - b) einmalige oder wiederkehrende Zahlungen bei Tod sowie für bleibende körperliche oder gesundheitliche Nachteile;
 - c) Entschädigungen für die Aufgabe oder Nichtausübung einer Tätigkeit;
 - d) Entschädigungen für die Nichtausübung eines Rechtes;
-- e) die einzelnen Gewinne von über 1000 Franken aus einer Lotterie oder einer lotterieähnlichen Veranstaltung;
+- e) …
 - f) Unterhaltsbeiträge, die eine steuerpflichtige Person bei Scheidung, gerichtlicher oder tatsächlicher Trennung für sich erhält, sowie Unterhaltsbeiträge, die ein Elternteil für die unter seiner elterlichen Sorge stehenden Kinder erhält.
 
 ### 2.2.2 Steuerfreie Einkünfte
@@ -361,8 +361,10 @@ beschliesst:
 - f<sup>bis</sup>) der Sold der Milizfeuerwehrleute bis zum Betrag von jährlich 9000 Franken für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr (Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeinen Schadenwehr, Elementarschadenbewältigung und dergleichen); ausgenommen sind Pauschalzulagen für Kader, Funktionszulagen sowie Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt;
 - g) die Zahlung von Genugtuungssummen;
 - h) die Einkünfte auf Grund der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung;
-- i) die bei Glücksspielen in Spielbanken im Sinne des Bundesgesetzes vom 18. Dezember 1998 über Glücksspiele und Spielbanken erzielten Gewinne;
-- j) die einzelnen Gewinne bis zu einem Betrag von 1000 Franken aus einer Lotterie oder einer lotterieähnlichen Veranstaltung.
+- i) die Gewinne, die in Spielbanken mit Spielbankenspielen erzielt werden, die nach dem Geldspielgesetz (BGS) zugelassen sind, sofern diese Gewinne nicht aus selbstständiger Erwerbstätigkeit stammen;
+- i<sup>bis</sup>) die einzelnen Gewinne bis zum Betrag von 1 Million Franken aus der Teilnahme an Grossspielen, die nach dem BGS zugelassen sind, und aus der Online-Teilnahme an Spielbankenspielen, die nach dem BGS zugelassen sind;
+- i<sup>ter</sup>) die Gewinne aus Kleinspielen, die nach dem BGS zugelassen sind;
+- j) die einzelnen Gewinne aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung, die nach Artikel 1 Abs. 2 Bst. d und e BGS diesem nicht unterstehen, sofern die Grenze von 1000 Franken nicht überschritten wird.
 
 ### 2.2.3 Abzüge
 
@@ -470,7 +472,7 @@ beschliesst:
 
 <sup>3</sup> Von den Einkünften werden abgezogen die nachgewiesenen Kosten, jedoch höchstens 6000 Franken, für die Drittbetreuung jedes Kindes, das das 14. Altersjahr noch nicht vollendet hat und mit der steuerpflichtigen Person, die für seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese Kosten in direktem kausalem Zusammenhang mit der Erwerbstätigkeit, Ausbildung oder Erwerbsunfähigkeit der steuerpflichtigen Person stehen.
 
-<sup>4</sup> Von den einzelnen Gewinnen aus Lotterien oder lotterieähnlichen Veranstaltungen (Art. 24 Bst. e) werden 5 %, jedoch höchstens 5000 Franken, als Einsatzkosten abgezogen.
+<sup>4</sup> Von den einzelnen Gewinnen aus der Teilnahme an Geldspielen, die nach Artikel 25 Abs. 1 Bst. i–j nicht steuerfrei sind, werden 5 %, jedoch höchstens 5000 Franken, als Einsatzkosten abgezogen.
 
 ###### Art. 34a Freiwillige Leistungen
 
@@ -1513,6 +1515,8 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 <sup>6</sup> Der Staatsrat setzt die übrigen Bestimmungen für die Einsichtnahme und die erhobene Gebühr fest.
 
+<sup>7</sup> Die Kantonale Steuerverwaltung veröffentlicht ein Verzeichnis der juristischen Personen mit Sitz im Kanton Freiburg, die wegen Verfolgung öffentlicher oder gemeinnütziger Zwecke von der Steuerpflicht befreit sind (Art. 97 Abs. 1 Bst. g). Jede betroffene juristische Person kann mit einem Schreiben an die Kantonale Steuerverwaltung verlangen, nicht in diesem Verzeichnis aufgeführt zu werden.
+
 ###### Art. 141 Amtshilfe unter Steuerbehörden
 
 <sup>1</sup> Die mit dem Vollzug dieses Gesetzes betrauten Steuerbehörden unterstützen sich gegenseitig in der Erfüllung ihrer Aufgabe. Sie erteilen den Steuerbehörden der andern Kantone kostenlos die benötigten Auskünfte und gewähren ihnen auf Verlangen Einsicht in die amtlichen Akten. Die in Anwendung dieser Vorschrift gemeldeten oder festgestellten Tatsachen unterliegen der Geheimhaltung nach Artikel 139.
@@ -1529,11 +1533,31 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 <sup>3</sup> Von der Auskunfts- und Mitteilungspflicht ausgenommen sind die Organe der Schweizerischen Post und der öffentlichen Kreditinstitute für Tatsachen, die einer besonderen, gesetzlich auferlegten Geheimhaltung unterstehen.
 
-###### Art. 143 Abrufverfahren
+###### Art. 143 Datenbearbeitung
 
-<sup>1</sup> Die für den Vollzug dieses Gesetzes oder anderer kantonaler Steuergesetze notwendigen Daten können den zuständigen Behörden gegenseitig durch ein elektronisches Abrufverfahren zugänglich gemacht werden.
+<sup>1</sup> Die Kantonale Steuerverwaltung betreibt zur Erfüllung ihrer Aufgaben nach diesem Gesetz Informationssysteme, die besonders schützenswerte Personendaten namentlich über administrative und strafrechtliche Sanktionen enthalten können, die steuerrechtlich wesentlich sind.
 
-<sup>2</sup> Der Staatsrat beschliesst die Ausführungsbestimmungen für diese Art von elektronischer Datenübermittlung.
+<sup>2</sup> Die KSTV und die Behörden nach Artikel 141 geben einander die Daten weiter, die für die Erfüllung ihrer Aufgaben bei der Umsetzung dieses Gesetzes oder anderer kantonaler oder eidgenössischer Steuergesetze nützlich sein können. Die Behörden nach Artikel 142 geben den mit dem Vollzug dieses Gesetzes betrauten Behörden die Daten weiter, die für den Vollzug dieses Gesetzes von Bedeutung sein können.
+
+<sup>3</sup> Die Daten werden einzeln, auf Listen oder auf elektronischen Datenträgern übermittelt. Sie können auch mit einem Abrufverfahrens zugänglich gemacht werden, wenn eine gesetzliche Grundlage es vorsieht.
+
+<sup>4</sup> Es sind diejenigen Daten von Steuerpflichtigen weiterzugeben, die zur Veranlagung und Erhebung der Steuer dienen können, namentlich:
+
+- a) die Personalien;
+- b) Angaben über den Zivilstand, den Wohn- oder Aufenthaltsort, die Aufenthaltsbewilligung und die Erwerbstätigkeit;
+- c) Rechtsgeschäfte.
+
+<sup>5</sup> Die Personendaten und die zu deren Bearbeitung verwendeten Einrichtungen wie Datenträger, EDV-Programme und Programmdokumentationen müssen vor unbefugtem Verwenden, Verändern oder Zerstören sowie vor Diebstahl geschützt werden.
+
+<sup>6</sup> Der Staatsrat erlässt Ausführungsbestimmungen über die Zugriffs- und Bearbeitungsberechtigung, über die Aufbewahrungsdauer sowie die Archivierung und Vernichtung der Daten. Er beschliesst ausserdem die Umsetzungsmodalitäten für die Weitergabe elektronischer Daten mit dem Abrufverfahren.
+
+###### Art. 143a Datenspeicherung auf digitalen Datenträgern
+
+<sup>1</sup> Die Kantonale Steuerverwaltung kann die Steuererklärung mit den Anhängen, die Bestätigungen Dritter und die Belege elektronisch aufbewahren. Die von der steuerpflichtigen Person in Papierform eingereichten Unterlagen können vernichtet werden.
+
+<sup>2</sup> Die digital aufbewahrten Unterlagen haben die gleiche Beweiskraft wie die Unterlagen in Papierform.
+
+<sup>3</sup> Der Staatsrat regelt die Einzelheiten, insbesondere die Zugriffsberechtigung, die Aufbewahrungsdauer und die Archivierung der Daten.
 
 ### 5.2.2 Verfahrensrechtliche Stellung der Ehegatten
 
@@ -2832,6 +2856,24 @@ BL/AGS 2000 f 267 / d 259
 | 11.10.2017 | Art. 157 | geändert | 01.01.2018 | 2017_085 |
 | 11.10.2017 | Abschnitt 5.11 | eingefügt | 01.01.2018 | 2017_085 |
 | 11.10.2017 | Art. 218a | eingefügt | 01.01.2018 | 2017_085 |
+| 07.11.2018 | Art. 4 Abs. 1, d) | geändert | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 5 Abs. 1, g) | geändert | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 24 Abs. 1, e) | aufgehoben | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 25 Abs. 1 | geändert | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 25 Abs. 1, i) | geändert | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 25 Abs. 1, i<sup>bis</sup>) | eingefügt | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 25 Abs. 1, i<sup>ter</sup>) | eingefügt | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 25 Abs. 1, j) | geändert | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 34 Abs. 4 | geändert | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 140 Abs. 7 | eingefügt | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 143 | Titel geändert | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 143 Abs. 1 | geändert | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 143 Abs. 2 | geändert | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 143 Abs. 3 | eingefügt | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 143 Abs. 4 | eingefügt | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 143 Abs. 5 | eingefügt | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 143 Abs. 6 | eingefügt | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 143a | eingefügt | 01.01.2019 | 2018_099 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -2839,7 +2881,9 @@ BL/AGS 2000 f 267 / d 259
 |---|---|---|---|---|
 | Erlass | Grunderlass | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
 | Art. 2a | eingefügt | 26.06.2006 | 01.01.2007 | 2006_058 |
+| Art. 4 Abs. 1, d) | geändert | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 5 | geändert | 08.11.2012 | 01.01.2013 | 2012_105 |
+| Art. 5 Abs. 1, g) | geändert | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 10 | geändert | 05.09.2008 | 01.01.2009 | 2008_101 |
 | Art. 12 | geändert | 26.06.2006 | 01.01.2007 | 2006_058 |
 | Art. 14 | geändert | 08.10.2013 | 01.01.2014 | 2013_083 |
@@ -2860,9 +2904,15 @@ BL/AGS 2000 f 267 / d 259
 | Art. 21 | geändert | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 21a | eingefügt | 03.11.2006 | 01.01.2007 | 2006_138 |
 | Art. 24 | geändert | 14.11.2013 | 01.01.2014 | 2013_111 |
+| Art. 24 Abs. 1, e) | aufgehoben | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 25 | geändert | 08.11.2012 | 01.01.2013 | 2012_105 |
 | Art. 25 | geändert | 14.11.2013 | 01.01.2014 | 2013_111 |
 | Art. 25 | geändert | 19.11.2014 | 01.01.2015 | 2014_084 |
+| Art. 25 Abs. 1 | geändert | 07.11.2018 | 01.01.2019 | 2018_099 |
+| Art. 25 Abs. 1, i) | geändert | 07.11.2018 | 01.01.2019 | 2018_099 |
+| Art. 25 Abs. 1, i<sup>bis</sup>) | eingefügt | 07.11.2018 | 01.01.2019 | 2018_099 |
+| Art. 25 Abs. 1, i<sup>ter</sup>) | eingefügt | 07.11.2018 | 01.01.2019 | 2018_099 |
+| Art. 25 Abs. 1, j) | geändert | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 27 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 27 | geändert | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 28 | geändert | 15.12.2015 | 01.01.2016 | 2015_147 |
@@ -2877,6 +2927,7 @@ BL/AGS 2000 f 267 / d 259
 | Art. 34 | geändert | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 34 | geändert | 14.11.2013 | 01.01.2014 | 2013_111 |
 | Art. 34 | geändert | 15.12.2015 | 01.01.2016 | 2015_147 |
+| Art. 34 Abs. 4 | geändert | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 34a | eingefügt | 03.11.2006 | 01.01.2007 | 2006_138 |
 | Art. 35 | geändert | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 36 | geändert | 11.09.2003 | 01.01.2004 | 2003_112 |
@@ -2957,6 +3008,15 @@ BL/AGS 2000 f 267 / d 259
 | Art. 137 | geändert | 16.11.2010 | 01.07.2010 | 2009_121 |
 | Art. 137 | geändert | 11.10.2017 | 01.01.2018 | 2017_085 |
 | Art. 139 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 140 Abs. 7 | eingefügt | 07.11.2018 | 01.01.2019 | 2018_099 |
+| Art. 143 | Titel geändert | 07.11.2018 | 01.01.2019 | 2018_099 |
+| Art. 143 Abs. 1 | geändert | 07.11.2018 | 01.01.2019 | 2018_099 |
+| Art. 143 Abs. 2 | geändert | 07.11.2018 | 01.01.2019 | 2018_099 |
+| Art. 143 Abs. 3 | eingefügt | 07.11.2018 | 01.01.2019 | 2018_099 |
+| Art. 143 Abs. 4 | eingefügt | 07.11.2018 | 01.01.2019 | 2018_099 |
+| Art. 143 Abs. 5 | eingefügt | 07.11.2018 | 01.01.2019 | 2018_099 |
+| Art. 143 Abs. 6 | eingefügt | 07.11.2018 | 01.01.2019 | 2018_099 |
+| Art. 143a | eingefügt | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 149 | geändert | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 150 | geändert | 03.11.2006 | 01.01.2007 | 2006_138 |
 | Art. 150 | geändert | 11.10.2017 | 01.01.2018 | 2017_085 |

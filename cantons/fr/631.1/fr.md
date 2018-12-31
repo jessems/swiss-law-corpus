@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.1"
 title: "Gesetz über die direkten Kantonssteuern"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.1/versions/6795/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.1/versions/6796/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32093"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les impôts cantonaux directs
 
 (LICD)
 
-du 06.06.2000 (version entrée en vigueur le 01.01.2018)
+du 06.06.2000 (version entrée en vigueur le 01.01.2019)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -76,7 +76,7 @@ Décrète:
 - a) lorsqu'elles sont propriétaires ou usufruitières d'une entreprise dans le canton ou y sont intéressées comme associées;
 - b) lorsqu'elles exploitent un établissement stable dans le canton;
 - c) lorsqu'elles sont propriétaires d'un immeuble sis dans le canton ou titulaires de droits de jouissance réels ou de droits personnels assimilables économiquement à des droits de jouissance réels, portant sur un immeuble sis dans le canton;
-- d) lorsqu'elles font commerce d'immeubles sis dans le canton ou servent d'intermédiaires dans des opérations immobilières.
+- d) lorsqu'elles font du commerce d'immeubles sis dans le canton.
 
 <sup>2</sup> On entend par établissement stable toute installation fixe dans laquelle s'exerce tout ou partie de l'activité d'une entreprise ou d'une personne exerçant une profession libérale. Sont notamment considérés comme établissements stables les succursales, usines, ateliers, comptoirs de vente, représentations permanentes, mines et autres lieux d'exploitation de ressources naturelles ainsi que les chantiers de construction ou de montage ouverts pendant douze mois au moins.
 
@@ -343,7 +343,7 @@ Décrète:
 - b) les sommes uniques ou périodiques obtenues ensuite de décès, de dommages corporels permanents ou d'atteinte durable à la santé;
 - c) les indemnités obtenues lors de la cessation d'une activité ou de la renonciation à l'exercice de celle-ci;
 - d) les indemnités obtenues en échange de la renonciation à l'exercice d'un droit;
-- e) les gains de loterie ou d'opérations analogues de plus de 1000 francs;
+- e) …
 - f) la pension alimentaire obtenue pour lui-même par le contribuable divorcé ou séparé judiciairement ou de fait ainsi que les contributions d'entretien obtenues par l'un des parents pour les enfants sur lesquels il a l'autorité parentale.
 
 ### 2.2.2 Revenus exonérés
@@ -361,8 +361,10 @@ Décrète:
 - f<sup>bis</sup>) la solde des sapeurs-pompiers de milice, jusqu'à concurrence d'un montant annuel de 9000 francs, pour les activités liées à l'accomplissement de leurs tâches essentielles (exercices, services de piquet, cours, inspections et interventions, notamment pour le sauvetage, la lutte contre le feu, la lutte contre les sinistres en général et la lutte contre les sinistres causés par les éléments naturels); les indemnités supplémentaires forfaitaires pour les cadres, les indemnités supplémentaires de fonction, les indemnités pour les travaux administratifs et les indemnités pour les prestations fournies volontairement ne sont pas exonérées;
 - g) les versements à titre de réparation du tort moral;
 - h) les revenus perçus en vertu de la législation fédérale sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité;
-- i) les gains provenant des jeux de hasard exploités dans les maisons de jeu au sens de la loi fédérale du 18 décembre 1998 sur les maisons de jeu;
-- j) les gains de loterie ou d'opérations analogues, jusqu'à concurrence de 1000 francs.
+- i) les gains provenant des jeux de casino exploités dans les maisons de jeu et autorisés par la loi fédérale sur les jeux d'argent (LJAr), à la condition que ces gains ne soient pas issus d'une activité lucrative indépendante;
+- i<sup>bis</sup>) les gains unitaires jusqu'à concurrence d'un montant de 1 million de francs provenant de la participation à un jeu de grande envergure autorisé par la LJAr et de la participation en ligne à des jeux de casino autorisés par la LJAr;
+- i<sup>ter</sup>) les gains provenant d'un jeu de petite envergure autorisé par la LJAr;
+- j) les gains unitaires jusqu'à concurrence d'un montant de 1000 francs provenant d'un jeu d'adresse ou d'une loterie destinés à promouvoir les ventes qui ne sont pas soumis à la LJAr selon l'article 1 al. 2 let. d et e de cette loi.
 
 ### 2.2.3 Déductions
 
@@ -470,7 +472,7 @@ Décrète:
 
 <sup>3</sup> Un montant de 6000 francs au plus par enfant dont la garde est assurée par un tiers est déduit du revenu si l'enfant a moins de 14 ans et vit dans le même ménage que le contribuable assurant son entretien et si les frais de garde, documentés, ont un lien de causalité direct avec l'activité lucrative, la formation ou l'incapacité de gain du contribuable.
 
-<sup>4</sup> Sont déduits des gains de loterie ou d'opérations analogues (art. 24 let. e) 5% à titre de mise, mais au plus 5000 francs.
+<sup>4</sup> Sont déduits des gains unitaires provenant des jeux d'argent non exonérés de l'impôt, selon l'article 25 al. 1 let. i à j, 5 % à titre de mise, mais au plus 5000 francs.
 
 ###### Art. 34a Dons
 
@@ -1513,6 +1515,8 @@ sont soumises à l'impôt à la source sur ces prestations.
 
 <sup>6</sup> Le Conseil d'Etat arrête les autres modalités de la consultation et fixe l'émolument perçu.
 
+<sup>7</sup> Le Service cantonal des contributions publie une liste des personnes morales qui ont leur siège dans le canton de Fribourg et qui sont exonérées de l'impôt en raison de leurs buts de service public ou d'utilité publique (art. 97 al. 1 let. g). Toute personne morale concernée peut demander à ne pas y figurer en adressant un courrier au Service cantonal des contributions
+
 ###### Art. 141 Collaboration entre les autorités fiscales
 
 <sup>1</sup> Les autorités fiscales chargées de l'application de la présente loi se prêtent mutuelle assistance dans l'accomplissement de leur tâche; elles communiquent gratuitement aux autorités fiscales des autres cantons toutes les informations utiles et s'autorisent réciproquement à consulter leurs dossiers. Les faits établis par les autorités ou portés à leur connaissance en application de la présente disposition sont protégés par le secret fiscal, conformément à l'article 139.
@@ -1529,11 +1533,31 @@ sont soumises à l'impôt à la source sur ces prestations.
 
 <sup>3</sup> Les organes de La Poste Suisse et des établissements publics de crédit sont libérés de l'obligation de donner des renseignements et des informations concernant les faits sur lesquels ils doivent garder le secret en vertu de dispositions légales spéciales.
 
-###### Art. 143 Procédure d'appel
+###### Art. 143 Traitement des données
 
-<sup>1</sup> Les données nécessaires à la mise en œuvre de la présente loi ou d'autres lois fiscales cantonales peuvent être rendues accessibles et de manière réciproque aux autorités compétentes au moyen d'une procédure d'appel électronique.
+<sup>1</sup> Le Service cantonal des contributions gère, pour l'accomplissement des tâches qui lui incombent en vertu de la présente loi, des systèmes d'information. Ceux-ci peuvent contenir des données sensibles portant notamment sur des sanctions administratives ou pénales importantes en matière fiscale.
 
-<sup>2</sup> Le Conseil d'Etat arrête les modalités d'application de ce mode de communication de données électroniques.
+<sup>2</sup> Le Service cantonal des contributions et les autorités visées à l'article 141 échangent les données qui peuvent être utiles à l'accomplissement de leurs tâches dans la mise en œuvre de la présente loi ou d'autres lois fiscales cantonales ou fédérales. Les autorités citées à l'article 142 communiquent aux autorités chargées de l'exécution de la présente loi les données qui peuvent être importantes pour son exécution.
+
+<sup>3</sup> Les données sont communiquées dans des cas d'espèces ou sous forme de liste ou encore sur des supports de données électroniques. Elles peuvent également être rendues accessibles au moyen d'une procédure d'appel lorsqu'une base légale le prévoit.
+
+<sup>4</sup> Est obligatoire la communication de toutes les données qui peuvent servir à la taxation et à la perception des impôts, notamment:
+
+- a) l'identité;
+- b) l'état civil, le lieu de domicile ou de séjour, l'autorisation de séjour et l'activité lucrative;
+- c) les opérations juridiques.
+
+<sup>5</sup> Les données personnelles communiquées et les équipements utilisés tels que les supports de données, les programmes informatiques et la documentation concernant ces programmes doivent être protégés de toute manipulation, modification ou destruction non autorisées ainsi que du vol.
+
+<sup>6</sup> Le Conseil d'Etat édicte des dispositions d'exécution sur l'accès aux données ainsi que sur les autorisations de traitement, la durée de conservation, l'archivage et la destruction des données. Il arrête en outre les modalités d'application de la communication de données électroniques par procédure d'appel.
+
+###### Art. 143a Enregistrements sur support numérique
+
+<sup>1</sup> Le Service cantonal des contributions peut conserver la déclaration d'impôt et ses annexes, les attestations de tiers et les offres de preuve de manière électronique. Les documents transmis par le contribuable sur support papier peuvent être détruits.
+
+<sup>2</sup> Les documents conservés sur support numérique ont la même valeur probante que les documents sur support papier.
+
+<sup>3</sup> Le Conseil d'Etat règle les modalités, particulièrement l'accès aux données, la durée de conservation des données et l'archivage des données.
 
 ### 5.2.2 Situation des époux dans la procédure
 
@@ -2830,6 +2854,24 @@ BL/AGS 2000 f 267 / d 259
 | 11.10.2017 | Art. 157 | modifié | 01.01.2018 | 2017_085 |
 | 11.10.2017 | Section 5.11 | introduit | 01.01.2018 | 2017_085 |
 | 11.10.2017 | Art. 218a | introduit | 01.01.2018 | 2017_085 |
+| 07.11.2018 | Art. 4 al. 1, d) | modifié | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 5 al. 1, g) | modifié | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 24 al. 1, e) | abrogé | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 25 al. 1 | modifié | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 25 al. 1, i) | modifié | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 25 al. 1, i<sup>bis</sup>) | introduit | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 25 al. 1, i<sup>ter</sup>) | introduit | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 25 al. 1, j) | modifié | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 34 al. 4 | modifié | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 140 al. 7 | introduit | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 143 | titre modifié | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 143 al. 1 | modifié | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 143 al. 2 | modifié | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 143 al. 3 | introduit | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 143 al. 4 | introduit | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 143 al. 5 | introduit | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 143 al. 6 | introduit | 01.01.2019 | 2018_099 |
+| 07.11.2018 | Art. 143a | introduit | 01.01.2019 | 2018_099 |
 
 # Tableau des modifications – Par article
 
@@ -2837,7 +2879,9 @@ BL/AGS 2000 f 267 / d 259
 |---|---|---|---|---|
 | Acte | acte de base | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
 | Art. 2a | introduit | 26.06.2006 | 01.01.2007 | 2006_058 |
+| Art. 4 al. 1, d) | modifié | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 5 | modifié | 08.11.2012 | 01.01.2013 | 2012_105 |
+| Art. 5 al. 1, g) | modifié | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 10 | modifié | 05.09.2008 | 01.01.2009 | 2008_101 |
 | Art. 12 | modifié | 26.06.2006 | 01.01.2007 | 2006_058 |
 | Art. 14 | modifié | 08.10.2013 | 01.01.2014 | 2013_083 |
@@ -2858,9 +2902,15 @@ BL/AGS 2000 f 267 / d 259
 | Art. 21 | modifié | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 21a | introduit | 03.11.2006 | 01.01.2007 | 2006_138 |
 | Art. 24 | modifié | 14.11.2013 | 01.01.2014 | 2013_111 |
+| Art. 24 al. 1, e) | abrogé | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 25 | modifié | 08.11.2012 | 01.01.2013 | 2012_105 |
 | Art. 25 | modifié | 14.11.2013 | 01.01.2014 | 2013_111 |
 | Art. 25 | modifié | 19.11.2014 | 01.01.2015 | 2014_084 |
+| Art. 25 al. 1 | modifié | 07.11.2018 | 01.01.2019 | 2018_099 |
+| Art. 25 al. 1, i) | modifié | 07.11.2018 | 01.01.2019 | 2018_099 |
+| Art. 25 al. 1, i<sup>bis</sup>) | introduit | 07.11.2018 | 01.01.2019 | 2018_099 |
+| Art. 25 al. 1, i<sup>ter</sup>) | introduit | 07.11.2018 | 01.01.2019 | 2018_099 |
+| Art. 25 al. 1, j) | modifié | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 27 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 27 | modifié | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 28 | modifié | 15.12.2015 | 01.01.2016 | 2015_147 |
@@ -2875,6 +2925,7 @@ BL/AGS 2000 f 267 / d 259
 | Art. 34 | modifié | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 34 | modifié | 14.11.2013 | 01.01.2014 | 2013_111 |
 | Art. 34 | modifié | 15.12.2015 | 01.01.2016 | 2015_147 |
+| Art. 34 al. 4 | modifié | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 34a | introduit | 03.11.2006 | 01.01.2007 | 2006_138 |
 | Art. 35 | modifié | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 36 | modifié | 11.09.2003 | 01.01.2004 | 2003_112 |
@@ -2955,6 +3006,15 @@ BL/AGS 2000 f 267 / d 259
 | Art. 137 | modifié | 16.11.2010 | 01.07.2010 | 2009_121 |
 | Art. 137 | modifié | 11.10.2017 | 01.01.2018 | 2017_085 |
 | Art. 139 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 140 al. 7 | introduit | 07.11.2018 | 01.01.2019 | 2018_099 |
+| Art. 143 | titre modifié | 07.11.2018 | 01.01.2019 | 2018_099 |
+| Art. 143 al. 1 | modifié | 07.11.2018 | 01.01.2019 | 2018_099 |
+| Art. 143 al. 2 | modifié | 07.11.2018 | 01.01.2019 | 2018_099 |
+| Art. 143 al. 3 | introduit | 07.11.2018 | 01.01.2019 | 2018_099 |
+| Art. 143 al. 4 | introduit | 07.11.2018 | 01.01.2019 | 2018_099 |
+| Art. 143 al. 5 | introduit | 07.11.2018 | 01.01.2019 | 2018_099 |
+| Art. 143 al. 6 | introduit | 07.11.2018 | 01.01.2019 | 2018_099 |
+| Art. 143a | introduit | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 149 | modifié | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 150 | modifié | 03.11.2006 | 01.01.2007 | 2006_138 |
 | Art. 150 | modifié | 11.10.2017 | 01.01.2018 | 2017_085 |
