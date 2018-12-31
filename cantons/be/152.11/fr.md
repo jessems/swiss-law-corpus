@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.11"
 title: "Verordnung über die Organisation des Regierungsrates"
 lang: "fr"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/128025/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/128028/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22832"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation du Conseil-exécutif (Ordonnance d'organisation CE;
 OO CE)
-du 18.10.1995 (état au 01.03.2018)
+du 18.10.1995 (état au 01.01.2019)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 50, lettre ade la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA) 1),
@@ -92,14 +92,14 @@ se récuse. Il ou elle peut préalablement s'exprimer sur l'affaire. *
 Art. 6
 Ordre du jour des séances
 1
-Chaque Direction remet à la Chancellerie d'Etat jusqu'au vendredi matin la
-liste des projets d'arrêtés à inscrire à l'ordre du jour de la séance de la semaine
-suivante. Elle y joint les dossiers complets.
+Chaque Direction remet à la Chancellerie d'Etat jusqu'au jeudi les affaires du
+Conseil-exécutif complètes à inscrire à l'ordre du jour de la séance de la semaine suivante. *
 2
 
-1)
+L'ensemble des affaires du Conseil-exécutif complètes constitue l'ordre du
+jour de la séance. *
 
-L'ensemble de ces listes constitue l'ordre du jour de la séance.
+1)
 
 Abrogée par L du 16. 9. 2004 sur le personnel (LPers); RSB 153.01; actuellement O du 18. 5.
 2005 sur le personnel (OPers); RSB 153.011.1
@@ -113,13 +113,14 @@ Mode de traitement des affaires
 1
 Les affaires sont traitées sur la base de la proposition (fiche signalétique) et
 des documents pertinents, comme les projets d’arrêté et les rapports. La fiche
-signalétique porte la signature manuscrite ou numérique du directeur ou de la
-directrice qui a fait la proposition, ou du chancelier ou de la chancelière. *
+signalétique porte la signature numérique du directeur ou de la directrice qui a
+fait la proposition, ou du chancelier ou de la chancelière. La remise des documents et affaires du Conseil-exécutif classés « secret » se fait par signature
+manuscrite. *
 2
 
 Les affaires qui peuvent être traitées d'une manière groupée ne donnent pas
 lieu à un rapport. En outre, certains objets peuvent être mis à l'ordre du jour à
-des fins de discussion ne débouchant pas sur un arrêté.
+des fins de discussion ne débouchant pas sur un arrêté. *
 Art. 8
 Corapports
 1
@@ -145,25 +146,27 @@ Une fois traitées, les affaires sont transmises à la Chancellerie d'Etat avec 
 instructions nécessaires données par le chancelier ou la chancelière ou la personne qui le ou la remplace.
 3
 
-La Chancellerie d'Etat établit une liste des affaires qui comporte le nom des
-personnes présentes, le titre des affaires ainsi que des précisions éventuelles
-sur leur traitement.
+La Chancellerie d'Etat établit un procès-verbal des décisions qui comporte les
+informations suivantes: *
+a * le nom des personnes présentes,
+b * le titre des affaires,
+c * des précisions éventuelles sur leur traitement,
+d * les décisions du Conseil-exécutif.
 4
-
-La collection des arrêtés du Conseil-exécutif tient lieu de procès-verbal de décisions.
+…*
 Art. 10 *
 Signature des décisions
 1
 Les arrêtés du Conseil-exécutif ne sont signés que lorsqu’ils sont édictés
 sous forme de lettres.
-2
-
-Les arrêtés édictés sous forme de lettres sont signés en principe par le pré sident ou la présidente du Conseil-exécutif et par le chancelier ou la chancelière.
 
 152.11
 
 4
 
+2
+
+Les arrêtés édictés sous forme de lettres sont signés en principe par le pré sident ou la présidente du Conseil-exécutif et par le chancelier ou la chancelière.
 3
 
 Les décisions administratives délivrées sous forme de lettres sont signées par
@@ -205,14 +208,14 @@ Affaires contestées
 1
 Lorsque l'affaire est contestée, elle est soumise au vote. L'ordre des votes est
 régi par les dispositions y relatives du Règlement du Grand Conseil, applicables par analogie.
-2
-
-Chaque membre a le droit de faire mentionner dans la liste des affaires qu'il
-s'est prononcé contre un arrêté.
 
 5
 
 152.11
+
+2
+
+Chaque membre a le droit de faire mentionner dans le procès-verbal des décisions qu'il s'est prononcé contre un arrêté. *
 
 5 Nominations
 Art. 16
@@ -255,12 +258,6 @@ collège et ne disposent pas d'un pouvoir de décision propre.
 Les procès-verbaux et les documents de travail des cellules de réflexion sont
 à la disposition de tous les membres du Conseil-exécutif ainsi que du chance lier ou de la chancelière.
 
-7 Rapports avec les Directions
-Art. 20
-Délai pour l'attribution des Directions; suppléance
-1
-Après chaque élection de renouvellement général, le Conseil-exécutif procède à l'attribution des Directions lors de la première séance de la législature.
-
 1)
 
 RSB 152.01
@@ -269,6 +266,11 @@ RSB 152.01
 
 6
 
+7 Rapports avec les Directions
+Art. 20
+Délai pour l'attribution des Directions; suppléance
+1
+Après chaque élection de renouvellement général, le Conseil-exécutif procède à l'attribution des Directions lors de la première séance de la législature.
 2
 
 Lorsqu'il s'agit d'une élection complémentaire, cette attribution a lieu lors de la
@@ -309,12 +311,6 @@ e * la Conférence des finances et du controlling (FICON),
 f * la Conférence des statistiques.
 2
 Il règle plus en détail leur domaine d'activité et leur organisation par voie d'ordonnance ou de règlement. *
-Art. 23
-Calendrier des actes législatifs
-1
-La Chancellerie d'Etat établit le calendrier des actes législatifs soumis au
-Grand Conseil.
-
 1)
 
 RSB 152.01
@@ -323,6 +319,11 @@ RSB 152.01
 
 152.11
 
+Art. 23
+Calendrier des actes législatifs
+1
+La Chancellerie d'Etat établit le calendrier des actes législatifs soumis au
+Grand Conseil.
 Art. 24 *
 Suivi législatif
 1
@@ -383,6 +384,17 @@ Décision
 24.01.2018
 24.01.2018
 24.01.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
 
 Entrée en vigueur
 01.01.1996
@@ -401,6 +413,17 @@ Entrée en vigueur
 01.03.2018
 01.03.2018
 01.03.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Elément
 
@@ -424,6 +447,17 @@ Art. 22 al. 1, d
 Art. 22 al. 1, e
 Art. 22 al. 1, f
 Art. 22 al. 2
+Art. 6 al. 1
+Art. 6 al. 2
+Art. 7 al. 1
+Art. 7 al. 2
+Art. 9 al. 3
+Art. 9 al. 3, a
+Art. 9 al. 3, b
+Art. 9 al. 3, c
+Art. 9 al. 3, d
+Art. 9 al. 4
+Art. 15 al. 2
 
 première version
 modifié
@@ -440,6 +474,17 @@ introduit
 introduit
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+abrogé
 modifié
 
 95-82
@@ -458,6 +503,17 @@ modifié
 18-012
 18-012
 18-012
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
 
 9
 
@@ -470,11 +526,22 @@ Décision
 
 Texte législatif
 Art. 5 al. 1
+Art. 6 al. 1
+Art. 6 al. 2
 Art. 7 al. 1
+Art. 7 al. 1
+Art. 7 al. 2
 Art. 8 al. 1
+Art. 9 al. 3
+Art. 9 al. 3, a
+Art. 9 al. 3, b
+Art. 9 al. 3, c
+Art. 9 al. 3, d
+Art. 9 al. 4
 Art. 10
 Art. 10a
 Art. 11 al. 2
+Art. 15 al. 2
 Art. 22 al. 1
 Art. 22 al. 1, a
 Art. 22 al. 1, b
@@ -487,11 +554,22 @@ Art. 24
 
 18.10.1995
 29.10.2008
+21.11.2018
+21.11.2018
 13.03.2013
+21.11.2018
+21.11.2018
 02.12.2009
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
 13.03.2013
 13.03.2013
 02.07.2008
+21.11.2018
 24.01.2018
 24.01.2018
 24.01.2018
@@ -505,11 +583,22 @@ Art. 24
 Entrée en vigueur
 01.01.1996
 01.01.2009
+01.01.2019
+01.01.2019
 01.10.2013
+01.01.2019
+01.01.2019
 01.02.2010
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.10.2013
 01.10.2013
 01.08.2008
+01.01.2019
 01.03.2018
 01.03.2018
 01.03.2018
@@ -529,7 +618,18 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
 introduit
+introduit
+introduit
+introduit
+abrogé
+modifié
+introduit
+modifié
 modifié
 modifié
 introduit
@@ -543,11 +643,22 @@ modifié
 
 95-82
 08-122
+18-094
+18-094
 13-19
+18-094
+18-094
 10-1
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
 13-19
 13-19
 08-73
+18-094
 18-012
 18-012
 18-012
