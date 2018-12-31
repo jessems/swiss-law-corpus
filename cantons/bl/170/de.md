@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "170"
 title: "Gesetz über die Organisation der Gerichte"
 lang: "de"
-version: "2018-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/170/versions/2142/show_as_json"
+version: "2019-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/170/versions/2343/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2998"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation der Gerichte \*
 
 (Gerichtsorganisationsgesetz, GOG)
 
-Vom 22.02.2001 (Stand 01.04.2018)
+Vom 22.02.2001 (Stand 01.01.2019)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
@@ -54,13 +54,21 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 4 Allgemeine Organisation, Zahl der Gerichtsmitglieder, Zuständigkeit \*
 
-<sup>1</sup> Jedes Gericht besteht aus dem Präsidium oder mehreren Präsidien sowie mit Ausnahme des Zwangsmassnahmengerichts aus dem Vizepräsidium oder mehreren Vizepräsidien und aus den Richterinnen und Richtern. \*
+<sup>1</sup> Die Gerichte bestehen aus Präsidien, Vizepräsidien und aus Richterinnen und Richtern. \*
 
 <sup>1 <sup>bis</sup></sup> In Einzelfällen kann das Gerichtspräsidium einem Mitglied des Gerichts mit seinem Einverständnis präsidiale Funktionen übertragen. \*
 
 <sup>2</sup> Jedem Gericht ist eine Gerichtskanzlei beigegeben.
 
-<sup>3</sup> Der Landrat legt auf Antrag der Gerichtskonferenz die Zahl der Präsidien und deren maximales Gesamtpensum sowie die Zahl der Richterinnen und Richter fest. Im Übrigen konstituieren sich die Gerichte selbst. Vorbehalten bleiben die Bestimmungen des Dekrets über die Organisation und die Spruchkörper der Gerichte. \*
+<sup>3</sup> Der Landrat legt auf Antrag der Gerichtskonferenz die Zahl der Präsidien und deren maximales Gesamtpensum sowie die Zahl der Richterinnen und Richter fest. Im Übrigen konstituiert sich das jeweilige Gesamtgericht selbst. Vorbehalten bleiben die Bestimmungen des Dekrets über die Organisation und die Spruchkörper der Gerichte. \*
+
+###### § 4a \* Befristete Stellvertretung bei Verhinderung
+
+<sup>1</sup> Die Stellvertretung der Präsidien erfolgt in erster Linie durch die Präsidien und Vizepräsidien desselben Gerichts. Vorbehalten bleiben § 4 Abs. 1<sup>bis</sup> und § 17 Abs. 3.
+
+<sup>2</sup> Ist bei längerfristiger Verhinderung eines erstinstanzlichen Präsidiums die Stellvertretung nach Absatz 1 nicht möglich, kann die Geschäftsleitung mit deren Einverständnis Präsidien oder Vizepräsidien anderer Gerichte für eine Dauer von bis zu 6 Monaten als befristete Stellvertretung einsetzen.
+
+<sup>3</sup> Sofern beim Landrat ein Antrag auf Wahl eines ausserordentlichen Präsidiums gemäss § 5 gestellt worden ist, kann ein Einsatz gemäss Absatz 2 durch die Geschäftsleitung maximal bis zum Amtsantritt des durch den Landrat gewählten ausserordentlichen Präsidiums verlängert werden.
 
 ###### § 5 Ausserordentliche Mitglieder der Gerichte
 
@@ -113,11 +121,11 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>3</sup> Das Präsidium des Kantonsgerichts vertritt die Gerichtskonferenz sowie die Geschäftsleitung nach aussen und leitet deren Sitzungen. Im Falle der Verhinderung wird es durch das Vizepräsidium oder, wenn auch dieses verhindert ist, durch ein anderes Mitglied der Geschäftsleitung vertreten.
 
-<sup>4</sup> Der Landrat wählt aus der Mitte der Abteilungspräsidien für die Dauer einer Amtsperiode das Präsidium und das Vizepräsidium des Kantonsgerichts.
+<sup>4</sup> … \*
 
-<sup>5</sup> Die Präsidien der erstinstanzlichen Gerichte, die nebenamtlichen Kantonsrichterinnen und Kantonsrichter und die nebenamtlichen Richterinnen und Richter der erstinstanzlichen Gerichte wählen ihre Vertretung in die Gerichtskonferenz bzw. in die Geschäftsleitung aus ihrer Mitte für die Dauer einer Amtsperiode mit der Mehrheit der Stimmenden.
+<sup>5</sup> … \*
 
-<sup>6</sup> Die Abteilungspräsidien wählen für die Dauer einer Amtsperiode aus ihrer Mitte ihre Vertretung in die Geschäftsleitung und die 2 Ersatzmitglieder mit Ausnahme des Kantonsgerichtspräsidiums und des Kantonsgerichtsvizepräsidiums.
+<sup>6</sup> … \*
 
 ###### § 11 \* Gerichtskonferenz
 
@@ -134,7 +142,9 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>1</sup> Die Geschäftsleitung besteht aus einem Präsidium aus jeder Abteilung des Kantonsgerichts, sowie einem Mitglied und einem Ersatzmitglied aus dem Kreise der erstinstanzlichen Präsidien.
 
-<sup>2</sup> Die Geschäftsleitung übt die Aufsicht über die erstinstanzlichen Gerichte aus und vertritt die Gerichte unter Einbezug der betroffenen Präsidien im Verkehr nach aussen.
+<sup>2</sup> Die Geschäftsleitung vertritt die Gerichte unter Einbezug der betroffenen Präsidien im Verkehr nach aussen. \*
+
+<sup>2<sup>bis</sup></sup> Die Geschäftsleitung übt in Beachtung der richterlichen Unabhängigkeit die Aufsicht über die erstinstanzlichen Gerichte aus. Die Vertretung der erstinstanzlichen Präsidien tritt hierbei in den Ausstand. Die anderen Abteilungspräsidien können beigezogen werden. \*
 
 <sup>3</sup> Die Geschäftsleitung nimmt insbesondere folgende Aufgaben wahr: \*
 
@@ -155,16 +165,16 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 13 \* Gerichtsverwaltung
 
-<sup>1</sup> Der Geschäftsleitung ist eine Leiterin oder ein Leiter der Gerichtsverwaltung und eine Erste Gerichtsschreiberin oder ein Erster Gerichtsschreiber unterstellt.
+<sup>1</sup> Der Geschäftsleitung ist eine Leiterin oder ein Leiter der Gerichtsverwaltung unterstellt. \*
 
-<sup>2</sup> Diese nehmen mit beratender Stimme und Antragsrecht in der Regel an den Sitzungen der Geschäftsleitung und der Gerichtskonferenz teil.
+<sup>2</sup> Diese bzw. dieser nimmt mit beratender Stimme und Antragsrecht in der Regel an den Sitzungen der Geschäftsleitung und der Gerichtskonferenz teil. \*
 
 <sup>3</sup> Die Gerichtsverwaltung:
 
 - a. bereitet die Geschäfte der Gerichtskonferenz und der Geschäftsleitung vor und amtet als deren Sekretariat;
 - b. erledigt die weiteren ihr von der Gerichtskonferenz und der Geschäftsleitung zugewiesenen Aufgaben.
 
-<sup>4</sup> Die Erste Gerichtsschreiberin oder der Erste Gerichtsschreiber bereitet die juristischen Geschäfte der Gerichtskonferenz und der Geschäftsleitung vor und verfasst insbesondere Vernehmlassungs- und Mitberichtsvorlagen sowie Vorlagen an den Landrat.
+<sup>4</sup> … \*
 
 ###### § 14 \* …
 
@@ -258,7 +268,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>2</sup> Jede Abteilung behandelt ihre Fälle selbständig.
 
-<sup>3</sup> Für das Verfahren des Steuer- und Enteignungsgerichts gelten die Bestimmungen des Steuer- und Finanzgesetzes vom 7. Februar 1974[^4] beziehungsweise des Gesetzes vom 19. Juni 1950[^5] über die Enteignung.
+<sup>3</sup> … \*
 
 <sup>4</sup> Die Abteilungen des Steuer- und Enteignungsgerichts ergänzen sich aus den Richterinnen und Richtern der anderen Abteilung.
 
@@ -329,8 +339,8 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>2</sup> Der Landrat wählt:
 
-- a. das Präsidium und das Vizepräsidium des Kantonsgerichts;
-- b. die Abteilungspräsidien, die Abteilungsvizepräsidien und die Mitglieder des Kantonsgerichts;
+- a. \* die Abteilungspräsidien, die Abteilungsvizepräsidien und die Mitglieder des Kantonsgerichts;
+- b. \* aus allen Abteilungspräsidien das Kantonsgerichtspräsidium und das Kantonsgerichtsvizepräsidium, welche nicht der gleichen Abteilung angehören;
 - c. \* die Präsidien, die Vizepräsidien des Strafgerichts und des Steuer- und Enteignungsgerichts sowie die Mitglieder des Strafgerichts, des Jugendgerichts, und des Steuer- und Enteignungsgerichts;
 - d. die ausserordentlichen Präsidien, die ausserordentlichen Vizepräsidien und die ausserordentlichen Mitglieder der Gerichte;
 - e. \* auf Vorschlag der Geschäftsleitung des Kantonsgerichts die Einzelrichterinnen und Einzelrichter gemäss § 3 Absatz 2 des kantonalen Gesetzes über Zwangsmassnahmen im Ausländerrecht aus dem Kreis der Gerichtsschreiberinnen und Gerichtsschreiber des Kantonsgerichts.
@@ -339,11 +349,31 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>4</sup> Die Zivilkreisgerichte wählen aus ihrer Mitte die Vizepräsidien für die Dauer einer Amtsperiode. \*
 
+<sup>5</sup> Der Landrat regelt das Nähere über die Wahlen durch den Landrat. \*
+
+###### § 31a \* Gerichtsinterne Besetzung der Organe
+
+<sup>1</sup> Die Gerichte bestellen die Organe der Gerichtsleitung, soweit nicht der Landrat zuständig ist.
+
+<sup>2</sup> Die Präsidien jeder Abteilung des Kantonsgerichts delegieren ihre Vertretung in die Geschäftsleitung, sofern die betreffende Abteilung nicht bereits vertreten ist.
+
+<sup>3</sup> Bei Uneinigkeit in einer Abteilung wählen die Abteilungspräsidien des Kantonsgerichts mit der Mehrheit der Stimmenden die Vertreterin oder den Vertreter dieser Abteilung in der Geschäftsleitung.
+
+<sup>4</sup> Die Präsidien der erstinstanzlichen Gerichte wählen aus ihrer Mitte mit der Mehrheit der Stimmenden ihre Vertretung in der Geschäftsleitung sowie ein Ersatzmitglied.
+
+<sup>5</sup> Die Präsidien der erstinstanzlichen Gerichte, die nebenamtlichen Kantonsrichterinnen und Kantonsrichter sowie die nebenamtlichen Richterinnen und Richter der erstinstanzlichen Gerichte wählen jeweils aus ihrer Mitte mit der Mehrheit der Stimmenden ihre Vertretungen in der Gerichtskonferenz.
+
+<sup>6</sup> Bei Stimmengleichheit anlässlich einer gerichtsinternen Wahl in ein Organ der Gerichtsleitung entscheidet das Los.
+
+<sup>7</sup> Die gerichtsinterne Bestellung der Organe der Gerichtsleitung erfolgt für die Dauer der Amtsperiode. Vorbehalten bleibt ein zwischenzeitlich die Zusammensetzung des Organs verändernder Wahlakt des Landrats.
+
+<sup>8</sup> Die Gerichte ordnen das Nähere reglementarisch.
+
 ###### § 32 \* Zuständigkeit für Anstellungen
 
 <sup>1</sup> Die Geschäftsleitung stellt an: \*
 
-- a. \* die Leiterin oder den Leiter der Gerichtsverwaltung und die Erste Gerichtsschreiberin oder den Ersten Gerichtsschreiber;
+- a. \* die Leiterin oder den Leiter der Gerichtsverwaltung;
 - b. die Gerichtsschreiberinnen und Gerichtsschreiber sowie die weiteren Mitarbeiterinnen und Mitarbeiter des Kantonsgerichts;
 - c. die Gerichtsschreiberinnen und Gerichtsschreiber sowie die weiteren Mitarbeiterinnen und Mitarbeiter der erstinstanzlichen Gerichte auf Antrag des betroffenen Gerichts.
 
@@ -357,7 +387,13 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 - a. \* die Präsidien und die Vizepräsidien der Gerichte;
 - b. die Gerichtsschreiberinnen und Gerichtsschreiber;
-- c. \* die Jugendanwältinnen und Jugendanwälte
+- c. \* …
+
+<sup>3</sup> Fachrichterinnen und Fachrichter der Abteilung Steuergericht des Steuer- und Enteignungsgerichts verfügen über Kenntnisse als Steuerexperten, Treuhänder, Wirtschaftsprüfer oder Experten in Rechnungslegung und Controlling. \*
+
+<sup>4</sup> Fachrichterinnen und Fachrichter der Abteilung Enteignungsgericht des Steuer- und Enteignungsgerichts verfügen über baufachliche Kenntnisse. \*
+
+<sup>5</sup> Das Dekret legt die Zahl der Fachrichterinnen und Fachrichter des Steuer- und Enteignungsgerichts fest. \*
 
 ###### § 34 Unvereinbarkeit
 
@@ -403,9 +439,9 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 - e. wenn sie in der Streitsache als Zeuginnen oder Zeugen einvernommen worden sind, über die Streitsache ein Gutachten ausgestellt haben, in der Streitsache an einem Entscheid unterer Instanzen mitgewirkt haben oder als Vertreterinnen, Vertreter oder Bevollmächtigte in der Streitsache gehandelt haben;
 - f. \* wenn sie als Verantwortungsträgerinnen oder Verantwortungsträger im Kindes- und Erwachsenenschutz oder in anderer Eigenschaft die Handlung, deren Gültigkeit bestritten wird, vorgenommen haben.
 
-<sup>2</sup> Für Strafverfahren gelten die Vorschriften der Schweizerischen Strafprozessordnung[^6].
+<sup>2</sup> Für Strafverfahren gelten die Vorschriften der Schweizerischen Strafprozessordnung[^4].
 
-<sup>3</sup> Für Zivilverfahren gelten die Vorschriften der Schweizerischen Zivilprozessordnung[^7]. \*
+<sup>3</sup> Für Zivilverfahren gelten die Vorschriften der Schweizerischen Zivilprozessordnung[^5]. \*
 
 ###### § 37 Ablehnungsgründe
 
@@ -429,7 +465,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 - d. \* das Präsidium der Abteilung Zivilrecht des Kantonsgerichts über den Ausstand von Friedensrichterinnen und Friedensrichtern;
 - e. \* ...
 
-<sup>2</sup> Gegen den Entscheid über den Ausstand in einem erstinstanzlichen Verfahren kann innert 10 Tagen seit Eröffnung beim Kantonsgericht Beschwerde erhoben werden. Die Beschwerde hat keine aufschiebende Wirkung. Für Zivilverfahren gilt ergänzend die Schweizerische Zivilprozessordnung[^8]. Zuständig für die Beurteilung ist die Abteilung Verfassungs- und Verwaltungsrecht. \*
+<sup>2</sup> Gegen den Entscheid über den Ausstand in einem erstinstanzlichen Verfahren kann innert 10 Tagen seit Eröffnung beim Kantonsgericht Beschwerde erhoben werden. Die Beschwerde hat keine aufschiebende Wirkung. Für Zivilverfahren gilt ergänzend die Schweizerische Zivilprozessordnung[^6]. Zuständig für die Beurteilung ist die Abteilung Verfassungs- und Verwaltungsrecht. \*
 
 ###### § 39 Ersetzung eines Gerichts infolge Ausstands
 
@@ -456,7 +492,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 - e. in Sozialversicherungssachen;
 - f. in anderen Verfahren, wenn es in privatem oder öffentlichem Interesse geboten erscheint. Bis zur Hauptverhandlung entscheidet darüber das Präsidium, während der Hauptverhandlung das Gericht. Das Präsidium beziehungsweise das Gericht kann die Medien unter Erteilung von Auflagen zulassen.
 
-<sup>3</sup> Für Verfahren vor Jugendgericht sind die Bestimmungen der Schweizerischen Jugendstrafprozessordnung[^9] massgeblich. \*
+<sup>3</sup> Für Verfahren vor Jugendgericht sind die Bestimmungen der Schweizerischen Jugendstrafprozessordnung[^7] massgeblich. \*
 
 ###### § 41 Öffentlichkeit der Urteilsberatungen, Ausnahmen
 
@@ -496,9 +532,9 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>4</sup> Entscheide gemäss den Absätzen 2 und 3 sind endgültig.
 
-<sup>5</sup> Für Angeklagte in Strafverfahren, die von der Sitzung ausgeschlossen werden, gelten die Bestimmungen der Schweizerischen Strafprozessordnung[^10] über das verschuldete Fernbleiben von der Hauptverhandlung. \*
+<sup>5</sup> Für Angeklagte in Strafverfahren, die von der Sitzung ausgeschlossen werden, gelten die Bestimmungen der Schweizerischen Strafprozessordnung[^8] über das verschuldete Fernbleiben von der Hauptverhandlung. \*
 
-<sup>6</sup> Für Zivilverfahren gelten die Vorschriften der Schweizerischen Zivilprozessordnung[^11]. \*
+<sup>6</sup> Für Zivilverfahren gelten die Vorschriften der Schweizerischen Zivilprozessordnung[^9]. \*
 
 ###### § 44 Zurückweisung von Eingaben
 
@@ -575,7 +611,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 53 Kostenrechnungen abgeschlossener Verfahren
 
-<sup>1</sup> Kostenrechnungen abgeschlossener Verfahren sind Verfügungen im Sinne von Art. 80 Absatz 2 des Bundesgesetzes vom 11. April 1889 / 16. Dezember 1994[^12] über Schuldbetreibung und Konkurs und im Sinne von Art. 2 des Konkordats vom 28. Oktober 1971[^13] über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche gleichgestellt.
+<sup>1</sup> Kostenrechnungen abgeschlossener Verfahren sind Verfügungen im Sinne von Art. 80 Absatz 2 des Bundesgesetzes vom 11. April 1889 / 16. Dezember 1994[^10] über Schuldbetreibung und Konkurs und im Sinne von Art. 2 des Konkordats vom 28. Oktober 1971[^11] über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche gleichgestellt.
 
 ###### § 53a \* Nachzahlungspflicht
 
@@ -601,55 +637,55 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>1</sup> Es werden aufgehoben
 
-- 1. Gerichtsverfassungsgesetz: Das Gesetz vom 30. Oktober 1941[^14] betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz).
-- 2. Landratsbeschluss betreffend die Besetzung der Staatsanwaltschaft und des Untersuchungsamtes Arlesheim: Der Landratsbeschluss vom 29. Dezember 1941[^15] betreffend die Besetzung der Staatsanwaltschaft und des Untersuchungsamtes Arlesheim.
-- 3. Landratsbeschluss betreffend die Zahl der Staatsanwälte: Der Landratsbeschluss vom 15. November 1971[^16] betreffend die Zahl der Staatsanwälte.
-- 4. Gesetz betreffend Änderungen in der Organisation des Obergerichts und der Aufsicht über Schuldbetreibung und Konkurs: Das Gesetz vom 28. Juni 1897[^17] betreffend Änderungen in der Organisation des Obergerichts und der Aufsicht über Schuldbetreibung und Konkurs.
+- 1. Gerichtsverfassungsgesetz: Das Gesetz vom 30. Oktober 1941[^12] betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz).
+- 2. Landratsbeschluss betreffend die Besetzung der Staatsanwaltschaft und des Untersuchungsamtes Arlesheim: Der Landratsbeschluss vom 29. Dezember 1941[^13] betreffend die Besetzung der Staatsanwaltschaft und des Untersuchungsamtes Arlesheim.
+- 3. Landratsbeschluss betreffend die Zahl der Staatsanwälte: Der Landratsbeschluss vom 15. November 1971[^14] betreffend die Zahl der Staatsanwälte.
+- 4. Gesetz betreffend Änderungen in der Organisation des Obergerichts und der Aufsicht über Schuldbetreibung und Konkurs: Das Gesetz vom 28. Juni 1897[^15] betreffend Änderungen in der Organisation des Obergerichts und der Aufsicht über Schuldbetreibung und Konkurs.
 
 ###### § 55 Änderung bisherigen Rechts
 
 <sup>1</sup> Es werden geändert:
 
-- 1. Einführungsgesetz zum Gleichstellungsgesetz: Das Einführungsgesetz vom 27. November 1997[^18] zum Gleichstellungsgesetz (EG GlG) wird wie folgt geändert: ...[^19]
-- 2. Kantonales Gesetz über die Zwangsmassnahmen im Ausländerrecht: Das Kantonale Gesetz vom 20. Mai 1996[^20] über die Zwangsmassnahmen im Ausländerrecht vom wird wie folgt geändert: ...[^21]
-- 3. Gesetz über die politischen Rechte: Das Gesetz vom 7. September 1981[^22] über die politischen Rechte wird wie folgt geändert: ...[^23]
-- 4. Landratsgesetz: Das Gesetz vom 21. November 1994[^24] über die Organisation und die Geschäftsführung des Landrats (Landratsgesetz) wird wie folgt geändert: ...[^25]
-- 5. Verwaltungsorganisationsgesetz: Das Gesetz vom 6. Juni 1983[^26] über die Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz) wird wie folgt geändert: ...[^27]
-- 6. Dekret zum Verwaltungsorganisationsgesetz: Das Dekret vom 6. Juni 1983[^28] zum Verwaltungsorganisationsgesetz wird wie folgt geändert: ...[^29]
-- 7. Personalgesetz: Das Gesetz vom 25. September 1997[^30] über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ...[^31]
-- 8. Gesetz über den Ombudsman: Das Gesetz vom 23. Juni 1988[^32] über den Ombudsman wird wie folgt geändert: ...[^33]
-- 9. Verwaltungsverfahrensgesetz: Das Verwaltungsverfahrensgesetz vom 13. Juni 1988[^34] wird wie folgt geändert: ...[^35]
-- 10. Gemeindegesetz: Das Gesetz vom 28. Mai 1970[^36] über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert:...[^37]
-- 11. Einführungsgesetz zum ZGB: Das Gesetz vom 30. Mai 1911[^38] über die Einführung des Zivilgesetzbuches (EG ZGB) wird wie folgt geändert: ...[^39]
-- 12. Einführungsgesetz zum Obligationenrecht: Das Gesetz vom 19. November 1981[^40] über die Einführung des Obligationenrechts (EG OR) wird wie folgt geändert: [^41]
-- 13. Notariatsgesetz: Das Notariatsgesetz vom 28. September 1997[^42] wird wie folgt geändert: ...[^43]
-- 14. Zivilprozessordnung: Das Gesetz vom 21. September 1961[^44] betreffend die Zivilprozessordnung (ZPO) wird wie folgt geändert: [^45]
-- 15. Gesetz über die Behörden und das Verfahren bei Streitigkeiten aus Miete und Pacht von unbeweglichen Sachen: Das Gesetz vom 22. März 1995[^46] über die Behörden und das Verfahren bei Streitigkeiten aus Miete und Pacht von unbeweglichen Sachen wird wie folgt geändert: ...[^47]
-- 16. Einführungsgesetz zum SchKG: Das Gesetz vom 19. September 1996[^48] betreffend die Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs (EG SchKG) wird wie folgt geändert: ...[^49]
-- 17. Einführungsgesetz zum StGB: Das Gesetz vom 30. Oktober 1941[^50] betreffend die Einführung des Schweizerischen Strafgesetzbuches wird wie folgt geändert: ...[^51]
-- 18. Gesetz über die Jugendstrafrechtspflege: Das Gesetz vom 1. Dezember 1980[^52] über die Jugendstrafrechtspflege wird wie folgt geändert: ...[^53]
-- 19. Strafprozessordnung: Das Gesetz vom 3. Juni 1999[^54] betreffend die Strafprozessordnung (StPO) wird wie folgt geändert: ...[^55]
-- 20. Verordnung über internationale Rechtshilfe in Strafsachen: Die Verordnung vom 29. März 1982[^56] über internationale Rechtshilfe in Strafsachen wird wie folgt geändert: ...[^57]
-- 21. Verwaltungsprozessordnung: Das Gesetz vom 16. Dezember 1993[^58] über die Verfassungs- und Verwaltungsprozessordnung (Verwaltungsprozessordnung, VPO) wird wie folgt geändert: ...[^59]
-- 22. Finanzhaushaltsgesetz: Das Finanzhaushaltsgesetz vom 18. Juni 1987[^60] wird wie folgt geändert: ...[^61]
-- 23. Steuer- und Finanzgesetz: Das Gesetz vom 7. Februar 1974[^62] über die Staats- und Gemeindesteuern und den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...[^63]
-- 24. Dekret zum Steuer- und Finanzgesetz: Das Dekret zum Steuer- und Finanzgesetz vom 19. September 1974[^64] wird wie folgt geändert: ...[^65]
-- 25. Dekret zum Bundesgesetz über die Verrechnungssteuer: Das Dekret vom 13. März 1967[^66] zum Bundesgesetz über die Verrechnungssteuer vom 13. Oktober 1965 wird wie folgt geändert: ...[^67]
-- 26. Sachversicherungsgesetz: Das Gesetz vom 12. Januar 1981[^68] über die Versicherung von Gebäuden, Grundstücken und Fahrhabe (Sachversicherungsgesetz) wird wie folgt geändert: ...[^69]
-- 27. Raumplanungs- und Baugesetz: Das Raumplanungs- und Baugesetz (RBG) vom 8. Januar 1998[^70] wird wie folgt geändert: ...[^71]
-- 28. Enteignungsgesetz: Das Gesetz vom 19. Juni 1950[^72] über die Enteignung wird wie folgt geändert: ...[^73]
-- 29. Gesetz über den Wasserbau und die Nutzung der Gewässer: Das Gesetz vom 2. September 1974[^74] über den Wasserbau und die Nutzung der Gewässer wird wie folgt geändert: ...[^75]
-- 30. Wirtschaftsgesetz: Das Gesetz vom 26. Februar 1959[^76] über das Gastgewerbe und den Klein- und Mittelhandel mit alkoholhaltigen Getränken (Wirtschaftsgesetz) wird wie folgt geändert: ...[^77]
-- 31. Dekret zum Wirtschaftsgesetz: Das Dekret vom 30. April 1959[^78] zum Wirtschaftsgesetz wird wie folgt geändert: ...[^79]
-- 32. Gesetz über die Berufsbildung: Das Gesetz vom 10. Juni 1985[^80] über die Berufsbildung wird wie folgt geändert: ...[^81]
-- 33. Polizeigesetz: Das Polizeigesetz (PolG) vom 28. November 1996[^82] wird wie folgt geändert: ...[^83]
-- 34. Natur- und Landschaftsschutzgesetz: Das Gesetz vom 20. November 1991[^84] über den Natur- und Landschaftsschutz wird wie folgt geändert: ...[^85]
-- 35. Denkmal- und Heimatschutzgesetz: Das Gesetz vom 9. April 1992[^86] über den Denkmal- und Heimatschutz wird wie folgt geändert: ...[^87]
-- 36. Einführungsgesetz zum AHVG/IVG: Das Einführungsgesetz vom 22. September 1994[^88] zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG - BL) wird wie folgt geändert: ...[^89]
-- 37. Ergänzungsleistungsgesetz: Das Ergänzungsleistungsgesetz vom 15. Februar 1973[^90] zur AHV und IV wird wie folgt geändert: ...[^91]
-- 38. Arbeitslosenversicherungsgesetz: Das Gesetz vom 25. März 1999[^92] über die Arbeitsvermittlung und die Arbeitslosenversicherung (AVLG) wird wie folgt geändert: ...[^93]
-- 39. Kinderzulagengesetz: Das Kinderzulagengesetz vom 5. Juni 1978[^94] wird wie folgt geändert: ...[^95]
-- 40. Spitalgesetz: Das Spitalgesetz vom 24. Juni 1976[^96] wird wie folgt geändert: ...[^97]
+- 1. Einführungsgesetz zum Gleichstellungsgesetz: Das Einführungsgesetz vom 27. November 1997[^16] zum Gleichstellungsgesetz (EG GlG) wird wie folgt geändert: ...[^17]
+- 2. Kantonales Gesetz über die Zwangsmassnahmen im Ausländerrecht: Das Kantonale Gesetz vom 20. Mai 1996[^18] über die Zwangsmassnahmen im Ausländerrecht vom wird wie folgt geändert: ...[^19]
+- 3. Gesetz über die politischen Rechte: Das Gesetz vom 7. September 1981[^20] über die politischen Rechte wird wie folgt geändert: ...[^21]
+- 4. Landratsgesetz: Das Gesetz vom 21. November 1994[^22] über die Organisation und die Geschäftsführung des Landrats (Landratsgesetz) wird wie folgt geändert: ...[^23]
+- 5. Verwaltungsorganisationsgesetz: Das Gesetz vom 6. Juni 1983[^24] über die Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz) wird wie folgt geändert: ...[^25]
+- 6. Dekret zum Verwaltungsorganisationsgesetz: Das Dekret vom 6. Juni 1983[^26] zum Verwaltungsorganisationsgesetz wird wie folgt geändert: ...[^27]
+- 7. Personalgesetz: Das Gesetz vom 25. September 1997[^28] über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ...[^29]
+- 8. Gesetz über den Ombudsman: Das Gesetz vom 23. Juni 1988[^30] über den Ombudsman wird wie folgt geändert: ...[^31]
+- 9. Verwaltungsverfahrensgesetz: Das Verwaltungsverfahrensgesetz vom 13. Juni 1988[^32] wird wie folgt geändert: ...[^33]
+- 10. Gemeindegesetz: Das Gesetz vom 28. Mai 1970[^34] über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert:...[^35]
+- 11. Einführungsgesetz zum ZGB: Das Gesetz vom 30. Mai 1911[^36] über die Einführung des Zivilgesetzbuches (EG ZGB) wird wie folgt geändert: ...[^37]
+- 12. Einführungsgesetz zum Obligationenrecht: Das Gesetz vom 19. November 1981[^38] über die Einführung des Obligationenrechts (EG OR) wird wie folgt geändert: [^39]
+- 13. Notariatsgesetz: Das Notariatsgesetz vom 28. September 1997[^40] wird wie folgt geändert: ...[^41]
+- 14. Zivilprozessordnung: Das Gesetz vom 21. September 1961[^42] betreffend die Zivilprozessordnung (ZPO) wird wie folgt geändert: [^43]
+- 15. Gesetz über die Behörden und das Verfahren bei Streitigkeiten aus Miete und Pacht von unbeweglichen Sachen: Das Gesetz vom 22. März 1995[^44] über die Behörden und das Verfahren bei Streitigkeiten aus Miete und Pacht von unbeweglichen Sachen wird wie folgt geändert: ...[^45]
+- 16. Einführungsgesetz zum SchKG: Das Gesetz vom 19. September 1996[^46] betreffend die Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs (EG SchKG) wird wie folgt geändert: ...[^47]
+- 17. Einführungsgesetz zum StGB: Das Gesetz vom 30. Oktober 1941[^48] betreffend die Einführung des Schweizerischen Strafgesetzbuches wird wie folgt geändert: ...[^49]
+- 18. Gesetz über die Jugendstrafrechtspflege: Das Gesetz vom 1. Dezember 1980[^50] über die Jugendstrafrechtspflege wird wie folgt geändert: ...[^51]
+- 19. Strafprozessordnung: Das Gesetz vom 3. Juni 1999[^52] betreffend die Strafprozessordnung (StPO) wird wie folgt geändert: ...[^53]
+- 20. Verordnung über internationale Rechtshilfe in Strafsachen: Die Verordnung vom 29. März 1982[^54] über internationale Rechtshilfe in Strafsachen wird wie folgt geändert: ...[^55]
+- 21. Verwaltungsprozessordnung: Das Gesetz vom 16. Dezember 1993[^56] über die Verfassungs- und Verwaltungsprozessordnung (Verwaltungsprozessordnung, VPO) wird wie folgt geändert: ...[^57]
+- 22. Finanzhaushaltsgesetz: Das Finanzhaushaltsgesetz vom 18. Juni 1987[^58] wird wie folgt geändert: ...[^59]
+- 23. Steuer- und Finanzgesetz: Das Gesetz vom 7. Februar 1974[^60] über die Staats- und Gemeindesteuern und den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...[^61]
+- 24. Dekret zum Steuer- und Finanzgesetz: Das Dekret zum Steuer- und Finanzgesetz vom 19. September 1974[^62] wird wie folgt geändert: ...[^63]
+- 25. Dekret zum Bundesgesetz über die Verrechnungssteuer: Das Dekret vom 13. März 1967[^64] zum Bundesgesetz über die Verrechnungssteuer vom 13. Oktober 1965 wird wie folgt geändert: ...[^65]
+- 26. Sachversicherungsgesetz: Das Gesetz vom 12. Januar 1981[^66] über die Versicherung von Gebäuden, Grundstücken und Fahrhabe (Sachversicherungsgesetz) wird wie folgt geändert: ...[^67]
+- 27. Raumplanungs- und Baugesetz: Das Raumplanungs- und Baugesetz (RBG) vom 8. Januar 1998[^68] wird wie folgt geändert: ...[^69]
+- 28. Enteignungsgesetz: Das Gesetz vom 19. Juni 1950[^70] über die Enteignung wird wie folgt geändert: ...[^71]
+- 29. Gesetz über den Wasserbau und die Nutzung der Gewässer: Das Gesetz vom 2. September 1974[^72] über den Wasserbau und die Nutzung der Gewässer wird wie folgt geändert: ...[^73]
+- 30. Wirtschaftsgesetz: Das Gesetz vom 26. Februar 1959[^74] über das Gastgewerbe und den Klein- und Mittelhandel mit alkoholhaltigen Getränken (Wirtschaftsgesetz) wird wie folgt geändert: ...[^75]
+- 31. Dekret zum Wirtschaftsgesetz: Das Dekret vom 30. April 1959[^76] zum Wirtschaftsgesetz wird wie folgt geändert: ...[^77]
+- 32. Gesetz über die Berufsbildung: Das Gesetz vom 10. Juni 1985[^78] über die Berufsbildung wird wie folgt geändert: ...[^79]
+- 33. Polizeigesetz: Das Polizeigesetz (PolG) vom 28. November 1996[^80] wird wie folgt geändert: ...[^81]
+- 34. Natur- und Landschaftsschutzgesetz: Das Gesetz vom 20. November 1991[^82] über den Natur- und Landschaftsschutz wird wie folgt geändert: ...[^83]
+- 35. Denkmal- und Heimatschutzgesetz: Das Gesetz vom 9. April 1992[^84] über den Denkmal- und Heimatschutz wird wie folgt geändert: ...[^85]
+- 36. Einführungsgesetz zum AHVG/IVG: Das Einführungsgesetz vom 22. September 1994[^86] zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG - BL) wird wie folgt geändert: ...[^87]
+- 37. Ergänzungsleistungsgesetz: Das Ergänzungsleistungsgesetz vom 15. Februar 1973[^88] zur AHV und IV wird wie folgt geändert: ...[^89]
+- 38. Arbeitslosenversicherungsgesetz: Das Gesetz vom 25. März 1999[^90] über die Arbeitsvermittlung und die Arbeitslosenversicherung (AVLG) wird wie folgt geändert: ...[^91]
+- 39. Kinderzulagengesetz: Das Kinderzulagengesetz vom 5. Juni 1978[^92] wird wie folgt geändert: ...[^93]
+- 40. Spitalgesetz: Das Spitalgesetz vom 24. Juni 1976[^94] wird wie folgt geändert: ...[^95]
 
 # 5 Schlussbestimmungen
 
@@ -659,13 +695,13 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 57 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes[^98].
+<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes[^96].
 
 GS 34.0161
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4070)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4111)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -772,6 +808,28 @@ GS 34.0161
 | 01.06.2017 | 01.01.2018 | § 25 Abs. 4 | eingefügt | GS 2017.063 |
 | 01.06.2017 | 01.01.2018 | § 25a | eingefügt | GS 2017.063 |
 | 01.06.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.063 |
+| 17.05.2018 | 01.01.2019 | § 4 Abs. 1 | geändert | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 4 Abs. 3 | geändert | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 4a | eingefügt | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 10 Abs. 4 | aufgehoben | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 10 Abs. 5 | aufgehoben | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 10 Abs. 6 | aufgehoben | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 12 Abs. 2 | geändert | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 12 Abs. 2<sup>bis</sup> | eingefügt | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 13 Abs. 1 | geändert | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 13 Abs. 2 | geändert | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 13 Abs. 4 | aufgehoben | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 22 Abs. 3 | aufgehoben | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 31 Abs. 2, Bst. a. | geändert | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 31 Abs. 2, Bst. b. | geändert | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 31 Abs. 5 | eingefügt | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 31a | eingefügt | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 32 Abs. 1, Bst. a. | geändert | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 33 Abs. 2, Bst. c. | aufgehoben | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 33 Abs. 3 | eingefügt | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 33 Abs. 4 | eingefügt | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 33 Abs. 5 | eingefügt | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | Anhang 1 | Inhalt geändert | GS 2018.069 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -785,16 +843,24 @@ GS 34.0161
 | § 3 Abs. 2 | 23.09.2010 | 01.01.2011 | aufgehoben | GS 37.266 |
 | § 4 | 21.06.2012 | 01.01.2013 | Titel geändert | GS 37.1049 |
 | § 4 Abs. 1 | 12.03.2009 | 01.01.2011 | geändert | GS 37.98 |
+| § 4 Abs. 1 | 17.05.2018 | 01.01.2019 | geändert | GS 2018.069 |
 | § 4 Abs. 1 <sup>bis</sup> | 21.06.2012 | 01.01.2013 | eingefügt | GS 37.1049 |
 | § 4 Abs. 3 | 22.03.2012 | 01.04.2014 | geändert | GS 38.37 |
 | § 4 Abs. 3 | 21.06.2012 | 01.01.2013 | geändert | GS 37.1049 |
+| § 4 Abs. 3 | 17.05.2018 | 01.01.2019 | geändert | GS 2018.069 |
+| § 4a | 17.05.2018 | 01.01.2019 | eingefügt | GS 2018.069 |
 | Titel 1.3 | 21.06.2012 | 01.01.2013 | geändert | GS 37.1049 |
 | § 8 Abs. 2 | 21.06.2012 | 01.01.2013 | aufgehoben | GS 37.1049 |
 | § 8 Abs. 3 | 21.06.2012 | 01.01.2013 | geändert | GS 37.1049 |
 | § 9 | 21.06.2012 | 01.01.2013 | Titel geändert | GS 37.1049 |
 | § 10 | 21.06.2012 | 01.01.2013 | totalrevidiert | GS 37.1049 |
+| § 10 Abs. 4 | 17.05.2018 | 01.01.2019 | aufgehoben | GS 2018.069 |
+| § 10 Abs. 5 | 17.05.2018 | 01.01.2019 | aufgehoben | GS 2018.069 |
+| § 10 Abs. 6 | 17.05.2018 | 01.01.2019 | aufgehoben | GS 2018.069 |
 | § 11 | 21.06.2012 | 01.01.2013 | totalrevidiert | GS 37.1049 |
 | § 12 | 21.06.2012 | 01.01.2013 | totalrevidiert | GS 37.1049 |
+| § 12 Abs. 2 | 17.05.2018 | 01.01.2019 | geändert | GS 2018.069 |
+| § 12 Abs. 2<sup>bis</sup> | 17.05.2018 | 01.01.2019 | eingefügt | GS 2018.069 |
 | § 12 Abs. 3 | 22.03.2012 | 01.04.2014 | geändert | GS 38.37 |
 | § 12 Abs. 3, Bst. c. | 01.06.2017 | 01.01.2018 | geändert | GS 2017.063 |
 | § 12 Abs. 3, Bst. g. | 22.03.2012 | 01.04.2014 | geändert | GS 38.37 |
@@ -802,6 +868,9 @@ GS 34.0161
 | § 12 Abs. 3, Bst. i. | 01.06.2017 | 01.01.2018 | geändert | GS 2017.063 |
 | § 12 Abs. 3, Bst. j. | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.063 |
 | § 13 | 21.06.2012 | 01.01.2013 | totalrevidiert | GS 37.1049 |
+| § 13 Abs. 1 | 17.05.2018 | 01.01.2019 | geändert | GS 2018.069 |
+| § 13 Abs. 2 | 17.05.2018 | 01.01.2019 | geändert | GS 2018.069 |
+| § 13 Abs. 4 | 17.05.2018 | 01.01.2019 | aufgehoben | GS 2018.069 |
 | § 14 | 21.06.2012 | 01.01.2013 | aufgehoben | GS 37.1049 |
 | § 15 | 21.06.2012 | 01.01.2013 | aufgehoben | GS 37.1049 |
 | Titel 1.4 | 22.03.2012 | 01.04.2014 | geändert | GS 38.37 |
@@ -816,6 +885,7 @@ GS 34.0161
 | Titel 1.8 | 12.03.2009 | 01.01.2011 | geändert | GS 37.98 |
 | § 21 | 12.03.2009 | 01.01.2011 | totalrevidiert | GS 37.98 |
 | § 21 Abs. 3 | 16.01.2014 | 01.01.2015 | eingefügt | GS 2014.045 |
+| § 22 Abs. 3 | 17.05.2018 | 01.01.2019 | aufgehoben | GS 2018.069 |
 | § 24 Abs. 1, Bst. d. | 01.06.2017 | 01.01.2018 | geändert | GS 2017.063 |
 | § 25 Abs. 1 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.063 |
 | § 25 Abs. 2 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.063 |
@@ -834,16 +904,25 @@ GS 34.0161
 | § 29 | 12.03.2009 | 01.01.2011 | aufgehoben | GS 37.98 |
 | § 30 | 12.03.2009 | 01.01.2011 | aufgehoben | GS 37.98 |
 | § 31 Abs. 1, Bst. a. | 22.03.2012 | 01.04.2014 | geändert | GS 38.37 |
+| § 31 Abs. 2, Bst. a. | 17.05.2018 | 01.01.2019 | geändert | GS 2018.069 |
+| § 31 Abs. 2, Bst. b. | 17.05.2018 | 01.01.2019 | geändert | GS 2018.069 |
 | § 31 Abs. 2, Bst. c. | 12.03.2009 | 01.01.2011 | geändert | GS 37.98 |
 | § 31 Abs. 2, Bst. e. | 03.11.2005 | 01.01.2006 | eingefügt | GS 35.881 |
 | § 31 Abs. 3 | 12.03.2009 | 01.01.2011 | aufgehoben | GS 37.98 |
 | § 31 Abs. 4 | 22.03.2012 | 01.04.2014 | geändert | GS 38.37 |
+| § 31 Abs. 5 | 17.05.2018 | 01.01.2019 | eingefügt | GS 2018.069 |
+| § 31a | 17.05.2018 | 01.01.2019 | eingefügt | GS 2018.069 |
 | § 32 | 12.03.2009 | 01.01.2011 | totalrevidiert | GS 37.98 |
 | § 32 Abs. 1 | 21.06.2012 | 01.01.2013 | geändert | GS 37.1049 |
 | § 32 Abs. 1, Bst. a. | 21.06.2012 | 01.01.2013 | geändert | GS 37.1049 |
+| § 32 Abs. 1, Bst. a. | 17.05.2018 | 01.01.2019 | geändert | GS 2018.069 |
 | § 33 Abs. 2 | 12.03.2009 | 01.01.2011 | geändert | GS 37.98 |
 | § 33 Abs. 2, Bst. a. | 22.03.2012 | 01.04.2014 | geändert | GS 38.37 |
 | § 33 Abs. 2, Bst. c. | 23.09.2010 | 01.01.2011 | eingefügt | GS 37.266 |
+| § 33 Abs. 2, Bst. c. | 17.05.2018 | 01.01.2019 | aufgehoben | GS 2018.069 |
+| § 33 Abs. 3 | 17.05.2018 | 01.01.2019 | eingefügt | GS 2018.069 |
+| § 33 Abs. 4 | 17.05.2018 | 01.01.2019 | eingefügt | GS 2018.069 |
+| § 33 Abs. 5 | 17.05.2018 | 01.01.2019 | eingefügt | GS 2018.069 |
 | § 34 Abs. 1 | 12.03.2009 | 01.01.2011 | aufgehoben | GS 37.98 |
 | § 34 Abs. 2 <sup>bis</sup> | 21.06.2012 | 01.01.2013 | eingefügt | GS 37.1049 |
 | § 34 Abs. 4<sup>bis</sup> | 03.12.2015 | 01.04.2018 | eingefügt | GS 2016.031 |
@@ -878,102 +957,101 @@ GS 34.0161
 | Anhang 1 | 16.01.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.045 |
 | Anhang 1 | 03.12.2015 | 01.04.2018 | Inhalt geändert | GS 2016.031 |
 | Anhang 1 | 01.06.2017 | 01.01.2018 | Inhalt geändert | GS 2017.063 |
+| Anhang 1 | 17.05.2018 | 01.01.2019 | Inhalt geändert | GS 2018.069 |
 
 [^1]: In der Volksabstimmung vom 10. Juni 2001 angenommen.
 [^2]: GS 32.581, SGS 112
 [^3]: SR 312.0
-[^4]: GS 25.427, SGS 331
-[^5]: GS 20.169, SGS 410
-[^6]: SR 312.0
-[^7]: SR 272
-[^8]: SR 272
-[^9]: SR 312.1
-[^10]: SR 312.0
-[^11]: SR 272
-[^12]: SR 281.1
-[^13]: SR 281.22
-[^14]: GS 18.672, SGS 170
-[^15]: GS 18.700, SGS 170.1
-[^16]: GS 24.610, SGS 170.2
-[^17]: GS 14.388, SGS 171
-[^18]: GS 33.0091, SGS 108
+[^4]: SR 312.0
+[^5]: SR 272
+[^6]: SR 272
+[^7]: SR 312.1
+[^8]: SR 312.0
+[^9]: SR 272
+[^10]: SR 281.1
+[^11]: SR 281.22
+[^12]: GS 18.672, SGS 170
+[^13]: GS 18.700, SGS 170.1
+[^14]: GS 24.610, SGS 170.2
+[^15]: GS 14.388, SGS 171
+[^16]: GS 33.0091, SGS 108
+[^17]: GS 34.179
+[^18]: GS 32.581, SGS 112
 [^19]: GS 34.179
-[^20]: GS 32.581, SGS 112
-[^21]: GS 34.179
-[^22]: GS 27.820, SGS 120
+[^20]: GS 27.820, SGS 120
+[^21]: GS 34.181
+[^22]: GS 32.58, SGS 131
 [^23]: GS 34.181
-[^24]: GS 32.58, SGS 131
-[^25]: GS 34.181
-[^26]: GS 28.436, SGS 140
+[^24]: GS 28.436, SGS 140
+[^25]: GS 34.183
+[^26]: GS 28.448, SGS 140.1
 [^27]: GS 34.183
-[^28]: GS 28.448, SGS 140.1
+[^28]: GS 32.1008, SGS 150
 [^29]: GS 34.183
-[^30]: GS 32.1008, SGS 150
-[^31]: GS 34.183
-[^32]: GS 29.704, SGS 160
-[^33]: GS 34.185
-[^34]: GS 29.677, SGS 175
+[^30]: GS 29.704, SGS 160
+[^31]: GS 34.185
+[^32]: GS 29.677, SGS 175
+[^33]: GS 34.186
+[^34]: GS 24.293, SGS 180
 [^35]: GS 34.186
-[^36]: GS 24.293, SGS 180
-[^37]: GS 34.186
-[^38]: GS 16.104, SGS 211
-[^39]: GS 34.187
-[^40]: GS 28.87, SGS 212
+[^36]: GS 16.104, SGS 211
+[^37]: GS 34.187
+[^38]: GS 28.87, SGS 212
+[^39]: GS 34.188
+[^40]: GS 33.98, SGS 217
 [^41]: GS 34.188
-[^42]: GS 33.98, SGS 217
-[^43]: GS 34.188
-[^44]: GS 22.34, SGS 221
-[^45]: GS 34.189
-[^46]: GS 32.210, SGS 223
+[^42]: GS 22.34, SGS 221
+[^43]: GS 34.189
+[^44]: GS 32.210, SGS 223
+[^45]: GS 34.193
+[^46]: GS 32.753, SGS 233
 [^47]: GS 34.193
-[^48]: GS 32.753, SGS 233
-[^49]: GS 34.193
-[^50]: GS 18.592, SGS 241
-[^51]: GS 34.194
-[^52]: GS 27.672, SGS 242
-[^53]: GS 34. 195
-[^54]: GS 33.825, SGS 251
-[^55]: GS 34.197
-[^56]: GS 28.73, SGS 261.1
-[^57]: GS 34.202
-[^58]: GS 31.847, SGS 271
-[^59]: GS 34.203
-[^60]: GS 29.492, SGS 310
+[^48]: GS 18.592, SGS 241
+[^49]: GS 34.194
+[^50]: GS 27.672, SGS 242
+[^51]: GS 34. 195
+[^52]: GS 33.825, SGS 251
+[^53]: GS 34.197
+[^54]: GS 28.73, SGS 261.1
+[^55]: GS 34.202
+[^56]: GS 31.847, SGS 271
+[^57]: GS 34.203
+[^58]: GS 29.492, SGS 310
+[^59]: GS 34.205
+[^60]: GS 25.427, SGS 331
 [^61]: GS 34.205
-[^62]: GS 25.427, SGS 331
-[^63]: GS 34.205
-[^64]: GS 25.541, SGS 331.1
+[^62]: GS 25.541, SGS 331.1
+[^63]: GS 34.207
+[^64]: GS 23.391, SGS 336.3
 [^65]: GS 34.207
-[^66]: GS 23.391, SGS 336.3
-[^67]: GS 34.207
-[^68]: GS 27.690, SGS 350
+[^66]: GS 27.690, SGS 350
+[^67]: GS 34.208
+[^68]: GS 33.0289, SGS 400
 [^69]: GS 34.208
-[^70]: GS 33.0289, SGS 400
+[^70]: GS 20.169, SGS 410
 [^71]: GS 34.208
-[^72]: GS 20.169, SGS 410
-[^73]: GS 34.208
-[^74]: GS 25.653, SGS 445
+[^72]: GS 25.653, SGS 445
+[^73]: GS 34.211
+[^74]: GS 21.425, SGS 540
 [^75]: GS 34.211
-[^76]: GS 21.425, SGS 540
+[^76]: GS 21.454, SGS 540.1
 [^77]: GS 34.211
-[^78]: GS 21.454, SGS 540.1
+[^78]: GS 29.124, SGS 681
 [^79]: GS 34.211
-[^80]: GS 29.124, SGS 681
+[^80]: GS 32.778, SGS 700
 [^81]: GS 34.211
-[^82]: GS 32.778, SGS 700
-[^83]: GS 34.211
-[^84]: GS 31.59, SGS 790
+[^82]: GS 31.59, SGS 790
+[^83]: GS 34.212
+[^84]: GS 31.132, SGS 791
 [^85]: GS 34.212
-[^86]: GS 31.132, SGS 791
+[^86]: GS 31.882, SGS 831
 [^87]: GS 34.212
-[^88]: GS 31.882, SGS 831
-[^89]: GS 34.212
-[^90]: GS 25.130, SGS 833
+[^88]: GS 25.130, SGS 833
+[^89]: GS 34.213
+[^90]: GS 33.790, SGS 837
 [^91]: GS 34.213
-[^92]: GS 33.790, SGS 837
+[^92]: GS 26.806, SGS 838
 [^93]: GS 34.213
-[^94]: GS 26.806, SGS 838
-[^95]: GS 34.213
-[^96]: GS 26.187, SGS 930
-[^97]: GS 34.214
-[^98]: Vom Regierungsrat am 26. Juni 2001 auf den 1. April 2002 in Kraft gesetzt.
+[^94]: GS 26.187, SGS 930
+[^95]: GS 34.214
+[^96]: Vom Regierungsrat am 26. Juni 2001 auf den 1. April 2002 in Kraft gesetzt.
