@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.1"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.1/versions/2324/show_as_json"
+version: "2019-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.1/versions/2516/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14880"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialhilfegesetz
 
 (SHG)
 
-vom 27.09.1998 (Stand 01.01.2018)
+vom 27.09.1998 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -85,6 +85,12 @@ als Gesetz:[^2]
 - c)\* Feststellung von Unterhaltspflichten oder von einer Verwandtenunterstützungspflicht nach Art. 328 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^4].
 
 <sup>2</sup> Sie teilen den Organen der Sozialhilfe Wahrnehmungen mit, die auf einen unberechtigten Bezug von Sozialhilfeleistungen schliessen lassen.
+
+###### Art. 6<sup>ter</sup>\* Sozialhilfe im Asylbereich
+
+<sup>1</sup> Der Kanton kann Aufgaben der Sozialhilfe im Asylbereich übernehmen, wenn dies der Aufgabenteilung zwischen Kanton und Gemeinden im Asylbereich entspricht und den Vollzug des Bundesrechts erleichtert.
+
+<sup>2</sup> Die Regierung regelt in Abstimmung mit den Gemeinden die Zuständigkeiten, die Finanzierung und den Vollzug von Aufgaben des Kantons betreffend Sozialhilfe im Asylbereich.
 
 ## (2.2.) 2. Betreuende Sozialhilfe
 
@@ -624,6 +630,7 @@ nGS 33–104
 | Art. 6<sup>bis</sup>, Abs. 1 | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 6<sup>bis</sup>, Abs. 1, b) | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 6<sup>bis</sup>, Abs. 1, c) | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
+| Art. 6<sup>ter</sup> | eingefügt | 2019-024 | 29.01.2019 | 01.01.2019 |
 | Art. 7, Abs. 1 | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 7, Abs. 1, a) | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 7, Abs. 1, b) | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
@@ -796,6 +803,7 @@ nGS 33–104
 | 25.04.2017 | 01.01.2018 | Art. 24, Abs. 2 | aufgehoben | 2017-064 |
 | 25.04.2017 | 01.01.2018 | Art. 25a | eingefügt | 2017-064 |
 | 25.04.2017 | 01.01.2018 | Art. 57a | eingefügt | 2017-064 |
+| 29.01.2019 | 01.01.2019 | Art. 6<sup>ter</sup> | eingefügt | 2019-024 |
 
 [^1]: ABl 1997, 1769.
 [^2]: Abgekürzt SHG. Vom Grossen Rat erlassen am 5. Mai 1998; in der Volksabstimmung angenommen worden und rechtsgültig geworden am 27. September 1998; in Vollzug ab 1. Januar 1999.
