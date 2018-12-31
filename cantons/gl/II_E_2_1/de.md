@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II E/2/1"
 title: "Korporationsverordnung"
 lang: "de"
-version: "2017-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20E/2/1/versions/1932/show_as_json"
+version: "2019-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20E/2/1/versions/2071/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7669"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Korporationsverordnung
 
 (KorpV)
 
-Vom 23.05.2017 (Stand 01.07.2017)
+Vom 23.05.2017 (Stand 01.01.2019)
 
 Der Regierungsrat,
 
@@ -53,7 +53,7 @@ erlässt:
 
 # 2. Pflichten der Korporationen
 
-###### Art. 4 Berichterstattung
+###### Art. 4 Aufgabenerfüllung und Berichterstattung \*
 
 <sup>1</sup> Die Korporationen erfüllen ihre statutarischen Aufgaben und unterbreiten der Aufsichtsbehörde unaufgefordert innert sechs Monaten nach Abschluss des Geschäftsjahres, in welchem statutengemäss eine Versammlung durchzuführen war, folgende Unterlagen über die statutarische Berichtsperiode:
 
@@ -62,6 +62,8 @@ erlässt:
 - c. die Berichte der Revisionsstelle, soweit eine solche zu bestellen ist.
 
 <sup>2</sup> Sie reichen auf Verlangen weitere Unterlagen ein.
+
+<sup>3</sup> Privatrechtliche Korporationen sind nicht verpflichtet, periodisch Bericht zu erstatten. Sie sowie Dritte im Verkehr mit diesen wenden sich bei Bedarf an die Aufsichtsbehörde. \*
 
 ###### Art. 5 Informationspflicht
 
@@ -86,9 +88,9 @@ erlässt:
 
 <sup>2</sup> Die Kosten für Anordnungen gemäss Absatz 1 oder weiterer allenfalls notwendiger Massnahmen gehen grundsätzlich zulasten der Korporation.
 
-###### Art. 8 Verwendung von Korporationsdaten
+###### Art. 8 Korporationsdaten \*
 
-<sup>1</sup> Die Aufsichtsbehörde verwaltet die für die Wahrnehmung der Aufsichtstätigkeit notwendigen Daten. Sie betreffen insbesondere Zweck und Art der Korporation, Adressen der verantwortlichen Personen, Gründungsdaten, Statuten, Rechnungsablagen, Bilanzzahlen sowie weitere zur Wahrnehmung der Aufsichtstätigkeit dienliche Sachverhalte (Bemerkungen zur Berichterstattung usw.).
+<sup>1</sup> Die Aufsichtsbehörde beschafft und verwaltet die für die Wahrnehmung der Aufsichtstätigkeit notwendigen Daten. Sie betreffen insbesondere Zweck und Art der Korporation, Adressen der verantwortlichen Personen, Gründungsdaten, Statuten, Rechnungsablagen, Bilanzzahlen sowie weitere zur Wahrnehmung der Aufsichtstätigkeit dienliche Sachverhalte (Bemerkungen zur Berichterstattung usw.). \*
 
 <sup>2</sup> Die Bekanntgabe von Daten ist beschränkt auf Adresse und Zweckbestimmung.
 
@@ -122,12 +124,20 @@ SBE 2017 07
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 23.05.2017 | 01.07.2017 | Erlass | Erstfassung | SBE 2017 07 |
+| 04.12.2018 | 01.01.2019 | Art. 4 | Sachüberschrift geänd. | SBE 2018 47 |
+| 04.12.2018 | 01.01.2019 | Art. 4 Abs. 3 | eingefügt | SBE 2018 47 |
+| 04.12.2018 | 01.01.2019 | Art. 8 | Sachüberschrift geänd. | SBE 2018 47 |
+| 04.12.2018 | 01.01.2019 | Art. 8 Abs. 1 | geändert | SBE 2018 47 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.05.2017 | 01.07.2017 | Erstfassung | SBE 2017 07 |
+| Art. 4 | 04.12.2018 | 01.01.2019 | Sachüberschrift geänd. | SBE 2018 47 |
+| Art. 4 Abs. 3 | 04.12.2018 | 01.01.2019 | eingefügt | SBE 2018 47 |
+| Art. 8 | 04.12.2018 | 01.01.2019 | Sachüberschrift geänd. | SBE 2018 47 |
+| Art. 8 Abs. 1 | 04.12.2018 | 01.01.2019 | geändert | SBE 2018 47 |
 
 [^1]: GS II E/2
 [^2]: GS II A/3/2
