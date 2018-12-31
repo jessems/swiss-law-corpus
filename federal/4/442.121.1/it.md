@@ -4,8 +4,8 @@ sr: "442.121.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/780"
 title: "Ordinanza del DFI del 29 novembre 2016 concernente il regime di promozione in favore dei musei, delle collezioni e delle reti di terzi ai fini della salvaguardia del patrimonio culturale"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/780/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-780-20170101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/780/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-780-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza del DFI
 concernente il regime di promozione
 in favore dei musei, delle collezioni e delle reti di terzi
 ai fini della salvaguardia del patrimonio culturale
-del 29 novembre 2016 (Stato 1° gennaio 2017)
+del 29 novembre 2016 (Stato 1° gennaio 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 28 capoverso 1 della legge dell’11 dicembre 20091 sulla promozione
@@ -132,22 +132,24 @@ Art. 5
 
 Contributi d’esercizio alle reti di terzi
 
-1 Beneficiano di un contributo d’esercizio di importo invariato esclusivamente le
+1 Beneficiano di un contributo d’esercizio:5
 
-seguenti istituzioni:
 a.
 3
 
 4
+5
 
 2
 
 la Fondazione svizzera per la Fotografia;
-Codice etico dell’ICOM del 4 nov. 1986, modificato il 6 lug. 2001 e il 4 ott. 2004.
-Disponibile sul sito www.bak.admin.ch/ > Patrimonio culturale > Opere d’arte frutto di
-spoliazioni > Etica dei musei.
+Codice etico dell’ICOM del 4 nov. 1986, mod. il 6 lug. 2001 ed il 4 ott. 2004. Disponibile
+sul sito www.bak.admin.ch/ > Patrimonio culturale > Opere d’arte frutto di spoliazioni >
+Etica dei musei.
 I Principi di Washington sono disponibili sul sito www.bak.admin.ch > Patrimonio
 culturale > Opere d’arte frutto di spoliazioni > Basi internazionali.
+Nuovo testo giusta il n. I dell’O del DFI del 18 set. 2018, in vigore dal 1° gen. 2019
+(RU 2018 3573).
 
 Regime di promozione in favore dei musei, delle collezioni
 e delle reti di terzi ai fini della salvaguardia del patrimonio culturale. O del DFI
@@ -159,21 +161,22 @@ b.
 l’Associazione per la salvaguardia della memoria audiovisiva della Svizzera
 – Memoriav;
 
-c.
-
-la Fondazione Archivio svizzero della danza;
-
+c.6 la Fondazione SAPA, Archivio svizzero delle arti della scena;
 d.
 
 l’Associazione dei musei svizzeri;
 
 e.
 
-la fondazione Passaporto Musei Svizzeri.
+la fondazione Passaporto Musei Svizzeri;
 
-2 Nel periodo 2017–2019 beneficia di un contributo d’esercizio di importo invariato
+f.7
 
-anche la Fondazione per l’Istituto Svizzero di Roma.
+la Fondazione Museo Alpino Svizzero.
+
+2 Nel periodo 2017–2019 beneficia di un contributo d’esercizio anche la Fondazione
+
+per l’Istituto Svizzero di Roma.8
 Art. 6
 
 Requisiti per i contributi a progetti
@@ -214,6 +217,23 @@ Art. 9
 Criteri di promozione per i contributi a progetti
 
 Per i contributi a progetti si applicano i seguenti criteri di promozione:
+6
+7
+8
+
+Nuovo testo giusta il n. I dell’O del DFI del 18 set. 2018, in vigore dal 1° gen. 2019
+(RU 2018 3573).
+Introdotta dal n. I dell’O del DFI del 18 set. 2018, in vigore dal 1° gen. 2019
+(RU 2018 3573).
+Nuovo testo giusta il n. I dell’O del DFI del 18 set. 2018, in vigore dal 1° gen. 2019
+(RU 2018 3573).
+
+3
+
+442.121.1
+
+Promozione della cultura
+
 a.
 
 prestigio e importanza dell’istituzione;
@@ -233,12 +253,8 @@ rapporto costo-utilità delle misure;
 e.
 
 ammontare dell’autofinanziamento e dell’apporto di terzi.
-3
 
-442.121.1
 Art. 10
-
-Promozione della cultura
 
 Criteri di promozione per i contributi a premi di assicurazione
 
@@ -296,6 +312,13 @@ Numero massimo di progetti e mostre sostenuti
 massimo.
 2 Ogni anno sono erogati contributi a premi di assicurazione a 6 mostre al massimo.
 
+4
+
+Regime di promozione in favore dei musei, delle collezioni
+e delle reti di terzi ai fini della salvaguardia del patrimonio culturale. O del DFI
+
+442.121.1
+
 Sezione 6: Procedura e ulteriori disposizioni
 Art. 13
 
@@ -311,13 +334,6 @@ per il periodo 2018–2022 devono essere presentate entro il 31 marzo 2017.
 3 Le richieste devono documentare l’adempimento dei requisiti di promozione e
 
 contenere tutte le informazioni necessarie relative ai criteri di promozione.
-4
-
-Regime di promozione in favore dei musei, delle collezioni
-e delle reti di terzi ai fini della salvaguardia del patrimonio culturale. O del DFI
-
-442.121.1
-
 4 Per
 
 la valutazione specialistica delle richieste l’UFC può farsi coadiuvare da
@@ -361,7 +377,13 @@ promozione.
 4 Le istituzioni che hanno ricevuto un contributo a premi di assicurazione l’anno
 
 precedente non possono essere sostenute nuovamente l’anno successivo.
+
+5
+
+442.121.1
 Art. 16
+
+Promozione della cultura
 
 Ordine di priorità
 
@@ -385,12 +407,6 @@ c.
 comunicare senza indugio all’UFC modifiche sostanziali concernenti l’aiuto
 finanziario concesso.
 
-5
-
-442.121.1
-
-Promozione della cultura
-
 2 Le istituzioni beneficiarie di contributi d’esercizio devono offrire le informazioni
 
 di base destinate al pubblico in almeno due lingue nazionali.
@@ -406,7 +422,7 @@ Disposizioni transitorie
 
 1 Per le procedure ancora in corso al momento dell’entrata in vigore della presente
 
-ordinanza si applica l’ordinanza del DFI 25 novembre 20155 concernente il regime
+ordinanza si applica l’ordinanza del DFI 25 novembre 20159 concernente il regime
 di promozione 2016–2017 in favore dei musei, delle collezioni e delle reti di terzi ai
 fini della salvaguardia del patrimonio culturale.
 2 I musei e le collezioni che hanno beneficiato di un contributo d’esercizio nel 2016
@@ -415,6 +431,11 @@ e nel 2017 e che dal 2018 non saranno più sostenuti o saranno sostenuti con un
 contributo inferiore di almeno il 30 per cento rispetto a quello del 2017, possono
 beneficiare di un contributo transitorio unico per il 2018. L’UFC decide su presentazione di una richiesta circa l’erogazione del contributo transitorio tenendo conto in
 particolare:
+
+9
+
+6
+
 a.
 
 dell’ammontare attuale dell’aiuto finanziario;
@@ -432,6 +453,13 @@ d.
 delle ripercussioni della riduzione del contributo sulle attività dell’istituzione
 nel 2018.
 
+RU 2015 5591
+
+Regime di promozione in favore dei musei, delle collezioni
+e delle reti di terzi ai fini della salvaguardia del patrimonio culturale. O del DFI
+
+442.121.1
+
 3 Le richieste per l’erogazione di un contributo transitorio devono essere presentate
 
 entro il 31 marzo 2017. Esse devono contenere tutte le indicazioni di cui al capoverso 2.
@@ -441,8 +469,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2017.
 
-5
+7
 
-6
+442.121.1
 
-RU 2015 5591
+8
+
+Promozione della cultura
