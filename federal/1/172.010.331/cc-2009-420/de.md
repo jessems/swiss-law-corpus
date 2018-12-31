@@ -5,219 +5,114 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/420"
 title: "Verordnung vom 24. Juni 2009 über den Lufttransportdienst des Bundes (V-LTDB)"
 short: "V-LTDB"
 lang: "de"
-version: "2010-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/420/20100501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-420-20100501-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/420/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2009-420-20190101-de-xml-2.xml"
+format: "akn"
 ---
 
-Verordnung
-über den Lufttransportdienst des Bundes
-
 172.010.331
+
+Verordnung <br>über den Lufttransportdienst des Bundes
 
 (V-LTDB)
-vom 24. Juni 2009 (Stand am 1. Mai 2010)
+
+vom 24. Juni 2009 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
-Verwaltungsorganisationsgesetzes vom 21. März 19971 (RVOG),
+
+gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und <br>Verwaltungsorganisationsgesetzes vom 21. März 1997[^1] (RVOG),
+
 verordnet:
-Art. 1
 
-Gegenstand und Geltungsbereich
+###### Art. 1 Gegenstand und Geltungsbereich
 
-1 Diese Verordnung:
+<sup>1</sup>
 
-a.
+Diese Verordnung:
 
-regelt die Dienstleistungen des Lufttransportdienstes des Bundes (LTDB);
+- a. regelt die Dienstleistungen des Lufttransportdienstes des Bundes (LTDB);
+- b. definiert den Kreis der Berechtigten.
 
-b.
+<sup>2</sup> Sie gilt nicht für Flüge der Luftwaffe, die militärischen Zwecken dienen.
 
-definiert den Kreis der Berechtigten.
+###### Art. 2 Berechtigte und Bewilligungsstellen
 
-2 Sie gilt nicht für Flüge der Luftwaffe, die militärischen Zwecken dienen.
+<sup>1</sup>
 
-Art. 2
+Folgende Personen können die Dienstleistungen des LTDB beanspruchen:
 
-Berechtigte und Bewilligungsstellen
+- a. die Mitglieder des Bundesrats;
+- b. die Bundeskanzlerin oder der Bundeskanzler;
+- c. die Präsidentin oder der Präsident des Nationalrates und die Präsidentin oder der Präsident des Ständerates;
+- d. die Präsidentin oder der Präsident des Bundesgerichts;
+- e.[^2] die vom Bundesrat eingeladenen Staatsgäste sowie die von ihm oder der Bundesversammlung im Einzelfall bezeichneten in- und ausländischen Mandatsträger, Gäste und Delegationen;
+- f.[^3] die Staatssekretärinnen und Staatssekretäre.
 
-1 Folgende Personen können die Dienstleistungen des LTDB beanspruchen:
+<sup>2</sup>
 
-a.
+Weitere Personen können mit schriftlicher Bewilligung die Dienstleistungen des LTDB beanspruchen. Zuständig für die Bewilligung sind:
 
-die Mitglieder des Bundesrats;
+- a. jedes Departement sowie die Bundeskanzlei für die ihm oder ihr unterstellten oder zugeordneten Mitarbeiterinnen und Mitarbeiter sowie für die von ihm oder ihr im Einzelfall bezeichneten in- und ausländischen Mandatsträger, Gäste oder Delegationen;
+- b.[^4] die Bundesversammlung für Mitglieder des National- und des Ständerates sowie für Mitarbeiterinnen und Mitarbeiter der Parlamentsdienste;
+- c. das Bundesgericht für seine Mitglieder.
 
-b.
+<sup>3</sup> Die zuständige Stelle erteilt die Bewilligung nach Vorliegen des Transportangebots.
 
-die Bundeskanzlerin oder der Bundeskanzler;
+<sup>4</sup> Die Bewilligung berechtigt zu einem Flug an einen bestimmten Ort, gegebenenfalls mit Rückflug oder Dritt-Destinationen.
 
-c.
+<sup>5</sup> Beansprucht eine Person oder eine Personengruppe nach Absatz 2 regelmässig Dienstleistungen des LTDB, so kann ihr die zuständige Stelle ausnahmsweise eine generelle Bewilligung erteilen. Sie kann diese zeitlich, örtlich und inhaltlich beschränken oder an Bedingungen und Auflagen knüpfen.
 
-die Präsidentin oder der Präsident des Nationalrates und die Präsidentin oder
-der Präsident des Ständerates;
+<sup>6</sup> Ist aus dienstlichen oder protokollarischen Gründen eine Begleitung erforderlich, so kann die berechtigte Person auch für ihre Begleitperson Dienstleistungen des LTDB beanspruchen. Die Begleitung von Personen nach Absatz 2 wird in der Bewilligung geregelt.
 
-d.
+###### Art. 3 Anspruchsvoraussetzungen
 
-die Präsidentin oder der Präsident des Bundesgerichts;
+<sup>1</sup> Die Dienstleistungen des LTDB müssen dienstliche Zwecke im Interesse der Eidgenossenschaft erfüllen.
 
-e.2 die vom Bundesrat eingeladenen Staatsgäste sowie die von ihm oder der
-Bundesversammlung im Einzelfall bezeichneten in- und ausländischen
-Mandatsträger, Gäste und Delegationen.
-2 Weitere Personen können mit schriftlicher Bewilligung die Dienstleistungen des
+<sup>2</sup>
 
-LTDB beanspruchen. Zuständig für die Bewilligung sind:
-a.
+Eine Dienstleistung des LTDB kann nur beansprucht werden, wenn eine der folgenden Voraussetzungen erfüllt ist:
 
-jedes Departement sowie die Bundeskanzlei für die ihm oder ihr unterstellten oder zugeordneten Mitarbeiterinnen und Mitarbeiter sowie für die von
-ihm oder ihr im Einzelfall bezeichneten in- und ausländischen Mandatsträger, Gäste oder Delegationen;
+- a. Die Dienstleistung ist im Vergleich mit Linienflügen oder anderen Transportmitteln wirtschaftlicher.
+- b. Die Dienstleistung vermindert die Unannehmlichkeiten oder die Dauer der Reise erheblich.
+- c. Die Dienstleistung ist aus Gründen der Sicherheit, der Diskretion oder der Repräsentation erforderlich.
 
-AS 2009 3439
-1
-SR 172.010
-2
-Fassung gemäss Ziff. I der V vom 21. April 2010, in Kraft seit 1. Mai 2010
-(AS 2010 1571).
+<sup>3</sup> Die Berechtigten nach Artikel 2 Absatz 1 und die Bewilligungsstellen nach Artikel 2 Absatz 2 sind dafür verantwortlich, dass die Anspruchsvoraussetzungen erfüllt sind. Ausgenommen sind die Berechtigten nach Artikel 2 Absatz 1 Buchstabe e; bei Dienstleistungen für sie trägt der Bundesrat diese Verantwortung.
 
-1
+###### Art. 4 Rahmenvereinbarung und Bestellung
 
-172.010.331
+<sup>1</sup> Die Luftwaffe schliesst mit den Verwaltungseinheiten nach Artikel 2, die regelmässig Dienstleistungen des LTDB in Anspruch nehmen, Rahmenvereinbarungen über die Grundsätze des Leistungsbezuges ab.
 
-Organisation der Bundesverwaltung
+<sup>2</sup> Die Rahmenvereinbarungen werden regelmässig den aktuellen Gegebenheiten angepasst.
 
-b.3 die Bundesversammlung für Mitglieder des National- und des Ständerates
-sowie für Mitarbeiterinnen und Mitarbeiter der Parlamentsdienste;
-c.
+<sup>3</sup> Die einzelnen Dienstleistungen werden gestützt auf ein entsprechendes Transportangebot mittels Bestellung bezogen.
 
-das Bundesgericht für seine Mitglieder.
+###### Art. 5 Organisation, Planung und Durchführung
 
-3 Die zuständige Stelle erteilt die Bewilligung nach Vorliegen des Transportange-
+<sup>1</sup> Der LTDB ist eine Formation der Luftwaffe.
 
-bots.
-4 Die Bewilligung berechtigt zu einem Flug an einen bestimmten Ort, gegebenen-
+<sup>2</sup> Die Luftwaffe (Einsatzzentrale Lufttransport) erstellt bei Eingang eines Transportbegehrens ein Transportangebot und unterbreitet es der antragstellenden Person oder Verwaltungseinheit.
 
-falls mit Rückflug oder Dritt-Destinationen.
-5 Beansprucht eine Person oder eine Personengruppe nach Absatz 2 regelmässig
+<sup>3</sup> Sie ist für die Planung und Durchführung der Flüge des LTDB verantwortlich.
 
-Dienstleistungen des LTDB, so kann ihr die zuständige Stelle ausnahmsweise eine
-generelle Bewilligung erteilen. Sie kann diese zeitlich, örtlich und inhaltlich
-beschränken oder an Bedingungen und Auflagen knüpfen.
-6 Ist aus dienstlichen oder protokollarischen Gründen eine Begleitung erforderlich,
+<sup>4</sup> Kann der LTDB einen Flug nicht mit eigenen Mitteln durchführen, so kann die Luftwaffe, gegebenenfalls in Zusammenarbeit mit der Bundesreisezentrale, private Lufttransportmittel mieten oder Dritte mit der Leistungserbringung beauftragen.
 
-so kann die berechtigte Person auch für ihre Begleitperson Dienstleistungen des
-LTDB beanspruchen. Die Begleitung von Personen nach Absatz 2 wird in der
-Bewilligung geregelt.
-Art. 3
+###### Art. 6[^5]
 
-Anspruchsvoraussetzungen
+###### Art. 7 Berichterstattung
 
-1 Die
+Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport erstattet im Einvernehmen mit dem Eidgenössischen Finanzdepartement dem Bundesrat jährlich Bericht über die nach dieser Verordnung erbrachten Dienstleistungen.
 
-Dienstleistungen des LTDB müssen dienstliche Zwecke im Interesse der
-Eidgenossenschaft erfüllen.
+###### Art. 8 Aufhebung bisherigen Rechts
 
-2 Eine Dienstleistung des LTDB kann nur beansprucht werden, wenn eine der fol-
+Die Verordnung vom 19. Dezember 2001[^6] über die Lufttransportdienste des Bundes wird aufgehoben.
 
-genden Voraussetzungen erfüllt ist:
-a.
-
-Die Dienstleistung ist im Vergleich mit Linienflügen oder anderen Transportmitteln wirtschaftlicher.
-
-b.
-
-Die Dienstleistung vermindert die Unannehmlichkeiten oder die Dauer der
-Reise erheblich.
-
-c.
-
-Die Dienstleistung ist aus Gründen der Sicherheit, der Diskretion oder der
-Repräsentation erforderlich.
-
-3 Die Berechtigten nach Artikel 2 Absatz 1 und die Bewilligungsstellen nach Arti-
-
-kel 2 Absatz 2 sind dafür verantwortlich, dass die Anspruchsvoraussetzungen erfüllt
-sind. Ausgenommen sind die Berechtigten nach Artikel 2 Absatz 1 Buchstabe e; bei
-Dienstleistungen für sie trägt der Bundesrat diese Verantwortung.
-Art. 4
-
-Rahmenvereinbarung und Bestellung
-
-1 Die Luftwaffe schliesst mit den Verwaltungseinheiten nach Artikel 2, die regel-
-
-mässig Dienstleistungen des LTDB in Anspruch nehmen, Rahmenvereinbarungen
-über die Grundsätze des Leistungsbezuges ab.
-2 Die
-
-Rahmenvereinbarungen werden regelmässig den aktuellen Gegebenheiten
-angepasst.
-
-3
-
-2
-
-Fassung gemäss Ziff. I der V vom 21. April 2010, in Kraft seit 1. Mai 2010
-(AS 2010 1571).
-
-Lufttransportdienst des Bundes
-
-172.010.331
-
-3 Die einzelnen Dienstleistungen werden gestützt auf ein entsprechendes Transport-
-
-angebot mittels Bestellung bezogen.
-Art. 5
-
-Organisation, Planung und Durchführung
-
-1 Der LTDB ist eine Formation der Luftwaffe.
-2 Die Luftwaffe (Einsatzzentrale Lufttransport) erstellt bei Eingang eines Transport-
-
-begehrens ein Transportangebot und unterbreitet es der antragstellenden Person oder
-Verwaltungseinheit.
-3 Sie ist für die Planung und Durchführung der Flüge des LTDB verantwortlich.
-4 Kann der LTDB einen Flug nicht mit eigenen Mitteln durchführen, so kann die
-
-Luftwaffe, gegebenenfalls in Zusammenarbeit mit der Bundesreisezentrale, private
-Lufttransportmittel mieten oder Dritte mit der Leistungserbringung beauftragen.
-Art. 6
-
-Kosten
-
-1 Die Kosten für die Flugdienstleistungen werden den bestellenden Verwaltungs-
-
-einheiten zu den aus der zivilen Nutzung des LTDB entstehenden vollen Kosten
-verrechnet (Art. 41 der Finanzhaushaltverordnung vom 5. April 20064).
-2 Die zusätzlichen Kosten werden den bestellenden Verwaltungseinheiten gesondert
-
-verrechnet.
-Art. 7
-
-Berichterstattung
-
-Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
-erstattet im Einvernehmen mit dem Eidgenössischen Finanzdepartement dem Bundesrat jährlich Bericht über die nach dieser Verordnung erbrachten Dienstleistungen.
-Art. 8
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 19. Dezember 20015 über die Lufttransportdienste des Bundes
-wird aufgehoben.
-Art. 9
-
-Inkrafttreten
+###### Art. 9 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 
-4
-5
-
-SR 611.01
-[AS 2002 215]
-
-3
-
-172.010.331
-
-4
-
-Organisation der Bundesverwaltung
+[^1]: SR 172.010
+[^2]: Fassung gemäss Ziff. I der V vom 21. April 2010, in Kraft seit 1. Mai 2010 (AS 2010 1571).
+[^3]: Eingefügt durch Ziff. I der V vom 28. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3351).
+[^4]: Fassung gemäss Ziff. I der V vom 21. April 2010, in Kraft seit 1. Mai 2010 (AS 2010 1571).
+[^5]: Aufgehoben durch Ziff. I der V vom 28. Sept. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 3351).
+[^6]: [AS 2002 215]
