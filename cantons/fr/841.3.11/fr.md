@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.3.11"
 title: "Ausführungsverordnung zum Gesetz vom 16. November 1965 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, abgeändert durch das Gesetz vom 11. November 1970"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.3.11/versions/5835/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.3.11/versions/7441/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5362"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Arrêté d'exécution de la loi du 16 novembre 1965 sur les prestations complém
 
 (AEPC)
 
-du 19.03.1971 (version entrée en vigueur le 01.01.2018)
+du 19.03.1971 (version entrée en vigueur le 01.01.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -33,23 +33,13 @@ Arrête:
 
 <sup>1</sup> Peuvent faire valoir un droit à une prestation complémentaire le bénéficiaire de rente AVS ou AI ou d'allocation pour impotent, son représentant légal, son conjoint ou son partenaire enregistré, ses parents en ligne directe ascendante ou descendante, ses frères et sœurs ainsi qu'un tiers ou une autorité qui l'assistent régulièrement ou s'occupent de ses affaires en permanence.
 
-<sup>2</sup> Pour exercer son droit, le requérant doit remettre une formule d'inscription officielle, dûment remplie et accompagnée des pièces justificatives nécessaires, au conseil communal de sa commune de domicile civil. Restent réservés les alinéas 3 et 4.
+<sup>2</sup> Pour exercer son droit, le requérant doit remettre une formule d'inscription officielle, dûment remplie et accompagnée des pièces justificatives nécessaires, à la Caisse cantonale de compensation AVS (ci-après: la Caisse AVS). ...
 
-<sup>3</sup> Pour les personnes sous curatelle de portée générale et les mineurs sous tutelle, la requête doit être présentée au conseil communal du lieu de résidence; cependant, s'il s'agit de personnes assistées et placées dans un établissement, est compétent le conseil communal qui les a placées.
+<sup>3</sup> …
 
-<sup>4</sup> Pour les requérants placés par le Service de l'action sociale dans un établissement du canton, la demande doit être présentée à ce service.
+<sup>4</sup> …
 
-###### Art. 2 Tâches et obligations des communes
-
-<sup>1</sup> A la demande de l'intéressé, le conseil communal aide à remplir la requête. Au besoin, il la complète, demande des pièces justificatives manquantes et procède aux enquêtes nécessaires, en application de l'article 12 de la loi. Il peut confier cette tâche à une personne ou à un service.
-
-<sup>2</sup> Le conseil communal reste néanmoins responsable de l'attestation.
-
-<sup>3</sup> Le conseil communal compétent a l'obligation de signaler spontanément et immédiatement à la Caisse cantonale de compensation AVS (ci-après: la Caisse AVS) les modifications suivantes concernant l'ayant droit ou ses proches intéressés:
-
-- a) toute modification dans la situation personnelle;
-- b) tout changement important dont il a connaissance dans le revenu ou la fortune;
-- c) tout changement de domicile avec indication du nouveau domicile, le cas échéant, de l'établissement hospitalier ou du lieu de séjour.
+###### Art. 2 …
 
 ###### Art. 3 Décision de la Caisse AVS
 
@@ -57,7 +47,7 @@ Arrête:
 
 - a) au requérant ou à son représentant légal;
 - b) à la personne ou à l'autorité qui a présenté la requête ou à qui la prestation est versée;
-- c) au conseil communal ou à l'organe qui a attesté la requête;
+- c) …
 - d) à la direction de l'établissement dans lequel séjourne l'ayant droit, sans la feuille de calcul.
 
 <sup>2</sup> L'établissement mentionné à l'alinéa 1 let. d prend les dispositions nécessaires pour que les décisions soient utilisées uniquement à des fins internes par un cercle restreint de collaborateurs soumis au secret de fonction. Il informe les résidants, lors de leur admission, de la transmission des décisions par la Caisse de compensation.
@@ -84,15 +74,15 @@ Arrête:
 
 <sup>1</sup> Les taxes journalières sont prises en considération jusqu'à concurrence des maxima suivants:
 
-- a) Etablissements médico-sociaux reconnus (EMS reconnus): Fr. 160
-- b) Institutions spécialisées reconnues: Fr. 140
-- c) Etablissements médico-sociaux admis à pratiquer à la charge de l'assurance obligatoire des soins (EMS admis AOS): Fr. 133.10
-- d) Autres établissements: Fr. 111.50
+- a) Etablissements médico-sociaux reconnus (EMS reconnus):
+- b) Institutions spécialisées reconnues:
+- c) Etablissements médico-sociaux admis à pratiquer à la charge de l'assurance obligatoire des soins (EMS admis AOS):
+- d) Autres établissements:
 
 <sup>2</sup> Dans les limites maximales fixées à l'alinéa 1, les critères suivants sont également applicables:
 
 - a) pour tous les EMS, la participation des pensionnaires au coût des soins est définie par l'article 2 al. 1 de la loi du 9 décembre 2010 d'application de la loi fédérale sur le nouveau régime de financement des soins;
-- b) pour les EMS reconnus au sens de la loi sur les prestations médico-sociales, les frais socio-hôteliers sont admis jusqu'à concurrence d'une taxe journalière de référence s'élevant à 103 francs pour l'ensemble des niveaux de soins; les frais d'accompagnement sont pris en considération jusqu'à concurrence du prix fixé conformément à l'article 25 al. 2 du règlement du 23 janvier 2018 sur les prestations médico-sociales;
+- b) pour les EMS reconnus au sens de la loi sur les prestations médico-sociales, les frais socio-hôteliers sont admis jusqu'à concurrence d'une taxe journalière de référence s'élevant à 105 francs pour l'ensemble des niveaux de soins; les frais d'accompagnement sont pris en considération jusqu'à concurrence du prix fixé conformément à l'article 25 al. 2 du règlement du 23 janvier 2018 sur les prestations médico-sociales;
 - c) pour les institutions spécialisées reconnues au sens de la loi d'aide aux institutions spécialisées pour personnes handicapées ou inadaptées, est prise en compte la taxe de référence fixée par la Direction de la santé et des affaires sociales;
 - d) pour les EMS admis AOS au sens de la loi sur les prestations médico-sociales, les frais socio-hôteliers sont admis jusqu'à concurrence de la taxe journalière maximale prévue à l'alinéa 1 let. d pour l'ensemble des niveaux de soins;
 - e) pour les autres établissements au sens de l'alinéa 1 let. d, des frais de soins facturés pour les pensionnaires bénéficiant d'une allocation pour impotent de l'AVS, de l'AI ou de l'AA peuvent être pris en compte, en plus de la limite fixée, jusqu'à concurrence du montant de ladite allocation.
@@ -103,7 +93,7 @@ Arrête:
 
 ###### Art. 6 Restitution de prestations touchées indûment
 
-<sup>1</sup> Les prestations complémentaires touchées indûment doivent être restituées par la personne respectivement le tiers qui les a reçues. Toutefois, la restitution peut être demandée à la commune, s'il apparaît que le conseil communal, malgré les pièces et les renseignements dont il avait ou aurait dû avoir connaissance en lui prêtant l'attention voulue, a attesté une requête incomplète ou inexacte ou n'a pas signalé en temps opportun des modifications énumérées à l'article 2 al. 2 du présent arrêté.
+<sup>1</sup> Les prestations complémentaires touchées indûment doivent être restituées par la personne respectivement le tiers qui les a reçues. ...
 
 ###### Art. 7 Instructions aux organes communaux
 
@@ -127,21 +117,15 @@ Arrête:
 
 <sup>4</sup> La Caisse AVS présente mensuellement à l'Administration des finances ses demandes d'avance.
 
-###### Art. 10 Dispositions transitoires
+###### Art. 10 …
 
-<sup>1</sup> Pour les demandes présentées jusqu'au 30 juin 1971, le droit à la prestation complémentaire prend naissance au 1<sup>er</sup> janvier 1971, sous réserve que les autres conditions légales soient remplies.
-
-###### Art. 11
-
-<sup>1</sup> Compte tenu de l'augmentation générale des prestations complémentaires, les avances trimestrielles des communes pour 1971, prévues à l'article 9 al. 2 du présent arrêté, seront calculées à raison du quart de la participation de 1970, majoré de 75 %.
+###### Art. 11 …
 
 ###### Art. 12 Entrée en vigueur
 
 <sup>1</sup> Le présent arrêté entre en vigueur le 1<sup>er</sup> janvier 1971. Il abroge celui du 21 janvier 1966, modifié par les arrêtés des 15 juillet 1966, 30 septembre 1966, 3 novembre 1967 et 7 février 1969. Il sera publié dans la Feuille officielle, inséré au Bulletin des lois et imprimé en livrets.
 
-###### Art. 13 Paramètres de calcul
-
-<sup>1</sup> Pour le calcul de la participation aux frais d'accompagnement des bénéficiaires de rentes de vieillesse séjournant dans un home ou un établissement hospitalier, les paramètres fixes applicables pour toute l'année 2018, qui ne sont pas en lien avec l'état de santé ou de dépendance de la personne, sont déterminés conformément à la loi sur les établissements médicaux sociaux pour personnes âgées en vigueur jusqu'au 31 décembre 2017.
+###### Art. 13 …
 
 # A1 …
 
@@ -217,6 +201,18 @@ BL/AGs 1971 f 75 / d 76
 | 23.01.2018 | Art. 5<sup>quater</sup> | modifié | 01.01.2018 | 2018_006 |
 | 23.01.2018 | Art. 13 | introduit | 01.01.2018 | 2018_006 |
 | 23.01.2018 | Section A1 | abrogé | 01.01.2018 | 2018_006 |
+| 10.12.2018 | Art. 1 al. 2 | modifié | 01.01.2019 | 2018_117 |
+| 10.12.2018 | Art. 1 al. 3 | abrogé | 01.01.2019 | 2018_117 |
+| 10.12.2018 | Art. 1 al. 4 | abrogé | 01.01.2019 | 2018_117 |
+| 10.12.2018 | Art. 2 | abrogé | 01.01.2019 | 2018_117 |
+| 10.12.2018 | Art. 3 al. 1, c) | abrogé | 01.01.2019 | 2018_117 |
+| 10.12.2018 | Art. 5<sup>quater</sup> al. 1, c) | modifié | 01.01.2019 | 2018_117 |
+| 10.12.2018 | Art. 5<sup>quater</sup> al. 1, d) | modifié | 01.01.2019 | 2018_117 |
+| 10.12.2018 | Art. 5<sup>quater</sup> al. 2, b) | modifié | 01.01.2019 | 2018_117 |
+| 10.12.2018 | Art. 6 al. 1 | modifié | 01.01.2019 | 2018_117 |
+| 10.12.2018 | Art. 10 | abrogé | 01.01.2019 | 2018_117 |
+| 10.12.2018 | Art. 11 | abrogé | 01.01.2019 | 2018_117 |
+| 10.12.2018 | Art. 13 | abrogé | 01.01.2019 | 2018_117 |
 
 # Tableau des modifications – Par article
 
@@ -226,10 +222,15 @@ BL/AGs 1971 f 75 / d 76
 | Art. 1 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 1 | modifié | 07.11.2006 | 01.01.2007 | 2006_140 |
 | Art. 1 | modifié | 18.12.2012 | 01.01.2013 | 2012_129 |
+| Art. 1 al. 2 | modifié | 10.12.2018 | 01.01.2019 | 2018_117 |
+| Art. 1 al. 3 | abrogé | 10.12.2018 | 01.01.2019 | 2018_117 |
+| Art. 1 al. 4 | abrogé | 10.12.2018 | 01.01.2019 | 2018_117 |
 | Art. 2 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 2 | modifié | 07.11.2006 | 01.01.2007 | 2006_140 |
+| Art. 2 | abrogé | 10.12.2018 | 01.01.2019 | 2018_117 |
 | Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 3 | modifié | 13.01.2009 | 01.01.2009 | 2009_004 |
+| Art. 3 al. 1, c) | abrogé | 10.12.2018 | 01.01.2019 | 2018_117 |
 | Art. 4 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 5 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 5 | modifié | 13.01.2009 | 01.01.2009 | 2009_004 |
@@ -272,13 +273,20 @@ BL/AGs 1971 f 75 / d 76
 | Art. 5<sup>quater</sup> | modifié | 03.12.2012 | 01.01.2013 | 2012_117 |
 | Art. 5<sup>quater</sup> | modifié | 27.05.2014 | 01.05.2014 | 2014_053 |
 | Art. 5<sup>quater</sup> | modifié | 23.01.2018 | 01.01.2018 | 2018_006 |
+| Art. 5<sup>quater</sup> al. 1, c) | modifié | 10.12.2018 | 01.01.2019 | 2018_117 |
+| Art. 5<sup>quater</sup> al. 1, d) | modifié | 10.12.2018 | 01.01.2019 | 2018_117 |
+| Art. 5<sup>quater</sup> al. 2, b) | modifié | 10.12.2018 | 01.01.2019 | 2018_117 |
 | Art. 5<sup>quinquies</sup> | introduit | 09.11.1993 | 01.01.1994 | BL/AGS 1993 f 538 / d 544 |
+| Art. 6 al. 1 | modifié | 10.12.2018 | 01.01.2019 | 2018_117 |
 | Art. 7 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 8 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 9 | modifié | 12.05.1975 | 01.01.1976 | BL/AGS 1975 f 107 / d 108 |
 | Art. 9 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 9 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 9 | modifié | 04.10.2010 | 01.01.2011 | 2010_101 |
+| Art. 10 | abrogé | 10.12.2018 | 01.01.2019 | 2018_117 |
+| Art. 11 | abrogé | 10.12.2018 | 01.01.2019 | 2018_117 |
 | Art. 13 | introduit | 23.01.2018 | 01.01.2018 | 2018_006 |
+| Art. 13 | abrogé | 10.12.2018 | 01.01.2019 | 2018_117 |
 | Section A1 | introduit | 27.05.2014 | 01.05.2014 | 2014_053 |
 | Section A1 | abrogé | 23.01.2018 | 01.01.2018 | 2018_006 |

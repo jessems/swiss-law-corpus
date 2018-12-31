@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.3.11"
 title: "Ausführungsverordnung zum Gesetz vom 16. November 1965 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, abgeändert durch das Gesetz vom 11. November 1970"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.3.11/versions/5835/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.3.11/versions/7441/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5362"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsverordnung zum Gesetz vom 16. November 1965 über die Ergänzungslei
 
 (AVEL)
 
-vom 19.03.1971 (Fassung in Kraft getreten am 01.01.2018)
+vom 19.03.1971 (Fassung in Kraft getreten am 01.01.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -33,23 +33,13 @@ beschliesst:
 
 <sup>1</sup> Zur Geltendmachung des Anspruchs auf eine Ergänzungsleistung befugt ist der Bezüger einer AHV- oder IV-Rente sowie einer Hilflosenentschädigung, sein gesetzlicher Vertreter, sein Ehegatte oder eingetragener Partner, seine Verwandten in direkter auf- oder absteigender Linie, seine Geschwister sowie Drittpersonen oder Behörden, die ihn regelmässig unterstützen oder ständig betreuen.
 
-<sup>2</sup> Zur Geltendmachung seines Anspruchs hat der Leistungsansprecher beim Gemeinderat seiner zivilrechtlichen Wohngemeinde ein ordentlich ausgefülltes offizielles Gesuchsformular unter Beilage der nötigen Beweismittel einzureichen. Absätze 3 und 4 bleiben vorbehalten.
+<sup>2</sup> Zur Geltendmachung seines Anspruchs hat der Leistungsansprecher bei der kantonalen AHV-Ausgleichskasse (die AHV-Kasse) ein ordentlich ausgefülltes offizielles Gesuchsformular unter Beilage der nötigen Beweismittel einzureichen. ...
 
-<sup>3</sup> Für unter umfassender Beistandschaft stehende Personen und bevormundete Minderjährige ist das Gesuch beim Gemeinderat des Aufenthaltsortes einzureichen; handelt es sich jedoch um unterstützte und in einer Anstalt untergebrachte Personen, so ist der Gemeinderat zuständig, der ihre Einweisung angeordnet hat.
+<sup>3</sup> …
 
-<sup>4</sup> Für die Leistungsansprecher, welche durch das Kantonale Sozialamt in einer freiburgischen Anstalt untergebracht sind, ist das Gesuch bei dieser Amtsstelle einzureichen.
+<sup>4</sup> …
 
-###### Art. 2 Aufgaben und Pflichten der Gemeinden
-
-<sup>1</sup> Auf Begehren ist der Gemeinderat beim Ausfüllen des Gesuchsformulars behilflich. Nötigenfalls vervollständigt er es, verlangt die fehlenden Beweismittel und nimmt gemäss Artikel 12 des Gesetzes die notwendigen Erhebungen vor. Er kann mit dieser Aufgabe auch eine Person oder Gemeindestelle beauftragen.
-
-<sup>2</sup> Der Gemeinderat ist jedoch für die Bestätigung verantwortlich.
-
-<sup>3</sup> Dem zuständigen Gemeinderat obliegt die Pflicht, der kantonalen AHV-Ausgleichskasse (die AHV-Kasse) unaufgefordert und unverzüglich folgende den Bezüger oder die beteiligten Angehörigen betreffenden Änderungen zu melden:
-
-- a) jede Änderung in den persönlichen Verhältnissen;
-- b) jede wesentliche Änderung des Einkommens oder Vermögens, von der er Kenntnis erhält;
-- c) jeden Wohnsitzwechsel unter Angabe des neuen Wohnsitzes, gegebenenfalls der Krankenanstalt oder des sonstigen Aufenthaltsortes.
+###### Art. 2 …
 
 ###### Art. 3 Entscheid der AHV-Kasse
 
@@ -57,7 +47,7 @@ beschliesst:
 
 - a) dem Gesuchsteller oder seinem gesetzlichen Vertreter;
 - b) der Drittperson oder der Behörde, die das Gesuch gestellt hat oder der die Leistung ausbezahlt wird;
-- c) dem Gemeinderat oder der Amtsstelle, die das Gesuch bestätigt hat;
+- c) …
 - d) der Leitung des Heims, in dem sich die anspruchsberechtigte Person aufhält, ohne das Berechnungsblatt.
 
 <sup>2</sup> Das Heim nach Absatz 1 Bst. d trifft die nötigen Vorkehrungen, damit die Verfügungen nur zu internen Zwecken und durch einen beschränkten Kreis von Mitarbeitern, die dem Amtsgeheimnis unterstellt sind, verwendet werden. Es informiert die Heimbewohner bei ihrem Eintritt über die Übermittlung der Entscheide durch die Ausgleichskasse.
@@ -84,15 +74,15 @@ beschliesst:
 
 <sup>1</sup> Die Tagestaxen werden bis zu den folgenden Höchstbeträgen berücksichtigt:
 
-- a) Anerkannte Pflegeheime: Fr. 160
-- b) Anerkannte Sondereinrichtungen: Fr. 140
-- c) Pflegeheime, die zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung zugelassen sind (OKP-Pflegeheime): Fr. 133.10
-- d) Andere Einrichtungen: Fr. 111.50
+- a) Anerkannte Pflegeheime:
+- b) Anerkannte Sondereinrichtungen:
+- c) Pflegeheime, die zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung zugelassen sind (OKP-Pflegeheime):
+- d) Andere Einrichtungen:
 
 <sup>2</sup> Innerhalb der Höchstgrenzen nach Absatz 1 gelten auch die folgenden Kriterien:
 
 - a) Für alle Pflegeheime wird der Beitrag der Bewohnerinnen und Bewohner an die Pflegekosten in Artikel 2 Abs. 1 des Ausführungsgesetzes vom 9. Dezember 2010 zum Bundesgesetz über die Neuordnung der Pflegefinanzierung bestimmt.
-- b) Für anerkannte Pflegeheime im Sinne des Gesetzes über die sozialmedizinischen Leistungen werden die Beherbergungskosten bis zu einer Referenz-Tagestaxe von 103 Franken für alle Pflegestufen zugelassen; die Betreuungskosten werden bis zum Preis, der gemäss Artikel 25 Abs. 2 des Ausführungsreglements vom 23. Januar 2018 über die sozialmedizinischen Leistungen festgelegt wird, berücksichtigt.
+- b) Für anerkannte Pflegeheime im Sinne des Gesetzes über die sozialmedizinischen Leistungen werden die Beherbergungskosten bis zu einer Referenz-Tagestaxe von 105 Franken für alle Pflegestufen zugelassen; die Betreuungskosten werden bis zum Preis, der gemäss Artikel 25 Abs. 2 des Ausführungsreglements vom 23. Januar 2018 über die sozialmedizinischen Leistungen festgelegt wird, berücksichtigt.
 - c) Für anerkannte Sondereinrichtungen im Sinne des Gesetzes für Hilfe an Sonderheime für Behinderte oder Schwererziehbare wird die von der Direktion für Gesundheit und Soziales festgelegte Referenz-Tagestaxe berücksichtigt.
 - d) Für die OKP-Pflegeheime im Sinne des Gesetzes über die sozialmedizinischen Leistungen werden die Beherbergungskosten bis zur Höchst-Tagestaxe gemäss Absatz 1 Bst. d für alle Pflegestufen zugelassen.
 - e) Für die übrigen Einrichtungen im Sinne von Absatz 1 Bst. d können Pflegekosten für Bewohnerinnen und Bewohner mit einer Hilflosenentschädigung der AHV, der IV oder der Unfallversicherung zusätzlich zur festgelegten Grenze bis zum Betrag der besagten Entschädigung übernommen werden.
@@ -103,7 +93,7 @@ beschliesst:
 
 ###### Art. 6 Rückerstattung zu Unrecht bezogener Leistungen
 
-<sup>1</sup> Die zu Unrecht bezogenen Ergänzungsleistungen sind von der Person bzw. dem Dritten, die sie bezogen haben, zurückzuerstatten. Die Rückzahlung kann jedoch von der Gemeinde verlangt werden, wenn es sich herausstellt, dass der Gemeinderat trotz der Belege und Auskünfte, von denen er Kenntnis hatte oder bei Aufwendung der nötigen Sorgfalt hätte haben können, ein unvollständiges oder unrichtiges Gesuch bescheinigt oder die in Artikel 2 Abs. 2 dieser Verordnung erwähnten Änderungen nicht innert nützlicher Frist gemeldet hat.
+<sup>1</sup> Die zu Unrecht bezogenen Ergänzungsleistungen sind von der Person bzw. dem Dritten, die sie bezogen haben, zurückzuerstatten. ...
 
 ###### Art. 7 Weisungen an die Gemeindeorgane
 
@@ -127,21 +117,15 @@ beschliesst:
 
 <sup>4</sup> Die AHV-Kasse reicht der Finanzverwaltung ihre Vorschussbegehren ein.
 
-###### Art. 10 Übergangsbestimmungen
+###### Art. 10 …
 
-<sup>1</sup> Für die bis zum 30. Juni 1971 eingereichten Gesuche beginnt der Anspruch auf die Ergänzungsleistung am 1. Januar 1971, vorausgesetzt, dass die anderen gesetzlichen Bedingungen erfüllt sind.
-
-###### Art. 11
-
-<sup>1</sup> Angesichts der allgemeinen Erhöhung der Ergänzungsleistungen werden die in Artikel 9 Abs. 2 dieses Beschlusses vorgesehenen Quartalvorschüsse der Gemeinden für 1971 auf Grund eines Viertels der um 75 % erhöhten Beteiligung für 1970 berechnet.
+###### Art. 11 …
 
 ###### Art. 12 Inkrafttreten
 
 <sup>1</sup> Dieser Beschluss tritt am 1. Januar 1971 in Kraft. Er setzt denjenigen vom 21. Januar 1966, abgeändert durch die Beschlüsse vom 15. Juli 1966, 30. September 1966, 3. November 1967 und 7. Februar 1969, ausser Kraft. Er ist im Amtsblatt zu veröffentlichen, in die Amtliche Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
 
-###### Art. 13 Berechnungsparameter
-
-<sup>1</sup> Für die Berechnung des Beitrags an die Betreuungskosten für Bezügerinnen und Bezüger von Altersrenten, die sich in einem Altersheim oder einer Spitaleinrichtung aufhalten, werden die festen Parameter für das ganze Jahr 2018 – diese haben nichts mit dem Gesundheits- oder dem Abhängigkeitszustand der Person zu tun – in Übereinstimmung mit dem Gesetz über Pflegeheime für Betagte, das bis 31. Dezember 2017 in Kraft war, festgelegt.
+###### Art. 13 …
 
 # A1 …
 
@@ -217,6 +201,18 @@ BL/AGs 1971 f 75 / d 76
 | 23.01.2018 | Art. 5<sup>quater</sup> | geändert | 01.01.2018 | 2018_006 |
 | 23.01.2018 | Art. 13 | eingefügt | 01.01.2018 | 2018_006 |
 | 23.01.2018 | Abschnitt A1 | aufgehoben | 01.01.2018 | 2018_006 |
+| 10.12.2018 | Art. 1 Abs. 2 | geändert | 01.01.2019 | 2018_117 |
+| 10.12.2018 | Art. 1 Abs. 3 | aufgehoben | 01.01.2019 | 2018_117 |
+| 10.12.2018 | Art. 1 Abs. 4 | aufgehoben | 01.01.2019 | 2018_117 |
+| 10.12.2018 | Art. 2 | aufgehoben | 01.01.2019 | 2018_117 |
+| 10.12.2018 | Art. 3 Abs. 1, c) | aufgehoben | 01.01.2019 | 2018_117 |
+| 10.12.2018 | Art. 5<sup>quater</sup> Abs. 1, c) | geändert | 01.01.2019 | 2018_117 |
+| 10.12.2018 | Art. 5<sup>quater</sup> Abs. 1, d) | geändert | 01.01.2019 | 2018_117 |
+| 10.12.2018 | Art. 5<sup>quater</sup> Abs. 2, b) | geändert | 01.01.2019 | 2018_117 |
+| 10.12.2018 | Art. 6 Abs. 1 | geändert | 01.01.2019 | 2018_117 |
+| 10.12.2018 | Art. 10 | aufgehoben | 01.01.2019 | 2018_117 |
+| 10.12.2018 | Art. 11 | aufgehoben | 01.01.2019 | 2018_117 |
+| 10.12.2018 | Art. 13 | aufgehoben | 01.01.2019 | 2018_117 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -226,10 +222,15 @@ BL/AGs 1971 f 75 / d 76
 | Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 1 | geändert | 07.11.2006 | 01.01.2007 | 2006_140 |
 | Art. 1 | geändert | 18.12.2012 | 01.01.2013 | 2012_129 |
+| Art. 1 Abs. 2 | geändert | 10.12.2018 | 01.01.2019 | 2018_117 |
+| Art. 1 Abs. 3 | aufgehoben | 10.12.2018 | 01.01.2019 | 2018_117 |
+| Art. 1 Abs. 4 | aufgehoben | 10.12.2018 | 01.01.2019 | 2018_117 |
 | Art. 2 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 2 | geändert | 07.11.2006 | 01.01.2007 | 2006_140 |
+| Art. 2 | aufgehoben | 10.12.2018 | 01.01.2019 | 2018_117 |
 | Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 3 | geändert | 13.01.2009 | 01.01.2009 | 2009_004 |
+| Art. 3 Abs. 1, c) | aufgehoben | 10.12.2018 | 01.01.2019 | 2018_117 |
 | Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 5 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 5 | geändert | 13.01.2009 | 01.01.2009 | 2009_004 |
@@ -272,13 +273,20 @@ BL/AGs 1971 f 75 / d 76
 | Art. 5<sup>quater</sup> | geändert | 03.12.2012 | 01.01.2013 | 2012_117 |
 | Art. 5<sup>quater</sup> | geändert | 27.05.2014 | 01.05.2014 | 2014_053 |
 | Art. 5<sup>quater</sup> | geändert | 23.01.2018 | 01.01.2018 | 2018_006 |
+| Art. 5<sup>quater</sup> Abs. 1, c) | geändert | 10.12.2018 | 01.01.2019 | 2018_117 |
+| Art. 5<sup>quater</sup> Abs. 1, d) | geändert | 10.12.2018 | 01.01.2019 | 2018_117 |
+| Art. 5<sup>quater</sup> Abs. 2, b) | geändert | 10.12.2018 | 01.01.2019 | 2018_117 |
 | Art. 5<sup>quinquies</sup> | eingefügt | 09.11.1993 | 01.01.1994 | BL/AGS 1993 f 538 / d 544 |
+| Art. 6 Abs. 1 | geändert | 10.12.2018 | 01.01.2019 | 2018_117 |
 | Art. 7 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 8 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 9 | geändert | 12.05.1975 | 01.01.1976 | BL/AGS 1975 f 107 / d 108 |
 | Art. 9 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 9 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 9 | geändert | 04.10.2010 | 01.01.2011 | 2010_101 |
+| Art. 10 | aufgehoben | 10.12.2018 | 01.01.2019 | 2018_117 |
+| Art. 11 | aufgehoben | 10.12.2018 | 01.01.2019 | 2018_117 |
 | Art. 13 | eingefügt | 23.01.2018 | 01.01.2018 | 2018_006 |
+| Art. 13 | aufgehoben | 10.12.2018 | 01.01.2019 | 2018_117 |
 | Abschnitt A1 | eingefügt | 27.05.2014 | 01.05.2014 | 2014_053 |
 | Abschnitt A1 | aufgehoben | 23.01.2018 | 01.01.2018 | 2018_006 |
