@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "812.11"
 title: "Gesetz über den Spitalverbund Appenzell Ausserrhoden"
 lang: "de"
-version: "2017-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/812.11/versions/1162/show_as_json"
+version: "2019-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/812.11/versions/1236/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1928"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Spitalverbund Appenzell Ausserrhoden
 
 (Spitalverbundgesetz; SVARG)
 
-vom 19.09.2011 (Stand 01.01.2017)
+vom 19.09.2011 (Stand 01.01.2019)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -25,15 +25,17 @@ beschliesst:
 
 # (I.) I. Allgemeine Bestimmungen
 
-###### Art. 1 Rechtsform, Sitz und Struktur des Spitalverbundes
+###### Art. 1 Rechtsform und Sitz \*
 
 <sup>1</sup> Der Spitalverbund Appenzell Ausserrhoden (Spitalverbund, SVAR) ist eine selbständige öffentlich-rechtliche Anstalt des Kantons mit Sitz in Herisau.
 
-<sup>2</sup> Er führt in Herisau und Heiden ein somatisches Spital und in Herisau ein psychiatrisches Zentrum.
+<sup>2</sup> … \*
 
 ###### Art. 2 Aufgaben
 
-<sup>1</sup> Der SVAR erfüllt Aufgaben der medizinischen Versorgung sowie zusätzliche, insbesondere auch gemeinwirtschaftliche Leistungen nach Massgabe von Gesundheitsgesetz[^2] und Leistungsaufträgen.
+<sup>1</sup> Der SVAR trägt zur medizinischen Versorgung der Bevölkerung bei. Er hat dabei stationäre Leistungen der Grundversorgung nach Massgabe der Vorgaben der Spitalplanung anzubieten. \*
+
+<sup>1<sup>bis</sup></sup> Der SVAR erbringt die ihm vom Kanton zusätzlich übertragenen Aufgaben, insbesondere gemeinwirtschaftliche Leistungen. \*
 
 <sup>2</sup> Soweit die Erfüllung dieser Aufgaben nicht beeinträchtigt wird, kann sich der SVAR im Gesundheitswesen unternehmerisch frei betätigen.
 
@@ -53,11 +55,11 @@ beschliesst:
 
 <sup>1</sup> Der Verwaltungsrat ist das oberste Leitungsorgan des SVAR.
 
-<sup>2</sup> Er ist verantwortlich für die strategische Unternehmensführung. Er stellt die Erfüllung der Leistungsaufträge sicher.
+<sup>2</sup> Er ist verantwortlich für die strategische Unternehmensführung. Er stellt die Erfüllung der gesetzlichen Aufgaben des SVAR sicher. \*
 
 ###### Art. 5 b) Zusammensetzung
 
-<sup>1</sup> Der Verwaltungsrat besteht aus sieben Mitgliedern.
+<sup>1</sup> Der Verwaltungsrat besteht aus fünf bis sieben Mitgliedern. \*
 
 <sup>2</sup> Der Regierungsrat delegiert ein Mitglied in den Verwaltungsrat.
 
@@ -70,10 +72,10 @@ beschliesst:
 <sup>1</sup> Der Verwaltungsrat:
 
 - a) regelt durch Statut die Organisation des SVAR, bestimmt die Zusammensetzung und die Kompetenzen der Geschäftsleitung und wählt die Geschäftsleitung;
-- b) bestimmt die Grundsätze der Unternehmensführung, beschliesst die Strategie des SVAR und legt die Ziele und spezifischen Aufgaben des SVAR fest;
-- c) vereinbart mit dem Kanton den Rahmenvertrag sowie die Leistungsaufträge;
+- b) \* bestimmt die Grundsätze der Unternehmensführung und legt auf der Grundlage der gesetzlichen Aufgaben die Strategie des SVAR fest;
+- c) \* vereinbart mit dem Kanton den Rahmenvertrag;
 - d) ist zuständig für die Anstellung und Entlassung der obersten Kadermitarbeiterinnen und -mitarbeiter;
-- e) beschliesst über den mehrjährigen Aufgaben- und Finanzplan unter Kenntnisgabe an den Regierungsrat;
+- e) \* beschliesst über den mehrjährigen Aufgaben- und Finanzplan unter jährlicher Kenntnisgabe an den Regierungsrat;
 - f) verabschiedet zuhanden des Regierungsrates Anträge für den Voranschlag und besondere Kredite des Kantons sowie den Geschäftsbericht, die Jahresrechnung und den Revisionsbericht;
 - g) erlässt ein Finanzreglement, das namentlich die Ausgabenkompetenzen, die Grundzüge des Rechnungswesens und das interne Controlling bestimmt;
 - h) erlässt eine Tarifordnung für ambulante und zusätzliche stationäre Leistungen;
@@ -86,10 +88,11 @@ beschliesst:
 - o) genehmigt das Datenschutzkonzept und wählt eine Beauftragte oder einen Beauftragten für die Rechte der Patientinnen und Patienten sowie für den Datenschutz;
 - p) stellt den Betrieb in ausserordentlichen Lagen sicher;
 - q) behandelt weitere grundlegende Aufgaben des SVAR;
-- r) genehmigt das Personalleitbild sowie das Personalreglement;
+- r) \* …
 - s) erlässt ein Reglement für die Personalkommission;
 - t) \* ernennt eine eigenständige Funktionsbewertungskommission und erlässt deren Reglement;
-- u) \* informiert die Vertretung der Angestellten frühzeitig und umfassend über beabsichtigte Entscheide, hört sie an und gewährt ihr sowie den Personalverbänden das Recht, sich vernehmen zu lassen.
+- u) \* informiert die Vertretung der Angestellten frühzeitig und umfassend über beabsichtigte Entscheide, hört sie an und gewährt ihr sowie den Personalverbänden das Recht, sich vernehmen zu lassen;
+- v) \* legt in sinngemässer Anwendung des Personalgesetzes und unter Vorbehalt der Genehmigung durch den Regierungsrat notwendige Sozialpläne fest.
 
 ###### Art. 7 Geschäftsleitung a) Aufgaben
 
@@ -99,7 +102,7 @@ beschliesst:
 - b) gewährleistet das interne Controlling;
 - c) behandelt alle für den Betrieb des SVAR massgeblichen Geschäfte, soweit diese nicht einem anderen Organ vorbehalten sind;
 - d) organisiert sich durch Reglemente;
-- e) erlässt ein Personalleitbild und ein Personalreglement;
+- e) \* …
 - f) erlässt ein Datenschutzkonzept;
 - g) erlässt ein Konzept über das Qualitätsmanagement.
 
@@ -111,7 +114,7 @@ beschliesst:
 
 ###### Art. 9 Personalkommission
 
-<sup>1</sup> Die Personalkommission vertritt gemäss Art. 7 Abs. 4 des Personalgesetzes[^3] die Anliegen und Interessen der Mitarbeitenden gegenüber Geschäftsleitung und Verwaltungsrat.
+<sup>1</sup> Die Personalkommission vertritt gemäss Art. 7 Abs. 4 des Personalgesetzes[^2] die Anliegen und Interessen der Mitarbeitenden gegenüber Geschäftsleitung und Verwaltungsrat.
 
 <sup>2</sup> Sie besteht aus mindestens fünf Mitgliedern, die alle zwei Jahre durch die Mitarbeitenden des SVAR gewählt werden. Wiederwahl ist möglich.
 
@@ -119,7 +122,7 @@ beschliesst:
 
 <sup>1</sup> Der Revisionsstelle obliegt die Rechnungsprüfung.
 
-<sup>2</sup> Sie erfüllt ihre Aufgaben nach den Grundsätzen des Finanzhaushaltsgesetzes[^4] sowie den anerkannten Regeln der Revisionstätigkeit.
+<sup>2</sup> Sie erfüllt ihre Aufgaben nach den Grundsätzen des Finanzhaushaltsgesetzes[^3] sowie den anerkannten Regeln der Revisionstätigkeit.
 
 <sup>3</sup> Sie erstattet dem Verwaltungsrat die Prüfberichte. Zuhanden des Regierungsrates und der zuständigen kantonsrätlichen Kommissionen erstattet sie einen Bestätigungsbericht über die Prüfung der Jahresrechnung.
 
@@ -129,30 +132,33 @@ beschliesst:
 
 <sup>1</sup> Der Kantonsrat:
 
-- a) bewilligt im Voranschlag die jährlichen Kredite sowie unter Vorbehalt der Rechte der Stimmberechtigten Kredite für besondere Leistungen an den SVAR;
-- b) nimmt von der Jahresrechnung und vom Geschäftsbericht Kenntnis;
-- c) übt die Oberaufsicht über den SVAR aus.
+- a) \* bewilligt im Rahmen des Voranschlags die jährlichen Betriebsbeiträge an den SVAR;
+- b) \* beschliesst unter Vorbehalt der Rechte der Stimmberechtigten über Investitionsbeiträge an den SVAR;
+- c) übt die Oberaufsicht über den SVAR aus;
+- d) \* nimmt dabei von der Jahresrechnung und vom Geschäftsbericht Kenntnis.
 
 ###### Art. 12 Regierungsrat
 
 <sup>1</sup> Der Regierungsrat:
 
 - a) wählt die Mitglieder des Verwaltungsrats und dessen Präsidentin oder Präsidenten und legt deren Entschädigung fest;
-- b) wählt jährlich die Revisionsstelle;
+- b) \* wählt die Revisionsstelle;
 - c) schliesst den Rahmenvertrag des Kantons mit dem SVAR ab;
-- d) stellt zuhanden des Kantonsrates Anträge für den Voranschlag und besondere Kredite des Kantons und bringt dem Kantonsrat den Geschäftsbericht sowie die Jahresrechnung zur Kenntnis;
-- e) genehmigt das Finanzreglement und nimmt von der mehrjährigen Aufgaben- und Finanzplanung des SVAR Kenntnis;
+- d) \* beschliesst im Rahmen der Spitalplanung über die vom SVAR zu erbringenden Leistungen der Grundversorgung;
+- e) \* bestimmt im Rahmen von Leistungsvereinbarungen über die vom SVAR zu erbringenden gemeinwirtschaftlichen Leistungen und andere zusätzliche Aufgaben;
 - f) \* genehmigt die vom Verwaltungsrat erlassenen Ausführungsvorschriften zum Personalgesetz und zur Besoldungsverordnung;
+- f<sup>bis</sup>) \* genehmigt auf Antrag des Verwaltungsrates notwendige Sozialpläne;
 - g) genehmigt Beschlüsse des Verwaltungsrates über die Verselbständigung oder die Veräusserung einzelner Betriebsbereiche oder über die Beteiligung an oder die Übernahme von anderen Unternehmen;
-- h) schliesst für den SVAR auf Antrag des Verwaltungsrates Vereinbarungen mit anderen Kantonen über die Übernahme und Abgeltung von Spitalleistungen ab.
+- h) schliesst für den SVAR auf Antrag des Verwaltungsrates Vereinbarungen mit anderen Kantonen über die Übernahme und Abgeltung von Spitalleistungen ab;
+- i) \* entscheidet auf Antrag des Verwaltungsrates über die Schliessung bestehender Betriebe, die der stationären medizinischen Versorgung dienen.
 
 <sup>2</sup> Er übt die Aufsicht des Kantons über den SVAR aus.
 
 ###### Art. 13 Departement Gesundheit und Soziales \*
 
-<sup>1</sup> Das Departement Gesundheit und Soziales bereitet die Geschäfte des Regierungsrates vor. \*
+<sup>1</sup> Das Departement Gesundheit und Soziales bereitet die Geschäfte vor, die aufgrund dieses Gesetzes in die Zuständigkeit des Regierungsrates fallen. \*
 
-<sup>2</sup> Es beaufsichtigt zuhanden des Regierungsrates die Aufgabenerfüllung des SVAR, insbesondere bezüglich Wirksamkeit, Wirtschaftlichkeit und Rechtmässigkeit der Tätigkeiten des SVAR.
+<sup>2</sup> Im Übrigen richtet sich seine Aufsichtstätigkeit nach dem Gesundheitsgesetz[^4]. \*
 
 <sup>3</sup> … \*
 
@@ -269,9 +275,9 @@ beschliesst:
 
 ###### Art. 29
 
-<sup>1</sup> Der Regierungsrat regelt in einem Rahmenvertrag mit dem SVAR namentlich in den Grundzügen dessen Organisation und die Nutzung der Immobilien.
+<sup>1</sup> Der Regierungsrat regelt in einem Rahmenvertrag mit dem SVAR namentlich die Nutzung der Immobilien. \*
 
-<sup>2</sup> Der Rahmenvertrag legt bezüglich der Finanzen insbesondere fest:
+<sup>2</sup> Der Rahmenvertrag legt insbesondere fest: \*
 
 - a) die betriebsnotwendigen Grundstücke, Bauten und dinglichen Rechte und die nicht betriebsnotwendigen Bauten und Grundstücke;
 - b) das dem SVAR durch den Kanton eingeräumte Baurecht an den Grundstücken nach Art. 19 Abs. 1 und Art. 20 Abs. 2;
@@ -341,28 +347,76 @@ Lf. Nr. / Abl. 1199 / 2011, S. 1104
 | 26.09.2016 | 01.01.2017 | Art. 14 Abs. 2 | geändert | 1317 / 2016, S. 1304 |
 | 26.09.2016 | 01.01.2017 | Art. 14 Abs. 3 | eingefügt | 1317 / 2016, S. 1304 |
 | 26.09.2016 | 01.01.2017 | Art. 15 | aufgehoben | 1317 / 2016, S. 1304 |
+| 19.03.2018 | 01.01.2019 | Art. 1 | Titel geändert | 1357 / 2018, S. 421 |
+| 19.03.2018 | 01.01.2019 | Art. 1 Abs. 2 | aufgehoben | 1357 / 2018, S. 421 |
+| 19.03.2018 | 01.01.2019 | Art. 2 Abs. 1 | geändert | 1357 / 2018, S. 421 |
+| 19.03.2018 | 01.01.2019 | Art. 2 Abs. 1<sup>bis</sup> | eingefügt | 1357 / 2018, S. 421 |
+| 19.03.2018 | 01.01.2019 | Art. 4 Abs. 2 | geändert | 1357 / 2018, S. 421 |
+| 19.03.2018 | 01.01.2019 | Art. 5 Abs. 1 | geändert | 1357 / 2018, S. 421 |
+| 19.03.2018 | 01.01.2019 | Art. 6 Abs. 1, b) | geändert | 1357 / 2018, S. 421 |
+| 19.03.2018 | 01.01.2019 | Art. 6 Abs. 1, c) | geändert | 1357 / 2018, S. 421 |
+| 19.03.2018 | 01.01.2019 | Art. 6 Abs. 1, e) | geändert | 1357 / 2018, S. 421 |
+| 19.03.2018 | 01.01.2019 | Art. 6 Abs. 1, r) | aufgehoben | 1357 / 2018, S. 421 |
+| 19.03.2018 | 01.01.2019 | Art. 6 Abs. 1, v) | eingefügt | 1357 / 2018, S. 421 |
+| 19.03.2018 | 01.01.2019 | Art. 7 Abs. 1, e) | aufgehoben | 1357 / 2018, S. 421 |
+| 19.03.2018 | 01.01.2019 | Art. 11 Abs. 1, a) | geändert | 1357 / 2018, S. 421 |
+| 19.03.2018 | 01.01.2019 | Art. 11 Abs. 1, b) | geändert | 1357 / 2018, S. 421 |
+| 19.03.2018 | 01.01.2019 | Art. 11 Abs. 1, d) | eingefügt | 1357 / 2018, S. 421 |
+| 19.03.2018 | 01.01.2019 | Art. 12 Abs. 1, b) | geändert | 1357 / 2018, S. 421 |
+| 19.03.2018 | 01.01.2019 | Art. 12 Abs. 1, d) | geändert | 1357 / 2018, S. 421 |
+| 19.03.2018 | 01.01.2019 | Art. 12 Abs. 1, e) | geändert | 1357 / 2018, S. 421 |
+| 19.03.2018 | 01.01.2019 | Art. 12 Abs. 1, f<sup>bis</sup>) | eingefügt | 1357 / 2018, S. 421 |
+| 19.03.2018 | 01.01.2019 | Art. 12 Abs. 1, i) | eingefügt | 1357 / 2018, S. 421 |
+| 19.03.2018 | 01.01.2019 | Art. 13 Abs. 1 | geändert | 1357 / 2018, S. 421 |
+| 19.03.2018 | 01.01.2019 | Art. 13 Abs. 2 | geändert | 1357 / 2018, S. 421 |
+| 19.03.2018 | 01.01.2019 | Art. 29 Abs. 1 | geändert | 1357 / 2018, S. 421 |
+| 19.03.2018 | 01.01.2019 | Art. 29 Abs. 2 | geändert | 1357 / 2018, S. 421 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 19.09.2011 | 01.01.2012 | Erstfassung | 1199 / 2011, S. 1104 |
+| Art. 1 | 19.03.2018 | 01.01.2019 | Titel geändert | 1357 / 2018, S. 421 |
+| Art. 1 Abs. 2 | 19.03.2018 | 01.01.2019 | aufgehoben | 1357 / 2018, S. 421 |
+| Art. 2 Abs. 1 | 19.03.2018 | 01.01.2019 | geändert | 1357 / 2018, S. 421 |
+| Art. 2 Abs. 1<sup>bis</sup> | 19.03.2018 | 01.01.2019 | eingefügt | 1357 / 2018, S. 421 |
+| Art. 4 Abs. 2 | 19.03.2018 | 01.01.2019 | geändert | 1357 / 2018, S. 421 |
+| Art. 5 Abs. 1 | 19.03.2018 | 01.01.2019 | geändert | 1357 / 2018, S. 421 |
+| Art. 6 Abs. 1, b) | 19.03.2018 | 01.01.2019 | geändert | 1357 / 2018, S. 421 |
+| Art. 6 Abs. 1, c) | 19.03.2018 | 01.01.2019 | geändert | 1357 / 2018, S. 421 |
+| Art. 6 Abs. 1, e) | 19.03.2018 | 01.01.2019 | geändert | 1357 / 2018, S. 421 |
 | Art. 6 Abs. 1, i) | 26.09.2016 | 01.01.2017 | geändert | 1317 / 2016, S. 1304 |
+| Art. 6 Abs. 1, r) | 19.03.2018 | 01.01.2019 | aufgehoben | 1357 / 2018, S. 421 |
 | Art. 6 Abs. 1, t) | 26.09.2016 | 01.01.2017 | eingefügt | 1317 / 2016, S. 1304 |
 | Art. 6 Abs. 1, u) | 26.09.2016 | 01.01.2017 | eingefügt | 1317 / 2016, S. 1304 |
+| Art. 6 Abs. 1, v) | 19.03.2018 | 01.01.2019 | eingefügt | 1357 / 2018, S. 421 |
+| Art. 7 Abs. 1, e) | 19.03.2018 | 01.01.2019 | aufgehoben | 1357 / 2018, S. 421 |
+| Art. 11 Abs. 1, a) | 19.03.2018 | 01.01.2019 | geändert | 1357 / 2018, S. 421 |
+| Art. 11 Abs. 1, b) | 19.03.2018 | 01.01.2019 | geändert | 1357 / 2018, S. 421 |
+| Art. 11 Abs. 1, d) | 19.03.2018 | 01.01.2019 | eingefügt | 1357 / 2018, S. 421 |
+| Art. 12 Abs. 1, b) | 19.03.2018 | 01.01.2019 | geändert | 1357 / 2018, S. 421 |
+| Art. 12 Abs. 1, d) | 19.03.2018 | 01.01.2019 | geändert | 1357 / 2018, S. 421 |
+| Art. 12 Abs. 1, e) | 19.03.2018 | 01.01.2019 | geändert | 1357 / 2018, S. 421 |
 | Art. 12 Abs. 1, f) | 26.09.2016 | 01.01.2017 | geändert | 1317 / 2016, S. 1304 |
+| Art. 12 Abs. 1, f<sup>bis</sup>) | 19.03.2018 | 01.01.2019 | eingefügt | 1357 / 2018, S. 421 |
+| Art. 12 Abs. 1, i) | 19.03.2018 | 01.01.2019 | eingefügt | 1357 / 2018, S. 421 |
 | Art. 13 | 11.05.2015 | 01.01.2016 | Titel geändert | 1287 / 2015, S. 588 |
 | Art. 13 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 13 Abs. 1 | 19.03.2018 | 01.01.2019 | geändert | 1357 / 2018, S. 421 |
+| Art. 13 Abs. 2 | 19.03.2018 | 01.01.2019 | geändert | 1357 / 2018, S. 421 |
 | Art. 13 Abs. 3 | 26.09.2016 | 01.01.2017 | aufgehoben | 1317 / 2016, S. 1304 |
 | Art. 14 Abs. 1 | 26.09.2016 | 01.01.2017 | geändert | 1317 / 2016, S. 1304 |
 | Art. 14 Abs. 2 | 26.09.2016 | 01.01.2017 | geändert | 1317 / 2016, S. 1304 |
 | Art. 14 Abs. 3 | 26.09.2016 | 01.01.2017 | eingefügt | 1317 / 2016, S. 1304 |
 | Art. 15 | 26.09.2016 | 01.01.2017 | aufgehoben | 1317 / 2016, S. 1304 |
+| Art. 29 Abs. 1 | 19.03.2018 | 01.01.2019 | geändert | 1357 / 2018, S. 421 |
+| Art. 29 Abs. 2 | 19.03.2018 | 01.01.2019 | geändert | 1357 / 2018, S. 421 |
 
 [^1]: KV (bGS 111.1)
-[^2]: bGS 811.1
-[^3]: PG (bGS 142.21)
-[^4]: bGS 612.0
+[^2]: PG (bGS 142.21)
+[^3]: bGS 612.0
+[^4]: bGS 811.1
 [^5]: V über die Pensionskasse von Appenzell Ausserrhoden (bGS 142.213)
 [^6]: SR 210
 [^7]: KVG (SR 832.10)
