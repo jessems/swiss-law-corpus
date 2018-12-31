@@ -3,407 +3,169 @@ jurisdiction: "BE"
 number: "661.521.1"
 title: "Verordnung über das Veranlagungsverfahren"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/109484/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/253722/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20552"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Verordnung über das Veranlagungsverfahren \* (VVV)
 
-661.521.1
-
-Verordnung
-über das Veranlagungsverfahren * (VVV)
-vom 30.01.2002 (Stand 01.01.2016)
+vom 30.01.2002 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 215 Buchstabe d des Steuergesetzes vom 21. Mai 2000
-(StG)1),
+
+gestützt auf Artikel 215 Buchstabe d des Steuergesetzes vom 21. Mai 2000 (StG)[^1],
+
 auf Antrag der Finanzdirektion,
+
 beschliesst:
 
-1 Geltungsbereich
-Art. 1
-1
-Diese Verordnung regelt das Veranlagungsverfahren für die periodischen
-Steuern der natürlichen Personen und das Veranlagungsverfahren für die
-Grundstückgewinnsteuer. *
-2
+# 1 Geltungsbereich
 
-Die Vergütung von Dienstleistungen, welche der Kanton im Bereich der Steuern für die Gemeinden erbringt, richtet sich nach der Verordnung vom 12. Dezember 2001 über die Vergütung von Dienstleistungen im Steuerverfahren
-(DVV)2).
+###### Art. 1
 
-2 Veranlagungsverfahren für die periodischen Steuern der
-natürlichen Personen *
-Art. 2
-Allgemeines *
-1
-Die Steuerpflichtigen werden durch öffentliche Bekanntgabe und Zustellung
-der Formulare aufgefordert, die Steuererklärung einzureichen. Steuerpflichtige,
-die keine Formulare erhalten, müssen sie bei der zuständigen Behörde verlangen.
-2
+<sup>1</sup> Diese Verordnung regelt das Veranlagungsverfahren für die periodischen Steuern der natürlichen Personen und das Veranlagungsverfahren für die Grundstückgewinnsteuer. \*
 
-Die Steuererklärung kann in Papierform (Art. 3 ff.) oder per Internet (Art. 6)
-eingereicht werden.
+<sup>2</sup> Die Vergütung von Dienstleistungen, welche der Kanton im Bereich der Steuern für die Gemeinden erbringt, richtet sich nach der Verordnung vom 12. Dezember 2001 über die Vergütung von Dienstleistungen im Steuerverfahren (DVV)[^2].
 
-1)
+# 2 Veranlagungsverfahren für die periodischen Steuern der natürlichen Personen \*
 
-BSG 661.11
-Aufgehoben durch V vom 28. 10 .2009 über die Vergütung von Dienstleistungen im Steuerverfahren, BSG 661.113
-* Änderungstabellen am Schluss des Erlasses
-02-13
-2)
+###### Art. 2 Allgemeines \*
 
-661.521.1
+<sup>1</sup> Die Steuerpflichtigen werden durch öffentliche Bekanntgabe und Zustellung der Formulare aufgefordert, die Steuererklärung einzureichen. Steuerpflichtige, die keine Formulare erhalten, müssen sie bei der zuständigen Behörde verlangen.
 
-2
+<sup>2</sup> Die Steuererklärung kann in Papierform (Art. 3 ff.) oder per Internet (Art. 6) eingereicht werden.
 
-3…*
-Art. 3
-Einreichen der Steuererklärung
-1
-Zur Steuererklärung in Papierform sind ausschliesslich die amtlichen Formulare oder die von der kantonalen Steuerverwaltung anerkannten PC-Formulare
-mit Barcode zugelassen. Die kantonale Steuerverwaltung bestimmt, welche
-Formulare zu unterzeichnen sind, damit die Steuererklärung rechtsgültig eingereicht ist.
-2
+# 3 … \*
 
-Die Steuererklärung ist innert der gesetzten Frist bei der registerführenden
-Gemeinde (Art. 165 StG1)) einzureichen.
-Art. 4
-Registerführende Gemeinde
-1
-Die registerführende Gemeinde prüft die eingereichten Steuererklärungen auf
-ihre Vollständigkeit. Fehlende Formulare und Belege werden nachgefordert.
-2
+###### Art. 3 Einreichen der Steuererklärung
 
-Ist eine Steuererklärung nicht oder nicht von beiden Ehegatten unterzeichnet,
-so wird der nicht unterzeichnenden Person eine Frist zur nachträglichen Unterzeichnung eingeräumt.
-3
+<sup>1</sup> Zur Steuererklärung in Papierform sind ausschliesslich die amtlichen Formulare oder die von der kantonalen Steuerverwaltung anerkannten PC-Formulare mit Barcode zugelassen. Die kantonale Steuerverwaltung bestimmt, welche Formulare zu unterzeichnen sind, damit die Steuererklärung rechtsgültig eingereicht ist.
 
-Nach der Vollständigkeitskontrolle werden die Steuerakten für die weitere Bearbeitung vorbereitet und an das zuständige Erfassungszentrum Steuern (Art.
-5) weitergeleitet.
-Art. 5
-Erfassungszentrum Steuern
-1
-Als Erfassungszentren Steuern gelten jene Gemeinden, die im gegenseitigen
-Einvernehmen mit der kantonalen Steuerverwaltung für diese Aufgabe vorgesehen werden. Die kantonale Steuerverwaltung kann auch Dritte mit Aufgaben
-der Erfassungszentren betreuen.
-2
+<sup>2</sup> Die Steuererklärung ist innert der gesetzten Frist bei der registerführenden Gemeinde (Art. 165 StG[^3]) einzureichen.
 
-Das Erfassungszentrum Steuern sorgt für die Erfassung der Steuererklärungen im kantonalen Informatiksystem.
-3
+###### Art. 4 Registerführende Gemeinde
 
-Die Zusammenarbeit mit dem Kanton wird in einem Organisationshandbuch
-beschrieben und vertraglich vereinbart.
+<sup>1</sup> Die registerführende Gemeinde prüft die eingereichten Steuererklärungen auf ihre Vollständigkeit. Fehlende Formulare und Belege werden nachgefordert.
 
-4…*
-Art. 6 *
-Steuererklärung per Internet
-1
-Die Steuerpflichtigen können die Steuererklärung innert der gesetzten Frist
-auch per Internet ausfüllen und übermitteln.
-1)
+<sup>2</sup> Ist eine Steuererklärung nicht oder nicht von beiden Ehegatten unterzeichnet, so wird der nicht unterzeichnenden Person eine Frist zur nachträglichen Unterzeichnung eingeräumt.
 
-BSG 661.11
+<sup>3</sup> Nach der Vollständigkeitskontrolle werden die Steuerakten für die weitere Bearbeitung vorbereitet und an das zuständige Erfassungszentrum Steuern (Art. 5) weitergeleitet.
 
-3
+###### Art. 5 Erfassungszentrum Steuern
 
-661.521.1
+<sup>1</sup> Als Erfassungszentren Steuern gelten jene Gemeinden, die im gegenseitigen Einvernehmen mit der kantonalen Steuerverwaltung für diese Aufgabe vorgesehen werden. Die kantonale Steuerverwaltung kann auch Dritte mit Aufgaben der Erfassungszentren betreuen.
 
-2
+<sup>2</sup> Das Erfassungszentrum Steuern sorgt für die Erfassung der Steuererklärungen im kantonalen Informatiksystem.
 
-Die Bedingungen und die konkrete Abwicklung werden auf der Homepage der
-kantonalen Steuerverwaltung bekannt gegeben. Die Steuererklärung bedarf
-der handschriftlichen Unterzeichnung auf Papier.
-3
+<sup>3</sup> Die Zusammenarbeit mit dem Kanton wird in einem Organisationshandbuch beschrieben und vertraglich vereinbart.
 
-Die kantonale Steuerverwaltung sorgt für die Datensicherheit.
+# 4 … \*
 
-5…*
-Art. 7
-Veranlagung und Eröffnung von Verfügungen *
-1
-Die kantonale Steuerverwaltung ist zuständig für die Veranlagung.
-2
+###### Art. 6 \* Steuererklärung per Internet
 
-Verfügungen und Entscheide werden der steuerpflichtigen Person schriftlich
-eröffnet. Die Eröffnung an die Gemeinden kann auch in anderer Form (z.B. auf
-Datenträger oder mittels EDV-Auskunftssystem) erfolgen.
-3
+<sup>1</sup> Die Steuerpflichtigen können die Steuererklärung innert der gesetzten Frist auch per Internet ausfüllen und übermitteln. Die Steuererklärung kann elektronisch freigegeben oder handschriftlich unterzeichnet werden (Freigabequittung). \*
 
-Die Zustellung an die Steuerpflichtigen erfolgt in der Regel mit gewöhnlicher
-Post. Die Steuerverwaltung kann als Option eine Zustellung auf dem Weg der
-E-Rechnung anbieten. Die Bedingungen und die konkrete Abwicklung werden
-auf der Internetseite der kantonalen Steuerverwaltung bekannt gegeben. *
-4
+<sup>2</sup> Die Bedingungen und die konkrete Abwicklung werden auf der Homepage der kantonalen Steuerverwaltung bekannt gegeben. \*
 
-Eine Zustellung auf dem Weg der E-Rechnung erfolgt nur auf Wunsch der
-Steuerpflichtigen. An- und Abmeldung sind jederzeit möglich. *
-5
+<sup>3</sup> Die kantonale Steuerverwaltung sorgt für die Datensicherheit.
 
-Bei der Zustellung auf dem Weg der E-Rechnung werden Verfügungen ins EBanking/Postfinance-Portal der steuerpflichtigen Person zugestellt. Gleichzeitig
-erfolgt eine Information über die Zustellung per E-Mail an die bei der Registrierung angegebene E-Mail-Adresse. *
-6
+# 5 … \*
 
-Die Nutzungsbedingungen halten fest, dass der Fristenlauf zur Erhebung eines Rechtsmittels mit der Zustellung ins E-Banking/Postfinance-Portal beginnt
-und dass die regelmässige Prüfung des E-Banking/Postfinance-Portals in der
-Verantwortung der steuerpflichtigen Person liegt. *
+###### Art. 7 Veranlagung und Eröffnung von Verfügungen \*
 
-5a Veranlagungsverfahren für die Grundstückgewinnsteuer *
-Art. 7a *
-Meldepflicht
-1
-Die Grundbuchämter melden der kantonalen Steuerverwaltung jeden ihnen
-bekannt gewordenen Tatbestand, der zu einer Besteuerung eines Grundstückgewinns Anlass geben kann.
-2
+<sup>1</sup> Die kantonale Steuerverwaltung ist zuständig für die Veranlagung.
 
-Bei Vorliegen einer wirtschaftlichen Handänderung nach Artikel 130 Absatz 2
-Buchstabe a StG hat die steuerpflichtige Person den Tatbestand innert Monatsfrist seit Abschluss des Vertrags der kantonalen Steuerverwaltung zu melden.
+<sup>2</sup> Verfügungen und Entscheide werden der steuerpflichtigen Person schriftlich eröffnet. Die Eröffnung an die Gemeinden kann auch in anderer Form (z.B. auf Datenträger oder mittels EDV-Auskunftssystem) erfolgen.
 
-661.521.1
+<sup>3</sup> Die Zustellung an die Steuerpflichtigen erfolgt in der Regel mit gewöhnlicher Post. Die Steuerverwaltung kann als Option eine Zustellung auf dem Weg der E-Rechnung anbieten. Die Bedingungen und die konkrete Abwicklung werden auf der Internetseite der kantonalen Steuerverwaltung bekannt gegeben. \*
 
-4
+<sup>4</sup> Eine Zustellung auf dem Weg der E-Rechnung erfolgt nur auf Wunsch der Steuerpflichtigen. An- und Abmeldung sind jederzeit möglich. \*
 
-3
+<sup>5</sup> Bei der Zustellung auf dem Weg der E-Rechnung werden Verfügungen ins E-Banking/Postfinance-Portal der steuerpflichtigen Person zugestellt. Gleichzeitig erfolgt eine Information über die Zustellung per E-Mail an die bei der Registrierung angegebene E-Mail-Adresse. \*
 
-Aufgrund der Meldung stellt die kantonale Steuerverwaltung bei Vorliegen eines Grundstückgewinnsteuerfalls der steuerpflichtigen Person eine Steuererklärung zu.
-Art. 7b *
-Kurzdeklaration
-1
-Mit der Anmeldung einer Grundstückveräusserung kann eine Kurzdeklaration
-des mutmasslichen Grundstückgewinns beim Grundbuchamt eingereicht werden.
-2
+<sup>6</sup> Die Nutzungsbedingungen halten fest, dass der Fristenlauf zur Erhebung eines Rechtsmittels mit der Zustellung ins E-Banking/Postfinance-Portal beginnt und dass die regelmässige Prüfung des E-Banking/Postfinance-Portals in der Verantwortung der steuerpflichtigen Person liegt. \*
 
-In den folgenden Fällen ist die Einreichung einer Kurzdeklaration zwingend:
+# 5a Veranlagungsverfahren für die Grundstückgewinnsteuer \*
 
-a
+###### Art. 7a \* Meldepflicht
 
-bei Handänderungen, welche der Einkommenssteuer (Art. 21 Abs. 4 StG)
-oder der Gewinnsteuer (Art. 85 Abs. 4 StG) unterliegen;
-b
-bei unentgeltlichen Handänderungen nach Artikel 131 StG, wobei gleichzeitig der der Handänderung zugrunde liegende Vertrag einzureichen ist.
-3
-Das Einreichen der Kurzdeklaration entbindet nicht von der Pflicht zur Einreichung der Steuererklärung und allfälliger Belege gemäss Artikel 177 Absatz 2
-StG.
+<sup>1</sup> Die Grundbuchämter melden der kantonalen Steuerverwaltung jeden ihnen bekannt gewordenen Tatbestand, der zu einer Besteuerung eines Grundstückgewinns Anlass geben kann.
 
-6 Schlussbestimmung
-Art. 8
-1
-Diese Verordnung tritt rückwirkend auf den 1. Januar 2002 in Kraft.
+<sup>2</sup> Bei Vorliegen einer wirtschaftlichen Handänderung nach Artikel 130 Absatz 2 Buchstabe a StG hat die steuerpflichtige Person den Tatbestand innert Monatsfrist seit Abschluss des Vertrags der kantonalen Steuerverwaltung zu melden.
 
-Bern, 30. Januar 2002
+<sup>3</sup> Aufgrund der Meldung stellt die kantonale Steuerverwaltung bei Vorliegen eines Grundstückgewinnsteuerfalls der steuerpflichtigen Person eine Steuererklärung zu.
 
-Im Namen des Regierungsrates
-Der Präsident: Luginbühl
-Der Staatsschreiber: Nuspliger
+###### Art. 7b \* Kurzdeklaration
 
-5
+<sup>1</sup> Mit der Anmeldung einer Grundstückveräusserung kann eine Kurzdeklaration des mutmasslichen Grundstückgewinns beim Grundbuchamt eingereicht werden.
 
-661.521.1
+<sup>2</sup> In den folgenden Fällen ist die Einreichung einer Kurzdeklaration zwingend:
+
+- a bei Handänderungen, welche der Einkommenssteuer (Art. 21 Abs. 4 StG) oder der Gewinnsteuer (Art. 85 Abs. 4 StG) unterliegen;
+- b bei unentgeltlichen Handänderungen nach Artikel 131 StG, wobei gleichzeitig der der Handänderung zugrunde liegende Vertrag einzureichen ist.
+
+<sup>3</sup> Das Einreichen der Kurzdeklaration entbindet nicht von der Pflicht zur Einreichung der Steuererklärung und allfälliger Belege gemäss Artikel 177 Absatz 2 StG.
+
+# 6 Schlussbestimmung
+
+###### Art. 8
+
+<sup>1</sup> Diese Verordnung tritt rückwirkend auf den 1. Januar 2002 in Kraft.
+
+Bern, 30. Januar 2002 Im Namen des Regierungsrates Der Präsident: Luginbühl Der Staatsschreiber: Nuspliger
 
 Änderungstabelle - nach Beschluss
-Beschluss
-30.01.2002
-17.10.2007
-17.10.2007
-17.10.2007
-17.10.2007
-17.10.2007
-17.10.2007
-17.10.2007
-17.10.2007
-17.10.2007
-17.10.2007
-17.10.2007
-17.10.2007
-16.09.2015
-16.09.2015
-16.09.2015
-16.09.2015
-16.09.2015
 
-Inkrafttreten
-01.01.2002
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-
-Element
-Erlass
-Erlasstitel
-Art. 1 Abs. 1
-Titel 2
-Art. 2
-Titel 3
-Titel 4
-Art. 6
-Titel 5
-Art. 7
-Titel 5a
-Art. 7a
-Art. 7b
-Art. 7
-Art. 7 Abs. 3
-Art. 7 Abs. 4
-Art. 7 Abs. 5
-Art. 7 Abs. 6
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-Titel geändert
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-Titel geändert
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-BAG-Fundstelle
-02-13
-07-112
-07-112
-07-112
-07-112
-07-112
-07-112
-07-112
-07-112
-07-112
-07-112
-07-112
-07-112
-15-68
-15-68
-15-68
-15-68
-15-68
-
-661.521.1
-
-6
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 30.01.2002 | 01.01.2002 | Erlass | Erstfassung | 02-13 |
+| 17.10.2007 | 01.01.2008 | Erlasstitel | geändert | 07-112 |
+| 17.10.2007 | 01.01.2008 | Art. 1 Abs. 1 | geändert | 07-112 |
+| 17.10.2007 | 01.01.2008 | Titel 2 | geändert | 07-112 |
+| 17.10.2007 | 01.01.2008 | Art. 2 | Titel geändert | 07-112 |
+| 17.10.2007 | 01.01.2008 | Titel 3 | aufgehoben | 07-112 |
+| 17.10.2007 | 01.01.2008 | Titel 4 | aufgehoben | 07-112 |
+| 17.10.2007 | 01.01.2008 | Art. 6 | geändert | 07-112 |
+| 17.10.2007 | 01.01.2008 | Titel 5 | eingefügt | 07-112 |
+| 17.10.2007 | 01.01.2008 | Art. 7 | Titel geändert | 07-112 |
+| 17.10.2007 | 01.01.2008 | Titel 5a | eingefügt | 07-112 |
+| 17.10.2007 | 01.01.2008 | Art. 7a | eingefügt | 07-112 |
+| 17.10.2007 | 01.01.2008 | Art. 7b | eingefügt | 07-112 |
+| 16.09.2015 | 01.01.2016 | Art. 7 | Titel geändert | 15-68 |
+| 16.09.2015 | 01.01.2016 | Art. 7 Abs. 3 | eingefügt | 15-68 |
+| 16.09.2015 | 01.01.2016 | Art. 7 Abs. 4 | eingefügt | 15-68 |
+| 16.09.2015 | 01.01.2016 | Art. 7 Abs. 5 | eingefügt | 15-68 |
+| 16.09.2015 | 01.01.2016 | Art. 7 Abs. 6 | eingefügt | 15-68 |
+| 21.11.2018 | 01.01.2019 | Art. 6 Abs. 1 | geändert | 18-096 |
+| 21.11.2018 | 01.01.2019 | Art. 6 Abs. 2 | geändert | 18-096 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Erlasstitel
-Art. 1 Abs. 1
-Titel 2
-Art. 2
-Titel 3
-Titel 4
-Art. 6
-Titel 5
-Art. 7
-Art. 7
-Art. 7 Abs. 3
-Art. 7 Abs. 4
-Art. 7 Abs. 5
-Art. 7 Abs. 6
-Titel 5a
-Art. 7a
-Art. 7b
 
-Beschluss
-30.01.2002
-17.10.2007
-17.10.2007
-17.10.2007
-17.10.2007
-17.10.2007
-17.10.2007
-17.10.2007
-17.10.2007
-17.10.2007
-16.09.2015
-16.09.2015
-16.09.2015
-16.09.2015
-16.09.2015
-17.10.2007
-17.10.2007
-17.10.2007
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 30.01.2002 | 01.01.2002 | Erstfassung | 02-13 |
+| Erlasstitel | 17.10.2007 | 01.01.2008 | geändert | 07-112 |
+| Art. 1 Abs. 1 | 17.10.2007 | 01.01.2008 | geändert | 07-112 |
+| Titel 2 | 17.10.2007 | 01.01.2008 | geändert | 07-112 |
+| Art. 2 | 17.10.2007 | 01.01.2008 | Titel geändert | 07-112 |
+| Titel 3 | 17.10.2007 | 01.01.2008 | aufgehoben | 07-112 |
+| Titel 4 | 17.10.2007 | 01.01.2008 | aufgehoben | 07-112 |
+| Art. 6 | 17.10.2007 | 01.01.2008 | geändert | 07-112 |
+| Art. 6 Abs. 1 | 21.11.2018 | 01.01.2019 | geändert | 18-096 |
+| Art. 6 Abs. 2 | 21.11.2018 | 01.01.2019 | geändert | 18-096 |
+| Titel 5 | 17.10.2007 | 01.01.2008 | eingefügt | 07-112 |
+| Art. 7 | 17.10.2007 | 01.01.2008 | Titel geändert | 07-112 |
+| Art. 7 | 16.09.2015 | 01.01.2016 | Titel geändert | 15-68 |
+| Art. 7 Abs. 3 | 16.09.2015 | 01.01.2016 | eingefügt | 15-68 |
+| Art. 7 Abs. 4 | 16.09.2015 | 01.01.2016 | eingefügt | 15-68 |
+| Art. 7 Abs. 5 | 16.09.2015 | 01.01.2016 | eingefügt | 15-68 |
+| Art. 7 Abs. 6 | 16.09.2015 | 01.01.2016 | eingefügt | 15-68 |
+| Titel 5a | 17.10.2007 | 01.01.2008 | eingefügt | 07-112 |
+| Art. 7a | 17.10.2007 | 01.01.2008 | eingefügt | 07-112 |
+| Art. 7b | 17.10.2007 | 01.01.2008 | eingefügt | 07-112 |
 
-Inkrafttreten
-01.01.2002
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2008
-01.01.2008
-01.01.2008
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-Titel geändert
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-Titel geändert
-Titel geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-BAG-Fundstelle
-02-13
-07-112
-07-112
-07-112
-07-112
-07-112
-07-112
-07-112
-07-112
-07-112
-15-68
-15-68
-15-68
-15-68
-15-68
-07-112
-07-112
-07-112
+[^1]: BSG 661.11
+[^2]: Aufgehoben durch V vom 28. 10 .2009 über die Vergütung von Dienstleistungen im Steuerverfahren, BSG 661.113
+[^3]: BSG 661.11
