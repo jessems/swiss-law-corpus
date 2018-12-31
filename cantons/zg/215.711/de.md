@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "215.711"
 title: "Verordnung über Geoinformation im Kanton Zug"
 lang: "de"
-version: "2014-08-30"
-source: "https://bgs.zg.ch/api/de/texts_of_law/215.711/versions/1363/show_as_json"
+version: "2019-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/215.711/versions/1899/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21500"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Geoinformation im Kanton Zug
 
 (Geoinformationsverordnung, GeoIV-ZG)
 
-Vom 18. Dezember 2012 (Stand 30. August 2014)
+Vom 18. Dezember 2012 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -47,9 +47,9 @@ beschliesst:
 
 <sup>2</sup> Die Informatikverordnung (ITV) vom 29. Juni 2004[^2] bleibt vorbehalten.
 
-###### § 4 Grundbuch- und Vermessungsamt
+###### § 4 Amt für Grundbuch und Geoinformation (AGG) \*
 
-<sup>1</sup> Das Grundbuch- und Vermessungsamt ist das Kompetenzzentrum für Geoinformation und Geomatik. Es
+<sup>1</sup> Das Amt für Grundbuch und Geoinformation (AGG) ist das Kompetenzzentrum für Geoinformation und Geomatik. Es \*
 
 - a) verwaltet die Geobasisdaten des GIS Zug;
 - b) beschafft die notwendigen Referenzdaten;
@@ -63,7 +63,7 @@ beschliesst:
 
 <sup>1</sup> Das Staatsarchiv ist zuständig für die Archivierung der Geobasisdaten.
 
-<sup>2</sup> Es erstellt nach Anhörung des Grundbuch- und Vermessungsamts das Archivierungskonzept gemäss Art. 16 Abs. 2 der Geoinformationsverordnung[^3] und erlässt Weisungen für dessen Umsetzung.
+<sup>2</sup> Es erstellt nach Anhörung des Amts für Grundbuch und Geoinformation (AGG) das Archivierungskonzept gemäss Art. 16 Abs. 2 der Geoinformationsverordnung[^3] und erlässt Weisungen für dessen Umsetzung. \*
 
 ###### § 6 GIS-Konferenz
 
@@ -73,17 +73,17 @@ beschliesst:
 
 <sup>3</sup> Sie setzt sich zusammen aus den Leiterinnen und Leitern der kantonalen Fachstellen, welche in erheblichem Mass am GIS Zug beteiligt sind, sowie mindestens drei Vertreterinnen bzw. Vertretern von kommunalen Fachstellen.
 
-<sup>4</sup> Die Leiterin bzw. der Leiter des Grundbuch- und Vermessungsamts hat den Vorsitz.
+<sup>4</sup> Die Leiterin bzw. der Leiter des Amts für Grundbuch und Geoinformation (AGG) hat den Vorsitz. \*
 
 <sup>5</sup> Die Leiterin bzw. der Leiter der GIS-Fachstelle nimmt mit beratender Stimme an der GIS-Konferenz teil.
 
-<sup>6</sup> Das Grundbuch- und Vermessungsamt führt das Sekretariat der GIS-Konferenz.
+<sup>6</sup> Das Amt für Grundbuch und Geoinformation (AGG) führt das Sekretariat der GIS-Konferenz. \*
 
 ###### § 7 GIS-Fachgruppe
 
 <sup>1</sup> Die Direktion des Innern setzt eine GIS-Fachgruppe ein, die den Erfahrungsaustausch pflegt
 
-<sup>2</sup> Die GIS-Fachgruppe setzt sich zusammen aus GIS-Fachkräften des Grundbuch- und Vermessungsamts und der kantonalen Fachstellen, GIS-Fachkräften von freiwillig angeschlossenen Partnerorganisationen (Dritte) sowie mindestens drei Vertreterinnen bzw. Vertretern der kommunalen Fachstellen.
+<sup>2</sup> Die GIS-Fachgruppe setzt sich zusammen aus GIS-Fachkräften des Amts für Grundbuch und Geoinformation (AGG) und der kantonalen Fachstellen, GIS-Fachkräften von freiwillig angeschlossenen Partnerorganisationen (Dritte) sowie mindestens drei Vertreterinnen bzw. Vertretern der kommunalen Fachstellen. \*
 
 <sup>3</sup> Die Leiterin bzw. der Leiter der Abteilung GIS-Fachstelle hat den Vorsitz.
 
@@ -115,21 +115,21 @@ beschliesst:
 - h) Historisierungspflicht und
 - i) eineindeutiger alphanumerischer Identifikator.
 
-<sup>3</sup> Die Fachstelle teilt dem Grundbuch- und Vermessungsamt vor Inkrafttreten der entsprechenden Rechtsgrundlage die neuen oder aufzuhebenden Geobasisdaten sowie Änderungen der Angaben zu bestehenden Geobasisdaten mit, die Auswirkungen auf die Anhänge 1 oder 2 haben. \*
+<sup>3</sup> Die Fachstelle teilt dem Amt für Grundbuch und Geoinformation (AGG) vor Inkrafttreten der entsprechenden Rechtsgrundlage die neuen oder aufzuhebenden Geobasisdaten sowie Änderungen der Angaben zu bestehenden Geobasisdaten mit, die Auswirkungen auf die Anhänge 1 oder 2 haben. \*
 
-<sup>4</sup> Die Gemeinden führen einen Katalog der Geobasisdaten des kommunalen Rechts. Sie teilen die Erstellung und die Änderungen dem Grundbuch- und Vermessungsamt mit.
+<sup>4</sup> Die Gemeinden führen einen Katalog der Geobasisdaten des kommunalen Rechts. Sie teilen die Erstellung und die Änderungen dem Amt für Grundbuch und Geoinformation (AGG) mit. \*
 
 ## 2.2. Datenaufbereitung und -bereitstellung
 
 ###### § 10 Verbindliche Normen
 
-<sup>1</sup> Das Grundbuch- und Vermessungsamt bezeichnet unter Mitwirkung der Fachstellen die für die Geobasisdaten und deren Metadaten verbindlichen Normen.
+<sup>1</sup> Das Amt für Grundbuch und Geoinformation (AGG) bezeichnet unter Mitwirkung der Fachstellen die für die Geobasisdaten und deren Metadaten verbindlichen Normen. \*
 
 <sup>2</sup> Es berücksichtigt dabei den Stand der Technik und die Normierungen auf nationaler Ebene.
 
 ###### § 11 Geodatenmodelle und Darstellungsmodelle
 
-<sup>1</sup> Die Fachstelle beschreibt unter Mitwirkung des Grundbuch- und Vermessungsamts die Datenmodelle und die Darstellungsmodelle sowie die Geometadaten der Geobasisdaten.
+<sup>1</sup> Die Fachstelle beschreibt unter Mitwirkung des Amts für Grundbuch und Geoinformation (AGG) die Datenmodelle und die Darstellungsmodelle sowie die Geometadaten der Geobasisdaten. \*
 
 <sup>2</sup> Die Bestimmungen der Geoinformationsverordnung betreffend die Geodatenmodelle[^4] und die Darstellungsmodelle[^5] sowie die Geometadaten[^6] finden sinngemäss Anwendung. \*
 
@@ -141,7 +141,7 @@ beschliesst:
 
 ###### § 12 Geodatenmodelle und Darstellungsmodelle für kommunale Geobasisdaten
 
-<sup>1</sup> Die zuständige kantonale Fachstelle legt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisdaten des kommunalen Rechts so fest, dass der Datentransfer in das GIS Zug hergestellt werden kann. Das Grundbuch- und Vermessungsamt ist beratend beizuziehen. \*
+<sup>1</sup> Die zuständige kantonale Fachstelle legt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisdaten des kommunalen Rechts so fest, dass der Datentransfer in das GIS Zug hergestellt werden kann. Das Amt für Grundbuch und Geoinformation (AGG) ist beratend beizuziehen. \*
 
 ## 2.3. Nachführung und Verfügbarkeit
 
@@ -198,7 +198,7 @@ beschliesst:
 
 ###### § 20 Ort und Art der Datenabgabe
 
-<sup>1</sup> Geobasisdaten können beim Grundbuch- und Vermessungsamt bezogen oder über das GIS Zug abgerufen werden.
+<sup>1</sup> Geobasisdaten können beim Amt für Grundbuch und Geoinformation (AGG) bezogen oder über das GIS Zug abgerufen werden. \*
 
 <sup>2</sup> Geobasisdaten der Zugangsberechtigungsstufe A sind im GIS Zug über einen Darstellungsdienst zugänglich, die im Anhang 2 bezeichneten Geobasisdaten auch über einen Download-Dienst.
 
@@ -214,7 +214,7 @@ beschliesst:
 
 ###### § 22 Datenaustausch unter Behörden
 
-<sup>1</sup> Geobasisdaten, die kantonale Entscheide abbilden, sind von der Fachstelle dem Grundbuch- und Vermessungsamt in digitaler Form und gemäss den Vorgaben der Datenmodelle einzureichen.
+<sup>1</sup> Geobasisdaten, die kantonale Entscheide abbilden, sind von der Fachstelle dem Amt für Grundbuch und Geoinformation (AGG) in digitaler Form und gemäss den Vorgaben der Datenmodelle einzureichen. \*
 
 <sup>2</sup> Für den Datenaustausch mit Behörden des Bundes und der Kantone gelten sinngemäss die Bestimmungen der Geoinformationsverordnung[^11].
 
@@ -224,11 +224,11 @@ beschliesst:
 
 <sup>1</sup> Die Geodaten des GIS Zug und Auswertungen aus diesen Daten werden von den kantonalen und kommunalen Fachstellen angeboten.
 
-<sup>2</sup> Die Fachstellen können das Grundbuch- und Vermessungsamt beauftragen, Produkte anzubieten, die aus Verknüpfungen von Geobasisdaten bestehen.
+<sup>2</sup> Die Fachstellen können das Amt für Grundbuch und Geoinformation (AGG) beauftragen, Produkte anzubieten, die aus Verknüpfungen von Geobasisdaten bestehen. \*
 
 ###### § 24 Gewerbliche Leistungen im Vermessungsbereich
 
-<sup>1</sup> Das Grundbuch- und Vermessungsamt führt Aufträge Dritter in den Bereichen der allgemeinen Vermessung, der vermessungstechnischen Baukontrolle und der Spezialvermessung aus.
+<sup>1</sup> Das Amt für Grundbuch und Geoinformation (AGG) führt Aufträge Dritter in den Bereichen der allgemeinen Vermessung, der vermessungstechnischen Baukontrolle und der Spezialvermessung aus. \*
 
 ###### § 25 Gewerbliche Tätigkeit für nichtkommerzielle Zwecke
 
@@ -256,7 +256,7 @@ beschliesst:
 - b) sie mit den Anforderungen der Geodatenmodelle und Darstellungsmodelle vereinbar sind und namentlich die Inhalte des GIS Zug nicht verändern oder löschen können;
 - c) die zu verknüpfenden Systeme allgemein zugängliche Informationen verwalten;
 - d) die Verknüpfung den Informationsgehalt im GIS Zug erhöht und
-- e) ein Dauernutzungsvertrag mit dem Grundbuch- und Vermessungsamt abgeschlossen ist.
+- e) \* ein Dauernutzungsvertrag mit dem Amt für Grundbuch und Geoinformation (AGG) abgeschlossen ist.
 
 <sup>2</sup> Sind nicht alle Voraussetzungen erfüllt, kann die Zustimmung für eine teilweise Verknüpfung erteilt werden.
 
@@ -266,7 +266,7 @@ beschliesst:
 
 <sup>1</sup> Die Kosten für die Einrichtung von Schnittstellen zwischen den Inhalten des GIS Zug und Fremdsystemen trägt der Kanton.
 
-<sup>2</sup> Die Kostentragung für die technischen Einrichtungen der übrigen Verknüpfungen mit dem GIS Zug wird aufgrund der Interessenlage mit dem Grundbuch- und Vermessungsamt vereinbart.
+<sup>2</sup> Die Kostentragung für die technischen Einrichtungen der übrigen Verknüpfungen mit dem GIS Zug wird aufgrund der Interessenlage mit dem Amt für Grundbuch und Geoinformation (AGG) vereinbart. \*
 
 <sup>3</sup> Die Gebühren für den Datenbezug richten sich nach der für die Fachstelle massgebenden Gebührenordnung.
 
@@ -305,15 +305,15 @@ beschliesst:
 
 <sup>1</sup> Die Anmerkungstatbestände des kantonalen Rechts gemäss § 153a EG ZGB sind im Anhang 3 aufgelistet.
 
-<sup>2</sup> Das Grundbuch- und Vermessungsamt teilt die Anmerkungstatbestände und deren Änderungen der zuständigen Bundesbehörde mit.
+<sup>2</sup> Das Amt für Grundbuch und Geoinformation (AGG) teilt die Anmerkungstatbestände und deren Änderungen der zuständigen Bundesbehörde mit. \*
 
 # 5. Amtliche Vermessung
 
 ## 5.1. Zuständigkeiten
 
-###### § 34 Grundbuch- und Vermessungsamt \*
+###### § 34 Amt für Grundbuch und Geoinformation (AGG) \*
 
-<sup>1</sup> Das Grundbuch- und Vermessungsamt
+<sup>1</sup> Das Amt für Grundbuch und Geoinformation (AGG) \*
 
 - a) organisiert und leitet die amtliche Vermessung;
 - b) führt die periodische Nachführung durch;
@@ -362,15 +362,15 @@ beschliesst:
 
 <sup>1</sup> Ändert das Flächenmass von Liegenschaften oder von flächenmässig ausgeschiedenen selbständigen und dauernden Rechten ohne Grenzveränderung, ist das neue Mass im Grundbuch einzutragen.
 
-<sup>2</sup> Das Grundbuch- und Vermessungsamt teilt das alte und neue Flächenmass den Grundeigentümerinnen und -eigentümern von Grundstücken im Sinne von Art. 655 ZGB[^14] mit.
+<sup>2</sup> Das Amt für Grundbuch und Geoinformation (AGG) teilt das alte und neue Flächenmass den Grundeigentümerinnen und -eigentümern von Grundstücken im Sinne von Art. 655 ZGB[^14] mit. \*
 
 ## 5.3. Genehmigungsverfahren bei Erneuerungen und Grenzänderungen von Amtes wegen
 
 ###### § 39 Einspracheverfahren
 
-<sup>1</sup> Wer durch Grenzänderungen in seinen Rechten berührt ist, kann beim Grundbuch- und Vermessungsamt innert 30 Tagen Einsprache erheben.
+<sup>1</sup> Wer durch Grenzänderungen in seinen Rechten berührt ist, kann beim Amt für Grundbuch und Geoinformation (AGG) innert 30 Tagen Einsprache erheben. \*
 
-<sup>2</sup> Das Grundbuch- und Vermessungsamt leitet die Einspracheverhandlung. Dazu lädt es die Einsprechenden und die mit der Vermessung beauftragte Ingenieur-Geometerin oder den beauftragten Ingenieur-Geometer ein.
+<sup>2</sup> Das Amt für Grundbuch und Geoinformation (AGG) leitet die Einspracheverhandlung. Dazu lädt es die Einsprechenden und die mit der Vermessung beauftragte Ingenieur-Geometerin oder den beauftragten Ingenieur-Geometer ein. \*
 
 <sup>3</sup> Es hält das Verhandlungsergebnis fest und eröffnet es den Parteien.
 
@@ -387,7 +387,7 @@ beschliesst:
 
 ###### § 41 Zuständigkeiten
 
-<sup>1</sup> Das Grundbuch- und Vermessungsamt ist zuständig für den Unterhalt und die Nachführung der Lagefixpunkte 2, der Höhenfixpunkte 2, der Informationsebene Höhen, der besonderen Kantonsgrenzzeichen und des Basisplans der amtlichen Vermessung.
+<sup>1</sup> Das Amt für Grundbuch und Geoinformation (AGG) ist zuständig für den Unterhalt und die Nachführung der Lagefixpunkte 2, der Höhenfixpunkte 2, der Informationsebene Höhen, der besonderen Kantonsgrenzzeichen und des Basisplans der amtlichen Vermessung. \*
 
 <sup>2</sup> Die Nachführungsgeometerin oder der Nachführungsgeometer ist für den Unterhalt und die laufende Nachführung der übrigen Bestandteile der amtlichen Vermessung gemäss Leistungsvereinbarung zuständig.
 
@@ -402,10 +402,10 @@ beschliesst:
 - a) die Umsetzung der in Auftrag gegebenen Grenzänderungen, einschliesslich des Anbringens und der Rekonstruktion der Grenzzeichen;
 - b) die Nachführung der geänderten Bodenbedeckung und der Einzelobjekte, wie namentlich die Gebäudeänderungen, ausgenommen die Objekte der periodischen Nachführung;
 - c) die Änderungen in den Informationsebenen Nomenklatur, Rohrleitungen, Gebäudeadressen und administrative Einteilung (Art. 7 Technische Verordnung des VBS über die amtliche Vermessung[^16]);
-- d) die Nachführung der Fixpunkte der Kategorie 3 mit Bericht gemäss den Vorgaben des Grundbuch- und Vermessungsamts;
+- d) \* die Nachführung der Fixpunkte der Kategorie 3 mit Bericht gemäss den Vorgaben des Amts für Grundbuch und Geoinformation (AGG);
 - e) der Unterhalt und die Sicherung der Bestandteile der amtlichen Vermessung;
 - f) die Übernahme und Abgabe der numerischen Daten über die amtliche Vermessungsschnittstelle (AVS/INTERLIS);
-- g) die Übermittlung des Mutationsplans und der Mutationstabelle sowie der Grundstückbeschreibung über die Datenschnittstelle Amtliche Vermessung-Grundbuch (Art. 11 Technische Verordnung des EJPD und des VBS über das Grundbuch[^17]) an das Grundbuch- und Vermessungsamt;
+- g) \* die Übermittlung des Mutationsplans und der Mutationstabelle sowie der Grundstückbeschreibung über die Datenschnittstelle Amtliche Vermessung-Grundbuch (Art. 11 Technische Verordnung des EJPD und des VBS über das Grundbuch[^17]) an das Amt für Grundbuch und Geoinformation (AGG);
 - h) die Meldung der Grenzänderungen, die nach Ablauf der Frist nach § 46 nicht vollzogen sind, sowie aller ausgeführten Rückmutationen an die Vermessungsaufsicht.
 
 <sup>3</sup> Die Nachführungsgeometerin bzw. der Nachführungsgeometer überwacht und leitet diese Arbeiten persönlich und sorgt für eine fristgerechte Arbeitsausführung.
@@ -418,7 +418,7 @@ beschliesst:
 
 - a) das Amt für Wald und Wild: Waldfeststellungen, Rodungen, Aufforstungen und Änderungen im Waldwegnetz;
 - b) das Tiefbauamt: Bauliche Veränderungen an öffentlichen Gewässern und Kantonsstrassen;
-- c) das Grundbuch- und Vermessungsamt: Eintragungen von Grenzmutationen im Grundbuch.
+- c) \* das Amt für Grundbuch und Geoinformation (AGG): Eintragungen von Grenzmutationen im Grundbuch.
 
 <sup>3</sup> Die Gemeinden melden:
 
@@ -430,7 +430,7 @@ beschliesst:
 
 ###### § 44 Daten der Gebäudeversicherung
 
-<sup>1</sup> Das Grundbuch- und Vermessungsamt ergänzt aufgrund der Daten der Gebäudeversicherung Zug die Angaben im Grundbuch und stellt die Daten der zuständigen Nachführungsgeometerin bzw. dem Nachführungsgeometer zu.
+<sup>1</sup> Das Amt für Grundbuch und Geoinformation (AGG) ergänzt aufgrund der Daten der Gebäudeversicherung Zug die Angaben im Grundbuch und stellt die Daten der zuständigen Nachführungsgeometerin bzw. dem Nachführungsgeometer zu. \*
 
 ###### § 45 Nachführungsfristen
 
@@ -466,19 +466,19 @@ beschliesst:
 
 <sup>1</sup> Die Nachführungsgeometerin bzw. der Nachführungsgeometer stellt der kostenpflichtigen Person die Entschädigungsforderung nach Abschluss der Arbeiten umgehend in Rechnung.
 
-<sup>2</sup> Wird die Forderung bestritten oder die Rechnung nicht bezahlt, überweist sie oder er die Unterlagen dem Grundbuch- und Vermessungsamt zur Rechnungstellung in der Form einer Verfügung.
+<sup>2</sup> Wird die Forderung bestritten oder die Rechnung nicht bezahlt, überweist sie oder er die Unterlagen dem Amt für Grundbuch und Geoinformation (AGG) zur Rechnungstellung in der Form einer Verfügung. \*
 
-<sup>3</sup> Gegen die Verfügung kann beim Grundbuch- und Vermessungsamt Einsprache erhoben werden.
+<sup>3</sup> Gegen die Verfügung kann beim Amt für Grundbuch und Geoinformation (AGG) Einsprache erhoben werden. \*
 
 ## 5.5. Besondere Bestimmungen zur Datenabgabe
 
 ###### § 50 Basisplan
 
-<sup>1</sup> Das Grundbuch- und Vermessungsamt ist Abgabestelle für den Basisplan der amtlichen Vermessung.
+<sup>1</sup> Das Amt für Grundbuch und Geoinformation (AGG) ist Abgabestelle für den Basisplan der amtlichen Vermessung. \*
 
 ###### § 51 Datenabgabe über WMS und WFS
 
-<sup>1</sup> Das Grundbuch- und Vermessungsamt stellt den Interessierten Darstellungsdienste in Form von Web Map Services (WMS) und Web Feature Services (WFS) zur Verfügung. Es kann Dritte mit dieser Aufgabe betrauen.
+<sup>1</sup> Das Amt für Grundbuch und Geoinformation (AGG) stellt den Interessierten Darstellungsdienste in Form von Web Map Services (WMS) und Web Feature Services (WFS) zur Verfügung. Es kann Dritte mit dieser Aufgabe betrauen. \*
 
 ###### § 52 Beglaubigung
 
@@ -486,7 +486,7 @@ beschliesst:
 
 ###### § 53 Dauernutzungsvertrag
 
-<sup>1</sup> Das Grundbuch- und Vermessungsamt kann mit Nutzerinnen oder Nutzern, die jederzeit und unbeschränkt Geobasisdaten der amtlichen Vermessung aus einer bestimmten Fläche nutzen wollen, einen Dauernutzungsvertrag abschliessen.
+<sup>1</sup> Das Amt für Grundbuch und Geoinformation (AGG) kann mit Nutzerinnen oder Nutzern, die jederzeit und unbeschränkt Geobasisdaten der amtlichen Vermessung aus einer bestimmten Fläche nutzen wollen, einen Dauernutzungsvertrag abschliessen. \*
 
 # 6. Gebühren
 
@@ -494,7 +494,7 @@ beschliesst:
 
 ###### § 54 Zuständigkeiten
 
-<sup>1</sup> Das Grundbuch- und Vermessungsamt erhebt die Gebühren für den Zugang und die Nutzung von Geobasisdaten, soweit diese beim Amt oder über das GIS Zug bezogen werden.
+<sup>1</sup> Das Amt für Grundbuch und Geoinformation (AGG) erhebt die Gebühren für den Zugang und die Nutzung von Geobasisdaten, soweit diese beim Amt oder über das GIS Zug bezogen werden. \*
 
 <sup>2</sup> Die Fachstellen erheben die Gebühren für den Zugang und die Nutzung ihrer Geobasisdaten sowie für die Verweigerung der Einwilligung zum Zugang und für den Entscheid im nachträglichen Einwilligungsverfahren.
 
@@ -594,7 +594,7 @@ beschliesst:
 
 <sup>1</sup> Bei gewerblicher Nutzung wird die Gebühr nach § 61 mit dem Faktor 2.0 multipliziert.
 
-<sup>2</sup> Sollen Geobasisdaten erheblich umgearbeitet oder gefiltert werden, kann das Grundbuch- und Vermessungsamt auf Gesuch hin einen speziellen Rabattfaktor gewähren.
+<sup>2</sup> Sollen Geobasisdaten erheblich umgearbeitet oder gefiltert werden, kann das Amt für Grundbuch und Geoinformation (AGG) auf Gesuch hin einen speziellen Rabattfaktor gewähren. \*
 
 ###### § 67 Teilbezug von Daten in numerischer Form
 
@@ -612,7 +612,7 @@ beschliesst:
 
 ###### § 68 Wechsel des Bezugsrahmens
 
-<sup>1</sup> Das Grundbuch- und Vermessungsamt bereitet den Wechsel des Bezugsrahmens für die Georeferenzdaten vor und stellt alle nötigen technischen Hilfsmittel bereit. Die direkt Betroffenen sowie die Nachführungsgeometerin oder der Nachführungsgeometer werden über den Wechsel frühzeitig informiert und erhalten technische Unterstützung.
+<sup>1</sup> Das Amt für Grundbuch und Geoinformation (AGG) bereitet den Wechsel des Bezugsrahmens für die Georeferenzdaten vor und stellt alle nötigen technischen Hilfsmittel bereit. Die direkt Betroffenen sowie die Nachführungsgeometerin oder der Nachführungsgeometer werden über den Wechsel frühzeitig informiert und erhalten technische Unterstützung. \*
 
 <sup>2</sup> Die Direktion des Innern beschliesst den Zeitpunkt des Wechsels des Lagebezugsrahmens.
 
@@ -655,6 +655,42 @@ GS 31, 719
 | 26.08.2014 | 30.08.2014 | § 57 Abs. 3 | aufgehoben | GS 2014/046 |
 | 26.08.2014 | 30.08.2014 | § 71 Abs. 3 | geändert | GS 2014/046 |
 | 26.08.2014 | 30.08.2014 | § 72 | Titel geändert | GS 2014/046 |
+| 02.10.2018 | 01.01.2019 | § 4 | Titel geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 4 Abs. 1 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 5 Abs. 2 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 6 Abs. 4 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 6 Abs. 6 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 7 Abs. 2 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 9 Abs. 3 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 9 Abs. 4 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 10 Abs. 1 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 11 Abs. 1 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 12 Abs. 1 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 20 Abs. 1 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 22 Abs. 1 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 23 Abs. 2 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 24 Abs. 1 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 28 Abs. 1, e) | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 29 Abs. 2 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 33 Abs. 2 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 34 | Titel geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 34 Abs. 1 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 38 Abs. 2 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 39 Abs. 1 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 39 Abs. 2 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 41 Abs. 1 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 42 Abs. 2, d) | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 42 Abs. 2, g) | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 43 Abs. 2, c) | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 44 Abs. 1 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 49 Abs. 2 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 49 Abs. 3 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 50 Abs. 1 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 51 Abs. 1 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 53 Abs. 1 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 54 Abs. 1 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 66 Abs. 2 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 68 Abs. 1 | geändert | GS 2018/060 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -662,13 +698,49 @@ GS 31, 719
 |---|---|---|---|---|
 | Erlass | 18.12.2012 | 01.01.2013 | Erstfassung | GS 31, 719 |
 | § 3 Abs. 1 | 26.08.2014 | 30.08.2014 | geändert | GS 2014/046 |
+| § 4 | 02.10.2018 | 01.01.2019 | Titel geändert | GS 2018/060 |
+| § 4 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 5 Abs. 2 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 6 Abs. 4 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 6 Abs. 6 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 7 Abs. 2 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
 | § 9 Abs. 3 | 26.08.2014 | 30.08.2014 | geändert | GS 2014/046 |
+| § 9 Abs. 3 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 9 Abs. 4 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 10 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 11 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
 | § 11 Abs. 2 | 26.08.2014 | 30.08.2014 | geändert | GS 2014/046 |
 | § 11 Abs. 5 | 26.08.2014 | 30.08.2014 | geändert | GS 2014/046 |
 | § 12 Abs. 1 | 26.08.2014 | 30.08.2014 | geändert | GS 2014/046 |
+| § 12 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 20 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 22 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 23 Abs. 2 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 24 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 28 Abs. 1, e) | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 29 Abs. 2 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 33 Abs. 2 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
 | § 34 | 26.08.2014 | 30.08.2014 | Titel geändert | GS 2014/046 |
+| § 34 | 02.10.2018 | 01.01.2019 | Titel geändert | GS 2018/060 |
+| § 34 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 38 Abs. 2 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 39 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 39 Abs. 2 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 41 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 42 Abs. 2, d) | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 42 Abs. 2, g) | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 43 Abs. 2, c) | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 44 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 49 Abs. 2 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 49 Abs. 3 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 50 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 51 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 53 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 54 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
 | § 55 Abs. 2, b) | 26.08.2014 | 30.08.2014 | geändert | GS 2014/046 |
 | § 57 Abs. 3 | 26.08.2014 | 30.08.2014 | aufgehoben | GS 2014/046 |
+| § 66 Abs. 2 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 68 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
 | § 71 Abs. 3 | 26.08.2014 | 30.08.2014 | geändert | GS 2014/046 |
 | § 72 | 26.08.2014 | 30.08.2014 | Titel geändert | GS 2014/046 |
 
