@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "930.1"
 title: "Gesetz über Handel und Gewerbe"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/100058/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/100066/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19534"
 format: "pdf"
 ---
@@ -15,13 +15,12 @@ format: "pdf"
 
 Gesetz
 über Handel und Gewerbe (HGG)
-vom 04.11.1992 (Stand 01.01.2014)
+vom 04.11.1992 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Bern,
-In Ausführung von Artikel 37 der Kantonsverfassung 1), gestützt auf Artikel 39
-des Bundesgesetzes vom 23. März 2001 über den Konsumkredit (KKG) 2) und
-Artikel 20 des Bundesgesetzes vom 19. Dezember 1986 gegen den unlauteren
-Wettbewerb (UWG)3),
+In Ausführung von Artikel 37 der Kantonsverfassung 1), gestützt auf Artikel 907
+und 915 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907
+(ZGB)2), Artikel 39 des Bundesgesetzes vom 23. März 2001 über den Konsumkredit (KKG)3) und Artikel 20 des Bundesgesetzes vom 19. Dezember 1986 gegen den unlauteren Wettbewerb (UWG)4),
 auf Antrag des Regierungsrates, *
 beschliesst:
 
@@ -43,30 +42,33 @@ Art. 2
 Grundsatz
 1
 Gewerbliche Tätigkeiten können grundsätzlich ohne Einschränkungen ausgeübt werden. *
-2
 
-Einschränkungen gewerblicher Tätigkeiten gestützt auf dieses Gesetz sind
-nur zulässig, wenn sie
-a
 1)
 
-dem Schutz der öffentlichen Ordnung, Gesundheit, Sicherheit oder dem
-Schutz des Publikums vor unlauterem Geschäftsgebaren dienen,
-
 BSG 101.1
-SR 221.214.1
+SR 210
 3)
+SR 221.214.1
+4)
 SR 241
 * Änderungstabellen am Schluss des Erlasses
 1993 d 56 | f 61
 2)
 
 930.1
-b
-c
 
 2
 
+2
+
+Einschränkungen gewerblicher Tätigkeiten gestützt auf dieses Gesetz sind
+nur zulässig, wenn sie
+a
+b
+c
+
+dem Schutz der öffentlichen Ordnung, Gesundheit, Sicherheit oder dem
+Schutz des Publikums vor unlauterem Geschäftsgebaren dienen,
 verhältnismässig sind und
 den Grundsatz der Rechtsgleichheit beachten.
 
@@ -89,7 +91,8 @@ f* …
 g* …
 h* …
 i * das Gewähren und Vermitteln von Konsumkrediten, soweit dies das KKG
-vorsieht.
+vorsieht,
+k * der Betrieb des Pfandleihgewerbes.
 2
 Für das Halten und Führen von Taxis sind nur Einheitsbewilligungen zulässig.
 Art. 4
@@ -116,8 +119,11 @@ Betreibungsregisterauszug,
 Versicherungsnachweis.
 3
 …*
+
+3
 4
 
+930.1
 …*
 
 Art. 5
@@ -126,22 +132,16 @@ Widerruf
 Die Bewilligungsbehörde widerruft eine Bewilligung, wenn sich nachträglich
 erweist, dass die Voraussetzungen zur Erteilung nicht vorhanden gewesen
 sind.
-
-3
-
-930.1
-
 Art. 6
 Entzug
 1
 Die Bewilligungsbehörde entzieht die Bewilligung, wenn
 a
+b
 
 die Inhaberin oder der Inhaber in schwerer Weise oder trotz Mahnung
 Vorschriften der Gewerbegesetzgebung verletzt hat oder
 die Voraussetzungen für die Erteilung der Bewilligung weggefallen sind.
-
-b
 
 Art. 7
 Erlöschen
@@ -154,16 +154,29 @@ Verordnung
 1
 Der Regierungsrat kann durch Verordnung insbesondere Bestimmungen erlassen über
 a
-b
-c
-d
-e*
-
 Bewilligungsvoraussetzungen,
+b
 Bewilligungsbehörde und -verfahren,
+c
 Rechte und Pflichten der Bewilligungsinhaberinnen und -inhaber,
+d
 Anerkennung von Fach- und Fähigkeitsausweisen.
-…
+e* …
+2
+Für das Pfandleihgewerbe kann er durch Verordnung zudem *
+a
+b
+
+den Höchstzinssatz bestimmen,
+die zulässigen Kosten festlegen, insbesondere für Aufbewahrung, Unterhalt, Versicherung und Verwertung der Pfandgegenstände,
+c
+die Verwertung des Pfandgegenstands regeln.
+Der Höchstzinssatz darf den Zinssatz des Bundes für Konsumkredite nicht
+übersteigen.
+
+930.1
+
+4
 
 3 Ladenöffnungszeiten *
 Art. 9 *
@@ -186,8 +199,6 @@ Die Detailverkaufsgeschäfte und Verkaufsstände dürfen von Montag bis Freitag 
 
 An höchstens einem Werktag je Woche, ausgenommen an Samstagen und
 vor öffentlichen Feiertagen, dürfen die Detailverkaufsgeschäfte und Verkaufsstände von 06.00 bis 22.00 Uhr offen halten (Abendverkauf).
-
-930.1
 3
 
 a
@@ -195,10 +206,9 @@ b
 c
 d
 
-4
-
 Folgende Geschäfte dürfen täglich von 06.00 bis 22.00 Uhr offen halten:
-Detailverkaufsgeschäfte bis zu 120 m2 Verkaufsfläche, die einer Tankstelle angegliedert sind,
+Detailverkaufsgeschäfte bis zu 120 m² Verkaufsfläche, die einer Tankstelle
+angegliedert sind,
 Kioske, die hauptsächlich Tabakwaren, Süssigkeiten, Zeitungen und Zeitschriften verkaufen,
 Detailverkaufsgeschäfte, die einer Milchannahmestelle angegliedert sind,
 Videotheken, die Bild- und Tonträger verleihen oder verkaufen.
@@ -214,14 +224,18 @@ b
 Bäckereien, Confiserien, Metzgereien, Milchhandlungen,
 andere Lebensmittelgeschäfte mit einer maximalen Verkaufsfläche von
 120 m²,
-c
-Blumengeschäfte.
+c * Blumengeschäfte,
+d * alle weiteren Geschäfte in der Unteren Altstadt von Bern.
 2
 An zwei öffentlichen Feiertagen im Jahr, ausgenommen an hohen Festtagen,
 dürfen alle Geschäfte von 10.00 bis 18.00 Uhr offen halten.
 Art. 11a *
 
 …
+
+5
+
+930.1
 
 Art. 12
 Öffnungszeiten in Tourismusorten *
@@ -247,14 +261,6 @@ Die zuständige Stelle kann befristete Ausnahmen von den Öffnungszeiten bewilli
 3
 
 Sie kann ein Detailverkaufsgeschäft oder einen Verkaufsstand bis zu drei Monaten schliessen, wenn die Öffnungszeiten wiederholt missachtet worden sind.
-1)
-
-Durch die Redaktionskommission am 7. Juli 2006 in Anwendung von Artikel 26 des Publikati onsgesetzes berichtigt.
-
-5
-
-930.1
-
 Art. 14a *
 
 …
@@ -277,15 +283,25 @@ an und in öffentlichen Gebäuden.
 2
 An öffentlichen Anlässen ist die Werbung verboten
 a
+b
+
+1)
 
 für Tabak und für alkoholische Getränke mit mehr als 15 Volumenprozent
 Alkohol, wenn Kinder oder Jugendliche unter 18 Jahren teilnehmen können, und darüber hinaus
-b
 für alkoholische Getränke mit weniger als 15 Volumenprozent Alkohol,
 wenn hauptsächlich Kinder oder Jugendliche unter 18 Jahren am Anlass
 teilnehmen.
+
+Durch die Redaktionskommission am 7. Juli 2006 in Anwendung von Artikel 26 des Publikati onsgesetzes berichtigt.
+
+930.1
 3
+
+6
+
 Vom Verbot ausgenommen sind
+
 a
 b
 c
@@ -313,11 +329,6 @@ Die Abgabe und der Verkauf von Tabak mittels Automaten sind verboten.
 2
 
 Vom Verbot ausgenommen sind Automaten, bei denen geeignete Massnahmen den Verkauf an Kinder und Jugendliche unter 18 Jahren verunmöglichen.
-
-930.1
-
-6
-
 Art. 18 *
 Überwachung
 1
@@ -338,6 +349,11 @@ Art. 20 *
 Gemeinden
 1
 Die Gemeinden vollziehen die öffentlichrechtlichen Bestimmungen der Bundesgesetzgebung gegen den unlauteren Wettbewerb über die Preisbekanntgabe.
+
+7
+
+930.1
+
 Art. 21
 Zuständige Stelle *
 1
@@ -366,10 +382,6 @@ Die Gemeinden können an bestimmten Tagen Jahr-, Monats- und Wochenmärkte zulas
 
 Sie können Vorschriften über den Marktverkehr erlassen.
 
-7
-
-930.1
-
 6a Anteil an der eidgenössischen Spielbankenabgabe *
 Art. 24a *
 1
@@ -389,8 +401,18 @@ Der Regierungsrat regelt Veranlagung und Bezug der kantonalen Abgabe
 durch Verordnung, falls dies nicht der eidgenössischen Spielbankenkommisssion übertragen wird.
 5
 
-Je 10 bis 20 Prozent der Kantonsabgabe werden der Standortgemeinde und
-dem Fonds für Suchtprobleme der Gesundheits- und Fürsorgedirektion zugewiesen.
+Von der Kantonsabgabe werden zugewiesen *
+
+a*
+b*
+
+der Standortgemeinde 10 bis 20 Prozent,
+dem Fonds für Suchtprobleme der Gesundheits- und Fürsorgedirektion
+höchstens 20 Prozent.
+
+930.1
+
+8
 
 7 Vollzug und Rechtspflege
 Art. 25
@@ -418,13 +440,7 @@ b
 
 es im kantonalen Recht ausdrücklich vorgesehen ist oder
 sie dies in einem Reglement vorgesehen haben.
-
-930.1
-
-8
-
 3
-
 Für jeden bewilligungspflichtigen Automaten erhebt die Bewilligungsbehörde
 bei der Bewilligungsinhaberin oder dem Bewilligungsinhaber eine jährliche Abgabe. *
 4
@@ -454,8 +470,11 @@ c * das Verbot oder die Einschränkung einer Tätigkeit nach diesem Gesetz
 missachtet.
 2
 Bei Widerhandlung gegen die Bestimmungen über Beschränkungen des Handels mit Tabak sowie mit alkoholischen Getränken beträgt die Busse mindestens 200 Franken. *
+
+9
 3
 
+930.1
 …*
 
 Art. 30 *
@@ -481,11 +500,6 @@ dieses Gesetzes, in Kraft.
 2
 
 Die Aus- und Weiterbildungsbeiträge für Skilehrer können während des gleichen Zeitraums weiter ausgerichtet werden.
-
-9
-
-930.1
-
 Art. 34
 2. Coiffeure
 1
@@ -504,8 +518,17 @@ Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
+T1 Übergangsbestimmung der Änderung vom 06.06.2018 *
+Art. T1-1 *
+1
+Die Bestimmung von Artikel 11 Absatz 1 Buchstabe d bedarf hinsichtlich der
+Erfahrungen während vier Geltungsjahren seit Inkrafttreten einer Evaluation.
+Der Regierungsrat stellt dem Grossen Rat gemeinsam mit dem Evaluationsbericht Antrag auf eine unbefristete Weitergeltung oder Aufhebung.
+
+930.1
 Bern, 4. November 1992
 
+10
 Im Namen des Grossen Rates
 Die Präsidentin: Zbinden
 Der Staatsschreiber: Nuspliger
@@ -517,9 +540,9 @@ Inkraftsetzung auf den 1. Juli 1993.1)
 
 Artikel 3 Absatz 1 Bst. i, Artikel 15–19 Inkraftsetzung 1.4.1995 (RRB 195 vom 25.1.1995).
 
-930.1
+11
 
-10
+930.1
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -742,7 +765,7 @@ BAG-Fundstelle
 06-131
 06-131
 
-11
+930.1
 Beschluss
 12.06.2006
 12.06.2006
@@ -761,8 +784,19 @@ Beschluss
 11.03.2007
 23.11.2011
 23.11.2011
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+13.06.2018
+13.06.2018
+13.06.2018
 
-930.1
+12
 Inkrafttreten
 01.01.2007
 01.01.2010
@@ -781,6 +815,17 @@ Inkrafttreten
 01.01.2008
 01.01.2014
 01.01.2014
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Art. 16
@@ -800,6 +845,17 @@ Art. 32
 Art. 14b
 Titel 4a
 Art. 19
+Ingress
+Art. 3 Abs. 1, i
+Art. 3 Abs. 1, k
+Art. 8 Abs. 2
+Art. 11 Abs. 1, c
+Art. 11 Abs. 1, d
+Titel T1
+Art. T1-1
+Art. 24a Abs. 5
+Art. 24a Abs. 5, a
+Art. 24a Abs. 5, b
 
 Änderung
 geändert
@@ -819,6 +875,17 @@ aufgehoben
 Titel geändert
 aufgehoben
 aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 06-131
@@ -838,14 +905,26 @@ BAG-Fundstelle
 07-91
 12-37
 12-37
+18-087
+18-087
+18-087
+18-087
+18-087
+18-087
+18-087
+18-087
+18-089
+18-089
+18-089
+
+13
 
 930.1
-
-12
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Ingress
 Ingress
 Art. 1 Abs. 1
 Titel 2
@@ -860,13 +939,18 @@ Art. 3 Abs. 1, f
 Art. 3 Abs. 1, g
 Art. 3 Abs. 1, h
 Art. 3 Abs. 1, i
+Art. 3 Abs. 1, i
+Art. 3 Abs. 1, k
 Art. 4 Abs. 3
 Art. 4 Abs. 4
 Art. 8 Abs. 1, e
+Art. 8 Abs. 2
 Titel 3
 Art. 9
 Art. 10
 Art. 11
+Art. 11 Abs. 1, c
+Art. 11 Abs. 1, d
 Art. 11a
 Art. 12
 Art. 14
@@ -881,16 +965,11 @@ Art. 17
 Art. 18
 Art. 18a
 Titel 4a
-Art. 19
-Art. 20
-Art. 21
-Art. 21 Abs. 1
-Art. 22
-Art. 23
 
 Beschluss
 04.11.1992
 12.06.2006
+06.06.2018
 06.04.2000
 12.06.2006
 12.06.2006
@@ -904,13 +983,18 @@ Beschluss
 06.04.2000
 09.09.1997
 12.06.2006
+06.06.2018
+06.06.2018
 12.06.2006
 06.04.2000
 12.06.2006
+06.06.2018
 12.06.2006
 12.06.2006
 12.06.2006
 12.06.2006
+06.06.2018
+06.06.2018
 12.06.2006
 12.06.2006
 12.06.2006
@@ -925,16 +1009,11 @@ Beschluss
 12.06.2006
 12.06.2006
 23.11.2011
-23.11.2011
-01.12.1996
-29.10.1997
-29.10.1997
-01.12.1996
-01.12.1996
 
 Inkrafttreten
 01.07.1993
 01.01.2007
+01.01.2019
 01.04.2000
 01.01.2007
 01.01.2007
@@ -948,13 +1027,18 @@ Inkrafttreten
 01.12.2000
 01.07.1998
 01.01.2007
+01.01.2019
+01.01.2019
 01.01.2007
 01.12.2000
 01.01.2007
+01.01.2019
 01.01.2007
 01.01.2007
 01.01.2007
 01.01.2007
+01.01.2019
+01.01.2019
 01.01.2007
 01.01.2007
 01.01.2007
@@ -969,12 +1053,6 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2014
-01.01.2014
-01.05.1997
-01.01.1998
-01.01.1998
-01.05.1997
-01.05.1997
 
 Änderung
 Erstfassung
@@ -982,6 +1060,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 Titel geändert
 aufgehoben
@@ -992,20 +1071,12 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
 geändert
-geändert
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
+eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
-Titel geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1013,16 +1084,24 @@ geändert
 geändert
 eingefügt
 aufgehoben
-aufgehoben
-geändert
 Titel geändert
 geändert
 aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 aufgehoben
 
 BAG-Fundstelle
 1993 d 56 | f 61
 06-131
+18-087
 00-73
 06-131
 06-131
@@ -1036,13 +1115,18 @@ BAG-Fundstelle
 00-73
 98-12
 06-131
+18-087
+18-087
 06-131
 00-73
 06-131
+18-087
 06-131
 06-131
 06-131
 06-131
+18-087
+18-087
 06-131
 06-131
 06-131
@@ -1057,17 +1141,20 @@ BAG-Fundstelle
 06-131
 06-131
 12-37
-12-37
-97-33
-97-94
-97-94
-97-33
-97-33
 
-13
+930.1
 Element
+Art. 19
+Art. 20
+Art. 21
+Art. 21 Abs. 1
+Art. 22
+Art. 23
 Titel 6a
 Art. 24a
+Art. 24a Abs. 5
+Art. 24a Abs. 5, a
+Art. 24a Abs. 5, b
 Art. 26
 Art. 26 Abs. 1
 Art. 26 Abs. 1
@@ -1083,11 +1170,22 @@ Art. 30
 Art. 31
 Art. 32
 Art. 34a
+Titel T1
+Art. T1-1
 
-930.1
+14
 Beschluss
+23.11.2011
+01.12.1996
+29.10.1997
+29.10.1997
+01.12.1996
+01.12.1996
 06.04.2000
 06.04.2000
+13.06.2018
+13.06.2018
+13.06.2018
 12.06.2006
 31.03.1993
 30.06.1993
@@ -1103,10 +1201,21 @@ Beschluss
 12.06.2006
 12.06.2006
 28.03.2006
+06.06.2018
+06.06.2018
 
 Inkrafttreten
+01.01.2014
+01.05.1997
+01.01.1998
+01.01.1998
+01.05.1997
+01.05.1997
 01.04.2000
 01.04.2000
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2007
 01.01.1993
 01.07.1993
@@ -1122,8 +1231,19 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2010
+01.01.2019
+01.01.2019
 
 Änderung
+aufgehoben
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -1141,10 +1261,21 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
+eingefügt
 
 BAG-Fundstelle
+12-37
+97-33
+97-94
+97-94
+97-33
+97-33
 00-73
 00-73
+18-089
+18-089
+18-089
 06-131
 1993 d 263 | f 280
 1993 d 472 | f 494
@@ -1160,3 +1291,5 @@ BAG-Fundstelle
 06-131
 06-131
 08-134, 09-90
+18-087
+18-087
