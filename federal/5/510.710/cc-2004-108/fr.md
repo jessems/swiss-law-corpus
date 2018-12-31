@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/108"
 title: "Ordonnance du 11 février 2004 sur la circulation militaire (OCM)"
 short: "OCM"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-108-20180101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-108-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la circulation militaire
 510.710
 
 (OCM)
-du 11 février 2004 (Etat le 1er janvier 2018)
+du 11 février 2004 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 2, 8, 30, al. 4 et 5, 43, 55, 57 et 106 de la loi fédérale du 19 décembre
@@ -47,8 +47,7 @@ ou lors d’activités militaires hors du service;
 
 b.
 
-au personnel militaire et aux enseignants spécialisés, qui conduisent des
-véhicules militaires durant leurs activités professionnelles;
+au personnel militaire et aux enseignants spécialisés, qui conduisent des véhicules militaires durant leurs activités professionnelles;
 
 c.
 
@@ -79,7 +78,7 @@ Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1e
 
 510.710
 
-Organisation et administration
+Organisation et administration militaires
 
 3 Le personnel civil du Groupement Défense et les collaborateurs d’armasuisse sont
 
@@ -288,7 +287,7 @@ RS 514.31
 510.710
 j.24 OAC
 
-Organisation et administration
+Organisation et administration militaires
 
 Ordonnance du 27 octobre 1976 réglant l’admission à la circulation routière25.
 
@@ -425,7 +424,7 @@ d’exercice ainsi qu’aux points de franchissement de rivières.
 510.710
 Art. 15
 
-Organisation et administration
+Organisation et administration militaires
 
 Compétence pour les mesures de circulation permanentes
 
@@ -517,8 +516,7 @@ service militaire ou lors de ses activités militaires hors du service;
 
 b.
 
-pour les membres actifs de la police, des sapeurs-pompiers, des services
-sanitaires et de l’administration des douanes lorsqu’ils conduisent des véhicules militaires durant leurs activités hors du service avec un permis de conduire civil de la catégorie de permis correspondante;
+pour les membres actifs de la police, des sapeurs-pompiers, des services sanitaires et de l’administration des douanes lorsqu’ils conduisent des véhicules militaires durant leurs activités hors du service avec un permis de conduire civil de la catégorie de permis correspondante;
 
 c.30 pour les militaires munis d’une autorisation visée à l’art. 145 OAA31, qui
 conduisent leur véhicule de tourisme civil pendant le service militaire à des
@@ -596,7 +594,7 @@ Nouvelle expression selon le ch. I de l’O du 14 juin 2013, en vigueur depuis l
 
 510.710
 
-Organisation et administration
+Organisation et administration militaires
 
 a.
 
@@ -763,7 +761,7 @@ Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1e
 
 510.710
 
-Organisation et administration
+Organisation et administration militaires
 
 1bis L’exercice de la profession et le perfectionnement des moniteurs de conduite
 engagés exclusivement dans l’armée sont réglés par l’OCRNA.44
@@ -845,13 +843,13 @@ autant que le candidat soit titulaire du permis de conduire civil de la catégor
 
 Section 4
 Octroi de l’autorisation de conduire militaire et contrôles subséquents
-Art. 32
+Art. 3250
 
 Compétence
 
-L’OCRNA délivre l’autorisation de conduire militaire et l’inscrit dans le registre
-civil des autorisations de conduire. Il ordonne les éventuelles conditions et restrictions militaires.
-Art. 3350
+L’OCRNA délivre l’autorisation de conduire militaire et transmet les données au
+système d’information relatif à l’admission à la circulation. Il ordonne les éventuelles conditions et restrictions militaires.
+Art. 3351
 
 Validité; inscription
 
@@ -869,12 +867,13 @@ conduire militaire de même durée de validité que celle fixée par le droit ci
 2 La prolongation de la validité du permis de conduire civil à l’essai s’applique aussi
 
 à l’autorisation de conduire militaire.
-
 46
 47
 48
 49
 50
+
+51
 
 RS 741.51
 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
@@ -882,6 +881,9 @@ Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
 Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1801).
+Nouvelle teneur selon le ch. II 5 de l’annexe 4 à l’O du 30 nov. 2018 sur le système
+d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019
+(RO 2018 4997).
 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
 (RO 2016 4423).
 
@@ -889,7 +891,7 @@ Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1e
 
 510.710
 
-Organisation et administration
+Organisation et administration militaires
 
 3 L’al. 2 n’est pas applicable si les conditions préalables à l’octroi d’une autorisation
 
@@ -906,7 +908,7 @@ conduire militaire pour la catégorie principale 930 sont convoqués par l’aut
 civile compétente à un contrôle médical par un médecin-conseil. S’ils ne sont pas ou
 plus assujettis à l’obligation de se soumettre à un contrôle médical civil, l’OCRNA
 les convoquera tous les cinq ans à un contrôle médical effectué par le médecin de
-troupe jusqu’au terme du service militaire obligatoire.51
+troupe jusqu’au terme du service militaire obligatoire.52
 
 2 L’OCRNA convoque, tous les cinq ans et jusqu’à leur libération de l’obligation de
 
@@ -915,10 +917,10 @@ principales 950 et 960 à un contrôle médical du médecin de troupe.
 3 Les détenteurs d’une autorisation de conduire militaire qui ne sont pas astreints au
 
 service militaire et conduisent des véhicules à moteur lourds dans le cadre d’activités militaires hors du service doivent se soumettre à un contrôle relevant de la
-médecine du trafic selon la périodicité définie à l’art. 27, al. 1, OAC52.53
+médecine du trafic selon la périodicité définie à l’art. 27, al. 1, OAC53.54
 4 L’OCRNA édicte, en accord avec la FOAP log, des directives concernant le con-
 
-trôle médical visé à l’al. 3 pour définir en particulier le médecin compétent.54
+trôle médical visé à l’al. 3 pour définir en particulier le médecin compétent.55
 Art. 36
 
 Cours préparatoire pour conducteurs de véhicules
@@ -928,14 +930,14 @@ Cours préparatoire pour conducteurs de véhicules
 toutes les catégories doivent suivre un cours préparatoire adapté à leur fonction. Ce
 cours comprend, outre la prise du véhicule, une instruction théorique et pratique et
 doit permettre de se familiariser avec le véhicule.
-2 La FOAP log édicte les buts directeurs ainsi que les exigences requises.55
+2 La FOAP log édicte les buts directeurs ainsi que les exigences requises.56
 3 Les commandants de troupe sont responsables de l’exécution.
 
-51
 52
 53
 54
 55
+56
 
 12
 
@@ -964,7 +966,7 @@ Retrait du permis de conduire civil
 
 l’autorisation de conduire des véhicules durant le service militaire. Si le retrait du
 permis a lieu pendant le service militaire, les conducteurs doivent l’annoncer sans
-délai au commandant de troupe.56
+délai au commandant de troupe.57
 2 Lorsqu’il y a motif à retirer un permis de conduire civil pendant le service mili-
 
 taire, le commandant de troupe, les organes de la police militaire ou de la justice
@@ -982,23 +984,23 @@ a.
 
 lorsque le permis de conduire civil lui a été retiré à plusieurs reprises ou définitivement;
 
-b.57 lorsqu’il ne satisfait plus aux exigences imposées aux conducteurs de véhicules militaires;
-c.58 lorsqu’il enfreint les prescriptions militaires relatives à la consommation
+b.58 lorsqu’il ne satisfait plus aux exigences imposées aux conducteurs de véhicules militaires;
+c.59 lorsqu’il enfreint les prescriptions militaires relatives à la consommation
 d'alcool ou de stupéfiants;
-d.59 lorsqu’il ne satisfait plus aux exigences ou aux conditions préalables d’octroi
+d.60 lorsqu’il ne satisfait plus aux exigences ou aux conditions préalables d’octroi
 du permis de conduire civil ou de l’autorisation de conduire militaire;
-e.60 lorsqu’il ne satisfait plus aux exigences médicales.
-2 L’autorisation de conduire militaire est retirée pour toutes les catégories.61
+e.61 lorsqu’il ne satisfait plus aux exigences médicales.
+2 L’autorisation de conduire militaire est retirée pour toutes les catégories.62
 3 Une plainte de service peut être déposée contre le retrait d’une autorisation de
 
 conduire militaire.
 
-56
 57
 58
 59
 60
 61
+62
 
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
@@ -1017,7 +1019,7 @@ Nouvelle teneur selon le ch. II de l’O du 13 janv. 2016, en vigueur depuis le 
 
 510.710
 
-Organisation et administration
+Organisation et administration militaires
 
 Chapitre 4 Les véhicules
 Section 1
@@ -1027,7 +1029,7 @@ Art. 39
 Principe
 
 Dans certains cas justifiés, l’OCRNA peut, en accord avec l’OFROU, ordonner des
-dérogations à l’OETV62, ainsi qu’aux prescriptions relatives aux dimensions et au
+dérogations à l’OETV63, ainsi qu’aux prescriptions relatives aux dimensions et au
 poids des véhicules et de leur chargement.
 Art. 40
 
@@ -1035,7 +1037,7 @@ Véhicules à chenilles
 
 1 Il n’est pas nécessaire d’équiper les véhicules à chenilles d’enregistreurs de don-
 
-nées ni de tachygraphes.63
+nées ni de tachygraphes.64
 2 L’obligation de contrôle périodique est supprimée pour les véhicules à chenilles; le
 
 contrôle périodique est remplacé par des contrôles techniques réguliers dans le cadre
@@ -1052,8 +1054,8 @@ etc.) qui étaient en vigueur au moment de l’établissement de la réception p
 véhicule sont également applicables aux véhicules militaires du même type mis en
 circulation ultérieurement.
 1bis L’installation de sièges supplémentaires dans le compartiment de charge des
-véhicules à moteur lourds, notamment des camions, peut être autorisée.64
-2 Les prescriptions de l’ADR65 ainsi que du SDR66 qui concernent la construction et
+véhicules à moteur lourds, notamment des camions, peut être autorisée.65
+2 Les prescriptions de l’ADR66 ainsi que du SDR67 qui concernent la construction et
 
 l’équipement des véhicules ne sont pas applicables aux véhicules militaires pour le
 transport en colis, qui ont été mis en circulation avant le 1er janvier 2000 et dont
@@ -1061,14 +1063,14 @@ l’usage est soumis aux annexes 1 et 2 de la présente ordonnance. Elles sont e
 revanche applicables aux véhicules équipés de citernes fixes (véhicules-citernes), de
 citernes démontables, de conteneurs-citernes, de caisses mobiles citernes ou de
 citernes mobiles ainsi qu’aux véhicules batteries et aux conteneurs à gaz à éléments
-multiples (CGEM). Les exceptions figurent dans l’annexe 1.67
+multiples (CGEM). Les exceptions figurent dans l’annexe 1.68
 
-62
 63
 64
 65
 66
 67
+68
 
 14
 
@@ -1088,12 +1090,12 @@ Circulation militaire. O
 
 3 Les véhicules blindés à roues ou à chenilles pourvus d’un système d’extinction de
 
-bord ou d’un extincteur de 2 kg au moins sont exemptés de l’obligation d’être équipés d’extincteurs conformément à l’art. 114, al. 2, OETV68.69
+bord ou d’un extincteur de 2 kg au moins sont exemptés de l’obligation d’être équipés d’extincteurs conformément à l’art. 114, al. 2, OETV69.70
 3bis Les véhicules blindés à roues sont traités comme les véhicules à chenilles en ce
 
 qui concerne la mesure de la fumée, des gaz d’échappement et de l’évaporation. Les
 autres véhicules militaires doivent remplir les normes relatives à la fumée, aux gaz
-d’échappement et à l’évaporation dans la mesure admissible pour leur engagement.70
+d’échappement et à l’évaporation dans la mesure admissible pour leur engagement.71
 4 Les intervalles des contrôles périodiques pour les véhicules militaires sont fixés
 
 par l’OCRNA.
@@ -1115,7 +1117,7 @@ Véhicules militaires
 1 Les véhicules militaires circulent en règle générale avec des plaques de contrôle
 
 militaires. Lorsqu’ils sont utilisés par la troupe, ils doivent porter la plaque distinctive de la formation.
-2 La remise de véhicules militaires à des tiers est régie par l’art. 8 OVCC71.72
+2 La remise de véhicules militaires à des tiers est régie par l’art. 8 OVCC72.73
 
 Art. 44
 
@@ -1130,11 +1132,11 @@ cule devient le numéro de la plaque de contrôle militaire.
 
 porter les plaques distinctives de la formation.
 
-68
 69
 70
 71
 72
+73
 
 RS 741.41
 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1er janv. 2017
@@ -1150,7 +1152,7 @@ Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1e
 510.710
 Art. 45
 
-Organisation et administration
+Organisation et administration militaires
 
 Véhicules de location
 
@@ -1172,7 +1174,7 @@ Section 3
 
 Utilisation des véhicules
 
-Art. 46a73
+Art. 46a74
 
 Utilisation de véhicules militaires
 
@@ -1185,23 +1187,23 @@ Courses privées; transports de personnes civiles
 2 Les civils ne sont pas autorisés à prendre place à bord de véhicules militaires. Font
 
 exception les personnes civiles qui:
-a.74 participent à un exercice militaire, à une activité de service de la troupe ou à
+a.75 participent à un exercice militaire, à une activité de service de la troupe ou à
 une manifestation militaire hors du service;
 b.
 
 doivent être transportées en qualité de visiteurs lors d’un exercice militaire,
 d’une journée de visite, d’une remise de drapeau ou d’étendard, d’une cérémonie de promotion ou d’une manifestation militaire hors du service;
 
-c.75 assistent à des visites guidées militaires ou doivent être transportées dans le
+c.76 assistent à des visites guidées militaires ou doivent être transportées dans le
 cadre d’engagements de la troupe autorisés selon l’ordonnance du 21 août
 2013 concernant l’appui d’activités civiles et d’activités hors du service avec
-des moyens militaires76;
+des moyens militaires77;
 d.
 
-73
 74
 75
 76
+77
 
 16
 
@@ -1222,9 +1224,9 @@ e.
 
 510.710
 
-sont transportées en cas d’urgence ou pour porter secours.77
+sont transportées en cas d’urgence ou pour porter secours.78
 
-3 …78
+3 …79
 
 Art. 48
 
@@ -1238,7 +1240,7 @@ Utilisation de véhicules civils à des fins de service
 
 1 Dans certains cas, l’utilisation temporaire de véhicules civils à des fins de service
 
-peut être autorisée. Les art. 144 ss de l’OAA79 sont applicables.
+peut être autorisée. Les art. 144 ss de l’OAA80 sont applicables.
 2 Les restrictions d’utilisation pour les véhicules de travail civils et les véhicules
 
 agricoles civils ne sont pas applicables lorsque ces véhicules sont utilisés par la
@@ -1252,26 +1254,26 @@ Passagers de véhicules militaires
 que si ces derniers sont équipés de parois latérales suffisamment hautes. Il est interdit de rester debout, de se pencher hors du véhicule et de s’asseoir sur les parois latérales ou arrières. Une aération suffisante doit être assurée.
 2 Le transport de personnes est interdit sur les ponts de véhicules militaires munis de
 
-plates-formes élévatrices ou de superstructures interchangeables mobiles.80
+plates-formes élévatrices ou de superstructures interchangeables mobiles.81
 3 Les passagers ne doivent pas être mis en péril par les objets ou les marchandises
 
 transportés.
-4 …81
+4 …82
 5 Il est interdit de transporter des passagers sur la superstructure de véhicules blindés
 
 à roues ou à chenilles. Sur les autres véhicules spéciaux et de travail, les passagers
 peuvent si nécessaire rester en dehors de la cabine pendant le déplacement. Il doivent pouvoir se tenir solidement.
-6 …82
+6 …83
 7 Les militaires sont autorisés à se tenir debout sur le véhicule pour dérouler et en-
 
 rouler des tuyaux de sapeurs-pompiers pour autant qu’ils puissent se tenir solidement et que le déplacement s’effectue à une vitesse n’excédant pas 30 km/h.
 
-77
 78
 79
 80
 81
 82
+83
 
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
@@ -1286,13 +1288,13 @@ Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 
 
 510.710
 
-Organisation et administration
+Organisation et administration militaires
 
 8 Les militaires ne peuvent être passagers de véhicules conduits par des personnes
 
 portant un masque de protection ou roulant avec des lucarnes fermées, avec des
 appareils de vision nocturnes ou des amplificateurs de lumière que si les mesures de
-sécurité visées à l’art. 69 ont été prises.83
+sécurité visées à l’art. 69 ont été prises.84
 Art. 51
 
 Construction de lignes de troupe
@@ -1341,10 +1343,10 @@ l’arrière du véhicule.
 3 Les skieurs se tiennent à la corde de manière à pouvoir la lâcher immédiatement.
 
 Avant le départ, le conducteur explique aux skieurs remorqués le comportement à
-observer.84
+observer.85
 
-83
 84
+85
 
 18
 
@@ -1367,7 +1369,7 @@ Autorisation
 
 ainsi que les transports exceptionnels en dehors des enceintes des casernes, des
 places d’exercice et de secteurs analogues sont possibles sans autorisation spéciale
-pour autant que les dimensions et poids suivants ne soient pas dépassés:85
+pour autant que les dimensions et poids suivants ne soient pas dépassés:86
 a.
 
 longueur de 30 m;
@@ -1390,11 +1392,11 @@ e.
 
 hauteur de 4 m;
 
-f.86
+f.87
 
 poids effectif de 44 t;
 
-g.87 charge par essieu de 12 t pour les essieux simples, de 20 t pour les essieux
+g.88 charge par essieu de 12 t pour les essieux simples, de 20 t pour les essieux
 doubles et de 30 t pour les essieux triples.
 2 Une autorisation de l’OCRNA est requise lorsque les dimensions et le poids excè-
 
@@ -1429,9 +1431,9 @@ Courses avec des véhicules à chenilles
 1 Les courses avec des véhicules à chenilles de la catégorie principale 950 en dehors
 
 des enceintes des casernes, des enceintes des exploitations logistiques de l’armée et
-85
 86
 87
+88
 
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
@@ -1444,13 +1446,13 @@ Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1e
 
 510.710
 
-Organisation et administration
+Organisation et administration militaires
 
 des places d’exercice sont en principe soumises à une autorisation de la police
-militaire. Celle-ci consulte les autorités civiles compétentes et ordonne les conditions et les mesures de sécurité nécessaires.88
+militaire. Celle-ci consulte les autorités civiles compétentes et ordonne les conditions et les mesures de sécurité nécessaires.89
 2 Peuvent circuler sans autorisation, hormis sur les autoroutes et les semi-autoroutes:
 
-a.89 les chars de sauvetage pour porter secours;
+a.90 les chars de sauvetage pour porter secours;
 b.
 
 les chars de grenadiers de la série M-113;
@@ -1488,15 +1490,15 @@ nécessaire.
 
 d’un feu orange de danger enclenché se trouve à l’avant de la colonne ou devant le
 véhicule à chenilles isolé. Sur les autoroutes et les semi-autoroutes, le véhicule
-d’accompagnement roule derrière la colonne ou le véhicule à chenilles isolé.90
+d’accompagnement roule derrière la colonne ou le véhicule à chenilles isolé.91
 6 Peuvent circuler sans véhicule d’accompagnement, hormis sur les autoroutes et les
 
 semi-autoroutes:
 
-88
 89
 90
 91
+92
 
 20
 
@@ -1506,7 +1508,7 @@ les chars de grenadiers de la série M-113;
 
 b.
 
-les véhicules à chenilles de transport M-548.91
+les véhicules à chenilles de transport M-548.92
 
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
@@ -1535,17 +1537,17 @@ dangereuses.
 2 Le DDPS est compétent pour modifier les annexes 1 et 2 de la présente ordon-
 
 nance, en accord avec le DETEC.
-Art. 5992
+Art. 5993
 
-Instruction93
+Instruction94
 
 1 Toute personne qui transporte des marchandises dangereuses doit avoir suivi une
 
 formation appropriée.
 2 L’OCRNA définit les directives pour l’instruction et les examens sur la base des
 
-prescriptions ADR94.
-3 …95
+prescriptions ADR95.
+3 …96
 
 Chapitre 6
 Section 1
@@ -1561,7 +1563,7 @@ personne qui conduit un véhicule pendant le service militaire ou lors
 d’activités militaires hors du service doit être apte à le conduire. Elle est tenue
 d’informer son supérieur de tout ce qui pourrait entraver ou rendre impossible la
 conduite du véhicule. Le conducteur est dans tous les cas réputé inapte à la conduite
-lorsqu’il contrevient aux prescriptions des art. 60 à 63.96
+lorsqu’il contrevient aux prescriptions des art. 60 à 63.97
 
 2 En principe, les supérieurs surveillent l’aptitude à conduire des conducteurs de vé-
 
@@ -1570,14 +1572,14 @@ hicules.
 
 conduisent des véhicules militaires durant leurs activités professionnelles, est régie
 par la législation civile sur la circulation routière. Les art. 61 à 63 ne s’appliquent
-pas à eux.97
+pas à eux.98
 
-92
 93
 94
 95
 96
 97
+98
 
 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5653).
@@ -1593,16 +1595,16 @@ Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 
 21
 
 510.710
-Art. 6198
+Art. 6199
 
-Organisation et administration
+Organisation et administration militaires
 
 Temps de repos et temps passé au volant
 
 1 Toute personne qui conduit un véhicule à moteur pendant le service militaire doit à
 
 tout moment de cette activité avoir eu au moins six heures de repos consécutives
-dans les 24 heures qui précèdent.99
+dans les 24 heures qui précèdent.100
 2 Lors d’exercices, le temps de repos peut être réparti sur plusieurs périodes. Dans ce
 
 cas, le temps de repos doit totaliser au moins huit heures. Il peut être réparti en blocs
@@ -1610,7 +1612,7 @@ de quatre heures plus deux fois deux heures, en une fois cinq plus une fois troi
 heures, ou en deux blocs de quatre heures.
 3 Est considéré comme temps de repos:
 
-a.100 le temps durant lequel le conducteur n’exerce aucune activité de service et
+a.101 le temps durant lequel le conducteur n’exerce aucune activité de service et
 durant lequel il a la possibilité de dormir;
 b.
 
@@ -1622,14 +1624,14 @@ repos.
 5 Le temps effectif de conduite ne doit pas dépasser dix heures sur une période de
 
 24 heures.
-Art. 62101
+Art. 62102
 
 Contrôle du temps d’engagement
 
 Toute personne qui conduit un véhicule à moteur pendant le service militaire doit
 tenir un contrôle du temps d’engagement sur les 24 heures précédant la course et le
 porter sur elle.
-Art. 63102
+Art. 63103
 
 Consommation d’alcool et de stupéfiants
 
@@ -1637,18 +1639,18 @@ Consommation d’alcool et de stupéfiants
 
 devra conduire un véhicule à moteur durant un service militaire ou une activité
 militaire hors du service ne doit consommer aucune boisson alcoolisée pendant les
-six heures qui précèdent le début de la course.103
+six heures qui précèdent le début de la course.104
 2 Il
 
 ne doit en aucun cas conduire de véhicule s’il présente une concentration
 d’alcool dans l’air expiré de 0,05 mg/l ou plus ou un taux d’alcool dans le sang de
 
-98
 99
 100
 101
 102
 103
+104
 
 22
 
@@ -1670,7 +1672,7 @@ Circulation militaire. O
 510.710
 
 0,10 pour mille ou plus, ou s’il a une quantité d’alcool dans l’organisme entraînant
-ce taux d’alcool dans le sang.104
+ce taux d’alcool dans le sang.105
 3 Le conducteur est dans tous les cas réputé inapte à la conduite lorsqu’il a consom-
 
 mé des stupéfiants.
@@ -1679,7 +1681,7 @@ mé des stupéfiants.
 tion de médicaments ou d’autres substances susceptibles d’entraver l’aptitude à
 conduire, et informer son supérieur de la diminution de son aptitude à conduire.
 Dans ce cas, le conducteur n’est pas autorisé à prendre le volant.
-Art. 63a105
+Art. 63a106
 
 Procédure
 
@@ -1689,12 +1691,11 @@ consommer de l’alcool conformément aux directives de la législation civile s
 circulation routière.
 2 Si le contrôle de l’alcool dans l’air expiré est effectué au moyen d’un éthylotest
 conformément à l’art. 11 de l’ordonnance du 28 mars 2007 sur le contrôle de la
-circulation routière106, la violation de l’interdiction de consommer de l’alcool est
+circulation routière107, la violation de l’interdiction de consommer de l’alcool est
 considérée comme constatée lorsque le résultat inférieur des deux mesures correspond à une concentration d’alcool dans l’air expiré de 0,05 mg/l ou plus, mais de
 moins de 0,40 mg/l et que le conducteur reconnaît ce résultat par voie de signature.
 
-Art. 63b107
-Art. 63c108
+Art. 63b et 63c108
 
 Section 2
 
@@ -1712,28 +1713,23 @@ présente ordonnance ne prévoie pas de dérogations ou de compléments.
 lorsque des besoins militaires l’exigent et que les mesures nécessaires ont été prises
 pour garantir la sécurité et pour préserver l’intérêt des autres usagers de la route. Ces
 exceptions ne peuvent en aucun cas être appliquées sur les autoroutes et les semiautoroutes.
-104
+
 105
-106
-107
-108
 
 Nouvelle teneur selon le ch. II de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016
 (RO 2015 2585).
-Introduit par le ch. I de l’O du 12 nov. 2008 (RO 2008 5653). Nouvelle teneur selon le
+106 Introduit par le ch. I de l’O du 12 nov. 2008 (RO 2008 5653). Nouvelle teneur selon le
 ch. II de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
-RS 741.013
-Introduit par le ch. I de l’O du 12 nov. 2008 (RO 2008 5653). Abrogé par le ch. II de l’O
-du 1er juil. 2015, avec effet au 1er oct. 2016 (RO 2015 2585).
-Introduit par le ch. I de l’O du 12 nov. 2008 (RO 2008 5653). Abrogé par le ch. II de l’O
-du 1er juil. 2015, avec effet au 1er oct. 2016 (RO 2015 2585).
+107 RS 741.013
+108 Introduits par le ch. I de l’O du 12 nov. 2008 (RO 2008 5653). Abrogés par le ch. II de
+l’O du 1er juil. 2015, avec effet au 1er oct. 2016 (RO 2015 2585).
 
 23
 
 510.710
 Art. 65109
 
-Organisation et administration
+Organisation et administration militaires
 
 Vitesses maximales
 
@@ -1879,7 +1875,7 @@ Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 
 510.710
 Art. 71
 
-Organisation et administration
+Organisation et administration militaires
 
 Signalisation des montures, des bêtes de trait et de somme
 
@@ -2013,7 +2009,7 @@ Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 1e
 
 510.710
 
-Organisation et administration
+Organisation et administration militaires
 
 Chapitre 8 Accidents de la circulation
 Section 1
@@ -2157,20 +2153,20 @@ c.
 4 Lorsqu’un véhicule privé est utilisé pour les besoins du service, le conducteur doit
 
 en outre informer sa propre assurance automobile.
+Art. 84123
 
 122
 
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
+123 Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1801).
 
 29
 
 510.710
-
-Organisation et administration
-
-Art. 84123
 Art. 85
+
+Organisation et administration militaires
 
 Accidents graves; information aux proches
 
@@ -2211,24 +2207,23 @@ Art. 89
 Abrogation du droit en vigueur
 
 L’ordonnance du 17 août 1994 sur la circulation militaire (OCM)127 est abrogée.
-
 Art. 90
 
 Modification du droit en vigueur
 
 Les ordonnances suivantes sont modifiées comme suit.
 …128
-123
+
 124
 125
 
-Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1801).
 Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1801).
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
 126 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5653).
 127 [RO 1994 2211, 1996 158, 1997 2779 ch. II 29, 1998 1796 art. 1 ch. 1]
+128 Les mod. peuvent être consultées au RO 2004 945.
 
 30
 
@@ -2278,7 +2273,6 @@ bâchés munis d’un moteur à allumage par compression et d’un poids total e
 bâchées des types 85 et 87 peuvent être utilisés jusqu’au 31 décembre 2022 comme
 unités de transport EX/II selon l’ADR134.
 
-128
 129
 130
 131
@@ -2286,7 +2280,6 @@ unités de transport EX/II selon l’ADR134.
 133
 134
 
-Les mod. peuvent être consultées au RO 2004 945.
 Abrogés par le ch. I de l’O du 12 nov. 2008, avec effet au 1er janv. 2009 (RO 2008 5653).
 Introduit par le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5653).
@@ -2301,7 +2294,7 @@ RS 0.741.621
 510.710
 Art. 91c135
 
-Organisation et administration
+Organisation et administration militaires
 
 Disposition transitoire relative à la modification du
 16 novembre 2016
@@ -2827,8 +2820,7 @@ C/D/E/G
 
 4
 
-Chargement en
-commun interdit
+Chargement en commun interdit
 1
 2
 
@@ -2896,11 +2888,10 @@ LQ
 
 S
 
-Denrées
-Matériel
-alimentaires,
-produits de luxe
-et fourrages
+Denrées alimen- Matériel
+taires, produits
+de luxe et
+fourrages
 
 ●
 
@@ -2943,8 +2934,7 @@ Chargement en commun autorisé à condition de respecter un intervalle de sécur
 Chargement en commun autorisé. Exception: les marchandises de la classe 3 (liquides inflammables), de la classe 6.1 (matières toxiques), de la
 classe 6.2 (matières infectieuses) et de la classe 9 ne doivent pas être transportées ensemble avec des denrées alimentaires, des produits de luxe
 et des fourrages, même si le danger est considéré comme subsidiaire.
-Chargement en commun autorisé, à condition que ces marchandises soient destinées à une utilisation immédiate par les occupants dudit véhicule et que l’assurage du chargement conformément au ch. 7100 ainsi qu’une aération suffisante de l’intérieur du véhicule soient garantis.
-Exception: les marchandises palettisées ne peuvent pas être transportées ensemble avec des personnes sur la même surface de chargement.
+Chargement en commun autorisé, à condition que ces marchandises soient destinées à une utilisation immédiate par les occupants dudit véhicule et que l’assurage du chargement conformément au ch. 7100 ainsi qu’une aération suffisante de l’intérieur du véhicule soient garantis. Exception: les marchandises palettisées ne peuvent pas être transportées ensemble avec des personnes sur la même surface de chargement.
 Le chargement en commun de marchandises dangereuses emballées en quantités limitées avec tout type de matières et objets explosibles,
 à l’exception de ceux de la division 1.4, est interdit.
 
@@ -3401,8 +3391,7 @@ Baden/Dättwil, route communale «Täfernstrasse» (longueur env. 250 m);
 
 AG
 
-Frick–Oeschgen, route communale «Oeschgerstrasse»
-(longueur env. 600 m);
+Frick–Oeschgen, route communale «Oeschgerstrasse» (longueur env. 600 m);
 
 AG
 
@@ -3447,8 +3436,7 @@ Seedorf, route communale Räbhalen–bifurcation Holteren/Ruchwil (longueur 300 
 
 BL
 
-Itingen, «Sonnenbergweg/Weiermattweg» (tronçon compris entre le
-raccordement T2 et la limite de la commune de Sissach, longueur 750 m);
+Itingen, «Sonnenbergweg/Weiermattweg» (tronçon compris entre le raccordement T2 et la limite de la commune de Sissach, longueur 750 m);
 
 BL
 
@@ -3486,8 +3474,7 @@ de Bay (longueur 1,3 km)1, 2;
 
 GE
 
-Route cantonale 80, Route de Veyrier–hameau de Vessy
-(longueur 1,1 km)1,2;
+Route cantonale 80, Route de Veyrier–hameau de Vessy (longueur 1,1 km)1,2;
 
 GE
 
@@ -3771,16 +3758,12 @@ Nouvelle teneur selon le ch. II al. 2 de l’O du 16 nov. 2016, en vigueur depui
 Organisation et administration militaires
 
 Spécification de la marchandise dangereuse
-
-Calcul de la limite libre
-
-Tunnel
-
-Protection
-des eaux
+NSA
 
 No
 ONU
+
+Calcul de la limite libre
 
 Nom et description
 
@@ -3789,28 +3772,13 @@ classites de
 marchandise
 fication danger isolée (kg)
 
-Multiplicateur
-
-MEN par
-Code de
-coup ou par restriction en
-pièce en kg tunnels
-
-Interdiction
-de circuler à
-proximité
-d’eaux
-protégées
+(4)
 
 (1)
 
 (2)
 
 (3)
-
-(4)
-
-(11)
 
 590-0860
 590-0862
@@ -3863,8 +3831,6 @@ inerte GREN EX TW 91
 0012
 0012
 
-NSA
-
 52
 
 LM 12CM OBUS LANC 68 MVZ 68 CHG 0-6 T AV
@@ -3876,6 +3842,21 @@ CART 5,6MM 90 F (EN BANDE)
 CART LUM 5,6MM 90 F
 CART 5,6MM 90 F ET CART LUM 90 (3:1)
 CART 7,5MM 11 F
+
+Multiplicateur
+
+Tunnel
+MEN par
+Code de
+coup ou par restriction en
+pièce en kg tunnels
+
+Interdiction
+de circuler à
+proximité
+d’eaux
+protégées
+(11)
 
 (5)
 
@@ -4016,6 +3997,9 @@ illimité
 50
 50
 50
+
+Protection
+des eaux
 
 510.710
 
@@ -4529,6 +4513,8 @@ Spécification de la marchandise dangereuse
 
 Calcul de la limite libre
 
+NSA
+
 No
 ONU
 
@@ -4538,8 +4524,6 @@ Classe Code de Etiquet- Limite libre
 classites de
 marchandise
 fication danger isolée (kg)
-
-Multiplicateur
 
 (1)
 
@@ -4702,9 +4686,9 @@ OB 15,5CM PROJE À SUBMUN 90 SFU (L PORT)
 20
 20
 
-NSA
-
 55
+
+Multiplicateur
 
 Tunnel
 
@@ -5049,13 +5033,6 @@ Spécification de la marchandise dangereuse
 
 Calcul de la limite libre
 
-Tunnel
-
-Protection
-des eaux
-
-NSA
-
 No
 ONU
 
@@ -5065,19 +5042,6 @@ Classe Code de Etiquet- Limite libre
 classites de
 marchandise
 fication danger isolée (kg)
-
-Multiplicateur
-
-MEN par
-Code de
-coup ou par restriction en
-pièce en kg tunnels
-
-Interdiction
-de circuler à
-proximité
-d’eaux
-protégées
 
 (1)
 
@@ -5092,14 +5056,6 @@ protégées
 (6)
 
 (7)
-
-(8)
-
-(9)
-
-(10)
-
-(11)
 
 591-3242
 591-3243
@@ -5158,18 +5114,6 @@ inerte EG AV AA LL 63/90 AILERON
 20
 20
 20
-
-50
-50
-50
-
-4.7500
-0.0360
-19.8000
-
-B1000C
-B1000C
-B1000C
 
 1
 1
@@ -5251,6 +5195,48 @@ B1000C
 50
 50
 
+NSA
+
+57
+
+Multiplicateur
+
+Tunnel
+
+Protection
+des eaux
+
+MEN par
+Code de
+coup ou par restriction en
+pièce en kg tunnels
+
+Interdiction
+de circuler à
+proximité
+d’eaux
+protégées
+
+(8)
+
+(9)
+
+(10)
+
+(11)
+
+50
+50
+50
+
+4.7500
+0.0360
+19.8000
+
+B1000C
+B1000C
+B1000C
+
 54.3000
 61.3508
 30.8000
@@ -5283,67 +5269,21 @@ B1000C
 B1000C
 B1000C
 
-57
-
 510.710
 
 Organisation et administration militaires
 
 Spécification de la marchandise dangereuse
-
-Calcul de la limite libre
-
-Tunnel
-
-Protection
-des eaux
-
-NSA
-
 No
 ONU
 
 Nom et description
-
-Classe Code de Etiquet- Limite libre
-classites de
-marchandise
-fication danger isolée (kg)
-
-Multiplicateur
-
-MEN par
-Code de
-coup ou par restriction en
-pièce en kg tunnels
-
-Interdiction
-de circuler à
-proximité
-d’eaux
-protégées
 
 (1)
 
 (2)
 
 (3)
-
-(4)
-
-(5)
-
-(6)
-
-(7)
-
-(8)
-
-(9)
-
-(10)
-
-(11)
 
 591-4056
 591-4091
@@ -5386,6 +5326,49 @@ inerte INERT CIMENT EXPANSIF (BRISTAR, AUTRE)
 0463 ASSORT KMB 95
 0059 CHG KMB 33MM 95
 0059 CHG KMB 67MM 95
+
+NSA
+
+58
+
+Calcul de la limite libre
+Classe Code de Etiquet- Limite libre
+classites de
+marchandise
+fication danger isolée (kg)
+
+Multiplicateur
+
+Tunnel
+
+Protection
+des eaux
+
+MEN par
+Code de
+coup ou par restriction en
+pièce en kg tunnels
+
+Interdiction
+de circuler à
+proximité
+d’eaux
+protégées
+(11)
+
+(4)
+
+(5)
+
+(6)
+
+(7)
+
+(8)
+
+(9)
+
+(10)
 
 1
 1
@@ -5534,23 +5517,17 @@ B1000C
 B1000C
 B1000C
 
-58
-
 510.710
 
 Circulation militaire. O
 
 Spécification de la marchandise dangereuse
-
-Calcul de la limite libre
-
-Tunnel
-
-Protection
-des eaux
+NSA
 
 No
 ONU
+
+Calcul de la limite libre
 
 Nom et description
 
@@ -5561,6 +5538,7 @@ fication danger isolée (kg)
 
 Multiplicateur
 
+Tunnel
 MEN par
 Code de
 coup ou par restriction en
@@ -5571,6 +5549,7 @@ de circuler à
 proximité
 d’eaux
 protégées
+(11)
 
 (1)
 
@@ -5589,8 +5568,6 @@ protégées
 (8)
 
 (9)
-
-(11)
 
 591-4203
 591-4204
@@ -5780,8 +5757,6 @@ E
 0.0002
 E
 
-NSA
-
 59
 
 50
@@ -5800,6 +5775,9 @@ NSA
 3
 3
 
+Protection
+des eaux
+
 (10)
 
 510.710
@@ -5807,9 +5785,6 @@ NSA
 Organisation et administration militaires
 
 Spécification de la marchandise dangereuse
-
-Calcul de la limite libre
-
 NSA
 
 No
@@ -5817,24 +5792,11 @@ ONU
 
 Nom et description
 
-Classe Code de Etiquet- Limite libre
-classites de
-marchandise
-fication danger isolée (kg)
-
 (1)
 
 (2)
 
 (3)
-
-(4)
-
-(5)
-
-(6)
-
-(7)
 
 591-4450
 591-4453
@@ -5877,6 +5839,43 @@ inerte CONDUIT AL, 750M
 0257 TUYAU ALLU 30M DOUBLE + LEVIER SEC 15
 0500 TUYAU ALLU 100M + ALLUM PERC 15
 0048 ÉLÉ RÉACT PROT CAN FORT 15,5CM 93 BISON
+
+60
+
+Calcul de la limite libre
+Classe Code de Etiquet- Limite libre
+classites de
+marchandise
+fication danger isolée (kg)
+
+Multiplicateur
+
+Tunnel
+MEN par
+Code de
+coup ou par restriction en
+pièce en kg tunnels
+
+Interdiction
+de circuler à
+proximité
+d’eaux
+protégées
+(11)
+
+(4)
+
+(5)
+
+(6)
+
+(7)
+
+(8)
+
+(9)
+
+(10)
 
 1
 1
@@ -5938,58 +5937,6 @@ illimité
 333
 333
 
-1
-1
-1
-1
-1
-
-1.4S
-1.4B
-1.4B
-1.4S
-1.1D
-
-1.4
-1.4
-1.4
-1.4
-1
-
-illimité
-333
-333
-illimité
-20
-
-60
-
-Multiplicateur
-
-Tunnel
-
-Protection
-des eaux
-
-MEN par
-Code de
-coup ou par restriction en
-pièce en kg tunnels
-
-Interdiction
-de circuler à
-proximité
-d’eaux
-protégées
-
-(8)
-
-(9)
-
-(10)
-
-(11)
-
 3
 3
 3
@@ -6026,6 +5973,30 @@ E
 E
 E
 
+1
+1
+1
+1
+1
+
+1.4S
+1.4B
+1.4B
+1.4S
+1.1D
+
+1.4
+1.4
+1.4
+1.4
+1
+
+illimité
+333
+333
+illimité
+20
+
 0.0020
 0.0020
 0.0020
@@ -6048,6 +6019,9 @@ B1000C
 3
 3
 50
+
+Protection
+des eaux
 
 510.710
 
@@ -6292,15 +6266,11 @@ des eaux
 Organisation et administration militaires
 
 Spécification de la marchandise dangereuse
-NSA
-
-No
-ONU
 
 Calcul de la limite libre
 
-Protection
-des eaux
+No
+ONU
 
 Nom et description
 
@@ -6310,69 +6280,6 @@ marchandise
 fication danger isolée (kg)
 
 Multiplicateur
-
-MEN par
-Code de
-coup ou par restriction en
-pièce en kg tunnels
-
-Interdiction
-de circuler à
-proximité
-d’eaux
-protégées
-
-(8)
-
-(9)
-
-(10)
-
-(11)
-
-3
-
-0.0009
-0.0009
-0.0009
-0.0002
-0.0002
-0.0002
-0.0002
-0.0002
-0.0002
-0.0001
-0.0001
-0.0001
-0.0001
-0.0001
-0.0005
-0.0001
-0.0001
-0.0001
-0.0001
-0.0157
-
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
 
 (1)
 
@@ -6535,9 +6442,77 @@ illimité
 illimité
 333
 
+NSA
+
 62
 
 Tunnel
+
+Protection
+des eaux
+
+MEN par
+Code de
+coup ou par restriction en
+pièce en kg tunnels
+
+Interdiction
+de circuler à
+proximité
+d’eaux
+protégées
+
+(8)
+
+(9)
+
+(10)
+
+(11)
+
+3
+
+0.0009
+0.0009
+0.0009
+0.0002
+0.0002
+0.0002
+0.0002
+0.0002
+0.0002
+0.0001
+0.0001
+0.0001
+0.0001
+0.0001
+0.0005
+0.0001
+0.0001
+0.0001
+0.0001
+0.0157
+
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
 
 510.710
 
@@ -6570,6 +6545,8 @@ fication danger isolée (kg)
 (5)
 
 (6)
+
+(7)
 
 592-5144
 592-5155
@@ -6697,14 +6674,35 @@ LM 12CM OBUS EX EXP 93 MVZ CHG 0-7
 1
 1
 
+333
+333
+illimité
+illimité
+333
+333
+333
+20
+20
+20
+20
+333
+illimité
+333
+333
+20
+20
+20
+20
+20
+
 63
+
+Multiplicateur
 
 Tunnel
 
 Protection
 des eaux
-
-Multiplicateur
 
 MEN par
 Code de
@@ -6717,8 +6715,6 @@ proximité
 d’eaux
 protégées
 
-(7)
-
 (8)
 
 (9)
@@ -6726,27 +6722,6 @@ protégées
 (10)
 
 (11)
-
-333
-333
-illimité
-illimité
-333
-333
-333
-20
-20
-20
-20
-333
-illimité
-333
-333
-20
-20
-20
-20
-20
 
 3
 3
@@ -7080,36 +7055,16 @@ des eaux
 Circulation militaire. O
 
 Spécification de la marchandise dangereuse
-
-Calcul de la limite libre
-
-NSA
-
 No
 ONU
 
 Nom et description
-
-Classe Code de Etiquet- Limite libre
-classites de
-marchandise
-fication danger isolée (kg)
-
-Multiplicateur
 
 (1)
 
 (2)
 
 (3)
-
-(4)
-
-(5)
-
-(6)
-
-(7)
 
 593-6405
 593-6406
@@ -7153,93 +7108,19 @@ inerte APPAREIL MISE À FEU ÉL 10
 0191 FLAM SIG ROUGE NUIT (MAIN)
 0191 FLAM SIG JOUR/NUIT (MAIN)
 
-1
-1
-1
-1
-
-1.3G
-1.4S
-1.4S
-1.4S
-
-1
-1.4
-1.4
-1.4
-
-20
-illimité
-illimité
-illimité
-
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-
-1.4G
-1.4S
-1.3G
-1.4G
-1.4G
-1.4G
-1.4G
-1.3G
-1.4G
-1.4G
-1.4G
-1.3G
-1.4G
-1.4G
-
-1.4
-1.4
-1
-1.4
-1.4
-1.4
-1.4
-1
-1.4
-1.4
-1.4
-1
-1.4
-1.4
-
-333
-illimité
-20
-333
-333
-333
-333
-20
-333
-333
-333
-20
-333
-333
+NSA
 
 65
 
+Calcul de la limite libre
+Classe Code de Etiquet- Limite libre
+classites de
+marchandise
+fication danger isolée (kg)
+
+Multiplicateur
+
 Tunnel
-
-Protection
-des eaux
-
 MEN par
 Code de
 coup ou par restriction en
@@ -7250,12 +7131,39 @@ de circuler à
 proximité
 d’eaux
 protégées
+(11)
+
+(4)
+
+(5)
+
+(6)
+
+(7)
 
 (8)
 
 (9)
 
-(11)
+1
+1
+1
+1
+
+1.3G
+1.4S
+1.4S
+1.4S
+
+1
+1.4
+1.4
+1.4
+
+20
+illimité
+illimité
+illimité
 
 50
 
@@ -7266,6 +7174,66 @@ E
 0.0004
 E
 0.0051/m E
+
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+
+1.4G
+1.4S
+1.3G
+1.4G
+1.4G
+1.4G
+1.4G
+1.3G
+1.4G
+1.4G
+1.4G
+1.3G
+1.4G
+1.4G
+
+1.4
+1.4
+1
+1.4
+1.4
+1.4
+1.4
+1
+1.4
+1.4
+1.4
+1
+1.4
+1.4
+
+333
+illimité
+20
+333
+333
+333
+333
+20
+333
+333
+333
+20
+333
+333
 
 3
 
@@ -7297,6 +7265,9 @@ E
 3
 3
 
+Protection
+des eaux
+
 (10)
 
 E
@@ -7319,58 +7290,14 @@ E
 Organisation et administration militaires
 
 Spécification de la marchandise dangereuse
-
-Calcul de la limite libre
-
-Tunnel
-
-Protection
-des eaux
-
 No
 ONU
 
 Nom et description
 
-Classe Code de Etiquet- Limite libre
-classites de
-marchandise
-fication danger isolée (kg)
-
-Multiplicateur
-
-MEN par
-Code de
-coup ou par restriction en
-pièce en kg tunnels
-
-Interdiction
-de circuler à
-proximité
-d’eaux
-protégées
-
 (1)
 
 (2)
-
-(3)
-
-(4)
-
-(5)
-
-(6)
-
-(7)
-
-(8)
-
-(9)
-
-(10)
-
-(11)
 
 593-6559
 593-6610
@@ -7413,6 +7340,30 @@ protégées
 0367
 0367
 0367
+
+NSA
+
+66
+
+Calcul de la limite libre
+Classe Code de Etiquet- Limite libre
+classites de
+marchandise
+fication danger isolée (kg)
+
+Multiplicateur
+
+(3)
+
+(4)
+
+(5)
+
+(6)
+
+(7)
+
+(8)
 
 AUTOMATISCHE AUSLOESUNG FLU-8B/P, 0,11KG
 F/A18 D SMDC (DODIC MH 03)
@@ -7519,6 +7470,28 @@ illimité
 illimité
 illimité
 
+Tunnel
+
+Protection
+des eaux
+
+MEN par
+Code de
+coup ou par restriction en
+pièce en kg tunnels
+
+Interdiction
+de circuler à
+proximité
+d’eaux
+protégées
+
+(9)
+
+(10)
+
+(11)
+
 0.0002
 0.0002
 0.0010
@@ -7561,10 +7534,6 @@ E
 E
 E
 
-NSA
-
-66
-
 510.710
 
 Circulation militaire. O
@@ -7572,11 +7541,6 @@ Circulation militaire. O
 Spécification de la marchandise dangereuse
 
 Calcul de la limite libre
-
-Tunnel
-
-Protection
-des eaux
 
 NSA
 
@@ -7591,17 +7555,6 @@ marchandise
 fication danger isolée (kg)
 
 Multiplicateur
-
-MEN par
-Code de
-coup ou par restriction en
-pièce en kg tunnels
-
-Interdiction
-de circuler à
-proximité
-d’eaux
-protégées
 
 (1)
 
@@ -7618,12 +7571,6 @@ protégées
 (7)
 
 (8)
-
-(9)
-
-(10)
-
-(11)
 
 593-6629
 593-6630
@@ -7772,6 +7719,30 @@ illimité
 illimité
 illimité
 
+67
+
+Tunnel
+
+Protection
+des eaux
+
+MEN par
+Code de
+coup ou par restriction en
+pièce en kg tunnels
+
+Interdiction
+de circuler à
+proximité
+d’eaux
+protégées
+
+(9)
+
+(10)
+
+(11)
+
 0.0002
 0.0004
 0.0002
@@ -7814,8 +7785,6 @@ E
 E
 E
 
-67
-
 510.710
 
 Organisation et administration militaires
@@ -7823,11 +7792,6 @@ Organisation et administration militaires
 Spécification de la marchandise dangereuse
 
 Calcul de la limite libre
-
-Tunnel
-
-Protection
-des eaux
 
 NSA
 
@@ -7842,17 +7806,6 @@ marchandise
 fication danger isolée (kg)
 
 Multiplicateur
-
-MEN par
-Code de
-coup ou par restriction en
-pièce en kg tunnels
-
-Interdiction
-de circuler à
-proximité
-d’eaux
-protégées
 
 (1)
 
@@ -7869,12 +7822,6 @@ protégées
 (7)
 
 (8)
-
-(9)
-
-(10)
-
-(11)
 
 593-6649
 593-6650
@@ -8023,6 +7970,30 @@ illimité
 illimité
 illimité
 
+68
+
+Tunnel
+
+Protection
+des eaux
+
+MEN par
+Code de
+coup ou par restriction en
+pièce en kg tunnels
+
+Interdiction
+de circuler à
+proximité
+d’eaux
+protégées
+
+(9)
+
+(10)
+
+(11)
+
 0.0004
 0.0004
 0.0003
@@ -8065,8 +8036,6 @@ E
 E
 E
 
-68
-
 510.710
 
 Circulation militaire. O
@@ -8074,11 +8043,6 @@ Circulation militaire. O
 Spécification de la marchandise dangereuse
 
 Calcul de la limite libre
-
-Tunnel
-
-Protection
-des eaux
 
 NSA
 
@@ -8094,17 +8058,6 @@ fication danger isolée (kg)
 
 Multiplicateur
 
-MEN par
-Code de
-coup ou par restriction en
-pièce en kg tunnels
-
-Interdiction
-de circuler à
-proximité
-d’eaux
-protégées
-
 (1)
 
 (2)
@@ -8118,14 +8071,6 @@ protégées
 (6)
 
 (7)
-
-(8)
-
-(9)
-
-(10)
-
-(11)
 
 593-6670
 593-6671
@@ -8205,38 +8150,6 @@ illimité
 333
 333
 
-3
-3
-3
-3
-3
-
-0.0006
-0.0003
-0.0002
-0.0006
-0.0005
-0.0002
-0.0002
-0.0065
-0.0050
-0.0100
-0.0080
-0.1300
-
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-
 593-6721
 
 0301 BG LACRYMOGÈNE, 1 G CS
@@ -8246,12 +8159,6 @@ E
 1.4G
 
 333
-
-3
-
-0.0045
-
-E
 
 593-6725
 593-6726
@@ -8291,6 +8198,74 @@ E
 1.4
 +8
 
+69
+
+illimité
+illimité
+333
+
+Tunnel
+
+Protection
+des eaux
+
+MEN par
+Code de
+coup ou par restriction en
+pièce en kg tunnels
+
+Interdiction
+de circuler à
+proximité
+d’eaux
+protégées
+
+(8)
+
+(9)
+
+(10)
+
+(11)
+
+3
+3
+3
+3
+3
+
+0.0006
+0.0003
+0.0002
+0.0006
+0.0005
+0.0002
+0.0002
+0.0065
+0.0050
+0.0100
+0.0080
+0.1300
+
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+
+3
+
+0.0045
+
+E
+
 3
 
 0.0019
@@ -8300,12 +8275,6 @@ E
 E
 E
 E
-
-69
-
-illimité
-illimité
-333
 
 510.710
 
@@ -8580,9 +8549,6 @@ ONU
 
 Calcul de la limite libre
 
-Protection
-des eaux
-
 Nom et description
 
 Classe Code de Etiquet- Limite libre
@@ -8592,81 +8558,7 @@ fication danger isolée (kg)
 
 Multiplicateur
 
-MEN par
-Code de
-coup ou par restriction en
-pièce en kg tunnels
-
-Interdiction
-de circuler à
-proximité
-d’eaux
-protégées
-
 (8)
-
-(9)
-
-(10)
-
-(11)
-
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-3
-
-0.0004
-0.4536
-0.0004
-0.0004
-0.0004
-0.0004
-0.0034
-0.0062
-0.0077
-0.0395
-0.0081
-0.0248
-0.0728
-0.0001
-0.0022
-0.0415
-0.0068
-0.0004
-
-E
-C5000D
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-
-50
-
-3.0969
-
-C5000D
 
 (1)
 
@@ -8832,8 +8724,83 @@ illimité
 71
 
 Tunnel
+MEN par
+Code de
+coup ou par restriction en
+pièce en kg tunnels
+
+Interdiction
+de circuler à
+proximité
+d’eaux
+protégées
+(11)
+
+(9)
+
+(10)
+
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+
+0.0004
+0.4536
+0.0004
+0.0004
+0.0004
+0.0004
+0.0034
+0.0062
+0.0077
+0.0395
+0.0081
+0.0248
+0.0728
+0.0001
+0.0022
+0.0415
+0.0068
+0.0004
+
+E
+C5000D
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
 
 50
+
+3.0969
+
+C5000D
+
+50
+
+Protection
+des eaux
 
 510.710
 
@@ -8854,6 +8821,8 @@ Classe Code de Etiquet- Limite libre
 classites de
 marchandise
 fication danger isolée (kg)
+
+Multiplicateur
 
 (1)
 
@@ -9017,8 +8986,6 @@ illimité
 illimité
 
 72
-
-Multiplicateur
 
 Tunnel
 
@@ -9348,10 +9315,9 @@ classites de
 marchandise
 fication danger isolée (kg)
 
-Tunnel
-
 Multiplicateur
 
+Tunnel
 MEN par
 Code de
 coup ou par restriction en
@@ -9582,9 +9548,6 @@ E
 
 74
 
-Protection
-des eaux
-
 3
 3
 3
@@ -9598,6 +9561,9 @@ des eaux
 3
 3
 3
+
+Protection
+des eaux
 
 510.710
 
@@ -9894,6 +9860,8 @@ fication danger isolée (kg)
 
 (6)
 
+(7)
+
 594-7350
 594-7360
 594-7425
@@ -9944,6 +9912,9 @@ inerte PÉT DIVERSION EX
 
 1.4
 1
+
+333
+20
 
 1
 1
@@ -10015,12 +9986,12 @@ illimité
 
 76
 
+Multiplicateur
+
 Tunnel
 
 Protection
 des eaux
-
-Multiplicateur
 
 MEN par
 Code de
@@ -10033,8 +10004,6 @@ proximité
 d’eaux
 protégées
 
-(7)
-
 (8)
 
 (9)
@@ -10042,9 +10011,6 @@ protégées
 (10)
 
 (11)
-
-333
-20
 
 3
 50
@@ -10103,6 +10069,10 @@ C5000D
 Circulation militaire. O
 
 Spécification de la marchandise dangereuse
+No
+ONU
+
+NSA
 
 Calcul de la limite libre
 
@@ -10110,11 +10080,6 @@ Tunnel
 
 Protection
 des eaux
-
-NSA
-
-No
-ONU
 
 Nom et description
 
@@ -10136,6 +10101,12 @@ proximité
 d’eaux
 protégées
 
+(8)
+
+(9)
+
+(11)
+
 (1)
 
 (2)
@@ -10145,12 +10116,6 @@ protégées
 (4)
 
 (5)
-
-(8)
-
-(9)
-
-(11)
 
 594-7857
 594-7858
@@ -11063,6 +11028,9 @@ E
 Circulation militaire. O
 
 Spécification de la marchandise dangereuse
+Groupe No
+d’em- ONU
+ballage
 
 Calcul de la limite libre
 
@@ -11070,10 +11038,6 @@ Tunnel
 
 Protection
 des eaux
-
-Groupe No
-d’em- ONU
-ballage
 
 Nom et description
 
@@ -11098,6 +11062,13 @@ proximité
 d’eaux
 protégées
 
+(10)
+
+(11)
+
+0 litre
+0 litre
+
 (1)
 
 (2)
@@ -11113,10 +11084,6 @@ protégées
 (7)
 
 (8)
-
-(10)
-
-(11)
 
 II
 III
@@ -11210,10 +11177,6 @@ illimité
 50
 3
 1
-
-0 litre
-0 litre
-
 1
 50
 
@@ -11867,28 +11830,19 @@ COLIS EXCEPTÉ
 COLIS EXCEPTÉ
 2920 LIQUIDE CORROSIF, INFLAMMABLE, N.S.A.
 
-III
-III
-
-II
-
-II
-
-84
-
-7
-
-illimité
-
 8
 
 CF1
+
+III
 
 2923 SOLIDE CORROSIF, TOXIQUE, N.S.A.
 
 8
 
 CT2
+
+III
 
 2924 LIQUIDE INFLAMMABLE, CORROSIF, N.S.A.
 
@@ -11902,6 +11856,15 @@ FC
 
 M5
 
+II
+
+II
+
+84
+
+7
+
+illimité
 8
 +3
 8
@@ -12004,9 +11967,8 @@ cation danger isolée
 
 (8)
 
-3072 ENGINS DE SAUVETAGE NON AUTOGONFLABLES
-9
-contenant des marchandises dangereuses comme équipement
+3072 ENGINS DE SAUVETAGE NON AUTOGONFLABLES conte9
+nant des marchandises dangereuses comme équipement
 3077 MATIÈRE DANGEREUSE DU POINT DE VUE DE
 9
 L’ENVIRONNEMENT, SOLIDE, N.S.A.
@@ -12014,10 +11976,9 @@ L’ENVIRONNEMENT, SOLIDE, N.S.A.
 9
 L’ENVIRONNEMENT, LIQUIDE, N.S.A.
 9
-3090 PILES AU LITHIUM MÉTAL (y compris les piles à alliage de
-lithium)
-3091 PILES AU LITHIUM MÉTAL CONTENUES DANS UN
+3090 PILES AU LITHIUM MÉTAL (y compris les piles à alliage de lithium)
 9
+3091 PILES AU LITHIUM MÉTAL CONTENUES DANS UN
 ÉQUIPEMENT ou PILES AU LITHIUM MÉTAL EMBALLÉES
 AVEC UN ÉQUIPEMENT (y compris les piles à alliage de lithium)
 3109 PEROXYDE ORGANIQUE DE TYPE F, LIQUIDE
