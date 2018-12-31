@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "40"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2017-09-01"
-source: "https://www.lexfind.ch/tolv/54095/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/184662/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10164"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 40
 Gesetz
 über die Verwaltungsrechtspflege
 (VRG)
-vom 3. Juli 1972 (Stand 1. September 2017)
+vom 3. Juli 1972 (Stand 1. Januar 2019)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 15. März 1971 1, *
@@ -105,7 +105,7 @@ die Instanzen privatrechtlicher Organisationen, soweit sie in Erfüllung öffent
 kantonalen Behörde anfechten lassen;
 e. * das Kantonsgericht;
 f.
-die Schätzungskommission gemäss Enteignungsgesetz 3 und die andern verwaltungsgerichtlichen Instanzen des Kantons und der Gemeinden.
+die Schätzungskommission gemäss Enteignungsgesetz3 und die andern verwaltungsgerichtlichen Instanzen des Kantons und der Gemeinden.
 g. * die übrigen Gerichte und weitere Behörden und Instanzen, soweit andere kantonale Erlasse die Vorschriften dieses Gesetzes als anwendbar erklären.
 2
 ... *
@@ -164,7 +164,7 @@ Ausfertigung und Rechtsmittelbelehrung (§§ 110 und 111);
 e.
 Eröffnung (§§ 112 und 114).
 4
-In Verfahren nach dem Steuergesetz 4 ist dieses Gesetz anwendbar, soweit das Steuergesetz dies vorsieht.
+In Verfahren nach dem Steuergesetz4 ist dieses Gesetz anwendbar, soweit das Steuergesetz dies vorsieht.
 1
 
 5
@@ -301,16 +301,15 @@ Schwiegereltern, Eltern eingetragener Partner, Schwiegersöhne oder
 Schwiegertöchter;
 3.
 Geschwister;
-g.
-wenn er aus einem andern sachlich vertretbaren Grund als befangen erscheint.
 1
 
 6
 
 Nr. 40
 
+g.
+wenn er aus einem andern sachlich vertretbaren Grund als befangen erscheint.
 2
-
 Der auf einer Ehe oder einer eingetragenen Partnerschaft beruhende Ausstandsgrund
 bleibt auch nach deren Auflösung weiter bestehen. *
 3
@@ -491,7 +490,6 @@ bis diese eintrifft, den Eingaben des Parteivertreters keine Folge zu geben.
 Wenn der Parteivertreter innert angesetzter Frist keine Vollmachtsurkunde einreicht,
 tritt die Behörde auf seine Eingaben nicht ein. Wird dadurch das Verfahren erledigt, so
 kann sie ihm die Kosten auferlegen.
-
 6
 
 SRL Nr. 280. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -1264,7 +1262,7 @@ Nr. 40
 
 b. Amts- und Berufsgeheimnis
 Behördenmitglieder, Beamte, Geistliche, Anwälte, Urkundspersonen, nach Obligationenrecht zur Verschwiegenheit verpflichtete Revisoren, Ärzte, Zahnärzte, Apotheker,
-Hebammen und ihre Hilfspersonen sind als Zeugen von der Aussagepflicht befreit, soweit sie nach dem Personalgesetz 11, nach den Artikeln 320 und 321 des Schweizerischen
+Hebammen und ihre Hilfspersonen sind als Zeugen von der Aussagepflicht befreit, soweit sie nach dem Personalgesetz11, nach den Artikeln 320 und 321 des Schweizerischen
 Strafgesetzbuches oder nach andern Gesetzen durch ihr Amts- oder Berufsgeheimnis gebunden sind.
 1
 
@@ -1859,7 +1857,8 @@ Einspracheinstanz den allfälligen Gegenparteien Gelegenheit zur Vernehmlassung.
 § 122
 
 6. Einspracheentscheid
-Die Einspracheinstanz ist an die Anträge der Parteien nicht gebunden. Sie kann den angefochtenen Entscheid zugunsten oder zuungunsten einer Partei ändern.
+Die Einspracheinstanz ist an die Anträge der Parteien nicht gebunden. Sie kann den
+angefochtenen Entscheid zugunsten oder zuungunsten einer Partei ändern.
 1
 
 2.7 Erläuterung und Ergänzung
@@ -1978,14 +1977,14 @@ Zur Einreichung eines Rechtsmittels ist befugt, wer:
 a.
 vor der Vorinstanz am Verfahren teilgenommen hat oder keine Möglichkeit zur
 Teilnahme erhalten hat;
-b.
-durch den angefochtenen Entscheid oder Erlass besonders berührt ist und
 1
 
 32
 
 Nr. 40
 
+b.
+durch den angefochtenen Entscheid oder Erlass besonders berührt ist und
 c.
 ein schutzwürdiges Interesse an dessen Aufhebung oder Änderung hat.
 2
@@ -2171,15 +2170,15 @@ a.
 wenn der Entscheid nach besonderer Vorschrift endgültig ist;
 b.
 wenn gegen den Entscheid die Einsprache zulässig ist;
-c.
-wenn gemäss § 148 Unterabsatz a die Verwaltungsgerichtsbeschwerde zulässig ist
-oder sich der Entscheid nach besonderer Vorschrift beim Kantonsgericht oder bei
-einer Bundesbehörde anfechten lässt.
 1
 
 Nr. 40
+c.
 
 35
+wenn gemäss § 148 Unterabsatz a die Verwaltungsgerichtsbeschwerde zulässig ist
+oder sich der Entscheid nach besonderer Vorschrift beim Kantonsgericht oder bei
+einer Bundesbehörde anfechten lässt.
 
 § 144
 
@@ -2227,16 +2226,19 @@ a. * Entscheide, die mit Beschwerde in öffentlich-rechtlichen Angelegenheiten a
 Bundesgericht weitergezogen werden können und Bundesrecht anwenden;
 b.
 Entscheide des Regierungsrates, soweit die Rechtsordnung die Verwaltungsgerichtsbeschwerde nicht ausschliesst;
-c.
-Entscheide der Departemente, soweit nicht die Verwaltungsbeschwerde an den
-Regierungsrat zulässig ist oder soweit nicht die Rechtsordnung die Verwaltungsgerichtsbeschwerde ausschliesst;
-d.
-Entscheide anderer Behörden in den von der Rechtsordnung vorgesehenen Fällen.
 1
 
 36
 
 Nr. 40
+
+c.
+
+Entscheide der Departemente, soweit nicht die Verwaltungsbeschwerde an den
+Regierungsrat zulässig ist oder soweit nicht die Rechtsordnung die Verwaltungsgerichtsbeschwerde ausschliesst;
+Entscheide anderer Behörden in den von der Rechtsordnung vorgesehenen Fällen.
+
+d.
 
 § 149 *
 
@@ -2291,7 +2293,10 @@ Die Parteien können die im vorinstanzlichen Verfahren zur Sache gestellten Antr
 nicht ausdehnen oder inhaltlich ändern.
 1
 
+Nr. 40
 2
+
+37
 
 Sie können neue Tatsachen und Beweismittel unterbreiten. *
 
@@ -2300,10 +2305,6 @@ Sie können neue Tatsachen und Beweismittel unterbreiten. *
 
 4. Bindung an Parteianträge
 Über die zur Sache gestellten Parteianträge darf das Kantonsgericht nicht hinausgehen.
-
-Nr. 40
-
-37
 
 3.3.3 Unbeschränkte Überprüfung
 § 156
@@ -2358,7 +2359,11 @@ Rechtsmittelinstanz vorschreibt.
 Die Rechtsmittel werden, unter Vorbehalt abweichender und ergänzender Vorschriften
 des Bundesrechts, nach diesem Gesetz wie Verwaltungsgerichtsbeschwerden erledigt.
 Das Kantonsgericht prüft auch die Handhabung des Ermessens.
+
+38
 3
+
+Nr. 40
 
 ... *
 
@@ -2367,10 +2372,6 @@ Das Kantonsgericht prüft auch die Handhabung des Ermessens.
 6. Einzige Rechtsmittelinstanz
 Das Kantonsgericht prüft auch das Ermessen, wenn es einzige kantonale Rechtsmittelinstanz ist.
 1
-
-38
-
-Nr. 40
 
 3.4 Verwaltungsgerichtliche Klage
 § 162
@@ -2385,7 +2386,7 @@ c.
 aus Konzessionen zwischen einem Gemeinwesen und dem Konzessionär oder
 zwischen Konzessionären unter sich;
 d. * wegen vermögensrechtlicher Ansprüche aus öffentlich-rechtlichen Dienstverhältnissen der Behördenmitglieder, Ersatzmänner und Angestellten im Sinn von § 2
-Unterabsatz a des Personalgesetzes 12;
+Unterabsatz a des Personalgesetzes12;
 e.
 für welche andere Erlasse die verwaltungsgerichtliche Klage zulassen.
 2
@@ -2418,6 +2419,16 @@ Mit der Einreichung der Klage beim Kantonsgericht wird die Sache rechtshängig.
 Die Klageschrift soll enthalten:
 a.
 die Bezeichnung der Parteien und ihrer Vertreter;
+1
+
+12
+
+SRL Nr. 51
+
+Nr. 40
+
+39
+
 b.
 die Klageanträge;
 c.
@@ -2432,18 +2443,9 @@ das Datum und die Unterschrift des Verfassers.
 Der Klageschrift hat der Kläger, soweit in seinem Besitz, folgende Urkunden beizulegen:
 a.
 Beweisurkunden (§ 62);
-1
-
-12
-
-SRL Nr. 51
-
-Nr. 40
 b.
-c.
-
-39
 Kopie der Anzeige des Klägers an den Beklagten (§ 164);
+c.
 allfällige Stellungnahme des Beklagten (§ 164).
 
 § 167
@@ -2497,6 +2499,10 @@ Der Instruktionsrichter kann den Parteien einen schriftlichen Vergleichsvorschla
 Das Kantonsgericht ordnet auf Antrag einer Partei oder von Amtes wegen eine Schlussverhandlung an, wenn eine solche zweckmässig erscheint.
 1
 
+40
+
+Nr. 40
+
 2
 
 An der Schlussverhandlung hat jede Partei Anrecht auf einen Vortrag. Das Kantonsgericht kann den Parteien einen zweiten gestatten.
@@ -2507,10 +2513,6 @@ An der Schlussverhandlung hat jede Partei Anrecht auf einen Vortrag. Das Kantons
 Das Kantonsgericht würdigt die Anträge der Parteien in tatsächlicher und rechtlicher
 Hinsicht frei.
 1
-
-40
-
-Nr. 40
 
 2
 
@@ -2559,6 +2561,10 @@ Der Gesuchsteller hat glaubhaft zu machen, dass er trotz zumutbarer Sorgfalt nic
 der Lage war, die neuen Tatsachen oder Beweismittel im früheren Verfahren oder durch
 ein Rechtsmittel geltend zu machen, oder dass er dies aus entschuldbaren Gründen unterlassen hat.
 
+Nr. 40
+
+41
+
 § 176
 
 2. Revisionsgesuch
@@ -2568,10 +2574,6 @@ Zur Einreichung eines Revisionsgesuches sind die Parteien und die Vorinstanz ber
 2
 
 Im Revisionsgesuch sind namentlich der Revisionsgrund und die rechtzeitige Einreichung darzutun und die Anträge für den Fall eines neuen Sachentscheides zu stellen.
-
-Nr. 40
-
-41
 
 § 177
 
@@ -2624,7 +2626,13 @@ c.
 ungebührliche Behandlung in einem Anstaltsverhältnis;
 d.
 ungebührliche Behandlung bei Massnahmen der Polizei.
+
+42
+
+Nr. 40
+
 3
+
 Vorbehalten bleiben ergänzende Vorschriften über das Beschwerderecht in Anstaltsverhältnissen.
 
 § 181
@@ -2632,10 +2640,6 @@ Vorbehalten bleiben ergänzende Vorschriften über das Beschwerderecht in Anstal
 2. Unzulässigkeit
 Gegen Entscheide, die sich durch ein Rechtsmittel anfechten lassen, ist die Aufsichtsbeschwerde unzulässig.
 1
-
-42
-
-Nr. 40
 
 2
 
@@ -2687,6 +2691,10 @@ Die Beschwerdeinstanz erledigt die Aufsichtsbeschwerde in einem raschen Verfahre
 durch Entscheid.
 1
 
+Nr. 40
+
+43
+
 2
 
 Wenn sich die Aufsichtsbeschwerde nicht sofort als unzulässig oder unbegründet erweist, holt die Beschwerdeinstanz die Vernehmlassung des Beschwerdebeklagten ein
@@ -2695,11 +2703,6 @@ und klärt den Sachverhalt ab.
 
 Die Beschwerdeinstanz trifft die erforderlichen Massnahmen. Sie kann angefochtene
 Amtshandlungen ändern oder aufheben.
-
-Nr. 40
-
-43
-
 4
 
 Wird mutwillig eine unzulässige oder offensichtlich unbegründete Aufsichtsbeschwerde erhoben, können der beschwerdeführenden Person die Kosten des Verfahrens auferlegt werden. *
@@ -2751,16 +2754,16 @@ Erlasses zu ihrem Geschäftsbereich gehört oder schutzwürdige Interessen ihres
 Gemeinwesens beeinträchtigen könnte.
 1
 
+44
+
+Nr. 40
+
 § 190
 
 3. Frist
 Der Prüfungsantrag kann innert 30 Tagen seit Veröffentlichung des Erlasses gestellt
 werden.
 1
-
-44
-
-Nr. 40
 
 § 191
 
@@ -2807,6 +2810,10 @@ Verwaltungsbehörden.
 
 Das Kantonsgericht regelt durch Verordnung die Verfahrenskosten für gerichtliche Verfahren in Anwendung dieses Gesetzes. *
 
+Nr. 40
+
+45
+
 § 195
 
 3. Kostenvorschüsse
@@ -2818,10 +2825,6 @@ Die Behörde kann von der Partei, die ein Verfahren einleitet und kostenpflichti
 Wenn die Partei den Vorschuss trotz Androhung der Folgen innert eingeräumter Frist
 nicht leistet und das Verfahren nicht von Amtes wegen durchzuführen ist, braucht die
 Behörde auf die Rechtsvorkehr nicht einzutreten.
-
-Nr. 40
-
-45
 
 § 196
 
@@ -2866,6 +2869,10 @@ Der Rückzug einer Rechtsvorkehr wird ihrer Abweisung gleichgestellt.
 
 Wer durch pflichtwidriges Verhalten im Verfahren, verspätetes Vorbringen von Tatsachen und Beweismitteln oder sonst wie unnötige Kosten verursacht, hat diese zu bezahlen. *
 
+46
+
+Nr. 40
+
 § 199
 
 b. Kostenpflicht der Gemeinwesen
@@ -2881,10 +2888,6 @@ Rechtsstreit wirtschaftlich interessiert sind.
 
 Im übrigen können die kantonalen Rechtsmittelinstanzen den Gemeinden und andern
 dem Kanton nachgeordneten Gemeinwesen amtliche Kosten auferlegen, wenn ihren Behörden grobe Verfahrensmängel oder offenbare Rechtsverletzungen zur Last fallen.
-
-46
-
-Nr. 40
 
 § 200
 
@@ -2925,6 +2928,10 @@ vor Prozessbeginn angeboten hat.
 
 Im übrigen werden die Verfahrenskosten wie im Rechtsmittelverfahren verlegt.
 
+Nr. 40
+
+47
+
 § 203
 
 8. Solidarhaft
@@ -2942,16 +2949,20 @@ Die Behörde befreit eine bedürftige Partei auf ihr begründetes Gesuch ganz od
 
 Wenn die Art der Streitsache es rechtfertigt, weist die Behörde einer bedürftigen Partei
 auf begründetes Gesuch hin einen nach dem Anwaltsgesetz zur Parteivertretung zugelassenen Anwalt zu. *
-
-Nr. 40
-
-47
-
 3
 
-Die Anwaltskosten gehen, soweit keine Gegenpartei dafür aufkommt, zulasten der Gerichtskasse. Wenn die Partei später dazu imstande ist, hat sie der Gerichtskasse dafür
-Ersatz zu leisten. Ausgenommen sind das Opfer und seine Angehörigen gemäss Artikel
-30 Absatz 3 des Bundesgesetzes über die Hilfe an Opfer von Straftaten (Opferhilfegesetz) vom 23. März 200713. *
+Die amtlichen Kosten und die Anwaltskosten gehen, soweit keine Gegenpartei dafür
+aufkommt, zulasten des Gemeinwesens. *
+4
+
+Eine Partei, der die unentgeltliche Rechtspflege gewährt wurde, ist zur Nachzahlung
+der Kosten gemäss Absatz 3 verpflichtet, sobald sie dazu in der Lage ist. Ausgenommen
+sind das Opfer und seine Angehörigen gemäss Artikel 30 Absatz 3 des Bundesgesetzes
+über die Hilfe an Opfer von Straftaten (Opferhilfegesetz) vom 23. März 2007 13. *
+5
+
+Der Anspruch des Gemeinwesens auf Nachzahlung verjährt zehn Jahre nach Abschluss
+des Verfahrens. *
 
 § 205
 
@@ -2976,6 +2987,14 @@ Departements die im Zusammenhang mit der Betreibung einer Kostenforderung erford
 Das Kantonsgericht oder das zuständige Departement kann die Prozessführung einer
 anderen Amtsstelle oder einem nach dem Anwaltsgesetz zur Parteivertretung zugelassenen Anwalt übertragen.
 
+13
+
+SR 312.5
+
+48
+
+Nr. 40
+
 5 Vollstreckung
 5.1 Allgemeines
 § 206
@@ -2994,14 +3013,6 @@ Entscheide, gegen die kein Rechtsmittel mit aufschiebender Wirkung zulässig ist
 3
 
 Vorbehalten bleiben Entscheide, welche die aufschiebende Wirkung eines Rechtsmittels ausschliessen oder ihm diese erteilen.
-
-13
-
-SR 312.5
-
-48
-
-Nr. 40
 
 § 207
 
@@ -3033,6 +3044,14 @@ und Anordnungen, die erstinstanzliche Verwaltungsbehörde.
 2
 
 Die vorgesetzte Verwaltungsbehörde kann ihre Rechtsmittelentscheide selber vollstrecken oder eine untergeordnete Verwaltungsbehörde damit beauftragen.
+14
+
+SR 281.1
+
+Nr. 40
+
+49
+
 3
 
 Das sachlich zuständige Departement vollstreckt auf Ersuchen des Berechtigten verwaltungsgerichtliche Urteile in Klagefällen, soweit keine andere Verwaltungsinstanz dafür zuständig ist. *
@@ -3055,14 +3074,7 @@ gleiche Befugnis steht der Vollstreckungsbehörde zu. *
 
 Vorbehalten bleiben andere Strafbestimmungen, welche die Widerhandlung gegen den
 Entscheid mit Strafe bedrohen.
-14
-
-SR 281.1
-
-Nr. 40
 3
-
-49
 
 Die Vollstreckungsbehörde stellt nötigenfalls Strafanzeige oder Strafklage.
 
@@ -3095,6 +3107,10 @@ c. Polizeiliche Hilfe
 Die Behörde kann beim Polizeikommando die erforderliche polizeiliche Hilfe anfordern.
 1
 
+50
+
+Nr. 40
+
 § 215 *
 
 d. Kosten
@@ -3119,10 +3135,6 @@ e. Befugnis der kantonalen Aufsichtsbehörden
 Die in den Spezialgesetzen vorgesehene kantonale Aufsichtsbehörde kann bei der zuständigen Verwaltungsbehörde der Gemeinde die Einleitung des Vollstreckungsverfahrens verlangen und, falls erforderlich, die notwendigen Massnahmen selbst treffen.
 1
 
-50
-
-Nr. 40
-
 § 217
 
 6. Interkantonale und internationale Rechtshilfe
@@ -3142,6 +3154,10 @@ Mit der Vollstreckung beauftragt das Departement die zuständige Verwaltungsinst
 7. Rechtsschutz
 Gegen Amtshandlungen im Vollstreckungsverfahren ist, unter Vorbehalt von § 215 Absatz 2, nur die Aufsichtsbeschwerde zulässig.
 1
+
+Nr. 40
+
+51
 
 6 Schlussbestimmungen
 § 219
@@ -3164,17 +3180,6 @@ Vorschriften dieses Gesetzes zu beenden.
 Im übrigen beenden die Behörden die Verfahren, die am 1. Januar 1973 bei ihnen hängig sind, nach den bisher geltenden Vorschriften. Die Vorschriften dieses Gesetzes über
 die Ausfertigung und die Eröffnung (§§ 110–114) gelten jedoch auch für diese Entscheide.
 
-15
-
-Die Gesetzesänderungen, die der Grosse Rat am 3. Juli 1972 zusammen mit dem Gesetz über die
-Verwaltungsrechtspflege beschlossen hat, bilden gemäss § 219 einen Bestandteil dieses Gesetzes. Sie
-wurden in einem Anhang wiedergegeben, der am 22. Juli 1972 im Luzerner Kantonsblatt (S. 1173–
-1214) und in der Gesetzessammlung des Kantons Luzern 1972 (G XVIII 251–292) veröffentlicht wurde. Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Gesetzesänderungen verzichtet.
-
-Nr. 40
-
-51
-
 § 221
 
 b. Frühere Entscheide
@@ -3186,12 +3191,18 @@ Entscheide nach den zur Zeit ihrer Eröffnung geltenden Vorschriften.
 § 222
 
 Inkrafttreten
-Die Bestimmungen des Gesetzes, die ein Verfahren vor dem Verwaltungsgericht betreffen oder voraussetzen, treten am 1. Juni 1973 in Kraft 16, die übrigen Bestimmungen am
+Die Bestimmungen des Gesetzes, die ein Verfahren vor dem Verwaltungsgericht betreffen oder voraussetzen, treten am 1. Juni 1973 in Kraft16, die übrigen Bestimmungen am
 1. Januar 1973.
 1
 
+15
+
 16
 
+Die Gesetzesänderungen, die der Grosse Rat am 3. Juli 1972 zusammen mit dem Gesetz über die
+Verwaltungsrechtspflege beschlossen hat, bilden gemäss § 219 einen Bestandteil dieses Gesetzes. Sie
+wurden in einem Anhang wiedergegeben, der am 22. Juli 1972 im Luzerner Kantonsblatt (S. 1173–
+1214) und in der Gesetzessammlung des Kantons Luzern 1972 (G XVIII 251–292) veröffentlicht wurde. Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Gesetzesänderungen verzichtet.
 Das Gesetz wurde am 22. Juli 1972 im Kantonsblatt veröffentlicht (K 1972 1115). Die Referendumsfrist lief am 20. September 1972 unbenützt ab (K 1972 1110, 1592 und 1656).
 
 52
@@ -3563,6 +3574,9 @@ Titel 3.6
 § 201 Abs. 1
 § 204 Abs. 2
 § 204 Abs. 3
+§ 204 Abs. 3
+§ 204 Abs. 4
+§ 204 Abs. 5
 § 205a
 § 209 Abs. 3
 § 211 Abs. 1
@@ -3627,6 +3641,9 @@ Beschlussdatum
 16.03.2015
 04.03.2002
 14.09.2009
+10.09.2018
+10.09.2018
+10.09.2018
 02.05.2005
 17.06.2013
 11.09.2006
@@ -3690,6 +3707,9 @@ Inkrafttreten
 01.09.2015
 01.06.2002
 01.01.2010
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2006
 01.07.2014
 01.01.2007
@@ -3753,6 +3773,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 geändert
 geändert
@@ -3816,6 +3839,9 @@ G 2008 333
 G 2015 197
 G 2002 129
 G 2009 362
+G 2018-063
+G 2018-063
+G 2018-063
 G 2005 205
 G 2014 41
 G 2006 277
@@ -4204,6 +4230,9 @@ Beschlussdatum
 16.03.2015
 16.03.2015
 15.05.2017
+10.09.2018
+10.09.2018
+10.09.2018
 
 55
 Inkrafttreten
@@ -4268,6 +4297,9 @@ Inkrafttreten
 01.09.2015
 01.09.2015
 01.09.2017
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 § 128 Abs. 4
@@ -4331,6 +4363,9 @@ Titel 3.6
 § 198 Abs. 3
 § 201 Abs. 1
 § 183 Abs. 1, cbis.
+§ 204 Abs. 3
+§ 204 Abs. 4
+§ 204 Abs. 5
 
 Änderung
 eingefügt
@@ -4393,6 +4428,9 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+eingefügt
 eingefügt
 
 Fundstelle G
@@ -4457,3 +4495,10 @@ G 2015 197
 G 2015 197
 G 2015 197
 G 2017-085
+G 2018-063
+G 2018-063
+G 2018-063
+
+56
+
+Nr. 40
