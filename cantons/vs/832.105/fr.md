@@ -3,19 +3,19 @@ jurisdiction: "VS"
 number: "832.105"
 title: "Verordnung über die obligatorische Krankenversicherung und die individuellen Prämienverbilligungen"
 lang: "fr"
-version: "2017-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/832.105/versions/2144/show_as_json"
+version: "2019-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/832.105/versions/2472/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18677"
 format: "lexwork"
 ---
 
 832.105
 
-Ordonnance<br>concernant l'assurance-maladie obligatoire et les réductions individuelles des primes
+Ordonnance<br>concernant l'assurance-maladie obligatoire et les réductions individuelles des primes \*
 
 (OcRIP)
 
-du 16.11.2011 (état 01.01.2017)
+du 16.11.2011 (état 01.01.2019)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -48,7 +48,7 @@ ordonne:
 
 <sup>1</sup> Les assurés de condition économique modeste peuvent bénéficier d'un subside pour le paiement de tout ou d’une partie de leurs primes d’assurance obligatoire des soins (réduction individuelle des primes).
 
-<sup>2</sup> Sont considérées comme assurés de condition économique modeste les personnes dont le revenu est égal ou inférieur au revenu déterminant calculé conformément à l’article 8.
+<sup>2</sup> Sont considérées comme assurés de condition économique modeste les personnes dont le revenu déterminant est égal ou inférieur aux limites de revenus fixées par le Conseil d’Etat selon l’article 7 de la présente ordonnance. \*
 
 <sup>3</sup> Ne sont notamment pas considérées comme assurés de condition économique modeste les personnes disposant de ressources financières insuffisantes en raison d'un choix délibéré de leur part.
 
@@ -80,9 +80,9 @@ ordonne:
 
 <sup>1</sup> Les taux de réduction individuelle des primes sont calculés sur les primes de référence, selon une échelle dégressive établie par le Conseil d'Etat en fonction des revenus. \*
 
-<sup>2</sup> Pour les familles au bénéfice d'une réduction des primes, le subside attribué aux enfants et aux jeunes adultes jusqu'à 20 ans ne peut pas être inférieur à 50 pour cent de la prime moyenne de référence. \*
+<sup>2</sup> Pour les familles au bénéfice d'une réduction des primes, le subside attribué aux enfants et aux jeunes adultes jusqu'à 20 ans ne peut pas être inférieur à 60 pour cent de la prime moyenne de référence. \*
 
-<sup>3</sup> Les jeunes adultes encore en formation, âgés de 21 à 25 ans, au bénéfice d’une réduction des primes inférieure à 50 pour cent, peuvent demander un subside complémentaire à la Caisse de compensation du canton du Valais (ci-après: la Caisse de compensation), jusqu’à concurrence de 50 pour cent de la prime moyenne de référence.
+<sup>3</sup> Les jeunes adultes encore en formation, âgés de 21 à 25 ans, au bénéfice d’une réduction des primes inférieure à 60 pour cent, peuvent demander un subside complémentaire à la Caisse de compensation du canton du Valais (ci-après: la Caisse de compensation), jusqu’à concurrence de 60 pour cent de la prime moyenne de référence. \*
 
 <sup>4</sup> Les primes moyennes sont également prises en considération pour les assurés ayant conclu une assurance avec franchise.
 
@@ -151,7 +151,7 @@ ordonne:
 
 <sup>5</sup> Lorsque la situation financière de l'année précédant le subside a diminué de façon essentielle et durable de 30 pour cent ou plus du revenu déterminant au sens de l'article 8, il est possible, pour des motifs d'équité, sur demande motivée, de se fonder sur cette situation en calculant le revenu déterminant sur la base de la déclaration fiscale établie par le requérant l'année précédant l'année pour laquelle une réduction individuelle des primes est envisagée. \*
 
-<sup>5<sup>bis</sup></sup> Est considéré comme diminution essentielle et durable: le changement de profession, le passage d'une activité à plein temps à une activité à temps partiel, le passage d'une activité dépendante à une activité indépendante (ou vice versa), la cessation d'activité, la mise à la retraite, la cessation du versement des rentes AVS/AI et/ou des pensions alimentaires ainsi que la fin de droit aux indemnités de chômage. \*
+<sup>5<sup>bis</sup></sup> Est considéré comme diminution essentielle et durable: le changement de profession, le passage d'une activité à plein temps à une activité à temps partiel, le passage d'une activité dépendante à une activité indépendante (ou vice versa), la cessation d'activité, la mise à la retraite, la cessation du versement des rentes AVS/AI, la fin de droit aux indemnités de chômage, le début ou la fin de l’obligation du versement des pensions alimentaires. \*
 
 <sup>6</sup> Lorsque la situation financière s’est fortement dégradée durant l’année du subside, l’autorité communale statue sur le droit à l’aide sociale. Pour ces personnes, le subside est octroyé sur la base de cette décision.
 
@@ -163,7 +163,7 @@ ordonne:
 
 <sup>1</sup> Les personnes satisfaisant aux conditions d’une réduction individuelle des primes reçoivent une décision relative à leur droit, rendue sur la base des données fiscales. Les intéressés doivent exercer ce droit auprès de la Caisse de compensation dans un délai impératif de cinq ans après la notification de la décision.
 
-<sup>2</sup> Les personnes susceptibles de satisfaire aux conditions d’une réduction individuelle des primes n'ayant pas reçu de décision à ce sujet doivent présenter une requête motivée auprès de la Caisse de compensation, dans un délai impératif de cinq ans à compter du 31 décembre de l’année pour laquelle un subside aurait pu être versé.
+<sup>2</sup> Les personnes susceptibles de satisfaire aux conditions d’une réduction individuelle des primes n'ayant pas reçu de décision à ce sujet doivent présenter une requête motivée auprès de la Caisse de compensation, dans un délai impératif de cinq ans à compter du 31 décembre de l’année pour laquelle un subside aurait pu être versé. \*
 
 ###### Art. 12 Demandes spéciales
 
@@ -242,9 +242,11 @@ ordonne:
 
 <sup>2</sup> La restitution ne sera toutefois pas exigée lorsque la personne concernée était de bonne foi et qu’il en résulterait une charge trop lourde pour elle.
 
-<sup>3</sup> Sur information de la Caisse de compensation, les assureurs-maladie sont chargés de gérer les demandes de restitution de l'année en cours. \*
+<sup>3</sup> Sur information de la Caisse de compensation, les assureurs-maladie sont chargés de gérer les demandes de restitution. \*
 
-<sup>4</sup> La Caisse de compensation est chargée de gérer les demandes de restitution rétroactives, en collaboration avec le Service de la santé publique. \*
+<sup>4</sup> Dans certains cas particuliers, le Service de la santé publique peut demander la restitution des subsides directement aux assurés. \*
+
+<sup>5</sup> Le droit de demander la restitution s’éteint un an après le moment où la Caisse de compensation ou le Service de la santé publique a eu connaissance du fait, mais au plus tard cinq ans après la notification du droit à la réduction des primes. Si la créance naît d’un acte punissable pour lequel le droit pénal prévoit un délai de prescription plus long, celui-ci est déterminant. \*
 
 # 4 Non-paiement des primes et gestion du contentieux
 
@@ -337,20 +339,35 @@ RCV BO/Abl. 48/2011
 | 02.11.2016 | 01.01.2017 | Art. 9 al. 5, a) | introduit | BO/Abl. 46/2016 |
 | 02.11.2016 | 01.01.2017 | Art. 9 al. 5, b) | introduit | BO/Abl. 46/2016 |
 | 02.11.2016 | 01.01.2017 | Art. 9 al. 6 | modifié | BO/Abl. 46/2016 |
+| 07.11.2018 | 01.01.2019 | Titre de l'acte législatif | modifié | RO/AGS 2018-065 |
+| 07.11.2018 | 01.01.2019 | Art. 2 al. 2 | modifié | RO/AGS 2018-065 |
+| 07.11.2018 | 01.01.2019 | Art. 6 al. 2 | modifié | RO/AGS 2018-065 |
+| 07.11.2018 | 01.01.2019 | Art. 6 al. 3 | modifié | RO/AGS 2018-065 |
+| 07.11.2018 | 01.01.2019 | Art. 8 al. 1 | modifié | RO/AGS 2018-065 |
+| 07.11.2018 | 01.01.2019 | Art. 10 al. 5<sup>bis</sup> | modifié | RO/AGS 2018-065 |
+| 07.11.2018 | 01.01.2019 | Art. 11 al. 2 | modifié | RO/AGS 2018-065 |
+| 07.11.2018 | 01.01.2019 | Art. 19 al. 3 | modifié | RO/AGS 2018-065 |
+| 07.11.2018 | 01.01.2019 | Art. 19 al. 4 | modifié | RO/AGS 2018-065 |
+| 07.11.2018 | 01.01.2019 | Art. 19 al. 5 | introduit | RO/AGS 2018-065 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 16.11.2011 | 01.01.2012 | première version | BO/Abl. 48/2011 |
+| Titre de l'acte législatif | 07.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-065 |
+| Art. 2 al. 2 | 07.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-065 |
 | Art. 5 al. 1 | 18.09.2013 | 01.01.2014 | modifié | BO/Abl. 39/2013 |
 | Art. 5 al. 1 | 22.10.2014 | 01.01.2015 | modifié | BO/Abl. 44/2014 |
 | Art. 5 al. 2 | 18.09.2013 | 01.01.2014 | abrogé | BO/Abl. 39/2013 |
 | Art. 5 al. 2 | 22.10.2014 | 01.01.2015 | modifié | BO/Abl. 44/2014 |
 | Art. 6 al. 1 | 19.02.2014 | 01.01.2014 | modifié | BO/Abl. 9/2014 |
 | Art. 6 al. 2 | 19.02.2014 | 01.01.2014 | modifié | BO/Abl. 9/2014 |
+| Art. 6 al. 2 | 07.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-065 |
+| Art. 6 al. 3 | 07.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-065 |
 | Art. 6 al. 5 | 18.09.2013 | 01.01.2014 | modifié | BO/Abl. 39/2013 |
 | Art. 8 al. 1 | 18.09.2013 | 01.01.2014 | modifié | BO/Abl. 39/2013 |
+| Art. 8 al. 1 | 07.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-065 |
 | Art. 8 al. 1, a) | 18.09.2013 | 01.01.2014 | introduit | BO/Abl. 39/2013 |
 | Art. 8 al. 1, b) | 18.09.2013 | 01.01.2014 | introduit | BO/Abl. 39/2013 |
 | Art. 8 al. 1<sup>bis</sup> | 22.10.2014 | 01.01.2015 | introduit | BO/Abl. 44/2014 |
@@ -370,6 +387,11 @@ RCV BO/Abl. 48/2011
 | Art. 10 al. 5 | 18.09.2013 | 01.01.2014 | modifié | BO/Abl. 39/2013 |
 | Art. 10 al. 5 | 22.10.2014 | 01.01.2015 | modifié | BO/Abl. 44/2014 |
 | Art. 10 al. 5<sup>bis</sup> | 22.10.2014 | 01.01.2015 | introduit | BO/Abl. 44/2014 |
+| Art. 10 al. 5<sup>bis</sup> | 07.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-065 |
+| Art. 11 al. 2 | 07.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-065 |
 | Art. 14 al. 4, c) | 18.09.2013 | 01.01.2014 | modifié | BO/Abl. 39/2013 |
 | Art. 19 al. 3 | 18.09.2013 | 01.01.2014 | modifié | BO/Abl. 39/2013 |
+| Art. 19 al. 3 | 07.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-065 |
 | Art. 19 al. 4 | 18.09.2013 | 01.01.2014 | introduit | BO/Abl. 39/2013 |
+| Art. 19 al. 4 | 07.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-065 |
+| Art. 19 al. 5 | 07.11.2018 | 01.01.2019 | introduit | RO/AGS 2018-065 |

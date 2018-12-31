@@ -3,19 +3,19 @@ jurisdiction: "VS"
 number: "832.105"
 title: "Verordnung über die obligatorische Krankenversicherung und die individuellen Prämienverbilligungen"
 lang: "de"
-version: "2017-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/832.105/versions/2144/show_as_json"
+version: "2019-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/832.105/versions/2472/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18677"
 format: "lexwork"
 ---
 
 832.105
 
-Verordnung<br>über die obligatorische Krankenversicherung und die individuellen Prämienverbilligungen
+Verordnung<br>über die obligatorische Krankenversicherung und die individuellen Prämienverbilligungen \*
 
-(VüIVP)
+(VüIPV)
 
-vom 16.11.2011 (Stand 01.01.2017)
+vom 16.11.2011 (Stand 01.01.2019)
 
 Der Staatsrat des Kantons Wallis
 
@@ -48,7 +48,7 @@ verordnet:
 
 <sup>1</sup> Versicherte in bescheidenen wirtschaftlichen Verhältnissen kann eine finanzielle Unterstützung gewährt werden, um einen Teil oder die gesamte Prämie für die obligatorische Krankenversicherung zu bezahlen (individuelle Prämienverbilligung).
 
-<sup>2</sup> Als Versicherte in bescheidenen wirtschaftlichen Verhältnissen gelten alle Personen, deren Einkommen gleich oder kleiner ist, als das gemäss Artikel 8 berechnete massgebende Einkommen.
+<sup>2</sup> Als Versicherte in bescheidenen wirtschaftlichen Verhältnissen gelten Personen, deren massgebendes Einkommen gleich oder kleiner ist als die in der vorliegenden Verordnung in Artikel 7 vom Staatsrat festgelegte Einkommensgrenze. \*
 
 <sup>3</sup> Nicht als Versicherte in bescheidenen wirtschaftlichen Verhältnissen gelten namentlich Personen, die aus freiem Willen über ungenügend finanzielle Mittel verfügen.
 
@@ -80,9 +80,9 @@ verordnet:
 
 <sup>1</sup> Die Prozentsätze der individuellen Prämienverbilligung werden auf Grundlage der Referenzprämie gemäss einer vom Staatsrat festgelegten degressiven Einkommensskala berechnet. \*
 
-<sup>2</sup> Für Familien, denen eine Prämienverbilligung gewährt wird, liegt die finanzielle Unterstützung an Kinder und junge Erwachsene bis 20 Jahren nicht unter 50 Prozent der durchschnittlichen Referenzprämie. \*
+<sup>2</sup> Für Familien, denen eine Prämienverbilligung gewährt wird, liegt die finanzielle Unterstützung an Kinder und junge Erwachsene bis 20 Jahren nicht unter 60 Prozent der durchschnittlichen Referenzprämie. \*
 
-<sup>3</sup> Junge Erwachsene zwischen 21 und 25 Jahren, die sich noch in Ausbildung befinden und denen eine Prämienverbilligung von weniger als 50 Prozent gewährt wird, können bei der Ausgleichskasse des Kantons Wallis (nachfolgend: Ausgleichskasse) zusätzliche finanzielle Unterstützung bis zu 50 Prozent der durchschnittlichen Referenzprämie beantragen.
+<sup>3</sup> Junge Erwachsene zwischen 21 und 25 Jahren, die sich noch in Ausbildung befinden und denen eine Prämienverbilligung von weniger als 60 Prozent gewährt wird, können bei der Ausgleichskasse des Kantons Wallis (nachfolgend: Ausgleichskasse) zusätzliche finanzielle Unterstützung bis zu 60 Prozent der durchschnittlichen Referenzprämie beantragen. \*
 
 <sup>4</sup> Die Durchschnittsprämien gelten auch für Versicherte, die eine Versicherung mit Franchise abgeschlossen haben.
 
@@ -100,7 +100,7 @@ verordnet:
 
 ###### Art. 8 Massgebendes Einkommen
 
-<sup>1</sup> Das massgebende Einkommen für eine Gewährung der finanziellen Unterstützung entspricht dem Nettoeinkommen vor den persönlichen Abzügen (Ziffer 2400) der Steuerrechnung. Dabei wird die Steuerperiode berücksichtigt, die zwei Jahre vor dem Jahr liegt, für welches eine individuelle Prämienverbilligung angestrebt wird (Jahr x - 2 Jahre). Zum Einkommen wird: \*
+<sup>1</sup> Das massgebende Einkommen für eine Gewährung der finanziellen Unterstützung entspricht dem Nettoeinkommen vor den persönlichen Abzügen (Ziffer 2400) der Steuerrechnung. Dabei wird die Steuerperiode berücksichtigt, die zwei Jahre vor dem Jahr liegt, für welches eine individuelle Prämienverbilligung angestrebt wird (Jahr x - 2 Jahre). Zum Einkommen werden: \*
 
 - a) \* fünf Prozent des eingeschätzten Nettovermögens sowie die Beiträge für die verschiedenen, anerkannten individuellen Altersvorsorgen (3. Säule) bis zum Maximalbetrag des Angestelltenlohns, den im Ausland erworbenen Einkommens- und Vermögenselementen sowie der negativen Einkommen aus Liegenschaften dazugerechnet;
 - b) \* die aufgrund des Familienrechts oder einer Vereinbarung bezahlten Unterhaltsbeiträge sowie die erhaltenen Kapitalleistungen abgezogen.
@@ -151,7 +151,7 @@ verordnet:
 
 <sup>5</sup> Wenn die finanzielle Situation im Jahr vor der finanziellen Unterstützung im Sinne von Artikel 8 um 30 Prozent oder mehr vom massgebenden Einkommen wesentlich und dauernd gesunken ist, kann aus Billigkeitsgründen auf begründetes Gesuch hin das massgebende Einkommen auf der Grundlage der vom Gesuchsteller ausgefüllten Steuererklärung des Jahres vor der angestrebten individuellen Prämienverbilligung berechnet werden. \*
 
-<sup>5<sup>bis</sup></sup> Als wesentliche und dauerhafte Senkung wird angesehen: die Berufsänderung, der Übergang von einer Vollzeit- zu einer Teilzeittätigkeit, der Übergang von einer unselbständigen zu einer selbständigen Tätigkeit (oder umgekehrt), die Aufgabe einer Tätigkeit, die Pensionierung, die Einstellung von AHV/IV-Rentenzahlungen und/oder von Alimenten sowie das Ende des Bezugsrechts für Arbeitslosenentschädigungen. \*
+<sup>5<sup>bis</sup></sup> Als wesentliche und dauerhafte Senkung wird angesehen: die Berufsänderung, der Übergang von einer Vollzeit- zu einer Teilzeittätigkeit, der Übergang von einer unselbständigen zu einer selbständigen Tätigkeit (oder umgekehrt), die Aufgabe einer Tätigkeit, die Pensionierung, die Einstellung von AHV/IV-Rentenzahlungen, das Ende des Bezugsrechts für Arbeitslosenentschädigungen, der Beginn oder die Einstellung von Alimentenzahlungen. \*
 
 <sup>6</sup> Wenn sich die finanzielle Situation während des Jahres, für das eine finanzielle Unterstützung gewährt wurde, stark verschlechtert, befindet die Gemeindebehörde über den Anspruch auf Sozialhilfe. Für diese Personen wird die finanzielle Unterstützung aufgrund dieses Entscheids gewährt.
 
@@ -163,7 +163,7 @@ verordnet:
 
 <sup>1</sup> Personen, die die Bedingungen für eine Gewährung der individuellen Prämienverbilligung erfüllen, erhalten einen entsprechenden aufgrund der Steuerdaten ausgestellten Entscheid. Die betroffenen Personen können ihren Anspruch innerhalb der zwingenden Frist von fünf Jahren nach der Mitteilung des Entscheids bei der Ausgleichskasse geltend machen.
 
-<sup>2</sup> Personen, welche davon ausgehen, die Subventionsbedingungen zu erfüllen und keinen Entscheid über die Gewährung einer individuellen Prämienerhöhung erhalten, müssen bei der Ausgleichskasse innerhalb der zwingenden Frist von fünf Jahren ab dem 31. Dezember des Jahres, in dem eine finanzielle Unterstützung gewährt werden könnte, ein begründetes Gesuch einreichen.
+<sup>2</sup> Personen, welche davon ausgehen, die Subventionsbedingungen zu erfüllen und keinen Entscheid über die Gewährung einer individuellen Prämienverbilligung erhalten, müssen bei der Ausgleichskasse innerhalb der zwingenden Frist von fünf Jahren ab dem 31. Dezember des Jahres, in dem eine finanzielle Unterstützung gewährt werden könnte, ein begründetes Gesuch einreichen. \*
 
 ###### Art. 12 Sondergesuche
 
@@ -242,9 +242,11 @@ verordnet:
 
 <sup>2</sup> Die Rückerstattung wird nicht verlangt, wenn die betreffende Person gutgläubig war und die Rückerstattung sie übermässig belasten würde.
 
-<sup>3</sup> Auf Information der Ausgleichskasse sind die Krankenversicherungen beauftragt, die Rückerstattungsgesuche des laufenden Jahres zu verwalten. \*
+<sup>3</sup> Auf Information der Ausgleichskasse sind die Krankenversicherungen beauftragt, die Rückerstattungsgesuche zu verwalten. \*
 
-<sup>4</sup> Die Ausgleichskasse wird in Zusammenarbeit mit der Dienststelle für Gesundheitswesen mit der Behandlung der Rückerstattungsgesuche beauftragt. \*
+<sup>4</sup> In bestimmten Fällen kann die Dienststelle für Gesundheitswesen die Rückerstattung von Subventionen direkt von den Versicherten verlangen. \*
+
+<sup>5</sup> Der Rückforderungsanspruch erlischt ein Jahr nachdem die Ausgleichskasse oder die Dienststelle für Gesundheitswesen davon Kenntnis erhalten hat, jedoch spätestens fünf Jahre nach der Mitteilung des Anrechts auf Prämienverbilligung. Wird der Rückerstattungsanspruch aus einer strafbaren Handlung hergeleitet, für welche das Strafrecht eine längere Verjährungsfrist vorsieht, so ist diese Frist massgebend. \*
 
 # 4 Nichtbezahlung der Prämien und Regelung von Zahlungsausständen
 
@@ -337,20 +339,35 @@ CSW BO/Abl. 48/2011
 | 02.11.2016 | 01.01.2017 | Art. 9 Abs. 5, a) | eingefügt | BO/Abl. 46/2016 |
 | 02.11.2016 | 01.01.2017 | Art. 9 Abs. 5, b) | eingefügt | BO/Abl. 46/2016 |
 | 02.11.2016 | 01.01.2017 | Art. 9 Abs. 6 | geändert | BO/Abl. 46/2016 |
+| 07.11.2018 | 01.01.2019 | Erlasstitel | geändert | RO/AGS 2018-065 |
+| 07.11.2018 | 01.01.2019 | Art. 2 Abs. 2 | geändert | RO/AGS 2018-065 |
+| 07.11.2018 | 01.01.2019 | Art. 6 Abs. 2 | geändert | RO/AGS 2018-065 |
+| 07.11.2018 | 01.01.2019 | Art. 6 Abs. 3 | geändert | RO/AGS 2018-065 |
+| 07.11.2018 | 01.01.2019 | Art. 8 Abs. 1 | geändert | RO/AGS 2018-065 |
+| 07.11.2018 | 01.01.2019 | Art. 10 Abs. 5<sup>bis</sup> | geändert | RO/AGS 2018-065 |
+| 07.11.2018 | 01.01.2019 | Art. 11 Abs. 2 | geändert | RO/AGS 2018-065 |
+| 07.11.2018 | 01.01.2019 | Art. 19 Abs. 3 | geändert | RO/AGS 2018-065 |
+| 07.11.2018 | 01.01.2019 | Art. 19 Abs. 4 | geändert | RO/AGS 2018-065 |
+| 07.11.2018 | 01.01.2019 | Art. 19 Abs. 5 | eingefügt | RO/AGS 2018-065 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 16.11.2011 | 01.01.2012 | Erstfassung | BO/Abl. 48/2011 |
+| Erlasstitel | 07.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-065 |
+| Art. 2 Abs. 2 | 07.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-065 |
 | Art. 5 Abs. 1 | 18.09.2013 | 01.01.2014 | geändert | BO/Abl. 39/2013 |
 | Art. 5 Abs. 1 | 22.10.2014 | 01.01.2015 | geändert | BO/Abl. 44/2014 |
 | Art. 5 Abs. 2 | 18.09.2013 | 01.01.2014 | aufgehoben | BO/Abl. 39/2013 |
 | Art. 5 Abs. 2 | 22.10.2014 | 01.01.2015 | geändert | BO/Abl. 44/2014 |
 | Art. 6 Abs. 1 | 19.02.2014 | 01.01.2014 | geändert | BO/Abl. 9/2014 |
 | Art. 6 Abs. 2 | 19.02.2014 | 01.01.2014 | geändert | BO/Abl. 9/2014 |
+| Art. 6 Abs. 2 | 07.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-065 |
+| Art. 6 Abs. 3 | 07.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-065 |
 | Art. 6 Abs. 5 | 18.09.2013 | 01.01.2014 | geändert | BO/Abl. 39/2013 |
 | Art. 8 Abs. 1 | 18.09.2013 | 01.01.2014 | geändert | BO/Abl. 39/2013 |
+| Art. 8 Abs. 1 | 07.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-065 |
 | Art. 8 Abs. 1, a) | 18.09.2013 | 01.01.2014 | eingefügt | BO/Abl. 39/2013 |
 | Art. 8 Abs. 1, b) | 18.09.2013 | 01.01.2014 | eingefügt | BO/Abl. 39/2013 |
 | Art. 8 Abs. 1<sup>bis</sup> | 22.10.2014 | 01.01.2015 | eingefügt | BO/Abl. 44/2014 |
@@ -370,6 +387,11 @@ CSW BO/Abl. 48/2011
 | Art. 10 Abs. 5 | 18.09.2013 | 01.01.2014 | geändert | BO/Abl. 39/2013 |
 | Art. 10 Abs. 5 | 22.10.2014 | 01.01.2015 | geändert | BO/Abl. 44/2014 |
 | Art. 10 Abs. 5<sup>bis</sup> | 22.10.2014 | 01.01.2015 | eingefügt | BO/Abl. 44/2014 |
+| Art. 10 Abs. 5<sup>bis</sup> | 07.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-065 |
+| Art. 11 Abs. 2 | 07.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-065 |
 | Art. 14 Abs. 4, c) | 18.09.2013 | 01.01.2014 | geändert | BO/Abl. 39/2013 |
 | Art. 19 Abs. 3 | 18.09.2013 | 01.01.2014 | geändert | BO/Abl. 39/2013 |
+| Art. 19 Abs. 3 | 07.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-065 |
 | Art. 19 Abs. 4 | 18.09.2013 | 01.01.2014 | eingefügt | BO/Abl. 39/2013 |
+| Art. 19 Abs. 4 | 07.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-065 |
+| Art. 19 Abs. 5 | 07.11.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-065 |
