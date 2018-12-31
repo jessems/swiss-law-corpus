@@ -4,8 +4,8 @@ sr: "814.501"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/502"
 title: "Strahlenschutzverordnung vom 26. April 2017 (StSV)"
 lang: "en"
-version: "2018-06-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/502/20180605/en/pdf-a/fedlex-data-admin-ch-eli-cc-2017-502-20180605-en-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/502/20190101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2017-502-20190101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,18 +15,18 @@ provided for information purposes only and has no legal force.
 
 Radiological Protection Ordinance
 (RPO)
-of 26 April 2017 (Status as of 5 June 2018)
+of 26 April 2017 (Status as of 1 January 2019)
 
 The Swiss Federal Council,
-based on the Radiological Protection Act of 22 March 19911 (RPA)
-and on Article 83 of the Federal Act of 20 March 19812 on Accident Insurance,
+based on the Radiological Protection Act of 22 March 19911 (RPA)and on Article
+83 of the Federal Act of 20 March 19812 on Accident Insurance,
 ordains:
 
 Title 1: General Provisions
 Chapter 1: Purpose, Scope and Definitions
-Art. 1
-
 Purpose and scope
+
+Art. 1
 
 1 For the protection of people and the environment against ionising radiation, this
 
@@ -292,14 +292,14 @@ For planned exposure situations, limits shall be specified which must not be exc
 
 Radiological Protection Ordinance
 
-Art. 6
-
 814.501
 
 Reference levels
 
-1 If in existing exposure situations or in emergency exposure situations the dose
+Art. 6
+1
 
+If in existing exposure situations or in emergency exposure situations the dose
 limits cannot be complied with, or if in these situations compliance with the dose
 limits would involve disproportionate efforts or would be counterproductive, then
 reference levels shall be applied.
@@ -443,7 +443,6 @@ Radiological Protection Ordinance
 
 13
 14
-15
 
 b.
 
@@ -475,8 +474,7 @@ e.
 
 the handling of stray radiation sources, where:
 1. the electron acceleration voltage does not exceed 30 kV, and
-2. the ambient dose rate at a distance of 10 cm from the surface does not
-exceed 1 μSv per hour15;
+
 SR 742.412
 SR 748.411
 SR 747.224.141
@@ -493,9 +491,9 @@ International Organization for Standardization. The ISO standards referred to in
 Ordinance can be consulted free of charge at the Federal Office of Public Health,
 CH-3003 Bern. They can be purchased from the Swiss Association for Standardization,
 Bürglistrasse 29, CH-8400 Winterthur; www.snv.ch.
-ISO 3157:1991, Radioluminescence for time measurement instruments – Specifications.
-ISO 4168:2003, Timekeeping instruments – Conditions for carrying out checks on radioluminescent deposits.
-Sv = sievert; mSv = millisievert; μSv = microsievert
+ISO 3157: 1991-11, Radioluminescence for time measurement instruments – Specifications.
+ISO 4168: 2003-09, Timekeeping instruments – Conditions for carrying out checks on
+radioluminescent deposits.
 
 7
 
@@ -503,6 +501,8 @@ Sv = sievert; mSv = millisievert; μSv = microsievert
 
 Protection of the Ecological Balance
 
+2. the ambient dose rate at a distance of 10 cm from the surface does not
+exceed 1 µSv per hour15;
 f.
 
 the handling of mineral and rock collections with a specific activity below
@@ -534,8 +534,8 @@ Licensing authorities
 the licensing authority for all activities and radiation sources subject to mandatory
 licensing under this Ordinance.
 2 The Swiss Federal Nuclear Safety Inspectorate (ENSI) is the licensing authority
-
 for:
+
 a.
 
 activities at nuclear installations which are not subject to mandatory licensing or a decommissioning order under the NEA17;
@@ -568,29 +568,30 @@ licensing authority with the necessary documents.
 
 tionally request a hazard analysis.
 3 Applicants from abroad must provide a Swiss postal address.
-4 The Federal Department of Home Affairs (FDHA) and ENSI may issue specifica-
 
-tions concerning the documents and evidence required in their area of responsibility.
-
+15
 16
 17
 
 8
 
+Sv = sievert; mSv = millisievert; µSv = microsievert
 SR 732.1
 SR 732.1
 
 Radiological Protection Ordinance
 
-Art. 13
-
 814.501
 
+4 The Federal Department of Home Affairs (FDHA) and ENSI may issue specifica-
+
+tions concerning the documents and evidence required in their area of responsibility.
 Standard licensing procedure
 
-1 Without prejudice to Articles 14 and 15, the licensing authority shall assess activi-
+Art. 13
+1
 
-ties and radiation sources subject to mandatory licensing using a standard procedure.
+Without prejudice to Articles 14 and 15, the licensing authority shall assess activities and radiation sources subject to mandatory licensing using a standard procedure.
 2 It shall review the application documents submitted for completeness, form, con-
 
 tent and extent.
@@ -651,36 +652,35 @@ c.
 
 whether and how the radiation sources must be marked with a symbol specified by the FOPH.
 
-Art. 16
-
-Licence term and communication
-
-1 The licensing authority shall limit the term of the licence to a maximum of ten
-
-years.
 9
 
 814.501
 
 Protection of the Ecological Balance
 
+Licence term and communication
+
+Art. 16
+
+1 The licensing authority shall limit the term of the licence to a maximum of ten
+
+years.
 2 It shall communicate its decision to the applicant, the cantons concerned and the
 
 supervisory authority.
-Art. 17
-
 Procedure in the event of uncertainty as to licensing responsibilities
+
+Art. 17
 
 1 If an activity concerns both licensing authorities, the procedures may be combined.
 2 The lead authority shall be the one deemed to be primarily concerned on the basis
-
 of the application documents.
 3 The lead authority shall define the procedure in consultation with the other licens-
 
 ing authority.
-Art. 18
-
 Licence database
+
+Art. 18
 
 1 The FOPH shall maintain a database concerning the licences granted under this
 
@@ -742,22 +742,23 @@ Swiss Accident Insurance Fund (Suva) customer number.
 4 In addition, technical information on radiation sources may be stored in the data-
 
 base.
-5 The following individual access rights apply:
-
-a.
 
 18
 
 10
-
-The staff of the FOPH Radiological Protection Division, the responsible
-ENSI unit and Suva Physics are entitled to process the data in the database.
 
 SR 431.03
 
 Radiological Protection Ordinance
 
 814.501
+
+5 The following individual access rights apply:
+
+a.
+
+The staff of the FOPH Radiological Protection Division, the responsible
+ENSI unit and Suva Physics are entitled to process the data in the database.
 
 b.
 
@@ -791,10 +792,9 @@ b.
 specify in writing the powers of the various line managers and radiological
 protection experts, and of persons handling radiation sources.
 
-3 If the licence holder deploys persons from service or other enterprises as occupa-
-
-tionally exposed persons, these enterprises must be made aware of the relevant
+3 If the licence holder deploys persons from service or other enterprises as occupationally exposed persons, these enterprises must be made aware of the relevant
 radiological protection regulations.
+
 Art. 20
 
 Duty to provide information
@@ -849,28 +849,23 @@ Art. 23
 Determination of doses in the vicinity of enterprises with a licence
 for discharge to the environment
 
-1 In the case of enterprises with a licence for discharge to the environment in ac-
-
-cordance with Articles 111–116, the licensing authority may request an annual
+1 In the case of enterprises with a licence for discharge to the environment in accordance with Articles 111–116, the licensing authority may request an annual
 determination of the dose received by the most exposed members of the public and
 specify the requirements for the determination of radiation doses.
 2 ENSI shall issue guidelines for the determination of radiation doses for the area
-
 under its supervision.
+
 Art. 24
 
 Immission limits
 
-1 Yearly
+1 Yearly average
 
-average airborne activity concentrations in accessible locations off-site
+airborne activity concentrations in accessible locations off-site
 must not exceed the immission limits for air (LIA) specified in Annex 7.
-
 2 Weekly average activity concentrations in publicly accessible waters must not
-
 exceed the immission limits for waters (LIW) specified in Annex 7.
 3 It must be additionally ensured that ambient doses due to external radiation in
-
 dwellings, public-access buildings and workplaces are kept at such a low level that,
 taking into account residence time and all other exposure pathways, they cannot lead
 to exceedance of the dose limits for members of the public.
@@ -932,12 +927,11 @@ Justification of diagnostic or therapeutic procedures
 
 advance.
 2 The justification of existing diagnostic or therapeutic procedures must be reviewed
-
 as soon as important new knowledge on the effectiveness or consequences of such
 procedures becomes available.
 3 In collaboration with the professional bodies and sectoral associations concerned,
-
 the KSR shall prepare and publish recommendations on the justification of procedures in accordance with paragraphs 1 and 2.19
+
 Art. 29
 
 Justification of individual applications
@@ -947,7 +941,6 @@ Justification of individual applications
 diagnostic information and the case history in order to avoid unnecessary radiation
 exposures.
 2 Any person who prescribes procedures must establish and document an indication
-
 and forward this to the physician performing the procedure.
 3 Hospitals, radiology centres and referrers must prescribe procedures in accordance
 
@@ -956,7 +949,7 @@ referral guidelines based on national or international guidelines or recommendat
 
 19
 
-www.bag.admin.ch/ksr-cpr
+www.ksr-cpr.ch
 
 13
 
@@ -965,7 +958,6 @@ www.bag.admin.ch/ksr-cpr
 Protection of the Ecological Balance
 
 4 Each application must be justified in advance by the physician performing the
-
 procedure, taking into account the current state of science and technology, the indication and the characteristics of the individual involved.
 5 A diagnostic or therapeutic procedure which is not justified in accordance with
 
@@ -979,12 +971,10 @@ Radiological screening
 
 of people for the purpose of early detection of a disease, even though it is not clinically suspected in the individuals concerned. This does not include routine occupational health examinations.
 2 Radiological screening may only be carried out as part of a programme. It must be
-
 instituted by a health authority.
-3 Radiological
-
-screening must satisfy the quality requirements specified for the
+3 Radiological screening must satisfy the quality requirements specified for the
 programme by the competent health authority.
+
 Art. 31
 
 Procedures for non-medical imaging purposes
@@ -1057,7 +1047,6 @@ for every medical installation, use of the elements required for the protection
 of patients.
 
 4 The dose received by personnel must be taken into account in the optimisation
-
 process.
 5 The FDHA may issue technical optimisation provisions for the protection of pa-
 
@@ -1109,6 +1098,7 @@ them with the necessary data.
 15
 
 814.501
+
 Art. 35
 
 Protection of the Ecological Balance
@@ -1120,14 +1110,11 @@ Diagnostic reference levels
 FOPH shall publish recommendations on radiation doses for diagnostic,
 interventional or nuclear medicine examinations in the form of diagnostic reference
 levels.
-
-2 To this end, it shall conduct national surveys based on the data specified in Arti-
-
-cle 34 paragraph 2, take international recommendations into account and publish the
+2 To this end, it shall conduct national surveys based on the data specified in Article 34 paragraph 2, take international recommendations into account and publish the
 results.
 3 Licence holders must regularly review their own practices and account for any
-
 deviations from diagnostic reference levels.
+
 Art. 36
 
 Involvement of medical physicists
@@ -1161,10 +1148,8 @@ Carers and comforters
 tients in a non-professional capacity are informed about their exposure and the
 associated risks.
 2 For carers and comforters, a dose constraint of 5 mSv per year (effective dose)
-
 applies.
 3 If an exceedance of the dose constraint is determined, the licence holder must
-
 inform the person concerned.
 4 The FDHA may define specific dose constraints for particular medical procedures.
 
@@ -1211,7 +1196,6 @@ whether the patient is pregnant.
 need for the exposure in the justification. In the optimisation, both the dose to the
 unborn child and that to the mother must be taken into account.
 3 If the uterus of a pregnant patient lies within the area examined, the dose to the
-
 uterus must be documented.
 4 In the case of nuclear medicine exposures, breastfeeding patients must be informed
 
@@ -1232,8 +1216,8 @@ the quality and outcome of patient care are continuously improved.
 processes for diagnostic and therapeutic procedures involving ionising radiation, and
 comparing them with the current state of science and technology.
 3 The FOPH may order impose a clinical audit on licence holder for the following
-
 medical radiation applications every five years:
+
 a.
 
 computed tomography;
@@ -1264,11 +1248,9 @@ Coordination, preparation and conduct
 audits (Art. 189), they must be experts from various institutions and professional
 bodies.
 2 If the FOPH engages third parties for the conduct of clinical audits (Art. 189),
-
 these auditors must have many years’ professional experience in their field and must
 be independent of the audited licence holders.
 3 The FOPH shall make the necessary data concerning licence holders available to
-
 the third parties engaged.
 4 If, in the evaluation of audits, the third parties engaged discover significant devia-
 
@@ -1283,7 +1265,6 @@ Licence holders’ self-evaluation and quality manual
 graph 3 shall conduct an annual self-evaluation of their processes.
 2 They shall prepare a quality manual and present this at the audit.
 3 The quality manual must include a detailed description of at least the following
-
 points:
 
 18
@@ -1329,21 +1310,22 @@ Radiological Protection Ordinance
 814.501
 
 Section 6: Research involving Human Beings
-Art. 44
-
 Authorisations
 
-1 The conduct of human research projects involving the use of radiation sources
+Art. 44
+1
 
+The conduct of human research projects involving the use of radiation sources
 requires authorisation in accordance with Article 45 of the Human Research Act of
 30 September 201120 (HRA).
+
 2 In addition, the conduct of clinical trials of therapeutic products capable of emit-
 
 ting ionising radiation requires authorisation in accordance with Article 54 of the
 Therapeutic Products Act of 15 December 200021 (TPA).
-Art. 45
-
 Dose constraints and dose calculation
+
+Art. 45
 
 1 In research projects with no expected direct benefit, a dose constraint of 5 mSv per
 
@@ -1360,9 +1342,9 @@ count in the calculation or estimation of the dose to participants.
 into account.
 
 Section 7: Radiopharmaceuticals
-Art. 46
-
 Placing products on the market and administration
+
+Art. 46
 
 1 For the placing of products on the market and administration of radiopharmaceuti-
 
@@ -1400,10 +1382,9 @@ SR 812.21
 
 Protection of the Ecological Balance
 
-4 Radiopharmaceuticals
-
-must be labelled as such. Their package labelling must
+4 Radiopharmaceuticals must be labelled as such. Their package labelling must
 include at least the following radiological protection-related information:
+
 a.
 
 the preparation name;
@@ -1447,26 +1428,22 @@ Expert Commission for Radiopharmaceuticals
 
 commission within the meaning of Article 8a paragraph 2 of the Government and
 Administration Organisation Ordinance of 25 November 199825 (GAOO).
-2 It shall advise Swissmedic and the FOPH on radiopharmaceutical matters. It shall
-
-prepare expert reports on:
-a.
-
-applications for the marketing authorisation of radiopharmaceuticals;
-
-b.
-
-safety-related questions connected with radiopharmaceuticals.
-
-3 It is comprised of specialists from the fields of nuclear medicine, pharmaceutics,
-
-chemistry and radiological protection.
+2 It shall advise the Federal Department of Home Affairs (FDHA), Swissmedic and
+the FOPH on radiopharmaceutical matters. In particular, it has the following tasks:
 
 23
 24
 25
 
 20
+
+a.
+
+it prepares reports on applications for the marketing authorisation of radiopharmaceuticals;
+
+b.
+
+it prepares reports on safety-related questions connected with radiopharmaceuticals;
 
 These guidelines (in English) can be accessed free of charge on the EANM website at
 www.eanm.org.
@@ -1476,7 +1453,14 @@ SR 172.010.1
 
 Radiological Protection Ordinance
 
+c.
+
 814.501
+
+it advises the FHHA on the amendment of Annex 1 of the Therapeutic Products Ordinance of 21 September 201826.27
+
+It is comprises specialists from the fields of nuclear medicine, pharmaceutics,
+chemistry and radiological protection.
 
 Section 8: Medical Radiation Incident
 Art. 49
@@ -1493,9 +1477,7 @@ Art. 50
 Duties
 
 1 Licence holders must keep a record of medical radiation incidents.
-2 They must, with an interdisciplinary working group, regularly analyse any inci-
-
-dents which have occurred and make the operational adjustments required to prevent
+2 They must, with an interdisciplinary working group, regularly analyse any incidents which have occurred and make the operational adjustments required to prevent
 similar incidents.
 3 They must report the following medical radiation incidents to the supervisory
 
@@ -1516,6 +1498,19 @@ than 100 mSv.
 4 In the case of medical radiation incidents as specified in paragraph 3, the licence
 
 holder must conduct an investigation and submit a report in accordance with Article 129.
+
+26
+27
+
+SR 821.212.21
+Amended by Annex 6 No II 4 of the Therapeutic Products Ordinance of 21 Sept. 2018, in
+force since 1 Jan. 2019 (AS 2018 3577).
+
+21
+
+814.501
+
+Protection of the Ecological Balance
 
 Chapter 5: Occupational Exposures
 Section 1: Occupationally Exposed Persons
@@ -1541,18 +1536,9 @@ c.
 work or undergo training at least once a week in supervised areas as defined
 in Article 85 and may thus be exposed to an increased ambient dose rate.
 
-21
-
-814.501
-
-Protection of the Ecological Balance
-
-2 Persons
-
-who are subject solely to radon exposure at their workplace are only
+2 Persons who are subject solely to radon exposure at their workplace are only
 deemed to be occupationally exposed if they may thereby accumulate an effective
 dose of more than 10 mSv per year (Art. 167 para. 3).
-
 3 The licence holder, or in the case of aircrew the aircraft operator, shall designate all
 
 occupationally exposed persons within the enterprise.
@@ -1588,6 +1574,8 @@ Categories
 posed persons into categories A and B in accordance with paragraphs 2–4.
 2 Category A comprises persons who:
 
+22
+
 a.
 
 may accumulate the following doses per calendar year in the course of their
@@ -1605,13 +1593,16 @@ c.
 
 work as internal personnel at a nuclear installation.
 
-3 Category B comprises all occupationally exposed persons not belonging to catego-
+Radiological Protection Ordinance
 
-ry A.
+814.501
+
+3 Category B comprises all occupationally exposed persons not belonging to category A.
+
 4 Persons engaged in activities where the risk of accumulating doses as specified in
-
 paragraph 2 letter a is negligible shall be assigned to category B for the performance
 of these activities. This includes in particular activities:
+
 a.
 
 involving the operation of diagnostic X-ray systems in medical, dental and
@@ -1625,26 +1616,15 @@ as occupationally exposed aircrew.
 
 the conditions specified in paragraph 2, they may request the supervisory authority
 to assign the persons performing this activity to category B.
-Art. 53
-
 Young people and pregnant or breastfeeding women
 
+Art. 53
+
 1 Persons aged under 16 years must not be occupationally exposed.
-
-22
-
-Radiological Protection Ordinance
-
-814.501
-
 2 For persons aged between 16 and 18 years and for pregnant women, the dose limits
-
 specified in Article 57 apply.
-3 From the time when a pregnancy becomes known until its completion, the radia-
-
-tion exposure of the pregnant woman must be determined monthly.
+3 From the time when a pregnancy becomes known until its completion, the radiation exposure of the pregnant woman must be determined monthly.
 4 The FDHA shall specify, in consultation with ENSI, when pregnant women must
-
 be additionally equipped with an active personal dosimeter.
 5 Pregnant women must, if they so request, be exempted from the following activi-
 
@@ -1662,9 +1642,8 @@ c.
 from activities which may only be performed by an occupationally exposed
 person in category A.
 
-6 Breastfeeding women must not perform any work with radioactive material involv-
+6 Breastfeeding women must not perform any work with radioactive material involving an increased risk of intakes.
 
-ing an increased risk of intakes.
 Art. 54
 
 Aircrew
@@ -1677,9 +1656,19 @@ Medical monitoring
 
 1 The licence holder must have medical assessments conducted in accordance with
 
-Article 11a of the Ordinance of 19 December 198326 on Accident Prevention (APO).
-2 Suva may subject employees to the preventive occupational medicine provisions
+Article 11a of the Ordinance of 19 December 198328 on Accident Prevention (APO).
 
+28
+
+SR 832.30
+
+23
+
+814.501
+
+Protection of the Ecological Balance
+
+2 Suva may subject employees to the preventive occupational medicine provisions
 specified in Articles 70–89 APO.
 
 Section 2: Dose Restrictions
@@ -1695,17 +1684,6 @@ Dose limits
 authority, the limit for the effective dose may be up to 50 mSv per calendar year,
 provided that the cumulative dose over five consecutive years, including the current
 year, is less than 100 mSv.
-
-26
-
-SR 832.30
-
-23
-
-814.501
-
-Protection of the Ecological Balance
-
 3 For such persons, the equivalent dose must not exceed the following limits:
 
 a.
@@ -1730,9 +1708,9 @@ Dose limit for young people and pregnant women
 
 6 mSv per calendar year.
 2 Pregnant women may only be deployed as occupationally exposed persons if it is
-
 assured that, from the time when a pregnancy becomes known until its completion,
 the effective dose to the unborn child does not exceed 1 mSv.
+
 Art. 58
 
 Measures to be taken if dose limits are exceeded
@@ -1753,11 +1731,17 @@ skin, hands and feet.
 2 The right of the supervisory authority to grant approval in accordance with Article
 
 56 paragraph 2 is reserved.
-3 If the dose limit specified in Article 57 paragraph 2 is exceeded, the women con-
+3
 
-cerned must not, for the remainder of their pregnancy, be deployed in controlled or
+If the dose limit specified in Article 57 paragraph 2 is exceeded, the women concerned must not, for the remainder of their pregnancy, be deployed in controlled or
 supervised areas as defined in Articles 80 and 85.
+24
+
+Radiological Protection Ordinance
+
 Art. 59
+
+814.501
 
 Medical surveillance in the event of exceedance of dose limits
 
@@ -1769,8 +1753,6 @@ shall decide whether the person concerned must be placed under medical surveilla
 the results of his or her investigation and propose measures to be adopted. If the
 person concerned is an employee, the physician shall also inform Suva.
 3 The physician shall report to the supervisory authority:
-
-24
 
 a.
 
@@ -1784,10 +1766,6 @@ declare the person unfit for radiation work;
 c.
 
 biological dosimetry data.
-
-Radiological Protection Ordinance
-
-814.501
 
 4 If the person concerned is an employee, the physician shall also report the data to
 
@@ -1805,11 +1783,10 @@ Dose constraints
 case of aircrew the aircraft operator, shall specify dose constraints for occupationally
 exposed persons.
 2 The principle of optimisation is deemed to be satisfied where activities do not lead
+
 to an effective dose of more than 100 µSv per calendar year for occupationally
 exposed persons.
-3 If a dose constraint is exceeded, the working practice must be reviewed and radio-
-
-logical protection improved.
+3 If a dose constraint is exceeded, the working practice must be reviewed and radiological protection improved.
 
 Section 3: Determination of Radiation Doses (Dosimetry)
 Art. 61
@@ -1830,38 +1807,34 @@ b.
 
 no appropriate dose monitoring system is available, but enhanced radiological protection measures are taken.
 
-4 The FDHA shall specify, in consultation with ENSI, how and at what intervals
-
-internal radiation exposure is to be determined. In doing so, it shall take into account
-the working conditions and the type of radionuclides used.
-5 It shall specify, in consultation with ENSI, when a second, independent dosimetry
-
-system fulfilling an additional function must be used.
-Art. 62
-
-Determination of radiation doses by calculation
-
-1 In cases where individual dose measurement is not suitable, the licence holder
-
-must determine the radiation dose by calculation; this requires the approval of the
-supervisory authority.
-2 The
-
-FDHA, in consultation with ENSI, shall issue provisions concerning the
-determination of radiation doses by calculation.
-
 25
 
 814.501
 
 Protection of the Ecological Balance
 
+4 The FDHA shall specify, in consultation with ENSI, how and at what intervals
+internal radiation exposure is to be determined. In doing so, it shall take into account
+the working conditions and the type of radionuclides used.
+5 It shall specify, in consultation with ENSI, when a second, independent dosimetry
+system fulfilling an additional function must be used.
+
+Determination of radiation doses by calculation
+
+Art. 62
+
+1 In cases where individual dose measurement is not suitable, the licence holder
+
+must determine the radiation dose by calculation; this requires the approval of the
+supervisory authority.
+2 The FDHA, in consultation with ENSI, shall issue provisions concerning the
+determination of radiation doses by calculation.
 3 In the case of aircrew, aircraft operators may themselves determine radiation doses
 by calculation. The software used for this purpose must reflect the state of the art.
 
-Art. 63
-
 Reporting threshold per monitoring period
+
+Art. 63
 
 1 For occupationally exposed persons at enterprises licensed by the FOPH, the fol-
 
@@ -1881,14 +1854,12 @@ c.
 2 When a reporting threshold is reached, the reporting duties specified in Article 65
 
 paragraph 1 letter c and Article 69 letter b arise.
-Art. 64
-
 Duties of licence holders or aircraft operators with regard to personal
 dosimetry
 
-1 Licence holders, or, in the case of aircrew, aircraft operators, must have the radia-
+Art. 64
 
-tion exposure of all occupationally exposed persons within the enterprise determined
+1 Licence holders, or, in the case of aircrew, aircraft operators, must have the radiation exposure of all occupationally exposed persons within the enterprise determined
 by an approved personal dosimetry service. They may also themselves determine
 doses by calculation as specified in Article 62 or carry out triage measurements to
 detect internal radiation exposure.
@@ -1912,6 +1883,10 @@ c.
 provide Suva with the operational, personal and dosimetry data required for
 preventive occupational medicine;
 
+Radiological Protection Ordinance
+
+814.501
+
 d.
 
 when a reporting threshold as specified in Article 63 is reached, provide the
@@ -1930,19 +1905,15 @@ report directly to the Central Dose Registry doses accumulated by occupationally
 Swiss personal dosimetry service; the report must be submitted within a
 month after the end of the assignment in a form prescribed by the FOPH.
 
-Radiological Protection Ordinance
-
 Art. 65
-
-814.501
 
 Duties of licence holders or aircraft operators when radiation doses
 are determined by calculation
 
 1 If radiation doses are determined by calculation within the enterprise as specified
-
 in Article 62, licence holders, or, in the case of aircrew, aircraft operators, must
 report:
+
 a.
 
 the data specified in Article 73: to the Central Dose Registry (Art. 72);
@@ -1960,9 +1931,7 @@ d.
 
 a suspected exceedance of a dose limit: within one working day, to the supervisory authority and, if the person concerned is an employee, to Suva.
 
-2 For enterprises within the area supervised by ENSI, this authority shall issue addi-
-
-tional guidelines concerning the reporting of radiation doses determined by calculation.
+2 For enterprises within the area supervised by ENSI, this authority shall issue additional guidelines concerning the reporting of radiation doses determined by calculation.
 
 Section 4: Personal Dosimetry Services
 Art. 66
@@ -1973,7 +1942,6 @@ Requirements for approval
 
 personal dosimetry service must be approved by the competent authority
 (Art. 68).
-
 2 It shall be approved if the following requirements are met:
 
 a.
@@ -1988,15 +1956,19 @@ c.
 
 It demonstrates to the competent authority that it has, and implements, a
 quality assurance programme.
+27
+
+814.501
 
 d.
+
+Protection of the Ecological Balance
 
 The measurement system reflects the state of the art and can be related to
 appropriate standards through an unbroken chain of comparisons.
 
-3 If a personal dosimetry service is accredited for personal dosimetry, the require-
+3 If a personal dosimetry service is accredited for personal dosimetry, the requirements specified in paragraph 2 letters c and d are deemed to be met.
 
-ments specified in paragraph 2 letters c and d are deemed to be met.
 Art. 67
 
 Approval procedure and term
@@ -2007,12 +1979,7 @@ review, whether a personal dosimetry service meets the requirements for approval
 may engage third parties for this purpose.
 2 Approval may be granted for a maximum of five years.
 
-27
-
-814.501
 Art. 68
-
-Protection of the Ecological Balance
 
 Competent authorities
 
@@ -2032,14 +1999,16 @@ or largely within the area supervised by this authority
 
 competent authorities shall jointly decide which of them is to be responsible for
 approval.
-3 The competent authorities must not operate any personal dosimetry services them-
+3 The competent authorities must not operate any personal dosimetry services themselves.
 
-selves.
 Art. 69
 
 Reporting duties of the personal dosimetry service
 
 The personal dosimetry service has the following reporting duties:
+
+28
+
 a.
 
 Within a month after the end of the monitoring period, it shall report the data
@@ -2062,13 +2031,16 @@ In the event of a suspected exceedance of a dose limit, the personal dosimetry s
 working day. If the person concerned is an employee, it shall also inform
 Suva.
 
-d.
+Radiological Protection Ordinance
 
-For personal dosimetry services approved by ENSI, this authority shall issue
-reporting guidelines.
+d.
 
 Art. 70
 
+814.501
+
+For personal dosimetry services approved by ENSI, this authority shall issue
+reporting guidelines.
 Further duties of the personal dosimetry service
 
 1 The personal dosimetry service must retain the dose values and personal details, as
@@ -2082,12 +2054,6 @@ at its own expense in intercomparison exercises.
 
 petent authority, its clients and the supervisory authorities responsible for its clients
 at least six months’ advance notice.
-28
-
-Radiological Protection Ordinance
-
-814.501
-
 4 The personal dosimetry service ceasing its activities shall transfer its archived data
 to the new personal dosimetry services designated by its clients.
 5 In exceptional cases, the competent authority shall determine the steps to be taken.
@@ -2137,6 +2103,12 @@ a.
 to review at any time the doses accumulated per monitoring period for each
 occupationally exposed person in Switzerland;
 
+29
+
+814.501
+
+Protection of the Ecological Balance
+
 b.
 
 to conduct statistical analyses and evaluate the effectiveness of the provisions of this Ordinance;
@@ -2144,10 +2116,9 @@ to conduct statistical analyses and evaluate the effectiveness of the provisions
 c.
 
 to ensure data retention.
+Data processed
 
 Art. 73
-
-Data processed
 
 1 The following data concerning occupationally exposed persons shall be stored in
 
@@ -2160,16 +2131,10 @@ b.
 
 date of birth;
 
-29
-
-814.501
-
-Protection of the Ecological Balance
-
 c.
 
 insurance number as specified in Article 50c of the Federal Act of
-20 December 194627 on the Old-Age and Survivors’ Insurance;
+20 December 194629 on the Old-Age and Survivors’ Insurance;
 
 d.
 
@@ -2198,9 +2163,9 @@ category (A or B).
 2 For persons working in Switzerland only temporarily, the doses determined in
 
 Switzerland shall be recorded.
-Art. 74
-
 Access rights
+
+Art. 74
 
 The following shall have direct electronic access to data in the Central Dose Registry:
 a.
@@ -2229,22 +2194,27 @@ dosimetry.
 2 The reports shall be published by the FOPH. It shall ensure that the persons con-
 
 cerned are not identifiable.
-Art. 76
+
+29
+
+30
+
+SR 831.10
+
+Radiological Protection Ordinance
+
+814.501
 
 Use of data for research projects
+
+Art. 76
 
 1 The FOPH may use, or make available to third parties on request, the personal data
 
 stored in the Central Dose Registry for research projects concerning the effects of
-radiation and radiological protection. The provisions of the HRA28 are applicable.
+radiation and radiological protection. The provisions of the HRA30 are applicable.
 2 The FOPH shall only make the personal data available in an anonymised form,
-
 unless the applicant demonstrates that:
-
-27
-28
-
-30
 
 a.
 
@@ -2253,13 +2223,6 @@ the persons concerned have consented to the disclosure of their data; or
 b.
 
 the applicant has been granted authorisation by the responsible ethics committee in accordance with Article 45 of the HRA.
-
-SR 831.10
-SR 810.30
-
-Radiological Protection Ordinance
-
-814.501
 
 Section 6: Technical Provisions for Personal Dosimetry
 Art. 77
@@ -2295,19 +2258,31 @@ controlled or supervised areas.
 tion of sealed radioactive sources, must be carried out within controlled areas in
 rooms which are designed as working areas as specified in Article 81.
 3 For rooms and locations within supervised or controlled areas where contamination
-
 of surfaces or indoor air or increased ambient dose rates may occur, the supervisory
 authority may order a classification into zones as specified in Article 82 and dispense with the establishment of working areas.
+
+30
+
+SR 810.30
+
+31
+
+814.501
+
 Art. 79
+
+Protection of the Ecological Balance
 
 Restriction of ambient doses
 
-1 The room or area in which installations are operated or radioactive material is
+1
 
+The room or area in which installations are operated or radioactive material is
 handled must be designed or shielded in such a way that no limits are exceeded.
-2 At
 
-locations outside of controlled and supervised areas where members of the
+2
+
+At locations outside of controlled and supervised areas where members of the
 public may be continuously present, the weekly ambient dose must not exceed
 0.02 mSv. At locations where people are not continuously present, this value may be
 exceeded by up to a factor of five.
@@ -2320,12 +2295,6 @@ must be taken into account.
 5 The FDHA, in consultation with ENSI, shall specify guidance values for the ambi-
 
 ent dose within and outside of controlled and supervised areas.
-
-31
-
-814.501
-
-Protection of the Ecological Balance
 
 Section 2: Controlled Areas
 Art. 80
@@ -2361,9 +2330,9 @@ trolled areas if this is appropriate for organisational reasons.
 authorised persons.
 5 Controlled areas must be clearly delimited and marked as specified in Annex 8.
 6 The licence holder must supervise compliance with guidance values for ambient
-
 dose rates, contamination and indoor air activity concentrations, and compliance
 with protection measures and safety provisions within controlled areas.
+
 Art. 81
 
 Working areas
@@ -2371,6 +2340,13 @@ Working areas
 1 Working areas must be established within a controlled area in separate rooms
 
 reserved for these purposes.
+
+32
+
+Radiological Protection Ordinance
+
+814.501
+
 2 They shall be classified into the following types, according to the activity of the
 
 radioactive materials handled per operation or per day:
@@ -2397,20 +2373,12 @@ grounds, provided that radiological protection is assured.
 
 risk of intakes, increase the values specified in paragraph 2 by up to a factor of 10,
 provided that radiological protection is assured.
-
-32
-
-Radiological Protection Ordinance
-
-814.501
-
 6 The supervisory authority may in individual cases, taking into account the risk of
 
 intakes, assign working areas to a different type from that specified in paragraph 2,
 provided that only activities involving a low risk of inhalation are carried out therein.
-7 The FDHA, in consultation with ENSI, shall issue the necessary regulations con-
+7 The FDHA, in consultation with ENSI, shall issue the necessary regulations concerning protection measures.
 
-cerning protection measures.
 Art. 82
 
 Zones
@@ -2423,11 +2391,9 @@ degree of contamination present or to be expected.
 elevated ambient dose rates, areas with maximum permissible ambient dose rates
 must be established and designated as specified in Annex 10.
 3 The supervisory authority may in exceptional cases approve other zone and area
-
 types if radiological protection is equally well or better assured.
-4 The FDHA, in consultation with ENSI, shall issue regulations concerning protec-
+4 The FDHA, in consultation with ENSI, shall issue regulations concerning protection measures for the various zone and area types.
 
-tion measures for the various zone and area types.
 Art. 83
 
 Treatment after discontinuation of activities
@@ -2439,14 +2405,19 @@ remaining material, the licence holder must ensure that the clearance measuremen
 criteria specified in Article 106 are met and the immission limits specified in Article
 24 are not exceeded.
 2 The licence holder must demonstrate to the supervisory authority that the duty
-
 specified in paragraph 1 is fulfilled.
 3 The licence holder may only use the controlled areas concerned for other purposes
 
 after approval has been granted by the supervisory authority.
-Art. 84
+33
+
+814.501
+
+Protection of the Ecological Balance
 
 Guidance values for contamination
+
+Art. 84
 
 1 Before persons leave, or materials are removed from, controlled areas, it must be
 
@@ -2456,20 +2427,12 @@ Article 106 apply.
 10 times the guidance value specified in Annex 3 Column 12, decontamination
 measures must be implemented or other appropriate protection measures adopted.
 3 If, in controlled areas, part of the contamination will remain attached to the surface
-
 under foreseeable conditions of handling, the guidance values specified in Annex 3
 Column 12 shall only apply to the transferable contamination.
-
-33
-
-814.501
-
-Protection of the Ecological Balance
 
 Section 3: Supervised Areas
 Art. 85
 1 Supervised areas means areas which are subject to specific requirements for the
-
 purpose of protecting against exposures to ionising radiation from the operation of
 installations or the handling of sealed radioactive sources.
 2 The following are to be established as supervised areas:
@@ -2489,7 +2452,6 @@ areas in which persons may accumulate an effective dose of more than
 1 mSv per calendar year from external radiation exposure.
 
 3 The licence holder must ensure that, if elevated ambient dose rates occur during
-
 the operation of installations or the handling of sealed radioactive sources, only
 authorised persons can be present in supervised areas.
 4 The licence holder must monitor compliance with the guidance values for ambient
@@ -2505,23 +2467,25 @@ aircrew.
 
 ment of supervised areas is not necessary.
 
-Section 4: Duties when handling Radiation Sources
-Art. 86
+34
 
+Radiological Protection Ordinance
+
+814.501
+
+Section 4: Duties when handling Radiation Sources
 Inventory, record-keeping and reporting duties
 
-1 When handling sealed radioactive sources, licence holders must maintain an inven-
+Art. 86
+1
 
-tory.
+When handling sealed radioactive sources, licence holders must maintain an inventory.
 2 They must keep records of the purchase, use, transfer and disposal of radioactive
 
 materials.
 3 They must report annually to the supervisory authority on their trade in radiation
 
 sources, providing the following information:
-
-34
-
 a.
 
 the name of the radionuclides, their activity, the date of activity determination, and their chemical and physical form;
@@ -2531,8 +2495,6 @@ b.
 the name of the equipment or articles containing radioactive sources, with
 details of the radionuclides, their activity and the date of activity determination;
 
-Radiological Protection Ordinance
-
 c.
 
 the name of the installations and the associated parameters;
@@ -2540,8 +2502,6 @@ the name of the installations and the associated parameters;
 d.
 
 the addresses and licence numbers of domestic clients.
-
-814.501
 
 4 The licensing authority may specify additional record-keeping and reporting duties
 
@@ -2583,30 +2543,26 @@ Measuring instruments for ionising radiation
 1 Licence holders must ensure that the enterprise has the necessary number of suita-
 
 ble measuring instruments for ionising radiation.
-2 In rooms or areas where radiation sources are handled or operated and a related
-
-hazard exists, suitable measuring instruments for ionising radiation must be available at all times to monitor dose rates and surface or airborne contamination.
-Art. 90
-
-Requirements for measuring instruments for ionising radiation
-
-Measuring instruments for ionising radiation are governed by the Measuring Instruments Ordinance of 15 February 200629 and the implementing provisions issued by
-the Federal Department of Justice and Police (FDJP) in consultation with the FDHA
-and the Federal Department of the Environment, Transport, Energy and Communications (DETEC).
-
-29
-
-SR 941.210
-
 35
 
 814.501
-Art. 91
 
 Protection of the Ecological Balance
 
+2 In rooms or areas where radiation sources are handled or operated and a related
+
+hazard exists, suitable measuring instruments for ionising radiation must be available at all times to monitor dose rates and surface or airborne contamination.
+Requirements for measuring instruments for ionising radiation
+
+Art. 90
+
+Measuring instruments for ionising radiation are governed by the Measuring Instruments Ordinance of 15 February 200631 and the implementing provisions issued by
+the Federal Department of Justice and Police (FDJP) in consultation with the FDHA
+and the Federal Department of the Environment, Transport, Energy and Communications (DETEC).
 Requirements for the use of measuring instruments for ionising
 radiation
+
+Art. 91
 
 The FDHA, in consultation with ENSI, shall specify:
 a.
@@ -2649,29 +2605,28 @@ Marking
 1 Sealed radioactive sources and their containers must be marked in such a way as to
 
 permit identification of the source at any time.
+31
+
+36
+
+SR 941.210
+
+Radiological Protection Ordinance
+
+814.501
+
 2 The manufacturer or supplier of a high-activity sealed source as defined in Arti-
 
 cle 96 must ensure that it can be identified by a unique number. This number must
 be engraved or stamped on the source and on the source container.
 3 The radionuclide, activity, date of manufacture and measurement, and if appropri-
 
-ate the classification according to ISO 291930, must be immediately apparent or
+ate the classification according to ISO 291932, must be immediately apparent or
 ascertainable from the marking.
 4 The supervisory authority may grant exemptions from paragraphs 1–3 if marking is
-
 not practicable or if reusable source containers are used.
-30
-
-36
-
-ISO 2919: 2012, Radiological protection – Sealed radioactive sources – General requirements and classification. The ISO standards referred to in this Ordinance can be consulted
-free of charge at the Federal Office of Public Health, CH 3003 Bern. They can be purchased from the Swiss Association for Standardization, Bürglistrasse 29, CH-8400 Winterthur; www.snv.ch.
-
-Radiological Protection Ordinance
 
 Art. 95
-
-814.501
 
 Further requirements for placing on the market
 
@@ -2680,11 +2635,10 @@ Further requirements for placing on the market
 for leak tightness and absence of contamination. Testing must be carried out by a
 body accredited for this activity or recognised by the supervisory authority.
 2 The capsule of sealed radioactive sources whose activity is greater than 100 times
+the licensing limit must comply with the requirements of ISO 291933 for the intended application and be classified accordingly.
+3 In
 
-the licensing limit must comply with the requirements of ISO 291931 for the intended application and be classified accordingly.
-3 In justified cases, the supervisory authority may grant exemptions from para-
-
-graphs 1 and 2 or require additional quality tests.
+justified cases, the supervisory authority may grant exemptions from paragraphs 1 and 2 or require additional quality tests.
 
 Section 7: High-Activity Sealed Sources
 Art. 96
@@ -2702,6 +2656,10 @@ Inventory
 high-activity sealed sources in their possession.
 2 The inventory shall include:
 
+32
+
+33
+
 a.
 
 the identification number;
@@ -2709,6 +2667,23 @@ the identification number;
 b.
 
 the supplier;
+
+ISO 2919: 2012-02-15, Radiological protection – Sealed radioactive sources – General
+requirements and classification. The ISO standards referred to in this Ordinance can be
+consulted free of charge at the Federal Office of Public Health, CH 3003 Bern. They can
+be purchased from the Swiss Association for Standardization, Bürglistrasse 29, CH-8400
+Winterthur; www.snv.ch.
+ISO 2919: 2012-02-15, Radiological protection – Sealed radioactive sources – General
+requirements and classification. The ISO standards referred to in this Ordinance can be
+consulted free of charge at the Federal Office of Public Health, CH 3003 Bern. They can
+be purchased from the Swiss Association for Standardization, Bürglistrasse 29, CH-8400
+Winterthur; www.snv.ch.
+
+37
+
+814.501
+
+Protection of the Ecological Balance
 
 c.
 
@@ -2724,9 +2699,9 @@ the activity of the source at the time of production, first placing on the marke
 
 3 The licensing authority shall continuously update the inventory.
 
-Art. 98
-
 Requirements
+
+Art. 98
 
 1 Before a licence is granted for handling high-activity sealed sources, the applicant
 
@@ -2735,31 +2710,17 @@ disposal.
 2 The licence holder shall verify at least once a year that each high-activity sealed
 
 source and, where relevant, its protective container is in good condition and is still
-31
-
-ISO 2919: 2012, Radiological protection – Sealed radioactive sources – General requirements and classification. The ISO standards referred to in this Ordinance can be consulted
-free of charge at the Federal Office of Public Health, CH 3003 Bern. They can be purchased from the Swiss Association for Standardization, Bürglistrasse 29, CH-8400 Winterthur; www.snv.ch.
-
-37
-
-814.501
-
-Protection of the Ecological Balance
-
 present at its place of use or storage. The licence holder shall report the results of the
 inspection to the licensing authority.
-Art. 99
-
 Safety and security
 
+Art. 99
 1 For
 
 each high-activity sealed source, the licence holder shall define adequate
 measures and procedures aimed at preventing unauthorised access to or loss or theft
 of the source or its damage by fire, and shall document the measures and procedures.
-
 2 The FDHA, in consultation with ENSI, shall define the principles for the structural,
-
 technical, organisational and administrative requirements for safety and security
 measures.
 
@@ -2780,10 +2741,15 @@ are regularly inspected and maintained.
 display and image documentation equipment, nuclear medicine examination systems
 and activimeters.
 3 The FDHA may, in consultation with ENSI, define the minimum scope and the
-
 periodicity of testing, the minimum scope of the quality assurance programme and
 the requirements for the implementing bodies. It shall take into account national and
 international quality assurance standards.
+
+38
+
+Radiological Protection Ordinance
+
+814.501
 
 Section 9:
 Transport and Import, Export and Transit of Radioactive Material
@@ -2803,8 +2769,6 @@ provide evidence that they have and implement an appropriate quality assurance p
 
 2 The consignors and transporters of radioactive material must:
 
-38
-
 a.
 
 each, in advance, designate a person responsible for quality assurance and
@@ -2814,10 +2778,6 @@ b.
 
 make sure that the transport containers or packaging materials comply with
 the relevant regulations and are properly maintained.
-
-Radiological Protection Ordinance
-
-814.501
 
 3 If the consignors and transporters have in place a quality assurance system for the
 
@@ -2853,7 +2813,7 @@ lowest licensing limits must be indicated);
 
 c.
 
-the total activity per radionuclide in Bq32;
+the total activity per radionuclide in Bq34;
 
 d.
 
@@ -2864,9 +2824,18 @@ in Switzerland.
 
 or in a duty-free warehouse, the depositor must present to the customs office a
 licence as specified in Article 28 of the RPA.
-4 The licensing authority may request that a separate licence application be submit-
 
-ted for each import, export and transit of high-activity sealed sources.
+34
+
+Bq = becquerel
+
+39
+
+814.501
+
+Protection of the Ecological Balance
+
+4 The licensing authority may request that a separate licence application be submitted for each import, export and transit of high-activity sealed sources.
 
 Section 10: Orphan Radioactive Materials
 Art. 104
@@ -2879,16 +2848,7 @@ and, if such materials are detected, to secure the recyclable materials or waste
 appropriate location. This applies in particular to:
 a.
 
-32
-
 enterprises where municipal wastes or wastes of similar composition are incinerated;
-Bq = becquerel
-
-39
-
-814.501
-
-Protection of the Ecological Balance
 
 b.
 
@@ -2914,7 +2874,7 @@ material discharged to the environment in accordance with Articles 111–
 b.
 
 material cleared or discharged to the environment in accordance with the
-Radiological Protection Ordinance of 22 June 199433;
+Radiological Protection Ordinance of 22 June 199435;
 
 c.
 
@@ -2931,6 +2891,20 @@ Clearance measurement and other clearance methods
 1 Licence holders may clear the handling of material from mandatory licensing and
 
 supervision if they demonstrate by a measurement (clearance measurement) that:
+
+35
+
+40
+
+[AS 1994 1947, 1995 4959 No II 2, 1996 2129, 2000 107 934 2894, 2001 3294
+No II 7, 2005 601 Annex 7 No 3 2885 Annex No 7, 2007 1469 Annex 4 No 44 5651,
+2008 3153 Art. 10 No 2 5747 Annex No 22, 2010 5191 Art. 20 No 4 5395 Annex 2 No II
+3, 2011 5227 No I 2.7, 2012 7065 No I 5 7157, 2013 3041 No I 5 3407 Annex 6 No 3]
+
+Radiological Protection Ordinance
+
+814.501
+
 a.
 
 the maximum ambient dose rate at a distance of 10 cm from the surface, allowing for natural radiation, is less than 0.1 µSv per hour; and
@@ -2943,7 +2917,6 @@ one of the following requirements is met:
 specific activity is equal to the clearance limit.
 
 2 If persons may be contaminated when handling material cleared in accordance with
-
 paragraph 1, it must additionally be ensured by a measurement that the surface
 contamination guidance value specified in Annex 3 Column 12 is complied with.
 3 For the averaging of the values measured in accordance with paragraphs 1 and 2 to
@@ -2951,11 +2924,6 @@ contamination guidance value specified in Annex 3 Column 12 is complied with.
 ensure non-exceedance of the clearance limit or the surface contamination guidance
 values specified in Annex 3 Column 12, the following quantities must be complied
 with:
-
-33
-
-40
-
 a.
 
 for the measurement of activity: 100 kg;
@@ -2963,15 +2931,6 @@ for the measurement of activity: 100 kg;
 b.
 
 for the measurement of surface contamination: 100 cm2.
-
-[AS 1994 1947, 1995 4959 No II 2, 1996 2129, 2000 107 934 2894, 2001 3294
-No II 7, 2005 601 Annex 7 No 3 2885 Annex No 7, 2007 1469 Annex 4 No 44 5651,
-2008 3153 Art. 10 No 2 5747 Annex No 22, 2010 5191 Art. 20 No 4 5395 Annex 2 No II
-3, 2011 5227 No I 2.7, 2012 7065 No I 5 7157, 2013 3041 No I 5 3407 Annex 6 No 3]
-
-Radiological Protection Ordinance
-
-814.501
 
 4 In justified cases, the supervisory authority may approve values higher than those
 
@@ -2994,8 +2953,9 @@ one of the following requirements is met:
 2. the supervisory authority has approved the models and calculations
 used to demonstrate that the clearance limit is not exceeded.
 
-6 The supervisory authority may define the conditions under which the results of a
+6
 
+The supervisory authority may define the conditions under which the results of a
 clearance measurement must be reported to it prior to the clearance of the materials.
 Art. 107
 
@@ -3004,6 +2964,12 @@ Prohibition of mixtures
 It is not permissible to mix radioactive materials with other materials so that the
 handling of the mixture is not subject to mandatory licensing and supervision. This
 is without prejudice to Articles 111–116 and 169.
+
+41
+
+814.501
+
+Protection of the Ecological Balance
 
 Chapter 7: Radioactive Waste
 Section 1: Principle
@@ -3032,12 +2998,6 @@ a.
 
 monitor their radioactive waste holdings
 
-41
-
-814.501
-
-Protection of the Ecological Balance
-
 b.
 
 document the activity levels relevant for subsequent treatment and the composition;
@@ -3063,6 +3023,9 @@ under the supervision of the licence holder.
 
 approval of the licensing authority and without specific licensing in accordance with
 Article 112 paragraph 2 if:
+
+42
+
 a.
 
 the maximum ambient dose rate at a distance of 10 cm from the surface, allowing for natural radiation, is less than 0.1 µSv per hour;
@@ -3075,6 +3038,10 @@ c.
 
 the total activity per week and licence is not greater than the activity of
 10 kg of a material whose specific activity is equal to the clearance limit.
+
+Radiological Protection Ordinance
+
+814.501
 
 5 Prior to the discharge of radioactive waste, labels, hazard warning symbols or other
 
@@ -3091,7 +3058,6 @@ atmosphere or in wastewater to surface waters.
 where appropriate, discharge activity concentrations for each discharge site on a
 case-by-case basis.
 3 It shall specify the discharge rates and discharge activity concentrations in such a
-
 way that the source-related dose constraint in accordance with Article 13 paragraph
 3 and the immission limits in accordance with Article 24 are not exceeded.
 4 It may increase by up to a factor of three the discharge activity concentrations in
@@ -3099,14 +3065,7 @@ way that the source-related dose constraint in accordance with Article 13 paragr
 accordance with paragraphs 2 and 3 for discharges into sewers if it can be assured
 that appropriate dilution is guaranteed at all times prior to discharge into publicly
 accessible waters.
-
-42
-
-Radiological Protection Ordinance
-
 Art. 113
-
-814.501
 
 Control measures
 
@@ -3122,8 +3081,8 @@ special measurements as part of immission monitoring and to report the results.
 
 background radiation measurements be carried out before operations are commenced.
 5 The licence holder may, with the approval of the supervisory authority, engage
-
 external bodies to carry out monitoring measurements.
+
 Art. 114
 
 Landfilling with the approval of the licensing authority
@@ -3142,6 +3101,13 @@ as a result of the disposal.
 
 2 The FOPH shall monitor compliance with the permissible effective dose via the
 sampling and measurement programme specified in Article 193.
+
+43
+
+814.501
+
+Protection of the Ecological Balance
+
 3 The specific activity of radioactive waste thus disposed of must not exceed 100
 times the clearance limit and, for waste containing artificial radium, 1000 times the
 clearance limit.
@@ -3168,19 +3134,13 @@ The licensing authority may specify conditions for recycling radioactive waste, 
 particular metals, with a specific activity no greater than 10 times the clearance limit
 if it can be assured that the materials arising after the planned recycling do not
 exceed the clearance limit.
-
-43
-
-814.501
 Art. 116
-
-Protection of the Ecological Balance
 
 Incineration with the approval of the licensing authority
 
 1 Combustible radioactive waste may, with the approval of the licensing authority, be
 
-incinerated at thermal waste treatment plants in accordance with the Waste Ordinance of 4 December 201534 if:
+incinerated at thermal waste treatment plants in accordance with the Waste Ordinance of 4 December 201536 if:
 a.
 
 compliance with the clearance limit can be demonstrated by monitoring of
@@ -3208,6 +3168,16 @@ Decay storage
 
 or less must, whenever possible, be retained at the sites where it arises until its
 activity has decayed to such an extent that it can be measured for clearance in accordance with Article 106 or discharged within the licensed discharge rate in accordance with Article 112 paragraph 2.
+36
+
+44
+
+SR 814.600
+
+Radiological Protection Ordinance
+
+814.501
+
 2 In the absence of an alternative that is more favourable overall for people and the
 
 environment, radioactive waste whose activity, as a result of radioactive decay, will
@@ -3228,20 +3198,9 @@ b.
 marked and provided with documentation indicating the type of waste, activity content and time of possible clearance.
 
 4 Prior to clearance, it must be ensured that Article 106, or Article 112 or 115, is
-
 complied with.
 
-34
-
-44
-
-SR 841.600
-
-Radiological Protection Ordinance
-
 Art. 118
-
-814.501
 
 Gases, dust, aerosols and liquids
 
@@ -3249,11 +3208,8 @@ Gases, dust, aerosols and liquids
 
 charged to the environment must be retained by suitable technical devices.
 2 Liquid radioactive waste which may not be discharged to the environment must be
-
 converted to a chemically stable solid form.
-3 The supervisory authority may grant exemptions from paragraphs 1 and 2 or per-
-
-mit additional treatment options if an alternative more favourable for people and the
+3 The supervisory authority may grant exemptions from paragraphs 1 and 2 or permit additional treatment options if an alternative more favourable for people and the
 environment can thereby be realised.
 
 Section 4: Delivery of Radioactive Waste
@@ -3278,13 +3234,21 @@ radioactive waste with a short half-life as specified in Article 117.
 
 subject to mandatory delivery prior to its receipt by the federal collection centre.
 Art. 120
+1
 
 Designation and duties of the federal collection centre
 
-1 The federal collection centre shall be operated by the Paul Scherrer Institute (PSI).
-2 The PSI shall take receipt of radioactive waste subject to mandatory delivery and
+The federal collection centre shall be operated by the Paul Scherrer Institute (PSI).
 
+45
+
+814.501
+
+Protection of the Ecological Balance
+
+2 The PSI shall take receipt of radioactive waste subject to mandatory delivery and
 be responsible for stacking, treatment and interim storage.
+
 Art. 121
 
 Coordination group
@@ -3297,13 +3261,6 @@ Section 1: Definition
 Art. 122
 Failure means an event which involves the deviation of an installation, article or
 activity from normal operation, and which:
-
-45
-
-814.501
-
-Protection of the Ecological Balance
-
 a.
 
 compromises the safety of the installation or article;
@@ -3352,11 +3309,15 @@ dose in individual cases.
 3 The enterprise must be designed in such a way that only a small number of failures
 
 as specified in paragraph 2 letters c or d can occur.
-4 For failures as specified in paragraph 2 letters c and d and for failures which have
+46
 
+Radiological Protection Ordinance
+
+814.501
+
+4 For failures as specified in paragraph 2 letters c and d and for failures which have
 an expected frequency of less than 10-6 per year, but which could have major impacts, the supervisory authority shall require the enterprise to adopt the necessary
 preparedness measures.
-
 5 The supervisory authority shall specify on a case-by-case basis the methodology
 
 and boundary conditions for the analysis of failures and for their assignment to the
@@ -3364,20 +3325,14 @@ frequency classes specified in paragraph 2 letters b–d. The effective dose or 
 equivalent doses arising from failure-related exposure of persons must be determined in accordance with the current state of science and technology, using the
 assessment quantities and dose coefficients specified in Annexes 3, 5 and 6.
 6 For enterprises where failures as specified in paragraph 2 letter d may occur, the
-
 supervisory authority may order:
-a.
 
-46
+a.
 
 the measurement of installation parameters which are required to monitor
 the course of an accident, to produce diagnoses and forecasts, and to determine the measures necessary to protect the public;
 
-Radiological Protection Ordinance
-
 b.
-
-814.501
 
 the continuous transmission of the installation parameters to the supervisory
 authorities via a network tolerant of an failure.
@@ -3420,31 +3375,28 @@ Preparedness measures
 
 their effects can be managed.
 2 They must issue directives concerning the emergency measures to be adopted.
-3 They must ensure that appropriate resources are available at all times for the man-
-
-agement of failures and their effects; in rooms where radioactive materials are
+3 They must ensure that appropriate resources are available at all times for the management of failures and their effects; in rooms where radioactive materials are
 handled, this also applies to firefighting.
 4 They must ensure that staff receive regular instruction on rules of behaviour, are
-
 trained in emergency measures and are familiarised with the location and use of the
 relevant resources.
-5 They must take appropriate measures to ensure that, in a particular case, the per-
-
-sons deployed to manage failures and their effects do not receive an effective dose
-of more than 50 mSv or, to save human lives, more than 250 mSv.
-6 They must inform the competent cantonal authorities and emergency services of
-
-the radioactive materials present in the enterprise.
-7 The supervisory authority may require that exercises be conducted to test reporting
-
-channels, the functionality of resources and the necessary skills of staff. It may
-organise exercises itself.
 
 47
 
 814.501
 
 Protection of the Ecological Balance
+
+5 They must take appropriate measures to ensure that, in a particular case, the per-
+
+sons deployed to manage failures and their effects do not receive an effective dose
+of more than 50 mSv or, to save human lives, more than 250 mSv.
+6 They must inform the competent cantonal authorities and emergency services of
+the radioactive materials present in the enterprise.
+7 The supervisory authority may require that exercises be conducted to test reporting
+
+channels, the functionality of resources and the necessary skills of staff. It may
+organise exercises itself.
 
 Section 3: Management
 Art. 126
@@ -3505,38 +3457,34 @@ d.
 failures leading to an exceedance of the dose limit for occupationally exposed persons in the enterprise: to Suva.
 
 Art. 128
+1
 
 Duties of the supervisory authority
 
-1 The supervisory authority shall assess the failure. Within the area supervised by
-
+The supervisory authority shall assess the failure. Within the area supervised by
 Suva, the FOPH must be informed of the assessment.
-2 The supervisory authority shall forward to the authorities concerned any infor-
-
-mation on failures which is required for the fulfilment of a responsibility.
-3 ENSI shall report to the IAEA the rating of a failure on the International Nuclear
-
-and Radiological Event Scale (INES)35 from Level 2 upwards.
-Art. 129
-
-Licence holders’ investigation and reporting
-
-1 After an failure, licence holders must carry out an investigation without delay.
-
-35
 
 48
-
-The event scale can be consulted on the website of the Swiss Federal Nuclear Safety
-Inspectorate (ENSI) at: www.ensi.ch > Emergency Preparedness > INES levels.
 
 Radiological Protection Ordinance
 
 814.501
 
-2 The results of the investigation must be recorded in a report. The report must
+2 The supervisory authority shall forward to the authorities concerned any infor-
 
+mation on failures which is required for the fulfilment of a responsibility.
+3
+
+ENSI shall report to the IAEA the rating of a failure on the International Nuclear
+and Radiological Event Scale (INES)37 from Level 2 upwards.
+Art. 129
+
+Licence holders’ investigation and reporting
+
+1 After an failure, licence holders must carry out an investigation without delay.
+2 The results of the investigation must be recorded in a report. The report must
 contain:
+
 a.
 
 a description of the failure, the cause, the effects determined and other possible effects, and the measures taken;
@@ -3579,33 +3527,32 @@ Reference levels for the public
 1 In emergency exposure situations, a reference level of 100 mSv in the first year
 
 applies for members of the public.
-2 The Federal Civil Protection Crisis Management Board (CCMB), which is respon-
 
-sible for dealing with incidents of national importance relevant to the protection of
-the population in accordance with the Ordinance of 2 March 201836 on the Federal
-Civil Protection Crisis Management Board (CCMBO), may request the Federal
-Council to set a lower reference level, depending on the specific situation.37
-
-36
 37
 
-SR 520.17
-Amended by Annex 3 No II 4 of the O of 2 March 2018 on the Federal Civil Protection
-Crisis Management Board, in force since 1 April 2018 (AS 2018 1093).
+The event scale can be consulted on the website of the Swiss Federal Nuclear Safety
+Inspectorate (ENSI) at: www.ensi.ch > Emergency Preparedness > INES levels.
 
 49
 
 814.501
-Art. 134
 
 Protection of the Ecological Balance
+
+2 The Federal Civil Protection Crisis Management Board (CCMB), which is respon-
+
+sible for dealing with incidents of national importance relevant to the protection of
+the population in accordance with the Ordinance of 2 March 201838 on the Federal
+Civil Protection Crisis Management Board (CCMBO), may request the Federal
+Council to set a lower reference level, depending on the specific situation.39
+Art. 134
 
 Reference levels for persons with special responsibilities
 
 1 In emergency exposure situations, a deployment-related reference level of 50 mSv
 
 per year applies for persons with special responsibilities.
-2 The CCMB38 may request the Federal Council to set lower reference levels, depending on the specific situation, for particular activities performed by persons with
+2 The CCMB40 may request the Federal Council to set lower reference levels, depending on the specific situation, for particular activities performed by persons with
 special responsibilities.
 3 For saving human lives, preventing serious damage to health or averting disasters,
 
@@ -3623,38 +3570,29 @@ authorities and the cantons, is responsible for preparing the national emergency
 response plan.
 
 2 The FOPH, in cooperation with the FOCP, shall prepare the radiological protection
-
 strategy for the national emergency response plan. This must be based on reference
 levels. For nuclear power plant scenarios, ENSI shall provide the necessary foundations.
 3 The FOCP, together with the FOPH, is responsible for preparing the sampling and
-
 measuring organisation specified in Article 4a of the Ordinance of 17 October
-200739 on the National Emergency Operations Centre (ONEOC).
+200741 on the National Emergency Operations Centre (ONEOC).
 4 The FOPH is responsible for preparing the measures required for the protection of
-
 public health. This is without prejudice to preparations for protective measures during
-the acute phase as specified in the CCMBO40.
+the acute phase as specified in the CCMBO42.
 5 The FOPH is responsible for the maintenance of knowledge on the treatment of
 
 severely irradiated persons.
-6 The FOPH and ENSI, together with the NEOC, shall develop methods and models
-
-for determining radiation doses.
-Art. 136
-
-Preparation of emergency response measures in the vicinity of
-enterprises
-
-1 For enterprises where, given the licensed quantity and activity of radionuclides, an
-
-emergency may occur, the licensing authority shall specify on a case-by-case basis
-to what extent they are required to participate in preparing and implementing emer38
-
+38
 39
 40
 
+41
+42
+
 50
 
+SR 520.17
+Amended by Annex 3 No II 4 of the O of 2 March 2018 on the Federal Civil Protection
+Crisis Management Board, in force since 1 April 2018 (AS 2018 1093).
 Term in accordance with Annex 3 No II 4 of the O of 2 March 2018 on the Federal Civil
 Protection Crisis Management Board, in force since 1 April 2018 (AS 2018 1093). This
 amendment has been made throughout the text.
@@ -3667,16 +3605,25 @@ Radiological Protection Ordinance
 
 814.501
 
-gency response measures in the surrounding area, or to adopt such measures themselves.
+6 The FOPH and ENSI, together with the NEOC, shall develop methods and models
+
+for determining radiation doses.
+Art. 136
+
+Preparation of emergency response measures in the vicinity of
+enterprises
+
+1 For enterprises where, given the licensed quantity and activity of radionuclides, an
+emergency may occur, the licensing authority shall specify on a case-by-case basis
+to what extent they are required to participate in preparing and implementing emergency response measures in the surrounding area, or to adopt such measures themselves.
 2 The licensing authority shall involve the competent cantonal authorities and emer-
 
 gency services in preparing emergency response measures and inform them of the
 measures adopted.
 3 For warnings and alerts and for preparing and implementing measures to protect
-
 against increased radioactivity in the vicinity of nuclear installations, the Emergency
-Response Ordinance of 20 October 201041 and the Alerts and Safety Radio Network
-Ordinance of 18 August 201042 apply.
+Response Ordinance of 20 October 201043 and the Alerts and Safety Radio Network
+Ordinance of 18 August 201044 apply.
 
 Chapter 3: Management
 Art. 137
@@ -3685,7 +3632,7 @@ Reporting duty
 
 The FOPH shall report an emergency to the World Health Organization (WHO) in
 accordance with the International Health Regulations (2005) adopted on 23 May
-200543.
+200545.
 Art. 138
 
 Duty to provide information
@@ -3697,26 +3644,14 @@ Art. 139
 
 Determination of radiation doses
 
-1 The FOPH is responsible for the calculation, assessment and verification of radia-
+1
 
-tion doses to the public. In the acute phase of a crisis, the NEOC shall assume this
-responsibility in accordance with the CCMBO44.
+The FOPH is responsible for the calculation, assessment and verification of radiation doses to the public. In the acute phase of a crisis, the NEOC shall assume this
+responsibility in accordance with the CCMBO46.
+
 2 For simplified dose calculations, the dose coefficients specified in Annexes 5 and 6
 apply.
 
-Art. 140
-
-Management in emergency exposure situations
-
-1 In emergency exposure situations, the CCMB is responsible for management in
-
-accordance with the CCMBO45. It shall take into account the implementation of
-emergency preparedness as specified in Article 135.
-2 In a crisis, the NEOC shall deploy the sampling and measuring organisation speci-
-
-fied in Article 4a paragraph 4 of the ONEOC46.
-41
-42
 43
 44
 45
@@ -3726,15 +3661,22 @@ SR 732.33
 SR 520.12
 SR 0.818.103
 SR 520.17
-SR 520.17
-SR 520.18
 
 51
 
 814.501
 
+Art. 140
+
 Protection of the Ecological Balance
 
+Management in emergency exposure situations
+
+1 In emergency exposure situations, the CCMB is responsible for management in
+
+accordance with the CCMBO47. It shall take into account the implementation of
+emergency preparedness as specified in Article 135.
+2 In a crisis, the NEOC shall deploy the sampling and measuring organisation specified in Article 4a paragraph 4 of the ONEOC48.
 3 The FOPH shall support the NEOC in preparing monitoring programmes.
 4 The FOPH shall advise the CCMB on ordering measures to protect public health.
 
@@ -3793,9 +3735,21 @@ persons and undertakings required to sustain indispensable public services.
 
 apply.
 3 Persons under 18 years of age and pregnant women shall be exempted from tasks
-
 as specified in paragraph 1.
+
+47
+48
+
+52
+
+SR 520.17
+SR 520.18
+
+Radiological Protection Ordinance
+
 Art. 143
+
+814.501
 
 Protection of health
 
@@ -3803,19 +3757,11 @@ Protection of health
 
 at appropriate intervals by means of suitable measurements.
 2 If persons with special responsibilities have received an effective dose of more
-
 than 250 mSv, they must be placed under medical surveillance.
 3 The medical surveillance and duties in the event of an exceedance are governed by
 
 Article 59 paragraphs 2–5.
-
-52
-
-Radiological Protection Ordinance
-
 Art. 144
-
-814.501
 
 Instruction
 
@@ -3833,8 +3779,8 @@ the radiological protection activities which the persons may perform on the
 basis of their instruction.
 
 2 The authorities, administrative bodies, organisations and undertakings concerned
-
 are responsible for providing instruction.
+
 Art. 145
 
 Equipment
@@ -3863,17 +3809,12 @@ insured against accidents and illness.
 2 If the cover provided by compulsory accident insurance and existing private insur-
 
 ance is not sufficient, the Confederation shall guarantee benefits in accordance with
-the provisions of the Federal Act of 19 June 199247 on Military Insurance. If necessary, the military insurance organisation may be involved for purposes of implementation.
+the provisions of the Federal Act of 19 June 199249 on Military Insurance. If necessary, the military insurance organisation may be involved for purposes of implementation.
 3 If, as a result of their activities, persons and undertakings with special responsibili-
 
 ties incur costs that are not covered, they shall receive compensation from the Confederation. The DDPS shall regulate the processing of financial claims.
 
-Chapter 5:
-Exceedance of Maximum Concentrations for Radionuclides in Foods
-Art. 147
-1 If, in an emergency exposure situation or in the subsequent existing exposure
-
-situation, the cantonal enforcement authorities determine an exceedance of a maximum concentration for radionuclides in foods in accordance with the food legislati47
+49
 
 SR 833.1
 
@@ -3883,7 +3824,11 @@ SR 833.1
 
 Protection of the Ecological Balance
 
-on, they shall take measures as specified in the food legislation and inform the
+Chapter 5:
+Exceedance of Maximum Concentrations for Radionuclides in Foods
+Art. 147
+1 If, in an emergency exposure situation or in the subsequent existing exposure
+situation, the cantonal enforcement authorities determine an exceedance of a maximum concentration for radionuclides in foods in accordance with the food legislation, they shall take measures as specified in the food legislation and inform the
 Federal Food Safety and Veterinary Office (FSVO).
 2 The FSVO shall inform the FOPH and the other cantons of reports received in
 
@@ -3892,11 +3837,8 @@ accordance with paragraph 1.
 Title 4: Existing Exposure Situations
 Chapter 1: Principles
 Art. 148
-1 For existing
-
-exposure situations, a reference level of 1 mSv per calendar year
+1 For existing exposure situations, a reference level of 1 mSv per calendar year
 applies. This is without prejudice to the radon reference level specified in Article 155 and the threshold level specified in Article 156.
-
 2 The FOPH may recommend to the Federal Council, in individual cases, reference
 
 levels of up to 20 mSv per calendar year, in particular if measures are required in
@@ -3906,6 +3848,9 @@ Chapter 2: Radiological Legacies
 Section 1: Definition
 Art. 149
 Radiological legacies means:
+
+54
+
 a.
 
 articles from past activities containing radionuclides which would be classified as radioactive material under this Ordinance;
@@ -3919,20 +3864,17 @@ c.
 
 properties contaminated from past activities where the requirements specified in this Ordinance are not met.
 
+Radiological Protection Ordinance
+
+814.501
+
 Section 2: Articles
 Art. 150
 1 The FOPH is responsible for the disposal of radiological legacies in the form of
-
 articles. This disposal is governed in other respects by Articles 108–121.
 2 Further use of these articles is permissible if a licence has been granted to this
 
 effect.
-
-54
-
-Radiological Protection Ordinance
-
-814.501
 
 Section 3: Properties
 Art. 151
@@ -3990,27 +3932,31 @@ concerned for the investigation.
 4 It shall carry out the investigations. It may request third parties to carry out the
 
 investigations.
-Art. 153
-
-Remediation of properties
-
-1 On the basis of the investigation, the FOPH shall estimate the effective dose to
-
-persons who may be present in the building.
-2 The FOPH shall inform the persons concerned, the owner and user of the property,
-
-and the canton and commune concerned as to the results of the investigation.
-3 If the dose is above the reference level as specified in Article 148 paragraph 1, the
-
-FOPH shall declare the property to be in need of remediation and shall inform the
-owner accordingly.
 
 55
 
 814.501
-Art. 154
+
+Art. 153
 
 Protection of the Ecological Balance
+
+Remediation of properties
+
+1
+
+On the basis of the investigation, the FOPH shall estimate the effective dose to
+persons who may be present in the building.
+2
+
+The FOPH shall inform the persons concerned, the owner and user of the property,
+and the canton and commune concerned as to the results of the investigation.
+
+3 If the dose is above the reference level as specified in Article 148 paragraph 1, the
+
+FOPH shall declare the property to be in need of remediation and shall inform the
+owner accordingly.
+Art. 154
 
 Exchange of information
 
@@ -4040,16 +3986,14 @@ Threshold level at radon-exposed workplaces
 1 The threshold level at radon-exposed workplaces is the radon gas concentration
 
 which, if exceeded, requires measures to be taken in accordance with Article 167.
-2
+2 For the annual average radon gas concentration at radon-exposed workplaces, a
 
-For the annual average radon gas concentration at radon-exposed workplaces, a
 threshold level of 1000 Bq/m3 applies.
-
 3 Workplaces at which the threshold level is certainly or presumably exceeded are
-
 considered to be radon-exposed. These are, in particular, workplaces in underground
 structures, mines, caverns and water supply installations, as well as those classified
 as radon-exposed by the supervisory authority.
+
 Art. 157
 
 Radon Technical and Information Centre
@@ -4058,6 +4002,10 @@ Radon Technical and Information Centre
 2 The Centre shall carry out, in particular, the following tasks:
 
 56
+
+Radiological Protection Ordinance
+
+814.501
 
 a.
 
@@ -4081,10 +4029,6 @@ measures;
 e.
 
 regularly providing the cantons with an overview of buildings where measurements have been conducted;
-
-Radiological Protection Ordinance
-
-814.501
 
 f.
 
@@ -4127,7 +4071,6 @@ Approval of radon measurement providers
 
 measurements must be conducted by an approved radon measurement
 provider in accordance with prescribed measurement protocols.
-
 2 The FOPH shall approve a radon measurement provider if it:
 
 a.
@@ -4144,7 +4087,14 @@ conflicts of interest exist.
 4 The FDJP shall specify the technical requirements for measurement systems and
 
 the methods for maintenance of measurement stability.
+
+57
+
+814.501
+
 Art. 160
+
+Protection of the Ecological Balance
 
 Duties of radon measurement providers
 
@@ -4157,12 +4107,7 @@ b.
 
 to enter their data in the radon database within two months after the completion of measurements.
 
-57
-
-814.501
 Art. 161
-
-Protection of the Ecological Balance
 
 Radon consultants
 
@@ -4171,11 +4116,10 @@ Radon consultants
 consultants shall support and advise clients, construction professionals,
 building owners and other interested parties on the implementation of preventive and
 remedial measures for radon mitigation according to the state of the art.
-
 2 The FOPH shall maintain a list in which radon consultants working in Switzerland
-
 who have undergone training and continuing education in accordance with Article
-183 letter c are included on request. It shall publish the list48 and regularly update it.
+183 letter c are included on request. It shall publish the list50 and regularly update it.
+
 Art. 162
 
 Radon database
@@ -4185,8 +4129,8 @@ Radon database
 the data which is required to allow continuous assessment of the implementation of
 measurements and remediation projects and to draw statistical and scientific conclusions.
 2 The following data on individual buildings shall be stored in the central radon
-
 database:
+
 a.
 
 location (coordinates, plot number);
@@ -4194,7 +4138,7 @@ location (coordinates, plot number);
 b.
 
 Swiss federal building identifier (EGID) and dwelling identifier (EWID) in
-accordance with the Ordinance of 31 May 200049 on the Federal Register of
+accordance with the Ordinance of 31 May 200051 on the Federal Register of
 Buildings and Dwellings;
 
 c.
@@ -4218,12 +4162,26 @@ g.
 year of construction.
 
 3 The staff of the FOPH Radon Technical and Information Centre are entitled to
-
 process the data in the database.
 4 To fulfil the responsibilities assigned to them, the following shall have electronic
-
 access to data in the database as specified below:
+
+50
+
+51
+
+58
+
+The list may be consulted free of charge on the FOPH website at www.bag.admin.ch >
+Topics > People & health > Radiation, radioactivity & sound > Radon > Advice by radon
+consultants.
+SR 431.841
+
+Radiological Protection Ordinance
+
 a.
+
+814.501
 
 the approved radon measurement providers: to the data which they have collected themselves;
 
@@ -4238,22 +4196,6 @@ Suva: to all data collected at workplaces.
 5 The FOPH may, on the basis of a data protection agreement, make available to
 
 third parties data from the radon database for research purposes subject to the following requirements and conditions:
-
-48
-
-49
-
-58
-
-The list may be consulted free of charge on the FOPH website at www.bag.admin.ch >
-Topics > People & health > Radiation, radioactivity & sound > Radon > Advice by radon
-consultants.
-SR 431.841
-
-Radiological Protection Ordinance
-
-814.501
-
 a.
 
 The data shall be anonymised as soon as the purpose of processing permits.
@@ -4278,11 +4220,11 @@ tions, the building permission authority shall, where appropriate, draw the atte
 of the building owner or, in the case of new buildings, the client to the requirements
 of this Ordinance concerning radon mitigation.
 2 The building owner or, in the case of new buildings, the client shall ensure that
-
 preventive structural measures are taken in accordance with the state of the art to
 achieve a radon gas concentration below the reference level specified in Article 155
 paragraph 2. If the current state of science and technology so requires, a radon
 measurement must be conducted in accordance with Article 159 paragraph 1.
+
 Art. 164
 
 Cantonal radon measurements
@@ -4305,15 +4247,15 @@ Radon measurements at radon-exposed workplaces
 
 conducted by an approved radon measurement provider in accordance with Article
 159 paragraph 1.
-2 The supervisory authority may conduct spot-check measurements at radon-exposed
-
-workplaces.
 
 59
 
 814.501
 
 Protection of the Ecological Balance
+
+2 The supervisory authority may conduct spot-check measurements at radon-exposed
+workplaces.
 
 Section 3: Measures to Reduce Radon Exposure
 Art. 166
@@ -4340,15 +4282,12 @@ Workplace measures
 determine the annual radon-related effective dose to exposed persons and review this
 at least every five years.
 2 If the effective dose to a person at the workplace is above 10 mSv per calendar
-
 year, the enterprise shall take organisational or technical measures to reduce the dose
 as rapidly as possible.
 3 If, in spite of measures being taken, the effective dose to a person at the workplace
-
 is above 10 mSv per calendar year, this person is considered to be occupationally
 exposed.
 4 The FDHA, after a hearing with Suva, shall specify how the annual radon-related
-
 effective dose is to be determined.
 
 Chapter 4: Naturally Occurring Radioactive Material (NORM)
@@ -4384,17 +4323,17 @@ f.
 
 maintenance and removal of heat-resistant zirconium alloy cladding;
 
-g.
-
-tunnelling in rock formations with elevated uranium or thorium concentrations.
-
 Radiological Protection Ordinance
+
+g.
 
 814.501
 
-2 In industrial sectors involving NORM, enterprises shall determine by means of
+tunnelling in rock formations with elevated uranium or thorium concentrations.
 
+2 In industrial sectors involving NORM, enterprises shall determine by means of
 representative measurements whether:
+
 a.
 
 the NORM clearance limit is exceeded in discharged materials;
@@ -4410,7 +4349,6 @@ the handling of NORM may lead to a dose for members of the public which
 is not negligible from a radiological protection point of view.
 
 3 The enterprises shall submit evidence of the tests conducted in accordance with
-
 paragraph 2 and the results thereof to the FOPH.
 4 The FOPH shall support the enterprises in the determination of the situations
 
@@ -4498,9 +4436,9 @@ e.
 persons who, in the case of a failure or emergency, are involved in the handling of ionising radiation, may be exposed to it, or plan or order the handling thereof, or operate critical infrastructure or provide public services.
 
 2 The FDHA may, in consultation with ENSI and the DDPS, regulate exemptions
-
 from mandatory continuing education for the handling of ionising radiation with a
 low hazard potential.
+
 Art. 173
 
 Responsibility for training and continuing education
@@ -4540,12 +4478,11 @@ Training
 industrial and nuclear energy sectors require recognised radiological protection
 training including an examination.
 2 The FDHA, in consultation with ENSI and the DDPS, shall determine which
-
 persons require what training.
 3 The FDHA, in consultation with ENSI and the DDPS, shall specify whether the
-
 training for persons specified in Article 172 paragraph 1 letters a and e requires
 recognition.
+
 Art. 175
 
 Continuing education
@@ -4555,11 +4492,8 @@ Continuing education
 in the course of training. Continuing education must ensure that skills, knowledge
 and awareness of the state of the art and its application in practice are maintained
 and brought up to date.
-2 Persons
-
-subject to mandatory continuing education must undergo a course of
+2 Persons subject to mandatory continuing education must undergo a course of
 continuing education at least every five years.
-
 3 The FDHA, in consultation with ENSI and the DDPS, may, taking into account the
 
 hazard potential:
@@ -4579,15 +4513,11 @@ Training and continuing education courses
 
 education courses as required.
 2 The supervisory authorities may request other agencies or institutions to conduct
-
 training and continuing education courses.
-3 The
-
-DDPS shall coordinate the training and continuing education courses for
+3 The DDPS shall coordinate the training and continuing education courses for
 persons who, in the case of an failure or emergency, are involved in the handling of
 ionising radiation, may be exposed to it, or plan or order the handling thereof, or
 operate critical infrastructure or provide public services.
-
 4 The supervisory authorities and the DDPS may, within their area of responsibility,
 
 require that the persons responsible for training and continuing education in accordance with Article 173 report the date and the form, content and extent of training and
@@ -4596,6 +4526,7 @@ continuing education provided for persons subject to mandatory training and cont
 63
 
 814.501
+
 Art. 177
 
 Protection of the Ecological Balance
@@ -4662,7 +4593,6 @@ to simplify supervision by the authorities in the area of individual training
 and continuing education.
 
 3 The following data concerning persons registered in accordance with paragraph 1
-
 shall be stored in the database:
 
 64
@@ -4779,18 +4709,18 @@ the activities permissible for persons with radiological protection training
 and continuing education which requires recognition.
 
 2 It shall regulate training and continuing education for persons in non-medical
-
 sectors, in consultation with ENSI and the DDPS.
+
 Art. 182
 
 Categories of persons subject to mandatory training and continuing
 education in the medical sector
 
 1 The requirements specified by the FDHA for training and continuing education in
-
 radiological protection in the medical sector shall be differentiated according to the
 following categories of persons responsible for radiological protection for patients or
 animals:
+
 a.
 
 persons who prescribe diagnostic applications of ionising radiation in medicine and chiropractic;
@@ -4821,7 +4751,7 @@ radiopharmacists;
 
 h.
 
-medical radiation technologists50 with a diploma from a professional education institution (PEI) or a university of applied sciences (UAS);
+medical radiation technologists52 with a diploma from a professional education institution (PEI) or a university of applied sciences (UAS);
 
 i.
 
@@ -4842,12 +4772,13 @@ dental assistants (CFC);
 m. surgical technicians (HF diploma) and qualified operating theatre nurses
 with a certificate of proficiency from the Swiss Professional Association for
 Nurses (ASI);
-50
+
+52
 
 66
 
 The title was amended on 1 Nov. 2017 in application of Art. 12 para. 2 of the Publications
-Act of 18 June 2004 (AS 2004 4929; BBl 2003 7711).
+Act of 18 June 2004 (SR 170.512).
 
 Radiological Protection Ordinance
 
@@ -4862,10 +4793,10 @@ persons who deal in, install or maintain medical X-ray systems.
 814.501
 
 2 The following persons, if they have completed appropriate radiological protection
-
 training regulated by the FDHA and fulfil their continuing education obligations,
 meet the requirements for being able to serve as radiological protection experts in
 their field of activity:
+
 a.
 
 physicians and chiropractors with an appropriate Swiss specialist title;
@@ -4884,7 +4815,7 @@ radiopharmacists;
 
 e.
 
-medical radiation technologists51 (PEI, UAS).
+medical radiation technologists53 (PEI, UAS).
 
 Art. 183
 
@@ -4922,13 +4853,12 @@ Supervisory authorities
 
 Ordinance.
 2 The FOPH shall supervise those enterprises which are not supervised by Suva or
-
 ENSI, in particular:
 
-51
+53
 
 The title was amended on 1 Nov. 2017 in application of Art. 12 para. 2 of the Publications
-Act of 18 June 2004 (AS 2004 4929; BBl 2003 7711).
+Act of 18 June 2004 (SR 170.512).
 
 67
 
@@ -4952,27 +4882,26 @@ nuclear installations;
 
 b.
 
-geological investigations as specified in Article 35 of the NEA52;
+geological investigations as specified in Article 35 of the NEA54;
 
 c.
 
 the receipt and shipment of radioactive substances at or from nuclear installations.
 
 4 Suva shall supervise industrial and commercial enterprises.
-5 The supervisory authorities shall coordinate enforcement and resolve any uncer-
-
-tainties regarding responsibility by mutual agreement. They shall meet regularly for
+5 The supervisory authorities shall coordinate enforcement and resolve any uncertainties regarding responsibility by mutual agreement. They shall meet regularly for
 this purpose.
+
 Art. 185
 
 Supervisory authorities’ archiving duties and duty to provide
 information
 
-1
+1 The archiving of documents concerning the granting and modification of licences
 
-The archiving of documents concerning the granting and modification of licences
-and concerning supervision is governed by the Archiving Act of 26 June 199853.
+and concerning supervision is governed by the Archiving Act of 26 June 199855.
 2 The supervisory authorities shall make the required documents available to the
+
 licensing authorities at any time upon request.
 Art. 186
 
@@ -4983,9 +4912,7 @@ Research
 supervisory authorities may, by mutual agreement, commission research
 projects concerning the effects of radiation and radiological protection, or participate
 in such projects.
-
 2 The PSI, the Spiez Laboratory and other federal establishments shall, as far as
-
 possible, place themselves at the disposal of the supervisory authorities to carry out
 research projects concerning the effects of radiation and radiological protection.
 
@@ -4999,8 +4926,8 @@ The FOPH, Suva and ENSI shall monitor by means of spot checks, graduated accordi
 protection of people and the environment against dangers arising from ionising
 radiation is assured.
 
-52
-53
+54
+55
 
 68
 
@@ -5018,8 +4945,9 @@ Cooperation duties
 1 All information must be provided and all devices, articles and documents required
 
 for inspections must be made available, at no cost, to the FOPH, Suva and ENSI.
-2 They must be granted access to installations, equipment and areas, insofar as this is
+2
 
+They must be granted access to installations, equipment and areas, insofar as this is
 necessary for conducting inspections.
 Art. 189
 
@@ -5053,10 +4981,8 @@ purpose, it shall consult in particular the Directorate General of Customs.
 the procurement and maintenance of, the necessary measuring equipment and shall
 prepare deployment in special situations.
 5 It is responsible for approval of agreements concerning the possible take-back of
-
 exported radioactive waste as specified in Article 25 paragraph 3 letter d of the RPA.
 6 The Directorate General of Customs, in consultation with the licensing authorities,
-
 shall issue internal directives for monitoring of the import, export and transit of
 radioactive material.
 7 The Swiss Federal Customs Administration may, on request, transfer data from
@@ -5099,15 +5025,13 @@ activity in the environment. This network shall also measure immission levels in
 vicinity of enterprises which discharge radioactive substances to the environment or
 could discharge larger quantities thereof.
 2 The FOPH, in cooperation with the competent supervisory authority, shall specify
-
 requirements for the monitoring network with regard to monitoring in the vicinity of
 enterprises as specified in paragraph 1.
-3 Enterprises where a substantial release of radioactivity cannot be ruled out shall
 
+3 Enterprises where a substantial release of radioactivity cannot be ruled out shall
 bear the costs of purchasing and operating those monitoring stations within the
 automatic network which are used to monitor radioactivity in their vicinity.
 4 The costs of purchasing equipment, excluding planning costs, are deemed to be
-
 acquisition costs. The costs of site rental, assurance of information security, maintenance and repair, and electricity are deemed to be operating costs.
 5 The FOPH shall charge the previous year’s costs for running the relevant monitor-
 
@@ -5123,9 +5047,8 @@ prepare a sampling and measurement programme for planned and for existing exposu
 laboratories, in particular the PSI, the Swiss Federal Institute of Aquatic Science and
 Technology (Eawag) and the Spiez Laboratory, are required to cooperate and to
 make available at all times the necessary human and material resources.
-3 Third parties may be engaged if needed to implement the sampling and measure-
+3 Third parties may be engaged if needed to implement the sampling and measurement programme
 
-ment programme
 Art. 194
 
 Collection of data, radiological assessment and reporting
@@ -5144,24 +5067,22 @@ Radiological Protection Ordinance
 814.501
 
 assess the doses accumulated by the public. This is without prejudice, in emergency
-exposure situations, to the provisions of the CCMBO54.
+exposure situations, to the provisions of the CCMBO56.
 3 The FOPH shall determine public radiation exposure in accordance with Annexes
-
 3–6.
-4 It shall prepare and publish an annual report on the monitoring data and the result-
+4 It shall prepare and publish an annual report on the monitoring data and the resultant radiation doses to the public.
 
-ant radiation doses to the public.
 Art. 195
 
 Investigation thresholds in environmental monitoring
 
 1 If concentrations of artificial radionuclides in the environment are detected which
 
-could lead to an effective dose of more than 10 Sv per year for a given exposure
+could lead to an effective dose of more than 10 µSv per year for a given exposure
 pathway and for members of the public, the FOPH shall seek to identify the cause.
+2 If the radionuclides were discharged
 
-2 If the radionuclides were discharged by an enterprise which has a licence, the
-
+by an enterprise which has a licence, the
 FOPH shall inform the supervisory authority concerned. Where possible and appropriate, this authority shall request the implementation of optimisation measures to
 reduce the discharge.
 3 If the radionuclides were discharged by an enterprise which does not have a li-
@@ -5185,11 +5106,10 @@ The FOCA shall supervise aircraft operators with regard to the monitoring of occ
 Chapter 3: Federal Commission for Radiological Protection
 Art. 198
 1 The KSR is a standing advisory commission within the meaning of Article 8a
+paragraph 2 of the GAOO57.
 
-paragraph 2 of the GAOO55.
-
-54
-55
+56
+57
 
 SR 520.17
 SR 172.010.1
@@ -5201,9 +5121,9 @@ SR 172.010.1
 Protection of the Ecological Balance
 
 2 It shall advise the Federal Council, the FDHA, the DETEC, the DDPS, ENSI,
-
 interested public offices and Suva on radiological protection matters. It has the
 following duties:
+
 a.
 
 regularly informing the public about the radiological protection situation in
@@ -5222,7 +5142,7 @@ c.
 in collaboration with the professional and sectoral associations concerned,
 preparing and publishing recommendations on the justification of diagnostic
 or therapeutic procedures in accordance with Article 28 paragraphs 1 and
-2;56
+2;58
 
 d
 
@@ -5234,15 +5154,14 @@ preparing reports and opinions on behalf of the Federal Council or the superviso
 and the Federal Nuclear Safety Commission (NCS), dealing in particular with joint
 responsibilities in the field of radiological protection.
 5 The KSR and its committees may engage external experts for the examination of
+
 special issues.
 
 Title 7: Criminal Provisions
 Art. 199
-1 In accordance with Article 44 paragraph 1 letter f of the RPA, an offence is com-
+1 In accordance with Article 44 paragraph 1 letter f of the RPA, an offence is committed by any person who:
 
-mitted by any person who:
-
-56
+58
 
 72
 
@@ -5265,7 +5184,7 @@ d.
 operates a personal dosimetry service and contravenes the duties specified in
 Articles 69–71;
 
-www.bag.admin.ch/ksr-cpr
+www.ksr-cpr.ch
 
 Radiological Protection Ordinance
 
@@ -5277,7 +5196,6 @@ fails to include in a customs declaration the details specified in Article 103,
 or fails to declare or knowingly makes a false declaration in respect of radioactive goods.
 
 2 Any person who wilfully fails to assume responsibilities imposed in accordance
-
 with Article 20 paragraph 2 letter b of the RPA is liable to a fine not exceeding
 20 000 Swiss francs.
 
@@ -5286,7 +5204,7 @@ Art. 200
 
 Repeal of other legislation
 
-The Radiological Protection Ordinance of 22 June 199457 is repealed.
+The Radiological Protection Ordinance of 22 June 199459 is repealed.
 Art. 201
 
 Amendments to other legislation
@@ -5301,10 +5219,8 @@ Transitional provisions
 until their renewal or expiry. The duties arising from a licence are based on the
 provisions of this Ordinance.
 2 Proceedings which are pending when this Ordinance comes into force are subject
-
 to the provisions of this Ordinance.
 3 The limit for the equivalent dose for the lens of the eye specified in Article 56
-
 paragraph 3 letter a applies from 1 January 2019; before that date, the limit specified
 in current legislation applies.
 4 Article 43 (Licence holders’ self-evaluation and quality manual) must be imple-
@@ -5324,9 +5240,9 @@ inform the supervisory authority, no later than two years after the commencement
 defined in accordance with Article 99.
 
 6 Any person who, when this Ordinance comes into force, owns an enterprise where
-
 there is an increased likelihood of orphan radioactive materials being encountered
-57
+
+59
 
 [AS 1994 1947, 1995 4959 No II 2, 1996 2129, 2000 107 934 2894, 2001 3294
 No II 7, 2005 601 Annex 7 No 3 2885 Annex No 7, 2007 1469 Annex 4 No 44 5651,
@@ -5342,17 +5258,15 @@ Protection of the Ecological Balance
 must implement the measures specified in Article 104 no later than three years after
 the commencement of this Ordinance and apply for a licence for the activity.
 7 Radioactive waste which, when this Ordinance comes into force, is already in
-
 storage for decay as specified in Article 117 paragraph 2 may, after a new assessment on the basis of the new clearance limits, be stored for a maximum of another
 30 years. The assessment must be presented to the supervisory authority no later
 than two years after the commencement of this Ordinance.
 8 The cantons shall modify the building permission procedure within two years after
-
 the commencement of this Ordinance in such a way that it meets the requirements
 specified in Article 163 paragraph 1.
 9 Article 171 (Long-term contamination following an emergency) does not apply
-
 until three years after the commencement of this Ordinance.
+
 Art. 203
 
 Commencement
@@ -5489,7 +5403,7 @@ K-40
 
 Protection of the Ecological Balance
 
-Annex 358
+Annex 360
 (Art. 2 para. 1 let. j, l and m and Art. 194 para. 3)
 
 Data for operational radiological protection, clearance limits, licensing limits and guidance values
@@ -5513,13 +5427,14 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
 2
-GBq at 1 m GBq at (kBq/cm )
+GBq at 1 m GBq at
+(kBq/cm )
 distance
 10 cm
 distance
@@ -5549,12 +5464,6 @@ nuclide
 
 6
 
-7
-
-8
-
-9
-
 10
 
 11
@@ -5582,6 +5491,34 @@ Na-24
 Mg-28 / Al-28
 
 12.32 a
+53.22 d
+1.51 E6 a
+20.39 min
+
+β−
+β−
+β−
+ec / ph
+β−
+ec, β+ / ph
+
+5.70 E3 a
+
+β−
+
+9.965 min
+122.24 s
+109.77 min
+2.6019 a
+14.9590 h
+20.915 h
+
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+β− / ph
+β− / ph
 
 4.10 E-11
 1.80 E-11
@@ -5595,8 +5532,29 @@ Mg-28 / Al-28
 8.00 E-13
 6.50 E-12
 
-4.20 E-11
-1.80 E-11
+60
+
+78
+
+9.30 E-11
+2.00 E-09
+5.30 E-10
+1.70 E-09
+
+7
+
+8
+
+9
+
+4.20 E-11 <0.001
+1.80 E-11 <0.001
+<0.001
+2.80 E-11
+0.008
+1.10 E-09 <0.001
+2.40 E-11
+0.160
 
 <1
 <1
@@ -5615,36 +5573,13 @@ Mg-28 / Al-28
 1.E+02
 1.E+02
 
-2.80 E-11
-1.10 E-09
-2.40 E-11
-
-<0.001
-<0.001
-<0.001
-0.008
-<0.001
-0.160
-
-5.80 E-10
-
-<0.001
+5.80 E-10 <0.001
 
 200
 
 0.3
 
 1.E+00
-
-9.30 E-11
-2.00 E-09
-5.30 E-10
-1.70 E-09
-
-4.90 E-11
-3.20 E-09
-4.30 E-10
-2.20 E-09
 
 0.160
 0.161
@@ -5674,33 +5609,10 @@ Mg-28 / Al-28
 1.E+00
 1.E+01
 
-58
-
-78
-
-
-
-
-53.22 d
-ec / ph
-1.51 E6 a
-
-20.39 min ec,  / ph
-
-
-5.70 E3 a
-
-
-
-9.965 min ec,  / ph
-122.24 s
-ec,  / ph
-109.77 min ec,  / ph
-2.6019 a
-ec,  / ph
-14.9590 h  / ph
-20.915 h
- / ph
+4.90 E-11
+3.20 E-09
+4.30 E-10
+2.20 E-09
 
 The correction of 24 April 2018 relates to the French text only (AS 2018 1653).
 
@@ -5775,12 +5687,13 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at (kBq/cm2)
+GBq at 1 m GBq at
+(kBq/cm2)
 distance
 10 cm
 distance
@@ -5809,12 +5722,6 @@ nuclide
 5
 
 6
-
-7
-
-8
-
-9
 
 10
 
@@ -5853,67 +5760,152 @@ nuclide
 83.79 d
 3.3492 d
 
-ec,  / ph
+ec, β+ / ph
 1.40 E-08
- / ph
+β− / ph
 1.10 E-10
-
-
+−
+β
 5.50 E-08
-
-ec,  / ph
-
-
++
+ec, β / ph
+−
+β
 2.90E-09
-
+β−
 1.30E-09
-
-
+−
+β
 1.10E-09
-
-
+−
+β
 1.20E-10
-
-
- , ec,  / ph 5.10E-09
-
- / ph
+−
++
+β , ec, β / ph 5.10E-09
+−
+β / ph
 7.30E-11
- / ph
+β− / ph
 7.60E-11
 
-3.50 E-09
-1.60 E-10
-5.60 E-10
+Al-26
+Si-31
+Si-32
+P-30
+P-32
+P-33
+S-35 (inorg.)
+S-35 (org.)
+Cl-36
+Cl-38
+Cl-39
+Ar-37
+Ar-39
+Ar-41
+K-38
+K-40 [10]
+K-42
+K-43
+K-44
+K-45
+Ca-41
+Ca-45
+Ca-47
+Sc-43
+Sc-44
+Sc-44m
+Sc-46
+Sc-47
 
+79
+
+ec / ph
+β−
+β− / ph
+ec, β+ / ph
+β−, ec, β+ / ph 3.00E-09
+β− / ph
+2.00E-10
+β− / ph
+2.60E-10
+−
+β / ph
+3.70E-11
+−
+β / ph
+2.80E-11
+ec / ph
+1.90E-10
+−
+β
+2.30E-09
+−
+β / ph
+2.10E-09
++
+ec, β / ph
+1.80E-10
++
+ec, β / ph
+3.00E-10
+it, ec / ph
+2.00E-09
+−
+β / ph
+4.80E-09
+−
+β / ph
+7.30E-10
+
+3.50 E-09
 0.382
-<0.001
-<0.001
+1.60 E-10 <0.001
+5.60 E-10 <0.001
 0.371
-<0.001
-<0.001
-<0.001
-<0.001
-<0.001
+2.40E-09 <0.001
+2.40E-10 <0.001
+1.90E-10 <0.001
+7.70E-10 <0.001
+9.30E-10 <0.001
+1.20E-10
 1.551
+8.50E-11
 0.241
 <0.001
 <0.001
 0.188
 0.480
+6.20E-09
 0.022
+4.30E-10
 0.464
+2.50E-10
 0.152
+8.40E-11
 1.553
+5.40E-11
 0.302
-<0.001
-<0.001
+2.90E-10 <0.001
+7.60E-10 <0.001
+1.60E-09
 0.156
+1.90E-10
 0.174
+3.50E-10
 0.324
+2.40E-09
 0.045
+1.50E-09
 0.299
+5.40E-10
 0.017
+
+7
+
+8
+
+9
 
 1000
 1000
@@ -6028,104 +6020,13 @@ ec,  / ph
 1.00E+06
 7.00E+06
 
-Al-26
-Si-31
-Si-32
-P-30
-P-32
-P-33
-S-35 (inorg.)
-S-35 (org.)
-Cl-36
-Cl-38
-Cl-39
-Ar-37
-Ar-39
-Ar-41
-K-38
-K-40 [10]
-K-42
-K-43
-K-44
-K-45
-Ca-41
-Ca-45
-Ca-47
-Sc-43
-Sc-44
-Sc-44m
-Sc-46
-Sc-47
-
-79
-
-ec / ph
-
- / ph
-ec,  / ph
-, ec,  / ph 3.00E-09
- / ph
-2.00E-10
- / ph
-2.60E-10
-
- / ph
-3.70E-11
-
- / ph
-2.80E-11
-ec / ph
-1.90E-10
-
-
-2.30E-09
-
- / ph
-2.10E-09
-
-ec,  / ph
-1.80E-10
-
-ec,  / ph
-3.00E-10
-it, ec / ph
-2.00E-09
-
- / ph
-4.80E-09
-
- / ph
-7.30E-10
-
-2.40E-09
-2.40E-10
-1.90E-10
-7.70E-10
-9.30E-10
-1.20E-10
-8.50E-11
-
-6.20E-09
-4.30E-10
-2.50E-10
-8.40E-11
-5.40E-11
-2.90E-10
-7.60E-10
-1.60E-09
-1.90E-10
-3.50E-10
-2.40E-09
-1.50E-09
-5.40E-10
-
 6.00 E+02
 8.00 E+04
 2.00 E+02
 
 3
 3
-10  P-32
+10 → P-32
 3
 3.00E+03
 3
@@ -6140,7 +6041,7 @@ it, ec / ph
 4.00E+04 [3] 3
 1.00E+05
 3
- Ar-39
+→ Ar-39
 6.00E+10
 6.00E+06 [4]
 5.00E+04
@@ -6161,13 +6062,13 @@ it, ec / ph
 10
 4.00E+03
 3
- Sc-47
+→ Sc-47
 5.00E+04
 3
 3.00E+04
 3
 4.00E+03
-30  Sc-44 [6]
+30 → Sc-44 [6]
 2.00E+03
 3
 1.00E+04
@@ -6196,12 +6097,14 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at (kBq/cm2)
+2
+GBq at 1 m GBq at
+(kBq/cm )
 distance
 10 cm
 distance
@@ -6281,47 +6184,47 @@ Fe-52
 2.5789 h
 8.275 h
 
- / ph
- / ph
+β− / ph
+β− / ph
 
 1.60E-09
 6.10E-11
 ec / ph
 7.20E-08
-
-ec,  / ph
++
+ec, β / ph
 1.50E-10
-
-ec,  / ph
++
+ec, β / ph
 5.00E-11
-
-ec,  / ph
++
+ec, β / ph
 2.70E-09
 ec / ph
 2.60E-11
-
-ec,  / ph
++
+ec, β / ph
 2.50E-10
-
-ec,  / ph
++
+ec, β / ph
 5.90E-11
 ec / ph
 3.60E-11
-
-ec,  / ph
++
+ec, β / ph
 6.80E-11
-
-ec,  / ph
++
+ec, β / ph
 1.80E-09
-
-ec,  , it / ph 5.00E-11
++
+ec, β , it / ph 5.00E-11
 ec / ph
 3.60E-11
-ec, ,  / ph 1.20E-09
-
- / ph
+ec, β+, β− / ph 1.20E-09
+−
+β / ph
 2.00E-10
-ec,  / ph
+ec, β+ / ph
 9.50E-10
 
 1.70E-09
@@ -6459,8 +6362,8 @@ Fe-60
 1.5 E6 a
 
 ec / ph
- / ph
-
+β− / ph
+β−
 
 9.20E-10
 3.20E-09
@@ -6508,12 +6411,12 @@ Co-60
 9.04 h
 5.2713 a
 
-ec,  / ph
-ec,  / ph
+ec, β+ / ph
+ec, β+ / ph
 ec / ph
-ec,  / ph
+ec, β+ / ph
 it / ph
- / ph
+β− / ph
 
 8.30E-10
 4.90E-09
@@ -6573,37 +6476,37 @@ it / ph
 
 3
 3
-30  Sc-44 [6]
+30 → Sc-44 [6]
 3
 3
 10
 1000
-100  V-48 [6]
+100 → V-48 [6]
 3
- V-49
+→ V-49
 1000
 3
- Cr-51
+→ Cr-51
 10
 3
- Mn-52
+→ Mn-52
 1000
 100
 3
 10
- Mn-52m
+→ Mn-52m
 [6]
 1000
 3
 3
- Co-60m
+→ Co-60m
 [10]
 3
- Fe-55
+→ Fe-55
 10
 100
 30
-1000  Co-58 [6]
+1000 → Co-58 [6]
 3
 
 80
@@ -6631,12 +6534,13 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at (kBq/cm2)
+GBq at 1 m GBq at
+(kBq/cm2)
 distance
 10 cm
 distance
@@ -6709,68 +6613,68 @@ nuclide
 4.86 h
 2.26 h
 
-it,  / ph
+it, β− / ph
 1.20E-12
- / ph
+β− / ph
 7.50E-11
-
- / ph
+−
+β / ph
 3.70E-11
-
-ec,  / ph
++
+ec, β / ph
 9.60E-10
-
-ec,  / ph
++
+ec, β / ph
 7.60E-10
-
-ec,  / ph
++
+ec, β / ph
 2.20E-10
-
-
+−
+β
 5.20E-10
-
- / ph
+−
+β / ph
 1.30E-10
-
- / ph
+−
+β / ph
 1.90E-09
-
-ec,  / ph
++
+ec, β / ph
 6.20E-11
-
-ec,  / ph
++
+ec, β / ph
 1.20E-10
-
-
-ec,  ,  / ph 1.50E-10
-
- / ph
++
+−
+ec, β , β / ph 1.50E-10
+−
+β / ph
 5.80E-10
-ec,  / ph
+ec, β+ / ph
 6.60E-10
-
-ec,  / ph
++
+ec, β / ph
 6.10E-11
-
-ec,  / ph
++
+ec, β / ph
 2.80E-09
-
-
+−
+β
 4.30E-11
-
-it,  / ph
+−
+it, β / ph
 3.30E-10
-
- / ph
+−
+β / ph
 2.40E-10
-
- / ph
+−
+β / ph
 1.50E-09
-
-ec,  / ph
++
+ec, β / ph
 2.90E-11
-
-ec,  / ph
++
+ec, β / ph
 7.10E-10
 
 1.70E-12
@@ -6947,11 +6851,11 @@ ec,  / ph
 4.00E+04
 6.00E+04
 
-1000  Co-60 [6]
+1000 → Co-60 [6]
 3
 3
-100  Co-56 [6]
-10  Co-57
+100 → Co-56 [6]
+10 → Co-57
 1000
 1000
 3
@@ -6964,18 +6868,18 @@ ec,  / ph
 3
 100
 3
-100  Zn-69
+100 → Zn-69
 3
-10  Ga-72 [6]
+10 → Ga-72 [6]
 3
- Zn-65
+→ Zn-65
 3
 30
 3
 3
 3
 3
-10  Ga-66 [6]
+10 → Ga-66 [6]
 
 Co-60m
 Co-61
@@ -7009,11 +6913,11 @@ Ge-66
 81
 
 ec / ph
-ec,  / ph
-, ec / ph
- / ph
- / ph
-ec,  / ph
+ec, β+ / ph
+β−, ec / ph
+β− / ph
+β− / ph
+ec, β+ / ph
 
 2.80E-10
 8.10E-11
@@ -7074,12 +6978,14 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at (kBq/cm2)
+2
+GBq at 1 m GBq at
+(kBq/cm )
 distance
 10 cm
 distance
@@ -7152,7 +7058,7 @@ nuclide
 96.7 min
 16.2 h
 
-ec,  / ph
+ec, β+ / ph
 
 6.50E-11
 1.30E-09
@@ -7329,18 +7235,18 @@ ec,  / ph
 1.00E+04
 
 3
- Ga-67
-300  Ga-68 [6]
+→ Ga-67
+300 → Ga-68 [6]
 10
 1000
 3
 3
 3
- As-78 [6]
+→ As-78 [6]
 3
- Ge-69
+→ Ge-69
 3
-10  Ge-71
+10 → Ge-71
 3
 1000
 3
@@ -7348,21 +7254,21 @@ ec,  / ph
 3
 3
 3
- As-70 [6]
+→ As-70 [6]
 3
- As-73
-10  Se-73
+→ As-73
+10 → Se-73
 100
 10
 3
 3
- Se-81
+→ Se-81
 3
- Br-83
+→ Br-83
 3
 3
 3
- Se-75
+→ Se-75
 3
 
 Ge-67
@@ -7399,77 +7305,77 @@ Br-76
 4.20E-11
 ec / ph
 7.90E-09
-
-ec,  / ph
++
+ec, β / ph
 3.70E-10
 ec / ph
 1.10E-11
-
- / ph
+−
+β / ph
 5.40E-11
-
- / ph
+−
+β / ph
 4.50E-10
-
- / ph
+−
+β / ph
 1.40E-10
-
-ec,  / ph
++
+ec, β / ph
 3.50E-11
-
-ec,  / ph
++
+ec, β / ph
 1.20E-10
-
-ec,  / ph
++
+ec, β / ph
 5.00E-10
-
-ec,  / ph
++
+ec, β / ph
 1.30E-09
 ec / ph
 6.50E-10
-
-
-ec,  ,  / ph 1.80E-09
-
- / ph
++
+−
+ec, β , β / ph 1.80E-09
+−
+β / ph
 9.20E-10
- / ph
+β− / ph
 4.20E-10
-
- / ph
+−
+β / ph
 1.40E-10
-
-ec,  / ph
++
+ec, β / ph
 1.20E-10
-
-ec,  / ph
++
+ec, β / ph
 2.40E-10
-
-it, ec,  / ph 2.70E-11
++
+it, ec, β / ph 2.70E-11
 ec / ph
 1.70E-09
-
+β−
 3.10E-09
-
- / ph
+−
+β / ph
 2.40E-11
-
-it, 
+−
+it, β
 6.80E-11
-
- / ph
+−
+β / ph
 5.30E-11
-
-ec,  / ph
++
+ec, β / ph
 6.80E-11
-
-ec,  / ph
++
+ec, β / ph
 1.10E-10
-
-ec,  / ph
++
+ec, β / ph
 8.50E-11
-
-ec,  / ph
++
+ec, β / ph
 5.80E-10
 
 [1] 1.00E+08
@@ -7524,12 +7430,13 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at (kBq/cm2)
+GBq at 1 m GBq at
+(kBq/cm2)
 distance
 10 cm
 distance
@@ -7589,9 +7496,9 @@ Kr-85
 1.83 h
 10.756 a
 
-ec,  / ph
+ec, β+ / ph
 1.30E-10
-, ec,  / ph 1.70E-11
+β−, ec, β+ / ph 1.70E-11
 
 Kr-85m
 Kr-87
@@ -7612,51 +7519,51 @@ Sr-81
 Sr-82 / Rb-82
 
 4.480 h
-, it / ph
+β−, it / ph
 76.3 min
- / ph
+β− / ph
 2.84 h
- / ph
+β− / ph
 3.15 min
- / ph
+β− / ph
 22.9 min
-ec,  / ph
+ec, β+ / ph
 3.00E-11
 4.576 h
-ec,  / ph
+ec, β+ / ph
 6.80E-11
-
++
 30.5 min
-it, ec,  / ph 1.30E-11
-
+it, ec, β / ph 1.30E-11
++
 6.472 h
-ec,  / ph
+ec, β / ph
 2.20E-10
 86.2 d
 ec / ph
 1.00E-09
-
-
++
+−
 32.77 d
-ec,  ,  / ph 1.50E-09
-
+ec, β , β / ph 1.50E-09
+−
 18.642 d
- , ec / ph
+β , ec / ph
 1.30E-09
-4.923 E10 a 
+4.923 E10 a β−
 7.60E-10
-
-17.78 min  / ph
+−
+17.78 min β / ph
 2.80E-11
-
-15.15 min  / ph
+−
+15.15 min β / ph
 2.50E-11
-
-106.3 min ec,  / ph
++
+106.3 min ec, β / ph
 2.10E-10
-
++
 22.3 min
-ec,  / ph
+ec, β / ph
 6.10E-11
 25.36 d
 ec / ph
@@ -7665,13 +7572,13 @@ ec / ph
 83
 
 it / ph
- / ph
- / ph
- / ph
-ec,  / ph
+β− / ph
+β− / ph
+β− / ph
+ec, β+ / ph
 ec / ph
 it / ph
- / ph
+β− / ph
 
 1.00E-10
 8.80E-10
@@ -7847,7 +7754,7 @@ it / ph
 5.00E+05
 3
 8.00E+04
-1000  Br-80
+1000 → Br-80
 9.00E+03
 3
 1.00E+05
@@ -7889,16 +7796,16 @@ it / ph
 1.00E+03
 3
 
- Kr-85
- Rb-87
- Rb-88 [6]
- Rb-89 [6]
- Kr-79
- Kr-81
- Rb-81 [6]
+→ Kr-85
+→ Rb-87
+→ Rb-88 [6]
+→ Rb-89 [6]
+→ Kr-79
+→ Kr-81
+→ Rb-81 [6]
 
- Sr-89
- Rb-81 [6]
+→ Sr-89
+→ Rb-81 [6]
 
 814.501
 
@@ -7923,12 +7830,14 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at (kBq/cm2)
+2
+GBq at 1 m GBq at
+(kBq/cm )
 distance
 10 cm
 distance
@@ -7988,14 +7897,7 @@ Sr-91
 28.79 a
 9.63 h
 
-ec,  / ph
-
-ec / ph
-it, ec,  / ph
-it, ec / ph
-
-
- / ph
+ec, β+ / ph
 
 4.90E-10
 6.40E-10
@@ -8069,7 +7971,14 @@ it, ec / ph
 3
 3
 
- Rb-83
+→ Rb-83
+
+ec / ph
+it, ec, β+ / ph
+it, ec / ph
+β−
+β−
+β− / ph
 
 Sr-92
 Y-86
@@ -8113,26 +8022,26 @@ Nb-88
 16.744 h
 14.5 min
 
- / ph
-ec,  / ph
-it, ec,  / ph
-ec,  / ph
-ec, + / ph
-
-it,  / ph
- / ph
+β− / ph
+ec, β+ / ph
+it, ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+β−
+it, β− / ph
+β− / ph
 it / ph
- / ph
- / ph
- / ph
- / ph
-ec,  / ph
+β− / ph
+β− / ph
+β− / ph
+β− / ph
+ec, β+ / ph
 ec / ph
-ec,  / ph
-
- / ph
- / ph
-ec,  / ph
+ec, β+ / ph
+β−
+β− / ph
+β− / ph
+ec, β+ / ph
 
 3.40E-10
 8.10E-10
@@ -8304,37 +8213,37 @@ ec,  / ph
 
 3
 10
-100  Y-86 [6]
+100 → Y-86 [6]
 300
 30
 3
-30  Y-90
+30 → Y-90
 3
-100  Y-91
-3
-3
- Zr-93
+100 → Y-91
 3
 3
- Zr-95 [6]
-100  Y-86 [6]
-100  Y-88 [6]
+→ Zr-93
+3
+3
+→ Zr-95 [6]
+100 → Y-86 [6]
+100 → Y-88 [6]
 10
-1000  Nb-93m
+1000 → Nb-93m
 3
- Nb-95 [6]
+→ Nb-95 [6]
 3
- Nb-97
+→ Nb-97
 3
- Zr-88
+→ Zr-88
 
 84
 
- Sr-85
- Rb-87
- Y-90 [6]
- Y-91m, Y91
- Y-92 [6]
+→ Sr-85
+→ Rb-87
+→ Y-90 [6]
+→ Y-91m, Y91
+→ Y-92 [6]
 
 814.501
 
@@ -8359,12 +8268,13 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at (kBq/cm2)
+GBq at 1 m GBq at
+(kBq/cm2)
 distance
 10 cm
 distance
@@ -8438,12 +8348,12 @@ Mo-99
 6.85 h
 65.94 h
 
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-it, ec,  / ph
-ec,  / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+it, ec, β+ / ph
+ec, β+ / ph
 
 1.90E-10
 1.20E-10
@@ -8452,6 +8362,18 @@ ec,  / ph
 3.00E-10
 1.40E-10
 1.20E-09
+
+it / ph
+β− / ph
+β− / ph
+it, β− / ph
+β− / ph
+β− / ph
+β− / ph
+ec, β+ / ph
+ec / ph
+it, ec / ph
+β− / ph
 
 8.60E-10
 2.50E-08
@@ -8488,9 +8410,9 @@ Tc-96m
 51.5 min
 
 3
- Zr-89
+→ Zr-89
 3
- Zr-89
+→ Zr-89
 3
 1000
 300
@@ -8499,26 +8421,26 @@ Tc-96m
 3
 30
 3
- Nb-95 [6]
+→ Nb-95 [6]
 3
 3
 3
 3
- Nb-90 [6]
+→ Nb-90 [6]
 100
-10  Mo-93
+10 → Mo-93
 3
- Tc-99m, Tc99
+→ Tc-99m, Tc99
 3
- Tc-101
-100  Mo-93
-10  Tc-93, Mo93
+→ Tc-101
+100 → Mo-93
+10 → Tc-93, Mo93
 10
 3
 100
-100  Tc-95
+100 → Tc-95
 30
-1000  Tc-96
+1000 → Tc-96
 
 85
 
@@ -8642,12 +8564,12 @@ Tc-96m
 3.00E+04
 8.00E+03
 
- / ph
+β− / ph
 4.50E-11
-ec,  / ph
+ec, β+ / ph
 6.50E-11
-
-it, ec,  / ph 3.10E-11
++
+it, ec, β / ph 3.10E-11
 
 4.20E-11
 4.90E-11
@@ -8677,12 +8599,12 @@ it, ec,  / ph 3.10E-11
 1.00E+05
 3.00E+05
 
-ec,  / ph
-ec,  / ph
+ec, β+ / ph
+ec, β+ / ph
 ec / ph
-ec, , it / ph
+ec, β+, it / ph
 ec / ph
-it, ec,  / ph
+it, ec, β+ / ph
 
 1.80E-10
 1.10E-10
@@ -8733,18 +8655,6 @@ it, ec,  / ph
 8.00E+03
 8.00E+05
 
-it / ph
- / ph
- / ph
-it,  / ph
- / ph
- / ph
- / ph
-ec,  / ph
-ec / ph
-it, ec / ph
- / ph
-
 2.20E-10
 8.00E-11
 1.80E-10
@@ -8775,12 +8685,14 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at (kBq/cm2)
+2
+GBq at 1 m GBq at
+(kBq/cm )
 distance
 10 cm
 distance
@@ -8886,75 +8798,75 @@ ec / ph
 1.60E-10
 it / ph
 2.70E-09
-
- / ph
+−
+β / ph
 6.10E-09
-
-
+−
+β
 3.20E-09
-
-it,  / ph
+−
+it, β / ph
 2.90E-11
-
- / ph
+−
+β / ph
 2.10E-11
-
- / ph
+−
+β / ph
 4.80E-11
-
-ec,  / ph
++
+ec, β / ph
 7.40E-11
 ec / ph
 1.60E-10
-
- / ph
+−
+β / ph
 2.20E-09
-
- / ph
+−
+β / ph
 2.50E-10
-
- / ph
+−
+β / ph
 3.50E-08
-
-ec,  / ph
++
+ec, β / ph
 8.90E-10
-
-ec,  / ph
++
+ec, β / ph
 7.30E-11
-
-ec,  / ph
++
+ec, β / ph
 6.30E-10
 ec / ph
 3.10E-09
 ec,it / ph
 2.70E-10
-
-
-ec,  ,  / ph 4.20E-09
-
-ec,  , it / ph 9.00E-09
++
+−
+ec, β , β / ph 4.20E-09
++
+ec, β , it / ph 9.00E-09
 it / ph
 2.50E-12
- / ph
+β− / ph
 4.40E-10
-
- / ph
+−
+β / ph
 1.90E-10
-
- / ph
+−
+β / ph
 2.80E-11
 ec / ph
 9.70E-10
-
-ec,  / ph
++
+ec, β / ph
 1.00E-10
 ec / ph
 3.00E-10
-
-
+−
+β
 2.90E-10
-
- / ph
+−
+β / ph
 5.00E-10
 
 8.30E-11
@@ -9132,33 +9044,33 @@ ec / ph
 2.00E+04
 
 1000
-10  Tc-97
+10 → Tc-97
 3
 3
-30  Tc-99
+30 → Tc-99
 3
 3
-100  Tc-94
-100  Tc-97
+100 → Tc-94
+100 → Tc-97
 10
 3
- Rh-105
+→ Rh-105
 3
 30
 30
 30
 10
-30  Rh-101
+30 → Rh-101
 10
-30  Rh-102
+30 → Rh-102
 1000
 3
 3
 3
- Pd-107
-100  Rh-100 [6]
-30  Rh-101m
-1000  Rh-103m
+→ Pd-107
+100 → Rh-100 [6]
+30 → Rh-101m
+1000 → Rh-103m
 1000
 3
 
@@ -9216,12 +9128,13 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at (kBq/cm2)
+GBq at 1 m GBq at
+(kBq/cm2)
 distance
 10 cm
 distance
@@ -9260,9 +9173,9 @@ nuclide
 13
 
 3
-10  Pd-103
+10 → Pd-103
 10
-10  Ag-104 [6]
+10 → Ag-104 [6]
 100
 10
 30
@@ -9271,21 +9184,21 @@ nuclide
 3
 3
 3
- Cd-115, Cd115m
-100  Ag-104 [6]
+→ Cd-115, Cd115m
+100 → Ag-104 [6]
 10
 10
 10
 3
 3
- In-115
+→ In-115
 3
- In-115
+→ In-115
 3
- In-117m, In117
+→ In-117m, In117
 3
- In-117, In117m
-30  Cd-109
+→ In-117, In117m
+30 → Cd-109
 30
 3
 30
@@ -9319,10 +9232,10 @@ Ag-112
 Ag-115
 20.0 min
 
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec, , it / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+, it / ph
 
 3.20E-11
 4.50E-11
@@ -9330,23 +9243,23 @@ ec, , it / ph
 4.50E-11
 ec / ph
 8.00E-10
-
-ec,  , b- / ph 2.70E-11
++
+ec, β , b- / ph 2.70E-11
 ec / ph
 1.60E-09
 ec, it / ph
 1.90E-08
-
- , it / ph
+−
+β , it / ph
 7.30E-09
-
- / ph
+−
+β / ph
 1.60E-09
-
- / ph
+−
+β / ph
 2.60E-10
-
- / ph
+−
+β / ph
 4.40E-11
 
 4.00E-11
@@ -9459,13 +9372,13 @@ Cd-117
 2.49 h
 
 ec / ph
-ec,  / ph
+ec, β+ / ph
 ec / ph
-
-, it
- / ph
- / ph
- / ph
+β−
+β−, it
+β− / ph
+β− / ph
+β− / ph
 
 6.30E-11
 1.10E-10
@@ -9543,7 +9456,7 @@ Cd-117m
 
 3.36 h
 
- / ph
+β− / ph
 
 3.20E-10
 
@@ -9566,9 +9479,9 @@ Cd-117m
 69.1 min
 2.8047 d
 
-ec,  / ph
-ec,  / ph
-ec,  / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
 
 7.30E-11
 2.50E-10
@@ -9642,12 +9555,14 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at (kBq/cm2)
+2
+GBq at 1 m GBq at
+(kBq/cm )
 distance
 10 cm
 distance
@@ -9720,7 +9635,7 @@ nuclide
 5.00 h
 38.19 h
 
-ec, ,  / ph 1.30E-11
+ec, β+, β− / ph 1.30E-11
 
 1.00E-11
 2.80E-11
@@ -9900,29 +9815,29 @@ ec, ,  / ph 1.30E-11
 10
 3
 3
-10  In-115
+10 → In-115
 3
 3
 3
- In-117 [6]
+→ In-117 [6]
 3
-100  In-110S [6]
-10  In-111
-300  In-113m
+100 → In-110S [6]
+10 → In-111
+300 → In-113m
 3
 1000
 3
-30  Sn-121
+30 → Sn-121
 3
 3
 3
- Sb-125
+→ Sb-125
 3
- Sb-126 [6]
+→ Sb-126 [6]
 3
- Sb-127 [6]
+→ Sb-127 [6]
 3
- Sb-128S [6]
+→ Sb-128S [6]
 10
 10
 10
@@ -9963,30 +9878,30 @@ Sb-119
 
 it / ph
 it, ec / ph
-
-it,  / ph
- / ph
- / ph
-, it / ph
-, it / ph
+β−
+it, β− / ph
+β− / ph
+β− / ph
+β−, it / ph
+β−, it / ph
 ec / ph
-ec,  / ph
+ec, β+ / ph
 ec / ph
 it / ph
 it / ph
-
-it,  / ph
- / ph
- / ph
- / ph
- / ph
- / ph
- / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
+β−
+it, β− / ph
+β− / ph
+β− / ph
+β− / ph
+β− / ph
+β− / ph
+β− / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
 ec / ph
 
 3.20E-11
@@ -10069,12 +9984,13 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at (kBq/cm2)
+GBq at 1 m GBq at
+(kBq/cm2)
 distance
 10 cm
 distance
@@ -10138,30 +10054,30 @@ Sb-127
 19.15 min
 3.85 d
 
-ec,  / ph
+ec, β+ / ph
 
 1.20E-11
 ec / ph
 1.30E-09
-
-
- , ec,  / ph 1.20E-09
-
- / ph
+−
++
+β , ec, β / ph 1.20E-09
+−
+β / ph
 4.70E-09
 it / ph
 8.30E-12
-
- / ph
+−
+β / ph
 3.30E-09
-
- / ph
+−
+β / ph
 3.20E-09
-
- , it / ph
+−
+β , it / ph
 3.30E-11
-
- / ph
+−
+β / ph
 1.70E-09
 
 1.40E-11
@@ -10242,9 +10158,9 @@ Sb-129
 10.4 min
 4.40 h
 
- / ph
-, it / ph
- / ph
+β− / ph
+β−, it / ph
+β− / ph
 
 6.70E-10
 2.60E-11
@@ -10284,8 +10200,8 @@ Sb-131
 39.5 min
 23.03 min
 
- / ph
- / ph
+β− / ph
+β− / ph
 
 9.10E-11
 8.30E-11
@@ -10335,17 +10251,17 @@ Te-129m
 69.6 min
 33.6 d
 
-ec,  / ph
-ec,  / ph
+ec, β+ / ph
+ec, β+ / ph
 ec / ph
 it, ec / ph
 ec / ph
 it / ph
 it / ph
- / ph
-it,  / ph
- / ph
-it,  / ph
+β− / ph
+it, β− / ph
+β− / ph
+it, β− / ph
 
 1.70E-10
 
@@ -10447,33 +10363,33 @@ it,  / ph
 10
 3
 3
-1000  Sb-124 [6]
-10  Te-125m
+1000 → Sb-124 [6]
+10 → Te-125m
 3
 3
- Sb-126 [6]
+→ Sb-126 [6]
 3
- Te-127, Te127m
-3
-3
-3
- Te-129, Te129m
+→ Te-127, Te127m
 3
 3
- Te-131, Te131m
-30  Sb-116 [6]
+3
+→ Te-129, Te129m
+3
+3
+→ Te-131, Te131m
+30 → Sb-116 [6]
 300
 100
-10  Te-121 [6]
+10 → Te-121 [6]
 100
-10  Te-123
+10 → Te-123
 3
 3
-10  Te-127
+10 → Te-127
 3
- I-129
+→ I-129
 3
- Te-129
+→ Te-129
 
 89
 
@@ -10500,12 +10416,14 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at (kBq/cm2)
+2
+GBq at 1 m GBq at
+(kBq/cm )
 distance
 10 cm
 distance
@@ -10549,8 +10467,8 @@ Te-131m
 25.0 min
 30 h
 
- / ph
-, it / ph
+β− / ph
+β−, it / ph
 
 6.10E-11
 1.60E-09
@@ -10566,9 +10484,9 @@ Te-133m
 12.5 min
 55.4 min
 
- / ph
- / ph
-, it / ph
+β− / ph
+β− / ph
+β−, it / ph
 
 3.00E-09
 4.40E-11
@@ -10606,12 +10524,12 @@ I-133
 1.387 h
 20.8 h
 
- I-131
- I-131, Te131
- I-132 [6]
- I-133
- I-133, Te133
- I-134 [6]
+→ I-131
+→ I-131, Te131
+→ I-132 [6]
+→ I-133
+→ I-133, Te133
+→ I-134 [6]
 
 I-134
 I-135
@@ -10679,44 +10597,44 @@ Xe-123
 3
 3
 
- / ph
+β− / ph
 1.10E-10
-ec,  / ph
+ec, β+ / ph
 1.90E-10
-
-ec,  / ph
++
+ec, β / ph
 1.40E-10
-
-ec,  / ph
++
+ec, β / ph
 3.90E-11
 ec / ph
 1.10E-10
-
-ec,  / ph
++
+ec, β / ph
 6.30E-09
 ec / ph
 7.30E-09
-
-
-ec,  ,  / ph 1.40E-08
-
-
- , ec,  / ph 2.20E-11
- / ph
++
+−
+ec, β , β / ph 1.40E-08
+−
++
+β , ec, β / ph 2.20E-11
+β− / ph
 5.10E-08
- / ph
+β− / ph
 9.60E-10
-
- / ph
+−
+β / ph
 1.10E-08
-
- / ph
+−
+β / ph
 2.00E-10
-
-it,  / ph
+−
+it, β / ph
 1.10E-10
-
- / ph
+−
+β / ph
 2.10E-09
 
 1.10E-10
@@ -10850,8 +10768,8 @@ it,  / ph
 52.5 min
 6.57 h
 
- / ph
- / ph
+β− / ph
+β− / ph
 
 1.10E-10
 9.30E-10
@@ -10880,8 +10798,8 @@ it,  / ph
 20.1 h
 2.08 h
 
-ec,  / ph
-ec,  / ph
+ec, β+ / ph
+ec, β+ / ph
 
 0.284
 0.107
@@ -10901,15 +10819,15 @@ ec,  / ph
 7.90E-11
 4.60E-10
 
- Te-121
- Te-123
+→ Te-121
+→ Te-123
 
- Xe-129
- Xe-131m
- I-132 [6]
- Xe-133, Xe133m
- Xe-135, Xe135m
- I-123
+→ Xe-129
+→ Xe-131m
+→ I-132 [6]
+→ Xe-133, Xe133m
+→ Xe-135, Xe135m
+→ I-123
 
 814.501
 
@@ -10934,12 +10852,13 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at (kBq/cm2)
+GBq at 1 m GBq at
+(kBq/cm2)
 distance
 10 cm
 distance
@@ -11033,54 +10952,53 @@ Ba-133
 
 91
 
-ec,  / ph
-
+ec, β+ / ph
 ec / ph
 it / ph
 it / ph
- / ph
+β− / ph
 it / ph
- / ph
-it,  / ph
- / ph
- / ph
-ec,  / ph
+β− / ph
+it, β− / ph
+β− / ph
+β− / ph
+ec, β+ / ph
 2.30E-11
-ec,  / ph
+ec, β+ / ph
 4.00E-11
-
-ec,  / ph
++
+ec, β / ph
 8.10E-11
-
-
-ec,  ,  / ph 1.50E-11
++
+−
+ec, β , β / ph 1.50E-11
 ec / ph
 4.50E-11
-ec, ,  / ph 3.80E-10
-
- , ec / ph
+ec, β+, β− / ph 3.80E-10
+−
+β , ec / ph
 9.60E-09
 it / ph
 2.60E-11
-
-
+−
+β
 9.90E-10
 it / ph
 2.40E-11
-
- / ph
+−
+β / ph
 1.90E-09
-
- , it / ph
+−
+β , it / ph
 6.70E-09
-
- / ph
+−
+β / ph
 4.60E-11
-
-ec,  / ph
++
+ec, β / ph
 1.20E-10
-
-ec,  / ph
++
+ec, β / ph
 1.30E-09
 ec / ph
 3.50E-10
@@ -11278,30 +11196,30 @@ ec / ph
 1.00E+06
 5.00E+03
 
- I-125
+→ I-125
 
- Xe-133
- Cs-135
- Cs-135
- Cs-138 [6]
-10  Xe-125
-30  Xe-127
+→ Xe-133
+→ Cs-135
+→ Cs-135
+→ Cs-138 [6]
+10 → Xe-125
+30 → Xe-127
 1000
 10
 1000
 100
 3
 3
- Cs-134 [6]
+→ Cs-134 [6]
 10
-30  Cs-135
+30 → Cs-135
 3
 3
 3
 3
 3
-10  Cs-131
-10  Ba-131
+10 → Cs-131
+10 → Ba-131
 100
 
 814.501
@@ -11327,12 +11245,14 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at (kBq/cm2)
+2
+GBq at 1 m GBq at
+(kBq/cm )
 distance
 10 cm
 distance
@@ -11412,22 +11332,22 @@ Ce-137m
 
 it, ec / ph
 it / ph
- / ph
- / ph
- / ph
- / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
+β− / ph
+β− / ph
+β− / ph
+β− / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
 ec / ph
-ec,  / ph
- / ph
- / ph
- / ph
- / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
+ec, β− / ph
+β− / ph
+β− / ph
+β− / ph
+β− / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
 it, ec / ph
 
 2.80E-10
@@ -11487,13 +11407,13 @@ Pr-139
 4.41 h
 
 ec / ph
- / ph
- / ph
- / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
+β− / ph
+β− / ph
+β− / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
 
 1.40E-09
 3.10E-09
@@ -11514,41 +11434,41 @@ ec,  / ph
 3.10E-11
 
 3
- Ba-133
+→ Ba-133
 3
 3
 3
- La-140 [6]
+→ La-140 [6]
 3
- La-141
+→ La-141
 3
- La-142 [6]
-10  Ba-131
+→ La-142 [6]
+10 → Ba-131
 10
 1000
 1000
 10
 3
 3
- Ce-141
+→ Ce-141
 3
 3
- Ce-143
+→ Ce-143
 10
 3
- La-135
-1000  La-137
+→ La-135
+1000 → La-137
 3
- Ce-137, La137
+→ Ce-137, La137
 10
 3
 3
- Pr-143
-10  Pr-144
+→ Pr-143
+10 → Pr-144
 3
-10  Ce-137
+10 → Ce-137
 10
-100  Ce-139
+100 → Ce-139
 
 92
 
@@ -11755,12 +11675,13 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at (kBq/cm2)
+GBq at 1 m GBq at
+(kBq/cm2)
 distance
 10 cm
 distance
@@ -11826,17 +11747,16 @@ Nd-139m
 29.7 min
 5.50 h
 
-, ec / ph
-
+β−, ec / ph
 it / ph
-
- / ph
- / ph
- / ph
-ec,  / ph
+β−
+β− / ph
+β− / ph
+β− / ph
+ec, β+ / ph
 ec / ph
-ec,  / ph
-ec, , it / ph
+ec, β+ / ph
+ec, β+, it / ph
 
 7.40E-10
 9.40E-12
@@ -11941,11 +11861,11 @@ Pm-141
 20.90 min
 
 ec / ph
-ec,  / ph
- / ph
- / ph
- / ph
-ec,  / ph
+ec, β+ / ph
+β− / ph
+β− / ph
+β− / ph
+ec, β+ / ph
 
 8.80E-12
 2.10E-09
@@ -12023,13 +11943,13 @@ Pm-151
 ec / ph
 ec / ph
 ec, α / ph
-ec,  / ph
-
- / ph
-, it / ph
- / ph
- / ph
- / ph
+ec, β− / ph
+β−
+β− / ph
+β−, it / ph
+β− / ph
+β− / ph
+β− / ph
 
 9.60E-10
 5.40E-09
@@ -12120,37 +12040,37 @@ ec,  / ph
 1.00E+04
 
 3
-1000  Pr-142
+1000 → Pr-142
 3
 3
 3
 3
- Nd-147
-30  Pr-136 [6]
+→ Nd-147
+30 → Pr-136 [6]
 3
-10  Pr-139
-10  Pr-139, Nd139
+10 → Pr-139
+10 → Pr-139, Nd139
 100
 100
 3
- Pm-147
+→ Pm-147
 3
- Pm-149
+→ Pm-149
 3
- Pm-151
-10  Nd-141, Nd141m
+→ Pm-151
+10 → Nd-141, Nd141m
 1000
 100
 1000
-10  Sm-146
-10  Sm-147
+10 → Sm-146
+10 → Sm-147
 3
 3
- Sm-148
+→ Sm-148
 3
 3
 3
- Sm-151
+→ Sm-151
 
 93
 
@@ -12177,12 +12097,14 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at (kBq/cm2)
+2
+GBq at 1 m GBq at
+(kBq/cm )
 distance
 10 cm
 distance
@@ -12223,8 +12145,8 @@ nuclide
 10.2 min
 22.6 min
 
-ec,  / ph
-ec, , it / ph
+ec, β+ / ph
+ec, β+, it / ph
 
 2.70E-11
 5.60E-11
@@ -12232,36 +12154,39 @@ ec, , it / ph
 3.90E-11
 6.50E-11
 
-Sm-142 / Pm-142 72.49 min ec,  / ph
+Sm-142 / Pm-142 72.49 min ec, β+ / ph
 Sm-145
 340 d
 ec / ph
 Sm-146
-1.03 E8 a
-α
+1.03 E8 a α
 Sm-147
 1.060 E11 a α
 Sm-151
 90 a
-
+β−
 Sm-153
 46.50 h
- / ph
+β− / ph
 Sm-155
 22.3 min
- / ph
+β− / ph
 Sm-156
 9.4 h
- / ph
+β− / ph
 Eu-145
 5.93 d
-ec,  / ph
+ec, β+ / ph
 Eu-146
 4.61 d
-ec,  / ph
+ec, β+ / ph
 Eu-147
 24.1 d
-ec, ,  / ph
+ec, β+, α / ph
+
+→ Pm-141 [6]
+→ Pm-141,
+Sm-141
 
 1.10E-10
 1.10E-09
@@ -12275,37 +12200,33 @@ ec, ,  / ph
 1.20E-09
 1.00E-09
 
- Pm-141 [6]
- Pm-141,
-Sm-141
-
-ec, ,  / ph 2.30E-09
+ec, β+, α / ph 2.30E-09
 ec / ph
 2.30E-10
-ec,  / ph
+ec, β+ / ph
 3.40E-08
-
-
- , ec,  / ph 2.80E-10
-
-
-ec,  ,  / ph 2.70E-08
-, ec,  / ph 3.20E-10
-, ec / ph
+−
++
+β , ec, β / ph 2.80E-10
++
+−
+ec, β , β / ph 2.70E-08
+β−, ec, β+ / ph 3.20E-10
+β−, ec / ph
 3.50E-08
- / ph
+β− / ph
 4.70E-09
-
- / ph
+−
+β / ph
 3.00E-09
-
- / ph
+−
+β / ph
 4.40E-10
-
- / ph
+−
+β / ph
 7.50E-11
-
-ec,  / ph
++
+ec, β / ph
 3.50E-11
 ec / ph
 5.20E-09
@@ -12553,33 +12474,33 @@ Gd-146
 2.00E+03
 
 3
-1000  Pm-145
+1000 → Pm-145
 3
 3
 1000
 3
 3
- Eu-155
+→ Eu-155
 3
- Eu-156 [6]
-30  Sm-145
-30  Sm-146
-30  Sm-147,
+→ Eu-156 [6]
+30 → Sm-145
+30 → Sm-146
+30 → Sm-147,
 Pm-143
-30  Pm-144
+30 → Pm-144
 1000
 30
 3
-10  Gd-152
+10 → Gd-152
 3
- Gd-152
+→ Gd-152
 3
 30
 3
 3
 3
-10  Eu-145 [6]
-10  Eu-146 [6]
+10 → Eu-145 [6]
+10 → Eu-146 [6]
 
 814.501
 
@@ -12604,12 +12525,13 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at (kBq/cm2)
+GBq at 1 m GBq at
+(kBq/cm2)
 distance
 10 cm
 distance
@@ -12673,7 +12595,7 @@ Tb-149
 1.64 h
 4.118 h
 
-ec,  / ph
+ec, β+ / ph
 
 5.90E-10
 3.00E-05
@@ -12765,7 +12687,7 @@ ec,  / ph
 10
 10
 
- Eu-147
+→ Eu-147
 
 Tb-150
 Tb-151
@@ -12773,8 +12695,8 @@ Tb-151
 3.48 h
 17.609 h
 
-ec, ,  / ph 1.80E-10
-ec, ,  / ph 3.30E-10
+ec, β+, α / ph 1.80E-10
+ec, β+, α / ph 3.30E-10
 
 2.50E-10
 3.40E-10
@@ -12816,8 +12738,8 @@ ec, ,  / ph 3.30E-10
 2.334 h
 81.6 h
 
-ec,  / ph
-ec,  / ph
+ec, β+ / ph
+ec, β+ / ph
 
 2.50E-10
 6.50E-10
@@ -12949,28 +12871,28 @@ Dy-166
 
 95
 
-
-ec,  / ph
-ec,  / ph
-
+α
+ec, β+ / ph
+ec, αα / ph
+α
 ec / ph
- / ph
-ec,  / ph
-ec, ,  / ph
+β− / ph
+ec, β+ / ph
+ec, β+, α / ph
 
 ec / ph
 ec / ph
 it / ph
 it / ph
 ec / ph
-ec,  / ph
- / ph
- / ph
-ec,  / ph
+ec, β− / ph
+β− / ph
+β− / ph
+ec, β+ / ph
 ec / ph
 ec / ph
- / ph
- / ph
+β− / ph
+β− / ph
 
 2.40E-10
 6.00E-10
@@ -12988,29 +12910,29 @@ ec / ph
 8.70E-11
 1.80E-09
 
- Eu-149
- Sm-147
+→ Eu-149
+→ Sm-147
 
- Gd-147 [6]
- Gd-149, Eu145
+→ Gd-147 [6]
+→ Gd-149, Eu145
 
- Gd-151, Eu147
-100  Gd-153
+→ Gd-151, Eu147
+100 → Gd-153
 10
 30
 10
 1000
-10  Tb-156 [6]
+10 → Tb-156 [6]
 1000
 10
 3
 3
-100  Tb-155
-100  Tb-157
+100 → Tb-155
+100 → Tb-157
 1000
 3
 3
- Ho-166
+→ Ho-166
 
 814.501
 
@@ -13035,12 +12957,14 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at (kBq/cm2)
+2
+GBq at 1 m GBq at
+(kBq/cm )
 distance
 10 cm
 distance
@@ -13113,9 +13037,9 @@ nuclide
 17.5 min
 32.026 d
 
-ec,  / ph
-ec,  / ph
-ec,  / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
 
 3.70E-11
 6.50E-12
@@ -13291,23 +13215,23 @@ ec,  / ph
 9.00E+05
 3.00E+03
 
-10  Dy-155
-30  Dy-157
-30  Dy-159
+10 → Dy-155
+30 → Dy-157
+30 → Dy-159
 1000
 30
-30  Ho-162
+30 → Ho-162
 10
-1000  Ho-164
+1000 → Ho-164
 3
 10
 3
-10  Ho-161
+10 → Ho-161
 1000
 10
 3
- Tm-171
-10  Tm-172
+→ Tm-171
+10 → Tm-172
 10
 10
 3
@@ -13316,10 +13240,10 @@ ec,  / ph
 3
 3
 3
- Yb-175
-100  Tm-162 [6]
-100  Tm-166 [6]
-10  Tm-167
+→ Yb-175
+100 → Tm-162 [6]
+100 → Tm-166 [6]
+10 → Tm-167
 10
 
 Ho-155
@@ -13358,69 +13282,69 @@ Yb-169
 1.00E-11
 ec / ph
 1.00E-11
-
-ec,  / ph
++
+ec, β / ph
 4.50E-12
-
-it, ec,  / ph 3.30E-11
-
-ec,  / ph
++
+it, ec, β / ph 3.30E-11
+−
+ec, β / ph
 1.30E-11
 it / ph
 1.60E-11
-
- / ph
+−
+β / ph
 8.30E-10
-
- / ph
+−
+β / ph
 7.80E-08
-
- / ph
+−
+β / ph
 1.00E-10
-
-ec, 
++
+ec, β
 8.50E-11
 ec
 1.40E-11
-
-
+−
+β
 9.20E-10
-
-
+−
+β
 3.00E-10
-
-
+−
+β
 1.20E-09
-
-ec,  / ph
++
+ec, β / ph
 2.70E-11
-
-ec,  / ph
++
+ec, β / ph
 2.80E-10
 ec / ph
 1.00E-09
-
- , ec / ph
+−
+β , ec / ph
 5.20E-09
-
- / ph
+−
+β / ph
 9.10E-10
-
- / ph
+−
+β / ph
 1.40E-09
-
- / ph
+−
+β / ph
 2.60E-10
-
- / ph
+−
+β / ph
 3.10E-11
-
-ec,  / ph
++
+ec, β / ph
 2.30E-11
 ec / ph
 9.50E-10
-
-ec,  / ph
++
+ec, β / ph
 9.50E-12
 ec / ph
 2.40E-09
@@ -13477,12 +13401,13 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at (kBq/cm2)
+GBq at 1 m GBq at
+(kBq/cm2)
 distance
 10 cm
 distance
@@ -13548,13 +13473,13 @@ nuclide
 42.39 d
 9E6 a
 
- / ph
- / ph
- / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
+β− / ph
+β− / ph
+β− / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
 
 7.00E-10
 9.40E-11
@@ -13642,34 +13567,34 @@ ec,  / ph
 
 3
 3
- Lu-177
+→ Lu-177
 3
- Lu-178
-30  Yb-169
+→ Lu-178
+30 → Yb-169
 30
 100
 10
 100
 1000
-300  Lu-174
+300 → Lu-174
 3
 3
 3
 3
- Lu-177
+→ Lu-177
 3
 3
 3
-30  Lu-170 [6]
-100  Lu-172 [6]
-30  Lu-173
+30 → Lu-170 [6]
+100 → Lu-172 [6]
+30 → Lu-173
 30
 1
 3
 3
 3
 3
-10  Ta-182 [6]
+10 → Ta-182 [6]
 
 Yb-175
 Yb-177
@@ -13702,25 +13627,25 @@ Hf-182
 97
 
 ec / ph
-ec,  / ph
+ec, β+ / ph
 it, ec / ph
- / ph
-, ec / ph
- / ph
-, it / ph
- / ph
- / ph
- / ph
+β− / ph
+β−, ec / ph
+β− / ph
+β−, it / ph
+β− / ph
+β− / ph
+β− / ph
 ec / ph
 ec / ph
-ec,  / ph
+ec, β+ / ph
 ec / ph
 it / ph
 it / ph
 it / ph
-it,  / ph
- / ph
- / ph
+it, β− / ph
+β− / ph
+β− / ph
 
 0.007
 0.028
@@ -13891,12 +13816,14 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at (kBq/cm2)
+2
+GBq at 1 m GBq at
+(kBq/cm )
 distance
 10 cm
 distance
@@ -13936,7 +13863,7 @@ nuclide
 
 61.5 min
 
-, it / ph
+β−, it / ph
 
 7.10E-11
 
@@ -13952,13 +13879,13 @@ nuclide
 56.56 h
 9.31 min
 
- / ph
- / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
+β− / ph
+β− / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
 
 8.30E-11
 4.50E-10
@@ -13969,14 +13896,14 @@ ec,  / ph
 3.30E-10
 1.30E-10
 
- Ta-182 [6],
+→ Ta-182 [6],
 Hf-182
- Ta-183
- Ta-184
- Hf-172 [6]
- Hf-173
- Hf-174
- Hf-175
+→ Ta-183
+→ Ta-184
+→ Hf-172 [6]
+→ Hf-173
+→ Hf-174
+→ Hf-175
 
 Ta-178m
 2.36 h
@@ -14012,7 +13939,7 @@ W-185
 
 ec / ph
 ec / ph
-ec,  / ph
+ec, β− / ph
 
 1.10E-10
 2.90E-10
@@ -14045,19 +13972,19 @@ Ta-178
 98
 
 ec / ph
-ec,  / ph
+ec, β+ / ph
 
- / ph
+β− / ph
 it / ph
- / ph
- / ph
- / ph
- / ph
-ec,  / ph
+β− / ph
+β− / ph
+β− / ph
+β− / ph
+ec, β+ / ph
 ec / ph
 ec / ph
 ec / ph
-
+β−
 
 7
 
@@ -14281,16 +14208,16 @@ ec / ph
 10
 3
 3
- Ta-182 [6]
+→ Ta-182 [6]
 3
 3
 3
- W-185
+→ W-185
 3
-100  Ta-176 [6]
-10  Ta-177
+100 → Ta-176 [6]
+10 → Ta-177
 30
-1000  Ta-179
+1000 → Ta-179
 1000
 3
 
@@ -14317,12 +14244,13 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at (kBq/cm2)
+GBq at 1 m GBq at
+(kBq/cm2)
 distance
 10 cm
 distance
@@ -14395,8 +14323,8 @@ nuclide
 3.09 h
 14.4 h
 
- / ph
- / ph
+β− / ph
+β− / ph
 
 3.30E-10
 8.40E-10
@@ -14602,37 +14530,37 @@ nuclide
 3.00E+04
 
 3
- Re-187
-10  Re-188
-10  W-177 [6]
+→ Re-187
+10 → Re-188
+10 → W-177 [6]
 3
- W-178
-10  W-181
+→ W-178
+10 → W-181
 10
 3
 300
 10
-10  Re-184 [6]
+10 → Re-184 [6]
 3
-100  Re-186
+100 → Re-186
 1000
 3
-30  Re-188
+30 → Re-188
 3
- Os-189m
+→ Os-189m
 10
-10  Re-181 [6]
-30  Re-182-1 [6]
+10 → Re-181 [6]
+30 → Re-182-1 [6]
 100
 1000
 10
-100  Os-191
+100 → Os-191
 3
-100  Ir-194
+100 → Ir-194
 3
- Os-182
+→ Os-182
 3
-10  Os-185 [6]
+10 → Os-185 [6]
 
 W-187
 W-188
@@ -14665,31 +14593,31 @@ Ir-185
 
 99
 
-ec,  / ph
-ec,  / ph
+ec, β+ / ph
+ec, β+ / ph
 ec / ph
-ec,  / ph
+ec, β+ / ph
 ec / ph
-ec,  / ph
+ec, β+ / ph
 it, ec / ph
-, ec / ph
+β−, ec / ph
 it / ph
-
- / ph
+β−
+β− / ph
 it / ph
- / ph
-ec,  / ph
-ec,  / ph
+β− / ph
+ec, β+ / ph
+ec, β+ / ph
 ec / ph
 ec / ph
 it / ph
- / ph
+β− / ph
 it / ph
- / ph
- / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
+β− / ph
+β− / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
 
 2.00E+07
 [2] 6.00E+06
@@ -14743,12 +14671,14 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at (kBq/cm2)
+2
+GBq at 1 m GBq at
+(kBq/cm )
 distance
 10 cm
 distance
@@ -14826,10 +14756,10 @@ Pt-186
 3.8 h
 2.08 h
 
-ec,  / ph
-ec, , it / ph
-ec,  / ph
-ec,  / ph
+ec, β+ / ph
+ec, β+, it / ph
+ec, β+ / ph
+ec, β+ / ph
 
 5.00E-10
 7.10E-11
@@ -14991,17 +14921,17 @@ Pt-200
 30.80 min
 12.5 h
 
-ec,  / ph
-ec,  / ph
-
+ec, α / ph
+ec, β+ / ph
+α
 ec / ph
 ec / ph
 it / ph
 it / ph
- / ph
-it,  / ph
- / ph
- / ph
+β− / ph
+it, β− / ph
+β− / ph
+β− / ph
 
 6.30E-10
 7.30E-11
@@ -15105,33 +15035,33 @@ it,  / ph
 10
 100
 3
-1000  Ir-190 [6]
-10  Ir-190
+1000 → Ir-190 [6]
+10 → Ir-190
 3
-1000  Ir-192 [6]
+1000 → Ir-192 [6]
 1000
 3
 3
 3
 3
- Ir-195
-100  Ir-186-1 [6],
+→ Ir-195
+100 → Ir-186-1 [6],
 Os-182
-10  Ir-188 [6]
-30  Ir-189
+10 → Ir-188 [6]
+30 → Ir-189
 30
 30
 1000
 3
- Pt-193
+→ Pt-193
 3
 3
 3
- Pt-197
+→ Pt-197
 3
- Au-199
+→ Au-199
 3
- Au-200
+→ Au-200
 
 100
 
@@ -15139,14 +15069,14 @@ ec / ph
 ec / ph
 it / ph
 ec, it / ph
-, ec / ph
+β−, ec / ph
 it / ph
 it / ph
- / ph
- / ph
- / ph
-, it / ph
-ec,  / ph
+β− / ph
+β− / ph
+β− / ph
+β−, it / ph
+ec, α / ph
 
 814.501
 
@@ -15171,12 +15101,13 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at (kBq/cm2)
+GBq at 1 m GBq at
+(kBq/cm2)
 distance
 10 cm
 distance
@@ -15253,20 +15184,20 @@ Hg-195m
 41.6 h
 
 ec / ph
-ec,  / ph
+ec, β+ / ph
 ec / ph
-ec,  / ph
- / ph
+ec, β− / ph
+β− / ph
 it / ph
- / ph
- / ph
-, it / ph
- / ph
-ec,  / ph
-ec, , it / ph
+β− / ph
+β− / ph
+β−, it / ph
+β− / ph
+ec, β+ / ph
+ec, β+, it / ph
 ec / ph
-ec,  / ph
-it, ec,  / ph
+ec, β+ / ph
+it, ec, β+ / ph
 
 1.60E-10
 3.80E-10
@@ -15425,15 +15356,15 @@ Tl-200
 ec / ph
 it, ec / ph
 it / ph
- / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec, , it / ph
-ec,  / ph
-ec,  / ph
+β− / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+, it / ph
+ec, β+ / ph
+ec, β+ / ph
 
 2.80E-10
 6.60E-10
@@ -15539,39 +15470,39 @@ ec,  / ph
 2.00E+05
 3.00E+04
 
-10  Pt-193
+10 → Pt-193
 30
 30
 1000
 3
 1
- Au-198
+→ Au-198
 3
 3
 3
- Au-200
+→ Au-200
 3
 3
- Au-193
-10  Hg-193
+→ Au-193
+10 → Hg-193
 3
- Au-194 [6]
-100  Au-195
+→ Au-194 [6]
+100 → Au-195
 3
- Hg-195, Au195
+→ Hg-195, Au195
 100
 3
- Hg-197
+→ Hg-197
 3
 10
-100  Hg-194
+100 → Hg-194
 3
- Hg-194
-30  Hg-195
-30  Hg-197
+→ Hg-194
+30 → Hg-195
+30 → Hg-197
 30
 3
- Tl-198 [6]
+→ Tl-198 [6]
 10
 30
 
@@ -15600,12 +15531,14 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at (kBq/cm2)
+2
+GBq at 1 m GBq at
+(kBq/cm )
 distance
 10 cm
 distance
@@ -15675,14 +15608,14 @@ Pb-202m
 
 ec / ph
 ec / ph
-, ec / ph
- / ph
-ec,  / ph
+β−, ec / ph
+β− / ph
+ec, β+ / ph
 ec / ph
-ec,  / ph
+ec, β+ / ph
 ec / ph
-ec,  / ph
-ec,  / ph
+ec, β+ / ph
+ec, α / ph
 it, ec / ph
 
 7.60E-11
@@ -15829,20 +15762,20 @@ Bi-210
 
 ec / ph
 ec / ph
-
-,  / ph
-,  / ph
- / ph
- / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
+β−
+β−, α / ph
+β−, α / ph
+β− / ph
+β− / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
+ec, β+ / ph
 ec / ph
-, 
+β−, α
 
 1.60E-10
 4.10E-10
@@ -15983,34 +15916,34 @@ ec / ph
 10
 1000
 3
-0.3  Bi-210
+0.3 → Bi-210
 3
 3
- Bi-212 [6]
+→ Bi-212 [6]
 3
- Bi-214 [6]
-10  Pb-200
-10  Pb-201 [6]
-10  Pb-202
-10  Pb-203
-30  Pb-205
+→ Bi-214 [6]
+10 → Pb-200
+10 → Pb-201 [6]
+10 → Pb-202
+10 → Pb-203
+30 → Pb-205
 10
 30
 300
 3
- Po-210
+→ Po-210
 
 102
 
- Pb-204
- Pb-209
- Tl-195 [6]
- Tl-198 [6]
- Tl-199
- Tl-200 [6]
- Tl-201
- Tl-202
- Pb-202, Tl202
+→ Pb-204
+→ Pb-209
+→ Tl-195 [6]
+→ Tl-198 [6]
+→ Tl-199
+→ Tl-200 [6]
+→ Tl-201
+→ Tl-202
+→ Pb-202, Tl202
 
 814.501
 
@@ -16035,12 +15968,13 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at (kBq/cm2)
+GBq at 1 m GBq at
+(kBq/cm2)
 distance
 10 cm
 distance
@@ -16088,8 +16022,8 @@ Bi-214
 3.04 E6 a
 60.55 min
 
- / ph
-,  / ph
+α / ph
+β−, α / ph
 
 2.10E-06
 3.90E-08
@@ -16097,17 +16031,17 @@ Bi-214
 1.50E-08
 2.60E-10
 
- Tl-206
+→ Tl-206
 
 45.59 min
 
-,  / ph
+β−, α / ph
 
 4.10E-08
 
 19.9 min
 
-,  / ph
+β−, α / ph
 
 Po-203
 Po-205
@@ -16115,8 +16049,8 @@ Po-205
 36.7 min
 1.66 h
 
-ec, ,  / ph
-ec, ,  / ph
+ec, β+, α / ph
+ec, β+, α / ph
 
 Po-206
 Po-207
@@ -16132,19 +16066,19 @@ At-207
 138.376 d
 1.80 h
 
-ec,  / ph
-ec, ,  / ph 1.50E-10
-, ec
-, ec / ph
-
+ec, α / ph
+ec, β+, α / ph 1.50E-10
+α, ec
+α, ec / ph
+α
 2.20E-06
-ec, ,  / ph 1.90E-09
+ec, β+, α / ph 1.90E-09
 
 At-211
 
 7.214 h
 
-ec,  / ph
+ec, α / ph
 
 Rn-220
 
@@ -16309,7 +16243,7 @@ Ra-223
 
 30
 
- / ph
+α / ph
 
 <0.001
 
@@ -16319,7 +16253,7 @@ Ra-223
 
 3.8235 d
 
- / ph
+α / ph
 
 <0.001
 
@@ -16331,8 +16265,8 @@ Ra-223
 22.00 min
 11.43 d
 
- / ph
-,  / ph
+β− / ph
+β−, α / ph
 
 0.001
 0.017
@@ -16362,7 +16296,7 @@ Ra-223
 3
 3
 
- / ph
+α / ph
 
 1.10E-07
 
@@ -16374,26 +16308,26 @@ Ra-223
 2.30E-09
 1.00E-07
 
- Po-214
+→ Po-214→
 Pb-210
- Bi-203 [6]
- Bi-205 [6],
+→ Bi-203 [6]
+→ Bi-205 [6],
 Pb-201
- Bi-206 [6]
- Bi-207 [6]
- Bi-208
- Pb-205
- Po-207 [6],
+→ Bi-206 [6]
+→ Bi-207 [6]
+→ Bi-208
+→ Pb-205
+→ Po-207 [6],
 Bi-203
- Po-211, Bi207 [6]
- Po-216
+→ Po-211, Bi207 [6]
+→ Po-216→
 Pb-212
- Po-218
+→ Po-218→
 Pb-214
- Ra-222 etc.
- Ra-223
- Rn-219
-Po-215 Pb211
+→ Ra-222 etc.
+→ Ra-223
+→ Rn-219→
+Po-215→ Pb211
 
 814.501
 
@@ -16418,12 +16352,14 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at (kBq/cm2)
+2
+GBq at 1 m GBq at
+(kBq/cm )
 distance
 10 cm
 distance
@@ -16481,9 +16417,9 @@ Ra-228
 Ac-224
 2.78 h
 
- / ph
- / ph
- / ph
+α / ph
+β− / ph
+α / ph
 
 2.40E-06
 4.80E-06
@@ -16549,13 +16485,13 @@ Ac-224
 0.3
 30
 
- Rn-220 etc.
- Ac-225
- Rn-222
+→ Rn-220 etc.
+→ Ac-225
+→ Rn-222
 
- / ph
- / ph
-ec,  / ph
+β− / ph
+β− / ph
+ec, α / ph
 
 0.002
 0.007
@@ -16571,9 +16507,9 @@ Ac-226
 10.0 d
 29.37 h
 
- / ph
+α / ph
 6.50E-06
-, ec,  / ph 1.00E-06
+β−, ec, α / ph 1.00E-06
 
 2.40E-08
 1.00E-08
@@ -16603,7 +16539,7 @@ Ac-227
 
 21.772 a
 
-,  / ph
+β−, α / ph
 
 6.30E-04
 
@@ -16623,7 +16559,7 @@ Ac-227
 
 0.1
 
- / ph
+β− / ph
 
 2.90E-08
 7.80E-08
@@ -16708,9 +16644,9 @@ Ac-227
 1
 3
 
-, ec / ph
+α, ec / ph
 9.70E-08
-ec, ,  / ph 5.10E-08
+ec, β+, α / ph 5.10E-08
 
 4.50E-10
 7.80E-10
@@ -16744,31 +16680,30 @@ ec, ,  / ph 5.10E-08
 9.00E+01
 2.00E+02
 
-300  Ac-223
-10  Th-228, Ac224
+300 → Ac-223
+10 → Th-228, Ac224
 
 Ac-228
 6.15 h
 Th-226
-30.57 min  / ph
+30.57 min α / ph
 Th-227
 18.68 d
- / ph
+α / ph
 Th-228
 1.9116 a
- / ph
+α / ph
 Th-229
-7.34 E3 a
- / ph
+7.34 E3 a α / ph
 Th-230
-7.538 E4 a  / ph
+7.538 E4 a α / ph
 Th-231
 25.52 h
- / ph
+β− / ph
 Th-232
-1.405 E10 a  / ph
+1.405 E10 a α / ph
 Th-234 / Pa-234m 24.10 d
- / ph
+β− / ph
 Th (+ Töchter)
 Pa-227
 Pa-228
@@ -16778,21 +16713,21 @@ Pa-228
 38.3 min
 22 h
 
- Ac-227
- Ac-228
- Ra-224, Fr220 etc.
- Fr-221 etc.
- Th-226, Ra226, Fr-222
- Th-227, Fr223
- Th-228
- Ra-222 etc.
- Ra-223
- Ra-224
- Ra-225
- Ra-226
- Pa-231
- Ra-228
- Pa-234
+→ Ac-227
+→ Ac-228
+→ Ra-224, Fr220 etc.
+→ Fr-221 etc.
+→ Th-226, Ra226, Fr-222
+→ Th-227, Fr223
+→ Th-228
+→ Ra-222 etc.
+→ Ra-223
+→ Ra-224
+→ Ra-225
+→ Ra-226
+→ Pa-231
+→ Ra-228
+→ Pa-234
 
 814.501
 
@@ -16817,12 +16752,13 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at (kBq/cm2)
+GBq at 1 m GBq at
+(kBq/cm2)
 distance
 10 cm
 distance
@@ -16858,7 +16794,7 @@ Pa-230
 
 17.4 d
 
-ec, ,  / ph 5.70E-07
+ec, β−, α / ph 5.70E-07
 
 9.20E-10
 
@@ -16876,12 +16812,12 @@ U-231
 20.8 d
 4.2 d
 
- / ph
-, ec / ph
- / ph
- / ph
- / ph
-ec,  / ph
+α / ph
+β−, ec / ph
+β− / ph
+β− / ph
+α / ph
+ec, α / ph
 
 8.90E-05
 6.80E-09
@@ -16911,15 +16847,15 @@ U (+ Töchter)
 23.45 min
 14.1 h
 
- / ph
- / ph
- / ph
- / ph
- / ph
- / ph
-, fs / ph
- / ph
- / ph
+α / ph
+α / ph
+α / ph
+α / ph
+α / ph
+β− / ph
+α, fs / ph
+β− / ph
+β− / ph
 
 Np-232
 Np-233
@@ -16931,10 +16867,10 @@ Np-235
 4.4 d
 396.1 d
 
-ec,  / ph
-ec,  / ph
-ec,  / ph
-ec,  / ph
+ec, β+ / ph
+ec, α / ph
+ec, β+ / ph
+ec, α / ph
 
 Np-236
 
@@ -17136,7 +17072,7 @@ Np-236
 7.00E+06
 2.00E+07
 
-ec, ,  / ph 2.00E-06
+ec, β−, α / ph 2.00E-06
 
 1.70E-08
 
@@ -17157,39 +17093,39 @@ ec, ,  / ph 2.00E-06
 1.00E+04
 3.00E+04
 
- Th-230, U230, Ac-226
-0.3  Ac-227
+→ Th-230, U230, Ac-226
+0.3 → Ac-227
 3
- U-232
+→ U-232
 3
- U-233
+→ U-233
 3
- U-234
+→ U-234
 3
- Th-226
-100  Pa-231, Th227
+→ Th-226
+100 → Pa-231, Th227
 1
- Th-228
+→ Th-228
 3
- Th-229
+→ Th-229
 3
- Th-230
+→ Th-230
 3
- Th-231
+→ Th-231
 3
- Th-232
+→ Th-232
 3
- Np-237
-10  Th-234
+→ Np-237
+10 → Th-234
 3
- Np-239
-10  Np-240
-10  U-232
-1000  U-233
-30  U-234
-1000  U-235, Pa231
+→ Np-239
+10 → Np-240
+10 → U-232
+1000 → U-233
+30 → U-234
+1000 → U-235, Pa231
 3
- U-236, Pu236
+→ U-236, Pu236
 
 814.501
 
@@ -17214,12 +17150,14 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at (kBq/cm2)
+2
+GBq at 1 m GBq at
+(kBq/cm )
 distance
 10 cm
 distance
@@ -17253,7 +17191,7 @@ Np-236m
 
 22.5 h
 
-ec,  / ph
+ec, β− / ph
 
 3.60E-09
 
@@ -17271,11 +17209,11 @@ Np-240m
 61.9 min
 7.22 min
 
- / ph
- / ph
- / ph
- / ph
-, it / ph
+α / ph
+β− / ph
+β− / ph
+β− / ph
+β−, it / ph
 
 1.50E-05
 1.70E-09
@@ -17286,7 +17224,7 @@ Pu-234
 
 8.8 h
 
-ec,  / ph
+ec, α / ph
 
 Pu-235
 
@@ -17368,12 +17306,12 @@ Pu-237
 1
 3
 
- U-236, Pu236
- Pa-233
- Pu-238
- Pu-239
- Pu-240
- Pu-240
+→ U-236, Pu236
+→ Pa-233
+→ Pu-238
+→ Pu-239
+→ Pu-240
+→ Pu-240
 
 1.80E-08
 
@@ -17391,7 +17329,7 @@ Pu-237
 
 5.00E+02
 
-ec,  / ph
+ec, α / ph
 
 2.60E-12
 
@@ -17412,8 +17350,8 @@ ec,  / ph
 2.858 a
 45.2 d
 
-, fs / ph
-ec,  / ph
+α, fs / ph
+ec, α / ph
 
 1.30E-05
 3.00E-10
@@ -17449,10 +17387,10 @@ Pu-241
 6564 a
 14.35 a
 
-, fs / ph
- / ph
-, fs / ph
-, a
+α, fs / ph
+α / ph
+α, fs / ph
+β−, a
 
 3.00E-05
 3.20E-05
@@ -17508,12 +17446,12 @@ Am-237
 10.84 d
 73.0 min
 
-, fs / ph
- / ph
-, fs / ph
- / ph
- / ph
-ec,  / ph
+α, fs / ph
+β− / ph
+α, fs / ph
+β− / ph
+β− / ph
+ec, α / ph
 
 3.10E-05
 1.10E-10
@@ -17571,28 +17509,28 @@ ec,  / ph
 1.00E+03
 2.00E+05
 
-1000  Np-234, U230
-1000  Np-235, U231
+1000 → Np-234, U230
+1000 → Np-235, U231
 3
- U-232
-1000  Np-237, U233
+→ U-232
+1000 → Np-237, U233
 1
- U-234
+→ U-234
 1
- U-235
+→ U-235
 1
- U-236
-30  Am-241, U237
+→ U-236
+30 → Am-241, U237
 1
- U-238
+→ U-238
 3
- Am-243
+→ Am-243
 1
- U-240
+→ U-240
 3
- Am-245
-10  Am-246
-10  Pu-237, Np233
+→ Am-245
+10 → Am-246
+10 → Pu-237, Np233
 
 106
 
@@ -17619,12 +17557,13 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at (kBq/cm2)
+GBq at 1 m GBq at
+(kBq/cm2)
 distance
 10 cm
 distance
@@ -17666,7 +17605,7 @@ Am-238
 
 98 min
 
-ec, ,  / ph
+ec, β+, α / ph
 
 6.60E-11
 
@@ -17676,7 +17615,7 @@ Am-239
 
 11.9 h
 
-ec,  / ph
+ec, α / ph
 
 2.90E-10
 
@@ -17684,7 +17623,7 @@ Am-240
 
 50.8 h
 
-ec,  / ph
+ec, α / ph
 
 Am-241
 Am-242
@@ -17694,44 +17633,44 @@ Am-242
 
 Am-242m
 
-100  Pu-238, Np234
+100 → Pu-238, Np234
 3
- Pu-239, Np235
-30  Pu-240, Np236
+→ Pu-239, Np235
+30 → Pu-240, Np236
 1
- Np-237
+→ Np-237
 3
- Cm-242, Pu242
+→ Cm-242, Pu242
 1
- Am-242,
+→ Am-242,
 Np-238
 1
- Np-239
+→ Np-239
 3
- Cm-244
+→ Cm-244
 3
- Cm-244
+→ Cm-244
 3
- Cm-245
+→ Cm-245
 1
- Cm-246
+→ Cm-246
 3
- Cm-246
-1000  Am-238,
+→ Cm-246
+1000 → Am-238,
 Pu-234
-30  Pu-236
-10  Am-241,
+30 → Pu-236
+10 → Am-241,
 Pu-237
-10  Pu-238
+10 → Pu-238
 1
- Pu-239,
+→ Pu-239,
 Am-243
 3
- Pu-240
+→ Pu-240
 1
- Pu-241
+→ Pu-241
 1
- Pu-242
+→ Pu-242
 
 7
 
@@ -17781,8 +17720,8 @@ Am-243
 
 1.00E+04
 
- / ph
-, ec / ph
+α / ph
+β−, ec / ph
 
 2.70E-05
 1.20E-08
@@ -17810,7 +17749,7 @@ Am-243
 
 141 a
 
-it,  / ph
+it, α / ph
 
 2.40E-05
 
@@ -17844,13 +17783,13 @@ Cm-238
 25.0 min
 2.4 h
 
- / ph
- / ph
- / ph
- / ph
- / ph
- / ph
-ec,  / ph
+α / ph
+β− / ph
+β− / ph
+β− / ph
+β− / ph
+β− / ph
+ec, α / ph
 
 2.70E-05
 1.50E-09
@@ -17922,8 +17861,8 @@ Cm-241
 27 d
 32.8 d
 
-, fs / ph
-ec,  / ph
+α, fs / ph
+ec, α / ph
 
 2.30E-06
 2.60E-08
@@ -17955,7 +17894,7 @@ Cm-243
 162.8 d
 29.1 a
 
-, fs / ph
+α, fs / ph
 ec / ph
 
 3.70E-06
@@ -17990,9 +17929,9 @@ Cm-246 [9]
 8.5 E3 a
 4.76 E3 a
 
-, fs / ph
-, fs / ph
-, fs / ph
+α, fs / ph
+α, fs / ph
+α, fs / ph
 
 1.70E-05
 2.70E-05
@@ -18051,12 +17990,14 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at (kBq/cm2)
+2
+GBq at 1 m GBq at
+(kBq/cm )
 distance
 10 cm
 distance
@@ -18104,10 +18045,10 @@ Cm-250 [9]
 64.15 min
 8300 a
 
- / ph
-, fs / ph
- / ph
-, , fs / ph
+α / ph
+α, fs / ph
+β− / ph
+α, β−, fs / ph
 
 2.50E-05
 9.50E-05
@@ -18128,7 +18069,7 @@ Bk-245
 
 4.94 d
 
-ec,  / ph
+ec, α / ph
 
 1.80E-09
 
@@ -18141,8 +18082,8 @@ Bk-249
 330 d
 
 ec / ph
- / ph
-, 
+α / ph
+β−, α
 
 Bk-250
 Cf-244
@@ -18254,15 +18195,15 @@ Es-254
 2.00E-01
 8.00E+01
 
- / ph
- / ph
-, fs / ph
-, fs / ph
-, fs / ph
-, fs / ph
- / ph
-, fs / ph
-,  / ph
+β− / ph
+α / ph
+α, fs / ph
+α, fs / ph
+α, fs / ph
+α, fs / ph
+α / ph
+α, fs / ph
+β−, α / ph
 
 7.10E-10
 1.80E-08
@@ -18348,9 +18289,9 @@ Es-254
 8.6 h
 33 h
 
-, fs / ph
+α, fs / ph
 ec / ph
-ec,  / ph
+ec, α / ph
 
 2.20E-05
 4.20E-10
@@ -18387,9 +18328,9 @@ ec,  / ph
 20.47 d
 275.7 d
 
-, fs / ph
+α, fs / ph
 2.10E-06
-, , fs / ph 6.00E-06
+α, β−, fs / ph 6.00E-06
 
 6.10E-09
 2.80E-08
@@ -18412,37 +18353,37 @@ ec,  / ph
 4.00E+00
 1.00E+00
 
- Pu-243
- Pu-244
- Bk-249
- Pu-246, Bk250
+→ Pu-243
+→ Pu-244
+→ Bk-249
+→ Pu-246, Bk250
 3
- Cm-245,
+→ Cm-245,
 Am-241
-100  Cm-246
+100 → Cm-246
 1
- Am-243
-300  Cf-249, Am245
+→ Am-243
+300 → Cf-249, Am245
 3
- Cf-250
-1000  Cm-240
-100  Cm-242
-10  Cm-244
+→ Cf-250
+1000 → Cm-240
+100 → Cm-242
+10 → Cm-244
 1
- Cm-245
+→ Cm-245
 1
- Cm-246
+→ Cm-246
 1
- Cm-247
+→ Cm-247
 3
- Cm-248
-10  Es-253, Cm249
+→ Cm-248
+10 → Es-253, Cm249
 1
- Cm-250
-100  Cf-250
-30  Cf-251, Bk247
-30  Bk-249
-10  Bk-250
+→ Cm-250
+100 → Cf-250
+30 → Cf-251, Bk247
+30 → Bk-249
+10 → Bk-250
 
 814.501
 
@@ -18467,12 +18408,13 @@ Sv/Bq
 eing
 Sv/Bq
 
-LL
 h10
 h0,07
 hc,0,07
+LL
 (mSv/h)/ (mSv/h)/ (mSv/h)/ Bq/g
-GBq at 1 m GBq at (kBq/cm2)
+GBq at 1 m GBq at
+(kBq/cm2)
 distance
 10 cm
 distance
@@ -18510,11 +18452,9 @@ nuclide
 
 13
 
-Es-254m
-
 39.3 h
 
-, , ec, fs /
+β−, α, ec, fs /
 
 3.70E-07
 
@@ -18527,6 +18467,10 @@ Fm-253
 
 25.39 h
 3.00 d
+
+ph
+α, fs / ph
+ec, α / ph
 
 2.60E-07
 3.00E-07
@@ -18541,18 +18485,17 @@ Md-257
 100.5 d
 5.2 h
 
+α, fs / ph
+α, fs / ph
+α, fs / ph
+
 Md-258
 
 55 d
 
-109
+Es-254m
 
-ph
-, fs / ph
-ec,  / ph
-, fs / ph
-, fs / ph
-, fs / ph
+109
 
 7
 
@@ -18649,14 +18592,14 @@ ec,  / ph
 
 2.00E+00
 
- Fm-254, Bk250
-100  Cf-248
-30  Es-253, Cf249
-1000  Cf-250
-100  Cf-251
-10  Cf-253
-1000  Fm-257, Es253
-10  Es-254
+→ Fm-254, Bk250
+100 → Cf-248
+30 → Es-253, Cf249
+1000 → Cf-250
+100 → Cf-251
+10 → Cf-253
+1000 → Fm-257, Es253
+10 → Es-254
 
 814.501
 
@@ -18685,14 +18628,14 @@ Safety Series No. 115, GOV/2011/42, 15 August 2011; Table III.2A.
 
 3
 
-Type of decay/radiation: , alpha radiation; +, -, beta radiation; ec, electron capture; it, isomeric transition; sf, spontaneous fission. For «/radiation»,
+Type of decay/radiation: α, alpha radiation; β+, β-, beta radiation; ec, electron capture; it, isomeric transition; sf, spontaneous fission. For «/radiation»,
 «/ph» is given for each radionuclide where decay involves emission of photon radiation (γ or X-rays) with an energy of more than 10-4 MeV per decay.
 
 4, 5
 
 Dose coefficient for the committed effective dose resulting from inhalation or ingestion of a radionuclide in adults [source: IAEA Safety
 Standards: Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards, Revision of IAEA Safety Series No.
-115, GOV/2011/42, 15 August 2011; Table III.2A, Column e(g)5 m for
+115, GOV/2011/42, 15 August 2011; Table III.2A, Column e(g)5 µm for
 inhalation and Column e(g) for ingestion. For individual nuclides not
 listed therein: ICRP Database of Dose Coefficients: Workers and Members of the Public, available on the ICRP website under «Free Educational CD Downloads».
 
@@ -18700,15 +18643,15 @@ listed therein: ICRP Database of Dose Coefficients: Workers and Members of the P
 
 Dose coefficient for the committed effective dose resulting from inhalation
 of a radionuclide. The inhalation of 1 Bq yields, at most, the committed effective dose (in Sv) indicated. The value given is the maximum for the various types (or rates) of absorption from the lung into the blood (fast, moderate or slow), with an activity median aerodynamic diameter (AMAD) of
-5 μm
+5 µm
 Note: For twelve radionuclides [Nb-91, Nb-91m, Nb-92m, Te-119m,
 Nd-140, Re-183, Pt-190, Au-196, Bi-208, Po-206, Po-208, Po-209] the einh
 values are not included either in the IAEA BSS or on the ICRP CD. For the
-RPO of 22 June 199459, the values for these radionuclides were taken from
+RPO of 22 June 199461, the values for these radionuclides were taken from
 the National Radiological Protection Board report NRPB-R245 (1991). As
 this source is no longer up to date and these radionuclides are of only minor
 
-59
+61
 
 110
 
@@ -18833,6 +18776,7 @@ most unfavourable being chosen:
 Radiological Protection Ordinance
 
 –
+
 –
 –
 –
@@ -18853,7 +18797,7 @@ Unstable daughter nuclide
 
 13
 
-Unstable daughter nuclide;  means: decays into …; in the case of branching, the different nuclides formed are separated by commas; a second arrow
+Unstable daughter nuclide; → means: decays into …; in the case of branching, the different nuclides formed are separated by commas; a second arrow
 indicates a decay series. [6]: The h10 value of the daughter nuclide exceeds
 0.1 (mSv/h)/GBq at a distance of 1 m (attention may need to be paid to the
 daughter nuclide!).
@@ -18932,7 +18876,7 @@ clearance limit or below the guidance value for surface contamination.
 a1
 a
 a
- 2  ...  n  1
++ 2 + ... + n < 1
 LL1 LL2
 LLn
 a1, a2, ... an: specific activities of nuclides 1, 2, ..., n in Bq/g.
@@ -18942,7 +18886,7 @@ in Annex 3 Column 9.
 c1
 c
 c
- 2  ...  n  1
++ 2 + ... + n < 1
 CS1 CS 2
 CS n
 c1, c2, ... cn : contamination values for nuclides 1, 2, ..., n in Bq/cm2.
@@ -19250,6 +19194,7 @@ Dose quantities
 Absorbed dose, D
 
 The fundamental dose quantity given by:
+=
 
 ̅ is the mean energy imparted to matter of mass dm by ionising radiation.
 where
@@ -19260,7 +19205,7 @@ gray (Gy).
 Mean absorbed dose in a tissue or organ, DT
 
 The absorbed dose DT, averaged over the tissue or organ T, which is given by:
-
+=
 where
 is the mean total energy imparted in a tissue or organ T, and
 mass of that tissue or organ.
@@ -19272,12 +19217,13 @@ T is the
 Equivalent dose, HT
 
 The dose in a tissue or organ T given by:
+
+=
+
 ,
 
 where DT.R is the mean absorbed dose from radiation R in a tissue or organ T, and
-
 wR is the radiation weighting factor. Since wR is dimensionless, the unit for the
-
 equivalent dose is the same as for absorbed dose, J/kg. Its special name is sievert
 (Sv).
 
@@ -19318,11 +19264,11 @@ heavy nuclei
 
 1.5
 
-Committed equivalent dose, HT()
+Committed equivalent dose, HT(τ)
 
 The time integral of the equivalent dose rate in a particular tissue or organ that will
 be received following intake of radioactive material into the body by a Reference
-Person, where  is the integration time in years.
+Person, where τ is the integration time in years.
 
 1.6
 
@@ -19330,7 +19276,12 @@ Effective dose, E
 
 The tissue-weighted sum of the equivalent doses in all specified tissues and organs
 of the body, given by the expression:
+
+=
+
 ,
+
+=
 
 where HT or wRDT.R is the equivalent dose in a tissue or organ T and wT is the tissue
 weighting factor. The unit for the effective dose is the same as for absorbed dose,
@@ -19390,10 +19341,10 @@ Remainder tissues
 
 1.8
 
-Committed effective dose, E()
+Committed effective dose, E(τ)
 
 The sum of the products of the committed organ or tissue equivalent doses and the
-appropriate tissue weighting factors (wT), where  is the integration time in years
+appropriate tissue weighting factors (wT), where τ is the integration time in years
 following the intake. The commitment period is taken to be 50 years for adults, and
 up to age 70 years for children.
 
@@ -19405,6 +19356,7 @@ Dose equivalent, H
 
 The product of D and Q at a point in tissue, where D is the absorbed dose
 and Q is the quality factor for the specific radiation at this point, thus:
+=
 
 1.9.2
 
@@ -19417,7 +19369,7 @@ equivalent and ambient dose equivalent.
 Ambient dose
 
 The dose equivalent measured at a specific location. The quantities ambient dose
-equivalent H*(10) and directional dose equivalent H'(d,) are taken to be the
+equivalent H*(10) and directional dose equivalent H'(d, Ω) are taken to be the
 ambient dose.
 
 1.11
@@ -19441,14 +19393,14 @@ eye.
 
 1.12
 
-Directional dose equivalent, H'(d,)
+Directional dose equivalent, H'(d, Ω)
 
 1.12.1 The dose equivalent at a point in a radiation field that would be produced by
-the corresponding expanded field in the ICRU sphere at a depth, d, on a radius in a specified direction, . The unit of directional dose equivalent is
+the corresponding expanded field in the ICRU sphere at a depth, d, on a radius in a specified direction, Ω. The unit of directional dose equivalent is
 joule per kilogram (J/kg), and its special name is sievert (Sv).
 1.12.2 In the particular case of a unidirectional field, the direction can be specified
-in terms of the angle  between the radius opposing the incident field and
-the specified radius . If = 0°, the quantity H'(d, 0°) may be written as
+in terms of the angle α between the radius opposing the incident field and
+the specified radius Ω. If α= 0°, the quantity H'(d, 0°) may be written as
 H'(d) and is equal to H*(d).
 1.12.3 The recommended values for d are 10 mm for penetrating radiation,
 0.07 mm for low-penetrating radiation and 3 mm for the lens of the eye (see
@@ -19477,21 +19429,19 @@ Quality factor, Q(L)
 
 1.15.1 The factor characterising the biological effectiveness of a radiation, based on
 the ionisation density along the tracks of charged particles in tissue. Q is defined as a function of the unrestricted linear energy transfer, LET (L in
-keV/μm), of charged particles in water:
+keV/µm), of charged particles in water:
+
 1
-0.32
-2.2
+= 0.32 − 2.2
 300⁄√
 
 für
 für
 für
 
-10
-
-10
-100
-100
+< 10
+10 ≤ ≤ 100
+> 100
 
 1.15.2 Q has been superseded by the radiation weighting factor, wR, in the definition of equivalent dose, but it is still used in calculating the operational dose
 equivalent quantities used in monitoring.
@@ -19638,6 +19588,10 @@ Absorption class
 
 Infant (1 year)
 
+Child (10 years)
+
+Adult
+
 Type
 
 einh
@@ -19651,7 +19605,6 @@ Organ
 einh
 Sv/Bq
 
-Child (10 years)
 hinh, Organ
 Sv/Bq
 
@@ -19660,7 +19613,6 @@ Organ
 einh
 Sv/Bq
 
-Adult
 hinh, Organ
 Sv/Bq
 
@@ -20637,7 +20589,7 @@ The absorption class indicates the rate at which an inhaled substance is absorbe
 Type S: slow, Type V: very rapid/instantaneous (only applies to certain gases and vapours)
 Committed effective dose; integration period: 50 years for adults, 70 years for children
 Dose coefficients taken from: ICRP, 2012. Compendium of Dose Coefficients based on ICRP Publication 60. ICRP Publication 119.
-Ann. ICRP 41(Suppl.). Tables G.1 and H.1 (AMAD = 1m)
+Ann. ICRP 41(Suppl.). Tables G.1 and H.1 (AMAD = 1µm)
 Dose coefficients for other nuclides and for other age categories can be found in ICRP Publication 119.
 
 einh:
@@ -20661,7 +20613,7 @@ Committed dose in the most affected organ [WB: whole body, Go: gonads, BM: bone 
 Bl: bladder, Br: breast, Li: liver, Oe: oesophagus, Th: thyroid, Sk: skin, BS: bone surface, remainder (ET: extrathoracic airways,
 Ut: uterus, Ki: kidney, Sp: spleen)]
 Dose coefficients taken from: ICRP Database of Dose Coefficients: Workers and Members of the Public; Ver. 3.0 – Free Educational CD
-Downloads (AMAD = 1m)
+Downloads (AMAD = 1µm)
 Tritiated water vapour
 Organically bound tritium
 
@@ -20929,7 +20881,6 @@ I-133
 I-135
 Cs-134
 Cs-136
-
 Cs-137 / Ba-137m
 
 Ba-140
@@ -21510,13 +21461,13 @@ eing:
 
 Committed effective dose; integration period: 50 years for adults, 70 years for children
 Dose coefficients taken from: ICRP, 2012. Compendium of Dose Coefficients based on ICRP Publication 60. ICRP Publication 119.
-Ann. ICRP 41(Suppl.). Table F.1 (AMAD = 1m)
+Ann. ICRP 41(Suppl.). Table F.1 (AMAD = 1µm)
 Dose coefficients for other nuclides and for other age categories can be found in ICRP Publication 119.
 Committed dose in the most affected organ [WB: whole body, Go: gonads, BM: bone marrow (red), Co: colon, Lu: lung, St: stomach,
 Bl: bladder, Br: breast, Li: liver, Oe: oesophagus, Th: thyroid, Sk: skin, BS: bone surface, remainder (ET: extrathoracic airways,
 Ut: uterus, Ki: kidney, Sp: spleen)]
 Dose coefficients taken from: ICRP Database of Dose Coefficients: Workers and Members of the Public; Ver. 3.0 – Free Educational CD
-Downloads (AMAD = 1m)
+Downloads (AMAD = 1µm)
 Organically bound tritium
 
 hing, Organ:
@@ -21857,7 +21808,6 @@ Pu-241
 Am-241
 Cm-242
 Cm-244
-eimm:
 
 External exposure from
 cloudshine
@@ -21925,6 +21875,7 @@ esol:
 Dose coefficients for external exposure from ground
 deposition over a wide area.
 Zero values: Values less than 4.0E-19 are given as 0.0E+00.
+eimm:
 
 814.501
 
@@ -21945,7 +21896,7 @@ critical person: infant (eb), ten-year old child (e10) or adult (Ad).
 Nuclide
 
 HTO
-C-14 (org60)
+C-14 (org62)
 Na-22
 Na-24
 Mn-54
@@ -21954,7 +21905,7 @@ Zn-65
 Br-82
 Sr-90/Y-90
 Tc-99m
-I-131 (el61)
+I-131 (el63)
 Cs-137/Ba137m
 Pu-239
 1.3
@@ -22030,7 +21981,7 @@ Minimum
 
 The immission limits for air can be calculated for additional radionuclides
 using the following formula:
-LI air [Bq/m 3 ]  min(
+LI air [Bq/m 3 ] = min(
 
 0.3 mSv/a
 0.3 mSv/a
@@ -22038,15 +21989,15 @@ LI air [Bq/m 3 ]  min(
 ;
 ;
 )
-DReb  einh,eb  Fabs  eimm  NH DRe10  einh,e10  Fabs  eimm  NH DRad  einh,ad  Fabs  eimm  NH
+DReb ⋅ einh,eb + Fabs ⋅ eimm ⋅ NH DRe10 ⋅ einh,e10 + Fabs ⋅ eimm ⋅ NH DRad ⋅ einh,ad + Fabs ⋅ eimm ⋅ NH
 
 where einh,eb, einh,e10 and einh,ad [mSv/Bq] are the inhalation dose coefficients
 for infants, ten-year-old children and adults, and eimm [(mSv/h)/(Bq/m3)] is
 the immersion dose coefficient (non-age-dependent). The inhalation and
 immersion dose coefficients are taken from Annexes 5 and 6.
 
-60
-61
+62
+63
 
 org = organic
 el = elemental
@@ -22164,7 +22115,7 @@ Minimum
 
 The immission limits for waters can be calculated for additional radionuclides using the following formula:
 
-LI eaux [Bq/l]  min(
+LI eaux [Bq/l] = min(
 
 0.3 mSv/a
 0.3 mSv/a
@@ -22172,7 +22123,7 @@ LI eaux [Bq/l]  min(
 ;
 ;
 )
-eing,eb  CoEeb eing,e10  CoEe10 eing,ad  CoEad
+eing,eb ⋅ CoEeb eing,e10 ⋅ CoEe10 eing,ad ⋅ CoEad
 
 where eing,eb, eing,e10 and eing,ad [mSv/Bq] are the ingestion dose coefficients
 for infants, ten-year-old children and adults, and CoEeb, CoEe10, and CoEad
@@ -22198,7 +22149,7 @@ then the mixtures are below the immission limits.
 a1
 a
 a
- 2  ...  n  1
++ 2 + ... + n < 1
 LI air1 LI air 2
 LI air n
 a1, a2, … an: airborne activity concentrations of nuclides 1, 2, …, n in
@@ -22209,7 +22160,7 @@ Bq/m3.
 a1
 a
 a
- 2  ...  n  1
++ 2 + ... + n < 1
 LI eau1 LI eau 2
 LI eau n
 a1, a2, …an: airborne activity concentrations of nuclides 1, 2, ..., n in Bq/l.
@@ -22222,7 +22173,7 @@ Bq/l.
 
 Protection of the Ecological Balance
 
-Annex 862
+Annex 864
 (Art. 46 para. 4 let. b, 80 para. 5 and 85 para. 5)
 
 Marking of controlled and supervised areas
@@ -22291,7 +22242,7 @@ d.
 
 the hazard warning symbol.
 
-62
+64
 
 134
 
@@ -22317,7 +22268,7 @@ Annex 9
 Activity values for the definition of high-activity sealed sources
 For radionuclides not listed in the Table below, the activity value is the D value
 given in the IAEA publication «Dangerous quantities of radioactive material
-(D values)» (EPR-D-VALUES 2006)63.
+(D values)» (EPR-D-VALUES 2006)65.
 Radionuclide
 
 Activity value (TBq)
@@ -22332,7 +22283,7 @@ Gd-153
 Ir-192
 Pm-147
 Pu-238
-Pu-239/Be64
+Pu-239/Be66
 Ra-226
 Se-75
 Sr-90 (Y-90)
@@ -22356,8 +22307,8 @@ Yb-169
 2×101
 3×10-1
 
-63
-64
+65
+66
 
 136
 
@@ -22387,9 +22338,9 @@ II
 III
 IV
 
-CS < 1.CS65
+CS < 1.CS67
 
-CA < 0.05.CA66
+CA < 0.05.CA68
 0.05.CA ≤ CA < 0.1.CA
 0.05.CA ≤ CA < 0.1.CA
 0.1.CA ≤ CA < 10.CA
@@ -22420,13 +22371,13 @@ D < 0.01 mSv/h
 1 < D < 10 mSv/h
 D > 10 mSv/h
 
-65
+67
 
 Guidance value (Bq/cm2) for surface contamination as specified in Annex 3 Column 12;
 averaged over 100 cm2.
 Guidance value (Bq/m3) for chronic airborne activity as specified in Annex 3 Column 11.
 
-66
+68
 
 137
 
@@ -22439,10 +22390,10 @@ Annex 11
 
 Amendments to other legislation
 The ordinances below are amended as follows:
-…67
+…69
 
-67
+69
 
 138
 
-The amendments may be consulted under AS 2017 4261.
+The amendments may be consulted under AS 2017 4261..

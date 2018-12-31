@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/502"
 title: "Strahlenschutzverordnung vom 26. April 2017 (StSV)"
 short: "StSV"
 lang: "de"
-version: "2018-06-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/502/20180605/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-502-20180605-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/502/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-502-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Strahlenschutzverordnung
 814.501
 
 (StSV)
-vom 26. April 2017 (Stand am 5. Juni 2018)
+vom 26. April 2017 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Strahlenschutzgesetz vom 22. März 19911 (StSG)
@@ -409,16 +409,20 @@ des Europäischen Übereinkommens vom 30. September 19574 über die
 internationale Beförderung gefährlicher Güter auf der Strasse (ADR)
 und in der Verordnung vom 29. November 20025 über die Beförderung
 gefährlicher Güter auf der Strasse (SDR), oder
-
-SR 0.741.621. Die Anhänge zum ADR werden weder in der AS noch in der SR veröffentlicht. Sie sind gratis einsehbar auf den Internetseiten der Wirtschaftskommission der
-Vereinten Nationen (UN) für Europa (UNECE, ECE) unter www.unece.org > Legal Instruments and Recommendations > ADR; Separatdrucke können gegen Entgelt bezogen
-werden beim Bundesamt für Bauten und Logistik, Verkauf Bundespublikationen,
-3003 Bern.
+2. der Ordnung für die internationale Eisenbahnbeförderung gefährlicher
+Güter (RID) nach Anhang C, Unterabschnitt 2.2.7.2, Tabellen
+SR 0.741.621. Die Anhänge zum ADR werden nicht in der AS veröffentlicht. Sie sind
+gratis einsehbar auf den Internetseiten der Wirtschaftskommission der Vereinten Nationen
+(UN) für Europa (UNECE, ECE) unter www.unece.org > Legal Instruments and Recommendations > ADR; Separatdrucke können gegen Entgelt bezogen werden beim Bundesamt für Bauten und Logistik, Verkauf Bundespublikationen, 3003 Bern.
 SR 741.621
 
 Strahlenschutzverordnung
 
-2.
+814.501
+
+2.2.7.2.2.1 und 2.2.7.2.2.2 zum Protokoll vom 3. Juni 19996 betreffend
+die Änderung des Übereinkommens vom 9. Mai 1980 über den internationalen Eisenbahnverkehr (COTIF) und in der Verordnung vom
+31. Oktober 20127 über die Beförderung gefährlicher Güter mit Eisenbahnen und Seilbahnen (RSD);
 
 6
 
@@ -429,13 +433,7 @@ Strahlenschutzverordnung
 
 11
 
-814.501
-
-der Ordnung für die internationale Eisenbahnbeförderung gefährlicher
-Güter (RID) nach Anhang C, Unterabschnitt 2.2.7.2, Tabellen
-2.2.7.2.2.1 und 2.2.7.2.2.2 zum Protokoll vom 3. Juni 19996 betreffend
-die Änderung des Übereinkommens vom 9. Mai 1980 über den internationalen Eisenbahnverkehr (COTIF) und in der Verordnung vom
-31. Oktober 20127 über die Beförderung gefährlicher Güter mit Eisenbahnen und Seilbahnen (RSD);
+12
 
 b.
 
@@ -460,20 +458,28 @@ Vorschriften11);
 d.
 
 das Vertreiben, Verwenden, Lagern, Transportieren sowie die Ein-, Ausund Durchfuhr von fertigen Uhren mit radioaktiven Quellen, wenn sie den
+ISO-Normen12 315713 und 416814 entsprechen, sowie von höchstens 1000
+Uhrenbestandteilen mit radioaktiver Tritium-Leuchtfarbe;
 
-SR 0.742.403.12. Die Anhänge zur RID werden weder in der AS noch in der SR veröffentlicht. Sie sind gratis einsehbar auf den Internetseiten der Zwischenstaatlichen Organisation für den internationalen Eisenbahnverkehr unter www.otif.org > Veröffentlichungen
-> RID; Separatabdrucke können gegen Entgelt bezogen werden beim Bundesamt für Bauten und Logistik, Verkauf Bundespublikationen, 3003 Bern.
+SR 0.742.403.12. Die Anhänge zur RID werden nicht in der AS veröffentlicht. Sie sind
+gratis einsehbar auf den Internetseiten der Zwischenstaatlichen Organisation für den internationalen Eisenbahnverkehr unter www.otif.org > Veröffentlichungen > RID; Separatabdrucke können gegen Entgelt bezogen werden beim Bundesamt für Bauten und Logistik, Verkauf Bundespublikationen, 3003 Bern.
 SR 742.412
 SR 748.411
 SR 747.224.141
-SR 0.748.0. Dieser Anhang wird weder in der AS noch in der SR veröffentlicht. Er kann
-gratis eingesehen werden auf den Internetseiten des Bundesamtes für Zivilluftfahrt
-(BAZL) unter www.bazl.admin.ch > Dokumentation > Rechtliche Grundlagen > Internationales Recht sowie gegen Entgelt bezogen werden bei der Internationalen ZivilluftfahrtOrganisation (Organisation de l’aviation civile internationale, Groupe de la vente des
-documents, 999, rue de l’Université Montréal, Québec, Canada H3C 5H7).
-Die technischen Vorschriften werden weder in der AS noch in der SR veröffentlicht. Sie
-können gratis eingesehen werden auf den Internetseiten des Bundesamtes für Zivilluftfahrt (BAZL) unter www.bazl.admin.ch > Dokumentation > Rechtliche Grundlagen > Internationales Recht sowie gegen Entgelt bezogen werden bei der Internationalen Zivilluftfahrt-Organisation (Organisation de l’aviation civile internationale, Groupe de la vente
-des documents, 999, rue de l’Université Montréal, Québec, Canada H3C 5H7). Sie können auch bei den Informationsstellen der Landesflughäfen in französischer und englischer
+SR 0.748.0. Dieser Anhang wird nicht in der AS veröffentlicht. Er kann gratis eingesehen
+werden auf den Internetseiten des Bundesamtes für Zivilluftfahrt (BAZL) unter
+www.bazl.admin.ch > Dokumentation > Rechtliche Grundlagen > Internationales Recht
+sowie gegen Entgelt bezogen werden bei der Internationalen Zivilluftfahrt-Organisation
+(Organisation de l’aviation civile internationale, Groupe de la vente des documents,
+999, rue de l’Université Montréal, Québec, Canada H3C 5H7).
+Die technischen Vorschriften werden nicht in der AS veröffentlicht. Sie können gratis
+eingesehen werden auf den Internetseiten des Bundesamtes für Zivilluftfahrt (BAZL) unter www.bazl.admin.ch > Dokumentation > Rechtliche Grundlagen > Internationales
+Recht sowie gegen Entgelt bezogen werden bei der Internationalen ZivilluftfahrtOrganisation (Organisation de l’aviation civile internationale, Groupe de la vente des
+documents, 999, rue de l’Université Montréal, Québec, Canada H3C 5H7). Sie können
+auch bei den Informationsstellen der Landesflughäfen in französischer und englischer
 Sprache gratis eingesehen werden. Sie werden nicht ins Deutsche und Italienische übersetzt.
+International Organization for Standardization. Die in dieser Verordnung genannten
+technischen Normen der ISO können beim BAG, 3003 Bern gratis eingesehen werden.
 
 7
 
@@ -481,8 +487,6 @@ Sprache gratis eingesehen werden. Sie werden nicht ins Deutsche und Italienische
 
 Schutz des ökologischen Gleichgewichts
 
-ISO-Normen12 315713 und 416814 entsprechen, sowie von höchstens 1000
-Uhrenbestandteilen mit radioaktiver Tritium-Leuchtfarbe;
 e.
 
 der Umgang mit Störstrahlern, bei denen:
@@ -523,8 +527,6 @@ Bewilligungsbehörde für alle bewilligungspflichtigen Tätigkeiten und Strahlun
 
 für:
 
-12
-
 13
 14
 15
@@ -547,8 +549,14 @@ c.
 
 die Ein- und die Ausfuhr radioaktiver Stoffe für oder aus Kernanlagen;
 
-International Organization for Standardization. Die in dieser Verordnung genannten
-technischen Normen der ISO können beim BAG, 3003 Bern gratis eingesehen werden.
+d.
+
+den Transport radioaktiver Stoffe von und zu Kernanlagen;
+
+e.
+
+die Abgabe von radioaktiven Abfällen aus Kernanlagen an die Umwelt.
+
 Sie können gegen Entgelt bezogen werden bei der Schweizerischen Normen-Vereinigung,
 Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 ISO 3157, Ausgabe 1991-11, Radioaktive Leuchtfarbe für Zeitmessgeräte, Spezifikation.
@@ -560,17 +568,9 @@ SR 732.1
 
 Strahlenschutzverordnung
 
-814.501
-
-d.
-
-den Transport radioaktiver Stoffe von und zu Kernanlagen;
-
-e.
-
-die Abgabe von radioaktiven Abfällen aus Kernanlagen an die Umwelt.
-
 Art. 12
+
+814.501
 
 Bewilligungsgesuche
 
@@ -631,12 +631,7 @@ a.
 
 durch die Konstruktion oder durch Massnahmen verhindert wird, dass Personen unzulässig strahlenexponiert oder kontaminiert werden; und
 
-9
-
-814.501
 b.
-
-Schutz des ökologischen Gleichgewichts
 
 die Ablieferung an die Sammelstelle des Bundes als radioaktiver Abfall nach
 Ende der Gebrauchsdauer, sofern eine solche notwendig ist, gewährleistet
@@ -645,6 +640,12 @@ ist.
 2 Das BAG prüft die eingereichten Gesuchsunterlagen auf Vollständigkeit, Form,
 
 Inhalt und Umfang.
+9
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
+
 3 Es unterzieht die für die Typenbewilligung vorgesehenen Strahlungsquellen einer
 
 Typenprüfung. Es kann dafür andere Stellen beiziehen.
@@ -699,8 +700,6 @@ Bewilligungsdatenbank
 gungen.
 2 Die Datenbank hat zum Zweck:
 
-10
-
 a.
 
 notwendige Informationen für die Erteilung von Bewilligungen bereitzustellen;
@@ -713,13 +712,12 @@ c.
 
 die Aufsichtstätigkeiten der zuständigen Behörden zu vereinfachen.
 
-814.501
-
-Strahlenschutzverordnung
-
 3 Folgende Daten, welche die Bewilligungsinhaberin oder den Bewilligungsinhaber
 
 betreffen, können in der Datenbank gespeichert werden:
+
+10
+
 a.
 
 im Falle einer natürlichen Person: Namen, Vornamen, frühere Namen; im
@@ -728,6 +726,10 @@ Falle einer juristischen Person: Firma der juristischen Person;
 b.
 
 Wohn- oder Geschäftsadresse;
+
+814.501
+
+Strahlenschutzverordnung
 
 c.
 
@@ -808,18 +810,10 @@ nötigen Kompetenzen erteilen und die notwendigen Mittel zur Verfügung stellen.
 
 a.
 
-18
-
 betriebsinterne Weisungen über Arbeitsmethoden und Schutzmassnahmen
 erlassen und deren Einhaltung überwachen;
-SR 431.03
 
-11
-
-814.501
 b.
-
-Schutz des ökologischen Gleichgewichts
 
 die Kompetenzen der verschiedenen Linienvorgesetzten und der Strahlenschutz-Sachverständigen sowie jener Personen, die mit Strahlungsquellen
 umgehen, schriftlich festhalten.
@@ -828,6 +822,17 @@ umgehen, schriftlich festhalten.
 
 die Bewilligungsinhaberin oder der Bewilligungsinhaber Personen aus
 Dienstleistungsbetrieben oder anderen Betrieben als beruflich strahlenexponierte
+
+18
+
+SR 431.03
+
+11
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
+
 Personen ein, so muss sie oder er diese Betriebe auf die massgebenden Strahlenschutzvorschriften aufmerksam machen.
 Art. 20
 
@@ -883,17 +888,17 @@ Bewilligung für die Abgabe an die Umwelt
 
 be an die Umwelt nach den Artikeln 111–116 eine jährliche Ermittlung der Dosis für
 die durch den Betrieb am meisten exponierten Personen aus der Bevölkerung verlangen und die Vorgaben zur Ermittlung der Strahlendosen festlegen.
+2 Das ENSI erlässt Richtlinien zur Ermittlung der Strahlendosen für seinen Auf-
+
+sichtsbereich.
 
 12
 
 Strahlenschutzverordnung
 
-814.501
-
-2 Das ENSI erlässt Richtlinien zur Ermittlung der Strahlendosen für seinen Auf-
-
-sichtsbereich.
 Art. 24
+
+814.501
 
 Immissionsgrenzwerte
 
@@ -1004,19 +1009,17 @@ Radiologische Reihenuntersuchungen
 
 1 Eine radiologische Reihenuntersuchung ist eine bei einer bestimmten Personen-
 
-gruppe durchgeführte radiologische Untersuchung zur Früherkennung einer Krank-
-
+gruppe durchgeführte radiologische Untersuchung zur Früherkennung einer Krankheit, ohne dass bei der einzelnen Person ein individueller Krankheitsverdacht besteht. Nicht darunter fallen arbeitsmedizinische Vorsorgeuntersuchungen.
 19
 
 14
 
-www.bag.admin.ch/ksr-cpr
+www.ksr-cpr.ch
 
 Strahlenschutzverordnung
 
 814.501
 
-heit, ohne dass bei der einzelnen Person ein individueller Krankheitsverdacht besteht. Nicht darunter fallen arbeitsmedizinische Vorsorgeuntersuchungen.
 2 Radiologische Reihenuntersuchungen dürfen nur im Rahmen eines Programms
 
 durchgeführt werden. Sie müssen von einer Gesundheitsbehörde veranlasst werden.
@@ -1076,15 +1079,15 @@ c.
 
 die Einhaltung der praktischen Aspekte der Verfahren;
 
+d.
+
+die Qualitätssicherung;
+
 15
 
 814.501
 
 Schutz des ökologischen Gleichgewichts
-
-d.
-
-die Qualitätssicherung;
 
 e.
 
@@ -1499,24 +1502,17 @@ Fachkommission für Radiopharmazeutika
 1 Die Fachkommission für Radiopharmazeutika (FKRP) ist eine ständige Verwal-
 
 tungskommission im Sinne von Artikel 8a Absatz 2 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 199825 (RVOV).
-2 Sie berät das Schweizerische Heilmittelinstitut und das BAG in Fragen der Radio-
+2 Sie berät das Eidgenössische Departement des Innern (EDI), das Schweizerische
 
-pharmazie. Sie erarbeitet Gutachten zu:
+Heilmittelinstitut und das BAG in Fragen der Radiopharmazie. Sie hat insbesondere
+folgende Aufgaben:
 a.
-
-Gesuchen um Zulassung von Radiopharmazeutika;
-
-b.
-
-sicherheitsrelevanten Fragestellungen im Zusammenhang mit Radiopharmazeutika.
-
-3 Sie besteht aus Fachleuten der Wissenschaftsbereiche Nuklearmedizin, Pharmazie,
-
-Chemie und Strahlenschutz.
 
 23
 24
 25
+
+Sie erarbeitet Gutachten zu Gesuchen um Zulassung von Radiopharmazeutika.
 
 Diese Empfehlungen können in englischer Sprache kostenlos abgerufen werden auf den
 Internetseiten der EANM unter www.eanm.org.
@@ -1529,6 +1525,18 @@ SR 172.010.1
 814.501
 
 Schutz des ökologischen Gleichgewichts
+
+b.
+
+Sie erarbeitet Gutachten zu sicherheitsrelevanten Fragestellungen im Zusammenhang mit Radiopharmazeutika.
+
+c.
+
+Sie berät das EDI bei der Anpassung von Anhang 1 der Arzneimittelverordnung vom 21. September 201826.27
+
+3 Sie besteht aus Fachleuten der Wissenschaftsbereiche Nuklearmedizin, Pharmazie,
+
+Chemie und Strahlenschutz.
 
 8. Abschnitt: Medizinisches Strahlenereignis
 Art. 49
@@ -1572,6 +1580,19 @@ unvorhergesehene Expositionen, bei denen die Patientin oder der Patient einer ef
 berin oder der Bewilligungsinhaber im Sinne von Artikel 129 eine Untersuchung
 durchführen und einen Bericht vorlegen.
 
+26
+27
+
+22
+
+SR 821.212.21
+Fassung gemäss Anhang 6 Ziff. II 4 der Arzneimittelverordnung vom 21. Sept. 2018, in
+Kraft seit 1. Jan. 2019 (AS 2018 3577).
+
+Strahlenschutzverordnung
+
+814.501
+
 5. Kapitel: Berufliche Expositionen
 1. Abschnitt: Beruflich strahlenexponierte Personen
 Art. 51
@@ -1579,8 +1600,6 @@ Art. 51
 Begriff und Grundsätze
 
 1 Als beruflich strahlenexponiert gelten Personen, die:
-
-22
 
 a.
 
@@ -1592,11 +1611,7 @@ b.
 mindestens einmal pro Woche in Kontrollbereichen nach Artikel 80 arbeiten
 oder ausgebildet werden; oder
 
-Strahlenschutzverordnung
-
 c.
-
-814.501
 
 mindestens einmal pro Woche in Überwachungsbereichen nach Artikel 85
 arbeiten oder ausgebildet werden und dabei einer erhöhten Ortsdosisleistung
@@ -1650,6 +1665,12 @@ bei ihrer beruflichen Tätigkeit pro Kalenderjahr folgende Dosen akkumulieren k�
 3. eine Äquivalentdosis für die Haut, die Hände oder die Füsse über
 150 mSv;
 
+23
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
+
 b.
 
 am Arbeitsplatz einer durch Radon verursachten effektiven Dosis von über
@@ -1670,12 +1691,8 @@ Ausübung dieser Tätigkeiten in die Kategorie B eingeteilt. Darunter fallen ins
 a.
 
 beim Betrieb diagnostischer Röntgenanlagen in Arzt-, Zahnarzt- und Tierarztpraxen ausser im Hochdosisbereich;
-23
 
-814.501
 b.
-
-Schutz des ökologischen Gleichgewichts
 
 als beruflich strahlenexponiertes Flugpersonal.
 
@@ -1721,29 +1738,26 @@ Flugpersonal
 
 Bei beruflich strahlenexponiertem Flugpersonal muss die Strahlenexposition bei der
 Erstellung von Arbeitsplänen optimiert werden.
+
+24
+
+Strahlenschutzverordnung
+
 Art. 55
+
+814.501
 
 Medizinische Überwachung
 
 1 Die
 
 Bewilligungsinhaberin oder der Bewilligungsinhaber muss medizinische
-Abklärungen nach Artikel 11a der Verordnung vom 19. Dezember 198326 über die
+Abklärungen nach Artikel 11a der Verordnung vom 19. Dezember 198328 über die
 Unfallverhütung (VUV) durchführen lassen.
 
 2 Die Suva kann Arbeitnehmende den Vorschriften über die arbeitsmedizinische
 
 Vorsorge nach den Artikeln 70–89 VUV unterstellen.
-
-26
-
-24
-
-SR 832.30
-
-Strahlenschutzverordnung
-
-814.501
 
 2. Abschnitt: Dosisbegrenzungen
 Art. 56
@@ -1792,6 +1806,16 @@ Massnahmen bei einer Überschreitung von Dosisgrenzwerten
 
 einer beruflich strahlenexponierten Person überschritten, so darf diese Person für
 den Rest des Kalenderjahres höchstens akkumulieren:
+28
+
+SR 832.30
+
+25
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
+
 a.
 
 eine effektive Dosis von 1 mSv;
@@ -1808,13 +1832,6 @@ satz 2.
 
 57 Absatz 2 während des weiteren Verlaufs der Schwangerschaft nicht mehr im
 Kontroll- oder Überwachungsbereich nach den Artikeln 80 und 85 eingesetzt werden.
-
-25
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
-
 Art. 59
 
 Ärztliche Kontrolle bei einer Überschreitung von Dosisgrenzwerten
@@ -1864,6 +1881,12 @@ pro Kalenderjahr führen.
 
 und der Strahlenschutz verbessert werden.
 
+26
+
+Strahlenschutzverordnung
+
+814.501
+
 3. Abschnitt: Ermittlung der Strahlendosis (Dosimetrie)
 Art. 61
 
@@ -1877,16 +1900,10 @@ und nach Anhang 4 zu ermitteln (Personendosimetrie).
 
 a.
 
-26
-
 ein zusätzliches oder ein anderes geeignetes System zur Dosisüberwachung
 zur Verfügung steht;
 
-Strahlenschutzverordnung
-
 b.
-
-814.501
 
 kein geeignetes System zur Dosisüberwachung zur Verfügung steht, dafür
 jedoch erhöhte Strahlenschutzmassnahmen getroffen werden.
@@ -1935,7 +1952,13 @@ c.
 2 Beim Erreichen einer Meldeschwelle entstehen die Meldepflichten nach den Arti-
 
 keln 65 Absatz 1 Buchstabe c und 69 Buchstabe b.
+
+27
+
+814.501
 Art. 64
+
+Schutz des ökologischen Gleichgewichts
 
 Pflichten der Bewilligungsinhaberinnen und -inhaber oder
 der Luftfahrzeugbetreiberinnen und -betreiber bei
@@ -1957,16 +1980,8 @@ die betroffenen Personen über die Ergebnisse der Dosimetrie informieren;
 b.
 
 ihnen eine schriftliche Zusammenfassung aller Dosen aushändigen:
-27
-
-814.501
-1.
-2.
-
-Schutz des ökologischen Gleichgewichts
-
-nach Beendigung des Arbeitsverhältnisses,
-vor dem Einsatz in einem anderen Betrieb;
+1. nach Beendigung des Arbeitsverhältnisses,
+2. vor dem Einsatz in einem anderen Betrieb;
 
 c.
 
@@ -1998,6 +2013,9 @@ Ermittlung der Strahlendosis
 
 zeugbetreiberinnen und -betreiber müssen im Falle einer im Betrieb durchgeführten
 rechnerischen Ermittlung der Strahlendosis nach Artikel 62 melden:
+
+28
+
 a.
 
 die Daten nach Artikel 73: dem zentralen Dosisregister (Art. 72);
@@ -2012,7 +2030,11 @@ c.
 eine Überschreitung einer Meldeschwelle nach Artikel 63: spätestens zehn
 Tage nach Berechnung der Strahlendosis der Aufsichtsbehörde;
 
+Strahlenschutzverordnung
+
 d.
+
+814.501
 
 einen Verdacht auf Überschreitung eines Dosisgrenzwertes: innerhalb eines
 Arbeitstages der Aufsichtsbehörde und, wenn es sich um eine Arbeitnehmerin oder einen Arbeitnehmer handelt, der Suva.
@@ -2032,12 +2054,6 @@ Personendosimetriestelle muss von der anerkennenden Behörde (Art. 68)
 anerkannt sein.
 
 2 Sie wird anerkannt, wenn sie die folgenden Voraussetzungen erfüllt:
-
-28
-
-Strahlenschutzverordnung
-
-814.501
 
 a.
 
@@ -2084,6 +2100,12 @@ b.
 das ENSI, wenn eine Personendosimetriestelle ganz oder zum grösseren Teil
 in seinem Aufsichtsbereich tätig sein will.
 
+29
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
+
 2 Will eine Personendosimetriestelle in verschiedenen Aufsichtsbereichen tätig sein,
 
 so sprechen sich die anerkennenden Behörden darüber ab, welche von ihnen für die
@@ -2104,11 +2126,6 @@ Flugpersonal der Luftfahrzeugbetreiberin oder dem Luftfahrzeugbetreiber;
 2. dem zentralen Dosisregister (Art. 72) in einer vom BAG vorgeschriebenen Form;
 3. wenn es sich um Daten aus dem Aufsichtsbereich des ENSI handelt:
 überdies dem ENSI direkt.
-29
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
 
 b.
 
@@ -2140,6 +2157,13 @@ an Vergleichsmessungen beteiligen.
 
 anerkennenden Behörde, ihren Auftraggeberinnen und Auftraggebern und den für
 ihre Auftraggeberinnen und Auftraggeber zuständigen Aufsichtsbehörden mindestens sechs Monate im Voraus ankündigen.
+
+30
+
+Strahlenschutzverordnung
+
+814.501
+
 4 Die Personendosimetriestelle, die ihre Tätigkeit einstellt, übergibt ihr archiviertes
 
 Datenmaterial den von ihren Auftraggeberinnen oder Auftraggebern bestimmten
@@ -2157,9 +2181,6 @@ Schweigepflicht und Datenschutz
 
 Die Personendosimetriestelle darf Personalien und Dosiswerte einer dosimetrierten
 Person nur bekanntgeben:
-
-30
-
 a.
 
 der dosimetrierten Person selbst;
@@ -2172,8 +2193,6 @@ c.
 
 der Aufsichtsbehörde;
 
-Strahlenschutzverordnung
-
 d.
 
 der Bewilligungsbehörde;
@@ -2181,8 +2200,6 @@ der Bewilligungsbehörde;
 e.
 
 dem zentralen Dosisregister.
-
-814.501
 
 5. Abschnitt: Zentrales Dosisregister
 Art. 72
@@ -2220,13 +2237,19 @@ a.
 
 Namen, Vornamen und frühere Namen;
 
+31
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
+
 b.
 
 Geburtsdatum;
 
 c.
 
-Versichertennummer nach Artikel 50c des Bundesgesetzes vom 20. Dezember 194627 über die Alters- und Hinterlassenenversicherung;
+Versichertennummer nach Artikel 50c des Bundesgesetzes vom 20. Dezember 194629 über die Alters- und Hinterlassenenversicherung;
 
 d.
 
@@ -2260,16 +2283,6 @@ Art. 74
 Zugriffsrechte
 
 Auf die Daten im zentralen Dosisregister haben direkten elektronischen Zugriff:
-27
-
-SR 831.10
-
-31
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
-
 a.
 
 die Mitarbeiterinnen und Mitarbeiter der Abteilung Strahlenschutz des BAG;
@@ -2303,11 +2316,17 @@ Verwendung der Daten für Forschungsprojekte
 1 Das BAG kann die im zentralen Dosisregister gespeicherten Personendaten für
 
 Forschungsprojekte über Strahlenwirkungen und Strahlenschutz verwenden oder
-Dritten auf Gesuch hin zur Verfügung stellen. Die Bestimmungen des HFG28 sind
+Dritten auf Gesuch hin zur Verfügung stellen. Die Bestimmungen des HFG30 sind
 anwendbar.
 2 Das BAG stellt die Personendaten nur in anonymisierter Form zur Verfügung, es
 
 sei denn, die Gesuchstellerin oder der Gesuchsteller weist nach, dass:
+
+29
+30
+
+32
+
 a.
 
 die betroffene Person in die Bekanntgabe ihrer Daten eingewilligt hat; oder
@@ -2317,16 +2336,19 @@ b.
 sie oder er über eine Bewilligung der zuständigen Ethikkommission nach
 Artikel 45 HFG verfügt.
 
+SR 831.10
+SR 810.30
+
+Strahlenschutzverordnung
+
+814.501
+
 6. Abschnitt: Technische Bestimmungen zur Personendosimetrie
 Art. 77
 1 Das EDI erlässt im Einvernehmen mit dem ENSI und nach Anhörung des Eidge-
 
 nössischen Instituts für Metrologie (METAS) technische Bestimmungen zur Personendosimetrie.
 2 Die technischen Bestimmungen enthalten insbesondere:
-
-28
-
-32
 
 a.
 
@@ -2340,12 +2362,6 @@ Vergleichsmessungen;
 c.
 
 Standardmodelle zur Berechnung der Strahlendosen.
-
-SR 810.30
-
-Strahlenschutzverordnung
-
-814.501
 
 6. Kapitel: Radioaktives Material und Anlagen
 1. Abschnitt: Kontroll- und Überwachungsbereiche
@@ -2380,6 +2396,13 @@ werden.
 
 entsprechend einer angenommenen arbeitsbedingten Anwesenheit von 40 Stunden
 pro Woche höher sein.
+
+33
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
+
 4 Die Einwirkung mehrerer Strahlungsquellen auf einen zu schützenden Ort muss
 
 berücksichtigt werden.
@@ -2402,11 +2425,6 @@ Kontrollbereiche weiterhin der Begriff «kontrollierte Zone» verwendet werden.
 a.
 
 Arbeitsbereiche nach Artikel 81;
-33
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
 
 b.
 
@@ -2438,6 +2456,9 @@ Zwecke vorgesehenen Räumen einzurichten.
 2 Sie werden aufgrund der Aktivität radioaktiver Materialien, mit der pro Arbeits-
 
 gang umgegangen oder die pro Tag umgesetzt wird, in die folgenden Typen eingestuft:
+
+34
+
 a.
 
 Typ C: eine Aktivität von 1–100 Bewilligungsgrenzen;
@@ -2450,6 +2471,10 @@ c.
 
 Typ A: eine Aktivität von 1 Bewilligungsgrenze bis zu einer oberen Grenze,
 die im Bewilligungsverfahren festgelegt wird.
+
+Strahlenschutzverordnung
+
+814.501
 
 3 Die Aufsichtsbehörde kann zur Lagerung radioaktiver Materialien in Arbeitsberei-
 
@@ -2476,12 +2501,6 @@ Zonen
 1 Zonen werden je nach vorhandenem oder zu erwartendem Kontaminationsgrad in
 
 Zonentypen nach Anhang 10 eingeteilt.
-34
-
-Strahlenschutzverordnung
-
-814.501
-
 2 Innerhalb von Zonen mit erhöhter Ortsdosisleistung sind zur Planung und Regulie-
 
 rung der Personendosen Gebiete mit maximal zulässigen Ortsdosisleistungen nach
@@ -2516,6 +2535,12 @@ Richtwerte für Kontaminationen
 
 genommen, so muss zuvor sichergestellt werden, dass der Richtwert nach Anhang 3
 Spalte 12 für die Oberflächenkontamination nicht überschritten ist. Für die Befreiung von Materialien gelten die Anforderungen nach Artikel 106.
+35
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
+
 2 Liegt in Kontrollbereichen die Kontamination von Materialien und Oberflächen
 
 über dem zehnfachen Richtwert nach Anhang 3 Spalte 12, so müssen Dekontaminationsmassnahmen durchgeführt oder andere geeignete Schutzmassnahmen getroffen
@@ -2532,12 +2557,6 @@ Art. 85
 sierende Strahlung durch den Betrieb von Anlagen oder durch die Handhabung von
 geschlossenen radioaktiven Quellen besonderen Anforderungen unterliegen.
 2 Als Überwachungsbereiche einzurichten sind:
-
-35
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
 
 a.
 
@@ -2576,6 +2595,13 @@ Inventar-, Buchführungs- und Berichterstattungspflicht
 1 Die Bewilligungsinhaberinnen und -inhaber müssen beim Umgang mit geschlosse-
 
 nen radioaktiven Quellen ein Inventar führen.
+
+36
+
+Strahlenschutzverordnung
+
+814.501
+
 2 Sie müssen über den Einkauf, die Verwendung, die Weitergabe und die Entsor-
 
 gung radioaktiver Materialien Buch führen.
@@ -2596,7 +2622,7 @@ c.
 
 die Bezeichnung der Anlagen und deren Parameter;
 
-e.
+d.
 
 die Adressen und Bewilligungsnummern der inländischen Bezügerinnen und
 Bezüger.
@@ -2604,14 +2630,7 @@ Bezüger.
 4 Die Bewilligungsbehörde kann in der Bewilligung zusätzliche Buchführungs- und
 
 Berichterstattungspflichten vorsehen.
-
-36
-
-Strahlenschutzverordnung
-
 Art. 87
-
-814.501
 
 Weitergabe
 
@@ -2653,6 +2672,13 @@ Messmittel für ionisierende Strahlung
 
 über die notwendige Anzahl an geeigneten Messmitteln für ionisierende Strahlung
 verfügt.
+
+37
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
+
 2 In
 
 Räumen oder Bereichen, in denen mit Strahlungsquellen umgegangen oder
@@ -2663,7 +2689,7 @@ Art. 90
 Anforderungen an Messmittel für ionisierende Strahlung
 
 Messmittel für ionisierende Strahlung unterstehen der Messmittelverordnung vom
-15. Februar 200629 und den im Einvernehmen mit dem EDI und dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK)
+15. Februar 200631 und den im Einvernehmen mit dem EDI und dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK)
 erlassenen Ausführungsbestimmungen des Eidgenössischen Justiz- und Polizeidepartements (EJPD).
 Art. 91
 
@@ -2671,16 +2697,6 @@ Anforderungen an die Verwendung von Messmitteln für ionisierende
 Strahlung
 
 Das EDI regelt im Einvernehmen mit dem ENSI:
-29
-
-SR 941.210
-
-37
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
-
 a.
 
 die Art und die Anzahl der erforderlichen Messmittel für ionisierende Strahlung;
@@ -2717,7 +2733,18 @@ lichst stabilen Form zu wählen.
 3 Werden geschlossene radioaktive Quellen ausschliesslich als Gamma- oder Neut-
 
 ronenstrahler verwendet, so muss eine Abschirmung vorhanden sein, die das Austreten von Alpha- oder Beta-Strahlung verhindert.
+
+31
+
+38
+
+SR 941.210
+
+Strahlenschutzverordnung
+
 Art. 94
+
+814.501
 
 Kennzeichnung
 
@@ -2731,23 +2758,8 @@ diese durch eine eindeutige Nummer identifiziert werden kann. Diese Nummer muss
 auf der Quelle und auf dem Quellenbehälter eingraviert oder eingeprägt werden.
 3 Aus der Kennzeichnung müssen Radionuklid, Aktivität, Herstellungs- und Mess-
 
-datum und gegebenenfalls die Klassifikation nach ISO-Norm 291930 ersichtlich oder
+datum und gegebenenfalls die Klassifikation nach ISO-Norm 291932 ersichtlich oder
 ableitbar sein.
-
-30
-
-38
-
-ISO 2919, Ausgabe 2012-02-15, Strahlenschutz – Geschlossene radioaktive Stoffe –
-Allgemeine Anforderungen und Klassifikation. Die in dieser Verordnung genannten
-technischen Normen der ISO können beim BAG, 3003 Bern gratis eingesehen werden.
-Sie können gegen Entgelt bezogen werden bei der Schweizerischen Normen-Vereinigung,
-Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
-
-Strahlenschutzverordnung
-
-814.501
-
 4 Die Aufsichtsbehörde kann Ausnahmen von den Absätzen 1–3 gewähren, wenn
 
 sich keine Kennzeichnung anbringen lässt oder wenn wiederverwendbare Quellenbehälter verwendet werden.
@@ -2762,7 +2774,7 @@ diese Tätigkeit akkreditierte oder von der Aufsichtsbehörde anerkannte Stelle 
 geschehen.
 2 Die Quellenkapselung geschlossener radioaktiver Quellen, deren Aktivität ober-
 
-halb des hundertfachen Werts der Bewilligungsgrenze liegt, muss für die vorgesehene Anwendung den Anforderungen der ISO-Norm 291931 genügen und entsprechend klassifiziert sein.
+halb des hundertfachen Werts der Bewilligungsgrenze liegt, muss für die vorgesehene Anwendung den Anforderungen der ISO-Norm 291933 genügen und entsprechend klassifiziert sein.
 3 Die Aufsichtsbehörde kann in begründeten Fällen Ausnahmen von den Absätzen 1
 
 und 2 zulassen oder zusätzliche Qualitätsprüfungen verlangen.
@@ -2774,7 +2786,28 @@ Begriff
 
 Eine geschlossene hoch radioaktive Quelle ist eine geschlossene radioaktive Quelle,
 deren Aktivität grösser ist als der Aktivitätswert nach Anhang 9.
+
+32
+
+33
+
+ISO 2919, Ausgabe 2012-02-15, Strahlenschutz – Geschlossene radioaktive Stoffe –
+Allgemeine Anforderungen und Klassifikation. Die in dieser Verordnung genannten
+technischen Normen der ISO können beim BAG, 3003 Bern gratis eingesehen werden.
+Sie können gegen Entgelt bezogen werden bei der Schweizerischen Normen-Vereinigung,
+Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+ISO 2919, Ausgabe 2012-02-15, Strahlenschutz – Geschlossene radioaktive Stoffe –
+Allgemeine Anforderungen und Klassifikation. Die in dieser Verordnung genannten
+technischen Normen der ISO können beim BAG, 3003 Bern gratis eingesehen werden.
+Sie können gegen Entgelt bezogen werden bei der Schweizerischen Normen-Vereinigung,
+Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+
+39
+
+814.501
 Art. 97
+
+Schutz des ökologischen Gleichgewichts
 
 Inventar
 
@@ -2806,20 +2839,8 @@ die Aktivität der Quelle zum Zeitpunkt der Herstellung, des ersten Inverkehrbri
 oder den Bewilligungsinhaber.
 
 3 Die Bewilligungsbehörde führt das Inventar laufend nach.
-31
 
-ISO 2919, Ausgabe 2012-02-15, Strahlenschutz – Geschlossene radioaktive Stoffe –
-Allgemeine Anforderungen und Klassifikation. Die in dieser Verordnung genannten
-technischen Normen der ISO können beim BAG, 3003 Bern gratis eingesehen werden.
-Sie können gegen Entgelt bezogen werden bei der Schweizerischen Normen-Vereinigung,
-Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
-
-39
-
-814.501
 Art. 98
-
-Schutz des ökologischen Gleichgewichts
 
 Anforderungen
 
@@ -2852,10 +2873,15 @@ Art. 100
 
 Strahlungsquellen:
 a.
+40
 
 vor der ersten Anwendung einer Prüfung unterzogen werden;
 
+Strahlenschutzverordnung
+
 b.
+
+814.501
 
 regelmässig überprüft und gewartet werden.
 
@@ -2877,12 +2903,6 @@ Transport ausserhalb des Betriebsareals
 1 Wer radioaktives Material ausserhalb des Betriebsareals transportiert oder trans-
 
 portieren lässt, muss:
-40
-
-Strahlenschutzverordnung
-
-814.501
-
 a.
 
 die Vorschriften des Bundes für die Beförderung gefährlicher Güter einhalten;
@@ -2921,6 +2941,12 @@ Ein-, Aus- und Durchfuhr
 1 Radioaktives Material darf nur über die von der Oberzolldirektion bezeichneten
 
 Zollstellen ein-, aus- oder durchgeführt werden.
+41
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
+
 2 In der Zollanmeldung für die Ein-, Aus- oder Durchfuhr müssen folgende Angaben
 
 enthalten sein:
@@ -2934,7 +2960,7 @@ die Radionuklide (bei Nuklidgemischen sind die drei Nuklide mit den tiefsten Wer
 
 c.
 
-die Gesamtaktivität pro Radionuklid in Bq32;
+die Gesamtaktivität pro Radionuklid in Bq34;
 
 d.
 
@@ -2946,17 +2972,6 @@ Schweiz.
 
 aktivem Material in ein offenes Zolllager oder in ein Zollfreilager der Zollstelle eine
 Bewilligung nach Artikel 28 StSG vorlegen.
-
-32
-
-Bq = Becquerel
-
-41
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
-
 4 Die Bewilligungsbehörde kann verlangen, dass für jede Ein-, Aus- und Durchfuhr
 
 geschlossener hoch radioaktiver Quellen eine separate Bewilligung beantragt werden muss.
@@ -2991,11 +3006,21 @@ Befreiung von der Bewilligungspflicht und der Aufsicht
 Von der Bewilligungspflicht und der Aufsicht befreit wird der Umgang mit:
 a.
 
+34
+
+42
+
 Material, das nach den Artikeln 111–116 an die Umwelt abgegeben wurde;
+
+Bq = Becquerel
+
+Strahlenschutzverordnung
+
+814.501
 
 b.
 
-Material, das nach der Strahlenschutzverordnung vom 22. Juni 199433 befreit oder an die Umwelt abgegeben wurde;
+Material, das nach der Strahlenschutzverordnung vom 22. Juni 199435 befreit oder an die Umwelt abgegeben wurde;
 
 c.
 
@@ -3014,20 +3039,6 @@ Freimessung und andere Methoden zur Befreiung
 
 Material von der Bewilligungspflicht und der Aufsicht befreien, wenn sie oder er
 durch eine Messung nachweist (Freimessung), dass:
-33
-
-42
-
-[AS 1994 1947, 1995 4959 Ziff. II 2, 1996 2129, 2000 107 934 2894, 2001 3294
-Ziff. II 7, 2005 601 Anhang 7 Ziff. 3 2885 Anhang Ziff. 7, 2007 1469 Anhang 4 Ziff. 44
-5651, 2008 3153 Art. 10 Ziff. 2 5747 Anhang Ziff. 22, 2010 5191 Art. 20 Ziff. 4 5395
-Anhang 2 Ziff. II 3, 2011 5227 Ziff. I 2.7, 2012 7065 Ziff. I 5 7157, 2013 3041 Ziff. I 5
-3407 Anhang 6 Ziff. 3]
-
-Strahlenschutzverordnung
-
-814.501
-
 a.
 
 die maximale Ortsdosisleistung im Abstand von 10 cm von der Oberfläche
@@ -3063,6 +3074,9 @@ Absatz 3 festgelegten zustimmen.
 5 Der Umgang mit festem oder flüssigem Material kann ohne messtechnische Be-
 
 stimmung der Aktivität befreit werden, wenn:
+
+35
+
 a.
 
 die maximale Ortsdosisleistung im Abstand von 10 cm von der Oberfläche
@@ -3077,7 +3091,20 @@ c.
 eine der folgenden Voraussetzungen erfüllt ist:
 1. die Unterschreitung der Befreiungsgrenze kann durch eine Bilanzierung
 der eingesetzten Materialien oder durch den Ausschluss einer Aktivierung nachgewiesen werden,
-2. die Aufsichtsbehörde hat den Modellen und Berechnungen zum Nachweis der Unterschreitung der Befreiungsgrenze zugestimmt.
+[AS 1994 1947, 1995 4959 Ziff. II 2, 1996 2129, 2000 107 934 2894, 2001 3294
+Ziff. II 7, 2005 601 Anhang 7 Ziff. 3 2885 Anhang Ziff. 7, 2007 1469 Anhang 4 Ziff. 44
+5651, 2008 3153 Art. 10 Ziff. 2 5747 Anhang Ziff. 22, 2010 5191 Art. 20 Ziff. 4 5395
+Anhang 2 Ziff. II 3, 2011 5227 Ziff. I 2.7, 2012 7065 Ziff. I 5 7157, 2013 3041 Ziff. I 5
+3407 Anhang 6 Ziff. 3]
+
+43
+
+814.501
+2.
+
+Schutz des ökologischen Gleichgewichts
+
+die Aufsichtsbehörde hat den Modellen und Berechnungen zum Nachweis der Unterschreitung der Befreiungsgrenze zugestimmt.
 
 6 Die Aufsichtsbehörde kann die Voraussetzungen festlegen, unter denen ihr die
 
@@ -3088,12 +3115,6 @@ Verbot von Mischungen
 
 Mischungen von radioaktiven Materialien mit sonstigen Materialien zum Zweck,
 den Umgang mit diesen nicht der Bewilligungspflicht und der Aufsicht zu unterstellen, sind nicht zulässig. Vorbehalten bleiben die Artikel 111–116 und 169.
-
-43
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
 
 7. Kapitel: Radioaktive Abfälle
 1. Abschnitt: Grundsätze
@@ -3141,6 +3162,13 @@ Grundsätze
 1 Als Abgabe an die Umwelt gelten insbesondere die Ablagerung auf einer Deponie,
 
 die Entsorgung im Hausmüll, die Abgabe über Abluft und Abwasser, die Verbrennung, die Verwertung oder die Abgabe an eine Recyclingstelle.
+
+44
+
+Strahlenschutzverordnung
+
+814.501
+
 2 Es dürfen nur radioaktive Abfälle mit geringer Aktivität an die Umwelt abgegeben
 
 werden.
@@ -3152,9 +3180,6 @@ werden.
 
 Zustimmung der Bewilligungsbehörde und ohne spezifische Bewilligung nach
 Artikel 112 Absatz 2 an die Umwelt abgegeben werden, wenn:
-
-44
-
 a.
 
 die maximale Ortsdosisleistung im Abstand von 10 cm von der Oberfläche
@@ -3164,11 +3189,7 @@ b.
 
 die Anforderung nach Artikel 106 Absatz 2 erfüllt ist; und
 
-Strahlenschutzverordnung
-
 c.
-
-814.501
 
 pro Woche und Bewilligung die Gesamtaktivität nicht grösser ist als die Aktivität von 10 kg eines Materials, dessen spezifische Aktivität der Befreiungsgrenze entspricht.
 
@@ -3210,6 +3231,12 @@ ber dazu verpflichten, zusätzliche oder besondere Messungen im Rahmen der Immis
 4 Die Aufsichtsbehörde kann verlangen, dass vor der Betriebsaufnahme meteorolo-
 
 gische Gutachten erstellt und Nullpegelmessungen durchgeführt werden.
+45
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
+
 5 Die Bewilligungsinhaberin oder der Bewilligungsinhaber kann mit Zustimmung
 
 der Aufsichtsbehörde für Überwachungsmessungen externe Stellen beiziehen.
@@ -3228,12 +3255,6 @@ die Befreiungsgrenze insgesamt unterschritten ist; oder
 b.
 
 durch die Abgabe zu keiner Zeit eine effektive Dosis von 10 µSv pro Kalenderjahr akkumuliert werden kann.
-
-45
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
 
 2 Das BAG überwacht im Rahmen des Probenahme- und Messprogramms nach
 
@@ -3274,7 +3295,12 @@ Verbrennung mit Zustimmung der Bewilligungsbehörde
 1 Brennbare radioaktive Abfälle können mit Zustimmung der Bewilligungsbehörde
 
 in Anlagen zur thermischen Behandlung von Abfällen nach der Abfallverordnung
-vom 4. Dezember 201534 verbrannt werden, wenn:
+vom 4. Dezember 201536 verbrannt werden, wenn:
+
+36
+
+46
+
 a.
 
 durch eine Überwachung der Aktivitätskonzentration oder eine Berechnung
@@ -3285,7 +3311,13 @@ b.
 
 die radioaktiven Abfälle nur die Radionuklide H-3 oder C-14 enthalten; und
 
+SR 814.600
+
+Strahlenschutzverordnung
+
 c.
+
+814.501
 
 die wöchentlich zur Verbrennung zugelassene Aktivität das Tausendfache
 der Bewilligungsgrenze nicht überschreitet.
@@ -3293,16 +3325,6 @@ der Bewilligungsgrenze nicht überschreitet.
 2 In begründeten Fällen kann die Bewilligungsbehörde der Verbrennung brennbarer
 
 radioaktiver Abfälle zustimmen, die andere Radionuklide als diejenigen nach Absatz 1 Buchstabe b enthalten.
-
-34
-
-46
-
-SR 814.600
-
-Strahlenschutzverordnung
-
-814.501
 
 3. Abschnitt: Behandlung radioaktiver Abfälle
 Art. 117
@@ -3351,6 +3373,12 @@ sind in eine chemisch stabile, feste Form zu überführen.
 Behandlungsmöglichkeiten zulassen, sofern damit für Mensch und Umwelt eine
 bessere Alternative realisiert werden kann.
 
+47
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
+
 4. Abschnitt: Ablieferung radioaktiver Abfälle
 Art. 119
 
@@ -3361,12 +3389,6 @@ Ablieferungspflichtige radioaktive Abfälle
 müssen nach ihrer allfälligen Behandlung nach Artikel 118 an die Sammelstelle des
 Bundes abgeliefert werden.
 2 Von einer Ablieferung an die Sammelstelle des Bundes sind ausgenommen:
-
-47
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
 
 a.
 
@@ -3400,6 +3422,9 @@ zur Sicherstellung der sicheren Entgegennahme von ablieferungspflichtigen radioa
 1. Abschnitt: Begriff
 Art. 122
 Ein Störfall ist ein Ereignis, bei dem eine Anlage, ein Gegenstand oder eine Tätigkeit vom Normalbetrieb abweicht und das:
+
+48
+
 a.
 
 die Sicherheit der Anlage oder des Gegenstandes beeinträchtigt;
@@ -3414,6 +3439,10 @@ c.
 zu einer Überschreitung eines Dosisgrenzwerts geführt hat oder hätte führen
 können.
 
+Strahlenschutzverordnung
+
+814.501
+
 2. Abschnitt: Vorsorge
 Art. 123
 
@@ -3426,13 +3455,7 @@ nahmen zur Vermeidung von Störfällen treffen.
 
 a.
 
-48
-
 Bei Störfällen, die mit einer Häufigkeit von mehr als 10–1 pro Jahr zu erwarten sind, müssen die in der Bewilligung festgelegten quellenbezogenen Dosisrichtwerte eingehalten werden können.
-
-Strahlenschutzverordnung
-
-814.501
 
 b.
 
@@ -3479,7 +3502,12 @@ b.
 die Anlageparameter über ein störfallsicheres Übermittlungsnetz permanent
 an die Aufsichtsbehörden übertragen werden.
 
+49
+
+814.501
 Art. 124
+
+Schutz des ökologischen Gleichgewichts
 
 Sicherheitsbericht
 
@@ -3505,12 +3533,8 @@ d.
 
 von Störfallen und ihren Auswirkungen auf den Betrieb und die Umgebung
 sowie ihre ungefähre Häufigkeit;
-49
 
-814.501
 e.
-
-Schutz des ökologischen Gleichgewichts
 
 der Notfallschutzplanung für die Bevölkerung bei Betrieben nach Artikel 136.
 
@@ -3545,6 +3569,12 @@ ihrem Betrieb vorhandenen radioaktiven Materialien informieren.
 keit der Mittel und die notwendige Kompetenz des Personals in Übungen überprüft
 werden. Sie kann selber Übungen durchführen.
 
+50
+
+Strahlenschutzverordnung
+
+814.501
+
 3. Abschnitt: Bewältigung
 Art. 126
 
@@ -3554,8 +3584,6 @@ Sofortmassnahmen der Bewilligungsinhaberinnen und -inhaber
 
 men, um Störfälle und deren Auswirkungen zu bewältigen.
 2 Insbesondere müssen sie unverzüglich:
-
-50
 
 a.
 
@@ -3574,10 +3602,6 @@ und Instruktion;
 d.
 
 alle Beteiligten erfassen und auf Kontaminationen und Inkorporationen kontrollieren sowie nötigenfalls dekontaminieren.
-
-Strahlenschutzverordnung
-
-814.501
 
 3 Sie müssen baldmöglichst:
 
@@ -3625,8 +3649,18 @@ BAG über die Beurteilung zu informieren.
 zu den Störfällen weiter, die für den Vollzug einer Aufgabe erforderlich sind.
 3 Das ENSI meldet der IAEO die Einstufung eines Störfalls nach der Internationalen
 
-Bewertungsskala für nukleare Ereignisse (INES)35 ab der Stufe 2.
+Bewertungsskala für nukleare Ereignisse (INES)37 ab der Stufe 2.
+37
+
+Die Bewertungsskala kann eingesehen werden auf der Website des Eidgenössischen
+Nuklearsicherheitsinspektorats (ENSI) unter: www.ensi.ch > Notfallschutz INES-Stufen.
+
+51
+
+814.501
 Art. 129
+
+Schutz des ökologischen Gleichgewichts
 
 Untersuchung und Berichterstattung der Bewilligungsinhaberinnen
 und -inhaber
@@ -3651,18 +3685,7 @@ Störfälle geplant sind oder bereits getroffen wurden.
 
 Bewilligungsinhaberin oder der Bewilligungsinhaber übergibt den Bericht
 spätestens sechs Wochen nach dem Störfall der Aufsichtsbehörde.
-
-35
-
-Die Bewertungsskala kann eingesehen werden auf der Website des Eidgenössischen
-Nuklearsicherheitsinspektorats (ENSI) unter: www.ensi.ch > Notfallschutz INES-Stufen.
-
-51
-
-814.501
 Art. 130
-
-Schutz des ökologischen Gleichgewichts
 
 Massnahmen bei der Überschreitung eines Immissionsgrenzwertes
 
@@ -3692,38 +3715,35 @@ Referenzwerte für die Bevölkerung
 renzwert von 100 mSv im ersten Jahr.
 2 Der für bevölkerungsschutzrelevante Ereignisse von nationaler Tragweite zustän-
 
-dige Bundesstab Bevölkerungsschutz (BSTB) nach Artikel 2 Absatz 1 der Verordnung vom 2. März 201836 über den Bundesstab Bevölkerungsschutz (VBSTB) kann
-dem Bundesrat situationsspezifisch einen tiefen Referenzwert beantragen.37
-Art. 134
-
-Referenzwerte für verpflichtete Personen
-
-1 In Notfall-Expositionssituationen gilt für verpflichtete Personen ein einsatzbeding-
-
-ter Referenzwert von 50 mSv pro Jahr.
-2 Der BSTB38 kann beim Bundesrat situationsspezifisch tiefere Referenzwerte für
-
-bestimmte Tätigkeiten der verpflichteten Personen beantragen.
-3 Zur Rettung von Menschenleben, zur Vermeidung schwerer Gesundheitsschäden
-
-durch Strahlung oder um Katastrophen abzuwenden, gilt ein Referenzwert von
-250 mSv pro Jahr.
-
-36
-37
+dige Bundesstab Bevölkerungsschutz (BSTB) nach Artikel 2 Absatz 1 der Verordnung vom 2. März 201838 über den Bundesstab Bevölkerungsschutz (VBSTB) kann
+dem Bundesrat situationsspezifisch einen tiefen Referenzwert beantragen.39
 38
+39
 
 52
 
 SR 520.17
 Fassung gemäss Anhang 3 Ziff. II 4 der V vom 2. März 2018 über den Bundesstab
 Bevölkerungsschutz, in Kraft seit 1. April 2018 (AS 2018 1093).
-Ausdruck gemäss Anhang 3 Ziff. II 4 der V vom 2. März 2018 über den Bundesstab
-Bevölkerungsschutz, in Kraft seit 1. April 2018 (AS 2018 1093). Die Änd. wurde im ganzen Erlass berücksichtigt.
 
 Strahlenschutzverordnung
 
+Art. 134
+
 814.501
+
+Referenzwerte für verpflichtete Personen
+
+1 In Notfall-Expositionssituationen gilt für verpflichtete Personen ein einsatzbeding-
+
+ter Referenzwert von 50 mSv pro Jahr.
+2 Der BSTB40 kann beim Bundesrat situationsspezifisch tiefere Referenzwerte für
+
+bestimmte Tätigkeiten der verpflichteten Personen beantragen.
+3 Zur Rettung von Menschenleben, zur Vermeidung schwerer Gesundheitsschäden
+
+durch Strahlung oder um Katastrophen abzuwenden, gilt ein Referenzwert von
+250 mSv pro Jahr.
 
 2. Kapitel: Vorbereitende Massnahmen
 Art. 135
@@ -3739,11 +3759,11 @@ Notfallplans.
 für den nationalen Notfallplan. Diese muss auf Referenzwerten basieren. Für Kernkraftwerkszenarien liefert das ENSI die notwendigen Grundlagen.
 3 Das BABS sorgt zusammen mit dem BAG für die Vorbereitungen der Probenah-
 
-me- und Messorganisation nach Artikel 4a der Verordnung vom 17. Oktober 200739
+me- und Messorganisation nach Artikel 4a der Verordnung vom 17. Oktober 200741
 über die Nationale Alarmzentrale (VNAZ).
 4 Das BAG ist verantwortlich für die Vorbereitung der zum Schutz der Gesundheit
 
-der Bevölkerung erforderlichen Massnahmen. Vorbehalten bleiben die Vorbereitungen zu den Schutzmassnahmen während der Akutphase nach der VBSTB40.
+der Bevölkerung erforderlichen Massnahmen. Vorbehalten bleiben die Vorbereitungen zu den Schutzmassnahmen während der Akutphase nach der VBSTB42.
 5 Das BAG sorgt für den Erhalt des Wissens über die Behandlung stark bestrahlter
 
 Personen.
@@ -3758,7 +3778,25 @@ von Betrieben
 1 Die Bewilligungsbehörde legt für Betriebe, bei denen aufgrund der bewilligten
 
 Menge und Aktivität von Radionukliden ein Notfall eintreten kann, im Einzelfall
-fest, in welchem Umfang sie sich an der Vorbereitung und Durchführung von Notfallschutzmassnahmen in ihrer Umgebung beteiligen oder solche Massnahmen
+fest, in welchem Umfang sie sich an der Vorbereitung und Durchführung von Not40
+
+41
+42
+
+Ausdruck gemäss Anhang 3 Ziff. II 4 der V vom 2. März 2018 über den Bundesstab
+Bevölkerungsschutz, in Kraft seit 1. April 2018 (AS 2018 1093). Die Änd. wurde im ganzen Erlass berücksichtigt.
+SR 520.18
+SR 520.17. Ausdruck gemäss Anhang 3 Ziff. II 4 der V vom 2. März 2018 über den
+Bundesstab Bevölkerungsschutz, in Kraft seit 1. April 2018 (AS 2018 1093). Die Änd.
+wurde im ganzen Erlass berücksichtigt.
+
+53
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
+
+fallschutzmassnahmen in ihrer Umgebung beteiligen oder solche Massnahmen
 selber treffen müssen.
 2 Sie
 
@@ -3769,27 +3807,8 @@ Massnahmen.
 3 Für die Warnung und Alarmierung sowie die Vorbereitung und Durchführung von
 
 Schutzmassnahmen für den Fall erhöhter Radioaktivität in der Umgebung von
-Kernanlagen gelten die Notfallschutzverordnung vom 20. Oktober 201041 sowie die
-Alarmierungs- und Sicherheitsfunkverordnung vom 18. August 201042.
-
-39
-40
-
-41
-42
-
-SR 520.18
-SR 520.17. Ausdruck gemäss Anhang 3 Ziff. II 4 der V vom 2. März 2018 über den
-Bundesstab Bevölkerungsschutz, in Kraft seit 1. April 2018 (AS 2018 1093). Die Änd.
-wurde im ganzen Erlass berücksichtigt.
-SR 732.33
-SR 520.12
-
-53
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
+Kernanlagen gelten die Notfallschutzverordnung vom 20. Oktober 201043 sowie die
+Alarmierungs- und Sicherheitsfunkverordnung vom 18. August 201044.
 
 3. Kapitel: Bewältigung
 Art. 137
@@ -3797,7 +3816,7 @@ Art. 137
 Meldepflicht
 
 Das BAG meldet der Weltgesundheitsorganisation (WHO) einen Notfall nach den
-Internationalen Gesundheitsvorschriften (2005) vom 23. Mai 200543.
+Internationalen Gesundheitsvorschriften (2005) vom 23. Mai 200545.
 Art. 138
 
 Informationspflicht
@@ -3812,7 +3831,7 @@ Ermittlung der Strahlendosen
 1 Das BAG ist für die Berechnung, Bilanzierung und Überprüfung der Strahlendosen
 
 der Bevölkerung verantwortlich. In der Akutphase eines Ereignisses übernimmt
-diese Aufgabe die NAZ nach der VBSTB44.
+diese Aufgabe die NAZ nach der VBSTB46.
 2 Für vereinfachte Dosisberechnungen gelten die Dosisfaktoren nach den Anhängen
 
 5 und 6.
@@ -3823,13 +3842,33 @@ Führung in der Notfall-Expositionssituation
 1 Für
 
 die Führung in der Notfall-Expositionssituation ist der BSTB nach der
-VBSTB45 zuständig. Er berücksichtigt dabei die Umsetzung der Notfallvorsorge
+VBSTB47 zuständig. Er berücksichtigt dabei die Umsetzung der Notfallvorsorge
 nach Artikel 135.
 
 2 Im Ereignisfall setzt die NAZ die Probenahme- und Messorganisation nach Arti-
 
-kel 4a Absatz 4 VNAZ46 ein.
+kel 4a Absatz 4 VNAZ48 ein.
 3 Das BAG unterstützt die NAZ bei der Erarbeitung der Messprogramme.
+43
+44
+45
+46
+47
+48
+
+54
+
+SR 732.33
+SR 520.12
+SR 0.818.103
+SR 520.17
+SR 520.17
+SR 520.18
+
+Strahlenschutzverordnung
+
+814.501
+
 4 Es berät den BSTB bei der Anordnung von Massnahmen zum Schutz der Gesund-
 
 heit der Bevölkerung.
@@ -3839,22 +3878,6 @@ Art. 141
 
 Der BSTB stellt auf der Basis der radiologischen Lage dem Bundesrat Antrag auf
 Übergang von einer Notfall-Expositionssituation zu einer bestehenden oder geplanten Expositionssituation.
-
-43
-44
-45
-46
-
-54
-
-SR 0.818.103
-SR 520.17
-SR 520.17
-SR 520.18
-
-Strahlenschutzverordnung
-
-814.501
 
 4. Kapitel: Verpflichtete Personen
 Art. 142
@@ -3917,6 +3940,12 @@ ständen und durch geeignete Messungen zu ermitteln.
 2 Hat eine verpflichtete Person eine effektive Dosis von mehr als 250 mSv erhalten,
 
 so ist sie unter ärztliche Kontrolle zu stellen.
+55
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
+
 3 Die ärztlichen Kontrollen und Aufgaben bei einer Überschreitung richten sich nach
 
 Artikel 59 Absätze 2–5.
@@ -3929,13 +3958,6 @@ Instruktion
 einer Notfall-Expositionssituation müssen verpflichtete Personen instruiert
 werden. Das EDI legt in Einvernehmen mit dem ENSI und dem Eidgenössischen
 Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS) fest:
-
-55
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
-
 a.
 
 die Instruktionsziele;
@@ -3977,12 +3999,22 @@ Krankheit versichert.
 
 Versicherungen keinen genügenden Versicherungsschutz, so garantiert der Bund die
 Leistungen entsprechend den Bestimmungen des Bundesgesetzes vom 19. Juni
-199247 über die Militärversicherung. Für den Vollzug kann soweit erforderlich die
+199249 über die Militärversicherung. Für den Vollzug kann soweit erforderlich die
 Militärversicherung beigezogen werden.
 3 Entstehen den verpflichteten Personen und Unternehmen aus ihrer Tätigkeit unge-
 
 deckte Kosten, so werden sie dafür durch den Bund entschädigt. Das VBS legt die
 finanzielle Abwicklung fest.
+
+49
+
+56
+
+SR 833.1
+
+Strahlenschutzverordnung
+
+814.501
 
 5. Kapitel:
 Überschreitung von Höchstgehalten für Radionuklide in Lebensmitteln
@@ -3995,15 +4027,6 @@ das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV).
 2 Das BLV informiert das BAG und die anderen Kantone über die bei ihm einge-
 
 gangenen Meldungen nach Absatz 1.
-47
-
-56
-
-SR 833.1
-
-Strahlenschutzverordnung
-
-814.501
 
 4. Titel: Bestehende Expositionssituationen
 1. Kapitel: Grundsätze
@@ -4036,6 +4059,12 @@ c.
 kontaminierte Liegenschaften aus vergangenen Tätigkeiten, bei denen die
 Anforderungen nach dieser Verordnung nicht erfüllt sind.
 
+57
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
+
 2. Abschnitt: Gegenstände
 Art. 150
 1 Das BAG sorgt für die Entsorgung radiologischer Altlasten in Form von Gegen-
@@ -4053,12 +4082,6 @@ Inventar der Liegenschaften mit möglichen Kontaminationen
 1 Das BAG führt ein Inventar der Liegenschaften, die möglicherweise kontaminiert
 
 sind, und bearbeitet zu diesem Zweck folgende Daten:
-57
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
-
 a.
 
 Angaben zur Liegenschaft (geografische Koordinaten, Parzellennummer,
@@ -4109,6 +4132,13 @@ die betroffene Gemeinde.
 verpflichtet, dem BAG zur Untersuchung Zugang zu den betroffenen Liegenschaften
 zu gewähren.
 3 Das BAG legt das Untersuchungsverfahren fest.
+
+58
+
+Strahlenschutzverordnung
+
+814.501
+
 4 Es führt die Untersuchungen durch. Es kann Dritte mit der Durchführung der
 
 Untersuchungen beauftragen.
@@ -4126,14 +4156,7 @@ sowie die betroffene Gemeinde über die Untersuchungsergebnisse.
 3 Liegt die Dosis über dem nach Artikel 148 Absatz 1 festgelegten Referenzwert, so
 
 erklärt das BAG die Liegenschaft für sanierungsbedürftig und informiert die Eigentümerin oder den Eigentümer darüber.
-
-58
-
-Strahlenschutzverordnung
-
 Art. 154
-
-814.501
 
 Informationsaustausch
 
@@ -4172,6 +4195,12 @@ sind.
 die über ein Jahr gemittelte Radongaskonzentration an radonexponierten
 Arbeitsplätzen gilt ein Schwellenwert von 1000 Bq/m3.
 
+59
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
+
 3 Als radonexponiert gelten Arbeitsplätze, an denen der Schwellenwert sicher oder
 
 vermutungsweise überschritten ist. Dies sind insbesondere Arbeitsplätze in unterirdischen Bauten, Bergwerken, Höhlen und Wasserversorgungsanlagen sowie solche,
@@ -4194,11 +4223,6 @@ Sie publiziert in Absprache mit den Kantonen die Radonkarte.
 c.
 
 Sie informiert und berät die Kantone, die Gebäudeeigentümerinnen und eigentümer, die Mieterinnen und Mieter, die Baufachleute und weitere interessierte Kreise.
-59
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
 
 d.
 
@@ -4250,6 +4274,12 @@ müssen durch eine anerkannte Radonmessstelle nach vorgeschriebenen Messprotokol
 
 2 Das BAG anerkennt eine Messstelle für Radonmessungen, wenn die Stelle:
 
+60
+
+Strahlenschutzverordnung
+
+814.501
+
 a.
 
 über das zur ordnungsgemässen Erfüllung der Aufgaben notwendige Fachpersonal und Messsystem verfügt; und
@@ -4268,9 +4298,6 @@ Art. 160
 Pflichten der Radonmessstellen
 
 Die anerkannten Radonmessstellen sind verpflichtet:
-
-60
-
 a.
 
 sich an die vorgeschriebenen Messprotokolle zu halten;
@@ -4279,11 +4306,7 @@ b.
 
 ihre Daten innert zweier Monate nach Ende der Messung in die Radondatenbank einzugeben.
 
-Strahlenschutzverordnung
-
 Art. 161
-
-814.501
 
 Radonfachpersonen
 
@@ -4294,7 +4317,7 @@ von Radonsanierungen nach dem Stand der Technik.
 2 Das BAG führt eine Liste, in der in der Schweiz tätige, nach Artikel 183 Buchstabe
 
 c aus- und fortgebildete Radonfachpersonen auf Antrag aufgenommen werden. Es
-veröffentlicht die Liste48 und aktualisiert sie regelmässig.
+veröffentlicht die Liste50 und aktualisiert sie regelmässig.
 Art. 162
 
 Radondatenbank
@@ -4305,6 +4328,10 @@ notwendig sind, um den Vollzug der Messungen und der Sanierungen laufend beurtei
 2 In der zentralen Radondatenbank werden zu einzelnen Gebäuden folgende Daten
 
 gespeichert:
+
+50
+51
+
 a.
 
 Standort (Koordinaten, Parzellennummer);
@@ -4312,7 +4339,7 @@ Standort (Koordinaten, Parzellennummer);
 b.
 
 eidgenössischer Gebäudeidentifikator (EGID) und Wohnungsidentifikator
-(EWID) nach der Verordnung vom 31. Mai 200049 über das eidgenössische
+(EWID) nach der Verordnung vom 31. Mai 200051 über das eidgenössische
 Gebäude- und Wohnungsregister;
 
 c.
@@ -4326,6 +4353,15 @@ Messdaten;
 e.
 
 Sanierungsdaten;
+Die Liste kann auf der Internetseite des BAG gratis eingesehen werden unter:
+www.ch-radon.ch > Beratung durch Radonfachpersonen.
+SR 431.841
+
+61
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
 
 f.
 
@@ -4356,21 +4392,6 @@ die Suva: auf alle an Arbeitsplätzen erhobenen Daten.
 5 Das BAG kann Dritten gestützt auf eine Datenschutzvereinbarung Daten aus der
 
 Radondatenbank für Forschungszwecke unter den folgenden Auflagen und Bedingungen zur Verfügung stellen:
-48
-
-49
-
-Die Liste kann gratis eingesehen werden auf den Internetseiten des BAG unter
-www.bag.admin.ch > Themen > Mensch & Gesundheit > Strahlung, Radioaktivität &
-Schall > Radon > Beratung durch Radonfachpersonen.
-SR 431.841
-
-61
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
-
 a.
 
 Die Daten werden anonymisiert, sobald es der Zweck des Bearbeitens erlaubt.
@@ -4410,6 +4431,12 @@ Stunden pro Tag aufhalten, Radonmessungen durchgeführt werden.
 2 Er sorgt dafür, dass in Schulen und Kindergärten Radonmessungen nach Arti-
 
 kel 159 Absatz 1 durchgeführt werden.
+62
+
+Strahlenschutzverordnung
+
+814.501
+
 3 Er kann weitere Radonmessungen durchführen.
 4 Bei militärischen Bauten ist das VBS zuständig zur Anordnung von Radonmes-
 
@@ -4425,12 +4452,6 @@ Artikel 159 Absatz 1 durch eine anerkannte Radonmessstelle durchgeführt werden.
 
 Aufsichtsbehörde kann stichprobenweise Messungen an radonexponierten
 Arbeitsplätzen durchführen.
-
-62
-
-Strahlenschutzverordnung
-
-814.501
 
 3. Abschnitt: Massnahmen zur Reduktion der Radonbelastung
 Art. 166
@@ -4469,6 +4490,12 @@ Massnahmen, um die Dosis zu reduzieren.
 
 sachte effektive Dosis zu ermitteln ist.
 
+63
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
+
 4. Kapitel: Natürlich vorkommende radioaktive Materialien (NORM)
 Art. 168
 
@@ -4503,15 +4530,10 @@ Instandhaltung und Ausbau von hitzebeständigen Verkleidungen aus zirkonhaltigem
 g.
 
 Tunnelbau in Gesteinsformationen mit erhöhtem Uran- oder Thoriumgehalt.
-63
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
 
 2 In den von NORM betroffenen Industriezweigen ermitteln die Betriebe mittels
-repräsentativer Messungen, ob:
 
+repräsentativer Messungen, ob:
 a.
 
 bei den abgegebenen Materialien die NORM-Befreiungsgrenze überschritten
@@ -4559,7 +4581,13 @@ Artikel 193 die Einhaltung der zulässigen effektiven Dosis.
 
 ständige Behörde des Empfängerstaates ihre Zustimmung gegeben hat und die
 Voraussetzungen nach Absatz 1 eingehalten werden.
+64
+
+Strahlenschutzverordnung
+
 Art. 170
+
+814.501
 
 Baumaterialien
 
@@ -4570,12 +4598,6 @@ stuft sind, prüft das BAG zur Ermittlung der Exposition der Bevölkerung stichp
 
 schätzung durch, um sicherzustellen, dass der Referenzwert nach Artikel 148 eingehalten wird.
 3 Das BAG informiert die Bevölkerung über die Ergebnisse.
-
-64
-
-Strahlenschutzverordnung
-
-814.501
 
 5. Kapitel: Langfristige Kontamination nach einem Notfall
 Art. 171
@@ -4623,6 +4645,12 @@ Verantwortung für die Aus- und Fortbildung
 
 1 Verantwortlich für die Aus- und Fortbildung sind:
 
+65
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
+
 a.
 
 für Personen nach Artikel 172 Absatz 1 Buchstaben a–c: die Bewilligungsinhaberinnen und -inhaber;
@@ -4636,12 +4664,6 @@ c.
 für Personen nach Artikel 172 Absatz 1 Buchstabe e: die jeweiligen Behörden, Verwaltungen, Organisationen und Unternehmen; sie stellen sicher,
 dass entsprechend ihrer Grösse und Struktur eine ausreichende Anzahl von
 im Strahlenschutz aus- und fortgebildeten Personen zur Verfügung stehen.
-
-65
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
 
 2 Die verantwortlichen Stellen sind verpflichtet, die Aus- und Fortbildungen ihrer
 
@@ -4696,20 +4718,20 @@ rung von Aus- und Fortbildungslehrgängen beauftragen.
 3 Das VBS koordiniert die Aus- und Fortbildungslehrgänge für Personen, die im
 
 Stör- oder Notfall Umgang mit ionisierender Strahlung haben, dieser ausgesetzt sein
+
+66
+
+Strahlenschutzverordnung
+
+814.501
+
 können oder den Umgang damit planen oder anordnen oder die kritische Infrastrukturen betreiben oder öffentliche Dienste erbringen.
 4 Die
 
 Aufsichtsbehörden und das VBS können in ihrem Zuständigkeitsbereich
 verlangen, dass die nach Artikel 173 für die Aus- und Fortbildung verantwortlichen
 Personen das Datum der Durchführung sowie Form, Inhalt und Umfang der Ausund Fortbildung aus- und fortbildungspflichtiger Personen melden.
-
-66
-
-Strahlenschutzverordnung
-
 Art. 177
-
-814.501
 
 Finanzhilfen
 
@@ -4771,6 +4793,12 @@ c.
 die Aufsicht durch die Behörden im Bereich der individuellen Aus- und
 Fortbildung zu vereinfachen.
 
+67
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
+
 3 Die folgenden Daten der nach Absatz 1 erfassten Personen werden in der Daten-
 
 bank gespeichert:
@@ -4785,12 +4813,6 @@ Geburtsdatum;
 c.
 
 Heimatort (bei Ausländerinnen und Ausländern: Geburtsort und Nationalität);
-
-67
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
 
 d.
 
@@ -4846,6 +4868,12 @@ werden, bedürfen der Anerkennung durch eine andere Anerkennungsbehörde.
 men ihrer Anerkennungstätigkeit den Aus- und Fortbildungsbedarf von betroffenen
 Personen zu überwachen und die Qualität der Aus- und Fortbildungen zu überprüfen.
 
+68
+
+Strahlenschutzverordnung
+
+814.501
+
 2. Kapitel:
 Regelungsinhalte und Kategorien von aus- und fortbildungspflichtigen
 Personen
@@ -4854,12 +4882,6 @@ Art. 181
 Regelungsinhalte im Allgemeinen
 
 1 Das EDI regelt die Aus- und Fortbildungen. Insbesondere legt es fest:
-
-68
-
-Strahlenschutzverordnung
-
-814.501
 
 a.
 
@@ -4903,7 +4925,7 @@ den im Bereich Medizin nach folgenden Kategorien von Personen, die für den
 Strahlenschutz von Patientinnen und Patienten oder von Tieren verantwortlich sind,
 differenziert:
 
-50
+52
 
 a.
 
@@ -4937,8 +4959,17 @@ Radiopharmazeutinnen und Radiopharmazeuten;
 
 h.
 
-diplomierte Radiologiefachfrauen und Radiologiefachmänner50 mit einem
+diplomierte Radiologiefachfrauen und Radiologiefachmänner52 mit einem
 Abschluss einer höheren Fachschule (HF) oder einer Fachhochschule (FH);
+
+Die Bezeichnung wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) auf den 1. Nov. 2017 angepasst.
+
+69
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
 
 i.
 
@@ -4955,15 +4986,6 @@ diplomierte Dentalhygienikerinnen und Dentalhygieniker HF;
 l.
 
 Dentalassistentinnen und Dentalassistenten EFZ;
-
-Die Bezeichnung wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
-18. Juni 2004 (SR 170.512) auf den 1. Nov. 2017 angepasst.
-
-69
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
 
 m. diplomierte Fachfrauen und Fachmänner Operationstechnik HF sowie diplomierte Pflegefachfrauen und Pflegefachmänner Operationsbereich mit einem Fähigkeitsausweis des Schweizer Berufsverbands der Pflegefachfrauen
 und Pflegefachmänner (SBK);
@@ -5000,7 +5022,7 @@ Radiopharmazeutinnen und Radiopharmazeuten;
 
 e.
 
-diplomierte Radiologiefachfrauen und Radiologiefachmänner51 HF/FH.
+diplomierte Radiologiefachfrauen und Radiologiefachmänner53 HF/FH.
 
 Art. 183
 
@@ -5010,7 +5032,7 @@ Bereichen ausserhalb der Medizin
 Die Anforderungen des EDI im Einvernehmen mit dem ENSI und dem VBS an die
 Aus- und Fortbildung im Strahlenschutz werden in Bereichen ausserhalb der Medizin nach folgenden Kategorien von Personen differenziert:
 
-51
+53
 
 70
 
@@ -5029,8 +5051,7 @@ Radonfachpersonen;
 
 d.
 
-Personen, die im Stör- oder Notfall Umgang mit ionisierender Strahlung haben, dieser ausgesetzt sein können oder den Umgang damit planen oder anordnen oder die kritische Infrastrukturen betreiben oder öffentliche Dienste
-erbringen.
+Personen, die im Stör- oder Notfall Umgang mit ionisierender Strahlung haben, dieser ausgesetzt sein können oder den Umgang damit planen oder an-
 
 Die Bezeichnung wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
 18. Juni 2004 (SR 170.512) auf den 1. Nov. 2017 angepasst.
@@ -5038,6 +5059,9 @@ Die Bezeichnung wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes v
 Strahlenschutzverordnung
 
 814.501
+
+ordnen oder die kritische Infrastrukturen betreiben oder öffentliche Dienste
+erbringen.
 
 6. Titel: Aufsicht, Vollzug und Beratung
 1. Kapitel: Aufsicht
@@ -5067,7 +5091,7 @@ die Kernanlagen;
 
 b.
 
-die erdwissenschaftlichen Untersuchungen nach Artikel 35 KEG52;
+die erdwissenschaftlichen Untersuchungen nach Artikel 35 KEG54;
 
 c.
 
@@ -5084,7 +5108,7 @@ Archivierungs- und Auskunftspflicht der Aufsichtsbehörden
 1 Die Archivierung von Unterlagen zur Bewilligungserteilung, zu Bewilligungsan-
 
 passungen sowie zur Aufsicht richtet sich nach dem Archivierungsgesetz vom 26.
-Juni 199853.
+Juni 199855.
 2 Die Aufsichtsbehörden stellen den Bewilligungsbehörden auf Anfrage jederzeit die
 
 benötigten Unterlagen zur Verfügung.
@@ -5100,9 +5124,8 @@ Forschungsprojekten beteiligen.
 
 Möglichkeiten den Aufsichtsbehörden zur Durchführung von Forschungsaufträgen
 über Strahlenwirkungen und Strahlenschutz zur Verfügung.
-
-52
-53
+54
+55
 
 SR 732.1
 SR 152.1
@@ -5265,7 +5288,7 @@ Verfügung.
 2 Basierend auf den Resultaten des Probenahme- und Messprogramms nach Artikel
 
 193 beurteilt das BAG die radiologische Lage. Es berechnet und überprüft die von
-der Bevölkerung akkumulierten Dosen. Vorbehalten bleiben in Notfall-Expositionssituationen die Bestimmungen der VBSTB54.
+der Bevölkerung akkumulierten Dosen. Vorbehalten bleiben in Notfall-Expositionssituationen die Bestimmungen der VBSTB56.
 3 Das BAG ermittelt die Strahlenexposition der Bevölkerung nach den Anhängen
 
 3–6.
@@ -5292,7 +5315,7 @@ verfügt, stammen die Radionuklide aus dem Ausland oder ist die Ursache unklar, 
 ergänzt das BAG falls nötig sein Messprogramm entsprechend und informiert die
 Bevölkerung.
 
-54
+56
 
 74
 
@@ -5317,7 +5340,7 @@ der Überwachung des beruflich strahlenexponierten Flugpersonals.
 
 3. Kapitel: Eidgenössische Kommission für Strahlenschutz
 Art. 198
-1 Die KSR ist eine ständige Verwaltungskommission im Sinne von Artikel 8a Absatz 2 RVOV55.
+1 Die KSR ist eine ständige Verwaltungskommission im Sinne von Artikel 8a Absatz 2 RVOV57.
 2 Sie berät den Bundesrat, das EDI, das UVEK, das VBS, das ENSI, die interessier-
 
 ten Ämter sowie die Suva in Fragen des Strahlenschutzes. Dazu nimmt sie die
@@ -5337,7 +5360,7 @@ Anwendung der Strahlenschutzvorschriften;
 
 c.
 
-Sie erarbeitet in Zusammenarbeit mit den betroffenen Berufs- und Fachverbänden Empfehlungen zur Rechtfertigung von diagnostischen oder therapeutischen Verfahren nach Artikel 28 Absätze 1 und 2 und veröffentlicht diese.56
+Sie erarbeitet in Zusammenarbeit mit den betroffenen Berufs- und Fachverbänden Empfehlungen zur Rechtfertigung von diagnostischen oder therapeutischen Verfahren nach Artikel 28 Absätze 1 und 2 und veröffentlicht diese.58
 
 d
 
@@ -5345,11 +5368,11 @@ Sie erarbeitet im Auftrag des Bundesrates oder der Aufsichtsbehörden Berichte u
 
 3 Sie besteht aus Fachleuten der Wissenschaft und der Industrie.
 
-55
-56
+57
+58
 
 SR 172.010.1
-www.bag.admin.ch/ksr-cpr
+www.ksr-cpr.ch
 
 75
 
@@ -5403,14 +5426,14 @@ Art. 200
 
 Aufhebung eines anderen Erlasses
 
-Die Strahlenschutzverordnung vom 22. Juni 199457 wird aufgehoben.
+Die Strahlenschutzverordnung vom 22. Juni 199459 wird aufgehoben.
 Art. 201
 
 Änderung anderer Erlasse
 
 Die Änderung anderer Erlasse wird in Anhang 11 geregelt.
 
-57
+59
 
 76
 
@@ -5515,20 +5538,19 @@ Röntgenanlagen mit einer Röhrenspannung bis zu 70 kV, einem Röhrenstrom bis z
 Radiopharmazeutika
 Arzneimittel, die Radionuklide enthalten, deren Strahlung diagnostisch oder therapeutisch ausgenützt wird. Als Radiopharmazeutika im Sinne dieser Verordnung
 gelten namentlich:
+a.
 
 78
 
-a.
-
 Pharmazeutika, die in gebrauchsfertiger Form ein oder mehrere Radionuklide für die Anwendung in der Medizin enthalten;
-
-b.
-
-nicht radioaktive Komponenten (Kits), die zur Herstellung von Radiopharmazeutika durch Neubildung von oder durch Verbindung mit Radionukliden unmittelbar vor der Anwendung am Menschen dienen;
 
 Strahlenschutzverordnung
 
 814.501
+
+b.
+
+nicht radioaktive Komponenten (Kits), die zur Herstellung von Radiopharmazeutika durch Neubildung von oder durch Verbindung mit Radionukliden unmittelbar vor der Anwendung am Menschen dienen;
 
 c.
 
@@ -5585,15 +5607,21 @@ befinden:
 
 80
 
-– Natürliche Radionuklide der U-238-Reihe
+–
+
+Natürliche Radionuklide der U-238-Reihe
 
 1 000 Bq/kg
 
-– Natürliche Radionuklide der Th-232-Reihe
+–
+
+Natürliche Radionuklide der Th-232-Reihe
 
 1 000 Bq/kg
 
-– K-40
+–
+
+K-40
 
 10 000 Bq/kg
 
@@ -5601,7 +5629,7 @@ befinden:
 
 Strahlenschutzverordnung
 
-Anhang 358
+Anhang 360
 (Art. 2 Abs. 1 Bst. j, l und m sowie 194 Abs. 3)
 
 Daten für den operationellen Strahlenschutz, Befreiungsgrenzen, Bewilligungsgrenzen und Richtwerte
@@ -5778,7 +5806,7 @@ O-15
 F-18
 Na-22
 Na-24
-58
+60
 
 81
 
@@ -18812,10 +18840,10 @@ Dosiskoeffizient für die effektive Folgedosis infolge einer Inhalation eines
 Radionuklids. Die Inhalation von 1 Bq führt höchstens zur angegebenen effektiven Folgedosis in Sv. Der angegebene Wert entspricht dem Maximalwert für die verschiedenen Aufnahmearten (oder -geschwindigkeiten) von
 den Lungen ins Blut (F, M oder S), mit einem AMAD von 5 μm
 Anmerkung: Für 12 Radionuklide [Nb-91, Nb-91m, Nb-92m, Te-119m, Nd140, Re-183, Pt-190, Au-196, Bi-208, Po-206, Po-208, Po-209] sind die einhWerte weder in den IAEA BSS noch auf der CD1 ICRP aufgeführt. Die
-Werte für diese Radionuklide waren für die StSV vom 22. Juni 199459 dem
+Werte für diese Radionuklide waren für die StSV vom 22. Juni 199461 dem
 Bericht NRPB-R245 von 1991 entnommen worden. Da diese Quelle nicht
 
-59
+61
 
 114
 
@@ -19095,7 +19123,6 @@ Sr-90
 Sr-91
 Y-87
 Zr-86
-Zr-95
 
 -> Al-28
 -> P-32
@@ -19119,7 +19146,6 @@ Zr-95
 -> Y-91m
 -> Sr-87m
 -> Y-86m
--> Nb-95m
 
 Mo-99
 Tc-95m
@@ -19143,7 +19169,6 @@ Sb-125
 Sb-127
 Te-127m
 Te-129m
-Te-131m
 
 -> Tc-99m
 -> Tc-95
@@ -19167,7 +19192,6 @@ Te-131m
 -> Te-127
 -> Te-127
 -> Te-129
--> Te-131
 
 I-135
 Cs-137
@@ -19191,7 +19215,6 @@ Ir-189
 Ir-190
 Ir-194m
 Pt-191
-Pt-200
 
 -> Xe-135m
 -> Ba-137m
@@ -19215,7 +19238,6 @@ Pt-200
 -> Os-190m
 -> Ir-194
 -> Ir-191m
--> Au-200
 
 Hg-195m
 Pb-202
@@ -19239,7 +19261,6 @@ Th-234
 U-230
 U-232
 U-235
-U-238
 
 -> Hg-195
 -> Tl-202
@@ -19263,7 +19284,6 @@ U-238
 -> Po-214
 -> Tl-208
 -> Th-231
--> Pa-234
 
 Np-237
 Pu-239
@@ -19309,20 +19329,28 @@ Nuklid
 
 Tochternuklide
 
+Zr-95
 Zr-97
 
+-> Nb-95m
 -> Nb-97
 
+Te-131m
 Te-132
 
+-> Te-131
 -> I-132
 
+Pt-200
 Hg-194
 
+-> Au-200
 -> Au-194
 
+U-238
 U-240
 
+-> Pa-234
 -> Np-240
 
 120
@@ -19345,7 +19373,7 @@ Dosisgrössen und Methode für die Ermittlung der Strahlendosis
 Dosisgrössen
 Energiedosis D (absorbed dose)
 
-Grundlegende Dosisgrösse, definiert durch die Beziehung
+Grundlegende Dosisgrösse, definiert durch die Beziehung:
 =
 
 ̅ die mittlere Energie ist, die durch ionisierende Strahlung auf die Materie
@@ -19358,7 +19386,7 @@ Organ-Energiedosis DT (mean absorbed dose in a tissue or
 organ)
 
 Die Energiedosis DT, gemittelt über das Gewebe oder Organ T, die gegeben ist
-durch
+durch:
 =
 
 wobei
@@ -19425,7 +19453,7 @@ erhalten wird, wobei  die Integrationszeit in Jahren ist.
 Effektive Dosis E (effective dose)
 
 Summe der gewichteten Organ-Äquivalentdosen für alle angegebenen Gewebe und
-Organe des Körpers, gegeben durch den Ausdruck
+Organe des Körpers, gegeben durch den Ausdruck:
 =
 
 ,
@@ -19434,11 +19462,11 @@ Organe des Körpers, gegeben durch den Ausdruck
 
 wobei HT bzw. wRDT.R die Äquivalentdosis in dem Gewebe oder Organ T und wT
 der Gewebe-Wichtungsfaktor ist. Die Einheit der effektiven Dosis ist wie die der
-Energiedosis das J/kg und ihr besonderer Name ist Sievert (Sv);
+Energiedosis das J/kg und ihr besonderer Name ist Sievert (Sv).
 
 1.7
 
-Wichtungsfaktoren für Gewebe:
+Wichtungsfaktoren für Gewebe
 
 Gewebe oder Organ
 
@@ -19452,10 +19480,6 @@ Brust
 Gonaden
 Blase
 Leber
-Speiseröhre
-Schilddrüse
-Gehirn
-Haut
 
 0,12
 0,12
@@ -19465,10 +19489,6 @@ Haut
 0,08
 0,04
 0,04
-0,04
-0,04
-0,01
-0,01
 
 122
 
@@ -19480,10 +19500,18 @@ Gewebe oder Organ
 
 Wichtungsfaktoren für Gewebe, wT
 
+Speiseröhre
+Schilddrüse
+Gehirn
+Haut
 Knochen-Oberfläche
 Speicheldrüse
 Übrige
 
+0,04
+0,04
+0,01
+0,01
 0,01
 0,01
 0,12
@@ -19528,7 +19556,15 @@ in einer geeigneten Tiefe d [mm] unter der Stelle der Körperoberfläche, an
 der das Personendosimeter getragen wird. Die Einheit der Personendosis ist
 das Joule durch Kilogramm (J/kg), ihr besonderer Name ist Sievert (Sv).
 1.11.2 Die Tiefen-Personendosis Hp(10) ist ein Schätzwert für die effektive Dosis.
-Die Oberflächen-Personendosis Hp(0.07) ist ein Schätzwert für die Hautdosis und die Augenlinsendosis. Alternativ kann die Augenlinsen-Personendosis Hp(3) als Schätzwert für die Augenlinsendosis verwendet werden.
+Die Oberflächen-Personendosis Hp(0.07) ist ein Schätzwert für die Haut-
+
+123
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
+
+dosis und die Augenlinsendosis. Alternativ kann die Augenlinsen-Personendosis Hp(3) als Schätzwert für die Augenlinsendosis verwendet werden.
 
 1.12
 
@@ -19538,13 +19574,7 @@ Richtungs-Äquivalentdosis H’(d, ) (directional dose equivalent)
 aufgeweiteten Strahlungsfeld auf einem in festgelegter Richtung  orientierten Radius der ICRU-Kugel in der Tiefe d erzeugt würde. Die Einheit der
 Richtungs-Äquivalentdosis ist das Joule durch Kilogramm (J/kg), ihr besonderer Name ist Sievert (Sv).
 1.12.2 Im speziellen Fall eines gerichteten Feldes, kann die Richtung mit dem
-Winkel  spezifiziert werden.  bezeichnet den Winkel zwischen dem Radi123
-
-814.501
-
-Schutz des ökologischen Gleichgewichts
-
-us entgegen dem Strahlungsfeld und dem festgelegten Radius . Ist  = 0°
+Winkel  spezifiziert werden.  bezeichnet den Winkel zwischen dem Radius entgegen dem Strahlungsfeld und dem festgelegten Radius . Ist  = 0°
 kann die Grösse H’(d, 0°) als H’(d) geschrieben werden und ist gleich
 H*(d).
 1.12.3 Die empfohlenen Werte für d sind 10 mm für durchdringende Strahlung,
@@ -19582,6 +19612,8 @@ Energietransfers LET (L in keV/μm) geladener Teilchen in Wasser:
 = 0.32 − 2.2
 300⁄√
 
+124
+
 für
 für
 für
@@ -19589,6 +19621,10 @@ für
 < 10
 10 ≤ ≤ 100
 > 100
+
+Strahlenschutzverordnung
+
+814.501
 
 1.15.2 Bei der Definition der Organ-Äquivalentdosen wurde Q durch den Strahlungs-Wichtungsfaktor wR ersetzt. Q wird jedoch nach wie vor für die Definition der Mess-Äquivalentdosis verwendet.
 
@@ -19610,16 +19646,7 @@ Operationelle Grössen
 Die operationellen Grössen für die Personendosimetrie bei externer Bestrahlung sind:
 a. die Tiefen-Personendosis Hp(10) mit der Kurzbezeichnung Hp;
 b. die Oberflächen-Personendosis Hp(0,07) mit der Kurzbezeichnung Hs;
-
-124
-
-Strahlenschutzverordnung
-
-c.
-
-814.501
-
-die Augenlinsen-Personendosis Hp(3).
+c. die Augenlinsen-Personendosis Hp(3).
 
 2.2.2
 
@@ -19645,19 +19672,30 @@ und der Augenlinse.
 
 2.3.2
 
-Die Äquivalentdosis für die Haut, Hände und Füsse wird bei externer Bestrahlung der Oberflächen-Personendosis Hp (0,07), beziehungsweise der
+Die Äquivalentdosis für die Haut, Hände und Füsse wird bei externer Bestrahlung der Oberflächen-Personendosis Hp(0,07), beziehungsweise der
 Richtungs-Äquivalentdosis H’(0,07), gleichgesetzt.
 
 2.3.3
 
 Die Äquivalentdosis für die Augenlinse wird bei externer Bestrahlung der
-Oberflächen-Personendosis Hp (0,07), beziehungsweise der RichtungsÄquivalentdosis H’(0,07), gleichgesetzt. Alternativ kann sie auch der Augenlinsen-Personendosis Hp(3), beziehungsweise der Richtungs-Äquivalentdosis H’(3) gleichgesetzt werden.
+Oberflächen-Personendosis Hp(0,07), beziehungsweise der RichtungsÄquivalentdosis H’(0,07), gleichgesetzt. Alternativ kann sie auch der Augenlinsen-Personendosis Hp(3), beziehungsweise der Richtungs-Äquivalentdosis H’(3) gleichgesetzt werden.
 
 2.3.4
 
 Die effektive Dosis wird gleichgesetzt der Summe aus:
-a. der Tiefen-Personendosis Hp (10), beziehungsweise der UmgebungsÄquivalentdosis H*(10); und
-b. der effektiven Folgedosis E50.
+
+125
+
+814.501
+
+Schutz des ökologischen Gleichgewichts
+
+a.
+
+der Tiefen-Personendosis Hp(10), beziehungsweise der UmgebungsÄquivalentdosis H*(10); und
+der effektiven Folgedosis E50.
+
+b.
 
 2.4
 
@@ -19684,11 +19722,11 @@ b.
 die Grösse H’(0,07) (Richtungs-Äquivalentdosis) bei Strahlung geringer
 Eindringtiefe.
 
-125
+126
 
 814.501
 
-Schutz des ökologischen Gleichgewichts
+Strahlenschutzverordnung
 
 Anhang 5
 (Art. 139 Abs. 2 und 194 Abs. 3)
@@ -19721,7 +19759,7 @@ Mo-99
 Tc-99m
 Ru-103
 
-126
+127
 
 Absorptionsklasse
 
@@ -19997,7 +20035,7 @@ Lu
 
 814.501
 
-Strahlenschutzverordnung
+Schutz des ökologischen Gleichgewichts
 
 Nuklid
 
@@ -20034,7 +20072,7 @@ Cs-137 / Ba-137m
 Ba-140
 La-140
 
-127
+128
 
 Absorptionsklasse
 
@@ -20400,7 +20438,7 @@ ET
 
 814.501
 
-Schutz des ökologischen Gleichgewichts
+Strahlenschutzverordnung
 
 Nuklid
 
@@ -20730,11 +20768,11 @@ Dosisfaktoren aus: ICRP, 2012. Compendium of Dose Coefficients based on ICRP Pub
 41(Suppl.). Anhang G1, H1 (AMAD = 1m)
 Dosisfaktoren für weitere Nuklide und für weitere Alterskategorien sind in der ICRP Publikaton 119 zu finden.
 
-128
+129
 
 814.501
 
-Strahlenschutzverordnung
+Schutz des ökologischen Gleichgewichts
 
 hinh, Organ:
 
@@ -20771,7 +20809,7 @@ Sr-89
 Sr-90
 Y-91
 
-129
+130
 
 Kleinkind (1a)
 
@@ -20976,7 +21014,7 @@ DD
 
 814.501
 
-Schutz des ökologischen Gleichgewichts
+Strahlenschutzverordnung
 
 Nuklid
 
@@ -21015,7 +21053,7 @@ Pr-143
 Pb-210
 Bi-210
 
-130
+131
 
 Kleinkind (1a)
 
@@ -21346,7 +21384,7 @@ DD
 
 814.501
 
-Strahlenschutzverordnung
+Schutz des ökologischen Gleichgewichts
 
 Nuklid
 
@@ -21597,8 +21635,8 @@ Dosisfaktoren aus: ICRP, 2012. Compendium of Dose Coefficients based on ICRP Pub
 41(Suppl.). Anhang F1 (AMAD = 1m)
 Dosisfaktoren für weitere Nuklide und für weitere Alterskategorien sind in der ICRP Publikaton 119 zu finden.
 Folgedosis im meistbetroffenen Organ (GK: Ganzkörper, Go: Gonaden, KM: Knochenmark (rot), DD: Dickdarm, Lu: Lunge, Ma: Magen,
-Bl: Blase, Br: Brust, Le: Leber, SR: Speiseröhre, SD: Schilddrüse, Ha: Haut, KH: Knochenhaut, Übrige(ET: Extrathorakale Atemwege,
-Ut: Uterus Ni: Niere, Mi: Milz)
+Bl: Blase, Br: Brust, Le: Leber, SR: Speiseröhre, SD: Schilddrüse, Ha: Haut, KH: Knochenhaut, Übrige (ET: Extrathorakale Atemwege,
+Ut: Uterus Ni: Niere, Mi: Milz))
 Dosisfaktoren aus: ICRP Database of Dose Coefficients: Workers and Members of the Public; Ver. 3.0 – Free Educational CD Downloads
 (AMAD = 1m)
 Organisch gebundenes Tritium
@@ -21607,11 +21645,11 @@ hing, Organ:
 
 [2]
 
-131
+132
 
 814.501
 
-Schutz des ökologischen Gleichgewichts
+Strahlenschutzverordnung
 
 Anhang 6
 (Art. 139 Abs. 2 und 194 Abs. 3)
@@ -21645,7 +21683,7 @@ Kr-87
 Kr-88
 Kr-88/Rb-88
 
-132
+133
 
 Externe Bestrahlung aus
 Wolkenstrahlung
@@ -21805,7 +21843,7 @@ esol
 
 814.501
 
-Strahlenschutzverordnung
+Schutz des ökologischen Gleichgewichts
 
 Nuklid
 
@@ -21840,7 +21878,7 @@ Ce-141
 Ce-144
 Ce-144/Pr-144
 
-133
+134
 
 Externe Bestrahlung aus
 Wolkenstrahlung
@@ -21941,7 +21979,7 @@ Pu-241
 Am-241
 Cm-242
 Cm-244
-eimm
+eimm:
 
 Externe Bestrahlung aus
 Wolkenstrahlung
@@ -22005,14 +22043,14 @@ esol
 
 Dosisfaktoren für externe Bestrahlung in einer Wolke
 grosser halbkugelförmiger Ausdehnung im Freien.
+esol:
 Dosisfaktoren für externe Bestrahlung einer grossen
-esol
 flächenhaften Bodendeposition.
-Nullwerte Werte kleiner als 4.0E-19 werden als 0.0E+00 angegeben.
+Nullwerte: Werte kleiner als 4.0E-19 werden als 0.0E+00 angegeben.
 
 814.501
 
-Schutz des ökologischen Gleichgewichts
+Strahlenschutzverordnung
 
 Anhang 7
 (Art. 24 Abs. 1 und 2)
@@ -22033,7 +22071,7 @@ entspricht, aufgrund der Inhalation und Immersion zu einer Jahresdosis von
 Nuklid
 
 HTO
-C-14 (org60)
+C-14 (org62)
 Na-22
 Na-24
 Mn-54
@@ -22042,7 +22080,7 @@ Zn-65
 Br-82
 Sr-90/Y-90
 Tc-99m
-I-131 (el61)
+I-131 (el63)
 Cs-137/Ba137m
 Pu-239
 1.3
@@ -22132,17 +22170,17 @@ wobei einh,KK, einh,10J und einh,Erw [mSv/Bq] der Dosiskoeffizient für Inhalati
 [(mSv/h)/(Bq/m3)] der Immersionsdosiskoeffizient (nicht altersabhängig).
 Die Inhalations- und Immersionsdosisfaktoren entstammen den Anhängen 5
 und 6.
-60
-61
-
-134
+62
+63
 
 org = organisch
 el = elementar
 
+135
+
 814.501
 
-Strahlenschutzverordnung
+Schutz des ökologischen Gleichgewichts
 
 Berücksichtigt wurde für die Immersion ein Abschirmfaktor (FAbs) von 0,4
 durch partiellen Aufenthalt im Haus.
@@ -22266,11 +22304,11 @@ eing,KK  TwK KK eing,10J  TwK 10J eing,Erw  TwK Erw
 
 wobei eing,KK, eing,10J und eing,Erw [mSv/Bq] der Dosiskoeffizient für Ingestion für Kleinkinder, bzw. zehnjährige Kinder oder Erwachsene ist und
 
-135
+136
+
+Strahlenschutzverordnung
 
 814.501
-
-Schutz des ökologischen Gleichgewichts
 
 TwKKK, TwK10J, TwKErw der Trinkwasserkonsum in Liter pro Jahr [l/a] für
 Kleinkinder, bzw. für zehnjährige Kinder oder für Erwachsene ist.
@@ -22307,13 +22345,13 @@ Bq/l.
 IGGw1, IGGw2, … IGGwn: Immissionsgrenzwerte für Gewässer der Nuklide 1,
 2, …, n in Bq/l.
 
-136
+137
 
 814.501
 
-Strahlenschutzverordnung
+Schutz des ökologischen Gleichgewichts
 
-Anhang 862
+Anhang 864
 (Art. 46 Abs. 4 Bst. b, 80 Abs. 5 und 85 Abs. 5)
 
 Kennzeichnung von Kontroll- und Überwachungsbereichen
@@ -22363,9 +22401,6 @@ g.
 das Gefahrenzeichen.
 
 3. Anlagen (z. B. Röntgenanlagen, Beschleuniger):
-
-62
-
 a.
 
 die Bezeichnung der Anlage;
@@ -22383,30 +22418,32 @@ d.
 
 das Gefahrenzeichen.
 
+64
+
+138
+
 Bereinigt durch die Berichtigung vom 5. Juni 2018 (AS 2018 2273).
 
-137
+Strahlenschutzverordnung
 
 814.501
-
-Schutz des ökologischen Gleichgewichts
 
 4. Gefahrenzeichen:
 
 Verhältnis der Radien: 1 : 1,5 : 5
 
-138
+139
 
 814.501
 
-Strahlenschutzverordnung
+Schutz des ökologischen Gleichgewichts
 
 Anhang 9
 (Art. 96)
 
 Aktivitätswerte zur Definition geschlossener hoch radioaktiver
 Quellen
-Für nicht in nachstehender Tabelle aufgeführte Radionuklide entspricht der Aktivitätswert dem D-Wert der IAEO-Veröffentlichung «Dangerous quantities of radioactive material (D values)» (gefährliche Mengen von radioaktivem Material (DWerte)) (EPR-D-VALUES 2006)63.
+Für nicht in nachstehender Tabelle aufgeführte Radionuklide entspricht der Aktivitätswert dem D-Wert der IAEO-Veröffentlichung «Dangerous quantities of radioactive material (D values)» (gefährliche Mengen von radioaktivem Material (DWerte)) (EPR-D-VALUES 2006)65.
 Radionuklid
 
 Aktivitätswert (TBq)
@@ -22421,7 +22458,7 @@ Gd-153
 Ir-192
 Pm-147
 Pu-238
-Pu-239/Be64
+Pu-239/Be66
 Ra-226
 Se-75
 Sr-90 (Y-90)
@@ -22445,20 +22482,20 @@ Yb-169
 2×101
 3×10-1
 
-63
+65
 
-64
+66
+
+140
 
 Die in dieser Verordnung genannten Veröffentlichungen der IAEO können in englischer
 Sprache kostenlos abgerufen werden auf den Internetseiten der IAEO unter www.iaea.org
 > Publications.
 Angegeben ist die Aktivität des alphastrahlenden Radionuklids.
 
-139
-
 814.501
 
-Schutz des ökologischen Gleichgewichts
+Strahlenschutzverordnung
 
 Anhang 10
 (Art. 80 Abs. 2 Bst. b, 82 Abs. 1 und 2, 85 Abs. 2 Bst. b)
@@ -22478,9 +22515,9 @@ II
 III
 IV
 
-KO < 1.CS65
+KO < 1.CS67
 
-KL < 0,05.CA66
+KL < 0,05.CA68
 0,05.CA ≤ KL < 0,1.CA
 0,05.CA ≤ KL < 0,1.CA
 0,1.CA ≤ KL < 10.CA
@@ -22510,34 +22547,29 @@ D < 0,01 mSv/h
 1 < D < 10 mSv/h
 D > 10 mSv/h
 
-65
+67
 
 Richtwert (Bq/cm2) für Oberflächenkontamination nach Anhang 3 Spalte 12; gemittelt
 über 100 cm2.
 Richtwert (Bq/m3) für Daueraktivität in der Luft nach Anhang 3 Spalte 11.
 
-66
-
-140
-
-Strahlenschutzverordnung
-
-814.501
-Anhang 11
-(Art. 201)
-
-Änderung anderer Erlasse
-Die nachstehenden Verordnungen werden wie folgt geändert:
-…67
-
-67
-
-Die Änderungen können unter AS 2017 4261 konsultiert werden.
+68
 
 141
 
 814.501
 
+Schutz des ökologischen Gleichgewichts
+
+Anhang 11
+(Art. 201)
+
+Änderung anderer Erlasse
+Die nachstehenden Verordnungen werden wie folgt geändert:
+…69
+
+69
+
 142
 
-Schutz des ökologischen Gleichgewichts
+Die Änderungen können unter AS 2017 4261 konsultiert werden.
