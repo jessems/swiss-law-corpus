@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "369.11"
 title: "Verordnung über den Swisslos Sportfonds"
 lang: "de"
-version: "2015-06-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/369.11/versions/1290/show_as_json"
+version: "2019-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/369.11/versions/2423/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2607"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Swisslos Sportfonds \*
 
-Vom 20.01.2009 (Stand 01.06.2015)
+Vom 20.01.2009 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 <sup>1</sup> Dem Swisslos Sportfonds werden jährlich 25% des dem Kanton zufallenden Anteils am Reingewinn der Swisslos Interkantonale Landeslotterie sowie fallweise anderweitige Zuwendungen zugewiesen.
 
-<sup>1<sup>bis</sup></sup> In Abweichung zum in Absatz 1 festgelegten Prozentsatz werden dem Swisslos Sportfonds für die Jahre 2014 bis und mit 2018 jährlich 29% des dem Kanton zufallenden Anteils am Reingewinn der Swisslos Interkantonale Landeslotterie zugewiesen. \*
+<sup>1<sup>bis</sup></sup> In Abweichung zum in Abs. 1 festgelegten Prozentsatz werden dem Swisslos Sportfonds für die Jahre 2019 und 2020 jährlich 30 % des dem Kanton zufallenden Anteils am Reingewinn der Swisslos Interkantonale Landeslotterie zugewiesen. \*
 
 <sup>2</sup> Nicht beanspruchte Mittel dienen als Rückstellung für grössere Vorhaben.
 
@@ -210,6 +210,7 @@ GS 36.0917
 | 22.02.2011 | 01.01.2011 | § 13b | eingefügt | GS 37.398 |
 | 24.06.2014 | 01.01.2014 | § 2 Abs. 1<sup>bis</sup> | eingefügt | GS 2014.065 |
 | 12.05.2015 | 01.06.2015 | § 6 Abs. 1, Bst. a. | geändert | GS 2015.029 |
+| 28.08.2018 | 01.01.2019 | § 2 Abs. 1<sup>bis</sup> | geändert | GS 2018.092 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -220,6 +221,7 @@ GS 36.0917
 | § 1 | 22.02.2011 | 01.01.2011 | totalrevidiert | GS 37.398 |
 | § 2 | 22.02.2011 | 01.01.2011 | totalrevidiert | GS 37.398 |
 | § 2 Abs. 1<sup>bis</sup> | 24.06.2014 | 01.01.2014 | eingefügt | GS 2014.065 |
+| § 2 Abs. 1<sup>bis</sup> | 28.08.2018 | 01.01.2019 | geändert | GS 2018.092 |
 | § 2a | 22.02.2011 | 01.01.2011 | eingefügt | GS 37.398 |
 | § 3 | 22.02.2011 | 01.01.2011 | totalrevidiert | GS 37.398 |
 | § 4 Abs. 1, Bst. b. | 22.02.2011 | 01.01.2011 | geändert | GS 37.398 |
