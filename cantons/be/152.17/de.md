@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.17"
 title: "Verordnung über die Klassifizierung, die Veröffentlichung und die Archivierung von Dokumenten zu Regierungsratsgeschäften"
 lang: "de"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/132581/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/132583/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23615"
 format: "pdf"
 ---
@@ -17,13 +17,16 @@ Verordnung
 über die Klassifizierung, die Veröffentlichung und die Archivierung von
 Dokumenten zu Regierungsratsgeschäften (Klassifizierungsverordnung,
 KRGV)
-vom 13.03.2013 (Stand 01.10.2013)
+vom 13.03.2013 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 Absatz 1 des Gesetzes vom 2. November 1993 über die
-Information der Bevölkerung (Informationsgesetz, IG)1), auf Artikel 50 Buchstabe a des Gesetzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung (Organisationsgesetz, OrG) 2) sowie auf Artikel 38 des
-Datenschutzgesetzes vom 19. Februar 1986 (KDSG)3),
-auf Antrag der Staatskanzlei,
+Information der Bevölkerung (Informationsgesetz; IG) 1), auf Artikel 50 Absatz
+1 Buchstabe a des Gesetzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung (Organisationsgesetz; OrG) 2), auf Artikel 38
+des Datenschutzgesetzes vom 19. Februar 1986 (KDSG)3) sowie auf Artikel 27
+Absatz 1 Buchstabe a des Gesetzes vom 31. März 2009 über die Archivierung
+(ArchG)4),
+auf Antrag der Staatskanzlei, *
 beschliesst:
 
 1 Gegenstand und Zweck
@@ -46,6 +49,8 @@ BSG 107.1
 BSG 152.01
 3)
 BSG 152.04
+4)
+BSG 108.1
 * Änderungstabellen am Schluss des Erlasses
 13-19
 2)
@@ -175,31 +180,64 @@ Stellen mehrere Direktionen gemeinsam Antrag, so ist die federführende Direktio
 Art. 8
 Bearbeitungsvorschriften
 1
-Die Klassifizierung ist durch die Direktionen und die Staatskanzlei auf den Dokumenten zu Regierungsratsgeschäften zu vermerken. Nicht klassifizierte Dokumente müssen nicht gekennzeichnet werden.
+Die Klassifizierung des Regierungsratsgeschäfts und seiner dazugehörigen
+Dokumente erfolgt vor der Traktandierung durch die zuständige Direktion oder
+Staatskanzlei. Nicht klassifizierte Dokumente müssen nicht gekennzeichnet
+werden. *
 2
 
-Als «Geheim» klassifizierte Dokumente zu Regierungsratsgeschäften sind als
-nummerierte Papierexemplare in verschlossenen, persönlich adressierten Umschlägen zuhanden der Mitglieder des Regierungsrates und der Staatsschreiberin oder des Staatsschreibers zuzustellen.
+Als «Geheim» klassifizierte Dokumente und Regierungsratsgeschäfte sind als
+nummerierte Papierexemplare in verschlossenen, persönlich adressierten Umschlägen zuhanden der folgenden Personen zuzustellen: *
+a * der Mitglieder des Regierungsrates,
+b * der Staatsschreiberin oder des Staatsschreibers.
 3
+Als «Vertraulich» klassifizierte Dokumente und Regierungsratsgeschäfte sind
+elektronisch in Informatiksystemen mit entsprechenden Informatiksicherheitsmassnahmen zuhanden der folgenden Personen zuzustellen: *
+a*
+b*
+c*
+d*
+e*
+f*
 
-Als «Vertraulich» klassifizierte Dokumente zu Regierungsratsgeschäften sind
-elektronisch in Informatiksystemen mit entsprechenden Informatiksicherheitsmassnahmen oder auf Papier in verschlossenen, persönlich adressierten Umschlägen zuhanden der Mitglieder des Regierungsrates, der Generalsekretärinnen und Generalsekretäre, der Staatsschreiberin oder des Staatsschreibers,
-der Vizestaatsschreiberinnen und Vizestaatsschreibern und der Leiterin oder
-dem Leiter des Amts für Kommunikation zuzustellen.
-4
+der Mitglieder des Regierungsrates,
+der Generalsekretärinnen und Generalsekretäre,
+der Staatsschreiberin oder des Staatsschreibers,
+der Vizestaatsschreiberinnen und Vizestaatsschreiber,
+der Leiterin oder des Leiters des Amts für Kommunikation und
+aller Mitarbeiterinnen und Mitarbeiter, die zur Vor- und Nachbereitung der
+Regierungsratssitzung durch die Direktionen oder die Staatskanzlei berechtigt sind.
+3a
+Die als «Vertraulich» klassifizierten Dokumente und Regierungsratsgeschäfte
+nach Absatz 3 können unter der Bezeichnung «Vertraulich/Kleiner Verteiler» lediglich zuhanden der folgenden Personen zugestellt werden: *
+a
+b
 
-Die Erstellung, die Bekanntgabe und das Zugänglichmachen von als «Geheim» oder «Vertraulich» klassifizierten Dokumenten zu Regierungsratsgeschäften sind auf ein Minimum zu beschränken. Die berechtigten Empfängerinnen und Empfänger entscheiden über eine Weitergabe zurückhaltend und in
-eigener Verantwortung.
-5
-
-Als «Intern» klassifizierte Dokumente zu Regierungsratsgeschäften dürfen im
-Rahmen der Datenschutzgesetzgebung in dem für die Vor- und Nachbearbeitung der Regierungsratsgeschäfte notwendigen Rahmen bearbeitet, übermittelt
-und aufbewahrt werden. Die zuständigen Stellen nach Artikel 7 legen die Verteilung und die Zugriffsberechtigungen für ihre Verantwortungsbereiche fest.
+der Mitglieder des Regierungsrates,
+der Generalsekretärinnen und Generalsekretäre,
 
 5
 
 152.17
 
+c
+d
+e
+
+der Staatsschreiberin oder des Staatsschreibers,
+der Leiterin oder des Leiters des Amts für Kommunikation,
+der Leiterin oder des Leiters des Fachbereichs Regierungsrats- und
+Grossratsgeschäfte und
+f
+der Leiterin oder des Leiters des zentralen Übersetzungsdienstes.
+4
+Die Erstellung, die Bekanntgabe und das Zugänglichmachen von als «Geheim» oder «Vertraulich» klassifizierten Dokumenten und Regierungsratsgeschäften sind auf ein Minimum zu beschränken. Die berechtigten Empfängerinnen und Empfänger entscheiden über eine Weitergabe zurückhaltend und in
+eigener Verantwortung. *
+5
+
+Als «Intern» klassifizierte Dokumente und Regierungsratsgeschäfte dürfen im
+Rahmen der Datenschutzgesetzgebung in dem für die Vor- und Nachbearbeitung der Regierungsratsgeschäfte notwendigen Rahmen bearbeitet, übermittelt
+und aufbewahrt werden. Die zuständigen Stellen nach Artikel 7 legen die Verteilung und die Zugriffsberechtigungen für ihre Verantwortungsbereiche fest. *
 6
 
 Die Staatskanzlei kann weitere Bearbeitungsvorschriften in verwaltungsinternen Weisungen festlegen.
@@ -227,6 +265,11 @@ Sperrfrist
 1
 Ist der Inhalt von nicht klassifizierten Dokumenten für eine bestimmte Zeit
 nach der Beschlussfassung schutzwürdig, ist eine Sperrfrist für die Bekanntgabe vorzusehen.
+
+152.17
+
+6
+
 Art. 11
 Datenschutz
 1
@@ -243,11 +286,6 @@ Art. 12
 Zuständigkeiten
 1
 Die Staatskanzlei ist für die Bekanntgabe im Internet zuständig.
-
-152.17
-
-6
-
 2
 
 Die Direktionen sind verantwortlich für die Aufbereitung der Dokumente zu
@@ -273,15 +311,6 @@ Die Staatskanzlei speichert die als «Vertraulich» und als «Intern» klassifiz
 Sie erlässt Weisungen über die zum Schutz klassifizierter Informationen notwendigen organisatorischen und technischen Massnahmen. Sie berücksichtigt
 namentlich die Artikel 4 ff. der Datenschutzverordnung vom 22. Oktober 2008
 (DSV)2).
-Art. 15
-Archivierung
-1
-Die Staatskanzlei führt ein Naharchiv der Regierungsratsbeschlüsse in Papierform. Ausgenommen sind die als «Geheim» klassifizierten Beschlüsse.
-2
-
-Die dauerhafte Aufbewahrung der Regierungsratsgeschäfte richtet sich nach
-der Archivierungsgesetzgebung.
-
 1)
 2)
 
@@ -291,6 +320,15 @@ BSG 152.040.1
 7
 
 152.17
+
+Art. 15
+Archivierung
+1
+Die Staatskanzlei führt ein Naharchiv der Regierungsratsbeschlüsse in Papierform. Ausgenommen sind die als «Geheim» klassifizierten Beschlüsse.
+2
+
+Die dauerhafte Aufbewahrung der Regierungsratsgeschäfte richtet sich nach
+der Archivierungsgesetzgebung.
 
 5 Schlussbestimmungen
 Art. 16
@@ -332,18 +370,93 @@ Der Staatsschreiber: Nuspliger
 Änderungstabelle - nach Beschluss
 Beschluss
 13.03.2013
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
 
 Inkrafttreten
 01.10.2013
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
+Ingress
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 8 Abs. 2, a
+Art. 8 Abs. 2, b
+Art. 8 Abs. 3
+Art. 8 Abs. 3, a
+Art. 8 Abs. 3, b
+Art. 8 Abs. 3, c
+Art. 8 Abs. 3, d
+Art. 8 Abs. 3, e
+Art. 8 Abs. 3, f
+Art. 8 Abs. 3a
+Art. 8 Abs. 4
+Art. 8 Abs. 5
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
 
 BAG-Fundstelle
 13-19
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
 
 9
 
@@ -352,15 +465,90 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Ingress
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 8 Abs. 2, a
+Art. 8 Abs. 2, b
+Art. 8 Abs. 3
+Art. 8 Abs. 3, a
+Art. 8 Abs. 3, b
+Art. 8 Abs. 3, c
+Art. 8 Abs. 3, d
+Art. 8 Abs. 3, e
+Art. 8 Abs. 3, f
+Art. 8 Abs. 3a
+Art. 8 Abs. 4
+Art. 8 Abs. 5
 
 Beschluss
 13.03.2013
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
 
 Inkrafttreten
 01.10.2013
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
 
 BAG-Fundstelle
 13-19
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
+18-094
