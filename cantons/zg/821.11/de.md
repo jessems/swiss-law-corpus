@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "821.11"
 title: "Verordnung über das Gesundheitswesen im Kanton Zug"
 lang: "de"
-version: "2017-12-01"
-source: "https://www.lexfind.ch/tolv/102768/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/102770/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19877"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Verordnung
 über das Gesundheitswesen im Kanton Zug
 (Gesundheitsverordnung, GesV)
-Vom 30. Juni 2009 (Stand 1. Dezember 2017)
+Vom 30. Juni 2009 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf das Bundesgesetz über die universitären Medizinalberufe vom
@@ -617,8 +617,8 @@ SR 943.02
 § 30
 Praktikantin / Praktikant
 1
-Personen, die sich für den Beruf ausbilden lassen, dürfen als unselbststän­
-dig tätige Praktikantinnen und Praktikanten beschäftigt werden.
+Personen, die sich für den Beruf ausbilden lassen, dürfen als un­
+selbstständig tätige Praktikantinnen und Praktikanten beschäftigt werden.
 2
 Sie dürfen nur unter ständiger Aufsicht einer Person mit abgeschlossener
 Berufsausbildung nach Massgabe des Ausbildungsstandes tätig sein.
@@ -726,7 +726,7 @@ erheben können.
 § 38
 Auskündung
 1
-Personen, die bewilligungsfreie Tätigkeiten im Sinne von § 8 GesG1) an­
+Personen, die bewilligungsfreie Tätigkeiten im Sinne von § 8 GesG3) an­
 bieten, dürfen sich nur mit der Angabe von Kontaktdaten und dem Be­
 schrieb ihrer Tätigkeit auskünden.
 2
@@ -759,7 +759,7 @@ e)
 f)
 g)
 
-1)
+3)
 
 Leitbild sowie Betriebs­ und Leistungskonzepte;
 Zweckmässige Führungsorganisation (insbesondere Organisationsre­
@@ -898,9 +898,8 @@ Gesuche sind bei der Ethikkommission direkt einzureichen.
 § 49
 Suchtprävention und Suchtberatung
 1
-Suchtprävention und Suchtberatung werden durch das Amt für Gesund­
-heit sichergestellt. Die auf amtliche Anordnung besuchte Suchtberatung ist
-gebührenpflichtig (Ziff. 38 Verwaltungsgebührentarif3)). *
+Suchtprävention und Suchtberatung werden durch das Amt für Gesundheit
+sichergestellt. Die Suchtberatung ist gebührenpflichtig. *
 2
 Das Amt für Gesundheit kann Fachärztinnen oder Fachärzte für
 Psychiatrie und Psychotherapie beiziehen, namentlich für psychiatrisch­
@@ -913,7 +912,7 @@ wachsenenschutzrechts beantragen. *
 4
 Die Suchtberaterinnen und ­berater des Amtes für Gesundheit unterliegen
 bei der Durchführung von Suchtberatungen der Dokumentationspflicht von
-§ 36 GesG4). *
+§ 36 GesG3). *
 § 50
 Nichtraucherschutz
 1
@@ -930,13 +929,11 @@ bestellen sowie deren Zugänge.
 1)
 2)
 3)
-4)
 
 18
 
 SR 810.21
 BGS 821.1
-BGS 641.1
 BGS 821.1
 
 821.11
@@ -1209,13 +1206,14 @@ Funktionstests, Korrektionsbestimmungen oder Kontaktlinsenanpas­
 sungen umfasst.
 b) Dentalhygiene: Prüfungsausweis des Schweizerischen Roten Kreuzes
 bzw. ein vom Schweizerischen Roten Kreuz anerkannter Fachausweis
-mit dreijähriger Ausbildung sowie zweijährige fachlich unselbststän­
-dige praktische Tätigkeit oder Prüfungsausweis der Schweizerischen
-Zahnärztegesellschaft SSO bzw. ein vom Schweizerischen Roten
-Kreuz anerkannter Fachausweis mit zweijähriger Ausbildung sowie
-eine fachlich unselbstständige praktische Tätigkeit zuzüglich eines
-Nachweises von 120 Stunden fachbezogener Fort­ und Weiterbildung;
-Eidgenössisches Diplom oder ein anderer gleichwertiger Ausweis.
+mit dreijähriger Ausbildung sowie zweijährige fachlich un­
+selbstständige praktische Tätigkeit oder Prüfungsausweis der Schwei­
+zerischen Zahnärztegesellschaft SSO bzw. ein vom Schweizerischen
+Roten Kreuz anerkannter Fachausweis mit zweijähriger Ausbildung
+sowie eine fachlich unselbstständige praktische Tätigkeit zuzüglich ei­
+nes Nachweises von 120 Stunden fachbezogener Fort­ und Weiterbil­
+dung; Eidgenössisches Diplom oder ein anderer gleichwertiger Aus­
+weis.
 c) Ergotherapie: Vom Schweizerischen Roten Kreuz anerkannter Ausbil­
 dungsabschluss oder ein als gleichwertig anerkannter Ausweis.
 d) Ernährungsberatung: Die Erfüllung der in Art. 50a der Verordnung
@@ -1297,22 +1295,22 @@ g)
 h)
 
 Verordnung über die Beitragsleistung des Kantons an die Mütter­ und
-Väterberatung vom 16. Mai 20001);
+Väterberatung vom 16. Mai 20004);
 Regierungsratsbeschluss betreffend Festsetzung des Wartegeldes für
-Hebammen vom 5. Juni 20012);
+Hebammen vom 5. Juni 20015);
 Regierungsratsbeschluss über den Strahlenschutz vom 20. Dezember
-19773).
+19776).
 
 § 69
 Inkrafttreten
 1
 Die Verordnung tritt am Tage nach der Publikation im Amtsblatt in
-Kraft4).
+Kraft7).
 
-1)
-2)
-3)
 4)
+5)
+6)
+7)
 
 26
 
@@ -1357,6 +1355,7 @@ Beschluss
 27.06.2017
 21.08.2017
 21.08.2017
+16.01.2018
 
 Inkrafttreten
 11.07.2009
@@ -1391,6 +1390,7 @@ Inkrafttreten
 01.12.2017
 26.08.2017
 26.08.2017
+01.01.2019
 
 Element
 Erlass
@@ -1425,6 +1425,7 @@ Ingress
 § 49 Abs. 2
 § 15 Abs. 2
 § 15 Abs. 3
+§ 49 Abs. 1
 
 Änderung
 Erstfassung
@@ -1459,6 +1460,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 
 GS Fundstelle
 GS 30, 163
@@ -1493,6 +1495,7 @@ GS 2015/044
 GS 2017/028
 GS 2017/032
 GS 2017/032
+GS 2018/052
 
 27
 
@@ -1510,8 +1513,7 @@ Ingress
 § 11a
 § 15 Abs. 2
 § 15 Abs. 3
-§ 19 Abs. 1, b),
-2.
+§ 19 Abs. 1, b), 2.
 § 19 Abs. 1, e)
 § 19 Abs. 1, k)
 § 19 Abs. 1, q)
@@ -1528,6 +1530,7 @@ Ingress
 § 27
 § 42 Abs. 1, b)
 § 42 Abs. 1, c)
+§ 49 Abs. 1
 § 49 Abs. 1
 § 49 Abs. 2
 § 49 Abs. 3
@@ -1548,6 +1551,28 @@ Beschluss
 21.08.2017
 21.08.2017
 08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+06.11.2012
+06.11.2012
+06.11.2012
+06.11.2012
+06.11.2012
+06.11.2012
+06.11.2012
+12.04.2011
+12.04.2011
+01.04.2014
+16.01.2018
+27.06.2017
+27.11.2012
+01.04.2014
+01.04.2014
 
 Inkrafttreten
 11.07.2009
@@ -1561,6 +1586,28 @@ Inkrafttreten
 26.08.2017
 26.08.2017
 12.09.2015
+12.09.2015
+12.09.2015
+12.09.2015
+12.09.2015
+12.09.2015
+12.09.2015
+12.09.2015
+01.04.2013
+01.04.2013
+01.04.2013
+01.04.2013
+01.04.2013
+01.04.2013
+01.04.2013
+01.05.2011
+01.05.2011
+01.01.2015
+01.01.2019
+01.12.2017
+01.01.2013
+01.01.2015
+01.01.2015
 
 Änderung
 Erstfassung
@@ -1574,64 +1621,6 @@ eingefügt
 eingefügt
 eingefügt
 geändert
-
-GS Fundstelle
-GS 30, 163
-GS 2013/010
-GS 31, 111
-GS 31, 111
-GS 31, 111
-GS 2015/044
-GS 2015/044
-GS 2015/044
-GS 2017/032
-GS 2017/032
-GS 2015/044
-
-08.09.2015
-08.09.2015
-08.09.2015
-08.09.2015
-08.09.2015
-08.09.2015
-08.09.2015
-06.11.2012
-06.11.2012
-06.11.2012
-06.11.2012
-06.11.2012
-06.11.2012
-06.11.2012
-12.04.2011
-12.04.2011
-01.04.2014
-27.06.2017
-27.11.2012
-01.04.2014
-01.04.2014
-
-12.09.2015
-12.09.2015
-12.09.2015
-12.09.2015
-12.09.2015
-12.09.2015
-12.09.2015
-01.04.2013
-01.04.2013
-01.04.2013
-01.04.2013
-01.04.2013
-01.04.2013
-01.04.2013
-01.05.2011
-01.05.2011
-01.01.2015
-01.12.2017
-01.01.2013
-01.01.2015
-01.01.2015
-
 geändert
 geändert
 eingefügt
@@ -1653,7 +1642,20 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
+GS Fundstelle
+GS 30, 163
+GS 2013/010
+GS 31, 111
+GS 31, 111
+GS 31, 111
+GS 2015/044
+GS 2015/044
+GS 2015/044
+GS 2017/032
+GS 2017/032
+GS 2015/044
 GS 2015/044
 GS 2015/044
 GS 2015/044
@@ -1671,6 +1673,7 @@ GS 2013/010
 GS 31, 111
 GS 31, 111
 GS 2014/009
+GS 2018/052
 GS 2017/028
 GS 31, 687
 GS 2014/009
