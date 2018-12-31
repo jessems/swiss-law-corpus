@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.11"
 title: "Personalverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/177.11-100.html"
+version: "2019-01-01"
+source: "https://zh.odat.ch/cc/177.11-104.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22910"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -445,35 +445,35 @@ Anwartschaften auf anteilmässige Auszahlung des Dienstaltersgeschenkes gemäss 
 
 | Lohnklasse | Minimum (LS 1) | Maximum (LS 29) |
 |---|---|---|
-| 1 | 46 055 | 66 500 |
-| 2 | 46 657 | 67 383 |
-| 3 | 47 420 | 68 500 |
-| 4 | 48 364 | 69 875 |
-| 5 | 49 505 | 71 542 |
-| 6 | 50 864 | 73 527 |
-| 7 | 52 457 | 75 856 |
-| 8 | 54 313 | 78 557 |
-| 9 | 56 441 | 81 667 |
-| 10 | 58 864 | 85 209 |
-| 11 | 61 614 | 89 221 |
-| 12 | 64 705 | 93 737 |
-| 13 | 68 162 | 97 984 |
-| 14 | 72 009 | 103 601 |
-| 15 | 76 272 | 109 822 |
-| 16 | 80 971 | 115 887 |
-| 17 | 86 134 | 123 423 |
-| 18 | 91 784 | 131 677 |
-| 19 | 97 155 | 140 680 |
-| 20 | 103 867 | 150 479 |
-| 21 | 111 143 | 161 104 |
-| 22 | 118 221 | 172 602 |
-| 23 | 126 721 | 185 014 |
-| 24 | 135 877 | 198 377 |
-| 25 | 145 712 | 212 737 |
-| 26 | 156 260 | 228 136 |
-| 27 | 167 547 | 244 619 |
-| 28 | 179 612 | 256 842 \* |
-| 29 | 192 474 | 269 463 \*\* |
+| 1 | 46 516 | 67 165 |
+| 2 | 47 124 | 68 057 |
+| 3 | 47 894 | 69 185 |
+| 4 | 48 848 | 70 574 |
+| 5 | 50 000 | 72 257 |
+| 6 | 51 373 | 74 262 |
+| 7 | 52 982 | 76 615 |
+| 8 | 54 856 | 79 343 |
+| 9 | 57 005 | 82 484 |
+| 10 | 59 453 | 86 061 |
+| 11 | 62 230 | 90 113 |
+| 12 | 65 352 | 94 674 |
+| 13 | 68 844 | 98 964 |
+| 14 | 72 729 | 104 637 |
+| 15 | 77 035 | 110 920 |
+| 16 | 81 781 | 117 046 |
+| 17 | 86 995 | 124 657 |
+| 18 | 92 702 | 132 994 |
+| 19 | 98 127 | 142 087 |
+| 20 | 104 906 | 151 984 |
+| 21 | 112 254 | 162 715 |
+| 22 | 119 403 | 174 328 |
+| 23 | 127 988 | 186 864 |
+| 24 | 137 236 | 200 361 |
+| 25 | 147 169 | 214 864 |
+| 26 | 157 823 | 230 417 |
+| 27 | 169 222 | 247 065 |
+| 28 | 181 408 | 259 410 \* |
+| 29 | 194 399 | 272 158 \*\* |
 
 \* In Lohnklasse 28 entspricht das Maximum der LS 27.
 
@@ -498,7 +498,7 @@ Anwartschaften auf anteilmässige Auszahlung des Dienstaltersgeschenkes gemäss 
 [^17]: LS 836.1, LS 836.11.
 [^18]: SR 822.14.
 [^19]: Genehmigt am 22. März 1999.
-[^20]: Fassung gemäss RRB vom 1. November 2017 (OS 73, 16; ABl 2017-11-10). In Kraft seit 1. Januar 2018.
+[^20]: Fassung gemäss RRB vom 24. Oktober 2018 (OS 74, 2; ABl 2018-10-26). In Kraft seit 1. Januar 2019.
 [^21]: Fassung gemäss RRB vom 5. Mai 2004 (OS 59, 351). In Kraft seit 1. Januar 2005.
 [^22]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285). In Kraft seit 1. Januar 2009.
 [^23]: Fassung gemäss RRB vom 2. November 2011 (OS 66, 978; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
