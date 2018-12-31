@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "231.110"
 title: "Justizgesetz"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/83126/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/83131/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16825"
 format: "pdf-layout"
 ---
@@ -291,7 +291,7 @@ Der Kantonsrat wählt den Präsidenten und die weiteren Richter des Zwangsmassna
 
 <sup>2</sup> Über alle anderen Zwangsmassnahmen wird einzelrichterlich entschieden.
 
-<sup>3</sup> Vorbehalten bleibt die Zuständigkeit des Jugendanwalts (Art. 26 Abs. 1 JStPO).
+<sup>3</sup> Vorbehalten bleibt die Zuständigkeit des Jugendanwalts (Art. 26 Abs. 1 JSPO).
 
 ###### § 27 b) im Ausländerrecht
 
@@ -321,23 +321,43 @@ Der Kantonsrat wählt den Präsidenten und die weiteren Richter des Zwangsmassna
 
 ## 5. Abschnitt: Bezirksgerichte
 
-###### § 29 Bestand
+###### § 29[^27] Trägerschaft
 
 <sup>1</sup> Jeder Bezirk hat ein Bezirksgericht.
 
-<sup>2</sup> Es besteht aus einem Präsidenten, sechs Richtern und sieben Ersatzrichtern.
+<sup>2</sup> Es besteht aus einem Präsidenten, sechs Richtern und sieben Ersatzrichtern. Mehrere Bezirke können durch Beschluss ihrer Stimmberechtigten ein gemeinsames Bezirksgericht führen.
+
+###### § 29a[^28] Zusammenarbeit – a) Vereinbarung
+
+<sup>1</sup> Führen mehrere Bezirke ein gemeinsames Bezirksgericht, vereinbaren die Bezirksräte den Sitz des Gerichts, die anwendbare Dienst- und Gehaltsordnung, die Aufteilung der Kosten, die Haushaltsführung und die Kündigung sowie weitere Einzelheiten der Zusammenarbeit.
+
+<sup>2</sup> Die Vereinbarung bedarf der Genehmigung des Regierungsrates. Dieser hört vorgängig das Kantonsgericht an.
+
+###### § 29b[^29] b) Gerichtskommission
+
+<sup>1</sup> Die Bezirksräte setzen eine Gerichtskommission ein, welche aus mindestens drei Stimmberechtigten der beteiligten Bezirke zusammengesetzt wird. Die Gerichtskommission konstituiert sich selbst.
+
+<sup>2</sup> Die Kommissionsmitglieder dürfen nicht dem Bezirksgericht, einem Bezirksrat, einer Rechnungsprüfungskommission oder einer Bezirksverwaltung der beteiligten Gemeinwesen, einer Strafverfolgungsbehörde, einer unter der Aufsicht des Bezirksgerichtspräsidenten stehenden Justizbehörde oder dem Kantonsgericht angehören.
+
+<sup>3</sup> Die Gerichtskommission bereitet die Wahl der Richter vor, legt die Einzelheiten des Arbeitsverhältnisses fest und stellt Antrag zu Geschäften des gemeinsamen Bezirksgerichts.
+
+###### § 29c[^30] Bestand
+
+<sup>1</sup> Die Stimmberechtigten des Bezirks können die Anzahl der Richter nach Anhörung des Gerichts bis auf acht erhöhen.
+
+<sup>2</sup> Führen mehrere Bezirke ein gemeinsames Bezirksgericht, können die Stimmberechtigten des Bezirks die Zahl der Richter nach Anhörung des Gerichts bis auf zehn Richter erhöhen.
 
 <sup>3</sup> Das Bezirksgericht wählt Vizepräsidenten und Einzelrichter aus seiner Mitte und stellt Gerichtsschreiber sowie das weitere Personal an.
 
-###### § 30 Besetzung und Beschlussfähigkeit
+###### § 30[^31] Besetzung und Beschlussfähigkeit
 
 <sup>1</sup> Das Bezirksgericht behandelt seine Geschäfte nach Massgabe der gesetzlichen Bestimmungen als Gesamtgericht, in Kammern oder einzelrichterlich.
 
 <sup>2</sup> Das Gesamtgericht bestimmt die erforderlichen Kammern, deren Besetzung und die Vorsitzenden. Die einzelnen Kammern bestehen aus mindestens drei Richtern und sind nur bei Vollbesetzung beschlussfähig.
 
-<sup>3</sup> Der Präsident ist befugt, ein Geschäft dem Gesamtgericht zu unterbreiten. Das Gesamtgericht ist beschlussfähig, wenn sieben Mitglieder mitwirken.
+<sup>3</sup> Der Präsident ist befugt, ein Geschäft dem Gesamtgericht zu unterbreiten. Das Gesamtgericht ist beschlussfähig, wenn fünf Mitglieder mitwirken.
 
-###### § 31[^27] Zuständigkeit – a) in Zivilsachen
+###### § 31[^32] Zuständigkeit – a) in Zivilsachen
 
 <sup>1</sup> Das Bezirksgericht beurteilt alle Zivilsachen, soweit sie nicht einer anderen Behörde zugewiesen sind.
 
@@ -359,15 +379,17 @@ Der Kantonsrat wählt den Präsidenten und die weiteren Richter des Zwangsmassna
 - a) Einsprachen gegen Strafbefehle für Delikte, welche nicht gemäss § 21 in die Zuständigkeit des kantonalen Strafgerichts fallen;
 - b) Anklagen wegen Übertretungen.
 
-###### § 33 c) als Aufsichtsbehörde
+###### § 33[^33] c) als Aufsichtsbehörde
 
-<sup>1</sup> Die Präsidenten der Bezirksgerichte beaufsichtigen und instruieren die Schlichtungsbehörden des Bezirks und der Gemeinden.
+<sup>1</sup> Die Präsidenten der Bezirksgerichte beaufsichtigen und instruieren die Schlichtungsbehörden der Bezirke und der Gemeinden.
 
-<sup>2</sup> Sie beaufsichtigen die Konkurs- und Betreibungsämter.
+<sup>2</sup> Führen mehrere Bezirke oder Gemeinden eine gemeinsame Schlichtungsbehörde, bezeichnet das Kantonsgericht einen der Bezirksgerichtspräsidenten als Aufsichtsbehörde.
+
+<sup>3</sup> Die Präsidenten der Bezirksgerichte beaufsichtigen die Konkurs- und Betreibungsämter.
 
 ## 6. Abschnitt: Gemeinsame Bestimmungen
 
-###### § 34[^28] Gerichtswahlen
+###### § 34[^34] Gerichtswahlen
 
 <sup>1</sup> Als Richter wählbar sind in eidgenössischen Angelegenheiten stimmberechtigte Personen.
 
@@ -412,7 +434,7 @@ Demselben Gericht können nicht gleichzeitig Personen mit Richter- oder Gerichts
 
 Die Gerichte sind befugt, Amtshandlungen auf dem Gebiet des ganzen Kantons vorzunehmen.
 
-###### § 40[^29] Präsidialbefugnisse
+###### § 40[^35] Präsidialbefugnisse
 
 <sup>1</sup> Der Präsident des Gerichts sorgt für die Verfahrens- und Verhandlungsleitung, namentlich den Erlass von Vorladungen, die Einberufung des Gerichts bzw. der Kammern, die Referatszuteilung und die Sitzungspolizei nach Massgabe des Bundesrechts, das auch für die weiteren kantonalen Verfahren gilt.
 
@@ -460,7 +482,7 @@ Die Gerichte sind befugt, Amtshandlungen auf dem Gebiet des ganzen Kantons vorzu
 
 <sup>4</sup> Die Gerichte können Entscheide auf dem Zirkularweg fassen, sofern die mitwirkenden Richter einem Antrag zustimmen und keine Sitzung verlangt wird.
 
-###### § 45[^30] Entscheide
+###### § 45[^36] Entscheide
 
 <sup>1</sup> In der Sache wird ein Urteil erlassen. Andere Entscheide und die Zwischenentscheide von Kollegialbehörden ergehen als Beschluss, solche von Einzelbehörden als Verfügung. Im summarischen Verfahren wird einzelrichterlich auch in der Sache durch Verfügung entschieden. Für die Verwaltungsrechtspflege gilt das Verwaltungsrechtspflegegesetz.
 
@@ -482,9 +504,9 @@ Die Gerichte sind befugt, Amtshandlungen auf dem Gebiet des ganzen Kantons vorzu
 
 <sup>4</sup> In der Berichterstattung sind der Grundsatz der Unschuldsvermutung und die Persönlichkeitsrechte der Parteien, insbesondere der Opfer und Geschädigten, sowie allfälliger Dritter zu wahren. Die vorsitzende Person kann im Einzelfall Sperrfristen anordnen.
 
-###### § 46a[^31] Controlling und Rechnungslegung, Ausgabenbewilligung
+###### § 46a[^37] Controlling und Rechnungslegung, Ausgabenbewilligung
 
-<sup>1</sup> Die kantonalen Gerichte sind dem Gesetz über den kantonalen Finanzhaushalt (FHG) vom 20. November 2013[^32] und den dazugehörenden Vollzugserlassen unterstellt.
+<sup>1</sup> Die kantonalen Gerichte sind dem Gesetz über den kantonalen Finanzhaushalt (FHG) vom 20. November 2013[^38] und den dazugehörenden Vollzugserlassen unterstellt.
 
 <sup>2</sup> Das Kantonsgericht und das Verwaltungsgericht unterbreiten dem Kantonsrat jährlich eine Übersicht über die Entwicklung der Finanzen und Leistungen, einen Voranschlagsentwurf sowie die Rechnung, die in den Aufgaben- und Finanzplan, den Voranschlag und in die Jahresrechnung integriert werden. Sie können dafür die Unterstützung der kantonalen Verwaltung beanspruchen.
 
@@ -521,7 +543,7 @@ Die Oberstaatsanwaltschaft:
 - h) kann gegenüber der kantonalen Staatsanwaltschaft, der Jugendanwaltschaft und den Staatsanwaltschaften der Bezirke generelle Weisungen erlassen;
 - i) erlässt generelle Weisungen gegenüber der gerichtlichen Polizei, insbesondere über die Informationspflicht (Art. 307 Abs. 1, 2. Satz StPO).
 
-###### § 49[^33] b) Verfahrensbefugnisse
+###### § 49[^39] b) Verfahrensbefugnisse
 
 <sup>1</sup> Die Oberstaatsanwaltschaft:
 
@@ -532,14 +554,14 @@ Die Oberstaatsanwaltschaft:
 
 <sup>2</sup> Sie kann für bestimmte Übertretungsstrafsachen generell auf die Genehmigungs- und Einsprachebefugnis verzichten.
 
-###### § 50[^34] c) Bezeichnung von Sachverständigen
+###### § 50[^40] c) Bezeichnung von Sachverständigen
 
 Die Oberstaatsanwaltschaft kann die amtlichen oder dauernd bestellten Sachverständigen bezeichnen, namentlich für:
 
 - a) die Untersuchung und Spurensicherung an lebenden und verstorbenen Personen und die Rekonstruktion von Tatabläufen;
 - b) die Bestimmung der Blutalkoholkonzentration oder des Reinheitsgrades von Stoffen und den Nachweis von Betäubungsmitteln, Giften und Medikamenten.
 
-###### § 51[^35] Mitteilungen an die Öffentlichkeit
+###### § 51[^41] Mitteilungen an die Öffentlichkeit
 
 Die Oberstaatsanwaltschaft erlässt Weisungen über die Mitteilungen an die Öffentlichkeit.
 
@@ -551,7 +573,7 @@ Die Oberstaatsanwaltschaft erlässt Weisungen über die Mitteilungen an die Öff
 
 <sup>3</sup> Sie kann generell oder im Einzelfall Auskünfte oder zusätzliche Berichte über die Tätigkeit der ihr unterstellten Behörden verlangen und Visitationen durchführen.
 
-###### § 53[^36] b) Weitere Aufsichtsbefugnisse
+###### § 53[^42] b) Weitere Aufsichtsbefugnisse
 
 <sup>1</sup> Die Wahlbehörde konsultiert die Oberstaatsanwaltschaft vor der Wahl, Wiederwahl und Entlassung von Staatsanwälten, Jugendanwälten und Assistenzstaatsanwälten.
 
@@ -569,7 +591,7 @@ Die Oberstaatsanwaltschaft erlässt Weisungen über die Mitteilungen an die Öff
 
 ## 2. Unterabschnitt: Kantonale Staatsanwaltschaft
 
-###### § 55[^37] Zusammensetzung und Wahl
+###### § 55[^43] Zusammensetzung und Wahl
 
 <sup>1</sup> Die kantonale Staatsanwaltschaft setzt sich zusammen aus:
 
@@ -587,11 +609,11 @@ Die Oberstaatsanwaltschaft erlässt Weisungen über die Mitteilungen an die Öff
 
 <sup>2</sup> Die Zuständigkeit für das gleiche Verfahren bleibt bestehen, wenn sich nachträglich ergibt, dass eine andere Staatsanwaltschaft im Kanton zuständig wäre.
 
-###### § 57[^38] Leitender Staatsanwalt
+###### § 57[^44] Leitender Staatsanwalt
 
 Der leitende Staatsanwalt kann innerhalb der kantonalen Staatsanwaltschaft jederzeit Verfahren an sich ziehen oder umteilen und konkrete Anweisungen zu einzelnen Verfahren erteilen.
 
-###### § 57a[^39] Assistenzstaatsanwälte
+###### § 57a[^45] Assistenzstaatsanwälte
 
 <sup>1</sup> Die Assistenzstaatsanwälte führen Verfahren wegen Übertretungen und unter der Leitung eines Staatsanwaltes Untersuchungen wegen Vergehen und Verbrechen. Ihnen stehen unter Vorbehalt der Absätze 2 und 3 die Befugnisse eines Staatsanwaltes zu.
 
@@ -613,7 +635,7 @@ Die Einvernahme von beschuldigten Personen, Zeugen und Auskunftspersonen kann Un
 
 ## 3. Unterabschnitt: Jugendanwaltschaft
 
-###### § 59[^40] Zusammensetzung und Wahl
+###### § 59[^46] Zusammensetzung und Wahl
 
 <sup>1</sup> Die Jugendanwaltschaft setzt sich zusammen aus dem leitenden Jugendanwalt und der Stellvertretung.
 
@@ -625,7 +647,7 @@ Die Einvernahme von beschuldigten Personen, Zeugen und Auskunftspersonen kann Un
 
 Die Jugendanwaltschaft ist im Rahmen des Bundesrechts für den ganzen Kanton zuständig. Vorbehalten bleiben Verfahrenshandlungen im Rahmen des Pikettdienstes.
 
-###### § 61[^41] Leitender Jugendanwalt
+###### § 61[^47] Leitender Jugendanwalt
 
 Der leitende Jugendanwalt kann innerhalb der Jugendanwaltschaft jederzeit Verfahren an sich ziehen oder umteilen und konkrete Anweisungen zu einzelnen Verfahren erteilen.
 
@@ -635,13 +657,19 @@ Die Einvernahme von beschuldigten Personen, Zeugen und Auskunftspersonen kann Un
 
 ## 4. Unterabschnitt: Staatsanwaltschaften der Bezirke
 
-###### § 63 Bestand
+###### § 63[^48] Trägerschaft
 
 <sup>1</sup> Jeder Bezirk hat eine Staatsanwaltschaft.
 
-<sup>2</sup> Die Führung einer gemeinsamen Staatsanwaltschaft durch mehrere Bezirke bedarf der Zustimmung der Oberstaatsanwaltschaft.
+<sup>2</sup> Mehrere Bezirke können eine gemeinsame Staatsanwaltschaft führen oder die Aufgaben der Staatsanwaltschaft an einen anderen Bezirk übertragen.
 
-###### § 64[^42] Zusammensetzung und Wahl
+<sup>3</sup> Die von den Bezirksräten getroffene Vereinbarung bedarf der Genehmigung des Regierungsrates. Dieser hört vorgängig die Oberstaatsanwaltschaft an.
+
+###### § 63a[^49] Vereinbarung
+
+Führen mehrere Bezirke eine gemeinsame Staatsanwaltschaft, vereinbaren die Bezirksräte den Sitz der Staatsanwaltschaft, die anwendbare Dienst- und Gehaltsordnung, die Aufteilung der Kosten, die Haushaltsführung und die Kündigung sowie weitere Einzelheiten der Zusammenarbeit.
+
+###### § 64[^50] Zusammensetzung und Wahl
 
 <sup>1</sup> Die Staatsanwaltschaft des Bezirks setzt sich zusammen aus:
 
@@ -663,11 +691,11 @@ Die Einvernahme von beschuldigten Personen, Zeugen und Auskunftspersonen kann Un
 
 <sup>3</sup> Die Staatsanwaltschaft des Bezirks ist befugt, Amtshandlungen auf dem Gebiet des ganzen Kantons vorzunehmen.
 
-###### § 66[^43] Leitender Staatsanwalt
+###### § 66[^51] Leitender Staatsanwalt
 
 Der leitende Staatsanwalt kann innerhalb der Staatsanwaltschaft des Bezirks jederzeit Verfahren an sich ziehen oder umteilen und konkrete Anweisungen zu einzelnen Verfahren erteilen.
 
-###### § 66a[^44] Assistenzstaatsanwälte
+###### § 66a[^52] Assistenzstaatsanwälte
 
 <sup>1</sup> Die Assistenzstaatsanwälte führen Verfahren wegen Übertretungen und unter der Leitung eines Staatsanwaltes Untersuchungen wegen Vergehen und Verbrechen. Ihnen stehen unter Vorbehalt der Absätze 2 und 3 die Befugnisse eines Staatsanwaltes zu.
 
@@ -689,7 +717,7 @@ Die Einvernahme von beschuldigten Personen, Zeugen und Auskunftspersonen kann Un
 
 ## 2. Abschnitt: Gerichtliche Polizei
 
-###### § 68[^45] Ausführungsbestimmungen
+###### § 68[^53] Ausführungsbestimmungen
 
 Der Regierungsrat:
 
@@ -700,13 +728,37 @@ Der Regierungsrat:
 
 ## 3. Kapitel: Schlichtungsbehörden
 
-###### § 69 Bestand und Aufgaben
+###### § 69[^54] Zuständigkeit
 
 <sup>1</sup> Die Vermittlerämter sind als Schlichtungsbehörden für alle Schlichtungsverfahren zuständig, die nicht einer anderen Behörde übertragen sind.
 
 <sup>2</sup> Die Schlichtungsbehörden in Mietsachen sind für die gesetzlich vorgesehenen Mietverfahren zuständig.
 
 <sup>3</sup> Die Schlichtungsstelle für Diskriminierungsstreitigkeiten ist für die vorgesehenen Verfahren nach der Gleichstellungsgesetzgebung zuständig.
+
+###### § 69a[^55] Vermittlerämter – a) Trägerschaft
+
+<sup>1</sup> Jede Gemeinde hat ein Vermittleramt.
+
+<sup>2</sup> Mehrere Gemeinden können durch Beschluss ihrer Stimmberechtigten ein gemeinsames Vermittleramt führen.
+
+###### § 69b[^56] b) Zusammenarbeit
+
+<sup>1</sup> Führen mehrere Gemeinden ein gemeinsames Vermittleramt, vereinbaren die Gemeinderäte den Sitz des Vermittleramtes, die anwendbare Dienst- und Gehaltsordnung, die Aufteilung der Kosten, die Haushaltsführung und die Kündigung sowie weitere Einzelheiten der Zusammenarbeit. Die Vereinbarung bedarf der Genehmigung des Regierungsrates. Dieser hört vorgängig das Kantonsgericht an.
+
+<sup>2</sup> Die Gemeinderäte setzen eine gemeinsame Kommission ein. Für diese gilt § 29b Abs. 1 und 3 sinngemäss.
+
+###### § 69c[^57] c) Bestand
+
+<sup>1</sup> Das Vermittleramt besteht aus einem Vermittler und dessen Stellvertreter.
+
+<sup>2</sup> Führen mehrere Gemeinden ein gemeinsames Vermittleramt, können die Stimmberechtigten der Gemeinden die Zahl der Stellvertreter nach Anhörung des Vermittlers auf zwei erhöhen.
+
+###### § 69d[^58] d) Aufgabenübertragung
+
+<sup>1</sup> Sämtliche Gemeinden eines Bezirkes können durch Beschluss ihrer Stimmberechtigten die Aufgabe ihrer Vermittlerämter an den Bezirk übertragen.
+
+<sup>2</sup> Die Bestimmungen über die Vermittlerämter der Gemeinden gelten für die Vermittlerämter der Bezirke sinngemäss.
 
 # 3. Titel: Justizverwaltung
 
@@ -720,7 +772,7 @@ Der Regierungsrat:
 
 <sup>3</sup> Die zuständige Kommission des Kantonsrates kann zur Untersuchung besonderer Vorkommnisse im Geschäftsgang der Justizbehörden unabhängige Sachverständige einsetzen, die Einblick in alle Akten und Vorgänge haben und Auskunftspersonen befragen können. Die von der Untersuchung betroffenen Personen und Justizbehörden haben das Recht auf Stellungnahme zum Untersuchungsergebnis.
 
-###### § 71[^46] Amtseinweisungen
+###### § 71[^59] Amtseinweisungen
 
 <sup>1</sup> Es werden vor der Aufnahme der Funktion in ihr Amt eingewiesen:
 
@@ -729,7 +781,7 @@ Der Regierungsrat:
 - c) durch den Verwaltungsgerichtspräsidenten: die Mitglieder und Gerichtsschreiber des Verwaltungsgerichtes sowie der Präsident der Schätzungskommission;
 - d) durch den Präsidenten des jeweiligen Gerichts: die Mitglieder und Gerichtsschreiber des kantonalen Straf- und Jugendgerichtes und der Bezirksgerichte;
 - e) durch den Vorsteher des zuständigen Departementes: die Staatsanwälte und Assistenzstaatsanwälte des Kantons und der Bezirke sowie die Jugendanwälte;
-- f) durch den Präsidenten des Bezirksgerichts: die Schlichtungsbehörden des Bezirks und der Gemeinden.
+- f) durch den Präsidenten des Bezirksgerichts: die unter seiner Aufsicht stehenden Schlichtungsbehörden der Bezirke und der Gemeinden.
 
 <sup>2</sup> Über die Amtseinweisung ist Protokoll zu führen.
 
@@ -737,7 +789,7 @@ Der Regierungsrat:
 
 «Ich schwöre bei Gott dem Allmächtigen, meine Aufgabe getreu den gesetzlichen Bestimmungen zu erfüllen.» bzw. «Ich gelobe, meine Aufgabe getreu den gesetzlichen Bestimmungen zu erfüllen.»
 
-###### § 72[^47] Ausserordentliche Besetzung – a) Zuständigkeit
+###### § 72[^60] Ausserordentliche Besetzung – a) Zuständigkeit
 
 <sup>1</sup> Ist eine ordentliche Besetzung nicht möglich, ergänzen oder ersetzen sich das Kantons- und das Verwaltungsgericht gegenseitig. Nötigenfalls ergänzt der Kantonsrat das Kantons- und das Verwaltungsgericht durch ausserordentliche Richter.
 
@@ -747,9 +799,9 @@ Der Regierungsrat:
 
 <sup>4</sup> Bei ausserordentlichen Besetzungen gilt die Unvereinbarkeit nur gegenüber Mitgliedern einer vorinstanzlich befassten Justizbehörde.
 
-<sup>5</sup> Im Ausnahmefall kommt zusätzlich das Gesetz über den Bevölkerungsschutz und den Zivilschutz[^48] zur Anwendung.
+<sup>5</sup> Im Ausnahmefall kommt zusätzlich das Gesetz über den Bevölkerungsschutz und den Zivilschutz[^61] zur Anwendung.
 
-###### § 72a[^49] b) Kostenregelung – aa) bei Überweisung
+###### § 72a[^62] b) Kostenregelung – aa) bei Überweisung
 
 <sup>1</sup> Das Gemeinwesen, dessen Justizbehörde ausserordentlich zuständig ist, trägt die Kosten und erhält den Erlös.
 
@@ -757,7 +809,7 @@ Der Regierungsrat:
 
 <sup>3</sup> Bei ausserordentlich hohem Aufwand oder Erlös kann die Aufsichtsbehörde eine abweichende Regelung treffen.
 
-###### § 72b[^50] bb) bei Ernennung
+###### § 72b[^63] bb) bei Ernennung
 
 <sup>1</sup> Die Aufsichtsbehörde vereinbart mit dem ausserordentlichen Mandatsträger die Vergütung.
 
@@ -818,13 +870,13 @@ Die Endentscheide werden chronologisch in besonderen Spruchbüchern gesammelt.
 
 ## 4. Kapitel: Kosten
 
-###### § 81[^51] Gebühren und Vollstreckungstitel
+###### § 81[^64] Gebühren und Vollstreckungstitel
 
 <sup>1</sup> Der Regierungsrat erlässt die Gebührenordnung für die Verwaltung und die Rechtspflege. Die Gebühren betragen höchstens Fr. 200 000.-- zuzüglich Auslagen. Bei ausserordentlich hohem Aufwand oder Streitwert kann der Höchstbetrag überschritten werden.
 
 <sup>2</sup> Der Regierungsrat erlässt die weiteren Gebührentarife, namentlich einen Entschädigungstarif für Rechtsanwälte. Er regelt insbesondere die Ansätze für die amtliche Verteidigung, den „Anwalt der ersten Stunde“ und die unentgeltliche Rechtsvertretung.
 
-<sup>3</sup> Vollstreckbare Entscheide, die auf Bezahlung von Gebühren und Auslagen gemäss Gebührenordnung gehen, sind einem Gerichtsurteil im Sinne von Art. 80 Abs. 2 des Bundesgesetzes über Schuldbetreibung und Konkurs[^52] gleichgestellt.
+<sup>3</sup> Vollstreckbare Entscheide, die auf Bezahlung von Gebühren und Auslagen gemäss Gebührenordnung gehen, sind einem Gerichtsurteil im Sinne von Art. 80 Abs. 2 des Bundesgesetzes über Schuldbetreibung und Konkurs[^65] gleichgestellt.
 
 ###### § 82 Gebührenpflicht
 
@@ -884,7 +936,7 @@ Aufsichtsbeschwerdeentscheide einer untergeordneten Aufsichtsbehörde können in
 
 ## 1. Kapitel: Allgemeine Bestimmungen
 
-###### § 90[^53] Missbräuchliche Ausstandsbegehren
+###### § 90[^66] Missbräuchliche Ausstandsbegehren
 
 <sup>1</sup> Ausstand und Ausstandsverfahren richten sich nach den Schweizerischen Prozessordnungen; für die Verwaltungsrechtspflege gelten §§ 132 bis 139 dieses Gesetzes.
 
@@ -943,7 +995,7 @@ Die Zustellung durch Veröffentlichung erfolgt im Amtsblatt des Kantons Schwyz.
 
 ## 2. Kapitel: Zivilrechtspflege
 
-###### § 100[^54] Zuständigkeit in Zivil- und Betreibungssachen
+###### § 100[^67] Zuständigkeit in Zivil- und Betreibungssachen
 
 Die Zuständigkeiten in Zivil- und Betreibungssachen einschliesslich Verfahrensart richten sich nach den Einführungserlassen zum eidgenössischen Recht, soweit sie nicht in der Zivilprozessordnung und im vorliegenden Gesetz geregelt sind.
 
@@ -953,7 +1005,7 @@ Die Zuständigkeiten in Zivil- und Betreibungssachen einschliesslich Verfahrensa
 
 <sup>2</sup> Im Übrigen ist der Einzelrichter des Bezirksgerichts staatliche Instanz.
 
-###### § 102[^55] Vollstreckung
+###### § 102[^68] Vollstreckung
 
 <sup>1</sup> Kantonales Vollstreckungsgericht ist der Einzelrichter des Bezirksgerichts im summarischen Verfahren.
 
@@ -969,7 +1021,7 @@ Die Zuständigkeiten in Zivil- und Betreibungssachen einschliesslich Verfahrensa
 
 ## 3. Kapitel: Strafrechtspflege
 
-## 1. Abschnitt: Ausführungsbestimmungen zu den Strafprozessordnungen und zum Strafgesetzbuch[^56]
+## 1. Abschnitt: Ausführungsbestimmungen zu den Strafprozessordnungen und zum Strafgesetzbuch[^69]
 
 ###### § 104 Ausnahme vom Verfolgungszwang
 
@@ -985,9 +1037,9 @@ Unter Anwendung der Bestimmungen der Strafprozessordnung zur nationalen Rechtshi
 
 <sup>2</sup> Die Information muss die Unschuldsvermutung und so weit möglich die Persönlichkeitsrechte der Betroffenen wahren.
 
-###### § 107[^57] Zustellung an andere Behörden
+###### § 107[^70] Zustellung an andere Behörden
 
-<sup>1</sup> Bei Anordnung einer therapeutischen Massnahme (Art. 59 bis 61 StGB), einer Verwahrung (Art. 64 StGB) oder einer Schutzmassnahme (Art. 12 bis 15 des Jugendstrafgesetzes[^58] ist der Entscheid der zuständigen Kindes- und Erwachsenenschutzbehörde unverzüglich schriftlich mitzuteilen.
+<sup>1</sup> Bei Anordnung einer therapeutischen Massnahme (Art. 59 bis 61 StGB), einer Verwahrung (Art. 64 StGB) oder einer Schutzmassnahme (Art. 12 bis 15 des Jugendstrafgesetzes[^71] ist der Entscheid der zuständigen Kindes- und Erwachsenenschutzbehörde unverzüglich schriftlich mitzuteilen.
 
 <sup>2</sup> Ist die Anzeige oder der Rapport von einer Behörde erstattet worden, so wird ihr der Entscheid auf Verlangen zugestellt.
 
@@ -1015,7 +1067,7 @@ Bei schweren Verbrechen oder Vergehen kann das zuständige Departement eine Belo
 
 <sup>2</sup> Mitteilungen an die Strafregisterbehörden besorgen die urteilenden Behörden.
 
-###### § 112[^59] Antragsrecht bei Vernachlässigung von Unterhaltspflichten
+###### § 112[^72] Antragsrecht bei Vernachlässigung von Unterhaltspflichten
 
 Das Antragsrecht bei Vernachlässigung von Unterhaltspflichten gemäss Art. 217 Abs. 2 StGB steht der Kindes- und Erwachsenenschutzbehörde sowie der Fürsorgebehörde zu.
 
@@ -1025,9 +1077,9 @@ Der Regierungsrat erlässt die notwendigen Ausführungsbestimmungen zum Strafreg
 
 ## 2. Abschnitt: Vollstreckung der Strafentscheide
 
-###### § 114[^60] Vollzugsbehörden
+###### § 114[^73] Vollzugsbehörden
 
-<sup>1</sup> Das zuständige Amt vollzieht die Strafen und Massnahmen, die durch kantonale Justizbehörden ausgefällt worden sind sowie die nach dem Bundesgesetz über internationale Rechtshilfe in Strafsachen[^61] vollstreckbar erklärten ausländischen Strafentscheide.
+<sup>1</sup> Das zuständige Amt vollzieht die Strafen und Massnahmen, die durch kantonale Justizbehörden ausgefällt worden sind sowie die nach dem Bundesgesetz über internationale Rechtshilfe in Strafsachen[^74] vollstreckbar erklärten ausländischen Strafentscheide.
 
 <sup>2</sup> Für den Vollzug in der Form von gemeinnütziger Arbeit kann der Regierungsrat eine besondere Verwaltungsstelle oder Institution bestimmen.
 
@@ -1051,7 +1103,7 @@ Der Regierungsrat erlässt die notwendigen Ausführungsbestimmungen zum Strafreg
 
 Der Regierungsrat bezeichnet die für die Durchführung der Bewährungshilfe zuständige Verwaltungsstelle oder Institution. Er kann dieser weitere Aufgaben übertragen.
 
-###### § 116a[^62] Beizug der Oberstaatsanwaltschaft
+###### § 116a[^75] Beizug der Oberstaatsanwaltschaft
 
 <sup>1</sup> Die zuständige Behörde hört die Oberstaatsanwaltschaft vor der Gewährung einer wesentlichen Vollzugsöffnung an, sofern die verurteilte Person eine Straftat gemäss Art. 64 StGB begangen hat und gegen sie eine stationäre Massnahme oder eine unbedingte Freiheitsstrafe ausgesprochen wurde.
 
@@ -1059,7 +1111,7 @@ Der Regierungsrat bezeichnet die für die Durchführung der Bewährungshilfe zus
 
 <sup>3</sup> Der Regierungsrat bestimmt die wesentlichen Vollzugsöffnungen und regelt das Verfahren.
 
-###### § 117[^63] Nachträgliche Verfahren – a) Nachträgliche Entscheide der Vollzugsbehörde
+###### § 117[^76] Nachträgliche Verfahren – a) Nachträgliche Entscheide der Vollzugsbehörde
 
 <sup>1</sup> Die Vollzugsbehörde ist zuständig für Entscheide, die im Strafgesetzbuch vorgesehen und nicht dem Gericht vorbehalten sind.
 
@@ -1078,7 +1130,7 @@ Der Regierungsrat bezeichnet die für die Durchführung der Bewährungshilfe zus
 - k) zur Bestimmung der Vollzugsform (Art. 77 bis 80 StGB);
 - l) zur bedingten Entlassung aus dem Strafvollzug (Art. 86 StGB).
 
-###### § 118[^64] b) Nachträgliche Entscheide des Gerichts
+###### § 118[^77] b) Nachträgliche Entscheide des Gerichts
 
 <sup>1</sup> Gestützt auf Art. 363 Abs. 1 in fine StPO ist der Präsident des Gerichts, welches das erstinstanzliche Urteil gefällt hat, zuständig zur:
 
@@ -1089,11 +1141,11 @@ Der Regierungsrat bezeichnet die für die Durchführung der Bewährungshilfe zus
 - e) Verwendung von Vermögenswerten zugunsten des Geschädigten ausserhalb des Strafurteils (Art. 73 StGB);
 - f) Verlängerung der Probezeit, Verlängerung oder Neuanordnung von Weisungen (Art. 87 Abs. 3 StGB).
 
-<sup>2</sup> Das Bezirksgericht entscheidet einzelrichterlich über Anträge von Verwaltungsbehörden auf Anordnung von Ersatzfreiheitsstrafen für Bussen und Geldstrafen (Art. 36 Abs. 2 und 106 Abs. 5 StGB). Die örtliche Zuständigkeit richtet sich sinngemäss nach Art. 22 Abs. 1 des Bundesgesetzes über das Verwaltungsstrafrecht.[^65]
+<sup>2</sup> Das Bezirksgericht entscheidet einzelrichterlich über Anträge von Verwaltungsbehörden auf Anordnung von Ersatzfreiheitsstrafen für Bussen und Geldstrafen (Art. 36 Abs. 2 und 106 Abs. 5 StGB). Die örtliche Zuständigkeit richtet sich sinngemäss nach Art. 22 Abs. 1 des Bundesgesetzes über das Verwaltungsstrafrecht.[^78]
 
 <sup>3</sup> Das Strafgericht entscheidet einzelrichterlich über Anträge auf Anordnung von Ersatzfreiheitsstrafen für Bussen wegen Übertretungen des Steuerrechts.
 
-###### § 119[^66] c) Nachträgliche Entscheide der Jugendstrafbehörde
+###### § 119[^79] c) Nachträgliche Entscheide der Jugendstrafbehörde
 
 <sup>1</sup> Die Jugendanwälte sind zuständig für die nachträglichen richterlichen Entscheide.
 
@@ -1107,13 +1159,13 @@ Der Regierungsrat bezeichnet die für die Durchführung der Bewährungshilfe zus
 
 <sup>3</sup> Das Jugendgericht führt in den Fällen von Abs. 2 Bst. a bis d eine Hauptverhandlung durch.
 
-###### § 119a[^67] d) Einleitung
+###### § 119a[^80] d) Einleitung
 
 <sup>1</sup> Das Verfahren wird von der Vollzugsbehörde von Amtes wegen oder auf Antrag der Oberstaatsanwaltschaft, soweit die kantonale Staatsanwaltschaft für die Strafverfolgung zuständig war, der Staatsanwaltschaft des Bezirks oder der Jugendanwaltschaft eingeleitet.
 
 <sup>2</sup> Ist ein Entscheid nach Bundesrecht einer richterlichen Behörde vorbehalten, hat die Vollzugsbehörde ihren Antrag oder Bericht der Oberstaatsanwaltschaft, der Staatsanwaltschaft des Bezirks oder der Jugendanwaltschaft einzureichen. Diese leitet den Antrag oder Bericht mit ihrem eigenen Antrag an das Gericht weiter.
 
-###### § 119b[^68] e) Parteirechte der Strafverfolgungsbehörden
+###### § 119b[^81] e) Parteirechte der Strafverfolgungsbehörden
 
 In Verfahren betreffend nachträgliche selbständige Entscheide des Gerichts üben die Rechte einer Partei aus und vertreten die Sache vor dem Gericht:
 
@@ -1121,7 +1173,7 @@ In Verfahren betreffend nachträgliche selbständige Entscheide des Gerichts üb
 - b) die Staatsanwaltschaft des Bezirks;
 - c) die Jugendanwaltschaft in den Fällen von Art. 3 Abs. 2 JStG.
 
-###### § 119c[^69] Vollzugsrechtliche Sicherheitshaft – a) Anordnung
+###### § 119c[^82] Vollzugsrechtliche Sicherheitshaft – a) Anordnung
 
 Die Vollzugsbehörde oder die Staatsanwaltschaft können eine Person vor oder nach der Einleitung eines Verfahrens auf Erlass eines nachträglichen richterlichen Entscheides gemäss Art. 363 ff. StPO in Sicherheitshaft setzen, wenn eine hinreichende Wahrscheinlichkeit besteht, dass es zur Rückversetzung in den Straf- oder Massnahmenvollzug oder zur Anordnung des Vollzugs einer freiheitsentziehenden Massnahme oder der Freiheitsstrafe kommt und wenn:
 
@@ -1129,7 +1181,7 @@ Die Vollzugsbehörde oder die Staatsanwaltschaft können eine Person vor oder na
 - b) die Erfüllung des Massnahmenzwecks nicht anders gewährleistet werden kann oder
 - c) Fluchtgefahr vorliegt.
 
-###### § 119d[^70] b) Entscheid des Gerichts
+###### § 119d[^83] b) Entscheid des Gerichts
 
 <sup>1</sup> Soll eine Person in Sicherheitshaft bleiben, beantragt die Staatsanwaltschaft unverzüglich, spätestens aber innert 48 Stunden nach der Festnahme, die Anordnung von Sicherheitshaft oder einer Ersatzmassnahme gemäss Art. 237 ff. StPO beim
 
@@ -1140,13 +1192,13 @@ Die Vollzugsbehörde oder die Staatsanwaltschaft können eine Person vor oder na
 
 <sup>3</sup> Für das Verfahren sind Art. 222 und 229 ff. StPO sinngemäss anwendbar.
 
-###### § 119e[^71] c) Vollzug
+###### § 119e[^84] c) Vollzug
 
 <sup>1</sup> Die vollzugsrechtliche Sicherheitshaft wird nach den Regeln des Vollzugs von Freiheitsstrafen durchgeführt.
 
 <sup>2</sup> Wird dadurch der Zweck der Sicherheitshaft vereitelt, ist die Sicherheitshaft nach den Regeln des Vollzugs der Untersuchungshaft durchzuführen.
 
-###### § 120[^72] Rechtsmittel
+###### § 120[^85] Rechtsmittel
 
 <sup>1</sup> Verfügungen der Vollzugsbehörden können innert 20 Tagen seit Zustellung beim Verwaltungsgericht angefochten werden.
 
@@ -1159,7 +1211,7 @@ Die Vollzugsbehörde oder die Staatsanwaltschaft können eine Person vor oder na
 
 <sup>4</sup> Im Jugendstrafvollzug richten sich die Rechtsmittel nach Bundesrecht.
 
-###### § 121[^73] Vollzugskosten
+###### § 121[^86] Vollzugskosten
 
 <sup>1</sup> Die Kosten des Straf- und Massnahmenvollzugs trägt der Staat. Die Kosten für den Vollzug der Landesverweisung trägt das Gemeinwesen, dessen Behörde die Strafsache erstinstanzlich beurteilt hat.
 
@@ -1167,7 +1219,7 @@ Die Vollzugsbehörde oder die Staatsanwaltschaft können eine Person vor oder na
 
 <sup>3</sup> Persönliche Auslagen, die mit dem eigentlichen Straf- und Massnahmenvollzug in keinem unmittelbaren Zusammenhang stehen, trägt die eingewiesene Person selbst.
 
-###### § 122[^74] Rechte und Pflichten der inhaftierten Personen
+###### § 122[^87] Rechte und Pflichten der inhaftierten Personen
 
 <sup>1</sup> Der Regierungsrat erlässt die notwendigen Ausführungsbestimmungen über den Straf- und Massnahmenvollzug sowie den Vollzug der Untersuchungs- und Sicherheitshaft.
 
@@ -1182,7 +1234,7 @@ Die Vollzugsbehörde oder die Staatsanwaltschaft können eine Person vor oder na
 
 <sup>4</sup> Bei der Beurteilung von Disziplinarvergehen werden die Bestimmungen des Allgemeinen Teils des Strafgesetzbuches sinngemäss angewendet.
 
-###### § 122a[^75] Medizinische Zwangsmassnahmen – a) Anordnung
+###### § 122a[^88] Medizinische Zwangsmassnahmen – a) Anordnung
 
 <sup>1</sup> Lehnt die inhaftierte Person eine medizinische Massnahme ab, sieht die einweisende Behörde von der Anordnung einer solchen ab, sofern die inhaftierte Person ihren Entschluss im Zustand der Urteilsfähigkeit und selbstbestimmt getroffen hat.
 
@@ -1196,18 +1248,18 @@ Die Vollzugsbehörde oder die Staatsanwaltschaft können eine Person vor oder na
 
 <sup>4</sup> Die medizinische Zwangsmassnahme ist unter fachärztlicher Leitung durchzuführen. Ist sie für längere Zeit angeordnet, muss die einweisende Behörde die Massnahme regelmässig überprüfen und neu anordnen.
 
-###### § 122b[^76] b) Abklärungspflicht
+###### § 122b[^89] b) Abklärungspflicht
 
 <sup>1</sup> Hat die Vollzugseinrichtung Kenntnis, dass eine inhaftierte Person auf medizinische Massnahmen verzichten will, stellt sie umgehend sicher, dass:
 
 - a) die inhaftierte Person von einem Arzt über die gesundheitlichen Risiken eines Verzichts und über alternative Behandlungsmethoden aufgeklärt wird und
 - b) sich ein Arzt versichert, dass die inhaftierte Person ihren Entschluss in urteilsfähigem Zustand gefasst hat.
 
-<sup>2</sup> Droht der inhaftierten Person ohne die vorgesehene Behandlung ein ernsthafter gesundheitlicher Schaden, bespricht der Arzt mit ihr die Möglichkeit und den Inhalt einer Patientenverfügung nach Art. 370 Zivilgesetzbuch (ZGB)[^77] zur Frage, ob die inhaftierte Person bei Verlust der Urteilsfähigkeit medizinisch behandelt werden soll. Falls die inhaftierte Person eine Patientenverfügung erstellt, bestätigt der Arzt, dass die inhaftierte Person diese selbst gelesen, verstanden und sich dabei in urteilsfähigem Zustand befunden hat.
+<sup>2</sup> Droht der inhaftierten Person ohne die vorgesehene Behandlung ein ernsthafter gesundheitlicher Schaden, bespricht der Arzt mit ihr die Möglichkeit und den Inhalt einer Patientenverfügung nach Art. 370 Zivilgesetzbuch (ZGB)[^90] zur Frage, ob die inhaftierte Person bei Verlust der Urteilsfähigkeit medizinisch behandelt werden soll. Falls die inhaftierte Person eine Patientenverfügung erstellt, bestätigt der Arzt, dass die inhaftierte Person diese selbst gelesen, verstanden und sich dabei in urteilsfähigem Zustand befunden hat.
 
 <sup>3</sup> Die Vollzugseinrichtung stellt dem Arzt nötigenfalls einen Übersetzer zur Verfügung, welcher bestätigt, dass er der inhaftierten Person den Inhalt der Patientenverfügung übersetzt und diese ihm bestätigt habe, dass sie ihren Willen wiedergibt.
 
-###### § 122c[^78] Hungerstreik – a) Zwangsernährung
+###### § 122c[^91] Hungerstreik – a) Zwangsernährung
 
 <sup>1</sup> Verweigert eine inhaftierte Person die Nahrungsaufnahme oder teilt sie mit, in den Hungerstreik treten zu wollen, ordnet die einweisende Behörde keine Zwangsernährung an, sofern die inhaftierte Person ihren Entschluss im Zustand der Urteilsfähigkeit und selbstbestimmt getroffen hat.
 
@@ -1215,7 +1267,7 @@ Die Vollzugsbehörde oder die Staatsanwaltschaft können eine Person vor oder na
 
 <sup>3</sup> Bei Verlust des Bewusstseins ordnet die einweisende Behörde eine künstliche Ernährung an, sofern die inhaftierte Person nicht in einer Patientenverfügung gemäss § 122d Abs. 2 festgelegt hat, dass sie bei Verlust der Urteilsfähigkeit eine solche ablehnt. Bei Dringlichkeit gilt § 122a Abs. 3.
 
-###### § 122d[^79] b) Abklärungspflicht
+###### § 122d[^92] b) Abklärungspflicht
 
 <sup>1</sup> Hat die Vollzugseinrichtung Kenntnis, dass eine inhaftierte Person auf die Nahrungsaufnahme verzichten will, stellt sie umgehend sicher, dass:
 
@@ -1249,7 +1301,7 @@ Das Recht der Begnadigung wird ausgeübt:
 
 <sup>2</sup> Das zuständige Departement kann die Vollstreckung aufschieben, wenn das Begnadigungsgesuch nicht aussichtslos erscheint.
 
-###### § 126[^80] c) Entscheid
+###### § 126[^93] c) Entscheid
 
 <sup>1</sup> Die zuständige Kommission des Kantonsrates prüft bei Verbrechen und Vergehen gegen den Staat und die Landesverteidigung und bei Straftaten, die mit einem solchen Verbrechen oder Vergehen in Zusammenhang stehen, das Gesuch und stellt dem Kantonsrat begründeten Antrag, ob und in welchem Umfang dem Gesuch entsprochen werden soll.
 
@@ -1299,15 +1351,15 @@ Das Recht der Begnadigung wird ausgeübt:
 
 ## 2. Abschnitt: Ausstand
 
-###### § 132[^81] Ausstandspflicht
+###### § 132[^94] Ausstandspflicht
 
 <sup>1</sup> Richter, Gerichtsschreiber sowie das Kanzleipersonal sind von der Ausübung ihres Amtes ausgeschlossen, wenn ein Ausstandsgrund gemäss den Bestimmungen der Schweizerischen Zivilprozessordnung vorliegt.
 
 <sup>2</sup> Die betroffene Person legt einen möglichen Ausstandsgrund rechtzeitig offen und tritt von sich aus in den Ausstand, wenn sie den Grund als gegeben erachtet.
 
-###### § 133[^82]
+###### § 133[^95]
 
-###### § 134[^83]
+###### § 134[^96]
 
 ###### § 135 Begehren Dritter
 
@@ -1323,7 +1375,7 @@ Wer durch ungerechtfertigte Verzögerung des Begehrens zusätzliche Umtriebe ver
 
 <sup>2</sup> Derjenigen Person, die den Ausstand selber verlangt, darf er auf die gewissenhafte Erklärung hin, dass ein Ausstandsgrund vorliege, nicht verweigert werden. Der Ausstand kann ihr auch aus anderen zureichenden Gründen bewilligt werden.
 
-###### § 138[^84] Entscheid
+###### § 138[^97] Entscheid
 
 <sup>1</sup> Über ein streitiges Ausstandsbegehren eines Mitgliedes entscheiden die Justizbehörden, die Verwaltungsbehörden oder -kommissionen in Abstand des betreffenden Mitgliedes.
 
@@ -1331,7 +1383,7 @@ Wer durch ungerechtfertigte Verzögerung des Begehrens zusätzliche Umtriebe ver
 
 <sup>3</sup> Über Ausstandsbegehren gegen Gerichtsschreiber oder Kanzleipersonal entscheidet das Gericht; über Ausstandsbegehren gegen Schreiber und Sekretäre von Behörden und Kommissionen entscheiden diese.
 
-###### § 139[^85] Nichtbeachten des Ausstandes
+###### § 139[^98] Nichtbeachten des Ausstandes
 
 <sup>1</sup> Amtshandlungen, an denen eine zum Ausstand verpflichtete Person mitgewirkt hat, sind aufzuheben und zu wiederholen, sofern dies eine Partei innert zehn Tagen verlangt, nachdem sie vom Ausstandsgrund Kenntnis erhalten hat.
 
@@ -1414,7 +1466,7 @@ Bei wichtigen Gründen kann ein Vorführbefehl mit der Verpflichtung zum soforti
 
 <sup>2</sup> Vorladungen für Personen, die ausserhalb des Kantons wohnen, werden durch Vermittlung der zuständigen Behörde ihres Aufenthaltsortes zugestellt. In der Schweiz kann die Zustellung auch durch die Post erfolgen.
 
-###### § 150[^86] Gescheiterte Zustellung
+###### § 150[^99] Gescheiterte Zustellung
 
 <sup>1</sup> Die Zustellung gilt nach dem ersten erfolglosen Zustellungsversuch als erfolgt,
 
@@ -1455,7 +1507,7 @@ Die Bestimmungen über die Vorladung gelten sinngemäss für andere gerichtliche
 
 Richterliche Fristen sollen der Bedeutung des Streitfalles entsprechend angesetzt werden und in der Regel nicht weniger als zehn und nicht mehr als 30 Tage dauern.
 
-###### § 157[^87] Stillstand der Fristen
+###### § 157[^100] Stillstand der Fristen
 
 <sup>1</sup> Keine Verhandlungen finden statt, und gesetzliche und richterlich bestimmte Fristen stehen still:
 
@@ -1501,7 +1553,7 @@ Eine Handlung ist rechtzeitig erfolgt, wenn sie vor Ablauf der Frist vorgenommen
 
 <sup>2</sup> Ferner kann die säumige Partei, falls sie nicht andere prozessuale Nachteile treffen, mit Ordnungsbusse bestraft werden, wenn sie sich innert Frist nicht genügend zu entschuldigen vermag.
 
-###### § 163[^88] Wiederherstellung
+###### § 163[^101] Wiederherstellung
 
 <sup>1</sup> Die Behörde kann auf Antrag der säumigen Partei eine Frist wiederherstellen, eine Verhandlung neu ansetzen und einen Endentscheid aufheben, wenn sie glaubhaft macht, dass sie kein oder nur ein leichtes Verschulden an der Versäumnis trifft.
 
@@ -1553,7 +1605,7 @@ Die Parteien haben nach den Bestimmungen über die Kostenauflage zu bezahlen:
 
 ###### § 169 Verjährung
 
-Die Gerichtskosten und Ordnungsbussen verjähren in zehn Jahren; die Vorschriften des Obligationenrechts[^89] sind sinngemäss anwendbar.
+Die Gerichtskosten und Ordnungsbussen verjähren in zehn Jahren; die Vorschriften des Obligationenrechts[^102] sind sinngemäss anwendbar.
 
 # 5. Titel: Schlussbestimmungen
 
@@ -1569,13 +1621,13 @@ Die Aufhebung und Änderung bisherigen Rechts wird im Anhang geregelt.
 
 ###### § 172 Übergangsbestimmung und Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt zusammen mit den Schweizerischen Prozessordnungen in Kraft.[^90]
+<sup>1</sup> Dieses Gesetz tritt zusammen mit den Schweizerischen Prozessordnungen in Kraft.[^103]
 
 <sup>2</sup> Der Regierungsrat kann einzelne Bestimmungen vor diesem Zeitpunkt in Kraft setzen.
 
 <sup>3</sup> Es gelten die Übergangsbestimmungen der Schweizerischen Prozessordnungen.
 
-###### § 173[^91] Referendum und Publikation
+###### § 173[^104] Referendum und Publikation
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
@@ -1587,22 +1639,22 @@ Die Aufhebung und Änderung bisherigen Rechts wird im Anhang geregelt.
 
 Folgende Erlasse werden aufgehoben:
 
-- a) Gerichtsordnung vom 10. Mai 1974[^92]
-- b) Zivilprozessordnung vom 25. Oktober 1974[^93]
-- c) Kantonsratsbeschluss über den Beitritt zum interkantonalen Konkordat betreffend die Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten (cautio judicatum solvi) vom 2. Dezember 1903[^94]
-- d) Kantonsratsbeschluss über den Beitritt des Kantons Schwyz zum Konkordat über die Schiedsgerichtsbarkeit vom 20. Februar 1970[^95]
-- e) Verordnung über den Vollzug des Konkordates über die Schiedsgerichtsbarkeit vom 6. April 1970[^96]
-- f) Kantonsratsbeschluss über den Beitritt des Kantons Schwyz zum Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen vom 11. September 1975[^97]
-- g) Verordnung über den Strafprozess im Kanton Schwyz (Strafprozessordnung) vom 28. August 1974[^98]
-- h) Kantonsratsbeschluss über den Beitritt zum Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen und die Anpassung der Gerichtsordnung vom 23. März 1994[^99]
-- i) Kantonsratsbeschluss über den Beitritt des Kantons Schwyz zum Konkordat über die Vollstreckung von Zivilurteilen vom 26. Oktober 1977[^100]
-- j) Kantonsratsbeschluss über den Beitritt zum Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlichrechtlicher Ansprüche vom 18. Mai 1972[^101]
+- a) Gerichtsordnung vom 10. Mai 1974[^105]
+- b) Zivilprozessordnung vom 25. Oktober 1974[^106]
+- c) Kantonsratsbeschluss über den Beitritt zum interkantonalen Konkordat betreffend die Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten (cautio judicatum solvi) vom 2. Dezember 1903[^107]
+- d) Kantonsratsbeschluss über den Beitritt des Kantons Schwyz zum Konkordat über die Schiedsgerichtsbarkeit vom 20. Februar 1970[^108]
+- e) Verordnung über den Vollzug des Konkordates über die Schiedsgerichtsbarkeit vom 6. April 1970[^109]
+- f) Kantonsratsbeschluss über den Beitritt des Kantons Schwyz zum Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen vom 11. September 1975[^110]
+- g) Verordnung über den Strafprozess im Kanton Schwyz (Strafprozessordnung) vom 28. August 1974[^111]
+- h) Kantonsratsbeschluss über den Beitritt zum Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen und die Anpassung der Gerichtsordnung vom 23. März 1994[^112]
+- i) Kantonsratsbeschluss über den Beitritt des Kantons Schwyz zum Konkordat über die Vollstreckung von Zivilurteilen vom 26. Oktober 1977[^113]
+- j) Kantonsratsbeschluss über den Beitritt zum Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlichrechtlicher Ansprüche vom 18. Mai 1972[^114]
 
 # II. Änderung von Erlassen
 
 Folgende Erlasse werden geändert:
 
-# 1. Kantonales Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz (Migrationsgesetz) vom 21. Mai 2008[^102]
+# 1. Kantonales Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz (Migrationsgesetz) vom 21. Mai 2008[^115]
 
 § 7 Abs. 1
 
@@ -1618,7 +1670,7 @@ Folgende Erlasse werden geändert:
 
 <sup>4</sup> Gegen den Entscheid des Zwangsmassnahmengerichts kann gemäss der Verordnung über die Verwaltungsrechtspflege innert 20 Tagen beim Verwaltungsgericht Beschwerde erhoben werden.
 
-# 2. Gesetz über die Haftung des Gemeinwesens und die Verantwortlichkeit seiner Funktionäre vom 20. Februar 1970[^103]
+# 2. Gesetz über die Haftung des Gemeinwesens und die Verantwortlichkeit seiner Funktionäre vom 20. Februar 1970[^116]
 
 § 17
 
@@ -1626,7 +1678,7 @@ Folgende Erlasse werden geändert:
 
 <sup>2</sup> Vorbehalten bleibt § 104 der Justizverordnung.
 
-# 3. Verordnung über die Gleichstellung von Frau und Mann vom 8. Mai 1996[^104]
+# 3. Verordnung über die Gleichstellung von Frau und Mann vom 8. Mai 1996[^117]
 
 § 4 Abs. 1
 
@@ -1638,7 +1690,7 @@ Folgende Erlasse werden geändert:
 
 § 8 Streitigkeiten über Diskriminierungen im Erwerbsleben werden im vereinfachten Verfahren nach der Schweizerischen Zivilprozessordnung beurteilt.
 
-# 4. Geschäftsordnung für den Kantonsrat des Kantons Schwyz vom 28. April 1977[^105]
+# 4. Geschäftsordnung für den Kantonsrat des Kantons Schwyz vom 28. April 1977[^118]
 
 § 39 Die Mitglieder des Kantonsrates, des Regierungsrates und des Kantons- und des Verwaltungsgerichts können wegen mündlicher oder schriftlicher Äusserungen in den Verhandlungen des Kantonsrates und seiner Kommissionen rechtlich nicht zur Verantwortung gezogen werden. Der Kantonsrat kann die Immunität aufheben, wenn sie missbraucht wird.
 
@@ -1654,13 +1706,13 @@ Rechts- und Justizkommission
 
 - – Vorberatung oder Entscheid von Begnadigungsgesuchen nach Massgabe der Justizverordnung
 
-# 5. Verordnung über die Pensionskasse des Kantons Schwyz vom 19. Mai 2004[^106]
+# 5. Verordnung über die Pensionskasse des Kantons Schwyz vom 19. Mai 2004[^119]
 
 § 3 Abs. 1 Bst. f ([^1] Die Mitgliedschaft bei der Pensionskasse ist obligatorisch für:)
 
 - f) den Oberstaatsanwalt und dessen Stellvertretung.
 
-# 6. Steuergesetz vom 9. Februar 2000[^107]
+# 6. Steuergesetz vom 9. Februar 2000[^120]
 
 | § 222 | gg) Verweisung auf die Schweizerische Strafprozessordnung und das Beschwerdeverfahren |
 |---|---|
@@ -1671,7 +1723,7 @@ Soweit dieses Gesetz oder dessen Ausführungsbestimmungen nichts anderes vorschr
 
 <sup>1</sup> Das Verfahren richtet sich nach der Justizverordnung und der Schweizerischen Strafprozessordnung.
 
-# 7. Einführungsgesetz zum schweizerischen Zivilgesetzbuch vom 14. September 1978[^108]
+# 7. Einführungsgesetz zum schweizerischen Zivilgesetzbuch vom 14. September 1978[^121]
 
 | § 1 | I. Richterliche Behörden |
 |---|---|
@@ -1719,7 +1771,7 @@ Zuständigkeit und Verfahren für gerichtliche Entscheidungen beurteilen sich na
 
 § 14 Urkunds- und Beglaubigungspersonen treten in den Ausstand, wenn ein Ausschlussgrund gemäss den Bestimmungen der Schweizerischen Zivilprozessordnung vorliegt.
 
-# 8. Verordnung über die Beurkundung und die Beglaubigung vom 24. Mai 2000[^109]
+# 8. Verordnung über die Beurkundung und die Beglaubigung vom 24. Mai 2000[^122]
 
 § 2 Abs. 1 Bst. c ([^1] Begehren um Vornahme einer Beurkundung haben die zuständigen Amtsnotare innert angemessener Frist zu entsprechen, ausser)
 
@@ -1727,13 +1779,13 @@ Zuständigkeit und Verfahren für gerichtliche Entscheidungen beurteilen sich na
 
 § 12 Abs. 5[^5] Für den Beizug von Zeugen und Sachverständigen sind die entsprechenden Vorschriften der Schweizerischen Zivilprozessordnung, und bezüglich deren Ausstand § 14 des Einführungsgesetzes zum Zivilgesetzbuch sinngemäss anzuwenden. Vorbehalten bleiben die Vorschriften des Bundesrechts.
 
-# 9. Verordnung über die Bereinigung der dinglichen Rechte, die Anlage und Führung des eidgenössischen Grundbuches vom 26. Februar 1958[^110]
+# 9. Verordnung über die Bereinigung der dinglichen Rechte, die Anlage und Führung des eidgenössischen Grundbuches vom 26. Februar 1958[^123]
 
 § 23 Die Klage ist bei dem nach der Schweizerischen Zivilprozessordnung zuständigen Gericht anhängig zu machen.
 
 Abs. 2 wird aufgehoben.
 
-# 10. Verordnung über die amtliche Vermessung im Kanton Schwyz vom 6. März 1996[^111]
+# 10. Verordnung über die amtliche Vermessung im Kanton Schwyz vom 6. März 1996[^124]
 
 § 17 Abs. 4[^4] Gegen den Einspracheentscheid ist unabhängig vom Streitwert die Beschwerde gemäss der Schweizerischen Zivilprozessordnung an das Kantonsgericht zulässig.
 
@@ -1741,7 +1793,7 @@ Abs. 2 wird aufgehoben.
 
 <sup>2</sup> Im Übrigen finden die Verordnung über die Verwaltungsrechtspflege sowie auf das Verfahren gemäss § 17 Abs. 4 der vorliegenden Verordnung die Schweizerische Zivilprozessordnung Anwendung.
 
-# 11. Kantonale Vollzugsverordnung zum Schweizerischen Obligationenrecht und zu den dazugehörenden Ergänzungs- und Ausführungserlassen vom 25. Oktober 1974[^112]
+# 11. Kantonale Vollzugsverordnung zum Schweizerischen Obligationenrecht und zu den dazugehörenden Ergänzungs- und Ausführungserlassen vom 25. Oktober 1974[^125]
 
 | § 2 | 2. Richterliche Behörden |
 |---|---|
@@ -1774,7 +1826,7 @@ Das Bezirksgericht beurteilt einzelrichterlich im summarischen Verfahren aufgrun
 
 §§ 20 bis 22 werden aufgehoben.
 
-# 12. Verordnung über die Verwaltungsrechtspflege vom 6. Juni 1974[^113]
+# 12. Verordnung über die Verwaltungsrechtspflege vom 6. Juni 1974[^126]
 
 | § 4 | d) Anwendung der Justizverordnung |
 |---|---|
@@ -1816,11 +1868,11 @@ Im Übrigen sind die Bestimmungen der Schweizerischen Zivilprozessordnung sinnge
 
 § 77 Abs. 2[^2] Urteile des Verwaltungsgerichtes in Klagefällen werden nach den Vorschriften der Schweizerischen Zivilprozessordnung vollstreckt, soweit sich aus der Natur der Sache nichts anderes ergibt.
 
-# 13. Gesetz über den kantonalen Sicherheitsstützpunkt Biberbrugg vom 17. März 1999[^114]
+# 13. Gesetz über den kantonalen Sicherheitsstützpunkt Biberbrugg vom 17. März 1999[^127]
 
 § 1 Der Kanton errichtet und betreibt in Biberbrugg einen Sicherheitsstützpunkt für die Kantonspolizei, die Staatsanwaltschaft und den Vollzug von Haft und von Freiheitsstrafen.
 
-# 14. Einführungsverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs vom 25. Oktober 1974[^115]
+# 14. Einführungsverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs vom 25. Oktober 1974[^128]
 
 | § 12 | Richterliche Behörden |
 |---|---|
@@ -1858,37 +1910,37 @@ Das Bezirksgericht beurteilt einzelrichterlich im summarischen Verfahren nebst d
 
 Im Übrigen gelten die Bestimmungen der Justizverordnung und der Schweizerischen Zivilprozessordnung.
 
-- 15. Gesetz über die Landwirtschaft vom 26. November 2003116
+- 15. Gesetz über die Landwirtschaft vom 26. November 2003129
 
 § 25 Der Einzelrichter entscheidet zivilrechtliche Streitigkeiten über das Kaufs- und Vorkaufsrecht der Verwandten (Art. 25 und 42 BGBB) sowie das Vorkaufsrecht des Pächters (Art. 47 BGBB).
 
 § 31 Der Einzelrichter entscheidet zivilrechtliche Streitigkeiten aus Verträgen über die landwirtschaftliche Pacht und Begehren um Erstreckung des Pachtverhältnisses (Art. 15 Abs. 3 und 26 LPG).
 
-# 16. Kantonale Verordnung zum Bundesgesetz über den Wald vom 21. Oktober 1998[^117]
+# 16. Kantonale Verordnung zum Bundesgesetz über den Wald vom 21. Oktober 1998[^130]
 
 § 23a Wer einem Feuer- oder Feuerwerksverbot nach § 14a zuwiderhandelt, wird mit Busse bestraft, sofern nicht ein mit einer höheren Strafe bedrohter Straftatbestand des Bundesrechts erfüllt ist.
 
-# 17. Gesetz über die Erhebung einer Kurtaxe durch die Gemeinden vom 10. November 1970[^118]
+# 17. Gesetz über die Erhebung einer Kurtaxe durch die Gemeinden vom 10. November 1970[^131]
 
 § 6 Abs. 2[^2] Verfahren und Zuständigkeit richten sich nach der Justizverordnung und der Schweizerischen Strafprozessordnung.
 
-# 18. Verordnung betreffend Aufstellung und Betrieb von Dampfkesseln und Dampfgefässen vom 14. Januar 1926[^119]
+# 18. Verordnung betreffend Aufstellung und Betrieb von Dampfkesseln und Dampfgefässen vom 14. Januar 1926[^132]
 
 § 11 Abs. 1
 
 <sup>1</sup> Ist eine Explosion erfolgt, so ist der Betriebsinhaber verpflichtet, ohne Verzug der Staatsanwaltschaft und der Prüfungsstelle gleichzeitig Anzeige zu erstatten. Vor der amtlichen Untersuchung darf der durch den Unfall geschaffene Zustand nicht verändert werden, es sei denn zur Verhütung weiteren Schadens und zur Rettung von Personen.
 
-# 19. Vollziehungsverordnung zur bundesrätlichen Verordnung über Azetylen, Sauerstoff und Kalziumkarbid vom 29. Oktober 1953[^120]
+# 19. Vollziehungsverordnung zur bundesrätlichen Verordnung über Azetylen, Sauerstoff und Kalziumkarbid vom 29. Oktober 1953[^133]
 
 § 4 Übertretungen der für die Aufstellung oder Einrichtung der in § 1 bezeichneten Lager, Apparate und Anlagen geltenden Vorschriften werden nach Massgabe der Justizverordnung und der Schweizerischen Strafprozessordnung mit Busse bis Fr. 500.-- gebüsst.
 
-# 20. Gesetz über die Prämienverbilligung in der Krankenpflegeversicherung[^121]
+# 20. Gesetz über die Prämienverbilligung in der Krankenpflegeversicherung[^134]
 
 § 24 Abs. 2
 
 <sup>2</sup> Es ist auch für die Entscheidung von Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung zuständig.
 
-# 21. Planungs- und Baugesetz vom 14. Mai 1987[^122]
+# 21. Planungs- und Baugesetz vom 14. Mai 1987[^135]
 
 § 80 Abs. 2 und 4
 
@@ -1900,21 +1952,21 @@ Im Übrigen gelten die Bestimmungen der Justizverordnung und der Schweizerischen
 
 <sup>1</sup> Wer Bauten und Anlagen ohne Baubewilligung oder in Abweichung einer Baubewilligung errichtet, ändert oder umnutzt, wird nach den Vorschriften der Justizverordnung und der Schweizerischen Strafprozessordnung mit Busse bis Fr. 50 000.-- bestraft. Bei Gewinnsucht ist die Strafbehörde an den Höchstbetrag der Busse nicht gebunden.
 
-# 22. Gesetz über den Bevölkerungsschutz und den Zivilschutz vom 16. März 2005[^123]
+# 22. Gesetz über den Bevölkerungsschutz und den Zivilschutz vom 16. März 2005[^136]
 
 § 10 Abs. 1
 
 <sup>1</sup> Genügt § 72 der Justizverordnung für ausserordentliche Besetzungen zur Aufrechterhaltung der Rechtspflege infolge äusserer Umstände nicht, kann die gerichtliche Aufsichtsbehörde ausserordentliche Ersatzrichter ernennen oder ein anderes Gericht vorübergehend mit dessen Aufgaben betrauen.
 
-# 23. Verordnung über die Schadenwehr vom 27. Januar 1994[^124]
+# 23. Verordnung über die Schadenwehr vom 27. Januar 1994[^137]
 
 § 36 Widerhandlungen gegen diese Verordnung oder gegen die gestützt darauf erlassenen Vorschriften des Kantons und der Gemeinden werden nach den Vorschriften der Justizverordnung und der Schweizerischen Strafprozessordnung mit Busse bestraft.
 
-# 24. Verordnung über die obligatorische Versicherung der Gebäude gegen Feuer- und Elementarschäden vom 25. März 1981[^125]
+# 24. Verordnung über die obligatorische Versicherung der Gebäude gegen Feuer- und Elementarschäden vom 25. März 1981[^138]
 
 § 3 Abs. 3[^3] Ist eine Einigung nicht möglich, so setzt der Einzelrichter des Ortes, wo das zu versichernde Objekt liegt, den Versicherungswert im summarischen Verfahren fest.
 
-# 25. Verordnung betreffend Sammlungen zu wohltätigen und gemeinnützigen Zwecken vom 25. Januar 1946[^126]
+# 25. Verordnung betreffend Sammlungen zu wohltätigen und gemeinnützigen Zwecken vom 25. Januar 1946[^139]
 
 § 7 Zur Strafverfolgung ist die Staatsanwaltschaft zuständig. Sie verfolgt Widerhandlungen gegen die vorliegende Verordnung von Amtes wegen.
 
@@ -1936,7 +1988,7 @@ Im Übrigen gelten die Bestimmungen der Justizverordnung und der Schweizerischen
 
 <sup>2</sup> Nach Abschluss der Untersuchung überweist die Staatsanwaltschaft die beschlagnahmten Gelder und Naturalien jener Behörde, die gemäss § 3 zur Bewilligung zuständig ist. Diese Behörde entscheidet über die Verwendung des Sammelergebnisses zugunsten eines wohltätigen oder gemeinnützigen Zweckes.
 
-# 26. Gesundheitsverordnung vom 16. Oktober 2002[^127]
+# 26. Gesundheitsverordnung vom 16. Oktober 2002[^140]
 
 § 48 Abs. 2
 
@@ -1948,13 +2000,13 @@ Im Übrigen gelten die Bestimmungen der Justizverordnung und der Schweizerischen
 
 § 54 Das Verfahren richtet sich, soweit es nicht bundesrechtlich geregelt ist, nach den Bestimmungen für die verwaltungsgerichtliche Klage gemäss der Verordnung über die Verwaltungsrechtspflege und nach den Bestimmungen der Justizverordnung.
 
-# 27. Verordnung über die Volksschule vom 19. Oktober 2005[^128]
+# 27. Verordnung über die Volksschule vom 19. Oktober 2005[^141]
 
 § 41 Abs. 4
 
 <sup>4</sup> Für Tatbestände, die dem schweizerischen oder kantonalen Strafgesetz unterliegen, gelten die Vorschriften der Schweizerischen Strafprozessordnung. Solche Fälle hat die Lehrperson der Schulleitung zur Weiterleitung an die zuständige Untersuchungsbehörde zu melden.
 
-[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 22-82 mit Änderung vom 17. März 2010 (PolV, GS 22-97a), vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS-23-14e), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80r), vom 20. November 2013 (FHG, GS 23-83b), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 25. März 2015 (WAG, GS 24-29b), vom 25. März 2015 (GS 24-30) und vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9a).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 22-82 mit Änderung vom 17. März 2010 (PolV, GS 22-97a), vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS-23-14e), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80r), vom 20. November 2013 (FHG, GS 23-83b), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 25. März 2015 (WAG, GS 24-29b), vom 25. März 2015 (GS 24-30), vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9a) und vom 14. März 2018 (KRB betr. die Zusammenarbeit der Justizbehörden der Gemeinden und Bezirke, GS 25-25f).
 [^2]: BBl 2007 6977.
 [^3]: BBl 2009 1993.
 [^4]: BBl 2009 21.
@@ -1980,105 +2032,118 @@ Im Übrigen gelten die Bestimmungen der Justizverordnung und der Schweizerischen
 [^24]: Neu eingefügt am 25. März 2015.
 [^25]: SR 661.1.
 [^26]: SRSZ 234.110.
-[^27]: Abs. 2 Bst. d in der Fassung vom 25. Oktober 2017.
-[^28]: Abs. 5 in der Fassung vom 25. Oktober 2017.
-[^29]: Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 25. Oktober 2017.
-[^30]: Abs. 4 in der Fassung vom 25. September 2013.
-[^31]: Neu eingefügt am 20. November 2013.
-[^32]: SRSZ 144.110.
-[^33]: Abs. 1 Bst. c in der Fassung vom, Abs. 1 Bst. d und Abs. 2 neu eingefügt am 25. Oktober 2017.
-[^34]: Einleitungssatz in der Fassung vom 25. Oktober 2017.
-[^35]: Fassung vom 25. Oktober 2017.
-[^36]: Abs. 1 und 2 in der Fassung vom 25. Oktober 2017.
-[^37]: Abs. 2 und 3 in der Fassung vom und Abs. 1 Bst. c neu eingefügt am 25. Oktober 2017.
-[^38]: Fassung vom 25. Oktober 2017.
-[^39]: Neu eingefügt am 25. Oktober 2017.
-[^40]: Abs. 3 in der Fassung vom 25. Oktober 2017.
+[^27]: Überschrift und Abs. 2 in der Fassung vom (bis 30. Juni 2020, vgl. Abl 2018 2836), Abs. 3 aufgehoben am 14. März 2018.
+[^28]: Neu eingefügt am 14. März 2018.
+[^29]: Neu eingefügt am 14. März 2018.
+[^30]: Neu eingefügt am 14. März 2018 (Fassung Abs. 1 bis 30. Juni 2020, vgl. Abl 2018 2836).
+[^31]: Abs. 3 in der Fassung vom 14. März 2018.
+[^32]: Abs. 2 Bst. d in der Fassung vom 25. Oktober 2017.
+[^33]: Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 14. März 2018.
+[^34]: Abs. 5 in der Fassung vom 25. Oktober 2017.
+[^35]: Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 25. Oktober 2017.
+[^36]: Abs. 4 in der Fassung vom 25. September 2013.
+[^37]: Neu eingefügt am 20. November 2013.
+[^38]: SRSZ 144.110.
+[^39]: Abs. 1 Bst. c in der Fassung vom, Abs. 1 Bst. d und Abs. 2 neu eingefügt am 25. Oktober 2017.
+[^40]: Einleitungssatz in der Fassung vom 25. Oktober 2017.
 [^41]: Fassung vom 25. Oktober 2017.
-[^42]: Abs. 1, 2 und 3 in der Fassung vom 25. Oktober 2017.
-[^43]: Fassung vom 25. Oktober 2017.
-[^44]: Neu eingefügt am 25. Oktober 2017.
-[^45]: Bst. a in der Fassung vom 25. Oktober 2017.
-[^46]: Abs. 1 Bst. e in der Fassung vom 25. Oktober 2017.
-[^47]: Überschrift, Abs. 2 und 4 in der Fassung vom 25. Oktober 2017.
-[^48]: SRSZ 512.100.
-[^49]: Neu eingefügt am 25. Oktober 2017.
-[^50]: Neu eingefügt am 25. Oktober 2017.
-[^51]: Abs. 1 in der Fassung vom 25. Oktober 2017.
-[^52]: SR 281.1.
-[^53]: Abs. 1 in der Fassung vom 25. September 2013.
-[^54]: Fassung vom 25. September 2013.
-[^55]: Abs. 2 und 3 in der Fassung vom 25. Oktober 2017.
-[^56]: Fassung vom 25. Oktober 2017.
-[^57]: Abs. 1 in der Fassung vom 14. September 2011.
-[^58]: SR 311.1.
-[^59]: Fassung vom 14. September 2011.
-[^60]: Abs. 1 und 2 in der Fassung vom und Abs. 4 neu eingefügt am 25. Oktober 2017, bisherige Abs. 4 bis 6 werden zu Abs. 5 bis 7.
-[^61]: SR 351.1.
+[^42]: Abs. 1 und 2 in der Fassung vom 25. Oktober 2017.
+[^43]: Abs. 2 und 3 in der Fassung vom und Abs. 1 Bst. c neu eingefügt am 25. Oktober 2017.
+[^44]: Fassung vom 25. Oktober 2017.
+[^45]: Neu eingefügt am 25. Oktober 2017.
+[^46]: Abs. 3 in der Fassung vom 25. Oktober 2017.
+[^47]: Fassung vom 25. Oktober 2017.
+[^48]: Überschrift und Abs. 2 in der Fassung vom, Abs. 3 neu eingefügt am 14. März 2018.
+[^49]: Neu eingefügt am 14. März 2018.
+[^50]: Abs. 1, 2 und 3 in der Fassung vom 25. Oktober 2017.
+[^51]: Fassung vom 25. Oktober 2017.
+[^52]: Neu eingefügt am 25. Oktober 2017.
+[^53]: Bst. a in der Fassung vom 25. Oktober 2017.
+[^54]: Überschrift in der Fassung vom 14. März 2018.
+[^55]: Neu eingefügt am 14. März 2018.
+[^56]: Neu eingefügt am 14. März 2018.
+[^57]: Neu eingefügt am 14. März 2018.
+[^58]: Neu eingefügt am 14. März 2018.
+[^59]: Abs. 1 Bst. e in der Fassung vom 25. Oktober 2017; Abs. 1 Bst. f in der Fassung vom 14. März 2018.
+[^60]: Überschrift, Abs. 2 und 4 in der Fassung vom 25. Oktober 2017.
+[^61]: SRSZ 512.100.
 [^62]: Neu eingefügt am 25. Oktober 2017.
-[^63]: Überschrift, Abs. 2 Bst. a, i, j und k in der Fassung vom, Bst. l neu eingefügt am 25. Oktober 2017.
-[^64]: Überschrift und Abs. 1 in der Fassung vom 25. Oktober 2017.
-[^65]: SR 313.0.
-[^66]: Überschrift in der Fassung vom 25. Oktober 2017.
-[^67]: Neu eingefügt am 25. Oktober 2017.
-[^68]: Neu eingefügt am 25. Oktober 2017.
-[^69]: Neu eingefügt am 25. Oktober 2017.
-[^70]: Neu eingefügt am 25. Oktober 2017.
-[^71]: Neu eingefügt am 25. Oktober 2017.
-[^72]: Abs. 2 in der Fassung vom, Abs. 3 und 4 neu eingefügt am 25. Oktober 2017, bisheriger Abs. 2 wird zu Abs. 4.
-[^73]: Abs. 1 in der Fassung vom, Abs. 3 neu eingefügt am 25. Oktober 2017.
-[^74]: Abs. 3 Bst. b und d in der Fassung vom 25. Oktober 2017.
+[^63]: Neu eingefügt am 25. Oktober 2017.
+[^64]: Abs. 1 in der Fassung vom 25. Oktober 2017.
+[^65]: SR 281.1.
+[^66]: Abs. 1 in der Fassung vom 25. September 2013.
+[^67]: Fassung vom 25. September 2013.
+[^68]: Abs. 2 und 3 in der Fassung vom 25. Oktober 2017.
+[^69]: Fassung vom 25. Oktober 2017.
+[^70]: Abs. 1 in der Fassung vom 14. September 2011.
+[^71]: SR 311.1.
+[^72]: Fassung vom 14. September 2011.
+[^73]: Abs. 1 und 2 in der Fassung vom und Abs. 4 neu eingefügt am 25. Oktober 2017, bisherige Abs. 4 bis 6 werden zu Abs. 5 bis 7.
+[^74]: SR 351.1.
 [^75]: Neu eingefügt am 25. Oktober 2017.
-[^76]: Neu eingefügt am 25. Oktober 2017.
-[^77]: SR 210.
-[^78]: Neu eingefügt am 25. Oktober 2017.
-[^79]: Neu eingefügt am 25. Oktober 2017.
-[^80]: Abs. 4 in der Fassung vom 25. September 2013.
-[^81]: Überschrift und Abs. 1 in der Fassung vom, Abs. 2 neu eingefügt am 25. Oktober 2017.
-[^82]: Aufgehoben am 25. Oktober 2017.
-[^83]: Aufgehoben am 25. Oktober 2017.
-[^84]: Fassung vom 25. Oktober 2017.
-[^85]: Fassung vom 25. Oktober 2017.
-[^86]: Fassung vom 25. Oktober 2017.
-[^87]: Abs. 2 Bst. a und b in der Fassung vom 25. März 2015; Abs. 2 Bst. c, d, e und f in der Fassung vom und Bst. g neu eingefügt am 25. Oktober 2017, bisherige Bst. d bis f werden zu Bst. e bis g.
-[^88]: Abs. 1 in der Fassung vom 25. Oktober 2017.
-[^89]: SR 220.
-[^90]: Inkraftsetzung der §§ 23, 24, 34, 47, 48 Bst. h und i, 50, 53 bis 55, 59, 63, 64, 114, Anhang Ziffer 4/§ 77 Bst. e am 1. April 2010 (Abl 2010 643) und die übrigen Bestimmungen am 1. Januar 2011 (Abl 2010 1508); Änderungen vom 17. März 2010 am 1. Januar 2011 (Abl 2010 2291), vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 25. März 2015 (GS 24-30) am 1. Juli 2015 (Abl 2015 1366), vom 20. November 2013 am 1. Januar 2016 (Abl 2015 2211), vom 25. März 2015 (GS 24-29b) am 1. Januar 2017 (Abl 2016 2674) und vom 25. Oktober 2017 am 1. Februar 2018 (Abl 2018 83) in Kraft getreten.
-[^91]: Fassung vom 25. September 2013.
-[^92]: SRSZ 231.110; GS 16-427.
-[^93]: SRSZ 232.110; GS 16-563
-[^94]: SRSZ 232.210; GS 4-348.
-[^95]: SRSZ 232.220; GS 15-720.
-[^96]: SRSZ 232.221; GS 15-721.
-[^97]: SRSZ 232.230; GS 16-696.
-[^98]: SRSZ 233.110; GS 16-509.
-[^99]: SRSZ 233.220; GS 18-392.
-[^100]: SRSZ 270.310; GS 17-13.
-[^101]: SRSZ 270.320; GS 16-140.
-[^102]: SRSZ 111.210; GS 22-8.
-[^103]: SRSZ 140.100; GS 15-733.
-[^104]: SRSZ 140.310; GS 19-116.
-[^105]: SRSZ 142.110; GS 16-841.
-[^106]: SRSZ 145.210; GS 20-551.
-[^107]: SRSZ 172.200; GS 19-492.
-[^108]: SRSZ 210.100; GS 17-79.
-[^109]: SRSZ 210.210; GS 19-597.
-[^110]: SRSZ 213.410; GS 14-82.
-[^111]: SRSZ 214.110; GS 19-509.
-[^112]: SRSZ 217.110; GS 16-549.
-[^113]: SRSZ 234.110; GS 16-455.
-[^114]: SRSZ 250.110; GS 20-1.
-[^115]: SRSZ 270.110; GS 16-545.
-[^116]: SRSZ 312.100; GS 20-452.
-[^117]: SRSZ 313.110; GS 19-329.
-[^118]: SRSZ 314.110; GS 15-784.
-[^119]: SRSZ 351.510; GS 10-323.
-[^120]: SRSZ 351.520; GS 13-486.
-[^121]: SRSZ 361.100; GS 21-145.
-[^122]: SRSZ 400.100; GS 17-685.
-[^123]: SRSZ 512.100; GS 21-18.
-[^124]: SRSZ 530.110; GS 18-381.
-[^125]: SRSZ 531.110; GS 17-304.
-[^126]: SRSZ 544.110; GS 12-444.
-[^127]: SRSZ 571.110; GS 20-364.
-[^128]: SRSZ 611.210; GS 21-38.
+[^76]: Überschrift, Abs. 2 Bst. a, i, j und k in der Fassung vom, Bst. l neu eingefügt am 25. Oktober 2017.
+[^77]: Überschrift und Abs. 1 in der Fassung vom 25. Oktober 2017.
+[^78]: SR 313.0.
+[^79]: Überschrift in der Fassung vom 25. Oktober 2017.
+[^80]: Neu eingefügt am 25. Oktober 2017.
+[^81]: Neu eingefügt am 25. Oktober 2017.
+[^82]: Neu eingefügt am 25. Oktober 2017.
+[^83]: Neu eingefügt am 25. Oktober 2017.
+[^84]: Neu eingefügt am 25. Oktober 2017.
+[^85]: Abs. 2 in der Fassung vom, Abs. 3 und 4 neu eingefügt am 25. Oktober 2017, bisheriger Abs. 2 wird zu Abs. 4.
+[^86]: Abs. 1 in der Fassung vom, Abs. 3 neu eingefügt am 25. Oktober 2017.
+[^87]: Abs. 3 Bst. b und d in der Fassung vom 25. Oktober 2017.
+[^88]: Neu eingefügt am 25. Oktober 2017.
+[^89]: Neu eingefügt am 25. Oktober 2017.
+[^90]: SR 210.
+[^91]: Neu eingefügt am 25. Oktober 2017.
+[^92]: Neu eingefügt am 25. Oktober 2017.
+[^93]: Abs. 4 in der Fassung vom 25. September 2013.
+[^94]: Überschrift und Abs. 1 in der Fassung vom, Abs. 2 neu eingefügt am 25. Oktober 2017.
+[^95]: Aufgehoben am 25. Oktober 2017.
+[^96]: Aufgehoben am 25. Oktober 2017.
+[^97]: Fassung vom 25. Oktober 2017.
+[^98]: Fassung vom 25. Oktober 2017.
+[^99]: Fassung vom 25. Oktober 2017.
+[^100]: Abs. 2 Bst. a und b in der Fassung vom 25. März 2015; Abs. 2 Bst. c, d, e und f in der Fassung vom und Bst. g neu eingefügt am 25. Oktober 2017, bisherige Bst. d bis f werden zu Bst. e bis g.
+[^101]: Abs. 1 in der Fassung vom 25. Oktober 2017.
+[^102]: SR 220.
+[^103]: Inkraftsetzung der §§ 23, 24, 34, 47, 48 Bst. h und i, 50, 53 bis 55, 59, 63, 64, 114, Anhang Ziffer 4/§ 77 Bst. e am 1. April 2010 (Abl 2010 643) und die übrigen Bestimmungen am 1. Januar 2011 (Abl 2010 1508); Änderungen vom 17. März 2010 am 1. Januar 2011 (Abl 2010 2291), vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 25. März 2015 (GS 24-30) am 1. Juli 2015 (Abl 2015 1366), vom 20. November 2013 am 1. Januar 2016 (Abl 2015 2211), vom 25. März 2015 (GS 24-29b) am 1. Januar 2017 (Abl 2016 2674), vom 25. Oktober 2017 am 1. Februar 2018 (Abl 2018 83) und vom 14. März 2018 am 1. Januar 2019 (Abl 2018 2836) in Kraft getreten.
+[^104]: Fassung vom 25. September 2013.
+[^105]: SRSZ 231.110; GS 16-427.
+[^106]: SRSZ 232.110; GS 16-563
+[^107]: SRSZ 232.210; GS 4-348.
+[^108]: SRSZ 232.220; GS 15-720.
+[^109]: SRSZ 232.221; GS 15-721.
+[^110]: SRSZ 232.230; GS 16-696.
+[^111]: SRSZ 233.110; GS 16-509.
+[^112]: SRSZ 233.220; GS 18-392.
+[^113]: SRSZ 270.310; GS 17-13.
+[^114]: SRSZ 270.320; GS 16-140.
+[^115]: SRSZ 111.210; GS 22-8.
+[^116]: SRSZ 140.100; GS 15-733.
+[^117]: SRSZ 140.310; GS 19-116.
+[^118]: SRSZ 142.110; GS 16-841.
+[^119]: SRSZ 145.210; GS 20-551.
+[^120]: SRSZ 172.200; GS 19-492.
+[^121]: SRSZ 210.100; GS 17-79.
+[^122]: SRSZ 210.210; GS 19-597.
+[^123]: SRSZ 213.410; GS 14-82.
+[^124]: SRSZ 214.110; GS 19-509.
+[^125]: SRSZ 217.110; GS 16-549.
+[^126]: SRSZ 234.110; GS 16-455.
+[^127]: SRSZ 250.110; GS 20-1.
+[^128]: SRSZ 270.110; GS 16-545.
+[^129]: SRSZ 312.100; GS 20-452.
+[^130]: SRSZ 313.110; GS 19-329.
+[^131]: SRSZ 314.110; GS 15-784.
+[^132]: SRSZ 351.510; GS 10-323.
+[^133]: SRSZ 351.520; GS 13-486.
+[^134]: SRSZ 361.100; GS 21-145.
+[^135]: SRSZ 400.100; GS 17-685.
+[^136]: SRSZ 512.100; GS 21-18.
+[^137]: SRSZ 530.110; GS 18-381.
+[^138]: SRSZ 531.110; GS 17-304.
+[^139]: SRSZ 544.110; GS 12-444.
+[^140]: SRSZ 571.110; GS 20-364.
+[^141]: SRSZ 611.210; GS 21-38.
