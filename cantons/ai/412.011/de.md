@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "412.011"
 title: "Standeskommissionsbeschluss zur Gymnasialverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/3132/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/3136/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/970"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Standeskommissionsbeschluss zur
 Gymnasialverordnung
-vom 12. April 2016 (Stand 1. Januar 2018)
+vom 12. April 2016 (Stand 1. Januar 2019)
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf Art. 3, Art. 12 und Art. 15 der Gymnasialverordnung vom
 30. November 1998 (GymV),
@@ -32,8 +32,7 @@ Die Schulleitung besteht aus dem Rektor, zwei Prorektoren und dem Verwalter.
 Der Verwalter nimmt bei Geschäften, die seinen Aufgabenbereich berühren, an den Schulleitungssitzungen teil.
 2
 
-Die Schulleitung erlässt für alle Mitglieder Pflichtenhefte und kann für
-Kommissionen und Konferenzen Pflichtenhefte erlassen.
+Die Schulleitung erlässt für alle Mitglieder Pflichtenhefte und kann für Kommissionen und Konferenzen Pflichtenhefte erlassen.
 3
 
 Die Pflichtenhefte der Schulleitung bedürfen der Genehmigung durch das
@@ -60,18 +59,17 @@ Der Verwalter ist im Rahmen der Vorgaben der Schulleitung für die
 administrativen Belange der Schule verantwortlich.
 1
 
+2
+
+Er ist dem Rektor unterstellt.
 1
+
 * vgl. Änderungstabelle am Schluss des Erlasses
 
 412.011
-2
-
-Kanton Appenzell Innerrhoden
-
-Er ist dem Rektor unterstellt.
-
 Art. 4
 
+Kanton Appenzell Innerrhoden
 Koordinationskommission
 
 Die Koordinationskommission dient der Verbindung zwischen Schulleitung
@@ -89,8 +87,8 @@ Art. 5
 
 Lehrpersonenkonferenz
 
-Die Lehrpersonenkonferenz dient dem Austausch unter allen Personen,
-die mit einem pädagogischen Auftrag an der Schule arbeiten. Sie behandelt
+Die Lehrpersonenkonferenz dient dem Austausch unter allen Personen, die
+mit einem pädagogischen Auftrag an der Schule arbeiten. Sie behandelt
 Fragen der Schul- und Unterrichtsentwicklung sowie der beruflichen Weiterentwicklung.
 1
 
@@ -110,7 +108,8 @@ Art. 6
 Promotionskonferenz
 
 Die Promotionskonferenz dient dem Austausch und der Entscheidfindung
-in Fragen, welche die Entwicklung und die Leistungen der einzelnen Schüler betreffen. Sie entscheidet über die Promotion der Schüler.
+in Fragen, welche die Entwicklung und die Leistungen der einzelnen Schüler
+betreffen. Sie entscheidet über die Promotion der Schüler.
 1
 
 Ihr gehören der Rektor, der die Konferenz leitet, die Prorektoren und alle
@@ -118,19 +117,21 @@ Lehrpersonen, welche in der jeweiligen Klasse unterrichten, an. Sie kann
 weitere Personen aufnehmen.
 2
 
-2
-
-Kanton Appenzell Innerrhoden
 Art. 7
-
-412.011
 
 Fachehrpersonenkonferenz
 
-Die Konferenz der Fachlehrpersonen dient der Koordination der Lehrarbeit auf der Klassenebene sowie dem Austausch unter den Beteiligten.
+Die Konferenz der Fachlehrpersonen dient der Koordination der Lehrarbeit
+auf der Klassenebene sowie dem Austausch unter den Beteiligten.
 1
 
-Sie setzt sich aus den an einer Klasse beteiligten Lehrpersonen zusam men. Sie kann weitere Personen beiziehen und wird durch die jeweilige
+2
+
+Kanton Appenzell Innerrhoden
+
+412.011
+
+Sie setzt sich aus den an einer Klasse beteiligten Lehrpersonen zusammen. Sie kann weitere Personen beiziehen und wird durch die jeweilige
 Klassenlehrperson geführt.
 2
 
@@ -138,20 +139,19 @@ Art. 8
 
 Weitere Gremien
 
-Die Schulleitung kann weitere Gremien zur fachlichen Kooperation und
-zur Vernetzung einrichten, insbesondere Fachschaften oder Verwaltungsgremien.
+Die Schulleitung kann weitere Gremien zur fachlichen Kooperation und zur
+Vernetzung einrichten, insbesondere Fachschaften oder Verwaltungsgremien.
 1
 
 Art. 9
 
 Klassen
 
-Eine Klasse soll im Regelfall mindestens 15 und höchstens 26 Schüler
-umfassen.
+Eine Klasse soll im Regelfall mindestens 15 und höchstens 26 Schüler umfassen.
 1
 
-Über Ausnahmen entscheidet das Departement, wobei der Schulleitung
-ein Antragsrecht zusteht.
+Über Ausnahmen entscheidet das Departement, wobei der Schulleitung ein
+Antragsrecht zusteht.
 2
 
 Das Erziehungsdepartement legt jeweils im Frühjahr aufgrund der zu erwartenden Schülerzahlen die Klassenzahlen für das nächste Schuljahr fest.
@@ -179,18 +179,16 @@ Eine Klasse umfasst 1.8 volle Lehrpersonenstellen.
 Auf Antrag der Schulleitung kann das Departement die Anzahl der Lehrpersonenstellen zeitlich begrenzt verändern.
 2
 
-3
-
-412.011
-
-Kanton Appenzell Innerrhoden
-
 Schulassistenten und Begleitpersonen werden nicht bei den Lehrpersonen
 angerechnet, sondern als Verwaltungspersonal angestellt.
 3
 
+3
+
+412.011
 Art. 12
 
+Kanton Appenzell Innerrhoden
 Schulleitungspensen
 
 Das Pensum der pädagogischen Schulleitung umfasst insgesamt höchstens 35 Lektionen (35/23), davon entfallen in der Regel 17 Lektionen auf
@@ -206,16 +204,15 @@ Art. 13
 
 Arbeitszeit
 
-Die Arbeitszeit für Lehrpersonen am Gymnasium gliedert sich in die
-Hauptelemente Unterrichtszeit und unterrichtsfreie Zeit.
+Die Arbeitszeit für Lehrpersonen am Gymnasium gliedert sich in die Hauptelemente Unterrichtszeit und unterrichtsfreie Zeit.
 1
 
 Art. 14
 
 Unterrichtszeit
 
-Die Unterrichtszeit beträgt für Lehrpersonen mit akademischen Fächern
-bei einem Vollpensum 23 Lektionen à 45 Minuten pro Woche.
+Die Unterrichtszeit beträgt für Lehrpersonen mit akademischen Fächern bei
+einem Vollpensum 23 Lektionen à 45 Minuten pro Woche.
 1
 
 Für die übrigen Lehrpersonen beträgt sie bei einem Vollpensum 28 Lektionen à 45 Minuten pro Woche.
@@ -300,7 +297,8 @@ Lehrpersonen für Sport werden in die Klasse 15 oder 16 gemäss Anhang
 eingereiht.
 3
 
-Die Standeskommission kann in besonderen Fällen eine andere Einstufung vornehmen oder die Ausrichtung von Funktionszulagen beschliessen.
+Die Standeskommission kann in besonderen Fällen eine andere Einstufung
+vornehmen oder die Ausrichtung von Funktionszulagen beschliessen.
 4
 
 Art. 19
@@ -310,8 +308,7 @@ Jahresgehalt
 Das Gehalt gemäss Anhang bezieht sich auf ein ganzes Jahr und ein volles Pensum. Es wird unter Einbezug allfälliger Funktionszulagen in 13 Monatsraten ausbezahlt.
 1
 
-Das Gehalt für Über- und Unterpensen wird im Verhältnis der erteilten
-Lektionen zum vollen Pensum berechnet.
+Das Gehalt für Über- und Unterpensen wird im Verhältnis der erteilten Lektionen zum vollen Pensum berechnet.
 2
 
 5
@@ -332,7 +329,53 @@ Für besonders zeitaufwendige Nebenaufgaben kann das Departement separate Entsch
 
 Die notwendigen und ausgewiesenen Spesen werden separat ersetzt.
 
+Art. 20a * Treueprämie
+Lehrpersonen erhalten nach 10, 20, 30 und 40 Dienstjahren als Treueprämie je ein zusätzliches Monatsgehalt.
+1
+
+Für die Bemessung der Treueprämie wird auf den durchschnittlichen Beschäftigungsgrad während den letzten fünf anrechenbaren Dienstjahren vor
+Ausrichtung der Treueprämie abgestellt. Massgeblich ist das Lohnniveau
+zum Zeitpunkt der Ausrichtung der Treueprämie.
+2
+
+3
+
+Für die Berechnung der Dienstzeit gilt:
+
+a)
+b)
+c)
+
+Unbezahlte oder bezahlte Urlaube von je mehr als einem Monat werden nicht an die Dienstzeit angerechnet;
+Dienstzeiten in der Volksschule des Kantons und im Gymnasium Appenzell werden zusammengezählt.
+Die früher in einer Schulgemeinde im Kanton geleistete Dienstzeit
+wird an die laufende Dienstzeit angerechnet, sofern sie insgesamt
+mindestens ein halbes Jahr ausmacht.
+
+Art. 20b * Bezug der Treueprämie
+Die Treueprämie kann mit Einwilligung der Landesschulkommission ganz
+oder teilweise in Ferien umgewandelt werden, wobei eine Ferienwoche einem Viertel eines Monatsgehalts entspricht. Eine Umwandlung ist nur mit
+ganzen Ferienwochen möglich.
+1
+
+Ein Gesuch um Bezug in Ferien ist der Landesschulkommission ein halbes
+Jahr im Voraus einzureichen.
+2
+
+Die Auszahlung erfolgt zusammen mit dem Lohn für den Monat, in dem die
+geforderte Dienstzeit vollendet ist.
+3
+
+4
+
+6
+
+Die Treueprämie ist nicht pensionskassenversichert.
+
+Kanton Appenzell Innerrhoden
 Art. 21
+
+412.011
 
 Ergänzendes Recht
 
@@ -345,24 +388,17 @@ Art. 22
 
 Aufhebung bestehenden Rechts
 
-Der Standeskommissionsbeschluss
-14. August 2006 wird aufgehoben.
+Der Standeskommissionsbeschluss zur Gymnasialverordnung vom 14. August 2006 wird aufgehoben.
 1
 
 Art. 23
 1
 
-6
-
 Inkrafttreten
 
 Dieser Beschluss tritt sofort in Kraft.
 
-zur
-
-Gymnasialverordnung
-
-vom
+7
 
 412.011
 
@@ -389,7 +425,47 @@ Erstfassung
 
 -
 
-7
+18.12.2018
+
+01.01.2019
+
+Art. 20a
+
+eingefügt
+
+---
+
+18.12.2018
+
+01.01.2019
+
+Art. 20b
+
+eingefügt
+
+---
+
+18.12.2018
+
+01.01.2019
+
+Anhang 1
+
+aufgehoben
+
+---
+
+18.12.2018
+
+01.01.2019
+
+Anhang 2
+
+eingefügt
+
+---
+
+8
 
 412.011
 
@@ -416,19 +492,59 @@ Erstfassung
 
 -
 
-8
+Art. 20a
+
+18.12.2018
+
+01.01.2019
+
+eingefügt
+
+---
+
+Art. 20b
+
+18.12.2018
+
+01.01.2019
+
+eingefügt
+
+---
+
+Anhang 1
+
+18.12.2018
+
+01.01.2019
+
+aufgehoben
+
+---
+
+Anhang 2
+
+18.12.2018
+
+01.01.2019
+
+eingefügt
+
+---
+
+9
 
 412.011-A1
 
 Kanton Appenzell Innerrhoden
 
 Anhang 1: Einstufungstabelle
-(Stand 1. Januar 2018)
+(Stand 1. Januar 2019)
 Für die im Standeskommissionsbeschluss festgelegten Einreihungen ist die
 nachstehende Einstufungstabelle massgebend:
 
-Gehaltsskala 2018
-Beschluss der Standeskommission vom 19. Dezember 2017
+Gehaltsskala 2019
+Beschluss der Standeskommission vom 18. Dezember 2018
 
 Kl.
 
@@ -454,289 +570,289 @@ Kl.
 
 5
 
-55'088
+55’639
 
-56'794
+57’362
 
-58'499
+59’084
 
-60'205
+60'807
 
-61'910
+62’529
 
-63'615
+64’251
 
-65'320
+65'973
 
-67'026
+67'696
 
-68'731
+69’418
 
-70'437
+71’141
 
 6
 
-58'697
+59’284
 
-60'509
+61’114
 
-62'321
+62’944
 
-64'133
+64’774
 
-65'945
+66’604
 
-67'757
+68’435
 
-69'568
+70’264
 
-71'381
+72’095
 
-73'192
+73’924
 
-75'004
+75’754
 
 7
 
-62'032
+62’652
 
-63'833
+64’471
 
-65'868
+66’527
 
-67'788
+68’466
 
-69'706
+70’403
 
-71'624
+72’340
 
-73'542
+74’277
 
-75'461
+76’216
 
-77'380
+78’154
 
-79'298
+80’091
 
 8
 
-65'792
+66’450
 
-67'802
+68’480
 
-69'813
+70’511
 
-72'218
+72’940
 
-73'832
+74’570
 
-75'842
+76’600
 
-77'852
+78’631
 
-79'862
+80’661
 
-81'871
+82’690
 
-83'881
+84’720
 
 9
 
-69'127
+69’818
 
-71'259
+71’972
 
-73'391
+74’125
 
-75'522
+76’277
 
-77'654
+78’431
 
-79'786
+80’584
 
-81'918
+82’737
 
-84'048
+84’888
 
-86'180
+87’042
 
-88'312
+89’195
 
 10
 
-73'344
+74’077
 
-75'598
+76’354
 
-77'852
+78’631
 
-80'105
+80’906
 
-82'359
+83’183
 
-84'612
+85’458
 
-86'866
+87’735
 
-89'120
+90’011
 
-91'373
+92’287
 
-93'626
+94’562
 
 11
 
-77'243
+78’015
 
-79'633
+80’429
 
-82'023
+82’843
 
-84'414
+85’258
 
-86'805
+87’673
 
-89'196
+90’088
 
-91'586
+92’502
 
-93'976
+94’916
 
-96'367
+97’331
 
-98'757
+99’745
 
 12
 
-81'339
+82’152
 
-83'912
+84’751
 
-86'485
+87’350
 
-89'058
+89’949
 
-91'631
+92’547
 
-94'204
+95’146
 
-96'778
+97’746
 
-99'352
+100’346
 
-101'925
+102’944
 
-104'498
+105’543
 
 13
 
-85'313
+86’166
 
-88'008
+88’888
 
-90'702
+91’609
 
-93'398
+94’332
 
-96'082
+97’043
 
-98'788
+99’776
 
-101'483
+102’498
 
-104'178
+105’220
 
-106'873
+107’942
 
-109'568
+110’664
 
 14
 
-91'723
+92’640
 
-94'570
+95’516
 
-97'418
+98’392
 
-100'265
+101’268
 
-103'112
+104’143
 
-105'959
+107’019
 
-108'806
+109’894
 
-111'654
+112’771
 
-114'502
+115’647
 
-117'349
+118’522
 
 15
 
-96'489
+97’454
 
-99'473
+100’468
 
-102'457
+103’482
 
-105'442
+106’496
 
-108'426
+109’510
 
-111'410
+112’524
 
-114'395
+115’539
 
-117'379
+118’553
 
-120'363
+121’567
 
-123'348
+124’581
 
 16
 
-101'285
+102’298
 
-104'437
+105’481
 
-107'588
+108’664
 
-110'740
+111’847
 
-113'892
+115’031
 
-117'044
+118’214
 
-120'196
+121’398
 
-123'348
+124’581
 
-126'500
+127’765
 
-129'651
+130’948
 
 17
 
-105'899
+106’958
 
-109'233
+110’325
 
-112'567
+113’693
 
-115'902
+117’061
 
-119'236
+120’428
 
-122'571
+123’797
 
-125'906
+127’165
 
-129'240
+130’532
 
-132'575
+133’901
 
-135'910
+137’269
 
 1
 
@@ -760,297 +876,297 @@ Kl.
 
 17
 
+5
+
+72’433
+
+73’724
+
+75’016
+
+76’308
+
+77’600
+
+78’054
+
+6
+
+77’139
+
+78’522
+
+79’907
+
+81’291
+
+82’675
+
+83’157
+
+7
+
+81’568
+
+83’043
+
+84’520
+
+86’320
+
+87’473
+
+8
+
+86’303
+
+87’888
+
+89’472
+
+91’056
+
+9
+
+90’887
+
+92’579
+
+94’270
+
+95’962
+
 18
 
 19
 
 20
 
-5
+78’522
 
-71'716
+78'991
 
-72'994
+79’460
 
-74'273
+79'928
 
-75'552
+83’657
 
-76'832
+84’156
 
-77'281
+84’655
 
-77'745
+85’155
 
-78'209
+87’984
 
-78'673
+88’512
 
-79'137
+89’041
 
-6
+89’569
 
-76'375
+90’097
 
-77'745
+92’640
 
-79'116
+93’182
 
-80'486
+93’740
 
-81'856
+94’300
 
-82'334
+94’859
 
-82'829
+95’419
 
-83'323
+97’654
 
-83'817
+98’225
 
-84'312
+98’814
 
-7
+99’404
 
-80'760
+99’994
 
-82'221
-
-83'683
-
-85'465
-
-86'607
-
-87'113
-
-87'636
-
-88'159
-
-88'682
-
-89'205
-
-8
-
-85'449
-
-87'018
-
-88'586
-
-90'154
-
-91'723
-
-92'259
-
-92'812
-
-93'366
-
-93'920
-
-94'474
-
-9
-
-89'987
-
-91'662
-
-93'337
-
-95'012
-
-96'687
-
-97'252
-
-97'836
-
-98'420
-
-99'004
-
-99'588
+100’584
 
 10
 
-95'423
+96’377
 
-97'220
+98’192
 
-99'016
+100’006
 
-100'813
+101’821
 
-102'609
+103’635
 
-103'209
+104’241
 
-103'828
+104’866
 
-104'448
+105’492
 
-105'068
+106’119
 
-105'687
+106’744
 
 11
 
-100'737
+101’744
 
-102'716
+103’743
 
-104'696
+105’743
 
-106'675
+107’742
 
-108'655
+109’742
 
-109'289
+110’382
 
-109'946
+111’045
 
-110'602
+111’708
 
-111'258
+112’371
 
-111'914
+113’033
 
 12
 
-106'583
+107’649
 
-108'670
+109’757
 
-110'756
+111’864
 
-112'842
+113’970
 
-114'928
+116’077
 
-115'599
+116’755
 
-116'293
+117’456
 
-116'987
+118’157
 
-117'681
+118’858
 
-118'376
+119’560
 
 13
 
-111'791
+112’909
 
-114'014
+115’154
 
-116'237
+117’399
 
-118'461
+119’646
 
-120'684
+121’891
 
-121'389
+122’603
 
-122'118
+123’339
 
-122'847
+124’075
 
-123'575
+124’811
 
-124'304
+125’547
 
 14
 
-119'739
+120’936
 
-122'130
+123’351
 
-124'520
+125’765
 
-126'911
+128’180
 
-129'301
+130’594
 
-130'057
+131’358
 
-130'837
+132’145
 
-131'618
+132’934
 
-132'399
+133’723
 
-133'180
+134’512
 
 15
 
-125'951
+127’211
 
-128'555
+129’841
 
-131'159
+132’471
 
-133'763
+135’101
 
-136'367
+137’731
 
-137'163
+138’535
 
-137'987
+139’367
 
-138'810
+140’198
 
-139'634
+141’030
 
-140'458
+141’863
 
 16
 
-132'392
+133’716
 
-135'133
+136’484
 
-137'873
+139’252
 
-140'615
+142’021
 
-143'355
+144’789
 
-144'193
+145’635
 
-145'059
+146’510
 
-145'924
+147’383
 
-146'790
+148’258
 
-147'656
+149’133
 
 17
 
-138'787
+140’175
 
-141'665
+143’082
 
-144'543
+145’988
 
-147'421
+148’895
 
-150'299
+151’802
 
-151'177
+152’689
 
-152'084
+153’605
 
-152'992
+154’522
 
-153'900
+155’439
 
-154'807
+156’355
 
 Kl.
 
@@ -1066,158 +1182,158 @@ Kl.
 
 5
 
-79'601
+80’397
 
-80'065
+80'866
 
-80'529
+81’334
 
-80'993
+81’803
 
-81'457
+82’272
 
 6
 
-84'806
+85’654
 
-85'300
+86’153
 
-85'795
+86’653
 
-86'289
+87’152
 
-86'783
+87’651
 
 7
 
-89'728
+90’625
 
-90'251
+91’154
 
-90'774
+91’682
 
-91'297
+92’210
 
-91'820
+92’738
 
 8
 
-95'028
+95’978
 
-95'582
+96’538
 
-96'136
+97’097
 
-96'690
+97’657
 
-97'244
+98’216
 
 9
 
-100'172
+101’174
 
-100'756
+101’764
 
-101'339
+102’352
 
-101'923
+102’942
 
-102'507
+103’532
 
 10
 
-106'307
+107’370
 
-106'927
+107’996
 
-107'546
+108’621
 
-108'166
+109’248
 
-108'786
+109’874
 
 11
 
-112'570
+113’696
 
-113'227
+114’359
 
-113'883
+115’022
 
-114'539
+115’684
 
-115'195
+116’347
 
 12
 
-119'070
+120’261
 
-119'764
+120’962
 
-120'458
+121’663
 
-121'152
+122’364
 
-121'846
+123’064
 
 13
 
-125'033
+126’283
 
-125'762
+127’020
 
-126'491
+127’756
 
-127'219
+128’491
 
-127'948
+129’227
 
 14
 
-133'961
+135’301
 
-134'742
+136’089
 
-135'523
+136’878
 
-136'303
+137’666
 
-137'084
+138’455
 
 15
 
-141'281
+142’694
 
-142'105
+143’526
 
-142'928
+144’357
 
-143'752
+145’190
 
-144'575
+146’021
 
 16
 
-148'521
+150’006
 
-149'387
+150’881
 
-150'253
+151’756
 
-151'119
+152’630
 
-151'984
+153’504
 
 17
 
-155'715
+157’272
 
-156'623
+158’189
 
-157'530
+159’105
 
-158'438
+160’022
 
-159'346
+160’939
 
 2
