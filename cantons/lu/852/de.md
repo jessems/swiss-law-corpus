@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "852"
 title: "Vollzugsverordnung zum Bundesgesetz über die Heimarbeit"
 lang: "de"
-version: "2004-04-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/852/versions/2387/show_as_json"
+version: "2019-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/852/versions/3362/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11055"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung<br>zum Bundesgesetz über die Heimarbeit
 
-vom 11.03.1983 (Stand 01.04.2004)
+vom 11.03.1983 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### § 1 \* Vollzugsbehörde
 
-<sup>1</sup> Die Dienststelle Wirtschaft und Arbeit ist zuständig für alle Aufgaben, die das Bundesgesetz über die Heimarbeit vom 20. März 1981[^2] der kantonalen Vollzugsbehörde zuweist.
+<sup>1</sup> Das Geschäftsfeld Wirtschaft und Arbeit des Sozialversicherungszentrums ist zuständig für alle Aufgaben, die das Bundesgesetz über die Heimarbeit vom 20. März 1981[^2] der kantonalen Vollzugsbehörde zuweist. \*
 
 ###### § 2 Vollzugsaufgaben
 
@@ -39,7 +39,7 @@ beschliesst:
 
 ###### § 3 \* Rechtsmittel
 
-<sup>1</sup> Die Entscheide der Dienststelle Wirtschaft und Arbeit können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^3] angefochten werden.
+<sup>1</sup> Die Entscheide des Geschäftsfeldes Wirtschaft und Arbeit können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^3] angefochten werden. \*
 
 ###### § 4 Aufhebung bisherigen Rechts
 
@@ -57,8 +57,10 @@ G 1983 57
 |---|---|---|---|---|
 | Erlass | 11.03.1983 | 11.03.1983 | Erstfassung | G 1983 57 |
 | § 1 | 23.03.2004 | 01.04.2004 | geändert | G 2004 246 |
+| § 1 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | G 2018-082 |
 | § 2 Abs. 1, e. | 23.03.2004 | 01.04.2004 | geändert | G 2004 246 |
 | § 3 | 23.03.2004 | 01.04.2004 | geändert | G 2004 246 |
+| § 3 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | G 2018-082 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -68,6 +70,8 @@ G 1983 57
 | 23.03.2004 | 01.04.2004 | § 1 | geändert | G 2004 246 |
 | 23.03.2004 | 01.04.2004 | § 2 Abs. 1, e. | geändert | G 2004 246 |
 | 23.03.2004 | 01.04.2004 | § 3 | geändert | G 2004 246 |
+| 20.11.2018 | 01.01.2019 | § 1 Abs. 1 | geändert | G 2018-082 |
+| 20.11.2018 | 01.01.2019 | § 3 Abs. 1 | geändert | G 2018-082 |
 
 [^1]: SR 822.31
 [^2]: SR 822.31
