@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/461"
 title: "Verordnung vom 23. Mai 2012 über die Förderung von Sport und Bewegung (Sportförderungsverordnung, SpoFöV)"
 short: "SpoFöV"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-461-20180101-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-461-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 415.01
 
 (Sportförderungsverordnung, SpoFöV)
-vom 23. Mai 2012 (Stand am 1. Januar 2018)
+vom 23. Mai 2012 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Sportförderungsgesetz vom 17. Juni 20111 (SpoFöG),
@@ -1642,7 +1642,8 @@ die Kostenbeteiligung höher sein.
 
 Buchstaben a und b sowie 2 und 3 sinngemäss.
 
-4. Titel: Doping
+4. Titel: Fairness und Sicherheit34
+1. Kapitel: Doping35
 Art. 73
 
 Nationale Agentur zur Bekämpfung von Doping
@@ -1664,18 +1665,29 @@ schaft in internationalen Organisationen gehören nicht zum Auftrag.
 5 Das BASPO beaufsichtigt die Institution bei der Wahrnehmung der ihr übertrage-
 
 nen Aufgaben. Bei Streitigkeiten aus dem Leistungsvertrag erlässt es eine Verfügung.
+34
+35
+
+24
+
+Fassung gemäss Anhang 2 Ziff. II 1 der Geldspielverordnung vom 7. Nov. 2018, in Kraft
+seit 1. Jan. 2019 (AS 2018 5155).
+Eingefügt durch Anhang 2 Ziff. II 1 der Geldspielverordnung vom 7. Nov. 2018, in Kraft
+seit 1. Jan. 2019 (AS 2018 5155).
+
+Sportförderungsverordnung
+
 Art. 74
+
+415.01
 
 Verbotene Mittel und Methoden
 
 1 Verbotene Dopingmittel im Sinne von Artikel 19 Absatz 3 SpoFöG sind:
 
 a.
-24
 
 die im Anhang aufgeführten Stoffe;
-
-Sportförderungsverordnung
 
 b.
 
@@ -1688,8 +1700,6 @@ die Salze, Ester und Ether der optischen Isomere; und
 d.
 
 Präparate, die diese Stoffe enthalten.
-
-415.01
 
 2 Verbotene Methoden im Sinne von Artikel 19 Absatz 3 SpoFöG sind die im An-
 
@@ -1751,17 +1761,18 @@ kontrollierten Personen ist zu schützen.
 4 Kontrollen, die Eingriffe in den Körper der Athletin oder des Athleten beinhalten,
 
 wie Blut- oder Gewebeentnahmen, müssen durch Personen durchgeführt werden,
-welche die zum Eingriff erforderlichen Kenntnisse im Rahmen einer Berufsausbildung erworben haben.
-5 Die Verfahren, das Material und der Transport ins Analyselabor müssen dem
-
-internationalen Standard entsprechen.
 
 25
 
 415.01
-Art. 77
 
 Sport und Bewegung
+
+welche die zum Eingriff erforderlichen Kenntnisse im Rahmen einer Berufsausbildung erworben haben.
+5 Die Verfahren, das Material und der Transport ins Analyselabor müssen dem
+
+internationalen Standard entsprechen.
+Art. 77
 
 Analyse und Verwendung der Analyseresultate
 
@@ -1834,6 +1845,8 @@ bekämpfen.
 
 26
 
+Sportförderungsverordnung
+
 a.
 
 die Persönlichkeitsrechte Dritter nicht beeinträchtigt werden; und
@@ -1842,9 +1855,42 @@ b.
 
 der Zweck der Strafuntersuchung nicht gefährdet wird.
 
-Sportförderungsverordnung
-
 415.01
+
+2. Kapitel:36 Manipulation von Sportwettkämpfen
+Art. 78a
+1 Das BASPO beteiligt sich an der Koordination der Massnahmen zur Bekämpfung
+
+der Manipulation von Sportwettkämpfen.
+2 Es trifft in seinem Zuständigkeitsbereich die erforderlichen Massnahmen, insbe-
+
+sondere in den Bereichen Ausbildung, Prävention und Beratung.
+3 Es gewährt Finanzhilfen nur an Sportorganisationen, die in ihrem Bereich über
+
+Regeln und Verfahren verfügen, die dem jeweiligen Risiko angemessen sind und
+erlauben, die Manipulation von Sportwettbewerben zu bekämpfen. Insbesondere
+muss die Sportorganisation:
+a.
+
+den Mitgliedern der Organisation untersagen:
+1. Sportwetten auf eigene Wettkämpfe abzuschliessen,
+2. Insider-Informationen zu missbrauchen oder weiterzuverbreiten;
+
+b.
+
+die Mitglieder der Organisation für das Risiko einer Manipulation von
+Sportwettbewerben durch Ausbildung, Beratung, Dokumentation und Information sensibilisieren;
+
+c.
+
+vorsehen, dass die für einen Wettkampf vorgesehenen Kampfrichterinnen
+und Kampfrichter sowie Schiedsrichterinnen und Schiedsrichter zum spätestmöglichen Zeitpunkt benannt werden.
+
+4 Das
+
+BASPO kann Finanzhilfen an Sportorganisationen streichen oder kürzen,
+wenn diese ihre Meldepflichten nach Artikel 64 Absatz 2 des Geldspielgesetzes vom
+29. September 201737 verletzen.
 
 5. Titel: Vollzug
 Art. 79
@@ -1853,13 +1899,29 @@ Verfahren zur Ausrichtung von Finanzhilfen
 
 Unter Vorbehalt widersprechender Bestimmungen in Artikel 32 SpoFöG sowie
 abweichender Bestimmungen in den Artikeln 22–26 dieser Verordnung sind die
-Bestimmungen des 3. Kapitels des Subventionsgesetzes vom 5. Oktober 199034
+Bestimmungen des 3. Kapitels des Subventionsgesetzes vom 5. Oktober 199038
 anwendbar.
+
+36
+37
+38
+
+Eingefügt durch Anhang 2 Ziff. II 1 der Geldspielverordnung vom 7. Nov. 2018, in Kraft
+seit 1. Jan. 2019 (AS 2018 5155).
+SR 935.51
+SR 616.1
+
+27
+
+415.01
+
+Sport und Bewegung
+
 Art. 80
 
 Gebühren und Preise für Leistungen des BASPO
 
-1 …35
+1 …39
 2 Für Weiterbildungsstudiengänge nach Artikel 63 werden kostendeckende Gebüh-
 
 ren erhoben.
@@ -1880,51 +1942,28 @@ Aufhebung bisherigen Rechts
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Verordnung vom 21. Oktober 198736 über die Förderung von Turnen und
+Verordnung vom 21. Oktober 198740 über die Förderung von Turnen und
 Sport;
 
 2.
 
-Verordnung vom 14. Juni 197637 über Turnen und Sport an Berufsschulen;
+Verordnung vom 14. Juni 197641 über Turnen und Sport an Berufsschulen;
 
 3.
 
-Verordnung vom 21. Oktober 198738 über die Turn- und Sportlehrerausbildung an Hochschulen;
+Verordnung vom 21. Oktober 198742 über die Turn- und Sportlehrerausbildung an Hochschulen;
 
 4.
 
-Verordnung vom 17. Oktober 200139 über die Mindestanforderungen bei der
+Verordnung vom 17. Oktober 200143 über die Mindestanforderungen bei der
 Durchführung von Dopingkontrollen.
 
 Art. 82
 
 Änderung bisherigen Rechts
 
-…40
-34
-35
-36
-
-37
-38
-39
-
-SR 616.1
-Aufgehoben durch Art. 10 der V vom 15. Nov. 2017 über die Gebühren des Bundesamts
-für Sport, mit Wirkung seit 1. Jan. 2018 (AS 2017 6601).
-[AS 1987 1703, 1990 981, 1994 1392, 1996 3018, 1998 1472, 2000 2427 2966,
-2002 723 Anhang 2 Ziff. 2 4003, 2004 4593, 2005 257, 2006 4705 Ziff. II 28, 2007 4297
-5823 Ziff. I 3, 2011 5227 Ziff. I 4.2]
-[AS 1976 1403, 1998 1822 Art. 24 Abs. 1 Bst. e]
-[AS 1987 1464, 1996 2243 Ziff. I 22 3021]
-[AS 2001 2971, 2007 1469 Anhang 4 Ziff. 6]
-
-27
-
-415.01
+…44
 Art. 83
-
-Sport und Bewegung
 
 Übergangsbestimmungen
 
@@ -1935,19 +1974,43 @@ haben, werden nach bisherigem Recht zu Ende geführt und abgerechnet.
 2 J+S-Angebote der NG 7, die bei Inkraftsetzung dieser Verordnung bereits begon-
 
 nen haben, werden ab Inkraftsetzung dieser Verordnung nach den neuen Bestimmungen durchgeführt. Das BASPO kann mit den Organisatoren Vereinbarungen
+39
+40
+
+41
+42
+43
+44
+
+28
+
+Aufgehoben durch Art. 10 der V vom 15. Nov. 2017 über die Gebühren des Bundesamts
+für Sport, mit Wirkung seit 1. Jan. 2018 (AS 2017 6601).
+[AS 1987 1703, 1990 981, 1994 1392, 1996 3018, 1998 1472, 2000 2427 2966,
+2002 723 Anhang 2 Ziff. 2 4003, 2004 4593, 2005 257, 2006 4705 Ziff. II 28, 2007 4297
+5823 Ziff. I 3, 2011 5227 Ziff. I 4.2]
+[AS 1976 1403, 1998 1822 Art. 24 Abs. 1 Bst. e]
+[AS 1987 1464, 1996 2243 Ziff. I 22 3021]
+[AS 2001 2971, 2007 1469 Anhang 4 Ziff. 6]
+Die Änderungen können unter AS 2012 3967 konsultiert werden.
+
+Sportförderungsverordnung
+
+415.01
+
 über eine pauschalisierte Unterstützung abschliessen. Diese Vereinbarungen haben
-Gültigkeit bis längstens zum 30. September 201441.
+Gültigkeit bis längstens zum 30. September 201445.
 3 Der Rahmenlehrplan nach Artikel 53 ist innert zwei Jahren nach Inkrafttreten
 
 dieser Verordnung zu erlassen. Die Lehrpläne Sport sind innert zwei Jahren nach
 Inkrafttreten des Rahmenlehrplans zu erlassen.
-Art. 83a42
+Art. 83a46
 
 Übergangsbestimmung zur Änderung vom 20. August 2014
 
 Die Vereinbarungen nach Artikel 83 Absatz 2 sind längstens bis zum 31. Dezember
 2015 gültig.
-Art. 83b43
+Art. 83b47
 
 Übergangbestimmung zur Änderung vom 11. September 2015
 
@@ -1959,23 +2022,22 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2012 in Kraft.
 
-40
-41
-42
-43
+45
+46
+47
 
-28
-
-Die Änderungen können unter AS 2012 3967 konsultiert werden.
 S. auch: Art. 83a.
 Eingefügt durch Ziff. I der V vom 20. Aug. 2014, in Kraft seit 1. Okt. 2014
 (AS 2014 2841).
 Eingefügt durch Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015
 (AS 2015 3701).
 
-Sportförderungsverordnung
+29
 
 415.01
+
+Sport und Bewegung
+
 Anhang
 (Art. 74)
 
@@ -1988,23 +2050,23 @@ klinischen Entwicklungen, zurückgezogene Arzneimittel, Designer-Drogen, Veterin
 
 2. Anabolika und andere anabol wirkende Substanzen
 a. Exogene anabol-androgene Steroide
-1-Androstendiol (5-androst-1-en-3β,17β-diol), 1-Androstendion (5-androst-1en-3,17-dion), Bolandiol (estr-4-en-3β,17β-diol), Bolasteron, Boldenon, Boldion
-(androsta-1,4-dien-3,17-dion), Calusteron, Clostebol, Danazol (17-ethynyl-17βhydroxyandrost-4-eno[2,3-d]isoxazol), Dehydrochlormethyltestosteron (4-chloro17β-hydroxy-17-methylandrosta-1,4-dien-3-on), Desoxymethyltestosteron (17methyl-5-androst-2-en-17β-ol), Drostanolon, Ethylestrenol (19-nor-17-pregn-4en-17-ol), Fluoxymesteron, Formebolon, Furazabol (17β-hydroxy-17-methyl5-androstano[2,3-c]-furazan),
+1-Androstendiol (5-androst-1-en-3,17-diol), 1-Androstendion (5-androst-1en-3,17-dion), Bolandiol (estr-4-en-3,17-diol), Bolasteron, Boldenon, Boldion
+(androsta-1,4-dien-3,17-dion), Calusteron, Clostebol, Danazol (17-ethynyl-17hydroxyandrost-4-eno[2,3-d]isoxazol), Dehydrochlormethyltestosteron (4-chloro17-hydroxy-17-methylandrosta-1,4-dien-3-on), Desoxymethyltestosteron (17methyl-5-androst-2-en-17-ol), Drostanolon, Ethylestrenol (19-nor-17-pregn-4en-17-ol), Fluoxymesteron, Formebolon, Furazabol (17-hydroxy-17-methyl5-androstano[2,3-c]-furazan),
 Gestrinon,
 4-Hydroxytestosteron
-(4,17βdihydroxy-androst-4-en-3-on), Mestanolon, Mesterolon, Metenolon, Methandienon (17β-hydroxy-17-methylandrosta-1,4-dien-3-on), Methandriol, Methasteron (2,17-dimethyl-5-androstan-3-on-17β-ol), Methyldienolon (17β-hydroxy17-methylestra-4,9-dien-3-on), Methyl-1-testosteron (17β-hydroxy-17-methyl5-androst-1-en-3-on), Methylnortestosteron (17β-hydroxy-17-methylestr-4-en3-on), Methyltestosteron, Metribolon (Methyltrienolon 17β-hydroxy-17methylestra-4,9,11-trien-3-on), Miboleron, Nandrolon, 19-Norandrostendion
+(4,17dihydroxy-androst-4-en-3-on), Mestanolon, Mesterolon, Metenolon, Methandienon (17-hydroxy-17-methylandrosta-1,4-dien-3-on), Methandriol, Methasteron (2,17-dimethyl-5-androstan-3-on-17-ol), Methyldienolon (17-hydroxy17-methylestra-4,9-dien-3-on), Methyl-1-testosteron (17-hydroxy-17-methyl5-androst-1-en-3-on), Methylnortestosteron (17-hydroxy-17-methylestr-4-en3-on), Methyltestosteron, Metribolon (Methyltrienolon 17-hydroxy-17methylestra-4,9,11-trien-3-on), Miboleron, Nandrolon, 19-Norandrostendion
 (estr-4-en-3,17-dion), Norboleton, Norclostebol, Norethandrolon, Oxabolon,
-Oxandrolon, Oxymesteron, Oxymetholon, Prostanozol (17β-hydroxy-5αandrostano[3,2-c]pyrazol), Quinbolon, Stanozolol, Stenbolon, 1-Testosteron (17βhydroxy-5-androst-1-en-3-on), Tetrahydrogestrinon (18a-homo-pregna-4,9,11trien-17β-ol-3-on), Trenbolon
+Oxandrolon, Oxymesteron, Oxymetholon, Prostanozol (17-hydroxy-5androstano[3,2-c]pyrazol), Quinbolon, Stanozolol, Stenbolon, 1-Testosteron (17hydroxy-5-androst-1-en-3-on), Tetrahydrogestrinon (18a-homo-pregna-4,9,11trien-17-ol-3-on), Trenbolon
 b. Endogene anabol androgene Steroide
-Androstendiol (androst-5-en-3,17-diol), Androstendion (androst-4-en-3,17dion), Dihydrotestosteron (17β-hydroxy-5-androstan-3-on), Prasteron (Dehydroepiandrosteron, DHEA), Testosteron
+Androstendiol (androst-5-en-3,17-diol), Androstendion (androst-4-en-3,17dion), Dihydrotestosteron (17-hydroxy-5-androstan-3-on), Prasteron (Dehydroepiandrosteron, DHEA), Testosteron
 c. Andere anabol wirkende Substanzen
 Clenbuterol, selektive Androgen-Rezeptor-Modulatoren (SARMs), Tibolon, Zeranol, Zilpaterol.
 
-29
+30
+
+Sportförderungsverordnung
 
 415.01
-
-Sport und Bewegung
 
 3. Erythropoiese stimulierende Substanzen
 Die folgenden Substanzen sowie ihre Releasingfaktoren:
@@ -2046,11 +2108,11 @@ Clomifen, Cyclofenil, Fulvestrant.
 11. Myostatinhemmer
 Stamulumab
 
-30
-
-Sportförderungsverordnung
+31
 
 415.01
+
+Sport und Bewegung
 
 12. Metabolische Modulatoren
 Agonisten der Peroxisom Proliferator aktivierte Rezeptoren δ (PPARδ) (z.B. GW
@@ -2071,10 +2133,4 @@ Verfälschung oder versuchte Verfälschung mit dem Ziel, die Integrität und Gü
 3. Gendoping
 Übertragung von Nukleinsäuren oder Nukleinsäurensequenzen und/oder die Verwendung von normalen oder genetisch modifizierten Zellen.
 
-31
-
-415.01
-
 32
-
-Sport und Bewegung
