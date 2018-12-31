@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "721.11"
 title: "Bauverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/721.11/versions/1207/show_as_json"
+version: "2019-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/721.11/versions/1244/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2471"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Bauverordnung
 
 (BauV)
 
-vom 02.12.2003 (Stand 01.01.2018)
+vom 02.12.2003 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 
@@ -188,6 +188,14 @@ verordnet:
 
 <sup>1</sup> Die gleiche Vorschrift wie für die unterirdischen Bauten gilt auch für Ablagerungen und Aufschichtungen von Baumaterialien, Heu, Streue, Holz und dergleichen bis zu einer Höhe von 1,20 m; überschreiten sie diese Höhe, vergrössert sich der Abstand um die Mehrhöhe.
 
+## (1.3.) 3. Abschnitt: Weilerzonen \*
+
+###### Art. 19a \* Bestehende Bruttogeschossfläche
+
+<sup>1</sup> Die Berechnung der bestehenden Bruttogeschossfläche richtet sich nach der Bundesgesetzgebung[^3].
+
+<sup>2</sup> Der massgebliche Vergleichszustand für die Beurteilung des Erweiterungspotenzials ist die bestehende Bruttogeschossfläche des Gebäudes im Zeitpunkt des Inkrafttretens dieser Bestimmung.
+
 # (2.) 2. Kapitel: Landumlegung und Grenzbereinigung
 
 ###### Art. 20 Vorprüfung des Umlegungsperimeters
@@ -198,7 +206,7 @@ verordnet:
 
 <sup>1</sup> Die Versammlung der betroffenen Grundeigentümerinnen und Grundeigentümer wählt eine Vollzugskommission als ausführendes Organ, bestehend aus drei bis sieben Mitgliedern. Die Vollzugskommission trifft u.a. alle Bewertungsentscheide. In die Vollzugskommission können auch an der Baulandumlegung nicht direkt Beteiligte gewählt werden. Die Versammlung und die Kommission fassen ihre Beschlüsse nach der Mehrheit der Stimmenden.
 
-<sup>2</sup> Sind alle Beteiligten mit der geplanten Umlegung einverstanden, so können sie eine Baulandumlegung nach Vereinbarung[^3] durchführen.
+<sup>2</sup> Sind alle Beteiligten mit der geplanten Umlegung einverstanden, so können sie eine Baulandumlegung nach Vereinbarung[^4] durchführen.
 
 <sup>3</sup> Kommt nach dem Einleitungsbeschluss weder eine Umlegung nach Vereinbarung noch die Bestellung eines Vollzugsorgans gemäss Abs. 1 zustande, so kann der Gemeinderat die Durchführung von Amtes wegen anordnen. Er beauftragt in diesem Falle eine oder mehrere Personen mit den Aufgaben des Vollzugsorgans. Die beteiligten Grundeigentümerinnen und Grundeigentümer sind dazu anzuhören.
 
@@ -239,7 +247,7 @@ verordnet:
 
 ###### Art. 26 Bereinigung der Rechte und Lasten
 
-<sup>1</sup> Dienstbarkeiten, Grundlasten, Vor- und Anmerkungen können aufgehoben, geändert oder auf neue Grundstücke verlegt werden. Für die Ordnung der Grundpfandverhältnisse finden die vom ZGB für die Güterzusammenlegungen aufgestellten Bestimmungen[^4] Anwendung.
+<sup>1</sup> Dienstbarkeiten, Grundlasten, Vor- und Anmerkungen können aufgehoben, geändert oder auf neue Grundstücke verlegt werden. Für die Ordnung der Grundpfandverhältnisse finden die vom ZGB für die Güterzusammenlegungen aufgestellten Bestimmungen[^5] Anwendung.
 
 <sup>2</sup> Die Bereinigung der Rechte und Lasten ist Bestandteil der Neuzuteilung.
 
@@ -269,7 +277,7 @@ verordnet:
 
 <sup>3</sup> Die Kosten für die Baulandumlegung tragen die beteiligten Grundeigentümerinnen und Grundeigentümer nach Massgabe der erhaltenen Vorteile. Die Gemeinde hat sich darüber hinaus an den Umlegungskosten zu beteiligen, wenn die Umlegung einem überwiegenden öffentlichen Interesse dient.
 
-<sup>4</sup> Für die Umlegungskosten und die Ausgleichszahlungen besteht ohne Eintrag im Grundbuch zugunsten der Gemeinschaft der beteiligten Grundeigentümerinnen und Grundeigentümer ein gesetzliches Grundpfandrecht, das allen anderen Pfandrechten vorgeht. Dieses Pfandrecht kann an eine andere Gläubigerin oder an einen anderen Gläubiger abgetreten werden. Pfandrechte im Betrag von über 1'000 Franken stehen unter dem Vorbehalt des Schutzes gutgläubiger Dritter gemäss Art. 836 Abs. 2 ZGB[^5]. \*
+<sup>4</sup> Für die Umlegungskosten und die Ausgleichszahlungen besteht ohne Eintrag im Grundbuch zugunsten der Gemeinschaft der beteiligten Grundeigentümerinnen und Grundeigentümer ein gesetzliches Grundpfandrecht, das allen anderen Pfandrechten vorgeht. Dieses Pfandrecht kann an eine andere Gläubigerin oder an einen anderen Gläubiger abgetreten werden. Pfandrechte im Betrag von über 1'000 Franken stehen unter dem Vorbehalt des Schutzes gutgläubiger Dritter gemäss Art. 836 Abs. 2 ZGB[^6]. \*
 
 <sup>5</sup> Die Betroffenen können innert der Auflagefrist bei der Vollzugskommission Einsprache erheben. Die eingegangenen Einsprachen erledigt die Vollzugskommission soweit möglich auf dem Wege der Verständigung. Über unerledigte Einsprachen entscheidet das Obergericht.
 
@@ -313,7 +321,7 @@ verordnet:
 
 ###### Art. 35
 
-<sup>1</sup> Die kantonalen und kommunalen Behörden beugen möglichen Beeinträchtigungen schützenswerter Biotope[^6] und Verletzungen der Artenschutzbestimmungen von Art. 20 NHV vor.
+<sup>1</sup> Die kantonalen und kommunalen Behörden beugen möglichen Beeinträchtigungen schützenswerter Biotope[^7] und Verletzungen der Artenschutzbestimmungen von Art. 20 NHV vor.
 
 <sup>2</sup> Biotope werden entsprechend ihrer Dimension und Bedeutung entweder im Rahmen der kantonalen Schutzzonenplanung (Naturschutzzonen gemäss Art. 83 Baugesetz) oder aber im Rahmen des Einzelobjektschutzes gemäss Art. 86 Baugesetz in Verbindung mit Art. 34 dieser Verordnung geschützt.
 
@@ -321,7 +329,7 @@ verordnet:
 
 ###### Art. 36 Fachstellen
 
-<sup>1</sup> Das Departement Bau und Umwelt bezeichnet eine Fachstelle für Natur und Landschaft[^7]. \*
+<sup>1</sup> Das Departement Bau und Umwelt bezeichnet eine Fachstelle für Natur und Landschaft[^8]. \*
 
 ###### Art. 37 Zuständigkeiten
 
@@ -352,7 +360,7 @@ verordnet:
 
 <sup>2</sup> Betreffen Vorhaben nur Teile einer bestehenden Baute oder Anlage, sind sie ebenfalls bewilligungspflichtig, sofern sie baupolizeilich oder in ihren Auswirkungen auf die Umwelt erheblich sind. Die Bewilligungspflicht erstreckt sich grundsätzlich auch auf provisorische oder mit dem Baugrund nicht fest verbundene Bauten und Anlagen.
 
-<sup>3</sup> Häusergruppen und Weiler[^8] sind hinsichtlich der Baubewilligungspflicht den Ortsbildschutzzonen nationaler Bedeutung gleichgestellt.
+<sup>3</sup> Häusergruppen und Weiler[^9] sind hinsichtlich der Baubewilligungspflicht den Ortsbildschutzzonen nationaler Bedeutung gleichgestellt.
 
 ###### Art. 39 Nicht bewilligungspflichtige Vorhaben
 
@@ -383,8 +391,8 @@ verordnet:
 - b) Bauten und Anlagen, die nicht länger als sechs Monate am gleichen Ort aufgestellt bleiben (Festhütten, Zirkuszelte, Tribünen usw.), zu beachten ist dabei Art. 15;
 - c) einzelne Kleinstbauten (Kleintierställe, Fahrradunterstände, Werkzeughäuschen, Hütte für hobbymässige Gartenbewirtschaftung oder Tierhaltung, usw.) von höchstens 2,50 m Gesamthöhe und einer Grundfläche von höchstens 6 m²;
 - d) \* Dachflächenfenster (maximal eines je Dachfläche von höchstens 1,50 m² aussen gemessener Fläche);
-- e) Ersatz von Fenstern, sofern damit keine gegen aussen sichtbaren Veränderungen verbunden sind;
-- f) \* in Dachflächen integrierte, nicht reflektierende Anlagen zur Nutzung von Sonnenenergie bis maximal 30 m².
+- e) Ersatz von Fenstern, sofern damit keine gegen aussen sichtbaren Veränderungen verbunden sind.
+- f) \* …
 
 <sup>4</sup> Die Errichtung von baubewilligungsfreien Bauten und Anlagen entbindet nicht von der Einhaltung aller übrigen Vorschriften, insbesondere der Gestaltungs-, Grenzabstands- und Immissionsvorschriften. Die Befreiung erstreckt sich auf die Pflicht zur Einreichung eines Baugesuchs sowie auf die Visierung und öffentliche Bekanntmachung des Vorhabens. Falls notwendig, trifft die Gemeindebaubehörde nach Anhörung der Betroffenen die erforderlichen Anordnungen.
 
@@ -394,9 +402,19 @@ verordnet:
 
 <sup>1</sup> Die auf dem Baugrundstück erforderlichen Bauplatzinstallationen (Baubaracken, Bautafeln bis zu einer Grösse von 5 m², Krane, Wasser-, Strom- und Telefonanschlüsse, Toilettenanlagen und dergleichen) gelten mit der Erteilung der Bewilligung für die Dauer der Bauausführung als bewilligt und sind somit von der selbständigen Bewilligungspflicht befreit.
 
-<sup>2</sup> Vorbehalten bleiben die Bewilligungspflicht nach dem Gesetz über die Staatsstrassen[^9] sowie eine allfällige Zustimmung für die Inanspruchnahme öffentlichen Grundes.
+<sup>2</sup> Vorbehalten bleiben die Bewilligungspflicht nach dem Gesetz über die Staatsstrassen[^10] sowie eine allfällige Zustimmung für die Inanspruchnahme öffentlichen Grundes.
 
 <sup>3</sup> Die Baubehörden können im Rahmen des Baubewilligungsverfahrens verlangen, dass ein Bauinstallationsplan zur Genehmigung eingereicht wird.
+
+###### Art. 40a \* Solaranlagen
+
+<sup>1</sup> Solaranlagen auf Gebäuden in Gewerbezonen (GE) und Industriezonen (I) sind baubewilligungsfrei, auch wenn sie die Dachfläche im rechten Winkel um mehr als 20 cm überragen.
+
+<sup>2</sup> Solaranlagen auf Gebäuden in kommunalen Ortsbildschutzzonen und Ortsbildschutzzonen nationaler Bedeutung unterstehen der Baubewilligungspflicht.
+
+<sup>3</sup> Baubewilligungsfreie Solaranlagen sind vor der Ausführung der Baubewilligungsbehörde mit einem kantonalen Formular zu melden. Der Meldung sind ein Situationsplan, eine Dachaufsicht, ein Dachschnitt sowie ein Anlagenbeschrieb beizulegen.
+
+<sup>4</sup> Baubewilligungsfreie Solaranlagen dürfen ausgeführt werden, wenn die Baubewilligungsbehörde innert 30 Tagen nach Eingang der Meldung keine Einwände erhebt.
 
 ###### Art. 41 Projektänderungen
 
@@ -482,6 +500,8 @@ verordnet:
 - b) Neu = rot
 - c) Abbruch = gelb
 
+<sup>7</sup> Falls es zur Feststellung des ursprünglichen, rechtmässigen Zustands bei der Entfernung vorschriftswidriger Bauten im Sinne von Art. 108 des Baugesetzes notwendig ist, kann die zuständige Baubewilligungsbehörde die dafür erforderlichen Pläne und Unterlagen auf Kosten der oder des Fehlbaren anfertigen lassen. \*
+
 ###### Art. 48 Visierung
 
 <sup>1</sup> Bei der Visierung der Bauvorhaben nach Art. 102 Abs. 1 Baugesetz sind insbesondere die Gebäude- und Firsthöhe bzw. die Gesamthöhe der Anlage zusammen mit dem Niveaupunkt, dem massgeblichen Höhenbezugspunkt und der horizontalen Ausdehnung des Objektes, die Erdgeschosskote sowie Aufschüttungen und Abgrabungen über 1,20 m Höhe bzw. Tiefe deutlich zu markieren.
@@ -496,7 +516,7 @@ verordnet:
 
 ###### Art. 50 Durchführung der Koordination
 
-<sup>1</sup> Das Koordinationsorgan sorgt für die Einholung der notwendigen Entscheide und stellt sicher, dass die Entscheide widerspruchsfrei getroffen und mit einheitlicher Rechtsmittelbelehrung im Sinne von Art. 33 Abs. 4 des Bundesgesetzes über die Raumplanung[^10] versehen werden.
+<sup>1</sup> Das Koordinationsorgan sorgt für die Einholung der notwendigen Entscheide und stellt sicher, dass die Entscheide widerspruchsfrei getroffen und mit einheitlicher Rechtsmittelbelehrung im Sinne von Art. 33 Abs. 4 des Bundesgesetzes über die Raumplanung[^11] versehen werden.
 
 <sup>2</sup> Stellt das Koordinationsorgan Widersprüche fest, versucht sie, diese im direkten Kontakt mit den betroffenen Bewilligungsbehörden zu bereinigen. Sofern sich dies als notwendig erweist, lädt sie die entsprechenden Behörden zu einem Einigungsgespräch ein und sucht nach einer einvernehmlichen Lösung, die allen Vorschriften entspricht.
 
@@ -546,7 +566,7 @@ verordnet:
 
 ###### Art. 56 Durchführung des vereinfachten Verfahrens
 
-<sup>1</sup> Für das vereinfachte Baubewilligungsverfahren gelten die Erleichterungen gemäss Art. 104 Abs. 2 und 3 des Baugesetzes. Im Übrigen gelangen die allgemeinen Verfahrensbestimmungen zur Anwendung[^11].
+<sup>1</sup> Für das vereinfachte Baubewilligungsverfahren gelten die Erleichterungen gemäss Art. 104 Abs. 2 und 3 des Baugesetzes. Im Übrigen gelangen die allgemeinen Verfahrensbestimmungen zur Anwendung[^12].
 
 ###### Art. 57 Durchführung des Meldeverfahrens
 
@@ -609,17 +629,17 @@ verordnet:
 
 ###### Art. 64 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 25. Februar 1986 über Baubewilligungspflicht und -verfahren sowie über das Bauen ausserhalb der Bauzonen (Bauverordnung)[^12], wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 25. Februar 1986 über Baubewilligungspflicht und -verfahren sowie über das Bauen ausserhalb der Bauzonen (Bauverordnung)[^13], wird aufgehoben.
 
 ###### Art. 65 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^13]
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^14]
 
 Lf. Nr. / Abl. 852
 
 # Anhänge
 
-- [Anhang 1: Technische Erläuterungen](https://ar.clex.ch/api/annex_document_dictionaries/1247)
+- [Anhang 1: Technische Erläuterungen](https://ar.clex.ch/api/annex_document_dictionaries/1309)
 
 # Änderungstabelle - Nach Beschluss
 
@@ -645,6 +665,11 @@ Lf. Nr. / Abl. 852
 | 27.09.2016 | 30.09.2016 | Art. 27 Abs. 2 | geändert | 1321 / 2016, S. 1332 |
 | 27.09.2016 | 30.09.2016 | Art. 36 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
 | 12.12.2017 | 01.01.2018 | Art. 29 Abs. 4 | geändert | 1349 / 2017, S. 1544 |
+| 18.12.2018 | 01.01.2019 | Titel 1.3. | eingefügt | 1372 / 2018, S. 1754 |
+| 18.12.2018 | 01.01.2019 | Art. 19a | eingefügt | 1372 / 2018, S. 1754 |
+| 18.12.2018 | 01.01.2019 | Art. 39 Abs. 3, f) | aufgehoben | 1372 / 2018, S. 1754 |
+| 18.12.2018 | 01.01.2019 | Art. 40a | eingefügt | 1372 / 2018, S. 1754 |
+| 18.12.2018 | 01.01.2019 | Art. 47 Abs. 7 | eingefügt | 1372 / 2018, S. 1754 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -653,6 +678,8 @@ Lf. Nr. / Abl. 852
 | Erlass | 02.12.2003 | 01.01.2004 | Erstfassung | 852 |
 | Art. 1 Abs. 2 | 05.07.2011 | 01.08.2011 | geändert | 1193/2011, 804 |
 | Art. 2 Abs. 3 | 05.07.2011 | 01.08.2011 | geändert | 1193/2011, 804 |
+| Titel 1.3. | 18.12.2018 | 01.01.2019 | eingefügt | 1372 / 2018, S. 1754 |
+| Art. 19a | 18.12.2018 | 01.01.2019 | eingefügt | 1372 / 2018, S. 1754 |
 | Art. 20 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 27 Abs. 2 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 28 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
@@ -668,19 +695,23 @@ Lf. Nr. / Abl. 852
 | Art. 39 Abs. 3, a) | 05.07.2011 | 01.08.2011 | geändert | 1193/2011, 804 |
 | Art. 39 Abs. 3, d) | 05.07.2011 | 01.08.2011 | geändert | 1193/2011, 804 |
 | Art. 39 Abs. 3, f) | 05.07.2011 | 01.08.2011 | geändert | 1193/2011, 804 |
+| Art. 39 Abs. 3, f) | 18.12.2018 | 01.01.2019 | aufgehoben | 1372 / 2018, S. 1754 |
+| Art. 40a | 18.12.2018 | 01.01.2019 | eingefügt | 1372 / 2018, S. 1754 |
 | Art. 46 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 47 Abs. 7 | 18.12.2018 | 01.01.2019 | eingefügt | 1372 / 2018, S. 1754 |
 | Art. 61 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: Baugesetz (bGS 721.1)
 [^2]: vgl. Art. 107 Baugesetz
-[^3]: Art. 30
-[^4]: Art. 802 ff. des Schweizerischen Zivilgesetzbuches (SR 210).
-[^5]: SR 210
-[^6]: Art. 14 der V über den Natur- und Heimatschutz (NHV; SR 451.1)
-[^7]: Art. 26 Abs. 1 NHV
-[^8]: Art. 85 Baugesetz
-[^9]: heute: Strassengesetz (StrG; bGS 731.11)
-[^10]: RPG (SR 700)
-[^11]: Art. 47 ff.
-[^12]: bGS 721.11 (If. Nr. 206)
-[^13]: 1. Januar 2004
+[^3]: Art. 42 der Raumplanungsverordnung (RPV; SR 700.1)
+[^4]: Art. 30
+[^5]: Art. 802 ff. des Schweizerischen Zivilgesetzbuches (SR 210).
+[^6]: SR 210
+[^7]: Art. 14 der V über den Natur- und Heimatschutz (NHV; SR 451.1)
+[^8]: Art. 26 Abs. 1 NHV
+[^9]: Art. 85 Baugesetz
+[^10]: heute: Strassengesetz (StrG; bGS 731.11)
+[^11]: RPG (SR 700)
+[^12]: Art. 47 ff.
+[^13]: bGS 721.11 (If. Nr. 206)
+[^14]: 1. Januar 2004
