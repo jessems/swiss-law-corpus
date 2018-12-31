@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "916.812"
 title: "Verordnung über den Tierschutz und die Hunde"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/100729/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/100731/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19633"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über den Tierschutz und die Hunde * (THV)
-vom 21.01.2009 (Stand 01.07.2018)
+vom 21.01.2009 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 42 des eidgenössischen Tierschutzgesetzes vom 16. Dezember 2005 (TSchG)1), die Artikel 13, 45 und 51 des Kantonalen Landwirtschaftsgesetzes vom 16. Juni 1997 (KLwG) 2) sowie die Artikel 5 Absatz 3, 6 Absatz 2, 9 Absatz 2 und 11 Absatz 2 des Hundegesetzes vom 27. März 2012 3),
@@ -71,24 +71,24 @@ Art. 4a *
 Behörde in Strafverfahren
 1. Bezeichnung
 1
-Als kantonale Behörde, der in Strafverfahren betreffend Tierschutzdelikte Parteirechte zukommen, wird der Dachverband Berner Tierschutzorganisationen
-(DBT) bezeichnet.
+Als kantonale Behörde, der in Strafverfahren betreffend Tierschutzdelikte Parteirechte zukommen, wird der Veterinärdienst bezeichnet. *
 2
 
-Der DBT steht in diesem Bereich unter der Aufsicht der Volkswirtschaftsdirektion und erstattet dieser jährlich Bericht über seine Tätigkeit.
+…*
+
 3
 
-Einzelheiten der Aufgabenerfüllung und der Aufsicht regelt eine Vereinbarung
-zwischen dem DBT und der Volkswirtschaftsdirektion.
+…*
+
 Art. 4b *
 2. Parteirechte
 1
-Der DBT hat im Rahmen von tierschutzrechtlichen Strafverfahren sämtliche
-Rechte einer Partei gemäss der Schweizerischen Strafprozessordnung vom 5.
-Oktober 2007 (Strafprozessordnung, StPO) 1). Ausgeschlossen ist die Anfechtung eines Entscheids hinsichtlich der ausgesprochenen Sanktion.
+Der Veterinärdienst hat im Rahmen von tierschutzrechtlichen Strafverfahren
+sämtliche Rechte einer Partei gemäss der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO) 1). Ausgeschlossen ist
+die Anfechtung eines Entscheids hinsichtlich der ausgesprochenen Sanktion. *
 2
 
-Der DBT kann jederzeit schriftlich oder mündlich zu Protokoll erklären, er verzichte auf die ihm zustehenden Parteirechte. Der Verzicht ist endgültig.
+Der Veterinärdienst kann jederzeit schriftlich oder mündlich zu Protokoll erklären, er verzichte auf die ihm zustehenden Parteirechte. Der Verzicht ist endgültig. *
 
 3 Zusammenarbeit mit Dritten
 Art. 5
@@ -100,6 +100,8 @@ b
 c
 d
 e
+f
+g
 1)
 
 die Gemeinden,
@@ -107,15 +109,13 @@ die Regierungsstatthalterinnen und Regierungsstatthalter,
 die Organe der Tierseuchenpolizei,
 die Organe der Fleisch- und der Lebensmittelkontrolle,
 das Jagdinspektorat und die Wildhut,
+das Fischereiinspektorat und die Fischereiaufsicht,
+das Naturschutzinspektorat.
 SR 312.0
 
 3
-f
-g
 
 916.812
-das Fischereiinspektorat und die Fischereiaufsicht,
-das Naturschutzinspektorat.
 
 Art. 6
 Beizug Privater
@@ -715,6 +715,11 @@ Beschluss
 17.05.2017
 17.05.2017
 23.05.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
 
 Inkrafttreten
 01.04.2009
@@ -750,6 +755,11 @@ Inkrafttreten
 01.07.2017
 01.07.2017
 01.07.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
@@ -785,6 +795,11 @@ Art. 32b Abs. 1b
 Titel T1
 Art. T1-1
 Art. 14 Abs. 3
+Art. 4a Abs. 1
+Art. 4a Abs. 2
+Art. 4a Abs. 3
+Art. 4b Abs. 1
+Art. 4b Abs. 2
 
 Änderung
 Erstfassung
@@ -820,6 +835,11 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
 
 BAG-Fundstelle
 09-19
@@ -855,6 +875,11 @@ BAG-Fundstelle
 17-025
 17-025
 18-043
+18-077
+18-077
+18-077
+18-077
+18-077
 
 916.812
 
@@ -868,7 +893,12 @@ Ingress
 Art. 1
 Art. 2 Abs. 2
 Art. 4a
+Art. 4a Abs. 1
+Art. 4a Abs. 2
+Art. 4a Abs. 3
 Art. 4b
+Art. 4b Abs. 1
+Art. 4b Abs. 2
 Art. 6 Abs. 2
 Art. 14 Abs. 3
 Art. 27 Abs. 2
@@ -903,7 +933,12 @@ Beschluss
 19.09.2012
 17.05.2017
 27.10.2010
+14.11.2018
+14.11.2018
+14.11.2018
 27.10.2010
+14.11.2018
+14.11.2018
 19.09.2012
 23.05.2018
 19.09.2012
@@ -938,7 +973,12 @@ Inkrafttreten
 01.01.2013
 01.07.2017
 01.01.2011
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2011
+01.01.2019
+01.01.2019
 01.01.2013
 01.07.2018
 01.01.2013
@@ -973,7 +1013,12 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+aufgehoben
+aufgehoben
 eingefügt
+geändert
+geändert
 geändert
 eingefügt
 geändert
@@ -1008,7 +1053,12 @@ BAG-Fundstelle
 12-92
 17-025
 10-102
+18-077
+18-077
+18-077
 10-102
+18-077
+18-077
 12-92
 18-043
 12-92
