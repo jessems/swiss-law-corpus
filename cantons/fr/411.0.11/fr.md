@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "411.0.11"
 title: "Reglement zum Gesetz über die obligatorische Schule"
 lang: "fr"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/19856/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/19859/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4583"
 format: "pdf"
 ---
 
 411.0.11
 Règlement de la loi sur la scolarité obligatoire (RLS)
-du 19.04.2016 (version entrée en vigueur le 01.08.2018)
+du 19.04.2016 (version entrée en vigueur le 01.01.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'Accord intercantonal du 14 juin 2007 sur l'harmonisation de la scolarité
@@ -855,7 +855,6 @@ de 46 à 65 élèves
 411.0.11
 
 Scolarité obligatoire – R
-
 Nombre d'élèves
 
 Nombre de classes
@@ -997,7 +996,6 @@ de 738 à 758 élèves
 411.0.11
 
 Scolarité obligatoire – R
-
 Nombre d'élèves
 
 Nombre de classes
@@ -2590,8 +2588,9 @@ Les cercles scolaires ont jusqu'au 1 er août 2018 pour modifier les unités
 d'enseignement des 3H et 4H.
 Art. 157 Enseignement par demi-classe (art. 51)
 1
-Les directions d'établissement ont jusqu'au 1 er août 2018 pour organiser
-l'enseignement tel que le prescrit l'article 51.
+Les directions d'établissement ont jusqu'au 1 er août 2019 pour organiser
+l'enseignement des activités créatrices et de l'économie familiale tel que le
+prescrit l'article 51 al. 1.
 Art. 158 Abrogations
 1
 Sont abrogés:
@@ -2608,7 +2607,6 @@ des responsables des écoles enfantines et primaires (RSF 415.4.21);
 f)
 l'ordonnance du 27 juin 2006 fixant le montant des indemnités des adjoints et adjointes de direction dans les cycles d'orientation (RSF
 415.4.22);
-
 52
 
 411.0.11
@@ -2643,7 +2641,6 @@ encore deux ans suivant l'entrée en vigueur du présent règlement.
 411.0.11
 
 Scolarité obligatoire – R
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
@@ -2657,6 +2654,7 @@ Elément touché
 19.04.2016
 19.04.2016
 19.04.2016
+18.12.2018
 
 Acte
 Art. 10
@@ -2666,6 +2664,7 @@ Art. 13
 Art. 14
 Art. 15
 Art. 16
+Art. 157 al. 1
 
 Type de
 modification
@@ -2677,6 +2676,7 @@ introduit
 introduit
 introduit
 introduit
+modifié
 
 Entrée en
 vigueur
@@ -2688,6 +2688,7 @@ vigueur
 01.08.2018
 01.08.2018
 01.08.2018
+01.01.2019
 
 Source (ROF depuis 2002)
 
@@ -2701,6 +2702,7 @@ vigueur
 01.08.2018
 01.08.2018
 01.08.2018
+01.01.2019
 
 Source (ROF depuis 2002)
 
@@ -2712,6 +2714,7 @@ Source (ROF depuis 2002)
 2016_061
 2016_061
 2016_061
+2018_127
 
 Tableau des modifications – Par article
 Elément touché
@@ -2723,6 +2726,7 @@ Art. 13
 Art. 14
 Art. 15
 Art. 16
+Art. 157 al. 1
 
 Type de
 modification
@@ -2734,6 +2738,7 @@ introduit
 introduit
 introduit
 introduit
+modifié
 
 Adoption
 19.04.2016
@@ -2744,6 +2749,7 @@ Adoption
 19.04.2016
 19.04.2016
 19.04.2016
+18.12.2018
 
 54
 
@@ -2755,3 +2761,4 @@ Adoption
 2016_061
 2016_061
 2016_061
+2018_127

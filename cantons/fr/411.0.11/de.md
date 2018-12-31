@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.0.11"
 title: "Reglement zum Gesetz über die obligatorische Schule"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/19856/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/19859/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4583"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 411.0.11
 Reglement zum Gesetz über die obligatorische Schule
 (SchR)
-vom 19.04.2016 (Fassung in Kraft getreten am 01.08.2018)
+vom 19.04.2016 (Fassung in Kraft getreten am 01.01.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die interkantonale Vereinbarung vom 14. Juni 2007 über die
@@ -793,7 +793,6 @@ Die Anzahl Klassen jedes Schulkreises oder jeder Schule im Sinne von Artikel 50 
 411.0.11
 
 Obligatorische Schule – R
-
 Anzahl Schüler/innen
 
 Anzahl Klassen
@@ -907,7 +906,6 @@ Anzahl Klassen
 411.0.11
 
 Obligatorische Schule – R
-
 Anzahl Schüler/innen
 
 Anzahl Klassen
@@ -2698,7 +2696,8 @@ Art. 156 Wöchentliche Unterrichtszeit (Art. 30 und 35)
 Die Schulkreise müssen bis 1. August 2018 die Anzahl Unterrichtslektionen der 3H und 4H anpassen.
 Art. 157 Halbklassenunterricht (Art. 51)
 1
-Die Schulleitungen müssen bis 1. August 2018 den Unterricht gemäss Artikel 51 organisieren.
+Die Schulleitungen müssen den Unterricht in den gestalterischen Fächern
+und der Hauswirtschaft bis 1. August 2019 gemäss Artikel 51 Abs. 1 organisieren.
 Art. 158 Aufhebung bisherigen Rechts
 1
 Aufgehoben werden:
@@ -2721,7 +2720,6 @@ h) der Beschluss vom 7. Juni 1982 über die Einrichtung eines Koordinationsaussc
 i)
 das Reglement vom 7. Januar 1986 des Fonds der Schüleraustausche
 (SGF 417.16).
-
 56
 
 411.0.11
@@ -2743,7 +2741,6 @@ Inkrafttreten dieses Reglements das bisherige Recht gilt.
 411.0.11
 
 Obligatorische Schule – R
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 19.04.2016
@@ -2754,6 +2751,7 @@ Beschluss
 19.04.2016
 19.04.2016
 19.04.2016
+18.12.2018
 
 Berührtes Element
 Erlass
@@ -2764,6 +2762,7 @@ Art. 13
 Art. 14
 Art. 15
 Art. 16
+Art. 157 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -2774,6 +2773,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 Inkrafttreten
 01.08.2016
@@ -2784,6 +2784,7 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2018
+01.01.2019
 
 Quelle (ASF seit 2002)
 2016_061
@@ -2794,6 +2795,7 @@ Quelle (ASF seit 2002)
 2016_061
 2016_061
 2016_061
+2018_127
 
 Inkrafttreten
 01.08.2016
@@ -2804,6 +2806,7 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2018
+01.01.2019
 
 Quelle (ASF seit 2002)
 2016_061
@@ -2814,6 +2817,7 @@ Quelle (ASF seit 2002)
 2016_061
 2016_061
 2016_061
+2018_127
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -2825,6 +2829,7 @@ Art. 13
 Art. 14
 Art. 15
 Art. 16
+Art. 157 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -2835,6 +2840,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 Beschluss
 19.04.2016
@@ -2845,5 +2851,6 @@ Beschluss
 19.04.2016
 19.04.2016
 19.04.2016
+18.12.2018
 
 58
