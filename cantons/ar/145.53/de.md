@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "145.53"
 title: "Verordnung über den Anwaltstarif"
 lang: "de"
-version: "2013-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/145.53/versions/1181/show_as_json"
+version: "2019-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/145.53/versions/1228/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2312"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Anwaltstarif
 
-vom 14.03.1995 (Stand 01.01.2013)
+vom 14.03.1995 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 
@@ -235,7 +235,7 @@ verordnet:
 
 ###### Art. 24 Stundenansatz
 
-<sup>1</sup> Das Honorar beträgt Fr. 170.– je Stunde plus Mehrwertsteuer. \*
+<sup>1</sup> Das Honorar beträgt Fr. 200.– je Stunde plus Mehrwertsteuer. \*
 
 <sup>2</sup> Es ist insgesamt nicht höher als das nach Streitwert oder pauschal zu bemessende Honorar[^9].
 
@@ -283,6 +283,7 @@ Lf. Nr. / Abl. 555
 | 11.12.2012 | 01.01.2013 | Art. 13 Abs. 1, a) | geändert | 1241 / 2012, S. 1504 |
 | 11.12.2012 | 01.01.2013 | Art. 13 Abs. 2 | geändert | 1241 / 2012, S. 1504 |
 | 11.12.2012 | 01.01.2013 | Art. 14 Abs. 1 | geändert | 1241 / 2012, S. 1504 |
+| 26.09.2017 | 01.01.2019 | Art. 24 Abs. 1 | geändert | 1346 / 2017, S. 1217 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -296,6 +297,7 @@ Lf. Nr. / Abl. 555
 | Art. 16 Abs. 1 | 07.12.2010 | 01.01.2011 | geändert | 1180 / 2010, S. 1505 |
 | Art. 18 Abs. 1, b) | 07.12.2010 | 01.01.2011 | geändert | 1180 / 2010, S. 1505 |
 | Art. 24 Abs. 1 | 19.12.2006 | 01.01.2007 | geändert | 973 / 2006, S. 1125 |
+| Art. 24 Abs. 1 | 26.09.2017 | 01.01.2019 | geändert | 1346 / 2017, S. 1217 |
 
 [^1]: ZPO (bGS 231.1)
 [^2]: Art. 18 f.
