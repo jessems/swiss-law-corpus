@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.11"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft"
 lang: "de"
-version: "2018-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.11/versions/2259/show_as_json"
+version: "2019-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.11/versions/2584/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3700"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaf
 
 (Regierungs- und Verwaltungsorganisationsverordnung Basel-Landschaft, RVOV BL)
 
-Vom 19.12.2017 (Stand 01.07.2018)
+Vom 19.12.2017 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -40,7 +40,7 @@ beschliesst:
 - a. Bau- und Umweltschutzdirektion: Bau, Raumplanung, öffentlicher Verkehr, Umweltschutz, Energie.
 - b. Bildungs-, Kultur- und Sportdirektion: Bildung, Kultur, Sport, Jugend- und Behindertenangebote.
 - c. Finanz- und Kirchendirektion: Finanzen, Personal, Soziales, Gemeinden, Kirchen, Informatik.
-- d. Sicherheitsdirektion: Polizei, Bevölkerungsschutz, Motorfahrzeuge, Strafverfolgung und -vollzug, Migration, Zivilrecht.
+- d. \* Sicherheitsdirektion: Polizei, Bevölkerungsschutz, Motorfahrzeuge, Strafverfolgung und -vollzug, Migration, Einbürgerungen, Zivilrecht.
 - e. Volkswirtschafts- und Gesundheitsdirektion: Wirtschaftliche Entwicklung, Arbeit, Landwirtschaft, Wald und Wild, Gesundheit, Geoinformation.
 
 ###### § 2 Organisation der Direktionen
@@ -87,13 +87,13 @@ beschliesst:
 - e. Bauinspektorat;
 - f. Hochbauamt;
 - g. Lufthygieneamt beider Basel;
-- h. Sicherheitsinspektorat;
+- h. \* …
 - i. Tiefbauamt.
 
 <sup>2</sup> Die Dienststellen sind folgenden Bereichen zugeordnet:
 
 - a. Bereich Generalsekretariat;
-- b. Bereich Umwelt und Energie: umfassend das Amt für Umweltschutz und Energie, das Lufthygieneamt beider Basel und das Sicherheitsinspektorat;
+- b. \* Bereich Umwelt und Energie: umfassend das Amt für Umweltschutz und Energie sowie das Lufthygieneamt beider Basel;
 - c. Bereich Infrastruktur und Mobilität: umfassend das Tiefbauamt und das Amt für Industrielle Betriebe;
 - d. Bereich Immobilien: umfassend das Hochbauamt;
 - e. Bereich Raumentwicklung und Baubewilligung, umfassend das Amt für Raumplanung und das Bauinspektorat.
@@ -130,7 +130,8 @@ beschliesst:
 <sup>1</sup> Die Sicherheitsdirektion umfasst folgende Dienststellen:
 
 - a. Generalsekretariat;
-- b. Amt für Migration;
+- a<sup>bis</sup>. \* Amt für Justizvollzug;
+- b. \* Amt für Migration und Bürgerrecht;
 - c. Amt für Militär und Bevölkerungsschutz;
 - d. Jugendanwaltschaft;
 - e. Massnahmenzentrum für junge Erwachsene Arxhof;
@@ -140,14 +141,7 @@ beschliesst:
 - i. Staatsanwaltschaft;
 - j. Zivilrechtsverwaltung.
 
-<sup>2</sup> Die Dienststellen, ausgenommen der Rechtsdienst von Regierungsrat und Landrat, sind folgenden Bereichen zugeordnet:
-
-- a. Bereich Generalsekretariat;
-- b. Bereich Polizei: umfassend die Polizei Basel-Landschaft;
-- c. Bereich Sicherheit 1: umfassend das Amt für Migration, das Amt für Militär und Bevölkerungsschutz und die Motorfahrzeugkontrolle;
-- d. Bereich Sicherheit 2: umfassend die Jugendanwaltschaft und das Massnahmenzentrum für junge Erwachsene Arxhof;
-- e. Bereich Zivilrecht: umfassend die Zivilrechtsverwaltung;
-- f. Bereich Staatsanwaltschaft.
+<sup>2</sup> … \*
 
 ###### § 11 Volkswirtschafts- und Gesundheitsdirektion (VGD)
 
@@ -169,8 +163,15 @@ GS 2017.086
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 19.12.2017 | 01.01.2018 | Erlass | Erstfassung | GS 2017.086 |
+| 20.03.2018 | 01.01.2019 | § 10 Abs. 1, Bst. a<sup>bis</sup>. | eingefügt | GS 2018.024 |
+| 20.03.2018 | 01.01.2019 | § 10 Abs. 2, Bst. d. | geändert | GS 2018.024 |
 | 10.04.2018 | 01.07.2018 | § 8 Abs. 1, Bst. b. | aufgehoben | GS 2018.026 |
 | 10.04.2018 | 01.07.2018 | § 8 Abs. 1, Bst. f. | geändert | GS 2018.026 |
+| 10.04.2018 | 01.01.2019 | § 7 Abs. 1, Bst. h. | aufgehoben | GS 2018.027 |
+| 10.04.2018 | 01.01.2019 | § 7 Abs. 2, Bst. b. | geändert | GS 2018.027 |
+| 05.06.2018 | 01.01.2019 | § 1 Abs. 2, Bst. d. | geändert | GS 2018.040 |
+| 05.06.2018 | 01.01.2019 | § 10 Abs. 1, Bst. b. | geändert | GS 2018.040 |
+| 05.06.2018 | 01.01.2019 | § 10 Abs. 2, Bst. c. | geändert | GS 2018.040 |
 | 26.06.2018 | 01.07.2018 | § 11 Abs. 1, Bst. a. | geändert | GS 2018.048 |
 | 26.06.2018 | 01.07.2018 | § 11 Abs. 1, Bst. b. | geändert | GS 2018.048 |
 | 26.06.2018 | 01.07.2018 | § 11 Abs. 1, Bst. c. | geändert | GS 2018.048 |
@@ -179,14 +180,23 @@ GS 2017.086
 | 26.06.2018 | 01.07.2018 | § 11 Abs. 1, Bst. f. | geändert | GS 2018.048 |
 | 26.06.2018 | 01.07.2018 | § 11 Abs. 1, Bst. g. | geändert | GS 2018.048 |
 | 26.06.2018 | 01.07.2018 | § 11 Abs. 1, Bst. h. | geändert | GS 2018.048 |
+| 27.11.2018 | 01.01.2019 | § 10 Abs. 2 | aufgehoben | GS 2018.075 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 19.12.2017 | 01.01.2018 | Erstfassung | GS 2017.086 |
+| § 1 Abs. 2, Bst. d. | 05.06.2018 | 01.01.2019 | geändert | GS 2018.040 |
+| § 7 Abs. 1, Bst. h. | 10.04.2018 | 01.01.2019 | aufgehoben | GS 2018.027 |
+| § 7 Abs. 2, Bst. b. | 10.04.2018 | 01.01.2019 | geändert | GS 2018.027 |
 | § 8 Abs. 1, Bst. b. | 10.04.2018 | 01.07.2018 | aufgehoben | GS 2018.026 |
 | § 8 Abs. 1, Bst. f. | 10.04.2018 | 01.07.2018 | geändert | GS 2018.026 |
+| § 10 Abs. 1, Bst. a<sup>bis</sup>. | 20.03.2018 | 01.01.2019 | eingefügt | GS 2018.024 |
+| § 10 Abs. 1, Bst. b. | 05.06.2018 | 01.01.2019 | geändert | GS 2018.040 |
+| § 10 Abs. 2 | 27.11.2018 | 01.01.2019 | aufgehoben | GS 2018.075 |
+| § 10 Abs. 2, Bst. c. | 05.06.2018 | 01.01.2019 | geändert | GS 2018.040 |
+| § 10 Abs. 2, Bst. d. | 20.03.2018 | 01.01.2019 | geändert | GS 2018.024 |
 | § 11 Abs. 1, Bst. a. | 26.06.2018 | 01.07.2018 | geändert | GS 2018.048 |
 | § 11 Abs. 1, Bst. b. | 26.06.2018 | 01.07.2018 | geändert | GS 2018.048 |
 | § 11 Abs. 1, Bst. c. | 26.06.2018 | 01.07.2018 | geändert | GS 2018.048 |
@@ -196,5 +206,5 @@ GS 2017.086
 | § 11 Abs. 1, Bst. g. | 26.06.2018 | 01.07.2018 | geändert | GS 2018.048 |
 | § 11 Abs. 1, Bst. h. | 26.06.2018 | 01.07.2018 | geändert | GS 2018.048 |
 
-[^1]: GS 2017.083, SGS 140
-[^2]: GS 29.276, SGS 100
+[^1]: SGS 140
+[^2]: SGS 100
