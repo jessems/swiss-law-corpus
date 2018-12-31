@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "125.1"
 title: "Gesetz über Referendum und Initiative"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/82037/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/82039/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16639"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gesetz
 über Referendum und Initiative
-vom 27. November 1967 (Stand 1. Januar 2016)
+vom 27. November 1967 (Stand 1. Januar 2019)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 25. Januar 19661 Kenntnis genommen und
@@ -23,7 +23,7 @@ erlässt
 in Ausführung von Art. 45 bis 49 und von Art. 114 bis 130 der Kantonsverfassung
 vom 16. November 18902, des Grossratsbeschlusses betreffend teilweise Änderung
 der Kantonsverfassung zwecks Ermöglichung des Finanzreferendums (Nachtrag)
-vom 20. Januar 19243 und der Bundesgesetzgebung über Referendum und Initiative in eidgenössischen Angelegenheiten 4
+vom 20. Januar 19243 und der Bundesgesetzgebung über Referendum und Initiative in eidgenössischen Angelegenheiten4
 als Gesetz:5
 
 ERSTER TEIL: ALLGEMEINE BESTIMMUNGEN
@@ -35,8 +35,8 @@ Geltungsbereich
 
 Dieses Gesetz regelt Referendum und Initiative:
 a) in kantonalen Angelegenheiten;
-b) in eidgenössischen Angelegenheiten, soweit das Bundesrecht kantonales Recht
-vorbehält.6
+b) in eidgenössischen Angelegenheiten, soweit das Bundesrecht kantonales
+Recht vorbehält.6
 1
 
 Referendum und Initiative in den Gemeinden und in den öffentlich-rechtlichen
@@ -57,17 +57,14 @@ sGS 111.12.
 Art. 83 des BG über die politischen Rechte vom 17. Dezember 1976, SR 161.1; eidgV über die
 politischen Rechte vom 24. Mai 1978, SR 161.11.
 Abgekürzt RIG. nGS 5, 247; nGS 10–49; nGS 19–1; nGS 27–35; nGS 34–41. Vom Grossen
-Rat erlassen am 25. Oktober 1967; nach unbenützter Referendumsfrist rechtsgültig geworden
-am 27. November 1967; in Vollzug ab 1. Januar 1968.
-Art. 83 BG über die politischen Rechte vom 17. Dezember 1976, SR 161.1; eidgV über die
-politischen Rechte vom 24. Mai 1978, SR 161.11.
+Rat erlassen am 25. Oktober 1967; nach unbenützter Referendumsfrist rechtsgültig geworden am 27. November 1967; in Vollzug ab 1. Januar 1968.
+Art. 83 BG über die politischen Rechte vom 17. Dezember 1976, SR 161.1; eidgV über die politischen Rechte vom 24. Mai 1978, SR 161.11.
 Art. 36 ff., 90, 109 ff. und 121 ff. GG, sGS 151.2.
 
 nGS 5, 247
 
 125.1
-Für den katholischen und für den evangelischen Konfessionsteil gelten die von
-ihnen erlassenen Vorschriften. 8
+Für die als öffentlich-rechtliche Körperschaft anerkannten Religionsgemeinschaften gelten die von ihnen erlassenen Vorschriften. 8*
 3
 
 Art. 1bis*
@@ -198,8 +195,7 @@ Art. 7bis*
 
 2. Kantonsstrassenbau und Finanzierung des öffentlichen Verkehrs*
 
-Dem fakultativen Finanzreferendum unterstehen die Beschlüsse des Kantonsrates
-über:*
+Dem fakultativen Finanzreferendum unterstehen die Beschlüsse des Kantonsrates über:*
 a)* Projekte für den Bau von Kantonsstrassen, die eine einmalige neue Ausgabe
 zulasten des Kantons von mehr als Fr. 6 000 000.– zur Folge haben;
 b)* eine einmalige neue Ausgabe für einen Beitrag nach dem Gesetz über den öffentlichen Verkehr, der Kanton und politische Gemeinden zusammen mit
@@ -291,8 +287,7 @@ Art. 16
 
 Grundsatz
 
-Viertausend in kantonalen Angelegenheiten Stimmberechtigte können verlangen,
-dass ein dem fakultativen Referendum unterstehender Erlass der Volksabstimmung unterstellt wird.16
+Viertausend in kantonalen Angelegenheiten Stimmberechtigte können verlangen, dass ein dem fakultativen Referendum unterstehender Erlass der Volksabstimmung unterstellt wird.16
 1
 
 13
@@ -438,8 +433,7 @@ Das Stimmrecht darf nur bescheinigt werden, wenn der Bogen oder die Karte
 und die Unterschriften die Voraussetzungen von Art. 20 bis 22 dieses Gesetzes erfüllen.
 1
 
-Der Stimmregisterführer hat die Verweigerung von Stimmrechtsbescheinigungen
-auf dem Bogen oder auf der Karte in Stichworten zu begründen.
+Der Stimmregisterführer hat die Verweigerung von Stimmrechtsbescheinigungen auf dem Bogen oder auf der Karte in Stichworten zu begründen.
 2
 
 Wenn Stimmrechtsbescheinigungen verweigert worden sind, hat der Stimmregisterführer bei der Rückgabe darauf aufmerksam zu machen.
@@ -449,11 +443,11 @@ Art. 25*
 
 Einreichung des Begehrens
 
-Die Bogen und Karten mit dem Referendumsbegehren sind innert der Referendumsfrist dem zuständigen Departement 21, einzureichen.22
+Die Bogen und Karten mit dem Referendumsbegehren sind innert der Referendumsfrist dem zuständigen Departement21, einzureichen.22
 1
 
-Das zuständige Departement 23 vermerkt den Zeitpunkt der Einreichung sowie die
-Namen der Personen, welche die Bogen und Karten übergeben. Es bestätigt
+Das zuständige Departement23 vermerkt den Zeitpunkt der Einreichung sowie
+die Namen der Personen, welche die Bogen und Karten übergeben. Es bestätigt
 schriftlich die Einreichung des Begehrens.
 2
 
@@ -461,7 +455,7 @@ Art. 26*
 
 Behebung von Mängeln
 
-Das zuständige Departement 24 lässt Mängel, die im Zusammenhang mit der
+Das zuständige Departement24 lässt Mängel, die im Zusammenhang mit der
 Stimmrechtsbescheinigung stehen und nicht den Unterzeichnern zur Last gelegt
 werden können, vom Stimmregisterführer der Gemeinde beheben.
 1
@@ -496,8 +490,7 @@ Departement für Inneres und Militär; Art. 22 lit. a GeschR, sGS 141.3.
 
 125.1
 b) die Unterschriften auf Bogen und Karten, die nach Ablauf der Referendumsfrist eingereicht worden sind.
-Das zuständige Departement veröffentlicht im kantonalen Amtsblatt das Ergebnis
-der Prüfung und die Zahl der gültigen und der ungültigen Unterschriften, aufgeteilt nach politischen Gemeinden und Wahlkreisen.
+Das zuständige Departement veröffentlicht im kantonalen Amtsblatt das Ergebnis der Prüfung und die Zahl der gültigen und der ungültigen Unterschriften, aufgeteilt nach politischen Gemeinden und Wahlkreisen.
 3
 
 Art. 27bis*
@@ -653,7 +646,7 @@ Art. 38*
 
 Veröffentlichung
 
-Das zuständige Departement 29 veröffentlicht unverzüglich den Wortlaut des Initiativbegehrens samt Rückzugsermächtigung im kantonalen Amtsblatt. Es bezeichnet den Tag, an dem die Frist zur Einreichung abläuft.
+Das zuständige Departement29 veröffentlicht unverzüglich den Wortlaut des Initiativbegehrens samt Rückzugsermächtigung im kantonalen Amtsblatt. Es bezeichnet den Tag, an dem die Frist zur Einreichung abläuft.
 1
 
 Die Veröffentlichung unterbleibt, wenn:
@@ -688,7 +681,7 @@ e)
 
 f)
 
-den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung für ein Initiativbegehren fälscht (Art. 282 des Strafgesetzbuches30)
+den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung für ein Initiativbegehren fälscht (Art. 282 des Strafgesetzbuches 30)
 oder wer bei der Unterschriftensammlung besticht oder sich bestechen lässt
 (Art. 281 des Strafgesetzbuches)31
 eine allfällige Begründung.
@@ -730,7 +723,7 @@ Art. 42*
 
 Entscheid
 
-Das zuständige Departement 32 entscheidet innert eines Monats seit Ablauf der
+Das zuständige Departement32 entscheidet innert eines Monats seit Ablauf der
 Einreichungsfrist über das Zustandekommen des Initiativbegehrens.
 1
 
@@ -800,7 +793,8 @@ Art. 47*
 
 Zustimmung
 
-Stimmt der Kantonsrat einem Initiativbegehren zu, untersteht der Erlass dem Gesetzesreferendum oder dem obligatorischen Finanzreferendum.
+Stimmt der Kantonsrat einem Initiativbegehren zu, untersteht der Erlass dem
+Gesetzesreferendum oder dem obligatorischen Finanzreferendum.
 1
 
 33
@@ -815,7 +809,7 @@ Art. 48*
 Ablehnung
 a) im allgemeinen
 
-Lehnt der Kantonsrat ein Initiativbegehren ab, so hat er gleichzeitig zu beschlies sen, ob er dem Volk einen Gegenvorschlag34 unterbreiten will.
+Lehnt der Kantonsrat ein Initiativbegehren ab, so hat er gleichzeitig zu beschliessen, ob er dem Volk einen Gegenvorschlag34 unterbreiten will.
 1
 
 Lehnt der Kantonsrat das Initiativbegehren ohne Gegenvorschlag ab, so hat die
@@ -823,8 +817,8 @@ Regierung ohne weiteres die Volksabstimmung anzuordnen.
 2
 
 Die Regierung hat auch dann ohne weiteres die Volksabstimmung über das Initiativbegehren anzuordnen, wenn der Kantonsrat innert einem Jahr nach seiner
-Stellungnahme einen in Aussicht genommenen Gegenvorschlag nicht ausgearbeitet hat. Der Kantonsrat kann diese Frist um höchstens ein Jahr verlängern, wenn es
-sich als unmöglich erweist, den Gegenvorschlag fristgemäss aufzustellen.
+Stellungnahme einen in Aussicht genommenen Gegenvorschlag nicht ausgearbeitet hat. Der Kantonsrat kann diese Frist um höchstens ein Jahr verlängern, wenn
+es sich als unmöglich erweist, den Gegenvorschlag fristgemäss aufzustellen.
 3
 
 Art. 49*
@@ -838,8 +832,7 @@ Der Kantonsrat beschliesst den Gegenvorschlag in Form eines ausformulierten
 Entwurfs.
 2
 
-Der Gegenvorschlag muss sich auf den Gegenstand des Initiativbegehrens beziehen. Er kann unter Wahrung des Grundgedankens des Begehrens eine selbständige
-Lösung treffen.
+Der Gegenvorschlag muss sich auf den Gegenstand des Initiativbegehrens beziehen. Er kann unter Wahrung des Grundgedankens des Begehrens eine selbständige Lösung treffen.
 3
 
 Art. 50*
@@ -855,7 +848,7 @@ vorziehen;
 c) durch Ankreuzen die Stichfrage, ob sie das Initiativbegehren oder den Gegenvorschlag vorziehen, wenn beide Vorlagen eine Ja-Mehrheit erhalten.
 1
 
-Das zuständige Departement 35 weist auf den Stimmzetteln darauf hin, wie gültig
+Das zuständige Departement35 weist auf den Stimmzetteln darauf hin, wie gültig
 gestimmt wird.
 2
 
@@ -872,13 +865,12 @@ Art. 51*
 
 b) Ermittlung des Abstimmungsresultats
 
-Das absolute Mehr wird für jede Frage getrennt ermittelt. Unbeantwortete Fragen
-werden nicht berücksichtigt.
+Das absolute Mehr wird für jede Frage getrennt ermittelt. Unbeantwortete Fragen werden nicht berücksichtigt.
 1
 
 Erhalten beide Fragen eine Ja-Mehrheit, ist das Abstimmungsresultat der Stichfrage massgebend. Erzielen Initiativbegehren und Gegenvorschlag dabei gleichviele Stimmen, gilt jene Vorlage als vorgezogen, die:
 a) mehr Ja-Stimmen aufweist;
-b) weniger Nein-Stimmen aufweist, wenn auf beide Vorlagen gleichviele Ja-Stimmen entfallen.
+b) weniger Nein-Stimmen aufweist, wenn auf beide Vorlagen gleichviele JaStimmen entfallen.
 2
 
 Die Vorlage gilt als abgelehnt, wenn auch die Zahl der Ja- und der Nein-Stimmen
@@ -1030,7 +1022,8 @@ Behandlung abbricht.
 1
 
 Vom Kantonsrat bereits verabschiedete, noch dem Referendum unterstehende
-Gesetze und Beschlüsse werden behandelt, als wären sie ohne Rücksicht auf ein Initiativbegehren ergangen.
+Gesetze und Beschlüsse werden behandelt, als wären sie ohne Rücksicht auf ein
+Initiativbegehren ergangen.
 2
 
 B. Verfassungsinitiative
@@ -1046,8 +1039,7 @@ Massgebliche Vorschriften
 Soweit die Kantonsverfassung keine Regelung trifft, werden sachgemäss angewendet:
 a) bei Initiativbegehren in Form einer allgemeinen Anregung die Vorschriften
 dieses Erlasses über die Einheitsinitiative;
-b) bei Initiativbegehren in Form eines ausformulierten Entwurfs die Vorschriften
-dieses Erlasses über die Gesetzesinitiative.
+b) bei Initiativbegehren in Form eines ausformulierten Entwurfs die Vorschriften dieses Erlasses über die Gesetzesinitiative.
 2
 
 17
@@ -1064,7 +1056,7 @@ Zuständigkeit des Stimmregisterführers
 
 Der Stimmregisterführer der politischen Gemeinde 36 ist die zuständige kantonale
 Amtsstelle für die Stimmrechtsbescheinigungen im Sinn von Art. 62 und 65 des
-Bundesgesetzes über die politischen Rechte. 37
+Bundesgesetzes über die politischen Rechte.37
 1
 
 Art. 61*
@@ -1129,6 +1121,7 @@ bGS 1, 61.
 Bestimmung
 Erlass
 Art. 1
+Art. 1, Abs. 3
 Art. 1bis
 Art. 1ter
 Art. 2
@@ -1182,6 +1175,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 Artikeltitel geändert
 geändert
 geändert
@@ -1209,6 +1203,7 @@ geändert
 nGS-Fundstelle
 5, 247
 18-61
+2018-062
 41-44
 41-44
 26-39
@@ -1227,6 +1222,7 @@ nGS-Fundstelle
 Erlassdatum
 27.11.1967
 16.06.1983
+14.08.2018
 30.05.2006
 30.05.2006
 20.12.1990
@@ -1245,6 +1241,7 @@ Erlassdatum
 Vollzugsbeginn
 01.01.1968
 keine Angabe
+01.01.2019
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1657,6 +1654,7 @@ geändert
 aufgehoben
 geändert
 eingefügt
+aufgehoben
 
 nGS-Fundstelle
 5, 247
@@ -1670,6 +1668,7 @@ nGS-Fundstelle
 18-61
 23-81
 26-39
+32-3
 32-3
 32-3
 32-3
@@ -1714,9 +1713,11 @@ Erlassdatum
 11.04.1996
 11.04.1996
 11.04.1996
+11.04.1996
 
 Vollzugsbeginn
 01.01.1968
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1770,6 +1771,7 @@ Art. 40
 Gliederungstitel 3.1.4.
 Art. 42
 Gliederungstitel 3.1.5.
+Art. 45, Abs. 2
 
 21
 
@@ -1779,10 +1781,10 @@ Erlassdatum
 11.04.1996
 11.04.1996
 11.04.1996
-11.04.1996
 01.04.1999
 01.04.1999
 01.04.1999
+30.05.2006
 30.05.2006
 30.05.2006
 30.05.2006
@@ -1867,7 +1869,6 @@ keine Angabe
 keine Angabe
 
 Bestimmung
-Art. 45, Abs. 2
 Art. 48
 Art. 51
 Art. 54
@@ -1910,9 +1911,9 @@ Art. 47
 Art. 48
 Art. 49
 Art. 50
+Art. 53
 
 Änderungstyp
-aufgehoben
 geändert
 geändert
 geändert
@@ -1955,9 +1956,9 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 
 nGS-Fundstelle
-32-3
 32-3
 32-3
 32-3
@@ -1965,6 +1966,7 @@ nGS-Fundstelle
 34-42
 34–42
 34-42
+41-44
 41-44
 41-44
 41-44
@@ -2018,7 +2020,6 @@ Erlassdatum
 30.05.2006
 30.05.2006
 30.05.2006
-30.05.2006
 03.08.2010
 07.08.2012
 05.08.2014
@@ -2041,13 +2042,11 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
 01.01.2013
 01.01.2015
 01.01.2016
 
 Bestimmung
-Art. 53
 Gliederungstitel 3.1.bis
 Art. 53bis
 Art. 53ter
@@ -2072,19 +2071,21 @@ Art. 7bis
 17.11.2015
 17.11.2015
 17.11.2015
+14.08.2018
 
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2019
 
 Art. 7bis, Abs. 1
 Art. 7bis, Abs. 1, a)
 Art. 7bis, Abs. 1, b)
 Art. 7bis, Abs. 1, c)
+Art. 1, Abs. 3
 
 Änderungstyp
-aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -2108,9 +2109,9 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
 
 nGS-Fundstelle
-41-44
 41-44
 41-44
 41-44
@@ -2134,5 +2135,6 @@ nGS-Fundstelle
 2016-015
 2016-015
 2016-015
+2018-062
 
 23
