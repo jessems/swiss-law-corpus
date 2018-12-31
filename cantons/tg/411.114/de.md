@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.114"
 title: "Verordnung des Regierungsrates über die Rechtsstellung der Lehrpersonen an den Volksschulen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/90331/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/90334/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18191"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 411.114
 
 Verordnung des Regierungsrates über die Rechtsstellung
-der Lehrpersonen an den Volksschulen *
-vom 25. Januar 2005 (Stand 1. Januar 2018)
+der Lehrpersonen an den Volksschulen * (RSV VS)
+vom 25. Januar 2005 (Stand 1. Januar 2019)
 
 1. Allgemeine Bestimmungen
 § 1*
@@ -47,7 +47,7 @@ Bewilligung des Amtes für Volksschule eingesetzt werden. *
 
 411.114
 
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+RSV VS
 
 § 4*
 Teilzeitbeschäftigung und Aus- oder Eintritt während des Schuljahres
@@ -83,7 +83,7 @@ Anstellungsdauer
 
 170.1
 
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+RSV VS
 
 411.114
 
@@ -134,7 +134,7 @@ mit Fristablauf bei einer befristeten Anstellung;
 8. *
 9. *
 
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+RSV VS
 
 mit Ablauf der maximalen Lohnfortzahlung infolge von Unfall oder Krankheit
 im Sinne von § 20 der Verordnung des Grossen Rates über die Besoldung des
@@ -176,7 +176,7 @@ Kündigung
 177.22
 177.42
 
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+RSV VS
 
 411.114
 
@@ -220,7 +220,7 @@ ausgesprochen wird, ist ein Gespräch zu führen und in der Regel eine Frist zur
 
 411.114
 
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+RSV VS
 
 § 18
 Kündigung bei verbundenen Anstellungen
@@ -258,7 +258,7 @@ mehr als elf Kalendertagen während vier Wochen vorher und nachher;
 SR 220
 SR 151.1
 
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+RSV VS
 
 411.114
 
@@ -303,7 +303,7 @@ persönlichen Verhältnisse zu berücksichtigen;
 
 411.114
 
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+RSV VS
 
 6.
 
@@ -336,7 +336,7 @@ der Betroffenen den Vorwürfen nachzugehen, und es sind die geeigneten Massnahme
 
 8
 
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+RSV VS
 
 411.114
 
@@ -378,7 +378,7 @@ SR 832.20
 
 411.114
 
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+RSV VS
 
 § 29 *
 Beratung
@@ -415,7 +415,7 @@ Schulgemeinde liegender Weiterbildung. *
 
 10
 
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+RSV VS
 
 411.114
 
@@ -457,7 +457,7 @@ Urlaub aus persönlichen und familiären Gründen
 
 411.114
 
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+RSV VS
 
 Muss Unterrichtszeit beansprucht werden, steht der Lehrperson unter Vorbehalt
 weiterreichender Urlaube in besonderen Fällen für die nachstehend aufgeführten Ereignisse bezahlter Urlaub in folgendem Umfang zu: *
@@ -467,9 +467,8 @@ Eigene Hochzeit
 2.
 Hochzeit eines eigenen Kindes oder Stiefkindes
 1 Tag
-3.
-Geburt eines eigenen Kindes
-2 Tage
+3. * Geburt eines eigenen Kindes
+5 Tage
 4.
 Adoption eines Kindes
 2 Tage
@@ -529,7 +528,7 @@ zwei Wochen vorverlegen oder um eine Woche Richtung Niederkunftstermin verschieb
 
 12
 
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+RSV VS
 
 411.114
 
@@ -575,7 +574,7 @@ oder ihre Gesamtheit auswirken.
 
 411.114
 
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+RSV VS
 
 Über inhaltliche Belange personalrechtlicher Verfahren muss nicht informiert werden.
 2
@@ -610,7 +609,7 @@ Ausbildung zum regulären Stufendiplom entsprechen und die Zulassungsvoraussetzu
 
 177.250
 
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+RSV VS
 
 411.114
 
@@ -648,7 +647,7 @@ der Schulgemeinde eingereichten Unterlagen.
 
 411.114
 
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+RSV VS
 
 Bei Erwerb eines Abschlusses erfolgt eine mögliche Anpassung der Einreihung und
 Einstufung im Folgemonat der Ausstellung des Diploms.
@@ -687,7 +686,7 @@ Regelung gemäss Absatz 3 analog. Bei unbezahlten Urlauben bis und mit acht Unte
 
 16
 
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+RSV VS
 
 411.114
 
@@ -735,7 +734,7 @@ Departement das Gespräch mit einem Ausschuss verlangen, der sich aus je zwei Ve
 
 411.114
 
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+RSV VS
 
 Der Ausschuss prüft das eingereichte Begehren. Er kann die Lehrperson, die für die
 Personalführung zuständige Person oder ausnahmsweise aussenstehende Fachpersonen anhören.
@@ -772,7 +771,7 @@ zurückzuzahlen.
 
 18
 
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+RSV VS
 
 411.114
 
@@ -820,7 +819,7 @@ Sonderklasse Primarstufe: 30 Lektionen zu 45 Minuten;
 
 411.114
 
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+RSV VS
 
 § 53
 Festlegung Unterrichtszeiten und Pensen
@@ -850,7 +849,7 @@ und den Anforderungen des Berufsauftrages weiterzubilden. *
 
 20
 
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+RSV VS
 
 411.114
 
@@ -889,7 +888,7 @@ oder Zeugin, gerichtliche Sachverständige oder Auskunftsperson, soweit die Anst
 
 411.114
 
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+RSV VS
 
 § 60
 Geschenkannahmeverbot
@@ -927,9 +926,9 @@ und ununterbrochener Anstellung im Thurgauer Schuldienst. *
 170.3
 Betrifft Revision von § 38, Inkraftsetzung per 1. August 2019.
 
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
-
 411.114
+
+RSV VS
 
 § 65 *
 Übergangsbestimmung Einreihung, Einstufung und Pflichtlektionenzahl
@@ -973,7 +972,7 @@ Inkraftsetzung
 
 411.114
 
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+RSV VS
 
 Änderungstabelle - Nach Paragraph
 Element
@@ -1203,7 +1202,9 @@ ABl. 5/2005
 44/2011
 38/2014
 
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+411.114
+
+RSV VS
 
 Element
 § 18 Abs. 1
@@ -1246,11 +1247,11 @@ Titel 4.
 § 36 Abs. 1
 § 37 Abs. 1
 § 37 Abs. 2
+§ 37 Abs. 2, 3.
 § 37a
 § 38 Abs. 1
 § 38 Abs. 3, 1.
 § 39 Abs. 1
-§ 41 Abs. 1
 
 Beschluss
 03.10.2017
@@ -1293,11 +1294,11 @@ Beschluss
 03.10.2017
 17.11.2009
 17.11.2009
+25.09.2018
 28.06.2005
 17.11.2009
 17.11.2009
 17.11.2009
-16.05.2006
 
 Inkrafttreten
 01.01.2018
@@ -1340,11 +1341,11 @@ Inkrafttreten
 01.01.2018
 21.11.2009
 21.11.2009
+01.01.2019
 01.07.2005
 21.11.2009
 21.11.2009
 21.11.2009
-01.08.2006
 
 Änderung
 geändert
@@ -1387,13 +1388,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
 geändert
-geändert
 
-411.114
 Amtsblatt
 40/2017
 47/2009
@@ -1435,19 +1435,17 @@ Amtsblatt
 40/2017
 47/2009
 47/2009
+39/2018
 26/2005
 47/2009
 47/2009
 47/2009
-22/2006
 
 25
 
 411.114
-
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
-
 Element
+§ 41 Abs. 1
 § 41 Abs. 1
 § 41 Abs. 1
 § 42 Abs. 1
@@ -1492,9 +1490,13 @@ Element
 § 49 Abs. 3
 § 50 Abs. 2
 Titel 6.
-§ 51 Abs. 1
+
+26
+
+RSV VS
 
 Beschluss
+16.05.2006
 01.11.2011
 03.10.2017
 01.11.2011
@@ -1539,11 +1541,9 @@ Beschluss
 27.11.2007
 16.01.2006
 17.11.2009
-17.11.2009
-
-26
 
 Inkrafttreten
+01.08.2006
 01.01.2012
 01.01.2018
 01.01.2012
@@ -1588,9 +1588,9 @@ Inkrafttreten
 01.01.2008
 01.01.2006
 21.11.2009
-21.11.2009
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -1635,9 +1635,9 @@ geändert
 geändert
 geändert
 geändert
-geändert
 
 Amtsblatt
+22/2006
 44/2011
 40/2017
 44/2011
@@ -1682,11 +1682,13 @@ Amtsblatt
 48/2007
 3/2006
 47/2009
-47/2009
 
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+411.114
+
+RSV VS
 
 Element
+§ 51 Abs. 1
 § 51 Abs. 2, 6.
 § 51 Abs. 2, 8.
 § 52 Abs. 1
@@ -1731,9 +1733,9 @@ Element
 § 66a
 § 66b
 § 66b
-§ 66b
 
 Beschluss
+17.11.2009
 01.11.2011
 17.11.2009
 13.12.2005
@@ -1778,9 +1780,9 @@ Beschluss
 03.10.2017
 29.05.2007
 01.11.2011
-16.09.2014
 
 Inkrafttreten
+21.11.2009
 01.01.2012
 21.11.2009
 01.01.2006
@@ -1825,9 +1827,9 @@ Inkrafttreten
 01.01.2018
 02.06.2007
 01.01.2012
-01.01.2015
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -1872,10 +1874,9 @@ geändert
 aufgehoben
 eingefügt
 geändert
-aufgehoben
 
-411.114
 Amtsblatt
+47/2009
 44/2011
 47/2009
 50/2005
@@ -1920,21 +1921,23 @@ Amtsblatt
 40/2017
 22/2007
 44/2011
-38/2014
 
 27
 
 411.114
 
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+RSV VS
 
 Element
+§ 66b
 Anhang 1
 
 Beschluss
+16.09.2014
 28.05.2013
 
 Inkrafttreten
+01.01.2015
 01.01.2014
 
 Anhang 1
@@ -1952,6 +1955,7 @@ Anhang 1
 28
 
 Änderung
+aufgehoben
 Name und Inhalt
 geändert
 Name und Inhalt
@@ -1959,6 +1963,7 @@ geändert
 Inhalt geändert
 
 Amtsblatt
+38/2014
 22/2013
 38/2014
 33/2016
