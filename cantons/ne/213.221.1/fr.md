@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "213.221.1"
 title: "Arrêté concernant le recouvrement et l'avance des contributions d'entretien"
 lang: "fr"
-version: "2017-09-20"
-source: "https://www.lexfind.ch/tolv/62513/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/62515/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11815"
 format: "pdf"
 ---
@@ -15,11 +15,12 @@ juin
 1998
 
 Arrêté
-concernant le recouvrement et l'avance
-des contributions d'entretien (ARACE)
+concernant le recouvrement et l'avance des contributions
+d'entretien (ARACE)
 
 Etat au
-20 septembre 2017
+er
+1 janvier 2019
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le recouvrement et l'avance des contributions d'entretien (LRACE),
@@ -71,7 +72,6 @@ d'avances
 
 Art. 33) Dans l'examen des demandes d'avances, l'office se base sur l'unité
 économique de référence (UER), le revenu déterminant unifié (RDU) ainsi que
-
 o
 
 FO 1998 N 43
@@ -81,7 +81,9 @@ RSN 213.221
 Introduit pas A du 20 septembre 2017 (FO 2017 N° 38) avec effet immédiat
 3)
 er
-Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014 et A du
+er
+12 décembre 2018 (FO 2018 N° 50) avec effet au 1 janvier 2019
 
 1
 
@@ -92,6 +94,10 @@ des prestations sociales (LHaCoPS), du 23 février 20054).
 
 Abrogé.
 
+3
+
+Les demandes d’avances sont examinées par l’office en vertu des principes
+généraux du droit, en particulier l’abus de droit.
 Obligation de
 renseigner
 
@@ -115,27 +121,39 @@ avances
 Art. 56) Les avances sont en principe accordées pour les contributions
 d'entretien dues dès le mois au cours duquel la demande est déposée.
 
-Limites de revenus Art. 67) 1Le montant des avances correspond à la somme fixée par la décision
+Limites de revenus Art. 67) 1Le montant des avances correspond à la somme fixée par le titre
 et montant des
-judiciaire, mais au maximum à 450 francs par mois et par contribution, lorsque:
+d’entretien mais au maximum à 2’000 francs par mois et par contribution.
 avances
-
-a) le revenu déterminant annuel ne dépasse pas 32.300 francs, si l'UER du
-requérant n'inclut qu'un seul adulte (enfants majeurs non compris), ce
-montant étant augmenté de 8.000 francs par enfant à charge;
-b) le revenu déterminant annuel ne dépasse pas 48.000 francs, si l'UER du
-requérant inclut deux adultes (enfants majeurs non compris), ce montant
-étant augmenté de 8.000 francs par enfant à charge.
 2
 
-Le montant des avances correspond à la somme fixée par la décision
-judiciaire, mais au maximum à 200 francs par mois et par contribution, lorsque:
-a) le revenu déterminant annuel ne dépasse pas 37.300 francs, si l'UER du
-requérant n'inclut qu'un seul adulte (enfants majeurs non compris), ce
-montant étant augmenté de 8.000 francs par enfant à charge;
-b) le revenu déterminant annuel ne dépasse pas 53.000 francs, si l'UER du
-requérant inclut deux adultes (enfants majeurs non compris), ce montant
-étant augmenté de 8.000 francs par enfant à charge.
+Des avances peuvent être accordées si le revenu déterminant annuel ne
+dépasse pas les limites suivantes:
+Unité économique de référence (UER)
+
+Limite de revenu
+Fr.
+
+Personne seule
+
+34'000.―
+
+Couple
+
+50'000.―
+
++ supplément famille monoparentale
+
+2'000.―
+
++ par enfant
+
+9'000.―
+
++ par enfant majeur en formation
+
+17'000.―
+
 3
 
 Du revenu déterminant, déduction est faite des pensions alimentaires payées
@@ -170,9 +188,11 @@ RSN 831.4
 er
 Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
 Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97), A du 8 décembre 2008 (FO 2008 N°
+Teneur selon A du 8 décembre 2008 (FO 2008 N° 56), A du 18 décembre 2013 (FO 2013 N°
 er
-56) et A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+51) avec effet au 1 janvier 2014 et A du 12 décembre 2018 (FO 2018 N° 50) avec effet au
+er
+1 janvier 2019
 Teneur selon A du 19 décembre 2007 (FO 2007 N° 97), A du 8 décembre 2008 (FO 2008 N°
 er
 56) et A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
@@ -246,17 +266,16 @@ réciprocité, à l'encontre d'un débiteur domicilié dans le canton.
 Dispositions
 transitoires
 
-Art. 1311) 1Les avances en cours lors de l'entrée en vigueur du présent arrêté
-sont soumises au nouveau droit.
+Art. 1311) 1Les avances en cours au moment de l’entrée en vigueur de l’article
+6 sont soumises au nouveau droit.
 2
 
 Les décisions d'avances rendues en application de l'ancien droit restent en
 vigueur jusqu'à leur échéance.
 3
 
-L'octroi d'avances en application du nouveau droit n'est examiné que sur
-demande expresse.
-
+L’octroi d’avances en application du nouveau droit n’est examiné que sur
+demande.
 9)
 
 Teneur selon A du 8 mars 1999 (FO 1999 N° 20) et A temporaire du 17 février 2014 (FO
@@ -264,7 +283,9 @@ Teneur selon A du 8 mars 1999 (FO 1999 N° 20) et A temporaire du 17 février 20
 10)
 Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
 11)
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) et A du 12 décembre 2018 (FO 2018
+er
+N° 50) avec effet au 1 janvier 2019
 
 3
 
