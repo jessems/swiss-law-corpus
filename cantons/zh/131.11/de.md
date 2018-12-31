@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "131.11"
 title: "Gemeindeverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/131.11-099.html"
+version: "2019-01-01"
+source: "https://zh.odat.ch/cc/131.11-103.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24059"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -527,6 +527,8 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 25 | Allgemeinbildende Schulen |
 | 251 | Gymnasiale Maturitätsschulen |
 | 252 | Fachmittelschulen und andere allgemeinbildende Schulen |
+| 26<sup>[^9]</sup> | Höhere Berufsbildung |
+| 260<sup>[^9]</sup> | Höhere Berufsbildung |
 | 29 | Übriges Bildungswesen |
 | 299 | Bildung, Übriges |
 | 3 | Kultur, Sport und Freizeit |
@@ -534,87 +536,61 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 311 | Museen und bildende Kunst |
 | 312 | Denkmalpflege und Heimatschutz |
 | 32 | Kultur, übrige |
-| 321 | Bibliotheken |
+| 321<sup>[^10]</sup> | Bibliotheken und Literatur |
 | 322<sup>[^7]</sup> | Musik und Theater |
 | 329 | Kultur, Übriges |
 | 33 | Medien |
 | 331 | Film und Kino |
 | 332 | Massenmedien |
 | 3321 | Antennen- und Kabelanlagen (Gemeindebetrieb) |
+
 | 34 | Sport und Freizeit |
+|---|---|
 | 341 | Sport |
 | 342 | Freizeit |
-
-| 35 | Kirchen und religiöse Angelegenheiten |  |
-|---|---|---|
-| 350 | Kirchen und religiöse Angelegenheiten |  |
+| 35 | Kirchen und religiöse Angelegenheiten |
+| 350 | Kirchen und religiöse Angelegenheiten |
 
 ## 4 Gesundheit
 
-<sup>41</sup> Spitäler, Kranken- und Pflegeheime
-
-<sup>411</sup> Spitäler
-
-<sup>412</sup> Kranken-, Alters- und Pflegeheime
-
-<sup>4125</sup> Pflegefinanzierung Kranken-, Alters- und Pflegeheime
-
-<sup>413</sup> Psychiatrische Kliniken
-
-<sup>42</sup> Ambulante Krankenpflege
-
-<sup>421</sup> Ambulante Krankenpflege
-
-<sup>4215</sup> Pflegefinanzierung ambulante Krankenpflege (Spitex)
-
-<sup>422</sup> Rettungsdienste
-
-<sup>43</sup> Gesundheitsprävention
-
-<sup>431</sup> Alkohol- und Drogenprävention
-
-<sup>432</sup> Krankheitsbekämpfung, übrige
-
-<sup>433</sup> Schulgesundheitsdienst
-
-<sup>434</sup> Lebensmittelkontrolle
-
-<sup>49</sup> Gesundheitswesen, Übriges
-
-<sup>490</sup> Gesundheitswesen, Übriges
+| 41 | Spitäler, Kranken- und Pflegeheime |
+|---|---|
+| 411 | Spitäler |
+| 412 | Kranken-, Alters- und Pflegeheime |
+| 4125 | Pflegefinanzierung Kranken-, Alters- und Pflegeheime |
+| 413 | Psychiatrische Kliniken |
+| 42 | Ambulante Krankenpflege |
+| 421 | Ambulante Krankenpflege |
+| 4215 | Pflegefinanzierung ambulante Krankenpflege (Spitex) |
+| 422 | Rettungsdienste |
+| 43 | Gesundheitsprävention |
+| 431 | Alkohol- und Drogenprävention |
+| 432 | Krankheitsbekämpfung, übrige |
+| 433 | Schulgesundheitsdienst |
+| 434 | Lebensmittelkontrolle |
+| 49 | Gesundheitswesen, Übriges |
+| 490 | Gesundheitswesen, Übriges |
 
 ## 5 Soziale Sicherheit
 
-<sup>51</sup> Krankheit und Unfall
-
-<sup>511</sup> Krankenversicherung
-
-<sup>512</sup> Prämienverbilligungen
-
-<sup>513</sup> Unfallversicherungen
-
-<sup>52</sup> Invalidität
-
-<sup>522</sup> Ergänzungsleistungen IV
-
-<sup>523</sup> Invalidenheime
-
-<sup>524</sup> Leistungen an Invalide
-
-<sup>53</sup> Alter und Hinterlassene
-
-<sup>531</sup> Alters- und Hinterlassenenversicherung AHV
-
-<sup>532</sup> Ergänzungsleistungen AHV
-
-<sup>533</sup> Leistungen an Pensionierte
-
-<sup>534</sup> Wohnen im Alter (ohne Pflege)
-
-<sup>535</sup> Leistungen an das Alter
-
-| 54 | Familie und Jugend |
+| 51 | Krankheit und Unfall |
 |---|---|
+| 511 | Krankenversicherung |
+| 512 | Prämienverbilligungen |
+| 513 | Unfallversicherungen |
+| 52 | Invalidität |
+| 522 | Ergänzungsleistungen IV |
+| 523 | Invalidenheime |
+| 524 | Leistungen an Invalide |
+| 53 | Alter und Hinterlassene |
+| 531 | Alters- und Hinterlassenenversicherung AHV |
+| 532 | Ergänzungsleistungen AHV |
+| 533 | Leistungen an Pensionierte |
+
+| 534 | Wohnen im Alter (ohne Pflege) |
+|---|---|
+| 535 | Leistungen an das Alter |
+| 54 | Familie und Jugend |
 | 543 | Alimentenbevorschussung und -inkasso |
 | 544 | Jugendschutz |
 | 5441 | Kinder- und Jugendheime |
@@ -647,12 +623,12 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 621 | Öffentliche Verkehrsinfrastruktur |
 | 622 | Regional- und Agglomerationsverkehr |
 | 629 | Öffentlicher Verkehr, Übriges |
+
 | 63 | Verkehr, Übriges |
+|---|---|
 | 631 | Schifffahrt |
 | 632 | Luft- und Raumfahrt |
-
 | 633 | Sonstige Transportsysteme |
-|---|---|
 | 634 | Verkehrsplanung allgemein |
 | 64 | Nachrichtenübermittlung |
 | 640 | Nachrichtenübermittlung |
@@ -684,13 +660,16 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 771 | Friedhof und Bestattung |
 | 7719 | Regionale Friedhoforganisation |
 | 779 | Umweltschutz, Übriges |
+
 | 79 | Raumordnung |
+|---|---|
 | 790 | Raumordnung |
 | 7909 | Regionale Planungsgruppen |
 
-| 8 | Volkswirtschaft |
-|---|---|
+## 8 Volkswirtschaft
+
 | 81 | Landwirtschaft |
+|---|---|
 | 812 | Landwirtschaftliche Strukturverbesserungen |
 | 813 | Landwirtschaftliche Produktionsverbesserungen Vieh |
 | 814 | Landwirtschaftliche Produktionsverbesserungen Pflanzen |
@@ -719,7 +698,9 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 879 | Energie, Übriges |
 | 8790 | Energie, Übriges (allgemein) |
 | 8791 | Fernwärmebetrieb Energie, Übriges (Gemeindebetrieb) |
+
 | 89 | Sonstige gewerbliche Betriebe |
+|---|---|
 | 890 | Sonstige gewerbliche Betriebe |
 
 ## 9 Finanzen und Steuern
@@ -780,6 +761,7 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 1020 | Kurzfristige Darlehen |
 | 1022 | Verzinsliche Anlagen |
 | 1023 | Festgelder |
+| 1026<sup>[^9]</sup> | Kurzfristige derivative Finanzinstrumente |
 | 1029 | Übrige kurzfristige Finanzanlagen |
 | 104 | Aktive Rechnungsabgrenzungen (RA) |
 | 1040 | Aktive RA Personalaufwand |
@@ -788,10 +770,10 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 1043.2 | Aktive RA Finanz- und Lastenausgleich |
 | 1044 | Aktive RA Finanzaufwand/Finanzertrag |
 | 1045 | Aktive RA übriger betrieblicher Ertrag |
-| 1046 | Aktive RA Investitionsrechnung |
 
-| 106 | Vorräte und angefangene Arbeiten |
+| 1046 | Aktive RA Investitionsrechnung |
 |---|---|
+| 106 | Vorräte und angefangene Arbeiten |
 | 1060 | Handelswaren |
 | 1061 | Roh- und Hilfsmaterial |
 | 1062 | Halb- und Fertigfabrikate |
@@ -800,6 +782,7 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 1070 | Aktien und Anteilscheine |
 | 1071 | Verzinsliche Anlagen |
 | 1072 | Langfristige Forderungen |
+| 1076<sup>[^9]</sup> | Langfristige derivative Finanzinstrumente |
 | 1079 | Übrige langfristige Finanzanlagen |
 | 108 | Sachanlagen Finanzvermögen |
 | 1080 | Grundstücke FV |
@@ -818,17 +801,19 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 1400.1–9 | Eigenwirtschaftsbetriebe |
 | 1401 | Strassen/Verkehrswege |
 | 1401.0 | Allgemeiner Haushalt |
+| 1401.1–9<sup>[^9]</sup> | Eigenwirtschaftsbetriebe |
 | 1402 | Wasserbau |
 | 1402.0 | Allgemeiner Haushalt |
+| 1402.1–9<sup>[^9]</sup> | Eigenwirtschaftsbetriebe |
 | 1403 | Übrige Tiefbauten |
 | 1403.0 | Allgemeiner Haushalt |
+
 | 1403.1–9 | Eigenwirtschaftsbetriebe |
+|---|---|
 | 1404 | Hochbauten |
 | 1404.0 | Allgemeiner Haushalt |
 | 1404.1–9 | Eigenwirtschaftsbetriebe |
-
 | 1405 | Waldungen |
-|---|---|
 | 1405.0 | Allgemeiner Haushalt |
 | 1406 | Mobilien VV |
 | 1406.0 | Allgemeiner Haushalt |
@@ -861,13 +846,13 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 1441.1–9 | Eigenwirtschaftsbetriebe |
 | 1442 | Darlehen an Gemeinden und Zweckverbände |
 | 1442.0 | Allgemeiner Haushalt |
+
 | 1442.1–9 | Eigenwirtschaftsbetriebe |
+|---|---|
 | 1443 | Darlehen an öffentliche Sozialversicherungen |
 | 1443.0 | Allgemeiner Haushalt |
 | 1443.1–9 | Eigenwirtschaftsbetriebe |
-
 | 1444 | Darlehen an öffentliche Unternehmungen |
-|---|---|
 | 1444.0 | Allgemeiner Haushalt |
 | 1444.1–9 | Eigenwirtschaftsbetriebe |
 | 1445 | Darlehen an private Unternehmungen |
@@ -900,10 +885,10 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 1454.1–9 | Eigenwirtschaftsbetriebe |
 | 1455 | Beteiligungen an privaten Unternehmungen |
 | 1455.0 | Allgemeiner Haushalt |
-| 1455.1–9 | Eigenwirtschaftsbetriebe |
 
-| 1456 | Beteiligungen an privaten Organisationen ohne Erwerbszweck |
+| 1455.1–9 | Eigenwirtschaftsbetriebe |
 |---|---|
+| 1456 | Beteiligungen an privaten Organisationen ohne Erwerbszweck |
 | 1456.0 | Allgemeiner Haushalt |
 | 1456.1–9 | Eigenwirtschaftsbetriebe |
 | 1457 | Beteiligungen an privaten Haushalten |
@@ -945,9 +930,7 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 1469 | Investitionsbeiträge an Anlagen im Bau |
 | 1469.0 | Allgemeiner Haushalt |
 | 1469.1–9 | Eigenwirtschaftsbetriebe |
-
 | 2 | Passiven |
-|---|---|
 | 20 | Fremdkapital (FK) |
 | 200 | Laufende Verbindlichkeiten |
 | 2000 | Laufende Verbindlichkeiten aus Lieferungen und Leistungen von Dritten |
@@ -966,7 +949,7 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 2013 | Verbindlichkeiten gegenüber selbstständigen Einheiten |
 | 2014 | Kurzfristiger Anteil langfristiger Verbindlichkeiten |
 | 2015 | Kurzfristiger Anteil langfristiger Leasingverbindlichkeiten |
-| 2016 | Derivative Finanzinstrumente |
+| 2016<sup>[^10]</sup> | Kurzfristige derivative Finanzinstrumente |
 | 2019 | Übrige kurzfristige Finanzverbindlichkeiten gegenüber Dritten |
 | 204 | Passive Rechnungsabgrenzungen (RA) |
 | 2040 | Passive RA Personalaufwand |
@@ -998,6 +981,7 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 2062 | Kassascheine |
 | 2063 | Anleihen |
 | 2064 | Darlehen, Schuldscheine |
+| 2066<sup>[^9]</sup> | Langfristige derivative Finanzinstrumente |
 | 2067 | Leasingverträge |
 | 2069 | Übrige langfristige Finanzverbindlichkeiten |
 | 208 | Langfristige Rückstellungen |
@@ -1005,10 +989,10 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 2082 | Langfristige Rückstellungen für Prozesse |
 | 2083 | Langfristige Rückstellungen für nicht versicherte Schäden |
 | 2084 | Langfristige Rückstellungen für Bürgschaften und Garantieleistungen |
-| 2085 | Langfristige Rückstellungen aus übriger betrieblicher Tätigkeit |
 
-| 2086 | Langfristige Rückstellungen für Vorsorgeverpflichtungen |
+| 2085 | Langfristige Rückstellungen aus übriger betrieblicher Tätigkeit |
 |---|---|
+| 2086 | Langfristige Rückstellungen für Vorsorgeverpflichtungen |
 | 2087 | Langfristige Rückstellungen für Finanzaufwand |
 | 2088 | Langfristige Rückstellungen der Investitionsrechnung |
 | 2088.0 | Langfristige Rückstellungen für Sachanlagen der Investitionsrechnung |
@@ -1033,6 +1017,7 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 2910.0<sup>[^7]</sup> | Fonds im EK |
 | 2910.00<sup>[^8]</sup> | Fonds Ersatzabgaben für Parkplatzbauten |
 | 2910.01<sup>[^8]</sup> | Forstreservefonds |
+| 2910.03<sup>[^9]</sup> | Wohnraumfonds |
 | 2910.1–9<sup>[^8]</sup> | Liegenschaftenfonds |
 | 292 | Rücklagen der Globalbudgetbereiche |
 | 2920 | Rücklagen der Globalbudgetbereiche |
@@ -1040,11 +1025,11 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 2930 | Vorfinanzierungen |
 | 2930.0 | Allgemeiner Haushalt |
 | 2930.1 | Wasserwerk |
-| 2930.2 | Abwasserbeseitigung |
-| 2930.3 | Abfallwirtschaft |
 
-| 294 | Finanzpolitische Reserve |
+| 2930.2 | Abwasserbeseitigung |
 |---|---|
+| 2930.3 | Abfallwirtschaft |
+| 294 | Finanzpolitische Reserve |
 | 2940 | Finanzpolitische Reserve |
 | 295 | Aufwertungsreserve (Einführung HRM2) |
 | 2950 | Aufwertungsreserve |
@@ -1079,11 +1064,11 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 3043 | Wohnungszulagen |
 | 3049 | Übrige Zulagen |
 | 305 | Arbeitgeberbeiträge (AG) |
-| 3050 | AG-Beiträge AHV, IV, EO, ALV, Verwaltungskosten |
-| 3052 | AG-Beiträge an Pensionskassen |
 
-| 3053 | AG-Beiträge an Unfall- und Personal-Haftpflichtversicherungen |
+| 3050 | AG-Beiträge AHV, IV, EO, ALV, Verwaltungskosten |
 |---|---|
+| 3052 | AG-Beiträge an Pensionskassen |
+| 3053 | AG-Beiträge an Unfall- und Personal-Haftpflichtversicherungen |
 | 3054 | AG-Beiträge an Familienausgleichskasse |
 | 3055 | AG-Beiträge an Krankentaggeldversicherungen |
 | 3056 | AG-Beiträge an Krankenkassenprämien |
@@ -1116,11 +1101,11 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 3113 | Anschaffung Hardware |
 | 3115 | Anschaffung Viehhabe |
 | 3116 | Anschaffung medizinische Geräte und Instrumente |
-| 3118 | Anschaffung immaterielle Anlagen |
-| 3119 | Anschaffung übrige nicht aktivierbare Anlagen |
 
-| 312 | Ver- und Entsorgung Liegenschaften Verwaltungsvermögen |
+| 3118 | Anschaffung immaterielle Anlagen |
 |---|---|
+| 3119 | Anschaffung übrige nicht aktivierbare Anlagen |
+| 312 | Ver- und Entsorgung Liegenschaften Verwaltungsvermögen |
 | 3120 | Ver- und Entsorgung Liegenschaften VV |
 | 313 | Dienstleistungen und Honorare |
 | 3130 | Dienstleistungen Dritter |
@@ -1148,17 +1133,17 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 3156 | Unterhalt medizinische Geräte und Instrumente |
 | 3158 | Unterhalt immaterielle Anlagen |
 | 3159 | Unterhalt übrige mobile Anlagen |
-| 316 | Mieten, Leasing, Pachten, Benützungsgebühren |
+| 316<sup>[^10]</sup> | Mieten, Leasing, Pachten, Benützungskosten |
 | 3160 | Miete und Pacht Liegenschaften |
 | 3161 | Mieten, Benützungskosten Mobilien |
 | 3162 | Raten für operatives Leasing |
 | 3169 | Übrige Mieten und Benützungskosten |
 | 317 | Spesenentschädigungen |
-| 3170 | Reisekosten und Spesen |
-| 3171 | Exkursionen, Schulreisen und Lager |
 
-| 318 | Wertberichtigungen auf Forderungen |
+| 3170 | Reisekosten und Spesen |
 |---|---|
+| 3171 | Exkursionen, Schulreisen und Lager |
+| 318 | Wertberichtigungen auf Forderungen |
 | 3180 | Wertberichtigungen auf Forderungen |
 | 3181 | Tatsächliche Forderungsverluste |
 | 3181.1 | Prämienverbilligungen, Zusatzleistungen: Abschreibung und Erlass von Rückerstattungsforderungen |
@@ -1189,11 +1174,11 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 3301.6 | Ausserplanmässige Abschreibungen Mobilien VV |
 | 3301.7 | Ausserplanmässige Abschreibungen Anlagen im Bau VV |
 | 3301.9 | Ausserplanmässige Abschreibungen übrige Sachanlagen VV |
-
 | 332 | Abschreibungen immaterielle Anlagen |
-|---|---|
 | 3320 | Planmässige Abschreibungen immaterielle Anlagen |
+
 | 3320.0 | Planmässige Abschreibungen Software |
+|---|---|
 | 3320.1 | Planmässige Abschreibungen Lizenzen, Nutzungsrechte, Markenrechte |
 | 3320.9 | Planmässige Abschreibungen übrige immaterielle Anlagen |
 | 3321 | Ausserplanmässige Abschreibungen immaterielle Anlagen |
@@ -1223,13 +1208,13 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 3430 | Baulicher Unterhalt Liegenschaften FV |
 | 3431 | Nicht baulicher Unterhalt Liegenschaften FV |
 | 3439 | Übriger Liegenschaftsaufwand FV |
-
 | 344 | Wertberichtigungen Anlagen FV |
-|---|---|
 | 3440 | Wertberichtigungen Finanzanlagen FV |
 | 3440.0 | Wertberichtigungen Wertschriften FV |
 | 3440.1 | Wertberichtigungen Darlehen FV |
+
 | 3440.2 | Wertberichtigungen Beteiligungen FV |
+|---|---|
 | 3441 | Wertberichtigungen Sachanlagen FV |
 | 3441.0 | Wertberichtigungen Grundstücke FV |
 | 3441.4 | Wertberichtigungen Gebäude FV |
@@ -1259,15 +1244,15 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 3612 | Entschädigungen an Gemeinden und Zweckverbände |
 | 3613 | Entschädigungen an öffentliche Sozialversicherungen |
 | 3614 | Entschädigungen an öffentliche Unternehmungen |
-
 | 362 | Finanz- und Lastenausgleich |
-|---|---|
 | 3621 | Finanz- und Lastenausgleich an Kanton |
 | 3621.5 | Finanzausgleichsbeiträge an Kanton |
 | 3621.50 | Ressourcenausgleichsbeiträge |
 | 3621.6 | Lastenausgleichsbeiträge an Kanton |
 | 3621.63 | Rückerstattung individuelle Sonderlastenausgleichsbeiträge |
+
 | 363<sup>[^7]</sup> | Beiträge an öffentliche Gemeinwesen und Dritte |
+|---|---|
 | 3630 | Beiträge an den Bund |
 | 3631 | Beiträge an Kantone und Konkordate |
 | 3632 | Beiträge an Gemeinden und Zweckverbände |
@@ -1290,9 +1275,7 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 3637.24 | Beihilfen |
 | 3637.25 | Kantonalrechtliche Zuschüsse |
 | 3637.26 | Gemeindezuschüsse |
-
 | 3637.3 | Gesetzliche wirtschaftliche Hilfe: Beiträge an private Haushalte |
-|---|---|
 | 3637.30 | Gesetzliche wirtschaftliche Hilfe an schweizerische Staatsangehörige ohne Kostenersatz |
 | 3637.31 | Gesetzliche wirtschaftliche Hilfe an schweizerische Staatsangehörige mit vollem Kostenersatz |
 | 3637.34 | Gesetzliche wirtschaftliche Hilfe an ausländische Staatsangehörige ohne Kostenersatz |
@@ -1301,7 +1284,9 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 364 | Wertberichtigungen Darlehen VV |
 | 3640 | Wertberichtigungen Darlehen VV |
 | 3640.0 | Wertberichtigungen Darlehen VV an den Bund |
+
 | 3640.1 | Wertberichtigungen Darlehen VV an Kantone und Konkordate |
+|---|---|
 | 3640.2 | Wertberichtigungen Darlehen VV an Gemeinden und Zweckverbände |
 | 3640.3 | Wertberichtigungen Darlehen VV an öffentliche Sozialversicherungen |
 | 3640.4 | Wertberichtigungen Darlehen VV an öffentliche Unternehmungen |
@@ -1316,9 +1301,7 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 3650.2 | Wertberichtigungen Beteiligungen VV an Gemeinden und Zweckverbänden |
 | 3650.3 | Wertberichtigungen Beteiligungen VV an öffentlichen Sozialversicherungen |
 | 3650.4 | Wertberichtigungen Beteiligungen VV an öffentlichen Unternehmungen |
-
 | 3650.5 | Wertberichtigungen Beteiligungen VV an privaten Unternehmungen |
-|---|---|
 | 3650.6 | Wertberichtigungen Beteiligungen VV an privaten Organisationen ohne Erwerbszweck |
 | 3650.7 | Wertberichtigungen Beteiligungen VV an privaten Haushalten |
 | 3650.8 | Wertberichtigungen Beteiligungen VV im Ausland |
@@ -1327,7 +1310,9 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 3660.0 | Planmässige Abschreibungen Investitionsbeiträge an den Bund |
 | 3660.1 | Planmässige Abschreibungen Investitionsbeiträge an Kantone und Konkordate |
 | 3660.2 | Planmässige Abschreibungen Investitionsbeiträge an Gemeinden und Zweckverbände |
+
 | 3660.3 | Planmässige Abschreibungen Investitionsbeiträge an öffentliche Sozialversicherungen |
+|---|---|
 | 3660.4 | Planmässige Abschreibungen Investitionsbeiträge an öffentliche Unternehmungen |
 | 3660.5 | Planmässige Abschreibungen Investitionsbeiträge an private Unternehmungen |
 | 3660.6 | Planmässige Abschreibungen Investitionsbeiträge an private Organisationen ohne Erwerbszweck |
@@ -1340,9 +1325,7 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 3661.3 | Ausserplanmässige Abschreibungen Investitionsbeiträge an öffentliche Sozialversicherungen |
 | 3661.4 | Ausserplanmässige Abschreibungen Investitionsbeiträge an öffentliche Unternehmungen |
 | 3661.5 | Ausserplanmässige Abschreibungen Investitionsbeiträge an private Unternehmungen |
-
 | 3661.6 | Ausserplanmässige Abschreibungen Investitionsbeiträge an private Organisationen ohne Erwerbszweck |
-|---|---|
 | 3661.7 | Ausserplanmässige Abschreibungen Investitionsbeiträge an private Haushalte |
 | 3661.8 | Ausserplanmässige Abschreibungen Investitionsbeiträge an das Ausland |
 | 3661.9 | Ausserplanmässige Abschreibungen Investitionsbeiträge an Anlagen im Bau |
@@ -1352,7 +1335,9 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 370 | Durchlaufende Beiträge |
 | 3700 | Durchlaufende Beiträge an den Bund |
 | 3701 | Durchlaufende Beiträge an Kantone und Konkordate |
+
 | 3702 | Durchlaufende Beiträge an Gemeinden und Zweckverbände |
+|---|---|
 | 3703 | Durchlaufende Beiträge an öffentliche Sozialversicherungen |
 | 3704 | Durchlaufende Beiträge an öffentliche Unternehmungen |
 | 3705 | Durchlaufende Beiträge an private Unternehmungen |
@@ -1372,9 +1357,7 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 3910 | Interne Verrechnung von Dienstleistungen |
 | 392 | Pacht, Mieten, Benützungskosten |
 | 3920 | Interne Verrechnung von Pacht, Mieten, Benützungskosten |
-
 | 393 | Betriebs- und Verwaltungskosten |
-|---|---|
 | 3930 | Interne Verrechnung von Betriebs- und Verwaltungskosten |
 | 394 | Kalkulatorische Zinsen und Finanzaufwand |
 | 3940 | Interne Verrechnung von kalkulatorische Zinsen und Finanzaufwand |
@@ -1405,9 +1388,7 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 4002 | Quellensteuern natürliche Personen |
 | 4008 | Personensteuern |
 | 4009 | Übrige direkte Steuern natürliche Personen |
-
 | 401 | Direkte Steuern juristische Personen |
-|---|---|
 | 4010 | Gewinnsteuern juristische Personen |
 | 4010.0 | Gewinnsteuern juristische Personen Rechnungsjahr |
 | 4010.1 | Gewinnsteuern juristische Personen früherer Jahre |
@@ -1419,7 +1400,9 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 4011.0 | Kapitalsteuern juristische Personen Rechnungsjahr |
 | 4011.1 | Kapitalsteuern juristische Personen früherer Jahre |
 | 4011.2 | Nachsteuern Kapitalsteuern juristische Personen |
+
 | 4011.4 | Aktive Steuerausscheidungen Kapitalsteuern juristische Personen |
+|---|---|
 | 4011.5 | Passive Steuerausscheidungen Kapitalsteuern juristische Personen |
 | 4012 | Quellensteuern juristische Personen |
 | 4019 | Übrige direkte Steuern juristische Personen |
@@ -1440,9 +1423,7 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 4120 | Konzessionen |
 | 413 | Ertragsanteile an Lotterien, Sport-Toto, Wetten |
 | 4130 | Ertragsanteile an Lotterien, Sport-Toto, Wetten |
-
 | 42 | Entgelte |
-|---|---|
 | 420 | Ersatzabgaben |
 | 4200 | Ersatzabgaben |
 | 421 | Gebühren für Amtshandlungen |
@@ -1456,7 +1437,9 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 424 | Benützungsgebühren und Dienstleistungen |
 | 4240 | Benützungsgebühren und Dienstleistungen |
 | 425 | Erlös aus Verkäufen |
+
 | 4250 | Verkäufe |
+|---|---|
 | 426 | Rückerstattungen |
 | 4260 | Rückerstattungen und Kostenbeteiligungen Dritter |
 | 427 | Bussen |
@@ -1478,9 +1461,7 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 4329 | Übrige Bestandesveränderungen |
 | 439 | Übriger Ertrag |
 | 4390 | Übriger Ertrag |
-
 | 44 | Finanzertrag |
-|---|---|
 | 440 | Zinsertrag |
 | 4400 | Zinsen flüssige Mittel |
 | 4401 | Zinsen Forderungen und Kontokorrente |
@@ -1493,42 +1474,70 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 4410.1 | Gewinne aus Verkäufen von verzinslichen Anlagen FV |
 | 4410.9 | Gewinne aus Verkäufen von übrigen Finanzanlagen FV |
 | 4411 | Gewinne aus Verkäufen von Sachanlagen FV |
-| 4411.0 | Gewinne aus Verkäufen von Grundstücken FV |
-| 4411.4 | Gewinne aus Verkäufen von Gebäuden FV |
-| 4411.6 | Gewinne aus Verkäufen von Mobilien FV |
-| 4411.9 | Gewinne aus Verkäufen von übrigen Sachanlagen FV |
-| 4419 | Übrige realisierte Gewinne aus Finanzvermögen FV |
-| 442 | Beteiligungsertrag Finanzvermögen |
-| 4420 | Dividenden |
-| 4429 | Übriger Beteiligungsertrag |
-| 443 | Liegenschaftenertrag Finanzvermögen |
-| 4430 | Pacht- und Mietzinse Liegenschaften FV |
-| 4431 | Vergütung für Dienstwohnungen FV |
-| 4432 | Vergütung für Benützungen Liegenschaften FV |
-| 4439 | Übriger Liegenschaftenertrag FV |
-| 444 | Wertberichtigungen Anlagen Finanzvermögen |
-| 4440 | Marktwertanpassungen Wertschriften FV |
-| 4441 | Marktwertanpassungen Darlehen FV |
-| 4442 | Marktwertanpassungen Beteiligungen FV |
-| 4443 | Marktwertanpassungen Liegenschaften FV |
-| 4443.0 | Marktwertanpassungen Grundstücke FV |
-| 4443.4 | Marktwertanpassungen Gebäude FV |
-| 4449 | Marktwertanpassungen übrige Sachanlagen FV |
-| 4449.6 | Marktwertanpassungen Mobilien FV |
-| 4449.9 | Marktwertanpassungen übrige Sachanlagen FV |
 
-| 445 | Finanzertrag aus Darlehen und Beteiligungen des Verwaltungsvermögens |
-|---|---|
-| 4450 | Erträge aus Darlehen VV |
-| 4451 | Erträge aus Beteiligungen VV ohne öffentliche Unternehmungen |
-| 446 | Finanzertrag von öffentlichen Unternehmungen (VV) |
-| 4460 | Öffentliche Betriebe des Bundes |
-| 4461 | Öffentliche Unternehmen der Kantone mit öffentlich-rechtlicher Rechtsform, Konkordate |
-| 4462 | Zweckverbände, selbstständige und unselbstständige Gemeindebetriebe |
-| 4463 | Öffentliche Unternehmen als Aktiengesellschaft oder andere privatrechtliche Organisationsform |
-| 4468 | Öffentliche Unternehmungen im Ausland |
-| 4469 | Übrige öffentliche Unternehmungen |
+- 4411.0 Gewinne aus Verkäufen von Grundstücken FV
+- 4411.4 Gewinne aus Verkäufen von Gebäuden FV
+- 4411.6 Gewinne aus Verkäufen von Mobilien FV
+- 4411.9 Gewinne aus Verkäufen von übrigen Sachanlagen FV
+
+<sup>4419</sup> Übrige realisierte Gewinne aus Finanzvermögen FV 442 Beteiligungsertrag Finanzvermögen
+
+<sup>4420</sup> Dividenden
+
+<sup>4429</sup> Übriger Beteiligungsertrag
+
+<sup>443</sup> Liegenschaftenertrag Finanzvermögen
+
+<sup>4430</sup> Pacht- und Mietzinse Liegenschaften FV
+
+<sup>4431</sup> Vergütung für Dienstwohnungen FV
+
+<sup>4432</sup> Vergütung für Benützungen Liegenschaften FV
+
+<sup>4439</sup> Übriger Liegenschaftenertrag FV
+
+<sup>444</sup> Wertberichtigungen Anlagen Finanzvermögen
+
+<sup>4440</sup> Marktwertanpassungen Wertschriften FV
+
+<sup>4441</sup> Marktwertanpassungen Darlehen FV
+
+<sup>4442</sup> Marktwertanpassungen Beteiligungen FV
+
+<sup>4443</sup> Marktwertanpassungen Liegenschaften FV
+
+- 4443.0 Marktwertanpassungen Grundstücke FV
+- 4443.4 Marktwertanpassungen Gebäude FV
+
+<sup>4449</sup> Marktwertanpassungen übrige Sachanlagen FV
+
+- 4449.6 Marktwertanpassungen Mobilien FV
+- 4449.9 Marktwertanpassungen übrige Sachanlagen FV
+
+<sup>445</sup> Finanzertrag aus Darlehen und Beteiligungen des
+
+Verwaltungsvermögens
+
+<sup>4450</sup> Erträge aus Darlehen VV
+
+<sup>4451</sup> Erträge aus Beteiligungen VV ohne öffentliche Unternehmungen
+
+<sup>446</sup> Finanzertrag von öffentlichen Unternehmungen (VV)
+
+<sup>4460</sup> Öffentliche Betriebe des Bundes
+
+<sup>4461</sup> Öffentliche Unternehmen der Kantone mit öffentlich-rechtlicher Rechtsform, Konkordate
+
+<sup>4462</sup> Zweckverbände, selbstständige und unselbstständige Gemeindebetriebe
+
+<sup>4463</sup> Öffentliche Unternehmen als Aktiengesellschaft oder andere privatrechtliche Organisationsform
+
+<sup>4468</sup> Öffentliche Unternehmungen im Ausland
+
+<sup>4469</sup> Übrige öffentliche Unternehmungen
+
 | 447 | Liegenschaftenertrag Verwaltungsvermögen |
+|---|---|
 | 4470 | Pacht- und Mietzinse Liegenschaften VV |
 | 4471 | Vergütung Dienstwohnungen VV |
 | 4472 | Vergütung für Benützungen Liegenschaften VV |
@@ -1546,9 +1555,7 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 451 | Entnahmen aus Fonds und Spezialfinanzierungen im Eigenkapital |
 | 4510 | Entnahmen aus Spezialfinanzierungen des EK |
 | 4511 | Entnahmen aus Fonds EK |
-
 | 46 | Transferertrag |
-|---|---|
 | 460 | Ertragsanteile |
 | 4600 | Anteil an Bundeserträgen |
 | 4600.5 | Anteil am Ertrag eidg. Mineralölsteuer |
@@ -1565,7 +1572,9 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 4611 | Entschädigungen von Kantonen und Konkordaten |
 | 4612 | Entschädigungen von Gemeinden und Zweckverbänden |
 | 4613 | Entschädigungen von öffentlichen Sozialversicherungen |
+
 | 4614 | Entschädigungen von öffentlichen Unternehmungen |
+|---|---|
 | 462 | Finanz- und Lastenausgleich |
 | 4621 | Finanz- und Lastenausgleich vom Kanton |
 | 4621.5 | Finanzausgleichsbeiträge vom Kanton |
@@ -1581,9 +1590,7 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 4631.3 | Gesetzliche wirtschaftliche Hilfe: Kostenerstattungen des Kantons |
 | 4631.31 | Kostenerstattungen des Kantons für schweizerische Staatsangehörige mit vollem Kostenersatz |
 | 4631.35 | Kostenerstattungen des Kantons für ausländische Staatsangehörige mit vollem Kostenersatz |
-
 | 4632 | Beiträge von Gemeinden und Zweckverbänden |
-|---|---|
 | 4632.3 | Gesetzliche wirtschaftliche Hilfe: Kostenerstattungen von Gemeinden |
 | 4632.31 | Kostenerstattungen von Gemeinden für schweizerische Staatsangehörige mit vollem Kostenersatz |
 | 4632.35 | Kostenerstattungen von Gemeinden für ausländische Staatsangehörige mit vollem Kostenersatz |
@@ -1598,7 +1605,9 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 4637.12 | Durch BH-Bezüger rückerstattete Prämien |
 | 4637.2 | Zusatzleistungen: Rückerstattungen Dritter |
 | 4637.20 | Rückerstattungen Ergänzungsleistungen zur IV |
+
 | 4637.21 | Rückerstattungen Ergänzungsleistungen zur AHV |
+|---|---|
 | 4637.22 | Rückerstattungen EL-Krankheits- und Behinderungskosten (zur IV) |
 | 4637.23 | Rückerstattungen EL-Krankheits- und Behinderungskosten (zur AHV) |
 | 4637.24 | Rückerstattungen Beihilfen |
@@ -1610,9 +1619,7 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 4637.34 | Rückerstattungen Dritter für ausländische Staatsangehörige ohne Kostenersatz |
 | 4637.35 | Rückerstattungen Dritter für ausländische Staatsangehörige mit vollem Kostenersatz |
 | 4638 | Beiträge aus dem Ausland |
-
 | 469 | Verschiedener Transferertrag |
-|---|---|
 | 4690 | Übriger Transferertrag |
 | 4699 | Rückverteilungen |
 | 4699.1 | Rückverteilung CO<sub>2</sub>-Abgabe |
@@ -1628,7 +1635,9 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 4707 | Durchlaufende Beiträge von privaten Haushalten |
 | 4708 | Durchlaufende Beiträge aus dem Ausland |
 | 48 | Ausserordentlicher Ertrag |
+
 | 489 | Entnahmen aus dem Eigenkapital |
+|---|---|
 | 4892 | Entnahmen aus Rücklagen der Globalbudgetbereiche |
 | 4893 | Entnahmen aus Vorfinanzierungen des EK |
 | 4894 | Entnahmen aus finanzpolitischer Reserve |
@@ -1643,9 +1652,7 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 4930 | Interne Verrechnung von Betriebs- und Verwaltungskosten |
 | 494 | Kalkulatorische Zinsen und Finanzaufwand |
 | 4940 | Interne Verrechnung von kalkulatorischen Zinsen und Finanzaufwand |
-
 | 495 | Planmässige und ausserplanmässige Abschreibungen |
-|---|---|
 | 4950 | Interne Verrechnung von planmässigen und ausserplanmässigen Abschreibungen |
 | 498 | Übertragungen |
 | 4980 | Interne Übertragungen |
@@ -1665,7 +1672,9 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 5020 | Wasserbau |
 | 503 | Übriger Tiefbau |
 | 5030 | Übrige Tiefbauten |
+
 | 504 | Hochbauten |
+|---|---|
 | 5040 | Hochbauten |
 | 505 | Waldungen |
 | 5050 | Waldungen |
@@ -1680,9 +1689,7 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 5110 | Investitionen in Strassen/Verkehrswege auf Rechnung Dritter |
 | 512 | Wasserbau |
 | 5120 | Investitionen in Wasserbau auf Rechnung Dritter |
-
 | 513 | Übriger Tiefbau |
-|---|---|
 | 5130 | Investitionen übriger Tiefbau auf Rechnung Dritter |
 | 514 | Hochbauten |
 | 5140 | Investitionen in Hochbauten auf Rechnung Dritter |
@@ -1703,45 +1710,47 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 540 | Bund |
 | 5400 | Darlehen an den Bund |
 | 541 | Kantone und Konkordate |
-| 5410 | Darlehen an Kantone und Konkordate |
-| 542 | Gemeinden und Zweckverbände |
-| 5420 | Darlehen an Gemeinden und Zweckverbände |
-| 543 | Öffentliche Sozialversicherungen |
-| 5430 | Darlehen an öffentliche Sozialversicherungen |
-| 544 | Öffentliche Unternehmungen |
-| 5440 | Darlehen an öffentlichen Unternehmungen |
-| 545 | Private Unternehmungen |
-| 5450 | Darlehen an private Unternehmungen |
-| 546 | Private Organisationen ohne Erwerbszweck |
-| 5460 | Darlehen an private Organisationen ohne Erwerbszweck |
-| 547 | Private Haushalte |
-| 5470 | Darlehen an private Haushalte |
-| 548 | Ausland |
-| 5480 | Darlehen an das Ausland |
 
-| 55 | Beteiligungen und Grundkapitalien |
-|---|---|
-| 550 | Bund |
-| 5500 | Beteiligungen am Bund |
-| 551 | Kantone und Konkordate |
-| 5510 | Beteiligungen an Kantonen und Konkordaten |
-| 552 | Gemeinden und Zweckverbände |
-| 5520 | Beteiligungen an Gemeinden und Zweckverbänden |
-| 553 | Öffentliche Sozialversicherungen |
-| 5530 | Beteiligungen an öffentlichen Sozialversicherungen |
-| 554 | Öffentliche Unternehmungen |
-| 5540 | Beteiligungen an öffentlichen Unternehmungen |
-| 555 | Private Unternehmungen |
-| 5550 | Beteiligungen an privaten Unternehmungen |
-| 556 | Private Organisationen ohne Erwerbszweck |
-| 5560 | Beteiligungen an privaten Organisationen ohne Erwerbszweck |
-| 557 | Private Haushalte |
-| 5570 | Beteiligungen an privaten Haushalten |
-| 558 | Ausland |
-| 5580 | Beteiligungen im Ausland |
-| 56 | Eigene Investitionsbeiträge |
-| 560 | Bund |
+| 5410 | Darlehen an Kantone und Konkordate |  |
+|---|---|---|
+| 542 | Gemeinden und Zweckverbände |  |
+| 5420 | Darlehen an Gemeinden und Zweckverbände |  |
+| 543 | Öffentliche Sozialversicherungen |  |
+| 5430 | Darlehen an öffentliche Sozialversicherungen |  |
+| 544 | Öffentliche Unternehmungen |  |
+| 5440 | Darlehen an öffentlichen Unternehmungen |  |
+| 545 | Private Unternehmungen |  |
+| 5450 | Darlehen an private Unternehmungen |  |
+| 546 | Private Organisationen ohne Erwerbszweck |  |
+| 5460 | Darlehen an private Organisationen ohne Erwerbszweck |  |
+| 547 | Private Haushalte |  |
+| 5470 | Darlehen an private Haushalte |  |
+| 548 | Ausland |  |
+| 5480 | Darlehen an das Ausland |  |
+| 55 | Beteiligungen und Grundkapitalien |  |
+| 550 | Bund |  |
+| 5500 | Beteiligungen am Bund |  |
+| 551 | Kantone und Konkordate |  |
+| 5510 | Beteiligungen an Kantonen und Konkordaten |  |
+| 552 | Gemeinden und Zweckverbände |  |
+| 5520 | Beteiligungen an Gemeinden und Zweckverbänden |  |
+| 553 | Öffentliche Sozialversicherungen |  |
+| 5530 | Beteiligungen an öffentlichen Sozialversicherungen |  |
+| 554 | Öffentliche Unternehmungen |  |
+| 5540 | Beteiligungen an öffentlichen Unternehmungen |  |
+| 555 | Private Unternehmungen |  |
+| 5550 | Beteiligungen an privaten Unternehmungen |  |
+| 556 | Private Organisationen ohne Erwerbszweck |  |
+| 5560 | Beteiligungen an privaten Organisationen ohne Erwerbszweck |  |
+| 557 | Private Haushalte |  |
+| 5570 | Beteiligungen an privaten Haushalten |  |
+| 558 | Ausland |  |
+| 5580 | Beteiligungen im Ausland |  |
+| 56 | Eigene Investitionsbeiträge |  |
+| 560 | Bund |  |
+
 | 5600 | Investitionsbeiträge an den Bund |
+|---|---|
 | 561 | Kantone und Konkordate |
 | 5610 | Investitionsbeiträge an Kantone und Konkordate |
 | 562 | Gemeinden und Zweckverbände |
@@ -1754,9 +1763,7 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 5650 | Investitionsbeiträge an private Unternehmungen |
 | 566 | Private Organisationen ohne Erwerbszweck |
 | 5660 | Investitionsbeiträge an private Organisationen ohne Erwerbszweck |
-
 | 567 | Private Haushalte |
-|---|---|
 | 5670 | Investitionsbeiträge an private Haushalte |
 | 568 | Ausland |
 | 5680 | Investitionsbeiträge an das Ausland |
@@ -1774,7 +1781,9 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 575 | Private Unternehmungen |
 | 5750 | Durchlaufende Investitionsbeiträge an private Unternehmungen |
 | 576 | Private Organisationen ohne Erwerbszweck |
+
 | 5760 | Durchlaufende Investitionsbeiträge an private Organisationen ohne Erwerbszweck |
+|---|---|
 | 577 | Private Haushalte |
 | 5770 | Durchlaufende Investitionsbeiträge an private Haushalte |
 | 578 | Ausland |
@@ -1786,9 +1795,7 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 60 | Übertragung von Sachanlagen in das Finanzvermögen |
 | 600 | Übertragung von Grundstücken |
 | 6000 | Übertragung von Grundstücken ins FV |
-
 | 601 | Übertragung von Strassen/Verkehrswegen |
-|---|---|
 | 6010 | Übertragung von Strassen/Verkehrswegen ins FV |
 | 602 | Übertragung von Wasserbauten |
 | 6020 | Übertragung von Wasserbauten ins FV |
@@ -1810,7 +1817,9 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 612 | Wasserbau |
 | 6120 | Rückerstattungen Dritter für Investitionen in Wasserbau |
 | 613 | Übriger Tiefbau |
+
 | 6130 | Rückerstattungen Dritter für Investitionen in übrigen Tiefbau |
+|---|---|
 | 614 | Hochbauten |
 | 6140 | Rückerstattungen Dritter für Investitionen in Hochbauten |
 | 615 | Waldungen |
@@ -1819,9 +1828,7 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 6160 | Rückerstattungen Dritter für Investitionen in Mobilien |
 | 619 | Übrige Sachanlagen |
 | 6190 | Rückerstattungen Dritter für Investitionen in übrige Sachanlagen |
-
 | 62 | Übertragung von immateriellen Anlagen in das Finanzvermögen |
-|---|---|
 | 620 | Software |
 | 6200 | Übertragung von Software ins FV |
 | 621 | Patente/Lizenzen |
@@ -1845,7 +1852,9 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 636 | Private Organisationen ohne Erwerbszweck |
 | 6360 | Investitionsbeiträge von privaten Organisationen ohne Erwerbszweck |
 | 637 | Private Haushalte |
+
 | 6370 | Investitionsbeiträge von privaten Haushalten |
+|---|---|
 | 6379 | Entnahmen aus Fonds |
 | 638 | Ausland |
 | 6380 | Investitionsbeiträge aus dem Ausland |
@@ -1854,9 +1863,7 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 6400 | Rückzahlung von Darlehen an den Bund |
 | 641 | Kantone und Konkordate |
 | 6410 | Rückzahlung von Darlehen an Kantone und Konkordate |
-
 | 642 | Gemeinden und Zweckverbände |
-|---|---|
 | 6420 | Rückzahlung von Darlehen an Gemeinden und Zweckverbände |
 | 643 | Öffentliche Sozialversicherungen |
 | 6430 | Rückzahlung von Darlehen an öffentliche Sozialversicherungen |
@@ -1878,16 +1885,16 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 652 | Gemeinden und Zweckverbände |
 | 6520 | Übertragung von Beteiligungen an Gemeinden und Zweckverbänden ins FV |
 | 653 | Öffentliche Sozialversicherungen |
+
 | 6530 | Übertragung von Beteiligungen an öffentlichen Sozialversicherungen ins FV |
+|---|---|
 | 654 | Öffentliche Unternehmungen |
 | 6540 | Übertragung von Beteiligungen an öffentlichen Unternehmungen ins FV |
 | 655 | Private Unternehmungen |
 | 6550 | Übertragung von Beteiligungen an privaten Unternehmungen ins FV |
 | 656 | Private Organisationen ohne Erwerbszweck |
 | 6560 | Übertragung von Beteiligungen an privaten Organisationen ohne Erwerbszweck ins FV |
-
 | 657 | Private Haushalte |
-|---|---|
 | 6570 | Übertragung von Beteiligungen an privaten Haushalten ins FV |
 | 658 | Ausland |
 | 6580 | Übertragung von Beteiligungen im Ausland ins FV |
@@ -1907,7 +1914,9 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 666 | Private Organisationen ohne Erwerbszweck |
 | 6660 | Rückzahlung von Investitionsbeiträgen an private Organisationen ohne Erwerbszweck |
 | 667 | Private Haushalte |
+
 | 6670 | Rückzahlung von Investitionsbeiträgen an private Haushalte |
+|---|---|
 | 668 | Ausland |
 | 6680 | Rückzahlung von Investitionsbeiträgen an das Ausland |
 | 67 | Durchlaufende Investitionsbeiträge |
@@ -1915,9 +1924,7 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 6700 | Durchlaufende Investitionsbeiträge vom Bund |
 | 671 | Kantone und Konkordate |
 | 6710 | Durchlaufende Investitionsbeiträge von Kantonen und Konkordaten |
-
 | 672 | Gemeinden und Zweckverbände |
-|---|---|
 | 6720 | Durchlaufende Investitionsbeiträge von Gemeinden und Zweckverbänden |
 | 673 | Öffentliche Sozialversicherungen |
 | 6730 | Durchlaufende Investitionsbeiträge von öffentlichen Sozialversicherungen |
@@ -1935,21 +1942,22 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 690 | Aktivierungen |
 | 6900 | Aktivierte Ausgaben |
 
-| Investitionsrechnung Finanzvermögen |  |
-|---|---|
+## Investitionsrechnung Finanzvermögen
+
 | 7 | Ausgaben für Sachanlagen des Finanzvermögens |
+|---|---|
 | 70 | Investitionen in Sachanlagen |
 | 700 | Grundstücke |
+
 | 7000 | Investitionen in Grundstücke |
+|---|---|
 | 704 | Gebäude |
 | 7040 | Investitionen in Gebäude |
 | 706 | Mobilien |
 | 7060 | Investitionen in Mobilien |
 | 709 | Übrige Sachanlagen |
 | 7090 | Investitionen in übrige Sachanlagen |
-
 | 72 | Erwerbs- und Verkaufsnebenkosten von Sachanlagen |
-|---|---|
 | 720 | Grundstücke |
 | 7200 | Erwerbs- und Verkaufsnebenkosten von Grundstücken (liquiditätswirksam) |
 | 7201 | Erwerbs- und Verkaufsnebenkosten von Grundstücken (nicht liquiditätswirksam) |
@@ -1971,14 +1979,14 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 7560 | Übertragung von Mobilien aus dem VV |
 | 759 | Übrige Sachanlagen |
 | 7590 | Übertragung von übrigen Sachanlagen aus dem VV |
+
 | 77 | Übertragung von realisierten Gewinnen aus Sachanlagen in die Erfolgsrechnung |
+|---|---|
 | 770 | Grundstücke |
 | 7700 | Übertragung von realisierten Gewinnen aus Grundstücken in die Erfolgsrechnung |
 | 774 | Gebäude |
 | 7740 | Übertragung von realisierten Gewinnen aus Gebäuden in die Erfolgsrechnung |
-
 | 776 | Mobilien |
-|---|---|
 | 7760 | Übertragung von realisierten Gewinnen aus Mobilien in die Erfolgsrechnung |
 | 779 | Übrige Sachanlagen |
 | 7790 | Übertragung von realisierten Gewinnen aus übrigen Sachanlagen in die Erfolgsrechnung |
@@ -2005,15 +2013,15 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 829 | Übrige Sachanlagen |
 | 8290 | Beiträge Dritter für übrige Sachanlagen |
 | 85 | Übertragung von Sachanlagen ins Verwaltungsvermögen |
+
 | 850 | Grundstücke |
+|---|---|
 | 8500 | Übertragung von Grundstücken ins VV |
 | 854 | Gebäude |
 | 8540 | Übertragung von Gebäuden ins VV |
 | 856 | Mobilien |
 | 8560 | Übertragung von Mobilien ins VV |
-
 | 859 | Übrige Sachanlagen |
-|---|---|
 | 8590 | Übertragung von übrigen Sachanlagen ins VV |
 | 87 | Übertragung von realisierten Verlusten aus Sachanlagen in die Erfolgsrechnung |
 | 870 | Grundstücke |
@@ -2027,8 +2035,11 @@ www.expertsuisse.ch . Einsehbar beim Gemeindeamt des Kantons Zürich.
 | 89 | Übertrag an Bilanz |
 | 899 | Zugang Sachanlagen Finanzvermögen |
 | 8990 | Zugang Sachanlagen FV |
-| Abschluss Erfolgsrechnung |  |
+
+## Abschluss Erfolgsrechnung
+
 | 9 | Abschlusskonten |
+|---|---|
 | 90 | Abschluss Erfolgsrechnung |
 | 900 | Abschluss allgemeiner Haushalt |
 | 9000 | Ertragsüberschuss |
@@ -2122,8 +2133,6 @@ Nettoverschuldungsquotient (in %)
 
 = Nettoschuld I × 100
 
-= Nettoschuld I × 100
-
 direkte Steuern der natürlichen und juristischen Personen
 
 Der Nettoverschuldungsquotient wird aus den Beträgen der folgenden Sachgruppen der Bilanz und der Erfolgsrechnung gemäss Anhang 1 Ziff. 2 berechnet:
@@ -2205,41 +2214,37 @@ Der Einwohnerbestand richtet sich nach der Einwohnerzahl gemäss § 8 lit. e des
 
 <sup>2</sup> WBFV = Wohnbauförderungsverordnung vom 1. Juni 2005
 
-Anlagekategorien
-
-Nutzungsdauern Mindest-erweiterter standard Standard
-
-### B. Immaterielle Anlagen
-
-- 1. Software 5
-- 2. Informatik-Software und -Lizenzen (Arbeitsplatz-Software) 5
-- 3. Informatik-Software (selbsterstellte Software) 3
-- 4. Lizenzen, Nutzungsrechte, Markenrechte 5 5. Immaterielle Anlagen in Realisierung – –
-- 6. Planungs- und Vermessungsausgaben 10
-- 7. Entschädigung aus materieller Enteignung 10
-- 8. Übrige immaterielle Anlagen 5
-
-### C. Darlehen
-
-- 1. Darlehen – –
-- 2. Darlehen ohne festgelegten Rückzahlungszeitpunkt gem. lit. E
-
-### D. Beteiligungen, Grundkapitalien
-
-Beteiligungen – –
+| Anlagekategorien | Nutzungsdauern |  |
+|---|---|---|
+| Mindeststandard | erweiterter Standard |  |
+| B. Immaterielle Anlagen |  |  |
+| 1. Software | 5 |  |
+| 2. Informatik-Software und -Lizenzen (Arbeitsplatz-Software) |  | 5 |
+| 3. Informatik-Software (selbsterstellte Software) |  | 3 |
+| 4. Lizenzen, Nutzungsrechte, Markenrechte | 5 |  |
+| 5. Immaterielle Anlagen in Realisierung | – | – |
+| 6. Planungs- und Vermessungsausgaben | 10 |  |
+| 7. Entschädigung aus materieller Enteignung |  | 10 |
+| 8. Übrige immaterielle Anlagen | 5 |  |
+| C. Darlehen |  |  |
+| 1. Darlehen | – | – |
+| 2. Darlehen ohne festgelegten Rückzahlungszeitpunkt | gem. lit. E |  |
+| D. Beteiligungen, Grundkapitalien |  |  |
+| Beteiligungen | – | – |
 
 ### E. Investitionsbeiträge – Beiträge an Dritte (Ausgaben)
 
 Die geleisteten Investitionsbeiträge werden gemäss Anlagekategorie über die festgelegte Nutzungsdauer der mitfinanzierten Anlage abgeschrieben.
 
-- 1. Anlagekategorie und Nutzungsdauer gem. Anlage
-- 2. Darlehen ohne festgelegten Rückzahlungszeitpunkt 25
-- 3. Einlagen in privatrechtliche Stiftungen und Vereine 25
-- 4. Investitionsbeiträge an Anlagen im Bau – –
+| 1. Anlagekategorie und Nutzungsdauer | gem. Anlage |  |
+|---|---|---|
+| 2. Darlehen ohne festgelegten Rückzahlungszeitpunkt | 25 |  |
+| 3. Einlagen in privatrechtliche Stiftungen und Vereine | 25 |  |
+| 4. Investitionsbeiträge an Anlagen im Bau | – | – |
 
 ### F. Investitionsbeiträge – Beiträge von Dritten (Einnahmen)
 
-Anschlussgebühren<sup>40</sup>
+Anschlussgebühren 40
 
 ### 4.2 Bereichsspezifische Anlagekategorien und Nutzungsdauern
 
@@ -2276,12 +2281,11 @@ Für die nachstehenden Aufgabenbereiche können die aufgeführten Anlagekategori
 
 Ersatzinvestitionen
 
-| Abschreibungen grundsätzlich in Abhängigkeit von der mutmasslichen Nutzungsdauer: |
-|---|
-
-- Abschreibungssatz 20% bis 5
-- Abschreibungssatz 10% 5 bis 10
-- Abschreibungssatz 6% über 10
+| Abschreibungen grundsätzlich in Abhängigkeit von der mutmasslichen Nutzungsdauer: |  |
+|---|---|
+| – Abschreibungssatz 20% | bis 5 |
+| – Abschreibungssatz 10% | 5 bis 10 |
+| – Abschreibungssatz 6% | über 10 |
 
 ## 5. Entschuldungsbeitrag
 
@@ -2299,3 +2303,5 @@ Abgestufter Entschuldungsbeitrag (in Fr.)
 [^6]: LS 132.1.
 [^7]: Fassung gemäss RRB vom 5. Juli 2017 (OS 72, 567; ABl 2017-07-14). In Kraft seit 1. Januar 2018.
 [^8]: Eingefügt durch RRB vom 5. Juli 2017 (OS 72, 567; ABl 2017-07-14). In Kraft seit 1. Januar 2018.
+[^9]: Eingefügt durch RRB vom 29. August 2018 (OS 73, 523; ABl 2018-09-07). In Kraft seit 1. Januar 2019.
+[^10]: Fassung gemäss RRB vom 29. August 2018 (OS 73, 523; ABl 2018-09-07). In Kraft seit 1. Januar 2019.
