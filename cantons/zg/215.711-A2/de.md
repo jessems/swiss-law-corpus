@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "215.711-A2"
 title: "Verordnung über Geoinformation im Kanton Zug (Anhang 2: Katalog der Geobasisdaten des kantonalen Rechts, § 9 Abs. 2)"
 lang: "de"
-version: "2014-08-30"
-source: "https://www.lexfind.ch/tolv/118484/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/118487/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21507"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ gemäss DM.01AV-ZG
 BGS 215.71
 §§ 23-34
 
-GVA
+AGG
 
 Bodenbedeckung
 (amtliche Vermessung), Erweiterungen
@@ -105,11 +105,11 @@ A
 
 •
 
-GVA
+AGG
 
 BGS 215.711
 §§ 34-53
-GVA
+AGG
 
 BGS 215.711
 §§ 34-53
@@ -136,16 +136,16 @@ Georeferenzdaten
 
 Identifikator
 
-Vom 18. Dezember 2012 (Stand 30. August 2014)
+Vom 18. Dezember 2012 (Stand 1. Januar 2019)
 
-GVA
+AGG
 
 1
 
 215.711-A2
 6-ZG
 
-GVA
+AGG
 
 Nomenklatur
 (amtliche Vermessung), Erweiterungen
@@ -189,7 +189,7 @@ Digitales Orthophoto
 
 BGS 215.71 § 5
 
-GVA
+AGG
 
 12-ZG
 
@@ -197,7 +197,7 @@ Höhendaten (DTM)
 
 BGS 215.71 § 5
 
-GVA
+AGG
 
 13-ZG
 
@@ -206,7 +206,7 @@ Leitungskataster
 BGS 215.71
 §§ 16-17
 
-[GVA]
+[AGG]
 
 7-ZG
 
@@ -253,19 +253,19 @@ A
 
 A
 
-GVA
+AGG
 
 BGS 215.711
 §§ 34-53
-GVA
+AGG
 
 BGS 215.711
 §§ 34-53
-GVA
+AGG
 
 BGS 215.711
 §§ 34-53
-GVA
+AGG
 
 BGS 215.711
 §§ 34-53
@@ -322,7 +322,7 @@ Naturschutzgebiete
 BGS 432.1
 § 3 Abs. 2, § 6
 
-ARP
+ARV
 
 16-ZG
 
@@ -389,7 +389,7 @@ Seeuferschutzzonen
 
 BGS 721.11 § 28
 
-ARP
+ARV
 
 24-ZG
 
@@ -408,9 +408,9 @@ BGS 721.11 § 74
 
 25-ZG
 
-ARP
+ARV
 A
-ARP
+ARV
 A
 A
 A
