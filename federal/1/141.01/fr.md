@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/405"
 title: "Ordonnance du 17 juin 2016 sur la nationalité suisse (Ordonnance sur la nationalité, OLN)"
 short: "OLN"
 lang: "fr"
-version: "2018-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/405/20180215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-405-20180215-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/405/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-405-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la nationalité suisse
 141.01
 
 (Ordonnance sur la nationalité, OLN)
-du 17 juin 2016 (Etat le 15 février 2018)
+du 17 juin 2016 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
 vu la loi du 20 juin 2014 sur la nationalité suisse (LN)1,
@@ -89,29 +89,17 @@ b.
 peut réussir le test s’il possède les compétences linguistiques orales et écrites
 requises pour obtenir la naturalisation.
 
-Art. 3
+Art. 32
 
-Mise en danger de la sûreté intérieure ou extérieure de la Suisse
+Menace pour la sûreté intérieure ou extérieure de la Suisse
 (art. 11, let. c, 20, al. 2, et 26, al. 1, let. e, LN)
 
-Le requérant met en danger la sûreté intérieure ou extérieure de la Suisse lorsque des
-éléments concrets laissent supposer qu’il participe aux activités suivantes, les soutient ou les encourage ou encore qu’il y joue un rôle de recruteur:
-a.
-
-terrorisme;
-
-b.
-
-extrémisme violent;
-
-c.
-
-crime organisé, ou
-
-d.
-
-service de renseignement prohibé.
-
+Par menace concrète pour la sûreté intérieure ou extérieure de la Suisse, on entend
+toute menace contre des biens juridiques importants, tels que l’intégrité corporelle,
+la vie ou la liberté de personnes ou l’existence et le fonctionnement de l’État, que
+représente la personne concernée en participant à des activités dans les domaines
+mentionnés à l’art. 6, al. 1, let. a, ch. 1 à 5, de la loi du 25 septembre 2015 sur le
+renseignement3 ou à des activités du crime organisé, en les soutenant, en les encourageant ou en y assumant un rôle de recruteur.
 Art. 4
 
 Non-respect de la sécurité et de l’ordre publics
@@ -142,6 +130,9 @@ est enregistré dans le casier judiciaire informatisé VOSTRA et que l’inscrip
 peut être consultée par le SEM porte sur:
 
 2
+3
+
+2
 
 a.
 
@@ -160,15 +151,19 @@ interdiction géographique ou une expulsion;
 d.
 
 une peine pécuniaire avec sursis ou sursis partiel de plus de 90 joursamende, une peine privative de liberté avec sursis de plus de trois mois, une
-privation de liberté avec sursis ou sursis partiel de plus de trois mois ou un
-travail d’intérêt général avec sursis ou sursis partiel de plus de 360 heures
-prononcé comme sanction principale;
+
+Nouvelle teneur selon le ch. II de l’O du 15 août 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 3173).
+RS 121
 
 O sur la nationalité
 
-e.
-
 141.01
+
+privation de liberté avec sursis ou sursis partiel de plus de trois mois ou un
+travail d’intérêt général avec sursis ou sursis partiel de plus de 360 heures
+prononcé comme sanction principale;
+e.
 
 une peine pécuniaire avec sursis ou sursis partiel de 90 jours-amende au
 plus, une peine privative de liberté avec sursis de trois mois au plus, une privation de liberté avec sursis ou sursis partiel de trois mois au plus ou un
@@ -231,21 +226,20 @@ b.
 
 a fréquenté l’école obligatoire dans une langue nationale pendant au minimum cinq ans;
 
+3
+
+141.01
 c.
+
+Droit de cité suisse
 
 a suivi une formation du degré secondaire II ou du degré tertiaire dispensée
 dans une langue nationale, ou
 
-3
-
-141.01
-d.
-
-Droit de cité suisse
-
-dispose d’une attestation des compétences linguistiques qui confirme ses
-compétences linguistiques aux termes de l’al. 1 et repose sur un test linguistique conforme aux normes de qualité généralement reconnues.
-
+d.4 dispose d’une attestation des compétences linguistiques qui confirme ses
+compétences linguistiques aux termes de l’al. 1 et repose sur une procédure
+d’attestation conforme aux normes de qualité généralement reconnues en
+matière de tests linguistiques.
 3 Le SEM aide les cantons lors de l’examen des attestations des compétences lin-
 
 guistiques visées à l’al. 2, let. d, et lors de l’élaboration de tests linguistiques cantonaux. Il peut également confier ces tâches à des tiers.
@@ -299,8 +293,16 @@ L’autorité compétente tient compte de manière appropriée de la situation p
 du requérant lors de l’appréciation des critères énumérés aux art. 6, 7 et 11, al. 1,
 let. b. Ainsi, il est possible de déroger à ces critères notamment lorsque le requérant
 ne peut pas les remplir ou ne peut les remplir que difficilement:
+4
 
 4
+
+Nouvelle teneur selon le ch. II de l’O du 15 août 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 3173).
+
+O sur la nationalité
+
+141.01
 
 a.
 
@@ -315,16 +317,8 @@ c.
 pour d’autres raisons personnelles majeures, telles que:
 1. de grandes difficultés à apprendre, à lire et à écrire,
 2. un état de pauvreté malgré un emploi,
-
-O sur la nationalité
-
-3.
-4.
-
-141.01
-
-des charges d’assistance familiale à assumer,
-une dépendance à l’aide sociale résultant d’une première formation
+3. des charges d’assistance familiale à assumer,
+4. une dépendance à l’aide sociale résultant d’une première formation
 formelle en Suisse, pour autant que la dépendance n’ait pas été causée
 par le comportement du requérant.
 
@@ -466,7 +460,7 @@ d’enquête au SEM.
 suisse d’effectuer des enquêtes supplémentaires.
 5 Le SEM désigne les documents à joindre au formulaire de demande.
 
-Art. 15a2
+Art. 15a5
 
 Droit de séjour des étrangers de la première génération
 (art. 24a LN)
@@ -486,7 +480,7 @@ c.
 d’une carte de légitimation établie par le Département fédéral des affaires
 étrangères (DFAE) ou d’une autorisation de séjour avec activité lucrative.
 
-Art. 15b3
+Art. 15b6
 
 Documents propres à établir de manière crédible l’existence
 d’un titre de séjour
@@ -517,8 +511,8 @@ extrait du système d’information Ordipro du DFAE.
 2 Si le titre de séjour exigé ne ressort pas clairement d’un extrait selon l’al. 1, la
 
 demande est accompagnée d’autres documents susceptibles de démontrer l’existence
-2
-3
+5
+6
 
 Introduit par le ch. I de l’O du 17 janv. 2018, en vigueur depuis le 15 fév. 2018
 (RO 2018 533).
@@ -758,7 +752,7 @@ Applicabilité de l’ordonnance générale sur les émoluments
 
 141.01
 
-Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments4
+Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments7
 sont applicables, pour autant que la présente ordonnance ne prévoie pas de réglementation particulière.
 Art. 25
 
@@ -822,7 +816,7 @@ naturalisation de l’un de leurs parents.
 en faveur de l’autorité cantonale compétente pour les prestations qu’elle fournit:
 Francs
 
-4
+7
 
 a.
 
@@ -851,7 +845,7 @@ Emoluments des représentations suisses à l’étranger
 
 Pour leurs prestations en lien avec les naturalisations, les représentations suisses à
 l’étranger perçoivent les émoluments selon l’ordonnance du 7 octobre 2015 sur les
-émoluments du Département fédéral des affaires étrangères5.
+émoluments du Département fédéral des affaires étrangères8.
 Art. 27
 
 Encaissement
@@ -880,7 +874,7 @@ l’al. 2. Il n’entre pas en matière sur une demande de naturalisation si le 
 n’est pas effectué dans les délais prescrits.
 4 A l’étranger, les émoluments sont payables dans la monnaie locale. Dans les pays
 
-dont la devise n’est pas convertible, la représentation suisse peut percevoir les émoluments dans une autre monnaie après consultation du DFAE.6
+dont la devise n’est pas convertible, la représentation suisse peut percevoir les émoluments dans une autre monnaie après consultation du DFAE.9
 5 Les cours de change au titre de l’al. 4 sont fixés par les représentations diploma-
 
 tiques ou consulaires de la Suisse selon les instructions du DFAE.
@@ -904,8 +898,8 @@ Encaissement en cas de libération de la nationalité suisse
 Si l’autorité cantonale compétente prélève un émolument pour l’examen d’une
 demande de libération, elle est responsable de l’encaissement.
 
-5
-6
+8
+9
 
 12
 
@@ -931,7 +925,7 @@ Retrait de la nationalité
 a.
 
 commet un crime ou un délit visés aux art. 266, 266bis, 272 à 274, 275,
-275bis et 275ter du code pénal (CP)7;
+275bis et 275ter du code pénal (CP)10;
 
 b.
 
@@ -972,7 +966,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2018.
 
-7
+10
 
 RS 311.0
 
@@ -990,19 +984,19 @@ I
 Sont abrogées:
 1.
 
-l’ordonnance du 23 novembre 2005 sur les émoluments perçus en application de la loi sur la nationalité8;
+l’ordonnance du 23 novembre 2005 sur les émoluments perçus en application de la loi sur la nationalité11;
 
 2.
 
-l’ordonnance du 20 décembre 2000 relative à l’introduction du passeport 20039.
+l’ordonnance du 20 décembre 2000 relative à l’introduction du passeport 200312.
 
 II
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…10
+…13
 
-8
-9
-10
+11
+12
+13
 
 14
 

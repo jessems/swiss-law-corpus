@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/405"
 title: "Ordinanza del 17 giugno 2016 sulla cittadinanza svizzera (Ordinanza sulla cittadinanza, OCit)"
 short: "OCit"
 lang: "it"
-version: "2018-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/405/20180215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-405-20180215-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/405/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-405-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla cittadinanza svizzera
 141.01
 
 (Ordinanza sulla cittadinanza, OCit)
-del 17 giugno 2016 (Stato 15 febbraio 2018)
+del 17 giugno 2016 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 vista la legge del 20 giugno 20141 sulla cittadinanza (LCit),
@@ -88,30 +88,17 @@ b.
 il test possa essere superato grazie alle competenze linguistiche orali e scritte
 richieste per la naturalizzazione.
 
-Art. 3
+Art. 32
 
-Compromissione della sicurezza interna o esterna della Svizzera
+Minaccia per la sicurezza interna o esterna della Svizzera
 (art. 11 lett. c, 20 cpv. 2 e 26 cpv. 1 lett. e LCit)
 
-Il richiedente compromette la sicurezza interna o esterna della Svizzera se vi sono
-indizi concreti di partecipazione, sostegno, incoraggiamento o istigazione pubblica
-segnatamente nei settori seguenti:
-a.
-
-terrorismo;
-
-b.
-
-estremismo violento;
-
-c.
-
-criminalità organizzata; oppure
-
-d.
-
-spionaggio.
-
+Una minaccia concreta per la sicurezza interna o esterna della Svizzera sussiste
+quando è a repentaglio un bene giuridico importante, quale la vita, l’integrità fisica o
+la libertà delle persone oppure l’esistenza e il funzionamento dello Stato, poiché
+l’interessato partecipa, sostiene, incoraggia o istiga ad attività nei settori di cui
+all’articolo 6 capoverso 1 lettera a numeri 1–5 della legge federale del 25 settembre
+20153 sulle attività informative o ad attività di criminalità organizzata.
 Art. 4
 
 Inosservanza della sicurezza e dell’ordine pubblici
@@ -141,6 +128,9 @@ richiedente non è inoltre considerato integrato con successo se nel sistema
 d’informazione sul casellario giudiziale VOSTRA sussiste nei suoi riguardi un’iscrizione visibile per la SEM dal contenuto seguente:
 
 2
+3
+
+2
 
 a.
 
@@ -157,17 +147,20 @@ c.
 un’interdizione di esercitare un’attività, un divieto di avere contatti e di
 accedere ad aree determinate o un’espulsione;
 
-d.
-
-una pena pecuniaria con la condizionale o con la condizionale parziale di
-oltre 90 aliquote giornaliere, una pena detentiva con la condizionale di oltre
-tre mesi, una privazione della libertà con la condizionale o con la condi-
+Nuovo testo giusta il n. II dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019
+(RU 2018 3173).
+RS 121
 
 O sulla cittadinanza
 
 141.01
 
-zionale parziale di oltre tre mesi o un lavoro di pubblica utilità con la condizionale o con la condizionale parziale di oltre 360 ore quale pena principale;
+d.
+
+una pena pecuniaria con la condizionale o con la condizionale parziale di
+oltre 90 aliquote giornaliere, una pena detentiva con la condizionale di oltre
+tre mesi, una privazione della libertà con la condizionale o con la condizionale parziale di oltre tre mesi o un lavoro di pubblica utilità con la condizionale o con la condizionale parziale di oltre 360 ore quale pena principale;
+
 e.
 
 una pena pecuniaria con la condizionale o con la condizionale parziale di
@@ -225,18 +218,19 @@ Dimostrazione delle competenze linguistiche
 orali di una lingua nazionale, almeno il livello di riferimento B1 e, per quanto
 riguarda le competenze scritte, almeno il livello di riferimento A2 del quadro di
 riferimento per le lingue generalmente riconosciuto in Europa.
-2 Le competenze linguistiche di cui al capoverso 1 sono considerate dimostrate se il
-
-richiedente:
-a.
-
-parla e scrive una lingua nazionale in quanto lingua madre;
 
 3
 
 141.01
 
 Cittadinanza svizzera
+
+2 Le competenze linguistiche di cui al capoverso 1 sono considerate dimostrate se il
+
+richiedente:
+a.
+
+parla e scrive una lingua nazionale in quanto lingua madre;
 
 b.
 
@@ -248,10 +242,8 @@ c.
 ha ultimato una formazione di livello secondario II o terziario in una lingua
 nazionale; oppure
 
-d.
-
-produce un certificato attestante le competenze linguistiche richieste conformemente al capoverso 1, basato su un test linguistico conforme agli standard qualitativi generalmente riconosciuti per le procedure di test linguistici.
-
+d.4 produce un certificato attestante le competenze linguistiche richieste conformemente al capoverso 1, basato su una procedura di certificazione linguistica conforme agli standard qualitativi generalmente riconosciuti per i test
+linguistici.
 3 La
 
 SEM supporta i Cantoni nel verificare la dimostrazione delle competenze
@@ -282,6 +274,11 @@ Incoraggiamento all’integrazione dei membri della famiglia
 
 Il richiedente incoraggia l’integrazione dei membri della sua famiglia ai sensi
 dell’articolo 12 lettera e LCit se li sostiene:
+
+4
+
+4
+
 a.
 
 nell’acquisizione di competenze linguistiche in una lingua nazionale;
@@ -299,7 +296,14 @@ d.
 
 in altre attività propizie all’integrazione in Svizzera.
 
+Nuovo testo giusta il n. II dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019
+(RU 2018 3173).
+
+O sulla cittadinanza
+
 Art. 9
+
+141.01
 
 Considerazione delle circostanze personali
 (art. 12 cpv. 2 LCit)
@@ -307,13 +311,6 @@ Considerazione delle circostanze personali
 Nel valutare i criteri di cui agli articoli 6, 7 e 11 capoverso 1 lettera b, l’autorità
 competente considera debitamente le circostanze personali del richiedente. È possibile derogare a questi criteri se il richiedente non li adempie o li adempie solo con
 grandi difficoltà a causa di:
-
-4
-
-O sulla cittadinanza
-
-141.01
-
 a.
 
 una disabilità fisica, mentale o psichica;
@@ -375,6 +372,11 @@ sociale della Svizzera; e
 d.
 
 intrattiene contatti con cittadini svizzeri.
+5
+
+141.01
+
+Cittadinanza svizzera
 
 2 Le condizioni di cui al capoverso 1 lettere a e d devono essere confermate da
 
@@ -382,12 +384,6 @@ persone di riferimento domiciliate in Svizzera.
 3 Nel valutare le condizioni di cui al capoverso 1 lettera a, l’autorità competente
 
 considera le circostanze personali del richiedente.
-
-5
-
-141.01
-
-Cittadinanza svizzera
 
 Capitolo 3:
 Procedura di naturalizzazione ordinaria, di naturalizzazione agevolata
@@ -434,16 +430,15 @@ in Svizzera
 1 Il richiedente residente in Svizzera presenta la domanda di naturalizzazione agevo-
 
 lata o di reintegrazione alla SEM.
-2 La SEM verifica che la domanda sia completa e incarica l’autorità cantonale com-
-
-petente di effettuare le indagini necessarie per stabilire se sono adempiute le condizioni di naturalizzazione.
-
 6
 
 O sulla cittadinanza
 
 141.01
 
+2 La SEM verifica che la domanda sia completa e incarica l’autorità cantonale com-
+
+petente di effettuare le indagini necessarie per stabilire se sono adempiute le condizioni di naturalizzazione.
 3 Dopo aver ottenuto il rapporto d’indagine la SEM può, all’occorrenza, incaricare
 
 l’autorità cantonale competente di svolgere ulteriori indagini oppure svolgere proprie indagini complementari.
@@ -470,7 +465,7 @@ d’indagine alla SEM.
 sentanza svizzera di svolgere ulteriori indagini.
 5 La SEM definisce gli atti da allegare al modulo di domanda.
 
-Art. 15a2
+Art. 15a5
 
 Diritto di dimora degli stranieri della prima generazione
 (art. 24a LCit)
@@ -490,7 +485,7 @@ c.
 carta di legittimazione rilasciata dal Dipartimento federale degli affari esteri
 (DFAE) o permesso di dimora con attività lucrativa.
 
-Art. 15b3
+Art. 15b6
 
 Documenti per rendere verosimile il diritto di dimora
 (art. 24a LCit)
@@ -498,13 +493,21 @@ Documenti per rendere verosimile il diritto di dimora
 1 I seguenti documenti sono atti a rendere verosimile il diritto di dimora di uno
 
 straniero della prima generazione:
-
-2
-3
-
 a.
 
+5
+6
+
 estratto del registro degli abitanti dei Comuni e dei Cantoni;
+
+Introdotto dal n. I dell’O del 17 gen. 2018, in vigore dal 15 feb. 2018 (RU 2018 533).
+Introdotto dal n. I dell’O del 17 gen. 2018, in vigore dal 15 feb. 2018 (RU 2018 533).
+
+7
+
+141.01
+
+Cittadinanza svizzera
 
 b.
 
@@ -514,15 +517,8 @@ SEM o dei sistemi precedenti: registro centrale degli stranieri (RCS) e sistema 
 c.
 
 estratto dei sistemi d’informazione sulla migrazione dei Comuni e dei Cantoni; oppure
-Introdotto dal n. I dell’O del 17 gen. 2018, in vigore dal 15 feb. 2018 (RU 2018 533).
-Introdotto dal n. I dell’O del 17 gen. 2018, in vigore dal 15 feb. 2018 (RU 2018 533).
 
-7
-
-141.01
 d.
-
-Cittadinanza svizzera
 
 estratto del sistema d’informazione Ordipro del DFAE.
 
@@ -565,6 +561,9 @@ Indagini in vista della naturalizzazione ordinaria
 
 generalità (cognome, nome, data di nascita, stato civile, cittadinanza) del richiedente
 nonché dati aggiornati riguardanti le condizioni di naturalizzazione, segnatamente:
+
+8
+
 a.
 
 il tipo di permesso conformemente al diritto in materia di stranieri (art. 9
@@ -586,6 +585,10 @@ e.
 
 le competenze linguistiche (art. 6);
 
+O sulla cittadinanza
+
+141.01
+
 f.
 
 la partecipazione alla vita economica o l’acquisizione di una formazione
@@ -599,12 +602,6 @@ l’incoraggiamento e il sostegno all’integrazione dei membri della famiglia
 2 Il rapporto d’indagine contiene altresì informazioni sulla familiarità con le condi-
 
 zioni di vita svizzere (art. 2).
-8
-
-O sulla cittadinanza
-
-141.01
-
 3 Qualora il richiedente non possa soddisfare o soddisfi a malapena i criteri di cui
 
 agli articoli 6 e 7 in quanto malato, disabile o per altre gravi circostanze personali
@@ -660,16 +657,17 @@ la Svizzera (art. 11) e all’adempimento delle altre condizioni specifiche per 
 3 Qualora il richiedente non soddisfi o soddisfi a malapena i criteri d’integrazione di
 cui agli articoli 7 e 11 capoverso 1 lettera b in quanto malato, disabile o per altre
 gravi circostanze personali (art. 9), occorre farne menzione nel rapporto d’indagine.
-4 Se i figli minorenni sono inclusi nella domanda di naturalizzazione, il rapporto
-
-d’indagine riferisce in merito a ciascun richiedente.
 
 9
 
 141.01
-Art. 20
 
 Cittadinanza svizzera
+
+4 Se i figli minorenni sono inclusi nella domanda di naturalizzazione, il rapporto
+
+d’indagine riferisce in merito a ciascun richiedente.
+Art. 20
 
 Indagini in vista dell’annullamento
 (art. 34 cpv. 3 LCit)
@@ -713,7 +711,14 @@ Termine per lo svolgimento delle indagini
 
 Se è incaricata di effettuare indagini per valutare se sono adempiute le condizioni di
 naturalizzazione, l’autorità cantonale di naturalizzazione o la rappresentanza svizzera all’estero invia di norma il proprio rapporto d’indagine entro 12 mesi alla SEM.
+
+10
+
+O sulla cittadinanza
+
 Art. 23
+
+141.01
 
 Termini per il trattamento presso la SEM
 
@@ -721,13 +726,6 @@ Termini per il trattamento presso la SEM
 
 naturalizzazione entro otto mesi dalla ricezione dei documenti completi inerenti alla
 domanda.
-
-10
-
-O sulla cittadinanza
-
-141.01
-
 2 Di norma decide in merito alla naturalizzazione agevolata o alla reintegrazione
 entro 12 mesi dalla ricezione del rapporto d’indagine dell’autorità cantonale competente o della rappresentanza svizzera all’estero.
 
@@ -736,7 +734,7 @@ Art. 24
 
 Applicabilità dell’ordinanza generale sugli emolumenti
 
-Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 20044 sugli emolumenti.
+Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 20047 sugli emolumenti.
 Art. 25
 
 Emolumenti riscossi
@@ -794,6 +792,17 @@ c.
 2 Per i figli minorenni inclusi nella domanda di naturalizzazione di un genitore, la
 
 SEM non riscuote alcun emolumento.
+
+7
+
+RS 172.041.1
+
+11
+
+141.01
+
+Cittadinanza svizzera
+
 3 Oltre agli emolumenti menzionati nel capoverso 1 lettere b e c, la SEM riscuote gli
 
 emolumenti seguenti a favore delle competenti autorità cantonali per le loro attività
@@ -812,22 +821,12 @@ il controllo dei dati di stato civile delle persone residenti all’estero
 al massimo 400
 100
 
-4
-
-RS 172.041.1
-
-11
-
-141.01
-
-Cittadinanza svizzera
-
 Art. 26
 
 Emolumenti delle rappresentanze svizzere all’estero
 
 Per le loro prestazioni nel contesto delle naturalizzazioni le rappresentanze all’estero
-riscuotono emolumenti secondo l’ordinanza del 7 ottobre 20155 sugli emolumenti
+riscuotono emolumenti secondo l’ordinanza del 7 ottobre 20158 sugli emolumenti
 del DFAE.
 Art. 27
 
@@ -858,7 +857,7 @@ la SEM non entra nel merito della domanda di naturalizzazione.
 4 All’estero gli emolumenti devono essere versati nella valuta locale. Nei Paesi
 
 senza valuta convertibile gli emolumenti possono essere riscossi in un’altra valuta
-previa intesa con il DFAE.6
+previa intesa con il DFAE.9
 5 Il tasso di cambio delle valute di cui al capoverso 4 è fissato dalle rappresentanze
 diplomatiche e consolari svizzere secondo le istruzioni del DFAE.
 
@@ -870,6 +869,20 @@ Aumento e riduzione degli emolumenti
 
 al doppio o ridotti sino alla metà, se il trattamento della domanda richiede un
 dispendio notevolmente superiore o inferiore alla media.
+
+8
+9
+
+12
+
+RS 191.11
+Nuovo testo giusta il n. I dell’O del 17 gen. 2018, in vigore dal 15 feb. 2018
+(RU 2018 533).
+
+O sulla cittadinanza
+
+141.01
+
 2 Se gli emolumenti sono stati riscossi in anticipo (art. 27 cpv. 2) e successivamente
 
 interviene un aumento o una riduzione degli emolumenti, la SEM fattura o rimborsa
@@ -882,19 +895,6 @@ Incasso in caso di svincolo dalla cittadinanza svizzera
 Se l’autorità cantonale riscuote un emolumento per il trattamento di una domanda di
 svincolo, l’incasso è di sua competenza.
 
-5
-6
-
-12
-
-RS 191.11
-Nuovo testo giusta il n. I dell’O del 17 gen. 2018, in vigore dal 15 feb. 2018
-(RU 2018 533).
-
-O sulla cittadinanza
-
-141.01
-
 Sezione 6: Revoca
 Art. 30
 
@@ -906,7 +906,7 @@ Revoca della cittadinanza
 a.
 
 commette un crimine o un delitto secondo gli articoli 266, 266bis, 272–274,
-275, 275bis e 275ter del Codice penale (CP)7;
+275, 275bis e 275ter del Codice penale (CP)10;
 
 b.
 
@@ -942,7 +942,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2018.
 
-7
+10
 
 RS 311.0
 
@@ -960,19 +960,19 @@ I
 Sono abrogate:
 1.
 
-l’ordinanza del 23 novembre 20058 sulle tasse LCit;
+l’ordinanza del 23 novembre 200511 sulle tasse LCit;
 
 2.
 
-l’ordinanza del 20 dicembre 20009 relativa all’introduzione del passaporto 2003.
+l’ordinanza del 20 dicembre 200012 relativa all’introduzione del passaporto 2003.
 
 II
 Gli atti normativi qui appresso sono modificati come segue:
-…10
+…13
 
-8
-9
-10
+11
+12
+13
 
 14
 

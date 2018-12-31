@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/405"
 title: "Verordnung vom 17. Juni 2016 über das Schweizer Bürgerrecht (Bürgerrechtsverordnung, BüV)"
 short: "BüV"
 lang: "de"
-version: "2018-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/405/20180215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-405-20180215-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/405/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-405-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 141.01
 
 (Bürgerrechtsverordnung, BüV)
-vom 17. Juni 2016 (Stand am 15. Februar 2018)
+vom 17. Juni 2016 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bürgerrechtsgesetz vom 20. Juni 20141 (BüG),
@@ -86,29 +86,18 @@ b.
 sie oder er einen solchen Test bestehen kann mit den für die Einbürgerung
 erforderlichen mündlichen und schriftlichen Sprachkompetenzen.
 
-Art. 3
+Art. 32
 
-Gefährdung der inneren oder äusseren Sicherheit der Schweiz
+Bedrohung der inneren oder äusseren Sicherheit der Schweiz
 (Art. 11 Bst. c, 20 Abs. 2 und 26 Abs. 1 Bst. e BüG)
 
-Die Bewerberin oder der Bewerber gefährdet die innere oder äussere Sicherheit der
-Schweiz, wenn konkrete Anhaltspunkte bestehen für eine Beteiligung, Unterstützung, Förderung oder Anwerbung namentlich in folgenden Bereichen:
-a.
-
-Terrorismus;
-
-b.
-
-gewalttätiger Extremismus;
-
-c.
-
-organisierte Kriminalität; oder
-
-d.
-
-verbotener Nachrichtendienst.
-
+Eine konkrete Bedrohung der inneren oder äusseren Sicherheit der Schweiz ist
+gegeben, wenn ein bedeutendes Rechtsgut wie Leib und Leben oder die Freiheit von
+Personen oder der Bestand und das Funktionieren des Staates betroffen ist, indem
+die betroffene Person an Aktivitäten in den Bereichen nach Artikel 6 Absatz 1
+Buchstabe a Ziffern 1–5 des Nachrichtendienstgesetzes vom 25. September 20153
+oder an Aktivitäten der organisierten Kriminalität teilnimmt, solche Aktivitäten
+unterstützt, fördert oder dazu anwirbt.
 Art. 4
 
 Nichtbeachtung der öffentlichen Sicherheit und Ordnung
@@ -137,6 +126,9 @@ im Strafregister-Informationssystem VOSTRA ein sie betreffender Eintrag mit
 folgendem Inhalt für das SEM einsehbar ist:
 
 2
+3
+
+2
 
 a.
 
@@ -149,18 +141,20 @@ eine stationäre Massnahme bei Erwachsenen oder eine geschlossene Unterbringung 
 c.
 
 ein Tätigkeitsverbot, ein Kontakt- und Rayonverbot oder eine Landesverweisung;
-
-d.
-
-eine bedingte oder teilbedingte Geldstrafe von mehr als 90 Tagessätzen, eine
-bedingte Freiheitsstrafe von mehr als 3 Monaten, ein bedingter oder teilbe-
+Fassung gemäss Ziff. II der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3173).
+SR 121
 
 Bürgerrechtsverordnung
 
 141.01
 
-dingter Freiheitsentzug von mehr als 3 Monaten oder eine bedingte oder
+d.
+
+eine bedingte oder teilbedingte Geldstrafe von mehr als 90 Tagessätzen, eine
+bedingte Freiheitsstrafe von mehr als 3 Monaten, ein bedingter oder teilbedingter Freiheitsentzug von mehr als 3 Monaten oder eine bedingte oder
 teilbedingte gemeinnützige Arbeit von mehr als 360 Stunden als Hauptsanktion;
+
 e.
 
 eine bedingte oder teilbedingte Geldstrafe von höchstens 90 Tagessätzen,
@@ -218,23 +212,22 @@ a.
 
 eine Landessprache als Muttersprache spricht und schreibt;
 
-b.
-
-während mindestens fünf Jahren die obligatorische Schule in einer Landessprache besucht hat;
 3
 
 141.01
 
 Schweizer Bürgerrecht
 
+b.
+
+während mindestens fünf Jahren die obligatorische Schule in einer Landessprache besucht hat;
+
 c.
 
 eine Ausbildung auf Sekundarstufe II oder Tertiärstufe in einer Landessprache abgeschlossen hat; oder
 
-d.
-
-über einen Sprachnachweis verfügt, der die Sprachkompetenzen nach Absatz 1 bescheinigt und der sich auf einen Sprachtest abstützt, der den allgemein anerkannten Qualitätsstandards für Sprachtestverfahren entspricht.
-
+d.4 über einen Sprachnachweis verfügt, der die Sprachkompetenzen nach Absatz 1 bescheinigt und der sich auf ein Sprachnachweisverfahren abstützt,
+das den allgemein anerkannten Qualitätsstandards für Sprachtests entspricht.
 3 Das
 
 SEM unterstützt die Kantone bei der Prüfung der Sprachnachweise nach
@@ -285,17 +278,22 @@ Berücksichtigung der persönlichen Verhältnisse
 (Art. 12 Abs. 2 BüG)
 
 Die zuständige Behörde berücksichtigt die persönlichen Verhältnisse der Bewerberin oder des Bewerbers angemessen bei der Beurteilung der Kriterien nach den
-Artikeln 6, 7 und 11 Absatz 1 Buchstabe b. Eine Abweichung von den Kriterien ist
-möglich, wenn die Bewerberin oder der Bewerber diese nicht oder nur unter erschwerten Bedingungen erfüllen können aufgrund:
-a.
+4
 
 4
 
-einer körperlichen, geistigen oder psychischen Behinderung;
+Fassung gemäss Ziff. II der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3173).
 
 Bürgerrechtsverordnung
 
 141.01
+
+Artikeln 6, 7 und 11 Absatz 1 Buchstabe b. Eine Abweichung von den Kriterien ist
+möglich, wenn die Bewerberin oder der Bewerber diese nicht oder nur unter erschwerten Bedingungen erfüllen können aufgrund:
+a.
+
+einer körperlichen, geistigen oder psychischen Behinderung;
 
 b.
 
@@ -358,15 +356,15 @@ Kontakte zu Schweizerinnen oder Schweizern pflegt.
 2 Die Voraussetzungen nach Absatz 1 Buchstaben a und d müssen von Referenz-
 
 personen mit Wohnsitz in der Schweiz bestätigt werden.
-3 Die zuständige Behörde berücksichtigt bei der Beurteilung von Absatz 1 Buch-
-
-stabe a die persönlichen Verhältnisse der Bewerberin oder des Bewerbers.
-
 5
 
 141.01
 
 Schweizer Bürgerrecht
+
+3 Die zuständige Behörde berücksichtigt bei der Beurteilung von Absatz 1 Buch-
+
+stabe a die persönlichen Verhältnisse der Bewerberin oder des Bewerbers.
 
 3. Kapitel:
 Verfahren bei einer ordentlichen Einbürgerung, erleichterten
@@ -413,9 +411,6 @@ Einreichung und Prüfung der Gesuche bei Aufenthalt in der Schweiz
 
 rung oder um Wiedereinbürgerung beim SEM ein, wenn sie oder er in der Schweiz
 lebt.
-2 Das SEM prüft das Gesuch auf seine Vollständigkeit hin und beauftragt die zu-
-
-ständige kantonale Behörde mit den Erhebungen, die zur Beurteilung der Einbürgerungsvoraussetzungen notwendig sind.
 
 6
 
@@ -423,6 +418,9 @@ Bürgerrechtsverordnung
 
 141.01
 
+2 Das SEM prüft das Gesuch auf seine Vollständigkeit hin und beauftragt die zu-
+
+ständige kantonale Behörde mit den Erhebungen, die zur Beurteilung der Einbürgerungsvoraussetzungen notwendig sind.
 3 Nach Eingang des Erhebungsberichts kann das SEM bei Bedarf die zuständige
 
 kantonale Behörde mit weiteren Erhebungen beauftragen oder eigene ergänzende
@@ -453,13 +451,16 @@ mit weiteren Erhebungen beauftragen.
 5 Das SEM bestimmt, welche Unterlagen mit dem Gesuchsformular einzureichen
 
 sind.
-Art. 15a2
+Art. 15a5
 
 Aufenthaltsrechte für Personen der ersten Ausländergeneration
 (Art. 24a BüG)
 
 Als Aufenthaltsrechte im Sinne von Artikel 24a Absatz 1 Buchstabe a BüG gelten
 insbesondere Aufenthaltstitel in Form:
+
+5
+
 a.
 
 einer Aufenthalts- oder Niederlassungsbewilligung;
@@ -474,21 +475,6 @@ einer vom Eidgenössischen Departement für auswärtige Angelegenheiten
 (EDA) ausgestellten Legitimationskarte oder einer Aufenthaltsbewilligung
 mit Erwerbstätigkeit.
 
-Art. 15b3
-
-Unterlagen für die Glaubhaftmachung
-(Art. 24a BüG)
-
-1 Folgende Unterlagen sind zur Glaubhaftmachung des Aufenthaltsrechts der ersten
-
-Ausländergeneration geeignet:
-a.
-2
-3
-
-Auszug aus dem Einwohnerregister der Gemeinden und Kantone;
-Eingefügt durch Ziff. I der V vom 17. Jan. 2018, in Kraft seit 15. Febr. 2018
-(AS 2018 533).
 Eingefügt durch Ziff. I der V vom 17. Jan. 2018, in Kraft seit 15. Febr. 2018
 (AS 2018 533).
 
@@ -497,6 +483,18 @@ Eingefügt durch Ziff. I der V vom 17. Jan. 2018, in Kraft seit 15. Febr. 2018
 141.01
 
 Schweizer Bürgerrecht
+
+Art. 15b6
+
+Unterlagen für die Glaubhaftmachung
+(Art. 24a BüG)
+
+1 Folgende Unterlagen sind zur Glaubhaftmachung des Aufenthaltsrechts der ersten
+
+Ausländergeneration geeignet:
+a.
+
+Auszug aus dem Einwohnerregister der Gemeinden und Kantone;
 
 b.
 
@@ -550,10 +548,19 @@ Erhebungen für eine ordentliche Einbürgerung
 1 Die im Kanton zuständige Behörde erstellt den Erhebungsbericht. Dieser enthält
 
 die Personalien (Name, Vorname, Geburtsdatum, Zivilstand, Staatsangehörigkeit)
-der Bewerberin oder des Bewerbers sowie aktuelle Angaben über die Einbürgerungsvoraussetzungen, namentlich die:
+
+6
 
 8
 
+Eingefügt durch Ziff. I der V vom 17. Jan. 2018, in Kraft seit 15. Febr. 2018
+(AS 2018 533).
+
+Bürgerrechtsverordnung
+
+141.01
+
+der Bewerberin oder des Bewerbers sowie aktuelle Angaben über die Einbürgerungsvoraussetzungen, namentlich die:
 a.
 
 Art der ausländerrechtlichen Bewilligung (Art. 9 Abs. 1 Bst. a BüG);
@@ -578,11 +585,7 @@ f.
 
 Teilnahme am Wirtschaftsleben oder am Erwerb von Bildung (Art. 7);
 
-Bürgerrechtsverordnung
-
 g.
-
-141.01
 
 Förderung und Unterstützung der Integration der Familienmitglieder
 (Art. 8).
@@ -636,6 +639,11 @@ d.
 
 Förderung und Unterstützung der Integration der Familienmitglieder
 (Art. 8).
+9
+
+141.01
+
+Schweizer Bürgerrecht
 
 2 Der
 
@@ -648,13 +656,6 @@ notwendig sind.
 
 Absatz 1 Buchstabe b wegen Krankheit, Behinderung oder anderen gewichtigen
 persönlichen Umständen nicht oder kaum erfüllen (Art. 9), so wird im Erhebungsbericht darauf hingewiesen.
-
-9
-
-141.01
-
-Schweizer Bürgerrecht
-
 4 Werden minderjährige Kinder in das Einbürgerungsgesuch einbezogen, so gibt der
 
 Erhebungsbericht Auskunft über jede Bewerberin und jeden Bewerber.
@@ -682,6 +683,9 @@ Vertretung auf den vom SEM erstellten Fragekatalog.
 Art. 21
 Die Parteien sind verpflichtet, an der Feststellung des für die Anwendung des BüG
 massgebenden Sachverhaltes mitzuwirken. Sie müssen insbesondere:
+
+10
+
 a.
 
 zutreffende und vollständige Angaben über die für die Einbürgerung wesentlichen Tatsachen machen;
@@ -696,6 +700,10 @@ c.
 bei einem Nichtigkeitsverfahren zutreffende und vollständige Angaben über
 die für die Einbürgerung wesentlichen Tatsachen machen.
 
+Bürgerrechtsverordnung
+
+141.01
+
 4. Abschnitt: Verfahrensfristen
 Art. 22
 
@@ -706,14 +714,7 @@ Werden die kantonale Einbürgerungsbehörde oder die Schweizer Vertretung im
 Ausland mit Erhebungen für die Beurteilung der Einbürgerungsvoraussetzungen
 beauftragt, so übermitteln sie ihren Erhebungsbericht in der Regel innerhalb von
 zwölf Monaten dem SEM.
-
-10
-
-Bürgerrechtsverordnung
-
 Art. 23
-
-141.01
 
 Behandlungsfristen für das SEM
 
@@ -732,7 +733,7 @@ Art. 24
 
 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 20044.
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 20047.
 Art. 25
 
 Gebührensätze
@@ -741,11 +742,6 @@ Gebührensätze
 1 Das SEM erhebt die folgenden Gebühren:
 
 a.
-
-b.
-c.
-
-Franken
 
 für die Erteilung der Einbürgerungsbewilligung des Bundes an:
 1. Personen, die im Zeitpunkt der Gesuchstellung volljährig sind
@@ -756,10 +752,14 @@ für die Erteilung der Einbürgerungsbewilligung des Bundes an:
 150
 50
 
+b.
+
 für Entscheide über die erleichterte Einbürgerung nach Artikel 21
 BüG
 
 500
+
+c.
 
 für Entscheide über die übrigen erleichterten Einbürgerungen sowie
 über Wiedereinbürgerungen von Personen, die:
@@ -769,11 +769,22 @@ für Entscheide über die übrigen erleichterten Einbürgerungen sowie
 500
 250
 
-d.
-
 für die Abweisung der Einbürgerungsbewilligung des Bundes
 
 300
+
+d.
+7
+
+Franken
+
+SR 172.041.1
+
+11
+
+141.01
+
+Schweizer Bürgerrecht
 
 e.
 
@@ -793,17 +804,6 @@ werden, erhebt das SEM keine Gebühr.
 3 Zusätzlich zu den in Absatz 1 Buchstaben b und c erwähnten Gebühren erhebt das
 
 SEM zugunsten der zuständigen kantonalen Behörde für deren nachstehende Tätigkeiten die folgenden Gebühren:
-
-4
-
-SR 172.041.1
-
-11
-
-141.01
-
-Schweizer Bürgerrecht
-
 Franken
 
 a.
@@ -825,7 +825,7 @@ Art. 26
 Gebühren der Schweizer Vertretungen im Ausland
 
 Für ihre Dienstleistungen im Zusammenhang mit Einbürgerungen erheben die
-Auslandvertretungen Gebühren nach der Verordnung vom 7. Oktober 20155 über die
+Auslandvertretungen Gebühren nach der Verordnung vom 7. Oktober 20158 über die
 Gebühren des Eidgenössischen Departements für auswärtige Angelegenheiten.
 Art. 27
 
@@ -855,11 +855,25 @@ Frist. Wird die Vorauszahlung der Gebühren nicht innert Frist geleistet, so tri
 SEM auf das Einbürgerungsgesuch nicht ein.
 4 Im Ausland sind die Gebühren in der entsprechenden Landeswährung zu bezahlen.
 
-In Ländern mit nicht konvertierbarer Währung können die Gebühren nach Rücksprache mit dem EDA in einer anderen Währung erhoben werden.6
+In Ländern mit nicht konvertierbarer Währung können die Gebühren nach Rücksprache mit dem EDA in einer anderen Währung erhoben werden.9
 5 Die Umrechnungskurse nach Absatz 4 legen die diplomatischen und konsulari-
 
 schen Vertretungen der Schweiz nach Weisung des EDA fest.
+
+8
+9
+
+12
+
+SR 191.11
+Fassung gemäss Ziff. I der V vom 17. Jan. 2018, in Kraft seit 15. Febr. 2018
+(AS 2018 533).
+
+Bürgerrechtsverordnung
+
 Art. 28
+
+141.01
 
 Gebührenerhöhung und Gebührenreduktion
 
@@ -871,21 +885,7 @@ einen erheblich über oder unter dem Durchschnitt liegenden Arbeitsaufwand erfor
 
 Gebührenerhöhung respektive Gebührenreduktion, so stellt das SEM den Differenzbetrag in Rechnung respektive erstattet diesen der Bewerberin oder dem Bewerber
 zurück.
-
-5
-6
-
-12
-
-SR 191.11
-Fassung gemäss Ziff. I der V vom 17. Jan. 2018, in Kraft seit 15. Febr. 2018
-(AS 2018 533).
-
-Bürgerrechtsverordnung
-
 Art. 29
-
-141.01
 
 Inkasso bei Entlassung aus dem Schweizer Bürgerrecht
 (Art. 40 BüG)
@@ -905,7 +905,7 @@ wer:
 a.
 
 ein Verbrechen oder Vergehen gemäss Artikel 266, 266bis, 272–274, 275,
-275bis und 275ter des Strafgesetzbuches (StGB)7 begeht;
+275bis und 275ter des Strafgesetzbuches (StGB)10 begeht;
 
 b.
 
@@ -930,6 +930,16 @@ in dem die Taten begangen wurden, nicht willens oder nicht in der Lage ist, ein
 Strafverfahren zum Abschluss zu bringen oder einem ausländischen Rechtshilfeersuchen zu entsprechen, namentlich weil das unabhängige Justizsystem in seiner
 Gesamtheit oder zu einem erheblichen Teil nicht funktionsfähig ist.
 
+10
+
+SR 311.0
+
+13
+
+141.01
+
+Schweizer Bürgerrecht
+
 5. Kapitel: Schlussbestimmungen
 Art. 31
 
@@ -942,16 +952,11 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 
-7
+14
 
-SR 311.0
-
-13
+Bürgerrechtsverordnung
 
 141.01
-
-Schweizer Bürgerrecht
-
 Anhang
 (Art. 31)
 
@@ -960,22 +965,29 @@ I
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Verordnung vom 23. November 20058 über die Gebühren zum Bürgerrechtsgesetz;
+Verordnung vom 23. November 200511 über die Gebühren zum Bürgerrechtsgesetz;
 
 2.
 
-Verordnung vom 20. Dezember 20009 über die Einführung des Passes 2003.
+Verordnung vom 20. Dezember 200012 über die Einführung des Passes
+2003.
 
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…10
+…13
 
-8
-9
-10
-
-14
+11
+12
+13
 
 [AS 2005 5239]
 [AS 2001 187, 2003 553]
 Die Änderungen können unter AS 2016 2577 konsultiert werden.
+
+15
+
+141.01
+
+16
+
+Schweizer Bürgerrecht
