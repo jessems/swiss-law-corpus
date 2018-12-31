@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "131.1"
 title: "Gesetz über die Wahlen und Abstimmungen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/111647/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/111652/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20756"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Gesetz
 über die Wahlen und Abstimmungen
 (Wahl­ und Abstimmungsgesetz, WAG)
-Vom 28. September 2006 (Stand 1. Januar 2018)
+Vom 28. September 2006 (Stand 1. Januar 2019)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 29 der Kantonsverfassung1),
@@ -74,8 +74,9 @@ ist.
 Im Stimmregister wird eingetragen, wer die Voraussetzungen von § 3 er­
 füllt und nicht vom Stimmrecht ausgeschlossen ist (§ 27 Abs. 3 KV).
 3
-Eintragungen und Streichungen werden laufend von Amtes wegen vorge­
-nommen.
+Eintragungen und Streichungen werden laufend, spätestens jedoch beim
+Abschluss des Stimmregisters vor einer Abstimmung oder Wahl von Amtes
+wegen vorgenommen. *
 4
 Vor einer Abstimmung oder Wahl sind Eintragungen bis zum fünften Tag
 vor dem Abstimmungs­ oder Wahltag vorzunehmen, wenn feststeht, dass
@@ -161,6 +162,14 @@ stimmberechtigtes Haushaltmitglied verlange die persönliche Zustellung.
 5
 Die Einwohnergemeinden tragen die Kosten für den Versand des Stimm­
 materials.
+6
+Der Kanton und die Gemeinden können Private finanziell unterstützen und
+ihnen die Adressen zur Verfügung stellen, damit diese den Stimmberechtig­
+ten zwischen dem 18. und dem vollendeten 25. Lebensjahr separat zum
+Stimmmaterial private Wahl­ und Abstimmungshilfen zustellen können.
+Die Wahl­ und Abstimmungshilfen müssen die Grundsätze der Neutralität
+und der Sachlichkeit gewährleisten. Der Regierungsrat regelt die Einzelhei­
+ten. *
 § 9
 Bereitstellung
 1
@@ -184,20 +193,21 @@ Bevor Stimm­ und Wahlzettel in die Urne gelegt werden, sind sie von ei­
 nem Mitglied des Stimmbüros abzustempeln oder sonst in geeigneter Weise
 zu kennzeichnen.
 2
-Die oder der Stimmberechtigte darf nur seine eigenen Stimm­ und Wahl­
-zettel in die Urne legen.
+Die oder der Stimmberechtigte darf nur eigene Stimm­ und Wahlzettel in
+die Urne legen. *
 
 1.4.3. Briefliche Stimmabgabe
 § 12
 Grundsatz
 1
 Die briefliche Stimmabgabe ist ab Erhalt des Stimmmaterials zulässig.
-2
-Die Gemeinde trägt die Portokosten im Inland.
-
 4
 
 131.1
+2
+
+Die Gemeinde trägt die Portokosten im Inland.
+
 § 13
 Verfahren
 1
@@ -240,19 +250,17 @@ Stimmrechtsausweise und die Stimmzettelkuverts bis zur Urnenöffnung
 Rücksendekuverts, bei denen ein Ungültigkeitsgrund im Sinne von § 14
 vorliegt, werden ausgesondert und fallen für den Urnengang ausser
 Betracht.
-3
-Am Abstimmungssonntag öffnet das Stimmbüro die Stimmzettelkuverts
-unter Wahrung des Stimmgeheimnisses und stempelt die Wahl­ und Stimm­
-zettel auf der Rückseite ab.
 
 5
 
 131.1
-4
+3
 
-Der Regierungsrat kann die Gemeinden ermächtigen, an Stelle der Stem­
-pelung ein gleichwertiges Verfahren der amtlichen Kennzeichnung zu ver­
-wenden.
+Am Abstimmungssonntag öffnet das Stimmbüro die Stimmzettelkuverts
+unter Wahrung des Stimmgeheimnisses. Die Wahl­ und Stimmzettel werden
+abgestempelt oder sonst in geeigneter Weise amtlich gekennzeichnet. *
+4
+…*
 5
 Enthält das Stimmzettelkuvert zur gleichen Sache mehrere Wahl­ oder
 Stimmzettel unterschiedlichen Inhalts, sind sie alle ungültig; sie werden bei
@@ -294,7 +302,6 @@ Die Urnen dürfen erst am Abstimmungssonntag geöffnet werden.
 2
 Das Stimmbüro trifft die zur Wahrung des Stimmgeheimnisses und zur Si­
 cherung der Stimm­ und Wahlzettel erforderlichen Massnahmen.
-
 6
 
 131.1
@@ -303,8 +310,8 @@ Beurteilung der Stimm­ und Wahlzettel
 1
 Stimm­ und Wahlzettel sind ungültig, wenn sie
 a) nicht amtlich sind;
-b) nicht im Sinne von § 11 Abs. 1 oder von § 15 Abs. 3 und 4 gekenn­
-zeichnet sind;
+b) * nicht im Sinne von § 11 Abs. 1 oder von § 15 Abs. 3 gekennzeichnet
+sind;
 c) anders als handschriftlich ausgefüllt oder geändert wurden;
 d) den Willen der stimmberechtigten Person nicht eindeutig erkennen
 lassen;
@@ -474,6 +481,16 @@ Wintersession des Ständerates.
 10
 
 131.1
+§ 30a *
+Ablauf von Fristen an Feiertagen
+1
+Fallen die in den §§ 31 Abs. 1, 33 Abs. 3, 35 Abs. 1 und 3, 36 Abs. 1,
+52 Abs. 4, 56 Abs. 3 und 60 Abs. 2 Satz 2 genannten Wochentage auf einen
+Feiertag gemäss § 10 Abs. 1 des Gesetzes über die Organisation der Zivil­
+und Strafrechtspflege vom 26. August 2010 (Gerichtsorganisationsgesetz,
+GOG)1), so verschieben sich die jeweiligen Fristen und Termine auf den
+nächst folgenden Werktag, 12.00 Uhr.
+
 3.1.1.1. Wahlvorschläge
 § 31
 Einreichung; Wahlanmeldeschluss
@@ -485,9 +502,7 @@ des Verwaltungs­, Ober­, Kantons­ und Strafgerichtes der Staatskanz­
 lei;
 b) für die Mitglieder des Kantonsrates der Gemeindekanzlei.
 2
-Ist der zehntletzte Montag vor dem Wahltag ein gesetzlicher Feiertag, so
-sind die Wahlvorschläge bis zum darauf folgenden Dienstag, 12.00
-Uhr, einzureichen. *
+…*
 3
 Die Gemeindekanzlei gibt der Staatskanzlei von den eingereichten Wahl­
 vorschlägen für die Kantonsratswahlen umgehend Kenntnis.
@@ -508,6 +523,13 @@ den. *
 Jede vorgeschlagene Person muss unterschriftlich bestätigen, dass sie den
 Wahlvorschlag annimmt. Fehlt die Bestätigung, so wird ihr Name gestri­
 chen.
+1)
+
+BGS 161.1
+
+11
+
+131.1
 § 32a *
 Inhalt bei Majorzwahlen
 1
@@ -522,18 +544,12 @@ Gesetzes aufzuführen ist.
 Jede vorgeschlagene Person muss unterschriftlich bestätigen, dass sie den
 Wahlvorschlag annimmt. Fehlt die Bestätigung, fällt der Wahlvorschlag da­
 hin.
-11
-
-131.1
 § 33
 Unterzeichnung
 1
 Jeder Wahlvorschlag muss von zehn Stimmberechtigten des betreffenden
-Wahlkreises, die nicht selbst auf demselben Wahlvorschlag aufgeführt sind,
-unterzeichnet sein. Die Unterschrift kann nicht zurückgezogen werden. Hat
-eine Person mehr als einen Wahlvorschlag pro Wahlart unterzeichnet, wer­
-den ihre Unterschriften von allen Wahlvorschlägen für diese Wahlart gestri­
-chen. *
+Wahlkreises unterzeichnet sein. Die Unterschrift kann nicht zurückgezogen
+werden. *
 2
 Die erstunterzeichnende Person gilt als Vertreterin des betreffenden Wahl­
 vorschlages, sofern nicht ausdrücklich etwas anderes festgelegt wurde. Wer
@@ -541,11 +557,12 @@ den Wahlvorschlag vertritt, ist berechtigt und verpflichtet, die zur Beseiti­
 gung von Mängeln erforderlichen Erklärungen rechtsverbindlich abzuge­
 ben.
 3
-Hat jemand mehr als einen Wahlvorschlag pro Wahlart unterzeichnet, sind
-alle seine Unterschriften ungültig. Das ist den Vertreterinnen oder Vertre­
-tern des Wahlvorschlags mitzuteilen, damit allenfalls Ersatzunterschriften
-beigebracht werden können. Diese sind bis am Mittwoch nach dem Wahlan­
-meldeschluss, 17.00 Uhr, einzureichen. *
+Hat eine Person mehr als einen Wahlvorschlag pro Wahlart unterzeichnet,
+werden ihre Unterschriften von allen Wahlvorschlägen für diese Wahlart
+gestrichen. Das ist den Vertreterinnen oder Vertretern des Wahlvorschlags
+mitzuteilen, damit allenfalls Ersatzunterschriften beigebracht werden kön­
+nen. Diese sind bis am Mittwoch nach dem Wahlanmeldeschluss, 17.00
+Uhr, einzureichen. *
 § 34
 Mehrfach Vorgeschlagene
 1
@@ -559,6 +576,10 @@ Sie teilt die Streichungen den betroffenen Gemeinden so rasch wie möglich
 mit.
 3
 …*
+
+12
+
+131.1
 § 35
 Behebung von Mängeln; Bereinigung
 1
@@ -573,9 +594,6 @@ oder dem Vertreter des betreffenden Wahlvorschlages mitzuteilen.
 Wird ein Mangel nicht bis zum folgenden Montag, 17.00 Uhr, behoben,
 wird der Wahlvorschlag als ungültig erklärt. Betrifft der Mangel nur einzel­
 ne Vorgeschlagene, so wird nur deren Name gestrichen.
-12
-
-131.1
 § 36
 Ergänzung von Wahlvorschlägen
 1
@@ -612,6 +630,9 @@ scher Reihenfolge der Nachnamen der kandidierenden Amtsinhaberinnen
 und Amtsinhaber und danach der neu Kandidierenden samt einer allfälligen
 Partei oder Gruppierung, die den Wahlvorschlag eingereicht hat, im Amts­
 blatt veröffentlicht.
+13
+
+131.1
 § 38 *
 
 …
@@ -623,12 +644,7 @@ Bei Proporzwahlen werden für sämtliche Listen Wahlzettel, auf denen die
 Listenbezeichnung und Kandidatenangaben (Nach­ und Vornamen, Jahr­
 gang, Berufsbezeichnung, Wohnadresse, gegebenenfalls der Zusatz "bis­
 her") vorgedruckt sind, sowie Wahlzettel ohne Vordruck erstellt. *
-
-13
-
-131.1
 1a
-
 Bei Majorzwahlen wird pro Wahl ein einziger leerer Wahlzettel erstellt,
 der so viele leere Linien enthält, wie Personen in die betreffende Behörde
 zu wählen sind. Diesem Wahlzettel wird ein Beiblatt zur Information beige­
@@ -665,19 +681,21 @@ Bei einer Unvereinbarkeit gemäss § 21 Abs. 2 der Kantonsverfassung teilt
 die betroffene Person der Staatskanzlei innert sieben Tagen mit, auf welches
 Amt sie verzichtet. Unterlässt sie diese Mitteilung, stellt der Kantonsrat ihre
 Nichtwählbarkeit fest.
-3
-Wird entgegen § 45 Abs. 2 der Kantonsverfassung ein Mitglied des Regie­
-rungsrats in einen der eidgenössischen Räte oder ein Mitglied der eidgenös­
-sischen Räte in den Regierungsrat gewählt, erklärt es dem Regierungsrat in­
-nert vierzehn Tagen schriftlich, auf welches Amt es verzichtet. Sofern kein
-Nachrücken gemäss § 51 dieses Gesetzes erfolgt, ordnet der Regierungsrat
-sofort eine Ergänzungswahl an. Das Mitglied darf das Amt, auf das es ver­
-zichtet, bis zur Übernahme des Amts durch eine Nachfolgerin oder einen
-Nachfolger ausüben. *
 
 14
 
 131.1
+3
+
+Wird entgegen § 45 Abs. 2 der Kantonsverfassung ein Mitglied des Regie­
+rungsrats in einen der eidgenössischen Räte oder ein Mitglied der eidgenös­
+sischen Räte in den Regierungsrat gewählt, erklärt es dem Regierungsrat in­
+nert vierzehn Tagen schriftlich, auf welches Amt es verzichtet. Verzichtet es
+auf das Amt der Ständerätin bzw. des Ständerats oder der Regierungsrätin
+bzw. des Regierungsrats, ordnet der Regierungsrat sofort eine Ergänzungs­
+wahl an. Das Mitglied darf das Amt, auf das es verzichtet, bis zur Übernah­
+me des Amts durch eine Nachfolgerin oder einen Nachfolger ausüben. *
+
 3.1.2. Proporzwahlen
 § 42
 Ausfüllen des Wahlzettels
@@ -704,16 +722,20 @@ men für die Liste, deren Bezeichnung auf dem Wahlzettel angegeben ist.
 Fehlt eine Bezeichnung oder kann der Wahlzettel nicht eindeutig einer Liste
 zugeordnet werden, zählen die leeren Linien nicht (leere Stimmen).
 2
-Wurden im Sinne von § 44 Abs. 1 Namen gestrichen, so werden die auf
-sie entfallenden Stimmen als Zusatzstimmen gezählt, wenn der Wahlzettel
-eine Listenbezeichnung trägt. Fehlt eine solche, zählen diese Stimmen nicht
-(leere Stimmen).
+Wurden im Sinne von § 44 Abs. 1 Namen gestrichen und verbleiben weni­
+ger Namen, als Personen zu wählen sind, so werden die auf sie entfallenden
+Stimmen als Zusatzstimmen gezählt, wenn der Wahlzettel eine Listenbe­
+zeichnung trägt. Fehlt eine solche, zählen diese Stimmen nicht (leere Stim­
+men). *
 3
 Leere Wahlzettel können mit einer Listenbezeichnung versehen und ganz
 oder teilweise mit Namen von Vorgeschlagenen ausgefüllt werden.
 4
 Die auf dem Wahlzettel aufgeführten Kandidatinnen und Kandidaten er­
 halten je eine Kandidatenstimme.
+15
+
+131.1
 § 44
 Bereinigung der veränderten Wahlzettel
 1
@@ -725,14 +747,10 @@ b) * Namen, die nicht klar einer kandidierenden Person zugeordnet werden
 können;
 c) * mehr als zweimal geschriebene Namen der gleichen kandidierenden
 Person.
-15
-
-131.1
 2
-
-Enthält ein Wahlzettel mehr Namen, als Mitglieder der betreffenden Be­
-hörde zu wählen sind, werden die überzähligen Namen gestrichen, und zwar
-von unten nach oben und von rechts nach links.
+Enthält ein Wahlzettel mehr Namen, als Sitze zu vergeben sind, so werden
+die letzten vorgedruckten nicht handschriftlich kumulierten, danach die letz­
+ten handschriftlich ausgefüllten Namen gestrichen. *
 § 45
 Zusammenstellung der Ergebnisse
 1
@@ -764,7 +782,12 @@ Sind noch nicht alle Mandate verteilt, so werden die verbliebenen Mandate
 einzeln und nacheinander nach folgenden Regeln zugeteilt:
 a) Die Stimmenzahl jeder Liste wird durch die um eins vergrösserte An­
 zahl der ihr bereits zugeteilten Mandate geteilt;
-b) Das nächste Mandat wird derjenigen Liste zugeteilt, die den grössten
+16
+
+131.1
+b)
+
+Das nächste Mandat wird derjenigen Liste zugeteilt, die den grössten
 Quotienten aufweist;
 c) Haben mehrere Listen aufgrund des gleichen Quotienten den gleichen
 Anspruch, so erhält jene Liste das nächste Mandat, welche bei der
@@ -772,13 +795,7 @@ Teilung nach § 46 Abs. 2 den grössten Rest erzielte;
 d) Falls immer noch mehrere Listen den gleichen Anspruch haben, geht
 das Mandat an jene Liste, welche die grösste Parteistimmenzahl auf­
 weist;
-
-16
-
-131.1
-e)
-
-Haben immer noch mehrere Listen den gleichen Anspruch, so erhält
+e) Haben immer noch mehrere Listen den gleichen Anspruch, so erhält
 jene Liste das nächste Mandat, bei welcher die Kandidatin oder der
 Kandidat, die oder der für die Wahl in Betracht kommt, am meisten
 Stimmen erhalten hat;
@@ -809,25 +826,15 @@ statt (§ 52).
 Nachrücken
 1
 Lehnt jemand die Wahl ab oder wird während der Amtsperiode ein Sitz
-frei, so erklärt der Gemeinderat bei Kantonsratswahlen und der Regierungs­
-rat bei Regierungsratswahlen1) die erste Ersatzkandidatin oder den ersten
-Ersatzkandidaten für gewählt. Der Beschluss ist im Amtsblatt zu publizie­
-ren.
+frei, so erklärt der Gemeinderat bei Kantonsratswahlen die erste Ersatzkan­
+didatin oder den ersten Ersatzkandidaten für gewählt. Der Beschluss ist im
+Amtsblatt zu publizieren. *
 2
 Kann oder will eine Ersatzperson das Amt nicht antreten, so rückt die
 nachfolgende an ihre Stelle. *
 3
 Lehnt die Ersatzperson die Wahl ab, gilt der Verzicht für die ganze Legis­
 latur. *
-
-1)
-
-Der Passus «(...) und der Regierungsrat bei Regierungsratswahlen (...)» ist mit dem Inkraft­
-treten der Änderung von § 78 Abs. 2 und 3 der Kantonsverfassung (BGS 111.1, GS
-2013/023) (Majorzwahl für den Regierungsrat) obsolet geworden ist. Es ist im Regierungs­
-rat kein Nachrücken mehr möglich. Die Kantonsverfassung als übergeordneter Erlass geht
-dem Gesetz vor. Der genannte Teil des Gesetzes darf daher nicht mehr angewendet werden.
-
 17
 
 131.1
@@ -843,8 +850,9 @@ Kandidatinnen und Kandidaten, die im Hauptwahlgang zugunsten einer
 Mitkandidatin oder eines Mitkandidaten zurückgetreten sind, dürfen für die
 betreffende Amtsdauer nicht mehr vorgeschlagen werden.
 3
-Ergänzungswahlen sind in der Regel innert drei Monaten seit Freiwerden
-des Sitzes durchzuführen.
+Ergänzungswahlen sind, wenn nicht besondere Verhältnisse eine Verschie­
+bung nahe legen, innert vier Monaten seit Freiwerden des Sitzes durchzu­
+führen. *
 4
 Die Wahlvorschläge für Ergänzungswahlen sind bis zum achtletzten Mon­
 tag vor dem Wahltag, 17.00 Uhr, einzureichen. *
@@ -857,9 +865,11 @@ fenden Amtsperiode nicht mehr als sechs Monate beträgt.
 § 52a *
 Verfahren
 1
-Soweit die nachfolgenden Bestimmungen nichts anderes regeln, richtet
-sich die Wahl des Kantonsrats nach den §§ 1–23 sowie den §§ 29–52 dieses
-Gesetzes. Ausgenommen sind die §§ 46–49.
+Soweit die nachfolgenden Bestimmungen (§§ 52b–52f) nichts anderes re­
+geln, richtet sich die Wahl des Kantonsrats nach den §§ 1–23 sowie den
+§§ 29–52 dieses Gesetzes. Ausgenommen sind die §§ 46–49. Die stille
+Wahl (§ 40) von einzelnen Kandidierenden oder in einzelnen Wahlkreisen
+ist bei den Kantonsratswahlen nur bei Ergänzungswahlen möglich. *
 2
 Die Wahl des Kantonsrats wird nach dem doppelt­proportionalen Sitzzu­
 teilungsverfahren durchgeführt.
@@ -874,16 +884,18 @@ Listen mit gleicher Bezeichnung bilden im Kanton eine Listengruppe.
 2
 Wurde eine Liste nur in einem Wahlkreis eingereicht, gilt diese Liste
 ebenfalls als Listengruppe.
+
+18
+
+131.1
 3
+
 Eine Listengruppe nimmt an der Sitzverteilung nur teil, wenn ihre Liste
 wenigstens in einem Wahlkreis mindestens 5 % aller Parteistimmen des
 betreffenden Wahlkreises oder im gesamten Kanton mindestens 3 % aller
 Parteistimmen erhält.
 4
 Listenverbindungen sind ausgeschlossen.
-18
-
-131.1
 § 52d *
 Oberzuteilung auf die Listengruppen
 1
@@ -925,7 +937,11 @@ Die einer Liste zugewiesenen Sitze werden nach Massgabe der Kandida­
 tinnen­ bzw. Kandidatenstimmen auf die kandidierenden Personen verteilt.
 Bei gleicher Stimmenzahl erhält die auf der Liste zuerst genannte Person
 den Sitz.
+19
+
+131.1
 1a
+
 In jedem Wahlkreis bekommt die stimmenstärkste Liste mindestens einen
 Sitz.
 2
@@ -934,9 +950,7 @@ zielten Kandidatinnen­ bzw. Kandidatenstimmen.
 3
 Werden einer Liste mehr Sitze zugeteilt, als sie Kandidatinnen­ bzw. Kan­
 didaten enthält, gelten die Bestimmungen über die Ergänzungswahl (§ 52).
-19
 
-131.1
 3.1.3. Majorzwahlen
 § 53
 Bereinigung der Wahlzettel bei der Auswertung *
@@ -972,6 +986,10 @@ reicht hat. Bei Stimmengleichheit entscheidet das Los.
 Das absolute Mehr wird wie folgt berechnet: Die Gesamtzahl der gültigen
 Kandidatenstimmen wird durch die doppelte Zahl der zu wählenden Behör­
 demitglieder geteilt; die nächsthöhere ganze Zahl ist das absolute Mehr.
+
+20
+
+131.1
 § 56
 Zweiter Wahlgang
 1
@@ -985,16 +1003,14 @@ Zweite Wahlgänge finden am achten Sonntag nach der Hauptwahl statt. *
 Wahlvorschläge sind bis zum siebtletzten Montag vor dem Wahltag, 17.00
 Uhr, einzureichen. Es können auch neue Kandidatinnen oder Kandidaten
 vorgeschlagen werden. *
-20
-
-131.1
 3a
-
 Für die Wahl der Mitglieder des Ständerats setzt der Regierungsrat den
 Wahltag sowie die Frist für die Einreichung der Wahlvorschläge jeweils so
 fest, dass die Teilnahme der gewählten Ständerätinnen bzw. Ständeräte an
-den Gesamterneuerungswahlen des Bundesrats gewährleistet ist. Es können
-auch neue Kandidatinnen oder Kandidaten vorgeschlagen werden. *
+den Gesamterneuerungswahlen des Bundesrats gewährleistet ist. Die Fristen
+für die Bereinigung (§ 35) sowie für die Ergänzung von Wahlvorschlägen
+(§ 36) können in Ausnahmefällen verkürzt werden. Es können auch neue
+Kandidatinnen oder Kandidaten vorgeschlagen werden. *
 4
 Beim zweiten Wahlgang entscheidet das relative Mehr. In der Reihenfolge
 der erhaltenen Stimmen sind so viele Kandidatinnen oder Kandidaten für
@@ -1005,8 +1021,8 @@ Ergänzungswahlen
 1
 Ergänzungswahlen für Sitze, die während der Amtsdauer frei geworden
 sind, werden vom Regierungsrat festgesetzt. Sie sind, wenn nicht besondere
-Verhältnisse eine Verschiebung nahe legen, in der Regel innert drei Mona­
-ten durchzuführen.
+Verhältnisse eine Verschiebung nahe legen, innert vier Monaten seit Frei­
+werden des Sitzes durchzuführen. *
 2
 Keine Ergänzungswahl wird durchgeführt, wenn im betreffenden Jahr Ge­
 samterneuerungswahlen stattfinden und die Vakanz bis zum Ende der lau­
@@ -1021,24 +1037,23 @@ Ständerats­ und Richterwahlen fest.
 2
 Ratsmitglieder, deren Wahl bestritten ist, treten in den Ausstand.
 
+21
+
+131.1
 3.2. Gemeindewahlen
 § 59
 Verfahren
 1
-Für die Gemeindewahlen gelten sinngemäss die Vorschriften über die
-kantonalen Wahlen (§§ 29 ff.).
+Für die Gemeindewahlen gelten unter Vorbehalt der Bestimmungen dieses
+Titels sinngemäss die Vorschriften über die kantonalen Wahlen (§§ 29
+ff.). *
 § 60
 Gesamterneuerungswahlen
 1
 Die Gesamterneuerungswahlen finden in den Einwohner­, Bürger­ und
 Korporationsgemeinden sowie in den Kirchgemeinden am ersten Oktober­
 sonntag statt.
-
-21
-
-131.1
 2
-
 Ergänzungswahlen finden am achten Sonntag nach der Hauptwahl statt.
 Wahlvorschläge sind bis zum siebtletzten Montag vor dem Wahltag, 17.00
 Uhr, einzureichen. *
@@ -1048,19 +1063,19 @@ Verhältnisse es nahe legen.
 § 61
 Ausschreibung
 1
-Die Staatskanzlei schreibt sämtliche Wahlen zwölf Wochen vor dem
-Wahltag im Amtsblatt aus. Gleichzeitig ist der Termin für allfällige Nach­
-wahlen anzugeben. Allfällige Ergänzungswahlen und zweite Wahlgänge im
-Majorzverfahren sind am Freitag nach dem Wahltag im Amtsblatt auszu­
-schreiben. Die Gemeinden reichen den Ausschreibungstext bis spätestens
-am Dienstag nach dem Wahltag, 17.00 Uhr, der Staatskanzlei ein. *
+Die Staatskanzlei schreibt die Gesamterneuerungswahlen zwölf Wochen
+vor dem Wahltag im Amtsblatt aus. Gleichzeitig ist der Termin für allfällige
+Ergänzungswahlen und zweite Wahlgänge im Majorzverfahren anzugeben.
+Diese sind am Freitag nach dem Wahltag im Amtsblatt auszuschreiben. Die
+Gemeinden reichen den Ausschreibungstext bis spätestens am Dienstag
+nach dem Wahltag, 17.00 Uhr, der Staatskanzlei ein. *
 § 62
 Ergänzungswahlen
 1
 Ergänzungswahlen für Sitze, die während der Amtsperiode frei geworden
-sind, werden vom Gemeinderat festgesetzt. Sie sind, wenn nicht besondere
-Verhältnisse eine Verschiebung nahe legen, in der Regel innert drei Mona­
-ten durchzuführen.
+sind, werden vom Gemeinderat festgesetzt und im Amtsblatt ausgeschrie­
+ben. Sie sind, wenn nicht besondere Verhältnisse eine Verschiebung nahe
+legen, innert vier Monaten seit Freiwerden des Sitzes durchzuführen. *
 2
 Keine Ergänzungswahl wird durchgeführt, wenn im betreffenden Jahr Ge­
 samterneuerungswahlen stattfinden und die Vakanz bis zum Ende der lau­
@@ -1070,13 +1085,24 @@ Wahl des Präsidiums
 1
 Mit den Wahlvorschlägen kann gleichzeitig angegeben werden, wer als
 Präsidentin oder Präsident der betreffenden Behörde vorgeschlagen wird.
+
+22
+
+131.1
 2
+
 Zur Präsidentin oder zum Präsidenten einer Behörde kann nur gewählt
 werden, wer auch als Mitglied gewählt wird oder dieser Behörde bereits
 angehört.
 3
 Wird jemand zwar als Präsidentin oder Präsident, nicht aber als Mitglied
 der Behörde gewählt, so findet eine Ergänzungswahl statt.
+§ 63a *
+Nachzählung
+1
+Bei einem knappen Ausgang einer gemeindlichen Abstimmung oder einer
+gemeindlichen Majorzwahl (§ 69 Abs. 3) ordnet die Leiterin oder der Leiter
+des gemeindlichen Stimmbüros (§ 5 Abs. 1) eine Nachzählung an.
 
 3.3. Nationalratswahlen
 § 64
@@ -1084,11 +1110,7 @@ Zuständige Behörde
 1
 Die Direktion des Innern beaufsichtigt die Durchführung der Nationalrats­
 wahlen und trifft die von Bundesrechts wegen erforderlichen Massnahmen.
-22
-
-131.1
 2
-
 Die Staatskanzlei schreibt die Wahlen spätestens zwölf Wochen vor dem
 Wahltag im Amtsblatt aus. *
 3
@@ -1111,6 +1133,13 @@ Wahlanmeldeschluss gemäss Art. 21 BPR ist der zehntletzte Montag vor
 dem ordentlichen Wahltag. Die Wahlvorschläge müssen an diesem Tag spä­
 testens um 17.00 Uhr bei der Staatskanzlei eintreffen. *
 
+1)
+
+SR 161.1
+
+23
+
+131.1
 4. Strafbestimmungen
 § 66
 Strafbestimmung
@@ -1127,13 +1156,6 @@ Die Bestimmungen des Schweizerischen Strafgesetzbuches und des Geset­
 zes über die Verantwortlichkeit der Behörden und Beamten bleiben vorbe­
 halten.
 
-1)
-
-SR 161.1
-
-23
-
-131.1
 5. Rechtspflege
 § 67
 Beschwerde
@@ -1143,18 +1165,33 @@ a) Verletzung des Stimmrechts;
 b) Unregelmässigkeiten bei der Vorbereitung und Durchführung von
 Wahlen und Abstimmungen.
 2
-Tritt der Beschwerdegrund vor dem Abstimmungstag ein, ist die Be­
-schwerde innert zehn Tagen seit der Entdeckung einzureichen. Ist diese
-Frist am Abstimmungstag noch nicht abgelaufen, wird sie bis zum 20. Tag
-nach dem Abstimmungstag verlängert. In allen übrigen Fällen beträgt die
-Beschwerdefrist 20 Tage seit dem Abstimmungstag. *
+Die Beschwerde ist innert zehn Tagen seit der Entdeckung des Beschwer­
+degrundes, spätestens jedoch am zehnten Tag nach der amtlichen Veröffent­
+lichung der Ergebnisse im Amtsblatt einzureichen. *
 3
 Die Beschwerde hat keine aufschiebende Wirkung.
+§ 67a *
+Verwaltungsgerichtsbeschwerde
+1
+In folgenden Fällen ist die Verwaltungsgerichtsbeschwerde an das Verwal­
+tungsgericht gemäss Gesetz über den Rechtsschutz in Verwaltungssachen
+vom 1. April 1976 (Verwaltungsrechtspflegegesetz, VRG)1) zulässig:
+a) Gewählterklärungen des Regierungsrats im Falle von stillen Wahlen
+bei kantonalen Wahlen (§ 40 Abs. 2).
 § 68
 Beschwerdeschrift
 1
 In der Beschwerdeschrift ist der Sachverhalt kurz darzustellen.
+
+1)
+
+24
+
+BGS 162.1
+
+131.1
 2
+
 Bei Abstimmungs­ und Wahlbeschwerden (§ 67 Abs. 1 Bst. b) ist ausser­
 dem glaubhaft zu machen, dass die behaupteten Unregelmässigkeiten nach
 Art und Umfang geeignet waren, das Abstimmungs­ oder Wahlergebnis we­
@@ -1167,58 +1204,60 @@ gelmässigkeiten fest, so trifft er, wenn möglich vor Schluss des Abstim­
 mungs­ und Wahlverfahrens, die notwendigen Verfügungen zur Behebung
 der Mängel.1) *
 2
-Bei einem knappen Ausgang einer Abstimmung oder einer Majorzwahl
-ordnet er eine Nachzählung an. *
+Bei einem knappen Ausgang einer kantonalen Abstimmung oder einer
+kantonalen Majorzwahl ordnet die Staatskanzlei eine Nachzählung an. *
 3
 Der Regierungsrat bestimmt in der Wahl­ und Abstimmungsverordnung,
 unter welchen Voraussetzungen der Ausgang einer Abstimmung oder einer
 Majorzwahl als knapp gilt. *
 
-1)
-
-24
-
-Delegation an die zuständige Direktion für genau umschriebene Entscheide bei Stimm­
-rechtsbeschwerden (§ 3 Abs. 4 und 5 der Delegationsverordnung (DelV) vom 28. Novem­
-ber 2017, BGS 153.3).
-
-131.1
 6. Schluss­ und Übergangsbestimmungen
 § 70
 
-Änderung bisherigen Rechts1)
+Änderung bisherigen Rechts2)
 
 § 71
 Aufgehobenes Recht
 1
 Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes wird das Gesetz über
-die Wahlen und Abstimmungen2) vom 23. Januar 1969 aufgehoben.
+die Wahlen und Abstimmungen3) vom 23. Januar 1969 aufgehoben.
 § 72
 Vollzug
 1
 Der Regierungsrat erlässt die Vollzugsbestimmungen.
-§ 73
-Inkrafttreten
-1
-Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der
-Kantonsverfassung. Dieses Gesetz bedarf der Genehmigung des Bundes. 3)
-Es tritt nach Genehmigung durch den Bund und nach unbenutzter Referen­
-dumsfrist (§ 34 der Kantonsverfassung) oder nach der Annahme durch das
-Volk am Tage nach der Veröffentlichung im Amtsblatt in Kraft4).
 
 1)
 
 2)
-3)
-4)
 
+3)
+
+Delegation an die zuständige Direktion für genau umschriebene Entscheide bei Stimm­
+rechtsbeschwerden (§ 3 Abs. 4 und 5 der Delegationsverordnung (DelV) vom 28. Novem­
+ber 2017, BGS 153.3).
 Die Änderungen sind in den entsprechenden Erlassen abgedruckt und werden hier nicht pu­
 bliziert.
 GS 19, 543
-Vom Bund genehmigt am 6. Dez. 2006
-Inkrafttreten am 16. Dez. 2006
 
 25
+
+131.1
+§ 73
+Inkrafttreten
+1
+Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der
+Kantonsverfassung. Dieses Gesetz bedarf der Genehmigung des Bundes. 1)
+Es tritt nach Genehmigung durch den Bund und nach unbenutzter Referen­
+dumsfrist (§ 34 der Kantonsverfassung) oder nach der Annahme durch das
+Volk am Tage nach der Veröffentlichung im Amtsblatt in Kraft2).
+
+1)
+2)
+
+26
+
+Vom Bund genehmigt am 6. Dez. 2006
+Inkrafttreten am 16. Dez. 2006
 
 131.1
 
@@ -1261,8 +1300,6 @@ Beschluss
 02.05.2013
 02.05.2013
 
-26
-
 Inkrafttreten
 16.12.2006
 01.05.2010
@@ -1415,6 +1452,8 @@ GS 2013/034
 GS 2013/034
 GS 2013/034
 
+27
+
 131.1
 Beschluss
 02.05.2013
@@ -1446,6 +1485,18 @@ Beschluss
 29.08.2013
 29.08.2013
 28.11.2017
+29.03.2018
+29.03.2018
+29.03.2018
+29.03.2018
+29.03.2018
+29.03.2018
+29.03.2018
+29.03.2018
+29.03.2018
+29.03.2018
+
+28
 
 Inkrafttreten
 01.01.2014
@@ -1477,6 +1528,16 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 § 56 Abs. 3
@@ -1508,6 +1569,16 @@ Element
 § 56 Abs. 3
 § 61 Abs. 1
 § 69 Abs. 1
+§ 4 Abs. 3
+§ 8 Abs. 6
+§ 11 Abs. 2
+§ 15 Abs. 3
+§ 15 Abs. 4
+§ 19 Abs. 1, b)
+§ 30a
+§ 31 Abs. 2
+§ 33 Abs. 1
+§ 33 Abs. 3
 
 Änderung
 geändert
@@ -1537,6 +1608,16 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+aufgehoben
 geändert
 geändert
 
@@ -1570,29 +1651,135 @@ GS 2013/081
 GS 2013/081
 GS 2013/081
 GS 2017/075
+GS 2018/050
+GS 2018/050
+GS 2018/050
+GS 2018/050
+GS 2018/050
+GS 2018/050
+GS 2018/050
+GS 2018/050
+GS 2018/050
+GS 2018/050
 
-27
+131.1
+Beschluss
+29.03.2018
+29.03.2018
+29.03.2018
+29.03.2018
+29.03.2018
+29.03.2018
+29.03.2018
+29.03.2018
+29.03.2018
+29.03.2018
+29.03.2018
+29.03.2018
+29.03.2018
+29.03.2018
+29.03.2018
+
+Inkrafttreten
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Element
+§ 41 Abs. 3
+§ 43 Abs. 2
+§ 44 Abs. 2
+§ 51 Abs. 1
+§ 52 Abs. 3
+§ 52a Abs. 1
+§ 56 Abs. 3a
+§ 57 Abs. 1
+§ 59 Abs. 1
+§ 61 Abs. 1
+§ 62 Abs. 1
+§ 63a
+§ 67 Abs. 2
+§ 67a
+§ 69 Abs. 2
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+
+GS Fundstelle
+GS 2018/050
+GS 2018/050
+GS 2018/050
+GS 2018/050
+GS 2018/050
+GS 2018/050
+GS 2018/050
+GS 2018/050
+GS 2018/050
+GS 2018/050
+GS 2018/050
+GS 2018/050
+GS 2018/050
+GS 2018/050
+GS 2018/050
+
+29
 
 131.1
 
 Änderungstabelle ­ Nach Artikel
 Element
 Erlass
+§ 4 Abs. 3
 § 8 Abs. 3
+§ 8 Abs. 6
+§ 11 Abs. 2
+§ 15 Abs. 3
+§ 15 Abs. 4
+§ 19 Abs. 1, b)
 Titel 1.6.
 § 23a
 § 29
 § 29 Abs. 1
 § 29 Abs. 1
 § 30 Abs. 2
+§ 30a
 § 31 Abs. 1
 § 31 Abs. 1
+§ 31 Abs. 2
 § 31 Abs. 2
 § 31 Abs. 2
 § 32
 § 32 Abs. 3
 § 32a
 § 33 Abs. 1
+§ 33 Abs. 1
+§ 33 Abs. 3
 § 33 Abs. 3
 § 34 Abs. 3
 § 37
@@ -1603,37 +1790,37 @@ Titel 1.6.
 § 39 Abs. 1
 § 39 Abs. 1a
 § 41 Abs. 3
-§ 44 Abs. 1
-§ 44 Abs. 1, a)
-§ 44 Abs. 1, b)
-§ 44 Abs. 1, c)
-§ 45 Abs. 2
-§ 48
-§ 51 Abs. 2
-§ 51 Abs. 3
-§ 52 Abs. 4
-Titel 3.1.2.a
 
-28
+30
 
 Beschluss
 28.09.2006
+29.03.2018
 02.05.2013
+29.03.2018
+29.03.2018
+29.03.2018
+29.03.2018
+29.03.2018
 02.05.2013
 02.05.2013
 27.08.2009
 02.05.2013
 29.08.2013
 02.05.2013
+29.03.2018
 27.08.2009
 02.05.2013
 27.08.2009
 02.05.2013
+29.03.2018
 29.08.2013
 29.08.2013
 29.08.2013
 02.05.2013
+29.03.2018
 02.05.2013
+29.03.2018
 29.08.2013
 29.08.2013
 27.08.2009
@@ -1642,58 +1829,54 @@ Beschluss
 27.08.2009
 29.08.2013
 29.08.2013
-02.05.2013
-02.05.2013
-02.05.2013
-02.05.2013
-02.05.2013
-27.08.2009
-27.08.2009
-02.05.2013
-02.05.2013
-27.08.2009
 02.05.2013
 
 Inkrafttreten
 16.12.2006
+01.01.2019
 01.01.2014
-01.01.2014
-01.01.2014
-01.05.2010
-01.01.2014
-01.01.2014
-01.01.2014
-01.05.2010
-01.01.2014
-01.05.2010
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2014
 01.01.2014
 01.05.2010
 01.01.2014
+01.01.2014
+01.01.2014
+01.01.2019
+01.05.2010
+01.01.2014
+01.05.2010
+01.01.2014
+01.01.2019
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2019
+01.01.2014
+01.01.2019
+01.01.2014
+01.01.2014
+01.05.2010
+01.01.2014
 01.05.2010
 01.05.2010
 01.01.2014
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.05.2010
-01.05.2010
-01.01.2014
-01.01.2014
-01.05.2010
 01.01.2014
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
 geändert
 eingefügt
 eingefügt
@@ -1701,53 +1884,57 @@ totalrevidiert
 geändert
 geändert
 aufgehoben
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 aufgehoben
 Titel geändert
 geändert
 eingefügt
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
 geändert
 geändert
 geändert
 geändert
 aufgehoben
-eingefügt
-eingefügt
+Titel geändert
 geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
 eingefügt
 
 GS Fundstelle
 GS 28, 883
+GS 2018/050
 GS 2013/034
+GS 2018/050
+GS 2018/050
+GS 2018/050
+GS 2018/050
+GS 2018/050
 GS 2013/034
 GS 2013/034
 GS 30, 457
 GS 2013/034
 GS 2013/081
 GS 2013/034
+GS 2018/050
 GS 30, 457
 GS 2013/034
 GS 30, 457
 GS 2013/034
+GS 2018/050
 GS 2013/081
 GS 2013/081
 GS 2013/081
 GS 2013/034
+GS 2018/050
 GS 2013/034
+GS 2018/050
 GS 2013/081
 GS 2013/081
 GS 30, 457
@@ -1756,21 +1943,27 @@ GS 30, 457
 GS 30, 457
 GS 2013/081
 GS 2013/081
-GS 2013/034
-GS 2013/034
-GS 2013/034
-GS 2013/034
-GS 2013/034
-GS 30, 457
-GS 30, 457
-GS 2013/034
-GS 2013/034
-GS 30, 457
 GS 2013/034
 
 131.1
 Element
+§ 41 Abs. 3
+§ 43 Abs. 2
+§ 44 Abs. 1
+§ 44 Abs. 1, a)
+§ 44 Abs. 1, b)
+§ 44 Abs. 1, c)
+§ 44 Abs. 2
+§ 45 Abs. 2
+§ 48
+§ 51 Abs. 1
+§ 51 Abs. 2
+§ 51 Abs. 3
+§ 52 Abs. 3
+§ 52 Abs. 4
+Titel 3.1.2.a
 § 52a
+§ 52a Abs. 1
 § 52b
 § 52c
 § 52d
@@ -1787,95 +1980,234 @@ Element
 § 56 Abs. 3
 § 56 Abs. 3
 § 56 Abs. 3a
+§ 56 Abs. 3a
+§ 57 Abs. 1
+§ 59 Abs. 1
 § 60 Abs. 2
 § 61 Abs. 1
 § 61 Abs. 1
+
+Beschluss
+29.03.2018
+29.03.2018
+02.05.2013
+02.05.2013
+02.05.2013
+02.05.2013
+29.03.2018
+27.08.2009
+27.08.2009
+29.03.2018
+02.05.2013
+02.05.2013
+29.03.2018
+27.08.2009
+02.05.2013
+02.05.2013
+29.03.2018
+02.05.2013
+02.05.2013
+02.05.2013
+02.05.2013
+02.05.2013
+29.08.2013
+29.08.2013
+29.08.2013
+29.08.2013
+29.08.2013
+29.08.2013
+29.08.2013
+27.08.2009
+02.05.2013
+29.08.2013
+02.05.2013
+29.03.2018
+29.03.2018
+29.03.2018
+27.08.2009
+27.08.2009
+02.05.2013
+
+Inkrafttreten
+01.01.2019
+01.01.2019
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2019
+01.05.2010
+01.05.2010
+01.01.2019
+01.01.2014
+01.01.2014
+01.01.2019
+01.05.2010
+01.01.2014
+01.01.2014
+01.01.2019
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.05.2010
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2019
+01.01.2019
+01.01.2019
+01.05.2010
+01.05.2010
+01.01.2014
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2018/050
+GS 2018/050
+GS 2013/034
+GS 2013/034
+GS 2013/034
+GS 2013/034
+GS 2018/050
+GS 30, 457
+GS 30, 457
+GS 2018/050
+GS 2013/034
+GS 2013/034
+GS 2018/050
+GS 30, 457
+GS 2013/034
+GS 2013/034
+GS 2018/050
+GS 2013/034
+GS 2013/034
+GS 2013/034
+GS 2013/034
+GS 2013/034
+GS 2013/081
+GS 2013/081
+GS 2013/081
+GS 2013/081
+GS 2013/081
+GS 2013/081
+GS 2013/081
+GS 30, 457
+GS 2013/034
+GS 2013/081
+GS 2013/034
+GS 2018/050
+GS 2018/050
+GS 2018/050
+GS 30, 457
+GS 30, 457
+GS 2013/034
+
+31
+
+131.1
+Element
 § 61 Abs. 1
+§ 61 Abs. 1
+§ 62 Abs. 1
+§ 63a
 § 64 Abs. 2
 § 65 Abs. 1
 § 67 Abs. 2
+§ 67 Abs. 2
+§ 67a
 § 69
 § 69 Abs. 1
 § 69 Abs. 1
 § 69 Abs. 2
+§ 69 Abs. 2
 § 69 Abs. 3
 
+32
+
 Beschluss
-02.05.2013
-02.05.2013
-02.05.2013
-02.05.2013
-02.05.2013
-02.05.2013
 29.08.2013
-29.08.2013
-29.08.2013
-29.08.2013
-29.08.2013
-29.08.2013
-29.08.2013
-27.08.2009
-02.05.2013
-29.08.2013
-02.05.2013
-27.08.2009
-27.08.2009
-02.05.2013
-29.08.2013
+29.03.2018
+29.03.2018
+29.03.2018
 02.05.2013
 02.05.2013
 23.05.2013
+29.03.2018
+29.03.2018
 02.05.2013
 02.05.2013
 28.11.2017
 02.05.2013
+29.03.2018
 02.05.2013
 
 Inkrafttreten
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.05.2010
-01.01.2014
-01.01.2014
-01.01.2014
-01.05.2010
-01.05.2010
-01.01.2014
-01.01.2014
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2014
 01.01.2014
 03.08.2013
+01.01.2019
+01.01.2019
 01.01.2014
 01.01.2014
 01.01.2018
 01.01.2014
+01.01.2019
 01.01.2014
 
 Änderung
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -1884,44 +2216,27 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
+eingefügt
 Titel geändert
 geändert
 geändert
 eingefügt
+geändert
 eingefügt
 
 GS Fundstelle
-GS 2013/034
-GS 2013/034
-GS 2013/034
-GS 2013/034
-GS 2013/034
-GS 2013/034
 GS 2013/081
-GS 2013/081
-GS 2013/081
-GS 2013/081
-GS 2013/081
-GS 2013/081
-GS 2013/081
-GS 30, 457
-GS 2013/034
-GS 2013/081
-GS 2013/034
-GS 30, 457
-GS 30, 457
-GS 2013/034
-GS 2013/081
+GS 2018/050
+GS 2018/050
+GS 2018/050
 GS 2013/034
 GS 2013/034
 GS 2013/042
+GS 2018/050
+GS 2018/050
 GS 2013/034
 GS 2013/034
 GS 2017/075
 GS 2013/034
+GS 2018/050
 GS 2013/034
-
-29
