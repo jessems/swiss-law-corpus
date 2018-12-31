@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "811.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2018-07-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/811.1/versions/1610/show_as_json"
+version: "2019-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/811.1/versions/1611/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2536"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesundheitsgesetz
 
-vom 25.11.2007 (Stand 01.07.2018)
+vom 25.11.2007 (Stand 01.01.2019)
 
 Die Stimmberechtigten von Appenzell Ausserrhoden,
 
@@ -431,11 +431,25 @@ beschliessen:
 
 <sup>3</sup> Vorbehalten bleiben die gesetzlichen Bestimmungen über die Auskunftspflicht gegenüber Behörden oder die Pflicht zur Aussage vor Gericht sowie das Berufsgeheimnis in der medizinischen Forschung nach Art. 321<sup>bis</sup> Abs. 2 des Schweizerischen Strafgesetzbuches[^13]. \*
 
-###### Art. 42 Notfall-, Präsenz- und Bereitschaftsdienst
+###### Art. 42 Ambulanter Notfalldienst a) Mitwirkungspflicht und Organisation \*
 
-<sup>1</sup> Die Organisation des Notfall-, Präsenz- und Bereitschaftsdienstes der Ärztinnen und Ärzte, der Hebammen, der Tierärztinnen und Tierärzte und der Zahnärztinnen und Zahnärzte ist Sache der Berufsverbände. Die Gesundheitsfachpersonen sind zur Mitwirkung verpflichtet.
+<sup>1</sup> Ärztinnen und Ärzte sowie Zahnärztinnen und Zahnärzte mit einer Berufsausübungsbewilligung sind verpflichtet, in ambulanten Notfalldiensten mitzuwirken. Sie können aus wichtigem Grund von dieser Pflicht ganz oder teilweise befreit werden. \*
 
-<sup>2</sup> Der Regierungsrat kann Organisationsvorgaben machen. Ist die Gesundheitsversorgung der Bevölkerung oder der Tierbestände durch die Organisation nicht gewährleistet, trifft er die erforderlichen Massnahmen.
+<sup>1<sup>bis</sup></sup> Die Organisation der ambulanten Notfalldienste ist Aufgabe der Berufsverbände. Das Departement Gesundheit und Soziales gibt ihnen die dafür notwendigen Informationen von sich aus bekannt. \*
+
+<sup>2</sup> Der Regierungsrat kann Organisationsvorgaben machen. Ist die Gesundheitsversorgung durch die Organisation nicht gewährleistet, trifft er die erforderlichen Massnahmen. \*
+
+###### Art. 42a \* b) Ersatzabgabe
+
+<sup>1</sup> Die Berufsverbände erheben von den Ärztinnen und Ärzten sowie den Zahnärztinnen und Zahnärzten, die von ihrer Mitwirkungspflicht befreit werden, eine Ersatzabgabe.
+
+<sup>2</sup> Die Ersatzabgabe beträgt Fr. 4‘000.– pro Jahr. Sie ist angemessen zu reduzieren, wenn die Ärztinnen und Ärzte sowie die Zahnärztinnen und Zahnärzte:
+
+- a) ihre Mitwirkungspflicht während eines Teils des Jahres erfüllen;
+- b) ein AHV-pflichtiges Einkommen aus ärztlicher oder zahnärztlicher Tätigkeit erzielen, das im betreffenden Jahr weniger als Fr. 100'000.– beträgt; oder
+- c) wegen Krankheit, Unfall, Schwangerschaft oder anderen triftigen Gründen von ihrer Mitwirkungspflicht befreit werden.
+
+<sup>3</sup> Die Ersatzabgabe ist zweckgebunden für die Deckung der Kosten des ambulanten Notfalldienstes zu verwenden.
 
 ###### Art. 43 Beistandspflicht
 
@@ -769,6 +783,8 @@ beschliessen:
 
 <sup>3</sup> Entscheide der Ethikkommission Ostschweiz sind nach Massgabe der interkantonalen Vereinbarung mit Beschwerde beim Obergericht anfechtbar. \*
 
+<sup>4</sup> Verfügungen der Berufsverbände im Rahmen von Art. 42 und Art. 42a sind mit Rekurs beim Departement anfechtbar. \*
+
 # (16.) XVI. Schluss- und Übergangsbestimmungen
 
 ###### Art. 67 Besitzstand
@@ -921,6 +937,12 @@ Lf. Nr. / Abl. 1037
 | 13.06.2016 | 01.01.2017 | Art. 41 Abs. 3 | geändert | 1310 / 2016, S. 833 |
 | 13.06.2016 | 23.09.2016 | Art. 66b Abs. 3 | geändert | 1311 / 2016, S. 836 |
 | 19.02.2018 | 01.07.2018 | Art. 4 Abs. 1, a<sup>ter</sup>) | eingefügt | 1356 / 2018, S. 267 |
+| 19.02.2018 | 01.01.2019 | Art. 42 | Titel geändert | 1356 / 2018, S. 267 |
+| 19.02.2018 | 01.01.2019 | Art. 42 Abs. 1 | geändert | 1356 / 2018, S. 267 |
+| 19.02.2018 | 01.01.2019 | Art. 42 Abs. 1<sup>bis</sup> | eingefügt | 1356 / 2018, S. 267 |
+| 19.02.2018 | 01.01.2019 | Art. 42 Abs. 2 | geändert | 1356 / 2018, S. 267 |
+| 19.02.2018 | 01.01.2019 | Art. 42a | eingefügt | 1356 / 2018, S. 267 |
+| 19.02.2018 | 01.01.2019 | Art. 66b Abs. 4 | eingefügt | 1356 / 2018, S. 267 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1010,6 +1032,11 @@ Lf. Nr. / Abl. 1037
 | Art. 33 Abs. 2 | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
 | Art. 33 Abs. 2 | 13.06.2016 | 23.09.2016 | aufgehoben | 1311 / 2016, S. 836 |
 | Art. 41 Abs. 3 | 13.06.2016 | 01.01.2017 | geändert | 1310 / 2016, S. 833 |
+| Art. 42 | 19.02.2018 | 01.01.2019 | Titel geändert | 1356 / 2018, S. 267 |
+| Art. 42 Abs. 1 | 19.02.2018 | 01.01.2019 | geändert | 1356 / 2018, S. 267 |
+| Art. 42 Abs. 1<sup>bis</sup> | 19.02.2018 | 01.01.2019 | eingefügt | 1356 / 2018, S. 267 |
+| Art. 42 Abs. 2 | 19.02.2018 | 01.01.2019 | geändert | 1356 / 2018, S. 267 |
+| Art. 42a | 19.02.2018 | 01.01.2019 | eingefügt | 1356 / 2018, S. 267 |
 | Art. 51 | 19.09.2011 | 01.01.2012 | Titel geändert | 1198 / 2011, S. 1091 |
 | Art. 51 Abs. 2 | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
 | Titel 10. | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
@@ -1033,6 +1060,7 @@ Lf. Nr. / Abl. 1037
 | Art. 66a | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
 | Art. 66b | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
 | Art. 66b Abs. 3 | 13.06.2016 | 23.09.2016 | geändert | 1311 / 2016, S. 836 |
+| Art. 66b Abs. 4 | 19.02.2018 | 01.01.2019 | eingefügt | 1356 / 2018, S. 267 |
 
 [^1]: KV (bGS 111.1)
 [^2]: Art. 39 BG über die Krankenversicherung (KVG; SR 832.10)
