@@ -3,174 +3,126 @@ jurisdiction: "BS"
 number: "151.200"
 title: "Gesetz über Publikationen im Kantonsblatt und über die Gesetzessammlung des Kantons Basel-Stadt"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/23077/de"
+version: "2019-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/151.200/versions/4656/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5248"
-format: "pdf"
+format: "lexwork"
 ---
 
-Publikationsgesetz
-
 151.200
 
-Gesetz über Publikationen im Kantonsblatt und über die
-Gesetzessammlung des Kantons Basel-Stadt
-(Publikationsgesetz)
-Vom 19. Oktober 2016 (Stand 1. April 2017)
+Gesetz über Publikationen im Kantonsblatt und über die Gesetzessammlung des Kantons Basel-Stadt
 
-Vorwort
-Am 19. Oktober 2016 hat der Grosse Rat das Gesetz über Publikationen im Kantonsblatt und über die Gesetzessammlung des Kantons
-Basel-Stadt (Publikationsgesetz) verabschiedet. Mit Ausnahme der
-§§ 5, 10, 11 und 12 des Publikationsgesetzes hat der Regierungsrat die
-Wirksamkeit auf den 1. April 2017 festgelegt. Es sind nachfolgend die
-wirksamen Bestimmungen publiziert.
+(Publikationsgesetz)
+
+Vom 19. Oktober 2016 (Stand 1. Januar 2019)
 
 Der Grosse Rat des Kantons Basel-Stadt,
-gestützt auf § 83 der Verfassung des Kantons Basel-Stadt vom
-23. März 2005 1), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 16.0479.01 vom 26. April 2016 und in den Bericht Nr.
-16.0479.02 vom 14. September 2016 seiner Justiz-, Sicherheits- und
-Sportkommission,
+
+gestützt auf § 83 der Verfassung des Kantons Basel-Stadt vom 23. März 2005[^1], nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 16.0479.01 vom 26. April 2016 und in den Bericht Nr. 16.0479.02 vom 14. September 2016 seiner Justiz-, Sicherheits- und Sportkommission,
+
 beschliesst:
 
-§ 1
+###### § 1 Gegenstand
 
-Gegenstand
+<sup>1</sup> Dieses Gesetz regelt, was die öffentlichen Organe im Kantonsblatt als dem amtlichen Publikationsorgan veröffentlichen, und welche der erfolgten Publikationen in die Gesetzessammlung aufgenommen werden.
 
-Dieses Gesetz regelt, was die öffentlichen Organe im Kantonsblatt
-als dem amtlichen Publikationsorgan veröffentlichen, und welche der
-erfolgten Publikationen in die Gesetzessammlung aufgenommen werden.
-1
+###### § 2 Kantonsblatt
 
-§ 2
+<sup>1</sup> Im Kantonsblatt werden amtliche Mitteilungen, rechtsetzende Erlasse und Verträge des Kantons und der Gemeinden veröffentlicht.
 
-Kantonsblatt
+<sup>2</sup> In bestimmten Fällen oder wenn ausserordentliche Umstände es gebieten, kann eine Publikation auch durch eine Bekanntmachung in der Presse, im Internet, durch Radio oder Fernsehen oder durch andere zweckmässige Mittel erfolgen.
 
-Im Kantonsblatt werden amtliche Mitteilungen, rechtsetzende Erlasse und Verträge des Kantons und der Gemeinden veröffentlicht.
-2
-In bestimmten Fällen oder wenn ausserordentliche Umstände es gebieten, kann eine Publikation auch durch eine Bekanntmachung in
-der Presse, im Internet, durch Radio oder Fernsehen oder durch andere zweckmässige Mittel erfolgen.
-1
+###### § 3 Gesetzessammlung
 
-1)
+<sup>1</sup> Rechtsetzende Erlasse und Verträge des Kantons werden in die Gesetzessammlung aufgenommen. Diese kann auch das kommunale Recht umfassen.
 
-SG 111.100
+###### § 4 Erlassprüfung
 
-1
+<sup>1</sup> Zur Publikation bestimmte rechtsetzende Erlasse werden vor der Beschlussfassung in rechtlicher sowie in redaktioneller und gesetzestechnischer Hinsicht geprüft.
 
-151.200
-§ 3
+<sup>2</sup> Bei rechtsetzenden Erlassen der Gemeinden findet lediglich eine Prüfung in redaktioneller und gesetzestechnischer Hinsicht statt.
 
-Publikation Kantonsblatt/Erlasse
+###### § 5 \* Form und Massgeblichkeit
 
-Gesetzessammlung
+<sup>1</sup> Das Kantonsblatt und die Gesetzessammlung werden in elektronischer Form veröffentlicht.
 
-Rechtsetzende Erlasse und Verträge des Kantons werden in die Gesetzessammlung aufgenommen. Diese kann auch das kommunale
-Recht umfassen.
-1
+<sup>2</sup> Massgeblich ist die im Kantonsblatt in elektronischer Form publizierte Fassung.
 
-§ 4
+###### § 6 Inkrafttreten
 
-Erlassprüfung
+<sup>1</sup> Rechtsetzende Erlasse, die nicht einem Referendum unterliegen, treten am fünften Tag nach ihrer Publikation in Kraft, sofern im Erlass selbst nicht etwas anderes bestimmt ist.
 
-Zur Publikation bestimmte rechtsetzende Erlasse werden vor der
-Beschlussfassung in rechtlicher sowie in redaktioneller und gesetzestechnischer Hinsicht geprüft.
-2
-Bei rechtsetzenden Erlassen der Gemeinden findet lediglich eine
-Prüfung in redaktioneller und gesetzestechnischer Hinsicht statt.
-1
+<sup>2</sup> Rechtsetzende Erlasse, die dem Referendum unterliegen, treten am fünften Tag nach der Publikation des unbenutzten Ablaufs der Referendumsfrist oder im Falle der Volksabstimmung am fünften Tag nach Publikation der Annahme durch die Stimmberechtigten in Kraft, sofern im Erlass selbst nicht etwas anderes bestimmt ist.
 
-§ 5
+<sup>3</sup> Genehmigungsbedürftige, rechtsetzende Erlasse treten am fünften Tag nach Publikation der Genehmigung in Kraft, sofern im Erlass selbst nicht etwas anderes bestimmt ist.
 
-Form und Massgeblichkeit
+###### § 7 Berichtigungen und Anpassungen
 
-§ 6
+<sup>1</sup> Entspricht die Publikation im Kantonsblatt nicht dem Beschluss der erlassenden Behörde oder enthält die amtliche Mitteilung sinnverändernde Fehler, hat im Kantonsblatt eine formelle Berichtigung zu erfolgen.
 
-Inkrafttreten
+<sup>2</sup> Grammatik-, Rechtschreib- und Darstellungsfehler, die den Sinn einer Bestimmung nicht verändern, werden in der Gesetzessammlung formlos berichtigt.
 
-Rechtsetzende Erlasse, die nicht einem Referendum unterliegen, treten am fünften Tag nach ihrer Publikation in Kraft, sofern im Erlass
-selbst nicht etwas anderes bestimmt ist.
-2
-Rechtsetzende Erlasse, die dem Referendum unterliegen, treten am
-fünften Tag nach der Publikation des unbenutzten Ablaufs der Referendumsfrist oder im Falle der Volksabstimmung am fünften Tag nach
-Publikation der Annahme durch die Stimmberechtigten in Kraft, sofern im Erlass selbst nicht etwas anderes bestimmt ist.
-3
-Genehmigungsbedürftige, rechtsetzende Erlasse treten am fünften
-Tag nach Publikation der Genehmigung in Kraft, sofern im Erlass
-selbst nicht etwas anderes bestimmt ist.
-1
+<sup>3</sup> Angaben wie Bezeichnungen von Verwaltungseinheiten, Verweise, Fundstellen oder Abkürzungen werden formlos angepasst oder angezeigt.
 
-§ 7
+###### § 8 Aufhebung
 
-Berichtigungen und Anpassungen
+<sup>1</sup> Rechtsetzende Erlasse oder einzelne Bestimmungen, die in der Gesetzessammlung aufgenommen worden sind und die durch andere Erlasse ersetzt, hinfällig oder die gegenstandslos werden oder geworden sind, müssen formell aufgehoben werden.
 
-Entspricht die Publikation im Kantonsblatt nicht dem Beschluss der
-erlassenden Behörde oder enthält die amtliche Mitteilung sinnverändernde Fehler, hat im Kantonsblatt eine formelle Berichtigung zu erfolgen.
-2
-Grammatik-, Rechtschreib- und Darstellungsfehler, die den Sinn einer Bestimmung nicht verändern, werden in der Gesetzessammlung
-formlos berichtigt.
-3
-Angaben wie Bezeichnungen von Verwaltungseinheiten, Verweise,
-Fundstellen oder Abkürzungen werden formlos angepasst oder angezeigt.
-1
+<sup>2</sup> Handelt die erlassende Behörde nach Anzeige durch das zuständige Departement nicht von sich aus, kann dieses hinfällig oder gegenstandslos gewordene rechtsetzende Erlasse, die nicht dem Referendum unterliegen, mittels formellem Beschluss als aufgehoben erklären.
 
-§ 8
+###### § 9 Einsichtnahme
 
-Aufhebung
+<sup>1</sup> Das Kantonsblatt, die Gesetzessammlungen des Kantons und des Bundes sowie die im ausserordentlichen Verfahren veröffentlichten Erlasse des Bundes (Art. 7 Abs. 3[^2] des Bundesgesetzes über die Sammlungen des Bundesrechts und das Bundesblatt vom 18. Juni 2004[^3]) können beim zuständigen Departement eingesehen werden.
 
-Rechtsetzende Erlasse oder einzelne Bestimmungen, die in der Gesetzessammlung aufgenommen worden sind und die durch andere Erlasse ersetzt, hinfällig oder die gegenstandslos werden oder geworden
-sind, müssen formell aufgehoben werden.
-1
+###### § 10 \* Sicherheitsanforderungen
 
-2
+<sup>1</sup> Der Regierungsrat stellt durch geeignete Massnahmen sicher, dass die Authentizität, Integrität und Archivierung der elektronisch publizierten Inhalte gewährleistet ist.
 
-Publikationsgesetz
+###### § 11 \* Datenschutz
 
-151.200
+<sup>1</sup> Publikationen, die Personendaten enthalten, dürfen im Internet nicht länger zugänglich sein und nicht mehr Informationen enthalten, als es ihr Zweck erfordert.
 
-Handelt die erlassende Behörde nach Anzeige durch das zuständige
-Departement nicht von sich aus, kann dieses hinfällig oder gegenstandslos gewordene rechtsetzende Erlasse, die nicht dem Referendum unterliegen, mittels formellem Beschluss als aufgehoben erklären.
-2
+<sup>2</sup> Der Regierungsrat legt die weiteren notwendigen Massnahmen fest, um bei der Veröffentlichung in elektronischer Form den Schutz von Personendaten sicherzustellen.
 
-§ 9
+###### § 12 \* Kosten und Gebühren
 
-Einsichtnahme
+<sup>1</sup> Die Kosten für die Publikationen im Kantonsblatt werden dem Auftraggeber auferlegt. Spezialgesetzliche Regelungen bleiben vorbehalten.
 
-Das Kantonsblatt, die Gesetzessammlungen des Kantons und des
-Bundes sowie die im ausserordentlichen Verfahren veröffentlichten
-Erlasse des Bundes (Art. 7 Abs. 3 2) des Bundesgesetzes über die
-Sammlungen des Bundesrechts und das Bundesblatt vom 18. Juni
-2004 3)) können beim zuständigen Departement eingesehen werden.
-1
+<sup>2</sup> Die Einsicht in das Kantonsblatt und die Gesetzessammlung in elektronischer Form ist unentgeltlich.
 
-§ 10
+<sup>3</sup> Für Publikationen in gedruckter Form setzt der Regierungsrat angemessene Gebühren nach Aufwand fest.
 
-Sicherheitsanforderungen
+###### § 13 Ausführungsbestimmungen
 
-§ 11
+<sup>1</sup> Der Regierungsrat erlässt die Ausführungsbestimmungen.
 
-Datenschutz
+*Schlussbestimmung*
 
-§ 12
+Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit.
 
-Kosten und Gebühren
+KB 15.12.2018
 
-§ 13
+# Änderungstabelle - Nach Beschluss
 
-Ausführungsbestimmungen
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 19.10.2016 | 01.01.2019 | Erlass | Erstfassung | KB 15.12.2018 |
+| 19.10.2016 | 01.01.2019 | § 5 | eingefügt | KB 22.10.2016, KB 15.12.2018 |
+| 19.10.2016 | 01.01.2019 | § 10 | eingefügt | KB 22.10.2016, KB 15.12.2018 |
+| 19.10.2016 | 01.01.2019 | § 11 | eingefügt | KB 22.10.2016, KB 15.12.2018 |
+| 19.10.2016 | 01.01.2019 | § 12 | eingefügt | KB 22.10.2016, KB 15.12.2018 |
 
-1
+# Änderungstabelle - Nach Artikel
 
-Der Regierungsrat erlässt die Ausführungsbestimmungen.
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 19.10.2016 | 01.01.2019 | Erstfassung | KB 15.12.2018 |
+| § 5 | 19.10.2016 | 01.01.2019 | eingefügt | KB 22.10.2016, KB 15.12.2018 |
+| § 10 | 19.10.2016 | 01.01.2019 | eingefügt | KB 22.10.2016, KB 15.12.2018 |
+| § 11 | 19.10.2016 | 01.01.2019 | eingefügt | KB 22.10.2016, KB 15.12.2018 |
+| § 12 | 19.10.2016 | 01.01.2019 | eingefügt | KB 22.10.2016, KB 15.12.2018 |
 
-Schlussbestimmung
-Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Nach
-Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt
-der Wirksamkeit.
-
-2)
-3)
-
-Infolge Änderung des Bundesgesetzes jetzt Art. 18.
-SR 170.512.
-
-3
+[^1]: SG 111.100.
+[^2]: Infolge Änderung des Bundesgesetzes jetzt Art. 18.
+[^3]: SR 170.512.
