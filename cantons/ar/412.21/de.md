@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "412.21"
 title: "Verordnung über die Anstellung der Lehrenden an den Volksschulen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/7904/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/7905/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2166"
 format: "pdf"
 ---
@@ -527,104 +527,104 @@ II.
 
 A1
 
-71'365
+71'793
 
-92'100
+92'653
 
 A2
 
-75'382
+75'834
 
-96'081
+96'657
 
 A3
 
-78'758
+79'231
 
-100'060
+100'660
 
 A4
 
-78'758
+79'231
 
-100'060
+100'660
 
 B1
 
-82'131
+82'624
 
-104'040
+104'664
 
 B2
 
-85'507
+86'020
 
-108'019
+108'667
 
 B3
 
-88'882
+89'415
 
-111'998
+112'670
 
 B4
 
-92'258
+92'812
 
-116'094
+116'791
 
 B5
 
-95'729
+96'303
 
-116'094
+116'791
 
 B6
 
-95'823
+96'398
 
-116'094
+116'791
 
 B7
 
-95'823
+96'398
 
-116'094
+116'791
 
 B8
 
-95'823
+96'398
 
-116'094
+116'791
 
 C1
 
-98'078
+98'666
 
-120'195
+120'916
 
 C2
 
-100'895
+101'500
 
-124'182
+124'927
 
 C3
 
-103'714
+104'336
 
-128'169
+128'938
 
 C4
 
-106'531
+107'170
 
-132'157
+132'950
 
 1)
 
-Stand per 1. Januar 2015 (RRB vom 9. Dezember 2014, gestützt auf Art. 22 Abs. 4;
-Abl. 2014, S. 1354)
+Gemäss Beschluss des Regierungsrates vom 11. Dezember 2018 wurden die Werte
+2018 für das Jahr 2019 übernommen; Abl. 2018, S. 1715 ff.)
 
 9
 
@@ -640,57 +640,57 @@ II.
 
 C5
 
-109'458
+110'115
 
-136'144
+136'961
 
 C6
 
-109'458
+110'115
 
-136'412
+137'230
 
 C7
 
-109'458
+110'115
 
-136'412
+137'230
 
 C8
 
-109'567
+110'224
 
-136'412
+137'230
 
 C9
 
-109'567
+110'224
 
-136'412
+137'230
 
 D1
 
-111'826
+112'497
 
-136'985
+137'807
 
 D2
 
-113'632
+114'314
 
-137'826
+138'653
 
 D3
 
-115'327
+116'019
 
-138'398
+139'228
 
 D4
 
-117'370
+118'074
 
-139'242
+140'077
 
 2
 
@@ -1191,9 +1191,9 @@ oder der Reduktion des Beschäftigungsgrades, verknüpfen.
 
 2)
 
-18
-
 EOG (SR 834.1)
+
+18
 
 Ausserrhodische Gesetzessammlung
 
@@ -1427,7 +1427,8 @@ Der Regierungsrat passt die altrechtlichen Besoldungstabellen5) der Lehrenden an
 2
 
 Falls der Regierungsrat gestützt auf die altrechtliche Kompetenz 6) auf den
-1. Januar 2009 eine Anpassung der Besoldung an die Lebenshaltungskosten vornimmt, werden die Lohntabellen nach Art. 22 Abs. 1 entsprechend angepasst.
+1. Januar 2009 eine Anpassung der Besoldung an die Lebenshaltungskosten vornimmt, werden die Lohntabellen nach Art. 22 Abs. 1 entsprechend
+angepasst.
 Art. 53
 
 Inkrafttreten
@@ -1437,9 +1438,9 @@ Inkrafttreten
 Art. 47, Art. 49 Abs. 2 lit. b, Art. 51 und Art. 52 Abs. 1 treten auf den 1. Januar 2009 in Kraft.
 2
 
-1)
-
 Die übrigen Artikel treten auf den 1. August 2009 in Kraft.
+
+1)
 
 Die Änderungen wurden in den betreffenden Erlassen eingefügt.
 Schulverordnung (bGS 411.1)
