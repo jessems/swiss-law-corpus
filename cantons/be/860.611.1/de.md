@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.611.1"
 title: "Direktionsverordnung über die Bemessung der Sozialhilfeleistungen für Personen des Asylbereichs"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/132649/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/132652/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23626"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Direktionsverordnung
 über die Bemessung der Sozialhilfeleistungen für Personen des
 Asylbereichs
-vom 29.04.2010 (Stand 01.01.2018)
+vom 29.04.2010 (Stand 01.01.2019)
 
 Die Polizei- und Militärdirektion des Kantons Bern,
 gestützt auf Artikel 5 des Einführungsgesetzes vom 20. Januar 2009 zum Ausländer- und zum Asylgesetz (EG AuG und AsylG 1)) und Artikel 10 der Einführungsverordnung vom 14. Oktober 2009 zum Ausländer- und zum Asylgesetz
@@ -93,7 +93,7 @@ die Person verstirbt.
 Art. 3a *
 Dauer der Kostenübernahme der Nothilfe
 1
-Das MIP übernimmt die Kosten der Nothilfe für bedürftige Personen des Asylbereichs ab dem Tag der Bewilligung des Nothilfeantrags bzw. bei neu geborenen Kindern von Nothilfe beziehenden Personen ab dem Tag der Geburt.
+Das MIP übernimmt die Kosten der Nothilfe für bedürftige Personen des Asylbereichs ab dem Tag der Bewilligung des Nothilfeantrags bzw. bei neu geborenen Kindern von Nothilfe beziehenden Personen ab dem Tag der Geburt. *
 2
 
 a
@@ -206,8 +206,7 @@ Die Globalpauschale für Personen in der zweiten Phase kann bis zu 20
 Prozent gesenkt werden. Sie kann nach Aufenthaltsgemeinde abgestuft
 werden.
 5a
-Das MIP richtet den Asylsozialhilfestellen einen Sockelbeitrag für den Betrieb
-von Kollektivunterkünften aus, wenn die Auslastungsquote einen von ihm festgelegten Schwellenwert unterschreitet. *
+…*
 6
 
 Mit der Globalpauschale sind sämtliche vergütbaren Aufwendungen der Asylsozialhilfestellen bei kostengünstigen Lösungen abgegolten, sofern keine
@@ -224,7 +223,8 @@ SR 142.312
 Art. 9a *
 Globalpauschale für die Nothilfe
 1
-Das MIP vergütet den Asylsozialhilfestellen für jede Nothilfe beziehende Person pro Tag eine Globalpauschale.
+Das MIP vergütet den Asylsozialhilfestellen für jede Nothilfe beziehende Person pro Tag eine Globalpauschale bis und mit dem Tag, an dem die Pflicht zum
+Verlassen der Unterkunft bei der Asylsozialhilfestelle vollstreckbar ist. *
 2
 
 Die Globalpauschale für die Nothilfe setzt sich grundsätzlich wie die Globalpauschale nach Artikel 9 zusammen, wobei für den Anteil der Sozialhilfekosten
@@ -232,10 +232,8 @@ immer der Minimalansatz nach Anhang 1 gilt. *
 Art. 9b *
 Anpassung der Globalpauschale
 1
-Das MIP gibt den Asylsozialhilfestellen die Höhe der Globalpauschalen und
-des Schwellenwerts nach Artikel 9 Absatz 5a unmittelbar nach der Publikation
-der jährlich anzupassenden Pauschalansätze durch das Staatssekretariat für
-Migration schriftlich bekannt. *
+Das MIP gibt den Asylsozialhilfestellen die Höhe der Globalpauschalen unmittelbar nach der Publikation der jährlich anzupassenden Pauschalansätze durch
+das Staatssekretariat für Migration schriftlich bekannt. *
 2
 
 Ändert sich die Höhe der Globalpauschalen des Bundes, gibt das MIP den
@@ -891,6 +889,8 @@ Beschluss
 22.11.2017
 22.11.2017
 22.11.2017
+21.11.2018
+21.11.2018
 
 Inkrafttreten
 01.07.2010
@@ -933,6 +933,8 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2019
+01.01.2019
 
 Element
 Erlass
@@ -975,6 +977,8 @@ Art. A2-1
 Art. 9 Abs. 5a
 Art. 9a Abs. 2
 Art. 9b Abs. 1
+Art. 3a Abs. 1
+Art. 9 Abs. 5a
 
 Änderung
 Erstfassung
@@ -1017,6 +1021,8 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+aufgehoben
 
 BAG-Fundstelle
 10-40
@@ -1059,25 +1065,53 @@ BAG-Fundstelle
 17-061
 17-061
 17-061
+18-093
+18-093
 
 13
+Beschluss
+21.11.2018
+21.11.2018
 
 860.611.1
+Inkrafttreten
+01.01.2019
+01.01.2019
+
+Element
+Art. 9a Abs. 1
+Art. 9b Abs. 1
+
+Änderung
+geändert
+geändert
+
+BAG-Fundstelle
+18-093
+18-093
+
+860.611.1
+
+14
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
 Art. 3
 Art. 3a
+Art. 3a Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 2, a
 Art. 8
 Titel 2.1
 Art. 9
 Art. 9 Abs. 5a
+Art. 9 Abs. 5a
 Art. 9a
+Art. 9a Abs. 1
 Art. 9a Abs. 2
 Art. 9b
+Art. 9b Abs. 1
 Art. 9b Abs. 1
 Art. 10
 Art. 11
@@ -1104,25 +1138,25 @@ Art. 25 Abs. 1
 Art. 27 Abs. 2
 Titel A1
 Art. A1-1
-Titel A2
-Art. A2-1
 
 Beschluss
 29.04.2010
 05.12.2014
 05.12.2014
+21.11.2018
 05.12.2014
 05.12.2014
 05.12.2014
 05.12.2014
 05.12.2014
 22.11.2017
+21.11.2018
 05.12.2014
+21.11.2018
 22.11.2017
 05.12.2014
 22.11.2017
-05.12.2014
-05.12.2014
+21.11.2018
 05.12.2014
 05.12.2014
 05.12.2014
@@ -1153,18 +1187,20 @@ Inkrafttreten
 01.07.2010
 01.01.2015
 01.01.2015
+01.01.2019
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2018
+01.01.2019
 01.01.2015
+01.01.2019
 01.01.2018
 01.01.2015
 01.01.2018
-01.01.2015
-01.01.2015
+01.01.2019
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1198,17 +1234,21 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 eingefügt
+aufgehoben
 eingefügt
 geändert
+geändert
 eingefügt
 geändert
 geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -1217,8 +1257,6 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -1237,16 +1275,20 @@ BAG-Fundstelle
 10-40
 15-6
 15-6
+18-093
 15-6
 15-6
 15-6
 15-6
 15-6
 17-061
+18-093
 15-6
+18-093
 17-061
 15-6
 17-061
+18-093
 15-6
 15-6
 15-6
@@ -1272,5 +1314,25 @@ BAG-Fundstelle
 15-6
 15-6
 15-6
+
+15
+Element
+Titel A2
+Art. A2-1
+
+860.611.1
+Beschluss
+05.12.2014
+05.12.2014
+
+Inkrafttreten
+01.01.2015
+01.01.2015
+
+Änderung
+geändert
+geändert
+
+BAG-Fundstelle
 15-6
 15-6
