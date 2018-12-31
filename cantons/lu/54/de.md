@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "54"
 title: "Verordnung über die Massnahmen bei einem grösseren Stellenabbau"
 lang: "de"
-version: "2014-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/54/versions/2256/show_as_json"
+version: "2019-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/54/versions/3353/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9895"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Massnahmen bei einem grösseren Stellenabbau
 
 (Sozialplan)
 
-vom 10.02.2004 (Stand 01.01.2014)
+vom 10.02.2004 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -61,7 +61,7 @@ beschliesst:
 
 ###### § 5
 
-<sup>1</sup> Für alle Massnahmen gemäss den §§ 10 bis 17 besteht ein Maximalanspruch im Gegenwert von zwölf Monatslöhnen.
+<sup>1</sup> Für alle Massnahmen gemäss den §§ 10 bis 17 besteht ein Maximalanspruch im Gegenwert von 13 Monatslöhnen. \*
 
 <sup>2</sup> Vorrang vor allen anderen Massnahmen hat die Unterstützung bei der Suche nach einer neuen Stelle. Die verschiedenen Massnahmen sind kombinier- und kumulierbar.
 
@@ -121,15 +121,15 @@ beschliesst:
 
 <sup>1</sup> Voraussetzung, Anspruch und Höhe der Abfindungsleistungen richten sich nach § 25 des Personalgesetzes vom 26. Juni 2001[^3] sowie nach § 32 der Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^4].
 
-<sup>2</sup> Angestellte, die im Zeitpunkt der Beendigung des Arbeitsverhältnisses das 63. Altersjahr vollendet haben, haben keinen Anspruch auf eine Abfindung. \*
+<sup>2</sup> … \*
 
 ###### § 14 \* Vorzeitige Pensionierung
 
-<sup>1</sup> Für Angestellte, die zum Zeitpunkt der Beendigung des Arbeitsverhältnisses das 58. Altersjahr vollendet haben und sich vorzeitig pensionieren lassen, bezahlt der Kanton der Luzerner Pensionskasse eine freiwillige Eintrittsleistung gemäss dem Reglement der Luzerner Pensionskasse[^5]. Diese soll die Altersrente bei der vorzeitigen Pensionierung höchstens bis zu jenem Betrag erhöhen, welcher der Altersrente entspricht, die der oder die Angestellte erhalten hätte, wenn er oder sie bis zum 63. Altersjahr weitergearbeitet hätte. Die freiwillige Eintrittsleistung darf die Summe von zwölf Monatslöhnen nicht übersteigen. Auf Wunsch der oder des Angestellten kann diese Leistung auch als Abfindung gemäss § 13 ausgerichtet werden. \*
+<sup>1</sup> Für Angestellte, die zum Zeitpunkt der Beendigung des Arbeitsverhältnisses das 60. Altersjahr vollendet haben und sich vorzeitig pensionieren lassen, bezahlt der Kanton der Luzerner Pensionskasse eine freiwillige Eintrittsleistung gemäss dem Reglement der Luzerner Pensionskasse[^5]. Diese soll die Altersrente bei der vorzeitigen Pensionierung höchstens bis zu jenem Betrag erhöhen, welcher der Altersrente entspricht, die der oder die Angestellte erhalten hätte, wenn er oder sie bis zum 65. Altersjahr weitergearbeitet hätte. Die freiwillige Eintrittsleistung darf die Summe eines Jahreslohnes (13 Monatslöhne) nicht übersteigen. Auf Wunsch der oder des Angestellten kann diese Leistung auch als Abfindung gemäss § 13 ausgerichtet werden. \*
 
-<sup>2</sup> Personen gemäss Absatz 1 erhalten neben ihrer Altersrente ab dem 62. Altersjahr die AHV-Ersatzrente gemäss dem Reglement der Luzerner Pensionskasse. § 5 Absatz 1 findet keine Anwendung. \*
+<sup>2</sup> … \*
 
-<sup>3</sup> Die Absätze 1 und 2 gelten sinngemäss auch bei einer Teilpensionierung, welche der Überbrückung des sukzessiven Abbaus des Arbeitspensums dient.
+<sup>3</sup> Absatz 1 gilt sinngemäss auch bei einer Teilpensionierung, welche der Überbrückung des sukzessiven Abbaus des Arbeitspensums dient. \*
 
 ###### § 15 Lohnüberbrückung
 
@@ -208,12 +208,17 @@ G 2004 47
 | Erlass | 10.02.2004 | 01.03.2004 | Erstfassung | G 2004 47 |
 | § 2 Abs. 1 | 20.11.2007 | 01.01.2008 | geändert | G 2007 376 |
 | § 2 Abs. 3 | 20.11.2007 | 01.01.2008 | aufgehoben | G 2007 376 |
+| § 5 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | G 2018-073 |
 | § 8 Abs. 5 | 08.06.2004 | 01.03.2004 | eingefügt | G 2004 329 |
 | § 12 Abs. 1 | 20.11.2007 | 01.01.2008 | geändert | G 2007 376 |
 | § 13 Abs. 2 | 09.03.2010 | 01.04.2010 | geändert | G 2010 55 |
+| § 13 Abs. 2 | 20.11.2018 | 01.01.2019 | aufgehoben | G 2018-073 |
 | § 14 | 08.06.2004 | 01.03.2004 | geändert | G 2004 329 |
 | § 14 Abs. 1 | 03.12.2013 | 01.01.2014 | geändert | G 2013 620 |
+| § 14 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | G 2018-073 |
 | § 14 Abs. 2 | 03.12.2013 | 01.01.2014 | geändert | G 2013 620 |
+| § 14 Abs. 2 | 20.11.2018 | 01.01.2019 | aufgehoben | G 2018-073 |
+| § 14 Abs. 3 | 20.11.2018 | 01.01.2019 | geändert | G 2018-073 |
 | § 15 Abs. 2 | 08.06.2004 | 01.03.2004 | aufgehoben | G 2004 329 |
 | § 16 Abs. 1 | 20.11.2007 | 01.01.2008 | geändert | G 2007 376 |
 | § 16 Abs. 2 | 08.06.2004 | 01.03.2004 | aufgehoben | G 2004 329 |
@@ -236,6 +241,11 @@ G 2004 47
 | 17.12.2010 | 01.01.2011 | § 23 Abs. 2 | geändert | G 2010 394 |
 | 03.12.2013 | 01.01.2014 | § 14 Abs. 1 | geändert | G 2013 620 |
 | 03.12.2013 | 01.01.2014 | § 14 Abs. 2 | geändert | G 2013 620 |
+| 20.11.2018 | 01.01.2019 | § 5 Abs. 1 | geändert | G 2018-073 |
+| 20.11.2018 | 01.01.2019 | § 13 Abs. 2 | aufgehoben | G 2018-073 |
+| 20.11.2018 | 01.01.2019 | § 14 Abs. 1 | geändert | G 2018-073 |
+| 20.11.2018 | 01.01.2019 | § 14 Abs. 2 | aufgehoben | G 2018-073 |
+| 20.11.2018 | 01.01.2019 | § 14 Abs. 3 | geändert | G 2018-073 |
 
 [^1]: SRL Nr. 51
 [^2]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 8, 10, 21 und 23 die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt.
