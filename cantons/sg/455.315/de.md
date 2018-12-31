@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "455.315"
 title: "Verordnung über den Sport-Toto-Fonds"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/455.315/versions/1281/show_as_json"
+version: "2019-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/455.315/versions/2512/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16836"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Sport-Toto-Fonds
 
-vom 08.04.2008 (Stand 01.01.2014)
+vom 08.04.2008 (Stand 01.01.2019)
 
 Die Regierung des Kantons St.Gallen
 
@@ -30,7 +30,7 @@ als Verordnung:[^2]
 <sup>1</sup> Der Kanton St.Gallen führt einen Sport-Toto-Fonds:
 
 - a) zur Förderung des Sports im Kanton St.Gallen;
-- b) zur Unterstützung des Breiten- und Leistungssports in den Verbänden und deren Vereinen sowie der in diesen geleisteten ehrenamtlichen Tätigkeit.
+- b)\* zur Unterstützung des Breiten- und Leistungssports in den Verbänden und deren Vereinen sowie der in diesen geleisteten ehrenamtlichen Tätigkeit. Sportvereinigungen, für die der entsprechende nationale Sportverband eine Aktiengesellschaft als Rechtsform vorschreibt, werden wie Vereine behandelt, soweit die Unterstützung den Nachwuchs betrifft.
 
 <sup>2</sup> Der Fonds dient der Förderung des Sports als einem gemeinnützigen Zweck nach dem Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten vom 8. Juni 1923[^3] und nach der Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Lotterien vom 26. Mai 1937/18. Januar 1944.[^4]
 
@@ -149,6 +149,7 @@ nGS 43–152
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 43–152 | 08.04.2008 | 01.01.2009 |
+| Art. 1, Abs. 1, b) | geändert | 2019-012 | 16.10.2018 | 01.01.2019 |
 | Art. 3, Abs. 2, c<sup>bis</sup>) | eingefügt | 2014-018 | 05.11.2013 | 01.01.2014 |
 | Art. 3, Abs. 2, c<sup>ter</sup>) | eingefügt | 2014-018 | 05.11.2013 | 01.01.2014 |
 | Art. 4, Abs. 1, d) | geändert | 2014-018 | 05.11.2013 | 01.01.2014 |
@@ -163,6 +164,7 @@ nGS 43–152
 | 05.11.2013 | 01.01.2014 | Art. 3, Abs. 2, c<sup>ter</sup>) | eingefügt | 2014-018 |
 | 05.11.2013 | 01.01.2014 | Art. 4, Abs. 1, d) | geändert | 2014-018 |
 | 05.11.2013 | 01.01.2014 | Art. 4, Abs. 1, d<sup>bis</sup>) | eingefügt | 2014-018 |
+| 16.10.2018 | 01.01.2019 | Art. 1, Abs. 1, b) | geändert | 2019-012 |
 
 [^1]: sGS 455.31.
 [^2]: In Vollzug ab 1. Januar 2009.
