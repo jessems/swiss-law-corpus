@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "26b"
 title: "Verordnung über die Informatiksicherheit und über die Nutzung von Informatikmitteln"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/62256/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/62257/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11763"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 über die Informatiksicherheit und über die Nutzung
 von Informatikmitteln
 (Informatiksicherheitsverordnung)
-vom 22. November 2016 (Stand 1. Januar 2017)
+vom 22. November 2016 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 2 Absatz 2, 19 Absatz 3, 20 Absätze 2 und 4 des Informatikgesetzes
@@ -57,8 +57,8 @@ Nr. 26b
 Geltungsbereich
 Diese Verordnung gilt für die kantonale Verwaltung (einschliesslich kantonaler Schulen) und für die Gerichte. Soweit die Sicherheit, die Funktionsfähigkeit, die Vertraulichkeit und die Verfügbarkeit der Informatikmittel betroffen sind, unterstehen ihr auch die
 Behördenmitglieder. Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung Luzern, die Luzerner Pensionskasse, die Lustat Statistik Luzern, der Verkehrsverbund Luzern, die kantonalen Spitäler
-(Luzerner Kantonsspital, Luzerner Psychiatrie), die Pädagogische Hochschule Luzern
-und die Universität.
+(Luzerner Kantonsspital, Luzerner Psychiatrie), die Pädagogische Hochschule Luzern,
+die Universität und die Hochschule Luzern. *
 1
 
 2
@@ -810,18 +810,23 @@ Nr. 26b
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 2 Abs. 1
 
 Beschlussdatum
 22.11.2016
+20.11.2018
 
 Inkrafttreten
 01.01.2017
+01.01.2019
 
 Änderung
 Erstfassung
+geändert
 
 Fundstelle G
 G 2016-54
+G 2018-072
 
 Nr. 26b
 
@@ -830,15 +835,20 @@ Nr. 26b
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 22.11.2016
+20.11.2018
 
 Inkrafttreten
 01.01.2017
+01.01.2019
 
 Element
 Erlass
+§ 2 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 Fundstelle G
 G 2016-54
+G 2018-072
