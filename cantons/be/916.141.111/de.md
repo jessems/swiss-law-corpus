@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "916.141.111"
 title: "Rebbauverordnung"
 lang: "de"
-version: "2011-03-01"
-source: "https://www.lexfind.ch/tolv/100895/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/100898/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19669"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 916.141.111
 
 Rebbauverordnung (RebV)
-vom 29.05.1996 (Stand 01.03.2011)
+vom 29.05.1996 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 1 Absatz 2, Artikel 21 Absatz 3 und Artikel 24 des Gesetzes
@@ -25,11 +25,11 @@ Art. 1 *
 Produktionsregionen *
 1
 In der Produktionsregion Bielersee gelten nebst den in Artikel 2 Absatz 1
-RebG genannten auch die Gemeinden Lüscherz und Vinelz als Rebbaugemeinden.
+RebG genannten auch die Gemeinden Lüscherz, Vinelz und Gals als Rebbaugemeinden. *
 2
 
 In der Produktionsregion Thunersee gelten nebst den in Artikel 2 Absatz 2
-RebG genannten auch sämtliche weiteren Gemeinden mit Seeanstoss und bewilligter Rebfläche sowie die Gemeinden Seftigen und Steffisburg als Rebbaugemeinden.
+RebG genannten auch sämtliche weiteren Gemeinden mit Seeanstoss und bewilligter Rebfläche sowie die Gemeinden Seftigen, Steffisburg und Wilderswil als Rebbaugemeinden. *
 3
 
 Als weitere Produktionsregion wird das übrige Kantonsgebiet bezeichnet.
@@ -81,54 +81,44 @@ Veröffentlichung in der Bernischen Amtlichen Gesetzessammlung besorgt. *
 
 In Fällen zeitlicher Dringlichkeit darf das Inkrafttreten der Beschlüsse mit Zustimmung des LANAT auf den Zeitpunkt der Information der Betroffenen festgesetzt werden. *
 Art. 7a *
-Weinhandelskontrolle *
 1
-Das Kantonale Laboratorium (KL) ist verantwortlich für die Weinhandelskontrolle der Selbsteinkellererinnen und Selbsteinkellerer nach den Bestimmungen
-des Interkantonalen Abkommens vom April/Mai 2003 zur Ausführung koordinierter Kontrollen der Westschweizer Selbsteinkellerer 1).
+…*
+
+Weinhandels- und Weinlesekontrolle *
+
 2
 
-Soweit das KL strafrechtlich relevante Widerhandlungen feststellt, ist es für
-die Einreichung von Strafanzeigen zuständig.
+…*
+
 3
 
-Das LANAT ermöglicht dem KL einen elektronischen Zugriff auf alle Daten der
-Weinlesekontrolle. *
+Das LANAT stellt *
+
+a*
+b*
+
+der Schweizer Weinhandelskontrolle die Kellerblätter elektronisch oder in
+einem Abrufverfahren zur Verfügung,
+dem Bundesamt für Landwirtschaft jährlich den Bericht über die Ergebnisse der Weinlesekontrolle sowie die statistischen Erhebungen zu.
+
 Art. 7b *
 
 …
 
 Art. 7c *
-1
-…*
-
-Gebühren für die Weinhandelskontrolle *
-
-2
 
 …*
 
-3
-
-Kontrollgebühren sind sowohl für die periodischen ordentlichen Kontrollen als
-auch für durch festgestellte Mängel verursachte Nachkontrollen zu entrichten.
-
-1)
-
-BSG 945.5
-
-3
-
-916.141.111
-
-4
-
-Die ordentlichen Kontrollgebühren bemessen sich nach dem Durchschnitt der
-seit 2004 bzw. seit der letzten ordentlichen Kontrolle eingekellerten Weinmenge.
 Art. 8
 Delegation von Rechtssetzungsbefugnissen
 1
 Die Volkswirtschaftsdirektion erlässt nach Anhören der Berufsorganisationen
 Bestimmungen über die Weinlesekontrolle sowie über das Flächeninventar.
+
+3
+
+916.141.111
+
 Art. 9
 Übergangsrecht
 1
@@ -193,6 +183,15 @@ Beschluss
 15.12.2010
 15.12.2010
 15.12.2010
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
 
 Inkrafttreten
 01.08.1996
@@ -220,6 +219,15 @@ Inkrafttreten
 01.03.2011
 01.03.2011
 01.03.2011
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
@@ -247,6 +255,15 @@ Art. 7b
 Art. 7c
 Art. 7c Abs. 1
 Art. 7c Abs. 2
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 7a
+Art. 7a Abs. 1
+Art. 7a Abs. 2
+Art. 7a Abs. 3
+Art. 7a Abs. 3, a
+Art. 7a Abs. 3, b
+Art. 7c
 
 Änderung
 Erstfassung
@@ -273,6 +290,15 @@ eingefügt
 aufgehoben
 Titel geändert
 aufgehoben
+aufgehoben
+geändert
+geändert
+Titel geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
 aufgehoben
 
 BAG-Fundstelle
@@ -301,6 +327,15 @@ BAG-Fundstelle
 11-5
 11-5
 11-5
+18-086
+18-086
+18-086
+18-086
+18-086
+18-086
+18-086
+18-086
+18-086
 
 5
 
@@ -312,6 +347,8 @@ Erlass
 Ingress
 Art. 1
 Art. 1
+Art. 1 Abs. 1
+Art. 1 Abs. 2
 Art. 2
 Art. 2
 Art. 3
@@ -325,8 +362,15 @@ Art. 7 Abs. 2
 Art. 7 Abs. 3
 Art. 7a
 Art. 7a
+Art. 7a
+Art. 7a Abs. 1
+Art. 7a Abs. 2
 Art. 7a Abs. 3
+Art. 7a Abs. 3
+Art. 7a Abs. 3, a
+Art. 7a Abs. 3, b
 Art. 7b
+Art. 7c
 Art. 7c
 Art. 7c
 Art. 7c Abs. 1
@@ -339,6 +383,8 @@ Beschluss
 23.01.2008
 27.11.2002
 15.12.2010
+14.11.2018
+14.11.2018
 27.11.2002
 15.12.2010
 27.11.2002
@@ -352,10 +398,17 @@ Beschluss
 25.05.2005
 25.05.2005
 15.12.2010
+14.11.2018
+14.11.2018
+14.11.2018
 15.12.2010
+14.11.2018
+14.11.2018
+14.11.2018
 15.12.2010
 25.05.2005
 15.12.2010
+14.11.2018
 15.12.2010
 15.12.2010
 23.01.2008
@@ -366,6 +419,8 @@ Inkrafttreten
 01.04.2008
 01.02.2003
 01.03.2011
+01.01.2019
+01.01.2019
 01.02.2003
 01.03.2011
 01.02.2003
@@ -379,10 +434,17 @@ Inkrafttreten
 01.09.2005
 01.09.2005
 01.03.2011
+01.01.2019
+01.01.2019
+01.01.2019
 01.03.2011
+01.01.2019
+01.01.2019
+01.01.2019
 01.03.2011
 01.09.2005
 01.03.2011
+01.01.2019
 01.03.2011
 01.03.2011
 01.04.2008
@@ -396,6 +458,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 Titel geändert
@@ -406,10 +470,17 @@ geändert
 geändert
 eingefügt
 Titel geändert
+Titel geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+eingefügt
 eingefügt
 aufgehoben
 eingefügt
 Titel geändert
+aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
@@ -420,6 +491,8 @@ BAG-Fundstelle
 08-18
 03-6
 11-5
+18-086
+18-086
 03-6
 11-5
 03-6
@@ -433,10 +506,17 @@ BAG-Fundstelle
 05-57
 05-57
 11-5
+18-086
+18-086
+18-086
 11-5
+18-086
+18-086
+18-086
 11-5
 05-57
 11-5
+18-086
 11-5
 11-5
 08-18
