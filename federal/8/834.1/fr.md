@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain (Loi sur les allocations pour perte de gain, LAPG)"
 short: "LAPG"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20180101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ en cas de service et de maternité
 834.1
 
 (Loi sur les allocations pour perte de gain, LAPG)1
-du 25 septembre 1952 (Etat le 1er janvier 2018)
+du 25 septembre 1952 (Etat le 1er janvier 2019)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 59, al. 42, 61, al. 43, 116, al. 3 et 4, 1224 et 1235 de la Constitution6,7
@@ -471,9 +471,9 @@ Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er
 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 Introduit par le ch. I de la LF du 3 oct. 1975, en vigueur depuis le 1er janv. 1976
 (RO 1976 57; FF 1975 I 1209).
-Montant selon art. 7 al. 1 de l’O 15 du 15 oct. 2014 sur les adaptations à l’évolution des
+Montant selon l’art. 7 al. 1 de l’O 19 du 21 sept. 2018 sur les adaptations à l’évolution des
 salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le
-1er janv. 2015 (RO 2014 3335).
+1er janv. 2019 (RO 2018 3527).
 Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005
 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 
@@ -644,9 +644,9 @@ d’adoption et prélever, pour le financement de ces prestations, des cotisatio
 59
 60
 
-Montant selon art. 7 al. 2 de l’O 15 du 15 oct. 2014 sur les adaptations à l’évolution des
+Montant selon l’art. 7 al. 2 de l’O 19 du 21 sept. 2018 sur les adaptations à l’évolution des
 salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le
-1er janv. 2015 (RO 2014 3335).
+1er janv. 2019 (RO 2018 3527).
 RS 831.20
 RS 832.10
 RS 832.20
@@ -828,8 +828,7 @@ LPPCi77;
 
 b.
 
-non-respect des prescriptions relatives à l’autorisation d’interventions en
-faveur de la collectivité au sens de l’art. 27a, al. 1, let. b, LPPCi;
+non-respect des prescriptions relatives à l’autorisation d’interventions en faveur de la collectivité au sens de l’art. 27a, al. 1, let. b, LPPCi;
 
 c.
 
@@ -855,23 +854,23 @@ Organes et dispositions applicables
 1 L’application de la présente loi incombe aux organes de l’assurance-vieillesse et
 
 survivants, avec la collaboration des états-majors et unités militaires. Pour la protection civile, l’exécution a lieu en collaboration avec les comptables des organismes de
-protection; pour le service civil, en collaboration avec l’organe d’exécution du
-service civil et les établissements d’affectation.79
-2 A moins que la présente loi n’en dispose autrement, les dispositions de la LAVS80
+protection; pour le service civil, en collaboration avec l’Office fédéral du service
+civil79 et les établissements d’affectation.80
+2 A moins que la présente loi n’en dispose autrement, les dispositions de la LAVS81
 concernant les employeurs, les caisses de compensation, le règlement des comptes et
 des paiements, la comptabilité, la révision des caisses et le contrôle des employeurs,
 la Centrale de compensation et le numéro d’assuré sont applicables par analogie. La
 responsabilité des organes de l’AVS, au sens de l’art. 49 LAVS, est réglée à l’art. 78
-LPGA81, ainsi qu’aux art. 52, 70 et 71a LAVS, qui s’appliquent par analogie.82
-
+LPGA82, ainsi qu’aux art. 52, 70 et 71a LAVS, qui s’appliquent par analogie.83
 76
 77
 78
 79
-
 80
+
 81
 82
+83
 
 12
 
@@ -879,6 +878,8 @@ Introduit par le ch. II 2 de la LF du 27 sept. 2013, en vigueur depuis le 1er f�
 (RO 2015 187; FF 2013 1875).
 RS 520.1
 RS 172.021
+La désignation de l’unité administrative a été adaptée au 1er janv. 2019 en application de
+l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1).
 Phrase introduite par l’art. 93 de la LF du 23 mars 1962 sur la protection civile
 (RO 1962 1127; FF 1961 II 693). Nouvelle teneur selon le ch. II 2 de la LF du
 3 oct. 2008, en vigueur depuis le 1er avr. 2009 (RO 2009 1093; FF 2008 2379).
@@ -894,51 +895,51 @@ L sur les allocations pour perte de gain
 3 En dérogation à l’art. 78 LPGA, la responsabilité des comptables des états-majors
 
 et des unités est soumise à la loi fédérale du 3 février 1995 sur l’armée et
-l’administration militaire83, celle des comptables des organismes de protection
-civile, à la loi du 17 juin 1994 sur la protection civile84.85
-Art. 2286
+l’administration militaire84, celle des comptables des organismes de protection
+civile, à la loi du 17 juin 1994 sur la protection civile85.86
+Art. 2287
 
 Couverture des frais d’administration
 
 Pour couvrir leurs frais d’administration, les caisses de compensation prélèvent sur
 leurs affiliés (employeurs, personnes exerçant une activité lucrative indépendante et
-personnes n’exerçant aucune activité lucrative) des contributions aux frais d’administration. Des subsides, prélevés sur le fonds de compensation du régime des allocations pour perte de gain87, peuvent en outre être accordés aux caisses de compensation, pour leurs frais d’administration. L’art. 69 LAVS88 est applicable.
+personnes n’exerçant aucune activité lucrative) des contributions aux frais d’administration. Des subsides, prélevés sur le fonds de compensation du régime des allocations pour perte de gain88, peuvent en outre être accordés aux caisses de compensation, pour leurs frais d’administration. L’art. 69 LAVS89 est applicable.
 Art. 23
 
-Surveillance de la Confédération (art. 76 LPGA89)90
+Surveillance de la Confédération (art. 76 LPGA90)91
 
-1 L’art. 72 LAVS91 est applicable par analogie.92
-2 La Commission fédérale de l’assurance-vieillesse et survivants et invalidité93, …94,
+1 L’art. 72 LAVS92 est applicable par analogie.93
+2 La Commission fédérale de l’assurance-vieillesse et survivants et invalidité94, …95,
 
 institue dans son sein une sous-commission chargée de donner son avis au Conseil
 fédéral sur l’exécution et le développement ultérieur des dispositions sur les allocations pour perte de gain. La sous-commission a le droit de présenter, de sa propre
 initiative, des propositions au Conseil fédéral.
 
-83
 84
-
 85
 
 86
-87
 
+87
 88
+
 89
 90
-
 91
-92
 
+92
 93
+
 94
+95
 
 RS 510.10
 [RO 1994 2626, 1995 1227 annexe ch. 9, 1996 1445 annexe ch. 14. RO 2003 4187 art. 76
 ch. 1]. Voir actuellement la LF du 4 oct. 2002 sur la protection de la population et sur la
 protection civile (RS 520.1).
 Introduit par le ch. 14 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit
-des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II
-181 888, 1994 V 897, 1999 4168).
+des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
+FF 1991 II 181 888, 1994 V 897, 1999 4168).
 Nouvelle teneur selon le ch. I de la LF du 6 mars 1959, en vigueur depuis le
 1er janv. 1960 (RO 1959 589; FF 1958 II 1349).
 Nouvelle dénomination selon le ch. II let. a de la LF du 18 déc. 1968, en vigueur depuis le
@@ -968,11 +969,11 @@ Chapitre 3
 
 Contentieux et dispositions pénales
 
-Art. 2495
+Art. 2496
 
 Particularités du contentieux
 
-1 En dérogation à l’art. 58, al. 1, LPGA96, les décisions et les décisions sur opposi-
+1 En dérogation à l’art. 58, al. 1, LPGA97, les décisions et les décisions sur opposi-
 
 tion prises par les caisses cantonales de compensation peuvent faire l’objet d’un
 recours au tribunal des assurances du canton où la caisse de compensation a son
@@ -982,132 +983,121 @@ siège.
 recours interjetés par les personnes résidant à l’étranger. Le Conseil fédéral peut
 prévoir que cette compétence est attribuée au tribunal des assurances du canton dans
 lequel l’employeur de l’assuré a son domicile ou son siège. L’art. 85bis, al. 2 et 3,
-LAVS97 est applicable par analogie.98
+LAVS98 est applicable par analogie.99
 Art. 25
 
 Dispositions pénales
 
-Les art. 87 à 91 LAVS99 sont applicables aux personnes qui violent les dispositions
+Les art. 87 à 91 LAVS100 sont applicables aux personnes qui violent les dispositions
 de la présente loi d’une manière qualifiée dans les articles précités.
 
 Chapitre 4
 
 Le financement
 
-Art. 26100
+Art. 26101
 
 Principe
 
 Les prestations prévues par la présente loi sont couvertes par:
+
+96
+
 a.
 
-les suppléments aux cotisations dues au titre de la LAVS101;
+les suppléments aux cotisations dues au titre de la LAVS102;
 
 b.
 
 les ressources tirées du fonds de compensation du régime des allocations
 pour perte de gain.
 
-Art. 27102
-
-Suppléments aux cotisations de l’assurance-vieillesse et survivants
-
-1 Les assurés et les employeurs visés aux art. 3 et 12 LAVS103 sont soumis à
-
-l’obligation de payer des cotisations, à l’exception des personnes assurées selon
-l’art. 2 LAVS.104
-95
-
-96
-97
-98
-99
-100
-101
-102
-103
-
-14
-
 Nouvelle teneur selon le ch. 14 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
 du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;
 FF 1991 II 181 888, 1994 V 897, 1999 4168).
+97
 RS 830.1
+98
 RS 831.10
+99
 Nouvelle teneur selon le ch. 113 de l’annexe à la loi du 17 juin 2005 sur le TAF, en
 vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-RS 831.10
-Nouvelle teneur selon le ch. I de la LF du 6 mars 1959 en vigueur depuis le 1er janv. 1960
+100 RS 831.10
+101 Nouvelle teneur selon le ch. I de la LF du 6 mars 1959 en vigueur depuis le 1er janv. 1960
 (RO 1959 589; FF 1958 II 1349).
-RS 831.10
-Nouvelle teneur selon le ch. I de la LF du 6 mars 1959 en vigueur depuis le 1er janv. 1960
-(RO 1959 589; FF 1958 II 1349).
-RS 831.10
+102 RS 831.10
+
+14
 
 L sur les allocations pour perte de gain
 
+Art. 27103
+
 834.1
 
+Suppléments aux cotisations de l’assurance-vieillesse et survivants
+
+1 Les assurés et les employeurs visés aux art. 3 et 12 LAVS104 sont soumis à
+
+l’obligation de payer des cotisations, à l’exception des personnes assurées selon
+l’art. 2 LAVS.105
 2 Les dispositions de la LAVS sont applicables par analogie à la fixation des coti-
 
 sations. Le Conseil fédéral en établit le montant en tenant compte de l’art. 28. La
 cotisation perçue sur le revenu d’une activité lucrative ne peut dépasser 0,5 %. Les
 assurés n’exerçant aucune activité lucrative paient une cotisation en fonction de leur
-condition sociale. La cotisation minimale ne peut être supérieure à 21 francs par
-an.105 La cotisation maximale correspond à 50 fois la cotisation minimale. Les
-cotisations de ces assurés et les cotisations calculées selon le barème dégressif sont
-échelonnées de la même manière que les cotisations dues à l’assurance-vieillesse et
+condition sociale. La cotisation minimale ne peut être supérieure à 21 francs106 par
+an. La cotisation maximale correspond à 50 fois la cotisation minimale. Les cotisations de ces assurés et les cotisations calculées selon le barème dégressif sont échelonnées de la même manière que les cotisations dues à l’assurance-vieillesse et
 survivants. En l’occurrence, il y a lieu de maintenir le rapport entre le taux en pour
 cent mentionné ci-dessus et le taux de cotisation non réduit fixé à l’art. 8, al. 1,
-LAVS. L’art. 9bis LAVS est applicable par analogie.106
+LAVS. L’art. 9bis LAVS est applicable par analogie.107
 3 Les cotisations sont perçues sous la forme d’un supplément aux cotisations de l’as-
 
-surance-vieillesse et survivants. Les art. 11 et 14 à 16 LAVS, y compris les dérogations à la LPGA107, sont applicables par analogie.108 109
-Art. 28110
+surance-vieillesse et survivants. Les art. 11 et 14 à 16 LAVS, y compris les dérogations à la LPGA108, sont applicables par analogie.109 110
+Art. 28111
 
 Fonds de compensation du régime des allocations pour perte de gain
 
-1 Un fonds indépendant est crée sous la dénomination de «Fonds de compensation
+1 Un fonds est créé sous la dénomination «Fonds de compensation du régime des
 
-du régime des allocations pour perte de gain»; il est crédité ou débité de toutes les
-ressources et prestations prévues par la présente loi.
-2 Les recettes et les dépenses du régime des allocations pour perte de gain doivent
+allocations pour perte de gain» (Fonds de compensation du régime des APG); il est
+crédité ou débité de toutes les ressources et prestations prévues par la présente loi.
+2 Les avoirs du fonds en liquidités et en placements ne doivent pas, en règle géné-
 
-faire l’objet d’une comptabilité et d’un bilan séparés.
-3 Les avoirs du fonds en liquidités et en placements ne doivent pas, en principe, être
+rale, être inférieurs à 50 % des dépenses annuelles.
+3 L’administration du Fonds de compensation du régime des APG est régie par la loi
 
-inférieurs à 50 % des dépenses annuelles.
-4 Le fonds est administré par les mêmes organes que le Fonds de compensation de
+du 16 juin 2017 sur les fonds de compensation112.
 
-l’assurance-vieillesse et survivants. L’art. 110 LAVS111 est applicable par analogie.
-
+103
 104
 105
-
 106
+
 107
 108
-
 109
 110
-111
 
+Nouvelle teneur selon le ch. I de la LF du 6 mars 1959 en vigueur depuis le 1er janv. 1960
+(RO 1959 589; FF 1958 II 1349).
+RS 831.10
 Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 17 juin 2011 (Amélioration de la
 mise en oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
-Nouveau montant selon l’art. 9 de l’O 15 du 15 oct. 2014 sur les adaptations à l’évolution
-des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur du
-1er janv. 2016 au 31 déc. 2020 (RO 2015 3079).
+Montant selon l’art. 9 de l’O 19 du 21 sept. 2018 sur les adaptations à l’évolution des
+salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le
+1er janv. 2019 (RO 2018 3527).
 Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 17 juin 2011 (Amélioration de la
 mise en oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 RS 830.1
-Nouvelle teneur de la phrase selon le ch. 14 de l’annexe à la LF du 6 oct. 2000 sur la
-partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003
-(RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-Introduit par le ch. VII de la LF du 4 oct. 1968 modifiant la loi sur l’AVS, en vigueur
-depuis le 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 13 juin 2008 sur l’assainissement de
-l’AI, en vigueur depuis le 1er janv. 2011 (RO 2010 3835; FF 2005 4377).
-RS 831.10
+
+Introduit par le ch. VII de la LF du 4 oct. 1968 modifiant la loi sur l’AVS (RO 1969 120;
+FF 1968 I 627). Nouvelle teneur de la phrase selon le ch. 14 de l’annexe à la LF du
+6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le
+1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+111 Nouvelle teneur selon le ch. II 6 de l’annexe à la L du 16 juin 2017 sur les fonds de
+compensation, en vigueur depuis le 1er janv. 2019 (RO 2017 7563; FF 2016 271).
+112 RS 830.2
 
 15
 
@@ -1115,8 +1105,8 @@ RS 831.10
 
 Allocations pour perte de gain
 
-Chapitre 5112 Relation avec le droit européen
-Art. 28a113
+Chapitre 5113 Relation avec le droit européen
+Art. 28a114
 1 Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité
 
 sociale de la Suisse ou d’un ou de plusieurs Etats de l’Union européenne et qui sont
@@ -1125,23 +1115,23 @@ l’Union européenne, ainsi que pour les membres de la famille et les survivant
 ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de
 l’annexe II, section A, de l’Accord du 21 juin 1999 entre la Confédération suisse,
 d’une part, et la Communauté européenne et ses Etats membres, d’autre part, sur la
-libre circulation des personnes114 (accord sur la libre circulation des personnes) sont
+libre circulation des personnes115 (accord sur la libre circulation des personnes) sont
 applicables aux prestations comprises dans le champ d’application de la présente loi:
 a.
 
-le règlement (CE) no 883/2004115;
+le règlement (CE) no 883/2004116;
 
 b.
 
-le règlement (CE) no 987/2009116;
+le règlement (CE) no 987/2009117;
 
 c.
 
-le règlement (CEE) no 1408/71117;
+le règlement (CEE) no 1408/71118;
 
 d.
 
-le règlement (CEE) no 574/72118.
+le règlement (CEE) no 574/72119.
 
 2 Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité
 
@@ -1149,18 +1139,18 @@ sociale de la Suisse, de l’Islande, de la Norvège ou du Liechtenstein et qui 
 ressortissants suisses ou des ressortissants de l’Islande, de la Norvège ou du Liechtenstein, ou qui résident en tant que réfugiés ou apatrides en Suisse ou sur le territoire de l’Islande, de la Norvège ou du Liechtenstein, ainsi que pour les membres de
 la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui
 lie la Suisse en vertu de l’appendice 2 de l’annexe K de la Convention du 4 janvier
-1960 instituant l’Association européenne de libre-échange119 (convention AELE)
-112
+1960 instituant l’Association européenne de libre-échange120 (convention AELE)
 113
-
 114
+
 115
 116
 117
-
 118
 
 119
+
+120
 
 16
 
@@ -1217,37 +1207,37 @@ est adoptée.
 Communauté européenne», «Etats de l’Union européenne» et «Etats de la Communauté européenne» figurant dans la présente loi désignent les Etats auxquels
 s’applique l’accord sur la libre circulation des personnes.
 
-Chapitre 6120
-Art. 29121
+Chapitre 6121
+Art. 29122
 
 Dispositions finales et transitoires
 Dispositions applicables
 
-Les dispositions de la LAVS122 concernant le traitement de données personnelles,
+Les dispositions de la LAVS123 concernant le traitement de données personnelles,
 l’effet suspensif et la prise en charge des frais et taxes postales sont applicables par
 analogie.
-Art. 29a123
+Art. 29a124
 
 Communication de données
 
 1 Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, des données
 
 peuvent être communiquées dans des cas d’espèce et sur demande écrite et motivée,
-en dérogation à l’art. 33 LPGA124, aux autorités chargées d’appliquer la loi fédérale
-du 12 juin 1959 sur l’exemption de l’obligation de servir125, conformément à
+en dérogation à l’art. 33 LPGA125, aux autorités chargées d’appliquer la loi fédérale
+du 12 juin 1959 sur l’exemption de l’obligation de servir126, conformément à
 l’art. 24 de ladite loi.
-2 Au surplus, l’art. 50a LAVS126, y compris ses dérogations à la LPGA, est applica-
+2 Au surplus, l’art. 50a LAVS127, y compris ses dérogations à la LPGA, est applica-
 
 ble par analogie.
-Art. 30127
-120
+
 121
 122
 123
-
 124
+
 125
 126
+127
 
 Anciennement chap. 5
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le
@@ -1266,8 +1256,9 @@ RS 831.10
 
 Allocations pour perte de gain
 
-Art. 31128
-Art. 32129
+Art. 30128
+Art. 31129
+Art. 32130
 Art. 33
 
 Adaptation des décrets cantonaux et des règlements des caisses
@@ -1279,11 +1270,11 @@ Art. 34
 Entrée en vigueur et exécution
 
 1 La présente loi entre en vigueur le 1er janvier 1953.
-2 …130
+2 …131
 3 Le Conseil fédéral est chargé de l’exécution de la présente loi; il édictera les dispositions nécessaires.
 
-Dispositions finales de la modification du 20 mars 1981131
-Dispositions finales de la modification du 3 octobre 2003132
+Dispositions finales de la modification du 20 mars 1981132
+Dispositions finales de la modification du 3 octobre 2003133
 1. Allocations aux personnes faisant du service
 1 Les nouvelles dispositions s’appliquent à tous les services accomplis après l’entrée
 
@@ -1293,17 +1284,14 @@ en vigueur de la présente modification.
 termine qu’après l’entrée en vigueur de la présente modification, seuls les nouveaux
 taux des allocations sont applicables. La période décomptée par le comptable est
 déterminante.
-2. Allocation de maternité
-Les nouvelles dispositions s’appliquent également si l’accouchement est intervenu
-dans les 98 jours précédant l’entrée en vigueur de la présente modification. L’octroi
-des prestations intervient toutefois au plus tôt à l’entrée en vigueur de celle-ci, et
-127
+
 128
 129
 130
 131
-
 132
+
+133
 
 18
 
@@ -1324,8 +1312,13 @@ L sur les allocations pour perte de gain
 
 834.1
 
+2. Allocation de maternité
+Les nouvelles dispositions s’appliquent également si l’accouchement est intervenu
+dans les 98 jours précédant l’entrée en vigueur de la présente modification. L’octroi
+des prestations intervient toutefois au plus tôt à l’entrée en vigueur de celle-ci, et
 uniquement pour la période non encore écoulée du droit aux allocations prévu à
 l’art. 16d.
+
 3. Contrats d’assurance
 1 Les dispositions de contrats d’assurance qui prévoient des indemnités journalières
 
