@@ -5,27 +5,27 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/419_429_439"
 title: "Ordonnance du 26 mai 1961 concernant l'assurance-vieillesse, survivants et invalidité facultative (OAF)"
 short: "OAF"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20130101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance
-concernant l’assurance-vieillesse, survivants
-et invalidité facultative
+concernant l’assurance-vieillesse, survivants et
+invalidité facultative
 
 831.111
 
 (OAF)1
-du 26 mai 1961 (Etat le 1er janvier 2013)
+du 26 mai 1961 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
-vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
-des assurances sociales (LPGA)2,
-vu l’art. 154, al. 2, de la loi fédérale du 20 décembre 1946
-sur l’assurance-vieillesse et survivants3 (LAVS),
-vu l’art. 86, al. 2, de la loi fédérale du 19 juin 1959
-sur l’assurance-invalidité4 (LAI),5
+vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des
+assurances sociales (LPGA)2,
+vu l’art. 154, al. 2, de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse
+et survivants3 (LAVS),
+vu l’art. 86, al. 2, de la loi fédérale du 19 juin 1959 sur l’assurance-invalidité4
+(LAI),5
 arrête:
 
 A. Dispositions générales
@@ -44,6 +44,10 @@ Les représentations suisses prêtent leur concours pour l’application de l’
 facultative. Elles servent au besoin d’intermédiaire entre les assurés et la caisse de
 compensation et peuvent être appelées notamment à remplir les tâches suivantes
 pour les personnes relevant de leur circonscription consulaire:
+a.
+
+renseigner sur l’existence de l’assurance facultative;
+
 RO 1961 429
 1
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001
@@ -58,7 +62,7 @@ RS 831.20
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3716).
 6
-Abrogé par le ch. I de l’O du 18 oct. 2000, avec effet au 1er avril 2001 (RO 2000 2828).
+Abrogé par le ch. I de l’O du 18 oct. 2000, avec effet au 1er avr. 2001 (RO 2000 2828).
 7
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2828).
@@ -69,14 +73,9 @@ Nouvelle teneur selon le ch. I de l’O du 16 mars 2007, en vigueur depuis le 1e
 1
 
 831.111
+b.
 
 Assurance-vieillesse et survivants, assurance invalidité
-
-a.
-
-renseigner sur l’existence de l’assurance facultative;
-
-b.
 
 recevoir les déclarations d’adhésion et les transmettre à la caisse de compensation;
 
@@ -114,7 +113,15 @@ s’assurer facultativement les personnes qui remplissent les conditions
 d’assurance de l’art. 2, al. 1, LAVS, y compris celles qui sont assujetties à l’AVS
 obligatoire pour une partie de leur revenu.
 
-2 ...14
+2 …14
+
+Art. 815
+
+Délai et modalités d’adhésion
+
+1 La déclaration d’adhésion à l’assurance facultative doit être déposée en la forme
+
+écrite auprès de la caisse de compensation ou, subsidiairement, auprès de la repré-
 
 9
 10
@@ -122,6 +129,7 @@ obligatoire pour une partie de leur revenu.
 12
 13
 14
+15
 
 2
 
@@ -130,24 +138,20 @@ Voir toutefois les disp. fin. de cette mod. à la fin du texte.
 Nouvelle teneur selon le ch. I de l’O du 16 mars 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 1359). Voir toutefois les disp. fin. de cette mod. à la fin du texte.
 Abrogé par le ch. III de l’O du 11 oct. 1972, avec effet au 1er janv. 1973 (RO 1972 2560).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er avril 2001
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er avr. 2001
 (RO 2000 2828).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er avril 2001
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er avr. 2001
 (RO 2000 2828).
-Introduit par le ch. I de l’O du 7 avril 2004 (RO 2004 2027). Abrogé par le ch. II 1 de
-l’O du 2 nov. 2005, avec effet au 1er avril 2006 (RO 2006 923).
+Introduit par le ch. I de l’O du 7 avr. 2004 (RO 2004 2027). Abrogé par le ch. II 1 de
+l’O du 2 nov. 2005, avec effet au 1er avr. 2006 (RO 2006 923).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er avr. 2001
+(RO 2000 2828).
 
-Assurance-vieillesse, survivants et invalidité facultative
-
-Art. 815
+Assurance-vieillesse, survivants et invalidité facultative. O
 
 831.111
 
-Délai et modalités d’adhésion
-
-1 La déclaration d’adhésion à l’assurance facultative doit être déposée en la forme
-
-écrite auprès de la caisse de compensation ou, subsidiairement, auprès de la représentation compétente dans un délai d’un an à compter de la sortie de l’assurance
+sentation compétente dans un délai d’un an à compter de la sortie de l’assurance
 obligatoire. Passé ce délai, il n’est plus possible d’adhérer à l’assurance facultative.16
 2 L’adhésion prend effet dès la sortie de l’assurance obligatoire.
 
@@ -172,7 +176,6 @@ Exclusion
 
 1 Les assurés sont exclus de l’assurance facultative:
 
-15
 16
 17
 18
@@ -180,6 +183,7 @@ Exclusion
 20
 21
 22
+23
 
 a.
 
@@ -191,30 +195,31 @@ b.
 s’ils n’ont pas payé les intérêts moratoires (art. 18) au 31 décembre de
 l’année civile qui suit l’année au cours de laquelle la décision fixant ces intérêts est entrée en force;
 
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er avril 2001
-(RO 2000 2828).
+c.
+
+s’ils n’ont pas remis les justificatifs qui leur ont été demandés à la caisse de
+compensation au 31 décembre de l’année qui suit l’année de cotisation.23
+
 Nouvelle teneur selon le ch. I de l’O du 16 mars 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 1359).
 Abrogé par le ch. I de l’O du 29 nov. 1995, avec effet au 1er janv. 1997 (RO 1996 686).
-Abrogé par le ch. I de l’O du 18 oct. 2000, avec effet au 1er avril 2001 (RO 2000 2828).
+Abrogé par le ch. I de l’O du 18 oct. 2000, avec effet au 1er avr. 2001 (RO 2000 2828).
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2828).
 Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
 (RO 1996 686).
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2828).
-Nouvelle teneur selon le ch. I de l’ACF du 3 avril 1964, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’ACF du 3 avr. 1964, en vigueur depuis le
 1er janv. 1964 (RO 1964 332).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 1359). Voir toutefois les disp. fin. de cette mod. à la fin du texte.
 
 3
 
 831.111
-c.
 
 Assurance-vieillesse et survivants, assurance invalidité
-
-s’ils n’ont pas remis les justificatifs qui leur ont été demandés à la caisse de
-compensation au 31 décembre de l’année qui suit l’année de cotisation.23
 
 2 Avant l’expiration du délai, la caisse de compensation adressera à l’assuré sous pli
 
@@ -251,7 +256,6 @@ hommes.29
 ait versé des cotisations équivalant au moins au double de la cotisation minimale de
 l’art. 13b:
 
-23
 24
 25
 26
@@ -261,8 +265,14 @@ l’art. 13b:
 
 4
 
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 1359). Voir toutefois les disp. fin. de cette mod. à la fin du texte.
+a.
+
+les conjoints sans activité lucrative d’assurés exerçant une activité lucrative;
+
+b.
+
+les personnes qui travaillent dans l’entreprise de leur conjoint si elles ne touchent aucun salaire en espèces.
+
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2828).
 Nouvelle teneur selon le ch. I de l’O du 16 mars 2007, en vigueur depuis le 1er janv. 2008
@@ -278,15 +288,7 @@ Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1e
 
 831.111
 
-Assurance-vieillesse, survivants et invalidité facultative
-
-a.
-
-les conjoints sans activité lucrative d’assurés exerçant une activité lucrative;
-
-b.
-
-les personnes qui travaillent dans l’entreprise de leur conjoint si elles ne touchent aucun salaire en espèces.
+Assurance-vieillesse, survivants et invalidité facultative. O
 
 Art. 13b30
 
@@ -294,31 +296,32 @@ Taux de cotisation AVS/AI
 
 1 Les cotisations des assurés exerçant une activité lucrative sont égales à 9,8 % du
 
-revenu déterminant. Les assurés doivent payer au moins la cotisation minimale de
-914 francs par an.
+revenu déterminant. Les assurés doivent payer au moins la cotisation minimum de
+922 francs par an.
 2 Les assurés n’exerçant aucune activité lucrative paient une cotisation comprise
-entre 914 francs et 22 850 francs par an, déterminée sur la base de leur fortune et du
+entre 922 francs et 23 050 francs par an, déterminée sur la base de leur fortune et le
 revenu acquis sous forme de rente. La cotisation se calcule comme suit:
-Fortune ou revenu annuel acquis sous forme
-de rente, multiplié par 20
+Fortune ou revenu annuel acquis
+sous forme de rente, multiplié par 20
 
 Cotisation annuelle
 (AVS + AI)
-
-fr.
-
-fr.
 
 Supplément pour chaque tranche
 supplémentaire de 50 000 francs de
 fortune ou de revenu acquis sous forme
 de rente, multiplié par 20
+
 fr.
 
-914
+fr.
+
+fr.
+
+922
 980
 3 332
-22 850
+23 050
 
 –
 98
@@ -352,28 +355,30 @@ est arrondi au demi pour cent supérieur ou inférieur le plus rapproché.
 
 annuel moyen de l’année de cotisation définie à l’al. 1. Le cours est fixé par la caisse
 de compensation.
-
-30
-31
-32
-
-Introduit par le ch. I de l’O du 18 oct. 2000 (RO 2000 2828). Nouvelle teneur selon le
-ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6337).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 1359).
-RS 831.101
-
-5
-
-831.111
 Art. 14a33
-
-Assurance-vieillesse et survivants, assurance invalidité
 
 Acomptes
 
 Les assurés peuvent payer périodiquement des acomptes pendant l’année de cotisation.
+30
+31
+32
+33
+
+Introduit par le ch. I de l’O du 18 oct. 2000 (RO 2000 2828). Nouvelle teneur selon le
+ch. I de l’O du 21 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3531).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 1359).
+RS 831.101
+Introduit par le ch. I de l’O du 16 mars 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 1359).
+
+5
+
+831.111
 Art. 14b34
+
+Assurance-vieillesse et survivants, assurance invalidité
 
 Fixation des cotisations, solde et délai de paiement
 
@@ -404,7 +409,8 @@ Paiement des cotisations
 
 sursis jusqu’au moment où le transfert est possible. Si le risque se réalise pendant le
 sursis, les cotisations non prescrites sont compensées par les arrérages de rente.40
-33
+4 …41
+
 34
 35
 36
@@ -412,16 +418,15 @@ sursis, les cotisations non prescrites sont compensées par les arrérages de re
 38
 39
 40
+41
 
 6
 
 Introduit par le ch. I de l’O du 16 mars 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 1359).
-Introduit par le ch. I de l’O du 16 mars 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 1359).
-Introduit par le ch. I de l’ACF du 3 avril 1964 (RO 1964 332). Abrogé par le ch. I de
+Introduit par le ch. I de l’ACF du 3 avr. 1964 (RO 1964 332). Abrogé par le ch. I de
 l’O du 18 oct. 2000, avec effet au 1er janv. 2001 (RO 2000 2828).
-Introduit par le ch. II 3 de l’O du 5 avril 1978 (RO 1978 420). Abrogé par le ch. I de l’O
+Introduit par le ch. II 3 de l’O du 5 avr. 1978 (RO 1978 420). Abrogé par le ch. I de l’O
 du 18 oct. 2000, avec effet au 1er janv. 2001 (RO 2000 2828).
 Abrogé par le ch. I de l’O du 16 mars 2007, avec effet au 1er janv. 2008 (RO 2007 1359).
 Nouvelle teneur selon le ch. I de l’O du 15 oct. 1975, en vigueur depuis le 1er janv. 1976
@@ -430,14 +435,13 @@ Nouvelle teneur selon le ch. I de l’O du 16 mars 2007, en vigueur depuis le 1e
 (RO 2007 1359). Voir toutefois les disp. fin. de cette mod. à la fin du texte.
 Nouvelle teneur selon le ch. I de l’O du 16 mars 2007, avec effet au 1er janv. 2008
 (RO 2007 1359).
+Abrogé par le ch. I de l’O du 7 juil. 1982, avec effet au 1er janv. 1983 (RO 1982 1282).
 
-Assurance-vieillesse, survivants et invalidité facultative
-
-831.111
-
-4 ...41
+Assurance-vieillesse, survivants et invalidité facultative. O
 
 Art. 17
+
+831.111
 
 Sommation42
 
@@ -472,31 +476,6 @@ l’ordonnance du 11 octobre 1972 sur le taux maximum des contributions aux frai
 d’administration dans l’AVS46.
 2 La contribution est perçue en même temps que les cotisations.
 
-41
-42
-43
-44
-45
-46
-
-Abrogé par le ch. I de l’O du 7 juil. 1982, avec effet au 1er janv. 1983 (RO 1982 1282).
-Selon le ch. III de l’O du 11 oct. 1972, les titres marginaux ont été remplacés par des titres
-médians au 1er janv. 1973 (RO 1972 2560)
-Nouvelle teneur selon le ch. I de l’ACF du 3 avril 1964, en vigueur depuis le
-1er janv. 1964 (RO 1964 332).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 1359).
-Introduit par le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2828).
-[RO 1972 2513. RO 2009 5333 art. 2]. Voir actuellement l’O du DFI du 19 oct. 2011
-(RS 831.143.41).
-
-7
-
-831.111
-
-Assurance-vieillesse et survivants, assurance invalidité
-
 E. Rentes et indemnités journalières47
 Art. 19
 
@@ -505,6 +484,35 @@ Calcul et fixation
 1 Les rentes indemnités journalières et fixées en francs suisses par la caisse de com-
 
 pensation.48
+42
+43
+44
+45
+46
+47
+48
+
+Selon le ch. III de l’O du 11 oct. 1972, les titres marginaux ont été remplacés par des titres
+médians au 1er janv. 1973 (RO 1972 2560)
+Nouvelle teneur selon le ch. I de l’ACF du 3 avr. 1964, en vigueur depuis le
+1er janv. 1964 (RO 1964 332).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 1359).
+Introduit par le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2828).
+[RO 1972 2513. RO 2009 5333 art. 2]. Voir actuellement l’O du DFI du 19 oct. 2011
+(RS 831.143.41).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2828).
+Nouvelle teneur selon le ch. IV de l’ACF du 15 janv. 1968, en vigueur depuis le
+1er janv. 1968 (RO 1968 43).
+
+7
+
+831.111
+
+Assurance-vieillesse et survivants, assurance invalidité
+
 2 Les cotisations qui, au moment de la réalisation du risque assuré, sont considérées
 comme cotisations dont le paiement est réputé sursis selon l’art. 16, al. 3, et ne sont
 pas prescrites, seront portées en déduction des rentes dues. Les années de cotisation
@@ -533,20 +541,22 @@ vie et si leur état civil s’est modifié. A cet effet elle leur demande un ce
 du pays de résidence. Sur demande de l’ayant droit ou de la caisse de compensation,
 ils sont attestés par la représentation suisse.52
 
-47
-48
+F. …
+Art. 2253
+
+G. …
+Art. 23 et 2454
+
 49
 50
 51
 52
+53
+54
 
 8
 
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2828).
-Nouvelle teneur selon le ch. IV de l’ACF du 15 janv. 1968, en vigueur depuis le
-1er janv. 1968 (RO 1968 43).
-Introduit par le ch. I de l’ACF du 3 avril 1964 (RO 1964 332). Nouvelle teneur selon le
+Introduit par le ch. I de l’ACF du 3 avr. 1964 (RO 1964 332). Nouvelle teneur selon le
 ch. I de l’O du 7 juil. 1982, en vigueur depuis le 1er janv. 1983 (RO 1982 1282).
 Nouvelle teneur selon le ch. I de l’O du 16 mars 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 1359). Voir toutefois les disp. fin. de cette mod. à la fin du texte.
@@ -554,16 +564,12 @@ Nouvelle teneur selon le ch. I de l’O du 17 juin 1985, en vigueur depuis le 1e
 (RO 1985 922).
 Nouvelle teneur selon le ch. I de l’O du 16 mars 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 1359). Voir toutefois les disp. fin. de cette mod. à la fin du texte.
+Abrogé par le ch. I de l’O du 18 oct. 2000, avec effet au 1er janv. 2001 (RO 2000 2828).
+Abrogés par le ch. I de l’O du 18 oct. 2000, avec effet au 1er janv. 2001 (RO 2000 2828)
 
-Assurance-vieillesse, survivants et invalidité facultative
+Assurance-vieillesse, survivants et invalidité facultative. O
 
 831.111
-
-F. ...
-Art. 2253
-
-G. ...
-Art. 23 et 2454
 
 H. Dispositions finales
 Art. 2555
@@ -590,31 +596,6 @@ facultative des ressortissants suisses résidant à l’étranger58 est abrogée
 prescriptions complémentaires.
 
 Disposition finale de la modification du 29 novembre 199559
-
-53
-54
-55
-56
-57
-58
-59
-
-Abrogé par le ch. I de l’O du 18 oct. 2000, avec effet au 1er janv. 2001 (RO 2000 2828).
-Abrogés par le ch. I de l’O du 18 oct. 2000, avec effet au 1er janv. 2001 (RO 2000 2828)
-Nouvelle teneur selon le ch. I de l’O du 15 oct. 1975, en vigueur depuis le 1er janv. 1976
-(RO 1975 1878).
-RS 831.101
-RS 831.201
-[RO 1954 540]
-RO 1996 686. Abrogées par le ch. IV 43 de l’O du 22 août 2007 relative à la mise à jour
-formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-
-9
-
-831.111
-
-Assurance-vieillesse et survivants, assurance invalidité
-
 Dispositions finales de la modification du 18 octobre 200060
 1 Les ressortissants suisses qui résident dans un Etat membre de la Communauté
 
@@ -632,6 +613,27 @@ Etat membre de la Communauté européenne dans un Etat non membre restent assur�
 sent les conditions d’adhésion de l’art. 1, al. 4, let..c, LAVS, sont, sur simple
 demande, transférées à la caisse de compensation de leur conjoint pour être assurées
 obligatoirement.
+55
+56
+57
+58
+59
+60
+
+Nouvelle teneur selon le ch. I de l’O du 15 oct. 1975, en vigueur depuis le 1er janv. 1976
+(RO 1975 1878).
+RS 831.101
+RS 831.201
+[RO 1954 540]
+RO 1996 686. Abrogées par le ch. IV 43 de l’O du 22 août 2007 relative à la mise à jour
+formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+RO 2000 2828
+
+9
+
+831.111
+
+Assurance-vieillesse et survivants, assurance invalidité
 
 Dispositions finales de la modification du 16 mars 200761
 1 Les cotisations dues pour des années civiles antérieures à la date d’entrée en
@@ -643,15 +645,13 @@ l’ancien droit.
 applicables aux services AVS/AI qui sont maintenus après le 1er janvier 2008. Le
 texte de ces articles se trouve en annexe.
 
-60
 61
 
 10
 
-RO 2000 2828
 RO 2007 1359
 
-Assurance-vieillesse, survivants et invalidité facultative
+Assurance-vieillesse, survivants et invalidité facultative. O
 
 831.111
 Annexe62
@@ -670,14 +670,16 @@ leur circonscription consulaire et traitent à cet effet directement avec la cai
 compensation; leurs attributions sont notamment les suivantes:64
 a.
 
-recevoir les déclarations d’adhésions et vérifier les indications qu’elles
-contiennent;
+recevoir les déclarations d’adhésions et vérifier les indications qu’elles contiennent;
 
 b.
 
 tenir le rôle des personnes assurées facultativement;
 
-c.65 fixer les cotisations;
+c.65
+
+fixer les cotisations;
+
 d.
 
 percevoir les cotisations, en tant qu’elles ne sont pas versées directement à la
@@ -741,10 +743,7 @@ suisses.71
 2bis La caisse de compensation est chargée de procéder aux inspections auprès des
 
 services AVS/AI.72
-Art. 573
-
-Obligation de renseigner
-
+Art. 573 Obligation de renseigner
 Les assurés sont tenus de donner à la représentation suisse, au service AVS/AI, à la
 caisse de compensation et à l’Office AI pour les assurés résidant à l’étranger, tous
 les renseignements nécessaires à l’application de l’assurance facultative; sur
@@ -762,6 +761,12 @@ Art. 16, al. 2
 pensation, elles peuvent être versées à la représentation suisse à l’étranger ou au
 service AVS/AI dans la monnaie du pays de séjour ou, exceptionnellement, dans une
 autre monnaie.75
+Art. 20, al. 1
+1 Les rentes et les indemnités journalières revenant à des ayants droit qui habitent à
+
+l’étranger sont versées directement, par la caisse de compensation ou par la représentation suisse ou par le service AVS/AI, dans la monnaie du pays de résidence.76
+Sur demande, elles seront versées en francs suisses par la caisse de compensation en
+main d’un représentant désigné en Suisse. Si cela paraît suffisamment sûr, la caisse
 
 70
 71
@@ -769,6 +774,7 @@ autre monnaie.75
 73
 74
 75
+76
 
 12
 
@@ -778,17 +784,12 @@ RO 1999 2685
 RO 2000 2828
 RO 2000 2828
 RO 1999 2685
+RO 1999 2685
 
-Assurance-vieillesse, survivants et invalidité facultative
+Assurance-vieillesse, survivants et invalidité facultative. O
 
 831.111
 
-Art. 20, al. 1
-1 Les rentes et les indemnités journalières revenant à des ayants droit qui habitent à
-
-l’étranger sont versées directement, par la caisse de compensation ou par la représentation suisse ou par le service AVS/AI, dans la monnaie du pays de résidence.76
-Sur demande, elles seront versées en francs suisses par la caisse de compensation en
-main d’un représentant désigné en Suisse. Si cela paraît suffisamment sûr, la caisse
 de compensation peut autoriser le versement sur un compte postal ou un compte en
 banque, en Suisse ou dans le pays de résidence de l’ayant droit.77
 Art. 21, al. 2
@@ -797,11 +798,9 @@ Art. 21, al. 2
 du pays de résidence. Sur demande de l’ayant droit ou de la caisse de compensation,
 ils seront attestés par la représentation suisse ou par le service AVS/AI.78
 
-76
 77
 78
 
-RO 1999 2685
 RO 1996 686, 1982 1282
 RO 1999 2685
 
