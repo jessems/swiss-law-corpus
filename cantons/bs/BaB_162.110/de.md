@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 162.110"
 title: "Reglement zur Anstellungsordnung"
 lang: "de"
-version: "2017-09-01"
-source: "https://www.lexfind.ch/tolv/22500/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/22501/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5129"
 format: "pdf"
 ---
@@ -14,7 +14,8 @@ Anstellungsordnung: Reglement
 BaB 162.110
 
 Reglement zur Anstellungsordnung
-Vom 12. Januar 1999 (Stand 1. September 2017)
+Vom 12. Januar 1999 (Stand 1. Januar 2019)
+
 Der Bürgerrat der Stadt Basel erlässt in Ausführung von § 28 der
 Ordnung betreffend die Anstellungsverhältnisse bei der Bürgergemeinde der Stadt Basel (Anstellungsordnung, AO) vom 28. April
 1998 1) folgendes Reglement:
@@ -26,8 +27,8 @@ Besondere Kategorien von Beschäftigten 4)
 
 Den allgemeinen Regeln der Anstellungsordnung gehen die folgenden Spezialbestimmungen vor:
 a) 5) Der Leitungsausschuss des Bürgerspitals erlässt für im Bürgerspital tätige Mitarbeiterinnen und Mitarbeiter mit einer
-IV-Rente spezielle Regelungen. Diese sind dem Bürgerrat zur
-Kenntnis zu bringen;
+IV-Rente spezielle Regelungen. Diese sind dem Bürgerrat
+zur Kenntnis zu bringen;
 b) 6) Der Bürgerrat erlässt für Sozialpädagoginnen und
 Sozialpädagogen in Ausbildung spezielle Regelungen;
 c) 7) Die Bestimmungen des Schweizerischen Obligationenrechts
@@ -45,14 +46,12 @@ Ausgestaltung der Anstellungsbedingungen Empfehlungen abgeben.
 1
 
 BaB 162.100.
-Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern und
--buchstaben.
+Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern und buchstaben.
 3)
 Haupttitel vor § 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1.
 2009).
 4)
-§ 1 Titel und Einleitungssatz in der Fassung des BB vom 4. 11. 2008 (wirksam
-seit 1. 1. 2009).
+§ 1 Titel und Einleitungssatz in der Fassung des BB vom 4. 11. 2008 (wirk sam seit 1. 1. 2009).
 5)
 Fassung vom 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
 6)
@@ -63,7 +62,8 @@ Fassung vom 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
 Haupttitel vor § 2 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1.
 2009).
 9)
-§ 2 samt Titel in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+§ 2 samt Titel in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1.
+2009).
 1)
 2)
 
@@ -89,7 +89,8 @@ Personalausschüsse
 Zum gegenseitigen Informationsaustausch und zur Pflege des Dialoges können die Institutionen der Bürgergemeinde für ihren Bereich
 einen Personalausschuss wählen lassen.
 2
-Der Bürgerrat genehmigt auf Vorschlag der Institutionen ein Reglement für deren Personalausschuss, welches das Wahlverfahren, die Organisation sowie Aufgaben, Rechte und Pflichten festlegt. 10)
+Der Bürgerrat genehmigt auf Vorschlag der Institutionen ein Reglement für deren Personalausschuss, welches das Wahlverfahren, die
+Organisation sowie Aufgaben, Rechte und Pflichten festlegt. 10)
 3
 ... 11)
 1
@@ -111,15 +112,13 @@ Vernehmlassungen eingeladen. 12)
 Grundsätzliches zu Aus-, Fort- und Weiterbildungen
 
 Aus-, Fort- und Weiterbildungen sollen die Mitarbeiterinnen und
-Mitarbeiter befähigen, ihre Aufgaben optimal zu erfüllen. Sie erfolgen
-nach der Zielsetzung für die Bürgergemeinde der Stadt Basel. Die zur
-Verfügung stehenden Mittel sind in erster Linie für Aus-, Fort- und
-Weiterbildungen im vorwiegenden Interesse der Aufgabenerfüllung
-zu verwenden. 13)
+Mitarbeiter befähigen, ihre Aufgaben optimal zu erfüllen. Sie erfolgen nach der Zielsetzung für die Bürgergemeinde der Stadt Basel.
+Die zur Verfügung stehenden Mittel sind in erster Linie für Aus-,
+Fort- und Weiterbildungen im vorwiegenden Interesse der Aufgabenerfüllung zu verwenden. 13)
 2
-Die Aus-, Fort- und Weiterbildungsmassnahmen werden mit den einzelnen Mitarbeiterinnen und Mitarbeitern einvernehmlich festgelegt.
-Die Vereinbarung einer allfälligen Rückzahlungsverpflichtung hat
-schriftlich zu erfolgen. 14)
+Die Aus-, Fort- und Weiterbildungsmassnahmen werden mit den
+einzelnen Mitarbeiterinnen und Mitarbeitern einvernehmlich festgelegt. Die Vereinbarung einer allfälligen Rückzahlungsverpflichtung
+hat schriftlich zu erfolgen. 14)
 3
 Sind Aufenthalts-, Verpflegungs- und Reisespesen nicht in den Kurskosten für Aus-, Fort- und Weiterbildungsmassnahmen inbegriffen, so
 gelten die einschlägigen Ausführungsbestimmungen zur Lohnordnung.
@@ -172,8 +171,8 @@ geltenden Bestimmungen.
 
 Beteiligung an den Aufwendungen
 
-Die Beteiligung des Arbeitgebers richtet sich nach der Interessenlage. Sie reicht von 100% in Fällen nach § 6 lit. a bis zu 0% in den Fällen
-nach lit. c. Bei Aus-, Fort- und Weiterbildungen nach lit. b sind die Interessen abzuwägen, und daraus ist die Kostenbeteiligung abzuleiten.
+Die Beteiligung des Arbeitgebers richtet sich nach der Interessenlage. Sie reicht von 100% in Fällen nach § 6 lit. a bis zu 0% in den Fäl len nach lit. c. Bei Aus-, Fort- und Weiterbildungen nach lit. b sind die
+Interessen abzuwägen, und daraus ist die Kostenbeteiligung abzuleiten.
 2
 Bei Aus-, Fort- und Weiterbildungen, deren erfolgreicher Abschluss
 den Mitarbeiterinnen und Mitarbeitern ermöglicht, bei der Bürgergemeinde oder bei einem andern Arbeitgeber eine finanzielle Besserstellung zu erreichen, ist grundsätzlich eine angemessene Kostenbeteiligung der Mitarbeiterinnen und Mitarbeiter vorzusehen. 17)
@@ -197,17 +196,12 @@ oder dem Mitarbeiter liegenden Grund beendet wird. Dazu gehören
 auch Restrukturierungsmassnahmen von Seiten des Arbeitgebers sowie längere krankheits- oder unfallbedingte Abwesenheit.
 1
 
-§ 10 19)
-
-Rückerstattung der Aufwendungen
-
 § 6 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 § 7 Titel in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 § 8 Abs. 2 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 18)
-§ 9 samt Titel in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-19)
-§ 10 aufgehoben durch BB vom 4. 11. 2008 (wirksam seit seit 1. 1. 2009)
+§ 9 samt Titel in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1.
+2009).
 15)
 16)
 17)
@@ -215,8 +209,11 @@ Rückerstattung der Aufwendungen
 3
 
 BaB 162.110
+§ 10 19)
 
 Basel: Bürgergemenide
+
+Rückerstattung der Aufwendungen
 
 4. Rechtsformen für die Arbeitsleistung (§ 4 AO) 20)
 § 10a 21)
@@ -262,23 +259,24 @@ Bürgerspital Basel
 Bürgerliches Waisenhaus
 – Direktorin oder Direktor Waisenhaus
 – Stellvertreterin oder Stellvertreter der Direktorin oder des Direktors Waisenhaus. 22)
-2
-Für die anderen Funktionen liegen die arbeitsvertraglichen Kompetenzen bei den Institutionsleitungen. Diese regeln die Zuständigkeit.
-
+§ 10 aufgehoben durch BB vom 4. 11. 2008 (wirksam seit seit 1. 1. 2009)
 Haupttitel vor § 10a eingefügt durch BB vom 4. 11. 2008 (wirksam seit 1. 1.
 2009).
+21)
 § 10a eingefügt durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 22)
 § 11 Abs. 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+19)
 20)
-
-21)
 
 4
 
 Anstellungsordnung: Reglement
 
 BaB 162.110
+
+Für die anderen Funktionen liegen die arbeitsvertraglichen Kompetenzen bei den Institutionsleitungen. Diese regeln die Zuständigkeit.
+2
 
 6. Probezeit (§ 7 AO)
 § 12 23)
@@ -310,9 +308,11 @@ seitens des Arbeitgebers erfolgt mittels einer Verfügung.
 
 Verwarnung
 
-Sind die Leistungen ungenügend oder das Verhalten pflichtwidrig, jedoch nicht derart schwerwiegend, dass es beim ersten Vorfall zu einer
-sofortigen Kündigung des Arbeitsverhältnisses führt, müssen die Mitarbeiterinnen und Mitarbeiter schriftlich verwarnt werden. Es muss
-ihnen eine ausreichende Frist zur Verbesserung eingeräumt werden.
+Sind die Leistungen ungenügend oder das Verhalten pflichtwidrig,
+jedoch nicht derart schwerwiegend, dass es beim ersten Vorfall zu ei ner sofortigen Kündigung des Arbeitsverhältnisses führt, müssen die
+Mitarbeiterinnen und Mitarbeiter schriftlich verwarnt werden. Es
+muss ihnen eine ausreichende Frist zur Verbesserung eingeräumt
+werden.
 1
 
 § 13b 27)
@@ -324,11 +324,6 @@ Mitarbeiter schriftlich zu einer Anhörung einzuladen. Die Kündigung
 darf erst nach Durchführung der Anhörung erfolgen.
 2
 Bei Kündigung während der Probezeit muss keine Anhörung durchgeführt werden.
-3
-Bei der Einladung zur Anhörung ist darauf hinzuweisen, dass ein
-Beistand beigezogen werden kann.
-4
-Den Mitarbeiterinnen und Mitarbeitern steht es frei, auf die Anhörung zu verzichten.
 1
 
 § 12 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
@@ -347,9 +342,16 @@ Haupttitel vor § 13 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1.
 5
 
 BaB 162.110
-§ 14 28)
 
 Basel: Bürgergemenide
+
+Bei der Einladung zur Anhörung ist darauf hinzuweisen, dass ein
+Beistand beigezogen werden kann.
+4
+Den Mitarbeiterinnen und Mitarbeitern steht es frei, auf die Anhörung zu verzichten.
+3
+
+§ 14 28)
 
 Verfahren
 
@@ -369,12 +371,13 @@ Sie verschiebt sich entsprechend, wenn die im betreffenden Fall anwendbare Pensi
 Fortsetzung des Arbeitsverhältnisses über die ordentliche
 Altersgrenze hinaus
 
-Liegt die ordentliche Altersgrenze aufgrund der im betreffenden Fall
-anwendbaren Pensionskassenregelung unterhalb des ordentlichen
-AHV-Alters, wird auf Gesuch hin das Arbeitsverhältnis über die ordentliche Altersgrenze hinaus bis längstens zum Erreichen des ordentlichen AHV-Alters fortgesetzt. 31)
+Liegt die ordentliche Altersgrenze aufgrund der im betreffenden
+Fall anwendbaren Pensionskassenregelung unterhalb des ordentlichen AHV-Alters, wird auf Gesuch hin das Arbeitsverhältnis über die
+ordentliche Altersgrenze hinaus bis längstens zum Erreichen des ordentlichen AHV-Alters fortgesetzt. 31)
 2
-Dieses Gesuch ist spätestens sechs Monate vor Erreichen der ordentlichen Altersgrenze an die für Abschluss und Auflösung des betreffenden Arbeitsvertrages zuständige Instanz zu richten, welche innert drei
-Monaten Beschluss fasst und diesen in Form einer rekursfähigen Verfügung eröffnet.
+Dieses Gesuch ist spätestens sechs Monate vor Erreichen der ordentlichen Altersgrenze an die für Abschluss und Auflösung des
+betreffenden Arbeitsvertrages zuständige Instanz zu richten, welche
+innert drei Monaten Beschluss fasst und diesen in Form einer rekursfähigen Verfügung eröffnet.
 1
 
 § 17 32)
@@ -391,11 +394,6 @@ Invalidität
 
 Das Arbeitsverhältnis endet automatisch am Ende des Monats, in
 dem die Eidgenössische Invalidenversicherung den Invalidisierungsentscheid erlassen hat.
-2
-Bei Teilinvalidität wird das Arbeitsverhältnis der festgestellten Invalidität angepasst.
-3
-Falls bei einer Teilinvalidität aus betrieblichen Gründen das Arbeitsverhältnis weder fortgesetzt werden kann noch eine Versetzung innerhalb der Bürgergemeinde möglich ist, muss eine allfällige Kündigung
-gemäss § 9 lit. b AO erfolgen.
 1
 
 § 14 aufgehoben durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
@@ -413,10 +411,15 @@ gemäss § 9 lit. b AO erfolgen.
 
 Anstellungsordnung: Reglement
 
+BaB 162.110
+
+Bei Teilinvalidität wird das Arbeitsverhältnis der festgestellten Invalidität angepasst.
+3
+Falls bei einer Teilinvalidität aus betrieblichen Gründen das Arbeitsverhältnis weder fortgesetzt werden kann noch eine Versetzung innerhalb der Bürgergemeinde möglich ist, muss eine allfällige Kündigung gemäss § 9 lit. b AO erfolgen.
+2
+
 § 19 33)
 1
-
-BaB 162.110
 
 Befristung
 
@@ -446,8 +449,9 @@ Arbeitsleistungen, welche die tägliche Normalarbeitszeit um mehr
 als zwei Stunden überschreiten, gelten als Überzeitarbeit und geben
 Anspruch auf einen Überzeitzuschlag.
 3
-Abweichungen von der Normalarbeitszeit, welche im geplanten Rahmen oder aufgrund von freiwilligem Abtausch von Arbeitsstunden
-oder im Rahmen von Dienstplänen oder Pikettdiensten erfolgen, gelten als verschobene Arbeitszeit.
+Abweichungen von der Normalarbeitszeit, welche im geplanten
+Rahmen oder aufgrund von freiwilligem Abtausch von Arbeitsstunden oder im Rahmen von Dienstplänen oder Pikettdiensten erfolgen,
+gelten als verschobene Arbeitszeit.
 1
 
 § 22
@@ -463,37 +467,31 @@ Stelle angeordnet werden. Ist dies im Ausnahmefall nicht möglich, so
 ist die Genehmigung am folgenden Arbeitstag einzuholen.
 1
 
+§ 19 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+§ 20 Abs. 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+35)
+§ 22 Abs. 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+33)
+34)
+
+7
+
+BaB 162.110
 § 23
+
+Basel: Bürgergemenide
 
 Kompensation oder Auszahlung der Mehrarbeit 36)
 
 Die Differenz zwischen der vertraglich vereinbarten und der geleisteten Arbeitszeit ist zu kompensieren. Die Kompensation hat möglichst innerhalb eines Kalenderjahres, bis spätestens jedoch bis am
 31. März des Folgejahres zu erfolgen. Vorbehalten bleiben besondere
 schriftliche Vereinbarungen. 37)
-1
-
-§ 19 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-§ 20 Abs. 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-§ 22 Abs. 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-36)
-§ 23 Titel in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-37)
-§ 23 Abs. 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-33)
-34)
-35)
-
-7
-
-BaB 162.110
-
-Basel: Bürgergemenide
-
+2
 Bei Teilzeitbeschäftigten ist in Ausnahmefällen eine Auszahlung zulässig. 38)
 3
 Wird gemäss § 16 Abs. 2 AO eine zusätzliche Ferienwoche gewährt,
 so kann weder eine Kompensation noch eine Auszahlung geltend gemacht werden.
-2
+1
 
 § 24
 
@@ -528,28 +526,25 @@ als Ferienguthaben zurückgestellt und bis zu einem zusätzlichen Anspruch von h
 Kürzung bei langer Abwesenheit infolge Krankheit, Unfall, Schwangerschaft/Mutterschaft, Militär, Zivildienst
 
 Bei einer Abwesenheit bis zu einem Monat innerhalb eines Kalenderjahres wird der Ferienanspruch nicht gekürzt.
-2
-Bei einer Abwesenheit von mehr als einem Monat innerhalb eines
-Kalenderjahres verkürzt sich die Feriendauer für jeden vollen Monat
-um ein Zwölftel.
-3
-Es bleibt jedoch ein jährlicher Ferienanspruch von mindestens einer
-Woche erhalten.
 1
 
+§ 23 Titel in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+§ 23 Abs. 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+38)
 § 23 Abs. 2 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+39)
 § 24 Abs. 2 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+40)
 § 25 Abs. 1 aufgehoben durch BB vom 18. 12. 2001 (wirksam seit 1. 1. 2002,
-publiziert am 26. 1. 2002); dadurch wurden die bisherigen Abs. 2 - 4 zu Abs. 1
-- 3.
+publiziert am 26. 1. 2002); dadurch wurden die bisherigen Abs. 2 - 4 zu Abs.
+1 - 3.
 41)
 § 25 Abs. 4 beigefügt durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 42)
 § 26 samt Titel in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1.
 2009).
-38)
-39)
-40)
+36)
+37)
 
 8
 
@@ -557,12 +552,19 @@ Anstellungsordnung: Reglement
 
 BaB 162.110
 
+Bei einer Abwesenheit von mehr als einem Monat innerhalb eines
+Kalenderjahres verkürzt sich die Feriendauer für jeden vollen Monat
+um ein Zwölftel.
+3
+Es bleibt jedoch ein jährlicher Ferienanspruch von mindestens einer
+Woche erhalten.
+4
 Die Ferien werden nicht gekürzt, wenn eine Mitarbeiterin wegen
-Schwangerschaft bis zu drei Monaten an der Arbeitsleistung verhindert ist und für die Zeit, in welcher sie die Mutterschaftsentschädigung im Sinne des Erwerbsersatzgesetzes bezogen hat.
+Schwangerschaft bis zu drei Monaten an der Arbeitsleistung verhindert ist und für die Zeit, in welcher sie die Mutterschaftsentschädi gung im Sinne des Erwerbsersatzgesetzes bezogen hat.
 5
 Bei teilweiser Arbeitsunfähigkeit können die Ferien nur im Umfang
 des vertraglich festgelegten Pensums bezogen werden.
-4
+2
 
 11. Schwangerschafts- und Mutterschaftsurlaub (§ 17 AO)
 § 27
@@ -601,16 +603,10 @@ Monate zuzüglich Sozialzulagen mit Inkonvenienzzulagen. 45)
 Wird der Anspruch auf bezahlten Urlaub nicht ausgeschöpft, entsteht kein Anspruch auf anderweitige Entschädigung.
 1
 
-§ 30
-
-Unbezahlter Urlaub und Unterbruch des Arbeitsverhältnisses
-
-Im Anschluss an den Mutterschaftsurlaub ist auf Gesuch der Mitarbeiterin hin für die weitere Zeit des Stillens, längstens aber für sechs
-Monate, ein unbezahlter Urlaub zu gewähren.
-1
-
-§ 28 Abs. 1 in der Fassung des BB vom 28. 6. 2005 (wirksam seit 1. 7. 2005, publiziert am 23. 7. 2005).
-§ 28 Abs. 3 in der Fassung des BB vom 28. 6. 2005 (wirksam seit 1. 7. 2005, publiziert am 23. 7. 2005).
+§ 28 Abs. 1 in der Fassung des BB vom 28. 6. 2005 (wirksam seit 1. 7. 2005,
+publiziert am 23. 7. 2005).
+§ 28 Abs. 3 in der Fassung des BB vom 28. 6. 2005 (wirksam seit 1. 7. 2005,
+publiziert am 23. 7. 2005).
 45)
 § 29 Abs. 1 in der Fassung des BB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
 43)
@@ -620,9 +616,15 @@ Monate, ein unbezahlter Urlaub zu gewähren.
 9
 
 BaB 162.110
+§ 30
 
 Basel: Bürgergemenide
 
+Unbezahlter Urlaub und Unterbruch des Arbeitsverhältnisses
+
+Im Anschluss an den Mutterschaftsurlaub ist auf Gesuch der Mitarbeiterin hin für die weitere Zeit des Stillens, längstens aber für sechs
+Monate, ein unbezahlter Urlaub zu gewähren.
+2
 Bei längerer Abwesenheit ist das Arbeitsverhältnis in der Regel aufzulösen. Die Wiederanstellung auf einen bestimmten Termin kann
 vertraglich vereinbart werden.
 3
@@ -633,7 +635,7 @@ für die Zeit nach dem Mutterschaftsurlaub der bisherige Beschäftigungsgrad, un
 Bei Wiederaufnahme der Arbeit nach Schwangerschafts- und Mutterschaftsurlaub sowie bei anschliessendem unbezahlten Urlaub wird
 der Mitarbeiterin der bisherige Arbeitsplatz im Rahmen der betrieblichen Möglichkeiten garantiert. Andernfalls ist der Mitarbeiterin eine
 ihrer Ausbildung entsprechende Stelle anzubieten.
-2
+1
 
 12. Bezahlte Absenzen (§ 18 AO) 46)
 § 31
@@ -646,28 +648,27 @@ a)
 Eigene Heirat
 3 Tage
 b)
-Heirat von Töchtern, Söhnen, Geschwistern oder Grosskindern
+Heirat von Töchtern, Söhnen, Geschwistern
+oder Grosskindern
 bis 2 Tage
-c)
-Niederkunft der Lebenspartnerin (Vaterschaftsurlaub) 5 Tage
+c) 49) Niederkunft der Lebenspartnerin (Vaterschaftsurlaub)
+10 Tage
 d)
 Adoptionsurlaub
 5 Tage
 e)
-Erkrankung von Angehörigen, sofern es an der notwendigen
-Betreuung fehlt
+Erkrankung von Angehörigen, sofern es an
+der notwendigen Betreuung fehlt
 bis 2 Tage
 f)
-Todesfall von Lebenspartnerin oder Lebenspartner, Kindern,
-Eltern, Schwiegereltern, Geschwistern oder von Personen, die
-im gleichen Haushalt gelebt haben
+Todesfall von Lebenspartnerin oder Lebenspartner, Kindern, Eltern, Schwiegereltern,
+Geschwistern oder von Personen, die im gleichen Haushalt gelebt haben
 bis 4 Tage
 g)
 und gegebenenfalls für die Zeit der Aufnahme des Nachlassinventars
 1/2 bis 1 Tag
 h)
-Bestattung von anderen Verwandten oder nahestehenden
-Personen in Basel und Umgebung
+Bestattung von anderen Verwandten oder nahestehenden Personen in Basel und Umgebung
 bis 1/2 Tag
 i)
 bei grösserer Entfernung
@@ -675,20 +676,6 @@ bis 1 Tag
 j)
 Wohnungswechsel
 1 Tag
-k)
-(Zahn)ärztliche Behandlungen und Therapien grundsätzlich
-nicht bezahlt, ausser notfallmässiger Arztbesuch im erforderlichen Umfang oder nachweislich nicht anders einrichtbar
-l)
-Vorladung vor eine Behörde oder ein Gericht im erforderlichen Umfang
-m)
-Tätigkeit als gewählte Personalvertretungmax.8 Tage pro Jahr
-n)
-Tätigkeit in einem Berufsverband
-max.4 Tage pro Jahr
-o)
-Zunftanlässe für Mitglieder oder Gäste der E. Zünfte und E.
-Gesellschaften
-max.1 Tag pro Jahr
 1
 
 Hauptitel vor § 31 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1.
@@ -696,6 +683,8 @@ Hauptitel vor § 31 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1.
 § 31 Titel in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 48)
 § 31 Abs. 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+49)
+Fassung vom 13. Oktober 2018, in Kraft seit 1. Januar 2019 (KB 17.11.2018)
 46)
 
 47)
@@ -706,8 +695,27 @@ Anstellungsordnung: Reglement
 
 BaB 162.110
 
-p)
+k)
 
+(Zahn)ärztliche Behandlungen und Therapien grundsätzlich
+nicht bezahlt, ausser notfallmässiger Arztbesuch im erforderlichen Umfang oder nachweislich nicht anders einrichtbar
+l)
+Vorladung vor eine Behörde oder ein Gericht im erforderlichen Umfang
+m)
+Tätigkeit als gewählte Personalvertretung
+max.8
+Tage pro Jahr
+n)
+Tätigkeit
+in
+einem
+Berufsverband
+max.4 Tage pro Jahr
+o)
+Zunftanlässe für Mitglieder oder Gäste der E.
+Zünfte und E. Gesellschaften
+max.1 Tag pro Jahr
+p)
 Aktive Teilnahme an Wettkämpfen von überregionaler Bedeutung
 max.1 Tag pro Jahr
 2
@@ -716,7 +724,7 @@ so wird der Urlaub nicht vor- oder nachgewährt. Über Ausnahmen
 entscheiden die von den Institutionen bezeichneten Stellen.
 
 13. Unbezahlter Urlaub (§ 19 AO)
-§ 32 49)
+§ 32 50)
 
 Grundsatz
 
@@ -740,23 +748,21 @@ Der unbezahlte Urlaub wird bei der Berechnung der Dienstjahre abgezogen.
 
 Versicherungsschutz
 
-Für die gesamte Dauer des unbezahlten Urlaubs tragen die Mitarbeiterinnen und Mitarbeiter die Verantwortung für ihren Versicherungsschutz selbst. Hierüber sind sie von den Personalstellen der Institutionen umfassend zu informieren.
+Für die gesamte Dauer des unbezahlten Urlaubs tragen die Mitarbeiterinnen und Mitarbeiter die Verantwortung für ihren Versicherungsschutz selbst. Hierüber sind sie von den Personalstellen der
+Institutionen umfassend zu informieren.
 2
 Soweit die Nichtberufsunfallversicherung ruht, kann sie durch Abredeversicherung weitergeführt werden.
 3
-Für den Vorsorgeschutz bestehen folgende drei Möglichkeiten: 50)
+Für den Vorsorgeschutz bestehen folgende drei Möglichkeiten: 51)
 a)
 Beibehaltung der vollen Versicherungsdeckung durch Übernahme der Arbeitnehmer- und Arbeitgeberbeiträge.
 b)
 Zeitlich beschränkter Verzicht auf die Altersvorsorge unter
-Beibehaltung des Schutzes für die Risiken Tod und Invalidität
-durch Abschluss einer freiwilligen Zusatzversicherung.
-c)
-Vollständiger Verzicht auf jegliche Versicherungsdeckung.
+Beibehaltung des Schutzes für die Risiken Tod und Invalidität durch Abschluss einer freiwilligen Zusatzversicherung.
 1
 
-49)
 50)
+51)
 
 § 32 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 § 34 Abs. 3 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
@@ -764,8 +770,11 @@ Vollständiger Verzicht auf jegliche Versicherungsdeckung.
 11
 
 BaB 162.110
+c)
 
 Basel: Bürgergemenide
+
+Vollständiger Verzicht auf jegliche Versicherungsdeckung.
 
 14. Lohnfortzahlung bei öffentlichen Dienstleistungen (§ 20 AO)
 § 35
@@ -775,27 +784,27 @@ Nicht obligatorische Beförderungsdienste
 Bei nicht obligatorischen Beförderungsdiensten sind die Bedingungen für eine Lohnfortzahlung mit den betreffenden Mitarbeiterinnen
 und Mitarbeitern im gegenseitigen Einvernehmen schriftlich festzulegen.
 2
-… 51)
+… 52)
 1
 
 15. Alters- und Hinterlassenenvorsorge sowie andere
 Versicherungen (§ 22 AO)
 § 36
 
-Leistung und Prämie bei den Personalversicherungen 52)
+Leistung und Prämie bei den Personalversicherungen 53)
 
-Das Leistungsniveau der beruflichen Vorsorge innerhalb der Bürgergemeinde ist einheitlich. Über Veränderungen entscheidet der Bürgerrat. 53)
+Das Leistungsniveau der beruflichen Vorsorge innerhalb der Bürgergemeinde ist einheitlich. Über Veränderungen entscheidet der Bürgerrat. 54)
 2
-… 54)
+… 55)
 2bis
-Bei der beruflichen Vorsorge gelten die Prämiensätze der Reglemente der jeweiligen Vorsorgeeinrichtung. 55)
+Bei der beruflichen Vorsorge gelten die Prämiensätze der Reglemente der jeweiligen Vorsorgeeinrichtung. 56)
 3
 Bei der Krankentaggeldversicherung und der Nichtberufsunfallversicherung legt der Bürgerrat die Prämiensätze des Personals jährlich
-einheitlich fest. 56)
+einheitlich fest. 57)
 1
 
 16. Öffentliche Ämter (§ 24 AO)
-§ 37 57)
+§ 37 58)
 
 Urlaubsgewährung
 
@@ -807,17 +816,17 @@ Die Institutionsleitung kann die Bewilligung von einer Kompensation der entfalle
 § 35 Abs. 2 aufgehoben durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 Fassung vom 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
 Fassung vom 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
-54)
-§ 36 Abs. 2 aufgehoben durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 55)
-Eingefügt am 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
+§ 36 Abs. 2 aufgehoben durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 56)
-Fassung vom 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
+Eingefügt am 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
 57)
+Fassung vom 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
+58)
 § 37 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-51)
 52)
 53)
+54)
 
 12
 
@@ -830,8 +839,8 @@ BaB 162.110
 
 Grundsatz
 
-Den Angestellten ist es untersagt, für ihre Leistungen im Rahmen ihrer beruflichen Tätigkeit Geschenke, Trinkgelder oder andere Vorteile
-anzunehmen.
+Den Angestellten ist es untersagt, für ihre Leistungen im Rahmen
+ihrer beruflichen Tätigkeit Geschenke, Trinkgelder oder andere Vorteile anzunehmen.
 2
 Werden trotzdem Geschenke oder Trinkgelder von Dritter Seite
 überreicht, sind diese unaufgefordert der im Betrieb bezeichneten
@@ -856,7 +865,7 @@ Trinkgeldern abhängig sind.
 1
 
 18. Haftbarkeit des Personals (§ 26 AO)
-§ 40 58)
+§ 40 59)
 
 Haftbarkeit des Personals
 
@@ -869,11 +878,11 @@ Personals (Haftungsgesetz, HG) vom 17. November 1999.
 
 Wirksamkeit
 
-Dieses Reglement ist zu publizieren; es wird rückwirkend per 1. Januar 1999 wirksam. 59)
+Dieses Reglement ist zu publizieren; es wird rückwirkend per 1. Januar 1999 wirksam. 60)
 1
 
-58)
 59)
+60)
 
 § 40 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 Publiziert am 17. 2. 1999.
