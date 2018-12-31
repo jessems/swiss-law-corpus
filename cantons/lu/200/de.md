@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "200"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2018-02-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/200/versions/3225/show_as_json"
+version: "2019-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/200/versions/3398/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10577"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zum Schweizerischen Zivilgesetzbuch
 
 (EGZGB)
 
-vom 20.11.2000 (Stand 01.02.2018)
+vom 20.11.2000 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -70,7 +70,7 @@ beschliesst:
 
 - a. Bewilligung der Namensänderung (Art. 30 Abs. 1 und 2 ZGB),
 - b. Klage auf Auflösung eines Vereins, wenn dessen Zweck widerrechtlich oder unsittlich ist (Art. 78 ZGB),
-- c. \* Klage auf Ungültigerklärung der Ehe oder der eingetragenen Partnerschaft (Art. 106 ZGB und Art. 9 PartG[^9],
+- c. \* Klage auf Ungültigerklärung der Ehe oder der eingetragenen Partnerschaft (Art. 106 ZGB und Art. 9 PartG[^9]),
 - d. \* Verfahren für die Aufnahme von Kindern zur Adoption (Art. 264 ZGB und Art. 316 Abs. 1<sup>bis</sup> ZGB) und Entscheid über die Adoption (Art. 268 Abs. 1 ZGB),
 - e. Bewilligung der Eheschliessung von Ausländerinnen und Ausländern ohne Wohnsitz in der Schweiz (Art. 43 Abs. 2 Bundesgesetz über das Internationale Privatrecht[^10] und Art. 163[^11] Zivilstandsverordnung[^12]).
 
@@ -601,6 +601,8 @@ beschliesst:
 
 <sup>1</sup> Entscheide der Kindes- und Erwachsenenschutzbehörde können mit Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG) beim Kantonsgericht angefochten werden. Dem Kantonsgericht steht auch die Ermessenskontrolle zu.
 
+<sup>2</sup> Das Kantonsgericht kann bei der Auferlegung der Prozesskosten von den Verteilungsgrundsätzen nach den §§ 198 ff. VRG abweichen und diese nach Ermessen verteilen. \*
+
 ###### § 54 \* Bei der fürsorgerischen Unterbringung
 
 <sup>1</sup> Entscheide der Einrichtung, des anordnenden Arztes oder der anordnenden Ärztin können mit Beschwerde beim Einzelrichter oder bei der Einzelrichterin des Bezirksgerichtes am Ort der Einrichtung angefochten werden.
@@ -949,7 +951,7 @@ beschliesst:
 
 <sup>1</sup> Entscheide gemäss Artikel 956a ZGB können mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht angefochten werden. Dem Kantonsgericht steht auch die Ermessenskontrolle zu.
 
-<sup>2</sup> Das Kantonsgericht entscheidet bei Beschwerden, welche die Grundbuchabgaben betreffen, in Einzelrichterbesetzung, wenn der Streitwert weniger als 10 000 Franken beträgt.
+<sup>2</sup> Das Kantonsgericht entscheidet bei Beschwerden, welche die Grundbuchabgaben betreffen, in Einzelrichterbesetzung, wenn der Streitwert weniger als 20 000 Franken beträgt. \*
 
 <sup>3</sup> Für das Verfahren vor Kantonsgericht gelten sinngemäss die Bestimmungen des VRG.
 
@@ -1196,6 +1198,7 @@ K 2000 2916 | G 2001 1
 | § 52 | 13.12.2011 | 01.01.2013 | geändert | G 2012 45 |
 | Titel 5.2.7 | 13.12.2011 | 01.01.2013 | eingefügt | G 2012 45 |
 | § 53 | 13.12.2011 | 01.01.2013 | geändert | G 2012 45 |
+| § 53 Abs. 2 | 10.09.2018 | 01.01.2019 | eingefügt | G 2018-063 |
 | § 54 | 13.12.2011 | 01.01.2013 | geändert | G 2012 45 |
 | Titel 5.2.8 | 13.12.2011 | 01.01.2013 | eingefügt | G 2012 45 |
 | § 55 | 13.12.2011 | 01.01.2013 | geändert | G 2012 45 |
@@ -1249,6 +1252,7 @@ K 2000 2916 | G 2001 1
 | § 93i | 03.11.2014 | 01.06.2015 | eingefügt | G 2015 1 |
 | Titel 7.5.4 | 03.11.2014 | 01.06.2015 | eingefügt | G 2015 1 |
 | § 93k | 03.11.2014 | 01.06.2015 | eingefügt | G 2015 1 |
+| § 93k Abs. 2 | 10.09.2018 | 01.01.2019 | geändert | G 2018-063 |
 | § 96 | 16.06.2008 | 01.01.2009 | geändert | G 2008 333 |
 | § 96 Abs. 1 | 14.03.2017 | 01.04.2017 | geändert | G 2017-049 |
 | § 97 Abs. 1 | 14.03.2017 | 01.04.2017 | geändert | G 2017-049 |
@@ -1444,6 +1448,8 @@ K 2000 2916 | G 2001 1
 | 30.10.2017 | 01.02.2018 | § 23 Abs. 1 | geändert | G 2018-005 |
 | 30.10.2017 | 01.02.2018 | § 24 Abs. 2 | geändert | G 2018-005 |
 | 30.10.2017 | 01.02.2018 | § 25 Abs. 1 | geändert | G 2018-005 |
+| 10.09.2018 | 01.01.2019 | § 53 Abs. 2 | eingefügt | G 2018-063 |
+| 10.09.2018 | 01.01.2019 | § 93k Abs. 2 | geändert | G 2018-063 |
 
 [^1]: GR 2000 1179
 [^2]: SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
