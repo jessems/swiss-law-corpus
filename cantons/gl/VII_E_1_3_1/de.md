@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII E/1/3/1"
 title: "Verordnung über den Vollzug der Verordnung über den Energiefonds"
 lang: "de"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/38700/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/38702/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7592"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ VII E/1/3/1
 Verordnung über den Vollzug der Verordnung über den
 Energiefonds
 (Energiefondsvollzugsverordnung, VV Enf)
-Vom 6. März 2018 (Stand 1. April 2018)
+Vom 6. März 2018 (Stand 1. Januar 2019)
 
 Der Regierungsrat,
 gestützt auf die Artikel 7–9 der Verordnung über den Energiefonds 1),
@@ -24,28 +24,26 @@ Art. 1
 
 Gegenstand
 
-1
-
 Diese Verordnung regelt die Höhe und die Anforderungen von finanziellen
 Beiträgen aus dem Energiefonds in den einzelnen Förderbereichen.
+1
+
 Art. 2
 
 Anwendungsbereich
 
-1
-
 Vorhaben für kantonale Bauten sowie Bauten des Bundes erhalten keine
 Beiträge aus dem kantonalen Förderprogramm (Energiefonds).
+1
+
 Art. 3
 
 Förderbedingungen
 
-1
-
 Gesuche sind vollständig ausgefüllt und unterschrieben vor Baubeginn einzureichen. Auf zu spät eingereichte Gesuche wird nicht eingetreten, ein Anspruch auf Fördergelder entfällt.
 2
 Bei Umbauten oder Renovationen gilt als Baubeginn entweder das Aufstellen des Baugerüstes oder der Beginn der Demontagearbeiten im Gebäude.
-Bei Neubauten gilt der Aushub als Baubeginn. Beim Ersatz von Heizungs systemen gilt die Demontage der zu ersetzenden technischen Einrichtungen
+Bei Neubauten gilt der Aushub als Baubeginn. Beim Ersatz von Heizungssystemen gilt die Demontage der zu ersetzenden technischen Einrichtungen
 als Baubeginn.
 3
 Bei unvollständig ausgefüllten Gesuchen wird eine Frist zur Nachreichung
@@ -54,13 +52,15 @@ Zeitpunkt der vollständig eingereichten Unterlagen.
 4
 Die detaillierten Förderbedingungen sind den spezifischen Gesuchsformularen zu entnehmen. Die modulspezifischen Bestimmungen des durch die
 Konferenz der kantonalen Energiedirektoren am 21. August 2015 verabschiedeten harmonisierten Fördermodells (HFM 2015) sind verbindlich.
+1
+
 Art. 4
 
 Anrechenbare Kosten
 
+Es werden maximal 50 Prozent der ausgewiesenen Investitionskosten vergütet.
 1
 
-Es werden maximal 50 Prozent der ausgewiesenen Investitionskosten vergütet.
 1)
 
 GS VII E/1/3
@@ -74,34 +74,31 @@ Art. 5
 
 Anhänge
 
-1
-
 Die Anhänge dieser Verordnung regeln die Anforderungen an die Gesuche
 um Förderbeiträge und legen die Förderansätze fest.
 2
 Sie sind integrierender Bestandteil dieser Verordnung.
+1
 
 2. Förderbereich Gebäudehülle
 Art. 6
 
 Sanierung von Einzelbauteilen
 
-1
-
 Für Teilsanierungen von Altbauten werden pauschale Förderbeiträge pro
 Quadratmeter sanierter Fläche gewährt.
+1
+
 Art. 7
 
 Gesamtsanierung
 
+Für die Gesamtsanierung (mehr als 90 % aller Aussenflächen Dach, Fassaden und Fenster) wird ein Bonusbeitrag ausbezahlt.
 1
 
-Für die Gesamtsanierung (mehr als 90 % aller Aussenflächen Dach, Fassaden und Fenster) wird ein Bonusbeitrag ausbezahlt.
 Art. 8
 
 Ersatzneubauten
-
-1
 
 Für Ersatzneubauten, welche die Anforderungen von Artikel 7 und 10 der
 Verordnung über den Energiefonds erfüllen, wird ein Pauschalbeitrag pro
@@ -109,44 +106,43 @@ abgebrochenes Gebäude und ein Flächenbeitrag pro Quadratmeter Energiebezugsfl�
 Gebäudes) gewährt.
 2
 Bei Bauvorhaben mit drei und mehr Abbruchobjekten wird der Förderbeitrag im Einzelfall pauschal festgelegt.
+1
+
 Art. 9
 
 Sanierung nach einem Niedrigenergiestandard
 
-1
-
 Für Altbauten, die gesamthaft nach einem Niedrigenergiestandard saniert
 werden, wird ein Förderbeitrag entsprechend dem gewählten Standard pro
 Quadratmeter Energiebezugsfläche gewährt.
+1
+
 Art. 10
 
 Neubauten nach einem Niedrigenergiestandard
 
-1
-
 Für Neubauten, die nach Minergie-P oder -A gebaut werden, wird ein Förderbeitrag pro Quadratmeter Energiebezugsfläche gewährt.
+1
 
 3. Förderbereich erneuerbare Energie und Haustechnik
 Art. 11
-1
 
 Ersatz von Heizöl-, Erdgas- oder Elektroheizungen
 
 Für den Ersatz von Heizöl-, Erdgas- oder Elektroheizungen durch Holzfeuerungen, Luft/Wasser-, Sole/Wasser- oder Wasser/Wasser-Wärmepumpen
 wird ein Förderbeitrag gewährt.
+1
 
 2
 
 VII E/1/3/1
-2
-
 Beim Ersatz von Elektro-Einzelspeicher durch Wärmepumpen, Holzzentralheizungen oder Anschluss an ein Fernwärmenetz wird an den Einbau des
 hydraulischen Systems ein Förderbeitrag gewährt.
+2
+
 Art. 12
 
 Automatische Holzfeuerungen
-
-1
 
 Für automatische Holzfeuerungen ohne Wärmenetz mit über 70 Kilowatt
 Feuerungswärmeleistung wird ein Förderbeitrag gewährt.
@@ -155,25 +151,25 @@ Für automatische Holzfeuerungen mit Wärmenetz mit einer Feuerungswärmeleistun
 3
 Für automatische Holzfeuerungen mit Wärmenetz mit über 300 Kilowatt
 Feuerungswärmeleistung wird ein Förderbeitrag gemäss Artikel 15 gewährt.
+1
+
 Art. 13
 
 Thermische Solarnutzung
 
+Für Anlagen zur thermischen Nutzung der Sonnenenergie wird ein Förderbeitrag gewährt.
 1
 
-Für Anlagen zur thermischen Nutzung der Sonnenenergie wird ein Förderbeitrag gewährt.
 Art. 14
 
 Anschluss an Wärmenetze
 
+Beim Anschluss an ein bestehendes oder neues Wärmenetz wird ein Förderbeitrag gewährt.
 1
 
-Beim Anschluss an ein bestehendes oder neues Wärmenetz wird ein För derbeitrag gewährt.
 Art. 15
 
 Neubau und Erweiterung Wärmenetze
-
-1
 
 Es werden Förderbeiträge gewährt für den Neubau und die Erweiterung
 von:
@@ -181,11 +177,11 @@ a.
 Wärmenetzen;
 b.
 Wärmeerzeugungsanlagen.
+1
+
 Art. 16
 
 Förderung im Einzelfall
-
-1
 
 Um zukunftsgerichteten Technologien zur Marktreife zu verhelfen, werden
 folgende Projekte mit Beitragszahlungen unterstützt:
@@ -203,6 +199,7 @@ f.
 energetische Bestandesaufnahmen (Energie-Check-Up);
 g.
 zeitlich oder mengenmässig befristete Förderprojekte.
+1
 
 3
 
@@ -210,10 +207,8 @@ VII E/1/3/1
 4. Förderbereich Energiecoaching / Energieeffizienz
 Art. 17
 
-Energiecoaching und Gebäudeenergieausweis der Kantone
-(GEAK plus)
-
-1
+Energiecoaching, Gebäudeenergieausweis der Kantone (GEAK
+plus) und Heizungsersatz *
 
 Energie-Coaches sind durch den Kanton zertifizierte ausgewiesene und
 unabhängige Energiefachpersonen.
@@ -222,16 +217,19 @@ Die Begleitung einer Sanierung durch einen Energie-Coach wird mit Förderbeiträ
 3
 Im Rahmen der Beratung ist der Gebäudeenergieausweis der Kantone
 (GEAK plus) zu erstellen.
+4
+Für die Impulsberatung Heizungsersatz wird ein Förderbeitrag gewährt. *
+1
+
 Art. 18
 
 Energieeffizienz Beleuchtung
 
-1
-
 Für den Ersatz der Beleuchtung in Industrie, Gewerbe, Bürobauten und
 Verkaufslokalen wird ein Förderbeitrag gewährt.
-Art. 19
 1
+
+Art. 19
 
 Energieeffizienz Gebäudetechnik
 
@@ -240,8 +238,119 @@ wird ein Beitrag gewährt.
 2
 Der Beitrag wird pro Quadratmeter Energiebezugsfläche in den in der
 Norm bezeichneten sieben Gewerken festgelegt und gilt pro Gewerk.
+1
 
 4
+
+VII E/1/3/1
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+11.12.2018
+
+01.01.2019
+
+Art. 17
+
+Sachüberschrift geänd.
+
+SBE 2018 48
+
+11.12.2018
+
+01.01.2019
+
+Art. 17 Abs. 4
+
+eingefügt
+
+SBE 2018 48
+
+11.12.2018
+
+01.01.2019
+
+Anhang A1
+
+Inhalt geändert
+
+SBE 2018 48
+
+11.12.2018
+
+01.01.2019
+
+Anhang A3
+
+Inhalt geändert
+
+SBE 2018 48
+
+5
+
+VII E/1/3/1
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 17
+
+11.12.2018
+
+01.01.2019
+
+Sachüberschrift geänd.
+
+SBE 2018 48
+
+Art. 17 Abs. 4
+
+11.12.2018
+
+01.01.2019
+
+eingefügt
+
+SBE 2018 48
+
+Anhang A1
+
+11.12.2018
+
+01.01.2019
+
+Inhalt geändert
+
+SBE 2018 48
+
+Anhang A3
+
+11.12.2018
+
+01.01.2019
+
+Inhalt geändert
+
+SBE 2018 48
+
+6
 
 A1. Anhang: Förderbereich Gebäudehülle
 Sanierung von
@@ -360,22 +469,18 @@ Minergie-A-Standard werden folgende Ansätze pro Quadratmeter
 Energiebezugsfläche (Fr./m2 EBF) gewährt.
 Beitragsbemessung (Fr./m2 EBF)
 Standard
-Basis
 Minergie-A
 Minergie-P
 
 EFH
-50
 150
 200
 
 MFH
-20
 90
 120
 
 nicht Wohnbau
-20
 60
 85
 
@@ -668,6 +773,21 @@ Nur GEAK-plus
 
 1500 Fr.
 1000 Fr.
+
+Zusatzbestimmungen
+- Die einzureichenden Unterlagen sind im Fördergesuch
+aufgeführt.
+Impulsberatung
+Heizungsersatz
+
+Anforderungen
+Unabhängige Heizungsersatzberatung durch zugelassene
+Fachspezialisten und Erstellung des Rapport
+Heizsystemwechsel:
+Beitragsbemessung
+Heizimpulsberatung
+
+250 Fr.
 
 Zusatzbestimmungen
 - Die einzureichenden Unterlagen sind im Fördergesuch
