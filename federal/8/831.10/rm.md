@@ -4,8 +4,8 @@ sr: "831.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/837_843_843"
 title: "Bundesgesetz vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung (AHVG)"
 lang: "rm"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20180101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-63-837_843_843-20180101-rm-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20190101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-63-837_843_843-20190101-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ La translaziun d’in relasch federal serva a l’infurmaziun, n’ha dentant na
 Lescha federala
 davart l’assicuranza per vegls e survivents
 (LAVS)1
-dals 20 da december 1946 (versiun dal 1. da schaner 2018)
+dals 20 da december 1946 (versiun dal 1. da schaner 2019).
 
 L’Assamblea federala da la Confederaziun svizra,
 sa basond sin l’artitgel 34quater da la Constituziun federala2,3
@@ -27,7 +27,9 @@ concluda:
 Emprima part: L’assicuranza
 Emprim chapitel:5 Applitgabladad da la LPGA
 Art. 1
-1 Las disposiziuns da la Lescha federala dals 6 d’october 20006 davart la part generala dal dretg d’assicuranza sociala (LPGA) èn applitgablas per l’assicuranza per
+1 Las disposiziuns da la Lescha federala dals 6 d’october 20006 davart la part gene-
+
+rala dal dretg d’assicuranza sociala (LPGA) èn applitgablas per l’assicuranza per
 vegls e survivents ch’è reglada en l’emprima part, nun che questa lescha prevesia
 expressivamain ina divergenza da la LPGA.
 2 La LPGA n’è, cun excepziun dals artitgels 32 e 33, betg applitgabla per la conces-
@@ -138,8 +140,7 @@ Assicuranza per vegls e survivents. LF
 
 a.
 
-persunas che lavuran a l’exteriur per in patrun cun sedia en Svizra e che
-vegnan salarisadas da quel, sch’il patrun dat ses consentiment;
+persunas che lavuran a l’exteriur per in patrun cun sedia en Svizra e che vegnan salarisadas da quel, sch’il patrun dat ses consentiment;
 
 b.
 
@@ -162,8 +163,9 @@ activitad da gudogn ch’èn assicuradas tenor l’alinea 1 litera c, alinea 3 l
 a u pervia d’ina cunvegna internaziunala.21
 
 5 Il Cussegl federal determinescha en detagl las cundiziuns per la cuntinuaziun da
+l’assicuranza tenor l’alinea 3 e per la participaziun tenor l’alinea 4; plinavant
+fixescha el ils detagls areguard la retratga ed areguard l’exclusiun.22
 
-l’assicuranza tenor l’alinea 3 e per la participaziun tenor l’alinea 4; plinavant fixescha el ils detagls areguard la retratga ed areguard l’exclusiun.22
 Art. 223
 
 Assicuranza facultativa
@@ -209,11 +211,12 @@ la libra circulaziun da persunas en la cunvegna per midar la Convenziun davart l
 Assicuranza per vegls e survivents ed assicuranza d’invaliditad
 
 4 Las contribuziuns da las persunas assicuradas cun activitad da gudogn importan
-8,4 pertschient da l’entrada decisiva. Las persunas assicuradas ston dentant pajar en
-mintga cas la contribuziun minimala da 784 francs25 per onn.26
+
+8,4 pertschient da l'entrada decisiva. Las persunas assicuradas ston dentant pajar en
+mintga cas la contribuziun minimala da 790 francs25 per onn.26
 5 Las persunas senza activitad da gudogn pajan ina contribuziun tenor lur relaziuns
 
-socialas. La contribuziun minimala importa 784 francs27 per onn. La contribuziun
+socialas. La contribuziun minimala importa 790 francs27 per onn. La contribuziun
 maximala correspunda a 25 giadas la contribuziun minimala.28
 6 Il Cussegl federal decretescha prescripziuns cumplementaras davart l’assicuranza
 
@@ -251,12 +254,12 @@ b. e c. …31
 
 4
 
-Import tenor l’art. 2 da l’O 15 dals 15 d’oct. 2014 davart adattaziuns al svilup dals salaris
-e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2015 (AS 2014 3335).
+Import tenor l'art. 2 da l'O 19 dals 21 da sett. 2018 davart adattaziuns al svilup dals salaris
+e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2019 (AS 2018 3527).
 Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun),
 en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
-Import tenor l’art. 2 da l’O 15 dals 15 d’oct. 2014 davart adattaziuns al svilup dals salaris
-e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2015 (AS 2014 3335).
+Import tenor l'art. 2 da l'O 19 dals 21 da sett. 2018 davart adattaziuns al svilup dals salaris
+e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2019 (AS 2018 3527).
 Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun),
 en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
 Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi
@@ -347,6 +350,7 @@ Contribuziuns d’entradas or da l’activitad da gudogn dependenta
 1. Princip
 
 1 Da l’entrada or da l’activitad da gudogn dependenta, numnà salari decisiv en quai
+
 che suonda, vegn incassada ina contribuziun da 4,2 pertschient.38
 2 Sco salari decisiv valan tut las remuneraziuns per lavurs prestadas en ina plazza
 
@@ -368,7 +372,6 @@ cumplenì 65 onns.39
 4 Il Cussegl federal po excluder dal salari decisiv prestaziuns socialas sco er paja-
 
 ments ch’in patrun ha fatg a ses lavurants a chaschun d’eveniments spezials.
-
 5 …40
 
 Art. 641
@@ -376,7 +379,9 @@ Art. 641
 2. Contribuziuns dals lavurants da patruns che n’èn betg obligads da
 pajar contribuziuns
 
-1 Ils lavurants d’in patrun che n’è betg obligà da pajar contribuziuns, pajan contribuziuns dad 8,4 pertschient sin lur salari decisiv.42
+1 Ils lavurants d’in patrun che n’è betg obligà da pajar contribuziuns, pajan contribu-
+
+ziuns dad 8,4 pertschient sin lur salari decisiv.42
 2 Las contribuziuns dals lavurants da patruns che n’èn betg obligads da pajar con-
 
 tribuziuns, pon vegnir incassadas tenor l’artitgel 14 alinea 1, sch’il patrun dat ses
@@ -421,15 +426,18 @@ Art. 845
 Contribuziuns d’entradas or da l’activitad da gudogn independenta
 1. Princip
 
-1 Da l’entrada or da l’activitad da gudogn independenta vegn incassada ina contribuziun da 7,8 pertschient. Per calcular la contribuziun vegn l’entrada arrundada giu sin
-ils proxims 100 francs. Sche quella importa main che 56 400 francs per onn, dentant
-almain 9400 francs per onn,46 sa reducescha la tariffa da contribuziun fin a 4,2
-pertschient tenor ina scala degressiva che vegn fixada dal Cussegl federal.
-2 Sche l’entrada or da l’activitad da gudogn independenta importa 9300 francs per
+1 Da
 
-onn u damain, sto la persuna assicurada pajar la contribuziun minimala da 392 francs
+l'entrada or da l'activitad da gudogn independenta vegn incassada ina
+contribuziun da 7,8 pertschient. Per calcular la contribuziun vegn l'entrada arrundada
+giu sin ils proxims 100 francs. Sche quella importa main che 56 900 francs per onn,
+dentant almain 9500 francs per onn,46 sa reducescha la tariffa da contribuziun fin a
+4,2 pertschient tenor ina scala degressiva che vegn fixada dal Cussegl federal.
+2 Sche l'entrada or da l'activitad da gudogn independenta importa 9400 francs per
+
+onn u damain, sto la persuna assicurada pajar la contribuziun minimala da 395 francs
 per onn,47 nun che quest import saja gia vegnì pajà sin ses salari decisiv. En quest
-cas po ella pretender che la contribuziun per l’activitad da gudogn independenta
+cas po ella pretender che la contribuziun per l'activitad da gudogn independenta
 vegnia incassada tenor la tariffa la pli bassa da la scala degressiva.
 Art. 9
 
@@ -438,7 +446,6 @@ Art. 9
 1 Entradas or da l’activitad da gudogn dependenta èn tut las entradas da gudogn che
 
 na derivan betg d’ina indemnisaziun per lavurs prestadas en plazza dependenta.
-
 2 Per eruir las entradas or da l’activitad da gudogn independenta vegnan deducids da
 
 l’entrada brutta:
@@ -473,10 +480,10 @@ Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la reali
 en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
 Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun),
 en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
-Imports tenor l’art. 1 da l’O 15 dals 15 d’oct. 2014 davart adattaziuns al svilup dals salaris
-e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2015 (AS 2014 3335).
-Imports tenor l’art. 2 da l’O 15 dals 15 d’oct. 2014 davart adattaziuns al svilup dals salaris
-e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2015 (AS 2014 3335).
+Imports tenor l'art. 1 da l'O 19 dals 21 da sett. 2018 davart adattaziuns al svilup dals salaris
+e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2019 (AS 2018 3527).
+Imports tenor l'art. 2 da l'O 19 dals 21 da sett. 2018 davart adattaziuns al svilup dals salaris
+e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2019 (AS 2018 3527).
 Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun),
 en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
 
@@ -489,20 +496,19 @@ Assicuranza per vegls e survivents ed assicuranza d’invaliditad
 e.49 ils apports persunals ad instituziuns da la prevenziun professiunala, sch’ellas
 correspundan a la part usitada dal patrun;
 f.50 il tschains da l’agen chapital ch’è vegnì investì en il manaschi; la tariffa da
-tschains correspunda a la rendita media annuala en francs svizzers dals
-emprests dals debiturs naziunals betg publics.
+tschains correspunda a la rendita media annuala en francs svizzers dals emprests dals debiturs naziunals betg publics.
 Il Cussegl federal è autorisà da permetter sche necessari ulteriuras deducziuns da
 l’entrada brutta or da l’activitad da gudogn independenta.
 3 Las entradas or da l’activitad da gudogn independenta e l’agen chapital ch’è vegnì
 
 investì en il manaschi vegnan eruids da las autoritads chantunalas da taglia e communitgads a las cassas da cumpensaziun.51
 4 Las deducziuns admessas tenor il dretg fiscal da las contribuziuns tenor l’artitgel 8
+
 da questa lescha sco er tenor l’artitgel 3 alinea 1 da la Lescha federala dals 19 da zercladur 195952 davart l’assicuranza d’invaliditad (LAI) e tenor l’artitgel 27 alinea 2 da
 la Lescha federala dals 25 da settember 195253 davart l’urden da cumpensaziun dal
 gudogn per persunas che prestan servetsch ed en cas d’ina maternitad ston vegnir
 adidas da las cassas da cumpensaziun tar las entradas communitgadas da las autoritads da taglia. Las entradas communitgadas ston vegnir messas a quint
 100 pertschient a norma da las tariffas da contribuziun vertentas.54
-
 Art. 9bis 55
 
 Adattaziun da la scala degressiva da las contribuziuns e da la
@@ -548,11 +554,13 @@ gudogn
 Art. 1056
 1 Las persunas senza activitad da gudogn pajan ina contribuziun tenor lur relaziuns
 
-socialas. La contribuziun minimala importa 392 francs, la contribuziun maximala
+socialas. La contribuziun minimala importa 395 francs, la contribuziun maximala
 correspunda a 50 giadas la contribuziun minimala. Las persunas cun activitad da
-gudogn che pajan l’onn chalendar – eventualmain inclusiv la contribuziun dal patrun
-– main che 392 francs57, valan sco persunas senza activitad da gudogn. Il Cussegl
-federal po augmentar l’import minimal tenor las relaziuns socialas da la persuna assicurada, sche quella n’ha betg permanentamain in’activitad da gudogn cumplaina.58
+gudogn che pajan l'onn chalendar – eventualmain inclusiv la contribuziun dal patrun
+– main che 395 francs57, valan sco persunas senza activitad da gudogn. Il Cussegl
+federal po augmentar l'import minimal tenor las relaziuns socialas da la persuna
+assicurada, sche quella n'ha betg permanentamain in'activitad da gudogn
+cumplaina.58
 2 La contribuziun minimala pajan:
 
 a.
@@ -570,7 +578,6 @@ persunas senza activitad da gudogn che vegnan sustegnidas finanzialmain da
 terzas persunas.59
 
 2bis Il Cussegl federal po prevair la contribuziun minimala per ulteriuras persunas
-
 senza activitad da gudogn, sch’i n’è betg raschunaivel da pretender dad ellas contribuziuns pli autas.60
 3 Il Cussegl federal decretescha prescripziuns pli detagliadas davart il circul da per-
 
@@ -578,7 +585,6 @@ sunas che valan sco persunas senza activitad da gudogn sco er davart la calculaz
 da las contribuziuns. El po fixar che las contribuziuns pajadas or da las entradas da
 gudogn vegnian quintadas sin giavisch da la persuna assicurada tar las contribuziuns
 che quel debitescha sco persuna senza activitad da gudogn.
-
 4 Il Cussegl federal po obligar scolas d’annunziar a la cassa da cumpensaziun cumpe-
 
 tenta tut ils students che pudessan esser obligads da pajar contribuziuns sco persunas
@@ -593,8 +599,8 @@ senza activitad da gudogn. La cassa da cumpensaziun po delegar a la scola l’in
 
 Versiun tenor la cifra I da la LF dals 24 da zer. 1977 (9. revisiun da la AVS), en vigur dapi
 il 1. da schan. 1979 (AS 1978 391; BBl 1976 III 1).
-Import tenor l’art. 2 da l’O 15 dals 15 d’oct. 2014 davart adattaziuns al svilup dals salaris
-e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2015 (AS 2014 3335).
+Imports tenor l'art. 2 da l'O 19 dals 21 da sett. 2018 davart adattaziuns al svilup dals salaris
+e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2019 (AS 2018 3527).
 Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun),
 en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
 Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun),
@@ -691,9 +697,9 @@ lavurants d’in patrun che n’è betg obligà da pajar contribuziuns, ston veg
 pajadas periodicamain. Il Cussegl federal fixescha las periodas da calculaziun e da
 contribuziun.66
 2bis Las contribuziuns da requirents d’asil, da persunas admessas provisoricamain e
-
 da persunas cun basegn da protecziun senza permissiun da dimora e senza activitad
 da gudogn, ston vegnir fixadas cun resalva da l’artitgel 16 alinea 1 pir, cura:
+
 a.
 
 che questas persunas èn vegnidas renconuschidas sco fugitivs;
@@ -708,7 +714,6 @@ ch’i cumenza in dretg d’ina prestaziun en il senn da questa lescha u da la
 LAI67 pervia da la vegliadetgna, da la mort u da l’invaliditad da questas persunas.68
 
 3 Per regla vegnan las contribuziuns che ston vegnir pajadas dals patruns, incassadas
-
 en ina procedura nunformala tenor l’artitgel 51 LPGA69. Quai vala en divergenza da
 l’artitgel 49 alinea 1 LPGA er per contribuziuns considerablas.70
 4 Il Cussegl federal decretescha prescripziuns davart:
@@ -772,6 +777,7 @@ ziun, pretenda quella in supplement da 50 pertschient sin las contribuziuns debi
 En cas da repetiziun augmenta la cassa da cumpensaziun il supplement fin a maximalmain 100 pertschient da las contribuziuns debitadas. Il supplement na dastga betg
 vegnir deducì dal salari dal lavurant.
 2 L’incassament da supplements premetta ch’il patrun saja vegnì sentenzià pervia
+
 d’in delict u pervia d’in surpassament en il senn dals artitgels 87 ed 88.
 3 Ils supplements vegnan pajads da la cassa da cumpensaziun al Fond da cumpensa-
 
@@ -821,9 +827,9 @@ Assicuranza per vegls e survivents. LF
 831.10
 
 2 Las contribuziuns vegnan per regla er incassadas sin la via da sequestraziun envers
+
 in debitur ch’è suttamess a la scussiun da concurs (art. 43 da la Lescha federala dals
 11 d’avrigl 188979 davart scussiun e concurs).
-
 Art. 1680
 
 Surannaziun
@@ -836,13 +842,16 @@ na pon ellas betg pli vegnir pretendidas u pajadas. En divergenza da l’artitge
 che la taxaziun decisiva da la taglia è entrada en vigur.82 Sch’ina pretensiun posteriura vegn deducida d’in malfatg, per il qual il dretg penal prescriva ina surannaziun
 pli lunga, è decisiva questa surannaziun.
 2 La pretensiun da contribuziuns fatga valair tenor l’alinea 1 finescha 5 onns suenter
+
 la scadenza da l’onn chalendar ch’ella è entrada en vigur.83 Il termin vegn suspendì
 per la durada d’in inventari public u d’in moratori da relasch. Sch’ina procedura da
 scussiun u da concurs è pendenta cur ch’il termin scada, finescha il termin cun la
 conclusiun da questa procedura. L’artitgel 149a alinea 1 da la Lescha federala dals
 11 d’avrigl 188984 davart scussiun e concurs na po betg vegnir applitgà.85 Pretensiuns da contribuziun che n’èn betg extinguidas il mument ch’il dretg d’ina renta
 cumenza, pon en mintga cas anc vegnir scuntradas tenor l’artitgel 20 alinea 386.
-3 Il dretg da restituziun da contribuziuns pajadas memia bler finescha cun la scadenza da l’onn che la persuna ch’è obligada da pajar contribuziuns ha survegnì enconuschientscha da sias prestaziuns memia autas, il pli tard dentant 5 onns suenter la
+3 Il dretg da restituziun da contribuziuns pajadas memia bler finescha cun la scaden-
+
+za da l’onn che la persuna ch’è obligada da pajar contribuziuns ha survegnì enconuschientscha da sias prestaziuns memia autas, il pli tard dentant 5 onns suenter la
 scadenza da l’onn chalendar che las contribuziuns èn vegnidas pajadas. Per contribuziuns tenor ils artitgels 6 alinea 1, 8 alinea 1 e 10 alinea 1 finescha il termin – en
 divergenza da l’artitgel 25 alinea 3 LPGA – en mintga cas pir 1 onn suenter la scadenza da l’onn chalendar che la taxaziun decisiva da la taglia è entrada en vigur.
 Sche contribuziuns dal patrun e dal lavurant èn vegnidas pajadas da prestaziuns
@@ -894,7 +903,6 @@ Dretg d’ina renta89
 1 Il dretg da rentas da vegliadetgna e per survivents han burgais svizzers, persunas
 
 estras e persunas senza naziunalitad tenor las suandantas disposiziuns.90 …91
-
 2 Las persunas estras sco er lur survivents senza dretg da burgais svizzer han il dretg
 
 da rentas, uschè ditg ch’els han lur domicil e lur dimora ordinaria (art. 13 LPGA92)
@@ -902,9 +910,7 @@ en Svizra.93 Questa premissa sto vegnir ademplida persunalmain da mintga persuna
 che survegn ina renta.94 Resalvadas restan las prescripziuns spezialas dal dretg federal davart il status dals fugitivs e da las persunas senza naziunalitad sco er las cunvegnas internaziunalas divergentas, en spezial cun stadis, dals quals la legislaziun conceda als burgais svizzers ed a lur survivents avantatgs ch’èn circa equivalents a quels
 da questa lescha.95 96
 2bis Per il dretg d’ina renta en cas da persunas che han gì successivamain pliras
-
 naziunalitads è decisiva la naziunalitad durant la retratga da la renta.97
-
 3 A las persunas estras che han lur domicil a l’exteriur e che derivan d’in stadi, cun il
 
 qual i n’è vegnida fatga nagina cunvegna internaziunala, sco er a lur survivents pon
@@ -1051,10 +1057,9 @@ ditad fin al cumenzament dal dretg d’ina renta da vegliadetgna, survegnan vina
 questa renta, fin ch’il conjugal acquista il dretg d’ina renta da vegliadetgna u d’ina
 renta d’invaliditad. Ina persuna divorziada ha il medem status sco ina persuna maridada, sch’ella procura predominantamain per ils uffants ch’èn attribuids ad ella e
 sch’ella na po pretender nagina renta d’invaliditad u da vegliadetgna per sasezza.112
-
 2 En divergenza da l’artitgel 20 LPGA113 sto la renta supplementara vegnir pajada al
-
 conjugal che n’ha betg il dretg da la renta:
+
 a.
 
 sin sia dumonda, sch’il conjugal che ha il dretg da la renta n’ademplescha
@@ -1068,9 +1073,11 @@ c.
 
 d’uffizi, sch’ils conjugals èn divorziads.114
 
-3 Ordinaziuns divergentas da la dretgira civila restan resalvadas en ils cas da
-l’alinea 2.115
+3 Ordinaziuns
 
+divergentas da la dretgira civila restan resalvadas en ils cas da
+
+l’alinea 2.115
 Art. 22ter 116
 
 Renta per uffants
@@ -1116,6 +1123,7 @@ Assicuranza per vegls e survivents. LF
 denta a la renta da vegliadetgna, n’exista nagin dretg d’ina renta per uffants, nun ch’i
 sa tractia d’uffants da l’auter conjugal.
 2 La renta per uffants vegn pajada ora sco la renta, a la quala ella sa referescha.
+
 Resalvadas restan las disposiziuns davart l’utilisaziun tenor l’intent (art. 20
 LPGA117) ed ordinaziuns divergentas da la dretgira civila. Il Cussegl federal po
 reglar il pajament per cas spezials en divergenza da l’artitgel 20 LPGA, particularmain per uffants da geniturs separads u divorziads.118
@@ -1128,7 +1136,6 @@ Renta per vaivas u vaivs
 1 Il dretg d’ina renta per vaivas u vaivs han vaivas e vaivs che han uffants il mument
 
 ch’il conjugal mora.
-
 2 Il medem status sco uffants da vaivas u vaivs han:
 
 a.
@@ -1158,8 +1165,8 @@ b.
 cun la mort da la vaiva u dal vaiv.
 
 5 Il dretg recumenza, sche la nova lètg vegn divorziada u declerada per nunvalaivla.
-
 Il Cussegl federal regla ils detagls.
+
 Art. 24121
 
 Disposiziuns spezialas
@@ -1232,7 +1239,6 @@ Renta per orfens
 1 Uffants, dals quals il bab u la mamma è mort, han il dretg d’ina renta per orfens.
 
 Sche tuts dus geniturs èn morts, han els il dretg da duas rentas per orfens.
-
 2 Uffants chattads han il dretg d’ina renta per orfens.
 3 Il Cussegl federal regla il dretg d’ina renta per orfens per uffants confidads.
 4 Il dretg d’ina renta per orfens cumenza l’emprim di dal mais che suonda il mais da
@@ -1287,8 +1293,7 @@ cumpletta;
 
 b.
 
-rentas parzialas per persunas assicuradas cun ina durada da contribuziun
-incumpletta.129
+rentas parzialas per persunas assicuradas cun ina durada da contribuziun incumpletta.129
 
 I. Basas per calcular las rentas ordinarias
 Art. 29bis 130
@@ -1333,7 +1338,6 @@ Assicuranza per vegls e survivents ed assicuranza d’invaliditad
 
 dretg da la renta cumenza, da las periodas da contribuziun avant il 1. da schaner
 suenter che la persuna ha cumplenì 20 onns, sco er dals onns supplementars.131
-
 Art. 29ter 132
 
 Durada da contribuziun cumpletta
@@ -1353,8 +1357,7 @@ durant las qualas il conjugal tenor l’artitgel 3 alinea 3 ha pajà almain la c
 
 c.
 
-per las qualas pon vegnir messas a quint bunificaziuns d’educaziun u da
-tgira.
+per las qualas pon vegnir messas a quint bunificaziuns d’educaziun u da tgira.
 
 Art. 29quater 133
 
@@ -1377,12 +1380,14 @@ da las bunificaziuns da tgira.
 Art. 29quinquies 134 2. Entradas da gudogn sco er contribuziuns da persunas senza
 activitad da gudogn
 1 En cas da persunas cun activitad da gudogn vegnan resguardadas mo las entradas,
+
 per las qualas èn vegnidas pajadas contribuziuns.
 2 Las contribuziuns da persunas senza activitad da gudogn vegnan multiplitgadas cun
 
 100, divididas tras la tariffa da contribuziun dubla tenor l’artitgel 5 alinea 1 e lura
 quintadas sco entradas da gudogn.
 3 Las entradas ch’ils conjugals han cuntanschì durant ils onns chalendars da la lètg
+
 cuminaivla vegnan divididas ed attribuidas mintgamai per la mesadad als dus conjugals. Las entradas vegnan divididas:
 
 131
@@ -1428,7 +1433,6 @@ l’assicuranza svizra per vegls e survivents.
 5 L’alinea 4 n’è betg applitgabel per l’onn chalendar, en il qual la lètg vegn serrada u
 
 schliada.137
-
 6 Il Cussegl federal regla la procedura. El fixescha en spezial, tge cassa da cumpen-
 
 saziun che sto reparter las entradas.138
@@ -1496,16 +1500,14 @@ Art. 29septies 143
 
 4. Bunificaziuns da tgira
 
-1 Persunas
+1 Persunas assicuradas che tgiran parents en lingia ascendenta u descendenta u fra-
 
-assicuradas che tgiran parents en lingia ascendenta u descendenta u
-fragliuns che han in dretg renconuschì d’ina indemnisaziun da la AVS, da la AI, da
+gliuns che han in dretg renconuschì d’ina indemnisaziun da la AVS, da la AI, da
 l’assicuranza obligatorica cunter accidents u da l’assicuranza militara a persunas
 dependentas d’agid d’almain in grad mesaun, han il dretg da l’imputaziun d’ina
 bunificaziun da tgira, sch’ellas pon cuntanscher facilmain las persunas ch’ellas
 tgiran.144 Ellas ston far valair quest dretg mintga onn en scrit. Ils conjugals, ils sirs
 ed ils uffants figliasters han il medem status sco ils parents.
-
 2 Sch’igl exista durant la medema perioda in dretg d’ina bunificaziun d’educaziun,
 na po vegnir messa a quint nagina bunificaziun da tgira.
 3 Il Cussegl federal po circumscriver pli detagliadamain il criteri da la cuntanschibla-
@@ -1521,19 +1523,19 @@ mo in conjugal è assicurà tar l’assicuranza svizra per vegls e survivents;
 
 c.
 
-las premissas per metter a quint ina bunificaziun da tgira na vegnan betg ademplidas durant l’entir onn chalendar.
+las premissas per metter a quint ina bunificaziun da tgira na vegnan betg
+ademplidas durant l’entir onn chalendar.
 
 4 La bunificaziun da tgira correspunda a l’import da la renta da vegliadetgna annuala
 
 minimala traidubla tenor l’artitgel 34 il mument ch’il dretg da la renta cumenza. Ella
 vegn registrada en il conto individual.
-
 5 Sch’il dretg d’ina bunificaziun da tgira na vegn betg fatg valair entaifer 5 onns
 
 suenter la fin da l’onn chalendar, en il qual ina persuna è vegnida tgirada, na vegn la
 bunificaziun per l’onn respectiv betg pli registrada en il conto individual.
-
 6 En cas da persunas maridadas vegn la bunificaziun da tgira attribuida – durant ils
+
 onns chalendars da la lètg – mintgamai per la mesadad als dus conjugals. A la divisiun èn dentant suttamessas mo las bunificaziuns per il temp tranter il 1. da schaner
 suenter la cumplenida dal 20. onn ed ils 31 da december avant ch’il cas assicurà è
 capità tar il conjugal che ha sco emprim il dretg da la renta.
@@ -1582,6 +1584,7 @@ Contos individuals
 contos individuals, en ils quals vegnan inscrittas las indicaziuns necessarias per
 calcular las rentas ordinarias. Il Cussegl federal regla ils detagls.
 2 Las entradas da gudogn cuntanschidas d’in lavurant, da las qualas il patrun ha
+
 deducì las contribuziuns legalas, vegnan registradas en il conto individual, er sch’il
 patrun n’ha betg pajà las contribuziuns correspundentas a la cassa da cumpensaziun.153
 3 Las entradas, per las qualas ils lavurants ston pajar contribuziuns, vegnan regi-
@@ -1633,11 +1636,12 @@ activitad da gudogn ch’el ha exequì durant in onn precedent e per la quala ig
 è vegnì pajà pli pauc che la contribuziun minimala.154
 
 4 Las entradas da las persunas cun activitad da gudogn independenta, dals lavurants
+
 da patruns che n’èn betg obligads da pajar contribuziuns sco er da las persunas senza
 activitad da gudogn vegnan adina registradas sut quel onn, per il qual las contribuziuns vegnan fixadas.155
-
 Art. 31156 157 Fixaziun d’ina nova renta
-Sch’ina renta da vegliadetgna sto vegnir fixada da nov, perquai ch’il conjugal survegn il dretg da la renta u perquai che la lètg vegn schliada, èn decisivas las
+Sch’ina renta da vegliadetgna sto vegnir fixada da nov, perquai ch’il conjugal
+survegn il dretg da la renta u perquai che la lètg vegn schliada, èn decisivas las
 prescripziuns da calculaziun che valevan cur che la renta è vegnida calculada per
 l’emprima giada. La renta fixada da nov sin basa da questas disposiziuns sto vegnir
 actualisada.
@@ -1648,12 +1652,10 @@ Art. 33159 160 Renta per survivents
 da contribuziun e las entradas medias annualas dal defunct, eruidas sin basa da las
 entradas betg partidas sco er sin basa da sias bunificaziuns d’educaziun u da tgira.
 L’alinea 2 resta resalvà.
-
 2 Sch’ils geniturs èn morts, èn decisivas per la calculaziun da las duas rentas per
 
 orfens la durada da contribuziun da mintga genitur e las entradas medias annualas
 dals defuncts, eruidas tenor ils princips generals (art. 29quater ss.).
-
 3 Sch’il defunct n’ha betg anc 45 onns, cur ch’el mora, vegn la media da sias entra-
 
 das da gudogn augmentada procentualmain per calcular la renta per survivents. Il
@@ -1691,15 +1693,14 @@ Art. 33bis 161
 Remplazzament d’ina renta d’invaliditad162
 
 1 Rentas da vegliadetgna u per survivents che remplazzan in renta tenor la LAI163,
-
 vegnan calculadas sin basa dals medems criteris sco per la renta d’invaliditad, sch’i
 resulta uschia in avantatg per la persuna che ha il dretg da la renta.
-
 1bis En
 
 cas da conjugals sto la calculaziun da las rentas vegnir adattada tenor
 l’alinea 1, sche las premissas per la divisiun e per l’imputaziun vicendaivla da las
 entradas èn ademplidas.164
+
 2 Sche la renta d’invaliditad è vegnida calculada tenor l’artitgel 37 alinea 2 LAI, vala
 
 questa disposiziun tenor il senn er per la renta da vegliadetgna u per survivents che
@@ -1710,14 +1711,15 @@ rentas ordinarias da vegliadetgna u per survivents remplazzan las rentas
 extraordinarias d’invaliditad calculadas tenor ils artitgels 39 alinea 2 e 40 alinea 3
 LAI, importan quellas – en cas d’ina durada da contribuziun cumpletta – almain
 1331/3 pertschient da las tariffas minimalas da las rentas cumplainas respectivas.166
+
 4 Per calcular la renta da vegliadetgna d’ina persuna, da la quala il conjugal retira u
+
 ha retratg ina renta d’invaliditad, vegnan las entradas medias annualas dal conjugal
 invalid, ch’eran decisivas il mument dal cumenzament da la renta d’invaliditad,
 resguardadas sco entradas da gudogn en il senn da l’artitgel 29quinquies durant la
 retratga da la renta d’invaliditad. Sch’il grad d’invaliditad importa main che 60
 pertschient, vegn resguardada mo in part correspundenta da las entradas medias
 annualas.167 Il Cussegl federal regla ils detagls e la procedura.168
-
 Art. 33ter 169
 
 Adattaziun da las rentas al svilup dals salaris e dals pretschs
@@ -1766,10 +1768,11 @@ Assicuranza per vegls e survivents ed assicuranza d’invaliditad
 
 tariat da stadi per l’economia (SECO)170 e da l’index naziunal dals pretschs da
 consum.
-
 3 Tut tenor la situaziun finanziala da l’assicuranza propona il Cussegl federal da
+
 midar la relaziun tranter las duas valurs dals dus indexs tenor l’alinea 2.
 4 Il Cussegl federal adattescha pli baud las rentas ordinarias, sche l’index naziunal
+
 dals pretschs da consum è s’augmentà entaifer 1 onn per dapli che 4 pertschient.171
 5 Il Cussegl federal po decretar prescripziuns cumplementaras, arrundar si u giu
 
@@ -1807,15 +1810,17 @@ sche las entradas medias annualas decisivas èn pli grondas che l’import minim
 8/600 da las entradas medias annualas decisivas.
 
 3 L’import maximal da la renta da vegliadetgna correspunda al dubel da l’import
+
 minimal.
 4 L’import minimal vegn concedì, sche las entradas medias annualas decisivas èn
 
 maximalmain 12 giadas pli autas che l’import minimal, e l’import maximal vegn
 concedì, sche las entradas medias annualas decisivas èn almain 72 giadas pli autas
 che l’import minimal.
-5 L’import minimal da la renta da vegliadetgna cumplaina da 1175 francs corre-
+5 L'import
 
-spunda ad in index da las rentas da 213,6 puncts.173
+minimal da la renta da vegliadetgna cumplaina da 1185 francs
+correspunda ad in index da las rentas da 215,5 puncts.173
 
 170
 171
@@ -1825,9 +1830,9 @@ Designaziun tenor il COCF betg publitgà dals 19 da dec. 1997.
 Versiun tenor la cifra I da la LF dals 13 da dec. 1991 (AS 1992 1286; BBl 1991 I 217).
 Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi
 il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
-173 Import ed index da las rentas tenor ils art. 3 e 4 da l’O 15 dals 15 d’oct. 2014 davart
+173 Import ed index da las rentas tenor ils art. 3 e 4 da l'O 19 dals 21 da set. 2018 davart
 adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG, en vigur dapi il
-1. da schan. 2015 (AS 2014 3335).
+1. da schan. 2019 (AS 2018 3527).
 
 26
 
@@ -1851,9 +1856,9 @@ b.
 in conjugal ha il dretg d’ina renta da vegliadetgna e l’auter d’ina renta da
 l’assicuranza d’invaliditad.
 
-2 La reducziun croda tar conjugals, dals quals la chasada cuminaivla è vegnida schli-
+2 La reducziun croda tar conjugals, dals quals la chasada cuminaivla è vegnida
 
-ada en consequenza d’ina decisiun giudiziala.
+schliada en consequenza d’ina decisiun giudiziala.
 3 Las duas rentas ston vegnir reducidas en proporziun da lur parts vi da la summa da
 
 las rentas betg reducidas. Il Cussegl federal regla ils detagls, en spezial la reducziun
@@ -1914,7 +1919,6 @@ Assicuranza per vegls e survivents ed assicuranza d’invaliditad
 spunda a las entradas medias annualas decisivas. La renta per orfens dals uffants che
 avevan ina relaziun da figlialanza mo cun il genitur defunct, importa 60 pertschient
 da la renta da vegliadetgna che correspunda a las entradas medias annualas decisivas.
-
 2 Sche tuts dus geniturs èn morts, ston las rentas per orfens vegnir reducidas, usche-
 
 navant che lur summa surpassa 60 pertschient da la renta da vegliadetgna maximala.
@@ -1938,12 +1942,12 @@ Calculaziun
 1 La renta parziala correspunda ad ina part da la renta cumplaina, calculada tenor ils
 
 artitgels 34–37.
-
 2 Per calcular questa part vegnan resguardadas la relaziun tranter ils onns da contri-
 
 buziun cumplains da la persuna assicurada ed ils onns da contribuziun da sia annada
 sco er las midadas ch’igl ha dà tar las tariffas da contribuziun.182
 3 Il Cussegl federal decretescha prescripziuns pli detagliadas davart la graduaziun da
+
 las rentas.183
 
 179
@@ -1999,7 +2003,6 @@ per uffants.
 2 La renta da vegliadetgna che vegn retratga anticipadamain sco er las rentas per
 
 vaivas u vaivs e las rentas per orfens vegnan reducidas.
-
 3 Il Cussegl federal fixescha la tariffa da reducziun tenor princips tecnics d’assicu-
 
 ranza.189
@@ -2045,7 +2048,6 @@ Reducziun pervia da surassicuranza
 per uffants e per orfens, uschenavant ch’ellas surpassan ensemen cun la renta dal bab
 u cun la renta da la mamma 90 pertschient da las entradas medias annualas ch’èn
 mintgamai decisivas per questa renta.193
-
 2 Il Cussegl federal fixescha dentant in import minimal.194
 3 Il Cussegl federal po reglar ils detagls e decretar prescripziuns spezialas per las
 
@@ -2065,7 +2067,6 @@ onn a l’obligaziun da pajar contribuziuns.198 Quest dretg han er lur survivent
 2 La premissa dal domicil e da la dimora ordinaria sto vegnir ademplida persunal-
 
 main da mintga persuna assicurada che survegn ina renta.
-
 3 Il conjugal ch’è maridà cun ina persuna svizra assicurada obligatoricamain e che
 
 viva a l’exteriur, ma che na fa – sin basa d’ina cunvegna bilaterala u d’ina isanza
@@ -2114,8 +2115,8 @@ Autezza da las rentas extraordinarias
 
 cumplainas respectivas. Resalvà resta l’alinea 3.199
 2 …200
-
 3 En divergenza da l’artitgel 69 alineas 2 e 3 LPGA201 vegnan reducidas las rentas
+
 extraordinarias per uffants e per orfens, uschenavant ch’ellas surpassan ensemen cun
 las rentas dal bab e da la mamma in import maximal che vegn fixà dal Cussegl
 federal.202
@@ -2126,7 +2127,9 @@ Art. 43bis 204
 
 Indemnisaziun a persunas dependentas d’agid205
 
-1 Il dretg d’ina indemnisaziun a persunas dependentas d’agid han persunas che
+1 Il
+
+dretg d’ina indemnisaziun a persunas dependentas d’agid han persunas che
 retiran rentas da vegliadetgna u prestaziuns supplementaras, che han lur domicil e lur
 dimora ordinaria (art. 13 LPGA206) en Svizra e che han ina inabilitad da gidar sasez
 d’in grad grev, mesaun u lev (art. 9 LPGA).207 La retratga anticipada da la renta ha il
@@ -2188,18 +2191,17 @@ dal mais, en il qual tut las premissas èn ademplidas, premess che l’inabilita
 sasez d’in grad grev, mesaun u lev haja existì nuninterruttamain durant almain 1 onn.
 El finescha a la fin dal mais, en il qual las premissas tenor l’alinea 1 n’èn betg pli
 ademplidas.210
-
 3 L’indemnisaziun mensila per ina inabilitad da gidar sasez d’in grad grev importa 80
 
 pertschient, per ina inabilitad da gidar sasez d’in grad mesaun 50 pertschient e per
 ina inabilitad da gidar sasez d’in grad lev 20 pertschient da l’import minimal da la
 renta da vegliadetgna tenor l’artitgel 34 alinea 5.211
+4 Sch’ina persuna dependenta d’agid ha retratg ina indemnisaziun a persunas depen-
 
-4 Sch’ina persuna dependenta d’agid ha retratg ina indemnisaziun a persunas dependentas d’agid da l’assicuranza d’invaliditad, fin ch’ella ha cuntanschì la vegliadetgna
+dentas d’agid da l’assicuranza d’invaliditad, fin ch’ella ha cuntanschì la vegliadetgna
 da renta u fin ch’ella ha retratg anticipadamain la renta, la vegn concedida vinavant
 l’indemnisaziun almain en l’autezza sco fin lura.212
 4bis Il Cussegl federal po prevair ina prestaziun proporziunala a l’indemnisaziun a
-
 persunas dependentas d’agid da l’assicuranza cunter accidents, en cas che l’inabilitad
 da gidar sasez è d’attribuir mo per part ad in accident.213
 5 Per calcular l’inabilitad da gidar sasez èn applitgablas las disposiziuns da la LAI214
@@ -2259,14 +2261,13 @@ Assicuranza per vegls e survivents. LF
 
 Art. 43quater 219 Meds auxiliars
 1 Il Cussegl federal fixescha, sut tge cundiziuns che persunas che retiran rentas da
+
 vegliadetgna u prestaziuns supplementaras, che han lur domicil e lur dimora ordinaria (art. 13 LPGA220) en Svizra e che basegnan apparats chars per sa muventar, per
 stabilir contacts cun l’ambient u per garantir l’atgna independenza, han il dretg da
 meds auxiliars.221
 2 El fixescha, en tge cas che persunas che retiran rentas da vegliadetgna u prestaziuns
-
 supplementaras, che han lur domicil e lur dimora ordinaria en Svizra, han il dretg da
 meds auxiliars per exercitar in’activitad da gudogn u lur lavurs usitadas.222
-
 3 El designescha ils meds auxiliars che vegnan consegnads da l’assicuranza u per ils
 
 quals l’assicuranza conceda ina contribuziun als custs; el regla la consegna sco er la
@@ -2275,8 +2276,7 @@ procedura e fixescha, tge prescripziuns da la LAI223 ch’èn applitgablas.
 E.224 Differentas disposiziuns
 Art. 43quinquies 225 Surveglianza da l’equiliber finanzial
 Il Cussegl federal lascha examinar periodicamain, sch’il svilup finanzial da l’assicuranza è equilibrà, e suttametta il resultat da questa examinaziun a la Cumissiun
-federala per l’assicuranza per vegls, survivents ed invaliditad. Sche necessari
-propona el da midar la lescha.
+federala per l’assicuranza per vegls, survivents ed invaliditad. Sche necessari propona el da midar la lescha.
 Art. 44226
 
 Pajament da rentas e d’indemnisaziuns a persunas dependentas
@@ -2287,6 +2287,7 @@ d’agid
 assegnadas sin in conto da banca u da posta. Sin dumonda dal retschavider al pon
 ellas vegnir pajadas ora directamain. Il Cussegl federal regla la procedura.
 2 Rentas parzialas, da las qualas l’import na surpassa betg 10 pertschient da la renta
+
 cumplaina minimala, vegnan pajadas ora – en divergenza da l’artitgel 19 alineas 1 e
 
 219
@@ -2338,7 +2339,6 @@ che precedan la dumonda. Pajaments posteriurs per periodas pli lungas vegnan
 concedids, sche la persuna assicurada na pudeva betg enconuscher ils fatgs che
 motiveschan il dretg da l’indemnisaziun e sch’ella inoltrescha sia dumonda entaifer
 12 mais a partir dal mument ch’ella ha survegnì enconuschientscha da quests fatgs.
-
 3 En divergenza da l’artitgel 24 alinea 1 LPGA po il Cussegl federal restrenscher u
 
 excluder il pajament posteriur da rentas ordinarias da vegliadetgna, per las qualas la
@@ -2494,10 +2494,9 @@ d.
 a las autoritads d’inquisiziun penala, sche la denunzia u l’impediment d’in
 crim pretenda da communitgar las datas;
 
-dbis.247 al Servetsch d’infurmaziun da la Confederaziun (SIC) u als organs da
-segirezza dals chantuns per mauns dal SIC, sch’igl è avant maun ina smanatscha concreta per la segirezza interna u externa tenor l’artitgel 19 alinea 2 da
-la Lescha federala dals 25 da settember 2015248 davart il servetsch
-d’infurmaziun;
+dbis.247 al Servetsch d’infurmaziun da la Confederaziun (SIC) u als organs da segirezza dals chantuns per mauns dal SIC, sch’igl è avant maun ina smanatscha
+concreta per la segirezza interna u externa tenor l’artitgel 19 alinea 2 da la
+Lescha federala dals 25 da settember 2015248 davart il servetsch d’infurmaziun;
 e.
 
 241
@@ -2542,17 +2541,18 @@ da dretg da famiglia u d’ierta,
 3. a dretgiras penalas ed ad autoritads d’inquisiziun penala, sche las datas
 èn necessarias per sclerir in crim u in delict,
 4. ad uffizis da scussiun, tenor ils artitgels 91, 163 e 222 da la Lescha federala dals 11 d’avrigl 1889249 davart scussiun e concurs,
-5. ad autoritads da taglia, sche las datas èn necessarias per applitgar las leschas da taglia,
+5. ad autoritads da taglia, sche las datas èn necessarias per applitgar las
+leschas da taglia,
 6.250 a las autoritads per la protecziun d’uffants e da creschids tenor l’artitgel 448 alinea 4 CCS251,
 7.252 …253
+2 Las datas ch’èn necessarias per cumbatter la lavur illegala dastgan vegnir commu-
 
-2 Las datas ch’èn necessarias per cumbatter la lavur illegala dastgan vegnir communitgadas da las autoritads federalas, chantunalas e communalas pertutgadas sin
+nitgadas da las autoritads federalas, chantunalas e communalas pertutgadas sin
 fundament dals artitgels 11 e 12 da la Lescha federala dals 17 da zercladur 2005254
 davart la lavur illegala.255
 3 Las datas ch’èn d’in interess general e che sa refereschan a l’applicaziun da questa
 
 lescha, dastgan vegnir publitgadas en divergenza da l’artitgel 33 LPGA. L’anonimitad da las persunas assicuradas sto restar garantida.256
-
 4 En ils ulteriurs cas dastgan datas vegnir communitgadas a terzas persunas – en
 
 divergenza da l’artitgel 33 LPGA – sco suonda:257
@@ -2609,14 +2609,13 @@ Assicuranza per vegls e survivents ed assicuranza d’invaliditad
 5 I dastgan vegnir communitgadas mo las datas ch’èn necessarias per l’intent che stat
 
 en dumonda.
-
 6 Il Cussegl federal regla las modalitads da la communicaziun e l’infurmaziun da la
 
 persuna pertutgada.
+7 Per regla vegnan las datas communitgadas en scrit e gratuitamain. Il Cussegl fede-
 
-7 Per regla vegnan las datas communitgadas en scrit e gratuitamain. Il Cussegl federal po prevair l’incassament d’ina taxa, sch’i ston vegnir fatgas lavurs che dovran
+ral po prevair l’incassament d’ina taxa, sch’i ston vegnir fatgas lavurs che dovran
 spezialmain bler temp.
-
 Art. 50b258
 
 Procedura d’invista
@@ -2727,6 +2726,7 @@ Utilisaziun sistematica dal numer d’assicuranza en ulteriurs secturs
 numer d’assicuranza po vegnir utilisà sistematicamain ordaifer l’assicuranza
 sociala da la Confederaziun mo, sch’ina lescha federala prevesa quai e sche l’intent
 da l’utilisaziun sco er ils utilisaders legitimads èn definids.
+
 2 Ils suandants posts e las suandantas instituziuns ch’èn incaricads cun l’execuziun
 
 dal dretg chantunal, pon utilisar sistematicamain il numer d’assicuranza per ademplir
@@ -2790,8 +2790,7 @@ retschavider per ademplir las incumbensas legalas; u
 
 c.
 
-la persuna pertutgada ha – en il cas singul – dà ses consentiment, u ses
-consentiment dastga vegnir presumà tenor las circumstanzas.
+la persuna pertutgada ha – en il cas singul – dà ses consentiment, u ses consentiment dastga vegnir presumà tenor las circumstanzas.
 
 Art. 50g270
 
@@ -2849,7 +2848,6 @@ Incumbensas
 1 Ils patruns ston deducir la contribuziun dal lavurant da mintga salari en il senn da
 
 l’artitgel 5 alinea 2.271
-
 2 …272 273
 3 Sin basa da documents d’identitad uffizials ston ils patruns examinar las indi-
 
@@ -2868,13 +2866,11 @@ Responsabladad
 1 Sch’in patrun chaschuna – intenziunadamain u per greva negligientscha – in donn a
 
 l’assicuranza cun betg observar prescripziuns, sto el reparar quest donn.
-
 2 Sch’il patrun è ina persuna giuridica, stattan buns subsidiarmain ils commembers
 
 da l’administraziun e tut las persunas ch’èn incumbensadas cun la gestiun u cun la
 liquidaziun. Sche pliras persunas èn responsablas per il medem donn, stattan ellas
 bunas per tut il donn en moda solidarica.276
-
 3 Il dretg d’indemnisaziun surannescha 2 onns, suenter che la cassa da cumpensaziun
 
 cumpetenta ha survegnì enconuschientscha dal donn, il pli tard dentant 5 onns suenter ch’il donn è capità. Ils termins pon vegnir interruts. Il patrun po desister da far
@@ -2917,9 +2913,7 @@ en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
 Assicuranza per vegls e survivents ed assicuranza d’invaliditad
 
 5 En divergenza da l’artitgel 58 alinea 1 LPGA279 è cumpetenta en cas da recurs la
-
 dretgira d’assicuranzas dal chantun, en il qual il patrun ha ses domicil.
-
 6 La responsabladad tenor l’artitgel 78 LPGA è exclusa.
 
 C. Las cassas da cumpensaziun
@@ -2957,7 +2951,6 @@ la mesadad dals lavurants che fan part d’ina cassa da cumpensaziun ch’è da 
 l’administraziun da questa cassa da cumpensaziun. Quest dretg han er federaziuns da
 lavurants che reuneschan almain in terz dals lavurants che fan part da la cassa da
 cumpensaziun, uschenavant che tut las autras federaziuns da lavurants, a las qualas
-
 279
 280
 281
@@ -2987,6 +2980,7 @@ appartegnan – ad ina suletta u ensemen cun autras – almain 10 pertschient da
 lavurants che fan part d’ina cassa, dattan expressivamain il consentiment a
 l’administraziun paritetica da la cassa.
 2 Sche federaziuns da lavurants fan diever dal dretg ch’ellas han tenor l’alinea 1, han
+
 las federaziuns da patruns e las federaziuns da lavurants participadas da stabilir
 cuminaivlamain in reglament per la cassa che regla definitivamain tuttas dumondas
 impurtantas per manar la cassa.
@@ -3000,11 +2994,11 @@ che resultan da l’administraziun da la cassa en parts egualas sin las federazi
 patruns e sin las federaziuns dals lavurants.286 Cunter la decisiun da la dretgira da
 cumpromiss poi vegnir fatg recurs tar il Tribunal administrativ federal.287 Il Cussegl
 federal regla la procedura da cumpromiss.288
+4 Federaziuns da lavurants che n’acceptan betg la decisiun da la dretgira da cumpro-
 
-4 Federaziuns da lavurants che n’acceptan betg la decisiun da la dretgira da cumpromiss perdan il dretg da la participaziun paritetica a l’administraziun da la cassa;
+miss perdan il dretg da la participaziun paritetica a l’administraziun da la cassa;
 federaziuns da patruns che n’acceptan betg la decisiun da la dretgira da cumpromiss
 perdan il dretg da constituir ina cassa da cumpensaziun per lur federaziun.
-
 Art. 55
 
 2. Prestaziun d’ina garanzia
@@ -3057,6 +3051,7 @@ BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 Assicuranza per vegls e survivents ed assicuranza d’invaliditad
 
 3 La garanzia sto vegnir prestada en l’autezza d’in dudeschavel da la summa da las
+
 contribuziuns che la cassa da cumpensaziun vegn probablamain ad incassar durant
 l’onn; ella sto dentant importar almain 200 000 francs e na dastga betg surpassar
 500 000 francs. Sche la summa da contribuziun effectiva divergescha per dapli che
@@ -3089,11 +3084,11 @@ sulettas cumpetentas da midar quel. Il reglament da la cassa ed eventualas midad
 da quel ston vegnir approvads dal Cussegl federal.
 2 Il reglament sto cuntegnair disposiziuns davart:
 
-a.
-
 291
 
 44
+
+a.
 
 la sedia da la cassa da cumpensaziun;
 
@@ -3140,7 +3135,6 @@ Organisaziun
 1 L’organ suprem d’ina cassa da cumpensaziun d’ina federaziun è la suprastanza da
 
 la cassa.
-
 2 La suprastanza da la cassa sa cumpona da represchentants da las federaziuns funda-
 
 turas ed eventualmain da represchentants da las organisaziuns da lavurants, uschenavant che almain 10 pertschient dals lavurants registrads tar la cassa da cumpensaziun
@@ -3151,7 +3145,6 @@ e che vegnan represchentads da talas organisaziuns. Sco commembers da la suprast
 3 La suprastanza da cassas da cumpensaziun da federaziuns pariteticas sa cumpona
 
 tenor il reglament da talas.
-
 4 La suprastanza da la cassa ha las suandantas incumbensas:
 
 a.
@@ -3183,8 +3176,8 @@ Art. 59
 1 Il manader da la cassa maina las fatschentas da la cassa da cumpensaziun, nun che
 
 la suprastanza da la cassa saja cumpetenta per quai.
-
 2 Il manader da la cassa sto preschentar a la suprastanza da la cassa mintga onn in
+
 rapport davart las fatschentas liquidadas e preschentar a quella in rendaquint annual.
 
 292
@@ -3209,12 +3202,13 @@ vegnir prendì da l’organ da la federaziun ch’è cumpetent per la midada dal
 cun ina maioritad da trais quarts da las vuschs consegnadas, sto vegnir laschà documentar publicamain e sto vegnir communitgà immediatamain al Cussegl federal. Il
 Cussegl federal fixescha alura il termin da la dissoluziun.
 2 Sch’ina da las premissas numnadas en ils artitgels 53 e 55 n’è betg ademplida per
+
 in temp pli lung u sch’ils organs d’ina cassa da cumpensaziun han violà repetidamain
-en greva moda lur obligaziuns, vegn la cassa da cumpensaziun dissolvida dal
-Cussegl federal. Sche cassas da cumpensaziun constituidas avant il 1. da schaner
-1973 na cuntanschan betg la summa minimala da contribuziuns, vegnan ellas dissolvidas mo, sch’ellas incasseschan contribuziuns da main che 1 milliun francs per onn.
-Per las cassas da cumpensaziun constituidas dapi il 1. da schaner 1973 fin a l’entrada
-en vigur da questa disposiziun vala ina limita da 10 milliuns francs.294
+en greva moda lur obligaziuns, vegn la cassa da cumpensaziun dissolvida dal Cussegl federal. Sche cassas da cumpensaziun constituidas avant il 1. da schaner 1973 na
+cuntanschan betg la summa minimala da contribuziuns, vegnan ellas dissolvidas mo,
+sch’ellas incasseschan contribuziuns da main che 1 milliun francs per onn. Per las
+cassas da cumpensaziun constituidas dapi il 1. da schaner 1973 fin a l’entrada en
+vigur da questa disposiziun vala ina limita da 10 milliuns francs.294
 3 Il Cussegl federal decretescha las prescripziuns detagliadas per la liquidaziun da
 
 cassas da cumpensaziun da federaziuns.
@@ -3228,6 +3222,7 @@ Decrets chantunals
 
 chantunala sco institut autonom da dretg public.
 2 Il decret chantunal sto vegnir approvà da la Confederaziun295 e sto cuntegnair
+
 disposiziuns davart:
 
 294
@@ -3272,7 +3267,6 @@ Constituziun ed incumbensas
 1 Il Cussegl federal constituescha ina cassa da cumpensaziun per il persunal da
 
 l’administraziun federala e dals instituts federals.
-
 2 El constituescha ina cassa da cumpensaziun che exequescha l’assicuranza faculta-
 
 tiva, che ademplescha las incumbensas che vegnan attribuidas ad ella tras cunvegnas
@@ -3309,8 +3303,7 @@ d.
 
 far il rendaquint davart las contribuziuns incassadas e davart las rentas e las
 indemnisaziuns a persunas dependentas d’agid301 pajadas ora, d’ina vart cun
-las persunas affiliadas (patruns, persunas cun activitad da gudogn independenta e persunas senza activitad da gudogn) e da l’autra vart cun l’Uffizi
-central da cumpensaziun;
+las persunas affiliadas (patruns, persunas cun activitad da gudogn independenta e persunas senza activitad da gudogn) e da l’autra vart cun l’Uffizi central da cumpensaziun;
 
 e.
 
@@ -3349,7 +3342,6 @@ Assicuranza per vegls e survivents ed assicuranza d’invaliditad
 2 Las cassas da cumpensaziun chantunalas han ultra da quai l’incumbensa da control-
 
 lar, che tut las persunas obligadas da pajar contribuziuns sajan registradas.
-
 3 Il Cussegl federal po surdar a las cassas da cumpensaziun ulteriuras incumbensas
 
 en il rom da questa lescha. El regla la collavuraziun tranter las cassas da cumpensaziun e l’Uffizi central da cumpensaziun e procura per in’utilisaziun cunvegnenta dals
@@ -3358,7 +3350,6 @@ indrizs tecnics.303
 
 approvaziun dal Cussegl federal, dals chantuns e da las federaziuns fundaturas ulteriuras incumbensas, en spezial talas da la protecziun da persunas militaras e da la
 protecziun da la famiglia.
-
 5 Las cassas da cumpensaziun pon surdar tschertas incumbensas a terzas persunas.
 
 Per quai dovran ellas ina permissiun dal Cussegl federal. La permissiun po vegnir
@@ -3378,7 +3369,6 @@ fundatura. Ils patruns u las persunas cun activitad da gudogn independenta che f
 part tant d’ina federaziun professiunala sco er d’ina federaziun interprofessiunala
 vegnan affiliads tenor libra tscherna a la cassa da cumpensaziun d’ina da questas
 duas federaziuns.
-
 2 A las cassas da cumpensaziun chantunalas vegnan affiliads tut ils patruns e tut las
 
 persunas cun activitad da gudogn independenta che na fan betg part d’ina federaziun
@@ -3410,17 +3400,14 @@ sch’els n’han nagina activitad da gudogn ed èn obligads da pajar contribuzi
 3 L’appartegnientscha d’in patrun ad ina cassa s’extenda sin tut ils lavurants, per ils
 
 quals el sto pajar la contribuziun da patrun.
-
 3bis Las persunas assicuradas tenor l’artitgel 1a alinea 4 litera c fan part da la mede-
 
 ma cassa da cumpensaziun sco lur conjugals.308
-
 4 Il Cussegl federal decretescha las prescripziuns davart l’appartegnientscha ad ina
 
 cassa da patruns e da persunas cun activitad da gudogn independenta che fan part da
 dapli che ina federaziun professiunala u dals quals l’activitad s’extenda sin dapli
 ch’in chantun.309
-
 5 Sch’els n’èn registrads en nagina cassa da cumpensaziun, ston patruns, persunas
 
 cun activitad da gudogn independenta, persunas senza activitad da gudogn e lavurants assicurads da patruns che n’èn betg obligads da pajar contribuziuns,
@@ -3485,7 +3472,6 @@ vegnir constituida là ina filiala.
 
 vischnanca. Nua che las relaziuns giustifitgeschan quai, po vegnir constituida ina
 filiala cuminaivla per pliras vischnancas.
-
 3 Las regenzas chantunalas èn autorisadas da constituir filialas da la cassa da cum-
 
 pensaziun chantunala per il persunal da las administraziuns chantunalas e dals manaschis chantunals sco er per ils emploiads e per ils lavurants da las vischnancas.
@@ -3516,7 +3502,6 @@ d’in post da revisiun che correspunda a las pretensiuns da l’alinea 3. Ils c
 surdar la revisiun da lur cassa da cumpensaziun ad in post chantunal da controlla
 adattà. Il Cussegl federal è autorisà da laschar far revisiuns cumplementaras, sche
 quai è necessari.
-
 2 Ils patruns affiliads a la cassa da cumpensaziun ston vegnir controllads periodica-
 
 main, sch’els observan las disposiziuns legalas. La controlla sto vegnir fatga d’in
@@ -3527,7 +3512,6 @@ federal ch’ellas vegnian fatgas sin donn e cust da la cassa da cumpensaziun re
 3 Ils posts da revisiun incumbensads cun las revisiuns da las cassas e cun las control-
 
 las dals patruns tenor ils alineas 1 e 2 na dastgan betg esser participads a la gestiun
-
 314
 
 50
@@ -3557,11 +3541,11 @@ da lur commembers (patruns, persunas cun activitad da gudogn independenta, lavur
 spezialas che ston vegnir graduadas tenor la capacitad finanziala da las parts obligadas da pajar questas contribuziuns.315 L’artitgel 15 è applitgabel. Il Cussegl federal è
 autorisà da prender las mesiras necessarias per impedir che las tariffas da las contribuziuns als custs d’administraziun divergeschian memia fitg d’ina cassa da cumpensaziun a l’autra.
 2 Per lur custs d’administraziun pon vegnir concedids pajaments supplementars a las
+
 cassas da cumpensaziun or dal Fond da cumpensaziun da la AVS. L’autezza da quels
 vegn fixada dal Cussegl federal resguardond commensuradamain la structura ed il
 champ d’incumbensas da la singula cassa.
 2bis Per realisar la procedura da rendaquint simplifitgada tenor ils artitgels 2 e 3 da la
-
 Lescha federala dals 17 da zercladur 2005316 davart la lavur illegala vegnan concedidas a las cassas da cumpensaziun indemnisaziuns or dal Fond da cumpensaziun da la
 AVS; l’autezza da questas indemnisaziuns vegn fixada dal Cussegl federal.317
 3 Las contribuziuns als custs d’administraziun tenor l’alinea 1 ed ils pajaments sup-
@@ -3570,8 +3554,8 @@ plementars tenor l’alinea 2 ston vegnir duvrads exclusivamain per cuvrir ils c
 d’administraziun da las cassas da cumpensaziun e da lur filialas sco er per cuvrir ils
 custs da revisiun e da controlla. Las cassas da cumpensaziun ston manar in quint
 separà davart questas contribuziuns e davart quests pajaments.
-
 4 Per cuvrir ils custs d’administraziun da cassas da cumpensaziun da federaziuns
+
 pariteticas pon las federaziuns fundaturas far cunvegnas spezialas che ston vegnir
 inscrittas en il reglament da cassa.
 
@@ -3599,7 +3583,6 @@ l’assicuranza per vegls e survivents per donns ch’èn vegnids chaschunads da
 organs da la cassa u da singuls funcziunaris da la cassa cun commetter acts chastiabels u cun violar intenziunadamain u per greva negligientscha prescripziuns. Pretensiuns d’indemnisaziun vegnan fatgas valair da l’uffizi federal cumpetent cun ina
 disposiziun. La procedura vegn reglada tras la Lescha federala dals 20 da december
 1968319 davart la procedura administrativa.
-
 2 Pretensiuns d’indemnisaziun da persunas assicuradas e da terzas persunas tenor
 
 l’artitgel 78 LPGA320 ston vegnir fatgas valair tar la cassa da cumpensaziun cumpetenta; quella decida en chaussa cun ina disposiziun.
@@ -3619,10 +3602,8 @@ onns suenter l’acziun donnegianta.
 
 4 Donns, per ils quals stattan bunas las federaziuns fundaturas d’ina cassa da cum-
 
-pensaziun d’ina federaziun, ston vegnir cuvrids or da la garanzia prestada. La
-segirezza sto, sche quai è necessari, vegnir cumplettada entaifer 3 mais sin l’import
+pensaziun d’ina federaziun, ston vegnir cuvrids or da la garanzia prestada. La segirezza sto, sche quai è necessari, vegnir cumplettada entaifer 3 mais sin l’import
 prescrit. Las federaziuns fundaturas da la cassa da cumpensaziun stattan solidaricamain bunas per in donn che surpassa la garanzia prestada.
-
 5 Donns, per ils quals stattan buns ils chantuns, pon vegnir scuntrads cun contribu-
 
 ziuns federalas.
@@ -3635,10 +3616,11 @@ Constituziun ed incumbensas
 1 Il Cussegl federal constituescha in Uffizi central da cumpensaziun en il rom da
 
 l’administraziun federala.
+1bis L'Uffizi
 
-2 L’Uffizi central da cumpensaziun fa periodicamain giu quint cun las cassas da
-cumpensaziun concernent las contribuziuns incassadas e concernent las rentas e las
-indemnisaziuns a persunas dependentas d’agid321 pajadas ora. El surveglia la regula-
+central da cumpensaziun è responsabel per la contabilitad da las
+assicuranzas socialas assicuranza per vegls e survivents, assicuranza d'invaliditad ed
+urden da cumpensaziun dal gudogn. El maina separadamain ils quints da las trais
 
 318
 
@@ -3647,8 +3629,6 @@ dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3
 BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 319 SR 172.021
 320 SR 830.1
-321 Expressiun tenor la cifra II lit. b da la LF dals 4 d’oct. 1968, en vigur dapi il 1. da schan.
-1969 (AS 1969 111; BBl 1968 I 602).
 
 52
 
@@ -3656,29 +3636,32 @@ Assicuranza per vegls e survivents. LF
 
 831.10
 
-ziun dals quints e po per quest intent controllar sin il plaz ils rendaquints da las
+assicuranzas socialas e fa bilantschas annualas sco er mensilas e quints economics
+annuals sco er mensils.321
+2 L’Uffizi central da cumpensaziun fa periodicamain giu quint cun las cassas da
+cumpensaziun concernent las contribuziuns incassadas e concernent las rentas e las
+indemnisaziuns a persunas dependentas d’agid322 pajadas ora. El surveglia la regulaziun dals quints e po per quest intent controllar sin il plaz ils rendaquints da las
 cassas da cumpensaziun u pretender mussaments.
-3 L’Uffizi
+3 L’Uffizi central da cumpensaziun procura ch’ils saldos che resultan dals renda-
 
-central da cumpensaziun procura ch’ils saldos che resultan dals
-rendaquints vegnian assegnads da las cassas da cumpensaziun al Fond da cumpensaziun da la AVS respectivamain ch’els vegnian bunifitgads a las cassas da
-cumpensaziun or da quest fond. Per quest intent sco er per conceder pajaments
-anticipads a las cassas da cumpensaziun po el ordinar pajaments directamain sin il
-Fond da cumpensaziun da la AVS.
+quints vegnian assegnads da las cassas da cumpensaziun al Fond da cumpensaziun
+da la AVS respectivamain ch’els vegnian bunifitgads a las cassas da cumpensaziun
+or da quest fond. Per quest intent sco er per conceder pajaments anticipads a las
+cassas da cumpensaziun po el ordinar pajaments directamain sin il Fond da cumpensaziun da la AVS.
 4 L’Uffizi central da cumpensaziun maina:
 
-a.322 in register central da las persunas assicuradas, nua ch’ils numers d’assicuranza attribuids a las persunas assicuradas e las cassas da cumpensaziun che
+a.323 in register central da las persunas assicuradas, nua ch’ils numers d’assicuranza attribuids a las persunas assicuradas e las cassas da cumpensaziun che
 mainan in conto individual per ina persuna assicurada èn registrads;
 b.
 
 in register central da las prestaziuns currentas che cuntegna las prestaziuns en
 daners e che serva ad evitar pajaments nungiustifitgads, a facilitar l’adattaziun
-da las prestaziuns ed ad annunziar mortoris a las cassas da cumpensaziun.323
+da las prestaziuns ed ad annunziar mortoris a las cassas da cumpensaziun.324
 
 5 L’Uffizi central da cumpensaziun procura ch’i vegnian resguardads tut ils contos
+individuals da la persuna assicurada il mument ch’il dretg da sia renta cumenza.325
 
-individuals da la persuna assicurada il mument ch’il dretg da sia renta cumenza.324
-Art. 71a325
+Art. 71a326
 
 Responsabladad
 
@@ -3689,20 +3672,19 @@ Art. 72
 
 Autoritad da surveglianza
 
-1 Per ademplir sia funcziun da surveglianza tenor l’artitgel 76 LPGA326 po il Cussegl
+1 Per ademplir sia funcziun da surveglianza tenor l’artitgel 76 LPGA327 po il Cussegl
 
 federal incumbensar l’uffizi federal cumpetent da decretar directivas concernent
-in’execuziun unitara per ils posts incaricads cun l’execuziun da l’assicuranza. Ultra
-da quai po el autorisar l’uffizi federal da far tabellas liantas per calcular las contribuziuns e las prestaziuns.327
-
+321
 322
 323
 324
 325
-
 326
-327
 
+Integrà tras la cifra II 4 da l'agiunta da la LF dals 16 da zer. 2017 davart il fond da cumpensaziun, en vigur dapi il 1. da schan. 2019 (AS 2017 7563; BBl 2016 311).
+Expressiun tenor la cifra II lit. b da la LF dals 4 d’oct. 1968, en vigur dapi il 1. da schan.
+1969 (AS 1969 111; BBl 1968 I 602).
 Versiun tenor la cifra I da la LF dals 23 da zer. 2006 (nov numer d’assicuranza da la
 AVS), en vigur dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
 Versiun tenor la cifra I da la LF dals 23 da zer. 2000, en vigur dapi il 1. da schan. 2001
@@ -3712,10 +3694,6 @@ Integrà tras la cifra I da la LF dals 23 da zer. 2000, en vigur dapi il 1. da s
 Integrà tras la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala
 dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371;
 BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-SR 830.1
-Versiun tenor la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala
-dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371;
-BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 
 53
 
@@ -3723,6 +3701,8 @@ BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 
 Assicuranza per vegls e survivents ed assicuranza d’invaliditad
 
+in’execuziun unitara per ils posts incaricads cun l’execuziun da l’assicuranza. Ultra
+da quai po el autorisar l’uffizi federal da far tabellas liantas per calcular las contribuziuns e las prestaziuns.328
 2 Funcziunaris da cassa che n’adempleschan betg lur obligaziuns confurm a l’urden,
 
 vegnan, en cas da grevas violaziuns da lur obligaziuns, relaschads da lur uffizi – sin
@@ -3733,39 +3713,44 @@ la cassa.
 tras ina cassa da cumpensaziun, po il Cussegl federal ordinar l’administraziun tras in
 cumissari. Resalvada resta la dissoluziun d’ina cassa da cumpensaziun d’ina federaziun tenor l’artitgel 60.
 4 Las cassas da cumpensaziun ston suttametter al Cussegl federal periodicamain in
+
 rapport davart lur gestiun, e quai en ina furma unitara prescritta da quel. Ils posts da
 revisiun e da controlla ston suttametter al Cussegl federal tenor sias directivas in
 rapport davart las revisiuns da las cassas e davart las controllas dals patruns ch’els
 han fatg tenor l’artitgel 68. Il Cussegl federal procura che las mancanzas constatadas
 vegnian eliminadas.
-5 Ils organs executivs mettan a disposiziun al Cussegl federal mintga onn las indicaziuns statisticas necessarias.328
+5 Ils organs executivs mettan a disposiziun al Cussegl federal mintga onn las indica-
 
+ziuns statisticas necessarias.329
 Art. 73
 
 Cumissiun federala per l’assicuranza per vegls, survivents ed
-invaliditad329
+invaliditad330
 
 1 Il Cussegl federal nominescha ina Cumissiun federala per l’assicuranza per vegls,
 
-survivents ed invaliditad330, en la quala ston esser represchentads adequatamain las
-persunas assicuradas, las federaziuns economicas svizras, las instituziuns d’assicuranza …331, la Confederaziun ed ils chantuns. Per tractar fatschentas spezialas po la
+survivents ed invaliditad331, en la quala ston esser represchentads adequatamain las
+persunas assicuradas, las federaziuns economicas svizras, las instituziuns d’assicuranza …332, la Confederaziun ed ils chantuns. Per tractar fatschentas spezialas po la
 cumissiun furmar giuntas.
-
 2 Ultra da las incumbensas menziunadas explicitamain en questa lescha ha la cumis-
 
 siun l’incumbensa da giuditgar per mauns dal Cussegl federal dumondas davart
-l’execuziun e davart l’ulteriur svilup da l’assicuranza per vegls e survivents. Il
-Cussegl federal po surdar ad ella ulteriuras incumbensas. Ella ha il dretg da suttametter da sai anora propostas al Cussegl federal.332
+l’execuziun e davart l’ulteriur svilup da l’assicuranza per vegls e survivents. Il Cus-
 
+327
 328
+
 329
 330
 331
-
 332
 
 54
 
+SR 830.1
+Versiun tenor la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala
+dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371;
+BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 Integrà tras la cifra I da la LF dals 24 da zer. 1977 (9. revisiun da la AVS), en vigur dapi il
 1. da schan. 1979 (AS 1978 391; BBl 1976 III 1).
 Designaziun tenor la cifra II lit. a da la LF dals 4 d’oct. 1968, en vigur dapi il 1. da schan.
@@ -3775,44 +3760,47 @@ Designaziun tenor la cifra II lit. a da la LF dals 4 d’oct. 1968, en vigur dap
 Stritgà il pled tras la cifra 5 da l’agiunta da la LF dals 25 da zer. 1982 davart la prevenziun
 professiunala per vegls, survivents ed invaliditad, cun effect dapi il 1. da schan. 1985
 (AS 1983 797 827; BBl 1976 I 149).
-Versiun tenor la cifra I da la LF dals 4 d’oct. 1968, en vigur dapi il 1. da schan. 1969
-(AS 1969 111; BBl 1968 I 602).
 
 Assicuranza per vegls e survivents. LF
 
 831.10
 
+segl federal po surdar ad ella ulteriuras incumbensas. Ella ha il dretg da suttametter
+da sai anora propostas al Cussegl federal.333
+
 Tschintgavel chapitel: …
-Art. 74–83333
+Art. 74–83334
 
 Sisavel chapitel: La giurisdicziun
-Art. 84334
+Art. 84335
 
 Cumpetenza speziala
 
-Davart recurs cunter disposiziuns e cunter decisiuns da protesta da cassas da cumpensaziun chantunalas decida – en divergenza da l’artitgel 58 alinea 1 LPGA335 – la
+Davart recurs cunter disposiziuns e cunter decisiuns da protesta da cassas da cumpensaziun chantunalas decida – en divergenza da l’artitgel 58 alinea 1 LPGA336 – la
 dretgira d’assicuranzas al lieu da la cassa da cumpensaziun.
-Art. 85336
-Art. 85bis 337 Autoritad federala da recurs
+Art. 85337
+Art. 85bis 338 Autoritad federala da recurs
 1 Davart recurs da persunas a l’exteriur decida – en divergenza da l’artitgel 58 alinea
-2 LPGA338 – il Tribunal administrativ federal. Il Cussegl federal po prevair che
+2 LPGA339 – il Tribunal administrativ federal. Il Cussegl federal po prevair che
 questa cumpetenza vegnia attribuida a la dretgira d’assicuranzas dal chantun, en il
-qual il patrun da la persuna assicurada ha ses domicil u sia sedia.339
-2 La procedura na custa nagut a las partidas. Ad ina partida che sa cumporta nunponderadamain u da levsenn pon però vegnir adossads custs.340
-
+qual il patrun da la persuna assicurada ha ses domicil u sia sedia.340
+2 La procedura na custa nagut a las partidas. Ad ina partida che sa cumporta nunponderadamain u da levsenn pon però vegnir adossads custs.341
 333
-
 334
 
 335
-336
 
+336
 337
+
 338
 339
-
 340
 
+341
+
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1968, en vigur dapi il 1. da schan. 1969
+(AS 1969 111; BBl 1968 I 602).
 Abolì tras la cifra 5 da l’agiunta da la LF dals 25 da zer. 1982 davart la prevenziun professiunala per vegls, survivents ed invaliditad, cun effect dapi il 1. da schan. 1985
 (AS 1983 797 827; BBl 1976 I 149).
 Versiun tenor la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala
@@ -3844,10 +3832,10 @@ Assicuranza per vegls e survivents ed assicuranza d’invaliditad
 
 recurs al Tribunal administrativ federal è inadmissibel u apparentamain nunmotivà,
 po in derschader singul decider cun ina motivaziun summarica da betg entrar en
-quest recurs u d’al refusar.341
-Art. 86342
+quest recurs u d’al refusar.342
+Art. 86343
 
-Settavel chapitel: Disposiziuns penalas da l’emprima part343
+Settavel chapitel: Disposiziuns penalas da l’emprima part344
 Art. 87
 
 Delicts
@@ -3857,23 +3845,22 @@ sasez u per in auter ina prestaziun sin basa da questa lescha, da la quala el n�
 dretg,
 tgi che sa retira – tras indicaziuns faussas u incumplettas u en autra moda – dal tuttafatg u per part da l’obligaziun da pajar contribuziuns,
 tgi che tralascha sco patrun da s’affiliar ad ina cassa da cumpensaziun e da far il rendaquint dals salaris da ses lavurants, per ils quals i ston vegnir pajadas contribuziuns,
-entaifer il termin ch’il Cussegl federal fixescha sa basond sin l’artitgel 14,344
-tgi che paja, sco patrun, ad in lavurant salaris, dals quals el ha reducì las contribuziuns e las dovra sez u paja cun talas autras pretensiuns empè da pajar las contribuziuns dal lavurant che vegnan debitadas a la cassa da cumpensaziun,345
+entaifer il termin ch’il Cussegl federal fixescha sa basond sin l’artitgel 14,345
+tgi che paja, sco patrun, ad in lavurant salaris, dals quals el ha reducì las contribuziuns e las dovra sez u paja cun talas autras pretensiuns empè da pajar las contribuziuns dal lavurant che vegnan debitadas a la cassa da cumpensaziun,346
 tgi che violescha l’obligaziun da discreziun u surdovra, exequind questa lescha, sia
 posiziun sco organ u sco funcziunari per dischavantatg da terzas persunas u per ses
 agen avantatg,
-tgi che violescha sia obligaziun d’annunzia (art. 31 al. 1 LPGA346),347
-tgi che violescha sco revisur u sco assistent dal revisur en moda gravanta las obligaziuns ch’el sto observar cun far ina revisiun respectivamain ina controlla u cun rediger ubain cun conceder il rapport da revisiun respectivamain da controlla,
-341
-
+tgi che violescha sia obligaziun d’annunzia (art. 31 al. 1 LPGA347),348
 342
 
 343
 
 344
+
 345
 346
 347
+348
 
 56
 
@@ -3897,11 +3884,12 @@ Assicuranza per vegls e survivents. LF
 
 831.10
 
+tgi che violescha sco revisur u sco assistent dal revisur en moda gravanta las obligaziuns ch’el sto observar cun far ina revisiun respectivamain ina controlla u cun rediger ubain cun conceder il rapport da revisiun respectivamain da controlla,
 tgi che dovra sistematicamain il numer d’assicuranza, senza avair l’autorisaziun per
-quai,348
+quai,349
 vegn chastià cun in chasti pecuniar fin a 180 taxas per di, nun ch’i sa tractia d’in
-crim u d’in delict tenor il Cudesch penal349 che vegn chastià cun in chasti pli grev.350
-Art. 88351
+crim u d’in delict tenor il Cudesch penal350 che vegn chastià cun in chasti pli grev.351
+Art. 88352
 
 Surpassaments
 
@@ -3911,8 +3899,8 @@ en autra moda,
 tgi che n’emplenescha betg ils formulars prescrits u als emplenescha en ina moda che
 na correspunda betg a la vardad,
 tgi che na prenda naginas mesiras en il senn da l’artitgel 50g alinea 2 litera a, sch’el
-dovra sistematicamain il numer d’assicuranza,352
-vegn chastià cun multa, nun ch’i saja ademplì in causal tenor l’artitgel 87.353
+dovra sistematicamain il numer d’assicuranza,353
+vegn chastià cun multa, nun ch’i saja ademplì in causal tenor l’artitgel 87.354
 Art. 89
 
 Cuntravenziuns commessas en interpresas
@@ -3927,19 +3915,18 @@ la firma singula star bun solidaricamain per la multa e per ils custs.
 
 1 vegn er applitgà per cuntravenziuns ch’èn vegnidas commessas en
 l’interpresa d’ina corporaziun u d’in institut dal dretg public.
-Art. 90354
+Art. 90355
 
 Consegna da sentenzias e da disposiziuns da sistida
 
 Las sentenzias sco er las disposiziuns da sistida ston vegnir consegnadas immediatamain ed integralmain a la cassa da cumpensaziun che ha atgisà l’act chastiabel.
-
-348
 349
 350
 351
 352
 353
 354
+355
 
 Integrà tras la cifra I da la LF dals 23 da zer. 2006 (nov numer d’assicuranza da la AVS),
 en vigur dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
@@ -3958,7 +3945,7 @@ en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
 57
 
 831.10
-Art. 91355
+Art. 91356
 
 Assicuranza per vegls e survivents ed assicuranza d’invaliditad
 
@@ -3969,15 +3956,15 @@ Multas disciplinaras
 saja chastiabla tenor l’artitgel 87 u 88, vegn chastià da la cassa da cumpensaziun cun
 ina multa disciplinara fin a 1000 francs, suenter ch’el è vegnì admonì. En cas da
 repetiziun entaifer 2 onns po vegnir pronunziada ina multa disciplinara fin a
-5000 francs.356
+5000 francs.357
 2 La disposiziun da multa sto vegnir motivada. Ella po vegnir contestada cun in
 
 recurs.
 
 Otgavel chapitel: Differentas disposiziuns
-Art. 92357
-Art. 92a358
-Art. 93359
+Art. 92358
+Art. 92a359
+Art. 93360
 
 Annunzia a l’assicuranza cunter la dischoccupaziun
 
@@ -3987,21 +3974,21 @@ registraziuns en ils contos individuals, ch’èn vegnidas annunziadas ad el da 
 cassas da cumpensaziun. Sch’el constatescha en quest connex ch’ina persuna, che ha
 retratg ina diaria da l’assicuranza cunter la dischoccupaziun, ha realisà per la medema perioda entradas cun in’activitad da gudogn, annunzia el quai d’uffizi al post
 cumpetent da l’assicuranza cunter la dischoccupaziun per in scleriment supplementar.
-Art. 93bis360
+Art. 93bis361
 
 Annunzia al Secretariat da stadi per migraziun
 
 1 L’Uffizi central da cumpensaziun cumpareglia periodicamain ils numers d’assicu-
 
 ranza che al vegnan transferids dal Secretariat da stadi per migraziun (SEM) per
-persunas dal sectur d’asil e d’esters, per las qualas ils chantuns survegnan indemni355
-356
+persunas dal sectur d’asil e d’esters, per las qualas ils chantuns survegnan indemni356
 357
 358
-
 359
 
 360
+
+361
 
 58
 
@@ -4031,14 +4018,13 @@ annunziadas da las cassas da cumpensaziun.
 2 Sch’el constatescha ch’ina persuna annunziada ha realisà entradas cun in’activitad
 
 da gudogn, annunzia el quai d’uffizi al SEM per laschar controllar las indemnisaziuns pauschalas pajadas e per laschar far in rendaquint correct da la taxa speziala.
-
 3 La Confederaziun paja ina contribuziun pauschala per indemnisar proporziunal-
 
 main ils custs ch’èn resultads a l’Uffizi central da cumpensaziun ed a las cassas da
 cumpensaziun tras la cumparegliaziun da las datas, tras il transferiment da las datas e
 tras la tgira da las datas.
-Art. 94361
-Art. 95362
+Art. 94362
+Art. 95363
 
 Surpigliada dals custs e taxas postalas
 
@@ -4055,26 +4041,26 @@ da l’Uffizi central da cumpensaziun; sco er
 c.
 
 da la cassa da cumpensaziun menziunada en l’artitgel 62 alinea 2 per exequir
-l’assicuranza per vegls e survivents. Ils custs per exequir l’assicuranza facultativa vegnan indemnisads fin a quel import che n’è betg cuvrì tras las contribuziuns als custs d’administraziun.363 364
+l’assicuranza per vegls e survivents. Ils custs per exequir l’assicuranza facultativa vegnan indemnisads fin a quel import che n’è betg cuvrì tras las contribuziuns als custs d’administraziun.364 365
 
 1bis Il Fond da cumpensaziun da la AVS indemnisescha a la Confederaziun plinavant
 ils ulteriurs custs che resultan ad ella tras l’adempliment da la surveglianza, tras
 l’execuziun da l’assicuranza per vegls e survivents e tras ina infurmaziun generala da
-las persunas assicuradas davart las contribuziuns e davart las prestaziuns da l’assicuranza.365 Suenter avair tadlà il cussegl d’administraziun dal Fond da cumpensaziun
+las persunas assicuradas davart las contribuziuns e davart las prestaziuns da l’assicuranza.366 Suenter avair tadlà il cussegl d’administraziun dal Fond da cumpensaziun
 da la AVS fixescha il Cussegl federal l’import che dastga vegnir duvrà per infurmar
-las persunas assicuradas.366 367
+las persunas assicuradas.367 368
 1ter Il Fond da cumpensaziun da la AVS surpiglia ultra da quai ils custs da la Confe-
 
 deraziun per evaluaziuns scientificas che quella fa u lascha far en connex cun la
 
-361
-
 362
+
 363
 364
 365
 366
 367
+368
 
 Abolì tras la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala
 dal dretg d’assicuranza sociala, cun effect dapi il 1. da schan. 2003 (AS 2002 3371;
@@ -4098,44 +4084,43 @@ Integrà tras la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS),
 
 Assicuranza per vegls e survivents ed assicuranza d’invaliditad
 
-realisaziun e cun la controlla da l’efficacitad da questa lescha per meglierar l’execuziun da l’assicuranza.368
+realisaziun e cun la controlla da l’efficacitad da questa lescha per meglierar l’execuziun da l’assicuranza.369
 1quater Sin dumonda da l’uffizi federal cumpetent surpiglia il Fond da cumpensaziun
-
 da la AVS ils custs per sviluppar applicaziuns d’informatica per las cassas che portan
 levgiaments tant per las cassas da cumpensaziun sco er per las persunas assicuradas e
-per ils patruns.369
-
+per ils patruns.370
 2 Il Fond da cumpensaziun da la AVS surpiglia las taxas postalas che resultan tras
-l’execuziun da l’assicuranza per vegls e survivents.370 Ellas vegnan indemnisadas
+
+l’execuziun da l’assicuranza per vegls e survivents.371 Ellas vegnan indemnisadas
 pauschalmain a la Posta. Il Cussegl federal decretescha prescripziuns davart la dimensiun da la francatura pauschala.
 3 Ils custs che resultan a l’Uffizi central da cumpensaziun cun exequir la Lescha
 
-federala dals 20 da zercladur 1952371 davart ils supplements da famiglia en
+federala dals 20 da zercladur 1952372 davart ils supplements da famiglia en
 l’agricultura, sco er las expensas per la francatura pauschala vegnan cuvrids a norma
-dals artitgels 18 alinea 4 e 19 da la lescha menziunada.372
-Art. 95a373
-Art. 96374
-Art. 97375
+dals artitgels 18 alinea 4 e 19 da la lescha menziunada.373
+Art. 95a374
+Art. 96375
+Art. 97376
 
 Privaziun da l’effect suspensiv
 
 La cassa da cumpensaziun po privar en sia disposiziun in eventual recurs da l’effect
 suspensiv, er sche la disposiziun cuntegna ina prestaziun en daners; dal rest vala
-l’artitgel 55 alineas 2–4 da la Lescha federala dals 20 da december 1968376 davart la
+l’artitgel 55 alineas 2–4 da la Lescha federala dals 20 da december 1968377 davart la
 procedura administrativa.
 
-368
 369
 370
 371
 372
 373
-
 374
 
 375
 
 376
+
+377
 
 60
 
@@ -4164,15 +4149,15 @@ Assicuranza per vegls e survivents. LF
 
 831.10
 
-Art. 98377
-Art. 99378
-Art. 100379
-Art. 101380
-Art. 101bis 381 Contribuziuns per promover l’agid da vegliadetgna
+Art. 98378
+Art. 99379
+Art. 100380
+Art. 101381
+Art. 101bis 382 Contribuziuns per promover l’agid da vegliadetgna
 1 L’assicuranza po conceder ad instituziuns privatas d’utilitad publica ch’èn activas
 
 en l’entira Svizra contribuziuns als custs da persunal e d’organisaziun per exequir las
-suandantas incumbensas a favur da persunas attempadas:382
+suandantas incumbensas a favur da persunas attempadas:383
 a.
 
 cussegliar, tgirar ed occupar persunas attempadas;
@@ -4181,26 +4166,25 @@ b.
 
 dar curs che servan a mantegnair ed a meglierar las abilitads spiertalas e corporalas, a segirar l’independenza sco er a crear contacts cun ils conturns;
 
-c.383 surpigliar incumbensas da coordinaziun e da svilup;
-d.384 realisar furmaziuns supplementaras per il persunal d’agid.
+c.384 surpigliar incumbensas da coordinaziun e da svilup;
+d.385 realisar furmaziuns supplementaras per il persunal d’agid.
 2 Contribuziuns vegnan concedidas sin basa da contracts da prestaziuns. Il Cussegl
-
 federal determinescha ils criteris da subvenziun e fixescha las limitas maximalas da
 las contribuziuns. Lur pajament po el far dependent d’ulteriuras premissas u colliar
 cun cundiziuns. L’uffizi federal cumpetent fa ils contracts da prestaziun e regla la
 
-377
-
 378
-379
 
+379
 380
+
 381
 382
-
 383
 
 384
+
+385
 
 Abolì tras l’art. 18 da la LF dals 19 da mars 1965 davart las prestaziuns supplementaras
 tar l’assicuranza per vegls, survivents ed invaliditad, cun effect dapi il 1. da schan. 1966
@@ -4235,18 +4219,17 @@ BBl 2013 3729).
 Assicuranza per vegls e survivents ed assicuranza d’invaliditad
 
 calculaziun da las contribuziuns sco er ils detagls da las premissas per il dretg da
-contribuziuns.385
-3 …386
-4 Uschenavant ch’i vegnan concedidas contribuziuns ad expensas en il senn da l’ali-
+contribuziuns.386
+3 …387
+4 Uschenavant ch’i vegnan concedidas contribuziuns ad expensas en il senn da l’alinea 1 sin basa d’autras leschas federalas, na paja l’assicuranza naginas contribuziuns.
 
-nea 1 sin basa d’autras leschas federalas, na paja l’assicuranza naginas contribuziuns.
-Art. 101ter 387
+Art. 101ter 388
 
 Segunda part: La finanziaziun
 Emprim chapitel: La procuraziun dals meds finanzials
-Art. 102388
+Art. 102389
 
-Princip389
+Princip390
 
 1 Las prestaziuns da l’assicuranza per vegls e survivents vegnan finanziadas tras:
 
@@ -4254,27 +4237,26 @@ a.
 
 las contribuziuns da las persunas assicuradas e dals patruns;
 
-b.390 la contribuziun da la Confederaziun;
+b.391 la contribuziun da la Confederaziun;
 c.
 
 ils tschains dal Fond da cumpensaziun da la AVS;
 
-d.391 las entradas dal regress sin terzas persunas responsablas.
+d.392 las entradas dal regress sin terzas persunas responsablas.
 2 L’indemnisaziun a persunas dependentas d’agid vegn finanziada unicamain tras la
-
-Confederaziun.392
-
-385
+Confederaziun.393
 
 386
 
 387
 
 388
+
 389
 390
 391
 392
+393
 
 62
 
@@ -4300,7 +4282,7 @@ da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed i
 
 Assicuranza per vegls e survivents. LF
 
-Art. 103393
+Art. 103394
 
 831.10
 
@@ -4309,12 +4291,11 @@ Contribuziun federala
 1 La contribuziun federala importa 19,55 pertschient da las expensas annualas da
 
 l’assicuranza; da quest import vegn deducida la contribuziun a l’indemnisaziun a
-persunas dependentas d’agid tenor l’artitgel 102 alinea 2.394
-
+persunas dependentas d’agid tenor l’artitgel 102 alinea 2.395
 2 Supplementarmain assegna la Confederaziun a l’assicuranza il retgav da la taxa sin
 
 bancas da gieu.
-Art. 104395
+Art. 104396
 
 Cuvrida da la contribuziun federala
 
@@ -4324,7 +4305,7 @@ sin tubac e sin bavrondas destilladas. Ella prenda sia contribuziun or da la res
 tenor l’artitgel 111.
 2 Il rest vegn cuvrì cun meds finanzials generals.
 
-Art. 105 e 106396
+Art. 105 e 106397
 
 Segund chapitel:
 Il Fond da cumpensaziun da l’assicuranza per vegls e survivents
@@ -4332,22 +4313,25 @@ Art. 107
 
 Constituziun
 
-1 Sut la designaziun Fond da cumpensaziun da l’assicuranza per vegls e survivents
+1 Sut la designaziun «Fond da cumpensaziun da l'assicuranza per vegls e survivents»
 
-(Fond da cumpensaziun da la AVS) vegn constituì in fond independent, al qual
-vegnan bunifitgadas tut las entradas tenor l’artitgel 102 ed il qual vegn engrevgià cun
-tut las prestaziuns tenor l’emprima part, terz chapitel, sco er cun las expensas sin
-basa dal regress tenor ils artitgels 72–75 LPGA397 e cun ils pajaments supplementars
-tenor l’artitgel 69 alinea 2 da questa lescha.398
+(Fond da cumpensaziun da la AVS) vegn constituì in fond, al qual vegnan
+bunifitgadas tut las entradas tenor l'artitgel 102 ed il qual vegn engrevgià cun tut las
+prestaziuns tenor il terz chapitel da l'emprima part, cun ils pajaments supplementars
+tenor l'artitgel 69 alinea 2 da questa lescha sco er cun las expensas sin basa dal
+regress tenor ils artitgels 72–75 LPGA398.399
+2 La Confederaziun paja mintga mais sia contribuziun al Fond da cumpensaziun da la
 
-393
-
+AVS.400
 394
 
 395
+
 396
 397
 398
+399
+400
 
 Versiun tenor la cifra II 24 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la
 gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed
@@ -4360,9 +4344,11 @@ Versiun tenor la cifra I 1 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da
 Abolì tras la cifra I 1 da la LF dals 5 d’oct. 1984, cun effect dapi il 1. da schan. 1986
 (AS 1985 2002; BBl 1981 III 737).
 SR 830.1
-Versiun tenor la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala
-dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371;
-BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+Versiun tenor la cifra II 4 da la LF dals 16 da zer. 2017 davart il fond da cumpensaziun, en
+vigur dapi il 1. da schan. 2019 (AS 2017 7563; BBl 2016 311).
+Versiun tenor la cifra II 24 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la
+gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed
+ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
 
 63
 
@@ -4370,112 +4356,49 @@ BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 
 Assicuranza per vegls e survivents ed assicuranza d’invaliditad
 
-2 La Confederaziun paja mintga mais sia contribuziun al Fond da cumpensaziun da la
-
-AVS.399
-
 3 Il Fond da cumpensaziun da la AVS na dastga per regla betg sa sbassar sut l’import
 
-d’ina expensa annuala.400
-Art. 108
-
-Investiziun dal chapital e contabilitad
-
-1 Las activas dal Fond da cumpensaziun da la AVS ston vegnir investidas uschia che
-
-lur segirezza sco er in retgav confurm al martgà èn garantids. Da tut temp sto star a
-disposiziun avunda daner blut per pajar a las cassas da cumpensaziun ils saldos dals
-rendaquints a lur favur e per pudair conceder ad ellas pajaments anticipads.401
-2 Il quint annual, la bilantscha e la cumprova detagliada da la facultad ston vegnir
-
-publitgads.
-Art. 109
+d’ina expensa annuala.401
+Art. 108402
+Art. 109403
 
 Administraziun
 
-1 Sin proposta da la Cumissiun federala per l’assicuranza per vegls, survivents ed
+L'administraziun dal fond da cumpensaziun da la AVS sa drizza tenor la Lescha dals
+16 da zercladur 2017 davart il fond da cumpensaziun404.
+Art. 110405
 
-invaliditad nominescha il Cussegl federal in cussegl d’administraziun dad 11 commembers. A las persunas assicuradas, a las federaziuns economicas svizras ed a la
-Confederaziun sto vegnir concedida ina represchentanza adequata.402 Il cussegl
-d’administraziun decida davart l’investiziun dals meds finanzials dal Fond da cumpensaziun da la AVS, surveglia l’execuziun da ses conclus e preschenta il
-rendaquint. Per exequir u per survegliar singulas fatschentas u tscherts geners da
-fatschentas po el nominar giuntas.
-2 Il Cussegl federal decretescha in reglament da gestiun che regla l’activitad dal cus-
-
-segl d’administraziun e da sias giuntas, la direcziun dal secretariat e l’execuziun da
-sias decisiuns.
-Art. 110403
-
-Exemziun da taglias
-
-Il Fond da cumpensaziun da la AVS è deliberà da taglias tenor l’artitgel 80
-LPGA404; resalvà resta l’incassament da taglias sin la facultad per proprietad funsila
-che n’ha nagin connex necessari e direct cun l’activitad d’administraziun dal Fond da
-cumpensaziun da la AVS.
-399
-
-400
-
-401
-402
-
-403
-
-404
-
-64
-
-Versiun tenor la cifra II 24 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la
-gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed
-ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
-Integrà tras la cifra I da la LF dals 4 d’oct. 1968 (AS 1969 111; BBl 1968 I 602). Versiun
-tenor la cifra I da la LF dals 30 da zer. 1972, en vigur dapi il 1. da schan. 1973
-(AS 1972 2483; BBl 1971 II 1057).
-Versiun tenor la cifra I da la LF dals 6 d’oct. 2000, en vigur dapi il 1. da favr. 2001
-(AS 2001 292; BBl 2000 3971).
-Versiun da l’emprima e da la segunda frasa tenor la cifra II 5 da l’agiunta da la LF dals
-20 da mars 2008 (reordinaziun da las cumissiuns extraparlamentaras), en vigur dapi il
-1. da schan. 2008 (AS 2008 5941; BBl 2007 6641).
-Versiun tenor la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala
-dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371;
-BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-SR 830.1
-
-Assicuranza per vegls e survivents. LF
-
-831.10
-
-Terz chapitel: La reserva da la Confederaziun405
-Art. 111406
+Terz chapitel: La reserva da la Confederaziun406
+Art. 111407
 Ils retgavs da l’imposiziun da taglia sin tubac e sin bavrondas destilladas vegnan
 bunifitgads cuntinuadamain a las reservas da la Confederaziun per l’assicuranza per
 vegls, survivents ed invaliditad. La reserva na vegn betg tschainsida.
-Art. 112407
+Art. 112408
 
 Quart chapitel: …
-Art. 113–153408
+Art. 113–153409
 
-Terza part:409 Relaziun cun il dretg europeic
-Art. 153a410
-1 Per las persunas, per las qualas valan u valevan las prescripziuns giuridicas da la
-segirezza sociala da la Svizra ubain d’in u da plirs stadis commembers da l’Uniun
-europeica e ch’èn burgaisas da la Svizra u d’in stadi commember da l’Uniun europeica, per fugitivs u per persunas senza naziunalitad cun domicil en Svizra u en in
-stadi commember da l’Uniun europeica sco er per lur confamigliars e per ils survivents da questas persunas pon vegnir applitgads – areguard las prestaziuns en il
-champ d’applicaziun da questa lescha – ils suandants decrets en la versiun ch’è lianta
-per la Svizra da l’agiunta II, secziun A da la Cunvegna dals 21 da zercladur 1999411
-tranter la Confederaziun svizra d’ina vart e l’Uniun europeica e ses stadis commembers da l’autra vart davart la libra circulaziun da persunas (Cunvegna davart la libra
-circulaziun):
+401
 
+402
+403
+404
 405
 406
 407
 408
 409
 
-410
+64
 
-411
-
+Integrà tras la cifra I da la LF dals 4 d’oct. 1968 (AS 1969 111; BBl 1968 I 602). Versiun
+tenor la cifra I da la LF dals 30 da zer. 1972, en vigur dapi il 1. da schan. 1973
+(AS 1972 2483; BBl 1971 II 1057).
+Abolì tras la cifra II 4 da l'agiunta da la LF dals 16 da zer. 2017 davart il fond da cumpensaziun, cun effect dapi il 1. da schan. 2019 (AS 2017 7563; BBl 2016 311).
+Versiun tenor la cifra II 4 da l'agiunta da la LF dals 16 da zer. 2017 davart il fond da
+cumpensaziun, en vigur dapi il 1. da schan. 2019 (AS 2017 7563; BBl 2016 311).
+SR 830.2
+Abolì tras la cifra II 4 da l'agiunta da la LF dals 16 da zer. 2017 davart il fond da cumpensaziun, cun effect dapi il 1. da schan. 2019 (AS 2017 7563; BBl 2016 311).
 Versiun tenor la cifra I da la LF dals 24 da zer. 1977 (9. revisiun da la AVS), en vigur dapi
 il 1. da schan. 1979 (AS 1978 391; BBl 1976 III 1).
 Versiun tenor la cifra I da la LF dals 24 da zer. 1977 (9. revisiun da la AVS), en vigur dapi
@@ -4484,34 +4407,37 @@ Abolì tras la cifra I da la LF dals 19 da dec. 1963, cun effect dapi il 1. da s
 (AS 1964 285; BBl 1963 II 517).
 Abolì tras l’art. 46 lit. a da la LF dals 21 da mars 1969 davart l’imposiziun da taglia sin il
 tubac, cun effect dapi il 1. da schan. 1970 (AS 1969 645; BBl 1968 II 345).
-Integrà tras la cifra I 4 da la LF dals 8 d’oct. 1999 tar la Cunvegna tranter la Confederaziun svizra e la Communitad europeica cun ses stadis commembers davart la libra circulaziun da persunas, en vigur dapi il 1. da zer. 2002 (AS 2002 701; BBl 1999 6128).
-Versiun tenor la cifra 1 dal COF dals 17 da zer. 2016 (extensiun da la Cunvegna davart la
-libra circulaziun sin la Republica da la Croazia), en vigur dapi il 1. da schan. 2017
-(AS 2016 5233; BBl 2016 2223). Guardar er las disposiziuns transitoricas a la fin da quest
-text.
-SR 0.142.112.681
 
-65
+Assicuranza per vegls e survivents. LF
 
 831.10
 
-Assicuranza per vegls e survivents ed assicuranza d’invaliditad
+Terza part:410 Relaziun cun il dretg europeic
+Art. 153a411
+1 Per las persunas, per las qualas valan u valevan las prescripziuns giuridicas da la
 
+segirezza sociala da la Svizra ubain d’in u da plirs stadis commembers da l’Uniun
+europeica e ch’èn burgaisas da la Svizra u d’in stadi commember da l’Uniun europeica, per fugitivs u per persunas senza naziunalitad cun domicil en Svizra u en in
+stadi commember da l’Uniun europeica sco er per lur confamigliars e per ils survivents da questas persunas pon vegnir applitgads – areguard las prestaziuns en il
+champ d’applicaziun da questa lescha – ils suandants decrets en la versiun ch’è lianta
+per la Svizra da l’agiunta II, secziun A da la Cunvegna dals 21 da zercladur 1999412
+tranter la Confederaziun svizra d’ina vart e l’Uniun europeica e ses stadis commembers da l’autra vart davart la libra circulaziun da persunas (Cunvegna davart la libra
+circulaziun):
 a.
 
-Ordinaziun (CE) nr. 883/2004412;
+Ordinaziun (CE) nr. 883/2004413;
 
 b.
 
-Ordinaziun (CE) nr. 987/2009413;
+Ordinaziun (CE) nr. 987/2009414;
 
 c.
 
-Ordinaziun (CEE) nr. 1408/71414;
+Ordinaziun (CEE) nr. 1408/71415;
 
 d.
 
-Ordinaziun (CEE) nr. 574/72415.
+Ordinaziun (CEE) nr. 574/72416.
 
 2 Per persunas, per las qualas valan u valevan las prescripziuns giuridicas da la segi-
 
@@ -4520,8 +4446,46 @@ burgaisas da la Svizra, da l’Islanda, dal Liechtenstein u da la Norvegia u viv
 fugitivs u sco persunas senza naziunalitad en Svizra u en il territori da l’Islanda, dal
 Liechtenstein u da la Norvegia, sco er per lur confamigliars e per ils survivents da
 questas persunas pon vegnir applitgads – areguard las prestaziuns en il champ
+410
+
+411
+
+412
+413
+414
+415
+
+416
+
+Integrà tras la cifra I 4 da la LF dals 8 d’oct. 1999 tar la Cunvegna tranter la Confederaziun svizra e la Communitad europeica cun ses stadis commembers davart la libra circulaziun da persunas, en vigur dapi il 1. da zer. 2002 (AS 2002 701; BBl 1999 6128).
+Versiun tenor la cifra 1 dal COF dals 17 da zer. 2016 (extensiun da la Cunvegna davart la
+libra circulaziun sin la Republica da la Croazia), en vigur dapi il 1. da schan. 2017
+(AS 2016 5233; BBl 2016 2223). Guardar er las disposiziuns transitoricas a la fin da quest
+text.
+SR 0.142.112.681
+Ordinaziun (CE) nr. 883/2004 dal Parlament europeic e dal Cussegl dals 29 d’avr. 2004
+concernent la coordinaziun dals sistems da la segirezza sociala (SR 0.831.109.268.1).
+Ordinaziun (CE) nr. 987/2009 dal Parlament europeic e dal Cussegl dals 16 da sett. 2009
+concernent la fixaziun da las modalitads per realisar l’Ordinaziun (CE) nr. 883/2004 davart la coordinaziun dals sistems da la segirezza sociala (SR 0.831.109.268.11).
+Ordinaziun (CEE) nr. 1408/71 dal Cussegl dals 14 da zer. 1971 concernent l’applicaziun
+dals sistems da la segirezza sociala sin ils lavurants, sin las persunas cun activitad da gudogn independenta sco er sin lur famiglias che immigreschan ed emigreschan entaifer la
+Communitad; mintgamai en la versiun valaivla da la Cunvegna davart la libra circulaziun
+da persunas (AS 2004 121, 2008 4219 4273, 2009 4831) resp. da la cunvegna revedida da
+la AECL.
+Ordinaziun (CEE) nr. 574/72 dal Cussegl dals 21 da mars 1972 davart l’execuziun da
+l’Ordinaziun (CEE) nr. 1408/71 concernent l’applicaziun dals sistems da la segirezza sociala sin ils lavurants, sin las persunas cun activitad da gudogn independenta sco er sin lur
+famiglias che immigreschan ed emigreschan entaifer la Communitad; mintgamai en la
+versiun valaivla da la Cunvegna davart la libra circulaziun da persunas (AS 2005 3909,
+2008 4273, 2009 621 4845) resp. da la cunvegna revedida da la AECL.
+
+65
+
+831.10
+
+Assicuranza per vegls e survivents ed assicuranza d’invaliditad
+
 d’applicaziun da questa lescha – ils suandants decrets en la versiun ch’è lianta per la
-Svizra da l’appendix 2 da l’agiunta K da la Convenziun dals 4 da schaner 1960416
+Svizra da l’appendix 2 da l’agiunta K da la Convenziun dals 4 da schaner 1960417
 davart la constituziun da l’Associaziun europeica da commerzi liber (Convenziun
 AECL):
 a.
@@ -4545,41 +4509,11 @@ Ordinaziun (CEE) nr. 574/72.
 europeica menziunads en ils alineas 1 e 2, sch’ina adattaziun da l’agiunta II da la
 Cunvegna davart la libra circulaziun e da l’appendix 2 da l’agiunta K da la Convenziun AECL è vegnida concludida.
 4 Las noziuns «stadis commembers da l’Uniun europeica», «stadis commembers da
+
 la Communitad europeica», «stadis da l’Uniun europeica» e «stadis da la Communitad europeica» en la lescha qua avant maun designeschan ils stadis, per ils quals vala
 la Cunvegna davart la libra circulaziun.
 
-412
-413
-414
-
-415
-
-416
-
-66
-
-Ordinaziun (CE) nr. 883/2004 dal Parlament europeic e dal Cussegl dals 29 d’avr. 2004
-concernent la coordinaziun dals sistems da la segirezza sociala (SR 0.831.109.268.1).
-Ordinaziun (CE) nr. 987/2009 dal Parlament europeic e dal Cussegl dals 16 da sett. 2009
-concernent la fixaziun da las modalitads per realisar l’Ordinaziun (CE) nr. 883/2004 davart la coordinaziun dals sistems da la segirezza sociala (SR 0.831.109.268.11).
-Ordinaziun (CEE) nr. 1408/71 dal Cussegl dals 14 da zer. 1971 concernent l’applicaziun
-dals sistems da la segirezza sociala sin ils lavurants, sin las persunas cun activitad da gudogn independenta sco er sin lur famiglias che immigreschan ed emigreschan entaifer la
-Communitad; mintgamai en la versiun valaivla da la Cunvegna davart la libra circulaziun
-da persunas (AS 2004 121, 2008 4219 4273, 2009 4831) resp. da la cunvegna revedida da
-la AECL.
-Ordinaziun (CEE) nr. 574/72 dal Cussegl dals 21 da mars 1972 davart l’execuziun da
-l’Ordinaziun (CEE) nr. 1408/71 concernent l’applicaziun dals sistems da la segirezza
-sociala sin ils lavurants, sin las persunas cun activitad da gudogn independenta sco er sin
-lur famiglias che immigreschan ed emigreschan entaifer la Communitad; mintgamai en la
-versiun valaivla da la Cunvegna davart la libra circulaziun da persunas (AS 2005 3909,
-2008 4273, 2009 621 4845) resp. da la cunvegna revedida da la AECL.
-SR 0.632.31
-
-Assicuranza per vegls e survivents. LF
-
-831.10
-
-Quarta part:417 Disposiziuns finalas
+Quarta part:418 Disposiziuns finalas
 Art. 154
 
 Entrada en vigur ed execuziun
@@ -4589,88 +4523,77 @@ Entrada en vigur ed execuziun
 che la lescha è publitgada en la Collecziun uffiziala da las leschas federalas, da metter en vigur singulas disposiziuns da natira organisatorica gia avant il 1. da schaner
 1948.
 2 Il Cussegl federal vegn incumbensà cun l’execuziun e decretescha las ordinaziuns
+
 necessarias per quest intent.
+Art. 155419
 
-Art. 155418
-
-Disposiziuns finalas da la midada dals 28 da zercladur 1974419
-Disposiziuns finalas da la midada dals 24 da zercladur 1977
-(9. revisiun da la AVS)420
-a. Emprima adattaziun da las rentas tras il Cussegl federal421
-1 L’emprima
-
-adattaziun da las rentas ha lieu suenter che l’index naziunal dals
-pretschs da consum ha cuntanschì il stadi da 175,5 puncts. Per quest mument vegn
-fixà l’index da las rentas tenor l’artitgel 33ter alinea 2 LAVS sin 100 puncts, medemamain sias cumponentas index dals pretschs ed index dals salaris.422
-2 L’import minimal da la renta da vegliadetgna simpla cumplaina tenor l’artitgel 34
-
-alinea 2 LAVS sto alura vegnir fixà sin 550 francs per il proxim termin pussaivel.
-Fin a quel mument fixescha il Cussegl federal mintga onn il factur da revalitaziun
-tenor l’artitgel 30 alinea 4 sin basa dal stadi da l’index da 167,5.
+Disposiziuns finalas da la midada dals 28 da zercladur 1974420
 
 417
 418
-
 419
 
-420
-421
-422
-
+SR 0.632.31
 Oriundamain terza part.
 Integrà tras la cifra I 1 da la LF dals 5 d’oct. 1984 (AS 1985 2002; BBl 1981 III 737).
 Abolì tras la cifra II 39 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal
 dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
-AS 1974 1589. Abolì tras la cifra II 39 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437;
+420 AS 1974 1589. Abolì tras la cifra II 39 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437;
 BBl 2007 6121).
+
+66
+
+Assicuranza per vegls e survivents. LF
+
+831.10
+
+Disposiziuns finalas da la midada dals 24 da zercladur 1977
+(9. revisiun da la AVS)421
+a. Emprima adattaziun da las rentas tras il Cussegl federal422
+1 L’emprima
+
+adattaziun da las rentas ha lieu suenter che l’index naziunal dals
+pretschs da consum ha cuntanschì il stadi da 175,5 puncts. Per quest mument vegn
+fixà l’index da las rentas tenor l’artitgel 33ter alinea 2 LAVS sin 100 puncts, medemamain sias cumponentas index dals pretschs ed index dals salaris.423
+
+2 L’import minimal da la renta da vegliadetgna simpla cumplaina tenor l’artitgel 34
+alinea 2 LAVS sto alura vegnir fixà sin 550 francs per il proxim termin pussaivel.
+Fin a quel mument fixescha il Cussegl federal mintga onn il factur da revalitaziun
+tenor l’artitgel 30 alinea 4 sin basa dal stadi da l’index da 167,5.
+
+3 Il pli baud per il medem mument po el er adattar correspundentamain las limitas
+
+d’entradas tenor l’artitgel 42 alinea 1 LAVS e tenor l’artitgel 2 alinea 1 da la Lescha
+federala dals 19 da mars 1965424 davart las prestaziuns supplementaras tar l’assicuranza per vegls, survivents ed invaliditad (LPS) sco er la scala degressiva tenor ils
+artitgels 6 ed 8 LAVS.
+
+b.–d. …425
+e.426 Applicaziun dal regress sin terzas persunas responsablas
+Ils artitgels 72–75 LPGA427 valan per cas, en ils quals l’eveniment che motivescha la
+cumpensaziun è capità suenter l’entrada en vigur da questas disposiziuns.
+
+f. Applicaziun dal nov artitgel 30 alineas 2 e 2bis LAVS
+L’artitgel 30 alineas 2 e 2bis LAVS428 vala per las rentas che resultan da nov suenter
+sia entrada en vigur. Per las rentas che curran quel mument valan vinavant las disposiziuns vertentas, er sch’il gener da la renta sa mida.
+
+421
+422
+423
+424
+
+425
+426
+
+427
+428
+
 AS 1978 391 III 1; BBl 1976 III 1
 Questa adattaziun ha gì lieu per il 1. da schan. 1980 (art. 2 da l’O dals 17 da sett. 1979
 davart l’entrada en vigur cumpletta da la 9. revisiun da la AVS – AS 1979 1365).
 Questa adattaziun ha gì lieu per il 1. da schan. 1980 (art. 2 da l’O dals 17 da sett. 1979
 davart l’entrada en vigur cumpletta da la 9. revisiun da la AVS – AS 1979 1365).
-
-67
-
-831.10
-
-Assicuranza per vegls e survivents ed assicuranza d’invaliditad
-
-3 Il pli baud per il medem mument po el er adattar correspundentamain las limitas
-
-d’entradas tenor l’artitgel 42 alinea 1 LAVS e tenor l’artitgel 2 alinea 1 da la Lescha
-federala dals 19 da mars 1965423 davart las prestaziuns supplementaras tar l’assicuranza per vegls, survivents ed invaliditad (LPS) sco er la scala degressiva tenor ils
-artitgels 6 ed 8 LAVS.
-
-b.–d. …424
-e.425 Applicaziun dal regress sin terzas persunas responsablas
-Ils artitgels 72–75 LPGA426 valan per cas, en ils quals l’eveniment che motivescha la
-cumpensaziun è capità suenter l’entrada en vigur da questas disposiziuns.
-
-f. Applicaziun dal nov artitgel 30 alineas 2 e 2bis LAVS
-L’artitgel 30 alineas 2 e 2bis LAVS427 vala per las rentas che resultan da nov suenter
-sia entrada en vigur. Per las rentas che curran quel mument valan vinavant las disposiziuns vertentas, er sch’il gener da la renta sa mida.
-
-g. … 428
-Disposiziuns finalas da la midada dals 20 da mars 1981429
-Disposiziun finala da la midada dals 7 d’october 1983430
-
-423
-
-424
-425
-
-426
-427
-428
-429
-
-430
-
-68
-
 [AS 1965 537, 1971 32, 1972 2483 cifra III, 1974 1589, 1978 391 cifra II 2, 1985 2017,
-1986 699, 1996 2466 agiunta cifra 4, 1997 2952, 2000 2687, 2002 685 cifra I 5 701
-cifra I 6 3371 agiunta cifra 9 3453, 2003 3837 agiunta cifra 4, 2006 979 art. 2 cifra 8,
+1986 699, 1996 2466 agiunta cifra 4, 1997 2952, 2000 2687, 2002 685 cifra I 5 701 cifra I 6 3371 agiunta cifra 9 3453, 2003 3837 agiunta cifra 4, 2006 979 art. 2 cifra 8,
 2007 5259 cifra IV. AS 2007 6055 art. 35]. Guardar oz: LF dals 6 d’oct. 2006
 (SR 831.30).
 Abolì tras la cifra II 39 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal
@@ -4680,23 +4603,21 @@ dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3
 BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 SR 830.1
 SR 831.10
-Abolì tras la cifra II 39 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal
-dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
-AS 1982 1676 agiunta cifra 2. Abolì tras la cifra II 39 da la LF dals 20 da mars 2008
-davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008
-(AS 2008 3437; BBl 2007 6121).
-AS 1984 100. Abolì tras la cifra II 39 da la LF dals 20 da mars 2008 davart la rectificaziun
-formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437;
-BBl 2007 6121).
 
-Assicuranza per vegls e survivents. LF
+67
 
 831.10
 
+Assicuranza per vegls e survivents ed assicuranza d’invaliditad
+
+g. … 429
+Disposiziuns finalas da la midada dals 20 da mars 1981430
+Disposiziun finala da la midada dals 7 d’october 1983431
 Disposiziuns finalas da la midada dals 7 d’october 1994
-(10. revisiun da la AVS)431
+(10. revisiun da la AVS)432
 a. Subordinaziun sut l’obligaziun da s’assicurar
 1 Per persunas ch’èn assicuradas tenor l’artitgel 1 alinea 1 litera c da fin ussa, vala
+
 vinavant il dretg vegl. Ma ellas pon declerar ch’ellas vulan vegnir tractadas tenor il
 dretg nov. En cas d’ina midada dal patrun, vala il dretg nov.
 2 Las persunas tenor l’artitgel 1 alinea 3 ch’èn stadas assicuradas durant main che
@@ -4704,7 +4625,7 @@ dretg nov. En cas d’ina midada dal patrun, vala il dretg nov.
 3 onns, pon – en enclegientscha cun il patrun – sa participar a l’assicuranza entaifer
 1 onn dapi l’entrada en vigur da questa midada da lescha.
 
-b. …432
+b. …433
 c. Introducziun dal nov sistem da rentas
 1 Las novas disposiziuns valan per tut las rentas ch’ins po far valair suenter ils 31 da
 
@@ -4719,12 +4640,45 @@ durant almain 16 onns.
 
 bunificaziun transitorica correspunda a l’import da la mesa bunificaziun
 d’educaziun. Ella vegn graduada sco suonda:
+
 Annada
 
 Bunificaziun transitorica en l’import da
 la mesa bunificaziun d’educaziun per
 
 1945 e pli vegl
+
+16 onns
+
+429
+430
+
+431
+
+432
+433
+
+68
+
+Abolì tras la cifra II 39 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal
+dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
+AS 1982 1676 agiunta cifra 2. Abolì tras la cifra II 39 da la LF dals 20 da mars 2008
+davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008
+(AS 2008 3437; BBl 2007 6121).
+AS 1984 100. Abolì tras la cifra II 39 da la LF dals 20 da mars 2008 davart la rectificaziun
+formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437;
+BBl 2007 6121).
+AS 1996 2466 cifra II 1; BBl 1990 II 1
+Abolì tras la cifra II 39 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal
+dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
+
+Assicuranza per vegls e survivents. LF
+
+Annada
+
+Bunificaziun transitorica en l’import da
+la mesa bunificaziun d’educaziun per
+
 1946
 1947
 1948
@@ -4733,7 +4687,6 @@ la mesa bunificaziun d’educaziun per
 1951
 1952
 
-16 onns
 14 onns
 12 onns
 10 onns
@@ -4742,26 +4695,12 @@ la mesa bunificaziun d’educaziun per
 4 onns
 2 onns
 
+831.10
+
 La bunificaziun transitorica dastga dentant vegnir attribuida maximalmain per il
 medem dumber dad onns che quels che vegnan resguardads per determinar la scala
 da la renta da la persuna che ha il dretg da survegnir ina renta.
-4 Per calcular la renta da vegliadetgna da persunas divorziadas vegn applitgà l’arti-
-
-tgel 29quinquies alinea 3 er, sche la lètg è vegnida separada avant il 1. da schaner 1997.
-
-431
-432
-
-AS 1996 2466 cifra II 1; BBl 1990 II 1
-Abolì tras la cifra II 39 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal
-dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
-
-69
-
-831.10
-
-Assicuranza per vegls e survivents ed assicuranza d’invaliditad
-
+4 Per calcular la renta da vegliadetgna da persunas divorziadas vegn applitgà l’artitgel 29quinquies alinea 3 er, sche la lètg è vegnida separada avant il 1. da schaner 1997.
 5 Las rentas da vegliadetgna currentas per conjugals vegnan remplazzadas 4 onns
 
 suenter l’entrada en vigur da questa midada da lescha cun rentas da vegliadetgna
@@ -4783,19 +4722,19 @@ A mintga conjugal vegn attribuida ina bunificaziun transitorica tenor l’alinea
 partir dal 1. da schaner 1997 che la renta per conjugals da ses um vegnia remplazzada cun duas rentas simplas tenor ils princips da l’alinea 5 e che sia renta vegnia
 determinada sin fundament da la scala da la renta che correspunda a sia atgna durada
 da contribuziun.
-7 Las rentas da vegliadetgna simplas currentas a persunas vaivas e las rentas a persunas divorziadas, ch’èn vegnidas determinadas resguardond las entradas da l’um e
+7 Las rentas da vegliadetgna simplas currentas a persunas vaivas e las rentas a per-
+
+sunas divorziadas, ch’èn vegnidas determinadas resguardond las entradas da l’um e
 da la dunna, vegnan remplazzadas cun rentas da vegliadetgna tenor il dretg nov
 4 onns suenter l’entrada en vigur da questa midada da lescha tenor ils suandants
 princips:
-
 a.
 
 La scala da la renta vertenta vegn mantegnida.
 
 b.
 
-Las entradas medias annualas ch’èn stadas decisivas per la renta vertenta
-vegnan smesadas.
+Las entradas medias annualas ch’èn stadas decisivas per la renta vertenta vegnan smesadas.
 
 c.
 
@@ -4811,13 +4750,20 @@ Las persunas vaivas survegnan in supplement tenor l’artitgel 35bis.
 ch’èn vegnidas determinadas tenor il dretg vegl, sche quai chaschuna rentas pli autas.
 El è applitgabel tenor il senn per rentas che han stuì vegnir determinadas da nov
 tenor il dretg vegl pervia d’in divorzi u pervia d’ina remaridaglia. Las rentas pli autas
+
+69
+
+831.10
+
+Assicuranza per vegls e survivents ed assicuranza d’invaliditad
+
 vegnan dentant pajadas mo sin dumonda ed a partir da l’entrada en vigur da questa
 midada da lescha.
 9 Las persunas divorziadas, da las qualas la renta da vegliadetgna simpla vertenta è
+
 vegnida determinada exclusivamain sin basa da lur atgnas entradas e senza resguardar las bunificaziuns d’educaziun, survegnan ina bunificaziun transitorica tenor
 l’alinea 3 4 onns suenter l’entrada en vigur da questa midada da lescha.
 10 Las novas entradas decisivas na dastgan betg chaschunar prestaziuns pli bassas. Il
-
 Cussegl federal decretescha prescripziuns da calculaziun en chaussa.
 
 d. Auzament da la vegliadetgna da renta da las dunnas ed introducziun
@@ -4826,14 +4772,7 @@ da la retratga anticipada da la renta
 
 l’entrada en vigur da la dieschavla revisiun da la AVS e sin 64 onns 8 onns suenter
 l’entrada en vigur.
-
 2 La retratga anticipada da la renta vegn introducida:
-
-70
-
-Assicuranza per vegls e survivents. LF
-
-831.10
 
 a.
 
@@ -4873,8 +4812,16 @@ artitgels 23–24a sco er 33 er per cas assicurads ch’èn capitads avant il 1.
 1997. Ma las prestaziuns vegnan pajadas mo sin dumonda ed il pli baud a partir dal
 mument da l’entrada en vigur.
 
+70
+
+Assicuranza per vegls e survivents. LF
+
+831.10
+
 g. Ulteriura valaivladad dal dretg vertent
-1 L’artitgel 2 dal Conclus federal dals 19 da zercladur 1992433 concernent la meglieraziun da las prestaziuns da la AVS e da la AI sco er lur finanziaziun vala er suenter
+1 L’artitgel 2 dal Conclus federal dals 19 da zercladur 1992434 concernent la meglie-
+
+raziun da las prestaziuns da la AVS e da la AI sco er lur finanziaziun vala er suenter
 ils 31 da december 1995 per rentas, da las qualas il dretg è resultà avant il 1. da
 schaner 1997. L’artitgel 2 vala tenor il senn er per persunas assicuradas nubilas.
 2 L’artitgel 29bis alinea 2 da fin ussa vala per ils onns da contribuziun avant il 1. da
@@ -4889,9 +4836,37 @@ h. Prestaziuns a burgais da stadis senza cunvegnas davart las
 assicuranzas socialas cun la Svizra
 L’artitgel 18 alinea 2 vala er per cas assicurads ch’èn capitads avant il 1. da schaner
 1997, sche las contribuziuns da la AVS n’èn betg vegnidas restituidas. Ma in dretg
-433
+da rentas ordinarias resulta il pli baud il mument da l’entrada en vigur. L’artitgel 18
+alinea 3 po vegnir applitgà per persunas, a las qualas n’èn anc vegnidas restituidas
+naginas contribuziuns da la AVS e da las qualas il dretg da restituziun n’è anc betg
+surannà.
+
+Disposiziuns finalas da la midada dals 19 da mars 1999435
+1 Il conclus federal dals 4 d’october 1985436 davart la contribuziun da la Confedera-
+
+ziun e dals chantuns a la finanziaziun da l’assicuranza per vegls e survivents vegn
+abolì.
+2 …437
+
+Disposiziuns finalas da la midada dals 23 da zercladur 2000438
+1 Ils burgais svizzers che vivan en in pajais da la Communitad europeica e che appar-
+
+tegnan – il mument da l’entrada en vigur da questa lescha439 – a l’assicuranza facultativa, pon restar assicurads vinavant durant maximalmain 6 onns consecutivs a
+partir dal mument da l’entrada en vigur da questa lescha. Quellas persunas che han
+gia cumplenì 50 onns il mument che questa lescha entra en vigur, pon restar assicuradas vinavant, fin ch’ellas cuntanschan la vegliadetgna ordinaria da renta.
+
+434
+435
+436
+437
 
 [AS 1992 1982, 1995 510 872 3517 cifra I 5]
+AS 1999 2374 cifra I 9 2385 al. 2 cifra 2 lit. d; BBl 1999 4
+[AS 1985 2006, 1996 3441]
+Abolì tras la cifra I 12 da la LF dals 19 da dec. 2003 davart il program da distgargia 2003,
+cun effect dapi il 1. da schan. 2005 (AS 2004 1633; BBl 2003 5615).
+438 AS 2000 2677; BBl 1999 4983
+439 En vigur dapi il 1. d’avr. 2001.
 
 71
 
@@ -4899,28 +4874,8 @@ L’artitgel 18 alinea 2 vala er per cas assicurads ch’èn capitads avant il 1
 
 Assicuranza per vegls e survivents ed assicuranza d’invaliditad
 
-da rentas ordinarias resulta il pli baud il mument da l’entrada en vigur. L’artitgel 18
-alinea 3 po vegnir applitgà per persunas, a las qualas n’èn anc vegnidas restituidas
-naginas contribuziuns da la AVS e da las qualas il dretg da restituziun n’è anc betg
-surannà.
-
-Disposiziuns finalas da la midada dals 19 da mars 1999434
-1 Il conclus federal dals 4 d’october 1985435 davart la contribuziun da la Confedera-
-
-ziun e dals chantuns a la finanziaziun da l’assicuranza per vegls e survivents vegn
-abolì.
-2 …436
-
-Disposiziuns finalas da la midada dals 23 da zercladur 2000437
-1 Ils burgais svizzers che vivan en in pajais da la Communitad europeica e che appar-
-
-tegnan – il mument da l’entrada en vigur da questa lescha438 – a l’assicuranza facultativa, pon restar assicurads vinavant durant maximalmain 6 onns consecutivs a
-partir dal mument da l’entrada en vigur da questa lescha. Quellas persunas che han
-gia cumplenì 50 onns il mument che questa lescha entra en vigur, pon restar assicuradas vinavant, fin ch’ellas cuntanschan la vegliadetgna ordinaria da renta.
-
 2 Ils burgais svizzers che vivan en in pajais ordaifer la Communitad europeica e che
-
-appartegnan – il mument da l’entrada en vigur da questa lescha439 – a l’assicuranza
+appartegnan – il mument da l’entrada en vigur da questa lescha440 – a l’assicuranza
 facultativa, pon restar assicurads uschè ditg ch’els adempleschan las cundiziuns
 d’assicuranza.
 3 Prestaziuns d’assistenza currentas per burgais svizzers a l’exteriur vegnan pajadas
@@ -4928,39 +4883,14 @@ d’assicuranza.
 en la medema dimensiun er suenter l’entrada en vigur da questa lescha, e quai uschè
 ditg ch’els adempleschan en quest reguard las premissas concernent las entradas.
 
-Disposiziuns finalas da la midada dals 14 da december 2001440
+Disposiziuns finalas da la midada dals 14 da december 2001441
 1 Las persunas che vivan en Islanda, en il Liechtenstein u en Norvegia e che apparte-
 
 gnan – il mument da l’entrada en vigur da la Lescha federala concernent las disposiziuns davart la libra circulaziun da persunas en la Cunvegna dals 21 da zercladur
-2001441 per midar la Convenziun per la fundaziun da l’Associaziun europeica da
+2001442 per midar la Convenziun per la fundaziun da l’Associaziun europeica da
 commerzi liber – a l’assicuranza facultativa, pon restar assicuradas vinavant durant
 maximalmain 6 onns consecutivs a partir dal mument da l’entrada en vigur da la
-434
-435
-436
-437
-438
-439
-440
-441
-
-72
-
-AS 1999 2374 cifra I 9 2385 al. 2 cifra 2 lit. d; BBl 1999 4
-[AS 1985 2006, 1996 3441]
-Abolì tras la cifra I 12 da la LF dals 19 da dec. 2003 davart il program da distgargia 2003,
-cun effect dapi il 1. da schan. 2005 (AS 2004 1633; BBl 2003 5615).
-AS 2000 2677; BBl 1999 4983
-En vigur dapi il 1. d’avr. 2001.
-En vigur dapi il 1. d’avr. 2001.
-AS 2002 685; BBl 2001 4963
-SR 0.632.31
-
-Assicuranza per vegls e survivents. LF
-
-831.10
-
-midada dals 14 da december 2001442. Persunas che han gia cumplenì 50 onns il
+midada dals 14 da december 2001443. Persunas che han gia cumplenì 50 onns il
 mument che questa midada entra en vigur, pon restar assicuradas vinavant, fin
 ch’ellas cuntanschan la vegliadetgna ordinaria da renta.
 2 Prestaziuns d’assistenza currentas per burgais svizzers en Islanda, en il Liechten-
@@ -4969,17 +4899,38 @@ stein u en Norvegia vegnan pajadas en la medema dimensiun er suenter l’entrada
 vigur da la midada dals 14 da december 2001, e quai uschè ditg ch’els adempleschan
 en quest reguard las premissas concernent las entradas.
 
-Disposiziun finala da la midada dals 19 da december 2003443
-Disposiziuns finalas da la midada dals 17 da december 2004444
+Disposiziun finala da la midada dals 19 da december 2003444
+Disposiziuns finalas da la midada dals 17 da december 2004445
 1 Persunas che vivan en la Republica Tscheca, en Estonia, en Cipra, en Lettonia, en
 
 Lituania, en Ungaria, a Malta, en Pologna, en Slovenia u en la Republica Slovaca e
 che appartegnan – il mument da l’entrada en vigur dal protocol dals 26 d’october
-2004445 concernent l’extensiun da la Cunvegna davart la libra circulaziun da persunas sin ils novs stadis commembers da la CE – a l’assicuranza facultativa, pon
-restar assicuradas vinavant durant maximalmain 6 onns consecutivs a partir da
-l’entrada en vigur da quest protocol. Persunas che han gia cumplenì 50 onns il
-mument che questa midada entra en vigur, pon restar assicuradas vinavant, fin
-ch’ellas cuntanschan la vegliadetgna ordinaria da renta.
+2004446 concernent l’extensiun da la Cunvegna davart la libra circulaziun da persunas sin ils novs stadis commembers da la CE – a l’assicuranza facultativa, pon restar
+assicuradas vinavant durant maximalmain 6 onns consecutivs a partir da l’entrada en
+vigur da quest protocol. Persunas che han gia cumplenì 50 onns il mument che
+
+440
+441
+442
+443
+444
+
+En vigur dapi il 1. d’avr. 2001.
+AS 2002 685; BBl 2001 4963
+SR 0.632.31
+En vigur dapi il 1. da zer. 2002.
+AS 2004 1633. Abolì tras la cifra II 39 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437;
+BBl 2007 6121).
+445 AS 2006 979; BBl 2004 5891 6565
+446 AS 2006 995
+
+72
+
+Assicuranza per vegls e survivents. LF
+
+831.10
+
+questa midada entra en vigur, pon restar assicuradas vinavant, fin ch’ellas cuntanschan la vegliadetgna ordinaria da renta.
 2 Prestaziuns d’assistenza currentas per burgais svizzers en la Republica Tscheca, en
 
 Estonia, en Cipra, en Lettonia, en Lituania, en Ungaria, a Malta, en Pologna, en Slovenia ed en la Republica Slovaca vegnan pajadas en la medema dimensiun er suenter
@@ -4988,7 +4939,7 @@ Cunvegna davart la libra circulaziun da persunas sin ils novs stadis commembers 
 la CE, e quai uschè ditg ch’ils retschaviders adempleschan en quest reguard las
 premissas concernent las entradas.
 
-Disposiziuns finalas da la midada dals 23 da zercladur 2006446
+Disposiziuns finalas da la midada dals 23 da zercladur 2006447
 1 A tut las persunas, a las qualas èn attribuids numers d’assicuranza tenor il dretg
 
 vegl il mument da l’entrada en vigur da questa midada, vegn attribuì in nov numer
@@ -4998,15 +4949,36 @@ d’assicuranza.
 Cussegl federal regla ils cas, en ils quals po vegnir attribuì in numer
 d’assicuranza tenor il dretg vegl suenter l’entrada en vigur da questa midada.
 
-442
-443
+3 Ils servetschs e las instituziuns che n’adempleschan betg las premissas per duvrar
 
-En vigur dapi il 1. da zer. 2002.
-AS 2004 1633. Abolì tras la cifra II 39 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437;
-BBl 2007 6121).
-444 AS 2006 979; BBl 2004 5891 6565
-445 AS 2006 995
-446 AS 2007 5259; BBl 2006 501
+sistematicamain il numer d’assicuranza tenor il dretg nov, dastgan duvrar anc durant
+5 onns il numer d’assicuranza tenor il dretg vegl.
+
+Disposiziun transitorica da la midada dals 6 d’october 2006448
+1 Fin a l’entrada en vigur d’ina regulaziun chantunala per finanziar la tgira ed assi-
+
+stenza a chasa determineschan ils chantuns – sin basa dals salaris da l’onn precedent
+e sin basa da la procentuala ch’è decisiva per l’autezza da las contribuziuns da l’onn
+chalendar – la summa da las subvenziuns che vegnan pajadas ad instituziuns privatas
+d’utilitad publica (instituziuns responsablas per la spitex) che han survegnì subvenziuns da la AVS tenor l’artitgel 101bis dal dretg vegl. Els ston far quai avant l’entrada
+en vigur da la Lescha federala dals 6 d’october 2006449 davart il relasch e la midada
+da decrets tar la nova concepziun da la gulivaziun da finanzas e da la repartiziun da
+las incumbensas tranter la Confederaziun ed ils chantuns (NGF). Ultra da quai ston
+els pajar 30 francs per mintga di da dimora en in center da di ed 1 franc per mintga
+past che vegn repartì.
+2 …450
+
+447
+448
+449
+450
+
+AS 2007 5259; BBl 2006 501
+AS 2007 5779; BBl 2005 6029
+AS 2007 5779
+Abolì tras la cifra I 4 da la LF dals 22 da zer. 2007 davart la midada a la nova concepziun
+da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), cun effect dapi il 1. da schan. 2008 (AS 2007 5953;
+BBl 2007 645).
 
 73
 
@@ -5014,28 +4986,10 @@ BBl 2007 6121).
 
 Assicuranza per vegls e survivents ed assicuranza d’invaliditad
 
-3 Ils servetschs e las instituziuns che n’adempleschan betg las premissas per duvrar
-sistematicamain il numer d’assicuranza tenor il dretg nov, dastgan duvrar anc durant
-5 onns il numer d’assicuranza tenor il dretg vegl.
-
-Disposiziun transitorica da la midada dals 6 d’october 2006447
-1 Fin a l’entrada en vigur d’ina regulaziun chantunala per finanziar la tgira ed assi-
-
-stenza a chasa determineschan ils chantuns – sin basa dals salaris da l’onn precedent
-e sin basa da la procentuala ch’è decisiva per l’autezza da las contribuziuns da l’onn
-chalendar – la summa da las subvenziuns che vegnan pajadas ad instituziuns privatas
-d’utilitad publica (instituziuns responsablas per la spitex) che han survegnì subvenziuns da la AVS tenor l’artitgel 101bis dal dretg vegl. Els ston far quai avant l’entrada
-en vigur da la Lescha federala dals 6 d’october 2006448 davart il relasch e la midada
-da decrets tar la nova concepziun da la gulivaziun da finanzas e da la repartiziun da
-las incumbensas tranter la Confederaziun ed ils chantuns (NGF). Ultra da quai ston
-els pajar 30 francs per mintga di da dimora en in center da di ed 1 franc per mintga
-past che vegn repartì.
-2 …449
-
-Disposiziuns transitoricas da la midada dals 13 da zercladur 2008450
+Disposiziuns transitoricas da la midada dals 13 da zercladur 2008451
 1 Persunas che vivan en Bulgaria u en Rumenia e che appartegnan – il mument da
 
-l’entrada en vigur dal protocol dals 27 da matg 2008451 concernent l’extensiun da la
+l’entrada en vigur dal protocol dals 27 da matg 2008452 concernent l’extensiun da la
 cunvegna dals 21 da zercladur 1999 davart la libra circulaziun da persunas sin ils
 novs stadis commembers da la CE Bulgaria e Rumenia – a l’assicuranza facultativa,
 pon restar assicuradas vinavant durant maximalmain 6 onns consecutivs a partir da
@@ -5048,34 +5002,16 @@ dals 27 da matg 2008 concernent l’extensiun da la cunvegna davart la libra cir
 quai uschè ditg ch’ils retschaviders adempleschan en quest reguard las premissas
 concernent las entradas.
 
-447
-448
-449
-
-AS 2007 5779; BBl 2005 6029
-AS 2007 5779
-Abolì tras la cifra I 4 da la LF dals 22 da zer. 2007 davart la midada a la nova concepziun
-da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), cun effect dapi il 1. da schan. 2008 (AS 2007 5953;
-BBl 2007 645).
-450 AS 2009 2411; BBl 2008 2135
-451 SR 0.142.112.681.1
-
-74
-
-Assicuranza per vegls e survivents. LF
-
-831.10
-
-Disposiziun transitorica da la midada dals 17 da zercladur 2011452
+Disposiziun transitorica da la midada dals 17 da zercladur 2011453
 Scuntrada da deducziuns admessas tenor il dretg fiscal
 L’artitgel 9 alinea 4 vala per tut las entradas or d’activitad da gudogn independenta,
 ch’èn vegnidas annunziadas da las autoritads fiscalas suenter l’entrada en vigur da
 questa midada.
 
-Disposiziuns transitoricas tar la midada dals 17 da zercladur 2016453
+Disposiziuns transitoricas tar la midada dals 17 da zercladur 2016454
 1 Persunas che vivan en Croazia e che appartegnan – il mument da l’entrada en vigur
 
-dal protocol dals 4 da mars 2016454 tar la Cunvegna dals 21 da zercladur 1999455
+dal protocol dals 4 da mars 2016455 tar la Cunvegna dals 21 da zercladur 1999456
 tranter la Confederaziun svizra d’ina vart e la Communitad europeica e ses stadis
 commembers da l’autra vart davart la libra circulaziun da persunas – a l’assicuranza
 facultativa, pon restar assicuradas vinavant durant maximalmain 6 onns consecutivs
@@ -5087,18 +5023,29 @@ renta.
 2 Prestaziuns d’assistenza currentas per burgais svizzers en Croazia vegnan pajadas
 
 en la medema dimensiun er suenter l’entrada en vigur da quest protocol, e quai uschè
-ditg ch’ils retschaviders adempleschan en quest reguard las premissas concernent las
-entradas.
 
+451
 452
 453
 454
 455
+456
 
+74
+
+AS 2009 2411; BBl 2008 2135
+SR 0.142.112.681.1
 AS 2011 4745; BBl 2011 543
 AS 2016 5233; BBl 2016 2223
 AS 2016 5251
 SR 0.142.112.681
+
+Assicuranza per vegls e survivents. LF
+
+831.10
+
+ditg ch’ils retschaviders adempleschan en quest reguard las premissas concernent las
+entradas.
 
 75
 
@@ -5106,11 +5053,11 @@ SR 0.142.112.681
 
 Assicuranza per vegls e survivents ed assicuranza d’invaliditad
 
-Agiunta456
+Agiunta
 
-Tariffa dals dazis sin il tubac
+Tariffa dals dazis sin il tubac457
 
-456
+457
 
 76
 
