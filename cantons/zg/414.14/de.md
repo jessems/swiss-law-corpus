@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.14"
 title: "Reglement über die Maturitätsprüfungen an den kantonalen und an den anerkannten privaten Gymnasien"
 lang: "de"
-version: "2018-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.14/versions/1832/show_as_json"
+version: "2019-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.14/versions/1934/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20083"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Maturitätsprüfungen an den kantonalen und an den anerkannten privaten Gymnasien
 
-Vom 2. Mai 2008 (Stand 1. August 2018)
+Vom 2. Mai 2008 (Stand 1. Januar 2019)
 
 Die Direktion für Bildung und Kultur des Kantons Zug,
 
@@ -39,7 +39,7 @@ verfügt:
 
 ###### § 3 Maturitätskommission
 
-<sup>1</sup> Die Direktion für Bildung und Kultur wählt die Maturitätskommission. Sie setzt sich zusammen aus der Leiterin oder dem Leiter des Amtes für Mittelschulen und Pädagogische Hochschule (Präsidentin oder Präsident) und jeweils zwei Vertreterinnen und Vertretern der Schulkommission der kantonalen Mittelschulen, der Schulleitungen sowie der Hochschulen. \*
+<sup>1</sup> Die Direktion für Bildung und Kultur wählt die Maturitätskommission. Sie setzt sich zusammen aus der Leiterin oder dem Leiter des Amtes für Mittelschulen und Pädagogische Hochschule (Präsidentin oder Präsident) und jeweils ein bis zwei Vertreterinnen und Vertretern der Schulkommission der kantonalen Mittelschulen, der Schulleitungen sowie der Hochschulen. \*
 
 <sup>2</sup> Die Maturitätskommission hat insbesondere folgende Aufgaben:
 
@@ -366,6 +366,7 @@ GS 29, 737
 | 11.07.2018 | 01.08.2018 | § 8 Abs. 2b | eingefügt | GS 2018/026 |
 | 11.07.2018 | 01.08.2018 | § 8 Abs. 4 | geändert | GS 2018/026 |
 | 11.07.2018 | 01.08.2018 | § 8 Abs. 5 | eingefügt | GS 2018/026 |
+| 15.01.2019 | 01.01.2019 | § 3 Abs. 1 | geändert | GS 2019/010 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -376,6 +377,7 @@ GS 29, 737
 | § 2 Abs. 1 | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
 | § 3 Abs. 1 | 26.02.2013 | 01.01.2013 | geändert | GS 2013/008 |
 | § 3 Abs. 1 | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
+| § 3 Abs. 1 | 15.01.2019 | 01.01.2019 | geändert | GS 2019/010 |
 | § 3 Abs. 2, a) | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
 | § 3 Abs. 2, a1) | 11.07.2018 | 01.08.2018 | eingefügt | GS 2018/026 |
 | § 3 Abs. 2, b) | 01.08.2015 | 01.08.2015 | geändert | GS 2015/037 |
