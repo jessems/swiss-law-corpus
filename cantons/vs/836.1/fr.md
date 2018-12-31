@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "836.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "fr"
-version: "2013-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/836.1/versions/2452/show_as_json"
+version: "2019-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/836.1/versions/2470/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18906"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>d'application de la loi fédérale sur les allocations familiales
 
 (LALAFam)
 
-du 11.09.2008 (état 01.01.2013)
+du 11.09.2008 (état 01.01.2019)
 
 Le Grand Conseil du canton du Valais
 
@@ -63,14 +63,20 @@ ordonne:[^1]
 
 <sup>1</sup> Les allocations familiales sont des prestations en espèces, uniques ou périodiques, destinées à compenser partiellement la charge financière représentée par un ou plusieurs enfants.
 
-<sup>2</sup> Les allocations familiales prévues dans la présente loi comprennent:
+<sup>2</sup> Les allocations familiales prévues dans la présente loi comprennent: \*
 
 - a) l'allocation de naissance;
 - b) l'allocation d'adoption;
 - c) l'allocation pour enfant;
 - d) l'allocation de formation professionnelle;
-- e) le supplément d'allocations à partir du troisième enfant;
-- f) l'allocation de ménage du Fonds cantonal pour la famille.
+- e) \* le supplément d'allocations à partir du troisième enfant.
+- f) \* …
+
+<sup>3</sup> Les prestations du Fonds cantonal pour la famille prévues dans la présente loi comprennent: \*
+
+- a) l'allocation de ménage;
+- b) l’aide unique pour enfant malade ou accidenté;
+- c) l’allocation de naissance ou d’adoption pour personnes au chômage.
 
 ###### Art. 5 Allocation de naissance
 
@@ -106,11 +112,19 @@ ordonne:[^1]
 
 <sup>2</sup> Le supplément à l'allocation versé à partir du troisième enfant ayant droit s'élève à 100 francs par mois.
 
-###### Art. 10 Allocation de ménage du Fonds cantonal pour la famille
+###### Art. 10 Prestations du Fonds cantonal pour la famille \*
 
 <sup>1</sup> L'allocation de ménage du Fonds cantonal pour la famille est une prestation versée une fois par année en décembre aux familles avec des revenus modestes domiciliées dans le canton, avec charge d'enfant.
 
 <sup>2</sup> L'allocation de ménage s'élève à 1'350 francs.
+
+<sup>3</sup> L'aide unique pour enfant malade ou accidenté est une prestation unique destinée à soutenir les familles confrontées à des soins ou à un traitement hospitalier de longue durée d'un enfant. \*
+
+<sup>4</sup> L'aide unique pour enfant malade ou accidenté est allouée sous la forme d'un montant variable couvrant les frais supplémentaires et la perte de revenu. Elle est fixée en fonction de la situation financière de la famille requérante. \*
+
+<sup>5</sup> L'allocation de naissance ou d'adoption pour personnes au chômage est une prestation unique pour un enfant dont aucun parent ne peut faire valoir de droit à une allocation selon les articles 5 alinéa 1 et 6 alinéa 1. \*
+
+<sup>6</sup> L'allocation de naissance ou d'adoption pour personnes au chômage correspond aux montants définis aux articles 5 alinéa 2 et 6 alinéa 2. \*
 
 ###### Art. 11 Allocation complémentaire communale
 
@@ -407,15 +421,28 @@ ordonne:[^1]
 
 <sup>1</sup> Sous le nom de "Fonds cantonal pour la famille", il existe un fonds spécial placé sous la surveillance du canton dont le fonctionnement fait l'objet de l'ordonnance.
 
-<sup>2</sup> Le fonds a pour but d'octroyer une aide sociale sous la forme d'une allocation de ménage aux personnes seules ou couples de revenu modeste avec charge d'enfants, domiciliés dans le canton.
+<sup>2</sup> Le fonds a pour but d'octroyer des prestations sociales sous la forme d'allocations et d'aides uniques aux personnes seules ou couples avec charge d'enfant, domiciliés dans le canton. \*
 
-###### Art. 45 Bénéficiaires
+###### Art. 45 Allocation de ménage \*
 
-<sup>1</sup> Peuvent bénéficier de l'allocation du fonds les personnes seules ou les couples avec charge d'enfant, domiciliés dans le canton, dont le revenu ne dépasse pas les limites fixées par le Conseil d'Etat.
+<sup>1</sup> Peuvent bénéficier de l'allocation de ménage les personnes seules ou les couples avec charge d'enfant, domiciliés dans le canton, dont le revenu ne dépasse pas les limites fixées par le Conseil d'Etat. \*
 
 <sup>2</sup> Le calcul du revenu déterminant correspond à celui utilisé dans le cadre de la réduction individuelle des primes de l'assurance-maladie de base.
 
 <sup>3</sup> Les limites fixées par le Conseil d'Etat correspondent à un pourcentage de celles utilisées dans la réduction individuelle des primes de l'assurance-maladie de base.
+
+###### Art. 45a \* Aide unique pour enfant malade ou accidenté
+
+<sup>1</sup> Une aide unique est accordée aux familles domiciliées dans le canton, aux conditions suivantes: la présence d'un parent est requise auprès d'un enfant malade ou accidenté et s'il en résulte une diminution de revenu ou des frais supplémentaires.
+
+<sup>2</sup> Le Conseil d'Etat fixe les modalités dans l'ordonnance, notamment la limite d'âge de l'enfant, la durée des soins, la diminution de revenu ou les frais supplémentaires pris en considération, les conditions de renouvellement de l'aide ainsi que la limite de revenu de la famille.
+
+###### Art. 45b \* Allocation de naissance ou d'adoption pour personnes au chômage
+
+<sup>1</sup> Une allocation est accordée aux conditions suivantes:
+
+- a) l'enfant donne droit au supplément pour enfant selon la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (LACI);
+- b) pour ce même enfant, aucune autre personne ne peut faire valoir de droit à une allocation de naissance ou d'adoption.
 
 ###### Art. 46 Financement
 
@@ -435,6 +462,10 @@ ordonne:[^1]
 ###### Art. 48 Gestion
 
 <sup>1</sup> La gestion du fonds est confiée à la Caisse de compensation du canton du Valais qui est indemnisée pour cette tâche déléguée.
+
+###### Art. 48a \* Indemnisation des caisses d'allocations familiales
+
+<sup>1</sup> Les caisses d'allocations familiales actives dans le canton percevant les contributions du Fonds pour la famille auprès des employeurs et des indépendants sont indemnisées pour cette tâche.
 
 # 4 Fonds de surcompensation
 
@@ -495,6 +526,8 @@ ordonne:[^1]
 <sup>1</sup> Les décisions sur opposition prises par les caisses d'allocations vis-à-vis de leurs assurés peuvent faire l'objet d'un recours auprès du Tribunal cantonal.
 
 <sup>2</sup> Les décisions sur opposition prises par le Service cantonal des allocations familiales concernant un litige sur l'affiliation ou sur un conflit entre caisses peuvent faire l'objet d'un recours auprès du Tribunal cantonal.
+
+<sup>3</sup> Les décisions du Fonds pour la famille pour les aides uniques pour enfants malade ou accidenté peuvent faire l'objet d'une opposition auprès du Conseil de surveillance selon l'article 53. Les décisions du Conseil de surveillance selon l'article 53 peuvent faire l'objet d'un recours auprès du Tribunal cantonal. \*
 
 ###### Art. 56 Réparation de dommage
 
@@ -564,6 +597,22 @@ RCV RO/AGS 2009 f 34, 308 | d 36, 324
 | 13.09.2012 | 01.01.2013 | Art. 46 al. 1, b) | modifié | BO/Abl. 39/2012, 3/2013 |
 | 13.09.2012 | 01.01.2013 | Art. 49 al. 2 | modifié | BO/Abl. 39/2012, 3/2013 |
 | 13.09.2012 | 01.01.2013 | Art. 9 al. 1<sup>bis</sup> | introduit | BO/Abl. 39/2012; 3/2013 |
+| 15.06.2018 | 01.01.2019 | Art. 4 al. 2 | modifié | RO/AGS 2018-062, 2018-063 |
+| 15.06.2018 | 01.01.2019 | Art. 4 al. 2, e) | modifié | RO/AGS 2018-062, 2018-063 |
+| 15.06.2018 | 01.01.2019 | Art. 4 al. 2, f) | abrogé | RO/AGS 2018-062, 2018-063 |
+| 15.06.2018 | 01.01.2019 | Art. 4 al. 3 | introduit | RO/AGS 2018-062, 2018-063 |
+| 15.06.2018 | 01.01.2019 | Art. 10 | titre modifié | RO/AGS 2018-062, 2018-063 |
+| 15.06.2018 | 01.01.2019 | Art. 10 al. 3 | introduit | RO/AGS 2018-062, 2018-063 |
+| 15.06.2018 | 01.01.2019 | Art. 10 al. 4 | introduit | RO/AGS 2018-062, 2018-063 |
+| 15.06.2018 | 01.01.2019 | Art. 10 al. 5 | introduit | RO/AGS 2018-062, 2018-063 |
+| 15.06.2018 | 01.01.2019 | Art. 10 al. 6 | introduit | RO/AGS 2018-062, 2018-063 |
+| 15.06.2018 | 01.01.2019 | Art. 44 al. 2 | modifié | RO/AGS 2018-062, 2018-063 |
+| 15.06.2018 | 01.01.2019 | Art. 45 | titre modifié | RO/AGS 2018-062, 2018-063 |
+| 15.06.2018 | 01.01.2019 | Art. 45 al. 1 | modifié | RO/AGS 2018-062, 2018-063 |
+| 15.06.2018 | 01.01.2019 | Art. 45a | introduit | RO/AGS 2018-062, 2018-063 |
+| 15.06.2018 | 01.01.2019 | Art. 45b | introduit | RO/AGS 2018-062, 2018-063 |
+| 15.06.2018 | 01.01.2019 | Art. 48a | introduit | RO/AGS 2018-062, 2018-063 |
+| 15.06.2018 | 01.01.2019 | Art. 55 al. 3 | introduit | RO/AGS 2018-062, 2018-063 |
 
 # Tableau des modifications par disposition
 
@@ -571,7 +620,16 @@ RCV RO/AGS 2009 f 34, 308 | d 36, 324
 |---|---|---|---|---|
 | Acte législatif | 11.09.2008 | 01.01.2009 | première version | RO/AGS 2009 f 34, 308 \| d 36, 324 |
 | Art. 2 al. 1, c) | 13.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 3/2013 |
+| Art. 4 al. 2 | 15.06.2018 | 01.01.2019 | modifié | RO/AGS 2018-062, 2018-063 |
+| Art. 4 al. 2, e) | 15.06.2018 | 01.01.2019 | modifié | RO/AGS 2018-062, 2018-063 |
+| Art. 4 al. 2, f) | 15.06.2018 | 01.01.2019 | abrogé | RO/AGS 2018-062, 2018-063 |
+| Art. 4 al. 3 | 15.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-062, 2018-063 |
 | Art. 9 al. 1<sup>bis</sup> | 13.09.2012 | 01.01.2013 | introduit | BO/Abl. 39/2012; 3/2013 |
+| Art. 10 | 15.06.2018 | 01.01.2019 | titre modifié | RO/AGS 2018-062, 2018-063 |
+| Art. 10 al. 3 | 15.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-062, 2018-063 |
+| Art. 10 al. 4 | 15.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-062, 2018-063 |
+| Art. 10 al. 5 | 15.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-062, 2018-063 |
+| Art. 10 al. 6 | 15.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-062, 2018-063 |
 | Art. 21 al. 1 | 06.05.2010 | 01.01.2011 | modifié | BO/Abl. 27/2010 |
 | Art. 21 al. 2 | 06.05.2010 | 01.01.2011 | modifié | BO/Abl. 27/2010 |
 | Art. 21 al. 3 | 06.05.2010 | 01.01.2011 | modifié | BO/Abl. 27/2010 |
@@ -584,8 +642,15 @@ RCV RO/AGS 2009 f 34, 308 | d 36, 324
 | Art. 31 | 13.09.2012 | 01.01.2013 | révisé totalement | BO/Abl. 39/2012, 3/2013 |
 | Art. 31a | 13.09.2012 | 01.01.2013 | introduit | BO/Abl. 39/2012, 3/2013 |
 | Art. 41 al. 4 | 13.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 3/2013 |
+| Art. 44 al. 2 | 15.06.2018 | 01.01.2019 | modifié | RO/AGS 2018-062, 2018-063 |
+| Art. 45 | 15.06.2018 | 01.01.2019 | titre modifié | RO/AGS 2018-062, 2018-063 |
+| Art. 45 al. 1 | 15.06.2018 | 01.01.2019 | modifié | RO/AGS 2018-062, 2018-063 |
+| Art. 45a | 15.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-062, 2018-063 |
+| Art. 45b | 15.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-062, 2018-063 |
 | Art. 46 al. 1, a) | 13.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 3/2013 |
 | Art. 46 al. 1, b) | 13.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 3/2013 |
+| Art. 48a | 15.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-062, 2018-063 |
 | Art. 49 al. 2 | 13.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 3/2013 |
+| Art. 55 al. 3 | 15.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-062, 2018-063 |
 
 [^1]: Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
