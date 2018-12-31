@@ -3,24 +3,24 @@ jurisdiction: "VD"
 number: "172.215.1"
 title: "RÈGLEMENT sur les départements de l'administration"
 lang: "fr"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/104772/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/183216/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20068"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.07.2017 (Actuelle)
+Entrée en vigueur dès le 01.01.2019 (Actuelle)
+Document généré le : 22.02.2020
 
 RÈGLEMENT
 sur les départements de l'administration
 (RdéA)
-du 5 juillet 2017
 
 172.215.1
 
+du 5 juillet 2017
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu l'article 61, alinéas 1 et 2 de la loi du 11 février 1970 sur l'organisation du
-Conseil d'Etat
+vu l'article 61, alinéas 1 et 2 de la loi du 11 février 1970 sur l'organisation du Conseil d'Etat
 vu le préavis de la Chancellerie d'Etat
 
 arrête
@@ -56,45 +56,44 @@ Département des infrastructures et des ressources humaines
 Département des finances et des relations extérieures.
 
 Art. 2
-1 Les départements se subdivisent principalement en services ; les secrétariats
+1 Les départements se subdivisent principalement en services ; les secrétariats généraux assument les
 
-généraux assument les fonctions d'état-major départemental et le cas échéant de
-service d'affaires générales.
-2 Le Conseil d'Etat peut décider la division et la fusion des services ainsi que leur
+fonctions d'état-major départemental et le cas échéant de service d'affaires générales.
 
-regroupement en une direction ou une direction générale.
+2 Le Conseil d'Etat peut décider la division et la fusion des services ainsi que leur regroupement en une
 
-1
+direction ou une direction générale.
 
 Art. 3
-1 Sous réserve des prérogatives exercées directement par le Conseil d'Etat, sa
+1 Sous réserve des prérogatives exercées directement par le Conseil d'Etat, sa présidente ou son
 
-présidente ou son président ou ses délégations, la coordination des activités touchant
-plus d'un département est assurée en particulier par :
+président ou ses délégations, la coordination des activités touchant plus d'un département est assurée
+en particulier par :
  la Chancellerie d'Etat
+1
+
  le Collège des secrétaires généraux
  les services à caractère général ou en charge de missions transversales
- les services désignés et les organes institués par le Conseil d'Etat pour des
-objets, affaires, démarches et projets spécifiques
- les services désignés et les organes institués par deux ou plusieurs
-départements dans le cadre d'un domaine de collaboration commun.
-2 Lorsqu'il entreprend une démarche ou un projet de portée interdépartementale en y
+ les services désignés et les organes institués par le Conseil d'Etat pour des objets, affaires,
+démarches et projets spécifiques
+ les services désignés et les organes institués par deux ou plusieurs départements dans le cadre
+d'un domaine de collaboration commun.
+2 Lorsqu'il entreprend une démarche ou un projet de portée interdépartementale en y attachant une
 
-attachant une structure propre, le Conseil d'Etat veille à la cohérence entre l'action de
-cette dernière et le fonctionnement de l'administration, ainsi qu'à la qualité et à
-l'efficacité des liaisons avec les services.
+structure propre, le Conseil d'Etat veille à la cohérence entre l'action de cette dernière et le
+fonctionnement de l'administration, ainsi qu'à la qualité et à l'efficacité des liaisons avec les services.
 
 Art. 4
-1 Lorsqu'il modifie les attributions et les domaines de compétence des départements, le
+1 Lorsqu'il modifie les attributions et les domaines de compétence des départements, le Conseil d'Etat
 
-Conseil d'Etat veille à ce que la collaboration que fait naître la nouvelle organisation soit
-assurée entre les départements et entre les services concernés.
+veille à ce que la collaboration que fait naître la nouvelle organisation soit assurée entre les
+départements et entre les services concernés.
 2 Au besoin, il en fixe les modalités par voie d'arrêté.
 
 Art. 5
-1 Les attributions et les domaines relevant de la compétence du Département du
+1 Les attributions et les domaines relevant de la compétence du Département du territoire et de
 
-territoire et de l'environnement sont notamment les suivants :
+l'environnement sont notamment les suivants :
 -
 
 Développement et aménagement du territoire, améliorations foncières
@@ -127,12 +126,10 @@ Développement durable, Agendas 21 et 2030
 
 Egalité entre femmes et hommes.
 
-2
-
 Art. 6
-1 Les attributions et les domaines relevant de la compétence du Département de la
+1 Les attributions et les domaines relevant de la compétence du Département de la formation, de la
 
-formation, de la jeunesse et de la culture sont notamment les suivants :
+jeunesse et de la culture sont notamment les suivants :
 -
 
 Enseignement obligatoire
@@ -149,6 +146,8 @@ Formation professionnelle, Hautes écoles spécialisées santé - social
 
 Affaires universitaires, Haute école pédagogique
 
+2
+
 -
 
 Culture
@@ -159,21 +158,20 @@ Protection de la jeunesse
 
 -
 
-Appui à la formation, orientation scolaire et professionnelle, écoles en santé,
-psychologie scolaire
+Appui à la formation, orientation scolaire et professionnelle, écoles en santé, psychologie scolaire
 
 -
 
 Enseignement spécialisé.
 
 Art. 7
-1 Les attributions et les domaines relevant de la compétence du Département des
+1 Les attributions et les domaines relevant de la compétence du Département des institutions et de la
 
-institutions et de la sécurité sont notamment les suivants :
+sécurité sont notamment les suivants :
 -
 
-Affaires intérieures et régime juridique des institutions (organisation politique,
-affaires communales et préfectorales)
+Affaires intérieures et régime juridique des institutions (organisation politique, affaires communales
+et préfectorales)
 
 -
 
@@ -210,14 +208,12 @@ Droits politiques.
 2 Le Ministère public est rattaché administrativement à ce département.
 
 Art. 8
-1 Les attributions et les domaines relevant de la compétence du Département de la
+1 Les attributions et les domaines relevant de la compétence du Département de la santé et de l'action
 
-santé et de l'action sociale sont notamment les suivants :
+sociale sont notamment les suivants :
 -
 
 Assurances sociales et hébergement
-
-3
 
 -
 
@@ -232,16 +228,22 @@ Santé publique
 Hospices cantonaux.
 
 Art. 9
-1 Les attributions et les domaines relevant de la compétence du Département de
 
-l'économie, de l'innovation et du sport sont notamment les suivants :
--
+1
+
+1 Les attributions et les domaines relevant de la compétence du Département de l'économie, de
+
+l'innovation et du sport sont notamment les suivants :
+1
 
 Emploi et inspection du travail
+Modifié par le règlement du 19.12.2018 entré en vigueur le 01.01.2019
+
+3
 
 -
 
-Agriculture et viticulture
+Agriculture, viticulture et améliorations foncières.
 
 -
 
@@ -272,9 +274,9 @@ Promotion économique, relations avec l'économie, tourisme
 Police du commerce.
 
 Art. 10
-1 Les attributions et les domaines relevant de la compétence du Département des
+1 Les attributions et les domaines relevant de la compétence du Département des infrastructures et des
 
-infrastructures et des ressources humaines sont notamment les suivants :
+ressources humaines sont notamment les suivants :
 -
 
 Marchés publics, procédés de réclame
@@ -293,8 +295,8 @@ Mobilité, transports, routes et autoroutes
 
 -
 
-Direction, stratégie et planification informatiques - exploitation et sécurité
-informatiques des systèmes d'information et de télécommunication
+Direction, stratégie et planification informatiques - exploitation et sécurité informatiques des
+systèmes d'information et de télécommunication
 
 -
 
@@ -304,16 +306,14 @@ Personnel et ressources humaines
 
 Accueil de jour des enfants.
 
-2 La Chancellerie d'Etat (y compris la lutte contre le harcèlement) est rattachée
+2 La Chancellerie d'Etat (y compris la lutte contre le harcèlement) est rattachée administrativement à ce
 
-administrativement à ce département. Elle comprend les Archives cantonales.
-
-4
+département. Elle comprend les Archives cantonales.
 
 Art. 11
-1 Les attributions et les domaines relevant de la compétence du Département des
+1 Les attributions et les domaines relevant de la compétence du Département des finances et des
 
-finances et des relations extérieures sont notamment les suivants :
+relations extérieures sont notamment les suivants :
 -
 
 Affaires extérieures
@@ -332,43 +332,42 @@ Finances
 
 -
 
-Bâtiments, gérances, monuments et sites, archéologie et logistique, opérations
-foncières
+Bâtiments, gérances, monuments et sites, archéologie et logistique, opérations foncières
 
 -
 
 Statistiques.
 
+4
+
 Art. 12
-1 La Chancellerie d'Etat est chargée, sous l'autorité de la présidente ou du président du
+1 La Chancellerie d'Etat est chargée, sous l'autorité de la présidente ou du président du Conseil d'Etat,
 
-Conseil d'Etat, de la coordination, de l'organisation, de l'information et de la
-représentation du Collège gouvernemental.
+de la coordination, de l'organisation, de l'information et de la représentation du Collège
+gouvernemental.
 
-2 La Chancellerie d'Etat est également chargée de la transmission des décisions du
+2 La Chancellerie d'Etat est également chargée de la transmission des décisions du Conseil d'Etat aux
 
-Conseil d'Etat aux départements, services ou entités chargés de les exécuter et veille à
-en informer les secrétariats généraux. Pour les décisions dont l'enjeu ou tout motif
-particulier justifie que l'on s'assure de leur exécution dans un délai déterminé, elle
-assure directement le contrôle nécessaire.
+départements, services ou entités chargés de les exécuter et veille à en informer les secrétariats
+généraux. Pour les décisions dont l'enjeu ou tout motif particulier justifie que l'on s'assure de leur
+exécution dans un délai déterminé, elle assure directement le contrôle nécessaire.
 
 Art. 13
-1 Le département en charge de la présidence assure la liaison administrative avec le
+1 Le département en charge de la présidence assure la liaison administrative avec le Contrôle cantonal
 
-Contrôle cantonal des finances.
+des finances.
 
 Art. 14
-1 Le Conseil d'Etat fixe par voie d'arrêté le nom des services, des directions et directions
+1 Le Conseil d'Etat fixe par voie d'arrêté le nom des services, des directions et directions générales des
 
-générales des départements ainsi que des institutions et établissements qui en
-dépendent.
+départements ainsi que des institutions et établissements qui en dépendent.
 
 Art. 15
 1 Le règlement du 2 juillet 2012 sur les départements de l'administration est abrogé.
 
 Art. 16
-1 La Chancellerie d'Etat est chargée de l'exécution du présent règlement qui entre en
+1 La Chancellerie d'Etat est chargée de l'exécution du présent règlement qui entre en vigueur le 1er
 
-vigueur le 1er juillet 2017.
+juillet 2017.
 
 5
