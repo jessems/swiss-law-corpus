@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "681.11"
 title: "Verordnung für die Berufsbildung"
 lang: "de"
-version: "2018-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/681.11/versions/2191/show_as_json"
+version: "2019-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/681.11/versions/2367/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1885"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>für die Berufsbildung
 
-Vom 17.03.2009 (Stand 01.07.2018)
+Vom 17.03.2009 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -129,11 +129,11 @@ beschliesst:
 
 <sup>2</sup> Der Kanton kann zudem Beiträge leisten:
 
-- a. an die Kosten für die Erstellung und den baulichen Unterhalt von Kurszentren;
-- b. an die Kosten von Einrichtungen und ausserordentlichen Anschaffungen;
-- c. an die Kosten für Massnahmen, die der Qualitätssicherung und -entwicklung dienen.
+- a. \* an die Kosten für die Erstellung, den Erwerb und den Umbau von Kurszentren: maximal 20% der anrechenbaren Aufwendungen gemäss Verordnung des WBF vom 23. November 2016[^7] über die Bauinvestitions- und Baunutzungsbeiträge für Hochschulbauten in der jeweils geltenden Version;
+- b. \* an die Kosten von Einrichtungen und ausserordentlichen Anschaffungen für die Überbetrieblichen Kurse: maximal 40% der durch schriftliche Abrechnung und Rechnungsbelege nachgewiesenen Kosten;
+- c. \* an die Kosten für Massnahmen, die der Qualitätssicherung und -entwicklung dienen: maximal 40% der schriftlich belegten Kosten.
 
-<sup>3</sup> Anträge betreffend Kostenbeiträge nach Absatz 2 sind ans Amt für Berufsbildung und Berufsberatung zu richten.
+<sup>3</sup> Anträge betreffend Kostenbeiträge nach Abs. 2 sind vorgängig ans Amt für Berufsbildung und Berufsberatung zu richten. \*
 
 ## 2.4 Beurteilung und Qualifikationsverfahren
 
@@ -247,7 +247,7 @@ beschliesst:
 
 <sup>1</sup> Sofern in Reglementen und Lehrplänen nichts anderes vorgesehen ist, wird in Klassen unterrichtet.
 
-<sup>2</sup> Bei der Bildung der Klassen und Kurse sind folgende Klassen- und Kursgrössen massgebend[^7]:
+<sup>2</sup> Bei der Bildung der Klassen und Kurse sind folgende Klassen- und Kursgrössen massgebend[^8]:
 
 - a. Unterricht in den Pflicht- und Berufsmaturitätsschulfächern der 3- und 4-jährigen beruflichen Grundbildungen: 22;
 - b. 2-jährige berufliche Grundbildungen:
@@ -534,7 +534,7 @@ beschliesst:
 
 ###### § 51a \* Schulleitungskonferenz der berufsbildenden Schulen des Kantons Basel-Landschaft
 
-<sup>1</sup> Die Schulleitungen der dem Bundesgesetz vom 13. Dezember 2002[^8] über die Berufsbildung unterstellten Berufsfachschulen und der Schulen des Bildungszentrums kvBL Muttenz sowie die Dienststellenleitung bilden zusammen die Schulleitungskonferenz der berufsbildenden Schulen (Schulleitungskonferenz).
+<sup>1</sup> Die Schulleitungen der dem Bundesgesetz vom 13. Dezember 2002[^9] über die Berufsbildung unterstellten Berufsfachschulen und der Schulen des Bildungszentrums kvBL Muttenz sowie die Dienststellenleitung bilden zusammen die Schulleitungskonferenz der berufsbildenden Schulen (Schulleitungskonferenz).
 
 <sup>2</sup> Die Schulleitungskonferenz wird von der Hauptabteilungsleitung Berufsbildung der Dienststelle Berufsbildung, Mittelschulen und Hochschulen geleitet.
 
@@ -733,7 +733,7 @@ beschliesst:
 
 ###### § 74 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 13. Mai 2003[^9] für die Berufsbildung wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 13. Mai 2003[^10] für die Berufsbildung wird aufgehoben.
 
 ###### § 75 Inkrafttreten
 
@@ -768,6 +768,10 @@ GS 36.1022
 | 23.08.2016 | 01.08.2016 | § 49 Abs. 3 | aufgehoben | GS 2016.036 |
 | 10.04.2018 | 01.07.2018 | Titel 4.1a | eingefügt | GS 2018.026 |
 | 10.04.2018 | 01.07.2018 | § 51a | eingefügt | GS 2018.026 |
+| 23.10.2018 | 01.01.2019 | § 12 Abs. 2, Bst. a. | geändert | GS 2018.068 |
+| 23.10.2018 | 01.01.2019 | § 12 Abs. 2, Bst. b. | geändert | GS 2018.068 |
+| 23.10.2018 | 01.01.2019 | § 12 Abs. 2, Bst. c. | geändert | GS 2018.068 |
+| 23.10.2018 | 01.01.2019 | § 12 Abs. 3 | geändert | GS 2018.068 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -780,6 +784,10 @@ GS 36.1022
 | § 11 Abs. 2, Bst. d. | 10.11.2015 | 01.08.2015 | geändert | GS 2015.067 |
 | § 12 Abs. 1, Bst. a. | 10.11.2015 | 01.08.2015 | geändert | GS 2015.067 |
 | § 12 Abs. 1, Bst. b. | 10.11.2015 | 01.08.2015 | aufgehoben | GS 2015.067 |
+| § 12 Abs. 2, Bst. a. | 23.10.2018 | 01.01.2019 | geändert | GS 2018.068 |
+| § 12 Abs. 2, Bst. b. | 23.10.2018 | 01.01.2019 | geändert | GS 2018.068 |
+| § 12 Abs. 2, Bst. c. | 23.10.2018 | 01.01.2019 | geändert | GS 2018.068 |
+| § 12 Abs. 3 | 23.10.2018 | 01.01.2019 | geändert | GS 2018.068 |
 | § 16 | 30.06.2015 | 01.01.2016 | aufgehoben | GS 2015.041 |
 | § 18 Abs. 1 <sup>bis</sup> | 07.06.2011 | 01.08.2011 | eingefügt | GS 37.557 |
 | § 18 Abs. 2 | 07.06.2011 | 01.08.2011 | geändert | GS 37.557 |
@@ -803,6 +811,7 @@ GS 36.1022
 [^4]: SR 412.101
 [^5]: SR 412.103.1
 [^6]: GS 36.0854, SGS 681.22
-[^7]: Zahl = Richtzahl
-[^8]: SR 412.10
-[^9]: GS 34.999, SGS 681.11
+[^7]: SR 414.201.1
+[^8]: Zahl = Richtzahl
+[^9]: SR 412.10
+[^10]: GS 34.999, SGS 681.11
