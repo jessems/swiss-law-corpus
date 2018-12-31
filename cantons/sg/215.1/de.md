@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "215.1"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.1/versions/2410/show_as_json"
+version: "2019-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.1/versions/2468/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14310"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Mittelschulgesetz
 
 (MSG)
 
-vom 12.06.1980 (Stand 01.08.2018)
+vom 12.06.1980 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -252,7 +252,7 @@ als Gesetz:[^3]
 
 ###### Art. 31 b) Religionsunterricht
 
-<sup>1</sup> Lehrziele und Lehrinhalte des Religionsunterrichtes werden durch die kirchlichen Behörden bestimmt.
+<sup>1</sup> Lehrziele und Lehrinhalte des Religionsunterrichtes werden durch die Behörden der als öffentlich-rechtliche Körperschaft anerkannten Religionsgemeinschaften bestimmt.\*
 
 ###### Art. 32 Lehrmittel
 
@@ -668,6 +668,7 @@ nGS 16-17
 | Art. 28 | geändert | 47–86 | 07.08.2012 | *keine Angabe* |
 | Art. 29 | geändert | 47–86 | 07.08.2012 | *keine Angabe* |
 | Art. 30, Abs. 2 | geändert | 30–89 | 06.04.1995 | *keine Angabe* |
+| Art. 31, Abs. 1 | geändert | 2018-062 | 14.08.2018 | 01.01.2019 |
 | Art. 34 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
 | Art. 35 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
 | Art. 36 | geändert | 47–38 | 29.11.2011 | *keine Angabe* |
@@ -852,6 +853,7 @@ nGS 16-17
 | 09.08.2016 | 01.08.2016 | Art. 7, Abs. 1, b<sup>bis</sup>) | eingefügt | 2016-069 |
 | 09.08.2016 | 01.08.2016 | Art. 10<sup>bis</sup> | eingefügt | 2016-069 |
 | 15.08.2017 | 01.08.2018 | Art. 11<sup>bis</sup> | eingefügt | 2018-043 |
+| 14.08.2018 | 01.01.2019 | Art. 31, Abs. 1 | geändert | 2018-062 |
 
 [^1]: ABl 1979, 1537.
 [^2]: Aufgehoben; nGS 25–61 (sGS 111.1).
