@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "721.1"
 title: "Immobilienverordnung"
 lang: "de"
-version: "2007-02-01"
-source: "https://zh.odat.ch/cc/721.1-056.html"
+version: "2019-01-01"
+source: "https://zh.odat.ch/cc/721.1-104.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21878"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -12,500 +12,387 @@ license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 
 Immobilienverordnung (ImV)
 
-(vom 24. Januar 2007)[^1]
+(vom 20. Juni 2018)[^1][^2]
 
-Der Regierungsrat beschliesst:
+Der Regierungsrat,
+
+gestützt auf § 40 a Abs. 6 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 6. Juni 2005[^3],
+
+beschliesst:
 
 # 1. Abschnitt: Allgemeine Bestimmungen
 
-###### § 1 Gegenstand
+###### § 1 Geltungsbereich
 
-Diese Verordnung regelt:
+<sup>1</sup> Diese Verordnung gilt für die Immobilien im Verwaltungsvermögen des Kantons. Die Direktionen vertreten die ihnen zugeordneten selbstständigen öffentlich-rechtlichen Anstalten.
 
-- a. die Planung und Steuerung des Bestands und der Nutzung der Betriebsliegenschaften des Kantons,
-- b. die Abwicklung von Projekten, die solche Liegenschaften betreffen,
-- c. die Bewirtschaftung solcher Liegenschaften.
+<sup>2</sup> Vom Geltungsbereich dieser Verordnung ausgenommen sind öffentliche Sachen im Gemeingebrauch.
 
-###### § 2 Geltungsbereich
+<sup>3</sup> Für Immobilien in Fonds, im Finanzvermögen und von der Universität Zürich genutzte Immobilien gilt diese Verordnung nur bei ausdrücklicher Erwähnung.
 
-<sup>1</sup> Diese Verordnung gilt für
+###### § 2 Begriffe
 
-- a. die Direktionen,
-- b. das Universitätsspital Zürich und das Kantonsspital Winterthur,
-- c. die Universität Zürich und die Zürcher Fachhochschule.
+In dieser Verordnung bedeuten
 
-<sup>2</sup> Für die Anstalten nach Abs. 1 lit. b und c gelten die Bestimmungen dieser Verordnung über die Bewirtschaftung von Liegenschaften (4. Abschnitt) nicht.
+- a. Immobilien: mit dem Boden fest und dauernd verbundene Bauten und Anlagen gemäss Art. 667 Abs. 2 ZGB[^4], einzelne Gebäudebestandteile sowie Grundstücke im Sinne von Art. 655 ZGB,
+- b. Direktionen: Direktionen des Regierungsrates und die Staatskanzlei einschliesslich der unterstellten Verwaltungseinheiten und Bezirksbehörden,
+- c. räumliche Massnahme: raumrelevantes Vorhaben, insbesondere baulicher, vertraglicher, planungsrechtlicher oder flächenorganisatorischer Art, das ein Projekt gemäss lit. d zur Folge haben kann,
+- d. Projekt: Vorhaben zur Umsetzung einer räumlichen Massnahme gemäss den Bestimmungen des 3. Abschnitts; unterschieden wird zwischen baulichen und übrigen Projekten,
+- e. Instandhaltung: Massnahmen, die keine baulichen Fachkenntnisse erfordern, sowie Wartung und Pflege zur Bewahrung der Gebrauchstauglichkeit der Immobilie und der zugehörigen technischen Anlagen,
+- f. Instandsetzung: räumliche, insbesondere bauliche Massnahmen zur Wiederherstellung der Gebrauchstauglichkeit und Sicherheit der Immobilie und der zugehörigen technischen Anlagen,
+- g. werterhaltende Investition: Investition mit der die Gebrauchstauglichkeit von bestehenden Immobilien sichergestellt wird und die nicht zu einer Wertsteigerung durch Standarderhöhung oder Flächenvermehrung führt,
+- h. wertvermehrende Investition: Investition mit der insbesondere durch Standarderhöhung oder Flächenvermehrung bzw. Neubau zusätzlicher wirtschaftlicher Nutzen geschaffen oder die Nutzung gesteigert wird.
 
-<sup>3</sup> Die Gesundheitsdirektion nimmt für das Universitätsspital Zürich und das Kantonsspital Winterthur, die Bildungsdirektion für die Universität Zürich und die Zürcher Fachhochschule deren Rechte und Pflichten wahr, die sich aus dieser Verordnung ergeben. Die Gesundheitsdirektion und die Bildungsdirektion können die entsprechenden Aufgaben delegieren.
+###### § 3 Allgemeine Zuständigkeiten
 
-###### § 3 Begriffe
+<sup>1</sup> Das Immobilienamt vertritt innerhalb des Kantons und gegenüber Dritten die Interessen des Kantons als Eigentümer sowie als Mieter und Käufer von Immobilien im Verwaltungs- und Finanzvermögen. Es steuert insbesondere den Immobilienbestand, führt die Anlagenbuchhaltung sowie die Immobilienerfolgsrechnungen und plant die Investitionsmittel der Immobilien. Es vertritt den Kanton in enteignungsrechtlichen Verfahren sowie als Verkäufer und Vermieter von Immobilien.
 
-In dieser Verordnung bedeuten:
+<sup>2</sup> Das Hochbauamt vertritt innerhalb des Kantons und gegenüber Dritten die Interessen des Kantons als Bauherr in Projekten gemäss §§ 23–31.
 
-- a. Betriebsliegenschaften: Liegenschaften im Verwaltungsvermögen sowie Liegenschaften, die der Kanton mietet,
-- b. Direktionen: Direktionen des Regierungsrates und die Staatskanzlei mit den unterstellten Ämtern, Abteilungen und Betrieben einschliesslich der unselbstständigen öffentlichrechtlichen Anstalten und der Bezirksverwaltung,
-- c. Projekte: Vorhaben, die hinsichtlich Betriebsliegenschaften zu baulichen Massnahmen, einer Miete, einem Kauf oder einer Zusammenarbeit mit Privaten führen,
-- d. jährlicher Freibetrag: Betrag, der einer Direktion oder einer Anstalt nach § 2 Abs. 1 lit. b und c pro Jahr insgesamt für Projekte zur Verfügung steht, die ausserhalb des Standardprozesses abgewickelt werden können.
+<sup>3</sup> Jede Direktion bestimmt eine zentrale Stelle, die sie bei der Erfüllung ihrer Aufgaben gemäss dieser Verordnung gegenüber dem Immobilienamt und dem Hochbauamt vertritt, soweit diese Verordnung keine besondere Zuständigkeit bezeichnet.
 
-###### § 4 Eigentümervertreter und zentrales Baufachorgan
+<sup>4</sup> Als Betreiberorganisationen sind das Immobilienamt, die Direktionen und Dritte verantwortlich für den gesetzeskonformen Betrieb der Immobilien einschliesslich aller dazu gehörenden Anlagen und Einrichtungen.
 
-Das Immobilienamt vertritt die Interessen des Kantons als Eigentümer und das Hochbauamt ist zuständig für baufachliche Fragen.
+###### § 4 Informationspflicht und Stammdaten
 
-###### § 5 Regelung bei Uneinigkeit
+<sup>1</sup> Die Baudirektion stellt die eigentümer- und bauherrenseitigen Informationen den Direktionen zur Verfügung, die diese zur Erfüllung ihrer Aufgaben benötigen.
 
-Können sich eine Direktion und die Baudirektion in einer Frage, die den Gegenstand dieser Verordnung betrifft, nicht einigen, entscheidet der Regierungsrat darüber auf Grund eines Antrags der Baudirektion und einer Stellungnahme der Direktion.
+<sup>2</sup> Die Direktionen stellen der Baudirektion die Informationen über Nutzung und Betrieb zur Verfügung, welche die Baudirektion zur Erfüllung ihrer Aufgaben benötigt.
 
-###### § 6 Handbuch
+<sup>3</sup> Das Immobilienamt führt die Stammdaten der Immobilien und sichert deren Qualität. Die Betreiberorganisationen melden dem Immobilienamt Veränderungen der Stammdaten.
 
-Die Baudirektion erlässt ein verbindliches Handbuch zu dieser Verordnung. Es unterliegt der Genehmigung durch den Regierungsrat und behandelt insbesondere die Einzelheiten über:
+###### § 5 Vorgehen bei Uneinigkeit
 
-- a. den Standardprozess,
-- b. die Anforderungen an den Inhalt und die Form der Projektunterlagen,
-- c. das Verfahren und die Instrumente der Planung und Steuerung,
-- d. die Bewirtschaftung,
-- e. den Inhalt, die Form und die Periodizität des Informationsaustausches und Vorgaben zur elektronischen Abwicklung,
-- f. die in dieser Verordnung verwendeten Fachbegriffe.
+Bei Uneinigkeit zwischen einer Direktion und der Baudirektion entscheidet der Regierungsrat aufgrund eines Antrags der Baudirektion und einer Stellungnahme der Direktion.
 
-###### § 7 Informationspflicht
+###### § 6 Immobilienhandbuch
 
-<sup>1</sup> Die Direktionen stellen der Baudirektion die Informationen zur Verfügung, die das Immobilienamt und das Hochbauamt für die Erfüllung ihrer Aufgaben benötigen.
+<sup>1</sup> Die Baudirektion erarbeitet unter Einbezug der Direktionen ein Immobilienhandbuch zu dieser Verordnung.
 
-<sup>2</sup> Die Baudirektion stellt den Direktionen periodisch jene Informationen zur Verfügung, die diese für die Abwicklung ihrer Projekte oder für die Bewirtschaftung ihrer Betriebsliegenschaften benötigen.
+<sup>2</sup> Der Regierungsrat legt das Handbuch fest.
 
-# 2. Abschnitt: Standardprozess
+# 2. Abschnitt: Steuerung
 
-## A. Geltungsbereich
+## A. Allgemeine Vorgaben
 
-###### § 8
+###### § 7 Leitbild Immobilien und Immobilienstrategie des Kantons
 
-<sup>1</sup> Der Standardprozess gilt für:
+<sup>1</sup> Das Immobilienamt erstellt bzw. überprüft alle vier Jahre unter Beizug der Direktionen das Leitbild Immobilien und die Immobilienstrategie des Kantons. Diese enthalten die strategische Ausrichtung der Immobilien im Verwaltungs- und Finanzvermögen einschliesslich der Immobilien in Fonds und der Universität Zürich für die nächsten 20 bis 30 Jahre.
 
-- a. Projekte,
-- b. Investitionsbeiträge an Bauten Dritter, sofern sie 10 Mio. Franken im Einzelfall überschreiten oder mehr als 33% der Investitionskosten, mindestens jedoch 1 Mio. Franken, betragen,
-- c. neue Mietverhältnisse,
-- d. die Erneuerung oder Ablösung bestehender Mietverhältnisse.
+<sup>2</sup> Der Regierungsrat legt das Leitbild Immobilien und die kantonale Immobilienstrategie fest.
 
-<sup>2</sup> Vom Standardprozess ausgenommen sind:
+###### § 8 Standards
 
-- a. dringliche, durch die Berufung von Lehrstuhlinhabenden sowie Klinikdirektorinnen und Klinikdirektoren ausgelöste Projekte der Anstalten gemäss § 2 Abs. 1 lit. b und c bis zum jährlichen Freibetrag,
-- b. Projekte in der Kompetenz der Direktionen, die sie im Rahmen ihres jährlichen Freibetrags verwirklichen,
-- c. Mietverhältnisse der Anstalten gemäss § 2 Abs. 1 lit. b und c, sofern die Mietkosten aus der laufenden Betriebsrechnung finanziert werden können und keinen zusätzlichen staatlichen Betriebskostenbeitrag auslösen,
-- d. Natur- und Heimatschutzprojekte sowie Wasserbau- und Waldprojekte,
-- e. Beiträge aus kantonalen Fonds.
-
-<sup>3</sup> Die Direktionen melden der Baudirektion die Fälle nach Abs. 2 lit. a–c.
-
-## B. Projektidentifikation
-
-###### § 9 Aufgaben
-
-<sup>1</sup> In der Projektidentifikationsphase untersucht die Direktion:
-
-- a. Ausgangslage, Problemstellung und Bedürfnisse,
-- b. Ziele des Projekts, Rahmenbedingungen und mögliche Lösungsansätze,
-- c. Kosten, Nutzen, Chancen und Risiken des Projekts,
-- d. zeitliche Planung der Projektabwicklung.
-
-<sup>2</sup> Benötigt eine Direktion mehr Nutzfläche, klärt sie ab, ob sie den Bedarf nicht durch organisatorische Massnahmen oder eine Nutzungsoptimierung bestehender Flächen decken kann.
-
-<sup>3</sup> In der Projektidentifikationsphase darf die Direktion keine bauplanerischen Dienstleistungen Dritter in Anspruch nehmen. Die Baudirektion kann Ausnahmen bewilligen.
-
-###### § 10 Klassierung
-
-<sup>1</sup> Die Direktion ordnet ihre Projekte den folgenden Klassen zu:
-
-- a. Klasse 1: Projekte mit Nettokrediten über 10 Mio. Franken oder mit besonderen finanziellen oder technischen Risiken sowie Projekte von besonderer politischer Bedeutung,
-- b. Klasse 2: Projekte mit Nettokrediten zwischen 1 Mio. und 10 Mio. Franken sowie Projekte mit tieferen Nettokrediten, sofern der jährliche Freibetrag ausgeschöpft ist,
-- c. Klasse 3: Projekte mit Nettokrediten unter 1 Mio. Franken, sofern der jährliche Freibetrag nicht ausgeschöpft ist.
-
-<sup>2</sup> Betrifft das Projekt einen Mietvertrag, wird für die Ermittlung der Klasse der Jahresmietzins kapitalisiert.
-
-<sup>3</sup> Verändern sich die Projekte im Laufe des Standardprozesses, werden sie von der Direktion neu klassiert.
-
-###### § 11 Projektskizze
-
-Die Direktion stellt das Ergebnis ihrer Untersuchung und die Klassierung in knapper Form in einer Projektskizze dar und leitet diese an die Baudirektion weiter.
-
-## C. Projektinitialisierung
-
-###### § 12 Aufgaben
-
-<sup>1</sup> In der Projektinitialisierungsphase vertieft die Direktion in Zusammenarbeit mit dem Immobilienamt die Abklärungen gemäss § 9 und nimmt eine Nutzwertanalyse vor.
-
-<sup>2</sup> Die Nutzwertanalyse stützt sich auf folgende Kriterien in der vom Regierungsrat gemäss § 32 Abs. 1 lit. c festgelegten Gewichtung:
-
-- a. Wichtigkeit: Beitrag des Projekts zu den strategischen Zielen des Regierungsrates,
-- b. Wirtschaftlichkeit: Finanzierbarkeit, Folgekosten, Einsparungen und Folgeerträge des Projekts,
-- c. Chancen und Risiken des Projekts.
-
-<sup>3</sup> In der Projektinitialisierungsphase darf die Direktion keine bauplanerischen Dienstleistungen Dritter in Anspruch nehmen. Die Baudirektion kann Ausnahmen bewilligen.
-
-###### § 13 Projektantrag – a. Erarbeitung
-
-Die Direktion stellt die Ergebnisse der Abklärungen und der Nutzwertanalyse sowie den Nutzwert des Projekts in einem Projektantrag dar und leitet diesen an die Baudirektion weiter.
-
-###### § 14 b. Prüfung
-
-<sup>1</sup> Das Immobilienamt prüft den Projektantrag inhaltlich und formal. Es überprüft, ob die Interessen des Kantons als Eigentümer der Betriebsliegenschaften gewahrt sind.
-
-<sup>2</sup> Ist der Projektantrag mangelhaft, weist ihn die Baudirektion an die Direktion zurück.
-
-###### § 15 c. Entscheid
-
-<sup>1</sup> Über den Projektantrag entscheidet:
-
-- a. der Regierungsrat bei Projekten der Klasse 1 und 2,
-- b. die Direktion bei Projekten der Klasse 3.
-
-<sup>2</sup> Der Regierungsrat entscheidet auf gemeinsamen Antrag der Direktion und der Baudirektion. Die Projekte der Klasse 1 werden als Besondere Geschäfte beantragt.
-
-<sup>3</sup> Der Regierungsrat entscheidet mindestens dreimal jährlich über die Projektanträge. Die Termine werden auf den Budget- und KEF-Prozess und die Berichterstattung über den Haushaltsvollzug abgestimmt. Über Projekte, die Mietverträge betreffen, entscheidet der Regierungsrat laufend.
-
-## D. Vorstudien
-
-###### § 16 Aufgaben
-
-<sup>1</sup> In der Vorstudienphase entwickeln das Immobilienamt und das Hochbauamt das Projekt in Zusammenarbeit mit der Direktion weiter und erfüllen folgende Aufgaben:
-
-- a. Das Immobilienamt legt das Vorgehen und die Organisation fest.
-- b. Das Hochbauamt weist die bauliche und rechtliche, die Direktion die betriebliche Machbarkeit nach.
-- c. Das Hochbauamt führt das Auswahlverfahren durch.
-- d. Das Hochbauamt ermittelt den Kostenrahmen und den Kreditbedarf für die Projektierungsphase.
-- e. Das Immobilienamt erarbeitet ein Projektpflichtenheft mit den Projektzielen, dem betrieblichen und baulichen Konzept und den Rahmenbedingungen des Projekts.
-
-<sup>2</sup> Bei Projekten, die eine Miete, einen Kauf oder eine Zusammenarbeit mit Privaten zum Ziele haben, werden die Aufgaben der Vorstudienphase entsprechend angepasst.
-
-###### § 17 Projektierungskredit – a. Erarbeitung
-
-Die Direktion legt die Ergebnisse der Abklärungen in der Vorstudienphase in einem Antrag für einen Projektierungskredit dar.
-
-###### § 18 b. Entscheid
-
-<sup>1</sup> Die Zuständigkeit für den Entscheid über den Projektierungskredit richtet sich nach dem allgemeinen Finanzhaushaltsrecht.
-
-<sup>2</sup> Der Regierungsrat entscheidet auf gemeinsamen Antrag der Direktion und der Baudirektion.
-
-<sup>3</sup> Die Direktion entscheidet nach Rücksprache mit der Baudirektion.
-
-<sup>4</sup> Über Anträge zu Projektierungskrediten wird laufend entschieden.
-
-###### § 19 Abschluss von Miet- und Kaufverträgen
-
-<sup>1</sup> Hat ein Projekt eine Miete zur Folge, ermächtigt der Regierungsrat die Liegenschaftenverwaltung der Finanzdirektion, den Vertrag abzuschliessen. Der Regierungsrat entscheidet auf Grund eines Antrags der Baudirektion und der betreffenden Direktion.
-
-<sup>2</sup> Hat ein Projekt einen Kauf zur Folge, wird der Vertrag durch die Liegenschaftenverwaltung der Finanzdirektion abgeschlossen, soweit diese gemäss allgemeinem Finanzhaushaltsrecht dafür zuständig ist.
-
-<sup>3</sup> In den Fällen gemäss Abs. 1 und 2 gelten die Phasen der Projektierung sowie der Ausschreibung und Realisierung nur, wenn bauliche Massnahmen erforderlich sind.
-
-###### § 20 Zusammenarbeit mit Privaten
-
-Bei einer Zusammenarbeit mit Privaten entscheidet der Regierungsrat über das weitere Vorgehen.
-
-## E. Projektierung
-
-###### § 21 Aufgaben
-
-In der Projektierungsphase entwickelt das Hochbauamt das Projekt zur Baureife und erfüllt in Zusammenarbeit mit der Direktion folgende Aufgaben:
-
-- a. Es erarbeitet das Vorprojekt und optimiert das Konzept sowie die Wirtschaftlichkeit des Projekts.
-- b. Es erarbeitet das Bau- und Auflageprojekt mit dem Kostenvoranschlag, den betrieblichen Folgekosten und dem Wirtschaftlichkeitsnachweis sowie der Ablauf- und Terminplanung.
-- c. Es weist den Anteil der werterhaltenden und wertvermehrenden Kosten aus.
-
-###### § 22 Prüfung
-
-<sup>1</sup> Die Direktion prüft das Vor- und das Bauprojekt aus betrieblicher Sicht, das Immobilienamt aus der Sicht des Eigentümers.
-
-<sup>2</sup> Das Immobilienamt prüft, ob die Baukostenstandards gemäss § 53 eingehalten werden.
-
-<sup>3</sup> Beträgt der Objektkredit mehr als 5 Mio. Franken, führt die Baudirektion eine Nachhaltigkeitsprüfung unter Berücksichtigung wirtschaftlicher, ökologischer und sozialverträglicher Aspekte durch.
-
-###### § 23 Objektkredit – a. Erarbeitung
-
-Die Direktion legt die Ergebnisse der Abklärungen in der Projektierungsphase in einem Antrag für einen Objektkredit dar.
-
-###### § 24 b. Entscheid
-
-<sup>1</sup> Die Zuständigkeit für den Entscheid über den Objektkredit richtet sich nach dem allgemeinen Finanzhaushaltsrecht.
-
-<sup>2</sup> Der Regierungsrat entscheidet auf gemeinsamen Antrag der Direktion und der Baudirektion.
-
-<sup>3</sup> Die Direktion entscheidet im Einvernehmen mit der Baudirektion.
-
-<sup>4</sup> Über Anträge zu Objektkrediten wird laufend entschieden.
-
-## F. Ausschreibung und Realisierung
-
-###### § 25 Aufgaben
-
-In der Ausschreibungs- und Realisierungsphase bringt das Hochbauamt das Projekt zur Ausführungsreife und erfüllt in Zusammenarbeit mit der Direktion insbesondere folgende Aufgaben:
-
-- a. Es erarbeitet die Grundlagen für die Ausschreibung und führt diese durch.
-- b. Es erarbeitet das Ausführungsprojekt.
-- c. Es erstellt das Bauwerk und nimmt dieses ab.
-- d. Es führt aktuelle Projektdaten und erstellt periodisch einen Statusbericht.
-- e. Es übergibt das Bauwerk und setzt dieses in Betrieb.
-- f. Es erstellt die Baudokumentation, die Schlussabrechnung und führt die Garantieabnahme durch.
-- g. Es erfasst Projektkennzahlen für die Vergleichbarkeit der Projekte untereinander.
-
-###### § 26 Kreditkontrolle und Überprüfung der Projektziele
-
-<sup>1</sup> Die Nutzer der Betriebsliegenschaft sind für die Kreditkontrolle und die Kreditabrechnung zuständig.
-
-<sup>2</sup> Sie überprüfen nach dem Projektabschluss zusammen mit dem Immobilienamt, ob die Projektziele erreicht worden sind.
-
-## G. Weitere Bestimmungen
-
-###### § 27 Projektorganisation
-
-<sup>1</sup> Das Immobilienamt entscheidet über seinen Einsitz in die Gremien der Projektorganisation.
-
-<sup>2</sup> Die Bewirtschafter arbeiten in den Phasen Projektierung sowie Ausschreibung und Realisierung mit.
-
-###### § 28 Projektänderungen
-
-Zu wesentlichen Änderungen des Projektziels stellen die Direktion und die Baudirektion dem Regierungsrat gemeinsam Antrag.
-
-# 3. Abschnitt: Planung und Steuerung
-
-###### § 29 Strategische Planung
-
-<sup>1</sup> Zu Beginn einer Legislaturperiode beschliesst der Regierungsrat auf Antrag der Baudirektion für die bestehenden Betriebsliegenschaften und Projekte:
-
-- a. ein Leitbild und strategische Ziele für den Bestand, die Nutzung und die Bewirtschaftung der Betriebsliegenschaften,
-- b. Vorgaben für die Investitions- und Unterhaltsstrategie.
-
-<sup>2</sup> Die Baudirektion, die Finanzdirektion und die Staatskanzlei erarbeiten hierfür die Grundlagen.
-
-<sup>3</sup> Die strategische Planung umfasst zwölf Jahre. Sie wird jährlich nachgeführt.
-
-###### § 30 Planung des Flächenbedarfs
-
-<sup>1</sup> Die Direktionen führen eine mittel- und langfristige Flächenbedarfsplanung. Sie stellen dabei auf ihre strategische Planung der Leistungsentwicklung ab.
-
-<sup>2</sup> Die Flächenbedarfsplanung erfolgt unter Optimierung der Betriebsorganisation, der Prozesse und der Standorte.
-
-<sup>3</sup> Die Direktionen informieren die Baudirektion über ihren Flächenbedarf.
-
-<sup>4</sup> Das Immobilienamt koordiniert den Flächenbedarf der Direktionen und sorgt für eine wirtschaftliche Flächenbelegung. Es leitet aus der Investitions- und Unterhaltsstrategie den mittel- und langfristigen Finanzbedarf ab.
-
-###### § 31 Nettoinvestitionen Hochbau – a. Höchstbetrag und Bestandteile
-
-<sup>1</sup> Der Höchstbetrag der Nettoinvestitionen Hochbau stellt den Betrag dar, der insgesamt für Projekte jährlich zur Verfügung steht.
-
-<sup>2</sup> Die Nettoinvestitionen Hochbau setzen sich zusammen aus:
-
-- a. einer Reserve von in der Regel 10% des Höchstbetrags,
-- b. den jährlichen Freibeträgen,
-- c. der Summe der Projektkosten für Projekte mit bewilligtem Objektkredit, Projektierungskredit oder Projektantrag.
-
-<sup>3</sup> Die Beiträge Dritter werden in Abzug gebracht.
-
-<sup>4</sup> Bei Mietprojekten wird der Jahresmietzins kapitalisiert.
-
-###### § 32 b. Festlegungen des Regierungsrates
-
-<sup>1</sup> Auf Antrag der Baudirektion entscheidet der Regierungsrat im Rahmen des Beschlusses zu den Budgetrichtlinien für die KEF-Periode und die folgenden vier Jahre über:
-
-- a. den Höchstbetrag der Nettoinvestitionen Hochbau,
-- b. die Höhe der jährlichen Freibeträge,
-- c. die Gewichtung der Kriterien der Nutzwertanalyse.
-
-<sup>2</sup> Die Baudirektion bringt dem Regierungsrat die geplanten Projekte für die letzten vier Jahre der zwölfjährigen Planungsperiode als summarische Auflistung zur Kenntnis.
-
-###### § 33 Werterhaltende und wertvermehrende Investitionen
-
-Die Direktionen planen ihre Projekte so, dass in der Regel die Investitionen je zur Hälfte eingesetzt werden
-
-- a. für Massnahmen, welche die Gebrauchstauglichkeit von bestehenden Gebäuden sicherstellen und nicht zu einer zusätzlichen Wertsteigerung durch Standarderhöhungen oder Flächenvermehrung führen (werterhaltende Investitionen),
-- b. für andere Massnahmen (wertvermehrende Investitionen) und für Neubauten.
-
-###### § 34 Budgetentwurf und KEF
-
-<sup>1</sup> Die Nutzer nehmen die Beträge ihrer Projekte einzeln in den Budgetentwurf und in den KEF auf.
-
-<sup>2</sup> Das Immobilienamt nimmt die Beträge der Projekte in den Budgetentwurf und in den KEF auf, für welche die Baudirektion gemäss Beschluss des Regierungsrates die Vertretung der Nutzer wahrnimmt.
-
-###### § 35 Steuerung – a. Grundsätze für die Realisierungsreihenfolge
-
-<sup>1</sup> Unter den Projekten werden in erster Linie jene mit bewilligten Objektkrediten, in zweiter Linie jene mit bewilligten Projektierungskrediten und in dritter Linie jene mit bewilligten Projektanträgen verwirklicht.
-
-<sup>2</sup> Innerhalb dieser Gruppen bestimmt sich die Realisierungsreihenfolge nach dem Nutzwert der Projekte. Projekte, die der Regierungsrat im Laufe des Standardprozesses als zwingend bezeichnet hat, haben innerhalb einer Gruppe den Vorrang.
-
-<sup>3</sup> Die Realisierungsreihenfolge wird für die KEF-Periode und die ersten vier Jahre danach erstellt.
-
-###### § 36 b. Realisierungsreihenfolge pro Direktion
-
-<sup>1</sup> Auf der Grundlage der Nutzwertanalyse erstellt die Direktion mit Unterstützung der Baudirektion eine Realisierungsreihenfolge ihrer Projekte.
-
-<sup>2</sup> Sie beachtet dabei das Verhältnis der werterhaltenden und wertvermehrenden Investitionen gemäss § 33 und begründet Abweichungen.
-
-<sup>3</sup> Die Baudirektion stellt die einheitliche Anwendung der Kriterien der Nutzwertanalyse gemäss § 12 Abs. 2 lit. a–c und das Verhältnis zwischen werterhaltenden und wertvermehrenden Investitionen sicher.
-
-<sup>4</sup> Die Baudirektion überprüft die Einhaltung der Vorgaben über die Freibeträge gemäss § 10 Abs. 1 lit. c und § 32 Abs. 1 lit. b.
-
-###### § 37 c. Realisierungsreihenfolge aller Projekte
-
-<sup>1</sup> Die Baudirektion überprüft die von den Direktionen ermittelten Nutzwerte und erstellt eine Realisierungsreihenfolge der Projekte aller Direktionen.
-
-<sup>2</sup> Sie beantragt dem Regierungsrat:
-
-- a. die Festlegung des Höchstbetrags der Nettoinvestitionen Hochbau,
-- b. die Höhe der jährlichen Freibeträge,
-- c. die Festlegung der Realisierungsreihenfolge der Projekte,
-- d. das weitere Vorgehen bei Projekten, die den Höchstbetrag der Nettoinvestitionen Hochbau übersteigen,
-- e. Massnahmen für die Einhaltung des Verhältnisses zwischen werterhaltenden und wertvermehrenden Investitionen.
-
-<sup>3</sup> Die Direktionen erstellen einen Mitbericht zum Antrag der Baudirektion. Sie haben hierfür Einsicht in die Nutzwertanalyse der Projekte. Die Mitberichte sind Bestandteil des Antrags der Baudirektion.
-
-###### § 38 Verwendung der Reserve
-
-<sup>1</sup> Die Reserve gemäss § 31 Abs. 2 lit. a steht dem Regierungsrat zur Verfügung für Projekte, die in den Beträgen gemäss § 31 Abs. 2 lit. b und c keine Aufnahme gefunden haben.
-
-<sup>2</sup> Die Baudirektion darf die Reserve in ihrem Antrag für die Realisierungsreihenfolge der Projekte nicht einbeziehen.
-
-###### § 39 Entscheid
-
-Der Regierungsrat entscheidet über den Antrag und die Verwendung der Reserve mit der Festlegung von Budgetentwurf und KEF.
-
-###### § 40 Berichterstattung
-
-<sup>1</sup> Mit der Berichterstattung über den Haushaltsvollzug erstattet die Baudirektion dem Regierungsrat zweimal jährlich Bericht über den Stand der Projekte und die Ausschöpfung des Höchstbetrags der Nettoinvestitionen Hochbau.
-
-<sup>2</sup> Sie stellt dem Regierungsrat nach Anhörung der Direktionen Antrag auf Änderung der Realisierungsreihenfolge der laufenden Projekte oder auf Anpassung der Projekte an geänderte Verhältnisse.
-
-# 4. Abschnitt: Bewirtschaftung
-
-## A. Betrieb und Instandhaltung
-
-###### § 41 Bewirtschaftung
-
-<sup>1</sup> Die Bewirtschaftung umfasst das kaufmännische, technische und infrastrukturelle Gebäudemanagement.
-
-<sup>2</sup> Sie orientiert sich an den Bedürfnissen der Nutzer und erfolgt nach wirtschaftlichen, umweltschonenden sowie sozialverträglichen Grundsätzen.
-
-###### § 42 Zuständigkeit
-
-<sup>1</sup> Das Immobilienamt ist für die Bewirtschaftung zuständig, sofern die Hauptnutzfläche für Büroarbeitsplätze mehr als die Hälfte der gesamten Hauptnutzfläche der Betriebsliegenschaft beansprucht. Es berücksichtigt dabei die Bedürfnisse der Nutzer angemessen.
-
-<sup>2</sup> Bei den übrigen Betriebsliegenschaften bestimmen die Direktionen, wer für die Bewirtschaftung zuständig ist. Wird eine solche Betriebsliegenschaft von mehreren Direktionen genutzt, so bestimmen sie den Bewirtschafter einvernehmlich.
-
-<sup>3</sup> Abweichende Zuständigkeitsregelungen legen fest:
-
-- a. der Regierungsrat,
-- b. die Baudirektion bei Mietverträgen und bei der Zusammenarbeit mit Privaten.
-
-###### § 43 Finanzielle Mittel
-
-Die Bewirtschafter stellen die finanziellen Mittel für die Bewirtschaftung jener Betriebsliegenschaften im Budgetentwurf und KEF ein, für die sie zuständig sind.
-
-###### § 44 Flächenbewirtschaftung
-
-<sup>1</sup> Die Bewirtschafter führen ein Inventar der von ihnen bewirtschafteten Flächen und erstellen eine Übersicht über den künftigen Flächenbedarf der Nutzer.
-
-<sup>2</sup> Das Immobilienamt führt eine Gesamtsicht über den Flächenbedarf der Direktionen und koordiniert die Flächennachfrage mit dem Flächenangebot.
-
-###### § 45 Vorgaben für die Bewirtschaftung
-
-Das Immobilienamt erlässt nach Anhörung der Direktionen Vorgaben für die Bewirtschaftung. Es stellt den Direktionen Hilfsmittel zur Verfügung.
-
-###### § 46 Instandhaltung und Instandsetzung
-
-<sup>1</sup> Das Hochbauamt beurteilt zuhanden der Bewirtschafter und des Immobilienamts periodisch den baulichen Zustand der Betriebsliegenschaften und schlägt Massnahmen zur Instandhaltung und Instandsetzung vor.
-
-<sup>2</sup> Es führt die Instandhaltungs- und Instandsetzungsarbeiten im Auftrag des Immobilienamts aus und ist für das Planarchiv der Betriebsliegenschaften und dessen laufende Aktualisierung verantwortlich.
-
-<sup>3</sup> Die Bewirtschafter führen Instandhaltungsmassnahmen selbstständig aus, sofern
-
-- a. kein baurechtliches Bewilligungsverfahren erforderlich ist,
-- b. keine besonderen baufachlichen Kenntnisse notwendig sind,
-- c. keine gesamtheitliche baufachliche oder denkmalpflegerische Beurteilung notwendig ist.
-
-<sup>4</sup> Das Hochbauamt kann Instandhaltungsmassnahmen in begründeten Fällen im Einvernehmen mit den betroffenen Bewirtschaftern an diese delegieren.
-
-## B. Verrechnung
-
-###### § 47 Nutzungskosten
-
-<sup>1</sup> Die Bewirtschafter verrechnen den Nutzern die Nutzungskosten. Sie achten dabei auf eine administrativ wirtschaftliche Abwicklung. Sie legen die Verrechnungsperioden fest.
-
-<sup>2</sup> Die Nutzungskosten bestehen aus Kapital-, Bewirtschaftungs- und Instandsetzungskosten.
-
-<sup>3</sup> Die Kapitalkosten beruhen auf kalkulatorischen Ansätzen, die Bewirtschaftungskosten und die Instandsetzungskosten auf effektiven Werten.
-
-<sup>4</sup> Kosten für nutzerspezifische bauliche Vorkehrungen werden den Nutzern separat verrechnet.
-
-###### § 48 Zusammenzug in Gruppen
-
-Die Bewirtschafter können Flächen, die gleich genutzt werden, in Gruppen zusammenziehen und die Nutzungskosten pro Gruppe festlegen.
-
-###### § 49 Pauschalpreise
-
-Die Bewirtschafter können für die Nutzungskosten Pauschalpreise verrechnen.
-
-## C. Bezugspflicht von Dienstleistungen und Lieferungen
-
-###### § 50 Bezugspflicht
-
-<sup>1</sup> Die Nutzer sind verpflichtet, von den Bewirtschaftern folgende Dienstleistungen und Lieferungen zu beziehen:
-
-- a. Verwaltung,
-- b. Hauswartung, Reinigung und Pflege,
-- c. Versorgung und Entsorgung,
-- d. Inspektion und Wartung,
-- e. Kontroll- und Sicherheitsdienste,
-- f. Telefonie und ähnliche Leistungen sowie Gesprächsvermittlung,
-- g. Büromobiliar, Umzüge und Umzugstransporte.
-
-<sup>2</sup> Ausnahmen von der Bezugspflicht legt der Regierungsrat fest.
-
-<sup>3</sup> Nutzer und Bewirtschafter schliessen Leistungsvereinbarungen nach Vorgaben des Immobilienamts ab.
-
-<sup>4</sup> Die Baudirektion überprüft die Dienstleistungen und Lieferungen mit Bezugspflicht alle zwei Jahre auf ihre Wirtschaftlichkeit. Grundlage hierfür bilden vergleichbare Anforderungen insbesondere an die Qualität, Quantität und Ökologie.
-
-###### § 51 Koordinierte Beschaffung
-
-<sup>1</sup> Die Baudirektion koordiniert die Beschaffung von Dienstleistungen und Lieferungen mit Bezugspflicht und schliesst Rahmenverträge zu marktkonformen Konditionen ab.
-
-<sup>2</sup> Sie beachtet dabei die Grundsätze der Wirtschaftlichkeit, der Ökologie und der sozialen Verträglichkeit.
-
-# 5. Abschnitt: Standards
-
-###### § 52 Im Allgemeinen
-
-<sup>1</sup> Das Immobilienamt erarbeitet zusammen mit den Direktionen die Grundlagen für Standards über
-
-- a. den Flächenanspruch pro Arbeitsplatz (Flächenstandards),
-- b. die bauliche Ausgestaltung der Büroräume und ihre Versorgung (Raumstandards),
-- c. die Ausstattung der Büroräume mit Mobiliar (Ausstattungsstandards).
+<sup>1</sup> Die Baudirektion erstellt in Zusammenarbeit mit den Direktionen Standards für vergleichbare Immobilien, Nutzungsarten oder Leistungsbereiche insbesondere zu den Kategorien Flächen, Bau und Bewirtschaftung.
 
 <sup>2</sup> Der Regierungsrat legt die Standards fest.
 
-<sup>3</sup> Das Immobilienamt überwacht die Einhaltung der Standards.
+<sup>3</sup> Von den Standards darf nur aus wichtigen Gründen abgewichen werden, insbesondere bei massgeblicher Beeinträchtigung der Umsetzung der gesetzlichen Aufträge und aus überwiegenden wirtschaftlichen, denkmalpflegerischen, städtebaulichen, bau- oder sicherheitstechnischen Gründen.
 
-###### § 53 Baukostenstandards
+## B. Immobilienplanung
 
-<sup>1</sup> Die Baudirektion prüft mit einem standardisierten Vergleichsverfahren, ob bei geplanten Projekten die Kosten angemessen sind.
+###### § 9 Bedarfsplanungen
 
-<sup>2</sup> Kann das standardisierte Vergleichsverfahren bei einem geplanten Projekt nicht angewendet werden, so ist die Angemessenheit der Kosten mit einer anderen geeigneten Methode zu überprüfen.
+<sup>1</sup> Jede Direktion führt auf der Grundlage ihrer Leistungsentwicklung eine Planung des räumlichen Bedarfs für zwölf Jahre mit Ausblick auf mindestens 20 Jahre.
 
-<sup>3</sup> Übersteigen die geplanten Kosten die ermittelten Vergleichszahlen, begründen die Baudirektion und die Direktion dies gegenüber dem Regierungsrat.
+<sup>2</sup> Das Immobilienamt führt für die Immobilien des Verwaltungs- und Finanzvermögens im Eigentum des Kantons die Instandsetzungsplanung für zwölf Jahre mit Ausblick auf 30 Jahre.
 
-# 6. Abschnitt: Weitere Bestimmungen
+<sup>3</sup> Die Betreiberorganisationen führen für die von ihnen betriebenen Immobilien im Verwaltungs- und Finanzvermögen und in Fonds die Instandhaltungsplanung.
 
-###### § 54 Enteignungsverfahren
+###### § 10 Strategisches Flächenmanagement
 
-Die Baudirektion ist zuständig für die Vertretung des Kantons in enteignungsrechtlichen Verfahren.
+Das Immobilienamt führt das strategische Flächenmanagement der Immobilien im Verwaltungs- und Finanzvermögen. Dieses enthält insbesondere bedeutende Belegungsänderungen, die Laufzeiten der Mietverträge, Leerstände und mögliche Entwicklungsflächen.
 
-###### § 55 Spezialfonds
+###### § 11 Immobilienspezifische Strategien
 
-<sup>1</sup> Das Immobilienamt tätigt im Auftrag der zuständigen Direktion die Geschäfte bezüglich der Liegenschaften der Spezialfonds (Strassenfonds, Natur- und Heimatschutzfonds sowie ehemaliger Fluglärmfonds).
+Das Immobilienamt entwickelt mit den betroffenen Direktionen nach Bedarf immobilienspezifische Strategien pro Portfolio, Teilportfolio oder Objekt im Verwaltungs- und Finanzvermögen sowie in Fonds. Diese Strategien legen auf der Grundlage der allgemeinen Vorgaben, der Bedarfsplanungen und des strategischen Flächenmanagements die Entwicklungsziele sowie die dazu notwendigen Mittel und Massnahmen fest.
 
-<sup>2</sup> Die Liegenschaftenverwaltung der Finanzdirektion verkauft Strassenfondsliegenschaften, die nicht mehr für staatliche Zwecke benötigt werden, im Einvernehmen mit der Volkswirtschaftsdirektion und im Auftrag des Immobilienamts.
+###### § 12 Bestellung von räumlichen Massnahmen
 
-# 7. Abschnitt: Inkrafttreten
+<sup>1</sup> Benötigt eine Direktion eine räumliche Massnahme, erarbeitet sie zuhanden des Immobilienamts eine Bestellung. Die Bestellung enthält insbesondere
 
-###### § 56
+- a. Ausgangslage und Problemstellung,
+- b. Raumbedürfnis, zeitlicher Bedarf und Rahmenbedingungen,
+- c. Nachweis, dass der Bedarf nicht durch eigene organisatorische Massnahmen oder eine Nutzungsoptimierung gedeckt werden kann,
+- d. mögliche Lösungsansätze,
+- e. beanspruchbare Staatsbeiträge und Beiträge Dritter,
+- f. Chancen und Risiken der räumlichen Massnahme.
 
-Diese Verordnung tritt am 1. Februar 2007 in Kraft.
+<sup>2</sup> Das Immobilienamt prüft die Bestellung auf ihre Vereinbarkeit mit der Immobilienstrategie des Kantons, den kantonalen Standards und den immobilienspezifischen Strategien. Es kann die Bestellung zur Überarbeitung an die Direktion zurückweisen.
 
-[^1]: OS 62, 21; Begründung siehe ABl 2007, 133.
+###### § 13 Projektauftrag und Vorstudienkredit
+
+<sup>1</sup> Das Immobilienamt erarbeitet den Projektauftrag in Zusammenarbeit mit der Direktion und bei baulichen Projekten mit dem Hochbauamt. Dieser umfasst insbesondere
+
+- a. Lösungsansatz und Projektart,
+- b. Vereinbarkeit mit dem Planungsrecht,
+- c. zeitliche Umsetzung,
+- d. voraussichtlichen Kostenrahmen für die Bereitstellung,
+- e. Wirtschaftlichkeit und voraussichtliche finanzielle Auswirkungen nach der Bereitstellung,
+- f. Chancen und Risiken,
+- g. Abstimmung mit räumlichen Massnahmen und Projekten anderer Direktionen,
+- h. für bauliche Projekte mit Investitionskosten von weniger als 3 Mio. Franken: Anpassung der Aufgaben in den Vorstudien, Projektierung, Ausschreibung und Realisierung.
+
+<sup>2</sup> Das Immobilienamt erstellt den Antrag für den Vorstudienkredit bzw. die Ausgabenbewilligung und löst bei dessen Bewilligung die Bereitstellung aus.
+
+###### § 14 Besondere Kompetenzen – a. Immobilienamt
+
+<sup>1</sup> Das Immobilienamt kann insbesondere zur Instandsetzung ohne vorgängige Bestellung Projektaufträge auslösen.
+
+<sup>2</sup> Es löst Projektaufträge für räumliche Massnahmen bezüglich Immobilien im Finanzvermögen ohne vorgängige Bestellung aus.
+
+###### § 15 b. Betreiberorganisationen
+
+<sup>1</sup> Die Betreiberorganisation kann, in Abweichung von §§ 12 und 13, räumliche Massnahmen mit aktivierbaren Kosten von je höchstens Fr. 150 000 auslösen, wenn
+
+- a. kein baurechtliches Bewilligungsverfahren erforderlich ist oder
+- b. die Immobilie kein Schutzobjekt darstellt.
+
+<sup>2</sup> Sie kann damit das Hochbauamt oder externe Dienstleistende beauftragen. Ist der Beizug von Fachplanenden notwendig, wird das Hochbauamt beauftragt.
+
+<sup>3</sup> Bevor die Betreiberorganisation den Auftrag erteilt, beantragt sie die notwendigen Investitionsmittel beim Immobilienamt.
+
+###### § 16 c. Fondsverantwortliche
+
+Für Immobilien in Fonds beauftragen die jeweiligen Fondsverantwortlichen in Abweichung von §§ 12 und 13
+
+- a. das Hochbauamt für bauliche Projekte,
+- b. das Immobilienamt für übrige Projekte.
+
+###### § 17 d. Sozialamt
+
+Das Sozialamt schliesst Mietverträge für Asylunterkünfte mit Dritten in Abweichung von §§ 12 und 13 selbstständig ab und trägt die Mietkosten.
+
+###### § 18 Planungsliste
+
+<sup>1</sup> Das Immobilienamt führt eine Planungsliste für zwölf Jahre mit Ausblick auf 30 Jahre. Diese enthält
+
+- a. Projekte mit bewilligten Objektkrediten,
+- b. Projekte mit bewilligten Projektierungskrediten,
+- c. erteilte Projektaufträge und Aufträge gemäss §§ 13–16,
+- d. Bestellungen,
+- e. im Rahmen der Strategien und Bedarfsplanungen ersichtliche räumliche Massnahmen.
+
+<sup>2</sup> Die Planungsliste kann von den Direktionen eingesehen werden.
+
+###### § 19 Planungsübersicht
+
+<sup>1</sup> Das Immobilienamt erstellt aufgrund der Planungsliste und der Planungsliste der Universität Zürich in Abstimmung mit dem Hochbauamt und den Direktionen jährlich eine Planungsübersicht. Diese enthält die Projekte und räumlichen Massnahmen nach Massgabe des Höchstbetrags der Investitionsausgaben für Immobilien gemäss § 21.
+
+<sup>2</sup> In der Planungsübersicht wird wie folgt priorisiert:
+
+- a. Projekte mit bewilligten Objektkrediten,
+- b. Projekte mit bewilligten Projektierungskrediten,
+- c. Projekte mit bewilligten Vorstudienkrediten und freigegebenen Projektaufträgen.
+
+###### § 20 Langfristige, strategische Immobilienplanung
+
+<sup>1</sup> Das Immobilienamt erstellt jährlich eine langfristige, strategische Planung über die Immobilien des Kantons und seiner öffentlich-rechtlichen Anstalten einschliesslich der Universität Zürich und der Immobilien der Fonds im Verwaltungsvermögen. Diese enthält insbesondere
+
+- a. Übersicht des Immobilienbestands mit Flächen- und Kostenkennzahlen sowie Angaben zur Einhaltung der Standards,
+- b. Planungsübersicht für zwölf Jahre bezüglich
+  - 1. der Projekte und räumlichen Massnahmen,
+  - 2. der bewilligten und geplanten Investitionskosten für Immobilien,
+  - 3. der Aufteilung der Investitionskosten für Immobilien in werterhaltende und wertvermehrende Investitionen.
+
+<sup>2</sup> Der Regierungsrat beschliesst die langfristige, strategische Immobilienplanung auf Antrag der Baudirektion gleichzeitig mit der Festlegung des Budgets und des Konsolidierten Entwicklungs- und Finanzplans (KEF). Er legt sie dem Kantonsrat mit dem Budgetentwurf zur Genehmigung vor.
+
+## C. Finanzplanung
+
+###### § 21 Budgetentwurf und KEF – a. Höchstbetrag Investitionsausgaben Immobilien
+
+Der Regierungsrat legt den Höchstbetrag der Investitionsausgaben für Immobilien im Verwaltungsvermögen, einschliesslich dessen Fonds und der Universität Zürich, in den Richtlinien zu KEF und Budget auf Antrag der Finanzdirektion fest.
+
+###### § 22 b. Mittelallokation
+
+<sup>1</sup> Das Immobilienamt nimmt in den Budgetentwurf und KEF auf:
+
+- a. zulasten der Leistungsgruppe Liegenschaften Verwaltungsvermögen: die Investitionsausgaben und Investitionsbeiträge Dritter für Immobilien und die Beträge für Vorstudien,
+- b. zulasten der Leistungsgruppe Immobilienamt: die für seine Aufgaben der Immobilienplanung benötigten Beträge.
+
+<sup>2</sup> Die Direktionen nehmen zulasten ihrer Leistungsgruppen in den Budgetentwurf und KEF auf:
+
+- a. die Beträge für die nutzungs- bzw. betriebsseitigen Aufgaben bezüglich der Bedarfsplanungen, der immobilienspezifischen Strategien und für die Bestellungen,
+- b. die vom Immobilienamt zu verrechnenden Nutzungskosten.
+
+<sup>3</sup> Die Fondsverantwortlichen nehmen zulasten der entsprechenden Leistungsgruppe des Fonds in den Budgetentwurf und KEF auf:
+
+- a. die Investitionsausgaben und Investitionsbeiträge Dritter für Immobilien in Fonds,
+- b. die in der Erfolgsrechnung notwendigen Beträge.
+
+# 3. Abschnitt: Bereitstellung
+
+## A. Bauliche Projekte
+
+###### § 23 Vorstudien – a. Aufgaben
+
+<sup>1</sup> Das Hochbauamt entwickelt das Projekt auf der Grundlage des Projektauftrags in Zusammenarbeit mit dem Immobilienamt und der bestellenden Direktion weiter. Es erfüllt insbesondere folgende Aufgaben:
+
+- a. Nachweis der baulichen und rechtlichen Machbarkeit,
+- b. Durchführung eines Auswahlverfahrens für Planungsleistungen,
+- c. Ermittlung der voraussichtlichen Kosten des Projekts und des Kreditbedarfs für die Projektierungsphase,
+- d. Erarbeitung des Projektpflichtenhefts und der Projektorganisation für die Phasen Projektierung, Ausschreibung und Realisierung.
+
+<sup>2</sup> Die bestellende Direktion bestimmt die funktionalen und betrieblichen Anforderungen und prüft diesbezüglich die Machbarkeit des Projekts.
+
+<sup>3</sup> Für Projekte mit Investitionskosten von weniger als 3 Mio. Franken werden die Aufgaben gemäss Abs. 1 und 2 bedarfsgerecht angepasst.
+
+###### § 24 b. Freigabe
+
+Das Immobilienamt entscheidet in Abstimmung mit der bestellenden Direktion aufgrund der Ergebnisse der Vorstudienphase über die Freigabe des Projekts für die nächste Phase.
+
+###### § 25 c. Projektierungskredit
+
+Das Immobilienamt erstellt den Kreditantrag für die Projektierung (Projektierungskredit).
+
+###### § 26 Projektierung – a. Aufgaben
+
+<sup>1</sup> Das Hochbauamt entwickelt das Projekt in Zusammenarbeit mit der Projektorganisation bis zur Baureife. Es erfüllt folgende Aufgaben:
+
+- a. Erarbeitung des Vorprojekts mit Kostenschätzung unter Optimierung des Projekts, insbesondere hinsichtlich der Konzeption und der Wirtschaftlichkeit,
+- b. Erarbeitung des Bauprojekts mit Kostenvoranschlag, betrieblichen Folgekosten und Wirtschaftlichkeitsnachweis sowie des Baugesuchs,
+- c. Führung der Termin- und Kostenplanung sowie des Projektänderungsmanagements und periodische Erstellung von Statusberichten,
+- d. Ausweis des Anteils der werterhaltenden und wertvermehrenden Kosten.
+
+<sup>2</sup> Die Vertretung der bestellenden Direktion in der Projektorganisation prüft das Vor- und das Bauprojekt insbesondere aus betrieblicher Sicht.
+
+<sup>3</sup> Die Vertretung des Immobilienamts in der Projektorganisation prüft das Vor- und das Bauprojekt aus der Sicht des Eigentümers, insbesondere hinsichtlich der langfristigen Wirtschaftlichkeit.
+
+<sup>4</sup> Für Projekte mit Investitionskosten von weniger als 3 Mio. Franken werden die Aufgaben gemäss Abs. 1–3 bedarfsgerecht angepasst.
+
+###### § 27 b. Freigabe
+
+Die gemäss Projektorganisation Zuständigen entscheiden jeweils über die Freigabe des Projekts für die nächste Teilphase der Projektierung und für die Phase Ausschreibung und Realisierung.
+
+###### § 28 c. Objektkredit
+
+Das Immobilienamt erstellt den Kreditantrag für die Ausschreibung und Realisierung des Projekts (Objektkredit).
+
+###### § 29 Ausschreibung und Realisierung – a. Aufgaben
+
+<sup>1</sup> Das Hochbauamt erfüllt in Zusammenarbeit mit der Projektorganisation insbesondere folgende Aufgaben:
+
+- a. Erarbeitung der Grundlagen für die Ausschreibung,
+- b. Durchführung der Ausschreibung,
+- c. Erarbeitung des Ausführungsprojekts,
+- d. Erstellung des Bauwerks,
+- e. Abnahme des Bauwerks,
+- f. Führung der aktuellen Projektdaten, der Termin- und Kostenplanung sowie des Projektänderungs- und Reservemanagements und periodische Erstellung von Statusberichten,
+- g. Inbetriebnahme des Bauwerks mit dem Immobilienamt und der Betreiberorganisation,
+- h. Übergabe des Bauwerks und der für die Bewirtschaftung notwendigen Objektdokumentation an das Immobilienamt,
+- i. Erstellung der Projektdokumentation und der Bauabrechnung, Durchführung der Garantieabnahme sowie der Mängelbehebung,
+- j. Erfassung von Projektkennzahlen für die Vergleichbarkeit von Projekten zuhanden des Immobilienamts.
+
+<sup>2</sup> Die Vertretungen der bestellenden Direktion und des Immobilienamts in der Projektorganisation können die Ausschreibungsunterlagen prüfen und an der Abnahme des Bauwerks teilnehmen.
+
+<sup>3</sup> Für Projekte mit Investitionskosten von weniger als 3 Mio. Franken werden die Aufgaben gemäss Abs. 1 bedarfsgerecht angepasst.
+
+###### § 30 b. Kreditkontrolle und -abrechnung
+
+Das Immobilienamt ist für die Kreditkontrolle und die Vorbereitung der Kreditabrechnung zuständig.
+
+###### § 31 Immobilien im Finanzvermögen und in Fonds
+
+<sup>1</sup> Die Bestimmungen für bauliche Projekte gelten auch für Immobilien im Finanzvermögen. Bestellende Direktion ist die Baudirektion, vertreten durch das Immobilienamt.
+
+<sup>2</sup> Die Bestimmungen für bauliche Projekte gelten für Immobilien in Fonds sinngemäss. Die dem Immobilienamt und der bestellenden Direktion zugewiesenen Aufgaben werden durch die Fondsverantwortlichen wahrgenommen.
+
+## B. Übrige Projekte
+
+###### § 32
+
+Das Immobilienamt ist zuständig für die Planung und Umsetzung der übrigen Projekte für Immobilien im Verwaltungs- und Finanzvermögen sowie in Fonds, insbesondere für planungsrechtliche Massnahmen, Standortevaluationen und Grundstückgeschäfte sowie für Mieten von Immobilien Dritter und bedeutende Belegungsänderungen. Ausgenommen ist die Miete von Asylunterkünften.
+
+# 4. Abschnitt: Bewirtschaftung
+
+## A. Nutzung
+
+###### § 33 Nutzungsvereinbarung
+
+<sup>1</sup> Das Immobilienamt schliesst mit jeder Direktion eine Vereinbarung über die Nutzung der Immobilien ab. Diese regelt insbesondere
+
+- a. die Art und Dauer der Nutzung der Immobilien,
+- b. die Rechte und Pflichten der Beteiligten,
+- c. die betroffenen Flächen,
+- d. die Modalitäten der Verrechnung der Nutzungskosten und der Kündigung.
+
+<sup>2</sup> Der Regierungsrat beschliesst einheitliche Vorgaben für die Nutzungsvereinbarungen.
+
+###### § 34 Nutzungskosten – a. Zusammensetzung und Festlegung
+
+<sup>1</sup> Die Nutzungskosten für die Immobilien bestehen aus
+
+- a. den Raumkosten: Kapitalfolgekosten, Instandhaltungskosten, Abgaben und Beiträge der Immobilien im Eigentum des Kantons bzw. Mietzins der von Dritten gemieteten Immobilien,
+- b. den Nebenkosten: tatsächlich anfallende, allgemeine Betriebskosten der Immobilien,
+- c. den nutzerseitigen Betriebskosten: tatsächlich anfallende, nutzerspezifische Betriebskosten gemäss Betreiberauftrag.
+
+<sup>2</sup> Das Immobilienamt bildet aus Flächen der gleichen Nutzungsart Gruppen. Es bestimmt die Raumkosten pro Gruppe und gemäss Zustandswert zuhanden des Antrags der Finanzdirektion an den Regierungsrat zur Festlegung in den Richtlinien zu KEF und Budget.
+
+###### § 35 b. Verrechnung
+
+<sup>1</sup> Das Immobilienamt verrechnet die Nutzungskosten der Immobilien vierteljährlich zulasten der Buchungskreise. Aus wichtigen Gründen kann die Verrechnung zulasten einer anderen Einheit erfolgen. Die Nutzungskosten enthalten anteilmässig die Kosten für mehrfach genutzte und allgemeine Flächen.
+
+<sup>2</sup> Für gemietete Immobilien, die das Amt für Wirtschaft und Arbeit nutzt und die vom Bund refinanziert werden, verrechnet das Immobilienamt der Volkswirtschaftsdirektion die tatsächlichen Mietzinsen und Nebenkosten gemäss Mietvertrag.
+
+<sup>3</sup> Von der Verrechnung ausgenommen sind die Mietzinsen und Nebenkosten gemäss Mietvertrag für vom Sozialamt gemietete Asylunterkünfte.
+
+## B. Betrieb
+
+###### § 36 Betreiberauftrag
+
+<sup>1</sup> Das Immobilienamt bestimmt zusammen mit der betreffenden Direktion die jeweils zuständige Betreiberorganisation.
+
+<sup>2</sup> Das Immobilienamt schliesst mit der Betreiberorganisation eine Vereinbarung ab. Diese regelt
+
+- a. den Betrieb der Immobilie,
+- b. die Rechte und Pflichten der Beteiligten,
+- c. die Leistungsabgeltung.
+
+<sup>3</sup> Das Immobilienamt kann mit einer Verwaltungseinheit eine Vereinbarung für eine Gruppe von Betreiberorganisationen abschliessen.
+
+<sup>4</sup> Der Betrieb der Immobilien umfasst insbesondere
+
+- a. Reinigung und Pflege,
+- b. Versorgung und Entsorgung,
+- c. Instandhaltung, d Kontroll- und Sicherheitsdienste.
+
+###### § 37 Verrechnung
+
+Die Betreiberorganisationen verrechnen die tatsächlich anfallenden Betriebskosten für die Leistungen gemäss Betreiberauftrag dem Immobilienamt.
+
+###### § 38 Sonderleistungen
+
+Die Direktionen und die öffentlich-rechtlichen Anstalten können auf eigene Kosten mit der Betreiberorganisation Sonderleistungen für den Betrieb ausserhalb des Betreiberauftrags vereinbaren.
+
+###### § 39 Übertragung an Dritte
+
+Die Betreiberorganisation kann die Erbringung ihrer Leistungen Dritten übertragen.
+
+## C. Koordinierte Beschaffung
+
+###### § 40 Rahmenverträge
+
+<sup>1</sup> Das Immobilienamt schliesst mit Dritten Rahmenverträge für Dienstleistungen und Güter der Bewirtschaftung ab.
+
+<sup>2</sup> Das Immobilienamt überprüft mindestens alle fünf Jahre die Dienstleistungen und Güter mit Bezugspflicht auf ihre Wirtschaftlichkeit und Qualität.
+
+###### § 41 Bezugsrecht und -pflicht
+
+<sup>1</sup> Die Direktionen bzw. deren Betreiberorganisationen sind verpflichtet, die vom Immobilienamt koordiniert beschafften Dienstleistungen und Güter für die Bewirtschaftung zu beziehen.
+
+<sup>2</sup> Über Ausnahmen von der Bezugspflicht beschliesst der Regierungsrat.
+
+<sup>3</sup> Die öffentlich-rechtlichen Anstalten einschliesslich der Universität Zürich und die Fondsverantwortlichen bzw. deren Betreiberorganisationen sind berechtigt, die vom Immobilienamt koordiniert beschafften Dienstleistungen und Güter für die Bewirtschaftung zu beziehen.
+
+# 5. Abschnitt: Schlussbestimmungen
+
+###### § 42
+
+<sup>1</sup> Die Direktionen und öffentlich-rechtlichen Anstalten setzen die Bestimmungen gemäss §§ 20 und 33–37 innerhalb eines Jahres nach Inkrafttreten dieser Verordnung um.
+
+<sup>2</sup> § 30 gilt nicht für Kredite, die vor Inkrafttreten dieser Verordnung bewilligt wurden.
+
+[^1]: OS 74, 127; Begründung siehe ABl 2018-06-29.
+[^2]: Inkrafttreten: 1. Januar 2019 (ABl 2019-02-01).
+[^3]: LS 172.1.
+[^4]: SR 210.
