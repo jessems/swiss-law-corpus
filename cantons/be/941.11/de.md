@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "941.11"
 title: "Verordnung über das Mass- und Gewichtswesen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/99505/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/99507/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19463"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Mass- und Gewichtswesen (MGV)
-vom 16.08.2000 (Stand 01.01.2018)
+vom 16.08.2000 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 12, Artikel 16 Absatz 1, Artikel 17 und Artikel 24 Absatz 1
@@ -157,8 +157,10 @@ A2 Anhang 2: Eichamt BE+3 (zu Art. 3 Bst. c) *
 Art. A2-1 * Eichamt BE+3
 1
 Affoltern i. E., Bern, Bolligen, Bremgarten b. Bern, Clavaleyres, Dürrenroth,
-Ferenbalm, Frauenkappelen, Golaten, Gurbrü, Hasle b. Burgdorf, Ittigen, Kirchlindach, Köniz, Krauchthal, Kriechenwil, Laupen, Lützelflüh, Meikirch, Mühleberg, Münchenwiler, Muri b. Bern, Neuenegg, Oberbalm, Oberburg, Ostermundigen, Rüegsau, Stettlen, Sumiswald, Trachselwald, Vechigen, Wileroltigen,
-Wohlen b. Bern, Zollikofen.
+Ferenbalm, Frauenkappelen, Gurbrü, Hasle b. Burgdorf, Ittigen, Kirchlindach,
+Köniz, Krauchthal, Kriechenwil, Laupen, Lützelflüh, Meikirch, Mühleberg, Münchenwiler, Muri b. Bern, Neuenegg, Oberbalm, Oberburg, Ostermundigen,
+Rüegsau, Stettlen, Sumiswald, Trachselwald, Vechigen, Wileroltigen, Wohlen
+b. Bern, Zollikofen. *
 
 A3 Anhang 3: Eichamt BE+4 (zu Art. 3 Bst. d) *
 Art. A3-1 * Eichamt BE+4
@@ -219,6 +221,7 @@ Beschluss
 28.10.2015
 16.11.2016
 22.11.2017
+28.11.2018
 
 Inkrafttreten
 01.01.2001
@@ -260,6 +263,7 @@ Inkrafttreten
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2019
 
 Element
 Erlass
@@ -301,6 +305,7 @@ Art. 7
 Art. A3-1 Abs. 1
 Art. A1-1 Abs. 1
 Art. A1-1 Abs. 1
+Art. A2-1 Abs. 1
 
 Änderung
 Erstfassung
@@ -339,6 +344,7 @@ geändert
 Titel geändert
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -383,6 +389,7 @@ BAG-Fundstelle
 15-89
 16-082
 17-063
+18-101
 
 941.11
 
@@ -424,6 +431,7 @@ Art. A1-1 Abs. 1
 Art. A1-1 Abs. 1
 Titel A2
 Art. A2-1
+Art. A2-1 Abs. 1
 Titel A3
 Art. A3-1
 Art. A3-1 Abs. 1
@@ -465,6 +473,7 @@ Beschluss
 22.11.2017
 16.09.2009
 16.09.2009
+28.11.2018
 16.09.2009
 16.09.2009
 06.11.2013
@@ -506,6 +515,7 @@ Inkrafttreten
 01.01.2018
 01.01.2010
 01.01.2010
+01.01.2019
 01.01.2010
 01.01.2010
 01.01.2014
@@ -547,6 +557,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
 geändert
@@ -588,6 +599,7 @@ BAG-Fundstelle
 17-063
 09-106
 09-106
+18-101
 09-106
 09-106
 13-98
