@@ -5,1811 +5,885 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)"
 short: "LFPr"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20180101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-674-20190101-fr-xml-1.xml"
+format: "akn"
 ---
 
-Loi fédérale
-sur la formation professionnelle
-
 412.10
+
+Loi fédérale<br>sur la formation professionnelle
 
 (LFPr)
-du 13 décembre 2002 (Etat le 1er janvier 2018)
+
+du 13 décembre 2002 (Etat le 1<sup>er</sup> janvier 2019)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 63 de la Constitution1,
-vu le message du Conseil fédéral du 6 septembre 20002,
+
+vu l’art. 63 de la Constitution[^1],<br>vu le message du Conseil fédéral du 6 septembre 2000[^2],
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Principe
 
-Art. 1
+<sup>1</sup> La formation professionnelle est la tâche commune de la Confédération, des cantons et des organisations du monde du travail (partenaires sociaux, associations professionnelles, autres organisations compétentes et autres prestataires de la formation professionnelle). Ceux-ci veillent à assurer autant que possible une offre suffisante dans le secteur de la formation professionnelle, notamment dans les domaines d’avenir.
 
-Principe
+<sup>2</sup> Les mesures de la Confédération visent à encourager autant que possible, par des subventions ou par d’autres moyens, les initiatives des cantons et des organisations du monde du travail.
 
-1 La formation professionnelle est la tâche commune de la Confédération, des can-
+<sup>3</sup>
 
-tons et des organisations du monde du travail (partenaires sociaux, associations professionnelles, autres organisations compétentes et autres prestataires de la formation
-professionnelle). Ceux-ci veillent à assurer autant que possible une offre suffisante
-dans le secteur de la formation professionnelle, notamment dans les domaines
-d’avenir.
-2 Les mesures de la Confédération visent à encourager autant que possible, par des
+Pour atteindre les buts de la présente loi:
 
-subventions ou par d’autres moyens, les initiatives des cantons et des organisations
-du monde du travail.
-3 Pour atteindre les buts de la présente loi:
+- a. la Confédération, les cantons et les organisations du monde du travail collaborent;
+- b. les cantons collaborent entre eux et les organisations du monde du travail, entre elles.
 
-a.
+###### Art. 2 Objet et champ d’application
 
-la Confédération, les cantons et les organisations du monde du travail collaborent;
+<sup>1</sup>
 
-b.
+La présente loi régit, pour tous les secteurs professionnels autres que ceux des hautes écoles:
 
-les cantons collaborent entre eux et les organisations du monde du travail,
-entre elles.
+- a. la formation professionnelle initiale, y compris la maturité professionnelle fédérale;
+- b. la formation professionnelle supérieure;
+- c. la formation continue à des fins professionnelles;
+- d. les procédures de qualification, les certificats délivrés et les titres décernés;
+- e. la formation des responsables de la formation professionnelle;
+- f. les compétences et les principes dans le domaine de l’orientation professionnelle, universitaire et de carrière;
+- g. la participation de la Confédération aux coûts de la formation professionnelle.
 
-Art. 2
+<sup>2</sup> Elle ne s’applique pas aux formations réglées par d’autres lois fédérales.
 
-Objet et champ d’application
+<sup>3</sup> Le Conseil fédéral peut, d’entente avec les cantons, exclure du champ d’application de la présente loi certains secteurs professionnels s’il en résulte une répartition plus judicieuse des tâches entre la Confédération et les cantons.
 
-1 La présente loi régit, pour tous les secteurs professionnels autres que ceux des
-
-hautes écoles:
-a.
-
-la formation professionnelle initiale, y compris la maturité professionnelle
-fédérale;
-
-b.
-
-la formation professionnelle supérieure;
-
-c.
-
-la formation continue à des fins professionnelles;
-
-RO 2003 4557
-1
-RS 101
-2
-FF 2000 5256
-
-1
-
-412.10
-
-Formation professionnelle
-
-d.
-
-les procédures de qualification, les certificats délivrés et les titres décernés;
-
-e.
-
-la formation des responsables de la formation professionnelle;
-
-f.
-
-les compétences et les principes dans le domaine de l’orientation professionnelle, universitaire et de carrière;
-
-g.
-
-la participation de la Confédération aux coûts de la formation professionnelle.
-
-2 Elle ne s’applique pas aux formations réglées par d’autres lois fédérales.
-3 Le Conseil fédéral peut, d’entente avec les cantons, exclure du champ d’applica-
-
-tion de la présente loi certains secteurs professionnels s’il en résulte une répartition
-plus judicieuse des tâches entre la Confédération et les cantons.
-Art. 3
-
-Buts
+###### Art. 3 Buts
 
 La présente loi encourage et développe:
-a.
 
-un système de formation professionnelle qui permette aux individus de
-s’épanouir sur les plans professionnel et personnel et de s’intégrer dans la
-société, en particulier dans le monde du travail, tout en les rendant aptes et
-disposés à faire preuve de flexibilité professionnelle et à rester dans le
-monde du travail;
+- a. un système de formation professionnelle qui permette aux individus de s’épanouir sur les plans professionnel et personnel et de s’intégrer dans la société, en particulier dans le monde du travail, tout en les rendant aptes et disposés à faire preuve de flexibilité professionnelle et à rester dans le monde du travail;
+- b. un système de formation professionnelle qui serve la compétitivité des entreprises;
+- c.[^3] l’égalité des chances de formation sur le plan social et à l’échelle régionale, l’égalité effective entre les sexes, l’élimination des inégalités qui frappent les personnes handicapées dans la formation professionnelle, de même que l’égalité des chances et l’intégration des étrangers;
+- d. la perméabilité des types et des filières de formation au sein de la formation professionnelle ainsi qu’entre la formation professionnelle et les autres secteurs du système éducatif;
+- e. la transparence du système de formation professionnelle.
 
-b.
+###### Art. 4 Développement de la formation professionnelle
 
-un système de formation professionnelle qui serve la compétitivité des
-entreprises;
+<sup>1</sup> La Confédération encourage le développement de la formation professionnelle en apportant son soutien à des études, à des projets pilotes, à la recherche sur la formation professionnelle et à la mise en place de structures porteuses dans les nouveaux domaines de la formation professionnelle.
 
-c.
+<sup>2</sup> Elle est elle-même active dans ces domaines lorsque le développement de la formation professionnelle le demande.
 
-l’égalité des chances de formation sur le plan social et à l’échelle régionale,
-l’égalité effective entre les sexes de même que l’élimination des inégalités
-qui frappent les personnes handicapées dans la formation professionnelle.
+<sup>3</sup> S’agissant de projets pilotes, le Conseil fédéral peut, au besoin et d’entente avec les cantons et les organisations concernées du monde du travail, déroger temporairement à la présente loi.
 
-d.
+<sup>4</sup> La qualité et l’indépendance de la recherche en formation professionnelle doivent être garanties par des institutions qualifiées.
 
-la perméabilité des types et des filières de formation au sein de la formation
-professionnelle ainsi qu’entre la formation professionnelle et les autres secteurs du système éducatif;
-
-e.
-
-la transparence du système de formation professionnelle.
-
-Art. 4
-
-Développement de la formation professionnelle
-
-1 La Confédération encourage le développement de la formation professionnelle en
-
-apportant son soutien à des études, à des projets pilotes, à la recherche sur la formation professionnelle et à la mise en place de structures porteuses dans les nouveaux
-domaines de la formation professionnelle.
-2 Elle est elle-même active dans ces domaines lorsque le développement de la for-
-
-mation professionnelle le demande.
-3 S’agissant de projets pilotes, le Conseil fédéral peut, au besoin et d’entente avec les
-
-cantons et les organisations concernées du monde du travail, déroger temporairement à la présente loi.
-4 La qualité et l’indépendance de la recherche en formation professionnelle doivent
-
-être garanties par des institutions qualifiées.
-
-2
-
-Formation professionnelle. LF
-
-Art. 5
-
-412.10
-
-Information, documentation et moyens didactiques
+###### Art. 5 Information, documentation et moyens didactiques
 
 La Confédération encourage:
-a.
 
-l’information et la documentation qui sont d’intérêt national ou intéressent
-toute une région linguistique;
+- a. l’information et la documentation qui sont d’intérêt national ou intéressent toute une région linguistique;
+- b. la création de moyens didactiques destinés aux minorités linguistiques.
 
-b.
+###### Art. 6 Compréhension et échanges entre les communautés linguistiques
 
-la création de moyens didactiques destinés aux minorités linguistiques.
+<sup>1</sup> Dans le secteur de la formation professionnelle, la Confédération peut encourager les mesures qui favorisent la compréhension et les échanges entre les communautés linguistiques.
 
-Art. 6
+<sup>2</sup>
 
-Compréhension et échanges entre les communautés linguistiques
+Elle peut notamment encourager:
 
-1 Dans le secteur de la formation professionnelle, la Confédération peut encourager
+- a. le plurilinguisme individuel, en veillant en particulier à la diversité des langues d’enseignement ainsi qu’à la formation des enseignants sur le plan linguistique;
+- b. les échanges d’enseignants et de personnes en formation entre les régions linguistiques, s’ils sont soutenus par les cantons, les organisations du monde du travail ou les entreprises.
 
-les mesures qui favorisent la compréhension et les échanges entre les communautés
-linguistiques.
-2 Elle peut notamment encourager:
-
-a.
-
-le plurilinguisme individuel, en veillant en particulier à la diversité des langues d’enseignement ainsi qu’à la formation des enseignants sur le plan linguistique;
-
-b.
-
-les échanges d’enseignants et de personnes en formation entre les régions
-linguistiques, s’ils sont soutenus par les cantons, les organisations du monde
-du travail ou les entreprises.
-
-Art. 7
-
-Groupes et régions défavorisés
+###### Art. 7 Groupes et régions défavorisés
 
 La Confédération peut encourager des mesures dans le domaine de la formation professionnelle en faveur des groupes et des régions défavorisés.
-Art. 8
 
-Développement de la qualité
+###### Art. 8 Développement de la qualité
 
-1 Les prestataires de la formation professionnelle assurent le développement de la
+<sup>1</sup> Les prestataires de la formation professionnelle assurent le développement de la qualité.
 
-qualité.
-2 La Confédération encourage le développement de la qualité, établit des normes de
+<sup>2</sup> La Confédération encourage le développement de la qualité, établit des normes de qualité et en surveille le respect.
 
-qualité et en surveille le respect.
-Art. 9
+###### Art. 9 Encouragement de la perméabilité
 
-Encouragement de la perméabilité
+<sup>1</sup> Les prescriptions sur la formation professionnelle garantissent la plus grande perméabilité possible au sein de la formation professionnelle ainsi qu’entre la formation professionnelle et les autres secteurs du système éducatif.
 
-1 Les prescriptions sur la formation professionnelle garantissent la plus grande per-
+<sup>2</sup> Les expériences, professionnelles ou non, la formation spécialisée et la culture générale acquises en dehors des filières habituelles sont dûment prises en compte.
 
-méabilité possible au sein de la formation professionnelle ainsi qu’entre la formation
-professionnelle et les autres secteurs du système éducatif.
-2 Les expériences, professionnelles ou non, la formation spécialisée et la culture
-générale acquises en dehors des filières habituelles sont dûment prises en compte.
-
-Art. 10
-
-Droits des personnes en formation d’être consultées
+###### Art. 10 Droits des personnes en formation d’être consultées
 
 Les prestataires de la formation à la pratique professionnelle et de la formation scolaire accordent aux personnes en formation le droit d’être consultées.
 
-3
+###### Art. 11 Prix des prestations
 
-412.10
-Art. 11
+<sup>1</sup> Les prestataires privés de la formation professionnelle ne doivent pas subir de distorsion de concurrence injustifiée du fait de mesures prises en application de la présente loi.
 
-Formation professionnelle
+<sup>2</sup> Les prestataires du secteur public qui, dans le domaine de la formation continue à des fins professionnelles, entrent en concurrence avec les prestataires non subventionnés du secteur privé alignent le prix de leurs formations sur les prix du marché.
 
-Prix des prestations
+# Chapitre 2 Formation professionnelle initiale
 
-1 Les prestataires privés de la formation professionnelle ne doivent pas subir de dis-
+## Section 1 Dispositions générales
 
-torsion de concurrence injustifiée du fait de mesures prises en application de la présente loi.
-2 Les prestataires du secteur public qui, dans le domaine de la formation continue à
+###### Art. 12 Préparation à la formation professionnelle initiale
 
-des fins professionnelles, entrent en concurrence avec les prestataires non subventionnés du secteur privé alignent le prix de leurs formations sur les prix du marché.
+Les cantons prennent des mesures pour préparer à la formation professionnelle initiale les personnes qui, arrivées à la fin de la scolarité obligatoire, accusent un déficit de formation.
 
-Chapitre 2
-Section 1
+###### Art. 13 Déséquilibres sur le marché de la formation professionnelle initiale
 
-Formation professionnelle initiale
-Dispositions générales
+Le Conseil fédéral peut, dans le cadre des moyens disponibles, prendre des mesures de durée limitée pour corriger les déséquilibres qui se sont produits ou qui menacent de se produire sur le marché de la formation professionnelle initiale.
 
-Art. 12
+###### Art. 14 Contrat d’apprentissage
 
-Préparation à la formation professionnelle initiale
+<sup>1</sup> Les personnes qui commencent une formation et les prestataires de la formation à la pratique professionnelle concluent un contrat d’apprentissage. Ce contrat est régi par les dispositions y relatives du code des obligations[^4] (art. 344 à 346*a*), à moins que la présente loi n’en dispose autrement.
 
-Les cantons prennent des mesures pour préparer à la formation professionnelle initiale les personnes qui, arrivées à la fin de la scolarité obligatoire, accusent un déficit
-de formation.
-Art. 13
+<sup>2</sup> Le contrat est conclu au début de l’apprentissage et porte sur toute la durée de la formation. Il peut être conclu pour chaque partie de l’apprentissage si ce dernier a lieu successivement dans plusieurs entreprises.
 
-Déséquilibres sur le marché de la formation professionnelle initiale
+<sup>3</sup> Le contrat doit être approuvé par les autorités cantonales. Aucun émolument ne peut être prélevé pour cette approbation.
 
-Le Conseil fédéral peut, dans le cadre des moyens disponibles, prendre des mesures
-de durée limitée pour corriger les déséquilibres qui se sont produits ou qui menacent
-de se produire sur le marché de la formation professionnelle initiale.
-Art. 14
+<sup>4</sup> Si le contrat d’apprentissage est résilié, le prestataire de la formation doit en aviser immédiatement l’autorité cantonale et, le cas échéant, l’école professionnelle.
 
-Contrat d’apprentissage
+<sup>5</sup> Si l’entreprise formatrice ferme ses portes ou qu’elle n’assure plus la formation professionnelle initiale conformément aux prescriptions légales, l’autorité cantonale veille à ce que la formation initiale entamée puisse autant que possible être terminée normalement.
 
-1 Les personnes qui commencent une formation et les prestataires de la formation à
+<sup>6</sup> Les dispositions de la loi sont applicables à l’apprentissage même si les parties omettent de conclure un contrat, qu’elles ne soumettent pas le contrat à l’approbation de l’autorité cantonale ou qu’elles le lui soumettent tardivement.
 
-la pratique professionnelle concluent un contrat d’apprentissage. Ce contrat est régi
-par les dispositions y relatives du code des obligations3 (art. 344 à 346a), à moins
-que la présente loi n’en dispose autrement.
-2 Le contrat est conclu au début de l’apprentissage et porte sur toute la durée de la
+## Section 2 Structure
 
-formation. Il peut être conclu pour chaque partie de l’apprentissage si ce dernier a
-lieu successivement dans plusieurs entreprises.
-3 Le contrat doit être approuvé par les autorités cantonales. Aucun émolument ne
+###### Art. 15 Objet
 
-peut être prélevé pour cette approbation.
-4 Si le contrat d’apprentissage est résilié, le prestataire de la formation doit en aviser
+<sup>1</sup> La formation professionnelle initiale vise à transmettre et à faire acquérir les compétences, les connaissances et le savoir-faire (ci-après qualifications) indispensables à l’exercice d’une activité dans une profession, un champ professionnel ou un champ d’activité (ci-après activité professionnelle).
 
-immédiatement l’autorité cantonale et, le cas échéant, l’école professionnelle.
-5 Si l’entreprise formatrice ferme ses portes ou qu’elle n’assure plus la formation
+<sup>2</sup>
 
-professionnelle initiale conformément aux prescriptions légales, l’autorité cantonale
-veille à ce que la formation initiale entamée puisse autant que possible être terminée
-normalement.
+Elle permet notamment à la personne en formation d’acquérir:
 
-3
+- a. les qualifications spécifiques qui lui permettront d’exercer une activité professionnelle avec compétence et en toute sécurité;
+- b. la culture générale de base qui lui permettra d’accéder au monde du travail et d’y rester ainsi que de s’intégrer dans la société;
+- c. les connaissances et les compétences économiques, écologiques, sociales et culturelles qui lui permettront de contribuer au développement durable;
+- d. l’aptitude et la disponibilité à apprendre tout au long de sa vie, d’exercer son sens critique et de prendre des décisions.
 
-4
+<sup>3</sup> Elle fait suite à l’école obligatoire ou à une qualification équivalente. Le Conseil fédéral détermine les critères permettant de fixer l’âge minimum des personnes qui commencent une formation professionnelle initiale.
 
-RS 220
+<sup>4</sup> Les ordonnances sur la formation fixent les modalités de l’enseignement obligatoire dispensé dans une deuxième langue.
 
-Formation professionnelle. LF
+<sup>5</sup> L’éducation physique est régie par la loi du 17 juin 2011 sur l’encouragement du sport[^5].[^6]
 
-412.10
+###### Art. 16 Contenus, lieux de formation, responsabilités
 
-6 Les dispositions de la loi sont applicables à l’apprentissage même si les parties
+<sup>1</sup>
 
-omettent de conclure un contrat, qu’elles ne soumettent pas le contrat à l’approbation de l’autorité cantonale ou qu’elles le lui soumettent tardivement.
+La formation professionnelle initiale comprend:
 
-Section 2
+- a. une formation à la pratique professionnelle;
+- b. une formation scolaire composée d’une partie de culture générale et d’une partie spécifique à la profession;
+- c. des compléments à la formation à la pratique professionnelle et à la formation scolaire, là où l’exige l’apprentissage de la profession.
 
-Structure
+<sup>2</sup>
 
-Art. 15
+La formation professionnelle initiale se déroule en règle générale dans les lieux de formation suivants:
 
-Objet
+- a. dans l’entreprise formatrice, un réseau d’entreprises formatrices, une école de métiers, une école de commerce ou dans d’autres institutions accréditées à cette fin, pour ce qui concerne la formation à la pratique professionnelle;
+- b. dans une école professionnelle, pour ce qui concerne la formation générale et la formation spécifique à la profession;
+- c. dans les cours interentreprises et dans d’autres lieux de formation comparables, pour ce qui concerne les compléments à la formation à la pratique professionnelle et à la formation scolaire.
 
-1 La formation professionnelle initiale vise à transmettre et à faire acquérir les com-
+<sup>3</sup> Les parts de la formation selon l’al. 1, la manière dont elles sont organisées et leur répartition dans le temps sont fixées dans les ordonnances sur la formation en fonction de l’activité professionnelle et de ses exigences.
 
-pétences, les connaissances et le savoir-faire (ci-après qualifications) indispensables
-à l’exercice d’une activité dans une profession, un champ professionnel ou un champ
-d’activité (ci-après activité professionnelle).
-2 Elle permet notamment à la personne en formation d’acquérir:
+<sup>4</sup> La responsabilité à l’égard des personnes en formation est fonction du contrat d’apprentissage. En l’absence de contrat, la responsabilité est en règle générale déterminée en fonction du lieu de formation.
 
-a.
+<sup>5</sup> Pour atteindre les buts de la formation professionnelle initiale, les prestataires de la formation à la pratique professionnelle, de la formation scolaire et des cours interentreprises et d’autres lieux de formation collaborent.
 
-les qualifications spécifiques qui lui permettront d’exercer une activité professionnelle avec compétence et en toute sécurité;
+###### Art. 17 Types de formation et durée
 
-b.
+<sup>1</sup> La formation professionnelle initiale dure de deux à quatre ans.
 
-la culture générale de base qui lui permettra d’accéder au monde du travail et
-d’y rester ainsi que de s’intégrer dans la société;
+<sup>2</sup> La formation professionnelle initiale de deux ans s’achève en règle générale par un examen qui donne droit à l’attestation fédérale de formation professionnelle. Elle est organisée de sorte que les offres tiennent particulièrement compte des besoins individuels des personnes en formation.
 
-c.
+<sup>3</sup> La formation professionnelle initiale de trois ou quatre ans s’achève en règle générale par un examen de fin d’apprentissage qui donne droit au certificat fédéral de capacité.
 
-les connaissances et les compétences économiques, écologiques, sociales et
-culturelles qui lui permettront de contribuer au développement durable;
+<sup>4</sup> Le certificat fédéral de capacité et une attestation de formation générale approfondie donnent droit à la maturité professionnelle.
 
-d.
+<sup>5</sup> La formation professionnelle initiale peut aussi s’acquérir par une formation professionnelle non formelle, laquelle s’achève par une procédure de qualification.
 
-l’aptitude et la disponibilité à apprendre tout au long de sa vie, d’exercer son
-sens critique et de prendre des décisions.
+###### Art. 18 Prise en compte des besoins individuels
 
-3 Elle fait suite à l’école obligatoire ou à une qualification équivalente. Le Conseil
+<sup>1</sup> La durée de la formation professionnelle initiale peut être écourtée de manière appropriée pour les personnes qui ont beaucoup de facilité ou qui ont une formation préalable et prolongée pour les personnes qui ont des difficultés d’apprentissage ou qui présentent un handicap.
 
-fédéral détermine les critères permettant de fixer l’âge minimum des personnes qui
-commencent une formation professionnelle initiale.
-4 Les ordonnances sur la formation fixent les modalités de l’enseignement obliga-
+<sup>2</sup> Le Conseil fédéral édicte des dispositions particulières sur l’encadrement individuel spécialisé des personnes engagées dans une formation professionnelle initiale de deux ans qui ont des difficultés.
 
-toire dispensé dans une deuxième langue.
-5 L’éducation physique est régie par la loi du 17 juin 2011 sur l’encouragement du
+<sup>3</sup> La Confédération peut encourager l’encadrement professionnel individuel.
 
-sport4.5
-Art. 16
+###### Art. 19 Ordonnances sur la formation
 
-Contenus, lieux de formation, responsabilités
+<sup>1</sup> Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI)[^7] édicte des ordonnances portant sur la formation professionnelle initiale. Il le fait à la demande des organisations du monde du travail ou, au besoin, de son propre chef.
 
-1 La formation professionnelle initiale comprend:
+<sup>2</sup>
 
-4
-5
+Les ordonnances sur la formation fixent en particulier:
 
-a.
+- a. les activités faisant l’objet d’une formation professionnelle initiale et la durée de celle-ci;
+- b. les objectifs et les exigences de la formation à la pratique professionnelle;
+- c. les objectifs et les exigences de la formation scolaire;
+- d. l’étendue des contenus de la formation et les parts assumées par les lieux de formation;
+- e. les procédures de qualification, les certificats délivrés et les titres décernés.
 
-une formation à la pratique professionnelle;
+<sup>3</sup> Les procédures de qualification des formations non formelles se fondent sur les ordonnances correspondantes.
 
-b.
+<sup>4</sup> …[^8]
 
-une formation scolaire composée d’une partie de culture générale et d’une
-partie spécifique à la profession;
+## Section 3 Prestataires
 
-c.
+###### Art. 20 Prestataires de la formation à la pratique professionnelle
 
-des compléments à la formation à la pratique professionnelle et à la formation scolaire, là où l’exige l’apprentissage de la profession.
+<sup>1</sup> Les prestataires de la formation à la pratique professionnelle font en sorte que les personnes en formation acquièrent un maximum de compétences, qu’ils évaluent périodiquement.
 
-RS 415.0
-Nouvelle teneur selon l’art. 34 ch. 3 de la LF du 17 juin 2011 sur l’encouragement du
-sport, en vigueur depuis le 1er oct. 2012 (RO 2012 3953; FF 2009 7401).
+<sup>2</sup> Ils doivent avoir obtenu l’autorisation du canton pour former des apprentis; l’autorisation du canton ne fait l’objet d’aucun émolument.
 
-5
+###### Art. 21 Ecole professionnelle
 
-412.10
+<sup>1</sup> L’école professionnelle dispense la formation scolaire. Celle-ci comprend un enseignement professionnel et un enseignement de culture générale.
 
-Formation professionnelle
+<sup>2</sup>
 
-2 La formation professionnelle initiale se déroule en règle générale dans les lieux de
+L’école professionnelle a un mandat de formation qui lui est propre. Elle:
 
-formation suivants:
-a.
+- a. favorise l’épanouissement de la personnalité et les compétences sociales des personnes en formation en leur transmettant les connaissances théoriques de base nécessaires à l’exercice de leur profession ainsi qu’une bonne culture générale;
+- b. met en valeur les talents des personnes en formation et satisfait, par des offres adéquates, aux besoins de celles qui ont beaucoup de facilité comme de celles qui éprouvent des difficultés;
+- c. favorise l’égalité effective entre les sexes ainsi que l’élimination des désavantages que subissent les personnes handicapées en leur offrant des types et des programmes de formation adéquats.
 
-dans l’entreprise formatrice, un réseau d’entreprises formatrices, une école
-de métiers, une école de commerce ou dans d’autres institutions accréditées
-à cette fin, pour ce qui concerne la formation à la pratique professionnelle;
+<sup>3</sup> La fréquentation de l’école professionnelle est obligatoire.
 
-b.
+<sup>4</sup> L’école professionnelle peut aussi proposer des programmes de formation professionnelle supérieure et des programmes de formation continue à des fins professionnelles.
 
-dans une école professionnelle, pour ce qui concerne la formation générale
-et la formation spécifique à la profession;
+<sup>5</sup> L’école professionnelle peut, en collaboration avec les organisations du monde du travail et les entreprises, participer à la mise sur pied de cours interentreprises et d’autres lieux de formation comparables.
 
-c.
+<sup>6</sup> Elle peut assumer des tâches de coordination afin de promouvoir la collaboration des acteurs de la formation professionnelle.
 
-dans les cours interentreprises et dans d’autres lieux de formation comparables, pour ce qui concerne les compléments à la formation à la pratique professionnelle et à la formation scolaire.
+###### Art. 22 Offre d’écoles professionnelles
 
-3 Les parts de la formation selon l’al. 1, la manière dont elles sont organisées et leur
+<sup>1</sup> Les cantons où est dispensée la formation à la pratique professionnelle veillent à ce que l’offre d’écoles professionnelles réponde aux besoins.
 
-répartition dans le temps sont fixées dans les ordonnances sur la formation en fonction de l’activité professionnelle et de ses exigences.
-4 La responsabilité à l’égard des personnes en formation est fonction du contrat
+<sup>2</sup> L’enseignement obligatoire est gratuit.
 
-d’apprentissage. En l’absence de contrat, la responsabilité est en règle générale
-déterminée en fonction du lieu de formation.
-5 Pour atteindre les buts de la formation professionnelle initiale, les prestataires de la
-formation à la pratique professionnelle, de la formation scolaire et des cours interentreprises et d’autres lieux de formation collaborent.
+<sup>3</sup> Les personnes qui remplissent les conditions requises dans l’entreprise formatrice et à l’école professionnelle peuvent suivre des cours facultatifs sans qu’aucune retenue ne soit opérée sur leur salaire. La fréquentation de ces cours est décidée en accord avec l’entreprise. En cas de désaccord, le canton tranche.
 
-Art. 17
+<sup>4</sup> Si une personne en formation a besoin de cours d’appui pour réussir l’école professionnelle, celle-ci peut, avec son accord et celui de l’entreprise formatrice, ordonner qu’elle suive de tels cours. En cas de désaccord, le canton tranche. La fréquentation de ces cours n’entraîne aucune retenue sur le salaire.
 
-Types de formation et durée
+<sup>5</sup> Le SEFRI approuve, sur proposition des associations professionnelles, l’organisation de cours spécialisés intercantonaux lorsqu’une telle mesure est adaptée à l’objectif visé, qu’elle favorise la disponibilité des entreprises formatrices, qu’elle n’engendre pas de surcoûts excessifs et qu’elle n’occasionne pas de préjudices majeurs pour les participants.
 
-1 La formation professionnelle initiale dure de deux à quatre ans.
-2 La formation professionnelle initiale de deux ans s’achève en règle générale par un
+###### Art. 23 Cours interentreprises et autres lieux de formation comparables
 
-examen qui donne droit à l’attestation fédérale de formation professionnelle. Elle est
-organisée de sorte que les offres tiennent particulièrement compte des besoins individuels des personnes en formation.
-3 La formation professionnelle initiale de trois ou quatre ans s’achève en règle géné-
+<sup>1</sup> Les cours interentreprises et les autres lieux comparables visent à transmettre et à faire acquérir un savoir-faire de base. Ils complètent la pratique professionnelle et la formation scolaire lorsque la future activité professionnelle l’exige.
 
-rale par un examen de fin d’apprentissage qui donne droit au certificat fédéral de
-capacité.
-4 Le certificat fédéral de capacité et une attestation de formation générale approfon-
+<sup>2</sup> Les cantons veillent, avec le concours des organisations du monde du travail, à ce que l’offre de cours interentreprises et d’autres lieux de formation comparables soit suffisante.
 
-die donnent droit à la maturité professionnelle.
-5 La formation professionnelle initiale peut aussi s’acquérir par une formation pro-
+<sup>3</sup> La fréquentation des cours interentreprises est obligatoire. Les cantons peuvent, à la demande d’un prestataire de la formation à la pratique professionnelle, déroger à cette obligation si les personnes en formation suivent un enseignement équivalent dans le centre de formation d’une entreprise ou dans une école de métiers.
 
-fessionnelle non formelle, laquelle s’achève par une procédure de qualification.
-Art. 18
+<sup>4</sup> Tout organisateur de cours interentreprises ou d’offres comparables peut exiger des entreprises formatrices ou des établissements de formation une contribution adéquate aux frais. Pour éviter les distorsions de la concurrence, les organisations du monde du travail qui proposent de tels cours peuvent exiger une contribution plus élevée des entreprises qui ne leur sont pas affiliées.
 
-Prise en compte des besoins individuels
+<sup>5</sup> Le Conseil fédéral fixe les conditions et le montant de ces contributions.
 
-1 La durée de la formation professionnelle initiale peut être écourtée de manière
+## Section 4 Surveillance
 
-appropriée pour les personnes qui ont beaucoup de facilité ou qui ont une formation
-préalable et prolongée pour les personnes qui ont des difficultés d’apprentissage ou
-qui présentent un handicap.
+###### Art. 24
 
-6
+<sup>1</sup> Les cantons veillent à assurer la surveillance de la formation professionnelle initiale.
 
-Formation professionnelle. LF
+<sup>2</sup> L’encadrement, l’accompagnement des parties aux contrats d’apprentissage et la coordination des activités des partenaires de la formation professionnelle initiale font partie de la surveillance.
 
-412.10
+<sup>3</sup>
 
-2 Le Conseil fédéral édicte des dispositions particulières sur l’encadrement indivi-
+Font de surcroît l’objet de la surveillance notamment:
 
-duel spécialisé des personnes engagées dans une formation professionnelle initiale
-de deux ans qui ont des difficultés.
-3 La Confédération peut encourager l’encadrement professionnel individuel.
+- a. la qualité de la formation à la pratique professionnelle, y compris celle de la formation dispensée dans les cours interentreprises et d’autres lieux de formation comparables;
+- b. la qualité de la formation scolaire;
+- c. les examens et les autres procédures de qualification;
+- d. le respect des dispositions légales du contrat d’apprentissage;
+- e. le respect du contrat d’apprentissage par les parties.
 
-Art. 19
+<sup>4</sup>
 
-Ordonnances sur la formation
+Sur proposition commune du prestataire de la formation professionnelle et de la personne en formation, le canton arrête des décisions portant sur:
 
-1 Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI)6
+- a. l’équivalence des formations professionnelles non formelles visées à l’art. 17, al. 5;
+- b. les cas visés à l’art. 18, al. 1.
 
-édicte des ordonnances portant sur la formation professionnelle initiale. Il le fait à la
-demande des organisations du monde du travail ou, au besoin, de son propre chef.
-2 Les ordonnances sur la formation fixent en particulier:
+<sup>5</sup>
 
-a.
+Dans le cadre de la surveillance, les cantons peuvent notamment:
 
-les activités faisant l’objet d’une formation professionnelle initiale et la
-durée de celle-ci;
+- a. exiger la rétrocession, partielle ou totale, des montants qu’ils ont transmis à des tiers en vertu de l’art. 52, al. 2, 2<sup>e</sup> phrase;
+- b. annuler un contrat d’apprentissage.
 
-b.
+## Section 5 Maturité professionnelle fédérale
 
-les objectifs et les exigences de la formation à la pratique professionnelle;
+###### Art. 25
 
-c.
+<sup>1</sup> La maturité professionnelle fédérale rend son titulaire apte à suivre des études dans une haute école spécialisée.
 
-les objectifs et les exigences de la formation scolaire;
+<sup>2</sup> La formation générale approfondie visée à l’art. 17, al. 4, peut également être acquise après l’obtention du certificat fédéral de capacité.
 
-d.
+<sup>3</sup> Les cantons veillent à ce que l’enseignement menant à la maturité professionnelle réponde aux besoins.
 
-l’étendue des contenus de la formation et les parts assumées par les lieux de
-formation;
+<sup>4</sup> L’enseignement menant à la maturité professionnelle dispensé dans les écoles publiques est gratuit. La Confédération et les cantons peuvent soutenir les prestataires privés.
 
-e.
+<sup>5</sup> Le Conseil fédéral réglemente la maturité professionnelle.
 
-les procédures de qualification, les certificats délivrés et les titres décernés.
+# Chapitre 3 Formation professionnelle supérieure
 
-3 Les procédures de qualification des formations non formelles se fondent sur les
+###### Art. 26 Objet
 
-ordonnances correspondantes.
-4 …7
+<sup>1</sup> La formation professionnelle supérieure vise à transmettre et à faire acquérir, au niveau tertiaire, les qualifications indispensables à l’exercice d’une activité professionnelle complexe ou impliquant des responsabilités élevées.
 
-Section 3
+<sup>2</sup> Elle présuppose l’acquisition d’un certificat fédéral de capacité, d’une formation scolaire générale supérieure ou d’une qualification équivalente.
 
-Prestataires
-
-Art. 20
-
-Prestataires de la formation à la pratique professionnelle
-
-1 Les prestataires de la formation à la pratique professionnelle font en sorte que les
-
-personnes en formation acquièrent un maximum de compétences, qu’ils évaluent
-périodiquement.
-2 Ils doivent avoir obtenu l’autorisation du canton pour former des apprentis; l’auto-
-
-risation du canton ne fait l’objet d’aucun émolument.
-Art. 21
-
-Ecole professionnelle
-
-1 L’école
-
-professionnelle dispense la formation scolaire. Celle-ci comprend un
-enseignement professionnel et un enseignement de culture générale.
-
-6
-
-7
-
-Nouvelle expression selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des
-départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte
-de cette mod. dans tout le texte.
-Introduit par l’art. 21 ch. 2 de la loi du 18 juin 2004 sur les publications officielles
-(RO 2004 4929; FF 2003 7047). Abrogé par le ch. 4 de l’annexe à la LF du 26 sept. 2014,
-avec effet au 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-
-7
-
-412.10
-
-Formation professionnelle
-
-2 L’école professionnelle a un mandat de formation qui lui est propre. Elle:
-
-a.
-
-favorise l’épanouissement de la personnalité et les compétences sociales des
-personnes en formation en leur transmettant les connaissances théoriques de
-base nécessaires à l’exercice de leur profession ainsi qu’une bonne culture
-générale;
-
-b.
-
-met en valeur les talents des personnes en formation et satisfait, par des
-offres adéquates, aux besoins de celles qui ont beaucoup de facilité comme
-de celles qui éprouvent des difficultés;
-
-c.
-
-favorise l’égalité effective entre les sexes ainsi que l’élimination des désavantages que subissent les personnes handicapées en leur offrant des types et
-des programmes de formation adéquats.
-
-3 La fréquentation de l’école professionnelle est obligatoire.
-4 L’école professionnelle peut aussi proposer des programmes de formation profes-
-
-sionnelle supérieure et des programmes de formation continue à des fins professionnelles.
-5 L’école professionnelle peut, en collaboration avec les organisations du monde du
-
-travail et les entreprises, participer à la mise sur pied de cours interentreprises et
-d’autres lieux de formation comparables.
-6 Elle peut assumer des tâches de coordination afin de promouvoir la collaboration
-
-des acteurs de la formation professionnelle.
-Art. 22
-
-Offre d’écoles professionnelles
-
-1 Les cantons où est dispensée la formation à la pratique professionnelle veillent à ce
-
-que l’offre d’écoles professionnelles réponde aux besoins.
-2 L’enseignement obligatoire est gratuit.
-3 Les personnes qui remplissent les conditions requises dans l’entreprise formatrice
-
-et à l’école professionnelle peuvent suivre des cours facultatifs sans qu’aucune retenue ne soit opérée sur leur salaire. La fréquentation de ces cours est décidée en
-accord avec l’entreprise. En cas de désaccord, le canton tranche.
-4 Si une personne en formation a besoin de cours d’appui pour réussir l’école profes-
-
-sionnelle, celle-ci peut, avec son accord et celui de l’entreprise formatrice, ordonner
-qu’elle suive de tels cours. En cas de désaccord, le canton tranche. La fréquentation
-de ces cours n’entraîne aucune retenue sur le salaire.
-5 Le
-
-SEFRI approuve, sur proposition des associations professionnelles, l’organisation de cours spécialisés intercantonaux lorsqu’une telle mesure est adaptée à
-l’objectif visé, qu’elle favorise la disponibilité des entreprises formatrices, qu’elle
-n’engendre pas de surcoûts excessifs et qu’elle n’occasionne pas de préjudices
-majeurs pour les participants.
-
-8
-
-Formation professionnelle. LF
-
-Art. 23
-
-412.10
-
-Cours interentreprises et autres lieux de formation comparables
-
-1 Les cours interentreprises et les autres lieux comparables visent à transmettre et à
-
-faire acquérir un savoir-faire de base. Ils complètent la pratique professionnelle et la
-formation scolaire lorsque la future activité professionnelle l’exige.
-2 Les cantons veillent, avec le concours des organisations du monde du travail, à ce
-
-que l’offre de cours interentreprises et d’autres lieux de formation comparables soit
-suffisante.
-3 La fréquentation des cours interentreprises est obligatoire. Les cantons peuvent, à
-
-la demande d’un prestataire de la formation à la pratique professionnelle, déroger à
-cette obligation si les personnes en formation suivent un enseignement équivalent
-dans le centre de formation d’une entreprise ou dans une école de métiers.
-4 Tout organisateur de cours interentreprises ou d’offres comparables peut exiger des
-
-entreprises formatrices ou des établissements de formation une contribution adéquate aux frais. Pour éviter les distorsions de la concurrence, les organisations du
-monde du travail qui proposent de tels cours peuvent exiger une contribution plus
-élevée des entreprises qui ne leur sont pas affiliées.
-5 Le Conseil fédéral fixe les conditions et le montant de ces contributions.
-
-Section 4
-
-Surveillance
-
-Art. 24
-1 Les cantons veillent à assurer la surveillance de la formation professionnelle ini-
-
-tiale.
-2 L’encadrement, l’accompagnement des parties aux contrats d’apprentissage et la
-
-coordination des activités des partenaires de la formation professionnelle initiale
-font partie de la surveillance.
-3 Font de surcroît l’objet de la surveillance notamment:
-
-a.
-
-la qualité de la formation à la pratique professionnelle, y compris celle de la
-formation dispensée dans les cours interentreprises et d’autres lieux de formation comparables;
-
-b.
-
-la qualité de la formation scolaire;
-
-c.
-
-les examens et les autres procédures de qualification;
-
-d.
-
-le respect des dispositions légales du contrat d’apprentissage;
-
-e.
-
-le respect du contrat d’apprentissage par les parties.
-
-4 Sur proposition commune du prestataire de la formation professionnelle et de la
-
-personne en formation, le canton arrête des décisions portant sur:
-a.
-
-l’équivalence des formations professionnelles non formelles visées à
-l’art. 17, al. 5;
-
-b.
-
-les cas visés à l’art. 18, al. 1.
-9
-
-412.10
-
-Formation professionnelle
-
-5 Dans le cadre de la surveillance, les cantons peuvent notamment:
-
-a.
-
-exiger la rétrocession, partielle ou totale, des montants qu’ils ont transmis à
-des tiers en vertu de l’art. 52, al. 2, 2e phrase;
-
-b.
-
-annuler un contrat d’apprentissage.
-
-Section 5
-
-Maturité professionnelle fédérale
-
-Art. 25
-1 La maturité professionnelle fédérale rend son titulaire apte à suivre des études dans
-
-une haute école spécialisée.
-2 La formation générale approfondie visée à l’art. 17, al. 4, peut également être
-
-acquise après l’obtention du certificat fédéral de capacité.
-3 Les cantons veillent à ce que l’enseignement menant à la maturité professionnelle
-
-réponde aux besoins.
-4 L’enseignement menant à la maturité professionnelle dispensé dans les écoles
-
-publiques est gratuit. La Confédération et les cantons peuvent soutenir les prestataires privés.
-5 Le Conseil fédéral réglemente la maturité professionnelle.
-
-Chapitre 3
-
-Formation professionnelle supérieure
-
-Art. 26
-
-Objet
-
-1 La formation professionnelle supérieure vise à transmettre et à faire acquérir, au
-
-niveau tertiaire, les qualifications indispensables à l’exercice d’une activité professionnelle complexe ou impliquant des responsabilités élevées.
-2 Elle présuppose l’acquisition d’un certificat fédéral de capacité, d’une formation
-
-scolaire générale supérieure ou d’une qualification équivalente.
-Art. 27
-
-Types
+###### Art. 27 Types
 
 La formation professionnelle supérieure s’acquiert:
 
-10
+- a. par un examen professionnel fédéral ou par un examen professionnel fédéral supérieur;
+- b. par une formation reconnue par la Confédération et dispensée par une école supérieure.
 
-a.
+###### Art. 28 Examens professionnels fédéraux et examens professionnels fédéraux supérieurs
 
-par un examen professionnel fédéral ou par un examen professionnel fédéral
-supérieur;
+<sup>1</sup> La personne qui souhaite se présenter aux examens professionnels fédéraux ou aux examens professionnels fédéraux supérieurs doit disposer d’une expérience professionnelle et de connaissances spécifiques dans le domaine concerné.
 
-b.
+<sup>2</sup> Les organisations du monde du travail compétentes définissent les conditions d’admission, le niveau exigé, les procédures de qualification, les certificats délivrés et les titres décernés. Elles tiennent compte des filières de formation qui font suite aux examens. Leurs prescriptions sont soumises à l’approbation du SEFRI. Elles sont publiées dans la Feuille fédérale sous la forme d’un renvoi au sens de l’art. 13, al. 1, let. g, et 3, de la loi du 18 juin 2004 sur les publications officielles[^9].[^10]
 
-par une formation reconnue par la Confédération et dispensée par une école
-supérieure.
+<sup>3</sup> Le Conseil fédéral fixe les conditions d’obtention de l’approbation et la procédure à suivre.
 
-Formation professionnelle. LF
+<sup>4</sup> Les cantons peuvent proposer des cours préparatoires.
 
-Art. 28
+###### Art. 29 Ecoles supérieures
 
-412.10
+<sup>1</sup> La personne qui souhaite être admise à suivre une formation reconnue par la Confédération et dispensée par une école supérieure doit disposer d’une expérience professionnelle dans le domaine concerné, à moins qu’une telle expérience ne soit intégrée dans la filière de formation.
 
-Examens professionnels fédéraux et examens professionnels
-fédéraux supérieurs
+<sup>2</sup> La formation à temps complet dure au moins deux ans, y compris les stages; la formation en marge d’une activité professionnelle dure au minimum trois ans.
 
-1 La personne qui souhaite se présenter aux examens professionnels fédéraux ou aux
+<sup>3</sup> En collaboration avec les organisations compétentes, le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^11] fixe des prescriptions minimales pour la reconnaissance par la Confédération des filières de formation et des cours post-diplôme proposés par les écoles supérieures. Ces prescriptions portent sur les conditions d’admission, le niveau exigé en fin d’études, les procédures de qualification, les certificats délivrés et les titres décernés.
 
-examens professionnels fédéraux supérieurs doit disposer d’une expérience professionnelle et de connaissances spécifiques dans le domaine concerné.
-2 Les
+<sup>4</sup> Les cantons peuvent proposer eux-mêmes des filières de formation.
 
-organisations du monde du travail compétentes définissent les conditions
-d’admission, le niveau exigé, les procédures de qualification, les certificats délivrés
-et les titres décernés. Elles tiennent compte des filières de formation qui font suite
-aux examens. Leurs prescriptions sont soumises à l’approbation du SEFRI. Elles
-sont publiées dans la Feuille fédérale sous la forme d’un renvoi au sens de l’art. 13,
-al. 1, let. g, et 3, de la loi du 18 juin 2004 sur les publications officielles8.9
+<sup>5</sup> Les cantons exercent la surveillance des écoles supérieures lorsqu’elles offrent des filières de formation reconnues par la Confédération.
 
-3 Le Conseil fédéral fixe les conditions d’obtention de l’approbation et la procédure
-à suivre.
-4 Les cantons peuvent proposer des cours préparatoires.
+# Chapitre 4 Formation continue à des fins professionnelles
 
-Art. 29
-
-Ecoles supérieures
-
-1 La personne qui souhaite être admise à suivre une formation reconnue par la Con-
-
-fédération et dispensée par une école supérieure doit disposer d’une expérience
-professionnelle dans le domaine concerné, à moins qu’une telle expérience ne soit
-intégrée dans la filière de formation.
-2 La formation à temps complet dure au moins deux ans, y compris les stages; la
-
-formation en marge d’une activité professionnelle dure au minimum trois ans.
-3 En collaboration avec les organisations compétentes, le Département fédéral de
-
-l’économie, de la formation et de la recherche (DEFR)10 fixe des prescriptions
-minimales pour la reconnaissance par la Confédération des filières de formation et
-des cours post-diplôme proposés par les écoles supérieures. Ces prescriptions portent
-sur les conditions d’admission, le niveau exigé en fin d’études, les procédures de
-qualification, les certificats délivrés et les titres décernés.
-4 Les cantons peuvent proposer eux-mêmes des filières de formation.
-5 Les cantons exercent la surveillance des écoles supérieures lorsqu’elles offrent des
-
-filières de formation reconnues par la Confédération.
-
-8
-9
-10
-
-RS 170.512
-Phrase introduite par l’art. 21 ch. 2 de la loi du 18 juin 2004 sur les publications
-officielles, en vigueur depuis le 1er janv. 2005 (RO 2004 4929; FF 2003 7047).
-Nouvelle expression selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte de cette
-mod. dans tout le texte.
-
-11
-
-412.10
-
-Formation professionnelle
-
-Chapitre 4
-
-Formation continue à des fins professionnelles
-
-Art. 30
-
-Objet
+###### Art. 30 Objet
 
 La formation continue à des fins professionnelles a pour but, dans un cadre structuré:
-a.
 
-de renouveler, d’approfondir et de compléter les qualifications professionnelles des participants et de leur permettre d’en acquérir de nouvelles;
+- a. de renouveler, d’approfondir et de compléter les qualifications professionnelles des participants et de leur permettre d’en acquérir de nouvelles;
+- b. d’améliorer leur flexibilité professionnelle.
 
-b.
-
-d’améliorer leur flexibilité professionnelle.
-
-Art. 31
-
-Offre de formation continue à des fins professionnelles
+###### Art. 31 Offre de formation continue à des fins professionnelles
 
 Les cantons veillent à ce que l’offre de formation continue à des fins professionnelles réponde aux besoins.
-Art. 32
 
-Mesures de la Confédération
+###### Art. 32 Mesures de la Confédération
 
-1 La Confédération encourage la formation continue à des fins professionnelles.
-2 Elle soutient notamment l’offre visant:
+<sup>1</sup> La Confédération encourage la formation continue à des fins professionnelles.
 
-a.
+<sup>2</sup>
 
-à permettre aux personnes dont la profession connaît des modifications
-structurelles de se maintenir dans la vie active;
+Elle soutient notamment l’offre visant:
 
-b.
+- a. à permettre aux personnes dont la profession connaît des modifications structurelles de se maintenir dans la vie active;
+- b. à faciliter la réinsertion professionnelle des personnes ayant temporairement réduit leur activité professionnelle ou l’ayant interrompue.
 
-à faciliter la réinsertion professionnelle des personnes ayant temporairement
-réduit leur activité professionnelle ou l’ayant interrompue.
+<sup>3</sup> Elle soutient de surcroît les mesures visant à promouvoir la coordination, la transparence et la qualité de l’offre de formation continue à des fins professionnelles.
 
-3 Elle soutient de surcroît les mesures visant à promouvoir la coordination, la trans-
+<sup>4</sup> Les cours de formation continue à des fins professionnelles qu’elle encourage doivent être coordonnés avec les mesures concernant le marché du travail prévues par la loi du 25 juin 1982 sur l’assurance-chômage[^12].
 
-parence et la qualité de l’offre de formation continue à des fins professionnelles.
-4 Les cours de formation continue à des fins professionnelles qu’elle encourage doi-
+# Chapitre 5 Procédures de qualification, certificats et titres
 
-vent être coordonnés avec les mesures concernant le marché du travail prévues par la
-loi du 25 juin 1982 sur l’assurance-chômage11.
+## Section 1 Dispositions générales
 
-Chapitre 5
-Section 1
+###### Art. 33 Examens et autres procédures de qualification
 
-Procédures de qualification, certificats et titres
-Dispositions générales
+Les qualifications professionnelles sont attestées par un examen global, par une combinaison d’examens partiels ou par d’autres procédures de qualification reconnues par le SEFRI.
 
-Art. 33
+###### Art. 34 Conditions relatives aux procédures de qualification
 
-Examens et autres procédures de qualification
+<sup>1</sup> Le Conseil fédéral fixe les conditions relatives aux procédures de qualification. Il en assure la qualité et la comparabilité. Les critères d’appréciation utilisés doivent être objectifs et transparents, et assurer l’égalité des chances.
 
-Les qualifications professionnelles sont attestées par un examen global, par une
-combinaison d’examens partiels ou par d’autres procédures de qualification reconnues par le SEFRI.
+<sup>2</sup> L’admission est indépendante du fait d’avoir suivi ou non une filière de formation déterminée. Le SEFRI règle les conditions d’admission aux procédures de qualification.
 
-11
+###### Art. 35 Encouragement des autres procédures de qualification
 
-12
+La Confédération peut encourager les organisations qui développent ou offrent d’autres procédures de qualification.
 
-RS 837.0
+###### Art. 36 Protection des titres
 
-Formation professionnelle. LF
+Seuls les titulaires d’un diplôme sanctionnant une formation professionnelle initiale ou une formation professionnelle supérieure sont habilités à se prévaloir du titre prévu par les prescriptions correspondantes.
 
-Art. 34
+## Section 2 Formation professionnelle initiale
 
-412.10
+###### Art. 37 Attestation fédérale de formation professionnelle
 
-Conditions relatives aux procédures de qualification
+<sup>1</sup> Reçoit l’attestation fédérale de formation professionnelle la personne qui a réussi l’examen sanctionnant la formation professionnelle initiale de deux ans ou qui a suivi avec succès une procédure de qualification équivalente.
 
-1 Le Conseil fédéral fixe les conditions relatives aux procédures de qualification. Il
+<sup>2</sup> L’attestation fédérale de formation professionnelle est délivrée par les autorités cantonales.
 
-en assure la qualité et la comparabilité. Les critères d’appréciation utilisés doivent
-être objectifs et transparents, et assurer l’égalité des chances.
-2 L’admission est indépendante du fait d’avoir suivi ou non une filière de formation
+###### Art. 38 Certificat fédéral de capacité
 
-déterminée. Le SEFRI règle les conditions d’admission aux procédures de qualification.
-Art. 35
+<sup>1</sup> Reçoit le certificat fédéral de capacité la personne qui a réussi l’examen de fin d’apprentissage ou qui a suivi avec succès une procédure de qualification équivalente.
 
-Encouragement des autres procédures de qualification
+<sup>2</sup> Le certificat fédéral de capacité est délivré par les autorités cantonales.
 
-La Confédération peut encourager les organisations qui développent ou offrent
-d’autres procédures de qualification.
-Art. 36
+###### Art. 39 Certificat fédéral de maturité professionnelle
 
-Protection des titres
+<sup>1</sup> Reçoit le certificat fédéral de maturité professionnelle le titulaire d’un certificat fédéral de capacité qui a réussi l’examen de maturité professionnelle reconnu par la Confédération ou qui a suivi avec succès une procédure de qualification équivalente.
 
-Seuls les titulaires d’un diplôme sanctionnant une formation professionnelle initiale
-ou une formation professionnelle supérieure sont habilités à se prévaloir du titre
-prévu par les prescriptions correspondantes.
+<sup>2</sup> …[^13]
 
-Section 2
+<sup>3</sup> Les cantons veillent à ce que les examens de maturité professionnelle aient lieu et délivrent les certificats. La Confédération peut elle aussi, à titre complémentaire, organiser de tels examens.
 
-Formation professionnelle initiale
+###### Art. 40 Procédures de qualification
 
-Art. 37
+<sup>1</sup> Les cantons veillent à ce que les procédures de qualification aient lieu.
 
-Attestation fédérale de formation professionnelle
+<sup>2</sup> Le SEFRI peut charger les organisations du monde du travail qui en font la demande de les effectuer pour certaines régions ou pour l’ensemble du pays.
 
-1 Reçoit l’attestation fédérale de formation professionnelle la personne qui a réussi
+###### Art. 41 Emoluments
 
-l’examen sanctionnant la formation professionnelle initiale de deux ans ou qui a
-suivi avec succès une procédure de qualification équivalente.
-2 L’attestation fédérale de formation professionnelle est délivrée par les autorités
+<sup>1</sup> Aucun émolument ne peut être exigé des prestataires de la formation à la pratique professionnelle ni des candidats à l’obtention d’une attestation fédérale de formation professionnelle, d’un certificat fédéral de capacité ou d’un certificat fédéral de maturité professionnelle.
 
-cantonales.
-Art. 38
+<sup>2</sup> Un émolument peut être exigé des personnes qui, sans motif valable, ne se présentent pas à l’examen, s’en retirent ou le repassent.
 
-Certificat fédéral de capacité
+## Section 3 Formation professionnelle supérieure
 
-1 Reçoit le certificat fédéral de capacité la personne qui a réussi l’examen de fin
+###### Art. 42 Examens professionnels fédéraux et examens professionnels fédéraux supérieurs
 
-d’apprentissage ou qui a suivi avec succès une procédure de qualification équivalente.
-2 Le certificat fédéral de capacité est délivré par les autorités cantonales.
+<sup>1</sup> Les examens professionnels fédéraux et les examens professionnels fédéraux supérieurs sont régis par les prescriptions afférentes (art. 28, al. 2).
 
-Art. 39
+<sup>2</sup> La Confédération exerce la surveillance des examens professionnels fédéraux et des examens professionnels fédéraux supérieurs.
 
-Certificat fédéral de maturité professionnelle
+###### Art. 43 Brevet et diplôme; inscription au registre
 
-1 Reçoit le certificat fédéral de maturité professionnelle le titulaire d’un certificat
+<sup>1</sup> Le brevet est décerné à la personne qui a réussi l’examen professionnel fédéral. Le diplôme est décerné à la personne qui a réussi l’examen professionnel fédéral supérieur.
 
-fédéral de capacité qui a réussi l’examen de maturité professionnelle reconnu par la
-Confédération ou qui a suivi avec succès une procédure de qualification équivalente.
-2 …12
-12
+<sup>2</sup> Le brevet et le diplôme sont délivrés par le SEFRI.
 
-Abrogé par le ch. II 2 de l’annexe à la L du 30 sept. 2011 sur l’encouragement et la
-coordination des hautes écoles, avec effet au 1er janv. 2015 (RO 2014 4103;
-FF 2009 4067).
+<sup>3</sup> Le SEFRI tient un registre public des noms des titulaires d’un brevet ou d’un diplôme.
 
-13
+###### Art. 44 Ecoles supérieures
 
-412.10
+<sup>1</sup> La personne qui a réussi l’examen ou suivi avec succès une procédure de qualification équivalente dans une école supérieure obtient un diplôme de l’école.
 
-Formation professionnelle
+<sup>2</sup> La procédure d’examen et la procédure de qualification équivalente sont régies par les prescriptions minimales prévues à l’art. 29, al. 3.
 
-3 Les cantons veillent à ce que les examens de maturité professionnelle aient lieu et
+# Chapitre 6 Formation des responsables de la formation professionnelle
 
-délivrent les certificats. La Confédération peut elle aussi, à titre complémentaire,
-organiser de tels examens.
-Art. 40
+###### Art. 45 Formateurs
 
-Procédures de qualification
+<sup>1</sup> Les formateurs sont des personnes qui, dans le cadre de la formation professionnelle initiale, dispensent la formation à la pratique professionnelle.
 
-1 Les cantons veillent à ce que les procédures de qualification aient lieu.
-2 Le SEFRI peut charger les organisations du monde du travail qui en font la de-
+<sup>2</sup> Les formateurs disposent d’une formation qualifiée dans leur spécialité professionnelle et justifient d’un savoir-faire pédagogique, méthodologique et didactique adéquat.
 
-mande de les effectuer pour certaines régions ou pour l’ensemble du pays.
-Art. 41
+<sup>3</sup> Le Conseil fédéral fixe les exigences minimales de la formation des formateurs.
 
-Emoluments
+<sup>4</sup> Les cantons veillent à assurer la formation des formateurs.
 
-1 Aucun émolument ne peut être exigé des prestataires de la formation à la pratique
+###### Art. 46 Enseignants
 
-professionnelle ni des candidats à l’obtention d’une attestation fédérale de formation
-professionnelle, d’un certificat fédéral de capacité ou d’un certificat fédéral de maturité professionnelle.
-2 Un émolument peut être exigé des personnes qui, sans motif valable, ne se présen-
+<sup>1</sup> Les enseignants de la formation professionnelle initiale, de la formation professionnelle supérieure et de la formation continue à des fins professionnelles disposent d’une formation spécifique dans leur spécialité et d’une formation pédagogique, méthodologique et didactique.
 
-tent pas à l’examen, s’en retirent ou le repassent.
+<sup>2</sup> Le Conseil fédéral fixe les exigences minimales de la formation des enseignants.
 
-Section 3
+###### Art. 47 Autres responsables de la formation professionnelle
 
-Formation professionnelle supérieure
+La Confédération peut offrir des cours de formation aux autres responsables de la formation professionnelle tels que les experts aux examens ou les autres personnes travaillant dans la formation professionnelle.
 
-Art. 42
+###### Art. 48 Encouragement de la formation pédagogique des enseignants; Institut fédéral des hautes études en formation professionnelle (institut)[^14]
 
-Examens professionnels fédéraux et examens professionnels
-fédéraux supérieurs
+<sup>1</sup> La Confédération encourage la pédagogie professionnelle.
 
-1 Les examens professionnels fédéraux et les examens professionnels fédéraux supé-
+<sup>2</sup>
 
-rieurs sont régis par les prescriptions afférentes (art. 28, al. 2).
-2 La Confédération exerce la surveillance des examens professionnels fédéraux et
+A cet effet, elle entretient un institut de niveau haute école chargé:
 
-des examens professionnels fédéraux supérieurs.
-Art. 43
+- a. d’assurer la formation et la formation continue des responsables de la formation professionnelle, notamment des enseignants, lorsque la compétence n’en appartient pas aux cantons;
+- b. de faire de la recherche, de mener des études et des projets pilotes et de fournir des prestations de services dans le domaine de la formation professionnelle et de la formation continue à des fins professionnelles.
 
-Brevet et diplôme; inscription au registre
+<sup>3</sup> Le Conseil fédéral peut charger l’institut d’autres tâches d’intérêt national.
 
-1 Le brevet est décerné à la personne qui a réussi l’examen professionnel fédéral. Le
+<sup>4</sup> Le Conseil fédéral réglemente l’institut. Il le scinde en antennes régionales de manière à tenir compte des besoins des cantons et des régions linguistiques.
 
-diplôme est décerné à la personne qui a réussi l’examen professionnel fédéral supérieur.
-2 Le brevet et le diplôme sont délivrés par le SEFRI.
-3 Le SEFRI tient un registre public des noms des titulaires d’un brevet ou d’un
+<sup>5</sup> Le compte, le budget et la planification financière de l’institut sont régis par la loi fédérale du 6 octobre 1989 sur les finances de la Confédération[^15]. Le Conseil fédéral peut, dans des cas particuliers, prévoir des dérogations pour autant que les tâches de l’institut le justifient.
 
-diplôme.
-Art. 44
+<sup>6</sup> Un émolument peut être exigé pour les offres de formation et les prestations de l’institut. Le Conseil fédéral édicte les dispositions d’exécution.
 
-Ecoles supérieures
+<sup>7</sup> Le Conseil fédéral peut, en collaboration avec les cantons, créer une institution remplaçant l’institut ou le complétant ou reconnaître des institutions existantes.
 
-1 La personne qui a réussi l’examen ou suivi avec succès une procédure de qualifi-
+<sup>8</sup> L’institut collabore avec des établissements de formation appropriés.
 
-cation équivalente dans une école supérieure obtient un diplôme de l’école.
-2 La procédure d’examen et la procédure de qualification équivalente sont régies par
+###### Art. 48a[^16] Prestations commerciales
 
-les prescriptions minimales prévues à l’art. 29, al. 3.
+<sup>1</sup>
 
-14
+L’institut peut fournir des prestations commerciales à des tiers pour autant que ces prestations remplissent les conditions suivantes:
 
-Formation professionnelle. LF
+- a. elles sont liées étroitement à ses tâches principales;
+- b. elles n’entravent pas l’exécution de ses tâches principales;
+- c. elles n’exigent pas d’importantes ressources matérielles et humaines supplémentaires.
 
-412.10
+<sup>2</sup> Les prestations commerciales sont fournies à des prix permettant au moins de couvrir les coûts calculés sur la base d’une comptabilité analytique. Le DEFR peut autoriser des dérogations pour certaines prestations à condition qu’elles n’entrent pas en concurrence avec le secteur privé.
 
-Chapitre 6
-Formation des responsables de la formation professionnelle
-Art. 45
+# Chapitre 7 Orientation professionnelle, universitaire et de carrière
 
-Formateurs
+###### Art. 49 Principe
 
-1 Les formateurs sont des personnes qui, dans le cadre de la formation profession-
+<sup>1</sup> L’orientation professionnelle, universitaire et de carrière a pour but d’aider les jeunes et les adultes à choisir une voie professionnelle ou une formation supérieure, ou à établir un plan de carrière.
 
-nelle initiale, dispensent la formation à la pratique professionnelle.
-2 Les formateurs disposent d’une formation qualifiée dans leur spécialité profession-
+<sup>2</sup> Elle consiste en un service d’information et un service d’orientation personnalisée.
 
-nelle et justifient d’un savoir-faire pédagogique, méthodologique et didactique adéquat.
-3 Le Conseil fédéral fixe les exigences minimales de la formation des formateurs.
-4 Les cantons veillent à assurer la formation des formateurs.
+###### Art. 50 Qualification des conseillers d’orientation professionnelle
 
-Art. 46
+<sup>1</sup> Les conseillers d’orientation professionnelle, universitaire et de carrière auront suivi avec succès une formation spécialisée reconnue par la Confédération.
 
-Enseignants
+<sup>2</sup> Le Conseil fédéral fixe les exigences minimales pour la reconnaissance des filières de formation.
 
-1 Les enseignants de la formation professionnelle initiale, de la formation profes-
+###### Art. 51 Tâches des cantons
 
-sionnelle supérieure et de la formation continue à des fins professionnelles disposent
-d’une formation spécifique dans leur spécialité et d’une formation pédagogique,
-méthodologique et didactique.
-2 Le Conseil fédéral fixe les exigences minimales de la formation des enseignants.
+<sup>1</sup> Les cantons veillent à offrir un service d’orientation professionnelle, universitaire et de carrière.
 
-Art. 47
+<sup>2</sup> Ils veillent à coordonner l’orientation professionnelle, universitaire et de carrière avec les mesures relatives au marché du travail prévues par la loi du 25 juin 1982 sur l’assurance-chômage[^17].
 
-Autres responsables de la formation professionnelle
+# Chapitre 8 Participation de la Confédération aux coûts de la formation professionnelle; fonds en faveur de la formation professionnelle
 
-La Confédération peut offrir des cours de formation aux autres responsables de la
-formation professionnelle tels que les experts aux examens ou les autres personnes
-travaillant dans la formation professionnelle.
-Art. 48
+## Section 1 Participation de la Confédération aux coûts de la formation professionnelle
 
-Encouragement de la formation pédagogique des enseignants;
-Institut fédéral des hautes études en formation professionnelle
-(institut)13
+###### Art. 52 Principe
 
-1 La Confédération encourage la pédagogie professionnelle.
-2 A cet effet, elle entretient un institut de niveau haute école chargé:
+<sup>1</sup> La Confédération participe, de manière adéquate, dans le cadre des crédits accordés, aux coûts de la formation professionnelle résultant de l’application de la présente loi.
 
-a.
+<sup>2</sup> Elle verse l’essentiel de sa participation aux cantons sous la forme de forfaits; ceux-ci sont utilisés pour financer les tâches conformément à l’art. 53. Les cantons transmettent ces montants aux tiers concernés, au prorata des tâches dont ils les ont chargés.
 
-d’assurer la formation et la formation continue des responsables de la formation professionnelle, notamment des enseignants, lorsque la compétence
-n’en appartient pas aux cantons;
+<sup>3</sup>
 
-b.
+Elle verse le reste de sa participation:
 
-de faire de la recherche, de mener des études et des projets pilotes et de fournir des prestations de services dans le domaine de la formation professionnelle et de la formation continue à des fins professionnelles.
+- a. aux cantons et à des tiers pour qu’ils financent des projets de développement de la formation professionnelle et de développement de la qualité (art. 54);
+- b. aux cantons et à des tiers en contrepartie de prestations particulières d’intérêt public (art. 55);
+- c. à des tiers pour la tenue des examens professionnels fédéraux et des examens professionnels fédéraux supérieurs et pour soutenir des filières de formation dans les écoles supérieures (art. 56);
+- d.[^18] aux personnes ayant suivi des cours préparatoires aux examens professionnels fédéraux et aux examens professionnels fédéraux supérieurs (art. 56*a*).
 
-3 Le Conseil fédéral peut charger l’institut d’autres tâches d’intérêt national.
+###### Art. 53 Forfaits versés aux cantons
 
-13
+<sup>1</sup> Les forfaits versés aux cantons sont calculés principalement sur la base du nombre de personnes effectuant une formation professionnelle initiale. Ils tiennent compte en outre, de manière appropriée, du volume et du genre de l’offre de formation initiale et de formation professionnelle supérieure. Le Conseil fédéral peut retenir des critères supplémentaires.[^19]
 
-Nouvelle teneur selon le ch. 1 de l'annexe à la LF du 18 juin 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 5003; FF 2009 6525).
+<sup>2</sup>
 
-15
+Les forfaits sont versés aux cantons pour:
 
-412.10
+- a.
+  l’offre:
+  - 1. d’encadrement individuel spécialisé destiné aux personnes engagées dans une formation professionnelle initiale[^20] de deux ans (art. 18, al. 2),
+  - 2. de mesures préparant à la formation professionnelle initiale (art. 12),
+  - 3. d’écoles professionnelles (art. 21),
+  - 4. de cours interentreprises et de cours d’autres lieux de formation comparables (art. 23),
+  - 5. de cours de formation générale approfondie menant à la maturité professionnelle fédérale (art. 25),
+  - 6. de cours de préparation aux examens professionnels fédéraux et aux examens professionnels fédéraux supérieurs (art. 28),
+  - 7. de filières de formation dans les écoles supérieures (art. 29),
+  - 8. de cours de formation continue à des fins professionnelles (art. 30 à 32),
+  - 9. de cours de formation des formateurs (art. 45),
+  - 10. de qualification des conseillers d’orientation professionnelle, universitaire et de carrière (art. 50);
+- b. la tenue des examens et l’exécution des autres procédures de qualification (art. 40, al. 1), sous réserve de l’art. 52, al. 3, let. c.
 
-Formation professionnelle
+###### Art. 54 Subventions en faveur de projets de développement de la formation professionnelle et de développement de la qualité
 
-4 Le Conseil fédéral réglemente l’institut. Il le scinde en antennes régionales de
+Les subventions visées à l’art. 4, al. 1, en faveur des projets de développement de la formation professionnelle et à l’art. 8, al. 2, en faveur des projets de développement de la qualité sont limitées dans le temps.
 
-manière à tenir compte des besoins des cantons et des régions linguistiques.
-5 Le compte, le budget et la planification financière de l’institut sont régis par la loi
+###### Art. 55 Subventions en faveur de prestations particulières d’intérêt public
 
-fédérale du 6 octobre 1989 sur les finances de la Confédération14. Le Conseil fédéral
-peut, dans des cas particuliers, prévoir des dérogations pour autant que les tâches de
-l’institut le justifient.
-6 Un émolument peut être exigé pour les offres de formation et les prestations de
+<sup>1</sup>
 
-l’institut. Le Conseil fédéral édicte les dispositions d’exécution.
-7 Le Conseil fédéral peut, en collaboration avec les cantons, créer une institution
+Par prestations particulières d’intérêt public, on entend notamment:
 
-remplaçant l’institut ou le complétant ou reconnaître des institutions existantes.
-8 L’institut collabore avec des établissements de formation appropriés.
+- a. les mesures visant à réaliser une égalité effective entre hommes et femmes ainsi que les mesures destinées à la formation et à la formation continue à des fins professionnelles des personnes handicapées (art. 3, let. c);
+- b. l’information et la documentation (art. 5, let. a);
+- c. la création de moyens didactiques destinés aux minorités linguistiques (art. 5, let. b);
+- d. les mesures favorisant la compréhension et les échanges entre les communautés linguistiques (art. 6);
+- e. les mesures en faveur des groupes et des régions défavorisés (art. 7);
+- f. les mesures pour intégrer dans la formation professionnelle les jeunes éprouvant des difficultés scolaires, sociales ou linguistiques (art. 7);
+- g. les mesures en faveur du maintien dans la vie active et de la réinsertion professionnelle (art. 32, al. 2);
+- h. les mesures visant à promouvoir la coordination, la transparence et la qualité de l’offre de formation continue à des fins professionnelles (art. 32, al. 3);
+- i. l’encouragement des autres procédures de qualification (art. 35).
+- j. les mesures permettant d’assurer et d’étendre l’offre de places d’apprentissage (art. 1, al. 1).
 
-Art. 48a15
+<sup>2</sup> Les subventions en faveur de prestations d’intérêt public ne sont accordées que pour des prestations à long terme qui ne pourraient être fournies sans subventions.
 
-Prestations commerciales
+<sup>3</sup> Le Conseil fédéral peut prévoir d’autres prestations d’intérêt public pour lesquelles des subventions pourront être versées.
 
-1 L’institut peut fournir des prestations commerciales à des tiers pour autant que ces
+<sup>4</sup> Il définit les critères de l’octroi des subventions.
 
-prestations remplissent les conditions suivantes:
-a.
+###### Art. 56 Subventions en faveur des examens professionnels fédéraux, des examens professionnels fédéraux supérieurs et des filières des écoles supérieures
 
-elles sont liées étroitement à ses tâches principales;
+La Confédération peut soutenir par des subventions la tenue des examens professionnels fédéraux et des examens professionnels fédéraux supérieurs; elle peut également soutenir des filières de formation dans les écoles supérieures, offertes par des organisations du monde du travail.
 
-b.
+###### Art. 56a[^21] Subventions aux personnes ayant suivi des cours préparatoires
 
-elles n’entravent pas l’exécution de ses tâches principales;
+<sup>1</sup> La Confédération peut verser des subventions aux personnes ayant suivi des cours préparatoires aux examens professionnels fédéraux et aux examens professionnels fédéraux supérieurs (art. 28).
 
-c.
+<sup>2</sup> Ces subventions couvrent 50 % au plus des frais de cours pris en considération.
 
-elles n’exigent pas d’importantes ressources matérielles et humaines supplémentaires.
+<sup>3</sup> Le Conseil fédéral détermine les conditions du droit aux subventions, le taux des subventions et les frais de cours pris en considération.
 
-2 Les prestations commerciales sont fournies à des prix permettant au moins de cou-
+<sup>4</sup> Suite à une demande, la Confédération peut verser des subventions partielles aux personnes qui suivent des cours préparatoires aux examens professionnels fédéraux ou aux examens professionnels fédéraux supérieurs. Le Conseil fédéral règle les détails.
 
-vrir les coûts calculés sur la base d’une comptabilité analytique. Le DEFR peut
-autoriser des dérogations pour certaines prestations à condition qu’elles n’entrent
-pas en concurrence avec le secteur privé.
+###### Art. 56b[^22] Système d’information
 
-Chapitre 7
+<sup>1</sup> Le SEFRI gère un système d’information afin de contrôler le versement des subventions visées à l’art. 56*a* et d’établir et d’analyser des statistiques à ce sujet.
 
-Orientation professionnelle, universitaire et de carrière
+<sup>2</sup>
 
-Art. 49
+Il traite les données suivantes dans le système d’information:
 
-Principe
+- a. les données permettant d’identifier les bénéficiaires des subventions visés à l’art. 56*a*, al. 1 et 4;
+- b. les données permettant d’identifier les personnes ayant passé des examens professionnels fédéraux et des examens professionnels fédéraux supérieurs au sens de l’art. 28;
+- c. le numéro AVS des personnes visées aux let. a et b, conformément à l’art. 50*c*de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^23];
+- d. les données relatives à la subvention reçue en vertu de l’art. 56*a*, al. 1 et 4;
+- e. les données relatives aux cours préparatoires qui ont été suivis;
+- f. les données relatives aux examens professionnels fédéraux et aux examens professionnels fédéraux supérieurs qui ont été passés.
 
-1 L’orientation professionnelle, universitaire et de carrière a pour but d’aider les jeu-
+<sup>3</sup> Le Conseil fédéral édicte des dispositions sur l’organisation et l’exploitation du système d’information ainsi que sur la sécurité, la durée de conservation et l’effacement des données.
 
-nes et les adultes à choisir une voie professionnelle ou une formation supérieure, ou
-à établir un plan de carrière.
-2 Elle consiste en un service d’information et un service d’orientation personnalisée.
+<sup>4</sup> Il peut confier à des tiers la gestion du système d’information et le traitement des données.
 
-14
+###### Art. 57 Conditions et charges
 
-15
+<sup>1</sup>
 
-16
+Les subventions visées aux art. 53 à 56 ne sont allouées que si le projet:
 
-[RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 app. ch. 11,
-1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7, 2001 707
-art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191, 2004 1633 ch. I 6
-1985 annexe ch. II 3 2143. RO 2006 1275 art. 64]. Voir actuellement la L du 7 oct. 2005
-(RS 611.0).
-Introduit par le ch. 1 de l’annexe à la LF du 18 juin 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 5003; FF 2009 6525).
+- a. répond à un besoin;
+- b. est organisé de manière adéquate;
+- c. inclut des mesures permettant d’assurer le développement de la qualité.
 
-Formation professionnelle. LF
+<sup>2</sup> Le Conseil fédéral peut prévoir d’autres conditions et charges. Il règle le calcul des subventions.
 
-Art. 50
+###### Art. 58 Réduction et refus de subventions
 
-412.10
+La Confédération réduit le montant des subventions allouées ou refuse d’en allouer de nouvelles si le bénéficiaire néglige gravement de s’acquitter des tâches qui lui incombent en vertu de la présente loi ou enfreint gravement ses obligations.
 
-Qualification des conseillers d’orientation professionnelle
+###### Art. 59[^24] Financement et participation de la Confédération
 
-1 Les conseillers d’orientation professionnelle, universitaire et de carrière auront
+<sup>1</sup>
 
-suivi avec succès une formation spécialisée reconnue par la Confédération.
-2 Le Conseil fédéral fixe les exigences minimales pour la reconnaissance des filières
+L’Assemblée fédérale approuve pour chaque période de subventionnement pluriannuelle, par voie d’arrêté fédéral simple:
 
-de formation.
-Art. 51
+- a.
+  le plafond des dépenses pour:
+  - 1. les forfaits versés aux cantons en vertu de l’art. 53,
+  - 2. les subventions destinées à la tenue des examens professionnels fédéraux et des examens professionnels fédéraux supérieurs ainsi qu’aux filières de formation des écoles supérieures en vertu de l’art. 56,
+  - 3. les subventions versées en vertu de l’art. 56*a* aux personnes ayant suivi des cours préparatoires;
+- b.
+  le crédit d’engagement pour:
+  - 1. les subventions visées à l’art. 54 en faveur de projets de développement de la formation professionnelle et de développement de la qualité,
+  - 2. les subventions visées à l’art. 55 en faveur de prestations particulières d’intérêt public.
 
-Tâches des cantons
+<sup>2</sup> La participation de la Confédération équivaut à une valeur indicative correspondant au quart du montant des dépenses affectées par les pouvoirs publics à la formation professionnelle en vertu de la présente loi. La Confédération attribue un montant correspondant à 10 % au plus de cette participation à des projets et prestations conformément aux art. 54 et 55.
 
-1 Les cantons veillent à offrir un service d’orientation professionnelle, universitaire
+## Section 2 Fonds en faveur de la formation professionnelle
 
-et de carrière.
-2 Ils veillent à coordonner l’orientation professionnelle, universitaire et de carrière
+###### Art. 60
 
-avec les mesures relatives au marché du travail prévues par la loi du 25 juin 1982 sur
-l’assurance-chômage16.
+<sup>1</sup> Les organisations du monde du travail actives dans le domaine de la formation, de la formation continue à des fins professionnelles et de la tenue d’examens peuvent créer et alimenter leurs propres fonds pour encourager la formation professionnelle.
 
-Chapitre 8
-Participation de la Confédération aux coûts de la formation
-professionnelle; fonds en faveur de la formation professionnelle
-Section 1
-Participation de la Confédération aux coûts de la formation
-professionnelle
-Art. 52
+<sup>2</sup> Elles définissent les buts de leur fonds en faveur de la formation professionnelle. Elles doivent notamment soutenir les entreprises de leur branche pour développer la formation spécifique à leur domaine.[^25]
 
-Principe
+<sup>3</sup> Sur demande de l’organisation compétente, le Conseil fédéral peut déclarer la participation à un fonds en faveur de la formation professionnelle obligatoire pour toutes les entreprises de la branche et contraindre ces dernières à verser des contributions de formation. La loi fédérale du 28 septembre 1956 permettant d’étendre le champ d’application de la convention collective de travail[^26] est applicable par analogie.
 
-1 La Confédération participe, de manière adéquate, dans le cadre des crédits accor-
+<sup>4</sup>
 
-dés, aux coûts de la formation professionnelle résultant de l’application de la présente loi.
-2 Elle verse l’essentiel de sa participation aux cantons sous la forme de forfaits;
+Le Conseil fédéral peut prendre la mesure prévue à l’al. 3 à condition:
 
-ceux-ci sont utilisés pour financer les tâches conformément à l’art. 53. Les cantons
-transmettent ces montants aux tiers concernés, au prorata des tâches dont ils les ont
-chargés.
-3 Elle verse le reste de sa participation:
+- a. que 30 % au moins des entreprises totalisant 30 % au moins des employés et des personnes en formation de la branche participent déjà financièrement au fonds;
+- b. que l’organisation dispose de sa propre institution de formation;
+- c. que les contributions ne soient prélevées que pour les professions spécifiques à la branche;
+- d. que les contributions soient investies dans des mesures de formation professionnelle qui bénéficient à toutes les entreprises.
 
-16
+<sup>5</sup> Le genre et le montant des contributions de formation sont fonction du montant des contributions versées par les membres de l’organisation et destinées à la formation professionnelle. Le Conseil fédéral en fixe le montant maximal; celui-ci peut varier en fonction des branches.
 
-a.
+<sup>6</sup> Les entreprises qui versent des contributions destinées à la formation professionnelle à une association ou à un fonds ou qui peuvent prouver qu’elles fournissent des prestations de formation ou de formation continue à des fins professionnelles suffisantes ne peuvent être contraintes à faire d’autres paiements à un fonds en faveur de la formation professionnelle qui a été déclaré obligatoire.
 
-aux cantons et à des tiers pour qu’ils financent des projets de développement
-de la formation professionnelle et de développement de la qualité (art. 54);
+<sup>7</sup> Le SEFRI exerce la surveillance des fonds qui ont été déclarés obligatoires. L’ordonnance règle les modalités de la comptabilité et de la révision.
 
-b.
+# Chapitre 9 Voies de droit, dispositions pénales, exécution
 
-aux cantons et à des tiers en contrepartie de prestations particulières d’intérêt
-public (art. 55);
+## Section 1 Voies de droit
 
-c.
+###### Art. 61
 
-à des tiers pour la tenue des examens professionnels fédéraux et des examens professionnels fédéraux supérieurs et pour soutenir des filières de formation dans les écoles supérieures (art. 56);
+<sup>1</sup>
 
-RS 837.0
+Les autorités de recours sont:
 
-17
+- a. une autorité cantonale désignée par le canton, pour les décisions prises par les autorités cantonales ou par les prestataires de la formation professionnelle ayant un mandat du canton;
+- b.[^27] le SEFRI, pour les autres décisions prises par des organisations extérieures à l’administration fédérale.
+- c. et d. [^28] …
 
-412.10
+<sup>2</sup> Au surplus la procédure est régie par les dispositions générales du droit de la procédure administrative fédérale.
 
-Formation professionnelle
+## Section 2 Dispositions pénales
 
-d.17 aux personnes ayant suivi des cours préparatoires aux examens professionnels fédéraux et aux examens professionnels fédéraux supérieurs (art. 56a).
-Art. 53
+###### Art. 62 Infractions à la loi
 
-Forfaits versés aux cantons
+<sup>1</sup>
 
-1 Les forfaits versés aux cantons sont calculés principalement sur la base du nombre
+Sera puni de l’amende quiconque forme des personnes:
 
-de personnes effectuant une formation professionnelle initiale. Ils tiennent compte
-en outre, de manière appropriée, du volume et du genre de l’offre de formation
-initiale et de formation professionnelle supérieure. Le Conseil fédéral peut retenir
-des critères supplémentaires.18
-2 Les forfaits sont versés aux cantons pour:
+- a. sans détenir l’autorisation mentionnée aux art. 20, al. 2;
+- b. sans avoir conclu de contrat d’apprentissage (art. 14).
 
-a.
+<sup>2</sup> En cas de faute légère, l’autorité de jugement peut adresser un avertissement.
 
-l’offre:
-1. d’encadrement individuel spécialisé destiné aux personnes engagées
-dans une formation professionnelle initiale19 de deux ans (art. 18, al. 2),
-2. de mesures préparant à la formation professionnelle initiale (art. 12),
-3. d’écoles professionnelles (art. 21),
-4. de cours interentreprises et de cours d’autres lieux de formation comparables (art. 23),
-5. de cours de formation générale approfondie menant à la maturité professionnelle fédérale (art. 25),
-6. de cours de préparation aux examens professionnels fédéraux et aux
-examens professionnels fédéraux supérieurs (art. 28),
-7. de filières de formation dans les écoles supérieures (art. 29),
-8. de cours de formation continue à des fins professionnelles (art. 30 à 32),
-9. de cours de formation des formateurs (art. 45),
-10. de qualification des conseillers d’orientation professionnelle, universitaire et de carrière (art. 50);
+###### Art. 63 Abus de titre
 
-b.
+<sup>1</sup>
 
-la tenue des examens et l’exécution des autres procédures de qualification
-(art. 40, al. 1), sous réserve de l’art. 52, al. 3, let. c.
+Sera puni de l’amende quiconque:
 
-Art. 54
+- a. porte un titre protégé sans avoir réussi l’examen correspondant ou sans avoir suivi avec succès une procédure de qualification équivalente;
+- b. utilise un titre donnant l’impression qu’il a réussi l’examen correspondant ou suivi avec succès une procédure de qualification équivalente.
 
-Subventions en faveur de projets de développement de la formation
-professionnelle et de développement de la qualité
+<sup>2</sup> Les dispositions pénales de la loi fédérale du 19 décembre 1986 contre la concurrence déloyale[^29] sont réservées.
 
-Les subventions visées à l’art. 4, al. 1, en faveur des projets de développement de la
-formation professionnelle et à l’art. 8, al. 2, en faveur des projets de développement
-de la qualité sont limitées dans le temps.
-
-17
-18
-19
-
-18
-
-Introduite par le ch. I de la LF du 16 déc. 2016, en vigueur depuis le 1er janv. 2018
-(RO 2017 5143; FF 2016 2917).
-Nouvelle teneur selon le ch. II 4 de la LF du 6 oct. 2006 (Réforme de la péréquation
-financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58 al. 1 LParl; RS 171.10).
-
-Formation professionnelle. LF
-
-Art. 55
-
-412.10
-
-Subventions en faveur de prestations particulières d’intérêt public
-
-1 Par prestations particulières d’intérêt public, on entend notamment:
-
-a.
-
-les mesures visant à réaliser une égalité effective entre hommes et femmes
-ainsi que les mesures destinées à la formation et à la formation continue à
-des fins professionnelles des personnes handicapées (art. 3, let. c);
-
-b.
-
-l’information et la documentation (art. 5, let. a);
-
-c.
-
-la création de moyens didactiques destinés aux minorités linguistiques
-(art. 5, let. b);
-
-d.
-
-les mesures favorisant la compréhension et les échanges entre les communautés linguistiques (art. 6);
-
-e.
-
-les mesures en faveur des groupes et des régions défavorisés (art. 7);
-
-f.
-
-les mesures pour intégrer dans la formation professionnelle les jeunes éprouvant des difficultés scolaires, sociales ou linguistiques (art. 7);
-
-g.
-
-les mesures en faveur du maintien dans la vie active et de la réinsertion professionnelle (art. 32, al. 2);
-
-h.
-
-les mesures visant à promouvoir la coordination, la transparence et la qualité
-de l’offre de formation continue à des fins professionnelles (art. 32, al. 3);
-
-i.
-
-l’encouragement des autres procédures de qualification (art. 35).
-
-j.
-
-les mesures permettant d’assurer et d’étendre l’offre de places d’apprentissage (art. 1, al. 1).
-
-2 Les subventions en faveur de prestations d’intérêt public ne sont accordées que
-
-pour des prestations à long terme qui ne pourraient être fournies sans subventions.
-3 Le Conseil fédéral peut prévoir d’autres prestations d’intérêt public pour lesquelles
-
-des subventions pourront être versées.
-4 Il définit les critères de l’octroi des subventions.
-
-Art. 56
-
-Subventions en faveur des examens professionnels fédéraux, des
-examens professionnels fédéraux supérieurs et des filières des écoles
-supérieures
-
-La Confédération peut soutenir par des subventions la tenue des examens professionnels fédéraux et des examens professionnels fédéraux supérieurs; elle peut également soutenir des filières de formation dans les écoles supérieures, offertes par des
-organisations du monde du travail.
-
-19
-
-412.10
-
-Formation professionnelle
-
-Art. 56a20
-
-Subventions aux personnes ayant suivi des cours préparatoires
-
-1 La Confédération peut verser des subventions aux personnes ayant suivi des cours
-
-préparatoires aux examens professionnels fédéraux et aux examens professionnels
-fédéraux supérieurs (art. 28).
-2 Ces subventions couvrent 50 % au plus des frais de cours pris en considération.
-3 Le Conseil fédéral détermine les conditions du droit aux subventions, le taux des
-subventions et les frais de cours pris en considération.
-4 Suite à une demande, la Confédération peut verser des subventions partielles aux
-
-personnes qui suivent des cours préparatoires aux examens professionnels fédéraux
-ou aux examens professionnels fédéraux supérieurs. Le Conseil fédéral règle les
-détails.
-Art. 56b21
-
-Système d’information
-
-1 Le SEFRI gère un système d’information afin de contrôler le versement des sub-
-
-ventions visées à l’art. 56a et d’établir et d’analyser des statistiques à ce sujet.
-2 Il traite les données suivantes dans le système d’information:
-
-a.
-
-les données permettant d’identifier les bénéficiaires des subventions visés à
-l’art. 56a, al. 1 et 4;
-
-b.
-
-les données permettant d’identifier les personnes ayant passé des examens
-professionnels fédéraux et des examens professionnels fédéraux supérieurs
-au sens de l’art. 28;
-
-c.
-
-le numéro AVS des personnes visées aux let. a et b, conformément à
-l’art. 50c de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et
-survivants22;
-
-d.
-
-les données relatives à la subvention reçue en vertu de l’art. 56a, al. 1 et 4;
-
-e.
-
-les données relatives aux cours préparatoires qui ont été suivis;
-
-f.
-
-les données relatives aux examens professionnels fédéraux et aux examens
-professionnels fédéraux supérieurs qui ont été passés.
-
-3 Le Conseil fédéral édicte des dispositions sur l’organisation et l’exploitation du
-
-système d’information ainsi que sur la sécurité, la durée de conservation et l’effacement des données.
-4 Il peut confier à des tiers la gestion du système d’information et le traitement des
-
-données.
-
-20
-21
-22
-
-20
-
-Introduit par le ch. I de la LF du 16 déc. 2016, en vigueur depuis le 1er janv. 2018
-(RO 2017 5143; FF 2016 2917).
-Introduit par le ch. I de la LF du 16 déc. 2016, en vigueur depuis le 1er janv. 2018
-(RO 2017 5143; FF 2016 2917).
-RS 831.10
-
-Formation professionnelle. LF
-
-Art. 57
-
-412.10
-
-Conditions et charges
-
-1 Les subventions visées aux art. 53 à 56 ne sont allouées que si le projet:
-
-a.
-
-répond à un besoin;
-
-b.
-
-est organisé de manière adéquate;
-
-c.
-
-inclut des mesures permettant d’assurer le développement de la qualité.
-
-2 Le Conseil fédéral peut prévoir d’autres conditions et charges. Il règle le calcul des
-
-subventions.
-Art. 58
-
-Réduction et refus de subventions
-
-La Confédération réduit le montant des subventions allouées ou refuse d’en allouer
-de nouvelles si le bénéficiaire néglige gravement de s’acquitter des tâches qui lui
-incombent en vertu de la présente loi ou enfreint gravement ses obligations.
-Art. 5923
-
-Financement et participation de la Confédération
-
-1 L’Assemblée fédérale approuve pour chaque période de subventionnement plu-
-
-riannuelle, par voie d’arrêté fédéral simple:
-a.
-
-le plafond des dépenses pour:
-1. les forfaits versés aux cantons en vertu de l’art. 53,
-2. les subventions destinées à la tenue des examens professionnels fédéraux et des examens professionnels fédéraux supérieurs ainsi qu’aux
-filières de formation des écoles supérieures en vertu de l’art. 56,
-3. les subventions versées en vertu de l’art. 56a aux personnes ayant suivi
-des cours préparatoires;
-
-b.
-
-le crédit d’engagement pour:
-1. les subventions visées à l’art. 54 en faveur de projets de développement
-de la formation professionnelle et de développement de la qualité,
-2. les subventions visées à l’art. 55 en faveur de prestations particulières
-d’intérêt public.
-
-2 La participation de la Confédération équivaut à une valeur indicative correspondant au quart du montant des dépenses affectées par les pouvoirs publics à la formation professionnelle en vertu de la présente loi. La Confédération attribue un montant correspondant à 10 % au plus de cette participation à des projets et prestations
-conformément aux art. 54 et 55.
-
-23
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 2016, en vigueur depuis le
-1er janv. 2018 (RO 2017 5143; FF 2016 2917).
-
-21
-
-412.10
-
-Formation professionnelle
-
-Section 2
-
-Fonds en faveur de la formation professionnelle
-
-Art. 60
-1 Les organisations du monde du travail actives dans le domaine de la formation, de
-la formation continue à des fins professionnelles et de la tenue d’examens peuvent
-créer et alimenter leurs propres fonds pour encourager la formation professionnelle.
-2 Elles définissent les buts de leur fonds en faveur de la formation professionnelle.
-
-Elles doivent notamment soutenir les entreprises de leur branche pour développer la
-formation spécifique à leur domaine.24
-3 Sur demande de l’organisation compétente, le Conseil fédéral peut déclarer la par-
-
-ticipation à un fonds en faveur de la formation professionnelle obligatoire pour toutes les entreprises de la branche et contraindre ces dernières à verser des contributions de formation. La loi fédérale du 28 septembre 1956 permettant d’étendre le
-champ d’application de la convention collective de travail25 est applicable par analogie.
-4 Le Conseil fédéral peut prendre la mesure prévue à l’al. 3 à condition:
-
-a.
-
-que 30 % au moins des entreprises totalisant 30 % au moins des employés et
-des personnes en formation de la branche participent déjà financièrement au
-fonds;
-
-b.
-
-que l’organisation dispose de sa propre institution de formation;
-
-c.
-
-que les contributions ne soient prélevées que pour les professions spécifiques à la branche;
-
-d.
-
-que les contributions soient investies dans des mesures de formation professionnelle qui bénéficient à toutes les entreprises.
-
-5 Le genre et le montant des contributions de formation sont fonction du montant des
-contributions versées par les membres de l’organisation et destinées à la formation
-professionnelle. Le Conseil fédéral en fixe le montant maximal; celui-ci peut varier
-en fonction des branches.
-6 Les entreprises qui versent des contributions destinées à la formation profession-
-
-nelle à une association ou à un fonds ou qui peuvent prouver qu’elles fournissent des
-prestations de formation ou de formation continue à des fins professionnelles suffisantes ne peuvent être contraintes à faire d’autres paiements à un fonds en faveur de
-la formation professionnelle qui a été déclaré obligatoire.
-7 Le
-
-SEFRI exerce la surveillance des fonds qui ont été déclarés obligatoires.
-L’ordonnance règle les modalités de la comptabilité et de la révision.
-
-24
-25
-
-22
-
-Nouvelle teneur de la phrase selon le ch. 13 de l’annexe à la LF du 20 juin 2014 sur la
-formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
-RS 221.215.311
-
-Formation professionnelle. LF
-
-Chapitre 9
-Section 1
-
-412.10
-
-Voies de droit, dispositions pénales, exécution
-Voies de droit
-
-Art. 61
-1 Les autorités de recours sont:
-
-a.
-
-une autorité cantonale désignée par le canton, pour les décisions prises par
-les autorités cantonales ou par les prestataires de la formation professionnelle ayant un mandat du canton;
-
-b.26 le SEFRI, pour les autres décisions prises par des organisations extérieures à
-l’administration fédérale.
-c. et d. …27
-2 Au surplus la procédure est régie par les dispositions générales du droit de la pro-
-
-cédure administrative fédérale.
-
-Section 2
-
-Dispositions pénales
-
-Art. 62
-
-Infractions à la loi
-
-1 Sera puni de l’amende quiconque forme des personnes:
-
-a.
-
-sans détenir l’autorisation mentionnée aux art. 20, al. 2;
-
-b.
-
-sans avoir conclu de contrat d’apprentissage (art. 14).
-
-2 En cas de faute légère, l’autorité de jugement peut adresser un avertissement.
-
-Art. 63
-
-Abus de titre
-
-1 Sera puni de l’amende quiconque:
-
-a.
-
-porte un titre protégé sans avoir réussi l’examen correspondant ou sans avoir
-suivi avec succès une procédure de qualification équivalente;
-
-b.
-
-utilise un titre donnant l’impression qu’il a réussi l’examen correspondant ou
-suivi avec succès une procédure de qualification équivalente.
-
-2 Les dispositions pénales de la loi fédérale du 19 décembre 1986 contre la concur-
-
-rence déloyale28 sont réservées.
-Art. 64
-
-Poursuite pénale
+###### Art. 64 Poursuite pénale
 
 La poursuite pénale incombe aux cantons.
-26
-27
-28
 
-Nouvelle teneur selon le ch. 35 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-Abrogées par le ch. 35 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au
-1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-RS 241
+## Section 3 Exécution
 
-23
+###### Art. 65 Confédération
 
-412.10
+<sup>1</sup> Le Conseil fédéral arrête les dispositions d’exécution, à moins que la présente loi n’en dispose autrement.
 
-Formation professionnelle
+<sup>2</sup> Il peut déléguer au DEFR ou au SEFRI la compétence d’édicter des prescriptions.
 
-Section 3
+<sup>3</sup>
 
-Exécution
+Il consulte les cantons et les organisations du monde du travail intéressées avant d’édicter:
 
-Art. 65
+- a. les dispositions d’exécution;
+- b. les ordonnances sur la formation.
 
-Confédération
+<sup>4</sup> La Confédération exerce la haute surveillance sur l’exécution de la présente loi par les cantons.
 
-1 Le Conseil fédéral arrête les dispositions d’exécution, à moins que la présente loi
-
-n’en dispose autrement.
-2 Il peut déléguer au DEFR ou au SEFRI la compétence d’édicter des prescriptions.
-3 Il consulte les cantons et les organisations du monde du travail intéressées avant
-
-d’édicter:
-a.
-
-les dispositions d’exécution;
-
-b.
-
-les ordonnances sur la formation.
-
-4 La Confédération exerce la haute surveillance sur l’exécution de la présente loi par
-
-les cantons.
-Art. 66
-
-Cantons
+###### Art. 66 Cantons
 
 Dans la mesure où elle n’appartient pas à la Confédération, l’exécution de la présente loi incombe aux cantons.
-Art. 67
 
-Tâches confiées à des tiers
+###### Art. 67 Tâches confiées à des tiers
 
-La Confédération et les cantons peuvent confier des tâches d’exécution de la présente loi aux organisations du monde du travail. Celles-ci peuvent prélever des
-émoluments pour les décisions et services rendus.29
-Art. 68
+La Confédération et les cantons peuvent confier des tâches d’exécution de la présente loi aux organisations du monde du travail. Celles-ci peuvent prélever des émoluments pour les décisions et services rendus.[^30]
 
-Reconnaissance des diplômes et des certificats étrangers;
-coopération et mobilité internationales
+###### Art. 68 Reconnaissance des diplômes et des certificats étrangers; coopération et mobilité internationales
 
-1 Le Conseil fédéral règle la reconnaissance des diplômes et des certificats étrangers
+<sup>1</sup> Le Conseil fédéral règle la reconnaissance des diplômes et des certificats étrangers de la formation professionnelle couverte par la présente loi.
 
-de la formation professionnelle couverte par la présente loi.
-2 Il peut conclure de sa propre autorité des accords internationaux encourageant la
+<sup>2</sup> Il peut conclure de sa propre autorité des accords internationaux encourageant la coopération et la mobilité internationales dans le domaine de la formation professionnelle.
 
-coopération et la mobilité internationales dans le domaine de la formation professionnelle.
-Art. 69
+###### Art. 69 Commission fédérale de la formation professionnelle
 
-Commission fédérale de la formation professionnelle
+<sup>1</sup> Le Conseil fédéral nomme une commission fédérale de la formation professionnelle.
 
-1 Le Conseil fédéral nomme une commission fédérale de la formation profession-
+<sup>2</sup> La commission se compose de quinze membres au plus représentant la Confédération, les cantons, les organisations du monde du travail et les milieux scientifiques. Les cantons peuvent proposer trois membres.
 
-nelle.
-2 La commission se compose de quinze membres au plus représentant la Confédéra-
+<sup>3</sup> La commission est dirigée par le secrétaire d’Etat à la formation, à la recherche et à l’innovation[^31].
 
-tion, les cantons, les organisations du monde du travail et les milieux scientifiques.
-Les cantons peuvent proposer trois membres.
+<sup>4</sup> Le SEFRI assure le secrétariat de la commission.
 
-29
+###### Art. 70 Tâches de la Commission fédérale de la formation professionnelle
 
-24
+<sup>1</sup>
 
-Phrase introduite par le ch II de la LF du 17 déc. 2004, en vigueur depuis le 5 oct. 2005
-(RO 2005 4635; FF 2004 117).
+La Commission fédérale de la formation professionnelle est chargée des tâches suivantes:
 
-Formation professionnelle. LF
+- a. elle conseille les autorités fédérales sur les questions générales relevant de la politique en matière de formation professionnelle et sur les questions de développement, de coordination et d’harmonisation de celles-ci avec la politique générale en matière de formation;
+- b. elle évalue les projets de développement de la formation professionnelle visés à l’art. 54, les demandes de subventions pour des prestations particulières d’intérêt public visées à l’art. 55 et les demandes de soutien dans le domaine de la formation professionnelle visées à l’art. 56 ainsi que les projets de recherche, les études, les projets pilote et les prestations de service dans le domaine de la formation professionnelle et de la formation continue à des fins professionnelles visées à l’art. 48, al. 2, let. b.
 
-412.10
+<sup>2</sup> Elle peut émettre des propositions de sa propre initiative et fournir des recommandations à l’intention des autorités octroyant des subventions au sujet des projets à évaluer.
 
-3 La commission est dirigée par le secrétaire d’Etat à la formation, à la recherche et à
+###### Art. 71 Commission fédérale de la maturité professionnelle
 
-l’innovation30.
-4 Le SEFRI assure le secrétariat de la commission.
+Le Conseil fédéral institue une Commission fédérale de la maturité professionnelle.[^32] Cet organe consultatif est notamment chargé de la reconnaissance des procédures de qualification.
 
-Art. 70
+# Chapitre 10 Dispositions finales
 
-Tâches de la Commission fédérale de la formation professionnelle
-
-1 La Commission fédérale de la formation professionnelle est chargée des tâches
-
-suivantes:
-a.
-
-elle conseille les autorités fédérales sur les questions générales relevant de la
-politique en matière de formation professionnelle et sur les questions de
-développement, de coordination et d’harmonisation de celles-ci avec la politique générale en matière de formation;
-
-b.
-
-elle évalue les projets de développement de la formation professionnelle
-visés à l’art. 54, les demandes de subventions pour des prestations particulières d’intérêt public visées à l’art. 55 et les demandes de soutien dans le
-domaine de la formation professionnelle visées à l’art. 56 ainsi que les projets de recherche, les études, les projets pilote et les prestations de service
-dans le domaine de la formation professionnelle et de la formation continue
-à des fins professionnelles visées à l’art. 48, al. 2, let. b.
-
-2 Elle peut émettre des propositions de sa propre initiative et fournir des recomman-
-
-dations à l’intention des autorités octroyant des subventions au sujet des projets à
-évaluer.
-Art. 71
-
-Commission fédérale de la maturité professionnelle
-
-Le Conseil fédéral institue une Commission fédérale de la maturité professionnelle.31 Cet organe consultatif est notamment chargé de la reconnaissance des procédures de qualification.
-
-Chapitre 10 Dispositions finales
-Art. 72
-
-Abrogation et modification du droit en vigueur
+###### Art. 72 Abrogation et modification du droit en vigueur
 
 L’abrogation et la modification du droit en vigueur sont réglées en annexe.
-Art. 73
 
-Dispositions transitoires
+###### Art. 73 Dispositions transitoires
 
-1 Les ordonnances en vigueur de la Confédération et des cantons sur la formation
+<sup>1</sup> Les ordonnances en vigueur de la Confédération et des cantons sur la formation professionnelle doivent être remplacées ou adaptées dans le délai de cinq ans à compter de la date d’entrée en vigueur de la présente loi.
 
-professionnelle doivent être remplacées ou adaptées dans le délai de cinq ans à
-compter de la date d’entrée en vigueur de la présente loi.
-2 Les titres protégés acquis selon l’ancien droit restent protégés.
-30
-31
+<sup>2</sup> Les titres protégés acquis selon l’ancien droit restent protégés.
 
-Nouvelle expression selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
-Nouvelle teneur selon le ch. I 6.2 de l’O du 9 nov. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5227).
+<sup>3</sup> Le passage à un subventionnement basé sur des forfaits au sens de l’art. 53, al. 2, se fera progressivement dans un délai de quatre ans.
 
-25
+<sup>4</sup> La participation de la Confédération aux coûts de la formation professionnelle sera adaptée progressivement en vue d’atteindre, dans un délai de quatre ans, la part définie à l’art. 59, al. 2.
 
-412.10
+###### Art. 74 Référendum et entrée en vigueur
 
-Formation professionnelle
+<sup>1</sup> La présente loi est sujette au référendum.
 
-3 Le passage à un subventionnement basé sur des forfaits au sens de l’art. 53, al. 2,
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-se fera progressivement dans un délai de quatre ans.
-4 La participation de la Confédération aux coûts de la formation professionnelle sera
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2004[^33]
 
-adaptée progressivement en vue d’atteindre, dans un délai de quatre ans, la part définie à l’art. 59, al. 2.
-Art. 74
-
-Référendum et entrée en vigueur
-
-1 La présente loi est sujette au référendum.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-
-Date de l’entrée en vigueur: 1er janvier 200432
-
-32
-
-26
-
-ACF du 19 nov. 2003
-
-Formation professionnelle. LF
-
-412.10
 Annexe
+
 (art. 72)
 
-Abrogation et modification du droit en vigueur
+# Abrogation et modification du droit en vigueur
+
 I
+
 Sont abrogées:
-1.
 
-la loi fédérale du 19 avril 1978 sur la formation professionnelle33
-
-2.
-
-la loi fédérale du 19 juin 1992 sur les aides financières aux écoles supérieures de travail social34
+- 1. la loi fédérale du 19 avril 1978 sur la formation professionnelle[^34]
+- 2. la loi fédérale du 19 juin 1992 sur les aides financières aux écoles supérieures de travail social[^35]
 
 II
+
 Les actes mentionnés ci-après sont modifiés comme suit:
-...35
 
-33
+...[^36]
 
-34
-35
-
-[RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 al. 3, 1991 857 app. ch. 4, 1992 288
-annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2, annexe ch. 1, 1998 1822 art. 2,
-1999 2374 ch. I 2, 2003 187 annexe ch. II 2]
-[RO 1992 1973]
-Les mod. peuvent être consultées au RO 2003 4557.
-
-27
-
-412.10
-
-28
-
-Formation professionnelle
+[^1]: RS 101
+[^2]: FF 2000 5256
+[^3]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 16 déc. 2016 (Intégration), en vigueur depuis le 1er janv. 2019 (RO 2017 6521, 2018 3171; FF 2013 2131, 2016 2665).
+[^4]: RS 220
+[^5]: RS 415.0
+[^6]: Nouvelle teneur selon l’art. 34 ch. 3 de la LF du 17 juin 2011 sur l’encouragement du sport, en vigueur depuis le 1er oct. 2012 (RO 2012 3953; FF 2009 7401).
+[^7]: Nouvelle expression selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte de cette mod. dans tout le texte.
+[^8]: Introduit par l’art. 21 ch. 2 de la loi du 18 juin 2004 sur les publications officielles (RO 2004 4929; FF 2003 7047). Abrogé par le ch. 4 de l’annexe à la LF du 26 sept. 2014, avec effet au 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+[^9]: RS 170.512
+[^10]: Phrase introduite par l’art. 21 ch. 2 de la loi du 18 juin 2004 sur les publications officielles, en vigueur depuis le 1er janv. 2005 (RO 2004 4929; FF 2003 7047).
+[^11]: Nouvelle expression selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte de cette mod. dans tout le texte.
+[^12]: RS 837.0
+[^13]: Abrogé par le ch. II 2 de l’annexe à la L du 30 sept. 2011 sur l’encouragement et la coordination des hautes écoles, avec effet au 1er janv. 2015 (RO 2014 4103; FF 2009 4067).
+[^14]: Nouvelle teneur selon le ch. 1 de l'annexe à la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5003; FF 2009 6525).
+[^15]: [RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 app. ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7, 2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191, 2004 1633 ch. I 6 1985 annexe ch. II 3 2143. RO 2006 1275 art. 64]. Voir actuellement la L du 7 oct. 2005 (RS 611.0).
+[^16]: Introduit par le ch. 1 de l’annexe à la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5003; FF 2009 6525).
+[^17]: RS 837.0
+[^18]: Introduite par le ch. I de la LF du 16 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 5143; FF 2016 2917).
+[^19]: Nouvelle teneur selon le ch. II 4 de la LF du 6 oct. 2006 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^20]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58 al. 1 LParl; RS 171.10).
+[^21]: Introduit par le ch. I de la LF du 16 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 5143; FF 2016 2917).
+[^22]: Introduit par le ch. I de la LF du 16 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 5143; FF 2016 2917).
+[^23]: RS 831.10
+[^24]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 5143; FF 2016 2917).
+[^25]: Nouvelle teneur de la phrase selon le ch. 13 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF2013 3265).
+[^26]: RS 221.215.311
+[^27]: Nouvelle teneur selon le ch. 35 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^28]: Abrogées par le ch. 35 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^29]: RS 241
+[^30]: Phrase introduite par le ch II de la LF du 17 déc. 2004, en vigueur depuis le 5 oct. 2005 (RO 2005 4635; FF 2004 117).
+[^31]: Nouvelle expression selon le ch. I 8 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
+[^32]: Nouvelle teneur selon le ch. I 6.2 de l’O du 9 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
+[^33]: ACF du 19 nov. 2003
+[^34]: [RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 al. 3, 1991 857 app. ch. 4, 1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2, annexe ch. 1, 1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2]
+[^35]: [RO 1992 1973]
+[^36]: Les mod. peuvent être consultées au RO 2003 4557.
