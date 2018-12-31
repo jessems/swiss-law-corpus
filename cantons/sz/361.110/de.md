@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "361.110"
 title: "Kantonsratsbeschluss zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/84082/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/84085/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17023"
 format: "pdf-layout"
 ---
@@ -21,7 +21,7 @@ beschliesst:
 
 ###### § 1[^3] Selbstbehalt
 
-Der Selbstbehalt vom anrechenbaren Einkommen gemäss § 6 Abs. 1 des Gesetzes beträgt 12 %.
+Der Selbstbehalt des anrechenbaren Einkommens gemäss § 6 Abs. 1 des Gesetzes beträgt 11%.
 
 ###### § 2 Aufhebung bisherigen Rechts
 
@@ -33,8 +33,8 @@ Der Kantonsratsbeschluss zum Gesetz über die Prämienverbilligung vom 15. Dezem
 
 <sup>2</sup> Er wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 21-163 mit Änderungen vom 28. März 2012 (GS 23-30a) und vom 21. Mai 2014 (KRB Entlastungsprogramm 2014-2017, GS 24-10b).
+[^1]: GS 21-163 mit Änderungen vom 28. März 2012 (GS 23-30a), vom 21. Mai 2014 (KRB Entlastungsprogramm 2014-2017, GS 24-10b) und vom 6. September 2017 (KRB Prämienverbilligung in der Krankenversicherung, GS 25-8b).
 [^2]: SRSZ 361.100.
-[^3]: Fassung vom 21. Mai 2014.
+[^3]: Fassung vom 6. September 2017.
 [^4]: GS 20-624.
-[^5]: Abl 2007 2392. Änderung vom 28. März 2012 am 1. Januar 2013 (Abl 2012 936) und vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014 2178) in Kraft getreten.
+[^5]: Abl 2007 2392. Änderung vom 28. März 2012 am 1. Januar 2013 (Abl 2012 936), vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014 2178) und vom 6. September 2017 am 1. Januar 2019 (Abl 2018 2322) in Kraft getreten.
