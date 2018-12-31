@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.131"
 title: "Verordnung FIND über den Bezug der Steuerforderungen"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.131/versions/5290/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.131/versions/5853/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5892"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung FIND über den Bezug der Steuerforderungen
 
-vom 07.11.2014 (Fassung in Kraft getreten am 01.01.2018)
+vom 07.11.2014 (Fassung in Kraft getreten am 01.01.2019)
 
 Die Finanzdirektion
 
@@ -39,7 +39,7 @@ verordnet:
 
 ###### Art. 2 Vergütungszins auf den Akontozahlungen
 
-<sup>1</sup> Der Zinssatz des Vergütungszinses, der für die im Voraus bezahlten Akontozahlungen gutgeschrieben wird, beträgt 0,05 %.
+<sup>1</sup> Der Zinssatz des Vergütungszinses, der für die im Voraus bezahlten Akontozahlungen gutgeschrieben wird, beträgt 0 %.
 
 <sup>2</sup> Für die Akontozahlungen werden die Zinssätze ab den Daten der mittleren Verfalltage angewandt.
 
@@ -84,6 +84,7 @@ verordnet:
 | 07.11.2014 | Erlass | Grunderlass | 01.01.2015 | 2014_082 |
 | 14.12.2016 | Art. 2 | geändert | 01.01.2017 | 2016_168 |
 | 15.12.2017 | Art. 2 | geändert | 01.01.2018 | 2017_115 |
+| 12.12.2018 | Art. 2 Abs. 1 | geändert | 01.01.2019 | 2018_120 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -92,3 +93,4 @@ verordnet:
 | Erlass | Grunderlass | 07.11.2014 | 01.01.2015 | 2014_082 |
 | Art. 2 | geändert | 14.12.2016 | 01.01.2017 | 2016_168 |
 | Art. 2 | geändert | 15.12.2017 | 01.01.2018 | 2017_115 |
+| Art. 2 Abs. 1 | geändert | 12.12.2018 | 01.01.2019 | 2018_120 |
