@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convenzione del 16 novembre 1989 contro il doping (con all.)"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20180101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 22 settembre 19921
 Ratificata con strumento depositato dalla Svizzera il 5 novembre 1992
 Entrata in vigore per la Svizzera il 1° gennaio 1993
 
-(Stato 1° gennaio 2018)
+(Stato 1° gennaio 2019)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, gli altri Stati Parte della Convenzione culturale europea2 come pure gli altri Stati firmatari della presente Convenzione;
@@ -532,8 +532,12 @@ competizione)
 
 4
 
-L’all. non è pubblicato nella RU (RU 2018 33). È ottenibile presso l’Ufficio federale dello
-sport, 2532 Macolin.
+L’all. non è pubblicato nella RU (RU 2018 5419). L’«elenco dei divieti 2019/Codice
+mondiale contro il doping: agenti dopanti e metodi di doping vietati in permanenza (in e
+fuori competizione)» può essere consultato gratuitamente, in francese e in tedesco, sul sito
+dell’Antidoping svizzero, autorità competente per le misure antidoping conformemente
+all’art. 19 della L del 17 giu. no 2011 sulla promozione dello sport (RS 415.0).
+all’indirizzo www.antidoping.ch.
 
 11
 
