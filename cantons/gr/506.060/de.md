@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.060"
 title: "Verordnung zum Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/45378/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/45380/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8449"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Gesetz über die Förderung der
 Krankenpflege und der Betreuung von betagten und
 pflegebedürftigen Personen (Verordnung zum
 Krankenpflegegesetz, VOzKPG)
-Vom 19. Dezember 2017 (Stand 1. Januar 2018)
+Vom 19. Dezember 2017 (Stand 1. Januar 2019)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 19. Dezember 2017
@@ -78,7 +78,7 @@ Die Kostenrechnung ist gemäss dem Handbuch des Verbands Heime und Institutionen
 Der Vergütungsbericht ist analog den Vorgaben von Artikel 663bbis OR3) zu erstellen und als Anhang zur Bilanz sowie auf der Webseite des Alters- und Pflegeheimes
 zu veröffentlichen.
 5
-Der Vergütungsbericht ist als Anhang zur Bilanz und auf der Webseite der Altersund Pflegeheime zu veröffentlichen.
+…*
 6
 Das Geschäftsjahr hat dem Kalenderjahr zu entsprechen.
 Art. 3
@@ -319,8 +319,9 @@ c)
 bei Vorliegen einer progredienten neuromuskulären Erkrankung, welche zu
 Schwierigkeiten insbesondere bei der Nahrungs- und Flüssigkeitsaufnahme
 oder bei der Mobilisierung führt;
-d)
-bei Vorliegen einer dementiellen Erkrankung, welche eine Rund-um-die-UhrBetreuung erfordert.
+d) * bei Vorliegen einer dementiellen Erkrankung, welche eine Rund-um-die-UhrBetreuung erfordert;
+e) * bei Notwendigkeit einer palliativen Pflege und Betreuung in einem Hospiz,
+das sich auf der Pflegeheimliste des Kantons befindet.
 5
 Das Amt kann zusätzliche Kosten in den Fällen gemäss Absatz 4 anerkennen,
 wenn:
@@ -328,6 +329,9 @@ a)
 der notwendige Pflegeaufwand den Aufwand gemäss der ermittelten BESAEinstufung um mindestens 60 Minuten überschreitet;
 b)
 der ausserordentliche Pflegeaufwand gemäss Litera a seit mindestens 30 Tagen besteht.
+5bis
+Die Anforderung gemäss Absatz 5 Litera b entfällt bei Notwendigkeit einer palliativen Pflege und Betreuung in einem Hospiz gemäss Absatz 4 Litera e, das sich
+auf der Pflegeheimliste des Kantons Graubünden befindet. *
 6
 Die durch das Amt anerkannten zusätzlichen Kosten werden rückwirkend ab dem
 Zeitpunkt des Bestehens des ausserordentlichen Pflege- und/oder Betreuungsaufwands vergütet.
@@ -352,10 +356,6 @@ Art. 18
 Eine Kürzung gemäss Artikel 37 Absatz 1 Litera a des Gesetzes1) kann vom Amt
 vorgenommen werden, wenn die Anforderungen gemäss den Artikeln 17 und 18 der
 Verordnung zum Gesundheitsgesetz2) nicht erfüllt werden.
-2
-Eine Kürzung gemäss Artikel 37 Absatz 1 Litera f und g des Gesetzes wird vom
-Amt vorgenommen, wenn die Anforderungen gemäss Artikel 19 Absatz 1 der Verordnung zum Gesundheitsgesetz nicht erfüllt werden.
-
 1)
 2)
 
@@ -365,8 +365,11 @@ BR 500.010
 7
 
 506.060
-3
+2
 
+Eine Kürzung gemäss Artikel 37 Absatz 1 Litera f und g des Gesetzes wird vom
+Amt vorgenommen, wenn die Anforderungen gemäss Artikel 19 Absatz 1 der Verordnung zum Gesundheitsgesetz nicht erfüllt werden.
+3
 Auf eine Kürzung gemäss Artikel 37 Absatz 1 Litera f des Gesetzes kann verzichtet
 werden, wenn für nicht erbrachte Ausbildungsleistungen Abgeltungsbeiträge in den
 Ausbildungsfonds des Spital- und Heimverbands Graubünden entrichtet werden.
@@ -402,11 +405,6 @@ von den Diensten gemäss Litera a ausgewiesenen verrechneten Stunden erbracht ha
 3
 Die anerkannten Kosten und die maximale Kostenbeteiligung der Klientinnen und
 Klienten werden im Anhang 2 zur Verordnung festgelegt.
-Art. 21
-2. Dienste ohne kommunalen Leistungsauftrag
-1
-Die anerkannten Kosten der Dienste ohne kommunalen Leistungsauftrag betragen
-85 Prozent der anerkannten Kosten der Dienste mit kommunalem Leistungsauftrag.
 
 1)
 
@@ -415,6 +413,11 @@ Die anerkannten Kosten der Dienste ohne kommunalen Leistungsauftrag betragen
 BR 506.000
 
 506.060
+Art. 21
+2. Dienste ohne kommunalen Leistungsauftrag
+1
+Die anerkannten Kosten der Dienste ohne kommunalen Leistungsauftrag betragen
+85 Prozent der anerkannten Kosten der Dienste mit kommunalem Leistungsauftrag.
 Art. 22
 3. Zugelassene Pflegefachpersonen
 1
@@ -457,13 +460,6 @@ Massnahmen zur Gesundheitsförderung und Prävention.
 3
 Der beitragsberechtigte Mahlzeitendienst umfasst die Lieferung von Mahlzeiten
 nach Hause für im Kanton wohnhafte Personen.
-Art. 25
-Zeitbudget
-1
-Der maximale Umfang der beitragsberechtigten Leistungen umfasst:
-a)
-bei den Pflegeleistungen und den Leistungen der Akut- und Übergangspflege
-den von den Krankenversicherern anerkannten Leistungsumfang;
 
 2)
 
@@ -472,8 +468,14 @@ BR 506.000
 9
 
 506.060
+Art. 25
+Zeitbudget
+1
+Der maximale Umfang der beitragsberechtigten Leistungen umfasst:
+a)
+bei den Pflegeleistungen und den Leistungen der Akut- und Übergangspflege
+den von den Krankenversicherern anerkannten Leistungsumfang;
 b)
-
 bei den hauswirtschaftlichen und betreuerischen Leistungen 20 Stunden pro
 Woche;
 c)
@@ -512,12 +514,7 @@ Art. 28
 Eine Kürzung gemäss Artikel 44 Absatz 1 Litera a des Gesetzes1) kann vom Amt
 vorgenommen werden, wenn die Anforderungen gemäss den Artikeln 20 und 21 der
 Verordnung zum Gesundheitsgesetz2) nicht erfüllt werden.
-2
-Eine Kürzung gemäss Artikel 44 Absatz 1 Litera g und h des Gesetzes wird vom
-Amt vorgenommen, wenn die Anforderungen gemäss Artikel 22 Absatz 1 der Verordnung zum Gesundheitsgesetz nicht erfüllt werden.
-3
-Auf eine Kürzung gemäss Artikel 44 Absatz 1 Litera g des Gesetzes kann verzichtet werden, wenn für nicht erbrachte Ausbildungsleistungen Abgeltungsbeiträge in
-den Ausbildungsfonds des Spitex Verbands Graubünden entrichtet werden.
+
 1)
 2)
 
@@ -527,8 +524,14 @@ BR 506.000
 BR 500.010
 
 506.060
-4
+2
 
+Eine Kürzung gemäss Artikel 44 Absatz 1 Litera g und h des Gesetzes wird vom
+Amt vorgenommen, wenn die Anforderungen gemäss Artikel 22 Absatz 1 der Verordnung zum Gesundheitsgesetz nicht erfüllt werden.
+3
+Auf eine Kürzung gemäss Artikel 44 Absatz 1 Litera g des Gesetzes kann verzichtet werden, wenn für nicht erbrachte Ausbildungsleistungen Abgeltungsbeiträge in
+den Ausbildungsfonds des Spitex Verbands Graubünden entrichtet werden.
+4
 Das Reglement des Ausbildungsfonds und die Höhe der zu entrichtenden Abgeltungsbeiträge bedürfen der Genehmigung der Regierung.
 5
 Die Verteilung der Beträge, um welche die Beiträge in Anwendung von Artikel 44 Absatz 1 Litera g und h des Gesetzes gekürzt werden, auf die übrigen Leistungserbringer wird im Verhältnis zu den von diesen über den Vorgaben der Regierung erbrachten Ausbildungsleistungen für Gesundheitsberufe vorgenommen.
@@ -555,6 +558,15 @@ Die vom Kanton subventionierten Betriebe haben die Arbeitsleistung der Praktikan
 2
 Die Höhe der Abgeltung wird im Anhang 3 zur Verordnung festgelegt.
 
+1)
+2)
+
+BR 500.010
+BR 506.000
+
+11
+
+506.060
 9. Einrichtungen des betreuten Wohnens
 Art. 31
 
@@ -568,18 +580,7 @@ der Norm SIA 500 Hindernisfreie Bauten entsprechen;
 b)
 dem Merkblatt des Amts "Bauliche Anforderungen an Einrichtungen des
 betreuten Wohnens" entsprechen.
-
-1)
-2)
-
-BR 500.010
-BR 506.000
-
-11
-
-506.060
 2
-
 Die Grundbetreuung gemäss Artikel 48 Absatz 2 Litera c des Gesetzes2) umfasst
 mindestens folgende Leistungen:
 a)
@@ -611,14 +612,6 @@ Art. 33
 Strassengebundene Rettung
 1
 Die strassengebundenen Primär- und Sekundäreinsätze der Notfall- und Krankentransportdienste der öffentlichen Spitäler werden durch die zentrale Koordinationsstelle koordiniert und disponiert.
-Art. 34
-Alarmierungsgespräche und Personendaten
-1
-Als Alarmierungsgespräche gelten sämtliche von Dritten an die zentrale Koordinationsstelle gemachten Mitteilungen sowie sämtliche Gespräche der Mitarbeitenden
-der zentralen Koordinationsstelle mit den Rettungskräften und der Polizei.
-2
-Als aufgebotsspezifische Personendaten gelten die Daten, welche für den notwendigen Einsatz der Rettungskräfte und die zweckmässige Durchführung des Rettungseinsatzes massgeblich sind.
-
 2)
 
 12
@@ -626,8 +619,14 @@ Als aufgebotsspezifische Personendaten gelten die Daten, welche für den notwend
 BR 506.000
 
 506.060
+Art. 34
+Alarmierungsgespräche und Personendaten
+1
+Als Alarmierungsgespräche gelten sämtliche von Dritten an die zentrale Koordinationsstelle gemachten Mitteilungen sowie sämtliche Gespräche der Mitarbeitenden
+der zentralen Koordinationsstelle mit den Rettungskräften und der Polizei.
+2
+Als aufgebotsspezifische Personendaten gelten die Daten, welche für den notwendigen Einsatz der Rettungskräfte und die zweckmässige Durchführung des Rettungseinsatzes massgeblich sind.
 3
-
 Zugriffsberechtigt zu den Personendaten gemäss Absatz 2 sind das Amt zur Wahrnehmung der Aufsicht und die Leitung der Koordinationsstelle zur Qualitätssicherung. Die Disponentin beziehungsweise der Disponent der Koordinationsstelle ist
 bis 24 Stunden nach Abschluss der Disposition zugriffsberechtigt.
 Art. 35
@@ -652,24 +651,23 @@ eine optimale und rasche Personenrettung ermöglichen, und bestimmt die dazu erf
 2
 Das Rettungskonzept enthält zudem, soweit erforderlich, Vorgaben an die Organisationen insbesondere bezüglich Alarmierung, Einsatzbereitschaft, Ausrüstung sowie
 Aus-, Fort- und Weiterbildung.
-Art. 38
-Luftrettung
-1
-Die Einsätze der Luftrettung werden durch die Einsatzzentrale 1414 koordiniert
-und disponiert.
+Art. 38 *
+
+…
+
 Art. 39
 Schneesportrettung
 1
 Die Ortung, Bergung und Rettung auf den Schneesportabfahrten und der Transport
 bis zur Talstation oder zum Talboden obliegt den Konzessionsträgern.
+13
+
+506.060
 Art. 40
 Berg- und Wasserrettung
 1
 Zur Ortung, Bergung und Rettung in unzugänglichem Gelände werden durch die
 zentrale Koordinationsstelle oder die Kantonspolizei die mit der spezifischen Rettungsart vertrauten Organisationen aufgeboten.
-13
-
-506.060
 Art. 41
 Psychische Nothilfe
 1
@@ -709,6 +707,14 @@ h)
 der Rechenschaftsbericht pro Kalenderjahr;
 i)
 die Kündigungsfrist.
+
+1)
+
+14
+
+BR 500.000
+
+506.060
 Art. 45
 Frei praktizierende Ärzte
 1
@@ -718,34 +724,24 @@ Feiertagen pro Jahr hinausgehenden Diensttage an Wochenenden oder Feiertagen
 mit 800 Franken pro Tag zu entschädigen.
 2
 Das Amt kann die Anzahl der entschädigungsberechtigten Tage und der entschädigungsberechtigten Ärztinnen und Ärzte pro Spitalregion limitieren.
-
-1)
-
-14
-
-BR 500.000
-
-506.060
 Art. 46
 Kostenbeteiligung der transportierten Personen
 1
 Für alle durch die zentrale Koordinationsstelle disponierten Einsätze sind den
-transportierten Personen folgende Dispositionspauschalen in Rechnung zu stellen:
-a)
-Primäreinsätze der Dringlichkeitsstufe 1 und 2
+transportierten Personen folgende Dispositionspauschalen in Rechnung zu stellen: *
+a) * Primäreinsätze
 Fr. 50.–
-b)
-alle übrigen Einsätze
+b) * Sekundäreinsätze
 Fr. 30.–
 2
 Bei Primäreinsätzen und bei nicht medizinisch indizierten Sekundärtransporten hat
 das für den Rettungsdienst beziehungsweise den Ambulanzstützpunkt zuständige
-Spital die Dispositionspauschale den transportierten Personen in Rechnung zu stellen.
+Spital die Dispositionspauschale den transportierten Personen in Rechnung zu stellen. Dies gilt auch, falls der Transport nicht durch die spitaleigenen Dienste erfolgt
+ist. *
 3
 Bei medizinisch indizierten Sekundäreinsätzen hat das Spital, welches die Transportkosten zu übernehmen hat, die Dispositionspauschale den transportierten Personen in Rechnung zu stellen.
 4
-Die Spitäler haben die entsprechenden Einnahmen bis Ende Januar des Folgejahres
-der zentralen Koordinationsstelle zu überweisen.
+Die Spitäler haben die Gesamtsumme der in Rechnung gestellten Dispositionspauschalen bis Ende Januar des Folgejahres der zentralen Koordinationsstelle zu überweisen. *
 5
 In der der Koordinationsstelle des Kantons Tessin angeschlossenen Spitalregion
 Mesolcina Calanca hat der zuständige Rettungsdienst bei Primär- und Sekundäreinsätzen die Dispositionspauschale den transportierten Personen in Rechnung zu stellen.
@@ -757,8 +753,7 @@ Kanton übernommen, sofern:
 a)
 die Such-, Bergungs- oder Rettungsaktion von einer dazu berechtigten Organisation beziehungsweise Koordinationsstelle in Auftrag gegeben worden ist;
 und
-b)
-bei dieser Aktion keine Person gefunden wurde.
+b) * bei dieser Aktion eine nicht identifizierbare Person gesucht und nicht gefunden wurde.
 
 15
 
@@ -767,38 +762,178 @@ bei dieser Aktion keine Person gefunden wurde.
 Änderungstabelle - Nach Beschluss
 Beschluss
 19.12.2017
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+18.12.2018
 
 16
 
 Inkrafttreten
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
+Art. 2 Abs. 5
+Art. 16 Abs. 4, d)
+Art. 16 Abs. 4, e)
+Art. 16 Abs. 5bis
+Art. 46 Abs. 1
+Art. 46 Abs. 1, a)
+Art. 46 Abs. 1, b)
+Art. 46 Abs. 2
+Art. 46 Abs. 4
+Art. 47 Abs. 1, b)
+Anhang 1
+Anhang 2
+Anhang 3
+Art. 38
 
 Änderung
 Erstfassung
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+aufgehoben
 
 AGS Fundstelle
 2017-051
+2018-020
+2018-020
+2018-020
+2018-020
+2018-020
+2018-020
+2018-020
+2018-020
+2018-020
+2018-020
+2018-020
+2018-020
+2018-020
+2018-022
 
 506.060
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 2 Abs. 5
+Art. 16 Abs. 4, d)
+Art. 16 Abs. 4, e)
+Art. 16 Abs. 5bis
+Art. 38
+Art. 46 Abs. 1
+Art. 46 Abs. 1, a)
+Art. 46 Abs. 1, b)
+Art. 46 Abs. 2
+Art. 46 Abs. 4
+Art. 47 Abs. 1, b)
+Anhang 1
+Anhang 2
+Anhang 3
 
 Beschluss
 19.12.2017
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+18.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
 
 Inkrafttreten
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Änderung
 Erstfassung
+aufgehoben
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2017-051
+2018-020
+2018-020
+2018-020
+2018-020
+2018-022
+2018-020
+2018-020
+2018-020
+2018-020
+2018-020
+2018-020
+2018-020
+2018-020
+2018-020
 
 17
 
@@ -806,7 +941,7 @@ AGS Fundstelle
 
 Anhang 1: Alters- und Pflegeheime und Pflegegruppen
 (Art. 16 Abs. 7)
-(Stand 1. Januar 2018)
+(Stand 1. Januar 2019)
 
 Pension
 
@@ -853,19 +988,19 @@ keine
 > 220
 
 Fr./Tag
-125.–
-125.–
-125.–
-125.–
-125.–
-125.–
-125.–
-125.–
-125.–
-125.–
-125.–
-125.–
-125.–
+129.–
+129.–
+129.–
+129.–
+129.–
+129.–
+129.–
+129.–
+129.–
+129.–
+129.–
+129.–
+129.–
 
 Fr./Tag
 37.–
@@ -884,39 +1019,39 @@ Fr./Tag
 
 Fr./Tag
 0.–
-11.70
-35.10
-58.50
-81.90
-105.30
-128.70
-152.10
-175.50
-198.90
-222.30
-245.70
-269.10
+11.60
+34.80
+58.–
+81.20
+104.40
+127.60
+150.80
+174.–
+197.20
+220.40
+243.60
+266.80
 
 Fr./Tag
-162.–
-173.70
-197.10
-220.50
-243.90
-267.30
-290.70
-314.10
-337.50
-360.90
-384.30
-407.70
-431.10
+166.–
+177.60
+200.80
+224.–
+247.20
+270.40
+293.60
+316.80
+340.–
+363.20
+386.40
+409.60
+432.80
 
 1
 
 506.060-A1
 
-Für die Pflege und Betreuung von ausserordentlich pflege- oder betreuungsaufwendigen Bewohnerinnen und Bewohnern können zusätzlich 70.20 Franken pro Stunde anerkannt werden.
+Für die Pflege und Betreuung von ausserordentlich pflege- oder betreuungsaufwendigen Bewohnerinnen und Bewohnern können zusätzlich 69.60 Franken pro Stunde anerkannt werden.
 Zusätzliche Kosten können bis zu einem Aufwand von 7.5 Stunden pro Tag
 abzüglich des Aufwands gemäss der festgelegten Pflegebedarfsstufe anerkannt
 werden.
@@ -968,19 +1103,19 @@ keine
 > 220
 
 Fr./Tag
-125.–
-125.–
-125.–
-125.–
-125.–
-125.–
-125.–
-125.–
-125.–
-125.–
-125.–
-125.–
-125.–
+129.–
+129.–
+129.–
+129.–
+129.–
+129.–
+129.–
+129.–
+129.–
+129.–
+129.–
+129.–
+129.–
 
 Fr./Tag
 37.–
@@ -999,8 +1134,8 @@ Fr./Tag
 
 Fr./Tag
 0.–
-2.70
-17.10
+2.60
+16.80
 21.60
 21.60
 21.60
@@ -1013,19 +1148,19 @@ Fr./Tag
 21.60
 
 Fr./Tag
-162.–
-164.70
-179.10
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
+166.–
+168.60
+182.80
+187.60
+187.60
+187.60
+187.60
+187.60
+187.60
+187.60
+187.60
+187.60
+187.60
 
 506.060-A1
 3. Zu- und Abschläge auf den anerkannten Kosten
@@ -1048,17 +1183,17 @@ Auf die anerkannten Kosten müssen mindestens folgende Abschläge vorgenommen
 werden:
 a) für Zweier- und Dreierzimmer: 10 Franken pro Pflegetag;
 b) keine eigene Nasszelle: 10 Franken pro Pflegetag;
-c) bei Abwesenheiten dürfen ab dem ersten Abwesenheitstag lediglich die Pensionskosten abzüglich 15 Franken (maximal Fr. 110.– pro Pflegetag) in Rechnung gestellt werden.
+c) bei Abwesenheiten dürfen ab dem ersten Abwesenheitstag lediglich die Pensionskosten abzüglich 15 Franken (maximal Fr. 114.– pro Tag) in Rechnung gestellt werden.
 
 4. Tages- und Nachtstrukturen der Alters- und Pflegeheime und
 Pflegegruppen
 Für den Aufenthalt in den Tages- oder Nachtstrukturen werden die Kosten gemäss
 der Tabelle "Anerkannte Kosten der Alters- und Pflegeheime und Pflegegruppen"
 wie folgt anerkannt:
-a) Pensionskosten 50%;
 3
 
 506.060-A1
+a) Pensionskosten 50%;
 b) Betreuungskosten 100%.
 Die Leistungsbezügerinnen und Leistungsbezüger haben sich beim Aufenthalt in
 den Tages- oder Nachtstrukturen wie folgt an den in der Tabelle "Maximale Kostenbeteiligung der Bewohnerinnen und Bewohner der Alters- und Pflegeheime und
@@ -1072,46 +1207,80 @@ b) Betreuungskosten 100%.
 
 Anhang 2: Dienste der häuslichen Pflege und Betreuung
 (Art. 20 Abs. 3)
-(Stand 1. Januar 2018)
+(Stand 1. Januar 2019)
 
-Leistungen der Akut- und
-Übergangspflege
+KLVc-Leistungen3
 (Fr. pro Stunde)
+
+Durchschnitt der
+Pflegeleistungen
+(Fr. pro Stunde)
+
+124.50
+
+109.10
+
+86.60
+
+(95.–)
+
+Dienste der häuslichen Pflege und
+Betreuung ohne
+kommunalen Leistungsauftrag
+
+105.80
+
+92.70
+
+73.60
+
+Anerkannte Pflegefachpersonen
+
+Mahlzeitendienst
+(Fr. pro Mahlzeit)
+
+KLVb-Leistungen2
+(Fr. pro Stunde)
+
+Dienste der häuslichen Pflege und
+Betreuung mit
+kommunalem Leistungsauftrag
 
 Hauswirtschaftliche und
 betreuerische Leistungen
 (Fr. pro Stunde)
 
-Mahlzeitendienst
-(Fr. pro Mahlzeit)
-
-Dienste der häuslichen Pflege
-und Betreuung mit kommunalem Leistungsauftrag
-Dienste der häuslichen Pflege
-und Betreuung ohne kommunalen Leistungsauftrag
-Anerkannte Pflegefachpersonen
-
-Pflegeleistungen
+KLVa-Leistungen1
 (Fr. pro Stunde)
 
-1. Anerkannte Kosten der Dienste der häuslichen Pflege und
-Betreuung
+Pflegeleistungen
 
-94.90
+Leistungen der Akut- und
+Übergangspflege
+(Fr. pro Stunde)
+
+1. Anerkannte Kosten der Dienste der häuslichen Pflege und Betreuung
 
 100.–
 
-75.30
+74.80
 
-21.50
-
-80.70
+21.20
 
 85.–
 
-85.40
+85.50
 
 90.–
+
+1
+
+Massnahmen der Abklärung, Beratung und Koordination (Art. 7 Abs. 2 lit. a der Verordnung des EDI
+über Leistungen in der obligatorischen Krankenpflegeversicherung [SR 832.112.31, KrankenpflegeLeistungsverordnung, KLV])
+2
+Massnahmen der Untersuchung und der Behandlung (Art. 7 Abs. 2 lit. b KLV)
+3
+Massnahmen der Grundpflege (Art. 7 Abs. 2 lit. c KLV)
 
 1
 
@@ -1120,8 +1289,7 @@ Betreuung
 Pflegeleistungen
 (Fr. pro Stunde)
 
-Leistungen der Akut- und
-Übergangspflege
+Leistungen der Akut- und Übergangspflege
 (Fr. pro Stunde)
 
 Hauswirtschaftliche und
@@ -1142,11 +1310,11 @@ Dienste der häuslichen Pflege und Betreuung
 
 14.–
 
-3. Anerkannte Kosten des palliativen Brückendienstes
-Graubünden und maximale Kostenbeteiligung der Klientinnen
-und Klienten
+3. Anerkannte Kosten des palliativen Brückendienstes Graubünden und
+maximale Kostenbeteiligung der Klientinnen und Klienten
 Die anerkannten Kosten für Pflegeleistungen betragen 300 Franken pro Stunde.
-Die maximale Kostenbeteiligung der Klientinnen und Klienten für Pflegeleistungen beträgt 8 Franken pro Stunde.
+Die maximale Kostenbeteiligung der Klientinnen und Klienten für Pflegeleistungen beträgt
+8 Franken pro Stunde.
 
 2
 
@@ -1155,7 +1323,7 @@ Die maximale Kostenbeteiligung der Klientinnen und Klienten für Pflegeleistunge
 Anhang 3: Abgeltung der Arbeitsleistung der
 Praktikantinnen und Praktikanten von Schulen des
 Gesundheitswesens (Art. 30 Abs. 2)
-(Stand 1. Januar 2018)
+(Stand 1. Januar 2019)
 
 Die Abgeltung beträgt 687 Franken pro geleistete Praktikumswoche.
 
