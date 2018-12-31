@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/122238/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/122244/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22036"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur l'introduction du Code civil suisse * (LiCCS)
-du 28.05.1911 (état au 01.01.2018)
+du 28.05.1911 (état au 01.01.2019)
 
 Le Grand Conseil du canton de Berne,
 vu l'article 52 du titre final du Code civil suisse1),
@@ -1809,6 +1809,67 @@ Art. 137 *
 
 …
 
+Art. 137a * Evacuation d'un bien-fonds ordonnée par un tribunal (expulsion)
+1. Principes
+1
+En cas d'évacuation d'un bien-fonds (expulsion) ordonnée par un tribunal, la
+compétence de l'exécution incombe au préfet ou à la préfète de l'arrondissement administratif dans lequel le bien-fonds est situé.
+2
+
+Les données nécessaires à l'appréciation de la situation peuvent être demandées aux organes de police compétents.
+Art. 137b * 2. Inventaire
+1
+Le préfet ou la préfète dresse un inventaire des objets trouvés dans le bienfonds et organise leur évacuation, leur transport et leur entreposage.
+Art. 137c * 3. Entreposage, réalisation et élimination
+1
+Les biens qui se trouvaient dans le bien-fonds au moment de l'expulsion sont
+entreposés durant trois mois au plus. Les objets manifestement sans valeur ou
+périssables sont éliminés immédiatement.
+2
+
+Si le ou la propriétaire ne récupère pas les objets, ceux-ci peuvent être vendus ou éliminés au terme du délai de trois mois.
+3
+
+Le préfet ou la préfète organise la réalisation ou l'élimination.
+
+211.1
+
+34
+
+Art. 137d * 4. Frais et décompte
+1
+Les frais d'évacuation, de transport, d'entreposage, de réalisation ou d'élimination sont à la charge de la partie qui est expulsée. La partie qui demande
+l'expulsion doit avancer les frais d'évacuation et de transport.
+2
+
+Le préfet ou la préfète établit un décompte final par voie de décision qui pré cise en particulier les frais que la partie expulsée doit rembourser à la partie qui
+a demandé l'expulsion.
+Art. 137e * 5. Voies de droit et procédure
+1
+La décision du préfet ou de la préfète peut être attaquée devant la Cour suprême.
+2
+
+Les dispositions du code de procédure civile du 19 décembre 2008 (code de
+procédure civile, CPC)1) s'appliquent à la procédure.
+Art. 137f * 6. Délégation
+1
+Le Conseil-exécutif fixe les modalités d'application par voie d'ordonnance, notamment
+a
+b
+c
+
+le traitement de catégories d'objets particuliers,
+l'entreposage,
+la réalisation.
+
+Art. 137g * 7. Responsabilité
+1
+Le canton est responsable des dommages résultant d'actes intentionnels ou
+commis par négligence grave.
+2
+
+Les prétentions récursoires sont régies par les articles 102 ss de la loi du 16
+septembre 2004 sur le personnel (LPers)2).
 Art. 138 *
 
 …
@@ -1820,6 +1881,17 @@ Registre du commerce
 1 Organisation, surveillance et protection juridique *
 1
 Il y a un office du registre du commerce pour l’ensemble du canton. *
+
+1)
+2)
+
+RS 272
+RSB 153.01
+
+35
+
+211.1
+
 2
 
 Le préposé ou la préposée au registre du commerce doit avoir suivi une formation juridique complète ou avoir obtenu un titre universitaire ou un diplôme
@@ -1836,11 +1908,6 @@ La Direction de la justice, des affaires communales et des affaires ecclésiasti
 
 Les décisions de l’Office du registre du commerce peuvent faire l’objet d’un
 recours auprès de la Cour suprême dans un délai de 30 jours. *
-
-211.1
-
-34
-
 6
 
 Le Conseil-exécutif règle la surveillance et le pilotage par voie d’ordonnance. *
@@ -1887,6 +1954,10 @@ Art. 148 *
 
 …
 
+211.1
+
+36
+
 Art. 149 *
 
 …
@@ -1918,10 +1989,6 @@ Art. 155 *
 Art. 156 *
 
 …
-
-35
-
-211.1
 
 Art. 157
 Biens de famille
@@ -1955,7 +2022,15 @@ Si ces lettres de rente dépassent la charge maximale prévue en l'article 848
 du Code civil suisse, il sera pour l'excédent créé des cédules hypothécaires.
 3
 
+1)
+
 La case hypothécaire ne subira pas de changement.
+
+RSB 212.225.1
+
+37
+
+211.1
 
 Art. 161
 1.2 Créances hypothécaires résultant d'une délégation de dette
@@ -1977,15 +2052,6 @@ titres de gage au registre foncier fédéral.
 
 Ces titres ne peuvent être garantis qu'au moyen d'une simple annotation (art.
 961 CCS).
-
-1)
-
-RSB 212.225.1
-
-211.1
-
-36
-
 3
 
 Lorsqu'il fera l'annotation, le conservateur ou la conservatrice du registre foncier rendra d'office et par une missive spéciale les intéressés attentifs aux prescriptions qui précèdent. *
@@ -2008,6 +2074,11 @@ l'inscription et la confection des nouveaux titres prévus dans l'article 163; c
 
 Les frais de la réquisition d'inscription seront supportés conjointement par les
 intéressés.
+
+211.1
+
+38
+
 Art. 165
 
 2 Assimilation des droits de gage immobilier de l'ancien droit à
@@ -2031,10 +2102,6 @@ nouvelle partie du canton, les privilèges prévus par l'article 2103, chiffres
 1, 3 et 4 du Code civil français, en faveur du vendeur, des cohéritiers et
 des architectes, entrepreneurs, maçons et autres ouvriers.
 
-37
-
-211.1
-
 Art. 166
 
 3 Droit de profiter de la case libre en cas de paiement par amortissements
@@ -2054,6 +2121,15 @@ Il peut l'être simultanément pour tout le canton ou successivement par distric
 3
 
 La Direction de la justice, des affaires communales et des affaires ecclésiastiques fixe l'époque de cette introduction. *
+
+1)
+
+Abrogée, actuellement L du 11. 6. 2009 sur l'organisation des autorités judiciaires et du Ministère public (LOJM); RSB 161.1
+
+39
+
+211.1
+
 Art. 168
 
 2 Effets du registre foncier attachés aux formes de publicité de la
@@ -2076,15 +2152,6 @@ qui sera fixé par le Conseil-exécutif.
 
 Ce délai expiré, le conseil municipal requerra d'office l'inscription, aux frais du
 propriétaire.
-
-1)
-
-Abrogée, actuellement L du 11. 6. 2009 sur l'organisation des autorités judiciaires et du Ministère public (LOJM); RSB 161.1
-
-211.1
-
-38
-
 Art. 169
 3 Droits réels inadmissibles
 1
@@ -2110,6 +2177,10 @@ droits de gage immobilier qui grèvent une partie de l'immeuble seulement ou
 portent sur plusieurs bien-fonds n'appartenant pas au même propriétaire, ou
 bien dont le rang est incertain.
 
+211.1
+
+40
+
 3.3 Dispositions diverses
 Art. 172
 Le Code civil suisse applicable comme droit complémentaire
@@ -2129,20 +2200,8 @@ Art. 175
 
 4)
 
-1)
-2)
-3)
-4)
-
-RS 211.435.1
-Actuellement article 59, 1er alinéa
-Obsolet
-Obsolet
-
-39
 Art. 176 *
 
-211.1
 …
 
 Art. 177
@@ -2168,6 +2227,21 @@ La présente loi entrera en vigueur le 1er janvier 1912.
 Les dispositions de ses articles 2, 3, 9 et 14 relatives au droit des obligations
 n'auront force légale que lorsque la loi fédérale du 30 mars 1911 complétant le
 Code civil suisse (livre cinquième: CO) entrera en vigueur.
+
+1)
+2)
+3)
+4)
+
+RS 211.435.1
+Actuellement article 59, 1er alinéa
+Obsolet
+Obsolet
+
+41
+
+211.1
+
 3
 
 Celles de ses articles 75, 2 e alinéa, 82 à 86, 141, 142, 143, 170 et 171 entreront en vigueur dès qu'elle aura été acceptée par le peuple.
@@ -2185,6 +2259,7 @@ le président: Morgenthaler
 le chancelier: Kistler
 
 Approuvée par le Conseil fédéral le 4 août 1911.
+
 1)
 
 Les appendices I (Aperçu des dispositions principales du droit public cantonal se rapportant au
@@ -2193,7 +2268,7 @@ second tome du BL, p. 451 ss.
 
 211.1
 
-40
+42
 
 Tableau des modifications par date de décision
 Décision
@@ -2415,7 +2490,7 @@ V/421
 1970 d 207 | f 218
 1970 d 207 | f 218
 
-41
+43
 Décision
 07.06.1970
 07.06.1970
@@ -2697,7 +2772,7 @@ Décision
 22.11.1989
 22.11.1989
 
-42
+44
 Entrée en vigueur
 01.01.1991
 01.01.1991
@@ -2885,7 +2960,7 @@ abrogé
 1990 d 38 | f 40
 1990 d 38 | f 40
 
-43
+45
 Décision
 22.11.1989
 22.11.1989
@@ -3167,7 +3242,7 @@ Décision
 21.06.1995
 21.06.1995
 
-44
+46
 Entrée en vigueur
 01.01.1997
 01.01.1997
@@ -3355,7 +3430,7 @@ introduit
 95-109
 95-109
 
-45
+47
 Décision
 
 211.1
@@ -3536,8 +3611,8 @@ modifié
 modifié
 introduit
 introduit
-modifié
 titre modifié
+modifié
 modifié
 titre modifié
 introduit
@@ -3638,7 +3713,7 @@ Décision
 21.09.2007
 21.09.2007
 
-46
+48
 Entrée en vigueur
 01.01.2005
 01.01.2005
@@ -3826,7 +3901,7 @@ modifié
 07-101
 07-101
 
-47
+49
 Décision
 10.04.2008
 10.04.2008
@@ -4108,7 +4183,7 @@ Décision
 16.06.2011
 16.06.2011
 
-48
+50
 Entrée en vigueur
 01.01.2011
 01.01.2011
@@ -4228,12 +4303,12 @@ abrogé
 abrogé
 modifié
 modifié
-titre modifié
-modifié
-abrogé
-abrogé
 modifié
 titre modifié
+abrogé
+abrogé
+titre modifié
+modifié
 introduit
 introduit
 introduit
@@ -4246,8 +4321,8 @@ modifié
 abrogé
 introduit
 introduit
-modifié
 titre modifié
+modifié
 introduit
 introduit
 
@@ -4296,7 +4371,7 @@ introduit
 11-116
 11-116
 
-49
+51
 Décision
 16.06.2011
 16.06.2011
@@ -4458,10 +4533,10 @@ abrogé
 abrogé
 titre modifié
 modifié
-modifié
 titre modifié
 modifié
 titre modifié
+modifié
 abrogé
 titre modifié
 modifié
@@ -4553,8 +4628,15 @@ Décision
 09.06.2016
 22.03.2017
 22.03.2017
+05.09.2017
+05.09.2017
+05.09.2017
+05.09.2017
+05.09.2017
+05.09.2017
+05.09.2017
 
-50
+52
 Entrée en vigueur
 01.01.2013
 01.01.2013
@@ -4576,6 +4658,13 @@ Entrée en vigueur
 01.04.2017
 01.01.2018
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Elément
 
@@ -4603,6 +4692,13 @@ Art. 20a al. 2, a
 Art. 109a al. 1, d1
 Art. 109 al. 1, g
 Art. 109 al. 1, h
+Art. 137a
+Art. 137b
+Art. 137c
+Art. 137d
+Art. 137e
+Art. 137f
+Art. 137g
 
 abrogé
 abrogé
@@ -4623,6 +4719,13 @@ modifié
 modifié
 introduit
 modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 introduit
 
 12-47
@@ -4645,8 +4748,15 @@ introduit
 17-008
 17-049
 17-049
+18-015
+18-015
+18-015
+18-015
+18-015
+18-015
+18-015
 
-51
+53
 
 211.1
 
@@ -4871,7 +4981,7 @@ V/421
 
 211.1
 
-52
+54
 
 Elément
 
@@ -5107,7 +5217,7 @@ modifié
 99-60
 99-60
 
-53
+55
 
 211.1
 
@@ -5256,8 +5366,8 @@ Modification
 Référence ROB
 
 introduit
-modifié
 titre modifié
+modifié
 modifié
 titre modifié
 modifié
@@ -5347,7 +5457,7 @@ introduit
 
 211.1
 
-54
+56
 
 Elément
 
@@ -5501,8 +5611,8 @@ modifié
 titre modifié
 titre modifié
 modifié
-modifié
 titre modifié
+modifié
 introduit
 modifié
 modifié
@@ -5583,7 +5693,7 @@ modifié
 1990 d 79 | f 84
 95-64
 
-55
+57
 
 211.1
 
@@ -5823,7 +5933,7 @@ abrogé
 
 211.1
 
-56
+58
 
 Elément
 
@@ -6059,7 +6169,7 @@ modifié
 95-109
 1970 d 163 | f 168
 
-57
+59
 
 211.1
 
@@ -6299,7 +6409,7 @@ modifié
 
 211.1
 
-58
+60
 
 Elément
 
@@ -6460,8 +6570,8 @@ modifié
 modifié
 abrogé
 abrogé
-titre modifié
 modifié
+titre modifié
 modifié
 modifié
 abrogé
@@ -6535,7 +6645,7 @@ modifié
 08-134 | 09-90
 95-64
 
-59
+61
 
 211.1
 
@@ -6709,16 +6819,16 @@ abrogé
 introduit
 modifié
 abrogé
-modifié
 titre modifié
+modifié
 titre modifié
 modifié
 abrogé
 introduit
 introduit
 introduit
-modifié
 titre modifié
+modifié
 modifié
 abrogé
 abrogé
@@ -6775,13 +6885,20 @@ modifié
 
 211.1
 
-60
+62
 
 Elément
 
 Décision
 
 Art. 137
+Art. 137a
+Art. 137b
+Art. 137c
+Art. 137d
+Art. 137e
+Art. 137f
+Art. 137g
 Art. 138
 Art. 138a
 Art. 138a
@@ -6818,15 +6935,15 @@ Art. 140
 Art. 140a
 Art. 141
 Art. 142
-Art. 143
-Art. 144
-Art. 145
-Art. 146
-Art. 147
-Art. 148
-Art. 149
 
 22.11.1989
+05.09.2017
+05.09.2017
+05.09.2017
+05.09.2017
+05.09.2017
+05.09.2017
+05.09.2017
 11.06.2009
 22.11.1989
 10.11.1993
@@ -6863,16 +6980,16 @@ Art. 149
 22.11.1989
 22.11.1989
 22.11.1989
-22.11.1989
-22.11.1989
-22.11.1989
-22.11.1989
-22.11.1989
-22.11.1989
-22.11.1989
 
 Entrée en vigueur
 01.01.1991
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2011
 01.01.1991
 01.01.1994
@@ -6909,19 +7026,19 @@ Entrée en vigueur
 01.01.1991
 01.01.1991
 01.01.1991
-01.01.1991
-01.01.1991
-01.01.1991
-01.01.1991
-01.01.1991
-01.01.1991
-01.01.1991
 
 Modification
 
 Référence ROB
 
 abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 abrogé
 introduit
 modifié
@@ -6956,17 +7073,17 @@ modifié
 modifié
 abrogé
 introduit
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-abrogé
-abrogé
 abrogé
 abrogé
 
 1990 d 38 | f 40
+18-015
+18-015
+18-015
+18-015
+18-015
+18-015
+18-015
 09-148 | 10-44
 1990 d 38 | f 40
 1993 d 696 | f 714
@@ -7003,15 +7120,8 @@ abrogé
 1990 d 38 | f 40
 1990 d 38 | f 40
 1990 d 38 | f 40
-1990 d 38 | f 40
-1990 d 38 | f 40
-1990 d 38 | f 40
-1990 d 38 | f 40
-1990 d 38 | f 40
-1990 d 38 | f 40
-1990 d 38 | f 40
 
-61
+63
 
 211.1
 
@@ -7019,6 +7129,13 @@ Elément
 
 Décision
 
+Art. 143
+Art. 144
+Art. 145
+Art. 146
+Art. 147
+Art. 148
+Art. 149
 Art. 150
 Art. 151
 Art. 152
@@ -7040,6 +7157,13 @@ Art. 171 al. 1
 Art. 176
 Art. 177 al. 2
 
+22.11.1989
+22.11.1989
+22.11.1989
+22.11.1989
+22.11.1989
+22.11.1989
+22.11.1989
 22.11.1989
 22.11.1989
 22.11.1989
@@ -7069,6 +7193,13 @@ Entrée en vigueur
 01.01.1991
 01.01.1991
 01.01.1991
+01.01.1991
+01.01.1991
+01.01.1991
+01.01.1991
+01.01.1991
+01.01.1991
+01.01.1991
 01.01.1997
 01.01.2010
 01.01.1997
@@ -7087,6 +7218,13 @@ Modification
 
 Référence ROB
 
+abrogé
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
 abrogé
 abrogé
 abrogé
@@ -7108,6 +7246,13 @@ modifié
 abrogé
 modifié
 
+1990 d 38 | f 40
+1990 d 38 | f 40
+1990 d 38 | f 40
+1990 d 38 | f 40
+1990 d 38 | f 40
+1990 d 38 | f 40
+1990 d 38 | f 40
 1990 d 38 | f 40
 1990 d 38 | f 40
 1990 d 38 | f 40
