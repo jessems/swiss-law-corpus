@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/371"
 title: "Verordnung des BAV vom 14. Mai 2012 über den Eisenbahn-Netzzugang (NZV-BAV)"
 short: "NZV-BAV"
 lang: "de"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/371/20170301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-371-20170301-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/371/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-371-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,15 @@ Verordnung des BAV
 742.122.4
 
 (NZV-BAV)
-vom 14. Mai 2012 (Stand am 1. März 2017)
+vom 14. Mai 2012 (Stand am 1. Januar 2020)
 
 Das Bundesamt für Verkehr (BAV),
 gestützt auf die Eisenbahn-Netzzugangsverordnung vom 25. November 19982
 (NZV),3
 verordnet:
 
-Art. 14
+1. Abschnitt: Trassenpreis4
+Art. 15
 
 Basispreis
 (Art. 19 NZV)
@@ -66,10 +67,6 @@ a.
 Die Strecken werden in Geschwindigkeits- und Radienbänder nach Anhang
 1b eingeteilt.
 
-b.
-
-Die Preise der Fahrzeugtypen pro Geschwindigkeits- und Radienband werden im Anhang 1c festgelegt.
-
 AS 2012 3233
 1
 Fassung gemäss Ziff. I der V des BAV vom 21. Sept. 2016, in Kraft seit 1. Jan. 2017
@@ -80,6 +77,9 @@ SR 742.122
 Fassung gemäss Ziff. I der V des BAV vom 7. Febr. 2017, in Kraft seit 1. März 2017
 (AS 2017 615).
 4
+Eingefügt durch Ziff. I der V des BAV vom 19. Dez. 2018, in Kraft seit 1. Jan. 2019
+(AS 2019 29).
+5
 Fassung gemäss Ziff. I der V des BAV vom 21. Sept. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 3469).
 
@@ -88,6 +88,10 @@ Fassung gemäss Ziff. I der V des BAV vom 21. Sept. 2016, in Kraft seit 1. Jan. 
 742.122.4
 
 Eisenbahnen
+
+b.
+
+Die Preise der Fahrzeugtypen pro Geschwindigkeits- und Radienband werden im Anhang 1c festgelegt.
 
 c.
 
@@ -119,51 +123,58 @@ Halt auf den Strecken und Bahnhöfen nach Anhang 2 erhoben.
 3 Er wird für Züge, die fahrplanmässig an einem Bahnhof geteilt oder vereint wer-
 
 den, an diesem Bahnhof nur einmal erhoben.
-4 In den Rangierbahnhöfen nach Anhang 3 wird kein Haltezuschlag erhoben.
+4 In den Rangierbahnhöfen nach Artikel 5 wird kein Haltezuschlag erhoben.6
 
-Art. 35
+Art. 37
 
 Strompreis
 (Art. 20a NZV)
 
 1 Der
 
-Preis für den Bezug von Energie ab Fahrdraht (Strompreis) beträgt 12
-Rp./kWh. Er wird von 22 bis 6 Uhr um 40 Prozent gesenkt sowie von Montag bis
-Freitag von 6 bis 9 Uhr und von 16 bis 19 Uhr um 20 Prozent erhöht.
+Preis für den Bezug von Energie ab Fahrdraht (Strompreis) beträgt
+11 Rp./kWh. Er wird täglich von 22 bis 6 Uhr um 40 Prozent gesenkt sowie von
+Montag bis Freitag von 6 bis 9 Uhr und von 16 bis 19 Uhr um 20 Prozent erhöht.8
 
 2 Das BAV bewilligt den Gleichstrombahnen einen abweichenden Strompreis, wenn
 
 diese die abweichenden Kosten nachweisen.
-3 Die Netzbenutzerin muss den Verbrauch an elektrischer Energie messen. Sie muss
+3 Misst die Netzbenutzerin den Stromverbrauch nicht oder gibt sie der Infrastruktur-
 
-die Kalibrierung und Überwachung der Messeinrichtungen auf ihren Fahrzeugen,
-die korrekte Aufzeichnung und Ablesung der Messwerte sowie deren Aufteilung auf
-Hoch- und Niedertarifzeiten in nachweisbarer Form gewährleisten.
-4 Für Fahrzeuge ohne Rekuperationsbremsen werden die Ansätze nach Artikel 20a
-
-Absatz 3 NZV folgendermassen differenziert:
-
-5
+betreiberin die zwölfstellige Fahrzeugnummer des Triebfahrzeugs nicht an, so wird
+der Verbrauch anhand der Ansätze nach Anhang 5 mit einem Zuschlag nach Artikel 20a Absatz 3 NZV berechnet.9
+6
+7
+8
+9
 
 2
 
-a.
-
-Faktor 1.45 für Fahrten des regionalen Personenverkehrs;
-
-b.
-
-Faktor 1.15 für übrige Fahrten.
-
+Fassung gemäss Ziff. I der V des BAV vom 19. Dez. 2018, in Kraft seit 1. Jan. 2019
+(AS 2019 29).
 Fassung gemäss Ziff. I der V des BAV vom 21. Sept. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 3469).
+Fassung gemäss Ziff. I der V des BAV vom 19. Dez. 2018, in Kraft seit 1. Jan. 2019
+(AS 2019 29).
+Fassung gemäss Ziff. I der V des BAV vom 19. Dez. 2018, in Kraft seit 1. Jan. 2019
+(AS 2019 29).
 
 Eisenbahn-Netzzugang. V des BAV
 
-Art. 4
-
 742.122.4
+
+4 Für Fahrzeuge ohne Rekuperationsbremsen werden diese Ansätze mit folgenden
+
+Faktoren multipliziert:
+a.
+
+Faktor 1,45 für Fahrten des regionalen Personenverkehrs;
+
+b.
+
+Faktor 1,15 für übrige Fahrten.10
+
+Art. 4
 
 ETCS-Rabatt
 (Art. 19c NZV)
@@ -194,12 +205,19 @@ den Nachweis, dass diese Fahrzeuge regelmässig auf einer Strecke nach Absatz 1 
 4 Gestützt auf die Bewilligung des BAV erstattet die Infrastrukturbetreiberin dieser
 
 Strecke den ETCS-Rabatt der Netzbenutzerin.
-Art. 56
+
+2. Abschnitt: Zusatzleistungen, Publikation11
+Art. 512
 
 Rangieren in Rangierbahnhöfen
 (Art. 22 Abs. 1 Bst. g NZV)
 
 Die Zusatzleistung Rangieren wird in den folgenden Rangierbahnhöfen im 24-Stunden-Betrieb angeboten:
+
+10
+11
+12
+
 a.
 
 Grenzrangierbahnhof Basel RB;
@@ -220,7 +238,19 @@ e.
 
 Rangierbahnhof RB Limmattal.
 
+Fassung gemäss Ziff. I der V des BAV vom 19. Dez. 2018, in Kraft seit 1. Jan. 2019
+(AS 2019 29).
+Eingefügt durch Ziff. I der V des BAV vom 19. Dez. 2018, in Kraft seit 1. Jan. 2019
+(AS 2019 29).
+Fassung gemäss Ziff. I der V vom 7. Febr. 2017, in Kraft seit 1. März 2017
+(AS 2017 615).
+
+3
+
+742.122.4
 Art. 6
+
+Eisenbahnen
 
 Offenhaltung einer Strecke ausserhalb der üblichen Betriebszeiten
 (Art. 22 Abs. 1 Bst. h NZV)
@@ -242,18 +272,6 @@ Publikation
 
 Infrastrukturbetreiberin muss die Publikationen nach Artikel 10 Absatz 1
 Buchstabe d NZV:
-
-6
-
-Fassung gemäss Ziff. I der V vom 7. Febr. 2017, in Kraft seit 1. März 2017
-(AS 2017 615).
-
-3
-
-742.122.4
-
-Eisenbahnen
-
 a.
 
 im Internet öffentlich zugänglich machen; und
@@ -265,7 +283,9 @@ dem BAV zustellen.
 2 Sie muss die Berechnungsgrundlagen für die Festlegung der Preise für Zusatzleis-
 
 tungen bekanntgeben.
-Art. 87
+
+3. Abschnitt: Trassenzuteilung13
+Art. 814
 
 Trassenzuteilung bei Bestellkonflikten
 (Art. 12 und 12c Abs. 1 und 2 Bst. a und b NZV)
@@ -281,6 +301,12 @@ Verkehrsart nicht einschränken.
 3 Bei Bestellkonflikten, die ausschliesslich Trassen des Personenverkehrs betreffen
 
 und für die keine Lösung nach Absatz 1 oder 2 zustande kommt, gilt die nachstehende Rangfolge:
+
+13
+14
+
+4
+
 a.
 
 Anträge, die aufgrund einer Rahmenvereinbarung gestellt werden;
@@ -292,6 +318,15 @@ Anträge für den vertakteten Personenverkehr;
 c.
 
 Anträge für Züge, die den höheren Deckungsbeitrag liefern.
+
+Eingefügt durch Ziff. I der V des BAV vom 19. Dez. 2018, in Kraft seit 1. Jan. 2019
+(AS 2019 29).
+Eingefügt durch Ziff. I der V des BAV vom 7. Febr. 2017, in Kraft seit 1. März 2017
+(AS 2017 615).
+
+Eisenbahn-Netzzugang. V des BAV
+
+742.122.4
 
 4 Bei
 
@@ -324,20 +359,9 @@ Woche verkehren,
 5 In den Fällen nach Absatz 4 Buchstabe d ist die Zahl der Verkehrstage gemäss
 
 Antrag massgebend. Innerhalb der einzelnen Häufigkeitskategorien sind die Anträge
-7
-
-4
-
-Eingefügt durch Ziff. I der V des BAV vom 7. Febr. 2017, in Kraft seit 1. März 2017
-(AS 2017 615).
-
-Eisenbahn-Netzzugang. V des BAV
-
-742.122.4
-
 gleichrangig. Erreichen Züge im Jahresdurchschnitt weniger als einen Verkehrstag
 pro Woche, so werden die effektiv bestellten Verkehrstage pro Fahrplanjahr verglichen.
-Art. 98
+Art. 915
 
 Bietverfahren
 (Art. 12c Abs. 3 NZV)
@@ -357,6 +381,18 @@ Gebot mehr als 1000 Franken, so legt die Infrastrukturbetreiberin den zu bezahle
 5 Werden mehrere Gebote in derselben Höhe eingereicht, so wird das Bietverfahren
 
 weitergeführt, bis eine Antragstellerin obsiegt.
+
+15
+
+Eingefügt durch Ziff. I der V des BAV vom 7. Febr. 2017, in Kraft seit 1. März 2017
+(AS 2017 615).
+
+5
+
+742.122.4
+
+Eisenbahnen
+
 6 Die Infrastrukturbetreiberin führt über das Bietverfahren ein Protokoll.
 7 Eine Antragstellerin, die im Bietverfahren unterliegt, kann ohne Kostenfolge von
 
@@ -366,7 +402,7 @@ der im Rahmen des Bietverfahrens nicht zugeteilten Trasse nutzen könnte.
 
 genden Antragstellerin geschuldet, wenn diese von der Trassenzuteilung zurücktritt.
 In diesem Fall wird die Trasse der Restkapazität zugewiesen.
-Art. 109
+Art. 1016
 
 Trassenvergabe bei zeitweisen Streckensperrungen für Bauarbeiten
 (Art. 11b NZV)
@@ -383,60 +419,157 @@ Netznutzungsplans den Verkehrsarten zuzuteilen.
 
 die aufgrund der Streckensperrungen eingeschränkte Kapazität für die
 Zuteilung der Trassen nach dem Netznutzungsplan nicht aus, so kann die Infrastrukturbetreiberin für die Dauer der Kapazitätseinschränkung die vorgesehene Anzahl
+Trassen und deren Qualität nach Verkehrsart für die betroffene Strecke sowie für die
+in Betracht gezogenen Umleitungsstrecken anpassen.
 
-8
-9
+4. Abschnitt:17 Streckensperrungen für Bauarbeiten
+Art. 10a
+
+Arten von Streckensperrungen
+(Art. 11b Abs. 1–3 NZV)
+
+1 Eine Wochenendsperre beginnt frühestens am Freitagabend nach der Hauptver-
+
+kehrszeit (HVZ) und endet spätestens am Montagmorgen vor der HVZ.
+2 Eine verlängerte Nachtsperre beginnt frühestens am Abend nach der HVZ und
+
+endet spätestens am folgenden Morgen vor der HVZ.
+3 Die
+
+Transportketten gelten im Personenverkehr als gewährleistet, wenn sich
+dadurch die gesamte Reisezeit für Reisen von bis zu einer Stunde planmässiger
+Dauer um höchstens 15 Minuten und für Reisen von längerer planmässiger Dauer
+um höchstens 30 Minuten verlängert.
+
+16
+17
+
+6
 
 Eingefügt durch Ziff. I der V des BAV vom 7. Febr. 2017, in Kraft seit 1. März 2017
 (AS 2017 615).
-Eingefügt durch Ziff. I der V des BAV vom 7. Febr. 2017, in Kraft seit 1. März 2017
-(AS 2017 615).
+Eingefügt durch Ziff. I der V des BAV vom 19. Dez. 2018, in Kraft seit 1. Jan. 2019
+(AS 2019 29).
 
-5
+Eisenbahn-Netzzugang. V des BAV
+
+Art. 10b
 
 742.122.4
 
-Eisenbahnen
+Kosten der Eisenbahnverkehrsunternehmen bei Streckensperrungen
+(Art. 11b Abs. 4 NZV)
 
-Trassen und deren Qualität nach Verkehrsart für die betroffene Strecke sowie für die
-in Betracht gezogenen Umleitungsstrecken anpassen.
-Art. 1110
+Die Eisenbahnverkehrsunternehmen tragen bei Streckensperrungen die eigenen
+Kosten für:
+a.
+
+die Planung und Vorbereitung des Ersatzverkehrs und der Umleitungen;
+
+b.
+
+die zusätzlichen betrieblichen Leistungen;
+
+c.
+
+die Betreuung der Kundinnen und Kunden;
+
+d.
+
+die Distribution; und
+
+e.
+
+die Kommunikation.
+
+Art. 10c
+
+Entschädigung im übrigen Verkehr
+(Art. 11b Abs. 5 NZV)
+
+1 Im
+
+Güterverkehr auf Normalspurstrecken entrichtet die Infrastrukturbetreiberin
+dem Eisenbahnverkehrsunternehmen bei Umleitungen auf der Schiene eine Entschädigung von 800 Franken pro betroffenen Zug, ausgenommen Dienstzüge.
+
+2 Ist eine Umleitung auf der Schiene nicht möglich, so beträgt die Entschädigung
+
+1500 Franken pro betroffenen Zug.
+3 Auf Schmalspurstrecken entspricht die Entschädigung den Mehrkosten, die dem
+
+Eisenbahnverkehrsunternehmen entstehen.
+Art. 10d
+
+Pauschale bei verspäteter Bekanntgabe einer Sperrung
+(Art. 11b Abs. 6 NZV)
+
+1 Bei verspäteter Bekanntgabe einer Streckensperrung entrichtet die Infrastrukturbe-
+
+treiberin dem Eisenbahnverkehrsunternehmen eine Pauschale von 2000 Franken pro
+betroffenen Zug.
+2 Ist eine Umleitung auf der Schiene nicht möglich, so beträgt die Pauschale 3000
+
+Franken pro betroffenen Zug.
+
+5. Abschnitt: Schlussbestimmungen18
+Art. 1119
 
 Aufhebung bisherigen Rechts
 
-Die Ausführungsbestimmungen vom 7. Juni 199911 zur Eisenbahn-Netzzugangsverordnung werden aufgehoben.
-Art. 1212
+Die Ausführungsbestimmungen vom 7. Juni 199920 zur Eisenbahn-Netzzugangsverordnung werden aufgehoben.
+
+18
+19
+20
+
+Eingefügt durch Ziff. I der V des BAV vom 19. Dez. 2018, in Kraft seit 1. Jan. 2019
+(AS 2019 29).
+Ursprünglich Art. 8.
+[AS 2000 1037, 2002 196, 2006 4801, 2007 4655, 2009 5815, 2011 1249]
+
+7
+
+742.122.4
+Art. 1221
+
+Eisenbahnen
 
 Übergangsbestimmung zur Änderung vom 21. September 2016
 
 Für Züge des abgeltungsberechtigten regionalen Personenverkehrs nach Artikel 28
-des Personenbeförderungsgesetzes vom 20. März 200913 berechnet sich der Basispreis Verschleiss bis zum 9. Dezember 2017 nach Artikel 1 Absatz 3.
-Art. 1314
+des Personenbeförderungsgesetzes vom 20. März 200922 berechnet sich der Basispreis Verschleiss bis zum 9. Dezember 2017 nach Artikel 1 Absatz 3.
+Art. 12a23
+
+Übergangsbestimmung zur Änderung vom 14. November 2019
+
+Für Fahrzeuge, für die beim Inkrafttreten der Änderung vom 14. November 2019 ein
+Ersatz bestellt ist, wird der Zuschlag nach Artikel 20a Absatz 3 NZV bis zum
+31. Dezember 2022 nicht erhoben.
+Art. 1324
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
-10
-11
-12
-13
-14
+21
+22
+23
+24
 
-6
+8
 
-Ursprünglich Art. 8.
-[AS 2000 1037, 2002 196, 2006 4801, 2007 4655, 2009 5815, 2011 1249]
 Ursprünglich Art. 8a. Eingefügt durch Ziff. I der V des BAV vom 21. Sept. 2016, in Kraft
 seit 1. Jan. 2017 (AS 2016 3469).
 SR 745.1
+Eingefügt durch Ziff. I der V des BAV vom 14. Nov. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 4229).
 Ursprünglich Art. 9.
 
 742.122.4
 
 Eisenbahn-Netzzugang. V des BAV
 
-Anhang 115
+Anhang 125
 (Art. 1 Abs. 2)
 
 Streckenkategorien nach Artikel 19a Absatz 1 NZV
@@ -491,12 +624,12 @@ Inbetriebnahme
 653 (Lenzburg –) Hendschiken – Rotkreuz –
 Immensee
 660 (Luzern –) Fluhmühle – Zug – Thalwil
-15
+25
 
 Fassung gemäss Ziff. II Abs. 2 der V des BAV vom 21. Sept. 2016, in Kraft seit
 1. Jan. 2017 (AS 2016 3469).
 
-7
+9
 
 742.122.4
 
@@ -563,7 +696,7 @@ Châtelaine (– Genève)
 152 La Praille – Furet (– Châtelaine)
 153 Genève-Stade (– Genève), bis Inbe-
 
-8
+10
 
 742.122.4
 
@@ -628,7 +761,7 @@ Ost (– Dulliken)
 Brugg Süd (– Lupfig)
 153
 
-9
+11
 
 742.122.4
 
@@ -677,8 +810,8 @@ Romanshorn West (– Rorschach)
 112.1 Vevey – Blonay
 131 St. Gingolph – Monthey
 112.2 Blonay – Ondallaz (– Les Pleïades)
-133 Martigny – Sembrancher – Orsières
 120 Montreux – Zweisimmen – Lenk i.S.
+133 Martigny – Sembrancher – Orsières
 134 Sembrancher – Le Châble
 121 Montreux – Caux (– Rochers-de-Naye)
 154 Genève Eaux-Vives – Grenze
@@ -711,7 +844,7 @@ Lyss
 bourg/Freiburg
 Saignelégier –
 
-10
+12
 
 742.122.4
 
@@ -725,8 +858,8 @@ b. Schmalspur:
 Glovelier
 255.1 Ins – Muntelier (– Murten/Morat)
 237 Le Noirmont– Tramelan –
-255.2 Murten/Morat – Givisiez (– FriTavannes
-bourg/Freiburg)
+Tavannes
+255.2 Murten/Morat – Givisiez (– Fribourg/Freiburg)
 253 Bulle-bif. – Broc
 411 Moutier – Solothurn West
 256 Palézieux – Bulle – Montbovon
@@ -781,8 +914,8 @@ Locarno
 635 Lugano – Ponte Tresa
 820.1 Schaffhausen – Kreuzlingen
 643 Aarau – Schöftland
-821 Oberwinterthur – Etzwilen
 644 Aarau – Menziken
+821 Oberwinterthur – Etzwilen
 830.1 Weinfelden – Kreuzlingen
 655 Wohlen – Bremgarten – Dietikon
 835 Wil – Weinfelden
@@ -810,7 +943,7 @@ Locarno
 960.1 Samedan – Pontresina
 960.2 Bever – Scuol-Tarasp
 
-11
+13
 
 742.122.4
 
@@ -830,18 +963,18 @@ Riffelalp – Hotel Riffelalp;
 Basel Bhf SBB – Münchensteinerstrasse und
 Basel Schänzli – Pratteln (BLT)
 
-12
+14
 
 742.122.4
 
 Eisenbahn-Netzzugang. V des BAV
 
-Anhang 1a16
+Anhang 1a26
 (Art. 1 Abs. 4)
 
 Basispreis Verschleiss: Formel
 Der Basispreis Verschleiss entspricht den Kosten, die nach der folgenden Formel
-berechnet werden:17
+berechnet werden:27
 C(V,R)i = [k1xFRQxQf3+k2xQf1.2+ α(k3xTpv)+k4xFRWbxWbf+k5x√(f51xQW1852+f52xYW1852)]xS
 
 Dabei gelten:
@@ -891,14 +1024,14 @@ FRWb
 
 radienabhängiger Überhöhungswert zum Kalibrierfaktor k4;
 
-16
-17
+26
+27
 
 Eingefügt durch Ziff. II Abs. 1 der V des BAV vom 21. Sept. 2016, in Kraft seit
 1. Jan. 2017 (AS 2016 3469).
 Die Anleitung für die Berechnung des Basispreises Verschleiss einschliesslich der Parameterwerte kann kostenlos unter www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Verordnungen des UVEK und des BAV eingesehen werden.
 
-13
+15
 
 742.122.4
 
@@ -933,12 +1066,12 @@ S
 
 Skalierfaktor zum Erreichen des Preisniveaus nach Artikel 1 Absatz 3.
 
-14
+16
 
 Eisenbahn-Netzzugang. V des BAV
 
 742.122.4
-Anhang 1b18
+Anhang 1b28
 (Art. 1 Abs. 4 Bst. a)
 
 Basispreis Verschleiss: Geschwindigkeits- und Radienbänder
@@ -969,7 +1102,7 @@ v200 = 161…200 km/h
 
 2. Radienbänder für Kurven (Radien r ≤ 1200 m):
 
-18
+28
 
 a.
 
@@ -990,51 +1123,53 @@ r300 ≤ 300 m
 Eingefügt durch Ziff. II Abs. 1 der V des BAV vom 21. Sept. 2016, in Kraft seit
 1. Jan. 2017 (AS 2016 3469).
 
-15
-
-742.122.4
-
-Eisenbahnen
-
-Anhang 1c19
-(Art. 1 Abs. 4 Bst. b)
-
-Basispreis Verschleiss: Preise der Fahrzeugtypen pro
-Geschwindigkeits- und Radienband nach Anhang 1b20
-
-19
-20
-
-16
-
-Eingefügt durch Ziff. II Abs. 1 der V des BAV vom 21. Sept. 2016, in Kraft seit
-1. Jan. 2017 (AS 2016 3469).
-Der Text dieses Anhangs wird nicht in der AS publiziert. Er kann kostenlos unter
-www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Verordnungen des UVEK und des BAV eingesehen werden.
-
-Eisenbahn-Netzzugang. V des BAV
-
-742.122.4
-Anhang 1d21
-(Art. 1 Abs. 4 Bst. c)
-
-Basispreis Verschleiss: historische Fahrzeuge22
-
-21
-22
-
-Eingefügt durch Ziff. II Abs. 1 der V des BAV vom 21. Sept. 2016, in Kraft seit
-1. Jan. 2017 (AS 2016 3469).
-Der Text dieses Anhangs wird nicht in der AS publiziert. Er kann kostenlos unter
-www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Verordnungen des UVEK und des BAV eingesehen werden.
-
 17
 
 742.122.4
 
 Eisenbahnen
 
-Anhang 223
+Anhang 1c29
+(Art. 1 Abs. 4 Bst. b)
+
+Basispreis Verschleiss: Preise der Fahrzeugtypen pro
+Geschwindigkeits- und Radienband nach Anhang 1b30
+
+29
+
+30
+
+18
+
+Eingefügt durch Ziff. II Abs. 1 der V des BAV vom 21. Sept. 2016 (AS 2016 3469).
+Fassung gemäss Ziff. II Abs. 1 der V des BAV vom 19. Dez. 2018, in Kraft seit
+1. Jan. 2019 (AS 2019 29).
+Der Text dieses Anhangs wird nicht in der AS publiziert. Er kann kostenlos eingesehen
+werden unter www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Verordnungen des UVEK und des BAV.
+
+Eisenbahn-Netzzugang. V des BAV
+
+742.122.4
+Anhang 1d31
+(Art. 1 Abs. 4 Bst. c)
+
+Basispreis Verschleiss: historische Fahrzeuge32
+
+31
+32
+
+Eingefügt durch Ziff. II Abs. 1 der V des BAV vom 21. Sept. 2016, in Kraft seit
+1. Jan. 2017 (AS 2016 3469).
+Der Text dieses Anhangs wird nicht in der AS publiziert. Er kann kostenlos unter
+www.bav.admin.ch > Rechtliches > Weitere Rechtsgrundlagen und Vorschriften > Verordnungen des UVEK und des BAV eingesehen werden.
+
+19
+
+742.122.4
+
+Eisenbahnen
+
+Anhang 233
 (Art. 2)
 
 Strecken und Bahnhöfe mit Haltezuschlag nach Artikel 19a
@@ -1085,17 +1220,15 @@ Abzw. (– Ostermundigen)
 451.3 Langenthal – Aarburg-Oftringen
 459 Äspli – Mattstetten Abzw. (– Hindelbank)
 490 (Rothrist –) Aarburg West – Aarburg Süd (– Zofingen)
-500.1 Basel SBB – Liestal – Olten
 
 keine
 
-23
+33
 
-18
+20
 
-Fassung gemäss Ziff. II Abs. 1 der V des BAV vom 7. Febr. 2017, in Kraft seit 1. März
-2017
-(AS 2017 615).
+Fassung gemäss Ziff. II Abs. 1 der V des BAV vom 7. Febr. 2017, in Kraft seit
+1. März 2017(AS 2017 615).
 
 742.122.4
 
@@ -1105,6 +1238,7 @@ a. Normalspur:
 
 b. Schmalspur:
 
+500.1 Basel SBB – Liestal – Olten
 501 (Muttenz–) Pratteln (– Liestal)
 504 (Basel SBB –) Basel SBB RB Nordkopf – Muttenz
 508.1 Gellert Nord – Basel SBB RB Nordkopf
@@ -1132,8 +1266,7 @@ b. Schmalspur:
 704.1 Würenlos – Killwangen-Spreitenbach
 704.3 Zürich Altstetten – Hard (– Zürich Oerlikon)
 710 Brugg AG – Zürich HB
-711 Zürich Altstetten – Zürich Hardbrücke – Zürich HB
-(Museumstrasse)
+711 Zürich Altstetten – Zürich Hardbrücke – Zürich HB (Museumstrasse)
 715 Zürich Altstetten – Vorbhf. – Zürich HB
 719 Zürich Altstetten (– Zürich Wiedikon)
 720 (Zürich HB –) ZBT (– Thalwil)
@@ -1155,6 +1288,12 @@ b. Schmalspur:
 900 Ziegelbrücke – Sargans
 905 Sargans – Chur
 
+21
+
+742.122.4
+
+Eisenbahnen
+
 2. Bahnhöfe
 a. Normalspur:
 
@@ -1162,15 +1301,6 @@ b. Schmalspur:
 
 Arth-Goldau
 Auvernier
-
-keine
-
-19
-
-742.122.4
-
-a. Normalspur:
-
 Bern
 Bülach
 Burgdorf
@@ -1224,16 +1354,10 @@ Turgi
 Vevey
 Wädenswil
 Wallisellen
-Weinfelden
-Wil SG
-Winterthur
-Winterthur Grüze
 
-20
+keine
 
-Eisenbahnen
-
-b. Schmalspur:
+22
 
 742.122.4
 
@@ -1243,6 +1367,10 @@ a. Normalspur:
 
 b. Schmalspur:
 
+Weinfelden
+Wil SG
+Winterthur
+Winterthur Grüze
 Wohlen
 Yverdon-les-Bains
 Ziegelbrücke
@@ -1250,17 +1378,17 @@ Zürich HB
 Zürich Altstetten
 Zürich Hardbrücke
 
-21
+23
 
 742.122.4
 
 Eisenbahnen
 
-Anhang 324
+Anhang 334
+
+34
 
 24
-
-22
 
 Aufgehoben durch Ziff. II Abs. 2 der V des BAV vom 7. Febr. 2017, mit Wirkung seit
 1. März 2017 (AS 2017 615).
@@ -1298,10 +1426,86 @@ Chiasso (Grenze)
 
 Giubiasco – Pino-Tronzano (Grenze)
 
-23
+25
 
 742.122.4
 
-24
-
 Eisenbahnen
+
+Anhang 535
+(Art. 3 Abs. 3)
+
+Pauschale Ansätze für den Stromverbrauch
+Zugskategorie
+
+Ansätze (kWh pro Btkm)
+Fahrzeuge mit Rekupera- Fahrzeuge ohne
+tionsbremsen
+Rekuperationsbremsen
+
+1. Intercity/Eurocity
+
+0.0235
+
+0.0271
+
+2. Schnellzug/Interregio
+
+0.0235
+
+0.0271
+
+3. Regionalzug
+
+0.0370
+
+0.0537
+
+4. S-Bahn
+
+0.0370
+
+0.0537
+
+5. Regioexpress
+
+0.0310
+
+0.0356
+
+6. Ferngüterzug
+
+0.0180
+
+0.0207
+
+7. Fahrten mit historischen Triebfahrzeugen
+
+0.0303
+
+0.0348
+
+8. Traktorgüterzug
+
+0.0347
+
+0.0399
+
+9. Lokzug
+
+0.0410
+
+0.0471
+
+10. Leermaterialzüge des Personenverkehrs
+
+0.0295
+
+0.0339
+
+35
+
+26
+
+Eingefügt durch Ziff. II Abs. 2 der V des BAV vom 19. Dez. 2018, in Kraft seit
+1. Jan. 2019 (AS 2019 29).
