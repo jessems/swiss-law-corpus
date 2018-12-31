@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "112.10"
 title: "Verordnung zum Bundesgesetz über die Ausländerinnen und Ausländer"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/13452/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/248258/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3258"
 format: "pdf"
 ---
@@ -16,34 +16,30 @@ format: "pdf"
 Verordnung
 zum Bundesgesetz über die Ausländerinnen und
 Ausländer
-Vom 14. Mai 2013 (Stand 1. Juli 2013)
-
+Vom 14. Mai 2013 (Stand 1. Januar 2019)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf Art. 98 Absatz 3 des Bundesgesetzes vom 16. Dezember 20051)
 über die Ausländerinnen und Ausländer, Art. 88 Absatz 1 der Verordnung vom
-24. Oktober 20072) über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE)
-sowie § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
+24. Oktober 20072) über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE) sowie § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19843),
 beschliesst:
 § 1
 Kantonale Zuständigkeiten
 1
 Für den Vollzug des Bundesgesetzes über die Ausländerinnen und Ausländer4) und dessen Ausführungsverordnungen sind zuständig:
-a.
-das Amt für Migration als kantonale Ausländerbehörde;
+a. * das Amt für Migration und Bürgerrecht als kantonale Ausländerbehörde;
 b.
 das Kantonale Amt für Industrie, Gewerbe und Arbeit (KIGA) als kantonale Arbeitsmarktbehörde.
 § 2
 Meldewesen der Gemeinden
 1
-Das Meldewesen zwischen dem Bund, dem Kanton und den Gemeinden
-richtet sich nach der Verordnung vom 12. April 20065) des Bundesrats über das
+Das Meldewesen zwischen dem Bund, dem Kanton und den Gemeinden richtet sich nach der Verordnung vom 12. April 20065) des Bundesrats über das
 Zentrale Migrationsinformationssystem (ZEMIS-Verordnung) und den gestützt
 darauf erlassenen Wegleitungen des Bundesamts für Migration.
 § 3
 Aufhebung bisherigen Rechts
 1
-Die Verordnung vom 12. Dezember 2000 6) zum Bundesgesetz über die Ausländerinnen und Ausländer wird aufgehoben.
+Die Verordnung vom 12. Dezember 20006) zum Bundesgesetz über die Ausländerinnen und Ausländer wird aufgehoben.
 
 1)
 2)
@@ -101,6 +97,16 @@ Erstfassung
 
 GS 38.0125
 
+05.06.2018
+
+01.01.2019
+
+§ 1 Abs. 1, Bst. a.
+
+geändert
+
+GS 2018.040
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0125
@@ -129,6 +135,16 @@ Erlass
 Erstfassung
 
 GS 38.0125
+
+§ 1 Abs. 1, Bst. a.
+
+05.06.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.040
 
 * Änderungstabellen am Schluss des Erlasses
 
