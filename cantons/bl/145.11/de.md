@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.11"
 title: "Dienstordnung der Sicherheitsdirektion"
 lang: "de"
-version: "2018-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/145.11/versions/2150/show_as_json"
+version: "2019-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/145.11/versions/2585/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3116"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Dienstordnung<br>der Sicherheitsdirektion \*
 
-Vom 23.10.1984 (Stand 01.04.2018)
+Vom 23.10.1984 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 20 Absatz 4 und § 24 des Gesetzes vom 28. September 2017[^1] über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL), \*
+gestützt auf § 20 Abs. 4 und § 24 des Gesetzes vom 28. September 2017[^1] über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL), \*
 
 beschliesst:
 
@@ -91,39 +91,46 @@ beschliesst:
 
 ###### § 2a \* …
 
-###### § 3 \* Direktionsvorsteherin oder Direktionsvorsteher
+###### § 3 \* …
 
-<sup>1</sup> Die Direktionsvorsteherin oder der Direktionsvorsteher erlässt die Stellenbeschriebe für die Bereichsleiterinnen und Bereichsleiter und regelt deren Stellvertretung. \*
-
-<sup>2</sup> Sie oder er oder die Generalsekretärin oder der Generalsekretär als Beauftragte/er überweist den Bereichen die in ihren Geschäftsbereich fallenden Aufgaben.
-
-###### § 3a \* Bereichsleiterinnen und Bereichsleiter
-
-<sup>1</sup> Die Bereichsleiterinnen und Bereichsleiter führen als Beauftragte der Direktionsvorsteherin oder des Direktionsvorstehers ihren Bereich in betrieblicher, fachlicher, finanzieller und personeller Hinsicht.
-
-<sup>2</sup> … \*
+###### § 3a \* …
 
 ###### § 3b \* Geschäftsleitung
 
-<sup>1</sup> Die Direktionsvorsteherin oder der Direktionsvorsteher bildet zusammen mit den Bereichsleiterinnen und Bereichsleitern die Geschäftsleitung der Direktion.
+<sup>1</sup> Die Geschäftsleitung setzt sich aus folgenden Mitgliedern zusammen: \*
+
+- a. \* der Direktionsvorsteherin oder dem Direktionsvorsteher;
+- b. \* der Generalsekretärin oder dem Generalsekretär;
+- c. \* 4 Dienststellenleiterinnen oder Dienststellenleitern, die von der Direktionsvorsteherin oder vom Direktionsvorsteher bestimmt werden;
+- d. \* der Leiterin oder dem Leiter Kommunikation.
+
+Die Direktionsvorsteherin oder der Direktionsvorsteher kann weitere Personen zur Teilnahme an den Sitzungen der Geschäftsleitung einladen.
 
 <sup>2</sup> Die Geschäftsleitung steht unter dem Vorsitz der Direktionsvorsteherin oder des Direktionsvorstehers.
 
 <sup>3</sup> Die Geschäftsleitung berät und unterstützt die Direktionsvorsteherin oder den Direktionsvorsteher bei der Erfüllung ihrer bzw. seiner Aufgaben, insbesondere bei Geschäften des Regierungsrats und der Direktion von strategisch politischer Bedeutung.
 
+###### § 3c \* Geschäftsleitung, Rhythmus und Protokoll
+
+<sup>1</sup> Die Sitzungen der Geschäftsleitung finden in der Regel 14-täglich statt.
+
+<sup>2</sup> Es wird eine Aktennotiz über den Inhalt und die Ergebnisse der Sitzungen verfasst.
+
+<sup>3</sup> Das Generalsekretariat stellt die Aktennotiz allen Dienststellenleiterinnen und Dienststellenleitern zur Information zu.
+
 ###### § 4 Befugnisse der Dienststellen
 
-<sup>1</sup> Die Befugnis der Dienststellen, Verfügungen zu erlassen, richtet sich nach der Gesetzgebung und den Vorschriften dieser Verordnung (§ 20 Absatz 4 RVOG BL[^3]). \*
+<sup>1</sup> Die Befugnis der Dienststellen, Verfügungen zu erlassen, richtet sich nach der Gesetzgebung und den Vorschriften dieser Verordnung (§ 20 Abs. 4 RVOG BL[^3]). \*
 
 <sup>2</sup> Die Befugnis der Abteilungen und Ressorts, Verfügungen zu erlassen, richtet sich nach der Gesetzgebung. Soweit ihre Abteilungen und Ressorts von der Dienststelle mit der selbständigen Erledigung von Aufgaben beauftragt sind, erlassen und unterzeichnen sie die Verfügungen im Namen der Dienststellen.
 
-<sup>3</sup> Die Dienststelle, welche die Verfügung erlassen hat, stellt die Rechtskraftbescheinigung gemäss § 30 Absatz 3 Buchstabe a der Verordnung vom 30. November 2004[^4] zum Verwaltungsverfahrensgesetz Basel-Landschaft (Vo VwVG BL) aus. \*
+<sup>3</sup> Die Dienststelle, welche die Verfügung erlassen hat, stellt die Rechtskraftbescheinigung gemäss § 30 Abs. 3 Bst. a der Verordnung vom 30. November 2004[^4] zum Verwaltungsverfahrensgesetz Basel-Landschaft (Vo VwVG BL) aus. \*
 
 ###### § 5 \* Dienststellenleiterinnen und Dienststellenleiter
 
 <sup>1</sup> Die Dienststellenleiterin oder der Dienststellenleiter unterzeichnet die Verfügungen im Namen der Dienststelle.
 
-<sup>2</sup> Sie oder er kann die Unterschriftsberechtigung an Mitarbeitende delegieren, unter Vorbehalt von § 4 Absatz 2 2. Satz.
+<sup>2</sup> Sie oder er kann die Unterschriftsberechtigung an Mitarbeitende delegieren, unter Vorbehalt von § 4 Abs. 2 2. Satz.
 
 <sup>3</sup> Sie oder er erlässt die Stellenbeschriebe für die Abteilungs- und Ressortleiterinnen und -leiter. \*
 
@@ -133,7 +140,13 @@ beschliesst:
 
 <sup>1</sup> Zur Koordination der Aufgaben der Direktion und zum Informationsaustausch finden unter der Leitung der Direktionsvorsteherin oder des Direktionsvorstehers Direktionskonferenzen statt.
 
-<sup>2</sup> An den Direktionskonferenzen nehmen die Dienststellenleiterinnen und Dienststellenleiter teil. Die Direktionsvorsteherin oder der Direktionsvorsteher kann weitere Personen einladen.
+<sup>2</sup> An den Direktionskonferenzen nehmen teil: \*
+
+- a. \* die Dienststellenleiterinnen und die Dienststellenleiter;
+- b. \* die stv. Generalsekretärin oder der stv. Generalsekretär, die Leiterin oder der Leiter Controlling, die Leiterin oder der Leiter HR sowie die Leiterin oder der Leiter Kommunikation.
+- c. \* weitere von der Direktionsvorsteherin oder vom Direktionsvorsteher eingeladene Personen.
+
+<sup>3</sup> Die Direktionskonferenzen finden in der Regel 3- bis 4-mal jährlich statt. Es wird eine Aktennotiz über den Inhalt und die Ergebnisse der Direktionskonferenzen verfasst. \*
 
 # 2 Organisation und Befugnisse der Dienststellen
 
@@ -143,54 +156,68 @@ beschliesst:
 
 <sup>1</sup> Das Generalsekretariat ist in folgende Einheiten gegliedert:
 
-- a. Bewilligungen, Freiheitsentzug, Soziales mit den Fachbereichen:
-  -  Pass- und Patentbüro, umfassend:
-  -  Ausweisschriften für Schweizerbürgerinnen und -bürger;
-  -  Bewilligungswesen (Patente);
-  -  Bewährungshilfe, umfassend:
-  -  Bewährungshilfe;
-  -  Sozialdienst in den Gefängnissen;
-  -  Beratungsstelle für gewaltausübende Personen;
-  -  Soziales und Gefängnisse, umfassend:
-  -  Opferhilfe, Vollzug des Frauenhausgesetzes[^5], häusliche Gewalt;
-  -  Kindes- und Jugendschutz;
-  -  Vollzug zivil- und verwaltungsrechtlicher Entscheide;
-  -  Gefängniswesen;
-  -  Straf- und Massnahmenvollzug;
-  -  Bedrohungsmanagement;
+- a. \* …
+- a.<sup>bis</sup> \* Support:
+  -  Informatik;
+  -  Finanzen;
+  -  Sekretariat;
+- a.<sup>ter</sup> \* Controlling;
+- a.<sup>quater</sup> \* Human Resources (HR):
+  -  Organisation;
 - b. Familien, Integration und Dienste mit den Fachbereichen:
   -  Familien;
   -  Integration;
-  -  Dienste, umfassend:
-  -  Parlamentarische Vorstösse;
+  -  …
+  -  …
+  -  …
   -  Fundbüro und Verwertungsdienst;
+  -  Kindes- und Jugendschutz;
+  -  Passbüro;
+  -  Bewilligungen;
 - c. Kommunikation;
 - d. Rechtsetzung;
-- e. Zentrale Dienste mit den Fachbereichen:
-  -  Sekretariat;
-  -  Personal;
-  -  Organisation;
-  -  Informatik;
-  -  Finanzen und Controlling;
-  -  Swisslos-Fonds;
-- f. Administrative Aufsicht Kindes- und Erwachsenenschutzbehörde (KESB) / Schuldbetreibung und Konkurs (SchKG).
+- e. \* …
+- f. \* Administrative Aufsicht Kindes- und Erwachsenenschutzbehörde (KESB) / Schuldbetreibung und Konkurs (SchKG);
+- g. \* Swisslos-Fonds.
 
 ###### § 6b \* Generalsekretariat, selbständige Aufgabenerledigung
 
 <sup>1</sup> Dem Generalsekretariat werden folgende Aufgaben der Sicherheitsdirektion zur selbständigen Erledigung übertragen:
 
-- a. Bewilligungen, Freiheitsentzug, Soziales:
-  -  Verfügungen betreffend Ausweisschriften für Schweizerbürgerinnen und -bürger;
-  -  Verfügungen betreffend Gastgewerbe, Alkoholverkauf, Spielautomaten, Geschicklichkeits- und Unterhaltungsspiele, Totalisatorwetten, Reisendengewerbe, Taxiwesen, öffentliche Sammlungen, gewerbsmässige Partnerschaftsvermittlungen vom und ins Ausland, Konsumkreditvermittlungen und -vergaben, freiwillige Fahrnisversteigerung, öffentliche Filmvorführungen;
-  -  Verfügungen betreffend Straf- und Massnahmenvollzug;
-  -  Verfügungen betreffend Gefängniswesen;
-  -  Verfügungen betreffend Bewährungshilfe;
-  -  Verfügungen betreffend Vollzug zivil- und verwaltungsrechtlicher Entscheide;
+- a. \* …
 - b. Familien, Integration und Dienste:
   -  Verfügungen des Fundbüros und des Verwertungsdienstes;
-  -  Verfügungen betreffend Staatshaftung.
+  -  Verfügungen betreffend Staatshaftung;
+  -  Verfügungen betreffend Ausweisschriften für Schweizer Bürgerinnen und Bürger;
+  -  Verfügungen betreffend Gastgewerbe, Alkoholverkauf, Spielautomaten, Geschicklichkeits- und Unterhaltungsspiele, Totalisatorwetten, Reisendengewerbe, Taxiwesen, öffentliche Sammlungen, gewerbsmässige Partnerschaftsvermittlungen vom und ins Ausland, Konsumkreditvermittlungen und -vergaben, freiwillige Fahrnisversteigerung;
 - c. Administrative Aufsicht Kindes- und Erwachsenenschutzbehörde (KESB) / Schuldbetreibung und Konkurs (SchKG):
   -  Verfügungen betreffend Aufsicht.
+
+###### § 6c \* Amt für Justizvollzug
+
+<sup>1</sup> Das Amt für Justizvollzug ist in folgende Einheiten gegliedert:
+
+- a. Straf- und Massnahmenvollzug:
+  -  Besondere Vollzugsformen;
+- b. Bewährungshilfe:
+  -  Bewährungshilfe Strafgesetzbuch;
+  -  Sozialdienst Gefängnisse;
+  -  Beratungsstelle bei Wegweisung;
+- c. Gefängnisse;
+- d. Opferhilfe und häusliche Gewalt:
+  -  Opferhilfe;
+  -  Interventionsstelle gegen häusliche Gewalt;
+- e. Vollzugsbehörde Zivil- und Verwaltungsrecht;
+- f. Bedrohungsmanagement.
+
+###### § 6d \* Amt für Justizvollzug, selbständige Aufgabenerledigung
+
+<sup>1</sup> Dem Amt für Justizvollzug werden folgende Aufgaben der Sicherheitsdirektion zur selbständigen Erledigung übertragen:
+
+- a. Verfügungen betreffend Straf- und Massnahmenvollzug;
+- b. Verfügungen betreffend Gefängniswesen;
+- c. Verfügungen betreffend Bewährungshilfe;
+- d. Verfügungen betreffend Vollzug zivil- und verwaltungsrechtlicher Entscheide.
 
 ###### § 7 \* …
 
@@ -204,8 +231,9 @@ beschliesst:
 
 <sup>1</sup> Das Amt für Militär und Bevölkerungsschutz ist in folgende Einheiten gegliedert:
 
-- a. Militär;
-- b. Bevölkerungsschutz.
+- a. \* Ausbildung;
+- b. \* Operationen;
+- c. \* Stab.
 
 <sup>2</sup> Die vom Bundesrecht und dem kantonalen Recht übertragenen Aufgaben umfassen insbesondere:
 
@@ -237,11 +265,11 @@ beschliesst:
 
 <sup>1</sup> Der Kreiskommandant oder die Kreiskommandantin muss einen Offiziersgrad der Armee bekleiden.
 
-###### § 11 \* Massnahmezentrum für junge Erwachsene Arxhof
+###### § 11 \* Massnahmenzentrum für junge Erwachsene Arxhof
 
-<sup>1</sup> Das Massnahmenzentrum für junge Erwachsene Arxhof ist zuständig für den Vollzug von Massnahmen gemäss § 2 der Verordnung vom 21. Januar 2014[^6] über das Massnahmenzentrum für junge Erwachsene Arxhof. \*
+<sup>1</sup> Das Massnahmenzentrum für junge Erwachsene Arxhof ist zuständig für den Vollzug von Massnahmen gemäss § 2 der Verordnung vom 21. Januar 2014[^5] über das Massnahmenzentrum für junge Erwachsene Arxhof. \*
 
-<sup>2</sup> Für die Organisation des Massnahmenzentrums für junge Erwachsene Arxhof gilt die Verordnung vom 21. Januar 2014[^7] über das Massnahmenzentrum für junge Erwachsene Arxhof. \*
+<sup>2</sup> Für die Organisation des Massnahmenzentrums für junge Erwachsene Arxhof gilt die Verordnung vom 21. Januar 2014[^6] über das Massnahmenzentrum für junge Erwachsene Arxhof. \*
 
 ###### § 12 Zivilrechtsverwaltung, Aufgaben \*
 
@@ -255,7 +283,7 @@ beschliesst:
 - f. \* öffentliche Grundstücksversteigerungen;
 - g. \* Zivilstandswesen;
 - h. \* Erbschaftswesen;
-- i. \* Bürgerrechtswesen;
+- i. \* …
 - j. \* Adoptionen und Namensänderungen;
 - k. \* Aktuariat der Notariatskommission;
 - l. \* Führung des Schiffsregisters;
@@ -287,7 +315,7 @@ beschliesst:
 - e. \* Handelsregisteramt;
 - f. \* Zivilstandsamt;
 - g. \* Erbschaftsamt;
-- h. \* Abteilung Bürgerrechtswesen;
+- h. \* …
 - i. \* Abteilung Recht und Aufsicht, umfassend den Rechtsdienst der Dienststelle und die kantonale Aufsicht im Zivilstandswesen;
 - j. \* Hauptabteilung Betreibungs- und Konkursamt, umfassend die Abteilung Betreibungen und die Abteilung Konkurse.
 
@@ -300,22 +328,36 @@ beschliesst:
 - 3. \* Verfügungen im Bereich des Adoptionswesens;
 - 4. \* Auskunftsersuchen von adoptierten Personen;
 - 5. \* Verfügungen im Bereich von Namensänderungsverfahren;
-- 6. \* Verfügungen im Bereich des Erwerbs und Verlusts des Bürgerrechts gemäss kantonaler Bürgerrechtsgesetzgebung;
-- 7. \* Entscheid über das Bestehen eines umstrittenen Schweizer- und Kantonsbürgerrechts;
+- 6. \* …
+- 7. \* …
 - 8. \* Verfügungen und Entscheide im Bereich des Zivilstandswesens, die gemäss Bundesrecht und kantonalem Recht in die Zuständigkeit der Aufsichtsbehörde fallen;
-- 9. \* Bewilligung betreffend Verlängerung der Deliberationsfrist gemäss Art. 576 sowie 587 Absatz 2 ZGB[^8];
+- 9. \* Bewilligung betreffend Verlängerung der Deliberationsfrist gemäss Art. 576 sowie 587 Abs. 2 ZGB[^7];
 - 10. \* Verfügungen betreffend die Führung des Handelsregisters;
 - 11. \* von Amtes wegen zu erhebende Klagen auf Ungültigkeit der Ehe und der eingetragenen Partnerschaft.
 
-###### § 13 \* Amt für Migration
+###### § 13 \* Amt für Migration und Bürgerrecht \*
 
-<sup>1</sup> Das Amt für Migration hat die Aufgaben und Befugnisse, die ihm die Gesetzgebung beim Vollzug der Bundesvorschriften über das Ausländer- und Asylwesen überträgt. Es ist auch zuständig für den Vollzug der strafrechtlichen Landesverweisung gemäss den Art. 66a-d des Schweizerischen Strafgesetzbuches[^9]. \*
+<sup>1</sup> Das Amt für Migration und Bürgerrecht hat folgende Aufgaben: \*
+
+- a. \* Vollzug der Bundesvorschriften über das Ausländer- und Asylwesen;
+- b. \* Vollzug der strafrechtlichen Landesverweisung gemäss den Art. 66a–66d des Schweizerischen Strafgesetzbuchs[^8];
+- c. \* Vollzug der Bürgerrechtsgesetzgebung.
 
 <sup>2</sup> Es umfasst folgende Abteilungen:
 
-- a. Bewilligte Aufenthalte,
-- b. Asylbereich / Ungeregelte Aufenthalte,
-- c. Zentrale Dienste.
+- a. \* Asyl und Rückkehr;
+- b. \* Einreise/Aufenthalt EU/EFTA-Staatsangehörige;
+- c. \* Einreise/Aufenthalt Drittstaatsangehörige;
+- d. \* Bürgerrecht;
+- e. \* Massnahmen und Recht;
+- f. \* Geschäftsführung/Ressourcen.
+
+###### § 13a \* Amt für Migration und Bürgerrecht, selbständige Aufgabenerledigung
+
+<sup>1</sup> Dem Amt für Migration und Bürgerrecht werden folgende Aufgaben der Sicherheitsdirektion zur selbständigen Erledigung übertragen:
+
+- a. Verfügungen im Bereich des Erwerbs und Verlusts des Bürgerrechts gemäss kantonaler Bürgerrechtsgesetzgebung;
+- b. Entscheid über das Bestehen eines umstrittenen Schweizer- und Kantonsbürgerrechts.
 
 ###### § 14 \* Jugendanwaltschaft
 
@@ -372,7 +414,7 @@ beschliesst:
 
 ###### § 19a \* Aufgaben der Staatsanwaltschaft
 
-<sup>1</sup> Die Aufgaben der Staatsanwaltschaft richten sich nach der Schweizerischen Strafprozessordnung[^10] sowie dem Einführungsgesetz zur Schweizerischen Strafprozessordnung[^11].
+<sup>1</sup> Die Aufgaben der Staatsanwaltschaft richten sich nach der Schweizerischen Strafprozessordnung[^9] sowie dem Einführungsgesetz zur Schweizerischen Strafprozessordnung[^10].
 
 ###### § 19b \* Administrative Zuordnung sowie Leitung
 
@@ -398,7 +440,7 @@ beschliesst:
 
 ###### § 19e \* Geschäftsleitung
 
-<sup>1</sup> Die Zusammensetzung und die Aufgaben der Geschäftsleitung richten sich nach dem Einführungsgesetz zur Schweizerischen Strafprozessordnung[^12].
+<sup>1</sup> Die Zusammensetzung und die Aufgaben der Geschäftsleitung richten sich nach dem Einführungsgesetz zur Schweizerischen Strafprozessordnung[^11].
 
 <sup>2</sup> Die Geschäftsleitung wird von der Ersten Staatsanwältin oder dem Ersten Staatsanwalt geleitet.
 
@@ -406,11 +448,11 @@ beschliesst:
 
 ###### § 19g \* Sachliche Zuständigkeit
 
-<sup>1</sup> Die Allgemeinen Hauptabteilungen sind für alle Delikte des Schweizerischen Strafgesetzbuchs[^13], des Nebenstrafrechts des Bundes sowie gemäss den kantonalen Gesetzen zuständig.
+<sup>1</sup> Die Allgemeinen Hauptabteilungen sind für alle Delikte des Schweizerischen Strafgesetzbuchs[^12], des Nebenstrafrechts des Bundes sowie gemäss den kantonalen Gesetzen zuständig.
 
 <sup>2</sup> Die Hauptabteilung Betäubungsmitteldelikte und Organisierte Kriminalität ist, unter Vorbehalt der Zuständigkeit der Bundesorgane, zuständig für:
 
-- a. die Verfolgung von Vergehen und Verbrechen gemäss Betäubungsmittelgesetz[^14];
+- a. die Verfolgung von Vergehen und Verbrechen gemäss Betäubungsmittelgesetz[^13];
 - b. die Verfolgung von Straftaten, die von einer Personenmehrheit ausgehen, deren Organisationsgrad jener einer blossen Bande deutlich übersteigt und nicht gleichzeitig der Wirtschaftskriminalität zugeordnet werden können;
 - c. Verfahren, in denen eine verdeckte Ermittlung angeordnet wird.
 
@@ -419,14 +461,14 @@ beschliesst:
 - a. denen umfangreiche, komplizierte oder schwerwiegende Vorgänge zugrunde liegen oder
 - b. deren Untersuchung besondere wirtschaftliche oder buchhalterische Kenntnisse erfordert.
 
-<sup>4</sup> Die Hauptabteilung Strafbefehle ist zuständig für die Verfolgung beziehungsweise Beurteilung von
+<sup>4</sup> Die Hauptabteilung Strafbefehle ist zuständig für die Verfolgung beziehungsweise Beurteilung von:
 
 - a. richterlichen Verboten,
 - b. sämtlichen Straftaten aus dem Bereich der Strassenverkehrsgesetzgebung,
 - c. Übertretungen und
-- d. Vergehen, sofern
+- d. Vergehen, sofern:
   -  sie mit wenig Untersuchungshandlungen verbunden sind und
-  -  voraussichtlich keine Zwangsmassnahmen (ausgenommen Vorladungen gemäss Art. 201-205 der Schweizerischen Strafprozessordnung[^15]) erforderlich sind und
+  -  voraussichtlich keine Zwangsmassnahmen (ausgenommen Vorladungen gemäss Art. 201–205 der Schweizerischen Strafprozessordnung[^14]) erforderlich sind und
   -  voraussichtlich mittels Strafbefehl, Nichtanhandnahmeverfügung oder Einstellungsverfügung erledigt werden können.
 
 ###### § 19h \* Abweichende sachliche Zuständigkeiten
@@ -441,9 +483,9 @@ beschliesst:
 
 ###### § 21 Änderungen bisherigen Rechts
 
-<sup>1</sup> Die Regierungsratsverordnung über die Dienstordnung der Militärverwaltung vom 19. September 1978[^16] wird wie folgt geändert: ...[^17]
+<sup>1</sup> Die Regierungsratsverordnung über die Dienstordnung der Militärverwaltung vom 19. September 1978[^15] wird wie folgt geändert: ...[^16]
 
-<sup>2</sup> Die Regierungsratsverordnung über die Organisation der Kantonspolizei vom 10. Dezember 1974[^18] wird wie folgt geändert: ...[^19]
+<sup>2</sup> Die Regierungsratsverordnung über die Organisation der Kantonspolizei vom 10. Dezember 1974[^17] wird wie folgt geändert: ...[^18]
 
 ###### § 22 Inkrafttreten
 
@@ -637,6 +679,58 @@ GS 28.710
 | 13.03.2018 | 01.04.2018 | § 15 Abs. 2, Bst. e. | geändert | GS 2018.012 |
 | 13.03.2018 | 01.04.2018 | § 15 Abs. 2, Bst. f. | geändert | GS 2018.012 |
 | 13.03.2018 | 01.04.2018 | § 15 Abs. 2, Bst. g. | eingefügt | GS 2018.012 |
+| 20.03.2018 | 01.01.2019 | § 6a Abs. 1, Bst. a. | aufgehoben | GS 2018.024 |
+| 20.03.2018 | 01.01.2019 | § 6a Abs. 1, Bst. a.<sup>bis</sup> | eingefügt | GS 2018.024 |
+| 20.03.2018 | 01.01.2019 | § 6a Abs. 1, Bst. a.<sup>ter</sup> | eingefügt | GS 2018.024 |
+| 20.03.2018 | 01.01.2019 | § 6a Abs. 1, Bst. a.<sup>quater</sup> | eingefügt | GS 2018.024 |
+| 20.03.2018 | 01.01.2019 | § 6a Abs. 1, Bst. b., 3. | aufgehoben | GS 2018.024 |
+| 20.03.2018 | 01.01.2019 | § 6a Abs. 1, Bst. b., 3.1 | aufgehoben | GS 2018.024 |
+| 20.03.2018 | 01.01.2019 | § 6a Abs. 1, Bst. b., 3.2 | aufgehoben | GS 2018.024 |
+| 20.03.2018 | 01.01.2019 | § 6a Abs. 1, Bst. b., 4. | eingefügt | GS 2018.024 |
+| 20.03.2018 | 01.01.2019 | § 6a Abs. 1, Bst. b., 5. | eingefügt | GS 2018.024 |
+| 20.03.2018 | 01.01.2019 | § 6a Abs. 1, Bst. b., 6. | eingefügt | GS 2018.024 |
+| 20.03.2018 | 01.01.2019 | § 6a Abs. 1, Bst. b., 7. | eingefügt | GS 2018.024 |
+| 20.03.2018 | 01.01.2019 | § 6a Abs. 1, Bst. e. | aufgehoben | GS 2018.024 |
+| 20.03.2018 | 01.01.2019 | § 6a Abs. 1, Bst. f. | geändert | GS 2018.024 |
+| 20.03.2018 | 01.01.2019 | § 6a Abs. 1, Bst. g. | eingefügt | GS 2018.024 |
+| 20.03.2018 | 01.01.2019 | § 6b Abs. 1, Bst. a. | aufgehoben | GS 2018.024 |
+| 20.03.2018 | 01.01.2019 | § 6b Abs. 1, Bst. b., 2. | geändert | GS 2018.024 |
+| 20.03.2018 | 01.01.2019 | § 6b Abs. 1, Bst. b., 3. | eingefügt | GS 2018.024 |
+| 20.03.2018 | 01.01.2019 | § 6b Abs. 1, Bst. b., 4. | eingefügt | GS 2018.024 |
+| 20.03.2018 | 01.01.2019 | § 6c | eingefügt | GS 2018.024 |
+| 20.03.2018 | 01.01.2019 | § 6d | eingefügt | GS 2018.024 |
+| 05.06.2018 | 01.01.2019 | § 12 Abs. 1, Bst. i. | aufgehoben | GS 2018.040 |
+| 05.06.2018 | 01.01.2019 | § 12a Abs. 1, Bst. h. | aufgehoben | GS 2018.040 |
+| 05.06.2018 | 01.01.2019 | § 12b Abs. 1, Bst. 6. | aufgehoben | GS 2018.040 |
+| 05.06.2018 | 01.01.2019 | § 12b Abs. 1, Bst. 7. | aufgehoben | GS 2018.040 |
+| 05.06.2018 | 01.01.2019 | § 13 | Titel geändert | GS 2018.040 |
+| 05.06.2018 | 01.01.2019 | § 13 Abs. 1 | geändert | GS 2018.040 |
+| 05.06.2018 | 01.01.2019 | § 13 Abs. 1, Bst. a. | eingefügt | GS 2018.040 |
+| 05.06.2018 | 01.01.2019 | § 13 Abs. 1, Bst. b. | eingefügt | GS 2018.040 |
+| 05.06.2018 | 01.01.2019 | § 13 Abs. 1, Bst. c. | eingefügt | GS 2018.040 |
+| 05.06.2018 | 01.01.2019 | § 13 Abs. 2, Bst. a. | geändert | GS 2018.040 |
+| 05.06.2018 | 01.01.2019 | § 13 Abs. 2, Bst. b. | geändert | GS 2018.040 |
+| 05.06.2018 | 01.01.2019 | § 13 Abs. 2, Bst. c. | geändert | GS 2018.040 |
+| 05.06.2018 | 01.01.2019 | § 13 Abs. 2, Bst. d. | eingefügt | GS 2018.040 |
+| 05.06.2018 | 01.01.2019 | § 13 Abs. 2, Bst. e. | eingefügt | GS 2018.040 |
+| 05.06.2018 | 01.01.2019 | § 13 Abs. 2, Bst. f. | eingefügt | GS 2018.040 |
+| 05.06.2018 | 01.01.2019 | § 13a | eingefügt | GS 2018.040 |
+| 27.11.2018 | 01.01.2019 | § 3 | aufgehoben | GS 2018.075 |
+| 27.11.2018 | 01.01.2019 | § 3a | aufgehoben | GS 2018.075 |
+| 27.11.2018 | 01.01.2019 | § 3b Abs. 1 | geändert | GS 2018.075 |
+| 27.11.2018 | 01.01.2019 | § 3b Abs. 1, Bst. a. | eingefügt | GS 2018.075 |
+| 27.11.2018 | 01.01.2019 | § 3b Abs. 1, Bst. b. | eingefügt | GS 2018.075 |
+| 27.11.2018 | 01.01.2019 | § 3b Abs. 1, Bst. c. | eingefügt | GS 2018.075 |
+| 27.11.2018 | 01.01.2019 | § 3b Abs. 1, Bst. d. | eingefügt | GS 2018.075 |
+| 27.11.2018 | 01.01.2019 | § 3c | eingefügt | GS 2018.075 |
+| 27.11.2018 | 01.01.2019 | § 5a Abs. 2 | geändert | GS 2018.075 |
+| 27.11.2018 | 01.01.2019 | § 5a Abs. 2, Bst. a. | eingefügt | GS 2018.075 |
+| 27.11.2018 | 01.01.2019 | § 5a Abs. 2, Bst. b. | eingefügt | GS 2018.075 |
+| 27.11.2018 | 01.01.2019 | § 5a Abs. 2, Bst. c. | eingefügt | GS 2018.075 |
+| 27.11.2018 | 01.01.2019 | § 5a Abs. 3 | eingefügt | GS 2018.075 |
+| 04.12.2018 | 01.01.2019 | § 10a Abs. 1, Bst. a. | geändert | GS 2018.079 |
+| 04.12.2018 | 01.01.2019 | § 10a Abs. 1, Bst. b. | geändert | GS 2018.079 |
+| 04.12.2018 | 01.01.2019 | § 10a Abs. 1, Bst. c. | eingefügt | GS 2018.079 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -703,26 +797,62 @@ GS 28.710
 | § 2a Abs. 1, Bst. e. | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
 | § 2a Abs. 1, Bst. f. | 28.10.2014 | 01.01.2015 | eingefügt | GS 2014.107 |
 | § 3 | 23.10.2007 | 01.10.2007 | totalrevidiert | GS 36.329 |
+| § 3 | 27.11.2018 | 01.01.2019 | aufgehoben | GS 2018.075 |
 | § 3 Abs. 1 | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
 | § 3a | 23.10.2007 | 01.10.2007 | eingefügt | GS 36.329 |
+| § 3a | 27.11.2018 | 01.01.2019 | aufgehoben | GS 2018.075 |
 | § 3a Abs. 2 | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017.086 |
 | § 3b | 23.10.2007 | 01.10.2007 | eingefügt | GS 36.329 |
+| § 3b Abs. 1 | 27.11.2018 | 01.01.2019 | geändert | GS 2018.075 |
+| § 3b Abs. 1, Bst. a. | 27.11.2018 | 01.01.2019 | eingefügt | GS 2018.075 |
+| § 3b Abs. 1, Bst. b. | 27.11.2018 | 01.01.2019 | eingefügt | GS 2018.075 |
+| § 3b Abs. 1, Bst. c. | 27.11.2018 | 01.01.2019 | eingefügt | GS 2018.075 |
+| § 3b Abs. 1, Bst. d. | 27.11.2018 | 01.01.2019 | eingefügt | GS 2018.075 |
+| § 3c | 27.11.2018 | 01.01.2019 | eingefügt | GS 2018.075 |
 | § 4 Abs. 1 | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
 | § 4 Abs. 3 | 27.05.2008 | 01.07.2008 | eingefügt | GS 36.663 |
 | § 5 | 17.12.2002 | 01.01.2003 | totalrevidiert | GS 34.760 |
 | § 5 Abs. 3 | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
 | § 5 Abs. 4 | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
 | § 5a | 17.12.2002 | 01.01.2003 | totalrevidiert | GS 34.760 |
+| § 5a Abs. 2 | 27.11.2018 | 01.01.2019 | geändert | GS 2018.075 |
+| § 5a Abs. 2, Bst. a. | 27.11.2018 | 01.01.2019 | eingefügt | GS 2018.075 |
+| § 5a Abs. 2, Bst. b. | 27.11.2018 | 01.01.2019 | eingefügt | GS 2018.075 |
+| § 5a Abs. 2, Bst. c. | 27.11.2018 | 01.01.2019 | eingefügt | GS 2018.075 |
+| § 5a Abs. 3 | 27.11.2018 | 01.01.2019 | eingefügt | GS 2018.075 |
 | § 6 | 27.05.2008 | 01.07.2008 | totalrevidiert | GS 36.663 |
 | § 6 | 12.12.2017 | 01.01.2018 | aufgehoben | GS 2017.079 |
 | § 6a | 12.12.2017 | 01.01.2018 | eingefügt | GS 2017.079 |
+| § 6a Abs. 1, Bst. a. | 20.03.2018 | 01.01.2019 | aufgehoben | GS 2018.024 |
+| § 6a Abs. 1, Bst. a.<sup>bis</sup> | 20.03.2018 | 01.01.2019 | eingefügt | GS 2018.024 |
+| § 6a Abs. 1, Bst. a.<sup>ter</sup> | 20.03.2018 | 01.01.2019 | eingefügt | GS 2018.024 |
+| § 6a Abs. 1, Bst. a.<sup>quater</sup> | 20.03.2018 | 01.01.2019 | eingefügt | GS 2018.024 |
+| § 6a Abs. 1, Bst. b., 3. | 20.03.2018 | 01.01.2019 | aufgehoben | GS 2018.024 |
+| § 6a Abs. 1, Bst. b., 3.1 | 20.03.2018 | 01.01.2019 | aufgehoben | GS 2018.024 |
+| § 6a Abs. 1, Bst. b., 3.2 | 20.03.2018 | 01.01.2019 | aufgehoben | GS 2018.024 |
+| § 6a Abs. 1, Bst. b., 4. | 20.03.2018 | 01.01.2019 | eingefügt | GS 2018.024 |
+| § 6a Abs. 1, Bst. b., 5. | 20.03.2018 | 01.01.2019 | eingefügt | GS 2018.024 |
+| § 6a Abs. 1, Bst. b., 6. | 20.03.2018 | 01.01.2019 | eingefügt | GS 2018.024 |
+| § 6a Abs. 1, Bst. b., 7. | 20.03.2018 | 01.01.2019 | eingefügt | GS 2018.024 |
+| § 6a Abs. 1, Bst. e. | 20.03.2018 | 01.01.2019 | aufgehoben | GS 2018.024 |
+| § 6a Abs. 1, Bst. f. | 20.03.2018 | 01.01.2019 | geändert | GS 2018.024 |
+| § 6a Abs. 1, Bst. g. | 20.03.2018 | 01.01.2019 | eingefügt | GS 2018.024 |
 | § 6b | 12.12.2017 | 01.01.2018 | eingefügt | GS 2017.079 |
+| § 6b Abs. 1, Bst. a. | 20.03.2018 | 01.01.2019 | aufgehoben | GS 2018.024 |
+| § 6b Abs. 1, Bst. b., 2. | 20.03.2018 | 01.01.2019 | geändert | GS 2018.024 |
+| § 6b Abs. 1, Bst. b., 3. | 20.03.2018 | 01.01.2019 | eingefügt | GS 2018.024 |
+| § 6b Abs. 1, Bst. b., 4. | 20.03.2018 | 01.01.2019 | eingefügt | GS 2018.024 |
+| § 6c | 20.03.2018 | 01.01.2019 | eingefügt | GS 2018.024 |
+| § 6d | 20.03.2018 | 01.01.2019 | eingefügt | GS 2018.024 |
 | § 7 | 07.01.1986 | 01.01.1986 | aufgehoben | GS 29.188 |
 | § 8 | 07.01.1986 | 01.01.1986 | aufgehoben | GS 29.188 |
 | § 9 | 07.01.1986 | 01.01.1986 | aufgehoben | GS 29.188 |
 | § 10 | 17.12.2002 | 01.01.2003 | totalrevidiert | GS 34.760 |
 | § 10 | 12.12.2017 | 01.01.2018 | aufgehoben | GS 2017.079 |
 | § 10a | 12.12.2017 | 01.01.2018 | eingefügt | GS 2017.079 |
+| § 10a Abs. 1, Bst. a. | 04.12.2018 | 01.01.2019 | geändert | GS 2018.079 |
+| § 10a Abs. 1, Bst. b. | 04.12.2018 | 01.01.2019 | geändert | GS 2018.079 |
+| § 10a Abs. 1, Bst. c. | 04.12.2018 | 01.01.2019 | eingefügt | GS 2018.079 |
 | § 10b | 12.12.2017 | 01.01.2018 | eingefügt | GS 2017.079 |
 | § 10c | 12.12.2017 | 01.01.2018 | eingefügt | GS 2017.079 |
 | § 10d | 12.12.2017 | 01.01.2018 | eingefügt | GS 2017.079 |
@@ -743,6 +873,7 @@ GS 28.710
 | § 12 Abs. 1, Bst. g. | 12.12.2017 | 01.01.2018 | geändert | GS 2017.079 |
 | § 12 Abs. 1, Bst. h. | 12.12.2017 | 01.01.2018 | eingefügt | GS 2017.079 |
 | § 12 Abs. 1, Bst. i. | 12.12.2017 | 01.01.2018 | eingefügt | GS 2017.079 |
+| § 12 Abs. 1, Bst. i. | 05.06.2018 | 01.01.2019 | aufgehoben | GS 2018.040 |
 | § 12 Abs. 1, Bst. j. | 12.12.2017 | 01.01.2018 | eingefügt | GS 2017.079 |
 | § 12 Abs. 1, Bst. k. | 12.12.2017 | 01.01.2018 | eingefügt | GS 2017.079 |
 | § 12 Abs. 1, Bst. l. | 12.12.2017 | 01.01.2018 | eingefügt | GS 2017.079 |
@@ -779,6 +910,7 @@ GS 28.710
 | § 12a Abs. 1, Bst. f. | 12.12.2017 | 01.01.2018 | eingefügt | GS 2017.079 |
 | § 12a Abs. 1, Bst. g. | 12.12.2017 | 01.01.2018 | eingefügt | GS 2017.079 |
 | § 12a Abs. 1, Bst. h. | 12.12.2017 | 01.01.2018 | eingefügt | GS 2017.079 |
+| § 12a Abs. 1, Bst. h. | 05.06.2018 | 01.01.2019 | aufgehoben | GS 2018.040 |
 | § 12a Abs. 1, Bst. i. | 12.12.2017 | 01.01.2018 | eingefügt | GS 2017.079 |
 | § 12a Abs. 1, Bst. j. | 12.12.2017 | 01.01.2018 | eingefügt | GS 2017.079 |
 | § 12b | 08.11.2011 | 01.01.2012 | eingefügt | GS 37.684 |
@@ -790,13 +922,27 @@ GS 28.710
 | § 12b Abs. 1, Bst. 4. | 12.12.2017 | 01.01.2018 | geändert | GS 2017.079 |
 | § 12b Abs. 1, Bst. 5. | 12.12.2017 | 01.01.2018 | geändert | GS 2017.079 |
 | § 12b Abs. 1, Bst. 6. | 12.12.2017 | 01.01.2018 | eingefügt | GS 2017.079 |
+| § 12b Abs. 1, Bst. 6. | 05.06.2018 | 01.01.2019 | aufgehoben | GS 2018.040 |
 | § 12b Abs. 1, Bst. 7. | 12.12.2017 | 01.01.2018 | eingefügt | GS 2017.079 |
+| § 12b Abs. 1, Bst. 7. | 05.06.2018 | 01.01.2019 | aufgehoben | GS 2018.040 |
 | § 12b Abs. 1, Bst. 8. | 12.12.2017 | 01.01.2018 | eingefügt | GS 2017.079 |
 | § 12b Abs. 1, Bst. 9. | 12.12.2017 | 01.01.2018 | eingefügt | GS 2017.079 |
 | § 12b Abs. 1, Bst. 10. | 12.12.2017 | 01.01.2018 | eingefügt | GS 2017.079 |
 | § 12b Abs. 1, Bst. 11. | 12.12.2017 | 01.01.2018 | eingefügt | GS 2017.079 |
 | § 13 | 17.12.2002 | 01.01.2003 | totalrevidiert | GS 34.760 |
+| § 13 | 05.06.2018 | 01.01.2019 | Titel geändert | GS 2018.040 |
 | § 13 Abs. 1 | 05.07.2016 | 01.10.2016 | geändert | GS 2016.032 |
+| § 13 Abs. 1 | 05.06.2018 | 01.01.2019 | geändert | GS 2018.040 |
+| § 13 Abs. 1, Bst. a. | 05.06.2018 | 01.01.2019 | eingefügt | GS 2018.040 |
+| § 13 Abs. 1, Bst. b. | 05.06.2018 | 01.01.2019 | eingefügt | GS 2018.040 |
+| § 13 Abs. 1, Bst. c. | 05.06.2018 | 01.01.2019 | eingefügt | GS 2018.040 |
+| § 13 Abs. 2, Bst. a. | 05.06.2018 | 01.01.2019 | geändert | GS 2018.040 |
+| § 13 Abs. 2, Bst. b. | 05.06.2018 | 01.01.2019 | geändert | GS 2018.040 |
+| § 13 Abs. 2, Bst. c. | 05.06.2018 | 01.01.2019 | geändert | GS 2018.040 |
+| § 13 Abs. 2, Bst. d. | 05.06.2018 | 01.01.2019 | eingefügt | GS 2018.040 |
+| § 13 Abs. 2, Bst. e. | 05.06.2018 | 01.01.2019 | eingefügt | GS 2018.040 |
+| § 13 Abs. 2, Bst. f. | 05.06.2018 | 01.01.2019 | eingefügt | GS 2018.040 |
+| § 13a | 05.06.2018 | 01.01.2019 | eingefügt | GS 2018.040 |
 | § 14 | 17.12.2002 | 01.01.2003 | totalrevidiert | GS 34.760 |
 | § 14 Abs. 2 | 08.11.2011 | 01.01.2012 | geändert | GS 37.684 |
 | § 15 | 04.06.2013 | 01.07.2013 | totalrevidiert | GS 38.138 |
@@ -825,22 +971,21 @@ GS 28.710
 | § 19i | 12.12.2017 | 01.01.2018 | aufgehoben | GS 2017.079 |
 | § 20 | 17.12.2002 | 01.01.2003 | aufgehoben | GS 34.760 |
 
-[^1]: GS 2017.083, SGS 140
-[^2]: GS 2017.086, SGS 140.11
-[^3]: GS 2017.083, SGS 140
-[^4]: GS 35.327, SGS 175.11
-[^5]: GS 29.629, SGS 856
-[^6]: GS 2014.008, SGS 266.11
-[^7]: GS 2014.008, SGS 266.11
-[^8]: SR 210
-[^9]: SR 311.0, Stand 1. Oktober 2016.
-[^10]: SR 312.0
-[^11]: GS 37.85, SGS 250
-[^12]: GS 37.85, SGS 250
-[^13]: SR 311.0
-[^14]: SR 812.121
-[^15]: SR 312.0
-[^16]: SGS 145.51, GS 26.779
-[^17]: GS 28.717, SGS
-[^18]: SGS 145.31, GS 25.671
-[^19]: GS 28.717
+[^1]: SGS 140
+[^2]: SGS 140.11
+[^3]: SGS 140
+[^4]: SGS 175.11
+[^5]: SGS 266.11
+[^6]: SGS 266.11
+[^7]: SR 210
+[^8]: SR 311.0
+[^9]: SR 312.0
+[^10]: SGS 250
+[^11]: SGS 250
+[^12]: SR 311.0
+[^13]: SR 812.121
+[^14]: SR 312.0
+[^15]: GS 26.779
+[^16]: GS 28.717
+[^17]: GS 25.671
+[^18]: GS 28.717
