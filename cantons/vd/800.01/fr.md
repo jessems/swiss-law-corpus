@@ -3,21 +3,21 @@ jurisdiction: "VD"
 number: "800.01"
 title: "LOI sur la santé publique"
 lang: "fr"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/112743/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/112751/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20836"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.02.2018 (Actuelle)
+Entrée en vigueur dès le 01.01.2019 (Actuelle)
 
 LOI
 sur la santé publique
 (LSP)
-du 29 mai 1985
 
 800.01
 
+du 29 mai 1985
 LE GRAND CONSEIL DU CANTON DE VAUD
 vu le projet de loi présenté par le Conseil d'Etat
 
@@ -5787,6 +5787,34 @@ bénéfice de cette autorisation.
 loi ainsi qu'à ses dispositions d'application. Exceptionnellement, le département peut
 accorder un délai à qui en établit la nécessité.
 
+Art. 194a
+
+Emoluments 34
+
+1 Le service, de même que le département, peuvent percevoir des émoluments, de CHF
+
+100.- à CHF 10'000.- pour toute opération ou décision prise en application de la présente
+loi.
+2 L'émolument est calculé en fonction de l'importance du travail accompli.
+3 Le Conseil d'Etat fixe le tarif des émoluments cantonaux.
+4 Le montant des frais extraordinaires, tels que notamment frais de recherche,
+
+d'expertise, d'enquête ou de publication, est perçu en sus.
+
+5 En règle générale, les émoluments et les frais sont supportés par le requérant.
+6 Le service peut les mettre à la charge d'un tiers si les circonstances le justifient,
+
+notamment lorsque celui-ci a rendu nécessaire l'intervention de l'autorité ou a adopté un
+comportement téméraire ou abusif.
+
+4 Modifié par la Loi du 21.05.1991 entrée en vigueur le 26.07.1991
+2 Modifié par la Loi du 25.11.1987 entrée en vigueur le 01.01.1988
+3 Modifié par la Loi du 27.02.1991 entrée en vigueur le 01.07.1991
+13 Modifié par la Loi du 19.03.2002 entrée en vigueur le 01.09.2002
+34 Modifié par la Loi du 11.12.2018 entrée en vigueur le 01.01.2019
+
+90
+
 Art. 195
 
 … 26
@@ -5810,14 +5838,6 @@ l'article 135, alinéa 2, de la présente loi.
 
 Art. 198
 1 Dès son entrée en vigueur, la présente loi abroge :
-
-4 Modifié par la Loi du 21.05.1991 entrée en vigueur le 26.07.1991
-2 Modifié par la Loi du 25.11.1987 entrée en vigueur le 01.01.1988
-3 Modifié par la Loi du 27.02.1991 entrée en vigueur le 01.07.1991
-13 Modifié par la Loi du 19.03.2002 entrée en vigueur le 01.09.2002
-26 Modifié par la Loi du 17.03.2009 entrée en vigueur le 01.06.2009
-
-90
 
 a.
 
@@ -5860,6 +5880,11 @@ leur remplacement par de nouvelles dispositions.
 
 [AO] RA 1952 815
 
+26 Modifié par la Loi du 17.03.2009 entrée en vigueur le 01.06.2009
+13 Modifié par la Loi du 19.03.2002 entrée en vigueur le 01.09.2002
+
+91
+
 Art. 199a
 
 Dispositions transitoires de la loi du 3 juin 2014 31
@@ -5886,14 +5911,11 @@ Art. 200
 
 conformément à l'article 27, chiffre 2, de la Constitution cantonale et en fixera, par voie
 d'arrêté, la date d'entrée en vigueur.
-
-31 Modifié par la Loi du 03.06.2014 entrée en vigueur le 01.01.2015
-33 Modifié par la Loi du 14.11.2017 entrée en vigueur le 01.02.2018
-
-91
-
 2 Il est chargé de prendre toutes mesures pour assurer la transition entre la nouvelle loi
 
 et les dispositions qu'elle abroge.
+
+31 Modifié par la Loi du 03.06.2014 entrée en vigueur le 01.01.2015
+33 Modifié par la Loi du 14.11.2017 entrée en vigueur le 01.02.2018
 
 92
