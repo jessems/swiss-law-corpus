@@ -4,8 +4,8 @@ sr: "832.102.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/867"
 title: "Verordnung des EDI vom 20. November 2012 über die Datensätze für die Datenweitergabe zwischen Leistungserbringern und Versicherern"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/867/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-867-20180101-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/867/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-867-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des EDI
 über die Datensätze für die Datenweitergabe zwischen
 Leistungserbringern und Versicherern
-vom 20. November 2012 (Stand am 1. Januar 2018)
+vom 20. November 2012 (Stand am 1. Januar 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 59a Absatz 1 der Verordnung vom 27. Juni 19951
@@ -65,11 +65,10 @@ verwandter Gesundheitsprobleme
 
 Medizinischer Datensatz
 
-Bezeichnung gemäss der
-medizinischen Statistik
+Bezeichnung
 
-Variable der
-medizinischen Statistik
+Variable der medizinischen
+Statistik
 
 Inhalt
 
@@ -99,21 +98,14 @@ Beginn der Hauptbehandlung
 4.3.V015
 
 1. bis 99. Nebenbehandlung
-1. bis 99. Nebenbehandlung
-Seitigkeit
 
 4.3.V020, 4.3.V030 usw.
 bis 4.3.V1000
 4.3.V021, 4.3.V031 usw.
 bis 4.3.V1001
 
-1. bis 99. Nebenbehandlung,
-Beginn
-Dauer der künstlichen Beatmung
-
-4.3.V025, 4.3.V035 usw.
-bis 4.3.V1005
-4.4.V01
+1. bis 99. Nebenbehandlung
+Seitigkeit
 
 2
 3
@@ -136,12 +128,9 @@ CHOP-Code
 3 = einseitig unbekannt
 9 = unbekannt
 leer = Frage stellt sich nicht
-Datum (mit Angabe
-der Stunde)
-Anzahl Stunden
 
-Bereinigt gemäss Ziff. I der V des EDI vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6341).
+Bereinigt gemäss Ziff. I der V des EDI vom 25. Okt. 2017 (AS 2017 6341) und Beilage
+der V des EDI vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5085).
 SR 431.012.1
 
 832.102.14
@@ -149,37 +138,44 @@ SR 431.012.1
 Datensätze für die Datenweitergabe zwischen
 Leistungserbringern und Versicherern. V des EDI
 
-Bezeichnung gemäss der
-medizinischen Statistik
+Bezeichnung
 
-Variable der
-medizinischen Statistik
+Variable der medizinischen
+Statistik
 
 Inhalt
 
+1. bis 99. Nebenbehandlung,
+Beginn
+Dauer der künstlichen Beatmung
 Aufnahmegewicht
 Abklärung Garant
 
+4.3.V025, 4.3.V035 usw.
+bis 4.3.V1005
+4.4.V01
 4.5.V01
 2.2.V06
 
+Datum (mit Angabe
+der Stunde)
+Anzahl Stunden
 in Gramm
 0 = nein
 1 = ja
 9 = unbekannt
+1-994
+
+Begründung für stationäre Behandlung -
 
 1.3
 
 Administrativer Datensatz
 
-Bezeichnung gemäss der
-medizinischen Statistik
+Bezeichnung
 
-Variable der
-medizinischen
-Statistik
-
-Beschreibung
+Variable der medizini- Beschreibung
+schen Statistik
 
 Geschlecht
 
@@ -195,11 +191,6 @@ Aufenthaltsort vor dem Eintritt
 1.2.V01
 1.2.V02
 
-1 = Mann
-2 = Frau
-Datumsangabe
-Exaktes Alter
-
 Eintrittsart
 
 1.2.V03
@@ -208,6 +199,12 @@ Administrativer Urlaub und Ferien 1.3.V04
 Hauptkostenstelle
 1.4.V01
 
+4
+
+1 = Mann
+2 = Frau
+Datumsangabe
+Exaktes Alter
 1 = zuhause
 2 = zuhause mit Spitex-Versorgung
 3 = Krankenheim, Pflegeheim
@@ -231,34 +228,32 @@ M000 = Fachgebiete (allgemein)
 M050 = Intensivmedizin
 M100 = Innere Medizin
 M200 = Chirurgie
-M300 = Gynäkologie und Geburtshilfe
-M400 = Pädiatrie
-M500 = Psychiatrie und Psychotherapie
-M600 = Ophthalmologie
-M700 = Oto-Rhino-Laryngologie
-M800 = Dermatologie und
-Venereologie
-M850 = Medizinische Radiologie
-M900 = Geriatrie
-M950 = Physikalische Medizin und
-Rehabilitation
-M960 = Notfallzentrum
+
+Gemäss Anhang 1a KLV Ziff. II. Kriterien zugunsten einer stationären Durchführung
+(SR 832.112.31).
 
 3
 
 832.102.14
 
-Bezeichnung gemäss der
-medizinischen Statistik
+Bezeichnung
 
 Kranken- und Unfallversicherung
 
-Variable der
-medizinischen
-Statistik
+Variable der medizini- Beschreibung
+schen Statistik
 
-Beschreibung
-
+M300 = Gynäkologie und Geburtshilfe
+M400 = Pädiatrie
+M500 = Psychiatrie und Psychotherapie
+M600 = Ophthalmologie
+M700 = Oto-Rhino-Laryngologie
+M800 = Dermatologie und Venereologie
+M850 = Medizinische Radiologie
+M900 = Geriatrie
+M950 = Physikalische Medizin und
+Rehabilitation
+M960 = Notfallzentrum
 M970 = Ärztenotfallpraxis
 M990 = Anderer Tätigkeitsbereich
 Austrittsdatum und -stunde
@@ -275,9 +270,6 @@ Weitere Wiedereintritte
 Einweisende Instanz
 
 Behandlungsart
-Klasse
-
-Geburtsdatum der Mutter
 
 4
 
@@ -287,8 +279,7 @@ Geburtsdatum der Mutter
 1 = auf Initiative der behandelnden
 Person
 2 = auf Initiative des Patienten/der
-Patientin (gegen Ansicht der
-behandelnden Person)
+Patientin (gegen Ansicht der behandelnden Person)
 3 = auf Initiative einer Drittperson
 4 = interner Übertritt
 5 = gestorben
@@ -326,12 +317,37 @@ bzw. 4.7.V32
 9 = unbekannt
 1.3.V01
 1 = ambulant
+
+832.102.14
+
+Datensätze für die Datenweitergabe zwischen
+Leistungserbringern und Versicherern. V des EDI
+
+Bezeichnung
+
+Variable der medizini- Beschreibung
+schen Statistik
+
+Klasse
+
+1.3.V02
+
+Geburtsdatum der Mutter
+
+2.3.V01
+
 3 = stationär
 9 = unbekannt
-1.3.V02
 1 = allgemein
 2 = halbprivat
 3 = privat
 9 = unbekannt
-2.3.V01
 Datumsangabe (Jahr und Monat)
+
+5
+
+832.102.14
+
+6
+
+Kranken- und Unfallversicherung
