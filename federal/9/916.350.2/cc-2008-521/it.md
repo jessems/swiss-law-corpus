@@ -5,477 +5,283 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/521"
 title: "Ordinanza del 25 giugno 2008 concernente i supplementi e la registrazione dei dati nel settore lattiero (Ordinanza sul sostegno del prezzo del latte, OSL)"
 short: "OSL"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-521-20150101-it-pdf-a.pdf"
-format: "pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20190101/it/xml/fedlex-data-admin-ch-eli-cc-2008-521-20190101-it-xml-1.xml"
+format: "akn"
 ---
 
 916.350.2
-Ordinanza
-concernente i supplementi e la registrazione dei dati
-nel settore lattiero
+
+Ordinanza<br>concernente i supplementi e la registrazione dei dati<br>nel settore lattiero
+
 (Ordinanza sul sostegno del prezzo del latte, OSL)
-del 25 giugno 2008 (Stato 1° gennaio 2015)
+
+del 25 giugno 2008 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
-visti gli articoli 28 capoverso 2, 38 capoverso 2, 39 capoverso 2, 43 capoverso 1 e
-177 della legge del 29 aprile 19981 sull’agricoltura (LAgr),
+
+visti gli articoli 28 capoverso 2, 38 capoverso 2, 39 capoverso 2, 40 capoverso 2, <br>43 capoverso 1 e 177 della legge del 29 aprile 1998[^1] sull’agricoltura (LAgr),[^2]
+
 ordina:
 
-Sezione 1: Supplementi
-Art. 12
+# Sezione 1:[^3] Definizioni
 
-Supplemento per il latte trasformato in formaggio
+###### Art. 1 Valorizzatori
 
-1 Il supplemento per il latte vaccino, di pecora e di capra trasformato in formaggio è
+<sup>1</sup> Per valorizzatori s’intendono le persone fisiche o giuridiche nonché le società di persone che acquistano latte dai produttori e lo trasformano in latticini o lo rivendono.
 
-di 15 centesimi per ogni chilogrammo di latte.
-2 È versato ai produttori se il latte è trasformato in:
+<sup>2</sup> Per valorizzatori s’intendono anche i venditori diretti e i valorizzatori che acquistano latte o componenti del latte da altri valorizzatori per produrre latticini.
 
-a.
+###### Art. 1a Venditori diretti
 
-formaggio che:
-1. adempie i requisiti del formaggio stabiliti dal Dipartimento federale
-dell’interno (DFI) nelle disposizioni d’esecuzione nel settore delle derrate alimentari di origine animale in virtù dell’ordinanza del 23 novembre 20053 sulle derrate alimentari e gli oggetti d’uso, e
-2. presenta un tenore in grasso nella sostanza secca di almeno 150 g/kg;
+Per venditori diretti s’intendono i produttori che vendono direttamente i loro prodotti ai consumatori.
 
-b.
+###### Art. 1b Latte commerciale
 
-formaggio bianco quale materia prima per Glarner Schabziger; o
+Per latte commerciale s’intende il latte che:
 
-c.
+- a. lascia l’azienda o l’azienda d’estivazione per il consumo immediato o per la trasformazione;
+- b. viene trasformato nella propria azienda o nell’azienda d’estivazione in prodotti che non sono destinati al consumo proprio del produttore.
 
-Werdenberger Sauerkäse, Liechtensteiner Sauerkäse o Bloderkäse.
+# Sezione 1a: Supplementi[^4]
 
-3 Non è versato alcun supplemento per il latte trasformato in quark o in gelatina di
+###### Art. 1c[^5] Supplemento per il latte trasformato in formaggio
 
-formaggio fresco.
-4 Se in un’azienda di trasformazione il tenore in grasso dell’intera quantità di latte è
+<sup>1</sup> Il supplemento per il latte vaccino, di pecora e di capra trasformato in formaggio è di 15 centesimi per ogni chilogrammo di latte meno l’importo del supplemento per il latte commerciale secondo l’articolo 2*a*.
 
-corretto a un determinato valore mediante centrifugazione prima della caseificazione, il supplemento è moltiplicato in funzione del tenore in grasso per il coefficiente che figura nell’allegato.
+<sup>2</sup>
 
-RU 2008 3839
-1
-RS 910.1
-2
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3993).
-3
-RS 817.02
+È versato ai produttori se il latte è trasformato in:
 
-1
+- a.
+  formaggio che:
+  - 1. adempie i requisiti del formaggio stabiliti dal Dipartimento federale dell’interno (DFI) nelle disposizioni d’esecuzione nel settore delle derrate alimentari di origine animale in virtù dell’ordinanza del 16 dicembre 2016[^6] sulle derrate alimentari e gli oggetti d’uso (ODerr), e
+  - 2. presenta un tenore in grasso nella sostanza secca di almeno 150 g/kg;
+- b. formaggio bianco quale materia prima per Glarner Schabziger; o
+- c. Werdenberger Sauerkäse, Liechtensteiner Sauerkäse o Bloderkäse.
 
-916.350.2
-Art. 2
+<sup>3</sup> Non è versato alcun supplemento per il latte trasformato in quark o in gelatina di formaggio fresco.
 
-Produzione agricola
+<sup>4</sup> Se in un’azienda di trasformazione il tenore in grasso dell’intera quantità di latte è corretto a un determinato valore mediante centrifugazione prima della caseificazione, il supplemento è moltiplicato in funzione del tenore in grasso per il coefficiente che figura nell’allegato.
 
-Supplemento per il foraggiamento senza insilati
+###### Art. 2 Supplemento per il foraggiamento senza insilati
 
-1 Per il latte proveniente da vacche, pecore e capre nutrite senza insilati la Confede-
+<sup>1</sup>
 
-razione versa ai produttori un ulteriore supplemento di 3 centesimi per ogni chilogrammo di latte trasformato in formaggio qualora:
-a.
+Per il latte proveniente da vacche, pecore e capre nutrite senza insilati la Confederazione versa ai produttori un ulteriore supplemento di 3 centesimi per ogni chilogrammo di latte trasformato in formaggio qualora:
 
-sia trasformato in formaggio di uno dei seguenti gradi di consistenza
-secondo le disposizioni emanate dal DFI nel settore delle derrate alimentari
-di origine animale in virtù dell’ordinanza del 23 novembre 20054 sulle derrate alimentari e gli oggetti d’uso:
-1. pasta extradura,
-2. pasta dura,
-3. pasta semidura,
-4. pasta molle, se il formaggio è registrato dall’Ufficio federale dell’agricoltura (UFAG) come denominazione di origine protetta (DOP) e
-l’elenco degli obblighi prescrive un foraggiamento del bestiame da latte
-senza insilati; e
+- a.
+  sia trasformato in formaggio di uno dei seguenti gradi di consistenza secondo le disposizioni emanate dal DFI nel settore delle derrate alimentari di origine animale in virtù dell’ODerr[^7]:[^8]
+  - 1. pasta extradura,
+  - 2. pasta dura,
+  - 3. pasta semidura,
+  - 4. pasta molle, se il formaggio è registrato dall’Ufficio federale dell’agricoltura (UFAG) come denominazione di origine protetta (DOP) e l’elenco degli obblighi prescrive un foraggiamento del bestiame da latte senza insilati; e
+- b. il formaggio presenti un tenore in grasso nella sostanza secca di almeno 150 g/kg.[^9]
 
-b.
+<sup>2</sup> Se in un’azienda di trasformazione il tenore in grasso dell’intera quantità di latte è corretto a un determinato valore mediante centrifugazione prima della caseificazione, il supplemento è moltiplicato in funzione del tenore in grasso per il rispettivo coefficiente che figura nell’allegato.
 
-il formaggio presenti un tenore in grasso nella sostanza secca di almeno
-150 g/kg.5
+<sup>3</sup> Il supplemento è versato unicamente per il latte trasformato in formaggio senza additivi conformemente alla legislazione sulle derrate alimentari ad eccezione di colture, presame e sale e senza metodi di trattamento come la pastorizzazione, la bactofugazione o altre procedure aventi l’effetto equivalente.
 
-2 Se in un’azienda di trasformazione il tenore in grasso dell’intera quantità di latte è
+###### Art. 2a[^10] Supplemento per il latte commerciale
 
-corretto a un determinato valore mediante centrifugazione prima della caseificazione, il supplemento è moltiplicato in funzione del tenore in grasso per il rispettivo
-coefficiente che figura nell’allegato.
-3 Il supplemento è versato unicamente per il latte trasformato in formaggio senza
+<sup>1</sup> Per il latte commerciale vaccino l’UFAG versa ai produttori un supplemento di 4,5 centesimi il chilogrammo.
 
-additivi conformemente alla legislazione sulle derrate alimentari ad eccezione di
-colture, presame e sale e senza metodi di trattamento come la pastorizzazione, la
-bactofugazione o altre procedure aventi l’effetto equivalente.
+<sup>2</sup> L’UFAG può adeguare l’importo del supplemento tenendo conto dell’evoluzione della quantità e nel quadro dei fondi approvati.
 
-Sezione 2: Procedura
-Art. 3
+# Sezione 2: Procedura
 
-Domande
+###### Art. 3 Domande
 
-1 Le domande di versamento dei supplementi devono essere inoltrate dal valorizza-
+<sup>1</sup> Le domande di versamento dei supplementi di cui agli articoli 1*c* e 2 devono essere inoltrate dal valorizzatore. Esse devono essere presentate mensilmente al servizio d’amministrazione secondo l’articolo 12.[^11]
 
-tore. Esse devono essere presentate mensilmente al servizio d’amministrazione
-secondo l’articolo 12.
-2 Le
+<sup>2</sup> Le domande delle aziende d’estivazione devono essere presentate al servizio d’amministrazione almeno una volta all’anno.
 
-domande delle aziende d’estivazione devono essere presentate al servizio
-d’amministrazione almeno una volta all’anno.
+<sup>3</sup> Le domande di versamento del supplemento di cui all’articolo 2*a* devono essere inoltrate dal produttore. Esse devono essere presentate al servizio d’amministrazione secondo l’articolo 12.[^12]
 
-4
-5
+<sup>4</sup> I produttori possono autorizzare i valorizzatori a inoltrare la domanda di cui all’articolo 3 capoverso 3.[^13]
 
-2
+<sup>5</sup>
 
-RS 817.02
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3993).
+Devono comunicare al servizio d’amministrazione:
 
-O sul sostegno del prezzo del latte
+- a. il rilascio di un’autorizzazione;
+- b. il numero d’identificazione delle persone incaricate contenuto nella banca dati sul latte;
+- c. la revoca di un’autorizzazione.[^14]
 
-Art. 46
+###### Art. 4[^15] Periodo dei supplementi
 
-916.350.2
+I supplementi sono versati per il periodo dal 1° novembre dell’anno precedente al 31 ottobre dell’anno in corso.
 
-Periodo dei supplementi
+###### Art. 4a[^16] Domande presentate tardivamente
 
-I supplementi sono versati per il periodo dal 1° novembre dell’anno precedente al
-31 ottobre dell’anno in corso.
-Art. 4a7
+<sup>1</sup> Non è versato alcun supplemento per domande presentate dopo il 15 dicembre dell’anno in corso.
 
-Domande presentate tardivamente
+<sup>2</sup> ... [^17]
 
-1 Non è versato alcun supplemento per domande presentate dopo il 15 dicembre
+###### Art. 5[^18] Versamento dei supplementi
 
-dell’anno in corso.
-2 Per domande dei commercianti diretti secondo l’articolo 10 capoverso 2 presentate
+<sup>1</sup> L’UFAG decide sulle domande.
 
-dopo il 15 febbraio dell’anno seguente non è versato alcun supplemento.
-Art. 58
+<sup>2</sup> L’UFAG versa i supplementi.
 
-Versamento dei supplementi
+###### Art. 6[^19] Obbligo di pagamento e di tenere la contabilità
 
-1 L’UFAG decide sulle domande.
-2 L’UFAG versa i supplementi.
+Il valorizzatore è tenuto in virtù degli articoli 1*c* e 2:
 
-Art. 6
+- a. a trasmettere i supplementi entro il termine di un mese ai produttori dai quali ha acquistato il latte trasformato in formaggio;
+- b. a registrare separatamente i supplementi nel conteggio concernente l’acquisto di latte e a tenere la contabilità in modo che risulti visibile quali contributi per i supplementi egli ha ricevuto e pagato.
 
-Obbligo di pagamento e di tenere la contabilità
+# Sezione 3: Registrazione, notifica e conservazione dei dati concernenti il latte
 
-Il valorizzatore è tenuto in virtù degli articoli 1 e 2:
-a.
+###### Art. 7[^20]
 
-a trasmettere i supplementi entro il termine di un mese ai produttori dai quali
-ha acquistato il latte trasformato in formaggio;
+###### Art. 8 Registrazione e notifica dei dati relativi alla produzione
 
-b.
+<sup>1</sup> Il valorizzatore deve registrare giornalmente le quantità di latte fornitegli dai produttori, facendo la distinzione tra quanto è fornito dall’azienda e quanto è fornito dall’azienda d’estivazione.[^21]
 
-a registrare separatamente i supplementi nel conteggio concernente l’acquisto di latte e a tenere la contabilità in modo che risulti visibile quali contributi per i supplementi egli ha ricevuto e pagato.
+<sup>2</sup> Deve notificare al servizio d’amministrazione entro il 10° giorno del mese successivo la quantità mensile fornita da ogni produttore, separatamente per ogni azienda e azienda d’estivazione.[^22]
 
-Sezione 3:
-Registrazione, notifica e conservazione dei dati concernenti il latte
-Art. 79
-Art. 8
+<sup>3</sup> I dati relativi alla produzione forniti dalle aziende d’estivazione devono essere notificati al servizio d’amministrazione al termine del periodo di estivazione, ma al più tardi il 15 dicembre.
 
-Registrazione e notifica dei dati relativi alla produzione
+###### Art. 9 Registrazione e notifica dei dati relativi alla valorizzazione
 
-1 Il
+<sup>1</sup>
 
-valorizzatore deve registrare giornalmente le quantità di latte fornitegli dai
-produttori, facendo la distinzione tra quanto è fornito dall’azienda e quanto è fornito
-dall’azienda d’estivazione.10
+Il valorizzatore deve svolgere quotidianamente un controllo di valorizzazione e presentarlo, su richiesta, agli organi di ispezione dell’UFAG. Da tale controllo devono risultare chiaramente le quantità di materie prime:
 
-6
-7
-8
-9
-10
+- a. acquistate;
+- b. vendute senza essere state trasformate;
+- c. trasformate nell’azienda.
 
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3993).
-Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3993).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3993).
-Abrogato dal n. I dell’O del 29 ott. 2014, con effetto dal 1° gen. 2015 (RU 2014 4049).
-Nuovo testo giusta il n. I dell’O del 19 gen. 2011, in vigore dal 1° gen. 2011
-(RU 2011 497).
+<sup>2</sup>
 
-3
+Per la quantità di materie prime trasformate nell’azienda occorre indicare:
 
-916.350.2
+- a. la quantità di materie prime trasformate;
+- b. il genere di prodotti fabbricati;
+- c. la quantità di prodotti fabbricati.
 
-Produzione agricola
+<sup>3</sup> Il valorizzatore deve notificare mensilmente al servizio d’amministrazione entro il 10° giorno del mese successivo in quale modo ha valorizzato le materie prime. La notifica deve essere conforme alla struttura prescritta dal servizio d’amministrazione.[^23]
 
-2 Deve notificare al servizio d’amministrazione entro il 10° giorno del mese successivo la quantità mensile fornita da ogni produttore, separatamente per ogni azienda e
-azienda d’estivazione.11
-3 I dati relativi alla produzione forniti dalle aziende d’estivazione devono essere
+<sup>4</sup> I dati relativi alla valorizzazione forniti dalle aziende d’estivazione devono essere notificati al servizio d’amministrazione al termine del periodo di estivazione, ma al più tardi il 15 dicembre.
 
-notificati al servizio d’amministrazione al termine del periodo di estivazione, ma al
-più tardi il 15 dicembre.
-Art. 9
+###### Art. 10 Registrazione e notifica della commercializzazione diretta
 
-Registrazione e notifica dei dati relativi alla valorizzazione
+<sup>1</sup> Il commerciante diretto deve registrare giornalmente in chilogrammi la quantità di latte che impiega per la commercializzazione diretta e notificare al servizio d’amministrazione entro il 10° giorno del mese successivo la quantità mensile e la relativa valorizzazione.
 
-1 Il valorizzatore deve svolgere quotidianamente un controllo di valorizzazione e
+<sup>2</sup> Può notificare la quantità di latte e la relativa valorizzazione semestralmente, entro il 10 maggio ed entro il 10 novembre, se ha commercializzato meno di 600 kg di latte al mese.[^24]
 
-presentarlo, su richiesta, agli organi di ispezione dell’UFAG. Da tale controllo
-devono risultare chiaramente le quantità di materie prime:
-a.
+<sup>3</sup> Le aziende di estivazione che praticano la commercializzazione diretta devono notificare i dati relativi alla valorizzazione menzionati all’articolo 9 e il latte venduto direttamente come latte intero.[^25]
 
-acquistate;
+###### Art. 11[^26] Conservazione dei dati
 
-b.
+I valorizzatori, i venditori diretti e i produttori devono conservare per almeno cinque anni le registrazioni, i rapporti e i giustificativi inerenti alla quantità di latte trasformato in formaggio e alla quantità di latte commerciale che sono necessari all’ispezione.
 
-vendute senza essere state trasformate;
+# Sezione 4: Servizio d’amministrazione
 
-c.
+###### Art. 12 Compiti del servizio d’amministrazione[^27]
 
-trasformate nell’azienda.
+<sup>1</sup> L’UFAG designa un servizio esterno (servizio d’amministrazione) incaricato della gestione dei supplementi e della notifica dei dati concernenti il latte. Il servizio d’amministrazione è indipendente dal profilo giuridico, organizzativo e finanziario nei confronti delle singole organizzazioni e imprese dell’industria lattiera.
 
-2 Per la quantità di materie prime trasformate nell’azienda occorre indicare:
+<sup>2</sup>
 
-a.
+Il servizio d’amministrazione ha, in particolare, i compiti seguenti:
 
-la quantità di materie prime trasformate;
+- a. trattamento delle domande di supplementi;
+- b. comunicazione all’UFAG dei dati di cui lo stesso necessita per la decisione sulle domande e il pagamento;
+- c. allestimento, per ogni periodo di domanda e all’attenzione di ciascun richiedente, di un conteggio dettagliato concernente i supplementi da versare;
+- d. gestione di una banca dati concernente i supplementi;
+- e. rilevazione di ulteriori dati concernenti la produzione e la valorizzazione;
+- f.[^28] messa a disposizione dell’UFAG dei dati concernenti la produzione e la valorizzazione;
+- g.[^29] adozione delle misure amministrative di cui all’articolo 169 capoverso 1 lettera a oppure h LAgr nei casi in cui le persone sottoposte all’obbligo di notifica secondo gli articoli 8-10 non notificano i dati nonostante diffida.
 
-b.
+<sup>3</sup> Il servizio d’amministrazione sottostà alla sorveglianza dell’UFAG.
 
-il genere di prodotti fabbricati;
+###### Art. 13 Accordo di prestazione
 
-c.
+<sup>1</sup> L’UFAG stabilisce i compiti del servizio d’amministrazione in un accordo di prestazione. L’entità, la procedura, le condizioni e la retribuzione delle prestazioni richieste devono essere disciplinate in tale accordo.
 
-la quantità di prodotti fabbricati.
+<sup>2</sup> L’accordo di prestazione è assegnato ai sensi della legge federale del 16 dicembre 1994<sup>[^30]</sup> sugli acquisti pubblici.
 
-3 Il valorizzatore deve notificare mensilmente al servizio d’amministrazione entro il
+# Sezione 5: Disposizioni finali
 
-10° giorno del mese successivo in quale modo ha valorizzato le materie prime. La
-notifica deve essere conforme alla struttura prescritta dal servizio d’amministrazione.12
-4 I dati relativi alla valorizzazione forniti dalle aziende d’estivazione devono essere
+###### Art. 14 Esecuzione
 
-notificati al servizio d’amministrazione al termine del periodo di estivazione, ma al
-più tardi il 15 dicembre.
-Art. 10
+<sup>1</sup> L’UFAG esegue la presente ordinanza sempre che il servizio d’amministrazione non se sia stato incaricato.
 
-Registrazione e notifica della commercializzazione diretta
+<sup>2</sup> L’UFAG esegue ispezioni a campione, apre un’inchiesta se vi è sospetto di infrazione e adotta le misure amministrative del caso.[^31]
 
-1 Il commerciante diretto deve registrare giornalmente in chilogrammi la quantità di
+<sup>3</sup> ...[^32]
 
-latte che impiega per la commercializzazione diretta e notificare al servizio
-d’amministrazione entro il 10° giorno del mese successivo la quantità mensile e la
-relativa valorizzazione.
-2 Può notificare la quantità di latte e la relativa valorizzazione semestralmente, entro
-
-il 10 luglio ed entro il 10 gennaio, se ha commercializzato meno di 600 kg di latte al
-mese.13
-
-11
-12
-13
-
-4
-
-Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5883).
-Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5883).
-Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5883).
-
-O sul sostegno del prezzo del latte
-
-916.350.2
-
-3 Le aziende di estivazione che praticano la commercializzazione diretta devono
-notificare i dati relativi alla valorizzazione menzionati all’articolo 9 e il latte venduto
-direttamente come latte intero.14
-
-Art. 1115
-
-Conservazione dei dati
-
-Il valorizzatore e il commerciante diretto conservano per almeno cinque anni le registrazioni, i rapporti e i giustificativi inerenti ai supplementi che sono necessari
-all’ispezione.
-
-Sezione 4: Servizio d’amministrazione
-Art. 12
-
-Compiti del servizio d’amministrazione16
-
-1 L’UFAG designa un servizio esterno (servizio d’amministrazione) incaricato della
-
-gestione dei supplementi e della notifica dei dati concernenti il latte. Il servizio
-d’amministrazione è indipendente dal profilo giuridico, organizzativo e finanziario
-nei confronti delle singole organizzazioni e imprese dell’industria lattiera.
-2 Il servizio d’amministrazione ha, in particolare, i compiti seguenti:
-
-a.
-
-trattamento delle domande di supplementi;
-
-b.
-
-comunicazione all’UFAG dei dati di cui lo stesso necessita per la decisione
-sulle domande e il pagamento;
-
-c.
-
-allestimento, per ogni periodo di domanda e all’attenzione di ciascun richiedente, di un conteggio dettagliato concernente i supplementi da versare;
-
-d.
-
-gestione di una banca dati concernente i supplementi;
-
-e.
-
-rilevazione di ulteriori dati concernenti la produzione e la valorizzazione;
-
-f.17
-
-messa a disposizione dell’UFAG dei dati concernenti la produzione e la
-valorizzazione;
-
-g.18 adozione delle misure amministrative di cui all’articolo 169 capoverso 1
-lettera a oppure h LAgr nei casi in cui le persone sottoposte all’obbligo di
-notifica secondo gli articoli 8-10 non notificano i dati nonostante diffida.
-3 Il servizio d’amministrazione sottostà alla sorveglianza dell’UFAG.
-
-14
-15
-16
-17
-18
-
-Introdotto dal n. I dell’O del 6 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2603).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3993).
-Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3993).
-Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015
-(RU 2014 4049).
-Introdotta dal n. I dell’O del 6 mag. 2009 (RU 2009 2603). Nuovo testo giusta il n. I
-dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 4049).
-
-5
-
-916.350.2
-Art. 13
-
-Produzione agricola
-
-Accordo di prestazione
-
-1 L’UFAG
-
-stabilisce i compiti del servizio d’amministrazione in un accordo di
-prestazione. L’entità, la procedura, le condizioni e la retribuzione delle prestazioni
-richieste devono essere disciplinate in tale accordo.
-
-2 L’accordo di prestazione è assegnato ai sensi della legge federale del 16 dicembre
-
-199419 sugli acquisti pubblici.
-
-Sezione 5: Disposizioni finali
-Art. 14
-
-Esecuzione
-
-1 L’UFAG esegue la presente ordinanza sempre che il servizio d’amministrazione
-
-non se sia stato incaricato.
-2 L’UFAG esegue ispezioni a campione, apre un’inchiesta se vi è sospetto di infra-
-
-zione e adotta le misure amministrative del caso.20
-3 ...21
-
-Art. 15
-
-Diritto previgente: abrogazione
+###### Art. 15 Diritto previgente: abrogazione
 
 Le seguenti ordinanze sono abrogate:
-1.
 
-ordinanza del 7 dicembre 199822 concernente i supplementi e gli aiuti nel
-settore lattiero;
+- 1. ordinanza del 7 dicembre 1998<sup>[^33]</sup> concernente i supplementi e gli aiuti nel settore lattiero;
+- 2. ordinanza del DFE del 7 dicembre 1998[^34] concernente l’importo degli aiuti per i latticini e le prescrizioni relative all’importazione di latte intero in polvere.
 
-2.
+###### Art. 16 Entrata in vigore
 
-ordinanza del DFE del 7 dicembre 199823 concernente l’importo degli aiuti
-per i latticini e le prescrizioni relative all’importazione di latte intero in polvere.
+<sup>1</sup> Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2009.
 
-Art. 16
+<sup>2</sup> Gli articoli 7, 8 e 10 entrano in vigore il 1° maggio 2009.
 
-Entrata in vigore
+Allegato
 
-1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2009.
-2 Gli articoli 7, 8 e 10 entrano in vigore il 1° maggio 2009.
+(art. 1*c* cpv. 4 e 2 cpv. 2)
 
-19
-20
-21
-22
-23
+# Coefficienti di conversione per i supplementi a favore del latte<br>il cui tenore in grasso è stato corretto a un determinato valore mediante centrifugazione
 
-6
+| Tenore in grasso <br>in grammi di grasso per chilogrammo di latte | Coefficiente |
+|---|---|
+| 0–5 | 1.120 |
+| >5–10 | 1.103 |
+| >10–15 | 1.086 |
+| >15–20 | 1.069 |
+| >20–25 | 1.051 |
+| >25–30 | 1.034 |
+| >30–31 | 1.031 |
+| >31–32 | 1.027 |
+| >32–33 | 1.024 |
+| >33–34 | 1.021 |
+| >34–35 | 1.017 |
+| >35–36 | 1.014 |
+| >36–37 | 1.010 |
+| >37–38 | 1.007 |
+| >38–39 | 1.003 |
+| >39 | 1.000 |
 
-RS 172.056.1
-Nuovo testo giusta il n. I dell’O del 6 mag. 2009, in vigore dal 1° lug. 2009
-(RU 2009 2603).
-Introdotto dal n. I dell’O del 25 mag. 2011 (RU 2011 2411). Abrogato dal n. I dell’O del
-23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3993).
-[RU 1999 1226, 2000 406, 2001 842, 2002 213 3050, 2003 5491, 2005 2545, 2006 893,
-2007 1469 all. 4 n. 57]
-[RU 1999 1220, 2002 1100, 2003 5495, 2004 4979, 2007 6433]
-
-916.350.2
-
-O sul sostegno del prezzo del latte
-
-Allegato24
-(art. 1 cpv. 4 e 2 cpv. 2)
-
-Coefficienti di conversione per i supplementi a favore del latte
-il cui tenore in grasso è stato corretto a un determinato valore
-mediante centrifugazione
-Tenore in grasso
-in grammi di grasso per chilogrammo di latte
-
-Coefficiente
-
-0–5
->5–10
->10–15
->15–20
->20–25
->25–30
->30–31
->31–32
->32–33
->33–34
->34–35
->35–36
->36–37
->37–38
->38–39
->39
-
-1.120
-1.103
-1.086
-1.069
-1.051
-1.034
-1.031
-1.027
-1.024
-1.021
-1.017
-1.014
-1.010
-1.007
-1.003
-1.000
-
-24
-
-Aggiornato dal n. II dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3993).
-
-7
-
-916.350.2
-
-8
-
-Produzione agricola
+[^1]: RS 910.1
+[^2]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
+[^3]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
+[^4]: Introdotto dal n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
+[^5]: Introdotto dal n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
+[^6]: RS 817.02
+[^7]: RS 817.02
+[^8]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
+[^9]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3993).
+[^10]: Introdotto dal n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
+[^11]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
+[^12]: Introdotto dal n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
+[^13]: Introdotto dal n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
+[^14]: Introdotto dal n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
+[^15]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3993).
+[^16]: Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3993).
+[^17]: Abrogato dal n. I dell’O del 21 set. 2018, con effetto dal 1° gen. 2019 (RU 2018 3955).
+[^18]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3993).
+[^19]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
+[^20]: Abrogato dal n. I dell’O del 29 ott. 2014, con effetto dal 1° gen. 2015 (RU 2014 4049).
+[^21]: Nuovo testo giusta il n. I dell’O del 19 gen. 2011, in vigore dal 1° gen. 2011 (RU 2011 497).
+[^22]: Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5883).
+[^23]: Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5883).
+[^24]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
+[^25]: Introdotto dal n. I dell’O del 6 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2603).
+[^26]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3955).
+[^27]: Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3993).
+[^28]: Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 4049).
+[^29]: Introdotta dal n. I dell’O del 6 mag. 2009 (RU 2009 2603). Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 4049).
+[^30]: RS 172.056.1
+[^31]: Nuovo testo giusta il n. I dell’O del 6 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2603).
+[^32]: Introdotto dal n. I dell’O del 25 mag. 2011 (RU 2011 2411). Abrogato dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3993).
+[^33]: [RU 1999 1226, 2000 406, 2001 842, 2002 213 3050, 2003 5491, 2005 2545, 2006 893, 2007 1469 all. 4 n. 57]
+[^34]: [RU 1999 1220, 2002 1100, 2003 5495, 2004 4979, 2007 6433]
