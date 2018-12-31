@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "351"
 title: "Verordnung über die Luzerner Polizei"
 lang: "de"
-version: "2018-10-01"
-source: "https://www.lexfind.ch/tolv/54464/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/54465/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10233"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 351
 Verordnung
 über die Luzerner Polizei *
 (PolV)
-vom 6. April 2004 (Stand 1. Oktober 2018)
+vom 6. April 2004 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 2 Absatz 3, 13b Absatz 5, 24, 27 Absatz 2, 29 und 30 Absatz 2 des Gesetzes über die Luzerner Polizei vom 27. Januar 1998 1, auf § 81 des Personalgesetzes vom 26. Juni 20012 und auf Artikel 7 des Polizeikonkordats Zentralschweiz
@@ -153,7 +153,9 @@ das Schweizer Bürgerrecht besitzt und
 b. * in der Regel die Interkantonale Polizeischule Hitzkirch mit Erfolg absolviert hat.
 2
 Wer keine polizeiliche Ausbildung absolviert hat, ist nicht befugt, polizeiliche
-Vollzugsmassnahmen anzuordnen oder auszuführen.
+Vollzugsmassnahmen anzuordnen oder auszuführen. Vorbehalten bleiben die Befugnisse
+des Kommandanten oder der Kommandantin, der Abteilungsleiterinnen und -leiter sowie der Sicherheitsassistentinnen und -assistenten gemäss § 25a des Gesetzes über die
+Luzerner Polizei. *
 1
 
 § 5*
@@ -170,14 +172,16 @@ eine abgeschlossene Berufslehre oder eine gleichwertige Ausbildung vorweisen
 kann,
 d.
 nach Möglichkeit militärdiensttauglich ist und
-e.
-die erforderlichen charakterlichen, geistigen und körperlichen Voraussetzungen
-mitbringt.
 1
 
 4
 
 Nr. 351
+
+e.
+
+die erforderlichen charakterlichen, geistigen und körperlichen Voraussetzungen
+mitbringt.
 
 § 6
 
@@ -198,42 +202,33 @@ Staatspersonal vom 24. September 200212.
 
 Abteilungen
 Die Luzerner Polizei besteht aus den Abteilungen
-a. * Operationen,
+a. * …
 b.
 Kriminalpolizei,
 c. * Sicherheits- und Verkehrspolizei,
 d. * Technik und Logistik,
 e. * Stab,
-f. * Human Resources Management.
+f. * Human Resources Management,
+g. * Planung und Einsatz,
+h. * Verwaltungspolizei.
 2
-Jede Abteilung wird von einem Leiter oder einer Leiterin geführt. Der Leiter oder die
-Leiterin der Abteilung Operationen ist gleichzeitig stellvertretender Kommandant oder
-stellvertretende Kommandantin. *
+Jede Abteilung wird von einem Leiter oder einer Leiterin geführt. *
 1
 
 § 8a *
 
-Wahl der Abteilungsleiterinnen und -leiter
-Der Vorsteher oder die Vorsteherin des Justiz- und Sicherheitsdepartementes wählt auf
-Antrag des Kommandanten oder der Kommandantin die Leiterinnen und Leiter der Abteilungen.
+Wahl der Abteilungsleiterinnen und -leiter sowie des stellvertretenden
+Kommandanten oder der stellvertretenden Kommandantin *
 1
+Der Vorsteher oder die Vorsteherin des Justiz- und Sicherheitsdepartementes wählt auf
+Antrag des Kommandanten oder der Kommandantin die Abteilungsleiterinnen und
+-leiter sowie aus ihrem Kreis den stellvertretenden Kommandanten oder die stellvertretende Kommandantin. *
 
 § 9
 
 Polizeiregionen und Postenkreise
 Das Kantonsgebiet wird in Bezug auf die Sicherheitspolizei in folgende Polizeiregionen und Postenkreise aufgeteilt:
 a. * Polizeiregion Stadt Luzern
-b. * Polizeiregion Ebikon mit folgenden Postenkreisen und zugeteilten Gemeinden:
-1.
-Adligenswil: Adligenswil, Meierskappel, Udligenswil
-2.
-Ebikon: Ebikon, Buchrain, Dierikon
-3.
-Meggen: Meggen
-4.
-Root: Root, Gisikon, Honau
-5.
-Weggis: Weggis, Greppen, Vitznau
 1
 
 12
@@ -241,6 +236,8 @@ Weggis: Weggis, Greppen, Vitznau
 SRL Nr. 73a
 
 Nr. 351
+b. *
+
 c. *
 
 d. *
@@ -255,6 +252,17 @@ h.
 
 5
 
+Polizeiregion Ebikon mit folgenden Postenkreisen und zugeteilten Gemeinden:
+1.
+Adligenswil: Adligenswil, Meierskappel, Udligenswil
+2.
+Ebikon: Ebikon, Buchrain, Dierikon
+3.
+Meggen: Meggen
+4.
+Root: Root, Gisikon, Honau
+5.
+Weggis: Weggis, Greppen, Vitznau
 Polizeiregion Emmen mit folgenden Postenkreisen und zugeteilten Gemeinden
 und Gemeindeteilen:
 1.
@@ -304,6 +312,10 @@ Entlebuch: Entlebuch, Doppleschwand, Hasle, Romoos
 4.
 Sörenberg: Flühli
 
+6
+
+Nr. 351
+
 4 Dienstgrade
 § 10
 
@@ -311,10 +323,6 @@ Grundsätze
 Den Angestellten, welche die in § 11 aufgeführten Funktionen bei der Luzerner Polizei
 ausüben, können bestimmte Dienstgrade zugewiesen werden.
 1
-
-6
-
-Nr. 351
 
 2
 
@@ -384,16 +392,16 @@ Wahlbehörde in Einzelfällen nach eigenem Ermessen einen höheren Dienstgrad zu
 Der Dienstgrad der Kommandantin oder des Kommandanten wird von der Vorsteherin
 oder vom Vorsteher des Justiz- und Sicherheitsdepartementes festgelegt.
 
+Nr. 351
+
+7
+
 § 12
 
 Dienstgrade bei einer Funktionsänderung
 Werden Angestellte infolge Veränderung ihrer beruflichen Tätigkeit in eine tiefere
 Funktion eingereiht, behalten sie in der Regel den erworbenen Dienstgrad.
 1
-
-Nr. 351
-
-7
 
 2
 
@@ -427,6 +435,14 @@ Bewilligungsvoraussetzungen nach § 30 des Gesetzes über die Luzerner Polizei z
 Juristische Personen haben Änderungen ihres Personalbestands der Luzerner Polizei
 unaufgefordert innert zehn Tagen zu melden.
 
+13
+
+SR 312.0 (AS 2010 1881). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+8
+
+Nr. 351
+
 7 Schlussbestimmungen
 § 15
 
@@ -434,31 +450,21 @@ Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a.
 Verordnung zum Gesetz über die Kantonspolizei vom 3. Juli 199814,
-1
-
-13
-14
-
-SR 312.0 (AS 2010 1881). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-G 1998 244 (SRL Nr. 351)
-
-8
-
-Nr. 351
-
 b.
-
 Verordnung über die Gemeindebeiträge gemäss § 23 Absatz 2b des Gesetzes über
 die Kantonspolizei vom 16. Dezember 200315.
+1
 
 § 16
 1
 
+14
 15
 
 Inkrafttreten
 Die Verordnung tritt am 1. Mai 2004 in Kraft. Sie ist zu veröffentlichen.
 
+G 1998 244 (SRL Nr. 351)
 G 2003 410 (SRL Nr. 352)
 
 Nr. 351
@@ -485,15 +491,23 @@ Ingress
 § 2a
 § 3a
 § 4 Abs. 1, b.
+§ 4 Abs. 2
 §5
 §8
+§ 8 Abs. 1, a.
 § 8 Abs. 1, a.
 § 8 Abs. 1, c.
 § 8 Abs. 1, d.
 § 8 Abs. 1, e.
 § 8 Abs. 1, f.
+§ 8 Abs. 1, f.
+§ 8 Abs. 1, g.
+§ 8 Abs. 1, h.
+§ 8 Abs. 2
 § 8 Abs. 2
 § 8a
+§ 8a
+§ 8a Abs. 1
 § 9 Abs. 1, a.
 § 9 Abs. 1, b.
 § 9 Abs. 1, c.
@@ -531,15 +545,23 @@ Beschlussdatum
 04.09.2018
 04.09.2018
 20.11.2007
+27.11.2018
 20.11.2007
 07.04.2014
 22.03.2016
+27.11.2018
 22.03.2016
 22.03.2016
 22.03.2016
 14.03.2017
+27.11.2018
+27.11.2018
+27.11.2018
 22.03.2016
+27.11.2018
 07.04.2014
+27.11.2018
+27.11.2018
 10.11.2009
 22.03.2016
 22.03.2016
@@ -577,15 +599,23 @@ Inkrafttreten
 01.10.2018
 01.10.2018
 01.01.2008
+01.01.2019
 01.01.2008
 01.09.2014
 01.06.2016
+01.01.2019
 01.06.2016
 01.06.2016
 01.06.2016
 01.05.2017
+01.01.2019
+01.01.2019
+01.01.2019
 01.06.2016
+01.01.2019
 01.09.2014
+01.01.2019
+01.01.2019
 01.01.2010
 01.06.2016
 01.06.2016
@@ -627,11 +657,19 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+geändert
 geändert
 geändert
 eingefügt
 geändert
 eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -669,15 +707,23 @@ G 2018-051
 G 2018-051
 G 2018-051
 G 2007 378
+G 2018-097
 G 2007 378
 G 2014 194
 G 2016 69
+G 2018-097
 G 2016 69
 G 2016 69
 G 2016 69
 G 2017-050
+G 2018-097
+G 2018-097
+G 2018-097
 G 2016 69
+G 2018-097
 G 2014 194
+G 2018-097
+G 2018-097
 G 2009 369
 G 2016 69
 G 2016 69
@@ -746,6 +792,14 @@ Beschlussdatum
 04.09.2018
 04.09.2018
 04.09.2018
+27.11.2018
+27.11.2018
+27.11.2018
+27.11.2018
+27.11.2018
+27.11.2018
+27.11.2018
+27.11.2018
 
 Inkrafttreten
 01.05.2004
@@ -792,6 +846,14 @@ Inkrafttreten
 01.10.2018
 01.10.2018
 01.10.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
@@ -838,6 +900,14 @@ Ingress
 § 2 Abs. 7
 § 2a
 § 3a
+§ 4 Abs. 2
+§ 8 Abs. 1, a.
+§ 8 Abs. 1, f.
+§ 8 Abs. 1, g.
+§ 8 Abs. 1, h.
+§ 8 Abs. 2
+§ 8a
+§ 8a Abs. 1
 
 Änderung
 Erstfassung
@@ -884,6 +954,14 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
 
 Fundstelle G
 G 2004 293
@@ -930,3 +1008,11 @@ G 2018-051
 G 2018-051
 G 2018-051
 G 2018-051
+G 2018-097
+G 2018-097
+G 2018-097
+G 2018-097
+G 2018-097
+G 2018-097
+G 2018-097
+G 2018-097
