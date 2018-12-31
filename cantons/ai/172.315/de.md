@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.315"
 title: "Standeskommissionsbeschluss über die Informatiknutzung"
 lang: "de"
-version: "2017-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/172.315/versions/1118/show_as_json"
+version: "2019-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.315/versions/1590/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1615"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Standeskommissionsbeschluss über die Informatiknutzung
 
-vom 18.12.2012 (Stand 01.01.2017)
+vom 18.12.2012 (Stand 01.01.2019)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 <sup>1</sup> Dieser Beschluss regelt die Informatiknutzung der kantonalen Mitarbeiter[^1] im Rahmen ihrer Anstellung.
 
-<sup>2</sup> Der Beschluss gilt auch für das Spital und Pflegeheim. Die Aufgaben und Rechte des Departemensvorstehers gemäss diesem Beschluss nimmt der Spitaldirektor wahr.
+<sup>2</sup> Der Beschluss gilt auch für das Gesundheitszentrum Appenzell. Die Aufgaben und Rechte des Departemensvorstehers gemäss diesem Beschluss nimmt der Spitaldirektor wahr. \*
 
 <sup>3</sup> In Körperschaften und Betrieben mit einem vertraglichen Nutzungsrecht für kantonale Informatikmittel sorgt die jeweilige Behörde oder Betriebsleitung dafür, dass bei der Nutzung durch ihre Behördenmitglieder oder Angestellten die inhaltlichen Vorgaben nach Kapitel II und III dieses Beschlusses erfüllt werden.
 
@@ -198,6 +198,7 @@ cGS -
 |---|---|---|---|---|
 | 18.12.2012 | 18.12.2012 | Erlass | Erstfassung | - |
 | 06.12.2016 | 01.01.2017 | Ingress | geändert | - |
+| 18.12.2018 | 01.01.2019 | Art. 1 Abs. 2 | geändert | -- |
 
 # Änderungstabelle – Nach Artikel
 
@@ -205,5 +206,6 @@ cGS -
 |---|---|---|---|---|
 | Erlass | 18.12.2012 | 18.12.2012 | Erstfassung | - |
 | Ingress | 06.12.2016 | 01.01.2017 | geändert | - |
+| Art. 1 Abs. 2 | 18.12.2018 | 01.01.2019 | geändert | -- |
 
 [^1]: Die Verwendung der männlichen Bezeichnung gilt sinngemäss für beide Geschlechter.
