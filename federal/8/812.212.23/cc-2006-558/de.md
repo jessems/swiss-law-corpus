@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/558"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 22. Juni 2006 über die vereinfachte Zulassung von Arzneimitteln und die Zulassung von Arzneimitteln im Meldeverfahren (VAZV)"
 short: "VAZV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/558/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-558-20130101-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/558/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-558-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,15 +16,14 @@ des Schweizerischen Heilmittelinstituts
 über die vereinfachte Zulassung von Arzneimitteln und
 die Zulassung von Arzneimitteln im Meldeverfahren
 (VAZV)
-vom 22. Juni 2006 (Stand am 1. Januar 2013)
+vom 22. Juni 2006 (Stand am 1. Januar 2019)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institutsrat),
-gestützt auf die Artikel 9 Absatz 4, 14 Absatz 1 Buchstaben a, c, d, e, f, g und 2
-des Heilmittelgesetzes vom 15. Dezember 20001 (HMG),
-Artikel 6 der Organisationsverordnung vom 28. September 20012
-für das Schweizerische Heilmittelinstitut
-sowie in Ausführung des Bundesgesetzes vom 6. Oktober 19953
-über die technischen Handelshemmnisse,
+gestützt auf die Artikel 9a, 14 Absatz 1 Buchstaben aaquater, dg und 2, 15 Absatz 2
+und 72a Absatz 1 Buchstabe k des Heilmittelgesetzes vom
+15. Dezember 20001 (HMG),
+sowie in Ausführung des Bundesgesetzes vom 6. Oktober 19952
+über die technischen Handelshemmnisse,3
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -35,52 +34,82 @@ Gegenstand
 1 Diese Verordnung regelt die Verfahren zur vereinfachten Zulassung von Arznei-
 
 mitteln und deren Zulassung auf blosse Meldung hin.
-2 Sie gilt für:
+2 Sie regelt:
 
 a.
 
-Arzneimittel gegen lebensbedrohende Krankheiten nach Artikel 9 Absatz 4
-HMG;
+die befristete Zulassung von Arzneimitteln nach Artikel 9a HMG;
 
 b.
 
-Arzneimittel nach Artikel 14 HMG.
+die vereinfachte Zulassung von Arzneimitteln nach den Artikeln 14 und 14a
+HMG;
 
-Art. 2
+c.
+
+die Zulassung von Arzneimitteln im Meldeverfahren nach Artikel 15 Absatz 1 Buchstabe b HMG;
+
+d.
+
+die Zulassung von Verfahren zur Herstellung nichtstandardisierbarer Arzneimittel nach Artikel 9 Absatz 3 HMG.4
+
+AS 2006 3623
+1
+SR 812.21
+2
+SR 946.51
+3
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
+4
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
+
+1
+
+812.212.23
+Art. 25
+
+Heilmittel
 
 Begriffe
 
-Im Sinne dieser Verordnung gelten als:
+1 Im Sinne dieser Verordnung gelten als:
+
 a.
 
 Formularium: eine Sammlung von Präparate-Monografien;
 
 b.
 
-Präparate-Monografie: eine Sammlung aller notwendigen Angaben zur Herstellung, Beschriftung und Aufbewahrung eines bestimmten Arzneimittels;
+Präparate-Monografie: eine Sammlung aller notwendigen Angaben zur
+Herstellung, Beschriftung und Aufbewahrung eines bestimmten Arzneimittels;
 
 c.
 
-Formulariumsinhaberin: Person, die für ein Formularium und dessen Präparate-Monografien über eine Anerkennung des Instituts verfügt.
+Formulariumsinhaberin: Person, die für ein Formularium und dessen Präparate-Monografien über eine Anerkennung des Schweizerischen Heilmittelinstituts (Swissmedic) verfügt;
 
-AS 2006 3623
-1
-SR 812.21
-2
-SR 812.216
-3
-SR 946.51
+d.
 
-1
+biologisches Arzneimittel: Arzneimittel mit einem Wirkstoff biologischen
+Ursprungs, der aus Mikroorganismen, Organen oder Geweben pflanzlichen
+oder tierischen Ursprungs, Zellen oder Flüssigkeiten humanen oder tierischen Ursprungs einschliesslich Blut oder Plasma oder biotechnologischen
+Zellsubstraten, unabhängig davon, ob Letztere rekombinant oder anders hergestellt wurden, einschliesslich primären Zellen stammt;
 
-812.212.23
+e.
+
+biotechnologisches Arzneimittel: biologisches Arzneimittel, bei dem der
+Wirkstoff aus in Zellbanken kultivierten Zellen gewonnen wird und rekombinante Technologien oder Verfahren zur Anwendung kommen.
+
+2 Arzneimittel
+
+mit mikrobiologischen Metaboliten als Wirkstoffen, insbesondere
+Antibiotika, Aminosäuren, Kohlenhydrate oder andere niedermolekulare Substanzen, gelten nicht als biotechnologische Arzneimittel.
 Art. 3
-
-Heilmittel
 
 Anwendbares Recht
 
-Die Vorschriften der Arzneimittel-Zulassungsverordnung vom 9. November 20014
+Die Vorschriften der Arzneimittel-Zulassungsverordnung vom 9. November 20016
 (AMZV) finden Anwendung, soweit diese Verordnung keine Abweichungen enthält.
 
 2. Kapitel:
@@ -95,25 +124,34 @@ Voraussetzungen
 
 Status als wichtiges Arzneimittel für seltene Krankheiten (Orphan Drug)
 erhält ein Humanarzneimittel auf Gesuch hin, wenn die Gesuchstellerin nachweist,
-dass:
+dass das Arzneimittel den Kriterien von Artikel 4 Absatz 1 Buchstabe adecies HMG
+entspricht.7
+5
+6
+7
+
+2
+
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
+SR 812.212.22
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
+
+Vereinfachte Zulassung von Arzneimitteln und Zulassung von Arzneimitteln
+im Meldeverfahren. V des Schweizerischen Heilmittelinstituts
+
+812.212.23
+
+2 Der Nachweis, dass ein Arzneimittel, für das der Status als Orphan Drug nach
+
+Artikel 4 Absatz 1 Buchstabe adecies Ziffer 1 HMG beantragt wird, der Erkennung,
+Verhütung oder Behandlung einer seltenen Krankheit dient, ist mit folgenden Angaben und Unterlagen zu erbringen:8
 a.
 
-es der Erkennung, Verhütung oder Behandlung einer lebensbedrohenden
-oder chronisch invalidisierenden Erkrankung dient, von der zum Zeitpunkt
-der Gesuchseinreichung höchstens fünf von zehntausend Personen in der
-Schweiz betroffen sind; oder
-
-b.5 ihm oder seinem Wirkstoff von einem anderen Land mit vergleichbarer Arzneimittelkontrolle im Sinne von Artikel 13 HMG der Status als wichtiges
-Arzneimittel für seltene Krankheiten zuerkannt wurde.
-2 Das
-
-Kriterium der Prävalenz gemäss Absatz 1 Buchstabe a ist mit folgenden
-Angaben und Unterlagen zu belegen:
-a.
-
-den massgeblichen Referenzdokumenten zur Tatsache, dass die für eine
-Behandlung mit dem Arzneimittel vorgesehene Krankheit in der Schweiz
-zum Zeitpunkt der Gesuchseinreichung höchstens fünf von zehntausend Personen betrifft;
+den massgeblichen Referenzdokumenten zur Tatsache, dass die für eine Behandlung mit dem Arzneimittel vorgesehene Krankheit in der Schweiz zum
+Zeitpunkt der Gesuchseinreichung höchstens fünf von zehntausend Personen
+betrifft;
 
 b.
 
@@ -122,69 +160,100 @@ Beiträgen aus der Fachliteratur, die belegen, dass die Krankheit lebensbedrohen
 
 c.
 
-einer bibliografischen Analyse der relevanten Fachliteratur oder einem Verweis auf eine entsprechende Analyse und Informationen aus relevanten
-Datenbanken zur Schweiz oder, falls Daten zur Schweiz fehlen, einen Verweis auf Datenbanken von Drittländern, mit denen die erforderlichen Hochrechnungen vorgenommen werden.
+einer bibliografischen Analyse der relevanten Fachliteratur oder einem Verweis auf eine entsprechende Analyse und Informationen aus relevanten Datenbanken zur Schweiz oder, falls Daten zur Schweiz fehlen, einen Verweis
+auf Datenbanken von Drittländern, mit denen die erforderlichen Hochrechnungen vorgenommen werden.
 
 3 Diese Unterlagen können jederzeit im Verlauf der Entwicklung oder gleichzeitig
 
 mit dem Zulassungsgesuch (Art. 26) eingereicht werden.
-
-4
-5
-
-2
-
-SR 812.212.22
-Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 5677).
-
-Vereinfachte Zulassung von Arzneimitteln und Zulassung von Arzneimitteln
-im Meldeverfahren
-
-812.212.23
-
 3bis Bei Wirkstoffen oder Arzneimitteln, deren Status als Orphan Drug von zwei
-Ländern mit vergleichbarer Arzneimittelkontrolle im Sinne von Artikel 13 HMG
-unterschiedlich beurteilt wurde, evaluiert das Institut selbst die Daten, mit denen die
-Schwere und die Seltenheit der Krankheit belegt werden.6
-4 Bei Gesuchen nach Absatz 1 Buchstabe b muss die Gesuchstellerin belegen, dass
 
-der Wirkstoff, dem im Ausland der Status als Orphan Drug zuerkannt wurde, auch in
-dem Arzneimittel enthalten ist, das Gegenstand des Gesuchs bildet.7
+Ländern mit vergleichbarer Arzneimittelkontrolle im Sinne von Artikel 13 HMG
+unterschiedlich beurteilt wurde, evaluiert die Swissmedic9 selbst die Daten, mit
+denen die Schwere und die Seltenheit der Krankheit belegt werden.10
+4 In Gesuchen, mit denen für ein Arzneimittel der Status als Orphan Drug nach
+
+Artikel 4 Absatz 1 Buchstabe adecies Ziffer 2 HMG beantragt wird, muss die Gesuchstellerin belegen, dass der Wirkstoff, dem im Ausland der Status als Orphan Drug
+zuerkannt wurde, auch in dem Arzneimittel enthalten ist, das Gegenstand des Gesuchs bildet.11
 5 Betrifft das Gesuch eine neue Indikation eines bereits zugelassenen Arzneimittels,
 
 so reicht die Zulassungsinhaberin ein separates Gesuch ein, das ausschliesslich die
 Indikationen für die seltenen Krankheiten abdeckt.
+
+8
+9
+10
+11
+
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
+Ausdruck gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit
+1. Jan. 2019 (AS 2018 3657). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+Eingefügt durch Ziff. I der V des Institutsrats vom 7. Sept. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 5677).
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
+
+3
+
+812.212.23
 Art. 5
 
-Verleihung des Status
+Heilmittel
 
-Das Institut verleiht den Status als wichtiges Arzneimittel für seltene Krankheiten,
-wenn das Arzneimittel die Anforderungen von Artikel 4 erfüllt. Der Status kann an
-Auflagen und Bedingungen geknüpft werden.
-Art. 6
+Verleihung des Status und Mitteilungspflicht12
+
+1 Die Swissmedic verleiht den Status als wichtiges Arzneimittel für seltene Krank-
+
+heiten, wenn das Arzneimittel die Anforderungen von Artikel 4 erfüllt. Der Status
+kann an Auflagen und Bedingungen geknüpft werden.
+2 Ist einem Arzneimittel der Status als Orphan Drug nach Artikel 4 Absatz 1 Buch-
+
+stabe adecies Ziffer 2 HMG verliehen worden, so muss die Gesuchstellerin oder die
+Zulassungsinhaberin der Swissmedic sämtliche in den übrigen Ländern mit vergleichbarer Arzneimittelkontrolle im Sinne von Artikel 13 HMG betreffend die
+Erteilung des Status als Orphan Drug ergangenen Entscheide einreichen.13
+Art. 614
 
 Entzug des Status
 
-Das Institut entzieht einem Arzneimittel den Status als wichtiges Arzneimittel für
-seltene Krankheiten:
+Die Swissmedic entzieht einem Arzneimittel den Status als Orphan Drug, wenn:
 a.
 
-auf Antrag der Gesuchstellerin beziehungsweise der Zulassungsinhaberin;
+die Gesuchstellerin oder die Zulassungsinhaberin einen entsprechenden Antrag stellt;
 
 b.
 
-wenn sich herausstellt, dass die Kriterien nach Artikel 4 nicht mehr erfüllt
-sind.
+sich herausstellt, dass die Kriterien nach Artikel 4 nicht mehr erfüllt sind;
 
-Art. 7
+c.
+
+die Gesuchstellerin oder die Zulassungsinhaberin auf ihre Aufforderung hin
+nicht nachweisen kann, dass in der Summe von allen für denselben Wirkstoff zugelassenen und beantragten Indikationen mit Orphan-Drug-Status innerhalb desselben Krankheitsbildes, einschliesslich aller Stadien der Krankheit, höchstens fünf von zehntausend Personen in der Schweiz betroffen
+sind; oder
+
+d.
+
+einem Arzneimittel oder seinem Wirkstoff der Status als Orphan Drug nach
+Artikel 4 Absatz 1 Buchstabe adecies Ziffer 2 HMG erteilt und dieser Status
+nachträglich in einem anderen Land mit vergleichbarer Arzneimittelkontrolle im Sinne von Artikel 13 HMG unterschiedlich beurteilt wurde, es sei
+denn, die Gesuchstellerin oder die Zulassungsinhaberin weist nach, dass das
+Arzneimittel oder sein Wirkstoff Artikel 4 Absatz 1 Buchstabe adecies Ziffer 1 HMG entspricht.
+
+Art. 715
 
 Verzeichnis
 
-1 Das Institut führt und veröffentlicht ein Verzeichnis mit den Arzneimitteln, die den
+1 Die Swissmedic führt und veröffentlicht ein Verzeichnis mit den Arzneimitteln, die
 
-Status eines Orphan Drug in der Schweiz haben.
+den Status eines Orphan Drug in der Schweiz haben.
 2 Das Verzeichnis enthält folgende Angaben:
+
+12
+13
+14
+15
+
+4
 
 a.
 
@@ -194,13 +263,25 @@ b.
 
 die zu behandelnde seltene Krankheit;
 
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
+Eingefügt durch Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit
+1. Jan. 2019 (AS 2018 3657).
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
+
+Vereinfachte Zulassung von Arzneimitteln und Zulassung von Arzneimitteln
+im Meldeverfahren. V des Schweizerischen Heilmittelinstituts
+
 c.
 
 den oder die Wirkstoffe;
 
 d.
 
-den Namen der Gesuchstellerin;
+den Namen der Gesuchstellerin oder der Zulassungsinhaberin;
 
 e.
 
@@ -208,35 +289,24 @@ das Datum der Verleihung des Status;
 
 f.
 
-das Datum des Entzugs des Status.
+das Datum des Entzugs des Status;
 
-3 Wird einem wichtigen Arzneimittel für seltene Krankheiten eine Zulassungsbewil-
+g.
 
-ligung erteilt, so enthält das Verzeichnis zusätzlich folgende Angaben:
-6
-7
+den Zulassungsstatus des Arzneimittels;
 
-Eingefügt durch Ziff. I der V des Institutsrats vom 7. Sept. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 5677).
-Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 5677).
+h.
 
-3
+die Zulassungsnummer;
 
-812.212.23
-
-Heilmittel
-
-a.
-
-die Bezeichnung und die Zulassungsnummer;
-
-b.
+i.
 
 das Datum der Zulassung.
 
+812.212.23
+
 2. Abschnitt: Tierarzneimittel
-Art. 8
+Art. 816
 1 Der Status als wichtiges Arzneimittel für seltene Krankheiten (MUMS: Minor Use,
 
 Minor Species) kann auf Gesuch hin verliehen werden für Tierarzneimittel gegen
@@ -247,8 +317,7 @@ a.
 seltene Indikationen oder ein eng umschriebenes Einsatzgebiet (Minor Use)
 aufweisen und eingesetzt werden zur Behandlung von:
 1. Rindern, Schweinen, Pferden, Hunden und Katzen, oder
-2. Schafen, ausgenommen Mutterschafen, deren Milch in Verkehr
-gebracht wird und Hühnern, ausgenommen Legehennen;
+2. Schafen, ausgenommen Mutterschafen, deren Milch in Verkehr gebracht wird, und Hühnern, ausgenommen Legehennen;
 
 b.
 
@@ -261,57 +330,57 @@ Status als wichtiges Arzneimittel für seltene Krankheiten besitzen.
 
 2 Begründet die Gesuchstellerin die Seltenheit der Indikation oder die Einschrän-
 
-kung des Einsatzgebiets gemäss Absatz 1 Buchstabe a mit einem geringen Mengenumsatz des betreffenden Arzneimittels, so sind dem Institut entsprechende Belege zu
-unterbreiten und nach der Verleihung des Status jährlich die Zahlen betreffend den
-mengenmässigen Umsatz des Arzneimittels einzureichen.
-3 Im Übrigen gelten Artikel 4 Absätze 2 Buchstabe b, 3 und 4 sowie die Artikel 5–7
+kung des Einsatzgebiets gemäss Absatz 1 Buchstabe a damit, dass nur eine geringe
+Menge des betreffenden Arzneimittels umgesetzt wird, so sind der Swissmedic entsprechende Belege zu unterbreiten.
+3 Im Übrigen gelten die Artikel 4 Absätze 2 Buchstabe b, 3, 3bis und 4 sowie die
 
-sinngemäss. Im Register nach Artikel 7 ist zusätzlich die Zieltierart anzugeben.
+Artikel 5–7 sinngemäss. Im Verzeichnis nach Artikel 7 ist zusätzlich die Zieltierart
+anzugeben.
 4 Betrifft das Gesuch eine neue Indikation eines bereits zugelassenen Arzneimittels
 
-oder eine neue Zieltierart, so reicht die Zulassungsinhaberin ein separates Zulassungsgesuch ein, das ausschliesslich die Indikationen für die seltenen Krankheiten
-oder die neue Zieltierart abdeckt.
+oder eine neue Zieltierart, so reicht die Zulassungsinhaberin ein separates Gesuch
+ein, das ausschliesslich die Indikation für die seltene Krankheit oder die neue Zieltierart abdeckt.
+
+16
+
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
+
+5
+
+812.212.23
+
+Heilmittel
 
 3. Kapitel: Anerkennung von Formularien
 Art. 9
 
 Anerkennung von Formularien
 
-Das Institut anerkennt ein Formularium, wenn dessen Präparate-Monografien anerkannt sind.
+Die Swissmedic anerkennt ein Formularium, wenn dessen Präparate-Monografien
+anerkannt sind.
 Art. 10
 
 Anerkennung von Präparate-Monografien
 
-1 Das Institut anerkennt eine Präparate-Monografie, wenn:
+1 Die Swissmedic anerkennt eine Präparate-Monografie, wenn:
 
-4
-
-Vereinfachte Zulassung von Arzneimitteln und Zulassung von Arzneimitteln
-im Meldeverfahren
-
-812.212.23
-
-a.
-
-die Dokumentation dem aktuellen Stand von Wissenschaft und Technik
-sowie den Anforderungen nach Anhang 1 entspricht und belegt, dass das
-darin beschriebene Arzneimittel qualitativ hoch stehend ist; und
-
+a.17 die Dokumentation dem aktuellen Stand von Wissenschaft und Technik sowie den Anforderungen nach Anhang 1 entspricht und belegt, dass das darin
+beschriebene Arzneimittel von hoher Qualität ist; und
 b.
 
-das Arzneimittel nur bekannte Wirkstoffe (Art. 12 Abs. 1) oder nur Wirkund Hilfsstoffe enthält, die in der Pharmakopöe oder in einem anderen vom
-Institut anerkannten Arzneibuch aufgeführt sind oder im Anhang zur Präparate-Monografie nach den Kriterien einer Stoffmonografie der Pharmakopöe
-referenziert werden.
+das Arzneimittel nur bekannte Wirkstoffe (Art. 12 Abs. 1) oder nur Wirkund Hilfsstoffe enthält, die in der Pharmakopöe oder in einem anderen von
+der Swissmedic anerkannten Arzneibuch aufgeführt sind oder im Anhang
+zur Präparate-Monografie nach den Kriterien einer Stoffmonografie der
+Pharmakopöe referenziert werden.
 
-2 Das Institut kann zusätzliche Unterlagen und Auskünfte verlangen, sofern dies für
+2 Die Swissmedic kann zusätzliche Unterlagen und Auskünfte verlangen, sofern dies
 
-die Begutachtung der Qualität des in der Präparate-Monografie beschriebenen Arzneimittels erforderlich ist.
+für die Begutachtung der Qualität des in der Präparate-Monografie beschriebenen
+Arzneimittels erforderlich ist.
 3 Ausgeschlossen ist die Anerkennung von Präparate-Monografien für:
 
-a.
-
-immunologische Arzneimittel;
-
+a.18 Impfstoffe, Seren und Toxine;
 b.
 
 Blutprodukte;
@@ -320,11 +389,7 @@ c.
 
 Arzneimittel mit gentechnisch veränderten Organismen;
 
-d.
-
-Arzneimittel, die mit Hilfe rekombinanter Technologie und Verfahren auf
-der Basis von Hybridomen und monoklonalen Antikörpern hergestellt werden; sowie
-
+d.19 biotechnologische Arzneimittel; sowie
 e.
 
 Arzneimittel für neuartige Therapien, basierend auf Methoden des Gentransfers (Gentherapeutika).
@@ -336,59 +401,83 @@ Rechte und Pflichten der Formulariumsinhaberin
 1 Die Formulariumsinhaberin ist verpflichtet, dafür zu sorgen, dass das Formularium
 
 und die darin enthaltenen Präparate-Monografien dem aktuellen Stand von Wissenschaft und Technik entsprechen und in Bezug auf die Qualitätsanforderungen an die
-neusten Erkenntnisse angepasst sind. Dem Institut sind die aktualisierten Unterlagen
-jeweils einzureichen.
+neusten Erkenntnisse angepasst sind. Der Swissmedic sind die aktualisierten Unterlagen jeweils einzureichen.
+
+17
+18
+19
+
+6
+
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
+Fassung gemäss Ziff. I 2 der V des Institutsrats vom 7. Nov. 2018 (MedicrimeKonvention), in Kraft seit 1. Jan. 2019 (AS 2018 5071).
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
+
+Vereinfachte Zulassung von Arzneimitteln und Zulassung von Arzneimitteln
+im Meldeverfahren. V des Schweizerischen Heilmittelinstituts
+
+812.212.23
+
 2 Ein Gesuch um Anerkennung einer weiteren Präparate-Monografie sowie einer
 
 Änderung einer bereits anerkannten Monografie kann nur durch die jeweilige Formulariumsinhaberin gestellt werden.
 
-4. Kapitel: Vereinfachtes Zulassungsverfahren
+4. Kapitel: Vereinfachte Zulassungsverfahren20
 1. Abschnitt:
 Arzneimittel mit bekannten Wirkstoffen (Art. 14 Abs. 1 Bst. a HMG)
-Art. 12
+Art. 1221
 
 Grundsatz
 
 1 Vereinfacht zugelassen werden kann ein Arzneimittel, dessen Wirkstoff in einem
 
-Arzneimittel enthalten ist, das vom Institut zugelassen ist oder war (bekannter Wirkstoff).
+Arzneimittel enthalten ist, das von der Swissmedic zugelassen ist oder war (bekannter Wirkstoff).
+2 Bezieht sich das Zulassungsgesuch auf die Zulassungsunterlagen für ein anderes
 
-5
+von der Swissmedic zugelassenes Arzneimittel (Referenzarzneimittel), so muss
+dieses auf der Grundlage vollständiger Zulassungsunterlagen zugelassen worden
+sein.
+3 Ist kein Referenzarzneimittel mehr zugelassen, so kann das Gesuch:
+
+a.
+
+auf ein anderes von der Swissmedic zugelassenes Arzneimittel, das nicht
+über vollständige Zulassungsunterlagen verfügt, Bezug nehmen, sofern die
+Swissmedic die entsprechenden Unterlagen als ausreichend erachtet;
+
+b.
+
+sich auf die Dokumentation zu einem Zulassungsgesuch in einem Land mit
+vergleichbarer Arzneimittelkontrolle im Sinne von Artikel 13 HMG beziehen, sofern die Swissmedic die entsprechenden Unterlagen als ausreichend
+betrachtet. In diesem Fall muss die Gesuchstellerin alle für die Zulassung relevanten Unterlagen einreichen und zusätzlich belegen, dass das Arzneimittel im betreffenden Staat bereits zugelassen ist; oder
+
+c.
+
+sich ausschliesslich auf veröffentlichte Fachliteratur beziehen, falls die Gesuchstellerin mit einer detaillierten Bibliografie nachweist, dass die Ausgangsstoffe des Arzneimittels für die beantragte Indikation und Anwendungsart seit mindestens 10 Jahren verwendet werden und dass ihre
+Sicherheit und Wirksamkeit in der wissenschaftlichen Literatur gut dokumentiert und allgemein anerkannt sind.
+
+4 Sind die Zulassungsunterlagen des Referenzarzneimittels für eine Bezugnahme
+
+nicht geeignet, so kann sich das Gesuch auf ein Arzneimittel nach Absatz 3 Buchstabe a beziehen.
+5 Nicht vereinfacht zugelassen werden können:
+
+20
+21
+
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
+
+7
 
 812.212.23
 
 Heilmittel
 
-2 Bezieht sich das Zulassungsgesuch auf die Zulassungsunterlagen für ein anderes,
-
-vom Institut zugelassenes Arzneimittel (Referenzpräparat), so muss dieses auf der
-Grundlage vollständiger Zulassungsunterlagen zugelassen worden sein.
-3 Ist kein Referenzpräparat zugelassen, so kann das Gesuch:
-
-a.
-
-auf ein anderes vom Institut zugelassenes Arzneimittel, welches nicht über
-vollständige Zulassungsunterlagen verfügt, Bezug nehmen, sofern das Institut die entsprechenden Unterlagen als ausreichend erachtet;
-
-b.
-
-sich auf die Dokumentation zu einem Zulassungsgesuch in einem Land mit
-vergleichbarer Arzneimittelkontrolle im Sinne von Artikel 13 HMG beziehen, sofern das Institut die entsprechenden Unterlagen als ausreichend
-betrachtet. In diesem Fall muss die Gesuchstellerin alle für die Zulassung
-relevanten Unterlagen einreichen und zusätzlich belegen, dass das Arzneimittel im betreffenden Staat bereits zugelassen ist; oder
-
-c.
-
-sich ausschliesslich auf veröffentlichte Fachliteratur beziehen, falls die
-Gesuchstellerin mit einer detaillierten Bibliografie nachweist, dass die Ausgangsstoffe des Arzneimittels für die beantragte Indikation und Anwendungsart seit mindestens 10 Jahren verwendet werden und dass ihre Sicherheit und Wirksamkeit in der wissenschaftlichen Literatur gut dokumentiert
-und allgemein anerkannt sind.
-
-4 Nicht vereinfacht zugelassen werden können:
-
-a.
-
-immunologische Arzneimittel;
-
+a.22 Impfstoffe, Seren und Toxine;
 b.
 
 Blutprodukte;
@@ -399,16 +488,16 @@ Arzneimittel, die gentechnisch veränderte Organismen enthalten;
 
 d.
 
-Arzneimittel, die mit Hilfe rekombinanter Technologie und Verfahren auf
-der Basis von Hybridomen und monoklonalen Antikörpern hergestellt werden; sowie
+biotechnologische Arzneimittel; sowie
 
 e.
 
 Arzneimittel für neuartige Therapien, basierend auf Methoden des Gentransfers (Gentherapeutika).
 
-5 Das Institut kann in begründeten Fällen bei der Zulassung von Arzneimitteln nach
-Absatz 4 Buchstabe d der Gesuchstellerin Erleichterungen von der Dokumentationspflicht nach Artikel 3 ff. AMZV8 gewähren.
+6 Die Swissmedic kann in begründeten Fällen bei der Zulassung von Arzneimitteln
 
+nach Absatz 5 Erleichterungen von der Dokumentations- und Nachweispflicht nach
+den Artikeln 3–11 AMZV23 gewähren.
 Art. 13
 
 Dokumentation über die pharmakologischen und
@@ -416,23 +505,8 @@ toxikologischen Prüfungen
 
 1 Als Dokumentation über die pharmakologischen und toxikologischen Prüfungen
 
-nach Artikel 4 AMZV9 sind nur Unterlagen zu den Aspekten einzureichen, in denen
-sich das Arzneimittel vom Referenzpräparat unterscheidet, insbesondere bezüglich
-Indikation, Verabreichungsweg, Darreichungsform oder Dosierung.
-
-8
-9
-
-6
-
-SR 812.212.22
-SR 812.212.22
-
-Vereinfachte Zulassung von Arzneimitteln und Zulassung von Arzneimitteln
-im Meldeverfahren
-
-812.212.23
-
+nach Artikel 4 AMZV24 sind nur Unterlagen zu den Aspekten einzureichen, in denen
+sich das Arzneimittel vom Referenzarzneimittel unterscheidet, insbesondere bezüglich Indikation, Applikationsweg, Darreichungsform oder Dosierung.25
 2 Wenn in der veröffentlichten Literatur ausreichend Belege vorhanden sind, so
 
 können diese anstelle der Dokumentation über die pharmakologischen und toxikologischen Prüfungen eingereicht werden.
@@ -446,9 +520,15 @@ denklichkeit, der therapeutischen Wirkung und Breite, der Art der Anwendung, der
 beantragten Indikation, der Dosierung und der Behandlungsdauer sinnvoll und
 möglich ist, können die therapeutische Wirksamkeit und Sicherheit nachgewiesen
 werden durch:
-a.
+a.26 den Nachweis, dass das Arzneimittel mit dem Referenzarzneimittel therapeutisch äquivalent ist;
 
-den Nachweis, dass das Arzneimittel mit dem Referenzpräparat therapeutisch äquivalent ist;
+22
+23
+24
+25
+26
+
+8
 
 b.
 
@@ -467,17 +547,39 @@ e.
 eine bibliographische Dokumentation, sofern die Gesuchstellerin zeigen
 kann, dass die Ergebnisse auf das Arzneimittel übertragbar sind;
 
+Fassung gemäss Ziff. I 2 der V des Institutsrats vom 7. Nov. 2018 (MedicrimeKonvention), in Kraft seit 1. Jan. 2019 (AS 2018 5071).
+SR 812.212.22
+SR 812.212.22
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
+
+Vereinfachte Zulassung von Arzneimitteln und Zulassung von Arzneimitteln
+im Meldeverfahren. V des Schweizerischen Heilmittelinstituts
+
 f.
+
+812.212.23
 
 Prüfungen der In-Vitro-Wirkstofffreisetzung.
 
-2 Das Institut bestimmt im Einzelfall, welche der genannten Dokumente relevant
+2 Die Swissmedic bestimmt im Einzelfall, welche der genannten Dokumente rele-
 
-sind.
+vant sind.
+Art. 14a27
+
+Fixe Arzneimittelkombinationen
+
+Enthält ein Arzneimittel ausschliesslich Wirkstoffe, die in dieser Form Bestandteil
+anderer, von der Swissmedic bereits zugelassener Arzneimittel sind, aber erstmals in
+der beantragten Kombination zugelassen werden sollen, so sind keine Ergebnisse
+präklinischer und klinischer Prüfungen zu den Einzelwirkstoffen, sondern lediglich
+zur Wirkstoffkombination nach Massgabe von Artikel 6 AMZV28 vorzulegen.
 
 2. Abschnitt:
-Arzneimittel nach Artikel 14 Absatz 1 Buchstaben c, d und e HMG
-Art. 15 und 1610
+Arzneimittel nach Artikel 14 Absatz 1 Buchstaben d und e HMG29
+Art. 15 und 1630
 Art. 17
 
 Arzneimittel für den Spitalbedarf und Arzneimittel für Zwecke
@@ -495,62 +597,216 @@ eigenen Kundschaft eingesetzt werden.
 
 kologischen Prüfungen sowie an den Nachweis der therapeutischen Wirksamkeit
 und Sicherheit richten sich nach den Vorgaben der Artikel 13 Absatz 2 und 14.
-10
+4 Für Arzneimittel nach Absatz 1, die für die beantragte Indikation seit mindestens
 
+10 Jahren verwendet werden und deren Sicherheit und Wirksamkeit in der wissenschaftlichen Literatur gut dokumentiert und allgemein anerkannt sind, kann die
+Swissmedic auf einen direkten Sicherheits- und Wirksamkeitsnachweis verzichten,
+sofern die Gesuchstellerin im Rahmen einer Nutzen-Risiko-Abwägung nachweist,
+dass:
+
+27
+28
+29
+30
+
+Eingefügt durch Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit
+1. Jan. 2019 (AS 2018 3657).
+SR 812.212.22
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
 Aufgehoben durch Ziff. I der V des Institutsrats vom 7. Sept. 2012, mit Wirkung seit
 1. Jan. 2013 (AS 2012 5677).
 
-7
+9
 
 812.212.23
 
 Heilmittel
 
-4 Für Arzneimittel nach Absatz 1, die für die beantragte Indikation seit mindestens
-
-10 Jahren verwendet werden und deren Sicherheit und Wirksamkeit in der wissenschaftlichen Literatur gut dokumentiert und allgemein anerkannt sind, kann das
-Institut auf einen direkten Sicherheits- und Wirksamkeitsnachweis verzichten, sofern
-die Gesuchstellerin im Rahmen einer Nutzen-Risiko-Abwägung nachweist, dass:
-a.
-
-das Präparat hinsichtlich Indikation, Verabreichungsweg, Darreichungsform
-oder Dosierung lediglich unwesentlich von einem durch das Institut bereits
-einmal zugelassenen Arzneimittel abweicht; und
-
+a.31 das Präparat hinsichtlich Indikation, Applikationsweg, Darreichungsform
+oder Dosierung lediglich unwesentlich von einem durch die Swissmedic bereits zugelassenen Arzneimittel abweicht; und
 b.
 
-nach aktuellem Stand der Wissenschaft keine wesentlichen Unterschiede
-betreffend seine Wirksamkeit und Sicherheit zu erwarten sind.
+nach aktuellem Stand der Wissenschaft keine wesentlichen Unterschiede betreffend seine Wirksamkeit und Sicherheit zu erwarten sind.
 
-3. Abschnitt:
-Arzneimittel gegen lebensbedrohende Krankheiten
-(Art. 9 Abs. 4 HMG)
-Art. 18
+2a. Abschnitt:32
+In einem EU- oder EFTA-Land zugelassene Arzneimittel
+(Art. 14 Abs. 1 Bst. abis HMG)
+Art. 17a
 
 Grundsatz
 
-Ein Arzneimittel wird befristet zugelassen, wenn:
+Vereinfacht zugelassen wird ein Arzneimittel, wenn:
 a.
 
-es der Erkennung, Verhütung oder Behandlung einer Krankheit dient, die bei
-einem spontanen Verlauf in der Regel eine schwere chronische Invalidität
-zur Folge hat oder kurzfristig zum Tod eines Patienten oder eines Tieres
-führt;
+seine Wirkstoffe in einem Arzneimittel verwendet werden, das seit mindestens zehn Jahren in mindestens einem Land der EU oder der EFTA zugelassen ist; und
 
 b.
 
-in der Schweiz kein gleichwertiges Arzneimittel gegen diese Krankheit
-zugelassen ist oder kein zugelassenes Arzneimittel verfügbar ist;
+es mit dem im Ausland zugelassenen Arzneimittel hinsichtlich Indikation,
+Dosierung und Applikationsweg sowie bei Tierarzneimitteln hinsichtlich der
+Zieltierart vergleichbar ist und nach aktuellem Stand der Wissenschaft nicht
+zu erwarten ist, dass eine allfällige Abweichung zu einer anderen Beurteilung von dessen Sicherheit und Wirksamkeit führt.
+
+Art. 17b
+
+Gesuch
+
+1 Für die Zulassung von Arzneimitteln nach Artikel 14 Absatz 1 Buchstabe abis
+
+HMG kann die Dokumentation über die pharmakologischen, toxikologischen und
+klinischen Prüfungen nach den Artikeln 4 und 5 AMZV33 in bibliografischer Form
+eingereicht werden, wenn in der veröffentlichten Fachliteratur ausreichend Belege
+für die Sicherheit und Wirksamkeit des Arzneimittels vorhanden sind. Unter der
+gleichen Bedingung können für Tierarzneimittel die Dokumentationen nach den
+Artikeln 8 und 11 AMZV ebenfalls in bibliografischer Form eingereicht werden.
+2 Gesuche um Zulassung von Arzneimitteln für Nutztiere müssen zudem Angaben
+
+und Unterlagen zum Rückstandsnachweis und zu den notwendigen Absetzfristen
+enthalten.
+3 Gesuche um Zulassung von Tierarzneimitteln, die Antibiotika enthalten, müssen
+
+zusätzlich zu den Angaben und Unterlagen nach den Absätzen 1 und 2 Angaben und
+Unterlagen zum Resistenzrisiko enthalten.
+4 Unter den Rubriken 416 der Fachinformation und den Rubriken 39 der Patienteninformation muss der Text übernommen und in den Amtssprachen nach Arti31
+32
+33
+
+10
+
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
+Eingefügt durch Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit
+1. Jan. 2019 (AS 2018 3657).
+SR 812.212.22
+
+Vereinfachte Zulassung von Arzneimitteln und Zulassung von Arzneimitteln
+im Meldeverfahren. V des Schweizerischen Heilmittelinstituts
+
+812.212.23
+
+kel 26 Absatz 2 der Arzneimittelverordnung vom 21. September 201834 (VAM)
+übersetzt werden, der in der zuletzt genehmigten Arzneimittelinformation des Staates steht, auf dessen Zulassung sich das Gesuch stützt. Bei Tierarzneimitteln gilt dies
+für die Rubriken 46 der Fachinformation und die Rubriken 413 der Packungsbeilage.
+5 Fachinformation und Packungsbeilage müssen einen gut lesbaren Hinweis enthal-
+
+ten, der angibt:
+a.
+
+dass die Swissmedic Sicherheit und Wirksamkeit des Arzneimittels nur summarisch geprüft hat;
+
+b.
+
+auf welches ausländische Arzneimittel sich die Zulassung in der Schweiz
+stützt, insbesondere dessen Bezeichnung und den Zulassungsstaat.
+
+2b. Abschnitt:35
+Arzneimittel mit langjähriger Verwendung in der EU und der EFTA
+(Art. 14 Abs. 1 Bst. ater HMG)
+Art. 17c
+1 Für die Zulassung von Arzneimitteln nach Artikel 14 Absatz 1 Buchstabe ater
+
+HMG kann auf eine Dokumentation über die pharmakologischen, toxikologischen
+und klinischen Prüfungen nach den Artikeln 4 und 5 AMZV36 sowie auf eine Fachinformation verzichtet werden. Für Tierarzneimittel kann auf die Dokumentationen
+nach den Artikeln 8 und 11 AMZV sowie auf eine Fachinformation verzichtet
+werden.
+2 Gesuche um Zulassung von Arzneimitteln für Nutztiere müssen Angaben und
+
+Unterlagen zum Rückstandsnachweis und zu den notwendigen Absetzfristen enthalten.
+3 Die
+
+Packungsbeilage muss einen gut lesbaren Hinweis enthalten, wonach das
+Arzneimittel ausschliesslich aufgrund seiner langjährigen Verwendung in einem
+bestimmten Land zugelassen wurde und dessen Sicherheit und Wirksamkeit von der
+Swissmedic nicht geprüft wurden.
+
+34
+35
+36
+
+SR 812.212.21
+Eingefügt durch Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit
+1. Jan. 2019 (AS 2018 3657).
+SR 812.212.22
+
+11
+
+812.212.23
+
+Heilmittel
+
+2c. Abschnitt:37
+Arzneimittel mit kantonaler Zulassung
+(Art. 14 Abs. 1 Bst. aquater HMG)
+Art. 17d
+1 Für die Zulassung von Arzneimitteln nach Artikel 14 Absatz 1 Buchstabe aquater
+
+HMG kann auf eine Dokumentation über die pharmakologischen, toxikologischen
+und klinischen Prüfungen nach den Artikeln 4 und 5 AMZV38 sowie auf eine
+Fachinformation verzichtet werden. Für Tierarzneimittel kann auf die Dokumentationen nach den Artikeln 8 und 11 AMZV sowie auf eine Fachinformation verzichtet
+werden.
+2 Gesuche um Zulassung von Arzneimitteln für Nutztiere müssen Angaben und
+
+Unterlagen zum Rückstandsnachweis und zu den notwendigen Absetzfristen enthalten.
+3 Die Packungsbeilage muss einen gut lesbaren Hinweis enthalten, wonach das Arz-
+
+neimittel ausschliesslich aufgrund seiner langjährigen Erfahrung in einem bestimmten Kanton zugelassen wurde und dessen Sicherheit und Wirksamkeit von der
+Swissmedic nicht geprüft wurden.
+
+3. Abschnitt: Befristete Zulassung (Art. 9a HMG)39
+Art. 1840
+
+Grundsatz
+
+Befristet zugelassen werden kann ein Arzneimittel, wenn:
+
+37
+38
+39
+40
+41
+
+12
+
+a.
+
+es der Erkennung, Verhütung oder Behandlung einer Krankheit dient, die zu
+einer schweren Invalidität, schwerem Leiden mit möglicher Todesfolge oder
+kurzfristig zum Tod einer Patientin oder eines Patienten oder eines Tieres
+führen kann;
+
+b.
+
+kein alternativ anwendbares und gleichwertiges Arzneimittel in der Schweiz
+zugelassen oder verfügbar ist;
 
 c.
 
 von seiner Anwendung ein grosser therapeutischer Nutzen zu erwarten ist;
-und
 
 d.
 
-das Sammeln aller erforderlichen Daten sowie die Verarbeitung und Evaluation der Daten im Sinne der Artikel 3 ff. AMZV11 im Rahmen des ordentlichen Zulassungsverfahrens gemäss den Artikeln 2 ff. der Arzneimittelverordnung vom 17. Oktober 200112 (VAM) so lange dauern würde, dass
-dadurch irreversible Schädigungen auftreten oder sich verstärken würden.
+die Gesuchstellerin voraussichtlich in der Lage ist, die erforderlichen Daten
+im Sinne des 2. oder des 3. Abschnitts der AMZV41 nachzuliefern; und
+
+Eingefügt durch Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit
+1. Jan. 2019 (AS 2018 3657).
+SR 812.212.22
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
+SR 812.212.22
+
+Vereinfachte Zulassung von Arzneimitteln und Zulassung von Arzneimitteln
+im Meldeverfahren. V des Schweizerischen Heilmittelinstituts
+
+e.
+
+812.212.23
+
+das Sammeln aller erforderlichen Daten sowie die Verarbeitung und Evaluation der Daten nach Buchstabe d im Rahmen des ordentlichen Zulassungsverfahrens nach Artikel 11 HMG so lange dauern würde, dass dadurch irreversible Schädigungen auftreten oder sich verstärken würden oder dies für
+die Patientin oder den Patienten mit schwerem Leiden verbunden wäre.
 
 Art. 19
 
@@ -558,30 +814,15 @@ Gesuch
 
 1 Das Zulassungsgesuch muss insbesondere enthalten:
 
-11
-12
-13
-
-8
-
 a.
 
 Daten, die belegen, dass die in Artikel 18 festgelegten Kriterien erfüllt sind;
 
 b.
 
-die in den Artikeln 3 und 4 beziehungsweise 7–10 AMZV13 beschriebenen
+die in den Artikeln 3 und 4 beziehungsweise 7–10 AMZV42 beschriebenen
 Angaben und Dokumente, die den Schluss nahe legen, dass die Zulassung
 des Arzneimittels mit dem Schutz der Gesundheit vereinbar ist;
-
-SR 812.212.22
-SR 812.212.21
-SR 812.212.22
-
-Vereinfachte Zulassung von Arzneimitteln und Zulassung von Arzneimitteln
-im Meldeverfahren
-
-812.212.23
 
 c.
 
@@ -593,9 +834,8 @@ d.
 
 Angaben zur Zeit, die bis zur Einreichung eines ordentlichen Zulassungsgesuch nach Artikel 9 Absatz 1 HMG erforderlich ist.
 
-2 Falls die Zulassung dazu dient, einen zeitlich begrenzten Engpass in der Versor-
+2 …43
 
-gung mit einem zugelassenen Arzneimittel zu überbrücken, sind anstelle der Angaben nach Absatz 1 Buchstabe d Angaben zur voraussichtlichen Dauer des Versorgungsengpasses zu machen.
 Art. 20
 
 Im Ausland zugelassenes Arzneimittel
@@ -605,29 +845,64 @@ Im Ausland zugelassenes Arzneimittel
 Land mit vergleichbarer Arzneimittelkontrolle (Art. 13 HMG) zugelassen, so muss
 die Gesuchstellerin nachweisen, dass ihr Präparat mit dem im Ausland zugelassenen
 identisch ist.
-2 Das Institut kann von der Gesuchstellerin zusätzliche Unterlagen und Angaben
+2 Die Swissmedic kann von der Gesuchstellerin zusätzliche Unterlagen und Angaben
 
-verlangen, namentlich die Evaluation der ausländischen Zulassungsbehörde.
-Art. 21
+verlangen, namentlich die Evaluationsberichte der ausländischen Zulassungsbehörde.44
+Art. 2145
 
-Verfügung und Entzug der Zulassung
+Befristung und Verlängerung der Zulassung
 
-1 Die Zulassung wird befristet verfügt.
-2 Sie kann auf Gesuch hin verlängert werden. Die Dauer der Verlängerung ist zu
+1 Die Zulassung wird für maximal zwei Jahre erteilt und mit besonderen Auflagen,
 
-begründen.
-3 Das Institut entzieht die Zulassung, wenn eines der in Artikel 18 erwähnten Krite-
+beispielsweise mit der Pflicht, laufende Studien abzuschliessen oder neue Studien
+einzuleiten, verknüpft.
+2 Wird ein Arzneimittel befristet zugelassen, so muss dies aus seiner Arzneimittel-
 
-rien nicht mehr erfüllt ist.
-4 Die Befristung entfällt, wenn das Arzneimittel ordentlich zugelassen ist.
+information deutlich hervorgehen.
+42
+43
+44
+45
 
+SR 812.212.22
+Aufgehoben durch Ziff. I der V des Institutsrats vom 7. Sept. 2018, mit Wirkung seit
+1. Jan. 2019 (AS 2018 3657).
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
+
+13
+
+812.212.23
+
+Heilmittel
+
+3 Die
+
+Zulassung kann auf begründetes Gesuch hin verlängert werden. Mit dem
+Gesuch ist der Swissmedic ein Zwischenbericht über die Erfüllung der für die Zulassung angeordneten besonderen Auflagen einzureichen.
+Art. 21a46
+
+Entzug der Zulassung und Erteilung einer Zulassung ohne besondere
+Auflagen
+
+1 Die Swissmedic kann die Zulassung jederzeit entziehen, wenn eine der Vorausset-
+
+zungen nach Artikel 18 nicht mehr erfüllt ist oder die Zulassungsinhaberin die
+besonderen Auflagen nach Artikel 21 Absatz 1 nicht erfüllt.
+2 Wurden diese Auflagen vollständig erfüllt, so erteilt die Swissmedic auf Gesuch
+
+hin für ein befristet zugelassenes Arzneimittel eine Zulassung für fünf Jahre.
 Art. 22
 
 Verzeichnis der Arzneimittel mit befristeter Zulassung
 
-1 Das Institut führt und veröffentlicht ein Verzeichnis der Arzneimittel mit befriste-
+1 Die
 
-ter Zulassung.
+Swissmedic führt und veröffentlicht ein Verzeichnis der Arzneimittel mit
+befristeter Zulassung.
+
 2 Das Verzeichnis enthält folgende Daten:
 
 a.
@@ -658,106 +933,124 @@ g.
 
 für Tierarzneimittel, die Zieltierart.
 
-9
-
-812.212.23
-Art. 23
-
-Heilmittel
+Art. 2347
 
 Besondere Bestimmungen für Tierarzneimittel
 
 1 Bei
 
 Tierarzneimitteln für Nutztiere sind die Anforderungen nach Artikel 10
-AMZV14 vollumfänglich zu erfüllen.
+AMZV48 zu erfüllen.
 
-2 Die Voraussetzungen nach Artikel 19 Buchstabe c müssen für Tierarzneimittel
+2 Ein Tierarzneimittel kann befristet zugelassen werden, wenn mit der befristeten
 
-nicht erfüllt sein, wenn mit der befristeten Bewilligung gesundheitliche Schäden
-abgewendet werden können, die zu schwerem Leiden oder zum Tod des Tiers führen
-würden.
-3 Tierarzneimittel, die nach diesem Abschnitt vereinfacht zugelassen wurden, sind
+Zulassung gesundheitliche Schäden abgewendet werden können, die zu schwerem
+Leiden oder zum Tod des Tiers führen würden, und dies auch, wenn die Voraussetzung nach Artikel 19 Buchstabe c nicht erfüllt ist.
+3 Tierarzneimittel, die nach diesem Abschnitt befristet zugelassen wurden, sind von
 
-von der Möglichkeit der Umwidmung nach Artikel 6 der Tierarzneimittelverordnung
-vom 18. August 200415 (TAMV) ausgenommen.
+der Möglichkeit der Umwidmung nach Artikel 6 der Tierarzneimittelverordnung
+vom 18. August 200449 (TAMV) ausgenommen.
+46
+47
+48
+49
+
+14
+
+Eingefügt durch Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit
+1. Jan. 2019 (AS 2018 3657).
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
+SR 812.212.22
+SR 812.212.27
+
+Vereinfachte Zulassung von Arzneimitteln und Zulassung von Arzneimitteln
+im Meldeverfahren. V des Schweizerischen Heilmittelinstituts
+
+812.212.23
 
 4. Abschnitt:
 Wichtige Arzneimittel für seltene Krankheiten
-(Art. 14 Abs. 1 Bst. f HMG)
+(Orphan Drugs, MUMS)50
 Art. 24
 
 Grundsatz
 
 1 Vereinfacht zugelassen werden kann ein Arzneimittel, das über den Status als
 
-wichtiges Arzneimittel für seltene Krankheiten gemäss den Artikeln 4 und 8
-Absatz 1 verfügt.
+wichtiges Arzneimittel für seltene Krankheiten gemäss den Artikeln 4 und 8 Absatz 1 verfügt.
 2 Betrifft
 
 das Zulassungsgesuch eine neue Indikation eines bereits zugelassenen
 Arzneimittels, so reicht die Zulassungsinhaberin ein separates Zulassungsgesuch ein,
 das ausschliesslich die Indikationen für die seltenen Krankheiten abdeckt.
-Art. 25
+Art. 2551
 
 Vorabklärungen
 
-Die Gesuchstellerin kann vor der Einreichung eines Zulassungsgesuchs vom Institut
-eine Beurteilung zu den gemäss Artikel 3–6 AMZV16 durchzuführenden Prüfungen
-und Versuchen zum Nachweis von Qualität, Sicherheit und Wirksamkeit des Arzneimittels einholen.
+Die Gesuchstellerin kann vor der Einreichung eines Zulassungsgesuchs von der
+Swissmedic die Prüfungen und Versuche zum Nachweis von Qualität, Sicherheit
+und Wirksamkeit des Arzneimittels beurteilen lassen, die gemäss den Artikeln 3–6
+oder bei Tierarzneimitteln nach den Artikeln 711 AMZV52 durchzuführen sind.
 Art. 26
 
 Wissenschaftliche Dokumentation für die Zulassung
 
 1 Die Seltenheit der Krankheit und die damit verbundene Erschwerung der Durch-
 
-führung klinischer Versuche gemäss Artikel 5 oder 11 AMZV17 werden durch das
-Institut im Hinblick auf die Anforderungen an die wissenschaftliche Dokumentation
-für die Zulassung angemessen berücksichtigt.
+führung klinischer Versuche gemäss Artikel 5 oder 11 AMZV53 werden durch die
+Swissmedic im Hinblick auf die Anforderungen an die wissenschaftliche Dokumentation für die Zulassung angemessen berücksichtigt.
 2 Ist das Arzneimittel von einem anderen Land mit vergleichbarer Arzneimittelkon-
 
-trolle zugelassen, kann die Gesuchstellerin beim Institut die Dokumentation zur
-Qualität, zur Toxikologie und zur Klinik einreichen, welche die Grundlage zur
-14
-15
-16
-17
-
-10
-
-SR 812.212.22
-SR 812.212.27
-SR 812.212.22
-SR 812.212.22
-
-Vereinfachte Zulassung von Arzneimitteln und Zulassung von Arzneimitteln
-im Meldeverfahren
-
-812.212.23
-
+trolle zugelassen, kann die Gesuchstellerin bei der Swissmedic die Dokumentation
+zur Qualität, zur Toxikologie und zur Klinik einreichen, welche die Grundlage zur
 Bewilligung im Drittland bildete, wenn diese Unterlagen in einer Landessprache
 oder in Englisch verfasst sind.
 Art. 27
 
-Besondere Bestimmungen für Tierarzneimittel
+Besondere Bestimmungen für die vereinfachte Zulassung wichtiger
+Tierarzneimittel für seltene Krankheiten (Art. 14 Abs. 1 HMG)54
 
 1 Bei
 
 Tierarzneimitteln für Nutztiere sind die Anforderungen nach Artikel 10
-AMZV18 vollumfänglich zu erfüllen.
+AMZV55 vollumfänglich zu erfüllen.
+
+50
+51
+52
+53
+54
+55
+
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
+SR 812.212.22
+SR 812.212.22
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
+SR 812.212.22
+
+15
+
+812.212.23
+
+Heilmittel
 
 2 Tierarzneimittel, die nach diesem Abschnitt vereinfacht zugelassen wurden, sind
 
-von der Möglichkeit der Umwidmung nach Artikel 6 TAMV19 ausgenommen.
+von der Möglichkeit der Umwidmung nach Artikel 6 TAMV56 ausgenommen.
 
-4a. Abschnitt:20
+4a. Abschnitt:57
 Radiopharmazeutika und Antidota mit allgemeiner medizinischer
 Verwendung (Art. 14 Abs. 1 HMG)
 Art. 27a
 1 Radiopharmazeutika und Antidota, die einen Wirkstoff enthalten, der in keinem
 
-anderen vom Institut zugelassenen Arzneimittel enthalten ist oder war, können
-vereinfacht zugelassen werden, wenn:
+anderen von der Swissmedic zugelassenen Arzneimittel enthalten ist oder war,
+können vereinfacht zugelassen werden, wenn:
 a.
 
 der Wirkstoff des Arzneimittels für die beantragte Indikation und Anwendungsart seit mindestens 10 Jahren verwendet wird und seine Sicherheit und
@@ -768,59 +1061,61 @@ b.
 
 das Präparat in einem Land mit vergleichbarer Arzneimittelkontrolle für die
 beantragte Indikation und Anwendungsart zugelassen ist oder war oder von
-der zuständigen ausländischen Behörde oder vom Institut für die Behandlung bestimmter Patientinnen oder Patienten bewilligt worden ist.
+der zuständigen ausländischen Behörde oder von der Swissmedic für die
+Behandlung bestimmter Patientinnen oder Patienten bewilligt worden ist.
 
 2 Antidota, die in das Sortiment der Armeeapotheke aufgenommen werden sollen,
 
 können vereinfacht zugelassen werden, wenn die Voraussetzung nach Absatz 1
 Buchstabe a erfüllt ist.
-3 Das Institut kann in begründeten Fällen von der Dokumentationspflicht nach den
+3 Die Swissmedic kann in begründeten Fällen von der Dokumentationspflicht nach
 
-Artikeln 4 und 5 AMZV absehen. Der Zulassungsentscheid kann an Auflagen und
-Bedingungen geknüpft werden, die eine systematische Überwachung der Anwendung des Arzneimittels sicherstellen.
-
-18
-19
-20
-
-SR 812.212.22
-SR 812.212.27
-Eingefügt durch Ziff. I der V des Institutsrats vom 7. Sept. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 5677).
-
-11
-
-812.212.23
-
-Heilmittel
+den Artikeln 4 und 5 AMZV absehen. Der Zulassungsentscheid kann an Auflagen
+und Bedingungen geknüpft werden, die eine systematische Überwachung der Anwendung des Arzneimittels sicherstellen.
 
 5. Abschnitt: Eingeführte Arzneimittel (Art. 14 Abs. 2 HMG)
-Art. 2821
+Art. 2858
 
 Grundsatz
 
 1 Ein nach Artikel 14 Absatz 2 HMG eingeführtes Arzneimittel kann vereinfacht
 
 zugelassen werden.
-2 Das Institut gibt den Gesuchstellerinnen bekannt, welche Länder über ein gleich-
+2 Die Swissmedic gibt den Gesuchstellerinnen bekannt, welche Länder über ein
 
-wertiges Zulassungssystem im Sinne von Artikel 14 Absatz 2 HMG verfügen.
+gleichwertiges Zulassungssystem im Sinne von Artikel 14 Absatz 2 HMG verfügen.
+
+56
+57
+58
+
+16
+
+SR 812.212.27
+Eingefügt durch Ziff. I der V des Institutsrats vom 7. Sept. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 5677).
+Fassung gemäss Ziff. I der V des Institutsrats vom 8. Mai 2009, in Kraft seit 1. Juli 2009
+(AS 2009 2437).
+
+Vereinfachte Zulassung von Arzneimitteln und Zulassung von Arzneimitteln
+im Meldeverfahren. V des Schweizerischen Heilmittelinstituts
+
 Art. 29
+
+812.212.23
 
 Gesuch
 
-1 Das Gesuch an das Institut muss enthalten:
+1 Das Gesuch um Zulassung eines Arzneimittels nach Artikel 28 Absatz 1 muss
 
+enthalten:59
 a.
 
 einen Nachweis, dass die Gesuchstellerin über eine Herstellungsbewilligung
 nach Artikel 5 Absatz 1 Buchstabe a HMG oder über eine Bewilligung für
 die Einfuhr nach Artikel 18 Absatz 1 Buchstabe a HMG verfügt;
 
-b.
-
-die Bezeichnung und die Zulassungsnummer des Originalpräparats;
-
+b.60 die Bezeichnung und die Zulassungsnummer des in der Schweiz bereits zugelassenen Arzneimittels;
 c.
 
 die Bezeichnung und die Zulassungsnummer des eingeführten Arzneimittels
@@ -849,61 +1144,62 @@ Regeln der Guten Herstellungspraxis (GMP);
 
 h.
 
-allgemeine administrative Unterlagen nach Artikel 2 Buchstabe a AMZV22.
+allgemeine administrative Unterlagen nach Artikel 2 Buchstabe a AMZV61.
 
 2 Zudem müssen:
 
-21
-22
-
-12
+59
+60
+61
+62
 
 a.
 
 die Fach- und die Patienteninformation und die Angaben auf der Packung
-des eingeführten Arzneimittels denjenigen des Originalpräparates entsprechen; und
+des eingeführten Arzneimittels denjenigen des in der Schweiz bereits zugelassenen Arzneimittels entsprechen; und
 
 b.
 
-die Fach- und die Patienteninformation einen Hinweis enthalten, wonach das
-eingeführte Arzneimittel gestützt auf Artikel 14 Absatz 2 HMG zugelassen
-wurde, und auf welches Originalpräparat (Bezeichnung, Zulassungsnummer
-und Zulassungsinhaberin) es sich bezieht.
+die Fach- und die Patienteninformation einen gut lesbaren Hinweis enthalten, der angibt:
+1. dass das eingeführte Arzneimittel gestützt auf Artikel 14 Absatz 2
+HMG zugelassen wurde, und
+2. auf welches in der Schweiz bereits zugelassene Arzneimittel, insbesondere dessen Bezeichnung, Zulassungsnummer und Zulassungsinhaberin, sich das eingeführte Arzneimittel bezieht.62
 
-Fassung gemäss Ziff. I der V des Institutsrats vom 8. Mai 2009, in Kraft seit 1. Juli 2009
-(AS 2009 2437).
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
 SR 812.212.22
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
 
-Vereinfachte Zulassung von Arzneimitteln und Zulassung von Arzneimitteln
-im Meldeverfahren
-
-Art. 30
+17
 
 812.212.23
+Art. 3063
+
+Heilmittel
 
 Vorlage von Dokumenten betreffend Herstellung und Prüfung
 im Rahmen der Marktüberwachung
 
-1 Das
+1 Die Swissmedic kann von der Zulassungsinhaberin des eingeführten Arzneimittels
 
-Institut kann von der Zulassungsinhaberin des eingeführten Arzneimittels
 generelle oder chargenspezifische Dokumente betreffend Herstellung und Prüfung
 verlangen.
-
 2 Macht die Zulassungsinhaberin des eingeführten Arzneimittels glaubhaft, dass sie
 
-nicht in der Lage ist, die verlangten Dokumente zu beschaffen, so kann das Institut
-die Zulassungsinhaberin des Originalpräparates auffordern, diese Dokumente vorzulegen.
-3 Macht die Zulassungsinhaberin des Originalpräparates glaubhaft, dass sie nicht in
+nicht in der Lage ist, die verlangten Dokumente zu beschaffen, so kann die Swissmedic die Zulassungsinhaberin des in der Schweiz bereits zugelassenen Arzneimittels auffordern, diese Dokumente vorzulegen.
+3 Macht die Zulassungsinhaberin des in der Schweiz bereits zugelassenen Arzneimit-
 
-der Lage ist, die verlangten Dokumente zu beschaffen, so wendet sich das Institut
-zur Erlangung der erforderlichen Unterlagen an die Behörde des Exportlandes.
-Art. 31
+tels glaubhaft, dass sie nicht in der Lage ist, die verlangten Dokumente zu beschaffen, so wendet sich die Swissmedic zur Erlangung der erforderlichen Unterlagen an
+die Behörde des Exportlandes.
+Art. 3164
 
 Änderungen
 
-Erfährt das Originalpräparat gesundheitspolizeilich relevante Änderungen, so sind
-diese auch für das eingeführte Arzneimittel unverzüglich zu beantragen.
+Erfährt das in der Schweiz bereits zugelassene Arzneimittel gesundheitspolizeilich
+relevante Änderungen, so sind diese auch für das eingeführte Arzneimittel unverzüglich zu beantragen.
 
 5. Kapitel: Meldeverfahren
 1. Abschnitt: Allgemeine Bestimmungen
@@ -911,40 +1207,48 @@ Art. 32
 
 Grundsatz
 
-1 Das Institut kann die Zulassung auf blosse Meldung hin verfügen, sofern die Vor-
+1 Die Swissmedic kann die Zulassung auf blosse Meldung hin verfügen, sofern:
 
-aussetzungen für ein vereinfachtes Verfahren nach Artikel 14 Absatz 1 HMG erfüllt
-sind und:
 a.
 
-auf Grund der dem Institut vorliegenden Erkenntnisse die Vorlage und Prüfung von Unterlagen zur Qualität, Wirksamkeit und Sicherheit des Arzneimittels nicht erforderlich erscheint; oder
+die Voraussetzungen für ein vereinfachtes Verfahren nach Artikel 14 Absatz 1 HMG erfüllt sind; und
 
 b.
 
-es sich um Tierarzneimittel handelt, bei denen eine wissenschaftliche Begutachtung auf Grund ihres geringen Gefährdungspotenzials nicht erforderlich
-erscheint.
+aufgrund der ihr vorliegenden Erkenntnisse die Vorlage und Prüfung von
+Unterlagen zur Qualität, Sicherheit und Wirksamkeit des Arzneimittels nicht
+erforderlich erscheint.65
 
-2 Die Gesuchstellerin muss dem Institut auf einfache Aufforderung hin jederzeit eine
+2 Die Gesuchstellerin muss der Swissmedic auf einfache Aufforderung hin jederzeit
 
-Dokumentation zur Qualität nach Artikel 3 beziehungsweise 7 AMZV23 vorlegen
-können.
+eine Dokumentation zur Qualität nach Artikel 3 beziehungsweise 7 AMZV66 vorlegen können.
+
+63
+64
+65
+66
+
+18
+
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
+SR 812.212.22
+
+Vereinfachte Zulassung von Arzneimitteln und Zulassung von Arzneimitteln
+im Meldeverfahren. V des Schweizerischen Heilmittelinstituts
+
 Art. 33
+
+812.212.23
 
 Verfahren
 
 Die Einreichung und Prüfung des Gesuchs (Meldung) richten sich nach Artikel 3
-VAM24.
-23
-24
-
-SR 812.212.22
-SR 812.212.21
-
-13
-
-812.212.23
-
-Heilmittel
+VAM67.
 
 2. Abschnitt: Co-Marketing-Arzneimittel
 Art. 34
@@ -952,20 +1256,20 @@ Art. 34
 Grundsatz
 
 Ein Arzneimittel, das sich auf Grund einer schriftlichen Ermächtigung der Zulassungsinhaberin eines bereits zugelassenen Arzneimittels (Basispräparates) auf dessen Zulassungsunterlagen stützen kann und vom Basispräparat mit Ausnahme der
-Bezeichnung und der Packung nicht unterscheidet, kann durch das Institut als
+Bezeichnung und der Packung nicht unterscheidet, kann durch die Swissmedic als
 Co-Marketing-Arzneimittel auf blosse Meldung hin zugelassen werden.
 Art. 35
 
 Meldung
 
-Die Meldung an das Institut muss enthalten:
+Die Meldung an die Swissmedic muss enthalten:
 a.
 
 einen Nachweis, dass die Gesuchstellerin über eine Bewilligung nach Artikel 10 Absatz 1 Buchstabe b HMG verfügt;
 
 b.
 
-allgemeine administrative Angaben nach Artikel 2 Buchstabe a AMZV25;
+allgemeine administrative Angaben nach Artikel 2 Buchstabe a AMZV68;
 
 c.
 
@@ -992,102 +1296,115 @@ Packungsgrössen
 
 Für das Co-Marketing-Arzneimittel dürfen nur Packungsgrössen zugelassen werden,
 die auch für das Basispräparat zugelassen sind.
-Art. 3826
+
+67
+68
+
+SR 812.212.21
+SR 812.212.22
+
+19
+
+812.212.23
+Art. 3869
+
+Heilmittel
 
 Änderungen
 
-Erfährt das Basispräparat Änderungen, die auch das Co-Marketing-Arzneimittel
-betreffen, so sind diese für das Co-Marketing-Arzneimittel zu übernehmen. Die
-Änderungen des Co-Marketing-Arzneimittels sind innerhalb von 30 Tagen nach
-Genehmigung der Änderungen des Basispräparates dem Institut zu melden.
-25
-26
+1 Erfährt das Basispräparat Änderungen, die auch das Co-Marketing-Arzneimittel
 
-14
+betreffen, so sind diese für das Co-Marketing-Arzneimittel zu übernehmen.
+2 Die Änderungen des Co-Marketing-Arzneimittels sind innerhalb von 30 Tagen
 
-SR 812.212.22
-Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 5677).
-
-Vereinfachte Zulassung von Arzneimitteln und Zulassung von Arzneimitteln
-im Meldeverfahren
-
-812.212.23
+nach Genehmigung der Änderungen des Basispräparates oder nach Versand der
+Meldung über die Änderung des Basispräparates der Swissmedic zu melden.
 
 3. Abschnitt: Tierarzneimittel
-Art. 39
+Art. 3970
 
 Grundsatz
 
-Ein nicht verschreibungspflichtiges Tierarzneimittel für Heimtiere nach Artikel 3
-Absatz 1 Buchstabe b TAMV27 kann auf blosse Meldung hin zugelassen werden,
-wenn das Tierarzneimittel ausschliesslich für Zierfische, Sing- oder Ziervögel,
-Brieftauben, Reptilien, Amphibien oder für Kleinsäuger bestimmt ist.
+1 Ein nicht verschreibungspflichtiges Tierarzneimittel für Heimtiere nach Artikel 3
+
+Absatz 1 Buchstabe b TAMV71 kann auf blosse Meldung hin zugelassen werden,
+wenn das Tierarzneimittel ausschliesslich:
+a.
+
+für Zierfische, Sing- oder Ziervögel, Brieftauben, Reptilien, Amphibien oder
+für Kleinsäuger bestimmt ist; und
+
+b.
+
+Wirkstoffe enthält, die in der Liste gemäss Anhang 2 aufgeführt sind.
+
+2 Ein nicht verschreibungspflichtiges Arzneimittel, das zwar für Tiere nach Absatz 1
+
+Buchstabe a bestimmt ist, dessen Wirkstoffe jedoch nicht in der Liste gemäss Anhang 2 aufgeführt sind, kann auf entsprechendes Gesuch hin trotzdem auf blosse
+Meldung hin zugelassen werden, sofern deren Gefährdungspotenzial nach aktuellem
+Stand der Wissenschaft als gering zu beurteilen ist.
 Art. 40
 
 Meldung
 
-1 Die Meldung an das Institut muss enthalten:
+1 Die Meldung an die Swissmedic muss enthalten:
 
 a.
 
-Unterlagen, die zeigen, dass die Anforderungen nach Artikel 32 Absatz 1
-und Artikel 39 erfüllt sind;
+Unterlagen, die zeigen, dass die Anforderungen nach Artikel 39 erfüllt sind;
+und
 
 b.
 
-den Nachweis, dass die Gesuchstellerin über eine Bewilligung nach Artikel
-10 Absatz 1 Buchstabe b HMG verfügt;
+den Nachweis, dass die Gesuchstellerin über eine Bewilligung nach Artikel 10 Absatz 1 Buchstabe b HMG verfügt.72
 
-c.
+2 Die Swissmedic kann zusätzliche Auskünfte und Unterlagen verlangen.
 
-allgemeine administrative Angaben nach Artikel 2 Buchstabe a AMZV28;
+Art. 4173
 
-d.
+69
+70
+71
+72
+73
 
-einen Bericht zur Wirksamkeit und Sicherheit des Tierarzneimittels.
+20
 
-2 Das Institut kann zusätzliche Auskünfte und Unterlagen verlangen.
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
+SR 812.212.27
+Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3657).
+Aufgehoben durch Ziff. I der V des Institutsrats vom 7. Sept. 2018, mit Wirkung seit
+1. Jan. 2019 (AS 2018 3657).
 
-Art. 41
+Vereinfachte Zulassung von Arzneimitteln und Zulassung von Arzneimitteln
+im Meldeverfahren. V des Schweizerischen Heilmittelinstituts
 
-Im Ausland zugelassene Tierarzneimittel
-
-1 Ist ein Tierarzneimittel in einem anderen Land mit vergleichbarer Arzneimittel-
-
-kontrolle für dieselbe Zieltierart und dieselbe Indikation zugelassen, so kann der
-Bericht nach Artikel 40 Absatz 1 Buchstabe d durch die betreffende ausländische
-Zulassung ersetzt werden.
-2 Das Institut kann zusätzliche Auskünfte und Dokumente verlangen, namentlich die
-
-Ergebnisse der durchgeführten Prüfungen durch die ausländische Behörde.
 Art. 42
+
+812.212.23
 
 Umwidmung
 
 Tierarzneimittel, die nach diesem Abschnitt auf blosse Meldung hin zugelassen
-wurden, sind von der Möglichkeit der Umwidmung nach Artikel 6 TAMV29 ausgenommen.
+wurden, sind von der Möglichkeit der Umwidmung nach Artikel 6 TAMV74 ausgenommen.
 
-27
-28
-29
-
-SR 812.212.27
-SR 812.212.22
-SR 812.212.27
-
-15
-
-812.212.23
-
-Heilmittel
+5a. Kapitel:75
+Zulassung von Verfahren zur Herstellung nichtstandardisierbarer
+Arzneimittel
+Art. 42a
+Die im Anhang 3 zu dieser Verordnung bezeichneten Arzneimittel und Arzneimittelgruppen dürfen nur in Verkehr gebracht werden, wenn ihr Herstellungsverfahren
+von der Swissmedic zugelassen worden ist.
 
 6. Kapitel: Schlussbestimmungen
 Art. 43
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 200130
+Die Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 200176
 über die vereinfachte Zulassung und die Meldepflicht von Arzneimitteln wird aufgehoben.
 Art. 44
 
@@ -1095,22 +1412,26 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2006 in Kraft.
 
-30
+74
+75
+76
 
-16
-
+SR 812.212.27
+Eingefügt durch Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit
+1. Jan. 2019 (AS 2018 3657).
 [AS 2001 3469]
 
-Vereinfachte Zulassung von Arzneimitteln und Zulassung von Arzneimitteln
-im Meldeverfahren
+21
 
 812.212.23
 
-Anhang
-(Art. 10 Abs. 1 und 15 Abs. 1)
+Heilmittel
 
-Anforderungen an Präparate-Monografien
-nach den Artikeln 10 und 15
+Anhang 177
+(Art. 10 Abs. 1)
+
+Anforderungen an Präparate-Monografien nach Artikel 10
+
 1
 
 Aufbau
@@ -1158,6 +1479,11 @@ Behältnisse.
 Angaben
 
 Das Gesuch muss für jede Präparate-Monografie folgende Angaben enthalten:
+
+77
+
+22
+
 a.
 
 Hinweise zur Indikation und Dosierung des Präparates;
@@ -1190,6 +1516,12 @@ h.
 
 Validierungsunterlagen zum Herstellungsverfahren;
 
+Ursprünglich: Anhang. Bereinigt gemäss Ziff. II Abs. 1 der V des Institutsrats vom
+7. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3657).
+
+Vereinfachte Zulassung von Arzneimitteln und Zulassung von Arzneimitteln
+im Meldeverfahren. V des Schweizerischen Heilmittelinstituts
+
 i.
 
 Spezifikationen und Prüfungsvorschriften der Zwischenprodukte;
@@ -1197,9 +1529,7 @@ Spezifikationen und Prüfungsvorschriften der Zwischenprodukte;
 j.
 
 Spezifikationen und Prüfungsvorschriften des Fertigprodukts;
-17
 
-812.212.23
 k.
 
 Analysen-Zertifikate des Fertigprodukts;
@@ -1208,10 +1538,9 @@ l.
 
 Validierungsunterlagen zu den Prüfungsvorschriften;
 
+812.212.23
+
 m. Spezifikation und Eignung des Primärbehälters;
-
-18
-
 n.
 
 Stabilitätsunterlagen;
@@ -1223,5 +1552,52 @@ Textentwürfe für die Verpackungsmaterialien;
 p.
 
 Bibliografie.
+
+23
+
+812.212.23
+
+Heilmittel
+
+Anhang 278
+(Art. 39)
+
+Zulässige Wirkstoffe für die Zulassung von Tierarzneimitteln
+im Meldeverfahren79
+
+78
+79
+
+24
+
+Eingefügt durch Ziff. II Abs. 2 der V des Institutsrats vom 7. Sept. 2018, in Kraft seit
+1. Jan. 2019 (AS 2018 3657).
+Dieser Text wird in der AS und in der SR nicht publiziert (Art. 5 PublG; SR 170.512).
+Er kann unter www.swissmedic.ch abgerufen werden.
+
+Vereinfachte Zulassung von Arzneimitteln und Zulassung von Arzneimitteln
+im Meldeverfahren. V des Schweizerischen Heilmittelinstituts
+
+812.212.23
+
+Anhang 380
+(Art. 42a)
+
+Arzneimittel und Arzneimittelgruppen
+mit zulassungspflichtigem Herstellungsverfahren81
+
+80
+81
+
+Eingefügt durch Ziff. II Abs. 2 der V des Institutsrats vom 7. Sept. 2018, in Kraft seit
+1. Jan. 2019 (AS 2018 3657).
+Dieser Text wird in der AS und in der SR nicht publiziert (Art. 5 PublG; SR 170.512).
+Er kann unter www.swissmedic.ch abgerufen werden.
+
+25
+
+812.212.23
+
+26
 
 Heilmittel
