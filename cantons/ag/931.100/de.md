@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "931.100"
 title: "Waldgesetz des Kantons Aargau"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/931.100/versions/1762/show_as_json"
+version: "2019-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/931.100/versions/2665/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/72"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Waldgesetz des Kantons Aargau
 
 (AWaG)
 
-Vom 01.07.1997 (Stand 01.08.2013)
+Vom 01.07.1997 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -45,7 +45,7 @@ beschliesst:
 
 <sup>4</sup> Der Wald ist nach Massgabe des Bundesrechts öffentlich zugänglich. Wer sich darin aufhält, hat ihn zu schonen.
 
-###### § 3 Waldareal
+###### § 3 Waldareal a) Allgemeines, Festlegung \*
 
 <sup>1</sup> Die für den Begriff des Waldes gemäss Art. 1 Abs. 1 der Waldverordnung (WaV) vom 30. November 1992[^2] massgebenden Werte betragen:
 
@@ -55,7 +55,19 @@ beschliesst:
 
 <sup>2</sup> Erfüllt die Bestockung in besonderem Masse Wohlfahrts- oder Schutzfunktionen, so gilt sie unabhängig von ihrer Fläche, ihrer Breite oder ihrem Alter als Wald (Art. 1 Abs. 2 WaV).
 
-<sup>3</sup> Der Regierungsrat erlässt Vorschriften über die Waldgrenzen und das Verfahren zur Waldfeststellung.
+<sup>3</sup> Der Kanton erlässt zur Festlegung des Waldareals einen Waldgrenzenplan. Bestockungen ausserhalb des festgelegten Waldareals gelten nicht als Wald. \*
+
+###### § 3a \* b) Änderungen
+
+<sup>1</sup> Entscheide über Rodungen und die erforderlichen Ersatzaufforstungen erfolgen im Rodungsbewilligungsverfahren.
+
+<sup>2</sup> Entscheide über Erweiterungen des Waldareals erfolgen auf Antrag der Gemeinde im Verfahren gemäss § 3 Abs. 3 und sind mit dem Nutzungsplanungsverfahren zu koordinieren.
+
+<sup>3</sup> Unwesentliche Änderungen des Waldareals werden im Rahmen der amtlichen Vermessung durch die hierfür zuständige kantonale Behörde im Einvernehmen mit der für die Festlegung des Waldareals zuständigen kantonalen Behörde verfügt.
+
+###### § 3b \* c) Ausführungsbestimmungen
+
+<sup>1</sup> Der Regierungsrat erlässt durch Verordnung Vorschriften über die Waldgrenzen sowie über das Verfahren und die behördliche Zuständigkeit zur Festlegung und Änderung des Waldareals im Waldgrenzenplan.
 
 # 2. Schutz des Waldes
 
@@ -79,7 +91,7 @@ beschliesst:
 
 <sup>1</sup> Der Kanton sorgt in der Richtplanung für den Einbezug der Ziele und Massnahmen dieses Gesetzes und für deren Abstimmung mit den andern raumwirksamen Tätigkeiten.
 
-<sup>2</sup> Die Einwohnergemeinden berücksichtigen die Ziele und Massnahmen dieses Gesetzes in der Nutzungsplanung. Wo Bauzonen an den Wald grenzen, sorgen sie für die Feststellung der Waldgrenzen. Wo nötig, schaffen sie Schutzzonen im Wald.
+<sup>2</sup> Die Einwohnergemeinden berücksichtigen die Ziele und Massnahmen dieses Gesetzes in der Nutzungsplanung. Sie lassen das im Waldgrenzenplan rechtskräftig festgelegte Waldareal als Orientierungsinhalt in den Nutzungsplänen eintragen. Wo nötig, schaffen sie Schutzzonen im Wald. \*
 
 <sup>3</sup> Die forstliche Planung berücksichtigt die raumplanerischen Vorgaben.
 
@@ -310,11 +322,21 @@ beschliesst:
 
 <sup>2</sup> Voraussetzung für die Übertragung ist eine fachlich kompetente und unabhängige Aufgabenerfüllung. Die ausgelagerte Tätigkeit darf nicht der rechtsstaatlichen Kontrolle entzogen werden.
 
-###### § 33 Rechtsschutz
+###### § 33 \* …
 
-<sup>1</sup> Für den Rechtsschutz bei Verfügungen und öffentlich-rechtlichen Verträgen gelten neben Art. 46 WaG die Bestimmungen der Gesetzgebung über die Verwaltungsrechtspflege[^4].
+###### § 33a \* Rechtsschutz
 
-<sup>2</sup> Gegen letztinstanzliche Entscheide der Verwaltungsbehörden oder gegen Entscheide des Spezialverwaltungsgerichts kann Verwaltungsgerichtsbeschwerde erhoben werden. \*
+<sup>1</sup> Wer ein schutzwürdiges eigenes Interesse geltend macht, kann innerhalb der Auflagefrist bei der für die Festlegung des Waldareals beziehungsweise bei der für Rodungsgesuche zuständigen kantonalen Behörde Einsprachen gegen den Waldgrenzenplan beziehungsweise Einwendungen gegen Rodungsgesuche erheben. Vorbehalten bleibt Art. 46 WaG.
+
+<sup>2</sup> Diese Einsprachen beziehungsweise Einwendungen sind schriftlich einzureichen und haben einen Antrag und eine Begründung zu enthalten.
+
+<sup>3</sup> Wer es unterlässt, solche Einsprachen beziehungsweise Einwendungen zu erheben, obwohl Anlass dazu bestanden hätte, kann den ergehenden Entscheid nicht anfechten. Vorbehalten bleiben die Bestimmungen über die Wiederherstellung bei unverschuldeter Säumnis gemäss dem Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^4].
+
+<sup>4</sup> Einsprachen und Beschwerden gegen den Erlass des Waldgrenzenplans haben nur aufschiebende Wirkung, wenn und soweit sie die Rechtsmittelinstanz gewährt.
+
+<sup>5</sup> Entscheide der für die Festlegung des Waldareals beziehungsweise für Rodungsgesuche zuständigen kantonalen Behörde können beim Regierungsrat mit Beschwerde angefochten werden.
+
+<sup>6</sup> Entscheide der für die Erhebung der Ausgleichsabgabe zuständigen kantonalen Behörde können beim Spezialverwaltungsgericht mit Beschwerde angefochten werden.
 
 ###### § 34 Vorsorgliche Massnahmen
 
@@ -402,6 +424,14 @@ beschliesst:
 
 <sup>1</sup> Die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängigen Verfahren werden von den nach bisherigem Recht zuständigen Behörden in Anwendung des neuen Rechts weitergeführt.
 
+###### § 44 \* Übergangsrecht zur Änderung vom 5. Juni 2018
+
+<sup>1</sup> Das im Zeitpunkt des Inkrafttretens dieser Änderung rechtskräftig festgelegte Waldareal wird in den Waldgrenzenplan gemäss § 3 Abs. 3 übernommen und ist nicht mehr anfechtbar.
+
+<sup>2</sup> Die im Zeitpunkt des Inkrafttretens dieser Änderung hängigen Gesuche und Verfahren zur Festlegung des Waldareals werden nach bisherigem Recht zu Ende geführt.
+
+<sup>3</sup> Neue Gesuche und Verfahren zur Festlegung des Waldareals nach bisherigem Recht sind nach Inkrafttreten dieser Änderung möglich, solange der Waldgrenzenplan gemäss § 3 Abs. 3 noch nicht öffentlich aufgelegt worden ist. Sie werden nach bisherigem Recht zu Ende geführt.
+
 Aarau, 1. Juli 1997
 
 Präsident des Grossen Rates
@@ -438,12 +468,25 @@ i.V. Meier
 | 06.12.2011 | 01.01.2013 | § 33 Abs. 2 | geändert | 2012/5-02 |
 | 05.06.2012 | 01.08.2013 | § 8 Abs. 5 | aufgehoben | 2013/1-09 |
 | 05.06.2012 | 01.08.2013 | § 26a Abs. 1 | geändert | 2013/1-09 |
+| 05.06.2018 | 01.01.2019 | § 3 | Titel geändert | 2018/7-05 |
+| 05.06.2018 | 01.01.2019 | § 3 Abs. 3 | geändert | 2018/7-05 |
+| 05.06.2018 | 01.01.2019 | § 3a | eingefügt | 2018/7-05 |
+| 05.06.2018 | 01.01.2019 | § 3b | eingefügt | 2018/7-05 |
+| 05.06.2018 | 01.01.2019 | § 6 Abs. 2 | geändert | 2018/7-05 |
+| 05.06.2018 | 01.01.2019 | § 33 | aufgehoben | 2018/7-05 |
+| 05.06.2018 | 01.01.2019 | § 33a | eingefügt | 2018/7-05 |
+| 05.06.2018 | 01.01.2019 | § 44 | eingefügt | 2018/7-05 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 01.07.1997 | 01.03.1999 | Erstfassung | 1999 S. 1 |
+| § 3 | 05.06.2018 | 01.01.2019 | Titel geändert | 2018/7-05 |
+| § 3 Abs. 3 | 05.06.2018 | 01.01.2019 | geändert | 2018/7-05 |
+| § 3a | 05.06.2018 | 01.01.2019 | eingefügt | 2018/7-05 |
+| § 3b | 05.06.2018 | 01.01.2019 | eingefügt | 2018/7-05 |
+| § 6 Abs. 2 | 05.06.2018 | 01.01.2019 | geändert | 2018/7-05 |
 | § 8 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 8 Abs. 5 | 05.06.2012 | 01.08.2013 | aufgehoben | 2013/1-09 |
 | § 26 Abs. 1 | 24.05.2011 | 01.01.2012 | geändert | 2011/6-07 |
@@ -451,12 +494,15 @@ i.V. Meier
 | § 26a Abs. 1 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
 | § 30 Abs. 2 | 11.01.2005 | 01.08.2005 | aufgehoben | 2005 S. 226 |
 | § 30 Abs. 3 | 11.01.2005 | 01.08.2005 | aufgehoben | 2005 S. 226 |
+| § 33 | 05.06.2018 | 01.01.2019 | aufgehoben | 2018/7-05 |
 | § 33 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 33a | 05.06.2018 | 01.01.2019 | eingefügt | 2018/7-05 |
 | § 36 Abs. 1 | 18.03.2008 | 01.01.2009 | geändert | 2008 S. 420 |
 | § 38 Abs. 2 | 18.03.2008 | 01.01.2009 | geändert | 2008 S. 420 |
 | § 38 Abs. 2 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
 | § 39 Abs. 1 | 24.05.2011 | 01.01.2012 | geändert | 2011/6-07 |
 | § 39 Abs. 3 | 24.05.2011 | 01.01.2012 | geändert | 2011/6-07 |
+| § 44 | 05.06.2018 | 01.01.2019 | eingefügt | 2018/7-05 |
 
 [^1]: SR 921.0
 [^2]: SR 921.01
