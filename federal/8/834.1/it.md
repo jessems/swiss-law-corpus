@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Legge federale del 25 settembre 1952 sulle indennità di perdita di guadagno (Legge sulle indennità di perdita di guadagno, LIPG)"
 short: "LIPG"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20180101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ per chi presta servizio e in caso di maternità
 
 (Legge sulle indennità di perdita di guadagno)
 (LIPG)1
-del 25 settembre 1952 (Stato 1° gennaio 2018)
+del 25 settembre 1952 (Stato 1° gennaio 2019)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 59 capoverso 42, 61 capoverso 43, 116 capoversi 3 e 4, 1224 e 1235
@@ -131,8 +131,8 @@ Abrogata dal n. I della LF del 3 ott. 2003, con effetto dal 1° lug. 2005 (RU 20
 FF 2002 6713, 2003 1014 2529).
 Nuovo testo giusta il n. II 2 della LF del 27 set. 2013, in vigore dal 1° feb. 2015
 (RU 2015 187; FF 2013 1801).
-Introdotto dal n. 10 dell’all. alla LF 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2016
-4277, 2017 2297; FF 2014 5939).
+Introdotto dal n. 10 dell’all. alla LF 18 mar. 2016, in vigore dal 1° gen. 2018
+(RU 2016 4277, 2017 2297; FF 2014 5939).
 RS 824.0
 Introdotto dal n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429;
 FF 2002 6713, 2003 1014 2529).
@@ -200,8 +200,8 @@ Nuovo testo giusta il n. I della LF del 18 dic. 1998, in vigore dal 1° lug. 199
 (RU 1999 1571; FF 1998 2695).
 Abrogato dal n. I della LF del 18 dic. 1998, con effetto dal 1° lug. 1999 (RU 1999 1571;
 FF 1998 2695).
-Nuovo testo giusta il n. I della LF del 18 dic. 1968, in vigore dal 1° gen. 1969 (RU 1969
-319; FF 1968 II 109).
+Nuovo testo giusta il n. I della LF del 18 dic. 1968, in vigore dal 1° gen. 1969
+(RU 1969 319; FF 1968 II 109).
 
 3
 
@@ -321,12 +321,12 @@ applicabile.
 38
 
 RS 510.10
-Introdotto dal n. 10 dell’all. alla LF 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2016
-4277, 2017 2297; FF 2014 5939).
+Introdotto dal n. 10 dell’all. alla LF 18 mar. 2016, in vigore dal 1° gen. 2018
+(RU 2016 4277, 2017 2297; FF 2014 5939).
 Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429;
 FF 2002 6713, 2003 1014 2529).
-Introdotto dal n. 10 dell’all. alla LF 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2016
-4277, 2017 2297; FF 2014 5939).
+Introdotto dal n. 10 dell’all. alla LF 18 mar. 2016, in vigore dal 1° gen. 2018
+(RU 2016 4277, 2017 2297; FF 2014 5939).
 RS 510.10
 
 5
@@ -478,8 +478,8 @@ determinante per l’ultimo adeguamento si è nel frattempo modificato di almeno
 
 Introdotto dal n. I della LF del 3 ott. 1975, in vigore dal 1° gen. 1976 (RU 1976 57;
 FF 1975 I 1195).
-Indennità giusta l’art. 7 cpv. 1 dell’O 15 del 15 ott. 2014 sugli adeguamenti all’evoluzione
-dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2015 (RU 2014 3335).
+Indennità giusta l’art. 7 cpv. 1 dell’O 19 del 21 set. 2018 sugli adeguamenti all’evoluzione
+dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2019 (RU 2018 3527).
 Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429;
 FF 2002 6713, 2003 1014 2529).
 
@@ -644,8 +644,8 @@ più elevata o di durata maggiore nonché un’indennità di adozione e prelevar
 59
 60
 
-Indennità giusta l’art. 7 cpv. 2 dell’O 15 del 15 ott. 2014 sugli adeguamenti all’evoluzione
-dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2015 (RU 2014 3335).
+Indennità giusta l’art. 7 cpv. 2 dell’O 19 del 21 set. 2018 sugli adeguamenti all’evoluzione
+dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2019 (RU 2018 3527).
 RS 831.20
 RS 832.10
 RS 832.20
@@ -721,8 +721,7 @@ b.
 se l’avente diritto trascura i suoi obblighi di mantenimento, le indennità
 concesse per le persone aventi diritto al mantenimento sono, su domanda,
 pagate agli interessati stessi o ai loro rappresentanti legali; in deroga
-all’articolo 20 capoverso 1 LPGA67, ciò vale anche se gli interessati non
-dipendono dall’assistenza pubblica o privata.
+all’articolo 20 capoverso 1 LPGA67, ciò vale anche se gli interessati non dipendono dall’assistenza pubblica o privata.
 
 Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429;
 FF 2002 6713, 2003 1014 2529).
@@ -861,85 +860,80 @@ Organi e disposizioni applicabili
 
 con la collaborazione dei contabili degli stati maggiori e delle unità militari. Per la
 protezione civile l’applicazione avviene con la collaborazione dei contabili degli
-organi di protezione; per il servizio civile con la collaborazione dell’organo
-d’esecuzione del servizio civile e degli istituti d’impiego.79
-2 Per quanto la presente legge non disponga altrimenti, si applicano per analogia le
+organi di protezione; per il servizio civile con la collaborazione dell’Ufficio federale
+del servizio civile79 e degli istituti d’impiego.80
 
-disposizioni della LAVS80 concernenti i datori di lavoro, le casse di compensazione,
-il regolamento dei conti e dei pagamenti, la contabilità, la revisione delle casse e il
-controllo dei datori di lavoro, l’Ufficio centrale di compensazione e il numero d’assicurato. La responsabilità per danni degli organi dell’AVS di cui all’articolo 49 della
-LAVS è retta dagli articoli 78 LPGA81 e, per analogia, 52, 70 e 71a della LAVS.82
 76
 77
 78
 79
 
 80
-81
-82
 
 12
 
-Introdotto dal n. II 2 della LF del 27 set. 2013, in vigore dal 1° feb. 2015
-(RU 2015 187; FF 2013 1801).
+Introdotto dal n. II 2 della LF del 27 set. 2013, in vigore dal 1° feb. 2015 (RU 2015 187;
+FF 2013 1801).
 RS 520.1
 RS 172.021
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2
+dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+1° gen. 2019.
 Per. introdotto dall’art. 93 della LF del 23 mar. 1962 sulla protezione civile (RU 1962 1131;
-FF 1961 1417). Nuovo testo giusta il n. II 2 della LF del 3 ott. 2008, in vigore dal 1° apr.
-2009 (RU 2009 1093; FF 2008 2255).
-RS 831.10
-RS 830.1
-Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3453; FF 2002 715).
+FF 1961 1417). Nuovo testo giusta il n. II 2 della LF del 3 ott. 2008, in vigore dal
+1° apr. 2009 (RU 2009 1093; FF 2008 2255).
 
 L sulle indennità di perdita di guadagno
 
 834.1
 
+2 Per quanto la presente legge non disponga altrimenti, si applicano per analogia le
+
+disposizioni della LAVS81 concernenti i datori di lavoro, le casse di compensazione,
+il regolamento dei conti e dei pagamenti, la contabilità, la revisione delle casse e il
+controllo dei datori di lavoro, l’Ufficio centrale di compensazione e il numero d’assicurato. La responsabilità per danni degli organi dell’AVS di cui all’articolo 49 della
+LAVS è retta dagli articoli 78 LPGA82 e, per analogia, 52, 70 e 71a della LAVS.83
 3 In deroga all’articolo 78 LPGA, la responsabilità dei contabili degli stati maggiori e
 
-delle unità militari è sottoposta alla legge militare del 3 febbraio 199583, quella dei
-contabili dell’organizzazione di protezione sottostà alla legge del 17 giugno 199484
-sulla protezione civile.85
-Art. 2286
+delle unità militari è sottoposta alla legge militare del 3 febbraio 199584, quella dei
+contabili dell’organizzazione di protezione sottostà alla legge del 17 giugno 199485
+sulla protezione civile.86
+Art. 2287
 
 Copertura delle spese di amministrazione
 
 A copertura delle loro spese di amministrazione, le casse di compensazione prelevano
 speciali contributi dai datori di lavoro, dalle persone che esercitano un’attività lucrativa indipendente e dalle persone che non esercitano un’attività lucrativa ad esse
 affiliate. Per le loro spese di amministrazione, alle casse potranno, inoltre, essere
-concessi sussidi prelevati dal Fondo di compensazione dell’ordinamento delle
-indennità per perdita di guadagno87. È applicabile l’articolo 69 della LAVS88.
+concessi sussidi prelevati dal Fondo di compensazione dell’ordinamento delle indennità per perdita di guadagno88. È applicabile l’articolo 69 della LAVS89.
 Art. 23
 
-Vigilanza della Confederazione (art. 76 LPGA89)90
+Vigilanza della Confederazione (art. 76 LPGA90)91
 
-1 L’articolo 72 della LAVS91 si applica per analogia.92
-2 La Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’inva-
+1 L’articolo 72 della LAVS92 si applica per analogia.93
 
-lidità93 …94 istituisce nel suo seno una sottocommissione incaricata di dare parere al
-Consiglio federale sulle questioni concernenti l’esecuzione e lo sviluppo ulteriore
-dell’ordinamento delle indennità per perdita di guadagno. La sottocommissione ha
-diritto di presentare, di propria iniziativa, proposte al Consiglio federale.
-
+81
+82
 83
 84
-
 85
 
 86
-87
 
+87
 88
+
 89
 90
-
 91
+
 92
-
 93
-94
 
+RS 831.10
+RS 830.1
+Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3453; FF 2002 715).
 RS 510.10
 [RU 1994 2626, 1995 1227 all. n. 9, 1996 1445 all. n. 14. RU 2003 4187 art. 76 n. 1].
 Vedi ora la LF del 4 ott. 2002 sulla protezione della popolazione e sulla protezione civile
@@ -960,10 +954,6 @@ RS 831.10
 Nuovo testo giusta il n. 14 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
 1994 V 897, 1999 3896).
-Nuova denominazione giusta il n. I della LF del 19 giu. 1987, in vigore dal 1° gen. 1988
-(RU 1987 1393; FF 1985 I 653).
-Parte di per. abrogata dal n. I della LF del 18 dic. 1998, con effetto dal 1° lug. 1999
-(RU 1999 1571; FF 1998 2695).
 
 13
 
@@ -971,12 +961,19 @@ Parte di per. abrogata dal n. I della LF del 18 dic. 1998, con effetto dal 1° l
 
 Indennità per perdita di guadagno
 
+2 La Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’inva-
+
+lidità94 …95 istituisce nel suo seno una sottocommissione incaricata di dare parere al
+Consiglio federale sulle questioni concernenti l’esecuzione e lo sviluppo ulteriore
+dell’ordinamento delle indennità per perdita di guadagno. La sottocommissione ha
+diritto di presentare, di propria iniziativa, proposte al Consiglio federale.
+
 Capo terzo: Contenzioso e disposizioni penali
-Art. 2495
+Art. 2496
 
 Particolarità concernenti il contenzioso
 
-1 In deroga all’articolo 58 capoverso 1 LPGA96, i ricorsi contro decisioni delle casse
+1 In deroga all’articolo 58 capoverso 1 LPGA97, i ricorsi contro decisioni delle casse
 
 cantonali di compensazione sono giudicati dal tribunale delle assicurazioni del luogo
 della cassa di compensazione.
@@ -985,121 +982,120 @@ della cassa di compensazione.
 giudicati dal Tribunale amministrativo federale. Il Consiglio federale può prevedere
 che tale competenza sia attribuita al tribunale delle assicurazioni del Cantone in cui ha
 domicilio o sede il datore di lavoro dell’assicurato. L’articolo 85bis capoversi 2 e 3
-LAVS97 è applicabile per analogia.98
+LAVS98 è applicabile per analogia.99
 Art. 25
 
 Disposizioni penali
 
-Gli articoli 87 e 91 della LAVS99 sono applicabili alle persone che violano le prescrizioni della presente legge in uno dei modi specificati da detti articoli.
+Gli articoli 87 e 91 della LAVS 100 sono applicabili alle persone che violano le
+prescrizioni della presente legge in uno dei modi specificati da detti articoli.
 
 Capo quarto: Finanziamento
-Art. 26100
+Art. 26101
 
 Regola
 
 I mezzi finanziari occorrenti per le prestazioni a norma della presente legge sono
 forniti:
-
-95
-
 a.
+94
 
-dai supplementi ai contributi dovuti conformemente alla LAVS101;
+dai supplementi ai contributi dovuti conformemente alla LAVS102;
 
-b.
-
-dal Fondo di compensazione dell’ordinamento delle indennità per perdita di
-guadagno.
-
+Nuova denominazione giusta il n. I della LF del 19 giu. 1987, in vigore dal 1° gen. 1988
+(RU 1987 1393; FF 1985 I 653).
+95
+Parte di per. abrogata dal n. I della LF del 18 dic. 1998, con effetto dal 1° lug. 1999
+(RU 1999 1571; FF 1998 2695).
+96
 Nuovo testo giusta il n. 14 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
 1994 V 897, 1999 3896).
-96
-RS 830.1
 97
-RS 831.10
+RS 830.1
 98
+RS 831.10
+99
 Nuovo testo giusta il n. 113 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-99
-RS 831.10
-100 Nuovo testo giusta il n. I della LF del 6 mar. 1959, in vigore dal 1° gen. 1960 (RU 1959 565;
+100 RS 831.10
+101 Nuovo testo giusta il n. I della LF del 6 mar. 1959, in vigore dal 1° gen. 1960 (RU 1959 565;
 FF 1958 975).
-101 RS 831.10
+102 RS 831.10
 
 14
 
 L sulle indennità di perdita di guadagno
 
-Art. 27102
+b.
 
 834.1
+
+dal Fondo di compensazione dell’ordinamento delle indennità per perdita di
+guadagno.
+
+Art. 27103
 
 Supplementi ai contributi dell’assicurazione per la vecchiaia e per i
 superstiti
 
 1 Sono tenuti a pagare i contributi gli assicurati e i datori di lavoro di cui agli articoli 3
-e 12 della LAVS 103 , eccettuate le persone assicurate secondo l’articolo 2 della
-LAVS.104
+e 12 della LAVS 104 , eccettuate le persone assicurate secondo l’articolo 2 della
+LAVS.105
 2 Per il calcolo dei contributi sono applicabili per analogia le disposizioni della LAVS.
 
 Il Consiglio federale stabilisce l’ammontare dei contributi tenendo conto dell’articolo
 28. Il contributo sul reddito di un’attività lucrativa non può tuttavia eccedere lo 0,5 per
 cento. Gli assicurati che non esercitano un’attività lucrativa pagano un contributo
-secondo le loro condizioni sociali. Il contributo minimo non può eccedere 21 franchi
-all’anno. 105 Il contributo massimo corrisponde a 50 volte il contributo minimo. I
+secondo le loro condizioni sociali. Il contributo minimo non può eccedere 21 franchi106 all’anno. Il contributo massimo corrisponde a 50 volte il contributo minimo. I
 contributi di questi assicurati e i contributi calcolati secondo la tavola scalare sono
 graduati nello stesso modo dei contributi dell’assicurazione per la vecchiaia e per i
 superstiti. In tale ambito è mantenuto il rapporto tra la percentuale summenzionata e il
 tasso non ridotto di contribuzione giusta l’articolo 8 capoverso 1 della LAVS.
-L’articolo 9bis della LAVS è applicabile per analogia.106
-3 I contributi sono prelevati quali supplementi a quelli dell’assicurazione per la vecchiaia e per i superstiti. Gli articoli 11 e 14–16 della LAVS107 sono applicabili per
-analogia, comprese le deroghe alla LPGA108 che vi figurano.109
+L’articolo 9bis della LAVS è applicabile per analogia.107
+3 I contributi sono prelevati quali supplementi a quelli dell’assicurazione per la vecchiaia e per i superstiti. Gli articoli 11 e 14–16 della LAVS108 sono applicabili per
+analogia, comprese le deroghe alla LPGA109 che vi figurano.110
 
-Art. 28110
+Art. 28111
 
 Fondo di compensazione dell’ordinamento delle indennità per perdita
 di guadagno
 
 1 Sotto la designazione «Fondo di compensazione dell’ordinamento delle indennità
 
-per perdita di guadagno» è costituito un fondo indipendente al quale sono accreditate
-o addebitate tutte le entrate e prestazioni a norma della presente legge.
-2 Le entrate e le uscite dell’ordinamento delle indennità per perdita di guadagno sono
-registrate in un conto separato e presentate in un bilancio separato.
-3 Le liquidità e gli investimenti del Fondo di compensazione non devono, di regola,
-
-scendere sotto un importo pari al 50 per cento delle uscite di un anno.
-102
+per perdita di guadagno» (Fondo di compensazione IPG), è costituito un fondo al
+quale sono accreditate o addebitate tutte le entrate e prestazioni a norma della presente
+legge.
 103
 104
 105
-
 106
+
 107
 108
 109
-
 110
+
+111
 
 Nuovo testo giusta il n. I della LF del 6 mar. 1959, in vigore dal 1° gen. 1960 (RU 1959 565;
 FF 1958 975).
 RS 831.10
 Nuovo testo giusta il n. 6 dell’all. alla LF del 17 giu. 2011 (Miglioramento dell’esecuzione),
 in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
-Nuovo reddito giusta l’art. 9 dell’O 15 del 15 ott. 2014 sugli adeguamenti all’evoluzione
-dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2016 sino al 31 dic. 2020 (RU
-2015 3079).
+Nuovo contributo giusta l’art. 9 dell’O 19 del 21 set. 2018 sugli adeguamenti all’evoluzione
+dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2019 sino al 31 dic. 2020
+(RU 2018 3527).
 Nuovo testo giusta il n. 6 dell’all. alla LF del 17 giu. 2011 (Miglioramento dell’esecuzione),
 in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 RS 831.10
 RS 830.1
 Introdotto dal n. VII della LF del 4 ott. 1968 che modifica quella sull’AVS (RU 1969 120;
 FF 1968 I 671). Nuovo testo del per. giusta il n. 14 dell’all. alla LF del 6 ott. 2000 sulla
-parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002
-3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-Nuovo testo giusta il n. 2 dell’all. alla LF del 13 giu. 2010 sul risanamento
-dell’assicurazione invalidità, in vigore dal 1° gen. 2011 (RU 2010 3835; FF 2005 3989).
+parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003
+(RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+Nuovo testo giusta il n. II 6 dell’all. alla LF del 16 giu. 2017 sui fondi di compensazione , in
+vigore dal 1° gen. 2019 (RU 2017 7563; FF 2016 255).
 
 15
 
@@ -1107,14 +1103,15 @@ dell’assicurazione invalidità, in vigore dal 1° gen. 2011 (RU 2010 3835; FF 
 
 Indennità per perdita di guadagno
 
-4 Il Fondo di compensazione dell’ordinamento delle indennità per perdita di guadagno
+2 Le liquidità e gli investimenti del Fondo di compensazione IPG non devono, di
+regola, scendere sotto un importo pari al 50 per cento delle uscite di un anno.
+3 L’amministrazione
 
-è amministrato dagli stessi organi che amministrano il Fondo di compensazione
-dell’assicurazione per la vecchiaia e per i superstiti. L’articolo 110 LAVS 111 si
-applica per analogia.
+del Fondo di compensazione IPG è retta dalla legge del
+16 giugno 2017112 sui fondi di compensazione.
 
-Capo quinto:112 Rapporto con il diritto europeo
-Art. 28a113
+Capo quinto:113 Rapporto con il diritto europeo
+Art. 28a114
 1 Ai cittadini svizzeri o di uno Stato membro dell’Unione europea che sono o sono
 
 stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera o di uno o
@@ -1122,43 +1119,41 @@ più Stati membri dell’Unione europea, ai rifugiati o agli apolidi residenti i
 in uno Stato membro dell’Unione europea, nonché ai familiari e ai superstiti di queste
 persone, in merito alle prestazioni che rientrano nel campo d’applicazione della
 presente legge, si applicano i seguenti atti normativi nella versione vincolante per la
-Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 1999114 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri,
+Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 1999115 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri,
 dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione
 delle persone):
-a.
 
-regolamento (CE) n. 883/2004115;
-
-b.
-
-regolamento (CE) n. 987/2009116;
-
-c.
-
-regolamento (CEE) n. 1408/71117;
-
-d.
-
-regolamento (CEE) n. 574/72118.
-
-2 Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che sono
-
-o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera,
-111
 112
 113
-
 114
+
 115
 116
-
 117
 
 118
 
+119
+
 16
 
-RS 831.10
+a.
+
+regolamento (CE) n. 883/2004116;
+
+b.
+
+regolamento (CE) n. 987/2009117;
+
+c.
+
+regolamento (CEE) n. 1408/71118;
+
+d.
+
+regolamento (CEE) n. 574/72119.
+
+RS 830.2
 Introdotto dal il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429;
 FF 2002 6713, 2003 1014 2529).
 Nuovo testo giusta il n. 8 dell’all. al DF del 17 giu. 2016 (estensione alla Croazia dell’Acc.
@@ -1184,11 +1179,14 @@ L sulle indennità di perdita di guadagno
 
 834.1
 
+2 Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che sono
+
+o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera,
 dell’Islanda, della Norvegia o del Principato del Liechtenstein, agli apolidi o ai
 rifugiati residenti in Svizzera o nel territorio dell’Islanda, della Norvegia o del
 Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in
 merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si
-applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 1960119 istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
+applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 1960120 istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
 a.
 
 regolamento (CE) n. 883/2004;
@@ -1214,32 +1212,30 @@ sulla libera circolazione delle persone e dell’allegato K appendice 2 della Co
 membri della Comunità europea», «Stati dell’Unione europea» e «Stati della Comunità europea» designano gli Stati cui si applica l’Accordo sulla libera circolazione
 delle persone.
 
-Capo sesto: Disposizioni finali e transitorie120
-Art. 29121
+Capo sesto: Disposizioni finali e transitorie121
+Art. 29122
 
 Disposizioni applicabili
 
-Le disposizioni della LAVS122 concernenti il trattamento di dati personali, l’effetto
+Le disposizioni della LAVS123 concernenti il trattamento di dati personali, l’effetto
 sospensivo, l’assunzione delle spese e le tasse postali sono applicabili per analogia.
-Art. 29a123
+Art. 29a124
 
 Comunicazione di dati
 
 1 Purché nessun interesse privato preponderante vi si opponga, in singoli casi e su
 
 richiesta scritta e motivata, i dati possono essere comunicati, in deroga all’articolo 33
-LPGA124, alle autorità incaricate di applicare la legge federale del 12 giugno 1959125
-sulla tassa d’esenzione dall’obbligo militare, conformemente all’articolo 24 di tale
-legge.
+LPGA125, alle autorità incaricate di applicare la legge federale del 12 giugno 1959126
 
-119
 120
 121
 122
 123
-
 124
+
 125
+126
 
 RS 0.632.31
 Originario Capo quinto.
@@ -1258,12 +1254,14 @@ RS 661
 
 Indennità per perdita di guadagno
 
-2 Per il resto è applicabile per analogia l’articolo 50a della LAVS 126 , incluse le
+sulla tassa d’esenzione dall’obbligo militare, conformemente all’articolo 24 di tale
+legge.
+2 Per il resto è applicabile per analogia l’articolo 50a della LAVS 127 , incluse le
 
 deroghe alla LPGA.
-Art. 30127
-Art. 31128
-Art. 32129
+Art. 30128
+Art. 31129
+Art. 32130
 Art. 33
 
 Adattamento dei decreti cantonali e dei regolamenti delle casse
@@ -1275,62 +1273,58 @@ Art. 34
 Entrata in vigore ed esecuzione
 
 1 La presente legge entra in vigore il 1° gennaio 1953.
-2 …130
+2 …131
 3 Il Consiglio federale è incaricato di eseguire la presente legge ed emana le dispo-
 
 sizioni necessarie.
 
-Disposizione finale della modifica del 20 marzo 1981131
-Disposizioni finali della modifica del 3 ottobre 2003132
-1. Indennità per chi presta servizio
-1 Le nuove disposizioni si applicano a tutti i servizi prestati dopo l’entrata in vigore
-della presente modifica.
-
-126
 127
 128
-129
-130
-131
-
-132
-
-18
 
 RS 831.10
 Abrogato dal n. I della LF del 18 dic. 1968, con effetto dal 1° gen. 1969 (RU 1969 319;
 FF 1968 II 109).
-Abrogato dal n. II 45 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+129 Abrogato dal n. II 45 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-Abrogato dal n. II art. 6 n. 8 della LF del 25 giu. 1971 sulla revisione dei titoli X e Xbis del
+130 Abrogato dal n. II art. 6 n. 8 della LF del 25 giu. 1971 sulla revisione dei titoli X e Xbis del
 CO (Contratto di lavoro), con effetto dal 1° gen. 1972 (RU 1971 1461; FF 1967 II 249).
-Abrogato dal n. I della LF del 18 dic. 1968, con effetto dal 1° gen. 1969 (RU 1969 319;
+131 Abrogato dal n. I della LF del 18 dic. 1968, con effetto dal 1° gen. 1969 (RU 1969 319;
 FF 1968 II 177).
-RU 1982 1676 all. n. 3; FF 1976 III 155. Abrogate dal n. II 45 della LF del 20 mar. 2008
-concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008
-(RU 2008 3437; FF 2007 5575).
-RU 2005 1429; FF 2002 6998, 2003 1032 2595
+
+18
 
 L sulle indennità di perdita di guadagno
 
 834.1
 
+Disposizione finale della modifica del 20 marzo 1981132
+Disposizioni finali della modifica del 3 ottobre 2003133
+1. Indennità per chi presta servizio
+1 Le nuove disposizioni si applicano a tutti i servizi prestati dopo l’entrata in vigore
+della presente modifica.
 2 Se il servizio attestato sul questionario inizia prima dell’entrata in vigore della
 presente modifica e termina successivamente, si applicano esclusivamente le nuove
 aliquote delle indennità. È determinante il periodo di servizio attestato dal contabile.
 
 2. Indennità in caso di maternità
-
 Le nuove disposizioni si applicano anche nei casi in cui il parto avviene durante i 98
 giorni precedenti l’entrata in vigore della presente modifica. In questi casi tuttavia le
 indennità sono pagate soltanto a partire dall’entrata in vigore e soltanto per il periodo
 restante del diritto all’indennità secondo l’articolo 16d.
+
 3. Contratti d’assicurazione
 1 Le clausole di contratti d’assicurazione che prevedono indennità giornaliere in caso
 di maternità decadono con l’entrata in vigore dell’ordinamento relativo alle indennità
 di maternità contemplato dalla presente legge. I premi pagati anticipatamente dopo
 tale momento vanno restituiti.
 2 Rimane salvo il diritto a indennità giornaliere inerenti a un parto avvenuto prima.
+
+132
+
+RU 1982 1676 all. n. 3; FF 1976 III 155. Abrogate dal n. II 45 della LF del 20 mar. 2008
+concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008
+(RU 2008 3437; FF 2007 5575).
+133 RU 2005 1429; FF 2002 6998, 2003 1032 2595
 
 19
 
