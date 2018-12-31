@@ -1,319 +1,208 @@
 ---
 jurisdiction: "UR"
 number: "10.4111"
-title: "VERORDNUNG über die Förderung des Sports"
+title: "Verordnung über die Förderung des Sports"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/87385/de"
+version: "2019-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/10.4111/versions/923/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17729"
-format: "pdf"
+format: "lexwork"
 ---
 
 10.4111
-VERORDNUNG
-über die Förderung des Sports (Sportverordnung)
-(vom 20. September 2006 1 ; Stand am 1. Januar 2007)
+
+Verordnung<br>über die Förderung des Sports
+
+(Sportverordnung)
+
+Vom 20.09.2006 (Stand 01.01.2019)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 90 Absatz 2 der Kantonsverfassung 2 und auf das
-Bundesgesetz vom 17. März 1972 über die Förderung von Turnen und
-Sport 3 ,
+
+gestützt auf Artikel 90 Absatz 2 der Kantonsverfassung (RB 1.1101) und auf das Bundesgesetz vom 17. März 1972 über die Förderung von Turnen und Sport (SR 415.0),
+
 beschliesst:
-1. Kapitel:
 
-Allgemeine Bestimmungen
+# 1 Allgemeine Bestimmungen
 
-Artikel 1
+###### Artikel 1 Gegenstand
 
-Gegenstand
+<sup>1</sup> Diese Verordnung vollzieht das Bundesgesetz über die Förderung von Turnen und Sport. Sie bestimmt die Ziele, Grundsätze und Massnahmen der Sportförderung im Kanton Uri.
 
-1 Diese
+<sup>2</sup> Besondere Vorschriften über Turnen und Sport in der Schule bleiben vorbehalten.
 
-Verordnung vollzieht das Bundesgesetz über die Förderung von
-Turnen und Sport. Sie bestimmt die Ziele, Grundsätze und Massnahmen
-der Sportförderung im Kanton Uri.
-2 Besondere Vorschriften über Turnen und Sport in der Schule bleiben vorbehalten.
-Artikel 2
+###### Artikel 2 Ziel der Sportförderung
 
-Ziel der Sportförderung
+<sup>1</sup> Der Kanton und die Gemeinden fördern den Sport mit dem Ziel, die Gesundheit, das Wohlbefinden und die allgemeine Leistungsfähigkeit der Bevölkerung aller Altersstufen zu steigern und einen Beitrag zur Persönlichkeitsbildung der Jugend und zur sozialen Integration zu leisten.
 
-Der Kanton und die Gemeinden fördern den Sport mit dem Ziel, die Gesundheit, das Wohlbefinden und die allgemeine Leistungsfähigkeit der Bevölkerung aller Altersstufen zu steigern und einen Beitrag zur Persönlichkeitsbildung der Jugend und zur sozialen Integration zu leisten.
-Artikel 3
+###### Artikel 3 Subsidiarität
 
-Subsidiarität
+<sup>1</sup> Sport und Sportförderung ausserhalb der Schule sind in erster Linie Aufgabe privater Sportverbände und Sportvereine sowie anderer Organisationen, die sich der Sportförderung widmen.
 
-Sport und Sportförderung ausserhalb der Schule sind in erster Linie Aufgabe privater Sportverbände und Sportvereine sowie anderer Organisationen,
-die sich der Sportförderung widmen.
+###### Artikel 4 Zusammenarbeit
 
-___________
-1
-2
-3
+<sup>1</sup> Der Kanton, die Gemeinden und die privaten Organisationen, die sich der Sportförderung widmen, arbeiten im Interesse des Sports und der Sportförderung zusammen.
 
-AB vom 6. Oktober 2006
-RB 1.1101
-SR 415.0
+# 2 Sportförderung
 
-1
+## 2.1 Jugendförderung
 
-10.4111
-Artikel 4
+###### Artikel 5 Schulsport
 
-Zusammenarbeit
+<sup>1</sup> Der obligatorische Sportunterricht an den Schulen sowie die Weiterbildung der Lehrpersonen richten sich nach den Vorschriften des Bundes und nach der kantonalen Bildungsgesetzgebung.
 
-Der Kanton, die Gemeinden und die privaten Organisationen, die sich der
-Sportförderung widmen, arbeiten im Interesse des Sports und der Sportförderung zusammen.
-2. Kapitel:
+###### Artikel 6 Kindersport
 
-Sportförderung
+<sup>1</sup> Der Kanton gewährt Beiträge an private Organisationen, die sich der Sportförderung widmen und ein spezielles Programm zur Förderung der Sporttätigkeit von Kindern im schulpflichtigen Alter bis zum 9. Altersjahr anbieten.
 
-1. Abschnitt:
+###### Artikel 7 Jugend und Sport
 
-Jugendförderung
+<sup>1</sup> Der Kanton führt «Jugend und Sport (J+S)» unter der Leitung des Bundes durch. Er arbeitet dabei mit den Schulen und den interessierten Verbänden, Vereinen und Jugendorganisationen zusammen.
 
-Artikel 5
+<sup>2</sup> Der Kanton beteiligt sich im Rahmen des Bundesrechts an den Kosten von J+S, soweit sie nicht durch den Bund getragen werden. Er beteiligt sich namentlich an den Betriebskosten von J+S und an den unter seiner Verantwortung durchgeführten Angeboten der Kaderbildung. Dazu führt er eine für J+S zuständige Stelle[^1]. Für den Betrieb von J+S schliesst er eine Haftpflichtversicherung ab.
 
-Schulsport
+###### Artikel 8 Kantonale und regionale Jugendsportanlässe
 
-Der obligatorische Sportunterricht an den Schulen sowie die Weiterbildung
-der Lehrpersonen richten sich nach den Vorschriften des Bundes und nach
-der kantonalen Bildungsgesetzgebung.
-Artikel 6
+<sup>1</sup> Der Kanton kann selber kantonale und regionale Jugendsportanlässe organisieren oder Beiträge an deren Durchführung leisten.
 
-Kindersport
+###### Artikel 9 Unterstützung von Organisationen
 
-Der Kanton gewährt Beiträge an private Organisationen, die sich der Sportförderung widmen und ein spezielles Programm zur Förderung der Sporttätigkeit von Kindern im schulpflichtigen Alter bis zum 9. Altersjahr anbieten.
-Artikel 7
+<sup>1</sup> Der Kanton berät und informiert private Organisationen, die sich der Sportförderung von Jugendlichen widmen. Er kann die Organisationen mit Beiträgen unterstützen.
 
-Jugend und Sport
+## 2.2 Nachwuchsförderung
 
-1 Der Kanton führt «Jugend und Sport (J+S)» unter der Leitung des Bundes
+###### Artikel 10 Nachwuchssportlerin und Nachwuchssportler
 
-durch. Er arbeitet dabei mit den Schulen und den interessierten Verbänden,
-Vereinen und Jugendorganisationen zusammen.
-2 Der Kanton beteiligt sich im Rahmen des Bundesrechts an den Kosten
-von J+S, soweit sie nicht durch den Bund getragen werden. Er beteiligt sich
-namentlich an den Betriebskosten von J+S und an den unter seiner Verantwortung durchgeführten Angeboten der Kaderbildung. Dazu führt er eine für
-J+S zuständige Stelle 4 . Für den Betrieb von J+S schliesst er eine
-Haftpflichtversicherung ab.
-Artikel 8
+<sup>1</sup> Als Nachwuchssportlerinnen und ‑sportler gelten Jugendliche und junge Erwachsene, die dem Nachwuchskader eines Sportverbandes angehören, der von Swiss Olympic Association anerkannt ist.
 
-Kantonale und regionale Jugendsportanlässe
+###### Artikel 11 Beratung
 
-Der Kanton kann selber kantonale und regionale Jugendsportanlässe
-organisieren oder Beiträge an deren Durchführung leisten.
-Artikel 9
+<sup>1</sup> Der Kanton berät talentierte Nachwuchssportlerinnen und Nachwuchssportler bei der Koordination von Sport und Ausbildung.
 
-Unterstützung von Organisationen
+###### Artikel 12 Schulgeldvereinbarungen
 
-Der Kanton berät und informiert private Organisationen, die sich der Sportförderung von Jugendlichen widmen. Er kann die Organisationen mit Beiträgen unterstützen.
-___________
-4
+<sup>1</sup> Der Regierungsrat kann Schulgeldvereinbarungen abschliessen, um Nachwuchssportlerinnen und Nachwuchssportlern den Besuch von spezialisierten Schulen zu ermöglichen. Er ist abschliessend zuständig, die damit verbundenen Ausgaben zu beschliessen.
 
-Amt für Sport; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
+<sup>2</sup> Während der obligatorischen Schulzeit bleibt Artikel 59 Absatz 1 Buchstabe g des Schulgesetzes (RB 10.1111) vorbehalten.
 
-2
+<sup>3</sup> Der Regierungsrat kann die Gemeinden während der obligatorischen Schulzeit zu einer Kostenbeteiligung verpflichten.
 
-10.4111
-2. Abschnitt:
+###### Artikel 13 Beiträge
 
-Nachwuchsförderung
+<sup>1</sup> Der Kanton kann Beiträge gewähren an:
 
-Artikel 10
+- a) Sportschulen und Institutionen, die Sport und Ausbildung koordiniert anbieten
+- b) die ungedeckten Kosten der Ausbildung von Nachwuchssportlerinnen und ‑sportlern, deren Eltern im Kanton Uri Wohnsitz haben
+- c) zur Unterstützung von speziellen Projekten
 
-Nachwuchssportlerin und Nachwuchssportler
+### 2.2.1 Leistungssportförderung \*
 
-Als Nachwuchssportlerinnen und -sportler gelten Jugendliche und junge
-Erwachsene, die dem Nachwuchskader eines Sportverbandes angehören,
-der von Swiss Olympic Association anerkannt ist.
-Artikel 11
+###### Artikel 13a \* Elitesportlerin und ‑sportler
 
-Beratung
+<sup>1</sup> Als Elitesportlerin und ‑sportler gelten erwachsene Personen, mit Wohnsitz im Kanton Uri, die einem nationalen Kader eines Sportverbands angehören, der von Swiss Olympic Association anerkannt ist.
 
-Der Kanton berät talentierte Nachwuchssportlerinnen und Nachwuchssportler bei der Koordination von Sport und Ausbildung.
-Artikel 12
+###### Artikel 13b \* Individuelle Förderbeiträge an Elitesportlerinnen und ‑sportler
 
-Schulgeldvereinbarungen
+<sup>1</sup> Der Kanton kann Beiträge für Elitesportlerinnen und ‑sportler für olympische Sportarten und für Elitesportlerinnen und ‑sportler für nichtolympische oder paralympische Sportarten gewähren.
 
-1 Der
+<sup>2</sup> Voraussetzung für einen Beitrag ist das Vorliegen einer internationalen Swiss Olympic Card und der Nachweis eines finanziellen Bedarfs.
 
-Regierungsrat kann Schulgeldvereinbarungen abschliessen, um
-Nachwuchssportlerinnen und Nachwuchssportlern den Besuch von spezialisierten Schulen zu ermöglichen. Er ist abschliessend zuständig, die damit
-verbundenen Ausgaben zu beschliessen.
-2 Während der obligatorischen Schulzeit bleibt Artikel 59 Absatz 1 Buchstabe g des Schulgesetzes 5 vorbehalten.
-3 Der Regierungsrat kann die Gemeinden während der obligatorischen
-Schulzeit zu einer Kostenbeteiligung verpflichten.
-Artikel 13
+## 2.3 Erwachsenensport
 
-Beiträge
+###### Artikel 14 Erwachsenensport
 
-Der Kanton kann Beiträge gewähren an:
-a) Sportschulen und Institutionen, die Sport und Ausbildung koordiniert
-anbieten;
-b) die ungedeckten Kosten der Ausbildung von Nachwuchssportlerinnen
-und -sportlern, deren Eltern im Kanton Uri Wohnsitz haben;
-c) zur Unterstützung von speziellen Projekten.
-3. Abschnitt:
+<sup>1</sup> Der Kanton berät und informiert private Organisationen, die sich der Sportförderung von Erwachsenen widmen. Er kann diesen Organisationen Beiträge gewähren.
 
-Erwachsenensport
+<sup>2</sup> Zudem koordiniert er die sportlichen Angebote für Seniorinnen und Senioren.
 
-Artikel 14
+## 2.4 Weitere Förderungsmassnahmen
 
-Erwachsenensport
+###### Artikel 15 Ausbildung und Beratung von Leitungspersonen
 
-Der Kanton berät und informiert private Organisationen, die sich der
-Sportförderung von Erwachsenen widmen. Er kann diesen Organisationen
-Beiträge gewähren.
-2 Zudem koordiniert er die sportlichen Angebote für Seniorinnen und
-Senioren.
-1
+<sup>1</sup> Der Kanton koordiniert oder organisiert die Ausbildung und die Beratung von Personen, die Führungs- und Ausbildungsaufgaben in privaten Sportverbänden, Sportvereinen und anderen Organisationen, die sich der Sportförderung widmen, wahrnehmen.
 
-___________
-5
+<sup>2</sup> Er kann Beiträge an die Ausbildungskosten leisten.
 
-RB 10.1111
+###### Artikel 16 Sportanlagen
 
-3
+<sup>1</sup> Der Kanton und die Gemeinden stellen ihre Schulsportanlagen, soweit dies der Schulbetrieb zulässt und soweit dies möglich ist, privaten Sportverbänden und Sportvereinen sowie anderen Organisationen, die sich der Sportförderung widmen, zu günstigen Bedingungen für Aktivitäten des Breitensports zur Verfügung. Sportanlagen werden auch während der Ferien zur Verfügung gestellt.
 
-10.4111
-4. Abschnitt:
+<sup>2</sup> Der Kanton legt in Zusammenarbeit mit den Gemeinden und Organisationen, die sich der Sportförderung widmen, die Grundlagen für eine zukunftsgerichtete Sportanlagenpolitik fest.
 
-Weitere Förderungsmassnahmen
+###### Artikel 17 Anschaffung und Vermietung von Sportmaterial
 
-Artikel 15
+<sup>1</sup> Der Kanton kann in besonderen Fällen Sportmaterialien zur Vermietung anschaffen.
 
-Ausbildung und Beratung von Leitungspersonen
+###### Artikel 18 Weitere Beiträge
 
-1 Der Kanton koordiniert oder organisiert die Ausbildung und die Beratung
+<sup>1</sup> Der Kanton kann weitere Beiträge gewähren, namentlich an die Erstellung von Sportanlagen oder Anlagenteilen, an den Unterhalt von Sportanlagen, an die Anschaffung von Sportgeräten, an kantonale und regionale Sportverbände und an kantonale, regionale und nationale Sportanlässe, die im Kanton Uri durchgeführt werden.
 
-von Personen, die Führungs- und Ausbildungsaufgaben in privaten Sportverbänden, Sportvereinen und anderen Organisationen, die sich der Sportförderung widmen, wahrnehmen.
-2 Er kann Beiträge an die Ausbildungskosten leisten.
-Artikel 16
+<sup>2</sup> Für grössere Beträge können die Beiträge in Form von zinslosen Darlehen gewährt werden.
 
-Sportanlagen
+# 3 Finanzielle Bestimmungen
 
-1 Der
+###### Artikel 19 Grundsatz
 
-Kanton und die Gemeinden stellen ihre Schulsportanlagen, soweit
-dies der Schulbetrieb zulässt und soweit dies möglich ist, privaten Sportverbänden und Sportvereinen sowie anderen Organisationen, die sich der
-Sportförderung widmen, zu günstigen Bedingungen für Aktivitäten des Breitensports zur Verfügung. Sportanlagen werden auch während der Ferien zur
-Verfügung gestellt.
-2 Der Kanton legt in Zusammenarbeit mit den Gemeinden und Organisationen, die sich der Sportförderung widmen, die Grundlagen für eine
-zukunftsgerichtete Sportanlagenpolitik fest.
-Artikel 17
+<sup>1</sup> Ausgaben für Massnahmen nach dieser Verordnung gehen grundsätzlich zulasten des Sport-Fonds.
 
-Anschaffung und Vermietung von Sportmaterial
+<sup>2</sup> Ausgenommen davon sind Ausgaben nach Artikel 5 bis 8 sowie solche nach Artikel 12, 16 und 17. Diese werden auf dem ordentlichen Kreditweg bereitgestellt.
 
-1 Der Kanton kann in besonderen Fällen Sportmaterialien zur Vermietung
+###### Artikel 20 Einrichtung und Äufnung des Sport-Fonds
 
-anschaffen.
-Artikel 18
+<sup>1</sup> Unter dem Namen «Sport-Fonds» führt der Kanton eine Spezialfinanzierung nach Artikel 13 der Verordnung über den Finanzhaushalt (RB 3.2111).
 
-Weitere Beiträge
+<sup>2</sup> Dem Sport-Fonds werden zugewiesen:
 
-1 Der Kanton kann weitere Beiträge gewähren, namentlich an die Erstellung
+- a) der vom Regierungsrat bestimmte Anteil der Reinerträge, die die Lotterieveranstalterinnen und ‑veranstalter dem Kanton nach der Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten (RB 70.3911) abliefern
+- b) der von der Sport-Toto-Gesellschaft aus den Sportwetten dem Kanton abgelieferte Anteil
+- c) Schenkungen, Vermächtnisse und andere Zuwendungen Dritter zugunsten des Sports
+- d) die Zinsen des Fondsvermögens
 
-von Sportanlagen oder Anlagenteilen, an den Unterhalt von Sportanlagen,
-an die Anschaffung von Sportgeräten, an kantonale und regionale Sportverbände und an kantonale, regionale und nationale Sportanlässe, die im
-Kanton Uri durchgeführt werden.
-2 Für grössere Beträge können die Beiträge in Form von zinslosen Darlehen
-gewährt werden.
-3. Kapitel:
+<sup>3</sup> Weitere Zuweisungen richten sich nach den finanzrechtlichen Bestimmungen der Kantonsverfassung.
 
-Finanzielle Bestimmungen
+###### Artikel 21 Verfügung über den Sport-Fonds
 
-Artikel 19
+<sup>1</sup> Der Regierungsrat verfügt über den Sport-Fonds. Er kann diese Befugnis ganz oder teilweise der zuständigen Direktion[^2] übertragen.
 
-Grundsatz
+# 4 Organisation
 
-1 Ausgaben für Massnahmen nach dieser Verordnung gehen grundsätzlich
+###### Artikel 22 Sportkommission
 
-zulasten des Sport-Fonds.
-2 Ausgenommen davon sind Ausgaben nach Artikel 5 bis 8 sowie solche
+<sup>1</sup> Der Regierungsrat wählt eine Sportkommission als beratendes Organ. Er regelt die Aufgaben der Sportkommission.
 
-nach Artikel 12, 16 und 17. Diese werden auf dem ordentlichen Kreditweg
-bereitgestellt.
-4
+# 5 Schlussbestimmungen
 
-10.4111
-Artikel 20
+###### Artikel 23 Vollzug
 
-Einrichtung und Äufnung des Sport-Fonds
+<sup>1</sup> Der Regierungsrat vollzieht diese Verordnung in einem Reglement. Er regelt insbesondere die Beitragsvoraussetzungen, die Bemessung der Beiträge und das Beitragsverfahren.
 
-1 Unter dem Namen «Sport-Fonds» führt der Kanton eine Spezialfinanzie-
+###### Artikel 24 Aufhebung bisherigen Rechts
 
-rung nach Artikel 13 der Verordnung über den Finanzhaushalt 6 .
-2 Dem Sport-Fonds werden zugewiesen:
-a) der vom Regierungsrat bestimmte Anteil der Reinerträge, die die
-Lotterieveranstalterinnen und -veranstalter dem Kanton nach der
-Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung
-und Ertragsverwendung von interkantonal oder gesamtschweizerisch
-durchgeführten Lotterien und Wetten 7 abliefern;
-b) der von der Sport-Toto-Gesellschaft aus den Sportwetten dem Kanton
-abgelieferte Anteil;
-c) Schenkungen, Vermächtnisse und andere Zuwendungen Dritter zugunsten des Sports;
-d) die Zinsen des Fondsvermögens.
-3 Weitere Zuweisungen richten sich nach den finanzrechtlichen Bestimmungen der Kantonsverfassung.
-Artikel 21
+<sup>1</sup> Die Verordnung vom 21. Dezember 1972 über die Förderung von Turnen und Sport wird aufgehoben.
 
-Verfügung über den Sport-Fonds
+###### Artikel 25 Inkrafttreten
 
-Der Regierungsrat verfügt über den Sport-Fonds. Er kann diese Befugnis
-ganz oder teilweise der zuständigen Direktion 8 übertragen.
-4. Kapitel:
+<sup>1</sup> Diese Verordnung untersteht dem fakultativen Referendum. Sie tritt am 1. Januar 2007 in Kraft.
 
-Organisation
+AB 06.10.2006
 
-Artikel 22
+# Änderungstabelle - Nach Beschluss
 
-Sportkommission
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 20.09.2006 | 01.01.2007 | Erlass | Erstfassung | AB 06.10.2006 |
+| 21.03.2018 | 01.01.2019 | Titel 2.2.1 | eingefügt | AB 29.03.2018 |
+| 21.03.2018 | 01.01.2019 | Artikel 13a | eingefügt | AB 29.03.2018 |
+| 21.03.2018 | 01.01.2019 | Artikel 13b | eingefügt | AB 29.03.2018 |
 
-Der Regierungsrat wählt eine Sportkommission als beratendes Organ. Er
-regelt die Aufgaben der Sportkommission.
-5. Kapitel:
+# Änderungstabelle - Nach Artikel
 
-Schlussbestimmungen
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 20.09.2006 | 01.01.2007 | Erstfassung | AB 06.10.2006 |
+| Titel 2.2.1 | 21.03.2018 | 01.01.2019 | eingefügt | AB 29.03.2018 |
+| Artikel 13a | 21.03.2018 | 01.01.2019 | eingefügt | AB 29.03.2018 |
+| Artikel 13b | 21.03.2018 | 01.01.2019 | eingefügt | AB 29.03.2018 |
 
-Artikel 23
-
-Vollzug
-
-Der Regierungsrat vollzieht diese Verordnung in einem Reglement. Er regelt
-insbesondere die Beitragsvoraussetzungen, die Bemessung der Beiträge
-und das Beitragsverfahren.
-
-___________
-6
-7
-8
-
-RB 3.2111
-RB 70.3911
-Bildungs- und Kulturdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-
-5
-
-10.4111
-Artikel 24
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 21. Dezember 1972 über die Förderung von Turnen
-und Sport 9 wird aufgehoben.
-Artikel 25
-
-Inkrafttreten
-
-Diese Verordnung untersteht dem fakultativen Referendum. Sie tritt am
-1. Januar 2007 in Kraft.
-
-Im Namen des Landrats
-Der Präsident: Arthur Zwyssig
-Der Kanzleidirektor: Dr. Peter Huber
-
-___________
-9
-
-RB 10.4111
-
-6
+[^1]: Amt für Kultur und Sport; siehe Organisationsreglement (RB 2.3322).
+[^2]: Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
