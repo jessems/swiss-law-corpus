@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/123587/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/123592/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22227"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ leitet und koordiniert das Verfahren.
 § 3. 1 Vor Ablauf der Legislatur erstellt der Regierungsrat einen c. Legislaturbericht
 Legislaturbericht.
 
-1. 10. 18 - 102
+1. 1. 19 - 103
 
 1
 
@@ -138,7 +138,7 @@ laufenden Jahres erforderlichen Korrekturmassnahmen.
 4 Die Staatskanzlei stellt die Berichtsentwürfe der Finanzdirektion
 zur Besonderen Stellungnahme zu.
 
-1. 10. 18 - 102
+1. 1. 19 - 103
 
 3
 
@@ -234,7 +234,7 @@ c. Beziehungspflege mit Regierungen des In- und Auslands,
 d. Mitwirkung bei aussenpolitischen Entscheiden des Bundes im
 Rahmen des Bundesrechts.
 
-1. 10. 18 - 102
+1. 1. 19 - 103
 
 5
 
@@ -322,7 +322,7 @@ des Regierungsrates die Öffentlichkeit.
 Regierungsrates teil.
 3 Sie oder er leitet die Kommunikationsabteilung des Regierungsrates und ist der Staatsschreiberin oder dem Staatsschreiber unterstellt.
 
-1. 10. 18 - 102
+1. 1. 19 - 103
 
 7
 
@@ -412,7 +412,7 @@ Vorstössen, zu Initiativen und zu Ergebnissen von Kommissionsberatungen, ausgen
 d. Erlass, Änderung und Aufhebung von Verordnungen,
 e.35 Vernehmlassungen zu eidgenössischen Verfassungs- und Gesetzesvorlagen,
 
-1. 10. 18 - 102
+1. 1. 19 - 103
 
 9
 
@@ -503,7 +503,7 @@ Vorlage ab, kann auf die Antragsbereinigung verzichtet werden.
 Personalgeschäften, die gemäss Personalrecht das Einvernehmen mit
 dem Personalamt oder dessen Begutachtung erfordern, ist die Finanzdirektion immer zur Antragsbereinigung einzuladen.
 
-1. 10. 18 - 102
+1. 1. 19 - 103
 
 11
 
@@ -601,7 +601,7 @@ tragen die Namen der Regierungspräsidentin oder des Regierungspräsidenten und 
 oder des Staatsschreibers und werden unterzeichnet, soweit sie verwaltungsextern zugestellt werden.
 4 Für die Unterzeichnung von Verträgen kann der Regierungsrat
 besondere Vollmachten erteilen.
-1. 10. 18 - 102
+1. 1. 19 - 103
 
 13
 
@@ -698,7 +698,7 @@ Einheiten aus.
 4 Sie gewährleisten die Aufgabenerfüllung der in ihrem Zuständigkeitsbereich liegenden Anstalten und die zweckmässige Verwendung
 der Mittel von Fonds.
 
-1. 10. 18 - 102
+1. 1. 19 - 103
 
 15
 
@@ -784,7 +784,7 @@ b. in den Aufgabenbereichen gemäss Anhang 3 dieser Verordnung.
 2 Die Direktionsvorsteherin oder der Direktionsvorsteher kann Verwaltungseinheiten und Mitarbeitende ermächtigen, in bestimmten
 Aufgabenbereichen namens der Direktion zu entscheiden.
 
-1. 10. 18 - 102
+1. 1. 19 - 103
 
 17
 
@@ -870,7 +870,7 @@ Regierungsrates und der Staatskanzlei.
 2 Die Mitglieder bezeichnen ihre Stellvertretung.
 3 Vertretungen der obersten kantonalen Gerichte und der Finanzkontrolle werden zu den Sitzungen des Forums eingeladen.
 
-1. 10. 18 - 102
+1. 1. 19 - 103
 
 19
 
@@ -913,13 +913,29 @@ mit denjenigen der Direktionen und der Staatskanzlei.
 3 Sie betreibt ein Monitoring für das kantonale Intranet.
 § 76.43
 
+4. Teil: Aufsicht über die Bezirksverwaltung und die Gemeinden45
+Aufsicht über
+die Bezirksverwaltung
+
+§ 76 a.45 Die Direktion der Justiz und des Innern übt die Aufsicht
+über die administrative und organisatorische Führung der Bezirksverwaltung aus. Sie kann der Bezirksverwaltung Weisungen erteilen.
+
 20
 
 VOG RR
 
 172.11
 
-4. Teil: Schlussbestimmung
+§ 76 b.45 1 Die Direktion der Justiz und des Innern übt die allge- Aufsicht über
+meine Aufsicht über die Gemeinden aus, soweit diese dem Regierungs- die Gemeinden
+rat zusteht.
+2 Sie legt in einer Verwaltungsverordnung fest:
+a. die Mittel der allgemeinen Aufsicht,
+b. die Aufgabenteilung und den Informationsaustausch zwischen den
+Bezirksräten und dem Gemeindeamt.
+3 Die Verwaltungsverordnung bedarf der Genehmigung des Regierungsrates.
+
+5.46 Teil: Schlussbestimmung
 § 77. Diese Verordnung tritt am 1. September 2007 in Kraft.
 
 Inkrafttreten
@@ -950,7 +966,18 @@ seit 1. August 2011.
 seit 1. August 2011.
 15 Aufgehoben durch RRB vom 4. Mai 2011 (OS 66, 425; ABl 2011, 1507). In
 Kraft seit 1. August 2011.
-16 Fassung gemäss RRB vom 15. Juni 2011 (OS 66, 428; ABl 2011, 1810). In Kraft
+2
+
+1. 1. 19 - 103
+
+21
+
+172.11
+16
+
+VOG RR
+
+Fassung gemäss RRB vom 15. Juni 2011 (OS 66, 428; ABl 2011, 1810). In Kraft
 seit 1. August 2011.
 17 Eingefügt durch RRB vom 15. Juni 2011 (OS 66, 428; ABl 2011, 1810). In Kraft
 seit 1. Januar 2012.
@@ -964,18 +991,7 @@ Kraft seit 1. November 2012.
 seit 1. Januar 2013.
 22 Fassung gemäss RRB vom 2. Mai 2012 (OS 67, 491; ABl 2012, 1012). In Kraft
 seit 1. Januar 2013.
-2
-
-1. 10. 18 - 102
-
-21
-
-172.11
-23
-
-VOG RR
-
-Eingefügt durch RRB vom 24. Oktober 2012 (OS 67, 588; ABl 2012-11-02). In
+23 Eingefügt durch RRB vom 24. Oktober 2012 (OS 67, 588; ABl 2012-11-02). In
 Kraft seit 1. Januar 2013.
 24 Eingefügt durch RRB vom 12. Dezember 2012 (OS 68, 107; ABl 2012-12-21).
 In Kraft seit 1. April 2013.
@@ -1004,7 +1020,16 @@ Kraft seit 1. November 2017.
 36 Nummerierung gemäss RRB vom 23. August 2017 (OS 72, 445; ABl 2017-0901). In Kraft seit 1. November 2017.
 37 Eingefügt durch RRB vom 29. Juni 2016 (OS 72, 312; ABl 2016-07-15). In
 Kraft seit 1. Januar 2018.
-38 Fassung gemäss RRB vom 1. Februar 2017 (OS 72, 146; ABl 2017-02-10). In
+
+22
+
+VOG RR
+
+172.11
+
+38
+
+Fassung gemäss RRB vom 1. Februar 2017 (OS 72, 146; ABl 2017-02-10). In
 Kraft seit 1. Januar 2018.
 39 Fassung gemäss RRB vom 22. März 2017 (OS 72, 423; ABl 2017-03-31). In
 Kraft seit 1. Januar 2018.
@@ -1018,12 +1043,18 @@ Kraft seit 1. Juli 2018.
 Kraft seit 1. Juli 2018.
 44 Eingefügt durch RRB vom 6. Juni 2018 (OS 73, 295; ABl 2018-06-15). In Kraft
 seit 1. August 2018.
+45 Eingefügt durch RRB vom 13. Dezember 2017 (OS 73, 528; ABl 2018-11-30).
+In Kraft seit 1. Januar 2019.
+46 Fassung gemäss RRB vom 13. Dezember 2017 (OS 73, 528; ABl 2018-11-30).
+In Kraft seit 1. Januar 2019.
 
-22
+1. 1. 19 - 103
 
-VOG RR
+23
 
 172.11
+
+VOG RR
 
 Anhang 1: Zuständigkeitsbereiche der Direktionen
 (§ 58)
@@ -1053,13 +1084,11 @@ je unter Vorbehalt der Zuständigkeit anderer Direktionen
 22. Rechtsetzungstechnik
 23. Übertretungsstrafrecht und Aufsicht über die Statthalterämter
 
-1. 10. 18 - 102
-
-23
-
-172.11
+24
 
 VOG RR
+
+172.11
 
 B. Sicherheitsdirektion14, 16, 18
 1. Polizei (Kriminal-, Sicherheits-, Verkehrs-, Regional-, Flughafenpolizei)
@@ -1093,8 +1122,6 @@ C. Finanzdirektion32
 12.
 13.
 
-24
-
 Finanz- und Rechnungswesen sowie Finanzcontrolling
 Vermögensverwaltung und Tresorerie
 Steuerwesen und Steuerverwaltung
@@ -1109,9 +1136,13 @@ Personalvorsorge
 Zentrale Beschaffung von Drucksachen und Material
 Querschnittdienstleistungen in den Bereichen Personalwesen und Personalentwicklung, Rechnungswesen, Informatik
 
-VOG RR
+1. 1. 19 - 103
+
+25
 
 172.11
+
+VOG RR
 
 D. Volkswirtschaftsdirektion11, 32
 1.
@@ -1145,17 +1176,16 @@ AVIG)
 19. Weiterbildungs- und Beschäftigungsprogramme für Personen ohne AVIGAnspruch (EG AVIG)
 20. Vollzug der Heimarbeitsgesetzgebung des Bundes
 21. Fachstelle für Selbstständigkeit
-1. 10. 18 - 102
+26
 
-25
+VOG RR
 
-172.11
 22.
 23.
 24.
 25.
 
-VOG RR
+172.11
 
 Wohnbauförderung
 Wirtschaftliche Landesversorgung
@@ -1197,8 +1227,6 @@ F. Bildungsdirektion32
 9.
 10.
 
-26
-
 Bildungswesen, einschliesslich Planung, Controlling und Aufsicht
 Bildungsplanung, -monitoring und -statistik
 Unterrichts- und Beitragswesen in den Bereichen Volksschule, Mittelschulen
@@ -1211,9 +1239,13 @@ Berufs-, Studien- und Laufbahnberatung
 Ausbildungsbeiträge (Stipendien und Darlehen)
 Entwicklung, Produktion und Vertrieb von Lehrmitteln
 
-VOG RR
+1. 1. 19 - 103
+
+27
 
 172.11
+
+VOG RR
 
 G. Baudirektion
 1.11 Strasseninfrastruktur (Projektierung und Realisierung; Werterhaltung; Betrieb
@@ -1248,13 +1280,11 @@ Beiträge)
 28.31 Bergregal
 29.31 Aufsicht über das Zweitwohnungswesen
 
-1. 10. 18 - 102
-
-27
-
-172.11
+28
 
 VOG RR
+
+172.11
 
 Anhang 2: Gliederung der Direktionen
 (§ 59)
@@ -1286,12 +1316,11 @@ d. Amt für Militär und Zivilschutz
 e. Sozialamt
 f.21 Sportamt
 
-28
+1. 1. 19 - 103
 
-VOG RR
+29
 
 172.11
-
 2.2 Weitere Verwaltungseinheiten 22
 a. Passbüro
 b.11 Eichämter
@@ -1313,11 +1342,14 @@ b. Amt für Verkehr
 4.2 Administrativ angegliederte Einheiten
 a. Zürcher Verkehrsverbund ZVV
 
-1. 10. 18 - 102
+30
 
-29
+VOG RR
+
+VOG RR
 
 172.11
+
 5. Gesundheitsdirektion11, 12
 5.1 Verwaltungseinheiten mit Amtsstruktur32
 a. Psychiatrische Universitätsklinik Zürich
@@ -1348,9 +1380,9 @@ f. Amt für Landschaft und Natur
 7.2 Weitere Verwaltungseinheiten
 a.32 Koordination Bau und Umwelt
 
-30
+1. 1. 19 - 103
 
-VOG RR
+31
 
 172.11
 
@@ -1408,18 +1440,15 @@ Verordnungen
 4. Volkswirtschaftsdirektion11
 4.1 Amt für Wirtschaft und Arbeit
 
-1. 10. 18 - 102
+32
 
 Gesamter Aufgabenbereich, einschliesslich
 Anordnungen betreffend die Erwerbstätigkeit
 kontrollpflichtiger Ausländerinnen und Ausländer.
 
-31
-
 172.11
 
 VOG RR
-
 Verwaltungseinheit
 
 Sachbereiche mit Entscheidungskompetenz
@@ -1485,7 +1514,7 @@ personalrechtlichen Anordnungen.
 
 6.3 Volksschulamt
 
-32
+1. 1. 19 - 103
 
 Anordnungen im Vollzug des Fachhochschulgesetzes.
 Gesamter Aufgabenbereich der Mittelschulen
@@ -1497,11 +1526,12 @@ b. Anordnungen beim Vollzug von § 12
 des Gesetzes über die Pädagogische
 Hochschule Zürich vom 25. Oktober 1999,
 
-172.11
+33
 
-VOG RR
+172.11
 Verwaltungseinheit
 
+VOG RR
 Sachbereiche mit Entscheidungskompetenz
 im eigenen Namen
 c.
@@ -1531,7 +1561,7 @@ b. Aufsicht über die Adoptionsvermittlung.
 7.231 Amt für Abfall, Wasser, Energie
 und Luft
 
-1. 10. 18 - 102
+34
 
 a. Anordnungen im Bereich Bodenschutz,
 b. Anordnungen im Bereich Direktzahlungen,
@@ -1540,5 +1570,3 @@ Entscheide über Einsprachen gegen den
 Pachtzins für Grundstücke.
 Anordnungen im Bereich Luftreinhaltung,
 soweit der Kanton zuständig ist.
-
-33
