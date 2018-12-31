@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/607"
 title: "Verordnung vom 5. September 2012 über die Mengenangabe im Offenverkauf und auf Fertigpackungen (Mengenangabeverordnung, MeAV)"
 short: "MeAV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/607/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-607-20130101-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/607/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-607-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ im Offenverkauf und auf Fertigpackungen
 941.204
 
 (Mengenangabeverordnung, MeAV)
-vom 5. September 2012 (Stand am 1. Januar 2013)
+vom 5. September 2012 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 13 Absatz 3, 14 Absätze 2–4, 18 Absatz 2 und 19
@@ -51,11 +51,10 @@ a.
 
 Fertigpackungen mit einer Nennfüllmenge von weniger als 5 g oder 5 ml;
 
-b.
-
-Fertigpackungen von Arzneimitteln der Abgabekategorien A, B und C nach
-den Artikeln 23–25 der Arzneimittelverordnung vom 17. Oktober 20013;
-
+b.3 Fertigpackungen von Arzneimitteln der Abgabekategorien A und B nach den
+Artikeln 41 und 42 der Arzneimittelverordnung vom 21. September 20184
+sowie der Abgabekategorie C nach Artikel 25 der Arzneimittelverordnung
+vom 17. Oktober 20015;
 c.
 
 Waren, die gratis oder als Zugabe zur eigentlichen Leistung abgegeben werden;
@@ -64,7 +63,25 @@ d.
 
 Tinten- und Tonerpatronen für Drucker.
 
+AS 2012 5275
+1
+SR 941.20
+2
+SR 946.51
+3
+Fassung gemäss Anhang 8 Ziff. II 5 der Arzneimittel-Bewilligungsverordnung vom
+14. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5029).
+4
+SR 812.212.21
+5
+AS 2001 3420
+
+1
+
+941.204
 Art. 2
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Begriffe
 
@@ -72,20 +89,6 @@ In dieser Verordnung bedeuten:
 a.
 
 messbare Ware: Ware, deren Verkaufspreis in Abhängigkeit von der verkauften Menge berechnet wird;
-
-AS 2012 5275
-1
-SR 941.20
-2
-SR 946.51
-3
-SR 812.212.21
-
-1
-
-941.204
-
-Handel
 
 b.
 
@@ -156,15 +159,9 @@ Mengenangabe
 
 1 Die Mengenangabe muss in gesetzlichen Einheiten nach der Einheitenverordnung
 
-vom 23. November 19944 oder durch Angabe der Stückzahl erfolgen.
-2 Die Mengenangabe muss genau sein. Sie darf keine Mengenbereiche und Aus-
+vom 23. November 19946 oder durch Angabe der Stückzahl erfolgen.
 
-drücke wie «ca.» enthalten.
-3 Wird eine Mindestmenge angegeben, so muss sie in jedem einzelnen Fall erreicht
-
-werden. Es muss erkennbar sein, dass die Mindestmenge angegeben wird.
-
-4
+6
 
 2
 
@@ -174,6 +171,12 @@ Mengenangabeverordnung
 
 941.204
 
+2 Die Mengenangabe muss genau sein. Sie darf keine Mengenbereiche und Aus-
+
+drücke wie «ca.» enthalten.
+3 Wird eine Mindestmenge angegeben, so muss sie in jedem einzelnen Fall erreicht
+
+werden. Es muss erkennbar sein, dass die Mindestmenge angegeben wird.
 4 Die Mengenangabe darf zusätzlich zur Mengenangabe nach Absatz 1 in nicht
 
 metrischen Einheiten erfolgen, die im Ausland üblich sind.
@@ -187,7 +190,7 @@ Abmessen der Menge
 
 der Konsumentin oder des Konsumenten oder von dieser oder diesem selbst mit
 Messmitteln abgemessen werden, die den Anforderungen der Messmittelverordnung
-vom 15. Februar 20065 und den entsprechenden Ausführungsbestimmungen des
+vom 15. Februar 20067 und den entsprechenden Ausführungsbestimmungen des
 EJPD genügen.
 2 Das EJPD kann Ausnahmen vorsehen, namentlich für Waren, die üblicherweise
 
@@ -198,7 +201,7 @@ Prüfung der Mengenangabe von teilweise verpackten Waren
 
 Wer teilweise verpackte Waren anbietet, die in Abwesenheit der Konsumentin oder
 des Konsumenten abgefüllt werden, muss der Konsumentin oder dem Konsumenten
-am Verkaufsort ermöglichen, mit einem geeigneten Messmittel, das den Anforderungen der Messmittelverordnung vom 15. Februar 20066 und den entsprechenden
+am Verkaufsort ermöglichen, mit einem geeigneten Messmittel, das den Anforderungen der Messmittelverordnung vom 15. Februar 20068 und den entsprechenden
 Ausführungsbestimmungen des EJPD genügt, die Menge zu prüfen oder prüfen zu
 lassen.
 Art. 7
@@ -216,16 +219,12 @@ Veranstaltungen
 
 Restaurationsbetrieben, Take-Aways und ähnlichen Einrichtungen sowie an
 öffentlichen Veranstaltungen dürfen offen ausgeschenkte Getränke nur in Schankgefässen abgegeben werden, die den Anforderungen der Messmittelverordnung vom
-15. Februar 20067 und den entsprechenden Ausführungsbestimmungen des EJPD
+15. Februar 20069 und den entsprechenden Ausführungsbestimmungen des EJPD
 genügen. Ausgenommen sind Heissgetränke, Cocktails und mit Wasser angesetzte
 oder mit Eis vermischte Getränke.
-2 Keine Mengenangabe ist erforderlich für Speisen, die in Restaurationsbetrieben,
-
-Take-Aways und ähnlichen Einrichtungen sowie an öffentlichen Veranstaltungen
-serviert oder zur Selbstbedienung angeboten, zum Mitnehmen verkauft oder ausgeliefert werden.
-5
-6
 7
+8
+9
 
 SR 941.210
 SR 941.210
@@ -235,8 +234,12 @@ SR 941.210
 
 941.204
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
+2 Keine Mengenangabe ist erforderlich für Speisen, die in Restaurationsbetrieben,
+
+Take-Aways und ähnlichen Einrichtungen sowie an öffentlichen Veranstaltungen
+serviert oder zur Selbstbedienung angeboten, zum Mitnehmen verkauft oder ausgeliefert werden.
 3 Wer nach Absatz 2 Speisen zur Selbstbedienung anbietet und dafür einen Grund-
 
 preis angibt, muss zur Bestimmung des Gewichts Waagen einsetzen, die den Anforderungen der Messmittelverordnung vom 15. Februar 2006 und den entsprechenden
@@ -250,8 +253,7 @@ Mengenangaben an Warenautomaten
 2 Bei
 
 Ausschankautomaten müssen die Schankgefässe oder die Automaten den
-Anforderungen der Messmittelverordnung vom 15. Februar 20068 und den entsprechenden Ausführungsbestimmungen des EJPD genügen.
-
+Anforderungen der Messmittelverordnung vom 15. Februar 200610 und den entsprechenden Ausführungsbestimmungen des EJPD genügen.
 3 Die Absätze 1 und 2 sind nicht anwendbar auf Getränke, die im Automaten mit
 
 Wasser angesetzt werden, wie Kaffee.
@@ -283,22 +285,26 @@ zahl angegeben werden darf.
 5 Wird die Nennfüllmenge mehrfach angegeben, wie nach Gewicht und nach Volu-
 
 men, so muss jede Angabe den Anforderungen dieser Verordnung genügen.
+
+10
+
+4
+
+SR 941.210
+
+Mengenangabeverordnung
+
 Art. 11
+
+941.204
 
 Aufschriften
 
 1 Fertigpackungen müssen mit folgenden Aufschriften versehen werden:
 
 a.
-8
-
-4
 
 Nennfüllmenge;
-
-SR 941.210
-
-Mengenangabeverordnung
 
 b.
 
@@ -307,8 +313,6 @@ Sachbezeichnung der Ware, auf die sich die Mengenangabe bezieht;
 c.
 
 verantwortlicher Hersteller oder Importeur.
-
-941.204
 
 2 Bei Fertigpackungen mit einer Mengenangabe nach Gewicht oder Volumen muss
 
@@ -345,7 +349,7 @@ Art. 12
 
 Konformitätskennzeichen
 
-Werden die Anforderungen nach der Richtlinie 76/211/EWG9 erfüllt, so darf auf
+Werden die Anforderungen nach der Richtlinie 76/211/EWG11 erfüllt, so darf auf
 Fertigpackungen gleicher Nennfüllmenge das europäische Konformitätskennzeichen
 nach Anhang 1 angebracht werden.
 
@@ -359,10 +363,7 @@ Mehrfachpackungen
 1 Besteht eine Mehrfachpackung aus nicht zum Einzelverkauf bestimmten Packun-
 
 gen derselben Ware, so ist die gesamte Nennfüllmenge anzugeben.
-2 Besteht eine Mehrfachpackung aus nicht zum Einzelverkauf bestimmten Packun-
-
-gen mit verschiedenartigen Waren oder sind in einer Mehrfachpackung verschiedenartige Waren gesondert abgefüllt, so sind auf der Mehrfachpackung die Nennfüllmengen der einzelnen Waren anzugeben.
-9
+11
 
 Richtlinie des Rates vom 20. Jan. 1976 zur Angleichung der Rechtsvorschriften der
 Mitgliedstaaten über die Abfüllung bestimmter Erzeugnisse nach Gewicht oder Volumen
@@ -374,8 +375,11 @@ durch Richtlinie 2007/45/EG des Europäischen Parlaments und des Rates vom
 
 941.204
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
+2 Besteht eine Mehrfachpackung aus nicht zum Einzelverkauf bestimmten Packun-
+
+gen mit verschiedenartigen Waren oder sind in einer Mehrfachpackung verschiedenartige Waren gesondert abgefüllt, so sind auf der Mehrfachpackung die Nennfüllmengen der einzelnen Waren anzugeben.
 3 Besteht eine Mehrfachpackung aus Packungen mit für den Einzelverkauf genügen-
 
 den Mengenangaben, so ist auf der Mehrfachpackung zusätzlich eine der folgenden
@@ -412,7 +416,7 @@ Art. 15
 Fertigpackungen von Wein und Spirituosen
 
 Die Nennfüllmenge von Fertigpackungen von Wein und Spirituosen richtet sich
-nach der Richtlinie 2007/45/EG10, wenn:
+nach der Richtlinie 2007/45/EG12, wenn:
 a.
 
 sie in der Europäischen Union in Verkehr gebracht werden;
@@ -436,18 +440,9 @@ cker oder Salz, Essig sowie bei Obst und Gemüse Frucht- und Gemüsesäfte.
 der Nennfüllmenge und in mindestens gleicher Schriftgrösse anzugeben. Wird
 zusätzlich das Behältnisvolumen angegeben, so muss dieses in der Einheit Milliliter
 wie folgt angegeben werden:
-
-10
+12
 
 6
-
-a.
-
-eingerahmt in ein Rechteck, jedoch ohne die Abkürzung ml; oder
-
-b.
-
-mit der Abkürzung ml, jedoch ohne Rechteck.
 
 Richtlinie 2007/45/EG des Europäischen Parlaments und des Rates vom 5. Sept. 2007 zur
 Festlegung von Nennfüllmengen für Erzeugnisse in Fertigpackungen, zur Aufhebung der
@@ -457,6 +452,14 @@ Richtlinien 75/106/EWG und 80/232/EWG des Rates und zur Änderung der Richtlinie
 941.204
 
 Mengenangabeverordnung
+
+a.
+
+eingerahmt in ein Rechteck, jedoch ohne die Abkürzung ml; oder
+
+b.
+
+mit der Abkürzung ml, jedoch ohne Rechteck.
 
 Art. 17
 
@@ -512,8 +515,6 @@ Gramm oder Milliliter
 300–500
 500–1000
 1 000–10 000
-10 000–15 000
-15 000–50 000
 
 Zulässige Minusabweichung
 in % von Qn
@@ -527,8 +528,6 @@ in g oder ml
 3
 –
 1,5
-–
-1
 
 –
 4,5
@@ -537,14 +536,28 @@ in g oder ml
 –
 15
 –
-150
-–
-
 7
 
 941.204
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
+Nennfüllmenge Qn in
+Gramm oder Milliliter
+
+10 000–15 000
+15 000–50 000
+
+Zulässige Minusabweichung
+in % von Qn
+
+in g oder ml
+
+–
+1
+
+150
+–
 
 4 Die
 
@@ -598,6 +611,9 @@ Füllmengen von Fertigpackungen von Waren mit Abtropfgewicht
 1 Nach Abtropfgewicht gekennzeichnete Fertigpackungen gleicher Nennfüllmenge
 
 müssen zur Zeit des erstmaligen Inverkehrbringens folgende Anforderungen erfüllen:
+
+8
+
 a.
 
 Das tatsächliche Abtropfgewicht darf im Mittel nicht kleiner sein als das angegebene Abtropfgewicht.
@@ -609,7 +625,11 @@ sein, dass bei einer behördlichen Kontrolle nach Artikel 35 höchstens eine
 Fertigpackung die zulässige Minusabweichung nach Artikel 19 Absatz 3 um
 mehr als das Zweifache überschreitet.
 
+Mengenangabeverordnung
+
 c.
+
+941.204
 
 Keine Fertigpackung darf die zulässige Minusabweichung nach Artikel 19
 Absatz 3 um mehr als den Faktor 2,5 überschreiten.
@@ -618,13 +638,6 @@ Absatz 3 um mehr als den Faktor 2,5 überschreiten.
 
 um mehr als den Faktor 2,5 überschreitet, dürfen nur mit korrigierter Mengenangabe
 in Verkehr gebracht werden.
-
-8
-
-Mengenangabeverordnung
-
-941.204
-
 3 Das EJPD regelt:
 
 a.
@@ -654,7 +667,7 @@ a.
 
 bei ihrem ersten Inverkehrbringen in einem Mitgliedstaat des Europäischen
 Wirtschaftsraums, wenn sie mit dem Zeichen nach Artikel 3 der Richtlinie
-76/211/EWG11 versehen worden sind;
+76/211/EWG13 versehen worden sind;
 
 b.
 
@@ -688,7 +701,7 @@ Für Behälter mit einer Nennfüllmenge von mehr als 5 kg ist eine Minusabweichu
 
 gewicht als Taragewicht.
 
-11
+13
 
 Siehe Fussnote zu Art. 12.
 
@@ -696,7 +709,7 @@ Siehe Fussnote zu Art. 12.
 
 941.204
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 4. Abschnitt:
 Füllmengen von Fertigpackungen ungleicher Nennfüllmenge
@@ -847,7 +860,7 @@ Mindesthöhen:
 
 941.204
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 a.
 
@@ -895,7 +908,7 @@ packung stimmt.
 2 Verwenden Hersteller in der Schweiz für die Prüfung Messmittel, so müssen diese
 
 für den vorgesehenen Verwendungszweck geeignet sein und den Anforderungen der
-Messmittelverordnung vom 15. Februar 200612 und den entsprechenden Ausführungsbestimmungen des EJPD genügen.
+Messmittelverordnung vom 15. Februar 200614 und den entsprechenden Ausführungsbestimmungen des EJPD genügen.
 3 Die Prüfung kann stichprobenweise erfolgen.
 4 Wird die Füllmenge nicht gemessen, so muss der Hersteller auf andere Weise dafür
 
@@ -907,7 +920,7 @@ Garantien verfügt, um seine Verantwortung wahrnehmen zu können.
 6 Bei Waren, deren Menge nach Volumen angegeben ist, ist eine Prüfung nicht
 
 nötig, wenn bei der Herstellung der Fertigpackungen Massbehältnis-Flaschen verwendet und ordnungsgemäss gefüllt werden, die den Anforderungen nach den Artikeln 28–31 genügen.
-12
+14
 
 12
 
@@ -978,8 +991,7 @@ die Massbehältnis-Flaschen in die Schweiz einführt; oder
 
 c.
 
-auf einer anderen Stufe des Handels, wenn Kontrollen nach Buchstabe a
-oder b nicht durchführbar sind.
+auf einer anderen Stufe des Handels, wenn Kontrollen nach Buchstabe a oder b nicht durchführbar sind.
 
 2 Die
 
@@ -1000,7 +1012,7 @@ mindestens einmal jährlich:
 3.
 b.
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 bei Herstellern, die Fertigpackungen überwiegend für den Handel herstellen,
 bei Personen nach Absatz 1 Buchstabe b,
@@ -1045,23 +1057,23 @@ b.
 
 Fertigpackungen und Massbehältnis-Flaschen die in dieser Verordnung vorgeschriebenen Aufschriften aufweisen.
 
-Art. 3713
+Art. 3715
 
 Gebühren
 
 Die Erhebung der Gebühren für Kontrollen nach den Artikeln 35 und 36 richtet sich
-nach der Eichgebührenverordnung vom 23. November 200514 und nach der Verordnung vom 5. Juli 200615 über die Gebühren des Eidgenössischen Instituts für Metrologie.
+nach der Eichgebührenverordnung vom 23. November 200516 und nach der Verordnung vom 5. Juli 200617 über die Gebühren des Eidgenössischen Instituts für Metrologie.
 
 7. Kapitel: Schlussbestimmungen
 Art. 38
 
 Aufhebung bisherigen Rechts
 
-Die Deklarationsverordnung vom 8. Juni 199816 wird aufgehoben.
-13
-14
+Die Deklarationsverordnung vom 8. Juni 199818 wird aufgehoben.
 15
 16
+17
+18
 
 14
 
@@ -1080,7 +1092,7 @@ Art. 39
 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…17
+…19
 Art. 40
 
 Übergangsbestimmungen
@@ -1100,7 +1112,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
-17
+19
 
 Die Änderungen können unter AS 2012 5275 konsultiert werden.
 
@@ -1108,17 +1120,17 @@ Die Änderungen können unter AS 2012 5275 konsultiert werden.
 
 941.204
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Anhang 1
 (Art. 12)
 
 Konformitätskennzeichen
 Das folgende Konformitätskennzeichen wird in Artikel 3 und Anhang I Ziffer 3.3
-der Richtlinie 76/211/EWG18 und in Anhang II der Richtlinie 2009/34/EG19 festgelegt. Die Abbildung dient nur der Information.
+der Richtlinie 76/211/EWG20 und in Anhang II der Richtlinie 2009/34/EG21 festgelegt. Die Abbildung dient nur der Information.
 
-18
-19
+20
+21
 
 16
 
@@ -1133,13 +1145,13 @@ Anhang 2
 (Art. 31)
 
 Sonderzeichen für Massbehältnis-Flaschen
-Das folgende Sonderzeichen wird in Artikel 2 der Richtlinie 75/107/EWG20 und in
-Anhang I Ziffer 3.3 der Richtlinie 2009/34/EG21 festgelegt. Die Abbildung dient nur
+Das folgende Sonderzeichen wird in Artikel 2 der Richtlinie 75/107/EWG22 und in
+Anhang I Ziffer 3.3 der Richtlinie 2009/34/EG23 festgelegt. Die Abbildung dient nur
 der Information.
 
-20
+22
 
-21
+23
 
 Richtlinie 75/107/EWG des Rates vom 19. Dez. 1974 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Flaschen als Massbehältnisse, ABl. L 42 vom
 15.2.1975, S. 14
@@ -1149,13 +1161,14 @@ Siehe Fussnote zu Anhang 1.
 
 941.204
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Anhang 3
 (Art. 35)
 
 Behördliche Kontrolle von Fertigpackungen gleicher
 Nennfüllmenge
+
 1
 
 Symbole
@@ -1170,8 +1183,6 @@ SF(n)
 cT(n)
 N+(n)
 
-2
-
 Nennfüllmenge
 Füllmenge
 zulässige Minusabweichung nach Artikel 19 Absatz 3
@@ -1183,6 +1194,8 @@ algebraische Summe der gemessenen Abweichungen F für n Fertigpackungen
 höchstzulässige Anzahl Fertigpackungen, deren Minusabweichung grösser als T sein darf, in Abhängigkeit von n
 Mindestanzahl Fertigpackungen aus n, deren Abweichung F grösser oder
 gleich 0 sein soll
+
+2
 
 Ort und Zeitpunkt der Stichprobenprüfung
 
@@ -1217,7 +1230,7 @@ und am gleichen Ort hergestellt wurden.
 313
 
 Hersteller und andere Personen, bei denen eine Kontrolle stattfindet, haben
-der Kontrollperson unaufgefordert alle Orte zu zeigen, an denen die zu prüfenden Fertigpackungen hergestellt oder gelagert werden. Bei dichter Stape-
+der Kontrollperson unaufgefordert alle Orte zu zeigen, an denen die zu prü-
 
 18
 
@@ -1225,7 +1238,7 @@ Mengenangabeverordnung
 
 941.204
 
-lung der Fertigpackungen ist ein Stapelplan vorzulegen, um die Auswahl
+fenden Fertigpackungen hergestellt oder gelagert werden. Bei dichter Stapelung der Fertigpackungen ist ein Stapelplan vorzulegen, um die Auswahl
 nach dem Zufallsprinzip zu gewährleisten.
 32
 
@@ -1290,34 +1303,35 @@ Hersteller und andere Personen, bei denen eine Kontrolle stattfindet, müssen
 der Kontrollperson, falls erforderlich, die notwendige technische Hilfe leisten.
 
 5
-51
 
 Bestimmung der Füllmengen
+
+51
+
 Zur Bestimmung der Füllmenge der Fertigpackung wird, wenn möglich, das
 Bruttogewicht gemessen, damit möglichst wenig Fertigpackungen zerstört
 werden. Dabei darf die Tara nur verwendet werden, wenn eine der folgenden
 Bedingungen erfüllt ist:
 a. Der erste gemessene Einzelwert der Tara ist nicht grösser als 30 Prozent von T; in diesem Fall entspricht die massgebende Tara diesem einzelnen Tarawert.
-
 19
 
 941.204
 b.
 
-52
-
-6
-
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Die Differenz zwischen dem kleinsten und dem grössten der fünf ersten
 gemessenen Einzelwerte der Tara ist nicht grösser als 40 Prozent von T;
 in diesem Fall entspricht die massgebende Tara dem Mittelwert aus diesen fünf Werten.
 
+52
+
 Kann nicht durch Messung des Bruttogewichts vorgegangen werden, so
 wird:
 a. bei nach Gewicht gekennzeichneten Füllmengen das Nettogewicht gemessen;
 b. bei nach Volumen gekennzeichneten Füllmengen entweder das Nettogewicht oder das Nettovolumen gemessen.
+
+6
 
 Ablauf der Prüfung
 
@@ -1373,14 +1387,15 @@ die in dieser Verordnung vorgeschriebenen Aufschriften aufweisen.
 
 20
 
-941.204
-
 Mengenangabeverordnung
 
-7
+941.204
 
+7
 Prüfungsergebnis und Verfahren bei Nichtkonformität
-des Loses
+Loses
+
+des
 
 71
 
@@ -1492,7 +1507,7 @@ N+(n)
 b.
 c.
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Anzahl schon geprüfter
 Fertigpackungen, n
@@ -1576,6 +1591,7 @@ Anhang 4
 (Art. 35)
 
 Behördliche Kontrolle von Massbehältnis-Flaschen
+
 1
 
 Stichprobenentnahme
@@ -1618,13 +1634,13 @@ Sie werden anschliessend erneut gewogen.
 
 24
 
-Die Kontrolle ist mit einer geeigneten Waage vorzunehmen, die den Anforderungen der Messmittelverordnung vom 15. Februar 200622 und den entsprechenden Ausführungsbestimmungen des EJPD genügt.
+Die Kontrolle ist mit einer geeigneten Waage vorzunehmen, die den Anforderungen der Messmittelverordnung vom 15. Februar 200624 und den entsprechenden Ausführungsbestimmungen des EJPD genügt.
 
 25
 
 Die Unsicherheit in der Messung des Volumens darf höchstens 1/5 der Fehlergrenzen für das Nennvolumen der Massbehältnis-Flaschen betragen.
 
-22
+24
 
 SR 941.210
 
@@ -1632,27 +1648,30 @@ SR 941.210
 
 941.204
 
-3
-31
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-Handel
+3
 
 Auswertung der Ergebnisse
-Zu berechnen sind:
-a. der Mittelwert 𝑥̅ nach der folgenden Formel, wobei 𝑥𝑖 die jeweils gemessenen Volumen der 35 Massbehältnis-Flaschen der Stichprobe darstellt:
 
-𝑥̅ =
+31
+
+Zu berechnen sind:
+a. der Mittelwert ̅ nach der folgenden Formel, wobei
+die jeweils gemessenen Volumen der 35 Massbehältnis-Flaschen der Stichprobe darstellt:
+
+̅=
 b.
 
 32
 
 ∑35
-𝑖=1 𝑥𝑖
+=1
 
 die Standardabweichung s der gemessenen Volumen der Stichprobe
 nach folgender Formel:
 
-𝑠=
+=
 c.
 
 1
@@ -1661,9 +1680,8 @@ c.
 1
 34
 
-2
 ∗ ∑35
-𝑖=1(𝑥𝑖 − 𝑥̅ )
+=1(
 
 die obere Toleranzgrenze TO (Summe aus dem Nennvolumen und der
 Fehlergrenze für dieses Volumen) sowie die untere Toleranzgrenze TU
@@ -1673,8 +1691,10 @@ Volumen).
 Das Los wird als konform angesehen, wenn die Werte für den Mittelwert
 und die Standardabweichung gleichzeitig folgende drei Ungleichungen erfüllen:
 
-𝑥̅ + 1.57 ∗ 𝑠 ≤ TO
-𝑥̅ − 1.57 ∗ 𝑠 ≥ TU
-𝑠 ≤ 0.266 ∗ (TO − TU )
+̅ + 1.57 ∗ ≤ TO
+̅ − 1.57 ∗ ≥ TU
+≤ 0.266 ∗ (TO − TU )
 
 24
+
+− ̅ )2
