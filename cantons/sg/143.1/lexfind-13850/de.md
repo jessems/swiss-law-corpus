@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.1"
 title: "Personalgesetz"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/143.1/versions/2219/show_as_json"
+version: "2019-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/143.1/versions/2504/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13850"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Personalgesetz
 
 (PersG)
 
-vom 25.01.2011 (Stand 01.06.2017)
+vom 25.01.2011 (Stand 01.01.2019)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -466,6 +466,11 @@ als Gesetz:[^2]
 
 <sup>1</sup> Die für den Vollzug dieses Erlasses zuständigen Stellen bearbeiten Personendaten der Mitarbeiterinnen und Mitarbeiter, soweit diese für das Arbeitsverhältnis notwendig und geeignet sind.
 
+<sup>1<sup>bis</sup></sup> Im Auftrag der für den Vollzug dieses Erlasses zuständigen Stellen können Personendaten sowie besonders schützenswerte Personendaten und Persönlichkeitsprofile bearbeitet werden, wenn dies:\*
+
+- a) zur Sicherstellung der ordnungsgemässen Aktenführung unentbehrlich ist und
+- b) durch Personen erfolgt, die mit der Sicherstellung der ordnungsgemässen Aktenführung betraut sind.
+
 <sup>2</sup> Sie sind berechtigt, den im Versicherungsverhältnis mit dem Kanton stehenden Versicherungsgesellschaften die für die Bearbeitung der Versicherungsfälle notwendigen Personendaten bekannt zu geben.
 
 ###### Art. 57 b) von Bewerberinnen und Bewerbern
@@ -825,6 +830,7 @@ nGS 47–31
 | Ingress | geändert | 2015-003 | 18.11.2014 | 18.11.2014 |
 | Art. 10 | geändert | 47-44 | 31.01.2012 | *keine Angabe* |
 | Art. 52, Abs. 2 | eingefügt | 2016-039 | 04.08.2015 | 01.06.2016 |
+| Art. 56, Abs. 1<sup>bis</sup> | eingefügt | 2019-003 | 20.11.2018 | 01.01.2019 |
 | Art. 67, Abs. 1 | geändert | 2015-003 | 18.11.2014 | 18.11.2014 |
 | Art. 74, Abs. 1, a) | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 74, Abs. 1, b) | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
@@ -854,6 +860,7 @@ nGS 47–31
 | 31.01.2017 | 01.06.2017 | Art. 85, Abs. 1 | geändert | 2017-032 |
 | 31.01.2017 | 01.06.2017 | Art. 85, Abs. 2 | geändert | 2017-032 |
 | 31.01.2017 | 01.06.2017 | Art. 89, Abs. 1, d) | geändert | 2017-032 |
+| 20.11.2018 | 01.01.2019 | Art. 56, Abs. 1<sup>bis</sup> | eingefügt | 2019-003 |
 
 [^1]: ABl 2010, 1585 ff.
 [^2]: Abgekürzt PersG. Vom Kantonsrat erlassen am 1. Dezember 2010; nach unbenützter Referendumsfrist rechtsgültig geworden am 25. Januar 2011; die Änderung von Art. 28 des Gemeindegesetzes in Art. 93 in Vollzug ab 1. Januar 2011, Art. 47 in Vollzug ab 1. Januar 2013, übrige Bestimmungen in Vollzug ab 1. Juni 2012.
