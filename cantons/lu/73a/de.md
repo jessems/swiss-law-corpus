@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/60045/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/60048/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11355"
 format: "pdf"
 ---
@@ -13,10 +13,11 @@ Nr. 73a
 Besoldungsverordnung
 für das Staatspersonal
 (BVO)
-vom 24. September 2002 (Stand 1. Januar 2016)
+vom 24. September 2002 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 25 Absatz 4, 27, 32, 35, 37 Absatz 2, 38, 41, 42 Absatz 2 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 20011,
+gestützt auf die §§ 25 Absätze 4 und 6, 27, 32, 35, 37 Absatz 2, 38, 41, 42 Absatz 2 und
+81 Absatz 1 des Personalgesetzes vom 26. Juni 20011,
 auf Antrag des Finanzdepartementes, *
 beschliesst:
 
@@ -636,22 +637,16 @@ bis zum 45. Altersjahr: einen bis sechs Monatslöhne,
 b.
 vom 46. bis 50. Altersjahr beziehungsweise ab dem 40. Altersjahr bei wenigstens
 15 Dienstjahren: zwei bis neun Monatslöhne,
-c.
-ab dem 51. Altersjahr: drei bis zwölf Monatslöhne.
+c. * ab dem 51. Altersjahr: drei bis 13 Monatslöhne, wobei sie nicht mehr Monatslöhne betragen darf, als das Arbeitsverhältnis bis zur Beendigung aus Altersgründen
+gemäss § 22 Absatz 1 des Personalgesetzes noch gedauert hätte.
 2
-In Ausnahmefällen kann die oberste Verwaltungsbehörde des Gemeinwesens vor Erreichen des 51. Altersjahres eine Abfindung von bis zu zwölf Monatslöhnen zusprechen.
+In Ausnahmefällen kann die oberste Verwaltungsbehörde des Gemeinwesens vor Erreichen des 51. Altersjahres eine Abfindung von bis zu 13 Monatslöhnen zusprechen. *
 1
 
 3
 
 Die Ausrichtung einer Abfindung ist ausgeschlossen, wenn der oder dem wegen dauernder Arbeitsunfähigkeit entlassenen Angestellten keine Entschädigung gemäss § 24
 der Personalverordnung ausgerichtet wird. *
-
-§ 33 *
-
-Dienstaltersgeschenk
-Bei Teilzeitbeschäftigung besteht ein anteilmässiger Anspruch auf das Dienstaltersgeschenk.
-1
 
 6
 
@@ -663,6 +658,23 @@ der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kra
 
 Nr. 73a
 
+§ 32a *
+
+Rückforderung der Abfindung
+Wird während der Abfindungsdauer ein neues Erwerbseinkommen beim Kanton oder
+bei den öffentlichen Schulen des Kantons und der Gemeinden erzielt, wird die Abfindung um dieses gekürzt. Davon ausgenommen sind Anstellungen, die maximal vier Wochen dauern.
+1
+
+2
+
+Die Angestellten sind verpflichtet, das neue Erwerbseinkommen umgehend der Dienststelle Personal oder gegebenenfalls der zuständigen Stelle gemäss § 61 der Personalverordnung zu melden. Diese fordern bereits ausbezahlte Abfindungen gemäss Absatz 1 zurück.
+
+§ 33 *
+
+Dienstaltersgeschenk
+Bei Teilzeitbeschäftigung besteht ein anteilmässiger Anspruch auf das Dienstaltersgeschenk.
+1
+
 2
 
 In Ausnahmefällen kann das Dienstaltersgeschenk im gegenseitigen Einvernehmen
@@ -672,8 +684,7 @@ Jahresbesoldung oder ein entsprechender Teilbetrag davon als Dienstaltersgeschen
 § 34 *
 
 Dienstjahre
-Die Dienstjahre werden längstens bis zum 65. Altersjahr berücksichtigt. Wurde das
-Arbeitsverhältnis unterbrochen, werden die Dienstjahre vor dem Unterbruch mitgezählt.
+Die Dienstjahre werden längstens bis zum Zeitpunkt der Beendigung des Arbeitsverhältnisses aus Altersgründen gemäss § 22 Absatz 1 des Personalgesetzes berücksichtigt. Wurde das Arbeitsverhältnis unterbrochen, werden die Dienstjahre vor dem Unterbruch mitgezählt. *
 1
 
 2
@@ -695,6 +706,10 @@ Hinterlässt die oder der Angestellte eine Ehegattin oder einen Ehegatten, eine 
 dieser Erben andere Personen, denen gegenüber eine Unterstützungspflicht bestand, ist
 die Besoldung mit den Sozialzulagen für einen weiteren Monat zu entrichten. *
 
+Nr. 73a
+
+13
+
 § 36
 
 Bezug der Sozialversicherungsprämien
@@ -708,10 +723,6 @@ geschuldet sind, werden sie teilweise für Massnahmen zugunsten des Personals ve
 Prämien für die Nichtberufsunfallversicherung
 Die Prämien für die Nichtberufsunfallversicherung werden von den Angestellten getragen. Werden dem Gemeinwesen verschiedene Prämiensätze belastet, wird für die Lehrpersonen der Volksschule einerseits sowie für das Staatspersonal und die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste andererseits je ein einheitlicher Prämiensatz festgelegt.
 1
-
-Nr. 73a
-
-13
 
 § 38
 
@@ -743,29 +754,34 @@ Die Zuordnung der beruflichen Tätigkeit zu einer Funktion und einer Lohnklasse 
 § 40
 1
 
-Aufhebung eines Erlasses
-
-Die Besoldungsverordnung für das Staatspersonal vom 11. Juli 19898 wird aufgehoben.
-
-§ 41
-1
-
 7
 8
 
-Inkrafttreten
-Die Verordnung tritt am 1. Januar 2003 in Kraft. Sie ist zu veröffentlichen.
+Aufhebung eines Erlasses
+
+Die Besoldungsverordnung für das Staatspersonal vom 11. Juli 19898 wird aufgehoben.
 
 SR 281.1
 K 1989 1398 und G 1990 97 und 220 (SRL Nr. 73a)
 
 14
 
+§ 41
+1
+
+Inkrafttreten
+Die Verordnung tritt am 1. Januar 2003 in Kraft. Sie ist zu veröffentlichen.
+
 Nr. 73a
+
+Nr. 73a
+
+15
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Ingress
 Ingress
 § 1 Abs. 1
 §2
@@ -792,9 +808,13 @@ Ingress
 § 29
 § 30 Abs. 1
 § 30 Abs. 2
+§ 32 Abs. 1, c.
+§ 32 Abs. 2
 § 32 Abs. 3
+§ 32a
 § 33
 § 34
+§ 34 Abs. 1
 § 35 Abs. 2
 Anhang 1
 Anhang 2
@@ -814,6 +834,7 @@ Anhang 6
 Beschlussdatum
 24.09.2002
 21.05.2013
+20.11.2018
 11.04.2006
 22.11.2011
 22.11.2011
@@ -839,9 +860,13 @@ Beschlussdatum
 04.12.2012
 04.12.2012
 04.12.2012
+20.11.2018
+20.11.2018
 14.10.2008
+20.11.2018
 21.05.2013
 21.05.2013
+20.11.2018
 01.12.2006
 18.02.2014
 22.11.2011
@@ -861,6 +886,7 @@ Beschlussdatum
 Inkrafttreten
 01.01.2003
 01.01.2014
+01.01.2019
 01.08.2006
 01.01.2012
 01.01.2012
@@ -886,9 +912,13 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2019
+01.01.2019
 01.01.2009
+01.01.2019
 01.01.2014
 01.01.2014
+01.01.2019
 01.01.2007
 01.07.2014
 01.01.2012
@@ -909,6 +939,7 @@ Inkrafttreten
 Erstfassung
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -933,7 +964,11 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
+geändert
 eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -955,6 +990,7 @@ aufgehoben
 Fundstelle G
 G 2002 379
 G 2013 254
+G 2018-073
 G 2006 91
 G 2011 319
 G 2011 319
@@ -980,15 +1016,19 @@ G 2012 380
 G 2012 380
 G 2012 380
 G 2012 380
+G 2018-073
+G 2018-073
 G 2008 375
+G 2018-073
 G 2013 254
 G 2013 254
+G 2018-073
 G 2006 377
 G 2014 81
 G 2011 319
 G 2014 81
-G 2011 340
 G 2011 319
+G 2011 340
 G 2012 318
 G 2013 164
 G 2013 187
@@ -999,9 +1039,9 @@ G 2014 181
 G 2015 367
 G 2011 319
 
-Nr. 73a
+16
 
-15
+Nr. 73a
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1050,6 +1090,11 @@ Beschlussdatum
 31.03.2015
 15.12.2015
 15.12.2015
+20.11.2018
+20.11.2018
+20.11.2018
+20.11.2018
+20.11.2018
 
 Inkrafttreten
 01.01.2003
@@ -1097,6 +1142,11 @@ Inkrafttreten
 01.07.2015
 01.01.2016
 01.01.2016
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
@@ -1144,6 +1194,11 @@ Anhang 5
 § 14a
 Anhang 3
 Anhang 5
+Ingress
+§ 32 Abs. 1, c.
+§ 32 Abs. 2
+§ 32a
+§ 34 Abs. 1
 
 Änderung
 Erstfassung
@@ -1191,6 +1246,11 @@ geändert
 eingefügt
 Inhalt geändert
 Inhalt geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 
 Fundstelle G
 G 2002 379
@@ -1238,6 +1298,11 @@ G 2015 116
 G 2015 116
 G 2015 367
 G 2015 367
+G 2018-073
+G 2018-073
+G 2018-073
+G 2018-073
+G 2018-073
 
 Nr. 73a-A1
 
