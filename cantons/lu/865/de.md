@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "865"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2017-02-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/865/versions/2965/show_as_json"
+version: "2019-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/865/versions/3335/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11035"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Einführungsgesetz<br>zum Bundesgesetz über die Krankenversicherung
 
-vom 23.03.1998 (Stand 01.02.2017)
+vom 23.03.1998 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -68,7 +68,7 @@ beschliesst:
 
 ###### § 5 \* Stelle für ausstehende Prämien und Kostenbeteiligungen
 
-<sup>1</sup> Der Kanton führt bei der Ausgleichskasse Luzern eine Stelle für ausstehende Prämien und Kostenbeteiligungen der obligatorischen Krankenpflegeversicherung.
+<sup>1</sup> Das Sozialversicherungszentrum des Kantons Luzern führt eine Stelle für ausstehende Prämien und Kostenbeteiligungen der obligatorischen Krankenpflegeversicherung. \*
 
 <sup>2</sup> Die Versicherer melden der Stelle die Schuldnerinnen und Schuldner, die von ihnen wegen ausstehender Prämien und Kostenbeteiligungen der obligatorischen Krankenpflegeversicherung sowie Verzugszinsen betrieben werden. Die Stelle orientiert die zuständige Gemeinde über die Meldung.
 
@@ -171,6 +171,7 @@ K 1998 799 | G 1998 125
 | § 3 Abs. 2, m. | 07.11.2011 | 01.10.2012 | eingefügt | G 2012 85 |
 | § 4 | 12.09.2011 | 01.01.2012 | aufgehoben | G 2011 290 |
 | § 5 | 07.11.2011 | 01.10.2012 | geändert | G 2012 85 |
+| § 5 Abs. 1 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
 | § 5a | 07.11.2011 | 01.10.2012 | eingefügt | G 2012 85 |
 | § 6 | 12.09.2011 | 01.01.2012 | geändert | G 2011 290 |
 | § 8 | 10.05.2010 | 01.01.2011 | geändert | G 2010 129 |
@@ -200,6 +201,7 @@ K 1998 799 | G 1998 125
 | 07.11.2016 | 01.02.2017 | § 1 Abs. 4 | geändert | G 2017-008 |
 | 07.11.2016 | 01.02.2017 | § 1 Abs. 5 | geändert | G 2017-008 |
 | 07.11.2016 | 01.02.2017 | § 8 Abs. 1 | geändert | G 2017-008 |
+| 10.09.2018 | 01.01.2019 | § 5 Abs. 1 | geändert | G 2018-066 |
 
 [^1]: GR 1997 703
 [^2]: SR 832.10, Bundesgesetz über die Krankenversicherung vom 18. März 1994. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
