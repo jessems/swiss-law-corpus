@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.151"
 title: "Verordnung über die Gebühren in den Bereichen Gesundheit, Soziales und Zivilschutz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/771/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/237495/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/195"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Gebühren in den Bereichen Gesundheit, Soziales
 und Zivilschutz * (GebV GSZ)
-Vom 10. Juni 1991 (Stand 1. Januar 2018)
+Vom 10. Juni 1991 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom
@@ -55,19 +55,7 @@ Bewilligung zur Weiterführung der Apotheke
 nach dem Tode des Bewilligungsinhabers bis zu
 deren Liquidation oder Verkauf
 Fr. 250.–
-
-1)
-
-SAR 661.110
-
-* Änderungstabellen am Schluss des Erlasses
-AGS Bd. 13 S. 514
-
-1
-
-301.151
 c)
-
 Chiropraktoren
 1.
 Berufsausübungsbewilligung
@@ -77,7 +65,18 @@ Fr. 100.–
 3.
 Assistentenbewilligung
 Fr. 100.–
+1)
+
+SAR 661.110
+
+* Änderungstabellen am Schluss des Erlasses
+Bd. 13 S. 514
+
+1
+
+301.151
 4.
+
 Bewilligung zur Weiterführung der Praxis nach
 dem Tode des Bewilligungsinhabers bis zu deren
 Liquidation oder Verkauf
@@ -117,8 +116,8 @@ dem Tode des Bewilligungsinhabers bis zu deren
 Liquidation oder Verkauf
 Fr. 250.–
 2
-Die Gebühr für die Erstellung einer Unbedenklichkeitsbestätigung beträgt Fr. 50.–
-.*
+Die Gebühr für die Erstellung einer Unbedenklichkeitsbestätigung beträgt Fr.
+50.–. *
 3
 Die Gebühr für das Meldeverfahren gemäss § 7 Abs. 2 der Verordnung über die
 Berufe, Organisationen und Betriebe im Gesundheitswesen (VBOB) vom 11. November 2009 1) für Dienstleistungserbringende aus dem Ausland beträgt Fr. 100.–.
@@ -142,6 +141,7 @@ SAR 311.121
 301.151
 § 2
 Apotheken und Drogerien
+1
 Die Gebühren für die Behandlung von Gesuchen um Erteilung von Bewilligungen
 im Zusammenhang mit der Führung von Apotheken und Drogerien sowie für Visitationen betragen:
 a) * Öffentliche Apotheken
@@ -181,17 +181,14 @@ Fr. 300.–
 3.
 Visitationen
 Fr. 250.– pro Stunde
-1
-
 § 2a * Kontrolle der Medikamentenabgabe
+1
 Die Gebühr für die Überprüfung des Medikamentenabgabeverhaltens der freipraktizierenden Ärztinnen und Ärzte gemäss § 44 des Gesundheitsgesetzes (GesG) vom
 20. Januar 2009 1) beträgt nach Massgabe des Zeitaufwandes Fr. 500.– bis
 Fr. 1'500.–. *
 2
 Ergibt die Überprüfung keine Beanstandung, kann auf die Erhebung einer Gebühr
 verzichtet werden.
-1
-
 § 3
 Andere Berufe im Gesundheitswesen *
 1
@@ -239,14 +236,13 @@ o) * …
 p) * …
 q) * Osteopathen
 Fr. 200.–
-r) * Naturheilpraktiker unter eidgenössisch anerkanntem
-Diplom
+r) * Naturheilpraktiker unter eidgenössisch anerkanntem Diplom
 Fr. 200.–
 s) * Neuropsychologen
 Fr. 200.–
 2
-Die Gebühr für die Erstellung einer Unbedenklichkeitsbestätigung beträgt Fr. 50.–
-.*
+Die Gebühr für die Erstellung einer Unbedenklichkeitsbestätigung beträgt Fr.
+50.–. *
 3
 Die Gebühr für das Meldeverfahren gemäss § 7 Abs. 2 VBOB für Dienstleistungserbringende aus dem Ausland beträgt Fr. 100.–. Für die Nachprüfung der Berufsqualifikationen werden nach Aufwand Fr. 250.– pro Stunde in Rechnung gestellt. Die
 Kosten für allfällige Eignungsprüfungen haben die Dienstleistungserbringenden zu
@@ -295,6 +291,7 @@ Aufwand reduziert werden. *
 301.151
 § 4*
 Vollzug der Heilmittelgesetzgebung *
+1
 Die Gebühren für die Behandlung von Gesuchen um Erteilung von Bewilligungen
 gemäss den Bestimmungen der eidgenössischen Heilmittelgesetzgebung betragen:
 a) * …
@@ -307,8 +304,8 @@ Fr. 400.–
 Erneuerung
 Fr. 200.–
 c)
-Versandhandelsbewilligung für Arzneimittel
-Fr. 500.– bis Fr. 2'000.–
+Versandhandelsbewilligung für Arzneimittel Fr. 500.–
+bis Fr. 2'000.–
 d)
 Bewilligung zur Abgabe von Tierarzneimitteln durch Tierärzte
 1.
@@ -332,8 +329,6 @@ Fr. 200.–
 Die Gebühren für Kontrollen und Inspektionen im Rahmen des Vollzugs der eidgenössischen Heilmittelgesetzgebung betragen nach Aufwand Fr. 250.– pro Stunde.
 3
 …*
-1
-
 § 4a *
 
 …
@@ -345,27 +340,29 @@ Die Gebühr für die Behandlung von Gesuchen um Erteilung von Bewilligungen
 gemäss Art. 8 Abs. 1 des Bundesgesetzes über die medizinisch unterstützte Fortpflanzung (Fortpflanzungsmedizingesetz, FMedG) vom 18. Dezember 1998 1) beträgt Fr. 500.– bis Fr. 2'000.–.
 § 6
 Spitäler
+1
 Die Gebühr für die Behandlung von Gesuchen um Erteilung von Bewilligungen
 zur Eröffnung und zum Betrieb von Spitälern beträgt Fr. 1'000.– bis Fr. 5'000.–. *
 2
 Für Amtshandlungen des Departements bei der Ausübung der Aufsichts-, Kontrollund Vollstreckungsfunktionen kann nach Massgabe des Aufwands eine Gebühr von
 Fr. 100.– bis Fr. 5'000.– erhoben werden. Bei ausserordentlich hohem Aufwand
-kann die Gebühr auf maximal Fr. 30'000.– erhöht werde. Diese Regelung umfasst
-auch Tariffestsetzungsverfahren gemäss Art. 47 KVG. *
-3
-Müssen im Rahmen der Amtshandlungen des Departements externe Gutachten
-eingeholt werden, können die Kosten vollumfänglich dem Gesuchsteller verrechnet
-werden. *
-1
-
+kann die Gebühr auf maximal Fr. 30'000.– erhöht werden. Diese Regelung umfasst
+auch Tariffestsetzungsverfahren gemäss Art. 47 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 2). *
 1)
+2)
 
 SR 810.11
+SR 832.10
 
 5
 
 301.151
+3
+
+Müssen im Rahmen der Amtshandlungen des Departements externe Gutachten eingeholt werden, können die Kosten vollumfänglich dem Gesuchsteller verrechnet
+werden. *
 § 6a * Vollzug Pflegegesetzgebung
+1
 Die Gebühr für die Behandlung von Gesuchen um Erteilung von Bewilligungen an
 stationäre Pflegeeinrichtungen beträgt nach Massgabe des Aufwands Fr. 100.– bis
 Fr. 5'000.–.
@@ -373,13 +370,11 @@ Fr. 5'000.–.
 Für Amtshandlungen des Departements bei der Ausübung der Aufsichts-, Kontrollund Vollstreckungsfunktionen kann nach Massgabe des Aufwands eine Gebühr
 von Fr. 100.– bis Fr. 5'000.– erhoben werden. Bei ausserordentlich hohem Aufwand
 kann die Gebühr bis maximal Fr. 30'000.– erhöht werden.
-1
-
 § 7
 Betäubungsmittel
+1
 Die Gebühren für die Behandlung von Gesuchen um Erteilung von Bewilligungen
-im Zusammenhang mit der Herstellung und dem Verkehr mit Betäubungsmitteln
-sowie für Visitationen betragen: *
+im Zusammenhang mit der Herstellung und dem Verkehr mit Betäubungsmitteln sowie für Visitationen betragen: *
 a) * Erstmalige Bewilligung
 1. * …
 2. * …
@@ -399,8 +394,6 @@ und psychotropen Stoffen verwendet werden, betragen Fr. 250.– pro Stunde. *
 3
 Die Gebühren für die Entsorgung von Betäubungsmitteln betragen nach Massgabe
 des Aufwandes Fr. 150.– pro Stunde. *
-1
-
 § 7a * Stationäre Einrichtungen im Suchtmittelbereich *
 1
 Die Gebühr für die Behandlung von Gesuchen um Erteilung von Bewilligungen an
@@ -409,6 +402,10 @@ Therapieeinrichtungen im Suchtmittelbereich beträgt Fr. 500.– bis Fr. 2'000.�
 …*
 3
 …*
+
+6
+
+301.151
 § 8*
 
 Lebensmittel; chemische Untersuchungen; Inspektionen; Ausfuhrbescheinigungen *
@@ -420,108 +417,86 @@ dem Kostenfaktor. Die Aufwandpunkte richten sich nach dem Gebührentarif für di
 amtliche Lebensmittelkontrolle des Verbands der Kantonschemiker der Schweiz
 vom 1./2. September 2005 gemäss Anhang 1. Der Kostenfaktor beträgt höchstens
 Fr. 3.–. *
-
-6
-
-301.151
 1bis
-
 Für die Ausfertigung der Verfügung bei Beanstandungen im Bereich der Lebensmittelkontrolle wird eine Kanzleigebühr von Fr. 30.– erhoben. *
 2
 Die nach Aufwand zu bemessende Gebühr für besondere Dienstleistungen und
-Kontrollen im Sinne von Art. 45 Abs. 2 lit. d des Lebensmittelgesetzes (LMG) vom
-9. Oktober 1992 1) beziehungsweise von Art. 75 Abs. 3 der Lebensmittel- und Gebrauchsgegenständeverordnung (LGV) vom 23. November 2005 2) richtet sich nach
-den geltenden kantonalen Lohnverrechnungsansätzen. Sie kann, sofern die Untersuchung im öffentlichen Interesse liegt, angemessen herabgesetzt oder erlassen werden. *
+Kontrollen im Sinne von Art. 58 Abs. 2 lit. h des Bundesgesetzes über Lebensmittel
+und Gebrauchsgegenstände (Lebensmittelgesetz, LMG) vom 20. Juni 2014 1) beziehungsweise von Art. 113 Abs. 5 der Verordnung über den Vollzug der Lebensmittelgesetzgebung (LMVV) vom 16. Dezember 2016 2) richtet sich nach den geltenden
+kantonalen Lohnverrechnungsansätzen. Sie kann, sofern die Untersuchung im öffentlichen Interesse liegt, angemessen herabgesetzt oder erlassen werden. *
 3
 Die Gebühr für die Erstellung einer Ausfuhrbescheinigung beträgt Fr. 80.–. *
 § 9*
 Vollzug Chemikaliengesetzgebung
 1
-Die Gebühren für besondere Dienstleistungen und Kontrollen beim Vollzug der
+Die Gebühren für Kontrollen und besondere Dienstleistungen beim Vollzug der
 Verordnung über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung, ChemV) vom 5. Juni 2015 3), der Verordnung zur Reduktion von
 Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)
 vom 18. Mai 2005 4), der Verordnung über das Inverkehrbringen von und den Umgang mit Biozidprodukten (Biozidprodukteverordnung, VBP) vom 18. Mai 2005 5)
-sowie der Verordnung über das Inverkehrbringen von Pflanzenschutzmitteln (Pflanzenschutzmittelverordnung, PSMV) vom 12. Mai 2010 6) betragen nach Massgabe
-des Zeitaufwandes Fr. 50.– bis Fr. 2'000.–. *
-2
-Bei ausserordentlich hohem Aufwand kann die Gebühr bis maximal Fr. 5'000.–
-erhöht werden. *
-3
-…*
-4
-Die Gebühren für die Behandlung von Gesuchen um Erteilung von Anwendungsbewilligungen gemäss Art. 4 ChemRRV betragen Fr. 50.– bis Fr. 250.–.
-5
-Die Gebühren für die Bewilligung von Anlagen mit in der Luft stabilen Kältemitteln betragen Fr. 50.– bis Fr. 250.–.
-§ 9a * Vollzug Gefahrgutbeauftragtenverordnung
-1
-Die Gebühren für besondere Dienstleistungen und Kontrollen beim Vollzug der
-Verordnung über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf
-Strasse, Schiene und Gewässern (Gefahrgutbeauftragtenverordnung, GGBV) vom
-15. Juni 2001 7) betragen nach Massgabe des Zeitaufwandes Fr. 50.– bis Fr. 2'000.–.
+sowie der Verordnung über das Inverkehrbringen von Pflanzenschutzmitteln (Pflanzenschutzmittelverordnung, PSMV) vom 12. Mai 2010 6) betragen: *
+a) * für Kontrollen ohne festgestellte Mängel Fr. 100.–; bei Kleinstbetrieben kann
+die Gebühr nach Massgabe des Zeitaufwandes reduziert werden,
+b) * für Kontrollen mit festgestellten Mängel nach Massgabe des Zeitaufwandes
+sowie der Anzahl und des Schweregrades der festgestellten Mängel bis
+Fr. 2'000.–,
+c) * für besondere Dienstleistungen nach Massgabe des Zeitaufwandes bis
+Fr. 2'000.–.
 1)
 2)
 3)
 4)
 5)
 6)
-7)
 
 SR 817.0
-SR 817.02
+SR 817.042
 SR 813.11
 SR 814.81
 SR 813.12
 SR 916.161
-SR 741.622
 
 7
 
 301.151
 2
 
-Bei ausserordentlich hohem Aufwand kann die Gebühr bis maximal Fr. 5'000.–
-erhöht werden.
+Bei ausserordentlich hohem Zeitaufwand kann die Gebühr gemäss Absatz 1 lit. b
+und c bis maximal Fr. 5'000.– erhöht werden. *
+3
+…*
+4
+Die Gebühren für die Behandlung von Gesuchen um Erteilung von Anwendungsbewilligungen gemäss Art. 4 ChemRRV betragen Fr. 50.– bis Fr. 250.–.
+5
+…*
+§ 9a * Vollzug Gefahrgutbeauftragtenverordnung
+1
+Die Gebühren für Kontrollen und besondere Dienstleistungen beim Vollzug der
+Verordnung über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf
+Strasse, Schiene und Gewässern (Gefahrgutbeauftragtenverordnung, GGBV) vom
+15. Juni 2001 1) betragen: *
+a) * für Kontrollen ohne festgestellte Mängel Fr. 100.–; bei Kleinstbetrieben kann
+die Gebühr nach Massgabe des Zeitaufwandes reduziert werden,
+b) * für Kontrollen mit festgestellten Mängel nach Massgabe des Zeitaufwandes
+sowie der Anzahl und des Schweregrades der festgestellten Mängel bis
+Fr. 2'000.–,
+c) * für besondere Dienstleistungen nach Massgabe des Zeitaufwandes bis
+Fr. 2'000.–.
+2
+Bei ausserordentlich hohem Zeitaufwand kann die Gebühr gemäss Absatz 1 lit. b
+und c bis maximal Fr. 5'000.– erhöht werden. *
 § 10 * Vollzug Umweltschutzgesetzgebung *
 1
 Die Gebühren für Überprüfungen und Beurteilungen von Projekten und Berichten,
 für Kontrollen von Anlagen und Betrieben sowie für besondere Dienstleistungen im
 Rahmen der Verordnung über den Schutz vor Störfällen (Störfallverordnung, StFV)
-vom 27. Februar 1991 1), der Verordnung über den Umgang mit Organismen in
-geschlossenen Systemen (Einschliessungsverordnung, ESV) vom 9. Mai 2012 2), der
-Verordnung über den Umgang mit Organismen in der Umwelt (Freisetzungsverordnung, FrSV) vom 10. September 2008 3) sowie der Verordnung über das Inverkehrbringen von Düngern (Dünger-Verordnung, DüV) vom 10. Januar 2001 4) betragen
+vom 27. Februar 1991 2), der Verordnung über den Umgang mit Organismen in geschlossenen Systemen (Einschliessungsverordnung, ESV) vom 9. Mai 2012 3), der
+Verordnung über den Umgang mit Organismen in der Umwelt (Freisetzungsverordnung, FrSV) vom 10. September 2008 4) sowie der Verordnung über das Inverkehrbringen von Düngern (Dünger-Verordnung, DüV) vom 10. Januar 2001 5) betragen
 nach Massgabe des Zeitaufwandes Fr. 50.– bis Fr. 2'000.–. *
 2
-Bei ausserordentlich hohem Aufwand kann die Gebühr bis maximal Fr. 5'000.–
-erhöht werden.
+Bei ausserordentlich hohem Aufwand kann die Gebühr bis maximal Fr. 5'000.– erhöht werden.
 3
 Expertisen, die das Amt für Verbraucherschutz durch Dritte ausarbeiten lässt, werden zu den tatsächlichen Kosten zusätzlich in Rechnung gestellt. *
-§ 10a * Vollzug der Preisbekanntgabeverordnung
-1
-Für Beanstandungen beim Vollzug der Verordnung über die Bekanntgabe von
-Preisen (Preisbekanntgabeverordnung, PBV) vom 11. Dezember 1978 5) beträgt die
-Gebühr nach Massgabe des Aufwandes Fr. 50.– bis Fr. 3000.–.
-§ 11 * Tierhaltung und Tierschlachtung
-1
-Die Gebühren für die Behandlung von Gesuchen um Erteilung von Plangenehmigungen und Betriebsbewilligungen für Schlachtanlagen betragen je nach Grösse der
-Anlage und Umfang der Schlachttätigkeit Fr. 200.– bis Fr. 2'000.–.
-2
-Die Gebühren für Kontrollen und Dienstleistungen nach Art. 45 Abs. 2 lit. c und d
-LMG im Bereich Tierhaltung und Tierschlachtung richten sich nach Aufwand und
-betragen Fr. 50.– bis Fr. 1'500.–. *
-3
-Die Gebühren für die Schlachttier- und Fleischuntersuchung in Grossbetrieben
-durch tierärztliche Fleischkontrolleurinnen und Fleischkontrolleure betragen: *
-a)
-Grundtaxe je Gang
-Fr. 20.–
-b) * Tiere der Rindergattung älter als 6 Wochen, Pferde je
-Fr. 8.40
-c) * Tiere der Rindergattung bis und mit 6 Wochen, Schafe,
-Ziegen je
-Fr. 5.60
-d)
-Schweine je Tier
-Fr. 3.70
+
 1)
 2)
 3)
@@ -530,26 +505,72 @@ Fr. 3.70
 
 8
 
+SR 741.622
 SR 814.012
 SR 814.912
 SR814.911
 SR916.171
-SR 942.211
 
 301.151
-e)
-f) *
+4
 
+Sind bei einer Kontrolle keine massgeblichen Veränderungen an der Anlage und
+der Umgebung seit der letzten Kontrolle festgestellt, kann die Gebühr reduziert werden. *
+§ 10a * Vollzug der Preisbekanntgabeverordnung
+1
+Für Beanstandungen beim Vollzug der Verordnung über die Bekanntgabe von
+Preisen (Preisbekanntgabeverordnung, PBV) vom 11. Dezember 1978 1) beträgt die
+Gebühr nach Massgabe des Aufwandes Fr. 50.– bis Fr. 3000.–.
+§ 10b * Vollzug Strahlenschutzverordnung
+1
+Die Gebühren für Radon-Messungen in Gebäuden beim Vollzug der Strahlenschutzverordnung (StSV) vom 26. April 2017 betragen nach Massgabe des Zeit- und
+Materialaufwandes Fr. 50.– bis Fr. 600.–.
+2
+Expertisen, die das Amt für Verbraucherschutz durch Dritte ausarbeiten lässt, werden zu den tatsächlichen Kosten zusätzlich in Rechnung gestellt.
+§ 11 * Tierhaltung und Tierschlachtung
+1
+Die Gebühren für die Behandlung von Gesuchen um Erteilung von Plangenehmigungen und Betriebsbewilligungen für Schlachtanlagen betragen je nach Grösse der
+Anlage und Umfang der Schlachttätigkeit Fr. 200.– bis Fr. 2'000.–.
+2
+Die Gebühren für Kontrollen und Dienstleistungen gemäss Art. 58 Abs. 2 lit. a–c, f
+und h LMG im Bereich Tierhaltung und Tierschlachtung betragen nach Massgabe
+des Zeitaufwandes Fr. 50.– bis Fr. 1'500.–. *
+2bis
+Die Gebühren für Betriebsbewilligungen für Schlacht- und Zerlegebetriebe gemäss Art. 58 Abs. 2 lit. i LMG betragen nach Massgabe des Zeitaufwandes Fr. 300.–
+bis Fr. 2'000.–. *
+3
+Die Gebühren für die Schlachttier- und Fleischuntersuchung in Grossbetrieben
+durch tierärztliche Fleischkontrolleurinnen und Fleischkontrolleure betragen: *
+a)
+Grundtaxe je Gang
+Fr. 20.–
+b) * Tiere der Rindergattung älter als 6 Wochen, Pferde je Fr.
+8.40
+c) * Tiere der Rindergattung bis und mit 6 Wochen, Schafe,
+Ziegen je
+Fr. 5.60
+d)
+Schweine je Tier
+Fr. 3.70
+e)
 anderes Schlachtvieh
 Fr. 5.60
-Hausgeflügel, Hauskaninchen nach Aufwand pro Stunde
+f) * Hausgeflügel, Hauskaninchen nach Aufwand pro Stunde
 1. * amtliche Tierärztinnen und -ärzte
 Fr. 102.–
-2. * amtliche Fachassistentinnen und -assistenten
-Fr. 74.–
+2. * amtliche Fachassistentinnen und -assistenten Fr.
+74.–
 g) * Gehegewild je Tier
 Fr. 5.60
+1)
+
+SR 942.211
+
+9
+
+301.151
 h)
+
 Federwild, Hasen, anderes Wild nach Aufwand pro
 Stunde
 Fr. 130.–
@@ -561,8 +582,8 @@ betragen: *
 a)
 Grundtaxe je Gang
 Fr. 20.–
-b) * Tiere der Rindergattung älter als 6 Wochen, Pferde je
-Fr. 12.–
+b) * Tiere der Rindergattung älter als 6 Wochen, Pferde je Fr.
+12.–
 c) * Tiere der Rindergattung bis und mit 6 Wochen, Schafe,
 Ziegen je
 Fr. 8.–
@@ -606,22 +627,26 @@ pro Stunde. *
 § 11a * Vollzug der Tierseuchengesetzgebung
 1
 Die Gebühren für Dienstleistungen zum Vollzug der Verordnung über die Ein-,
-Durch- und Ausfuhr von Tieren und Tierprodukten (EDAV) vom 18. April 2007 1)
-betragen nach Massgabe des Zeitaufwandes Fr. 150.– pro Stunde.
+Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten
+(EDAV-DS) vom 18. November 2015 1) betragen nach Massgabe des Zeitaufwandes
+Fr. 150.– pro Stunde. *
+2
+Die Gebühr für die Erstellung einer Ausfuhrbescheinigung beträgt Fr. 80.–.
+
 1)
+
+10
 
 SR 916.443.10
 
-9
-
 301.151
-2
+3
 
-Die Gebühr für die Erstellung einer Ausfuhrbescheinigung beträgt Fr. 80.–.
-Die Gebühren für Dienstleistungen und Massnahmen beim Vollzug der Tierseuchenverordnung (TSV) vom 27. Juni 1995 1) und der Verordnung über die Entsorgung von tierischen Nebenprodukten (VTNP) vom 25. Mai 2011 2) betragen: *
+Die Gebühren für Dienstleistungen und Massnahmen beim Vollzug der Tierseuchenverordnung (TSV) vom 27. Juni 1995 1) und der Verordnung über tierische
+Nebenprodukte (VTNP) vom 25. Mai 2011 2) betragen: *
 a)
-Bewilligung gemäss Art. 27 Abs. 1 TSV
-Fr. 50.– bis Fr. 100.–
+Bewilligung gemäss Art. 27 Abs. 1 TSV Fr. 50.– bis Fr.
+100.–
 b) * Auffuhrkontrollen für Märkte, Ausstellungen und ähnlichem (Art. 27 Abs. 1 TSV) pro Stunde
 Fr. 150.–
 c) * Kontrolle von Viehhändlerstallungen (Art. 37b TSV)
@@ -636,8 +661,8 @@ Bewilligungen an Besamungstechniker (Art. 51 Abs. 2
 lit. a TSV)
 Fr. 200.–
 f)
-Bewilligungen an Tierhalter zur Besamung in der eigenen Tierhaltung oder in der Tierhaltung ihres Arbeitgebers (Art. 51 Abs. 2 lit. b TSV) nach Aufwand
-Fr. 50.– bis Fr. 100.–
+Bewilligungen an Tierhalter zur Besamung in der eigenen Tierhaltung oder in der Tierhaltung ihres Arbeitgebers (Art. 51 Abs. 2 lit. b TSV) nach Aufwand Fr. 50.–
+bis Fr. 100.–
 g) * Bewilligungen zum Sammeln, Lagern und Entsorgen
 von tierischen Nebenprodukten (Art. 11 Abs. 1 und 2
 VTNP) nach Aufwand
@@ -648,14 +673,15 @@ Beanstandungen führen
 Fr. 50.– bis Fr. 1'500.–
 i) * Aufwendungen der tierseuchenpolizeilichen Organe als
 Folge der Unterlassung der Mitwirkungspflicht gemäss
-Art. 59 Abs. 2 TSV nach Massgabe des verursachten
-Zeitaufwands
+Art. 59 Abs. 2 und 3 TSV nach Massgabe des Zeitaufwandes
 Fr. 50.– bis Fr. 3'000.–
+j) * Aufwendungen der Fleischkontrolle in Schlachtbetrieben als Folge der Unterlassung der Mitwirkungspflicht
+gemäss Art. 59a TSV nach Massgabe des Aufwandes Fr.
+150.– pro Stunde
 4
 ... 3)
-3
-
 § 11b * Vollzug der Hundegesetzgebung
+1
 Die Gebühren für die Behandlung von Gesuchen um Erteilung der Halteberechtigung betragen je nach Aufwand Fr. 100.– bis Fr. 150.–.
 2
 Die Gebühren für die Behandlung von Gesuchen um Erteilung von Bewilligungen
@@ -664,26 +690,25 @@ Fr. 750.–.
 3
 Die Gebühren für die Abklärungen gemäss § 9 Abs. 3 des Hundegesetzes (HuG)
 vom 15. März 2011 4) richten sich nach Aufwand und betragen Fr. 150.– pro Stunde.
-1
-
 1)
 2)
 3)
 4)
-
-10
 
 SR 916.401
 SR 916.441.22
 Befristet bis 31. Dezember 2010 (AGS 2010 S. 33)
 SAR 393.400
 
+11
+
 301.151
-§ 12 * Projektgenehmigungen Schwimmbäder
-1
-Die Gebühren für Projektgenehmigungen gemäss den Bestimmungen der Verordnung über die öffentlichen Bäder (Bäderverordnung, BäV) vom 21. März 2001 1)
-betragen Fr. 200.– bis Fr. 800.–.
+§ 12 *
+
+…
+
 § 13 * Projektgenehmigungen Zivilschutz
+1
 Für die Prüfung und Genehmigung von Schutzraumprojekten durch die Abteilung
 Militär und Bevölkerungsschutz wird eine nach der Grösse des Bauprojekts abgestufte Gebühr erhoben.
 2
@@ -697,8 +722,7 @@ Fr. 335.–
 c)
 bei Projekten mit 51 bis 200 Schutzplätzen
 Fr. 450.–
-d)
-bei speziellen Schutzraumprojekten (TWS)
+d) * bei speziellen Schutzraumprojekten
 Fr. 2'450.–
 e)
 bei Sanierungsprojekten bestehender Schutzräume
@@ -718,38 +742,32 @@ mit der Mängelbehebung nach der Abnahme, inklusive Nachkontrolle, richten sich
 nach Aufwand und betragen Fr. 200.– bis Fr. 2'500.–.
 4
 Die Gebühr für den Entscheid der Abteilung Militär und Bevölkerungsschutz über
-die Befreiung vom Schutzraumbau sowie für die Neubeurteilung aufgrund von Projektänderungen beträgt pro Baugesuch Fr. 225.–.
-1
-
+die Befreiung vom Schutzraumbau sowie für die Neubeurteilung aufgrund von
+Projektänderungen beträgt pro Baugesuch Fr. 225.–.
 § 13a * Schutz vor Passivrauchen
 1
 Die Gebühren für die Behandlung von Gesuchen um Erteilung von Bewilligungen
-als Raucherbetriebe gemäss der eidgenössischen Gesetzgebung zum Schutz vor
-Passivrauchen betragen nach Massgabe des Zeitaufwandes Fr. 150.– bis Fr. 1'000.–.
+als Raucherbetriebe gemäss der eidgenössischen Gesetzgebung zum Schutz vor Passivrauchen betragen nach Massgabe des Zeitaufwandes Fr. 150.– bis Fr. 1'000.–.
 2
 Die Gebühren für Kontrollen im Rahmen des Vollzugs der eidgenössischen Gesetzgebung zum Schutz vor Passivrauchen richten sich nach § 8 Abs. 1.
 § 14
 Verzicht auf Gebühren
 1
-Bei Rückzug eines Bewilligungsgesuches kann auf die Erhebung einer Gebühr
-verzichtet werden.
+Bei Rückzug eines Bewilligungsgesuches kann auf die Erhebung einer Gebühr verzichtet werden.
 § 15
 Inkrafttreten
 1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
-1. August 1991 in Kraft.
-1)
-
-SAR 325.211
-
-11
-
-301.151
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. August 1991 in Kraft.
 2
-
 Die Verordnung über die Gebühren auf dem Gebiete des Gesundheitswesens vom
 17. März 1975 1) ist aufgehoben.
+1)
 
+12
+
+AGS Bd. 9 S. 82; Bd. 13 S. 321
+
+301.151
 Aarau, den 10. Juni 1991
 
 Regierungsrat Aargau
@@ -758,11 +776,7 @@ SCHMID
 Staatsschreiber
 SIEBER
 
-1)
-
-12
-
-AGS Bd. 9 S. 82; Bd. 13 S. 321
+13
 
 301.151
 
@@ -829,7 +843,8 @@ Beschluss
 25.03.2009
 25.03.2009
 11.11.2009
-11.11.2009
+
+14
 
 Inkrafttreten
 01.04.1995
@@ -892,7 +907,6 @@ Inkrafttreten
 01.07.2009
 01.07.2009
 01.07.2009
-01.01.2010
 01.01.2010
 
 Element
@@ -957,7 +971,6 @@ Erlasstitel
 § 11 Abs. 5
 § 11 Abs. 6
 § 1 Abs. 3
-§ 1 Abs. 4
 
 Änderung
 eingefügt
@@ -1021,76 +1034,73 @@ geändert
 geändert
 geändert
 eingefügt
-eingefügt
 
 AGS Fundstelle
-AGS 1995 S. 34
-AGS 1995 S. 34
-AGS 1996 S. 381
-AGS 1996 S. 381
-AGS 1996 S. 381
-AGS 1997 S. 70
-AGS 1998 S. 147
-AGS 1999 S. 381
-AGS 1999 S. 381
-AGS 1999 S. 381
-AGS 1999 S. 381
-AGS 1999 S. 381
-AGS 1999 S. 381
-AGS 1999 S. 381
-AGS 1999 S. 381
-AGS 2002 S. 294
-AGS 2002 S. 294
-AGS 2002 S. 294
-AGS 2004 S. 102
-AGS 2005 S. 142
-AGS 2005 S. 142
-AGS 2005 S. 747
-AGS 2005 S. 723
-AGS 2005 S. 747
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 510
-AGS 2007 S. 510
-AGS 2008 S. 15
-AGS 2008 S. 15
-AGS 2009 S. 135
-AGS 2009 S. 135
-AGS 2009 S. 135
-AGS 2009 S. 135
-AGS2009 S. 442
-AGS2009 S. 442
-
-13
+1995 S. 34
+1995 S. 34
+1996 S. 381
+1996 S. 381
+1996 S. 381
+1997 S. 70
+1998 S. 147
+1999 S. 381
+1999 S. 381
+1999 S. 381
+1999 S. 381
+1999 S. 381
+1999 S. 381
+1999 S. 381
+1999 S. 381
+2002 S. 294
+2002 S. 294
+2002 S. 294
+2004 S. 102
+2005 S. 142
+2005 S. 142
+2005 S. 747
+2005 S. 723
+2005 S. 747
+2007 S. 129
+2007 S. 129
+2007 S. 129
+2007 S. 129
+2007 S. 129
+2007 S. 129
+2007 S. 129
+2007 S. 129
+2007 S. 129
+2007 S. 129
+2007 S. 129
+2007 S. 129
+2007 S. 129
+2007 S. 129
+2007 S. 129
+2007 S. 129
+2007 S. 129
+2007 S. 129
+2007 S. 129
+2007 S. 129
+2007 S. 129
+2007 S. 129
+2007 S. 129
+2007 S. 129
+2007 S. 129
+2007 S. 129
+2007 S. 129
+2007 S. 129
+2007 S. 510
+2007 S. 510
+2008 S. 15
+2008 S. 15
+2009 S. 135
+2009 S. 135
+2009 S. 135
+2009 S. 135
+2009 S. 442
 
 301.151
 Beschluss
+11.11.2009
 11.11.2009
 11.11.2009
 11.11.2009
@@ -1157,9 +1167,8 @@ Beschluss
 06.12.2017
 06.12.2017
 
-14
-
 Inkrafttreten
+01.01.2010
 01.01.2010
 01.01.2010
 01.01.2010
@@ -1227,6 +1236,7 @@ Inkrafttreten
 01.01.2018
 
 Element
+§ 1 Abs. 4
 § 2 Abs. 1, lit. a)
 § 2 Abs. 1, lit. c)
 § 2 Abs. 1, lit. d)
@@ -1294,6 +1304,7 @@ Erlasstitel
 § 6 Abs. 3
 
 Änderung
+eingefügt
 geändert
 geändert
 geändert
@@ -1361,71 +1372,202 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
-AGS2009 S. 442
-AGS2009 S. 442
-AGS2009 S. 442
-AGS 2009 S. 412
-AGS 2009 S. 442
-AGS 2009 S. 442
-AGS 2009 S. 442
-AGS 2009 S. 442
-AGS 2009 S. 442
-AGS 2009 S. 442
-AGS 2009 S. 442
-AGS 2009 S. 442
-AGS 2009 S. 442
-AGS 2009 S. 465
-AGS 2009 S. 412
-AGS 2009 S. 412
-AGS 2010/5-31
-AGS 2010/5-31
-AGS 2010/5-31
-AGS 2010/5-31
-AGS 2010/5-31
-AGS 2010/5-31
-AGS 2012/2-6
-AGS 2012/7-36
-AGS 2013/7-22
-AGS 2013/7-22
-AGS 2013/7-22
-AGS 2014/4-7
-AGS 2014/4-7
-AGS 2014/4-7
-AGS 2014/4-7
-AGS 2014/4-7
-AGS 2014/4-7
-AGS 2014/6-22
-AGS 2015/6-21
-AGS 2015/6-21
-AGS 2015/6-21
-AGS 2015/6-21
-AGS 2015/6-35
-AGS 2015/6-35
-AGS 2016/7-40
-AGS 2017/5-28
-AGS 2017/5-28
-AGS 2017/5-28
-AGS 2017/5-28
-AGS 2017/5-28
-AGS 2017/5-28
-AGS 2017/5-28
-AGS 2017/5-28
-AGS 2017/5-28
-AGS 2017/5-28
-AGS 2017/5-28
-AGS 2017/5-28
-AGS 2017/9-25
-AGS 2017/9-25
-AGS 2017/9-25
-AGS 2017/9-25
-AGS 2017/9-25
-AGS 2017/9-25
-AGS 2017/9-25
-AGS 2017/9-25
-AGS 2017/9-25
-AGS 2017/9-28
-AGS 2017/9-28
-AGS 2017/9-28
+2009 S. 442
+2009 S. 442
+2009 S. 442
+2009 S. 442
+2009 S. 412
+2009 S. 442
+2009 S. 442
+2009 S. 442
+2009 S. 442
+2009 S. 442
+2009 S. 442
+2009 S. 442
+2009 S. 442
+2009 S. 442
+2009 S. 465
+2009 S. 412
+2009 S. 412
+2010/5-31
+2010/5-31
+2010/5-31
+2010/5-31
+2010/5-31
+2010/5-31
+2012/2-06
+2012/7-36
+2013/7-22
+2013/7-22
+2013/7-22
+2014/4-07
+2014/4-07
+2014/4-07
+2014/4-07
+2014/4-07
+2014/4-07
+2014/6-22
+2015/6-21
+2015/6-21
+2015/6-21
+2015/6-21
+2015/6-35
+2015/6-35
+2016/7-40
+2017/5-28
+2017/5-28
+2017/5-28
+2017/5-28
+2017/5-28
+2017/5-28
+2017/5-28
+2017/5-28
+2017/5-28
+2017/5-28
+2017/5-28
+2017/5-28
+2017/9-25
+2017/9-25
+2017/9-25
+2017/9-25
+2017/9-25
+2017/9-25
+2017/9-25
+2017/9-25
+2017/9-25
+2017/9-28
+2017/9-28
+2017/9-28
+
+15
+
+301.151
+Beschluss
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+
+16
+
+Inkrafttreten
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Element
+§ 6 Abs. 2
+§ 8 Abs. 2
+§ 9 Abs. 1
+§ 9 Abs. 1, lit. a)
+§ 9 Abs. 1, lit. b)
+§ 9 Abs. 1, lit. c)
+§ 9 Abs. 2
+§ 9 Abs. 5
+§ 9a Abs. 1
+§ 9a Abs. 1, lit. a)
+§ 9a Abs. 1, lit. b)
+§ 9a Abs. 1, lit. c)
+§ 9a Abs. 2
+§ 10 Abs. 4
+§ 10b
+§ 11 Abs. 2
+§ 11 Abs. 2bis
+§ 11a Abs. 1
+§ 11a Abs. 3
+§ 11a Abs. 3, lit. i)
+§ 11a Abs. 3, lit. j)
+§ 12
+§ 13 Abs. 2, lit. d)
+
+Änderung
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+
+AGS Fundstelle
+2018/7-16
+2018/7-16
+2018/7-16
+2018/7-16
+2018/7-16
+2018/7-16
+2018/7-16
+2018/7-16
+2018/7-16
+2018/7-16
+2018/7-16
+2018/7-16
+2018/7-16
+2018/7-16
+2018/7-16
+2018/7-16
+2018/7-16
+2018/7-16
+2018/7-16
+2018/7-16
+2018/7-16
+2018/7-16
+2018/7-16
 
 301.151
 
@@ -1492,7 +1634,6 @@ Erlasstitel
 § 4a
 §5
 § 6 Abs. 1
-§ 6 Abs. 2
 
 Beschluss
 28.08.2002
@@ -1555,7 +1696,6 @@ Beschluss
 04.08.2004
 06.11.2013
 11.11.2009
-06.12.2017
 06.12.2017
 
 Inkrafttreten
@@ -1620,7 +1760,6 @@ Inkrafttreten
 01.01.2014
 01.01.2010
 01.01.2018
-01.01.2018
 
 Änderung
 geändert
@@ -1684,76 +1823,76 @@ eingefügt
 aufgehoben
 totalrevidiert
 geändert
-eingefügt
 
 AGS Fundstelle
-AGS 2002 S. 294
-AGS 2017/5-28
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS2009 S. 442
-AGS 2014/4-7
-AGS2009 S. 442
-AGS 2017/9-25
-AGS 1996 S. 381
-AGS2009 S. 442
-AGS 2005 S. 142
-AGS2009 S. 442
-AGS2009 S. 442
-AGS 1995 S. 34
-AGS 2009 S. 412
-AGS 2017/9-25
-AGS 2017/9-25
-AGS 1999 S. 381
-AGS 2007 S. 129
-AGS 1999 S. 381
-AGS 2014/4-7
-AGS 1999 S. 381
-AGS 1999 S. 381
-AGS 1999 S. 381
-AGS 1999 S. 381
-AGS 1999 S. 381
-AGS 2002 S. 294
-AGS 2014/4-7
-AGS 2009 S. 442
-AGS 2009 S. 442
-AGS 2017/9-25
-AGS 2017/9-25
-AGS 2007 S. 129
-AGS 2009 S. 442
-AGS 2014/4-7
-AGS 2009 S. 442
-AGS 1999 S. 381
-AGS 2017/9-25
-AGS 2017/9-25
-AGS 2009 S. 442
-AGS 2009 S. 442
-AGS 2009 S. 442
-AGS 2014/4-7
-AGS 2014/4-7
-AGS 2017/9-25
-AGS 2017/9-25
-AGS 2009 S. 442
-AGS 2009 S. 442
-AGS 2007 S. 129
-AGS 2013/7-22
-AGS 2009 S. 465
-AGS 2013/7-22
-AGS 2004 S. 102
-AGS 2013/7-22
-AGS 2009 S. 412
-AGS 2017/9-28
-AGS 2017/9-28
+2002 S. 294
+2017/5-28
+2007 S. 129
+2007 S. 129
+2007 S. 129
+2007 S. 129
+2007 S. 129
+2007 S. 129
+2007 S. 129
+2009 S. 442
+2014/4-07
+2009 S. 442
+2017/9-25
+1996 S. 381
+2009 S. 442
+2005 S. 142
+2009 S. 442
+2009 S. 442
+1995 S. 34
+2009 S. 412
+2017/9-25
+2017/9-25
+1999 S. 381
+2007 S. 129
+1999 S. 381
+2014/4-07
+1999 S. 381
+1999 S. 381
+1999 S. 381
+1999 S. 381
+1999 S. 381
+2002 S. 294
+2014/4-07
+2009 S. 442
+2009 S. 442
+2017/9-25
+2017/9-25
+2007 S. 129
+2009 S. 442
+2014/4-07
+2009 S. 442
+1999 S. 381
+2017/9-25
+2017/9-25
+2009 S. 442
+2009 S. 442
+2009 S. 442
+2014/4-07
+2014/4-07
+2017/9-25
+2017/9-25
+2009 S. 442
+2009 S. 442
+2007 S. 129
+2013/7-22
+2009 S. 465
+2013/7-22
+2004 S. 102
+2013/7-22
+2009 S. 412
+2017/9-28
 
-15
+17
 
 301.151
 Element
+§ 6 Abs. 2
+§ 6 Abs. 2
 § 6 Abs. 3
 § 6a
 § 7 Abs. 1
@@ -1777,20 +1916,36 @@ Element
 § 8 Abs. 1
 § 8 Abs. 1bis
 § 8 Abs. 2
+§ 8 Abs. 2
 § 8 Abs. 3
 §9
 § 9 Abs. 1
+§ 9 Abs. 1
+§ 9 Abs. 1, lit. a)
+§ 9 Abs. 1, lit. b)
+§ 9 Abs. 1, lit. c)
+§ 9 Abs. 2
 § 9 Abs. 2
 § 9 Abs. 3
+§ 9 Abs. 5
 § 9a
+§ 9a Abs. 1
+§ 9a Abs. 1, lit. a)
+§ 9a Abs. 1, lit. b)
+§ 9a Abs. 1, lit. c)
+§ 9a Abs. 2
 § 10
 § 10
 § 10 Abs. 1
 § 10 Abs. 1
 § 10 Abs. 3
+§ 10 Abs. 4
 § 10a
+§ 10b
 § 11
 § 11 Abs. 2
+§ 11 Abs. 2
+§ 11 Abs. 2bis
 § 11 Abs. 3
 § 11 Abs. 3, lit. b)
 § 11 Abs. 3, lit. c)
@@ -1802,27 +1957,12 @@ Element
 § 11 Abs. 4
 § 11 Abs. 4, lit. b)
 § 11 Abs. 4, lit. c)
-§ 11 Abs. 4, lit. g)
-§ 11 Abs. 4, lit. i)
-§ 11 Abs. 5
-§ 11 Abs. 6
-§ 11 Abs. 7
-§ 11a
-§ 11a Abs. 3
-§ 11a Abs. 3
-§ 11a Abs. 3, lit. b)
-§ 11a Abs. 3, lit. c)
-§ 11a Abs. 3, lit. g)
-§ 11a Abs. 3, lit. i)
-§ 11b
-§ 12
-§ 13
-§ 13a
-Anhang 1
 
-16
+18
 
 Beschluss
+06.12.2017
+07.11.2018
 06.12.2017
 04.11.2015
 08.03.1995
@@ -1846,20 +1986,36 @@ Beschluss
 09.12.2015
 17.12.2014
 04.07.2007
+07.11.2018
 04.07.2007
 23.11.2005
 17.05.2017
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
 04.07.2007
+07.11.2018
 09.11.2016
+07.11.2018
 17.05.2017
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
 20.11.1996
 17.05.2017
 04.07.2007
 17.05.2017
 23.11.2005
+07.11.2018
 04.07.2007
+07.11.2018
 26.02.1997
 04.07.2007
+07.11.2018
+07.11.2018
 04.07.2007
 17.11.2010
 17.11.2010
@@ -1871,25 +2027,10 @@ Beschluss
 04.07.2007
 17.11.2010
 17.11.2010
-25.03.2009
-17.11.2010
-25.03.2009
-25.03.2009
-04.07.2007
-04.07.2007
-19.12.2007
-17.05.2017
-17.05.2017
-17.05.2017
-17.05.2017
-19.12.2007
-07.03.2012
-04.07.2007
-04.07.2007
-11.11.2009
-09.12.2015
 
 Inkrafttreten
+01.01.2018
+01.01.2019
 01.01.2018
 01.01.2016
 01.04.1995
@@ -1913,20 +2054,36 @@ Inkrafttreten
 01.01.2016
 01.01.2015
 01.09.2007
+01.01.2019
 01.09.2007
 01.01.2006
 01.07.2017
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.09.2007
+01.01.2019
 01.01.2017
+01.01.2019
 01.07.2017
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.1997
 01.07.2017
 01.09.2007
 01.07.2017
 01.01.2006
+01.01.2019
 01.09.2007
+01.01.2019
 01.04.1997
 01.09.2007
+01.01.2019
+01.01.2019
 01.09.2007
 01.01.2011
 01.01.2011
@@ -1938,157 +2095,270 @@ Inkrafttreten
 01.09.2007
 01.01.2011
 01.01.2011
+
+Änderung
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+totalrevidiert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+totalrevidiert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+totalrevidiert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+totalrevidiert
+eingefügt
+totalrevidiert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+
+AGS Fundstelle
+2017/9-28
+2018/7-16
+2017/9-28
+2015/6-21
+1995 S. 34
+2007 S. 129
+2007 S. 129
+2007 S. 129
+1998 S. 147
+2005 S. 142
+2007 S. 129
+2007 S. 129
+2002 S. 294
+2015/6-21
+2007 S. 510
+2012/7-36
+2015/6-21
+2007 S. 510
+2015/6-21
+1996 S. 381
+2007 S. 129
+2005 S. 747
+2015/6-35
+2014/6-22
+2007 S. 129
+2018/7-16
+2007 S. 129
+2005 S. 723
+2017/5-28
+2018/7-16
+2018/7-16
+2018/7-16
+2018/7-16
+2007 S. 129
+2018/7-16
+2016/7-40
+2018/7-16
+2017/5-28
+2018/7-16
+2018/7-16
+2018/7-16
+2018/7-16
+2018/7-16
+1996 S. 381
+2017/5-28
+2007 S. 129
+2017/5-28
+2005 S. 747
+2018/7-16
+2007 S. 129
+2018/7-16
+1997 S. 70
+2007 S. 129
+2018/7-16
+2018/7-16
+2007 S. 129
+2010/5-31
+2010/5-31
+2017/5-28
+2017/5-28
+2017/5-28
+2009 S. 135
+2010/5-31
+2007 S. 129
+2010/5-31
+2010/5-31
+
+301.151
+Element
+§ 11 Abs. 4, lit. g)
+§ 11 Abs. 4, lit. i)
+§ 11 Abs. 5
+§ 11 Abs. 6
+§ 11 Abs. 7
+§ 11a
+§ 11a Abs. 1
+§ 11a Abs. 3
+§ 11a Abs. 3
+§ 11a Abs. 3
+§ 11a Abs. 3, lit. b)
+§ 11a Abs. 3, lit. c)
+§ 11a Abs. 3, lit. g)
+§ 11a Abs. 3, lit. i)
+§ 11a Abs. 3, lit. i)
+§ 11a Abs. 3, lit. j)
+§ 11b
+§ 12
+§ 12
+§ 13
+§ 13 Abs. 2, lit. d)
+§ 13a
+Anhang 1
+
+Beschluss
+25.03.2009
+17.11.2010
+25.03.2009
+25.03.2009
+04.07.2007
+04.07.2007
+07.11.2018
+19.12.2007
+17.05.2017
+07.11.2018
+17.05.2017
+17.05.2017
+17.05.2017
+19.12.2007
+07.11.2018
+07.11.2018
+07.03.2012
+04.07.2007
+07.11.2018
+04.07.2007
+07.11.2018
+11.11.2009
+09.12.2015
+
+Inkrafttreten
 01.07.2009
 01.01.2011
 01.07.2009
 01.07.2009
 01.09.2007
 01.09.2007
+01.01.2019
 01.03.2008
 01.07.2017
+01.01.2019
 01.07.2017
 01.07.2017
 01.07.2017
 01.03.2008
+01.01.2019
+01.01.2019
 01.05.2012
 01.09.2007
+01.01.2019
 01.09.2007
+01.01.2019
 01.01.2010
 01.01.2016
 
 Änderung
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+totalrevidiert
 aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-totalrevidiert
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
 totalrevidiert
 geändert
-geändert
-aufgehoben
-eingefügt
-totalrevidiert
-Titel geändert
-geändert
-geändert
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-totalrevidiert
-totalrevidiert
 eingefügt
 eingefügt
 
 AGS Fundstelle
-AGS 2017/9-28
-AGS 2015/6-21
-AGS 1995 S. 34
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 1998 S. 147
-AGS 2005 S. 142
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2002 S. 294
-AGS 2015/6-21
-AGS 2007 S. 510
-AGS 2012/7-36
-AGS 2015/6-21
-AGS 2007 S. 510
-AGS 2015/6-21
-AGS 1996 S. 381
-AGS 2007 S. 129
-AGS 2005 S. 747
-AGS 2015/6-35
-AGS 2014/6-22
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2005 S. 723
-AGS 2017/5-28
-AGS 2007 S. 129
-AGS 2016/7-40
-AGS 2017/5-28
-AGS 1996 S. 381
-AGS 2017/5-28
-AGS 2007 S. 129
-AGS 2017/5-28
-AGS 2005 S. 747
-AGS 2007 S. 129
-AGS 1997 S. 70
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2010/5-31
-AGS 2010/5-31
-AGS 2017/5-28
-AGS 2017/5-28
-AGS 2017/5-28
-AGS 2009 S. 135
-AGS 2010/5-31
-AGS 2007 S. 129
-AGS 2010/5-31
-AGS 2010/5-31
-AGS 2009 S. 135
-AGS 2010/5-31
-AGS 2009 S. 135
-AGS 2009 S. 135
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2008 S. 15
-AGS 2017/5-28
-AGS 2017/5-28
-AGS 2017/5-28
-AGS 2017/5-28
-AGS 2008 S. 15
-AGS 2012/2-6
-AGS 2007 S. 129
-AGS 2007 S. 129
-AGS 2009 S. 412
-AGS 2015/6-35
+2009 S. 135
+2010/5-31
+2009 S. 135
+2009 S. 135
+2007 S. 129
+2007 S. 129
+2018/7-16
+2008 S. 15
+2017/5-28
+2018/7-16
+2017/5-28
+2017/5-28
+2017/5-28
+2008 S. 15
+2018/7-16
+2018/7-16
+2012/2-06
+2007 S. 129
+2018/7-16
+2007 S. 129
+2018/7-16
+2009 S. 412
+2015/6-35
+
+19
 
 301.151
 
