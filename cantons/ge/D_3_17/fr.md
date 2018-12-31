@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 17"
 title: "Loi de procédure fiscale"
 lang: "fr"
-version: "2018-03-24"
-source: "https://www.lexfind.ch/tolv/175764/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/175767/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31450"
 format: "pdf"
 ---
@@ -303,10 +303,12 @@ c) les sociétés simples et les sociétés de personnes, sur tous les élément
 derniers au revenu et à la fortune de la société;
 d) les employeurs qui accordent des participations de collaborateur à leurs employés, sur toutes les données nécessaires à la taxation. Les dispositions arrêtées par le Conseil
 fédéral sur la base de l’article 129, alinéa 1, lettre d, de la loi fédérale sur l’impôt fédéral direct, du 14 décembre 1990, s’appliquent par analogie;(28)
-e) les employeurs, sur leurs prestations aux travailleurs au moyen de copies des certificats de salaire. (33)
-2 Un double de l’attestation doit être adressé au contribuable pour les lettres a à d de l’alinéa 1. (33)
+e) (a)
+2 Un double de l’attestation doit être adressé au contribuable. (a)
 3 Les placements collectifs de capitaux qui possèdent des immeubles en propriété directe doivent remettre au département, pour chaque période fiscale, une attestation portant sur
 tous les éléments déterminants pour l’imposition de ces immeubles.(32)
+4 Toutes les personnes physiques et morales qui occupent des salariés sont tenues de déclarer, lorsque la demande leur en est faite, les noms et adresses des personnes qu’elles
+emploient, ainsi que le montant des salaires et autres prestations versées à ces personnes.(a)
 
 Chapitre IV Contestation de l’assujettissement et taxation
 Art. 35 Contestation de l’assujettissement
@@ -343,9 +345,9 @@ motivée et indiquer, le cas échéant, les moyens de preuve.
 contribuable y consent. (12)
 Art. 40 Reconnaissance de la somme due
 1 La réclamation a un effet suspensif quant au montant contesté.
+
 2 La somme que le contribuable reconnaît devoir doit être versée aux échéances prévues par la loi, indépendamment de toutes réclamations ou de tous recours ultérieurs.
 Art. 41 Délais
-
 1 Le délai commence à courir le lendemain de la notification. Il est considéré comme respecté si la réclamation est remise au département, à un office de poste suisse ou à une
 représentation diplomatique ou consulaire suisse à l’étranger le dernier jour ouvrable du délai au plus tard. Lorsque le dernier jour du délai tombe un samedi, un dimanche ou un jour
 férié officiel, le délai expire le premier jour ouvrable qui suit.
@@ -419,9 +421,9 @@ La demande de révision doit être déposée dans les 90 jours qui suivent la d�
 du prononcé.
 Art. 57 Procédure et décision
 1 La révision d’une décision ou d’un prononcé est de la compétence de l’autorité qui a rendu cette décision ou ce prononcé.
+
 2 S’il existe un motif de révision, l’autorité annule la décision ou le prononcé antérieur et statue à nouveau.
 3 Le rejet de la demande de révision et la nouvelle décision ou le nouveau prononcé peuvent être attaqués par les mêmes voies de droit que la décision ou le prononcé antérieur.
-
 4 Au surplus, les dispositions relatives à la procédure suivie lors de la décision ou du prononcé antérieur sont applicables.
 
 Chapitre II Correction d’erreurs de calcul et de transcription
@@ -473,8 +475,7 @@ et consigne toutes observations faites par les héritiers ou l'Etat.(27)
 8 L’inventaire peut être complété et corrigé en tout temps.
 9 L’inventaire est signé par les personnes ayant assisté à l’opération, le notaire et le fonctionnaire membre du département. Les héritiers doivent déclarer, avant la signature, que
 l’inventaire est sincère, exact et complet. La signature de l’inventaire officiel par les héritiers n’emporte pas pour eux acceptation de la succession.
-10 L’inventaire dressé par le département est conservé auprès de celui-ci. Une expédition timbrée de l’inventaire dressé par le notaire est remise au département, si celui-ci le
-demande.
+10 L’inventaire dressé par le département est conservé auprès de celui-ci. Une expédition de l’inventaire dressé par le notaire est remise au département, si celui-ci le demande. (35)
 11 Les frais, débours, émoluments et vacations, soit pour les inventaires dressés par le département, soit pour les inventaires dressés par le notaire, sont supportés par la succession.
 12 L’inventaire doit être clos dans les 30 jours qui suivent le décès; ce délai peut être prolongé par le département.
 
@@ -501,9 +502,9 @@ apprennent l’existence de biens successoraux qui n’y figurent pas, doivent e
 4 Au moins un des héritiers ayant l’exercice des droits civils ainsi que le représentant légal des héritiers mineurs ou sous curatelle de portée générale ou le mandataire pour cause
 d’inaptitude doivent assister à l’inventaire. (27)
 5 En cas d’absence de tout héritier et des représentants légaux des héritiers mineurs ou sous curatelle de portée générale et à défaut d’un mandataire désigné par la Justice de paix, le
+
 département fait procéder à l’inventaire, en demandant à la Justice de paix de commettre un notaire à cette fin. Lorsque les héritiers sont connus, l’administration fiscale procède au
 préalable à une nouvelle convocation. (27)
-
 6 L’autorité chargée de dresser l’inventaire attire l’attention des personnes qui assistent à la prise d’inventaire sur :
 a) les obligations de collaboration qui leur sont imposées;
 b) les suites pénales qu’entraînent leur violation;
@@ -531,7 +532,7 @@ prise en application de celle-ci, notamment :
 a) en ne déposant pas une déclaration d’impôt ou les annexes qui doivent l’accompagner;
 b) en ne fournissant pas les attestations, renseignements ou informations qu’il est tenu de donner;
 c) en ne s’acquittant pas des obligations qui lui incombent dans une procédure d’inventaire, en sa qualité d’héritier ou de tiers.
-2 L’amende est de 1 000 F au plus; elle est de 10 000 F au plus dans les cas graves ou en cas de récidive.
+2 L’amende est de 1 000 francs au plus; elle est de 10 000 francs au plus dans les cas graves ou en cas de récidive.
 
 Chapitre II Soustraction d’impôt
 Art. 69 Soustraction consommée
@@ -553,15 +554,16 @@ Art. 70 Tentative de soustraction
 Art. 71 Instigation, complicité, participation
 1 Celui qui incite à une soustraction d’impôt, y prête son assistance, la commet intentionnellement en qualité de représentant du contribuable ou y participe sera puni d’une amende
 fixée indépendamment de la peine encourue par le contribuable.
-2 L’amende se monte à 10 000 F au plus; dans les cas graves et en cas de récidive, elle est de 50 000 F au plus. En outre, le département peut exiger de lui le paiement solidaire de
-l’impôt soustrait.
+2 L’amende se monte à 10 000 francs au plus; dans les cas graves et en cas de récidive, elle est de 50 000 francs au plus. En outre, le département peut exiger de lui le paiement
+solidaire de l’impôt soustrait.
 3 Lorsqu’une personne visée à l’alinéa 1 se dénonce spontanément et pour la première fois et que les conditions prévues à l’article 69, alinéa 3, lettres a et b, sont remplies, il est
 renoncé à la poursuite pénale et la responsabilité solidaire est supprimée. (18)
 Art. 72 Dissimulation ou distraction de biens successoraux dans la procédure d’inventaire
 1 Celui qui, en sa qualité d’héritier, de représentant des héritiers, d’exécuteur testamentaire ou de tiers dissimule ou distrait des biens successoraux dont il est tenu d’annoncer
 l’existence dans la procédure d’inventaire, dans le dessein de les soustraire à l’inventaire,
 celui qui incite à un tel acte, y prête son assistance ou le favorise, sera puni d’une amende.
-2 L’amende est de 10 000 F au plus, fixée indépendamment de la peine encourue par le contribuable; dans les cas graves ou en cas de récidive, l’amende est de 50 000 F au plus.
+2 L’amende est de 10 000 francs au plus, fixée indépendamment de la peine encourue par le contribuable; dans les cas graves ou en cas de récidive, l’amende est de 50 000 francs au
+plus.
 3 La tentative de dissimuler ou de distraire des biens successoraux est également punissable. Une peine plus légère que celle encourue en cas d’infraction consommée peut être
 prononcée.
 4 Lorsqu’une personne visée à l’alinéa 1 se dénonce spontanément et pour la première fois, il est renoncé à la poursuite pénale pour dissimulation ou distraction de biens successoraux
@@ -583,10 +585,10 @@ personnalité juridique.
 Art. 74A(18) Dénonciation spontanée
 1 Lorsqu’une personne morale assujettie à l’impôt dénonce spontanément et pour la première fois une soustraction d’impôt commise dans son exploitation commerciale, il est renoncé à
 la poursuite pénale (dénonciation spontanée non punissable), à condition :
+
 a) qu’aucune autorité fiscale n’en ait connaissance;
 b) que la personne concernée collabore sans réserve avec l’administration pour déterminer le montant du rappel d’impôt;
 c) qu’elle s’efforce d’acquitter le rappel d’impôt dû.
-
 2 La dénonciation spontanée non punissable peut également être déposée :
 a) après une modification de la raison sociale ou un déplacement du siège à l’intérieur du territoire suisse;
 b) après une transformation au sens des articles 53 à 68 de la loi fédérale sur la fusion, la scission, la transformation et le transfert de patrimoine, du 3 octobre 2003 (ci-après : loi
@@ -668,133 +670,255 @@ Modification du 23 septembre 2010
 
 Les dispositions de l’article 61A s’appliquent aux successions ouvertes après le 31 décembre 2009.
 
-RSG
-
-Intitulé
-
 Date
 d'adoption
 
 Entrée en
 vigueur
 
+04.10.2001
+
+01.01.2002
+
+1. n. : 12/1r; n.t. : 12/1, 12/1c
+
+19.05.2005
+
+01.01.2007
+
+2. n.t. : rectification selon 7C/1, B 2 05 (12)
+
+30.05.2006
+
+30.05.2006
+
+3. n. : 29A
+
+23.06.2006
+
+29.08.2006
+
+4. n.t. : 79/1, 80, 81
+
+17.11.2006
+
+27.01.2007
+
+5. n.t. : rectification selon 7C/1, B 2 05 (12/1p)
+
+20.02.2007
+
+20.02.2007
+
+6. n.t. : 12/1 phr. 1, 12/1i
+
+22.03.2007
+
+19.06.2007
+
+7. n.t. : 12/1 phr. 1
+
+15.06.2007
+
+01.01.2008
+
+8. n.: 12/1s; n.t. : 12/1 phr. 1; a. : 12/1l
+
+25.01.2008
+
+08.04.2008
+
+9. n.t. : 12/1 phr. 1
+
+25.04.2008
+
+24.06.2008
+
+10. n.t. : 78; a. : 23
+
+26.06.2008
+
+01.01.2009
+
+11. n.: 12/1t; n.t. : 12/1 phr. 1
+
+26.06.2008
+
+01.02.2010
+
+12. n.t. : 7, 12/1h, 39/3, chap. I du titre V, 44, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, 53, 54;
+a. : 45, 46, 47, 48, 52/4
+
+18.09.2008
+
+01.01.2009
+
+13. n.t. : rectification selon 7C/1, B 2 05 (12/1f, 12/1n)
+
+11.11.2008
+
+11.11.2008
+
+14. n.: 12/1u; n.t. : 12/1 phr. 1, 12/4 phr. 1
+
+18.09.2009
+
+24.11.2009
+
+15. n.: (d. : 10/1c-d >> 10/1d-e) 10/1c, 16A;
+
+27.09.2009
+
+01.01.2010
+
+16. n.t. : 12/1 phr. 1, 12/1a
+
+17.12.2009
+
+01.06.2012
+
+17. n.t. : rectification selon 7C/1, B 2 05 (12/1a)
+
+18.05.2010
+
+18.05.2010
+
+18. n.: (d. : 60/2-3 >> 60/3-4) 60/2, 61A, 69/4, 71/3, 72/4, 74 (note), 74A, (d. : 76/2 >> 76/3) 76/2,
+79/3, 88;
+n.t. : 59 (note), 69/3, 73, 75/2, 76/1
+
+23.09.2010
+
+07.12.2010
+
+19. n.t. : 12/1c, 44, 80/1
+
+26.09.2010
+
+01.01.2011
+
+20. n.t. : 12/1c, 62/6;
+Remplacement de « de la loi d​application du code civil et du code des obligations, du 7 mai 1981 »
+par « de la loi d​application du code civil suisse et autres lois fédérales en matière civile, du
+28 novembre 2010 » : 12/1 phr. 1
+
+28.11.2010
+
+01.01.2011
+
+RSG
+
 D 3 17
+
+Intitulé
 
 L de procédure fiscale
 
-04.10.2001 01.01.2002
+Modifications et commentaire :
 
-Modifications :
-1. n. : 12/1r; n.t. : 12/1, 12/1c
-2. n.t. : rectification selon 7C/1, B 2 05 (12)
-3. n. : 29A
-4. n.t. : 79/1, 80, 81
-5. n.t. : rectification selon 7C/1, B 2 05 (12/1p)
-6. n.t. : 12/1 phr. 1, 12/1i
-7. n.t. : 12/1 phr. 1
-8. n.: 12/1s; n.t. : 12/1 phr. 1; a. : 12/1l
-9. n.t. : 12/1 phr. 1
-10. n.t. : 78; a. : 23
-11. n.: 12/1t; n.t. : 12/1 phr. 1
-12. n.t. : 7, 12/1h, 39/3, chap. I du titre V, 44, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, 53, 54;
-a. : 45, 46, 47, 48, 52/4
-13. n.t. : rectification selon 7C/1, B 2 05 (12/1f, 12/1n)
-14. n.: 12/1u; n.t. : 12/1 phr. 1, 12/4 phr. 1
-15. n.: (d. : 10/1c-d >> 10/1d-e) 10/1c, 16A;
-n.t. : 1/a, 10/1b, chap. IV du titre I de la 2 e partie
+n.t. : 1/a, 10/1b, chap. IV du titre I de la 2e partie
 
-19.05.2005
-30.05.2006
-23.06.2006
-17.11.2006
-20.02.2007
-22.03.2007
-15.06.2007
-25.01.2008
-25.04.2008
-26.06.2008
-26.06.2008
-18.09.2008
+21. n.t. : rectification selon 7C/1, B 2 05 (7/1, 7/2, 12/1 phr. 1, 12/1h, 12/3, 39/3, chap. I du titre V
 
-11.11.2008 11.11.2008
-18.09.2009 24.11.2009
-27.09.2009 01.01.2010
+01.01.2011
 
-16. n.t. : 12/1 phr. 1, 12/1a
-17.12.2009
-17. n.t. : rectification selon 7C/1, B 2 05 (12/1a)
-18.05.2010
-18. n.: (d. : 60/2-3 >> 60/3-4) 60/2, 61A, 69/4, 71/3, 72/4, 74 (note), 74A, ( d. : 76/2 >> 76/3) 76/2, 79/3, 88;
-23.09.2010
-n.t. : 59 (note), 69/3, 73, 75/2, 76/1
-19. n.t. : 12/1c, 44, 80/1
-26.09.2010
-20. n.t. : 12/1c, 62/6;
-28.11.2010
-Remplacement de « de la loi d’application du code civil et du code des obligations, du 7 mai 1981 » par « de la loi d’application du code civil suisse et autres lois fédérales
-en matière civile, du 28 novembre 2010 » : 12/1 phr. 1
-21. n.t. : rectification selon 7C/1, B 2 05 (7/1, 7/2, 12/1 phr. 1, 12/1h, 12/3, 39/3, chap. I du titre V de la 2 e partie, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, chap. II du titre V01.01.2011
-de la 2e partie, 53 (note), 53, 54 (note), 54)
+01.01.2011
+
 22. n.t. : 12/1 phr. 1, 12/1i
+
+11.02.2011
+
+01.02.2012
+
 23. n.t. : 12/1 phr. 1, 12/1n
+
+11.02.2011
+
+01.11.2012
+
 24. n.t. : 12/1t
-25. n.t. : 80/2
-26. n.t. : rectification selon 7C/1, B 2 05 (12/1 phr. 1)
-27. n.t. : 12/1 phr. 1, 62/6, 65/4, 65/5, 67/2
-28. n.: 34/1d
-29. n.t. : Remplacement de « de la loi sur la statistique publique cantonale, du 11 mars 1993 » par « de la loi sur la statistique publique cantonale, du 24 janvier 2014 » :
-12/1 phr. 1;
-n.t. : 12/1g
-30. n.t. : rectification selon 7C/1, B 2 05 (12/1f, 12/1u)
-31. n.: (d. : 12/1r-u >> 12/1s-v) 12/1r;
-n.t. : Remplacement de « loi sur le revenu déterminant le droit aux prestations sociales cantonales » par « loi sur le revenu déterminant unifié » : 12/1 phr. 1;
-n.t. : 12/1s
-32. n.t. : 34/3
-33. n.: 34/1e; n.t. : 34/2; a. : 34/4
-34. n.t. : Adjonction de « de la loi sur l'administration des communes, du 13 avril 1984 » : 12/1 phr. 1;
-n.t. : 12/1k
 
-01.01.2007
-30.05.2006
-29.08.2006
-27.01.2007
-20.02.2007
-19.06.2007
-01.01.2008
-08.04.2008
-24.06.2008
-01.01.2009
-01.02.2010
-01.01.2009
-
-11.02.2011
-11.02.2011
 18.03.2011
+
+01.01.2012
+
+25. n.t. : 80/2
+
 27.05.2011
+
+27.09.2011
+
+26. n.t. : rectification selon 7C/1, B 2 05 (12/1 phr. 1)
+
 21.02.2012
+
+21.02.2012
+
+27. n.t. : 12/1 phr. 1, 62/6, 65/4, 65/5, 67/2
+
 11.10.2012
+
+01.01.2013
+
+28. n.: 34/1d
+
 20.09.2013
+
+01.01.2014
+
+29. n.t. : Remplacement de « de la loi sur la statistique publique cantonale, du 11 mars 1993 » par
+« de la loi sur la statistique publique cantonale, du 24 janvier 2014 » : 12/1 phr. 1;
+n.t. : 12/1g
+
 24.01.2014
 
-01.06.2012
-18.05.2010
-07.12.2010
-01.01.2011
-01.01.2011
-
-01.01.2011
-01.02.2012
-01.11.2012
-01.01.2012
-27.09.2011
-21.02.2012
-01.01.2013
-01.01.2014
 26.11.2014
 
-15.02.2014 15.02.2014
-05.06.2014 06.09.2014
+30. n.t. : rectification selon 7C/1, B 2 05 (12/1f, 12/1u)
 
-29.01.2016 30.03.2016
-04.11.2016 01.01.2017
-25.01.2018 24.03.2018
+15.02.2014
+
+15.02.2014
+
+31. n.: (d. : 12/1r-u >> 12/1s-v) 12/1r;
+n.t. : Remplacement de « loi sur le revenu déterminant le droit aux prestations sociales
+cantonales » par « loi sur le revenu déterminant unifié » : 12/1 phr. 1;
+n.t. : 12/1s
+
+05.06.2014
+
+06.09.2014
+
+32. n.t. : 34/3
+
+29.01.2016
+
+30.03.2016
+
+33. n.: 34/1e; n.t. : 34/2; a. : 34/4
+
+04.11.2016
+
+01.01.2017
+
+34. n.t. : Adjonction de « de la loi sur l'administration des communes, du 13 avril 1984 » : 12/1 phr.
+1;
+n.t. : 12/1k
+
+25.01.2018
+
+24.03.2018
+
+35. n.t. : 62/10
+
+27.04.2018
+
+01.01.2019
+
+de la 2e partie, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, chap. II du titre V de la 2e partie, 53 (note),
+53, 54 (note), 54)
+
+a. annulation de la loi 11803 (ad 34/1e, 34/2, 34/4)
+(Arrêt de la chambre constitutionnelle
+de la Cour de justice ACST/20/2017
+du 30.10.2017, confirmé par Arrêt TF 2C_1023/2017, du 21.12.2018)
