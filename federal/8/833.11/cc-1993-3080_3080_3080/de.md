@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Verordnung vom 10. November 1993 über die Militärversicherung (MVV)"
 short: "MVV"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20180101-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 833.11
 
 (MVV)
-vom 10. November 1993 (Stand am 1. Januar 2018)
+vom 10. November 1993 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
@@ -645,7 +645,7 @@ und bei der Invalidenrente
 
 1 Der Höchstbetrag des versicherten Jahresverdienstes nach Artikel 28 Absatz 4 des
 
-Gesetzes für die Ermittlung des Taggeldes und nach Artikel 40 Absatz 3 des Gesetzes für die Ermittlung der Invalidenrente beträgt 152 276 Franken.54
+Gesetzes für die Ermittlung des Taggeldes und nach Artikel 40 Absatz 3 des Gesetzes für die Ermittlung der Invalidenrente beträgt 154 256 Franken.54
 2 Der Verdienst, der den Betrag des höchstversicherten Verdienstes übersteigt, wird
 
 nicht berücksichtigt. Vorbehalten bleibt die Ermittlung des Grades der Arbeitsunfähigkeit nach Artikel 28 Absatz 3 des Gesetzes oder des Grades der Invalidität
@@ -687,8 +687,8 @@ der Lohn, der einer fremden Arbeitskraft für die gleiche Tätigkeit in der betr
 
 10
 
-Fassung gemäss Art. 5 der MV-Anpassungsverordnung vom 9. Nov. 2016, in Kraft seit
-1. Jan. 2017 (AS 2016 4417).
+Fassung gemäss Art. 5 der MV-Anpassungsverordnung vom 31. Okt. 2018, in Kraft seit
+1. Jan. 2019 (AS 2018 4147).
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3937).
 SR 836.2
@@ -956,7 +956,7 @@ Art. 28a
 
 Prämie für Leistungen bei Krankheit
 
-1 Die monatliche Prämie für Leistungen bei Krankheit beträgt 340 Franken.
+1 Die monatliche Prämie für Leistungen bei Krankheit beträgt 346 Franken.74
 2 Bei beruflich Versicherten, deren Lohn in einer der folgenden Bandbreiten liegt,
 
 wird die Prämie wie folgt reduziert:
@@ -976,35 +976,38 @@ Höchstbetrag der Lohnklasse 16: um 12 Prozent.
 
 3 Massgebend für die Reduktion ist der Lohn nach Artikel 36 der Bundespersonal-
 
-verordnung vom 3. Juli 200174 (BPV) einschliesslich Funktionszulagen, Sonderzulagen und Arbeitsmarktzulagen nach den Artikeln 46, 48 und 50 BPV.
+verordnung vom 3. Juli 200175 (BPV) einschliesslich Funktionszulagen, Sonderzulagen und Arbeitsmarktzulagen nach den Artikeln 46, 48 und 50 BPV.
 4 Derjenige Teil der Prämie von teilzeitlich angestellten beruflich Versicherten, der
 
 das Risiko für Krankheit betrifft, ist gleich hoch wie für vollzeitlich angestellte.
-Art. 28b
+Art. 28b76
 
 Prämie für Leistungen bei Unfall der bei der freiwilligen
 Grundversicherung Versicherten
 
 Der als Prämie für Leistungen bei Unfall der bei der freiwilligen Grundversicherung
-Versicherten (freiwillig Versicherte) vorgesehene Zuschlag zur Prämie für Leistungen bei Krankheit beträgt 24 Franken pro Monat.
+Versicherten (freiwillig Versicherte) vorgesehene Zuschlag zur Prämie für Leistungen bei Krankheit beträgt 30 Franken pro Monat.
 Art. 28c
 
 Prämienerhebung bei beruflich Versicherten
 
 1 Die Prämie ist monatlich geschuldet und wird direkt vom Lohn abgezogen.
-2 Die Prämienpflicht für Leistungen bei Krankheit gemäss Artikel 66b Absatz 2 des
-
-Gesetzes wird bei Tätigkeiten nach Artikel 1a Absatz 1 Buchstaben a und c–m des
 
 72
 73
 74
+75
+76
 
 Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit 1. Juli 2005
 (AS 2005 2885).
 Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6345).
+Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4145).
 SR 172.220.111.3
+Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4145).
 
 15
 
@@ -1012,6 +1015,9 @@ SR 172.220.111.3
 
 Militärversicherung
 
+2 Die Prämienpflicht für Leistungen bei Krankheit gemäss Artikel 66b Absatz 2 des
+
+Gesetzes wird bei Tätigkeiten nach Artikel 1a Absatz 1 Buchstaben a und c–m des
 Gesetzes, die während mehr als 60 aufeinanderfolgenden Tagen ausgeübt werden,
 ausgesetzt.
 Art. 28d
@@ -1069,6 +1075,9 @@ und das Folgejahr.
 3 Die kommentierte Zusammenstellung enthält zudem auch eine Schätzung in Bezug
 
 auf:
+
+16
+
 a.
 
 die Anpassung der Prämie nach Artikel 28a, um zu gewährleisten, dass die
@@ -1079,19 +1088,17 @@ b.
 
 die Anpassung des Zuschlags nach Artikel 28b, um die Bemessungsvorgaben nach Artikel 66c Absatz 2 des Gesetzes zu erfüllen.
 
+Militärversicherung. V
+
+833.11
+
 4 Das
 
 EDI beantragt dem Bundesrat jährlich die notwendigen Anpassungen der
 Prämie nach Artikel 28a und des Zuschlags nach Artikel 28b für das Folgejahr.
 
-16
-
-Militärversicherung. V
-
-833.11
-
 3. Abschnitt: Verhältnis zu Dritten
-Art. 2975
+Art. 2977
 
 Koordination im Allgemeinen
 
@@ -1117,7 +1124,7 @@ Koordination mit der Unfallversicherung
 
 1 Unmittelbar leistungspflichtig nach Artikel 76 des Gesetzes ist der Versicherer, der
 
-für die aktuelle Verschlimmerung der Gesundheitsschädigung Leistungen zu erbringen hat.76
+für die aktuelle Verschlimmerung der Gesundheitsschädigung Leistungen zu erbringen hat.78
 2 Solange der Versicherer für die aktuelle Verschlimmerung der Gesundheitsschädi-
 
 gung leistungspflichtig ist, erbringt er auch die Leistungen für Spätfolgen und Rückfälle aus einem früheren Unfall. Nachher werden die Leistungen von jenem Versicherer erbracht, der für den früheren Unfall leistungspflichtig war.
@@ -1127,11 +1134,9 @@ neue Unfall zu einer Änderung des Invaliditätsgrades, so muss der für den ers
 Unfall leistungspflichtige Versicherer die frühere Rente weiterhin erbringen. Der
 zweite Versicherer muss eine Rente entrichten, die der Differenz zwischen der
 Gesamtinvalidität und der vor dem zweiten Unfall bestehenden Invalidität entspricht. Richtet die Militärversicherung nach Artikel 4 Absatz 3 des Gesetzes die
-volle Rente für die Schädigung des zweiten paarigen Organes aus, so überweist ihr
-der Unfallversicherer, der für die zweite Schädigung eine Rente zu erbringen hätte,
-den Barwert dieser Rente ohne Teuerungszulage, bemessen nach den für ihn geltenden gesetzlichen Bestimmungen.
-75
-76
+
+77
+78
 
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3937).
@@ -1144,6 +1149,9 @@ Fassung gemäss Anhang Ziff. 3 der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 201
 
 Militärversicherung
 
+volle Rente für die Schädigung des zweiten paarigen Organes aus, so überweist ihr
+der Unfallversicherer, der für die zweite Schädigung eine Rente zu erbringen hätte,
+den Barwert dieser Rente ohne Teuerungszulage, bemessen nach den für ihn geltenden gesetzlichen Bestimmungen.
 4 Steht ein Unfall im Zusammenhang mit einer vorbestandenen Gesundheitsschädi-
 
 gung, so ist der Versicherer, unter dessen Versicherungsschutz sich der neue Unfall
@@ -1152,16 +1160,16 @@ ereignete, nur für die Folgen dieses Unfalles leistungspflichtig.
 
 die Militärversicherung, so meldet der Unfallversicherer seine Rente oder Komplementärrente der Militärversicherung. Beide Versicherer berechnen ihre Rente nach
 den für sie geltenden gesetzlichen Bestimmungen.
-6 …77
+6 …79
 
-Art. 3278
+Art. 3280
 
 Anrechnung von Leistungen der AHV, IV oder UV
 
 1 Treffen Leistungen der Militärversicherung mit solchen der Alters- und Hinterlas-
 
-senenversicherung, der Invalidenversicherung oder der Unfallversicherung zusammen, so werden unter Vorbehalt der Absätze 2 und 3 voll angerechnet:79
-a.80 die mit den Renten der Militärversicherung zusammenfallenden Renten der
+senenversicherung, der Invalidenversicherung oder der Unfallversicherung zusammen, so werden unter Vorbehalt der Absätze 2 und 3 voll angerechnet:81
+a.82 die mit den Renten der Militärversicherung zusammenfallenden Renten der
 Alters- und Hinterlassenenversicherung, der Invalidenversicherung und der
 Unfallversicherung; die Renten der Witwe oder des Witwers und der Waisen
 werden zusammengerechnet;
@@ -1183,10 +1191,10 @@ zugrunde zu legen wäre. Diese Kürzungsgrenze folgt den Anpassungen nach Artike
 
 geld.
 
-77
-78
 79
 80
+81
+82
 
 18
 
@@ -1203,8 +1211,8 @@ Militärversicherung. V
 
 833.11
 
-4. Abschnitt: Verwaltungsverfahren und Rechtspflege81
-Art. 32a82
+4. Abschnitt: Verwaltungsverfahren und Rechtspflege83
+Art. 32a84
 
 Vorbescheid
 
@@ -1217,7 +1225,7 @@ Unentgeltlicher Rechtsbeistand im Verwaltungsverfahren
 
 1 Der Anspruch auf unentgeltlichen Rechtsbeistand besteht, wenn folgende Voraus-
 
-setzungen erfüllt sind:83
+setzungen erfüllt sind:85
 a.
 
 der Gesuchsteller muss bedürftig und rechtsunkundig sein,
@@ -1233,7 +1241,7 @@ sein und schwierige rechtliche oder tatsächliche Fragen betreffen.
 
 1bis Wenn die Militärversicherung einen Vorbescheid nach Artikel 32a erlässt, be-
 
-steht der Anspruch auf unentgeltlichen Rechtsbeistand ab Zustellung des Vorbescheids.84
+steht der Anspruch auf unentgeltlichen Rechtsbeistand ab Zustellung des Vorbescheids.86
 2 Die Militärversicherung entscheidet über Gesuche um unentgeltlichen Rechtsbei-
 
 stand durch Zwischenverfügung.
@@ -1241,13 +1249,13 @@ stand durch Zwischenverfügung.
 
 len. Macht er davon keinen Gebrauch, überträgt die Militärversicherung das Mandat
 einem Anwalt ihrer Wahl.
-4 …85
+4 …87
 
-81
-82
 83
 84
 85
+86
+87
 
 Ursprünglich vor Art. 33. Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit
 1. Juli 2005 (AS 2005 2885).
@@ -1263,7 +1271,7 @@ Aufgehoben durch Anhang Ziff. 3 der V vom 9. Nov. 2016, mit Wirkung seit 1. Jan.
 19
 
 833.11
-Art. 3486
+Art. 3488
 
 Militärversicherung
 
@@ -1272,12 +1280,12 @@ Beschwerde durch das BAG
 1 Die kantonalen Schiedsgerichte nach Artikel 27 des Gesetzes und die kantonalen
 
 Versicherungsgerichte nach Artikel 57 ATSG stellen ihre Entscheide dem BAG
-zu.87
+zu.89
 2 Das BAG ist berechtigt, gegen diese Entscheide Beschwerde beim Bundesgericht
 
 zu erheben.
 
-4a. Abschnitt:88 Datenbekanntgabe
+4a. Abschnitt:90 Datenbekanntgabe
 Art. 34a
 
 Kosten der Bekanntgabe und Publikation von Daten
@@ -1286,22 +1294,22 @@ Kosten der Bekanntgabe und Publikation von Daten
 
 wenn die Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder
 besondere Nachforschungen erfordert. Die Höhe dieser Gebühr entspricht den in den
-Artikeln 14 und 16 der Verordnung vom 10. September 196989 über Kosten und
+Artikeln 14 und 16 der Verordnung vom 10. September 196991 über Kosten und
 Entschädigungen im Verwaltungsverfahren festgesetzten Beträgen.
 2 Für Publikationen nach Artikel 95a Absatz 4 des Gesetzes wird eine kostendeckende Gebühr erhoben.
 3 Die Gebühr kann wegen Bedürftigkeit der gebührenpflichtigen Person oder aus
 
 wichtigen Gründen ermässigt oder erlassen werden.
-Art. 34b90
-Art. 3591
+Art. 34b92
+Art. 3593
 
-86
-
-87
 88
+
 89
 90
 91
+92
+93
 
 20
 
@@ -1321,8 +1329,8 @@ Militärversicherung. V
 
 833.11
 
-5. Abschnitt:92 Führung der Militärversicherung93
-Art. 35a94
+5. Abschnitt:94 Führung der Militärversicherung95
+Art. 35a96
 
 Aufgaben
 
@@ -1334,43 +1342,45 @@ rung als eigene Sozialversicherung gemäss der zwischen ihr und dem Bund geschlo
 lung des Personals.
 3 Bei Schadenersatzforderungen wegen Gesundheitsschädigungen von Zivilperso-
 
-nen, für die der Bund nach dem MG95 haftet, klärt die Militärversicherung für das
+nen, für die der Bund nach dem MG97 haftet, klärt die Militärversicherung für das
 Schadenzentrum des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport den Sachverhalt ab und nimmt gegebenenfalls die medizinische Beurteilung vor.
-Art. 35b96
+Art. 35b98
 
-6. Abschnitt:97 Schlussbestimmungen
+6. Abschnitt:99 Schlussbestimmungen
 Art. 36
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 20. März 196498 über die Militärversicherung und der Bundesratsbeschluss vom 8. Mai 196899 betreffend die Unterstellung von Zivilpersonen
+Die Verordnung vom 20. März 1964100 über die Militärversicherung und der Bundesratsbeschluss vom 8. Mai 1968101 betreffend die Unterstellung von Zivilpersonen
 unter die Militärversicherung werden aufgehoben.
-Art. 37100
-Art. 38101
+Art. 37102
+Art. 38103
 
-92
-93
+94
+95
+96
+97
+98
+99
+100
+101
+102
+103
 
 Eingefügt durch Ziff. I der V vom 6. Juni 1994, in Kraft seit 1. Juli 1994 (AS 1994 1400).
 Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit 1. Juli 2005
 (AS 2005 2885).
-94
 Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit 1. Juli 2005
 (AS 2005 2885).
-95
 SR 510.10
-96
 Aufgehoben durch Ziff. I der V vom 27. April 2005, mit Wirkung seit 1. Juli 2005
 (AS 2005 2885).
-97
 Ursprünglich 5. Abschn.
-98
 [AS 1964 265, 1971 994, 1983 1826, 1992 2100]
-99
 [AS 1968 606, 1979 14]
-100 Aufgehoben durch Ziff. IV 54 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Aufgehoben durch Ziff. IV 54 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-101 Aufgehoben durch Ziff. I der V vom 19. Nov. 1997, mit Wirkung seit 1. Jan. 1998
+Aufgehoben durch Ziff. I der V vom 19. Nov. 1997, mit Wirkung seit 1. Jan. 1998
 (AS 1997 2751).
 
 21
