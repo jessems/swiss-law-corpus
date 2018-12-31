@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "28m"
 title: "Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle"
 lang: "de"
-version: "2018-12-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/28m/versions/3320/show_as_json"
+version: "2019-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/28m/versions/3345/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11656"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle
 
-vom 15.06.2007 (Stand 01.12.2018)
+vom 15.06.2007 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -37,6 +37,14 @@ beschliesst:
 
 <sup>1</sup> Die zentrale Statistikstelle des Kantons Luzern wird unter der Bezeichnung «Lustat Statistik Luzern», im Folgenden Lustat genannt, als öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit mit Sitz in Luzern geführt.
 
+###### § 2a \* Aufgaben der zentralen Statistikstelle
+
+<sup>1</sup> Die Lustat ist zuständig für
+
+- a. die Aufgaben der kantonalen Statistik gemäss § 4 des Statistikgesetzes,
+- b. die Koordination, die Durchführung und die Qualitätskontrolle der Registerharmonisierung und die Führung der kantonalen Register gemäss § 2 des Gesetzes über die Harmonisierung amtlicher Register (Registergesetz) vom 25. Mai 2009[^2],
+- c. die Berechnung der Finanzausgleichsleistungen gemäss § 1 Absatz 2 der Verordnung über den Finanzausgleich vom 3. Dezember 2002[^3],
+
 # 2 Organisation
 
 ## 2.1 Kantonale Behörden
@@ -45,27 +53,31 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat
 
-- a. legt gestützt auf den bewilligten Voranschlag das Dotationskapital (Sach- und Bareinlage) der Lustat fest,
+- a. \* legt unter Vorbehalt der Ausgabenbefugnis das Dotationskapital (Sach- und Bareinlage) der Lustat fest,
 - b. genehmigt die Eröffnungsbilanz der Lustat,
-- c. stellt dem Kantonsrat[^2] im Rahmen des Staatsvoranschlages Antrag auf Bewilligung des Globalbudgets,
-- d. genehmigt die Jahresrechnung und den Jahresbericht der Lustat,
-- e. bringt dem Kantonsrat den Geschäftsbericht der Lustat zur Kenntnis,
+- c. \* beschliesst das Mehrjahresprogramm für die Aufgaben der kantonalen Statistik gemäss § 11 Statistikgesetz und die vierjährige Leistungsplanung (Mehrjahresprogramm) für die Aufgaben der Registerharmonisierung und der Führung der kantonalen Register,
+- c<sup>bis</sup>. \* schliesst unter Vorbehalt seiner Ausgabenbefugnis die jährlichen Leistungsvereinbarungen für die Aufgaben der kantonalen Statistik sowie für die Aufgaben der Registerharmonisierung und der Führung der kantonalen Register ab,
+- d. \* genehmigt den Geschäftsbericht der Lustat,
+- e. \* …
 - f. wählt den Präsidenten oder die Präsidentin und die weiteren Mitglieder des Statistikrates und legt deren Entschädigung fest,
 - g. entscheidet über die Entlassung der Mitglieder des Statistikrates.
 
 ###### § 4 Finanzdepartement
 
-<sup>1</sup> Das Finanzdepartement stellt das Controlling sicher. Es orientiert im Rahmen des Beteiligungscontrollings regelmässig den Regierungsrat.
+<sup>1</sup> Das Finanzdepartement schliesst unter Vorbehalt seiner Ausgabenbefugnis die jährliche Leistungsvereinbarung für die Aufgaben bei der Berechnung der Finanzausgleichsleistungen ab. \*
 
 ## 2.2 Organe
 
 ###### § 5 Statistikrat
 
-<sup>1</sup> Der Statistikrat ist das oberste Organ der Lustat. Er ist verantwortlich für die strategische Führung. Der Statistikrat
+<sup>1</sup> Der Statistikrat ist das oberste Organ der Lustat. Er ist verantwortlich für die strategische Führung im Rahmen der gesetzlichen Vorgaben und der Eignerstrategie des Regierungsrates. Der Statistikrat \*
 
-- a. stellt dem Regierungsrat Antrag auf Veränderung und auf Bezug des Dotationskapitals sowie über die Höhe des Globalbudgets,
+- a. \* stellt dem Regierungsrat Antrag auf Veränderung und auf Bezug des Dotationskapitals,
 - b. wählt den Direktor oder die Direktorin und übt die Aufsicht aus,
-- c. erstattet dem Finanzdepartement im Rahmen des Controllings Bericht.
+- c. \* erarbeitet nach den Vorgaben von § 11 des Statistikgesetzes das Mehrjahresprogramm für die Aufgaben der kantonalen Statistik,
+- d. \* erarbeitet das Mehrjahresprogramm für die Aufgaben bei der Registerharmonisierung und der Führung der kantonalen Register,
+- e. \* schliesst die Leistungsvereinbarungen mit dem Regierungsrat und dem Finanzdepartement ab,
+- f. \* verabschiedet den Geschäftsbericht zuhanden des Regierungsrates.
 
 <sup>2</sup> Der Statistikrat besteht aus fünf Mitgliedern. Die Amtsdauer beträgt vier Jahre. Wiederwahl ist möglich.
 
@@ -89,7 +101,7 @@ beschliesst:
 
 ###### § 6a \* Übergeordnetes Recht
 
-<sup>1</sup> Die Lustat ist dem Gesetz über die Steuerung der Finanzen und Leistungen vom 13. September 2010[^3] und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
+<sup>1</sup> Die Lustat ist dem Gesetz über die Steuerung der Finanzen und Leistungen vom 13. September 2010[^4] und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
 
 ###### § 7 Dotationskapital
 
@@ -103,27 +115,29 @@ beschliesst:
 
 <sup>1</sup> Die Lustat finanziert ihre Leistungen mit
 
-- a. Gebühren, Vergütungen und Auslagenersatz gemäss der Verordnung über die Gebühren für statistische Dienstleistungen der zentralen Statistikstelle[^4],
-- b. dem Globalbudget,
+- a. Gebühren, Vergütungen und Auslagenersatz gemäss der Verordnung über die Gebühren für statistische Dienstleistungen der zentralen Statistikstelle[^5],
+- b. \* den jährlichen Abgeltungen gemäss den Leistungsvereinbarungen,
 - c. Dotationskapital (vom Kanton zur Verfügung gestelltes verzinsliches Kapital),
 - d. Fremdmitteln,
 - e. Eigenkapital.
 
-###### § 9 Globalbudget
+###### § 9 Abgeltung \*
 
-<sup>1</sup> Für die Sicherstellung der kantonalen Statistikversorgung gemäss Mehrjahresprogramm spricht der Kantonsrat im Rahmen des Staatsvoranschlages für die Lustat ein Globalbudget.
+<sup>1</sup> … \*
 
-<sup>2</sup> Mit dem Globalbudget werden, soweit erforderlich, namentlich folgende Leistungen finanziert:
+<sup>2</sup> Die Leistungsvereinbarung für die Aufgaben der kantonalen Statistik berücksichtigt bei der Abgeltung insbesondere die Kosten für \*
 
-- a. Durchführung der vom Regierungsrat angeordneten und der Lustat übertragenen Erhebungen,
-- b. zentrale Datenspeicherung und Datenpflege,
-- c. Sicherstellung der statistischen Grundversorgung,
-- d. Erstellung und Veröffentlichung von Analysen mit übergeordneter Bedeutung,
-- e. Koordination der statistischen Aktivitäten gemäss Statistikgesetz,
-- f. Beratung der kantonalen Dienststellen,
-- g. Erstellung des Mehrjahresprogramms,
-- h. Zusammenarbeit mit den Statistikstellen des Bundes und der Kantone,
-- i. Entschädigung der Mitglieder des Statistikrates.
+- a. \* die Durchführung der vom Regierungsrat angeordneten und der Lustat übertragenen Erhebungen,
+- b. \* die zentrale Datenspeicherung und Datenpflege,
+- c. \* die Sicherstellung der statistischen Grundversorgung,
+- d. \* die Erstellung und Veröffentlichung von Analysen mit übergeordneter Bedeutung,
+- e. \* die Koordination der statistischen Aktivitäten gemäss Statistikgesetz,
+- f. \* die methodische Beratung der kantonalen Dienststellen,
+- g. \* …
+- h. \* die Zusammenarbeit mit den Statistikstellen des Bundes und der Kantone,
+- i. \* die Entschädigung der Mitglieder des Statistikrates.
+
+<sup>3</sup> Die Abgeltungen für die Aufgaben der Registerharmonisierung und der Führung der kantonalen Register nach dem Registergesetz[^6] und für die Berechnung der Finanzausgleichsleistungen nach dem Gesetz über den Finanzausgleich vom 5. März 2002[^7] werden in den Verordnungen zu diesen Gesetzen geregelt. \*
 
 ###### § 10 Eigenkapital \*
 
@@ -133,17 +147,17 @@ beschliesst:
 
 # 4 Finanzhaushalt
 
-###### § 11 Finanz- und Entwicklungsplan
+###### § 11 Finanzplan \*
 
-<sup>1</sup> Die Lustat erstellt einen Finanz- und Entwicklungsplan. Dieser umfasst alle Bereiche, die in die Jahresrechnung aufgenommen werden, und gibt Auskunft über die mittelfristige Entwicklung der Leistungen und der Ressourcen. Der Finanz- und Entwicklungsplan ist jährlich zu aktualisieren.
+<sup>1</sup> Die Lustat erstellt einen Finanzplan. Dieser umfasst alle Bereiche, die in die Jahresrechnung aufgenommen werden, und gibt Auskunft über die mittelfristige Entwicklung der Leistungen und der Ressourcen. Der Finanzplan ist jährlich zu aktualisieren. \*
 
-<sup>2</sup> Die Lustat bringt dem Finanzdepartement den Finanz- und Entwicklungsplan im Hinblick auf den Integrierten Finanz- und Aufgabenplan rechtzeitig zur Kenntnis.
+<sup>2</sup> Die Lustat bringt dem Finanzdepartement den Finanzplan im Hinblick auf den Aufgaben- und Finanzplan des Kantons rechtzeitig zur Kenntnis. \*
 
 ###### § 12 Geschäftsbericht
 
 <sup>1</sup> Die Lustat erstellt für jedes Kalenderjahr einen Geschäftsbericht mit Jahresrechnung und Jahresbericht.
 
-<sup>2</sup> Die Jahresrechnung umfasst mindestens die Bilanz samt Anlagebuchhaltung und die Laufende Rechnung.
+<sup>2</sup> … \*
 
 # 5 Betriebseinrichtungen, Infrastruktur und Dienstleistungen
 
@@ -161,7 +175,7 @@ beschliesst:
 
 ###### § 15 Änderung von Erlassen
 
-<sup>1</sup> Die im Zusammenhang mit dieser Verordnung erforderlichen Änderungen von Erlassen werden gemäss Anhang[^5] vorgenommen.
+<sup>1</sup> Die im Zusammenhang mit dieser Verordnung erforderlichen Änderungen von Erlassen werden gemäss Anhang[^8] vorgenommen.
 
 ###### § 16 Inkrafttreten
 
@@ -174,9 +188,40 @@ G 2007 208
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 15.06.2007 | 01.01.2008 | Erstfassung | G 2007 208 |
+| § 2a | 27.11.2018 | 01.01.2019 | eingefügt | G 2018-098 |
+| § 3 Abs. 1, a. | 27.11.2018 | 01.01.2019 | geändert | G 2018-098 |
+| § 3 Abs. 1, c. | 27.11.2018 | 01.01.2019 | geändert | G 2018-098 |
+| § 3 Abs. 1, c<sup>bis</sup>. | 27.11.2018 | 01.01.2019 | eingefügt | G 2018-098 |
+| § 3 Abs. 1, d. | 27.11.2018 | 01.01.2019 | geändert | G 2018-098 |
+| § 3 Abs. 1, e. | 27.11.2018 | 01.01.2019 | aufgehoben | G 2018-098 |
+| § 4 Abs. 1 | 27.11.2018 | 01.01.2019 | geändert | G 2018-098 |
+| § 5 Abs. 1 | 27.11.2018 | 01.01.2019 | geändert | G 2018-098 |
+| § 5 Abs. 1, a. | 27.11.2018 | 01.01.2019 | geändert | G 2018-098 |
+| § 5 Abs. 1, c. | 27.11.2018 | 01.01.2019 | geändert | G 2018-098 |
+| § 5 Abs. 1, d. | 27.11.2018 | 01.01.2019 | eingefügt | G 2018-098 |
+| § 5 Abs. 1, e. | 27.11.2018 | 01.01.2019 | eingefügt | G 2018-098 |
+| § 5 Abs. 1, f. | 27.11.2018 | 01.01.2019 | eingefügt | G 2018-098 |
 | § 6a | 17.12.2010 | 01.01.2011 | eingefügt | G 2010 394 |
+| § 8 Abs. 1, b. | 27.11.2018 | 01.01.2019 | geändert | G 2018-098 |
+| § 9 | 27.11.2018 | 01.01.2019 | Titel geändert | G 2018-098 |
+| § 9 Abs. 1 | 27.11.2018 | 01.01.2019 | aufgehoben | G 2018-098 |
+| § 9 Abs. 2 | 27.11.2018 | 01.01.2019 | geändert | G 2018-098 |
+| § 9 Abs. 2, a. | 27.11.2018 | 01.01.2019 | geändert | G 2018-098 |
+| § 9 Abs. 2, b. | 27.11.2018 | 01.01.2019 | geändert | G 2018-098 |
+| § 9 Abs. 2, c. | 27.11.2018 | 01.01.2019 | geändert | G 2018-098 |
+| § 9 Abs. 2, d. | 27.11.2018 | 01.01.2019 | geändert | G 2018-098 |
+| § 9 Abs. 2, e. | 27.11.2018 | 01.01.2019 | geändert | G 2018-098 |
+| § 9 Abs. 2, f. | 27.11.2018 | 01.01.2019 | geändert | G 2018-098 |
+| § 9 Abs. 2, g. | 27.11.2018 | 01.01.2019 | aufgehoben | G 2018-098 |
+| § 9 Abs. 2, h. | 27.11.2018 | 01.01.2019 | geändert | G 2018-098 |
+| § 9 Abs. 2, i. | 27.11.2018 | 01.01.2019 | geändert | G 2018-098 |
+| § 9 Abs. 3 | 27.11.2018 | 01.01.2019 | eingefügt | G 2018-098 |
 | § 10 | 27.11.2018 | 01.12.2018 | Titel geändert | G 2018-098 |
 | § 10 Abs. 1 | 27.11.2018 | 01.12.2018 | geändert | G 2018-098 |
+| § 11 | 27.11.2018 | 01.01.2019 | Titel geändert | G 2018-098 |
+| § 11 Abs. 1 | 27.11.2018 | 01.01.2019 | geändert | G 2018-098 |
+| § 11 Abs. 2 | 27.11.2018 | 01.01.2019 | geändert | G 2018-098 |
+| § 12 Abs. 2 | 27.11.2018 | 01.01.2019 | aufgehoben | G 2018-098 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -184,11 +229,45 @@ G 2007 208
 |---|---|---|---|---|
 | 15.06.2007 | 01.01.2008 | Erlass | Erstfassung | G 2007 208 |
 | 17.12.2010 | 01.01.2011 | § 6a | eingefügt | G 2010 394 |
+| 27.11.2018 | 01.01.2019 | § 2a | eingefügt | G 2018-098 |
+| 27.11.2018 | 01.01.2019 | § 3 Abs. 1, a. | geändert | G 2018-098 |
+| 27.11.2018 | 01.01.2019 | § 3 Abs. 1, c. | geändert | G 2018-098 |
+| 27.11.2018 | 01.01.2019 | § 3 Abs. 1, c<sup>bis</sup>. | eingefügt | G 2018-098 |
+| 27.11.2018 | 01.01.2019 | § 3 Abs. 1, d. | geändert | G 2018-098 |
+| 27.11.2018 | 01.01.2019 | § 3 Abs. 1, e. | aufgehoben | G 2018-098 |
+| 27.11.2018 | 01.01.2019 | § 4 Abs. 1 | geändert | G 2018-098 |
+| 27.11.2018 | 01.01.2019 | § 5 Abs. 1 | geändert | G 2018-098 |
+| 27.11.2018 | 01.01.2019 | § 5 Abs. 1, a. | geändert | G 2018-098 |
+| 27.11.2018 | 01.01.2019 | § 5 Abs. 1, c. | geändert | G 2018-098 |
+| 27.11.2018 | 01.01.2019 | § 5 Abs. 1, d. | eingefügt | G 2018-098 |
+| 27.11.2018 | 01.01.2019 | § 5 Abs. 1, e. | eingefügt | G 2018-098 |
+| 27.11.2018 | 01.01.2019 | § 5 Abs. 1, f. | eingefügt | G 2018-098 |
+| 27.11.2018 | 01.01.2019 | § 8 Abs. 1, b. | geändert | G 2018-098 |
+| 27.11.2018 | 01.01.2019 | § 9 | Titel geändert | G 2018-098 |
+| 27.11.2018 | 01.01.2019 | § 9 Abs. 1 | aufgehoben | G 2018-098 |
+| 27.11.2018 | 01.01.2019 | § 9 Abs. 2 | geändert | G 2018-098 |
+| 27.11.2018 | 01.01.2019 | § 9 Abs. 2, a. | geändert | G 2018-098 |
+| 27.11.2018 | 01.01.2019 | § 9 Abs. 2, b. | geändert | G 2018-098 |
+| 27.11.2018 | 01.01.2019 | § 9 Abs. 2, c. | geändert | G 2018-098 |
+| 27.11.2018 | 01.01.2019 | § 9 Abs. 2, d. | geändert | G 2018-098 |
+| 27.11.2018 | 01.01.2019 | § 9 Abs. 2, e. | geändert | G 2018-098 |
+| 27.11.2018 | 01.01.2019 | § 9 Abs. 2, f. | geändert | G 2018-098 |
+| 27.11.2018 | 01.01.2019 | § 9 Abs. 2, g. | aufgehoben | G 2018-098 |
+| 27.11.2018 | 01.01.2019 | § 9 Abs. 2, h. | geändert | G 2018-098 |
+| 27.11.2018 | 01.01.2019 | § 9 Abs. 2, i. | geändert | G 2018-098 |
+| 27.11.2018 | 01.01.2019 | § 9 Abs. 3 | eingefügt | G 2018-098 |
 | 27.11.2018 | 01.12.2018 | § 10 | Titel geändert | G 2018-098 |
 | 27.11.2018 | 01.12.2018 | § 10 Abs. 1 | geändert | G 2018-098 |
+| 27.11.2018 | 01.01.2019 | § 11 | Titel geändert | G 2018-098 |
+| 27.11.2018 | 01.01.2019 | § 11 Abs. 1 | geändert | G 2018-098 |
+| 27.11.2018 | 01.01.2019 | § 11 Abs. 2 | geändert | G 2018-098 |
+| 27.11.2018 | 01.01.2019 | § 12 Abs. 2 | aufgehoben | G 2018-098 |
 
 [^1]: SRL Nr. 28a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 3 und 9 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
-[^3]: SRL Nr. 600 (G 2010 252)
-[^4]: SRL Nr. 28c
-[^5]: Die Erlassänderungen, die der Regierungsrat am 15. Juni 2007 zusammen mit der Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle beschlossen hat, bilden gemäss § 15 einen Bestandteil dieser Verordnung. Sie wurden in einem Anhang wiedergegeben, der am 14. Juli 2007 in der Gesetzessammlung veröffentlicht wurde (G 2007 213). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+[^2]: SRL Nr. 25
+[^3]: SRL Nr. 611
+[^4]: SRL Nr. 600 (G 2010 252)
+[^5]: SRL Nr. 28c
+[^6]: SRL Nr. 25
+[^7]: SRL Nr. 610
+[^8]: Die Erlassänderungen, die der Regierungsrat am 15. Juni 2007 zusammen mit der Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle beschlossen hat, bilden gemäss § 15 einen Bestandteil dieser Verordnung. Sie wurden in einem Anhang wiedergegeben, der am 14. Juli 2007 in der Gesetzessammlung veröffentlicht wurde (G 2007 213). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
