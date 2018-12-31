@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "172.41"
 title: "Loi sur le fonds d'aide aux communes"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/54287/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/54289/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10204"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur le fonds d'aide aux communes (LFAC)
 
 Etat au
 er
-1 janvier 2016
+1 janvier 2019
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 4 avril 2001,
@@ -42,6 +42,15 @@ communes peuvent également bénéficier d'une aide du fonds.
 Le fonds est également mis à contribution dans le cadre de la péréquation
 financière intercommunale, pour le financement de la péréquation verticale des
 ressources.
+2bis
+
+Le fonds est également mis à contribution pour le financement en 2019 de
+l’allocation complémentaire au volet «ressources» de la péréquation financière
+intercommunale conformément aux dispositions transitoires à la modification
+du 5 décembre 2017 des décrets fixant les coefficients de l'impôt cantonal
+direct et de l'impôt communal direct dus par les personnes physiques et fixant
+les coefficients de l'impôt cantonal et communal sur le bénéfice et le capital
+des personnes morales, du 2 décembre 2013.
 3
 
 Le fonds remplace et reprend le fonds de compensation destiné à venir en
@@ -60,6 +69,26 @@ concernant la répartition de la part du canton au produit de l'impôt fédéral
 direct, du 26 juin 19953);
 b) par toute autre ressource affectée par le Grand Conseil dans ce but.
 
+o
+
+FO 2010 N
+1)
+er
+Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006, L
+du 25 janvier 2011 (FO 2011 N° 5) avec effet au 15 mars 2011 et L du 4 décembre 2018 (FO
+er
+2018 N° 50) avec effet au 1 janvier 2019
+2)
+er
+Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006 et
+er
+L du 2 décembre 2014 (FO 2014 N° 51) avec effet au 1 janvier 2015
+3)
+RSN 637.20
+
+1
+
+172.41
 Octroi des aides
 par le Conseil
 d'Etat
@@ -80,24 +109,7 @@ annuels
 
 Art. 44) Le Conseil d'Etat fixe par voie réglementaire la limite des
 engagements annuels du fonds.
-o
 
-FO 2010 N
-1)
-er
-Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006 et
-L du 25 janvier 2011 (FO 2011 N° 5) avec effet au 15 mars 2011
-2)
-er
-Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006 et
-er
-L du 2 décembre 2014 (FO 2014 N° 51) avec effet au 1 janvier 2015
-3)
-RSN 637.20
-
-1
-
-172.41
 Sortes d'aides et
 interventions pour
 la péréquation
@@ -155,6 +167,17 @@ d'exécution de la présente loi.
 
 Les aides de fonctionnement sont accordées sous la forme de subsides ou de
 prêts sans intérêts.
+
+4)
+5)
+
+2
+
+Teneur selon L du 3 décembre 2002 (FO 2002 N° 96)
+er
+Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
+
+172.41
 Aides
 d'encouragement
 
@@ -177,16 +200,6 @@ Les aides d'encouragement sont accordées sous la forme de subsides.
 
 Le Conseil d'Etat peut fixer des plafonds d'aide en fonction de la taille des
 communes intéressées.
-4)
-5)
-
-2
-
-Teneur selon L du 3 décembre 2002 (FO 2002 N° 96)
-er
-Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
-
-172.41
 Equité
 
 Art. 9 Si l'équité l'exige, le Conseil d'Etat peut fixer d'autres conditions à
