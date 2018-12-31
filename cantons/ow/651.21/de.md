@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.21"
 title: "Fischereiverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/651.21/versions/902/show_as_json"
+version: "2019-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/651.21/versions/1733/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13136"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Fischereiverordnung
 
-vom 18.12.1997 (Stand 01.01.2015)
+(FiV)
+
+vom 18.12.1997 (Stand 01.01.2019)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -82,7 +84,7 @@ beschliesst:
 
 ###### Art. 4 Fischereikommission
 
-<sup>1</sup> Die Fischereikommission besteht aus sieben bis neun Mitgliedern. Sie wird durch den Leiter oder die Leiterin der zuständigen Fachstelle präsidiert. Die amtliche Fischereiaufsicht nimmt an den Sitzungen mit beratender Stimme teil. Die Berufs- und Angelfischerkreise, die Fischereivereine und die Naturschutzinteressen sollen in der Kommission vertreten sein. Die Fischereivereine haben für ihre Vertretung das unverbindliche Vorschlagsrecht. \*
+<sup>1</sup> Die Fischereikommission besteht aus fünf bis sieben Mitgliedern. Sie wird durch den Leiter oder die Leiterin der zuständigen Fachstelle präsidiert. Die amtliche Fischereiaufsicht nimmt an den Sitzungen mit beratender Stimme teil. Die Berufs- und Angelfischerkreise, die Fischereivereine und die Naturschutzinteressen sollen in der Kommission vertreten sein. Die Fischereivereine haben für ihre Vertretung das unverbindliche Vorschlagsrecht. \*
 
 <sup>2</sup> Die Fischereikommission berät den Regierungsrat und das zuständige Departement in allen wichtigen Bereichen der Fischerei, insbesondere in Fragen der Bewirtschaftungsplanung.
 
@@ -410,7 +412,8 @@ geändert durch
 - Nachtrag vom 11. September 2008, in Kraft seit 1. Januar 2009 (OGS 2008, 70),
 - Nachtrag zum Fischereigesetz vom 28. Januar 2010, vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 28. Oktober 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 2 und 9),
 - das Veterinärgesetz vom 2. Dezember 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 75, OGS 2011, 3)
-- Nachtrag vom 11. September 2014 (OGS 2014, 36; Botschaft und Vorlage des Regierungsrats vom 17. Juni 2014; Sitzung des Kantonsrats vom 11. September 2014 [23.14.03]), vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 12. Dezember 2014 (OGS 2014, 60), in Kraft seit 1. Januar 2015 (OGS 2014, 45)
+- Nachtrag vom 11. September 2014 (OGS 2014, 36; Botschaft und Vorlage des Regierungsrats vom 17. Juni 2014; Sitzung des Kantonsrats vom 11. September 2014 [23.14.03]), vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 12. Dezember 2014 (OGS 2014, 60), in Kraft seit 1. Januar 2015 (OGS 2014, 45),
+- Nachtrag vom 17. Dezember 2018 (OGS 2018, 48), Botschaft und Vorlage des Regierungsrats vom 13. November 2018, Kantonsratssitzungen vom 5. und 17. Dezember 2018 (22.18.06), in Kraft seit 1. Januar 2019 (OGS 2019, 6)
 
 OGS 1997, 109
 
@@ -491,6 +494,7 @@ OGS 1997, 109
 | 11.09.2014 | 01.01.2015 | Art. 37 Abs. 3 | geändert | OGS 2014, 36 |
 | 11.09.2014 | 01.01.2015 | Art. 39 Abs. 1 | geändert | OGS 2014, 36 |
 | 11.09.2014 | 01.01.2015 | Art. 41 Abs. 1 | geändert | OGS 2014, 36 |
+| 17.12.2018 | 01.01.2019 | Art. 4 Abs. 1 | geändert | OGS 2018, 48 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -514,6 +518,7 @@ OGS 1997, 109
 | Art. 3 Abs. 2, m. | 02.12.2010 | 01.01.2011 | eingefügt | OGS 2010, 75 |
 | Art. 4 Abs. 1 | 25.10.2002 | 01.01.2003 | geändert | OGS 2002, 58 |
 | Art. 4 Abs. 1 | 11.09.2008 | 01.01.2009 | geändert | OGS 2008, 70 |
+| Art. 4 Abs. 1 | 17.12.2018 | 01.01.2019 | geändert | OGS 2018, 48 |
 | Art. 5 | 11.09.2008 | 01.01.2009 | totalrevidiert | OGS 2008, 70 |
 | Art. 5 Abs. 2 | 25.10.2002 | 01.01.2003 | geändert | OGS 2002, 58 |
 | Art. 5 Abs. 3 | 25.10.2002 | 01.01.2003 | geändert | OGS 2002, 58 |
