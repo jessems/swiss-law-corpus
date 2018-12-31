@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "836.100"
 title: "Kantonale Verordnung über die Familienzulagen"
 lang: "fr"
-version: "2013-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/836.100/versions/2148/show_as_json"
+version: "2019-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/836.100/versions/2471/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18938"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>cantonale sur les allocations familiales
 
 (OcAFam)
 
-du 14.01.2009 (état 01.01.2013)
+du 14.01.2009 (état 01.01.2019)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -263,7 +263,9 @@ arrête:
 
 ###### Art. 36 Membres de la famille travaillant dans l'exploitation agricole
 
-<sup>1</sup> Le taux de contribution pour les membres de la famille travaillant dans l'exploitation agricole est fixé à 0.8 pour cent du salaire soumis à l'AVS.
+<sup>1</sup> Le taux de contribution pour les membres de la famille travaillant dans l'exploitation agricole est fixé au maximum à 0.8 pour cent du salaire soumis à l'AVS. \*
+
+<sup>2</sup> Le Conseil d'Etat adapte le taux de contribution par analogie au taux de contribution des agriculteurs indépendants. \*
 
 ###### Art. 37 Procédure d'encaissement des contributions
 
@@ -301,14 +303,26 @@ arrête:
 
 # 3 Fonds pour la famille
 
-###### Art. 45 Bénéficiaires canton
+###### Art. 45 Bénéficiaires de l’allocation de ménage \*
 
-<sup>1</sup> Peuvent bénéficier des prestations du fonds, les personnes seules ou couples domiciliés dans le canton assumant en Suisse la garde et l'éducation d'un ou plusieurs enfants âgés de moins de 20 ans dont le revenu déterminant ne dépasse pas les limites de revenu fixées par le Conseil d'Etat.
+<sup>1</sup> Peuvent bénéficier de l’allocation de ménage, les personnes seules ou couples domiciliés dans le canton assumant en Suisse la garde et l'éducation d'un ou plusieurs enfants âgés de moins de 20 ans dont le revenu déterminant ne dépasse pas les limites de revenu fixées par le Conseil d'Etat. \*
 
 <sup>2</sup> Le Conseil d'Etat fixe annuellement les limites de revenu donnant droit à l'allocation de ménage. Pour ce faire, il se fonde notamment sur:
 
 - a) les moyens financiers à disposition;
 - b) la situation familiale des personnes concernées.
+
+###### Art. 45a \* Bénéficiaires de l’aide unique pour enfant malade ou accidenté
+
+<sup>1</sup> Peuvent bénéficier de l’aide unique, les parents domiciliés dans le canton, dont la présence requise auprès d’un enfant malade ou accidenté entraîne des difficultés financières pour la famille résultant d’une diminution substantielle de revenus ou de charges supplémentaires.
+
+<sup>2</sup> Le droit à l'aide n'existe que lorsque les soins ou le traitement hospitalier ont une durée de 30 jours au moins et concerne un enfant jusqu'à 18 ans; si l'enfant est en formation l'aide est accordée jusqu'à la fin de sa formation, mais au plus tard jusqu'à l'âge de 25 ans.
+
+<sup>3</sup> Le Conseil d’Etat fixe les limites de revenu donnant droit à l’aide. Il se fonde notamment sur le salaire médian dans le canton.
+
+###### Art. 45b \* Bénéficiaires de l’allocation de naissance ou d’adoption pour personnes au chômage
+
+<sup>1</sup> Peuvent bénéficier de l’allocation de naissance ou d’adoption, les parents domiciliés dans le canton, au bénéfice d’une indemnité de chômage, dont aucune personne ne peut faire valoir de droit à une allocation de naissance ou d’adoption pour l’enfant.
 
 ###### Art. 46 \* …
 
@@ -316,15 +330,28 @@ arrête:
 
 ###### Art. 48 \* …
 
-###### Art. 49 Détermination du droit
+###### Art. 49 Détermination du droit pour l’allocation de ménage \*
 
-<sup>1</sup> Les dispositions sur le revenu déterminant, la fortune et les déductions correspondent à celles applicables en matière de réduction des primes de l’assurance-maladie de base. \*
+<sup>1</sup> Les dispositions sur le revenu déterminant, la fortune et les déductions correspondent à celles applicables en matière de réduction des primes de l’assurance-maladie de base. Pour les concubins, les revenus déterminants, la fortune et les déductions sont cumulés. \*
 
 <sup>2</sup> La situation familiale déterminante est celle qui prévaut au 31 décembre de l'année précédant celle pour laquelle l'allocation de ménage est due.
 
 <sup>3</sup> Les changements dans la situation familiale ou personnelle intervenant en cours d'année sont pris en compte l'année suivante.
 
 <sup>4</sup> Le droit à l'allocation de ménage n'existe que si la famille a encore son domicile en Valais au 30 septembre.
+
+###### Art. 49a \* Détermination du droit à l’aide unique pour enfant malade ou accidenté
+
+<sup>1</sup> Le montant de l’aide peut varier entre 500 et 7'000 francs. Il correspond au déséquilibre financier effectif sur une durée de trois mois.
+
+<sup>2</sup> Les frais pris en considération dans le calcul de l’aide ne concernent pas directement l’enfant malade. Il s’agit, notamment:
+
+- a) des frais de transport;
+- b) des frais de repas à l’extérieur;
+- c) des frais d’hébergement;
+- d) des frais d’aides à domicile ou de garde des enfants.
+
+<sup>3</sup> L’aide est renouvelable une fois, en cas de durée des soins ou du traitement hospitalier supérieur à 3 mois.
 
 ###### Art. 50 Obligation de renseigner
 
@@ -334,7 +361,7 @@ arrête:
 
 <sup>1</sup> La caisse peut requérir gratuitement de l'administration cantonale des contributions tout renseignement utile pour examiner le droit aux allocations de ménage.
 
-###### Art. 52 Modalités
+###### Art. 52 Modalités pour l’allocation de ménage \*
 
 <sup>1</sup> Le droit à l'allocation de ménage est déterminé en principe automatiquement sur la base des données fiscales.
 
@@ -342,17 +369,21 @@ arrête:
 
 <sup>3</sup> Les personnes seules ou couples avec charge d'enfant domiciliés dans le canton pour qui les données fiscales font défaut doivent présenter une demande auprès de l'administration du fonds jusqu'au 30 septembre de l'année pour laquelle les prestations sont demandées.
 
+###### Art. 52a \* Modalités pour l’aide unique pour enfant malade ou accidenté
+
+<sup>1</sup> Les familles doivent présenter une demande auprès de l'administration du fonds.
+
 ###### Art. 53 Notification
 
 <sup>1</sup> Lorsque les prestations du fonds sont accordées, le bénéficiaire en est informé par une communication écrite de l'organe d'exécution.
 
 <sup>2</sup> Lorsque des prestations du fonds sont refusées aux intéressés qui ont présenté une demande spéciale, une décision leur est notifiée.
 
-###### Art. 54 Versement des prestations
+###### Art. 54 Versement de l’allocation de ménage \*
 
 <sup>1</sup> Pour autant que le droit à la prestation ait pu être fixé, l'allocation annuelle de ménage est versée uniquement en Suisse, en décembre, sur un compte postal ou bancaire de l'assuré. A défaut d'indications nécessaires au paiement sur un compte, les frais seront déduits de l'allocation.
 
-###### Art. 55 Contributions au financement
+###### Art. 55 Contributions au financement et indemnisation \*
 
 <sup>1</sup> Les contributions au financement du fonds sont calculées sur la base des salaires et des revenus de l’année précédente. \*
 
@@ -361,6 +392,10 @@ arrête:
 <sup>3</sup> Les contributions font l'objet d'une facture qui doit être honorée pour le 31 octobre de l'année en cours; en cas de nécessité, des acomptes peuvent être exigés avant l'établissement de la facture annuelle.
 
 <sup>4</sup> En cas de non-paiement de la contribution, les dispositions des articles 18 et 20 de la loi sont applicables à l'encontre de la caisse récalcitrante.
+
+<sup>5</sup> L’indemnisation des caisses d’allocations familiales est fixée à deux francs par membre affilié, mais au moins à 0.5 pour cent des montants encaissés au titre de la contribution au fonds. Un montant minimum de 500 francs est garanti indépendamment du nombre de membres. \*
+
+<sup>6</sup> Les indemnités sont déduites de la facture annuelle. \*
 
 ###### Art. 56 Tâches du Fonds pour la famille
 
@@ -486,6 +521,8 @@ taux de financement moyen: 3.5%
 
 <sup>6</sup> Le secrétariat du Conseil de surveillance est assumé par la Caisse de compensation du canton du Valais
 
+<sup>7</sup> Il statue sur les oppositions en matière d’aide unique pour enfant malade ou accidenté. \*
+
 # 7 Dispositions transitoires et finales
 
 ###### Art. 71 Nouvelles caisses d'allocations familiales
@@ -526,6 +563,22 @@ RCV BO/Abl. 5/2009
 | 10.01.2013 | 01.01.2013 | Art. 62 al. 1 | modifié | BO/Abl. 3/2013 |
 | 10.01.2013 | 01.01.2013 | Art. 62 al. 3 | modifié | BO/Abl. 3/2013 |
 | 10.10.2013 | 01.01.2013 | Art. 28 al. 3 | abrogé | BO/Abl. 3/2013 |
+| 31.10.2018 | 01.01.2019 | Art. 36 al. 1 | modifié | RO/AGS 2018-064 |
+| 31.10.2018 | 01.01.2019 | Art. 36 al. 2 | introduit | RO/AGS 2018-064 |
+| 31.10.2018 | 01.01.2019 | Art. 45 | titre modifié | RO/AGS 2018-064 |
+| 31.10.2018 | 01.01.2019 | Art. 45 al. 1 | modifié | RO/AGS 2018-064 |
+| 31.10.2018 | 01.01.2019 | Art. 45a | introduit | RO/AGS 2018-064 |
+| 31.10.2018 | 01.01.2019 | Art. 45b | introduit | RO/AGS 2018-064 |
+| 31.10.2018 | 01.01.2019 | Art. 49 | titre modifié | RO/AGS 2018-064 |
+| 31.10.2018 | 01.01.2019 | Art. 49 al. 1 | modifié | RO/AGS 2018-064 |
+| 31.10.2018 | 01.01.2019 | Art. 49a | introduit | RO/AGS 2018-064 |
+| 31.10.2018 | 01.01.2019 | Art. 52 | titre modifié | RO/AGS 2018-064 |
+| 31.10.2018 | 01.01.2019 | Art. 52a | introduit | RO/AGS 2018-064 |
+| 31.10.2018 | 01.01.2019 | Art. 54 | titre modifié | RO/AGS 2018-064 |
+| 31.10.2018 | 01.01.2019 | Art. 55 | titre modifié | RO/AGS 2018-064 |
+| 31.10.2018 | 01.01.2019 | Art. 55 al. 5 | introduit | RO/AGS 2018-064 |
+| 31.10.2018 | 01.01.2019 | Art. 55 al. 6 | introduit | RO/AGS 2018-064 |
+| 31.10.2018 | 01.01.2019 | Art. 70 al. 7 | introduit | RO/AGS 2018-064 |
 
 # Tableau des modifications par disposition
 
@@ -541,11 +594,27 @@ RCV BO/Abl. 5/2009
 | Art. 29 al. 1 | 10.01.2013 | 01.01.2013 | modifié | BO/Abl. 3/2013 |
 | Art. 29 al. 2 | 10.01.2013 | 01.01.2013 | modifié | BO/Abl. 3/2013 |
 | Art. 29 al. 3 | 10.01.2013 | 01.01.2013 | modifié | BO/Abl. 3/2013 |
+| Art. 36 al. 1 | 31.10.2018 | 01.01.2019 | modifié | RO/AGS 2018-064 |
+| Art. 36 al. 2 | 31.10.2018 | 01.01.2019 | introduit | RO/AGS 2018-064 |
+| Art. 45 | 31.10.2018 | 01.01.2019 | titre modifié | RO/AGS 2018-064 |
+| Art. 45 al. 1 | 31.10.2018 | 01.01.2019 | modifié | RO/AGS 2018-064 |
+| Art. 45a | 31.10.2018 | 01.01.2019 | introduit | RO/AGS 2018-064 |
+| Art. 45b | 31.10.2018 | 01.01.2019 | introduit | RO/AGS 2018-064 |
 | Art. 46 | 23.05.2012 | 08.06.2012 | abrogé | BO/Abl. 23/2012 |
 | Art. 47 | 23.05.2012 | 08.06.2012 | abrogé | BO/Abl. 23/2012 |
 | Art. 48 | 23.05.2012 | 08.06.2012 | abrogé | BO/Abl. 23/2012 |
+| Art. 49 | 31.10.2018 | 01.01.2019 | titre modifié | RO/AGS 2018-064 |
 | Art. 49 al. 1 | 23.05.2012 | 08.06.2012 | modifié | BO/Abl. 23/2012 |
+| Art. 49 al. 1 | 31.10.2018 | 01.01.2019 | modifié | RO/AGS 2018-064 |
+| Art. 49a | 31.10.2018 | 01.01.2019 | introduit | RO/AGS 2018-064 |
+| Art. 52 | 31.10.2018 | 01.01.2019 | titre modifié | RO/AGS 2018-064 |
+| Art. 52a | 31.10.2018 | 01.01.2019 | introduit | RO/AGS 2018-064 |
+| Art. 54 | 31.10.2018 | 01.01.2019 | titre modifié | RO/AGS 2018-064 |
+| Art. 55 | 31.10.2018 | 01.01.2019 | titre modifié | RO/AGS 2018-064 |
 | Art. 55 al. 1 | 10.01.2013 | 01.01.2013 | modifié | BO/Abl. 3/2013 |
+| Art. 55 al. 5 | 31.10.2018 | 01.01.2019 | introduit | RO/AGS 2018-064 |
+| Art. 55 al. 6 | 31.10.2018 | 01.01.2019 | introduit | RO/AGS 2018-064 |
 | Art. 61 al. 1 | 10.01.2013 | 01.01.2013 | modifié | BO/Abl. 3/2013 |
 | Art. 62 al. 1 | 10.01.2013 | 01.01.2013 | modifié | BO/Abl. 3/2013 |
 | Art. 62 al. 3 | 10.01.2013 | 01.01.2013 | modifié | BO/Abl. 3/2013 |
+| Art. 70 al. 7 | 31.10.2018 | 01.01.2019 | introduit | RO/AGS 2018-064 |
