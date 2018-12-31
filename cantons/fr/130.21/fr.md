@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "130.21"
 title: "Reglement des Justizrats"
 lang: "fr"
-version: "2011-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/130.21/versions/6036/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/130.21/versions/8400/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6420"
 format: "lexwork"
 ---
@@ -15,17 +15,15 @@ Règlement du Conseil de la magistrature
 
 (RCM)
 
-du 18.08.2008 (version entrée en vigueur le 01.01.2011)
+du 14.01.2019 (version entrée en vigueur le 01.01.2019)
 
-Le Conseil de la magistrature du canton de Fribourg[^1]
+Le Conseil de la magistrature du canton de Fribourg
 
 Vu les articles 125 à 128 de la Constitution du canton de Fribourg du 16 mai 2004 (Cst.);
 
-Vu la loi du 6 octobre 2006 sur le Conseil de la magistrature (LCM), en particulier son article 9;
+Vu la loi du 6 septembre 2006 sur le Grand Conseil (LGC), en particulier ses articles 78a et 198a;
 
-Vu la loi du 11 mai 2007 sur l'élection et la surveillance des juges;
-
-Vu la loi du 6 septembre 2006 sur le Grand Conseil, en particulier ses articles 78a et 198a,
+Vu la loi du 31 mai 2010 sur la justice (LJ), en particulier ses articles 90 et suivants;
 
 Adopte ce qui suit:
 
@@ -35,19 +33,19 @@ Adopte ce qui suit:
 
 ###### Art. 1 Siège
 
-<sup>1</sup> Le Conseil de la magistrature (ci-après: «le Conseil») a son siège à Fribourg.
+<sup>1</sup> Le Conseil de la magistrature (ci-après: le Conseil) a son siège à Fribourg.
 
 ###### Art. 2 Organes
 
 <sup>1</sup> Les organes du Conseil sont le Conseil plénier, la présidence, la vice-présidence et les commissions.
 
-<sup>2</sup> Le Conseil compte trois commissions permanentes, à savoir la Commission de surveillance administrative, la Commission de surveillance disciplinaire et la Commission des élections. Le Conseil peut instituer d'autres commissions pour l'examen de questions particulières.
+<sup>2</sup> Le Conseil compte trois commissions permanentes, à savoir la Commission de surveillance administrative, la Commission des élections et la Commission de surveillance disciplinaire. Le Conseil peut instituer d'autres commissions pour l'examen de questions particulières.
 
 <sup>3</sup> Les commissions permanentes sont composées de trois membres. Chacune désigne sa présidence; celle-ci signe les actes de sa commission.
 
 ###### Art. 3 Rang des membres
 
-<sup>1</sup> Après la présidence et la vice-présidence, les membres du Conseil prennent rang selon l'ordre constitutionnel déterminé par l'article 126 Cst. S'agissant des deux membres mentionnés à l'article 126 al. 1 let. h Cst., à ancienneté égale au sein du Conseil, le doyen ou la doyenne d'âge a la préséance.
+<sup>1</sup> Après la présidence et la vice-présidence, les membres du Conseil prennent rang selon l'ordre constitutionnel déterminé par l'article 126 Cst.[^1] S'agissant des deux membres mentionnés à l'article 126 al. 1 let. h Cst.[^2], à ancienneté égale au sein du Conseil, le doyen ou la doyenne d'âge a la préséance.
 
 ## 1.2 Attributions
 
@@ -60,23 +58,23 @@ Adopte ce qui suit:
 - c) fixer la fréquence à laquelle il entend inspecter les autorités judiciaires et le Ministère public;
 - d) décider de procéder aux inspections par délégation et déterminer la composition desdites délégations;
 - e) examiner les rapports annuels du Tribunal cantonal, des autres autorités judiciaires et du Ministère public;
-- f) décider l'ouverture d'une enquête administrative et prononcer les décisions qui en découlent;
+- f) décider de l'ouverture d'une enquête administrative et prononcer les décisions qui en découlent;
 - g) proposer au Grand Conseil une révocation non disciplinaire;
 - h) répondre aux questions parlementaires portant sur l'administration de la justice;
-- i) adopter des directives, des instructions et toutes autres mesures à l'égard des autorités judiciaires et du Ministère public;
+- i) adopter des directives, des instructions et toute autre mesure à l'égard des autorités judiciaires et du Ministère public;
 - j) veiller à la formation continue des membres des autorités judiciaires et du Ministère public;
 - k) faire des propositions au Grand Conseil en vue de l'amélioration du fonctionnement de la justice.
 
-###### Art. 5 Conseil plénier – Surveillance disciplinaire
+###### Art. 5 Conseil plénier – Elections judiciaires
+
+<sup>1</sup> Le Conseil plénier préavise les candidatures aux postes du Pouvoir judiciaire et du Ministère public.
+
+###### Art. 6 Conseil plénier – Surveillance disciplinaire
 
 <sup>1</sup> Le Conseil plénier a notamment les compétences suivantes:
 
-- a) exercer la surveillance sur les juges et le cas échéant, décider de l'ouverture d'une enquête disciplinaire et prononcer les décisions qui en découlent;
+- a) exercer la surveillance sur les juges et, le cas échéant, décider de l'ouverture d'une enquête disciplinaire et prononcer les décisions qui en découlent;
 - b) ouvrir et instruire une procédure de révocation disciplinaire.
-
-###### Art. 6 Conseil plénier – Elections et réélections judiciaires
-
-<sup>1</sup> Le Conseil plénier préavise les candidatures aux postes du pouvoir judiciaire et du Ministère public.
 
 ###### Art. 7 Conseil plénier – Autres attributions
 
@@ -84,7 +82,7 @@ Adopte ce qui suit:
 
 - a) engager les membres du secrétariat;
 - b) se déterminer sur les pétitions relatives au domaine judiciaire;
-- c) se déterminer sur les projets de loi qui lui sont soumis;
+- c) se déterminer sur les projets de lois qui lui sont soumis;
 - d) adopter son rapport annuel d'activité ainsi que les rapports intermédiaires destinés au Grand Conseil;
 - e) accomplir les autres tâches que la législation attribue au Conseil et qui ne sont pas déléguées à un autre de ses organes.
 
@@ -95,14 +93,14 @@ Adopte ce qui suit:
 - a) elle veille à ce que le Conseil s'acquitte de ses tâches à temps et avec efficacité;
 - b) elle convoque les séances plénières du Conseil, propose leur ordre du jour et dirige les délibérations;
 - c) elle gère les affaires courantes;
-- d) elle prépare les rapports concernant l'activité du Conseil et celle du pouvoir judiciaire et du Ministère public à l'intention du Grand Conseil;
+- d) elle prépare les rapports concernant l'activité du Conseil et celle du Pouvoir judiciaire et du Ministère public à l'intention du Grand Conseil;
 - e) elle assiste à l'examen par la Commission de justice et par le plenum du Grand Conseil des rapports du Conseil;
 - f) elle assure la représentation du Conseil et, d'ordinaire, honore les invitations qui lui sont adressées;
 - g) elle assure l'information du public sur l'activité du Conseil;
 - h) elle établit le projet de budget et les comptes annuels du Conseil;
 - i) elle surveille le fonctionnement du secrétariat et vise les listes de frais des membres du Conseil;
-- j) elle exerce les compétences que la législation sur le personnel attribue aux chef-fe-s de service;
-- k) elle exerce les autres tâches que lui assignent la législation.
+- j) elle exerce les compétences que la législation sur le personnel attribue aux chef‑fe‑s de service;
+- k) elle exerce les autres tâches que lui assigne la législation.
 
 <sup>2</sup> La présidence signe avec le ou la secrétaire juriste les actes du Conseil plénier.
 
@@ -118,19 +116,19 @@ Adopte ce qui suit:
 
 <sup>2</sup> Elle propose au Conseil l'ouverture d'une enquête administrative. Elle peut être chargée de l'instruction et de la préparation des décisions qui en découlent.
 
-<sup>3</sup> Elle établit les projets de directives, d'instruction et d'autres mesures.
+<sup>3</sup> Elle établit les projets de directives, d'instructions et d'autres mesures.
 
-###### Art. 11 Commission de surveillance disciplinaire
-
-<sup>1</sup> La Commission de surveillance disciplinaire prend connaissance des plaintes et des dénonciations adressées au Conseil, réunit les informations utiles et soumet une proposition motivée au Conseil.
-
-<sup>2</sup> Elle peut être chargée de l'instruction des procédures disciplinaires et de la préparation des décisions qui en découlent, y compris en vue d'une éventuelle révocation disciplinaire.
-
-###### Art. 12 Commission des élections
+###### Art. 11 Commission des élections
 
 <sup>1</sup> La Commission des élections organise la mise au concours, vérifie les conditions d'éligibilité et procède à une première évaluation des candidatures.
 
 <sup>2</sup> Le cas échéant, elle propose au Conseil l'ouverture d'une procédure de révocation non disciplinaire et peut être chargée de son instruction.
+
+###### Art. 12 Commission de surveillance disciplinaire
+
+<sup>1</sup> La Commission de surveillance disciplinaire prend connaissance des plaintes et des dénonciations adressées au Conseil, réunit les informations utiles et soumet une proposition motivée au Conseil.
+
+<sup>2</sup> Elle peut être chargée de l'instruction des procédures disciplinaires et de la préparation des décisions qui en découlent, y compris en vue d'une éventuelle révocation disciplinaire.
 
 ###### Art. 13 Secrétaire juriste
 
@@ -140,13 +138,13 @@ Adopte ce qui suit:
 - b) signer certains documents sur délégation de la présidence;
 - c) tenir les procès-verbaux des séances plénières et rédiger les décisions rendues par le Conseil;
 - d) assister aux inspections annuelles des autorités judiciaires et du Ministère public et participer à l'instruction des dénonciations et des plaintes;
-- e) diriger le secrétariat et, notamment, établir le cahier des charges des membres de celui-ci.
+- e) diriger le secrétariat et, notamment, établir le cahier des charges.
 
 ###### Art. 14 Secrétariat
 
 <sup>1</sup> Le secrétariat assume notamment les travaux de dactylographie et de correspondance du Conseil, la comptabilité, la préparation de la documentation pour les séances, l'établissement de pièces en vue de l'indemnisation et l'exécution des tâches qui lui sont assignées par le Conseil ou la présidence.
 
-<sup>2</sup> Il veille à la conservation et à l'archivage des dossiers. Il tient également à jour la banque de données du Conseil et le calendrier des élections et réélections des membres du pouvoir judiciaire et du Ministère public.
+<sup>2</sup> Il veille à la conservation et à l'archivage des dossiers. Il tient également à jour la banque de données du Conseil et le calendrier des élections des membres du Pouvoir judiciaire et du Ministère public.
 
 <sup>3</sup> Sur décision du Conseil, le secrétariat supplée le ou la secrétaire juriste.
 
@@ -160,7 +158,7 @@ Adopte ce qui suit:
 
 <sup>2</sup> Chaque membre assiste aux séances auxquelles il a été régulièrement convoqué. Le membre qui est empêché d'assister, en tout ou partie, à une séance en informe immédiatement la présidence.
 
-<sup>3</sup> La prise de décision par voie de circulation (art. 14 al. 2 LCM) est réservée.
+<sup>3</sup> La prise de décision par voie de circulation (art. 97 al. 2 LJ[^3]) est réservée.
 
 ###### Art. 16 Quorum
 
@@ -176,7 +174,7 @@ Adopte ce qui suit:
 
 <sup>3</sup> Un objet ne figurant pas à l'ordre du jour ne peut être traité que si tous les membres sont présents et acceptent d'entrer en matière sur cet objet.
 
-###### Art. 18 Délibération
+###### Art. 18 Délibérations
 
 <sup>1</sup> Le Conseil siège et délibère à huis clos.
 
@@ -202,7 +200,7 @@ Adopte ce qui suit:
 
 <sup>3</sup> Le procès-verbal est mis à la disposition des membres avant la prochaine séance. Il est approuvé au début de celle-ci, après modifications le cas échéant.
 
-<sup>4</sup> Il est signé par son auteur-e et la présidence.
+<sup>4</sup> Il est signé par son auteur‑e et la présidence.
 
 <sup>5</sup> Les procès-verbaux sont accessibles en tout temps aux membres du Conseil.
 
@@ -222,85 +220,122 @@ Adopte ce qui suit:
 
 ## 3.1 Procédure en général
 
-###### Art. 23
+###### Art. 23 Récusation en matière disciplinaire
 
-<sup>1</sup> Les dispositions du code de procédure et de juridiction administrative sont applicables par analogie.
+<sup>1</sup> En matière disciplinaire, les motifs de récusation de l'article 21 al. 1 et 2 du code du 23 mai 1991 de procédure et de juridiction administrative (CPJA)[^4] s'appliquent.
+
+<sup>2</sup> En outre, un membre du Conseil de la magistrature se récuse si le tribunal ou l'organisme auquel il appartient est directement concerné.
+
+###### Art. 24 Récusation en matière non disciplinaire
+
+<sup>1</sup> En matière non disciplinaire, le ou les membres du Conseil de la magistrature ne se récusent, d'office ou sur requête, que dans les hypothèses suivantes:
+
+- a) si l'affaire concerne une personne à laquelle le membre du Conseil de la magistrature est marié ou avec laquelle il vit en partenariat enregistré ou en ménage commun, ou une personne dont il est parent ou allié en ligne directe;
+- b) si l'affaire concerne une personne avec laquelle le membre du Conseil de la magistrature se trouve dans un rapport d'amitié étroite ou d'inimitié personnelle, d'obligation ou de dépendance particulière, ou si d'autres motifs sérieux sont de nature à faire douter de son impartialité.
+
+###### Art. 25 Conséquences de la récusation
+
+<sup>1</sup> Le membre récusé ne participe pas au vote ni aux délibérations et ne reçoit pas la documentation pour l'affaire en question ni le procès-verbal.
+
+<sup>2</sup> Si sa présence est requise pour des explications, le membre récusé peut être invité par le président ou la présidente à participer à la séance dans la mesure nécessaire.
+
+<sup>3</sup> Sauf motif de récusation, tous les membres présents du Conseil doivent voter; l'abstention n'est pas admise.
 
 ## 3.2 Procédure en matière d'inspections
 
-###### Art. 24
+###### Art. 26
 
 <sup>1</sup> Les inspections font l'objet d'un procès-verbal tenu sous dictée. Le procès-verbal est soumis à l'autorité inspectée pour relecture et signature.
 
-<sup>2</sup> La commission de surveillance administrative recueille auprès des autorités inspectées tous les renseignements et documents nécessaires à l'exercice des fonctions du Conseil. Le secret de fonction ne peut pas lui être opposé.
+<sup>2</sup> La Commission de surveillance administrative recueille auprès des autorités inspectées tous les renseignements et documents nécessaires à l'exercice des fonctions du Conseil. Le secret de fonction ne peut pas lui être opposé.
 
 ## 3.3 Procédure en matière d'élections
 
-###### Art. 25 Calendrier
+###### Art. 27 Calendrier
 
-<sup>1</sup> La Commission des élections veille à ce que le calendrier des élections et réélections soit tenu à jour et à ce que la fonction dont le titulaire approche du terme de sa période de nomination soit repourvue à temps.
+<sup>1</sup> La Commission des élections veille à ce que le calendrier des élections soit tenu à jour et à ce que la fonction dont la personne titulaire approche du terme de sa période de nomination soit repourvue à temps.
 
-<sup>2</sup> Les réélections peuvent intervenir six mois au plus tôt avant l'expiration des fonctions.
+###### Art. 28 Mise au concours
 
-###### Art. 26 Mise au concours
-
-<sup>1</sup> La mise au concours a lieu par publication d'annonce dans la Feuille Officielle et dans des journaux du canton en fonction du poste à pourvoir.
+<sup>1</sup> La mise au concours a lieu par publication d'annonces dans la Feuille officielle et dans d'autres médias en fonction du poste à pourvoir.
 
 <sup>2</sup> Les organisations légalement concernées sont averties par écrit de la mise au concours.
 
-###### Art. 27 Candidatures
+###### Art. 29 Candidatures
 
 <sup>1</sup> Les candidatures sont présentées en la forme écrite.
 
-<sup>2</sup> Le dossier de candidature contient un curriculum vitae, un extrait du casier judiciaire, une attestation récente de l'office des poursuites compétent ainsi qu'une formule délivrée par le Conseil dûment remplie.
+<sup>2</sup> Le dossier de candidature contient un curriculum vitæ, un extrait du casier judiciaire, une attestation récente de l'office des poursuites compétent ainsi qu'une formule délivrée par le Conseil dûment remplie.
 
 <sup>3</sup> Le secrétariat accuse réception des candidatures et informe brièvement par écrit les personnes concernées de la suite de la procédure.
 
-###### Art. 28 Examen des candidatures
+###### Art. 30 Examen des candidatures
 
-<sup>1</sup> La Commission des élections examine les candidatures en tenant compte des critères constitutionnels (formation, expérience professionnelle, qualités personnelles des candidats) et, le cas échéant, de l'âge, du sexe, de la langue et de la représentation régionale, ainsi que des résultats de ses éventuelles auditions.
+<sup>1</sup> La Commission des élections examine les candidatures en tenant compte des critères constitutionnels (formation, expérience professionnelle, qualités personnelles des candidats et candidates) et, le cas échéant, de l'âge, du sexe, de la langue et de la représentation régionale, ainsi que des résultats de ses éventuelles auditions.
 
-###### Art. 29 …
+###### Art. 31 Préavis à l'intention du Grand Conseil
 
-###### Art. 30 Préavis à l'intention du Grand Conseil
+<sup>1</sup> Sur la proposition de la Commission des élections, le Conseil établit pour le Grand Conseil un préavis comprenant un préambule au sens de l'article 29 ci-dessus ainsi que la liste des personnes préavisées favorablement et un bref curriculum vitæ de celles-ci.
 
-<sup>1</sup> Sur la proposition de la Commission des élections, le Conseil établit le préavis destiné au Grand Conseil comprenant:
-
-- a) un préambule indiquant le ou les postes concernés par la mise au concours, la date de celle-ci et son mode de publication, les autorités consultées et les critères de sélection;
-- b) les exigences de chaque poste à pourvoir, la date d'entrée en fonction ainsi qu'une mention concernant l'assermentation;
-- c) la liste du ou des candidats préavisés favorablement, avec éventuellement un ordre de priorité, comprenant un bref curriculum vitæ de chacun et une mention succincte des motifs;
-- d) la liste des candidats éligibles comprenant un bref curriculum vitæ de chacun;
-- e) le cas échéant, la liste des candidats préavisés défavorablement comprenant un bref curriculum vitæ de chacun et une mention succincte des motifs;
-- f) un récapitulatif des préavis favorables.
-
-###### Art. 31 Transmission des préavis et des dossiers
+###### Art. 32 Transmission du préavis et des dossiers
 
 <sup>1</sup> Le préavis du Conseil est transmis, avec les dossiers de candidature, au Secrétariat du Grand Conseil.
 
-# 4 Entrée en vigueur
+## 3.4 Procédure en matière disciplinaire
 
-###### Art. 32
+###### Art. 33 Procédure
 
-<sup>1</sup> Le présent règlement entre en vigueur avec effet rétroactif au 1<sup>er</sup> janvier 2008.
+<sup>1</sup> La Commission de surveillance disciplinaire traite les plaintes adressées formellement ou informellement au Conseil.
 
-2008_090
+<sup>2</sup> Le secrétariat du Conseil communique la plainte aux personnes visées spécifiquement, sans commentaire; au besoin, il prend contact avec le président ou la présidente de la Commission de surveillance disciplinaire.
+
+<sup>3</sup> La ou les personnes visées ont la possibilité, mais non l'obligation, de se prononcer sur la plainte dans un délai de vingt jours.
+
+<sup>4</sup> Le dénonciateur ou la dénonciatrice n'est pas partie à la procédure.
+
+###### Art. 34 Suite de la procédure
+
+<sup>1</sup> Si les documents ainsi réunis indiquent une infraction aux devoirs de fonction ou une conduite incompatible avec la dignité de la fonction de juge, la Commission de surveillance disciplinaire propose au Conseil d'ouvrir une enquête au sens des articles 103 et suivants LJ[^5].
+
+<sup>2</sup> Si la Commission de surveillance disciplinaire estime que des clarifications sont nécessaires, elle peut solliciter des informations supplémentaires.
+
+<sup>3</sup> S'il n'y pas d'indices au sens de l'alinéa 1, la Commission de surveillance disciplinaire peut décider de classer l'affaire sans suite.
+
+###### Art. 35 Instruction de l'affaire
+
+<sup>1</sup> Le Conseil donne suite à la proposition de la Commission de surveillance disciplinaire s'il estime que les conditions justifiant l'ouverture d'une enquête disciplinaire au sens de l'article 103 LJ[^6] sont réunies; il charge la Commission de surveillance disciplinaire d'instruire l'affaire et en informe les personnes concernées.
+
+<sup>2</sup> A l'issue de son instruction, la Commission de surveillance disciplinaire formule une proposition de décision au Conseil qui en décidera.
+
+<sup>3</sup> Dans des cas graves, le Conseil peut décider d'ouvrir une enquête disciplinaire, sans proposition préalable de la Commission de surveillance disciplinaire.
+
+###### Art. 36 Décision
+
+<sup>1</sup> Si la Commission de surveillance disciplinaire décide de classer l'affaire sans suite, son président ou sa présidente communique la décision au dénonciateur ou à la dénonciatrice avec une motivation sommaire; une copie de la décision est adressée aux membres du Conseil.
+
+###### Art. 37 Non-entrée en matière
+
+<sup>1</sup> L'affaire est classée sans suite par le secrétariat lorsque la plainte concerne une affaire qui a déjà fait l'objet de dénonciations infructueuses auprès du Conseil, émanant de la même personne et revêtant un caractère procédurier.
+
+<sup>2</sup> Une copie de la plainte classée est adressée aux membres du Conseil.
+
+2019_031
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 18.08.2008 | Acte | acte de base | 01.01.2008 | 2008_090 |
-| 25.02.2011 | Art. 29 | abrogé | 01.01.2011 | 2011_035 |
-| 25.02.2011 | Art. 30 | modifié | 01.01.2011 | 2011_035 |
-| 25.02.2011 | Art. 31 | modifié | 01.01.2011 | 2011_035 |
+| 14.01.2019 | Acte | acte de base | 01.01.2019 | 2019_031 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 18.08.2008 | 01.01.2008 | 2008_090 |
-| Art. 29 | abrogé | 25.02.2011 | 01.01.2011 | 2011_035 |
-| Art. 30 | modifié | 25.02.2011 | 01.01.2011 | 2011_035 |
-| Art. 31 | modifié | 25.02.2011 | 01.01.2011 | 2011_035 |
+| Acte | acte de base | 14.01.2019 | 01.01.2019 | 2019_031 |
 
-[^1]: Acte classé sous 130.11 jusqu'au 31.12.2010.
+[^1]: RSF 10.1
+[^2]: RSF 10.1
+[^3]: RSF 130.1
+[^4]: RSF 150.1
+[^5]: RSF 130.1
+[^6]: RSF 130.1
