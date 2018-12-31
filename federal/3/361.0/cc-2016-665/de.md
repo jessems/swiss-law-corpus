@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/665"
 title: "Verordnung vom 26. Oktober 2016 über das automatisierte Polizeifahndungssystem (RIPOL-Verordnung)"
 lang: "de"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20170901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-665-20170901-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-665-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 361.0
 
 (RIPOL-Verordnung)
-vom 26. Oktober 2016 (Stand am 1. September 2017)
+vom 26. Oktober 2016 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 15 und 19 des Bundesgesetzes vom 13. Juni 20081
@@ -230,9 +230,9 @@ der Nachrichtendienst des Bundes (NDB) für Zwecke nach Artikel 15 Absatz 1 Buch
 
 l.
 
-die Vollzugsstelle des Bundes für den Zivildienst für Zwecke nach Artikel 15 Absatz 1 Buchstabe a BPI;
+die Vollzugsstelle des Bundes für den Zivildienst4 für Zwecke nach Artikel 15 Absatz 1 Buchstabe a BPI;
 
-m.4 die für den Vollzug von Landesverweisungen zuständigen Behörden für
+m.5 die für den Vollzug von Landesverweisungen zuständigen Behörden für
 Zwecke nach Artikel 15 Absatz 1 Buchstabe d BPI.
 2 Folgende am RIPOL beteiligte Behörden können Ausschreibungen im Rahmen der
 
@@ -240,8 +240,7 @@ gesetzlichen Aufgaben auch direkt in das RIPOL eingeben:
 
 3
 4
-
-3
+5
 
 a.
 
@@ -258,13 +257,16 @@ c.
 die Strassenverkehrsämter für Kennzeichen;
 
 SR 0.211.230.02
+Seit 1.1.2019: Bundesamt für Zivildienst.
 Eingefügt durch Ziff. I 11 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+
+3
 
 361.0
 
 Polizeikoordination und Dienstleistungen
 
-d.5 die für den Vollzug von Landesverweisungen zuständigen Behörden für
+d.6 die für den Vollzug von Landesverweisungen zuständigen Behörden für
 Zwecke nach Artikel 15 Absatz 1 Buchstabe d BPI.
 Art. 5
 
@@ -284,8 +286,8 @@ Zugriffsberechtigte Behörden
 Behörden können zur Erfüllung ihrer gesetzlichen Aufgaben Daten
 mittels Abrufverfahren direkt abfragen:
 
-5
 6
+7
 
 4
 
@@ -326,7 +328,7 @@ der personenbezogenen Daten;
 
 h.
 
-die Bundesbehörden, die zuständig sind für die Durchführung von Personensicherheitsprüfungen im Sinne von Artikel 2 Absatz 4 Buchstabe c des Bundesgesetzes vom 21. März 19976 über Massnahmen zur Wahrung der inneren Sicherheit: nach Ausschreibungen von Personen und Ausweisen;
+die Bundesbehörden, die zuständig sind für die Durchführung von Personensicherheitsprüfungen im Sinne von Artikel 2 Absatz 4 Buchstabe c des Bundesgesetzes vom 21. März 19977 über Massnahmen zur Wahrung der inneren Sicherheit: nach Ausschreibungen von Personen und Ausweisen;
 
 Eingefügt durch Ziff. I 11 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 SR 120
@@ -337,16 +339,16 @@ RIPOL-Verordnung
 
 i.
 
-die ausstellenden Behörden gemäss dem Ausweisgesetz vom 22. Juni 20017:
+die ausstellenden Behörden gemäss dem Ausweisgesetz vom 22. Juni 20018:
 nach Ausschreibungen von Personen und Ausweisen zur Abklärung allfälliger Verweigerungsgründe;
 
-j.8
+j.9
 
 der NDB nach Ausschreibungen von Personen sowie ungeklärten Straftaten
 zur Feststellung des Aufenthaltsorts von Personen und des Standorts von
 Fahrzeugen sowie zur verdeckten Registrierung oder zur gezielten Kontrolle
 von Personen und Fahrzeugen zur Abwehr von Bedrohungen für die öffentliche Sicherheit: nach dem Nachrichtendienstgesetz vom 25. September
-20159;
+201510;
 
 k.
 
@@ -355,7 +357,7 @@ Personen sowie ungeklärten Straftaten;
 
 l.
 
-die Vollzugsstelle des Bundes für den Zivildienst: nach Ausschreibungen
+die Vollzugsstelle des Bundes für den Zivildienst11: nach Ausschreibungen
 von Personen;
 
 m. die Eidgenössische Spielbankenkommission: nach Ausschreibungen von
@@ -378,7 +380,7 @@ q.
 Swissmedic, Abteilung Strafrecht: nach Ausschreibungen von Personen und
 Ausweisen;
 
-r.10 die für den Vollzug von Landesverweisungen zuständigen Behörden: nach
+r.12 die für den Vollzug von Landesverweisungen zuständigen Behörden: nach
 Ausschreibungen von Personen.
 2 Führt die Anfrage zu einem Treffer, so sind der abfragenden Behörde alle Informa-
 
@@ -392,18 +394,20 @@ Struktur, Datenzugriffe und Reglement
 2 Der Inhalt von RIPOL und der Umfang der Zugriffe werden in Anhang 1 geregelt.
 3 Fedpol erlässt ein Bearbeitungsreglement.
 
-7
 8
 9
 10
-
-5
+11
+12
 
 SR 143.1
 Fassung gemäss Anhang 4 Ziff. II 7 der Nachrichtendienstverordnung vom
 16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
 SR 121
+Seit 1.1.2019: Bundesamt für Zivildienst.
 Eingefügt durch Ziff. I 11 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+
+5
 
 361.0
 Art. 8
@@ -547,11 +551,11 @@ benötigen.
 4 Fedpol kann auf Anfrage Daten aus dem RIPOL schriftlich oder mündlich dem
 
 Europäischen Polizeiamt (Europol) im Rahmen der Zusammenarbeit bei der Bekämpfung der internationalen Kriminalität in den Kriminalitätsbereichen nach
-Artikel 3 des Abkommens vom 24. September 200411 zwischen der Schweizerischen
+Artikel 3 des Abkommens vom 24. September 200413 zwischen der Schweizerischen
 Eidgenossenschaft und dem Europäischen Polizeiamt bekanntgeben.
 5 Die Bekanntgabe von Daten ist mit einem Hinweis zu versehen, wonach die Aus-
 
-kunft intern gemäss der Informationsschutzverordnung vom 4. Juli 200712 zu behandeln ist und nicht an weitere Interessierte weitergegeben werden darf.
+kunft intern gemäss der Informationsschutzverordnung vom 4. Juli 200714 zu behandeln ist und nicht an weitere Interessierte weitergegeben werden darf.
 Art. 10
 
 RIPOL-Offline
@@ -571,23 +575,28 @@ Schnittstellen zwischen RIPOL und anderen Informationssystemen
 
 dem RIPOL können Daten der folgenden Informationssysteme abgefragt
 werden:
-
-11
-12
-
-7
-
 a.
 
 Zentrales Migrationsinformationssystem (ZEMIS);
 
-b.
+b.15 Subsystem IVZ-Fahrzeuge des Informationssystems Verkehrszulassung
+(IVZ-Fahrzeuge);
+c.16 Subsystem IVZ-Personen des Informationssystems Verkehrszulassung (IVZPersonen);
+13
+14
+15
+16
 
-Fahrzeug- und Fahrzeughalterregister (MOFIS);
+SR 0.362.2
+SR 510.411
+Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
+Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
 
-c.
+7
 
-Fahrberechtigungsregister (FABER);
+361.0
+
+Polizeikoordination und Dienstleistungen
 
 d.
 
@@ -605,13 +614,6 @@ g.
 
 Informationssystem für Reisepapiere (ISR);
 
-SR 0.362.2
-SR 510.411
-
-361.0
-
-Polizeikoordination und Dienstleistungen
-
 h.
 
 elektronisches Informationssystem HOOGAN (HOOGAN);
@@ -628,14 +630,8 @@ a.
 
 ZEMIS;
 
-b.
-
-MOFIS;
-
-c.
-
-FABER;
-
+b.17 IVZ-Fahrzeuge;
+c.18 IVZ-Personen;
 d.
 
 ASF-Interpol;
@@ -680,27 +676,30 @@ Rechte der Betroffenen
 
 Rechte der Betroffenen, insbesondere das Auskunfts-, Berichtigungs- und
 Löschungsrecht, richten sich nach den Bestimmungen des Bundesgesetzes vom
-19. Juni 199213 über den Datenschutz.
+19. Juni 199219 über den Datenschutz.
 
 2 Will eine betroffene Person Rechte geltend machen, so hat sie sich über ihre Identität auszuweisen und ein schriftliches Gesuch bei fedpol oder einer Polizeibehörde
+17
+18
+19
+
+8
+
+Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
+Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
+SR 235.1
+
+RIPOL-Verordnung
+
+361.0
+
 des Kantons einzureichen. Umfasst das Gesuch auch Auskünfte über Ausschreibungen auf der Grundlage eines ausländischen Ersuchens, hat das Gesuch eine Zustimmung zur Rücksprache mit der ausländischen Behörde zu enthalten.
 3 Die Behörden des Bundes und der Kantone entscheiden nach Rücksprache mit der
 
 Behörde, welche die Daten eingetragen hat oder hat eintragen lassen, und eröffnen
 ihren Entscheid mit einer beschwerdefähigen Verfügung. Sie informieren fedpol
 über ihren Entscheid.
-
-13
-
-8
-
-SR 235.1
-
-RIPOL-Verordnung
-
 Art. 14
-
-361.0
 
 Informatiksicherheit
 
@@ -709,8 +708,8 @@ Informatiksicherheit
 Aufgaben und ausländischen Interpol-Stellen erfolgt chiffriert.
 2 Die Datensicherheit richtet sich nach den Bestimmungen der Verordnung vom
 
-14. Juni 199314 zum Bundesgesetz über den Datenschutz, der Verordnung vom
-9. Dezember 201115 über die Informatik und Telekommunikation in der Bundesverwaltung sowie nach den Weisungen des Bundesrates vom 1. Juli 201516 über die
+14. Juni 199320 zum Bundesgesetz über den Datenschutz, der Verordnung vom
+9. Dezember 201121 über die Informatik und Telekommunikation in der Bundesverwaltung sowie nach den Weisungen des Bundesrates vom 1. Juli 201522 über die
 IKT-Sicherheit in der Bundesverwaltung.
 3 Die beteiligten Behörden treffen in ihren Bereichen die gemäss den datenschutz-
 
@@ -742,7 +741,21 @@ Daten im RIPOL revoziert und nach drei Monaten automatisch gelöscht.
 
 a.
 
+20
+21
+22
+
 Die Daten über Personenausschreibungen werden höchstens bis zur gesetzlichen Verfolgungs- oder Vollstreckungsverjährung aufbewahrt.
+
+SR 235.11
+SR 172.010.58
+BBl 2015 5795
+
+9
+
+361.0
+
+Polizeikoordination und Dienstleistungen
 
 b.
 
@@ -761,20 +774,6 @@ Die Daten von Kindern, bei denen ein erhöhtes Risiko gegeben ist, dass sie
 entführt werden könnten oder von Personen, die eine solche Entführung begehen könnten, werden höchstens ein Jahr nach Eingabe aufbewahrt.
 
 3 Für ungeklärte Straftaten gelten folgende Bestimmungen:
-
-14
-15
-16
-
-9
-
-SR 235.11
-SR 172.010.58
-BBl 2015 5795
-
-361.0
-
-Polizeikoordination und Dienstleistungen
 
 a.
 
@@ -817,7 +816,14 @@ bearbeitet werden. Diese sind nach Gebrauch zu vernichten.
 3 Daten, die zu statistischen Zwecken benötigt und veröffentlicht werden, müssen
 
 derart bearbeitet sein, dass keine Rückschlüsse auf die betreffenden Personen möglich sind.
+
+10
+
+RIPOL-Verordnung
+
 Art. 18
+
+361.0
 
 Datenbekanntgabe zur Erstellung von Statistiken
 
@@ -831,12 +837,6 @@ Finanzielle und technische Anforderungen
 1 Die beteiligten Kantone und die anderen am RIPOL angeschlossenen Behörden
 
 übernehmen die Anschaffungs- und Betriebskosten ihrer Geräte. Der Bund finanziert die Erschliessung und den Betrieb der Datenleitungen zu einem zentralen
-10
-
-RIPOL-Verordnung
-
-361.0
-
 Anschlusspunkt (Hauptverteiler) am Kantonshauptort. Die Kantone übernehmen die
 Installations- und Betriebskosten für die Feinverteilung innerhalb der Kantone.
 2 Die für den bundesexternen Gebrauch vorgesehenen Datenstationen müssen den
@@ -860,7 +860,7 @@ Diese Verordnung tritt am 1. Dezember 2016 in Kraft.
 
 Polizeikoordination und Dienstleistungen
 
-Anhang 117
+Anhang 123
 (Art. 7)
 
 Berechtigung zur Bearbeitung oder Ansicht von im RIPOL gespeicherten Daten
@@ -894,12 +894,13 @@ Militärjustizbehörden
 Nachrichtendienst des Bundes des Eidgenössisches Departements für
 Verteidigung, Bevölkerungsschutz und Sport
 für Personensicherheitsprüfungen zuständige Behörden des Bundes
-Vollzugsstelle des Bundes für den Zivildienst
+Vollzugsstelle des Bundes für den Zivildienst24
 
 PPSP
 VBZ
 
-17
+23
+24
 
 12
 
@@ -932,40 +933,11 @@ AwGB
 Ausstellende Behörden gem. Ausweisgesetz
 
 Fassung gemäss Ziff. I 11 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-
-361.0
-
-VBZ
-
-SM
-
-StraMa
-
-EDA
+Seit 1.1.2019: Bundesamt für Zivildienst.
 
 A
 
 A
-
-A
-
-A M A
-
-A M M A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A M A
 
 A M M A
 
@@ -1132,87 +1104,6 @@ A M M A
 A
 
 A
-
-AwGB
-
-PPSP
-
-A
-
-A
-
-Mil Sich
-
-NDB
-
-A
-
-A
-
-IP
-
-MJ
-
-A
-
-A
-
-LV
-
-ESBK
-
-A
-
-A
-
-GSR
-
-ZISt
-
-A
-
-A
-
-SVA
-
-EZV GWK
-
-A
-
-A
-
-MIGRA
-
-BD
-
-A
-
-M A
-
-KAPO
-
-SEM
-
-M A
-
-Warnung:
-
-EZV ZIV
-
-BJ
-
-Datenherkunft, Daten von:
-
-BAP
-
-BA
-
-SECO/KAA
-
-RIPOL-Verordnung
-
-1. Personen-Datenbank
-a. Personendatensatz:
 
 Name Ehepartner, Vorname Ehepartner:
 
@@ -1440,6 +1331,117 @@ A
 
 A
 
+AwGB
+
+A M M A
+
+A M A
+
+IP
+
+EDA
+
+A M A
+
+A
+
+LV
+
+A
+
+A
+
+GSR
+
+A
+
+A
+
+SVA
+
+StraMa
+
+SECO/KAA
+
+MIGRA
+
+SM
+
+A
+
+A
+
+KAPO
+
+VBZ
+
+A
+
+A
+
+NDB
+
+A
+
+A
+
+MJ
+
+A
+
+A
+
+ESBK
+
+A
+
+A
+
+ZISt
+
+A
+
+A
+
+BD
+
+A
+
+A
+
+SEM
+
+A
+
+M A
+
+BJ
+
+M A
+
+Warnung:
+
+BA
+
+Datenherkunft, Daten von:
+
+BAP
+
+PPSP
+
+EZV ZIV
+
+EZV GWK
+
+Mil Sich
+
+361.0
+
+RIPOL-Verordnung
+
+1. Personen-Datenbank
+a. Personendatensatz:
+
 13
 
 A
@@ -1564,6 +1566,70 @@ A
 
 A
 
+AwGB
+
+PPSP
+
+A
+
+Mil Sich
+
+NDB
+
+A
+
+IP
+
+MJ
+
+A
+
+LV
+
+ESBK
+
+A
+
+GSR
+
+ZISt
+
+A
+
+SVA
+
+EZV GWK
+
+A
+
+MIGRA
+
+BD
+
+A
+
+KAPO
+
+SEM
+
+M A
+
+EZV ZIV
+
+BJ
+
+Akte, Aktennummer, Herkunft:
+
+BAP
+
+BA
+
+SECO/KAA
+
+Polizeikoordination und Dienstleistungen
+
+b. Zusatzpersonalie:
+
 Original- und Aktiver Datenbesitzer:
 
 M A
@@ -1659,70 +1725,6 @@ A M M A
 A
 
 A
-
-AwGB
-
-PPSP
-
-A
-
-Mil Sich
-
-NDB
-
-A
-
-IP
-
-MJ
-
-A
-
-LV
-
-ESBK
-
-A
-
-GSR
-
-ZISt
-
-A
-
-SVA
-
-EZV GWK
-
-A
-
-MIGRA
-
-BD
-
-A
-
-KAPO
-
-SEM
-
-M A
-
-EZV ZIV
-
-BJ
-
-Akte, Aktennummer, Herkunft:
-
-BAP
-
-BA
-
-SECO/KAA
-
-Polizeikoordination und Dienstleistungen
-
-b. Zusatzpersonalie:
 
 Name, Ledigname, Vorname, Geschlecht:
 
@@ -2106,6 +2108,77 @@ A
 
 A
 
+AwGB
+
+PPSP
+
+A
+
+Mil Sich
+
+NDB
+
+A
+
+IP
+
+MJ
+
+A
+
+LV
+
+ESBK
+
+A
+
+GSR
+
+ZISt
+
+A
+
+SVA
+
+EZV GWK
+
+A
+
+MIGRA
+
+BD
+
+A
+
+KAPO
+
+SEM
+
+M A
+
+EZV ZIV
+
+BJ
+
+Akte, Aktennummer, Herkunft:
+
+BAP
+
+BA
+
+SECO/KAA
+
+RIPOL-Verordnung
+
+c. Signalement (bekannte Person):
+A
+
+A
+
+A
+
+A
+
 Original- und aktiver Datenbesitzer::
 
 M A
@@ -2197,77 +2270,6 @@ A
 A M A
 
 A M M A
-
-A
-
-A
-
-AwGB
-
-PPSP
-
-A
-
-Mil Sich
-
-NDB
-
-A
-
-IP
-
-MJ
-
-A
-
-LV
-
-ESBK
-
-A
-
-GSR
-
-ZISt
-
-A
-
-SVA
-
-EZV GWK
-
-A
-
-MIGRA
-
-BD
-
-A
-
-KAPO
-
-SEM
-
-M A
-
-EZV ZIV
-
-BJ
-
-Akte, Aktennummer, Herkunft:
-
-BAP
-
-BA
-
-SECO/KAA
-
-RIPOL-Verordnung
-
-c. Signalement (bekannte Person):
-A
-
-A
 
 A
 
@@ -2575,8 +2577,6 @@ A
 
 A
 
-A
-
 A M A
 
 M M A
@@ -2644,6 +2644,8 @@ A
 A M A
 
 M M A
+
+A
 
 A
 
@@ -3361,70 +3363,9 @@ A
 
 A
 
-AwGB
-
-PPSP
-
-A
-
-Mil Sich
-
-NDB
-
-A
-
-IP
-
-MJ
-
-A
-
-LV
-
-ESBK
-
-A
-
-GSR
-
-ZISt
-
-A
-
-SVA
-
-EZV GWK
-
-A
-
-MIGRA
-
-BD
-
-A
-
-KAPO
-
-SEM
-
-M A
-
-EZV ZIV
-
-BJ
-
-Widerruf-, Rechtskraftdatum:
-
-BAP
-
-BA
-
-SECO/KAA
-
-RIPOL-Verordnung
-
-Meldung
 Gültigkeit der Meldung:
+
+A
 
 A
 
@@ -3484,15 +3425,7 @@ A
 
 A M A
 
-A
-
-A
-
 M M A
-
-A
-
-A
 
 A
 
@@ -3569,6 +3502,75 @@ M M M M M M
 M M M M
 
 M
+
+AwGB
+
+PPSP
+
+A
+
+Mil Sich
+
+NDB
+
+A
+
+IP
+
+MJ
+
+A
+
+LV
+
+ESBK
+
+A
+
+GSR
+
+ZISt
+
+A
+
+SVA
+
+EZV GWK
+
+A
+
+MIGRA
+
+BD
+
+A
+
+KAPO
+
+SEM
+
+M A
+
+EZV ZIV
+
+BJ
+
+Widerruf-, Rechtskraftdatum:
+
+BAP
+
+BA
+
+SECO/KAA
+
+RIPOL-Verordnung
+
+Meldung
+A
+
+A
+
+A
 
 Mitteilung
 
@@ -3740,28 +3742,6 @@ A
 
 A
 
-LV
-
-BJ
-
-A
-
-SM
-
-BA
-
-Sachfahndung (automatisch generierte Nummer),
-Version:
-
-VBZ
-
-BAP
-
-Polizeikoordination und Dienstleistungen
-
-2. Ungeklärte Straftaten
-a. Hauptentität Sachfahndung:
-
 Mutation (Mutierender, Mutationsdatum und -zeit):
 
 M A
@@ -3905,6 +3885,30 @@ A
 A
 
 A
+
+A
+
+LV
+
+BJ
+
+A
+
+SM
+
+BA
+
+Sachfahndung (automatisch generierte Nummer),
+Version:
+
+VBZ
+
+BAP
+
+Polizeikoordination und Dienstleistungen
+
+2. Ungeklärte Straftaten
+a. Hauptentität Sachfahndung:
 
 A
 
@@ -4127,8 +4131,6 @@ A
 
 18
 
-A
-
 361.0
 
 MJ
@@ -4204,6 +4206,56 @@ A
 A
 
 A
+
+LV
+
+ESBK
+
+A
+
+GSR
+
+ZISt
+
+A
+
+SVA
+
+EZV ZIV
+
+A
+
+MIGRA
+
+EZV GWK
+
+A
+
+KAPO
+
+BD
+
+A
+
+SM
+
+SEM
+
+M A
+
+VBZ
+
+BJ
+
+Modus Operandi, Sachverhalt, Tathilfsmittel, Örtlichkeit, Bemerkung:
+
+BAP
+
+BA
+
+SECO/KAA
+
+RIPOL-Verordnung
 
 Spurart und -beschreibung:
 
@@ -4421,56 +4473,6 @@ A
 A
 
 A
-
-LV
-
-ESBK
-
-A
-
-GSR
-
-ZISt
-
-A
-
-SVA
-
-EZV ZIV
-
-A
-
-MIGRA
-
-EZV GWK
-
-A
-
-KAPO
-
-BD
-
-A
-
-SM
-
-SEM
-
-M A
-
-VBZ
-
-BJ
-
-Modus Operandi, Sachverhalt, Tathilfsmittel, Örtlichkeit, Bemerkung:
-
-BAP
-
-BA
-
-SECO/KAA
-
-RIPOL-Verordnung
 
 b. Hauptentität Geschädigter, Zeugen, gesetzlicher
 Vertreter, Inhaber, Finder:
@@ -4797,48 +4799,6 @@ A
 A
 
 A
-
-IP
-
-ZISt
-
-A
-
-LV
-
-EZV ZIV
-
-A
-
-GSR
-
-EZV GWK
-
-A
-
-KAPO
-
-BD
-
-A
-
-SM
-
-SEM
-
-M A
-
-VBZ
-
-BJ
-
-Juristisch (natürliche oder juristische Person):
-
-BAP
-
-BA
-
-Polizeikoordination und Dienstleistungen
 
 Geburtsdatum, Nationalität, Heimatort:
 
@@ -5399,6 +5359,48 @@ A
 A
 
 A
+
+IP
+
+ZISt
+
+A
+
+LV
+
+EZV ZIV
+
+A
+
+GSR
+
+EZV GWK
+
+A
+
+KAPO
+
+BD
+
+A
+
+SM
+
+SEM
+
+M A
+
+VBZ
+
+BJ
+
+Juristisch (natürliche oder juristische Person):
+
+BAP
+
+BA
+
+Polizeikoordination und Dienstleistungen
 
 c. Hauptentität Signalement (unbekannte Person):
 
@@ -6534,9 +6536,6 @@ A
 
 A
 
-e. Hauptentität Fahrzeug:
-Fahrzeugdatensatz:
-
 Mutation (Mutierender, Mutationsdatum und -zeit):
 
 M A
@@ -6656,6 +6655,9 @@ A
 A
 
 A
+
+e. Hauptentität Fahrzeug:
+Fahrzeugdatensatz:
 
 VIN, Stammnummer, Motorennummer:
 
@@ -7069,44 +7071,6 @@ A
 
 A
 
-LV
-
-EZV ZIV
-
-A
-
-GSR
-
-EZV GWK
-
-A
-
-KAPO
-
-BD
-
-A
-
-SM
-
-SEM
-
-M A
-
-VBZ
-
-BJ
-
-Datenherkunft:
-
-BAP
-
-BA
-
-RIPOL-Verordnung
-
-Kennzeichendatensatz:
-
 Mutation (Mutierender, Mutationsdatum und -zeit):
 
 M A
@@ -7358,6 +7322,44 @@ A
 A
 
 A
+
+LV
+
+EZV ZIV
+
+A
+
+GSR
+
+EZV GWK
+
+A
+
+KAPO
+
+BD
+
+A
+
+SM
+
+SEM
+
+M A
+
+VBZ
+
+BJ
+
+Datenherkunft:
+
+BAP
+
+BA
+
+RIPOL-Verordnung
+
+Kennzeichendatensatz:
 
 Meldung
 
@@ -7645,12 +7647,12 @@ Anhang 2
 
 Aufhebung und Änderung anderer Erlasse
 I
-Die RIPOL-Verordnung vom 15. Oktober 200818 wird aufgehoben.
+Die RIPOL-Verordnung vom 15. Oktober 200825 wird aufgehoben.
 II
-…19
+…26
 
-18
-19
+25
+26
 
 [AS 2008 5013, 2009 6937 Anhang 4 Ziff. II 15, 2011 1031 Anhang 3 Ziff. 4, 2014 3789
 Ziff. I 4]
