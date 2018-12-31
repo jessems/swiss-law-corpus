@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "221"
 title: "Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 lang: "de"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/10609/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/252452/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2849"
 format: "pdf"
 ---
@@ -15,9 +15,9 @@ format: "pdf"
 
 Einführungsgesetz zur Schweizerischen
 Zivilprozessordnung (EG ZPO)
-Vom 23. September 2010 (Stand 1. April 2014)
+Vom 23. September 2010 (Stand 1. Januar 2019)
 Der Landrat des Kantons Basel-Landschaft,
-gestützt auf Art. 4 Absatz 1 Schweizerische Zivilprozessordnung1),
+gestützt auf Art. 4 Abs. 1 Schweizerische Zivilprozessordnung1),
 beschliesst:2)
 
 1 Allgemeine Bestimmung
@@ -35,7 +35,7 @@ Schlichtungsversuche
 Zuständig für Schlichtungsversuche sind:
 a.
 die Friedensrichterinnen und Friedensrichter im ordentlichen und im vereinfachten Verfahren, soweit es sich nicht um Streitigkeiten gemäss den
-Buchstaben b - e handelt;
+Bst. b–e handelt;
 b.
 die Schlichtungsstelle für Diskriminierungsstreitigkeiten im Erwerbsleben
 bei Streitigkeiten nach dem Gleichstellungsgesetz;
@@ -82,16 +82,17 @@ Präsidium der Abteilung Zivilrecht des Kantonsgerichts
 Das Präsidium der Abteilung Zivilrecht des Kantonsgerichts beurteilt:
 a. * Berufungen gegen Entscheide der Präsidien der Zivilkreisgerichte, die im
 summarischen Verfahren ergangen sind;
-b. * Beschwerden gegen Entscheide der Friedensrichterinnen und Friedensrichter und der Präsidien der Zivilkreisgerichte;
+b. * Beschwerden gegen Entscheide der Präsidien der Zivilkreisgerichte, der
+Friedensrichterinnen und Friedensrichter, der Schlichtungsstelle für Diskriminierungsstreitigkeiten im Erwerbsleben bei Streitigkeiten nach dem
+Gleichstellungsgesetz sowie der Schlichtungsstelle für Mietangelegenheiten bei Streitigkeiten aus Miete und Pacht von unbeweglichen Sachen;
 c.
 Streitigkeiten, die in die Zuständigkeit des Kantongerichts, Abteilung Zivilrecht, als einziger kantonaler Instanz fallen, in denen das summarische
 Verfahren zur Anwendung gelangt;
 d.
 die Wiederherstellung im Verfahren vor Kantonsgericht.
 2
-Das Präsidium der Abteilung Zivilrecht des Kantonsgerichts ist zuständig gemäss Art. 356 Absatz 2 ZPO1).
-
-1) SR 272
+Das Präsidium der Abteilung Zivilrecht des Kantonsgerichts ist zuständig gemäss Art. 356 Abs. 2 ZPO3).
+3) SR 272
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -106,8 +107,8 @@ Dreierkammer der Abteilung Zivilrecht des Kantonsgerichts
 1
 Die Dreierkammer der Abteilung Zivilrecht des Kantonsgerichts beurteilt:
 a.
-Streitigkeiten, in denen der Bundesgesetzgeber eine einzige kantonale Instanz vorschreibt, sofern diese nicht in die Zuständigkeit des Präsidiums
-fallen;
+Streitigkeiten, in denen der Bundesgesetzgeber eine einzige kantonale
+Instanz vorschreibt, sofern diese nicht in die Zuständigkeit des Präsidiums fallen;
 b.
 Fälle, in denen sich die Prozessparteien auf direkte Anrufung des oberen
 Gerichts geeinigt haben;
@@ -115,26 +116,22 @@ c. * Berufungen gegen Entscheide der Präsidien der Zivilkreisgerichte, sofern
 diese nicht in die Zuständigkeit des Präsidiums fallen;
 d. * Berufungen gegen Entscheide der Dreierkammern der Zivilkreisgerichte;
 e. * Beschwerden gegen Entscheide der Dreierkammern der Zivilkreisgerichte;
-f.
-Beschwerden gegen Entscheide des Präsidiums der Abteilung Zivilrecht
-des Kantonsgerichts betreffend unentgeltliche Rechtspflege vor zweiter
-Instanz;
+f. * …
 g.
 Rechtsverzögerungsbeschwerden gegen die unteren Instanzen.
 2
-Streitigkeiten gemäss § 5 Absatz 1 Buchstaben a und b sind auf Antrag einer
-Partei durch die Dreierkammer der Abteilung Zivilrecht des Kantonsgerichts zu
-beurteilen. Der Antrag ist spätestens mit der ersten Rechtsschrift einzureichen.
+Streitigkeiten gemäss § 5 Abs. 1 Bst. a und b sind auf Antrag einer Partei
+durch die Dreierkammer der Abteilung Zivilrecht des Kantonsgerichts zu beurteilen. Der Antrag ist spätestens mit der ersten Rechtsschrift einzureichen.
 3
 Die Dreierkammer der Abteilung Zivilrecht des Kantonsgerichts ist zuständig
-gemäss Art. 356 Absatz 1 ZPO1).
+gemäss Art. 356 Abs. 1 ZPO4).
 
 3 Prozessleitung
 § 7
 Prozessleitung
 1
 Das Präsidium des mit einem Fall befassten Gerichts ist zuständig für die
-Prozessleitung .
+Prozessleitung.
 2
 Die Friedensrichterinnen und Friedensrichter sind in ihrem Zuständigkeitsbereich für die Prozessleitung zuständig.
 3
@@ -144,7 +141,7 @@ Das Präsidium des mit einem Fall befassten Gerichts ist zuständig für die
 Abschreibung eines Verfahrens bei Beendigung ohne Entscheid sowie für
 Nicht-Eintretens-Entscheide bei offensichtlichem Fehlen einer Prozessvoraussetzung.
 
-1) SR 272
+4) SR 272
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -168,44 +165,44 @@ und öffentlichen Urkunden.
 Es werden geändert:
 1.
 Einführungsgesetz zum Gleichstellungsgesetz: Das Einführungsgesetz
-vom 27. November 19971) zum Gleichstellungsgesetz (EG GIG) wird wie
-folgt geändert: ...2)
+vom 27. November 19975) zum Gleichstellungsgesetz (EG GIG) wird wie
+folgt geändert: ...6)
 2.
 Gesetz über die Organisation der Gerichte: Das Gesetz vom 22. Februar
-20013) über die Organisation der Gerichte (Gerichtsorganisationsgesetz,
-GOG) wird wie folgt geändert: ... 4)
+20017) über die Organisation der Gerichte (Gerichtsorganisationsgesetz,
+GOG) wird wie folgt geändert: ...8)
 3.
-Gerichtsorganisationsdekret: Das Dekret vom 22. Februar 2001 5) zum Gesetz über die Organisation der Gerichte (Gerichtsorganisationsdekret,
-GOD) wird wie folgt geändert: ... 6)
+Gerichtsorganisationsdekret: Das Dekret vom 22. Februar 2001 9) zum
+Gesetz über die Organisation der Gerichte (Gerichtsorganisationsdekret,
+GOD) wird wie folgt geändert: ...10)
 4.
-Gesetz über die Einführung des Zivilgesetzbuches (EG ZGB): Das Gesetz vom 16. November 20067) über die Einführung des Zivilgesetzbuches
-(EG ZGB) wird wie folgt geändert: ... 8)
+Gesetz über die Einführung des Zivilgesetzbuches (EG ZGB): Das Gesetz vom 16. November 200611) über die Einführung des Zivilgesetzbuches (EG ZGB) wird wie folgt geändert: ...12)
 5.
 Gesetz über die Einführung des Obligationenrechts: Das Gesetz vom 17.
-Oktober 20029) über die Einführung des Obligationenrechts (EG OR) wird
-wie folgt geändert: ...10)
+Oktober 200213) über die Einführung des Obligationenrechts (EG OR) wird
+wie folgt geändert: ...14)
 6.
-Notariatsgesetz: Das Notariatsgesetz vom 28. September 1997 11) wird wie
-folgt geändert: ...12)
+Notariatsgesetz: Das Notariatsgesetz vom 28. September 1997 15) wird
+wie folgt geändert: ...16)
 7.
 Gesetz über die Behörden und das Verfahren bei Streitigkeiten aus Miete
-und Pacht von unbeweglichen Sachen: Das Gesetz vom 22. März 1995 13)
+und Pacht von unbeweglichen Sachen: Das Gesetz vom 22. März 1995 17)
 über die Behörden und das Verfahren bei Streitigkeiten aus Miete und
-Pacht von unbeweglichen Sachen wird wie folgt geändert: ... 14)
-1) GS 33.91, SGS 108
-2) GS 37.259
-3) GS 34.161, SGS 170
-4) GS 37.259
-5) GS 34.216, SGS 170.1
-6) GS 37.261
-7) GS 36.153, SGS 211
-8) GS 37.261
-9) GS 34.809, SGS 212
+Pacht von unbeweglichen Sachen wird wie folgt geändert: ...18)
+5) GS 33.91, SGS 108
+6) GS 37.259
+7) GS 34.161, SGS 170
+8) GS 37.259
+9) GS 34.216, SGS 170.1
 10) GS 37.261
-11) GS 33.98, SGS 217
+11) GS 36.153, SGS 211
 12) GS 37.261
-13) GS 32.210, SGS 223
-14) GS 37.262
+13) GS 34.809, SGS 212
+14) GS 37.261
+15) GS 33.98, SGS 217
+16) GS 37.261
+17) GS 32.210, SGS 223
+18) GS 37.262
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -218,21 +215,21 @@ GS 37.0256
 8.
 
 Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und
-Konkurs: Das Einführungsgesetz vom 19. September 1996 1) zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG) wird wie folgt
-geändert: ...2)
-Verwaltungsprozessordnung: Das Gesetz vom 16. Dezember 1993 3) über
-die Verfassungs- und Verwaltungsprozessordnung (Verwaltungsprozessordnung, VPO) wird wie folgt geändert: ... 4)
-Gesetz über die Enteignung: Das Gesetz vom 19. Juni 1950 5) über die
-Enteignung wird wie folgt geändert: ... 6)
+Konkurs: Das Einführungsgesetz vom 19. September 1996 19) zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG) wird wie folgt
+geändert: ...20)
+Verwaltungsprozessordnung: Das Gesetz vom 16. Dezember 199321)
+über die Verfassungs- und Verwaltungsprozessordnung (Verwaltungsprozessordnung, VPO) wird wie folgt geändert: ...22)
+Gesetz über die Enteignung: Das Gesetz vom 19. Juni 1950 23) über die
+Enteignung wird wie folgt geändert: ...24)
 Verordnung betreffend die kantonale Zuständigkeitsordnung zum Eidg.
 Luftfahrtsgesetz: Die Verordnung (des Landrates) vom 17. November
-19527) betreffend die kantonale Zuständigkeitsordnung zum Eidg. Luftfahrtsgesetz wird wie folgt geändert: ... 8)
-Landratsbeschluss betreffend das Verfahren bei Gewährleistung im Viehhandel: Der Landratsbeschluss vom 18. Dezember 1911 9) betreffend das
-Verfahren bei Gewährleistung im Viehhandel wird wie folgt geändert: ... 10)
+195225) betreffend die kantonale Zuständigkeitsordnung zum Eidg. Luftfahrtsgesetz wird wie folgt geändert: ...26)
+Landratsbeschluss betreffend das Verfahren bei Gewährleistung im Viehhandel: Der Landratsbeschluss vom 18. Dezember 191127) betreffend das
+Verfahren bei Gewährleistung im Viehhandel wird wie folgt geändert: ...28)
 Vollziehungsverordnung zu den Bundesgesetzen betreffend die Arbeit in
-den Fabriken vom 18. Juni 1914 und 27. Juni 1919: Die Vollziehungsverordnung vom 19. Januar 192011) zu den Bundesgesetzen betreffend die
+den Fabriken vom 18. Juni 1914 und 27. Juni 1919: Die Vollziehungsverordnung vom 19. Januar 192029) zu den Bundesgesetzen betreffend die
 Arbeit in den Fabriken vom 18. Juni 1914 und 27. Juni 1919 wird wie folgt
-geändert: ...12)
+geändert: ...30)
 
 9.
 10.
@@ -244,24 +241,24 @@ geändert: ...12)
 § 10
 Aufhebung bisherigen Rechts
 1
-Das Gesetz vom 21. September 1961 13) betreffend die Zivilprozessordnung
-(ZPO) wird unter Vorbehalt der Übergangsbestimmung von Art. 404 Absatz 1
-ZPO14) aufgehoben.
+Das Gesetz vom 21. September 196131) betreffend die Zivilprozessordnung
+(ZPO) wird unter Vorbehalt der Übergangsbestimmung von Art. 404 Abs. 1
+ZPO32) aufgehoben.
 
-1) GS 32.753, SGS 233
-2) GS 37.263
-3) GS 31.847, SGS 271
-4) GS 37.263
-5) GS 20.169, SGS 410
-6) GS 37.264
-7) GS 20.520, SGS 486.1
-8) GS 37.264
-9) GS 16.172, SGS 562.1
-10) GS 37.264
-11) GS 16.780, SGS 221.1
-12) GS 37.265
-13) GS 22.34, SGS 221
-14) SR 272
+19) GS 32.753, SGS 233
+20) GS 37.263
+21) GS 31.847, SGS 271
+22) GS 37.263
+23) GS 20.169, SGS 410
+24) GS 37.264
+25) GS 20.520, SGS 486.1
+26) GS 37.264
+27) GS 16.172, SGS 562.1
+28) GS 37.264
+29) GS 16.780, SGS 221.1
+30) GS 37.265
+31) GS 22.34, SGS 221
+32) SR 272
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -276,10 +273,10 @@ GS 37.0256
 Inkrafttreten
 1
 Dieses Gesetz tritt auf den Zeitpunkt des Inkrafttretens der Schweizerischen
-Zivilprozessordnung1) in Kraft.2)
+Zivilprozessordnung33) in Kraft.34)
 
-1) SR 272
-2) In Kraft seit 1. Januar 2011.
+33) SR 272
+34) In Kraft seit 1. Januar 2011.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -289,8 +286,8 @@ GS 37.0256
 
 7
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -314,7 +311,7 @@ GS 37.0256
 
 01.04.2014
 
-§ 2 Abs. 1, lit. c.
+§ 2 Abs. 1, Bst. c.
 
 geändert
 
@@ -324,7 +321,7 @@ wg. GS 38.37
 
 01.04.2014
 
-§ 2 Abs. 1, lit. e.
+§ 2 Abs. 1, Bst. e.
 
 geändert
 
@@ -374,7 +371,7 @@ wg. GS 38.37
 
 01.04.2014
 
-§ 5 Abs. 1, lit. a.
+§ 5 Abs. 1, Bst. a.
 
 geändert
 
@@ -384,7 +381,7 @@ wg. GS 38.37
 
 01.04.2014
 
-§ 5 Abs. 1, lit. b.
+§ 5 Abs. 1, Bst. b.
 
 geändert
 
@@ -394,7 +391,7 @@ wg. GS 38.37
 
 01.04.2014
 
-§ 6 Abs. 1, lit. c.
+§ 6 Abs. 1, Bst. c.
 
 geändert
 
@@ -404,7 +401,7 @@ wg. GS 38.37
 
 01.04.2014
 
-§ 6 Abs. 1, lit. d.
+§ 6 Abs. 1, Bst. d.
 
 geändert
 
@@ -414,11 +411,41 @@ wg. GS 38.37
 
 01.04.2014
 
-§ 6 Abs. 1, lit. e.
+§ 6 Abs. 1, Bst. e.
 
 geändert
 
 wg. GS 38.37
+
+17.05.2018
+
+01.01.2019
+
+§ 5 Abs. 1, Bst. b.
+
+geändert
+
+GS 2018.069
+
+17.05.2018
+
+01.01.2019
+
+§ 6 Abs. 1, Bst. f.
+
+aufgehoben
+
+GS 2018.069
+
+17.05.2018
+
+01.01.2019
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2018.069
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -428,10 +455,10 @@ GS 37.0256
 
 8
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -449,7 +476,7 @@ Erstfassung
 
 GS 37.0256
 
-§ 2 Abs. 1, lit. c.
+§ 2 Abs. 1, Bst. c.
 
 22.03.2012
 
@@ -459,7 +486,7 @@ geändert
 
 wg. GS 38.37
 
-§ 2 Abs. 1, lit. e.
+§ 2 Abs. 1, Bst. e.
 
 22.03.2012
 
@@ -509,7 +536,7 @@ geändert
 
 wg. GS 38.37
 
-§ 5 Abs. 1, lit. a.
+§ 5 Abs. 1, Bst. a.
 
 22.03.2012
 
@@ -519,7 +546,7 @@ geändert
 
 wg. GS 38.37
 
-§ 5 Abs. 1, lit. b.
+§ 5 Abs. 1, Bst. b.
 
 22.03.2012
 
@@ -529,7 +556,17 @@ geändert
 
 wg. GS 38.37
 
-§ 6 Abs. 1, lit. c.
+§ 5 Abs. 1, Bst. b.
+
+17.05.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.069
+
+§ 6 Abs. 1, Bst. c.
 
 22.03.2012
 
@@ -539,7 +576,7 @@ geändert
 
 wg. GS 38.37
 
-§ 6 Abs. 1, lit. d.
+§ 6 Abs. 1, Bst. d.
 
 22.03.2012
 
@@ -549,7 +586,7 @@ geändert
 
 wg. GS 38.37
 
-§ 6 Abs. 1, lit. e.
+§ 6 Abs. 1, Bst. e.
 
 22.03.2012
 
@@ -558,6 +595,26 @@ wg. GS 38.37
 geändert
 
 wg. GS 38.37
+
+§ 6 Abs. 1, Bst. f.
+
+17.05.2018
+
+01.01.2019
+
+aufgehoben
+
+GS 2018.069
+
+Anhang 1
+
+17.05.2018
+
+01.01.2019
+
+Name und Inhalt geändert
+
+GS 2018.069
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -595,6 +652,14 @@ In Kraft seit
 
 Bemerkungen
 
+17.05.2018
+
+2018.069
+
+01.01.2019
+
+LRV 2017-115
+
 22.03.2012
 
 38.37
@@ -622,7 +687,7 @@ Erlassdatum 21. September 1961
 Dauer
 
 In Kraft ab 1. Juli 1962;
-aufgehoben mit W irkung ab 1. Januar 2011
+aufgehoben mit Wirkung ab 1. Januar 2011
 
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
