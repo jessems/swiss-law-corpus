@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.1"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/129319/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/129322/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23022"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ tion der Hilfeempfänger in die Gesellschaft dienen.
 Sozialhilfeleistungen in besonderen Vereinbarungen fest.
 3 Bei der Bemessung und Ausgestaltung der Sozialhilfe berücksichtigen sie die Arbeits- und weiteren Gegenleistungen angemessen.
 
-1. 4. 18 - 100
+1. 1. 19 - 103
 
 1
 
@@ -141,7 +141,7 @@ a. Gewährleistung der persönlichen Hilfe,
 b. Durchführung der wirtschaftlichen Hilfe,
 c. Berichterstattung an die Oberbehörden,
 
-1. 4. 18 - 100
+1. 1. 19 - 103
 
 b. Aufgaben
 
@@ -232,8 +232,10 @@ Checks oder durch Überweisung auf ein Post- oder Bankkonto des
 Hilfesuchenden ausgerichtet.
 2 Sie kann auf andere Weise erbracht werden, wenn es die Umstände
 rechtfertigen.
-
-1. 4. 18 - 100
+3 Die bei der Bemessung der wirtschaftlichen Hilfe berücksichtigte
+Miete mit Nebenkosten kann der Gläubigerin oder dem Gläubiger in
+jedem Fall direkt überwiesen werden.31
+1. 1. 19 - 103
 
 5
 
@@ -319,7 +321,7 @@ Angehörigen zu verbessern.
 Erwachsenenschutzbehörde (KESB), wenn aus gesundheitlichen oder Massnahmen
 andern im Interesse des Hilfeempfängers oder seiner Angehörigen liegenden Gründen weitere Massnahmen notwendig werden.
 
-1. 4. 18 - 100
+1. 1. 19 - 103
 
 7
 
@@ -410,7 +412,7 @@ Verhältnisse der Erben angemessen zu berücksichtigen.
 § 29. Rückerstattungsforderungen sind unverzinslich, ausgenom- d. Unverzinslichkeit
 men bei unrechtmässigem Bezug.
 
-1. 4. 18 - 100
+1. 1. 19 - 103
 
 9
 
@@ -513,7 +515,7 @@ lassen, aus der Gemeinde wegzuziehen.
 Anwesenheitsbewilligungen sowie über die Aus- oder Wegweisung
 und die Heimschaffung vorbehalten.
 
-1. 4. 18 - 100
+1. 1. 19 - 103
 
 11
 
@@ -608,7 +610,7 @@ gewährter wirtschaftlicher Hilfe, über Abtretungen und Auszahlungen Sozialhilf
 gemäss § 19 sowie über die Realisierung von Vermögenswerten gemäss
 § 20.
 
-1. 4. 18 - 100
+1. 1. 19 - 103
 
 13
 
@@ -699,7 +701,7 @@ sind, sowie für ungedeckte Betriebskosten aus Rechnungsjahren, die
 vor diesem Zeitpunkt begonnen haben, werden keine Staatsbeiträge
 geleistet.
 
-1. 4. 18 - 100
+1. 1. 19 - 103
 
 15
 
@@ -780,6 +782,8 @@ vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
 1. März 2018.
 30 Aufgehoben durch G vom 3. April 2017 (OS 73, 8; ABl 2016-10-07). In Kraft
 seit 1. März 2018.
-1. 4. 18 - 100
+31 Eingefügt durch G vom 23. April 2018 (OS 73, 597; ABl 2017-05-12). In Kraft
+seit 1. Januar 2019.
+1. 1. 19 - 103
 
 17
