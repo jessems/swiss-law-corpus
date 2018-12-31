@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 15"
 title: "Loi d'application de la loi fédérale sur les routes nationales"
 lang: "fr"
-version: "2016-11-19"
-source: "https://www.lexfind.ch/tolv/175979/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/175980/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31468"
 format: "pdf"
 ---
@@ -68,8 +68,9 @@ c) le dépôt des plans dans les mairies desdites communes.
 Chapitre III Entretien des routes nationales
 Art. 7 Compétences
 1 L'entretien et l'exploitation des routes nationales relèvent de la compétence de la Confédération.
-2 Le Conseil d'Etat est cependant compétent pour conclure avec la Confédération des accords sur les prestations relatifs à l'exécution de l'entretien courant des routes nationales et
-des travaux d'entretien ne faisant pas l'objet d'un projet. Il peut conclure des conventions de collaboration avec d'autres cantons pour l'exécution en commun de cette tâche.
+2 Le Conseil d’Etat est cependant compétent pour conclure avec la Confédération des accords sur les prestations relatifs à l’exécution de l’entretien courant des routes nationales et
+des travaux d’entretien ne faisant pas l’objet d’un projet. Il peut conclure des conventions de collaboration avec d’autres cantons et avec des établissements intercantonaux de droit
+public pour l’exécution en commun de cette tâche.(3)
 
 Chapitre IV Dispositions finales et transitoires
 Art. 8 Clause abrogatoire
@@ -95,10 +96,13 @@ Entrée en vigueur
 
 03.09.2012
 23.09.2016
+10.04.2019
 
 03.09.2012
 19.11.2016
+01.01.2019
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/1)
 2. n.t. : 3/2
+3. n.t. : 7/2
