@@ -1,23 +1,22 @@
 ---
 jurisdiction: "AI"
 number: "741.011"
-title: "Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben für das Jahr 2018"
+title: "Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben für das Jahr 2019"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/4145/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/4146/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1195"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – November 2017
 1
 
 741.011
 
 Standeskommissionsbeschluss
 über die Höhe der Strassenverkehrsabgaben
-für das Jahr 2018
-vom 21. November 2017
+für das Jahr 2019
+vom 18. September 2018
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 16 der Verordnung zum Einführungsgesetz zum Strassenverkehrsgesetz vom 22. Juni 1992 (VEG SVG),
@@ -58,8 +57,6 @@ Die Kosten für eine allfällig notwendige Polizeibegleitung sind in den Sonderb
 
 Sind zur Erteilung einer Sonderbewilligung besondere Abklärungen (z.B. Streckenführung, Transportbegleitung etc.) notwendig, werden diese nach Aufwand
 berechnet.
-
-Gesetzessammlung Appenzell I. Rh. – November 2017
 
 741.011
 
@@ -191,7 +188,6 @@ Fr.
 40.—
 25.—
 
-Gesetzessammlung Appenzell I. Rh. – November 2017
 3
 
 741.011
@@ -346,8 +342,6 @@ Fr. 110.—
 Fr. 180.—
 Fr. 180.—
 
-Gesetzessammlung Appenzell I. Rh. – November 2017
-
 741.011
 
 4
@@ -470,7 +464,6 @@ Fr.
 Fr.
 10.—
 
-Gesetzessammlung Appenzell I. Rh. – November 2017
 5
 
 7.
@@ -527,4 +520,4 @@ Fr. 5.— bis Fr. 200.—
 Alle in diesem Gebührentarif nicht aufgeführten Positionen werden von Fall zu Fall
 festgelegt.
 III. Inkrafttreten
-Dieser Beschluss tritt auf den 1. Januar 2018 in Kraft.
+Dieser Beschluss tritt auf den 1. Januar 2019 in Kraft.
