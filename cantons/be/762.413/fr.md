@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "762.413"
 title: "Verordnung über die regionalen Verkehrskonferenzen"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/131163/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/131167/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23313"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les conférences régionales des transports (OCRT)
-du 24.10.2007 (état au 01.01.2018)
+du 24.10.2007 (état au 01.01.2019)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 139, alinéas 1 et 3 de la loi du 16 mars 1998 sur les communes
@@ -237,17 +237,18 @@ tard jusqu'au 31.12.2009), Bäriswil, Bätterkinden (au plus tard jusqu'au
 31.12.2009), Belp, Bern, Biglen (au plus tard dès le 1.1.2010) 2), Bolligen, Bowil
 (au plus tard dès le 1.1.2010)3), Bremgarten bei Bern, Brenzikofen (au plus tard
 dès le 1.1.2010)4), Clavaleyres, Deisswil bei Münchenbuchsee, Diemerswil, Ferenbalm, Fraubrunnen, Frauenkappelen, Freimettigen (au plus tard dès le
-1.1.2010)5), Gerzensee, Golaten, Grosshöchstetten (au plus tard dès le
-1.1.2010)6), Guggisberg, Gurbrü, Häutligen (au plus tard dès le 1.1.2010) 7),
-Herbligen (au plus tard dès le 1.1.2010) 8), Hindelbank (au plus tard jusqu'au
-31.12.2009), Iffwil, Ittigen, Jaberg, Jegenstorf, Kaufdorf, Kehrsatz, Kernenried
-(au plus tard jusqu'au 31.12.2009), Kiesen, Kirchdorf (BE), Kirchenthurnen, Kirchlindach, Köniz, Kernenried (au plus tard jusqu'au 31.12.2009), Krauchthal
-(au plus tard jusqu'au 31.12.2009), Kriechenwil, Landiswil (au plus tard dès le
-1.1.2010)9), Laupen, Linden (au plus tard dès le 1.1.2010) 10), Lohnstorf (au plus
-tard dès le 1.1.2010)11), Mattstetten, Meikirch, Mirchel (au plus tard dès le
-1.1.2010)12), Moosseedorf, Mühleberg, Mühlethurnen, Münchenbuchsee, Münchenwiler, Münsingen, Muri bei Bern, Neuenegg, Niederhünigen (au plus tard
-dès le 1.1.2010)13), Niedermuhlern, Oberbalm, Oberdiessbach (au plus tard dès
-le 1.1.2010)14), Oberhünigen (au plus tard dès le 1.1.2010) 15), Oberthal (au plus
+1.1.2010)5), Gerzensee, Grosshöchstetten (au plus tard dès le 1.1.2010) 6),
+Guggisberg, Gurbrü, Häutligen (au plus tard dès le 1.1.2010) 7), Herbligen (au
+plus tard dès le 1.1.2010)8), Hindelbank (au plus tard jusqu'au 31.12.2009), Iffwil, Ittigen, Jaberg, Jegenstorf, Kaufdorf, Kehrsatz, Kernenried (au plus tard
+jusqu'au 31.12.2009), Kiesen, Kirchdorf (BE), Kirchenthurnen, Kirchlindach,
+Köniz, Kernenried (au plus tard jusqu'au 31.12.2009), Krauchthal (au plus tard
+jusqu'au 31.12.2009), Kriechenwil, Landiswil (au plus tard dès le 1.1.2010) 9),
+Laupen, Linden (au plus tard dès le 1.1.2010)10), Lohnstorf (au plus tard dès le
+1.1.2010)11), Mattstetten, Meikirch, Mirchel (au plus tard dès le 1.1.2010) 12),
+Moosseedorf, Mühleberg, Mühlethurnen, Münchenbuchsee, Münchenwiler,
+Münsingen, Muri bei Bern, Neuenegg, Niederhünigen (au plus tard dès le
+1.1.2010)13), Niedermuhlern, Oberbalm, Oberdiessbach (au plus tard dès le
+1.1.2010)14), Oberhünigen (au plus tard dès le 1.1.2010) 15), Oberthal (au plus
 tard dès le 1.1.2010)16), Oppligen, Ostermundigen, Rapperswil (BE) (au plus
 tard jusqu'au 31.12.2009), Riggisberg, Rubigen, Rüeggisberg, Rümligen, Rüschegg, Schüpfen (au plus tard jusqu'au 31.12.2009), 90a. Schwarzenburg,
 Stettlen, Toffen, Urtenen-Schönbühl, Vechigen, Wald (BE), Walkringen (au plus
@@ -349,6 +350,7 @@ Décision
 28.10.2015
 16.11.2016
 22.11.2017
+28.11.2018
 
 Entrée en vigueur
 01.01.2008
@@ -373,6 +375,7 @@ Entrée en vigueur
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2019
 
 Elément
 
@@ -402,8 +405,10 @@ Art. A1-2 al. 1
 Art. A1-3 al. 1
 Art. A1-4 al. 1
 Art. A1-4 al. 1
+Art. A1-4 al. 1
 
 première version
+modifié
 modifié
 modifié
 modifié
@@ -448,6 +453,7 @@ modifié
 15-89
 16-082
 17-063
+18-101
 
 9
 
@@ -478,6 +484,7 @@ Art. A1-4 al. 1
 Art. A1-4 al. 1
 Art. A1-4 al. 1
 Art. A1-4 al. 1
+Art. A1-4 al. 1
 Art. A1-5
 Art. A1-6
 
@@ -501,6 +508,7 @@ Art. A1-6
 07.11.2012
 16.11.2016
 22.11.2017
+28.11.2018
 06.11.2013
 06.11.2013
 
@@ -525,6 +533,7 @@ Entrée en vigueur
 01.01.2013
 01.01.2017
 01.01.2018
+01.01.2019
 01.01.2014
 01.01.2014
 
@@ -533,6 +542,7 @@ Modification
 Référence ROB
 
 première version
+modifié
 modifié
 modifié
 modifié
@@ -575,5 +585,6 @@ modifié
 12-104
 16-082
 17-063
+18-101
 13-98
 13-98

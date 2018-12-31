@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "762.413"
 title: "Verordnung über die regionalen Verkehrskonferenzen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/131163/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/131167/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23313"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die regionalen Verkehrskonferenzen (RVKV)
-vom 24.10.2007 (Stand 01.01.2018)
+vom 24.10.2007 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 139 Absätze 1 und 3 des Gemeindegesetzes vom 16. März
@@ -228,14 +228,18 @@ Allmendingen, Arni (BE) (spätestens ab 1.1.2010) 1), Bangerten (bis spätestens
 31.12.2009), Bäriswil, Bätterkinden (bis spätestens 31.12.2009), Belp, Bern,
 Biglen (spätestens ab 1.1.2010)2), Bolligen, Bowil (spätestens ab 1.1.2010) 3),
 Bremgarten bei Bern, Brenzikofen (spätestens ab 1.1.2010) 4), Clavaleyres,
-Deisswil bei Münchenbuchsee, Diemerswil, Ferenbalm, Fraubrunnen, Frauenkappelen, Freimettigen (spätestens ab 1.1.2010) 5), Gerzensee, Golaten, Grosshöchstetten (spätestens ab 1.1.2010)6), Guggisberg, Gurbrü, Häutligen (spätestens ab 1.1.2010)7), Herbligen (spätestens ab 1.1.2010)8), Hindelbank (bis spätestens 31.12.2009), Iffwil, Ittigen, Jaberg, Jegenstorf, Kaufdorf, Kehrsatz, Kernenried (bis spätestens 31.12.2009), Kiesen, Kirchdorf (BE), Kirchenthurnen,
-Kirchlindach, Köniz, Konolfingen (spätestens ab 1.1.2010) 9), Krauchthal (bis
-spätestens 31.12.2009), Kriechenwil, Landiswil (spätestens ab 1.1.2010) 10),
-Laupen, Linden (spätestens ab 1.1.2010)11), Lohnstorf (spätestens ab
-1.1.2010)12), Mattstetten, Meikirch, Mirchel (spätestens ab 1.1.2010) 13), Moosseedorf, Mühleberg, Mühlethurnen, Münchenbuchsee, Münchenwiler, Münsingen, Muri bei Bern, Neuenegg, Niederhünigen (spätestens ab 1.1.2010) 14), Niedermuhlern, Oberbalm, Oberdiessbach (spätestens ab 1.1.2010) 15), Oberhünigen (spätestens ab 1.1.2010)16), Oberthal (spätestens ab 1.1.2010)17), Oppligen, Ostermundigen, Rapperswil (BE) (bis spätestens 31.12.2009), Riggisberg,
-Rubigen, Rüeggisberg, Rümligen, Rüschegg, Schüpfen (bis spätestens
-31.12.2009), Schwarzenburg, Stettlen, Toffen, Urtenen-Schönbühl, Vechigen,
-Wald (BE), Walkringen (spätestens ab 1.1.2010) 18), Wichtrach, Wiggiswil, Wileroltigen, Wohlen bei Bern, Worb, Zäziwil (spätestens ab 1.1.2010) 19), Zollikofen,
+Deisswil bei Münchenbuchsee, Diemerswil, Ferenbalm, Fraubrunnen, Frauenkappelen, Freimettigen (spätestens ab 1.1.2010) 5), Gerzensee, Grosshöchstetten (spätestens ab 1.1.2010) 6), Guggisberg, Gurbrü, Häutligen (spätestens ab
+1.1.2010)7), Herbligen (spätestens ab 1.1.2010)8), Hindelbank (bis spätestens
+31.12.2009), Iffwil, Ittigen, Jaberg, Jegenstorf, Kaufdorf, Kehrsatz, Kernenried
+(bis spätestens 31.12.2009), Kiesen, Kirchdorf (BE), Kirchenthurnen, Kirchlindach, Köniz, Konolfingen (spätestens ab 1.1.2010) 9), Krauchthal (bis spätestens 31.12.2009), Kriechenwil, Landiswil (spätestens ab 1.1.2010) 10), Laupen,
+Linden (spätestens ab 1.1.2010)11), Lohnstorf (spätestens ab 1.1.2010) 12),
+Mattstetten, Meikirch, Mirchel (spätestens ab 1.1.2010)13), Moosseedorf, Mühleberg, Mühlethurnen, Münchenbuchsee, Münchenwiler, Münsingen, Muri bei
+Bern, Neuenegg, Niederhünigen (spätestens ab 1.1.2010) 14), Niedermuhlern,
+Oberbalm, Oberdiessbach (spätestens ab 1.1.2010) 15), Oberhünigen (spätestens ab 1.1.2010)16), Oberthal (spätestens ab 1.1.2010)17), Oppligen, Ostermundigen, Rapperswil (BE) (bis spätestens 31.12.2009), Riggisberg, Rubigen,
+Rüeggisberg, Rümligen, Rüschegg, Schüpfen (bis spätestens 31.12.2009),
+Schwarzenburg, Stettlen, Toffen, Urtenen-Schönbühl, Vechigen, Wald (BE),
+Walkringen (spätestens ab 1.1.2010)18), Wichtrach, Wiggiswil, Wileroltigen,
+Wohlen bei Bern, Worb, Zäziwil (spätestens ab 1.1.2010) 19), Zollikofen, Zuzwil
 1)
 
 bisher: RVK Emmental
@@ -280,7 +284,7 @@ bisher: RVK Emmental
 
 762.413
 
-Zuzwil (BE). *
+(BE). *
 Art. A1-5 * Regionale Verkehrskonferenz Oberland West (RVK 5) / Regionalkonferenz Thun-Oberland West
 1
 Gemeinden der RVK 5 / Regionalkonferenz Thun- Oberland West:
@@ -328,6 +332,7 @@ Beschluss
 28.10.2015
 16.11.2016
 22.11.2017
+28.11.2018
 
 Inkrafttreten
 01.01.2008
@@ -352,6 +357,7 @@ Inkrafttreten
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2019
 
 Element
 Erlass
@@ -376,9 +382,11 @@ Art. A1-2 Abs. 1
 Art. A1-3 Abs. 1
 Art. A1-4 Abs. 1
 Art. A1-4 Abs. 1
+Art. A1-4 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -424,6 +432,7 @@ BAG-Fundstelle
 15-89
 16-082
 17-063
+18-101
 
 9
 
@@ -445,6 +454,7 @@ Art. A1-3
 Art. A1-3 Abs. 1
 Art. A1-3 Abs. 1
 Art. A1-4
+Art. A1-4 Abs. 1
 Art. A1-4 Abs. 1
 Art. A1-4 Abs. 1
 Art. A1-4 Abs. 1
@@ -475,6 +485,7 @@ Beschluss
 07.11.2012
 16.11.2016
 22.11.2017
+28.11.2018
 06.11.2013
 06.11.2013
 
@@ -499,11 +510,13 @@ Inkrafttreten
 01.01.2013
 01.01.2017
 01.01.2018
+01.01.2019
 01.01.2014
 01.01.2014
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -547,5 +560,6 @@ BAG-Fundstelle
 12-104
 16-082
 17-063
+18-101
 13-98
 13-98
