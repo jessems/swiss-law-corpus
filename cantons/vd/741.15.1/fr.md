@@ -3,24 +3,24 @@ jurisdiction: "VD"
 number: "741.15.1"
 title: "RÈGLEMENT sur les émoluments perçus par le Service des automobiles et de la navigation"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/97321/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/183753/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19128"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2017 (Actuelle)
+Entrée en vigueur dès le 01.01.2019 jusqu'au 29.02.2020 (Actuelle)
+Document généré le : 22.02.2020
 
 RÈGLEMENT
 741.15.1
-sur les émoluments perçus par le Service des
-automobiles et de la navigation
+sur les émoluments perçus par le Service des automobiles et
+de la navigation
 (RE-SAN )
 du 16 novembre 2016
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 vu l'article 2 de la loi du 25 novembre 1974 sur la circulation routière (LVCR)[A]
-vu l'article 62 de la loi fédérale du 3 octobre 1975 sur la navigation intérieure
-(LNI)[B]
+vu l'article 62 de la loi fédérale du 3 octobre 1975 sur la navigation intérieure (LNI)[B]
 vu le préavis du Département du territoire et de l'environnement
 
 arrête
@@ -34,27 +34,25 @@ Art. 1
 Généralités
 Champ d'application
 
-1 Le présent règlement régit les tarifs des émoluments perçus par le Service des
+1 Le présent règlement régit les tarifs des émoluments perçus par le Service des automobiles et de la
 
-automobiles et de la navigation (ci-après : le service).
+navigation (ci-après : le service).
 
 Art. 2
 
 Principes
 
-1 Les émoluments sont calculés selon le principe de la couverture des frais et de
+1 Les émoluments sont calculés selon le principe de la couverture des frais et de l'équivalence. Ils sont
 
-l'équivalence. Ils sont en francs suisses.
+en francs suisses.
 
-2 Lors de circonstances particulières, le service peut, sur demande écrite et motivée,
+2 Lors de circonstances particulières, le service peut, sur demande écrite et motivée, accorder des
 
-accorder des remises ou rabais sur les émoluments dus.
+remises ou rabais sur les émoluments dus.
 
 3 L'article 60 de la loi sur la procédure administrative (LPA-VD)[C] est applicable.
 4 Les actions en paiement sont prescrites par cinq ans dès l'exigibilité de l'émolument.
 5 Le terme véhicule inclut les bateaux.
-
-1
 
 [C] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
@@ -63,25 +61,27 @@ Art. 3
 Encaissement
 
 1 Les émoluments sont encaissés en général sur facture.
-2 Le délai de paiement des factures est de 30 jours.
-3 Les émoluments peuvent, dans des cas particuliers, être réclamés d'avance, comptant
 
-ou contre-remboursement.
+1
+
+2 Le délai de paiement des factures est de 30 jours.
+3 Les émoluments peuvent, dans des cas particuliers, être réclamés d'avance, comptant ou contre-
+
+remboursement.
 
 Art. 4
 
 Frais
 
 1 Des frais sont prélevés pour les rappels.
-2 Les frais postaux, de publication dans la FAO ou liés à des remboursements peuvent
+2 Les frais postaux, de publication dans la FAO ou liés à des remboursements peuvent être mis à la
 
-être mis à la charge de l'administré.
+charge de l'administré.
 
-3 Les frais externes dus à des tiers, notamment les frais d'expertise, de cours
+3 Les frais externes dus à des tiers, notamment les frais d'expertise, de cours d'éducation routière, en
 
-d'éducation routière, en lien avec le traitement des dossiers par le service, sont à la
-charge de l'administré. Le service peut avancer ces frais en cas de circonstances
-particulières (indigence).
+lien avec le traitement des dossiers par le service, sont à la charge de l'administré. Le service peut
+avancer ces frais en cas de circonstances particulières (indigence).
 4 Des frais de déplacement peuvent être facturés dans des cas particuliers.
 
 Chapitre II
@@ -104,8 +104,7 @@ Etablissement d'un permis d'élève ou d'un duplicata : CHF 30.00
 
 b.
 
-Etablissement d'un permis de conduire au format carte de crédit (PCC) :
-CHF 45.00
+Etablissement d'un permis de conduire au format carte de crédit (PCC) : CHF 45.00
 
 c.
 
@@ -127,8 +126,6 @@ a.
 
 Délivrance d'une autorisation de conduire : CHF 25.00
 
-2
-
 b.
 
 Délivrance d'une dispense pour le port de la ceinture de sécurité : CHF 25.00
@@ -147,8 +144,10 @@ Décision refusant des dérogations à l'OAC : CHF 200.00
 
 f.
 
-Examen de la demande d'échange d'un permis de conduire étranger lorsqu'une
-course de contrôle est prescrite : CHF 50.00
+Examen de la demande d'échange d'un permis de conduire étranger lorsqu'une course de contrôle
+est prescrite : CHF 50.00
+
+2
 
 Section II
 Art. 7
@@ -182,17 +181,17 @@ Art. 8
 
 Examens pratiques et courses de contrôle
 
-1 Les émoluments pour les examens pratiques et les courses de contrôle pour la
+1 Les émoluments pour les examens pratiques et les courses de contrôle pour la conduite des
 
-conduite des véhicules automobiles sont :
+véhicules automobiles sont :
 a.
 
 Catégorie A, A35 et sous-catégorie A1 : CHF 100.00
 
 b.
 
-Catégories B, BE, sous-catégorie B1, transports professionnels de personnes
-(TPP) et catégorie spéciale F : CHF 130.00
+Catégories B, BE, sous-catégorie B1, transports professionnels de personnes (TPP) et catégorie
+spéciale F : CHF 130.00
 
 c.
 
@@ -202,10 +201,10 @@ d.
 
 Catégories D, DE et 110 : CHF 250.00
 
-2 L'émolument pour les examens pratiques ou les courses de contrôle pour les
+2 L'émolument pour les examens pratiques ou les courses de contrôle pour les personnes handicapées
 
-personnes handicapées et pour les courses de contrôle de sécurité (90 minutes) est de :
-CHF 190.00
+et pour les courses de contrôle de sécurité (90 minutes) est de : CHF 190.00
+
 3 Les émoluments pour les examens pratiques pour la conduite des bateaux sont :
 
 a.
@@ -218,19 +217,19 @@ Catégories B, C et E, à l'heure : CHF 200.00
 
 4 L'autorisation de passer un examen dans un autre canton est facturée : CHF 30.00
 
-3
-
 Art. 9
 
 Rendez-vous annulé, reporté ou non honoré
 
-1 L'examen théorique ou pratique de conduite peut être annulé ou reporté en respectant
+1 L'examen théorique ou pratique de conduite peut être annulé ou reporté en respectant un délai
 
-un délai de 5 jours ouvrables (lundi - vendredi) ou, en cas de maladie ou d'accident, sur
-présentation d'un certificat médical.
-2 L'émolument reste dû si le rendez-vous est annulé ou reporté sans respecter les
+de 5 jours ouvrables (lundi - vendredi) ou, en cas de maladie ou d'accident, sur présentation d'un
+certificat médical.
+2 L'émolument reste dû si le rendez-vous est annulé ou reporté sans respecter les conditions de
 
-conditions de l'alinéa 1 ou en cas de non présentation au rendez-vous.
+l'alinéa 1 ou en cas de non présentation au rendez-vous.
+
+3
 
 Section III
 Art. 10
@@ -242,8 +241,7 @@ Moniteurs, écoles de conduite, animateurs
 
 a.
 
-Autorisation d'exploiter une école de conduite ou une salle de théorie, y compris
-visite : CHF 200.00
+Autorisation d'exploiter une école de conduite ou une salle de théorie, y compris visite : CHF 200.00
 
 b.
 
@@ -251,8 +249,8 @@ Décision d'avertissement : CHF 120.00
 
 c.
 
-Décision de retrait de l'autorisation d'exercer en tant que moniteur ou de gérer
-une école de conduite : CHF 200.00
+Décision de retrait de l'autorisation d'exercer en tant que moniteur ou de gérer une école de
+conduite : CHF 200.00
 
 d.
 
@@ -266,8 +264,7 @@ Examen de la demande et admission à la formation : CHF 50.00
 
 b.
 
-Autorisation et prolongation d'autorisation d'exercer en tant qu'animateur :
-CHF 30.00
+Autorisation et prolongation d'autorisation d'exercer en tant qu'animateur : CHF 30.00
 
 Art. 11
 
@@ -297,25 +294,22 @@ Avertissement : CHF 120.00
 
 b.
 
-Retrait du permis de conduire, du permis d'élève et interdiction de conduire :
-CHF 200.00
-
-4
+Retrait du permis de conduire, du permis d'élève et interdiction de conduire : CHF 200.00
 
 c.
 
-Retrait du permis de conduire, du permis d'élève et interdiction de conduire à
-titre préventif : CHF 100.00
+Retrait du permis de conduire, du permis d'élève et interdiction de conduire à titre préventif :
+CHF 100.00
 
 d.
 
-Retrait du permis de conduire, du permis d'élève et interdiction de conduire pour
-des motifs médicaux : CHF 150.00
+Retrait du permis de conduire, du permis d'élève et interdiction de conduire pour des motifs
+médicaux : CHF 150.00
 
 e.
 
-Interdiction de piloter un cycle ou de conduire un véhicule automobile pour
-lequel un permis de conduire n'est pas nécessaire : CHF 150.00
+Interdiction de piloter un cycle ou de conduire un véhicule automobile pour lequel un permis de
+conduire n'est pas nécessaire : CHF 150.00
 
 f.
 
@@ -325,26 +319,27 @@ g.
 
 Refus de délivrance d'un permis d'élève ou d'un permis de conduire : CHF 200.00
 
-2 Les émoluments de l'alinéa 1 s'appliquent par analogie aux décisions liées au droit de
+2 Les émoluments de l'alinéa 1 s'appliquent par analogie aux décisions liées au droit de conduire les
 
-conduire les bateaux.
+bateaux.
+
+4
 
 Art. 13
 
 Restitution, imposition de conditions, prolongation de délai d'attente
 
-1 Les émoluments en lien avec la restitution du droit de conduire, l'imposition ou la
+1 Les émoluments en lien avec la restitution du droit de conduire, l'imposition ou la prolongation de
 
-prolongation de conditions sont :
+conditions sont :
 a.
 
-Restitution anticipée du droit de conduire après un cours d'éducation routière :
-CHF 50.00
+Restitution anticipée du droit de conduire après un cours d'éducation routière : CHF 50.00
 
 b.
 
-Restitution du droit de conduire après un retrait de durée indéterminée ou une
-renonciation au droit de conduire : CHF 200.00
+Restitution du droit de conduire après un retrait de durée indéterminée ou une renonciation au droit
+de conduire : CHF 200.00
 
 c.
 
@@ -352,8 +347,7 @@ Refus de restitution : CHF 200.00
 
 d.
 
-Imposition ou levée de conditions ou de restrictions au droit de conduire :
-CHF 150.00
+Imposition ou levée de conditions ou de restrictions au droit de conduire : CHF 150.00
 
 e.
 
@@ -367,8 +361,7 @@ Divers
 
 a.
 
-Saisie provisoire du permis de conduire ou interdiction provisoire de conduire :
-CHF 50.00
+Saisie provisoire du permis de conduire ou interdiction provisoire de conduire : CHF 50.00
 
 b.
 
@@ -376,10 +369,8 @@ Suspension de la procédure dans l'attente de la sentence pénale : CHF 50.00
 
 c.
 
-Notification et exécution d'une décision pénale d'interdiction de conduire
-(conformément à l'art. 67e du Code pénal) : CHF 100.00
-
-5
+Notification et exécution d'une décision pénale d'interdiction de conduire (conformément à l'art. 67e
+du Code pénal) : CHF 100.00
 
 Chapitre III
 
@@ -407,13 +398,12 @@ Etablissement lors d'un changement sur le permis de circulation CHF 25.00
 
 a.
 
-Etablissement lors d'une immatriculation d'un bateau équipé d'un moteur :
-CHF 110.00
+Etablissement lors d'une immatriculation d'un bateau équipé d'un moteur : CHF 110.00
 
 b.
 
-Etablissement lors d'une immatriculation d'un bateau sans moteur ou sur la base
-d'un permis de navigation suisse existant : CHF 60.00
+Etablissement lors d'une immatriculation d'un bateau sans moteur ou sur la base d'un permis de
+navigation suisse existant : CHF 60.00
 
 c.
 
@@ -429,43 +419,40 @@ b.
 
 Etablissement lors d'un changement sur le permis cyclomoteur : CHF 15.00
 
+5
+
 c.
 
-Délivrance d'une vignette suite au renouvellement annuel de l'assurance RC, à
-apposer sur le permis de circulation : CHF 5.00
+Délivrance d'une vignette suite au renouvellement annuel de l'assurance RC, à apposer sur le permis
+de circulation : CHF 5.00
 
 d.
 
-Délivrance d'une vignette suite au renouvellement annuel de la taxe, à apposer
-sur la plaque de contrôle : CHF 5.00
+Délivrance d'une vignette suite au renouvellement annuel de la taxe, à apposer sur la plaque de
+contrôle : CHF 5.00
 
 e.
 
-En l'absence d'assurance responsabilité civile (RC) privée, l'assurance RC pour
-les cyclomoteurs est facturée selon les tarifs du contrat d'assurance collectif
-conclut par le service. Le montant est publié.
+En l'absence d'assurance responsabilité civile (RC) privée, l'assurance RC pour les cyclomoteurs est
+facturée selon les tarifs du contrat d'assurance collectif conclut par le service. Le montant est
+publié.
 
-4 Le duplicata d'un permis de circulation, de navigation ou de cyclomoteur est facturé :
+4 Le duplicata d'un permis de circulation, de navigation ou de cyclomoteur est facturé : CHF 20.00
+5 Les permis de circulation, de navigation ou de cyclomoteur établis suite à un changement d'adresse
 
-CHF 20.00
-
-5 Les permis de circulation, de navigation ou de cyclomoteur établis suite à un
-
-changement d'adresse sont gratuits.
+sont gratuits.
 
 Art. 16
 
-Permis de circulation à court terme et assurance RC, y compris
-assurance RC pour les véhicules destinés à l'exportation
+Permis de circulation à court terme et assurance RC, y compris assurance RC pour
+les véhicules destinés à l'exportation
 
-1 Les émoluments pour les permis de circulation à court terme, établis sur la base de la
+1 Les émoluments pour les permis de circulation à court terme, établis sur la base de la durée des
 
-durée des permis (sans l'assurance RC) sont :
+permis (sans l'assurance RC) sont :
 a.
 
 Pour 24 heures : CHF 75.00
-
-6
 
 b.
 
@@ -479,9 +466,8 @@ d.
 
 Pour 96 heures : CHF 100.00
 
-2 Les émoluments pour les prestations en lien avec le permis de circulation à court
+2 Les émoluments pour les prestations en lien avec le permis de circulation à court terme sont :
 
-terme sont :
 a.
 
 Dépôt de garantie : CHF 200.00
@@ -490,18 +476,18 @@ b.
 
 Restitution tardive des plaques, par 24 heures supplémentaires : CHF 30.00
 
-3 L'assurance responsabilité civile (RC) obligatoire pour les permis à court terme, y
+3 L'assurance responsabilité civile (RC) obligatoire pour les permis à court terme, y compris pour les
 
-compris pour les véhicules destinés à l'exportation, est facturée selon les tarifs du
-contrat d'assurance collectif conclu par le service. Les montants sont publiés.
+véhicules destinés à l'exportation, est facturée selon les tarifs du contrat d'assurance collectif conclu
+par le service. Les montants sont publiés.
 
 Art. 17
 
 Permis de circulation et de navigation collectifs
 
-1 Les émoluments pour l'attribution, la mutation ou l'actualisation des permis de
+1 Les émoluments pour l'attribution, la mutation ou l'actualisation des permis de circulation ou de
 
-circulation ou de navigation collectifs sont :
+navigation collectifs sont :
 a.
 
 Etablissement suite à une enquête complète : CHF 400.00
@@ -518,24 +504,24 @@ Permis divers et autorisations
 
 a.
 
-Etablissement d'une autorisation individuelle pour un véhicule de remplacement,
-valable 30 jours : CHF 60.00
+Etablissement d'une autorisation individuelle pour un véhicule de remplacement, valable 30 jours :
+CHF 60.00
+
+6
 
 b.
 
-Etablissement d'une autorisation générale pour véhicule de remplacement
-appelé à remplacer un groupe de 10 véhicules légers ou cinq véhicules lourds,
-pour une période d'une année : CHF 350.00
+Etablissement d'une autorisation générale pour véhicule de remplacement appelé à remplacer un
+groupe de 10 véhicules légers ou cinq véhicules lourds, pour une période d'une année : CHF 350.00
 
 c.
 
-Prolongation d'un permis pour plaques provisoires pour le même véhicule, avant
-l'échéance de validité, par véhicule : CHF 25.00
+Prolongation d'un permis pour plaques provisoires pour le même véhicule, avant l'échéance de
+validité, par véhicule : CHF 25.00
 
 d.
 
-Autorisation de naviguer en Suisse pour les bateaux étrangers, y compris
-assurance RC : CHF 100.00
+Autorisation de naviguer en Suisse pour les bateaux étrangers, y compris assurance RC : CHF 100.00
 
 Section II
 Art. 19
@@ -549,12 +535,10 @@ a.
 
 Une paire de plaques réfléchissantes : CHF 60.00
 
-7
-
 b.
 
-Une plaque réfléchissante, pour les véhicules munis d'une seule plaque ou en
-cas de vol ou de perte : CHF 30.00
+Une plaque réfléchissante, pour les véhicules munis d'une seule plaque ou en cas de vol ou de perte :
+CHF 30.00
 
 c.
 
@@ -564,32 +548,27 @@ d.
 
 Une plaque pour cyclomoteur : CHF 20.00
 
-2 En cas de commande urgente (livraison dans les 5 à 10 jours), un émolument
+2 En cas de commande urgente (livraison dans les 5 à 10 jours), un émolument supplémentaire de
 
-supplémentaire de CHF 20.00 est facturé.
+CHF 20.00 est facturé.
 
-3 Si une plaque perdue est retrouvée et renvoyée par le SAN à son détenteur, un
+3 Si une plaque perdue est retrouvée et renvoyée par le SAN à son détenteur, un émolument de
 
-émolument de CHF 20.00 est facturé.
+CHF 20.00 est facturé.
 
 Art. 20
 
-Numéro de plaques à combinaison particulière ou sur demande
-spéciale
+Numéro de plaques à combinaison particulière ou sur demande spéciale
 
-1 Le service, sur validation du département de tutelle, édicte des directives concernant la
+1 Le service, sur validation du département de tutelle, édicte des directives concernant la définition
 
-définition d'une plaque à combinaison particulière, la mise aux enchères de plaques
-particulières et la vente de plaques de contrôle sur demande spéciale du détenteur. Ces
-directives sont publiées.
+d'une plaque à combinaison particulière, la mise aux enchères de plaques particulières et la vente de
+plaques de contrôle sur demande spéciale du détenteur. Ces directives sont publiées.
 2 Les plaques à combinaison particulière peuvent être vendues aux enchères.
-3 L'émolument pour la vente de plaques sur demande spéciale du détenteur est de :
+3 L'émolument pour la vente de plaques sur demande spéciale du détenteur est de : CHF 200.00
+4 Les émoluments pour la vente aux enchères de plaques correspondent aux montants des enchères,
 
-CHF 200.00
-
-4 Les émoluments pour la vente aux enchères de plaques correspondent aux montants
-
-des enchères, mais sont compris au minimum entre CHF 300.00 et 2'000.00
+mais sont compris au minimum entre CHF 300.00 et 2'000.00
 
 Art. 21
 
@@ -603,22 +582,22 @@ Dépôt : CHF 20.00
 
 b.
 
-Prolongation du dépôt des plaques au-delà d'un an, sur demande expresse du
-détenteur (à défaut, la plaque est détruite), par année : CHF 25.00
+Prolongation du dépôt des plaques au-delà d'un an, sur demande expresse du détenteur (à défaut, la
+plaque est détruite), par année : CHF 25.00
 
 c.
 
 Reprise : CHF 20.00
 
-2 La cession de plaques est autorisée et gratuite. Les émoluments liés à l'établissement
+7
 
-du permis de circulation sont dus.
+2 La cession de plaques est autorisée et gratuite. Les émoluments liés à l'établissement du permis de
 
-3 La cession de plaques des numéros à combinaison particulière est réglée par les
+circulation sont dus.
 
-directives y relatives.
+3 La cession de plaques des numéros à combinaison particulière est réglée par les directives y
 
-8
+relatives.
 
 Section III
 Art. 22
@@ -626,17 +605,17 @@ Art. 22
 Contrôles techniques
 Principes
 
-1 Les émoluments pour les contrôles techniques des véhicules routiers sont fixés dans
+1 Les émoluments pour les contrôles techniques des véhicules routiers sont fixés dans l'Annexe I,
 
-l'Annexe I, chiffre 1, du présent règlement.
+chiffre 1, du présent règlement.
 
-2 Les émoluments pour les contrôles techniques des bateaux de plaisance et de sport
+2 Les émoluments pour les contrôles techniques des bateaux de plaisance et de sport sont fixés dans
 
-sont fixés dans l'Annexe I, chiffre 2, du présent règlement.
+l'Annexe I, chiffre 2, du présent règlement.
 
-3 Les émoluments pour les contrôles techniques des autres types de bateaux sont fixés
+3 Les émoluments pour les contrôles techniques des autres types de bateaux sont fixés selon le coût
 
-selon le coût horaire.
+horaire.
 
 Art. 23
 
@@ -686,19 +665,18 @@ Rendez-vous annulé, reporté ou non honoré
 
 a.
 
-De 3 jours ouvrables (lundi - vendredi) pour les contrôles de véhicules dans les
-halles techniques
+De 3 jours ouvrables (lundi - vendredi) pour les contrôles de véhicules dans les halles techniques
 
 b.
 
-De 1 mois (calendrier) pour les contrôles de véhicules hors de halles techniques
-et pour les contrôles des bateaux.
+De 1 mois (calendrier) pour les contrôles de véhicules hors de halles techniques et pour les contrôles
+des bateaux.
 
-2 L'émolument reste dû si le rendez-vous est annulé ou reporté sans respecter les
+2 L'émolument reste dû si le rendez-vous est annulé ou reporté sans respecter les conditions de
 
-conditions de l'alinéa 1 ou en cas de non présentation au rendez-vous.
+l'alinéa 1 ou en cas de non présentation au rendez-vous.
 
-9
+8
 
 Section IV
 Art. 25
@@ -706,31 +684,30 @@ Art. 25
 Autorisations spéciales
 Principes
 
-1 Les émoluments pour les autorisations spéciales incluent l'examen de la demande, la
+1 Les émoluments pour les autorisations spéciales incluent l'examen de la demande, la délivrance et
 
-délivrance et l'établissement formel de l'autorisation.
+l'établissement formel de l'autorisation.
 
-2 L'émolument reste dû en cas d'annulation de l'autorisation spéciale avant le transport
+2 L'émolument reste dû en cas d'annulation de l'autorisation spéciale avant le transport ou en cas de
 
-ou en cas de dépôt ou annulation du permis de circulation.
+dépôt ou annulation du permis de circulation.
 
-3 Lorsque deux émoluments différents entrent en considération, seul l'émolument le
+3 Lorsque deux émoluments différents entrent en considération, seul l'émolument le plus élevé est
 
-plus élevé est facturé.
+facturé.
 
-4 Un émolument de CHF 20.00 est facturé en cas de changement de date sur une
+4 Un émolument de CHF 20.00 est facturé en cas de changement de date sur une autorisation spéciale
 
-autorisation spéciale unique.
+unique.
 
 Art. 26
 
 Autorisations pour circulation de nuit, le dimanche et les jours fériés
 
-1 Les émoluments pour les autorisations spéciales de circuler la nuit, le dimanche ou les
+1 Les émoluments pour les autorisations spéciales de circuler la nuit, le dimanche ou les jours fériés,
 
-jours fériés, par véhicule ou ensemble de véhicules soumis à autorisation
-conformément aux articles 91 et suivants de l'ordonnance sur la circulation routière
-(OCR)[D] , sont :
+par véhicule ou ensemble de véhicules soumis à autorisation conformément aux articles 91 et suivants
+de l'ordonnance sur la circulation routière (OCR)[D] , sont :
 a.
 
 Autorisation unique (1 jour, 1 course) : CHF 60.00
@@ -748,17 +725,15 @@ Art. 27
 
 Autorisation pour les véhicules spéciaux de travail
 
-1 L'émolument de l'autorisation annuelle pour les véhicules spéciaux de travail est de :
-
-CHF 80.00
+1 L'émolument de l'autorisation annuelle pour les véhicules spéciaux de travail est de : CHF 80.00
 
 Art. 28
 
 Autorisations pour transports spéciaux
 
-1 Les émoluments pour les transports spéciaux avec poids et/ou dimensions dépassant
+1 Les émoluments pour les transports spéciaux avec poids et/ou dimensions dépassant les limites
 
-les limites légales, sans excéder les normes fixées par l'article 79 OCR sont :
+légales, sans excéder les normes fixées par l'article 79 OCR sont :
 a.
 
 Autorisation unique (1 jour, 1 course) : CHF 60.00
@@ -771,12 +746,9 @@ c.
 
 Autorisation annuelle : CHF 260.00
 
-2 Les émoluments pour les transports spéciaux avec poids et/ou dimensions excédant
+2 Les émoluments pour les transports spéciaux avec poids et/ou dimensions excédant les
 
-les normes fixées par l'article 79 OCR sont :
-
-10
-
+normes fixées par l'article 79 OCR sont :
 a.
 
 Autorisation unique (1 jour, 1 course) : CHF 80.00
@@ -789,32 +761,32 @@ c.
 
 Autorisation annuelle : CHF 280.00
 
-3 L'émolument pour l'autorisation unique (1 jour, 1 course) délivrée pour des transports
+9
 
-spéciaux en provenance de l'étranger, en ce qui concerne le trajet sur le territoire
-cantonal, est de : CHF 100.00
+3 L'émolument pour l'autorisation unique (1 jour, 1 course) délivrée pour des transports spéciaux en
+
+provenance de l'étranger, en ce qui concerne le trajet sur le territoire cantonal, est de : CHF 100.00
 
 Art. 29
 
 Autres autorisations spéciales
 
-1 Les émoluments pour les véhicules dépourvus de plaques (conformément à
+1 Les émoluments pour les véhicules dépourvus de plaques (conformément à l'article 33 de
 
-l'article 33 de l'ordonnance sur l'assurance des véhicules ; OAV[E] ) ou les véhicules en
-charge (conformément aux art. 73, al. 4 et 77, al. 2 OCR[D] ) sont :
+l'ordonnance sur l'assurance des véhicules ; OAV[E] ) ou les véhicules en charge (conformément aux
+art. 73, al. 4 et 77, al. 2 OCR[D] ) sont :
 a.
 
-Première autorisation, valable 1 année civile, y compris visite de l'entreprise et
-détermination du parcours : CHF 200.00
+Première autorisation, valable 1 année civile, y compris visite de l'entreprise et détermination du
+parcours : CHF 200.00
 
 b.
 
 Autorisation annuelle : CHF 140.00
 
-2 Les émoluments pour l'utilisation industrielle d'un véhicule agricole (conformément à
+2 Les émoluments pour l'utilisation industrielle d'un véhicule agricole (conformément à l'art. 90 OCR) ou
 
-l'art. 90 OCR) ou pour l'utilisation particulière d'autres types de véhicules (cortège, train
-touristique, etc.) sont :
+pour l'utilisation particulière d'autres types de véhicules (cortège, train touristique, etc.) sont :
 a.
 
 Autorisation unique (1 jour, 1 course) : CHF 60.00
@@ -823,9 +795,9 @@ b.
 
 Autorisation saisonnière : CHF 100.00
 
-3 L'émolument pour l'autorisation annuelle de remorquage de containers, sur un
+3 L'émolument pour l'autorisation annuelle de remorquage de containers, sur un parcours déterminé,
 
-parcours déterminé, par véhicule tracteur, est de : CHF 140.00
+par véhicule tracteur, est de : CHF 140.00
 
 [D] Ordonnance du 13.11.1962 sur les règles de la circulation routière (RS 741.11)
 
@@ -841,13 +813,12 @@ Préavis techniques
 
 a.
 
-Vérification de la déclaration de conformité du dispositif d'attelage d'un véhicule
-léger : CHF 20.00
+Vérification de la déclaration de conformité du dispositif d'attelage d'un véhicule léger : CHF 20.00
 
 b.
 
-Examen de la demande de diminution ou d'augmentation du poids total, sans
-contrôle technique : CHF 60.00
+Examen de la demande de diminution ou d'augmentation du poids total, sans contrôle technique :
+CHF 60.00
 
 c.
 
@@ -859,8 +830,6 @@ D'un véhicule léger avec certificat de conformité (ci-après : COC) : CHF 30.
 2.
 
 D'un véhicule léger sans COC : CHF 60.00
-
-11
 
 3.
 
@@ -876,29 +845,29 @@ Vérification et validation d'un rapport d'expertise (13.20A/B) : CHF 20.00
 
 e.
 
-Etablissement d'un certificat d'agrément pour véhicule transportant des
-marchandises dangereuses : CHF 60.00
+Etablissement d'un certificat d'agrément pour véhicule transportant des marchandises
+dangereuses : CHF 60.00
+
+10
 
 f.
 
-Renouvellement d'un certificat d'agrément pour véhicule transportant des
-marchandises dangereuses : CHF 30.00
+Renouvellement d'un certificat d'agrément pour véhicule transportant des marchandises
+dangereuses : CHF 30.00
 
 Art. 31
 
 Autorisations délivrées aux professionnels délégataires
 
-1 Les émoluments liés aux autorisations pour les contrôles des véhicules légers et des
+1 Les émoluments liés aux autorisations pour les contrôles des véhicules légers et des bateaux sont :
 
-bateaux sont :
 a.
 
 Examen de la première demande d'autorisation : CHF 40.00
 
 b.
 
-Examen de la demande lors d'un renouvellement ou de la modification
-d'éléments : CHF 20.00
+Examen de la demande lors d'un renouvellement ou de la modification d'éléments : CHF 20.00
 
 c.
 
@@ -908,38 +877,35 @@ d.
 
 Etablissement de l'autorisation, par mécanicien contrôleur : CHF 10.00
 
-2 Les émoluments liés aux autorisations pour les contrôles du freinage en charge des
+2 Les émoluments liés aux autorisations pour les contrôles du freinage en charge des véhicules lourds
 
-véhicules lourds immatriculés sont :
+immatriculés sont :
 a.
 
 Etablissement de la première autorisation, y compris visite : CHF 320.00
 
 b.
 
-Etablissement de l'autorisation en cas de modification, y compris visite :
-CHF 170.00
+Etablissement de l'autorisation en cas de modification, y compris visite : CHF 170.00
 
 c.
 
 Etablissement de l'autorisation en cas de modification, sans visite : CHF 40.00
 
 3 L'émolument pour la visite locale d'un délégataire est de : CHF 130.00
-4 L'émolument pour les cours d'instruction ou d'instruction complémentaire, par
+4 L'émolument pour les cours d'instruction ou d'instruction complémentaire, par participant, est de :
 
-participant, est de : CHF 40.00
+CHF 40.00
 
 Art. 32
 
 Sociétés de location, entreprise de louage de bateaux
 
-1 Le service peut accorder des conditions particulières aux sociétés de location dont
+1 Le service peut accorder des conditions particulières aux sociétés de location dont l'effectif du parc
 
-l'effectif du parc est supérieur à 30 véhicules.
+est supérieur à 30 véhicules.
 
-2 L'émolument pour l'autorisation d'exploiter une entreprise de louage de bateaux est
-
-de : CHF 100.00
+2 L'émolument pour l'autorisation d'exploiter une entreprise de louage de bateaux est de : CHF 100.00
 
 Art. 33
 
@@ -947,26 +913,21 @@ Décision de retrait, interdiction
 
 1 Les émoluments pour les décisions liées au droit de circuler ou de naviguer sont :
 
-12
-
 a.
 
-Retrait du permis de circulation ou du permis de navigation et des plaques de
-contrôle : CHF 200.00
+Retrait du permis de circulation ou du permis de navigation et des plaques de contrôle : CHF 200.00
 
 b.
 
-Interdiction de faire usage d'un permis de circulation étranger et de plaques
-étrangères : CHF 200.00
+Interdiction de faire usage d'un permis de circulation étranger et de plaques étrangères : CHF 200.00
 
 c.
 
-Interdiction de faire usage d'un véhicule ne nécessitant pas de permis de
-circulation ni de plaques de contrôle : CHF 150.00
+Interdiction de faire usage d'un véhicule ne nécessitant pas de permis de circulation ni de plaques de
+contrôle : CHF 150.00
 
-2 Les émoluments pour les décisions liées aux autorisations techniques délivrées par le
+2 Les émoluments pour les décisions liées aux autorisations techniques délivrées par le service sont :
 
-service sont :
 a.
 
 Avertissement : CHF 120.00
@@ -974,6 +935,8 @@ Avertissement : CHF 120.00
 b.
 
 Retrait de l'autorisation : CHF 200.00
+
+11
 
 Chapitre IV
 
@@ -985,7 +948,7 @@ Dispositions communes
 
 Art. 34
 
-Attestations, autorisations diverses
+Attestations, autorisations diverses 1
 
 1 Les émoluments pour les attestations ou autorisations diverses sont :
 
@@ -999,7 +962,7 @@ Délivrance d'autorisations diverses : CHF 25.00
 
 c.
 
-Délivrance de carte de stationnement pour personnes handicapées : CHF 25.00
+...
 
 Art. 35
 
@@ -1009,18 +972,18 @@ Réquisition de séquestre, annonce au RIPOL
 
 a.
 
-Réquisition adressée à la police en vue de procéder au séquestre du permis de
-conduire, du permis de circulation, du permis de navigation ou des plaques de
-contrôle, suite à une décision prononcée par le service : CHF 200.00
+Réquisition adressée à la police en vue de procéder au séquestre du permis de conduire, du permis
+de circulation, du permis de navigation ou des plaques de contrôle, suite à une décision prononcée
+par le service : CHF 200.00
 
 b.
 
-L'émolument peut être majoré lorsque l'administré provoque de manière répétée
-des procédures de séquestre : jusqu'à CHF 1'000.00
+L'émolument peut être majoré lorsque l'administré provoque de manière répétée des procédures de
+séquestre : jusqu'à CHF 1'000.00
 
-2 L'émolument pour une annonce au système de recherches informatisé de police
+2 L'émolument pour une annonce au système de recherches informatisé de police (RIPOL) est de :
 
-(RIPOL) est de : CHF 20.00
+CHF 20.00
 
 Art. 36
 
@@ -1030,23 +993,18 @@ Renseignements, envoi de dossier
 
 a.
 
-Renseignement sur l'identité d'un détenteur d'une plaque de contrôle ou sur son
-assurance : CHF 20.00
-
-13
+Renseignement sur l'identité d'un détenteur d'une plaque de contrôle ou sur son assurance :
+CHF 20.00
 
 b.
 
-Renseignements tirés des registres du service, aux personnes autorisées :
-CHF 25.00
+Renseignements tirés des registres du service, aux personnes autorisées : CHF 25.00
 
 c.
 
 Envoi d'une copie d'un dossier en cours de procédure : CHF 30.00
 
-2 Les autres renseignements qui nécessitent un travail complexe sont facturés au coût
-
-horaire.
+2 Les autres renseignements qui nécessitent un travail complexe sont facturés au coût horaire.
 
 Art. 37
 
@@ -1056,7 +1014,7 @@ Divers
 
 a.
 
-b.
+1
 
 Infocar :
 1.
@@ -1067,13 +1025,18 @@ Emolument de base : CHF 100.00
 
 Emolument, par recherche : CHF 1.00
 
-Des forfaits peuvent être conclus pour les professionnels qui prennent des
-rendez-vous par internet sur IDispo. Les forfaits sont calculés en fonction du
-nombre de rendez-vous.
+Modifié par le règlement du 19.12.2018 entré en vigueur le 01.01.2019
 
-2 Les études de dossiers ou travaux particuliers effectués par le service et qui ne font
+12
 
-pas l'objet d'un émolument selon le présent règlement sont facturés au coût horaire.
+b.
+
+Des forfaits peuvent être conclus pour les professionnels qui prennent des rendez-vous par internet
+sur IDispo. Les forfaits sont calculés en fonction du nombre de rendez-vous.
+
+2 Les études de dossiers ou travaux particuliers effectués par le service et qui ne font pas l'objet d'un
+
+émolument selon le présent règlement sont facturés au coût horaire.
 
 Section II
 Art. 38
@@ -1081,22 +1044,22 @@ Art. 38
 Dispositions finales
 Abrogation
 
-1 Le règlement du 7 juillet 2004 sur les émoluments perçus par le Service des
+1 Le règlement du 7 juillet 2004 sur les émoluments perçus par le Service des automobiles et de la
 
-automobiles et de la navigation est abrogé.
+navigation est abrogé.
 
 Art. 39
 
 Entrée en vigueur
 
-1 Le Département du territoire et de l'environnement est chargé de l'exécution du présent
+1 Le Département du territoire et de l'environnement est chargé de l'exécution du présent règlement qui
 
-règlement qui entre en vigueur le 1er janvier 2017.
+entre en vigueur le 1er janvier 2017.
 
 Annexes
 1. Annexes
 
-14
+13
 
 Annexes
 
