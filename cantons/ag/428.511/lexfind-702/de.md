@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.511"
 title: "Verordnung über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.511/versions/2551/show_as_json"
+version: "2019-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.511/versions/2678/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/702"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Einrichtungen für Menschen mit besonderen Betreuungsbed
 
 (Betreuungsverordnung)
 
-Vom 08.11.2006 (Stand 01.01.2018)
+Vom 08.11.2006 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -35,15 +35,15 @@ beschliesst:
 - b) Ambulatorien für Psychomotorik-Therapie,
 - c) Beratungs- und Begleitdienste für Kinder und Jugendliche mit Behinderungen,
 - d) Durchführungsstellen von Logopädie für Säuglinge und Kleinkinder,
-- e) Durchführungsstellen von Sozialberatung für Eltern mit behinderten Säuglingen und Kleinkindern.
+- e) \* Durchführungsstellen von Sozialberatung für Eltern mit behinderten Kindern und Jugendlichen.
 
-<sup>2</sup> Die behinderungsspezifischen Voraussetzungen für die Aufnahme in ein Ambulatorium sind in der Verordnung über die integrative Schulung von Kindern und Jugendlichen mit Behinderungen, die Sonderschulung sowie die besonderen Förder- und Stützmassnahmen (Verordnung Sonderschulung) vom 8. November 2006[^6] geregelt.
+<sup>2</sup> Die behinderungsspezifischen Voraussetzungen für die Aufnahme in ein Ambulatorium sind in der Verordnung über die Schulung von Kindern und Jugendlichen mit Behinderungen sowie die besonderen Förder- und Stützmassnahmen (V Schulung und Förderung bei Behinderungen) vom 8. November 2006[^6] geregelt. \*
 
 ###### § 2 Sonderschulen
 
 <sup>1</sup> Stationäre Sonderschulen und Tagessonderschulen einschliesslich Sonderkindergärten sind Einrichtungen, die vier und mehr Kindern und Jugendlichen mit Behinderungen Bildung und Förderung im Sinne von § 28 des Schulgesetzes anbieten.
 
-<sup>2</sup> Die behinderungsspezifischen Voraussetzungen für die Zuweisung in eine Sonderschule sind in der Verordnung Sonderschulung geregelt.
+<sup>2</sup> Die behinderungsspezifischen Voraussetzungen für die Zuweisung in eine Sonderschule sind in der Verordnung Schulung und Förderung bei Behinderungen geregelt. \*
 
 ###### § 3 Stationäre Kinder- und Jugendeinrichtungen
 
@@ -263,12 +263,12 @@ beschliesst:
 
 <sup>1</sup> Die Leistungsabgeltung bezieht sich auf diejenigen Leistungen, welche in der Leistungsvereinbarung zwischen dem Kanton und der anerkannten Einrichtung festgehalten sind.
 
-<sup>2</sup> Die Leistungsabgeltung erfolgt in der Regel mit folgenden Pauschalen
+<sup>2</sup> Die Leistungsabgeltung erfolgt mit Monatspauschalen pro Platz. Ausgenommen sind die Ambulatorien für besondere Förder- und Stützmassnahmen, die mit einer Pauschale pro Therapie-, Förder- oder Beratungsstunde entschädigt werden. \*
 
-- a) \* Ambulatorien für besondere Förder- und Stützmassnahmen: Pauschale pro Therapie-, Förder- oder Beratungsstunde,
-- b) \* Sonderschulen, stationäre Kinder- und Jugendeinrichtungen sowie stationäre Einrichtungen und Beschäftigungsstätten für erwachsene Menschen mit Behinderungen: Monatspauschale pro Platz,
-- c) \* Tagesstätten für erwachsene Menschen mit Behinderungen und stationäre Einrichtungen für erwachsene Menschen in familiären oder sozialen Notlagen: Pauschale pro Aufenthaltstag,
-- d) Werkstätten für erwachsene Menschen mit Behinderungen: Pauschale pro bezahlte Arbeitsstunde,
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
 - e) \* …
 
 <sup>3</sup> Im Rahmenvertrag können von Absatz 2 abweichende Leistungsabgeltungen vereinbart werden, wenn dies aufgrund der Art der Leistung oder besonderer Umstände als sachgerecht erscheint.
@@ -277,11 +277,15 @@ beschliesst:
 
 ###### § 34 \* Berechnung der Leistungsabgeltung
 
-<sup>1</sup> Die Leistungsabgeltung berechnet sich aus den für die Leistungserbringung erforderlichen Personal- und Sachkosten abzüglich der anrechenbaren Erträge sowie der Betriebsbeiträge des Bundes.
+<sup>1</sup> Die Leistungsabgeltung orientiert sich an kantonalen Durchschnittswerten und deckt die für die Leistungserbringung erforderlichen Personal- und Sachkosten abzüglich der anrechenbaren Erträge sowie der Betriebsbeiträge des Bundes. \*
 
 ###### § 35 Anrechenbare Aufwendungen
 
 <sup>1</sup> Die anrechenbaren Aufwendungen entsprechen grundsätzlich den Kontenklassen drei und vier des Kontenrahmens für soziale Einrichtungen IVSE von CURAVIVA.
+
+<sup>1<sup>bis</sup></sup> Auf ausstehende Forderungen kann höchstens ein Delkredere von 5 %, auf solche gegenüber dem Kanton kein Delkredere vorgenommen werden. \*
+
+<sup>1<sup>ter</sup></sup> Debitorenverluste können nur bei Vorliegen von Verlustscheinen geltend gemacht werden. Das Departement Bildung Kultur und Sport kann Ausnahmen bewilligen. \*
 
 <sup>2</sup> Abschreibungen sind nach betriebswirtschaftlichen Grundsätzen linear vom Anschaffungswert vorzunehmen. Es gelten folgende maximalen Abschreibungssätze:
 
@@ -299,7 +303,7 @@ beschliesst:
 - b) individuelle Nebenkosten der Betreuten insbesondere für Kleider, Taschengeld, individuelle Freizeitaktivitäten ausserhalb der Einrichtung, externe Therapien, ärztliche und zahnärztliche Behandlungen sowie individuelle Medikamente,
 - c) \* Kosten für Schülertransporte.
 
-<sup>6</sup> Rückstellungen sind anrechenbar, soweit sie begründet und vom Departement Bildung, Kultur und Sport vorgängig bewilligt worden sind.
+<sup>6</sup> … \*
 
 ###### § 36 Anrechenbare Erträge
 
@@ -316,7 +320,7 @@ beschliesst:
 
 <sup>1</sup> Die Verbuchung von Spendengeldern erfolgt nach den jeweils aktuellen IVSE-Richtlinien zur Leistungsabgeltung und zur Kostenrechnung[^10].
 
-<sup>2</sup> Spendengelder ohne einschränkende Zweckbestimmung können unter Berücksichtigung der Grundsätze gemäss § 20 zur Kostentragung von Vorhaben der Einrichtungen einbezogen werden. Ob beziehungsweise in welchem Umfang ein Einbezug stattfindet, wird zwischen der Trägerschaft der Einrichtung und dem Departement Bildung, Kultur und Sport ausgehandelt. Kommt keine Einigung zustande, legt das Departement den zur Leistungsabgeltung anrechenbaren Betrag des Kantons an die Kosten des Vorhabens der Einrichtung fest. \*
+<sup>2</sup> Spendengelder ohne einschränkende Zweckbestimmung können unter Berücksichtigung der Grundsätze gemäss § 20 zur Kostentragung von Vorhaben der Einrichtungen oder zur Deckung eines Negativsaldos des Rücklagenfonds gemäss § 39 einbezogen werden. Ob beziehungsweise in welchem Umfang ein Einbezug stattfindet, wird zwischen der Trägerschaft der Einrichtung und dem Departement Bildung, Kultur und Sport ausgehandelt. Kommt keine Einigung zustande, legt das Departement den zur Leistungsabgeltung anrechenbaren Betrag des Kantons an die Kosten des Vorhabens der Einrichtung fest. \*
 
 ###### § 37 Rechnungsstellung und Abzüge
 
@@ -350,7 +354,7 @@ beschliesst:
 
 <sup>2</sup> Der Rücklagenfonds darf den Saldo von höchstens 20 % der für die Leistungsabgeltung gesamthaft berücksichtigten Kosten nicht überschreiten. Ein darüber hinaus gehender Betrag ist dem Departement Bildung, Kultur und Sport zu erstatten. \*
 
-<sup>3</sup> Der Rücklagenfonds dient dem Ausgleich von Schwankungen im Betriebsergebnis. \*
+<sup>3</sup> Der Rücklagenfonds dient dem Ausgleich von Schwankungen im Betriebsergebnis und zur Deckung von Rückstellungsrisiken. \*
 
 <sup>4</sup> Ausserdem kann das zuständige Organ der Trägerschaft dem Rücklagenfonds, unter Berücksichtigung der Grundsätze gemäss § 20 und wenn kein Negativsaldo besteht, pro Jahr bis 30 % des zugewiesenen Überschusses des Vorjahres entnehmen und für Angebote oder Vorhaben im Rahmen des Vertragszwecks verwenden. Für darüber hinausgehende Entnahmen ist die Zustimmung des Departements erforderlich. \*
 
@@ -439,7 +443,7 @@ beschliesst:
 
 <sup>1</sup> Das Departement Bildung, Kultur und Sport entscheidet über die notwendigen Transportkosten für den Besuch ausserkantonaler Sonderschulen.
 
-<sup>2</sup> Notwendige Transportkosten meint die kostengünstigste Variante für Fahrten der Schülerinnen und Schüler mit öffentlichen Verkehrsmitteln vom Wohnort zur Schule und umgekehrt an Schultagen beziehungsweise am Anfang und am Ende der Schulwoche bei stationärer Sonderschulung. Ist der Transport mit öffentlichen Verkehrsmitteln oder mit dem Sammeltransport der Schule im Einzelfall nicht zumutbar, werden für die Verwendung eines privaten Transportmittels pro Kilometer 45 Rappen (Personenwagen) beziehungsweise 18 Rappen (Motorrad) oder die Auslagen für Taxifahrten vergütet.
+<sup>2</sup> Notwendige Transportkosten meint die kostengünstigste Variante für Fahrten der Schülerinnen und Schüler mit öffentlichen Verkehrsmitteln vom Wohnort zur Schule und umgekehrt an Schultagen beziehungsweise am Anfang und am Ende der Schulwoche bei stationärer Sonderschulung. Ist der Transport mit öffentlichen Verkehrsmitteln oder mit dem Sammeltransport der Schule im Einzelfall nicht zumutbar, werden für die Verwendung eines privaten Transportmittels pro Kilometer 70 Rappen (Personenwagen) oder die Auslagen für Taxifahrten vergütet. \*
 
 <sup>3</sup> Sofern der Schülertransport nicht durch die ausserkantonale Sonderschule durchgeführt wird und diese dem Departement die Transportkosten nicht direkt in Rechnung stellt, hat die gesetzliche Vertretung des Kinds oder Jugendlichen ein Gesuch um Übernahme der Transportkosten einzureichen.
 
@@ -695,6 +699,21 @@ Dr. Grünenfelder
 | 27.09.2017 | 01.01.2018 | Ingress | geändert | 2017/9-15 |
 | 27.09.2017 | 01.01.2018 | § 10 Abs. 1 | geändert | 2017/9-15 |
 | 25.10.2017 | 01.01.2018 | § 3 Abs. 3 | geändert | 2017/9-22 |
+| 07.11.2018 | 01.01.2019 | § 1 Abs. 1, lit. e) | geändert | 2018/7-19 |
+| 07.11.2018 | 01.01.2019 | § 1 Abs. 2 | geändert | 2018/7-19 |
+| 07.11.2018 | 01.01.2019 | § 2 Abs. 2 | geändert | 2018/7-19 |
+| 07.11.2018 | 01.01.2019 | § 33 Abs. 2 | geändert | 2018/7-19 |
+| 07.11.2018 | 01.01.2019 | § 33 Abs. 2, lit. a) | aufgehoben | 2018/7-19 |
+| 07.11.2018 | 01.01.2019 | § 33 Abs. 2, lit. b) | aufgehoben | 2018/7-19 |
+| 07.11.2018 | 01.01.2019 | § 33 Abs. 2, lit. c) | aufgehoben | 2018/7-19 |
+| 07.11.2018 | 01.01.2019 | § 33 Abs. 2, lit. d) | aufgehoben | 2018/7-19 |
+| 07.11.2018 | 01.01.2019 | § 34 Abs. 1 | geändert | 2018/7-19 |
+| 07.11.2018 | 01.01.2019 | § 35 Abs. 1<sup>bis</sup> | eingefügt | 2018/7-19 |
+| 07.11.2018 | 01.01.2019 | § 35 Abs. 1<sup>ter</sup> | eingefügt | 2018/7-19 |
+| 07.11.2018 | 01.01.2019 | § 35 Abs. 6 | aufgehoben | 2018/7-19 |
+| 07.11.2018 | 01.01.2019 | § 36a Abs. 2 | geändert | 2018/7-19 |
+| 07.11.2018 | 01.01.2019 | § 39 Abs. 3 | geändert | 2018/7-19 |
+| 07.11.2018 | 01.01.2019 | § 49a Abs. 2 | geändert | 2018/7-19 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -704,6 +723,9 @@ Dr. Grünenfelder
 | Ingress | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 | Ingress | 14.09.2016 | 01.08.2017 | geändert | 2017/5-10 |
 | Ingress | 27.09.2017 | 01.01.2018 | geändert | 2017/9-15 |
+| § 1 Abs. 1, lit. e) | 07.11.2018 | 01.01.2019 | geändert | 2018/7-19 |
+| § 1 Abs. 2 | 07.11.2018 | 01.01.2019 | geändert | 2018/7-19 |
+| § 2 Abs. 2 | 07.11.2018 | 01.01.2019 | geändert | 2018/7-19 |
 | § 3 Abs. 1 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 3 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 3 Abs. 2 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
@@ -728,23 +750,33 @@ Dr. Grünenfelder
 | § 30 | 14.09.2016 | 01.08.2017 | aufgehoben | 2017/5-10 |
 | § 31 | 14.09.2016 | 01.08.2017 | aufgehoben | 2017/5-10 |
 | § 32 | 14.09.2016 | 01.08.2017 | aufgehoben | 2017/5-10 |
+| § 33 Abs. 2 | 07.11.2018 | 01.01.2019 | geändert | 2018/7-19 |
 | § 33 Abs. 2, lit. a) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 33 Abs. 2, lit. a) | 07.11.2018 | 01.01.2019 | aufgehoben | 2018/7-19 |
 | § 33 Abs. 2, lit. b) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 33 Abs. 2, lit. b) | 07.11.2018 | 01.01.2019 | aufgehoben | 2018/7-19 |
 | § 33 Abs. 2, lit. c) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
+| § 33 Abs. 2, lit. c) | 07.11.2018 | 01.01.2019 | aufgehoben | 2018/7-19 |
+| § 33 Abs. 2, lit. d) | 07.11.2018 | 01.01.2019 | aufgehoben | 2018/7-19 |
 | § 33 Abs. 2, lit. e) | 07.11.2007 | 01.01.2008 | aufgehoben | 2007 S. 519 |
 | § 33 Abs. 4 | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
 | § 34 | 07.11.2007 | 01.01.2008 | totalrevidiert | 2007 S. 519 |
+| § 34 Abs. 1 | 07.11.2018 | 01.01.2019 | geändert | 2018/7-19 |
+| § 35 Abs. 1<sup>bis</sup> | 07.11.2018 | 01.01.2019 | eingefügt | 2018/7-19 |
+| § 35 Abs. 1<sup>ter</sup> | 07.11.2018 | 01.01.2019 | eingefügt | 2018/7-19 |
 | § 35 Abs. 2, lit. b) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 35 Abs. 3 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 35 Abs. 4 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 35 Abs. 5, lit. a) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 35 Abs. 5, lit. c) | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
+| § 35 Abs. 6 | 07.11.2018 | 01.01.2019 | aufgehoben | 2018/7-19 |
 | § 36 Abs. 1, lit. a) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 36 Abs. 1, lit. b) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 36 Abs. 1, lit. e) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 36 Abs. 1, lit. f) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 36a | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
 | § 36a Abs. 2 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 36a Abs. 2 | 07.11.2018 | 01.01.2019 | geändert | 2018/7-19 |
 | § 37 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 37 Abs. 2 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 37 Abs. 5 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
@@ -757,6 +789,7 @@ Dr. Grünenfelder
 | § 39 Abs. 2 | 17.12.2014 | 01.01.2015 | geändert | 2014/6-22 |
 | § 39 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 39 Abs. 3 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 39 Abs. 3 | 07.11.2018 | 01.01.2019 | geändert | 2018/7-19 |
 | § 39 Abs. 4 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 39 Abs. 5 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 39 Abs. 5 | 07.11.2012 | 01.01.2013 | aufgehoben | 2012/7-30 |
@@ -788,6 +821,7 @@ Dr. Grünenfelder
 | § 49 Abs. 1, lit. c) | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 49 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 49a | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
+| § 49a Abs. 2 | 07.11.2018 | 01.01.2019 | geändert | 2018/7-19 |
 | § 50 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 50 Abs. 1, lit. a) | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 | § 50 Abs. 1, lit. a) | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
