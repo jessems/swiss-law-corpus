@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/665"
 title: "Ordinanza del 26 ottobre 2016 sul sistema di ricerca informatizzato di polizia (Ordinanza RIPOL)"
 lang: "it"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20170901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-665-20170901-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-665-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul sistema di ricerca informatizzato di polizia
 361.0
 
 (Ordinanza RIPOL)
-del 26 ottobre 2016 (Stato 1° settembre 2017)
+del 26 ottobre 2016 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 15 e 19 delle legge federale del 13 giugno 20081 sui sistemi
@@ -97,8 +97,7 @@ Coordinamento e prestazioni di servizio della polizia
 
 e.
 
-vigila sul rispetto della presente ordinanza e delle direttive emanate sulla
-base della medesima;
+vigila sul rispetto della presente ordinanza e delle direttive emanate sulla base della medesima;
 
 f.
 
@@ -190,8 +189,7 @@ LSIP;
 
 c.
 
-la Segreteria di Stato della migrazione per gli scopi di cui all’articolo 15
-capoverso 1 lettere a, dbis e g LSIP;
+la Segreteria di Stato della migrazione per gli scopi di cui all’articolo 15 capoverso 1 lettere a, dbis e g LSIP;
 
 d.
 
@@ -231,12 +229,11 @@ di cui all’articolo 15 capoverso 1 lettera j LSIP;
 
 l.
 
-l’organo federale incaricato dell’esecuzione del servizio civile per gli scopi
+l’organo federale incaricato dell’esecuzione del servizio civile4 per gli scopi
 di cui all’articolo 15 capoverso 1 lettera a LSIP;
 
-m.4 le autorità competenti per l’esecuzione dell’espulsione ai sensi dell’articolo 66a o 66abis del Codice penale o dell’articolo 49a o 49abis del Codice
-penale militare (espulsione giudiziaria) per gli scopi di cui all’articolo 15
-capoverso 1 lettera d LSIP.
+m.5 le autorità competenti per l’esecuzione dell’espulsione ai sensi dell’articolo 66a o 66abis del Codice penale o dell’articolo 49a o 49abis del Codice
+penale militare (espulsione giudiziaria) per gli scopi di cui all’articolo 15 capoverso 1 lettera d LSIP.
 2 Nell’ambito
 
 dei loro compiti legali, anche le seguenti autorità partecipanti al
@@ -245,10 +242,12 @@ a.
 
 3
 4
+5
 
 fedpol per la lotta contro la criminalità organizzata, per le misure di allontanamento nei confronti degli stranieri che mettono in pericolo la sicurezza interna o esterna della Svizzera nonché su richiesta di un’autorità estera o di
-un’autorità federale o cantonale per gli scopi di cui all’articolo 15 capoverso 1 LSIP;
+
 RS 0.211.230.02
+Dal 1° gen. 2019: Ufficio federale del servizio civile.
 Introdotta dal n. I 11 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in
 vigore dal 1° mar. 2017 (RU 2017 563).
 
@@ -258,6 +257,7 @@ vigore dal 1° mar. 2017 (RU 2017 563).
 
 Coordinamento e prestazioni di servizio della polizia
 
+un’autorità federale o cantonale per gli scopi di cui all’articolo 15 capoverso 1 LSIP;
 b.
 
 le autorità di polizia dei Cantoni in virtù dell’articolo 15 capoverso 1 LSIP;
@@ -266,7 +266,7 @@ c.
 
 gli uffici della circolazione stradale per le targhe di controllo;
 
-d.5
+d.6
 
 le autorità competenti per l’esecuzione dell’espulsione giudiziaria per gli
 scopi di cui all’articolo 15 capoverso 1 lettera d LSIP.
@@ -288,14 +288,13 @@ Autorità legittimate ad accedere ai dati
 
 mente i dati mediante procedura di richiamo:
 
-5
+6
 
 4
 
 a.
 
-fedpol, il Ministero pubblico della Confederazione, l’Amministrazione federale delle dogane nonché le autorità di polizia dei Cantoni: in relazione a
-segnalazioni di persone e di reati non chiariti;
+fedpol, il Ministero pubblico della Confederazione, l’Amministrazione federale delle dogane nonché le autorità di polizia dei Cantoni: in relazione a segnalazioni di persone e di reati non chiariti;
 
 b.
 
@@ -326,31 +325,29 @@ g.
 il Segretariato generale Interpol e i servizi esteri Interpol: in relazione a segnalazioni di veicoli, di oggetti e di documenti d’identità, ad eccezione dei
 dati relativi alle persone;
 
-h.
-
-le autorità federali competenti per l’esecuzione dei controlli di sicurezza
-relativi alle persone ai sensi dell’articolo 2 capoverso 4 lettera c della legge
-
 Introdotta dal n. I 11 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in
 vigore dal 1° mar. 2017 (RU 2017 563).
 
-361.0
-
 O RIPOL
 
-federale del 21 marzo 19976 sulle misure per la salvaguardia della sicurezza
+361.0
+
+h.
+
+le autorità federali competenti per l’esecuzione dei controlli di sicurezza relativi alle persone ai sensi dell’articolo 2 capoverso 4 lettera c della legge federale del 21 marzo 19977 sulle misure per la salvaguardia della sicurezza
 interna: in relazione a segnalazioni di persone e di documenti d’identità;
+
 i.
 
-le autorità di rilascio secondo la legge del 22 giugno 20017 sui documenti
+le autorità di rilascio secondo la legge del 22 giugno 20018 sui documenti
 d’identità: in relazione a segnalazioni di persone e di documenti d’identità
 per verificare eventuali motivi di rifiuto;
 
-j.8
+j.9
 
 il SIC: in relazione a segnalazioni di persone e di reati non chiariti per la ricerca del luogo di dimora di persone e per la ricerca di veicoli nonché per
 procedere alla sorveglianza discreta o al controllo mirato di persone e veicoli
-al fine di prevenire minacce alla sicurezza pubblica: secondo la legge federale del 25 settembre 20159 sulle attività informative;
+al fine di prevenire minacce alla sicurezza pubblica: secondo la legge federale del 25 settembre 201510 sulle attività informative;
 
 k.
 
@@ -359,8 +356,8 @@ segnalazioni di persone e di reati non chiariti;
 
 l.
 
-l’organo federale incaricato dell’esecuzione del servizio civile: in relazione a
-segnalazioni di persone;
+l’organo federale incaricato dell’esecuzione del servizio civile11: in relazione
+a segnalazioni di persone;
 
 m. la Commissione federale delle case da gioco: in relazione a segnalazioni di
 persone e di reati non chiariti;
@@ -383,10 +380,33 @@ q.
 Swissmedic, Divisione Diritto penale: in relazione a segnalazioni di persone
 e di documenti d’identità;
 
-r.10 le autorità competenti per l’esecuzione dell’espulsione giudiziaria: in relazione a segnalazioni di persone.
+r.12 le autorità competenti per l’esecuzione dell’espulsione giudiziaria: in relazione a segnalazioni di persone.
 2 In caso di riscontro positivo, occorre trasmettere all’autorità che ha effettuato la
 
 consultazione tutte le informazioni correlate alla persona o al reato non chiarito.
+
+7
+8
+9
+10
+11
+12
+
+RS 120
+RS 143.1
+Nuovo testo giusta il n. II 7 dell’all. 4 all’O del 16 ago. 2017 sulle attività informative, in
+vigore dal 1° set. 2017 (RU 2017 4151).
+RS 121
+Dal 1° gen. 2019: Ufficio federale del servizio civile.
+Introdotta dal n. I 11 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in
+vigore dal 1° mar. 2017 (RU 2017 563).
+
+5
+
+361.0
+
+Coordinamento e prestazioni di servizio della polizia
+
 Art. 7
 
 Struttura, accesso ai dati e regolamento
@@ -398,25 +418,6 @@ contenuto del RIPOL e l’estensione dei diritti d’accesso sono disciplinati
 nell’allegato 1.
 
 3 Fedpol emana un regolamento sul trattamento dei dati.
-6
-7
-8
-9
-10
-
-RS 120
-RS 143.1
-Nuovo testo giusta il n. II 7 dell’all. 4 all’O del 16 ago. 2017 sulle attività informative, in
-vigore dal 1° set. 2017 (RU 2017 4151).
-RS 121
-Introdotta dal n. I 11 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in
-vigore dal 1° mar. 2017 (RU 2017 563).
-
-5
-
-361.0
-
-Coordinamento e prestazioni di servizio della polizia
 
 Art. 8
 
@@ -492,6 +493,8 @@ per attenzione.
 
 2 Le indicazioni seguenti sono applicabili a tutte le segnalazioni:
 
+6
+
 a.
 
 E
@@ -552,6 +555,10 @@ D
 
 per telefonare immediatamente all’ufficio SIRENE.
 
+361.0
+
+O RIPOL
+
 Sezione 4: Comunicazione dei dati
 Art. 9
 
@@ -565,13 +572,7 @@ dei segnalamenti.
 loro compiti legali in virtù dell’articolo 15 LSIP o degli obblighi internazionali:
 a.
 
-6
-
 le autorità di polizia;
-
-361.0
-
-O RIPOL
 
 b.
 
@@ -599,12 +600,12 @@ loro compiti legali.
 
 all’Ufficio europeo di polizia (Europol) nell’ambito della cooperazione per la lotta
 contro la criminalità internazionale nei settori della criminalità di cui all’articolo 3
-dell’accordo del 24 settembre 200411 tra la Confederazione svizzera e l’Ufficio
+dell’accordo del 24 settembre 200413 tra la Confederazione svizzera e l’Ufficio
 europeo di polizia.
 5 La comunicazione dei dati deve essere corredata da un’indicazione dalla quale
 
 risulti che l’informazione ha carattere interno ai sensi dell’ordinanza del 4 luglio
-200712 sulla protezione delle informazioni e non può essere trasmessa ad altri interessati.
+200714 sulla protezione delle informazioni e non può essere trasmessa ad altri interessati.
 Art. 10
 
 RIPOL-Offline
@@ -626,21 +627,26 @@ Interfacce tra RIPOL e altri sistemi d’informazione
 
 1 Tramite RIPOL è possibile consultare i dati dei sistemi d’informazione seguenti:
 
-11
-12
+13
+14
 
+RS 0.362.2
+RS 510.411
+
+7
+
+361.0
 a.
+
+Coordinamento e prestazioni di servizio della polizia
 
 il sistema d’informazione centrale sulla migrazione (SIMIC);
 
-b.
+b.15 il sottosistema SIAC Veicoli del sistema d’informazione sull’ammissione
+alla circolazione (SIAC Veicoli);
 
-il registro automatizzato dei veicoli e dei detentori (MOFIS);
-
-c.
-
-il registro automatizzato delle autorizzazioni a condurre (FABER);
-
+c.16 il sottosistema SIAC Persone del sistema d’informazione sull’ammissione
+alla circolazione (SIAC Persone);
 d.
 
 la banca dati Automated Search Facility di Interpol (ASF);
@@ -657,15 +663,6 @@ g.
 
 il sistema d’informazione per documenti di viaggio (ISR);
 
-RS 0.362.2
-RS 510.411
-
-7
-
-361.0
-
-Coordinamento e prestazioni di servizio della polizia
-
 h.
 
 il sistema d’informazione elettronico HOOGAN (HOOGAN);
@@ -681,13 +678,21 @@ a.
 
 SIMIC;
 
-b.
+b.17
 
-MOFIS;
+SIAC Veicoli;
 
-c.
+c.18 SIAC Persone;
 
-FABER;
+15
+
+16
+
+17
+
+18
+
+8
 
 d.
 
@@ -717,6 +722,22 @@ esteri;
 j.
 
 i sistemi d’informazione cantonali di polizia nonché degli uffici della circolazione stradale e della navigazione.
+Nuovo testo giusta il n. II 2 dell’all. 4 all’O del 30 nov. 2018 concernente il
+sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019
+(RU 2018 4997).
+Nuovo testo giusta il n. II 2 dell’all. 4 all’O del 30 nov. 2018 concernente il
+sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019
+(RU 2018 4997).
+Nuovo testo giusta il n. II 2 dell’all. 4 all’O del 30 nov. 2018 concernente il
+sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019
+(RU 2018 4997).
+Nuovo testo giusta il n. II 2 dell’all. 4 all’O del 30 nov. 2018 concernente il
+sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019
+(RU 2018 4997).
+
+361.0
+
+O RIPOL
 
 Art. 12
 
@@ -732,7 +753,7 @@ Diritti degli interessati
 
 1 I diritti degli interessati, segnatamente il diritto di accesso, rettifica e cancellazione,
 
-sono retti dalle disposizioni della legge federale del 19 giugno 199213 sulla protezione dei dati.
+sono retti dalle disposizioni della legge federale del 19 giugno 199219 sulla protezione dei dati.
 2 La persona interessata che volesse far valere i propri diritti deve comprovare la sua
 
 identità e presentare una domanda scritta a fedpol o a un’autorità di polizia del
@@ -743,17 +764,6 @@ l’autorità estera.
 
 fatto iscrivere i dati nel sistema e notificano la decisione con atto impugnabile. Esse
 informano fedpol della loro decisione.
-
-13
-
-8
-
-RS 235.1
-
-361.0
-
-O RIPOL
-
 Art. 14
 
 Sicurezza informatica
@@ -763,9 +773,9 @@ Sicurezza informatica
 solari e ai servizi esteri Interpol avviene in forma cifrata.
 2 La sicurezza dei dati è disciplinata dalle disposizioni dell’ordinanza del 14 giugno
 
-199314 relativa alla legge federale sulla protezione dei dati, dell’ordinanza del
-9 dicembre 201115 sull’informatica e la telecomunicazione nell’Amministrazione
-federale nonché dalle istruzioni del Consiglio federale del 1° luglio 201516 sulla
+199320 relativa alla legge federale sulla protezione dei dati, dell’ordinanza del
+9 dicembre 201121 sull’informatica e la telecomunicazione nell’Amministrazione
+federale nonché dalle istruzioni del Consiglio federale del 1° luglio 201522 sulla
 sicurezza TIC nell’Amministrazione federale.
 3 Le autorità partecipanti adottano, nei rispettivi settori, le misure adeguate d’ordine
 
@@ -783,7 +793,22 @@ verbale è conservato per un anno.
 2 Le consultazioni relative a persone e a danneggiati sono registrate costantemente e
 
 conservate per un anno.
+19
+20
+21
+22
+
+RS 235.1
+RS 235.11
+RS 172.010.58
+FF 2015 4787
+
+9
+
+361.0
 Art. 16
+
+Coordinamento e prestazioni di servizio della polizia
 
 Durata di conservazione dei dati
 
@@ -791,10 +816,6 @@ Durata di conservazione dei dati
 
 appena una segnalazione di persona diventa priva di oggetto.
 2 Le disposizioni seguenti si applicano alle segnalazioni di persone:
-
-14
-15
-16
 
 a.
 
@@ -817,16 +838,6 @@ d.
 i dati relativi a bambini che presentano un rischio elevato di essere rapiti o a
 possibili autori di un tale rapimento sono conservati al massimo per un anno
 dal loro inserimento.
-
-RS 235.11
-RS 172.010.58
-FF 2015 4787
-
-9
-
-361.0
-
-Coordinamento e prestazioni di servizio della polizia
 
 3 Le disposizioni seguenti si applicano ai reati non chiariti:
 
@@ -860,6 +871,12 @@ Principio
 1 Il trattamento per scopi statistici o pianificatori di dati personali rilevati nel RIPOL
 
 è disciplinato dalle disposizioni concernenti la protezione dei dati.
+10
+
+361.0
+
+O RIPOL
+
 2 Per scopi di controllo e pianificazione interni della gestione possono essere trattati
 
 soltanto dati resi anonimi. Questi ultimi devono essere distrutti dopo l’uso.
@@ -880,12 +897,6 @@ Esigenze d’ordine finanziario e tecnico
 1 I Cantoni partecipanti e le altre autorità collegate al RIPOL assumono le spese
 
 d’acquisto e di gestione dei loro apparecchi. La Confederazione finanzia
-10
-
-361.0
-
-O RIPOL
-
 l’allacciamento e la gestione delle linee di trasmissione dei dati fino a un punto di
 raccordo centrale (distributore principale) del capoluogo cantonale. I Cantoni assumono i costi d’installazione e di gestione della distribuzione capillare sul loro territorio.
 2 Le stazioni di dati previste per l’utilizzazione esterna all’Amministrazione federale
@@ -909,7 +920,7 @@ La presente ordinanza entra in vigore il 1° dicembre 2016.
 
 Coordinamento e prestazioni di servizio della polizia
 
-Allegato 117
+Allegato 123
 (art. 7)
 
 Autorizzazione per il trattamento o la visualizzazione dei dati registrati nel RIPOL
@@ -937,7 +948,8 @@ SIC
 ACSP
 OESC
 
-17
+23
+24
 
 12
 
@@ -970,74 +982,18 @@ Commissione federale delle case da gioco
 Autorità della giustizia militare
 IP
 Servizi Interpol e Segretariato generale
-Sic mil
 Sicurezza militare
-Servizio delle attività informative della Confederazione del
-Dipartimento federale della difesa, della protezione, della
-popolazione e dello sport
-ARDI
+Servizio delle attività informative della Confederazione del Diparti- Sic mil
+mento federale della difesa, della protezione, della popolazione e dello sport
 Autorità di rilascio in base alla legge sui documenti d’identità
-Autorità della Confederazione competenti per i controlli di
-sicurezza relativi alle persone
-Organo d’esecuzione della Confederazione per il servizio civile
+Autorità della Confederazione competenti per i controlli di sicurez- ARDI
+za relativi alle persone
+Organo d’esecuzione della Confederazione per il servizio civile24
 
 Nuovo testo giusta n. I 11 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+Dal 1° gen. 2019: Ufficio federale del servizio civile.
 
 361.0
-
-OESC
-
-SM
-
-POLCA
-
-SECO/UCL
-
-PMCR
-
-EPM
-
-DFAE
-
-A
-
-A
-
-A
-
-A
-
-M A
-
-A
-
-M M A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M A
-
-A
-
-M M A
-
-A
-
-A
-
-Cognome, cognome da nubile/celibe, nome, sesso:
 
 M A
 
@@ -1438,23 +1394,17 @@ A
 
 ARDI
 
-ACSP
-
-A
-
-A
+Cognome, cognome da nubile/celibe, nome, sesso:
 
 Sic mil
 
-SIC
-
-A
+DFAE
 
 A
 
 IP
 
-GM
+EPM
 
 A
 
@@ -1462,13 +1412,65 @@ A
 
 AEEG
 
+PMCR
+
+A
+
+M M A
+
+UCS
+
+M M A
+
+A
+
+MIGRA
+
+A
+
+M A
+
+POLCA
+
+M A
+
+A
+
+SM
+
+A
+
+A
+
+OESC
+
+A
+
+A
+
+ACSP
+
+A
+
+A
+
+SIC
+
+A
+
+A
+
+GM
+
+A
+
+A
+
 CFCG
 
 A
 
 A
-
-UCS
 
 SIF
 
@@ -1476,7 +1478,11 @@ A
 
 A
 
-MIGRA
+AFD Civ
+
+A
+
+A
 
 AFD Cgcf
 
@@ -1484,9 +1490,13 @@ A
 
 A
 
-AFD Civ
-
 SR
+
+A
+
+A
+
+SEM
 
 A
 
@@ -1504,7 +1514,7 @@ Provenienza dei dati, dati di:
 
 UFP
 
-SEM
+SECO/UCL
 
 O RIPOL
 
@@ -4884,8 +4894,7 @@ A
 
 A
 
-b. Entità principale: danneggiato, testimoni,
-rappresentante legale, detentore, ritrovatore:
+b. Entità principale: danneggiato, testimoni, rappresentante legale, detentore, ritrovatore:
 Danneggiati (numero generato automaticamente):
 
 A
@@ -8210,12 +8219,12 @@ Allegato 2
 
 Abrogazione e modifica di altri atti normativi
 I
-L’ordinanza RIPOL del 15 ottobre 200818 è abrogata.
+L’ordinanza RIPOL del 15 ottobre 200825 è abrogata.
 II
-...19
+...26
 
-18
-19
+25
+26
 
 26
 
