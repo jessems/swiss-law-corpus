@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "142.1"
 title: "Datenschutzgesetz"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/142.1/versions/1354/show_as_json"
+version: "2019-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/142.1/versions/2503/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16872"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Datenschutzgesetz
 
 (DSG)
 
-vom 20.01.2009 (Stand 16.11.2010)
+vom 20.01.2009 (Stand 01.01.2019)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -199,6 +199,32 @@ als Gesetz:[^3]
 - a) den öffentlichen Organen in ihrem Zuständigkeitsbereich;
 - b) den Fachstellen der Gemeinden zur Weiterleitung an die öffentlichen Organe in deren Zuständigkeitsbereich.
 
+# (3<sup>bis</sup>.) III<sup>bis</sup>. Automatisierte Datenbearbeitung im Rahmen von Pilotversuchen\*
+
+###### Art. 16a\* Bewilligung
+
+<sup>1</sup> Die Regierung kann, nachdem sie die Stellungnahme der Fachstelle für Datenschutz eingeholt hat, vor Erlass eines Gesetzes die automatisierte Bearbeitung von besonders schützenswerten Personendaten oder Persönlichkeitsprofilen im Pilotversuch bewilligen, wenn:
+
+- a) die Aufgaben, die diese Bearbeitung erforderlich machen, in einem Gesetz geregelt sind;
+- b) ausreichende Massnahmen zur Verhinderung von Persönlichkeitsverletzungen getroffen werden;
+- c) die praktische Umsetzung einer Datenbearbeitung eine Testphase vor dem Erlass des Gesetzes zwingend erfordert.
+
+<sup>2</sup> Die praktische Umsetzung einer Datenbearbeitung kann eine Testphase zwingend erfordern, wenn:
+
+- a) die Erfüllung einer Aufgabe technische Neuerungen erfordert, deren Auswirkungen zunächst evaluiert werden müssen oder
+- b) die Erfüllung einer Aufgabe bedeutende organisatorische oder technische Massnahmen erfordert, deren Wirksamkeit zunächst geprüft werden muss, insbesondere bei der Zusammenarbeit zwischen öffentlichen Organen oder
+- c) sie die Übermittlung von besonders schützenswerten Personendaten oder Persönlichkeitsprofilen in einem Abrufverfahren erfordert.
+
+<sup>3</sup> Die Regierung bezeichnet das für die Durchführung des Pilotversuchs zuständige öffentliche Organ und regelt die Modalitäten der automatisierten Datenbearbeitung in einer Verordnung.
+
+###### Art. 16b\* Evaluation
+
+<sup>1</sup> Das zuständige öffentliche Organ legt der Regierung spätestens innert zwei Jahren nach Beginn des Pilotversuchs einen Evaluationsbericht vor.
+
+<sup>2</sup> Es schlägt die Fortführung oder die Einstellung des Pilotversuchs vor.
+
+<sup>3</sup> Der Pilotversuch wird eingestellt, wenn innert fünf Jahren nach dessen Beginn kein Gesetz rechtsgültig geworden ist, das die erforderliche Rechtsgrundlage umfasst.
+
 # (4.) IV. Rechte der betroffenen Person
 
 ###### Art. 17 Auskunft und Einsicht a) Grundsatz
@@ -314,6 +340,8 @@ als Gesetz:[^3]
 - e) wirkt in Projekten mit, die den Datenschutz betreffen oder Bezüge zum Datenschutz aufweisen.
 
 <sup>2</sup> Die kantonale Fachstelle für Datenschutz berät die Gemeindefachstellen für Datenschutz.
+
+<sup>3</sup> Sie nimmt vor Erteilung der Bewilligung nach Art. 16a dieses Erlasses Stellung zur beabsichtigten automatisierten Bearbeitung von Personendaten im Pilotversuch.\*
 
 ###### Art. 31 Einsicht in Daten
 
@@ -437,6 +465,10 @@ nGS 44–37
 | Art. 2a | eingefügt | 47-82 | 16.11.2010 | *keine Angabe* |
 | Art. 6 | geändert | 47-82 | 16.11.2010 | *keine Angabe* |
 | Art. 10 | geändert | 46-68 | 19.04.2011 | *keine Angabe* |
+| Gliederungstitel 3<sup>bis</sup>. | eingefügt | 2019-003 | 20.11.2018 | 01.01.2019 |
+| Art. 16a | eingefügt | 2019-003 | 20.11.2018 | 01.01.2019 |
+| Art. 16b | eingefügt | 2019-003 | 20.11.2018 | 01.01.2019 |
+| Art. 30, Abs. 3 | eingefügt | 2019-003 | 20.11.2018 | 01.01.2019 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -447,6 +479,10 @@ nGS 44–37
 | 16.11.2010 | *keine Angabe* | Art. 2a | eingefügt | 47-82 |
 | 16.11.2010 | *keine Angabe* | Art. 6 | geändert | 47-82 |
 | 19.04.2011 | *keine Angabe* | Art. 10 | geändert | 46-68 |
+| 20.11.2018 | 01.01.2019 | Gliederungstitel 3<sup>bis</sup>. | eingefügt | 2019-003 |
+| 20.11.2018 | 01.01.2019 | Art. 16a | eingefügt | 2019-003 |
+| 20.11.2018 | 01.01.2019 | Art. 16b | eingefügt | 2019-003 |
+| 20.11.2018 | 01.01.2019 | Art. 30, Abs. 3 | eingefügt | 2019-003 |
 
 [^1]: ABl 2008, 2299 ff.
 [^2]: sGS 111.1.
