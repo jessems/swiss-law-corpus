@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.415"
 title: "Studienordnung für den Masterstudiengang Angewandte Linguistik an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2014-02-01"
-source: "https://www.lexfind.ch/tolv/132934/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/132937/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23684"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ von Credits
 während fünf Jahren ab dem Semester ihres Erwerbs angerechnet.5
 2 Die Studiengangleitung entscheidet über Ausnahmen.
 
-1. 4. 14 - 84
+1. 1. 19 - 103
 
 1
 
@@ -77,16 +77,14 @@ c. Organisationskommunikation: Prüfung über Kompetenzen im Bereich der Organis
 und Beruf; Nachweis über relevante berufliche Erfahrung sowie
 über Sprachkenntnisse.
 2 Die Einzelheiten werden im Anhang geregelt.
-3 Der Kompetenznachweis in Angewandter Linguistik sowie in den
-theoretischen Grundlagen für die angestrebte Vertiefung gemäss § 6
-Abs. 3 erfolgt im Rahmen der vertiefungsspezifischen Aufnahmeprüfung fachliche Eignung.
+3 . . .7
 
 Wechsel der
 Vertiefung
 
 § 8. 1 Ein Wechsel der Vertiefung muss schriftlich bei der Studiengangleitung beantragt werden.
 2 Die Studiengangleitung entscheidet über den Antrag.
-3 Sie kann die Bewilligung des Wechsels vom Bestehen der Eignungsprüfung für die neu gewählte Vertiefung abhängig machen.
+3 Sie kann die Bewilligung des Wechsels vom Bestehen der Aufnahmeprüfung fachliche Eignung für die neu gewählte Vertiefung abhängig machen.6
 
 2
 
@@ -98,27 +96,28 @@ C. Prüfungen und andere Leistungsnachweise
 § 9.5 Mit der Masterarbeit kann begonnen werden, wenn die Masterarbeit
 Voraussetzungen gemäss Anhang erfüllt sind.
 a. Beginn
-§ 10. 1 Masterarbeiten werden von einem oder einer Dozieren- b. Expertinnen
-den abgenommen. Es werden Expertinnen oder Experten beigezogen. und Experten
-2 Als Expertinnen und Experten werden Fachleute aus berufsfeldrelevanten Bereichen eingesetzt. Die Benotung erfolgt einvernehmlich mit den prüfenden Dozierenden. Kommt keine Einigung zustande,
-steht der Stichentscheid der oder dem prüfenden Dozierenden zu.3
+§ 10.6 1 Der schriftliche Teil der Masterarbeiten wird von einer b. Expertinnen
+und Experten
+oder einem Dozierenden abgenommen und bewertet.
+2 Im mündlichen Prüfungsteil werden Expertinnen und Experten
+aus berufsfeldrelevanten Bereichen beigezogen. Die Benotung erfolgt
+einvernehmlich mit der oder dem prüfenden Dozierenden. Kommt
+keine Einigung zustande, steht der Stichentscheid der oder dem prüfenden Dozierenden zu.
 § 11. Wer ein Modul nicht besteht, muss alle nicht bestandenen Wiederholung
 Leistungsnachweise des Moduls wiederholen.
 
 D. Studienabschluss und Masterdiplom
-§ 12. Das Masterstudium ist bestanden, wenn
+§ 12.6 Das Masterstudium ist bestanden, wenn
 Abschluss
 a. die im Anhang vorgeschriebenen Module beziehungsweise Modulgruppen bestanden sind,
-b. 90 Credits erreicht sind,
-c. mindestens 60 Credits im Masterstudiengang des Departements
-Angewandte Linguistik an der ZHAW erreicht wurden.
+b. 90 Credits erreicht sind.
 § 13. 1 Die Abschlussnote setzt sich aus allen Modulnoten zusam- Abschlussnote
 men.
 2 Die Modulnoten werden nach Credits gewichtet.
 § 14.5 Der Masterstudiengang wird mit dem Titel «Master of Arts Titel
 ZFH in Angewandter Linguistik mit Vertiefung in [gewählte Vertiefung]» abgeschlossen.
 
-1. 4. 14 - 84
+1. 1. 19 - 103
 
 3
 
@@ -144,6 +143,10 @@ seit 1. Februar 2013.
 1. Februar 2014.
 5 Fassung gemäss B vom 2. Juli 2013 (OS 69, 5; ABl 2013-11-15). In Kraft seit
 1. Februar 2014.
+6 Fassung gemäss B vom 14. Juni 2018 (OS 73, 372; ABl 2018-07-27). In Kraft
+seit 1. Januar 2019.
+7 Aufgehoben durch B vom 14. Juni 2018 (OS 73, 372; ABl 2018-07-27). In Kraft
+seit 1. Januar 2019.
 2
 
 4
@@ -165,6 +168,6 @@ Postfach
 8400 Winterthur
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 4. 14 - 84
+1. 1. 19 - 103
 
 5
