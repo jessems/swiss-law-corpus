@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "821.0"
 title: "Kantonales Gewässerschutzgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/104703/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/104706/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20067"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 821.0
 
 Kantonales Gewässerschutzgesetz (KGSchG)
-vom 11.11.1996 (Stand 01.01.2007)
+vom 11.11.1996 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 45 des Bundesgesetzes vom 24. Januar 1991 über den
@@ -265,22 +265,23 @@ Die Abgabepflichtigen überwälzen die Abwasserabgabe verursachergerecht.
 Art. 15b * Höhe der Abgabe
 1
 Die Abwasserabgabe beträgt
-a
-b
-c
-d
+a*
+b*
+c*
 
-5 Rappen pro Kubikmeter gereinigtes Abwasser,
-70 Rappen pro Kilogramm chemischen Sauerstoffbedarf im Auslauf,
-4 Franken pro Kilogramm Ammoniumstickstoff im Auslauf,
-1 Franken pro Kilogramm Nitratstickstoff im Auslauf,
+höchstens 4 Rappen pro Kubikmeter gereinigtes Abwasser,
+höchstens 55 Rappen pro Kilogramm chemischer Sauerstoffbedarf im
+Auslauf,
+höchstens 3.20 Franken pro Kilogramm Ammoniumstickstoff im Auslauf,
 
 821.0
-e
 
 6
 
-30 Franken pro Kilogramm Gesamt-Phosphor im Auslauf.
+d * höchstens 80 Rappen pro Kilogramm Nitratstickstoff im Auslauf,
+e * höchstens 24 Franken pro Kilogramm Gesamtphosphor im Auslauf.
+2
+Der Regierungsrat bestimmt die Höhe der Abgabe durch Verordnung. *
 
 3.3 Beiträge aus dem Abwasserfonds *
 Art. 16 *
@@ -315,24 +316,23 @@ a
 b
 c
 
-d
-
 Aus dem Abwasserfonds können voll finanziert werden
 Untersuchungen, Planungen und Informationsmassnahmen in den Bereichen Abwasser- und Klärschlammentsorgung, insbesondere mit dem Ziel
 der Verminderung dieser Stoffe,
 die Kosten für die Kontrolle der für die Abwasserabgabe massgeblichen
 Abwassermengen und Restfrachten,
 die Kosten für die Abgeltung von Ertragseinbussen oder für die Wiederherstellung der durch Klärschlammdüngung beeinträchtigten Bodenfruchtbarkeit, sofern die Ursache der Ertragseinbusse oder der Beeinträchtigung nachweislich im kantonalen Klärschlammkonzept liegt.
-Kosten der zuständigen Stelle der BVE für die Erfüllung von Aufgaben
-nach Artikel 20, die in einem engen Zusammenhang mit Sinn und Zweck
-des Abwasserfonds liegen.
 
 7
 
 821.0
 
-4
+d
 
+Kosten der zuständigen Stelle der BVE für die Erfüllung von Aufgaben
+nach Artikel 20, die in einem engen Zusammenhang mit Sinn und Zweck
+des Abwasserfonds liegen.
+4
 Sämtliche durch die Verwaltung des Abwasserfonds verursachten Kosten gehen zu dessen Lasten.
 5
 
@@ -370,15 +370,15 @@ mehr als 200 Franken pro Einwohnergleichwert betragen.
 2
 
 Die Einwohnergleichwerte werden auf Grund der mittleren Belastung der Abwasserreinigungsanlage berechnet.
-Art. 16c * Beseitigung von Fremdwasser
-1
-An Massnahmen zur Beseitigung von Fremdwasser werden Beiträge ausgerichtet, wenn der Fremdwasseranfall in der betroffenen Region mehr als 400 Liter pro Einwohnergleichwert und Tag beträgt und auf Grund des generellen
-Entwässerungsplanes der Nachweis erbracht wird, dass die Massnahme prioritär ist.
 
 821.0
 
 8
 
+Art. 16c * Beseitigung von Fremdwasser
+1
+An Massnahmen zur Beseitigung von Fremdwasser werden Beiträge ausgerichtet, wenn der Fremdwasseranfall in der betroffenen Region mehr als 400 Liter pro Einwohnergleichwert und Tag beträgt und auf Grund des generellen
+Entwässerungsplanes der Nachweis erbracht wird, dass die Massnahme prioritär ist.
 2
 
 Die Einwohnergleichwerte und der Fremdwasseranfall werden auf Grund der
@@ -432,6 +432,10 @@ bei ausserordentlichen Anforderungen und Auflagen im Interesse des Umweltschutze
 bei ungünstigen hydrogeologischen Verhältnissen und anderen Standortnachteilen,
 zur Förderung von gemeinsamen Anlagen mehrerer Gemeinden.
 
+9
+
+821.0
+
 Art. 17b * Besondere Bestimmungen
 1
 Beiträge können auch in Form von Kapitalbeteiligungen oder Darlehen
@@ -440,11 +444,6 @@ gewährt werden.
 
 Die Aufwendungen nach Artikel 16 Absätze 3 und 4 dürfen jährlich höchstens
 8 Prozent der Einnahmen aus der Abwasserabgabe betragen.
-
-9
-
-821.0
-
 3
 
 Die Artikel 21 bis 27 des Staatsbeitragsgesetzes 1) vom 16. September 1992
@@ -484,14 +483,6 @@ Gemeinden
 Die Gemeinden vollziehen das Gesetz, seine Ausführungsbestimmungen und
 die gestützt darauf erlassenen Verfügungen, soweit der Vollzug nicht dem
 Kanton obliegt.
-2
-
-Sie üben in ihrem Gebiet die unmittelbare Aufsicht über den Gewässerschutz
-aus und treffen die erforderlichen Massnahmen.
-3
-
-Sie bezeichnen eine Fachstelle mit den Verantwortlichen für den Gewässerschutz.
-
 1)
 
 BSG 641.1
@@ -500,6 +491,13 @@ BSG 641.1
 
 10
 
+2
+
+Sie üben in ihrem Gebiet die unmittelbare Aufsicht über den Gewässerschutz
+aus und treffen die erforderlichen Massnahmen.
+3
+
+Sie bezeichnen eine Fachstelle mit den Verantwortlichen für den Gewässerschutz.
 Art. 22
 Herstellung des vorschriftskonformen Zustandes
 1
@@ -546,15 +544,15 @@ Gebühren
 1
 Für Bewilligungen, Kontrollen und besondere Dienstleistungen nach diesem
 Gesetz werden Gebühren erhoben.
-Art. 27
-Gewässerschutzbereiche
-1
-Die zuständige Stelle der BVE teilt das Kantonsgebiet in Gewässerschutzbereiche ein und stellt das Ergebnis in einer Gewässerschutzkarte dar.
 
 11
 
 821.0
 
+Art. 27
+Gewässerschutzbereiche
+1
+Die zuständige Stelle der BVE teilt das Kantonsgebiet in Gewässerschutzbereiche ein und stellt das Ergebnis in einer Gewässerschutzkarte dar.
 Art. 28
 Sicherung von öffentlichen Leitungen
 1
@@ -592,24 +590,23 @@ Art. 31
 Rechtspflege
 1
 Verfügungen, die gestützt auf dieses Gesetz und seine Ausführungsvorschriften erlassen werden, können nach den Bestimmungen des Koordinationsgesetzes und des Verwaltungsrechtspflegegesetzes angefochten werden.
+
+1)
+2)
+
+BSG 752.32
+SR 313.0
+
+821.0
+
+12
+
 Art. 32
 Enteignung
 1
 Der zwangsweise Erwerb dinglicher Rechte richtet sich nach Artikel 68 des
 Bundesgesetzes über den Gewässerschutz 3). Er kann nach kantonalem oder
 nach eidgenössischem Recht erfolgen.
-
-1)
-2)
-3)
-
-BSG 752.32
-SR 313.0
-SR 814.20
-
-821.0
-
-12
 
 5 Schlussbestimmungen
 Art. 33
@@ -637,6 +634,10 @@ RRB Nr. 975 vom 15. April 1997:
 Inkraftsetzung:
 a. Auf den 1. Januar 2000: Artikel 15 Absätze 3 bis 5;
 b. Auf den 1. Juni 1997: alle übrigen Bestimmungen.
+
+3)
+
+SR 814.20
 
 13
 
@@ -667,6 +668,12 @@ Beschluss
 07.06.2001
 07.06.2001
 14.12.2004
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
 
 Inkrafttreten
 01.01.2000
@@ -692,6 +699,12 @@ Inkrafttreten
 01.01.2002
 01.01.2002
 01.01.2007
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
@@ -717,6 +730,12 @@ Art. 18
 Titel T1
 Art. T1-1
 Art. 29
+Art. 15b Abs. 1, a
+Art. 15b Abs. 1, b
+Art. 15b Abs. 1, c
+Art. 15b Abs. 1, d
+Art. 15b Abs. 1, e
+Art. 15b Abs. 2
 
 Änderung
 Erstfassung
@@ -742,6 +761,12 @@ aufgehoben
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 97-41
@@ -767,6 +792,12 @@ BAG-Fundstelle
 01-89
 01-89
 06-129
+19-027
+19-027
+19-027
+19-027
+19-027
+19-027
 
 821.0
 
@@ -782,6 +813,12 @@ Art. 15 Abs. 1
 Titel 3.2
 Art. 15a
 Art. 15b
+Art. 15b Abs. 1, a
+Art. 15b Abs. 1, b
+Art. 15b Abs. 1, c
+Art. 15b Abs. 1, d
+Art. 15b Abs. 1, e
+Art. 15b Abs. 2
 Titel 3.3
 Art. 16
 Art. 16
@@ -807,6 +844,12 @@ Beschluss
 07.06.2001
 07.06.2001
 07.06.2001
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
 07.06.2001
 07.06.2001
 07.06.2001
@@ -832,6 +875,12 @@ Inkrafttreten
 01.01.2002
 01.01.2002
 01.01.2002
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2002
 01.01.2002
 01.01.2002
@@ -857,6 +906,12 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 eingefügt
 geändert
 Titel geändert
@@ -864,8 +919,8 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -882,6 +937,12 @@ BAG-Fundstelle
 01-89
 01-89
 01-89
+19-027
+19-027
+19-027
+19-027
+19-027
+19-027
 01-89
 01-89
 01-89
