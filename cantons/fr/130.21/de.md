@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "130.21"
 title: "Reglement des Justizrats"
 lang: "de"
-version: "2011-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/130.21/versions/6036/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/130.21/versions/8400/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6420"
 format: "lexwork"
 ---
@@ -15,17 +15,15 @@ Reglement des Justizrats
 
 (JRR)
 
-vom 18.08.2008 (Fassung in Kraft getreten am 01.01.2011)
+vom 14.01.2019 (Fassung in Kraft getreten am 01.01.2019)
 
-Der Justizrat des Kantons Freiburg[^1]
+Der Justizrat des Kantons Freiburg
 
 gestützt auf die Artikel 125–128 der Verfassung des Kantons Freiburg vom 16. Mai 2004 (KV);
 
-gestützt auf das Gesetz vom 6. Oktober 2006 über den Justizrat (JRG), insbesondere dessen Artikel 9;
+gestützt auf das Grossratsgesetz vom 6. September 2006 (GRG), insbesondere die Artikel 78a und 198a;
 
-gestützt auf das Gesetz vom 11. Mai 2007 über die Wahl der Richterinnen und Richter und die Aufsicht über sie;
-
-gestützt auf das Grossratsgesetz vom 6. September 2006, insbesondere dessen Artikel 78a und 198a,
+gestützt auf das Justizgesetz vom 31. Mai 2010 (JG), insbesondere die Artikel 90 ff.;
 
 beschliesst:
 
@@ -41,13 +39,13 @@ beschliesst:
 
 <sup>1</sup> Die Organe des Rats sind der Gesamtrat, das Präsidium, das Vizepräsidium und die Kommissionen.
 
-<sup>2</sup> Der Rat verfügt über drei ständige Kommissionen: die Kommission für die administrative Aufsicht, die Kommission für die disziplinarische Aufsicht und die Wahlkommission. Der Rat kann zur Prüfung besonderer Fragen weitere Kommissionen einsetzen.
+<sup>2</sup> Der Rat verfügt über drei ständige Kommissionen: die Kommission für die administrative Aufsicht, die Wahlkommission und die Kommission für die disziplinarische Aufsicht. Der Rat kann zur Prüfung besonderer Fragen weitere Kommissionen einsetzen.
 
 <sup>3</sup> Die ständigen Kommissionen bestehen aus drei Mitgliedern. Jede bezeichnet ihre Präsidentin oder ihren Präsidenten; diese oder dieser unterzeichnet die Dokumente ihrer bzw. seiner Kommission.
 
 ###### Art. 3 Rangfolge der Mitglieder
 
-<sup>1</sup> Nach dem Präsidium und dem Vizepräsidium richtet sich die Rangfolge der Ratsmitglieder nach der in Artikel 126 KV festgelegten verfassungsrechtlichen Reihenfolge. Was die in Artikel 126 Abs. 1 Bst. h KV aufgeführten beiden Mitglieder anbelangt, so hat bei gleichem Dienstalter die ältere Person den Vorrang.
+<sup>1</sup> Nach dem Präsidium und dem Vizepräsidium richtet sich die Rangfolge der Ratsmitglieder nach der in Artikel 126 KV[^1] festgelegten verfassungsrechtlichen Reihenfolge. Bei den beiden Mitgliedern nach in Artikel 126 Abs. 1 Bst. h KV[^2] hat bei gleichem Dienstalter die ältere Person den Vorrang.
 
 ## 1.2 Befugnisse
 
@@ -57,26 +55,26 @@ beschliesst:
 
 - a) Er übt die administrative Aufsicht über die Gerichtsbehörden und die Staatsanwaltschaft aus.
 - b) Er überträgt die administrative Aufsicht über die erstinstanzlichen Gerichtsbehörden oder einzelne davon dem Kantonsgericht.
-- c) Er bestimmt die Häufigkeit, mit der er die Gerichtsbehörden und die Staatsanwaltschaft zu inspizieren gedenkt.
-- d) Er beschliesst, die Inspektionen durch eine Delegation durchführen zu lassen und bestimmt deren Zusammensetzung.
+- c) Er bestimmt die Häufigkeit, mit der er die Gerichtsbehörden und die Staatsanwaltschaft zu inspizieren beabsichtigt.
+- d) Er beschliesst, die Inspektionen von einer Delegation durchführen zu lassen und bestimmt deren Zusammensetzung.
 - e) Er prüft die Jahresberichte des Kantonsgerichts, der übrigen Gerichtsbehörden und der Staatsanwaltschaft.
-- f) Er beschliesst, ob eine administrative Untersuchung zu eröffnen ist und trifft die daraus sich ergebenden Entscheide.
+- f) Er beschliesst, ob eine administrative Untersuchung zu eröffnen ist und trifft die sich daraus ergebenden Entscheide.
 - g) Er stellt dem Grossen Rat die Anträge für nicht disziplinarische Abberufungen.
-- h) Er beantwortet die parlamentarischen Fragen über die Gerichtsverwaltung.
-- i) Er erlässt gegenüber den Gerichtsbehörden Weisungen, erteilt Instruktionen und trifft jede andere Massnahme.
+- h) Er beantwortet die parlamentarischen Anfragen über die Gerichtsverwaltung.
+- i) Er erlässt gegenüber den Gerichtsbehörden und der Staatsanwaltschaft Weisungen, erteilt Instruktionen und trifft jede andere Massnahme.
 - j) Er sorgt für die Weiterbildung der Mitglieder der Gerichtsbehörden und der Staatsanwaltschaft.
 - k) Er unterbreitet dem Grossen Rat Anträge zur Verbesserung der Arbeitsweise der Justiz.
 
-###### Art. 5 Gesamtrat – Disziplinarische Aufsicht
+###### Art. 5 Gesamtrat – Richterwahlen
+
+<sup>1</sup> Der Gesamtrat nimmt Stellung zu den Bewerbungen für die Stellen der richterlichen Gewalt und der Staatsanwaltschaft.
+
+###### Art. 6 Gesamtrat – Disziplinarische Aufsicht
 
 <sup>1</sup> Der Gesamtrat hat namentlich folgende Befugnisse:
 
-- a) Er übt die Aufsicht über die Richter aus, ordnet gegebenenfalls die Eröffnung einer disziplinarischen Untersuchung an und trifft die daraus sich ergebenden Entscheide.
+- a) Er übt die Aufsicht über die Richter aus, ordnet gegebenenfalls die Eröffnung einer disziplinarischen Untersuchung an und trifft die sich daraus ergebenden Entscheide.
 - b) Er eröffnet und instruiert die Verfahren zur disziplinarischen Abberufung.
-
-###### Art. 6 Gesamtrat – Richterliche Wahlen und Bestätigungswahlen
-
-<sup>1</sup> Der Gesamtrat nimmt Stellung zu den Bewerbungen für die Stellen der richterlichen Gewalt und der Staatsanwaltschaft.
 
 ###### Art. 7 Gesamtrat – Weitere Befugnisse
 
@@ -85,26 +83,26 @@ beschliesst:
 - a) Er stellt die Mitglieder des Sekretariats an.
 - b) Er nimmt Stellung zu den Petitionen, die den Justizbereich betreffen.
 - c) Er nimmt Stellung zu den Gesetzesentwürfen, die ihm unterbreitet werden.
-- d) Er beschliesst seinen jährlichen Tätigkeitsbericht sowie die Zwischenberichte zuhanden des Grossen Rates.
-- e) Er erfüllt jede andere Aufgabe, die die Gesetzgebung dem Rat zuweist, und die nicht an ein anderes Organ übertragen wird.
+- d) Er verabschiedet seinen jährlichen Tätigkeitsbericht sowie die Zwischenberichte zuhanden des Grossen Rates.
+- e) Er erfüllt jede andere Aufgabe, welche die Gesetzgebung dem Rat zuweist, und die nicht an ein anderes Organ übertragen wird.
 
 ###### Art. 8 Präsidium
 
 <sup>1</sup> Die Präsidentin oder der Präsident hat namentlich folgende Befugnisse:
 
-- a) Sie oder er achtet darauf, dass der Rat seine Aufgaben rechtzeitig und zweckmässig erledigt.
+- a) Sie oder er sorgt dafür, dass der Rat seine Aufgaben rechtzeitig und zweckmässig erledigt.
 - b) Sie oder er beruft die Sitzungen des Gesamtrats ein, beantragt die Traktandenliste und leitet die Beratungen.
 - c) Sie oder er führt die laufenden Geschäfte.
 - d) Sie oder er bereitet die Berichte über die Tätigkeit des Rats, der richterlichen Gewalt und der Staatsanwaltschaft zuhanden des Grossen Rates vor.
 - e) Sie oder er ist bei der Prüfung der Berichte des Rats durch die Justizkommission und durch das Plenum des Grossen Rates anwesend.
 - f) Sie oder er vertritt den Rat und nimmt im Allgemeinen die Einladungen wahr, die an diesen gerichtet werden.
-- g) Sie oder er gewährleistet die Information der Öffentlichkeit über die Tätigkeit des Rats.
+- g) Sie oder er stellt die Information der Öffentlichkeit über die Tätigkeit des Rats sicher.
 - h) Sie oder er erstellt den Voranschlagsentwurf und die Jahresrechnung zuhanden des Grossen Rates.
 - i) Sie oder er überwacht die Arbeitsweise des Sekretariats und visiert die Kostenlisten der Ratsmitglieder.
-- j) Sie oder er übt die Zuständigkeiten aus, die die Gesetzgebung über das Personal der Dienstchefin oder dem Dienstchef zuweist.
+- j) Sie oder er übt die Zuständigkeiten aus, welche die Gesetzgebung über das Personal der Dienstchefin oder dem Dienstchef zuweist.
 - k) Sie oder er erfüllt die übrigen Aufgaben, die ihr oder ihm von der Gesetzgebung zugewiesen werden.
 
-<sup>2</sup> Die Präsidentin oder der Präsident unterzeichnet mit der juristischen Sekretärin oder dem juristischen Sekretär die Dokumente des Gesamtrats.
+<sup>2</sup> Die Präsidentin oder der Präsident unterzeichnet mit der Juristischen Sekretärin oder dem Juristischen Sekretär die Dokumente des Gesamtrats.
 
 <sup>3</sup> In dringenden Fällen trifft die Präsidentin oder der Präsident die notwendigen Massnahmen. Sie oder er erstattet dem Rat darüber Bericht.
 
@@ -118,19 +116,19 @@ beschliesst:
 
 <sup>2</sup> Sie stellt dem Rat den Antrag für die Eröffnung einer administrativen Untersuchung. Sie kann mit der Instruktion und der Vorbereitung der sich aus der Untersuchung ergebenden Entscheide beauftragt werden.
 
-<sup>3</sup> Sie erstellt die Entwürfe für die Weisungen, Instruktionen und anderen Massnahmen.
+<sup>3</sup> Sie erstellt Entwürfe von Richtlinien, für die Untersuchung und von weiteren Massnahmen.
 
-###### Art. 11 Kommission für die disziplinarische Aufsicht
-
-<sup>1</sup> Die Kommission für die disziplinarische Aufsicht nimmt die an den Rat gerichteten Klagen und Anzeigen zur Kenntnis, holt alle nützlichen Informationen ein und unterbreitet dem Rat einen begründeten Antrag.
-
-<sup>2</sup> Sie kann mit der Instruktion der disziplinarischen Verfahren und der Vorbereitung der sich daraus ergebenden Entscheide, einschliesslich der Entscheide im Hinblick auf eine allfällige disziplinarische Abberufung, beauftragt werden.
-
-###### Art. 12 Wahlkommission
+###### Art. 11 Wahlkommission
 
 <sup>1</sup> Die Wahlkommission organisiert die Stellenausschreibungen, prüft die Wählbarkeitsvoraussetzungen und nimmt eine erste Beurteilung der Bewerbungen vor.
 
 <sup>2</sup> Sie stellt dem Rat gegebenenfalls Antrag für die Eröffnung eines Verfahrens zur nicht disziplinarischen Abberufung und kann mit dessen Instruktion beauftragt werden.
+
+###### Art. 12 Kommission für die disziplinarische Aufsicht
+
+<sup>1</sup> Die Kommission für die disziplinarische Aufsicht nimmt die an den Rat gerichteten Klagen und Anzeigen zur Kenntnis, holt alle nützlichen Informationen ein und unterbreitet dem Rat einen begründeten Antrag.
+
+<sup>2</sup> Sie kann mit der Instruktion der disziplinarischen Verfahren und der Vorbereitung der sich daraus ergebenden Entscheide, einschliesslich der Entscheide im Hinblick auf eine allfällige disziplinarische Abberufung, beauftragt werden.
 
 ###### Art. 13 Juristische Sekretärin oder Juristischer Sekretär
 
@@ -139,16 +137,16 @@ beschliesst:
 - a) Sie oder er unterstützt die Präsidentin oder den Präsidenten bei der Erfüllung ihrer oder seiner Aufgaben.
 - b) Sie oder er unterzeichnet gewisse Dokumente auf Anordnung der Präsidentin oder des Präsidenten.
 - c) Sie oder er führt das Protokoll der Gesamtratssitzungen und verfasst die Ratsentscheide.
-- d) Sie oder er nimmt teil an den jährlichen Inspektionen der Gerichtsbehörden und der Staatsanwaltschaft sowie an der Instruktion der Anzeigen und Klagen.
-- e) Sie oder er leitet das Sekretariat und erstellt insbesondere die Pflichtenhefte für dessen Mitglieder.
+- d) Sie oder er nimmt an den jährlichen Inspektionen der Gerichtsbehörden und der Staatsanwaltschaft und an der Instruktion der Anzeigen und Klagen teil.
+- e) Sie oder er leitet das Sekretariat und erstellt insbesondere die Pflichtenhefte.
 
 ###### Art. 14 Sekretariat
 
-<sup>1</sup> Das Sekretariat erledigt insbesondere die Schreib- und Korrespondenzarbeiten des Rats sowie die Buchhaltung, bereitet die Sitzungsunterlagen vor, erstellt die Belege für die Entschädigung und erfüllt die Aufgaben, die ihm vom Rat oder von der Präsidentin bzw. dem Präsidenten zugewiesen werden.
+<sup>1</sup> Das Sekretariat erledigt insbesondere die Schreib- und Korrespondenzarbeiten des Rats sowie die Buchhaltung, bereitet die Sitzungsunterlagen vor, erstellt die Belege für die Entschädigung und erfüllt die Aufgaben, die ihm vom Rat oder von der Präsidentin oder dem Präsidenten zugewiesen werden.
 
-<sup>2</sup> Es sorgt für die Aufbewahrung und die Archivierung der Akten. Es führt ferner die Datenbank des Rats und den Zeitplan für die Wahlen und Bestätigungswahlen der Mitglieder der Gerichtsbehörden und der Staatsanwaltschaft nach.
+<sup>2</sup> Es sorgt für die Aufbewahrung und die Archivierung der Akten. Es führt ferner die Datenbank des Rats und den Zeitplan für die Wahlen der Mitglieder der Gerichtsbehörden und der Staatsanwaltschaft nach.
 
-<sup>3</sup> Auf Beschluss des Rats hin vertritt das Sekretariat die Juristische Sekretärin oder den Juristischen Sekretär.
+<sup>3</sup> Auf Beschluss des Rats vertritt das Sekretariat die Juristische Sekretärin oder den Juristischen Sekretär.
 
 # 2 Arbeitsweise
 
@@ -156,13 +154,13 @@ beschliesst:
 
 ###### Art. 15 Sitzungen
 
-<sup>1</sup> Der Gesamtrat wird je nach Bedürfnis, in der Regel einmal im Monat oder wenn drei Mitglieder dies verlangen, einberufen.
+<sup>1</sup> Der Gesamtrat wird je nach Bedarf, in der Regel einmal im Monat oder wenn drei Mitglieder dies verlangen, einberufen.
 
-<sup>2</sup> Jedes Mitglied nimmt an den Sitzungen teil, zu denen es ordnungsgemäss eingeladen wurde. Ist ein Mitglied – auch nur teilweise – verhindert, an einer Sitzung teilzunehmen, so teilt es dies unverzüglich der Präsidentin oder dem Präsidenten mit.
+<sup>2</sup> Jedes Mitglied nimmt an den Sitzungen teil, zu denen es ordnungsgemäss einberufen wurde. Ist ein Mitglied – auch nur teilweise – verhindert, an einer Sitzung teilzunehmen, so teilt es dies unverzüglich der Präsidentin oder dem Präsidenten mit.
 
-<sup>3</sup> Die Beschlussfassung auf dem Zirkulationsweg (Art. 14 Abs. 2 JRG) bleibt vorbehalten.
+<sup>3</sup> Die Beschlussfassung auf dem Zirkulationsweg (Art. 97 Abs. 2 JG[^3]) bleibt vorbehalten.
 
-###### Art. 16 Verhandlungsfähigkeit
+###### Art. 16 Quorum
 
 <sup>1</sup> Der Rat ist verhandlungsfähig, wenn mindestens fünf seiner Mitglieder anwesend sind.
 
@@ -176,7 +174,7 @@ beschliesst:
 
 <sup>3</sup> Ein Geschäft, das in der Traktandenliste nicht aufgeführt ist, kann nur behandelt werden, wenn alle Mitglieder anwesend und mit dem Eintreten auf diesen Verhandlungsgegenstand einverstanden sind.
 
-###### Art. 18 Beratung
+###### Art. 18 Beratungen
 
 <sup>1</sup> Die Sitzungen und Beratungen des Rats finden unter Ausschluss der Öffentlichkeit statt.
 
@@ -200,7 +198,7 @@ beschliesst:
 
 <sup>2</sup> Wird nichts anderes beschlossen, so gibt das Protokoll zudem in knapper Form die Beratungen wieder. Es enthält die hauptsächlich geäusserten Meinungen und die Gründe für die Beschlüsse oder für die Stellungnahmen des Rats.
 
-<sup>3</sup> Das Protokoll wird den Mitgliedern vor der nächsten Sitzung zur Verfügung gestellt. Es ist, gegebenenfalls nach Berichtigung, zu Beginn dieser Sitzung zu genehmigen.
+<sup>3</sup> Das Protokoll wird den Mitgliedern vor der nächsten Sitzung zur Verfügung gestellt. Es wird, gegebenenfalls nach Berichtigung, zu Beginn dieser Sitzung genehmigt.
 
 <sup>4</sup> Das Protokoll wird von der Person, die es verfasst hat, und von der Präsidentin oder dem Präsidenten unterzeichnet.
 
@@ -210,97 +208,134 @@ beschliesst:
 
 <sup>1</sup> Die Mitglieder des Rats und des Sekretariats sind an das Amtsgeheimnis gebunden.
 
-<sup>2</sup> Die Mitglieder und das Sekretariat sind ferner zur Verschwiegenheit über Tatsachen, die nicht dem Amtsgeheimnis unterliegen, verpflichtet. Sie beachten insbesondere die Informationskompetenzen der Präsidentin oder des Präsidenten.
+<sup>2</sup> Die Mitglieder und das Sekretariat sind ferner zur Verschwiegenheit über Tatsachen, die nicht dem Amtsgeheimnis unterliegen, verpflichtet. Sie beachten insbesondere die Kompetenzen zur Information der Öffentlichkeit der Präsidentin oder des Präsidenten.
 
 ## 2.2 Kommissionssitzungen
 
 ###### Art. 22
 
-<sup>1</sup> Für die Kommissionssitzungen sind die Artikel 15 – 21 analog anwendbar.
+<sup>1</sup> Für die Kommissionssitzungen gelten die Artikel 15–21 sinngemäss.
 
 # 3 Verfahren
 
 ## 3.1 Verfahren im Allgemeinen
 
-###### Art. 23
+###### Art. 23 Ausstand in Disziplinarangelegenheiten
 
-<sup>1</sup> Die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege sind analog anwendbar.
+<sup>1</sup> In Disziplinarangelegenheiten gelten die Ausstandsgründe nach Artikel 21 Abs. 1 und 2 des Gesetzes vom 23. Mai 1991 über die Verwaltungsrechtspflege (VRG)[^4].
+
+<sup>2</sup> Ausserdem tritt ein Mitglied des Justizrats in den Ausstand, wenn das Gericht oder das Organ, dem es angehört, direkt betroffen ist.
+
+###### Art. 24 Ausstand in nicht disziplinarischen Angelegenheiten
+
+<sup>1</sup> In nicht disziplinarischen Angelegenheiten treten das oder die Mitglieder des Justizrats nur in den folgenden Fällen von Amtes wegen oder auf Ersuchen in den Ausstand:
+
+- a) Die Angelegenheit betrifft eine Person, mit der das Mitglied des Justizrats verheiratet ist oder mit der es in eingetragener Partnerschaft oder in gemeinsamen Haushalt lebt, oder eine Person, mit der es in direkter Linie verwandt oder verschwägert ist.
+- b) Die Angelegenheit betrifft eine Person, zu der das Mitglied des Justizrates eine enge Freundschaft oder eine persönliche Feindschaft oder ein besonderes Pflicht- oder Abhängigkeitsverhältnis hat, oder wenn andere ernsthafte Gründe Zweifel an seiner Unparteilichkeit aufkommen lassen können.
+
+###### Art. 25 Folgen des Ausstands
+
+<sup>1</sup> Das Mitglied, das in den Ausstand getreten ist, nimmt weder an der Abstimmung noch an den Beratungen teil und erhält weder die Unterlagen für die fragliche Angelegenheit noch das Protokoll.
+
+<sup>2</sup> Wenn die Anwesenheit des Mitglieds, das in den Ausstand getreten ist, für Erläuterungen nötig ist, kann es von der Präsidentin oder vom Präsidenten eingeladen werden, soweit nötig an der Sitzung teilzunehmen.
+
+<sup>3</sup> Besteht kein Ausstandsgrund, so müssen alle Mitglieder des Justizrats abstimmen; Enthaltung ist nicht zulässig.
 
 ## 3.2 Verfahren bei Inspektionen
 
-###### Art. 24
+###### Art. 26
 
-<sup>1</sup> Über die Inspektionen wird ein Protokoll gemäss Diktat geführt. Das Protokoll wird der inspizierten Behörde zur Durchsicht und zur Unterzeichnung unterbreitet.
+<sup>1</sup> Über die Inspektionen wird ein Protokoll nach Diktat geführt. Das Protokoll wird der inspizierten Behörde zur Durchsicht und zur Unterzeichnung unterbreitet.
 
 <sup>2</sup> Die Kommission für die administrative Aufsicht beschafft sich bei den inspizierten Behörden alle Informationen und Dokumente, die für die Erfüllung der Aufgaben des Rats nötig sind. Das Amtsgeheimnis kann der Kommission nicht entgegengehalten werden.
 
 ## 3.3 Verfahren bei Wahlen
 
-###### Art. 25 Zeitplan
+###### Art. 27 Zeitplan
 
-<sup>1</sup> Die Wahlkommission sorgt dafür, dass der Zeitplan für die Wahlen und Bestätigungswahlen nachgeführt wird, und dass das Amt, dessen Inhaber vor dem Ablauf der Amtsdauer steht, rechtzeitig wieder besetzt wird.
+<sup>1</sup> Die Wahlkommission sorgt dafür, dass der Zeitplan für die Wahlen nachgeführt wird, und dass das Amt, dessen Inhaber vor dem Ablauf der Amtsdauer steht, rechtzeitig wieder besetzt wird.
 
-<sup>2</sup> Bestätigungswahlen können frühestens sechs Monate vor Ablauf der Amtsdauer stattfinden.
+###### Art. 28 Ausschreibung
 
-###### Art. 26 Stellenausschreibung
-
-<sup>1</sup> Die Stellenausschreibung erfolgt durch Veröffentlichung eines Inserats im Amtsblatt und in den kantonalen Zeitungen, je nach der zu besetzenden Stelle.
+<sup>1</sup> Die Stelle wird im Amtsblatt und in anderen Medien, je nach der zu besetzenden Stelle, ausgeschrieben.
 
 <sup>2</sup> Die gemäss Gesetz betroffenen Organisationen werden schriftlich über die Stellenausschreibung benachrichtigt.
 
-###### Art. 27 Bewerbungen
+###### Art. 29 Bewerbungen
 
 <sup>1</sup> Die Bewerbungen sind schriftlich einzureichen.
 
-<sup>2</sup> Das Bewerbungsdossier enthält einen Lebenslauf, einen Auszug aus dem Strafregister, eine neuere Bestätigung des zuständigen Betreibungsamts sowie ein vom Rat ausgehändigtes, vollständig ausgefülltes Formular.
+<sup>2</sup> Das Bewerbungsdossier enthält einen Lebenslauf, einen Auszug aus dem Strafregister, eine neuere Bestätigung des zuständigen Betreibungsamts und ein vom Rat ausgehändigtes, vollständig ausgefülltes Formular.
 
 <sup>3</sup> Das Sekretariat bestätigt den Empfang der Bewerbungen und informiert die betroffenen Personen in schriftlicher Kurzfassung über den weiteren Verlauf des Verfahrens.
 
-###### Art. 28 Prüfung der Bewerbungen
+###### Art. 30 Prüfung der Bewerbungen
 
 <sup>1</sup> Die Wahlkommission prüft die Bewerbungen unter Berücksichtigung der verfassungsrechtlichen Kriterien (Ausbildung, berufliche Erfahrung, persönliche Qualitäten der Kandidatinnen und Kandidaten) und gegebenenfalls des Alters, des Geschlechts, der Sprache und der regionalen Vertretung sowie der Ergebnisse allfälliger Anhörungen.
 
-###### Art. 29 …
+###### Art. 31 Stellungnahme zuhanden des Grossen Rates
 
-###### Art. 30 Stellungnahme zuhanden des Grossen Rates
+<sup>1</sup> Auf Antrag der Wahlkommission erstellt der Rat eine Stellungnahme für den Grossen Rat, die eine Einleitung im Sinne von Artikel 29 enthält und eine Liste der Personen, für die eine befürwortende Stellungnahme abgegeben wird, sowie einen kurzen Lebenslauf dieser Personen.
 
-<sup>1</sup> Der Rat erstellt auf Antrag der Wahlkommission eine Stellungnahme zuhanden des Grossen Rates. Diese beinhaltet:
+###### Art. 32 Übermittlung der Stellungnahme und der Unterlagen
 
-- a) eine Einleitung mit Angabe der ausgeschriebenen Stelle oder Stellen, des Datums der Ausschreibung und der Art ihrer Veröffentlichung, der befragten Behörden und der Auswahlkriterien;
-- b) die Anforderungen jeder zu besetzenden Stelle, das Antrittsdatum sowie einen Vermerk bezüglich Vereidigung;
-- c) die allenfalls nach Präferenzen geordnete Liste der kandidierenden Person oder Personen, für die eine befürwortende Stellungnahme abgegeben wird, zusammen mit einem kurzen Lebenslauf jeder einzelnen Person und einer kurzen Begründung;
-- d) die Liste der wählbaren Kandidatinnen und Kandidaten mit je einem kurzen Lebenslauf;
-- e) gegebenenfalls die Liste der kandidierenden Personen, für die eine abschlägige Stellungnahme abgegeben wurde, mit einem kurzen Lebenslauf jeder einzelnen Person und einer kurzen Begründung;
-- f) eine Zusammenfassung der befürwortenden Stellungnahmen.
+<sup>1</sup> Die Stellungnahme des Rats wird zusammen mit den Bewerbungsdossiers dem Sekretariat des Grossen Rates übermittelt.
 
-###### Art. 31 Übermittlung der Stellungnahmen und der Unterlagen
+## 3.4 Verfahren in Disziplinarangelegenheiten
 
-<sup>1</sup> Die Stellungnahme des Rates wird zusammen mit den Bewerbungsunterlagen dem Sekretariat des Grossen Rates übermittelt.
+###### Art. 33 Verfahren
 
-# 4 Inkrafttreten
+<sup>1</sup> Die Kommission für die disziplinarische Aufsicht behandelt die Klagen, die formell oder informell an den Rat gerichtet werden.
 
-###### Art. 32
+<sup>2</sup> Das Sekretariat des Rats teilt die Anzeigen ohne Kommentar den besonders betroffenen Personen mit; wenn nötig nimmt es mit der Präsidentin oder dem Präsidenten der Kommission für die disziplinarische Aufsicht Kontakt auf.
 
-<sup>1</sup> Dieses Reglement wird rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
+<sup>3</sup> Die betroffenen Personen haben die Möglichkeit, innert 20 Tagen zur Klage Stellung zu nehmen, ohne dazu verpflichtet zu sein.
 
-2008_090
+<sup>4</sup> Die Anzeigerin oder der Anzeiger ist nicht Partei im Verfahren.
+
+###### Art. 34 Fortsetzung des Verfahrens
+
+<sup>1</sup> Wenn die so zusammengetragenen Dokumente auf eine Verletzung der Amtspflichten oder auf ein Betragen, das mit dem Amt einer Richterin oder eines Richters unvereinbar ist, hinweisen, beantragt die Kommission für die disziplinarische Aufsicht dem Rat, eine Untersuchung im Sinne der Artikel 103 ff. JG[^5] zu eröffnen.
+
+<sup>2</sup> Ist die Kommission für die disziplinarische Aufsicht der Meinung, dass weitere Abklärungen notwendig sind, so kann sie zusätzliche Informationen anfordern.
+
+<sup>3</sup> Wenn sich keine Hinweise im Sinne von Absatz 1 ergeben, kann die Kommission für die disziplinarische Aufsicht beschliessen, das Verfahren ohne Folgen einzustellen.
+
+###### Art. 35 Instruktion der Angelegenheit
+
+<sup>1</sup> Der Rat gibt dem Antrag der Kommission für die disziplinarische Aufsicht Folge, wenn er der Meinung ist, dass die Voraussetzungen für die Eröffnung einer disziplinarischen Untersuchung im Sinne von Artikel 103 JG[^6] erfüllt sind; er beauftragt die Kommission für die disziplinarische Aufsicht mit der Instruktion der Angelegenheit und informiert die betroffenen Personen.
+
+<sup>2</sup> Nach Abschluss der Instruktion stellt die Kommission für die disziplinarische Aufsicht einen Antrag zuhanden des Rats, der darüber entscheidet.
+
+<sup>3</sup> In schweren Fällen kann der Rat ohne vorherigen Antrag der Kommission für die disziplinarische Aufsicht beschliessen, dass eine disziplinarische Untersuchung eröffnet wird.
+
+###### Art. 36 Entscheid
+
+<sup>1</sup> Beschliesst die Kommission für die disziplinarische Aufsicht, eine Angelegenheit ohne Folgen einzustellen, so teilt ihre Präsidentin oder ihr Präsident den Entscheid der Anzeigerin oder dem Anzeiger mit und begründet ihn summarisch; eine Kopie des Entscheids wird an die Mitglieder des Rats gerichtet.
+
+###### Art. 37 Nichteintreten
+
+<sup>1</sup> Das Sekretariat stellt die Angelegenheit ohne weiteres ein, wenn die Anzeige eine Angelegenheit betrifft, die vor dem Rat bereits Gegenstand erfolgloser Anzeigen war, die von derselben Person ausgingen und querulatorischer Natur waren.
+
+<sup>2</sup> Eine Kopie des Entscheids wird an die Mitglieder des Rats gerichtet.
+
+2019_031
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 18.08.2008 | Erlass | Grunderlass | 01.01.2008 | 2008_090 |
-| 25.02.2011 | Art. 29 | aufgehoben | 01.01.2011 | 2011_035 |
-| 25.02.2011 | Art. 30 | geändert | 01.01.2011 | 2011_035 |
-| 25.02.2011 | Art. 31 | geändert | 01.01.2011 | 2011_035 |
+| 14.01.2019 | Erlass | Grunderlass | 01.01.2019 | 2019_031 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 18.08.2008 | 01.01.2008 | 2008_090 |
-| Art. 29 | aufgehoben | 25.02.2011 | 01.01.2011 | 2011_035 |
-| Art. 30 | geändert | 25.02.2011 | 01.01.2011 | 2011_035 |
-| Art. 31 | geändert | 25.02.2011 | 01.01.2011 | 2011_035 |
+| Erlass | Grunderlass | 14.01.2019 | 01.01.2019 | 2019_031 |
 
-[^1]: Erlass bis 31.12.2010 unter 130.11 eingeordnet.
+[^1]: SGF 10.1
+[^2]: SGF 10.1
+[^3]: RSF 130.1
+[^4]: RSF 150.1
+[^5]: RSF 130.1
+[^6]: RSF 130.1
