@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.41"
 title: "Anstellungsordnung der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2008-01-01"
-source: "https://zh.odat.ch/cc/182.41-084.html"
+version: "2019-01-01"
+source: "https://zh.odat.ch/cc/182.41-103.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23961"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -336,12 +336,17 @@ Der Synodalrat regelt die Modalitäten der vorgeschriebenen, erwünschten und fr
 
 # 4. Ferien, Urlaub, Militärdienst
 
-###### § 46 Ruhetage – Ferien
+###### § 46 Ruhetage
 
 <sup>1</sup> Ruhetage sind Neujahr, Berchtoldstag, Karfreitag, Ostermontag, 1. Mai, Auffahrt, Pfingstmontag, 1. August, Weihnachten und Stephanstag sowie die ortsüblichen Ruhetage.
 
-| <sup>2</sup>Für die Vortage von Karfreitag, Auffahrt die Arbeitgeberin den Arbeitsschluss fest. § 47. <sup>1</sup>Den voll- und teilzeitbeschäftigten Angestellten Kalenderjahr folgender Ferienanspruch zu: bis und mit dem Kalenderjahr, in dem sie das 20. Altersjahr vollenden, sowie als Lernende: vom Beginn des Kalenderjahres an, in dem sie das 21. Altersjahr vollenden: vom Beginn des Kalenderjahres an, in dem sie das 50. Altersjahr vollenden: vom Beginn des Kalenderjahres an, in dem sie das 60. Altersjahr vollenden: <sup>2</sup>Der Synodalrat regelt den Vollzug. | und Weihnachten legt steht im 5 Wochen 4 Wochen 5 Wochen 6 Wochen |
-|---|---|
+<sup>2</sup> Für die Vortage von Karfreitag, Auffahrt und Weihnachten legt die Arbeitgeberin den Arbeitsschluss fest.
+
+###### § 47 Ferien
+
+<sup>1</sup> Den voll- und teilzeitbeschäftigten Angestellten steht im Kalenderjahr folgender Ferienanspruch zu:[^3] bis und mit dem Kalenderjahr, in dem sie das 59. Altersjahr vollenden: 5 Wochen ab dem Kalenderjahr, in dem sie das 60. Altersjahr vollenden: 6 Wochen
+
+<sup>2</sup> Der Synodalrat regelt den Vollzug.
 
 <sup>3</sup> Er regelt die Kürzung des Ferienanspruches bei Abwesenheiten infolge Krankheit, Unfall, Urlaub, Militär- und Zivilschutzdienst oder aus anderen Gründen.
 
@@ -381,7 +386,7 @@ Die Angestellten werden im Rahmen der gesetzlichen Bestimmungen auf Kosten der A
 
 ###### § 53 Lohnfortzahlung bei Krankheit und Unfall
 
-<sup>1</sup> Dienstaussetzungen wegen Krankheit und Unfall im Sinne des Bundesgesetzes über die Unfallversicherung[^3] werden hinsichtlich der Lohnzahlung gleich behandelt.
+<sup>1</sup> Dienstaussetzungen wegen Krankheit und Unfall im Sinne des Bundesgesetzes über die Unfallversicherung[^4] werden hinsichtlich der Lohnzahlung gleich behandelt.
 
 <sup>2</sup> Den Angestellten wird im ersten und zweiten Dienstjahr der Lohn unabhängig des Grades der Arbeitsverhinderung wie folgt ausgerichtet:
 
@@ -458,7 +463,7 @@ Streitigkeiten aus privatrechtlichen Arbeitsverhältnissen entscheidet das Zivil
 
 ###### § 65 Rechtsmittel
 
-Soweit diese Anstellungsordnung nichts Abweichendes regelt, richtet sich der Weiterzug von personalrechtlichen Entscheidungen durch das Personal nach dem Verwaltungsrechtspflegegesetz[^4].
+Soweit diese Anstellungsordnung nichts Abweichendes regelt, richtet sich der Weiterzug von personalrechtlichen Entscheidungen durch das Personal nach dem Verwaltungsrechtspflegegesetz[^5].
 
 # 8. Übergangs- und Schlussbestimmungen
 
@@ -520,5 +525,6 @@ Diese Anstellungsordnung ersetzt jene vom 23. Mai 1996. Sie tritt am 1. Januar 2
 
 [^1]: OS 69, 76.
 [^2]: SR 220.
-[^3]: SR 832.20.
-[^4]: LS 175.2.
+[^3]: Fassung gemäss B vom 7. Dezember 2017 (OS 73, 163; ABl 2018-01-05). In Kraft seit 1. Januar 2019.
+[^4]: SR 832.20.
+[^5]: LS 175.2.
