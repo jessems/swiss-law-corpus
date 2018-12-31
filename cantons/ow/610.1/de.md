@@ -3,15 +3,15 @@ jurisdiction: "OW"
 number: "610.1"
 title: "Finanzhaushaltsgesetz"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/70222/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/70223/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13864"
 format: "pdf"
 ---
 
 610.1
 Finanzhaushaltsgesetz
-vom 11. März 2010 (Stand 1. Juli 2015)
+vom 11. März 2010 (Stand 1. Januar 2019)
 Der Kantonsrat des Kantons Obwalden,
 gestützt auf Artikel 39 bis 41 der Kantonsverfassung vom 19. Mai 1968 1),
 beschliesst:
@@ -367,8 +367,7 @@ das Gesetzgebungsprogramm (Kanton);
 d.
 den Planaufwand und -ertrag für die Bereiche gemäss Buchstabe b;
 e.
-die Planinvestitionsausgaben und -einnahmen für die Bereiche
-gemäss Buchstabe b;
+die Planinvestitionsausgaben und -einnahmen für die Bereiche gemäss Buchstabe b;
 f.
 die Schätzung des Finanzierungsbedarfs;
 g.
@@ -1088,14 +1087,13 @@ Kreditüberschreitung
 
 Erträgt die Vornahme eines Aufwands oder einer Ausgabe, für die kein
 oder kein ausreichender Verpflichtungs- oder Budgetkredit bewilligt ist,
-ohne nachteilige Folgen für den Kanton bzw. die Gemeinde keinen Auf schub oder handelt es sich um eine gebundene Ausgabe, so kann der
+ohne nachteilige Folgen für den Kanton bzw. die Gemeinde keinen Aufschub oder handelt es sich um eine gebundene Ausgabe, so kann der
 Regierungsrat bzw. der Gemeinderat eine Kreditüberschreitung beschliessen.
 2
 
 Budgetkreditüberschreitungen sind ferner zulässig für vom Kantonsrat
 oder dem Volk bewilligte Verpflichtungskredite sowie für Aufwände und
-Ausgaben, denen im gleichen Rechnungsjahr entsprechende sachbezogene Erträge und Einnahmen gegenüberstehen, sowie bei Verwaltungseinheiten mit Leistungsauftrag und Globalbudget durch die Auflösung
-früher gebildeter Rücklagen. *
+Ausgaben, denen im gleichen Rechnungsjahr entsprechende sachbezogene Erträge und Einnahmen gegenüberstehen, sowie bei Verwaltungseinheiten mit Leistungsauftrag und Globalbudget durch die Auflösung früher gebildeter Rücklagen. *
 
 20
 
@@ -1275,26 +1273,21 @@ Die Abschreibungssätze betragen bei degressiver Abschreibung:
 a.
 Grundstücke
 0%
-b.
-Tiefbauten
-10,0 %
-c.
-Hochbauten
-10,0 %
-d.
-Mobilien, Maschinen, Fahrzeuge
-40,0 %
-e.
-Investitionsbeiträge an Dritte
-mind. 25,0 %
+b. * Tiefbauten
+7,0 %
+c. * Hochbauten
+8,0 %
+d. * Mobilien, Maschinen, Fahrzeuge
+35,0 %
+e. * Investitionsbeiträge an Dritte
+mind. 10,0 %
 f.
 Investitionsbeiträge an grössere Hoch- und Tiefbauten (Alters- und
 Pflegeheime, Wärmeverbund usw., in der Regel ab einer Million
 Franken)
 10,0 %
-g.
-Informatik
-60,0 %
+g. * Informatik
+50,0 %
 h.
 Abwasseranlagen
 15,0 %
@@ -1349,7 +1342,8 @@ abweichende finanzbuchhalterische und betriebswirtschaftliche Werte des
 Verwaltungsvermögens sind auszuweisen. Die zusätzlichen Abschreibungen werden in der Anlagebuchhaltung einzelnen Anlagen zugeordnet. *
 7
 
-Überschüsse von mit zweckgebundenen Staatssteuern finanzierten
+Anlagen, welche mit zweckgebundenen Staatssteuern finanziert werden,
+sind in Abweichung zu Absatz 1 bereits im Jahr der Investition abzuschreiben. Es gelten die Abschreibungssätze gemäss Absatz 3 beziehungsweise 4. Überschüsse von mit zweckgebundenen Staatssteuern finanzierten
 Spezialfinanzierungen sind zwingend auch bei einem allfällig bestehenden Bilanzfehlbetrag für zusätzliche Abschreibungen des so finanzierten
 Projekts zu verwenden. Die Verbuchung und der Ausweis in der Jahresrechnung sowie in der Anlagebuchhaltung haben gemäss Absatz 6 zu erfolgen. Dies gilt sachgemäss auch für mit zweckgebundenen Gemeindesteuerfuss-Erhöhungen3) finanzierte Spezialfinanzierungen. *
 8
@@ -1464,7 +1458,8 @@ Grundsätze
 Die Buchführung richtet sich nach den Grundsätzen der Vollständigkeit,
 der Richtigkeit, der Rechtzeitigkeit und der Nachprüfbarkeit. Es bedeuten:
 a.
-Vollständigkeit: Die Finanzvorfälle und Buchungstatbestände sind lückenlos und periodengerecht zu erfassen. Von einer direkten Abrechnung über Rückstellungen, Spezialfinanzierungen oder Ähnliches ist abzusehen.
+Vollständigkeit: Die Finanzvorfälle und Buchungstatbestände sind
+lückenlos und periodengerecht zu erfassen. Von einer direkten Abrechnung über Rückstellungen, Spezialfinanzierungen oder Ähnliches ist abzusehen.
 b.
 Richtigkeit: Die Buchungen müssen den Tatsachen entsprechen und
 sind weisungsgemäss vorzunehmen.
@@ -1552,7 +1547,8 @@ Risiko-Minimierung
 
 Der Regierungsrat bzw. der Gemeinderat trifft die notwendigen Massnahmen, um das Vermögen zu schützen, die zweckmässige Verwendung
 der Mittel sicherzustellen, Fehler und Unregelmässigkeiten bei der Buchführung zu verhindern oder aufzudecken sowie die Ordnungsmässigkeit
-der Rechnungslegung und die verlässliche Berichterstattung zu gewährleisten.
+der Rechnungslegung und die verlässliche Berichterstattung zu
+gewährleisten.
 2
 
 Er berücksichtigt dabei die Risikolage und das Kosten-Nutzen-Verhältnis.
@@ -1752,8 +1748,7 @@ Sie führen dazu die notwendigen Kontrollen.
 3
 
 Amtsleitungen sind verantwortlich für die vorschriftsgemässe Führung
-der Verpflichtungs- und Budget-Kreditkontrolle sowie der sonstigen
-Bücher und Inventare.
+der Verpflichtungs- und Budget-Kreditkontrolle sowie der sonstigen Bücher und Inventare.
 4
 
 Vorbehalten sind abweichende Vorschriften und Bestimmungen im Rahmen der Gemeindeordnung.
@@ -1780,8 +1775,7 @@ Die geschäftsführenden Gerichtspräsidien haben die gleichen Verantwortungen u
 3
 
 Für Finanzvorfälle zu Lasten der Investitionsrechnung bestimmt der
-Kantonsrat im Rahmen der Bewilligung der Verpflichtungskredite die
-zuständige Vollzugsbehörde.
+Kantonsrat im Rahmen der Bewilligung der Verpflichtungskredite die zuständige Vollzugsbehörde.
 
 33
 
@@ -1910,9 +1904,8 @@ Inhalt der Finanzaufsicht
 
 1
 
-Die Finanzaufsicht der Finanzkontrolle umfasst die Prüfung der
-Grundsätze der Haushaltsführung nach Art. 9 dieses Gesetzes und die
-Prüfung der Ordnungsmässigkeit.
+Die Finanzaufsicht der Finanzkontrolle umfasst die Prüfung der Grundsätze der Haushaltsführung nach Art. 9 dieses Gesetzes und die Prüfung
+der Ordnungsmässigkeit.
 2
 
 Die Finanzkontrolle übt ihre Tätigkeit nach den Bestimmungen dieses
@@ -2137,7 +2130,7 @@ Art. 99
 
 Termine
 
-Das Budget, der Antrag für die Festsetzung des Steuerfusses, die Auf gaben- und Finanzplanung sowie die Rechnungen sind der RPK bzw. der
+Das Budget, der Antrag für die Festsetzung des Steuerfusses, die Aufgaben- und Finanzplanung sowie die Rechnungen sind der RPK bzw. der
 GRPK frühzeitig vor der betreffenden Gemeindeversammlung zu übergeben. *
 
 40
@@ -2167,23 +2160,22 @@ Gemeindefinanzaufsicht
 1
 
 Die kantonale Finanzkontrolle überwacht im Auftrag des Regierungsrats
-die einheitliche Rechnungsführung der Einwohner- und Kirchgemeinden
-nach den Vorschriften von Art. 21 bis 35 dieses Gesetzes anhand des
-Budgets, der Jahresrechnung sowie der Berichte der RPK bzw. der GRPK
-und der externen Revisionsstellen über die Kontrolle der Rechnungsführung.
+die einheitliche Rechnungsführung der Einwohnergemeinden nach den
+Vorschriften von Art. 21 bis 35 dieses Gesetzes anhand des Budgets, der
+Jahresrechnung sowie der Berichte der RPK bzw. der GRPK und der externen Revisionsstellen über die Kontrolle der Rechnungsführung. *
 2
 
-Die Einwohner- und Kirchgemeinden haben der kantonalen Finanzkontrolle unaufgefordert und unmittelbar nach der Verabschiedung zuzustellen: *
+Die Einwohnergemeinden haben der kantonalen Finanzkontrolle unaufgefordert und unmittelbar nach der Verabschiedung zuzustellen: *
 a. * die Aufgaben- und Finanzplanung sowie den Finanzplan;
 b.
 das Budget;
 c.
 die Jahresrechnung samt Finanzkennzahlen;
 d.
-die ausführlichen Berichte der RPK bzw. der GRPK und der externen Revisionsstellen über die Kontrolle der Rechnungsführung.
+die ausführlichen Berichte der RPK bzw. der GRPK und der exter nen Revisionsstellen über die Kontrolle der Rechnungsführung.
 3
 
-Die Finanzkontrolle erstellt eine vergleichende Statistik über die Finanzkennzahlen der Gemeinden nach Art. 35 dieses Gesetzes.
+Die Finanzkontrolle erstellt eine vergleichende Statistik über die Finanzkennzahlen der Einwohnergemeinden nach Art. 35 dieses Gesetzes. *
 
 41
 
@@ -2232,9 +2224,8 @@ Regel zweckgebunden für den Ausgleich allfälliger zukünftiger Wertberichtigun
 Art. 103a * Ausnahmen vom Geltungsbereich für Kirchgemeinden
 1
 
-Die Kirchgemeinden setzen die Vorschriften dieses Gesetzes
-sachgemäss um, d.h. im Verhältnis zu ihrer Grösse, ihrem Steueraufkommen und ihren personellen Ressourcen. Die Erstellung eines Controllings
-gemäss Art. 58 bis 59 dieses Gesetzes sowie eines Internen Kontrollsystems nach Art. 68 bis 69 dieses Gesetzes ist fakultativ.
+Die Kirchgemeinden setzen die Vorschriften dieses Gesetzes sachgemäss um, d.h. im Verhältnis zu ihrer Grösse, ihrem Steueraufkommen
+und ihren personellen Ressourcen. Die Erstellung eines Controllings gemäss Art. 58 bis 59 dieses Gesetzes sowie eines Internen Kontrollsystems nach Art. 68 bis 69 dieses Gesetzes ist fakultativ.
 2
 
 Der Regierungsrat kann in Ausführungsbestimmungen Präzisierungen
@@ -2247,6 +2238,16 @@ festlegen.
 
 Er kann auf begründetes Gesuch der Kirchgemeinden weitere Ausnahmen, die sich als sinnvoll und verhältnismässig erweisen oder aufgrund
 des Kirchenrechts erforderlich sind und den Zielsetzungen dieses Gesetzes nicht zuwiderlaufen, in Ausführungsbestimmungen festlegen.
+Art. 103b * Übergangsbestimmung zum Nachtrag vom 17. Dezember
+2018
+1
+
+Der Kanton hat in der Erfolgsrechnung 2018 zusätzliche Abschreibungen zu tätigen. Diese umfassen bis auf mit zweckgebundenen Staatssteuern finanzierten Spezialfinanzierungen alle nach Art. 55 dieses Gesetzes
+unterstehenden abzuschreibenden Anlagen.
+2
+
+Das Budget 2019 untersteht nicht der Begrenzung nach Art. 34 Abs. 2
+und 3 dieses Gesetzes.
 Art. 104
 
 Anwendung neuer Rechnungslegungsstandard
@@ -2265,19 +2266,17 @@ Auslegungen des Schweizerischen Rechnungslegungsgremiums für den
 öffentlichen Sektor können durch den Regierungsrat für Kanton und
 Gemeinden als verbindlich erklärt werden, sofern sie diesem Gesetz nicht
 widersprechen. *
+
+43
+
+610.1
 Art. 105
 1
-
-6)
 
 Änderung bisherigen Rechts
 
 ...6)
 
-Die Änderungen bisherigen Rechts wurden in den entsprechenden Erlassen nachgeführt und können unter OGS 2010, 13 konsultiert werden
-43
-
-610.1
 Art. 106
 
 Aufhebung bisherigen Rechts
@@ -2306,6 +2305,8 @@ Inkrafttreten
 
 Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt. 13) Es untersteht dem fakultativen Referendum.
 
+6)
+
 7)
 
 8)
@@ -2320,6 +2321,7 @@ Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt. 13) Es untersteht
 
 44
 
+Die Änderungen bisherigen Rechts wurden in den entsprechenden Erlassen nachgeführt und können unter OGS 2010, 13 konsultiert werden
 Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und
 können unter OGS 2010, 13 konsultiert werden
 Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und
@@ -2342,7 +2344,10 @@ geändert durch:
 und 26. Januar 2012 (22.11.06), in Kraft seit 1. März 2012 (OGS 2012, 6
 und 12),
 - Nachtrag vom 23. April 2015, Botschaft und Vorlage des Regierungsrats vom 27. Januar 2015, Kantonsratsprotokoll vom 12. März und 23.
-April 2015 (22.15.01), in Kraft seit 1. Juli 2015 (OGS 2015, 19 und 31)
+April 2015 (22.15.01), in Kraft seit 1. Juli 2015 (OGS 2015, 19 und 31),
+- Nachtrag vom 17. Dezember 2018 (OGS 2018, 47, OGS 2019, 24), Botschaft und Vorlage des Regierungsrats vom 13. November 2018,
+Kantonsratsprotokoll vom 5. und 17. Dezember 2018 (22.18.10), angenommen an der Volksabstimmung vom 19. Mai 2019 (OGS 2019, 11,
+OGS 2019, 24 bis 26), in Kraft seit 1. Januar 2019 (OGS 2019, 27)
 
 45
 
@@ -3050,6 +3055,7 @@ OGS 2015, 19
 23.04.2015
 23.04.2015
 23.04.2015
+17.12.2018
 
 01.07.2015
 01.07.2015
@@ -3059,6 +3065,71 @@ OGS 2015, 19
 01.07.2015
 01.07.2015
 01.07.2015
+01.01.2019
+
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+OGS 2015, 19
+OGS 2015, 19
+OGS 2015, 19
+OGS 2015, 19
+OGS 2015, 19
+OGS 2015, 19
+OGS 2015, 19
+OGS 2015, 19
+OGS 2019, 24
+
+17.12.2018
+
+01.01.2019
+
+geändert
+
+OGS 2019, 24
+
+17.12.2018
+
+01.01.2019
+
+geändert
+
+OGS 2019, 24
+
+17.12.2018
+
+01.01.2019
+
+geändert
+
+OGS 2019, 24
+
+17.12.2018
+
+01.01.2019
+
+geändert
+
+OGS 2019, 24
+
+17.12.2018
+17.12.2018
+17.12.2018
+17.12.2018
+17.12.2018
+
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Art. 94 Abs. 1
 Art. 94 Abs. 2
@@ -3074,24 +3145,33 @@ Art. 102 Abs. 4
 Art. 103a
 Art. 104 Abs. 2
 Art. 104 Abs. 3
+Art. 55 Abs. 3,
+b.
+Art. 55 Abs. 3,
+c.
+Art. 55 Abs. 3,
+d.
+Art. 55 Abs. 3,
+e.
+Art. 55 Abs. 3,
+g.
+Art. 55 Abs. 7
+Art. 101 Abs. 1
+Art. 101 Abs. 2
+Art. 101 Abs. 3
+Art. 103b
 
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
+geändert
 eingefügt
 
-OGS 2015, 19
-OGS 2015, 19
-OGS 2015, 19
-OGS 2015, 19
-OGS 2015, 19
-OGS 2015, 19
-OGS 2015, 19
-OGS 2015, 19
+OGS 2019, 24
+OGS 2019, 24
+OGS 2019, 24
+OGS 2019, 24
+OGS 2019, 24
 
 49
 
@@ -3352,13 +3432,14 @@ Art. 55 Abs. 2,
 b.
 Art. 55 Abs. 2,
 c.
-Art. 55 Abs. 4
-Art. 55 Abs. 4,
-a.
-Art. 55 Abs. 4,
+Art. 55 Abs. 3,
 b.
-Art. 55 Abs. 4,
+Art. 55 Abs. 3,
 c.
+Art. 55 Abs. 3,
+d.
+Art. 55 Abs. 3,
+e.
 
 23.04.2015
 
@@ -3496,33 +3577,37 @@ eingefügt
 
 OGS 2015, 19
 
-23.04.2015
-23.04.2015
+17.12.2018
 
-01.07.2015
-01.07.2015
+01.01.2019
 
 geändert
-eingefügt
 
-OGS 2015, 19
-OGS 2015, 19
+OGS 2019, 24
 
-23.04.2015
+17.12.2018
 
-01.07.2015
+01.01.2019
 
-eingefügt
+geändert
 
-OGS 2015, 19
+OGS 2019, 24
 
-23.04.2015
+17.12.2018
 
-01.07.2015
+01.01.2019
 
-eingefügt
+geändert
 
-OGS 2015, 19
+OGS 2019, 24
+
+17.12.2018
+
+01.01.2019
+
+geändert
+
+OGS 2019, 24
 
 51
 
@@ -3538,6 +3623,15 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 55 Abs. 3,
+g.
+Art. 55 Abs. 4
+Art. 55 Abs. 4,
+a.
+Art. 55 Abs. 4,
+b.
+Art. 55 Abs. 4,
+c.
 Art. 55 Abs. 4,
 d.
 Art. 55 Abs. 4,
@@ -3552,6 +3646,7 @@ Art. 55 Abs. 4, i.
 Art. 55 Abs. 4, j.
 Art. 55 Abs. 5
 Art. 55 Abs. 6
+Art. 55 Abs. 7
 Art. 55 Abs. 7
 Art. 55 Abs. 8
 Art. 57 Abs. 1
@@ -3569,24 +3664,25 @@ Art. 72 Abs. 1,
 g.
 Art. 73 Abs. 1,
 a.
-Art. 73 Abs. 1,
-d.
-Art. 73 Abs. 2
-Art. 74 Abs. 1,
-b.
-Art. 74 Abs. 2
-Art. 74 Abs. 2,
-a.
-Art. 74 Abs. 2,
-b.
-Art. 74 Abs. 4
 
+17.12.2018
+
+01.01.2019
+
+geändert
+
+OGS 2019, 24
+
+23.04.2015
 23.04.2015
 
 01.07.2015
+01.07.2015
 
+geändert
 eingefügt
 
+OGS 2015, 19
 OGS 2015, 19
 
 23.04.2015
@@ -3622,10 +3718,35 @@ eingefügt
 OGS 2015, 19
 
 23.04.2015
+
+01.07.2015
+
+eingefügt
+
+OGS 2015, 19
+
+23.04.2015
+
+01.07.2015
+
+eingefügt
+
+OGS 2015, 19
+
+23.04.2015
+
+01.07.2015
+
+eingefügt
+
+OGS 2015, 19
+
 23.04.2015
 23.04.2015
 23.04.2015
 23.04.2015
+23.04.2015
+17.12.2018
 23.04.2015
 23.04.2015
 23.04.2015
@@ -3636,6 +3757,7 @@ OGS 2015, 19
 01.07.2015
 01.07.2015
 01.07.2015
+01.01.2019
 01.07.2015
 01.07.2015
 01.07.2015
@@ -3646,6 +3768,7 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
 eingefügt
 geändert
 geändert
@@ -3656,6 +3779,7 @@ OGS 2015, 19
 OGS 2015, 19
 OGS 2015, 19
 OGS 2015, 19
+OGS 2019, 24
 OGS 2015, 19
 OGS 2015, 19
 OGS 2015, 19
@@ -3702,54 +3826,6 @@ OGS 2015, 19
 01.07.2015
 
 geändert
-
-OGS 2015, 19
-
-23.04.2015
-
-01.07.2015
-
-geändert
-
-OGS 2015, 19
-
-23.04.2015
-23.04.2015
-
-01.07.2015
-01.07.2015
-
-aufgehoben
-geändert
-
-OGS 2015, 19
-OGS 2015, 19
-
-23.04.2015
-23.04.2015
-
-01.07.2015
-01.07.2015
-
-geändert
-geändert
-
-OGS 2015, 19
-OGS 2015, 19
-
-23.04.2015
-
-01.07.2015
-
-geändert
-
-OGS 2015, 19
-
-23.04.2015
-
-01.07.2015
-
-eingefügt
 
 OGS 2015, 19
 
@@ -3767,33 +3843,97 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 73 Abs. 1,
+d.
+Art. 73 Abs. 2
+Art. 74 Abs. 1,
+b.
+Art. 74 Abs. 2
+Art. 74 Abs. 2,
+a.
+Art. 74 Abs. 2,
+b.
+Art. 74 Abs. 4
 Art. 94 Abs. 1
 Art. 94 Abs. 2
 Art. 99 Abs. 1
+Art. 101 Abs. 1
+Art. 101 Abs. 2
 Art. 101 Abs. 2
 Art. 101 Abs. 2,
 a.
+Art. 101 Abs. 3
 Titel 8.4.
 Art. 102 Abs. 1
 Art. 102 Abs. 2
 Art. 102 Abs. 3
 Art. 102 Abs. 4
 Art. 103a
+Art. 103b
 Art. 104 Abs. 2
 Art. 104 Abs. 3
 
 23.04.2015
+
+01.07.2015
+
+geändert
+
+OGS 2015, 19
+
+23.04.2015
+23.04.2015
+
+01.07.2015
+01.07.2015
+
+aufgehoben
+geändert
+
+OGS 2015, 19
+OGS 2015, 19
+
+23.04.2015
+23.04.2015
+
+01.07.2015
+01.07.2015
+
+geändert
+geändert
+
+OGS 2015, 19
+OGS 2015, 19
+
+23.04.2015
+
+01.07.2015
+
+geändert
+
+OGS 2015, 19
+
 23.04.2015
 23.04.2015
 23.04.2015
+23.04.2015
+17.12.2018
+23.04.2015
+17.12.2018
 23.04.2015
 
 01.07.2015
 01.07.2015
 01.07.2015
 01.07.2015
+01.01.2019
+01.07.2015
+01.01.2019
 01.07.2015
 
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -3804,26 +3944,34 @@ OGS 2015, 19
 OGS 2015, 19
 OGS 2015, 19
 OGS 2015, 19
+OGS 2019, 24
+OGS 2015, 19
+OGS 2019, 24
 OGS 2015, 19
 
+17.12.2018
 23.04.2015
 23.04.2015
 23.04.2015
 23.04.2015
 23.04.2015
 23.04.2015
+17.12.2018
 23.04.2015
 23.04.2015
 
+01.01.2019
 01.07.2015
 01.07.2015
 01.07.2015
 01.07.2015
 01.07.2015
 01.07.2015
+01.01.2019
 01.07.2015
 01.07.2015
 
+geändert
 geändert
 geändert
 geändert
@@ -3832,13 +3980,16 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 
+OGS 2019, 24
 OGS 2015, 19
 OGS 2015, 19
 OGS 2015, 19
 OGS 2015, 19
 OGS 2015, 19
 OGS 2015, 19
+OGS 2019, 24
 OGS 2015, 19
 OGS 2015, 19
 
