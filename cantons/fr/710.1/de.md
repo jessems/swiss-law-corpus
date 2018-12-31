@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.1"
 title: "Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.1/versions/5330/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.1/versions/7186/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6073"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Raumplanungs- und Baugesetz
 
 (RPBG)
 
-vom 02.12.2008 (Fassung in Kraft getreten am 01.01.2018)
+vom 02.12.2008 (Fassung in Kraft getreten am 01.01.2019)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -212,6 +212,14 @@ beschliesst:
 
 ### 2.3.1 Allgemeine Bestimmungen
 
+###### Art. 22a Grundsatz
+
+<sup>1</sup> Die Regionalplanung ist obligatorisch und obliegt der Region (Art. 24).
+
+<sup>2</sup> Die gegründete Region erstellt einen regionalen Richtplan.
+
+<sup>3</sup> Kommt die Region ihren Verpflichtungen nicht nach, so trifft der Oberamtmann entsprechend dem Gesetz über die Gemeinden die notwendigen Massnahmen.
+
 ###### Art. 23 Aufgaben der Regionalplanung
 
 <sup>1</sup> Die Regionalplanung hat die Aufgabe:
@@ -233,7 +241,7 @@ beschliesst:
 
 ###### Art. 25 Organisation
 
-<sup>1</sup> Die Gemeinden einer Region können sich im Hinblick auf die Ausführung der Regionalplanung zu einer Gemeinschaft (Regionsgemeinschaft), ausgestaltet als juristische Person des öffentlichen Rechts, zusammenschliessen. Das Gesetz über die Gemeinden und das Gesetz über die Agglomerationen sind anwendbar.
+<sup>1</sup> Die Gemeinden derselben Region schliessen sich im Hinblick auf die Ausführung der Regionalplanung zu einer Gemeinschaft (Regionsgemeinschaft), ausgestaltet als juristische Person des öffentlichen Rechts, zusammen. Das Gesetz über die Gemeinden und das Gesetz über die Agglomerationen sind anwendbar.
 
 <sup>2</sup> Bei Bedarf wirken die Oberamtspersonen bei der Gründung und Verwaltung solcher Gemeinschaften mit.
 
@@ -404,15 +412,42 @@ beschliesst:
 
 <sup>3</sup> Die Gemeinde kann finanzielle Nachweise und Sicherheiten verlangen.
 
-###### Art. 46 Bewirtschaftung der Bau- und Spezialzonen – Grundsätze und gesetzliches Kaufsrecht
+###### Art. 46 Übereinstimmung mit der übergeordneten Planung
 
 <sup>1</sup> Jede Einzonung muss mit den Ausrichtungen des kommunalen, des überkommunalen und des kantonalen Richtplans übereinstimmen.
 
-<sup>2</sup> Werden Grundstücke, die Arbeitszonen von kantonaler Bedeutung zugewiesen wurden, nicht innert zehn Jahren ab Rechtskraft des Genehmigungsentscheids gemäss ihrer Nutzungsbestimmung überbaut und verwendet, so verfügt der Staat über ein gesetzliches Kaufsrecht zum Verkehrswert über die gesamte oder einen Teil der betroffenen Fläche. Davon ausgenommen sind Reserveflächen, die bewirtschafteten Unternehmen zur Verfügung stehen. Wenn der Staat sein Recht ausüben möchte, erlässt er eine Verfügung, die auf einem übergeordneten öffentlichen Interesse beruht.
+<sup>2</sup> …
 
-<sup>3</sup> Wenn die Grundstücke nicht innerhalb von fünfzehn Jahren ab Rechtskraft des Genehmigungsentscheids zur Einzonung überbaut werden, überprüft die Gemeinde noch einmal, ob ihre Belassung in der Zone zweckmässig ist.
+<sup>3</sup> …
 
-###### Art. 47 Verwaltung der Bauzone – Verzicht auf eine Auszonung
+###### Art. 46a Baupflicht – Grundsätze
+
+<sup>1</sup> Die der Bauzone zugewiesenen Grundstücke müssen innert zwölf Jahren ab Rechtskraft des Genehmigungsentscheids gemäss ihrer Nutzungsbestimmung überbaut und verwendet werden. Diese Vorschrift gilt auch für unüberbaute Grundstücke, deren Zuweisung zur Bauzone im Rahmen einer Gesamtrevision der Ortsplanung beibehalten wird.
+
+<sup>2</sup> Wenn die Grundstücke innert der in Absatz 1 festgelegten Frist nicht überbaut und gemäss ihrer Nutzungsbestimmung verwendet werden, verfügt die zuständige Behörde über ein gesetzliches Kaufsrecht zum Verkehrswert über die gesamte oder einen Teil der betroffenen Fläche.
+
+<sup>3</sup> Die zuständige Behörde gemäss Absatz 2 ist der Staat für die Grundstücke, die den Arbeitszonen von kantonaler Bedeutung zugewiesen und vom kantonalen Richtplan als solche anerkannt werden, beziehungsweise die Gemeinde für die anderen Grundstücke in der Bauzone.
+
+<sup>4</sup> Die Gemeinden und der Staat können das Kaufsrecht nach Absatz 3 subsidiär ausüben.
+
+<sup>5</sup> Wenn die von der Behörde erworbenen Grundstücke an Dritte veräussert werden, wird ein Rückkaufsrecht zugunsten der Behörde mit einer vertraglichen Pflicht zur Überbauung innert einer festgelegten Frist gebildet.
+
+<sup>6</sup> Wenn die Grundstücke nicht innerhalb von fünfzehn Jahren ab Rechtskraft des Genehmigungsentscheids überbaut und gemäss ihrer Nutzungsbestimmung verwendet werden, überprüft die Gemeinde, ob ihre Belassung in der Zone zweckmässig ist.
+
+###### Art. 46b Baupflicht – Ausübung des Kaufsrechts
+
+<sup>1</sup> Wenn die zuständige Behörde gemäss Artikel 46a Abs. 3 und 4 ihr Kaufsrecht ausüben möchte, trifft sie eine Verfügung, die auf ein überwiegendes öffentliches Interesse gestützt werden muss.
+
+<sup>2</sup> Die zuständige Behörde gemäss Artikel 46a Abs. 3 und 4 muss in ihrer Verfügung:
+
+- a) nachweisen, dass die Überbauung des betroffenen Grundstücks eine besondere strategische Bedeutung für die Entwicklung des Kantons beziehungsweise der Region oder der Gemeinde aufweist;
+- b) nachweisen, dass der Erwerb das zweckmässigste Mittel zur Erreichung der im kantonalen Richtplan beziehungsweise im regionalen Richtplan oder im Zonennutzungsplan festgelegten Ziele ist;
+- c) eine vollumfängliche Abwägung der vorliegenden Interessen vornehmen;
+- d) den Kaufpreis des Grundstücks zum Marktwert festlegen.
+
+<sup>3</sup> Die von den Gemeinden getroffenen Verfügungen sind mit Beschwerde beim Oberamt anfechtbar. Die Verfügungen des Staates sind beim Kantonsgericht anfechtbar.
+
+###### Art. 47 Verzicht auf eine Auszonung
 
 <sup>1</sup> Die Grundeigentümerschaft kann innerhalb von 30 Tagen ab Rechtskraft des Entscheids zur Auszonung ihres Baugrundstücks in eine unbebaubare Zone beim Enteignungsgericht ein allfälliges Entschädigungsgesuch wegen materieller Enteignung einreichen.
 
@@ -1007,7 +1042,7 @@ beschliesst:
 <sup>2</sup> Der Saldo des Abgabenertrags wird in den Mehrwertfonds eingezahlt. Dieser finanziert in der nachfolgend definierten Prioritätenordnung:
 
 - a) die Entschädigungen bei materieller Enteignung, die sich aus einer Planungsmassnahme ergibt;
-- b) die regionalen und kommunalen Studien zur Siedlungsrevitalisierung und verdichtung;
+- b) die regionalen Richtpläne oder deren Revision und die regionalen und kommunalen Studien zur Siedlungsrevitalisierung und –verdichtung;
 - c) die in Agglomerationsprogrammen oder regionalen Richtplänen vorgesehenen Infrastrukturen, die eine gute Raumentwicklung oder die Förderung der sanften Mobilität zum Ziel haben;
 - d) weitere Massnahmen der Raumplanung gemäss Artikel 3 des Bundesgesetzes vom 22. Juni 1979 über die Raumplanung.
 
@@ -1586,6 +1621,16 @@ beschliesst:
 
 <sup>1</sup> Die Direktion kann die Anwendung für das Baubewilligungsverfahren in Etappen einführen.
 
+###### Art. 178b Frist für die Überbauung
+
+<sup>1</sup> Für unüberbaute Grundstücke, deren Zuweisung in die Bauzone vor dem Datum des Inkrafttretens der Änderung vom 21. Juni 2018 dieses Gesetzes genehmigt worden ist, läuft die Frist von zwölf Jahren gemäss Artikel 46a Abs. 1 ab dem Datum des Inkrafttretens dieser Änderung.
+
+###### Art. 178c Frist zur Integration einer Region
+
+<sup>1</sup> Die Gemeinden verfügen ab Inkrafttreten der Änderung vom 21. Juni 2018 dieses Gesetzes über eine Frist von zwei Jahren, um einer Planungsregion beizutreten oder um sich andernfalls zu einer Planungsregion gemäss dem Gesetz zusammenzuschliessen.
+
+<sup>2</sup> Sollte eine Gemeinde nach Ablauf dieser Frist keiner Region angehören oder sollte keine Region gebildet worden sein, so trifft der Staatsrat die notwendigen Massnahmen entsprechend dem Gesetz über die Gemeinden.
+
 ## 4.2 Schlussbestimmungen
 
 ###### Art. 179 Änderung bisherigen Rechts – Gesetz über den Schutz der Kulturgüter
@@ -1669,7 +1714,7 @@ Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeideparte
 |---|---|---|---|---|
 | 02.12.2008 | Erlass | Grunderlass | 01.01.2010 | 2008_154 |
 | 18.12.2009 | Art. 116 | geändert | 01.01.2011 | 2010_004 |
-| 05.03.2010 | Art. 47 | geändert | 01.01.2010 | 2008_154a (d) |
+| 05.03.2010 | Art. 47 | geändert | 01.01.2010 | 2008_154a |
 | 31.05.2010 | Art. 142 | geändert | 01.01.2011 | 2010_066 |
 | 31.05.2010 | Art. 143 | geändert | 01.01.2011 | 2010_066 |
 | 31.05.2010 | Art. 173 | geändert | 01.01.2011 | 2010_066 |
@@ -1708,11 +1753,22 @@ Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeideparte
 | 15.03.2016 | Art. 113g | eingefügt | 01.01.2018 | 2016_050 |
 | 15.03.2016 | Art. 113h | eingefügt | 01.01.2018 | 2016_050 |
 | 15.03.2016 | Abschnitt 2.7.2 | eingefügt | 01.01.2018 | 2016_050 |
-| 15.03.2016 | Art. 131 | geändert | 01.01.2018 | 2016_050 (f) |
+| 15.03.2016 | Art. 131 | geändert | 01.01.2018 | 2016_050 |
 | 06.05.2016 | Art. 113e | geändert | 01.01.2018 | 2016_050a |
 | 08.02.2017 | Art. 135a | eingefügt | 01.07.2017 | 2017_010 |
 | 08.02.2017 | Art. 135b | eingefügt | 01.07.2017 | 2017_010 |
 | 08.02.2017 | Art. 178a | eingefügt | 01.07.2017 | 2017_010 |
+| 21.06.2018 | Art. 22a | eingefügt | 01.01.2019 | 2018_045 |
+| 21.06.2018 | Art. 25 Abs. 1 | geändert | 01.01.2019 | 2018_045 |
+| 21.06.2018 | Art. 46 | Titel geändert | 01.01.2019 | 2018_045 |
+| 21.06.2018 | Art. 46 Abs. 2 | aufgehoben | 01.01.2019 | 2018_045 |
+| 21.06.2018 | Art. 46 Abs. 3 | aufgehoben | 01.01.2019 | 2018_045 |
+| 21.06.2018 | Art. 46a | eingefügt | 01.01.2019 | 2018_045 |
+| 21.06.2018 | Art. 46b | eingefügt | 01.01.2019 | 2018_045 |
+| 21.06.2018 | Art. 47 | Titel geändert | 01.01.2019 | 2018_045 |
+| 21.06.2018 | Art. 113c Abs. 2, b) | geändert | 01.01.2019 | 2018_045 |
+| 21.06.2018 | Art. 178b | eingefügt | 01.01.2019 | 2018_045 |
+| 21.06.2018 | Art. 178c | eingefügt | 01.01.2019 | 2018_045 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1723,12 +1779,20 @@ Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeideparte
 | Art. 10 | geändert | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 14 | geändert | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 21 | geändert | 12.09.2012 | 01.01.2014 | 2012_084 |
+| Art. 22a | eingefügt | 21.06.2018 | 01.01.2019 | 2018_045 |
+| Art. 25 Abs. 1 | geändert | 21.06.2018 | 01.01.2019 | 2018_045 |
 | Art. 41 | geändert | 12.09.2012 | 01.01.2014 | 2012_084 |
 | Abschnitt 2.4.2.3.1 | geändert | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 44 | aufgehoben | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 45 | geändert | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 46 | geändert | 15.03.2016 | 01.01.2018 | 2016_050 |
-| Art. 47 | geändert | 05.03.2010 | 01.01.2010 | 2008_154a (d) |
+| Art. 46 | Titel geändert | 21.06.2018 | 01.01.2019 | 2018_045 |
+| Art. 46 Abs. 2 | aufgehoben | 21.06.2018 | 01.01.2019 | 2018_045 |
+| Art. 46 Abs. 3 | aufgehoben | 21.06.2018 | 01.01.2019 | 2018_045 |
+| Art. 46a | eingefügt | 21.06.2018 | 01.01.2019 | 2018_045 |
+| Art. 46b | eingefügt | 21.06.2018 | 01.01.2019 | 2018_045 |
+| Art. 47 | geändert | 05.03.2010 | 01.01.2010 | 2008_154a |
+| Art. 47 | Titel geändert | 21.06.2018 | 01.01.2019 | 2018_045 |
 | Art. 59 | geändert | 12.09.2012 | 01.01.2014 | 2012_084 |
 | Art. 63a | eingefügt | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 64 | geändert | 15.03.2016 | 01.01.2018 | 2016_050 |
@@ -1744,6 +1808,7 @@ Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeideparte
 | Art. 113a | eingefügt | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 113b | eingefügt | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 113c | eingefügt | 15.03.2016 | 01.01.2018 | 2016_050 |
+| Art. 113c Abs. 2, b) | geändert | 21.06.2018 | 01.01.2019 | 2018_045 |
 | Art. 113d | eingefügt | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 113e | eingefügt | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 113e | geändert | 06.05.2016 | 01.01.2018 | 2016_050a |
@@ -1753,7 +1818,7 @@ Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeideparte
 | Abschnitt 2.7.2 | eingefügt | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 116 | geändert | 18.12.2009 | 01.01.2011 | 2010_004 |
 | Art. 129 | geändert | 09.09.2011 | 01.01.2012 | 2011_085 |
-| Art. 131 | geändert | 15.03.2016 | 01.01.2018 | 2016_050 (f) |
+| Art. 131 | geändert | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 135a | eingefügt | 08.02.2017 | 01.07.2017 | 2017_010 |
 | Art. 135b | eingefügt | 08.02.2017 | 01.07.2017 | 2017_010 |
 | Art. 140 | geändert | 12.09.2012 | 01.01.2014 | 2012_084 |
@@ -1763,9 +1828,11 @@ Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeideparte
 | Art. 171 | geändert | 10.02.2012 | 01.01.2013 | 2012_016 |
 | Art. 173 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 178a | eingefügt | 08.02.2017 | 01.07.2017 | 2017_010 |
+| Art. 178b | eingefügt | 21.06.2018 | 01.01.2019 | 2018_045 |
+| Art. 178c | eingefügt | 21.06.2018 | 01.01.2019 | 2018_045 |
 | Art. A1-1 | geändert | 07.02.2013 | 01.07.2013 | 2013_007 |
 
-[^1]: Heute: Raumplanungs-, Umwelt- und Baudirektion.
+[^1]: Heute: Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt.
 [^2]: Heute: Bau- und Raumplanungsamt.
-[^3]: Heute: Direktion für Erziehung, Kultur und Sport.
+[^3]: Heute: Direktion für Bildung und kulturelle Angelegenheiten.
 [^4]: Datum des Inkrafttretens: 1. Januar 2010 (StRB 27.01.2009).
