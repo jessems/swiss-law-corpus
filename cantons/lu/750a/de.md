@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "750a"
 title: "Gebäudeversicherungsverordnung"
 lang: "de"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/59779/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/59780/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11312"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 750a
 Gebäudeversicherungsverordnung
 (GVV)
-vom 10. September 1976 (Stand 1. März 2017)
+vom 10. September 1976 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf das Gebäudeversicherungsgesetz (GVG) vom 29. Juni 1976 1,
@@ -31,8 +31,8 @@ Die Gemeinden haben darüber zu wachen, dass alle Gebäude auf ihrem Gebiet vers
 Die Grundbuchämter haben der Gebäudeversicherung die erforderlichen Grundbuchauszüge zu liefern. *
 3
 
-Die Polizei oder die Feuerwehr haben Schäden unverzüglich der Gebäudeversicherung
-telefonisch zu melden. *
+Die Polizei oder die Feuerwehr haben der Gebäudeversicherung Schäden unverzüglich
+zu melden. *
 4
 
 Die amtliche Untersuchung über die Schadenursache erfolgt nach den strafprozessualen Vorschriften. *
@@ -121,6 +121,15 @@ Nr. 750a
 Ein vollständiger oder teilweiser Abbruch eines Gebäudes ist der Gebäudeversicherung
 vom Eigentümer zu melden. Die Gebäudeversicherung kann von der Gemeinde eine Bestätigung der Abbruchmeldung verlangen. *
 
+§ 5a *
+
+Vertretung des Eigentümers
+Sind mehrere Personen Eigentümer eines Gebäudes oder hat der Eigentümer Wohnsitz
+oder Sitz im Ausland oder hält er sich für länger als ein Jahr nicht an seinem Domizil in
+der Schweiz auf, ist für den Geschäftsverkehr mit der Gebäudeversicherung ein Vertreter
+mit Wohnsitz oder Sitz in der Schweiz zu bevollmächtigen.
+1
+
 § 6
 
 Ausschluss, Verfahren
@@ -171,16 +180,16 @@ Als Neuwert gelten die Kosten, die für die Erstellung des Gebäudes in gleicher
 gleicher Grösse und gleichem Ausbau erforderlich sind.
 1
 
+4
+
+Nr. 750a
+
 § 10
 
 Zeitwert
 Als Zeitwert gilt der Neuwert abzüglich der Wertverminderung, die seit der Erstellung
 des Gebäudes zufolge Alters und Abnützung eingetreten ist.
 1
-
-4
-
-Nr. 750a
 
 § 11
 1
@@ -198,8 +207,9 @@ geeigneter Form auf diese Meldepflicht hinzuweisen.
 
 2
 
-Vom Zeitpunkt an, da die Meldung der Gebäudeversicherung der Gemeinde oder der
-Post übergeben worden ist, gelten die gemeldeten Mehrwerte als versichert.
+Ab dem Zeitpunkt der Übergabe der schriftlichen Meldung des Eigentümers an die
+Post, die Gebäudeversicherung oder die Gemeinde oder ab dem Zeitpunkt der Sendung
+der elektronischen Meldung an die Gebäudeversicherung gelten die gemeldeten Mehrwerte als versichert. *
 
 § 13
 
@@ -232,16 +242,16 @@ Der Eigentümer hat die Kosten der Schätzung zu tragen, wenn er eine beschleuni
 Schätzung wünscht oder die Neubewertung nicht wenigstens 3 % von der bisherigen abweicht.
 1
 
+Nr. 750a
+
+5
+
 4 Finanzierung
 § 17
 1
 
 Prämien und Prämienrückerstattung *
 Die Gebäude werden nach der Bauart eingeteilt in massive und nichtmassive.
-
-Nr. 750a
-
-5
 
 2
 
@@ -255,17 +265,23 @@ Die Prämie beträgt für massive Gebäude 0,55 ‰ des Versicherungswertes, fü
 Wenn die finanzielle Lage der Gebäudeversicherung und das Jahresergebnis es erlauben, kann die Verwaltungskommission Prämienrückerstattungen anordnen. *
 
 § 18
-1
 
 Erhöhte Schadengefahr – Prämienzuschläge
-Gebäude mit erhöhter Schadengefahr werden mit Prämienzuschlägen belastet.
+Gebäude, welche die Anforderungen der Schweizerischen Brandschutzvorschriften der
+Vereinigung Kantonaler Feuerversicherungen (VKF)2 nicht erfüllen, stellen Gebäude mit
+erhöhter Schadengefahr dar und werden mit Prämienzuschlägen belastet. *
+1
 
 2
 
-Die Prämienzuschläge sind zu ermässigen, wenn gemessen am Risiko wirksame Feuerschutzmassnahmen getroffen worden sind.
+Bei bestehenden Gebäuden kann auf Prämienzuschläge verzichtet werden, *
+a. * solange keine baulichen Veränderungen vorgenommen werden oder
+b. * wenn die Behebung der feuerpolizeilichen Mängel unverhältnismässig wäre.
 3
+Der Prämienzuschlag beträgt maximal 2 ‰ des Versicherungswertes. *
+4
 
-Die Prämienzuschläge sind nach den Richtlinien der Vereinigung kantonaler Feuerversicherungen über die Risikoberechnung festzusetzen.
+Die Gebäudeversicherung erlässt ein Reglement über die Festlegung der Prämienzuschläge. *
 
 § 19
 
@@ -289,6 +305,14 @@ Die Prämien werden von der Direktion erhoben.
 2
 
 Die Prämien werden mit der Rechnungsstellung fällig und sind innert 30 Tagen zu bezahlen.
+2
+
+https://www.bsvonline.ch
+
+6
+
+Nr. 750a
+
 3
 
 Wird die Prämie nicht fristgerecht bezahlt, so ist der Eigentümer zu mahnen. Wenn die
@@ -298,14 +322,24 @@ Umstände es erfordern, erlässt die Direktion einen Prämienentscheid.
 Säumige haben nach Ablauf einer 14tägigen Nachfrist einen angemessenen Verzugszins zu bezahlen. Die Verwaltungskommission bestimmt die Höhe des Zinssatzes.
 
 § 22
+
+Reservefonds, risikotragendes Kapital *
+Der Reservefonds bildet zusammen mit den Rückstellungen das risikotragende Kapital
+der Gebäudeversicherung. *
 1
 
-Höhe des Reservefonds
-Der Reservefonds ist so lange zu äufnen, bis er 3 ‰ des Versicherungskapitals erreicht.
+2
 
-6
+Die Verwaltungskommission berechnet das Risikomass, die Mindesthöhe und die angestrebte Höhe des risikotragenden Kapitals nach der in Anhang 1 festgelegten Methode
+und publiziert diese Werte im Geschäftsbericht. *
+3
 
-Nr. 750a
+Unterschreitet das risikotragende Kapital die festgelegte Mindesthöhe, sind Massnahmen zur Erhöhung des Kapitals zu ergreifen. Wird die angestrebte Höhe überschritten,
+sind Prämienrabatte oder Prämiensenkungen zu prüfen. *
+4
+
+Die Berechnungsmethode und die Werte des risikotragenden Kapitals sind regelmässig
+durch eine externe Stelle überprüfen zu lassen. *
 
 5 Versicherte Gefahren
 § 23
@@ -327,6 +361,11 @@ worden ist.
 
 Erfolgt der Wiederaufbau an einem andern Ort oder zu einem andern Zweck und erwachsen dem Geschädigten daraus wesentliche wirtschaftliche Vorteile, sind ihm diese
 bei der Festsetzung der Entschädigung angemessen anzurechnen.
+
+Nr. 750a
+
+7
+
 3
 
 Die Anrechnung unterbleibt, wenn das Gebäude wegen nachträglicher öffentlich-rechtlicher Baubeschränkung nicht mehr am alten Ort oder in der Nähe aufgebaut werden
@@ -358,10 +397,6 @@ als er die Wiederaufbaukosten bevorschusst hat, längstens jedoch drei Jahre.
 Massgebend für die Verzinsung ist der Zinssatz für erste Hypotheken der Luzerner
 Kantonalbank.
 
-Nr. 750a
-
-7
-
 7 Verfahren im Schadenfall
 § 28
 
@@ -385,6 +420,10 @@ Ist der Schaden rechtskräftig ermittelt, so entscheidet die Direktion über die
 Behebung des Schadens
 Ein Schaden gilt als behoben, wenn das Gebäude oder beschädigte Teile davon wiederhergestellt sind.
 1
+
+8
+
+Nr. 750a
 
 8 Prävention *
 § 31
@@ -413,16 +452,12 @@ a. * …
 b. * …
 c. * …
 d. * …
-1
-
-8
-
-Nr. 750a
-
 e. * …
 2
 Mindestens 30 Prozent der Präventionsbeiträge gemäss § 31 Absatz 1 sind für Massnahmen des Kantons und der Gemeinden zum Schutz vor Naturgefahren zu verwenden.
 Über die Mitfinanzierung einzelner Massnahmen entscheidet die Verwaltungskommission auf Gesuch des Bau-, Umwelt- und Wirtschaftsdepartementes. *
+1
+
 3
 
 Die Gebäudeversicherung erlässt ein Reglement über die Verwendung der Präventionsbeiträge. *
@@ -434,39 +469,47 @@ Aufhebung bisherigen Rechts
 Durch diese Verordnung werden aufgehoben:
 a.
 die Vollziehungsverordnung zum Gesetze über die Brandversicherungsanstalt
-(Brandversicherungsgesetz) vom 17. Juli 1922, vom 8. November 19222;
-b.
-die Vollziehungsverordnung zum Brandversicherungsgesetz betreffend die ZusatzNeuwertversicherung vom 6. März 19633;
-c.
-die Verordnung über die Bauversicherung vom 12. Juli 19264;
-d.
-der Beschluss betreffend die Auszahlung der Brandentschädigungen vom 8. Oktober 19345;
-e.
-das Geschäftsreglement der kantonalen Brandversicherungsanstalt vom 12. Januar
-19246.
+(Brandversicherungsgesetz) vom 17. Juli 1922, vom 8. November 19223;
 1
+
+3
+
+G X 415. Änderung: V XIII 530.
+
+Nr. 750a
+b.
+
+die Vollziehungsverordnung zum Brandversicherungsgesetz betreffend die ZusatzNeuwertversicherung vom 6. März 19634;
+die Verordnung über die Bauversicherung vom 12. Juli 19265;
+der Beschluss betreffend die Auszahlung der Brandentschädigungen vom 8. Oktober 19346;
+das Geschäftsreglement der kantonalen Brandversicherungsanstalt vom 12. Januar
+19247.
+
+c.
+d.
+e.
 
 § 34
 1
 
-2
-3
 4
 5
 6
+7
+
+9
 
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1977 in Kraft. Sie ist zu veröffentlichen.
 
-G X 415. Änderung: V XIII 530.
 V XVI 630
 V X 259
 V XI 190. Änderung: V XVIII 325.
 V X 77
 
-Nr. 750a
+10
 
-9
+Nr. 750a
 
 Änderungstabelle - nach Paragraf
 Element
@@ -474,12 +517,26 @@ Erlass
 § 1 Abs. 1
 § 1 Abs. 2
 § 1 Abs. 3
+§ 1 Abs. 3
 § 1 Abs. 4
 § 5 Abs. 5
+§ 5a
+§ 12 Abs. 2
 § 17
 § 17 Abs. 3
 § 17 Abs. 3
 § 17 Abs. 4
+§ 18 Abs. 1
+§ 18 Abs. 2
+§ 18 Abs. 2, a.
+§ 18 Abs. 2, b.
+§ 18 Abs. 3
+§ 18 Abs. 4
+§ 22
+§ 22 Abs. 1
+§ 22 Abs. 2
+§ 22 Abs. 3
+§ 22 Abs. 4
 Titel 8
 § 31
 § 31 Abs. 1
@@ -497,18 +554,33 @@ Titel 8
 § 32 Abs. 2
 § 32 Abs. 3
 Titel 9
+Anhang 1
 
 Beschlussdatum
 10.09.1976
 11.12.2007
 19.05.2015
 14.12.2010
+04.09.2018
 14.12.2010
 11.12.2007
+04.09.2018
+04.09.2018
 21.09.2010
 21.09.2010
 06.09.2016
 21.09.2010
+04.09.2018
+04.09.2018
+04.09.2018
+04.09.2018
+04.09.2018
+04.09.2018
+04.09.2018
+04.09.2018
+04.09.2018
+04.09.2018
+04.09.2018
 17.02.2017
 17.02.2017
 17.02.2017
@@ -526,18 +598,33 @@ Beschlussdatum
 17.02.2017
 17.02.2017
 17.02.2017
+04.09.2018
 
 Inkrafttreten
 01.01.1977
 01.01.2008
 01.06.2015
 01.01.2011
+01.01.2019
 01.01.2011
 01.01.2008
+01.01.2019
+01.01.2019
 01.01.2011
 01.01.2011
 01.01.2017
 01.01.2011
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.03.2017
 01.03.2017
 01.03.2017
@@ -555,6 +642,7 @@ Inkrafttreten
 01.03.2017
 01.03.2017
 01.03.2017
+01.01.2019
 
 Änderung
 Erstfassung
@@ -563,9 +651,23 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
 Titel geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 geändert
 Titel geändert
@@ -582,6 +684,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+eingefügt
 eingefügt
 eingefügt
 
@@ -590,12 +693,26 @@ G 1976 179
 G 2007 445
 G 2015 189
 G 2010 358
+G 2018-050
 G 2010 358
 G 2007 445
+G 2018-050
+G 2018-050
 G 2010 228
 G 2010 228
 G 2016-41
 G 2010 228
+G 2018-050
+G 2018-050
+G 2018-050
+G 2018-050
+G 2018-050
+G 2018-050
+G 2018-050
+G 2018-050
+G 2018-050
+G 2018-050
+G 2018-050
 G 2017-042
 G 2017-042
 G 2017-042
@@ -613,10 +730,11 @@ G 2017-042
 G 2017-042
 G 2017-042
 G 2017-042
-
-10
+G 2018-050
 
 Nr. 750a
+
+11
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -647,6 +765,21 @@ Beschlussdatum
 17.02.2017
 17.02.2017
 17.02.2017
+04.09.2018
+04.09.2018
+04.09.2018
+04.09.2018
+04.09.2018
+04.09.2018
+04.09.2018
+04.09.2018
+04.09.2018
+04.09.2018
+04.09.2018
+04.09.2018
+04.09.2018
+04.09.2018
+04.09.2018
 
 Inkrafttreten
 01.01.1977
@@ -676,6 +809,21 @@ Inkrafttreten
 01.03.2017
 01.03.2017
 01.03.2017
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
@@ -705,6 +853,21 @@ Titel 8
 § 32 Abs. 2
 § 32 Abs. 3
 Titel 9
+§ 1 Abs. 3
+§ 5a
+§ 12 Abs. 2
+§ 18 Abs. 1
+§ 18 Abs. 2
+§ 18 Abs. 2, a.
+§ 18 Abs. 2, b.
+§ 18 Abs. 3
+§ 18 Abs. 4
+§ 22
+§ 22 Abs. 1
+§ 22 Abs. 2
+§ 22 Abs. 3
+§ 22 Abs. 4
+Anhang 1
 
 Änderung
 Erstfassung
@@ -732,6 +895,21 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 
@@ -763,3 +941,34 @@ G 2017-042
 G 2017-042
 G 2017-042
 G 2017-042
+G 2018-050
+G 2018-050
+G 2018-050
+G 2018-050
+G 2018-050
+G 2018-050
+G 2018-050
+G 2018-050
+G 2018-050
+G 2018-050
+G 2018-050
+G 2018-050
+G 2018-050
+G 2018-050
+G 2018-050
+
+Nr. 750a-A1
+
+1
+
+(Stand 01.01.2019)
+
+Das Risikomass wird nach dem sogenannten «Expected Shortfall zum Sicherheitsniveau
+99,5 %» (ExSf99,5%) bestimmt, wobei unter «Expected Shortfall» ein erwartetes negatives Jahresergebnis zu verstehen ist. Das Risikomass ExSf99,5% bemisst sich nach dem
+Mittelwert von 0,5 Prozent der negativsten Jahresergebnisse. Das bedeutet, dass es in
+199 von 200 Jahren nicht überschritten wird.
+Berechnungsbeispiel: Die Jahresergebnisse aufgrund von 300 000 Simulationen werden
+nach ihrer Höhe sortiert. Die negativsten 0,5 Prozent der Jahresergebnisse umfassen
+1500 Simulationen. Das Risikomass ExSf99,5% ist der Mittelwert dieser 1500 Simulationen.
+Die Mindesthöhe des risikotragenden Kapitals beträgt zweimal die Summe des Risikomasses ExSf99,5%. Die angestrebte Höhe des risikotragenden Kapitals beträgt dreimal die
+Summe des Risikomasses ExSf99,5%.
