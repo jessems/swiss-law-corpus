@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/535"
 title: "Ordonnance du 23 août 2017 sur le traitement des données personnelles dans l’Office fédéral de la douane et de la sécurité des frontières (Ordonnance sur le traitement des données dans l’OFDF, OTDD)"
 short: "OTDD"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-535-20180101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-535-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ l’Administration fédérale des douanes
 631.061
 
 (Ordonnance sur le traitement des données dans l’AFD, OTDD)
-du 23 août 2017 (Etat le 1er janvier 2018)
+du 23 août 2017 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 2, 110, al. 3, et 112, al. 5, de la loi du 18 mars 2005
@@ -4144,7 +4144,7 @@ RS 814.018
 O sur le traitement des données dans l’AFD
 
 631.061
-Annexe 67
+Annexe 6727
 
 Système d’information concernant la redevance sur le trafic
 des poids lourds liée aux prestations et la redevance sur le trafic
@@ -4182,7 +4182,7 @@ la gestion des appareils de saisie RPLP installés;
 
 lors de la communication d’un renseignement au sens de l’art. 36a de
 l’ordonnance du 6 mars 2000 relative à une redevance sur le trafic des poids
-lourds (ORPL)27: l’enregistrement, la gestion et le contrôle de l’identité des
+lourds (ORPL)28: l’enregistrement, la gestion et le contrôle de l’identité des
 personnes solidairement responsables;
 
 1.7
@@ -4214,16 +4214,13 @@ des véhicules soumis à la redevance sur le trafic des poids lourds;
 les données concernant les prestations kilométriques, le poids à vide, le
 poids total, le poids de l’ensemble et le code d’émission des véhicules soumis à la redevance sur le trafic des poids lourds;
 
-2.5
-
-le numéro des appareils de saisie de la RPLP;
-
-2.6
-
-des indications concernant les taxations et les factures liées au véhicule;
-
 27
 
+28
+
+Mise à jour selon le ch. II 6 de l’annexe 4 à l’O du 30 nov. 2018 sur le système
+d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019
+(RO 2018 4997).
 RS 641.811
 
 81
@@ -4231,6 +4228,14 @@ RS 641.811
 631.061
 
 Régime général douanier
+
+2.5
+
+le numéro des appareils de saisie de la RPLP;
+
+2.6
+
+des indications concernant les taxations et les factures liées au véhicule;
 
 2.7
 
@@ -4248,8 +4253,8 @@ comptabilité (annexe 5) est autorisée.
 
 3.2
 
-L’importation des données du registre des véhicules et des détenteurs de
-véhicules qui sont nécessaires à la perception de la RPLP est autorisée.
+L’importation des données du système d’information relatif à l’admission à
+la circulation qui sont nécessaires à la perception de la RPLP est autorisée.
 
 3.3
 
