@@ -2,748 +2,380 @@
 jurisdiction: "CH"
 sr: "810.112.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/555"
-title: "Fortpflanzungsmedizinverordnung vom 4. Dezember 2000 (FMedV)"
+title: "Reproductive Medicine Ordinance of 4 December 2000 (RMO)"
+short: "RMO"
 lang: "en"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20170901/en/pdf-a/fedlex-data-admin-ch-eli-cc-2000-555-20170901-en-pdf-a.pdf"
-format: "pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20190101/en/xml/fedlex-data-admin-ch-eli-cc-2000-555-20190101-en-xml-1.xml"
+format: "akn"
 ---
 
 810.112.2
-English is not an official language of the Swiss Confederation. This translation is
-provided for information purposes only and has no legal force.
+
+English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
 
 Reproductive Medicine Ordinance
+
 (RMO)
-of 4 December 2000 (Status as of 1 September 2017)
+
+of 4 December 2000 (Status as of 1 January 2019)
 
 The Swiss Federal Council,
-based on Articles 14 and 25 paragraph 3 of the Reproductive Medicine Act of
-18 December 19981 (the Act),
+
+based on Articles 14 and 25 paragraph 3 of the Reproductive Medicine Act of 18 December 1998[^1] (the Act),
+
 ordains:
 
-Chapter 1
-Section 1
+# Chapter 1 Licensing
 
-Licensing
-Subject Matter
+## Section 1 Subject Matter
 
-Art. 12
-A licence as specified in Article 8 paragraph 1 of the Act is required by any person
-who, as holder of a cantonal professional practising licence, independently or as a
-team leader:
-a.
+###### Art. 1[^2]
 
-uses assisted reproductive techniques;
+A licence as specified in Article 8 paragraph 1 of the Act is required by any person who, as holder of a cantonal professional practising licence, independently or as a team leader:
 
-b.
+- a. uses assisted reproductive techniques;
+- b. receives reproductive cells, impregnated ova or embryos *in vitro* for preservation or arranges the supply of donated sperm cells without personally using assisted reproductive techniques.
 
-receives reproductive cells, impregnated ova or embryos in vitro for preservation or arranges the supply of donated sperm cells without personally using assisted reproductive techniques.
+## Section 2 Licence Requirements
 
-Section 2
+###### Art. 2[^3] Evidence of qualifications for the use of assisted reproductive techniques
 
-Licence Requirements
+<sup>1</sup> Any person who uses assisted reproductive techniques requires:
 
-Art. 23
-
-Evidence of qualifications for the use of assisted
-reproductive techniques
-
-1 Any person who uses assisted reproductive techniques requires:
-
-AS 2000 3068
-1
-SR 810.11
-2
-Amended by No I of the O of 21 June 2017, in force since 1 Sept. 2017
-(AS 2017 3651).
-3
-Amended by No I of the O of 21 June 2017, in force since 1 Sept. 2017
-(AS 2017 3651).
-
-1
-
-810.112.2
-
-Medicine and Human Dignity
-
-a.
-
-the Swiss obstetrics and gynaecology specialist title with the gynaecological endocrinology and reproductive medicine specialty or an equivalent
-recognised foreign specialist title; and
-
-b.
+the Swiss obstetrics and gynaecology specialist title with the gynaecological endocrinology and reproductive medicine specialty or an equivalent recognised foreign specialist title; and
 
 the cantonal licence to practise as an independent professional.
 
-2 Any person who limits the activity to insemination with sperm cells from a third
-
-party requires:
-a.
+<sup>2</sup> Any person who limits the activity to insemination with sperm cells from a third party requires:
 
 the Swiss obstetrics and gynaecology specialist title or an equivalent recognised foreign specialist title; and
 
-b.
-
 the cantonal licence to practise as an independent professional.
 
-Art. 34
+###### Art. 3[^4] Evidence of qualifications to preserve and supply reproductive material
 
-Evidence of qualifications to preserve and supply
-reproductive material
-
-Any person who receives reproductive cells, impregnated ova or embryos in vitro
-for preservation or arranges the supply of donated sperm cells without personally
-using assisted reproductive techniques requires:
-a.
+Any person who receives reproductive cells, impregnated ova or embryos *in vitro* for preservation or arranges the supply of donated sperm cells without personally using assisted reproductive techniques requires:
 
 a Swiss or a recognised foreign medical specialist title; and
 
-b.
-
 the cantonal licence to practise as an independent professional.
 
-Art. 45
+###### Art. 4[^5] Reproductive medicine laboratory
 
-Reproductive medicine laboratory
+<sup>1</sup>
 
-1 Any person who uses reproductive techniques requires a reproductive medicine
+Any person who uses reproductive techniques requires a reproductive medicine laboratory that meets the following requirements:
 
-laboratory that meets the following requirements:
+- a.
+  It is managed by a person who:
+  - 1. has completed a university course of studies in accordance with the Medical Professions Act of 23 June 2006[^6] or a masters in the field of biology or chemistry from a tier-one university accredited under the Higher Education Act of 30 September 2011[^7] or a state-recognised or accredited foreign tier-one university;
+  - 2. has received postgraduate training that the supervisory authority regards as suitable; and
+  - 3. is familiar with the current state of the art as a result of receiving suitable continuing professional training.
+- b. The staff have the required professional skills and qualifications.
+- c. The laboratory operates a quality management system that is commensurate with the procedures offered and which is based on the standards specified in Annex 2.
 
-4
-5
-6
-7
+<sup>2</sup> The Federal Department of Home Affairs may update Annex 2 in line with international or technical developments. In consultation with the Federal Department of Economic Affairs, Education and Research, it shall make updates that may have the effect of being technical barriers to trade.
 
-2
+###### Art. 5 Use of donated sperm cells
 
-a.
+<sup>1</sup>
 
-It is managed by a person who:
-1. has completed a university course of studies in accordance with the
-Medical Professions Act of 23 June 20066 or a masters in the field of
-biology or chemistry from a tier-one university accredited under the
-Higher Education Act of 30 September 20117 or a state-recognised or
-accredited foreign tier-one university;
-2. has received postgraduate training that the supervisory authority regards
-as suitable; and
-3. is familiar with the current state of the art as a result of receiving suitable continuing professional training.
+Any person wishing to use assisted reproductive techniques using donated sperm cells must indicate in the application:
 
-b.
+- a. how donors are to be recruited and informed about the legal situation (Art. 18 para. 2 of the Act);
+- b. how health risks for the recipient are to be avoided.
 
-The staff have the required professional skills and qualifications.
+<sup>2</sup>
 
-c.
+Any person wishing to supply donated sperm cells must indicate:
 
-The laboratory operates a quality management system that is commensurate
-with the procedures offered and which is based on the standards specified in
-Annex 2.
+- a. what charge will be made to defray expenses;
+- b. how it will be ensured that data is duly recorded in accordance with Article 24 of the Act and Article 17 of this Ordinance.
 
-Amended by No I of the O of 21 June 2017, in force since 1 Sept. 2017
-(AS 2017 3651).
-Amended by No I of the O of 21 June 2017, in force since 1 Sept. 2017
-(AS 2017 3651).
-SR 811.11
-SR 414.20
+<sup>3</sup> Any changes are to be notified to the supervisory authority.
 
-Reproductive Medicine Ordinance
+###### Art. 6[^8] Counselling and care
 
-810.112.2
+<sup>1</sup> Together with the application for a licence to use assisted reproductive techniques, plans must submitted for the provision of social psychological counselling and support, as specified in Article 9 paragraph 2 letter c of the Act.
 
-2 The Federal Department of Home Affairs may update Annex 2 in line with interna-
+<sup>2</sup> Where it is planned to use reproductive techniques with an analysis of the genetic material of reproductive cells or embryos *in vitro* or with the selection of donor sperm cells to prevent the transmission of a serious illness, a proposal with regard to genetic counselling in accordance with Article 6*a* of the Act must be submitted.
 
-tional or technical developments. In consultation with the Federal Department of
-Economic Affairs, Education and Research, it shall make updates that may have the
-effect of being technical barriers to trade.
-Art. 5
+###### Art. 7 Information on scientific staff
 
-Use of donated sperm cells
+<sup>1</sup> The personal data and training certificates of scientific staff must be enclosed with the application for a licence.
 
-1 Any person wishing to use assisted reproductive techniques using donated sperm
+<sup>2</sup> Any changes are to be notified. The supervisory authority may provide for exceptions in the licence.
 
-cells must indicate in the application:
-a.
+## Section 3 Licensing and Supervision
 
-how donors are to be recruited and informed about the legal situation
-(Art. 18 para. 2 of the Act);
+###### Art. 8 Responsibility
 
-b.
+<sup>1</sup> The body responsible for licensing and supervision shall be the department responsible for healthcare in the canton where the activity specified in Article 8 paragraph 1 of the Act is carried out.
 
-how health risks for the recipient are to be avoided.
+<sup>2</sup> The cantons may designate another authority which has the necessary expertise.
 
-2 Any person wishing to supply donated sperm cells must indicate:
+###### Art. 9 Licensing
 
-a.
+<sup>1</sup> The licence to use assisted reproductive techniques may be restricted to certain techniques.
 
-what charge will be made to defray expenses;
+<sup>2</sup> The licence may be granted for a limited term and subject to conditions.
 
-b.
+<sup>3</sup> …[^9]
 
-how it will be ensured that data is duly recorded in accordance with Article 24 of the Act and Article 17 of this Ordinance.
+###### Art. 10[^10] Supervision
 
-3 Any changes are to be notified to the supervisory authority.
+<sup>1</sup> Within a year of granting a licence, the supervisory authority shall arrange for an inspection to be carried out by an expert. Thereafter, an inspection shall be carried out as often as necessary, but at least once every three years.
 
-Art. 68
+<sup>2</sup> The supervisory authority may consult an independent expert.
 
-Counselling and care
+<sup>3</sup> Persons charged with carrying out an inspection shall be granted access at all times to the premises and facilities used to perform the activities concerned.
 
-1 Together with the application for a licence to use assisted reproductive techniques,
+<sup>3</sup> If the laboratory is accredited under the Accreditation and Designation Ordinance of 17 June 1996[^11], the supervisory authority may dispense with all or part of the review of the quality management system.
 
-plans must submitted for the provision of social psychological counselling and
-support, as specified in Article 9 paragraph 2 letter c of the Act.
-2 Where it is planned to use reproductive techniques with an analysis of the genetic
-material of reproductive cells or embryos in vitro or with the selection of donor
-sperm cells to prevent the transmission of a serious illness, a proposal with regard to
-genetic counselling in accordance with Article 6a of the Act must be submitted.
+<sup>4</sup> The Swiss Accreditation Service shall notify the supervisory authority within an appropriate period of accreditations that have been granted or renewed as well as of any that have been suspended or revoked.
 
-Art. 7
+###### Art. 11 and 12[^12]
 
-Information on scientific staff
-
-1 The personal data and training certificates of scientific staff must be enclosed with
-
-the application for a licence.
-2 Any changes are to be notified. The supervisory authority may provide for excep-
-
-tions in the licence.
-
-8
-
-Amended by No I of the O of 21 June 2017, in force since 1 Sept. 2017
-(AS 2017 3651).
-
-3
-
-810.112.2
-
-Medicine and Human Dignity
-
-Section 3
-
-Licensing and Supervision
-
-Art. 8
-
-Responsibility
-
-1 The body responsible for licensing and supervision shall be the department respon-
-
-sible for healthcare in the canton where the activity specified in Article 8 paragraph
-1 of the Act is carried out.
-2 The cantons may designate another authority which has the necessary expertise.
-
-Art. 9
-
-Licensing
-
-1 The licence to use assisted reproductive techniques may be restricted to certain
-
-techniques.
-2 The licence may be granted for a limited term and subject to conditions.
-3 …9
-
-Art. 1010
-
-Supervision
-
-1 Within a year of granting a licence, the supervisory authority shall arrange for an
-
-inspection to be carried out by an expert. Thereafter, an inspection shall be carried
-out as often as necessary, but at least once every three years.
-2 The supervisory authority may consult an independent expert.
-3 Persons charged with carrying out an inspection shall be granted access at all times
-
-to the premises and facilities used to perform the activities concerned.
-3 If the laboratory is accredited under the Accreditation and Designation Ordinance
-
-of 17 June 199611, the supervisory authority may dispense with all or part of the
-review of the quality management system.
-4 The Swiss Accreditation Service shall notify the supervisory authority within an
-
-appropriate period of accreditations that have been granted or renewed as well as of
-any that have been suspended or revoked.
-Art. 11 and 1212
-Art. 13
-
-Expiry
+###### Art. 13 Expiry
 
 The licence shall expire when the licensed activities are discontinued. Discontinuation of activities is to be notified to the supervisory authority.
 
-9
-10
-11
-12
+###### Art. 14 Reporting
 
-4
+<sup>1</sup> Licence holders must submit an annual report on their activities, as specified in Article 11 of the Act, to the supervisory authority by no later than 1 May of the following year.
 
-Repealed by No I of the O of 21 June 2017, with effect from 1 Sept. 2017
-(AS 2017 3651).
-Amended by No I of the O of 21 June 2017, in force since 1 Sept. 2017
-(AS 2017 3651).
-SR 946.512
-Repealed by No I of the O of 21 June 2017, with effect from 1 Sept. 2017
-(AS 2017 3651).
+<sup>2</sup> The supervisory authority shall transmit the anonymised data to the Federal Statistical Office by no later than 1 July of the year in question for evaluation and publication. The data must not include any indication of the centres of reproductive medicine.
 
-Reproductive Medicine Ordinance
+<sup>3</sup> The Federal Statistical Office shall provide the supervisory authorities with a form for standardised data collection. This may also be used for the annual report on activities referred to in paragraph 1.
 
-Art. 14
+###### Art. 14a[^13] Evaluation
 
-810.112.2
+The supervisory authority shall on request send the Federal Office of Public Health the data required for the evaluation in accordance with Article 14*a* paragraph 2 letter c of the Act together with the contact details for licence holders in accordance with Article 8 paragraph 1 of the Act.
 
-Reporting
+# Chapter 2 Data on Biological Origins
 
-1 Licence holders must submit an annual report on their activities, as specified in
+## Section 1 Donor Data Register[^14]
 
-Article 11 of the Act, to the supervisory authority by no later than 1 May of the
-following year.
-2 The supervisory authority shall transmit the anonymised data to the Federal Statis-
+###### Art. 15[^15] Competent authority
 
-tical Office by no later than 1 July of the year in question for evaluation and publication. The data must not include any indication of the centres of reproductive medicine.
-3 The Federal Statistical Office shall provide the supervisory authorities with a form
+<sup>1</sup> The Federal Civil Status Office (Federal Office) shall keep a register for storing the sperm donor data specified in Article 24 of the Act (donor data register).
 
-for standardised data collection. This may also be used for the annual report on
-activities referred to in paragraph 1.
-Art. 14a13
+<sup>2</sup> The Federal Office shall issue processing regulations governing the establishment and management of the donor data register, and defining in particular the structure, procedures and access rights.
 
-Evaluation
+###### Art. 15a[^16] Online management
 
-The supervisory authority shall on request send the Federal Office of Public Health
-the data required for the evaluation in accordance with Article 14a paragraph 2 letter
-c of the Act together with the contact details for licence holders in accordance with
-Article 8 paragraph 1 of the Act.
+<sup>1</sup> The donor data register is kept electronically.
 
-Chapter 2
-Section 1
+<sup>2</sup> The transmitted data are stored in electronic form.
 
-Data on Biological Origins
-Donor Data Register14
+<sup>3</sup>
 
-Art. 1515
+The electronic system for the management of the register and for storing the data must meet the following requirements:
 
-Competent authority
+- a. the long-term existence and quality of the data are guaranteed.
+- b. the data are secured in accordance with recognised standards and the current state of the art;
+- c. the programming and the file format for the data are documented.
 
-1 The Federal Civil Status Office (Federal Office) shall keep a register for storing the
+###### Art. 15b[^17] Structure of the donor data register
 
-sperm donor data specified in Article 24 of the Act (donor data register).
-2 The Federal Office shall issue processing regulations governing the establishment
+<sup>1</sup> The register contains a directory of the sperm donors.
 
-and management of the donor data register, and defining in particular the structure,
-procedures and access rights.
-Art. 15a16
+<sup>2</sup>
 
-Online management
+Each sperm donor file contains the following information:
 
-1 The donor data register is kept electronically.
-2 The transmitted data are stored in electronic form.
-3 The electronic system for the management of the register and for storing the data
+- a. the data transmitted by the attending doctor with the registration form for the sperm donor data (Art. 16 para. 1);
+- b. the results of the medical examinations (Art. 16 para. 1);
+- c. other donor data stored at the request of the sperm donor (Art. 17).
 
-must meet the following requirements:
-13
-14
-15
-16
+###### Art. 16[^18] Transmission of the data to the Federal Office
 
-Inserted by No I of the O of 21 June 2017, in force since 1 Sept. 2017
-(AS 2017 3651).
-Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013
-(AS 2012 6097).
-Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013
-(AS 2012 6097).
-Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013
-(AS 2012 6097).
+<sup>1</sup> The data are transmitted by the attending doctor to the Federal Office in accordance with Articles 24 and 25 of the Act at the same time as the report of the sperm donor data; the form may be transmitted on paper (Art. 16*a*) or electronically (Art. 16*b*); the Federal Office issues the form.
 
-5
+<sup>2</sup> The other data may be transmitted at a time later than that specified in paragraph 1.
 
-810.112.2
+<sup>3</sup>
 
-Medicine and Human Dignity
+The registration form for sperm donor data contains the following data:
 
-a.
+- a.
+  relating to the donor:
+  - 1. name and first name, date of birth and place of birth, place of residence, place of origin or nationality, occupation and education,
+  - 2. date of the sperm donation,
+  - 3. results of the medical examinations,
+  - 4. description of the physical appearance: stature, size, hair colour, eye colour, skin colour, special features;
+- b.
+  relating to the recipient of the sperm donation and her husband:
+  - 1. name and first name, date of birth and place of birth, place of residence, place of origin or nationality,
+  - 2. date of the insemination or the embryo transfer;
+- c. relating to the child, if known by the attending doctor: name and first name, date of birth and place of birth, sex, place of residence; if details of the birth are not known: the probable date of birth;
+- d. relating to the doctor who stored or arranged the sperm donation, where this doctor is not the attending doctor: name and address.
 
-the long-term existence and quality of the data are guaranteed.
+###### Art. 16a[^19] Transmission in paper form
 
-b.
+<sup>1</sup> If the form is completed by hand, it must be completed legibly in block capitals and signed.
 
-the data are secured in accordance with recognised standards and the current
-state of the art;
+<sup>2</sup> If the form is illegible, incomplete, not signed or defective in some other way, the Federal Office may return it to the doctor, giving notice that he or she will be in breach of the obligation under Article 25 of the Act to transmit the data if the noted defects are not rectified.
 
-c.
+<sup>3</sup> Data may be transmitted in accordance with Article 24 of the Act and Article 17 of this Ordinance by registered post or by private courier.
 
-the programming and the file format for the data are documented.
+###### Art. 16b[^20] Transmission in electronic form
 
-Art. 15b17
+<sup>1</sup> The Federal Office may request doctors who wish to transmit the data electronically that they register with a recognised platform for the secure service in accordance with Article 2 the Ordinance of 18 June 2010[^21] on Electronic Service in Civil and Criminal Proceedings and Debt Enforcement and Bankruptcy Procedures.
 
-Structure of the donor data register
+<sup>2</sup> The doctors shall use the electronic form provided by the Federal Office on its website, on the secure service platform or by post.
 
-1 The register contains a directory of the sperm donors.
-2 Each sperm donor file contains the following information:
+<sup>3</sup> The form must bear a qualified electronic signature in accordance with Article 2 of the Federal Act of 18 March 2016[^22] on Electronic Signatures.[^23]
 
-a.
+<sup>4</sup> A certified electronic signature is not required if identification of the sender and the integrity of the transmission is guaranteed in some other suitable way.
 
-the data transmitted by the attending doctor with the registration form for the
-sperm donor data (Art. 16 para. 1);
+<sup>5</sup> The result of the medical examinations is transmitted to the Federal Office in PDF/A format.
 
-b.
+<sup>6</sup> The doctors shall send documents that are not electronically transmitted by registered post or by private courier to the Federal Office.
 
-the results of the medical examinations (Art. 16 para. 1);
+<sup>7</sup> The electronic files shall be transmitted to the electronic postal address of the Federal Office and encrypted using its public key.
 
-c.
+<sup>8</sup> Registration with the secure service platform is deemed to be consent to the Federal Office serving documents electronically. Consent may be revoked at any time.
 
-other donor data stored at the request of the sperm donor (Art. 17).
+<sup>9</sup> The principles relating to the detection and rectification of defects in forms transmitted on paper (Art. 16*a* para. 2) apply mutatis mutandis.
 
-Art. 1618
+###### Art. 17 Storage of additional donor data
 
-Transmission of the data to the Federal Office
+At the request of the sperm donor, additional donor data, in particular photographs of the donor, shall be stored as well as the data specified in Article 24 of the Act.
 
-1 The data are transmitted by the attending doctor to the Federal Office in accord-
+###### Art. 18[^24] Updating of stored data
 
-ance with Articles 24 and 25 of the Act at the same time as the report of the sperm
-donor data; the form may be transmitted on paper (Art. 16a) or electronically (Art.
-16b); the Federal Office issues the form.
-2 The other data may be transmitted at a time later than that specified in paragraph 1.
-3 The registration form for sperm donor data contains the following data:
+At the request of the treated couple, the data held in the donor data register shall be updated. The couple shall provide the information required for this purpose.
 
-17
-18
+###### Art. 19[^25] Security of stored data
 
-6
+<sup>1</sup> The Federal Office shall ensure that the data in the donor data register and the data in accordance with Article 15*b* paragraph 2 are securely stored in accordance with the principles of data protection legislation.
 
-a.
+<sup>2</sup> In particular, it shall ensure protection against fire, water, theft and unauthorised processing of the data.
 
-relating to the donor:
-1. name and first name, date of birth and place of birth, place of residence,
-place of origin or nationality, occupation and education,
-2. date of the sperm donation,
-3. results of the medical examinations,
-4. description of the physical appearance: stature, size, hair colour, eye
-colour, skin colour, special features;
+###### Art. 19a[^26] Electronic data carriers
 
-b.
+<sup>1</sup> The files transmitted in paper form shall be digitalised and stored in electronic form. Following digitalisation, the paper copies shall be destroyed.
 
-relating to the recipient of the sperm donation and her husband:
-1. name and first name, date of birth and place of birth, place of residence,
-place of origin or nationality,
-2. date of the insemination or the embryo transfer;
+<sup>2</sup> The Federal Office may delegate these duties to an external agency, which undertakes in terms of a written agreement to record all the data electronically, treat it as confidential and guarantee its security. Article 10*a* of the Federal Act of 19 June 1992[^27] on Data Protection applies mutatis mutandis.
 
-c.
+<sup>3</sup> The Federal Office shall confirm on request that the digitalised documents correspond to their originals in paper form
 
-relating to the child, if known by the attending doctor: name and first name,
-date of birth and place of birth, sex, place of residence; if details of the birth
-are not known: the probable date of birth;
+###### Art. 20[^28] Archiving and destruction of the data
 
-Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013
-(AS 2012 6097).
-Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2012
-(AS 2012 6097).
+<sup>1</sup> On expiry of the retention period of 80 years (Art. 26 of the Act), the data in the donor data register and the data under Article 15*b* paragraph 2 shall be offered to the Federal Archives for archiving.
 
-Reproductive Medicine Ordinance
+<sup>2</sup> The data regarded by the Federal Archives as not worthy of archiving shall be destroyed.
 
-d.
+## Section 2 Procedure for Disclosure of Information
 
-810.112.2
+###### Art. 21 Request for information
 
-relating to the doctor who stored or arranged the sperm donation, where this
-doctor is not the attending doctor: name and address.
+<sup>1</sup> The child must submit to the Federal Office a written request for information in accordance with Article 27 paragraph 1 or 2, specifying the mother’s personal data.
 
-Art. 16a19
+<sup>2</sup> The child must provide evidence of his or her identity in the form of a copy of a passport, identity card or an equivalent identity document and demonstrate that the requirements specified in Article 27 paragraph 1 or 2 of the Act are met.[^29]
 
-Transmission in paper form
+<sup>3</sup> If the child is evidently incapable of acting on his or her own behalf, the Federal Office may request him or her to enlist a representative.[^30]
 
-1 If the form is completed by hand, it must be completed legibly in block capitals
+###### Art. 22 Notification of the sperm donor
 
-and signed.
-2 If the form is illegible, incomplete, not signed or defective in some other way, the
+<sup>1</sup> If the child fulfils the requirements specified in Article 27 paragraph 1 or 2 of the Act and requests information on the personal data of the sperm donor, the Federal Office shall ascertain the latter’s current address. In doing so, the Federal Office shall as far as possible avoid indicating the purpose of the inquiry.
 
-Federal Office may return it to the doctor, giving notice that he or she will be in
-breach of the obligation under Article 25 of the Act to transmit the data if the noted
-defects are not rectified.
-3 Data may be transmitted in accordance with Article 24 of the Act and Article 17 of
+<sup>2</sup> Federal, cantonal and communal authorities that can provide the relevant information are obliged to assist the Federal Office at its request.
 
-this Ordinance by registered post or by private courier.
-Art. 16b20
+<sup>3</sup> The Federal Office shall inform the sperm donor of the fact that his personal data are to be disclosed to the child. It shall grant him an appropriate period to express his wishes concerning personal contact with the child.
 
-Transmission in electronic form
+###### Art. 23[^31] Provision of information to the child
 
-1 The Federal Office may request doctors who wish to transmit the data electronical-
+<sup>1</sup>
 
-ly that they register with a recognised platform for the secure service in accordance
-with Article 2 the Ordinance of 18 June 201021 on Electronic Service in Civil and
-Criminal Proceedings and Debt Enforcement and Bankruptcy Procedures.
-2 The doctors shall use the electronic form provided by the Federal Office on its
+If the requirements of Article 27 paragraph 1 or 2 of the Act are met, the child may choose whether to be provided information:
 
-website, on the secure service platform or by post.
-3 The form must bear a qualified electronic signature in accordance with Article 2 of
+- a. by communication by post;
+- b. by a doctor, a person trained in social psychology, or a specialist organisation of the child’s choice.
 
-the Federal Act of 18 March 201622 on Electronic Signatures.23
-4 A certified electronic signature is not required if identification of the sender and
+<sup>2</sup> The personal details of the sperm donor shall be provided to the child in a written report.
 
-the integrity of the transmission is guaranteed in some other suitable way.
-5 The result of the medical examinations is transmitted to the Federal Office in
+<sup>3</sup> If the requirement in Article 27 paragraph 1 of the Act is not met, the Office shall inform the child in writing that he or she is not yet entitled to be provided with information.
 
-PDF/A format.
-6 The doctors shall send documents that are not electronically transmitted by regis-
+<sup>4</sup> If the requirement in Article 27 paragraph 2 of the Act is not met, the Office shall inform the child in writing that he or she has no legitimate interest and, provided the requirement in Article 27 paragraph 1 of the Act is met, that he or she may choose how information is provided in accordance with paragraph 1.
 
-tered post or by private courier to the Federal Office.
-7 The electronic files shall be transmitted to the electronic postal address of the
+<sup>5</sup> The Office shall notify the child if the donor could not be found or could not be reliably identified, failed to answer or declined any personal contact.
 
-Federal Office and encrypted using its public key.
-8 Registration with the secure service platform is deemed to be consent to the Feder-
+<sup>6</sup> It shall advise the child with regard to the counselling options available.
 
-al Office serving documents electronically. Consent may be revoked at any time.
-9 The principles relating to the detection and rectification of defects in forms trans-
+###### Art. 24[^32]
 
-mitted on paper (Art. 16a para. 2) apply mutatis mutandis.
-19
-20
-21
-22
-23
+###### Art. 25 Data protection
 
-Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2012
-(AS 2012 6097).
-Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013
-(AS 2012 6097).
-SR 272.1
-SR 943.03
-Amended by Annex No II 8 of the O of 23 Nov. 2016 on Electronic Signatures, in force
-since 1 Jan. 2017 (AS 2016 4667).
+<sup>1</sup> In any contacts with the sperm donor or with the child, strict confidentiality shall be observed by the persons and authorities concerned.
 
-7
+<sup>2</sup> Before any contacts with the sperm donor, his identity must be securely established.
 
-810.112.2
-Art. 17
+###### Art. 26 Charges
 
-Medicine and Human Dignity
+The charges and expenses in the disclosure procedure shall be based on the Ordinance of 27 October 1999[^33] on Civil Status Fees.
 
-Storage of additional donor data
+# Chapter 3 Final provisions
 
-At the request of the sperm donor, additional donor data, in particular photographs
-of the donor, shall be stored as well as the data specified in Article 24 of the Act.
-Art. 1824
+###### Art. 27 Amendment of existing legislation
 
-Updating of stored data
+…[^34]
 
-At the request of the treated couple, the data held in the donor data register shall be
-updated. The couple shall provide the information required for this purpose.
-Art. 1925
+###### Art. 28[^35] Transitional provisions to the Amendment of 21 June 2017
 
-Security of stored data
+<sup>1</sup> Licence holders under Article 8 paragraph 1 letter a of the Act who are already using reproductive techniques when the Amendment of 21 June 2017 comes into force and who wish to continue with such activities must submit an application to the supervisory authority within three years containing proof that they meet the requirements under Article 4 paragraph 1 hereof. They may continue their activities until the decision of the supervisory authority takes full effect.
 
-1 The Federal Office shall ensure that the data in the donor data register and the data
+<sup>2</sup> Licence holders under Article 8 paragraph 1 letter a of the Act who are already using reproductive techniques with analyses of genetic material from reproductive cells when the Amendment of 21 June 2017 comes into force and who wish to continue with such activities must submit an application to the supervisory authority within three years containing proof that they meet the requirements under Article 9 paragraph 3 of the Act and Articles 4 paragraph 1 and 6 paragraph 2 hereof. They may continue their activities until the decision of the supervisory authority takes full effect.
 
-in accordance with Article 15b paragraph 2 are securely stored in accordance with
-the principles of data protection legislation.
-2 In particular, it shall ensure protection against fire, water, theft and unauthorised
-
-processing of the data.
-Art. 19a26
-
-Electronic data carriers
-
-1 The files transmitted in paper form shall be digitalised and stored in electronic
-
-form. Following digitalisation, the paper copies shall be destroyed.
-2 The Federal Office may delegate these duties to an external agency, which under-
-
-takes in terms of a written agreement to record all the data electronically, treat it as
-confidential and guarantee its security. Article 10a of the Federal Act of 19 June
-199227 on Data Protection applies mutatis mutandis.
-3 The Federal Office shall confirm on request that the digitalised documents corre-
-
-spond to their originals in paper form
-Art. 2028
-
-Archiving and destruction of the data
-
-1 On expiry of the retention period of 80 years (Art. 26 of the Act), the data in the
-
-donor data register and the data under Article 15b paragraph 2 shall be offered to the
-Federal Archives for archiving.
-2 The data regarded by the Federal Archives as not worthy of archiving shall be
-
-destroyed.
-
-24
-25
-26
-27
-28
-
-8
-
-Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013
-(AS 2012 6097).
-Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013
-(AS 2012 6097).
-Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013
-(AS 2012 6097).
-SR 235.1
-Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2012
-(AS 2012 6097).
-
-Reproductive Medicine Ordinance
-
-Section 2
-
-Procedure for Disclosure of Information
-
-Art. 21
-
-Request for information
-
-810.112.2
-
-1 The child must submit to the Federal Office a written request for information in
-
-accordance with Article 27 paragraph 1 or 2, specifying the mother’s personal data.
-2 The child must provide evidence of his or her identity and demonstrate that the
-
-requirements specified in Article 27 paragraph 1 or 2 of the Act are fulfilled.
-3 If the child is evidently incapable of acting on his or her own behalf, the Federal
-
-Office may request him or her to enlist a representative. If the child fails to comply
-within the specified period, the Federal Office shall appoint a representative.
-Art. 22
-
-Notification of the sperm donor
-
-1 If the child fulfils the requirements specified in Article 27 paragraph 1 or 2 of the
-
-Act and requests information on the personal data of the sperm donor, the Federal
-Office shall ascertain the latter’s current address. In doing so, the Federal Office
-shall as far as possible avoid indicating the purpose of the inquiry.
-2 Federal, cantonal and communal authorities that can provide the relevant infor-
-
-mation are obliged to assist the Federal Office at its request.
-3 The Federal Office shall inform the sperm donor of the fact that his personal data
-
-are to be disclosed to the child. It shall grant him an appropriate period to express his
-wishes concerning personal contact with the child.
-Art. 23
-
-Disclosure of the sperm donor’s personal data to the child
-
-1 The Federal Office shall instruct the child to appear in person and, having checked
-
-his or her identity, shall present him or her with a written report containing the
-sperm donor’s personal data. If possible, the disclosure shall be undertaken in the
-presence of a person trained in social psychology.
-2 In exceptional cases, particularly if the child is unable to appear at the Federal
-
-Office in person for health reasons, a different form of disclosure may be chosen.
-Art. 24
-
-Rejection of a request
-
-1 If the donor data register does not contain any data relating to the child or if the
-
-requirements specified in Article 27 paragraph 1 or 2 of the Act are not fulfilled, the
-Federal Office shall immediately notify the child accordingly.29
-2 The Federal Office shall inform the child of his or her right to request a decision
-
-against which an appeal may be filed.
-
-29
-
-Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013
-(AS 2012 6097).
-
-9
-
-810.112.2
-Art. 25
-
-Medicine and Human Dignity
-
-Data protection
-
-1 In any contacts with the sperm donor or with the child, strict confidentiality shall
-
-be observed by the persons and authorities concerned.
-2 Before any contacts with the sperm donor, his identity must be securely estab-
-
-lished.
-Art. 26
-
-Charges
-
-The charges and expenses in the disclosure procedure shall be based on the Ordinance of 27 October 199930 on Civil Status Fees.
-
-Chapter 3
-
-Final provisions
-
-Art. 27
-
-Amendment of existing legislation
-
-…31
-Art. 2832
-
-Transitional provisions to the Amendment of 21 June 2017
-
-1 Licence holders under Article 8 paragraph 1 letter a of the Act who are already
-
-using reproductive techniques when the Amendment of 21 June 2017 comes into
-force and who wish to continue with such activities must submit an application to
-the supervisory authority within three years containing proof that they meet the
-requirements under Article 4 paragraph 1 hereof. They may continue their activities
-until the decision of the supervisory authority takes full effect.
-2 Licence holders under Article 8 paragraph 1 letter a of the Act who are already
-
-using reproductive techniques with analyses of genetic material from reproductive
-cells when the Amendment of 21 June 2017 comes into force and who wish to
-continue with such activities must submit an application to the supervisory authority
-within three years containing proof that they meet the requirements under Article 9
-paragraph 3 of the Act and Articles 4 paragraph 1 and 6 paragraph 2 hereof. They
-may continue their activities until the decision of the supervisory authority takes full
-effect.
-Art. 29
-
-Commencement
+###### Art. 29 Commencement
 
 This Ordinance comes into force on 1 January 2001.
 
-30
-31
-32
+Annex 1
 
-10
+Annex 2
 
-SR 172.042.110
-The amendments may be consulted under AS 2000 3068.
-Amended by No I of the O of 21 June 2017, in force since 1 Sept. 2017
-(AS 2017 3651).
-
-Reproductive Medicine Ordinance
-
-810.112.2
-Annex 133
-
-33
-
-Originally: Annex. Repealed by No II of the O of 31 Oct. 2012, with effect from
-1 Jan. 2013 (AS 2012 6097).
-
-11
-
-810.112.2
-
-Medicine and Human Dignity
-
-Annex 234
 (Art. 4 para. 1 let. c)
 
-Quality management system
-European Standard ISO/IEC 17025:2005 (General Requirements for the Competence of Testing and Calibration Laboratories) or ISO 15189:2012 (Medical Laboratories – Requirements for Quality and Competence)35.
+# Quality management system
 
-34
-35
+European Standard ISO/IEC 17025:2005 (General Requirements for the Competence of Testing and Calibration Laboratories) or ISO 15189:2012 (Medical Laboratories – Requirements for Quality and Competence)[^36].
 
-12
-
-Inserted by No II of the O of 21 June 2017, in force since 1 Sept. 2017
-(AS 2017 3651).
-The standards may be inspected at the Federal Office of Public Health, Schwarzenburgstrasse 157, 3003 Bern, or obtained from the Swiss Information Centre for Technical
-Rules (switec), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
+[^1]: SR 810.11
+[^2]: Amended by No I of the O of 21 June 2017, in force since 1 Sept. 2017 (AS 2017 3651).
+[^3]: Amended by No I of the O of 21 June 2017, in force since 1 Sept. 2017 (AS 2017 3651).
+[^4]: Amended by No I of the O of 21 June 2017, in force since 1 Sept. 2017 (AS 2017 3651).
+[^5]: Amended by No I of the O of 21 June 2017, in force since 1 Sept. 2017 (AS 2017 3651).
+[^6]: SR 811.11
+[^7]: SR 414.20
+[^8]: Amended by No I of the O of 21 June 2017, in force since 1 Sept. 2017 (AS 2017 3651).
+[^9]: Repealed by No I of the O of 21 June 2017, with effect from 1 Sept. 2017 (AS 2017 3651).
+[^10]: Amended by No I of the O of 21 June 2017, in force since 1 Sept. 2017 (AS 2017 3651).
+[^11]: SR 946.512
+[^12]: Repealed by No I of the O of 21 June 2017, with effect from 1 Sept. 2017 (AS 2017 3651).
+[^13]: Inserted by No I of the O of 21 June 2017, in force since 1 Sept. 2017 (AS 2017 3651).
+[^14]: Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6097).
+[^15]: Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6097).
+[^16]: Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6097).
+[^17]: Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6097).
+[^18]: Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2012 (AS 2012 6097).
+[^19]: Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2012 (AS 2012 6097).
+[^20]: Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6097).
+[^21]: SR 272.1
+[^22]: SR 943.03
+[^23]: Amended by Annex No II 8 of the O of 23 Nov. 2016 on Electronic Signatures, in force since 1 Jan. 2017 (AS 2016 4667).
+[^24]: Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6097).
+[^25]: Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6097).
+[^26]: Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6097).
+[^27]: SR 235.1
+[^28]: Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2012 (AS 2012 6097).
+[^29]: Amended by No I of the O of 14 Nov. 2018, in force since 1 Jan. 2019 (AS 2018 4681).
+[^30]: Amended by No I of the O of 14 Nov. 2018, in force since 1 Jan. 2019 (AS 2018 4681).
+[^31]: Amended by No I of the O of 14 Nov. 2018, in force since 1 Jan. 2019 (AS 2018 4681).
+[^32]: Repealed by No I of the O of 14 Nov. 2018, with effect from 1 Jan. 2019 (AS 2018 4681).
+[^33]: SR 172.042.110
+[^34]: The amendments may be consulted under AS 2000 3068.
+[^35]: Amended by No I of the O of 21 June 2017, in force since 1 Sept. 2017 (AS 2017 3651).
+[^36]: The standards may be inspected at the Federal Office of Public Health, Schwarzenburgstrasse 157, 3003 Bern, or obtained from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
