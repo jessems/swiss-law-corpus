@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "836.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/95654/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/95656/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18906"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Loi
 d'application de la loi fédérale sur les
 allocations familiales
 (LALAFam)
-du 11.09.2008 (état 01.01.2013)
+du 11.09.2008 (état 01.01.2019)
 
 Le Grand Conseil du canton du Valais
 vu les articles 31 alinéa 3 et 42 alinéa 2 de la Constitution cantonale;
@@ -91,21 +91,36 @@ Les allocations familiales sont des prestations en espèces, uniques ou périodi
 
 2
 
-Les allocations familiales prévues dans la présente loi comprennent:
+Les allocations familiales prévues dans la présente loi comprennent: *
 
 a)
 b)
 c)
 d)
-e)
-f)
+e) *
+f) *
 
 l'allocation de naissance;
 l'allocation d'adoption;
 l'allocation pour enfant;
 l'allocation de formation professionnelle;
-le supplément d'allocations à partir du troisième enfant;
-l'allocation de ménage du Fonds cantonal pour la famille.
+le supplément d'allocations à partir du troisième enfant.
+…
+
+Les prestations du Fonds cantonal pour la famille prévues dans la présente loi comprennent: *
+3
+
+a)
+b)
+2
+
+l'allocation de ménage;
+l’aide unique pour enfant malade ou accidenté;
+
+836.1
+c)
+
+l’allocation de naissance ou d’adoption pour personnes au chômage.
 
 Art. 5
 
@@ -114,9 +129,6 @@ Allocation de naissance
 L'allocation de naissance est une prestation unique accordée pour un enfant aux conditions de l'article 2 OAFam.
 1
 
-2
-
-836.1
 L'allocation de naissance est de 2'000 francs. En cas de naissance multiple, l'allocation par enfant est de 3'000 francs.
 2
 
@@ -169,6 +181,9 @@ professionnelle, versé à partir du troisième enfant ayant droit, est destiné
 aux familles nombreuses. Il est intégré à l'allocation pour enfant ou à l'allocation de formation professionnelle en fonction du rang de l'enfant.
 1
 
+3
+
+836.1
 L’ordonnance règle les situations particulières des familles recomposées
 qui vivent dans un même ménage en Valais et dont les droits des enfants
 découlant de la présente loi ne sont pas rattachés à un seul allocataire. *
@@ -178,12 +193,9 @@ Le supplément à l'allocation versé à partir du troisième enfant ayant droit
 s'élève à 100 francs par mois.
 2
 
-3
-
-836.1
 Art. 10
 
-Allocation de ménage du Fonds cantonal pour la famille
+Prestations du Fonds cantonal pour la famille *
 
 L'allocation de ménage du Fonds cantonal pour la famille est une prestation versée une fois par année en décembre aux familles avec des revenus
 modestes domiciliées dans le canton, avec charge d'enfant.
@@ -192,6 +204,23 @@ modestes domiciliées dans le canton, avec charge d'enfant.
 2
 
 L'allocation de ménage s'élève à 1'350 francs.
+
+L'aide unique pour enfant malade ou accidenté est une prestation unique
+destinée à soutenir les familles confrontées à des soins ou à un traitement
+hospitalier de longue durée d'un enfant. *
+3
+
+L'aide unique pour enfant malade ou accidenté est allouée sous la forme
+d'un montant variable couvrant les frais supplémentaires et la perte de revenu. Elle est fixée en fonction de la situation financière de la famille requérante. *
+4
+
+L'allocation de naissance ou d'adoption pour personnes au chômage est
+une prestation unique pour un enfant dont aucun parent ne peut faire valoir
+de droit à une allocation selon les articles 5 alinéa 1 et 6 alinéa 1. *
+5
+
+L'allocation de naissance ou d'adoption pour personnes au chômage correspond aux montants définis aux articles 5 alinéa 2 et 6 alinéa 2. *
+6
 
 Art. 11
 
@@ -213,10 +242,13 @@ Conseil fédéral, tel que prévu à l'article 5 alinéa 3 LAFam.
 Art. 13
 1
 
+4
+
 Cumul - Concours de droit - Contribution d'entretien
 
 Les articles correspondants de la LAFam sont applicables.
 
+836.1
 Art. 14
 
 Avance des allocations familiales
@@ -240,9 +272,6 @@ ces prestations pour son entretien ou celui des personnes dont il a la
 charge, ou s'il est établi qu'il n'est pas en mesure de les utiliser à cet effet.
 4
 
-4
-
-836.1
 2 Régimes d'allocations familiales
 2.1 Salariés exerçant une activité non agricole
 Art. 15
@@ -269,10 +298,6 @@ b)
 c)
 d)
 e)
-f)
-
-g)
-h)
 
 être gérées de façon totalement indépendante des associations fondatrices et des autres tâches qui leur sont confiées;
 verser les allocations et percevoir les contributions prévues par la
@@ -280,6 +305,15 @@ présente loi;
 participer au financement du Fonds pour la famille;
 percevoir la contribution au Fonds pour la formation professionnelle;
 participer au Fonds de surcompensation;
+
+5
+
+836.1
+f)
+
+g)
+h)
+
 tenir une comptabilité séparée pour les allocations versées selon la
 législation valaisanne, attestée comme exacte par l'organe de révision;
 disposer des réserves légales suffisantes pour garantir le versement
@@ -296,9 +330,6 @@ Les caisses d'allocations familiales professionnelles et interprofessionnelles s
 En règle générale, une seule caisse professionnelle ou interprofessionnelle peut être reconnue pour la même profession.
 2
 
-5
-
-836.1
 Le Conseil d'Etat peut cependant reconnaître une caisse intéressant la
 même profession dans chacune des régions linguistiques du canton.
 3
@@ -330,6 +361,9 @@ Le Conseil d'Etat établit une décision de reconnaissance valable aussi
 longtemps que les conditions sont remplies.
 2
 
+6
+
+836.1
 Art. 18
 
 Retrait de la reconnaissance
@@ -355,9 +389,6 @@ Le Conseil d'Etat établit une décision constatant que la caisse s'est annoncé
 aussi longtemps que la situation reste inchangée
 2
 
-6
-
-836.1
 Les caisses d'allocations familiales gérées par des caisses AVS sont ouvertes uniquement aux employeurs affiliés à l'AVS.
 3
 
@@ -385,6 +416,9 @@ de l'article 17 alinéa 1 de la LAFam est la Caisse Interprofessionnelle Valaisa
 Sion. *
 1
 
+7
+
+836.1
 La caisse cantonale a un rôle supplétif. Elle affilie prioritairement l'administration cantonale et les institutions cantonales de droit public, ainsi que les
 membres ne pouvant adhérer à une caisse d'allocations familiales reconnue créée par une association professionnelle ou interprofessionnelle. *
 2
@@ -401,9 +435,6 @@ Pour le surplus, la caisse cantonale doit faire approuver ses statuts par le
 Conseil d'Etat, satisfaire à toutes les conditions énoncées à l'article 15 alinéa 2 LALAFam et offrir la garantie d'une saine gestion. *
 4
 
-7
-
-836.1
 Art. 22
 
 Fusion et dissolution des caisses
@@ -435,6 +466,9 @@ Tout employeur non affilié ou dont l'affiliation n'est pas admise par le Servic
 une caisse en vertu de l'alinéa 1.
 3
 
+8
+
+836.1
 Si l'employeur n'obtempère pas, le Service cantonal peut établir une décision d'affiliation d'office auprès d'une des caisses appropriées.
 4
 
@@ -461,9 +495,6 @@ la caisse d'allocations familiales reconnue pour sa profession ou à la caisse
 d'allocations familiales gérée par sa caisse AVS.
 4
 
-8
-
-836.1
 Art. 25
 
 Contributions
@@ -496,6 +527,9 @@ Les frais d'administration des caisses, compris dans le taux de contribution, ne
 La contribution au Fonds pour la famille est prélevée en plus des contributions selon l'alinéa 2.
 7
 
+9
+
+836.1
 Les caisses sont habilitées à encaisser en sus la contribution de formation
 à prélever auprès des employeurs pour le Fonds cantonal en faveur de la
 formation professionnelle.
@@ -522,9 +556,6 @@ Fonds de réserve
 Le fonds de réserve légal doit correspondre aux normes fixées par l'OAFam.
 1
 
-9
-
-836.1
 Si le fonds de réserve légal excède le maximum prévu par l'OAFam, les
 caisses doivent abaisser le taux de contribution des employeurs.
 2
@@ -554,6 +585,9 @@ caisses AVS les rapports des contrôles d'employeur, en s'acquittant d'une
 indemnité à convenir avec elles.
 2
 
+10
+
+836.1
 Art. 29
 
 Révision des caisses
@@ -574,9 +608,6 @@ Les modalités d’organisation concernant les caisses d’allocations familiale
 activité non agricole.
 1
 
-10
-
-836.1
 Art. 31 *
 
 Contributions
@@ -604,6 +635,9 @@ Les articles 4 à 14 sont applicables en matière d’allocations.
 
 Les concours de droit sont réglés à l’article 7 alinéa 1 LAFam.
 
+11
+
+836.1
 2.3 Travailleurs agricoles
 Art. 32
 
@@ -636,9 +670,6 @@ La couverture financière y compris les frais de gestion est assurée par le
 canton.
 1
 
-11
-
-836.1
 Art. 34
 
 Gestion
@@ -667,6 +698,9 @@ L'ordonnance définit les notions d'exploitant agricole, d'activité principale
 et indépendante.
 2
 
+12
+
+836.1
 Art. 36
 
 Allocations complémentaires
@@ -692,22 +726,19 @@ de la présente loi.
 Art. 37
 1
 
+Couverture financière
+
 La couverture financière y compris des frais de gestion est assurée:
 
 a)
 b)
 c)
 
-12
-
-Couverture financière
-
 par les contributions des personnes assujetties d'au maximum 25
 pour cent de la cotisation due au titre de l'AVS;
 par la subvention du canton destinée à couvrir les dépenses non couvertes par les contributions des personnes assujetties;
 par les revenus de la fortune de la caisse.
 
-836.1
 Art. 38
 
 Réserve de la loi sur les subventions
@@ -734,6 +765,9 @@ le règlement concernant la Caisse de compensation du canton du Valais et
 les agences locales AVS.
 3
 
+13
+
+836.1
 La Caisse AFI doit encaisser les contributions et verser les allocations aux
 agriculteurs indépendants.
 4
@@ -756,9 +790,6 @@ Les réserves doivent être placées de telle façon que les caisses puissent
 verser en tout temps les allocations familiales dues.
 4
 
-13
-
-836.1
 2.5 Personnes sans et à faible activité lucrative
 Art. 41
 
@@ -780,6 +811,9 @@ durée maximale de 720 jours depuis la fin du droit aux allocations comme
 salariés. *
 4
 
+14
+
+836.1
 Art. 42
 
 Couverture financière
@@ -807,20 +841,17 @@ placé sous la surveillance du canton dont le fonctionnement fait l'objet de
 l'ordonnance.
 1
 
-14
-
-836.1
-Le fonds a pour but d'octroyer une aide sociale sous la forme d'une allocation de ménage aux personnes seules ou couples de revenu modeste
-avec charge d'enfants, domiciliés dans le canton.
+Le fonds a pour but d'octroyer des prestations sociales sous la forme d'allocations et d'aides uniques aux personnes seules ou couples avec charge
+d'enfant, domiciliés dans le canton. *
 2
 
 Art. 45
 
-Bénéficiaires
+Allocation de ménage *
 
-Peuvent bénéficier de l'allocation du fonds les personnes seules ou les
+Peuvent bénéficier de l'allocation de ménage les personnes seules ou les
 couples avec charge d'enfant, domiciliés dans le canton, dont le revenu ne
-dépasse pas les limites fixées par le Conseil d'Etat.
+dépasse pas les limites fixées par le Conseil d'Etat. *
 1
 
 Le calcul du revenu déterminant correspond à celui utilisé dans le cadre
@@ -830,6 +861,34 @@ de la réduction individuelle des primes de l'assurance-maladie de base.
 Les limites fixées par le Conseil d'Etat correspondent à un pourcentage
 de celles utilisées dans la réduction individuelle des primes de l'assurancemaladie de base.
 3
+
+15
+
+836.1
+Art. 45a * Aide unique pour enfant malade ou accidenté
+Une aide unique est accordée aux familles domiciliées dans le canton,
+aux conditions suivantes: la présence d'un parent est requise auprès d'un
+enfant malade ou accidenté et s'il en résulte une diminution de revenu ou
+des frais supplémentaires.
+1
+
+Le Conseil d'Etat fixe les modalités dans l'ordonnance, notamment la limite d'âge de l'enfant, la durée des soins, la diminution de revenu ou les
+frais supplémentaires pris en considération, les conditions de renouvellement de l'aide ainsi que la limite de revenu de la famille.
+2
+
+Art. 45b * Allocation de naissance ou d'adoption pour personnes au chômage
+1
+
+Une allocation est accordée aux conditions suivantes:
+
+a)
+
+b)
+
+l'enfant donne droit au supplément pour enfant selon la loi fédérale
+sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (LACI);
+pour ce même enfant, aucune autre personne ne peut faire valoir de
+droit à une allocation de naissance ou d'adoption.
 
 Art. 46
 1
@@ -857,6 +916,9 @@ Fonds de réserve
 Le fonds de réserve légal doit correspondre aux normes fixées dans l'OAFam.
 1
 
+16
+
+836.1
 Art. 48
 
 Gestion
@@ -865,9 +927,11 @@ La gestion du fonds est confiée à la Caisse de compensation du canton
 du Valais qui est indemnisée pour cette tâche déléguée.
 1
 
-15
+Art. 48a * Indemnisation des caisses d'allocations familiales
+Les caisses d'allocations familiales actives dans le canton percevant les
+contributions du Fonds pour la famille auprès des employeurs et des indépendants sont indemnisées pour cette tâche.
+1
 
-836.1
 4 Fonds de surcompensation
 Art. 49
 
@@ -902,6 +966,9 @@ et le taux moyen de toutes les caisses, multipliée par la somme de ses salaires
 
 Le Conseil d'Etat fixe les modalités dans l'ordonnance.
 
+17
+
+836.1
 Art. 50
 
 Gestion
@@ -919,13 +986,6 @@ Le Service cantonal des allocations familiales assume les tâches suivantes:
 1
 
 a)
-
-16
-
-contrôler que toutes les personnes ou employeurs assujettis à la loi
-sont affiliés à une caisse d'allocations familiales;
-
-836.1
 b)
 c)
 d)
@@ -938,6 +998,8 @@ h)
 
 i)
 
+contrôler que toutes les personnes ou employeurs assujettis à la loi
+sont affiliés à une caisse d'allocations familiales;
 régler les problèmes d'affiliation entre les caisses d'allocations familiales;
 procéder aux affiliations d'office;
 informer régulièrement les caisses d'allocations familiales de l'évolution de la législation et de la jurisprudence;
@@ -960,6 +1022,9 @@ Caisse de compensation du canton du Valais qui est indemnisée pour cette
 tâche déléguée.
 1
 
+18
+
+836.1
 6 Dispositions diverses
 Art. 53
 
@@ -975,9 +1040,6 @@ quatre représentants des employeurs et un représentant du canton qui en
 assume la présidence.
 2
 
-17
-
-836.1
 Art. 54
 
 Prescription
@@ -1002,6 +1064,10 @@ familiales concernant un litige sur l'affiliation ou sur un conflit entre caisse
 peuvent faire l'objet d'un recours auprès du Tribunal cantonal.
 2
 
+Les décisions du Fonds pour la famille pour les aides uniques pour enfants malade ou accidenté peuvent faire l'objet d'une opposition auprès du
+Conseil de surveillance selon l'article 53. Les décisions du Conseil de surveillance selon l'article 53 peuvent faire l'objet d'un recours auprès du Tribunal cantonal. *
+3
+
 Art. 56
 
 Réparation de dommage
@@ -1010,6 +1076,9 @@ Conformément à la LAFam, les caisses d'allocations familiales peuvent
 exercer des procédures en réparation de dommage à l'encontre des employeurs au sens de la LAVS.
 1
 
+19
+
+836.1
 Art. 57
 
 Exonération fiscale
@@ -1028,9 +1097,6 @@ pour la famille du 20 mai 1949 et la loi sur les allocations familiales aux
 agriculteurs indépendants du 6 février 1958 sont abrogées.
 1
 
-18
-
-836.1
 Art. 59
 
 Dispositions transitoires
@@ -1069,6 +1135,9 @@ La loi fixant le traitement des autorités judiciaires du 28 mai 1980 est modifi
 La loi concernant le traitement du personnel enseignant des écoles primaires, du cycle d'orientation et des écoles secondaires du deuxième degré du 12 novembre 1982 est modifiée.
 5
 
+20
+
+836.1
 La loi fixant le traitement du personnel des écoles de formation professionnelle supérieure du 17 novembre 1988 est modifiée.
 6
 
@@ -1088,7 +1157,7 @@ La présente loi est soumise au référendum facultatif.
 
 Le Conseil d'Etat arrête la date d'entrée en vigueur de la présente loi.
 
-19
+21
 
 836.1
 
@@ -1215,6 +1284,94 @@ Art. 9 al. 1
 
 introduit
 
+15.06.2018
+
+01.01.2019
+
+Art. 4 al. 2
+
+modifié
+
+15.06.2018
+
+01.01.2019
+
+Art. 4 al. 2, e)
+
+modifié
+
+15.06.2018
+
+01.01.2019
+
+Art. 4 al. 2, f)
+
+abrogé
+
+15.06.2018
+
+01.01.2019
+
+Art. 4 al. 3
+
+introduit
+
+15.06.2018
+
+01.01.2019
+
+Art. 10
+
+titre modifié
+
+15.06.2018
+
+01.01.2019
+
+Art. 10 al. 3
+
+introduit
+
+15.06.2018
+
+01.01.2019
+
+Art. 10 al. 4
+
+introduit
+
+15.06.2018
+
+01.01.2019
+
+Art. 10 al. 5
+
+introduit
+
+15.06.2018
+
+01.01.2019
+
+Art. 10 al. 6
+
+introduit
+
+15.06.2018
+
+01.01.2019
+
+Art. 44 al. 2
+
+modifié
+
+15.06.2018
+
+01.01.2019
+
+Art. 45
+
+titre modifié
+
 RO/AGS 2009 f 34, 308
 | d 36, 324
 BO/Abl. 27/2010
@@ -1243,10 +1400,96 @@ BO/Abl. 39/2012,
 3/2013
 BO/Abl. 39/2012;
 3/2013
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
 
-20
+22
 
 bis
+
+836.1
+Décision
+
+Elément
+
+Modification
+
+Source publication
+
+15.06.2018
+
+Entrée en
+vigueur
+01.01.2019
+
+Art. 45 al. 1
+
+modifié
+
+15.06.2018
+
+01.01.2019
+
+Art. 45a
+
+introduit
+
+15.06.2018
+
+01.01.2019
+
+Art. 45b
+
+introduit
+
+15.06.2018
+
+01.01.2019
+
+Art. 48a
+
+introduit
+
+15.06.2018
+
+01.01.2019
+
+Art. 55 al. 3
+
+introduit
+
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+
+23
 
 836.1
 
@@ -1273,9 +1516,89 @@ première
 version
 modifié
 
+01.01.2019
+
+modifié
+
+15.06.2018
+
+01.01.2019
+
+modifié
+
+Art. 4 al. 2, f)
+
+15.06.2018
+
+01.01.2019
+
+abrogé
+
+Art. 4 al. 3
+
+15.06.2018
+
+01.01.2019
+
+introduit
+
+Art. 9 al. 1
+
+13.09.2012
+
 01.01.2013
 
 introduit
+
+Art. 10
+
+15.06.2018
+
+01.01.2019
+
+titre modifié
+
+Art. 10 al. 3
+
+15.06.2018
+
+01.01.2019
+
+introduit
+
+Art. 10 al. 4
+
+15.06.2018
+
+01.01.2019
+
+introduit
+
+Art. 10 al. 5
+
+15.06.2018
+
+01.01.2019
+
+introduit
+
+Art. 10 al. 6
+
+15.06.2018
+
+01.01.2019
+
+introduit
+
+Art. 21 al. 1
+Art. 21 al. 2
+Art. 21 al. 3
+Art. 21 al. 3, a)
+Art. 21 al. 3, b)
+Art. 21 al. 3, c)
+Art. 21 al. 3, d)
+Art. 21 al. 4
+Art. 30
 
 06.05.2010
 06.05.2010
@@ -1331,21 +1654,144 @@ Art. 41 al. 4
 
 modifié
 
-Art. 46 al. 1, a)
+Art. 44 al. 2
 
-13.09.2012
+15.06.2018
 
-01.01.2013
+01.01.2019
 
 modifié
 
+Art. 45
+
+15.06.2018
+
+01.01.2019
+
+titre modifié
+
+Art. 45 al. 1
+
+15.06.2018
+
+01.01.2019
+
+modifié
+
+Art. 45a
+
+15.06.2018
+
+01.01.2019
+
+introduit
+
+Art. 45b
+
+15.06.2018
+
+01.01.2019
+
+introduit
+
+RO/AGS 2009 f 34, 308
+| d 36, 324
+BO/Abl. 39/2012,
+3/2013
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+BO/Abl. 39/2012;
+3/2013
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+BO/Abl. 27/2010
+BO/Abl. 27/2010
+BO/Abl. 27/2010
+BO/Abl. 27/2010
+BO/Abl. 27/2010
+BO/Abl. 27/2010
+BO/Abl. 27/2010
+BO/Abl. 27/2010
+BO/Abl. 39/2012,
+3/2013
+BO/Abl. 39/2012,
+3/2013
+BO/Abl. 39/2012,
+3/2013
+BO/Abl. 39/2012,
+3/2013
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+
+Art. 2 al. 1, c)
+
+13.09.2012
+
+Art. 4 al. 2
+
+15.06.2018
+
+Art. 4 al. 2, e)
+
+bis
+
+24
+
+836.1
+Elément
+
+Décision
+
+Modification
+
+Source publication
+
+13.09.2012
+
+Entrée en
+vigueur
+01.01.2013
+
+Art. 46 al. 1, a)
 Art. 46 al. 1, b)
 
+modifié
+
 13.09.2012
 
 01.01.2013
 
 modifié
+
+Art. 48a
+
+15.06.2018
+
+01.01.2019
+
+introduit
 
 Art. 49 al. 2
 
@@ -1355,51 +1801,23 @@ Art. 49 al. 2
 
 modifié
 
-RO/AGS 2009 f 34, 308
-| d 36, 324
-BO/Abl. 39/2012,
-3/2013
-BO/Abl. 39/2012;
-3/2013
-BO/Abl. 27/2010
-BO/Abl. 27/2010
-BO/Abl. 27/2010
-BO/Abl. 27/2010
-BO/Abl. 27/2010
-BO/Abl. 27/2010
-BO/Abl. 27/2010
-BO/Abl. 27/2010
-BO/Abl. 39/2012,
-3/2013
-BO/Abl. 39/2012,
-3/2013
-BO/Abl. 39/2012,
-3/2013
-BO/Abl. 39/2012,
-3/2013
-BO/Abl. 39/2012,
-3/2013
-BO/Abl. 39/2012,
-3/2013
-BO/Abl. 39/2012,
-3/2013
+Art. 55 al. 3
 
-Art. 2 al. 1, c)
+15.06.2018
 
-13.09.2012
+01.01.2019
 
-Art. 9 al. 1bis
+introduit
 
-13.09.2012
+BO/Abl. 39/2012,
+3/2013
+BO/Abl. 39/2012,
+3/2013
+RO/AGS 2018-062,
+2018-063
+BO/Abl. 39/2012,
+3/2013
+RO/AGS 2018-062,
+2018-063
 
-Art. 21 al. 1
-Art. 21 al. 2
-Art. 21 al. 3
-Art. 21 al. 3, a)
-Art. 21 al. 3, b)
-Art. 21 al. 3, c)
-Art. 21 al. 3, d)
-Art. 21 al. 4
-Art. 30
-
-21
+25

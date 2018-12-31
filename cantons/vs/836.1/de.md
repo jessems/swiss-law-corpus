@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "836.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/95654/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/95656/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18906"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ausführungsgesetz zum Bundesgesetz über
 die Familienzulagen
 (AGFamZG)
-vom 11.09.2008 (Stand 01.01.2013)
+vom 11.09.2008 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 31 Absatz 3 und 42 Absatz 2 der Kantonsverfassung;
@@ -89,13 +89,13 @@ Familienzulagen sind einmalige oder periodische Geldleistungen, die ausgerichtet
 
 2
 
-Die Familienzulagen nach diesem Gesetz umfassen:
+Die Familienzulagen nach dem vorliegenden Gesetz umfassen: *
 
 a)
 b)
 c)
 d)
-e)
+e) *
 
 2
 
@@ -103,12 +103,23 @@ die Geburtszulage;
 die Adoptionszulage;
 die Kinderzulage;
 die Ausbildungszulage;
-die Zusatzleistung ab dem dritten Kind;
+die Zusatzleistung ab dem dritten Kind.
 
 836.1
-f)
+f) *
 
-die Haushaltszulage des kantonalen Familienfonds.
+…
+
+Die Leistungen des kantonalen Familienfonds nach dem vorliegenden Gesetz umfassen: *
+3
+
+a)
+b)
+c)
+
+die Haushaltszulage;
+die einmalige Hilfe für ein krankes oder verunfalltes Kind;
+die Geburts- oder Adoptionszulage für Arbeitslose.
 
 Art. 5
 
@@ -160,11 +171,11 @@ dem 16. Altersjahr beginnt.
 
 3
 
-Die Ausbildungszulage beträgt 425 Franken pro Monat.
-
+836.1
 3
 
-836.1
+Die Ausbildungszulage beträgt 425 Franken pro Monat.
+
 Art. 9
 
 Zusatzleistung ab dem dritten Kind
@@ -184,7 +195,7 @@ Franken pro Monat.
 
 Art. 10
 
-Haushaltszulage des kantonalen Familienfonds
+Leistungen des kantonalen Familienfonds *
 
 Die Haushaltszulage des kantonalen Familienfonds ist eine jährliche Leistung, die im Monat Dezember an die Familien mit niedrigem Einkommen
 und Kinderlasten ausgerichtet wird, die ihren Wohnsitz im Kanton haben.
@@ -194,6 +205,22 @@ und Kinderlasten ausgerichtet wird, die ihren Wohnsitz im Kanton haben.
 
 Die Haushaltszulage beträgt 1'350 Franken.
 
+Die einmalige Hilfe für ein krankes oder verunfalltes Kind ist eine einmalige Leistung zur Unterstützung von Familien, die mit der längeren Pflege
+oder einem längeren Spitalaufenthalt eines Kindes konfrontiert sind. *
+3
+
+Die einmalige Hilfe für ein krankes oder verunfalltes Kind wird in Form eines variablen Betrags, der die Mehrkosten und den Erwerbsausfall deckt,
+gewährt. Sie wird anhand der finanziellen Situation der antragstellenden
+Familie festgelegt. *
+4
+
+Die Geburts- oder Adoptionszulage für Arbeitslose ist eine einmalige Leistung für ein Kind, von dem kein Elternteil gemäss den Artikeln 5 Absatz 1
+und 6 Absatz 1 zulageberechtigt ist. *
+5
+
+Die Geburts- oder Adoptionszulage für Arbeitslose entspricht den Beträgen gemäss den Artikeln 5 Absatz 2 und 6 Absatz 2. *
+6
+
 Art. 11
 
 Ergänzende kommunale Zulage
@@ -201,6 +228,9 @@ Ergänzende kommunale Zulage
 Die Gemeinden können auf dem Reglementsweg eine ergänzende Leistung zugunsten der Familien vorsehen.
 1
 
+4
+
+836.1
 Art. 12
 
 Anpassung an die Teuerung
@@ -226,9 +256,6 @@ schiesst die Kasse desjenigen Elternteils, dessen Lohn der höhere ist, die
 Zulagen demjenigen Elternteil vor, bei dem die Kinder leben.
 1
 
-4
-
-836.1
 Die Kasse, die den Vorschuss leistet, klärt ab, welche Kasse zuständig ist
 und fordert gegebenenfalls den vorgeschossenen Betrag von ihr zurück.
 2
@@ -260,7 +287,9 @@ im Kanton Wallis haben;
 die von AHV-Ausgleichskassen geführten Familienzulagekassen, die
 sich angemeldet haben;
 die vom Kanton errichtete Kantonale Familienzulagekasse.
+5
 
+836.1
 Damit sie im Kanton tätig sein dürfen, haben die Kassen die nachfolgenden allgemeinen Bedingungen zu erfüllen:
 2
 
@@ -271,6 +300,10 @@ d)
 e)
 f)
 
+g)
+
+h)
+
 ihre Verwaltung hat vollkommen unabhängig von den Gründerverbänden sowie von den andern ihnen anvertrauten Aufgaben zu erfolgen;
 sie leisten die Zulagen und erheben die Beiträge, die im vorliegenden
 Gesetz vorgeschrieben sind;
@@ -279,14 +312,6 @@ sie erheben den Beitrag an den Berufsbildungsfonds;
 sie beteiligen sich am Ausgleichsfonds;
 sie führen eine separate, vom Revisionsorgan als richtig bestätigte
 Buchhaltung über die gemäss der Walliser Gesetzgebung ausbezahlten Zulagen;
-
-5
-
-836.1
-g)
-
-h)
-
 sie verfügen über genügend gesetzliche Reserven, um die Auszahlung der Zulagen gemäss der Walliser Gesetzgebung zu gewährleisten;
 sie erstellen den Jahresbericht und die Statistiken gemäss den Weisungen des kantonalen Amtes für Familienzulagen.
 
@@ -317,6 +342,9 @@ die Auszahlung von Zulagen für mindestens 400 Kinder wahrnehmen.
 Die anerkannten Familienzulagekassen stehen den Arbeitgebern des entsprechenden Berufs offen; es besteht für die Arbeitgeber keine Verpflichtung, Mitglieder der Gründerverbände zu werden.
 6
 
+6
+
+836.1
 Art. 17
 
 Anerkennungsantrag für die Familienzulagekassen
@@ -330,9 +358,6 @@ Der Staatsrat erlässt einen Anerkennungsentscheid, der solange gilt, als
 die erforderlichen Bedingungen erfüllt sind.
 2
 
-6
-
-836.1
 Art. 18
 
 Entzug der Anerkennung
@@ -372,6 +397,9 @@ Frist erteilen, um sich den Erfordernissen des vorliegenden Gesetzes anzupassen.
 Kanton zugelassenen Kasse zuweisen, dies unter Vorbehalt der Straffolgen.
 1
 
+7
+
+836.1
 Die nicht mehr zugelassenen Kassen überweisen ihre gesetzlichen Reserven an die neue Kasse.
 2
 
@@ -383,9 +411,6 @@ Die kantonale Familienzulagekasse im Sinne von Artikel 17 Absatz 1 FamZG ist die
 Verein des Zivilrechts, mit Sitz in Sitten. *
 1
 
-7
-
-836.1
 Die kantonale Familienzulagekasse hat eine Auffangfunktion. Sie schliesst
 vorrangig die kantonale Verwaltung und die kantonalen Institutionen öffentlichen Rechts an, sowie die Mitglieder, die sich keiner anerkannten, von einem beruflichen oder zwischenberuflichen Verband gegründeten Familienzulagekasse anschliessen können. *
 2
@@ -422,11 +447,14 @@ a)
 b)
 c)
 
+8
+
 an die anerkannte Familienzulagekasse seines Tätigkeitsbereiches;
 an die von seiner AHV-Kasse geführte Familienzulagekasse;
 an die kantonale Familienausgleichskasse als Auffangkasse wenn die
 unter den Buchstaben a und b aufgezählten Möglichkeiten nicht bestehen.
 
+836.1
 Die Kassen sind verpflichtet, dem kantonalen Amt für Familienzulagen in
 geeigneter Weise die Liste ihrer Mitglieder sowie alle nachfolgenden Veränderungen mitzuteilen.
 2
@@ -435,9 +463,6 @@ Jeder Arbeitgeber, der keiner Kasse angeschlossen ist oder dessen Anschluss vom 
 sich innerhalb der festgesetzten Frist einer Kasse gemäss Absatz 1 anzuschliessen.
 3
 
-8
-
-836.1
 Bei Nichtbefolgung dieser Pflicht kann das kantonale Amt für Familienzulagen von Amtes wegen den Anschluss an eine geeignete Kasse anordnen.
 4
 
@@ -478,6 +503,9 @@ Die Beitragsansätze der Arbeitgeber sind von der Finanzstruktur der Kassen abh�
 Löhne festgesetzt werden.
 4
 
+9
+
+836.1
 Jede Beitragserhöhung aufgrund von Anpassungen, die entweder nicht
 vorgesehen waren oder über den vom Bund vorgesehenen Minimalbeträgen liegen, wird von Arbeitgebern und -nehmern paritätisch übernommen.
 5
@@ -490,9 +518,6 @@ Der Beitrag an den Familienfonds wird zusätzlich zu den Beiträgen von
 Absatz 2 erhoben.
 7
 
-9
-
-836.1
 Die Kassen sind befugt, bei den Arbeitgebern zusätzlich den Ausbildungsbeitrag für den kantonalen Berufsbildungsfonds zu erheben.
 8
 
@@ -531,6 +556,9 @@ Die Familienzulagekassen, die ihren Sitz ausserhalb des Kantons haben,
 müssen in ihrer Buchhaltung die Reserven, die für die Auszahlung der Familienzulagen im Kanton notwendig sind, separat ausweisen.
 5
 
+10
+
+836.1
 Art. 28
 
 Arbeitgeberkontrolle
@@ -543,9 +571,6 @@ Mitgliedern vorgelegten Abrechnungen durch.
 Die anerkannten Familienzulagekassen können von den AHV-Kassen gegen Entschädigung deren Berichte zu den Arbeitgeberkontrollen erhalten.
 2
 
-10
-
-836.1
 Art. 29
 
 Revision der Kassen
@@ -587,14 +612,13 @@ Art. 31a * Zulagen
 1
 
 Für die Zulagen sind die Artikel 4 bis 14 anwendbar.
+11
 
+836.1
 2
 
 Die Anspruchskonkurrenz wird in Artikel 7 Absatz 1 FamZG geregelt.
 
-11
-
-836.1
 2.3 Landwirtschaftliche Arbeitnehmer
 Art. 32
 
@@ -637,24 +661,24 @@ wird für diese Aufgabe entschädigt.
 Art. 35
 1
 
-Selbständigerwerbende Landwirte
-
 Dem vorliegenden Gesetz sind unterstellt:
 
 a)
 b)
+
+12
+
+Selbständigerwerbende Landwirte
 
 die im Wallis wohnhaften Selbständigerwerbenden, welche im Kanton
 ihre Haupttätigkeit der Landwirtschaft widmen;
 die im Wallis wohnhaften Arbeitnehmer, die nebenberuflich im Kanton
 eine nennenswerte selbständige Tätigkeit in der Landwirtschaft ausüben.
 
+836.1
 Die Begriffe landwirtschaftliche Betriebsleiter, hauptberufliche und selbständige Tätigkeit werden in der Verordnung näher umschrieben.
 2
 
-12
-
-836.1
 Art. 36
 
 Ergänzende Zulagen
@@ -711,13 +735,13 @@ Die Verwaltung der FZS-Kasse ist der AHV-Ausgleichskasse des Kantons
 Wallis anvertraut.
 2
 
+13
+
+836.1
 Die Organisation, die Aufsicht und die Verantwortlichkeit ist durch das
 Ausführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung sowie durch das Reglement betreffend die Ausgleichskasse des Kantons Wallis und die AHV-Zweigstellen geregelt.
 3
 
-13
-
-836.1
 Die FZS-Kasse muss die Beiträge einkassieren und die Zulagen den selbständigerwerbenden Landwirten zahlen.
 4
 
@@ -794,17 +818,17 @@ Zweck
 Unter der Bezeichnung "Kantonaler Familienfonds" besteht ein Spezialfonds. Dieser Fonds untersteht der Aufsicht des Kantons und bildet Gegenstand der Verordnung.
 1
 
-Der Fonds bezweckt, alleinstehenden Personen oder Ehepaaren mit bescheidenem Einkommen und Kinderlasten, die ihren Wohnsitz im Kanton
-haben, eine Sozialhilfe in Form einer Haushaltszulage zu gewähren.
+Der Fonds bezweckt, alleinstehenden Personen oder Paaren mit Kinderlasten, die ihren Wohnsitz im Kanton haben, Sozialleistungen in Form von
+Zulagen oder einmaligen Hilfen zu gewähren. *
 2
 
 Art. 45
 
-Anspruchsberechtigte
+Haushaltszulage *
 
-Zulagen aus dem Fonds können an alleinstehende Personen oder an
-Ehepaare mit Kinderlasten ausgerichtet werden, die ihren Wohnsitz im
-Kanton haben und deren Einkommen die vom Staatsrat festgelegten Grenzen nicht übersteigt.
+Haushaltszulagen können an alleinstehende Personen oder Paare mit
+Kinderlasten ausgerichtet werden, die ihren Wohnsitz im Kanton haben und
+deren Einkommen die vom Staatsrat festgelegten Grenzen nicht übersteigt. *
 1
 
 Die Berechnung des massgeblichen Einkommens erfolgt auf gleiche Weise wie für die individuelle Verbilligung der Krankenkassenprämien der
@@ -818,6 +842,29 @@ derjenigen die bei der individuellen Verbilligung dieser Krankenkassenprämien d
 15
 
 836.1
+Art. 45a * Einmalige Hilfe für ein krankes oder verunfalltes Kind
+Familien mit Wohnsitz im Kanton wird zu folgenden Bedingungen eine einmalige Hilfe gewährt: falls die Anwesenheit eines Elternteils beim kranken
+oder verunfallten Kind erforderlich ist und wenn dadurch ein Erwerbsausfall
+erfolgt oder Mehrkosten entstehen.
+1
+
+Der Staatsrat legt die Einzelheiten in der Verordnung fest, namentlich die
+Altersgrenze des Kindes, die Pflegedauer, den berücksichtigten Erwerbsausfall oder die berücksichtigten Mehrkosten, die Erneuerungsbedingungen
+für die Hilfe sowie die Einkommensgrenze der Familie.
+2
+
+Art. 45b * Geburts- oder Adoptionszulage für Arbeitslose
+1
+
+Eine Zulage wird zu folgenden Bedingungen gewährt:
+
+a)
+
+b)
+
+für das Kind besteht ein Anspruch auf den Zuschlag für Kinder gemäss dem Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG);
+für dieses Kind kann niemand sonst von Rechts wegen eine Geburtsoder Adoptionszulage geltend machen.
+
 Art. 46
 1
 
@@ -845,12 +892,20 @@ Reservefonds
 Der gesetzliche Reservefonds muss den in der FamZV festgesetzten Normen entsprechen.
 1
 
+16
+
+836.1
 Art. 48
 
 Verwaltung
 
 Die Verwaltung des Fonds wird der Ausgleichskasse des Kantons Wallis
 übertragen. Sie wird für diese Aufgabe entschädigt.
+1
+
+Art. 48a * Entschädigung der Familienausgleichskassen
+Die im Kanton tätigen Familienausgleichskassen, die bei den Arbeitgebern
+und den Selbstständigerwerbenden die Beiträge an den Familienfonds erheben, werden für diese Aufgabe entschädigt.
 1
 
 4 Ausgleichsfonds
@@ -869,9 +924,6 @@ durch die Summe der AHV-pflichtigen Löhne entspricht. Für die Familienzulagen 
 beruhender aber separater Ausgleichsmechanismus geschaffen. *
 2
 
-16
-
-836.1
 Wenn ihr Finanzierungssatz höher ist als der durchschnittliche Satz aller
 Kassen, hat die Kasse Anspruch auf Subventionen; andernfalls muss sie
 einen Beitrag in den Ausgleichsfonds einzahlen.
@@ -895,6 +947,9 @@ Die Verwaltung des Fonds wird der Ausgleichskasse des Kantons Wallis
 übertragen. Sie wird für diese Aufgabe entschädigt.
 1
 
+17
+
+836.1
 5 Kantonales Amt für Familienzulagen
 Art. 51
 
@@ -912,6 +967,9 @@ e)
 f)
 g)
 
+h)
+i)
+
 es überprüft, ob sämtliche dem Gesetz unterstehenden Personen
 oder Arbeitgeber bei einer Familienzulagekasse angeschlossen sind;
 es regelt Fragen der Kassenzugehörigkeit zwischen den Familienzulagekassen;
@@ -922,13 +980,6 @@ es prüft die von den Familienzulagekassen angeforderten Unterlagen
 und entscheidet über festgestellte Mängel oder Probleme;
 es erstellt die Vormeinungen zu den Beschlüssen des Staatsrats
 betreffend die Anerkennung oder die Zulassung von Familienzulagekassen;
-
-17
-
-836.1
-h)
-i)
-
 es erstellt die Dossiers zuhanden des Staatsrats zur Entwicklung der
 Gesetzgebung und zur Anpassung der Beträge der Familienzulagen;
 es bereitet die Unterlagen und die Antworten des Staatsrats auf Interventionen im Bereich der Familienzulagen vor.
@@ -950,6 +1001,9 @@ Ein vom Staatsrat ernannter Aufsichtsrat nimmt die Aufsicht über die Aus führu
 im Sinne des vorliegenden Gesetzes übertragenen Aufgaben wahr.
 1
 
+18
+
+836.1
 Der Aufsichtsrat besteht aus vier Vertretern der Arbeitnehmer, vier Vertretern der Arbeitgeber und einem Vertreter des Kantons. Letzterer übt im Rat
 den Vorsitz aus.
 2
@@ -978,9 +1032,10 @@ betreffend die Kassenzugehörigkeit oder zu Streitfragen zwischen Kassen
 unterstehen der Beschwerde an das Kantonsgericht.
 2
 
-18
+Die Beschlüsse des Familienfonds zur einmaligen Hilfe für ein krankes
+oder verunfalltes Kind können mittels Einsprache an den Aufsichtsrat gemäss Artikel 53 angefochten werden. Die Entscheide des Aufsichtsrates gemäss Artikel 53 können mittels Beschwerde an das Kantonsgericht angefochten werden. *
+3
 
-836.1
 Art. 56
 
 Schadenersatz
@@ -997,6 +1052,9 @@ Die Familienzulagekassen und die vom Gesetz errichteten Fonds sind von
 sämtlichen direkten Kantons- und Gemeindesteuern befreit.
 1
 
+19
+
+836.1
 7 Übergangs- und Schlussbestimmungen
 Art. 58
 
@@ -1035,9 +1093,6 @@ Das Gesetz betreffend die Besoldung der Beamten und Angestellten des
 Staates Wallis vom 12. November 1982 wird geändert.
 3
 
-19
-
-836.1
 Das Gesetz betreffend das Gehalt der Gerichtsbehörden vom 28. Mai
 1980 wird geändert.
 4
@@ -1057,6 +1112,9 @@ Der Staatsrat erlässt die Ausführungsbestimmungen zum vorliegenden
 Gesetz.
 1
 
+20
+
+836.1
 2
 
 Das vorliegende Gesetz untersteht dem fakultativen Referendum.
@@ -1064,7 +1122,7 @@ Das vorliegende Gesetz untersteht dem fakultativen Referendum.
 Der Staatsrat setzt den Zeitpunkt des Inkrafttretens des vorliegenden Gesetzes fest.
 3
 
-20
+21
 
 836.1
 
@@ -1185,6 +1243,104 @@ Art. 9 Abs. 1
 
 eingefügt
 
+15.06.2018
+
+01.01.2019
+
+Art. 4 Abs. 2
+
+geändert
+
+15.06.2018
+
+01.01.2019
+
+Art. 4 Abs. 2, e)
+
+geändert
+
+15.06.2018
+
+01.01.2019
+
+Art. 4 Abs. 2, f)
+
+aufgehoben
+
+15.06.2018
+
+01.01.2019
+
+Art. 4 Abs. 3
+
+eingefügt
+
+15.06.2018
+
+01.01.2019
+
+Art. 10
+
+Titel geändert
+
+15.06.2018
+
+01.01.2019
+
+Art. 10 Abs. 3
+
+eingefügt
+
+15.06.2018
+
+01.01.2019
+
+Art. 10 Abs. 4
+
+eingefügt
+
+15.06.2018
+
+01.01.2019
+
+Art. 10 Abs. 5
+
+eingefügt
+
+15.06.2018
+
+01.01.2019
+
+Art. 10 Abs. 6
+
+eingefügt
+
+15.06.2018
+
+01.01.2019
+
+Art. 44 Abs. 2
+
+geändert
+
+15.06.2018
+
+01.01.2019
+
+Art. 45
+
+Titel geändert
+
+15.06.2018
+
+01.01.2019
+
+Art. 45 Abs. 1
+
+geändert
+
+22
+
 bis
 
 Quelle Publikation
@@ -1216,8 +1372,79 @@ BO/Abl. 39/2012,
 3/2013
 BO/Abl. 39/2012;
 3/2013
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
 
-21
+836.1
+Beschluss
+15.06.2018
+
+Inkrafttreten
+01.01.2019
+
+Element
+Art. 45a
+
+Änderung
+eingefügt
+
+15.06.2018
+
+01.01.2019
+
+Art. 45b
+
+eingefügt
+
+15.06.2018
+
+01.01.2019
+
+Art. 48a
+
+eingefügt
+
+15.06.2018
+
+01.01.2019
+
+Art. 55 Abs. 3
+
+eingefügt
+
+Quelle Publikation
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+
+23
 
 836.1
 
@@ -1242,11 +1469,81 @@ Art. 2 Abs. 1, c)
 
 geändert
 
-Art. 9 Abs. 1
+Art. 4 Abs. 2
+
+15.06.2018
+
+01.01.2019
+
+geändert
+
+Art. 4 Abs. 2, e)
+
+15.06.2018
+
+01.01.2019
+
+geändert
+
+Art. 4 Abs. 2, f)
+
+15.06.2018
+
+01.01.2019
+
+aufgehoben
+
+Art. 4 Abs. 3
+
+15.06.2018
+
+01.01.2019
+
+eingefügt
 
 13.09.2012
 
 01.01.2013
+
+eingefügt
+
+Art. 10
+
+15.06.2018
+
+01.01.2019
+
+Titel geändert
+
+Art. 10 Abs. 3
+
+15.06.2018
+
+01.01.2019
+
+eingefügt
+
+Art. 10 Abs. 4
+
+15.06.2018
+
+01.01.2019
+
+eingefügt
+
+Art. 10 Abs. 5
+
+15.06.2018
+
+01.01.2019
+
+eingefügt
+
+Art. 10 Abs. 6
+
+15.06.2018
+
+01.01.2019
 
 eingefügt
 
@@ -1314,6 +1611,46 @@ Art. 41 Abs. 4
 
 geändert
 
+Art. 44 Abs. 2
+
+15.06.2018
+
+01.01.2019
+
+geändert
+
+Art. 45
+
+15.06.2018
+
+01.01.2019
+
+Titel geändert
+
+Art. 45 Abs. 1
+
+15.06.2018
+
+01.01.2019
+
+geändert
+
+Art. 45a
+
+15.06.2018
+
+01.01.2019
+
+eingefügt
+
+Art. 45b
+
+15.06.2018
+
+01.01.2019
+
+eingefügt
+
 Art. 46 Abs. 1, a)
 
 13.09.2012
@@ -1322,13 +1659,86 @@ Art. 46 Abs. 1, a)
 
 geändert
 
+Art. 9 Abs. 1
+
+24
+
+bis
+
+Quelle Publikation
+RO/AGS 2009 f 34, 308
+| d 36, 324
+BO/Abl. 39/2012,
+3/2013
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+BO/Abl. 39/2012;
+3/2013
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+BO/Abl. 27/2010
+BO/Abl. 27/2010
+BO/Abl. 27/2010
+BO/Abl. 27/2010
+BO/Abl. 27/2010
+BO/Abl. 27/2010
+BO/Abl. 27/2010
+BO/Abl. 27/2010
+BO/Abl. 39/2012,
+3/2013
+BO/Abl. 39/2012,
+3/2013
+BO/Abl. 39/2012,
+3/2013
+BO/Abl. 39/2012,
+3/2013
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+RO/AGS 2018-062,
+2018-063
+BO/Abl. 39/2012,
+3/2013
+
+836.1
+Element
 Art. 46 Abs. 1, b)
 
+Beschluss
 13.09.2012
 
+Inkrafttreten
 01.01.2013
 
+Änderung
 geändert
+
+Art. 48a
+
+15.06.2018
+
+01.01.2019
+
+eingefügt
 
 Art. 49 Abs. 2
 
@@ -1338,36 +1748,22 @@ Art. 49 Abs. 2
 
 geändert
 
-22
+Art. 55 Abs. 3
 
-bis
+15.06.2018
+
+01.01.2019
+
+eingefügt
 
 Quelle Publikation
-RO/AGS 2009 f 34, 308
-| d 36, 324
 BO/Abl. 39/2012,
 3/2013
-BO/Abl. 39/2012;
-3/2013
-BO/Abl. 27/2010
-BO/Abl. 27/2010
-BO/Abl. 27/2010
-BO/Abl. 27/2010
-BO/Abl. 27/2010
-BO/Abl. 27/2010
-BO/Abl. 27/2010
-BO/Abl. 27/2010
+RO/AGS 2018-062,
+2018-063
 BO/Abl. 39/2012,
 3/2013
-BO/Abl. 39/2012,
-3/2013
-BO/Abl. 39/2012,
-3/2013
-BO/Abl. 39/2012,
-3/2013
-BO/Abl. 39/2012,
-3/2013
-BO/Abl. 39/2012,
-3/2013
-BO/Abl. 39/2012,
-3/2013
+RO/AGS 2018-062,
+2018-063
+
+25
