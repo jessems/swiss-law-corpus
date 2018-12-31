@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.11"
 title: "Ausführungsreglement zum Raumplanungs- und Baugesetz"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.11/versions/5837/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.11/versions/5916/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5995"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement d'exécution de la loi sur l'aménagement du territoire et les constr
 
 (ReLATeC)
 
-du 01.12.2009 (version entrée en vigueur le 01.01.2018)
+du 01.12.2009 (version entrée en vigueur le 01.01.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -157,6 +157,16 @@ Arrête:
 <sup>2</sup> La procédure prévue pour l'établissement du plan directeur cantonal est applicable lors d'une modification majeure du plan.
 
 <sup>3</sup> Les modifications mineures, en particulier les mises à jour et les adaptations formelles à une nouvelle législation, sont adoptées par le Conseil d'Etat sans consultation publique. Elles ne sont pas soumises à l'approbation du Conseil fédéral mais lui sont transmises après leur adoption.
+
+###### Art. 14a Procédure particulière pour les fiches de projet
+
+<sup>1</sup> La modification du plan directeur visant à créer ou à modifier une fiche relative à un projet ayant des incidences importantes sur le territoire et l'environnement (art. 8 al. 2 de la loi fédérale du 22 juin 1979 sur l'aménagement du territoire) fait l'objet d'une consultation publique pendant un délai d'un mois annoncé dans la Feuille officielle. Le projet de modification est déposé auprès du SeCA, des préfectures et des communes concernées.
+
+<sup>2</sup> Pendant le délai de consultation, les communes et les instances régionales concernées par le projet, les communes limitrophes et les milieux intéressés peuvent adresser à la Direction, par écrit, des observations et des propositions motivées. Les articles 12 et 13 sont applicables par analogie.
+
+<sup>3</sup> Les nouvelles fiches de projet au sens de l'alinéa 1 font l'objet d'un rapport présenté au Grand Conseil, à titre consultatif.
+
+<sup>4</sup> Si l'élaboration d'une nouvelle fiche relative à un projet au sens de l'alinéa 1 implique une modification des objectifs ou des principes fixés dans le plan directeur cantonal, elle suit la procédure ordinaire prévue aux articles 10 à 14.
 
 ### 2.1.2 Plans d'affectation cantonaux (art. 20ss LATeC)
 
@@ -487,7 +497,7 @@ Arrête:
 <sup>3</sup> Dès ce moment, les montants nouvellement affectés au Fonds sont répartis à raison de:
 
 - a) 60 % pour le financement des indemnités dues pour expropriation matérielle;
-- b) 20 % pour le financement des études au sens de l'article 113c al. 2 let. b LATeC;
+- b) 20 % pour le financement des plans directeurs régionaux ou de leur révision, des projets d'agglomération ainsi que des études au sens de l'article 113c al. 2 let. b LATeC;
 - c) 10 % pour le financement des infrastructures au sens de l'article 113c al. 2 let. c LATeC;
 - d) 10 % pour le financement des autres mesures d'aménagement au sens de l'article 113c al. 2 let. d LATeC.
 
@@ -535,9 +545,9 @@ Arrête:
 
 ###### Art. 51e Mesures d'aménagement (art. 113c al. 2 let. b à d LATeC) – Principes
 
-<sup>1</sup> Peuvent être financées par le Fonds:
+<sup>1</sup> Peuvent être financés par le Fonds:
 
-- a) les études mentionnées à l'article 113c al. 2 let. b LATeC, jusqu'à 30 % des frais engagés mais à concurrence de 50'000 francs;
+- a) les objets mentionnés à l'article 113c al. 2 let. b LATeC, jusqu'à 30 % des frais engagés mais à concurrence de 300'000 francs pour les projets d'agglomération, de 150'000 francs pour les plans directeurs régionaux ou leur révision et de 50'000 francs pour les autres études régionales et communales;
 - b) les infrastructures mentionnées à l'article 113c al. 2 let. c LATeC, jusqu'à 10 % des frais engagés mais à concurrence de 100'000 francs;
 - c) les autres mesures mentionnées à l'article 113c al. 2 let. d LATeC, jusqu'à 10 % des frais engagés mais à concurrence de 100'000 francs.
 
@@ -1183,9 +1193,9 @@ L'article 44 al. 3 de ce règlement a été approuvé par le Département fédé
 
 # ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 
-- [Annexe 1: Schémas relatifs à l&amp;#39;ordre contigu (art. 54)](https://bdlf.fr.ch/api/annex_document_dictionaries/63)
-- [Annexe 2: Schémas relatifs aux talus et aux murs (art. 59 et 60)](https://bdlf.fr.ch/api/annex_document_dictionaries/65)
-- [Annexe 3: Schémas relatifs aux distances réduites (art. 82 al. 1)](https://bdlf.fr.ch/api/annex_document_dictionaries/67)
+- [Annexe 1: Schémas relatifs à l&amp;#39;ordre contigu (art. 54)](https://bdlf.fr.ch/api/annex_document_dictionaries/437)
+- [Annexe 2: Schémas relatifs aux talus et aux murs (art. 59 et 60)](https://bdlf.fr.ch/api/annex_document_dictionaries/439)
+- [Annexe 3: Schémas relatifs aux distances réduites (art. 82 al. 1)](https://bdlf.fr.ch/api/annex_document_dictionaries/441)
 
 # Tableau des modifications – Par date d'adoption
 
@@ -1237,6 +1247,10 @@ L'article 44 al. 3 de ce règlement a été approuvé par le Département fédé
 | 11.12.2017 | Art. 83 | modifié | 01.01.2018 | 2017_114 |
 | 11.12.2017 | Art. 83a | introduit | 01.01.2018 | 2017_114 |
 | 11.12.2017 | Art. 85 | modifié | 01.01.2018 | 2017_114 |
+| 04.12.2018 | Art. 14a | introduit | 01.01.2019 | 2018_113 |
+| 04.12.2018 | Art. 51a al. 3, b) | modifié | 01.01.2019 | 2018_113 |
+| 04.12.2018 | Art. 51e al. 1 | modifié | 01.01.2019 | 2018_113 |
+| 04.12.2018 | Art. 51e al. 1, a) | modifié | 01.01.2019 | 2018_113 |
 
 # Tableau des modifications – Par article
 
@@ -1246,15 +1260,19 @@ L'article 44 al. 3 de ce règlement a été approuvé par le Département fédé
 | Art. 2 | modifié | 10.12.2014 | 01.01.2015 | 2014_100 |
 | Art. 3 | modifié | 27.05.2014 | 01.07.2014 | 2014_052 |
 | Art. 6 | modifié | 11.12.2017 | 01.01.2018 | 2017_114 |
+| Art. 14a | introduit | 04.12.2018 | 01.01.2019 | 2018_113 |
 | Art. 25 | modifié | 11.12.2017 | 01.01.2018 | 2017_114 |
 | Art. 27a | introduit | 11.12.2017 | 01.01.2018 | 2017_114 |
 | Art. 36 | modifié | 11.12.2017 | 01.01.2018 | 2017_114 |
 | Section 2.5 | introduit | 11.12.2017 | 01.01.2018 | 2017_114 |
 | Art. 51a | introduit | 11.12.2017 | 01.01.2018 | 2017_114 |
+| Art. 51a al. 3, b) | modifié | 04.12.2018 | 01.01.2019 | 2018_113 |
 | Art. 51b | introduit | 11.12.2017 | 01.01.2018 | 2017_114 |
 | Art. 51c | introduit | 11.12.2017 | 01.01.2018 | 2017_114 |
 | Art. 51d | introduit | 11.12.2017 | 01.01.2018 | 2017_114 |
 | Art. 51e | introduit | 11.12.2017 | 01.01.2018 | 2017_114 |
+| Art. 51e al. 1 | modifié | 04.12.2018 | 01.01.2019 | 2018_113 |
+| Art. 51e al. 1, a) | modifié | 04.12.2018 | 01.01.2019 | 2018_113 |
 | Art. 51f | introduit | 11.12.2017 | 01.01.2018 | 2017_114 |
 | Art. 51g | introduit | 11.12.2017 | 01.01.2018 | 2017_114 |
 | Art. 51h | introduit | 11.12.2017 | 01.01.2018 | 2017_114 |

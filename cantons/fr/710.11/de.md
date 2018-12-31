@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.11"
 title: "Ausführungsreglement zum Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.11/versions/5837/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.11/versions/5916/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5995"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsreglement zum Raumplanungs- und Baugesetz
 
 (RPBR)
 
-vom 01.12.2009 (Fassung in Kraft getreten am 01.01.2018)
+vom 01.12.2009 (Fassung in Kraft getreten am 01.01.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -157,6 +157,16 @@ beschliesst:
 <sup>2</sup> Bei einer umfassenden Änderung des Plans ist das zur Erstellung des kantonalen Richtplans vorgesehene Verfahren anwendbar.
 
 <sup>3</sup> Geringfügige Änderungen, insbesondere Aktualisierungen und formelle Anpassungen an eine neue Gesetzgebung, werden vom Staatsrat ohne öffentliche Vernehmlassung angenommen. Sie werden dem Bundesrat nicht zur Genehmigung unterbreitet, ihm jedoch nach deren Annahme übermittelt.
+
+###### Art. 14a Besonderes Verfahren für Projektblätter
+
+<sup>1</sup> Die Änderung des Richtplans, welche die Erstellung oder Änderung eines Projektblatts über ein Vorhaben mit gewichtigen Auswirkungen auf Raum und Umwelt (Art. 8 Abs. 2 des Bundesgesetzes vom 22. Juni 1979 über die Raumplanung) bezweckt, ist während eines Monats Gegenstand einer öffentlichen Vernehmlassung. Die Mitteilung wird im Amtsblatt veröffentlicht. Der Änderungsentwurf wird beim BRPA sowie bei den betroffenen Oberämtern und Gemeinden eingereicht.
+
+<sup>2</sup> Während der Vernehmlassungsfrist können die vom Vorhaben betroffenen Gemeinden und die betroffenen regionalen Instanzen, die angrenzenden Gemeinden und die interessierten Kreise bei der Direktion schriftlich Bemerkungen und begründete Vorschläge einreichen. Die Artikel 12 und 13 gelten sinngemäss.
+
+<sup>3</sup> Die neuen Projektblätter gemäss Absatz 1 sind Gegenstand eines Berichts, der dem Grossen Rat zur Information vorgelegt wird.
+
+<sup>4</sup> Wenn die Ausarbeitung eines neuen Projektblatts über ein Vorhaben gemäss Absatz 1 eine Änderung der Ziele oder Grundsätze laut dem kantonalen Richtplan erfordert, folgt diese dem ordentlichen Verfahren nach den Artikeln 10–14.
 
 ### 2.1.2 Kantonale Nutzungspläne (Art. 20 ff. RPBG)
 
@@ -487,7 +497,7 @@ beschliesst:
 <sup>3</sup> Ab diesem Zeitpunkt werden die neu dem Fonds zugewiesenen Beträge wie folgt verteilt:
 
 - a) 60 % für die Finanzierung der geschuldeten Entschädigungen wegen materieller Enteignung;
-- b) 20 % für die Finanzierung der Studien gemäss Artikel 113c Abs. 2 Bst. b RPBG;
+- b) 20 % für die Finanzierung der regionalen Richtpläne oder deren Revision, der Agglomerationsprogramme und der Studien gemäss Artikel 113c Abs. 2 Bst. b RPBG;
 - c) 10 % für die Finanzierung der Infrastrukturen gemäss Artikel 113c Abs. 2 Bst. c RPBG;
 - d) 10 % für die Finanzierung der weiteren Raumplanungsmassnahmen gemäss Artikel 113c Abs. 2 Bst. d RPBG.
 
@@ -537,7 +547,7 @@ beschliesst:
 
 <sup>1</sup> Durch den Fonds können finanziert werden:
 
-- a) Studien nach Artikel 113c Abs. 2 Bst. b RPBG, bis zu 30 % der eingesetzten Kosten, aber höchstens 50'000 Franken;
+- a) Objekte nach Artikel 113c Abs. 2 Bst. b RPBG, bis zu 30 % der eingesetzten Kosten, aber höchstens 300'000 Franken für die Agglomerationsprogramme, 150'000 Franken für die regionalen Richtpläne oder deren Revision und 50'000 Franken für die anderen regionalen und kommunalen Studien;
 - b) Infrastrukturen nach Artikel 113c Abs. 2 Bst. c RPBG, bis zu 10 % der eingesetzten Kosten, aber höchstens 100'000 Franken;
 - c) weitere Massnahmen nach Artikel 113c Abs. 2 Bst. d RPBG, bis zu 10 % der eingesetzten Kosten, aber höchstens 100'000 Franken.
 
@@ -1183,9 +1193,9 @@ Der Artikel 44 Abs. 3 dieses Reglements ist vom Eidgenössischen Justiz- und Pol
 
 # ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 
-- [Anhang 1: Schemas über die geschlossene Bauweise (Art. 54)](https://bdlf.fr.ch/api/annex_document_dictionaries/64)
-- [Anhang 2: Schemas über die Böschungen und die Mauern (art. 59 und 60)](https://bdlf.fr.ch/api/annex_document_dictionaries/66)
-- [Anhang 3: Schemas über die verringerten Abstände (Art. 82 Abs. 1)](https://bdlf.fr.ch/api/annex_document_dictionaries/68)
+- [Anhang 1: Schemas über die geschlossene Bauweise (Art. 54)](https://bdlf.fr.ch/api/annex_document_dictionaries/438)
+- [Anhang 2: Schemas über die Böschungen und die Mauern (art. 59 und 60)](https://bdlf.fr.ch/api/annex_document_dictionaries/440)
+- [Anhang 3: Schemas über die verringerten Abstände (Art. 82 Abs. 1)](https://bdlf.fr.ch/api/annex_document_dictionaries/442)
 
 # Änderungstabelle – Nach Beschlussdatum
 
@@ -1237,6 +1247,10 @@ Der Artikel 44 Abs. 3 dieses Reglements ist vom Eidgenössischen Justiz- und Pol
 | 11.12.2017 | Art. 83 | geändert | 01.01.2018 | 2017_114 |
 | 11.12.2017 | Art. 83a | eingefügt | 01.01.2018 | 2017_114 |
 | 11.12.2017 | Art. 85 | geändert | 01.01.2018 | 2017_114 |
+| 04.12.2018 | Art. 14a | eingefügt | 01.01.2019 | 2018_113 |
+| 04.12.2018 | Art. 51a Abs. 3, b) | geändert | 01.01.2019 | 2018_113 |
+| 04.12.2018 | Art. 51e Abs. 1 | geändert | 01.01.2019 | 2018_113 |
+| 04.12.2018 | Art. 51e Abs. 1, a) | geändert | 01.01.2019 | 2018_113 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1246,15 +1260,19 @@ Der Artikel 44 Abs. 3 dieses Reglements ist vom Eidgenössischen Justiz- und Pol
 | Art. 2 | geändert | 10.12.2014 | 01.01.2015 | 2014_100 |
 | Art. 3 | geändert | 27.05.2014 | 01.07.2014 | 2014_052 |
 | Art. 6 | geändert | 11.12.2017 | 01.01.2018 | 2017_114 |
+| Art. 14a | eingefügt | 04.12.2018 | 01.01.2019 | 2018_113 |
 | Art. 25 | geändert | 11.12.2017 | 01.01.2018 | 2017_114 |
 | Art. 27a | eingefügt | 11.12.2017 | 01.01.2018 | 2017_114 |
 | Art. 36 | geändert | 11.12.2017 | 01.01.2018 | 2017_114 |
 | Abschnitt 2.5 | eingefügt | 11.12.2017 | 01.01.2018 | 2017_114 |
 | Art. 51a | eingefügt | 11.12.2017 | 01.01.2018 | 2017_114 |
+| Art. 51a Abs. 3, b) | geändert | 04.12.2018 | 01.01.2019 | 2018_113 |
 | Art. 51b | eingefügt | 11.12.2017 | 01.01.2018 | 2017_114 |
 | Art. 51c | eingefügt | 11.12.2017 | 01.01.2018 | 2017_114 |
 | Art. 51d | eingefügt | 11.12.2017 | 01.01.2018 | 2017_114 |
 | Art. 51e | eingefügt | 11.12.2017 | 01.01.2018 | 2017_114 |
+| Art. 51e Abs. 1 | geändert | 04.12.2018 | 01.01.2019 | 2018_113 |
+| Art. 51e Abs. 1, a) | geändert | 04.12.2018 | 01.01.2019 | 2018_113 |
 | Art. 51f | eingefügt | 11.12.2017 | 01.01.2018 | 2017_114 |
 | Art. 51g | eingefügt | 11.12.2017 | 01.01.2018 | 2017_114 |
 | Art. 51h | eingefügt | 11.12.2017 | 01.01.2018 | 2017_114 |
