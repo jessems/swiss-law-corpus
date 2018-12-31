@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.513"
 title: "Verordnung über die Schulung von Kindern und Jugendlichen mit Behinderungen sowie die besonderen Förder- und Stützmassnahmen"
 lang: "de"
-version: "2018-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.513/versions/2600/show_as_json"
+version: "2019-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.513/versions/2679/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1242"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Schulung von Kindern und Jugendlichen mit Behinderungen 
 
 (V Schulung und Förderung bei Behinderungen)
 
-Vom 08.11.2006 (Stand 01.08.2018)
+Vom 08.11.2006 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -151,7 +151,7 @@ beschliesst:
 
 <sup>2</sup> Die Sonderkindergärten und Sonderschulen übernehmen die notwendigen Transportkosten.
 
-<sup>3</sup> Notwendige Transportkosten meint die kostengünstigste Variante für Fahrten der Schülerinnen und Schüler mit öffentlichen Verkehrsmitteln vom Wohnort zur Schule und umgekehrt an Schultagen beziehungsweise am Anfang und am Ende der Schulwoche bei stationärer Sonderschulung. Ist der Transport mit öffentlichen Verkehrsmitteln oder mit dem Sammeltransport der Schule im Einzelfall nicht zumutbar, werden für die Verwendung eines privaten Transportmittels pro Kilometer 45 Rappen (Personenwagen) beziehungsweise 18 Rappen (Motorrad) oder die Auslagen für Taxifahrten vergütet. \*
+<sup>3</sup> Notwendige Transportkosten meint die kostengünstigste Variante für Fahrten der Schülerinnen und Schüler mit öffentlichen Verkehrsmitteln vom Wohnort zur Schule und umgekehrt an Schultagen beziehungsweise am Anfang und am Ende der Schulwoche bei stationärer Sonderschulung. Ist der Transport mit öffentlichen Verkehrsmitteln oder mit dem Sammeltransport der Schule im Einzelfall nicht zumutbar, werden für die Verwendung eines privaten Transportmittels pro Kilometer 70 Rappen (Personenwagen) oder die Auslagen für Taxifahrten vergütet. \*
 
 <sup>4</sup> Können sich die Schule und die gesetzliche Vertretung der Schülerin oder des Schülers über die Modalitäten des Transports und den Kostenersatz nicht einigen, entscheidet darüber das Departement Bildung, Kultur und Sport. \*
 
@@ -241,15 +241,15 @@ beschliesst:
 
 <sup>2</sup> Die heilpädagogische Früherziehung endet spätestens zwei Jahre nach der Einschulung. \*
 
-###### § 24 Sozialberatung für Eltern mit behinderten Säuglingen und Kleinkindern
+###### § 24 Sozialberatung für Eltern mit behinderten Kindern und Jugendlichen \*
 
-<sup>1</sup> Sozialberatung für Eltern mit Säuglingen und Kleinkindern, die behindert oder in ihrer Gesamtentwicklung beeinträchtigt sind, umfasst
+<sup>1</sup> Sozialberatung für Eltern mit Kindern und Jugendlichen, die behindert oder in ihrer Gesamtentwicklung beeinträchtigt sind, umfasst \*
 
 - a) Vermittlung von geeigneten Unterstützungsangeboten,
 - b) behinderungs- und entwicklungsspezifische Beratung,
 - c) Familienberatung.
 
-<sup>2</sup> Die Sozialberatung endet in der Regel mit dem Eintritt in den Kindergarten.
+<sup>2</sup> … \*
 
 ###### § 25 Psychomotorik-Therapie
 
@@ -542,6 +542,10 @@ Dr. Grünenfelder
 | 25.10.2017 | 01.08.2018 | § 35 Abs. 1 | geändert | 2018/4-03 |
 | 25.10.2017 | 01.08.2018 | § 35 Abs. 2 | geändert | 2018/4-03 |
 | 25.10.2017 | 01.08.2018 | § 35 Abs. 3 | aufgehoben | 2018/4-03 |
+| 07.11.2018 | 01.01.2019 | § 13 Abs. 3 | geändert | 2018/7-19 |
+| 07.11.2018 | 01.01.2019 | § 24 | Titel geändert | 2018/7-19 |
+| 07.11.2018 | 01.01.2019 | § 24 Abs. 1 | geändert | 2018/7-19 |
+| 07.11.2018 | 01.01.2019 | § 24 Abs. 2 | aufgehoben | 2018/7-19 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -613,6 +617,7 @@ Dr. Grünenfelder
 | § 9 Abs. 1 | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 10 | 27.04.2011 | 01.08.2011 | aufgehoben | 2011/3-22 |
 | § 13 Abs. 3 | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 475 |
+| § 13 Abs. 3 | 07.11.2018 | 01.01.2019 | geändert | 2018/7-19 |
 | § 13 Abs. 4 | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 475 |
 | § 15 Abs. 1, lit. a) | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 15 Abs. 1, lit. b) | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
@@ -633,6 +638,9 @@ Dr. Grünenfelder
 | § 23 Abs. 1 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
 | § 23 Abs. 2 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
 | § 23 Abs. 2 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
+| § 24 | 07.11.2018 | 01.01.2019 | Titel geändert | 2018/7-19 |
+| § 24 Abs. 1 | 07.11.2018 | 01.01.2019 | geändert | 2018/7-19 |
+| § 24 Abs. 2 | 07.11.2018 | 01.01.2019 | aufgehoben | 2018/7-19 |
 | § 26 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 26 Abs. 1, lit. b) | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
 | § 26 Abs. 2 | 27.04.2011 | 01.08.2012 | geändert | 2011/3-22 |
