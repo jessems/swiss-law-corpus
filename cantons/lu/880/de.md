@@ -1,45 +1,53 @@
 ---
 jurisdiction: "LU"
 number: "880"
-title: "Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung"
+title: "Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/58194/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/237186/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11006"
 format: "pdf"
 ---
 
 Nr. 880
-Gesetz
-über die Einführung des Bundesgesetzes über die
-Alters- und Hinterlassenenversicherung
-vom 7. September 1992 (Stand 1. Januar 2016)
+Einführungsgesetz
+zu den Bundesgesetzen über die Alters- und
+Hinterlassenenversicherung und über die
+Invalidenversicherung
+(Gesetz über das Sozialversicherungszentrum;
+SoVZG)
+vom 10. September 2018 (Stand 1. Januar 2019)
 
-Der Grosse Rat des Kantons Luzern,
-gestützt auf Artikel 61 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 19461,
-nach Einsicht in die Botschaft des Regierungsrates vom 27. März 1992 2,
+Der Kantonsrat des Kantons Luzern,
+gestützt auf Artikel 61 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 19461 und auf Artikel 54 des Bundesgesetzes über die
+Invalidenversicherung (IVG) vom 19. Juni 19592,
+nach Einsicht in die Botschaft des Regierungsrates vom 17. April 20183,
 beschliesst:
 
-1 Ausgleichskasse
-1.1 Organisation
+1 Sozialversicherungszentrum
+1.1 Allgemeines
 § 1
 
-Rechtsform
-Unter dem Namen «Ausgleichskasse Luzern», im folgenden Ausgleichskasse genannt,
-wird eine selbständige Anstalt des öffentlichen Rechts des Kantons Luzern mit eigener
-Rechtspersönlichkeit als Organ der eidgenössischen Alters- und Hinterlassenenversicherung errichtet.
+Rechtsform und Sitz
+Das Sozialversicherungszentrum des Kantons Luzern ist eine öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit.
 1
+
+2
 
 1
 2
+3
 
 *
 
-SR 831.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-GR 1992 600
+Der Verwaltungsrat bestimmt den Sitz des Sozialversicherungszentrums.
+
+SR 831.10
+SR 831.20
+B 126-2018
 Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 
-K 1992 2005 | G 1992 309
+K 2018 2952 | G 2018-066
 
 2
 
@@ -47,491 +55,466 @@ Nr. 880
 
 § 2
 
-Anwendbares Recht
-Das Bundesrecht über Organisation und Verfahren ist auf die Ausgleichskasse anzuwenden, soweit in diesem Gesetz nichts anderes bestimmt wird. Die §§ 14–16 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 19723 betreffend den Ausstand sind
-anzuwenden.
+Aufgaben
+Das Sozialversicherungszentrum koordiniert den Vollzug der Bundesgesetzgebung
+über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung durch
+die kantonale Ausgleichskasse und die kantonale IV-Stelle sowie die weiteren Aufgaben, die das Bundesrecht diesen Organen überträgt.
 1
+
+2
+
+Der Kanton überträgt dem Sozialversicherungszentrum die Durchführung der Arbeitslosenversicherung gemäss dem Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG) vom 25. Juni 19824. Soweit dieses Gesetz keine Bestimmungen enthält, sind die Einzelheiten in den entsprechenden Erlassen
+geregelt.
+3
+
+Der Kanton kann dem Sozialversicherungszentrum mit Zustimmung des Bundes weitere Aufgaben übertragen. Die Einzelheiten sind in den entsprechenden Erlassen geregelt.
+4
+
+Das Sozialversicherungszentrum stellt für die Erfüllung der Aufgaben gemäss den Absätzen 1–3 das notwendige Personal und die notwendige Infrastruktur zur Verfügung.
+5
+
+Der Regierungsrat kann mit anderen Kantonen vereinbaren, dass das Sozialversicherungszentrum Aufgaben gemäss den Absätzen 1–3 für sie übernimmt.
 
 § 3
-1
 
-Sitz
-Der Sitz der Ausgleichskasse ist Luzern.
+Gliederung
+Das Sozialversicherungszentrum gliedert sich in
+a.
+die Ausgleichskasse Luzern (nachfolgend Ausgleichskasse),
+b.
+die IV-Stelle Luzern (nachfolgend IV-Stelle),
+c.
+das Geschäftsfeld Wirtschaft und Arbeit,
+d.
+gegebenenfalls weitere Geschäftsfelder.
+1
 
 § 4
 
-Aufgaben
-Die Ausgleichskasse nimmt alle Aufgaben wahr, die ihr durch das Bundesrecht übertragen werden.
+Ausgleichskasse und IV-Stelle
+Die Ausgleichskasse und die IV-Stelle sind zwei separate kantonale öffentlich-rechtliche Anstalten mit eigener Rechtspersönlichkeit. Sie haben ihren Sitz am Sitz des Sozialversicherungszentrums.
 1
 
 2
 
-Der Kanton kann der Ausgleichskasse im Rahmen von Artikel 63 Absatz 4 AHVG
-kantonale Aufgaben übertragen.
+Die Ausgleichskasse und die IV-Stelle nehmen alle Aufgaben wahr, die ihnen das Bundesrecht überträgt. Sie vollziehen diese Aufgaben selbständig und handeln in eigenem
+Namen.
+3
+
+Die Ausgleichskasse und die IV-Stelle arbeiten nach Massgabe des Bundesrechts zusammen.
 
 § 5
 
-Aufsicht des Bundes
-Die Ausgleichskasse erfüllt ihre Aufgaben unter direkter Aufsicht der zuständigen Organe des Bundes.
-1
-
-§ 6
-
-Aufsicht des Kantons
-Kantonale Oberaufsichtsbehörde ist der Regierungsrat. Er wählt die Mitglieder der
-Aufsichtskommission und entscheidet über Beschwerden nach § 70 Absatz 2 des Personalgesetzes4. *
-1
-
-2
-
-Die dem Kanton zustehende Aufsicht in Verwaltungsangelegenheiten der Ausgleichskasse obliegt der Aufsichtskommission.
-3
-
-Die Aufsicht über die Durchführung übertragener kantonaler Aufgaben wird in den entsprechenden Erlassen geregelt.
-
-§ 7
-
 Organe
-Organe der Ausgleichskasse sind
+Organe des Sozialversicherungszentrums sind
 a.
-die Aufsichtskommission,
+der Verwaltungsrat,
 b.
-der Direktor oder die Direktorin,
-c.
-die AHV-Zweigstellen,
-d.
-die Revisionsstelle.
+die Geschäftsleitung,
 1
 
-3
 4
 
-SRL Nr. 40
-SRL Nr. 51
+SR 837.0
 
 Nr. 880
 
 3
 
-§ 8
+c.
+die Revisionsstelle.
+2
+Der Verwaltungsrat und die Revisionsstelle gemäss Absatz 1a und c sind gleichzeitig
+der Verwaltungsrat und die Revisionsstelle der Ausgleichskasse und der IV-Stelle.
 
-Kostentragung
-Die Verwaltungskosten für Bundesaufgaben werden nach Artikel 69 AHVG durch besondere Beiträge der Beitragspflichtigen und durch Zuschüsse des Bundes gedeckt.
+§ 6
+
+Aufsicht
+Der Regierungsrat übt die Oberaufsicht über das Sozialversicherungszentrum aus, soweit nicht eine spezielle Aufsicht des Bundes besteht.
 1
 
 2
 
-Die Kosten für übertragene kantonale Aufgaben sind der Ausgleichskasse vom Kanton
-zu vergüten.
+Die Aufsicht über die Durchführung übertragener kantonaler Aufgaben im Sinn von
+§ 2 Absatz 3 ist in den entsprechenden Erlassen geregelt.
 
-§ 9
+1.2 Verwaltungsrat
+§ 7
 
-Haftung und Rückgriff
-Die Ausgleichskasse haftet für Schäden, welche durch strafbare Handlungen oder infolge absichtlicher oder grobfahrlässiger Missachtung der Vorschriften von Organen
-oder Personal der Kasse und der AHV-Zweigstellen verursacht worden sind.
+Aufgaben
+Der Verwaltungsrat ist das oberste Organ des Sozialversicherungszentrums, der Ausgleichskasse und der IV-Stelle. Er nimmt die Aufsicht wahr, soweit das Bundesrecht
+oder das kantonale Recht nicht etwas anderes vorsehen.
 1
 
 2
 
-Der Kanton haftet
+Der Verwaltungsrat
 a.
-für Schäden aus der Erfüllung bundesrechtlicher Aufgaben ausschliesslich dem
-Bund nach Artikel 70 AHVG,
+wählt die Geschäftsleitung und deren Vorsitzenden oder Vorsitzende,
 b.
-für Schäden aus der Erfüllung übertragener kantonaler Aufgaben nach den kantonalen Bestimmungen.
-3
-Die einzelnen Einwohnergemeinden haften dem Kanton und der Ausgleichskasse für
-Schäden, welche das Personal ihrer AHV-Zweigstelle durch strafbare Handlungen oder
-durch absichtliche oder grobfahrlässige Missachtung der Vorschriften verursacht hat.
-4
-
-Die Organe und das Personal der Ausgleichskasse und der AHV-Zweigstellen haften
-persönlich für Schäden, die sie dem Kanton, der Einwohnergemeinde oder der Ausgleichskasse widerrechtlich und vorsätzlich oder grobfahrlässig verursacht haben.
+erteilt und widerruft die Genehmigung der Wahl des Personals der zweiten Hierarchiestufe des Sozialversicherungszentrums,
+c.
+bezeichnet die Revisionsstelle,
+d.
+erlässt die notwendigen Reglemente, wie das Geschäftsreglement und das Personalreglement,
+e.
+genehmigt das Organigramm und den Stellenplan des Sozialversicherungszentrums,
+f.
+stellt Gesuche für die Ausführung von Aufgaben der Ausgleichskasse durch Dritte
+nach Artikel 63 Absatz 5 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 19465,
+g.
+legt die Grundsätze zur Erhebung der Verwaltungskostenbeiträge nach Artikel 69
+Absatz 1 AHVG fest,
+h.
+erteilt und widerruft die Genehmigung der Wahl der Leiterinnen und Leiter der
+AHV-Zweigstellen,
+i.
+legt den Beitrag an die Kosten der AHV-Zweigstellen fest,
+j.
+beschliesst das Budget, die Jahresrechnung und den Jahresbericht des Sozialversicherungszentrums und der Ausgleichskasse; vorbehalten bleibt der Beschluss des
+Budgets der IV-Stelle sowie des Budgets des Geschäftsfeldes Wirtschaft und
+Arbeit betreffend die obligatorische Arbeitslosenversicherung durch den Bund,
+k.
+nimmt von den Berichten der Revisionsstelle Kenntnis,
 5
 
-Soweit das Bundesrecht keine Regelung enthält, richten sich Zuständigkeit und Verfahren nach dem Haftungsgesetz vom 13. September 19885.
+SR 831.10
+
+4
+
+Nr. 880
+
+l.
+
+nimmt zu allen Geschäften Stellung, die dem Bund zur Genehmigung vorzulegen
+sind, und prüft deren Auswirkungen auf den Kanton.
+3
+Der Verwaltungsrat kann die Vorbereitung und die Ausführung seiner Beschlüsse und
+die Überwachung von Geschäften Ausschüssen oder einzelnen Mitgliedern zuweisen. Er
+sorgt für eine angemessene Berichterstattung unter seinen Mitgliedern.
+4
+
+Die Reglemente des Verwaltungsrates sind in der Gesetzessammlung des Kantons zu
+veröffentlichen.
+
+§ 8
+
+Wahl und Zusammensetzung
+Der Verwaltungsrat besteht aus fünf bis neun Mitgliedern. Der Regierungsrat wählt
+den Präsidenten oder die Präsidentin und die übrigen Mitglieder des Verwaltungsrates.
+Mitarbeiterinnen und Mitarbeiter des Sozialversicherungszentrums können dem Verwaltungsrat nicht angehören.
+1
+
+2
+
+Der oder die Vorsitzende der Geschäftsleitung nimmt an den Sitzungen des Verwaltungsrates mit beratender Stimme teil. Er oder sie kann Anträge stellen. Der Verwaltungsrat kann bei Bedarf weitere Mitglieder der Geschäftsleitung und Dritte zuziehen.
+3
+
+Die Amtsdauer beträgt zwei Jahre. Die Wiederwahl ist maximal fünf Mal möglich. Der
+Regierungsrat regelt die Einzelheiten der Wahl und der Abberufung sowie der Entschädigung der Mitglieder des Verwaltungsrates durch Verordnung.
+
+1.3 Geschäftsleitung
+§ 9
+
+Zusammensetzung
+Der Geschäftsleitung gehören an:
+a.
+der Leiter oder die Leiterin der Ausgleichskasse,
+b.
+der Leiter oder die Leiterin der IV-Stelle,
+c.
+der Leiter oder die Leiterin des Geschäftsfeldes Wirtschaft und Arbeit,
+d.
+gegebenenfalls weitere vom Verwaltungsrat bezeichnete Mitglieder.
+2
+Der Verwaltungsrat wählt ein Mitglied nach Absatz 1 zum oder zur Vorsitzenden der
+Geschäftsleitung.
+1
 
 § 10
+1
+2
+
+Aufgaben
+Die Geschäftsleitung führt das Sozialversicherungszentrum.
+
+Sie erfüllt diejenigen Aufgaben, die nach der Gesetzgebung des Bundes und des
+Kantons und nach dem Reglement des Verwaltungsrates nicht der Ausgleichskasse, der
+IV-Stelle, dem Geschäftsfeld Wirtschaft und Arbeit oder einem anderen Geschäftsfeld
+zur selbständigen Erledigung zugewiesen sind.
+
+Nr. 880
+
+§ 11
+
+5
+
+Leiterinnen und Leiter der Ausgleichskasse, der IV-Stelle und des Geschäftsfeldes Wirtschaft und Arbeit
+1
+Die Leiterinnen und Leiter der Ausgleichskasse, der IV-Stelle und des Geschäftsfeldes
+Wirtschaft und Arbeit
+a.
+sind verantwortlich für die zweckmässige Verwendung ihrer Mittel,
+b.
+erlassen für ihr Geschäftsfeld interne Weisungen,
+c.
+können einzelne ihrer Aufgaben delegieren,
+d.
+vertreten die Ausgleichskasse beziehungsweise die IV-Stelle oder das Geschäftsfeld Wirtschaft und Arbeit nach aussen und verkehren direkt mit den Bundesstellen, den Beitragspflichtigen und den Versicherten,
+e.
+nehmen in ihrem Geschäftsfeld alle Aufgaben wahr, die nicht einem anderen Organ übertragen sind.
+
+1.4 Revisionsstelle
+§ 12
+1
+
+Die Revisionsstelle prüft das Rechnungswesen und die Geschäftsführung des Sozialversicherungszentrums. Soweit es um den Vollzug von Bundesrecht geht, erfüllt sie zudem die Revisionsaufgaben nach der Bundesgesetzgebung. Vorbehalten bleiben Revisionen des Bundes.
+2
+
+Die Revisionsberichte sind dem Präsidenten oder der Präsidentin des Verwaltungsrates, der Geschäftsleitung und gegebenenfalls dem Bund zuzustellen.
+
+1.5 AHV-Zweigstellen
+§ 13
+
+Errichtung und Kostenbeitrag
+Jede Einwohnergemeinde errichtet eine AHV-Zweigstelle. Diese untersteht fachlich
+der direkten Aufsicht der Ausgleichskasse.
+1
+
+2
+
+Wo die Verhältnisse es rechtfertigen, kann die Ausgleichskasse mehreren Einwohnergemeinden bewilligen, eine gemeinsame AHV-Zweigstelle zu errichten.
+3
+
+Die Einwohnergemeinden erhalten von der Ausgleichskasse einen jährlichen Beitrag
+an die Kosten der AHV-Zweigstellen.
+
+§ 14
+
+Führung
+Der Gemeinderat wählt zur Sicherstellung der ordnungsgemässen Führung der AHVZweigstelle einen Leiter oder eine Leiterin und stellt das notwendige Personal zur Verfügung.
+1
+
+6
+
+Nr. 880
+
+2
+
+Die Wahl des Leiters oder der Leiterin der AHV-Zweigstelle ist vom Verwaltungsrat
+zu genehmigen. Die Genehmigung erfolgt nach dem Bestehen einer von der Ausgleichskasse durchgeführten Fähigkeitsprüfung.
+3
+
+Ist die ordnungsgemässe Führung einer Zweigstelle nicht gewährleistet, trifft die Ausgleichskasse die erforderlichen Massnahmen und beantragt dem Verwaltungsrat nötigenfalls den Widerruf der Genehmigung der Wahl des Leiters oder der Leiterin der AHVZweigstelle.
+
+1.6 Arbeitgeberkontrolle
+§ 15
+1
+
+Die Ausgleichskasse führt eine Kontrollstelle, welche die Arbeitgeberkontrollen nach
+Artikel 68 Absatz 2 AHVG sicherstellt. Die Kontrollstelle erstattet dem Leiter oder der
+Leiterin der Ausgleichskasse periodisch Bericht.
+2
+
+Die Ausgleichskasse kann externe Kontrollstellen mit der Durchführung von Arbeitgeberkontrollen beauftragen. Diese müssen die Voraussetzungen von Artikel 68 AHVG erfüllen.
+
+1.7 Personal
+§ 16
+1
+
+Soweit der Bund im Rahmen seiner Kompetenzen keine abweichenden Regelungen
+trifft, gilt für das Personal des Sozialversicherungszentrums das Gesetz über das öffentlich-rechtliche Arbeitsverhältnis (Personalgesetz) vom 26. Juni 20016, mit Ausnahme
+der §§ 3, 43 und 69. Die §§ 30a–32, 35, 36 und 60 sind sinngemäss anwendbar.
+2
+
+Für personalrechtliche Entscheide, die nicht dem Verwaltungsrat vorbehalten sind, bestimmt das Personalreglement die Zuständigkeit.
+
+6
+
+SRL Nr. 51
+
+Nr. 880
+
+7
+
+2 Finanzierung
+§ 17
+
+Grundsätze
+Die Verwaltungskosten des Sozialversicherungszentrums werden anteilmässig von der
+Ausgleichskasse, der IV-Stelle und der Arbeitslosenversicherung gedeckt
+a.
+bei der Ausgleichskasse und den AHV-Zweigstellen durch Verwaltungskostenbeiträge gemäss Artikel 69 Absätze 1, 2 und 2bis AHVG7,
+b.
+bei der IV-Stelle durch Kostenvergütungen gemäss Artikel 67 Absatz 1a des Bundesgesetzes über die Invalidenversicherung (IVG) vom 19. Juni 19598.
+c.
+bei der obligatorischen Arbeitslosenversicherung durch Beiträge gemäss Artikel
+92 Absätze 1, 7 und 7bis AVIG9.
+2
+Die Finanzierung übertragener kantonaler Aufgaben im Sinn von § 2 Absatz 3 richtet
+sich nach den Bestimmungen in den entsprechenden Erlassen.
+1
+
+3
+
+Das Sozialversicherungszentrum hat die zur sachgemässen Aufteilung notwendigen
+Rechnungen zu führen.
+
+§ 18
 
 Haftungs- und Reservefonds
-Das Vermögen der ehemaligen Wehrmannsausgleichskasse dient
+Die Ausgleichskasse führt
 a.
-als Fonds zur Sicherstellung der Haftung des Kantons nach Artikel 70 AHVG,
+einen Fonds zur Sicherstellung der Haftung des Kantons nach Artikel 70
+AHVG10,
 b.
-als Reservefonds für besondere Aufwendungen der Ausgleichskasse.
+einen Reservefonds für besondere Aufwendungen der Ausgleichskasse.
 2
 Die Fonds werden von der Ausgleichskasse angelegt und sind angemessen zu verzinsen.
 1
 
 3
 
-Die Verfügung über die Fonds steht kollektiv dem Präsidenten oder der Präsidentin der
-Aufsichtskommission und dem Direktor oder der Direktorin der Ausgleichskasse zu.
+Der Präsident oder die Präsidentin des Verwaltungsrates und der Leiter oder die Leiterin der Ausgleichskasse verfügen kollektiv über die Fonds.
 
-5
-
-SRL Nr. 23
-
-4
-
-Nr. 880
-
-1.2 Aufsichtskommission
-§ 11
-
-Aufgaben
-Die Aufsichtskommission nimmt als oberste kantonale Verwaltungsbehörde der Ausgleichskasse die Aufsicht in Verwaltungsangelegenheiten wahr, die weder der Aufsicht
-des Bundes noch der richterlichen Prüfung unterliegen.
-1
-
-2
-
-Die Aufsichtskommission
-a.
-wählt den Direktor oder die Direktorin und Vizedirektoren oder Vizedirektorinnen,
-b.
-genehmigt Organigramm und Stellenplan,
-c.
-stellt Gesuche für die Ausführung von Kassenaufgaben durch Dritte nach Artikel
-63 Absatz 5 AHVG,
-d.
-legt die Grundsätze zur Erhebung der Verwaltungskostenbeiträge nach Artikel 69
-Absatz 1 AHVG fest,
-e.
-erteilt und widerruft die Genehmigung der Wahl von Leitern oder Leiterinnen der
-AHV-Zweigstellen,
-f.
-legt den Beitrag an die Kosten der AHV-Zweigstellen fest,
-g.
-bezeichnet die Revisionsstelle nach Artikel 68 AHVG,
-h.
-nimmt von den Berichten der Revisionsstelle Kenntnis und genehmigt die Rechnungen der Ausgleichskasse,
-i.
-bestellt ihr Sekretariat.
-3
-Die Aufsichtskommission kann die Bearbeitung einzelner Geschäfte an Ausschüsse delegieren.
-
-§ 12
-
-Zusammensetzung
-Der Aufsichtskommission gehören der Vorsteher oder die Vorsteherin des Gesundheitsund Sozialdepartementes sowie sechs vom Regierungsrat gewählte Mitglieder an, welche die Beitragspflichtigen und die Versicherten angemessen vertreten. *
-1
-
-2
-
-Der Direktor oder die Direktorin der Ausgleichskasse nimmt an den Sitzungen der Aufsichtskommission und ihrer Ausschüsse mit beratender Stimme teil und kann Anträge
-stellen.
-3
-
-Mitarbeiter und Mitarbeiterinnen der Ausgleichskasse und der AHV-Zweigstellen können der Aufsichtskommission nicht angehören.
-
-Nr. 880
-
-5
-
-1.3 Leitung und Personal
-§ 13
-
-Leitung
-Der Direktor oder die Direktorin leitet als geschäftsführendes Organ die Ausgleichskasse und
-a.
-ist verantwortlich für die zweckmässige Verwendung der kasseneigenen Mittel,
-b.
-erlässt interne Weisungen, kann einzelne Aufgaben delegieren und nimmt alle
-Kompetenzen wahr, die nicht andern Organen vorbehalten sind,
-c.
-vertritt die Ausgleichskasse nach aussen und verkehrt direkt mit den Bundesstellen, den Beitragspflichtigen und den Versicherten.
-1
-
-§ 14
-
-Personal
-Der Ausgleichskasse wird im Rahmen des Stellenplans das für die Erfüllung der Aufgaben erforderliche Personal zur Verfügung gestellt.
-1
-
-2
-
-Soweit nicht die Aufsichtskommission zuständig ist, wird das Personal vom Direktor
-oder von der Direktorin gewählt.
-3
-
-Das Personal steht in der Regel im öffentlich-rechtlichen Angestelltenverhältnis zur
-Ausgleichskasse.
-
-§ 15
-
-Personalrecht
-Soweit der Bund im Rahmen seiner Kompetenzen keine abweichenden Regelungen
-trifft, sind für die Ausgestaltung der Arbeitsverhältnisse die Bestimmungen des Personalgesetzes6 sinngemäss wie für Gemeinwesen ohne selbständige Regelungen nach § 1
-Absatz 5 des Personalgesetzes anzuwenden. *
-1
-
-2
-
-Für personalrechtliche Entscheide, die nicht dem Regierungsrat oder der Aufsichtskommission vorbehalten sind, ist der Direktor oder die Direktorin zuständig.
-
-1.4 AHV-Zweigstellen
-§ 16
-
-Errichtung und Kostenbeitrag
-Jede Einwohnergemeinde errichtet eine AHV-Zweigstelle im Sinn von Artikel 65 Absatz 2 AHVG, die fachlich der direkten Aufsicht und dem Weisungsrecht der Ausgleichskasse untersteht.
-1
-
-2
-
-Wo es die Verhältnisse rechtfertigen, kann die Ausgleichskasse mehreren Gemeinden
-die Errichtung einer gemeinsamen Zweigstelle bewilligen.
-
-6
-
-SRL Nr. 51
-
-6
-
-Nr. 880
-
-3
-
-Die Einwohnergemeinden erhalten von der Ausgleichskasse einen jährlichen Beitrag an
-die Kosten der Zweigstellen.
-
-§ 17
-
-Führung
-Zur Sicherstellung der ordnungsgemässen Führung der AHV-Zweigstelle wählt der
-Gemeinderat einen Leiter oder eine Leiterin und stellt das erforderliche Personal zur
-Verfügung.
-1
-
-2
-
-Die Wahl des Leiters oder der Leiterin einer AHV-Zweigstelle ist von der Aufsichtskommission zu genehmigen. Die Genehmigung erfolgt nach Bestehen einer von der
-Ausgleichskasse durchgeführten Fähigkeitsprüfung.
-3
-
-Ist die ordnungsgemässe Führung einer Zweigstelle nicht gewährleistet, trifft die Ausgleichskasse die erforderlichen Massnahmen und beantragt nötigenfalls den Widerruf
-der Wahlgenehmigung.
-
-1.5 Revisionsstelle
-§ 18
-1
-
-Die Aufsichtskommission bezeichnet die Revisionsstelle, welche die Kassenrevisionen
-nach Artikel 68 Absatz 1 AHVG durchführt.
-2
-
-Die Revisionsstelle arbeitet nach den Weisungen des Bundes, erstattet schriftlich Bericht über ihre Feststellungen und stellt die nötigen Anträge.
-3
-
-Die Revisionsberichte werden dem Bund, dem Präsidenten oder der Präsidentin der
-Aufsichtskommission und dem Direktor oder der Direktorin der Ausgleichskasse zugestellt.
-
-1.6 Verschiedene Bestimmungen
 § 19
 
-Arbeitgeberkontrolle
-Die Ausgleichskasse führt eine Kontrollstelle, welche die Arbeitgeberkontrollen nach
-Artikel 68 Absatz 2 AHVG sicherstellt und dem Direktor oder der Direktorin periodisch
-Bericht erstattet.
-1
-
-2
-
-Die Ausgleichskasse kann mit der Durchführung von Arbeitgeberkontrollen auch externe Kontrollstellen beauftragen, welche die Voraussetzungen von Artikel 68 AHVG erfüllen.
-
-Nr. 880
-
-7
-
-§ 20
-
-Schweigepflicht, Akteneinsicht und Datenschutz
-Personen, die Aufgaben der Ausgleichskasse oder ihrer Zweigstellen wahrnehmen, unterstehen der Schweigepflicht gemäss Artikel 50 AHVG. Die Schweigepflicht bleibt
-auch nach Beendigung der Tätigkeit für die Ausgleichskasse oder ihre Zweigstellen bestehen.
-1
-
-2
-
-Die Gewährung von Akteneinsicht und der Datenschutz richten sich nach den Vorschriften des Bundesrechts. Dies gilt auch für die übertragenen kantonalen Aufgaben.
-Das Datenschutzgesetz vom 2. Juli 19907 wird nur angewendet, soweit ihm der Regierungsrat die Ausgleichskasse ausdrücklich unterstellt (§ 3 Unterabsatz c Datenschutzgesetz) und das Bundesrecht keine Bestimmungen enthält.
-3
-
-2 Allgemeine Vollzugsbestimmungen
-§ 21
-
-Rechtsschutz und Strafverfahren
-
-Gegen Verfügungen der Ausgleichskasse kann beim Kantonsgericht 8 Beschwerde erhoben werden. Soweit das Bundesrecht keine abweichenden Bestimmungen enthält, ist das
-Gesetz über die Verwaltungsrechtspflege 9 anzuwenden.
-1
-
-2
-
-Verfolgung und Beurteilung von strafbaren Handlungen nach den Artikeln 87–89
-AHVG sind Sache der ordentlichen Strafuntersuchungs- und Gerichtsbehörden. Die
-rechtskräftigen Urteile und Einstellungsverfügungen sind nach Artikel 90 Absatz 2
-AHVG den zuständigen Bundesbehörden zuzustellen.
-
-§ 22
-
 Beitragserlass
-Vor Erlass der Mindestbeiträge ist gemäss Artikel 11 Absatz 2 AHVG der Gemeinderat
-am Wohnsitz der Versicherten anzuhören.
+
+Vor Erlass der Mindestbeiträge im Sinn von Artikel 11 Absatz 2 AHVG11 ist der
+Gemeinderat am Wohnsitz der Versicherten anzuhören.
 1
 
 2
 
-Die Gemeinde am Wohnsitz der Versicherten trägt die Hälfte der erlassenen Mindestbeiträge. *
+Die Gemeinden tragen die Hälfte der erlassenen Mindestbeiträge. Der Anteil der einzelnen Gemeinde berechnet sich nach der ständigen Wohnbevölkerung des Vorjahres
+gemäss den Erhebungen der Lustat Statistik Luzern.
 
-3…*
-§ 23 *
 7
 8
-
 9
-
-…
-
-SRL Nr. 38
-Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
-2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
-SRL Nr. 40
-
-8
-
-Nr. 880
-
-4 Übergangs- und Schlussbestimmungen
-§ 24
-
-Besitzstand
-Personen, die bisher bei der Ausgleichskasse beamtenrechtlich angestellt waren, haben
-Anspruch auf Fortführung der beamtenrechtlichen Anstellung bei der Ausgleichskasse.
-1
-
-§ 25
-
-Aufhebung bisherigen Rechts
-Aufgehoben werden
-a.
-das Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 10. Mai 194910,
-b.
-die Verordnung über die Ausgleichskasse des Kantons Luzern vom 7. Juli 1980 11.
-1
-
-§ 26
-
-Inkrafttreten
-
-Das Gesetz unterliegt dem fakultativen Referendum 12. Es tritt unter Vorbehalt der Genehmigung des Bundes am 1. Januar 1993 in Kraft 13.
-1
-
 10
 11
-12
-13
 
-G XIV 147 (SRL Nr. 880)
-G 1980 106 (SRL Nr. 880a)
-Die Referendumsfrist ist am 13. November 1992 unbenützt abgelaufen.
-Das Gesetz wurde vom Eidg. Departement des Innern am 16. Dezember 1992 genehmigt.
+SR 831.10
+SR 831.20
+SR 837.0
+SR 831.10
+SR 831.10
+
+8
 
 Nr. 880
 
+3 Haftung und Rückgriff
+§ 20
+
+Haftung
+Die Haftung für Schäden aus der bundesrechtlichen Tätigkeit der Ausgleichskasse, der
+IV-Stelle und der obligatorischen Arbeitslosenversicherung des Geschäftsfeldes
+Wirtschaft und Arbeit richtet sich nach Bundesrecht.
+1
+
+2
+
+Die Haftung für Schäden aus der Erfüllung von übertragenen kantonalen Aufgaben im
+Sinn von § 2 Absatz 3 richtet sich nach dem Haftungsgesetz vom 13. September 198812.
+
+§ 21
+
+Rückgriff
+Der Rückgriff auf die Gemeinden, das Sozialversicherungszentrum oder das fehlbare
+Personal richtet sich nach dem Haftungsgesetz13.
+1
+
+2
+
+Das Sozialversicherungszentrum kann auf die fehlbaren Mitglieder des Verwaltungsrates Rückgriff nehmen. Die Bestimmungen des Haftungsgesetzes gelten sinngemäss.
+
+4 Datenschutz
+§ 22
+1
+
+Die Ausgleichskasse, die IV-Stelle, das Geschäftsfeld Wirtschaft und Arbeit sowie die
+übrigen Geschäftsfelder des Sozialversicherungszentrums beachten bei der Erfüllung ihrer Aufgaben die einschlägigen Bestimmungen des Datenschutzes.
+
+5 Schlussbestimmungen
+§ 23
+
+Rechtsschutz
+Das Recht auf Einsprache und Beschwerde gegen Verfügungen der Ausgleichskasse
+und der IV-Stelle richtet sich nach den Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 200014.
+1
+
+12
+13
+14
+
+SRL Nr. 23
+SRL Nr. 23
+SR 830.1
+
+Nr. 880
+
+§ 24
+
 9
+
+Übergangsbestimmungen
+Mit dem Inkrafttreten des Gesetzes
+a.
+übernimmt das Sozialversicherungszentrum die Anstellungsverhältnisse der Ausgleichskasse, der IV-Stelle und des Kantons betreffend die Dienststelle Wirtschaft
+und Arbeit,
+b.
+gehen sämtliche übrigen Rechte und Pflichten des Kantons betreffend die Dienststelle Wirtschaft und Arbeit auf das Sozialversicherungszentrum über.
+2
+Das Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 7. September 199215 und das Gesetz über die Einführung des Bundesgesetzes über die Invalidenversicherung vom 7. September 199216 bleiben anwendbar für die Revision und die Genehmigung der jeweiligen Rechnungen der Ausgleichskasse und der IV-Stelle für das letzte Geschäftsjahr vor dem Inkrafttreten dieses Gesetzes. Die Aufsichtskommissionen der Ausgleichskasse und der IV-Stelle genehmigen die
+jeweiligen Rechnungen spätestens sechs Monate nach Inkrafttreten dieses Gesetzes.
+Nach der Genehmigung endet die Amtsdauer der Mitglieder der Aufsichtskommissionen.
+1
+
+15
+16
+
+SRL Nr. 880
+SRL Nr. 882
+
+10
+
+Nr. 880
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
-§ 6 Abs. 1
-§ 12 Abs. 1
-§ 15 Abs. 1
-§ 22 Abs. 2
-Titel 3
-§ 23
 
 Beschlussdatum
-07.09.1992
-26.06.2001
-10.09.2012
-26.06.2001
-01.12.2014
-10.09.2007
-10.09.2007
+10.09.2018
 
 Inkrafttreten
-01.01.1993
-01.01.2003
-01.01.2013
-01.01.2003
-01.01.2016
-01.01.2008
-01.01.2008
+01.01.2019
 
 Änderung
 Erstfassung
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-aufgehoben
 
 Fundstelle G
-K 1992 2005 | G 1992 309
-G 2002 305
-G 2012 247
-G 2002 305
-G 2015 68
-G 2007 342
-G 2007 342
-
-10
+K 2018 2952 | G 2018066
 
 Nr. 880
 
+11
+
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
-07.09.1992
-26.06.2001
-26.06.2001
-10.09.2007
-10.09.2007
-10.09.2012
-01.12.2014
+10.09.2018
 
 Inkrafttreten
-01.01.1993
-01.01.2003
-01.01.2003
-01.01.2008
-01.01.2008
-01.01.2013
-01.01.2016
+01.01.2019
 
 Element
 Erlass
-§ 6 Abs. 1
-§ 15 Abs. 1
-Titel 3
-§ 23
-§ 12 Abs. 1
-§ 22 Abs. 2
 
 Änderung
 Erstfassung
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-eingefügt
 
 Fundstelle G
-K 1992 2005 | G 1992 309
-G 2002 305
-G 2002 305
-G 2007 342
-G 2007 342
-G 2012 247
-G 2015 68
+K 2018 2952 | G 2018066
