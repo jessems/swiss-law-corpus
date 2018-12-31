@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "853.2"
 title: "Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2017-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/853.2/versions/1122/show_as_json"
+version: "2019-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/853.2/versions/1691/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12697"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Gesetz<br>über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
 
-vom 25.10.2007 (Stand 01.01.2017)
+(kELG)
+
+vom 25.10.2007 (Stand 01.01.2019)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -33,7 +35,10 @@ beschliesst:
 
 <sup>1</sup> Bei Personen, die dauernd oder längere Zeit in einem Heim oder Spital leben, entsprechen die höchstens zulässigen jährlichen Kosten für Tagestaxen nach Abzug der Kantons- und Gemeindebeiträge folgendem Prozentsatz des Betrags für den allgemeinen Lebensbedarf für Alleinstehende gemäss Art. 10 Abs. 1 Bst. a Ziff. 1 ELG:
 
-- a. bei einem Aufenthalt in einem vom Kanton anerkannten Pflegeheim, Spital oder Behindertenwohnheim 500 Prozent;
+- a. \* bei einem Aufenthalt in einem vom Kanton anerkannten:
+  -  Pflegeheim
+  -  Spital
+  -  Behindertenwohnheim
 - b. in den übrigen Fällen 160 Prozent.
 
 <sup>2</sup> Der Betrag für persönliche Auslagen für in Heimen wohnende Personen beträgt:
@@ -47,9 +52,9 @@ beschliesst:
 
 ###### Art. 4 Bewertung von Liegenschaften
 
-<sup>1</sup> Grundstücke, die von anspruchsberechtigten Personen oder von Personen bewohnt werden, die in die Berechnung der Ergänzungsleistungen einbezogen werden, werden nach dem Steuerwert angerechnet.
+<sup>1</sup> Grundstücke, die von anspruchsberechtigten Personen oder von Personen bewohnt werden, die in die Berechnung der Ergänzungsleistungen einbezogen werden, werden nach dem Netto-Steuerwert angerechnet. \*
 
-<sup>2</sup> Grundstücke, die nicht von anspruchsberechtigten Personen oder von Personen bewohnt werden, die in die Berechnung der Ergänzungsleistungen einbezogen sind, werden nach dem Repartitionswert angerechnet, der für die interkantonale Steuerausscheidung massgebend ist.
+<sup>2</sup> Grundstücke, die nicht von anspruchsberechtigten Personen oder von Personen bewohnt werden, die in die Berechnung der Ergänzungsleistungen einbezogen sind, werden nach dem Steuerwert (100 Prozent) angerechnet. \*
 
 ###### Art. 5 Vergütung von Krankheits- und Behinderungskosten
 
@@ -107,7 +112,8 @@ Ursprüngliche Fundstelle: OGS 2007, 66 und 76
 geändert durch
 
 - Nachtrag vom 3. November 2011, genehmigt vom Eidgenössischen Departement des Innern EDI am 12. Dezember 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 60 und 74),
-- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April und 19. Mai 2016 (22.15.07), genehmigt vom Eidgenössischen Departement des Innern EDI am 7. September 2016, in Kraft seit 1. Januar 2017 (OGS 2016, 35 und 44)
+- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April und 19. Mai 2016 (22.15.07), genehmigt vom Eidgenössischen Departement des Innern EDI am 7. September 2016, in Kraft seit 1. Januar 2017 (OGS 2016, 35 und 44),
+- Nachtrag vom 17. Dezember 2018 (OGS 2018, 53), Botschaft und Vorlage des Regierungsrats vom 13. November 2018, Kantonsratssitzungen vom 5. und 17. Dezember 2018 (22.18.14), genehmigt vom Eidgenössischen Departement des Innern EDI am 25. Februar 2019, in Kraft seit 1. Januar 2019 (OGS 2019, 10)
 
 OGS 2007, 66
 
@@ -118,12 +124,24 @@ OGS 2007, 66
 | 25.10.2007 | 01.01.2008 | Erlass | Erstfassung | OGS 2007, 66 |
 | 03.11.2011 | 01.01.2012 | Art. 9 Abs. 1 | geändert | OGS 2011, 60 |
 | 19.05.2016 | 01.01.2017 | Art. 8 Abs. 2 | eingefügt | OGS 2016, 35 |
+| 17.12.2018 | 01.01.2019 | Art. 2 Abs. 1, a. | geändert | OGS 2018, 53 |
+| 17.12.2018 | 01.01.2019 | Art. 2 Abs. 1, a., 1. | eingefügt | OGS 2018, 53 |
+| 17.12.2018 | 01.01.2019 | Art. 2 Abs. 1, a., 2. | eingefügt | OGS 2018, 53 |
+| 17.12.2018 | 01.01.2019 | Art. 2 Abs. 1, a., 3. | eingefügt | OGS 2018, 53 |
+| 17.12.2018 | 01.01.2019 | Art. 4 Abs. 1 | geändert | OGS 2018, 53 |
+| 17.12.2018 | 01.01.2019 | Art. 4 Abs. 2 | geändert | OGS 2018, 53 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.10.2007 | 01.01.2008 | Erstfassung | OGS 2007, 66 |
+| Art. 2 Abs. 1, a. | 17.12.2018 | 01.01.2019 | geändert | OGS 2018, 53 |
+| Art. 2 Abs. 1, a., 1. | 17.12.2018 | 01.01.2019 | eingefügt | OGS 2018, 53 |
+| Art. 2 Abs. 1, a., 2. | 17.12.2018 | 01.01.2019 | eingefügt | OGS 2018, 53 |
+| Art. 2 Abs. 1, a., 3. | 17.12.2018 | 01.01.2019 | eingefügt | OGS 2018, 53 |
+| Art. 4 Abs. 1 | 17.12.2018 | 01.01.2019 | geändert | OGS 2018, 53 |
+| Art. 4 Abs. 2 | 17.12.2018 | 01.01.2019 | geändert | OGS 2018, 53 |
 | Art. 8 Abs. 2 | 19.05.2016 | 01.01.2017 | eingefügt | OGS 2016, 35 |
 | Art. 9 Abs. 1 | 03.11.2011 | 01.01.2012 | geändert | OGS 2011, 60 |
 
