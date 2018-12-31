@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341.1"
 title: "Kantonale Verordnung über die amtliche Vermessung"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/120768/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/120771/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21847"
 format: "pdf"
 ---
@@ -15,13 +15,11 @@ format: "pdf"
 
 Ordonnance
 cantonale sur la mensuration officielle (OCMO)
-du 05.03.1997 (état au 01.01.2016)
+du 05.03.1997 (état au 01.01.2019)
 
 Le Conseil-exécutif du canton de Berne,
-vu les articles 12, 13, alinéa 2, 17, alinéa 2, 23, alinéa 2 et 42, alinéa 1 de
-l’ordonnance fédérale du 18 novembre 1992 sur la mensuration officielle
-(OMO)1) et l’article 67 de la loi cantonale du 8 juin 2015 sur la géoinformation
-(LCGéo)2) *
+vu les articles 12, 13, alinéa 2, 17, alinéa 2, 23, alinéa 2 et 42, alinéa 1 de l’ordonnance fédérale du 18 novembre 1992 sur la mensuration officielle (OMO) 1)
+et l’article 67 de la loi cantonale du 8 juin 2015 sur la géoinformation (LCGéo)2) *
 arrête:
 
 1 Mise à jour permanente et gestion des données de la
@@ -41,20 +39,16 @@ h*
 
 1)
 
-assure la mise à jour permanente des éléments de la mensuration
-officielle et fournit les données au service spécialisé du canton au sens de
+assure la mise à jour permanente des éléments de la mensuration officielle et fournit les données au service spécialisé du canton au sens de
 l’article 7 LCGéo;
 exécute les mandats relatifs aux modifications des limites de biens-fonds
 et à la pose ou au rétablissement des signes de démarcation;
-permet la consultation des données de la mensuration officielle et en
-remet, sur demande, des extraits et des restitutions;
+permet la consultation des données de la mensuration officielle et en remet, sur demande, des extraits et des restitutions;
 dresse les plans du registre foncier et en atteste l'exactitude;
 assure l'entretien des données qui lui ont été confiées;
-archive les extraits destinés à la tenue du registre foncier et la
-documentation technique;
+archive les extraits destinés à la tenue du registre foncier et la documentation technique;
 communique au service du cadastre toute modification représentable sur
-le plan d’ensemble des données de la mensuration officielle dans la
-région n’ayant pas fait l’objet d’une mensuration;
+le plan d’ensemble des données de la mensuration officielle dans la région n’ayant pas fait l’objet d’une mensuration;
 communique toute obtention de données au service du cadastre dans le
 cadre du rapport annuel.
 
@@ -71,49 +65,40 @@ RSB 215.341
 2
 
 Il ou elle se procure les ressources personnelles et matérielles nécessaires à
-l’accomplissement de ses tâches. Il ou elle garantit que son système
-informatique respecte les exigences définies à l’article 45 de l’ordonnance
-technique du DDPS du 10 juin 1994 sur la mensuration officielle (OTEMO) 1) et
-à l’article 15 de l’ordonnance technique du DFJP et du DDPS du 28 décembre
-2012 concernant le registre foncier (OTRF)2). *
+l’accomplissement de ses tâches. Il ou elle garantit que son système informatique respecte les exigences définies à l’article 45 de l’ordonnance technique
+du DDPS du 10 juin 1994 sur la mensuration officielle (OTEMO) 1) et à l’article
+15 de l’ordonnance technique du DFJP et du DDPS du 28 décembre 2012
+concernant le registre foncier (OTRF)2). *
 3
 
-La commune met à la disposition du géomètre conservateur ou de la
-géomètre conservatrice les éléments de la mensuration officielle qui lui sont
-nécessaires.
+La commune met à la disposition du géomètre conservateur ou de la géomètre conservatrice les éléments de la mensuration officielle qui lui sont nécessaires.
 Art. 2
 
-Obligations du géomètre conservateur et de la géomètre
-conservatrice
+Obligations du géomètre conservateur et de la géomètre conservatrice
 1 Principe
 1
-Le géomètre conservateur ou la géomètre conservatrice est tenue de
-s'acquitter de ses tâches conformément aux prescriptions et dans les délais.
+Le géomètre conservateur ou la géomètre conservatrice est tenue de s'acquitter de ses tâches conformément aux prescriptions et dans les délais.
 2
 
 Il ou elle met à jour les constructions projetées avec leurs adresses dans un
 délai de quatre semaines à compter de la réception du permis de construire. Il
 ou elle met à jour les constructions neuves ou modifiées dans un délai de six
-mois à compter de la réception de la déclaration spontanée en matière de
-police des constructions. *
+mois à compter de la réception de la déclaration spontanée en matière de police des constructions. *
 3
 
 Il ou elle est tenue d'assumer les mandats portant sur des tâches qui relèvent
 de sa compétence.
 4
 
-Il ou elle a le droit de refuser des mandats si l'avance de frais prévue par
-l'article 61 LCGéo3) n'est pas accordée. *
+Il ou elle a le droit de refuser des mandats si l'avance de frais prévue par l'article 61 LCGéo3) n'est pas accordée. *
 Art. 3
 2 Obligation de se récuser
 1
-Dans l'accomplissement de ses tâches, le géomètre conservateur ou la
-géomètre conservatrice se récuse s'il ou elle a un intérêt personnel dans
-l'affaire ou pourrait apparaître comme prévenue pour d'autres raisons.
+Dans l'accomplissement de ses tâches, le géomètre conservateur ou la géomètre conservatrice se récuse s'il ou elle a un intérêt personnel dans l'affaire
+ou pourrait apparaître comme prévenue pour d'autres raisons.
 2
 
-Dans ces cas, il ou elle transmet le dossier à son suppléant ou à sa
-suppléante.
+Dans ces cas, il ou elle transmet le dossier à son suppléant ou à sa suppléante.
 
 1)
 2)
@@ -130,33 +115,25 @@ RSB 215.341
 Art. 4
 3 Direction personnelle
 1
-Le géomètre conservateur ou la géomètre conservatrice dirige
-personnellement les travaux. Leur délégation à des tiers indépendants
-nécessite l'accord du service du cadastre. *
+Le géomètre conservateur ou la géomètre conservatrice dirige personnellement les travaux. Leur délégation à des tiers indépendants nécessite l'accord
+du service du cadastre. *
 2
 
-Il ou elle répond des activités des employés ou des tiers indépendants
-mandatés comme s'il s'agissait des siennes propres.
+Il ou elle répond des activités des employés ou des tiers indépendants mandatés comme s'il s'agissait des siennes propres.
 Art. 5
 4 Suppléance
 1
-En cas d’absence de plus de deux semaines, il convient de confier la
-suppléance à un ingénieur géomètre breveté inscrit au registre ou à une
-ingénieure géomètre brevetée inscrite au registre. *
+En cas d’absence de plus de deux semaines, il convient de confier la suppléance à un ingénieur géomètre breveté inscrit au registre ou à une ingénieure géomètre brevetée inscrite au registre. *
 Art. 6
 
-5 Erreurs et lacunes dans les données de la mensuration
-officielle *
+5 Erreurs et lacunes dans les données de la mensuration officielle *
 1
 Le géomètre conservateur ou la géomètre conservatrice est tenue de rectifier
-à ses frais les erreurs qu'il ou elle a commises dans les données de la
-mensuration officielle. Le service du cadastre et la commune peuvent impartir
-des délais à cet effet. *
+à ses frais les erreurs qu'il ou elle a commises dans les données de la mensu ration officielle. Le service du cadastre et la commune peuvent impartir des délais à cet effet. *
 2
 
 Le géomètre conservateur ou la géomètre conservatrice qui constate, dans
-les données de la mensuration officielle, des erreurs qu'il ou elle n'a pas
-commises en avisera la commune et le service du cadastre. *
+les données de la mensuration officielle, des erreurs qu'il ou elle n'a pas com mises en avisera la commune et le service du cadastre. *
 3
 
 …*
@@ -171,8 +148,7 @@ Art. 8
 officielle
 1
 Le canton répond de l'endommagement et de la destruction d'éléments de la
-mensuration officielle suite à un incendie ou à des sinistres causés par les
-éléments naturels. Il s'assure contre ces risques pour les frais de réparation.
+mensuration officielle suite à un incendie ou à des sinistres causés par les élé ments naturels. Il s'assure contre ces risques pour les frais de réparation.
 2
 
 Le géomètre conservateur ou la géomètre conservatrice répond des autres
@@ -180,9 +156,8 @@ dommages. Il ou elle peut conclure une assurance à cet effet.
 Art. 9
 8 Remise de l'œuvre cadastrale après expiration du contrat
 1
-Une fois le contrat expiré, le géomètre conservateur ou la géomètre
-conservatrice transmet les éléments de l'œuvre cadastrale à son successeur
-ou à sa successeuse selon les instructions du service du cadastre. *
+Une fois le contrat expiré, le géomètre conservateur ou la géomètre conservatrice transmet les éléments de l'œuvre cadastrale à son successeur ou à sa
+successeuse selon les instructions du service du cadastre. *
 
 215.341.1
 
@@ -202,23 +177,18 @@ b
 la fourniture de renseignements généraux,
 c * les avis transmis au service du cadastre concernant la mise à jour du plan
 d'ensemble,
-d * les dépenses causées par la délivrance des données en vue de leur
-archivage conformément à l’article 10 LCGéo et de leur sécurité
-conformément à l’article 11, alinéa 3.
+d * les dépenses causées par la délivrance des données en vue de leur archivage conformément à l’article 10 LCGéo et de leur sécurité conformément à l’article 11, alinéa 3.
 2
-Au surplus, le géomètre conservateur ou la géomètre conservatrice est
-indemnisée par le biais des émoluments qu'il ou elle perçoit pour ses travaux.
+Au surplus, le géomètre conservateur ou la géomètre conservatrice est indemnisée par le biais des émoluments qu'il ou elle perçoit pour ses travaux.
 Art. 11
 Relations avec le service du cadastre *
 1
 Au mois de janvier, le géomètre conservateur ou la géomètre conservatrice
-fait un rapport au service du cadastre sur l'activité exercée durant l'année
-précédente. *
+fait un rapport au service du cadastre sur l'activité exercée durant l'année précédente. *
 2
 
-Les éléments de la mensuration officielle sont en tout temps à la
-disposition du service du cadastre et de ses organes et de ses organes pour
-être consultés. *
+Les éléments de la mensuration officielle sont en tout temps à la disposition du service du cadastre et de ses organes et de ses organes pour être
+consultés. *
 3
 
 Le service du cadastre peut sauvegarder périodiquement les données de la
@@ -226,55 +196,43 @@ mensuration officielle. *
 Art. 12
 Relations avec le bureau du registre foncier
 1
-Le géomètre conservateur ou la géomètre conservatrice et le bureau du
-registre foncier se prêtent mutuellement assistance. Ils fournissent
-gratuitement les renseignements nécessaires à l'accomplissement de leurs
-tâches.
+Le géomètre conservateur ou la géomètre conservatrice et le bureau du registre foncier se prêtent mutuellement assistance. Ils fournissent gratuitement
+les renseignements nécessaires à l'accomplissement de leurs tâches.
 2
 
 Le géomètre conservateur ou la géomètre conservatrice veille à ce que la
-couche d'information «biens-fonds» concorde avec le registre foncier. Les
-données de la première ne peuvent être modifiées à titre définitif qu'après avoir
-été inscrites au second.
+couche d'information «biens-fonds» concorde avec le registre foncier. Les données de la première ne peuvent être modifiées à titre définitif qu'après avoir été
+inscrites au second.
+3
+
+Au surplus, les relations entre le géomètre conservateur ou la géomètre
+conservatrice et le bureau du registre foncier sont régies par les instructions de
+la Direction de la justice, des affaires communales et des affaires ecclésiastiques et de la Direction des travaux publics, des transports et de l'énergie.
 
 5
 
 215.341.1
 
-3
-
-Au surplus, les relations entre le géomètre conservateur ou la géomètre
-conservatrice et le bureau du registre foncier sont régies par les instructions de
-la Direction de la justice, des affaires communales et des affaires
-ecclésiastiques et de la Direction des travaux publics, des transports et de
-l'énergie.
 4
 
-Le Conseil-exécutif tranche en dernière instance cantonale les litiges
-survenant entre le géomètre conservateur ou la géomètre conservatrice et le
-bureau du registre foncier. *
+Le Conseil-exécutif tranche en dernière instance cantonale les litiges survenant entre le géomètre conservateur ou la géomètre conservatrice et le bureau
+du registre foncier. *
 Art. 12a * Réquisition d'inscription et suppression des affaires en cours
 1
 L'inscription au registre foncier des affaires en cours relevant de la couche
-d'information «biens-fonds» doit être requise dans l'année qui suit
-l'établissement de l'acte de mutation. Le géomètre conservateur ou la
-géomètre conservatrice renseigne le mandant ou la mandante à ce sujet.
+d'information «biens-fonds» doit être requise dans l'année qui suit l'établissement de l'acte de mutation. Le géomètre conservateur ou la géomètre conservatrice renseigne le mandant ou la mandante à ce sujet.
 2
 
 Le bureau du registre foncier peut, pour de justes motifs, prolonger le délai de
-réquisition d'inscription sur demande du mandant ou de la mandante, ou, à
-défaut, du propriétaire foncier ou de la propriétaire foncière. La demande de
-prolongation doit être adressée par écrit au bureau du registre foncier
-compétent avant l'échéance du délai d'une année. *
+réquisition d'inscription sur demande du mandant ou de la mandante, ou, à défaut, du propriétaire foncier ou de la propriétaire foncière. La demande de prolongation doit être adressée par écrit au bureau du registre foncier compétent
+avant l'échéance du délai d'une année. *
 3
 
 Sur injonction du bureau du registre foncier, le géomètre conservateur ou la
-géomètre conservatrice annule les affaires en cours n'ayant fait l'objet
-d'aucune réquisition d'inscription dans le délai prescrit ou prolongé. *
+géomètre conservatrice annule les affaires en cours n'ayant fait l'objet d'aucune réquisition d'inscription dans le délai prescrit ou prolongé. *
 4
 
-Les frais d'annulation de la mutation et de rétablissement éventuel de
-l'abornement antérieur sont supportés par le mandant ou la mandante.
+Les frais d'annulation de la mutation et de rétablissement éventuel de l'abornement antérieur sont supportés par le mandant ou la mandante.
 Art. 12b * Système d’annonces
 1
 La notification des décisions rendues en matière de construction au géomètre
@@ -289,23 +247,21 @@ concernant des projets de bâtiments ou d’installations.
 3
 
 L’autorité qui approuve un bâtiment, une installation, un défrichement ou un
-reboisement dans le cadre d’une procédure spéciale communique son
-autorisation au géomètre conservateur ou à la géomètre conservatrice.
-
-215.341.1
-
-6
-
+reboisement dans le cadre d’une procédure spéciale communique son autorisation au géomètre conservateur ou à la géomètre conservatrice.
 4
 
-Les autorités délivrant les permis de construire informent le géomètre
-conservateur ou la géomètre conservatrice des permis échus dans un délai de
-trois mois.
+Les autorités délivrant les permis de construire informent le géomètre conservateur ou la géomètre conservatrice des permis échus dans un délai de trois
+mois.
 5
 
 Les communes transmettent sans délai au géomètre conservateur ou à la
 géomètre conservatrice les nouvelles adresses de bâtiments ou celles qui ont
 été modifiées.
+
+215.341.1
+
+6
+
 6
 
 Le géomètre conservateur ou la géomètre conservatrice transmet sans délai
@@ -331,9 +287,7 @@ la géomètre conservatrice sont calculés en multipliant le nombre de points de
 l’annexe 1 par la valeur du point. *
 2
 
-Les émoluments calculés selon l’alinéa 1 doivent être réduits si leurs
-montants sont manifestement disproportionnés par rapport au travail accompli
-effectivement pour fournir les prestations. *
+Les émoluments calculés selon l’alinéa 1 doivent être réduits si leurs montants sont manifestement disproportionnés par rapport au travail accompli effectivement pour fournir les prestations. *
 3
 
 Les émoluments ne comprennent pas la taxe sur la valeur ajoutée. *
@@ -348,22 +302,22 @@ conservateur ou la géomètre conservatrice. *
 
 …*
 
-7
-
-215.341.1
-
 3a Abornement *
 Art. 16a * Détermination simplifiée des limites
 1
 Dans les régions agricoles et sylvicoles en zone de montagne et en zone
-d’estivage selon le cadastre de la production agricole ainsi que dans les
-régions improductives, les limites peuvent être déterminées sur la base de
-plans, de photographies aériennes ou de tout autre document approprié.
+d’estivage selon le cadastre de la production agricole ainsi que dans les régions improductives, les limites peuvent être déterminées sur la base de plans,
+de photographies aériennes ou de tout autre document approprié.
 2
 
 Lors d’une mise à jour dans ces régions, les propriétaires fonciers concernés
 doivent consentir à ce que la procédure de détermination simplifiée des limites
 soit utilisée.
+
+7
+
+215.341.1
+
 Art. 16b * Renonciation à l’abornement
 1
 Il peut être renoncé à la pose de signes de démarcation durables:
@@ -374,8 +328,7 @@ d
 e
 
 dans les régions qui devraient faire l’objet d’un remaniement parcellaire;
-dans les régions où les signes de démarcation sont constamment
-menacés par l’utilisation agricole ou par d’autres atteintes;
+dans les régions où les signes de démarcation sont constamment menacés par l’utilisation agricole ou par d’autres atteintes;
 dans les régions agricoles et sylvicoles en zone de montagne et en zone
 d’estivage selon le cadastre de la production agricole, ainsi que dans les
 régions improductives;
@@ -386,9 +339,7 @@ dommage disproportionné.
 
 Art. 16c * Signes de démarcation
 1
-Le service du cadastre édicte des instructions régissant les exigences
-applicables à la matérialisation des limites et les signes de démarcation
-admissibles.
+Le service du cadastre édicte des instructions régissant les exigences applicables à la matérialisation des limites et les signes de démarcation admissibles.
 
 3b Mise en œuvre du programme de mensuration *
 Art. 16d *
@@ -397,31 +348,31 @@ Le service du cadastre assiste les communes lors de l’adjudication de travaux
 dans le domaine de la mensuration officielle.
 2
 
-Il coordonne le financement et les décomptes conformément à l’article 56
-LCGéo.
-
-215.341.1
-
-8
+Il coordonne le financement et les décomptes conformément à l’article 56 LCGéo.
 
 4 Dispositions finales
 Art. 17
 Contrats de mise à jour existants
 1
 L'entrée en vigueur de la présente ordonnance annule les contrats de mise à
-jour conclus entre les arrondissements de mise à jour et les géomètres
-d'arrondissement (art. 48 LMO1)). *
+jour conclus entre les arrondissements de mise à jour et les géomètres d'arrondissement (art. 48 LMO1)). *
 Art. 18
 Abrogation de textes législatifs
 1
 Les textes législatifs suivants sont abrogés:
 a
+
+1)
+
+ordonnance du 23 janvier 1974 sur le tarif des honoraires pour la conservation des documents cadastraux;
+ROB 96-60
+
+215.341.1
 b
 
-ordonnance du 23 janvier 1974 sur le tarif des honoraires pour la
-conservation des documents cadastraux;
-ordonnance du 6 juillet 1994 concernant la compétence d'autoriser
-l'utilisation commerciale des données de la mensuration officielle.
+8
+
+ordonnance du 6 juillet 1994 concernant la compétence d'autoriser l'utilisation commerciale des données de la mensuration officielle.
 
 Art. 19
 Entrée en vigueur
@@ -432,15 +383,12 @@ T1 Disposition transitoire de la modification du 09.08.2000 *
 Art. T1-1 *
 1
 Le conservateur ou la conservatrice du registre foncier impartit au mandant
-ou à la mandante, ou, à défaut, au propriétaire foncier ou à la propriétaire
-foncière, un délai approprié pour requérir l'inscription des affaires relevant de la
-couche d'information «biens-fonds» en cours mais non encore inscrites au
-registre foncier. Si ce délai expire sans avoir été utilisé, le géomètre
-conservateur ou la géomètre conservatrice les annule. Les frais d'annulation et
-de rétablissement éventuel de l'abornement antérieur sont supportés par le
-mandant ou la mandante, ou, à défaut, par la commune (art. 41 de la loi du 15
-janvier 1996 sur la mensuration officielle [LMO] 2)). Celle-ci sera informée avant
-le début des travaux.
+ou à la mandante, ou, à défaut, au propriétaire foncier ou à la propriétaire foncière, un délai approprié pour requérir l'inscription des affaires relevant de la
+couche d'information «biens-fonds» en cours mais non encore inscrites au registre foncier. Si ce délai expire sans avoir été utilisé, le géomètre conservateur
+ou la géomètre conservatrice les annule. Les frais d'annulation et de rétablissement éventuel de l'abornement antérieur sont supportés par le mandant ou la
+mandante, ou, à défaut, par la commune (art. 41 de la loi du 15 janvier 1996
+sur la mensuration officielle [LMO]1)). Celle-ci sera informée avant le début des
+travaux.
 
 T2 Disposition transitoire de la modification du 02.03.2011 *
 Art. T2-1 *
@@ -448,23 +396,19 @@ Art. T2-1 *
 Jusqu'au 31 décembre 2012, la valeur du point est déterminée conformément
 à l'annexe 2.
 
-1)
-2)
-
-ROB 96-60
-RSB 215.341
-
-9
 Berne, le 11 novembre 2015
 
-215.341.1
+1)
+
+RSB 215.341
+
 Au nom du Conseil-exécutif,
 le président: Käser
 le chancelier: Auer
 
-215.341.1
+9
 
-10
+215.341.1
 
 Tableau des modifications par date de décision
 Décision
@@ -510,8 +454,7 @@ Décision
 11.11.2015
 11.11.2015
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1998
 01.10.2000
 01.10.2000
@@ -686,7 +629,7 @@ modifié
 15-94
 15-94
 
-11
+215.341.1
 Décision
 11.11.2015
 11.11.2015
@@ -711,10 +654,10 @@ Décision
 11.11.2015
 11.11.2015
 11.11.2015
+21.11.2018
 
-215.341.1
-Entrée en
-vigueur
+10
+Entrée en vigueur
 01.01.2016
 01.01.2016
 01.01.2016
@@ -738,6 +681,7 @@ vigueur
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2019
 
 Elément
 
@@ -768,6 +712,7 @@ Art. 16d
 Art. 17 al. 1
 Annexe 1
 Annexe 2
+Annexe 1
 
 abrogé
 abrogé
@@ -792,6 +737,7 @@ introduit
 modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 
 15-94
 15-94
@@ -816,10 +762,11 @@ Contenu modifié
 15-94
 15-94
 15-94
+18-098
+
+11
 
 215.341.1
-
-12
 
 Tableau des modifications par disposition
 Elément
@@ -910,8 +857,7 @@ Art. 14
 11.11.2015
 11.11.2015
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1998
 01.01.2016
 01.01.2016
@@ -1042,9 +988,9 @@ abrogé
 15-94
 15-94
 
-13
-
 215.341.1
+
+12
 
 Elément
 
@@ -1068,6 +1014,7 @@ Titre T1
 Art. T1-1
 Titre T2
 Art. T2-1
+Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
@@ -1095,11 +1042,11 @@ Annexe 2
 24.10.2001
 02.03.2011
 11.11.2015
+21.11.2018
 02.03.2011
 11.11.2015
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.04.2005
 01.06.2011
 01.06.2011
@@ -1121,6 +1068,7 @@ vigueur
 01.01.2002
 01.06.2011
 01.01.2016
+01.01.2019
 01.06.2011
 01.01.2016
 
@@ -1151,6 +1099,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 
 05-11
 11-28
@@ -1173,6 +1122,7 @@ Contenu modifié
 01-73
 11-28
 15-94
+18-098
 11-28
 15-94
 
@@ -1181,7 +1131,7 @@ Contenu modifié
 215.341.1-A1
 
 Annexe 1 à l’article 15, alinéa 1
-(état au 01.01.2016)
+(état au 01.01.2019)
 
 1. Positions du tarif
 1.1 Unités de prix
@@ -3433,14 +3383,41 @@ difficiles de manière indépendante. Le degré 3 sera attribué aux personnes
 ayant prouvé leurs capacités, mais en principe après dix ans de pratique.
 
 2.2.3 Taux horaires
-Les taux horaires A à G correspondent aux valeurs fixées annuellement par la Conférence
-de coordination des services de la construction et des immeubles des maîtres d’ouvrages
-publics (KBOB) pour les honoraires d’après le temps consacré.
+Catégorie
+
+Points par heure
+
+A
+
+195.8
+
+B
+
+152.9
+
+C
+
+131.9
+
+D
+
+111.8
+
+E
+
+93.3
+
+F
+
+84.9
+
+G
+
+81.5
 
 2.3 Taux horaires et facteurs liés aux exigences pour
 le tarif-temps moyen
-Le taux horaire pour le tarif-temps moyen TTM correspond au taux moyen fixé
-annuellement par la KBOB.
+Le taux horaire pour le tarif-temps moyen TTM est de 136.1 points.
 Facteurs liés aux exigences:
 Mutations ne touchant que des surfaces de nature
 Mutations et rétablissements de grande envergure
@@ -3470,14 +3447,6 @@ Système d’information sur les données relatives aux
 immeubles du canton de Berne
 Numéro d’identification du domaine de numérotation
 Format de données (Interlis)
-Modèle de données 2001 de la mensuration officielle
-Mensuration officielle
-Nom de la mutation
-Office de l’information géographique
-Point fixe altimétrique
-Point fixe planimétrique de 4e ordre
-Norme suisse n° 612 010
-Texte de la mutation
 
 EDID
 EGID
@@ -3486,6 +3455,15 @@ GRUDA-MO
 GRUDIS
 IdentDN
 ITF
+
+22
+
+215.341.1-A1
+
+Abréviation
+
+Description
+
 MD.01
 MO
 NomMut
@@ -3494,6 +3472,15 @@ PFA
 PFP4
 SN 612010
 TexteMut
+
+Modèle de données 2001 de la mensuration officielle
+Mensuration officielle
+Nom de la mutation
+Office de l’information géographique
+Point fixe altimétrique
+Point fixe planimétrique de 4e ordre
+Norme suisse n° 612 010
+Texte de la mutation
 
 1
 
