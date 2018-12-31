@@ -3,504 +3,313 @@ jurisdiction: "VD"
 number: "312.07"
 title: "LOI sur l'exécution de la détention avant jugement"
 lang: "fr"
-version: "2015-09-01"
-source: "https://www.lexfind.ch/tolv/134606/fr"
+version: "2019-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/312.07?id=f5721025-e2b9-4140-a65e-9738739c757e"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24138"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.09.2015 jusqu'au 31.12.2018 (Actuelle)
-
 LOI
-312.07
+
 sur l'exécution de la détention avant jugement
+
 (LEDJ)
+
 du 7 novembre 2006
+
 LE GRAND CONSEIL DU CANTON DE VAUD
+
 vu le projet de loi présenté par le Conseil d'Etat
 
 décrète
 
-Titre I
+# Titre I Dispositions générales
 
-Dispositions générales
+## Chapitre I Objet et champ d'application de la loi
 
-Chapitre I
+###### Art. 1 Objet[^1]
 
-Objet et champ d'application de la loi
+<sup>1</sup> L'exécution de la détention avant jugement est régie par le Code de procédure pénale suisse[^2] ainsi que par la présente loi.
 
-Art. 1
+<sup>2</sup> La présente loi a pour but d'organiser la détention de manière à répondre aux besoins de la procédure dont les personnes détenues avant jugement font l'objet et de favoriser la réintégration desdites personnes dans la société libre.
 
-Objet 2
+###### Art. 2 Champ d'application[^3]
 
-1 L'exécution de la détention avant jugement est régie par le Code de procédure pénale
+<sup>1</sup> La présente loi est applicable aux personnes détenues avant jugement placées dans les établissements du Canton de Vaud. Elle s'applique également aux personnes détenues placées dans les établissements du Canton de Vaud en vue de l'extradition.
 
-suisse [A] ainsi que par la présente loi.
+<sup>2</sup> Elle n'est pas applicable aux personnes détenues mineures.
 
-2 La présente loi a pour but d'organiser la détention de manière à répondre aux besoins
+## Chapitre II Définition
 
-de la procédure dont les détenus avant jugement font l'objet et de favoriser la
-réintégration desdits détenus dans la société libre.
+###### Art. 3 …[^4]
 
-[A] Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale
+## Chapitre III Principes
 
-suisse (BLV 312.01)
+###### Art. 4 Titre à la détention[^5]
 
-Art. 2
+<sup>1</sup> Nul ne peut être admis ou retenu dans un établissement en qualité de personne détenue sans une décision délivrée par le Tribunal des mesures de contrainte ou par la direction de la procédure.
 
-Champ d'application 2
+<sup>2</sup> …
 
-1 La présente loi est applicable aux détenus avant jugement placés dans les
+###### Art. 5 …[^6]
 
-établissements du Canton de Vaud. Elle s'applique également aux détenus placés dans
-les établissements du Canton de Vaud en vue de l'extradition.
-2 Elle n'est pas applicable aux détenus mineurs.
+# Titre II Organisation de l'execution de la detention avant jugement
 
-2 Modifié par la Loi du 19.05.2009 entrée en vigueur le 01.01.2011
+## Chapitre I Les autorités d'exécution et de contrôle
 
-1
+###### Art. 6 Service pénitentiaire[^7]
 
-Chapitre II
-Art. 3
+<sup>1</sup> Le Service pénitentiaire désigne parmi les établissements placés sous son autorité ceux qui sont destinés à l'exécution de la détention avant jugement ou qui disposent d'une section prévue à cet effet.
 
-…2
+<sup>2</sup> Il gère et supervise ces établissements.
 
-Chapitre III
-Art. 4
+<sup>3</sup> ...
 
-Définition
+<sup>4</sup> Il veille à ce que les prescriptions relatives à l'exécution de la détention avant jugement soient observées.
 
-Principes
+<sup>5</sup> Il peut décider de confier à des entités publiques ou privées des tâches relatives à la détention avant jugement.
 
-Titre à la détention 2
+###### Art. 6a Convention[^8]
 
-1 Nul ne peut être admis ou retenu dans un établissement en qualité de détenu sans une
+<sup>1</sup> Les tâches déléguées font l'objet d'une convention entre l'Etat de Vaud et l'entité délégataire. La convention fixe les objectifs et prévoit les moyens d'en contrôler la réalisation.
 
-décision délivrée par le Tribunal des mesures de contrainte ou par un magistrat du
-Ministère public.
-2…
+<sup>2</sup> Le chef du département auquel est rattaché le Service pénitentiaire[^9] est compétent pour conclure la convention.
 
-Art. 5
+<sup>3</sup> ...
 
-…2
+<sup>4</sup> ...
 
-Titre II
+###### Art. 6b Subventionnement[^10]
 
-Organisation de l'execution de la detention
-avant jugement
+<sup>1</sup> L'Etat peut octroyer une subvention à l'entité délégataire.
 
-Chapitre I
+<sup>2</sup> La subvention correspond à la différence entre les charges reconnues indispensables par l'Etat que l'entité délégataire supporte pour accomplir les tâches qui lui sont déléguées en vertu de la présente loi et les ressources propres dont cette entité dispose.
 
-Les autorités d'exécution et de contrôle
+###### Art. 6c Forme et compétence[^11]
 
-Art. 6
+<sup>1</sup> La subvention est octroyée par convention ou, à défaut d'accord, par décision.
 
-Service pénitentiaire 4
+<sup>2</sup> Le chef du département auquel est rattaché le Service pénitentiaire[^9] est compétent pour conclure la convention et à défaut, rendre la décision visée à l'alinéa 1er.
 
-1 Le Service pénitentiaire désigne parmi les établissements placés sous son autorité
+###### Art. 6d Conditions et durée[^12]
 
-ceux qui sont destinés à l'exécution de la détention avant jugement.
-2 Il gère et supervise ces établissements.
+<sup>1</sup> A l'appui de sa demande de subvention, l'entité délégataire présente un budget analytique.
 
-3 Il contrôle la conformité des autres locaux de détention aux normes fixées par le droit
+<sup>2</sup> La convention ou la décision octroyant la subvention désigne les activités pour lesquelles elle sera employée et les conditions et charges auxquelles elle est soumise.
 
-fédéral.
+<sup>3</sup> La subvention est accordée pour une période d'un an. Elle peut être renouvelée.
 
-4 Il veille à ce que les prescriptions relatives à l'exécution de la détention avant jugement
+###### Art. 6e Contrôle[^13]
 
-soient observées.
+<sup>1</sup> L'entité délégataire remet chaque année au service en charge des affaires pénitentiaires[^9] un rapport décrivant précisément les tâches accomplies, l'usage qu'elle a fait de la subvention ainsi que la comptabilité analytique de l'année écoulée.
 
-5 Il peut décider de confier à des entités publiques ou privées des tâches en lien avec
+<sup>2</sup> Le Service pénitentiaire s'assure du respect de la convention et de ses objectifs ; il vérifie que la subvention a été utilisée de manière conforme à l'affectation convenue ou décidée et que les conditions et les charges prévues ont été respectées.
 
-l'assistance sociale dans les établissements de détention avant jugement.
+<sup>3</sup> L'entité délégataire est tenue de fournir toutes informations utiles à cet effet.
 
-2 Modifié par la Loi du 19.05.2009 entrée en vigueur le 01.01.2011
-4 Modifié par la Loi du 16.03.2010 entrée en vigueur le 01.06.2010
+###### Art. 6f Révocation[^14]
 
-2
+<sup>1</sup> En cas de violation par l'entité délégataire des conditions et charges posées par la convention ou la décision d'octroi, le chef du département auquel est rattaché le Service pénitentiaire[^9] peut révoquer la subvention et ordonner le remboursement de tout ou partie des montants déjà perçus.
 
-Art. 6a
+###### Art. 7 Etablissements de détention avant jugement[^15]
 
-Convention 4
+<sup>1</sup> Les établissements pénitentiaires assurent la garde, l'hébergement et le traitement des personnes détenues qui leur sont confiées. L'indépendance des instances responsables du traitement médical des personnes détenues est garantie.
 
-1 Les tâches déléguées font l'objet d'une convention entre l'Etat de Vaud et l'entité
+<sup>2</sup> Dans le cadre de leur mission, ils veillent au respect de la dignité des personnes détenues et se conforment aux décisions prises par l'autorité dont les personnes détenues dépendent ainsi qu'à celles prises par le Service pénitentiaire.
 
-délégataire. La convention fixe les objectifs et prévoit les moyens d'en contrôler la
-réalisation.
-2 Le chef du département auquel est rattaché le Service pénitentiaire [B] est compétent
+<sup>2bis</sup> L'établissement pénitentiaire fournit aux personnes détenues la logistique nécessaire pour préparer leur défense et rencontrer leur avocat.
 
-pour conclure la convention.
+<sup>3</sup> Un règlement précise le statut des personnes détenues et le régime de détention qui leur est applicable.
 
-3 L'entité délégataire remet chaque année au service en charge des affaires
+###### Art. 8 …[^16]
 
-pénitentiaires un rapport décrivant précisément les tâches accomplies.
+###### Art. 9 Commission des visiteurs[^17]
 
-4 Le Service pénitentiaire s'assure que la convention est respectée et contrôle que les
+<sup>1</sup> ...
 
-objectifs ont été remplis par l'entité délégataire. L'entité délégataire est tenue de fournir
-toutes les informations utiles à cet effet.
-[B] Actuellement Département des institutions et de la sécurité
+<sup>1bis</sup> La Commission des visiteurs du Grand Conseil a accès au dossier personnel des personnes détenues qui font appel à ses services. La personne détenue en est informée au préalable et peut s'opposer à cet accès, si elle rend vraisemblable un intérêt digne de protection. La procédure prévue à l'article 28 ainsi qu'au chapitre VII de la loi sur la protection des données personnelles du 11 septembre 2007[^18] est applicable.
 
-Art. 6b
+<sup>2</sup> ...
 
-Subventionnement 4
+<sup>3</sup> ...
 
-1 L'Etat peut octroyer une subvention à l'entité délégataire.
-2 La subvention correspond à la différence entre les charges reconnues indispensables
+## Chapitre II Des conditions de détention
 
-par l'Etat que l'entité délégataire supporte pour accomplir les tâches qui lui sont
-déléguées en vertu de la présente loi et les ressources propres dont cette entité
-dispose.
+###### Art. 10 Admission[^19]
 
-Art. 6c
+<sup>1</sup> A leur entrée dans l'établissement, les personnes détenues sont fouillées par une personne de leur sexe en présence d'un second collaborateur. Cette fouille a lieu hors de toute autre présence, à moins que la sécurité ne l'exige.
 
-Forme et compétence 4
+<sup>2</sup> Il est procédé à un inventaire de tous les objets qui ne sont pas laissés aux personnes détenues.
 
-1 La subvention est octroyée par convention ou, à défaut d'accord, par décision.
-2 Le chef du département auquel est rattaché le Service pénitentiaire [B] est compétent
+<sup>3</sup> Cet inventaire est reconnu et signé par les personnes détenues, qui en reçoivent copie. L'original est adressé à l'autorité dont elles dépendent, pour être joint au dossier.
 
-pour conclure la convention et à défaut, rendre la décision visée à l'alinéa 1er.
-[B] Actuellement Département des institutions et de la sécurité
+<sup>4</sup> Si les personnes détenues ne peuvent ou ne veulent signer, mention en est faite dans l'inventaire.
 
-Art. 6d
+<sup>5</sup> Sont portés à la connaissance des personnes détenues, dans une langue qu'elles comprennent, les règlements relatifs à leur statut, au régime de détention qui leur est applicable, ainsi qu'à la discipline.
 
-Conditions et durée 4
+###### Art. 11 Répartition des personnes détenues[^20]
 
-1 A l'appui de sa demande de subvention, l'entité délégataire présente un budget
+<sup>1</sup> En principe, les personnes détenues sont séparées des personnes condamnées pouvant être incarcérées dans le même établissement.
 
-analytique.
+<sup>2</sup> En principe, les personnes détenues sont logées dans des cellules individuelles.
 
-2 La convention ou la décision octroyant la subvention désigne les activités pour
+<sup>3</sup> L'autorité dont les personnes détenues dépendent peut prescrire des mesures particulières pour les besoins de la procédure en cours.
 
-lesquelles elle sera employée et les conditions et charges auxquelles elle est soumise.
-3 La subvention est accordée pour une période d'un an. Elle peut être renouvelée.
+###### Art. 12 Enregistrement de données et vidéosurveillance[^21]
 
-4 Modifié par la Loi du 16.03.2010 entrée en vigueur le 01.06.2010
+<sup>1</sup> Dans le but de maintenir la sécurité et le bon ordre, l'établissement pénitentiaire peut procéder à l'enregistrement de données, en particulier par le biais de la vidéosurveillance.
 
-3
+<sup>2</sup> La direction de l'établissement, ou, sur délégation de cette dernière, un chef ou un sous-chef de maison, est en charge de la gestion des données précitées, conformément aux règles fixées par le Service pénitentiaire.
 
-Art. 6e
+<sup>3</sup> Les enregistrements peuvent être conservés, en vue d'une éventuelle extraction, pour une durée de 4 mois.
 
-Contrôle 4
+###### Art. 12a Examens[^22]
 
-1 L'entité délégataire remet chaque année au service en charge des affaires
+<sup>1</sup> La direction de l'établissement peut ordonner aux personnes détenues de se soumettre à des examens de sang, d'urine, de salive, des tests éthylométriques ainsi qu'à tout autre examen nécessaire, notamment lors de soupçons d'absorption de substances prohibées ou dangereuses pour la santé.
 
-pénitentiaires un rapport décrivant précisément l'usage qu'elle a fait de la subvention
-ainsi que la comptabilité analytique de l'année écoulée.
-2 Le Service pénitentiaire s'assure que la subvention a été utilisée de manière
+<sup>2</sup> Les examens de sang ou tout autre examen invasif doivent être effectués par un médecin qui n'exerce pas dans l'établissement.
 
-conforme à l'affectation convenue ou décidée et que les conditions et les charges
-prévues ont été respectées.
-3 L'entité délégataire est tenue de fournir toutes informations utiles à cet effet.
+<sup>3</sup> Des frais peuvent être perçus aux conditions fixées par le règlement d'application.
 
-Art. 6f
+###### Art. 12b Fouille[^23]
 
-Révocation 4
+<sup>1</sup> La direction de l'établissement peut ordonner la fouille et le contrôle des personnes détenues, de leurs affaires, du matériel informatique, des cellules et d'autres lieux dans lesquels les affaires personnelles des personnes détenues sont entreposées.
 
-1 En cas de violation par l'entité délégataire des conditions et charges posées par la
+<sup>2</sup> La fouille intime d'une personne détenue doit être effectuée par un médecin qui n'exerce pas dans l'établissement.
 
-convention ou la décision d'octroi, le chef du département auquel est rattaché le Service
-pénitentiaire [B] peut révoquer la subvention et ordonner le remboursement de tout ou
-partie des montants déjà perçus.
-[B] Actuellement Département des institutions et de la sécurité
+<sup>3</sup> Des frais peuvent être perçus aux conditions fixées par le règlement d'application.
 
-Art. 7
+###### Art. 13 Relations entre le personnel pénitentiaire et les personnes détenues[^24]
 
-Etablissements de détention avant jugement
+<sup>1</sup> Il est interdit au personnel pénitentiaire de s'entretenir avec les personnes détenues d'une procédure pénale en cours, quelle qu'elle soit.
 
-1 Les établissements pénitentiaires assurent la garde, l'hébergement et le traitement des
+<sup>2</sup> Sauf autorisation expresse de l'autorité dont les personnes détenues dépendent, le personnel pénitentiaire ne peut laisser parvenir aucun objet ou message auxdites personnes détenus, ni se charger pour elles d'aucune démarche.
 
-détenus qui leur sont confiés. L'indépendance des instances responsables du
-traitement médical des détenus est garantie.
+<sup>3</sup> Le règlement sur le statut des personnes détenues et le régime de détention qui leur est applicable précise les modalités d'application.
 
-2 Dans le cadre de leur mission, ils veillent au respect de la dignité des détenus.
-3 Un règlement [C] précise le statut des détenus et le régime de détention qui leur est
+###### Art. 14 Relations avec le monde extérieur[^25]
 
-applicable.
+<sup>1</sup> Les personnes détenues ont accès aux livres, aux journaux et à d'autres moyens d'information. Les restrictions infligées à titre de sanction disciplinaire sont réservées.
 
-[C] Règlement du 16 janvier 2008 sur le statut des détenus avant jugement et des
+<sup>2</sup> …
 
-condamnés placés dans un établissement de détention avant jugement et les
-régimes de détention applicables ( BLV 340.02.5)
+<sup>3</sup> Les visiteurs peuvent être contrôlés par le biais d'instruments de détection de métaux et une fouille par palpation peut être effectuée par une personne de même sexe. Si le visiteur n'obtempère pas, l'entrée dans l'établissement peut lui être refusée.
 
-Art. 8
+<sup>4</sup> …
 
-…2
+###### Art. 15 Activités[^26]
 
-Art. 9
+<sup>1</sup> En principe, les personnes détenues disposent chaque jour d'un nombre d'heures suffisant pour exercer des activités hors cellule.
 
-Commission des visiteurs 4, 5
+<sup>2</sup> Les personnes détenues peuvent prendre part aux activités physiques, récréatives, ou de formation, proposées par les établissements de détention avant jugement. Les restrictions infligées à titre de sanction disciplinaires sont réservées.
 
-1 ...
+<sup>3</sup> Dans tous les cas, elles bénéficient quotidiennement d'une heure de promenade en plein air.
 
-4 Modifié par la Loi du 16.03.2010 entrée en vigueur le 01.06.2010
-2 Modifié par la Loi du 19.05.2009 entrée en vigueur le 01.01.2011
-5 Modifié par la Loi du 07.02.2012 entrée en vigueur le 01.07.2012
+###### Art. 16 Travail[^27]
 
-4
+<sup>1</sup> Dans la mesure du possible, les personnes détenues se voient offrir la possibilité de travailler, sans toutefois y être obligées. Les restrictions infligées à titre de sanction disciplinaire sont réservées.
 
-1bis La Commission des visiteurs a accès au dossier personnel des personnes détenues
+###### Art. 17 Assistance[^28]
 
-qui font appel à ses services. La personne détenue en est informée au préalable et peut
-s'opposer à cet accès, si elle rend vraisemblable un intérêt digne de protection. La
-procédure prévue à l'article 28 ainsi qu'au chapitre VII de la loi sur la protection des
-données personnelles [D] du 21 novembre 2008 est applicable.
-2 ...
-3 ...
+<sup>1</sup> Les personnes détenues ont droit à des soins médicaux ainsi qu'à une assistance sociale et spirituelle.
 
-[D] Il s'agit en fait de la loi du 11.09.2007 sur la protection des données
+<sup>2</sup> Les personnes détenues ont accès, sans surveillance, au service médical, aux représentants des communautés religieuses et assistants sociaux attitrés des établissements de détention avant jugement ainsi qu'aux autres personnes ayant un mandat de l'administration pénitentiaire, sous réserve de décisions contraires de l'autorité dont ils dépendent ainsi que de l'alinéa 3.
 
-personnelles (BLV 172.65)
+<sup>3</sup> La direction de l'établissement peut ordonner des mesures de surveillance pour des motifs de sécurité.
 
-Chapitre II
-Art. 10
+###### Art. 17a Soins médicaux[^29]
 
-Des conditions de détention
+<sup>1</sup> Les articles 33a à 33e et 33g de la loi sur l'exécution des condamnations pénales[^30] s'appliquent par analogie aux personnes soumises à la présente loi.
 
-Admission
+## Chapitre III Des sanctions disciplinaires
 
-1 A leur entrée dans l'établissement, les détenus sont fouillés par une personne de leur
+###### Art. 18 Compétence[^31]
 
-sexe. Cette fouille a lieu hors de toute autre présence, à moins que la sécurité ne l'exige.
-2 Il est procédé à un inventaire de tous les objets qui ne sont pas laissés aux détenus.
-3 Cet inventaire est reconnu et signé par les détenus, qui en reçoivent copie. L'original
+<sup>1</sup> Les établissements de détention avant jugement peuvent prononcer des sanctions disciplinaires à l'encontre des personnes détenues qui contreviennent de manière fautive aux dispositions légales et réglementaires relatives à la discipline.
 
-est adressé à l'autorité dont ils dépendent, pour être joint au dossier.
+<sup>2</sup> Un règlement[^32] précise les actes ou omissions qui sont passibles d'une sanction disciplinaire, le type de sanctions qui peuvent être infligées ainsi que la procédure y relative.
 
-4 Si les détenus ne peuvent ou ne veulent signer, mention en est faite dans l'inventaire.
-5 Sont portés à la connaissance des détenus, dans une langue qu'ils comprennent, les
+###### Art. 19 Recours auprès du Service pénitentiaire
 
-règlements relatifs à leur statut, au régime de détention qui leur est applicable, ainsi
-qu'à la discipline.
+<sup>1</sup> Les décisions des établissements de détention avant jugement peuvent faire l'objet d'un recours auprès du Service pénitentiaire.
 
-Art. 11
+<sup>2</sup> La déclaration de recours auprès du Service pénitentiaire s'exerce par écrit dans les trois jours dès la notification de la décision attaquée.
 
-Répartition des détenus
+<sup>3</sup> Le dépôt du recours ne suspend pas l'exécution de la décision attaquée, sauf décision contraire prise, d'office ou sur requête, par le Service pénitentiaire.
 
-1 En principe, les détenus sont séparés des condamnés pouvant être incarcérés dans le
+###### Art. 20 Recours au Tribunal cantonal[^33]
 
-même établissement.
+<sup>1</sup> Les décisions rendues sur recours par le Service pénitentiaire peuvent faire l'objet d'un recours au Tribunal cantonal.
 
-2 En principe, les détenus sont logés dans des cellules individuelles, sauf s'il est
+<sup>2</sup> La procédure est régie par les dispositions prévues aux articles 393 et suivants du Code de procédure pénale suisse (CPP)[^2] .
 
-considéré comme préférable qu'ils cohabitent avec d'autres détenus.
+<sup>3</sup> ...
 
-3 L'autorité dont les détenus dépendent peut prescrire des mesures particulières
+## Chapitre IV Du transfert dans un autre établissement
 
-d'isolement pour les besoins de la procédure en cours.
+###### Art. 21 Transfert dans un établissement hospitalier[^34]
 
-Art. 12
+<sup>1</sup> Si l'état de santé physique ou mental de la personne détenue justifie son transfert dans un établissement hospitalier, le médecin de l'établissement est compétent pour l'ordonner après concertation avec la direction de l'établissement. Cette dernière en informe l'autorité dont la personne détenue dépend.
 
-Conseils juridiques 2
+<sup>2</sup> En cas d'urgence, le médecin ordonne l'hospitalisation immédiatement et informe la direction de l'établissement. Cette dernière informe l'autorité dont la personne détenue dépend.
 
-1…
+<sup>3</sup> En cas d'urgence, le médecin ordonne le transfert immédiatement et fait rapport à l'autorité concernée, qui valide ce transfert.
 
-2 Modifié par la Loi du 19.05.2009 entrée en vigueur le 01.01.2011
+###### Art. 22 Accès au régime des condamnés[^35]
 
-5
+<sup>1</sup> Les personnes détenues, autorisées à exécuter leur peine ou leur mesure de manière anticipée, conformément à l'article 236 CPP, sont soumises au régime de détention applicable aux personnes condamnées dans la mesure définie dans la loi sur l'exécution des condamnations pénales (LEP)[^30]. Ce régime ne s'applique qu'au moment de leur entrée effective dans un établissement d'exécution de peine ou de mesure ou une section expressément désignée comme telle.
 
-2 L'établissement pénitentiaire fournit aux détenus les facilités nécessaires pour
+<sup>2</sup> Lorsque la direction de la procédure envisage d'ordonner une exécution anticipée de mesure ou une exécution anticipée de peine assortie de conditions, elle prend au préalable l'avis de l'Office d'exécution des peines.
 
-préparer leur défense et rencontrer leur avocat.
+<sup>3</sup> L'Office d'exécution des peines est compétent pour procéder au transfert en établissement ou section adapté, conformément à l'autorisation délivrée par la direction de la procédure. Il en informe cette dernière.
 
-Art. 13
+<sup>4</sup> En tout temps, la direction de la procédure peut ordonner la réintégration de la personne dans un établissement de détention avant jugement.
 
-Relations entre le personnel pénitentiaire et les détenus 2, 3
+###### Art. 22a Dispositions transitoires[^36]
 
-1 Il est interdit au personnel pénitentiaire de s'entretenir avec les détenus d'une
+<sup>1</sup> Les personnes autorisées à exécuter leur peine ou leur mesure de manière anticipée avant l'entrée en vigueur de la présente loi, par une décision définitive et exécutoire de la direction de la procédure, restent soumises au droit en vigueur au moment de ladite décision.
 
-procédure pénale en cours, quelle qu'elle soit.
+# Titre III Disposition finale
 
-2 Sauf autorisation expresse de l'autorité dont les détenus dépendent, le personnel
+###### Art. 23 Entrée en vigueur
 
-pénitentiaire ne peut laisser parvenir aucun objet ou message auxdits détenus, ni se
-charger pour eux d'aucune démarche.
-3 Le règlement sur le statut des détenus et le régime de détention qui leur est applicable
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte, conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-peut prévoir des dispositions dérogeant à l'alinéa précédent.
-
-Art. 14
-
-Relations avec le monde extérieur 2
-
-1 A moins que l'autorité dont ils dépendent n'ait prescrit des mesures particulières plus
-
-restrictives, les détenus ont accès aux livres, aux journaux et à d'autres moyens
-d'information. Les restrictions infligées à titre de sanction disciplinaire sont réservées.
-2…
-
-3 Sauf décision contraire de la direction de la procédure, les visites ne sont admises qu'à
-
-raison d'une personne à la fois.
-4…
-
-Art. 15
-
-Activités 2
-
-1 En principe, les détenus disposent chaque jour d'un nombre d'heures suffisant pour
-
-exercer des activités hors cellule.
-
-2 Avec l'accord de la direction de la procédure, les détenus peuvent prendre part aux
-
-activités physiques, récréatives, ou de formation, proposées par les établissements de
-détention avant jugement. Les restrictions infligées à titre de sanction disciplinaires
-sont réservées.
-3 Dans tous les cas, ils bénéficient quotidiennement d'une heure de promenade en plein
-
-air.
-
-Art. 16
-
-Travail
-
-1 Dans la mesure du possible, les détenus se voient offrir la possibilité de travailler, sans
-
-toutefois y être obligés. Les restrictions infligées à titre de sanction disciplinaire sont
-réservées.
-2 Modifié par la Loi du 19.05.2009 entrée en vigueur le 01.01.2011
-3 Modifié par la Loi du 02.02.2010 entrée en vigueur le 01.01.2011
-
-6
-
-Art. 17
-
-Assistance
-
-1 Les détenus ont droit à des soins médicaux ainsi qu'à une assistance sociale et
-
-spirituelle.
-
-2 Les détenus ont accès, sans surveillance, aux équipes médicales, médecins,
-
-représentants des communautés religieuses et assistants sociaux attitrés des
-établissements de détention avant jugement ainsi qu'aux autres personnes ayant un
-mandat de l'administration pénitentiaire, sous réserve de décisions contraires de
-l'autorité dont ils dépendent.
-
-Art. 17a
-
-Soins médicaux 6
-
-1 Les articles 33a à 33e et 33g de la loi sur l'exécution des condamnations pénales[E]
-
-s'appliquent par analogie aux personnes soumises à la présente loi.
-
-[E] Loi du 04.07.2006 sur l’exécution des condamnations pénales (BLV 340.01)
-
-Chapitre III
-Art. 18
-
-Des sanctions disciplinaires
-
-Compétence
-
-1 Les établissements de détention avant jugement peuvent prononcer des sanctions
-
-disciplinaires à l'encontre des détenus qui contreviennent de manière fautive aux
-dispositions légales et réglementaires relatives à la discipline.
-
-2 Un règlement [C] précise les actes ou omissions qui sont passibles d'une sanction
-
-disciplinaire, le type de sanctions qui peuvent être infligées ainsi que la procédure y
-relative.
-[C] Règlement du 16 janvier 2008 sur le statut des détenus avant jugement et des
-
-condamnés placés dans un établissement de détention avant jugement et les
-régimes de détention applicables ( BLV 340.02.5)
-
-Art. 19
-
-Recours auprès du Service pénitentiaire
-
-1 Les décisions des établissements de détention avant jugement peuvent faire l'objet
-
-d'un recours auprès du Service pénitentiaire.
-
-2 La déclaration de recours auprès du Service pénitentiaire s'exerce par écrit dans les
-
-trois jours dès la notification de la décision attaquée.
-
-3 Le dépôt du recours ne suspend pas l'exécution de la décision attaquée, sauf décision
-
-contraire prise, d'office ou sur requête, par le Service pénitentiaire.
-
-6 Modifié par la Loi du 03.03.2015 entrée en vigueur le 01.09.2015
-
-7
-
-Art. 20
-
-Recours au Tribunal cantonal 1, 2, 6
-
-1 Les décisions rendues sur recours par le Service pénitentiaire peuvent faire l'objet d'un
-
-recours au Tribunal cantonal.
-
-2 La procédure est régie par les dispositions prévues aux articles 393 et suivants du
-
-Code de procédure pénale suisse (CPP)[F] .
-
-3 Les motifs de recours sont limités à ceux fixés aux articles 95 et 97 de la loi fédérale
-
-du 17 juin 2005 sur le Tribunal fédéral (LTF)[G] .
-
-[F] Code de procédure pénale du 12.09.1967 (BLV 312.01)
-
-[G] Actuellement loi fédérale du 17.06.2005 sur le Tribunal fédéral (RS 173.110)
-
-Chapitre IV
-Art. 21
-
-Du transfert dans un autre établissement
-
-Transfert dans un établissement hospitalier
-
-1 Si l'état de santé physique ou mental des détenus justifie leur transfert dans un
-
-établissement hospitalier, le médecin attitré de l'établissement de détention avant
-jugement en informe l'autorité dont lesdits détenus dépendent par un rapport motivé.
-2 Ladite autorité ordonne ce transfert. Le Service pénitentiaire l'exécute en prescrivant
-
-les mesures de sécurité nécessaires.
-
-3 En cas d'urgence, le médecin ordonne le transfert immédiatement et fait rapport à
-
-l'autorité concernée, qui valide ce transfert.
-
-Art. 22
-
-Accès au régime des condamnés
-
-1 Les détenus qui, conformément à l'article 75, alinéa 2 du Code pénal [H] , sont
-
-transférés dans un établissement d'exécution de peine, sont soumis à tous égards au
-régime de détention applicable aux condamnés.
-2 S'il y a lieu, certaines mesures plus restrictives peuvent être ordonnées par l'autorité
-
-dont les détenus dépendent, après consultation du Service pénitentiaire.
-
-3 En tout temps, l'autorité dont les détenus dépendent peut ordonner leur réintégration
-
-dans un établissement de détention avant jugement.
-[H] Code pénal suisse du 21.12.1937 (RS 311.0)
-
-1 Modifié par la Loi du 28.10.2008 entrée en vigueur le 01.01.2009
-2 Modifié par la Loi du 19.05.2009 entrée en vigueur le 01.01.2011
-6 Modifié par la Loi du 03.03.2015 entrée en vigueur le 01.09.2015
-
-8
-
-Titre III
-Art. 23
-
-Disposition finale
-Entrée en vigueur
-
-1 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte,
-
-conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera,
-par voie d'arrêté, la date d'entrée en vigueur.
-
-9
+[^1]: Historique: Modif. 2 du 19.05.2009 (Modification Art. 1; entrée en vigueur au 01.01.2011) / Modif. 7 du 28.11.2017 (Modification Al. 2; entrée en vigueur au 01.01.2019)
+[^2]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
+[^3]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 7 du 28.11.2017 (Modification Al. 1-2; entrée en vigueur au 01.01.2019)
+[^4]: Historique: Modif. 2 du 19.05.2009 (Abrogation Art. 3; entrée en vigueur au 01.01.2011)
+[^5]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011; Abrogation Al. 2; entrée en vigueur au 01.01.2011) / Modif. 7 du 28.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2019)
+[^6]: Historique: Modif. 2 du 19.05.2009 (Abrogation Art. 5; entrée en vigueur au 01.01.2011)
+[^7]: Historique: Modif. 4 du 16.03.2010 (Introduction Al. 5; entrée en vigueur au 01.06.2010) / Modif. 7 du 28.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2019; Abrogation Al. 3; entrée en vigueur au 01.01.2019; Modification Al. 5; entrée en vigueur au 01.01.2019)
+[^8]: Historique: Modif. 4 du 16.03.2010 (Introduction Art. 6a; entrée en vigueur au 01.06.2010) / Modif. 7 du 28.11.2017 (Abrogation Al. 3-4; entrée en vigueur au 01.01.2019)
+[^9]: Voir l'organigramme de l'Etat de Vaud
+[^10]: Historique: Modif. 4 du 16.03.2010 (Introduction Art. 6b; entrée en vigueur au 01.06.2010)
+[^11]: Historique: Modif. 4 du 16.03.2010 (Introduction Art. 6c; entrée en vigueur au 01.06.2010)
+[^12]: Historique: Modif. 4 du 16.03.2010 (Introduction Art. 6d; entrée en vigueur au 01.06.2010)
+[^13]: Historique: Modif. 4 du 16.03.2010 (Introduction Art. 6e; entrée en vigueur au 01.06.2010) / Modif. 7 du 28.11.2017 (Modification Al. 1-2; entrée en vigueur au 01.01.2019)
+[^14]: Historique: Modif. 4 du 16.03.2010 (Introduction Art. 6f; entrée en vigueur au 01.06.2010)
+[^15]: Historique: Modif. 7 du 28.11.2017 (Modification Al. 1-2; entrée en vigueur au 01.01.2019; Introduction Al. 2bis; entrée en vigueur au 01.01.2019; Modification Al. 3; entrée en vigueur au 01.01.2019)
+[^16]: Historique: Modif. 2 du 19.05.2009 (Abrogation Art. 8; entrée en vigueur au 01.01.2011)
+[^17]: Historique: Modif. 4 du 16.03.2010 (Introduction Al. 1bis; entrée en vigueur au 01.06.2010) / Modif. 5 du 07.02.2012 (Modification Al. 1bis; entrée en vigueur au 01.07.2012; Abrogation Al. 1,2,3; entrée en vigueur au 01.07.2012) / Modif. 7 du 28.11.2017 (Modification Al. 1bis; entrée en vigueur au 01.01.2019)
+[^18]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
+[^19]: Historique: Modif. 7 du 28.11.2017 (Modification Al. 1-5; entrée en vigueur au 01.01.2019)
+[^20]: Historique: Modif. 7 du 28.11.2017 (Modification tArt; entrée en vigueur au 01.01.2019; Modification Al. 1-3; entrée en vigueur au 01.01.2019)
+[^21]: Historique: Modif. 2 du 19.05.2009 (Abrogation Al. 1; entrée en vigueur au 01.01.2011) / Modif. 7 du 28.11.2017 (Modification tArt; entrée en vigueur au 01.01.2019; Modification Al. 1-2; entrée en vigueur au 01.01.2019; Introduction Al. 3; entrée en vigueur au 01.01.2019)
+[^22]: Historique: Modif. 7 du 28.11.2017 (Introduction tArt; entrée en vigueur au 01.01.2019; Introduction Al. 1-3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019)
+[^23]: Historique: Modif. 7 du 28.11.2017 (Introduction Art. 12b; entrée en vigueur au 01.01.2019)
+[^24]: Historique: Modif. 2 du 19.05.2009 (Abrogation Al. 3; entrée en vigueur au 01.01.2011) / Modif. 3 du 02.02.2010 (Modification Al. 3; entrée en vigueur au 01.01.2011) / Modif. 7 du 28.11.2017 (Modification tArt; entrée en vigueur au 01.01.2019; Modification Al. 1-3; entrée en vigueur au 01.01.2019)
+[^25]: Historique: Modif. 2 du 19.05.2009 (Abrogation Al. 2,4; entrée en vigueur au 01.01.2011; Modification Al. 3; entrée en vigueur au 01.01.2011) / Modif. 7 du 28.11.2017 (Modification Al. 1,3; entrée en vigueur au 01.01.2019)
+[^26]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011) / Modif. 7 du 28.11.2017 (Modification Al. 1-3; entrée en vigueur au 01.01.2019)
+[^27]: Historique: Modif. 7 du 28.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2019)
+[^28]: Historique: Modif. 7 du 28.11.2017 (Modification Al. 1-2; entrée en vigueur au 01.01.2019; Introduction Al. 3; entrée en vigueur au 01.01.2019)
+[^29]: Historique: Modif. 6 du 03.03.2015 (Introduction Art. 17a; entrée en vigueur au 01.09.2015)
+[^30]: Loi du 04.07.2006 sur l’exécution des condamnations pénales (BLV 340.01)
+[^31]: Historique: Modif. 7 du 28.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2019)
+[^32]: Règlement du 16.01.2008 sur le statut des détenus avant jugement et des condamnés placés dans un établissement de détention avant jugement et les régimes de détention applicables ( BLV 340.02.5)
+[^33]: Historique: Modif. 1 du 28.10.2008 (Modification Al. 2-3; entrée en vigueur au 01.01.2009) / Modif. 2 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011; Abrogation Al. 4; entrée en vigueur au 01.01.2011) / Modif. 6 du 03.03.2015 (Modification Art. 20; entrée en vigueur au 01.09.2015) / Modif. 7 du 28.11.2017 (Abrogation Al. 3; entrée en vigueur au 01.01.2019)
+[^34]: Historique: Modif. 7 du 28.11.2017 (Modification Al. 1-2; entrée en vigueur au 01.01.2019)
+[^35]: Historique: Modif. 7 du 28.11.2017 (Modification Al. 1-3; entrée en vigueur au 01.01.2019; Introduction Al. 4; entrée en vigueur au 01.01.2019)
+[^36]: Historique: Modif. 7 du 28.11.2017 (Introduction Art. 22a; entrée en vigueur au 01.01.2019)
+[^37]: Code de procédure pénale du 12.09.1967 (BLV 312.01)
+[^38]: Règlement du 16 janvier 2008 sur le statut des détenus avant jugement et des condamnés placés dans un établissement de détention avant jugement et les régimes de détention applicables ( BLV 340.02.5)
