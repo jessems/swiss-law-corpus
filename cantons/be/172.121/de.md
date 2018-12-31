@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "172.121"
 title: "Beschluss des Regierungsrates betreffend die amtliche Schreibweise der Gemeindenamen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/122479/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/122485/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22081"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Beschluss des Regierungsrates betreffend die amtliche Schreibweise der
 Gemeindenamen
-vom 07.02.1956 (Stand 01.01.2018)
+vom 07.02.1956 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf den Bundesratsbeschluss vom 5. Februar 1954 über die Orts-,
@@ -87,9 +87,8 @@ Amtsbezirk Burgdorf: Aefligen, Alchenstorf, Bäriswil, Burgdorf, Ersigen,
 Hasle bei Burgdorf, Heimiswil, Hellsau, Hindelbank, Höchstetten, Kernenried, Kirchberg (BE), Koppigen, Krauchthal, Lyssach, Mötschwil, Oberburg, Rüdtligen-Alchenflüh, Rumendingen, Rüti bei Lyssach, Willadingen,
 Wynigen.
 Amtsbezirk Courtelary: Corgémont f., Cormoret f., Cortébert f., Courtelary
-f., La Ferrière f., Mont-Tramelan f., Orvin f., Péry-La Heutte,, Renan (BE)
-f., Romont (BE) f., Saint-Imier f., Sauge., Sonceboz-Sombeval f., Sonvilier
-f., Tramelan f., Villeret f.
+f., La Ferrière f., Mont-Tramelan f., Orvin f., Péry-La Heutte f., Renan (BE)
+f., Romont (BE) f., Saint-Imier f., Sauge f., Sonceboz-Sombeval f., Sonvilier f., Tramelan f., Villeret f.
 Amtsbezirk Erlach: Brüttelen, Erlach, Finsterhennen, Gals, Gampelen,
 Ins, Lüscherz, Müntschemier, Siselen [Siselen (BE)], Treiten, Tschugg, Vinelz.
 Amtsbezirk Fraubrunnen: Bätterkinden, Deisswil bei Münchenbuchsee,
@@ -111,14 +110,13 @@ Bowil, Brenzikofen, Freimettigen, Grosshöchstetten, Häutligen, Herbligen,
 Kiesen, Konolfingen, Landiswil, Linden [Linden bei Oberdiessbach], Mirchel, Münsingen, Niederhünigen, Oberdiessbach, Oberthal, Oberhünigen,
 Oppligen, Rubigen, Walkringen, Wichtrach, Worb, Zäziwil.
 n*
-o
-Amtsbezirk Laupen: Clavaleyres, Ferenbalm, Frauenkappelen, Golaten,
-Gurbrü, Kriechenwil, Laupen [Laupen (BE)], Mühleberg, Münchenwiler,
-Neuenegg, Wileroltigen.
+o * Amtsbezirk Laupen: Clavaleyres, Ferenbalm, Frauenkappelen, Gurbrü,
+Kriechenwil, Laupen [Laupen (BE)], Mühleberg, Münchenwiler, Neuenegg,
+Wileroltigen.
 p * Amtsbezirk Münster: Belprahon f., Champoz f., Corcelles (BE) f., Court f.,
 Crémines f., Eschert f., Grandval f., Loveresse f., Moutier f., Perrefitte f.,
-Petit-Val,, Rebévelier f., Reconvilier f., Roches (BE) f., Saicourt f., Saules
-(BE) f., Schelten, Seehof, Sorvilier f., Tavannes f., Valbirse.
+Petit-Val f., Rebévelier f., Reconvilier f., Roches (BE) f., Saicourt f., Saules
+(BE) f., Schelten, Seehof, Sorvilier f., Tavannes f., Valbirse f.
 q * Amtsbezirk Neuenstadt: La Neuveville f., Nods f., Plateau de Diesse.
 r * Amtsbezirk Nidau: Aegerten, Bellmund, Brügg [Brügg bei Biel], Bühl [Bühl
 bei Aarberg], Epsach, Hagneck, Hermrigen, Jens, Ipsach, Ligerz, Merzligen, Mörigen, Nidau, Orpund, Port, Safnern, Scheuren, Schwadernau,
@@ -399,6 +397,10 @@ Beschluss
 16.11.2016
 22.11.2017
 22.11.2017
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
 
 6
 Inkrafttreten
@@ -407,6 +409,10 @@ Inkrafttreten
 01.01.2017
 01.01.2018
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Art. 5 Abs. 1, i
@@ -414,8 +420,16 @@ Art. 5 Abs. 1, ab
 Art. 5 Abs. 1, m
 Art. 5 Abs. 1, m
 Art. 5 Abs. 1, x
+Art. 5 Abs. 1, g
+Art. 5 Abs. 1, n
+Art. 5 Abs. 1, o
+Art. 5 Abs. 1, p
 
 Änderung
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -428,6 +442,10 @@ BAG-Fundstelle
 16-082
 17-063
 17-063
+18-101
+18-101
+18-101
+18-101
 
 7
 
@@ -448,6 +466,7 @@ Art. 5 Abs. 1, e
 Art. 5 Abs. 1, f
 Art. 5 Abs. 1, g
 Art. 5 Abs. 1, g
+Art. 5 Abs. 1, g
 Art. 5 Abs. 1, i
 Art. 5 Abs. 1, i
 Art. 5 Abs. 1, i
@@ -463,6 +482,9 @@ Art. 5 Abs. 1, m
 Art. 5 Abs. 1, m
 Art. 5 Abs. 1, m
 Art. 5 Abs. 1, n
+Art. 5 Abs. 1, n
+Art. 5 Abs. 1, o
+Art. 5 Abs. 1, p
 Art. 5 Abs. 1, p
 Art. 5 Abs. 1, p
 Art. 5 Abs. 1, q
@@ -473,10 +495,6 @@ Art. 5 Abs. 1, w
 Art. 5 Abs. 1, x
 Art. 5 Abs. 1, x
 Art. 5 Abs. 1, x
-Art. 5 Abs. 1, x
-Art. 5 Abs. 1, x
-Art. 5 Abs. 1, z
-Art. 5 Abs. 1, z
 
 Beschluss
 07.02.1956
@@ -492,6 +510,7 @@ Beschluss
 28.10.2015
 06.11.2013
 12.11.2014
+28.11.2018
 12.12.2001
 11.11.2009
 07.11.2012
@@ -507,8 +526,11 @@ Beschluss
 16.11.2016
 22.11.2017
 14.01.2004
+28.11.2018
+28.11.2018
 19.02.1997
 12.11.2014
+28.11.2018
 06.11.2013
 11.11.2009
 06.11.2013
@@ -517,10 +539,6 @@ Beschluss
 14.01.2004
 15.10.2008
 14.12.2011
-06.11.2013
-22.11.2017
-01.11.2006
-01.12.2010
 
 Inkrafttreten
 07.02.1956
@@ -536,6 +554,7 @@ Inkrafttreten
 01.01.2016
 01.01.2014
 01.01.2015
+01.01.2019
 25.02.2002
 01.01.2010
 01.01.2013
@@ -551,8 +570,11 @@ Inkrafttreten
 01.01.2017
 01.01.2018
 01.01.2004
+01.01.2019
+01.01.2019
 01.07.1996
 01.01.2015
+01.01.2019
 01.01.2014
 01.01.2010
 01.01.2014
@@ -561,10 +583,6 @@ Inkrafttreten
 01.01.2004
 01.01.2009
 01.01.2012
-01.01.2014
-01.01.2018
-01.01.2007
-01.01.2011
 
 Änderung
 Erstfassung
@@ -624,6 +642,7 @@ BAG-Fundstelle
 15-89
 13-98
 14-111
+18-101
 02-05
 09-143
 12-104
@@ -639,8 +658,11 @@ GS 1993
 16-082
 17-063
 04-7
+18-101
+18-101
 97–27
 14-111
+18-101
 13-98
 09-143
 13-98
@@ -649,13 +671,13 @@ GS 1993
 04-7
 08-116
 12–8
-13-98
-17-063
-06-126
-10-106
 
 172.121
 Element
+Art. 5 Abs. 1, x
+Art. 5 Abs. 1, x
+Art. 5 Abs. 1, z
+Art. 5 Abs. 1, z
 Art. 5 Abs. 1, z
 Art. 5 Abs. 1, ab
 Art. 5 Abs. 1, ab
@@ -665,12 +687,20 @@ Art. 5 Abs. 1, ab
 8
 Beschluss
 06.11.2013
+22.11.2017
+01.11.2006
+01.12.2010
+06.11.2013
 24.10.2007
 15.10.2008
 01.12.2010
 28.10.2015
 
 Inkrafttreten
+01.01.2014
+01.01.2018
+01.01.2007
+01.01.2011
 01.01.2014
 01.01.2008
 01.01.2009
@@ -683,8 +713,16 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
+13-98
+17-063
+06-126
+10-106
 13-98
 07-132
 08-116

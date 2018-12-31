@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "172.121"
 title: "Beschluss des Regierungsrates betreffend die amtliche Schreibweise der Gemeindenamen"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/122479/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/122485/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22081"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Arrêté du Conseil-exécutif
 concernant l'orthographe officielle des noms des communes
-du 07.02.1956 (état au 01.01.2018)
+du 07.02.1956 (état au 01.01.2019)
 
 Le Conseil-exécutif du canton de Berne,
 en application de l'arrêté du Conseil fédéral du 5 février 1954 concernant les
@@ -26,7 +26,9 @@ arrête:
 Art. 1
 1
 La «liste officielle des communes de la Suisse» est seule valable pour l'orthographe des noms des communes dans les relations officielles, ainsi que dans
-toutes les publications.
+toutes les publications. Dans les messages, rapports, etc., les traductions
+usuelles dans la langue du texte peuvent être employées pour les noms des
+communes.
 Art. 2
 1
 L'orthographe des noms des communes politiques s'applique par analogie à
@@ -42,7 +44,6 @@ Art. 4
 Les noms qui désignent une seule commune politique, mais qui sont en outre
 employés pour la désignation de lieux, ont été pourvus, pour les besoins du
 trafic postal, d’une adjonction qui ne constitue toutefois pas une partie intégrante du nom, par exemple: Radelfingen2). *
-
 1)
 
 Abrogé par l'ACF du 30. 12. 1970 concernant les noms des lieux, des communes et des gares.
@@ -89,9 +90,8 @@ District de Berthoud: Aefligen, Alchenstorf, Bäriswil, Burgdorf, Ersigen,
 Hasle bei Burgdorf, Heimiswil, Hellsau, Hindelbank, Höchstetten, Kernenried, Kirchberg (BE), Koppigen, Krauchthal, Lyssach, Mötschwil, Oberburg, Rüdtligen-Alchenflüh, Rumendingen, Rüti bei Lyssach, Willadingen,
 Wynigen.
 District de Courtelary: Corgémont f., Cormoret f., Cortébert f., Courtelary
-f., La Ferrière f., Mont-Tramelan f., Orvin f., Péry-La Heutte,, Renan (BE)
-f., Romont (BE) f., Saint-Imier f., Sauge., Sonceboz-Sombeval f., Sonvilier
-f., Tramelan f., Villeret f.
+f., La Ferrière f., Mont-Tramelan f., Orvin f., Péry-La Heutte f., Renan (BE)
+f., Romont (BE) f., Saint-Imier f., Sauge f., Sonceboz-Sombeval f., Sonvilier f., Tramelan f., Villeret f.
 District de Cerlier: Brüttelen, Erlach, Finsterhennen, Gals, Gampelen, Ins,
 Lüscherz, Müntschemier, Siselen [Siselen (BE)], Treiten, Tschugg, Vinelz.
 District de Fraubrunnen: Bätterkinden, Deisswil bei Münchenbuchsee,
@@ -114,15 +114,14 @@ m * District de Konolfingen: Allmendingen, Arni (BE) [Arni bei Biglen], Biglen,
 Bowil, Brenzikofen, Freimettigen, Grosshöchstetten, Häutligen, Herbligen,
 Kiesen, Konolfingen, Landiswil, Linden [Linden bei Oberdiessbach], Mirchel, Münsingen, Niederhünigen, Oberdiessbach, Oberthal, Oberhünigen,
 Oppligen, Rubigen, Walkringen, Wichtrach, Worb, Zäziwil.
-n * District de Laufon
-o
-District de Laupen: Clavaleyres, Ferenbalm, Frauenkappelen, Golaten,
-Gurbrü, Kriechenwil, Laupen [Laupen (BE)], Mühleberg, Münchenwiler,
-Neuenegg, Wileroltigen.
+n*
+o * District de Laupen: Clavaleyres, Ferenbalm, Frauenkappelen, Gurbrü,
+Kriechenwil, Laupen [Laupen (BE)], Mühleberg, Münchenwiler, Neuenegg,
+Wileroltigen.
 p * District de Moutier: Belprahon f., Champoz f., Corcelles (BE) f., Court f.,
 Crémines f., Eschert f., Grandval f., Loveresse f., Moutier f., Perrefitte f.,
-Petit-Val,, Rebévelier f., Reconvilier f., Roches (BE) f., Saicourt f., Saules
-(BE) f., Schelten, Seehof, Sorvilier f., Tavannes f., Valbirse.
+Petit-Val f., Rebévelier f., Reconvilier f., Roches (BE) f., Saicourt f., Saules
+(BE) f., Schelten, Seehof, Sorvilier f., Tavannes f., Valbirse f.
 q * District de La Neuveville: La Neuveville f., Nods f., Plateau de Diesse.
 r * District de Nidau: Aegerten, Bellmund, Brügg [Brügg bei Biel], Bühl [Bühl
 bei Aarberg], Epsach, Hagneck, Hermrigen, Jens, Ipsach, Ligerz, Merzligen, Mörigen, Nidau, Orpund, Port, Safnern, Scheuren, Schwadernau,
@@ -403,6 +402,10 @@ Décision
 16.11.2016
 22.11.2017
 22.11.2017
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
 
 6
 Entrée en vigueur
@@ -412,6 +415,10 @@ Entrée en vigueur
 01.01.2017
 01.01.2018
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Elément
 
@@ -425,7 +432,15 @@ Art. 5 al. 1, ab
 Art. 5 al. 1, m
 Art. 5 al. 1, m
 Art. 5 al. 1, x
+Art. 5 al. 1, g
+Art. 5 al. 1, n
+Art. 5 al. 1, o
+Art. 5 al. 1, p
 
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -439,6 +454,10 @@ modifié
 16-082
 17-063
 17-063
+18-101
+18-101
+18-101
+18-101
 
 7
 
@@ -462,6 +481,7 @@ Art. 5 al. 1, e
 Art. 5 al. 1, f
 Art. 5 al. 1, g
 Art. 5 al. 1, g
+Art. 5 al. 1, g
 Art. 5 al. 1, i
 Art. 5 al. 1, i
 Art. 5 al. 1, i
@@ -477,6 +497,9 @@ Art. 5 al. 1, m
 Art. 5 al. 1, m
 Art. 5 al. 1, m
 Art. 5 al. 1, n
+Art. 5 al. 1, n
+Art. 5 al. 1, o
+Art. 5 al. 1, p
 Art. 5 al. 1, p
 Art. 5 al. 1, p
 Art. 5 al. 1, q
@@ -486,10 +509,6 @@ Art. 5 al. 1, t
 Art. 5 al. 1, w
 Art. 5 al. 1, x
 Art. 5 al. 1, x
-Art. 5 al. 1, x
-Art. 5 al. 1, x
-Art. 5 al. 1, x
-Art. 5 al. 1, z
 
 07.02.1956
 28.10.2015
@@ -504,6 +523,7 @@ Art. 5 al. 1, z
 28.10.2015
 06.11.2013
 12.11.2014
+28.11.2018
 12.12.2001
 11.11.2009
 07.11.2012
@@ -519,8 +539,11 @@ Art. 5 al. 1, z
 16.11.2016
 22.11.2017
 14.01.2004
+28.11.2018
+28.11.2018
 19.02.1997
 12.11.2014
+28.11.2018
 06.11.2013
 11.11.2009
 06.11.2013
@@ -528,10 +551,6 @@ Art. 5 al. 1, z
 01.12.2010
 14.01.2004
 15.10.2008
-14.12.2011
-06.11.2013
-22.11.2017
-01.11.2006
 
 Entrée en vigueur
 07.02.1956
@@ -547,6 +566,7 @@ Entrée en vigueur
 01.01.2016
 01.01.2014
 01.01.2015
+01.01.2019
 25.02.2002
 01.01.2010
 01.01.2013
@@ -562,8 +582,11 @@ Entrée en vigueur
 01.01.2017
 01.01.2018
 01.01.2004
+01.01.2019
+01.01.2019
 01.07.1996
 01.01.2015
+01.01.2019
 01.01.2014
 01.01.2010
 01.01.2014
@@ -571,10 +594,6 @@ Entrée en vigueur
 01.01.2011
 01.01.2004
 01.01.2009
-01.01.2012
-01.01.2014
-01.01.2018
-01.01.2007
 
 Modification
 
@@ -635,6 +654,7 @@ modifié
 15-89
 13-98
 14-111
+18-101
 02-05
 09-143
 12-104
@@ -650,8 +670,11 @@ GS 1993
 16-082
 17-063
 04-7
+18-101
+18-101
 97–27
 14-111
+18-101
 13-98
 09-143
 13-98
@@ -659,10 +682,6 @@ GS 1993
 10-106
 04-7
 08-116
-12–8
-13-98
-17-063
-06-126
 
 172.121
 
@@ -672,6 +691,10 @@ Elément
 
 Décision
 
+Art. 5 al. 1, x
+Art. 5 al. 1, x
+Art. 5 al. 1, x
+Art. 5 al. 1, z
 Art. 5 al. 1, z
 Art. 5 al. 1, z
 Art. 5 al. 1, ab
@@ -679,6 +702,10 @@ Art. 5 al. 1, ab
 Art. 5 al. 1, ab
 Art. 5 al. 1, ab
 
+14.12.2011
+06.11.2013
+22.11.2017
+01.11.2006
 01.12.2010
 06.11.2013
 24.10.2007
@@ -687,6 +714,10 @@ Art. 5 al. 1, ab
 28.10.2015
 
 Entrée en vigueur
+01.01.2012
+01.01.2014
+01.01.2018
+01.01.2007
 01.01.2011
 01.01.2014
 01.01.2008
@@ -704,7 +735,15 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
 
+12–8
+13-98
+17-063
+06-126
 10-106
 13-98
 07-132
