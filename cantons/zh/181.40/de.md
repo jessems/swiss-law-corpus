@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.40"
 title: "Personalverordnung der Evangelisch-reformierten Landeskirche des Kantons Zürich"
 lang: "de"
-version: "2016-09-01"
-source: "https://zh.odat.ch/cc/181.40-094.html"
+version: "2019-01-01"
+source: "https://zh.odat.ch/cc/181.40-104.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23858"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -910,31 +910,31 @@ Die Anrechnung von Dienstjahren aus Arbeitsverhältnissen bei einer Kirchgemeind
 
 Der Kirchenrat bestimmt den Zeitpunkt des Inkrafttretens[^2] dieser Verordnung.
 
-# Anhang: Beträge des Minimums sowie der Maxima der Lohnklassen
+# Anhang: Beträge des Minimums sowie der Maxima der Lohnklassen[^16]
 
 | Lohnklasse | Minimum unterer Bereich | Maximum unterer Bereich | Maximum mittlerer Bereich | Maximum oberer Bereich |
 |---|---|---|---|---|
-| 1 | 50 208 | 58 643 | 64 668 | 70 693 |
-| 2 | 51 781 | 60 480 | 66 694 | 72 908 |
-| 3 | 53 613 | 62 620 | 69 054 | 75 487 |
-| 4 | 55 714 | 65 074 | 71 760 | 78 445 |
-| 5 | 58 106 | 67 868 | 74 841 | 81 813 |
-| 6 | 60 820 | 71 038 | 78 336 | 85 635 |
-| 7 | 63 871 | 74 601 | 82 266 | 89 930 |
-| 8 | 67 284 | 78 588 | 86 662 | 94 736 |
-| 9 | 71 082 | 83 024 | 91 554 | 100 083 |
-| 10 | 75 289 | 87 938 | 96 972 | 106 007 |
-| 11 | 79 927 | 93 355 | 102 946 | 112 537 |
-| 12 | 85 024 | 99 308 | 109 511 | 119 714 |
-| 13 | 90 601 | 105 822 | 116 694 | 127 566 |
-| 14 | 95 903 | 112 015 | 123 523 | 135 031 |
-| 15 | 102 528 | 119 753 | 132 056 | 144 359 |
-| 16 | 109 711 | 128 142 | 141 308 | 154 473 |
-| 17 | 116 698 | 136 303 | 150 307 | 164 311 |
-| 18 | 125 089 | 146 104 | 161 115 | 176 125 |
-| 19 | 134 126 | 156 659 | 172 754 | 188 849 |
-| 20 | 143 834 | 167 998 | 185 258 | 202 518 |
-| 21 | 154 246 | 180 159 | 198 669 | 217 178 |
+| 1 | 50 610 | 59 719 | 65 792 | 71 259 |
+| 2 | 52 195 | 61 591 | 67 854 | 73 491 |
+| 3 | 54 042 | 63 769 | 70 255 | 76 091 |
+| 4 | 56 160 | 66 269 | 73 007 | 79 073 |
+| 5 | 58 571 | 69 114 | 76 142 | 82 468 |
+| 6 | 61 307 | 72 342 | 79 699 | 86 320 |
+| 7 | 64 382 | 75 971 | 83 696 | 90 649 |
+| 8 | 67 822 | 80 030 | 88 169 | 95 494 |
+| 9 | 71 651 | 84 548 | 93 164 | 100 884 |
+| 10 | 75 891 | 89 552 | 98 659 | 106 855 |
+| 11 | 80 566 | 95 069 | 104 736 | 113 437 |
+| 12 | 85 704 | 101 131 | 111 415 | 120 672 |
+| 13 | 91 326 | 107 764 | 118 723 | 128 587 |
+| 14 | 96 670 | 114 071 | 125 671 | 136 111 |
+| 15 | 103 348 | 121 951 | 134 352 | 145 514 |
+| 16 | 110 589 | 130 495 | 143 765 | 155 709 |
+| 17 | 117 632 | 138 806 | 152 921 | 165 625 |
+| 18 | 126 090 | 148 786 | 163 917 | 177 534 |
+| 19 | 135 199 | 159 535 | 175 759 | 190 360 |
+| 20 | 144 985 | 171 082 | 188 480 | 204 138 |
+| 21 | 155 480 | 183 466 | 202 124 | 218 915 |
 
 [^1]: OS 66, 653.
 [^2]: Inkrafttreten: 1. Januar 2012.
@@ -951,3 +951,4 @@ Der Kirchenrat bestimmt den Zeitpunkt des Inkrafttretens[^2] dieser Verordnung.
 [^13]: LS 170.4.
 [^14]: SR 831.40.
 [^15]: SR 832.20.
+[^16]: Fassung gemäss B vom 28. November 2018 (OS 74, 12). In Kraft seit 1. Januar 2019.
