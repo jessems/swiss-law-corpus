@@ -4,8 +4,8 @@ sr: "810.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/279"
 title: "Loi fédérale du 8 octobre 2004 sur la transplantation d'organes, de tissus et de cellules (Loi sur la transplantation)"
 lang: "fr"
-version: "2017-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/279/20171115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-279-20171115-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/279/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-279-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Loi fédérale
 sur la transplantation d’organes, de tissus et de cellules
 (Loi sur la transplantation)
-du 8 octobre 2004 (Etat le 15 novembre 2017)
+du 8 octobre 2004 (Etat le 1er janvier 2019)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 119a, al. 1 et 2, de la Constitution1,
@@ -664,9 +664,9 @@ internationale en matière de prestations;
 c.
 
 les frontaliers visés à l’art. 25 de la loi fédérale du 16 décembre 2005 sur les
-étrangers14 qui ont été affiliés à l’assurance obligatoire des soins en Suisse à
-leur demande et les membres de leur famille soumis en Suisse à l’assurance
-obligatoire des soins.15
+étrangers et l’intégration14 qui ont été affiliés à l’assurance obligatoire des
+soins en Suisse à leur demande et les membres de leur famille soumis en
+Suisse à l’assurance obligatoire des soins.15
 
 3 Un organe disponible est attribué aux personnes qui n’appartiennent pas à l’un des
 
@@ -706,7 +706,8 @@ l’efficacité de la transplantation du point de vue médical;
 
 RS 0.142.112.681
 RS 0.632.31
-RS 142.20
+RS 142.20. Le titre a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la
+LF du 18 juin 2004 sur les publications officielles (RS 170.512).
 Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er mai 2016
 (RO 2016 1163; FF 2013 2057).
 Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er mai 2016
@@ -1475,13 +1476,16 @@ humaine.
 
 de transplants standardisés doit vérifier l’aptitude du donneur au sens de l’art. 36
 LPTh.
-5 L’art. 86, al. 1, let. d, LPTh s’applique également à l’utilisation de transplants
+5 L’art. 86, al. 1, let. c, LPTh s’applique également à l’utilisation de transplants
 
-standardisés d’origine humaine.
+standardisés d’origine humaine.24
 
 23
+24
 
 RS 812.21
+Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le
+1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
 
 19
 
@@ -1528,7 +1532,7 @@ Coopération internationale
 A l’échelon international, la Confédération prend les mesures propres à faciliter
 l’échange d’informations, à favoriser un échange rapide et sûr d’organes, de tissus et
 de cellules, et à lutter activement contre le trafic d’organes.
-Art. 5324
+Art. 5325
 
 Formation continue du personnel médical
 
@@ -1543,17 +1547,15 @@ Délégation de tâches d’exécution
 des personnes régies par le droit public ou par le droit privé.
 2 Cette compétence s’applique en particulier:
 
-a.25 au suivi de l’état de santé des donneurs d’organes ou de cellules souches
+a.26 au suivi de l’état de santé des donneurs d’organes ou de cellules souches
 hématopoïétiques au sens de l’art. 15c;
-abis.26 à l’attribution d’organes au sens de l’art. 19;
-b.
-24
+abis.27 à l’attribution d’organes au sens de l’art. 19;
+
 25
 26
+27
 
 20
-
-à la tenue du registre des cellules souches prévu à l’art. 62;
 
 Nouvelle teneur selon le ch. 29 de l’annexe à la LF du 20 juin 2014 sur la formation
 continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265).
@@ -1564,11 +1566,15 @@ Introduite par le ch. I de la LF du 19 juin 2015, en vigueur depuis le 15 nov. 2
 
 L sur la transplantation
 
+b.
+
+à la tenue du registre des cellules souches prévu à l’art. 62;
+
 c.
 
-810.21
-
 au contrôle au sens de l’art. 63.
+
+810.21
 
 3 Le Conseil fédéral pourvoit à la rémunération des tâches déléguées.
 
@@ -1618,13 +1624,10 @@ a.
 
 dispose d’un coordinateur local;
 
-b.27
-
-organise les programmes de formation continue du personnel médical.
-
+b.28 organise les programmes de formation continue du personnel médical.
 3 Le coordinateur local veille notamment à ce que:
 
-27
+28
 
 a.
 
@@ -1749,10 +1752,10 @@ Art. 61
 1 L’OFSP et les cantons informent le public régulièrement sur les questions liées à la
 
 médecine de transplantation. A cet effet, ils collaborent avec des organisations et des
-personnes de droit public ou de droit privé.28
+personnes de droit public ou de droit privé.29
 2 L’information vise notamment à:
 
-a.29 donner à chacun la possibilité d’exprimer sa volonté concernant le don
+a.30 donner à chacun la possibilité d’exprimer sa volonté concernant le don
 d’organes, de tissus ou de cellules y compris les mesures médicales préliminaires et les risques et contraintes qu’elles présentent, en toute connaissance
 de cause;
 b.
@@ -1761,16 +1764,16 @@ faire connaître la réglementation et la pratique, notamment à présenter les
 conditions de prélèvement, d’attribution et de transplantation d’organes, de
 tissus et de cellules en Suisse;
 
-c.30 mettre en évidence les besoins en organes, en tissus et en cellules ainsi que
+c.31 mettre en évidence les besoins en organes, en tissus et en cellules ainsi que
 l’utilité d’un don pour les patients.
 3 Le Conseil fédéral peut prévoir la possibilité de faire figurer dans un document ou
 
 un support de données appropriés la volonté d’une personne concernant le don
 d’organes, de tissus ou de cellules.
 
-28
 29
 30
+31
 
 Nouvelle teneur de la phrase selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le
 15 nov. 2017 (RO 2016 1163, 2017 5629; FF 2013 2057).
@@ -1936,7 +1939,7 @@ Section 8
 
 Voies de droit
 
-Art. 6831
+Art. 6832
 1 Les décisions prises en application de la présente loi et de ses dispositions
 d’exécution peuvent faire l’objet d’un recours devant le Tribunal administratif
 fédéral.
@@ -1959,12 +1962,12 @@ Délits
 1 Est passible d’une peine privative de liberté de trois ans au plus ou d’une peine
 
 pécuniaire, à moins qu’il n’ait commis une infraction plus grave au sens du code
-pénal32, quiconque, intentionnellement:33
-
-31
+pénal33, quiconque, intentionnellement:34
 
 32
+
 33
+34
 
 26
 
@@ -2055,21 +2058,21 @@ la donneuse ou du couple concerné (art. 39 et 40).
 
 2 Si l’auteur agit par métier, il est puni d’une peine privative de liberté de cinq ans au
 
-plus ou d’une peine pécuniaire.34
+plus ou d’une peine pécuniaire.35
 3 Si l’auteur agit par négligence, il est puni d’une peine pécuniaire de 180 jours-
 
-amende au plus.35
+amende au plus.36
 Art. 70
 
 Contraventions
 
 1 Est passible d’une amende de 50 000 francs au plus quiconque, intentionnellement,
 
-et à condition qu’il n’ait pas commis de délit au sens de l’art. 69:36
+et à condition qu’il n’ait pas commis de délit au sens de l’art. 69:37
 
-34
 35
 36
+37
 
 a.
 
@@ -2117,7 +2120,7 @@ autorisation ou sans satisfaire aux charges liées à l’octroi de l’autorisa
 g.
 
 contrevient à l’obligation de garder le secret sans avoir enfreint les art. 320
-et 321 du code pénal37 (art. 57);
+et 321 du code pénal38 (art. 57);
 
 h.
 
@@ -2135,10 +2138,10 @@ punissable par le Conseil fédéral ou ne se conforme pas à une décision qui
 lui a été signifiée sous la menace de la peine prévue au présent article.
 
 1bis Si l’auteur agit par négligence, il est puni d’une amende de 20 000 francs au
-plus.38
+plus.39
 2 La tentative et la complicité sont punissables.
-3 La contravention et la peine se prescrivent par sept ans.39
-4 …40
+3 La contravention et la peine se prescrivent par sept ans.40
+4 …41
 
 Art. 71
 
@@ -2148,13 +2151,13 @@ Compétence et droit pénal administratif
 2 Les art. 6 et 7 (infractions commises dans une entreprise) et 15 (faux dans les titres,
 
 obtention frauduleuse d’une constatation fausse) de la loi fédérale du 22 mars 1974
-sur le droit pénal administratif41 sont applicables.
+sur le droit pénal administratif42 sont applicables.
 
-37
 38
 39
 40
 41
+42
 
 28
 
@@ -2179,14 +2182,14 @@ Abrogation du droit en vigueur
 
 810.21
 
-L’arrêté fédéral du 22 mars 1996 sur le contrôle des transplants42 est abrogé.
+L’arrêté fédéral du 22 mars 1996 sur le contrôle des transplants43 est abrogé.
 Art. 73
 
 Modification du droit en vigueur
 
 Les lois mentionnées ci-après sont modifiées comme suit:
-…43
-Art. 7444
+…44
+Art. 7445
 
 Dispositions transitoires de la modification du 19 juin 2015
 
@@ -2211,12 +2214,12 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er juillet 200745
+Date de l’entrée en vigueur: 1er juillet 200746
 
-42
 43
 44
 45
+46
 
 [RO 1996 2296, 2001 1505 2790 annexe ch. 7, 2002 3335 art. 1, 2005 4779]
 Les mod. peuvent être consultées au RO 2007 1935.
