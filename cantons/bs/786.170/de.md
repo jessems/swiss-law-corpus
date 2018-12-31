@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "786.170"
 title: "Gebührentarif der IWB Industrielle Werke Basel betreffend die Entgegennahme von Abfällen zur Verbrennung in der Kehrichtverwertungsanlage (KVA)"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/786.170/versions/3506/show_as_json"
+version: "2019-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/786.170/versions/4574/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4992"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gebührentarif der IWB Industrielle Werke Basel betreffend die Entgegennahme von Abfällen zur Verbrennung in der Kehrichtverwertungsanlage (KVA)[^1]
 
-Vom 30. März 2012 (Stand 1. Juli 2015)
+Vom 30. März 2012 (Stand 1. Januar 2019)
 
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 
@@ -37,7 +37,11 @@ beschliesst:
 
 <sup>3</sup> Der Tarif der Stufe II beträgt CHF 135 pro Tonne. Er gilt für brennbare Abfälle, die in der KVA keine besondere Behandlung erfordern und die per LKW angeliefert werden, sofern es sich um Siedlungsabfälle handelt, die von Gemeinden oder Abfallzweckverbänden angeliefert werden, oder um Abfälle von Betrieben, die mit den IWB eine mehrjährige Vereinbarung zur Lieferung von Abfällen an die KVA Basel abgeschlossen haben und ein vom Amt für Umwelt und Energie des Kantons Basel-Stadt anerkanntes Abfallkonzept vorweisen können. \*
 
+<sup>3<sup>bis</sup></sup> Der Tarif der Stufe IIe beträgt CHF 125 pro Tonne. Er gilt für brennbare Abfälle, die in der KVA keine besondere Behandlung erfordern und die per Elektro-LKW angeliefert werden, sofern es sich um Siedlungsabfälle handelt, die von Gemeinden oder Abfallzweckverbänden angeliefert werden, oder um Abfälle von Betrieben, die mit den IWB eine mehrjährige Vereinbarung zur Lieferung von Abfällen an die KVA Basel abgeschlossen haben und ein vom Amt für Umwelt und Energie des Kantons Basel-Stadt anerkanntes Abfallkonzept vorweisen können. \*
+
 <sup>4</sup> Der Tarif der Stufe III beträgt CHF 150 pro Tonne. Er gilt für brennbare Abfälle, die in der KVA keine besondere Behandlung erfordern und die per LKW angeliefert werden, sofern es sich um Abfälle von Betrieben handelt, die mit den IWB keine Vereinbarung zur Lieferung von Abfällen an die KVA Basel abgeschlossen haben oder kein vom Amt für Umwelt und Energie des Kantons Basel-Stadt anerkanntes Abfallkonzept vorweisen können. \*
+
+<sup>4<sup>bis</sup></sup> Der Tarif der Stufe IIIe beträgt CHF 140 pro Tonne. Er gilt für brennbare Abfälle, die in der KVA keine besondere Behandlung erfordern und die per Elektro-LKW angeliefert werden, sofern es sich um Abfälle von Betrieben handelt, die mit den IWB keine Vereinbarung zur Lieferung von Abfällen an die KVA Basel abgeschlossen haben oder kein vom Amt für Umwelt und Energie des Kantons Basel-Stadt anerkanntes Abfallkonzept vorweisen können. \*
 
 <sup>5</sup> Der Tarif der Stufe IV beträgt CHF 225 pro Tonne. Er gilt für Abfälle, die eine besondere Behandlung erfordern, schlecht brennen oder die Anlage übermässig abnutzen, sofern es sich handelt um a) sperrige Abfälle, die für eine einwandfreie Verbrennung zerkleinert werden müssen, b) die einmalige Annahme von Abfällen mit übermässigem Wertstoffanteil, c) um Sonderabfälle mit einem geringen Schadstoffanteil oder d) Handablad. Bei Handablad beträgt der Minimaltarif CHF 80 pro Lieferung.
 
@@ -59,7 +63,9 @@ beschliesst:
 
 ###### § 5
 
-<sup>1</sup> Die IWB können für vorsortierte Abfälle aus privaten Abfallsortieranlagen und für heizwertreiche Abfälle als Brennstoffersatz die Verbrennungspreise flexibel festlegen. Sie berücksichtigen dabei die Bereitschaft der Anlieferer zu längerfristiger vertraglicher Bindung und die Höhe der zu erwartenden Abfalllieferungen. Die Preisgestaltung erfolgt marktkonform in Anlehnung an die Tarifstufe II gemäss § 2.
+<sup>1</sup> Die IWB können für vorsortierte Abfälle aus privaten Abfallsortieranlagen und für heizwertreiche Abfälle als Brennstoffersatz die Verbrennungspreise flexibel festlegen. Sie berücksichtigen dabei die Bereitschaft der Anliefernden zu längerfristiger vertraglicher Bindung und die Höhe der zu erwartenden Abfalllieferungen. Die Preisgestaltung erfolgt marktkonform und in Anlehnung an die Tarifstufe II bei Anlieferung mit LKW beziehungsweise Tarifstufe IIe bei Anlieferung per Elektro-LKW gemäss § 2. \*
+
+*Schlussbestimmung*
 
 Der Gebührentarif ist zu publizieren. Er wird per 1. Juli 2015 wirksam.
 
@@ -73,6 +79,9 @@ KB 07.07.2012
 | 17.04.2015 | 01.07.2015 | § 2 Abs. 2 | geändert | KB 04.07.2015 |
 | 17.04.2015 | 01.07.2015 | § 2 Abs. 3 | geändert | KB 04.07.2015 |
 | 17.04.2015 | 01.07.2015 | § 2 Abs. 4 | geändert | KB 04.07.2015 |
+| 11.04.2018 | 01.01.2019 | § 2 Abs. 3<sup>bis</sup> | eingefügt | KB 22.12.2018 |
+| 11.04.2018 | 01.01.2019 | § 2 Abs. 4<sup>bis</sup> | eingefügt | KB 22.12.2018 |
+| 11.04.2018 | 01.01.2019 | § 5 Abs. 1 | geändert | KB 22.12.2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -81,7 +90,10 @@ KB 07.07.2012
 | Erlass | 30.03.2012 | 01.01.2013 | Erstfassung | KB 07.07.2012 |
 | § 2 Abs. 2 | 17.04.2015 | 01.07.2015 | geändert | KB 04.07.2015 |
 | § 2 Abs. 3 | 17.04.2015 | 01.07.2015 | geändert | KB 04.07.2015 |
+| § 2 Abs. 3<sup>bis</sup> | 11.04.2018 | 01.01.2019 | eingefügt | KB 22.12.2018 |
 | § 2 Abs. 4 | 17.04.2015 | 01.07.2015 | geändert | KB 04.07.2015 |
+| § 2 Abs. 4<sup>bis</sup> | 11.04.2018 | 01.01.2019 | eingefügt | KB 22.12.2018 |
+| § 5 Abs. 1 | 11.04.2018 | 01.01.2019 | geändert | KB 22.12.2018 |
 
 [^1]: Vom Regierungsrat genehmigt am 3. 7. 2012.
 [^2]: SG 772.300.
