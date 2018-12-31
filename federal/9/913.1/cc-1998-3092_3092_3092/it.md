@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3092_3092_3092"
 title: "Ordinanza del 7 dicembre 1998 sui miglioramenti strutturali nell'agricoltura (Ordinanza sui miglioramenti strutturali, OMSt)"
 short: "OMSt"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3092_3092_3092/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3092_3092_3092-20180101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3092_3092_3092/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3092_3092_3092-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui miglioramenti strutturali nell’agricoltura
 913.1
 
 (Ordinanza sui miglioramenti strutturali, OMSt)
-del 7 dicembre 1998 (Stato 1° gennaio 2018)
+del 7 dicembre 1998 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 89 capoverso 2, 93 capoverso 4, 95 capoverso 2, 96 capoverso 3,
@@ -77,18 +77,15 @@ Art. 36
 1 Gli aiuti agli investimenti sono versati soltanto se le dimensioni dell’azienda sono
 
 pari almeno a un’unità standard di manodopera (USM).
-
 2 Ai provvedimenti e alle installazioni per diversificare le attività secondo l’arti-
 
 colo 44 capoverso 1 lettera d si applicano le dimensioni minime richieste per le
 aziende agricole ai sensi degli articoli 5 e 7 della legge federale del 4 ottobre 19917
 sul diritto fondiario rurale (LDFR).
-
-3 A complemento dell’articolo 3 dell’ordinanza del 7 dicembre 19988 sulla termino-
-
-logia agricola, l’Ufficio federale dell’agricoltura (UFAG) può stabilire coefficienti
+3 A complemento dell’articolo 3 dell’ordinanza del 7 dicembre 19988 sulla terminologia agricola, l’Ufficio federale dell’agricoltura (UFAG) può stabilire coefficienti
 supplementari per il calcolo delle USM per settori aziendali particolari nonché per
 l’ortoflorovivaismo esercitato a titolo professionale.
+
 Art. 3a9
 
 Dimensioni dell’azienda necessarie nelle aree a rischio
@@ -118,7 +115,6 @@ c.
 una qualifica equivalente in una professione speciale dell’agricoltura.11
 
 1bis Nel caso di richiedenti coniugati è sufficiente che uno dei coniugi soddisfi le
-
 condizioni di cui al capoverso 1.12
 
 5
@@ -152,7 +148,6 @@ O sui miglioramenti strutturali
 2 È equiparata alle qualifiche di cui al capoverso 1 la gestione efficace dell’azienda
 
 durante un periodo di almeno tre anni, debitamente documentata.13
-
 3 Per i gestori di aziende situate in aree di cui all’articolo 3a capoverso 1, una forma-
 
 zione di base sancita da un certificato federale di formazione pratica giusta l’articolo
@@ -184,15 +179,14 @@ sostanza supplementare.19
 
 riori investimenti in costruzioni necessarie alla gestione, il limite di 800 000 franchi
 è aumentato in ragione del 50 per cento dell’investimento supplementare finanziariamente vantaggioso, ma al massimo di 300 000 franchi.
-
 3 La sostanza rettificata comprende tutti gli elementi patrimoniali, dedotti il capitale
-
 di terzi, le colture perenni e le pertinenze aziendali senza il patrimonio finanziario.
 Per richiedenti coniugati sono dedotti 200 000 franchi.
 4I
 
 terreni da costruzione devono essere computati al loro valore venale locale
 usuale, tranne le particelle utilizzate nell’agricoltura.
+
 13
 14
 15
@@ -223,7 +217,6 @@ Miglioramenti strutturali nell’agricoltura
 5 Se il richiedente è una società di persone, è determinante la media matematica della
 
 sostanza rettificata dei partecipanti.
-
 6 Laddove sono concessi un contributo e un credito di investimento, la riduzione si
 
 applica prima al contributo e poi al credito di investimento.
@@ -234,7 +227,6 @@ Onere sopportabile
 1 La possibilità di finanziamento e la sopportabilità degli investimenti prospettati
 
 devono essere dimostrati prima della concessione dell’aiuto agli investimenti.
-
 2 L’onere è sopportabile se il richiedente è in grado di:
 
 a.
@@ -264,6 +256,7 @@ periodo di almeno cinque anni dopo la concessione degli aiuti agli investimenti,
 i requisiti di cui al capoverso 2 sono adempiuti anche con future condizioni quadro
 economiche. Va contemplata anche una valutazione del rischio dell’investimento
 previsto.20
+
 Art. 8a21
 
 Fondi propri
@@ -272,7 +265,6 @@ Fondi propri
 
 cessi se il richiedente finanzia almeno il 15 per cento dei costi residui (spese di
 investimento, dedotti i contributi pubblici) con fondi propri.
-
 2 L’UFAG stabilisce come calcolare i fondi propri.
 
 Art. 922
@@ -286,8 +278,8 @@ stante e permanente è stabilito per almeno trent’anni e se è stato concluso 
 fondiarie ai sensi dell’articolo 14 è sufficiente un contratto di affitto di vent’anni. Il
 contratto di affitto deve essere annotato nel registro fondiario.23
 2 Per affittuari di cui al capoverso 1 è sufficiente un diritto di superficie non a sé
-stante se il proprietario del fondo autorizza l’affittuario per almeno vent’anni a
 
+stante se il proprietario del fondo autorizza l’affittuario per almeno vent’anni a
 20
 21
 22
@@ -309,6 +301,7 @@ O sui miglioramenti strutturali
 costituire un diritto di pegno immobiliare per l’ammontare del capitale di terzi
 necessario.24
 3 Se un progetto edilizio di affittuari di cui al capoverso 2 è sostenuto soltanto con
+
 un credito di investimento, la durata del pegno immobiliare a garanzia del credito e
 del contratto d’affitto si basa sul termine di rimborso convenuto contrattualmente.25
 4 Un aiuto agli investimenti è concesso conformemente ai capoversi 1–3 purché
@@ -316,10 +309,10 @@ del contratto d’affitto si basa sul termine di rimborso convenuto contrattualm
 l’azienda sia ben strutturata, offra buone prospettive e assicuri un reddito agricolo
 adeguato a una famiglia contadina.
 5 Per l’aiuto iniziale di cui all’articolo 43 e i provvedimenti volti a migliorare la
-
 produzione di colture speciali e il loro adeguamento al mercato nonché per il rinnovo di colture perenni di cui all’articolo 44 capoverso 1 lettera e è sufficiente un
 contratto di affitto con una durata minima di nove anni per le aziende agricole e di
 sei anni per i singoli fondi.26
+
 Art. 10
 
 Programma delle disposizioni computabile
@@ -331,11 +324,9 @@ gramma delle disposizioni computabile, fondato sulla superficie agricola utile g
 2 Per la fissazione del programma delle disposizioni computabile non vengono presi
 
 in considerazione i contratti di ritiro di concime aziendale.
-
 3 Il patrimonio edilizio esistente deve essere integrato nella concezione di risana-
 
 mento purché ciò sia sensato ed economicamente vantaggioso.
-
 4 Il richiedente può realizzare un più vasto programma delle disposizioni purché
 
 siano comprovate la possibilità di finanziamento e la sopportabilità degli investimenti complessivi.
@@ -387,7 +378,6 @@ la possibilità di finanziamento e la sopportabilità degli investimenti prospet
 2 La piccola azienda artigianale deve corrispondere per le materie prime agricole
 
 almeno lo stesso prezzo pagato per prodotti simili nella regione di approvvigionamento dell’impresa.
-
 3 Un piano aziendale deve comprovare l’economicità dell’impresa.
 
 Sezione 3: Provvedimenti collettivi
@@ -462,7 +452,6 @@ l’artigianato, il turismo o l’economia forestale e del legno.43
 
 dere anche provvedimenti volti a rispondere a questioni d’interesse pubblico che
 abbiano aspetti di tipo ecologico, sociale o culturale.
-
 3 I provvedimenti adottati nell’ambito di un progetto devono fondarsi su un approc-
 
 cio globale dal punto di vista del contenuto ed essere coordinati con lo sviluppo
@@ -601,7 +590,6 @@ lettere c e d, 94 capoverso 2 lettera c, 105 capoverso 1 lettera c, 106 capovers
 è disposta ed è in grado di adempiere in modo equivalente il compito previsto o di
 fornire una prestazione di servizio equivalente.
 2 Per progetti con notevoli ripercussioni sulla concorrenza il Cantone può sentire le
-
 aziende artigianali direttamente interessate e le loro organizzazioni professionali e
 associazioni di categoria nella zona d’attività determinante sul piano economico.
 3 Prima dell’approvazione del progetto il Cantone pubblica le domande relative ai
@@ -611,7 +599,6 @@ provvedimenti di cui al capoverso 1 nel Foglio ufficiale cantonale rinviando al 
 
 sul piano economico, durante la pubblicazione di cui al capoverso 3, possono presentare opposizione contro il cofinanziamento statale presso il servizio cantonale
 competente.
-
 5 La determinazione della neutralità concorrenziale e la procedura in caso di opposi-
 
 zione da parte di aziende artigianali interessate si fondano sul diritto cantonale.
@@ -734,8 +721,8 @@ d.67
 muri a secco ai sensi del capoverso 1 lettera f utili per un’utilizzazione agricola.68
 
 4 All’ortoflorovivaismo esercitato a titolo professionale possono essere accordati
-
 contributi per provvedimenti giusta il capoverso 1.69
+
 Art. 15
 
 Costi per bonifiche fondiarie che danno diritto ai contributi70
@@ -799,7 +786,6 @@ il diritto di affittarli a terzi, a condizione che i terreni siano messi a dispo
 2 I costi ai sensi del capoverso 1 lettere a–c sono determinati in base a una procedura
 
 di gara pubblica secondo il diritto cantonale. L’offerta economicamente più vantaggiosa costituisce la base per la fissazione dei costi che danno diritto ai contributi.75
-
 3 Non danno diritto ai contributi in particolare:76
 
 a.
@@ -873,8 +859,8 @@ Lavori nell’ambito del ripristino periodico che danno diritto ai
 contributi80
 
 1 Nell’ambito del ripristino periodico conformemente all’articolo 14 capoverso 3, i
-seguenti lavori danno diritto ai contributi:81
 
+seguenti lavori danno diritto ai contributi:81
 a.
 
 strade:
@@ -911,7 +897,6 @@ Costi per progetti di sviluppo regionale che danno diritto ai
 contributi86
 
 1 I costi che danno diritto ai contributi per progetti di sviluppo regionale secondo
-
 l’articolo 11a sono convenuti specificamente per i singoli provvedimenti presi
 nell’ambito del progetto. La documentazione necessaria all’elaborazione del progetto dà diritto ai contributi.
 2 I costi che danno diritto ai contributi sono valutati secondo i seguenti criteri:
@@ -961,7 +946,6 @@ Aliquote dei contributi
 1 Per le bonifiche fondiarie e i progetti di sviluppo regionale valgono le seguenti
 
 aliquote massime:
-
 per cento
 
 a.
@@ -1000,33 +984,32 @@ per i provvedimenti individuali ai sensi dell’articolo 2:
 23
 26
 
-2 Per le bonifiche fondiarie possono essere accordati anche contributi forfettari.
+2 Per
+
+le bonifiche fondiarie possono essere accordati anche contributi forfettari.
 L’importo forfettario è calcolato in base alle aliquote di cui al capoverso 1, ai contributi supplementari giusta l’articolo 17 e ai costi che danno diritto ai contributi
 secondo l’articolo 15.
+
 3 I contributi per i progetti di sviluppo regionale sono fissati su base forfettaria in
 
 una convenzione secondo l’articolo 28a. L’importo forfettario è calcolato in base
 alle aliquote di cui al capoverso 1 lettera a, ai contributi supplementari di cui
 all’articolo 17 e ai costi che danno diritto ai contributi di cui all’articolo 15b.88
-
 4 In deroga al capoverso 3 la convenzione può prevedere che singoli provvedimenti
 
 siano conteggiati a seconda del dispendio.89
 
 87
-
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-
 88
-
-Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
-(RU 2008 3651).
-Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3909).
-
 89
 
 14
+
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3651).
+Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3909).
 
 O sui miglioramenti strutturali
 
@@ -1049,20 +1032,19 @@ strade in ghiaia e di strade pavimentate, compreso il ripristino del drenaggio, 
 1. in caso di difficoltà tecniche contenute (situazione
 normale)
 2. in caso di difficoltà tecniche moderate
-
-45 000
-
 3.
 
-60 000
+b.93
 
 in caso di difficoltà tecniche importanti
 
-b.93 nell’evacuazione delle acque in agricoltura per la pulizia di
+nell’evacuazione delle acque in agricoltura per la pulizia di
 condotte di evacuazione oppure il ripristino di fosse
 d’evacuazione, per km:
 
 30 000
+45 000
+60 000
 
 5 000
 
@@ -1073,8 +1055,8 @@ contributi secondo il capoverso 1 possono essere aumentati di un quarto.94
 3 L’UFAG stabilisce le aliquote dei costi che danno diritto ai contributi conforme-
 
 mente al capoverso 1.95
-
 4 I contributi forfettari per i lavori di cui al capoverso 1 sono calcolati in base
+
 all’articolo 16 capoverso 1 lettera b e all’articolo 15 capoverso 4 lettera a. Non sono
 concessi contributi supplementari in base all’articolo 17.96
 5 Per il ripristino periodico secondo l’articolo 15a capoverso 1 lettere b, d, e ed f, i
@@ -1145,7 +1127,6 @@ realizzazione di obiettivi regionali di ordine superiore;
 
 g.101 produzione di energie rinnovabili o impiego di tecnologie rispettose delle
 risorse;
-
 h.
 
 aumento del valore aggiunto nell’ambito di provvedimenti collettivi secondo
@@ -1156,8 +1137,8 @@ portata secondo l’articolo 11 capoverso 2.
 
 10 punti percentuali per i ripristini e le protezioni di cui all’articolo 14 capoverso 1
 lettera d.
-
 3 Le aliquote di contributo di cui all’articolo 16 possono essere aumentate fino a 4
+
 punti percentuali nella zona di montagna, nella zona collinare e nella regione
 d’estivazione per condizioni particolarmente difficili quali costi di trasporto straordinari, problemi dell’area edificabile, una configurazione particolare del terreno o
 esigenze legate alla protezione del paesaggio.
@@ -1222,40 +1203,39 @@ Importo dei contributi per edifici agricoli
 1 Per gli edifici di economia rurale e alpestri vengono stabiliti contributi forfettari.
 
 Essi sono stabiliti per elemento, parte di edificio o unità in funzione di un programma delle disposizioni computabile.
-
 2 Il contributo forfettario di base si compone di un importo fisso massimo di 15 000
-
-franchi e di un importo forfettario per ogni unità di bestiame grosso (UBG). Esso
-ammonta a:
+franchi per singolo caso e di un importo forfettario per ogni unità di bestiame grosso
+(UBG). Esso ammonta a:
 
 a.
 
 b.
 
-per USM
+per UBG
 
-Contributo
-forfettario di
-base massimo
+Contributo forfettario di base massimo
 per azienda
 
 franchi
 
 franchi
 
-edifici di economia rurale per animali da reddito
-che consumano foraggio grezzo, per UBG, ma al
-massimo per azienda:
+edifici di economia rurale per animali
+che consumano foraggio grezzo, per UBG,
+ma al massimo per azienda:
 1. zona collinare e zona di montagna I
-2800
 2. zone di montagna II–IV
-4000
+
+3050
+4400
+
+155 000
+215 000
+
 edifici alpestri
 
 2600
 
-155 000
-215 000
 nessun
 limite.104
 
@@ -1264,8 +1244,8 @@ limite.104
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5369).
 103 Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6097).
-104 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
+104 Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4185).
 
 17
 
@@ -1273,18 +1253,13 @@ Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 200
 
 Miglioramenti strutturali nell’agricoltura
 
-3 Per gli edifici di economia rurale ai sensi del capoverso 2 lettera a che adempiono i
-requisiti dei sistemi di stabulazione particolarmente rispettosi degli animali conformemente all’articolo 74 OPD105, è concesso oltre al contributo forfettario di base di
-cui al capoverso 2 un contributo supplementare per l’elemento «stalla» pari al 20 per
-cento dell’importo forfettario per UBG.106
+3 ...105
 4 L’UFAG stabilisce mediante ordinanza la graduazione dei contributi per unità,
 
-elemento o parte dell’edificio.107
-
+elemento o parte dell’edificio.106
 5 In caso di trasformazione o di utilizzazione di patrimonio edilizio esistente i con-
 
 tributi forfettari sono ridotti in modo adeguato.
-
 6 Un supplemento è accordato per condizioni particolarmente difficili quali costi di
 
 trasporto straordinari, problemi dell’area edificabile, una configurazione particolare
@@ -1301,42 +1276,19 @@ b.
 zone di montagna II–IV e regione d’estivazione
 
 40
-50. 108
+50. 107
 
 7 Il contributo per installazioni ed edifici collettivi destinati alla trasformazione, allo
+
 stoccaggio e alla commercializzazione di prodotti agricoli regionali è stabilito applicando un’aliquota del 22 per cento ai costi che danno diritto ai contributi. Il contributo può anche essere fissato in modo forfettario per unità, ad esempio per chilo di
-latte trasformato.109
+latte trasformato.108
 8 Il contributo di cui all’articolo 18 capoverso 3 ammonta al massimo al 25 per cento
+
 dei costi che danno diritto ai contributi, ma al massimo a 50 000 franchi per azienda.
 Tale contributo è concesso a complemento del contributo forfettario di base di cui al
-capoverso 2. L’UFAG fissa l’importo dei contributi forfettari.110
-
-105
-106
-107
-108
-109
-110
-
-18
-
-RS 910.13
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3909).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5369).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6097).
-
-O sui miglioramenti strutturali
-
-913.1
-
-Art. 19a a 19c111
-Art. 19d112
+capoverso 2. L’UFAG fissa l’importo dei contributi forfettari.109
+Art. 19a a 19c110
+Art. 19d111
 
 Piccole aziende artigianali
 
@@ -1347,7 +1299,33 @@ prodotti agricoli regionali sempre che soddisfino le condizioni di cui all’art
 2 L’importo dei contributi è fissato conformemente all’articolo 19 capoverso 7.
 3 Per ogni impresa il contributo ammonta al massimo a 300 000 franchi.
 
-Art. 19e113
+105
+106
+107
+108
+109
+110
+111
+
+18
+
+Abrogato dal n. I dell’O del 31 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 4185).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5369).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6097).
+Introdotti dal n. I dell’O dell’8 nov. 2006 (RU 2006 4839). Abrogati dal n. I dell’O
+del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6187).
+Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
+
+O sui miglioramenti strutturali
+
+Art. 19e112
+
+913.1
 
 Iniziative collettive di produttori
 
@@ -1358,65 +1336,42 @@ forme di collaborazione per la riduzione dei costi di produzione.
 2 Il contributo ammonta al 30 per cento al massimo dei costi che danno diritto ai
 
 contributi, tuttavia a 20 000 franchi al massimo per ogni iniziativa.
-
 3 L’UFAG stabilisce i requisiti tecnici e amministrativi relativi alle iniziative e al
 
 calcolo dei costi che danno diritto ai contributi.
-
 4 Gli articoli 25 capoverso 2 lettera b, 35–38 e 42 non si applicano alle iniziative
 
 collettive.
-
-Art. 20114
+Art. 20113
 
 Prestazione del Cantone
 
 1 La concessione di un contributo presuppone un contributo cantonale sotto forma di
 
 prestazione pecuniaria non rimborsabile. Il contributo cantonale minimo ammonta
-a:115
+a:114
 a.
 
 80 per cento del contributo per i provvedimenti collettivi di ampia portata
 secondo l’articolo 11 capoverso 2 e per progetti di sviluppo regionale secondo l’articolo 11 capoverso 1 lettera c;
 
-b.116 90 per cento del contributo per gli altri provvedimenti collettivi di cui agli
+b.115 90 per cento del contributo per gli altri provvedimenti collettivi di cui agli
 articoli 11 capoverso 1 lettere a e b, 18 capoverso 2 e 19e.
 c.
 
-111
+100 per cento del contributo per provvedimenti individuali secondo l’articolo 2.116
+
+1bis Non è richiesto alcun contributo cantonale per i contributi concessi secondo gli
+articoli 17 e 19 capoverso 6.117
+2 Nel contributo cantonale possono essere computati:
+
 112
 113
 114
 115
 116
 117
-
-100 per cento del contributo per provvedimenti individuali secondo l’articolo 2.117
-Introdotti dal n. I dell’O dell’8 nov. 2006 (RU 2006 4839). Abrogati dal n. I dell’O
-del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6187).
-Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
-Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3909).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5369).
-Nuovo testo giusta il n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011
-(RU 2011 2385).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3909).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-
-19
-
-913.1
-
-Miglioramenti strutturali nell’agricoltura
-
-1bis Non è richiesto alcun contributo cantonale per i contributi concessi secondo gli
-
-articoli 17 e 19 capoverso 6.118
-
-2 Nel contributo cantonale possono essere computati:
+118
 
 a.
 
@@ -1427,10 +1382,29 @@ b.
 
 i contributi di Comuni che devono fornire obbligatoriamente tali prestazioni
 in base alle disposizioni del diritto cantonale, quale quota di partecipazione
-al contributo del Cantone.119
+al contributo del Cantone.118
+
+Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3909).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5369).
+Nuovo testo giusta il n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011
+(RU 2011 2385).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3909).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Introdotto dal n. I dell’O del 14 nov. 2007 (RU 2007 6187). Nuovo testo giusta il n. I
+dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2385).
+Nuovo testo giusta il n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011
+(RU 2011 2385).
+
+19
+
+913.1
+
+Miglioramenti strutturali nell’agricoltura
 
 3 Nel caso di bonifiche fondiarie per rimuovere danni particolarmente gravi causati
-
 da avvenimenti naturali e per i provvedimenti di cui all’articolo 14 capoverso 1
 lettera h, la prestazione cantonale minima in virtù del capoverso 1 può essere ridotta
 nel singolo caso dall’UFAG.
@@ -1442,9 +1416,10 @@ Domande
 
 1 Le domande di contributo devono essere inoltrate al Cantone.
 2 Il Cantone esamina le domande.
-3 Se ritiene che le condizioni di assegnazione del contributo sono adempite, il Cantone trasmette una corrispondente domanda di contributo all’UFAG.
+3 Se ritiene che le condizioni di assegnazione del contributo sono adempite, il Can-
 
-Art. 22120
+tone trasmette una corrispondente domanda di contributo all’UFAG.
+Art. 22119
 
 Sostegno combinato concesso per gli edifici
 
@@ -1464,23 +1439,8 @@ dell’UFAG. È fatto salvo l’articolo 24.
 
 a.
 
-118
-
 un’informazione, se esiste unicamente uno studio preliminare con una valutazione approssimativa dei costi o se l’epoca di esecuzione del progetto non
 può essere fissata;
-
-Introdotto dal n. I dell’O del 14 nov. 2007 (RU 2007 6187). Nuovo testo giusta il n. I
-dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2385).
-119 Nuovo testo giusta il n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011
-(RU 2011 2385).
-120 Nuovo testo giusta il n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011
-(RU 2011 2385).
-
-20
-
-O sui miglioramenti strutturali
-
-913.1
 
 b.
 
@@ -1489,7 +1449,7 @@ un preavviso con l’indicazione degli oneri e delle condizioni previsti, se esi
 c.
 
 un corapporto vincolante ai sensi dell’articolo 22 capoverso 1 dell’ordinanza
-del 19 ottobre 1988121 concernente l’esame dell’impatto sull’ambiente, se
+del 19 ottobre 1988120 concernente l’esame dell’impatto sull’ambiente, se
 viene effettuata una procedura di esame di impatto sull’ambiente.
 
 Art. 24
@@ -1497,7 +1457,20 @@ Art. 24
 Progetti senza parere preliminare dell’UFAG
 
 Il parere dell’UFAG non è necessario se:
-a.122 il contributo presumibile al progetto non supera 100 000 franchi oppure, in
+
+119
+
+Nuovo testo giusta il n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011
+(RU 2011 2385).
+120 RS 814.011
+
+20
+
+O sui miglioramenti strutturali
+
+913.1
+
+a.121 il contributo presumibile al progetto non supera 100 000 franchi oppure, in
 caso di sostegno combinato, la somma del contributo e del credito di investimento (compreso il saldo di precedenti crediti di investimento e di aiuti
 alla conduzione aziendale) non supera 300 000 franchi;
 b.
@@ -1515,16 +1488,16 @@ il supplemento ai sensi dell’articolo 19 capoverso 6 è inferiore al 15 per ce
 
 Art. 25
 
-Documenti della domanda di contributo123
+Documenti della domanda di contributo122
 
 1 Le domande di contributo dei Cantoni devono informare in merito alle circostanze
 
 determinanti per la fissazione dello stesso.
 2 Esse contengono i seguenti allegati:
 
-a.124 decisione passata in giudicato di approvazione del progetto e decisione dei
+a.123 decisione passata in giudicato di approvazione del progetto e decisione dei
 servizi cantonali competenti in merito all’aiuto finanziario del Cantone;
-b.125 la prova della pubblicazione nel Foglio ufficiale cantonale ai sensi
+b.124 la prova della pubblicazione nel Foglio ufficiale cantonale ai sensi
 dell’articolo 97 LAgr;
 c.
 
@@ -1540,18 +1513,35 @@ e.
 
 oneri e condizioni del Cantone.
 
+3 Gli ulteriori allegati tecnici alla domanda di contributo sono designati dall’UFAG.
+
+Art. 25a125
+
+Documenti della convenzione
+
+1 Il Cantone appresta i seguenti documenti che servono da base per la convenzione
+
+di cui all’articolo 28a:126
+a.
 121
 122
+123
+124
+125
+126
 
-RS 814.011
+l’approvazione del progetto da parte dell’autorità cantonale competente;
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5369).
-123 Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
+Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4839).
-124 Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° gen. 2016
+Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° gen. 2016
 (RU 2015 1755).
-125 Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
 (RU 2008 3651).
+Introdotto dal n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4839).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
 
 21
 
@@ -1559,25 +1549,9 @@ Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 200
 
 Miglioramenti strutturali nell’agricoltura
 
-3 Gli ulteriori allegati tecnici alla domanda di contributo sono designati dall’UFAG.
-
-Art. 25a126
-
-Documenti della convenzione
-
-1 Il Cantone appresta i seguenti documenti che servono da base per la convenzione
-
-di cui all’articolo 28a:127
-a.
-
-l’approvazione del progetto da parte dell’autorità cantonale competente;
-
-b.128 la
-
-prova della pubblicazione nel Foglio ufficiale cantonale ai sensi
+b.127 la prova della pubblicazione nel Foglio ufficiale cantonale ai sensi
 dell’articolo 97 LAgr; se questa prova non può ancora essere prodotta al
 momento della firma della convenzione, la pubblicazione deve essere disciplinata nella convenzione stessa;
-
 c.
 
 le condizioni e gli oneri stabiliti dal Cantone;
@@ -1586,7 +1560,7 @@ d.
 
 la documentazione tecnica;
 
-e.129 ...
+e.128 ...
 2 Per quanto riguarda i progetti di sviluppo regionale secondo l’articolo 11a, oltre ai
 
 documenti di cui al capoverso 1 occorre illustrare il potenziale di creazione di valore
@@ -1600,44 +1574,20 @@ Esame del progetto da parte dell’UFAG
 L’UFAG esamina la conformità del progetto con la legislazione federale, il rispetto
 degli oneri e delle condizioni stabiliti nel parere, nonché l’opportunità dal profilo
 agricolo e tecnico.
-Art. 27130
+Art. 27129
 
 Assegnazione del contributo
 
 L’UFAG assegna il contributo al Cantone sotto forma di una decisione o di una
 convenzione. In caso di sostegno combinato di cui all’articolo 22, viene approvato
 contemporaneamente anche il credito di investimento.
-Art. 27a131
+Art. 27a130
 
 Decisione di contribuzione
 
 1 Unitamente alla decisione di contribuzione l’UFAG stabilisce gli oneri e le condi-
 
 zioni.
-126
-127
-128
-129
-130
-131
-
-22
-
-Introdotto dal n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4839).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
-(RU 2008 3651).
-Introdotta dal n. I dell’O del 14 nov. 2007 (RU 2007 6187). Abrogata dal n. I dell’O del
-25 mag. 2011, con effetto dal 1° lug. 2011 (RU 2011 2385).
-Nuovo testo giusta il n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011
-(RU 2011 2385).
-Introdotto dal n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4839).
-
-O sui miglioramenti strutturali
-
-913.1
-
 2 Esso stabilisce i termini per la realizzazione del progetto e per la presentazione del
 
 conteggio.
@@ -1651,31 +1601,53 @@ a.
 
 su richiesta del Cantone;
 
-b.132 …
+b.131 …
+
+127
+128
+129
+130
+131
+
+22
+
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3651).
+Introdotta dal n. I dell’O del 14 nov. 2007 (RU 2007 6187). Abrogata dal n. I dell’O del
+25 mag. 2011, con effetto dal 1° lug. 2011 (RU 2011 2385).
+Nuovo testo giusta il n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011
+(RU 2011 2385).
+Introdotto dal n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4839).
+Abrogata dal n. I dell’O del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6187).
+
+O sui miglioramenti strutturali
+
 c.
+
+913.1
 
 in caso di progetti eseguiti a tappe.
 
 2 Nella decisione l’UFAG stabilisce se il progetto adempie le esigenze per gli aiuti
 
-agli investimenti.133
-
+agli investimenti.132
 3 Se la pianificazione del progetto prevede contributi superiori a 5 milioni di franchi,
-la decisione di principio è emessa d’intesa con l’Amministrazione federale delle
-finanze.134
-4 La decisione di principio si fonda su un progetto di massima con stima dei costi e
 
+la decisione di principio è emessa d’intesa con l’Amministrazione federale delle
+finanze.133
+4 La decisione di principio si fonda su un progetto di massima con stima dei costi e
 su un programma di esecuzione che indichi il fabbisogno creditizio annuo presumibile.
-Art. 28a135
+
+Art. 28a134
 
 Convenzione
 
 1 La convenzione tra la Confederazione, il Cantone ed eventualmente fornitori di
 
 prestazioni è conclusa sotto forma di un contratto di diritto pubblico. Essa ha per
-oggetto la realizzazione di uno o più progetti.136
+oggetto la realizzazione di uno o più progetti.135
 1bis La convenzione stabilisce se il progetto adempie le esigenze per gli aiuti agli
-investimenti.137
+investimenti.136
 2 La convenzione disciplina segnatamente:
 
 a.
@@ -1686,7 +1658,24 @@ b.
 
 i provvedimenti che consentono di realizzare l’approccio globale;
 
-c.138 i costi che danno diritto ai contributi e l’aliquota di contribuzione della Confederazione;
+c.137 i costi che danno diritto ai contributi e l’aliquota di contribuzione della Confederazione;
+d.
+
+il controlling;
+
+e.
+
+il versamento dei contributi;
+
+f.
+
+la garanzia delle opere che beneficiano di un sostegno finanziario;
+
+g.
+
+gli oneri e le condizioni della Confederazione;
+
+h.138 la pubblicazione nel Foglio ufficiale cantonale ai sensi dell’articolo 97 LAgr;
 
 132
 133
@@ -1696,15 +1685,14 @@ c.138 i costi che danno diritto ai contributi e l’aliquota di contribuzione de
 137
 138
 
-d.
+i.
 
-il controlling;
+le disposizioni da prendere se gli obiettivi non sono raggiunti;
 
-e.
+j.
 
-il versamento dei contributi;
+la durata e la risoluzione della convenzione.
 
-Abrogata dal n. I dell’O del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6187).
 Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
 (RU 2017 6097).
 Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
@@ -1715,6 +1703,8 @@ Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 200
 Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6097).
 Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
 (RU 2017 6097).
+Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3651).
 
 23
 
@@ -1722,30 +1712,11 @@ Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 201
 
 Miglioramenti strutturali nell’agricoltura
 
-f.
-
-la garanzia delle opere che beneficiano di un sostegno finanziario;
-
-g.
-
-gli oneri e le condizioni della Confederazione;
-
-h.139 la pubblicazione nel Foglio ufficiale cantonale ai sensi dell’articolo 97 LAgr;
-i.
-
-le disposizioni da prendere se gli obiettivi non sono raggiunti;
-
-j.
-
-la durata e la risoluzione della convenzione.
-
 2bis Se la pianificazione del progetto prevede contributi superiori a 5 milioni di
-
 franchi, la convenzione è conclusa d’intesa con l’Amministrazione federale delle
-finanze.140
-3 A progetto concluso occorre verificare in che misura sono stati raggiunti gli obiet-
+finanze.139
+3 A progetto concluso occorre verificare in che misura sono stati raggiunti gli obiettivi e se occorre prendere disposizioni perché non sono stati raggiunti.
 
-tivi e se occorre prendere disposizioni perché non sono stati raggiunti.
 Art. 29
 
 Controllo da parte dell’UFAG
@@ -1761,8 +1732,7 @@ Pagamento al Cantone
 zamento dei lavori. L’importo minimo di ogni pagamento parziale è di 40 000 franchi.
 2 Un massimo dell’80 per cento del contributo complessivo approvato è versato sotto
 
-forma di pagamenti parziali.141
-
+forma di pagamenti parziali.140
 3 Il pagamento finale è effettuato per ogni progetto su singola richiesta del Cantone.
 
 Sezione 3: Inizio dei lavori e acquisti nonché esecuzione dei progetti
@@ -1773,37 +1743,38 @@ Inizio dei lavori e acquisti
 1 L’inizio dei lavori e gli acquisti possono essere effettuati solamente quando l’aiuto
 
 agli investimenti risulta da una decisione passata in giudicato o da una convenzione
-e la competente autorità cantonale ha rilasciato la corrispondente autorizzazione.142
+e la competente autorità cantonale ha rilasciato la corrispondente autorizzazione.141
 2 L’autorità cantonale competente può autorizzare l’inizio anticipato dei lavori o gli
+
 acquisti anticipati se l’attesa del passaggio in giudicato della decisione potrebbe
 creare gravi pregiudizi. Tali autorizzazioni non danno tuttavia diritto a un aiuto agli
 investimenti.
+3 L’autorizzazione di inizio anticipato dei lavori o di acquisti anticipati di progetti
+
+sostenuti con un credito di investimento superiore all’importo limite (art. 55 cpv. 2)
+o con un contributo può essere concessa unicamente con il consenso dell’UFAG.142
+4 In caso di inizio anticipato dei lavori o di acquisti anticipati senza autorizzazione
+
+scritta preliminare non sono concessi aiuti agli investimenti.
 
 139
+140
 
-Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
-(RU 2008 3651).
-140 Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6097).
-141 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6097).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6187).
-142 Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+141 Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
 (RU 2008 3651).
+142 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5369).
 
 24
 
 O sui miglioramenti strutturali
 
-913.1
-
-3 L’autorizzazione di inizio anticipato dei lavori o di acquisti anticipati di progetti
-
-sostenuti con un credito di investimento superiore all’importo limite (art. 55 cpv. 2)
-o con un contributo può essere concessa unicamente con il consenso dell’UFAG.143
-
-4 In caso di inizio anticipato dei lavori o di acquisti anticipati senza autorizzazione
-
-scritta preliminare non sono concessi aiuti agli investimenti.
 Art. 32
+
+913.1
 
 Esecuzione dei progetti di costruzione
 
@@ -1829,7 +1800,7 @@ del preventivo approvato necessitano dell’approvazione dell’UFAG se per essi
 richiesto un contributo.
 
 Sezione 4: Garanzia delle opere
-Art. 33144
+Art. 33143
 
 Vigilanza
 
@@ -1841,7 +1812,7 @@ gestione e di manutenzione (art. 103 LAgr).
 2 Su richiesta dell’UFAG, gli presentano ogni due anni un rapporto riguardante il
 
 numero di controlli effettuati, i risultati e le misure e i provvedimenti adottati.
-Art. 34145
+Art. 34144
 
 Alta vigilanza
 
@@ -1851,20 +1822,6 @@ Art. 35
 Modifica della destinazione e frazionamento
 
 1 Si considera in particolare modifica della destinazione:
-143
-
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5369).
-144 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-145 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5369).
-
-25
-
-913.1
-
-Miglioramenti strutturali nell’agricoltura
 
 a.
 
@@ -1879,6 +1836,19 @@ c.
 la rinuncia alla ricostruzione o al ripristino di edifici e impianti sussidiati
 dopo una distruzione in seguito a incendio o ad avvenimenti naturali;
 
+143
+
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+144 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5369).
+
+25
+
+913.1
+
+Miglioramenti strutturali nell’agricoltura
+
 d.
 
 nel caso di approvvigionamento con acqua ed elettricità, la cessazione
@@ -1889,7 +1859,6 @@ non agricoli, se tale allacciamento non era stato indicato nel progetto determin
 
 to della decisione sul contributo non erano utilizzate a scopo agricolo o erano state
 distinte nell’ambito del progetto per un’utilizzazione non agricola.
-
 3 Non è ammesso il frazionamento di terreno coltivo che faceva parte integrante di
 
 una ricomposizione particellare.
@@ -1913,7 +1882,7 @@ altre zone di utilizzazione non agricole;
 b.
 
 le autorizzazioni edilizie passate in giudicato ai sensi dell’articolo 24 della
-legge federale del 22 giugno 1979146 sulla pianificazione del territorio;
+legge federale del 22 giugno 1979145 sulla pianificazione del territorio;
 
 c.
 
@@ -1925,11 +1894,23 @@ d.
 il fabbisogno in costruzioni della Confederazione, per le Ferrovie federali o
 per le strade nazionali;
 
-e.147 riconversioni della produzioni auspicate per la politica agricola, purché il
+e.146 riconversioni della produzioni auspicate per la politica agricola, purché il
 pagamento finale risalga ad almeno dieci anni.
+Art. 37
 
+Restituzione dei contributi in seguito a modifica della destinazione e
+frazionamento
+
+1 Se autorizza una modifica della destinazione o un frazionamento, il Cantone decide
+
+contemporaneamente in merito alla restituzione dei contributi assegnati.
+2 Le decisioni dei Cantoni in materia di modifica della destinazione e di restituzione
+
+devono essere notificate all’UFAG soltanto in caso di rinuncia parziale o totale alla
+restituzione.
+
+145
 146
-147
 
 26
 
@@ -1938,28 +1919,13 @@ Introdotta dal n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2
 
 O sui miglioramenti strutturali
 
-Art. 37
-
 913.1
 
-Restituzione dei contributi in seguito a modifica della destinazione e
-frazionamento
-
-1 Se autorizza una modifica della destinazione o un frazionamento, il Cantone decide
-
-contemporaneamente in merito alla restituzione dei contributi assegnati.
-
-2 Le decisioni dei Cantoni in materia di modifica della destinazione e di restituzione
-
-devono essere notificate all’UFAG soltanto in caso di rinuncia parziale o totale alla
-restituzione.
 2bis Il Cantone può rinunciare alla restituzione di importi inferiori a 1000 franchi per
-
-caso singolo nonché alla restituzione di contributi ai sensi dell’articolo 14 capoverso 3.148
+caso singolo nonché alla restituzione di contributi ai sensi dell’articolo 14 capoverso 3.147
 3 I contributi non devono essere restituiti se il Cantone rilascia un’autorizzazione
 
 fondata sull’articolo 36 lettera d.
-
 4 In caso di modifica della destinazione o di frazionamento senza autorizzazione
 
 preliminare del Cantone i contributi devono essere interamente restituiti.
@@ -1976,7 +1942,7 @@ l’entità dell’utilizzazione non agricola;
 c.
 
 il rapporto tra la durata di utilizzazione conforme e quella effettiva (art. 29
-cpv. 1 della LF del 5 ott. 1990149 sugli aiuti finanziari e le indennità).
+cpv. 1 della LF del 5 ott. 1990148 sugli aiuti finanziari e le indennità).
 
 6 La durata di utilizzazione conforme è di:
 
@@ -1984,13 +1950,13 @@ a.
 
 nel caso di bonifiche fondiarie
 
-b.150 per gli edifici agricoli
+b.149 per gli edifici agricoli
 c.
 
 per le aziende di trasformazione dell’economia lattiera e gli
 impianti meccanici come le teleferiche
 
-d.151 per le installazioni, le macchine e i veicoli
+d.150 per le installazioni, le macchine e i veicoli
 Art. 38
 
 40 anni
@@ -2003,10 +1969,17 @@ Obbligo di manutenzione e gestione
 1 Le superfici per la promozione della biodiversità e della qualità del paesaggio,
 
 delimitate nell’ambito di un provvedimento collettivo di ampia portata, devono
-essere gestite conformemente agli articoli 55–64 OPD152.153
+essere gestite conformemente agli articoli 55–64 OPD151.152
 2 La cura dei biotopi si fonda sulle disposizioni di protezione valide per gli oggetti
 interessati. In loro assenza, il Cantone emana le disposizioni necessarie.
+3 Le superfici agricole utili incluse nel perimetro di un miglioramento strutturale
+sottostanno all’obbligo di tolleranza giusta l’articolo 165b LAgr.153
+4 In caso di incuria manifesta e durevole nella gestione o nella manutenzione o di
 
+cura inadeguata dei biotopi il Cantone esige la restituzione dei contributi, previa
+diffida infruttuosa. Per il calcolo della restituzione sono determinanti i contributi
+assegnati alle superfici non gestite o alle opere di carente manutenzione.
+147
 148
 149
 150
@@ -2023,23 +1996,15 @@ Introdotta dal n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2
 RS 910.13
 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3909).
+Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° gen. 2016
+(RU 2015 1755).
 
 27
 
 913.1
+Art. 39
 
 Miglioramenti strutturali nell’agricoltura
-
-3 Le superfici agricole utili incluse nel perimetro di un miglioramento strutturale
-
-sottostanno all’obbligo di tolleranza giusta l’articolo 165b LAgr.154
-
-4 In caso di incuria manifesta e durevole nella gestione o nella manutenzione o di
-
-cura inadeguata dei biotopi il Cantone esige la restituzione dei contributi, previa
-diffida infruttuosa. Per il calcolo della restituzione sono determinanti i contributi
-assegnati alle superfici non gestite o alle opere di carente manutenzione.
-Art. 39
 
 Altri motivi di restituzione
 
@@ -2062,46 +2027,23 @@ d.
 se vengono successivamente operati cambiamenti contrari ai presupposti del
 sostegno federale o se le ripercussioni dei miglioramenti sostenuti sono fortemente deprezzate da interventi dei proprietari dell’opera o del fondo;
 
-e.155 in caso di alienazione con utile, nel quale caso l’utile è calcolato conformemente agli articoli 31 capoverso 1, 32 e 33 della legge federale del 4 ottobre
-1991156 sul diritto fondiario rurale; l’UFAG stabilisce i valori d’imputazione;
-f.157 se nel caso di progetti di sviluppo regionale si termina anticipatamente la
+e.154 in caso di alienazione con utile, nel quale caso l’utile è calcolato conformemente agli articoli 31 capoverso 1, 32 e 33 della legge federale del 4 ottobre
+1991155 sul diritto fondiario rurale; l’UFAG stabilisce i valori d’imputazione;
+f.156 se nel caso di progetti di sviluppo regionale si termina anticipatamente la
 collaborazione stabilita nella convenzione.
 2 Il contributo da restituire viene calcolato:
 
 a.
 
 nei casi di cui al capoverso 1 lettere a-d, secondo gli articoli 28 e 30 della
-legge sui sussidi del 5 ottobre 1990158;
+legge sui sussidi del 5 ottobre 1990157;
 
 b.
 
 nel caso di cui al capoverso 1 lettera e, secondo l’articolo 37 capoverso 5;
 
-c.159 nel caso di cui al capoverso 1 lettera f secondo i criteri stabiliti nella convenzione.
-
-154
-155
-156
-157
-158
-159
-
-28
-
-Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° gen. 2016
-(RU 2015 1755).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5369).
-RS 211.412.11
-Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3909).
-RS 616.1
-Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3909).
-
-O sui miglioramenti strutturali
-
+c.158 nel caso di cui al capoverso 1 lettera f secondo i criteri stabiliti nella convenzione.
 Art. 40
-
-913.1
 
 Ordine di restituzione
 
@@ -2118,7 +2060,26 @@ può ordinare direttamente la restituzione al Cantone.
 
 fronti delle persone che con il loro comportamento colpevole hanno provocato la
 restituzione.
+154
+155
+156
+157
+158
+
+28
+
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5369).
+RS 211.412.11
+Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3909).
+RS 616.1
+Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3909).
+
+O sui miglioramenti strutturali
+
 Art. 41
+
+913.1
 
 Conteggio dei contributi restituiti
 
@@ -2154,37 +2115,21 @@ c.
 
 in caso di bonifiche fondiarie non vincolate alle superfici (p. es. approvvigionamento con acqua ed elettricità);
 
-d.160 in caso di ripristini periodici.
+d.159 in caso di ripristini periodici.
 2 Nei casi menzionati nel capoverso 1 lettere a–c, al posto della menzione nel regi-
 
 stro fondiario subentra una dichiarazione del proprietario dell’opera, con la quale
 questi si impegna al rispetto del divieto di modificare la destinazione, dell’obbligo di
 gestione e di manutenzione, dell’obbligo di restituzione e di altri eventuali oneri e
-condizioni.161
+condizioni.160
 3 La prova della menzione nel registro fondiario o la dichiarazione devono essere
 
 inviate all’UFAG al più tardi con la richiesta del pagamento finale o, per le imprese
-sussidiate a tappe, con la prima richiesta di pagamento finale di una tappa.162
-160
-161
-
-Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5369).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5369).
-162 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5369).
-
-29
-
-913.1
-
-Miglioramenti strutturali nell’agricoltura
-
+sussidiate a tappe, con la prima richiesta di pagamento finale di una tappa.161
 4 Il Cantone notifica all’ufficio del registro fondiario competente la data alla quale
 
 spirano il divieto della modifica di destinazione e l’obbligo di restituzione. L’ufficio
 del registro fondiario iscrive tale data nella menzione.
-
 5 La menzione del divieto di modificare la destinazione e quella dell’obbligo di
 
 restituzione sono radiate d’ufficio al loro spirare.
@@ -2192,6 +2137,21 @@ restituzione sono radiate d’ufficio al loro spirare.
 
 registro fondiario può essere radiata per le superfici la cui modifica di destinazione o
 il cui frazionamento è stato autorizzato o per le quali i contributi sono stati restituiti.
+
+159
+160
+
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5369).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5369).
+161 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5369).
+
+29
+
+913.1
+
+Miglioramenti strutturali nell’agricoltura
 
 Capitolo 3: Crediti di investimento
 Sezione 1: Crediti di investimento per provvedimenti individuali
@@ -2201,26 +2161,39 @@ Aiuto iniziale
 
 1 L’aiuto iniziale può essere concesso sino al compimento del trentacinquesimo anno
 
-di età.163
-
+di età.162
 2 Deve essere utilizzato per provvedimenti in relazione diretta con l’azienda conta-
 
 dina.
-
-3 ...164
-3bis ...165
+3 ...163
+3bis ...164
 4 Per le aziende con dimensioni pari o superiori a 5,0 USM, il credito di investimen-
 
-to per l’aiuto iniziale ammonta al massimo a 270 000 franchi.166
+to per l’aiuto iniziale ammonta al massimo a 270 000 franchi.165
 5 L’UFAG stabilisce le aliquote per l’aiuto iniziale. Prevede graduazioni secondo il
 
-numero di USM.167
+numero di USM.166
 6 I pescatori e piscicoltori che esercitano la professione a titolo principale ricevono
 
 un aiuto iniziale unico di 110 000 franchi se gestiscono un’azienda in affitto o in
 proprietà. Devono comprovare il rispetto delle disposizioni dell’ordinanza del
-23 aprile 2008168 sulla protezione degli animali.169
+23 aprile 2008167 sulla protezione degli animali.168
+Art. 44169
 
+Provvedimenti edilizi
+
+1 I proprietari che gestiscono personalmente l’azienda possono ricevere crediti di
+
+investimento per:
+a.
+
+la costruzione, la trasformazione e il risanamento di edifici di economia
+rurale, di serre e di case d’abitazione agricole;
+
+b.170 ...
+c.171 l’acquisto da terzi di case d’abitazione e di edifici di economia rurale, al
+posto di provvedimenti edilizi;
+162
 163
 164
 165
@@ -2228,6 +2201,8 @@ proprietà. Devono comprovare il rispetto delle disposizioni dell’ordinanza de
 167
 168
 169
+170
+171
 
 30
 
@@ -2243,32 +2218,22 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 RS 455.1
 Introdotto dal n. I dell’O del 12 gen. 2000 (RU 2000 382). Nuovo testo giusta il n. I
 dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2385).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Abrogata dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6097).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6097).
 
 O sui miglioramenti strutturali
 
-Art. 44170
+d.
 
 913.1
-
-Provvedimenti edilizi
-
-1 I proprietari che gestiscono personalmente l’azienda possono ricevere crediti di
-
-investimento per:
-a.
-
-la costruzione, la trasformazione e il risanamento di edifici di economia
-rurale, di serre e di case d’abitazione agricole;
-
-b.171 ...
-c.172 l’acquisto da terzi di case d’abitazione e di edifici di economia rurale, al
-posto di provvedimenti edilizi;
-d.
 
 provvedimenti edilizi e installazioni per diversificare le attività nel settore
 agricolo e nei settori affini;
 
-e.173 provvedimenti per migliorare la produzione di colture speciali e il loro adeguamento al mercato nonché per ricostituire colture perenni, ad eccezione di
+e.172 provvedimenti per migliorare la produzione di colture speciali e il loro adeguamento al mercato nonché per ricostituire colture perenni, ad eccezione di
 macchine e installazioni mobili.
 2 Gli affittuari ricevono crediti di investimento per:
 
@@ -2277,17 +2242,11 @@ a.
 provvedimenti ai sensi del capoverso 1, purché le condizioni dell’articolo 9
 siano adempiute;
 
-b.174 l’acquisto da terzi di un’azienda agricola, purché questa sia stata gestita in
+b.173 l’acquisto da terzi di un’azienda agricola, purché questa sia stata gestita in
 proprio per almeno sei anni.
 3 L’ortoflorovivaismo esercitato a titolo professionale riceve crediti di investimento
+
 per:
-
-170
-171
-172
-173
-174
-
 a.
 
 le serre;
@@ -2306,23 +2265,7 @@ d.
 
 i provvedimenti volti a migliorare la produzione di colture speciali, ad eccezione di piante, macchine e installazioni mobili.
 
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Abrogata dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6097).
-Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
-(RU 2017 6097).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3909).
-Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
-(RU 2017 6097).
-
-31
-
-913.1
-
-Miglioramenti strutturali nell’agricoltura
-
-Art. 45175
+Art. 45174
 
 Pesca e piscicoltura
 
@@ -2330,11 +2273,10 @@ Pesca e piscicoltura
 
 crediti di investimento per i provvedimenti edilizi e le installazioni per la produzione
 conforme alla protezione degli animali, la lavorazione e la commercializzazione.
-
 2 Il sostegno è limitato ai provvedimenti edilizi e alle installazioni che servono alla
 
 pesca di pesci indigeni e alla produzione nazionale.
-Art. 45a176
+Art. 45a175
 
 Piccole aziende artigianali
 
@@ -2343,12 +2285,27 @@ Piccole aziende artigianali
 installazioni destinati alla trasformazione, allo stoccaggio e alla commercializzazione di prodotti agricoli regionali sempre che soddisfino le condizioni di cui
 all’articolo 10a.
 2 Il credito di investimento ammonta al 30–50 per cento dei costi computabili dopo
+
 deduzione degli eventuali contributi pubblici.
+172
+
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3909).
+173 Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6097).
+174 Nuovo testo giusta il n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011
+(RU 2011 2385).
+175 Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
+
+31
+
+913.1
+
+Miglioramenti strutturali nell’agricoltura
 
 3 Il credito di investimento ammonta al massimo a 1,5 milioni di franchi per impre-
 
 sa.
-
 4 I termini di rimborso sono retti dall’articolo 52.
 
 Art. 46
@@ -2366,74 +2323,82 @@ disposizioni computabile per elemento, parte di edificio o unità;
 b.
 
 case di abitazione: in funzione dell’abitazione del gestore e dell’alloggio per
-gli anziani.177
+gli anziani.176
 
 2 Il
 
 credito di investimento massimo per le nuove costruzioni è fissato come
-segue:178
+segue:177
 franchi
 
-a.179 edifici di economia rurale per animali da reddito che
+a.178 edifici di economia rurale per animali da reddito che
 consumano foraggio grezzo, per UBG:
 1. zona di pianura
 2. zona collinare e zona di montagna I
 3. zone di montagna II–IV
-175
-176
-177
-178
-179
-
-32
 
 9000
 6000
 6000
 
-Nuovo testo giusta il n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011
-(RU 2011 2385).
-Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
+b.179 edifici di economia rurale per suini e pollame, per UBG
+
+9000
+
+c.180 ...
+d.
+
+abitazioni
+
+200 000.181
+
+3 Se il richiedente rinuncia volontariamente ai contributi secondo l’articolo 19 capo-
+
+verso 2 lettera a, per gli edifici di economia rurale sono versate le aliquote forfettarie
+per la regione di pianura.182
+4 Per gli edifici di economia rurale ai sensi del capoverso 2 lettera b che adempiono i
+
+requisiti dei sistemi di stabulazione particolarmente rispettosi degli animali confor-
+
+176
+177
+178
+179
+180
+181
+182
+
+32
+
 Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016
 (RU 2015 4529).
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6187).
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Abrogata dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6097).
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5369).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6097).
 
 O sui miglioramenti strutturali
 
-b.180 edifici di economia rurale per suini e pollame, per UBG
-
 913.1
 
-9000
-
-c.181 ...
-d.
-
-abitazioni
-
-200 000.182
-
-3 Se il richiedente rinuncia volontariamente ai contributi secondo l’articolo 19 capoverso 2 lettera a, per gli edifici di economia rurale sono versate le aliquote forfettarie
-per la regione di pianura.183
-4 Per gli edifici di economia rurale ai sensi del capoverso 2 lettere a e b che adem-
-
-piono i requisiti dei sistemi di stabulazione particolarmente rispettosi degli animali
-conformemente all’articolo 74 OPD184, è concesso, oltre al contributo forfettario di
-cui al capoverso 2, un contributo supplementare per l’elemento «stalla» pari al
-20 per cento.185
-
+memente all’articolo 74 OPD183, è concesso, oltre al contributo forfettario di cui al
+capoverso 2 lettera b, un supplemento pari al 20 per cento.184
 5 La graduazione dei crediti di investimento per unità, elemento o parte dell’edificio
+
 è stabilita in un’ordinanza dell’UFAG.
 6 In caso di trasformazione o di utilizzazione di patrimonio edilizio esistente i crediti
 
 di investimento forfettari sono ridotti in modo adeguato.
-
 7 L’importo forfettario ammonta al massimo al 50 per cento dei costi computabili,
 
-dedotti eventuali contributi pubblici per:186
+dedotti eventuali contributi pubblici per:185
 a.
 
 serre e edifici di economia rurale per la produzione vegetale nonché per la
@@ -2442,48 +2407,14 @@ relativa lavorazione o valorizzazione;
 b.
 
 provvedimenti ai sensi dell’articolo 44 capoverso 1 lettere d–e, capoverso 2
-lettera b e capoverso 3 nonché articolo 45.187
+lettera b e capoverso 3 nonché articolo 45.186
 
 8 In caso di provvedimenti edilizi e installazioni per la diversificazione delle attività
 
 agricole e affini all’agricoltura, il contributo forfettario ammonta a 200 000 franchi
 al massimo. Tale limitazione non si applica a impianti per la produzione di energia
-rinnovabile a partire dalla biomassa.188
-
-180
-181
-182
-183
-184
-185
-186
-187
-188
-
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Abrogata dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6097).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5369).
-Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
-(RU 2017 6097).
-RS 910.13
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3909).
-Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
-(RU 2017 6097).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Introdotto dal n. I dell’O del 26 nov. 2003 (RU 2003 5369). Nuovo testo giusta il n. I
-dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3909).
-
-33
-
-913.1
-
-Miglioramenti strutturali nell’agricoltura
-
-Art. 47189
+rinnovabile a partire dalla biomassa.187
+Art. 47188
 
 Credito di investimento minimo
 
@@ -2500,10 +2431,43 @@ a.
 
 b.
 
-18 anni per tutti gli altri provvedimenti.190
+18 anni per tutti gli altri provvedimenti.189
 
-1bis A prescindere dai termini di cui al capoverso 1, il rimborso minimo annuo ammonta a 4000 franchi.191
-2 Entro i termini massimi di cui al capoverso 1 il Cantone può:192
+1bis A prescindere dai termini di cui al capoverso 1, il rimborso minimo annuo ammonta a 4000 franchi.190
+2 Entro i termini massimi di cui al capoverso 1 il Cantone può:191
+
+183
+184
+185
+186
+187
+188
+189
+190
+191
+
+RS 910.13
+Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4185).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6097).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Introdotto dal n. I dell’O del 26 nov. 2003 (RU 2003 5369). Nuovo testo giusta il n. I
+dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3909).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6097).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6097).
+Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6097).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6097).
+
+33
+
+913.1
+
+Miglioramenti strutturali nell’agricoltura
 
 a.
 
@@ -2511,10 +2475,10 @@ rinviare i rimborsi di due anni al massimo;
 
 b.
 
-sospenderli per un anno, se le condizioni economiche del mutuatario peggiorano senza sua colpa.193
+sospenderli per un anno, se le condizioni economiche del mutuatario peggiorano senza sua colpa.192
 
 ezione 2: Crediti di investimento per provvedimenti collettivi
-Art. 49194
+Art. 49193
 
 Provvedimenti sostenuti
 
@@ -2524,45 +2488,13 @@ a.
 
 le bonifiche fondiarie ai sensi dell’articolo 11;
 
-b.195 la costruzione o l’acquisto in comune di edifici, installazioni, macchine e
+b.194 la costruzione o l’acquisto in comune di edifici, installazioni, macchine e
 veicoli collettivi da parte di produttori, se tali misure permettono loro di
 razionalizzare le loro aziende o facilitare la lavorazione, lo stoccaggio e la
 commercializzazione dei prodotti della regione;
-c.196 la costituzione di organizzazioni contadine di solidarietà nell’ambito della
+c.195 la costituzione di organizzazioni contadine di solidarietà nell’ambito della
 produzione e della gestione aziendale conformi al mercato o l’estensione
 della loro attività;
-
-189
-190
-191
-192
-193
-194
-195
-196
-
-34
-
-Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
-(RU 2017 6097).
-Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
-(RU 2017 6097).
-Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6097).
-Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
-(RU 2017 6097).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5369).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Nuovo testo giusta il n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011
-(RU 2011 2385).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3909).
-
-O sui miglioramenti strutturali
-
-913.1
-
 d.
 
 gli impianti per la produzione di energia rinnovabile a partire dalla biomassa;
@@ -2571,18 +2503,28 @@ e.
 
 i progetti di sviluppo regionale ai sensi dell’articolo 11a;
 
-f.197 la costruzione, la trasformazione e il risanamento di edifici alpestri, comprese le installazioni, nonché il loro acquisto da terzi al posto della costruzione
+f.196 la costruzione, la trasformazione e il risanamento di edifici alpestri, comprese le installazioni, nonché il loro acquisto da terzi al posto della costruzione
 di nuovi edifici.
 2 L’ortoflorovivaismo
 
 esercitato a titolo professionale è sostenuta con crediti di
 investimento per i provvedimenti ai sensi del capoverso 1 lettere a e d.
-Art. 49a198
+Art. 49a197
 
 Organizzazioni contadine di solidarietà
 
 Le organizzazioni di cui all’articolo 49 capoverso 1 lettera c possono ottenere crediti
 di investimento per:
+
+192
+193
+194
+195
+196
+197
+
+34
+
 a.
 
 i costi di fondazione;
@@ -2590,6 +2532,20 @@ i costi di fondazione;
 b.
 
 i costi dell’avvio di una nuova attività o di un’estensione dell’attività esistente;
+
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5369).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011
+(RU 2011 2385).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3909).
+Introdotta dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6097).
+Introdotto dal n. I dell’O del 26 nov. 2003 (RU 2003 5369). Nuovo testo giusta il n. I
+dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3909).
+
+O sui miglioramenti strutturali
 
 c.
 
@@ -2601,44 +2557,70 @@ i costi salariali durante il primo anno di attività nel nuovo ambito.
 
 Art. 50
 
+913.1
+
 Fondi propri
 
 1 I crediti di investimento per provvedimenti collettivi possono essere concessi se il
 
 richiedente finanzia almeno il 15 per cento dei costi residui (spese di investimento,
-dedotti i contributi pubblici) con mezzi propri e ne è attestata la sopportabilità.199
+dedotti i contributi pubblici) con mezzi propri e ne è attestata la sopportabilità.198
 2 Le prestazioni di terzi possono essere computate come capitale proprio.
 
-Art. 51200
+Art. 51199
 
 Importo dei crediti di investimento
 
 1 I crediti di investimento per provvedimenti collettivi corrispondono al 30–50 per
 
-cento dei costi computabili dopo deduzione degli eventuali contributi pubblici.201
-
+cento dei costi computabili dopo deduzione degli eventuali contributi pubblici.200
 2 In caso di progetti particolarmente innovativi o di progetti difficilmente sopportabi-
 
 li ma assolutamente indispensabili, l’aliquota può essere aumentata sino al 65 per
 cento. L’UFAG stabilisce le condizioni per aliquote più elevate.
-3 Non vengono concessi crediti di investimento inferiori a 30 000 franchi.202
+3 Non vengono concessi crediti di investimento inferiori a 30 000 franchi.201
+4 Crediti di costruzione di cui all’articolo 107 capoverso 2 LAgr possono essere
 
-197
+concessi fino all’ammontare del 75 per cento della somma dei contributi pubblici.202
+5 L’importo dei crediti di investimento per un progetto di sviluppo regionale ai sensi
+
+dell’articolo 11a è fissato in funzione dei singoli provvedimenti del programma.203
+6 Il credito di investimento massimo per la costruzione di nuovi edifici alpestri è
+
+6000 franchi per UBG. L’UFAG stabilisce in un’ordinanza le graduazioni dei crediti
+di investimento per elemento, parte di edificio o unità.204
+7 Se il richiedente rinuncia volontariamente ai contributi secondo l’articolo 19 capo-
+
+verso 2 lettera b, per gli edifici alpestri è versato il doppio dell’aliquota dei crediti di
+investimento.205
+Art. 52
+
+Termini di rimborso
+
+1 I crediti di investimento devono essere rimborsati entro i seguenti termini:206
 198
 199
 200
 201
 202
+203
+204
+205
+206
 
-Introdotta dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6097).
-Introdotto dal n. I dell’O del 26 nov. 2003 (RU 2003 5369). Nuovo testo giusta il n. I
-dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3909).
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5369).
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5369).
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6097).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3909).
+Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
+Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6097).
+Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6097).
 Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
 (RU 2017 6097).
 
@@ -2648,29 +2630,7 @@ Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 201
 
 Miglioramenti strutturali nell’agricoltura
 
-4 Crediti di costruzione di cui all’articolo 107 capoverso 2 LAgr possono essere
-
-concessi fino all’ammontare del 75 per cento della somma dei contributi pubblici.203
-
-5 L’importo dei crediti di investimento per un progetto di sviluppo regionale ai sensi
-
-dell’articolo 11a è fissato in funzione dei singoli provvedimenti del programma.204
-
-6 Il credito di investimento massimo per la costruzione di nuovi edifici alpestri è
-
-6000 franchi per UBG. L’UFAG stabilisce in un’ordinanza le graduazioni dei crediti
-di investimento per elemento, parte di edificio o unità.205
-
-7 Se il richiedente rinuncia volontariamente ai contributi secondo l’articolo 19 capoverso 2 lettera b, per gli edifici alpestri è versato il doppio dell’aliquota dei crediti di
-investimento.206
-
-Art. 52
-
-Termini di rimborso
-
-1 I crediti di investimento devono essere rimborsati entro i seguenti termini:207
-
-a.208 10 anni per le macchine e le installazioni nonché per la costituzione di
+a.207 10 anni per le macchine e le installazioni nonché per la costituzione di
 organizzazioni contadine di solidarietà;
 b.
 
@@ -2680,21 +2640,9 @@ c.
 
 3 anni per i crediti di costruzione;
 
-d.209 ...
-1bis A prescindere dai termini stabiliti dal capoverso 1 lettere a e b, il rimborso minimo annuo ammonta a 6000 franchi.210
+d.208 ...
+1bis A prescindere dai termini stabiliti dal capoverso 1 lettere a e b, il rimborso minimo annuo ammonta a 6000 franchi.209
 2 Entro i termini di cui al capoverso 1 lettere a e b, il Cantone può:
-
-203
-204
-205
-206
-207
-208
-209
-210
-211
-
-36
 
 a.
 
@@ -2702,25 +2650,7 @@ rinviare i rimborsi di due anni al massimo;
 
 b.
 
-sospendere i rimborsi per un anno, se le condizioni economiche del beneficiario del credito peggiorano senza sua colpa.211
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3909).
-Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
-Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6097).
-Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6097).
-Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
-(RU 2017 6097).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5369).
-Abrogata dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6097).
-Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6097).
-Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
-(RU 2017 6097).
-
-O sui miglioramenti strutturali
-
-913.1
+sospendere i rimborsi per un anno, se le condizioni economiche del beneficiario del credito peggiorano senza sua colpa.210
 
 Sezione 3: Procedura
 Art. 53
@@ -2735,20 +2665,48 @@ decide in merito alla domanda e stabilisce nel singolo caso gli oneri e le condi
 
 decisione al richiedente e contemporaneamente informa l’UFAG mediante il modulo
 di notifica. La notifica della decisione cantonale all’UFAG è effettuata soltanto su
-richiesta di quest’ultimo.212
+richiesta di quest’ultimo.211
 4 Nel caso di domande superiori all’importo limite, il Cantone sottopone la sua deci-
 
 sione all’UFAG, unitamente ai documenti pertinenti. La notifica al richiedente viene
 effettuata dopo l’approvazione da parte dell’UFAG.
 Art. 54
 
-Sostegno combinato213
+Sostegno combinato212
 
 1 In caso di sostegno combinato di cui all’articolo 22 la domanda di contributo e il
 
-modulo di notifica per crediti di investimento (art. 53) devono essere inoltrati contemporaneamente all’UFAG.214
-2 In caso di sostegno combinato la procedura di domanda è disciplinata dagli articoli 23–27.
+modulo di notifica per crediti di investimento (art. 53) devono essere inoltrati contemporaneamente all’UFAG.213
+207
+208
+209
+210
+211
+212
+213
 
+36
+
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5369).
+Abrogata dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6097).
+Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6097).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6097).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+Nuovo testo giusta il n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011
+(RU 2011 2385).
+Nuovo testo giusta il n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011
+(RU 2011 2385).
+
+O sui miglioramenti strutturali
+
+913.1
+
+2 In caso di sostegno combinato la procedura di domanda è disciplinata dagli artico-
+
+li 23–27.
 Art. 55
 
 Procedura di approvazione
@@ -2764,37 +2722,12 @@ a.
 
 b.
 
-600 000 franchi, nel caso di crediti di costruzione.215
+600 000 franchi, nel caso di crediti di costruzione.214
 
 3 Il saldo di crediti di investimento precedenti e di aiuti alla conduzione aziendale
 
-deve essere preso in considerazione nel caso del capoverso 2 lettera a.216
-4 ...217
-
-212
-213
-214
-215
-216
-217
-
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Nuovo testo giusta il n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011
-(RU 2011 2385).
-Nuovo testo giusta il n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011
-(RU 2011 2385).
-Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
-(RU 2017 6097).
-Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
-(RU 2008 3651).
-Abrogato dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3909).
-
-37
-
-913.1
-
-Miglioramenti strutturali nell’agricoltura
+deve essere preso in considerazione nel caso del capoverso 2 lettera a.215
+4 ...216
 
 Sezione 4: Inizio dei lavori e acquisti nonché esecuzione dei progetti
 Art. 56
@@ -2819,19 +2752,28 @@ Garanzia di crediti di investimento
 
 Cantone è autorizzato a ordinare la costituzione di un’ipoteca unitamente alla decisione di assegnazione del credito. Tale decisione vale come prova per l’Ufficio del
 registro fondiario ai fini dell’iscrizione dell’ipoteca nel registro fondiario.
-
 3 Il Cantone può computare i rimborsi annui con le prestazioni della Confederazione
+
 al mutuatario giunte a scadenza.
 
+214
+
+Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6097).
+215 Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° set. 2008
+(RU 2008 3651).
+216 Abrogato dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3909).
+
+37
+
+913.1
 Art. 59
+
+Miglioramenti strutturali nell’agricoltura
 
 Revoca di crediti di investimento
 
 1 Sono segnatamente gravi motivi di revoca dei crediti di investimento:
-
-218
-
-38
 
 a.
 
@@ -2846,7 +2788,7 @@ agricola;
 c.
 
 la cessazione della gestione in proprio ai sensi dell’articolo 9 della legge
-federale del 4 ottobre 1991218 sul diritto fondiario rurale, tranne in caso di
+federale del 4 ottobre 1991217 sul diritto fondiario rurale, tranne in caso di
 affitto a un discendente;
 
 d.
@@ -2867,12 +2809,6 @@ g.
 la mancata tempestiva rimozione dell’incuria nell’obbligo di gestione e
 manutenzione constatata dal Cantone;
 
-RS 211.412.11
-
-O sui miglioramenti strutturali
-
-913.1
-
 h.
 
 il mancato pagamento nonostante diffida di una quota d’ammortamento
@@ -2886,20 +2822,42 @@ la concessione di un credito sulla base di indicazioni fallaci.
 
 re il credito di investimento, in caso di affitto al di fuori della famiglia o di vendita
 dell’azienda o dell’impresa, alle stesse condizioni al successore, purché questi soddisfi le condizioni di cui all’articolo 8 capoverso 1, offra la garanzia richiesta e non vi
-sia alcun motivo di esclusione secondo l’articolo 12. È fatto salvo l’articolo 60.219
+sia alcun motivo di esclusione secondo l’articolo 12. È fatto salvo l’articolo 60.218
 Art. 60
 
 Alienazione con utile
 
 1 In caso di alienazione con utile prima del termine di rimborso convenuto in origine,
 
-i crediti di investimento devono essere rimborsati.220
-
+i crediti di investimento devono essere rimborsati.219
 2 L’utile è calcolato in base agli articoli 31 capoverso 1, 32 e 33 della legge federale
 
-del 4 ottobre 1991221 sul diritto fondiario rurale. L’UFAG stabilisce i valori
-d’imputazione.222
-3 …223
+del 4 ottobre 1991220 sul diritto fondiario rurale. L’UFAG stabilisce i valori
+d’imputazione.221
+3 …222
+
+217
+218
+219
+220
+221
+222
+
+38
+
+RS 211.412.11
+Introdotto dal n. I dell’O del 25 mag. 2011 (RU 2011 2385). Nuovo testo giusta il n. I
+dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6097).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+RS 211.412.11
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5369).
+Abrogato dal n. I dell’O del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6187).
+
+913.1
+
+O sui miglioramenti strutturali
 
 Sezione 6: Finanziamento e vigilanza
 Art. 61
@@ -2913,15 +2871,8 @@ fabbisogno.
 
 autorizzati.
 2bis Il Cantone notifica all’UFAG entro il 10 gennaio i seguenti saldi al 31 dicembre
+
 dell’esercizio contabile precedente:
-
-219
-220
-221
-222
-223
-224
-
 a.
 
 il saldo totale dei fondi federali;
@@ -2936,29 +2887,11 @@ la liquidità;
 
 d.
 
-la somma dei crediti di investimento concessi, tuttavia non ancora versati.224
-
-Introdotto dal n. I dell’O del 25 mag. 2011 (RU 2011 2385). Nuovo testo giusta il n. I
-dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6097).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-RS 211.412.11
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5369).
-Abrogato dal n. I dell’O del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6187).
-Introdotto dal n. I dell’O del 14 nov. 2007 (RU 2007 6187). Nuovo testo giusta il n. I
-dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3909).
-
-39
-
-913.1
-
-Miglioramenti strutturali nell’agricoltura
+la somma dei crediti di investimento concessi, tuttavia non ancora versati.223
 
 3 I Cantoni gestiscono mediante contabilità separata i fondi messi a disposizione
 
 dalla Confederazione e presentano entro fine aprile il consuntivo annuale all’UFAG.
-
 4 Notifica all’UFAG entro il 15 luglio i seguenti saldi al 30 giugno:
 
 a.
@@ -2967,7 +2900,7 @@ la liquidità;
 
 b.
 
-la somma dei crediti di investimento concessi, tuttavia non ancora versati.225
+la somma dei crediti di investimento concessi, tuttavia non ancora versati.224
 
 Art. 62
 
@@ -2975,7 +2908,7 @@ Ripetizione e nuova ripartizione dei fondi federali
 
 1 Dopo aver sentito i Cantoni, l’UFAG può chiedere la restituzione dei fondi non
 
-utilizzati che superano il doppio del fondo cassa minimo durante un anno e:226
+utilizzati che superano il doppio del fondo cassa minimo durante un anno e:225
 a.
 
 assegnarli a un altro Cantone; oppure
@@ -2998,58 +2931,47 @@ oltre 150 milioni di franchi
 
 1 milione
 2 milioni
-3 milioni.227
+3 milioni.226
+
+223
+
+Introdotto dal n. I dell’O del 14 nov. 2007 (RU 2007 6187). Nuovo testo giusta il n. I
+dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3909).
+224 Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3909).
+225 Nuovo testo giusta il n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011
+(RU 2011 2385).
+226 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6187).
+
+39
+
+913.1
+
+Miglioramenti strutturali nell’agricoltura
 
 3 Se i mezzi sono assegnati a un altro Cantone, il termine di preavviso è di tre me-
 
-si.228
+si.227
 
-Capitolo 4: Disposizioni finali229
+Capitolo 4: Disposizioni finali228
 Art. 63
 
 Disposizioni transitorie
 
 1 Nel caso di progetti eseguiti a tappe, sono applicabili le aliquote secondo le dispo-
 
-sizioni della previgente ordinanza del 14 giugno 1971230 sulle bonifiche fondiarie,
+sizioni della previgente ordinanza del 14 giugno 1971229 sulle bonifiche fondiarie,
 purché una decisione di principio sia stata emanata prima dell’entrata in vigore della
 presente ordinanza.
-2 …231
+2 …230
 
-225
-226
-227
-228
-229
-230
-231
-
-40
-
-Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3909).
-Nuovo testo giusta il n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011
-(RU 2011 2385).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6187).
-Nuovo testo giusta il n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011
-(RU 2011 2385).
-Nuovo testo giusta il n. I dell’O del 12 gen. 2000, in vigore dal 1° mar. 2000
-(RU 2000 382).
-[RU 1971 996, 1974 146 art. 5 n. 13, 1975 1089, 1977 338 I 21 2273 I 13.1, 1993 879
-all. 3 n. 22, 1994 10 I 2, 1997 2779 II 60. RU 1999 295 art. 7 lett. b]
-Abrogato dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5369).
-
-O sui miglioramenti strutturali
-
-Art. 63a232
-
-913.1
+Art. 63a231
 
 Disposizioni transitorie della modifica del 14 novembre 2007
 
 Le aliquote di contributo attuali restano applicabili ai progetti per i quali la decisione
 è stata presa o la convenzione è stata conclusa prima del 1 gennaio 2008.
-Art. 63b233
+Art. 63b232
 
 Disposizione transitoria della modifica del 18 ottobre 2017
 
@@ -3063,16 +2985,21 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
+227
+228
+229
+230
+231
 232
-233
 
+40
+
+Nuovo testo giusta il n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011
+(RU 2011 2385).
+Nuovo testo giusta il n. I dell’O del 12 gen. 2000, in vigore dal 1° mar. 2000
+(RU 2000 382).
+[RU 1971 996, 1974 146 art. 5 n. 13, 1975 1089, 1977 338 I 21 2273 I 13.1, 1993 879
+all. 3 n. 22, 1994 10 I 2, 1997 2779 II 60. RU 1999 295 art. 7 lett. b]
+Abrogato dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5369).
 Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6187).
 Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6097).
-
-41
-
-913.1
-
-42
-
-Miglioramenti strutturali nell’agricoltura

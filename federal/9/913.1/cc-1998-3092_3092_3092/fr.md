@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3092_3092_3092"
 title: "Ordonnance du 7 décembre 1998 sur les améliorations structurelles dans l'agriculture (Ordonnance sur les améliorations structurelles, OAS)"
 short: "OAS"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3092_3092_3092/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3092_3092_3092-20180101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3092_3092_3092/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3092_3092_3092-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les améliorations structurelles dans l’agriculture
 913.1
 
 (Ordonnance sur les améliorations structurelles, OAS)
-du 7 décembre 1998 (Etat le 1er janvier 2018)
+du 7 décembre 1998 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 89, al. 2, 93, al. 4, 95, al. 2, 96, al. 3, 97, al. 6, 104, al. 3, 105, al. 3, 106,
@@ -34,7 +34,6 @@ Art. 1
 1 La présente ordonnance règle l’octroi d’aides financières pour des améliorations
 
 structurelles sous forme d’une aide à l’investissement.
-
 2 L’aide à l’investissement comprend les contributions fédérales (contributions) et
 
 les crédits d’investissements.
@@ -86,7 +85,6 @@ Art. 36
 1 Les aides à l’investissement ne sont versées que si la taille de l’exploitation corres-
 
 pond au minimum à une unité de main-d’œuvre standard (UMOS).
-
 2 La taille minimale requise pour les entreprises agricoles visées aux art. 5 et 7 de la
 
 loi fédérale du 4 octobre 1991 sur le droit foncier rural (LDFR)7 est applicable aux
@@ -158,8 +156,11 @@ O sur les améliorations structurelles
 913.1
 
 2 La gestion performante d’une exploitation pendant au moins trois ans, preuve à
+
 l’appui, est assimilée aux qualifications mentionnées à l’al. 1.13
-3 S’agissant des exploitants d’une exploitation située dans une région visée à
+3 S’agissant
+
+des exploitants d’une exploitation située dans une région visée à
 l’art. 3a, al. 1, une formation professionnelle initiale dans une autre profession
 sanctionnée par une attestation fédérale de formation professionnelle selon l’art. 37
 LFPr ou par un certificat fédéral de capacité selon l’art. 38 LFPr est assimilée à la
@@ -168,7 +169,6 @@ formation initiale mentionnée à l’al. 1, let. a.14
 
 mêmes leur entreprise s’ils donnent celle-ci en affermage temporairement, avant
 qu’elle ne soit reprise par un descendant.
-
 5 L’OFAG fixe les contenus et les critères d’évaluation pour une gestion perfor-
 
 mante de l’exploitation.15
@@ -229,14 +229,11 @@ Améliorations structurelles dans l’agriculture
 
 capitaux empruntés, des cultures pérennes et des biens meubles servant à l’exploitation, patrimoine financier exclu. Si les requérants sont mariés, un montant de
 200 000 francs est déduit de cette fortune épurée.
-
 4 Les terrains à bâtir doivent être pris en compte à la valeur vénale usuelle dans la
 
 localité, à l’exception des parcelles de dégagement affectées à l’exploitation agricole.
 5 Lorsque le requérant est une société de personnes, la moyenne arithmétique de la
-
 fortune épurée des sociétaires est déterminante.
-
 6 S’il est alloué aussi bien une contribution qu’un crédit d’investissement, on réduit
 
 d’abord la contribution et ensuite le crédit d’investissement.
@@ -247,7 +244,6 @@ Charge supportable
 1 Il doit être prouvé avant l’octroi de l’aide que l’investissement prévu peut être
 
 financé et que la charge en résultant est supportable.
-
 2 L’investissement prévu est considéré comme supportable, si le requérant est à
 
 même:
@@ -312,6 +308,7 @@ hors de la famille peuvent toucher des aides à l’investissement si un droit d
 ferme d’une durée de 20 ans suffit pour les améliorations foncières au sens de
 l’art. 14. Il doit être annoté au registre foncier.23
 2 Pour les fermiers visés à l’al. 1, un droit de superficie non distinct suffit pour
+
 autant que le propriétaire foncier permette au fermier de constituer un droit de gage à
 hauteur du capital étranger nécessaire pour une durée d’au moins 20 ans.24
 3 Si un projet de construction d’un fermier visé à l’al. 2 n’est soutenu qu’au moyen
@@ -322,7 +319,6 @@ contrat de bail à ferme sont régies par le délai de remboursement convenu par
 
 que l’exploitation soit bien structurée, qu’elle offre de bonnes perspectives et qu’elle
 assure un revenu agricole équitable à une famille paysanne.
-
 5 En ce qui concerne l’aide initiale visée à l’art. 43 ainsi que les mesures destinées à
 
 améliorer la production des cultures spéciales et leur adaptation au marché et au
@@ -372,13 +368,10 @@ Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1e
 Améliorations structurelles dans l’agriculture
 
 2 Il n’est pas tenu compte des contrats de prise en charge des engrais de ferme lors de
-
 l’établissement du programme déterminant de répartition des volumes.
-
 3 La substance bâtie doit être intégrée au projet d’assainissement, dans la mesure où
 
 cela est utile et économique.
-
 4 Le requérant peut réaliser un programme de répartition des volumes de plus grande
 
 envergure s’il prouve que l’ensemble des investissements peut être financé et que la
@@ -409,7 +402,6 @@ prévu peut être financé et que la charge en résultant est supportable.
 2 La petite entreprise artisanale doit payer au moins un prix égal pour les matières
 
 premières agricoles que pour les produits comparables dans sa région d’approvisionnement.
-
 3 Un plan d’activités doit prouver la rentabilité de l’entreprise.
 
 Section 3
@@ -458,8 +450,9 @@ et régionaux au sens de l’art. 93, al. 1, let. c, LAgr (projets de développe
 d.35 les mesures visées aux art. 18, al. 2, 19e et 49, al. 1, let. b et c, qui concernent au moins deux exploitations agricoles;
 e.36 les mesures visées à l’art. 49, al. 1, let. d, qui concernent de près au moins
 deux exploitations agricoles ou deux entreprises d’horticulture productrice.37
-2 Par mesures collectives d’envergure au sens de l’art. 88 LAgr, on entend les améliorations foncières suivantes:
+2 Par mesures collectives d’envergure au sens de l’art. 88 LAgr, on entend les amé-
 
+liorations foncières suivantes:
 a.38 les remaniements parcellaires accompagnés d’un regroupement de la propriété foncière, intégrant les terres affermées, d’un aménagement de l’infrastructure et de mesures de promotion de la biodiversité (améliorations intégrales);
 b.39 les mesures visées à l’art. 14, qui exigent un important besoin de coordination, qui représentent un intérêt agricole d’importance régionale au moins, et
 dans le périmètre desquelles des améliorations intégrales ne sont pas indiquées.
@@ -472,7 +465,6 @@ Projets de développement régional
 à créer de la valeur ajoutée dans l’agriculture et des mesures destinées à renforcer la
 collaboration entre l’agriculture et les branches connexes, notamment l’artisanat, le
 tourisme, l’économie du bois ou l’économie forestière.41
-
 2 En plus des mesures mentionnées à l’al. 1, ils peuvent également porter sur des
 
 mesures visant à répondre à des préoccupations d’intérêt public avec des aspects
@@ -589,8 +581,9 @@ O sur les améliorations structurelles
 
 913.1
 
-2 La Confédération n’octroie pas d’aide à l’investissement pour les mesures individuelles destinées à des entreprises:
+2 La Confédération n’octroie pas d’aide à l’investissement pour les mesures indivi-
 
+duelles destinées à des entreprises:
 a.49 appartenant à des personnes morales; cette disposition ne s’applique pas aux
 sociétés de capitaux au sens de l’art. 3, al. 2, OPD50;
 b.
@@ -612,20 +605,19 @@ Neutralité concurrentielle
 plan économique, aucune entreprise artisanale directement concernée au moment de
 la publication de la requête n’est disposée et à même d’accomplir la tâche prévue de
 manière équivalente ou de fournir une prestation de service équivalente.
-
 2 Pour les projets engendrant des effets notables sur la concurrence, le canton peut
 
 auditionner les entreprises artisanales directement concernées et leurs organisations
 artisanales et les associations professionnelles dans la région d’approvisionnement
 pertinente au plan économique.
 3 Avant d’approuver le projet, le canton publie les demandes concernant les mesures
+
 visées à l’al. 1 dans la feuille d’avis officielle du canton, avec référence au présent
 article.
-4 Les entreprises artisanales directement concernées dans la région d’approvision-
-
-nement pertinente au plan économique peuvent faire opposition pendant la publication visée à l’al. 3 auprès du service cantonal compétent contre un cofinancement
+4 Les entreprises artisanales directement concernées dans la région d’approvisionnement pertinente au plan économique peuvent faire opposition pendant la publication visée à l’al. 3 auprès du service cantonal compétent contre un cofinancement
 étatique.
 5 La procédure de constatation de la neutralité concurrentielle et la procédure en cas
+
 d’opposition faite par les entreprises artisanales concernées sont régies par le droit
 cantonal.
 
@@ -726,7 +718,6 @@ O sur les améliorations structurelles
 913.1
 
 2 Les contributions pour les adductions d’eau, le raccordement au réseau électrique
-
 et les lactoducs ne sont allouées que dans la région de montagne et des collines, ainsi
 que dans la région d’estivage.
 3 Des contributions à la remise en état périodique sont allouées pour:
@@ -757,8 +748,8 @@ Frais liés aux améliorations foncières donnant droit
 aux contributions65
 
 1 Pour les améliorations foncières visées à l’art. 14, al. 1 et 2, les frais suivants
-
 donnent droit aux contributions:66
+
 a.
 
 les frais de construction, y compris, le cas échéant, les prestations personnelles et les livraisons de matériaux;
@@ -934,6 +925,7 @@ Frais liés à des projets de développement régional donnant droit
 aux contributions
 
 1 Les frais donnant droit aux contributions à des projets de développement régional
+
 selon l’art. 11a sont convenus spécifiquement pour chaque mesure prise dans le
 cadre du projet. La documentation nécessaire à l’élaboration de projets donne droit à
 une contribution.
@@ -1011,6 +1003,7 @@ pour les mesures individuelles visées à l’art. 2:
 26
 
 2 Les contributions pour les améliorations foncières peuvent être allouées à forfait.
+
 Le forfait est calculé sur la base du taux de contribution fixé à l’al. 1, aux suppléments visés à l’art. 17 et des frais donnant droit à une contribution visés à l’art. 15.
 3 Les contributions à des projets de développement régional sont fixées à forfait dans
 
@@ -1046,6 +1039,7 @@ la remise en état périodique82
 
 assainissements agricoles (art. 15a, al. 1, let. c), des contributions sont octroyées au
 maximum pour les frais suivants:
+
 francs
 
 a.83
@@ -1083,7 +1077,6 @@ let. a) ou de conduites de drainage (al. 1, let. b), les frais donnant droit à 
 3 L’OFAG fixe les taux concernant les frais donnant droit aux contributions visés à
 
 l’al. 1.
-
 4 Les contributions versées à forfait pour les travaux visés à l’al. 1 se calculent
 
 conformément à l’art. 16, al. 1, let. b, et l’art. 15, al. 4, let. a. Il n’est pas accordé de
@@ -1165,6 +1158,7 @@ augmentation de la valeur ajoutée dans le cadre de mesures collectives visées
 l’art. 11, al. 2.
 
 2 Les taux de contribution fixés à l’art. 16 peuvent être augmentés de 10 points de
+
 pourcentage au plus pour les mesures de réfection et de préservation visées à
 l’art. 14, al. 1, let. d.
 3 Les taux de contribution fixés à l’art. 16 peuvent être augmentés de 4 points de
@@ -1174,15 +1168,16 @@ région d’estivage en cas de conditions particulièrement difficiles, telles q
 de transports extraordinaires, un terrain de construction difficile, une configuration
 spéciale du terrain ou des exigences liées à la protection du paysage.
 4 Les taux de contribution pour les améliorations foncières ne doivent pas dépasser
+
 au total 40 % dans la région de plaine et 50 % dans la région de montagne et dans
 celle d’estivage. L’octroi de contributions supplémentaires selon l’art. 95, al. 3,
 LAgr, demeure réservé.
-
 Art. 18
 
 Bâtiments ruraux93
 
 1 Dans la région de montagne et des collines, ainsi que dans la région d’estivage, des
+
 contributions sont allouées pour:
 89
 90
@@ -1227,9 +1222,10 @@ lieu d’une mesure de construction.
 allouées pour la construction en commun de bâtiments et d’équipements destinés à la
 transformation, au stockage et à la commercialisation de produits agricoles régionaux, tels que les installations d’économie laitière, les bâtiments destinés à la commercialisation d’animaux de rente et de bétail de boucherie, les installations de
 séchage, ainsi que les locaux de réfrigération et de stockage.94
-3 Les contributions sont octroyées dans toutes les zones pour des mesures de construction et pour les installations contribuant à la réalisation des objectifs relevant de
-la protection de l’environnement. L’OFAG fixe les mesures à soutenir.95
+3 Les contributions sont octroyées dans toutes les zones pour des mesures de cons-
 
+truction et pour les installations contribuant à la réalisation des objectifs relevant de
+la protection de l’environnement. L’OFAG fixe les mesures à soutenir.95
 Art. 19
 
 Montant des contributions allouées pour les bâtiments ruraux96
@@ -1238,8 +1234,8 @@ Montant des contributions allouées pour les bâtiments ruraux96
 
 octroyées à forfait. Elles sont fixées sur la base d’un programme déterminant de
 répartition des volumes, par élément, partie de bâtiment ou unité.
-
 2 Le forfait de base se compose d’un montant fixe de 15 000 francs au plus par cas et
+
 d’un forfait par unité de gros bétail (UGB). Il s’élève à:
 
 a.
@@ -1247,8 +1243,8 @@ a.
 bâtiments d’exploitation destinés aux animaux
 consommant des fourrages grossiers, par UGB,
 mais au maximum par exploitation:
-1. dans la zone des collines et la zone de
-montagne I
+1. dans la zone des collines et la zone
+de montagne I
 2. dans les zones de montagne II à IV
 
 b.
@@ -1270,10 +1266,12 @@ Francs
 
 Francs
 
-2800
-4000
+3050
 
 155 000
+
+4400
+
 215 000
 
 2600
@@ -1287,8 +1285,8 @@ Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 
 (RO 2017 6097).
 Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
 (RO 2008 3651).
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6187).
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4185).
 
 17
 
@@ -1296,33 +1294,28 @@ Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1e
 
 Améliorations structurelles dans l’agriculture
 
-3 Les bâtiments d’exploitation visés à l’al. 2, let. a, qui remplissent les conditions
-
-relatives aux systèmes de stabulation particulièrement respectueux des animaux,
-fixées à l’art. 74 OPD98 donnent droit, pour l’élément «étable», à un supplément de
-20 % du forfait par UGB, en plus du forfait de base visé à l’al. 2.99
-
+3 …98
 4 L’OFAG fixe par voie d’ordonnance l’échelonnement des contributions par élé-
 
-ment, partie de bâtiment ou unité.100
-
+ment, partie de bâtiment ou unité.99
 5 Les contributions forfaitaires sont réduites de manière équitable, lorsqu’il s’agit
-
 d’une transformation ou de la réutilisation de substance bâtie.
-
 6 Un supplément est accordé pour des conditions particulièrement difficiles, telles
+
 que des frais de transports extraordinaires, un terrain de construction difficile, une
 configuration spéciale du terrain ou des exigences liées à la protection du patrimoine. Les taux maximaux ci-dessous s’appliquent aux frais supplémentaires donnant droit aux contributions:
 Pour-cent
 
 a.
-b.
 
 dans la zone des collines et la zone de montagne I
+
+b.
+
 dans les zones de montagne II à IV et dans la région d’estivage
 
 40
-50.101
+50.100
 
 7 La
 
@@ -1330,39 +1323,14 @@ contribution allouée pour la construction en commun de bâtiments et
 d’équipements servant à la transformation, au stockage et à la commercialisation de
 produits agricoles régionaux est calculée au taux de 22 % des frais donnant droit à
 une contribution. Il est possible de fixer un montant forfaitaire par unité, par
-exemple par kilo de lait transformé.102
+exemple par kilo de lait transformé.101
+
 8 La contribution visée à l’art. 18, al. 3, s’élève à 25 % au plus des frais donnant
 
 droit à une contribution, mais au plus à 50 000 francs par exploitation. Cette contribution est octroyée en plus du forfait de base visé à l’al. 2. L’OFAG fixe le montant
-des contributions forfaitaires.103
-
-98
-99
-100
-101
-102
-103
-
-18
-
-RS 910.13
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3909).
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6187).
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6187).
-Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6097).
-
-O sur les améliorations structurelles
-
-913.1
-
-Art. 19a à 19c104
-Art. 19d105
+des contributions forfaitaires.102
+Art. 19a à 19c103
+Art. 19d104
 
 Petites entreprises artisanales
 
@@ -1371,10 +1339,40 @@ Petites entreprises artisanales
 petites entreprises artisanales peuvent bénéficier de contributions pour la
 construction de bâtiments et d’équipements destinés à la transformation, au stockage
 et à la commercialisation de produits agricoles régionaux pour autant qu’elles remplissent les conditions fixées à l’art. 10a.
+
 2 Le montant de la contribution est fixé conformément à l’art. 19, al. 7.
+
+98
+99
+100
+101
+102
+103
+104
+
+18
+
+Abrogé par le ch. I de l’O du 31 oct. 2018, avec effet au 1er janv. 2019 (RO 2018 4185).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6187).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6187).
+Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6097).
+Introduits par le ch. I de l’O du 8 nov. 2006 (RO 2006 4839). Abrogés par le ch. I de l’O
+du 14 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6187).
+Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6187).
+
+O sur les améliorations structurelles
+
+913.1
+
 3 Il ne peut excéder 300 000 francs par entreprise.
 
-Art. 19e106
+Art. 19e105
 
 Initiatives collectives de producteurs
 
@@ -1388,57 +1386,39 @@ mais au plus à 20 000 francs par initiative.
 
 fixe les exigences techniques et administratives auxquelles doivent
 satisfaire les initiatives et le calcul des frais donnant droit aux contributions.
+
 4 Les art. 25, al. 2, let. b, 35 à 38 et 42 ne s’appliquent pas aux initiatives collectives
 
 de producteurs.
-Art. 20107
+Art. 20106
 
 Prestation cantonale
 
 1 L’octroi d’une contribution est subordonné au versement d’une contribution canto-
 
-nale sous la forme d’une prestation pécuniaire à fonds perdu. La contribution cantonale minimale s’élève à:108
+nale sous la forme d’une prestation pécuniaire à fonds perdu. La contribution cantonale minimale s’élève à:107
 a.
 
 80 % de la contribution pour les mesures collectives d’envergure visées à
 l’art. 11, al. 2 et pour les projets de développement régional visés à l’art. 11,
 al. 1, let. c;
 
-b.109 90 % de la contribution pour les autres mesures collectives visées aux
+b.108 90 % de la contribution pour les autres mesures collectives visées aux
 art. 11, al. 1, let. a et b, 18, al. 2, et 19e;
 c.
-104
+
+100 % de la contribution pour les mesures individuelles visées à l’art. 2.109
+
+1bis Il n’est pas requis de contribution cantonale pour les contributions octroyées en
+vertu des art. 17 et 19, al. 6.110
+2 Sont imputables à la contribution cantonale:
+
 105
 106
 107
 108
 109
-
-100 % de la contribution pour les mesures individuelles visées à l’art. 2.110
-Introduits par le ch. I de l’O du 8 nov. 2006 (RO 2006 4839). Abrogés par le ch. I de l’O
-du 14 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6187).
-Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6187).
-Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3909).
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2385).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3909).
-
-19
-
-913.1
-
-Améliorations structurelles dans l’agriculture
-
-1bis Il n’est pas requis de contribution cantonale pour les contributions octroyées en
-
-vertu des art. 17 et 19, al. 6.111
-
-2 Sont imputables à la contribution cantonale:
+110
 
 a.
 
@@ -1448,7 +1428,26 @@ directement à l’entreprise;
 b.
 
 les contributions de communes que celles-ci sont tenues de verser comme
-part à la contribution cantonale conformément au droit cantonal.112
+part à la contribution cantonale conformément au droit cantonal.111
+
+Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3909).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
+(RO 2011 2385).
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3909).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6187).
+Introduit par le ch. I de l’O du 14 nov. 2007 (RO 2007 6187). Nouvelle teneur selon le
+ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2385).
+
+19
+
+913.1
+
+Améliorations structurelles dans l’agriculture
 
 3 L’OFAG peut réduire cas par cas la contribution cantonale minimale mentionnée à
 
@@ -1468,7 +1467,7 @@ Demandes
 3 S’il estime que les conditions liées à l’octroi d’une contribution sont remplies, il
 
 présente une demande y relative à l’OFAG.
-Art. 22113
+Art. 22112
 
 Aide combinée accordée pour les bâtiments
 
@@ -1485,23 +1484,6 @@ Avis de l’OFAG
 mande de contributions. L’art. 24 demeure réservé.
 2 L’OFAG donne son avis sous la forme:
 
-110
-
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6187).
-111 Introduit par le ch. I de l’O du 14 nov. 2007 (RO 2007 6187). Nouvelle teneur selon le
-ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2385).
-112 Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2385).
-113 Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2385).
-
-20
-
-O sur les améliorations structurelles
-
-913.1
-
 a.
 
 d’un renseignement, s’il ne dispose que d’une étude préliminaire et d’une
@@ -1516,14 +1498,28 @@ d’un avant-projet et d’une estimation des frais;
 c.
 
 d’un co-rapport contraignant, conformément à l’art. 22 de l’ordonnance du
-19 octobre 1988 relative à l’étude de l’impact sur l’environnement114, lorsqu’une telle étude est effectuée.
+19 octobre 1988 relative à l’étude de l’impact sur l’environnement113, lorsqu’une telle étude est effectuée.
 
 Art. 24
 
 Projets ne requérant pas l’avis préalable de l’OFAG
 
 L’avis de l’OFAG n’est pas requis lorsque:
-a.115 la contribution allouée pour le projet ne dépassera vraisemblablement pas
+111
+
+Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
+(RO 2011 2385).
+112 Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
+(RO 2011 2385).
+113 RS 814.011
+
+20
+
+O sur les améliorations structurelles
+
+913.1
+
+a.114 la contribution allouée pour le projet ne dépassera vraisemblablement pas
 100 000 francs ou, en cas d’aide combinée, la contribution, additionnée au
 crédit d’investissement consenti pour le projet (y compris le solde de crédits
 d’investissements et de prêts au titre de l’aide aux exploitations paysannes
@@ -1544,37 +1540,17 @@ forfaitaire.
 
 Art. 25
 
-Dossier de la demande de contribution116
+Dossier de la demande de contribution115
 
 1 Dans sa demande de contribution, le canton doit renseigner sur les circonstances
 
 déterminantes pour le calcul des contributions.
 2 La demande doit contenir les pièces suivantes:
 
-a.117 la décision exécutoire relative à l’approbation du projet et la décision des
+a.116 la décision exécutoire relative à l’approbation du projet et la décision des
 services cantonaux compétents concernant l’octroi de l’aide financière du
 canton;
-b.118 la preuve que le projet a été publié dans la feuille officielle du canton, conformément à l’art. 97 LAgr;
-
-114
-115
-
-RS 814.011
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-116 Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4839).
-117 Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 1755).
-118 Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
-(RO 2008 3651).
-
-21
-
-913.1
-
-Améliorations structurelles dans l’agriculture
-
+b.117 la preuve que le projet a été publié dans la feuille officielle du canton, conformément à l’art. 97 LAgr;
 c.
 
 les décisions relatives aux aides financières de collectivités locales de droit
@@ -1593,19 +1569,40 @@ les indications concernant les conditions et les charges fixées par le canton.
 3 L’OFAG désigne les documents techniques supplémentaires à joindre à la de-
 
 mande.
-
-Art. 25a119
+Art. 25a118
 
 Dossier de la convention
 
 1 Dans le dossier de la convention au sens de l’art. 28a, le canton doit fournir les
 
 documents suivants:
+114
+115
+116
+117
+118
+
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4839).
+Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 1755).
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
+(RO 2008 3651).
+Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4839).
+
+21
+
+913.1
 a.
+
+Améliorations structurelles dans l’agriculture
 
 l’approbation du projet par l’autorité cantonale compétente;
 
-b.120 la preuve que le projet a été publié dans la feuille officielle du canton, conformément à l’art. 97 LAgr; si cette preuve ne peut encore être apportée au
+b.119 la preuve que le projet a été publié dans la feuille officielle du canton, conformément à l’art. 97 LAgr; si cette preuve ne peut encore être apportée au
 moment de la signature de la convention, la publication doit être réglée dans
 ladite convention;
 c.
@@ -1616,7 +1613,7 @@ d.
 
 les documents techniques;
 
-e.121 ...
+e.120 ...
 2 Concernant les projets de développement régional au sens de l’art. 11a, il y a lieu
 
 de mettre en évidence, en plus des documents fournis en vertu de l’al. 1, le potentiel
@@ -1628,37 +1625,20 @@ Examen du projet par l’OFAG
 L’OFAG vérifie si le projet est conforme à la législation fédérale et s’il remplit les
 conditions et les charges fixées dans son avis et s’assure qu’il est approprié du point
 de vue de l’agriculture et au plan technique et conceptuel.
-
-119
-
-Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4839).
-120 Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
-(RO 2008 3651).
-121 Introduite par le ch. I de l’O du 14 nov. 2007 (RO 2007 6187). Abrogée par le ch. I de l’O
-du 25 mai 2011, avec effet au 1er juil. 2011 (RO 2011 2385).
-
-22
-
-O sur les améliorations structurelles
-
-Art. 27122
-
-913.1
+Art. 27121
 
 Octroi de la contribution
 
 L’OFAG alloue la contribution au canton par voie de décision ou par le biais d’une
 convention. Dans le cas d’une aide combinée au sens de l’art. 22, il approuve par la
 même occasion le crédit d’investissement.
-Art. 27a123
+Art. 27a122
 
 Décision d’octroi
 
 1 L’OFAG détermine les conditions et les charges nécessaires au moment de prendre
 
 la décision relative à l’octroi de la contribution.
-
 2 Il fixe des délais pour la réalisation du projet et la présentation du décompte.
 
 Art. 28
@@ -1671,63 +1651,55 @@ a.
 
 à la demande du canton;
 
-b.124 …
+b.123 …
+119
+120
+121
+122
+123
+
+22
+
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
+(RO 2008 3651).
+Introduite par le ch. I de l’O du 14 nov. 2007 (RO 2007 6187). Abrogée par le ch. I de l’O
+du 25 mai 2011, avec effet au 1er juil. 2011 (RO 2011 2385).
+Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
+(RO 2011 2385).
+Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4839).
+Abrogée par le ch. I de l’O du 14 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6187).
+
+O sur les améliorations structurelles
+
 c.
+
+913.1
 
 s’il s’agit d’un projet réalisé par étapes.
 
 2 Il
 
 y précise si le projet remplit les exigences relatives aux aides à
-l’investissement.125
+l’investissement.124
+
 3 Si la planification du projet prévoit des prestations financières de plus de 5 millions
 
 de francs, la décision de principe est prise en accord avec l’Administration fédérale
-des finances.126
+des finances.125
 4 La décision de principe se fonde sur un avant-projet, une estimation des frais et un
+
 programme d’exécution indiquant les crédits annuels qui seront probablement
 nécessaires.
-
-Art. 28a127
+Art. 28a126
 
 Convention
 
 1 La convention est conclue entre la Confédération, le canton et, le cas échéant, le
 
 prestataire de services sous la forme d’un contrat de droit public. Elle porte sur la
-réalisation d’un ou de plusieurs projets.128
-
-1bis Elle précise si le projet remplit les exigences relatives aux aides à l’investisse-
-
-ment.129
-122
-123
-124
-125
-126
-127
-128
-
-Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2385).
-Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4839).
-Abrogée par le ch. I de l’O du 14 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6187).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6097).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6097).
-Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4839).
-Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
-(RO 2008 3651).
-
-23
-
-913.1
-
-Améliorations structurelles dans l’agriculture
-
+réalisation d’un ou de plusieurs projets.127
+1bis Elle précise si le projet remplit les exigences relatives aux aides à l’investissement.128
 2 Elle règle notamment:
 
 a.
@@ -1738,7 +1710,7 @@ b.
 
 les mesures permettant de réaliser l’approche intégrée;
 
-c.130 les frais donnant droit aux contributions et le taux appliqué par la Confédération;
+c.129 les frais donnant droit aux contributions et le taux appliqué par la Confédération;
 d.
 
 les contrôles;
@@ -1755,13 +1727,39 @@ g.
 
 les charges et les conditions exigées par la Confédération;
 
-h.131 la publication dans la feuille officielle du canton conformément à l’art. 97
+h.130 la publication dans la feuille officielle du canton conformément à l’art. 97
 LAgr;
 i.
+124
+125
+126
+127
+128
+129
+130
 
 les dispositions à prendre si les objectifs ne sont pas atteints;
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6097).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6097).
+Introduit par le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4839).
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
+(RO 2008 3651).
+Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6097).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6097).
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
+(RO 2008 3651).
 
+23
+
+913.1
 j.
+
+Améliorations structurelles dans l’agriculture
 
 les délais et la résiliation de la convention.
 
@@ -1769,8 +1767,7 @@ les délais et la résiliation de la convention.
 
 la planification du projet prévoit des prestations financières de plus de
 5 millions de francs, la convention est conclue en accord avec l’Administration
-fédérale des finances.132
-
+fédérale des finances.131
 3 Après l’achèvement du projet, il convient de vérifier comment les objectifs ont été
 
 atteints et s’il faut prendre des dispositions parce qu’ils ne sont pas atteints.
@@ -1788,29 +1785,9 @@ Versement au canton
 chaque projet, le canton peut demander des acomptes en fonction de
 l’avancement des travaux. Le montant minimum par acompte est fixé à 40 000
 francs.
-2 Les acomptes n’excéderont pas 80 % de la contribution totale approuvée.133
+
+2 Les acomptes n’excéderont pas 80 % de la contribution totale approuvée.132
 3 Le solde de la contribution est versé pour chaque projet, à la demande du canton.
-
-129
-130
-131
-132
-133
-
-24
-
-Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6097).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6097).
-Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
-(RO 2008 3651).
-Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6097).
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6187).
-
-O sur les améliorations structurelles
 
 Section 3
 
@@ -1820,26 +1797,41 @@ Art. 31
 
 Mise en chantier et acquisitions
 
-913.1
-
 1 Le requérant ne peut mettre en chantier les travaux et faire des acquisitions que
 
 lorsque la décision ou la convention relative à l’octroi de l’aide à l’investissement
-est exécutoire et que l’autorité cantonale compétente a accordé l’autorisation requise.134
+est exécutoire et que l’autorité cantonale compétente a accordé l’autorisation requise.133
 2 L’autorité cantonale compétente peut accorder une autorisation de mise en chantier
 
 ou d’acquisition anticipées si l’attente de l’entrée en force de la décision comporte
-de graves inconvénients. Cette autorisation ne donne toutefois pas le droit de prétendre à une aide à l’investissement.135
+de graves inconvénients. Cette autorisation ne donne toutefois pas le droit de prétendre à une aide à l’investissement.134
 3 L’autorité
 
 cantonale ne peut accorder l’autorisation de mise en chantier ou
 d’acquisition anticipée qu’avec l’approbation de l’OFAG pour les projets bénéficiant
-d’un crédit d’investissement supérieur au montant limite mentionné à l’art. 55, al. 2,
-ou d’une contribution.136
-4 Il
 
-n’est pas octroyé d’aide à l’investissement en cas de mise en chantier ou
+131
+
+Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6097).
+132 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6187).
+133 Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
+(RO 2011 2385).
+134 Nouvelle teneur de la phrase selon le ch. I de l’O du 12 janv. 2000, en vigueur depuis le
+1er mars 2000 (RO 2000 382).
+
+24
+
+O sur les améliorations structurelles
+
+913.1
+
+d’un crédit d’investissement supérieur au montant limite mentionné à l’art. 55, al. 2,
+ou d’une contribution.135
+4 Il n’est pas octroyé d’aide à l’investissement en cas de mise en chantier ou
 d’acquisition anticipées sans autorisation écrite préalable.
+
 Art. 32
 
 Exécution des projets de construction
@@ -1847,7 +1839,6 @@ Exécution des projets de construction
 1 Les travaux doivent être exécutés conformément au projet ou au programme de
 
 répartition des volumes sur lequel s’est fondé l’octroi de l’aide à l’investissement.
-
 2 Les modifications majeures du projet requièrent l’accord préalable de l’OFAG.
 
 Sont considérées comme telles les modifications qui:
@@ -1861,30 +1852,14 @@ concernent des projets touchant un objet enregistré dans un inventaire fédéra
 le plan fédéral.
 
 3 Les frais supplémentaires dépassant 50 000 francs et représentant plus de 10 % du
-
 devis approuvé sont soumis à l’approbation de l’OFAG si une contribution est
 demandée.
-
-134
-
-Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2385).
-135 Nouvelle teneur de la phrase selon le ch. I de l’O du 12 janv. 2000, en vigueur depuis le
-1er mars 2000 (RO 2000 382).
-136 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-
-25
-
-913.1
-
-Améliorations structurelles dans l’agriculture
 
 Section 4
 
 Préservation des ouvrages
 
-Art. 33137
+Art. 33136
 
 Surveillance
 
@@ -1896,7 +1871,7 @@ morceler (art. 102 LAgr) ainsi que la surveillance de l’entretien et de l’ex
 2 A la demande de l’OFAG, ils lui font rapport sur le nombre de contrôles, les résul-
 
 tats et, le cas échéant, sur les mesures et dispositions qu’ils ont prises.
-Art. 34138
+Art. 34137
 
 Haute surveillance
 
@@ -1906,6 +1881,21 @@ Art. 35
 Interdiction de désaffecter et de morceler
 
 1 Par désaffectation, on entend notamment:
+
+135
+
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+136 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6187).
+137 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+
+25
+
+913.1
+
+Améliorations structurelles dans l’agriculture
 
 a.
 
@@ -1930,33 +1920,15 @@ en ce qui concerne les adductions d’eau et le raccordement au réseau électri
 sur lequel s’est fondé l’octroi de l’aide.
 
 2 Ne sont pas assujetties à l’interdiction de désaffecter les parcelles qui, au moment
-
 de l’octroi de l’aide, n’étaient pas affectées à l’exploitation agricole ou qui ont été
 attribuées à une utilisation non agricole dans le cadre du projet.
-
 3 Il est interdit de morceler des terres ayant fait l’objet d’un remaniement parcellaire.
 4 L’interdiction de désaffecter prend effet au moment de l’octroi d’une contribution,
-
 celle de morceler au moment de la prise de possession des nouveaux immeubles.
-
 5 L’interdiction de désaffecter et l’obligation de restituer les contributions prennent
-
 fin 20 ans après le versement du solde de la contribution fédérale.
 
-137
-
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6187).
-138 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-
-26
-
-O sur les améliorations structurelles
-
 Art. 36
-
-913.1
 
 Dérogations à l’interdiction de désaffecter et de morceler
 
@@ -1970,7 +1942,7 @@ autre zone d’affectation non agricole;
 b.
 
 une autorisation de construire exécutoire délivrée en vertu de l’art. 24 de la
-loi du 22 juin 1979 sur l’aménagement du territoire139;
+loi du 22 juin 1979 sur l’aménagement du territoire138;
 
 c.
 
@@ -1982,10 +1954,24 @@ d.
 l’utilisation pour une construction de la Confédération, pour les chemins de
 fer fédéraux ou pour les routes nationales;
 
-e.140 les reconversions de production souhaitées par la politique agricole, pour
+e.139 les reconversions de production souhaitées par la politique agricole, pour
 autant que le versement du solde de la contribution remonte à au moins
 10 ans.
+
+138
+139
+
+26
+
+RS 700
+Introduite par le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
+(RO 2011 2385).
+
+O sur les améliorations structurelles
+
 Art. 37
+
+913.1
 
 Remboursement de contributions en raison de désaffectations et de
 morcellements
@@ -1994,11 +1980,12 @@ morcellements
 
 nément de la restitution des contributions.
 2 Il n’est tenu de notifier à l’OFAG ses décisions relatives à une désaffectation et au
+
 remboursement que s’il renonce entièrement ou en partie à ce dernier.
 2bis Le
 
 canton peut renoncer à exiger la restitution de montants inférieurs à
-1000 francs ainsi que celle des contributions visées à l’art. 14, al. 3.141
+1000 francs ainsi que celle des contributions visées à l’art. 14, al. 3.140
 3 Lorsque le canton accorde une autorisation en vertu de l’art. 36, let. d, le rembour-
 
 sement des contributions n’est pas requis.
@@ -2018,23 +2005,7 @@ de l’importance de l’utilisation non agricole, et
 c.
 
 du rapport entre la durée d’utilisation effective et celle qui avait été prévue
-(art. 29, al. 1, de la loi du 5 oct. 1990 sur les subventions142).
-
-139
-140
-
-RS 700
-Introduite par le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2385).
-141 Introduit par le ch. I de l’O du 26 nov. 2003 (RO 2003 5369). Nouvelle teneur selon le
-ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2385).
-142 RS 616.1
-
-27
-
-913.1
-
-Améliorations structurelles dans l’agriculture
+(art. 29, al. 1, de la loi du 5 oct. 1990 sur les subventions141).
 
 6 La durée d’affectation prévue est la suivante:
 
@@ -2042,13 +2013,13 @@ a.
 
 améliorations foncières
 
-b.143 bâtiments ruraux
+b.142 bâtiments ruraux
 c.
 
 entreprises de transformation de l’économie laitière et installations
 mécaniques telles que téléphériques
 
-d.144 équipements, machines et véhicules
+d.143 équipements, machines et véhicules
 Art. 38
 
 40 ans;
@@ -2060,33 +2031,47 @@ Obligation d’entretien et d’exploitation
 
 1 Les surfaces de promotion de la biodiversité et de la qualité du paysage délimitées
 
-dans le cadre d’une mesure collective d’envergure doivent être exploitées conformément aux art. 55 à 64 OPD145.146
+dans le cadre d’une mesure collective d’envergure doivent être exploitées conformément aux art. 55 à 64 OPD144.145
 2 L’entretien des biotopes doit être conforme aux dispositions de protection applica-
 
 bles à l’objet concerné. Si celles-ci font défaut, le canton édicte les instructions pertinentes.
+140
+141
+142
+143
+144
+145
+
+Introduit par le ch. I de l’O du 26 nov. 2003 (RO 2003 5369). Nouvelle teneur selon le
+ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2385).
+RS 616.1
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6097).
+Introduite par le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
+(RO 2011 2385).
+RS 910.13
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3909).
+
+27
+
+913.1
+
+Améliorations structurelles dans l’agriculture
 
 3 Les surfaces agricoles utiles ayant fait l’objet d’une amélioration structurelle sont
-
 assujetties à l’obligation de tolérer l’exploitation des terres en friche inscrite à
-l’art. 165b LAgr.147
+l’art. 165b LAgr.146
 4 En cas de négligence grave et permanente dans l’exploitation ou dans l’entretien et
+
 en cas d’entretien inadéquat de biotopes, le canton exige la restitution des contributions si un avertissement préalable n’a pas eu de suite. Le montant à rembourser est
 calculé en fonction des contributions versées pour les surfaces non exploitées ou
 pour l’ouvrage mal entretenu.
-
 Art. 39
 
 Remboursement pour d’autres motifs
 
 1 Les contributions doivent aussi être restituées notamment:
-
-143
-144
-145
-146
-147
-
-28
 
 a.
 
@@ -2103,35 +2088,21 @@ c.
 en cas de défauts graves dans l’exécution ou de non-respect des conditions et
 des charges;
 
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6097).
-Introduite par le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2385).
-RS 910.13
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3909).
-Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 1755).
-
-O sur les améliorations structurelles
-
 d.
-
-913.1
 
 si des modifications contraires aux conditions liées à l’octroi de l’aide fédérale sont apportées après coup, ou que des mesures prises par le propriétaire
 de l’ouvrage ou de l’immeuble compromettent de manière significative
 l’effet de l’amélioration pour laquelle l’aide a été allouée;
 
-e.148 en cas d’aliénation avec profit, ce dernier étant calculé selon les art. 31, al. 1,
-32 et 33 de la loi fédérale du 4 octobre 1991 sur le droit foncier rural149;
+e.147 en cas d’aliénation avec profit, ce dernier étant calculé selon les art. 31, al. 1,
+32 et 33 de la loi fédérale du 4 octobre 1991 sur le droit foncier rural148;
 l’OFAG fixe les valeurs d’imputation;
-f.150 lorsque, dans le cas de projets pour le développement régional, la collaboration fixée dans la convention est interrompue prématurément.
+f.149 lorsque, dans le cas de projets pour le développement régional, la collaboration fixée dans la convention est interrompue prématurément.
 2 La contribution à restituer est calculée:
 
 a.
 
-d’après les art. 28 et 30 de la loi du 5 octobre 1990 sur les subventions151 en
+d’après les art. 28 et 30 de la loi du 5 octobre 1990 sur les subventions150 en
 ce qui concerne les let. a à d de l’al. 1;
 
 b.
@@ -2139,8 +2110,32 @@ b.
 d’après l’art. 37, al. 5, de la présente ordonnance en ce qui concerne la let. e
 de l’al. 1;
 
-c.152 dans le cas de l’al. 1, let. f, d’après les critères fixés dans la convention.
+c.151 dans le cas de l’al. 1, let. f, d’après les critères fixés dans la convention.
+146
+147
+148
+149
+150
+151
+
+28
+
+Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 1755).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+RS 211.412.11
+Introduite par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3909).
+RS 616.1
+Introduite par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3909).
+
+O sur les améliorations structurelles
+
 Art. 40
+
+913.1
 
 Ordre de restituer les contributions
 
@@ -2162,13 +2157,6 @@ Décompte des contributions restituées
 
 Les cantons présentent à la Confédération, avant le 30 avril de chaque année, le
 décompte des contributions restituées l’année précédente. Le décompte comprend:
-
-148
-149
-150
-151
-152
-
 a.
 
 le numéro de référence de la Confédération;
@@ -2177,24 +2165,12 @@ b.
 
 les motifs de la restitution;
 
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-RS 211.412.11
-Introduite par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3909).
-RS 616.1
-Introduite par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3909).
-
-29
-
-913.1
 c.
-Art. 42
-
-Améliorations structurelles dans l’agriculture
 
 les modalités de calcul du montant à rembourser.
+
+Art. 42
+
 Mention au registre foncier
 
 1 Une mention au registre foncier n’est pas nécessaire:
@@ -2213,46 +2189,43 @@ c.
 pour les améliorations foncières non liées à la surface (p. ex. adduction d’eau
 ou raccordement au réseau électrique);
 
-d.153 pour les remises en état périodiques.
+d.152 pour les remises en état périodiques.
 2 Dans les cas visés à l’al. 1, let. a à c, la mention au registre foncier est remplacée
 
 par une déclaration du propriétaire de l’ouvrage, par laquelle il s’engage à respecter
 l’interdiction de désaffecter et les obligations concernant l’entretien, l’exploitation et
 le remboursement des contributions, ainsi que, le cas échéant, d’autres conditions et
-charges.154
+charges.153
 3 L’attestation de la mention au registre foncier ou la déclaration doit être présentée
 
 à l’OFAG au plus tard avec la demande de versement du solde des contributions,
-dans le cas d’entreprises subventionnées par étapes, avec la première demande de
-versement du solde des contributions.155
-4 Le canton notifie à l’office du registre foncier la date à laquelle prennent fin
 
-l’interdiction de désaffecter et l’obligation de restituer les contributions.156 L’office
+152
+
+Introduite par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+153 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+
+29
+
+913.1
+
+Améliorations structurelles dans l’agriculture
+
+dans le cas d’entreprises subventionnées par étapes, avec la première demande de
+versement du solde des contributions.154
+4 Le canton notifie à l’office du registre foncier la date à laquelle prennent fin
+l’interdiction de désaffecter et l’obligation de restituer les contributions.155 L’office
 du registre foncier ajoute cette date à la mention.
 5 L’office du registre foncier radie d’office la mention relative à l’interdiction de
 
 désaffecter et à l’obligation de restituer les contributions au moment où celles-ci
 prennent fin.
-
 6 A la demande du propriétaire grevé et avec l’accord du canton, la mention au
+
 registre foncier peut être radiée en ce qui concerne les surfaces dont la désaffectation
 ou le morcellement a été autorisé, ou pour lesquelles les contributions ont été restituées.
-
-153
-
-Introduite par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-154 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-155 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-156 RO 1999 1726
-
-30
-
-O sur les améliorations structurelles
-
-913.1
 
 Chapitre 3 Crédits d’investissements
 Section 1
@@ -2261,45 +2234,29 @@ Art. 43
 
 Aide initiale
 
-1 L’aide initiale est accordée jusqu’à l’âge de 35 ans révolus.157
+1 L’aide initiale est accordée jusqu’à l’âge de 35 ans révolus.156
 2 Elle doit être utilisée pour des mesures directement liées à l’entreprise paysanne.
-3 …158
-3bis …159
+3 …157
+3bis …158
 4 Le crédit d’investissement accordé au titre de l’aide initiale aux exploitations dont
-
-la taille est égale ou supérieure à 5,0 UMOS s’élève à 270 000 francs au plus.160
+la taille est égale ou supérieure à 5,0 UMOS s’élève à 270 000 francs au plus.159
 5 L’OFAG fixe les taux s’appliquant à l’aide initiale. Il prévoit un échelonnement en
 
-fonction du nombre d’UMOS.161
-6 Les pêcheurs et les pisciculteurs exerçant leur profession à titre principal touchent
+fonction du nombre d’UMOS.160
 
-une aide initiale unique de 110 000 francs lorsqu’ils reprennent une exploitation en
-propriété ou en affermage. Ils doivent prouver le respect des dispositions de
-l’ordonnance du 23 avril 2008 sur la protection des animaux162.163
-Art. 44164
-
-Mesures de construction
-
-1 Les propriétaires qui gèrent eux-mêmes l’exploitation peuvent obtenir un crédit
-
-d’investissement pour:165
-a.
-
-la construction, la transformation et la rénovation de bâtiments d’exploitation, de serres et de maisons d’habitation agricoles;
-
-b.166 …
-
+154
+155
+156
 157
 158
 159
 160
-161
-162
-163
-164
-165
-166
 
+30
+
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+RO 1999 1726
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 6097).
 Abrogé par le ch. I de l’O du 23 oct. 2013, avec effet au 1er janv. 2014 (RO 2013 3909).
@@ -2309,39 +2266,56 @@ Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1e
 (RO 2017 6097).
 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3909).
-RS 455.1
-Introduit par le ch. I de l’O du 12 janv. 2000 (RO 2000 382). Nouvelle teneur selon le
-ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2385).
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6187).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3909).
-Abrogée par le ch. I de l’O du 18 oct. 2017, avec effet au 1er janv. 2018 (RO 2017 6097).
 
-31
+O sur les améliorations structurelles
 
 913.1
 
-Améliorations structurelles dans l’agriculture
+6 Les pêcheurs et les pisciculteurs exerçant leur profession à titre principal touchent
 
-c.167 l’acquisition de bâtiments d’habitation et de bâtiments d’exploitation de
+une aide initiale unique de 110 000 francs lorsqu’ils reprennent une exploitation en
+propriété ou en affermage. Ils doivent prouver le respect des dispositions de
+l’ordonnance du 23 avril 2008 sur la protection des animaux161.162
+Art. 44163
+
+Mesures de construction
+
+1 Les propriétaires qui gèrent eux-mêmes l’exploitation peuvent obtenir un crédit
+
+d’investissement pour:164
+a.
+
+la construction, la transformation et la rénovation de bâtiments d’exploitation, de serres et de maisons d’habitation agricoles;
+
+b.165 …
+c.166 l’acquisition de bâtiments d’habitation et de bâtiments d’exploitation de
 tiers, au lieu d’une mesure de construction;
 d.
 
 des mesures de construction et des installations destinées à une diversification des activités dans le secteur agricole et dans les branches connexes;
 
-e.168 des mesures destinées à améliorer la production et l’adaptation au marché de
+e.167 des mesures destinées à améliorer la production et l’adaptation au marché de
 cultures spéciales ainsi qu’au renouvellement de cultures pérennes, à
 l’exception des machines et des équipements mobiles.
-2 Les fermiers peuvent obtenir un crédit d’investissement pour:169
+2 Les fermiers peuvent obtenir un crédit d’investissement pour:168
 
 a.
 
 les mesures visées à l’al. 1, pour autant que les conditions fixées à l’art. 9
 sont remplies;
 
-b.170 l’acquisition d’une entreprise agricole de tiers, à condition qu’ils l’aient exploitée eux-mêmes pendant au moins six ans.
+b.169 l’acquisition d’une entreprise agricole de tiers, à condition qu’ils l’aient exploitée eux-mêmes pendant au moins six ans.
 3 L’horticulture productrice peut obtenir un crédit d’investissement pour:
+
+161
+162
+163
+164
+165
+166
+167
+168
+169
 
 a.
 
@@ -2351,6 +2325,29 @@ b.
 
 la construction, la transformation et la rénovation de bâtiments de production
 et de stockage nécessaires à l’exploitation;
+
+RS 455.1
+Introduit par le ch. I de l’O du 12 janv. 2000 (RO 2000 382). Nouvelle teneur selon le
+ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2385).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6187).
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3909).
+Abrogée par le ch. I de l’O du 18 oct. 2017, avec effet au 1er janv. 2018 (RO 2017 6097).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6097).
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3909).
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3909).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6097).
+
+31
+
+913.1
+
+Améliorations structurelles dans l’agriculture
 
 c.
 
@@ -2362,7 +2359,7 @@ d.
 des mesures destinées à améliorer la production de cultures spéciales, à
 l’exception des plants, des machines et des équipements mobiles.
 
-Art. 45171
+Art. 45170
 
 Pêche et pisciculture
 
@@ -2373,31 +2370,7 @@ ment pour des mesures de construction et des installations destinées à une pro
 2 Le soutien n’est accordé que pour les installations et les locaux servant à la pêche
 
 de poissons du pays et à la production suisse.
-
-167
-168
-169
-170
-171
-
-32
-
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6097).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3909).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3909).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6097).
-Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2385).
-
-O sur les améliorations structurelles
-
-Art. 45a172
-
-913.1
+Art. 45a171
 
 Petites entreprises artisanales
 
@@ -2406,7 +2379,6 @@ Petites entreprises artisanales
 pour la construction de bâtiments et d’équipements destinés à la transformation, au
 stockage et à la commercialisation de produits agricoles régionaux pour autant
 qu’elles remplissent les conditions fixées à l’art. 10a.
-
 2 Le montant des crédits d’investissements représente 30 à 50 % des frais imputables
 
 après déduction, le cas échéant, des contributions allouées par les pouvoirs publics.
@@ -2422,6 +2394,9 @@ Forfaits pour les mesures de construction
 1 Les crédits d’investissements accordés pour les mesures de construction visées à
 
 l’art. 44 sont fixés comme suit pour:
+
+170
+
 a.
 
 les bâtiments d’exploitation et les bâtiments alpestres, par élément, partie de
@@ -2431,13 +2406,28 @@ volumes;
 b.
 
 les maisons d’habitation d’après l’appartement du chef d’exploitation et le
-logement des parents.173
+logement des parents.172
 
-2 Le crédit d’investissement maximum pour les nouvelles constructions est fixé
+Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
+(RO 2011 2385).
+171 Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6187).
+172 Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4529).
+
+32
+
+913.1
+
+O sur les améliorations structurelles
+
+2 Le
+
+crédit d’investissement maximum pour les nouvelles constructions est fixé
 comme suit:
 Francs
 
-a.174 bâtiments d’exploitation destinés aux animaux consommant
+a.173 bâtiments d’exploitation destinés aux animaux consommant
 des fourrages grossiers, par UGB
 1. dans la zone de plaine
 2. dans la zone des collines et la zone de montagne I
@@ -2447,52 +2437,27 @@ des fourrages grossiers, par UGB
 6 000
 6 000
 
-b.175bâtiments d’exploitation destinés aux porcs et à la volaille,
+b.174bâtiments d’exploitation destinés aux porcs et à la volaille,
 par UGB
 
 9 000
 
-c.176 …
+c.175 …
 d.
-172
-173
-174
-175
-176
-177
 
 maisons d’habitation
 
-200 000.177
+200 000.176
 
-Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6187).
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4529).
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6187).
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6187).
-Abrogée par le ch. I de l’O du 18 oct. 2017, avec effet au 1er janv. 2018 (RO 2017 6097).
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
+3 Si le requérant renonce librement aux contributions visées à l’art. 19, al. 2, let. a, il
 
-33
-
-913.1
-
-Améliorations structurelles dans l’agriculture
-
-Si le requérant renonce librement aux contributions visées à l’art. 19, al. 2, let. a, il
 bénéficie des taux forfaitaires fixés pour la région de plaine en ce qui concerne les
-bâtiments d’exploitation.178
+bâtiments d’exploitation.177
+4 En plus du forfait visé à l’al. 2, let. b, un supplément de 20 % est alloué pour les
 
-3
-
-4 En plus du forfait de base visé à l’al. 2, un supplément de 20 % pour l’élément
-«étable» est alloué pour les bâtiments d’exploitation visés à l’al. 2, let. a et b, qui
-remplissent les conditions relatives aux systèmes de stabulation particulièrement
-respectueux des animaux, fixées à l’art. 74 OPD179.180
+bâtiments d’exploitation visés à l’al. 2, let. b, qui remplissent les conditions relatives
+aux systèmes de stabulation particulièrement respectueux des animaux, fixées à
+l’art. 74 OPD178.179
 5 L’OFAG
 
 fixe par voie d’ordonnance l’échelonnement
@@ -2502,9 +2467,21 @@ des
 
 crédits
 
-6 Les crédits d’investissements forfaitaires sont réduits de manière équitable, lorsqu’il s’agit d’une transformation ou de la réutilisation de substance bâtie.
+6 Les crédits d’investissements forfaitaires sont réduits de manière équitable, lors-
+
+qu’il s’agit d’une transformation ou de la réutilisation de substance bâtie.
 7 Le forfait ne doit pas dépasser 50 % des frais imputables, après déduction, le cas
-échéant, des contributions allouées par les pouvoirs publics, s’agissant:181
+
+échéant, des contributions allouées par les pouvoirs publics, s’agissant:180
+
+173
+174
+175
+176
+177
+178
+179
+180
 
 a.
 
@@ -2514,14 +2491,34 @@ ainsi qu’au traitement et au perfectionnement de produits végétaux;
 b.
 
 des mesures visées à l’art. 44, al. 1, let. d à e, al. 2, let. b, et 3 ainsi qu’à
-l’art. 45.182
+l’art. 45.181
+
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6187).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6187).
+Abrogée par le ch. I de l’O du 18 oct. 2017, avec effet au 1er janv. 2018 (RO 2017 6097).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6097).
+RS 910.13
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4185).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6097).
+
+33
+
+913.1
+
+Améliorations structurelles dans l’agriculture
 
 8 Le forfait applicable aux mesures de construction et aux installations destinées à
 
 une diversification des activités dans le secteur agricole et dans les branches connexes s’élève au maximum à 200 000 francs. Cette restriction n’est pas valable pour
-les installations de production d’énergie renouvelable à partir de la biomasse.183
-
-Art. 47184
+les installations de production d’énergie renouvelable à partir de la biomasse.182
+Art. 47183
 
 Crédit d’investissement minimum
 
@@ -2532,48 +2529,17 @@ Délais de remboursement
 
 1 Les crédits d’investissements doivent être remboursés dans les délais suivants:
 
-178
-179
-180
-181
-182
-183
-184
-185
-
-34
-
 a.
 
 12 ans pour l’aide initiale;
 
 b.
 
-18 ans pour les autres mesures.185
-
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6097).
-RS 910.13
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3909).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6097).
-Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2385).
-Introduit par le ch. I de l’O du 26 nov. 2003 (RO 2003 5369). Nouvelle teneur selon le
-ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3909).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6097).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6097).
-
-O sur les améliorations structurelles
-
-913.1
+18 ans pour les autres mesures.184
 
 1bis Indépendamment des délais prévus à l’al. 1, le remboursement annuel minimal
-est fixé à 4000 francs.186
-2 Dans les limites des délais maximums prévus à l’al. 1, le canton peut:187
+est fixé à 4000 francs.185
+2 Dans les limites des délais maximums prévus à l’al. 1, le canton peut:186
 
 a.
 
@@ -2582,11 +2548,11 @@ ajourner de deux ans au plus le remboursement;
 b.
 
 accorder un sursis d’un an si les conditions économiques de l’emprunteur se
-détériorent pour des raisons dont il n’est pas responsable.188
+détériorent pour des raisons dont il n’est pas responsable.187
 
 Section 2
 Crédits d’investissements accordés pour des mesures collectives
-Art. 49189
+Art. 49188
 
 Mesures donnant droit aux crédits d’investissements
 
@@ -2596,11 +2562,43 @@ a.
 
 les améliorations foncières visées à l’art. 11;
 
-b.190 la construction ou l’acquisition en commun de bâtiments, d’équipements, de
+b.189 la construction ou l’acquisition en commun de bâtiments, d’équipements, de
 machines et de véhicules par des producteurs, si ces mesures leur permettent
+181
+182
+183
+184
+185
+186
+187
+188
+
+34
+
+Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
+(RO 2011 2385).
+Introduit par le ch. I de l’O du 26 nov. 2003 (RO 2003 5369). Nouvelle teneur selon le
+ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3909).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6097).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6097).
+Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6097).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6097).
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6187).
+
+O sur les améliorations structurelles
+
+913.1
+
 de rationaliser leur exploitation, de faciliter le traitement, le stockage et la
 commercialisation de denrées produites dans la région;
-c.191 la création d’organisations d’entraide paysannes dans les domaines de la
+c.190 la création d’organisations d’entraide paysannes dans les domaines de la
 production conforme au marché et de la gestion d’entreprise ou une extension de leur activité;
 d.
 
@@ -2610,43 +2608,13 @@ e.
 
 des projets de développement régional visés à l’art. 11a;
 
-f.192 la construction, la transformation et la rénovation de bâtiments alpestres, y
+f.191 la construction, la transformation et la rénovation de bâtiments alpestres, y
 compris les équipements connexes, ainsi que l’achat de ceux-ci à des tiers,
 en lieu et place d’une construction.
 2 Des mesures visées à l’al. 1, let. a et d donnent droit aux crédits d’investissements
 
 dans l’horticulture productrice.
-
-186
-187
-188
-189
-190
-191
-192
-
-Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6097).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6097).
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6187).
-Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2385).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3909).
-Introduite par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6097).
-
-35
-
-913.1
-
-Améliorations structurelles dans l’agriculture
-
-Art. 49a193
+Art. 49a192
 
 Organisations d’entraide paysannes
 
@@ -2676,39 +2644,81 @@ Fonds propres
 
 requérant finance par ses propres moyens au moins 15 % des frais résiduels (frais
 d’investissements, déduction faite des contributions allouées par les pouvoirs
-publics) et s’il est prouvé que l’entreprise est financièrement supportable.194
-
+publics) et s’il est prouvé que l’entreprise est financièrement supportable.193
 2 Les prestations de tiers sont imputables aux fonds propres.
 
-Art. 51195
+189
+190
+191
+192
+193
+
+Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
+(RO 2011 2385).
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3909).
+Introduite par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6097).
+Introduit par le ch. I de l’O du 26 nov. 2003 (RO 2003 5369). Nouvelle teneur selon le
+ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3909).
+Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
+(RO 2011 2385).
+
+35
+
+913.1
+
+Améliorations structurelles dans l’agriculture
+
+Art. 51194
 
 Montant des crédits d’investissements
 
 1 Les crédits d’investissements pour les mesures collectives représentent 30 à 50 %
 
 des frais imputables, après déduction, le cas échéant, des contributions allouées par
-les pouvoirs publics.196
-
+les pouvoirs publics.195
 2 Ce taux peut être relevé à 65 % pour les projets particulièrement innovateurs et
 
 ceux dont le financement est à peine supportable, mais dont la réalisation est absolument nécessaire. L’OFAG définit les conditions d’octroi des taux majorés.
-3 Des crédits d’investissements inférieurs à 30 000 francs ne sont pas accordés.197
+3 Des crédits d’investissements inférieurs à 30 000 francs ne sont pas accordés.196
 4 Des crédits de construction visés à l’art. 107, al. 2, LAgr peuvent être accordés
-jusqu’à concurrence de 75 % de la somme des contributions allouées par les pouvoirs publics.198
+jusqu’à concurrence de 75 % de la somme des contributions allouées par les pouvoirs publics.197
+5 Le montant des crédits d’investissements accordés pour un projet de développe-
 
-193
+ment régional visé à l’art. 11a est fixé en fonction des différentes mesures du programme.198
+6 Le crédit d’investissement maximum pour les nouvelles constructions s’élève, dans
+
+le cas de bâtiments alpestres, à 6000 francs par UGB. L’OFAG fixe par voie
+d’ordonnance l’échelonnement des crédits d’investissements par élément, partie de
+bâtiment ou unité.199
+7 Si le requérant renonce librement aux contributions visées à l’art. 19, al. 2, let. b, il
+
+bénéficie du double taux fixé pour les crédits d’investissements en ce qui concerne
+les bâtiments alpestres.200
+Art. 52
+
+Délais de remboursement
+
+1 Les crédits d’investissements doivent être remboursés dans les délais suivants:201
+
+a.202 dix ans pour les machines et installations ainsi que pour la création
+d’organisations d’entraide paysannes;
+b.
 194
 195
 196
 197
 198
+199
+200
+201
+202
 
 36
 
-Introduit par le ch. I de l’O du 26 nov. 2003 (RO 2003 5369). Nouvelle teneur selon le
-ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3909).
-Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2385).
+20 ans pour ce qui est des mesures de construction;
+
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5369).
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
@@ -2717,64 +2727,6 @@ Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1e
 (RO 2017 6097).
 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3909).
-
-O sur les améliorations structurelles
-
-913.1
-
-5 Le montant des crédits d’investissements accordés pour un projet de développe-
-
-ment régional visé à l’art. 11a est fixé en fonction des différentes mesures du programme.199
-
-6 Le crédit d’investissement maximum pour les nouvelles constructions s’élève, dans
-le cas de bâtiments alpestres, à 6000 francs par UGB. L’OFAG fixe par voie
-d’ordonnance l’échelonnement des crédits d’investissements par élément, partie de
-bâtiment ou unité.200
-7 Si le requérant renonce librement aux contributions visées à l’art. 19, al. 2, let. b, il
-
-bénéficie du double taux fixé pour les crédits d’investissements en ce qui concerne
-les bâtiments alpestres.201
-Art. 52
-
-Délais de remboursement
-
-1 Les crédits d’investissements doivent être remboursés dans les délais suivants:202
-
-a.203 dix ans pour les machines et installations ainsi que pour la création
-d’organisations d’entraide paysannes;
-b.
-
-20 ans pour ce qui est des mesures de construction;
-
-c.
-
-trois ans s’agissant des crédits de construction.
-
-d.204 …
-1bis Indépendamment des délais prévus à l’al. 1, let. a et b, le remboursement annuel
-
-minimal est fixé à 6000 francs.205
-
-2 Dans les limites des délais prévus à l’al. 1, let. a et b, le canton peut:
-
-199
-200
-201
-202
-203
-204
-205
-206
-
-a.
-
-ajourner de deux ans au plus le remboursement;
-
-b.
-
-accorder un sursis d’un an si les conditions économiques de l’emprunteur se
-détériorent pour des raisons dont il n’est pas responsable.206
-
 Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6187).
 Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
@@ -2785,17 +2737,28 @@ Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1e
 (RO 2017 6097).
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5369).
-Abrogée par ch. I de l’O du 18 oct. 2017, avec effet au 1er janv. 2018 (RO 2017 6097).
-Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6097).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6097).
 
-37
+O sur les améliorations structurelles
+
+c.
 
 913.1
 
-Améliorations structurelles dans l’agriculture
+trois ans s’agissant des crédits de construction.
+
+d.203 …
+1bis Indépendamment des délais prévus à l’al. 1, let. a et b, le remboursement annuel
+minimal est fixé à 6000 francs.204
+2 Dans les limites des délais prévus à l’al. 1, let. a et b, le canton peut:
+
+a.
+
+ajourner de deux ans au plus le remboursement;
+
+b.
+
+accorder un sursis d’un an si les conditions économiques de l’emprunteur se
+détériorent pour des raisons dont il n’est pas responsable.205
 
 Section 3
 
@@ -2810,20 +2773,46 @@ Demandes, examen des demandes et décision
 
 l’octroi et fixe les conditions et les charges cas par cas.
 3 Lorsque la demande porte sur une somme inférieure ou égale au montant limite, le
+
 canton transmet à l’OFAG la fiche de renseignements, au moment de notifier sa
-décision au requérant. Il notifie sa décision à l’OFAG sur demande.207
+décision au requérant. Il notifie sa décision à l’OFAG sur demande.206
 4 Lorsque la demande porte sur une somme supérieure au montant limite, le canton
 
 transmet sa décision à l’OFAG, en y joignant les pièces utiles. La décision est notifiée au requérant après que l’OFAG l’a approuvée.
 Art. 54
 
-Aide combinée208
+Aide combinée207
 
 1 En cas d’aide combinée au sens de l’art. 22, il convient de présenter à l’OFAG
 
 simultanément la demande de contribution et la fiche de renseignements concernant
-le crédit d’investissement (art. 53).209
+le crédit d’investissement (art. 53).208
 2 La procédure à suivre dans le cas de l’aide combinée est décrite aux art. 23 à 27.
+
+203
+204
+205
+206
+207
+208
+
+Abrogée par ch. I de l’O du 18 oct. 2017, avec effet au 1er janv. 2018 (RO 2017 6097).
+Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6097).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6097).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6187).
+Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
+(RO 2011 2385).
+Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
+(RO 2011 2385).
+
+37
+
+913.1
+
+Améliorations structurelles dans l’agriculture
 
 Art. 55
 
@@ -2832,7 +2821,6 @@ Procédure d’approbation
 1 Le délai d’approbation de 30 jours court à compter de la date de réception du dos-
 
 sier complet par l’OFAG.
-
 2 Le montant limite est fixé comme suit:
 
 a.
@@ -2841,36 +2829,13 @@ a.
 
 b.
 
-600 000 francs pour les crédits de construction.210
+600 000 francs pour les crédits de construction.209
 
 3 Le solde de crédits d’investissements et de prêts au titre de l’aide aux exploitations
 
 accordés antérieurement doit être pris en compte dans les montants fixés à l’al. 2,
-let. a.211
-4 …212
-
-207
-208
-209
-210
-211
-212
-
-38
-
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6187).
-Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2385).
-Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2385).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6097).
-Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
-(RO 2008 3651).
-Abrogé par le ch. I de l’O du 23 oct. 2013, avec effet au 1er janv. 2014 (RO 2013 3909).
-
-O sur les améliorations structurelles
+let. a.210
+4 …211
 
 Section 4
 
@@ -2879,8 +2844,6 @@ Mise en chantier et acquisitions, réalisation du projet
 Art. 56
 
 Mise en chantier et acquisitions
-
-913.1
 
 L’art. 31 s’applique par analogie à la mise en chantier et aux acquisitions.
 Art. 57
@@ -2904,7 +2867,22 @@ relative à l’octroi d’un crédit. La décision cantonale sert d’attestati
 3 Le canton peut compenser les remboursements annuels avec les prestations de la
 
 Confédération versées à l’emprunteur.
+
+209
+
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 6097).
+210 Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er sept. 2008
+(RO 2008 3651).
+211 Abrogé par le ch. I de l’O du 23 oct. 2013, avec effet au 1er janv. 2014 (RO 2013 3909).
+
+38
+
+O sur les améliorations structurelles
+
 Art. 59
+
+913.1
 
 Révocation de crédits d’investissements
 
@@ -2912,9 +2890,6 @@ Révocation de crédits d’investissements
 
 considérés comme motifs importants justifiant la révocation d’un crédit
 d’investissement notamment:
-
-213
-
 a.
 
 l’aliénation d’une exploitation ou d’installations achetées ou construites à la
@@ -2927,7 +2902,7 @@ la construction de bâtiments ou l’utilisation du sol à des fins non agricole
 c.
 
 la cessation de l’exploitation à titre personnel selon l’art. 9 de la loi fédérale
-du 4 octobre 1991 sur le droit foncier rural213, sauf s’il s’agit d’affermage à
+du 4 octobre 1991 sur le droit foncier rural212, sauf s’il s’agit d’affermage à
 un descendant;
 
 d.
@@ -2948,14 +2923,6 @@ g.
 
 le refus de remédier aux conséquences du manquement constaté par le canton à l’obligation d’entretien et d’exploitation dans le délai fixé à cet effet;
 
-RS 211.412.11
-
-39
-
-913.1
-
-Améliorations structurelles dans l’agriculture
-
 h.
 
 le refus de l’emprunteur de payer, malgré l’avertissement, une tranche
@@ -2970,22 +2937,43 @@ l’octroi d’un prêt sur la base d’indications fallacieuses.
 reporter le crédit d’investissement, en cas de cession par affermage hors de la famille
 ou de vente de l’exploitation ou de l’entreprise, aux mêmes conditions sur le repreneur pour autant que celui-ci remplisse les conditions visées à l’art. 8, al. 1, qu’il
 offre la garantie requise et qu’il n’existe pas de motif d’exclusion visé à l’art. 12.
-L’art. 60 est réservé.214
-
+L’art. 60 est réservé.213
 Art. 60
 
 Aliénation avec profit
 
-1 L’aliénation avec
+1 L’aliénation
 
-profit avant l’échéance du délai de remboursement convenu
-entraîne l’obligation de restituer les crédits d’investissements.215
+avec profit avant l’échéance du délai de remboursement convenu
+entraîne l’obligation de restituer les crédits d’investissements.214
 
 2 Le profit est calculé selon les art. 31, al. 1, 32 et 33 de la loi fédérale du 4 octobre
 
-1991 sur le droit foncier rural216. L’OFAG fixe les valeurs d’imputation.217
+1991 sur le droit foncier rural215. L’OFAG fixe les valeurs d’imputation.216
+3 …217
 
-3 …218
+212
+213
+214
+215
+216
+217
+
+RS 211.412.11
+Introduit par le ch. I de l’O du 25 mai 2011 (RO 2011 2385). Nouvelle teneur selon le
+ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6097).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6187).
+RS 211.412.11
+Phrase introduite par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5369).
+Abrogé par le ch. I de l’O du 14 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6187).
+
+39
+
+913.1
+
+Améliorations structurelles dans l’agriculture
 
 Section 6
 
@@ -2997,20 +2985,12 @@ Gestion des fonds fédéraux
 
 1 Le canton doit adresser sa demande de fonds à l’OFAG en fonction de ses besoins.
 2 L’OFAG examine les demandes et transfère les fonds au canton, dans les limites
+
 des crédits approuvés.
 2bis Le canton annonce à l’OFAG jusqu’au 10 janvier l’état au 31 décembre de
 
 l’année précédente des comptes suivants:
 a.
-
-214
-215
-216
-217
-218
-219
-
-40
 
 l’état total des fonds fédéraux;
 
@@ -3025,27 +3005,11 @@ les liquidités;
 d.
 
 la somme des prêts alloués au titre de crédits d’investissements, mais non
-encore versés.219
-
-Introduit par le ch. I de l’O du 25 mai 2011 (RO 2011 2385). Nouvelle teneur selon le
-ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6097).
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6187).
-RS 211.412.11
-Phrase introduite par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5369).
-Abrogé par le ch. I de l’O du 14 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6187).
-Introduit par le ch. I de l’O du 14 nov. 2007 (RO 2007 6187). Nouvelle teneur selon le ch.
-I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3909).
-
-913.1
-
-O sur les améliorations structurelles
+encore versés.218
 
 3 Le canton gère les fonds fournis par la Confédération sur un compte séparé et pré-
 
 sente à l’OFAG les comptes annuels au plus tard à la fin avril.
-
 4 Il annonce jusqu’au 15 juillet à l’OFAG l’état au 30 juin des comptes suivants:
 
 a.
@@ -3055,7 +3019,7 @@ les liquidités;
 b.
 
 la somme des prêts alloués au titre de crédits d’investissements, mais non
-encore versés.220
+encore versés.219
 
 Art. 62
 
@@ -3063,7 +3027,7 @@ Restitution et réallocation de fonds fédéraux
 
 1 Après avoir consulté le canton, l’OFAG peut demander la restitution de fonds non
 
-utilisés qui excèdent durant un an le double des avoirs minimaux en caisse et:221
+utilisés qui excèdent durant un an le double des avoirs minimaux en caisse et:220
 a.
 
 les allouer à un autre canton, ou
@@ -3075,6 +3039,8 @@ les transférer à l’aide aux exploitations si le besoin en est prouvé et à 
 2 Les avoirs minimaux en caisse doivent atteindre les montants mentionnés ci-après,
 soit pour un fonds de roulement de:
 Francs
+
+218
 
 a.
 
@@ -3092,11 +3058,24 @@ c.
 
 plus de 150 millions de francs
 
-3 millions.222
+3 millions.221
+
+Introduit par le ch. I de l’O du 14 nov. 2007 (RO 2007 6187). Nouvelle teneur selon le ch.
+I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3909).
+219 Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3909).
+220 Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
+(RO 2011 2385).
+
+40
+
+O sur les améliorations structurelles
+
+913.1
 
 3 Si les fonds sont alloués à un autre canton, le délai de résiliation est de trois
 
-mois.223
+mois.222
 
 Chapitre 4
 
@@ -3109,41 +3088,16 @@ Dispositions transitoires
 1 En ce qui concerne les projets réalisés par étapes, les taux de contribution fixés
 
 dans l’ancien droit, soit dans l’ordonnance du 14 juin 1971 sur les améliorations
-foncières224, sont applicables si une décision de principe a été prise avant l’entrée en
+foncières223, sont applicables si une décision de principe a été prise avant l’entrée en
 vigueur de la présente ordonnance.
+2 …224
 
-220
-221
-222
-223
-224
-
-Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3909).
-Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2385).
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6187).
-Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2385).
-[RO 1971 997, 1974 146 art. 5 ch. 13, 1975 1089, 1977 338 ch. I 21 2273 ch. I 13.1,
-1985 685 ch. I 1, 1987 916, 1993 879 annexe 3 ch. 22, 1994 10 ch. I 2, 1997 2779
-ch. II 60. RO 1999 295 art. 7 let. b]
-
-41
-
-913.1
-
-Améliorations structurelles dans l’agriculture
-
-2 …225
-
-Art. 63a226
+Art. 63a225
 
 Dispositions transitoires de la modification du 14 novembre 2007
 
 Les taux de contribution actuels restent applicables aux projets sur lesquels la décision a été prise ou la convention a été conclue avant le 1er janvier 2008.
-Art. 63b227
+Art. 63b226
 
 Disposition transitoire relative à la modification du 18 octobre 2017
 
@@ -3157,13 +3111,31 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
+221
+222
+223
+
+224
 225
 226
 
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6187).
+Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
+(RO 2011 2385).
+[RO 1971 997, 1974 146 art. 5 ch. 13, 1975 1089, 1977 338 ch. I 21 2273 ch. I 13.1,
+1985 685 ch. I 1, 1987 916, 1993 879 annexe 3 ch. 22, 1994 10 ch. I 2, 1997 2779
+ch. II 60. RO 1999 295 art. 7 let. b]
 Abrogé par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 5369).
 Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6187).
-227 Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
+Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 6097).
 
+41
+
+913.1
+
 42
+
+Améliorations structurelles dans l’agriculture
