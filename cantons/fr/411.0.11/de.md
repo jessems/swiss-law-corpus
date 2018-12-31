@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.0.11"
 title: "Reglement zum Gesetz über die obligatorische Schule"
 lang: "de"
-version: "2018-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.11/versions/5636/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.11/versions/5857/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4583"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement zum Gesetz über die obligatorische Schule
 
 (SchR)
 
-vom 19.04.2016 (Fassung in Kraft getreten am 01.08.2018)
+vom 19.04.2016 (Fassung in Kraft getreten am 01.01.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -1497,7 +1497,7 @@ beschliesst:
 
 ###### Art. 157 Halbklassenunterricht (Art. 51)
 
-<sup>1</sup> Die Schulleitungen müssen bis 1. August 2018 den Unterricht gemäss Artikel 51 organisieren.
+<sup>1</sup> Die Schulleitungen müssen den Unterricht in den gestalterischen Fächern und der Hauswirtschaft bis 1. August 2019 gemäss Artikel 51 Abs. 1 organisieren.
 
 ###### Art. 158 Aufhebung bisherigen Rechts
 
@@ -1537,6 +1537,7 @@ beschliesst:
 | 19.04.2016 | Art. 14 | eingefügt | 01.08.2018 | 2016_061 |
 | 19.04.2016 | Art. 15 | eingefügt | 01.08.2018 | 2016_061 |
 | 19.04.2016 | Art. 16 | eingefügt | 01.08.2018 | 2016_061 |
+| 18.12.2018 | Art. 157 Abs. 1 | geändert | 01.01.2019 | 2018_127 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1550,3 +1551,4 @@ beschliesst:
 | Art. 14 | eingefügt | 19.04.2016 | 01.08.2018 | 2016_061 |
 | Art. 15 | eingefügt | 19.04.2016 | 01.08.2018 | 2016_061 |
 | Art. 16 | eingefügt | 19.04.2016 | 01.08.2018 | 2016_061 |
+| Art. 157 Abs. 1 | geändert | 18.12.2018 | 01.01.2019 | 2018_127 |

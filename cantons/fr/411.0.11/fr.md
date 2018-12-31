@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.0.11"
 title: "Reglement zum Gesetz über die obligatorische Schule"
 lang: "fr"
-version: "2018-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.11/versions/5636/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.11/versions/5857/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4583"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement de la loi sur la scolarité obligatoire
 
 (RLS)
 
-du 19.04.2016 (version entrée en vigueur le 01.08.2018)
+du 19.04.2016 (version entrée en vigueur le 01.01.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -1497,7 +1497,7 @@ Arrête:
 
 ###### Art. 157 Enseignement par demi-classe (art. 51)
 
-<sup>1</sup> Les directions d'établissement ont jusqu'au 1<sup>er</sup> août 2018 pour organiser l'enseignement tel que le prescrit l'article 51.
+<sup>1</sup> Les directions d'établissement ont jusqu'au 1<sup>er</sup> août 2019 pour organiser l'enseignement des activités créatrices et de l'économie familiale tel que le prescrit l'article 51 al. 1.
 
 ###### Art. 158 Abrogations
 
@@ -1537,6 +1537,7 @@ Arrête:
 | 19.04.2016 | Art. 14 | introduit | 01.08.2018 | 2016_061 |
 | 19.04.2016 | Art. 15 | introduit | 01.08.2018 | 2016_061 |
 | 19.04.2016 | Art. 16 | introduit | 01.08.2018 | 2016_061 |
+| 18.12.2018 | Art. 157 al. 1 | modifié | 01.01.2019 | 2018_127 |
 
 # Tableau des modifications – Par article
 
@@ -1550,3 +1551,4 @@ Arrête:
 | Art. 14 | introduit | 19.04.2016 | 01.08.2018 | 2016_061 |
 | Art. 15 | introduit | 19.04.2016 | 01.08.2018 | 2016_061 |
 | Art. 16 | introduit | 19.04.2016 | 01.08.2018 | 2016_061 |
+| Art. 157 al. 1 | modifié | 18.12.2018 | 01.01.2019 | 2018_127 |
