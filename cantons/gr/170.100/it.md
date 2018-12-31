@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/50261/it"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/50262/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -1145,9 +1145,9 @@ Rimando AGS
 170.100-A1
 
 Allegato 1: art. 1 cpv. 2
-(Stato 1° gennaio 2018)
+(Stato 1° gennaio 2019)
 
-I comuni sono attribuiti ai circondari elettorali come segue 1:
+I comuni sono attribuiti ai circondari elettorali come segue1:
 Circondario elettorale
 Alvaschein
 Avers
@@ -1233,7 +1233,7 @@ Val Müstair
 
 Samnaun, Valsot
 Bonaduz, Domat/Ems, Rhäzüns
-Hinterrhein, Nufenen, Splügen, Sufers
+Rheinwald, Sufers
 Cama, Grono, Roveredo, San Vittore
 Breil/Brigels
 Safiental
