@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.1"
 title: "Gesetz über den Wald und den Schutz vor Naturereignissen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/26762/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/26769/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5816"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 921.1
 Gesetz über den Wald und den Schutz vor Naturereignissen
 (WSG)
-vom 02.03.1999 (Fassung in Kraft getreten am 01.01.2018)
+vom 02.03.1999 (Fassung in Kraft getreten am 01.01.2019)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 4. Oktober 1991 über den Wald (WaG)
@@ -22,11 +22,10 @@ auf Antrag dieser Behörde,
 
 beschliesst:
 1
-1.1
 
 Allgemeine Bestimmungen
-Zweck, Geltungsbereich und Begriffe
 
+1.1 Zweck, Geltungsbereich und Begriffe
 Art. 1
 Zweck, Ziele und Mittel
 1
@@ -34,7 +33,9 @@ Dieses Gesetz regelt den Vollzug der eidgenössischen Waldgesetzgebung,
 bezeichnet die Vollzugsbehörden und setzt deren Befugnisse fest.
 2
 Es soll ausserdem:
-a) eine optimale Bewirtschaftung des Waldes begünstigen;
+a) eine optimale Bewirtschaftung des Waldes begünstigen, damit dieser
+namentlich seine Schutz-, Nutz- und Wohlfahrtsfunktionen nachhaltig
+erfüllen kann;
 b) die Verwendung von einheimischem Holz fördern;
 c) eine den natürlichen Bedingungen und den Waldfunktionen angepasste
 Waldbehandlung gewährleisten.
@@ -44,8 +45,6 @@ a) für die Erhaltung und nachhaltige Bewirtschaftung des Waldes sowie
 die Erhaltung seiner Artenvielfalt;
 b) für die Ermittlung des Zustandes des Waldes und seiner Funktionen;
 c) für den Schutz vor Naturereignissen, in Zusammenarbeit mit den übrigen betroffenen Dienststellen und Organen;
-d) in Zusammenarbeit mit anderen Organen für die Information, die
-Berufsausbildung und die Beratung.
 
 1
 
@@ -53,24 +52,29 @@ Berufsausbildung und die Beratung.
 
 Wald und Schutz vor Naturereignissen – G
 
+d)
+
+in Zusammenarbeit mit anderen Organen für die Information, die
+Berufsausbildung und die Beratung.
+
 Art. 2
 Geltungsbereich
 1
 Dieses Gesetz gilt für alle Wälder des Kantons.
 2
-Es ist zudem auf alle Ereignisse anwendbar, die ein Naturereignis im Sinne der Waldgesetzgebung des Bundes darstellen.
+Es ist zudem auf alle Ereignisse anwendbar, die ein Naturereignis im Sinne
+der Waldgesetzgebung des Bundes darstellen.
 Art. 3
 Begriff des Waldes
 1
-Eine Bestockung gilt als Wald, wenn sie 800 m² gross und mindestens 12
-m breit ist und wenn die Einwuchsfläche mindestens 20 Jahre alt ist; ein
-Waldsaum von 2 m Breite wird berücksichtigt.
+Eine Bestockung gilt als Wald, wenn sie 800 m² gross und mindestens 12 m
+breit ist und wenn die Einwuchsfläche mindestens 20 Jahre alt ist; ein Waldsaum von 2 m Breite wird berücksichtigt.
 Art. 4
 Öffentlicher Wald, Staatswald, Privatwald
 1
 Es gelten:
-a) als öffentlicher Wald: die Wälder, die dem Bund, dem Staat, den öffentlichen Anstalten mit eigener Rechtspersönlichkeit, den Gemeinden
-und den übrigen öffentlich-rechtlichen Körperschaften gehören;
+a) als öffentlicher Wald: die Wälder, die dem Bund, dem Staat, den öffentlichen Anstalten mit eigener Rechtspersönlichkeit, den Gemeinden und
+den übrigen öffentlich-rechtlichen Körperschaften gehören;
 b) als Staatswald: die Wälder, die dem Staat gehören;
 c) als Privatwald: die Wälder, die natürlichen oder juristischen Personen
 des Privatrechts gehören.
@@ -83,22 +87,11 @@ Behörden
 Art. 5
 Staatsrat
 1
-Der Staatsrat übt die Oberaufsicht über die in diesem Gesetz geregelten
-Bereiche aus.
+Der Staatsrat übt die Oberaufsicht über die in diesem Gesetz geregelten Bereiche aus.
 2
 Er erlässt die Ausführungsbestimmungen.
 3
 Er trifft alle zweckdienlichen Massnahmen zur Gewährleistung der interkantonalen Zusammenarbeit, insbesondere durch den Abschluss von Vereinbarungen.
-Art. 6
-Direktion und Amt
-1
-Die Direktion, die für den Wald und die Schutzmassnahmen gegen Naturkatastrophen zuständig ist 1) (die Direktion), vollzieht dieses Gesetz über ihr
-Amt für Wald, Wild und Fischerei (Amt).
-2
-Zusätzlich zu den Aufgaben, die ihm durch dieses Gesetz übertragen werden, erbringt das Amt die von der Direktion festgelegten Leistungen.
-1)
-
-Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
 
 2
 
@@ -106,6 +99,22 @@ Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
 
 Wald und Schutz vor Naturereignissen – G
 
+Art. 6
+Direktion und Amt
+1
+Die Direktion, die für den Wald und die Massnahmen gegen Naturereignisse zuständig ist 1) (die Direktion), vollzieht dieses Gesetz über ihr für diese
+Bereiche zuständiges Amt 2) (das Amt).
+2
+Zusätzlich zu den Aufgaben, die ihm durch dieses Gesetz übertragen werden, erbringt das Amt die von der Direktion festgelegten Leistungen.
+Art. 6a
+Konsultativkommission für den Wald
+1
+Es wird eine Konsultativkommission für den Wald (die Kommission) eingesetzt. Ihr gehören 9 bis 15 Mitgliedern an, welche die betroffenen Kreise vertreten.
+2
+Die Kommission nimmt Stellung zu Fragen allgemeiner Tragweite zur
+Waldpolitik, insbesondere zur Kontrolle der Umsetzung der Waldrichtplanung (Art. 51a) und zu Gesetzgebungsprojekten, die in ihre Zuständigkeit fallen.
+3
+Sie ist der Direktion administrativ zugewiesen und wird von der betreffenden Direktionsvorsteherin oder dem betreffenden Direktionsvorsteher präsidiert.
 1.2.2
 
 Forstorganisation
@@ -118,36 +127,19 @@ zentralen Forstverwaltung, den Forstkreisen und den Forstrevieren zusammen.
 2
 Es wird von der Vorsteherin oder vom Vorsteher des Amtes geleitet.
 3
-In seiner internen Organisation sorgt das Amt für eine angemessene Koordination der Waldbewirtschaftung mit der Verhütung von Naturgefahren,
-dem Schutz der wild lebenden Tiere und der Fischerei.
+In seiner internen Organisation sorgt das Amt für eine angemessene Koordination der Waldbewirtschaftung mit der Verhütung von Naturgefahren, dem
+Schutz der wild lebenden Tiere und der Fischerei.
 4
 Es wird nach betriebswirtschaftlichen Grundsätzen geführt.
 Art. 8
 Zentrale Forstverwaltung
 1
 Die zentrale Forstverwaltung bildet den Stab der Vorsteherin oder des Vorstehers des Amtes. Sie gewährleistet die Koordination der Aktivitäten innerhalb des Amtes und mit den übrigen betroffenen Bereichen sowie die Bereitstellung der erforderlichen Arbeitsinstrumente.
-Art. 9
-Forstkreise
-1
-Das Kantonsgebiet ist in Forstkreise unterteilt, deren Anzahl und Grösse
-der Staatsrat festsetzt.
-2
-Jeder Forstkreis wird von einer Kreisforstingenieurin oder einem Kreisforstingenieur geleitet.
-3
-Die Kreisforstingenieurin oder der Kreisforstingenieur leitet die forstlichen
-Angelegenheiten des Kreises in Zusammenarbeit mit den betroffenen Behörden. Sie oder er kann mit besonderen Aufgaben beauftragt werden.
-Art. 10
-Forstreviere und Revierkörperschaften – Reviere
-1
-Die Forstkreise sind in Reviere unterteilt.
-2
-Sie werden so abgegrenzt, dass sie rationelle Betriebseinheiten für die zum
-Revier gehörenden öffentlichen Wälder bilden.
-3
-Die Grenzen der Reviere und der Betriebseinheiten werden in gegenseitigem Einvernehmen zwischen dem Amt und den Eigentümerinnen und
-Eigentümern der betreffenden öffentlichen Wälder festgelegt. Gegebenenfalls entscheidet die Direktion.
-4
-Jedes Revier wird der Verantwortung einer Revierförsterin oder eines Revierförsters unterstellt.
+1)
+2)
+
+Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
+Heute: Amt für Wald und Natur.
 
 3
 
@@ -155,26 +147,58 @@ Jedes Revier wird der Verantwortung einer Revierförsterin oder eines Revierför
 
 Wald und Schutz vor Naturereignissen – G
 
-Art. 11
-Forstreviere und Revierkörperschaften – Revierkörperschaft
+Art. 9
+Forstkreise
 1
-Jedes Revier bildet gleichzeitig eine Revierkörperschaft.
+Das Kantonsgebiet ist in Forstkreise unterteilt, deren Anzahl und Grösse der
+Staatsrat festsetzt.
+2
+Jeder Forstkreis wird von einer Forstkreisleiterin oder einem Forstkreisleiter
+geleitet.
+3
+Die Forstkreisleiterin oder der Forstkreisleiter leitet die forstlichen Angelegenheiten des Kreises in Zusammenarbeit mit den betroffenen Behörden. Sie
+oder er kann mit besonderen Aufgaben beauftragt werden.
+Art. 10
+Forstreviere und Betriebseinheiten – Forstreviere
+1
+Die Forstkreise sind in Forstreviere (die Reviere) unterteilt.
+2
+Die Grenzen der Reviere werden vom Amt festgelegt. Soweit möglich berücksichtigt es die Grenzen der Betriebseinheiten. Ein Revier kann das ganze
+Gebiet oder einen Teil des Gebiets einer oder mehrerer Betriebseinheiten abdecken.
+3
+Die hoheitlichen Aufgaben werden aufgrund der territorialen Organisation
+oder nach Kompetenzbereich zwischen einer oder einem oder mehreren Revierförsterinnen oder Revierförstern aufgeteilt.
+4
+…
+Art. 11
+Forstreviere und Betriebseinheiten – Betriebseinheiten
+1
+Die Eigentümerinnen und Eigentümer von öffentlichen Wäldern organisieren sich in rationellen Betriebseinheiten. Die Grenzen der Betriebseinheiten
+werden in gegenseitigem Einvernehmen zwischen den Eigentümerinnen und
+Eigentümern der öffentlichen Wälder und dem Amt festgelegt. Gegebenenfalls entscheidet die Direktion.
 2
 Die Eigentümerinnen und Eigentümer der öffentlichen Wälder, die eine
-Betriebseinheit bilden, geben sich die geeignete rechtliche Organisation.
-Der Staatsrat erlässt Mindestvorschriften und regelt die Beteiligung des
-Staates an den Kosten der von der Körperschaft wahrgenommenen Aufgaben, für die der Kanton aufgrund der Bundesgesetzgebung zuständig ist.
+Betriebseinheit bilden, geben sich eine geeignete rechtliche Organisation. Der
+Staatsrat erlässt Mindestvorschriften und regelt die Beteiligung des Staates an
+den Kosten der von der Betriebseinheit wahrgenommenen Aufgaben, für die
+aufgrund der Bundesgesetzgebung der Kanton zuständig ist.
 3
-Sobald die Revierkörperschaft gegründet ist, unterstützt sie die Integration
-der Eigentümerinnen und Eigentümer von Privatwäldern.
+Die Betriebseinheit fördert die Aufnahme von Privatwaldeigentümerinnen
+und -eigentümern.
+
+4
+
+921.1
+
+Wald und Schutz vor Naturereignissen – G
+
 Art. 12
 
-Forstreviere und Revierkörperschaften – Revierförsterin oder
-Revierförster
+Forstreviere und Betriebseinheiten – Revierförsterin oder Revierförster
 1
-Die Revierförsterinnen und -förster werden vom Staat, von einem anderen
-Eigentümer von öffentlichem Wald oder von einer Revierkörperschaft angestellt. In ihrer Funktion als Revierförsterinnen und -förster sind sie der
-Kreisforstingenieurin oder dem Kreisforstingenieur unterstellt.
+Die Revierförsterinnen und -förster werden vom Staat, von einer anderen
+Eigentümerin einem anderen Eigentümer von öffentlichem Wald oder von einer Betriebseinheit angestellt. In ihrer Funktion als Revierförsterinnen und
+-förster sind sie der Leiterin oder dem Leiter des Forstkreises unterstellt.
 1.2.3
 
 Verschiedene Bestimmungen
@@ -182,39 +206,42 @@ Verschiedene Bestimmungen
 Art. 13
 Forstliche Bodenverbesserungen
 1
-Die Organisation von forstlichen Bodenverbesserungsunternehmen und
--arbeiten wird durch die Gesetzgebung über die Bodenverbesserungen geregelt.
+Die Organisation von forstlichen Bodenverbesserungsunternehmen und arbeiten wird durch die Gesetzgebung über die Bodenverbesserungen geregelt.
 Art. 14
 Übertragung von Aufgaben
 1
 Der Staat kann Aufgaben im Zusammenhang mit den Zielsetzungen dieses
 Gesetzes Dritten übertragen.
 2
-Er kann insbesondere Vereinigungen von kantonaler oder regionaler Bedeutung, Forstbetriebe, die Holzindustrie oder spezialisierte Büros mit Aufgaben im Hinblick auf die Beratung der Eigentümerinnen und Eigentümer,
-die Ausbildung, die Versuche und wissenschaftlichen Beobachtungen, die
-Öffentlichkeitsarbeit oder die Förderung der Wald- und Holzwirtschaft beauftragen.
+Er kann insbesondere Vereinigungen von kantonaler oder regionaler Bedeutung, Forstbetriebe, die Holzindustrie oder spezialisierte Büros mit Aufgaben
+im Hinblick auf die Beratung der Eigentümerinnen und Eigentümer, die Ausbildung, die Versuche und wissenschaftlichen Beobachtungen, die Öffentlichkeitsarbeit oder die Förderung der Wald- und Holzwirtschaft beauftragen.
 Art. 15
 Beseitigung rechtswidriger Zustände
 1
 Das Amt verlangt die Beseitigung rechtswidriger Zustände.
 2
 Die Direktion kann die Beseitigung von Amtes wegen anordnen.
+3
+Die Beseitigungskosten werden durch ein im Grundbuch eingetragenes gesetzliches Grundpfandrecht gesichert (Art. 73 EGZGB). Die Grundpfandgläubiger und -gläubigerinnen werden durch die Direktion vorgängig informiert.
+Art. 15a Finanzielle Sicherheiten
+1
+Um die Wahrnehmung der Pflichten in Zusammenhang mit der Anwendung
+dieses Gesetzes zu garantieren, kann das Amt Sicherheiten verlangen.
+2
+Im Ausführungsreglement werden die Bezugsmodalitäten geregelt.
+Art. 16
 
-4
+…
+
+5
 
 921.1
 
 Wald und Schutz vor Naturereignissen – G
-3
 
-Die Beseitigungskosten werden durch ein im Grundbuch eingetragenes gesetzliches Grundpfandrecht gesichert (Art. 73 EGZGB). Die Grundpfandgläubiger und -gläubigerinnen werden durch die Direktion vorgängig informiert.
-Art. 16
-2
+2 Schutz des Waldes vor Eingriffen des Menschen
 2.1
 
-…
-
-Schutz des Waldes vor Eingriffen des Menschen
 Rodung und Waldfeststellung
 
 Art. 17
@@ -226,29 +253,34 @@ Kriterien dem Amt übertragen.
 Art. 18
 Rodung – Verfahren
 1
-Das Gesuch um Rodungsbewilligung muss beim Amt eingereicht werden.
+Das Gesuch um Rodungsbewilligung muss gleichzeitig mit der Akte, die
+das massgebliche Verfahren lanciert, und während 30 Tagen öffentlich aufgelegt werden.
 2
-Das Amt veröffentlicht das Gesuch im Amtsblatt des Kantons Freiburg und
-legt es während einer im Ausführungsreglement festgesetzten Frist öffentlich auf.
-3
-Es holt zudem die Stellungnahme der interessierten Dienststellen und der
-betroffenen Gemeinde ein.
-4
 Jede Person, die ein schutzwürdiges Interesse nachweist, und jede andere
 Person, Organisation oder Behörde, die das Gesetz als beschwerdeberechtigt
-anerkennt, kann während der Auflage mit einer begründeten Eingabe Einsprache an das Amt erheben, das die Gesuchstellerin oder den Gesuchsteller
-informiert.
-5
+anerkennt, kann während der Auflage mit einer begründeten Eingabe bei der
+Behörde oder dem Organ, das mit der Veröffentlichung beauftragt ist, Einsprache erheben.
+3
+Die Stellungnahmen der interessierten Dienststellen und der betroffenen
+Gemeinde werden dem Dossier für die öffentliche Auflage beigelegt.
+4
 Die verfügende Behörde entscheidet über das Rodungsgesuch und die Einsprachen.
-6
-Das Ausführungsreglement setzt die Modalitäten fest, durch welche die
-Koordination der Verfahren gewährleistet werden muss.
-Art. 19
-Rodung – Ersatzabgabe
-1
-Das Ausführungsreglement regelt die Bezugsmodalitäten und die Verwendung der Ersatzabgabe nach Artikel 8 des Bundesgesetzes über den Wald.
-
 5
+In Ermangelung eines massgeblichen Verfahrens werden im Ausführungsreglement die Modalitäten für das Verfahren zur Erteilung der Rodungsbewilligung und diejenigen, welche die Koordination der Verfahren gewährleisten,
+festgelegt.
+6
+…
+Art. 19
+Rodung – Realersatz
+1
+Auf Antrag des Amts wird die Pflicht zum Realersatz nach Artikel 7 des
+Bundesgesetzes über den Wald für alle vom Rodungsersatz betroffenen Parzellen auf Kosten der begünstigten Person im Grundbuch angemerkt.
+2
+Ist die Ersatzmassnahme ergriffen worden, so lässt das Amt auf Verlangen
+der Eigentümerin oder des Eigentümers die Anmerkung im Grundbuch
+löschen.
+
+6
 
 921.1
 
@@ -270,31 +302,52 @@ Dieser Ausgleich wird für die Erhaltung der Freiburger Wälder verwendet.
 Die Mehrwertabgabe ist nicht geschuldet, wenn die erteilte Rodungsbewilligung mit einer Planungsmassnahme nach Artikel 113a Abs. 2 Bst. a des
 Raumplanungs- und Baugesetzes vom 2. Dezember 2008 verbunden ist.
 Art. 21
-Waldfeststellung – Zuständigkeit
+Waldfeststellung – Von Amtes wegen
 1
-Die Direktion stellt von Amtes wegen oder auf Antrag jeder Person, die ein
-schutzwürdiges Interesse nachweist, fest, ob ein Grundstück Wald ist.
+Die Direktion legt die statischen Waldgrenzen für das ganze Kantonsgebiet
+fest.
 2
-Ist die Waldfeststellung mit einem Rodungsgesuch verbunden, so ist die
-Behörde zuständig, die zur Bewilligung der Rodung befugt ist.
+Grundsätzlich legt sie diese Grenzen im Rahmen der amtlichen Vermessung, ihrer Aktualisierung oder im Rahmen einer Gesamtrevision oder Änderung des Ortsplans fest.
 Art. 22
-Waldfeststellung – Verfahren
+Waldfeststellung – Feststellung auf Antrag
 1
-Das für Rodungen geltende Verfahren ist sinngemäss anwendbar.
+Die Direktion stellt auf Antrag jeder Person, die ein schutzwürdiges Interesse nachweist, fest, ob ein Grundstück Wald ist.
 2
-Die Abgrenzung von Wald und Bauzonen zieht folgende Änderungen im
-Grundbuch nach sich: die Nachführung des Plans und die Eintragung einer
-Anmerkung auf dem Blatt des betreffenden Grundstücks.
+Ist die Waldfeststellung mit einem Rodungsgesuch verbunden, so ist die Behörde zuständig, die zur Bewilligung der Rodung befugt ist.
+3
+Die Festlegung der Waldgrenzen führt zu einer Aktualisierung des Nutzungsplans im Sinne der Raumplanungs- und Baugesetzgebung.
+Art. 22a Waldfeststellung – Verfahren
+1
+Das Amt legt die Feststellung im Amtsblatt des Kantons Freiburg während
+30 Tagen öffentlich auf.
+2
+Während der Auflage kann mit einer begründeten Eingabe beim Amt Einsprache erhoben werden. Die Einsprachebefugnis wird in Artikel 84 des
+Raumplanungs- und Baugesetzes vom 2. Dezember 2008 geregelt.
+3
+Die zuständige Behörde entscheidet über die Einsprachen und die Waldfeststellung. Die Form der Feststellungsverfügung wird im Ausführungsreglement präzisiert.
+4
+Die Kosten des Feststellungsverfahrens gehen gegebenenfalls zu Lasten der
+antragstellenden Person.
+7
+
+921.1
+
+Wald und Schutz vor Naturereignissen – G
+
+Art. 22b
+
+Waldfeststellung – Kataster der öffentlich-rechtlichen
+Eigentumsbeschränkungen
+1
+Die Festlegung der Waldgrenzen wird im Kataster der öffentlich-rechtlichen
+Eigentumsbeschränkungen aufgeführt.
 Art. 23
 Waldfeststellung – Vermarkung
 1
-Der Staatsrat bestimmt, in welchen Fällen die Vermarkung des Waldes ge fordert werden muss.
+Der Staatsrat bestimmt, in welchen Fällen die Vermarkung des Waldes gefordert werden muss.
 2
-Die Vermarkungskosten gehen zu Lasten der betreffenden Eigentümerinnen und Eigentümer.
-2.2
-
-Bauten und Anlagen
-
+Die Vermarkungskosten gehen zu Lasten der antragstellenden Person.
+2.2 Bauten und Anlagen
 Art. 24
 Bauten und Anlagen – forstlicher Natur
 1
@@ -302,13 +355,6 @@ Forstliche Bauten und Anlagen im Wald sind nur gestattet, wenn sie für die
 Nutzung des Waldes erforderlich sind.
 2
 Sie unterstehen der Zustimmung des Amtes.
-
-6
-
-921.1
-
-Wald und Schutz vor Naturereignissen – G
-
 Art. 25
 Bauten und Anlagen – nichtforstlicher Natur
 1
@@ -325,24 +371,34 @@ Die Errichtung von nichtforstlichen Bauten und Anlagen sowie ständige
 oder vorübergehende Ablagerungen im Abstand von weniger als 20 m vom
 Waldrand sind verboten.
 2
-Die für die Baubewilligung zuständige Behörde kann Ausnahmen bewilligen. Dabei werden die allfälligen Nachteile für die Nutzung des Waldes, die
-Sicherheit und Hygiene der Bauten und Anlagen und die Schutz- und Wohl fahrtsfunktion des Waldes berücksichtigt.
+Die für die Baubewilligung zuständige Behörde kann Ausnahmen bewilligen. Das Gesuch um Abweichung ist dem Baubewilligungsgesuch zusammen
+mit der vorgängigen Stellungnahme der betroffenen Waldeigentümerinnen
+oder -eigentümer beizulegen.
 3
-Die Abweichung vom Mindestabstand kann innerhalb der Grenzen des
-Bundesrechts davon abhängig gemacht werden, dass die begünstigte Person
-eine Erklärung unterzeichnet, wonach sie auf die Geltendmachung von
-Haftpflichtansprüchen für Schäden verzichtet, die durch das Umstürzen von
-Bäumen oder Teilen von Bäumen entstehen könnten. Dieser Verzicht wird
-im Grundbuch angemerkt.
-2.3
+Die Behörde berücksichtigt die allfälligen Nachteile für die Nutzung des
+Waldes, die Sicherheit und Hygiene der Bauten und Anlagen und die Schutzund Wohlfahrtsfunktion des Waldes.
 
-Betreten und Befahren des Waldes
+8
 
+921.1
+
+Wald und Schutz vor Naturereignissen – G
+
+Die Gewährung einer Abweichung vom Mindestabstand untersteht innerhalb der Grenzen des Bundesrechts den folgenden Bedingungen, die im
+Grundbuch vermerkt sind:
+a) Die Eigentümerin oder der Eigentümer des begünstigten Grundstücks
+unterzeichnet eine Erklärung, wonach sie oder er auf die Geltendmachung von Haftpflichtansprüchen für Schäden verzichtet, die durch das
+Umstürzen von Bäumen oder Teilen von Bäumen entstehen könnten.
+b) Die Eigentümerin oder der Eigentümer des begünstigten Grundstücks
+ist verpflichtet, die Unterhaltkosten des Waldrandabschnitts, der von
+der Abstandreduktion betroffen ist, vollständig oder teilweise zu tragen.
+4
+
+2.3 Betreten und Befahren des Waldes
 Art. 27
 Zugänglichkeit – Grundsatz
 1
-Das Betreten des Waldes ist innerhalb der gesetzlichen Grenzen
-gewährleistet.
+Das Betreten des Waldes ist innerhalb der gesetzlichen Grenzen gewährleistet.
 2
 Die Waldeigentümerinnen und -eigentümer dürfen den Zugang in keiner
 Weise einschränken. Die im Gesetz vorgesehenen Ausnahmen bleiben vorbehalten.
@@ -351,19 +407,10 @@ Der Staatsrat regelt die Einzelheiten.
 Art. 28
 Zugänglichkeit – Ausnahmen
 1
-Das Amt kann die Zugänglichkeit für bestimmte Waldgebiete aus den in
-Artikel 14 des Bundesgesetzes über den Wald aufgeführten Gründen
-einschränken.
+Das Amt kann die Zugänglichkeit für bestimmte Waldgebiete aus den in Artikel 14 des Bundesgesetzes über den Wald aufgeführten Gründen einschränken.
 2
 Der Staatsrat regelt die Durchführung von grossen Veranstaltungen im
 Wald.
-
-7
-
-921.1
-
-Wald und Schutz vor Naturereignissen – G
-
 Art. 29
 Verkehr – Motorfahrzeuge
 1
@@ -374,17 +421,23 @@ Bundesgesetz über den Wald geforderten Einrichtungen.
 Art. 30
 Verkehr – Fahrräder, andere Fahrzeuge, Reiten
 1
-Im Wald ist es abseits der Strassen und Fahrwege und ausserhalb der besonders gekennzeichneten Strecken verboten Rad zu fahren, mit anderen
-Fahrzeugen zu verkehren oder zu reiten.
-2.4
+Im Wald ist es abseits der Strassen und Fahrwege und ausserhalb der besonders gekennzeichneten Strecken verboten Rad zu fahren, mit anderen Fahrzeugen zu verkehren oder zu reiten.
 
-Schutz vor anderen Beeinträchtigungen
+9
 
+921.1
+
+Wald und Schutz vor Naturereignissen – G
+
+2.4 Schutz vor anderen Beeinträchtigungen
+Art. 30a Bodenbelastung
+1
+Wer eine forstliche Anlage erstellt oder den Wald bewirtschaftet ist verpflichtet, die Vorschriften der Bundesverordnung über Belastungen des Bodens einzuhalten.
 Art. 31
 Nachteilige Nutzungen und Anlagen
 1
 Wenn wichtige Gründe dies rechtfertigen, kann das Amt nachteilige Nutzungen und Anlagen, die keine Rodung darstellen, aber die Waldfunktionen
-gefährden oder beeinträchtigen, unter Auflagen und Bedingungen bewilli gen.
+gefährden oder beeinträchtigen, unter Auflagen und Bedingungen bewilligen.
 Art. 32
 Feuer im Wald
 1
@@ -396,8 +449,9 @@ Eigentümer jegliches Feuer in ihrem Wald verbieten.
 Art. 33
 Sauberkeit des Waldes – Grundsatz
 1
-Jedermann muss für die Sauberkeit des Waldes sorgen; insbesondere dürfen keine Abfälle oder Wracks, kein Material und keine Maschinen oder
-andere Gegenstände im Wald abgelagert werden, die den Wald beeinträchti gen können.
+Jedermann muss für die Sauberkeit des Waldes sorgen; insbesondere dürfen
+keine Abfälle oder Wracks, kein Material und keine Maschinen oder andere
+Gegenstände im Wald abgelagert werden, die den Wald beeinträchtigen können.
 2
 Eine Ausnahme bilden das Material, die Maschinen und die Gegenstände,
 die der Nutzung und dem Unterhalt des Waldes und der forstlichen Bauten
@@ -407,65 +461,71 @@ Die Gesetzgebung über die Abfallbewirtschaftung bleibt vorbehalten.
 Art. 34
 Sauberkeit des Waldes – Beseitigung gesetzwidriger Zustände
 1
-Die Gemeinden müssen für die Beseitigung rechtswidriger Zustände sorgen. Sie können die Beseitigung von Amtes wegen anordnen, auch wenn
-kein Reglement vorliegt.
+Die Gemeinden müssen für die Beseitigung rechtswidriger Zustände sorgen.
+Sie können die Beseitigung von Amtes wegen anordnen, auch wenn kein Reglement vorliegt.
+Art. 35
+Umweltgefährdende Stoffe
+1
+Das Amt ist für die Erteilung von Bewilligungen für die Verwendung umweltgefährdender Stoffe im Wald zuständig.
 
-8
+10
 
 921.1
 
 Wald und Schutz vor Naturereignissen – G
 
-Art. 35
-Umweltgefährdende Stoffe
-1
-Das Amt ist für die Erteilung von Bewilligungen für die Verwendung umweltgefährdender Stoffe im Wald zuständig.
-3
-
-Schutz vor Naturereignissen
-
+3 Schutz vor Naturereignissen
 Art. 36
 Grundsatz
 1
-Der Staat sorgt für die Verbesserung und Erhaltung der Schutzfunktion des
-Waldes in den Gewässereinzugsgebieten sowie für den forstlichen Bachver bau.
+Der Staat sorgt mit geeigneten Massnahmen für die Verbesserung und Erhaltung der Schutzfunktion des Waldes sowie für die Sicherheit der Menschen und erheblicher Sachwerte.
 2
 Bei Naturereignissen streckt der Staat die für erste Sofortmassnahmen erforderlichen finanziellen Mittel vor.
 Art. 37
 Vorbeugende Massnahmen
 1
-Der Staat legt die Politik zur Bekämpfung der Naturgefahren fest. Er
-gewährleistet die Koordination der einschlägigen Massnahmen. Er verfügt
-zu diesem Zweck über die Naturgefahrenkommission.
+Der Staat legt die Politik zur Verhütung von Naturgefahren fest. Er
+gewährleistet die Koordination der einschlägigen Massnahmen. Er verfügt zu
+diesem Zweck über die Naturgefahrenkommission.
 2
-Das Amt beteiligt sich am Vollzug dieser Massnahmen. Es erstellt und koordiniert den Naturgefahrenkataster. Es wirkt bei der Erstellung der Gefah renkarten nach geografischen Kriterien, insbesondere nach Gewässereinzugsgebieten mit.
+Das Amt beteiligt sich am Vollzug dieser Massnahmen. Es erstellt und koordiniert den Naturgefahrenkataster. Es wirkt bei der Erstellung und der
+Nachführung der Naturgefahrenkarten mit.
 3
-Der kantonale Richtplan im Bereich der Raumplanung setzt die Grundsät ze sowie die passiven vorbeugenden Massnahmen und die passiven Schutzmassnahmen gegen Naturgefahren fest, die auf der Ebene der Ortsplanung
-umzusetzen sind.
+Der kantonale Richtplan im Bereich der Raumplanung setzt die Grundsätze
+sowie die passiven vorbeugenden Massnahmen und die passiven Schutzmassnahmen gegen Naturgefahren fest, die auf der Ebene der Ortsplanung umzusetzen sind.
 Art. 38
 Aufgaben der Gemeinden
 1
-Bei der Raumplanung und der Ausführung von geländebezogenen Tätigkeiten berücksichtigen die Gemeinden die bestehenden Unterlagen in Bezug
-auf die Naturgefahren, insbesondere die Gefahrenkarten. Sie ziehen die zuständigen kantonalen Organe und Dienststellen zu ihren Arbeiten bei. Das
-Bau- und Raumplanungsamt koordiniert diese Massnahmen.
+Bei der Raumplanung und der Ausführung von geländebezogenen Tätigkeiten berücksichtigen die Gemeinden die bestehenden Unterlagen in Bezug auf
+die Naturgefahren, insbesondere die Gefahrenkarten. Sie ziehen die zuständigen kantonalen Organe und Dienststellen zu ihren Arbeiten bei. Das Bauund Raumplanungsamt koordiniert diese Massnahmen.
 2
-Die Gemeinden ergreifen die notwendigen Aktivmassnahmen, um Menschen und erhebliche Sachwerte in bebauten Gebieten vor Naturgefahren zu
-schützen. Das Amt kontrolliert und koordiniert die Ausführung dieser Aufgaben.
+Die Gemeinden ergreifen die geeigneten Massnahmen, um Menschen und
+erhebliche Sachwerte in bebauten Gebieten vor Naturgefahren zu schützen.
+3
+Grundsätzlich übernimmt die betreffende Gemeinde die Kosten für diese
+Massnahmen; sie kann von den Drittpersonen, die einen besonderen Vorteil
+daraus ziehen, eine Beteiligung verlangen. Bei Fällen, die nicht der Gesetzgebung über die Bodenverbesserungen unterstehen, gelten die Artikel 102 und
+103 des Raumplanungs- und Baugesetzes vom 2. Dezember 2008 sinngemäss.
+4
+Bei unmittelbar drohender Gefahr können die Gemeinden Massnahmen ergreifen, um das Zugangsrecht zu beschränken.
+5
+Das Amt kontrolliert und koordiniert die Ausführung dieser Aufgaben.
 
-9
+11
 
 921.1
 
 Wald und Schutz vor Naturereignissen – G
 
+Die Kantons- und Gemeindebehörden haben Zutritt zu Grundstücken Dritter, um Anlagen zum Schutz vor Naturgefahren zu kontrollieren und zu unterhalten und um geeignete Massnahmen gegen Naturgefahren zu ergreifen.
+Wenn nötig können sie die Intervention der Oberamtsperson anfordern.
+6
+
 4
 
 Pflege und Nutzung des Waldes
 
-4.1
-
-Bewirtschaftung des Waldes
-
+4.1 Bewirtschaftung des Waldes
 Art. 39
 Privatwald
 1
@@ -481,39 +541,41 @@ Art. 41
 Besondere Vorschriften
 1
 Wo die Schutzfunktion es erfordert, kann der Staatsrat besondere Bewirtschaftungsvorschriften erlassen, namentlich um eine minimale Pflege sicherzustellen.
+Er kann Zeiten und Zonen festlegen, in denen die Holznutzung verboten ist.
+Er kann zudem Ausnahmen vom Kahlschlagverbot vorsehen, um besondere
+waldbauliche Arbeiten zu ermöglichen.
 2
-Er kann Zeiten und Zonen festlegen, in denen die Holznutzung verboten
-ist.
 3
-Er kann zudem Ausnahmen vom Kahlschlagverbot vorsehen, um besondere waldbauliche Arbeiten zu ermöglichen.
+
 Art. 42
 Waldreservate
 1
-Der Staat kann Waldreservate ausscheiden. Zu diesem Zweck arbeitet er
-mit den betroffenen Waldeigentümerinnen und -eigentümern zusammen.
+Der Staat kann Waldreservate ausscheiden. Zu diesem Zweck arbeitet er mit
+den betroffenen Waldeigentümerinnen und -eigentümern zusammen.
 2
-Die Waldreservate haben den Zweck, die Erhaltung der Artenvielfalt, insbesondere der seltenen Pflanzengesellschaften und der bedrohten Pflanzenund Tierarten, zu gewährleisten, die besonderen Bewirtschaftungsformen zu
-erhalten und das charakteristische Landschaftsbild zu schonen.
+Die Waldreservate haben den Zweck, die Erhaltung der Artenvielfalt, insbesondere der seltenen Pflanzengesellschaften und der bedrohten Pflanzen- und
+Tierarten, zu gewährleisten, die besonderen Bewirtschaftungsformen zu erhalten und das charakteristische Landschaftsbild zu schonen.
 3
 Der Staatsrat scheidet die Waldreservate auf Antrag des Amtes aus und ergreift die erforderlichen Schutzmassnahmen.
-Art. 43
-Fällen von Bäumen im Wald
-1
-Die privaten Eigentümerinnen und Eigentümer brauchen für ihren üblichen Eigenbedarf keine Schlagbewilligung.
 
-10
+12
 
 921.1
 
 Wald und Schutz vor Naturereignissen – G
-2
 
+Art. 43
+Fällen von Bäumen im Wald
+1
+Die privaten Eigentümerinnen und Eigentümer brauchen für ihren üblichen
+Eigenbedarf keine Schlagbewilligung.
+2
 Die Schlagbewilligung kann insbesondere verweigert werden, wenn dies
 aus phytosanitarischen oder waldbaulichen Gründen, zur Erhaltung angrenzender Bestände oder zum Schutz vor Naturgefahren erforderlich ist, oder
 wenn frühere Bewilligungsbedingungen nicht eingehalten wurden. Der Absatz 1 bleibt vorbehalten.
 3
-Für die Erteilung der Bewilligung ist das Amt zuständig, das für die Anzeichnung der zu fällenden Bäume sorgt. Verfügt eine Bewirtschaftungseinheit über das notwendige qualifizierte Personal, so überträgt ihr das Amt
-diese Aufgabe. Der Staatsrat regelt die Einzelheiten.
+Für die Erteilung der Bewilligung ist das Amt zuständig, das für die Anzeichnung der zu fällenden Bäume sorgt. Verfügt eine Betriebseinheit über
+das notwendige qualifizierte Personal, so überträgt ihr das Amt diese Aufgabe. Der Staatsrat regelt die Einzelheiten.
 Art. 44
 Forstliches Vermehrungsgut
 1
@@ -538,125 +600,133 @@ Forstliche Planung
 Art. 46
 Zweck und Elemente
 1
-Die forstliche Planung hat zum Zweck, die Entwicklungs- und Bewirtschaftungsziele festzusetzen, den raumplanerischen Massnahmen Rechnung
-zu tragen und die Koordination mit anderen vom Wald betroffenen Bereichen zu regeln.
+Die forstliche Planung hat zum Zweck, die Entwicklungs- und Bewirtschaftungsziele festzusetzen, den raumplanerischen Massnahmen Rechnung zu tragen und die Koordination mit anderen vom Wald betroffenen Bereichen zu
+regeln.
 2
 Sie umfasst:
 a) die Planungsgrundlagen;
-b) den regionalen Waldentwicklungsplan;
-c) den Betriebsplan.
-3
-Die Waldeigentümerinnen und -eigentümer und die betroffenen Betriebe
-und Vereinigungen sind gehalten, die für die Grundlagenerhebungen erforderlichen Auskünfte zu erteilen und gegebenenfalls Untersuchungen und
-Aufnahmen im Gelände zu dulden.
-11
-
-921.1
-
-Wald und Schutz vor Naturereignissen – G
-
-Art. 47
-Planungsgrundlagen
-1
-Die Planungsgrundlagen umfassen die für die forstliche Planung notwendigen Informationen und Studien. Sie betreffen insbesondere die Standortbedingungen, die Waldfunktionen, die Naturgefahren und die Angaben in Bezug auf den Naturschutz.
-2
-Sie werden vom Amt erstellt und nachgeführt.
-Art. 48
-Regionaler Waldentwicklungsplan – Zweck und Inhalt
-1
-Der regionale Waldentwicklungsplan hat zum Zweck, das Fortbestehen aller Waldfunktionen zu gewährleisten und die Koordination mit der Raum planung und den übrigen betroffenen Bereichen sicherzustellen.
-2
-Er beschreibt die wichtigsten Ziele der Walderhaltung und -entwicklung,
-die Methoden und Rahmenbedingungen der Nutzung, die Kontrollkriterien
-für die nachhaltige Entwicklung, die näheren Informationen über die Waldflächen besonderer Art, die Koordination der Projekte, die Interessen und
-die Beilegung von Streitigkeiten.
-Art. 49
-Regionaler Waldentwicklungsplan – Erstellung
-1
-Der Entwurf des regionalen Waldentwicklungsplans wird vom Amt erstellt.
-2
-Die Eigentümerinnen und Eigentümer, die Vertreterinnen und Vertreter
-anderer interessierter Kreise und die Bevölkerung werden beigezogen.
-Art. 50
-Regionaler Waldentwicklungsplan – Genehmigungsverfahren
-1
-Der Entwurf des Plans wird vorgängig von den betroffenen Dienststellen
-des Staates geprüft.
-2
-Der Entwurf des Plans wird während einer zweimonatigen Vernehmlas sung beim Amt, beim Oberamt und bei den Gemeinden aufgelegt; die Ver nehmlassungsfrist wird im Amtsblatt bekannt gegeben. Das Ausführungsreglement regelt die Einzelheiten dieser Vernehmlassung.
-3
-Während der Vernehmlassung kann jede interessierte Person beim
-Gemeinderat, beim Oberamt oder beim Amt schriftlich begründete Bemer kungen und Vorschläge einreichen.
-4
-Nach der Vernehmlassung erstellt das Amt den endgültigen Entwurf des
-regionalen Waldentwicklungsplans und unterbreitet ihn, sofern wesentliche
-Änderungen vorgenommen wurden, den Gemeinderäten, die zuhanden des
-Staatsrates Stellung nehmen.
-
-12
-
-921.1
-
-Wald und Schutz vor Naturereignissen – G
-
-Art. 51
-
-Regionaler Waldentwicklungsplan – Genehmigung und Wirkung
-1
-Der Staatsrat genehmigt den regionalen Waldentwicklungsplan.
-2
-Der Waldentwicklungsplan ist für die Kantons- und Gemeindebehörden
-verbindlich.
-Art. 52
-Regionaler Waldentwicklungsplan – Änderung
-1
-Der regionale Waldentwicklungsplan wird angepasst, sobald es die Um stände erfordern. Er wird mindestens alle 25 Jahre überprüft.
-Art. 53
-Betriebsplan – Zweck und Inhalt
-1
-Der Betriebsplan hat zum Zweck, die Handlungsmöglichkeiten und den
-Handlungsspielraum des Forstbetriebs zu definieren und dessen Führung zu
-gewährleisten.
-2
-Er legt die Bewirtschaftungsziele, die Massnahmen und die erforderlichen
-Kontrollkriterien fest.
-Art. 54
-Betriebsplan – Erstellung
-1
-Für alle öffentlichen Wälder wird ein Betriebsplan erstellt. Der Staatsrat
-kann für kleine Flächen Ausnahmen vorsehen.
-2
-Wenn ein überwiegendes öffentliches Interesse dies erfordert, kann ein
-Betriebsplan für die Privatwälder erstellt werden.
-3
-Alle Eigentümerinnen und Eigentümer von Privatwald können um die Erstellung eines Betriebsplans ersuchen.
-4
-Der Entwurf des Betriebsplans wird vom Amt und von der Eigentümerin
-oder vom Eigentümer erstellt. Wird die Zusammenarbeit verweigert, so erstellt das Amt den Plan allein.
-Art. 55
-Betriebsplan – Genehmigungsverfahren
-1
-Die Direktion genehmigt den Betriebsplan nach Anhören der Eigentümerin
-oder des Eigentümers.
-2
-Die Waldeigentümerin oder der Waldeigentümer übernimmt einen Teil der
-Kosten für die Erstellung des Betriebsplans. Diese Beteiligung kann herabgesetzt werden, wenn der Wald ein überwiegendes öffentliches Interesse
-aufweist.
-Art. 56
-Betriebsplan – Wirkung
-1
-Die Massnahmen, die im öffentlichen Interesse liegen, sind für die Waldei gentümerinnen und -eigentümer verbindlich.
+b) die Waldrichtplanung;
+c) die Betriebspläne.
 13
 
 921.1
 
 Wald und Schutz vor Naturereignissen – G
 
+Die Waldeigentümerinnen und -eigentümer und die betroffenen Betriebe
+und Vereinigungen sind gehalten, die für die Grundlagenerhebungen erforderlichen Auskünfte zu erteilen und gegebenenfalls Untersuchungen und
+Aufnahmen im Gelände zu dulden.
+3
+
+Art. 47
+Planungsgrundlagen
+1
+Die Planungsgrundlagen umfassen die für die forstliche Planung notwendigen Informationen und Studien. Sie betreffen insbesondere die Standortbedingungen, die Waldfunktionen, die Erschliessung, die Naturgefahren und
+die Angaben in Bezug auf den Naturschutz.
+2
+Sie werden vom Amt erstellt und nachgeführt.
+Art. 48
+Waldrichtplanung – Zweck und Inhalt
+1
+Die Waldrichtplanung hat zum Zweck, das Fortbestehen aller Waldfunktionen zu gewährleisten und die Koordination mit der Raumplanung und den
+übrigen betroffenen Bereichen sicherzustellen.
+2
+Sie beschreibt die wichtigsten Ziele der Walderhaltung und -entwicklung,
+die Methoden und Rahmenbedingungen der Nutzung, die Kontrollkriterien
+für die nachhaltige Entwicklung, die näheren Informationen über die Waldflächen besonderer Art, die Koordination der Projekte, die Interessen und die
+Beilegung von Streitigkeiten.
+Art. 49
+Waldrichtplanung – Erstellung
+1
+Der Entwurf der Waldrichtplanung wird vom Amt erstellt.
+2
+Die Eigentümerinnen und Eigentümer, die Vertreterinnen und Vertreter
+anderer interessierter Kreise und die Bevölkerung werden beigezogen.
+Art. 50
+Waldrichtplanung – Genehmigungsverfahren
+1
+Der Entwurf der Waldrichtplanung wird vorgängig von den betroffenen
+Dienststellen des Staates geprüft.
+2
+Der Entwurf der Waldrichtplanung wird während einer dreimonatigen Vernehmlassung beim Amt, beim Oberamt und bei den Gemeinden aufgelegt;
+die Vernehmlassungsfrist wird im Amtsblatt bekannt gegeben. Das Ausführungsreglement regelt die Einzelheiten dieser Vernehmlassung.
+3
+Während der Vernehmlassung kann jede interessierte Person beim Gemeinderat, beim Oberamt oder beim Amt schriftlich begründete Bemerkungen und
+Vorschläge einreichen.
+4
+Nach der Vernehmlassung erstellt das Amt den endgültigen Entwurf der
+Waldrichtplanung.
+
+14
+
+921.1
+
+Wald und Schutz vor Naturereignissen – G
+
+Art. 51
+Waldrichtplanung – Genehmigung und Wirkung
+1
+Der Staatsrat genehmigt die Waldrichtplanung.
+2
+Die Waldrichtplanung ist für die Kantons- und Gemeindebehörden verbindlich.
+Art. 51a Waldrichtplanung – Kontrolle der Umsetzung
+1
+Die Kommission ist mit der Kontrolle der Umsetzung der Waldrichtplanung
+beauftragt.
+Art. 52
+Waldrichtplanung – Änderung
+1
+Die Waldrichtplanung wird angepasst, sobald es die Umstände erfordern.
+Sie wird mindestens alle 25 Jahre überprüft.
+Art. 53
+Betriebsplan – Zweck und Inhalt
+1
+Der Betriebsplan hat zum Zweck, die Handlungsmöglichkeiten und den
+Handlungsspielraum der Betriebseinheit zu definieren und deren Führung zu
+gewährleisten.
+2
+Er legt die Bewirtschaftungsziele, die Massnahmen und die erforderlichen
+Kontrollkriterien fest.
+3
+Er berücksichtigt die Ziele der Waldrichtplanung.
+Art. 54
+Betriebsplan – Erstellung
+1
+Die Eigentümerin oder der Eigentümer von öffentlichem Wald erstellt einen
+Betriebsplan für ihren oder seinen Wald. Der Staatsrat kann für kleine Flächen Ausnahmen vorsehen.
+2
+Alle Eigentümerinnen und Eigentümer von Privatwald können einen
+Betriebsplan erstellen.
+3
+Wenn ein überwiegendes öffentliches Interesse dies erfordert, kann das Amt
+einen Betriebsplan für die Privatwälder erstellen.
+4
+…
+Art. 55
+Betriebsplan – Genehmigungsverfahren
+1
+Das Amt genehmigt den Betriebsplan, nachdem es namentlich seine Vereinbarkeit mit den Zielen der Waldrichtplanung überprüft hat.
+2
+Die betreffende Waldeigentümerin oder der betreffende Waldeigentümer
+trägt die Kosten für die Erstellung des Betriebsplans. Das Amt beteiligt sich
+entsprechend dem öffentlichen Interesse des Betriebsplans an diesen Kosten.
+Es trägt die gesamten Kosten für die Erstellung des Betriebsplans im Falle
+von Artikel 54 Abs. 3.
+15
+
+921.1
+
+Wald und Schutz vor Naturereignissen – G
+
+Art. 56
+Betriebsplan – Wirkung
+1
+Die Massnahmen, die im öffentlichen Interesse liegen, sind für die Waldeigentümerinnen und -eigentümer verbindlich.
 Art. 57
 Betriebsplan – Änderung
 1
-Der Betriebsplan wird angepasst, sobald es die Umstände erfordern. Er
-wird mindestens alle 25 Jahre überprüft.
+Der Betriebsplan wird angepasst, sobald es die Umstände erfordern. Er wird
+mindestens alle 15 Jahre überprüft.
 4.3
 
 Verhütung und Behebung von Waldschäden
@@ -664,12 +734,38 @@ Verhütung und Behebung von Waldschäden
 Art. 58
 Massnahmen und Aufsicht
 1
-Das Amt ergreift die in der Bundesgesetzgebung vorgesehenen Massnahmen zur Verhütung und Behebung von Waldschäden. Werden die Massnahmen nicht ausgeführt, so kann es die Ausführung von Amtes wegen anord nen.
+Das Amt ergreift die in der Bundesgesetzgebung vorgesehenen Massnahmen zur Verhütung und Behebung von Schäden, die durch Naturereignisse
+oder Schadorganismen verursacht werden und die den Wald in seinen Funktionen erheblich gefährden können. Es kann die Ausführung dieser Massnahmen gegebenenfalls von Amtes wegen anordnen.
 2
-Das Amt und die Eigentümerinnen und Eigentümer überwachen den Gesundheitszustand des Waldes und das Auftreten von schädlichen Organismen wie Schädlingen oder Krankheiten.
+Das Amt und die Eigentümerinnen und Eigentümer überwachen:
+a) im Wald den Gesundheitszustand der Bestände und das Auftreten von
+schädlichen Organismen wie Schädlingen oder Krankheiten;
+b) ausserhalb der Wälder das Auftreten von für die Wälder besonders gefährlichen Organismen.
 3
 Die Waldeigentümerinnen und -eigentümer müssen die geeigneten Massnahmen treffen, um die Ausbreitung schädlicher Organismen zu verhindern,
 sofern die Erhaltung und die Stabilität der Waldbestände gefährdet sind.
+4
+Besitzerinnen und Besitzer von Pflanzen und weiteren Gegenständen im
+Sinne von Artikel 27a Abs. 3 des Bundesgesetzes über den Wald sind verpflichtet, die in der Bundesgesetzgebung vorgeschriebenen Massnahmen zu
+treffen.
+5
+Taucht ein für die Wälder besonders gefährlicher Schadorganismus auf, so
+präzisiert die Direktion wenn nötig in einer Verordnung die Bekämpfungsmassnahmen, die Durchführungsbefugnisse und die Finanzierung.
+6
+Die Kosten für die Prävention und die Bekämpfung der für die Wälder besonders gefährlichen Schadorganismen werden vom Kanton übernommen,
+der die Abfindung des Bundes nach Artikel 37b des Bundesgesetzes über den
+Wald bezieht. Im Übrigen gilt Artikel 48a dieses Bundesgesetzes.
+
+16
+
+921.1
+
+Wald und Schutz vor Naturereignissen – G
+
+Art. 58a Klimawandel
+1
+Das Amt gibt Empfehlungen zur Schaffung und zum Unterhalt von diversifizierten und stabilen Waldbeständen ab, die dem Klimawandel standhalten
+können.
 Art. 59
 Ausserordentliche Massnahmen
 1
@@ -679,37 +775,33 @@ Verhütung von Wildschäden
 1
 Der Staatsrat erlässt Bestimmungen, um eine schädliche Ausbreitung des
 Wildbestandes zu verhindern.
-5
-
-Berufsbildung, Beratung und Information
-
+5 Berufsbildung, Beratung und Information
 Art. 61
 Berufsbildung
 1
-Der Staat sorgt für die Ausbildung der Försterinnen und Förster und der
-Forstwartinnen und Forstwarte sowie für die Fort- und Weiterbildung des
-Forstpersonals.
+Der Staat sorgt für die Ausbildung der Försterinnen und Förster, der Forstwartinnen und Forstwarte und der Forstpraktikerinnen und Forstpraktiker sowie für die Fort- und Weiterbildung des Forstpersonals.
 2
-Der Staat organisiert Grundkurse für die ungelernten Waldarbeiterinnen
-und Waldarbeiter, die Landwirtinnen und Landwirte und die übrigen interessierten Waldeigentümerinnen und -eigentümer. Die Kurse behandeln insbesondere Fragen der Arbeitssicherheit.
+Er organisiert obligatorische Kurse zur Sensibilisierung über die Gefahren
+von forstlichen Arbeiten für die ungelernten Waldarbeiterinnen und Waldarbeiter, die Landwirtinnen und Landwirte und die übrigen interessierten Waldeigentümerinnen und -eigentümer.
 3
 Er kann zu diesem Zweck Vereinbarungen mit anderen Kantonen oder mit
 öffentlichen und privaten Institutionen abschliessen.
 4
-Der Staatsrat kann die Kurse für obligatorisch erklären.
-14
-
-921.1
-
-Wald und Schutz vor Naturereignissen – G
+…
 5
-
 Eine Kursgebühr wird gemäss den im Ausführungsreglement festgesetzten
 Modalitäten erhoben.
 Art. 62
 Beratung und Information
 1
 Der Staat erlässt die Bestimmungen zur Gewährleistung der in der eidgenössischen Waldgesetzgebung vorgesehenen Beratungs- und Informationsaufgaben.
+
+17
+
+921.1
+
+Wald und Schutz vor Naturereignissen – G
+
 6
 
 Förderungsmassnahmen
@@ -724,10 +816,9 @@ Der Staat kann die Massnahmen unterstützen, die zur Restrukturierung und
 Stärkung der für die Erhaltung der Waldfunktionen erforderlichen Forstbetriebe unentbehrlich sind, wenn deren Existenz bedroht ist.
 2
 Der Staat unterstützt die Anstrengungen zur vermehrten Verwendung von
-einheimischem Holz, insbesondere als Rohstoff und als Energiequelle, indem er die einschlägigen Befugnisse auf der Ebene der Berufsbildung, der
-höheren technischen Berufsausbildung und Nachdiplomausbildung und der
-Weiterbildung erweitert und innovative Projekte für die Holzverwertung
-und neue Technologien unterstützt.
+einheimischem Holz, insbesondere als Rohstoff und als Energiequelle, indem
+er die einschlägigen Befugnisse auf der Ebene der Berufsbildung, der höheren technischen Berufsausbildung und Nachdiplomausbildung und der Weiterbildung erweitert und innovative Projekte für die Holzverwertung und
+neue Technologien unterstützt.
 3
 Der Staatsrat erlässt Weisungen über die Verwendung von Holz bei allen
 öffentlichen Bauten, an denen sich der Staat finanziell beteiligt.
@@ -749,78 +840,76 @@ b) Massnahmen im Zusammenhang mit der Erholungsfunktion in den
 Wäldern;
 c) Massnahmen zur Gewährleistung der Qualität von Grundwasser und
 Trinkwasserquellen im Wald;
-15
+d) die Erstellung und regelmässige Instandstellung forstlicher Infrastrukturanlagen;
+e) Massnahmen zur Verbesserung der Bewirtschaftungsbedingungen;
+f)
+die Planung und Verwirklichung der Massnahmen gemäss Artikel 38;
+g) die Förderung der vermehrten Verwendung von einheimischem Holz
+als Rohstoff und als Energiequelle;
+h) die Beratung der Waldeigentümerinnen und Waldeigentümer;
+18
 
 921.1
 
 Wald und Schutz vor Naturereignissen – G
 
-d)
-e)
-f)
-g)
-h)
 i)
 
-die Erstellung und regelmässige Instandstellung forstlicher Infrastrukturanlagen ausserhalb von Schutzwäldern;
-Massnahmen zur Verbesserung der Bewirtschaftungsbedingungen;
-die Verhütung und Behebung von Schäden im Nichtschutzwald sowie
-die Planung und Verwirklichung der Massnahmen gemäss Artikel 38;
-die Förderung der vermehrten Verwendung von einheimischem Holz
-als Rohstoff und als Energiequelle;
-die Beratung der Waldeigentümerinnen und Waldeigentümer;
 die Signalisation von Waldstrassen.
 
 Art. 64a Produkte des Bundes – Grundsatz
 1
-Der Staat gewährt Subventionen für Produkte, die vom Bund nach den Artikeln 64b–64e unterstützt werden.
+Der Staat gewährt Subventionen für Produkte, die vom Bund nach den Artikeln 64b–64f unterstützt werden.
 Art. 64b Produkte des Bundes – Schutz vor Naturereignissen
 1
 Der Staat gewährt Subventionen an Massnahmen zum Schutz von Menschen und erheblichen Sachwerten vor Naturereignissen:
-a) wenn es sich um Massnahmen nach Artikel 36 des Bundesgesetzes
-über den Wald handelt, und wenn
+a) wenn es sich um Massnahmen nach Artikel 36 des Bundesgesetzes über
+den Wald handelt, und wenn
 b) die Massnahmen den Zielsetzungen und Prioritäten der Programmvereinbarung zwischen Bund und Kanton für den betreffenden Umsetzungszeitraum entsprechen, oder wenn
 c) die Massnahmen den Bedingungen der von der Bundesbehörde in Anwendung von Artikel 36 Abs. 2 des Bundesgesetzes über den Wald erlassenen Verfügung entsprechen.
 Art. 64c Produkte des Bundes – Schutzwald
 1
-Der Staat gewährt Subventionen für Massnahmen, die für die Erfüllung
-der Funktion des Schutzwaldes erforderlich sind:
-a) wenn es sich um Massnahmen nach Artikel 37 des Bundesgesetzes
-über den Wald handelt, und wenn
+Der Staat gewährt Subventionen für Massnahmen, die für die Erfüllung der
+Funktion des Schutzwaldes erforderlich sind:
+a) wenn es sich um Massnahmen nach Artikel 37 des Bundesgesetzes über
+den Wald handelt, und wenn
 b) die Massnahmen den Zielsetzungen und Prioritäten der Programmvereinbarung zwischen Bund und Kanton für den betreffenden Umsetzungszeitraum entsprechen .
-
-16
+Art. 64d Produkte des Bundes – Biologische Vielfalt des Waldes
+1
+Der Staat gewährt Subventionen für Massnahmen, die zur Erhaltung und
+Verbesserung der biologischen Vielfalt im Wald beitragen:
+a) wenn es sich um Massnahmen nach Artikel 38 des Bundesgesetzes über
+den Wald handelt, und wenn
+b) die Massnahmen nach Artikel 38 Abs. 1 Bst. a–d des Bundesgesetzes
+über den Wald den Zielsetzungen und Prioritäten der Programmvereinbarung zwischen Bund und Kanton für den betreffenden Umsetzungszeitraum entsprechen oder wenn
+c) die Massnahmen nach Artikel 38 Abs. 1 Bst. e des Bundesgesetzes über
+den Wald den Bedingungen der Verfügung der Bundesbehörde entsprechen.
+19
 
 921.1
 
 Wald und Schutz vor Naturereignissen – G
 
-Art. 64d Produkte des Bundes – Biologische Vielfalt des Waldes
-1
-Der Staat gewährt Subventionen für Massnahmen, die zur Erhaltung und
-Verbesserung der biologischen Vielfalt im Wald beitragen:
-a) wenn es sich um Massnahmen nach Artikel 38 des Bundesgesetzes
-über den Wald handelt, und wenn
-b) die Massnahmen nach Artikel 38 Abs. 1 Bst. a–d des Bundesgesetzes
-über den Wald den Zielsetzungen und Prioritäten der Programmvereinbarung zwischen Bund und Kanton für den betreffenden Umsetzungszeitraum entsprechen oder wenn
-c) die Massnahmen nach Artikel 38 Abs. 1 Bst. e des Bundesgesetzes
-über den Wald den Bedingungen der Verfügung der Bundesbehörde
-entsprechen.
 Art. 64e Produkte des Bundes – Waldwirtschaft
 1
-Der Staat gewährt Subventionen für Massnahmen, die die Wirtschaftlichkeit der Waldbewirtschaftung verbessern:
+Der Staat gewährt Subventionen für Massnahmen, die die Wirtschaftlichkeit
+der Waldbewirtschaftung verbessern:
 a) wenn es sich um Massnahmen nach Artikel 38a des Bundesgesetzes
 über den Wald handelt, und wenn
-b) die Massnahmen nach Artikel 38a Abs. 1 Bst. a, b und d des Bundesgesetzes über den Wald den Zielsetzungen und Prioritäten der Programmvereinbarung zwischen Bund und Kanton für den betreffenden
-Umsetzungszeitraum entsprechen oder wenn
+b) die Massnahmen nach Artikel 38a Abs. 1 Bst. a, b, d, e, f und g des
+Bundesgesetzes über den Wald den Zielsetzungen und Prioritäten der
+Programmvereinbarung zwischen Bund und Kanton für den betreffenden Umsetzungszeitraum entsprechen oder wenn
 c) die Massnahmen nach Artikel 38a Abs. 1 Bst. c des Bundesgesetzes
 über den Wald den Bedingungen der Verfügung der Bundesbehörde
 entsprechen.
+Art. 64f Massnahmen gegen Schäden ausserhalb des Schutzwaldes
+1
+Der Staat gewährt Subventionen für die Massnahmen zur Verhütung und
+Behebung von Waldschäden ausserhalb des Schutzwaldes im Sinne der Artikel 37a und 37b des Bundesgesetzes über den Wald.
 Art. 65
 Bedingungen
 1
-Der Staat kann seine finanziellen Leistungen davon abhängig machen,
-dass:
+Der Staat kann seine finanziellen Leistungen davon abhängig machen, dass:
 a) der Bund sich an den Kosten beteiligt;
 b) die Empfängerinnen und Empfänger eine Eigenleistung erbringen, die
 in einem angemessenen Verhältnis zu ihrer wirtschaftlichen Leistungsfähigkeit, den übrigen Finanzierungsquellen und der ihnen zumutbaren
@@ -828,38 +917,37 @@ Selbsthilfe steht;
 c) die Massnahmen den technischen, wirtschaftlichen und ökologischen
 Anforderungen entsprechen;
 d) die Massnahmen der Planung entsprechen;
+e) die Empfängerinnen und Empfänger nach den Grundsätzen eines Mehrzweckunternehmens im Sinne der Gesetzgebung über die Bodenverbesserungen arbeiten;
+f)
+Dritte, insbesondere Nutzniesserinnen und Nutzniesser und Schadenverursacherinnen und -verursacher, zur Mitfinanzierung herangezogen
+werden;
+g) die Empfängerinnen und Empfänger der Betriebseinheit beitreten oder
+mit ihr zusammenarbeiten.
 
-17
+20
 
 921.1
 
 Wald und Schutz vor Naturereignissen – G
 
-e)
-
-die Empfängerinnen und Empfänger nach den Grundsätzen eines
-Mehrzweckunternehmens im Sinne der Gesetzgebung über die Bodenverbesserungen arbeiten;
-f)
-Dritte, insbesondere Nutzniesserinnen und Nutzniesser und Schadenverursacherinnen und -verursacher, zur Mitfinanzierung herangezogen
-werden;
-g) die Empfängerinnen und Empfänger der Bewirtschaftungseinheit beitreten oder mit ihr zusammenarbeiten.
-2
 Der Staatsrat kann vorsehen, dass bestimmte finanzielle Leistungen nur an
-Empfängerinnen und Empfänger ausgerichtet werden, die sich an Selbsthilfemassnahmen der Wald- und Holzwirtschaft beteiligen oder eine analytische Buchhaltung führen.
+Empfängerinnen und Empfänger ausgerichtet werden, die sich an Selbsthilfemassnahmen der Wald- und Holzwirtschaft beteiligen oder eine analytische
+Buchhaltung führen.
+2
+
 Art. 66
 Arten und Kriterien
 1
-Der Beitrag wird grundsätzlich in der Form einer Pauschale oder global
-ausgerichtet.
+Der Beitrag wird grundsätzlich in der Form einer Pauschale oder global ausgerichtet.
 2
 Der Staatsrat setzt die Kriterien für die Berechnung des Beitrags fest und
 berücksichtigt dabei die folgenden Kriterien:
 a) die regionalen Besonderheiten;
 b) die besonderen Schwierigkeiten bei der Ausführung der Massnahmen;
-c) die Finanzkraft der Beitragsempfängerinnen und -empfänger;
+c) …
 d) das öffentliche Interesse einer Massnahme.
 3
-Das Amt erfüllt und verwaltet die vertraglichen Verpflichtungen im Zu sammenhang mit den gesetzlichen Förderungsmassnahmen (Verträge, Programmvereinbarungen, Projekte) unter Vorbehalt des Voranschlagsverfahrens.
+Das Amt erfüllt und verwaltet die vertraglichen Verpflichtungen im Zusammenhang mit den gesetzlichen Förderungsmassnahmen (Verträge, Programmvereinbarungen, Projekte) unter Vorbehalt des Voranschlagsverfahrens.
 Art. 66a Anhören der interessierten Körperschaften
 1
 Die Programmvereinbarungen, die die Interessen der Gemeinden berühren,
@@ -872,21 +960,21 @@ dem Freiburger Gemeindeverband unterbreitet werden.
 Das Amt kann zudem die interessierten Revierkörperschaften anhören.
 4
 Die Anhörung dauert mindestens zwei Monate.
+Art. 67
+Kontrolle der Ausführung
+1
+Die zuständige Behörde sorgt dafür, dass die Massnahmen, an die sie Beiträge leistet, wirtschaftlich, fachkundig, umweltschonend und entsprechend
+den Beitragsbedingungen ausgeführt werden.
+2
+Wird die Massnahme nicht oder mangelhaft ausgeführt, so kann sie den
+Beitrag widerrufen und die Rückerstattung der ausgerichteten Beiträge fordern.
 
-18
+21
 
 921.1
 
 Wald und Schutz vor Naturereignissen – G
 
-Art. 67
-Kontrolle der Ausführung
-1
-Die zuständige Behörde sorgt dafür, dass die Massnahmen, an die sie Bei träge leistet, wirtschaftlich, fachkundig, umweltschonend und entsprechend
-den Beitragsbedingungen ausgeführt werden.
-2
-Wird die Massnahme nicht oder mangelhaft ausgeführt, so kann sie den
-Beitrag widerrufen und die Rückerstattung der ausgerichteten Beiträge fordern.
 6.2.2
 
 Weitere Förderungsmassnahmen
@@ -901,49 +989,48 @@ Art. 69
 Institutionen zur Förderung des Forstwesens
 1
 Der Staat kann sich an nationalen und regionalen Institutionen zur Förderung des Forstwesens beteiligen.
-7
-
-Staatswald
-
+7 Staatswald
 Art. 70
 Bewirtschaftung
 1
-Der Staatswald wird vom Amt bewirtschaftet. Der Staatsrat kann für
-gewisse Waldgebiete Ausnahmen machen.
+Der Staatswald wird vom Amt bewirtschaftet. Der Staatsrat kann für gewisse Waldgebiete Ausnahmen machen.
 Art. 71
 Leistungsauftrag – Auftrag
 1
-Der Leistungsauftrag legt für drei Jahre die Ziele in Bezug auf die Leistun gen und Ergebnisse fest, die das Amt bei der Bewirtschaftung des Staatswal des erreichen muss.
+Der Leistungsauftrag legt für drei Jahre die Ziele in Bezug auf die Leistungen und Ergebnisse fest, die das Amt bei der Bewirtschaftung des Staatswaldes erreichen muss.
 2
 Er wird vom Staatsrat auf Antrag der Direktion genehmigt.
-3
 Er kann auf Antrag des Staatsrates oder der Direktion während seiner Geltungsdauer geändert werden, wenn ausserordentliche Umstände dies erfordern.
+3
+
 Art. 72
 Leistungsauftrag – Berichte und Kontrolle
 1
-Die Direktion unterbreitet dem Staatsrat zuhanden des Grossen Rates
-einen Bericht über die Ausführung des Leistungsauftrags, und zwar:
+Die Direktion unterbreitet dem Staatsrat zuhanden des Grossen Rates einen
+Bericht über die Ausführung des Leistungsauftrags, und zwar:
 a) jährlich im Rechenschaftsbericht des Staatsrates;
-19
+b) am Ende des Auftrags in einem Bericht über die entsprechende Zeitspanne.
+2
+Die Direktion kontrolliert die Erfüllung des Auftrags und informiert den
+Staatsrat regelmässig.
+Art. 73
+
+Budgetrahmen
+
+Für die im Auftrag festgesetzten Leistungen kann dem Amt ein Beitrag in
+Form eines Budgetrahmens zur Verfügung gestellt werden.
+1
+
+22
 
 921.1
 
 Wald und Schutz vor Naturereignissen – G
 
-b)
-
-am Ende des Auftrags in einem Bericht über die entsprechende Zeitspanne.
-2
-Die Direktion kontrolliert die Erfüllung des Auftrags und informiert den
-Staatsrat regelmässig.
-Art. 73
-Budgetrahmen
-1
-Für die im Auftrag festgesetzten Leistungen kann dem Amt ein Beitrag in
-Form eines Budgetrahmens zur Verfügung gestellt werden.
-2
 Der durch die Bewirtschaftung des Staatswaldes entstandene Ertrags- und
 Aufwandüberschuss wird in die neue Rechnung übertragen.
+2
+
 Art. 74
 Reservefonds
 1
@@ -954,8 +1041,8 @@ Aufforstungszwecken zu ermöglichen und dauerhafte Waldverbesserungen
 sowie Massnahmen zum Schutz der Natur im Wald zu finanzieren.
 3
 Er wird gespiesen durch den Erlös aus dem Verkauf von Wald, Kies und
-anderem aus dem Wald entnommenen Material, durch die aufgrund von er littenen Schäden oder Nachteilen ausgerichteten Entschädigungen sowie
-durch die Zinsen des Fonds.
+anderem aus dem Wald entnommenen Material, durch die aufgrund von erlittenen Schäden oder Nachteilen ausgerichteten Entschädigungen sowie durch
+die Zinsen des Fonds.
 4
 Der Staatsrat regelt die Tätigkeit des Reservefonds.
 Art. 75
@@ -974,31 +1061,30 @@ Rechtsmittel
 Art. 76
 1
 Die aufgrund dieses Gesetzes getroffenen Entscheide können mit Beschwerde im Sinne des Gesetzes über die Verwaltungsrechtspflege angefochten werden.
-
-20
-
-921.1
-
-Wald und Schutz vor Naturereignissen – G
+1bis
+Die von der Revierförsterin oder vom Revierförster getroffenen Entscheide können innerhalb von zehn Tagen mit Einsprache an das Amt angefochten
+werden.
 2
-
-Die in Anwendung der Artikel 28 Abs. 1, 31, 32 Abs. 1 und 45 dieses Ge setzes getroffenen Entscheide des Amtes können mit Beschwerde an das
+Die in Anwendung der Artikel 28 Abs. 1, 31, 32 Abs. 1 und 45 dieses Gesetzes getroffenen Entscheide des Amtes können mit Beschwerde an das
 Kantonsgericht angefochten werden.
 3
 Die Direktion ist befugt, gegen Entscheide der Oberamtspersonen und der
 Gemeinden bezüglich Wälder und des Schutzes vor Naturereignissen, die in
 Anwendung des Raumplanungs- und Baugesetzes getroffen wurden, Beschwerde zu erheben.
-9
+23
 
-Strafbestimmungen
+921.1
 
+Wald und Schutz vor Naturereignissen – G
+
+9 Strafbestimmungen
 Art. 77
 Übertretungen des kantonalen Rechts
 1
-Mit einer Busse bis zu 20'000 Franken und in schweren Fällen bis zu
-50'000 Franken wird bestraft, wer vorsätzlich oder fahrlässig gegen:
-a) die Bestimmungen der Artikel 26, 27 Abs. 2, 28 Abs. 1, 30, 32 Abs. 1,
-33 Abs. 1, 44 Abs. 2 und 58 Abs. 3 dieses Gesetzes verstösst;
+Mit einer Busse bis zu 20'000 Franken und in schweren Fällen bis zu 50'000
+Franken wird bestraft, wer vorsätzlich oder fahrlässig gegen:
+a) die Bestimmungen der Artikel 26, 27 Abs. 2, 28 Abs. 1 und 58 Abs. 3
+dieses Gesetzes verstösst;
 b) die Vollzugsbestimmungen verstösst.
 2
 Fällt jedoch der fragliche Sachverhalt unter die Strafbestimmungen des
@@ -1010,56 +1096,97 @@ Waldes mit einer wichtigen Schutzfunktion oder eines wertvollen Lebensraums.
 Versuch und Gehilfenschaft sind strafbar.
 5
 …
-Art. 78
-Verfahren
+6
+Übertretungen, auf die das Ordnungsbussenverfahren anwendbar ist, bleiben
+vorbehalten.
+Art. 77a Ordnungsbussen – Grundsatz
 1
-Widerhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
+Der Staatsrat bestimmt, in welchen Fällen geringfügige Übertretungen mit
+Ordnungsbussen geahndet werden können, und setzt den Pauschalbetrag dieser Bussen fest.
 2
-Auf Verlangen der Richterin oder des Richters nimmt das Amt Stellung.
-3
-Jeder Entscheid, den eine Strafbehörde in Anwendung dieses Gesetzes
-oder seiner Vollzugsbestimmungen erlässt, muss dem Amt von Amtes wegen mitgeteilt werden.
-Art. 79
-Aufsicht
+Der Höchstbetrag dieser Ordnungsbussen entspricht demjenigen des Ordnungsbussengesetzes des Bundes.
+Art. 77b Ordnungsbussen – Zusammentreffen mehrerer Übertretungen
 1
-Das Forstpersonal ist verpflichtet, den Widerhandlungen gegen die Waldgesetzgebung nachzugehen und sie anzuzeigen.
+Werden durch eine oder mehrere Übertretungen mehrere Ordnungsbussentatbestände erfüllt, so werden die Bussen zusammengezählt und es wird eine
+Gesamtbusse auferlegt.
+Art. 77c Ordnungsbussen – Zuständigkeit und Art der Strafe
+1
+Neben den Beamtinnen und Beamten der Kantonspolizei stellt das Aufsichtspersonal des Amts, das in einer speziellen Verordnung bezeichnet wird,
+die Übertretungen fest.
 2
-Alle Personen, denen die Gesetzgebung Polizeibefugnisse überträgt, müssen das Forstpersonal bei seiner Aufgabe unterstützen.
+Gegebenenfalls verhängen diese Personen Ordnungsbussen mit offiziellem
+Formular.
 
-21
+24
 
 921.1
 
 Wald und Schutz vor Naturereignissen – G
 
+Art. 77d Ordnungsbussen – Bezahlung oder Anzeige
+1
+Die Person, welche die Übertretung begangen hat, muss die Ordnungsbusse
+sofort oder innert 30 Tagen bezahlen.
+2
+Bei sofortiger Bezahlung wird eine Quittung ausgestellt.
+3
+Wird die Busse weder sofort noch während der folgenden 30 Tage bezahlt,
+so wird die Widerhandlung der Oberamtsperson angezeigt, die gemäss dem
+Justizgesetz entscheidet.
+Art. 78
+Verfahren
+1
+Widerhandlungen werden nach diesem Gesetz und nach dem Justizgesetz
+verfolgt und beurteilt.
+2
+Auf Verlangen der Strafbehörde nimmt das Amt Stellung.
+3
+Jeder Entscheid, den eine Strafbehörde in Anwendung dieses Gesetzes oder
+seiner Vollzugsbestimmungen erlässt, muss dem Amt von Amtes wegen mitgeteilt werden.
+Art. 79
+Ermittlung und Anzeige von Widerhandlungen
+1
+Neben den Beamtinnen und Beamten der Kantonspolizei sind die Wildhüterinnen-Fischereiaufseherinnen und Wildhüter-Fischereiaufseher, die Aufseherinnen und Aufseher in den Naturschutzgebieten und die im Ausführungsreglement bezeichneten Personen verpflichtet, die Widerhandlungen im
+Waldbereich zu ermitteln und anzuzeigen.
+2
+Alle Personen, denen die Gesetzgebung Polizeibefugnisse überträgt, müssen
+sie bei ihrer Aufgabe unterstützen.
+Art. 79a Vereidigung
+1
+Das Aufsichtspersonal des Amts und die im Ausführungsreglement bezeichneten Personen leisten den Eid oder das feierliche Versprechen vor der Oberamtsperson des Orts ihrer Haupttätigkeit.
 Art. 80
 Übertretungen des kantonalen Rechts in der Geschäftsführung
 1
-Wird die Übertretung des kantonalen Rechts im Geschäftsbetrieb einer ju ristischen Person, einer Personengesellschaft oder einer Einzelfirma oder im
-Betrieb einer Körperschaft oder Anstalt des öffentlichen Rechts begangen,
-so sind die Strafbestimmungen auf diejenige natürliche Person anwendbar,
-die in ihrem Namen gehandelt hat oder hätte handeln müssen.
-2
+Wird die Übertretung des kantonalen Rechts im Geschäftsbetrieb einer juristischen Person, einer Personengesellschaft oder einer Einzelfirma oder im
+Betrieb einer Körperschaft oder Anstalt des öffentlichen Rechts begangen, so
+sind die Strafbestimmungen auf diejenige natürliche Person anwendbar, die
+in ihrem Namen gehandelt hat oder hätte handeln müssen.
+
+25
+
+921.1
+
+Wald und Schutz vor Naturereignissen – G
+
 Die juristische Person, die Gesellschaft, die Körperschaft oder die öffentlich-rechtliche Anstalt und die Eigentümerin oder der Eigentümer des Unternehmens haften solidarisch für die Busse und die Kosten, sofern sie nicht
 nachweisen, dass sie alle zweckdienlichen Massnahmen ergriffen haben, um
 eine gesetzes- und vorschriftsmässige Geschäftsführung zu gewährleisten.
 3
 Das Strafurteil setzt den Umfang dieser Haftung fest.
-10
+2
 
-Schlussbestimmungen
-
+10 Schlussbestimmungen
 Art. 81
 Übergangsbestimmungen – Hängige Verfahren
 1
-Für die beim Inkrafttreten dieses Gesetzes hängigen Verfahren gilt das
-neue Recht.
+Für die beim Inkrafttreten dieses Gesetzes hängigen Verfahren gilt das neue
+Recht.
 2
 Sie werden von den nach dem alten Recht zuständigen Behörden erledigt.
 Art. 82
 Übergangsbestimmungen – Fonds
 1
-Die Aktiven des kantonalen Aufforstungsfonds für Ausgleichsaufforstungen, des Reservefonds der Staatswälder und des Fonds für forstliche Investi tionskredite werden für die in diesem Gesetz vorgesehenen Zielsetzungen
+Die Aktiven des kantonalen Aufforstungsfonds für Ausgleichsaufforstungen, des Reservefonds der Staatswälder und des Fonds für forstliche Investitionskredite werden für die in diesem Gesetz vorgesehenen Zielsetzungen
 verwendet. Der Staatsrat regelt die Einzelheiten.
 Art. 83
 Übergangsbestimmungen – Fristen
@@ -1067,27 +1194,30 @@ Art. 83
 Nach dem Inkrafttreten dieses Gesetzes sind folgende Fristen zu beachten:
 a) Gründung der Revierkörperschaften (Art. 11): 5 Jahre;
 b) Signalisation und Einrichtungen (Art. 29 Abs. 2): 5 Jahre;
-c) Aufhebung und Sanierung widerrechtlicher Deponien im Wald (Art.
-33 und 34): 5 Jahre;
-d) Ausbildung der Waldarbeiterinnen und Waldarbeiter (Art. 61 Abs. 2):
-3 Jahre.
+c) Aufhebung und Sanierung widerrechtlicher Deponien im Wald (Art. 33
+und 34): 5 Jahre;
+d) Ausbildung der Waldarbeiterinnen und Waldarbeiter (Art. 61 Abs. 2): 3
+Jahre.
+Art. 83a
 
-22
+Übergangsbestimmungen – Aufgabenteilung zwischen Bund und
+Kantonen
+1
+Beitragsleistungen, die der Staat vor dem Inkrafttreten der neuen Aufgabenteilung zwischen Bund und Kantonen rechtskräftig zugesichert hat, sind nur
+noch geschuldet, wenn die Schlussabrechnung für das realisierte Vorhaben
+bis zum 31. Dezember 2010 unterbreitet wird.
+
+26
 
 921.1
 
 Wald und Schutz vor Naturereignissen – G
 
-Art. 83a
-
-Übergangsbestimmungen – Aufgabenteilung zwischen Bund
-und Kantonen
-1
-Beitragsleistungen, die der Staat vor dem Inkrafttreten der neuen Aufga benteilung zwischen Bund und Kantonen rechtskräftig zugesichert hat, sind
-nur noch geschuldet, wenn die Schlussabrechnung für das realisierte Vorha ben bis zum 31. Dezember 2010 unterbreitet wird.
-2
 Beitragsleistungen, die der Staat im Rahmen der Schaffung von Waldreservaten zugesichert hat, werden entsprechend den verfügbaren Mitteln kapitalisiert und im Jahr nach dem Inkrafttreten des Gesetzes vom 1. Juli 2008 zur
-Änderung des Gesetzes über den Wald und den Schutz vor Naturkatastro phen ausgerichtet.
+Änderung des Gesetzes über den Wald und den Schutz vor Naturkatastrophen
+ausgerichtet.
+2
+
 Art. 84
 Aufhebung bisherigen Rechts
 1
@@ -1110,34 +1240,32 @@ die Berufsbildung (SGF 420.1) wird wie folgt geändert:
 Art. 87
 Änderung bisherigen Rechts – Gesetz über die Kantonssteuern
 1
-Das Gesetz vom 7. Juli 1972 über die Kantonssteuern (SGF 631.1) wird
-wie folgt geändert:
+Das Gesetz vom 7. Juli 1972 über die Kantonssteuern (SGF 631.1) wird wie
+folgt geändert:
 ...
 Art. 88
-
 Änderung bisherigen Rechts – Gesetz über die Gemeindesteuern
 1
-Das Gesetz vom 10. Mai 1963 über die Gemeindesteuern (SGF 632.1)
-wird wie folgt geändert:
+Das Gesetz vom 10. Mai 1963 über die Gemeindesteuern (SGF 632.1) wird
+wie folgt geändert:
+...
+Art. 89
+Änderung bisherigen Rechts – Raumplanungs- und Baugesetz
+1
+Das Raumplanungs- und Baugesetz vom 9. Mai 1983 (SGF 710.1) wird wie
+folgt geändert:
 ...
 
-23
+27
 
 921.1
 
 Wald und Schutz vor Naturereignissen – G
 
-Art. 89
-Änderung bisherigen Rechts – Raumplanungs- und Baugesetz
-1
-Das Raumplanungs- und Baugesetz vom 9. Mai 1983 (SGF 710.1) wird
-wie folgt geändert:
-...
 Art. 90
 Änderung bisherigen Rechts – trassengesetz
 1
-Das Strassengesetz vom 15. Dezember 1967 (SGF 741.1) wird wie folgt
-geändert:
+Das Strassengesetz vom 15. Dezember 1967 (SGF 741.1) wird wie folgt geändert:
 ...
 Art. 91
 
@@ -1163,24 +1291,19 @@ wird wie folgt geändert:
 Art. 94
 Vollzug und Inkrafttreten
 1
-Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens. 2)
+Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er bestimmt
+den Zeitpunkt des Inkrafttretens. 3)
 
-2)
+Genehmigung
+Die Artikel 26, 31, 39, 40, 41 Abs. 1 und 2 und 46 bis 57 sind vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation am
+13.07.1999 genehmigt worden.
+Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeidepartement am 21.12.2011 genehmigt worden.
+
+3)
 
 Datum des Inkrafttretens: 1. November 1999 (StRB 29.06.1999).
 
-24
-
-921.1
-
-Wald und Schutz vor Naturereignissen – G
-
-Genehmigung
-Die Artikel 26, 31, 39, 40, 41 Abs. 1 und 2 und 46 bis 57 sind vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation
-am 13.07.1999 genehmigt worden.
-Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeidepartement am 21.12.2011 genehmigt worden.
-
-25
+28
 
 921.1
 
@@ -1193,7 +1316,7 @@ Beschluss
 14.11.2002
 11.12.2002
 06.10.2006
-14.11.2007
+08.01.2008
 01.07.2008
 01.07.2008
 01.07.2008
@@ -1214,6 +1337,29 @@ Beschluss
 08.09.2011
 10.02.2012
 15.03.2016
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
 
 Berührtes Element
 Erlass
@@ -1243,6 +1389,29 @@ Art. 79
 Art. 15
 Art. 15
 Art. 20
+Art. 1 Abs. 2, a)
+Art. 6 Abs. 1
+Art. 6a
+Art. 9 Abs. 2
+Art. 9 Abs. 3
+Art. 10
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 10 Abs. 4
+Art. 11
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 11 Abs. 3
+Art. 12
+Art. 12 Abs. 1
+Art. 15a
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 18 Abs. 3
+Art. 18 Abs. 4
+Art. 18 Abs. 5
+Art. 18 Abs. 6
 
 Änderungstyp
 Grunderlass
@@ -1272,6 +1441,31 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+
+29
 
 Inkrafttreten
 01.11.1999
@@ -1301,15 +1495,38 @@ Inkrafttreten
 01.01.2012
 01.01.2013
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Quelle (ASF seit 2002)
 BL/AGS 1999 f 58 / d 59
 2002_120
-2002_120 (f)
+2002_120
 2002_120
 2002_149
 2006_120
-2007_107 + 2008_001
+2008_001
 2008_079
 2008_079
 2008_079
@@ -1330,71 +1547,414 @@ BL/AGS 1999 f 58 / d 59
 2011_107
 2012_016
 2016_050
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
 
-Inkrafttreten
-01.11.1999
-01.01.2003
-01.01.2012
-01.01.2013
-01.01.2003
-01.01.2018
-01.01.2003
-01.01.2003
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
+921.1
 
-Quelle (ASF seit 2002)
-BL/AGS 1999 f 58 / d 59
-2002_120
-2011_107
-2012_016
-2002_149
-2016_050
-2002_120 (f)
-2002_120
-2008_079
-2008_079
-2008_079
-2008_079
-2008_079
-2008_079
-2008_079
-2008_079
+Wald und Schutz vor Naturereignissen – G
+Beschluss
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
 
-Änderungstabelle – Nach Artikel
 Berührtes Element
-Erlass
-Art. 6
-Art. 15
-Art. 15
-Art. 16
-Art. 20
-Art. 38
-Art. 63
-Abschnitt 6.2.1
-Art. 64
-Art. 64a
-Art. 64b
-Art. 64c
-Art. 64d
-Art. 64e
-Art. 65
+Art. 19
+Art. 19 Abs. 1
+Art. 19 Abs. 2
+Art. 21
+Art. 21 Abs. 1
+Art. 21 Abs. 2
+Art. 22
+Art. 22 Abs. 1
+Art. 22 Abs. 2
+Art. 22 Abs. 3
+Art. 22a
+Art. 22b
+Art. 23 Abs. 2
+Art. 26 Abs. 2
+Art. 26 Abs. 3
+Art. 26 Abs. 4
+Art. 30a
+Art. 36 Abs. 1
+Art. 37 Abs. 1
+Art. 37 Abs. 2
+Art. 38 Abs. 2
+Art. 38 Abs. 3
+Art. 38 Abs. 4
+Art. 38 Abs. 5
+Art. 38 Abs. 6
+Art. 43 Abs. 3
+Art. 46 Abs. 2, b)
+Art. 46 Abs. 2, c)
+Art. 47 Abs. 1
+Art. 48
+Art. 48 Abs. 1
+Art. 48 Abs. 2
+Art. 49
+Art. 49 Abs. 1
+Art. 50
+Art. 50 Abs. 1
+Art. 50 Abs. 2
+Art. 50 Abs. 4
+Art. 51
+Art. 51 Abs. 1
+Art. 51 Abs. 2
+Art. 51a
+Art. 52
+Art. 52 Abs. 1
+Art. 53
+Art. 53 Abs. 1
+Art. 53 Abs. 3
+Art. 54
+Art. 54 Abs. 1
+Art. 54 Abs. 2
+Art. 54 Abs. 3
+Art. 54 Abs. 4
 
 Änderungstyp
-Grunderlass
+Titel geändert
 geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+
+30
+
+Inkrafttreten
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Quelle (ASF seit 2002)
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+
+921.1
+
+Wald und Schutz vor Naturereignissen – G
+Beschluss
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+
+Berührtes Element
+Art. 55
+Art. 55 Abs. 1
+Art. 55 Abs. 2
+Art. 56
+Art. 57
+Art. 57 Abs. 1
+Art. 58 Abs. 1
+Art. 58 Abs. 2
+Art. 58 Abs. 2, a)
+Art. 58 Abs. 2, b)
+Art. 58 Abs. 3
+Art. 58 Abs. 4
+Art. 58 Abs. 5
+Art. 58 Abs. 6
+Art. 58a
+Art. 61 Abs. 1
+Art. 61 Abs. 2
+Art. 61 Abs. 4
+Art. 64 Abs. 1, d)
+Art. 64 Abs. 1, f)
+Art. 64a Abs. 1
+Art. 64e Abs. 1, b)
+Art. 64f
+Art. 65 Abs. 1, g)
+Art. 66 Abs. 2, c)
+Art. 76 Abs. 1bis
+Art. 77 Abs. 1, a)
+Art. 77 Abs. 6
+Art. 77a
+Art. 77b
+Art. 77c
+Art. 77d
+Art. 78 Abs. 1
+Art. 78 Abs. 2
+Art. 79
+Art. 79 Abs. 1
+Art. 79 Abs. 2
+Art. 79a
+
+Änderungstyp
+Titel geändert
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 aufgehoben
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
+aufgehoben
 eingefügt
 geändert
 eingefügt
@@ -1402,94 +1962,847 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+
+Inkrafttreten
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Quelle (ASF seit 2002)
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+
+Inkrafttreten
+01.11.1999
+01.01.2019
+01.01.2003
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Quelle (ASF seit 2002)
+BL/AGS 1999 f 58 / d 59
+2018_074
+2002_120
+2018_074
+2018_074
+2018_074
+2018_074
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+Art. 1 Abs. 2, a)
+Art. 6
+Art. 6 Abs. 1
+Art. 6a
+Art. 9 Abs. 2
+Art. 9 Abs. 3
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+eingefügt
+geändert
 geändert
 
 Beschluss
 02.03.1999
+12.09.2018
 14.11.2002
-08.09.2011
-10.02.2012
-11.12.2002
-15.03.2016
-14.11.2002
-14.11.2002
-01.07.2008
-01.07.2008
-01.07.2008
-01.07.2008
-01.07.2008
-01.07.2008
-01.07.2008
-01.07.2008
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
 
-26
+31
 
 921.1
 
 Wald und Schutz vor Naturereignissen – G
 Berührtes Element
+Art. 10
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 10 Abs. 4
+Art. 11
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 11 Abs. 3
+Art. 12
+Art. 12 Abs. 1
+Art. 15
+Art. 15
+Art. 15a
+Art. 16
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 18 Abs. 3
+Art. 18 Abs. 4
+Art. 18 Abs. 5
+Art. 18 Abs. 6
+Art. 19
+Art. 19 Abs. 1
+Art. 19 Abs. 2
+Art. 20
+Art. 21
+Art. 21 Abs. 1
+Art. 21 Abs. 2
+Art. 22
+Art. 22 Abs. 1
+Art. 22 Abs. 2
+Art. 22 Abs. 3
+Art. 22a
+Art. 22b
+Art. 23 Abs. 2
+Art. 26 Abs. 2
+Art. 26 Abs. 3
+Art. 26 Abs. 4
+Art. 30a
+Art. 36 Abs. 1
+Art. 37 Abs. 1
+Art. 37 Abs. 2
+Art. 38
+Art. 38 Abs. 2
+Art. 38 Abs. 3
+Art. 38 Abs. 4
+Art. 38 Abs. 5
+Art. 38 Abs. 6
+Art. 43 Abs. 3
+Art. 46 Abs. 2, b)
+Art. 46 Abs. 2, c)
+Art. 47 Abs. 1
+
+Änderungstyp
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+
+Beschluss
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+08.09.2011
+10.02.2012
+12.09.2018
+11.12.2002
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+15.03.2016
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+14.11.2002
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+
+32
+
+Inkrafttreten
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2012
+01.01.2013
+01.01.2019
+01.01.2003
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2003
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Quelle (ASF seit 2002)
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2011_107
+2012_016
+2018_074
+2002_149
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2016_050
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2002_120
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+
+921.1
+
+Wald und Schutz vor Naturereignissen – G
+Berührtes Element
+Art. 48
+Art. 48 Abs. 1
+Art. 48 Abs. 2
+Art. 49
+Art. 49 Abs. 1
+Art. 50
+Art. 50 Abs. 1
+Art. 50 Abs. 2
+Art. 50 Abs. 4
+Art. 51
+Art. 51 Abs. 1
+Art. 51 Abs. 2
+Art. 51a
+Art. 52
+Art. 52 Abs. 1
+Art. 53
+Art. 53 Abs. 1
+Art. 53 Abs. 3
+Art. 54
+Art. 54 Abs. 1
+Art. 54 Abs. 2
+Art. 54 Abs. 3
+Art. 54 Abs. 4
+Art. 55
+Art. 55 Abs. 1
+Art. 55 Abs. 2
+Art. 56
+Art. 57
+Art. 57 Abs. 1
+Art. 58 Abs. 1
+Art. 58 Abs. 2
+Art. 58 Abs. 2, a)
+Art. 58 Abs. 2, b)
+Art. 58 Abs. 3
+Art. 58 Abs. 4
+Art. 58 Abs. 5
+Art. 58 Abs. 6
+Art. 58a
+Art. 61 Abs. 1
+Art. 61 Abs. 2
+Art. 61 Abs. 4
+Art. 63
+Abschnitt 6.2.1
+Art. 64
+Art. 64 Abs. 1, d)
+Art. 64 Abs. 1, f)
+Art. 64a
+Art. 64a Abs. 1
+Art. 64b
+Art. 64c
+Art. 64d
+Art. 64e
+
+Änderungstyp
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+Beschluss
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+14.11.2002
+01.07.2008
+01.07.2008
+12.09.2018
+12.09.2018
+01.07.2008
+12.09.2018
+01.07.2008
+01.07.2008
+01.07.2008
+01.07.2008
+
+33
+
+Inkrafttreten
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2003
+01.01.2008
+01.01.2008
+01.01.2019
+01.01.2019
+01.01.2008
+01.01.2019
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+
+Quelle (ASF seit 2002)
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2002_120
+2008_079
+2008_079
+2018_074
+2018_074
+2008_079
+2018_074
+2008_079
+2008_079
+2008_079
+2008_079
+
+921.1
+
+Wald und Schutz vor Naturereignissen – G
+Berührtes Element
+Art. 64e Abs. 1, b)
+Art. 64f
+Art. 65
+Art. 65 Abs. 1, g)
 Art. 66
+Art. 66 Abs. 2, c)
 Art. 66a
 Art. 67
 Abschnitt 6.2.2
 Art. 68
 Art. 76
 Art. 76
+Art. 76 Abs. 1bis
 Art. 77
+Art. 77 Abs. 1, a)
+Art. 77 Abs. 6
+Art. 77a
+Art. 77b
+Art. 77c
+Art. 77d
 Art. 78
+Art. 78 Abs. 1
+Art. 78 Abs. 2
 Art. 79
+Art. 79
+Art. 79 Abs. 1
+Art. 79 Abs. 2
+Art. 79a
 Art. 83a
 
 Änderungstyp
 geändert
 eingefügt
 geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 geändert
 geändert
 geändert
 geändert
+Titel geändert
 geändert
 geändert
+eingefügt
 eingefügt
 
 Beschluss
+12.09.2018
+12.09.2018
+01.07.2008
+12.09.2018
+01.07.2008
+12.09.2018
 01.07.2008
 01.07.2008
 01.07.2008
 01.07.2008
-01.07.2008
-14.11.2007
+08.01.2008
 02.12.2008
+12.09.2018
 06.10.2006
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
 31.05.2010
+12.09.2018
+12.09.2018
 31.05.2010
+12.09.2018
+12.09.2018
+12.09.2018
+12.09.2018
 01.07.2008
 
-27
+34
 
 Inkrafttreten
+01.01.2019
+01.01.2019
 01.01.2008
+01.01.2019
+01.01.2008
+01.01.2019
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2010
+01.01.2019
 01.01.2007
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2011
+01.01.2019
+01.01.2019
 01.01.2011
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2008
 
 Quelle (ASF seit 2002)
+2018_074
+2018_074
+2008_079
+2018_074
+2008_079
+2018_074
 2008_079
 2008_079
 2008_079
 2008_079
-2008_079
-2007_107 + 2008_001
+2008_001
 2008_154
+2018_074
 2006_120
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
+2018_074
 2010_066
+2018_074
+2018_074
 2010_066
+2018_074
+2018_074
+2018_074
+2018_074
 2008_079
