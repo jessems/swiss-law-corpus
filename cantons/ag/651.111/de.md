@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.111"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.111/versions/2185/show_as_json"
+version: "2019-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.111/versions/2669/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/642"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>zum Steuergesetz
 
 (StGV)
 
-Vom 11.09.2000 (Stand 01.01.2016)
+Vom 11.09.2000 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 276 Abs. 2 des Steuergesetzes (StG) vom 15. Dezember 1998[^1] und § 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^2],
+gestützt auf die §§ 188 Abs. 1, 227 Abs. 2 und 276 Abs. 2 des Steuergesetzes (StG) vom 15. Dezember 1998[^1] sowie § 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^2], \*
 
 beschliesst:
 
@@ -447,7 +447,13 @@ beschliesst:
 
 <sup>3</sup> Gesuche um Erstreckung der Frist für die Einreichung der Steuererklärung oder von fehlenden Beilagen sind vor Ablauf der Frist schriftlich dem Kantonalen Steueramt bzw. dem Gemeindesteueramt einzureichen, welche darüber entscheiden.
 
-<sup>4</sup> Steuerpflichtige, welche die Steuererklärung nicht rechtzeitig eingereicht oder die zur Behebung von formellen Mängeln angesetzte Frist nicht eingehalten haben, sind unter Hinweis auf die Folgen der Unterlassung zu mahnen, die Verfahrenspflichten innerhalb einer letzten Frist von mindestens 20 Tagen vollständig und richtig zu erfüllen. Die Mahnung ist durch eingeschriebenen Brief oder gegen Empfangsbestätigung zuzustellen.
+<sup>4</sup> Steuerpflichtige, welche die Steuererklärung nicht rechtzeitig eingereicht oder die zur Behebung von formellen Mängeln angesetzte Frist nicht eingehalten haben, sind unter Hinweis auf die Folgen der Unterlassung zu mahnen, die Verfahrenspflichten innerhalb einer letzten Frist von mindestens 20 Tagen vollständig und richtig zu erfüllen. \*
+
+###### § 65a \* Mahngebühren (§ 188 Abs. 1 StG)
+
+<sup>1</sup> Für Mahnungen nicht rechtzeitig eingereichter Steuererklärungen werden Gebühren erhoben. Die Gebühr für die erste Mahnung beträgt Fr. 35.–, für die zweite Fr. 50.–.
+
+<sup>2</sup> Die Anfechtung von Verfügungen über Mahngebühren gemäss Absatz 1 richtet sich nach dem Rechtsschutz für Gebührenverfügungen im Bezugsverfahren (§ 227 Abs. 2 StG).
 
 ###### § 66 Behördlich angesetzte Fristen (§§ 180 und 186 StG)
 
@@ -486,9 +492,7 @@ beschliesst:
 
 <sup>3</sup> Das Verfahren richtet sich sinngemäss nach den §§ 203 und 204 des Gesetzes.
 
-###### § 70 Eröffnung der Verfügungen und Entscheide (§§ 204 und 205 StG)
-
-<sup>1</sup> Die im Revisions- und Berichtigungsverfahren ergangenen Verfügungen und Entscheide sind den steuerpflichtigen Personen durch eingeschriebenen Brief oder gegen Empfangsbestätigung zu eröffnen.
+###### § 70 \* …
 
 # 7. Bezug, Erlass und Sicherung der Steuern und Bussen
 
@@ -542,9 +546,11 @@ beschliesst:
 
 ###### § 77a \* Mahnung und Betreibung (§§ 223 und 224 StG)
 
-<sup>1</sup> Werden die Steuern bis zur Fälligkeit nicht bezahlt, sind die säumigen Steuerpflichtigen zu mahnen.
+<sup>1</sup> Werden die Steuern bis zur Fälligkeit nicht bezahlt, sind die säumigen Steuerpflichtigen zu mahnen. Die Mahngebühr beträgt Fr. 35.–. \*
 
-<sup>2</sup> Bleibt die Mahnung erfolglos, ist für rechtskräftig veranlagte Steuern sofort Betreibung einzuleiten. Für erfolglos gemahnte provisorische Steuern kann eine Betreibung erfolgen, wobei das Kantonale Steueramt die Grundsätze festlegt. Die Veranlagungsbehörde kann im Rahmen von Art. 79 Abs. 1 des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG) vom 11. April 1889[^8] den Rechtsvorschlag beseitigen. \*
+<sup>2</sup> Bleibt die Mahnung erfolglos, ist für rechtskräftig veranlagte Steuern sofort Betreibung einzuleiten. Für erfolglos gemahnte provisorische Steuern kann eine Betreibung erfolgen, wobei das Kantonale Steueramt die Grundsätze festlegt. Die Gebühr für die Umtriebe bei der Betreibung beträgt Fr. 100.–. \*
+
+<sup>3</sup> Die Veranlagungsbehörde kann im Rahmen von Art. 79 Abs. 1 des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG) vom 11. April 1889[^8] den Rechtsvorschlag für provisorische Steuern beseitigen. In gleicher Weise können die Bezugsorgane den Rechtsvorschlag für Gebühren beseitigen. \*
 
 ###### § 77b \* Vorauszahlungen, zu viel bezahlte Steuern und Zahlungsdatum (§§ 223a und 224a StG)
 
@@ -805,12 +811,20 @@ Pfirter
 | 11.11.2015 | 01.01.2016 | § 77a Abs. 2 | geändert | 2015/6-24 |
 | 11.11.2015 | 01.01.2016 | § 84 Abs. 4 | aufgehoben | 2015/6-24 |
 | 11.11.2015 | 01.01.2016 | § 86a | aufgehoben | 2015/6-24 |
+| 17.10.2018 | 01.01.2019 | Ingress | geändert | 2018/7-10 |
+| 17.10.2018 | 01.01.2019 | § 65 Abs. 4 | geändert | 2018/7-10 |
+| 17.10.2018 | 01.01.2019 | § 65a | eingefügt | 2018/7-10 |
+| 17.10.2018 | 01.01.2019 | § 70 | aufgehoben | 2018/7-10 |
+| 17.10.2018 | 01.01.2019 | § 77a Abs. 1 | geändert | 2018/7-10 |
+| 17.10.2018 | 01.01.2019 | § 77a Abs. 2 | geändert | 2018/7-10 |
+| 17.10.2018 | 01.01.2019 | § 77a Abs. 3 | eingefügt | 2018/7-10 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.09.2000 | 01.01.2001 | Erstfassung | 2000 S. 162 |
+| Ingress | 17.10.2018 | 01.01.2019 | geändert | 2018/7-10 |
 | § 1 Abs. 2 | 20.12.2006 | 01.01.2007 | geändert | 2007 S. 5 |
 | § 4 | 21.11.2012 | 01.01.2013 | Titel geändert | 2012/7-37 |
 | § 4 Abs. 2 | 21.11.2012 | 01.01.2013 | eingefügt | 2012/7-37 |
@@ -866,9 +880,12 @@ Pfirter
 | § 63 Abs. 1 | 11.11.2015 | 01.01.2016 | aufgehoben | 2015/6-24 |
 | § 63 Abs. 2 | 11.11.2015 | 01.01.2016 | eingefügt | 2015/6-24 |
 | § 63 Abs. 3 | 11.11.2015 | 01.01.2016 | eingefügt | 2015/6-24 |
+| § 65 Abs. 4 | 17.10.2018 | 01.01.2019 | geändert | 2018/7-10 |
+| § 65a | 17.10.2018 | 01.01.2019 | eingefügt | 2018/7-10 |
 | § 66a | 21.11.2012 | 01.01.2013 | eingefügt | 2012/7-37 |
 | § 67 Abs. 1 | 20.12.2006 | 01.01.2007 | geändert | 2007 S. 5 |
 | § 68 Abs. 1 | 21.11.2012 | 01.01.2013 | geändert | 2012/7-37 |
+| § 70 | 17.10.2018 | 01.01.2019 | aufgehoben | 2018/7-10 |
 | § 74 | 11.11.2015 | 01.01.2016 | aufgehoben | 2015/6-24 |
 | § 75 Abs. 2 | 11.11.2015 | 01.01.2016 | aufgehoben | 2015/6-24 |
 | § 77 | 21.11.2012 | 01.01.2014 | Titel geändert | 2012/7-37 |
@@ -878,7 +895,10 @@ Pfirter
 | § 77 Abs. 4 | 20.12.2006 | 01.01.2007 | geändert | 2007 S. 5 |
 | § 77 Abs. 4 | 21.11.2012 | 01.01.2014 | aufgehoben | 2012/7-37 |
 | § 77a | 21.11.2012 | 01.01.2014 | eingefügt | 2012/7-37 |
+| § 77a Abs. 1 | 17.10.2018 | 01.01.2019 | geändert | 2018/7-10 |
 | § 77a Abs. 2 | 11.11.2015 | 01.01.2016 | geändert | 2015/6-24 |
+| § 77a Abs. 2 | 17.10.2018 | 01.01.2019 | geändert | 2018/7-10 |
+| § 77a Abs. 3 | 17.10.2018 | 01.01.2019 | eingefügt | 2018/7-10 |
 | § 77b | 21.11.2012 | 01.01.2014 | eingefügt | 2012/7-37 |
 | § 77c | 21.11.2012 | 01.01.2014 | eingefügt | 2012/7-37 |
 | § 77d | 21.11.2012 | 01.01.2014 | eingefügt | 2012/7-37 |
