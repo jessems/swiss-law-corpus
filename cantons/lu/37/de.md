@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/54356/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/54357/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10210"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 über die Aufgaben der Departemente und der
 Staatskanzlei sowie die Gliederung der
 Departemente in Dienststellen
-vom 6. Mai 2003 (Stand 1. April 2017)
+vom 6. Mai 2003 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 24 Absatz 1, 27 und 33 Absatz 2 des Organisationsgesetzes vom
@@ -327,7 +327,7 @@ Departementssekretariat
 4.
 Dienststelle Soziales und Gesellschaft
 4bis. * Dienststelle Asyl- und Flüchtlingswesen
-5. * Dienststelle Wirtschaft und Arbeit
+5. * …
 e.
 Justiz- und Sicherheitsdepartement
 1. * Departementssekretariat
@@ -412,6 +412,7 @@ Erlass
 § 8 Abs. 1, d., 3bis.
 § 8 Abs. 1, d., 4bis.
 § 8 Abs. 1, d., 5.
+§ 8 Abs. 1, d., 5.
 § 8 Abs. 1, e., 1.
 § 8 Abs. 1, e., 2.
 § 8 Abs. 1, e., 2.
@@ -461,6 +462,7 @@ Beschlussdatum
 22.10.2013
 30.08.2016
 18.01.2011
+20.11.2018
 13.11.2007
 25.06.2013
 14.03.2017
@@ -510,6 +512,7 @@ Inkrafttreten
 01.01.2014
 01.01.2017
 01.02.2011
+01.01.2019
 01.01.2008
 01.01.2014
 01.04.2017
@@ -559,6 +562,7 @@ geändert
 eingefügt
 eingefügt
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -608,6 +612,7 @@ G 2013 563
 G 2013 563
 G 2016-38
 G 2011 34
+G 2018-075
 G 2007 324
 G 2013 286
 G 2017-049
@@ -677,6 +682,7 @@ Beschlussdatum
 24.11.2015
 30.08.2016
 14.03.2017
+20.11.2018
 
 Inkrafttreten
 01.07.2003
@@ -726,6 +732,7 @@ Inkrafttreten
 01.01.2016
 01.01.2017
 01.04.2017
+01.01.2019
 
 Element
 Erlass
@@ -775,6 +782,7 @@ Erlass
 § 6 Abs. 1, e.
 § 8 Abs. 1, d., 4bis.
 § 8 Abs. 1, e., 2.
+§ 8 Abs. 1, d., 5.
 
 Änderung
 Erstfassung
@@ -824,6 +832,7 @@ eingefügt
 aufgehoben
 eingefügt
 geändert
+aufgehoben
 
 Fundstelle G
 G 2003 127
@@ -873,3 +882,4 @@ G 2015 341
 G 2015 341
 G 2016-38
 G 2017-049
+G 2018-075
