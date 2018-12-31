@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624"
 title: "Verordnung vom 19. Dezember 1966 über die Verrechnungssteuer (Verrechnungssteuerverordnung, VStV)"
 short: "VStV"
 lang: "de"
-version: "2017-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20170401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20170401-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 642.211
 
 (Verrechnungssteuerverordnung, VStV)1
-vom 19. Dezember 1966 (Stand am 1. April 2017)
+vom 19. Dezember 1966 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 73 Absatz 1 des Bundesgesetzes vom 13. Oktober 19652
@@ -918,7 +918,7 @@ Kapitalgewinne und des Kapitals zu verbuchen.
 Art. 30
 
 1 …37
-3.Fondsleitung
+3. Fondsleitung
 und Depotbank36
 2 Wo von Fondsleitung oder Depotbank die Rede ist, gelten die Vor-
 
@@ -1260,80 +1260,89 @@ Steuern
 nach Gesetz oder Verordnung Anspruch auf Rückerstattung dieser
 Steuer hätten. Das Verfahren richtet sich sinngemäss nach den Artikeln 25 und 26 Absätze 1, 2 und 4.
 
-Dritter Abschnitt: Steuer auf Lotteriegewinnen
-Art. 39
-I. Gegenstand
-der Steuer
-
-1 Erzielt ein Los oder Einsatz mehrere Geldtreffer, so ist für die Steu-
-
-erpflicht ihr Gesamtbetrag massgebend.
-2 Bei auf Teillose entfallenden Treffern ist für die Steuerpflicht der auf
-
-das Los gesamthaft entfallende Treffer massgebend.
-3 Lotterieähnliche Veranstaltungen im Sinne von Artikel 6 Absatz 2 des
-
-Gesetzes sind die durch Artikel 43 der Verordnung vom 27. Mai 192458
-zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen
-Wetten den Lotterien gleichgestellten Veranstaltungen, Preisausschreiben und Wettbewerbe.
-Art. 40
-II. Anmeldung
-als Steuerpflichtiger
-
-1 Wer im Inland eine Lotterie oder lotterieähnliche Veranstaltung, für
-
-die Geldtreffer von über 1000 Franken vorgesehen sind, durchführt
-oder gewerbsmässig Wetten abschliesst, hat sich, bevor er die Veranstaltung ankündigt, unaufgefordert bei der Eidgenössischen Steuerverwaltung anzumelden.59
-2 In der Anmeldung sind anzugeben: der Name (die Firma) und der Sitz
-
-des Veranstalters und eines allfälligen Vertreters; die Bezeichnung der
-Veranstaltung; die Zahl der Serien; für jede Serie gesondert die Lotteriesumme, die Zahl der Lose, die Zahl und der Gesamtbetrag der
-Gewinne; die Durchführungsfrist; der Ziehungstermin; die Frist, nach
-deren Ablauf nicht bezogene Gewinne verfallen (Art. 12 des BG vom 8.
-Juni 192360 betreffend die Lotterien und die gewerbsmässigen Wetten).
-3 Die für die Bewilligung der Veranstaltung zuständigen kantonalen
-
-Behörden haben die Veranstalter auf die Anmeldepflicht gemäss
-Absatz 1 hinzuweisen und der Eidgenössischen Steuerverwaltung
-jeweils ein Doppel ihrer dem Bundesamt für Polizei61 übermittelten
-Aufstellung über die erteilten Bewilligungen zuzustellen.
-
-58
-59
-60
-61
-
-20
-
-SR 935.511
-Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6087).
-SR 935.51
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
-
-Verrechnungssteuerverordnung
-
-642.211
+Dritter Abschnitt:
+Steuer auf Gewinnen aus Geldspielen sowie Lotterien
+und Geschicklichkeitsspielen zur Verkaufsförderung
+(Art. 6 VStG)58
+Art. 39 und 4059
+I. und II. …
 
 Art. 41
-III. Steuerentrichtung;
+III. Steuerentrichtung:
 Bescheinigung
+1. Gewinne aus
+Geldspielen
+a. Geldgewinne60
 
-1 Die Steuer ist auf dem Gesamtbetrag der für verkaufte Lose oder für
+1 Die Steuer ist auf dem Betrag der einzelnen Geldgewinne aus der
 
-Einsätze gezogenen Geldtreffer von über 1000 Franken zu berechnen
-und aufgrund der Abrechnung auf amtlichem Formular innert 30 Tagen
-nach der Ziehung unaufgefordert der Eidgenössischen Steuerverwaltung zu entrichten.62
+Teilnahme an Geldspielen von über 1 Million Franken zu berechnen.
+Sie ist aufgrund der Abrechnung auf amtlichem Formular innert
+30 Tagen nach der Resultatermittlung unaufgefordert der Eidgenössischen Steuerverwaltung zu entrichten.61
 2 Der Veranstalter hat der Eidgenössischen Steuerverwaltung Mittei-
 
 lung zu machen, wenn er vor dem Verkauf der Lose oder bevor der Verkauf aller Lose abgeschlossen ist, zu einer Ziehung schreiten will. Die
 Eidgenössische Steuerverwaltung setzt hierauf die Zahlungstermine
 fest.
-3 Der Veranstalter oder die Zahlstellen haben die Empfänger der um die
+3 …62
 
-Steuer gekürzten Treffer darauf hinzuweisen, dass sie die Steuer nur
-aufgrund einer Bescheinigung gemäss Artikel 3 Absatz 2 zurückerhalten, und ihnen auf Verlangen die Bescheinigung auszustellen.
+Art. 41a63
+b. Naturalgewinne
+
+58
+59
+60
+61
+62
+63
+
+20
+
+Die Meldung von Naturalgewinnen von über einer Million Franken aus
+der Teilnahme an Geldspielen ist auf amtlichem Formular innert
+90 Tagen nach der Resultatermittlung unaufgefordert der Eidgenössischen Steuerverwaltung einzureichen. Dem Formular ist eine gültige
+Wohnsitzbestätigung der Gewinnerin oder des Gewinners beizulegen.
+Artikel 41 Absatz 2 gilt sinngemäss.
+
+Fassung gemäss Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft
+seit 1. Jan. 2019 (AS 2018 5155).
+Aufgehoben durch Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, mit
+Wirkung seit 1. Jan. 2019 (AS 2018 5155).
+Fassung gemäss Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft
+seit 1. Jan. 2019 (AS 2018 5155).
+Fassung gemäss Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft
+seit 1. Jan. 2019 (AS 2018 5155).
+Aufgehoben durch Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, mit
+Wirkung seit 1. Jan. 2019 (AS 2018 5155).
+Eingefügt durch Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft
+seit 1. Jan. 2019 (AS 2018 5155).
+
+Verrechnungssteuerverordnung
+
+642.211
+
+Art. 41b64
+2. Gewinne aus
+Lotterien und
+Geschicklichkeitsspielen zur
+Verkaufsförderung
+a. Geldgewinne
+
+Die Steuer ist auf den einzelnen Geldgewinnen von über 1000 Franken
+aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung zu
+berechnen; sie ist aufgrund der Abrechnung auf amtlichem Formular
+innert 30 Tagen nach der Resultatermittlung unaufgefordert der Eidgenössischen Steuerverwaltung zu entrichten.
+Art. 41c65
+
+b. Naturalgewinne
+
+Die Meldung von Naturalgewinnen von über 1000 Franken aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung ist auf
+amtlichem Formular innert 90 Tagen nach der Resultatermittlung
+unaufgefordert der Eidgenössischen Steuerverwaltung einzureichen.
+Dem Formular ist eine gültige Wohnsitzbestätigung der Gewinnerin
+oder des Gewinners beizulegen.
 Art. 42
+
 IV. Rückforderung der
 Steuer auf nicht
 bezogenen
@@ -1363,14 +1372,17 @@ der Steuer
 Auflösung der
 Versicherung;
 Abtretung u.dgl.
-
-62
+64
+65
 
 1 Beruht eine Versicherungsleistung auf einer vorzeitigen Auflösung
 
-der Versicherung, so ist sie Gegenstand der Steuer, sofern der Versicherungsnehmer oder Anspruchsberechtigte im Zeitpunkt seines Auflösungsbegehrens (Rückkaufsbegehrens u.dgl.) oder bei der Auflösungserklärung des Versicherers Inländer ist.
+der Versicherung, so ist sie Gegenstand der Steuer, sofern der Versicherungsnehmer oder Anspruchsberechtigte im Zeitpunkt seines Auf-
 
-Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6087).
+Eingefügt durch Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft
+seit 1. Jan. 2019 (AS 2018 5155).
+Eingefügt durch Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft
+seit 1. Jan. 2019 (AS 2018 5155).
 
 21
 
@@ -1378,6 +1390,7 @@ Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 
 
 Steuern
 
+lösungsbegehrens (Rückkaufsbegehrens u.dgl.) oder bei der Auflösungserklärung des Versicherers Inländer ist.
 2 Wird eine Versicherung vorzeitig ganz oder teilweise aufgelöst, und
 
 übersteigt die Leistung des Versicherers allein oder zusammengerechnet mit den aufgrund der gleichen Versicherung schon ausgerichteten
@@ -1425,18 +1438,16 @@ Buchführungspflicht gemäss Artikel 2. Im Falle von Absatz 2 hat der
 Gruppenversicherungsnehmer der Eidgenössischen Steuerverwaltung
 seine Unterlagen über das Versicherungsverhältnis auf Verlangen vorzuweisen.
 
-4 Die Abgangsentschädigung an den versicherten Arbeitnehmer bei
-
-vorzeitiger Auflösung des Dienstverhältnisses bleibt von der Steuer
-ausgenommen, sofern sie von der Versicherungseinrichtung des bis-
-
 22
 
 Verrechnungssteuerverordnung
 
 642.211
 
-herigen Arbeitgebers unmittelbar und zwecks Einkaufs an diejenige des
+4 Die Abgangsentschädigung an den versicherten Arbeitnehmer bei
+
+vorzeitiger Auflösung des Dienstverhältnisses bleibt von der Steuer
+ausgenommen, sofern sie von der Versicherungseinrichtung des bisherigen Arbeitgebers unmittelbar und zwecks Einkaufs an diejenige des
 neuen Arbeitgebers überwiesen wird.
 5 Auf Einzelversicherungen, die eine Fürsorgeeinrichtung als Versi-
 
@@ -1480,19 +1491,20 @@ zulassen.
 
 rere Kapitalleistungen zu erbringen, so ist in der Meldung über die erste
 Leistung auf die später fällig werdenden Leistungen hinzuweisen.
+
+23
+
+642.211
+
+Steuern
+
 4 Zeitrenten sind bei der ersten Rentenzahlung als Kapitalleistung mit
 
 dem Barwert zu melden; die Berechnungsgrundlagen des Barwertes
 und die Fälligkeit der letzten Rentenzahlung sind anzugeben.
 5 Bei Leibrenten und Pensionen sind in der Meldung der ersten Rente
 
-der Beginn des Rentenlaufs, der Betrag der Jahresrente und die Fällig23
-
-642.211
-
-Steuern
-
-keitsdaten der künftigen Renten anzugeben; eine neue Meldung ist
+der Beginn des Rentenlaufs, der Betrag der Jahresrente und die Fälligkeitsdaten der künftigen Renten anzugeben; eine neue Meldung ist
 jeweils nur zu erstatten, wenn der Rentenbetrag erhöht wird oder der
 Anspruchsberechtigte wechselt.
 Art. 48
@@ -1582,10 +1594,12 @@ befreit waren, haben Anspruch auf Rückerstattung der von dieser Leistung abgezo
 Eidgenössischen Steuerverwaltung einzureichen.
 3 Der Anspruch wird in bar oder durch Verrechnung mit der vom
 
-Antragsteller zu entrichtenden Wehrsteuer63 befriedigt.
+Antragsteller zu entrichtenden Wehrsteuer66 befriedigt.
 Art. 53
 3. Versicherungskassen und
 Fürsorgeeinrichtungen
+
+66
 
 1 Anstalten, Kassen und sonstige Einrichtungen, die der Alters-, Inva-
 
@@ -1593,11 +1607,6 @@ liditäts- oder Hinterlassenenversicherung oder -fürsorge dienen, haben
 Anspruch auf Rückerstattung der Verrechnungssteuer, die von den
 Erträgen ihrer im eigenen oder im Namen der Einleger unterhaltenen
 Anlagen abgezogen wurde.
-2 Der Antrag ist der Eidgenössischen Steuerverwaltung einzureichen;
-
-umfasst er Erträge von Anlagen, die im Namen der Einleger unterhalten
-werden, so ist ihm ein Verzeichnis beizulegen, das die Namen und
-63
 
 Heute: direkte Bundessteuer
 
@@ -1607,6 +1616,10 @@ Heute: direkte Bundessteuer
 
 Steuern
 
+2 Der Antrag ist der Eidgenössischen Steuerverwaltung einzureichen;
+
+umfasst er Erträge von Anlagen, die im Namen der Einleger unterhalten
+werden, so ist ihm ein Verzeichnis beizulegen, das die Namen und
 Adressen dieser Einleger sowie den Betrag ihrer Anlagen und der auf
 sie entfallenden Bruttoerträge angibt.
 3 Dem einzelnen Einleger steht kein Anspruch auf Rückerstattung der
@@ -1625,13 +1638,13 @@ und Betriebssparkassen
 
 Absatz 2 des Gesetzes hat Anspruch auf Rückerstattung der Verrechnungssteuer für Rechnung des Einlegers, wenn dessen Anteil am
 Bruttoertrag 200 Franken im Kalenderjahr nicht übersteigt. Der Antrag
-ist bei der Eidgenössischen Steuerverwaltung einzureichen.64
+ist bei der Eidgenössischen Steuerverwaltung einzureichen.67
 2 Übersteigt dieser Anteil 200 Franken, so muss der Verein oder die
 
 Kasse den Einleger darauf hinweisen, dass dieser die Rückerstattung
 der Verrechnungssteuer selbst zu beantragen hat und sie nur aufgrund
 einer Bescheinigung nach Artikel 3 Absatz 2 zurückerhält. Auf Verlangen des Einlegers muss der Verein oder die Kasse die Bescheinigung
-ausstellen.65
+ausstellen.68
 3 Um
 
 unverhältnismässige Umtriebe zu vermeiden, kann die Eidgenössische Steuerverwaltung unter den von ihr festzulegenden Bedingungen und Auflagen einem Verein oder einer Kasse gestatten, die
@@ -1642,20 +1655,18 @@ Art. 55
 5. Personenvereinigungen und
 Vermögensmassen ohne Rechtspersönlichkeit
 
-64
-65
-66
 67
+68
+69
+70
 
 26
 
 Gleich den juristischen Personen haben Anspruch auf Rückerstattung
 der Verrechnungssteuer:
-a.66 Gemeinschaftsunternehmen (Baukonsortien und dgl.) und
-Stockwerkeigentümergemeinschaften (Art. 712a ff. Zivilgesetzbuch 67 ) für den auf Teilhaber mit Domizil im Inland
-entfallenden Anteil, wenn die Verrechnungssteuer von Kapitalerträgen auf Vermögenswerten abgezogen wurde, die ausschliesslich für Zwecke des Gemeinschaftsunternehmens bzw.
-zur Finanzierung der gemeinsamen Kosten und Lasten der
-Stockwerkeigentümergemeinschaft eingesetzt werden und so-
+a.69 Gemeinschaftsunternehmen (Baukonsortien und dgl.) und
+Stockwerkeigentümergemeinschaften (Art. 712a ff. Zivilgesetzbuch 70 ) für den auf Teilhaber mit Domizil im Inland
+entfallenden Anteil, wenn die Verrechnungssteuer von Kapitalerträgen auf Vermögenswerten abgezogen wurde, die aus-
 
 Fassung gemäss Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Jan. 2010 (AS 2009 3471).
 Fassung gemäss Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Jan. 2010 (AS 2009 3471).
@@ -1666,7 +1677,9 @@ Verrechnungssteuerverordnung
 
 642.211
 
-fern dem Rückerstattungsantrag ein Verzeichnis aller Beteiligten (enthaltend Name, Adresse, Wohnsitz und Beteiligungsquote) beigelegt wird;
+schliesslich für Zwecke des Gemeinschaftsunternehmens bzw.
+zur Finanzierung der gemeinsamen Kosten und Lasten der
+Stockwerkeigentümergemeinschaft eingesetzt werden und sofern dem Rückerstattungsantrag ein Verzeichnis aller Beteiligten (enthaltend Name, Adresse, Wohnsitz und Beteiligungsquote) beigelegt wird;
 b.
 
 Personenvereinigungen, die das Recht der Persönlichkeit nicht
@@ -1689,7 +1702,7 @@ II. Besondere
 Verhältnisse
 1. Privatbankiers
 
-1 Die dem Bankengesetz vom 8. November 193468 unterstellten Privatbankiers, die ihr Geschäft als Einzelfirma betreiben, haben den
+1 Die dem Bankengesetz vom 8. November 193471 unterstellten Privatbankiers, die ihr Geschäft als Einzelfirma betreiben, haben den
 Antrag auf Rückerstattung der Verrechnungssteuer, die von Einkünften
 aus Geschäftsaktiven abgezogen wurde, bei der Eidgenössischen
 Steuerverwaltung einzureichen.
@@ -1711,15 +1724,8 @@ Verrechnungssteuer.
 2 Die Rückerstattung richtet sich nach den für den Vertretenen oder
 
 Rechtsvorgänger massgebenden Bestimmungen.
-Art. 58
-3. Erbfälle
-a. Anspruch
 
-68
-
-1 Ist eine mit der Verrechnungssteuer belastete Leistung bei Lebzeiten
-
-des Erblassers fällig geworden, so steht der Anspruch auf Rückerstat-
+71
 
 SR 952.0
 
@@ -1729,7 +1735,13 @@ SR 952.0
 
 Steuern
 
-tung dieser Steuer an seiner Stelle den Erben zu, ohne Rücksicht auf
+Art. 58
+3. Erbfälle
+a. Anspruch
+
+1 Ist eine mit der Verrechnungssteuer belastete Leistung bei Lebzeiten
+
+des Erblassers fällig geworden, so steht der Anspruch auf Rückerstattung dieser Steuer an seiner Stelle den Erben zu, ohne Rücksicht auf
 ihren Wohnsitz oder Aufenthalt.
 2 Wird ein der Verrechnungssteuer unterliegender Ertrag eines Erb-
 
@@ -1767,33 +1779,35 @@ abweichende Ordnung vorsehen.
 steuerpflichtig, so hat jeder Erbe, dem nach Artikel 58 Absatz 2 ein
 Rückerstattungsanspruch zusteht, den Antrag bei der für ihn persönlich
 zuständigen Behörde einzureichen.
-Art. 60
-4. Mehrheit von
-Anspruchsberechtigten (Investment-Klub,
-Sport-TotoKlub, Versicherungsleistung)
 
 28
-
-1 Haben sich nicht mehr als 20 Personen vertragsmässig miteinander
-
-verbunden, um gemeinsam Anlagen in Wertpapieren zu tätigen und zu
-verwalten (Investment-Klub), so kann ihnen die Eidgenössische Steuerverwaltung unter den von ihr festzulegenden Bedingungen und
-Auflagen gestatten, die Rückerstattung der Verrechnungssteuer, die
-vom Ertrag der Wertpapiere abgezogen wurde, durch gemeinsamen
-Antrag beim Bund geltend zu machen.
 
 Verrechnungssteuerverordnung
 
 642.211
 
-2 Haben mehrere Personen durch gemeinsamen Einsatz einen um die
+Art. 60
+4. Mehrheit von 1 Haben sich nicht mehr als 20 Personen vertragsmässig miteinander
+Anspruchsverbunden, um gemeinsam Anlagen in Wertpapieren zu tätigen und zu
+berechtigten
+(Investmentverwalten (Investment-Klub), so kann ihnen die Eidgenössische SteuKlub, Geldspiele,
+erverwaltung unter den von ihr festzulegenden Bedingungen und
+Lotterien und
+GeschicklichAuflagen gestatten, die Rückerstattung der Verrechnungssteuer, die
+keitsspiele zur
+vom Ertrag der Wertpapiere abgezogen wurde, durch gemeinsamen
+Verkaufsförderung, VersicheAntrag beim Bund geltend zu machen.
+rungsleistung)72
+2 Haben mehrere Personen durch gemeinsame Teilnahme einen um die
 
-Verrechnungssteuer gekürzten Lotteriegewinn erzielt (Sport-TotoKlub u.dgl.), so ist die Rückerstattung von jedem Teilhaber nach
-Massgabe seines Anteils am Gewinn zu beantragen; dem Antrag ist
-eine vom Inhaber der Originalbescheinigung (Art. 41 Abs. 3) unterzeichnete Bescheinigung beizulegen, die alle Angaben der Originalbescheinigung enthält sowie den Gewinnanteil des Antragstellers
-nennt. Sind alle Teilhaber im gleichen Kanton steuerpflichtig, so kann
-ihnen die zuständige kantonale Behörde unter den von ihr festzulegenden Bedingungen und Auflagen gestatten, die Rückerstattung
-durch gemeinsamen Antrag geltend zu machen.
+Verrechnungssteuer gekürzten Geldspielgewinn oder Gewinn aus einer
+Lotterie oder einem Geschicklichkeitsspiel zur Verkaufsförderung
+erzielt, so ist die Rückerstattung von allen Teilnehmenden nach Massgabe ihres Anteils am Gewinn zu beantragen; dem Antrag ist eine vom
+Inhaber der Originalbescheinigung (Art. 3 Abs. 2) unterzeichnete
+Bescheinigung beizulegen, die alle Angaben der Originalbescheinigung
+enthält sowie den Gewinnanteil des Antragstellers nennt. Sind alle
+Teilnehmenden im gleichen Kanton steuerpflichtig, so kann ihnen die
+zuständige kantonale Behörde unter den von ihr festzulegenden Bedingungen und Auflagen gestatten, die Rückerstattung durch gemeinsamen Antrag geltend zu machen.73
 3 Waren auf eine um die Verrechnungssteuer gekürzte Versicherungs-
 
 leistung mehrere Personen anspruchsberechtigt, ist aber nur eine
@@ -1814,6 +1828,21 @@ Werte abgezogen wurde, wird nur zurückerstattet, wenn die Voraussetzungen zur R
 
 auf das Treuhandverhältnis hinzuweisen und die an ihm beteiligten
 Personen mit Namen und Adresse zu bezeichnen.
+
+72
+73
+
+Fassung gemäss Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft
+seit 1. Jan. 2019 (AS 2018 5155).
+Fassung gemäss Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft
+seit 1. Jan. 2019 (AS 2018 5155).
+
+29
+
+642.211
+
+Steuern
+
 Art. 62
 6. Termingeschäft an oder
 ausserhalb der
@@ -1825,12 +1854,6 @@ auf Rückerstattung der von diesem Ertrag abgezogenen Verrechnungssteuer dem Ter
 das Wertpapier und der Coupon gehörten, ansonsten dem Dritten, der
 bei Fälligkeit des Ertrages das Recht zur Nutzung des am Termin
 gelieferten Wertpapiers besass.
-
-29
-
-642.211
-
-Steuern
 
 Zweiter Abschnitt: Rückerstattung durch den Bund
 Art. 63
@@ -1864,33 +1887,30 @@ finden sinngemässe Anwendung.
 Art. 65
 III. Abschlagsrückerstattungen
 1. Voraussetzungen und
-Verfahren69
+Verfahren74
+
+74
+
+30
 
 1 Macht der Berechtigte glaubhaft, dass sich sein für das ganze Jahr
 
 berechneter Rückerstattungsanspruch auf mindestens 4 000 Franken
 belaufen wird, so gewährt ihm die Eidgenössische Steuerverwaltung
 auf Antrag Abschlagsrückerstattungen.
-2 …70
-3 Wer Abschlagsrückerstattungen erhalten hat, ist verpflichtet, innert
-
-drei Monaten nach Ablauf des betreffenden Jahres einen vollständigen
-Rückerstattungsantrag einzureichen und in ihm die erhaltenen Abschlagsrückerstattungen anzugeben.
-
-69
-70
-
-30
 
 Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
-Aufgehoben durch Ziff. I der V vom 22. Nov. 2000, mit Wirkung seit 1.Jan. 2001
-(AS 2000 2994).
 
 Verrechnungssteuerverordnung
 
 642.211
 
-Art. 65a71
+2 …75
+3 Wer Abschlagsrückerstattungen erhalten hat, ist verpflichtet, innert
+
+drei Monaten nach Ablauf des betreffenden Jahres einen vollständigen
+Rückerstattungsantrag einzureichen und in ihm die erhaltenen Abschlagsrückerstattungen anzugeben.
+Art. 65a76
 2. Bemessung
 
 1 Die
@@ -1925,6 +1945,10 @@ steuer durch die Kantone wird von der Eidgenössischen Steuerverwaltung ausgeüb
 Eidgenössische Steuerverwaltung sorgt für die gleichmässige
 Handhabung der Bundesvorschriften und erlässt die erforderlichen
 allgemeinen Weisungen an die kantonalen Behörden. Sie ist insbesondere befugt:
+
+75
+76
+
 a.
 
 die Verwendung bestimmter Formulare vorzuschreiben;
@@ -1934,6 +1958,16 @@ b.
 bei den Steuerbehörden der Kantone, Bezirke, Kreise und
 Gemeinden in alle massgebenden Unterlagen Einsicht zu nehmen, im Einzelfalle Untersuchungsmassnahmen anzuordnen
 und selber von den Untersuchungsbefugnissen eines Verrechnungssteueramtes Gebrauch zu machen;
+
+Aufgehoben durch Ziff. I der V vom 22. Nov. 2000, mit Wirkung seit 1.Jan. 2001
+(AS 2000 2994).
+Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
+
+31
+
+642.211
+
+Steuern
 
 c.
 
@@ -1947,17 +1981,7 @@ Verfahrens zu stellen.
 3 Die
 
 Eidgenössische Steuerverwaltung ist zur Beschwerde an das
-Bundesgericht berechtigt.72
-
-71
-
-Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
-
-31
-
-642.211
-
-Steuern
+Bundesgericht berechtigt.77
 
 Art. 67
 2. Kantonale
@@ -1994,32 +2018,33 @@ amtlichen Formular einzureichen.
 
 2 Dem Antrag ist unaufgefordert eine Bescheinigung über den Steuer-
 
-abzug (Art. 3 Abs. 2) beizulegen, wenn die Steuer, deren Rückerstattung beantragt wird, abgezogen wurde
-a.
+abzug (Art. 3 Abs. 2) beizulegen, wenn die Steuer, deren Rückerstattung beantragt wird:
 
-von Lotteriegewinnen (Art. 41 Abs. 3 und 60 Abs. 2);
+77
 
-b.
-
-vom Ertrag der Anlagen eines Sparvereins oder einer Betriebssparkasse, sofern die Rückerstattung vom Einleger zu beantragen ist (Art. 54 Abs. 2).
-
-Art. 6973
-2. …
-
-72
-
-73
+78
 
 32
 
+a.
+
+aus Geldspielgewinnen oder Gewinnen aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung stammt;
+
+b.
+
+aus dem Ertrag der Anlagen eines Sparvereins oder einer Betriebssparkasse stammt, sofern die Rückerstattung vom Einleger zu beantragen ist (Art. 54 Abs. 2).78
+
 Fassung gemäss Ziff. II 46 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
 (AS 2006 4705).
-Aufgehoben durch Anhang Ziff. 4 der V vom 14. Aug. 2013 über die zeitliche Bemessung
-der direkten Bundessteuer, mit Wirkung seit 1. Jan. 2014 (AS 2013 2773).
+Fassung gemäss Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft
+seit 1. Jan. 2019 (AS 2018 5155).
 
 Verrechnungssteuerverordnung
 
 642.211
+
+Art. 6979
+2. …
 
 Dritter Titel: Schlussbestimmung
 Art. 70
@@ -2028,51 +2053,58 @@ Inkrafttreten
 1 Diese Verordnung tritt am 1. Januar 1967 in Kraft.
 2 Auf den gleichen Zeitpunkt sind die Verfügungen des Eidgenössi-
 
-schen Finanz- und Zolldepartements Nr. 1 a vom 20. November 194474,
-Nr. 2 vom 30. Juni 194475, Nr. 3 vom 21. Januar 194676 und Nr. 4 b
-vom 19. Dezember 195177 über die Verrechnungssteuer sowie vom 31.
-August 1945 78 über die Sicherung der Steueransprüche bei Versicherungen aufgehoben.
+schen Finanz- und Zolldepartements Nr. 1 a vom 20. November 194480,
+Nr. 2 vom 30. Juni 194481, Nr. 3 vom 21. Januar 194682 und Nr. 4 b
+vom 19. Dezember 195183 über die Verrechnungssteuer sowie vom 31.
+August 1945 84 über die Sicherung der Steueransprüche bei Versicherungen aufgehoben.
 
-Schlussbestimmungen der Änderung vom 22. November 200079
-1 Die geänderten Bestimmungen gelten für die nach dem 31. Dezember 2000 fällig
+Schlussbestimmungen der Änderung vom 22. November
+200085
+1 Die geänderten Bestimmungen gelten für die nach dem 31. Dezember
 
-werdenden steuerbaren Leistungen. Artikel 24a gilt für Fälle, in denen die Frist nach
-Artikel 4a Absatz 2 des Gesetzes nach dem 31. Dezember 2000 abläuft.
-2 Die Aufhebung von Artikel 14 Absatz 2 gilt für die nach dem 31. Dezember 2000
+2000 fällig werdenden steuerbaren Leistungen. Artikel 24a gilt für
+Fälle, in denen die Frist nach Artikel 4a Absatz 2 des Gesetzes nach
+dem 31. Dezember 2000 abläuft.
+2 Die
 
-neu ausgegebenen Obligationen, Serienschuldbriefe und Seriengülten.
+Aufhebung von Artikel 14 Absatz 2 gilt für die nach dem
+31. Dezember 2000 neu ausgegebenen Obligationen, Serienschuldbriefe und Seriengülten.
 
-Übergangsbestimmung zur Änderung vom 15. Oktober 200880
-Diese Änderung gilt für die nach dem 31. Dezember 2008 fällig werdenden
-steuerbaren Leistungen.
+Übergangsbestimmung zur Änderung vom 15. Oktober
+200886
+Diese Änderung gilt für die nach dem 31. Dezember 2008 fällig werdenden steuerbaren Leistungen.
 
-Übergangsbestimmung zur Änderung vom 18. Juni 201081
-Die geänderten Bestimmungen gelten für die nach dem 31. Juli 2010 fällig
-werdenden steuerbaren Leistungen.
-
-74
-75
-76
-77
-78
 79
 80
 81
+82
+83
+84
+85
+86
 
+Aufgehoben durch Anhang Ziff. 4 der V vom 14. Aug. 2013 über die zeitliche Bemessung
+der direkten Bundessteuer, mit Wirkung seit 1. Jan. 2014 (AS 2013 2773).
 [BS 6 338]
-
 [BS 6 341]
 [BS 6 343]
 [AS 1951 1274]
 [BS 6 348]
 AS 2000 2994
 AS 2008 5073
-AS 2010 2963
 
 33
 
 642.211
 
+Steuern
+
+Übergangsbestimmung zur Änderung vom 18. Juni 201087
+Die geänderten Bestimmungen gelten für die nach dem 31. Juli 2010
+fällig werdenden steuerbaren Leistungen.
+
+87
+
 34
 
-Steuern
+AS 2010 2963
