@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "290"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/55168/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/184702/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10384"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Einführungsgesetz
 zum Bundesgesetz über Schuldbetreibung und
 Konkurs
 (EGSchKG)
-vom 22. Oktober 1996 (Stand 1. Mai 2016)
+vom 22. Oktober 1996 (Stand 1. Januar 2019)
 
 Der Grosse Rat des Kantons Luzern,
 gestützt auf Artikel 1 der Schlussbestimmungen des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 1889 (SchKG)1,
@@ -64,7 +64,8 @@ Ausserordentliche Stellvertretung
 Das Bezirksgericht bezeichnet einen ausserordentlichen Stellvertreter, wenn der Betreibungsbeamte und sein Stellvertreter an der Ausübung ihres Amts verhindert sind. *
 1
 
-Das Kantonsgericht3 bezeichnet einen ausserordentlichen Stellvertreter, wenn der Konkursbeamte und sein Stellvertreter an der Ausübung ihres Amts verhindert sind.
+Das Kantonsgericht3 bezeichnet einen ausserordentlichen Stellvertreter, wenn der
+Konkursbeamte und sein Stellvertreter an der Ausübung ihres Amts verhindert sind.
 2
 
 § 4
@@ -117,6 +118,13 @@ Nr. 290
 
 3
 
+§ 7a *
+
+Verbote der gewerbsmässigen Vertretung
+Die untere Aufsichtsbehörde ist zuständig für Verbote der gewerbsmässigen Vertretung
+gemäss Artikel 27 Absatz 1 SchKG.
+1
+
 1.3 Übernahme von Sachwaltermandaten
 § 8
 Zur Übernahme und Ausführung von Sachwaltermandaten gemäss SchKG6, insbesondere bei der Durchführung gerichtlicher Nachlassverträge und bei Notstundungen, sowie
@@ -143,21 +151,19 @@ das Mandat mitbetreut. *
 1
 
 Der Kanton haftet für den Schaden, den die Beamten und Angestellten, ihre Hilfspersonen, die ausseramtlichen Konkursverwalter, die Sachwalter, die Liquidatoren, die Aufsichts- und Gerichtsbehörden sowie die Polizei bei der Erfüllung der Aufgaben, die ihnen das SchKG zuweist, widerrechtlich verursachen.
-2
-
-Der Rückgriff auf die Schadensverursacher für den Schaden, für den der Kanton aufzukommen hat, richtet sich nach den Bestimmungen des kantonalen Haftungsgesetzes vom
-13. September 19887.
 
 6
-7
 
 SR 281.1
-SRL Nr. 23
 
 4
 
 Nr. 290
 
+2
+
+Der Rückgriff auf die Schadensverursacher für den Schaden, für den der Kanton aufzukommen hat, richtet sich nach den Bestimmungen des kantonalen Haftungsgesetzes vom
+13. September 19887.
 3
 
 Die Betreibungs- und die Konkursbeamten und ihre Stellvertreter sowie die ausseramtlichen Konkursverwalter, die Sachwalter und die Liquidatoren haben eine Haftpflichtversicherung abzuschliessen oder den Nachweis zu erbringen, dass sie in die Haftpflichtversicherung der Gemeinde eingeschlossen sind. Das Kantonsgericht bestimmt die Höhe
@@ -199,14 +205,19 @@ Das Kantonsgericht kann einem geeigneten Bewerber ein provisorisches Fähigkeits
 
 Das Kantonsgericht kann Bewerbern, die über gleichwertige Prüfungsausweise verfügen oder sich in anderer Weise über ihre fachliche Qualifikation ausgewiesen haben, die
 Prüfung ganz oder teilweise erlassen.
-4
 
-Das Kantonsgericht erlässt eine Prüfungsverordnung, setzt die Prüfungsgebühr fest und
-wählt eine Prüfungskommission, in der die Betreibungs- und Konkursbeamten angemessen vertreten sind.
+7
+
+SRL Nr. 23
 
 Nr. 290
 
 5
+
+4
+
+Das Kantonsgericht erlässt eine Prüfungsverordnung, setzt die Prüfungsgebühr fest und
+wählt eine Prüfungskommission, in der die Betreibungs- und Konkursbeamten angemessen vertreten sind.
 
 § 14
 
@@ -265,7 +276,6 @@ Die Amtsenthebung kann nur durch die obere Aufsichtsbehörde verhängt werden.
 
 Gegen jede Disziplinarverfügung der unteren Aufsichtsbehörde können die Betroffenen
 bei der oberen Aufsichtsbehörde innert zehn Tagen Beschwerde einreichen.
-
 8
 
 SR 281.35. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
@@ -343,7 +353,7 @@ Nr. 290
 3
 
 Stehen Pflichtverletzungen im Zusammenhang mit einer Parteivertretung, kommen die
-Disziplinarmassnahmen nach § 11 des Anwaltsgesetzes 10 zur Anwendung. *
+Disziplinarmassnahmen nach § 11 des Anwaltsgesetzes10 zur Anwendung. *
 4
 
 Die disziplinarrechtliche Verantwortlichkeit besteht ohne Rücksicht auf ein Strafverfahren oder einen Zivilprozess.
@@ -421,7 +431,8 @@ SchKG. *
 § 29
 
 Grundpfandrechte des kantonalen Rechts
-Bei Grundpfandrechten des kantonalen Rechts wird der bei der Verwertung des Grundstücks nicht gedeckte Betrag der Pfandsumme im Grundpfandverwertungs- und Konkursverfahren als persönliche Schuld behandelt.
+Bei Grundpfandrechten des kantonalen Rechts wird der bei der Verwertung des Grundstücks nicht gedeckte Betrag der Pfandsumme im Grundpfandverwertungs- und
+Konkursverfahren als persönliche Schuld behandelt.
 1
 
 § 30
@@ -447,14 +458,14 @@ a.
 Gesetz betreffend die Anwendung des Bundesgesetzes über Schuldbetreibung und
 Konkurs vom 11. April 1889, vom 30. November 191513,
 b.
-Gesetz über die Ausübung des Sachwalterberufs vom 6. Oktober 1942 14.
+Gesetz über die Ausübung des Sachwalterberufs vom 6. Oktober 194214.
 1
 
 § 33
 
 Änderung von Erlassen
 
-Das Gesetz über die Gerichtsorganisation vom 28. Januar 1913 15 sowie das Gewerbepolizeigesetz vom 23. Januar 199516 werden gemäss Anhang17 geändert.
+Das Gesetz über die Gerichtsorganisation vom 28. Januar 191315 sowie das Gewerbepolizeigesetz vom 23. Januar 199516 werden gemäss Anhang17 geändert.
 1
 
 12
@@ -462,16 +473,16 @@ Das Gesetz über die Gerichtsorganisation vom 28. Januar 1913 15 sowie das Gewer
 14
 15
 16
-17
 
 SR 272
 G X 101 (SRL Nr. 290)
 (G XIII 38 (SRL Nr. 970)
 SRL Nr. 260
 SRL Nr. 955
-Die Erlassänderungen, die der Grosse Rat am 22. Oktober 1996 zusammen mit dem Einführungsge-
 
 Nr. 290
+
+9
 
 § 34
 
@@ -479,15 +490,15 @@ Inkrafttreten
 Das Gesetz tritt am 1. Januar 1997 in Kraft. Es unterliegt dem fakultativen Referendum18.
 1
 
+17
+
 18
 
-setz zum Bundesgesetz über Schuldbetreibung und Konkurs beschlossen hat, bilden gemäss § 33
+Die Erlassänderungen, die der Grosse Rat am 22. Oktober 1996 zusammen mit dem Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs beschlossen hat, bilden gemäss § 33
 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 11. Januar
 1997 in der Gesetzessammlung veröffentlicht wurde (G 1997 21). Bei der vorliegenden Ausgabe
 wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
 Die Referendumsfrist lief am 27. Dezember 1996 unbenützt ab (K 1997 39).
-
-9
 
 10
 
@@ -501,6 +512,7 @@ Erlass
 § 3 Abs. 1
 § 4 Abs. 1
 §5
+§ 7a
 § 8 Abs. 1
 § 8 Abs. 2
 § 8 Abs. 3
@@ -526,6 +538,7 @@ Beschlussdatum
 10.05.2010
 10.05.2010
 10.05.2010
+10.09.2018
 25.01.2016
 25.01.2016
 25.01.2016
@@ -551,6 +564,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2019
 01.05.2016
 01.05.2016
 01.05.2016
@@ -576,6 +590,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 eingefügt
@@ -601,6 +616,7 @@ G 2010 129
 G 2010 129
 G 2010 129
 G 2010 129
+G 2018-063
 G 2016 67
 G 2016 67
 G 2016 67
@@ -648,6 +664,7 @@ Beschlussdatum
 25.01.2016
 25.01.2016
 25.01.2016
+10.09.2018
 
 Inkrafttreten
 01.01.1997
@@ -673,6 +690,7 @@ Inkrafttreten
 01.05.2016
 01.05.2016
 01.05.2016
+01.01.2019
 
 Element
 Erlass
@@ -698,6 +716,7 @@ Titel 1.4
 § 8 Abs. 2
 § 8 Abs. 3
 § 23 Abs. 2
+§ 7a
 
 Änderung
 Erstfassung
@@ -723,6 +742,7 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
 
 Fundstelle G
 K 1996 2897 | G 1997 12
@@ -748,3 +768,4 @@ G 2016 67
 G 2016 67
 G 2016 67
 G 2016 67
+G 2018-063
