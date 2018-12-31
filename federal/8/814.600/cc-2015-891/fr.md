@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Ordonnance du 4 décembre 2015 sur la limitation et l'élimination des déchets (Ordonnance sur les déchets, OLED)"
 short: "OLED"
 lang: "fr"
-version: "2018-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20181101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-891-20181101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-891-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la limitation et l’élimination des déchets
 814.600
 
 (Ordonnance sur les déchets, OLED)
-du 4 décembre 2015 (Etat le 1er novembre 2018)
+du 4 décembre 2015 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 29, 30a, let. c, 30b, al. 1, 30c, al. 3, 30d, let. a, 30h, al. 1, 39, al. 1, 45 et
@@ -429,10 +429,11 @@ thermique de ces boues doit être récupéré et faire l’objet d’une valoris
 
 l’objet d’une valorisation matière, à moins que ces farines et poudres ne soient
 utilisées comme fourrage.
-3 Si les résidus contenant du phosphore sont destinés à être utilisés comme engrais, il
+3 Lors du recyclage du phosphore contenu dans les déchets visés aux al. 1 ou 2, les
 
-faut en éliminer les polluants lors de la récupération du phosphore de sorte que
-l’engrais satisfasse aux exigences de l’annexe 2.6, ch. 2.2, ORRChim7.8
+polluants présents doivent être éliminés selon l’état de la technique. Si le phosphore
+récupéré est utilisé pour la fabrication d’un engrais, il faut en plus satisfaire aux
+exigences figurant dans l’annexe 2.6, ch. 2.2.4, ORRChim7.8
 
 7
 8
@@ -440,8 +441,8 @@ l’engrais satisfasse aux exigences de l’annexe 2.6, ch. 2.2, ORRChim7.8
 6
 
 RS 814.81
-Nouvelle teneur selon le ch. II 1 de l’O du 25 oct. 2017, en vigueur depuis le
-1er janv. 2018 (RO 2017 5963).
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 31 oct. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 4205).
 
 814.600
 
