@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "172.311"
 title: "Quellensteuerverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/81890/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/81897/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16614"
 format: "pdf-layout"
 ---
@@ -41,7 +41,7 @@ Die Stellung eingetragener Partnerinnen und Partner im Sinne des eidgenössische
 
 ###### § 4[^7] 2. Steuertarife – a) Im Allgemeinen
 
-# [^1] Der Steuerabzug an der Quelle richtet sich nach folgenden Tarifen:
+<sup>1</sup> Der Steuerabzug an der Quelle richtet sich nach folgenden Tarifen:
 
 - a) Tarif A für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende und verwitwete Personen, die nicht mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben;
 - b) Tarif B für in rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatten, bei welchen nur ein Ehegatte erwerbstätig ist;
@@ -203,7 +203,7 @@ Die Bestimmungen der Steuerbezugsverordnung vom 19. Dezember 2000 über Vollstre
 
 ###### § 27[^19] 8. Bezugsprovision
 
-<sup>1</sup> Die Schuldner der steuerbaren Leistungen erhalten für ihre Mitwirkung Bezugsprovisionen in der Höhe von 3 Prozent des Steuerbetrags. Die kantonale Steuerverwaltung regelt die Modalitäten.
+<sup>1</sup> Die Schuldner der steuerbaren Leistungen erhalten für ihre Mitwirkung Bezugsprovisionen in der Höhe von 2 Prozent des Steuerbetrags. Die kantonale Steuerverwaltung regelt die Modalitäten.
 
 <sup>2</sup> Verletzen die Schuldner der steuerbaren Leistungen ihre Verfahrenspflichten, kann die kantonale Steuerverwaltung die Bezugsprovisionen herabsetzen oder streichen.
 
@@ -239,7 +239,7 @@ Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft[^22] und ers
 
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 20-56 mit Änderungen vom 4. Juni 2002 (GS 20-213), vom 19. Dezember 2006 (GS 21-108), vom 15. Dezember 2009 (GS 22-85b), vom 10. Dezember 2013 (GS 23-95) und vom 21. Oktober 2014 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 24-19c).
+[^1]: GS 20-56 mit Änderungen vom 4. Juni 2002 (GS 20-213), vom 19. Dezember 2006 (GS 21-108), vom 15. Dezember 2009 (GS 22-85b), vom 10. Dezember 2013 (GS 23-95), vom 21. Oktober 2014 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 24-19c) und vom 27. November 2018 (GS 25-34).
 [^2]: SRSZ 172.200.
 [^3]: SR 642.11.
 [^4]: Fassung vom 15. Dezember 2009 (Abs. 2 neu).
@@ -257,8 +257,8 @@ Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung auf
 [^16]: Abs. 2 in der Fassung vom 10 Dezember 2013; Abs. 1 in der Fassung vom 21. Oktober 2014.
 [^17]: Abs. 1 in der Fassung vom 19. Dezember 2006; Abs. 2 und 3 in der Fassung vom und Abs. 1a aufgehoben am 10. Dezember 2013.
 [^18]: Abs. 1 in der Fassung vom 19. Dezember 2006.
-[^19]: Abs. 3 neu eingefügt am 15. Dezember 2009; Abs. 1 und 2 in der Fassung vom 21. Oktober 2014.
+[^19]: Abs. 3 neu eingefügt am 15. Dezember 2009; Abs. 2 in der Fassung vom 21. Oktober 2014; Abs. 1 in der Fassung vom 27. November 2018.
 [^20]: Neu eingefügt am 10. Dezember 2013.
 [^21]: Neu eingefügt am 21. Oktober 2014.
-[^22]: Abl 2001 348; Änderungen vom 4. Juni 2002 am 1. Juni 2002 (Abl 2002 957), vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2006 2297), vom 15. Dezember 2009 am 1. Januar 2010 (Abl 2009 2933), vom 10. Dezember 2013 am 1. Januar 2014 (Abl 2013 2979) und vom 21. Oktober 2014 am 1. Januar 2015 (Abl 2014 2452) in Kraft getreten.
+[^22]: Abl 2001 348; Änderungen vom 4. Juni 2002 am 1. Juni 2002 (Abl 2002 957), vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2006 2297), vom 15. Dezember 2009 am 1. Januar 2010 (Abl 2009 2933), vom 10. Dezember 2013 am 1. Januar 2014 (Abl 2013 2979), vom 21. Oktober 2014 am 1. Januar 2015 (Abl 2014 2452) und 27. November 2018 am 1. Januar 2019 (Abl 2018 2706) in Kraft getreten.
 [^23]: GS 18-523.
