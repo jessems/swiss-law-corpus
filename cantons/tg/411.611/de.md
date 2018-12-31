@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.611"
 title: "Verordnung des Regierungsrates zum Gesetz über Beitragsleistungen an die Schulgemeinden"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/88136/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/88139/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17853"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des Regierungsrates zum Gesetz über
 Beitragsleistungen an die Schulgemeinden
 (Beitragsverordnung)
-vom 28. September 2010 (Stand 1. Januar 2018)
+vom 28. September 2010 (Stand 1. Januar 2019)
 
 1. Beiträge an den Besoldungsaufwand
 1.1. Besoldungspauschale
@@ -41,7 +41,7 @@ Primarschule:
 Kindergarten:
 1.67;
 2. * Primarschule:
-1.71;
+1.72;
 3. * Sekundarschule:
 2.10.
 § 3
@@ -55,7 +55,7 @@ Besoldung Schulleitung
 
 411.611
 
-RRV Beitragsverordnung
+Beitragsverordnung
 
 Die anrechenbare Besoldung der Schulleitung pro Schülerin oder Schüler ergibt
 sich aus der Berechnung des Minimalpensums gemäss § 19 Absatz 1 der Verordnung des Regierungsrates über die Volksschule 1).
@@ -95,7 +95,7 @@ ein Beitrag in der Höhe von Fr. 30.– pro Schülerin oder Schüler angerechnet
 
 411.111
 
-RRV Beitragsverordnung
+Beitragsverordnung
 
 411.611
 
@@ -139,7 +139,7 @@ Fr. 500.– pro anerkannte Schülerin oder anerkannten Schüler aus. *
 
 411.611
 
-RRV Beitragsverordnung
+Beitragsverordnung
 
 § 13a * Integrationsklassen
 1 Der Kanton leistet für Mehrkosten, die mit der Führung der Integrationskurse im
@@ -178,7 +178,7 @@ fest, welche zur Festlegung der Berechnungselemente notwendig sind. *
 
 411.114
 
-RRV Beitragsverordnung
+Beitragsverordnung
 
 411.611
 
@@ -227,7 +227,7 @@ Inkrafttreten
 
 411.611
 
-RRV Beitragsverordnung
+Beitragsverordnung
 
 Änderungstabelle - Nach Paragraph
 Element
@@ -236,6 +236,7 @@ Erlass
 § 1 Abs. 3
 § 2 Abs. 1, 3.
 § 2 Abs. 2
+§ 2 Abs. 2, 2.
 § 2 Abs. 2, 2.
 § 2 Abs. 2, 3.
 § 3 Abs. 3
@@ -276,6 +277,7 @@ Beschluss
 12.08.2014
 20.12.2011
 06.12.2016
+11.12.2018
 12.08.2014
 18.12.2012
 12.12.2017
@@ -313,6 +315,7 @@ Inkrafttreten
 01.01.2015
 01.01.2012
 01.01.2017
+01.01.2019
 01.01.2015
 01.01.2013
 01.01.2018
@@ -345,6 +348,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -387,6 +391,7 @@ ABl. 39/2010
 33/2014
 51/2011
 49/2016
+50/2018
 33/2014
 51/2012
 50/2017
