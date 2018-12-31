@@ -3,344 +3,190 @@ jurisdiction: "GR"
 number: "219.100"
 title: "Verordnung betreffend die Aufsicht über die Stiftungen"
 lang: "rm"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/48811/rm"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/263079/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9202"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-219.100
-
 Ordinaziun davart la surveglianza da las fundaziuns
-dals 05-02-2008 (versiun dals 01-06-2012)
 
-sa basond sin l'art. 21 al. 3 da la lescha introductiva tar il cudesch civil svizzer 1)
+dals 05-02-2008 (versiun dals 01-01-2019)
+
+sa basond sin l'art. 21 al. 3 da la lescha introductiva tar il cudesch civil svizzer[^1]
+
 relaschada da la regenza ils 5 da favrer 2008
 
-1. Disposiziuns generalas
-Art. 1
-Champ d'applicaziun
-1
-Questa ordinaziun regla la cumpetenza e la procedura per la surveglianza da las
-fundaziuns dal dretg privat e public che han lur sedia en il chantun Grischun.
-Art. 2
-Cumpetenza
-1
-L'administraziun da finanzas dal chantun Grischun è l'autoritad da surveglianza e
-da modificaziun (numnada qua sutvart autoritad da surveglianza).
+# 1. Disposiziuns generalas
 
-2. Obligaziuns da las fundaziuns
-Art. 3
-Princip
-1
-La fundaziun ademplescha las incumbensas che la vegnan attribuidas tras la
-legislaziun, tras il document da fundaziun e tras ulteriuras disposiziuns.
-Art. 4
-Rapport annual
-1
-Entaifer 6 mais suenter la conclusiun da l'onn da gestiun suttametta l'organ suprem
-da la fundaziun a l'autoritad da surveglianza, e quai senza vegnir intimà:
-a)
-il quint annual (bilantscha e quint da gudogn e da perdita) ch'è suttascrit en
-moda giuridicamain valaivla, inclusiv il protocol d'approvaziun;
-b)
-il register da las vaglias;
-c)
-il rapport dal post da revisiun;
-1)
+###### Art. 1 Champ d'applicaziun
 
-DG 210.100
+<sup>1</sup> Questa ordinaziun regla la cumpetenza e la procedura per la surveglianza da las fundaziuns dal dretg privat e public che han lur sedia en il chantun Grischun.
 
-* tabellas da las modificaziuns a la fin dal relasch
+###### Art. 2 Cumpetenza
 
-1
+<sup>1</sup> L'administraziun da finanzas dal chantun Grischun è l'autoritad da surveglianza e da modificaziun (numnada qua sutvart autoritad da surveglianza).
 
-219.100
-d)
+# 2. Obligaziuns da las fundaziuns
 
-il rapport davart l'activitad commerziala.
+###### Art. 3 Princip
 
-Art. 5
-Ulteriurs documents
-1
-Sin dumonda da l'autoritad da surveglianza inoltrescha la fundaziun ulteriurs
-documents.
-Art. 6
-Reglaments
-1
-Reglaments novs u revedids ston vegnir inoltrads a l'autoritad da surveglianza
-senza vegnir intimà.
-Art. 7
-Obligaziun d'infurmaziun
-1
-L'autoritad da surveglianza sto vegnir infurmada davart eveniments en ina
-fundaziun, sche quels pretendan ina intervenziun svelta e sche quels han ina
-influenza essenziala sin la facultad da la fundaziun u sin sia ulteriura activitad.
+<sup>1</sup> La fundaziun ademplescha las incumbensas che la vegnan attribuidas tras la legislaziun, tras il document da fundaziun e tras ulteriuras disposiziuns.
 
-3. Incumbensas da l'autoritad da surveglianza
-Art. 8
-Princip
-1
-L'autoritad da surveglianza ademplescha las incumbensas che la vegnan attribuidas
-tras la legislaziun. Per ademplir sias incumbensas relascha ella las disposiziuns
-necessarias. Ella maina in register davart las fundaziuns classicas che han lur sedia
-en il chantun Grischun.
-2
-L'autoritad da surveglianza prenda invista dals documents inoltrads. Questa invista
-na distgargia betg ils organs responsabels da la fundaziun.
-Art. 9
-Disposiziuns
-1
-L'autoritad da surveglianza relascha cunzunt disposiziuns davart:
-a)
-la subordinaziun da la fundaziun sut sia surveglianza;
-b)
-la midada u la nova formulaziun dal document da fundaziun u d'autras basas
-giuridicas;
-c)
-l'approvaziun da transferiments da facultad e l'approvaziun da fusiuns;
-d)
-la dissoluziun da la fundaziun.
-Art. 10
-Meds da surveglianza
-1
-L'autoritad da surveglianza prenda mesiras adattadas per eliminar mancanzas,
-cunzunt cun:
-a)
-dar instrucziuns als organs da la fundaziun u al post da revisiun;
-b)
-abolir u midar conclus dals organs da la fundaziun;
-c)
-relaschar ils organs da la fundaziun ed installar in'administraziun interimistica;
-d)
-sa procurar expertisas;
-2
+###### Art. 4 Rapport annual
 
-219.100
-e)
-f)
-g)
+<sup>1</sup> Entaifer 6 mais suenter la conclusiun da l'onn da gestiun suttametta l'organ suprem da la fundaziun a l'autoritad da surveglianza, e quai senza vegnir intimà: \*
 
-controllar la gestiun e la contabilitad a la sedia da la fundaziun;
-ordinar execuziuns d'uffizi;
-pronunziar multas.
+- a) \* il quint annual ch'è suttascrit en moda giuridicamain valaivla e che consista da la bilantscha, dal quint economic e da l'agiunta;
+- b) \* il protocol d'approvaziun;
+- c) \* il register da las vaglias;
+- d) \* il rapport dal post da revisiun;
+- e) \* il rapport davart l'activitad commerziala.
 
-4. Taxas
-Art. 11 *
-Taxa fundamentala
-1
-A maun dal rapport annual incassescha l'autoritad da surveglianza las suandantas
-taxas per sia activitad da surveglianza. Questas taxas sa drizzan tenor la facultad
-brutta confurm a la bilantscha.
-Facultad brutta
+Fundaziuns ch'èn deliberadas da l'obligaziun da revisiun tenor l'artitgel 83b alinea 2 dal cudesch civil svizzer[^2] inoltreschan ina decleraziun da la cumplettadad empè dal rapport da revisiun.
 
-Taxa
+###### Art. 5 Ulteriurs documents
 
-fin CHF 100 000
+<sup>1</sup> Sin dumonda da l'autoritad da surveglianza inoltrescha la fundaziun ulteriurs documents.
 
-CHF 150
+###### Art. 6 Reglaments
 
-fin CHF 300 000
+<sup>1</sup> Reglaments novs u revedids ston vegnir inoltrads a l'autoritad da surveglianza senza vegnir intimà.
 
-CHF 250
+###### Art. 7 Obligaziun d'infurmaziun
 
-fin CHF 500 000
+<sup>1</sup> L'autoritad da surveglianza sto vegnir infurmada davart eveniments en ina fundaziun, sche quels pretendan ina intervenziun svelta e sche quels han ina influenza essenziala sin la facultad da la fundaziun u sin sia ulteriura activitad.
 
-CHF 350
+# 3. Incumbensas da l'autoritad da surveglianza
 
-fin CHF 700 000
+###### Art. 8 Princip
 
-CHF 500
+<sup>1</sup> L'autoritad da surveglianza ademplescha las incumbensas che la vegnan attribuidas tras la legislaziun. Per ademplir sias incumbensas relascha ella las disposiziuns necessarias. Ella maina in register davart las fundaziuns classicas che han lur sedia en il chantun Grischun.
 
-fin CHF 1 000 000
+<sup>2</sup> L'autoritad da surveglianza prenda invista dals documents inoltrads. Questa invista na distgargia betg ils organs responsabels da la fundaziun.
 
-CHF 600
+###### Art. 9 Disposiziuns
 
-fin CHF 2 000 000
+<sup>1</sup> L'autoritad da surveglianza relascha cunzunt disposiziuns davart:
 
-CHF 800
+- a) la subordinaziun da la fundaziun sut sia surveglianza;
+- b) la midada u la nova formulaziun dal document da fundaziun u d'autras basas giuridicas;
+- c) l'approvaziun da transferiments da facultad e l'approvaziun da fusiuns;
+- d) la dissoluziun da la fundaziun.
 
-fin CHF 3 000 000
+###### Art. 10 Meds da surveglianza
 
-CHF 900
+<sup>1</sup> L'autoritad da surveglianza prenda mesiras adattadas per eliminar mancanzas, cunzunt cun:
 
-fin CHF 4 000 000
+- a) dar instrucziuns als organs da la fundaziun u al post da revisiun;
+- b) abolir u midar conclus dals organs da la fundaziun;
+- c) relaschar ils organs da la fundaziun ed installar in'administraziun interimistica;
+- d) sa procurar expertisas;
+- e) controllar la gestiun e la contabilitad a la sedia da la fundaziun;
+- f) ordinar execuziuns d'uffizi;
+- g) pronunziar multas.
 
-CHF 1000
+# 4. Taxas
 
-fin CHF 5 000 000
+###### Art. 11 \* Taxa fundamentala
 
-CHF 1100
+<sup>1</sup> A maun dal rapport annual incassescha l'autoritad da surveglianza las suandantas taxas per sia activitad da surveglianza. Questas taxas sa drizzan tenor la facultad brutta confurm a la bilantscha.
 
-fin CHF 6 000 000
+| Facultad brutta | Taxa |
+|---|---|
+| fin CHF 100 000 | CHF 150 |
+| fin CHF 300 000 | CHF 250 |
+| fin CHF 500 000 | CHF 350 |
+| fin CHF 700 000 | CHF 500 |
+| fin CHF 1 000 000 | CHF 600 |
+| fin CHF 2 000 000 | CHF 800 |
+| fin CHF 3 000 000 | CHF 900 |
+| fin CHF 4 000 000 | CHF 1000 |
+| fin CHF 5 000 000 | CHF 1100 |
+| fin CHF 6 000 000 | CHF 1200 |
+| fin CHF 8 000 000 | CHF 1300 |
+| fin CHF 10 000 000 | CHF 1400 |
+| fin CHF 12 000 000 | CHF 1600 |
+| fin CHF 14 000 000 | CHF 1800 |
+| fin CHF 16 000 000 | CHF 2000 |
+| fin CHF 18 000 000 | CHF 2200 |
+| fin CHF 20 000 000 | CHF 2400 |
+| dapli | CHF 2600 |
 
-CHF 1200
+<sup>2</sup> Ils bains culturals e las immobiglias che na genereschan betg grondas entradas e che servan directamain a l'intent da la fundaziun na vegnan betg resguardads tar la fixaziun da la taxa fundamentala.
 
-fin CHF 8 000 000
+###### Art. 12 Ulteriuras taxas
 
-CHF 1300
+<sup>1</sup> Las taxas per las ulteriuras activitads da l'autoritad da surveglianza importan, tut tenor il temp impundì:
 
-fin CHF 10 000 000
+- a) surpigliada da la surveglianza CHF 150 - 2500
+- b) transferiments da facultad e fusiuns CHF 150 - 2500
+- c) liquidaziuns CHF 150 - 2500
+- d) midadas da documents CHF 150 - 2500
+- e) aboliziuns CHF 150 - 2500
+- f) mesiras e decisiuns spezialas da l'autoritad da surveglianza CHF 150 - 2500
+- g) \* intimaziuns per rapports annuals mancants:
+  - 1. \* 1. intimaziun gratuit
+  - 2. \* 2. intimaziun CHF 30
 
-CHF 1400
+<sup>2</sup> Per autras lavurs da l'autoritad da surveglianza vegnan messas a quint las tariffas dal departament da finanzas e vischnancas per prestaziuns da servetsch da l'administraziun chantunala a terzas persunas.
 
-fin CHF 12 000 000
+###### Art. 13 Reducziun da las taxas
 
-CHF 1600
+<sup>1</sup> En cas da direzza e sin basa d'ina dumonda motivada po l'autoritad da surveglianza reducir parzialmain las taxas tenor ils artitgels 11 e 12 qua survart; ella las po dentant reducir maximalmain fin a la tariffa minimala.
 
-fin CHF 14 000 000
+###### Art. 14 Augment da las taxas
 
-CHF 1800
+<sup>1</sup> Las taxas da questa ordinaziun pon vegnir augmentadas fin al dubel da la tariffa simpla u da la tariffa maximala:
 
-fin CHF 16 000 000
+- a) per funcziuns uffizialas ch'èn spezialmain difficilas e voluminusas;
+- b) sche la funcziun uffiziala vegn liquidada ordaifer il temp da lavur usità u ordaifer la sedia uffiziala;
+- c) sch'il document vegn emess en ina lingua estra u sch'i ston vegnir translatads texts da linguas estras (cun excepziun da las linguas uffizialas).
 
-CHF 2000
+# 5. Disposiziun finala
 
-fin CHF 18 000 000
+###### Art. 15 Entrada en vigur, aboliziun dal dretg vertent
 
-CHF 2200
+<sup>1</sup> Questa ordinaziun entra en vigur retroactivamain per il 1. da schaner 2008.
 
-fin CHF 20 000 000
+<sup>2</sup> Per questa data vegnan abolidas:
 
-CHF 2400
-
-dapli
-
-CHF 2600
-
-3
-
-219.100
-2
-
-Ils bains culturals e las immobiglias che na genereschan betg grondas entradas e
-che servan directamain a l'intent da la fundaziun na vegnan betg resguardads tar la
-fixaziun da la taxa fundamentala.
-Art. 12
-Ulteriuras taxas
-1
-Las taxas per las ulteriuras activitads da l'autoritad da surveglianza importan, tut
-tenor il temp impundì:
-a)
-surpigliada da la surveglianza
-CHF 150 - 2500
-b)
-transferiments da facultad e fusiuns
-CHF 150 - 2500
-c)
-liquidaziuns
-CHF 150 - 2500
-d)
-midadas da documents
-CHF 150 - 2500
-e)
-aboliziuns
-CHF 150 - 2500
-f)
-mesiras e decisiuns spezialas da l'autoritad da surveglianza CHF 150 - 2500
-g)
-admoniziuns per rapports annuals mancants:
-1.
-1. admoniziun
-CHF 50
-2.
-2. admoniziun
-CHF 150
-2
-Per autras lavurs da l'autoritad da surveglianza vegnan messas a quint las tariffas
-dal departament da finanzas e vischnancas per prestaziuns da servetsch da
-l'administraziun chantunala a terzas persunas.
-Art. 13
-Reducziun da las taxas
-1
-En cas da direzza e sin basa d'ina dumonda motivada po l'autoritad da surveglianza
-reducir parzialmain las taxas tenor ils artitgels 11 e 12 qua survart; ella las po
-dentant reducir maximalmain fin a la tariffa minimala.
-Art. 14
-Augment da las taxas
-1
-Las taxas da questa ordinaziun pon vegnir augmentadas fin al dubel da la tariffa
-simpla u da la tariffa maximala:
-a)
-per funcziuns uffizialas ch'èn spezialmain difficilas e voluminusas;
-b)
-sche la funcziun uffiziala vegn liquidada ordaifer il temp da lavur usità u
-ordaifer la sedia uffiziala;
-c)
-sch'il document vegn emess en ina lingua estra u sch'i ston vegnir translatads
-texts da linguas estras (cun excepziun da las linguas uffizialas).
-
-5. Disposiziun finala
-Art. 15
-Entrada en vigur, aboliziun dal dretg vertent
-1
-Questa ordinaziun entra en vigur retroactivamain per il 1. da schaner 2008.
-
-4
-
-219.100
-2
-
-Per questa data vegnan abolidas:
-a)
-l'ordinaziun davart la surveglianza da las fundaziuns dals 24 da zercladur 2003
-(DG 219.100)1);
-b)
-la tariffa da taxas per la surveglianza da las fundaziuns e da la prevenziun
-professiunala dals 10 d'october 1993 (DG 219.110)2).
-
-1)
-2)
-
-CUL 2003, FUC 2084 e CUL 2005, FUC 3525
-CUL 1993, 2870 e CUL 2003, FUC 2083
-
-5
-
-219.100
+- a) l'ordinaziun davart la surveglianza da las fundaziuns dals 24 da zercladur 2003 (DG 219.100)[^3];
+- b) la tariffa da taxas per la surveglianza da las fundaziuns e da la prevenziun professiunala dals 10 d'october 1993 (DG 219.110)[^4].
 
 Tabella da las modificaziuns - tenor conclus
-Conclus
-05-02-2008
-29-05-2012
 
-6
-
-Entrada en vigur
-01-01-2008
-01-06-2012
-
-Element
-relasch
-Art. 11
-
-Modificaziun
-emprima versiun
-revisiun totala
-
-Publicaziun en la CUL
--
-
-219.100
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 05-02-2008 | 01-01-2008 | relasch | emprima versiun | - |
+| 29-05-2012 | 01-06-2012 | Art. 11 | revisiun totala | - |
+| 22-10-2018 | 01-01-2019 | Art. 4 al. 1 | midada | 2018-015 |
+| 22-10-2018 | 01-01-2019 | Art. 4 al. 1, a) | midada | 2018-015 |
+| 22-10-2018 | 01-01-2019 | Art. 4 al. 1, b) | midada | 2018-015 |
+| 22-10-2018 | 01-01-2019 | Art. 4 al. 1, c) | midada | 2018-015 |
+| 22-10-2018 | 01-01-2019 | Art. 4 al. 1, d) | midada | 2018-015 |
+| 22-10-2018 | 01-01-2019 | Art. 4 al. 1, e) | integraziun | 2018-015 |
+| 22-10-2018 | 01-01-2019 | Art. 12 al. 1, g) | midada | 2018-015 |
+| 22-10-2018 | 01-01-2019 | Art. 12 al. 1, g), 1. | midada | 2018-015 |
+| 22-10-2018 | 01-01-2019 | Art. 12 al. 1, g), 2. | midada | 2018-015 |
 
 Tabella da las modificaziuns - tenor element
-Element
-relasch
-Art. 11
 
-Conclus
-05-02-2008
-29-05-2012
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 05-02-2008 | 01-01-2008 | emprima versiun | - |
+| Art. 4 al. 1 | 22-10-2018 | 01-01-2019 | midada | 2018-015 |
+| Art. 4 al. 1, a) | 22-10-2018 | 01-01-2019 | midada | 2018-015 |
+| Art. 4 al. 1, b) | 22-10-2018 | 01-01-2019 | midada | 2018-015 |
+| Art. 4 al. 1, c) | 22-10-2018 | 01-01-2019 | midada | 2018-015 |
+| Art. 4 al. 1, d) | 22-10-2018 | 01-01-2019 | midada | 2018-015 |
+| Art. 4 al. 1, e) | 22-10-2018 | 01-01-2019 | integraziun | 2018-015 |
+| Art. 11 | 29-05-2012 | 01-06-2012 | revisiun totala | - |
+| Art. 12 al. 1, g) | 22-10-2018 | 01-01-2019 | midada | 2018-015 |
+| Art. 12 al. 1, g), 1. | 22-10-2018 | 01-01-2019 | midada | 2018-015 |
+| Art. 12 al. 1, g), 2. | 22-10-2018 | 01-01-2019 | midada | 2018-015 |
 
-Entrada en vigur
-01-01-2008
-01-06-2012
-
-Modificaziun
-emprima versiun
-revisiun totala
-
-Publicaziun en la CUL
--
-
-7
+[^1]: DG 210.100
+[^2]: CS 210
+[^3]: CUL 2003, FUC 2084 e CUL 2005, FUC 3525
+[^4]: CUL 1993, 2870 e CUL 2003, FUC 2083
