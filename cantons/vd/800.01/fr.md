@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "800.01"
 title: "LOI sur la santé publique"
 lang: "fr"
-version: "2018-02-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b0f10e76-2aed-4d56-9de3-605a0ff53d5a/html"
+version: "2019-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a17a0af7-78e2-4986-bb45-f03a239b7193/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20836"
 format: "portal-html"
 ---
@@ -2363,11 +2363,25 @@ ou dépendre par contrat de prestations d'une structure sanitaire qui en dispose
 
 <sup>2</sup> Elles n'en sont pas moins tenues de se conformer aux autres exigences de la présente loi ainsi qu'à ses dispositions d'application. Exceptionnellement, le département peut accorder un délai à qui en établit la nécessité.
 
-###### Art. 195 …[^310]
+###### Art. 194a Emoluments[^310]
 
-###### Art. 196 …[^311]
+<sup>1</sup> Le service, de même que le département, peuvent percevoir des émoluments, de CHF 100.- à CHF 10'000.- pour toute opération ou décision prise en application de la présente loi.
 
-###### Art. 197[^312]
+<sup>2</sup> L'émolument est calculé en fonction de l'importance du travail accompli.
+
+<sup>3</sup> Le Conseil d'Etat fixe le tarif des émoluments cantonaux.
+
+<sup>4</sup> Le montant des frais extraordinaires, tels que notamment frais de recherche, d'expertise, d'enquête ou de publication, est perçu en sus.
+
+<sup>5</sup> En règle générale, les émoluments et les frais sont supportés par le requérant.
+
+<sup>6</sup> Le service peut les mettre à la charge d'un tiers si les circonstances le justifient, notamment lorsque celui-ci a rendu nécessaire l'intervention de l'autorité ou a adopté un comportement téméraire ou abusif.
+
+###### Art. 195 …[^311]
+
+###### Art. 196 …[^312]
+
+###### Art. 197[^313]
 
 <sup>1</sup> Les opticiens exerçant leur profession conformément au droit applicable avant l'entrée en vigueur de la présente loi peuvent assumer ou continuer d'assumer la responsabilité d'un commerce d'optique sans être au bénéfice de la formation prévue par l'article 135.
 
@@ -2389,13 +2403,13 @@ ou dépendre par contrat de prestations d'une structure sanitaire qui en dispose
 
 ###### Art. 199
 
-<sup>1</sup> Pour autant qu'ils n'entrent pas en conflit avec la présente loi, les arrêtés ou règlements édictés par le Conseil d'Etat en application des lois du 4 septembre 1928[^313] et du 9 décembre 1952 sur l'organisation sanitaire[^314] demeureront en vigueur jusqu'à leur remplacement par de nouvelles dispositions.
+<sup>1</sup> Pour autant qu'ils n'entrent pas en conflit avec la présente loi, les arrêtés ou règlements édictés par le Conseil d'Etat en application des lois du 4 septembre 1928[^314] et du 9 décembre 1952 sur l'organisation sanitaire[^315] demeureront en vigueur jusqu'à leur remplacement par de nouvelles dispositions.
 
-###### Art. 199a Dispositions transitoires de la loi du 3 juin 2014[^315]
+###### Art. 199a Dispositions transitoires de la loi du 3 juin 2014[^316]
 
 <sup>1</sup> Dans un délai de trois mois dès l'entrée en vigueur de la loi du 3 juin 2014, le département informe les institutions de soins ambulatoires et les institutions de soins dentaires ambulatoires qui sont assimilées à des établissements sanitaires en application des articles 97, alinéa 4 et 105, alinéa 4. Ces institutions ont un délai d'un an dès la communication du département pour satisfaire aux conditions d'obtention de l'autorisation d'exploiter.
 
-###### Art. 199b Disposition transitoire de la loi du 14 novembre 2017[^316]
+###### Art. 199b Disposition transitoire de la loi du 14 novembre 2017[^317]
 
 <sup>1</sup> Les pharmaciens assistants agréés par le département selon l'article 93 alinéa 3 dans sa version au 1<sup>er</sup>janvier 2015, restent au bénéfice de cet agrément et peuvent exercer sous la supervision d'un pharmacien autorisé à pratiquer.
 
@@ -2714,31 +2728,32 @@ ou dépendre par contrat de prestations d'une structure sanitaire qui en dispose
 [^307]: Historique: Modif. 26 du 17.03.2009 (Modification Al. t,1,2; entrée en vigueur au 01.06.2009; Introduction Al. 3-4; entrée en vigueur au 01.06.2009)
 [^308]: Historique: Modif. 4 du 21.05.1991 (Introduction Art. 192a; entrée en vigueur au 26.07.1991)
 [^309]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 1,5; entrée en vigueur au 01.01.1988) / Modif. 3 du 27.02.1991 (Abrogation Al. 1-4; entrée en vigueur au 01.07.1991) / Modif. 13 du 19.03.2002 (Abrogation Art. 193; entrée en vigueur au 01.01.2003)
-[^310]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 195; entrée en vigueur au 01.06.2009)
-[^311]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 196; entrée en vigueur au 01.06.2009)
-[^312]: Historique: Modif. 13 du 19.03.2002 (Modification Al. 3; entrée en vigueur au 01.01.2003)
-[^313]: RA 1928 78
-[^314]: RA 1952 815
-[^315]: Historique: Modif. 31 du 03.06.2014 (Introduction Art. 199a; entrée en vigueur au 01.01.2015)
-[^316]: Historique: Modif. 33 du 14.11.2017 (Introduction Art. 199b; entrée en vigueur au 01.02.2018)
-[^317]: Voir loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
-[^318]: Loi du 01.07.1966 sur les épizooties (RS 916.40), ordonnance du 27.06.1995 sur les épizooties (RS 916.401), loi du 25.05.1970 d'application de la législation fédérale sur les épizooties (BLV 916.41) et règlement du 15.06.1970 d'exécution de la législation fédérale sur les épizooties (BLV 916.41.1)
-[^319]: Loi fédérale du 16.12.2005 sur la protection des animaux (RS 455), ordonnance du 23.04.2008 sur la protection des animaux (RS 455.1) et règlement du 02.06.1982 sur la protection des animaux ( BLV 922.05.1)
-[^320]: Règlement du 12.09.2012 sur les décès, les sépultures et les pompes funèbres ( BLV 818.41.1)
-[^321]: Loi fédérale du 23.06.2006 sur les professions médicales universitaires (RS 811.11)
-[^322]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
-[^323]: Voir loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (RS 817.0) et ordonnance du 23.11.2005 sur les denrées alimentaires et les objets usuels (RS 817.02) ainsi que loi du 12.12.1994 relative à l'exécution de la loi précitée (BLV 817.01), Ordonnance du DFE du 23.11.2005 concernant l’hygiène lors de l’abattage d’animaux (RS 817.190.1) et règlement du 12.07.1995 sur les abattoirs et les contrôles en relation avec l'abattage (BLV 814.05.1)
-[^324]: Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
-[^325]: Voir l'ensemble de la section BLV 419.900
-[^326]: Voir l'organigramme de l'Etat de Vaud
-[^327]: Code civil suisse du 10 décembre 1907, RS 210
-[^328]: Loi du 04.05.2004 sur la protection des mineurs (BLV 850.41)
-[^329]: Code pénal suisse du 21.12.1937, RS 311.0
-[^330]: Voir convention intercantonale du 04.03.1996 concernant la formation aux professions de la santé (professions médicales exceptées) et son financement (BLV 413.91)
-[^331]: Loi fédérale du 28.09.2012 sur la lutte contre les maladies transmissibles de l'homme, RS 818.101
-[^332]: Loi fédérale du 18.03.2011 sur les professions relevant du domaine de la psychologie (RS 935.81)
-[^333]: Loi du 01.09.2015 sur la pédagogie spécialisée (BLV 417.31)
-[^334]: Service de prévoyance et d'aide sociales
-[^335]: Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant (BLV 211.255)
-[^336]: Loi fédérale du 03.10.1951 sur les stupéfiants et les substances psychotropes (RS 812.121)
-[^337]: Loi du 01.07.1966 sur les épizooties (RS 916.40)
+[^310]: Historique: Modif. 34 du 11.12.2018 (Introduction Art. 194a; entrée en vigueur au 01.01.2019)
+[^311]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 195; entrée en vigueur au 01.06.2009)
+[^312]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 196; entrée en vigueur au 01.06.2009)
+[^313]: Historique: Modif. 13 du 19.03.2002 (Modification Al. 3; entrée en vigueur au 01.01.2003)
+[^314]: RA 1928 78
+[^315]: RA 1952 815
+[^316]: Historique: Modif. 31 du 03.06.2014 (Introduction Art. 199a; entrée en vigueur au 01.01.2015)
+[^317]: Historique: Modif. 33 du 14.11.2017 (Introduction Art. 199b; entrée en vigueur au 01.02.2018)
+[^318]: Voir loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
+[^319]: Loi du 01.07.1966 sur les épizooties (RS 916.40), ordonnance du 27.06.1995 sur les épizooties (RS 916.401), loi du 25.05.1970 d'application de la législation fédérale sur les épizooties (BLV 916.41) et règlement du 15.06.1970 d'exécution de la législation fédérale sur les épizooties (BLV 916.41.1)
+[^320]: Loi fédérale du 16.12.2005 sur la protection des animaux (RS 455), ordonnance du 23.04.2008 sur la protection des animaux (RS 455.1) et règlement du 02.06.1982 sur la protection des animaux ( BLV 922.05.1)
+[^321]: Règlement du 12.09.2012 sur les décès, les sépultures et les pompes funèbres ( BLV 818.41.1)
+[^322]: Loi fédérale du 23.06.2006 sur les professions médicales universitaires (RS 811.11)
+[^323]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
+[^324]: Voir loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (RS 817.0) et ordonnance du 23.11.2005 sur les denrées alimentaires et les objets usuels (RS 817.02) ainsi que loi du 12.12.1994 relative à l'exécution de la loi précitée (BLV 817.01), Ordonnance du DFE du 23.11.2005 concernant l’hygiène lors de l’abattage d’animaux (RS 817.190.1) et règlement du 12.07.1995 sur les abattoirs et les contrôles en relation avec l'abattage (BLV 814.05.1)
+[^325]: Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
+[^326]: Voir l'ensemble de la section BLV 419.900
+[^327]: Voir l'organigramme de l'Etat de Vaud
+[^328]: Code civil suisse du 10 décembre 1907, RS 210
+[^329]: Loi du 04.05.2004 sur la protection des mineurs (BLV 850.41)
+[^330]: Code pénal suisse du 21.12.1937, RS 311.0
+[^331]: Voir convention intercantonale du 04.03.1996 concernant la formation aux professions de la santé (professions médicales exceptées) et son financement (BLV 413.91)
+[^332]: Loi fédérale du 28.09.2012 sur la lutte contre les maladies transmissibles de l'homme, RS 818.101
+[^333]: Loi fédérale du 18.03.2011 sur les professions relevant du domaine de la psychologie (RS 935.81)
+[^334]: Loi du 01.09.2015 sur la pédagogie spécialisée (BLV 417.31)
+[^335]: Service de prévoyance et d'aide sociales
+[^336]: Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant (BLV 211.255)
+[^337]: Loi fédérale du 03.10.1951 sur les stupéfiants et les substances psychotropes (RS 812.121)
+[^338]: Loi du 01.07.1966 sur les épizooties (RS 916.40)
