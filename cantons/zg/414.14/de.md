@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.14"
 title: "Reglement über die Maturitätsprüfungen an den kantonalen und an den anerkannten privaten Gymnasien"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/104877/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/104883/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20083"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Reglement
 über die Maturitätsprüfungen an den kantonalen und an
 den anerkannten privaten Gymnasien
-Vom 2. Mai 2008 (Stand 1. August 2018)
+Vom 2. Mai 2008 (Stand 1. Januar 2019)
 
 Die Direktion für Bildung und Kultur des Kantons Zug,
 gestützt auf die Verordnung des Bundesrates bzw. das Reglement der
@@ -67,8 +67,8 @@ Maturitätskommission
 Die Direktion für Bildung und Kultur wählt die Maturitätskommission. Sie
 setzt sich zusammen aus der Leiterin oder dem Leiter des Amtes für Mittel­
 schulen und Pädagogische Hochschule (Präsidentin oder Präsident) und je­
-weils zwei Vertreterinnen und Vertretern der Schulkommission der kanto­
-nalen Mittelschulen, der Schulleitungen sowie der Hochschulen. *
+weils ein bis zwei Vertreterinnen und Vertretern der Schulkommission der
+kantonalen Mittelschulen, der Schulleitungen sowie der Hochschulen. *
 2
 Die Maturitätskommission hat insbesondere folgende Aufgaben:
 a) * Beaufsichtigung der Maturitätsprüfungen;
@@ -906,6 +906,7 @@ Beschluss
 11.07.2018
 11.07.2018
 11.07.2018
+15.01.2019
 
 Inkrafttreten
 01.08.2015
@@ -934,6 +935,7 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2018
+01.01.2019
 
 Element
 § 16 Abs. 4
@@ -962,6 +964,7 @@ Element
 § 8 Abs. 2b
 § 8 Abs. 4
 § 8 Abs. 5
+§ 3 Abs. 1
 
 Änderung
 geändert
@@ -990,6 +993,7 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 
 GS Fundstelle
 GS 2015/037
@@ -1018,6 +1022,7 @@ GS 2018/026
 GS 2018/026
 GS 2018/026
 GS 2018/026
+GS 2019/010
 
 13
 
@@ -1028,6 +1033,7 @@ Element
 Erlass
 § 1 Abs. 1
 § 2 Abs. 1
+§ 3 Abs. 1
 § 3 Abs. 1
 § 3 Abs. 1
 § 3 Abs. 2, a)
@@ -1060,7 +1066,6 @@ Erlass
 § 7 Abs. 1aa
 § 7 Abs. 1a
 § 7 Abs. 1a
-§ 7 Abs. 2
 
 14
 
@@ -1070,6 +1075,7 @@ Beschluss
 01.08.2015
 26.02.2013
 01.08.2015
+15.01.2019
 01.08.2015
 11.07.2018
 01.08.2015
@@ -1100,7 +1106,6 @@ Beschluss
 11.07.2018
 01.08.2015
 11.07.2018
-01.08.2015
 
 Inkrafttreten
 02.05.2008
@@ -1108,6 +1113,7 @@ Inkrafttreten
 01.08.2015
 01.01.2013
 01.08.2015
+01.01.2019
 01.08.2015
 01.08.2018
 01.08.2015
@@ -1138,10 +1144,10 @@ Inkrafttreten
 01.08.2018
 01.08.2015
 01.08.2018
-01.08.2015
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -1176,7 +1182,6 @@ geändert
 eingefügt
 eingefügt
 geändert
-geändert
 
 GS Fundstelle
 GS 29, 737
@@ -1184,6 +1189,7 @@ GS 2015/037
 GS 2015/037
 GS 2013/008
 GS 2015/037
+GS 2019/010
 GS 2015/037
 GS 2018/026
 GS 2015/037
@@ -1214,10 +1220,10 @@ GS 2015/037
 GS 2018/026
 GS 2015/037
 GS 2018/026
-GS 2015/037
 
 414.14
 Element
+§ 7 Abs. 2
 § 7 Abs. 2
 § 7 Abs. 2a
 § 7 Abs. 3
@@ -1256,9 +1262,9 @@ Element
 § 13 Abs. 2
 § 13 Abs. 2, a)
 § 13 Abs. 2, a)
-§ 13 Abs. 2, b)
 
 Beschluss
+01.08.2015
 11.07.2018
 11.07.2018
 01.08.2015
@@ -1297,9 +1303,9 @@ Beschluss
 01.08.2015
 01.08.2015
 21.11.2016
-01.08.2015
 
 Inkrafttreten
+01.08.2015
 01.08.2018
 01.08.2018
 01.08.2015
@@ -1338,15 +1344,15 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.01.2017
-01.08.2015
 
 Änderung
-aufgehoben
-eingefügt
-geändert
-geändert
 geändert
 aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 eingefügt
 eingefügt
@@ -1379,9 +1385,9 @@ geändert
 geändert
 eingefügt
 geändert
-eingefügt
 
 GS Fundstelle
+GS 2015/037
 GS 2018/026
 GS 2018/026
 GS 2015/037
@@ -1420,12 +1426,12 @@ GS 2014/032
 GS 2015/037
 GS 2015/037
 GS 2017/034
-GS 2015/037
 
 15
 
 414.14
 Element
+§ 13 Abs. 2, b)
 § 13 Abs. 3
 § 13 Abs. 3
 § 13 Abs. 4
@@ -1456,6 +1462,7 @@ Element
 16
 
 Beschluss
+01.08.2015
 04.09.2012
 01.08.2015
 06.05.2011
@@ -1484,6 +1491,7 @@ Beschluss
 24.04.2009
 
 Inkrafttreten
+01.08.2015
 01.08.2012
 01.08.2015
 01.08.2011
@@ -1512,6 +1520,7 @@ Inkrafttreten
 01.05.2009
 
 Änderung
+eingefügt
 geändert
 aufgehoben
 eingefügt
@@ -1540,6 +1549,7 @@ geändert
 eingefügt
 
 GS Fundstelle
+GS 2015/037
 GS 31, 683
 GS 2015/037
 GS 31, 135
