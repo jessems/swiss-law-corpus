@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "175.2"
 title: "Verwaltungsrechtspflegegesetz"
 lang: "de"
-version: "2018-10-01"
-source: "https://www.lexfind.ch/tolv/122659/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/122663/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22111"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Erledigung.
 § 5. 1 Bevor eine Verwaltungsbehörde auf die Behandlung einer Prüfung der
 Sache eintritt, hat sie von Amtes wegen ihre Zuständigkeit zu prüfen. Zuständigkeit34
 
-1. 10. 18 - 102
+1. 1. 19 - 103
 
 1
 
@@ -131,7 +131,7 @@ net.
 2 Erlasse, ausgenommen die Kantonsverfassung3 und kantonale
 Gesetze, werden mit einer Rechtsmittelbelehrung veröffentlicht.
 
-1. 10. 18 - 102
+1. 1. 19 - 103
 
 3
 
@@ -215,7 +215,7 @@ Gründe hiefür dargetan und soweit möglich belegt werden.
 Säumigen keine grobe Nachlässigkeit zur Last fällt und er innert zehn
 Tagen nach Wegfall des Grundes, der die Einhaltung der Frist verhindert hat, ein Gesuch um Wiederherstellung einreicht. Wird die Wiederherstellung gewährt, so beträgt die Frist zur Nachholung der versäumten Rechtshandlung zehn Tage.34
 
-1. 10. 18 - 102
+1. 1. 19 - 103
 
 5
 
@@ -321,7 +321,7 @@ Erlasse, ausgenommen die Kantonsverfassung und kantonale Gesetze.
 des Regierungsrates,
 des Kantonsrates, seiner Geschäftsleitung und der Verwaltungskommission der Geschäftsleitung.
 
-1. 10. 18 - 102
+1. 1. 19 - 103
 
 7
 
@@ -415,7 +415,7 @@ Bundesverfassung gewährt,
 c. bei der Erfüllung von gesetzlichen Aufgaben in ihren schutzwürdigen Interessen anderweitig verletzt sind, insbesondere bei einem
 wesentlichen Eingriff in ihr Finanz- oder Verwaltungsvermögen.
 
-1. 10. 18 - 102
+1. 1. 19 - 103
 
 9
 
@@ -512,7 +512,7 @@ zu seinem Nachteil abändern.
 
 Allgemeinen
 
-1. 10. 18 - 102
+1. 1. 19 - 103
 
 11
 
@@ -598,7 +598,7 @@ Rekurs anfechtbar.
 3 In dringlichen Fällen kann von einer Zwangsandrohung abgesehen
 werden.
 
-1. 10. 18 - 102
+1. 1. 19 - 103
 
 13
 
@@ -698,7 +698,7 @@ einer Kammer übertragen werden.
 3 Sind Entscheide des Regierungsrates angefochten, ist die einzelrichterliche Beurteilung in den Fällen von Abs. 1 lit. c und d ausgeschlossen.
 § 39.38 1 Das Gesamtgericht besteht aus den vollamtlichen und Gesamtgericht
 den teilamtlichen Mitgliedern. Dieses regelt organisatorische und personelle Angelegenheiten sowie Fragen der eigenen Verwaltung.
-1. 10. 18 - 102
+1. 1. 19 - 103
 
 15
 
@@ -798,7 +798,7 @@ im Gesundheitsbereich gegen
 Verwaltungsgericht für unzulässig erklären, bleiben vorbehalten.
 a.
 
-1. 10. 18 - 102
+1. 1. 19 - 103
 
 17
 
@@ -908,7 +908,7 @@ auf, so entscheidet es selbst.
 gehen und die aufgehobene Anordnung nicht zum Nachteil des Beschwerdeführers abändern.
 3 Bei Beschwerden betreffend ein Arbeitsverhältnis gilt § 27 a
 Abs. 1 sinngemäss.49
-1. 10. 18 - 102
+1. 1. 19 - 103
 
 19
 
@@ -1006,7 +1006,7 @@ Vorsitzende des Verwaltungsgerichtes dem Kläger eine kurze Frist zur
 Behebung des Mangels an unter der Androhung, dass sonst auf die
 Klage nicht eingetreten würde.
 
-1. 10. 18 - 102
+1. 1. 19 - 103
 
 21
 
@@ -1078,7 +1078,8 @@ Fünfter Abschnitt: Die Ombudsperson34, 35
 ihre Ersatzleute für eine Amtsdauer von vier Jahren.35 Er bestimmt die
 Zahl der Ersatzleute. Er ordnet die Besoldung der Ombudsperson35
 und die Entschädigung der Ersatzleute.
-2 Ersatzleute amten nur, wenn die Ombudsperson35 ihre Obliegenheiten nicht rechtzeitig erfüllen kann.
+2 Die Ersatzleute amten als Stellvertretung der Ombudsperson. Sie
+unterstützen diese beim Abbau der Geschäftslast oder wenn die Ombudsperson ihre Obliegenheiten nicht rechtzeitig erfüllen kann.67
 3 Die Ombudsperson ist unabhängig. Sie ist administrativ der Geschäftsleitung des Kantonsrates zugeordnet.46, 56
 § 87 a.45 1 Die Ombudsperson ist dem Gesetz über Controlling Controlling und
 und Rechnungslegung (CRG)17 und den Ausführungserlassen des Re- Rechnungslegung, Ausgagierungsrates zu diesem Gesetz unterstellt.
@@ -1096,11 +1097,10 @@ Vorschriften für das Kanzleipersonal des Verwaltungsgerichts entsprechende Anwe
 3 Übernimmt die Ombudsperson Aufgaben gemäss Art. 81 Abs. 4
 KV3 in einer Gemeinde, nimmt sie ihre Tätigkeit spätestens ein Jahr
 nach Inkrafttreten der entsprechenden Bestimmung der Gemeindeordnung auf.43
-§ 88 a.49 Gegen Anordnungen der Ombudsperson in eigenen per- Personalsonalrechtlichen oder administrativen Belangen kann bei der Verwal- rechtliche und
-tungskommission der Geschäftsleitung des Kantonsrates Rekurs erho- administrative
-Belange
-ben werden.
-1. 10. 18 - 102
+§ 89.66 1 Die Ombudsperson prüft, ob die Behörden und Verwal- Aufgabentungseinheiten des Kantons und der Bezirke nach Recht und Billigkeit bereich
+a. Grundsatz
+verfahren.
+1. 1. 19 - 103
 
 23
 
@@ -1108,17 +1108,13 @@ ben werden.
 
 Verwaltungsrechtspflegegesetz (VRG)
 
-Aufgabenbereich
-a. Grundsatz
+2
 
-§ 89.66 1 Die Ombudsperson prüft, ob die Behörden und Verwaltungseinheiten des Kantons und der Bezirke nach Recht und Billigkeit
-verfahren.
-2 Zusätzlich prüft sie
+Zusätzlich prüft sie
 a. die unselbstständigen und die selbstständigen kantonalen Anstalten und Körperschaften, ausgenommen die Zürcher Kantonalbank
 und die Elektrizitätswerke des Kantons Zürich,
 b. die Behörden und Verwaltungseinheiten einer Gemeinde, deren
 Gemeindeordnung das Tätigwerden der Ombudsperson vorsieht.
-
 b. Ausnahmen
 
 § 90. Der Überprüfung durch die Ombudsperson35 sind entzogen:
@@ -1171,10 +1167,10 @@ kantonalen Behörden zu.
 lich.
 2 Eine Gemeinde, deren Gemeindeordnung das Tätigwerden der
 Ombudsperson vorsieht, beteiligt sich an den Kosten der Ombudsstelle.43
-3 Die Höhe der jährlichen Beteiligung beträgt Fr. 1 bis Fr. 4 pro
-Einwohner und wird auf Antrag der Ombudsperson vom Kantonsrat
-festgelegt. Dieser berücksichtigt dabei die Anzahl Einwohner aller
-Gemeinden, deren Gemeindeordnung das Tätigwerden der Ombudsperson vorsieht.43
+3 Die Höhe der jährlichen Beteiligung beträgt höchstens Fr. 1 pro
+Einwohnerin oder Einwohner und wird auf Antrag der Ombudsperson
+vom Kantonsrat festgelegt. Dieser berücksichtigt dabei die Einwohnerzahl aller Gemeinden, deren Gemeindeordnung das Tätigwerden
+der Ombudsperson vorsieht.67
 4 Verzichtet eine Gemeinde wieder auf die Tätigkeit der Ombudsperson, bleibt die finanzielle Verpflichtung gemäss Abs. 3 noch während eines Jahres nach Inkrafttreten der entsprechenden Bestimmung
 der Gemeindeordnung bestehen.43
 § 94 a. 1 Die Ombudsperson und ihr Personal haben über ihre e. SchweigeWahrnehmungen gegenüber Behörden und Privaten zu schweigen. pflicht
@@ -1183,6 +1179,10 @@ Vorbehalten bleibt § 167 GOG11.53
 a. die betroffene Person einverstanden ist oder
 b. schwerwiegende öffentliche oder private Interessen überwiegen,
 die eine Weitergabe von Informationen rechtfertigen.
+§ 94 b.49, 68 Gegen Anordnungen der Ombudsperson in eigenen Personalpersonalrechtlichen oder administrativen Belangen kann bei der Ver- rechtliche und
+waltungskommission der Geschäftsleitung des Kantonsrates Rekurs administrative
+Belange
+erhoben werden.
 
 Sechster Abschnitt: Schluss- und Übergangsbestimmungen34
 § 95. Durch dieses Gesetz werden alle ihm widersprechenden Aufhebung
@@ -1191,19 +1191,22 @@ Vorschriften früherer Gesetze und Verordnungen aufgehoben.
 von Gesetzen
 a. Grundsatz
 
-§ 96. Das Gesetz über die Streitigkeiten im Verwaltungsfach vom b. Gesetz über
-23. Juni 1831 sowie die §§ 8–10 des Gesetzes über die Konflikte vom die Streitigkeiten im
-23. Juni 1831 werden aufgehoben.
-Verwaltungsfach und über
-die Konflikte
-
-1. 10. 18 - 102
+1. 1. 19 - 103
 
 25
 
 175.2
 
 Verwaltungsrechtspflegegesetz (VRG)
+
+b. Gesetz über
+die Streitigkeiten im
+Verwaltungsfach und über
+die Konflikte
+
+§ 96. Das Gesetz über die Streitigkeiten im Verwaltungsfach vom
+23. Juni 1831 sowie die §§ 8–10 des Gesetzes über die Konflikte vom
+23. Juni 1831 werden aufgehoben.
 
 c. Einführungsgesetz zum
 Schweizerischen
@@ -1283,7 +1286,7 @@ Inkrafttreten: 1. Mai 1960 (OS 40, 593).
 4 LS 131.1.
 2
 
-1. 10. 18 - 102
+1. 1. 19 - 103
 
 27
 
@@ -1382,7 +1385,7 @@ der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (O
 vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 26. September
 2012.
 
-1. 10. 18 - 102
+1. 1. 19 - 103
 
 29
 
@@ -1410,5 +1413,9 @@ seit 1. Oktober 2016.
 523; ABl 2016-12-16). In Kraft seit 1. Januar 2018.
 66 Fassung gemäss G vom 19. März 2018 (OS 73, 363; ABl 2016-07-15). In Kraft
 seit 1. Oktober 2018.
+67 Fassung gemäss G vom 26. Februar 2018 (OS 73, 354; ABl 2017-04-28). In
+Kraft seit 1. Januar 2019.
+68 Nummerierung gemäss G vom 26. Februar 2018 (OS 73, 354; ABl 2017-04-28).
+In Kraft seit 1. Januar 2019.
 
 30
