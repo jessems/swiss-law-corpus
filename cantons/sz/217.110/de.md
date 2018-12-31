@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "217.110"
 title: "Einführungsgesetz zum Schweizerischen Obligationenrecht"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/83715/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/83718/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16949"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Abs. 3 OR);
 9. die Aufsicht über das kantonale Handelsregister (Art. 927 Abs. 3 OR);
 10. die Ausfällung der in Art. 1155 Abs. 2 OR vorgesehenen Ordnungsbusse;
 11. die Allgemeinverbindlicherklärung von Rahmenmietverträgen sowie deren
-Ausserkraftsetzung (Art. 7 Abs. 2 und 14 Abs.1 GRA). 3
+Ausserkraftsetzung (Art. 7 Abs. 2 und 14 Abs.1 GRA).3
 § 1a 4
 
 b) Departement
@@ -59,7 +59,7 @@ Das vom Regierungsrat bezeichnete Departement ist zuständig für:
 Zuständigkeit und Verfahren für gerichtliche Entscheidungen beurteilen sich
 nach dem Justizgesetz und der Schweizerischen Zivilprozessordnung, soweit
 nichts anderes bestimmt ist.
-SRSZ 1.2.2018
+SRSZ 1.2.2019
 
 1
 
@@ -142,30 +142,55 @@ der das höchste Angebot gemacht hat, den Steigerungsgegenstand zu.
 1
 
 Ill. Miete und Pacht 11
-§ 10
+§ 10 12
+1
+2
 
 1. Schlichtungsbehörden
-a) Organisation
+a) Trägerschaft
 
 Jeder Bezirk hat eine Schlichtungsbehörde.
-Mehrere Bezirke können durch öffentlichrechtliche Vereinbarung eine gemeinsame Schlichtungsbehörde bilden.
+Mehrere Bezirke können eine gemeinsame Schlichtungsbehörde führen.
 
-1
+§ 10a 13
+
+b) Zusammenarbeit
+
+Führen mehrere Bezirke eine gemeinsame Schlichtungsbehörde, vereinbaren
+die Bezirksräte die Zusammenarbeit, den Sitz der Schlichtungsbehörde, die
+anwendbare Dienst- und Gehaltsordnung, die Aufteilung der Kosten, die Haushaltsführung und die Kündigung sowie weitere Einzelheiten der Zusammenarbeit. Die Vereinbarung bedarf der Genehmigung des Regierungsrates. Dieser hört
+vorgängig das Kantonsgericht an.
 2
-
-§ 11
-
-b) Wahl
-
+Die Bezirksräte setzen eine gemeinsame Kommission ein. Diese bereitet die
+Wahl des Präsidenten, des Vizepräsidenten, der Mitglieder und Ersatzmitglieder
+sowie die Ernennung der Sekretäre vor.
+3
+Die Bezirksräte können die Aufgabe der Kommission an die Gerichtskommission gemäss § 29b des Justizgesetzes übertragen.
 1
+
+§ 11 14
+
+c) Bestand und Wahl
+
 Der Bezirksrat wählt für eine vierjährige Amtsdauer den Präsidenten, den Vizepräsidenten sowie auf Vorschlag der Vermieter- und der Mieterverbände je ein
 Mitglied und je ein Ersatzmitglied.
-2
+1
+
+SRSZ 1.2.2019
+
+3
+
+217.110
 Er ernennt einen oder mehrere Sekretäre mit juristischer Erfahrung.
+Führen mehrere Bezirke eine gemeinsame Schlichtungsbehörde, erfolgt die
+Wahl und die Ernennung durch die Bezirksräte gemeinsam. Diese können die
+Zahl der Vizepräsidenten, der Mitglieder und Ersatzmitglieder auf je zwei erhöhen. Sie hören vorgängig die Schlichtungsbehörde an.
+2
+3
 
-§ 12
+§ 12 15
 
-c) Besetzung
+d) Besetzung
 
 Die Schlichtungsbehörde amtet unter dem Vorsitz des Präsidenten oder des
 Vizepräsidenten mit je einem Vertreter der Vermieter und der Mieter.
@@ -173,28 +198,28 @@ Vizepräsidenten mit je einem Vertreter der Vermieter und der Mieter.
 Der Sekretär kann mit beratender Stimme an den Verhandlungen teilnehmen.
 1
 
-§ 13 12
+§ 13 16
 
-d) Zuständigkeit
+e) Zuständigkeit
 
 Die Schlichtungsstelle ist in den vom Bundesrecht bezeichneten Fällen zuständig.
 2
 Sie ist Hinterlegungsstelle für Mietzinse (Art. 259g Abs. 1 OR).
 1
 
-SRSZ 1.2.2018
+§ 14 17
 
-3
-
-217.110
-§ 14
-
-e) Aufsicht
+f) Aufsicht
 
 Die Schlichtungsbehörde steht unter der Aufsicht des Bezirksgerichtspräsidenten.
-§ 15
+2
+Führen mehrere Bezirke eine gemeinsame Schlichtungsbehörde, bezeichnet
+das Kantonsgericht einen der Bezirksgerichtspräsidenten als Aufsichtsbehörde.
+1
 
-f) Kosten
+§ 15 18
+
+g) Kosten
 
 Die Kosten der Schlichtungsbehörde trägt der Bezirk.
 § 16
@@ -206,12 +231,16 @@ a) vollzieht das Bundesgesetz über Rahmenmietverträge und deren Allgemeinverbi
 b) genehmigt Formulare zur Mitteilung von Kündigungen sowie Mietzinserhöhungen und anderen einseitigen Vertragsänderungen (Art. 266l und 269d
 OR);
 c) erstellt nach Anhörung des Vermieter- und des Mieterverbandes Formulare
-zur Mitteilung von Kündigungen sowie Mietzinserhöhungen und anderen einseitigen Vertragsänderungen (Art. 9 und 19 VMWG 13);
+zur Mitteilung von Kündigungen sowie Mietzinserhöhungen und anderen einseitigen Vertragsänderungen (Art. 9 und 19 VMWG 19);
 d) veröffentlicht periodisch die Zusammensetzung der Schlichtungsbehörden
 (Art. 22 Abs. 2 VMWG );
 e) sorgt für die Weiterbildung der Mitglieder der Schlichtungsbehörden;
 f) erstattet dem Eidgenössischen Volkswirtschaftsdepartement Bericht über die
 Tätigkeit der Schlichtungsbehörden (Art. 23 Abs. 1 VMWG).
+
+4
+
+217.110
 § 17
 
 3. Richterliche Berichterstattung
@@ -219,46 +248,50 @@ Tätigkeit der Schlichtungsbehörden (Art. 23 Abs. 1 VMWG).
 Die richterlichen Behörden lassen dem eidgenössischen und dem kantonalen Volkswirtschaftsdepartement je ein Doppel ihrer Urteile über angefochtene
 Mietzinse und andere Forderungen aus Mietvertrag zukommen (Art. 23 Abs. 2
 VMWG).
-§ 18 14
-§ 18a 15
-§ 18b 16
-§ 18c 17
-§ 18d 18
-§ 18e 19
-4
+§ 18 20
+§ 18a 21
+§ 18b 22
+§ 18c 23
+§ 18d 24
+§ 18e 25
 
-217.110
-IV. Bestimmungen zu den Ergänzungs- und Ausführungserlassen 20
-§ 19 21
+IV. Bestimmungen zu den Ergänzungs- und Ausführungserlassen 26
+§ 19 27
 
 1. Zuständigkeit
 a) Kantonsgericht als einzige Instanz
-1
+
 Das Kantonsgericht ist einzige kantonale Instanz gemäss Art. 5 der Schweizerischen Zivilprozessordnung.
 2
 Die summarischen Verfahren können präsidial behandelt werden.
-§ 20 22
+1
 
-§ 20a 23
+§ 20 28
+§ 20a 29
 
 c) Verwaltungsgericht
 
 Das Verwaltungsgericht beurteilt als einzige Instanz Beschwerden gegen Verfügungen des kantonalen Handelsregisters.
-§ 21 24
-§ 22 25
+§ 21 30
+§ 22 31
 
-V. Reisenden- und Marktgewerbe 26
-§ 22a 27
+V. Reisenden- und Marktgewerbe 32
+§ 22a 33
 
 Zuständige Behörde
 
 Die vom Regierungsrat bezeichnete Amtsstelle
 a) ist die zuständige kantonale Behörde nach dem Bundesgesetz über das
-Gewerbe der Reisenden vom 23. März 2001; 28
+Gewerbe der Reisenden vom 23. März 2001;34
+SRSZ 1.2.2019
+
+5
+
+217.110
 b) vollzieht die für das Reisenden- und Schaustellergewerbe sowie für Zirkusse
 geltenden Vorschriften der Bundesgesetzgebung, soweit diese nicht den
 Bund als zuständig erklärt.
-§ 22b 29
+§ 22b 35
 
 Marktaufsicht
 
@@ -271,21 +304,16 @@ unter Vorbehalt der Zustimmung der Strassenträger und Grundeigentümer das
 Marktgelände fest.
 3
 Er erlässt nach Massgabe des Bundesgesetzes über den Binnenmarkt vom
-6. Oktober 1995 30 ein Marktreglement, das der Genehmigung des Regierungsrates bedarf. Darin regelt er namentlich:
+6. Oktober 199536 ein Marktreglement, das der Genehmigung des Regierungsrates bedarf. Darin regelt er namentlich:
 a) die Marktorganisation;
 b) die Standplatzbenutzung;
 c) die Betriebszeiten;
 d) die Benutzungsgebühren;
 e) die Verwaltungsmassnahmen.
 
-SRSZ 1.2.2018
-
-5
-
-217.110
-VI. Schlussbestimmungen 31
-§ 23 32
-§ 24 33
+VI. Schlussbestimmungen 37
+§ 23 38
+§ 24 39
 
 2. Referendum, Genehmigung
 
@@ -294,40 +322,43 @@ Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfa
 Der Regierungsrat holt die Genehmigung des Bundesrates ein.
 1
 
-§ 25 34 35
+§ 25 40 41
 
 3. Veröffentlichung, Aufhebung bisherigen Rechts
 
-1
 Dieses Gesetz wird im Amtsblatt veröffentlicht und nach Inkraftsetzung durch
-den Regierungsrat in die Gesetzsammlung aufgenommen. 36
+den Regierungsrat in die Gesetzsammlung aufgenommen.42
 2
 Auf den Zeitpunkt des Inkrafttretens wird die Vollzugsverordnung vom 29. Juni
-1971 zum Schweizerischen Obligationenrecht und den dazugehörenden Ergänzungs- und Ausführungserlassen 37 aufgehoben.
+1971 zum Schweizerischen Obligationenrecht und den dazugehörenden Ergänzungs- und Ausführungserlassen 43 aufgehoben.
 3
 Auf den Zeitpunkt des Inkrafttretens der Änderung vom 4. September 1996
 werden aufgehoben:
 a) Kantonale Vollzugsverordnung zu den Bundesgesetzen über das Urheberrecht, den gewerblichen Rechtsschutz, den unlauteren Wettbewerb und die
-Kartelle vom 10. September 1970; 38
+Kartelle vom 10. September 1970;44
 b) Regierungsratsbeschluss über den Vollzug des Bundesgesetzes über die
-Anlagefonds vom 24. April 1967. 39
+Anlagefonds vom 24. April 1967.45
+1
 
-§ 26 40
+6
+
+217.110
+§ 26 46
 
 4. Übergangsbestimmungen zur Änderung vom 10. Juli 1990
 
+1
 Vor dem 10. Juli 1990 eingeleitete Verfahren werden nach den bisherigen
 Bestimmungen beendet.
 2
 Bis zur Neuwahl der Schlichtungsbehörden gemäss § 14, längstens jedoch bis
 31. Oktober 1990, nehmen die bisherigen Schlichtungsstellen die Aufgaben der
 Schlichtungsbehörden wahr.
-1
 
 Übergangsbestimmung zur Änderung vom 4. September 1996
 Die vierjährige Amtsdauer nach § 11 gilt ab der nächsten Gesamtneuwahl der
 Schlichtungsbehörden. Vizepräsidenten und Sekretäre sind auf den Zeitpunkt
-des Inkrafttretens 41 dieser Änderung einzusetzen.
+des Inkrafttretens 47 dieser Änderung einzusetzen.
 2
 Die im Zeitpunkt des Inkrafttretens dieser Änderung hängigen Verfahren werden von den nach bisherigem Recht zuständigen Behörden in Anwendung des
 neuen Rechts erledigt.
@@ -336,17 +367,11 @@ neuen Rechts erledigt.
 1
 Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
 16-549 mit Änderungen vom 14. September 1978 (EG zum ZGB, GS 17-97), vom 28. April 1983
-(GS 17-426), vom 16. März 1988 (GS 17-765), vom 10. Juli 1990 (GS 18-63), vom 9. Dezem-
-
-6
-
-217.110
-ber 1992 (GS 18-324), vom 4. September 1996 (GS 19-146, GS 19-149), vom 27. Oktober
+(GS 17-426), vom 16. März 1988 (GS 17-765), vom 10. Juli 1990 (GS 18-63), vom 9. Dezember 1992 (GS 18-324), vom 4. September 1996 (GS 19-146, GS 19-149), vom 27. Oktober
 1999 (GS 19-447), vom 18. September 2001 (GS 20-179), vom 12. März 2008 (GS 22-4), vom
 22. Dezember 2009 (GS 22-88), vom 18. November 2009 (Justizverordnung, GS 22-82u), vom
-17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 25.
-Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der
-Strafverfolgungsbehörden, GS 25-9h).
+17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 25. Oktober
+2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9h) und vom 14. März 2018 (KRB betr. die Zusammenarbeit der Justizbehörden der Gemeinden und Bezirke, GS 25-25e).
 2
 Überschrift in der Fassung vom 27. Oktober 1999; Ziffer 1 aufgehoben am 10. Juli 1990; Ziffer
 10 in der Fassung vom 22. Dezember 2009 und Ziffer 11 neu eingefügt am 4. September 1996.
@@ -384,41 +409,44 @@ Abschnitt III. in der Fassung vom 4. September 1996.
 
 12
 
-Abs. 1 in der Fassung vom 18. November 2009.
+Überschrift und Abs. 2 in der Fassung vom 14. März 2018.
+Neu eingefügt am 14. März 2018.
 
 13
-
-SR 221.213.11.
-
 14
 
-Aufgehoben am 18. November 2009.
+Überschrift und Abs. 3 in der Fassung vom 14. März 2018.
 
 15
 
-Aufgehoben am 18. November 2009.
+Überschrift in der Fassung vom 14. März 2018.
 
 16
 
-Aufgehoben am 18. November 2009.
-
+Abs. 1 in der Fassung vom 18. November 2009; Überschrift in der Fassung vom 14. März
+2018.
 17
-
-Aufgehoben am 18. November 2009.
-Aufgehoben am 18. November 2009.
-
+Überschrift in der Fassung vom und Abs. 2 neu eingefügt am 14. März 2018.
 18
+
+Überschrift in der Fassung vom 14. März 2018.
+
+SRSZ 1.2.2019
+
+7
+
+217.110
 19
 
-Aufgehoben am 18. November 2009.
+SR 221.213.11.
 
 20
 
-Abschnitt IV. neu eingefügt am 4. September 1996.
+Aufgehoben am 18. November 2009.
 
 21
 
-Abs. 1 in der Fassung vom 18. November 2009; Abs. 2 neu eingefügt am 25. Oktober 2017.
+Aufgehoben am 18. November 2009.
 
 22
 
@@ -426,7 +454,7 @@ Aufgehoben am 18. November 2009.
 
 23
 
-Neu eingefügt am 22. Dezember 2009.
+Aufgehoben am 18. November 2009.
 
 24
 
@@ -438,68 +466,87 @@ Aufgehoben am 18. November 2009.
 
 26
 
-Neu eingefügt am 12. März 2008.
+Abschnitt IV. neu eingefügt am 4. September 1996.
 
 27
 
-Neu eingefügt am 12. März 2008.
+Abs. 1 in der Fassung vom 18. November 2009; Abs. 2 neu eingefügt am 25. Oktober 2017.
 
 28
 
-SR 943.1.
+Aufgehoben am 18. November 2009.
 
 29
 
-Neu eingefügt am 12. März 2008.
-SR 943.02.
+Neu eingefügt am 22. Dezember 2009.
+Aufgehoben am 18. November 2009.
 
 30
 31
 
-Fassung vom 12. März 2008.
+Aufgehoben am 18. November 2009.
 
 32
 
-Aufgehoben am 17. Dezember 2013.
+Neu eingefügt am 12. März 2008.
 
 33
 
+Neu eingefügt am 12. März 2008.
+
+34
+
+SR 943.1.
+
+35
+
+Neu eingefügt am 12. März 2008.
+
+36
+
+SR 943.02.
+
+37
+
+Fassung vom 12. März 2008.
+
+38
+
+Aufgehoben am 17. Dezember 2013.
+
+39
+
 IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26
 (Änderung vom 4. September 1996); Abs. 1 in der Fassung vom 17. Dezember 2013.
-34
+40
 IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26
 (Änderung vom 4. September 1996).
-35
+41
 Abs. 3 neu eingefügt am 4. September 1996; Abs. 1 in der Fassung vom 17. Dezember 2013.
-36
+42
 
 Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 16. März 1988 am 1. Februar 1989 (GS 17-765), vom 4. September 1996 am 1. Januar 1997 (Abl 1996 1571), vom 27.
 Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 18. September 2001 am 1. Januar
 2004 (Abl 2003 1666), vom 12. März 2008 am 22. April 2008 (Abl 2008 1058), vom 22.
 Dezember 2009 am 1. Januar 2010 (Abl 2010 4), vom 18. November 2009 am 1. Januar 2011
-
-SRSZ 1.2.2018
-
-7
-
-217.110
-(Abl 2010 1508), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 25.
-Oktober 2017 am 1. Februar 2018 (Abl 2018 83) in Kraft getreten.
-37
+(Abl 2010 1508), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 25.
+Oktober 2017 am 1. Februar 2018 (Abl 2018 83) und vom 14. März 2018 am 1. Januar 2019
+(Abl 2018 2836) in Kraft getreten.
+43
 GS 16-63, 108.
-38
+44
 
 GS 15-781.
 
-39
+45
 
 GS 15-398.
 
-40
+46
 
 IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26
 (Änderung vom 4. September 1996).
-41
+47
 Am 1. Januar 1997 in Kraft getreten (Abl 1996 1571).
 
 8
