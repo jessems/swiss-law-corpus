@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.1"
 title: "Kantonales Landwirtschaftsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/101343/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/101347/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19751"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 910.1
 
 Kantonales Landwirtschaftsgesetz (KLwG)
-vom 16.06.1997 (Stand 01.01.2018)
+vom 16.06.1997 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 118 des Bundesgesetzes vom 3. Oktober 1951 über die
@@ -167,9 +167,9 @@ Der Kanton kann Formen überbetrieblicher Zusammenarbeit fördern.
 
 4
 
-2.2 Viehhaltung
+2.2 Tierhaltung *
 Art. 10
-Tierzucht, Viehabsatz, Viehhandel
+Tierzucht und Viehabsatz *
 1
 Der Kanton kann
 a
@@ -182,7 +182,10 @@ c
 im Interesse des Viehabsatzes arbeitsteilige Produktionsformen zwischen
 Berg und Tal sowie Vermarktungsorganisationen unterstützen.
 2
-Für den Nutztierhandel gelten die Bestimmungen der interkantonalen Verträge.
+…*
+3
+
+Zum Schutz der Bienenzucht kann der Regierungsrat den Besatz von Bienenständen durch Verordnung gebietsweise beschränken. *
 Art. 11
 
 Tiergesundheit
@@ -209,14 +212,12 @@ Der Kanton unterhält zur Finanzierung des Vollzugs der Tierseuchengesetzgebung 
 a
 b*
 c
-d
 
 1)
 
 die Leistung von Beiträgen an den Schaden, welcher durch anzeigepflichtige Seuchen und behördlich angeordnete Massnahmen zu deren Bekämpfung erwächst (Tierverluste und Bekämpfungskosten),
 die Ausgaben für die Beschaffung der Begleitdokumente,
 die Kosten für die gesamte Tierseuchenpolizei,
-die Kosten der Impfstoffe, Schutzimpfungen, Medikamente, Laboruntersuchungen, amtstierärztlichen Bestandesüberwachungen, Umgebungsuntersuchungen und Tiergesundheitsdienste sowie
 
 SR 916.441.22
 
@@ -224,8 +225,10 @@ SR 916.441.22
 
 910.1
 
-e
+d
 
+die Kosten der Impfstoffe, Schutzimpfungen, Medikamente, Laboruntersuchungen, amtstierärztlichen Bestandesüberwachungen, Umgebungsuntersuchungen und Tiergesundheitsdienste sowie
+e
 die Leistung von Beiträgen zur Erhaltung der zur Seuchenbekämpfung
 notwendigen Entsorgungsbetriebe.
 2
@@ -259,30 +262,29 @@ Die Dachorganisation der bernischen Tierschutzorganisationen ist befugt, gegen V
 führen.
 3
 
-Der Regierungsrat bezeichnet eine Organisation oder eine Person, der in
-Strafverfahren betreffend Tierschutzdelikte als Behörde im Sinne von Artikel
-104 Absatz 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007
-(StPO)2) volle Parteirechte zukommen. *
+Der Regierungsrat bezeichnet die zuständige Stelle der Volkswirtschaftsdirektion, eine Organisation oder eine Person, der in Strafverfahren betreffend Tierschutzdelikte als Behörde im Sinne von Artikel 104 Absatz 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (StPO) 2) volle Parteirechte
+zukommen. *
 4
 
 Die Rechte gemäss Absatz 2 und 3 stehen ihr nicht zu, soweit es um Tierversuche geht.
 5
 
 Der Regierungsrat wählt je eine Kommission für Tierschutz und für Tierversuche. Er regelt deren Aufgaben und Organisation durch Verordnung.
-Art. 14 *
-Milchqualitätsförderung
-1
-Der Kanton fördert die Herstellung von Milch und Milchprodukten, die qualitativ einwandfrei sind.
 
 1)
 2)
 
 SR 916.40
-SR 312.0; BBl 2007 6977
+SR 312.0
 
 910.1
 
 6
+
+Art. 14 *
+Milchqualitätsförderung
+1
+Der Kanton fördert die Herstellung von Milch und Milchprodukten, die qualitativ einwandfrei sind.
 
 2.3 Pflanzenproduktion
 Art. 15
@@ -325,16 +327,16 @@ Der Kanton kann Massnahmen zur Verringerung der Belastung von Gewässern und Luf
 
 Er kann Massnahmen für eine umweltgerechte Lagerung und Verwendung
 des Hofdüngers fördern.
-Art. 20
-Naturnahe Bewirtschaftungsmethoden
-1
-Der Kanton fördert naturnahe Bewirtschaftungsweisen wie den integrierten
-und den biologischen Landbau.
 
 7
 
 910.1
 
+Art. 20
+Naturnahe Bewirtschaftungsmethoden
+1
+Der Kanton fördert naturnahe Bewirtschaftungsweisen wie den integrierten
+und den biologischen Landbau.
 Art. 21
 Ökologischer Ausgleich
 1
@@ -376,6 +378,10 @@ Elementarschäden
 1
 Der Kanton kann Massnahmen zur Behebung von nicht versicherbaren Elementarschäden nach Naturereignissen unterstützen.
 
+910.1
+
+8
+
 4 Beratung *
 Art. 26
 Grundsatz
@@ -390,10 +396,7 @@ bäuerlichen Hauswirtschaft. *
 
 Er unterhält hierfür geeignete Zentren.
 
-910.1
 4
-
-8
 
 Der Regierungsrat kann mit Beschluss bestehende Zentren schliessen.
 
@@ -447,6 +450,10 @@ Art. 29d *
 
 …*
 
+9
+
+910.1
+
 5 Strukturverbesserungen
 Art. 30
 Förderung
@@ -456,11 +463,6 @@ Der Kanton fördert Strukturverbesserungen.
 
 Er unterstützt im Rahmen einzelbetrieblicher Förderungsmassnahmen Hauptund Zuerwerbsbetriebe. Im Berggebiet und in der voralpinen Hügelzone kann
 er auch Nebenerwerbsbetriebe unterstützen.
-
-9
-
-910.1
-
 3
 
 Die Förderung kann durch die Gewährung von Beiträgen und zinslosen oder
@@ -506,9 +508,15 @@ a
 
 die Bewirtschaftungsstrukturen zu verbessern und die Bewirtschaftung zu
 erleichtern,
+
+910.1
+
+10
+
 b
-die Ertragsfähigkeit des Bodens zu erhalten oder zu verbessern,
 c
+
+die Ertragsfähigkeit des Bodens zu erhalten oder zu verbessern,
 den Boden vor Verwüstung oder Zerstörung durch Naturereignisse zu
 schützen,
 d
@@ -519,11 +527,6 @@ f
 die dezentrale Besiedelung aufrechtzuerhalten.
 2
 Als Bodenverbesserungen gelten ebenfalls Massnahmen, die darauf ausgerichtet sind, Unterhaltsarbeiten oder ähnliches gemeinschaftlich durchzuführen.
-
-910.1
-
-10
-
 3
 
 Das Verfahren bei der Durchführung einer Bodenverbesserung bildet Gegenstand der besonderen Gesetzgebung.
@@ -558,6 +561,11 @@ Art. 37
 Abgeltungen
 1
 Der Kanton kann die Aufwendungen der durch Verordnung oder mittels Leistungsvereinbarungen beigezogenen Dritten ganz oder teilweise abgelten.
+
+11
+
+910.1
+
 Art. 38
 
 Rahmen für Beiträge
@@ -570,11 +578,6 @@ Landwirtschaftsbetrieb oder pro Familienmitglied bemessen.
 Sie dürfen unter Vorbehalt der Absätze 3 und 4 zusammen mit anderen Beiträgen den Betrag nicht übersteigen, der aus den wirtschaftlichen Einbussen,
 den Erschwernissen, den Mehrarbeiten oder den Mehrkosten entsteht, die mit
 der Vornahme der beitragsberechtigten Massnahme verbunden sind.
-
-11
-
-910.1
-
 3
 
 Der ordentliche Beitrag an Strukturverbesserungen darf 40 Prozent, im Rahmen der Umsetzung von Programmvereinbarungen mit dem Bund 80 Prozent
@@ -610,6 +613,10 @@ Prozent des durchschnittlichen Voranschlages der letzten zehn Jahre ab erstmalig
 
 Der Kanton trägt einen allfälligen Verlust aus diesen Darlehen.
 
+910.1
+
+12
+
 Art. 41
 Delegation von Befugnissen an den Regierungrat
 1
@@ -623,11 +630,6 @@ Art. 42
 Rückerstattungspflicht
 1
 Die Rückerstattungspflicht richtet sich nach den Vorschriften des Staatsbeitragsgesetzes.
-
-910.1
-
-12
-
 2
 
 Sieht das Bundesrecht eine weitergehende Rückerstattungspflicht vor, werden die entsprechenden Vorschriften sinngemäss auch für Beiträge des
@@ -651,6 +653,15 @@ Mitwirkungspflicht
 1
 Der Regierungsrat kann die Gemeinden durch Verordnung verpflichten, bei
 der Erfassung und Kontrolle der für die Ausrichtung der Direktzahlungen erforderlichen Erhebungsdaten mitzuwirken.
+
+1)
+
+BSG 211.1
+
+13
+
+910.1
+
 2
 
 Er kann durch Verordnung die Behörden von Kanton und Gemeinden verpflichten, die für den Vollzug notwendigen Angaben und Daten kostenlos beizubringen.
@@ -664,13 +675,6 @@ Er kann der Bernischen Stiftung für Agrarkredite (BAK) den Vollzug der Struktur
 3
 
 Die Volkswirtschaftsdirektion kann im Rahmen des Vollzugs der Landwirtschaftsgesetzgebung mittels Leistungsvereinbarungen geeignete Dritte beiziehen.
-1)
-
-BSG 211.1
-
-13
-
-910.1
 
 9 Rechtspflege
 Art. 46
@@ -694,26 +698,6 @@ Ausnahmen
 1
 Das finanzkompetente Organ entscheidet endgültig über die Beitragsgewährung und den Beitragssatz bei nicht rückzahlbaren Beiträgen an Bodenverbesserungen.
 
-10 Strafbestimmungen
-Art. 49 *
-Busse
-1
-Mit Busse bis zu 20 000 Franken wird unter Vorbehalt von Absatz 3 bestraft,
-wer vorsätzlich gegen Vorschriften dieses Gesetzes und seiner Ausführungsbestimmungen verstösst, die betreffen
-a
-b
-c
-
-die Erhaltung der Tiergesundheit und die Bekämpfung von Tierseuchen;
-den Schutz der Kulturen vor Schadorganismen oder
-die Pflicht zur Ablieferung vorgeschriebener Angaben.
-2
-Versuch und Gehilfenschaft sind strafbar.
-3
-
-Die Vorschriften dieses Artikels gelangen nur zur Anwendung, falls nicht
-andere Rechtsvorschriften eine strafrechtliche Ahndung des Verstosses vorsehen.
-
 1)
 
 BSG 155.21
@@ -722,6 +706,24 @@ BSG 155.21
 
 14
 
+10 Strafbestimmungen
+Art. 49 *
+Busse
+1
+Mit Busse bis zu 20 000 Franken wird unter Vorbehalt von Absatz 3 bestraft,
+wer vorsätzlich gegen Vorschriften dieses Gesetzes und seiner Ausführungsbestimmungen verstösst, die betreffen *
+a * die Erhaltung der Tiergesundheit und die Bekämpfung von Tierseuchen,
+a1 * den Schutz der Bienenzucht,
+b
+den Schutz der Kulturen vor Schadorganismen oder
+c
+die Pflicht zur Ablieferung vorgeschriebener Angaben.
+2
+Versuch und Gehilfenschaft sind strafbar.
+3
+
+Die Vorschriften dieses Artikels gelangen nur zur Anwendung, falls nicht
+andere Rechtsvorschriften eine strafrechtliche Ahndung des Verstosses vorsehen.
 Art. 50
 Widerhandlung in Geschäftsbetrieben
 1
@@ -756,6 +758,11 @@ Art. 52
 Fonds
 1
 Die restlichen Mittel des Meliorationsfonds sind für Massnahmen gemäss Artikel 32 zu verwenden.
+
+15
+
+910.1
+
 2
 
 Die restlichen Mittel des Naturschadenfonds sind für Massnahmen nach Artikel 25 zu verwenden.
@@ -775,11 +782,6 @@ durch die Volkswirtschaftsdirektion das Recht der Persönlichkeit.
 
 Der Regierungsrat regelt die übergangsrechtlichen Einzelheiten, namentlich
 auch hinsichtlich des Austrittsrechts, durch Verordnung.
-
-15
-
-910.1
-
 Art. 54
 Aufgelöste Viehversicherungskassen
 1
@@ -808,6 +810,15 @@ Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 1.
 2.
+1)
+2)
+
+Einführungsgesetz vom 25. September 1960 zum Landwirtschaftsgesetz,
+Gesetz vom 27. August 1981 über Bewirtschaftungsbeiträge,
+BSG 916.141.1
+BSG 215.124.1
+
+910.1
 3.
 4.
 5.
@@ -816,8 +827,8 @@ Folgende Erlasse werden aufgehoben:
 8.
 9.
 
-Einführungsgesetz vom 25. September 1960 zum Landwirtschaftsgesetz,
-Gesetz vom 27. August 1981 über Bewirtschaftungsbeiträge,
+16
+
 Einführungsgesetz vom 8. Dezember 1963 zum Bundesgesetz über Investitionskredite und Betriebshilfe in der Landwirtschaft,
 Gesetz vom 20. Januar 1994 über die Tierseuchenkasse,
 Viehversicherungsgesetz vom 5. Februar 1974,
@@ -832,16 +843,8 @@ Inkrafttreten
 1
 Der Regierungsrat bestimmt das Datum des Inkrafttretens.
 
-1)
-2)
-
-BSG 916.141.1
-BSG 215.124.1
-
-910.1
 Bern, 16. Juni 1997
 
-16
 Im Namen des Grossen Rates
 Der Präsident: Seiler
 Der Staatsschreiber: Nuspliger
@@ -889,6 +892,14 @@ Beschluss
 23.11.2011
 23.11.2011
 22.03.2017
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
 
 Inkrafttreten
 01.01.1998
@@ -924,6 +935,14 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
@@ -959,6 +978,14 @@ Art. 14
 Art. 36 Abs. 3
 Art. 38 Abs. 3
 Art. 11 Abs. 2, b
+Titel 2.2
+Art. 10
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 13 Abs. 3
+Art. 49 Abs. 1
+Art. 49 Abs. 1, a
+Art. 49 Abs. 1, a1
 
 Änderung
 Erstfassung
@@ -994,6 +1021,14 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+Titel geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 97-126
@@ -1029,6 +1064,14 @@ BAG-Fundstelle
 12-29
 12-29
 17-049
+18-088
+18-088
+18-088
+18-088
+18-088
+18-088
+18-088
+18-088
 
 910.1
 
@@ -1038,11 +1081,16 @@ BAG-Fundstelle
 Element
 Erlass
 Art. 4 Abs. 1
+Titel 2.2
+Art. 10
+Art. 10 Abs. 2
+Art. 10 Abs. 3
 Art. 11 Abs. 2, b
 Art. 12 Abs. 1, b
 Art. 12 Abs. 2, b
 Art. 12 Abs. 2, c
 Art. 12 Abs. 3
+Art. 13 Abs. 3
 Art. 13 Abs. 3
 Art. 14
 Titel 4
@@ -1066,6 +1114,9 @@ Art. 38 Abs. 3
 Art. 42 Abs. 3
 Art. 47 Abs. 3
 Art. 49
+Art. 49 Abs. 1
+Art. 49 Abs. 1, a
+Art. 49 Abs. 1, a1
 Art. 51 Abs. 2
 Art. 51 Abs. 2, b
 Art. 51 Abs. 2, c
@@ -1073,12 +1124,17 @@ Art. 51 Abs. 2, c
 Beschluss
 16.06.1997
 14.06.2005
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
 22.03.2017
 23.11.2011
 23.11.2011
 23.11.2011
 23.11.2011
 11.06.2009
+06.06.2018
 23.11.2011
 14.06.2005
 14.06.2005
@@ -1101,6 +1157,9 @@ Beschluss
 16.06.2011
 10.04.2008
 14.12.2004
+06.06.2018
+06.06.2018
+06.06.2018
 14.06.2005
 14.06.2005
 14.06.2005
@@ -1108,12 +1167,17 @@ Beschluss
 Inkrafttreten
 01.01.1998
 01.01.2006
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2018
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2011
+01.01.2019
 01.01.2013
 01.01.2006
 01.01.2006
@@ -1136,6 +1200,9 @@ Inkrafttreten
 01.01.2012
 01.01.2009
 01.01.2007
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2006
 01.01.2006
 01.01.2006
@@ -1144,8 +1211,13 @@ Inkrafttreten
 Erstfassung
 geändert
 geändert
+Titel geändert
+aufgehoben
+eingefügt
+geändert
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1171,6 +1243,9 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 aufgehoben
@@ -1178,12 +1253,17 @@ aufgehoben
 BAG-Fundstelle
 97-126
 05-142
+18-088
+18-088
+18-088
+18-088
 17-049
 12-29
 12-29
 12-29
 12-29
 09-148, 10-44
+18-088
 12-29
 05-142
 05-142
@@ -1206,6 +1286,13 @@ BAG-Fundstelle
 11-116
 08-109
 06-129
+18-088
+18-088
+18-088
 05-142
 05-142
 05-142
+
+19
+
+910.1
