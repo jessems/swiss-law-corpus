@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "822.2.1"
 title: "Gesetz über die Organisation der Pflege im Bereich psychische Gesundheit"
 lang: "fr"
-version: "2012-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/822.2.1/versions/5542/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/822.2.1/versions/5867/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5027"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur l'organisation des soins en santé mentale
 
 (LSM)
 
-du 05.10.2006 (version entrée en vigueur le 01.01.2012)
+du 05.10.2006 (version entrée en vigueur le 01.01.2019)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -114,19 +114,35 @@ Décrète:
 
 ###### Art. 11 Conseil d'administration – Composition
 
-<sup>1</sup> Le conseil d'administration se compose de sept à neuf membres.
+<sup>1</sup> Le conseil d'administration se compose de sept membres.
 
 <sup>2</sup> Les membres du conseil d'administration sont choisis en fonction de leurs compétences et de leur expérience dans les domaines de la gestion ou de la santé mentale.
 
-<sup>3</sup> Le conseil d'administration compte parmi ses membres le conseiller d'Etat-Directeur ou la conseillère d'Etat-Directrice en charge du domaine de la santé. Le ou la chef-fe du service chargé de la santé[^2] participe aux séances du conseil d'administration avec voix consultative.
+<sup>3</sup> Le conseil d'administration compte parmi ses membres un conseiller d'Etat ou une conseillère d'Etat.
 
 ###### Art. 12 Conseil d'administration – Nomination, durée du mandat et rétribution
 
-<sup>1</sup> Le Conseil d'Etat nomme les membres du conseil d'administration.
+<sup>1</sup> Trois membres sont nommés par le Grand Conseil, trois par le Conseil d'Etat et un par le conseil d'administration lui-même. Les membres nommés par le Conseil d'Etat et le Grand Conseil le sont sur la proposition du comité de sélection régi par les articles 12a et 12b de la présente loi.
 
-<sup>2</sup> Le président ou la présidente du conseil d'administration est nommé-e par le Conseil d'Etat, sur la proposition du conseil d'administration.
+<sup>2</sup> Le conseil d'administration se constitue lui-même.
 
 <sup>3</sup> La loi réglant la durée des fonctions publiques accessoires est applicable à la durée du mandat et à la rééligibilité des membres; la rétribution de ces derniers est fixée par le Conseil d'Etat.
+
+###### Art. 12a Conseil d'administration – Comité de sélection
+
+<sup>1</sup> Il est institué un comité de sélection chargé de proposer au Grand Conseil et au Conseil d'Etat des candidatures aux postes de membres du conseil d'administration. Ce comité est composé de sept membres, soit cinq membres du Grand Conseil et deux membres du Conseil d'Etat, dont le conseiller d'Etat-Directeur ou la conseillère d'Etat-Directrice en charge de la santé. Le président ou la présidente du conseil d'administration ou, à défaut, un autre membre de ce conseil participe au comité de sélection avec voix consultative.
+
+<sup>2</sup> Le comité de sélection est présidé par un membre du Conseil d'Etat. Pour le surplus, l'organisation et le fonctionnement du comité de sélection sont régis par la réglementation sur l'organisation et le fonctionnement des commissions de l'Etat.
+
+<sup>3</sup> Les cinq membres représentant le Grand Conseil sont nommés par le Bureau du Grand Conseil. Ils sont rémunérés conformément à la réglementation concernant la rémunération des membres des commissions de l'Etat.
+
+###### Art. 12b Conseil d'administration – Procédure de sélection
+
+<sup>1</sup> En cas de vacance d'un poste et lors du renouvellement général des membres du conseil d'administration, le comité de sélection examine les candidatures en se fondant sur les compétences professionnelles et l'expérience des candidats et candidates.
+
+<sup>2</sup> Il transmet à l'autorité de nomination sa proposition, comprenant le nombre de candidats et candidates correspondant aux postes vacants.
+
+<sup>3</sup> En cas de rejet de la proposition par l'autorité de nomination, le comité de sélection propose à cette autorité un nouveau candidat ou une nouvelle candidate remplissant les exigences requises.
 
 ###### Art. 13 Conseil d'administration – Statut et attributions
 
@@ -158,7 +174,7 @@ Décrète:
 
 <sup>4</sup> Les décisions sont prises à la majorité des voix présentes. En cas d'égalité, le président ou la présidente départage les voix.
 
-###### Art. 15 Conseil d'administration – Participation aux séances
+###### Art. 15 Conseil d'administration – Participation avec voix consultative
 
 <sup>1</sup> Des personnes représentant la direction et le personnel du RFSM participent aux séances du conseil d'administration avec voix consultative.
 
@@ -166,7 +182,7 @@ Décrète:
 
 - a) le directeur général ou la directrice générale;
 - b) un ou une des médecins-directeurs et médecins-directrices des secteurs;
-- c) deux personnes représentant les soins infirmiers, ainsi que les services sociaux, psychologiques, éducatifs et pédagogiques.
+- c) une personne représentant le personnel.
 
 <sup>3</sup> Le conseil d'administration définit, en accord avec les médecins-directeurs et médecins-directrices des secteurs et les organisations constituées du personnel, le mode d'élection des personnes mentionnées à l'alinéa 2 let. c ci-dessus.
 
@@ -331,7 +347,7 @@ Décrète:
 
 ###### Art. 47 Entrée en vigueur
 
-<sup>1</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^3]
+<sup>1</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^2]
 
 2006_116
 
@@ -348,6 +364,14 @@ Décrète:
 | 04.11.2011 | Art. 32 | abrogé | 01.01.2012 | 2011_122 |
 | 04.11.2011 | Art. 39 | modifié | 01.01.2012 | 2011_122 |
 | 04.11.2011 | Art. 42 | modifié | 01.01.2012 | 2011_122 |
+| 09.11.2018 | Art. 11 al. 1 | modifié | 01.01.2019 | 2018_105 |
+| 09.11.2018 | Art. 11 al. 3 | modifié | 01.01.2019 | 2018_105 |
+| 09.11.2018 | Art. 12 al. 1 | modifié | 01.01.2019 | 2018_105 |
+| 09.11.2018 | Art. 12 al. 2 | modifié | 01.01.2019 | 2018_105 |
+| 09.11.2018 | Art. 12a | introduit | 01.01.2019 | 2018_105 |
+| 09.11.2018 | Art. 12b | introduit | 01.01.2019 | 2018_105 |
+| 09.11.2018 | Art. 15 | titre modifié | 01.01.2019 | 2018_105 |
+| 09.11.2018 | Art. 15 al. 2, c) | modifié | 01.01.2019 | 2018_105 |
 
 # Tableau des modifications – Par article
 
@@ -356,7 +380,15 @@ Décrète:
 | Acte | acte de base | 05.10.2006 | 01.01.2008 | 2006_116 |
 | Art. 7 | modifié | 13.12.2007 | 01.01.2008 | 2007_135 |
 | Art. 11 | modifié | 04.11.2011 | 01.01.2012 | 2011_122 |
+| Art. 11 al. 1 | modifié | 09.11.2018 | 01.01.2019 | 2018_105 |
+| Art. 11 al. 3 | modifié | 09.11.2018 | 01.01.2019 | 2018_105 |
+| Art. 12 al. 1 | modifié | 09.11.2018 | 01.01.2019 | 2018_105 |
+| Art. 12 al. 2 | modifié | 09.11.2018 | 01.01.2019 | 2018_105 |
+| Art. 12a | introduit | 09.11.2018 | 01.01.2019 | 2018_105 |
+| Art. 12b | introduit | 09.11.2018 | 01.01.2019 | 2018_105 |
 | Art. 13 | modifié | 04.11.2011 | 01.01.2012 | 2011_122 |
+| Art. 15 | titre modifié | 09.11.2018 | 01.01.2019 | 2018_105 |
+| Art. 15 al. 2, c) | modifié | 09.11.2018 | 01.01.2019 | 2018_105 |
 | Art. 25 | modifié | 04.11.2011 | 01.01.2012 | 2011_122 |
 | Art. 26-30 | abrogé | 04.11.2011 | 01.01.2012 | 2011_122 |
 | Art. 32 | abrogé | 04.11.2011 | 01.01.2012 | 2011_122 |
@@ -364,5 +396,4 @@ Décrète:
 | Art. 42 | modifié | 04.11.2011 | 01.01.2012 | 2011_122 |
 
 [^1]: Actuellement: Direction de la santé et des affaires sociales.
-[^2]: Actuellement: Service de la santé publique.
-[^3]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2008 (ACE 28.11.2006).
+[^2]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2008 (ACE 28.11.2006).
