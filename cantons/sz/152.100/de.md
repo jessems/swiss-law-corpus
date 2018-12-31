@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "152.100"
 title: "Gesetz über die Organisation der Gemeinden und Bezirke"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/84305/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/84307/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17063"
 format: "pdf"
 ---
@@ -17,6 +17,7 @@ Der Kantonsrat des Kantons Schwyz,
 nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
+
 I. Allgemeine Bestimmungen
 §1
 
@@ -39,7 +40,6 @@ Die Gemeinden umfassen das herkömmliche Gebiet mit allen Einwohnern.
 Sie sind in der Verwaltung ihres Vermögens, in der Benutzung und Verwendung
 ihrer Mittel sowie in der Art und Erledigung öffentlicher Aufgaben innerhalb der
 Schranken der Verfassung, Gesetze und Verordnungen selbständig.
-
 1
 2
 
@@ -250,21 +250,24 @@ Erläuterungen zur beratenden Gemeindeversammlung verweisen.
 4
 
 152.100
-§ 15
+§ 15 2
 
 b) Wahlen
 
 Die Stimmberechtigten der Gemeinden wählen:
 a) den Gemeindepräsidenten, den Säckelmeister, die übrigen Mitglieder des
-Gemeinderates, den Vermittler und seinen Stellvertreter sowie die Rechnungsprüfer;
+Gemeinderates, den Vermittler und seine Stellvertreter sowie die Rechnungsprüfer;
 b) den Gemeindeschreiber, sofern nicht die Anstellung durch den Gemeinderat
 vorgesehen ist.
 2
 Die Stimmberechtigten der Bezirke wählen:
 a) den Bezirksammann, den Säckelmeister, die übrigen Mitglieder des Bezirksrates und die Rechnungsprüfer;
 b) den Land- oder Ratschreiber, sofern nicht die Anstellung durch den Bezirksrat vorgesehen ist;
-c) den Präsidenten, die Richter und Ersatzrichter des Bezirksgerichts;
+c) den Präsidenten und die Richter des Bezirksgerichts;
 d) die dem Bezirk zugeteilten Kantonsrichter.
+3
+Besteht für mehrere Bezirke ein Bezirksgericht oder für mehrere Gemeinden
+ein Vermittleramt, bilden die beteiligten Bezirke oder Gemeinden einen gemeinsamen Wahlkreis. Für diese Wahlen ist das Versammlungssystem ausgeschlossen.
 1
 
 § 16
@@ -446,16 +449,16 @@ Sind bei der offenen Abstimmung die Stimmenzähler im Zweifel über das
 Mehr, wird die Abstimmung wiederholt und werden die Stimmen gezählt.
 1
 
-§ 31
-
-dd) Stimmabgabe des Gemeindepräsidenten
-
-Der Gemeindepräsident stimmt in der offenen Abstimmung nur bei Stimmengleichheit.
 SRSZ 1.2.2019
 
 7
 
 152.100
+§ 31
+
+dd) Stimmabgabe des Gemeindepräsidenten
+
+Der Gemeindepräsident stimmt in der offenen Abstimmung nur bei Stimmengleichheit.
 § 32
 
 g) Durchführung der Wahlen
@@ -555,6 +558,7 @@ beträgt zwei Jahre, jene der übrigen Behördemitglieder vier Jahre. Sie sind w
 c) Wählbarkeit und Unvereinbarkeit
 
 Als Gemeinderat ist jede im Kanton stimmberechtigte Person wählbar.
+2
 Unvereinbar ist die gleichzeitige Einsitznahme:
 a) als Gemeinderat oder Gemeindeschreiber verschiedener Gemeinden;
 b) als Regierungsrat oder Staatsschreiber und Gemeinderat oder Gemeindeschreiber.
@@ -562,7 +566,6 @@ b) als Regierungsrat oder Staatsschreiber und Gemeinderat oder Gemeindeschreiber
 Ehegatten und Personen in eingetragener Partnerschaft sowie Personen, die im
 ersten oder zweiten Grad verwandt oder verschwägert sind, dürfen nicht gleichzeitig dem Gemeinderat angehören.
 1
-2
 
 § 39
 
@@ -634,16 +637,14 @@ Fälle handelt und die Beschwerde an den Gemeinderat vorbehalten bleibt;
 b) die Anstellung von Mitarbeitern, ausgenommen jene des Gemeindeschreibers;
 c) Verwaltungshandlungen, die nicht auf Rechtswirkungen ausgerichtet sind
 (Realakte);
-d) weitere durch die Gesetzgebung vorgesehene Befugnisse.
 
 10
 
 152.100
+d) weitere durch die Gesetzgebung vorgesehene Befugnisse.
+2
 Die Gemeindekanzlei führt ein öffentliches Register über die vom Gemeinderat
 delegierten Befugnisse zum Erlass von Verfügungen.
-
-2
-
 § 44
 
 3. Einberufung
@@ -750,7 +751,7 @@ oder private Interessen.
 Urkunden, Protokolle und andere wichtige Akten der Gemeinde müssen im
 Archiv aufbewahrt werden.
 2
-Es gelten die Bestimmungen des Archivgesetzes vom 18. November 2015 2.
+Es gelten die Bestimmungen des Archivgesetzes vom 18. November 20153.
 1
 
 § 52
@@ -813,11 +814,11 @@ bis die ihnen gestellte Aufgabe erfüllt ist, längstens jedoch bis zur Gesamter
 
 e) Konstituierung
 
-1
 Der Gemeinderat bezeichnet mindestens die Präsidenten und die Protokollführer der weiteren Behörden und Kommissionen mit Ausnahme der Rechnungsprüfungskommission.
 2
 Im Übrigen konstituieren sich die weiteren Behörden und Kommissionen
 selbst.
+1
 
 § 58
 
@@ -905,11 +906,11 @@ Gemeinde vor.
 14
 
 152.100
-2
 Er vertritt die finanziellen Geschäfte der Gemeinde im Gemeinderat und vor der
 Gemeindeversammlung.
 3
 Der Gemeinderat kann ihm weitere Aufgaben zuteilen.
+2
 
 G. Der Gemeindeschreiber
 § 66
@@ -1004,7 +1005,7 @@ Der Regierungsrat ordnet das Verfahren beim Amtseinweis und bei der Vereidigung.
 2. Ausstandspflicht
 
 Die Ausstandspflicht von Mitgliedern des Gemeinderates und des Gemeindeschreibers oder weiterer Behörden und Kommissionen sowie der Mitarbeiter der
-Gemeinde richtet sich nach dem Justizgesetz vom 18. November 2009 3.
+Gemeinde richtet sich nach dem Justizgesetz vom 18. November 20094.
 § 74
 
 3. Beschlussfähigkeit
@@ -1036,7 +1037,7 @@ Zweckverbände sowie Dritte, soweit ihnen von der Gemeinde öffentliche Aufgaben
 zum Schutz der Grundrechte der betroffenen Person und zur Datensicherheit
 notwendigen Massnahmen zu treffen.
 2
-Es gelten die Bestimmungen des Gesetzes über die Öffentlichkeit der Verwaltung und den Datenschutz vom 23. Mai 2007 4.
+Es gelten die Bestimmungen des Gesetzes über die Öffentlichkeit der Verwaltung und den Datenschutz vom 23. Mai 20075.
 1
 
 III. Aufgabenerfüllung
@@ -1295,8 +1296,8 @@ b) Verfahren
 Beschwerden gegen Wahlen und Abstimmungen sind innert zehn Tagen seit
 dem Wahl- und Abstimmungstag beim Verwaltungsgericht einzureichen.
 2
-Im Übrigen gelten das Verwaltungsrechtspflegegesetz vom 6. Juni 1974 5 sowie
-das Wahl- und Abstimmungsgesetz vom 15. Oktober 1970 6.
+Im Übrigen gelten das Verwaltungsrechtspflegegesetz vom 6. Juni 19746 sowie
+das Wahl- und Abstimmungsgesetz vom 15. Oktober 19707.
 1
 
 § 95
@@ -1305,7 +1306,7 @@ das Wahl- und Abstimmungsgesetz vom 15. Oktober 1970 6.
 
 Soweit Verfassung, Gesetz oder Verordnung nichts anderes vorschreiben, können Beschlüsse und Verfügungen von Behördemitgliedern, Kommissionen, Verwaltungsstellen sowie Mitarbeitern der Gemeinde innert 20 Tagen beim Gemeinderat als erster Beschwerdeinstanz und sämtliche Beschlüsse des Gemeinderates mit Beschwerde beim Regierungsrat angefochten werden.
 2
-Für das Verfahren gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes 7.
+Für das Verfahren gelten die Bestimmungen des Verwaltungsrechtspflegegesetzes8.
 1
 
 V. Schlussbestimmungen
@@ -1313,18 +1314,18 @@ V. Schlussbestimmungen
 
 1. Aufhebung und Anpassung bisherigen Rechts
 
-Das Gesetz über die Organisation der Gemeinden und Bezirke (Gemeindeorganisationsgesetz, GOG) vom 29. Oktober 1969 8 wird aufgehoben.
+Das Gesetz über die Organisation der Gemeinden und Bezirke (Gemeindeorganisationsgesetz, GOG) vom 29. Oktober 19699 wird aufgehoben.
 2
 Die nachfolgenden Erlasse werden wie folgt geändert:
 1
 
-a) Wahl- und Abstimmungsgesetz vom 15. Oktober 1970 9:
+a) Wahl- und Abstimmungsgesetz vom 15. Oktober 197010:
 
 § 47 Abs. 1
 1
 Die für kantonale Abstimmungen geltenden Vorschriften sind sinngemäss auch
 für die Abstimmungen über Sachgeschäfte der Gemeinden und Bezirke anwendbar.
-b) Steuergesetz vom 9. Februar 2000 10:
+b) Steuergesetz vom 9. Februar 200011:
 
 § 125 Abs. 3 (neu)
 3
@@ -1337,7 +1338,7 @@ SRSZ 1.2.2019
 
 152.100
 c) Gesetz über die Einführung des eidgenössischen Grundbuchs vom 20. April
-1955 11:
+195512:
 
 § 4 Abs. 1
 1
@@ -1345,66 +1346,65 @@ Kanton, Bezirke und Gemeinden tragen die Kosten der Einführung des eidgenössis
 Beschluss der Stimmberechtigten höchstens 30% ihres Kostenanteils den
 Grundeigentümern überbinden.
 d) Einführungsgesetz zum Bundesgesetz über den Grundstückerwerb durch
-Personen im Ausland vom 26. August 1987 12:
+Personen im Ausland vom 26. August 198713:
 
 § 4 Abs. 1
 1
 Die aufgrund von § 3 Abs. 2 bestimmten Gemeinden können durch Beschluss
 der Stimmberechtigten den Erwerb von Ferienwohnungen und von Wohneinheiten in Apparthotels im Sinne von Art. 13 BewG weitergehend einschränken.
-e) Gesetz über die Wirtschaftsförderung vom 27. November 1986 13:
+e) Gesetz über die Wirtschaftsförderung vom 27. November 198614:
 
 § 5 Abs. 2
 2
 Die Stimmberechtigten beschliessen über Massnahmen nach § 3 Abs. 1 Bst. d
 und e. Sie können diese Befugnisse generell oder im Einzelfall dem Gemeinderat übertragen und ihn ermächtigen, Grundstücke zu Gewerbe-, Industrie- und
 Dienstleistungszwecken an Interessenten zu bestimmten Bedingungen abzugeben.
-f) Kurtaxengesetz (KTG) vom 14. September 2016 14:
+f) Kurtaxengesetz (KTG) vom 14. September 201615:
 
 § 7 Abs. 1 Einleitungssatz
 1
 Die Stimmberechtigten erlassen ein Reglement über die Erhebung von Kurtaxen, in welchem insbesondere zu regeln ist:
 Bst. a - e unverändert.
-g) Planungs- und Baugesetz vom 14. Mai 1987 15:
+g) Planungs- und Baugesetz vom 14. Mai 198716:
 
 Ersatz eines Ausdrucks
 In den §§ 23 Abs. 4, 27 Abs. 1 und 3, 31 Abs. 2, 76 Abs. 1 Satz 2 wird der
 Ausdruck „Gemeindeversammlung“ durch „Stimmberechtigte“ ersetzt und
 werden die damit zusammenhängenden grammatikalischen Änderungen vorgenommen.
-h) Feuerschutzgesetz (FSG) vom 12. Dezember 2012 16:
+h) Feuerschutzgesetz (FSG) vom 12. Dezember 201217:
 
 § 40 Abs. 1
 1
 Die Gemeinden können durch Beschluss der Stimmberechtigten einen Feuerwehrbeitrag einführen, der von den Gebäude- und Anlageeigentümern erhoben
 wird.
-
 22
 
 152.100
-i) Ruhetagsgesetz vom 21. November 2001 17:
+i) Ruhetagsgesetz vom 21. November 200118:
 
 § 2 Abs. 1 Ziff. 4
 (1 Öffentliche Ruhetage sind:)
 4. die von den Stimmberechtigten bezeichneten Feiertage.
-j) Gesundheitsgesetz (GesG) vom 16. Oktober 2002 18:
+j) Gesundheitsgesetz (GesG) vom 16. Oktober 200219:
 
 § 17 Abs. 3 Satz 1
 3
 Die Stimmberechtigten erlassen für den öffentlichen Friedhof ein Reglement.
 k) Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule
-(PGL) vom 27. Juni 2002 19:
+(PGL) vom 27. Juni 200220:
 
 § 5 Abs. 1 und 2 (neu)
 Bisheriger einziger Absatz wird zu Absatz 1.
 2
 Ist der Schulrat nicht zugleich Anstellungsbehörde, ist er bei Anstellung einer
 Lehrperson vorgängig anzuhören.
-l) Einführungsgesetz zum Umweltschutzgesetz (EGzUSG) vom 24. Mai 2000 20:
+l) Einführungsgesetz zum Umweltschutzgesetz (EGzUSG) vom 24. Mai 200021:
 
 § 9 Abs. 1
 1
 Die Stimmberechtigten erlassen ein Reglement über die Abfallentsorgung.
 m) Einführungsgesetz zum Gewässerschutzgesetz (EGzGSchG) vom 19. April
-2000 21:
+200022:
 
 § 9 Abs. 1
 1
@@ -1417,19 +1417,19 @@ Es gelten folgende Übergangsbestimmungen:
 a) In Gemeinden und Bezirken, in denen im Zeitpunkt des Inkrafttretens dieses Gesetzes für Sachgeschäfte oder Wahlen das Versammlungssystem anwendbar ist, gilt dieses bis zu einem gegenteiligen Beschluss der Stimmberechtigten an der Urne weiterhin.
 b) § 65 des Gemeindeorganisationsgesetzes vom 29. Oktober 1969 gilt bis
 zum Erlass neuer gesetzlicher Bestimmungen im Finanzhaushaltsgesetz für
-die Bezirke und Gemeinden vom 27. Januar 1994 22 weiter.
+die Bezirke und Gemeinden vom 27. Januar 199423 weiter.
 c) Die Zweckverbände haben ihre Statuten innert fünf Jahren nach Inkrafttreten dieses Gesetzes an die Mindestvorgaben gemäss § 80 anzupassen.
-§ 98
-
-3. Vollzug
-
-Der Regierungsrat ist mit dem Vollzug beauftragt.
 
 SRSZ 1.2.2019
 
 23
 
 152.100
+§ 98
+
+3. Vollzug
+
+Der Regierungsrat ist mit dem Vollzug beauftragt.
 § 99
 
 4. Referendum, Publikation, Inkrafttreten
@@ -1438,55 +1438,59 @@ Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfa
 2
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens. 23
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.24
 1
 
 1
 
-GS 25-10.
-SRSZ 140.610.
-3
-SRSZ 231.110.
-4
-SRSZ 140.410.
-5
-SRSZ 234.110.
-6
-SRSZ 120.100.
-7
-SRSZ 234.110.
-8
-GS 15-683.
-9
-SRSZ 120.100.
-10
-SRSZ 172.200.
-11
-SRSZ 213.400.
-12
-SRSZ 213.700.
-13
-SRSZ 311.100.
-14
-SRSZ 314.100.
-15
-SRSZ 400.100.
-16
-SRSZ 530.110.
-17
-SRSZ 545.110.
-18
-SRSZ 571.110.
-19
-SRSZ 612.110.
-20
-SRSZ 711.110.
-21
-SRSZ 712.110.
-22
-SRSZ 153.100.
-23
-1. Juli 2018 (Abl 2018 498).
+GS 25-10 mit Änderungen vom 14. März 2018 (KRB betr. die Zusammenarbeit der Justizbehörden der Gemeinden und Bezirke, GS 25-25c).
 2
+Abs. 1 Bst. a und Abs. 2 Bst. c in der Fassung vom und Abs. 3 neu eingefügt am14. März
+2018.
+3
+SRSZ 140.610.
+4
+SRSZ 231.110.
+5
+SRSZ 140.410.
+6
+SRSZ 234.110.
+7
+SRSZ 120.100.
+8
+SRSZ 234.110.
+9
+GS 15-683.
+10
+SRSZ 120.100.
+11
+SRSZ 172.200.
+12
+SRSZ 213.400.
+13
+SRSZ 213.700.
+14
+SRSZ 311.100.
+15
+SRSZ 314.100.
+16
+SRSZ 400.100.
+17
+SRSZ 530.110.
+18
+SRSZ 545.110.
+19
+SRSZ 571.110.
+20
+SRSZ 612.110.
+21
+SRSZ 711.110.
+22
+SRSZ 712.110.
+23
+SRSZ 153.100.
+24
+1. Juli 2018 (Abl 2018 498); Änderungen vom 14. März 2018 am 1. Januar 2019 (Abl 2018
+2836) in Kraft getreten.
 
 24
