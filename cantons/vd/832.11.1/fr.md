@@ -3,36 +3,36 @@ jurisdiction: "VD"
 number: "832.11.1"
 title: "ARRÊTÉ édictant la liste vaudoise 2012 des établissements hospitaliers admis à pratiquer à la charge de l'assurance obligatoire des soins (LAMal)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/136027/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/183867/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24283"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2013 (Actuelle)
+Entrée en vigueur dès le 01.01.2019 (Actuelle)
+Document généré le : 22.02.2020
 
 ARRÊTÉ
 832.11.1
-édictant la liste vaudoise 2012 des établissements
-hospitaliers admis à pratiquer à la charge de
-l'assurance obligatoire des soins (LAMal)
+édictant la liste vaudoise 2012 des établissements hospitaliers
+admis à pratiquer à la charge de l'assurance obligatoire des
+soins (LAMal)
 (AListeLAMal)
 du 29 juin 2011
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu la loi fédérale sur l'assurance maladie du 18 mars 1994 (LAMal) en particulier
-son article 39 [A]
-vu l'ordonnance fédérale du 27 juin 1995 (OAMal) en particulier ses articles 58a
-à 58e [B]
-vu la loi du 5 décembre 1978 sur la planification des établissements sanitaires
-d'intérêt public (LPFES) [C]
-vu les recommandations de la Conférence suisse des directrices et directeurs
-cantonaux de la santé (CDS) du 14 mai 2009 sur la planification hospitalière
-d'après la révision de la LAMal sur la financement hospitalier
-du 21 décembre 2007
-vu le cadre de référence fixant la procédure et les conditions d'admission sur la
-liste LAMal 2012 établi par le Département de la santé et de l'action sociale (ciaprès : le département) dont le Conseil d'Etat a pris acte le 16 mars 2011
-vu le rapport de Planification hospitalière vaudoise 2012 adopté par le Conseil
-d'Etat le 29 juin 2011
+vu la loi fédérale sur l'assurance maladie du 18 mars 1994 (LAMal) en particulier son
+article 39 [A]
+vu l'ordonnance fédérale du 27 juin 1995 (OAMal) en particulier ses articles 58a à 58e [B]
+vu la loi du 5 décembre 1978 sur la planification des établissements sanitaires d'intérêt public
+(LPFES) [C]
+vu les recommandations de la Conférence suisse des directrices et directeurs cantonaux de la
+santé (CDS) du 14 mai 2009 sur la planification hospitalière d'après la révision de la LAMal sur
+la financement hospitalier du 21 décembre 2007
+vu le cadre de référence fixant la procédure et les conditions d'admission sur la liste
+LAMal 2012 établi par le Département de la santé et de l'action sociale (ci-après : le
+département) dont le Conseil d'Etat a pris acte le 16 mars 2011
+vu le rapport de Planification hospitalière vaudoise 2012 adopté par le Conseil d'Etat
+le 29 juin 2011
 vu le préavis du département
 
 arrête
@@ -40,9 +40,9 @@ arrête
 
 [B] Ordonnance du 27.06.1995 sur l'assurance-maladie (RS 832.102)
 
-[C] Loi du 05.12.1978 sur la planification et le financement des établissements
+[C] Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt
 
-sanitaires d'intérêt public et des réseaux de soins (BLV 810.01)
+public et des réseaux de soins (BLV 810.01)
 
 1
 
@@ -52,11 +52,10 @@ Art. 1
 Dispositions générales
 But
 
-1 Conformément à la LAMal [A] , en particulier à son article 39, le présent arrêté fixe la
+1 Conformément à la LAMal [A] , en particulier à son article 39, le présent arrêté fixe la liste des
 
-liste des établissements hospitaliers (hôpitaux et cliniques) qui sont admis à pratiquer à
-la charge de l'assurance obligatoire des soins et qui relèvent du régime subventionné
-(ci-après : la liste).
+établissements hospitaliers (hôpitaux et cliniques) qui sont admis à pratiquer à la charge de
+l'assurance obligatoire des soins et qui relèvent du régime subventionné (ci-après : la liste).
 [A] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
 Art. 2
@@ -67,8 +66,8 @@ Catégories d'hôpitaux
 
 1.
 
-les hôpitaux vaudois publics exploités directement par l'Etat, ou constitués en
-institutions de droit public (article 7) ;
+les hôpitaux vaudois publics exploités directement par l'Etat, ou constitués en institutions de droit
+public (article 7) ;
 
 2.
 
@@ -102,22 +101,17 @@ Art. 5
 
 Prestations universitaires/tertiaires 1
 
-1 Certaines prestations, de type stationnaire, ne peuvent être effectuées qu'au Centre
+1 Certaines prestations, de type stationnaire, ne peuvent être effectuées qu'au Centre hospitalier
 
-hospitalier universitaire vaudois (CHUV) ou dans un établissement hospitalier au
-bénéfice d'une délégation ou d'un mandat du CHUV.
+universitaire vaudois (CHUV) ou dans un établissement hospitalier au bénéfice d'une délégation ou
+d'un mandat du CHUV.
+2 La liste de ces prestations figure en annexe du présent arrêté. Elle sera réactualisée en 2012 suite aux
 
-2 La liste de ces prestations figure en annexe du présent arrêté. Elle sera réactualisée
+travaux des Collèges cantonaux des médecins spécialistes.
 
-en 2012 suite aux travaux des Collèges cantonaux des médecins spécialistes.
+3 Le département fixe les principes et la procédure suivant lesquels le CHUV peut déléguer certaines de
 
-3 Le département fixe les principes et la procédure suivant lesquels le CHUV peut
-
-déléguer certaines de ces prestations.
-
-1 Modifié par le Arrêté du 07.12.2011 entré en vigueur le 01.01.2012
-
-2
+ces prestations.
 
 Art. 6
 
@@ -127,56 +121,67 @@ Tâches du département
 
 a.
 
+1
+
 précise la teneur des missions médicales générales mentionnées à l'article 4 ;
+
+Modifié par le arrêté du 07.12.2011 entré en vigueur le 01.01.2012
+
+2
 
 b.
 
-met en oeuvre la liste des prestations relevant uniquement du domaine
-universitaire/tertiaire mentionnées à l'article 5 ;
+met en oeuvre la liste des prestations relevant uniquement du domaine universitaire/tertiaire
+mentionnées à l'article 5 ;
 
 c.
 
-conclut les mandats de prestations individuels avec les établissements
-hospitaliers. Ces mandats précisent les conditions à respecter.
+conclut les mandats de prestations individuels avec les établissements hospitaliers. Ces mandats
+précisent les conditions à respecter.
 
 Chapitre II
 Art. 7
 
-Liste et mandats généraux de prestations des
-hôpitaux au sens de l'article 39 LAMal
+Liste et mandats généraux de prestations des hôpitaux au
+sens de l'article 39 LAMal
 
-Hôpitaux du Canton de Vaud 1, 2
+Hôpitaux du Canton de Vaud 1, 2, 3
 
-1 Les hôpitaux et cliniques du Canton de Vaud admis sont les suivants :
+1 Les hôpitaux et cliniques du Canton de Vaud admis sont les suivants
 
-2 L'inscription des Cliniques la Source, la Longeraie et la Lignière est subordonnée à la
+:
 
-condition qu'elles obtiennent une reconnaissance d'intérêt public d'ici
-au 31 décembre 2011. A défaut, elles seront automatiquement rayées de la liste.
+2 L'inscription des Cliniques la Source, la Longeraie et la Lignière est subordonnée à la condition
 
-1 Modifié par le Arrêté du 07.12.2011 entré en vigueur le 01.01.2012
-2 Modifié par le Arrêté du 13.02.2013 entré en vigueur le 01.01.2013
+qu'elles obtiennent une reconnaissance d'intérêt public d'ici au 31 décembre 2011. A défaut, elles
+seront automatiquement rayées de la liste.
+3 L'inscription des Cliniques Bois-Cerf, Cécil et le CIC Riviera est subordonnée à la condition qu'elles
 
+obtiennent une reconnaissance d'intérêt public d'ici au 31 mars 2012. A défaut, elles seront
+automatiquement rayées de la liste.
+
+4 L'inscription de la Clinique La Métairie est subordonnée à la condition qu'elle obtienne une
+
+reconnaissance d'intérêt public d'ici au 31 mars 2013. A défaut, elle sera automatiquement rayée de la
+liste.
+1
+2
 3
 
-3 L'inscription des Cliniques Bois-Cerf, Cécil et le CIC Riviera est subordonnée à la
+Modifié par le arrêté du 07.12.2011 entré en vigueur le 01.01.2012
+Modifié par le arrêté du 13.02.2013 entré en vigueur le 01.01.2013
+Modifié par le arrêté du 16.01.2019 entré en vigueur le 01.01.2019
 
-condition qu'elles obtiennent une reconnaissance d'intérêt public d'ici au 31 mars 2012.
-A défaut, elles seront automatiquement rayées de la liste.
-
-4 L'inscription de la Clinique La Métairie est subordonnée à la condition qu'elle obtienne
-
-une reconnaissance d'intérêt public d'ici au 31 mars 2013. A défaut, elle sera
-automatiquement rayée de la liste.
+3
 
 Art. 8
 
 Hôpitaux hors canton 1
 
-1 Les hôpitaux et cliniques hors canton qui répondent, d'une part, à un besoin spécifique
+1 Les hôpitaux et cliniques hors canton qui répondent, d'une part, à un besoin spécifique de l'ensemble
 
-de l'ensemble des résidents du Canton de Vaud et, d'autre part, à un besoin général de
-résidents de régions limitrophes du canton sont les suivants :
+des résidents du Canton de Vaud et, d'autre part, à un besoin général de résidents de régions
+limitrophes du canton sont les suivants :
 
 Chapitre III
 Art. 9
@@ -186,38 +191,36 @@ Dispositions finales
 Modification
 
 1 La liste et l'annexe à l'arrêté peuvent être modifiées en tout temps par le Conseil d'Etat.
-2 Les autres documents, répertoriés à l'article 6 du présent arrêté, peuvent être modifiés
+2 Les autres documents, répertoriés à l'article 6 du présent arrêté, peuvent être modifiés en tout temps
 
-en tout temps par le département.
+par le département.
 
 Art. 10
 
 Abrogation
 
-1 L'arrêté du 10 décembre 1997 édictant la liste 1998 des hôpitaux du Canton de Vaud
+1 L'arrêté du 10 décembre 1997 édictant la liste 1998 des hôpitaux du Canton de Vaud admis à
 
-admis à pratiquer à la charge de l'assurance obligatoire des soins (LAMal) est abrogé.
-
-1 Modifié par le Arrêté du 07.12.2011 entré en vigueur le 01.01.2012
-
-4
+pratiquer à la charge de l'assurance obligatoire des soins (LAMal) est abrogé.
 
 Art. 11
 
 Entrée en vigueur
 
-1 Le Département de la santé et de l'action sociale est chargé de l'exécution du présent
+1 Le Département de la santé et de l'action sociale est chargé de l'exécution du présent arrêté qui entre
 
-arrêté qui entre en vigueur le 1er janvier 2012.
+en vigueur le 1er janvier 2012.
 
 Annexe : liste des prestations universitaires/tertiaires dans le Canton de Vaud
 
 Annexes 1
 1. Annexe : Liste des prestations universitaires tertiaires dans le canton de Vaud
 
-1 Modifié par le Arrêté du 07.12.2011 entré en vigueur le 01.01.2012
+1
 
-5
+Modifié par le arrêté du 07.12.2011 entré en vigueur le 01.01.2012
+
+4
 
 Annexe : Liste des
 prestations
