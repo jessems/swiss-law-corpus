@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601"
 title: "Loi sur les finances de l'Etat et des communes"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/61551/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/61553/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11630"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur les finances de l'Etat et des communes (LFinEC)
 
 Etat au
 er
-1 janvier 2017
+1 janvier 2019
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat du 28 août 2013,
@@ -120,7 +120,7 @@ administratif et
 patrimoine
 financier
 
-Art. 5 1Le patrimoine administratif est constitué par l’ensemble des biens
+Art. 51) 1Le patrimoine administratif est constitué par l’ensemble des biens
 immobiliers et mobiliers affectés aux tâches publiques. Il peut se composer de
 biens d’investissement, de prêts, de subventions aux investissements, ainsi
 que de participations permanentes ou de dotations.
@@ -134,9 +134,9 @@ Tout bien n'entrant pas dans la définition du patrimoine administratif
 appartient au patrimoine financier.
 4
 
-Les terrains et leur équipement destinés à être revendus ultérieurement, en
-particulier dans le cadre de la promotion économique, appartiennent au
-patrimoine financier.
+Les terrains et leur équipement destinés à être cédés ultérieurement, en
+particulier dans le cadre de l’appui au développement économique et de la
+politique du logement, appartiennent au patrimoine financier.
 Dépenses,
 recettes,
 placements
@@ -165,16 +165,22 @@ compte des investissements).
 
 Un placement est une opération financière à laquelle correspond une contrevaleur librement réalisable et qui a pour seul effet une redistribution à l'intérieur
 du patrimoine financier.
-Dépenses
-nouvelles et liées
+
+1)
 
 2
+
+er
+
+Teneur selon L du 7 novembre 2018 (FO 2018 N° 47) avec effet au 1 janvier 2019
+
+601
+Dépenses
+nouvelles et liées
 
 Art. 7 1Une dépense est considérée comme nouvelle lorsqu’il existe une
 liberté d’action relativement importante quant à son montant, au moment de
 son engagement ou à d’autres circonstances essentielles.
-
-601
 2
 
 Une dépense est considérée comme liée lorsqu’elle ne peut être considérée
@@ -247,14 +253,14 @@ prenne connaissance lors de la session durant laquelle il traite le budget.
 
 Lors de la première année de chaque législature, le plan financier et des
 tâches fait partie intégrante, le cas échéant, du programme de législature.
+3
+
+601
 4
 
 Sont inscrits dans le plan financier et des tâches les charges et revenus ainsi
 que les dépenses et recettes reposant sur des bases légales s’imposant à la
 collectivité, ou pour lesquels l’exécutif a pris une décision de principe.
-3
-
-601
 5
 
 Lorsque les données financières du plan financier et des tâches s’écartent
@@ -319,17 +325,18 @@ En l’absence de budget au 1er janvier, l'exécutif n'est autorisé à engager 
 les dépenses absolument nécessaires à la marche de la collectivité.
 Structure
 
+4
+
 Art. 20 1Le budget suit le plan comptable du modèle comptable harmonisé
 pour les cantons et les communes (ci-après: MCH2). Il est présenté selon la
 classification institutionnelle ou la classification fonctionnelle.
+
+601
 2
 
 Dans le rapport à l'appui du budget, l'exécutif présente un aperçu des
 diverses positions budgétaires qu'il a introduites, supprimées, séparées ou
 réunies depuis l'année précédente.
-4
-
-601
 Principes
 
 Art. 21 Le budget est établi selon les principes de l’annualité, de la spécialité,
@@ -407,14 +414,14 @@ a) le bilan;
 b) le compte de résultats;
 c) le compte des investissements;
 d) le tableau de flux de trésorerie;
+5
+
+601
 e) l’annexe.
 2
 
 Le bilan suit la présentation du MCH2.
 
-5
-
-601
 3
 
 Le compte de résultats et le compte des investissements suivent la même
@@ -488,12 +495,13 @@ L’annexe aux comptes:
 
 a) indique les règles régissant la présentation des comptes et justifie les
 dérogations à ces règles;
-b) offre une vue d’ensemble des principes relatifs à la présentation des
-comptes, y compris les principes les plus importants régissant l’établissement du bilan et l’évaluation (en particulier les méthodes et taux
-d’amortissement);
+
 6
 
 601
+b) offre une vue d’ensemble des principes relatifs à la présentation des
+comptes, y compris les principes les plus importants régissant l’établissement du bilan et l’évaluation (en particulier les méthodes et taux
+d’amortissement);
 c) contient l’état du capital propre;
 d) contient le tableau des provisions;
 e) contient le tableau des participations;
@@ -557,15 +565,15 @@ d'assainissement nécessaires au respect des alinéas 1 et 3 ci-dessus. Si ces
 mesures ne suffisent pas, le Grand Conseil relève pour une année le
 coefficient de l'imposition des personnes physiques dans la mesure nécessaire
 pour atteindre ces valeurs limites.
+
+7
+
+601
 6
 
 Les investissements qui doivent entraîner des flux financiers nets positifs sur
 une période de dix ans n'entrent pas dans la détermination des limites de
 l'endettement.
-
-7
-
-601
 Circonstances
 extraordinaires
 
@@ -633,20 +641,19 @@ ainsi que les causes et le degré d'incertitude.
 Mention
 suspensive
 
+8
+
 Art. 34 Les charges et dépenses prévisibles découlant de crédits budgétaires
 pour lesquelles une base légale n'est pas encore adoptée sont assorties d’une
 clause conditionnelle dans le budget et restent bloquées jusqu'à l'entrée en
 vigueur de la base légale.
 
+601
 Crédit urgent
 
 Art. 35 1L'exécutif peut, avant même l'octroi du crédit, engager une dépense
 urgente et imprévisible qui dépasse ses compétences financières moyennant
 l'accord préalable de la commission des finances.
-
-8
-
-601
 2
 
 L'exécutif soumet ces dépenses à l'accord du législatif au cours de la
@@ -709,14 +716,13 @@ crédit d'objet ou comme crédit d’étude.
 2
 
 Le crédit-cadre est un crédit d'engagement concernant un programme.
+9
 
+601
 3
 
 Le crédit d'objet est un crédit d'engagement concernant un objet unique.
 
-9
-
-601
 4
 
 L’exécutif décide la répartition du crédit-cadre en crédits d'objet. Ces derniers
@@ -782,11 +788,11 @@ CHAPITRE 3
 Crédit budgétaire et crédit supplémentaire
 Crédit budgétaire
 
-Art. 441) 1Le crédit budgétaire est l'autorisation d'engager des dépenses
+Art. 442) 1Le crédit budgétaire est l'autorisation d'engager des dépenses
 d'investissement ou des charges pour un but déterminé jusqu'à concurrence
 du plafond fixé.
 
-1)
+2)
 
 10
 
@@ -822,7 +828,7 @@ crédit supplémentaire n'a pas été accordé par le législatif.
 Dépassement de
 crédit
 
-Art. 462) 1Les dépassements de crédits peuvent être autorisés par le Conseil
+Art. 463) 1Les dépassements de crédits peuvent être autorisés par le Conseil
 d'Etat jusqu'à un montant de 700’000 francs par crédit budgétaire.
 2
 
@@ -872,7 +878,7 @@ budgétaires et mandats de prestations (GEM), à reporter sous forme de
 réserves l’amélioration du solde positif de l’enveloppe budgétaire lorsque:
 a) des crédits n'ont pas été utilisés ou ne l'ont pas été entièrement en raison
 de retards liés à un projet (réserves affectées);
-2)
+3)
 
 er
 
@@ -1053,15 +1059,17 @@ les autres immobilisations périodiquement, au minimum tous les cinq ans.
 
 Si une diminution durable de la valeur est prévisible sur une position du
 patrimoine financier, la valeur portée au bilan sera réévaluée.
-Évaluation et
+Evaluation et
 amortissement du
 patrimoine
 administratif
 
-Art. 56 1Les immobilisations dans le patrimoine administratif sont inscrites au
-bilan au coût d'acquisition ou de production. En l’absence de coûts ou si aucun
-prix n’a été payé, la valeur vénale est portée au bilan à titre de coût
-d'acquisition.
+Art. 564) 1Les immobilisations dans le patrimoine administratif sont inscrites
+au bilan au coût d'acquisition ou de production. En l’absence de coûts ou si
+aucun prix n’a été payé, la valeur vénale est portée au bilan à titre de coût
+d'acquisition. Les participations détenues dans les institutions visées par
+l'article 2, alinéa 3, et inscrites au patrimoine administratif sont évaluées à la
+valeur nominale.
 2
 
 Les immobilisations du patrimoine administratif dont la valeur diminue en
@@ -1104,6 +1112,15 @@ ces organisations.
 Ne donnent pas lieu à une consolidation dans les comptes de la collectivité,
 les institutions intercantonales ou internationales auxquelles elle participe, ou
 les institutions dans lesquelles la collectivité détient moins de 20% du capital.
+4)
+
+14
+
+er
+
+Teneur selon L du 6 novembre 2018 (FO 2018 N° 47) avec effet au 1 janvier 2019
+
+601
 4
 
 Les entités consolidées transmettent leurs comptes aux services compétents
@@ -1112,9 +1129,6 @@ de la collectivité, dans les délais qui leur sont prescrits.
 
 L’exécutif règle les modalités.
 
-14
-
-601
 Méthodes de
 consolidation
 
@@ -1178,6 +1192,9 @@ irrégularités dans la tenue des comptes et garantir que les comptes sont
 
 Il tient compte des risques encourus et du rapport coût-utilité.
 
+15
+
+601
 4
 
 Les responsables des unités administratives sont responsables de
@@ -1187,9 +1204,6 @@ leurs domaines de compétence.
 
 L'exécutif édicte les mesures correspondantes.
 
-15
-
-601
 CHAPITRE 2
 Tenue de la comptabilité
 Définition
@@ -1260,15 +1274,15 @@ Le contrôle de gestion est obligatoire pour les unités administratives GEM.
 
 Une comptabilité analytique par groupe de prestations et prestation est
 obligatoire pour les unités administratives GEM.
-Compétences et
-procédures
 
 16
 
+601
+Compétences et
+procédures
+
 Art. 68 1Le législatif approuve, par la voie du budget annuel, les enveloppes
 budgétaires des unités administratives GEM.
-
-601
 2
 
 Les charges et revenus du compte de résultats qui n'entrent pas dans le
@@ -1337,10 +1351,10 @@ c) de l’ouverture de crédits d’engagement dans les limites de ses
 compétences;
 d) de l'engagement des dépenses dans le cadre des crédits budgétaires
 alloués;
-e) de l’autorisation de dépassements de crédit compensés;
 17
 
 601
+e) de l’autorisation de dépassements de crédit compensés;
 f) des attributions et prélèvements aux réserves;
 g) de l'acquisition d'immeubles destinés au patrimoine financier ou l'aliénation
 d'immeubles faisant partie de celui-ci, sous réserve des alinéas 3 et 4 ciaprès;
@@ -1481,7 +1495,7 @@ données administratives, y compris les données fiscales, dans la mesure où
 celles-ci sont nécessaires à l'accomplissement des tâches précitées. Les
 données fiscales portées à sa connaissance sont protégées par le secret de
 fonction selon l'article 20 de la loi sur le statut de la fonction publique, du 28
-juin 19953).
+juin 19955).
 3
 
 Le Conseil d'Etat édicte pour le surplus les règles concernant les procédures
@@ -1503,7 +1517,7 @@ clôture des
 comptes selon
 l’ancien régime
 
-Art. 774) 1Les données des états financiers sont établies, présentées et
+Art. 776) 1Les données des états financiers sont établies, présentées et
 évaluées selon les nouvelles dispositions et les normes du MCH2 au plus tard
 avec l'exercice 2018.
 2
@@ -1513,13 +1527,13 @@ principe de continuité.
 Retraitement du
 bilan
 
-Art. 785) 1Un retraitement du patrimoine financier, du patrimoine administratif,
+Art. 787) 1Un retraitement du patrimoine financier, du patrimoine administratif,
 des provisions et des comptes de régularisation est effectué selon les
 dispositions de la présente loi et les normes MCH2, au plus tard avec état au
 1er janvier 2018.
-3)
-4)
 5)
+6)
+7)
 
 20
 
@@ -1559,23 +1573,16 @@ Art. 79 1Tout découvert d’une commune existant après retraitement des
 postes du bilan est enregistré dans un compte spécifique "découvert initial",
 devant figurer dans le bilan d’ouverture.
 
-Équilibre
+Equilibre
 budgétaire et
 degré
 d'autofinancement
 
-Art. 80 Pour les exercices budgétaires 2016 à 2019 et en dérogation à
+Art. 808) 1Pour les exercices budgétaires 2016 à 2019 et en dérogation à
 l'article 30, alinéas 1, 3 et 4, le budget d'une année ne peut présenter un
 excédent de charges supérieur à 1% des revenus hors subventions à
 redistribuer et imputations internes; il ne peut pas non plus présenter un degré
 d'autofinancement des investissements inférieur à 70%.
-
-Établissement des
-comptes
-consolidés
-
-Art. 816) 1Les comptes des entités correspondant aux critères de l'article 57
-font l’objet d’une consolidation au plus tard avec les comptes 2021.
 
 2
 
@@ -1587,10 +1594,20 @@ taux inférieur, mais de 10% au moins.
 
 2
 
+Pour l’exercice budgétaire 2019 et en dérogation à l’article 31, alinéa 2, les
+augmentations du découvert résultant des déficits antérieurs liés au nonrespect du mécanisme du frein à l’endettement ne sont pas amorties.
+Etablissement des
+comptes
+consolidés
+
+Art. 819) 1Les comptes des entités correspondant aux critères de l'article 57
+font l’objet d’une consolidation au plus tard avec les comptes 2021.
+2
+
 Dès l'entrée en vigueur de la présente loi et jusqu'à leur consolidation, les
 comptes des entités répondant aux critères de consolidation sont joints en
 annexe des comptes de la collectivité.
-Autres dispositions Art. 827) Le Conseil d'Etat, sur préavis de la commission des finances, peut
+Autres dispositions Art. 8210) Le Conseil d'Etat, sur préavis de la commission des finances, peut
 pouvant être
 reporter au plus tard au 1er janvier 2018 l'application d'autres dispositions, pour
 différées
@@ -1604,14 +1621,26 @@ en vigueur
 
 Les actes législatifs suivants sont abrogés:
 
-a) loi sur les finances, du 21 octobre 19808);
-b) loi concernant l'affectation des crédits
-investissements, du 8 décembre 20109);
-
-6)
-7)
+a) loi sur les finances, du 21 octobre 198011);
 8)
+
+er
+
+Teneur selon L du 4 décembre 2018 (FO 2018 N° 50) avec effet au 1 janvier 2019
+er
+Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 janvier 2017
+10)
+er
+Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 janvier 2017
+11)
+RLN VII 843
 9)
+
+21
+
+601
+b) loi concernant l'affectation des crédits
+investissements, du 8 décembre 201012);
 
 inscrits
 
@@ -1621,19 +1650,8 @@ budget
 
 des
 
-er
-
-Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 janvier 2017
-er
-Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 janvier 2017
-RLN VII 843
-FO 2010 N° 50
-
-21
-
-601
 c) décret concernant l'amortissement des différents postes de l'actif des bilans
-de l'Etat et des communes, du 23 mars 197110).
+de l'Etat et des communes, du 23 mars 197113).
 Modification du
 droit en vigueur
 
@@ -1658,10 +1676,12 @@ Le Conseil d’Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécu
 
 Loi promulguée par le Conseil d'Etat le 20 août 2014.
 
-10)
+12)
+13)
 
 22
 
+FO 2010 N° 50
 RLN IV 567
 
 601
@@ -1670,31 +1690,25 @@ ANNEXE
 Les actes législatifs suivants sont modifiés comme suit:
 1. Loi d'organisation du Grand Conseil (OGC), du 30 octobre 2012 (RSN
 151.10)
-Art. 105, let. d11)
-Art. 112, al. 1 et 312)
-Art. 113, al. 1 à 313)
-Art. 114, al. 1 et 214)
-Art. 11515)
+Art. 105, let. d14)
+Art. 112, al. 1 et 315)
+Art. 113, al. 1 à 316)
+Art. 114, al. 1 et 217)
+Art. 11518)
 2. Loi instituant une Caisse de pensions unique pour la fonction
 publique du canton de Neuchâtel (LCPFPub), du 24 juin 2008 (RSN
 152.550)
-Art. 9, al. 316)
+Art. 9, al. 319)
 3. Loi sur les communes (LCo), du 21 décembre 1964 (RSN 171.1)
-Art. 13, al. 117)
-Art. 25, ch. 5, let. g18)
-Art. 3519)
-Art. 42 à 4820)
-Chapitre 4 (art. 57 et 58) 21)
-Chapitre 5 (art. 59 et 60) 22)
-11)
+Art. 13, al. 120)
+Art. 25, ch. 5, let. g21)
+Art. 3522)
+Art. 42 à 4823)
+Chapitre 4 (art. 57 et 58) 24)
+Chapitre 5 (art. 59 et 60) 25)
+14)
 
 Texte inséré dans ladite loi
-Texte inséré dans ladite loi
-13)
-Texte inséré dans ladite loi
-14)
-Texte inséré dans ladite loi
-15)
 Texte inséré dans ladite loi
 16)
 Texte inséré dans ladite loi
@@ -1708,39 +1722,45 @@ Texte inséré dans ladite loi
 Texte inséré dans ladite loi
 21)
 Texte inséré dans ladite loi
-12)
+22)
+Texte inséré dans ladite loi
+23)
+Texte inséré dans ladite loi
+24)
+Texte inséré dans ladite loi
+15)
 
 23
 
 601
-Art. 8223)
+Art. 8226)
 4. Loi sur le contrôle des finances (LCCF), du 3 octobre 2006 (RSN 601.3)
-Art. 13, al. 1, let. a24)
+Art. 13, al. 1, let. a27)
 Rapports de
 contrôle d'audit
 interne
 
-Art. 21, note marginale25)
+Art. 21, note marginale28)
 
 Rapport d'audit sur
 les comptes
 annuels de l'Etat
 
-Art. 21a (nouveau) 26)
-Art. 24, al. 127)
+Art. 21a (nouveau) 29)
+Art. 24, al. 130)
 
-22)
-
-Texte inséré dans ladite loi
-Texte inséré dans ladite loi
-24)
-Texte inséré dans ladite loi
 25)
+
 Texte inséré dans ladite loi
-26)
 Texte inséré dans ladite loi
 27)
 Texte inséré dans ladite loi
-23)
+28)
+Texte inséré dans ladite loi
+29)
+Texte inséré dans ladite loi
+30)
+Texte inséré dans ladite loi
+26)
 
 24
