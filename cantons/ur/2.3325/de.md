@@ -1,151 +1,98 @@
 ---
 jurisdiction: "UR"
 number: "2.3325"
-title: "VERORDNUNG über die Vorsorge für Mitglieder des Regierungsrates"
+title: "Verordnung über die Vorsorge für Mitglieder des Regierungsrates"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/89220/de"
+version: "2019-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/2.3325/versions/1082/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18023"
-format: "pdf"
+format: "lexwork"
 ---
 
 2.3325
-VERORDNUNG
-über die Vorsorge für Mitglieder des Regierungsrates
+
+Verordnung<br>über die Vorsorge für Mitglieder des Regierungsrates
+
 (Vorsorgeverordnung, VVR)
-(vom 26. Juni 2013 1 ; Stand am 1. Januar 2014)
+
+Vom 26.06.2013 (Stand 01.01.2019)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 90 Absatz 2 der Kantonsverfassung 2 ,
+
+gestützt auf Artikel 90 Absatz 2 der Kantonsverfassung (RB 1.1101),
+
 beschliesst:
-Artikel 1
 
-Geltungsbereich
+###### Artikel 1 Geltungsbereich
 
-Diese Verordnung gilt für die amtierenden und, im Rahmen der freiwilligen
-Versicherung, für die ehemaligen Mitglieder des Regierungsrats.
-Artikel 2
+<sup>1</sup> Diese Verordnung gilt für die amtierenden und, im Rahmen der freiwilligen Versicherung, für die ehemaligen Mitglieder des Regierungsrats.
 
-Zugehörigkeit zur Pensionskasse Uri
+###### Artikel 2 Zugehörigkeit zur Pensionskasse Uri
 
-1 Die Mitglieder des Regierungsrats sind obligatorisch bei der Pensionskas-
+<sup>1</sup> Die Mitglieder des Regierungsrats sind obligatorisch bei der Pensionskasse Uri zu versichern.
 
-se Uri zu versichern.
-2 Die Versicherung beginnt mit dem Tag, an dem das Regierungsratsmit-
+<sup>2</sup> Die Versicherung beginnt mit dem Tag, an dem das Regierungsratsmitglied sein Amt antritt und endet mit dem Tag, an dem es aus dem Amt ausscheidet. Vorbehalten bleibt die freiwillige Weiterführung der Versicherung.
 
-glied sein Amt antritt und endet mit dem Tag, an dem es aus dem Amt ausscheidet. Vorbehalten bleibt die freiwillige Weiterführung der Versicherung.
-3 Soweit diese Verordnung nichts anderes bestimmt, haben die Mitglieder
-des Regierungsrats im Verhältnis zur Pensionskasse Uri die gleichen Rechte und Pflichten wie die übrigen versicherten Personen.
-Artikel 3
+<sup>3</sup> Soweit diese Verordnung nichts anderes bestimmt, haben die Mitglieder des Regierungsrats im Verhältnis zur Pensionskasse Uri die gleichen Rechte und Pflichten wie die übrigen versicherten Personen.
 
-Versicherter Lohn und Koordinationsabzug
+###### Artikel 3 Versicherter Lohn und Koordinationsabzug
 
-Der versicherte Lohn entspricht dem Jahreshonorar gemäss Artikel 3 Absatz 1 der Nebenamtsverordnung 3 samt dem 13. Monatslohn und den Teuerungszulagen, vermindert um den vollen Koordinationsabzug der Pensionskasse Uri.
-Artikel 4
+<sup>1</sup> Der versicherte Lohn entspricht dem Jahreshonorar gemäss Artikel 3 Absatz 1 der Nebenamtsverordnung (RB 2.2251) samt dem 13. Monatslohn und den Teuerungszulagen, vermindert um den vollen Koordinationsabzug der Pensionskasse Uri.
 
-Zusätzliche Altersgutschriften und deren Finanzierung
+###### Artikel 4 Zusätzliche Altersgutschriften und deren Finanzierung
 
-1 Zusätzlich zu den Altersgutschriften gemäss den Bestimmungen der Pen-
+<sup>1</sup> Zusätzlich zu den Altersgutschriften gemäss den Bestimmungen der Pensionskasse Uri wird dem Mitglied des Regierungsrats in der Pensionskasse Uri eine jährliche zusätzliche Altersgutschrift auf sein Altersguthaben gutgeschrieben. Während den ersten acht Amtsjahren sind es 15 Prozent, während den nächsten vier Amtsjahren 11.5 Prozent des versicherten Lohns.
 
-sionskasse Uri wird dem Mitglied des Regierungsrats in der Pensionskasse
-Uri eine jährliche zusätzliche Altersgutschrift auf sein Altersguthaben gutge___________
-1
-2
-3
+<sup>2</sup> Der Kanton entrichtet der Pensionskasse Uri monatlich die gesamten Beiträge für die zusätzlichen Altersgutschriften.
 
-AB vom 5. Juli 2013
-RB 1.1101
-RB 2.2251
+###### Artikel 5 \* …
 
-1
+###### Artikel 6 Eintrittsleistung und freiwillige Leistungen der Versicherten
 
-2.3325
-schrieben. Während den ersten acht Amtsjahren sind es 15 Prozent, während den nächsten vier Amtsjahren 11,5 Prozent des versicherten Lohns.
-2 Der Kanton entrichtet der Pensionskasse Uri monatlich die gesamten Beiträge für die zusätzlichen Altersgutschriften.
-Artikel 5
+<sup>1</sup> Für die Eintrittsleistungen und die freiwilligen Eintrittsleistungen der Mitglieder des Regierungsrats gelten die Bestimmungen der Pensionskasse Uri. Die freiwillige Eintrittsleistung darf aber die Invalidenrente gemäss Artikel 5 auf höchstens 60 Prozent des versicherten Lohns erhöhen.
 
-Höhe der Invalidenrente und Finanzierung
-der Risikoleistungen
+###### Artikel 7 Freiwillige Versicherung
 
-1 Die
+<sup>1</sup> Scheidet das Mitglied vor Vollendung des 58. Altersjahrs aus dem Regierungsrat aus, so kann es die Versicherung freiwillig weiterführen, sofern es die Freizügigkeitsleistung nicht verlangt. Scheidet das Mitglied nach Vollendung des 58. Altersjahrs und vor Vollendung des 65. Altersjahrs aus dem Regierungsrat aus, so kann es die Versicherung freiwillig weiterführen, sofern es die Altersleistungen nicht verlangt.
 
-ganze Invalidenrente ergibt sich durch Multiplikation des Umwandlungssatzes im Rücktrittsalter 64 gemäss den Bestimmungen der Pensionskasse Uri mit dem massgebenden Altersguthaben. Bei Anspruchsbeginn
-nach Vollendung des 64. Altersjahrs entspricht die Invalidenrente der sofort
-beginnenden Altersrente.
-2 Das massgebende Altersguthaben besteht aus:
-a) dem Altersguthaben, das das Mitglied des Regierungsrats bis zum Entstehen des Anspruchs auf die Invalidenrente erworben hat;
-b) der Summe der bis zur Vollendung von zwölf Amtsjahren oder bis zur
-Vollendung des 64. Altersjahrs allenfalls noch fehlenden Altersgutschriften und zusätzlichen Altersgutschriften. Die Altersgutschriften werden
-auf der Grundlage des letzten versicherten Lohns berechnet;
-c) den Zinsen auf den Beträgen gemäss Buchstabe a und b dieses Absatzes für die bis zur Vollendung des 64. Altersjahrs fehlende Zeit. Der
-Zinssatz entspricht 1,5 Prozent.
-3 Die Pensionskasse Uri setzt die Risikobeiträge nach den Bestimmungen
-der Verordnung über die Pensionskasse Uri (PKV) 4 fest.
-Artikel 6
+<sup>2</sup> Die Versicherung kann nur freiwillig weitergeführt werden, wenn der neue Arbeitgebende zustimmt. Der während der freiwilligen Versicherung geltende versicherte Lohn wird auf der Basis des neuen AHV-Lohns berechnet, entspricht aber höchstens dem versicherten Lohn eines amtierenden Regierungsratsmitglieds.
 
-Eintrittsleistung und freiwillige Leistungen der Versicherten
+<sup>3</sup> Wird die Versicherung bei der Pensionskasse Uri freiwillig weitergeführt, so haben die ehemaligen Mitglieder des Regierungsrats die gesamten Beiträge der Arbeitgebenden und der versicherten Personen nach der Verordnung über die Pensionskasse Uri (PKV, RB 2.4221) und nach Artikel 4 und 5 auf Basis des neuen versicherten Lohns solange zu entrichten, bis sie zwölf Amtsjahre vollendet hätten. Auf all diesen Beiträgen erfolgt bei der Berechnung des Mindestbetrags gemäss Artikel 17 des Freizügigkeitsgesetzes (FZG, SR 831.42) kein Alterszuschlag von 4 Prozent. Während dieser Zeit werden ihrem Altersguthaben neben den Zinsen sowohl die Altersgutschrift nach den Bestimmungen der Pensionskasse Uri als auch die zusätzliche Altersgutschrift gemäss Artikel 4, beides berechnet auf Basis des neuen versicherten Lohns, gutgeschrieben.
 
-Für die Eintrittsleistungen und die freiwilligen Eintrittsleistungen der Mitglieder des Regierungsrats gelten die Bestimmungen der Pensionskasse Uri.
-Die freiwillige Eintrittsleistung darf aber die Invalidenrente gemäss Artikel 5
-auf höchstens 60 Prozent des versicherten Lohns erhöhen.
-Artikel 7
+<sup>4</sup> Nach Ablauf von zwölf hypothetischen Amtsjahren entrichten die ehemaligen Mitglieder des Regierungsrats Risikobeiträge, welche von der Pensionskasse Uri festgelegt werden. Das Altersguthaben wächst dann nur noch um die jährlichen Zinsen.
 
-Freiwillige Versicherung
+<sup>5</sup> Die freiwillige Versicherung endet auf Wunsch des ehemaligen Mitglieds des Regierungsrats, spätestens jedoch bei Tod, Invalidität oder bei Vollendung des 65. Altersjahrs.
 
-1 Scheidet das Mitglied vor Vollendung des 58. Altersjahrs aus dem Regie-
+###### Artikel 8 Aufhebung bisherigen Rechts
 
-rungsrat aus, so kann es die Versicherung freiwillig weiterführen, sofern es
-die Freizügigkeitsleistung nicht verlangt. Scheidet das Mitglied nach Vollendung des 58. Altersjahrs und vor Vollendung des 65. Altersjahrs aus dem
-Regierungsrat aus, so kann es die Versicherung freiwillig weiterführen, sofern es die Altersleistungen nicht verlangt.
-2 Die Versicherung kann nur freiwillig weitergeführt werden, wenn der neue
-Arbeitgebende zustimmt. Der während der freiwilligen Versicherung geltende versicherte Lohn wird auf der Basis des neuen AHV-Lohns berechnet,
-___________
-4
+<sup>1</sup> Die Verordnung vom 24. Mai 2000 über die Vorsorge für Mitglieder des Regierungsrates wird aufgehoben.
 
-RB 2.4221
+###### Artikel 9 Übergangsbestimmung
 
-2
+<sup>1</sup> Für ehemalige Mitglieder des Regierungsrats, deren Rechtsanspruch unter der Verordnung vom 4. November 1963, unter der Verordnung vom 10. Mai 1976 oder unter der Verordnung vom 24. Mai 2000 begründet wurde, gilt jenes Recht, unter dem der Rechtsanspruch entstanden ist.
 
-2.3325
-entspricht aber höchstens dem versicherten Lohn eines amtierenden Regierungsratsmitglieds.
-3 Wird die Versicherung bei der Pensionskasse Uri freiwillig weitergeführt,
-so haben die ehemaligen Mitglieder des Regierungsrats die gesamten Beiträge der Arbeitgebenden und der versicherten Personen nach der Verordnung über die Pensionskasse Uri (PKV) 5 und nach Artikel 4 und 5 auf Basis
-des neuen versicherten Lohns solange zu entrichten, bis sie zwölf Amtsjahre vollendet hätten. Auf all diesen Beiträgen erfolgt bei der Berechnung des
-Mindestbetrags gemäss Artikel 17 des Freizügigkeitsgesetzes (FZG) 6 kein
-Alterszuschlag von 4 Prozent. Während dieser Zeit werden ihrem Altersguthaben neben den Zinsen sowohl die Altersgutschrift nach den Bestimmungen der Pensionskasse Uri als auch die zusätzliche Altersgutschrift gemäss
-Artikel 4, beides berechnet auf Basis des neuen versicherten Lohns, gutgeschrieben.
-4 Nach Ablauf von zwölf hypothetischen Amtsjahren entrichten die ehemaligen Mitglieder des Regierungsrats Risikobeiträge, welche von der Pensionskasse Uri festgelegt werden. Das Altersguthaben wächst dann nur noch
-um die jährlichen Zinsen.
-5 Die freiwillige Versicherung endet auf Wunsch des ehemaligen Mitglieds
-des Regierungsrats, spätestens jedoch bei Tod, Invalidität oder bei Vollendung des 65. Altersjahrs.
-Artikel 8
+###### Artikel 9a \* Übergangsbestimmung zur Änderung vom 5. September 2018
 
-Aufhebung bisherigen Rechts
+<sup>1</sup> Für ehemalige Mitglieder des Regierungsrats, deren Rechtsanspruch nach bisherigem Recht begründet wurde, gilt jenes Recht, unter dem der Rechtsanspruch entstanden ist.
 
-Die Verordnung vom 24. Mai 2000 über die Vorsorge für Mitglieder des Regierungsrates 7 wird aufgehoben.
-Artikel 9
+###### Artikel 10 Inkrafttreten
 
-Übergangsbestimmung
+<sup>1</sup> Diese Verordnung unterliegt dem fakultativen Referendum. Sie tritt am 1. Januar 2014 in Kraft.
 
-Für ehemalige Mitglieder des Regierungsrats, deren Rechtsanspruch unter
-der Verordnung vom 4. November 1963, unter der Verordnung vom
-10. Mai 1976 oder unter der Verordnung vom 24. Mai 2000 begründet wurde, gilt jenes Recht, unter dem der Rechtsanspruch entstanden ist.
-Artikel 10
+AB 05.07.2013
 
-Inkrafttreten
+# Änderungstabelle - Nach Beschluss
 
-Diese Verordnung unterliegt dem fakultativen Referendum. Sie tritt am
-1. Januar 2014 in Kraft.
-Im Namen des Landrats
-Der Landratspräsident: Dr. Toni Moser
-Die Ratssekretärin: Kristin Arnold Thalmann
-___________
-5
-6
-7
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 26.06.2013 | 01.01.2014 | Erlass | Erstfassung | AB 05.07.2013 |
+| 05.09.2018 | 01.01.2019 | Artikel 5 | aufgehoben | AB 14.09.2018 |
+| 05.09.2018 | 01.01.2019 | Artikel 9a | eingefügt | AB 14.09.2018 |
 
-RB 2.4221
-SR 831.42
-RB 2.3325
+# Änderungstabelle - Nach Artikel
 
-3
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.06.2013 | 01.01.2014 | Erstfassung | AB 05.07.2013 |
+| Artikel 5 | 05.09.2018 | 01.01.2019 | aufgehoben | AB 14.09.2018 |
+| Artikel 9a | 05.09.2018 | 01.01.2019 | eingefügt | AB 14.09.2018 |
