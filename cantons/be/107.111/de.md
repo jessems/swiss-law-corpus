@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "107.111"
 title: "Verordnung über die Information der Bevölkerung"
 lang: "de"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/129766/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/201949/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23074"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Information der Bevölkerung (Informationsverordnung; IV)
-vom 26.10.1994 (Stand 01.06.2014)
+vom 26.10.1994 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 32 Absatz 3 und Artikel 36 Absatz 1 des Gesetzes vom 2.
@@ -333,7 +333,7 @@ Die Information der direkt betroffenen Bevölkerung und der Führungsorgane
 hat Vorrang.
 Art. 23b * Zuständigkeit
 1
-Die Zuständigkeit richtet sich nach Artikel 35 KBZG vom 24. Juli 20042). *
+Die Zuständigkeit richtet sich nach Artikel 35 KBZG vom 24. Juli 2004 2). *
 2
 
 Die zuständigen Behörden organisieren das Informationswesen entsprechend
@@ -412,7 +412,8 @@ Gesuch
 Akkreditierungsgesuche sind schriftlich beim Amt für Kommunikation einzureichen. *
 2
 
-Die gesuchstellende Person muss nachweisen, dass sie sich als Medienschaffende oder Medienschaffender beruflich regelmässig mit bernischen Angelegenheiten befasst. Sie kann den Nachweis namentlich durch Bestätigungen der Chefredaktionen jener Medien erbringen, für welche sie arbeitet.
+Die gesuchstellende Person muss nachweisen, dass sie sich als Medienschaffende oder Medienschaffender beruflich regelmässig mit bernischen
+Angelegenheiten befasst. Sie kann den Nachweis namentlich durch Bestätigungen der Chefredaktionen jener Medien erbringen, für welche sie arbeitet.
 
 9
 
@@ -434,7 +435,8 @@ a
 Sie erhalten die Einladungen zu sämtlichen Anlässen, welche die Behörden und die kantonale Verwaltung für die Medien organisieren.
 b * Sie erhalten unentgeltlich alle Dokumente, die den Medien von den Behörden und von der kantonalen Verwaltung zur Verfügung gestellt werden,
 namentlich den Staatskalender, den Verwaltungsbericht, die Unterlagen
-für die Sessionen des Grossen Rates und die Veröffentlichungen des Amtes für Kommunikation.
+für die Sessionen des Grossen Rates und die Veröffentlichungen des
+Amtes für Kommunikation.
 c
 Sie erhalten die Mitteilungen der Kommissionen des Grossen Rates (Art.
 18 Abs. 2 des Gesetzes vom 8. November 1988 über den Grossen Rat,
@@ -480,7 +482,7 @@ Die Buchstaben b und c entsprechen den bisherigen Buchstaben a und b
 c
 
 unbefristet, wenn die Voraussetzungen zur Akkreditierung weggefallen
-sind.6)
+sind.1)
 2
 Es gibt vorgängig der betroffenen Person und bei zeichnungsberechtigten Redaktorinnen und Redaktoren dem Medienunternehmen Gelegenheit zur Stellungnahme. In den Fällen von Absatz 1 Buchstabe a sind zudem die journalistischen Berufsorganisationen anzuhören.
 3
@@ -513,11 +515,13 @@ Art. 31
 1
 Die Zuständigkeiten der Behörden der Verwaltungsrechtspflege richten sich
 grundsätzlich nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über
-die Verwaltungsrechtspflege (VRPG). *
+die Verwaltungsrechtspflege (VRPG)2). *
 
-6)
+1)
+2)
 
 Die Buchstaben b und c entsprechen den bisherigen Buchstaben a und b
+BSG 155.21
 
 11
 
@@ -527,13 +531,9 @@ Die Buchstaben b und c entsprechen den bisherigen Buchstaben a und b
 
 Gegen Verfügungen betreffend die Akteneinsicht von Anstalten und Körperschaften des Kantons sowie von Privaten, die kantonale öffentliche Aufgaben
 erfüllen, kann bei jener Direktion Beschwerde geführt werden, welche die Aufsicht wahrnimmt oder welche dem Fachbereich am nächsten steht. *
-3
+3–4
 
 …*
-
-4
-
-Gegen Verfügungen von Organen des Grossen Rates betreffend Akteneinsicht kann das Plenum angerufen werden.
 
 6 Übergangs- und Schlussbestimmungen
 6.1 Übergangsbestimmungen
@@ -561,34 +561,36 @@ Art. 35
 Folgende Erlasse werden geändert:
 1.
 2.
+3.
 
 1)
 2)
 3)
+4)
 
 Verordnung vom 10. Dezember 1980 über das Stimmregister 2) :
 Gemeindeverordnung vom 30. November 1977 (GV) 3) :
+Verordnung vom 3. Juli 1991 über den Finanzhaushalt der Gemeinden
+(VFHG) 4) :
 
 Aufgehoben durch Gemeindeverordnung vom 16. 12. 1998; BSG 170.111
 BSG 141.113
 Aufgehoben durch Gemeindeverordnung vom 16.12.1998; BSG 170.111
+Aufgehoben durch Gemeindeverordnung vom 16.12.1998; BSG 170.111
 
 107.111
-3.
 4.
 5.
 6.
 
 12
 
-Verordnung vom 3. Juli 1991 über den Finanzhaushalt der Gemeinden
-(VFHG) 4) :
 Verordnung vom 2. April 1946 über die kirchlichen Stimmregister und das
-Verfahren bei kirchlichen Wahlen und Abstimmungen 2) :
+Verfahren bei kirchlichen Wahlen und Abstimmungen 1) :
 Verordnung vom 24. Juni 1992 über das Staatsarchiv des Kantons Bern
-3)
+2)
 :
-See- und Flussuferverordnung vom 29. Juni 1983 4) :
+See- und Flussuferverordnung vom 29. Juni 1983 3) :
 
 Art. 36
 Aufhebung von Erlassen
@@ -609,17 +611,15 @@ Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
 Bern, 26. Oktober 1994
 
-4)
-2)
+1)
 
+2)
 3)
-4)
 
 Im Namen des Regierungsrates
 Der Präsident: Annoni
 Der Staatsschreiber: Nuspliger
 
-Aufgehoben durch Gemeindeverordnung vom 16.12.1998; BSG 170.111
 Aufgehoben, jetzt V vom 19. 10. 2011 über das Arbeitsverhältnis der Inhaberinnen und Inhaber
 von Pfarr- und Hilfspfarrstellen, BSG 414.311
 Aufgehoben durch V vom 4. 11. 2009 über die Archivierung, BSG 108.111
@@ -659,6 +659,8 @@ Beschluss
 14.10.2009
 16.12.2009
 19.02.2014
+07.11.2018
+07.11.2018
 
 Inkrafttreten
 01.01.1995
@@ -689,6 +691,8 @@ Inkrafttreten
 01.01.2010
 01.06.2010
 01.06.2014
+01.01.2019
+01.01.2019
 
 Element
 Erlass
@@ -719,6 +723,8 @@ Art. 23b Abs. 3
 Art. 23e Abs. 2
 Art. 7
 Art. 28 Abs. 1, a
+Art. 31 Abs. 1
+Art. 31 Abs. 4
 
 Änderung
 Erstfassung
@@ -749,6 +755,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
 
 BAG-Fundstelle
 94-126
@@ -779,6 +787,8 @@ BAG-Fundstelle
 09-119
 10-7
 14-28
+18-076
+18-076
 
 107.111
 
@@ -812,8 +822,10 @@ Art. 27 Abs. 1, b
 Art. 28 Abs. 1
 Art. 28 Abs. 1, a
 Art. 31 Abs. 1
+Art. 31 Abs. 1
 Art. 31 Abs. 2
 Art. 31 Abs. 3
+Art. 31 Abs. 4
 
 Beschluss
 26.10.1994
@@ -842,8 +854,10 @@ Beschluss
 02.07.2008
 19.02.2014
 22.10.2008
+07.11.2018
 22.10.2008
 22.10.2008
+07.11.2018
 
 Inkrafttreten
 01.01.1995
@@ -872,8 +886,10 @@ Inkrafttreten
 01.08.2008
 01.06.2014
 01.01.2009
+01.01.2019
 01.01.2009
 01.01.2009
+01.01.2019
 
 Änderung
 Erstfassung
@@ -903,6 +919,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
 aufgehoben
 
 BAG-Fundstelle
@@ -932,5 +950,7 @@ BAG-Fundstelle
 08-73
 14-28
 08-119
+18-076
 08-119
 08-119
+18-076
