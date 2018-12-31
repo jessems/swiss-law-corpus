@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "782.311"
 title: "Gebührenordnung für Motorfahrzeuge und Motorfahrzeugführer nach Strassenverkehrsgesetz"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/81507/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/81510/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16535"
 format: "pdf-layout"
 ---
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### § 1[^3]
 
-Die Berechnung der Gebühr für die Fahrzeugprüfungen erfolgt nach Zeitaufwand. Der Ansatz beträgt pro Verkehrsexperten-Stunde Fr. 130.--. Die Minimalgebühr entspricht einem Zeitaufwand von 15 Minuten.
+Die Berechnung der Gebühr für die Fahrzeugprüfungen erfolgt nach Zeitaufwand. Der Ansatz beträgt pro Verkehrsexperten-Stunde Fr. 132.--. Die Minimalgebühr entspricht einem Zeitaufwand von 15 Minuten.
 
 ###### § 2[^4]
 
@@ -42,13 +42,19 @@ Es werden erhoben:
 
 | a) | für die Überprüfung einer Eigenabnahme durch die Garage | Fr. 25.-- |
 |---|---|---|
-| b) | für die Verarbeitung einer Reparaturbestätigung durch die Garage | Fr. 25.-- |
+| b) | für die Verarbeitung einer Reparaturbestätigung durch die Garage | Fr. 20.-- |
 
 ## 2. Prüfung der Fahrzeugführer
 
 ###### § 5[^7]
 
-Die Berechnung der Gebühr für die Führerprüfung erfolgt nach Zeitaufwand. Der Ansatz beträgt pro Verkehrsexperten-Stunde Fr. 120.--. Für Theorieprüfungen in Gruppen werden pro Prüfung Fr. 40.-- verrechnet.
+<sup>1</sup> Die Berechnung der Gebühr für die Führerprüfung erfolgt nach Zeitaufwand. Der Ansatz pro Verkehrsexperten-Stunde beträgt Fr. 120.--.
+
+<sup>2</sup> Bei Gruppen werden pro Prüfung und Kandidat erhoben:
+
+| a) | Theorieprüfung | Fr. 40.-- |
+|---|---|---|
+| b) | praktische Motorrad-Führerprüfung | Fr. 90.-- |
 
 ###### § 6[^8]
 
@@ -69,7 +75,9 @@ Die Berechnung der Gebühr für die Führerprüfung erfolgt nach Zeitaufwand. De
 
 | a) Für die Ausstellung eines Lernfahrausweises oder einer Zulassungsbewilligung | Fr. 80.-- |
 |---|---|
+
 | b) für die Prüfung eines Gesuches um Umschreibung des ausländischen Führerausweises | Fr. 80.-- |
+|---|---|
 
 <sup>2</sup> In diesen Gebühren sind die Kosten für die nötigen Drucksachen und für Verlängerungen inbegriffen.
 
@@ -79,24 +87,21 @@ Die Berechnung der Gebühr für die Führerprüfung erfolgt nach Zeitaufwand. De
 
 <sup>1</sup> Es werden erhoben:
 
-| a) Für das erstmalige Ausstellen eines Führerausweis im Kreditkartenformat (FAK) | Fr. 60.-- |
-|---|---|
-| b) für die Ausstellung eines neuen FAK infolge Verlust, Nachträgen, freiwilligem Verzicht auf Kategorien, Eintrag oder Aufhebung von Befristungen, Auflagen oder Ergänzungen | Fr. 20.-- |
-| c) für die Ausstellung eines internationalen Führerausweises | Fr. 40.-- |
+| a) | Für das erstmalige Ausstellen eines Führerausweis im Kreditkartenformat (FAK) | Fr. 60.-- |
+|---|---|---|
+| b) | für die Ausstellung eines neuen FAK infolge Verlust, Nachträgen, freiwilligem Verzicht auf Kategorien, Eintrag oder Aufhebung von Befristungen, Auflagen oder Ergänzungen | Fr. 20.-- |
+| c) | für die Ausstellung eines internationalen Führerausweises | Fr. 40.-- |
 
-- d) für die Ausstellung eines ordentlichen oder befristeten Fahrzeugausweises, eines Ausweises für ein Ersatzfahrzeug oder eines Tagesausweises (24 Stunden ohne Versicherungsprämie) sowie für den Eintrag „Halterwechsel
+- d) für die Ausstellung eines ordentlichen oder befristeten Fahrzeugausweises, eines Ausweises für ein Ersatzfahrzeug oder eines Tagesausweises (24 Stunden ohne Versi-
 
-| verboten“ | Fr. 50.-- |
+| cherungsprämie) | Fr. 50.-- |
 |---|---|
 
 - e) für die Ausstellung eines Fahrzeugausweises infolge Verlust, Namensänderung, Versicherungswechsel, Eintrag oder Aufhebung von Auflagen oder technischen Daten,
 
-| Ablauf der Gültigkeitsdauer | Fr. 30.-- |
-|---|---|
-
-| f) für die Ausstellung eines internationalen Fahrzeug- und Zulassungsscheines | Fr. 30.-- |
-|---|---|
-| g) für die Ausstellung eines Mofa-Ausweises | Fr. 20.-- |
+|  | Ablauf der Gültigkeitsdauer | Fr. 30.-- |
+|---|---|---|
+| f) | für die Ausstellung eines Mofa-Ausweises | Fr. 20.-- |
 
 <sup>2</sup> Für die Neuanfertigung eines Ausweises in Papierformat infolge Adressänderung wird keine Gebühr erhoben.
 
@@ -115,12 +120,8 @@ Es werden erhoben:
 
 | - Grundgebühr wegen Überschreitung der gesetzlichen Masse und Gewichte | Fr. 50.-- |
 |---|---|
-
 | - Zusatzgebühr bei Überschreitung des gesetzlichen Höchstgewichtes je weitere angebrochene 10 t | Fr. 20.-- |
-|---|---|
-
 | - Zusatzgebühr bei Überschreitung der gesetzlichen Höchstbreite je weiteren angebrochenen halben Meter | Fr. 10.-- |
-|---|---|
 
 Für die Retourfahrt innert vier Wochen wird die Grundgebühr nur einmal berechnet, die Zusatzgebühr jedoch auch für den Rücktransport.
 
@@ -149,9 +150,11 @@ Bei Konvoifahrten ist für jedes Fahrzeug eine Bewilligung mit den ganzen Ansät
 | - für Abklärungen bei grenzüberschreitendem Verkehr | Fr. 60.-- |
 | - für Abklärungen für das Befahren von Bezirks-, Gemeinde- oder Privatstrassen | Fr. 20.-- |
 | - für die Neuausstellung einer Bewilligung infolge Verlust | Fr. 20.-- |
-| g) für andere, nicht ausdrücklich genannte Sonderbewilligungen | Fr. 50.-- bis Fr. 1000.-- |
 
-| für die erstmalige Erteilung einer Parkkarte für Behinderte oder für die Befreiung von der Gurten- oder Helmtragpflicht | Fr. 30.-- |
+| g) für andere, nicht ausdrücklich genannte Sonderbewilligungen | Fr. 50.-- bis Fr. 1000.-- |
+|---|---|
+
+| h) für die erstmalige Erteilung einer Parkkarte für Behinderte oder für die Befreiung von der Gurten- oder Helmtragpflicht | Fr. 30.-- |
 |---|---|
 
 # D. Übrige Gebühren und Materialkosten[^13]
@@ -160,29 +163,32 @@ Bei Konvoifahrten ist für jedes Fahrzeug eine Bewilligung mit den ganzen Ansät
 
 <sup>1</sup> Es werden erhoben:
 
-| a) | Für ein Kontrollschilderpaar für ein Einzelschild | Fr. 35.-- Fr. 20.-- |
-|---|---|---|
+| a) Für ein Kontrollschilderpaar | Fr. 35.-- |
+|---|---|
+| für ein Einzelschild | Fr. 20.-- |
 
 für ein Wunschschild oder ein besonderes Schild, unter Vorbehalt von § 12a Fr. 150.-- bis Fr. 10 000.--
 
 | b) für die Wiederausgabe deponierter Schilder | Fr. 30.-- |
 |---|---|
 | c) für eine Mofa-Vignette | Fr. 20.-- |
-| d) für Verfügungen (Fahrzeugausweis- und Schilderentzug) | Fr. 80.-- |
+| d) für Verfügungen (Fahrzeugausweis- und Schilderentzug) | Fr.120.-- |
 
-- e) für den Einzugsauftrag von Ausweis und Schildern an die Polizei Fr. 120.--
+| e) für den Einzugsauftrag von Ausweis und Schildern an die Polizei | Fr.120.-- |
+|---|---|
+
 - f) für Administrativmassnahmen (Entzüge, Verweigerungen, Aberkennungen, Fahrverbote, Verwarnungen, Aufhebun-
 
 | gen usw.) Fr. 50.-- bis Fr. 750.-- |
 |---|
-| g) für Expertisen nach Zeitaufwand je Stunde Fr. 130.-- |
+| g) für Expertisen nach Zeitaufwand je Stunde Fr.130.-- |
 | h) für Halterabfragen per SMS oder Internet pro Abfrage Fr. 1.-- |
-| i) für die Kursdatenerfassung von VKU- und PGS-Kursen durch das Verkehrsamt (Fahrlehrer ohne SARI) pro Kurs Fr. 20.-- |
+| i) für die Kursdatenerfassung von VKU- und PGS-Kursen durch das Verkehrsamt (Fahrlehrer ohne SARI) pro Kurs Fr.20.-- |
 
-| j) für die Erfassung von Absolventen von VKU- und PGS-Kursen durch das Verkehrsamt (Fahrlehrer ohne SARI) pro Absolvent | Fr. | 5.-- |
-|---|---|---|
+| j) für die Erfassung von Absolventen von VKU- und PGS-Kursen durch das Verkehrsamt (Fahrlehrer ohne SARI) pro Absolvent | Fr.5.-- |
+|---|---|
 
-| k) für die verspätete SARI-Eintragung oder Meldung von VKU- und PGS-Kursen sowie Kursabsolventen | Fr. 30.-- |
+| k) für die verspätete SARI-Eintragung oder Meldung von VKU- und PGS-Kursen sowie Kursabsolventen | Fr.30.-- |
 |---|---|
 
 - l) für andere in dieser Gebührenordnung nicht erwähnte Massnahmen und Dienstleistungen je nach Aufwand Fr. 30.-- bis Fr. 2000.--
@@ -207,7 +213,7 @@ für ein Wunschschild oder ein besonderes Schild, unter Vorbehalt von § 12a Fr.
 
 ###### § 12[^16]
 
-<sup>1</sup> Bei der Entrichtung der Motorfahrzeugsteuer in zwei Raten wird ein Zuschlag von je Fr. 10.-- erhoben.
+<sup>1</sup> Bei der Entrichtung der Motorfahrzeugsteuer in zwei Raten wird pro Kontrollschild eine Gebühr von je Fr. 10.-- erhoben.
 
 <sup>2</sup> Für die zweite Mahnung wird eine Gebühr von Fr. 20.-- erhoben.
 
@@ -225,24 +231,24 @@ Mit dem Inkrafttreten dieser Verordnung wird der Regierungsratsbeschluss vom 13.
 
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen. Sie tritt am 1. Januar 1973 in Kraft.[^21]
 
-[^1]: GS 16-207 mit Berichtigung (Abl 1972 1306) und Änderungen vom 2. November 1988 (GS 17-807), vom 6. Juni 1989 (GS 17-836), vom 16. Juni 1992 (GS 18-246), vom 8. Juni 1993 (GS 18-367), vom 31. Mai 1994 (GS 18-414), vom 7. Juni 1995 (GS 19-45), vom 18. August 1998 (GS 19-315), vom 4. Dezember 2001 (GS 20-191), vom 10. September 2002 (GS 20-262), vom 13. November 2002 (GS 20-338), vom 16. Dezember 2003 (GS 20-476), vom 6. Dezember 2005 (GS 21-46), vom 27. November 2007 (GS 21-152), vom 29. Oktober 2013 (RRB Entlastungsprogramm 2014-2017, GS 23-90d) vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 23. Juni 2015 (GS 24-36) und vom 21. März 2017 (GS 25-1).
+[^1]: GS 16-207 mit Berichtigung (Abl 1972 1306) und Änderungen vom 2. November 1988 (GS 17-807), vom 6. Juni 1989 (GS 17-836), vom 16. Juni 1992 (GS 18-246), vom 8. Juni 1993 (GS 18-367), vom 31. Mai 1994 (GS 18-414), vom 7. Juni 1995 (GS 19-45), vom 18. August 1998 (GS 19-315), vom 4. Dezember 2001 (GS 20-191), vom 10. September 2002 (GS 20-262), vom 13. November 2002 (GS 20-338), vom 16. Dezember 2003 (GS 20-476), vom 6. Dezember 2005 (GS 21-46), vom 27. November 2007 (GS 21-152), vom 29. Oktober 2013 (RRB Entlastungsprogramm 2014-2017, GS 23-90d) vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 23. Juni 2015 (GS 24-36), vom 21. März 2017 (GS 25-1) und vom 4. Dezember 2018 (GS 25-38).
 [^2]: SRSZ 782.300.
-[^3]: Fassung vom 13. November 2002.
+[^3]: Fassung vom 4. Dezember 2018.
 [^4]: Aufgehoben am 23. Juni 2015.
 [^5]: Fassung vom 23. Juni 2015.
-[^6]: Bst. a in der Fassung vom 6. Dezember 2005 und Bst. b in der Fassung vom 16. Dezember 2003.
-[^7]: Fassung vom 6. Dezember 2005.
+[^6]: Bst. a in der Fassung vom 6. Dezember 2005; Bst. b in der Fassung vom 4. Dezember 2018.
+[^7]: Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 4. Dezember 2018.
 [^8]: Abs. 1 Einleitungssatz und Bst. b in der Fassung vom 23. Juni 2015; Abs. 1 Bst. a und Abs. 2 neu eingefügt am 21. März 2017.
 [^9]: Fassung vom 6. Juni 1989.
 [^10]: Abs. 1 in der Fassung vom 27. November 2007 und Abs. 2 in der Fassung vom 6. Juni 1989.
-[^11]: Abs. 1 Bst. b in der Fassung vom 27. November 2007 und Bst. c aufgehoben; bisherige Bst. d bis h werden zu Bst. c bis g. Abs. 2 in der Fassung vom 6. Dezember 2005.
+[^11]: Abs. 1 Bst. b in der Fassung vom 27. November 2007 und Bst. c aufgehoben; bisherige Bst. d bis h werden zu Bst. c bis g; Abs. 2 in der Fassung vom 6. Dezember 2005; Abs. 1 Bst. d in der Fassung vom und Bst. f aufgehoben am 4. Dezember 2018, bisheriger Bst. g wird zu Bst. f.
 [^12]: Bst. f in der Fassung vom 27. November 2007; Bst. b in der Fassung vom 23. Juni 2015.
 [^13]: Fassung vom 6. Juni 1989.
-[^14]: Abs. 1 Bst. c neu eingefügt am 27. November 2007, bisherige Bst. c bis g werden zu Bst. d bis h; Abs. 1 Bst. a in der Fassung vom 29. Oktober 2013; Abs. 1 Bst. f in der Fassung vom und Bst. h neu eingefügt am 23. Juni 2015, bisheriger Bst. h wird zu Bst. i; Abs 1 Bst. i in der Fassung vom und Bst. j bis l neu eingefügt am 21. März 2017, bisheriger Bst. i wird zu Bst. l.
+[^14]: Abs. 1 Bst. c neu eingefügt am 27. November 2007, bisherige Bst. c bis g werden zu Bst. d bis h; Abs. 1 Bst. a in der Fassung vom 29. Oktober 2013; Abs. 1 Bst. f in der Fassung vom und Bst. h neu eingefügt am 23. Juni 2015, bisheriger Bst. h wird zu Bst. i; Abs 1 Bst. i in der Fassung vom und Bst. j bis l neu eingefügt am 21. März 2017, bisheriger Bst. i wird zu Bst. l; Abs. 1 Bst. d in der Fassung vom 4. Dezember 2018.
 [^15]: Abs. 1 und Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 23. Juni 2015.
-[^16]: Abs. 1 in der Fassung vom 27. November 2007; Abs. 2 in der Fassung vom 23. Juni 2015.
+[^16]: Abs. 2 in der Fassung vom 23. Juni 2015; Abs. 1 in der Fassung vom 4. Dezember 2018.
 [^17]: Neu eingefügt am 29. Oktober 2013.
 [^18]: Fassung vom 17. Dezember 2013.
 [^19]: GS 15-444.
 [^20]: Fassung vom 17. Dezember 2013.
-[^21]: Änderungen vom 2. November 1988 am 1. Januar 1989, vom 6. Juni 1989 am 1. Januar 1990, vom 8. Juni 1993 am 1. Januar 1994, vom 31. Mai 1994 am 1. Januar 1995, vom 7. Juni 1995 am 1. Januar 1996 (Abl 1995 906), vom 18. August 1998 am 1. Januar 1999 (Abl 1998 1189), vom 4. Dezember 2001 am 1. Januar 2002 (Abl 2001 1981), vom 10. September 2002 am 1. Oktober 2002 (Abl 2002 1524), vom 13. November 2002 am 1. Januar 2003 (Abl 2002 1930), vom 16. Dezember 2003 am 1. Januar 2004, vom 6. Dezember 2005 am 1. Januar 2006 (Abl 2005 2024), vom 27. November 2007 am 1. Januar 2008 (Abl 2007 2252), vom 29. Oktober am 1. Januar 2014 (Abl 2013 2563), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 23. Juni 2015 am 1. Juli 2015 (Abl 2015 1431) und vom 21. März 2017 am 1. April 2017 bzw. 1. Juli 2017 (Abl 2017 658) in Kraft getreten.
+[^21]: Änderungen vom 2. November 1988 am 1. Januar 1989, vom 6. Juni 1989 am 1. Januar 1990, vom 8. Juni 1993 am 1. Januar 1994, vom 31. Mai 1994 am 1. Januar 1995, vom 7. Juni 1995 am 1. Januar 1996 (Abl 1995 906), vom 18. August 1998 am 1. Januar 1999 (Abl 1998 1189), vom 4. Dezember 2001 am 1. Januar 2002 (Abl 2001 1981), vom 10. September 2002 am 1. Oktober 2002 (Abl 2002 1524), vom 13. November 2002 am 1. Januar 2003 (Abl 2002 1930), vom 16. Dezember 2003 am 1. Januar 2004, vom 6. Dezember 2005 am 1. Januar 2006 (Abl 2005 2024), vom 27. November 2007 am 1. Januar 2008 (Abl 2007 2252), vom 29. Oktober am 1. Januar 2014 (Abl 2013 2563), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 23. Juni 2015 am 1. Juli 2015 (Abl 2015 1431), vom 21. März 2017 am 1. April 2017 bzw. 1. Juli 2017 (Abl 2017 658) und vom 4. Dezember 2018 am 1. Januar 2019 (Abl 2018 2771) in Kraft getreten.
