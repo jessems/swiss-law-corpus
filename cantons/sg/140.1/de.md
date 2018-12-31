@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "140.1"
 title: "Staatsverwaltungsgesetz"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/76523/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/76524/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15305"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 140.1
 
 Staatsverwaltungsgesetz
-vom 16. Juni 1994 (Stand 1. Juni 2017)
+vom 16. Juni 1994 (Stand 1. Januar 2019)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 9. März 19931 Kenntnis genommen
@@ -54,10 +54,11 @@ ABl 1993, 758.
 Aufgehoben; nGS 25–61 (sGS 111.1).
 Überholt; nGS 18–2 (sGS 111.11).
 Abgekürzt StVG. nGS 29–68; nGS 39–99; nGS 43–110. Vom Grossen Rat erlassen am 4. Mai
-1994; nach unbenützter Referendumsfrist rechtsgültig geworden am 16. Juni 1994; in Vollzug
-ab 1. Januar 1995 ausser Art. 8 bis 11, 40 bis 51, 59 bis 64, 67 bis 94, 96 Abs. 1 und Art. 106
-lit. b dieses Gesetzes. Art. 8 bis 11, 40 bis 42 und 96 Abs. 1 in Vollzug ab 1. Januar 1996; Art.
-67 bis 94 in Vollzug ab 1. Juli 1996; Art. 43 bis 51, 59 bis 64 und 106 lit. b in Vollzug ab 1. Januar 1997.
+1994; nach unbenützter Referendumsfrist rechtsgültig geworden am 16. Juni 1994; in
+Vollzug ab 1. Januar 1995 ausser Art. 8 bis 11, 40 bis 51, 59 bis 64, 67 bis 94, 96 Abs. 1 und
+Art. 106 lit. b dieses Gesetzes. Art. 8 bis 11, 40 bis 42 und 96 Abs. 1 in Vollzug ab 1. Januar
+1996; Art. 67 bis 94 in Vollzug ab 1. Juli 1996; Art. 43 bis 51, 59 bis 64 und 106 lit. b in
+Vollzug ab 1. Januar 1997.
 
 nGS 29–68
 
@@ -93,13 +94,13 @@ Die Staatsverwaltung hält Tatsachen geheim, die nach ihrer Natur oder nach beso
 
 2. Verhältnis zum Kantonsrat
 Art. 4*
-1
 
 (1.2.)
 
 Grundsatz
 
 Die Staatsverwaltung unterstützt den Kantonsrat bei Ausübung seiner Befugnisse.
+1
 
 Art. 5*
 
@@ -107,7 +108,7 @@ Regierung
 a) Vorlagen
 
 Die Regierung unterbreitet dem Kantonsrat von sich aus oder in dessen Auftrag
-Berichte, Anträge und Entwürfe. Aus der Begründung von Gesetzes- und Beschlussesentwürfen sind die wesentlichen Folgen ersichtlich.
+Berichte, Anträge und Entwürfe. Aus der Begründung von Gesetzes- und Beschlussesentwürfen sind die wesentlichen Folgen sowie die beabsichtigten Wirkungen ersichtlich.*
 1
 
 Die Regierung berichtet dem Kantonsrat jährlich über den Stand:
@@ -124,18 +125,27 @@ Die Regierung unterbreitet dem Kantonsrat jährlich einen Geschäftsbericht.
 
 Der Geschäftsbericht enthält Ausführungen insbesondere über:
 a) bedeutende politische Themen;
-b) die Staatstätigkeit sowie deren Planung und Steuerung;
-c) die Ergebnisse des Regierungscontrollings;
 2
 
 2
 
 140.1
+b) die Staatstätigkeit sowie deren Planung und Steuerung;
+c) die Ergebnisse des Regierungscontrollings;
 d) bedeutende Themen im Zusammenhang mit Organisationen mit kantonaler
 Beteiligung.
 3
 
 Der Kantonsrat nimmt vom Geschäftsbericht Kenntnis.
+
+Art. 5b*
+
+c) Berichterstattung über zwischenstaatliche Vereinbarungen
+
+Die Regierung unterbreitet dem Kantonsrat jährlich einen Bericht über die geltenden und den Stand der geplanten zwischenstaatlichen Vereinbarungen, die
+Verfassungs- oder Gesetzesrang haben oder im Bereich der zwischenstaatlichen
+Beziehungen von allgemeinem Interesse sind.
+1
 
 Art. 6*
 
@@ -181,6 +191,9 @@ Der Ratsdienst erfüllt die den Parlamentsdiensten übertragenen Aufgaben, sowei
 nicht nach diesem Erlass oder dem Geschäftsreglement des Kantonsrates der parlamentarische Kommissionsdienst zuständig ist.
 1
 
+3
+
+140.1
 Der Ratsdienst handelt nach Weisung sowie unter Aufsicht des Präsidiums des
 Kantonsrates.
 2
@@ -189,9 +202,6 @@ Art. 7*
 
 …
 
-3
-
-140.1
 Art. 7a*
 
 d) Parlamentarischer Kommissionsdienst*
@@ -242,6 +252,9 @@ dem Geschäftsreglement des Kantonsrates für die Behandlung von Geschäften des
 Finanzhaushalts zuständige Kommission.
 1
 
+4
+
+140.1
 Art. 7f*
 
 h) Mitwirkung der übrigen Staatsverwaltung
@@ -251,9 +264,6 @@ vom Präsidium des Kantonsrates im Einvernehmen mit der Vorsteherin oder dem
 Vorsteher einer Mitarbeiterin oder einem Mitarbeiter des zuständigen Departementes übertragen werden.
 1
 
-4
-
-140.1
 2
 
 Das zuständige Departement erteilt Auskünfte an Mitglieder des Kantonsrates.
@@ -306,6 +316,13 @@ Regierungsräte und Staatssekretär leisten Eid oder Gelübde vor dem Kantonsrat
 zu Beginn jeder Amtsdauer gemeinsam.
 2
 
+5
+
+Datenschutzgesetz, sGS 142.1.
+
+5
+
+140.1
 Art. 14*
 1
 
@@ -317,13 +334,6 @@ Stellvertreter ist der Regierungspräsident des Vorjahres. Ihm folgen als Stellv
 gleichzeitiger Wahl ist das höhere Lebensalter massgebend.
 2
 
-5
-
-Datenschutzgesetz, sGS 142.1.
-
-5
-
-140.1
 Art. 15
 1
 
@@ -339,8 +349,7 @@ Die Regierung:
 a) …
 b) leitet die Staatsverwaltung;
 c) stellt die Führung in ausserordentlichen Lagen sicher;
-d) bestimmt die Organisation der Staatsverwaltung, soweit sie nicht durch Gesetz
-festgelegt wird;
+d) bestimmt die Organisation der Staatsverwaltung, soweit sie nicht durch Gesetz festgelegt wird;
 e) teilt Departementen und zentralen Diensten das Personal zu;
 f) nimmt die ihr durch Gesetz zugewiesenen Wahlen vor;
 g) bezeichnet die Vertretung des Staates in zwischenstaatlichen und nichtstaatlichen Einrichtungen,
@@ -381,15 +390,15 @@ a) Zuständigkeit
 
 1
 
+6
+
 Die Regierung erstellt jährlich den Aufgaben- und Finanzplan.*
 
+140.1
 2
 
 Der Kantonsrat genehmigt den Aufgaben- und Finanzplan.
 
-6
-
-140.1
 Art. 16e*
 
 b) Inhalt
@@ -439,6 +448,9 @@ Schwerpunktplanung.
 
 Die Regierung genehmigt die Departementsstrategien.
 
+7
+
+140.1
 Art. 16i*
 
 b) Departementscontrolling
@@ -446,15 +458,27 @@ b) Departementscontrolling
 Departemente und Staatskanzlei stellen in ihrem Zuständigkeitsbereich das Departementscontrolling nach den Weisungen der Regierung sicher.
 1
 
-7
-
-140.1
 Die Überprüfung erstreckt sich auf die Tätigkeit der Dienststellen sowie die Umsetzung der Projekte der Departemente und der Staatskanzlei.
 2
 
 3
 
 Departemente und Staatskanzlei berichten der Regierung über die Ergebnisse.
+
+Art. 16j*
+
+Regulierungscontrolling
+
+Die Regierung überprüft für Gesetze und zwischenstaatliche Vereinbarungen mit
+Gesetzesrang sowie zugehörige Verordnungen periodisch und gestützt auf ein
+Prüfprogramm Notwendigkeit, verfassungskonforme Umsetzung der Aufgabenzuteilung an Kanton und Gemeinden sowie Wirksamkeit, Wirtschaftlichkeit und
+Nachhaltigkeit (Regulierungscontrolling).
+1
+
+Sie unterbreitet dem Kantonsrat wenigstens einmal je Amtsdauer:
+a) das Prüfprogramm des Regulierungscontrollings zur Beschlussfassung;
+b) einen Bericht über die Ergebnisse des Regulierungscontrollings und die eingeleiteten Massnahmen.
+2
 
 Art. 17*
 
@@ -488,6 +512,9 @@ oder Sitz ausserhalb des Kantons. Vorbehalten bleiben die Finanzbefugnisse
 des Kantonsrates.
 2
 
+8
+
+140.1
 In untergeordneten Angelegenheiten verkehren Dienststellen unmittelbar mit
 Stellen anderer Kantone und des Auslandes.
 3
@@ -510,15 +537,12 @@ Staatssekretär
 Der Staatssekretär:
 a) leitet den Geschäftsverkehr der Regierung, nimmt an ihren Verhandlungen
 teil und ist für die Protokollführung verantwortlich;
-1
-
-8
-
-140.1
 b) stellt der Regierung Antrag über Geschäfte im Aufgabenbereich der Staatskanzlei und vertritt deren Beschlüsse darüber im Kantonsrat;
 bbis) stellt das Controlling in der Staatskanzlei sicher;
 c) sorgt für die Öffentlichkeitsarbeit;
 d) leitet die Staatskanzlei.
+1
+
 2
 
 Die Regierung regelt im Einvernehmen mit dem Präsidium die Stellvertretung.*
@@ -559,10 +583,13 @@ Befugnisse
 
 Das zuständige Departement:
 a) nimmt die ihm zustehenden Wahlen vor;
-b)* erlässt Verfügungen im Verwaltungsverfahren und entscheidet Verwaltungsstreitsachen, soweit keine andere Behörde zuständig ist;
-c) vertritt die Regierung in Verwaltungsverfahren und in Verfahren der Verwaltungsrechtspflege.
 1
 
+9
+
+140.1
+b)* erlässt Verfügungen im Verwaltungsverfahren und entscheidet Verwaltungsstreitsachen, soweit keine andere Behörde zuständig ist;
+c) vertritt die Regierung in Verwaltungsverfahren und in Verfahren der Verwaltungsrechtspflege.
 Art. 24
 1
 
@@ -581,9 +608,6 @@ Stellvertretendes Departement
 Die Regierung bezeichnet für jedes Departement ein stellvertretendes Departement.*
 1
 
-9
-
-140.1
 Art. 26
 
 Weitere Dienststellen
@@ -621,6 +645,9 @@ Er vertritt den Departementsvorsteher, soweit die Gesetzgebung nichts anderes
 vorsieht.
 2
 
+10
+
+140.1
 Art. 29
 
 Projektorganisation
@@ -647,16 +674,6 @@ Die kantonale Aufsichtsbehörde für das Betreibungs- und Konkurswesen übt die
 Aufsicht über das Handelsregister aus.7*
 4
 
-6
-7
-
-10
-
-Amt für Handelsregister und Notariate.
-Art. 13 f. des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs,
-sGS 971.1.
-
-140.1
 Art. 31*
 
 …
@@ -687,10 +704,20 @@ grenzüberschreitenden Zusammenarbeit;
 d) allgemeine Öffentlichkeitsarbeit;
 e) Herausgabe von Amtsblatt und Gesetzessammlung sowie anderen Veröffentlichungen;
 f) Erfüllung protokollarischer Aufgaben;
-g) Besorgung der allgemeinen Sekretariatsgeschäfte;
-h) Erfüllung weiterer Aufgaben, die ihr übertragen werden.
 1
 
+6
+7
+
+Amt für Handelsregister und Notariate.
+Art. 13 f. des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs,
+sGS 971.1.
+
+11
+
+140.1
+g) Besorgung der allgemeinen Sekretariatsgeschäfte;
+h) Erfüllung weiterer Aufgaben, die ihr übertragen werden.
 Art. 34
 
 c) ergänzendes Recht
@@ -718,9 +745,6 @@ Art. 36*
 
 …
 
-11
-
-140.1
 Art. 37*
 
 …
@@ -744,12 +768,22 @@ Der Dienst für politische Planung und Controlling:
 a) erarbeitet nach Weisung der Regierung die Grundlagen für die Schwerpunktplanung und deren Umsetzung;
 abis)* koordiniert die Überarbeitung der Departementsstrategien;
 b) erfüllt nach Weisung der Regierung Aufgaben des Regierungscontrollings;
+bbis)* koordiniert die Durchführung des Regulierungscontrollings;
 c) beantragt der Regierung Wirksamkeitsüberprüfungen, stellt deren Durchführung sicher und berichtet über die Ergebnisse;
 d) führt zuhanden der Regierung eine Übersicht über:
 1. die gutgeheissenen parlamentarischen Vorstösse;
 2. die Aufträge des Kantonsrates aus Vorlagen und Berichten;
-e) berät Departemente und Staatskanzlei bei der Erfüllung ihrer Controllingaufgaben.
 2
+
+12
+
+140.1
+
+e)
+
+3.* die geltenden und den Stand der geplanten zwischenstaatlichen Vereinbarungen, die Verfassungs- oder Gesetzesrang haben oder im Bereich der
+zwischenstaatlichen Beziehungen von allgemeinem Interesse sind;
+berät Departemente und Staatskanzlei bei der Erfüllung ihrer Controllingaufgaben.
 
 Art. 41*
 
@@ -779,9 +813,6 @@ b) die Regierung und die Departemente bei der Ausübung der Dienstaufsicht
 Die Finanzkontrolle ist fachlich unabhängig und selbständig. Sie ist in ihrer Prüfungstätigkeit ausschliesslich Verfassung und Gesetz verpflichtet.
 2
 
-12
-
-140.1
 3
 
 Die Finanzkontrolle ist administrativ dem Finanzdepartement zugeordnet.
@@ -803,6 +834,9 @@ Statuten eine eigene Revisionsstelle beauftragt ist. Sie stimmt ihre Tätigkeit 
 anderen Organen ab, die Prüfungsaufgaben wahrnehmen.
 2
 
+13
+
+140.1
 Die Finanzkontrolle kann bei Organisationen und Personen, die Staatsbeiträge
 empfangen oder denen Staatsaufgaben übertragen sind, in Absprache mit dem zuständigen Departement Prüfungen durchführen.
 3
@@ -840,9 +874,6 @@ Der Leiter der Finanzkontrolle stellt im Rahmen des vom Kantonsrat beschlossenen
 betreffenden Verfügungen.*
 1
 
-13
-
-140.1
 Art. 42f*
 
 Beizug von Dritten
@@ -860,6 +891,9 @@ Kompetenz unter sachgemässer Beachtung der allgemeinen Bestimmungen über
 den Finanzhaushalt.*
 1
 
+14
+
+140.1
 2. Prüfungsgrundsätze und Aufgaben*
 Art. 42h*
 
@@ -898,9 +932,6 @@ c) die Vornahme von Systemprüfungen und Projektprüfungen;
 d) Prüfungen im Auftrag des Bundes.
 1
 
-14
-
-140.1
 Art. 42k*
 
 Besondere Aufträge
@@ -923,6 +954,9 @@ c) bei der Erarbeitung von Vorschriften über den Finanzhaushalt.
 Sie kann Aufträge ablehnen, wenn die Abwicklung des ordentlichen Prüfprogramms durch deren Erfüllung beeinträchtigt würde.
 4
 
+15
+
+140.1
 3. Berichterstattung*
 Art. 42l*
 
@@ -931,8 +965,7 @@ Art. 42l*
 Berichterstattung
 a) zuhanden der geprüften Stellen
 
-Die Finanzkontrolle teilt der geprüften Dienststelle sowie dem zuständigen Departement und dem Finanzdepartement die wesentlichen Ergebnisse ihrer Prüfung
-schriftlich mit.
+Die Finanzkontrolle teilt der geprüften Dienststelle sowie dem zuständigen Departement und dem Finanzdepartement die wesentlichen Ergebnisse ihrer Prüfung schriftlich mit.
 1
 
 Bei der Prüfung von Gerichten, von selbständigen öffentlich-rechtlichen Anstalten sowie von Organisationen und Personen ausserhalb der Staatsverwaltung werden die Ergebnisse der Prüfung sowohl diesen als auch den zuständigen Stellen der
@@ -950,13 +983,6 @@ die Berichterstattung nur an die auftraggebende Stelle.
 Die Berichte der Finanzkontrolle über die Ergebnisse ihrer Prüfung sind der Öffentlichkeit nach dem Öffentlichkeitsgesetz vom 18. November 20148 nicht zugänglich.*
 5
 
-8
-
-sGS 140.2.
-
-15
-
-140.1
 Art. 42m*
 
 b) zuhanden von Regierung und Kantonsrat
@@ -971,6 +997,13 @@ Sie stellt ihre Revisionsberichte nach Art. 42l dieses Erlasses der zuständigen
 Kommission des Kantonsrates zu.
 2
 
+8
+
+16
+
+sGS 140.2.
+
+140.1
 Art. 42n*
 
 Meinungsverschiedenheiten
@@ -988,7 +1021,7 @@ Art. 42o*
 
 (2bis.4.)
 
-Datenzugrif
+Datenzugriff
 
 Die Finanzkontrolle hat das Recht, die für die Wahrnehmung der Finanzaufsicht
 unentbehrlichen Daten einschliesslich besonders geschützter Personendaten aus
@@ -1007,9 +1040,6 @@ Beschlüsse und Verfügungen des Kantonsrates, der Regierung, der Gerichte und
 der Dienststellen, die den Finanzhaushalt des Kantons betreffen, sind der Finanzkontrolle unaufgefordert zuzustellen.
 2
 
-16
-
-140.1
 Art. 42q*
 
 Anzeigepflicht
@@ -1017,6 +1047,10 @@ Anzeigepflicht
 Schwerwiegende Mängel und solche von wesentlicher finanzieller Bedeutung, die
 von den Dienststellen selbst festgestellt werden, sind der Finanzkontrolle unverzüglich zu melden.
 1
+
+17
+
+140.1
 
 III. Finanzhaushalt*
 1. Haushaltsgrundsätze und Rechnungsführung
@@ -1066,19 +1100,6 @@ der Erfüllung staatlicher Aufgaben dienen.
 
 Es wird nach kaufmännischen Grundsätzen bewertet und verwaltet.
 
-9
-10
-11
-12
-
-In Vollzug ab 1. Januar 1997.
-In Vollzug ab 1. Januar 1997.
-In Vollzug ab 1. Januar 1997.
-In Vollzug ab 1. Januar 1997.
-
-17
-
-140.1
 Art. 46bis*
 1
 
@@ -1091,6 +1112,19 @@ Vorgaben Zugriff genommen werden kann. Ihm werden ausserordentliche Erträge
 zugewiesen, wenn deren kurzfristiger Verzehr verhindert werden soll.
 2
 
+9
+10
+11
+12
+
+18
+
+In Vollzug ab 1. Januar 1997.
+In Vollzug ab 1. Januar 1997.
+In Vollzug ab 1. Januar 1997.
+In Vollzug ab 1. Januar 1997.
+
+140.1
 Der Kantonsrat entscheidet über die Bildung von besonderem Eigenkapital und
 über die Möglichkeiten des Zugriffs durch allgemein verbindlichen Beschluss.
 3
@@ -1119,7 +1153,7 @@ Art. 49
 c) Investitionsrechnung15
 
 Die Investitionsrechnung enthält:
-a) Investitionen und Investitionsbeiträge, welche die für das allgemeine fakultative Finanzreferendum massgebende Betragsgrenze 16 erreichen;
+a) Investitionen und Investitionsbeiträge, welche die für das allgemeine fakultative Finanzreferendum massgebende Betragsgrenze16 erreichen;
 b) Aufwendungen für den Staatsstrassenbau;
 c) Finanzierung.
 1
@@ -1138,13 +1172,14 @@ Investition sowie bestehenden und zu erwartenden finanziellen Verpflichtungen
 des Staates. Ihre Dauer darf in der Regel 25 Jahre nicht übersteigen.
 2
 
+Darlehen und Beteiligungen im Verwaltungsvermögen werden nach kaufmännischen Grundsätzen abgeschrieben.
+3
+
 13
 14
 15
 16
 17
-
-18
 
 In Vollzug ab 1. Januar 1997.
 In Vollzug ab 1. Januar 1997.
@@ -1152,10 +1187,9 @@ In Vollzug ab 1. Januar 1997.
 Art. 7 Abs. 1 RIG, sGS 125.1.
 In Vollzug ab 1. Januar 1997.
 
-140.1
-Darlehen und Beteiligungen im Verwaltungsvermögen werden nach kaufmännischen Grundsätzen abgeschrieben.
-3
+19
 
+140.1
 Art. 51
 
 e) Spezialfinanzierung18
@@ -1201,22 +1235,13 @@ Art. 54*
 
 Kreditüberschreitung
 
-Unumgängliche Ausgaben, für die kein Nachtragskredit eingeholt werden konnte,
-sowie Ausgaben, denen im gleichen Rechnungsjahr unmittelbar entsprechende
-Einnahmen gegenüberstehen, sind als Kreditüberschreitung dem Kantonsrat mit
-der Staatsrechnung zur Genehmigung zu unterbreiten.
+Unumgängliche Ausgaben, für die kein Nachtragskredit eingeholt werden
+konnte, sowie Ausgaben, denen im gleichen Rechnungsjahr unmittelbar entsprechende Einnahmen gegenüberstehen, sind als Kreditüberschreitung dem Kantonsrat mit der Staatsrechnung zur Genehmigung zu unterbreiten.
 1
 
 Als Kreditüberschreitungen werden auch Ausgaben behandelt, die das Jahresbetreffnis eines Sonderkredites übersteigen.
 2
 
-18
-
-In Vollzug ab 1. Januar 1997.
-
-19
-
-140.1
 Art. 55
 
 Dringliche Ausgaben
@@ -1225,6 +1250,13 @@ Zur Abwendung drohenden Schadens oder bei unvorhersehbaren Ereignissen
 können dringliche Ausgaben beschlossen werden.
 1
 
+18
+
+20
+
+In Vollzug ab 1. Januar 1997.
+
+140.1
 Art. 56
 
 Verpflichtungen
@@ -1279,25 +1311,25 @@ nicht übersteigt. Der Beizug von Eigenkapital ist zulässig, derjenige von beso
 Der Staatssteuerfuss kann gesenkt werden, wenn das freie Eigenkapital den geschätzten Ertrag von 20 Prozent der einfachen Steuer übersteigt.
 2
 
-19
-
-20
-
-In Vollzug ab 1. Januar 1997.
-
-140.1
 Art. 62
+
+19
 
 …
 
+In Vollzug ab 1. Januar 1997.
+
+21
+
+140.1
 Art. 63
 
 Staatsrechnung
 a) Inhalt20
 
 Die Staatsrechnung enthält für ein Kalenderjahr insbesondere:
-a)* den Abschluss der Verwaltungsrechnung mit Ausweis der Abweichungen vom
-Budget;
+a)* den Abschluss der Verwaltungsrechnung mit Ausweis der Abweichungen
+vom Budget;
 b) die reservierten Kredite;
 c) die Bestandesrechnung;
 d) die Rechnungen der vom Staat verwalteten Vermögensbestände.
@@ -1310,8 +1342,8 @@ b) Überschüsse
 Der Ertragsüberschuss der Erfolgsrechnung wird zur Bildung von freiem Eigenkapital verwendet. Er kann auch für zusätzliche Abschreibungen eingesetzt werden.*
 1
 
-Der Aufwandüberschuss der Erfolgsrechnung wird dem Budget des übernächsten
-Jahres belastet, soweit er nicht durch freies Eigenkapital gedeckt werden kann.*
+Der Aufwandüberschuss der Erfolgsrechnung wird dem Budget des übernächsten Jahres belastet, soweit er nicht durch freies Eigenkapital gedeckt werden
+kann.*
 2
 
 4. Zuständigkeit
@@ -1344,10 +1376,10 @@ c) Zweckänderung von Verwaltungsvermögen, wenn damit keine Ausgabe verbunden i
 20
 21
 
+22
+
 In Vollzug ab 1. Januar 1997.
 Art. 7 Abs. 1 RIG, sGS 125.1.
-
-21
 
 140.1
 Sie wacht über die Verwaltung des Finanzvermögens und ordnet die Beschaffung
@@ -1418,19 +1450,19 @@ Art. 80*
 
 …
 
+22
+
+(4.)
+
+Personalgesetz, sGS 143.1.
+
+23
+
+140.1
 Art. 81*
 
 …
 
-22
-
-22
-
-Personalgesetz, sGS 143.1.
-
-(4.)
-
-140.1
 Art. 82*
 
 …
@@ -1498,20 +1530,17 @@ Der Kanton kann ihm zugeteilte Staatsaufgaben von Organisationen mit kantonaler 
 Organisationen mit kantonaler Beteiligung sind:
 a) selbständige öffentlich-rechtliche Anstalten und Stiftungen nach kantonalem
 Recht;
-b) selbständige öffentlich-rechtliche Körperschaften oder interkantonale und internationale Anstalten des öffentlichen Rechts, denen der Kanton beigetreten
-ist;
 2
 
-23
+24
 
 140.1
-c)
-
-juristische Personen nach den Bestimmungen des Bundeszivilrechts, wenn der
-Kanton:
+b) selbständige öffentlich-rechtliche Körperschaften oder interkantonale und internationale Anstalten des öffentlichen Rechts, denen der Kanton beigetreten
+ist;
+c) juristische Personen nach den Bestimmungen des Bundeszivilrechts, wenn
+der Kanton:
 1. einziger oder bedeutender Anteilseigner ist oder
 2. im obersten Leitungsorgan vertreten ist.
-
 Nicht als Organisationen mit kantonaler Beteiligung gelten unabhängig von ihrer
 Rechtsform:*
 a) interkantonale Direktorenkonferenzen;
@@ -1520,7 +1549,7 @@ b) internationale, interkantonale und kantonale Fachgremien wie Kommissionen, Au
 
 Art. 94b*
 
-Veröfentlichung
+Veröffentlichung
 
 Die Regierung veröffentlicht periodisch, wenigstens einmal je Amtsdauer, eine
 Übersicht über die Organisationen mit kantonaler Beteiligung.
@@ -1553,10 +1582,11 @@ Zuständigkeit
 Die Regierung legt in einer Beteiligungsstrategie die Entscheidungsgrundlagen
 fest für:
 a) künftige kantonale Beteiligungen an Organisationen;
-b) Weiterführung, Anpassung oder Rücknahme von bestehenden kantonalen Beteiligungen an Organisationen.
+b) Weiterführung, Anpassung oder Rücknahme von bestehenden kantonalen
+Beteiligungen an Organisationen.
 1
 
-24
+25
 
 140.1
 3. Steuerung und Aufsicht*
@@ -1623,11 +1653,10 @@ a) der Kanton sich neu an einer Organisation beteiligt oder
 b) die Organisation einen dringlichen politischen Steuerungsbedarf aufweist.
 1
 
-25
+26
 
 140.1
-Die Regierung legt dem Kantonsrat eine Einsitznahme nach Abs. 1 dieser Bestimmung zur Genehmigung vor, wenn sie länger als zwei Jahre dauert und in dieser
-Frist keine gesetzliche Grundlage für die Einsitznahme geschaffen wird.
+Die Regierung legt dem Kantonsrat eine Einsitznahme nach Abs. 1 dieser Bestimmung zur Genehmigung vor, wenn sie länger als zwei Jahre dauert und in dieser Frist keine gesetzliche Grundlage für die Einsitznahme geschaffen wird.
 2
 
 Art. 94k*
@@ -1687,8 +1716,6 @@ Art. 101
 28
 29
 
-26
-
 sGS 951.1.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -1696,6 +1723,8 @@ sGS 951.1.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+27
 
 140.1
 Art. 102
@@ -1721,7 +1750,7 @@ Aufhebung bisherigen Rechts
 Aufgehoben werden:
 a) das Gesetz über die Organisation und die Verwaltung der Gemeinden und Bezirke (Organisationsgesetz) vom 29. Dezember 194734;
 b) das Gesetz über den kantonalen Finanzhaushalt vom 17. Juni 192935;
-c) der Kantonsratsbeschluss über die Ermächtigung des Regierungsrates zum Erwerb und zur Veräusserung von Grundstücken vom 18. Januar 197536.
+c) der Kantonsratsbeschluss über die Ermächtigung des Regierungsrates zum Erwerb und zur Veräusserung von Grundstücken vom 18. Januar 1975 36.
 1
 
 Art. 107
@@ -1747,6 +1776,8 @@ dieses Erlasses weitergeführt.
 35
 36
 
+28
+
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -1754,8 +1785,6 @@ dieses Erlasses weitergeführt.
 nGS 16–52 (sGS 151.1).
 nGS 11–105 (sGS 831.1).
 nGS 22–50 (sGS 831.5).
-
-27
 
 140.1
 
@@ -1767,7 +1796,9 @@ Art. 3
 Art. 3a
 Art. 4
 Art. 5
+Art. 5, Abs. 1
 Art. 5a
+Art. 5b
 Art. 6
 Art. 6
 Art. 6a
@@ -1798,9 +1829,6 @@ Art. 16b
 Art. 16b, Abs. 1
 Art. 16b, Abs. 2
 Art. 16c
-Art. 16d
-
-28
 
 Änderungstyp
 Grunderlass
@@ -1810,6 +1838,8 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+eingefügt
 geändert
 aufgehoben
 eingefügt
@@ -1840,7 +1870,6 @@ geändert
 geändert
 geändert
 aufgehoben
-eingefügt
 
 nGS-Fundstelle
 29–68
@@ -1849,7 +1878,9 @@ nGS-Fundstelle
 47–31
 43–108
 46–1
+2018-059
 47–79
+2018-058
 47–31
 2016-037
 2016-037
@@ -1867,7 +1898,9 @@ Erlassdatum
 25.01.2011
 10.06.2008
 16.11.2010
+14.08.2018
 26.06.2012
+14.08.2018
 25.01.2011
 17.11.2015
 17.11.2015
@@ -1885,7 +1918,9 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2019
 keine Angabe
+01.01.2019
 keine Angabe
 01.06.2016
 01.06.2016
@@ -1917,7 +1952,6 @@ keine Angabe
 2016-022
 2016-022
 46–1
-43–108
 
 17.11.2015
 17.11.2015
@@ -1940,7 +1974,6 @@ keine Angabe
 02.02.2016
 02.02.2016
 16.11.2010
-10.06.2008
 
 01.06.2016
 01.06.2016
@@ -1963,10 +1996,12 @@ keine Angabe
 01.01.2016
 01.01.2016
 keine Angabe
-keine Angabe
+
+29
 
 140.1
 Bestimmung
+Art. 16d
 Art. 16d, Abs. 1
 Art. 16e
 Art. 16e, Abs. 1
@@ -1985,6 +2020,7 @@ Art. 16g
 Art. 16g
 Art. 16h
 Art. 16i
+Art. 16j
 Art. 17
 Art. 18
 Art. 20
@@ -2007,9 +2043,11 @@ Art. 36
 Art. 37
 Art. 38
 Art. 39
-Art. 40
+
+30
 
 Änderungstyp
+eingefügt
 geändert
 geändert
 geändert
@@ -2028,6 +2066,7 @@ eingefügt
 aufgehoben
 eingefügt
 eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -2050,9 +2089,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-geändert
 
 nGS-Fundstelle
+43–108
 2016-022
 46–1
 2016-022
@@ -2068,6 +2107,7 @@ nGS-Fundstelle
 2016-022
 
 Erlassdatum
+10.06.2008
 02.02.2016
 16.11.2010
 02.02.2016
@@ -2083,6 +2123,7 @@ Erlassdatum
 02.02.2016
 
 Vollzugsbeginn
+keine Angabe
 01.01.2016
 keine Angabe
 01.01.2016
@@ -2102,6 +2143,7 @@ keine Angabe
 2016-022
 2016-022
 2016-022
+2018-059
 43–40
 43–108
 43–108
@@ -2119,6 +2161,7 @@ keine Angabe
 02.02.2016
 02.02.2016
 02.02.2016
+14.08.2018
 23.09.2007
 10.06.2008
 10.06.2008
@@ -2136,6 +2179,7 @@ keine Angabe
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2019
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2159,7 +2203,6 @@ keine Angabe
 42–100
 42–100
 42–100
-46–1
 
 28.06.2016
 28.06.2016
@@ -2172,7 +2215,6 @@ keine Angabe
 31.07.2007
 31.07.2007
 31.07.2007
-16.11.2010
 
 01.01.2017
 01.01.2017
@@ -2185,13 +2227,13 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-
-29
 
 140.1
 Bestimmung
+Art. 40
 Art. 40, Abs. 2, abis)
+Art. 40, Abs. 2, bbis)
+Art. 40, Abs. 2, d), 3.
 Art. 41
 Art. 42
 Gliederungstitel 2bis.
@@ -2231,12 +2273,11 @@ Art. 52, Abs. 1
 Art. 52, Abs. 2
 Art. 52, Abs. 3
 Art. 53, Abs. 2
-Art. 54
-Gliederungstitel 3.3.
-
-30
 
 Änderungstyp
+geändert
+eingefügt
+eingefügt
 eingefügt
 aufgehoben
 aufgehoben
@@ -2277,11 +2318,12 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
 
 nGS-Fundstelle
+46–1
 2016-022
+2018-059
+2018-058
 43–108
 43–108
 42–100
@@ -2317,7 +2359,10 @@ nGS-Fundstelle
 2016-022
 
 Erlassdatum
+16.11.2010
 02.02.2016
+14.08.2018
+14.08.2018
 10.06.2008
 10.06.2008
 31.07.2007
@@ -2353,7 +2398,10 @@ Erlassdatum
 02.02.2016
 
 Vollzugsbeginn
+keine Angabe
 01.01.2016
+01.01.2019
+01.01.2019
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2394,8 +2442,6 @@ keine Angabe
 2016-022
 2016-022
 2016-022
-43–108
-43–108
 
 02.02.2016
 02.02.2016
@@ -2403,8 +2449,6 @@ keine Angabe
 02.02.2016
 02.02.2016
 02.02.2016
-10.06.2008
-10.06.2008
 
 01.01.2016
 01.01.2016
@@ -2412,11 +2456,13 @@ keine Angabe
 01.01.2016
 01.01.2016
 01.01.2016
-keine Angabe
-keine Angabe
+
+31
 
 140.1
 Bestimmung
+Art. 54
+Gliederungstitel 3.3.
 Gliederungstitel 3.3.
 Art. 59
 Art. 60
@@ -2458,9 +2504,12 @@ Art. 90
 Art. 91
 Art. 92
 Art. 93
-Art. 94
+
+32
 
 Änderungstyp
+geändert
+geändert
 geändert
 aufgehoben
 Artikeltitel geändert
@@ -2502,19 +2551,24 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
 
 nGS-Fundstelle
+43–108
+43–108
 2016-022
 43–108
 2016-022
 
 Erlassdatum
+10.06.2008
+10.06.2008
 02.02.2016
 10.06.2008
 02.02.2016
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
 01.01.2016
 keine Angabe
 01.01.2016
@@ -2557,7 +2611,6 @@ keine Angabe
 47–31
 47–31
 47–31
-47–31
 
 02.02.2016
 24.01.2006
@@ -2597,7 +2650,6 @@ keine Angabe
 25.01.2011
 25.01.2011
 25.01.2011
-25.01.2011
 
 01.01.2016
 keine Angabe
@@ -2637,12 +2689,10 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-
-31
 
 140.1
 Bestimmung
+Art. 94
 Gliederungstitel 4bis.
 Gliederungstitel 4bis.1.
 Art. 94a
@@ -2664,6 +2714,7 @@ Art. 106
 Art. 108
 
 Änderungstyp
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -2685,6 +2736,7 @@ geändert
 eingefügt
 
 nGS-Fundstelle
+47–31
 47–79
 47–79
 47–79
@@ -2706,6 +2758,7 @@ nGS-Fundstelle
 2016-037
 
 Erlassdatum
+25.01.2011
 26.06.2012
 26.06.2012
 26.06.2012
@@ -2727,6 +2780,7 @@ Erlassdatum
 17.11.2015
 
 Vollzugsbeginn
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2811,8 +2865,6 @@ Erlassdatum
 31.07.2007
 31.07.2007
 
-32
-
 Vollzugsbeginn
 01.01.1995
 keine Angabe
@@ -2854,6 +2906,8 @@ Art. 42d
 Art. 42e
 Art. 42f
 Art. 42g
+
+33
 
 140.1
 Erlassdatum
@@ -2900,6 +2954,8 @@ Erlassdatum
 20.01.2009
 16.11.2010
 16.11.2010
+
+34
 
 Vollzugsbeginn
 keine Angabe
@@ -3081,8 +3137,6 @@ nGS-Fundstelle
 46–1
 46–1
 
-33
-
 140.1
 Erlassdatum
 16.11.2010
@@ -3128,8 +3182,6 @@ Erlassdatum
 26.06.2012
 26.06.2012
 26.06.2012
-
-34
 
 Vollzugsbeginn
 keine Angabe
@@ -3311,6 +3363,8 @@ nGS-Fundstelle
 47–79
 47–79
 
+35
+
 140.1
 Erlassdatum
 26.06.2012
@@ -3444,6 +3498,14 @@ Art. 16e, Abs. 1, c), 2.
 Art. 16e, Abs. 1, d)
 Art. 16f
 
+02.02.2016
+
+01.01.2016
+
+Art. 16f, Abs. 1, d)
+
+36
+
 Änderungstyp
 eingefügt
 eingefügt
@@ -3486,6 +3548,7 @@ eingefügt
 eingefügt
 aufgehoben
 Artikeltitel geändert
+geändert
 
 nGS-Fundstelle
 47–79
@@ -3529,12 +3592,10 @@ nGS-Fundstelle
 2016-022
 2016-022
 2016-022
-
-35
+2016-022
 
 140.1
 Erlassdatum
-02.02.2016
 02.02.2016
 02.02.2016
 02.02.2016
@@ -3555,10 +3616,8 @@ Vollzugsbeginn
 01.01.2016
 01.01.2016
 01.01.2016
-01.01.2016
 
 Bestimmung
-Art. 16f, Abs. 1, d)
 Art. 16g
 Art. 16h
 Art. 16i
@@ -3643,23 +3702,35 @@ Art. 30
 28.06.2016
 28.06.2016
 31.01.2017
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
 
 01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
 01.06.2017
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Art. 30, Abs. 1
 Art. 30, Abs. 2
 Art. 30, Abs. 3
 Art. 30, Abs. 4
 Art. 25, Abs. 1
-
-36
+Art. 5, Abs. 1
+Art. 5b
+Art. 16j
+Art. 40, Abs. 2, bbis)
+Art. 40, Abs. 2, d), 3.
 
 Änderungstyp
-geändert
 aufgehoben
 eingefügt
 eingefügt
@@ -3695,9 +3766,13 @@ geändert
 aufgehoben
 eingefügt
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 nGS-Fundstelle
-2016-022
 2016-022
 2016-022
 2016-022
@@ -3733,3 +3808,14 @@ nGS-Fundstelle
 2016-099
 2016-099
 2017-032
+2018-059
+2018-058
+2018-059
+2018-059
+2018-058
+
+37
+
+140.1
+
+38
