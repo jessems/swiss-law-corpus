@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/79383/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/79388/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,12 +14,12 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Ermächtigungsverordnung
-vom 4. Januar 2011 (Stand 1. Juli 2018)
+vom 4. Januar 2011 (Stand 1. Januar 2019)
 
 Die Regierung des Kantons St.Gallen
 erlässt
 gestützt auf Art. 27 des Staatsverwaltungsgesetzes vom 16. Juni 19941
-als Verordnung: 2
+als Verordnung:2
 Art. 1
 
 Handeln im Namen der Staatskanzlei, des Departementes oder einer
@@ -45,12 +45,10 @@ b) Verwaltungsrechtspflege
 
 Die Leiterin oder der Leiter des Rechtsdienstes des Departementes oder des mit
 der Angelegenheit betrauten Amtes:*
-a)* handelt, unter Vorbehalt von Art. 43 bis Abs. 2 Bst. d des Gesetzes über die
-Verwaltungsrechtspflege vom 16. Mai 19653, für das Departement:
+a)* handelt, unter Vorbehalt von Art. 43bis Abs. 2 Bst. d des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 19653, für das Departement:
 1. wenn dieses die Regierung in Verwaltungsverfahren und in Verfahren
 der Verwaltungsrechtspflege vertritt;
-2. wenn Verfügungen oder Entscheide des Departementes angefochten
-werden;
+2. wenn Verfügungen oder Entscheide des Departementes angefochten werden;
 1
 
 1
@@ -64,12 +62,10 @@ sGS 951.1.
 nGS 46–2
 
 141.41
-b) schreibt Verfahren nach Art. 57 und Art. 96 Abs. 2 des Gesetzes über die
-Verwaltungsrechtspflege vom 16. Mai 19654 ab, wenn Kosten zu erheben
-oder zu verlegen sind;
-c) erlässt für das Departement aufsichtsrechtliche Genehmigungen und Bewilligungen nach dem Gemeindegesetz vom 21. April 20095, soweit nach dem
-Anhang zu diesem Erlass nicht andere Mitarbeiterinnen oder Mitarbeiter
-dazu ermächtigt sind;
+b) schreibt Verfahren nach Art. 57 und Art. 96 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 19654 ab, wenn Kosten zu erheben oder zu
+verlegen sind;
+c) erlässt für das Departement aufsichtsrechtliche Genehmigungen und Bewilligungen nach dem Gemeindegesetz vom 21. April 20095, soweit nach dem Anhang zu diesem Erlass nicht andere Mitarbeiterinnen oder Mitarbeiter dazu
+ermächtigt sind;
 d) ermächtigt zur Aussage und Aktenedition nach Art. 166 Abs. 1 Bst. c der
 Schweizerischen Zivilprozessordnung vom 19. Dezember 20086 sowie
 Art. 170 Abs. 2 und 3 und Art. 194 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007.7
@@ -77,8 +73,8 @@ Art. 3
 
 2. Sachbearbeiterin oder Sachbearbeiter
 
-Die Sachbearbeiterin oder der Sachbearbeiter trifft verfahrensleitende Anordnungen nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965
-(VRP) 8, insbesondere:
+Die Sachbearbeiterin oder der Sachbearbeiter trifft verfahrensleitende Anordnungen nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 (VRP)8,
+insbesondere:
 a) Ermittlung des Sachverhalts und Erhebung der Beweise nach Art. 12 VRP;
 b) Fristansetzung nach Art. 17 Abs. 1, Art. 48 Abs. 2 und Art. 50 Abs. 2 VRP;
 c) Einladung zur Vernehmlassung nach Art. 15 Abs. 1 und Art. 53 Abs. 1 VRP;
@@ -96,7 +92,8 @@ Das Generalsekretariat bescheinigt, ob beim Departement Verfügungen oder
 Entscheide der Vorinstanz angefochten wurden.
 1
 
-Die Staatskanzlei bescheinigt, ob bei der Regierung Verfügungen oder Entscheide der Vorinstanz angefochten wurden.
+Die Staatskanzlei bescheinigt, ob bei der Regierung Verfügungen oder Entscheide
+der Vorinstanz angefochten wurden.
 2
 
 4
@@ -123,7 +120,8 @@ Soweit nach dem Anhang zu diesem Erlass nicht andere Mitarbeiterinnen oder
 Mitarbeiter dazu ermächtigt sind, erlässt die Amtsleiterin oder der Amtsleiter für
 das Departement Verfügungen nach der Verordnung über das öffentliche Beschaffungswesen vom 21. April 19989 über:
 a) Verzeichnisse über geeignete Anbieter;
-b)* die Ausschreibung sowie die Auswahl und den Ausschluss von Anbieterinnen und Anbietern;
+b)* die Ausschreibung sowie die Auswahl und den Ausschluss von Anbieterinnen
+und Anbietern;
 c) den Abbruch des Verfahrens.
 1
 
@@ -150,7 +148,8 @@ Art. 6a*
 4. Verjährungsverzicht
 
 Die Generalsekretärin oder der Generalsekretär des Departementes oder die
-Staatssekretärin oder der Staatssekretär gibt die Erklärung des Verzichts auf Erhebung der Verjährungseinrede nach Art. 4 Abs. 2 des Verantwortlichkeitsgesetzes vom 7. Dezember 195911 ab.
+Staatssekretärin oder der Staatssekretär gibt die Erklärung des Verzichts auf Erhebung der Verjährungseinrede nach Art. 4 Abs. 2 des Verantwortlichkeitsgesetzes
+vom 7. Dezember 195911 ab.
 1
 
 Art. 7
@@ -207,6 +206,8 @@ Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
+Anhang 3
+Anhang 3
 Anhang 4
 Anhang 4
 Anhang 5
@@ -219,9 +220,6 @@ Anhang 6
 Anhang 7
 Anhang 7
 Anhang 7
-Anhang 7
-Anhang 8
-Anhang 8
 
 4
 
@@ -236,7 +234,6 @@ eingefügt
 Artikeltitel geändert
 geändert
 eingefügt
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -302,8 +299,8 @@ Vollzugsbeginn
 2018-001
 2018-001
 2014-020
-2015-042
 2015-041
+2015-042
 2016-001
 2017-023
 2017-046
@@ -312,9 +309,11 @@ Vollzugsbeginn
 2016-025
 2016-056
 2017-046
-2018-001
 2018-017
+2018-001
 2018-052
+2019-002
+2019-020
 2015-020
 2018-001
 2015-019
@@ -327,9 +326,6 @@ Vollzugsbeginn
 2013-016
 2016-055
 2017-008
-2018-001
-2017-017
-2018-001
 
 05.12.2017
 05.12.2017
@@ -347,6 +343,8 @@ Vollzugsbeginn
 05.12.2017
 05.12.2017
 19.06.2018
+30.10.2018
+11.12.2018
 03.02.2015
 05.12.2017
 27.01.2015
@@ -359,9 +357,6 @@ Vollzugsbeginn
 08.10.2013
 17.05.2016
 22.11.2016
-05.12.2017
-13.12.2016
-05.12.2017
 
 01.01.2018
 01.01.2018
@@ -379,6 +374,8 @@ Vollzugsbeginn
 01.01.2018
 01.01.2018
 01.07.2018
+01.01.2019
+01.01.2019
 01.01.2015
 01.01.2018
 01.01.2015
@@ -391,11 +388,96 @@ Vollzugsbeginn
 01.11.2013
 01.06.2016
 01.01.2017
+
+141.41
+Bestimmung
+Anhang 7
+Anhang 8
+Anhang 8
+
+Änderungstyp
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+nGS-Fundstelle
+2018-001
+2017-017
+2018-001
+
+Erlassdatum
+05.12.2017
+13.12.2016
+05.12.2017
+
+Vollzugsbeginn
 01.01.2018
 01.06.2017
 01.01.2018
 
-141.41
+Änderungstyp
+Grunderlass
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+eingefügt
+geändert
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+nGS-Fundstelle
+46–2
+2013-001
+2013-016
+2014-020
+2015-042
+2015-041
+2015-019
+2015-020
+2016-001
+2016-025
+2016-056
+2016-055
+2016-055
+2017-008
+2017-017
+2017-023
+2017-023
+2017-033
+2017-046
+2017-046
+2017-046
+2018-001
+2018-001
+2018-001
+2018-001
+
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 04.01.2011
@@ -496,11 +578,6 @@ Art. 6
 05.12.2017
 05.12.2017
 05.12.2017
-05.12.2017
-05.12.2017
-05.12.2017
-05.12.2017
-19.06.2018
 
 01.01.2018
 01.01.2018
@@ -508,11 +585,6 @@ Art. 6
 01.01.2018
 01.01.2018
 01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.07.2018
 
 Art. 6, Abs. 1
 Art. 6a
@@ -520,79 +592,7 @@ Anhang 2
 Anhang 3
 Anhang 3
 Anhang 4
-Anhang 5
-Anhang 6
-Anhang 7
-Anhang 8
-Anhang 3
 
-Änderungstyp
-Grunderlass
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-eingefügt
-geändert
-geändert
-Artikeltitel geändert
-geändert
-eingefügt
-Artikeltitel geändert
-geändert
-eingefügt
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-
-nGS-Fundstelle
-46–2
-2013-001
-2013-016
-2014-020
-2015-041
-2015-042
-2015-019
-2015-020
-2016-001
-2016-025
-2016-056
-2016-055
-2016-055
-2017-008
-2017-017
-2017-023
-2017-023
-2017-033
-2017-046
-2017-046
-2017-046
-2018-001
-2018-001
-2018-001
-2018-001
 2018-001
 2018-001
 2018-001
@@ -602,13 +602,56 @@ nGS-Fundstelle
 2018-017
 2018-001
 2018-001
+
+5
+
+141.41
+Erlassdatum
+05.12.2017
+05.12.2017
+05.12.2017
+05.12.2017
+19.06.2018
+30.10.2018
+11.12.2018
+
+6
+
+Vollzugsbeginn
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.07.2018
+01.01.2019
+01.01.2019
+
+Bestimmung
+Anhang 5
+Anhang 6
+Anhang 7
+Anhang 8
+Anhang 3
+Anhang 3
+Anhang 3
+
+Änderungstyp
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+nGS-Fundstelle
 2018-001
 2018-001
 2018-001
 2018-001
 2018-052
-
-5
+2019-002
+2019-020
 
 141.41
 Anhang
@@ -2171,34 +2214,15 @@ juristischer Mitarbeiter des Amtes
 für Bürgerrecht
 und Zivilstand
 
-DI.A.04.044
+DI.A.04.045
 
-Departement
-des Innern
+…
 
-Übertragung der
-Aufgaben betreffend
-Auskunft über die
-leiblichen Eltern,
-deren direkte Nachkommen und das
-Kind (Herkunfts­
-suche) an spezialisierten Suchdienst
+…
 
-Art. 268d Abs. 2
-und 3 des
-Schweizerischen
-Zivilgesetzbuches
-und Art. 4 der
-Einführungsverordnung zum
-Schweizerischen
-Zivilgesetzbuch
+…
 
-Leiterin oder Leiter
-des Amtes und
-juristische Mitarbeiterin oder
-juristischer Mitarbeiter des Amtes
-für Bürgerrecht
-und Zivilstand
+…
 
 DI.A.04.054
 
@@ -2247,7 +2271,7 @@ des Amtes
 für Bürgerrecht
 und Zivilstand
 
-DI.A.065
+DI.A.066
 
 …
 
@@ -2258,7 +2282,8 @@ DI.A.065
 …
 
 4	Eingefügt durch Abschnitt II Ziff. 2 des XI. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch vom 5. Dezember 2017, nGS 2018-017 (sGS 911.11).
-5	Aufgehoben durch Abschnitt II Ziff. 2 des XI. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch vom 5. Dezember 2017, nGS 2018-017 (sGS 911.11).
+5	Aufgehoben durch X. Nachtrag vom 30. Oktober 2018, nGS 2019-002.
+6	Aufgehoben durch Abschnitt II Ziff. 2 des XI. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch vom 5. Dezember 2017, nGS 2018-017 (sGS 911.11).
 
 141.41
 Angelegenheit
@@ -2275,7 +2300,7 @@ Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-DI.A.06.016
+DI.A.06.017
 
 Departement
 des Innern
@@ -2302,7 +2327,7 @@ oder Sachbearbeiter der Abteilung
 Bürgerrecht und
 Namensänderungen
 
-DI.A.06.026
+DI.A.06.027
 
 Departement
 des Innern
@@ -2378,7 +2403,7 @@ Leiter des Amtes
 für Bürgerrecht
 und Zivilstand
 
-6	Eingefügt durch Abschnitt II Ziff. 2 des XI. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch vom 5. Dezember 2017, nGS 2018-017 (sGS 911.11).
+7	Eingefügt durch Abschnitt II Ziff. 2 des XI. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch vom 5. Dezember 2017, nGS 2018-017 (sGS 911.11).
 
 141.41
 
@@ -2507,27 +2532,17 @@ Leiter des Amtes
 der Vollzugsverord- für Gemeinden
 nung zum Finanzausgleichsgesetz
 
-DI.A.17
+DI.A.17 8
 
-Departement
-des Innern
+…
 
-Genehmigung
-von Reglementen
-über das Verfahren
-der Auszählung
-von Wahlen und
-Abstimmungen
+…
 
-Art. 41bis Abs. 2
-des Gesetzes
-über die Urnenabstimmungen
+…
 
-Leiterin oder
-Leiter des Amtes
-für Gemeinden
+…
 
-DI.A.187
+DI.A.189
 
 …
 
@@ -2539,8 +2554,8 @@ DI.A.187
 
 Nr.
 
-7
-
+8	Aufgehoben durch Abschnitt II Ziff. 1 des XIV. Nachtrags zur VV zum Gesetz über die Urnenabstimmungen vom 11. Dezember 2018, nGS 2019-020.
+9
 Aufgehoben durch III. Nachtrag vom 11. Juni 2013, nGS 2013-001.
 
 141.41
@@ -2558,7 +2573,7 @@ Umschreibung
 
 Grundlage
 
-DI.A.198
+DI.A.1910
 
 Departement
 des Innern
@@ -2670,7 +2685,7 @@ Leiter der Abteilung Familie und
 Sozialhilfe des
 Amtes für Soziales
 
-8	Geändert durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
+10	Geändert durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
 Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
 
 141.41
@@ -2688,7 +2703,7 @@ Umschreibung
 
 Grundlage
 
-DI.A.249
+DI.A.2411
 
 Departement
 des Innern
@@ -2712,7 +2727,7 @@ der Abteilung
 Behinderung des
 Amtes für Soziales
 
-DI.A.2510
+DI.A.2512
 
 Departement
 des Innern
@@ -2738,7 +2753,7 @@ Abteilung
 Alter des Amtes
 für Soziales
 
-DI.A.2610
+DI.A.2612
 
 Departement
 des Innern
@@ -2799,9 +2814,9 @@ Zivilgesetzbuch
 Leiterin oder
 Leiter Rechtsdienst
 
-9	Geändert durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
+11	Geändert durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
 Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
-10 Fassung gemäss II. Nachtrag vom 10. Januar 2012, nGS 47–1.
+12 Fassung gemäss II. Nachtrag vom 10. Januar 2012, nGS 47–1.
 
 141.41
 Angelegenheit
@@ -2845,7 +2860,7 @@ im Ausland
 Leiterin oder
 Leiter Rechtsdienst
 
-DI.A.3011
+DI.A.3013
 
 Departement
 des Innern
@@ -2865,7 +2880,7 @@ Familie und
 Sozialhilfe des
 Amtes für Soziales
 
-DI.A.3112
+DI.A.3114
 
 Departement
 des Innern
@@ -2886,7 +2901,7 @@ Leiterin oder Leiter
 des Amtes für
 Soziales
 
-DI.A.3212
+DI.A.3214
 
 Departement
 des Innern
@@ -2906,7 +2921,7 @@ Integration von
 Menschen mit
 Behinderung
 
-DI.A.3312
+DI.A.3314
 
 Departement
 des Innern
@@ -2929,8 +2944,8 @@ der Abteilung
 Behinderung des
 Amtes für Soziales
 
-11	Geändert durch Art. 10 der V über die Entschädigung und den Spesenersatz bei Beistandschaften vom 11. Dezember 2012, nGS 48–47 (sGS 912.51).
-12	Eingefügt durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
+13	Geändert durch Art. 10 der V über die Entschädigung und den Spesenersatz bei Beistandschaften vom 11. Dezember 2012, nGS 48–47 (sGS 912.51).
+14	Eingefügt durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
 Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
 
 141.41
@@ -2948,7 +2963,7 @@ Umschreibung
 
 Grundlage
 
-DI.A.3413
+DI.A.3415
 
 Departement
 des Innern
@@ -2969,7 +2984,7 @@ der Abteilung
 Behinderung des
 Amtes für Soziales
 
-DI.A.3514
+DI.A.3516
 
 Departement
 des Innern
@@ -2986,6 +3001,34 @@ Sozialhilfegesetzes
 Leiterin oder Leiter
 des Amtes für
 Soziales
+
+DI.A.3617
+
+Departement
+des Innern
+
+Übertragung der
+Aufgaben betreffend
+Auskunft über die
+leiblichen Eltern,
+deren direkte Nach­kommen und das
+Kind (Herkunfts­
+suche) an spezialisierten Suchdienst
+
+Art. 268d Abs. 2
+und 3 des Schweizerischen Zivilgesetzbuches und
+Art. 4 der Einführungsverordnung
+zum Schweizerischen Zivilgesetzbuch
+
+Leiterin oder Leiter
+der Abteilung
+Familie und
+Sozialhilfe sowie
+Bereichsleiterin
+oder Bereichsleiter
+Adoptiv- und
+Pflegefamilien des
+Amtes für Soziales
 
 DI.B.01.01
 
@@ -3032,6 +3075,27 @@ des Amtes für
 Bürgerrecht und
 Zivilstand
 
+15	Eingefügt durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
+Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
+16	Eingefügt durch Art. 12 der V über gemischte Einrichtungen vom 11. Dezember 2012, nGS
+48–37 (sGS 381.11).
+17	Eingefügt durch X. Nachtrag vom 30. Oktober 2018, nGS 2019-002.
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
 DI.B.01.03
 
 Amt für
@@ -3058,26 +3122,6 @@ Zivilstandsverordnung)
 
 Sonderzivilstandsbeamtin oder
 Sonderzivilstandsbeamter der Abteilung Zivilstand
-
-13	Eingefügt durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
-Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
-14	Eingefügt durch Art. 12 der V über gemischte Einrichtungen vom 11. Dezember 2012, nGS
-48–37 (sGS 381.11).
-
-141.41
-Angelegenheit
-Nr.
-
-Zuständige
-Dienststelle
-
-Umschreibung
-
-Grundlage
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
 
 DI.B.01.04
 
@@ -3157,6 +3201,22 @@ Sachbearbeiterin
 oder
 Sachbearbeiter
 
+141.41
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Nr.
+
+Zuständige
+Dienststelle
+
+Umschreibung
+
+Grundlage
+
 DI.B.02.03
 
 Amtsnotariat
@@ -3176,22 +3236,7 @@ Sachbearbeiterin
 oder
 Sachbearbeiter
 
-141.41
-Angelegenheit
-Nr.
-
-Zuständige
-Dienststelle
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
-DI.B.03.0115
+DI.B.03.0118
 
 Amt für
 Soziales
@@ -3215,7 +3260,7 @@ beiterin oder
 Sachbearbeiter der
 IVSE-Verbindungsstelle
 
-DI.B.03.0215
+DI.B.03.0218
 
 Amt für
 Soziales
@@ -3279,7 +3324,24 @@ Abteilung Kinder
 und Jugend des
 Amtes für Soziales
 
-DI.B.03.0416
+18	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+DI.B.03.0419
 
 Amt für
 Soziales
@@ -3305,24 +3367,10 @@ der Abteilung
 Behinderung des
 Amtes für Soziales
 
-15	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-16	Geändert durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
-Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
+DI.B.03.0520
 
-141.41
-Angelegenheit
-Nr.
-
-Zuständige
-Dienststelle
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
+Amt für
+Soziales
 
 Schliessung von
 Betagten- und
@@ -3338,7 +3386,9 @@ Leiterin oder
 Leiter der
 Abteilung Alter
 
-DI.B.03.06 18 Amt für
+DI.B.03.0621
+
+Amt für
 Soziales
 
 Befristete Verfügung
@@ -3357,7 +3407,7 @@ Leiterin oder Leiter
 des Amtes für
 Soziales
 
-DI.B.03.0719
+DI.B.03.07 22
 
 Amt für
 Soziales
@@ -3382,7 +3432,30 @@ der Abteilung
 Familie und
 Sozialhilfe
 
-DI.B.0420
+19	Geändert durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
+Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
+20 Fassung gemäss II. Nachtrag vom 10. Januar 2012, nGS 47–1.
+21	Eingefügt durch Art. 12 der V über gemischte Einrichtungen vom 11. Dezember 2012, nGS
+48–37 (sGS 381.11).
+22	Eingefügt durch Art. 19 der V über die Aufnahme von Pflege- und Tagespflege­kindern vom
+4. Dezember 2012, nGS 48–46 (sGS 912.3).
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+DI.B.0423
 
 Grundbuchinspektorat
 
@@ -3400,13 +3473,13 @@ Bst. a des Bundesgesetzes über
 den Erwerb von
 Grundstücken
 durch Personen im
-Ausland (BewG)21;
+Ausland (BewG)24;
 Art. 6 Abs. 1 des Einführungs­gesetzes
 zum Bundesgesetz
 über den Erwerb
 von Grundstücken
 durch Personen im
-Ausland 22
+Ausland 25
 
 Juristische
 Mitarbeiterin
@@ -3414,37 +3487,7 @@ oder juristischer
 Mitarbeiter
 des Grundbuchinspektorats
 
-DI.B.03.0517
-
-Amt für
-Soziales
-
-17 Fassung gemäss II. Nachtrag vom 10. Januar 2012, nGS 47–1.
-18	Eingefügt durch Art. 12 der V über gemischte Einrichtungen vom 11. Dezember 2012, nGS
-48–37 (sGS 381.11).
-19	Eingefügt durch Art. 19 der V über die Aufnahme von Pflege- und Tagespflege­kindern vom
-4. Dezember 2012, nGS 48–46 (sGS 912.3).
-20 Eingefügt durch III. Nachtrag vom 11. Juni 2013, nGS 2013-001.
-21 SR 211.412.41.
-22 sGS 914.1.
-
-141.41
-
-Nr.
-
-Zuständige
-Dienststelle
-
-Angelegenheit
-Umschreibung
-
-Grundlage
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-DI.B.0523
+DI.B.0526
 
 …
 
@@ -3454,7 +3497,7 @@ DI.B.0523
 
 …
 
-DI.B.05.0124
+DI.B.05.0127
 
 Amt für Kultur
 
@@ -3471,7 +3514,7 @@ Leiterin oder Leiter
 der Abteilung
 Denkmalpflege
 
-DI.B.05.0224
+DI.B.05.0227
 
 Amt für Kultur
 
@@ -3490,7 +3533,7 @@ Leiterin oder Leiter
 der Abteilung
 Archäologie
 
-DI.B.05.0324
+DI.B.05.0327
 
 Amt für Kultur
 
@@ -3510,9 +3553,12 @@ Art. 10 Bst. d
 der Verordnung
 zum Planungsund Baugesetz
 
-23	Aufgehoben durch Abschnitt II der V über Kantonsbeiträge an unbewegliche Kulturgüter
+23 Eingefügt durch III. Nachtrag vom 11. Juni 2013, nGS 2013-001.
+24 SR 211.412.41.
+25 sGS 914.1.
+26	Aufgehoben durch Abschnitt II der V über Kantonsbeiträge an unbewegliche Kulturgüter
 vom 19. Juni 2018, nGS 2018-052.
-24	Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
+27	Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
 
 141.41
 Anhang
