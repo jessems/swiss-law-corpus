@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.311"
 title: "Verordnung über die wirkungsorientierte Steuerung von Aufgaben und Finanzen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/6216/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/6218/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1641"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die wirkungsorientierte Steuerung von Aufgaben und
 Finanzen (VAF)
-Vom 5. Dezember 2012 (Stand 1. Januar 2018)
+Vom 5. Dezember 2012 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 36 Abs. 2, 42 Abs. 2, 44 und 45 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012 1), die
@@ -60,16 +60,16 @@ Das Departement Finanzen und Ressourcen (DFR) erlässt den Kontenplan inklusive 
 2.2. Interne Verrechnungen
 § 3
 Grundsätze
+1
 Der interne Leistungsbezug und Verrechnungen ohne Leistungsbezug zwischen
 Aufgabenbereichen oder zwischen der ordentlichen Rechnung und einer Spezialfinanzierung werden mit internen Verrechnungen erfasst.
 2
 Die intern zu verrechnenden Leistungen sind in Anhang 3 festgelegt.
 3
 Alle internen Verrechnungen werden in der Erfolgsrechnung geführt.
-1
-
 § 4
 Leistungsvereinbarungen
+1
 Der Leistungsbezug ist jährlich mit allen nötigen Angaben, insbesondere Preis,
 Menge und Qualität, schriftlich zu vereinbaren, wenn die Berechnungsgrundlagen
 nicht in einer mehrjährigen Leistungsvereinbarung festgelegt sind. Für die Erstellung der Leistungsvereinbarung ist der Leistungserbringer verantwortlich.
@@ -79,8 +79,6 @@ mehrjährigen Leistungsvereinbarungen zwischen den beteiligten Aufgabenbereichen
 oder durch den Regierungsrat festzulegen.
 3
 Jährliche und mehrjährige Leistungsvereinbarungen sind dem DFR anzuzeigen.
-1
-
 § 5
 Bewertung der Leistungen
 1
@@ -102,6 +100,7 @@ usw.) wird in der Regel ein Zuschlag von 25 % auf dem Bruttolohn inklusive Arbei
 2.3. Kosten- und Leistungsrechnung
 § 6
 Grundsätze
+1
 Die Kosten- und Leistungsrechnung dient der Zuordnung der Finanzen zu den
 Leistungsgruppen innerhalb eines Aufgabenbereichs und liefert mit der Kostenträgerrechnung die Grundlagen insbesondere für die Bewertung der internen Verrechnungen gegenüber Spezialfinanzierungen und die Bewertung von Kausalabgaben.
 2
@@ -109,17 +108,15 @@ Die Kosten und Erlöse sind in der Regel direkt einer Leistungsgruppe zuzuordnen
 3
 Ist die Bewertung von Leistungen mit der Kosten- und Leistungsrechnung nicht
 zweckmässig, können vereinfachte Bewertungssysteme mit pauschalierten Stundenansätzen eingesetzt werden.
-1
-
 § 7
 Kostenstellen und Kostenträger
+1
 Jeder Aufgabenbereich mit Globalbudget führt mindestens eine Kostenstelle.
 2
 Kostenträger sind die Leistungen und Vorhaben des Aufgabenbereichs.
-1
-
 § 8
 Kostenstufen
+1
 Die Kosten sind gemäss den nachfolgenden 4 Stufen auszuweisen:
 a)
 Kostenstufe 1: sämtliche der Leistung oder dem Vorhaben direkt zugewiesene
@@ -133,13 +130,13 @@ d)
 Kostenstufe 4: kalkulatorische Kosten, insbesondere Abschreibungen, Mietkosten, Zinsen und Querschnittsleistungen.
 2
 Die Kosten des Regierungsrats sowie des Grossen Rats sind nicht in die Kostenstufen einzubeziehen.
-1
 
 3
 
 612.311
 § 9
 Umsetzung
+1
 Die zuständigen Instanzen legen für die von ihnen gesteuerten Leistungen und
 Vorhaben die massgebenden Bezugsgrössen für die Leistungsverrechnung, die Umlage und die Abrechnung von Aufwand und Ertrag auf die Kostenträger fest und
 überprüfen diese regelmässig.
@@ -149,11 +146,11 @@ Umlageschlüssel oder eine Abrechnungsvorschrift zur Anwendung.
 3
 Leistungsverrechnungen, Umlagen und Abrechnungen werden nur innerhalb eines
 Aufgabenbereichs innerhalb derselben Steuergrösse vorgenommen.
-1
 
 2.4. Organisation des Rechnungswesens
 § 10
 Grundsätze
+1
 Die zuständige Instanz führt das Rechnungswesen in ihren Aufgabenbereichen. Sie
 bestimmt die zentrale Stelle für das Rechnungswesen.
 2
@@ -164,8 +161,6 @@ Rechnungswesen einem Departement oder der Staatskanzlei übertragen.
 Das DFR ist verantwortlich für die Aufsicht über die fachliche Führung sowie die
 Weiterentwicklung des kantonalen Rechnungswesens inklusive der dazugehörigen
 zentralen technischen Systeme.
-1
-
 § 11
 Zuständigkeit des DFR
 1
@@ -178,16 +173,16 @@ Vorgaben für die Führung der Kosten- und Leistungsrechnung inklusive Berechnun
 c)
 Liquiditätsbewirtschaftung und die Vornahme des Zahlungsverkehrs mit den
 Finanzinstituten,
+d)
+Herausgabe von Handbüchern zur Rechnungslegung und zum Rechnungswesen inklusive der Überwachung deren Anwendung,
 
 4
 
 612.311
-d)
 e)
 f)
 g)
 
-Herausgabe von Handbüchern zur Rechnungslegung und zum Rechnungswesen inklusive der Überwachung deren Anwendung,
 Koordination und Unterstützung der zuständigen Instanzen in den Bereichen
 Rechnungslegung und Rechnungswesen,
 Eröffnung von Post- und Bankkonten der Bilanz sowie Verfügung über diese
@@ -239,15 +234,16 @@ Bei der Spezialfinanzierung Strassenrechnung werden Vergaben und Ausgaben
 Die bei Vergaben und Ausgaben abzuschliessenden Verträge werden von den für
 die Vergabe beziehungsweise die Ausgabe zuständigen Stellen unterzeichnet. Die
 Verträge sind von mindestens zwei Personen zu unterschreiben. *
-
+§ 14
+Anweisungen
+1
+Eine Anweisung stellt den Auftrag für eine Buchung zu Lasten oder zu Gunsten
+eines Kontos der Erfolgsrechnung, der Investitionsrechnung oder der Bilanz dar.
 5
 
 612.311
-§ 14
-Anweisungen
-Eine Anweisung stellt den Auftrag für eine Buchung zu Lasten oder zu Gunsten
-eines Kontos der Erfolgsrechnung, der Investitionsrechnung oder der Bilanz dar.
 2
+
 Mit dem Visum für die materielle Prüfung wird die Richtigkeit der Buchung bestätigt bezüglich:
 a)
 Lieferung der Güter und Erbringung der Dienstleistungen,
@@ -272,18 +268,16 @@ Liegen alle drei Visen vor, löst die gemäss § 10 Abs. 1 bezeichnete zentrale 
 die Anweisung aus.
 7
 Die zuständigen Instanzen bestimmen die Anweisungsberechtigten.
-1
 
 3. Steuerung
 § 15
 Entwicklungsleitbild
+1
 Die Staatskanzlei erarbeitet in Zusammenarbeit mit den Departementen das Entwicklungsleitbild und unterbreitet es dem Regierungsrat. Sie erarbeitet durch ein
 Umfeldmonitoring die Grundlagen für die langfristige Planung.
 2
 Sie unterstützt die Departemente bei der Umsetzung des Entwicklungsleitbilds in
 den übrigen Planungsinstrumenten.
-1
-
 § 16
 Vollzug der Aufgabenbereiche des Regierungsrats
 1
@@ -298,6 +292,7 @@ Er legt im Rahmen der Erarbeitung des Aufgaben- und Finanzplans die Leistungsgru
 612.311
 § 17
 Erarbeitung des Aufgaben- und Finanzplans und des Jahresberichts
+1
 Das DFR und die Staatskanzlei erarbeiten zusammen mit den Departementen den
 Aufgaben- und Finanzplan, die Anträge für Nachtrags- und Zusatzkredite sowie den
 Jahresbericht mit Jahresrechnung. Massgebend für den Aufgaben- und Finanzplan
@@ -306,8 +301,6 @@ sind dabei die jährlich vom Regierungsrat erlassenen Planungsvorgaben zu den Au
 In den Aufgabenbereichen, die nicht im Zuständigkeitsbereich des Regierungsrats
 liegen, beschränkt sich die Zusammenarbeit mit dem DFR und der Staatskanzlei auf
 die formelle sowie zeitliche Koordination der Vorlagen.
-1
-
 § 18
 Budgetübertragungen
 1
@@ -330,6 +323,7 @@ erfolgt nach der Staffelmethode. Hierzu wird der Restkredit jährlich um die im 
 In Ausnahmefällen können nach Rücksprache mit dem DFR auch andere Anpassungsklauseln für Verpflichtungskredite beantragt werden.
 § 20
 Mehrfachzuständigkeiten
+1
 Ein Verpflichtungskredit für ein Vorhaben, an dem mehrere Aufgabenbereiche
 beteiligt respektive davon betroffen sind, wird in der Regel im Aufgabenbereich mit
 dem primären Bedürfnis geführt.
@@ -340,7 +334,6 @@ oder Instanzen sind schriftlich festzulegen und dem DFR zur Kenntnis zu bringen.
 3
 Im Aufgabenbereich Immobilien stellt das Bedürfnisdepartement in der Regel
 Antrag für einen Verpflichtungskredit.
-1
 
 7
 
@@ -357,6 +350,7 @@ Führung von Verpflichtungskrediten.
 5. Vermögen und Finanzverbindlichkeiten
 § 22
 Flüssige Mittel, Finanzanlagen und Finanzverbindlichkeiten
+1
 Das DFR verwaltet die flüssigen Mittel, die Finanzanlagen und die Finanzverbindlichkeiten.
 2
 Es entscheidet über die Verwaltung der flüssigen Mittel und der Finanzanlagen im
@@ -368,8 +362,6 @@ Dabei sind die Beschlüsse des Grossen Rats zur Höherverschuldung zu berücksic
 DFR über die Aufnahme von langfristigen Finanzverbindlichkeiten.
 4
 Das DFR entscheidet über die Beschaffung von kurzfristigen Finanzverbindlichkeiten im Rahmen der Liquiditätsplanung aufgrund der vom Regierungsrat beschlossenen Weisung über die Tresorerie.
-1
-
 § 23
 Wertpapiere, Darlehen und Beteiligungen
 1
@@ -381,12 +373,12 @@ Darlehensverträge, Schuldbriefe und Beteiligungspapiere müssen dem DFR zur
 Aufbewahrung übergeben werden.
 § 24
 Guthaben
+1
 Die zuständigen Instanzen stellen die rechtzeitige Rechnungsstellung und die
 Überwachung der in Rechnung gestellten Forderungen sicher. Besondere Regelungen bleiben vorbehalten.
 2
 Zur gemeinsamen Erfüllung dieser Aufgaben können Kompetenzzentren gebildet
 werden.
-1
 
 8
 
@@ -413,6 +405,7 @@ Die zuständigen Instanzen dürfen bis zu einem Streitwert von Fr. 250'000.– P
 In allen übrigen Fällen entscheidet die beauftragte Instanz.
 § 26
 Inventare
+1
 Inventare geben Auskunft über Vermögenswerte mit einer mehrjährigen Nutzungsdauer und über mehrjährige Vertragsverhältnisse.
 2
 Inventarisiert werden Vermögenswerte mit einem Anschaffungswert von über
@@ -423,18 +416,16 @@ Die Inventur mit der Bestandesaufnahme ist mindestens einmal jährlich durchzuf�
 4
 Der Regierungsrat erlässt Weisungen zur Inventarführung und Bilanzierung von
 Vorräten.
-1
 
 6. Spezialfinanzierungen, Fonds, Legate, Stiftungen
 § 27
 Grundsätze
+1
 Die Fonds, Legate und Stiftungen gemäss § 32 DAF werden in der Bilanz ausgewiesen.
 2
 Im Jahresbericht mit Jahresrechnung wird deren Jahresendbestand sowie die Veränderungen zum Vorjahr ausgewiesen.
 3
 Stiftungen sind dann aufzuführen, wenn deren gesamtes Vermögen in den Finanzanlagen des Kantons geführt wird.
-1
-
 1)
 
 SAR 271.200
@@ -444,6 +435,7 @@ SAR 271.200
 612.311
 § 28
 Erträge und Verwaltungskosten
+1
 Spezialfinanzierungen werden weder verzinst noch mit Verwaltungskosten belastet. Besondere Regelungen bleiben vorbehalten.
 2
 Erträge und Wertänderungen bei Fonds, Legaten und Stiftungen mit separater
@@ -455,8 +447,6 @@ Die Fonds, Legate und Stiftungen werden in der Regel mit Verwaltungskosten
 belastet.
 4
 Bei Stiftungen kann das DFR für die Verzinsung und die Verwaltungskosten besondere Regelungen treffen.
-1
-
 § 29
 Annahme von Zuwendungen
 1
@@ -498,6 +488,7 @@ vor der Projektgenehmigung und der Zusicherung des Kantonsbeitrags.
 7. Führungsunterstützung
 § 32
 Grundsatz und Zuständigkeiten
+1
 Die Departemente und die Staatskanzlei stellen das Aufgaben- und Finanzcontrolling in ihren Aufgabenbereichen und Leistungsgruppen sicher; sie halten sich hierbei
 inhaltlich an die Vorgaben des Regierungsrats, technisch an die des DFR beziehungsweise der Staatskanzlei. Sie bezeichnen Ansprechpersonen für das Controlling.
 2
@@ -521,10 +512,9 @@ Vorgaben zu einem stufengerechten Wirkungscontrolling in Zusammenarbeit
 mit dem DFR,
 c)
 Vorgaben zum Chancen- und Risikomanagement.
-1
-
 § 33
 Mitberichtsverfahren
+1
 Die Departemente und die Staatskanzlei führen bei Geschäften mit Auswirkungen
 auf den Staatshaushalt vor der Beschlussfassung durch den Regierungsrat mit dem
 DFR das Mitberichtsverfahren durch.
@@ -536,13 +526,13 @@ Fr. 20'000.– beantragt werden, wird das Mitberichtsverfahren mit dem DFR durch
 4
 Bei Geschäften von strategischer Bedeutung ist das Mitberichtsverfahren auch mit
 der Staatskanzlei durchzuführen; diese überprüft die Übereinstimmung des Geschäfts mit den verabschiedeten Planungsgrundlagen (Entwicklungsleitbild, Aufgaben- und Finanzplan sowie Planungsberichte).
-1
 
 11
 
 612.311
 § 34
 Risiko-Minimierung und internes Kontrollsystem (IKS)
+1
 Der Risiko-Minimierung dient ein wirksames und vorausschauendes Chancen- und
 Risikomanagement. Dieses soll mögliche künftige Ereignisse und Entwicklungen
 sowie deren finanzielle und nichtfinanzielle Auswirkungen auf die Erreichung der
@@ -558,8 +548,6 @@ sowie Fehler und Unregelmässigkeiten verhindern.
 4
 Der Regierungsrat kann Weisungen zur Risikominimierung sowie zum internen
 Kontrollsystem erlassen.
-1
-
 § 35
 Technische Führungssysteme
 1
@@ -594,9 +582,8 @@ Die Bestimmungen zu den Verpflichtungskrediten des neuen Rechts über die wirkun
 
 § 37
 Inkrafttreten
-Diese Verordnung tritt am 1. August 2013 in Kraft.
-
 1
+Diese Verordnung tritt am 1. August 2013 in Kraft.
 
 Aarau, 5. Dezember 2012
 
@@ -636,7 +623,10 @@ Anhang 02
 22.06.2016
 02.11.2016
 17.05.2017
+28.06.2017
+28.06.2017
 17.01.2018
+23.01.2019
 
 01.01.2015
 01.01.2015
@@ -652,6 +642,9 @@ Anhang 02
 01.01.2017
 01.01.2017
 01.01.2018
+01.01.2018
+01.01.2018
+01.01.2019
 
 Anhang 03
 Anhang 03
@@ -664,6 +657,9 @@ Anhang 03
 Anhang 01
 Anhang 02
 Anhang 03
+Anhang 03
+Anhang 03
+Anhang 02
 Anhang 03
 Anhang 03
 Anhang 03
@@ -688,6 +684,9 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2014/1-2
@@ -705,7 +704,10 @@ AGS 2016/6-4
 AGS 2016/6-4
 AGS 2016/7-39
 AGS 2017/5-31
+AGS 2018/1-1
+AGS 2018/1-1
 AGS 2018/1-11
+AGS 2019/1-07
 
 612.311
 
@@ -741,6 +743,9 @@ Inkrafttreten
 01.01.2015
 
 Anhang 02
+Anhang 02
+Anhang 03
+Anhang 03
 Anhang 03
 Anhang 03
 Anhang 03
@@ -750,15 +755,19 @@ Anhang 03
 Anhang 03
 
 22.06.2016
+28.06.2017
 02.07.2014
 17.12.2014
 03.08.2015
 22.06.2016
 02.11.2016
 17.05.2017
+28.06.2017
 17.01.2018
+23.01.2019
 
 01.01.2017
+01.01.2018
 01.01.2015
 01.01.2015
 01.01.2016
@@ -766,6 +775,8 @@ Anhang 03
 01.01.2017
 01.01.2017
 01.01.2018
+01.01.2018
+01.01.2019
 
 Änderung
 Titel geändert
@@ -785,6 +796,9 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2015/6-11
@@ -796,13 +810,16 @@ AGS 2014/1-2
 AGS 2016/6-4
 AGS 2014/5-4
 AGS 2016/6-4
+AGS 2018/1-1
 AGS 2014/5-4
 AGS 2015/1-5
 AGS 2015/6-11
 AGS 2016/6-4
 AGS 2016/7-39
 AGS 2017/5-31
+AGS 2018/1-1
 AGS 2018/1-11
+AGS 2019/1-07
 
 15
 
@@ -1385,7 +1402,7 @@ Rechnung
 7
 
 612.311
-Anhang 3 1 (Stand 1. Januar 2018)
+Anhang 3 1 (Stand 1. Januar 2019)
 Liste der intern verrechneten Leistungen (§ 3 Abs. 2 VAF)
 
 1
@@ -1444,6 +1461,17 @@ Arbeitslosenkasse
 DVI;
 AWA Amtsleitung
 
+Verrechnung Dienstleistungen
+
+DVI;
+AWA Öffentliche
+Arbeitslosenkasse
+
+DFR;
+Finanzen
+
+Versicherungsprämien
+
 DVI;
 AWA Industrie- und
 Gewerbeaufsicht
@@ -1453,17 +1481,6 @@ Verrechnung Dienstleistungen
 AWA Vollzug
 Arbeitslosenversicherungsgesetz
 (AVIG)
-
-DVI;
-AWA Industrie- und
-Gewerbeaufsicht
-
-DVI;
-AWA Amtsleitung
-
-Verrechnung Dienstleistungen
-
-Verrechnung Dienstleistungen
 
 Verrechnung Dienstleistungen
 
@@ -1478,23 +1495,44 @@ Leistungsbezüger
 Leistungserbringer Leistung
 
 DVI;
+AWA Industrie- und
+Gewerbeaufsicht
+
+DVI;
+AWA Amtsleitung
+
+Verrechnung Dienstleistungen
+
+DVI;
 Amt für Migration
 und Integration
 
 DGS;
 Sozialdienst
 
+Case Management Integration
+und Elternberatung
+
 DVI;
 Amt für Migration
 und Integration
 
 BKS;
+Berufsbildung und
+Mittelschulen
+
 Integrationskurs
 Grundkompetenzen 1
-Berufsbildung und
-Mittelschulen; Kant.
-Schule für
-Berufsbildung (KSB)
+
+DVI;
+AWA Amt für
+Wirtschaft und
+Arbeit
+
+DFR;
+Finanzen
+
+Versicherungsprämien
 
 DVI;
 AWA Amt für
@@ -1518,6 +1556,15 @@ Raumaufwand im Bereich der
 Umsetzung des Arbeitslosenversicherungsgesetz
 
 DVI;
+Register und
+Personenstand
+
+BVU;
+Raumentwicklung
+
+Projektstelle ÖREB-Kataster
+
+DVI;
 Strassenverkehrsamt
 
 BVU;
@@ -1527,13 +1574,15 @@ Verrechnung Nettoertrag der
 Verkehrssteuern an Strassenrechnung
 
 BKS;
-Hochschulen
+Hochschulen und
+Sport
 
 BKS;
-Hochschulen
+Hochschulen und
+Sport
 
 Verrechnung Aufwand an
-Swisslos-Fonds
+Swisslos-Sportfonds
 
 BKS;
 Hochschulen und
@@ -1553,6 +1602,13 @@ Informatik Aargau
 IT-Leistungen Applikation
 ALSA (Administration
 Lehrpersonen)
+
+2
+
+612.311
+Leistungsbezüger
+
+Leistungserbringer Leistung
 
 BKS;
 Berufsbildung und
@@ -1574,23 +1630,13 @@ Immobilien Aargau
 Verwaltung und Bewirtschaftung Sportanlage Telli
 
 BKS;
-Sonderschulung,
-Heime und Werkstätten
+Berufsbildung und
+Mittelschulen
 
-DFR,
-Statistik Aargau
-
-Spezialauswertungen sozialmedizinische Institutionen
-(SOMED)
-
-2
-
-Case Management Integration
-
-612.311
-Leistungsbezüger
-
-Leistungserbringer Leistung
+DFR;
+Grundbildung Landwirtschaft,
+Landwirtschaftliches Hauswirtschaft und Ernährung
+Zentrum Liebegg
 
 DFR;
 Immobilien Aargau
@@ -1599,9 +1645,14 @@ BKS;
 Berufsbildung und
 Mittelschulen
 
-Verrechnung Bewirtschaftung
-Parkanlage Kantonsschule
-Wettingen
+DFR;
+Immobilien Aargau
+
+DGS;
+Hauswartung Zeughaus 1
+Militär und
+(Rohrerstrasse 7)
+Bevölkerungsschutz
 
 DFR;
 Immobilien Aargau
@@ -1690,6 +1741,23 @@ Informatik Aargau
 
 Servicelösung Veranlagung
 
+Verrechnung Bewirtschaftung
+Parkanlage Kantonsschule
+Wettingen
+
+3
+
+612.311
+Leistungsbezüger
+
+Leistungserbringer Leistung
+
+DFR;
+Steueramt
+
+DFR;
+Steueramt
+
 DFR;
 Steueramt
 
@@ -1708,11 +1776,41 @@ Finanzausgleich mit Finanzausgleich juristische
 den Gemeinden
 Personen
 
+DFR;
+Landwirtschaft
+Aargau
+
+BVU;
+Landschaft und
+Gewässer
+
+Verrechnung Anteil externe
+Dienstleistungen LANAG
+
+DGS;
+Generalsekretariat
+
+BKS;
+Generalsekretariat
+
+Verrechnung zentraler Einkauf
+Kopierpapier
+
+DGS;
+Sozialdienst
+
+DVI;
+Amt für Migration
+und Integration
+
+Verwaltungskostenpauschale
+Asyl
+
 DGS;
 Sozialdienst
 
 BVU;
-Verkehrsinfrastruktur
+Tiefbau
 
 Nutzung A-3 Werkhof Frick;
 Mietzins und Nebenkosten
@@ -1725,12 +1823,6 @@ Asylwesen
 
 Verrechnung öffentliche Sozialhilfe (OSH) an anerkannte
 Flüchtlinge (Ausweis B)
-3
-
-612.311
-Leistungsbezüger
-
-Leistungserbringer Leistung
 
 DGS;
 Sozialdienst
@@ -1740,14 +1832,7 @@ AWA Vollzug
 Arbeitslosenversicherungsgesetz
 (AVIG)
 
-DGS;
-Sozialdienst
-
-DGS;
-Verrechnung Nebenkosten
-Raummiete
-Militär und
-Bevölkerungsschutz
+Kostenanteil iiz aargau
 
 DGS;
 Sozialdienst
@@ -1787,20 +1872,21 @@ DGS;
 Gesundheit
 
 DGS;
-Generalsekretariat
-
-Verrechnung IT-Kosten
-Clearingstelle
-
-DGS;
-Gesundheit
-
-DGS;
 Gesundheit
 
 Vollzugsaufwand
 Spezialfinanzierung
 Ausbildungsverpflichtung
+
+4
+
+Personalaufwand Betrieb
+Steuerapplikation
+
+612.311
+Leistungsbezüger
+
+Leistungserbringer Leistung
 
 DGS
 Verbraucherschutz
@@ -1814,14 +1900,20 @@ Tierseuchen
 
 DGS;
 DVI;
-Kantonspolizei
 Militär und
+Kantonspolizei
 Bevölkerungsschutz
-
-Kostenanteil iiz aargau
 
 Kantonale Notrufzentrale
 (KNZ)
+
+DGS;
+DGS;
+Militär und
+Gesundheit
+Bevölkerungsschutz
+
+Alarmierung Care-Team
 
 DGS;
 DGS;
@@ -1832,35 +1924,39 @@ Spezialfinanzierung
 Bevölkerungsschutz Bevölkerungsschutz Zivilschutz Schutzraumbauten
 DGS;
 DVI;
-Kantonspolizei
 Militär und
+Kantonspolizei
 Bevölkerungsschutz
 
 Verrechnung PolycomBetriebskosten/Geräte
 
 DGS;
 DFR;
-Finanzen
 Militär und
+Finanzen
 Bevölkerungsschutz
 
 Verrechnung Zinsertrag
 Ersatzbeiträge ZivilschutzSchutzraumbauten
 
-4
-
-612.311
-Leistungsbezüger
-
-Leistungserbringer Leistung
-
 DGS;
 DVI;
-Kantonspolizei
-Zivilschutzausbildungszentrum
+ZivilschutzKantonspolizei
+ausbildungszentrum
 Eiken
 
 Verrechnung PolycomBetriebskosten/Geräte
+
+BVU;
+Energie
+
+DFR;
+Finanzen
+
+Nettoertrag aus Stromhandel
+Kraftwerk RhyburgSchwörstadt zu Gunsten
+Spezialfinanzierung
+Sonderlasten
 
 BVU;
 Landschaft und
@@ -1893,6 +1989,22 @@ Aargau
 Bewirtschaftungsverträge,
 Auszahlung durch
 Landwirtschaft Aargau
+
+5
+
+612.311
+Leistungsbezüger
+
+Leistungserbringer Leistung
+
+BVU;
+Raumentwicklung
+
+BVU;
+Generalsekretariat
+
+Verrechnung
+eMehrwertabgabe
 
 BVU;
 Raumentwicklung
@@ -1980,13 +2092,6 @@ Immobilien Aargau
 Miete Verwaltungsgebäude
 Buchenhof
 
-5
-
-612.311
-Leistungsbezüger
-
-Leistungserbringer Leistung
-
 BVU;
 Tiefbau
 
@@ -2018,6 +2123,23 @@ BVU;
 Tiefbau
 
 BVU;
+Raumentwicklung
+
+Verrechnung Projekt
+Agglomerationsprogramm
+Verkehr und Siedlung
+
+6
+
+612.311
+Leistungsbezüger
+
+Leistungserbringer Leistung
+
+BVU;
+Tiefbau
+
+BVU;
 Verkehr
 
 Dienstleistungen Verkehrsplanung, externe Studien und
@@ -2031,6 +2153,16 @@ Verkehr
 
 Ein Viertel der Kantonsanteile
 am Ertrag LSVA z. G. Spezialfinanzierung öV-Infrastruktur
+
+BVU;
+Tiefbau
+
+BVU;
+Wald
+
+Verrechnung Grünpflege und
+Unterhaltsarbeiten
+Kantonsstrassen
 
 BVU;
 Tiefbau
@@ -2061,6 +2193,25 @@ Einlage aus allgemeinen
 Staatsmitteln z. G. Spezialfinanzierung öV-Infrastruktur
 
 BVU;
+Verkehr
+
+BVU;
+Tiefbau
+
+Amortisation Darlehen
+Spezialfinanzierung
+Strassenrechnung
+
+BVU;
+Verkehr
+
+DFR;
+Finanzen
+
+Zinsaufwand Verschuldung
+Spezialfinanzierung öVInfrastruktur
+
+BVU;
 Umwelt
 
 DVI;
@@ -2087,18 +2238,7 @@ Staatsanwaltschaft
 
 Verrechnung Anklagegebühr
 
-Zuständige
-Instanzen gemäss
-§ 1 VAF
-
-DFR;
-Personal und
-Organisation
-
-Annullationsgebühren
-Kursbesuche P+O
-
-6
+7
 
 612.311
 Leistungsbezüger
@@ -2110,9 +2250,20 @@ Instanzen gemäss
 § 1 VAF
 
 DFR;
+Personal und
+Organisation
+
+Annullationsgebühren
+Kursbesuche P+O
+
+Zuständige
+Instanzen gemäss
+§ 1 VAF
+
+DFR;
 Informatik Aargau
 
 Annullationsgebühren
 Kursbesuche IT AG
 
-7
+8
