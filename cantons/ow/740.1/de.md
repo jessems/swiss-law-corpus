@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "740.1"
 title: "Gesetz über den Wasserbau und die Wassernutzung"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/67781/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/236869/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13211"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 740.1
 Gesetz
 über den Wasserbau und die Wassernutzung
-(Wasserbaugesetz)
-vom 31. Mai 2001 (Stand 1. Juni 2017)
+(Wasserbaugesetz, WBG)
+vom 31. Mai 2001 (Stand 1. Januar 2019)
 Der Kantonsrat des Kantons Obwalden,
 in Ausführung von Artikel 2 und Artikel 12 Absatz 2 des Bundesgesetzes
 über den Wasserbau vom 21. Juni 19911), des Bundesgesetzes über die
@@ -305,7 +305,7 @@ Anforderungen und anwendbares Recht
 
 1
 
-Die Anforderungen an den Wasserbau und den Gewässerunterhalt richten sich nach der Bundesgesetzgebung über den Wasserbau 6) und über
+Die Anforderungen an den Wasserbau und den Gewässerunterhalt richten sich nach der Bundesgesetzgebung über den Wasserbau6) und über
 den Schutz der Gewässer7). Im Übrigen ist im Umgang mit dem Gewässer
 und seiner Umgebung darauf zu achten, dass nach Möglichkeit:
 a.
@@ -345,7 +345,7 @@ SR 814.2
 3
 
 Ist der Wasserbau Nebensache eines Vorhabens nach einem anderen
-Gesetz, wie namentlich des Waldgesetzes 8), so richtet sich das ganze
+Gesetz, wie namentlich des Waldgesetzes8), so richtet sich das ganze
 Vorhaben nach dem betreffenden Gesetz; das nach diesem Gesetz zuständige Departement ist dazu anzuhören.
 Art. 13
 
@@ -385,8 +385,8 @@ Trägerschaft des Wasserbaus und des Gewässerunterhalts
 
 1
 
-Für den Wasserbau und den Gewässerunterhalt sind unter Vorbehalt der
-nachfolgenden Bestimmungen zuständig:
+Für den Wasserbau und den Gewässerunterhalt sind unter Vorbehalt
+der nachfolgenden Bestimmungen zuständig:
 a.
 beim Sarner-, Alpnacher- und Lungerersee der Kanton;
 b.
@@ -463,8 +463,8 @@ Art. 21 Waldgesetz (SR 921.0) und Art. 41 Forstverordnung (GDB 930.11)
 2
 
 Die Kosten der übrigen Wasserbaumassnahmen werden von der
-Gemeinde und allenfalls den im Perimetergebiet liegenden Grundeigentümern und Grundeigentümerinnen bzw. der betreffenden Wuhrgenossenschaft getragen. Vorbehalten bleiben die Wasserbaupflichten, die sich aus
-einer Konzession oder einem anderen Rechtsverhältnis ergeben. *
+Gemeinde und allenfalls den im Perimetergebiet liegenden Grundeigentümern und Grundeigentümerinnen bzw. der betreffenden Wuhrgenossenschaft getragen. Vorbehalten bleiben die Wasserbaupflichten, die sich
+aus einer Konzession oder einem anderen Rechtsverhältnis ergeben. *
 3
 
 …*
@@ -477,13 +477,12 @@ c. Gewässerunterhalt
 
 Die Kosten des ordentlichen Gewässerunterhalts trägt das für den
 Wasserbau und den Gewässerunterhalt zuständige Gemeinwesen, soweit
-diese nicht von anderen Organisationen, wie Wuhrgenossenschaften, Inhabern und Inhaberinnen von Wassernutzungsrechten oder privatrechtlich
-Pflichtigen getragen werden.
+diese nicht von anderen Organisationen, wie Wuhrgenossenschaften, Inhabern und Inhaberinnen von Wassernutzungsrechten oder privatrechtlich Pflichtigen getragen werden.
 2
 
 Soweit Bauten und Anlagen, wie Gebäude, Brücken oder Uferwege, direkt auf Ufermauern abgestützt sind, trägt der betreffende Eigentümer
-oder die Eigentümerin bzw. der oder die Interessierte den Gewässerunterhalt in diesem Bereich allein. Dies gilt auch bei Seeuferverbauungen, die
-vorwiegend den Interessen des Ufereigentümers oder der Ufereigentümerin dienen.
+oder die Eigentümerin bzw. der oder die Interessierte den Gewässerunterhalt in diesem Bereich allein. Dies gilt auch bei Seeuferverbauungen,
+die vorwiegend den Interessen des Ufereigentümers oder der Ufereigentümerin dienen.
 3
 
 Die Kosten des einfachen Gewässerunterhalts tragen die Anstösser und
@@ -534,7 +533,7 @@ Besteht zwischen mehreren Gebieten im Hinblick auf die Notwendigkeit
 von Schutzmassnahmen ein sachlicher Zusammenhang, so kann der Perimeter über alle diese Gebiete gezogen werden.
 4
 
-Die Beiträge werden von den Trägern des Wasserbaus und des Gewäs serunterhalts bzw. der betreffenden Wuhrgenossenschaft festgelegt und
+Die Beiträge werden von den Trägern des Wasserbaus und des Gewässerunterhalts bzw. der betreffenden Wuhrgenossenschaft festgelegt und
 erhoben.
 Art. 22
 
@@ -556,6 +555,30 @@ ausgeschieden werden.
 10
 
 740.1
+Art. 23a *
+
+Beiträge der Versicherungsgesellschaften
+
+1
+
+Die Versicherungsgesellschaften leisten einen jährlichen Beitrag an den
+Kanton nach Massgabe der Versicherungssumme. Die Versicherungssumme ergibt sich aus den im Kanton auf Ende des vorhergehenden
+Jahres abgeschlossenen Versicherungen von Gebäuden und Fahrhabe
+gegen Feuer- und Elementarschäden.
+2
+
+Die Versicherungsgesellschaften haben:
+a.
+die Gesamthöhe der Versicherungssumme unentgeltlich und unaufgefordert dem Kanton zu melden;
+b.
+ihre Beiträge bis Ende des ersten Quartals dem Kanton zu überweisen.
+3
+
+Der Regierungsrat legt den Beitragssatz und die Mindestleistung fest.
+
+4
+
+Die Beiträge sind zweckgebunden für die integrale Abwehr von Naturgefahren als Zusatzfinanzierung zu verwenden.
 Art. 24
 
 Liegenschaftssteuer
@@ -585,6 +608,9 @@ a. Kostentragung
 Der Wasserbau und der Unterhalt an den privaten Gewässern obliegt
 den Eigentümern und Eigentümerinnen. Sie haben hiefür die Kosten zu
 tragen; vorbehalten bleiben besondere Rechtsverhältnisse.
+11
+
+740.1
 2
 
 Streitigkeiten entscheidet das Zivilgericht.
@@ -597,10 +623,6 @@ b. Bewilligungsverfahren
 
 Wasserbauvorhaben bedürfen einer Bewilligung durch das zuständige
 Departement; vorbehalten bleiben das Baubewilligungsverfahren und Bewilligungen nach anderen Erlassen. Es gelten sachgemäss die Verfahrensvorschriften für öffentliche Gewässer.
-
-11
-
-740.1
 3. Nutzung der Gewässer
 3.1. Inanspruchnahme von Gewässern und Materialentnahmen
 3.1.1. Öffentliche Gewässer
@@ -611,7 +633,7 @@ a. Bauten und Anlagen
 1
 
 Die Inanspruchnahme eines öffentlichen Gewässers durch Bauten und
-Anlagen aller Art sowie jede Änderung einer bestehenden Baute oder An lage bedürfen einer Bewilligung des Kantons. Das Gleiche gilt für die Verlegung eines Gewässers oder die Ableitung des Wassers. Bewilligungen
+Anlagen aller Art sowie jede Änderung einer bestehenden Baute oder Anlage bedürfen einer Bewilligung des Kantons. Das Gleiche gilt für die Verlegung eines Gewässers oder die Ableitung des Wassers. Bewilligungen
 nach anderen Erlassen bleiben vorbehalten.
 2
 
@@ -625,13 +647,15 @@ Die Bewilligung kann erteilt werden, wenn die Inanspruchnahme am vorgesehenen St
 überwiegen. Sie kann befristet und mit Auflagen und Bedingungen verbunden werden. Der Kantonsrat regelt die Einzelheiten, insbesondere für
 Bauten und Anlagen der Schifffahrt und das Verfahren durch Verordnung.
 Art. 29
+1
 
 b. Materialentnahmen
 
-1
-
 Wer über den Gemeingebrauch hinaus einem öffentlichen Gewässer
 Kies und andere Materialien entnehmen will, braucht hiefür eine Bewilligung des Kantons.
+12
+
+740.1
 2
 
 Die Bewilligung kann erteilt werden, wenn und soweit der Geschiebehaushalt und die Verbauungen nicht beeinträchtigt werden und keine
@@ -646,10 +670,6 @@ Der Kantonsrat regelt das Verfahren durch Verordnung.
 
 Materialentnahmen im Rahmen des Gewässerunterhalts sowie für den
 Eigengebrauch der Wuhrgenossenschaften sind bewilligungsfrei.
-
-12
-
-740.1
 3.1.2. Private Gewässer
 Art. 30
 
@@ -657,8 +677,8 @@ Bewilligungspflicht
 
 1
 
-Die Inanspruchnahme der privaten Gewässer durch Bauten und Anlagen
-sowie die Materialentnahmen aus privaten Gewässern bedürfen einer Bewilligung des Kantons. Die Bewilligung wird erteilt, sofern nicht wasserbauliche oder andere wichtige öffentliche Interessen dagegen sprechen.
+Die Inanspruchnahme der privaten Gewässer durch Bauten und Anlagen sowie die Materialentnahmen aus privaten Gewässern bedürfen einer
+Bewilligung des Kantons. Die Bewilligung wird erteilt, sofern nicht wasserbauliche oder andere wichtige öffentliche Interessen dagegen sprechen.
 Vorbehalten bleiben das Baubewilligungsverfahren und Bewilligungen
 nach anderen Erlassen.
 2
@@ -689,7 +709,9 @@ sachgemäss Anwendung.
 4
 
 Der Kantonsrat regelt das Verfahren durch Verordnung.
+13
 
+740.1
 Art. 32
 
 Grundsätze der Nutzung
@@ -700,10 +722,6 @@ Eine neue Gewässernutzung wird untersagt, wenn sie überwiegende öffentliche I
 Wasserhaushalt eines Gebietes oder die Umwelt in unverhältnismässiger
 Weise beeinträchtigt oder die zweckmässige Nutzung der Gewässer vereitelt oder gefährdet; es kann auch eine koordinierte oder gemeinsame
 Nutzung vorgeschrieben werden.
-
-13
-
-740.1
 2
 
 Eine bereits erteilte Konzession oder Bewilligung wird erneuert, übertragen oder verlängert, wenn keine öffentlichen Interessen entgegenstehen.
@@ -741,6 +759,10 @@ Vorbehalten bleiben Bewilligungen nach anderen Erlassen.
 
 Im Übrigen gelten sinngemäss die Vorschriften über die öffentlichen
 Gewässer.
+
+14
+
+740.1
 3.3. Ausnützung der Wasserkraft
 Art. 35
 
@@ -754,10 +776,6 @@ dem Bundesrecht und diesem Gesetz.
 
 Sie steht dem Kanton zu und kann durch Konzession Dritten verliehen
 werden.
-
-14
-
-740.1
 3
 
 Erfolgt die Wasserkraftnutzung im Rahmen eines Wasserversorgungssystems, so richtet sich das Vorhaben nach Art. 31 ff. dieses Gesetzes;
@@ -785,12 +803,18 @@ Gebühren und Abgaben
 1
 
 Der Konzessionär oder die Konzessionärin hat eine einmalige Konzessionsgebühr und einen jährlichen Wasserzins gemäss den Vorschriften des
-Bundesgesetzes über die Nutzbarmachung der Wasserkräfte 12) zu entrichten. Die Konzessionsgebühr darf Fr. –.40 pro verliehenes Kilowatt (kW)
-Bruttoleistung und pro Jahr Konzessionsdauer nicht übersteigen. Der
-Kantonsrat regelt im Weitern durch Verordnung Höhe des Wasserzinses
-und Anspruchsberechtigung. Überdies hat der Konzessionär oder die
+Bundesgesetzes über die Nutzbarmachung der Wasserkräfte12) zu entrichten. Die Konzessionsgebühr darf Fr. –.40 pro verliehenes Kilowatt
+(kW) Bruttoleistung und pro Jahr Konzessionsdauer nicht übersteigen.
+Der Kantonsrat regelt im Weitern durch Verordnung Höhe des Wasserzinses und Anspruchsberechtigung. Überdies hat der Konzessionär oder die
 Konzessionärin den Aufwand für die Prüfung des Konzessionsgesuchs
 dem Kanton zu vergüten.
+
+12)
+
+SR 721.80
+15
+
+740.1
 Art. 38
 
 Mitbenützungsrecht der Gemeinden
@@ -806,15 +830,6 @@ Haftung
 
 Die Eigentümer und Eigentümerinnen von Kraftwerkanlagen haften nach
 Bundesrecht.
-
-12)
-13)
-
-SR 721.80
-SR 721.80
-15
-
-740.1
 2
 
 Sie haben für ihre Haftung eine Haftpflichtversicherung bei einem zum
@@ -828,7 +843,7 @@ Erneuerung der Konzession
 
 1
 
-Auf Gesuch hin kann eine Konzession nach deren Ablauf erneuert werden, sofern kein Heimfalls- oder Rückkaufsrecht besteht oder vom Heimfalls- oder Rückkaufsrecht nicht Gebrauch gemacht wird. Es findet das or dentliche Konzessionsverfahren statt.
+Auf Gesuch hin kann eine Konzession nach deren Ablauf erneuert werden, sofern kein Heimfalls- oder Rückkaufsrecht besteht oder vom Heimfalls- oder Rückkaufsrecht nicht Gebrauch gemacht wird. Es findet das ordentliche Konzessionsverfahren statt.
 2
 
 Bei einer Erneuerung der Konzession können neue sachbezogene Bedingungen und Auflagen festgelegt werden.
@@ -845,27 +860,30 @@ Rahmen der Konzession bewegen, werden vom zuständigen Departement bewilligt, we
 Bei einer Erweiterung eines bestehenden Wasserkraftwerkes durch eine
 Vergrösserung der fassbaren Wassermenge oder des konzedierten Gefälles findet das ordentliche Konzessionsverfahren statt.
 Art. 42
+1
 
 Übertragung auf Dritte
 
-1
-
 Eine Konzession kann mit Zustimmung des Regierungsrates auf einen
 Dritten übertragen werden.
+13)
+
+16
+
+SR 721.80
+
+740.1
 2
 
 Die Zustimmung ist zu erteilen, wenn der Dritte für die einwandfreie Ausnützung der Konzession Gewähr bietet und kein öffentliches Interesse
 entgegensteht.
 Art. 43
-1
 
 Erlöschen der Konzession
 
+1
+
 Die Konzession erlischt durch Ablauf ihrer Dauer, ausdrücklichen Verzicht, Verwirkung sowie durch Heimfall.
-
-16
-
-740.1
 2
 
 Sie kann vom Regierungsrat entschädigungslos als verwirkt erklärt werden, wenn:
@@ -900,6 +918,10 @@ bleiben Bewilligungen nach anderen Erlassen.
 
 Im Übrigen gelten sinngemäss die Vorschriften über die öffentlichen
 Gewässer.
+
+17
+
+740.1
 4. Gebühren und Abgaben
 Art. 45 *
 
@@ -908,17 +930,8 @@ Gebühren
 1
 
 Die Gebühren für die Erteilung von Bewilligungen, Konzessionen und
-Genehmigungen richten sich nach dem Allgemeinen Gebührengesetz 14)
+Genehmigungen richten sich nach dem Allgemeinen Gebührengesetz14)
 bzw. der Verwaltungsverfahrensverordnung15).
-
-14)
-15)
-
-GDB 643.1
-GDB 133.21
-17
-
-740.1
 Art. 46
 
 Abgaben
@@ -942,9 +955,8 @@ Fr. 20 000.–.
 2
 
 Die Abgaben für Materialentnahmen fallen an das Gemeinwesen, das
-für den Wasserbau und den Gewässerunterhalt zuständig ist; besorgt
-eine Wuhrgenossenschaft den Wasserbau und den Gewässerunterhalt,
-so hat sie Anspruch auf die Abgaben.
+für den Wasserbau und den Gewässerunterhalt zuständig ist; besorgt eine Wuhrgenossenschaft den Wasserbau und den Gewässerunterhalt, so
+hat sie Anspruch auf die Abgaben.
 3
 
 …*
@@ -970,6 +982,15 @@ bei Bojenplätzen eine Fläche von 30 m².
 
 Als gedeckte Fläche gilt die Grösse des Dachs.
 
+14)
+15)
+
+18
+
+GDB 643.1
+GDB 133.21
+
+740.1
 4
 
 Die Abgaben betragen je nach See (bebaute Fläche und Standfläche in
@@ -977,7 +998,6 @@ Fr./m²):
 Sarnersee
 Alpnachersee
 Lungerersee
-5
 
 gedeckt
 9.50 *
@@ -989,13 +1009,11 @@ ungedeckt
 6.50 *
 2.50
 
+5
+
 Von der Abgabepflicht sind Anlagen ausgenommen, die kostenlos dem
 Gemeingebrauch dienen oder die öffentlichen Zwecken dienen und der
 Allgemeinheit zugänglich sind, wie Landestege für Kursschiffe und Flosse.
-
-18
-
-740.1
 5. Rechtsschutz und Strafbestimmungen
 Art. 47
 
@@ -1032,10 +1050,14 @@ Hängige Verfahren
 
 Dieses Gesetz findet auf alle Gesuche und Verfahren Anwendung, die
 nach dem Inkrafttreten eingereicht werden.
+
+19
+
+740.1
 2
 
 Behörden, die nach neuem Recht nicht mehr zuständig sind, erledigen
-die bei ihnen hängigen Verfahren. Die Rechtsmittel richten sich nach neu em Recht.
+die bei ihnen hängigen Verfahren. Die Rechtsmittel richten sich nach neuem Recht.
 Art. 50
 
 Altrechtliche Genossenschaften
@@ -1044,10 +1066,6 @@ Altrechtliche Genossenschaften
 
 Unter der Herrschaft des bisherigen Rechts gegründete öffentlich-rechtliche Genossenschaften, insbesondere Wuhrgenossenschaften, behalten
 ihre Rechtspersönlichkeit bei.
-
-19
-
-740.1
 Art. 51
 
 Weitergeltung bisheriger Rechte und Pflichten
@@ -1080,13 +1098,16 @@ Nachführung der Grundlagen für den Schutz vor Naturereignissen zu zwei
 Dritteln vom Kanton und zu einem Drittel von der betroffenen Gemeinde
 getragen.
 Art. 53
+1
 
 Vollzugsbestimmungen
 
-1
-
 Der Kantonsrat erlässt die zum Vollzug dieses Gesetzes notwendigen
 Vorschriften durch Verordnung.
+
+20
+
+740.1
 Art. 54
 1
 
@@ -1103,21 +1124,8 @@ Aufhebung bisherigen Rechts
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 a.
 das Gesetz über Wasserbaupolizei, Wasserrechte und Gewässerkorrektionen vom 9. April 187717);
-16)
-
-17)
-
-20
-
-Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und
-kann unter OGS 2001, 82 konsultiert werden
-OGS 1900, 61; OGS 1909, 46
-
-740.1
 b.
-
 ...18)
-
 Art. 56
 
 Inkrafttreten
@@ -1126,6 +1134,26 @@ Inkrafttreten
 
 Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt 19). Es unterliegt dem fakultativen Referendum.20)
 
+16)
+
+17)
+18)
+
+19)
+20)
+
+Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und
+kann unter OGS 2001, 82 konsultiert werden
+OGS 1900, 61; OGS 1909, 46
+Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und
+kann unter OGS 2001, 82 konsultiert werden
+Vom Regierungsrat auf 1. Januar 2002 in Kraft gesetzt (OGS 2001, 74)
+Der Kantonsrat beschloss gestützt auf Art. 59 Abs. 2 KV das Behördenreferendum;
+das Wasserbaugesetz wurde an der Volksabstimmung vom 2. Dezember 2001
+angenommen (OGS 2001, 67)
+21
+
+740.1
 Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2001, 82
 geändert durch:
@@ -1143,19 +1171,13 @@ und 44),
 - Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen
 Zivilgesetzbuches vom 1. Dezember 2016 (OGS 2016, 79), Botschaft und
 Vorlage des Regierungsrats vom 16. August 2016 (22.16.02), Kantonsratssitzung vom 26. Oktober und 1. Dezember 2016, vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 16. Februar 2016, in
-Kraft seit 1. Juni 2017 (OGS 2017, 26)
+Kraft seit 1. Juni 2017 (OGS 2017, 26),
+- Nachtrag vom 27. Oktober 2017 (OGS 2017, 51), Botschaft und Vorlage
+des Regierungsrats vom 20. Juni 2017, Kantonsratssitzungen vom 7.
+September und 27. Oktober 2017 (22.17.05), in Kraft seit 1. Januar 2019
+(OGS 2017, 63)
 
-18)
-
-19)
-20)
-
-Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und
-kann unter OGS 2001, 82 konsultiert werden
-Vom Regierungsrat auf 1. Januar 2002 in Kraft gesetzt (OGS 2001, 74)
-Der Kantonsrat beschloss gestützt auf Art. 59 Abs. 2 KV das Behördenreferendum;
-das Wasserbaugesetz wurde an der Volksabstimmung vom 2. Dezember 2001 angenommen (OGS 2001, 67)
-21
+22
 
 740.1
 
@@ -1255,8 +1277,10 @@ geändert
 OGS 2016, 35
 
 01.12.2016
+27.10.2017
 
 01.06.2017
+01.01.2019
 
 Erlass
 Art. 48 Abs. 1
@@ -1284,12 +1308,15 @@ Tabelle,
 "Lungerersee" /
 "gedeckt"
 Art. 25 Abs. 1
+Art. 23a
 
 geändert
+eingefügt
 
 OGS 2016, 79
+OGS 2017, 51
 
-22
+23
 
 740.1
 
@@ -1308,6 +1335,7 @@ Erlass
 Art. 19 Abs. 2
 Art. 19 Abs. 3
 Art. 20a
+Art. 23a
 Art. 25 Abs. 1
 Art. 45
 Art. 46 Abs. 1,
@@ -1335,6 +1363,7 @@ Art. 48 Abs. 2
 29.06.2007
 29.06.2007
 29.06.2007
+27.10.2017
 01.12.2016
 01.12.2005
 01.12.2005
@@ -1343,6 +1372,7 @@ Art. 48 Abs. 2
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2019
 01.06.2017
 01.01.2006
 01.01.2006
@@ -1350,6 +1380,7 @@ Art. 48 Abs. 2
 Erstfassung
 geändert
 aufgehoben
+eingefügt
 eingefügt
 geändert
 totalrevidiert
@@ -1359,6 +1390,7 @@ OGS 2001, 82
 OGS 2007, 38
 OGS 2007, 38
 OGS 2007, 38
+OGS 2017, 51
 OGS 2016, 79
 OGS 2005, 83
 OGS 2005, 83
@@ -1423,4 +1455,4 @@ geändert
 OGS 2005, 61
 OGS 2005, 61
 
-23
+24
