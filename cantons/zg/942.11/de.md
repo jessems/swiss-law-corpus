@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "942.11"
 title: "Vollziehungsverordnung zur Bundesgesetzgebung über das Messwesen"
 lang: "de"
-version: "2016-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/942.11/versions/1430/show_as_json"
+version: "2019-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/942.11/versions/1906/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20774"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollziehungsverordnung zur Bundesgesetzgebung über das Messwesen
 
-Vom 26. Mai 2015 (Stand 1. Januar 2016)
+Vom 26. Mai 2015 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -29,13 +29,13 @@ beschliesst:
 
 <sup>1</sup> Das Eichamt ist die kantonale Fachstelle für den Vollzug der Bundesgesetzgebung über das Messwesen.
 
-<sup>2</sup> Das Eichamt ist dem Direktionssekretariat der Sicherheitsdirektion angegliedert.
+<sup>2</sup> Das Eichamt ist der Gesundheitsdirektion zugeordnet. \*
 
 <sup>3</sup> Die Eichmeisterin oder der Eichmeister leitet das Eichamt und vollzieht die dem Kanton obliegenden Aufgaben im Messwesen.
 
 ###### § 3 Aufsichtsbehörde
 
-<sup>1</sup> Die Sicherheitsdirektion übt die Aufsicht über die Vollzugstätigkeit des Eichamtes aus.
+<sup>1</sup> Die Gesundheitsdirektion übt die Aufsicht über die Vollzugstätigkeit des Eichamtes aus. \*
 
 <sup>2</sup> Das Eichamt hat der Aufsichtsbehörde jährlich über seine Vollzugstätigkeit Bericht zu erstatten.
 
@@ -88,7 +88,7 @@ beschliesst:
   -  Barauslagen, nach effektivem Aufwand
 - h) Für Wartezeit, welche die Eichmeisterin oder der Eichmeister weder verursacht hat noch nutzen kann, ist eine Entschädigung gemäss Buchstabe g Ziffer 3 geschuldet.
 
-<sup>3</sup> Die Sicherheitsdirektion kann die Auslagenentschädigungen gemäss Absatz 2 jeweils auf den nächstfolgenden Jahresanfang an die Erhöhung des Landesindexes der Konsumentenpreise anpassen, sofern die Erhöhung seit Inkrafttreten dieser Verordnung oder seit der letzten Anpassung 5 Prozent oder mehr beträgt.
+<sup>3</sup> Die Gesundheitsdirektion kann die Auslagenentschädigungen gemäss Abs. 2 jeweils auf den nächstfolgenden Jahresanfang an die Erhöhung des Landesindexes der Konsumentenpreise anpassen, sofern die Erhöhung seit Inkrafttreten dieser Verordnung oder seit der letzten Anpassung 5 Prozent oder mehr beträgt. \*
 
 ###### § 6 Rechtsschutz
 
@@ -101,12 +101,18 @@ GS 2015/015
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 26.05.2015 | 01.01.2016 | Erlass | Erstfassung | GS 2015/015 |
+| 02.10.2018 | 01.01.2019 | § 2 Abs. 2 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 3 Abs. 1 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 5 Abs. 3 | geändert | GS 2018/060 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.05.2015 | 01.01.2016 | Erstfassung | GS 2015/015 |
+| § 2 Abs. 2 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 3 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 5 Abs. 3 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
 
 [^1]: SR 941.20
 [^2]: SR 941.206
