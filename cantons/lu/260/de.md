@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "260"
 title: "Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 lang: "de"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/55651/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/237022/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10480"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ Gesetz
 in Zivil-, Straf- und verwaltungsgerichtlichen
 Verfahren *
 (Justizgesetz, JusG)
-vom 10. Mai 2010 (Stand 1. April 2018)
+vom 10. Mai 2010 (Stand 1. Januar 2019)
 
 Der Kantonsrat des Kantons Luzern,
-nach Einsicht in die Botschaft des Regierungsrates vom 15. Dezember 2009 1,
+nach Einsicht in die Botschaft des Regierungsrates vom 15. Dezember 20091,
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -93,7 +93,7 @@ das Arbeitsgericht.
 Strafbehörden
 Strafverfolgungsbehörden sind
 a.
-die Polizei nach dem Gesetz über die Luzerner Polizei vom 27. Januar 1988 6,
+die Polizei nach dem Gesetz über die Luzerner Polizei vom 27. Januar 19886,
 b.
 die Staatsanwaltschaft,
 1
@@ -152,9 +152,8 @@ Schlichtungsbehörden, soweit sich dieser nicht aus dem Gesetz ergibt.
 § 6*
 
 Aufgaben
-Die Gerichte und Behörden erfüllen alle Aufgaben, die ihnen nach den schweizerischen
-Prozessordnungen und dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 7
-(VRG) sowie gemäss anderem Bundes- und kantonalem Recht zukommen.
+Die Gerichte und Behörden erfüllen alle Aufgaben, die ihnen nach den schweizerischen Prozessordnungen und dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli
+19727 (VRG) sowie gemäss anderem Bundes- und kantonalem Recht zukommen.
 1
 
 2 Gerichte und Schlichtungsbehörden
@@ -437,8 +436,7 @@ f.
 Beschwerden in sozialversicherungsrechtlichen Streitsachen, wenn die verfügende
 Stelle die Gutheissung beantragt.
 3
-Der Einzelrichter oder die Einzelrichterin entscheidet in sämtlichen Verfahren, die ohne
-Urteil in der Sache beendet werden können.
+Der Einzelrichter oder die Einzelrichterin entscheidet in sämtlichen Verfahren, die ohne Urteil in der Sache beendet werden können.
 4
 
 Vorbehalten bleiben weitere im Gesetz vorgesehene Fälle und abweichende Bestimmungen des Bundesrechts.
@@ -517,14 +515,12 @@ Präsident oder Präsidentin
 Der Präsident oder die Präsidentin steht dem Kantonsgericht und dessen Geschäftsleitung vor. Er oder sie wird im Verhinderungsfall durch den Vizepräsidenten oder die Vizepräsidentin vertreten.
 1
 
-§ 22b *
+§ 22b * Geschäftsleitung
+1
 
-Geschäftsleitung
 Der Geschäftsleitung gehören der Präsident oder die Präsidentin und der Vizepräsident
 oder die Vizepräsidentin an. Die Geschäftsordnung kann aus dem Kreis der Richterinnen
 und Richter weitere Geschäftsleitungsmitglieder vorsehen.
-1
-
 2
 
 Die Geschäftsleitung ist zuständig für
@@ -563,13 +559,11 @@ weitere, in der Geschäftsordnung bezeichnete Aufgaben.
 
 Nr. 260
 
-§ 22d *
-
-Generalsekretär oder Generalsekretärin
-Der Generalsekretär oder die Generalsekretärin führt die zentralen Dienste des
-Kantonsgerichtes.
+§ 22d * Generalsekretär oder Generalsekretärin
 1
 
+Der Generalsekretär oder die Generalsekretärin führt die zentralen Dienste des
+Kantonsgerichtes.
 2
 
 Er oder sie hat Antragsrecht und beratende Stimme in der Geschäftsleitung und beratende Stimme im Gesamtgericht.
@@ -699,8 +693,7 @@ mit deren Zustimmung ändern. Die Gruppe erstinstanzliche Gerichte kann den Besc
 § 30
 
 Konstituierungsbeschluss und Geschäftsordnung
-Jedes Gericht konstituiert sich selbst. Die Gerichte mit mehreren Abteilungen bezeichnen einen Abteilungspräsidenten oder eine Abteilungspräsidentin als Gerichtspräsidenten oder -präsidentin. Die Gerichte weisen die Richterinnen und Richter den Abteilungen
-zu.
+Jedes Gericht konstituiert sich selbst. Die Gerichte mit mehreren Abteilungen bezeichnen einen Abteilungspräsidenten oder eine Abteilungspräsidentin als Gerichtspräsidenten oder -präsidentin. Die Gerichte weisen die Richterinnen und Richter den Abteilungen zu.
 1
 
 2
@@ -729,7 +722,7 @@ als einzige Instanz in Schiedsgerichtssachen (Art. 356 Abs. 2 ZPO).
 § 33
 
 Kriminalgericht
-Das Kriminalgericht ist zuständig für die Beurteilung von Verbrechen im Sinn der Artikel 10 und 11 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 12
+Das Kriminalgericht ist zuständig für die Beurteilung von Verbrechen im Sinn der Artikel 10 und 11 des Schweizerischen Strafgesetzbuches vom 21. Dezember 193712
 (StGB), soweit die folgenden Absätze nichts anderes vorsehen.
 1
 
@@ -748,28 +741,27 @@ Nr. 260
 13
 
 Tötung auf Verlangen (Art. 114 StGB), Abtreibung durch die Schwangere (Art. 118
-StGB), vorsätzliche Gefährdung durch Sprengstoffe oder giftige Gase ohne verbrecherische Absicht (Art. 225 Abs. 2 StGB), vorsätzliches Verbreiten von Tierseuchen (Art. 232
-Ziff. 1 Abs. 1 StGB), vorsätzliches Verbreiten von Schädlingen (Art. 233 Ziff. 1 Abs. 1
-StGB), Geldfälschung (Art. 240 Abs. 2 StGB), Geldverfälschung (Art. 241 Abs. 2
-StGB), in Umlaufsetzen falschen Geldes (Art. 242 Abs. 1 StGB), Grenzverrückung (Art.
-256 StGB), Schreckung der Bevölkerung (Art. 258 StGB), öffentliche Aufforderung zu
-Verbrechen oder zur Gewalttätigkeit (Art. 259 Abs. 1 StGB), verbotene Handlungen für
-einen fremden Staat (Art. 271 Ziff. 1 StGB), politischer Nachrichtendienst (Art. 272
-Ziff. 1 StGB), wirtschaftlicher Nachrichtendienst (Art. 273 StGB), Gewalt und Drohung
-gegen Behörden und Beamte (Art. 285 Ziff. 2 Abs. 2 StGB), falsche Beweisaussage der
-Partei (Art. 306 StGB), falsches Zeugnis, falsches Gutachten, falsche Übersetzung (Art.
-307 Abs. 3 StGB), Befreiung von Gefangenen (Art. 310 Ziff. 2 Abs. 2 StGB), Entweichenlassen von Gefangenen (Art. 319 StGB).
+StGB), vorsätzliche Gefährdung durch Sprengstoffe oder giftige Gase ohne verbrecherische Absicht (Art. 225 Abs. 2 StGB), vorsätzliches Verbreiten von Tierseuchen
+(Art. 232 Ziff. 1 Abs. 1 StGB), vorsätzliches Verbreiten von Schädlingen (Art. 233
+Ziff. 1 Abs. 1 StGB), Geldfälschung (Art. 240 Abs. 2 StGB), Geldverfälschung
+(Art. 241 Abs. 2 StGB), in Umlaufsetzen falschen Geldes (Art. 242 Abs. 1 StGB),
+Grenzverrückung (Art. 256 StGB), Schreckung der Bevölkerung (Art. 258 StGB), öffentliche Aufforderung zu Verbrechen oder zur Gewalttätigkeit (Art. 259 Abs. 1 StGB),
+verbotene Handlungen für einen fremden Staat (Art. 271 Ziff. 1 StGB), politischer
+Nachrichtendienst (Art. 272 Ziff. 1 StGB), wirtschaftlicher Nachrichtendienst
+(Art. 273 StGB), Gewalt und Drohung gegen Behörden und Beamte (Art. 285 Ziff. 2
+Abs. 2 StGB), falsche Beweisaussage der Partei (Art. 306 StGB), falsches Zeugnis,
+falsches Gutachten, falsche Übersetzung (Art. 307 Abs. 3 StGB), Befreiung von Gefangenen (Art. 310 Ziff. 2 Abs. 2 StGB), Entweichenlassen von Gefangenen (Art. 319
+StGB).
 3
 
 Wenn ein Schaden von mindestens 30'000 Franken entstanden ist oder der Täter oder
 die Täterin einen solchen zufügen wollte, beurteilt es folgende Straftaten:
 Veruntreuung (Art. 138 StGB), Diebstahl (Art. 139 StGB), unrechtmässige Entziehung
 von Energie (Art. 142 Abs. 2 StGB), unbefugte Datenbeschaffung (Art. 143 StGB),
-Sachbeschädigung (Art. 144 Abs. 3 StGB), Datenbeschädigung (Art. 144bis Ziff. 1 Abs. 2
-und Ziff. 2 Abs. 2 StGB), Betrug (Art. 146 StGB), betrügerischer Missbrauch einer Datenverarbeitungsanlage (Art. 147 StGB), Check- und Kreditkartenmissbrauch (Art. 148
-StGB), Wucher (Art. 157 StGB), ungetreue Geschäftsbesorgung (Art. 158 Ziff. 1 Abs. 3
-und Ziff. 2 StGB), Hehlerei (Art. 160 StGB), betrügerischer Konkurs und Pfändungsbetrug (Art. 163 Ziff. 1 StGB), Gläubigerschädigung durch Vermögensminderung (Art.
-164 Ziff. 1 StGB), Misswirtschaft (Art. 165 Ziff. 1 StGB).
+Sachbeschädigung (Art. 144 Abs. 3 StGB), Datenbeschädigung
+(Art. 144bis Ziff. 1 Abs. 2 und Ziff. 2 Abs. 2 StGB), Betrug (Art. 146 StGB), betrügerischer Missbrauch einer Datenverarbeitungsanlage (Art. 147 StGB), Check- und Kreditkartenmissbrauch (Art. 148 StGB), Wucher (Art. 157 StGB), ungetreue Geschäftsbesorgung (Art. 158 Ziff. 1 Abs. 3 und Ziff. 2 StGB), Hehlerei (Art. 160 StGB), betrügerischer Konkurs und Pfändungsbetrug (Art. 163 Ziff. 1 StGB), Gläubigerschädigung
+durch Vermögensminderung (Art. 164 Ziff. 1 StGB), Misswirtschaft (Art. 165 Ziff. 1
+StGB).
 4
 
 Es kann erstinstanzlich alle Verbrechen und Vergehen beurteilen, wenn sie in engem
@@ -789,13 +781,15 @@ Sofern nicht der Einzelrichter oder die Einzelrichterin zuständig ist, ist die 
 Zivilverfahren zuständig für
 a.
 ordentliche Verfahren,
-b.
-vereinfachte Verfahren nach Artikel 243 Absatz 2a, c, e und f ZPO bei vermögensrechtlichen Streitigkeiten über 30 000 Franken und bei Streitigkeiten, deren Streitwert nach der Natur der Sache nicht geschätzt werden kann,
 
 14
 
 Nr. 260
 
+b.
+
+vereinfachte Verfahren nach Artikel 243 Absatz 2a, c, e und f ZPO bei vermögensrechtlichen Streitigkeiten über 30 000 Franken und bei Streitigkeiten, deren
+Streitwert nach der Natur der Sache nicht geschätzt werden kann,
 c.
 streitige ehe- und partnerschaftsrechtliche Verfahren.
 3
@@ -829,11 +823,9 @@ als untere Aufsichtsbehörde nach SchKG,
 j.
 als einzige Instanz in Schiedsgerichtssachen,
 k. * für die Vermittlung in Streitigkeiten bei Kinderbelangen,
-l.
-für die Vermittlung, sofern mit dem Begehren um Vermittlung ein Begehren um
-unentgeltliche Rechtspflege gestellt wird,
-m.
-für alle übrigen Verfahren, sofern nicht die Abteilung zuständig ist.
+l. * für die Vermittlung, sofern mit dem Begehren um Vermittlung ein Gesuch um unentgeltliche Rechtspflege gestellt wird; wird das Gesuch um unentgeltliche
+Rechtspflege ohne Verhandlung abgewiesen oder wird auf das Gesuch nicht eingetreten, erfolgt nach Rechtskraft des Entscheids die Überweisung des Schlichtungsgesuches an den zuständigen Friedensrichter oder die zuständige Friedensrichterin,
+m. für alle übrigen Verfahren, sofern nicht die Abteilung zuständig ist.
 2
 Der Einzelrichter oder die Einzelrichterin ist in Strafverfahren gegen Erwachsene zuständig
 a.
@@ -844,15 +836,6 @@ Verwahrung nach Artikel 64 StGB, eine stationäre Behandlung gemäss Artikel 59
 und 60 StGB, eine stationäre Massnahme für junge Erwachsene nach Artikel 61
 StGB oder, bei gleichzeitig zu widerrufenden bedingten Sanktionen, einen
 Freiheitsentzug von mehr als einem Jahr beantragt,
-c.
-für das Gerichtsverfahren bei den abgekürzten Verfahren (Art. 358 ff. StPO), soweit Artikel 19 Absatz 2b StPO dies zulässt,
-d.
-für die selbständigen nachträglichen Entscheide (Art. 363 ff. StPO), ausser bei der
-Verwahrung und der stationären Behandlung,
-e.
-in den selbständigen Einziehungsverfahren (Art. 377 Abs. 4 und 378 StPO),
-f.
-in den vom Gesetz erwähnten Fällen.
 1
 
 13
@@ -863,8 +846,17 @@ Nr. 260
 
 15
 
-2bis
+c.
 
+für das Gerichtsverfahren bei den abgekürzten Verfahren (Art. 358 ff. StPO), soweit Artikel 19 Absatz 2b StPO dies zulässt,
+d.
+für die selbständigen nachträglichen Entscheide (Art. 363 ff. StPO), ausser bei der
+Verwahrung und der stationären Behandlung,
+e.
+in den selbständigen Einziehungsverfahren (Art. 377 Abs. 4 und 378 StPO),
+f.
+in den vom Gesetz erwähnten Fällen.
+2bis
 In besonderen Fällen kann der Einzelrichter oder die Einzelrichterin die Streitsache
 gemäss Absatz 2b der Abteilung zur Beurteilung unterbreiten. Eine Rücküberweisung ist
 ausgeschlossen. *
@@ -911,6 +903,10 @@ Instruktionsrichter und -richterin
 Der Abteilungspräsident oder die Abteilungspräsidentin oder das präsidierende Mitglied kann die Verfahrensleitung oder die Beweisabnahme ganz oder teilweise einem Instruktionsrichter oder einer Instruktionsrichterin übertragen.
 1
 
+16
+
+Nr. 260
+
 2.4 Gerichtsschreiberinnen und -schreiber *
 § 37a *
 1
@@ -919,13 +915,8 @@ Die Gerichtsschreiberinnen und -schreiber wirken bei der Instruktion der Fälle 
 der Entscheidungsfindung mit. Sie haben beratende Stimme.
 2
 
-Sie erarbeiten unter der Verantwortung eines Richters oder einer Richterin Referate und
-redigieren die Entscheide.
-
-16
-
-Nr. 260
-
+Sie erarbeiten unter der Verantwortung eines Richters oder einer Richterin Referate
+und redigieren die Entscheide.
 3
 
 Ihnen können weitere Aufgaben zugewiesen werden, namentlich in der Gerichtsverwaltung, der Aus- und Weiterbildung und im Prüfungswesen.
@@ -967,6 +958,10 @@ Gericht und, mit Ausnahme der paritätischen Vertreterinnen und Vertreter, auch 
 dem Kantonsrat angehören. Vorbehalten bleiben die §§ 48 Absatz 2 und 50 Absatz 2.
 1
 
+Nr. 260
+
+17
+
 § 41
 
 Nebenbeschäftigungen
@@ -980,11 +975,6 @@ Unabhängigkeit und dem Ansehen der Schlichtungsbehörde nicht vereinbar sein k�
 Will ein Mitglied einer Schlichtungsbehörde mit Ausnahme der paritätischen Vertreterinnen und Vertreter eine Nebenbeschäftigung ausüben, hat es eine Bewilligung des
 Kantonsgerichtes einzuholen. Nicht bewilligungspflichtig sind Tätigkeiten in Vereinen,
 Stiftungen und anderen Organisationen ohne Erwerbszweck.
-
-Nr. 260
-
-17
-
 3
 
 Den Friedensrichterinnen und -richtern ist die Ausübung des Anwaltsberufs im Zivilund Strafrechtsbereich vor den Gerichten und Schlichtungsbehörden des Kantons Luzern untersagt. Den Mitgliedern der paritätischen Schlichtungsbehörden ist die Ausübung des Anwaltsberufs vor der eigenen Schlichtungsbehörde untersagt.
@@ -1001,9 +991,9 @@ die Zahl und die Stellenprozente der Friedensrichterinnen und -richter,
 b.
 für die paritätischen Schlichtungsbehörden auf deren Antrag die Zahl der Abteilungen, die Zahl der Mitglieder und, soweit nötig, die Stellenprozente.
 2
-Vor der Wahl durch den Kantonsrat übermittelt das Kantonsgericht die Beschlüsse über
-die Zahl und die Beschäftigungsgrade der zu wählenden Friedensrichterinnen und -richter und die notwendigen Angaben zu den Mitgliedern der anderen Schlichtungsbehörden
-dem Kantonsrat als Grundlage für die Wahl.
+Vor der Wahl durch den Kantonsrat übermittelt das Kantonsgericht die Beschlüsse
+über die Zahl und die Beschäftigungsgrade der zu wählenden Friedensrichterinnen und
+-richter und die notwendigen Angaben zu den Mitgliedern der anderen Schlichtungsbehörden dem Kantonsrat als Grundlage für die Wahl.
 1
 
 § 43
@@ -1029,16 +1019,16 @@ Geschäftsordnung
 Die paritätischen Schlichtungsbehörden geben sich eine Geschäftsordnung.
 Die Geschäftsordnungen sind vom Kantonsgericht zu genehmigen.
 
+18
+
+Nr. 260
+
 2.5.2 Friedensrichterinnen und -richter
 § 45
 1
 
 Friedensrichterkreise
 Die Friedensrichterkreise entsprechen den Gerichtsbezirken.
-
-18
-
-Nr. 260
 
 § 46
 
@@ -1049,10 +1039,13 @@ die Bezirksgerichte in familienrechtlichen Streitigkeiten bei Kinderbelangen,
 b.
 die Schlichtungsbehörde Arbeit in Streitigkeiten aus dem privatrechtlichen
 Arbeitsverhältnis,
-c.
-die Bezirksgerichte in Vermittlungsverfahren, in denen mit dem Begehren um Vermittlung ein Begehren um unentgeltliche Rechtspflege gestellt wird,
+c. * die Bezirksgerichte für die Vermittlung, sofern mit dem Begehren um Vermittlung
+ein Gesuch um unentgeltliche Rechtspflege gestellt wird; wird das Gesuch um unentgeltliche Rechtspflege ohne Verhandlung abgewiesen oder wird auf das Gesuch nicht eingetreten, erfolgt nach Rechtskraft des Entscheids die Überweisung
+des Schlichtungsgesuches an den zuständigen Friedensrichter oder die zuständige
+Friedensrichterin,
 d.
-das Kantonsgericht in Vermittlungsverfahren nach Unterabsatz c, sofern es als einzige kantonale Instanz zuständig ist (Art. 5 ZPO).
+das Kantonsgericht in Vermittlungsverfahren nach Unterabsatz c, sofern es als
+einzige kantonale Instanz zuständig ist (Art. 5 ZPO).
 1
 
 2.5.3 Schlichtungsbehörde Miete und Pacht
@@ -1082,6 +1075,10 @@ Die Schlichtungsbehörde Arbeit besteht aus einem oder einer Vorsitzenden und ei
 paritätischen Vertretung der Arbeitgeber- und der Arbeitnehmerseite.
 1
 
+Nr. 260
+
+19
+
 2
 
 Sie ist zuständig für die Schlichtungsverfahren bei allen Streitigkeiten aus dem privatrechtlichen Arbeitsverhältnis.
@@ -1091,11 +1088,6 @@ Sie ist zuständig für die Schlichtungsverfahren bei allen Streitigkeiten aus d
 1
 
 Die Schlichtungsbehörde Gleichstellung ist administrativ dem Arbeitsgericht zugeordnet.
-
-Nr. 260
-
-19
-
 2
 
 Der Präsident oder die Präsidentin und die Mitglieder des Arbeitsgerichtes gehören der
@@ -1136,6 +1128,14 @@ Globalbudget
 Das Kantonsgericht beschliesst jährlich in Koordination mit dem Regierungsrat zuhanden des Kantonsrates ein oder mehrere Globalbudgets für sich und für die Gruppe erstinstanzliche Gerichte sowie die ihm unterstellten Dienststellen. Der Regierungsrat übernimmt die Globalbudgets in den Entwurf des Voranschlags des Kantons.
 1
 
+14
+
+SRL Nr. 600 (G 2010 252)
+
+20
+
+Nr. 260
+
 § 53
 
 Aufteilung des Globalbudgets der Gruppe erstinstanzliche Gerichte
@@ -1154,14 +1154,6 @@ Berichterstattung
 Das Kantonsgericht erstattet dem Kantonsrat im Rahmen des Jahresberichtes des Regierungsrates Bericht über die Erfüllung der Leistungsaufträge und die Verwendung des
 oder der Globalbudgets.
 1
-
-14
-
-SRL Nr. 600 (G 2010 252)
-
-20
-
-Nr. 260
 
 § 55 *
 
@@ -1201,6 +1193,10 @@ Der Kantonsrat wählt die Staatsanwältinnen und -anwälte sowie die Jugendanwä
 Er wählt auf Antrag des Regierungsrates aus den Staatsanwältinnen und -anwälten
 einen Oberstaatsanwalt oder eine Oberstaatsanwältin.
 
+Nr. 260
+
+21
+
 § 58
 
 Wählbarkeitsvoraussetzungen
@@ -1219,10 +1215,6 @@ Unvereinbarkeiten
 Staatsanwältinnen und -anwälte und Jugendanwältinnen und -anwälte dürfen weder
 dem Kantonsrat noch einem Gericht angehören.
 1
-
-Nr. 260
-
-21
 
 § 60
 
@@ -1268,6 +1260,10 @@ Der Regierungsrat kann auf bestimmte Zeit ausserordentliche Staatsanwältinnen u
 Das Kantonsgericht kann für bestimmte Fälle ausserordentliche Staatsanwältinnen und
 -anwälte sowie ausserordentliche Jugendanwältinnen und -anwälte ernennen.
 
+22
+
+Nr. 260
+
 3.2 Organisation
 3.2.1 Allgemeines
 § 63
@@ -1287,22 +1283,16 @@ einen Teil des Kantonsgebietes zuständig sind.
 2
 
 Für den ganzen Kanton ist insbesondere die Abteilung für die Straftaten von Jugendlichen (Jugendanwaltschaft) zuständig.
-
-22
-
-Nr. 260
-
 3
 
 Der Regierungsrat regelt die Organisation und die Gebietseinteilung in einer Verordnung.
 
 § 65
 1
+2
 
 Leitung der Staatsanwaltschaft
 Der Oberstaatsanwalt oder die Oberstaatsanwältin leitet die Staatsanwaltschaft.
-
-2
 
 Er oder sie wählt
 a.
@@ -1321,6 +1311,10 @@ die übrigen Mitarbeiterinnen und Mitarbeiter der Staatsanwaltschaft.
 Er oder sie hat ein allgemeines und ein einzelfallbezogenes Weisungsrecht, kann bei
 Bedarf jederzeit Geschäfte zuteilen und in besonderen Fällen die Führung eines Strafverfahrens gemäss den §§ 68 und 71 ganz oder teilweise einem stellvertretenden Oberstaatsanwalt oder einer stellvertretenden Oberstaatsanwältin oder einem Staatsanwalt
 oder einer Staatsanwältin der Oberstaatsanwaltschaft übertragen. *
+
+Nr. 260
+
+23
 
 3.2.2 Oberstaatsanwaltschaft
 § 66
@@ -1347,20 +1341,15 @@ b.
 über die Zuständigkeit der Abteilungen und insbesondere über die Trennung des
 Verfahrens gegen Jugendliche und Erwachsene, wenn sich die Staatsanwältinnen
 und -anwälte und die Jugendanwältinnen und -anwälte nicht einigen können,
-1
-
-Nr. 260
-
-23
-
 c.
-
 in Rechtshilfesachen insbesondere nach Artikel 52 ff. StPO; Rechtshilfeersuchen
 an ausländische Staaten können an den untersuchungsführenden Staatsanwalt oder
 die untersuchungsführende Staatsanwältin übertragen werden.
 2
 Sie ist berechtigt, Urteile und Entscheide an das Kantonsgericht und an eidgenössische
 Rechtsmittelinstanzen weiterzuziehen.
+1
+
 3
 
 Sie vertritt die Interessen des Kantons bei Entschädigungsansprüchen aus
@@ -1382,6 +1371,10 @@ Sie können im ganzen Kantonsgebiet Amtshandlungen vornehmen und sind zur gegens
 3
 
 Die zuständigen Staatsanwältinnen und -anwälte sind berechtigt, Urteile und Entscheide an das Kantonsgericht weiterzuziehen.
+
+24
+
+Nr. 260
 
 § 69
 
@@ -1405,10 +1398,6 @@ von Artikel 142 Absatz 1 StPO durchzuführen.
 
 Der Regierungsrat bezeichnet in der Verordnung die weiteren Untersuchungshandlungen, die den Staatsanwalts-Assistentinnen und -Assistenten übertragen werden können.
 
-24
-
-Nr. 260
-
 3.4 Strafverfolgung bei Jugendlichen
 § 71
 
@@ -1422,10 +1411,10 @@ der Jugendstrafprozessordnung. Vor Gericht erheben sie Anklage und vertreten die
 Die zuständigen Jugendanwältinnen und -anwälte sind berechtigt, Urteile und Entscheide an das Kantonsgericht weiterzuziehen.
 
 § 72
-1
 
 Mediation
 Der Regierungsrat regelt das Mediationsverfahren (Art. 17 JStPO) in einer Verordnung.
+1
 
 3.5 Koordination und Aufsicht
 § 73
@@ -1441,6 +1430,10 @@ Das Justiz- und Sicherheitsdepartement übt die Dienstaufsicht, das Kantonsgeric
 Fachaufsicht über die Staatsanwaltschaft aus. Die Aufsichtsbehörden arbeiten zusammen.
 1
 
+Nr. 260
+
+25
+
 2
 
 Der Oberstaatsanwalt oder die Oberstaatsanwältin orientiert das Justiz- und Sicherheitsdepartement regelmässig über die Geschäftsführung der Staatsanwaltschaft und
@@ -1450,15 +1443,11 @@ auch dem Kantonsgericht zu.
 
 Das Departement kann weitere Berichte verlangen und Inspektionen oder Expertisen
 anordnen. Der Regierungsrat ist zur Einleitung einer Administrativuntersuchung im Sinn
-des Personalrechts befugt und ergreift die entsprechenden -vorsorglichen Massnahmen.
+des Personalrechts befugt und ergreift die entsprechenden vorsorglichen Massnahmen.
 Er kann das Nähere zur Ausübung der Aufsicht in einer Verordnung regeln.
 4
 
 Aufsichtsrechtliche Weisungen zu einer laufenden Strafuntersuchung sind ausgeschlossen.
-
-Nr. 260
-
-25
 
 4 Bestimmungen zum Zivil- und zum
 Strafverfahren *
@@ -1496,6 +1485,10 @@ Unaufschiebbare Massnahmen werden vor dem Entscheid betreffend die Übertragung
 des Verfahrens oder die Bestellung von ausserordentlichen Richterinnen und Richtern
 vom ordentlichen Gericht oder der ordentlichen Schlichtungsbehörde getroffen.
 
+26
+
+Nr. 260
+
 § 78
 
 Medien
@@ -1509,23 +1502,18 @@ fest.
 
 Der Regierungsrat regelt, soweit erforderlich, das Nähere für die Strafverfolgungsbehörden.
 
-26
-
-Nr. 260
-
 4.2 Zivilverfahren
 § 79
 
 Ausstand
 Ist streitig, ob ein Ausstandsgrund besteht, entscheidet darüber
-a.
-bei den Schlichtungsbehörden: das Kantonsgericht,
+a. * bei den Schlichtungsbehörden: ein Abteilungspräsident oder eine Abteilungspräsidentin des Bezirksgerichtes des betreffenden Gerichtsbezirkes,
 b.
 bei Einzelrichterinnen und -richtern oder Mitgliedern der Abteilungen: der Abteilungspräsident oder die Abteilungspräsidentin oder ein präsidierendes Mitglied,
 c.
 bei einer ganzen Abteilung: eine andere Abteilung des Gerichts.
-d.
-bei einem ganzen erstinstanzlichen Gericht: das Kantonsgericht.
+d. * bei einem ganzen erstinstanzlichen Gericht: ein anderes, durch den Präsidenten
+oder die Präsidentin des Kantonsgerichtes bestimmtes erstinstanzliches Gericht.
 1
 
 § 80
@@ -1551,13 +1539,13 @@ e.
 Aufenthaltsnachforschungen.
 1
 
-§ 82
+§ 82 *
 
-Vertretung vor Gericht in SchKG-Sachen
-Sachwalterinnen und Sachwalter können in Summarverfahren nach Artikel 251 ZPO
-und im Beschwerdeverfahren nach den Artikeln 17 und 18 SchKG die Parteivertretung
-übernehmen (Art. 68 Abs. 2c ZPO).
-1
+…
+
+Nr. 260
+
+27
 
 § 83
 
@@ -1583,10 +1571,6 @@ die Bezirksgerichte in Angelegenheiten des Familienrechts,
 b.
 das Arbeitsgericht in Angelegenheiten des Arbeitsrechts.
 1
-
-Nr. 260
-
-27
 
 § 85
 
@@ -1615,8 +1599,15 @@ Die Staatsanwältinnen und -anwälte und die Jugendanwältinnen und -anwälte in
 
 2
 
-Sie können andere Behörden von Bund, Kantonen und Gemeinden über die eingeleiteten Strafverfahren und die Strafentscheide bei Verbrechen und Vergehen informieren, soweit diese zur Erfüllung einer gesetzlichen Aufgabe auf die Information angewiesen sind
-und das Interesse an der Information die schutzwürdigen Interessen der betroffenen Personen überwiegt.
+Sie können andere Behörden von Bund, Kantonen und Gemeinden über die eingeleiteten Strafverfahren und die Strafentscheide bei Verbrechen und Vergehen informieren,
+soweit diese zur Erfüllung einer gesetzlichen Aufgabe auf die Information angewiesen
+sind und das Interesse an der Information die schutzwürdigen Interessen der betroffenen
+Personen überwiegt.
+
+28
+
+Nr. 260
+
 2bis
 
 Sind Personen betroffen, die gestützt auf die §§ 60 und 61 des Sozialhilfegesetzes
@@ -1629,14 +1620,6 @@ Aufgabe darauf angewiesen ist.
 4
 
 Der Regierungsrat regelt das Nähere in einer Verordnung. Vorbehalten bleiben Mitteilungsrechte und -pflichten aufgrund anderer Gesetze.
-
-15
-
-SRL Nr. 892
-
-28
-
-Nr. 260
 
 § 88
 
@@ -1679,6 +1662,14 @@ nach den Bestimmungen des SchKG sofort verwertet werden können.
 
 Bei komplexen Verhältnissen kann das Konkursamt auch mit der Bewertung und Verwertung von Vermögenswerten sowie der Verteilung des Erlöses beauftragt werden.
 
+15
+
+SRL Nr. 892
+
+Nr. 260
+
+29
+
 4.3.2 Besondere Verfahren
 § 92
 
@@ -1688,15 +1679,12 @@ Oberstaatsanwältin bezeichnet.
 1
 
 2
-3
 
 Sie entscheiden über Einsprachen gegen Strafverfügungen.
 
+3
+
 In Verfahren vor Gericht überträgt der zuständige leitende Staatsanwalt oder die zuständige leitende Staatsanwältin den Fall einem Staatsanwalt oder einer Staatsanwältin.
-
-Nr. 260
-
-29
 
 § 93
 
@@ -1733,11 +1721,13 @@ die Bedeutung der Streitsache für die Parteien.
 
 Kosten
 Jede Instanz weist die bei ihr entstandenen Kosten aus.
-Mit dem Eingang der Anklageschrift beim zuständigen Gericht vergütet die
 
-Gerichtskasse der Staatsanwaltschaft sämtliche Verfahrenskosten des Vorverfahrens. Die
-Staatsanwaltschaft überweist der Gerichtskasse alle beschlagnahmten Vermögenswerte.
-Eine Rückbelastung erfolgt nur im Fall des Nichteintretens.
+Mit dem Eingang der Anklageschrift beim zuständigen Gericht vergütet die Gerichtskasse der Staatsanwaltschaft sämtliche Verfahrenskosten des Vorverfahrens. Die Staatsanwaltschaft überweist der Gerichtskasse alle beschlagnahmten Vermögenswerte. Eine
+Rückbelastung erfolgt nur im Fall des Nichteintretens.
+
+30
+
+Nr. 260
 
 § 96
 
@@ -1757,10 +1747,6 @@ zieht Bussen, Geldstrafen und Ersatzforderungen im Strafverfahren ein.
 2
 Die Gerichte und Schlichtungsbehörden können mit Ermächtigung des Kantonsgerichtes die im Zusammenhang mit der Betreibung einer Kostenforderung erforderlichen Prozesse führen.
 1
-
-30
-
-Nr. 260
 
 § 97 *
 1
@@ -1807,6 +1793,10 @@ vor dem Kantonsgericht als Aufsichtsinstanz. *
 
 Wer sich mit der blossen Anzeigestellung begnügt, hat keine Kosten zu tragen.
 
+Nr. 260
+
+31
+
 6 Übergangsbestimmungen
 § 100
 
@@ -1822,17 +1812,10 @@ Für Mandatsträgerinnen und -träger nach bisheriger Ordnung gelten die Wählba
 Für gewählte Richterinnen und Richter gelten die Unvereinbarkeiten gemäss § 10 ab
 Beginn der Amtsdauer 2011–2015 des Kantonsrates.
 
-Nr. 260
-
-31
-
-§ 100bis *
-
-Verfahren vor dem Einzelrichter oder der Einzelrichterin in Strafsachen
-gemäss Änderung vom 12. Dezember 2016
-1
+§ 100bis * Verfahren vor dem Einzelrichter oder der Einzelrichterin in Strafsachen gemäss Änderung vom 12. Dezember 2016
 Für Verfahren, die bei Inkrafttreten der geänderten Bestimmung von § 35 Absatz 2b
 beim Gericht hängig sind, gilt das bisherige Recht. Für alle anderen Verfahren gilt ab Inkrafttreten der neuen Bestimmung die neue Kompetenzordnung.
+1
 
 § 101
 
@@ -1852,8 +1835,9 @@ hängigen Verfahren gelten als bei dem nach neuem Recht zuständigen Friedensric
 oder der zuständigen Friedensrichterin eingereicht.
 2
 
-Die an einem aufgehobenen Amtsgericht hängigen Verfahren gelten als beim nach neuem Recht zuständigen Gericht eingereicht. Verschiebt sich lediglich die Einteilung des
-Gerichtskreises, wird das Verfahren am bisher zuständigen Gericht weitergeführt.
+Die an einem aufgehobenen Amtsgericht hängigen Verfahren gelten als beim nach
+neuem Recht zuständigen Gericht eingereicht. Verschiebt sich lediglich die Einteilung
+des Gerichtskreises, wird das Verfahren am bisher zuständigen Gericht weitergeführt.
 3
 
 Die an einem Amtsgericht hängigen arbeitsrechtlichen Verfahren werden beim bisher
@@ -1868,6 +1852,10 @@ Verfahren vor Jugendgerichten
 Die bei den Jugendgerichten im Zeitpunkt des Inkrafttretens der Schweizerischen Jugendstrafprozessordnung hängigen Verfahren werden vom neuen Jugendgericht weitergeführt.
 1
 
+32
+
+Nr. 260
+
 § 104
 
 Verfahren vor Amtsstatthaltern und kantonalen Untersuchungsrichterinnen oder bei der altrechtlichen Staatsanwaltschaft
@@ -1875,11 +1863,6 @@ Verfahren vor Amtsstatthaltern und kantonalen Untersuchungsrichterinnen oder bei
 Die beim Amtsstatthalter oder bei der Amtsstatthalterin oder beim kantonalen Untersuchungsrichter oder bei der kantonalen Untersuchungsrichterin hängigen Verfahren werden vom Staatsanwalt oder der Staatsanwältin der zuständigen Abteilung weitergeführt.
 Verfahren, welche im Übertretungsstrafverfahren durchzuführen sind, sind von einem
 Übertretungsstrafrichter oder einer Übertretungsstrafrichterin weiterzuführen.
-
-32
-
-Nr. 260
-
 2
 
 Die bei der bisherigen Staatsanwaltschaft hängigen Verfahren werden durch die Oberstaatsanwaltschaft weitergeführt. Die Oberstaatsanwaltschaft kann die Weiterführung eines hängigen Verfahrens auch einem Staatsanwalt oder einer Staatsanwältin übertragen.
@@ -1909,18 +1892,11 @@ Gesetz über die Gerichtsorganisation vom 28. Januar 191316,
 b.
 Gesetz über die Zivilprozessordnung vom 27. Juni 199417,
 c.
-Gesetz über die Schlichtungsbehörde für Miete und Pacht vom 27. Juni 1994 18,
+Gesetz über die Schlichtungsbehörde für Miete und Pacht vom 27. Juni 199418,
 d.
 Gesetz über die Kosten im Verfahren vor Gerichtsbehörden (Gerichtskostengesetz) vom 8. März 196619,
 e.
 Gesetz über das Arbeitsgericht vom 8. März 197720,
-f.
-Gesetz über die Schlichtungsstelle nach dem eidgenössischen Gleichstellungsgesetz vom 29. Juni 199821,
-g.
-Grossratsbeschluss über die Anwendung des summarischen Verfahrens bei bundesrechtlichen Zivilstreitigkeiten vom 27. Juni 199422,
-h.
-Grossratsbeschluss über die Zahl der Kriminalrichterinnen und -richter sowie der
-Ersatzmitglieder des Kriminalgerichts vom 12. September 2005 23,
 1
 
 16
@@ -1928,20 +1904,17 @@ Ersatzmitglieder des Kriminalgerichts vom 12. September 2005 23,
 18
 19
 20
-21
-22
-23
 
 G IX 315 (SRL Nr. 260)
 G 1994 229 (SRL Nr. 260a)
 G 1994 339 (SRL Nr. 263)
 G XVII 10 (SRL Nr. 264)
 G 1977 45 (SRL Nr. 275)
-G 1998 293 (SRL Nr. 278)
-G 1994 157 (SRL Nr. 260c)
-G 2005 291 (SRL Nr. 267a)
 
 Nr. 260
+f.
+g.
+h.
 i.
 j.
 k.
@@ -1954,9 +1927,9 @@ q.
 r.
 s.
 
-t.
-u.
-
+21
+22
+23
 24
 25
 26
@@ -1968,11 +1941,13 @@ u.
 32
 33
 34
-35
-36
 
 33
 
+Gesetz über die Schlichtungsstelle nach dem eidgenössischen Gleichstellungsgesetz vom 29. Juni 199821,
+Grossratsbeschluss über die Anwendung des summarischen Verfahrens bei bundesrechtlichen Zivilstreitigkeiten vom 27. Juni 199422,
+Grossratsbeschluss über die Zahl der Kriminalrichterinnen und -richter sowie der
+Ersatzmitglieder des Kriminalgerichts vom 12. September 200523,
 Grossratsbeschluss über die Organisation des Amtsgerichts Luzern-Stadt vom
 22. November 199924,
 Grossratsbeschluss über die Organisation des Amtsgerichts Luzern-Land vom
@@ -1985,19 +1960,16 @@ November 199929,
 Grossratsbeschluss über den Beginn der Amtsdauer an den Amtsgerichten vom
 2. Dezember 199630,
 Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Escholzmatt
-und Marbach zu einem Friedensrichterkreis vom 22. November 1999 31,
+und Marbach zu einem Friedensrichterkreis vom 22. November 199931,
 Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Pfaffnau und
 Roggliswil zu einem Friedensrichterkreis vom 9. Mai 200032,
 Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Rickenbach
 und Pfeffikon zu einem Friedensrichterkreis vom 19. Januar 200433,
-Kantonsratsbeschluss über die Aufteilung der Friedensrichterkreise Aesch und Römerswil und über die Vereinigung der Gemeinden Altwis, Ermensee, Gelfingen,
-Hämikon, Hitzkirch, Mosen, Müswangen, Retschwil und Sulz zum Friedensrichterkreis Hitzkirch vom 4. März 200834,
-Kantonsratsbeschluss über die Zahl und die Zusammensetzung der Berufsgruppen
-des Arbeitsgerichtes zur Bestellung der Fachrichterinnen und -richter vom 9. März
-200935,
-Grossratsbeschluss über die Zahl der Amtsstatthalter und Amtsstatthalterinnen
-vom 8. Mai 200136,
-
+Kantonsratsbeschluss über die Aufteilung der Friedensrichterkreise Aesch und
+Römerswil und über die Vereinigung der Gemeinden Altwis, Ermensee, Gelfingen, Hämikon, Hitzkirch, Mosen, Müswangen, Retschwil und Sulz zum Friedensrichterkreis Hitzkirch vom 4. März 200834,
+G 1998 293 (SRL Nr. 278)
+G 1994 157 (SRL Nr. 260c)
+G 2005 291 (SRL Nr. 267a)
 G 2000 129 (SRL Nr. 268)
 G 2000 131 (SRL Nr. 268a)
 G 2002 42 (SRL Nr. 268b)
@@ -2009,19 +1981,23 @@ G 2000 141 (SRL Nr. 270)
 G 2000 201 (SRL Nr. 270a)
 G 2004 26 (SRL Nr. 271a)
 G 2008 121 (SRL Nr. 271d)
-G 2009 75 (SRL Nr. 277)
-G 2001 121 (SRL Nr. 309)
 
 34
 
 Nr. 260
 
-v.
+t.
 
+Kantonsratsbeschluss über die Zahl und die Zusammensetzung der Berufsgruppen
+des Arbeitsgerichtes zur Bestellung der Fachrichterinnen und -richter vom 9. März
+200935,
+Grossratsbeschluss über die Zahl der Amtsstatthalter und Amtsstatthalterinnen
+vom 8. Mai 200136,
 Grossratsbeschluss über die Errichtung eines kantonalen Untersuchungsrichteramtes vom 23. Juni 199837,
-Grossratsbeschluss über die Zahl der kantonalen Untersuchungsrichterinnen und
--richter vom 29. November 200438.
+Grossratsbeschluss über die Zahl der kantonalen Untersuchungsrichterinnen und richter vom 29. November 200438.
 
+u.
+v.
 w.
 
 § 107
@@ -2041,7 +2017,7 @@ Kantonsratsgesetz vom 28. Juni 197643,
 e.
 Gesetz über die Verwaltungsrechtspflege vom 3. Juli 197244,
 f.
-Gesetz über die Organisation des Verwaltungsgerichts vom 3. Juli 1972 45,
+Gesetz über die Organisation des Verwaltungsgerichts vom 3. Juli 197245,
 g.
 Behördengesetz vom 17. November 197046,
 h.
@@ -2051,14 +2027,10 @@ Gemeindegesetz vom 4. Mai 200448,
 j.
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November
 200049,
-k.
-Grundbuch-Gesetz vom 14. Juli 193050,
-l.
-Beurkundungsgesetz vom 18. September 197351,
-m.
-Anwaltsgesetz vom 4. März 200252,
 1
 
+35
+36
 37
 38
 39
@@ -2073,10 +2045,9 @@ Anwaltsgesetz vom 4. März 200252,
 47
 48
 49
-50
-51
-52
 
+G 2009 75 (SRL Nr. 277)
+G 2001 121 (SRL Nr. 309)
 G 1998 181 (SRL Nr. 318)
 G 2004 552 (SRL Nr. 319)
 Die Erlassänderungen, die der Kantonsrat am 10. Mai 2010 zusammen mit dem Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren beschlossen hat, bilden gemäss
@@ -2093,11 +2064,11 @@ SRL Nr. 50
 SRL Nr. 51
 SRL Nr. 150
 SRL Nr. 200
-SRL Nr. 225
-SRL Nr. 255
-SRL Nr. 280
 
 Nr. 260
+k.
+l.
+m.
 n.
 o.
 p.
@@ -2112,6 +2083,9 @@ x.
 y.
 z.
 
+Grundbuch-Gesetz vom 14. Juli 193050,
+Beurkundungsgesetz vom 18. September 197351,
+Anwaltsgesetz vom 4. März 200252,
 Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom
 22. Oktober 199653,
 Gesetz über die Strafprozessordnung vom 3. Juni 195754,
@@ -2121,9 +2095,7 @@ Finanzkontrollgesetz vom 8. März 200457,
 Steuergesetz vom 22. November 199958,
 Fischereigesetz vom 30. Juni 199759,
 Kantonales Jagdgesetz vom 5. Dezember 198960,
-Gesetz betreffend die Einführung des eidgenössischen Fabrikgesetzes vom
-18. Juni 1914 (Verfahren für Zivilstreitigkeiten aus dem Dienstverhältnis und
-kantonales Einigungsamt) vom 29. November 192661,
+Gesetz betreffend die Einführung des eidgenössischen Fabrikgesetzes vom 18. Juni 1914 (Verfahren für Zivilstreitigkeiten aus dem Dienstverhältnis und kantonales Einigungsamt) vom 29. November 192661,
 Einführungsgesetz zum Bundesgesetz über die Krankenversicherung vom
 23. März 199862,
 Sozialhilfegesetz vom 24. Oktober 198963,
@@ -2136,6 +2108,9 @@ Inkrafttreten
 Das Gesetz tritt am 1. Januar 2011 in Kraft. Es unterliegt dem fakultativen Referendum66.
 1
 
+50
+51
+52
 53
 54
 55
@@ -2151,6 +2126,11 @@ Das Gesetz tritt am 1. Januar 2011 in Kraft. Es unterliegt dem fakultativen Refe
 65
 66
 
+35
+
+SRL Nr. 225
+SRL Nr. 255
+SRL Nr. 280
 SRL Nr. 290
 SRL Nr. 305
 SRL Nr. 350
@@ -2165,8 +2145,6 @@ SRL Nr. 892
 SRL Nr. 945
 SRL Nr. 955
 Die Referendumsfrist lief am 21. Juli 2010 unbenützt ab (K 2010 2109).
-
-35
 
 36
 
@@ -2209,11 +2187,13 @@ Titel 2.2.3
 § 22d
 § 35 Abs. 1, h.
 § 35 Abs. 1, k.
+§ 35 Abs. 1, l.
 § 35 Abs. 2, b.
 § 35 Abs. 2bis
 Titel 2.4
 § 37a
 § 39 Abs. 2
+§ 46 Abs. 1, c.
 Titel 2.6
 § 51 Abs. 1
 § 52
@@ -2222,6 +2202,9 @@ Titel 2.6
 § 56 Abs. 3
 § 65 Abs. 3
 Titel 4
+§ 79 Abs. 1, a.
+§ 79 Abs. 1, d.
+§ 82
 § 87 Abs. 1
 § 87 Abs. 2bis
 § 94 Abs. 1, d.
@@ -2229,8 +2212,6 @@ Titel 4
 § 94 Abs. 2, c.
 § 97
 § 98 Abs. 1bis
-§ 99 Abs. 1
-§ 100bis
 
 Beschlussdatum
 10.05.2010
@@ -2268,11 +2249,13 @@ Beschlussdatum
 14.05.2012
 13.12.2011
 14.05.2012
+10.09.2018
 12.12.2016
 12.12.2016
 14.05.2012
 14.05.2012
 14.05.2012
+10.09.2018
 13.09.2010
 13.09.2010
 13.09.2010
@@ -2281,6 +2264,9 @@ Beschlussdatum
 13.09.2010
 14.05.2012
 14.05.2012
+10.09.2018
+10.09.2018
+10.09.2018
 13.12.2011
 27.01.2014
 14.05.2012
@@ -2288,8 +2274,6 @@ Beschlussdatum
 14.05.2012
 14.05.2012
 01.12.2014
-14.05.2012
-12.12.2016
 
 Inkrafttreten
 01.01.2011
@@ -2327,11 +2311,13 @@ Inkrafttreten
 01.06.2013
 01.01.2013
 01.06.2013
+01.01.2019
 01.04.2017
 01.04.2017
 01.06.2013
 01.06.2013
 01.06.2013
+01.01.2019
 01.01.2011
 01.01.2011
 01.01.2011
@@ -2340,6 +2326,9 @@ Inkrafttreten
 01.01.2011
 01.09.2012
 01.06.2013
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2013
 01.05.2014
 01.06.2013
@@ -2347,8 +2336,6 @@ Inkrafttreten
 01.06.2013
 01.06.2013
 01.07.2015
-01.06.2013
-01.04.2017
 
 Änderung
 Erstfassung
@@ -2387,6 +2374,7 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -2399,13 +2387,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 eingefügt
 aufgehoben
 geändert
 geändert
-geändert
-eingefügt
 geändert
 eingefügt
 
@@ -2445,11 +2435,13 @@ G 2012 189
 G 2012 189
 G 2012 45
 G 2012 207
+G 2018-063
 G 2017-036
 G 2017-036
 G 2012 189
 G 2012 189
 G 2012 189
+G 2018-063
 G 2010 252
 G 2010 252
 G 2010 252
@@ -2458,6 +2450,9 @@ G 2012 189
 G 2010 252
 G 2012 209
 G 2012 189
+G 2018-063
+G 2018-063
+G 2018-063
 G 2012 45
 G 2014 166
 G 2012 189
@@ -2465,12 +2460,32 @@ G 2012 207
 G 2012 207
 G 2012 189
 G 2015 54
+
+Nr. 260
+Element
+§ 99 Abs. 1
+§ 100bis
+
+37
+Beschlussdatum
+14.05.2012
+12.12.2016
+
+Inkrafttreten
+01.06.2013
+01.04.2017
+
+Änderung
+geändert
+eingefügt
+
+Fundstelle G
 G 2012 207
 G 2017-036
 
-Nr. 260
+38
 
-37
+Nr. 260
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -2531,6 +2546,9 @@ Beschlussdatum
 12.12.2016
 15.05.2017
 04.12.2017
+10.09.2018
+10.09.2018
+10.09.2018
 
 Inkrafttreten
 01.01.2011
@@ -2590,6 +2608,9 @@ Inkrafttreten
 01.04.2017
 01.09.2017
 01.04.2018
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
@@ -2649,6 +2670,9 @@ Titel 4
 § 100bis
 § 21 Abs. 2
 § 4 Abs. 1, c.
+§ 35 Abs. 1, l.
+§ 46 Abs. 1, c.
+§ 79 Abs. 1, a.
 
 Änderung
 Erstfassung
@@ -2708,6 +2732,9 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
+geändert
 
 Fundstelle G
 K 2010 1415 | G 2010 129
@@ -2767,3 +2794,28 @@ G 2017-036
 G 2017-036
 G 2017-085
 G 2018-014
+G 2018-063
+G 2018-063
+G 2018-063
+
+Nr. 260
+Beschlussdatum
+10.09.2018
+10.09.2018
+
+39
+Inkrafttreten
+01.01.2019
+01.01.2019
+
+Element
+§ 79 Abs. 1, d.
+§ 82
+
+Änderung
+geändert
+aufgehoben
+
+Fundstelle G
+G 2018-063
+G 2018-063
