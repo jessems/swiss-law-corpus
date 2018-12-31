@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "624.111"
 title: "Reglement über die Aufnahme in die gymnasialen Maturitätsschulen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/85434/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/85436/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17369"
 format: "pdf"
 ---
@@ -16,10 +16,11 @@ Reglement über die Aufnahme in die gymnasialen Maturitätsschulen
 
 (Vom 24. September 1997)
 
-Der Erziehungsrat des Kantons Schwyz, 3
-gestützt auf §§ 13 und 16 des Mittelschulgesetzes vom 20. Mai 2009, 4
+Der Erziehungsrat des Kantons Schwyz,3
+gestützt auf §§ 13 und 16 des Mittelschulgesetzes vom 20. Mai 2009,4
 
 beschliesst:
+
 I. Allgemeine Bestimmungen
 Vorbemerkung
 Die Weisungen verzichten auf eine Verwendung der weiblichen Begriffsbezeichnungen. Selbstverständlich beziehen sie sich gleicherweise auf beide Geschlechter.
@@ -59,24 +60,25 @@ Verfahren besteht im Wesentlichen aus einer Beurteilung der abgebenden Stufe
 sowie einer Aufnahmeprüfung. Es ist in § 9 detailliert geregelt.
 2
 Mit dem Aufnahmeverfahren wird festgestellt, ob der Bewerber die Voraussetzungen für den Besuch der gymnasialen Maturitätsschule mitbringt.
-3
-Der Bewerber hat mit der Anmeldung ein Bewerbungsschreiben einzureichen,
-aus dem seine Motivation für den Besuch einer gymnasialen Maturitätsschule
 1
 
-SRSZ 1.2.2018
+SRSZ 1.2.2019
 
 1
 
 624.111
+Der Bewerber hat mit der Anmeldung ein Bewerbungsschreiben einzureichen,
+aus dem seine Motivation für den Besuch einer gymnasialen Maturitätsschule
 hervorgeht. Dieses Schreiben hat keinen direkten Einfluss auf die Aufnahme. Es
 dient als Gesprächsgrundlage der persönlichen Evaluation nach dem ersten
 Ausbildungsjahr.
+
+3
+
 §59
 
 Prüfungstermine, Gebühren
 
-1
 An jeder gymnasialen Maturitätsschule findet mindestens einmal im Jahr eine
 Aufnahmeprüfung statt.
 2
@@ -86,29 +88,30 @@ Maturitätsschulen am gleichen Tag statt.
 Für eine ausserordentliche Aufnahmeprüfung und in Fällen, wo sich jemand
 während der Prüfung zurückzieht oder nach derselben auf den Schuleintritt
 verzichtet, wird gemäss § 9 Abs. 3 der Vollzugsverordnung zum Mittelschulgesetz eine Gebühr von Fr. 100.-- erhoben.
+1
 
 §6
 
 Organisation der Prüfungen
 
-1
 Die Schulleiter sind Prüfungsleiter. Sie informieren die Öffentlichkeit über die
 Prüfungstermine und stellen den Prüfungsplan auf.
 2
 Die Lehrer der Abgeberschulen können für die Durchführung und Beurteilung
 der Prüfungen beigezogen werden. Sie bezeichnen ihre Delegierten selber.
+1
 
 § 6a 10
 
 Unredlichkeiten
 
-1
 Das Benützen unerlaubter Hilfsmittel oder jede andere Unredlichkeit hat die
 sofortige Wegweisung von der Aufnahmeprüfung durch die Schulleitung zu Folge.
 2
 Wird der Betrug erst nach Beendigung der Prüfung entdeckt, gilt die Prüfung
 als nicht bestanden. Liegt nur der begründete Verdacht eines solchen Betruges
 vor, entscheidet die Schulleitung über eine Wiederholung der Prüfung.
+1
 
 §7
 
@@ -127,9 +130,9 @@ II. Aufnahme in die Eintrittsklassen
 
 Ermittlung der Teilpunktzahlen
 
-1
 Im Aufnahmeverfahren sind aus folgenden zwei Bereichen Teilpunktzahlen zu
 ermitteln:
+1
 
 2
 
@@ -142,12 +145,11 @@ Diese setzt sich wie folgt zusammen:
 20%
 - Mathematik
 40%
-- Mensch + Umwelt (Durchschnitt aus Naturlehre,
-Geschichte und Geografie).
+- Natur, Mensch, Gesellschaft (Durchschnitt aus "Natur und
+Technik" und "Räume, Zeiten, Gesellschaften").
 20%
-Die Durchschnittsnote der Fächergruppen wird mit dem Faktor 3 multipliziert.
 (Massgebend ist der Durchschnitt des letzten vor der Aufnahmeprüfung ausgestellten Zeugnisses. Bei Noten der kooperativen Sekundarstufe I aus Niveau-Fächern B wird bei der Zeugnisnote je 1 Punkt in Abzug gebracht.)
-Teilpunktzahl max. 18.
+Teilpunktzahl max. 18
 b) Aufnahmeprüfung:
 - Deutsch (schriftlich)
 1 Note
@@ -163,11 +165,11 @@ Die Gesamtpunktzahl beträgt max. 36.
 
 Prüfungsausschuss
 
-1
 Die Planung, Aufgabenstellung, Zeitvorgaben und Formulierung der Beurteilungskriterien der schriftlichen und mündlichen Prüfungen gemäss § 9 Abs. 1
 Bst. b obliegen einem kantonalen Prüfungsausschuss. Dieser wird, unter Berücksichtigung der in Abs. 2 definierten Rahmenvorgaben im Auftrag des Erziehungsrates durch das Bildungsdepartement bestimmt.
 2
 Der Prüfungsausschuss setzt sich aus Fachvertretern zusammen, wobei Fachlehrpersonen der Prüfungsfächer von Abgeber- und Abnehmerschulen zu gleichen Teilen vertreten sind.
+1
 
 § 11 14
 
@@ -182,19 +184,17 @@ Aufnahme
 Wer mindestens 27 Punkte erreicht, wird definitiv aufgenommen.
 Bei einer Abweichung von höchstens 0.5 Punkten nach unten und beim Vorliegen einer positiven Empfehlung der Abgeberschule kann die Schulleitung
 einen Kandidaten zulassen, um besonderen Umständen Rechnung zu tragen.
-
+3
+Eine Aufnahme gilt in der Regel für den Eintritt in das nächste Schuljahr. In
+Ausnahmefällen verlängert sich die Gültigkeit der Aufnahme bis zum übernächsten Schuljahr.
 1
 2
 
-SRSZ 1.2.2018
+SRSZ 1.2.2019
 
 3
 
 624.111
-Eine Aufnahme gilt in der Regel für den Eintritt in das nächste Schuljahr. In
-Ausnahmefällen verlängert sich die Gültigkeit der Aufnahme bis zum übernächsten Schuljahr.
-3
-
 § 13
 
 Übertritt von privatem Untergymnasium
@@ -240,33 +240,34 @@ IV. Schlussbestimmungen
 
 Rechtsmittel
 
-1
 Entscheide, die aufgrund dieses Reglements gefällt werden, können nach den
 Bestimmungen über die Verwaltungsrechtspflege beim Regierungsrat angefochten werden (§ 39 des Mittelschulgesetzes).
 2
 Die Bewerber sind mit der Mitteilung über den Prüfungsausgang auf die Beschwerdemöglichkeit aufmerksam zu machen.
+1
 
-4
-
-624.111
 § 19
 
 Inkrafttreten
 
 Die erlassenen Weisungen über die Aufnahme in die Gymnasien vom 20. März
-1990 19 werden aufgehoben.
-2
-Diese Weisungen treten am 1. Oktober 1997 in Kraft 20 und finden erstmals
+199019 werden aufgehoben.
+
+1
+
+4
+
+624.111
+Diese Weisungen treten am 1. Oktober 1997 in Kraft20 und finden erstmals
 Anwendung für die Eintritte ins Schuljahr 1998/99.
 3
 Sie werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
-1
+2
 
 1
 
-GS 19-219 mit Änderungen vom 16. Mai 2001 (GS 20-105), vom 4. September 2002 (GS 20263), vom 11. September 2006 (GS 21-89), vom 11. September 2009 (Änderung erziehungsrätliche Weisungen, GS 22-75a), vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98), vom 18. Februar 2015 (GS 24-41) und vom 1. Dezember 2017 (ERB Änderung
-der Aufnahmebedingungen für die Fachmittelschulen und die gymnasialen Maturitätsschulen, GS
-25-17b).
+GS 19-219 mit Änderungen vom 16. Mai 2001 (GS 20-105), vom 4. September 2002 (GS 20263), vom 11. September 2006 (GS 21-89), vom 11. September 2009 (Änderung erziehungsrätliche Weisungen, GS 22-75a), vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98), vom 18. Februar 2015 (GS 24-41), vom 1. Dezember 2017 (ERB Änderung der
+Aufnahmebedingungen für die Fachmittelschulen und die gymnasialen Maturitätsschulen, GS 2517b) und vom 27. September 2018 (GS 25-32).
 2
 Titel in der Fassung vom 11. September 2009.
 3
@@ -302,12 +303,10 @@ Fassung vom 12. Dezember 2013.
 
 12
 
-Abs. 2 in der Fassung vom 11. September 2006; Abs. 1 in der Fassung vom 18. Februar 2015.
-
+Abs. 2 in der Fassung vom 11. September 2006; Abs. 1 Bst. b in der Fassung vom 18. Februar
+2015; Abs. 1 Bst. a in der Fassung vom 27. September 2018.
 13
-
 Abs. 1 in der Fassung vom 11. September 2009.
-
 14
 
 Fassung vom 11. September 2006.
@@ -323,20 +322,22 @@ Fassung vom 1. Dezember 2017.
 17
 
 Fassung vom 11. September 2009.
+Abs. 1 in der Fassung vom 12. Dezember 2013.
 
 18
+19
 
-Abs. 1 in der Fassung vom 12. Dezember 2013.
 GS 18-45.
 
-19
 20
 
 Änderung vom 16. Mai 2001 am 1. August 2001 (Abl 2001 1012), vom 4. September 2002
 am 1. Oktober 2002 (Abl 2002 1526) mit erstmaliger Anwendung für die Eintritte ins Schuljahr
 2003/2004, vom 11. September 2006 am 1. Oktober 2006 (Abl 2006 1694), vom 11. September 2009 am 1. Oktober 2009 (Abl 2009 2200), vom 12. Dezember 2013 am 1. Januar 2014
-(Abl 2014 10), vom 18. Februar 2015 am 1. Oktober 2015 (Abl 2015 1187) und vom 1. Dezember 2017 am 1. Januar 2018 (Abl 2018 16) in Kraft getreten.
+(Abl 2014 10), vom 18. Februar 2015 am 1. Oktober 2015 (Abl 2015 1187), vom 1. Dezember
+2017 am 1. Januar 2018 (Abl 2018 16) und vom 27. September 2018 am 1. Januar 2019 (Abl
+2018 2531) in Kraft getreten.
 
-SRSZ 1.2.2018
+SRSZ 1.2.2019
 
 5
