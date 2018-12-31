@@ -3,263 +3,143 @@ jurisdiction: "BE"
 number: "668.61"
 title: "Verordnung betreffend den Vollzug des Bundesgesetzes über die Wehrpflichtersatzabgabe"
 lang: "fr"
-version: "2012-05-01"
-source: "https://www.lexfind.ch/tolv/109059/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/253632/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20515"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Ordonnance portant exécution de la loi fédérale sur la taxe d'exemption de l'obligation de servir \* (OCTEO)
 
-668.61
-
-Ordonnance
-portant exécution de la loi fédérale sur la taxe d'exemption de l'obligation
-de servir * (OCTEO)
-du 28.01.2004 (état au 01.05.2012)
+du 28.01.2004 (état au 01.01.2019)
 
 Le Conseil-exécutif du canton de Berne,
-vu les articles 22, alinéa 4, et 33, alinéa 2, de la loi fédérale du 12 juin 1959 sur
-la taxe d'exemption de l'obligation de servir (LTEO)1),
-sur proposition de la Direction de la police et des affaires militaires,
+
+vu l'article 22, alinéa 4 de la loi fédérale du 12 juin 1959 sur la taxe d'exemption de l'obligation de servir (LTEO)[^1],
+
+sur proposition de la Direction de la police et des affaires militaires, \*
+
 arrête:
-Art. 1
-Autorité cantonale
-1
-L'Office de la sécurité civile, du sport et des affaires militaires remplit les
-tâches qui incombent à l'autorité cantonale de la taxe d'exemption de
-l'obligation de servir au sens de l'article 22, alinéa 4 LTEO 2).
-2
 
-Il prend les dispositions nécessaires à l'exécution.
+###### Art. 1 Autorité cantonale
 
-Art. 2
-Commission de recours
-1
-L'autorité de recours cantonale est la Commission des recours en matière
-fiscale du canton de Berne.
-Art. 3
-Chef ou cheffe de section
-1
-Le chef ou la cheffe de section
-a
-b
-c
+<sup>1</sup> L'Office de la sécurité civile, du sport et des affaires militaires remplit les tâches qui incombent à l'autorité cantonale de la taxe d'exemption de l'obligation de servir au sens de l'article 22, alinéa 4 LTEO[^2].
 
-annonce l'arrivée dans le canton et le départ des assujettis à la taxe;
-apporte son concours en cas de sursis;
-apporte son concours pour les recherches.
+<sup>2</sup> Il prend les dispositions nécessaires à l'exécution.
 
-Art. 4
-Tenue des registres
-1
-L'autorité cantonale de la taxe d'exemption tient les registres des assujettis à
-la taxe.
+###### Art. 2 Autorité de recours \*
 
-1)
+<sup>1</sup> L'autorité de recours cantonale est la Commission des recours en matière fiscale. \*
 
-RS 661
-RS 661
-* Tableaux des modifications à la fin du document
-04-13
-2)
+###### Art. 3 Commandement d'arrondissement \*
 
-668.61
+<sup>1</sup> Le commandement d'arrondissement \*
 
-2
+- a annonce l'arrivée dans le canton et le départ des assujettis à la taxe;
+- b \*…
+- c apporte son concours pour les recherches.
 
-Art. 5
-Intendance cantonale des impôts
-1
-L'Intendance cantonale des impôts communique à l'autorité de la taxe
-d'exemption les données suivantes sur chaque assujetti domicilié dans le
-canton:
-a*
-b
-c
+###### Art. 4 Tenue des registres
 
-les éléments de revenu déterminants pour fixer la taxe et la percevoir, sur
-la base de l'assujettissement à l'impôt fédéral direct ou, à défaut, à l'impôt
-cantonal;
-le résultat des révisions pour l'impôt fédéral direct ou l'impôt cantonal;
-l'ouverture et le résultat de procédures en rappel d’impôt concernant
-l'impôt fédéral direct ou l'impôt cantonal.
+<sup>1</sup> L'autorité cantonale de la taxe d'exemption tient les registres des assujettis à la taxe.
 
-Art. 6
-Accès aux données
-1
-L'Intendance cantonale des impôts garantit à l'autorité de la taxe d'exemption
-la consultation des dossiers relatifs à l'impôt fédéral direct et à l'impôt cantonal
-des assujettis. Elle lui donne accès à toutes les données nécessaires à la
-taxation et à la perception de la taxe, selon une procédure d'appel; la livraison,
-sur support de données, est mensuelle.
-Art. 7 *
-Sursis et remise
-1
-L'autorité de la taxe d'exemption est compétente pour l'octroi du sursis et pour
-la remise de la taxe d'exemption.
-2
+###### Art. 5 Intendance cantonale des impôts
 
-Les décisions de remise peuvent être contestées par un recours devant la
-Commission des recours en matière fiscale du canton de Berne.
-Art. 8 *
+<sup>1</sup> L'Intendance cantonale des impôts communique à l'autorité de la taxe d'exemption les données suivantes sur chaque assujetti domicilié dans le canton:
 
-…
+- a \* les éléments de revenu déterminants pour fixer la taxe et la percevoir, sur la base de l'assujettissement à l'impôt fédéral direct;
+- b \* le résultat des révisions pour l'impôt fédéral direct;
+- c \* l'ouverture et le résultat de procédures en rappel d’impôt concernant l'impôt fédéral direct.
 
-Art. 9
-Vérification des comptes
-1
-Le Contrôle des finances vérifie les comptes de l'autorité de la taxe
-d'exemption.
+###### Art. 6 Consultation des données et accès aux données \*
 
-3
+<sup>1</sup> L'Intendance cantonale des impôts \*
 
-668.61
+- a \* garantit à l'autorité de la taxe d'exemption la consultation des dossiers relatifs à l'impôt fédéral direct des assujettis;
+- b \* donne accès à toutes les données nécessaires à la taxation et à la perception de la taxe.
 
-Art. 10
-Poursuite pénale
-1
-L'autorité ordinaire de poursuite pénale au sens de l'article 44, alinéa 2
-LTEO1) est déterminée en vertu de la législation sur l'organisation judiciaire et
-du code de procédure pénale suisse du 5 octobre 2007 (CPP) 2) et de la loi du
-11 juin 2009 portant introduction du code de procédure civile, du code de
-procédure pénale et de la loi sur la procédure pénale applicable aux mineurs
-(LiCPM)3). *
-2
+<sup>2</sup> L'accès est donné plusieurs fois par année selon une procédure d'appel. \*
 
-Lorsque le jugement d'un tribunal est demandé, conformément à l'article 44,
-alinéa 4 LTEO, suite à un prononcé administratif de l’autorité de la taxe
-d’exemption, l'autorité judiciaire compétente est le tribunal pénal ordinaire au
-lieu de domicile de la personne assujettie à la taxe.
-Art. 11
-Abrogation d'un acte législatif
-1
-L'ordonnance du 29 octobre 1997 portant exécution de la loi fédérale sur la
-taxe d'exemption de l'obligation de servir (OCTEO; RSB 668.61) est abrogée.
-Art. 12
-Entrée en vigueur
-1
-La présente ordonnance entre en vigueur le 1er avril 2004.
+###### Art. 7 \* Sursis et remise
 
-Berne, le 28 janvier 2004
+<sup>1</sup> L'autorité de la taxe d'exemption est compétente pour l'octroi du sursis et pour la remise de la taxe d'exemption.
 
-1)
-2)
-3)
+<sup>2</sup> Les décisions de remise peuvent être contestées par un recours devant la Commission des recours en matière fiscale du canton de Berne.
 
-RS 661
-RS 312.0; FF 2007 6583
-RSB 271.1
+###### Art. 8 \*…
 
-Au nom du Conseil-exécutif,
-le président: Gasche
-le chancelier: Nuspliger
+###### Art. 9 Vérification des comptes
 
-668.61
+<sup>1</sup> Le Contrôle des finances vérifie les comptes de l'autorité de la taxe d'exemption.
 
-4
+###### Art. 10 Poursuite pénale
+
+<sup>1</sup> L'autorité ordinaire de poursuite pénale au sens de l'article 44, alinéa 2 LTEO[^3] est déterminée en vertu de la législation sur l'organisation judiciaire et du code de procédure pénale suisse du 5 octobre 2007 (CPP)[^4] et de la loi du 11 juin 2009 portant introduction du code de procédure civile, du code de procédure pénale et de la loi sur la procédure pénale applicable aux mineurs (LiCPM)[^5]. \*
+
+<sup>2</sup> Lorsque le jugement d'un tribunal est demandé, conformément à l'article 44, alinéa 4 LTEO, suite à un prononcé administratif de l’autorité de la taxe d’exemption, l'autorité judiciaire compétente est le tribunal pénal ordinaire au lieu de domicile de la personne assujettie à la taxe.
+
+###### Art. 11 Abrogation d'un acte législatif
+
+<sup>1</sup> L'ordonnance du 29 octobre 1997 portant exécution de la loi fédérale sur la taxe d'exemption de l'obligation de servir (OCTEO; RSB 668.61) est abrogée.
+
+###### Art. 12 Entrée en vigueur
+
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> avril 2004.
+
+Berne, le 28 janvier 2004 Au nom du Conseil-exécutif, le président: Gasche le chancelier: Nuspliger
 
 Tableau des modifications par date de décision
-Décision
-28.01.2004
-04.06.2008
 
-Entrée en
-vigueur
-01.04.2004
-01.01.2009
-
-04.06.2008
-27.10.2010
-01.02.2012
-01.02.2012
-
-01.01.2009
-01.01.2011
-01.05.2012
-01.05.2012
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-Titre de l'acte
-législatif
-Art. 7
-Art. 10 al. 1
-Art. 5 al. 1, a
-Art. 8
-
-première version
-modifié
-
-04-13
-08-76
-
-modifié
-modifié
-modifié
-abrogé
-
-08-76
-10-108
-12-23
-12-23
-
-5
-
-668.61
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 28.01.2004 | 01.04.2004 | Texte législatif | première version | 04-13 |
+| 04.06.2008 | 01.01.2009 | Titre de l'acte législatif | modifié | 08-76 |
+| 04.06.2008 | 01.01.2009 | Art. 7 | modifié | 08-76 |
+| 27.10.2010 | 01.01.2011 | Art. 10 al. 1 | modifié | 10-108 |
+| 01.02.2012 | 01.05.2012 | Art. 5 al. 1, a | modifié | 12-23 |
+| 01.02.2012 | 01.05.2012 | Art. 8 | abrogé | 12-23 |
+| 21.11.2018 | 01.01.2019 | Préambule | modifié | 18-097 |
+| 21.11.2018 | 01.01.2019 | Art. 2 | titre modifié | 18-097 |
+| 21.11.2018 | 01.01.2019 | Art. 2 al. 1 | modifié | 18-097 |
+| 21.11.2018 | 01.01.2019 | Art. 3 | titre modifié | 18-097 |
+| 21.11.2018 | 01.01.2019 | Art. 3 al. 1 | modifié | 18-097 |
+| 21.11.2018 | 01.01.2019 | Art. 3 al. 1, b | abrogé | 18-097 |
+| 21.11.2018 | 01.01.2019 | Art. 5 al. 1, a | modifié | 18-097 |
+| 21.11.2018 | 01.01.2019 | Art. 5 al. 1, b | modifié | 18-097 |
+| 21.11.2018 | 01.01.2019 | Art. 5 al. 1, c | modifié | 18-097 |
+| 21.11.2018 | 01.01.2019 | Art. 6 | titre modifié | 18-097 |
+| 21.11.2018 | 01.01.2019 | Art. 6 al. 1 | modifié | 18-097 |
+| 21.11.2018 | 01.01.2019 | Art. 6 al. 1, a | introduit | 18-097 |
+| 21.11.2018 | 01.01.2019 | Art. 6 al. 1, b | introduit | 18-097 |
+| 21.11.2018 | 01.01.2019 | Art. 6 al. 2 | introduit | 18-097 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 28.01.2004 | 01.04.2004 | première version | 04-13 |
+| Titre de l'acte législatif | 04.06.2008 | 01.01.2009 | modifié | 08-76 |
+| Préambule | 21.11.2018 | 01.01.2019 | modifié | 18-097 |
+| Art. 2 | 21.11.2018 | 01.01.2019 | titre modifié | 18-097 |
+| Art. 2 al. 1 | 21.11.2018 | 01.01.2019 | modifié | 18-097 |
+| Art. 3 | 21.11.2018 | 01.01.2019 | titre modifié | 18-097 |
+| Art. 3 al. 1 | 21.11.2018 | 01.01.2019 | modifié | 18-097 |
+| Art. 3 al. 1, b | 21.11.2018 | 01.01.2019 | abrogé | 18-097 |
+| Art. 5 al. 1, a | 01.02.2012 | 01.05.2012 | modifié | 12-23 |
+| Art. 5 al. 1, a | 21.11.2018 | 01.01.2019 | modifié | 18-097 |
+| Art. 5 al. 1, b | 21.11.2018 | 01.01.2019 | modifié | 18-097 |
+| Art. 5 al. 1, c | 21.11.2018 | 01.01.2019 | modifié | 18-097 |
+| Art. 6 | 21.11.2018 | 01.01.2019 | titre modifié | 18-097 |
+| Art. 6 al. 1 | 21.11.2018 | 01.01.2019 | modifié | 18-097 |
+| Art. 6 al. 1, a | 21.11.2018 | 01.01.2019 | introduit | 18-097 |
+| Art. 6 al. 1, b | 21.11.2018 | 01.01.2019 | introduit | 18-097 |
+| Art. 6 al. 2 | 21.11.2018 | 01.01.2019 | introduit | 18-097 |
+| Art. 7 | 04.06.2008 | 01.01.2009 | modifié | 08-76 |
+| Art. 8 | 01.02.2012 | 01.05.2012 | abrogé | 12-23 |
+| Art. 10 al. 1 | 27.10.2010 | 01.01.2011 | modifié | 10-108 |
 
-Modification
-
-Référence ROB
-
-28.01.2004
-04.06.2008
-
-Entrée en
-vigueur
-01.04.2004
-01.01.2009
-
-Texte législatif
-Titre de l'acte
-législatif
-Art. 5 al. 1, a
-Art. 7
-Art. 8
-Art. 10 al. 1
-
-première version
-modifié
-
-04-13
-08-76
-
-01.02.2012
-04.06.2008
-01.02.2012
-27.10.2010
-
-01.05.2012
-01.01.2009
-01.05.2012
-01.01.2011
-
-modifié
-modifié
-abrogé
-modifié
-
-12-23
-08-76
-12-23
-10-108
+[^1]: RS 661
+[^2]: RS 661
+[^3]: RS 661
+[^4]: RS 312.0; FF 2007 6583
+[^5]: RSB 271.1
