@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.112"
 title: "Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/177.112/versions/1505/show_as_json"
+version: "2019-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/177.112/versions/1563/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18147"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals
 
-vom 09.12.2003 (Stand 01.01.2018)
+(RSV)
+
+vom 09.12.2003 (Stand 01.01.2019)
 
 # 1. Allgemeine Bestimmungen
 
@@ -486,7 +488,7 @@ vom 09.12.2003 (Stand 01.01.2018)
 
 - 1. Eigene Hochzeit:
 - 2. Hochzeit eines eigenen oder eines Stiefkindes:
-- 3. Geburt eines eigenen Kindes:
+- 3. \* Geburt eines eigenen Kindes:
 - 4. Adoption eines Kindes:
 - 5. Wohnungswechsel:
 - 6. Orientierungstag über Militär-, Schutz- und Zivildienst:
@@ -751,7 +753,7 @@ vom 09.12.2003 (Stand 01.01.2018)
 
 <sup>1</sup> Feier- und öffentliche Ruhetage gemäss § 1 Ziffern 2 und 3 des Gesetzes über die öffentlichen Ruhetage[^18] werden an die Arbeitszeit angerechnet, sofern sie nicht auf Samstage oder Sonntage fallen.
 
-<sup>2</sup> Vor Weihnachten und Neujahr erfolgt der Arbeitsschluss um 12.00 Uhr, vor Karfreitag und Auffahrt um 16.00 Uhr. Kein vorzeitiger Arbeitsschluss erfolgt vor 1. Mai und 1. August.
+<sup>2</sup> Vor Neujahr erfolgt der Arbeitsschluss um 12.00 Uhr und vor Karfreitag sowie Auffahrt um 16.00 Uhr. Kein vorzeitiger Arbeitsschluss erfolgt vor 1. Mai, 1. August und 24. Dezember. \*
 
 <sup>3</sup> Fallen Ruhetage in die Ferien oder erlaubt die Art des Betriebes einen allgemeinen Arbeitsunterbruch nicht, werden sie nachgewährt oder sie können kompensiert werden. Vorausgesetzt ist, dass diese Ruhetage nicht auf einen Samstag oder Sonntag zu liegen kommen.
 
@@ -907,6 +909,7 @@ ABl. 50/2003
 | § 42 Abs. 1, 3. | 27.11.2007 | 01.01.2008 | geändert | ABl. 48/2007 |
 | § 42 Abs. 1, 4. | 27.11.2007 | 01.01.2008 | geändert | ABl. 48/2007 |
 | § 49 Abs. 3 | 25.09.2012 | 01.01.2013 | geändert | ABl. 40/2012 |
+| § 50 Abs. 1, 3. | 25.09.2018 | 01.01.2019 | geändert | ABl. 39/2018 |
 | § 53 Abs. 1 | 15.03.2016 | 01.01.2018 | geändert | ABl. 39/2016 |
 | § 53 Abs. 1, 1. | 15.03.2016 | 01.01.2018 | geändert | ABl. 39/2016 |
 | § 53 Abs. 1, 2. | 15.03.2016 | 01.01.2018 | geändert | ABl. 39/2016 |
@@ -921,6 +924,7 @@ ABl. 50/2003
 | § 64a | 13.12.2011 | 01.01.2012 | eingefügt | ABl. 51/2011 |
 | § 65 Abs. 1 | 25.09.2012 | 01.01.2013 | geändert | ABl. 40/2012 |
 | § 65a | 25.09.2012 | 01.01.2013 | eingefügt | ABl. 40/2012 |
+| § 72 Abs. 2 | 25.09.2018 | 01.01.2019 | geändert | ABl. 39/2018 |
 | § 74 Abs. 1<sup>bis</sup> | 19.11.2013 | 01.01.2014 | eingefügt | ABl. 47/2013 |
 | § 87 | 27.11.2007 | 01.01.2008 | geändert | ABl. 48/2007 |
 | § 88a | 16.01.2006 | 01.01.2006 | eingefügt | ABl. 3/2006 |
