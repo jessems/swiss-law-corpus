@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "816.11"
 title: "Verordnung zum Bundesgesetz vom 13. Juni 1928 betreffend Massnahmen gegen die Tuberkulose"
 lang: "de"
-version: "2016-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/816.11/versions/1056/show_as_json"
+version: "2019-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/816.11/versions/1241/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1878"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Bundesgesetz vom 13. Juni 1928 betreffend Massnahmen gegen die Tuberkulose
 
-vom 28.05.1931 (Stand 01.01.2016)
+vom 28.05.1931 (Stand 01.01.2019)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -159,19 +159,7 @@ verordnet:
 
 <sup>5</sup> Um die Anstellung von tuberkuloseverdächtigen Lehrern und Pflegepersonen auf ein Minimum zu beschränken, sind die Lehrer und Pflegepersonen vor ihrer Anstellung in den öffentlichen und privaten Anstalten sorgfältig auf Tuberkulose zu untersuchen.
 
-###### Art. 18 \* Überwachung der Pflegekinder
-
-<sup>1</sup> Als Pflegekinder gelten alle nicht bei ihren Eltern wohnenden Kinder im Alter bis zu 16 Jahren[^25].
-
-<sup>2</sup> Wer ein Pflegekind bei sich aufnehmen will, hat dafür die Bewilligung der Kindes- und Erwachsenenschutzbehörde einzuholen. \*
-
-<sup>3</sup> Die Bewilligung wird erteilt, wenn die Voraussetzungen gemäss Bundesrecht[^26] erfüllt sind und Gewähr für gute Pflege besteht.
-
-<sup>4</sup> Die Überwachung der Pflegekinder ist Sache der Kindes- und Erwachsenenschutzbehörde. \*
-
-<sup>5</sup> Die Schriftenkontrollbüros sind verpflichtet, neu in die Gemeinde eingezogene Pflegekinder der Kindes- und Erwachsenenschutzbehörde zu melden. \*
-
-<sup>6</sup> Die Gemeinden haben der Sanitätskommission alljährlich über die bestehenden Pflegekinderverhältnisse Bericht zu erstatten.
+###### Art. 18 \* …
 
 ###### Art. 19 Massnahmen zugunsten der gefährdeten Kinder
 
@@ -181,11 +169,11 @@ verordnet:
 
 <sup>3</sup> Die kantonale Vollziehungsbehörde ist befugt, in Verbindung mit den von ihr beigezogenen Ärzten auf Antrag des Schul- und Fürsorgearztes der Wohngemeinde des Kindes die provisorische Entfernung desselben in dringlichen Fällen anzuordnen.
 
-###### Art. 20 Bakteriologische Untersuchungen[^27]
+###### Art. 20 Bakteriologische Untersuchungen[^25]
 
 <sup>1</sup> Für die bakteriologischen Untersuchungen sind die Bestimmungen des Vertrages zwischen dem Kanton Appenzell A.Rh. und den Bezirkskrankenhäusern sowie des Vertrages zwischen der Regierung des Kantons Appenzell A.Rh. und dem Hygiene-Institut in Zürich betreffend die bakteriologischen Untersuchungen massgebend. Diese Untersuchungen sind gemäss Regierungsratsbeschluss vom 6. September 1919 unentgeltlich.
 
-###### Art. 21 ...[^28]
+###### Art. 21 ...[^26]
 
 ###### Art. 22 Wohnungshygiene
 
@@ -197,7 +185,7 @@ verordnet:
 
 ###### Art. 23 Aufklärung über die Tuberkulose
 
-<sup>1</sup> Die Aufklärung über die Tuberkulose ist Aufgabe des Stiftungsrates der Stiftung für Tuberkulosenfürsorge[^29] und der Fürsorgestellen, die in ihren Bestrebungen von der kantonalen Vollziehungsbehörde, der Sanitätskommission und dem Roten Kreuz unterstützt werden, insbesondere durch die unentgeltliche Abgabe von Merkblättern usw. sowie durch die Subventionierung belehrender Veranstaltungen.
+<sup>1</sup> Die Aufklärung über die Tuberkulose ist Aufgabe des Stiftungsrates der Stiftung für Tuberkulosenfürsorge[^27] und der Fürsorgestellen, die in ihren Bestrebungen von der kantonalen Vollziehungsbehörde, der Sanitätskommission und dem Roten Kreuz unterstützt werden, insbesondere durch die unentgeltliche Abgabe von Merkblättern usw. sowie durch die Subventionierung belehrender Veranstaltungen.
 
 ###### Art. 24 Geheimmittel
 
@@ -207,7 +195,7 @@ verordnet:
 
 <sup>1</sup> Ausser dem in Art. 19 (Entfernung von gefährdeten Kindern) hiervor geordneten Rekursverfahren ist dieses in der Weise festgesetzt, dass gegen die Massnahmen und Verfügungen des Schul- und Fürsorgearztes sowie der Fürsorgestellen und, soweit das BGT und die auf dieses sich beziehenden Erlasse in Frage kommen, auch der Ortsgesundheitskommissionen beim Präsidenten der Sanitätskommission Rekurs erhoben werden kann. Derselbe leitet in wichtigen Fällen den Rekurs zum Entscheid an die Sanitätskommission. Gegen Entscheide des Präsidenten der Sanitätskommission und der Sanitätskommission kann an den Regierungsrat rekurriert werden.
 
-<sup>2</sup> Die Rekursfristen betragen in allen Fällen 14 Tage und beginnen mit dem auf die Zustellung des schriftlichen Entscheides folgenden Tage. Im Weitern ist Art. 17 des Einführungsgesetzes zum ZGB[^30] massgebend.
+<sup>2</sup> Die Rekursfristen betragen in allen Fällen 14 Tage und beginnen mit dem auf die Zustellung des schriftlichen Entscheides folgenden Tage. Im Weitern ist Art. 17 des Einführungsgesetzes zum ZGB[^28] massgebend.
 
 ###### Art. 26 Bundesbeiträge
 
@@ -219,11 +207,11 @@ verordnet:
 
 <sup>1</sup> Vergehen gegen das BGT werden gemäss Art. 17 des BGT bestraft.
 
-<sup>2</sup> Zuständig für die Beurteilung dieser Vergehen sind in erster Instanz die Bezirksgerichte[^31].
+<sup>2</sup> Zuständig für die Beurteilung dieser Vergehen sind in erster Instanz die Bezirksgerichte[^29].
 
 ###### Art. 28
 
-<sup>1</sup> Diese Verordnung tritt nach der Annahme durch den Kantonsrat[^32] und der Genehmigung durch den Bundesrat[^33] in Kraft.
+<sup>1</sup> Diese Verordnung tritt nach der Annahme durch den Kantonsrat[^30] und der Genehmigung durch den Bundesrat[^31] in Kraft.
 
 Vom Bundesrat genehmigt am 9. Juni 1931
 
@@ -243,6 +231,7 @@ Lf. Nr. / Abl. aGS II/243
 | 20.02.2012 | 01.01.2013 | Art. 19 Abs. 2 | geändert | 1207 / 2012, S. 262 |
 | 11.05.2015 | 01.01.2016 | Art. 15 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 17 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 24.09.2018 | 01.01.2019 | Art. 18 | aufgehoben | 1366 / 2018, S. 1330 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -254,6 +243,7 @@ Lf. Nr. / Abl. aGS II/243
 | Art. 15 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 17 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 18 | 25.10.1973 | *keine Angabe* | totalrevidiert | aGS IV/641 / 1973, S. 650 |
+| Art. 18 | 24.09.2018 | 01.01.2019 | aufgehoben | 1366 / 2018, S. 1330 |
 | Art. 18 Abs. 2 | 20.02.2012 | 01.01.2013 | geändert | 1207 / 2012, S. 262 |
 | Art. 18 Abs. 4 | 20.02.2012 | 01.01.2013 | geändert | 1207 / 2012, S. 262 |
 | Art. 18 Abs. 5 | 20.02.2012 | 01.01.2013 | geändert | 1207 / 2012, S. 262 |
@@ -283,12 +273,10 @@ Lf. Nr. / Abl. aGS II/243
 [^22]: Vgl. V über den ärztlichen Dienst in Schulen und Heimen (bGS 411.4)
 [^23]: Heute werden die Impflisten vom Schularzt geführt und die Schirmbilder vom Sekretariat der Liga gegen Tuberkulose und Lungenkrankheiten geführt.
 [^24]: bGS 412.22
-[^25]: Nach Art. 1 Abs. 1 der V über die Aufnahme von Kindern zur Pflege und zur Adoption (PAVO; SR 211.222.338) gelten als Pflegekinder «Unmündige ausserhalb des Elternhauses»
-[^26]: PAVO
-[^27]: Heute werden die bakteriologischen Untersuchungen im bakteriologischen Institut des Kantonsspitals St. Gallen durchgeführt.
-[^28]: Die Desinfektionen werden heute im Epidemiengesetz (SR 818.101) sowie in der bundesrätlichen V über Desinfektion und Entwesung (SR 818.138.2) geregelt. Art. 21 ist dadurch gegenstandslos geworden.
-[^29]: Heute: Stiftung für die Bekämpfung der Tuberkulose und von Lungenkrankheiten (vgl. aGS V/690)
-[^30]: aGS I/26. Heute gilt Art. 8 des EG zum ZGB vom 27. April 1969 (bGS 211.1) sowie das Fristenlaufgesetz vom 26. April 1970 (bGS 143.4).
-[^31]: Heute: Kantonsgericht (vgl. Art. 2 der V vom 18. Februar 1974 über die Zuständigkeit und die Organisation der kantonalen Gerichte, bGS 145.33)
-[^32]: 28. Mai 1931
-[^33]: 9. Juni 1931
+[^25]: Heute werden die bakteriologischen Untersuchungen im bakteriologischen Institut des Kantonsspitals St. Gallen durchgeführt.
+[^26]: Die Desinfektionen werden heute im Epidemiengesetz (SR 818.101) sowie in der bundesrätlichen V über Desinfektion und Entwesung (SR 818.138.2) geregelt. Art. 21 ist dadurch gegenstandslos geworden.
+[^27]: Heute: Stiftung für die Bekämpfung der Tuberkulose und von Lungenkrankheiten (vgl. aGS V/690)
+[^28]: aGS I/26. Heute gilt Art. 8 des EG zum ZGB vom 27. April 1969 (bGS 211.1) sowie das Fristenlaufgesetz vom 26. April 1970 (bGS 143.4).
+[^29]: Heute: Kantonsgericht (vgl. Art. 2 der V vom 18. Februar 1974 über die Zuständigkeit und die Organisation der kantonalen Gerichte, bGS 145.33)
+[^30]: 28. Mai 1931
+[^31]: 9. Juni 1931
