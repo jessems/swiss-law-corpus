@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/733"
 title: "Verordnung vom 23. Oktober 2013 über Informationssysteme im Bereich der Landwirtschaft (ISLV)"
 short: "ISLV"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/733/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-733-20180101-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/733/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-733-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ im Bereich der Landwirtschaft
 919.117.71
 
 (ISLV)
-vom 23. Oktober 2013 (Stand am 1. Januar 2018)
+vom 23. Oktober 2013 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 165c Absatz 3 Buchstabe d, 165g, 177 Absatz 1, 181
@@ -64,7 +64,6 @@ Entscheidunterstützungssystem.
 2 Sie regelt ausserdem, wie die Daten nach Absatz 1 beschafft und übermittelt wer-
 
 den.
-
 3 Als Beschaffung gilt die Erhebung und Erfassung der Daten.
 
 AS 2013 4009
@@ -110,7 +109,6 @@ Beschaffung der Daten
 2 Sie können die Beschaffung der Daten den Bewirtschaftern und Bewirtschafterin-
 
 nen, den Gemeinden oder geeigneten Organisationen übertragen, sofern der Datenschutz gewährleistet ist.
-
 3 Sie beschaffen die Daten in folgendem Rhythmus:
 
 a.
@@ -200,6 +198,13 @@ g.
 
 Schweizerische Akkreditierungsstelle.
 
+Art. 5a5
+
+Verknüpfung mit anderen Informationssystemen
+
+Das Informationssystem Antibiotika in der Veterinärmedizin nach der Verordnung
+vom 31. Oktober 20186 über das Informationssystem Antibiotika in der Veterinärmedizin kann Daten über Betriebe und Tiere aus AGIS beziehen.
+
 3. Abschnitt: Informationssystem für Kontrolldaten
 Art. 6
 
@@ -227,38 +232,35 @@ d.
 
 Kontrollgrunddaten und Kontrollergebnisse nach Anhang 2 Ziffern 1 und 2;
 
-e.5
-
-Informationen zu Verwaltungsmassnahmen und Strafverfahren nach Anhang 2 Ziffer 3;
-
-f.6
-
-…
-
 Aufgehoben durch Anhang 2 Ziff. II 10 der Alkoholverordnung vom 15. Sept. 2017, mit
 Wirkung seit 1. Jan. 2018 (AS 2017 5161).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6157).
-Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018
-(AS 2017 6157).
+Eingefügt durch Art. 20 Ziff. 4 der V vom 31. Okt. 2018 über das Informationssystem
+Antibiotika in der Veterinärmedizin, in Kraft seit 1. Jan. 2019 (AS 2018 4353).
+SR 812.214.4
 
 3
 
 919.117.71
-Art. 7
 
 Vollzug des Landwirtschaftsgesetzes
 
+e.7 Informationen zu Verwaltungsmassnahmen und Strafverfahren nach Anhang 2 Ziffer 3;
+f.8
+Art. 7
+
+…
 Beschaffung der Daten
 
 1 Die Kantone erheben die Daten nach Artikel 6 Buchstaben d und e auf Basis der
 
-durchgeführten Kontrollen.7
+durchgeführten Kontrollen.9
+2 Sie erfassen die Daten direkt oder durch Hochladen aus eigenen Informationssys-
 
-2 Sie erfassen die Daten direkt oder durch Hochladen aus eigenen Informationssystemen in Acontrol.
-3 Sie können die Beschaffung der Daten den Stellen übertragen, die sie nach Artikel 6 der Verordnung vom 23. Oktober 20138 über die Koordination der Kontrollen
+temen in Acontrol.
+3 Sie können die Beschaffung der Daten den Stellen übertragen, die sie nach Arti-
+
+kel 6 der Verordnung vom 23. Oktober 201310 über die Koordination der Kontrollen
 auf Landwirtschaftsbetrieben (VKKL) mit der Durchführung von Kontrollen beauftragt haben.
-
 Art. 8
 
 Fristen für die Datenerfassung
@@ -278,12 +280,38 @@ b.
 
 Daten nach Artikel 6 Buchstabe d in den Bereichen Umwelt, Direktzahlungen und weiterer Beiträge: innerhalb eines Monats nach der Kontrolle;
 
-c.9 Daten nach Artikel 6 Buchstabe e: innerhalb eines Monats nach Vorliegen
+c.11 Daten nach Artikel 6 Buchstabe e: innerhalb eines Monats nach Vorliegen
 der Angaben.
 2 Sie vervollständigen alle Daten eines Kalenderjahres nach Artikel 6 Buchstaben d
 
-und e bis spätestens am 31. Januar des Folgejahres.10
+und e bis spätestens am 31. Januar des Folgejahres.12
+
+7
+8
+9
+10
+11
+12
+
+4
+
+Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6157).
+Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018
+(AS 2017 6157).
+Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6157).
+SR 910.15
+Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6157).
+Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6157).
+
+Informationssysteme im Bereich der Landwirtschaft. V
+
 Art. 9
+
+919.117.71
 
 Verknüpfung mit anderen Informationssystemen
 
@@ -295,26 +323,6 @@ Art. 10
 Daten
 
 Das geografische Informationssystem (GIS) enthält die folgenden Geodaten:
-
-7
-8
-9
-10
-
-4
-
-Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6157).
-SR 910.15
-Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6157).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6157).
-
-Informationssysteme im Bereich der Landwirtschaft. V
-
-919.117.71
-
 a.
 
 Geodaten zu landwirtschaftlichen Zonengrenzen und zu Hanglagen gemäss
@@ -346,20 +354,29 @@ Datenerfassung und -übermittlung
 1 Die Kantone erfassen und bearbeiten die Geodaten nach Artikel 10 Buchstabe b in
 
 den kantonalen geografischen Informationssystemen.
-
 2 Sie übermitteln die definitiven Geodaten bis zum 31. Dezember des Beitragsjahres
 
 an das BLW.
-
 3 Die Datenübermittlung erfolgt gemäss den jeweils gültigen Geodatenmodellen und
-den technischen Vorgaben des BLW.11
 
+den technischen Vorgaben des BLW.13
 Art. 13
 
 Verknüpfung mit anderen Informationssystemen
 
 Die Daten im GIS können mit Daten nach Anhang 1 Ziffern 1 und 2 verknüpft
 werden.
+
+13
+
+Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4581).
+
+5
+
+919.117.71
+
+Vollzug des Landwirtschaftsgesetzes
 
 5. Abschnitt:
 Zentrales Informationssystem zu Nährstoffverschiebungen
@@ -371,8 +388,6 @@ Das zentrale Informationssystem zu Nährstoffverschiebungen (HODUFLU) enthält
 folgende Daten:
 a.
 
-11
-
 Informationen zum Bewirtschafter oder zur Bewirtschafterin und Informationen zum Betrieb nach Anhang 1 Ziffern 1.1 und 1.2;
 
 b.
@@ -381,27 +396,22 @@ Verträge zu Nährstoffverschiebungen zwischen Betrieben;
 
 c.
 
-Daten zu den verschobenen Produkten und Mengen an Nährstoffen.
+Daten zu den verschobenen Produkten und Mengen an Nährstoffen;
 
-Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4581).
+d.14
 
-5
+Angabe, ob eine Vereinbarung zwischen einem Kanton und einem Bewirtschafter oder einer Bewirtschafterin über die Verwendung von stickstoffund phosphorreduziertem Futter besteht.
 
-919.117.71
 Art. 15
-
-Vollzug des Landwirtschaftsgesetzes
 
 Bearbeitung der Daten
 
 1 Die Daten nach Artikel 14 Buchstaben b und c werden vom Bewirtschafter oder
 
 von der Bewirtschafterin direkt in HODUFLU erfasst und aktualisiert.
-
 2 Die zuständige kantonale Behörde beschafft, berichtigt oder ergänzt die Daten
-nach Artikel 14 Buchstaben a und c im Rahmen ihrer Vollzugskompetenz.
 
+nach Artikel 14 Buchstaben a und c im Rahmen ihrer Vollzugskompetenz.
 Art. 16
 
 Verknüpfung mit anderen Informationssystemen
@@ -418,8 +428,11 @@ Meliorations- und Agrarkredit-Projekt-Informationssystem
 (E-Mapis). Dieses System dient den für den Vollzug zuständigen Behörden zur
 Gewährung von Finanzhilfen im Bereich der sozialen Begleitmassnahmen (4. Titel
 LwG) und der Strukturverbesserungen (5. Titel LwG).
-
 2 Das E-Mapis enthält:
+
+14
+
+6
 
 a.
 
@@ -434,7 +447,14 @@ c.
 finanzielle Daten, insbesondere die Berechnung der Unterstützung und ihre
 Höhe.
 
+Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4279).
+
+Informationssysteme im Bereich der Landwirtschaft. V
+
 Art. 18
+
+919.117.71
 
 Beschaffung der Daten für E-Mapis
 
@@ -447,121 +467,141 @@ Verknüpfung von E-Mapis mit anderen Informationssystemen
 
 Zur Überprüfung der Daten nach Artikel 17 Absatz 2 Buchstaben a und b können
 Daten aus AGIS verwendet werden.
-Art. 20
+Art. 2015
 
 Internetportal Agate
 
-1 Das BLW betreibt das Internetportal Agate. Dieses dient:
+Das BLW betreibt das Internetportal Agate. Dieses stellt seinen Benutzerinnen und
+Benutzern einen zentralen Zugang zu öffentlich-rechtlichen Informationssystemen
+für die Agrardatenverwaltung, das Veterinärwesen sowie zur Gewährleistung der
+Lebensmittelsicherheit (Teilnehmersysteme) zur Verfügung.
+Art. 20a16
 
-12
+Identitätsverwaltungssystem des Internetportals Agate
 
-6
+1 Das Identitätsverwaltungssystem (IAM17-System) des Internetportals Agate über-
+
+nimmt die Authentifizierung und Grobautorisierung von Personen, Maschinen und
+Systemen für das Internetportal Agate und dessen Teilnehmersysteme.
+2 Es bearbeitet Daten von folgenden Personen:
+
+15
+16
+17
+18
+19
 
 a.
 
-der Information der Öffentlichkeit zu Themen des Portals;
+Bewirtschafter und Bewirtschafterinnen nach der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 199818;
 
 b.
 
-der Authentifizierung der Benutzerinnen und Benutzer, der Zugriffsregelung
-auf die Teilnehmersysteme und der Information zu benutzerspezifischen
-Themen.12
-
-Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4581).
-
-Informationssysteme im Bereich der Landwirtschaft. V
-
-919.117.71
-
-2 Das Internetportal Agate enthält folgende Daten zu seinen Benutzern und Benutze-
-
-rinnen:
-a.
-
-Identifikationsnummern nach Anhang 4 Ziffer 1;
-
-b.
-
-Adressdaten nach Anhang 4 Ziffer 2;
+Tierhalter und Tierhalterinnen nach der Tierseuchenverordnung vom
+27. Juni 199519;
 
 c.
 
-Kontaktdaten nach Anhang 4 Ziffer 3;
+Equideneigentümer und -eigentümerinnen nach der Tierseuchenverordnung;
 
 d.
 
-Geburtsdatum nach Anhang 4 Ziffer 4;
+Personen, die neben den Personen nach den Buchstaben a–c in den Bereichen Agrardatenverwaltung und Lebensmittelsicherheit Meldepflichten erfüllen müssen;
 
 e.
 
-Organisation oder Amt nach Anhang 4 Ziffer 5;
+Mitarbeitende der öffentlichen Verwaltung sowie Personen, Unternehmen
+oder Organisationen, die im öffentlich-rechtlichen Auftrag handeln;
 
 f.
 
-Zugriffsrechte nach Anhang 4 Ziffer 6.
+weitere Personen, namentlich Berater und Beraterinnen, die im Auftrag der
+Personen nach den Buchstaben a–c für den Zugriff auf bestimmte Bereiche
+berechtigt werden.
 
-Art. 2113
-
-Beschaffung der Daten für Agate
-
-Die Daten werden grundsätzlich aus AGIS bezogen. Die Daten, die nicht aus AGIS
-bezogen werden können, müssen vom Benutzer oder von der Benutzerin direkt im
-Internetportal Agate erfasst oder können vom jeweiligen Agate-Teilnehmersystem
-an Agate geliefert werden.
-Art. 2214
-
-Verknüpfung von Agate mit anderen Informationssystemen
-
-1 Die Daten nach Artikel 20 Absatz 2 Buchstaben a–d können aus AGIS bezogen
-
-werden.
-
-2 Mit Zustimmung des BLW können die Agate-Teilnehmersysteme die Daten nach
-
-Artikel 20 Absatz 2 beziehen.
-Art. 22a15
-
-Authentifizierung für externe Informationssysteme über
-das Identitätsverwaltungssystem des Internetportals Agate
-
-1 Das BLW kann dem Betreiber eines externen Informationssystems auf Gesuch hin
-
-bewilligen, dass die Authentifizierung von Personen für dieses Informationssystem
-über das Identitätsverwaltungssystem (IAM16-System) des Internetportals Agate
-erfolgt. Das externe Informationssystem muss:
-a.
-
-die gleiche Zielgruppe wie das Internetportal Agate haben; und
-
-b.
-
-die Benutzer und Benutzerinnen in der Bewirtschaftung oder der Tierhaltung
-massgeblich unterstützen.
-
-2 Es kann dem Betreiber des externen Informationssystems auf Gesuch hin den
-
-Bezug von Daten nach Artikel 20 Absatz 2, die den Benutzer oder die Benutzerin
-des Informationssystems betreffen, bewilligen, sofern das Einverständnis der betroffenen Person vorliegt.
-13
-14
-15
-16
-
-Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6157).
-Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4581).
-Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6157).
+Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4279).
+Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4279).
 IAM = Identity and Access Management
+SR 910.91
+SR 916.401
 
 7
 
 919.117.71
-Art. 23
 
 Vollzug des Landwirtschaftsgesetzes
+
+3 Die Bearbeitung der Daten richtet sich nach der Verordnung vom 19. Oktober
+
+201620 über Identitätsverwaltungs-Systeme und Verzeichnisdienste des Bundes und
+beschränkt sich auf die Benutzerattribute nach Anhang 4.
+4 Das BLW kann dem Betreiber eines externen Informationssystems auf Gesuch hin
+
+bewilligen, dass die Authentifizierung von Personen für dieses Informationssystem
+über das IAM-System des Internetportals Agate erfolgt. Das externe Informationssystem muss:
+a.
+
+sich an Personen nach Absatz 2 richten; und
+
+b.
+
+die Benutzer und Benutzerinnen in der Bewirtschaftung oder Administration
+ihres Landwirtschaftsbetriebs oder Tierhaltung massgeblich unterstützen.
+
+5 Für externe Informationssysteme werden im IAM neue Benutzer und Benutzerin-
+
+nen erfasst, wenn sie für dessen technischen Betrieb notwendig sind.
+Art. 2121
+
+Beschaffung der Daten für das IAM-System des Internetportals
+Agate
+
+1 Daten von Personen nach Artikel 20a Absatz 2 Buchstaben a und b bezieht das
+
+IAM-System aus AGIS.
+2 Daten von anderen Personen erhebt das BLW. Sie können von diesen Personen
+
+selbstständig erfasst oder von den Verantwortlichen eines Teilnehmersystems an das
+BLW geliefert werden.
+Art. 2222
+
+Weitergabe von Daten aus dem IAM-System des Internetportals
+Agate
+
+1 Das BLW kann Personendaten aus dem IAM-System des Internetportals Agate an
+
+die zuständigen kantonalen Behörden weitergeben, falls dadurch der Vollzug unterstützt wird.
+2 Es kann für Teilnehmersysteme vorsehen, dass durch sie Personendaten aus dem
+
+IAM bezogen werden.
+3 Es kann Personendaten aus dem IAM-System an ein externes Informationssystem
+
+nach Artikel 20a Absatz 4 weitergeben, sofern das Einverständnis der betroffenen
+Person vorliegt.
+Art. 22a23
+
+20
+21
+22
+23
+
+8
+
+SR 172.010.59
+Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4279).
+Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4279).
+Eingefügt durch Ziff. I der V vom 18. Okt. 2017 (AS 2017 6157). Aufgehoben durch
+Ziff. I der V vom 31. Okt. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4279).
+
+Informationssysteme im Bereich der Landwirtschaft. V
+
+Art. 23
+
+919.117.71
 
 Entscheidunterstützungssystem
 
@@ -569,7 +609,6 @@ Entscheidunterstützungssystem
 
 Verknüpfung von Daten der Informationssysteme nach dieser Verordnung sowie der
 Modellierung und Bereitstellung von Informationen.
-
 2 Das BLW nutzt Astat zur Ausübung seiner Aufgaben, insbesondere um:
 
 a.
@@ -612,9 +651,9 @@ die Datenformate für die Datenübermittlung.
 
 Bundesämter ihre Weisungen online zur Verfügung.
 3 Benutzen die Kantone oder die übrigen Stellen und Personen, welche die Daten
+
 beschaffen, eigene Datenkataloge oder Fragebogen, so müssen diese inhaltlich den
 Vorgaben des BLW entsprechen.
-
 Art. 25
 
 Datenqualität und Berichtigung der Daten
@@ -623,11 +662,10 @@ Datenqualität und Berichtigung der Daten
 
 Bundesstellen können die Stellen und Personen, welche die Daten beschaffen, bei
 ungenügender Qualität zur Datenberichtigung verpflichten.
-
 2 Die Stellen und Personen, welche die Daten in die Informationssysteme eingeben,
+
 sorgen für die frühzeitige Berichtigung mangelhafter Daten in der jeweils laufenden
 Bearbeitungsperiode.
-
 Art. 26
 
 Entwicklung und Betrieb der Systeme sowie Zuständigkeiten
@@ -638,14 +676,14 @@ me nach Artikel 1 und übernimmt die fachliche Verantwortung.
 2 Der EDV-Dienstleistungserbringer des Eidgenössischen Departementes für Wirt-
 
 schaft, Bildung und Forschung, das Bundesamt für Informatik und Telekommunikation sowie das Bundesamt für Landestopografie unterstützen das BLW und das
-8
-
-Informationssysteme im Bereich der Landwirtschaft. V
+9
 
 919.117.71
 
+Vollzug des Landwirtschaftsgesetzes
+
 Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) bei der Systementwicklung in technischen Belangen. Sie stellen die nötige Infrastruktur bereit
-und sind für den sicheren Betrieb der Informationssysteme und des Beitragsberechnungsservices (BBS) nach Artikel 114 der Direktzahlungsverordnung vom 23. Oktober 201317 (DZV) verantwortlich.
+und sind für den sicheren Betrieb der Informationssysteme und des Beitragsberechnungsservices (BBS) nach Artikel 114 der Direktzahlungsverordnung vom 23. Oktober 201324 (DZV) verantwortlich.
 Art. 27
 
 Bekanntgabe von Daten
@@ -653,7 +691,6 @@ Bekanntgabe von Daten
 1 Das BLW kann anonymisierte Daten der Öffentlichkeit zugänglich machen oder
 
 weitergegeben.
-
 2 Das BLW kann für Studien- und Forschungszwecke sowie für die Evaluation und
 
 das Monitoring nach Artikel 185 Absätze 1bis und 1ter LwG Daten gemäss den
@@ -664,10 +701,7 @@ die Weitergabe möglich, wenn diese im Auftrag des BLW handeln.
 
 das Monitoring nach Artikel 185 Absätze 1bis und 1ter LwG auf Anfrage die Adressoder Kontaktdaten von Bewirtschaftern und Bewirtschafterinnen an inländische
 Hochschulen und ihre Forschungsanstalten weitergeben. An Dritte ist die Weitergabe möglich, wenn diese im Auftrag des BLW handeln.
-
-4 Mit Zustimmung des BLW können für Vollzugszwecke Daten aus Agate nach
-
-Artikel 20 Absatz 2 an die zuständigen kantonalen Behörden weitergegeben werden.18
+4 …25
 5 Das BLW und das BLV können mit dem Einverständnis des Bewirtschafters oder
 
 der Bewirtschafterin Betriebs- und Strukturdaten nach Anhang 1 Ziffern 1 und 2,
@@ -676,36 +710,40 @@ für privatrechtliche Kontrollen zur Verfügung stellen.
 6 Behörden,
 
 die im Rahmen ihrer gesetzlichen Aufgaben Daten aus den Informationssystemen im Bereich der Landwirtschaft nach Artikel 1 Absatz 1 Buchstaben a–d bearbeiten, dürfen nicht besonders schützenswerte Daten zugänglich machen oder weitergeben, wenn dies im Bundesrecht oder in einem internationalen
-Abkommen vorgesehen ist.19
-7 Für die Bekanntgabe von Kontrolldaten nach Artikel 6 Buchstabe d aus den Bereichen Lebensmittelsicherheit, Tiergesundheit und Tierschutz, für die das BLV zuständig ist, gelten die Artikel 22–24 der Verordnung vom 6. Juni 201420 über die
-Informationssysteme für den öffentlichen Veterinärdienst.21
+Abkommen vorgesehen ist.26
 
-17
-18
-19
-20
-21
+7 Für die Bekanntgabe von Kontrolldaten nach Artikel 6 Buchstabe d aus den Berei-
+
+chen Lebensmittelsicherheit, Tiergesundheit und Tierschutz, für die das BLV zuständig ist, gelten die Artikel 22–24 der Verordnung vom 6. Juni 201427 über die
+Informationssysteme für den öffentlichen Veterinärdienst.28
+8 Das BLW kann die Adresse des Bewirtschafters oder der Bewirtschafterin, die
+
+Identifikationsnummern und die Gebietszugehörigkeit in geeigneter Weise den mit
+
+24
+25
+26
+27
+28
+
+10
 
 SR 910.13
-Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 4581).
+Aufgehoben durch Ziff. I der V vom 31. Okt. 2018, mit Wirkung seit 1. Jan. 2019
+(AS 2018 4279).
 Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
 (AS 2015 4581).
 SR 916.408
 Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6157).
 
-9
+Informationssysteme im Bereich der Landwirtschaft. V
 
 919.117.71
 
-Vollzug des Landwirtschaftsgesetzes
-
-8 Das BLW kann die Adresse des Bewirtschafters oder der Bewirtschafterin, die
-Identifikationsnummern und die Gebietszugehörigkeit in geeigneter Weise den mit
-dem Vollzug der Berg- und Alp-Verordnung vom 25. Mai 201122 beauftragten
+dem Vollzug der Berg- und Alp-Verordnung vom 25. Mai 201129 beauftragten
 Stellen, insbesondere den Zertifizierungsstellen nach der Akkreditierungs- und
-Bezeichnungsverordnung vom 17. Juni 199623, zugänglich machen.24
+Bezeichnungsverordnung vom 17. Juni 199630, zugänglich machen.31
 9 Es kann auf Gesuch hin Daten nach den Artikeln 2, 6, mit Ausnahme der Daten
 
 nach Artikel 6 Buchstabe e, sowie 14 für folgende Dritte online abrufbar machen,
@@ -718,7 +756,7 @@ Bewirtschafterin, den Tierhalter oder die Tierhalterin bei der Schaffung eines M
 b.
 
 Betreiber von anderen, nicht über das Internetportal Agate erreichbaren Informationssystemen, die dem Bewirtschafter, der Bewirtschafterin, dem
-Tierhalter oder der Tierhalterin einen elektronischen Zugang zu ihren eigenen Daten ermöglichen und sie dadurch bei der Bewirtschaftung ihres Betriebs oder ihrer Tierhaltung unterstützen.25
+Tierhalter oder der Tierhalterin einen elektronischen Zugang zu ihren eigenen Daten ermöglichen und sie dadurch bei der Bewirtschaftung ihres Betriebs oder ihrer Tierhaltung unterstützen.32
 
 Art. 28
 
@@ -727,7 +765,6 @@ Aufbewahrung und Vernichtung der Daten
 1 Die Daten der Informationssysteme nach Artikel 1 sind mindestens 5 Jahre lang
 
 aufzubewahren.
-
 2 Sie dürfen höchstens während folgender Dauer aufbewahrt werden:
 
 a.
@@ -741,18 +778,24 @@ die anderen Daten: während 30 Jahren.
 3 Die Daten nach Artikel 17 Absatz 2 sind von der für die Beschaffung verantwortli-
 
 chen Stelle während 20 Jahren nach erfolgter Schlusszahlung aufzubewahren.
-
 4 Anonymisierte Daten dürfen über die Fristen nach Absatz 2 hinaus aufbewahrt
+
 werden.
 5 Die Daten müssen vor der Vernichtung dem Bundesarchiv angeboten werden,
+
 wenn das BLW nicht selber für die Archivierung zuständig ist.
 
-22
-23
-24
-25
+8. Abschnitt: Schlussbestimmungen
+Art. 29
 
-10
+Aufhebung eines anderen Erlasses
+
+Die Landwirtschaftliche Datenverordnung vom 7. Dezember 199833 wird aufgehoben.
+29
+30
+31
+32
+33
 
 SR 910.19
 SR 946.512
@@ -760,23 +803,21 @@ Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6157).
 Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6157).
+[AS 1999 540, 2000 1492, 2001 3554, 2003 3687 Anhang Ziff. II 5 4963, 2006 897,
+2007 141 Art. 12 6443, 2008 3857, 2010 2551 5885, 2011 5297 Anhang 2 Ziff. 9 5453
+Anhang 2 Ziff. II 5, 2012 6859 Anhang Ziff. 3]
 
-Informationssysteme im Bereich der Landwirtschaft. V
+11
 
 919.117.71
-
-8. Abschnitt: Schlussbestimmungen
-Art. 29
-
-Aufhebung eines anderen Erlasses
-
-Die Landwirtschaftliche Datenverordnung vom 7. Dezember 199826 wird aufgehoben.
 Art. 30
+
+Vollzug des Landwirtschaftsgesetzes
 
 Änderung anderer Erlasse
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…27
+…34
 Art. 31
 
 Übergangsbestimmungen
@@ -784,10 +825,9 @@ Art. 31
 1 Für das Jahr 2014 gilt als Liefertermin der Daten nach Artikel 4 Absatz 1 Buch-
 
 stabe b Ziffer 1 der 30. September 2014.
-
 2 Die Daten nach Artikel 11 Absätze 2 und 3 sind ab dem Zeitpunkt der Umsetzung
 
-der Geodatenmodelle durch den jeweiligen Kanton nach der Geoinformationsverordnung vom 21. Mai 200828 (GeoIV), spätestens jedoch bis zum 1. Juni 2017 zu
+der Geodatenmodelle durch den jeweiligen Kanton nach der Geoinformationsverordnung vom 21. Mai 200835 (GeoIV), spätestens jedoch bis zum 1. Juni 2017 zu
 beschaffen.
 Art. 32
 
@@ -796,24 +836,19 @@ Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2014 in Kraft.
 2 Die Artikel 17–19 treten am 1. Juli 2015 in Kraft.
 
-26
+34
+35
 
-27
-28
+12
 
-[AS 1999 540, 2000 1492, 2001 3554, 2003 3687 Anhang Ziff. II 5 4963, 2006 897,
-2007 141 Art. 12 6443, 2008 3857, 2010 2551 5885, 2011 5297 Anhang 2 Ziff. 9 5453
-Anhang 2 Ziff. II 5, 2012 6859 Anhang Ziff. 3]
 Die Änderungen können unter AS 2013 4009 konsultiert werden.
 SR 510.620
 
-11
+Informationssysteme im Bereich der Landwirtschaft. V
 
 919.117.71
 
-Vollzug des Landwirtschaftsgesetzes
-
-Anhang 129
+Anhang 136
 (Art. 2, 6 Bst. a–c, 13, 14 Bst. a, 27 Abs. 5)
 
 1.
@@ -916,16 +951,16 @@ weitere Flächen innerhalb der landwirtschaftlichen Nutzfläche
 
 Flächen ausserhalb der landwirtschaftlichen Nutzfläche
 
-29
-
-12
+36
 
 Bereinigt gemäss Ziff. II der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
 (AS 2015 4581).
 
-Informationssysteme im Bereich der Landwirtschaft. V
+13
 
 919.117.71
+
+Vollzug des Landwirtschaftsgesetzes
 
 2.1.7
 
@@ -938,7 +973,7 @@ Informationen zu Tieren
 
 2.2.1
 
-gehaltene Tiere pro Tierkategorie (nach Alters- oder Gewichtsklasse) einschliesslich Bienen und Wassertiere (Durchschnittsbestand und Stichtagsbestände nach Artikel 108 DZV30)
+gehaltene Tiere pro Tierkategorie (nach Alters- oder Gewichtsklasse) einschliesslich Bienen und Wassertiere (Durchschnittsbestand und Stichtagsbestände nach Artikel 108 DZV37)
 
 2.2.2
 
@@ -1010,25 +1045,25 @@ Grundlage der Kürzung gemäss DZV
 Rückforderungen und Nachzahlungen von Beiträgen von Vorjahren in
 Franken
 
-30
+37
+
+14
 
 SR 910.13
 
-13
-
 919.117.71
 
-Vollzug des Landwirtschaftsgesetzes
+Informationssysteme im Bereich der Landwirtschaft. V
 
-Anhang 231
+Anhang 238
 (Art. 6 Bst. d–f, 27 Abs. 5)
 
 Kontrolldaten
 1
 
-Kontrollgrunddaten im Geltungsbereich der VKKL32 und
+Kontrollgrunddaten im Geltungsbereich der VKKL39 und
 der Verordnungen nach Art. 2 Abs. 4 der Verordnung
-vom 16. Dezember 201633 über den nationalen Kontrollplan für
+vom 16. Dezember 201640 über den nationalen Kontrollplan für
 die Lebensmittelkette und die Gebrauchsgegenstände (NKPV)
 
 1.1
@@ -1078,7 +1113,7 @@ nicht kontrollierte und nicht zutreffende Elemente einer Kontrollrubrik
 Informationen zu Verwaltungsmassnahmen und Strafverfahren
 im Geltungsbereich der VKKL und zur pflanzlichen
 Primärproduktion nach der Verordnung
-vom 23. November 200534 über die Primärproduktion
+vom 23. November 200541 über die Primärproduktion
 
 3.1
 
@@ -1092,12 +1127,10 @@ Kürzungen von Beiträgen in Franken oder in Punkten sowie Rückforderungen von 
 
 eingeleitete Strafverfahren
 
-31
-32
-33
-34
-
-14
+38
+39
+40
+41
 
 Bereinigt gemäss Ziff. II der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6157).
@@ -1105,21 +1138,25 @@ SR 910.15
 SR 817.032
 SR 916.020
 
+15
+
 919.117.71
 
-Informationssysteme im Bereich der Landwirtschaft. V
+Vollzug des Landwirtschaftsgesetzes
 
-Anhang 335
+Anhang 342
 (Art. 10, 27 Abs. 5)
 
 Geodaten
 1
+
 Geodaten zu landwirtschaftlichen Zonengrenzen und zu
-Hanglagen nach Anhang 1 der GeoIV36 sowie den minimalen
+Hanglagen nach Anhang 1 der GeoIV43 sowie den minimalen
 Geodatenmodellen
+
 1.1
 
-landwirtschaftliche Zonengrenzen nach der Landwirtschaftlichen ZonenVerordnung vom 7. Dezember 199837 (149.1)
+landwirtschaftliche Zonengrenzen nach der Landwirtschaftlichen ZonenVerordnung vom 7. Dezember 199844 (149.1)
 
 1.2
 
@@ -1130,8 +1167,11 @@ Hanglagen (152.1)
 Rebflächen in Hanglagen (152.2)
 
 2
+
 Geodaten zu landwirtschaftlichen Kulturflächen und zum
-Rebbaukataster nach Anhang 1 GeoIV sowie den minimalen Geodatenmodellen
+Rebbaukataster nach Anhang 1 GeoIV sowie den minimalen
+Geodatenmodellen
+
 2.1
 
 Rebbaukataster (151.1)
@@ -1169,9 +1209,8 @@ Bewirtschaftungseinheit (153.6)
 Elemente mit Landschaftsqualität (153.8)
 
 3
-LwG
 
-Weitere Geodaten zur Unterstützung des Vollzugs des
+Weitere Geodaten zur Unterstützung des Vollzugs des LwG
 
 3.1
 
@@ -1196,22 +1235,22 @@ amtliche Vermessungsdaten sowie Luftbilder des Bundesamts für Landestopografie
 
 Erosionsrisikokarte
 
-35
-36
-37
+42
+43
+44
+
+16
 
 Bereinigt gemäss Ziff. II der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
 (AS 2015 4581).
 SR 510.620
 SR 912.1
 
-15
-
 919.117.71
 
-Vollzug des Landwirtschaftsgesetzes
+Informationssysteme im Bereich der Landwirtschaft. V
 
-Anhang 438
+Anhang 445
 (Art. 20 Abs. 2)
 
 Benutzerdaten in Agate
@@ -1275,9 +1314,15 @@ Geburtsdatum
 Organisation oder Amt
 Zugriffsrechte generell oder spezifisch nach Informationssystem
 
-38
-
-16
+45
 
 Bereinigt gemäss Ziff. II der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
 (AS 2015 4581).
+
+17
+
+919.117.71
+
+18
+
+Vollzug des Landwirtschaftsgesetzes
