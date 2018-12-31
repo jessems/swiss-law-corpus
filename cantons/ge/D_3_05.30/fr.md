@@ -1,29 +1,29 @@
 ---
 jurisdiction: "GE"
 number: "D 3 05.30"
-title: "Arrêté approuvant le nombre des centimes additionnels à percevoir pour l'année 2018 par les communes du canton de Genève à l'exception de la commune de Carouge"
+title: "Arrêté approuvant le nombre des centimes additionnels à percevoir pour l'année 2019 par les communes du canton de Genève à l'exception de la commune de Carouge"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/171311/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/171313/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31022"
 format: "pdf"
 ---
 
 Arrêté approuvant le nombre des centimes
-additionnels à percevoir pour l’année 2018 par les
+additionnels à percevoir pour l’année 2019 par les
 communes du canton de Genève
-(ArCA-2018)
+(ArCA-2019)
 
 D 3 05.30
 
 Tableau historique
-du 21 février 2018
-(Entrée en vigueur : 1 er janvier 2018)
+du 27 février 2019
+(Entrée en vigueur : 1 er janvier 2019)
 
 Le CONSEIL D’ÉTAT,
 vu l’article 113 de la loi sur l’administration des communes, du 13 avril 1984,
 arrête :
-Les délibérations des conseils municipaux des communes du canton de Genève indiquées ci-dessous, fixant comme suit le taux des centimes additionnels pour l’année 2018, sont
+Les délibérations des conseils municipaux des communes du canton de Genève indiquées ci-dessous, fixant comme suit le taux des centimes additionnels pour l’année 2019, sont
 approuvées :
 Communes
 
@@ -31,7 +31,7 @@ Taux
 
 Ville de Genève
 
-45,5(1)
+45,49
 
 Aire-la-Ville
 
@@ -39,7 +39,7 @@ Aire-la-Ville
 
 Anières
 
-33
+32
 
 Avully
 
@@ -63,7 +63,7 @@ Bernex
 
 Carouge
 
-39
+40(1)
 
 Cartigny
 
@@ -77,7 +77,10 @@ Chancy
 
 51
 
-Chêne-Bougeries 34
+Chêne-Bougeries
+
+34
+
 Chêne-Bourg
 
 46
@@ -90,7 +93,10 @@ Collex-Bossy
 
 46
 
-Collonge-Bellerive 29
+Collonge-Bellerive
+
+29
+
 Cologny
 
 29
@@ -155,14 +161,17 @@ Plan-les-Ouates
 
 36
 
-Pregny-Chambésy 32
+Pregny-Chambésy
+
+32
+
 Presinge
 
 41
 
 Puplinge
 
-46
+48
 
 Russin
 
@@ -208,16 +217,16 @@ Date d'adoption Entrée en vigueur
 
 D 3 05.30
 
-ACE approuvant le nombre des centimes additionnels à percevoir pour l’année 2018 par les
+ACE approuvant le nombre des centimes additionnels à percevoir pour l’année 2019 par les
 communes du canton de Genève
 
-21.02.2018
+27.02.2019
 
-01.01.2018
+01.01.2019
 
-19.09.2018
+02.10.2019
 
-01.01.2018
+01.01.2019
 
 Modification et arrêté ultérieur :
-1. Ville de Genève
+1. Carouge
