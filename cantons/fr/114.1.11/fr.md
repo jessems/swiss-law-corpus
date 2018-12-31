@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.1.11"
 title: "Reglement über das freiburgische Bürgerrecht"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.1.11/versions/5424/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.1.11/versions/5850/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4698"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur le droit de cité fribourgeois
 
 (RDCF)
 
-du 19.03.2018 (version entrée en vigueur le 01.01.2018)
+du 19.03.2018 (version entrée en vigueur le 01.01.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -138,6 +138,10 @@ Arrête:
 - d) Genève
 - e) Jura
 - f) Zurich.
+
+###### Art. 11a Conventions intercommunales de réciprocité sur les conditions de résidence (art. 10 al. 2 LDCF)
+
+<sup>1</sup> L'autorité communale compétente pour conclure une convention de réciprocité au sens de l'article 10 al. 2 LDCF est le conseil communal.
 
 ###### Art. 12 Acquisition du droit de cité (art. 17 et 41ss LDCF) par une personne étrangère au canton
 
@@ -323,9 +327,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 19.03.2018 | Acte | acte de base | 01.01.2018 | 2018_018 |
+| 10.12.2018 | Art. 11a | introduit | 01.01.2019 | 2018_114 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 19.03.2018 | 01.01.2018 | 2018_018 |
+| Art. 11a | introduit | 10.12.2018 | 01.01.2019 | 2018_114 |

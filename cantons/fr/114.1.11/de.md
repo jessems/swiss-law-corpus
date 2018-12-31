@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.1.11"
 title: "Reglement über das freiburgische Bürgerrecht"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.1.11/versions/5424/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.1.11/versions/5850/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4698"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über das freiburgische Bürgerrecht
 
 (BRR)
 
-vom 19.03.2018 (Fassung in Kraft getreten am 01.01.2018)
+vom 19.03.2018 (Fassung in Kraft getreten am 01.01.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -138,6 +138,10 @@ beschliesst:
 - d) Genf
 - e) Jura
 - f) Zürich.
+
+###### Art. 11a Interkommunale Gegenseitigkeitsvereinbarungen für die Anforderungen an den Wohnsitz (Art. 10 Abs. 2 BRG)
+
+<sup>1</sup> Die zuständige Gemeindebehörde für den Abschluss von Gegenseitigkeitsvereinbarungen nach Artikel 10 Abs. 2 BRG ist der Gemeinderat.
 
 ###### Art. 12 Erwerb des Bürgerrechts (Art. 17 und 41 ff. BRG) durch Personen ohne freiburgisches Bürgerrecht
 
@@ -323,9 +327,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 19.03.2018 | Erlass | Grunderlass | 01.01.2018 | 2018_018 |
+| 10.12.2018 | Art. 11a | eingefügt | 01.01.2019 | 2018_114 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 19.03.2018 | 01.01.2018 | 2018_018 |
+| Art. 11a | eingefügt | 10.12.2018 | 01.01.2019 | 2018_114 |
