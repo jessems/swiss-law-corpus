@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "755"
 title: "Strassengesetz"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/59747/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/59749/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11304"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 755
 Strassengesetz
 (StrG)
-vom 21. März 1995 (Stand 1. Februar 2018)
+vom 21. März 1995 (Stand 1. Januar 2019)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 12. April 1994 1,
@@ -516,7 +516,9 @@ Strassen werden von den Gemeinden in einem Reglement geregelt.
 § 26
 
 Befreiung von Gebühren und Verzicht auf Gebührenerhebung
-Für Bauten und Anlagen des öffentlichen Verkehrs sowie für Leitungen, die der Veroder Entsorgung mit Wasser dienen, werden keine Gebühren erhoben.
+Für Bauten und Anlagen des öffentlichen Verkehrs sowie für Leitungen, die der Versorgung mit oder der Entsorgung von Wasser dienen, werden keine Gebühren erhoben. Für
+Leitungen thermischer Netze werden keine Gebühren erhoben, wenn die über das thermische Netz gelieferte Energie zu mindestens 50 Prozent aus erneuerbaren Energien
+oder Abwärme besteht. *
 1
 
 2
@@ -555,13 +557,15 @@ c.
 das Ausmass und die Dauer der Beanspruchung,
 d.
 der wirtschaftliche Sondervorteil für die Parkierenden und die allfälligen Nachteile für das Gemeinwesen.
-3
-Die Höhe der Gebühren, die Art der Erhebung und die Verwendung sind von der
-Gemeinde in einem Reglement festzulegen.
 
 10
 
 Nr. 755
+
+3
+
+Die Höhe der Gebühren, die Art der Erhebung und die Verwendung sind von der
+Gemeinde in einem Reglement festzulegen.
 
 § 28
 
@@ -611,6 +615,10 @@ die Umleitung zu dulden.
 Wird die durch die Umleitung beanspruchte Strasse beschädigt, hat derjenige den Schaden zu ersetzen, in dessen Interesse die Umleitung erfolgte. Er hat auch die durch die
 Umleitung entstehenden Mehrkosten zu tragen.
 
+Nr. 755
+
+11
+
 § 32
 
 Zufahrten und Zugänge
@@ -621,10 +629,7 @@ Strassenverwaltungsbehörde. Bei Kantonsstrassen kann das zuständige Departemen
 Bewilligungskompetenz der Gemeinde delegieren. *
 1
 
-Nr. 755
 2
-
-11
 
 Die Bewilligung ist zu erteilen, wenn die Verkehrssicherheit gewährleistet ist.
 
@@ -658,15 +663,18 @@ oder andersartigen Verkehr als bisher dienen soll.
 § 34
 1
 2
+3
 
 Begriffsbestimmung
 Als Strassenbau gelten Neubau und Änderung von Strassen.
 Der Strassenbau umfasst Planung, Projektierung und Ausführung.
 
-3
-
 Zu den Baukosten zählen alle Aufwendungen für Planung, Projektierung, Landerwerb,
 Bauarbeiten, Bauleitung, Vermarkung und Vermessung der Strasse.
+
+12
+
+Nr. 755
 
 § 35
 
@@ -675,10 +683,6 @@ Die Auswirkungen des Verkehrs sind insbesondere in Wohnquartieren gering zu halt
 Durch planerische, bauliche und gestalterische Massnahmen ist auf eine angepasste
 Fahrweise hinzuwirken.
 1
-
-12
-
-Nr. 755
 
 § 36
 
@@ -729,10 +733,6 @@ Strassen sind so auszugestalten, dass die Planungsziele des öffentlichen Person
 Bestehende Strassen sind den Bedürfnissen des öffentlichen Personenverkehrs anzupassen, soweit dies möglich und für die Erreichung der Planungsziele des öffentlichen
 Personenverkehrs erforderlich ist.
 4
-
-Zugunsten des öffentlichen Personenverkehrs sind flankierende Massnahmen zu treffen.
-
-4
 5
 
 SRL Nr. 709a
@@ -741,6 +741,10 @@ SRL Nr. 775
 Nr. 755
 
 13
+
+4
+
+Zugunsten des öffentlichen Personenverkehrs sind flankierende Massnahmen zu treffen.
 
 § 40
 
@@ -2242,6 +2246,7 @@ Erlass
 § 20 Abs. 2
 § 22 Abs. 2
 § 23 Abs. 2
+§ 26 Abs. 1
 § 32 Abs. 1
 § 33 Abs. 1
 § 39
@@ -2275,7 +2280,6 @@ Erlass
 § 65 Abs. 4
 § 65 Abs. 5
 § 66
-§ 66 Abs. 1
 
 Beschlussdatum
 21.03.1995
@@ -2304,6 +2308,7 @@ Beschlussdatum
 30.10.2017
 19.03.2007
 19.03.2007
+04.12.2017
 19.03.2007
 19.03.2007
 22.06.2009
@@ -2337,7 +2342,6 @@ Beschlussdatum
 19.03.2007
 19.03.2007
 19.01.2004
-19.03.2007
 
 Inkrafttreten
 01.01.1996
@@ -2366,6 +2370,7 @@ Inkrafttreten
 01.02.2018
 01.01.2008
 01.01.2008
+01.01.2019
 01.01.2008
 01.01.2008
 01.01.2010
@@ -2399,7 +2404,6 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.04.2004
-01.01.2008
 
 Änderung
 Erstfassung
@@ -2431,6 +2435,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -2455,7 +2460,6 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
 geändert
 geändert
 geändert
@@ -2490,6 +2494,7 @@ G 2007 108
 G 2018-005
 G 2007 108
 G 2007 108
+G 2018-055
 G 2007 108
 G 2007 108
 G 2009 295
@@ -2523,10 +2528,10 @@ G 2007 108
 G 2007 108
 G 2007 108
 G 2004 107
-G 2007 108
 
 Nr. 755
 Element
+§ 66 Abs. 1
 § 66 Abs. 2
 § 66a
 § 66a Abs. 2, a.
@@ -2588,6 +2593,7 @@ Titel 4.2.4
 39
 Beschlussdatum
 19.03.2007
+19.03.2007
 19.01.2004
 19.03.2007
 19.03.2007
@@ -2646,6 +2652,7 @@ Beschlussdatum
 19.03.2007
 
 Inkrafttreten
+01.01.2008
 01.01.2008
 01.04.2004
 01.01.2008
@@ -2706,6 +2713,7 @@ Inkrafttreten
 
 Änderung
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -2764,6 +2772,7 @@ geändert
 geändert
 
 Fundstelle G
+G 2007 108
 G 2007 108
 G 2004 107
 G 2007 108
@@ -3196,6 +3205,7 @@ Beschlussdatum
 30.10.2017
 30.10.2017
 30.10.2017
+04.12.2017
 
 41
 Inkrafttreten
@@ -3256,6 +3266,7 @@ Inkrafttreten
 01.02.2018
 01.02.2018
 01.02.2018
+01.01.2019
 
 Element
 § 55 Abs. 4
@@ -3315,6 +3326,7 @@ Element
 § 20 Abs. 2
 § 96 Abs. 2
 § 96 Abs. 3
+§ 26 Abs. 1
 
 Änderung
 geändert
@@ -3374,6 +3386,7 @@ geändert
 aufgehoben
 geändert
 aufgehoben
+geändert
 
 Fundstelle G
 G 2007 108
@@ -3433,3 +3446,4 @@ G 2018-005
 G 2018-005
 G 2018-005
 G 2018-005
+G 2018-055
