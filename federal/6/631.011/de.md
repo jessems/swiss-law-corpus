@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Zollverordnung des EFD vom 4. April 2007 (ZV-EFD)"
 short: "ZV-EFD"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20170101-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Zollverordnung des EFD
 631.011
 
 (ZV-EFD)
-vom 4. April 2007 (Stand am 1. Januar 2017)
+vom 4. April 2007 (Stand am 1. Januar 2019)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 3 Absatz 5, 8 Absatz 1 Buchstabe b, 73 Absatz 2,
@@ -508,7 +508,7 @@ Zollordnung im Allgemeinen
 Art. 27
 
 Funktionen und Grade im Grenzwachtkorps
-(Art. 91 Abs. 1 ZG; Art. 221a Abs. 3 ZV)24
+(Art. 91 Abs. 1 ZG; Art. 221e Abs. 2 ZV)24
 
 1 Die Funktionen der Angehörigen des Grenzwachtkorps und die den Funktionen
 
@@ -524,10 +524,10 @@ det die Chefin oder der Chef des Grenzwachtkorps, ob der bisherige Grad beibehal
 wachtkorps, die in Ausübung ihrer Funktion eine Aufgabe erfüllen, die besondere
 Ansprüche stellt, vorübergehend einen höheren Grad verleihen.25
 Art. 2826
-Art. 29
+Art. 2927
 
 Zollkreise
-(Art. 91 Abs. 1 ZG; Art. 221a Abs. 2 ZV)27
+(Art. 91 Abs. 1 ZG; Art. 221e Abs. 2 ZV)
 
 Das Gebiet der Eidgenossenschaft besteht aus den folgenden vier Zollkreisen:
 
@@ -541,34 +541,33 @@ Das Gebiet der Eidgenossenschaft besteht aus den folgenden vier Zollkreisen:
 
 a.
 
-erster Zollkreis, mit Direktionssitz in Basel: er umfasst die Kantone Bern,
-Luzern, Obwalden, Nidwalden, Solothurn, Basel-Stadt, Basel-Landschaft,
-Aargau, mit Ausnahme der Bezirke Baden und Zurzach, und Jura;
+erster Zollkreis, mit Sitz in Basel: Er umfasst die Kantone Bern, Luzern,
+Obwalden, Nidwalden, Solothurn, Basel-Stadt, Basel-Landschaft und Aargau;
 
 b.
 
-zweiter Zollkreis, mit Direktionssitz in Schaffhausen: er umfasst die Kantone Zürich, Uri, Schwyz, Glarus, Zug, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen, Graubünden, mit Ausnahme des
-Bezirks Moësa, und Thurgau sowie die aargauischen Bezirke Baden und
-Zurzach;
+zweiter Zollkreis, mit Sitz in Schaffhausen: Er umfasst die Kantone Zürich,
+Uri, Schwyz, Glarus, Zug, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen, Graubünden und Thurgau;
 
 c.
 
-dritter Zollkreis, mit Direktionssitz in Genf: er umfasst die Kantone Freiburg, Waadt, Wallis, Neuenburg und Genf;
+dritter Zollkreis, mit Sitz in Genf: Er umfasst die Kantone Freiburg, Waadt,
+Wallis, Neuenburg, Genf und Jura;
 
 d.
 
-vierter Zollkreis, mit Direktionssitz in Lugano: er umfasst den Kanton Tessin sowie den bündnerischen Bezirk Moësa.
+vierter Zollkreis, mit Sitz in Lugano: Er umfasst den Kanton Tessin.
 
 Fassung gemäss Ziff. I der V des EFD vom 19. Okt. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 3681).
-Fassung des Verweises gemäss Ziff. I der V des EFD vom 25. Febr. 2011, in Kraft seit
-1. April 2011 (AS 2011 1073).
+Fassung gemäss Ziff. I der V des EFD vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4329).
 Eingefügt durch Ziff. I der V des EFD vom 25. Febr. 2011, in Kraft seit 1. April 2011
 (AS 2011 1073).
 Aufgehoben durch Ziff. I der V des EFD vom 19. Okt. 2016, mit Wirkung seit
 1. Jan. 2017 (AS 2016 3681).
-Fassung des Verweises gemäss Ziff. I der V des EFD vom 25. Febr. 2011, in Kraft seit
-1. April 2011 (AS 2011 1073).
+Fassung gemäss Ziff. I der V des EFD vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4329).
 
 Zollverordnung des EFD
 
@@ -577,7 +576,7 @@ Art. 29a28
 631.011
 
 Grenzwachtregionen
-(Art. 91 Abs. 2 ZG; Art. 221a Abs. 2 ZV)
+(Art. 91 Abs. 2 ZG; Art. 221e Abs. 2 ZV)29
 
 Das Gebiet der Eidgenossenschaft besteht aus den folgenden sieben Grenzwachtregionen:
 a.
@@ -594,11 +593,7 @@ c.
 
 Grenzwachtregion III mit Kommando in Chur: Sie umfasst die Kantone Glarus, Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen und Graubünden;
 
-d.
-
-Grenzwachtregion IV mit Kommando in Lugano-Paradiso: Sie umfasst den
-Kanton Tessin;
-
+d.30 Grenzwachtregion IV mit Kommando in Bellinzona: Sie umfasst den Kanton Tessin;
 e.
 
 Grenzwachtregion V mit Kommando in Lausanne: Sie umfasst die Kantone
@@ -627,9 +622,15 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Mai 2007 in Kraft.
 
 28
+29
+30
 
 Eingefügt durch Ziff. I der V des EFD vom 25. Febr. 2011, in Kraft seit 1. April 2011
 (AS 2011 1073).
+Fassung gemäss Ziff. I der V des EFD vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4329).
+Fassung gemäss Ziff. I der V des EFD vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4329).
 
 9
 
@@ -637,7 +638,7 @@ Eingefügt durch Ziff. I der V des EFD vom 25. Febr. 2011, in Kraft seit 1. Apri
 
 Zollordnung im Allgemeinen
 
-Anhang 129
+Anhang 131
 (Art. 3)
 
 Zolltarif für den Reiseverkehr
@@ -697,7 +698,7 @@ zollfrei
 
 5
 
-29
+31
 
 10
 
@@ -710,7 +711,7 @@ Fassung gemäss Ziff. I der V des EFD vom 2. April 2014 (AS 2014 983). Bereinigt
 
 Zollverordnung des EFD
 
-Anhang 230
+Anhang 232
 (Art. 27 Abs. 1)
 
 Funktionen und Grade im Grenzwachtkorps
@@ -787,7 +788,7 @@ Sachbearbeiter/in
 Korporal oder Gefreiter im GWK
 oder Grenzwächter
 
-30
+32
 
 Fassung gemäss Ziff. I der V des EFD vom 17. Sept. 2015, in Kraft seit 1. Jan. 2016
 (AS 2015 4039).
@@ -804,51 +805,51 @@ Anhang 3
 Aufhebung bisherigen Rechts
 Folgende Erlasse werden aufgehoben:
 
-31
-32
 33
 34
 35
 36
 37
 38
+39
+40
 
 12
 
 1.
 
-Verfügung des EFZD vom 5. Oktober 195931 betreffend das Zollausschlussgebiet Samnaun und Sampuoir
+Verfügung des EFZD vom 5. Oktober 195933 betreffend das Zollausschlussgebiet Samnaun und Sampuoir
 
 2.
 
-Verordnung vom 24. August 197332 über Zollermässigung auf Übersiedlungsgut-Motorfahrzeugen
+Verordnung vom 24. August 197334 über Zollermässigung auf Übersiedlungsgut-Motorfahrzeugen
 
 3.
 
-Verfügung des EFZD vom 1. März 196833 über die Transitlagerung in den
+Verfügung des EFZD vom 1. März 196835 über die Transitlagerung in den
 Rheinhäfen
 
 4.
 
-Verfügung des EFZD vom 31. Dezember 196434 über die Transitlagerung
+Verfügung des EFZD vom 31. Dezember 196436 über die Transitlagerung
 von Getreide und ähnlichen Massengütern in den Rheinhäfen
 
 5.
 
-Verordnung vom 4. April 197235 über die Zollbehandlung von Sömmerungs- und Winterungsvieh
+Verordnung vom 4. April 197237 über die Zollbehandlung von Sömmerungs- und Winterungsvieh
 
 6.
 
-Verordnung des EFD vom 1. Februar 200236 über den Zolltarif für den Reisendenverkehr
+Verordnung des EFD vom 1. Februar 200238 über den Zolltarif für den Reisendenverkehr
 
 7.
 
-Verordnung des EFD vom 10. Dezember 200237 über die Strafkompetenzen
+Verordnung des EFD vom 10. Dezember 200239 über die Strafkompetenzen
 der Zollverwaltung
 
 8.
 
-Reglement vom 2. Dezember 197138 über die zollfreie Einfuhr von Kriegsmaterial das Bundes
+Reglement vom 2. Dezember 197140 über die zollfreie Einfuhr von Kriegsmaterial das Bundes
 
 [AS 1959 877]
 [AS 1973 1389]
