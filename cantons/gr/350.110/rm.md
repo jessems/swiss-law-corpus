@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.110"
 title: "Verordnung zum Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "rm"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/52249/rm"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/52252/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9840"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun tar la lescha introductiva tar il cudesch da
 procedura penala svizzer (ORtLItCPP)
-dals 21-12-2010 (versiun dals 01-01-2017)
+dals 21-12-2010 (versiun dals 01-01-2019)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala 1) sco er sin ils art. 7 al. 4, 11
 al. 2, 29 al. 2, 34 al. 1 lit. c e d, 34 al. 2, 37 al. 4 lit. a e 41 al. 2 da la lescha
@@ -151,6 +151,9 @@ communitgadas a l'administraziun da taglia en il dispositiv.
 5
 A l'uffizi da migraziun e da dretg civil ston vegnir communitgadas las decisiuns
 legalmain valaivlas, sche quest uffizi è cumpetent per lur execuziun. *
+6
+A la polizia chantunala ston vegnir communitgads condemnaziuns, acquittaments,
+sistidas e disposiziuns da betg avrir l'inquisiziun penala. *
 Art. 7
 
 Annunzia da proceduras penalas e da sentenzias a las autoritads
@@ -180,9 +183,6 @@ respectiva sa cunvegnan davart ils fatgs correspundents sco er davart la furma e
 davart la dimensiun da l'annunzia.
 3
 L'annunzia vegn per regla fatga a l'autoritad da surveglianza respectiva.
-4
-Obligaziuns d'annunzia tenor la legislaziun speziala restan resalvadas.
-
 1)
 2)
 3)
@@ -194,6 +194,10 @@ art. 29 LItCPP, DG 350.100
 3
 
 350.110
+4
+
+Obligaziuns d'annunzia tenor la legislaziun speziala restan resalvadas.
+
 Art. 8
 2. champs d'applicaziun
 1
@@ -348,7 +352,7 @@ cun pliras persunas inculpadas pon las taxas maximalas vegnir augmentadas
 correspundentamain.
 4
 Ordaifer la procedura penala sa drizzan las taxas da la procura publica tenor las
-disposiziuns che valan per la procedura administrativa 2).
+disposiziuns che valan per la procedura administrativa 1).
 Art. 12
 2. autoritads administrativas
 1
@@ -356,7 +360,7 @@ La taxa per cuvrir ils custs da proceduras penalas davant autoritads administrat
 sa cumpona d'ina taxa dal stadi e da las taxas d'emissiun e da communicaziun.
 2
 Las tariffas da taxas sa drizzan tenor las disposiziuns che valan per la procedura
-administrativa3).
+administrativa2).
 Art. 13
 Indemnisaziun da perditgas
 1
@@ -366,7 +370,7 @@ indemnisadas cun 30 francs per ura.
 Sche la perditga fa valair ina perdita da gudogn pli gronda, sto ella cumprovar quai.
 L'indemnisaziun importa maximalmain 500 francs per di.
 3
-Spesas tenor il dretg chantunal da persunal4) vegnan pajadas sin dumonda.
+Spesas tenor il dretg chantunal da persunal3) vegnan pajadas sin dumonda.
 
 4. Contabilitad
 Art. 14
@@ -387,11 +391,11 @@ las persunas ch'èn participadas a la procedura. Ella quinta giu periodicamain i
 d'inquisiziun cun l'administraziun da finanzas ed assegna immediatamain quests
 custs. *
 
+1)
+
 2)
 
 3)
-
-4)
 
 6
 
@@ -490,6 +494,7 @@ Conclus
 24-05-2016
 24-05-2016
 20-09-2016
+18-12-2018
 
 Entrada en vigur
 01-01-2011
@@ -500,6 +505,7 @@ Entrada en vigur
 01-01-2017
 01-01-2017
 01-10-2016
+01-01-2019
 
 Element
 relasch
@@ -510,6 +516,7 @@ Art. 15 al. 1
 Art. 15 al. 3
 Art. 15 al. 4
 Art. 6 al. 5
+Art. 6 al. 6
 
 Modificaziun
 emprima versiun
@@ -520,6 +527,7 @@ midada
 midada
 midada
 integraziun
+integraziun
 
 Publicaziun en la CUL
 2015-019
@@ -528,6 +536,7 @@ Publicaziun en la CUL
 2016-010
 2016-010
 2016-021
+2018-024
 
 9
 
@@ -538,6 +547,7 @@ Element
 relasch
 Art. 2 al. 2
 Art. 6 al. 5
+Art. 6 al. 6
 Art. 10 al. 1, a)
 Art. 15
 Art. 15 al. 1
@@ -550,6 +560,7 @@ Conclus
 21-12-2010
 26-11-2013
 20-09-2016
+18-12-2018
 23-06-2015
 24-05-2016
 24-05-2016
@@ -560,6 +571,7 @@ Entrada en vigur
 01-01-2011
 01-01-2014
 01-10-2016
+01-01-2019
 01-01-2016
 01-01-2017
 01-01-2017
@@ -570,6 +582,7 @@ Modificaziun
 emprima versiun
 midada
 integraziun
+integraziun
 midada
 midada dal titel
 midada
@@ -578,6 +591,7 @@ midada
 
 Publicaziun en la CUL
 2016-021
+2018-024
 2015-019
 2016-010
 2016-010
