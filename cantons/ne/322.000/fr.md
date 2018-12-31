@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "322.000"
 title: "Arrêté relatif à la poursuite des contraventions par les services de l'administration cantonale"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/64200/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/64202/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12285"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ de l'administration cantonale
 
 Etat au
 er
-1 janvier 2011
+1 décembre 2018
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi d'introduction du Code de procédure pénale suisse (LI-CPP), du 27
@@ -138,24 +138,7 @@ Le droit pénal ordinaire est applicable si le contrevenant ne paie pas
 l’amende.
 
 Section 2: Ordonnance pénale
-Ordonnance
-pénale
-
-Art. 10 Lorsqu'il a connaissance d'une infraction pouvant être sanctionnée
-selon un tarif conformément à l'arrêté du procureur général, le service de la
-justice décerne une ordonnance pénale, conformément aux articles 352 et
-suivants et 357 du code de procédure pénale suisse (CPP), du 5 octobre
-20073).
-
-Opposition
-
-Art. 11 L'opposition est adressée au service de la justice.
-
-Procédure en cas
-d'opposition
-
-Art. 12 En cas d'opposition, le dossier de la cause est transmis au ministère
-public.
+Art. 10 à Art. 123)
 
 CHAPITRE 3
 Dispositions finales
@@ -177,4 +160,6 @@ neuchâteloise.
 
 2
 
-RS 312.0
+er
+
+Abrogés par A du 17 octobre 2018 (FO 2018 N° 42) avec effet au 1 décembre 2018
