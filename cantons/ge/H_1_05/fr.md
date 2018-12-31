@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2017-04-29"
-source: "https://www.lexfind.ch/tolv/173924/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/173925/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31285"
 format: "pdf"
 ---
@@ -32,24 +32,28 @@ dispositions d’exécution.
 Chapitre II Réglementation et restriction de la circulation
 Section 1 Généralités
 Art. 2 Autorité compétente
-1 Le département de l’environnement, des transports et de l’agriculture (26) (ci‑après : département) est compétent en matière de gestion de la circulation, notamment pour interdire,
-restreindre ou régler la circulation sur certaines routes.
+1 Le département chargé des transports (ci-après : département) est compétent en matière de gestion de la circulation, notamment pour interdire, restreindre ou régler la circulation sur
+certaines routes, sous réserve de l’article 2A.(38)
 2 La compétence de la police ou du Département fédéral de justice et police stipulée par la législation fédérale est réservée.
-3 Par voie de règlement, le Conseil d’Etat peut déléguer, pour certaines catégories de signaux et marquages, les compétences du département aux communes. (31)
+Art. 2A (38) Compétences communales
+1 Les communes sont compétentes en matière de gestion de la circulation, notamment pour la mise en place de marquage, sur le réseau de quartier communal non structurant.
+2 Le Conseil d’Etat définit par voie d’arrêté le réseau de quartier communal structurant.
 
 Section 2 Réglementation locale du trafic
 Art. 3 (2) Principe
-1 Le placement de signaux de prescription ou de priorité ou d’autres signaux ayant un caractère de prescription pour une durée supérieure à 8 jours fait l’objet d’une réglementation
-locale du trafic dans les cas prévus par le droit fédéral.
+1 Le placement de signaux de prescription ou de priorité, ou d’autres signaux ayant un caractère de prescription, ou le seul marquage de cases de stationnement au sens de l’article
+107, alinéa 1, lettre b, de l’ordonnance fédérale sur la signalisation routière, du 5 septembre 1979, pour une durée supérieure à 8 jours fait l’objet d’une réglementation locale du trafic
+dans les cas prévus par le droit fédéral.(38)
 2 Le canton fait fonctionner où et quand cela est possible, aux carrefours dotés de signalisation lumineuse, l’orange au clignotant. (25)
 Art. 4 (15) Enquête publique
 Publication
 
-1 Toute réglementation locale du trafic non limitée dans le temps est précédée d'une enquête publique. L'enquête publique est publiée dans la Feuille d'avis officielle :
-a) pour les voies publiques communales, par les communes ou le département sur demande de celles-ci ou de son propre chef;
-b) pour les voies publiques cantonales, par le département.
-Une nouvelle enquête publique n'est toutefois pas nécessaire lorsque la commune ou le département modifie, sur le même objet, une réglementation locale du trafic édictée depuis
-moins d'un an par une mesure d'un contenu et d'une portée similaires.
+1 Toute réglementation locale du trafic non limitée dans le temps est précédée d’une enquête publique. L’enquête publique est publiée dans la Feuille d’avis officielle :
+a) pour les voies publiques communales, sous réserve de la lettre b, par les communes ou le département sur demande de celles-ci ou de son propre chef;
+b) pour les voies publiques communales appartenant au réseau de quartier non structurant au sens de l’article 2A, par les communes;
+c) pour les voies publiques cantonales, par le département.
+Une nouvelle enquête publique n’est toutefois pas nécessaire lorsque la commune ou le département modifie, sur le même objet, une réglementation locale du trafic édictée depuis
+moins d’un an par une mesure d’un contenu et d’une portée similaires.(38)
 Observations
 
 2 Pendant un délai de 30 jours à compter de la publication, chacun peut consulter le dossier et transmettre à l'autorité compétente selon l'alinéa 1 ci‑dessus ses observations par une
@@ -58,12 +62,23 @@ Art. 5 Préavis
 1 Les projets de réglementation locale du trafic sont soumis, à titre consultatif, au préavis des communes, des divers départements cantonaux et des organismes intéressés.
 2 En particulier, les interdictions ou restrictions importantes de circuler et de parquer dans des zones d’intense activité commerciale font l’objet d’un préavis du département de la
 sécurité et de l’économie(26).
-Art. 6 Décision
-Toute réglementation locale du trafic adoptée par le département fait l’objet d’une décision publiée dans la Feuille d’avis officielle.
+3 Dans le cadre de l’article 2A, alinéa 1, le département doit délivrer un préavis dans un délai de 30 jours, avant toute prise de décision au sens de l’article 6 et, en cas de mise à
+l’enquête publique, avant celle-ci, dans les cas suivants :
+a) le changement du schéma de circulation consistant en la modification de signaux de prescription permettant ou interdisant un mouvement dans la direction indiquée;
+b) la modification de la réglementation du stationnement, y compris la suppression ou la création de places influant sur la compensation.
+Le préavis n’est pas requis pour les mesures temporaires de chantier. (38)
+Art. 5A (38) Consultation
+Lorsque plusieurs communes sont impactées par un projet de réglementation locale du trafic d’une commune pris dans le cadre de ses compétences au sens de l’article 2A, la
+commune de site veille à consulter le département, avant toute demande de préavis au sens de l’article 5, alinéa 3, et de prise de décision au sens de l’article 6.
+Art. 6 (38) Décision
+Toute réglementation locale du trafic adoptée par le département ou les communes fait l’objet d’une décision publiée dans la Feuille d’avis officielle.
 Art. 6A (16) Recours
 1 Les réglementations locales du trafic édictées pour une durée supérieure à 60 jours ou se répétant régulièrement peuvent faire l'objet d'un recours auprès du Tribunal administratif de
 première instance(20). La commune de site a qualité pour recourir.
 2 Les autres règlementations locales du trafic ne sont pas sujettes à recours.
+Art. 6B (38) Communication
+Les communes communiquent sans délai au département les réglementations locales du trafic entrées en force et réalisées, sur support numérique permettant notamment la mise à
+jour des données collectées sur le système d’information du territoire genevois (SITG).
 
 Section 3(21) Stationnement à usage public des véhicules
 Art. 7 (21) Principes
@@ -76,6 +91,7 @@ compensation tel que défini à l’article 7B.(34)
 Art. 7A (21) Plan d’actions du stationnement (34)
 1 Le plan d’actions du stationnement a pour objectifs généraux l’organisation du stationnement à usage public pour une meilleure qualité de vie dans les espaces publics, le respect de
 l’environnement et la promotion de l’économie. Il vise à améliorer les possibilités de stationnement des habitants, à maîtriser le stationnement pendulaire et à garantir l’accessibilité aux
+
 services, aux commerces et aux activités de loisirs pour les visiteurs, les clients et le transport professionnel.(34)
 2 Le plan d’actions recense l’offre à usage public, analyse la demande, évalue les besoins et contient des mesures pour y répondre. Le département assure et tient à jour le
 recensement de l’offre à usage public.
@@ -93,19 +109,18 @@ denses est celle de 2011. Le nombre de places est précisé dans le règlement;
 b) le taux d’occupation maximal de 80% n’est pas dépassé plus de 20 jours par année. (35)
 3 Sous réserve des dérogations prévues à l’article 7 de la loi pour une mobilité cohérente et équilibrée, du 5 juin 2016, le principe de compensation est appliqué de manière impérative
 dans les zones denses du canton de Genève. Le Conseil d’Etat définit le périmètre des zones denses.(35)
-
 4 La compensation s’effectue dans le périmètre d’influence concerné, si possible à moins de 500 mètres de rayon, mais au maximum à 750 mètres.
 5 La compensation intervient dans la mesure du possible de manière simultanée. A défaut, il en est tenu compte ultérieurement sur la base du recensement visé à l’article 7A, alinéa 2.
 Art. 7C (21) Taxes de parcage sur la voie publique
 1 Aux endroits où le parcage est de durée limitée, des parcomètres peuvent être installés pour contrôler la durée autorisée du stationnement des véhicules motorisés. (33)
-2 Le Conseil d’Etat fixe les modalités de perception ainsi que le tarif applicable en tenant compte du lieu, du type de parcage ou d’autres éléments. Le tarif ne peut pas excéder 2 F par
-heure. Ce montant peut être adapté à l’évolution de l’indice genevois des prix à la consommation par règlement. (2)
+2 Le Conseil d’Etat fixe les modalités de perception ainsi que le tarif applicable en tenant compte du lieu, du type de parcage ou d’autres éléments. Le tarif ne peut pas excéder 2 francs
+par heure. Ce montant peut être adapté à l’évolution de l’indice genevois des prix à la consommation par règlement.(2)
 Art. 7D (21) Zones de parcage
 1 La réglementation locale du trafic peut prescrire des dispositions particulières concernant le parcage de véhicules des habitants d’un secteur ou de tout autre cercle déterminé
 d’usagers, selon des modalités que le Conseil d’Etat fixe par règlement.
-2 Une autorisation écrite est délivrée sous forme de macaron aux bénéficiaires potentiels qui la sollicitent contre paiement d’une taxe. Le montant de la taxe ne doit pas dépasser 240 F
-pour les habitants. Le Conseil d’Etat adapte périodiquement ces montants à l’évolution de l’indice genevois des prix à la consommation. En fonction de la nature, de l’intensité et de la
-localisation de l’avantage conféré, le Conseil d’Etat peut édicter un tarif différencié allant de 120 F à 480 F pour une année.
+2 Une autorisation écrite est délivrée sous forme de macaron aux bénéficiaires potentiels qui la sollicitent contre paiement d’une taxe. Le montant de la taxe ne doit pas dépasser
+240 francs pour les habitants. Le Conseil d’Etat adapte périodiquement ces montants à l’évolution de l’indice genevois des prix à la consommation. En fonction de la nature, de
+l’intensité et de la localisation de l’avantage conféré, le Conseil d’Etat peut édicter un tarif différencié allant de 120 francs à 480 francs pour une année.
 3 Le produit net des taxes est versé à la Fondation des parkings pour la construction et l’exploitation de parcs de stationnement destinés aux habitants et aux P + R.
 
 Section 4(21) Autres dispositions
@@ -229,9 +244,16 @@ Le Conseil d’Etat est chargé de l’exécution de la présente loi.
 Art. 23 Entrée en vigueur
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 Art. 24(11) Dispositions transitoires
-Les recours interjetés avant le 1 er janvier 2003 contre les réglementations locales du trafic pendants devant le Conseil d'Etat sont transmis d'office à la commission cantonale de
+1 Les recours interjetés avant le 1 er janvier 2003 contre les réglementations locales du trafic pendants devant le Conseil d'Etat sont transmis d'office à la commission cantonale de
 recours en matière de constructions. Toutefois, le Conseil d'Etat reste saisi si toutes les parties en font la demande et que la cause est en état d'être jugée; l'arrêté par lequel il tranche
 le recours est alors sujet à recours au Tribunal administratif.
+Modifications du 21 septembre 2018
+
+2 Tout projet de réglementation locale du trafic sur réseau de quartier non structurant au sens de l’article 2A ayant déjà fait l’objet d’une enquête publique avant le 1 er janvier 2019 doit
+suivre la procédure relative aux voies publiques cantonales.(38)
+3 Pendant une période de 3 ans à compter de l’entrée en vigueur de la loi 12268, du 21 septembre 2018, le préavis du département tel que prévu à l’article 5, alinéa 3, revêt un
+caractère liant. A l’échéance de ces 3 ans, le Conseil d’Etat peut décider par voie de règlement et après consultation des communes, de prolonger le caractère liant du préavis pour une
+durée de 3 ans.(38)
 
 RSG
 
@@ -311,6 +333,7 @@ Entrée en vigueur
 13.10.2016
 24.02.2017
 15.04.2017
+21.09.2018
 
 03.09.2012
 04.03.2013
@@ -328,6 +351,7 @@ Entrée en vigueur
 13.10.2016
 29.04.2017
 15.04.2017
+01.01.2019
 
 Modifications et commentaire :
 a. ad 10 : (autre date d’entrée en vigueur)
@@ -369,3 +393,6 @@ a. ad 10 : (autre date d’entrée en vigueur)
 35. n.t. : rectification selon 216A/3a, B 1 01 (7B/2, 7B/3)
 36. n. : 11A; n.t. : 11
 37. n.t. : rectification selon 7C/1, B 2 05 (10/1b, 10/2, 12/1)
+38. n. : 2A, 5/3, 5A, 6B, 24/2, 24/3;
+n.t. : 2/1, 3/1, 4/1, 6;
+a. : 2/3
