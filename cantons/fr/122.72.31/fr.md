@@ -1,57 +1,49 @@
 ---
 jurisdiction: "FR"
 number: "122.72.31"
-title: "Verordnung über die Festsetzung der Gehaltsskalen des Staatspersonals für das Jahr 2018"
+title: "Verordnung über die Festsetzung der Gehaltsskalen des Staatspersonals für das Jahr 2019"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/24581/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/24586/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5502"
 format: "pdf"
 ---
 
 122.72.31
-Ordonnance
-du 19 décembre 2017
+Ordonnance concernant la fixation des échelles de
+traitements du personnel de l’Etat pour l’année 2019
+du 10.12.2018 (version entrée en vigueur le 01.01.2019)
 
-concernant la fixation des échelles de traitements du
-personnel de l’Etat pour l’année 2018
 Le Conseil d’Etat du canton de Fribourg
-Vu l’article 81 de la loi du 17 octobre 2001 sur le personnel de l’Etat
-(LPers) ;
+Vu l’article 81 de la loi du 17 octobre 2001 sur le personnel de l’Etat ;
 Considérant :
 L’indice suisse des prix à la consommation, qui sert de référence au calcul
-du renchérissement, a enregistré une baisse de 2 points entre le mois de
-novembre 2010 (indice = 109,6 pts) et le mois de novembre 2017
-(indice = 107,6 pts).
-Toutefois, l’indice retenu pour fixer les échelles de traitements pour l’année
-2018 est maintenu au niveau de l’indice de novembre 2010, soit 109,6
-points.
-En revanche, en application de l’article 81 al. 4 LPers, le Conseil d’Etat a
-décidé d’accorder une augmentation réelle de 0,3 % au personnel de l’Etat.
+du renchérissement, a enregistré une baisse de 1,0 point entre le mois de
+novembre 2010 (indice = 109,6 pts) et le mois de novembre 2018
+(indice = 108,6 pts).
+L’indice retenu pour fixer les échelles de traitements pour l’année 2019 est
+maintenu au niveau de l’indice de novembre 2010 (indice = 109,6 pts). Par
+conséquent, les échelles de traitements valables pour l’année 2018 sont
+maintenues pour l’année 2019.
 Sur la proposition de la Direction des finances,
 
 Arrête :
 Art. 1
+
 Adaptation des échelles de traitements
+
 1 L’échelle générale des traitements et l’échelle spéciale des traitements du
+
 personnel de l’Etat (échelles de traitements) sont maintenues au niveau de
 l’indice de novembre 2010, soit 109,6 points (mai 2000 = 100 pts).
-2 Les échelles de traitements font l’objet d’une revalorisation réelle de
-0,3 %.
+2 Les échelles de traitements valables pour l’année 2018 sont maintenues
+pour l’année 2019.
+
 Art. 2
-
-Echelle générale au 1er janvier 2018
-
+Echelle générale au 1er janvier 2019
 1 L’échelle générale déterminante pour la fixation du traitement de base du
-personnel de l’Etat au 1er janvier 2018 est consignée dans le tableau
+personnel de l’Etat au 1er janvier 2019 est consignée dans le tableau
 suivant :
-
-1
-
-122.72.31
-
-Personnel de l'Etat, échelles de traitements – O
-
 Echelle
 
 Minimum
@@ -83,6 +75,24 @@ Maximum
 60 979.20
 
 66 060.80
+
+1
+
+122.72.31
+
+Personnel de l'Etat, échelles de traitements – O
+
+Echelle
+
+Minimum
+
+Minimum
+(y c. 13e salaire)
+
+Maximum
+
+Maximum
+(y c. 13e salaire)
 
 03
 
@@ -344,24 +354,6 @@ Maximum
 
 165 369.10
 
-2
-
-122.72.31
-
-Personnel de l'Etat, échelles de traitements – O
-
-Echelle
-
-Minimum
-
-Minimum
-(y c. 13e salaire)
-
-Maximum
-
-Maximum
-(y c. 13e salaire)
-
 29
 
 109 201.20
@@ -381,6 +373,24 @@ Maximum
 163 674.00
 
 177 313.50
+
+2
+
+122.72.31
+
+Personnel de l'Etat, échelles de traitements – O
+
+Echelle
+
+Minimum
+
+Minimum
+(y c. 13e salaire)
+
+Maximum
+
+Maximum
+(y c. 13e salaire)
 
 31
 
@@ -442,14 +452,14 @@ Maximum
 
 217 261.85
 
-L’échelle correspond à l’indice des prix à la consommation de
-novembre 2010, soit 109,6 points (mai 2000 = 100 pts).
-2
+2 L’échelle correspond à l’indice des prix à la consommation de novembre
+
+2010, soit 109,6 points (mai 2000 = 100 pts).
 
 Art. 3
-Echelle spéciale au 1er janvier 2018
+Echelle spéciale au 1er janvier 2019
 1 L’échelle spéciale déterminante pour la fixation du traitement de base de
-certaines catégories de personnel de l’Etat au 1er janvier 2018 est consignée
+certaines catégories de personnel de l’Etat au 1er janvier 2019 est consignée
 dans le tableau suivant :
 Echelle
 
@@ -503,12 +513,13 @@ H04
 
 247 551.85
 
-L’échelle correspond à l’indice des prix à la consommation de
-novembre 2010, soit 109,6 points (mai 2000 = 100 pts).
-2
+2 L’échelle correspond à l’indice des prix à la consommation de novembre
 
+2010, soit 109,6 points (mai 2000 = 100 pts).
 Art. 4
+
 Secteurs subventionnés
+
 Lorsque l’Etat subventionne les charges salariales de certains secteurs, les
 subventions y relatives sont adaptées dans la même proportion que les
 traitements du personnel de l’Etat.
@@ -516,6 +527,49 @@ Art. 5
 
 Entrée en vigueur
 
-Cette ordonnance entre en vigueur le 1er janvier 2018.
+Cette ordonnance entre en vigueur le 1er janvier 2019.
 
 3
+
+122.72.31
+
+Personnel de l'Etat, échelles de traitements – O
+Tableau des modifications – Par date d'adoption
+Adoption
+
+Elément touché
+
+Type de modification
+
+10.12.2018
+
+Acte
+
+acte de base
+
+Entrée en
+vigueur
+01.01.2019
+
+Source (ROF depuis 2002)
+2018_118
+
+Tableau des modifications – Par article
+Elément touché
+
+Type de modification Adoption
+
+Acte
+
+acte de base
+
+10.12.2018
+
+Entrée en
+vigueur
+01.01.2019
+
+Source (ROF depuis 2002)
+2018_118
+
+4
