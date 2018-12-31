@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "217.15"
 title: "Universitätsstatut"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/217.15/versions/2231/show_as_json"
+version: "2019-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/217.15/versions/2519/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14898"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Universitätsstatut
 
 (US)
 
-vom 25.10.2010 (Stand 01.06.2017)
+vom 25.10.2010 (Stand 01.01.2019)
 
 Der Universitätsrat der Universität St.Gallen
 
@@ -398,6 +398,8 @@ als Statut:[^2]
 ###### Art. 45 Altersgrenze
 
 <sup>1</sup> Dozierende sind an der Universität tätig bis längstens zum Schluss des Semesters, in dem sie das 65. Lebensjahr vollenden. Für den Eintritt in den vorzeitigen Ruhestand gilt das kantonale Recht. In besonderen Fällen können ihnen bis zum 70. Lebensjahr Lehraufträge erteilt werden.
+
+<sup>2</sup> Im Hinblick auf die Übernahme oder Weiterführung des Amtes als Rektorin oder Rektor oder als Prorektorin oder Prorektor können Ordentliche Professorinnen und Ordentliche Professoren auch für die Zeit nach dem vollendeten 65. Lebensjahr gewählt oder wiedergewählt werden. Die Amtsdauer endet spätestens mit der Vollendung des 70. Lebensjahrs.\*
 
 ###### Art. 46 Kündigung
 
@@ -1213,6 +1215,7 @@ nGS 46–4
 | Art. 44 | Artikeltitel geändert | 2017-035 | 13.03.2017 | 01.06.2017 |
 | Art. 44, Abs. 1 | geändert | 2017-035 | 13.03.2017 | 01.06.2017 |
 | Art. 44, Abs. 3<sup>bis</sup> | eingefügt | 2017-035 | 13.03.2017 | 01.06.2017 |
+| Art. 45, Abs. 2 | eingefügt | 2019-022 | 10.12.2018 | 01.01.2019 |
 | Art. 46, Abs. 2 | geändert | 2017-035 | 13.03.2017 | 01.06.2017 |
 | Art. 50, Abs. 3 | geändert | 2017-035 | 13.03.2017 | 01.06.2017 |
 | Art. 60, Abs. 1, a<sup>bis</sup>) | eingefügt | 2017-035 | 13.03.2017 | 01.06.2017 |
@@ -1242,6 +1245,7 @@ nGS 46–4
 | 13.03.2017 | 01.06.2017 | Art. 61, Abs. 1 | geändert | 2017-035 |
 | 13.03.2017 | 01.06.2017 | Art. 104, Abs. 1, a<sup>bis</sup>) | eingefügt | 2017-035 |
 | 13.03.2017 | 01.06.2017 | Art. 134<sup>bis</sup> | eingefügt | 2017-035 |
+| 10.12.2018 | 01.01.2019 | Art. 45, Abs. 2 | eingefügt | 2019-022 |
 
 [^1]: sGS 217.11.
 [^2]: Abgekürzt US. Von der Regierung genehmigt am 23. November 2010; in Vollzug ab 1. Januar 2011.
