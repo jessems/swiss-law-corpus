@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "865a"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/58345/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/237175/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11033"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 865a
 Verordnung
 zum Einführungsgesetz zum Bundesgesetz über die
 Krankenversicherung
-vom 22. Mai 2012 (Stand 1. Januar 2015)
+vom 22. Mai 2012 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 3 Absatz 2m und 5a Absatz 7 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung vom 23. März 19981,
@@ -58,11 +58,9 @@ c.
 die Dienststelle Gesundheit und Sport4,
 d.
 das Amt für Migration,
-e.
-die Ausgleichskasse Luzern.
+e. * das Sozialversicherungszentrum.
 2
-Die Zugriffsberechtigung wird nur jenen natürlichen Personen erteilt, die bei den
-gemäss Absatz 1 berechtigten Benutzerinnen und Benutzern Aufgaben erfüllen, die eine
+Die Zugriffsberechtigung wird nur jenen natürlichen Personen erteilt, die bei den gemäss Absatz 1 berechtigten Benutzerinnen und Benutzern Aufgaben erfüllen, die eine
 Einsicht in die Liste notwendig machen können. Der Stelle für ausstehende Prämien und
 Kostenbeteiligungen sind Name, Vorname, Funktion und Adresse dieser Personen am
 Arbeitsplatz anzugeben. Die Leistungserbringer gemäss Absatz 1b haben zudem ihre
@@ -85,8 +83,7 @@ Die Einsichtnahme in die Liste erfolgt elektronisch im Abrufverfahren mit einem 
 
 2
 
-Bei der Einsichtnahme sind Name, Vorname und Geburtsdatum der versicherten Person
-oder deren Versichertennummer anzugeben.
+Bei der Einsichtnahme sind Name, Vorname und Geburtsdatum der versicherten Person oder deren Versichertennummer anzugeben.
 
 § 4
 
@@ -106,8 +103,8 @@ Kostenloser Zugriff
 Der Zugriff auf die Liste säumiger Prämienzahlerinnen und -zahler ist kostenlos.
 
 Gemäss Änderung der SRL Nr. 37 vom 28. Oktober 2014, in Kraft seit dem 1. Januar 2015
-(G 2014 369), wurde die Bezeichnung «Dienststelle Gesundheit» durch «Dienststelle Gesundheit und
-Sport» ersetzt.
+(G 2014 369), wurde die Bezeichnung «Dienststelle Gesundheit» durch «Dienststelle Gesundheit
+und Sport» ersetzt.
 SRL Nr. 38
 
 Nr. 865a
@@ -155,22 +152,27 @@ Nr. 865a
 Element
 Erlass
 § 2 Abs. 1
+§ 2 Abs. 1, e.
 
 Beschlussdatum
 22.05.2012
 11.06.2013
+20.11.2018
 
 Inkrafttreten
 01.10.2012
 01.07.2013
+01.01.2019
 
 Änderung
 Erstfassung
 eingefügt
+geändert
 
 Fundstelle G
 K 2012 1606 | G 2012 125
 G 2013 275
+G 2018-087
 
 Nr. 865a
 
@@ -180,19 +182,24 @@ Nr. 865a
 Beschlussdatum
 22.05.2012
 11.06.2013
+20.11.2018
 
 Inkrafttreten
 01.10.2012
 01.07.2013
+01.01.2019
 
 Element
 Erlass
 § 2 Abs. 1
+§ 2 Abs. 1, e.
 
 Änderung
 Erstfassung
 eingefügt
+geändert
 
 Fundstelle G
 K 2012 1606 | G 2012 125
 G 2013 275
+G 2018-087
