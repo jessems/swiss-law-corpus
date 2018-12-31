@@ -1,28 +1,26 @@
 ---
 jurisdiction: "NE"
 number: "832.34"
-title: "Arrêté fixant, pour le deuxième semestre 2018, les conditions d’octroi des aides individuelles pour les résidents des EMS non reconnus d’utilité publique au sens de la LFinEMS"
+title: "Arrêté fixant pour l’année 201 9 les conditions d’octroi des aides individuelles pour les résidents des EMS non reconnus d’utilité publique au sens de la LFinEMS"
 lang: "fr"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/64635/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/64636/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12421"
 format: "pdf"
 ---
 
 832.34
-19
-décembre
-2018
+25
+septembre
+2019
 
 Arrêté
-fixant, pour le deuxième semestre 2018, les conditions
-d’octroi des aides individuelles pour les résidents des
-EMS non reconnus d’utilité publique au sens de la
-LFinEMS
+fixant pour l’année 2019 les conditions d’octroi des aides
+individuelles pour les résidents des EMS non reconnus
+d’utilité publique au sens de la LFinEMS
 
 État au
-er
-1 juillet 2018
+1er janvier 2019
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur le financement des établissements médico-sociaux (LFinEMS), du
@@ -35,9 +33,10 @@ dans un EMS reconnu de devoir, par manque de moyens financiers,
 déménager dans un EMS déclaré d'utilité publique (cons. 5.7.3) ;
 vu l’arrêté fixant, pour le premier semestre 2018, les conditions d’octroi des
 aides individuelles pour les résidents des EMS non reconnus d’utilité publique
-au sens de la LFinEMS, du 9 mai 20183);
-vu que des dispositions similaires doivent être adoptées pour le second
-semestre 2018 ;
+au sens de la LFinEMS, du 9 mai 20183) ;
+vu l’échec des transactions entre l’État de Neuchâtel et les EMS l’Arc-en-Ciel,
+Bellerive et la Source pour la conclusion d’un contrat de prestations dont
+dépend la reconnaissance d’utilité publique ;
 sur la proposition du conseiller d'État, chef du Département des finances et de
 la santé,
 arrête :
@@ -45,10 +44,9 @@ arrête :
 But
 
 Article premier Le présent arrêté a pour but de régler et de préciser les
-modalités d'octroi, pour le deuxième semestre de l'année 2018, des aides
-individuelles pour les résidents hébergés dans des EMS non reconnus d'utilité
-publique au sens de la LFinEMS et accueillis par eux avant l'entrée en vigueur
-de la loi.
+modalités d'octroi, pour l'année 2019, des aides individuelles pour les résidents
+hébergés dans des EMS non reconnus d'utilité publique au sens de la
+LFinEMS et accueillis par eux avant l'entrée en vigueur de la loi.
 
 Autorités
 compétentes
@@ -67,20 +65,15 @@ individuelles jusqu'à la fin de leur séjour.
 
 Au titre de regroupement familial, les conjoints de ces résidents peuvent
 bénéficier d'aides individuelles.
-o
 
-FO 2018 N 51
-1)
-RSN 832.30
-2)
-RSN 800.1
-3)
-RSN 832.34
+FO 2019 No 39
+1) RSN 832.30
+2) RSN 800.1
+3) RSN 832.34
 
 1
 
 832.34
-
 Calcul des aides
 
 Art. 4 1La caisse calcule les aides individuelles sur la base des dispositions
@@ -114,10 +107,8 @@ Elle établit à l'intention du service une liste mensuelle des aides individuel
 à verser à chaque EMS.
 Calcul de pension
 
-Entrée en vigueur
-
-Art. 6 Les prix de pension applicables au cours du deuxième semestre 2018
-pour le calcul des aides individuelles sont les suivants :
+Art. 6 Les prix de pension applicables en 2019 pour le calcul des aides
+individuelles sont les suivants :
 Tarif chambre
 à 1 lit
 
@@ -146,11 +137,34 @@ Résidence la Source, Bôle
 
 148.00
 
-Art. 7 1Le présent arrêté entre en vigueur avec effet rétroactif au 1er juillet
-2018 et est valable jusqu'au 31 décembre 2018.
+Résidence l'Arc-en-Ciel, Val-de-Ruz
+
+149.60
+
+134.60
+
+Résidence Bellerive, Cortaillod
+
+151.50
+
+136.50
+
+Résidence la Source, Bôle
+
+160.70
+
+145.70
+
+du 1er janvier au 31 mars 2019
+
+du 1er avril au 31 décembre 2019
+
+Entrée en vigueur
+
+Art. 7 1Le présent arrêté entre en vigueur avec effet rétroactif au 1er janvier
+2019 et est valable jusqu'au 31 décembre 2019.
 2
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+Il sera publié dans la Feuille officielle.
 
 2
