@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Verordnung vom 30. Oktober 2002 über die Ausdehnung der Selbsthilfemassnahmen von Branchen- und Produzentenorganisationen (Verordnung über die Branchen- und Produzentenorganisationen, VBPO)"
 short: "VBPO"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20180101-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 von Branchen- und Produzentenorganisationen
 (Verordnung über die Branchen- und
 Produzentenorganisationen, VBPO1)
-vom 30. Oktober 2002 (Stand am 1. Januar 2018)
+vom 30. Oktober 2002 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 9 und 177 Absatz 1 des Landwirtschaftsgesetzes vom
@@ -240,6 +240,11 @@ b.4 eine ausführliche Begründung der Notwendigkeit der Ausdehnung und das
 öffentliche Interesse an der Massnahme. Betreffen die Begehren die Anpassung der Produktion und des Angebots an die Erfordernisse des Marktes,
 müssen sie nachweisen, dass die Marktentwicklung durch eine ausserordentliche Situation bedingt ist, die nicht durch strukturelle Probleme bedingt
 ist, oder die Grundlagen angeben, aufgrund derer die Organisation zu entscheiden beabsichtigt, ob eine derartige Situation vorliegt;
+
+4
+
+4
+
 c.
 
 Nachweis, dass die Voraussetzungen nach den Artikeln 4–6 erfüllt sind; dabei sind insbesondere die Organisationsstatuten und die notwendigen statistischen Daten zu liefern sowie Name, Funktion und Wohnsitz der Vertreter
@@ -260,15 +265,6 @@ f.
 Budget und genaue Beschreibung der Mittelzuteilung, wenn die Ausdehnung
 die Finanzierung einer Selbsthilfemassnahme nach Artikel 1 Absatz 1 Buchstabe f zum Gegenstand hat.
 
-3 Begehren um Ausdehnung von Massnahmen zur Förderung der Qualität oder des
-
-Absatzes können sich auf einen Zeitraum von höchstens vier Jahren beziehen. Begehren, die Massnahmen zur Anpassung der Produktion und des Angebots an die
-Erfordernisse des Marktes betreffen, können sich auf einen Zeitraum von höchstens
-zwei Jahren beziehen. Die Branchen- und Produzentenorganisationen können beim
-4
-
-4
-
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6465).
 
@@ -276,6 +272,11 @@ V über die Branchen- und Produzentenorganisationen
 
 919.117.72
 
+3 Begehren um Ausdehnung von Massnahmen zur Förderung der Qualität oder des
+
+Absatzes können sich auf einen Zeitraum von höchstens vier Jahren beziehen. Begehren, die Massnahmen zur Anpassung der Produktion und des Angebots an die
+Erfordernisse des Marktes betreffen, können sich auf einen Zeitraum von höchstens
+zwei Jahren beziehen. Die Branchen- und Produzentenorganisationen können beim
 Bundesrat eine Weiterführung der Ausdehnung nach einer erneuten Prüfung beantragen.5
 Art. 9
 
@@ -316,6 +317,10 @@ Produzentenorganisationen
 a.6 die Beiträge, welche die von den Massnahmen betroffenen Nichtmitglieder
 den verschiedenen Branchen- und Produzentenorganisationen zu entrichten
 haben;
+
+5
+6
+
 b.
 
 die Dauer der Beitragspflicht von Nichtmitgliedern;
@@ -323,14 +328,6 @@ die Dauer der Beitragspflicht von Nichtmitgliedern;
 c.
 
 die Verwendung der Finanzmittel.
-
-2 Wenn eine Branchen- oder Produzentenorganisation innerhalb der Geltungsdauer
-
-der Beitragspflicht von Nichtmitgliedern die Höhe der Mitgliederbeiträge senkt, so
-reduziert sich der Beitrag der Nichtmitglieder entsprechend. Die Organisation informiert das Eidgenössische Departement für Wirtschaft, Bildung und Forschung
-
-5
-6
 
 Eingefügt durch Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6465).
@@ -343,6 +340,10 @@ Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 
 Vollzug des Landwirtschaftsgesetzes
 
+2 Wenn eine Branchen- oder Produzentenorganisation innerhalb der Geltungsdauer
+
+der Beitragspflicht von Nichtmitgliedern die Höhe der Mitgliederbeiträge senkt, so
+reduziert sich der Beitrag der Nichtmitglieder entsprechend. Die Organisation informiert das Eidgenössische Departement für Wirtschaft, Bildung und Forschung
 (WBF)7 über die Beitragsänderungen. Das WBF passt den Anhang entsprechend
 an.8
 3 Sie dürfen in keinem Fall für die Finanzierung von Massnahmen verwendet wer-
@@ -385,9 +386,6 @@ Datenübermittlung
 1 Die in den Anhängen erwähnten Dienststellen übermitteln den Branchen- und
 
 Produzentenorganisationen auf Anfrage die für den Vollzug der Massnahmen erforderlichen Daten. Sie können ihre Kosten in Rechnung stellen.
-2 Die Daten dürfen nur für die in den Anhängen vorgesehenen Massnahmen ver-
-
-wendet werden.
 
 7
 
@@ -406,6 +404,10 @@ Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft vom 1. Jan. 2012
 V über die Branchen- und Produzentenorganisationen
 
 919.117.72
+
+2 Die Daten dürfen nur für die in den Anhängen vorgesehenen Massnahmen ver-
+
+wendet werden.
 
 5. Abschnitt: Schlussbestimmungen
 Art. 15
@@ -511,8 +513,8 @@ Bereinigt gemäss Ziff. II der V vom 14. Nov. 2007 (AS 2007 6465), Ziff. I der V
 25. Febr. 2009 (AS 2009 883), vom 18. Nov. 2009 (AS 2009 5883), vom 25. Mai 2011
 (AS 2011 2417), Ziff. II der V vom 26. Okt. 2011 (AS 2011 5481), Ziff. I der V vom
 23. Mai 2012 (AS 2012 3471), vom 23. Okt. 2013 (AS 2013 4025), vom 11. Dez. 2015
-(AS 2015 5819) und Ziff. II vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 7179).
+(AS 2015 5819), Ziff. II der V vom 22. Nov. 2017 (AS 2017 7179) und Ziff. I der V vom
+30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4705).
 SR 916.350.2
 
 9
@@ -598,7 +600,7 @@ Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2021.
 
 D. Branchenorganisation Emmentaler Switzerland
 1. Höhe der Beiträge
-1.1. Käsehersteller, die Nichtmitglieder sind, müssen einen Beitrag von 55 Rappen
+1.1. Käsehersteller, die Nichtmitglieder sind, müssen einen Beitrag von 70 Rappen
 je Kilogramm produzierten Emmentalers an die «Emmentaler Switzerland» (ES) als
 Branchenorganisation nach Artikel 2 Absatz 1 leisten.
 1.2. Wird der Beitrag aufgrund der zu Emmentaler verarbeiteten Milchmenge
