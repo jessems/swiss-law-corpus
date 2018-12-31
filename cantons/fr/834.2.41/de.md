@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.41"
 title: "Verordnung über die Liste der Pflegeheime des Kantons Freiburg"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/23373/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/23375/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5317"
 format: "pdf"
 ---
@@ -12,18 +12,16 @@ format: "pdf"
 834.2.41
 Verordnung über die Liste der Pflegeheime des Kantons
 Freiburg
-vom 30.01.2018 (Fassung in Kraft getreten am 01.01.2018)
+vom 30.01.2018 (Fassung in Kraft getreten am 01.01.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 39 des Bundesgesetzes vom 18. März 1994 über die
 Krankenversicherung;
-gestützt auf Artikel 2 des Ausführungsgesetzes vom 24. November 1995
-zum Bundesgesetz über die Krankenversicherung;
-gestützt auf das Gesetz vom 12. Mai 2016 über die sozialmedizinischen
-Leistungen;
+gestützt auf Artikel 2 des Ausführungsgesetzes vom 24. November 1995 zum
+Bundesgesetz über die Krankenversicherung;
+gestützt auf das Gesetz vom 12. Mai 2016 über die sozialmedizinischen Leistungen;
 in Erwägung:
-Die Pflegeheime, die zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung (OKP) zugelassen sind, können eine Anerkennung des
-Staates erhalten, die den Anspruch auf eine Beitragsleistung der öffentlichen
+Die Pflegeheime, die zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung (OKP) zugelassen sind, können eine Anerkennung des Staates erhalten, die den Anspruch auf eine Beitragsleistung der öffentlichen
 Hand für die Betreuung begründet. Die Anerkennung bezieht sich auf einen
 Teil oder die Gesamtheit der vom Heim angebotenen Leistungen. Man unterscheidet daher zwischen anerkannten Pflegeheimbetten und OKP-Pflegeheimbetten.
 Auf Antrag der Direktion für Gesundheit und Soziales,
@@ -41,8 +39,8 @@ EMS La Providence, 1700 Freiburg: 92 Betten;
 3.
 Résidence des Chênes, 1700 Freiburg: 70 Betten;
 4.
-Les Bonnesfontaines, Résidence bourgeoisiale, 1700 Freiburg:
-87 Betten;
+Les Bonnesfontaines, Résidence bourgeoisiale, 1700 Freiburg: 87
+Betten;
 5.
 Foyer Rose d'Automne, 1752 Villars-sur-Glâne: 32 Betten;
 1
@@ -60,16 +58,16 @@ d)
 6.
 Résidence Les Martinets, 1752 Villars-sur-Glâne: 100 Betten;
 7.
-Résidence Les Epinettes, 1723 Marly: 50 Betten;
+Résidence Les Epinettes, 1723 Marly: 51 Betten;
 8.
 Résidence Saint-Martin, 1741 Cottens: 102 Betten;
 9.
 Home du Gibloux, 1726 Farvagny: 71 Betten;
-10. Résidence Le Manoir, 1762 Givisiez: 87 Betten;
+10. Résidence Le Manoir, 1762 Givisiez: 95 Betten;
 11. Villa Beausite, 1700 Freiburg: 80 Betten.
 OKP-Pflegeheimbetten für Langzeitaufenthalte
 1.
-Résidence Les Epinettes, 1723 Marly: 2 Betten;
+Résidence Les Epinettes, 1723 Marly: 1 Bett;
 2.
 Home du Gibloux, 1726 Farvagny: 3 Betten;
 3.
@@ -104,7 +102,9 @@ Pflegeheim Bachmatte, 1716 Oberschrot: 45 Betten;
 Alters- und Pflegeheim St. Martin, 1712 Tafers: 46 Betten;
 5.
 Stiftung St. Wolfgang, 3186 Düdingen: 160 Betten.
-b) OKP-Pflegeheimbetten für Langzeitaufenthalte: Kein Bett.
+b) OKP-Pflegeheimbetten für Langzeitaufenthalte
+1.
+Alters- und Pflegeheim St. Martin, 1712 Tafers: 2 Betten.
 c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
 1.
 Pflegeheim Maggenberg, 1712 Tafers: 2 Betten;
@@ -112,8 +112,6 @@ Pflegeheim Maggenberg, 1712 Tafers: 2 Betten;
 Pflegeheim Aergera, 1735 Giffers: 1 Bett;
 3.
 Pflegeheim Bachmatte, 1716 Oberschrot: 2 Betten;
-4.
-Alters- und Pflegeheim St. Martin, 1712 Tafers: 3 Betten;
 2
 
 834.2.41
@@ -122,6 +120,8 @@ Liste der Pflegeheime – V
 
 d)
 
+4.
+Alters- und Pflegeheim St. Martin, 1712 Tafers: 3 Betten;
 5.
 Stiftung St. Wolfgang, 3186 Düdingen: 6 Betten.
 Betreuungsplätze im Tagesheim
@@ -175,8 +175,6 @@ Liste der Pflegeheime des Seebezirks:
 a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
 1.
 Pflegeheim des Seebezirks, 3280 Murten: 65 Betten;
-2.
-Pflegeheim Jeuss, 1793 Jeuss: 46 Betten;
 
 3
 
@@ -190,21 +188,23 @@ c)
 
 d)
 
+2.
+Pflegeheim Jeuss, 1793 Jeuss: 46 Betten;
 3.
 Home médicalisé Saint-François, 1784 Courtepin: 44 Betten;
 4.
-Home du Vully, 1786 Sugiez: 32 Betten;
+Home du Vully, 1786 Sugiez: 36 Betten;
 5.
-Alters- und Pflegeheim Kerzers, 3210 Kerzers: 34 Betten;
+Alters- und Pflegeheim Kerzers, 3210 Kerzers: 38 Betten;
 6.
 Alters- und Pflegeheim Ulmiz, 3214 Ulmiz: 18 Betten;
 7.
 Stiftung Résidence Beaulieu, 3280 Murten: 20 Betten.
 OKP-Pflegeheimbetten für Langzeitaufenthalte
 1.
-Home du Vully, 1786 Sugiez: 4 Betten;
+…
 2.
-Alters- und Pflegeheim Kerzers, 3210 Kerzers: 4 Betten;
+…
 3.
 Alters- und Pflegeheim Ulmiz, 3214 Ulmiz: 10 Betten.
 Anerkannte Pflegeheimbetten für Kurzaufenthalte
@@ -223,7 +223,9 @@ Liste der Pflegeheime des Glanebezirks:
 a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
 1.
 Réseau Santé Glâne, 1681 Billens: 206 Betten.
-b) OKP-Pflegeheimbetten für Langzeitaufenthalte: Kein Bett.
+b) OKP-Pflegeheimbetten für Langzeitaufenthalte
+1.
+Réseau Santé Glâne, 1681 Billens: 5 Betten.
 c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
 1.
 Réseau Santé Glâne, 1681 Billens: 5 Betten.
@@ -236,20 +238,22 @@ a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
 1.
 EMS Les Grèves du Lac, 1544 Gletterens: 32 Betten;
 2.
-Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 177
-Betten.
+Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 177 Betten.
 b) OKP-Pflegeheimbetten für Langzeitaufenthalte: Kein Bett.
-c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
-1.
-Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 11 Betten.
+
 4
 
 834.2.41
 
 Liste der Pflegeheime – V
 
+c)
+
 d)
 
+Anerkannte Pflegeheimbetten für Kurzaufenthalte
+1.
+Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 11 Betten.
 Betreuungsplätze im Tagesheim
 1.
 Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 5 Plätze.
@@ -308,41 +312,154 @@ Inkrafttreten
 1
 Diese Verordnung wird rückwirkend auf 1. Januar 2018 in Kraft gesetzt.
 2
-Sie kann innert 30 Tagen nach ihrer Veröffentlichung mit Beschwerde
-beim Bundesverwaltungsgericht angefochten werden.
+Sie kann innert 30 Tagen nach ihrer Veröffentlichung mit Beschwerde beim
+Bundesverwaltungsgericht angefochten werden.
 
 6
 
 834.2.41
 
 Liste der Pflegeheime – V
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 30.01.2018
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
 
 Berührtes Element
 Erlass
+Art. 1 Abs. 1, a), 7.
+Art. 1 Abs. 1, a), 10.
+Art. 1 Abs. 1, b), 1.
+Art. 2 Abs. 1, b)
+Art. 2 Abs. 1, b), 1.
+Art. 4 Abs. 1, a), 4.
+Art. 4 Abs. 1, a), 5.
+Art. 4 Abs. 1, b), 1.
+Art. 4 Abs. 1, b), 2.
+Art. 5 Abs. 1, b)
+Art. 5 Abs. 1, b), 1.
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Quelle (ASF seit 2002)
 2018_007
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+
+Inkrafttreten
+01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Quelle (ASF seit 2002)
+2018_007
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 1 Abs. 1, a), 7.
+Art. 1 Abs. 1, a), 10.
+Art. 1 Abs. 1, b), 1.
+Art. 2 Abs. 1, b)
+Art. 2 Abs. 1, b), 1.
+Art. 4 Abs. 1, a), 4.
+Art. 4 Abs. 1, a), 5.
+Art. 4 Abs. 1, b), 1.
+Art. 4 Abs. 1, b), 2.
+Art. 5 Abs. 1, b)
+Art. 5 Abs. 1, b), 1.
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
 
 Beschluss
 30.01.2018
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
 
 7
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2018
-2018_007

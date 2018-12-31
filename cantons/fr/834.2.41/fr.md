@@ -3,15 +3,16 @@ jurisdiction: "FR"
 number: "834.2.41"
 title: "Verordnung über die Liste der Pflegeheime des Kantons Freiburg"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/23373/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/23375/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5317"
 format: "pdf"
 ---
 
 834.2.41
-Ordonnance fixant la liste des établissements médicosociaux du canton de Fribourg
-du 30.01.2018 (version entrée en vigueur le 01.01.2018)
+Ordonnance fixant la liste des établissements médico-sociaux
+du canton de Fribourg
+du 30.01.2018 (version entrée en vigueur le 01.01.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 39 de la loi fédérale du 18 mars 1994 sur l'assurance-maladie;
@@ -19,7 +20,7 @@ Vu l'article 2 de la loi du 24 novembre 1995 d'application de la loi fédérale
 sur l'assurance-maladie;
 Vu la loi du 12 mai 2016 sur les prestations médico-sociales;
 Considérant:
-Les établissements médico-sociaux admis à pratiquer à la charge de l'assurance obligatoire des soins (AOS) peuvent être mis au bénéfice d'une recon naissance de l'Etat qui ouvre le droit à un subventionnement des frais d'accompagnement par les pouvoirs publics. Cette reconnaissance porte sur une
+Les établissements médico-sociaux admis à pratiquer à la charge de l'assurance obligatoire des soins (AOS) peuvent être mis au bénéfice d'une reconnaissance de l'Etat qui ouvre le droit à un subventionnement des frais d'accompagnement par les pouvoirs publics. Cette reconnaissance porte sur une
 partie ou sur l'ensemble des prestations de l'établissement médico-social
 (EMS). On distingue dès lors les lits EMS reconnus et les lits EMS AOS.
 Sur la proposition de la Direction de la santé et des affaires sociales,
@@ -28,8 +29,7 @@ Arrête:
 Art. 1
 Etablissements du district de la Sarine
 1
-La liste des établissements médico-sociaux du district de la Sarine est la
-suivante:
+La liste des établissements médico-sociaux du district de la Sarine est la suivante:
 a) Lits EMS long séjour reconnus
 1.
 Home médicalisé de la Sarine, 1752 Villars-sur-Glâne: 110 lits;
@@ -38,14 +38,14 @@ EMS La Providence, 1700 Fribourg: 92 lits;
 3.
 Résidence des Chênes, 1700 Fribourg: 70 lits;
 4.
-Les Bonnesfontaines, Résidence bourgeoisiale, 1700 Fribourg:
-87 lits;
+Les Bonnesfontaines, Résidence bourgeoisiale, 1700 Fribourg: 87
+lits;
 5.
 Foyer Rose d'Automne, 1752 Villars-sur-Glâne: 32 lits;
 6.
 Résidence Les Martinets, 1752 Villars-sur-Glâne: 100 lits;
 7.
-Résidence Les Epinettes, 1723 Marly: 50 lits;
+Résidence Les Epinettes, 1723 Marly: 51 lits;
 
 1
 
@@ -63,11 +63,11 @@ d)
 Résidence Saint-Martin, 1741 Cottens: 102 lits;
 9.
 Home du Gibloux, 1726 Farvagny: 71 lits;
-10. Résidence Le Manoir, 1762 Givisiez: 87 lits;
+10. Résidence Le Manoir, 1762 Givisiez: 95 lits;
 11. Villa Beausite, 1700 Fribourg: 80 lits.
 Lits EMS long séjour AOS
 1.
-Résidence Les Epinettes, 1723 Marly: 2 lits;
+Résidence Les Epinettes, 1723 Marly: 1 lit;
 2.
 Home du Gibloux, 1726 Farvagny: 3 lits;
 3.
@@ -103,7 +103,9 @@ Pflegeheim Bachmatte, 1716 Oberschrot: 45 lits;
 Alters- und Pflegeheim St. Martin, 1712 Tafers: 46 lits;
 5.
 Stiftung St. Wolfgang, 3186 Düdingen: 160 lits.
-b) Lits EMS long séjour AOS: aucun lit.
+b) Lits EMS long séjour AOS
+1.
+Alters- und Pflegeheim St. Martin, 1712 Tafers: 2 lits.
 c) Lits EMS court séjour reconnus
 1.
 Pflegeheim Maggenberg, 1712 Tafers: 2 lits;
@@ -113,8 +115,6 @@ Pflegeheim Aergera, 1735 Giffers: 1 lit;
 Pflegeheim Bachmatte, 1716 Oberschrot: 2 lits;
 4.
 Alters- und Pflegeheim St. Martin, 1712 Tafers: 3 lits;
-5.
-Stiftung St. Wolfgang, 3186 Düdingen: 6 lits.
 2
 
 834.2.41
@@ -123,6 +123,8 @@ Liste des établissements médico-sociaux – O
 
 d)
 
+5.
+Stiftung St. Wolfgang, 3186 Düdingen: 6 lits.
 Places en foyer de jour
 1.
 Stiftung St. Wolfgang, 3186 Düdingen: 15 places.
@@ -171,12 +173,10 @@ Home Vallée de la Jogne, 1637 Charmey: 7 places.
 Art. 4
 Etablissements du district du Lac
 1
-La liste des établissements médico-sociaux du district du Lac est la sui vante:
+La liste des établissements médico-sociaux du district du Lac est la suivante:
 a) Lits EMS long séjour reconnus
 1.
 Pflegeheim des Seebezirks, 3280 Morat: 65 lits;
-2.
-Pflegeheim Jeuss, 1793 Jeuss: 46 lits;
 3
 
 834.2.41
@@ -189,21 +189,23 @@ c)
 
 d)
 
+2.
+Pflegeheim Jeuss, 1793 Jeuss: 46 lits;
 3.
 Home médicalisé Saint-François, 1784 Courtepin: 44 lits;
 4.
-Home du Vully, 1786 Sugiez: 32 lits;
+Home du Vully, 1786 Sugiez: 36 lits;
 5.
-Alters- und Pflegeheim Kerzers, 3210 Kerzers: 34 lits;
+Alters- und Pflegeheim Kerzers, 3210 Kerzers: 38 lits;
 6.
 Alters- und Pflegeheim Ulmiz, 3214 Ulmiz: 18 lits;
 7.
 Stiftung Résidence Beaulieu, 3280 Morat: 20 lits.
 Lits EMS long séjour AOS
 1.
-Home du Vully, 1786 Sugiez: 4 lits;
+…
 2.
-Alters- und Pflegeheim Kerzers, 3210 Kerzers: 4 lits;
+…
 3.
 Alters- und Pflegeheim Ulmiz, 3214 Ulmiz: 10 lits.
 Lits EMS court séjour reconnus
@@ -218,12 +220,13 @@ Pflegeheim Jeuss, 1793 Jeuss: 8 places.
 Art. 5
 Etablissements du district de la Glâne
 1
-La liste des établissements médico-sociaux du district de la Glâne est la
-suivante:
+La liste des établissements médico-sociaux du district de la Glâne est la suivante:
 a) Lits EMS long séjour reconnus
 1.
 Réseau Santé Glâne, 1681 Billens: 206 lits.
-b) Lits EMS long séjour AOS: Aucun lit.
+b) Lits EMS long séjour AOS
+1.
+Réseau Santé Glâne, 1681 Billens: 5 lits.
 c) Lits EMS court séjour reconnus
 1.
 Réseau Santé Glâne, 1681 Billens: 5 lits.
@@ -231,29 +234,28 @@ d) Places en foyer de jour: Aucune place.
 Art. 6
 Etablissements du district de la Broye
 1
-La liste des établissements médico-sociaux du district de la Broye est la
-suivante:
+La liste des établissements médico-sociaux du district de la Broye est la suivante:
 a) Lits EMS long séjour reconnus
 1.
 EMS Les Grèves du Lac, 1544 Gletterens: 32 lits;
 2.
 Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 177 lits.
 b) Lits EMS long séjour AOS: Aucun lit.
-c) Lits EMS court séjour reconnus
-1.
-Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 11 lits.
 4
 
 834.2.41
 
 Liste des établissements médico-sociaux – O
 
+c)
 d)
 
+Lits EMS court séjour reconnus
+1.
+Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 11 lits.
 Places en foyer de jour
 1.
-Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 5
-places.
+Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 5 places.
 
 Art. 7
 Etablissements du district de la Veveyse
@@ -296,8 +298,7 @@ La Famille au Jardin, 1717 St. Ursen: 11 places.
 Art. 9
 Abrogation
 1
-L'ordonnance du 3 juillet 2007 fixant la liste des établissements médicosociaux du canton de Fribourg (RSF 834.2.41) est abrogée.
-
+L'ordonnance du 3 juillet 2007 fixant la liste des établissements médico-sociaux du canton de Fribourg (RSF 834.2.41) est abrogée.
 5
 
 834.2.41
@@ -318,45 +319,154 @@ au Tribunal administratif fédéral.
 834.2.41
 
 Liste des établissements médico-sociaux – O
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
 30.01.2018
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
 
 Acte
+Art. 1 al. 1, a), 7.
+Art. 1 al. 1, a), 10.
+Art. 1 al. 1, b), 1.
+Art. 2 al. 1, b)
+Art. 2 al. 1, b), 1.
+Art. 4 al. 1, a), 4.
+Art. 4 al. 1, a), 5.
+Art. 4 al. 1, b), 1.
+Art. 4 al. 1, b), 2.
+Art. 5 al. 1, b)
+Art. 5 al. 1, b), 1.
 
 Type de
 modification
 acte de base
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+abrogé
+abrogé
+modifié
+introduit
 
 Entrée en
 vigueur
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Source (ROF depuis 2002)
 
 2018_007
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 1 al. 1, a), 7.
+Art. 1 al. 1, a), 10.
+Art. 1 al. 1, b), 1.
+Art. 2 al. 1, b)
+Art. 2 al. 1, b), 1.
+Art. 4 al. 1, a), 4.
+Art. 4 al. 1, a), 5.
+Art. 4 al. 1, b), 1.
+Art. 4 al. 1, b), 2.
+Art. 5 al. 1, b)
+Art. 5 al. 1, b), 1.
 
 Type de
 modification
 acte de base
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+abrogé
+abrogé
+modifié
+introduit
 
 Adoption
 30.01.2018
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
 
 7
 
 2018_007
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
+2019_011
