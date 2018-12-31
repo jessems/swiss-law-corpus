@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "853.110"
 title: "Regolamento della legge di applicazione della legge federale sull’assicurazione malattie"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/113395/it"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/113397/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20948"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Regolamento
 della legge di applicazione della legge federale sull’assicurazione malattie
-(LCAMal)
+(RLCAMal)1
 (del 29 maggio 2012)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
@@ -67,12 +67,15 @@ Art. 5
 compensazione AVS/AI/IPG:
 a) l’avvenuta iscrizione di ogni persona soggetta all’obbligo d’assicurazione;
 b) le avvenute dimissioni di ogni persona soggetta all’obbligo d’assicurazione.
-2Le notifiche di cui alle lett. a) e b) del capoverso 1 avvengono tramite il modulo allestito dalla
-Cassa cantonale di compensazione AVS/AI/IPG.
+1
+
+Titolo modificato dal R 7.11.2018; in vigore dal 1.1.2019 - BU 2018, 408.
 1
 
 853.110
+2Le notifiche di cui alle lett. a) e b) del capoverso 1 avvengono tramite il modulo allestito dalla
 
+Cassa cantonale di compensazione AVS/AI/IPG.
 D. Doveri dei datori di lavoro
 (art. 16-17 LCAMal)
 Art. 6
@@ -129,17 +132,17 @@ Per gli assicurati tassati alla fonte si applicano le medesime regole valide per
 assicurati tassati in via ordinaria.
 Capitolo secondo
 Unità di riferimento
-A. Partner conviventi (art. 26 cpv. 4 LCAMal)
 
 2
 
 853.110
-Art. 10a1 La convivenza è considerata stabile se, alternativamente:
+A. Partner conviventi (art. 26 cpv. 4 LCAMal)
+Art. 10a2 La convivenza è considerata stabile se, alternativamente:
 a) vi sono figli in comune;
 b) la convivenza procura gli stessi vantaggi di un matrimonio;
 c) la convivenza dura da almeno 6 mesi.
 B. Persone sole economicamente dipendenti
-(art. 27 LCAMal)2
+(art. 27 LCAMal)3
 1Una persona è economicamente dipendente se cumulativamente:
 Art. 11
 a) non supera i 30 anni;
@@ -154,25 +157,25 @@ dalla Laps.
 a quello dei redditi esistenti al momento della presentazione dell’istanza di riduzione di premio.
 Capitolo terzo
 Premio medio di riferimento
-A. Categorie di assicurati (art. 28 cpv. 1 LCAMal)3
+A. Categorie di assicurati (art. 28 cpv. 1 LCAMal)4
 Art. 12
 I premi medi di riferimento sono stabiliti separatamente per gli assicurati minorenni, per
 gli assicurati di età compresa tra 18 e 25 anni e per gli assicurati di età superiore a 25 anni.
 B. Percentuali per la ripartizione degli assicurati
 fra modello assicurativo standard e
 modelli assicurativi alternativi
-(art. 28 cpv. 2 lett. a) e b) LCAMal)4
-Art. 12a5 Per la determinazione della percentuale degli assicurati fra modelli assicurativi sono
+(art. 28 cpv. 2 lett. a) e b) LCAMal)5
+Art. 12a6 Per la determinazione della percentuale degli assicurati fra modelli assicurativi sono
 considerati gli ultimi dati pubblicati dalla competente autorità federale.
 C. Sconto medio percentuale
 (art. 28 cpv. 2 lett. c) LCAMal)
-Art. 12b6 Lo sconto medio percentuale per le tre differenti categorie di assicurati previste dalla
+Art. 12b7 Lo sconto medio percentuale per le tre differenti categorie di assicurati previste dalla
 LAMal corrisponde alla differenza percentuale fra i premi relativi al modello assicurativo standard e
 quelli relativi al modello assicurativo medico di famiglia per singolo assicuratore malattie che offre
 questo tipo di modello assicurativo o equivalente, ponderata in base al numero di assicurati affiliati
 alle rispettive casse malattia nelle due regioni di premio.
 D. Data di riferimento per numero assicurati
-(art. 29 cpv. 3 LCAMal)7
+(art. 29 cpv. 3 LCAMal)8
 Art. 13
 Il numero degli assicurati da considerare per il calcolo del premio medio di riferimento è
 quello riferito al 1° luglio dell’anno precedente.
@@ -181,21 +184,20 @@ Reddito di riferimento
 A. Accertamento al di fuori o in assenza
 della tassazione fiscale determinante
 (art. 30 cpv. 2 LCAMal)
-
 Art. introdotto dal R 21.1.2015; in vigore dal 1.1.2015 - BU 2015, 14.
 Nota marginale modificata dal R 21.1.2015; in vigore dal 1.1.2015 - BU 2015, 14.
-3 Nota marginale modificata dal R 21.1.2015; in vigore dal 1.1.2015 - BU 2015, 14.
 4 Nota marginale modificata dal R 21.1.2015; in vigore dal 1.1.2015 - BU 2015, 14.
-5 Art. introdotto dal R 21.1.2015; in vigore dal 1.1.2015 - BU 2015, 14.
+5 Nota marginale modificata dal R 21.1.2015; in vigore dal 1.1.2015 - BU 2015, 14.
 6 Art. introdotto dal R 21.1.2015; in vigore dal 1.1.2015 - BU 2015, 14.
-7 Nota marginale modificata dal R 21.1.2015; in vigore dal 1.1.2015 - BU 2015, 14.
-1
+7 Art. introdotto dal R 21.1.2015; in vigore dal 1.1.2015 - BU 2015, 14.
+8 Nota marginale modificata dal R 21.1.2015; in vigore dal 1.1.2015 - BU 2015, 14.
 2
+3
 
 3
 
 853.110
-Art. 148 1Il reddito di riferimento è determinato sulla scorta della situazione finanziaria e
+Art. 149 1Il reddito di riferimento è determinato sulla scorta della situazione finanziaria e
 familiare più recente nei seguenti casi:
 a) persone soggette all’imposta alla fonte e persone soggette all’obbligo d’assicurazione
 svizzero in forza dell’Accordo CH/CE sulla libera circolazione delle persone o dell’Accordo di
@@ -253,7 +255,7 @@ valori di sostanza antecedenti la rinuncia.
 riportati anche sui periodi fiscali successivi e il rispettivo ammontare è ridotto annualmente di fr.
 10’000.–.
 Capitolo quinto
-8
+9
 
 4
 
@@ -261,7 +263,6 @@ Art. modificato dal R 10.4.2018; in vigore dal 1.1.2018 - BU 2018, 134.
 
 853.110
 Ripartizione della riduzione dei premi
-
 Criterio di ripartizione dell’importo globale
 (art. 33 cpv. 2 LCAMal)
 1La riduzione dei premi è ripartita tra i membri dell’unità di riferimento che soggiacciono
@@ -272,16 +273,16 @@ dei premi medi di riferimento dell’unità di riferimento.
 2Se nell’unità di riferimento sono inclusi minorenni e/o giovani di età compresa fra 18 e 25 anni in
 formazione, la ripartizione di cui al capoverso 1 è effettuata dopo l’attribuzione della riduzione di
 premio a questi ultimi in conformità di quanto previsto dalle normative federali.
-3Se la riduzione dei premi in favore dell’unità di riferimento non raggiunge almeno il 50 percento
-del premio medio di riferimento per i minorenni e i giovani di età compresa fra 18 e 25 anni in
-formazione inclusi nell’unità di riferimento, l’importo di riduzione sarà attribuito unicamente in
-favore degli stessi in proporzione al premio medio di riferimento di ciascun minorenne o giovane di
-età compresa fra 18 e 25 anni in formazione rispetto alla somma dei premi medi di riferimento
-relativi a questi ultimi.
+3Se la riduzione dei premi in favore dell’unità di riferimento non raggiunge almeno l’80 percento
+del premio medio di riferimento per i minorenni e almeno il 50 percento del premio medio di
+riferimento per i giovani di età compresa fra 18 e 25 anni in formazione inclusi nell’unità di
+riferimento, l’importo di riduzione sarà attribuito unicamente in favore degli stessi in proporzione al
+premio medio di riferimento di ciascun minorenne o giovane di età compresa fra 18 e 25 anni in
+formazione rispetto alla somma dei premi medi di riferimento relativi a questi ultimi.10
 Capitolo sesto
-Anno di riferimento delle soglie Laps9
+Anno di riferimento delle soglie Laps11
 Limite di fabbisogno minimo
-(art. 32a LCAMal)10
+(art. 32a LCAMal)12
 Art. 18
 Il limite di fabbisogno minimo ai sensi della Laps corrisponde a quello valido per l’anno
 precedente all’anno di competenza.
@@ -291,8 +292,8 @@ A. Scambio dati tra assicuratori e Servizio cantonale
 ai sensi dell’art. 106b cpv. 1 OAMal
 (art. 65 cpv. 2 LAMal, 106b segg. OAMal
 e OSDRP-DFI)
-I. In generale11
-Art. 1912 1La Cassa cantonale di compensazione AVS/AI/IPG e gli assicuratori procedono al
+I. In generale13
+Art. 1914 1La Cassa cantonale di compensazione AVS/AI/IPG e gli assicuratori procedono al
 reciproco scambio dei dati relativi ai singoli assicurati ai quali è stato riconosciuto il diritto alla
 riduzione di premio.
 2Lo scambio dei dati è effettuato conformemente a quanto previsto dalla legislazione federale in
@@ -302,25 +303,25 @@ II. In particolare
 di compensazione AVS/AI/IPG
 a) Scadenze
 (art. 106b cpv. 3 OAMal)
-Art. 19a13 La comunicazione dei dati da parte degli assicuratori verso la Cassa cantonale di
+Art. 19a15 La comunicazione dei dati da parte degli assicuratori verso la Cassa cantonale di
 compensazione AVS/AI/IPG è effettuata con frequenza quindicinale.
 b) Dati supplementari
 (art. 106c cpv. 6, 106d cpv. 1 seconda frase
 OAMal e 7 cpv. 2 OSDRP-DFI)
 
+Cpv. modificato dal R 7.11.2018; in vigore dal 1.1.2019 - BU 2018, 408.
 Capitolo modificato dal R 10.4.2018; in vigore dal 1.1.2018 - BU 2018, 134.
-Nota marginale modificata dal R 10.4.2018; in vigore dal 1.1.2018 - BU 2018, 134.
-11 Nota marginale modificata dal R 16.4.2013; in vigore dal 1.1.2014 - BU 2013, 202.
-12 Art. modificato dal R 16.4.2013; in vigore dal 1.1.2014 - BU 2013, 202.
-13 Art. introdotto dal R 16.4.2013; in vigore dal 1.1.2014 - BU 2013, 202.
-9
-
+12 Nota marginale modificata dal R 10.4.2018; in vigore dal 1.1.2018 - BU 2018, 134.
+13 Nota marginale modificata dal R 16.4.2013; in vigore dal 1.1.2014 - BU 2013, 202.
+14 Art. modificato dal R 16.4.2013; in vigore dal 1.1.2014 - BU 2013, 202.
+15 Art. introdotto dal R 16.4.2013; in vigore dal 1.1.2014 - BU 2013, 202.
 10
+11
 
 5
 
 853.110
-Art. 19b14 1Su richiesta, gli assicuratori forniscono alla Cassa cantonale di compensazione
+Art. 19b16 1Su richiesta, gli assicuratori forniscono alla Cassa cantonale di compensazione
 AVS/AI/IPG i dati relativi al rapporto di assicurazione LAMal dei propri assicurati ai sensi del
 numero 3.2.15 degli standard RP.
 2Su richiesta, gli assicuratori forniscono alla Cassa cantonale di compensazione AVS/AI/IPG i dati
@@ -329,11 +330,11 @@ relativi all’effettivo dei propri assicurati ai sensi del numero 3.2.15 degli 
 compensazione AVS/AI/IPG agli assicuratori
 a) Scadenze
 (art. 106b cpv. 3 OAMal)
-Art. 19c15 La comunicazione dei dati da parte della Cassa cantonale di compensazione
+Art. 19c17 La comunicazione dei dati da parte della Cassa cantonale di compensazione
 AVS/AI/IPG verso gli assicuratori è effettuata con frequenza mensile.
 b) Dati supplementari
 (art. 5 cpv. 3 lett. c OSDRP-DFI)
-Art. 19d16 Su richiesta, la Cassa cantonale di compensazione AVS/AI/IPG
+Art. 19d18 Su richiesta, la Cassa cantonale di compensazione AVS/AI/IPG
 all’assicuratore i dati relativi allo stato delle decisioni relative alle riduzioni di premio.
 
 fornisce
@@ -341,24 +342,20 @@ fornisce
 3. Tra Servizi della Cassa cantonale
 di compensazione AVS/AI/IPG
 (art. 54a cpv. 5 e 6 OPC AVS/AI e 2 cpv. 1 OSDRP-DFI)
-Art. 19e17 La Cassa cantonale di compensazione AVS/AI/IPG tramite il Servizio competente per
+Art. 19e19 La Cassa cantonale di compensazione AVS/AI/IPG tramite il Servizio competente per
 le prestazioni PC AVS/AI comunica i dati anagrafici (cognome, nome, sesso, data di nascita,
 domicilio) e il numero d’assicurato AVS degli assicurati beneficiari di prestazioni complementari
 AVS/AI e i dati relativi all’assicuratore malattie cui essi sono affiliati alla Cassa cantonale di
 compensazione AVS/AI/IPG, Servizio competente per la riduzione dei premi.
-B. Comunicazione dati da assicuratori ad assicurati18
+B. Comunicazione dati da assicuratori ad assicurati20
 Art. 20
 Gli assicuratori comunicano i dati agli assicurati conformemente alla legislazione
 federale in materia di assicurazione malattie obbligatoria.
 C. Pagamento in generale
 I. Importo minimo della riduzione di premio
-(art. 39 LCAMal)19
-Art. 21
-L’importo minimo al di sotto del quale il versamento della riduzione dei premi decade è
-di:
-a) fr. 300.– all’anno per gli assicurati di età superiore a 25 anni;
-b) fr. 240.– all’anno per gli assicurati di età compresa tra 18 e 25 anni;
-c) fr. 120.– all’anno per gli assicurati fino all’età di 18 anni.
+(art. 39 LCAMal)21
+Art. 2122 L’importo minimo al di sotto del quale il versamento della riduzione dei premi decade è
+di fr. 120.– all’anno per ogni singolo membro dell’unità di riferimento.
 II. Versamento della riduzione di premio
 all’assicuratore
 (art. 41 LCAMal)
@@ -372,26 +369,26 @@ III. Conteggi
 Art. 23
 mensili anticipati stabiliti sull’importo globale presumibile di riduzione di premio per l’anno di
 competenza.
+2La Cassa cantonale di compensazione AVS/AI/IPG sospende totalmente o in parte il versamento
+degli acconti mensili se, nonostante diffida scritta, l’assicuratore non presenta il conteggio di
+chiusura conformemente all’art. 24.
 
 Art. introdotto dal R 16.4.2013; in vigore dal 1.1.2014 - BU 2013, 202.
 Art. introdotto dal R 16.4.2013; in vigore dal 1.1.2014 - BU 2013, 202.
-16 Art. introdotto dal R 16.4.2013; in vigore dal 1.1.2014 - BU 2013, 202.
-17 Art. introdotto dal R 16.4.2013; in vigore dal 1.1.2014 - BU 2013, 202.
-18 Nota marginale modificata dal R 16.4.2013; in vigore dal 1.1.2014 - BU 2013, 202.
-19 Nota marginale modificata dal R 16.4.2013; in vigore dal 1.1.2014 - BU 2013, 202.
-14
-15
+18 Art. introdotto dal R 16.4.2013; in vigore dal 1.1.2014 - BU 2013, 202.
+19 Art. introdotto dal R 16.4.2013; in vigore dal 1.1.2014 - BU 2013, 202.
+20 Nota marginale modificata dal R 16.4.2013; in vigore dal 1.1.2014 - BU 2013, 202.
+21 Nota marginale modificata dal R 16.4.2013; in vigore dal 1.1.2014 - BU 2013, 202.
+22 Art. modificato dal R 7.11.2018; in vigore dal 1.1.2019 - BU 2018, 408.
+16
+17
 
 6
 
 853.110
-2La Cassa cantonale di compensazione AVS/AI/IPG sospende totalmente o in parte il versamento
-
-degli acconti mensili se, nonostante diffida scritta, l’assicuratore non presenta il conteggio di
-chiusura conformemente all’art. 24.
 2. Conteggio di chiusura
-(art. 106b cpv. 3 e 106c cpv. 3 OAMal e OSDRP-DFI)20
-Art. 2421 1Gli assicuratori presentano il conteggio di chiusura relativo all’applicazione della
+(art. 106b cpv. 3 e 106c cpv. 3 OAMal e OSDRP-DFI)23
+Art. 2424 1Gli assicuratori presentano il conteggio di chiusura relativo all’applicazione della
 riduzione di premio entro la fine di febbraio dell’anno successivo a quello di corresponsione.
 2I dati relativi al conteggio di chiusura degli anni dal 2014 e seguenti sono trasmessi
 conformemente a quanto previsto dell’OSDRP-DFI e sono elaborati ai sensi del numero 3.2.15
@@ -423,7 +420,7 @@ b) se ci sono degli scoperti presso l’assicuratore attuale. Se così fosse, il
 all’assicurato è momentaneamente sospeso in attesa di chiarimenti.
 D. Pagamento in particolare
 Assicurati beneficiari di PC AVS/AI
-I. Procedure di versamento del premio22
+I. Procedure di versamento del premio25
 Art. 27
 Nelle procedure di versamento del premio agli assicuratori si applicano per analogia gli
 art. 19 e da 22 a 25.
@@ -437,22 +434,25 @@ A. Motivi
 Art. 29
 Ogni membro dell’unità di riferimento può presentare un’istanza di revisione della
 decisione o dell’importo di riduzione di premio al verificarsi di una delle situazioni di cui all’art. 14.
-B. Decorrenza23
+B. Decorrenza26
+Art. 3027 L’istanza di revisione ha effetto:
+a) in caso di cambiamento della situazione economica, dall’inizio del mese in cui è stato
+annunciato il cambiamento, ma al più presto dal mese in cui questo avviene;
 
 Nota marginale modificata dal R 16.4.2013; in vigore dal 1.1.2014 - BU 2013, 202.
 Art. modificato dal R 16.4.2013; in vigore dal 1.1.2014 - BU 2013, 202.
-22 Nota marginale modificata dal R 16.4.2013; in vigore dal 1.1.2014 - BU 2013, 202.
-23 Nota marginale modificata dal R 10.4.2018; in vigore dal 1.1.2018 - BU 2018, 134.
-20
-21
+25 Nota marginale modificata dal R 16.4.2013; in vigore dal 1.1.2014 - BU 2013, 202.
+26 Nota marginale modificata dal R 10.4.2018; in vigore dal 1.1.2018 - BU 2018, 134.
+27 Art. modificato dal R 10.4.2018; in vigore dal 1.1.2018 - BU 2018, 134.
+23
+24
 
 7
 
 853.110
-Art. 3024 L’istanza di revisione ha effetto:
-a) in caso di cambiamento della situazione economica, dall’inizio del mese in cui è stato
-annunciato il cambiamento, ma al più presto dal mese in cui questo avviene;
-b) in caso di cambiamento nell’unità di riferimento, dall’inizio del mese che segue quello in cui è
+b)
+
+in caso di cambiamento nell’unità di riferimento, dall’inizio del mese che segue quello in cui è
 avvenuto il cambiamento; è fatta salva la richiesta di restituzione di cui all’art. 49 LCAMal.
 Capitolo nono
 Diritto suppletorio
@@ -502,18 +502,14 @@ Capitolo terzo
 Sospensione
 Elenco degli assicurati sospesi ai Comuni e
 fornitori di prestazioni
-24
-
-8
-
-Art. modificato dal R 10.4.2018; in vigore dal 1.1.2018 - BU 2018, 134.
-
-853.110
 (art. 22i LCAMal)
 Art. 36
 L’elenco degli assicurati che sono stati sospesi è accessibile ai Comuni e ai fornitori di
 prestazioni.
 Capitolo quarto
+8
+
+853.110
 Intervento sociale
 A. Attività preventiva dei Comuni
 (art. 22n cpv. 1 LCAMal)
@@ -579,10 +575,6 @@ contributi alimentari.
 2Per i lavoratori indipendenti fanno stato i redditi accertati dall’autorità fiscale mediante l’ultima
 decisione di tassazione emanata. Se la situazione al momento della verifica non rispecchia quella
 accertata dall’autorità fiscale, l’assicurato deve fornire le prove documentali.
-
-9
-
-853.110
 c) Sostanza
 1La sostanza da considerare nella valutazione è in particolare:
 Art. 43
@@ -590,10 +582,18 @@ Art. 43
 tutta la sostanza immobiliare lorda;
 –
 tutta la sostanza mobiliare.
+
+9
+
+853.110
 2Se la sostanza permette di far fronte ai crediti scoperti dell’assicurazione obbligatoria delle cure
+
 medico-sanitarie, il Comune preavvisa la sospensione.
-3Se la sostanza immobiliare lorda supera il valore di fr. 250’000.-, il Comune preavvisa la
+la sostanza immobiliare lorda supera il valore di fr. 250’000.-, il Comune preavvisa la
 sospensione.
+
+3Se
+
 AVS/AI/ IPG: termine adeguato
 (art. 22g cpv. 3 e 22n cpv. 3 LCAMal)
 1L’esito dell’accertamento è comunicato entro 40 giorni a decorrere dalla segnalazione
@@ -624,11 +624,11 @@ Art. 48
 Richiamato l’art. 84 LCAMal, dall’anno 2013 il limite di reddito disponibile di riferimento
 per la determinazione dell’importo normativo massimo di riduzione di premio si estende fino al
 limite di fabbisogno minimo, senza computo della pigione, ai sensi della Laps.
-TITOLO IVA25
+TITOLO IVA28
 Ospedalizzazioni nel Cantone
-Istituti acuti ai sensi dell’art. 39 cpv. 1 LAMal26
-Determinazione dei volumi di attività27
-28
+Istituti acuti ai sensi dell’art. 39 cpv. 1 LAMal29
+Determinazione dei volumi di attività30
+31
 Art. 48a Lo Stato e gli Istituti acuti (di seguito Istituti), ai fini della determinazione dei volumi di
 attività da finanziare con contributo globale, considerano in particolare i seguenti elementi:
 a) evoluzione storica dei pazienti e dell’attività misurata in termini di caseload o di giornate di
@@ -639,27 +639,27 @@ c) cambiamenti della struttura tariffale particolarmente incisivi per piccole st
 di prestazioni limitati, sulla base delle comunicazioni ufficiali di SwissDRG;
 d) modifiche dei mandati attribuiti richieste dall’Autorità cantonale o imposte da disposizioni
 federali (medicina altamente specializzata).
+Adeguamenti del contributo globale
+
 Titolo introdotto dal R 23.8.2016; in vigore dal 26.8.2016 - BU 2016, 382.
 Sottotitolo modificato dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
-27 Nota marginale modificata dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
-28 Art. modificato dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76; precedente modifica: BU 2016,
+30 Nota marginale modificata dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
+31 Art. modificato dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76; precedente modifica: BU 2016,
 382.
-25
-26
+28
+29
 
 10
 
 853.110
-
-Adeguamenti del contributo globale
-Art. 48b29 1Il contributo globale rimane fisso entro una soglia del +/-3% di variazione dell’attività a
+Art. 48b32 1Il contributo globale rimane fisso entro una soglia del +/-3% di variazione dell’attività a
 consuntivo.
 2L’attività a consuntivo è verificata dall’Unità statistiche sanitarie del Dipartimento della sanità e
 della socialità, sulla base delle codifiche inviate ogni anno all’Ufficio federale di statistica,
 conformemente all’art. 48g.
 3Variazioni oltre la soglia sono remunerate a costi variabili.
 Determinazione dei costi variabili
-Art. 48c30 I costi variabili rappresentano una percentuale dei costi totali di ogni Istituto e si
+Art. 48c33 I costi variabili rappresentano una percentuale dei costi totali di ogni Istituto e si
 riferiscono alle seguenti categorie di costo riprese dal piano contabile REKOLE:
 a) gruppi 30-39 Costi del personale: per il settore somatico-acuto si considera la variazione del
 costo totale degli ultimi due consuntivi; per la psichiatria e la riabilitazione si considerano il
@@ -671,13 +671,13 @@ d) gruppo 41 Prodotti alimentari;
 e) gruppo 42 Economia domestica;
 f) gruppo 48 Altre prestazioni ai pazienti.
 Ammontare dell’adeguamento
-Art. 48d31 1La percentuale di costi variabili determinata secondo i parametri dell’art. 48c è
+Art. 48d34 1La percentuale di costi variabili determinata secondo i parametri dell’art. 48c è
 applicata alla quota parte di tariffa a carico dello Stato (tariffa degressiva).
 2L’adeguamento a costi variabili risulta dalla moltiplica della tariffa degressiva per la variazione di
 attività oltre la soglia ai sensi dell’art. 48b.
 Adeguamenti del contributo globale
 per fattori straordinari e imprevedibili
-Art. 48e32 Il contributo globale può essere adeguato, con modalità da concordare di volta in volta
+Art. 48e35 Il contributo globale può essere adeguato, con modalità da concordare di volta in volta
 per:
 a) eventi eccezionali (epidemie, catastrofi, ecc.);
 b) attribuzione di compiti non previsti dalla legislazione in vigore o a seguito di modifiche dei
@@ -686,7 +686,7 @@ c) modifiche legislative federali o cantonali comportanti segnatamente una diver
 del finanziamento tra lo Stato e le assicurazioni sociali, come pure accordi intercantonali sulle
 ospedalizzazioni fuori Cantone.
 Obbligo informativo
-Art. 48f33 1Gli Istituti sono tenuti a fornire all’Area di gestione sanitaria del Dipartimento della
+Art. 48f36 1Gli Istituti sono tenuti a fornire all’Area di gestione sanitaria del Dipartimento della
 sanità e della socialità, entro il 30 aprile di ogni anno:
 –
 il formulario ITAR-K completo di tutti i suoi fogli;
@@ -709,22 +709,23 @@ la suddivisione del risultato d’esercizio tra attività finanziata con contrib
 certificata dall’Ufficio di revisione o autocertificata dalla Direzione;
 –
 il rapporto di attività (se esistente);
+–
+la dichiarazione di completezza.
+2Resta riservato l’art. 66n LCAMal.
 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
-31 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
-32 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
-33 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
-29
-30
+34 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
+35 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
+36 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
+32
+33
 
 11
 
 853.110
-–
-la dichiarazione di completezza.
-2Resta riservato l’art. 66n LCAMal.
+
 Statistiche
-Art. 48g34 1Gli Istituti sono tenuti a fornire all’Unità statistiche sanitarie del Dipartimento della
+Art. 48g37 1Gli Istituti sono tenuti a fornire all’Unità statistiche sanitarie del Dipartimento della
 sanità e della socialità (USS) i dati statistici richiesti dall’Ufficio federale di statistica in ossequio
 alle disposizioni LAMal.
 2L’USS può richiedere eventuali statistiche supplementari connesse al controllo dei mandati di
@@ -732,15 +733,15 @@ prestazione.
 
 Risultato d’esercizio dell’attività
 finanziata con contributo globale
-Art. 48h35 1Gli Istituti predispongono la propria contabilità al fine di determinare il risultato
+Art. 48h38 1Gli Istituti predispongono la propria contabilità al fine di determinare il risultato
 d’esercizio dell’attività finanziata con contributo globale, conformemente alle disposizioni federali
 in materia.
 2Gli Istituti presentano il risultato di cui al capoverso 1 certificato dall’Ufficio di revisione o
 autocertificato dalla Direzione.
-TITOLO IVB36
+TITOLO IVB39
 Ospedalizzazioni fuori Cantone
 Verifica dei requisiti e competenza decisionale
-Art. 48i37 1L’Area di gestione sanitaria è l’istanza deputata alla verifica dei requisiti formali per
+Art. 48i40 1L’Area di gestione sanitaria è l’istanza deputata alla verifica dei requisiti formali per
 l’ottenimento della garanzia finanziaria per un ricovero ospedaliero fuori Cantone (domicilio del
 paziente, status dell’istituto di destinazione, tariffe richieste).
 2L’Ufficio del Medico cantonale è l’istanza deputata alla verifica dei requisiti che determinano la
@@ -762,31 +763,30 @@ A. Abrogazione
 1Il Regolamento della legge di applicazione della legge federale sull’assicurazione
 Art. 50
 malattie (LCAMal), del 5 aprile 2011, è abrogato.
-2Rimangono applicabili38:
+2Rimangono applicabili41:
 a) l’articolo 21 relativo all’importo minimo della riduzione di premio per l’anno 2012;
 b) gli articoli 33 cpv. 2 secondo trattino e 35 cpv. 1 lett. b. per le domande presentate prima del
 1° gennaio 2012 e per le garanzie rilasciate su domande presentate entro il 31 dicembre
+2011 nell’ambito dell’intervento sociale con riferimento a crediti dell’assicurazione obbligatoria
+delle cure medico-sanitarie maturati prima del 1° gennaio 2012;
 
 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
-36 Titolo introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
-37 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
-38 Gli articoli seguenti sono riportati alla fine del Regolamento.
-34
-35
+39 Titolo introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
+40 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
+41 Gli articoli seguenti sono riportati alla fine del Regolamento.
+37
+38
 
 12
 
 853.110
-
 c)
 d)
 e)
 f)
 g)
 
-2011 nell’ambito dell’intervento sociale con riferimento a crediti dell’assicurazione obbligatoria
-delle cure medico-sanitarie maturati prima del 1° gennaio 2012;
 l’art. 39 capoversi 1, 3 e 4 concernente assicurati minorenni per crediti dell’assicurazione
 obbligatoria delle cure medico-sanitarie maturati prima del 1° gennaio 2012;
 l’art. 41 concernente i doveri degli assicuratori;
@@ -802,13 +802,13 @@ applicazione della legge federale sull’assicurazione malattie (LCAMal), del 13
 2) gli articoli 8–38 per determinare il diritto alla riduzione dei premi per l’anno 2011 e per gli
 anni precedenti.
 
-Art. 50a39 Il decreto esecutivo che designa l’istanza deputata a verificare se sono adempiuti i
+Art. 50a42 Il decreto esecutivo che designa l’istanza deputata a verificare se sono adempiuti i
 requisiti per l’assunzione da parte del Cantone dei costi di cui all’art. 41 cpv. 3 LAMal del 10
 dicembre 2002, è abrogato.
 B. Entrata in vigore
 Art. 51
 Il presente regolamento è pubblicato nel Bollettino Ufficiale delle leggi e degli atti
-esecutivi ed entra in vigore immediatamente,40 tranne gli articoli 21 e 48 che entreranno in vigore il
+esecutivi ed entra in vigore immediatamente,43 tranne gli articoli 21 e 48 che entreranno in vigore il
 1° gennaio 2013.
 Pubblicato nel BU 2012, 206.
 
@@ -839,18 +839,16 @@ in casi di gravi necessità medico-sanitarie o di pronunciata difficoltà nella 
 amministrativa ordinaria delle incombenze correnti, stimola il ricorso ad un rappresentante
 ufficiale per l’assicurato sospeso; e segnatamente: tutore, curatore, persona qualificata
 ufficialmente designata.
-39
-40
+3Esso promuove inoltre l’intervento di associazioni o di enti specifici preposti all’aiuto verso
+casistiche particolari di persone con problemi di malattia o con difficoltà nella gestione
+42
+43
 
 Art. introdotto dal R 23.8.2016; in vigore dal 26.8.2016 - BU 2016, 382.
 Entrata in vigore: 1° giugno 2012 - BU 2012, 206.
 13
 
 853.110
-3Esso
-
-promuove inoltre l’intervento di associazioni o di enti specifici preposti all’aiuto verso
-casistiche particolari di persone con problemi di malattia o con difficoltà nella gestione
 amministrativa ordinaria, nella finalità di promuovere l’assunzione in via autonoma e ordinaria degli
 oneri LAMal da parte degli assicurati.
 D. Interventi specifici da parte del Cantone
@@ -907,16 +905,18 @@ Al momento in cui l’assicurato con sospensione delle prestazioni, che ha benef
 riduzioni di premio, cessa di essere soggetto all’obbligo d’assicurazione, l’assicuratore deve
 restituire al Cantone gli importi di riduzione di premio a partire dalla data in cui è stata decretata la
 sospensione.
-
+A. Principio
+Art. 43
 14
 
-853.110
-A. Principio
 1Possono essere rimborsati solo i costi attinenti alle cure di prima necessità.
-Art. 43
+
+853.110
 2Il fornitore di prestazioni che avanza la richiesta di pagamento deve attestare che la pretesa si
+
 limita a cure di prima necessità.
 3Prima di procedere al pagamento, la Cassa cantonale di compensazione AVS/AI/IPG verifica
+
 che:
 a) sia confermata la situazione di cure di prima necessità;
 b) la procedura di incasso forzato da parte del fornitore di prestazioni non abbia avuto esito
@@ -970,18 +970,18 @@ di cure di prima necessità.
 art. 44 lett. a) e b) e 45, in cui si attesta che la medesima rientra nel contesto di cure di prima
 necessità.
 G. Prescrizioni di medicamenti
-
-15
-
-853.110
 1In caso di cure di prima necessità, le prescrizioni di medicamenti devono essere
 Art. 50
 limitate, sia per i prodotti prescritti che per la durata temporale del trattamento, allo stretto
 necessario.
+
+15
+
+853.110
 2Esse devono limitarsi ai prodotti registrati nell’Elenco delle specialità. Eventuali eccezioni, dettate
+
 da motivi di ordine medico, devono essere documentate al momento della richiesta di pagamento
 al Cantone.
-
 A. Abrogazione
 1Il Regolamento della legge di applicazione della legge federale sull’assicurazione
 Art. 52
@@ -1031,14 +1031,15 @@ a) per gli assicurati tassati in via ordinaria l’istanza è presentata nel cor
 la corresponsione della riduzione di premio;
 b) per gli assicurati tassati alla fonte l’istanza è presentata nel corso dell’anno medesimo per il
 quale si richiede la riduzione di premio;
+c) gli assicurati che si stabiliscono nel Cantone ad anno inoltrato, possono avanzare l’istanza nel
+corso dell’anno stesso per il quale si richiede la riduzione di premio;
+
 16
 
 853.110
-c)
+d)
 
-gli assicurati che si stabiliscono nel Cantone ad anno inoltrato, possono avanzare l’istanza nel
-corso dell’anno stesso per il quale si richiede la riduzione di premio;
-d) gli assicurati che nel corso dell’anno, per inizio di assoggettamento fiscale o per le situazioni
+gli assicurati che nel corso dell’anno, per inizio di assoggettamento fiscale o per le situazioni
 di cui all’art. 31, ritenessero di rientrare nel diritto alla riduzione di premio, possono presentare
 istanza nel corso dell’anno stesso.
 2Per casi particolari e per ragioni comprovate, l’Istituto delle assicurazioni sociali può ritenere
@@ -1095,17 +1096,17 @@ a) conducono un’esistenza autonoma;
 b) hanno un’età non inferiore a 35 anni, ma non superiore all’età AVS.
 2Il diritto alla riduzione di premio e il calcolo della stessa sono definiti a partire dai dati dell’istante
 desunti dal periodo fiscale stabilito dal Consiglio di Stato.
+C. Casi particolari
 17
 
 853.110
-
-C. Casi particolari
 1Casi particolari e documentati per i quali, a giudizio dell’Istituto delle assicurazioni
 Art. 19
 sociali, la riduzione di premio può essere concessa facendo astrazione dal reddito di riferimento,
 sono esentati dallo specificare il nucleo primario di riferimento.
 2In tali casi l’Istituto delle assicurazioni sociali stabilisce il reddito determinante applicando per
 analogia le modalità di accertamento previste per il caso più prossimo.
+
 D. Persone soggette all’imposta alla fonte
 Art. 20
 Le persone sole tassate alla fonte che al momento dell’istanza di riduzione di premio
@@ -1157,12 +1158,13 @@ all’assicurato è momentaneamente sospeso in attesa di chiarimenti.
 Sezione V
 Conteggio degli importi di riduzione di premio
 A. Acconti agli assicuratori
-18
-
-853.110
 Art. 27
 L’istituto delle assicurazioni sociali versa agli assicuratori acconti mensili anticipati
 stabiliti sull’importo globale presumibile di riduzione di premio per l’anno di competenza.
+18
+
+853.110
+
 B. Documentazione
 1Gli assicuratori presentano il conteggio di dettaglio relativo all’applicazione della
 Art. 28
@@ -1220,15 +1222,14 @@ dell’AELS, non tassate in Svizzera o tassate alla fonte.
 o) diminuzione importante dei valori di sostanza desunti dalla tassazione applicabile, nel caso in
 cui sia comprovato, e giustificato, l’utilizzo della sostanza per necessità primarie proprie. In
 questo caso la riduzione di premio è decisa in considerazione dei parametri di sostanza
-riportati nell’ultima tassazione cresciuta in giudicato al momento dell’istanza.41
-41
+riportati nell’ultima tassazione cresciuta in giudicato al momento dell’istanza.44
+B. Norme di controllo
+44
 
 Lett. introdotta dal R 9.7.2008; in vigore dal 1.1.2008 - BU 2008, 478.
 19
 
 853.110
-
-B. Norme di controllo
 Art. 32
 L’Istituto delle assicurazioni sociali verifica l’attendibilità
 dell’assicurato attraverso l’assunzione di ogni informazione utile.
@@ -1270,7 +1271,7 @@ partner registrati e quella per i figli a carico, in analogia con i disposti del
 degli Accordi bilaterali CH/CE o della Convenzione istitutiva dell’AELS, si richiamano le
 disposizioni federali specifiche relative al calcolo del reddito determinante.
 G. Rinuncia a sostanza
-Art. 36a42 1In caso di rinuncia a sostanza, per donazione o cessione in usufrutto durante il
+Art. 36a45 1In caso di rinuncia a sostanza, per donazione o cessione in usufrutto durante il
 periodo fiscale di riferimento, sul medesimo sono riportati i valori antecedenti la rinuncia.
 2Tali valori sono riportati anche sui periodi fiscali successivi. L’ammontare è ridotto annualmente di
 10’000.-- franchi.
@@ -1287,27 +1288,27 @@ retroattivi, il premio può essere versato direttamente all’assicurato.
 2In questo caso fa stato il riferimento per analogia all’art. 26.
 Sezione IV
 Crediti scoperti maturati dall’assicuratore prima del 1° gennaio 2006
+A. Riferimento
 
-42
+45
 
 20
 
 Art. introdotto dal R 9.7.2008; in vigore dal 1.1.2008 - BU 2008, 478.
 
 853.110
-A. Riferimento
 Art. 58
 I crediti scoperti maturati prima del 1° gennaio 2006, oppure successivamente ai sensi
 del DL che disciplina le conseguenze del mancato pagamento dei premi e delle partecipazioni
 LAMal, sono assunti giusta i disposti di cui al Regolamento della legge sull’assicurazione
 obbligatoria contro le malattie del 18 maggio 1994, ad eccezione dell’art. 83.
 B. Deroghe al previgente regolamento
-Art. 5943 L’Istituto delle assicurazioni sociali può derogare all’art. 58 se, cumulativamente:
+Art. 5946 L’Istituto delle assicurazioni sociali può derogare all’art. 58 se, cumulativamente:
 a) si tratta di un caso di reintegrazione di cui agli art. 42, 45 e 47;
 b) è comprovata l’impossibilità di un pagamento in proprio da parte dell’assicurato, o per il
 tramite di enti o associazioni specifici, oppure di altre fonti.
 
-43
+46
 
 Art. modificato dal R 9.7.2008; in vigore dal 1.1.2008 - BU 2008, 478.
 21
