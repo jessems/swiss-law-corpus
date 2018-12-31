@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.060"
 title: "Verordnung zum Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "rm"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/45378/rm"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/45380/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8449"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Ordinaziun tar la lescha per promover la tgira da persunas
 malsaunas e l'assistenza da persunas attempadas e da
 persunas che basegnan tgira (ordinaziun tar la lescha per
 promover la tgira da persunas malsaunas, OLTM)
-dals 19-12-2017 (versiun dals 01-01-2018)
+dals 19-12-2017 (versiun dals 01-01-2019)
 
 Sa basond sin l'art. 45 al. 1 da la constituziun chantunala1)
 relaschada da la regenza ils 19 da december 2017
@@ -83,8 +83,7 @@ Il rapport d'indemnisaziun sto vegnir fatg analogamain a las directivas da
 l'artitgel 663bbis DO3) e publitgà sco agiunta tar la bilantscha sco er sin la pagina
 d'internet da la chasa da persunas attempadas e da tgira.
 5
-Il rapport d'indemnisaziun sto vegnir publitgà sco agiunta tar la bilantscha e sin la
-pagina d'internet da las chasas da persunas attempadas e da tgira.
+…*
 6
 L'onn da gestiun sto correspunder a l'onn chalendar.
 Art. 3
@@ -360,9 +359,10 @@ c)
 sch'ina malsogna neuromusculara progredienta è avant maun che chaschuna
 difficultads en spezial en connex cun il mangiar e cun il baiver u cun la
 mobilisaziun;
-d)
-sch'ina malsogna demenziala è avant maun che pretenda in'assistenza durant
-24 uras.
+d) * sch'ina malsogna demenziala è avant maun che pretenda in'assistenza durant
+24 uras;
+e) * sch'ina tgira ed assistenza palliativa è necessaria en in ospizi che figurescha
+sin la glista da las chasas da tgira dal Grischun.
 5
 L'uffizi po renconuscher custs supplementars en ils cas tenor l'alinea 4, sche:
 a)
@@ -370,6 +370,10 @@ la lavur da tgira necessaria surpassa per almain 60 minutas la lavur eruida
 tenor la classificaziun dal SCRA;
 b)
 la lavur da tgira extraordinaria tenor la litera a exista dapi almain 30 dis.
+5bis
+La pretensiun tenor l'alinea 5 litera b croda davent, sch'ina tgira ed assistenza
+palliativa è necessaria en in ospizi tenor l'alinea 4 litera e che figurescha sin la glista
+da las chasas da tgira dal chantun Grischun. *
 6
 Ils custs supplementars renconuschids da l'uffizi vegnan indemnisads
 retroactivamain a partir dal mument che la lavur extraordinaria da tgira e/u
@@ -379,6 +383,14 @@ Ils custs renconuschids ed ils custs che dastgan vegnir adossads a las abitantas
 als abitants sco er ils custs che resultan pervia da la lavur extraordinaria da tgira e/u
 d'assistenza e che vegnan renconuschids supplementarmain vegnan fixads en
 l'agiunta 1 tar l'ordinaziun.
+
+1)
+
+DG 506.000
+
+7
+
+506.060
 Art. 17
 
 Contribuziuns da gestiun dal chantun
@@ -388,15 +400,7 @@ Sin basa dal dumber dals dis da tgira ch'èn vegnids communitgads per prestaziun
 da tgira e per prestaziuns da la tgira acuta e transitorica, e quai per mintga stgalim da
 basegn da tgira, paja l'uffizi contribuziuns da prestaziun provisoricas mintgamai fin
 la fin dal mais che suonda il quartal.
-1)
-
-DG 506.000
-
-7
-
-506.060
 2
-
 La determinaziun definitiva da las contribuziuns da prestaziun tras l'uffizi vegn
 fatga suenter la controlla da las datas decisivas.
 3
@@ -453,7 +457,7 @@ Custs renconuschids
 1. servetschs cun ina incarica da prestaziun communala
 1
 Per fixar ils custs renconuschids ed ils custs che dastgan vegnir adossads
-maximalmain a las clientas ed als clients tenor l'artitgel 40 alineas 1 e 2 da la lescha 3)
+maximalmain a las clientas ed als clients tenor l'artitgel 40 alineas 1 e 2 da la lescha 1)
 è decisiva la media da las medias aritmeticas graduadas da la media dals custs dals
 servetschs economics che han ina incarica da prestaziun communala, e però dals
 custs dals 3 onns che precedan l'onn, en il qual è vegnì prendì il conclus.
@@ -486,7 +490,7 @@ Art. 23
 Dretg da survegnir prestaziuns
 1
 Il dretg da survegnir prestaziuns dal servetsch cumpetent che ha ina incarica da
-prestaziun communala tenor l'artitgel 41 alinea 1 da la lescha 1) han:
+prestaziun communala tenor l'artitgel 41 alinea 1 da la lescha 2) han:
 a)
 umans malsauns, disgraziads, reconvalescents, impedids, attempads e
 muribunds;
@@ -494,8 +498,8 @@ b)
 dunnas avant e/u suenter la pagliola;
 c)
 persunas che tgiran lur confamigliars en il senn d'ina distgargia temporara.
-3)
 1)
+2)
 
 DG 506.000
 DG 506.000
@@ -772,11 +776,10 @@ Il concept da salvament cuntegna plinavant, uschenavant che quai è necessari,
 prescripziuns a las organisaziuns spezialmain areguard l'alarm, areguard la prontezza
 a l'acziun, areguard l'equipament sco er areguard la scolaziun, la furmaziun
 supplementara ed il perfecziunament.
-Art. 38
-Salvament aviatic
-1
-Las acziuns dal salvament aviatic vegnan coordinadas e disponidas da la centrala
-d'acziuns 1414.
+Art. 38 *
+
+…
+
 Art. 39
 Salvament per il sport da naiv
 1
@@ -860,25 +863,24 @@ Participaziun als custs da las persunas transportadas
 1
 Per tut las acziuns che vegnan disponidas dal post da coordinaziun central ston
 vegnir messas a quint a las persunas transportadas las suandantas pauschalas da
-disposiziun:
-a)
-acziuns primaras dal stgalim d'urgenza 1 e 2
+disposiziun: *
+a) * acziuns primaras
 50.– francs
-b)
-tut las autras acziuns
+b) * acziuns secundaras
 30.– francs
 2
 En cas d'acziuns primaras ed en cas da transports secundars betg inditgads
 medicinalmain sto l'ospital ch'è responsabel per il servetsch da salvament
 respectivamain per la basa d'ambulanza metter a quint la pauschala da disposiziun a
-las persunas transportadas.
+las persunas transportadas. Quai vala er, sch'il transport n'è betg vegnì fatg dals
+agens servetschs da l'ospital. *
 3
 En cas d'acziuns secundaras inditgadas medicinalmain sto l'ospital che ha da
 surpigliar ils custs da transport metter a quint la pauschala da disposiziun a las
 persunas transportadas.
 4
-Ils ospitals ston transferir las entradas correspundentas fin la fin da schaner da l'onn
-suandant al post da coordinaziun central.
+Ils ospitals ston pajar fin la fin da schaner da l'onn suandant al post da coordinaziun
+central la summa totala da las pauschalas da disposiziun messas a quint. *
 5
 En la regiun d'ospital da la Val Mesauc-Calanca ch'è affiliada al post da
 coordinaziun dal chantun Tessin sto il servetsch da salvament cumpetent metter a
@@ -893,8 +895,8 @@ a)
 l'acziun da tschertga, da deliberaziun u da salvament è vegnida incumbensada
 d'ina organisaziun autorisada respectivamain d'in post da coordinaziun
 autorisà; e
-b)
-i n'è vegnida chattada nagina persuna tar questa acziun.
+b) * igl è vegnida tschertgada e betg chattada ina persuna betg identifitgabla tar
+questa acziun.
 
 16
 
@@ -903,18 +905,88 @@ i n'è vegnida chattada nagina persuna tar questa acziun.
 Tabella da las modificaziuns - tenor conclus
 Conclus
 19-12-2017
+11-12-2018
+11-12-2018
+11-12-2018
+11-12-2018
+11-12-2018
+11-12-2018
+11-12-2018
+11-12-2018
+11-12-2018
+11-12-2018
+11-12-2018
+11-12-2018
+11-12-2018
+18-12-2018
 
 Entrada en vigur
 01-01-2018
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
 
 Element
 relasch
+Art. 2 al. 5
+Art. 16 al. 4, d)
+Art. 16 al. 4, e)
+Art. 16 al. 5bis
+Art. 46 al. 1
+Art. 46 al. 1, a)
+Art. 46 al. 1, b)
+Art. 46 al. 2
+Art. 46 al. 4
+Art. 47 al. 1, b)
+Agiunta 1
+Agiunta 2
+Agiunta 3
+Art. 38
 
 Modificaziun
 emprima versiun
+aboliziun
+midada
+integraziun
+integraziun
+midada
+midada
+midada
+midada
+midada
+midada
+midada dal cuntegn
+midada dal cuntegn
+midada dal cuntegn
+aboliziun
 
 Publicaziun en la CUL
 2017-051
+2018-020
+2018-020
+2018-020
+2018-020
+2018-020
+2018-020
+2018-020
+2018-020
+2018-020
+2018-020
+2018-020
+2018-020
+2018-020
+2018-022
 
 17
 
@@ -923,26 +995,96 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 2 al. 5
+Art. 16 al. 4, d)
+Art. 16 al. 4, e)
+Art. 16 al. 5bis
+Art. 38
+Art. 46 al. 1
+Art. 46 al. 1, a)
+Art. 46 al. 1, b)
+Art. 46 al. 2
+Art. 46 al. 4
+Art. 47 al. 1, b)
+Agiunta 1
+Agiunta 2
+Agiunta 3
 
 18
 
 Conclus
 19-12-2017
+11-12-2018
+11-12-2018
+11-12-2018
+11-12-2018
+18-12-2018
+11-12-2018
+11-12-2018
+11-12-2018
+11-12-2018
+11-12-2018
+11-12-2018
+11-12-2018
+11-12-2018
+11-12-2018
 
 Entrada en vigur
 01-01-2018
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
 
 Modificaziun
 emprima versiun
+aboliziun
+midada
+integraziun
+integraziun
+aboliziun
+midada
+midada
+midada
+midada
+midada
+midada
+midada dal cuntegn
+midada dal cuntegn
+midada dal cuntegn
 
 Publicaziun en la CUL
 2017-051
+2018-020
+2018-020
+2018-020
+2018-020
+2018-022
+2018-020
+2018-020
+2018-020
+2018-020
+2018-020
+2018-020
+2018-020
+2018-020
+2018-020
 
 506.060-A1
 
 Agiunta 1: Chasas da persunas attempadas e da tgira e
 gruppas da tgira (art. 16 al. 7)
-(versiun dal 01-01-2018)
+(versiun dal 1. da schaner 2019)
 
 Assistenza
 
@@ -997,19 +1139,19 @@ fr./di
 
 fr./di
 
-125.–
-125.–
-125.–
-125.–
-125.–
-125.–
-125.–
-125.–
-125.–
-125.–
-125.–
-125.–
-125.–
+129.–
+129.–
+129.–
+129.–
+129.–
+129.–
+129.–
+129.–
+129.–
+129.–
+129.–
+129.–
+129.–
 
 37.–
 37.–
@@ -1026,42 +1168,42 @@ fr./di
 37.–
 
 0.–
-11.70
-35.10
-58.50
-81.90
-105.30
-128.70
-152.10
-175.50
-198.90
-222.30
-245.70
-269.10
+11.60
+34.80
+58.–
+81.20
+104.40
+127.60
+150.80
+174.–
+197.20
+220.40
+243.60
+266.80
 
-162.–
-173.70
-197.10
-220.50
-243.90
-267.30
-290.70
-314.10
-337.50
-360.90
-384.30
-407.70
-431.10
+166.–
+177.60
+200.80
+224.–
+247.20
+270.40
+293.60
+316.80
+340.–
+363.20
+386.40
+409.60
+432.80
 
 1
 
 506.060-A1
 
 Per la tgira ed assistenza d'abitantas e d'abitants che dovran extraordinariamain
-blera tgira u assistenza pon vegnir renconuschids supplementarmain 70.20
+blera tgira u assistenza pon vegnir renconuschids supplementarmain 69.60
 francs per ura.
-Custs supplementars pon vegnir renconuschids fin ad in temp da lavur da 7,5
-uras per di minus la lavur tenor il stgalim dal basegn da tgira fixà.
+Custs supplementars pon vegnir renconuschids fin ad in temp da lavur da
+7,5 uras per di minus la lavur tenor il stgalim dal basegn da tgira fixà.
 
 2
 
@@ -1119,19 +1261,19 @@ fr./di
 
 fr./di
 
-125.–
-125.–
-125.–
-125.–
-125.–
-125.–
-125.–
-125.–
-125.–
-125.–
-125.–
-125.–
-125.–
+129.–
+129.–
+129.–
+129.–
+129.–
+129.–
+129.–
+129.–
+129.–
+129.–
+129.–
+129.–
+129.–
 
 37.–
 37.–
@@ -1148,8 +1290,8 @@ fr./di
 37.–
 
 0.–
-2.70
-17.10
+2.60
+16.80
 21.60
 21.60
 21.60
@@ -1161,23 +1303,23 @@ fr./di
 21.60
 21.60
 
-162.–
-164.70
-179.10
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
-183.60
+166.–
+168.60
+182.80
+187.60
+187.60
+187.60
+187.60
+187.60
+187.60
+187.60
+187.60
+187.60
+187.60
 
 506.060-A1
 3. Supplements e reducziuns sin ils custs renconuschids
-Sin ils custs renconuschids pon vegnir pretendids maximalmain ils suandants
+Sin ils custs renconuschids pon vegnir incassads maximalmain ils suandants
 supplements:
 a) retschavidras e retschaviders da prestaziuns extrachantunals: 20 francs per di da
 tgira;
@@ -1207,8 +1349,7 @@ Dals custs renconuschids ston vegnir fatgas almain las suandantas reducziuns:
 a) per chombras dublas e per chombras da trais: 10 francs per di da tgira;
 b) nagin agen local sanitar: 10 francs per di da tgira;
 c) en cas d'absenzas dastgan vegnir mess a quint – a partir da l'emprim di d'absenza
-– mo ils custs da pensiun minus 15 francs (maximalmain 110 francs per di da
-tgira).
+– mo ils custs da pensiun minus 15 francs (maximalmain 114 francs per di).
 
 3
 
@@ -1232,12 +1373,12 @@ b) custs d'assistenza: 100 %.
 
 506.060-A2
 
-Agiunta 2: Servetschs da la tgira ed assistenza a chasa
-(art. 20 al. 3)
-(versiun dal 01-01-2018)
+Agiunta 2: Servetschs da la tgira ed assistenza a chasa (art. 20
+al. 3)
+(versiun dal 1. da schaner 2019)
 
-Prestaziuns da la tgira acuta
-e transitorica
+Prestaziuns da la tgira
+acuta e transitorica
 (fr. per ura)
 
 Prestaziuns da tegnairchasa
@@ -1247,38 +1388,74 @@ e d'assistenza
 Servetsch da pasts
 (fr. per past)
 
-Servetschs da la tgira ed
-assistenza a chasa che han
-ina incarica da prestaziun
-communala
-Servetschs da la tgira ed
-assistenza a chasa senza
-ina incarica da prestaziun
-communala
-Tgirunzas e tgirunzs
-diplomads renconuschids
-
-Prestaziuns da tgira
-(fr. per ura)
-
-1. Custs renconuschids dals servetschs da la tgira ed assistenza a
-chasa
-
-94.90
+1. Custs renconuschids dals servetschs da la tgira ed assistenza a chasa
 
 100.–
 
-75.30
+74.80
 
-21.50
+21.20
 
-80.70
+Prestaziuns a tenor
+OPM1
+(fr. per ura)
+
+Prestaziuns b tenor
+OPM2
+(fr. per ura)
+
+Prestaziuns c tenor
+OPM3
+(fr. per ura)
+
+Media da las
+prestaziuns da tgira
+(fr. per ura)
+
+Prestaziuns da tgira
+
+Servetschs da la
+tgira ed assistenza a
+chasa che han ina
+incarica da prestaziuncommunala
+
+124.50
+
+109.10
+
+86.60
+
+(95.–)
+
+Servetschs da la
+tgira ed assistenza a
+chasa senza ina
+incarica da prestaziun communala
+
+105.80
+
+92.70
+
+73.60
+
+Tgirunzas e tgirunzs
+diplomads renconuschids
 
 85.–
 
-85.40
+85.50
 
 90.–
+
+1
+
+Mesiras dal scleriment, da la cussegliaziun e da la coordinaziun (art. 7 al. 2 lit. a da l'ordinaziun dal DFI
+davart las prestaziuns da l'assicuranza obligatorica per la tgira da malsauns [ordinaziun davart las
+prestaziuns, OPM; CS 832.112.31])
+2
+Mesiras da la visita medicala e dal tractament (art. 7 al. 2 lit. b OPM)
+3
+Mesiras da la tgira da basa (art. 7 al. 2 lit. c OPM)
 
 1
 
@@ -1298,8 +1475,8 @@ e d'assistenza
 Servetsch da pasts
 (fr. per past)
 
-2. Custs che dastgan vegnir adossads maximalmain a la clientella
-dals servetschs da la tgira ed assistenza a chasa
+2. Custs che dastgan vegnir adossads maximalmain a la clientella dals
+servetschs da la tgira ed assistenza a chasa
 
 8.–
 
@@ -1309,11 +1486,11 @@ dals servetschs da la tgira ed assistenza a chasa
 
 14.–
 
-3. Custs renconuschids dal servetsch transitoric palliativ dal
-Grischun e participaziun maximala als custs tras las clientas ed
-ils clients
+3. Custs renconuschids dal servetsch transitoric palliativ dal Grischun e
+participaziun maximala als custs tras las clientas ed ils clients
 Ils custs renconuschids per prestaziuns da tgira importan 300 francs per ura.
-La participaziun maximala als custs tras las clientas ed ils clients per prestaziuns da tgira importa 8 francs per ura.
+La participaziun maximala als custs tras las clientas ed ils clients per prestaziuns da tgira
+importa 8 francs per ura.
 
 2
 
@@ -1322,7 +1499,7 @@ La participaziun maximala als custs tras las clientas ed ils clients per prestaz
 Agiunta 3: Indemnisaziun da la lavur prestada da las
 praticantas e dals praticants da scolas dals fatgs da
 sanadad (art. 30 al. 2)
-(versiun dal 01-01-2018)
+(versiun dal 1. da schaner 2019)
 
 L'indemnisaziun importa 687 francs per emna da praticum prestada.
 
