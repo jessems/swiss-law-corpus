@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.53"
 title: "Informatikverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/114533/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/114537/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21060"
 format: "pdf"
 ---
@@ -15,549 +15,806 @@ Kanton Zug
 
 Informatikverordnung
 (ITV)
-Vom 29. Juni 2004 (Stand 1. Januar 2018)
+Vom 13. November 2018 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Zug,
-gestützt auf § 47 Abs. 1 Bst. c und d der Kantonsverfassung 1) und § 2 Abs. 1
+gestützt auf § 47 Abs. 1 Bst. c und d der Kantonsverfassung1) und § 2 Abs. 1
 und 3 des Gesetzes über die Organisation der Staatsverwaltung (Organisati­
-onsgesetz) vom 29. Oktober 19982),
+onsgesetz, OG) vom 29. Oktober 19982),
 beschliesst:
 
 1. Allgemeine Bestimmungen
 § 1
-Gegenstand und Geltungsbereich
+Gegenstand
 1
-Diese Verordnung regelt die Planung, die Beschaffung, den Betrieb sowie
-die Kontrolle der Informatik in der kantonalen Verwaltung.
-2
-Für die Gerichte und Anstalten gilt sie insoweit, als diese Informatikleis­
-tungen des Kantons beziehen. Das Obergericht und das Verwaltungsgericht
-übernehmen diesfalls die gleichen Aufgaben wie eine Direktion, die Anstal­
-ten diejenigen eines Amtes.
-3
-Sie gilt nicht für die von den Schülerinnen und Schülern benutzten Server
-und Arbeitsplatzeinrichtungen der kantonalen Schulen, Anlagen der Gebäu­
-detechnik und Anlagen, die ausschliesslich für die Steuerung technischer
-Prozesse eingesetzt werden. *
+Diese Verordnung regelt die Organisation, die Steuerung, den Betrieb und
+die Kontrolle der Informatik.
 § 2
-Begriff und Zweck der Informatik
+
+Begriffe
+
 1
-Die Informatik umfasst alle Systeme und Anwendungen rechnergestützter
-Informations­ und Kommunikationstechnologien.
-2
-Sie unterstützt die Verwaltung bei der Erfüllung ihrer gesetzlichen Aufga­
-ben.
+
+a)
+b)
+c)
+d)
+
 1)
 2)
 
+Informatik (IT) ist der Oberbegriff für Informations­ und Kommunika­
+tionstechnologie.
+IT­Vorhaben sind zur Initialisierung beantragte IT­Projekte. Mit der
+Freigabe der Projektinitialisierungsaufträge durch die Auftraggeberin
+bzw. den Auftraggeber werden sie zu IT­Projekten.
+IT­Programme umfassen mehrere IT­Projekte, die ein gemeinsames
+Ziel verfolgen. Das IT­Programm sichert die projektübergreifende
+Steuerung und Führung der IT­Projekte.
+IT­Mittel umfassen die IT­Infrastruktur sowie die Fach­ und Quer­
+schnittsanwendungen. Die Basisanwendungen gehören zur IT­Infra­
+struktur.
 BGS 111.1
 BGS 153.1
 
-GS 28, 137
+GS 2018/039
 
 1
+
+153.53
+e)
+f)
+g)
+h)
+
+i)
+
+j)
+k)
+
+l)
+
+2
+
+IT­Infrastruktur umfasst sämtliche IT­Mittel, ausser Fach­ und Quer­
+schnittsanwendungen.
+Basisanwendungen sind für den Betrieb der IT­Infrastruktur unerläss­
+lich.
+Fachanwendungen unterstützen oder ermöglichen Geschäftsprozesse.
+Sie werden in der Regel nur von einer Behörde eingesetzt.
+Querschnittsanwendungen unterstützen Geschäftsprozesse sowie die
+Büroautomation. Sie werden von allen oder mehreren Behörden ein­
+gesetzt und wie folgt unterteilt:
+1.
+Standardanwendungen sind handelsübliche IT­Anwendungen,
+die keine oder nur geringfügige Konfigurationen oder ergänzen­
+de Komponenten benötigen.
+2.
+Kantonsanwendungen sind alle übrigen Querschnittsanwendun­
+gen.
+IT­Sicherheit umfasst Massnahmen zum Schutz der Integrität und
+Verfügbarkeit der IT­Mittel sowie zum Schutz der Vertraulichkeit, In­
+tegrität, Verfügbarkeit und Nachvollziehbarkeit der Daten, die mit die­
+sen Mitteln bearbeitet werden.
+Justiz wird als Sammelbegriff für das Obergericht (inklusive Kantons­
+gericht, Strafgericht, Staatsanwaltschaft) und das Verwaltungsgericht
+(inklusive Schätzungskommission) verwendet.
+Als Behörden im Sinne dieser Verordnung gelten:
+1.
+die Direktionen und die ihnen unterstellten Ämter, Abteilungen
+und Stellen;
+2.
+die Staatskanzlei und die ihr unterstellten Ämter und Abteilun­
+gen;
+3.
+das Obergericht und das Verwaltungsgericht und die ihnen un­
+terstellten Stellen;
+4.
+die Datenschutzstelle und
+5.
+die Ombudsstelle.
+Die kantonalen Schulen umfassen folgende Einrichtungen: Gewerb­
+lich­industrielles Bildungszentrum Zug (GIBZ), Kaufmännisches Bil­
+dungszentrum Zug (KBZ), Landwirtschaftliches Bildungs­ und Bera­
+tungszentrum (LBBZ) sowie deren weiterführende Schulen, ferner
+Schulisches Brückenangebot (S­B­A), Kombiniertes Brückenangebot
+(K­B­A), Integrations­Brücken­Angebot (I­B­A), Kantonsschule Zug
+(KSZ), Kantonsschule Menzingen (KSM), Wirtschaftsmittelschule
+(WMS) und Fachmittelschule (FMS).
 
 153.53
 § 3
-Grundsätze der Informatik
+Geltungsbereich
 1
-Die Informatik orientiert sich an den Grundsätzen der Notwendigkeit,
-Wirtschaftlichkeit und Sicherheit.
+Diese Verordnung gilt für die kantonale Verwaltung einschliesslich des
+Verwaltungsbereichs der kantonalen Schulen, die Justiz sowie die Daten­
+schutzstelle und die Ombudsstelle. Die Unabhängigkeit der Justiz, der Da­
+tenschutzstelle und der Ombudsstelle ist in geeigneter Weise zu berücksich­
+tigen.
 2
-Die Zusammenarbeit mit dem Bund, den Kantonen und Gemeinden im
-Bereich der Informatik wird verstärkt.
+Für die selbständigen öffentlich­rechtlichen Anstalten gilt sie insoweit, als
+diese die IT­Mittel des Kantons nutzen. Den öffentlich­rechtlichen Anstal­
+ten kommen diesfalls die gleichen Rechte und Pflichten wie einer Direktion
+zu.
+3
+Sie gilt nicht für die von der Lehrer­ und Schülerschaft der kantonalen
+Schulen genutzten schulischen IT­Mittel sowie für Anlagen der Gebäude­
+technik und Anlagen, die ausschliesslich zur Steuerung technischer Prozes­
+se eingesetzt werden.
 
-2. Planung
+2. Grundsätze der IT
 § 4
-Vorinformation über Informatikprojekte
+Leistungsfähigkeit und Wirtschaftlichkeit
 1
-Die projektverantwortlichen Direktionen und Ämter informieren das Amt
-für Informatik und Organisation (AIO) frühzeitig vor Beginn der Projektar­
-beiten über beabsichtigte Vorhaben. Über Vorhaben, die einen direkten Be­
-zug zum Datenschutz oder zur Datensicherheit aufweisen, ist gleichzeitig
-auch die Datenschutzstelle zu informieren.
+Die IT unterstützt die Behörden bei der Erfüllung ihrer gesetzlichen Auf­
+gaben. Sie wird auf deren Bedürfnisse ausgerichtet und so konzipiert und
+eingesetzt, dass sie die Geschäftsprozesse bestmöglich unterstützt.
 2
-Bei Fachanwendungen und Infrastrukturvorhaben berät das AIO die ver­
-antwortlichen Direktionen und Ämter bezüglich Organisation und Verfah­
-ren der Projektdurchführung.
+Die Kosten werden unter Berücksichtigung von Sicherheit, Wirksamkeit,
+Qualität, Leistungsfähigkeit und Nachhaltigkeit optimiert.
 § 5
-Koordination
+Standardisierung
 1
-Das AIO definiert einheitliche Vorgehensweisen und Architekturen, legt
-standardisierte Hard­ und Softwareprodukte fest und koordiniert gemeinsa­
-me Lösungen für vergleichbare Funktionalitäten. Abweichende Architektu­
-ren bedürfen der Genehmigung des AIO. *
+IT­Anwendungen müssen die Vorgaben betreffend IT­Architektur, ­Stan­
+dards (§ 12) und ­Sicherheit (§ 18) erfüllen. Abgesehen von der Anpassung
+oder Erweiterung von Standardlösungen werden grundsätzlich keine Indivi­
+duallösungen entwickelt.
 2
-Es sorgt dafür, dass identische Daten, die für die Erfüllung verschiedener
-Aufgaben genutzt werden, möglichst zentral gepflegt oder über koordinie­
-rende Schnittstellen in einem gesicherten technischen Umfeld ausgetauscht
-werden. Dabei richten sich die Zugriffsberechtigungen nach dem Daten­
-schutzrecht und den Bestimmungen über das Amtsgeheimnis. *
-3
-Es koordiniert die Zusammenarbeit mit dem Bund, den Kantonen und
-Gemeinden.
+Vor der Entwicklung von Individuallösungen hat eine Marktanalyse zu er­
+folgen. Sollten keine Standardlösungen verfügbar sein, ist die Entwicklung
+auf eindeutige fachspezifische Anforderungen zu beschränken. Die Ent­
+wicklung bedarf einer entsprechenden Ausnahmebewilligung.
 § 6
-Informatikprojektportfolio
+Zentrale Leistungserbringung
 1
-Das AIO erstellt das Informatikprojektportfolio. Es enthält alle Informatik­
-vorhaben, deren Gesamtsumme 50 000 Franken oder mehr beträgt und dient
-als Grundlage für die Budgetierung. *
-
-2
+Die Leistungserbringung erfolgt so zentral wie möglich. Eine dezentrale
+Leistungserbringung erfolgt nur dort, wo dies notwendig ist.
+3
 
 153.53
 2
 
-Das AIO nimmt ein Projekt ins Portfolio auf, wenn dessen Notwendigkeit
-und soweit möglich dessen Wirtschaftlichkeit von der verantwortlichen Di­
-rektion oder vom verantwortlichen Amt hinreichend begründet worden sind.
-Abgelehnte Projekte werden mit einem entsprechenden Vermerk im Portfo­
-lio aufgeführt.
-3
-Das Portfolio wird vom Regierungsrat zusammen mit dem Budget bewil­
-ligt. Änderungen am Portfolio, welche die Gerichte betreffen, bedürfen der
-vorgängigen Absprache mit dem zuständigen Obergericht oder Verwal­
-tungsgericht. *
+Behörden, die aufgrund übergeordneten Rechts, interkantonaler Vereinba­
+rungen oder ihres Leistungsauftrags auf eine spezialisierte IT­Infrastruktur
+angewiesen sind, können die für den Betrieb ihrer Fachanwendungen not­
+wendige IT­Infrastruktur in Ausnahmefällen selber bestimmen und betrei­
+ben, wenn sie die Vorgaben betreffend IT­Architektur, ­Standards und
+­Sicherheit einhalten und die Planung und Beschaffung sowie die Regelung
+des Betriebs in Vereinbarung mit der zentralen IT erfolgt.
+
+3. Organisation
 § 7
-Budgetierung
+Zentrale IT
 1
-Das AIO budgetiert alle standardisierten Hard­ und Softwareprodukte, zu­
-gehörige Dienstleistungen sowie Verbrauchsmaterialien in der Laufenden
-Rechnung.
-2
-Die Direktionen und Ämter budgetieren die nichtstandardisierten Hard­
-und Softwareprodukte, die Hard­ und Software für Fachanwendungen, die
-zugehörigen Dienstleistungen und interne Verrechnungen.
-
-3. Beschaffung
+Das Amt für Informatik und Organisation (AIO; § 25) ist die zentrale Leis­
+tungserbringerin von IT­Dienstleistungen für die kantonale Verwaltung, die
+Justiz, die Datenschutzstelle und die Ombudsstelle.
 § 8
-Beschaffung
+Dezentrale IT
 1
-Die Direktionen und Ämter beschaffen die Software für Fachanwendun­
-gen und die zugehörigen Dienstleistungen wie Einführungsunterstützung,
-Wartung, Betrieb und Support.
-2
-Das AIO beschafft alle Hardware­Produkte, nicht fachanwendungsspezifi­
-sche Software, zugehörige Dienstleistungen sowie Verbrauchsmaterialien.
-3
-Sofern Informatikleistungen nicht vom AIO selbst erbracht werden, richtet
-sich die Beschaffung nach den Vorschriften des Submissionsrechts. Verträ­
-ge sind entsprechend den Mustervorlagen der Schweizerischen Informatik­
-konferenz auszugestalten.
+Die Direktionen, die Staatskanzlei, das Obergericht, das Verwaltungsge­
+richt sowie die Datenschutzstelle und die Ombudsstelle (§ 26) sind verant­
+wortlich für die Unterstützung ihrer Geschäftsprozesse durch IT­Anwen­
+dungen sowie die Ausgestaltung und den Einsatz ihrer Fachanwendungen.
 § 9
-Eigenentwicklung
+IT­Steuerung
 1
-Es werden keine eigenen Softwarelösungen entwickelt. Ausgenommen
-sind Anpassungen von Standardprodukten sowie die Entwicklung von
-Kleinanwendungen. Standardprodukte werden Individuallösungen vorgezo­
-gen.
+Der Regierungsrat, das Obergericht, das Verwaltungsgericht, die Finanzdi­
+rektion und das Informatikboard (§§ 23ff.) sind verantwortlich für die Pla­
+nung, Steuerung und Kontrolle der übergreifenden Aspekte der IT.
 
-3
-
-153.53
-4. Betrieb
+4. Instrumente zur Planung, Steuerung und Kontrolle der IT
 § 10
-Informatik­Basisdienste
+IT­Strategie
 1
-Das AIO sorgt für die Planung, die Realisierung, den Betrieb, den Support
-und die Sicherheit des kantonalen Netzwerks, der Server und Arbeits­
-platzeinrichtungen, der Anlagen der Telefonie inklusive Endgeräte sowie
-amtsübergreifender Fachanwendungen. *
+Die IT­Strategie legt die strategischen IT­Ziele und die zur Erreichung die­
+ser Ziele erforderlichen Massnahmen jeweils für mindestens vier Jahre fest.
 2
-Die Schulen stellen die Basisdienste für die von den Schülerinnen und
-Schülern benutzten Server und Arbeitsplatzeinrichtungen selber sicher. *
-3
-Die Zuger Polizei stellt den Betrieb ihrer Fachanwendungen und spezifi­
-schen Systeme selber sicher. Die Planung und Beschaffung spezifischer
-Fachanwendungen und Systeme erfolgt in Koordination mit dem AIO ge­
-mäss den kantonalen IT­Architekturen und IT­Standards. *
-a) * …
-b) * …
-c) * …
-§ 11
-Informatik­Zusatzdienste
-1
-Das AIO erbringt als zusätzliche Dienstleistungen die Einführungsbeglei­
-tung, den Betrieb und den Support für amtsinterne Fachanwendungen.
-2
-Das AIO kann die projektverantwortlichen Direktionen oder Ämter auf
-elektronische oder schriftliche Anfrage hin ermächtigen, Informatik­Zusatz­
-dienste von Drittlieferanten oder dezentralen Informatikeinheiten zu bezie­
-hen. Eine solche Ermächtigung wird nur dann erteilt, wenn dem AIO
-spezialisiertes Know­how fehlt, Kapazitätsengpässe oder andere wichtige
-Gründe vorliegen und es die Informatiksicherheit erlaubt.
-§ 12
-Leistungsvereinbarungen und Leistungsverrechnung
-1
-Für jeden vom AIO zu erbringenden Informatik­Basis­ oder ­Zusatzdienst
-wird eine interne Leistungsvereinbarung (Service Level Agreement) zwi­
-schen dem Leistungsbezüger und dem Leistungserbringer abgeschlossen.
-2
-Die interne Leistungsverrechnung erfolgt gemäss Leistungsvereinbarung.
-§ 13
-Supportorganisation
-1
-Das AIO ist zuständig für die Supportorganisation. Es stellt den Anwen­
-dersupport über ein zentrales Helpdesk (Rotes Telefon) sicher.
+Sie ist mit der Strategie und den Legislaturzielen des Regierungsrats und
+den Zielen der Justiz abgestimmt und berücksichtigt Änderungen der ge­
+setzlichen Aufgaben, die technologische Entwicklung sowie die Anforde­
+rungen der Behörden.
 
 4
 
 153.53
+§ 11
+IT­Gesamtplanung
+1
+Mit der IT­Gesamtplanung werden in regelmässigen Abständen der aktuel­
+le Einsatz der IT im Hinblick auf die Geschäftsanforderungen überprüft, der
+künftige Einsatz geplant und die benötigten finanziellen und personellen
+Ressourcen ermittelt.
 2
-
-Das AIO kann die Direktionen oder Ämter auf schriftliches Gesuch hin er­
-mächtigen, den Fachanwendungssupport durch einen eigenen Mitarbeiter
-im Teilpensum zu erbringen.
+Die IT­Gesamtplanung leitet sich dem Massnahmenkatalog gemäss IT­
+Strategie, dem IT­Projektportfolio (§ 14), dem Budget und Finanzplan und
+weiteren Planungsinstrumenten ab.
+§ 12
+IT­Architekur und IT­Standards
+1
+Die IT­Architektur bestimmt die Komponenten der IT und deren Zusam­
+menwirken zur Unterstützung der Geschäftsprozesse. Zur Visualisierung
+der IT­Architektur besteht ein Architekturmodell.
+2
+Die IT­Standards orientieren sich an anerkannten nationalen und interna­
+tionalen Standards. Sie legen fest, welche IT­Funktionen, ­Schnittstellen
+und ­Produkte in gleicher Art und Weise auszugestalten bzw. zu verwenden
+sind.
+§ 13
+IT­Vorhaben und ­Projekte
+1
+IT­Vorhaben und ­Projekte werden gemäss der von der zentralen IT vorge­
+gebenen Projektführungsmethodik und den Vorgaben des Kompetenzzen­
+trums Projektmanagement geführt.
+2
+Die zentrale IT ist in der Phase der Projektinitialisierung einzubeziehen.
+Über IT­Vorhaben, bei welchen Personendaten bearbeitet werden, ist
+gleichzeitig die Datenschutzstelle zu informieren.
 3
-Für Hard­ und Softwarelösungen, über die das AIO nicht informiert wor­
-den ist, besteht kein Anspruch auf Support und Gewährleistung der Lauffä­
-higkeit.
-
-5. Controlling
+Die Projektleitung hat bei allen IT­Vorhaben und ­Projekten, die im IT­
+Projektportfolio (§ 14) aufgeführt sind, durch eine zertifizierte Projektlei­
+tung zu erfolgen. Ausnahmen bedürfen einer Ausnahmebewilligung.
 § 14
-Inventar und Vertragsverwaltung
+IT­Projektportfolio
 1
-Das AIO führt das Inventar über die Hardware und Software sowie die In­
-formatikverträge.
-2
-Die Direktionen, Ämter und Fachanwendungsverantwortlichen stellen
-dem AIO eine Kopie aller in ihrem Bereich abgeschlossenen Informatikver­
-träge zu.
-§ 15
-Strategisches und operatives Controlling
-1
-Das AIO nimmt das strategische und operative Controlling wahr.
-2
-Unter das strategische Controlling fallen die Kontrolle der Effizienz und
-zweckmässigen Nutzung der sich im Einsatz befindlichen Systeme sowie
-die Kontrolle der Notwendigkeit, Wirtschaftlichkeit und Sicherheit der
-Projekte im Informatikprojektportfolio.
-3
-Das operative Controlling umfasst die Überprüfung der Informatikaufwän­
-de in der Laufenden Rechnung und die Kontrolle der zweckbestimmten
-Mittelverwendung.
-§ 16
-Projekt­Controlling
-1
-Die Projektleitung stellt das Projekt­Controlling gemäss Vorgaben des
-AIO sicher. Es umfasst insbesondere die Termin­, Kosten­, Sicherheits­ und
-Qualitätskontrolle.
-2
-Die Projektleitung erstattet dem AIO vierteljährlich Bericht. Projekte sind
-mit einem Schlussbericht zu Handen der verantwortlichen Direktion oder
-des verantwortlichen Amts abzuschliessen.
-3
-Bei Projekten mit einem Investitionsvolumen von mehr als Fr. 500 000.–
-nimmt der Regierungsrat vom Schlussbericht Kenntnis. Bei entsprechenden
-Projekten der Gerichte erfolgt die Kenntnisnahme durch das zuständige
-Obergericht oder Verwaltungsgericht.
+Das IT­Projektportfolio enthält alle IT­Vorhaben und ­Projekte, deren Ge­
+samtkosten mindestens 50 000 Franken betragen, und dient als Grundlage
+für die Budgetierung.
+
 5
 
 153.53
-§ 16a *
-Sicherheits­Controlling
-1
-Die für die Fachanwendungen verantwortlichen Gerichte, Direktionen und
-Ämter lassen die Betriebssicherheit der Fachanwendungen durch das AIO
-überprüfen. Das AIO legt den Prüfungsinhalt und die Prüfungsperiodizität
-in Absprache mit den Fachanwendungsverantwortlichen fest. Das AIO kann
-für das Sicherheits­Controlling externe Spezialisten beiziehen.
-
-6. Zuständigkeiten
-§ 17
-Finanzdirektion
-1
-Die Finanzdirektion erlässt Weisungen zur Informatik.
-§ 18
-Direktionen und Ämter
-1
-Die Direktionen bezeichnen je eine Informatikkoordinatorin oder einen In­
-formatikkoordinatoren.
 2
-Die Direktionen und Ämter
-a) sind Eigner amtsinterner Fachanwendungen und für den sicheren Um­
-gang mit den bearbeiteten Daten verantwortlich;
-b) bezeichnen für jede amtsinterne Fachanwendung eine Fachanwen­
-dungsverantwortliche oder einen Fachanwendungsverantwortlichen.
-§ 19
-Amt für Informatik und Organisation
+
+Vor der Aufnahme ins IT­Projektportfolio werden die einzelnen IT­Vorha­
+ben anhand eines vorgegebenen Rasters bewertet. Anlässlich des Entscheids
+über die Aufnahme ins IT­Projektportfolio wird die Bewertung überprüft
+und wo nötig angepasst. Im Budgetprozess werden die im IT­Projektportfo­
+lio aufgeführten IT­Vorhaben und ­Projekte entsprechend ihrer Bewertung
+und nach Massgabe der zur Verfügung stehenden Mittel priorisiert.
+3
+Bei IT­Vorhaben und ­Projekten des Obergerichts, des Verwaltungsge­
+richts, der Datenschutzstelle und der Ombudsstelle erfolgen die Änderung
+der Bewertung und die Priorisierung in Absprache mit der betroffenen Be­
+hörde.
+§ 15
+Projektreporting und Projektcontrolling
 1
-Das Amt für Informatik und Organisation
-a) setzt die Informatikstrategie um und vollzieht diese Verordnung;
-b) definiert Informatik­Basis­ und ­Zusatzdienste;
-c) legt in Absprache mit den betroffenen Ämtern die Eignerschaft für
-amtsübergreifende Fachanwendungen fest;
-d) erarbeitet in Absprache mit der Datenschutzstelle die notwendigen
-konzeptionellen Massnahmen zur Gewährleistung der Informatiksi­
-cherheit und des Schutzes von Personendaten.
-§ 20
-Datenschutzstelle
+Das Projektreporting wird monatlich von der Projektleitung mittels
+Projektstatusbericht zu Handen der Auftraggeberin bzw. des Auftraggebers
+und der zentralen IT sichergestellt.
+2
+Das Projektcontrolling erfolgt auf Basis der Projektreportings. Bei rele­
+vanten Abweichungen in den Bereichen Termine, Kosten, Ressourcen, Risi­
+ken oder Ergebnisse kann der Projektcontrollingbericht mit Empfehlungen
+zu Handen der Auftraggeberin bzw. des Auftraggebers verbunden werden.
+3
+Spätestens zwei Jahre nach Projektabschluss erstellt die Projektleitung
+eine Projektschlussbeurteilung inklusive Projektabrechnung zu Handen der
+zentralen und der für das IT­Projekt verantwortlichen dezentralen IT. Bei
+Projekten der kantonalen Verwaltung mit einem Investitionsvolumen von
+mehr als 500 000 Franken ist die Projektschlussbeurteilung zusammen mit
+dem Revisionsbericht der kantonalen Finanzkontrolle zusätzlich dem Regie­
+rungsrat zur Kenntnisnahme zuzustellen.
+§ 16
+IT­Projektportfoliocontrolling
 1
-Die Datenschutzstelle
-a) erarbeitet zusammen mit dem AIO die generellen Kriterien, die aus
-datenschutz­ und datensicherheitsrechtlichen Gründen bei der Be­
-schaffung und dem Betrieb von Informatikmitteln zu beachten sind;
+Das IT­Projektportfoliocontrolling wird unterjährig auf Basis der
+Projektreportings durchgeführt.
+2
+Der Controllingbericht zum IT­Projektportfolio gibt Auskunft über den
+Status der im IT­Projektportfolio aufgeführten Projekte. Er enthält eine
+Kostenprognose für die laufende Budgetperiode und eine Kostenprognose
+per Fertigstellung der Projekte.
 
 6
 
 153.53
-b)
-c)
+§ 17
+Anwendungsportfolio und ­controlling
+1
+Über sämtliche IT­Anwendungen wird ein Anwendungsportfolio geführt.
+Es enthält die relevanten technischen und betrieblichen Angaben zu den IT­
+Anwendungen inklusive Verantwortlichkeiten und weist die Kosten für die
+Pflege und den Support aus.
+2
+Es dient dem Life Cycle­ und Release­Management, der Kostenkontrolle,
+dem Erkennen von Synergien und der Reduktion der Anzahl IT­Anwendun­
+gen im Anwendungsportfolio.
+3
+Das Anwendungsportfolio wird periodisch einem Controlling unterzogen.
+Der Controllingbericht kann mit Empfehlungen zu Handen der für die IT­
+Anwendung verantwortlichen zentralen bzw. dezentralen IT verbunden wer­
+den.
+§ 18
+IT­Sicherheit
+1
+Der Schutz der IT­Mittel richtet sich nach anerkannten Standards, der
+Schutz der damit bearbeiteten Personendaten nach dem Datenschutzge­
+setz1) und der Datensicherheitsverordnung2).
+2
+Die IT­Mittel sind einer regelmässigen Überprüfung zu unterziehen.
+3
+Audit­ und Controllingberichte zur IT­Sicherheit können mit verbindli­
+chen Auflagen zu Handen der verantwortlichen zentralen bzw. dezentralen
+IT verbunden werden.
+§ 19
+IT­Risikomanagement
+1
+Basis des IT­Risikomanagements bilden die Risikolisten der zentralen und
+dezentralen IT. Diese führen die ermittelten IT­Risiken, deren Bewertung
+und die zugehörigen Massnahmen zur Risikobewältigung auf.
+2
+Der Risikocontrollingbericht beurteilt die relevanten Risiken der zentralen
+und dezentralen IT, schlägt Massnahmen zu deren Bewältigung vor und
+zeigt die Veränderungen gegenüber der Vorperiode auf.
+§ 20
+Business Continuity Management
+1
+Das Business Continuity Management umfasst Richtlinien (Policy), Busi­
+ness Continuity Planning und Krisenmanagement. Das Business Continuity
+Management erfolgt nach anerkannten Standards.
 
-überprüft in Zusammenarbeit mit dem AIO neue Informatikmittel auf
-Risiken bezüglich Datenschutz und Datensicherheit;
-trifft sich periodisch mit Vertretern des AIO zwecks Besprechung da­
-tenschutz­ und datensicherheitsrelevanter Themen.
+1)
+2)
 
-§ 21
-Informatikkoordinatorinnen und ­koordinatoren der Direktionen
-1
-Die Informatikkoordinatorinnen und ­koordinatoren sind die Ansprechper­
-sonen des AIO bei den Direktionen.
-2
-Die Informatikkoordinatorinnen und ­koordinatoren
-a) sind entsprechend ihrer Arbeitsbelastung mit 10–50 Stellenprozenten
-dotiert;
-b) bereiten alle Informatikgeschäfte der Direktion vor;
-c) betreuen das Fachanwendungsportfolio der Direktion;
-d) erarbeiten das Informatikbudget für die Direktionen und Ämter;
-e) vertreten die Direktionen in der Informatikkonferenz;
-f)
-stellen die Einhaltung der Informatikvorgaben in ihren Direktionen si­
-cher.
-§ 22
-Informatikkonferenz
-1
-Unter der Leitung des AIO versammeln sich die Informatikkoordinatorin­
-nen und ­koordinatoren zur Informatikkonferenz.
-2
-Die Informatikkonferenz
-a) nimmt Stellung zu direktionsübergreifenden Projekten und entspre­
-chenden Anträgen sowie bei der Festlegung von Standards;
-b) dient dem Informationsaustausch zwischen den Informatikkoordinato­
-rinnen und ­koordinatoren sowie dem AIO.
-§ 23
-Fachanwendungsverantwortliche
-1
-Die Fachanwendungsverantwortlichen sind die Ansprechpersonen des
-AIO für eine Fachanwendung.
-2
-Die Fachanwendungsverantwortlichen
-a) stellen den Betrieb der Fachanwendung und die Schulung der Benut­
-zer sicher;
-b) stellen das Vorhandensein eines Betriebshandbuchs für den techni­
-schen Betrieb der Fachanwendung sicher;
-c) veranlassen und überwachen Versionswechsel einer Fachanwendung;
-d) sind im Besitze der Originalsoftware und Originaldokumentation und
-stellen deren Aktualisierung sicher;
+BGS [157.1]]
+BGS [157.12]]
+
 7
 
 153.53
-e)
-
-stellen dem AIO eine Kopie aller im Zusammenhang mit einer
-Fachanwendung abgeschlossenen Verträge zu und sind verantwortlich
-für die Aufbewahrung der Originale.
-
-7. Schlussbestimmung
-§ 24
-Inkrafttreten
+§ 21
+IT­Servicemanagement
 1
-Diese Verordnung tritt am 1. Juli 2004 in Kraft.
+Das IT­Servicemanagement mit Kundenbetreuung, Betrieb der IT­Infra­
+struktur, Betrieb der IT­Anwendungen und Service Desk erfolgt nach aner­
+kannten Standards.
+2
+Der IT­Servicekatalog richtet sich nach den Anforderungen der dezentra­
+len IT und enthält Informationen zu den verfügbaren IT­Services.
+3
+IT­Services werden intern in der Kosten­ und Leistungsrechnung weiter­
+verrechnet, sofern sie mit einem vertretbaren Aufwand verursachergerecht
+zugeordnet werden können.
+§ 22
+Inventar, Vertrags­ und Lizenzmanagement
+1
+Verträge sind entsprechend den Vorlagen und unter Berücksichtigung der
+allgemeinen Geschäftsbedingungen der Schweizerischen Informatikkonfe­
+renz auszugestalten.
+2
+Die IT­Verträge, die IT­Mittel und die Lizenzen werden inventarisiert und
+bewirtschaftet.
+
+5. Zuständigkeiten
+§ 23
+Regierungsrat
+1
+Der Regierungsrat hat folgende Aufgaben und Kompetenzen:
+a) Erlass der IT­Strategie;
+b) Genehmigung der IT­Governance;
+c) Beschlussfassung über das IT­Projektportfolio.
+§ 24
+Finanzdirektion
+1
+Die Finanzdirektion ist verantwortlich für sämtliche Belange der kantona­
+len IT, soweit die Aufgaben nicht durch Gesetz oder Verordnung einer
+anderen Stelle übertragen sind.
+2
+Sie hat folgende Aufgaben und Kompetenzen:
+a) Führung der IT und Genehmigung der IT­Gesamtplanung;
+b) Verabschiedung der IT­Strategie, des IT­Projektportfolios sowie des
+Budgets und Finanzplans der kantonalen Verwaltung zu Handen des
+Regierungsrats;
 
 8
+
+153.53
+c)
+
+d)
+e)
+f)
+
+Erlass von Weisungen zur IT. Soweit Weisungen zur IT die Justiz, die
+Datenschutzstelle oder die Ombudsstelle betreffen, erfolgt deren Erar­
+beitung und Erlass in Absprache mit dem Obergericht, dem Verwal­
+tungsgericht, der Datenschutzstelle und der Ombudsstelle.
+Genehmigung von IT­Programmaufträgen und Steuerung übergreifen­
+der IT­Programme;
+Genehmigung der IT­Architektur, des IT­Architekturmodells und der
+IT­Standards;
+Kommunikationshoheit im gesamten IT­Bereich der kantonalen Ver­
+waltung;
+
+§ 25
+AIO
+1
+Das AIO ist verantwortlich für die zentrale IT. Diese Verantwortung um­
+fasst:
+a) die Ausgestaltung und den Einsatz der IT­Infrastruktur unter Berück­
+sichtigung zeitgemässer Arbeitsformen;
+b) die Prozess­ und Anwendungsverantwortung für die Basis­, Standard­
+und AIO­eigenen Fachanwendungen sowie die zugewiesenen
+Kantonsanwendungen;
+c) die technische Verantwortung für alle IT­Anwendungen;
+d) die Planung und Umsetzung der Datenlogistik;
+e) die Ausgestaltung des Kompetenzzentrums Projektmanagement und
+des Kompetenzzentrums IT­Beschaffungen.
+2
+Das AIO hat folgende Aufgaben und Kompetenzen:
+a) Erarbeitung, Umsetzung und Überprüfung der IT­Strategie;
+b) Erstellung der IT­Gesamtplanung;
+c) Erstellung des Budgets und Finanzplans für IT­Vorhaben und IT­
+Projekte;
+d) Erstellung des Budgets und Finanzplans für den Betrieb und die War­
+tung der IT­Infrastruktur sowie den Betrieb und die Pflege der Basis­,
+Querschnitts­ und eigenen Fachanwendungen;
+e) Erarbeitung einer Liste der geschäftskritischen IT­Anwendungen zu
+Handen des Informatikboards;
+f)
+Sicherstellung des Business Continuity Managements für die IT­Infra­
+struktur, die Basis­, Standard­ und eigenen Fachanwendungen sowie
+die Datenlogistik;
+g) Ausgestaltung der Rollen für die Bereiche IT­Controlling, ­Architek­
+tur und ­Sicherheit;
+
+9
+
+153.53
+h)
+i)
+j)
+k)
+l)
+m)
+n)
+o)
+
+p)
+q)
+r)
+s)
+t)
+u)
+v)
+w)
+x)
+y)
+z)
+
+10
+
+Regelmässige Überprüfung und Sicherstellung der IT­Sicherheit für
+die IT­Infrastruktur, Basis­ und Querschnittsanwendungen, eigene
+Fachanwendungen und zugewiesene Kantonsanwendungen;
+Überprüfung der IT­Sicherheit inklusive Beantragung von Audits;
+Umsetzung der IT­Architektur, der IT­Standards und der IT­Sicherheit
+sowie Prüfung deren Einhaltung in IT­Projekten und IT­Anwendun­
+gen;
+Erfassung und Bewertung von IT­Risiken sowie Definition und Um­
+setzung von Massnahmen zur Risikobewältigung;
+Führung und Bewirtschaftung des IT­Projektportfolios und des An­
+wendungsportfolios;
+Überprüfung der Bewertung von IT­Vorhaben, welche ins IT­Projekt­
+portfolio aufgenommen werden sollen;
+Priorisierung von IT­Vorhaben und IT­Projekten im IT­Projektportfo­
+lio;
+Planung und Durchführung von IT­Vorhaben und IT­Projekten im Be­
+reich IT­Infrastruktur, Basisanwendungen, eigene Fachanwendungen,
+Standardanwendungen und zugewiesene Kantonsanwendungen inklu­
+sive Submissions­ und Vertragswesen;
+Stellung mindestens einer IT­Teilprojektleitung bei allen IT­
+Projekten, die im IT­Projektportfolio aufgeführt sind;
+Erarbeitung von Controllingberichten zum Anwendungsportfolio zu­
+sammen mit den Informatikbeauftragten sowie von Controllingberich­
+ten zum IT­Projektportfolio;
+Erarbeitung des Controllingberichts zu den IT­Risiken;
+Unterstützen der dezentralen IT bei der Beschaffung von Fachanwen­
+dungen und zugewiesenen Kantonsanwendungen;
+Führung einer Kontrolle über die erfolgten Projektschlussbeurteilun­
+gen und Projektabrechnungen;
+Erlass von Vorgaben zum Projektreporting und Erarbeitung von
+Projektcontrollingberichten;
+Erarbeitung des IT­Servicekatalogs und Verrechnung erbrachter IT­
+Leistungen;
+Betrieb des IT­Servicemanagements mit Kundenbetreuung, IT­Infra­
+struktur, IT­Anwendungen und zentralem Service Desk;
+Inventarisierung der IT­Verträge, IT­Mittel und Lizenzen;
+Erstellung und Pflege einer zentralen Datenbank für das Vertrags­ und
+Lieferantenmanagement und Unterstützung der dezentralen IT bei der
+Bewirtschaftung der Verträge;
+Entscheid über Ausnahmebewilligungen gemäss den §§ 5 Abs. 2 und
+13 Abs. 3.
+
+153.53
+§ 26
+
+Direktionen, Staatskanzlei, Obergericht, Verwaltungsgericht,
+Datenschutzstelle und Ombudsstelle
+1
+Die Direktionen, die Staatskanzlei, das Obergericht, das Verwaltungsge­
+richt, die Datenschutzstelle und die Ombudsstelle sind verantwortlich für
+die dezentrale IT. Diese Verantwortung umfasst:
+a) die Erstellung von Budget und Finanzplan für die Wartung der eige­
+nen IT­Infrastruktur sowie den Betrieb und die Pflege der eigenen
+Fachanwendungen;
+b) die Planung und Durchführung von IT­Vorhaben und ­Projekten für
+eigene Fachanwendungen, zugewiesene Kantonsanwendungen inklu­
+sive Submissions­ und Vertragswesen;
+c) die Prozess­ und Anwendungsverantwortung für eigene Fachanwen­
+dungen und zugewiesene Kantonsanwendungen;
+d) das IT­Risikomanagement in ihrem Zuständigkeitsbereich;
+e) die regelmässige Überprüfung und Sicherstellung der IT­Sicherheit
+für eigene Fachanwendungen und zugewiesene Kantonsanwendungen.
+§ 27
+Informatikboard
+1
+Das Informatikboard setzt sich zusammen aus:
+a) der Amtsleitung des AIO (Vorsitz) und
+b) den Informatikbeauftragten der Direktionen, der Staatskanzlei sowie
+des Obergerichts und des Verwaltungsgerichts.
+2
+Es hat folgende Aufgaben und Kompetenzen:
+a) Verabschiedung der IT­Strategie, des Budgets und Finanzplans sowie
+des IT­Projektportfolios zu Handen der Finanzdirektion;
+b) Festlegung des Rasters zur Bewertung von IT­Vorhaben;
+c) Entscheid über die Aufnahme von IT­Vorhaben ins IT­Projektportfo­
+lio und deren Bewertung;
+d) Entscheid über die Priorisierung der im IT­Projektportfolio aufgeführ­
+ten IT­Vorhaben und ­Projekte;
+e) Initialisierung übergreifender IT­Projekte;
+f)
+Delegation einer Vertretung in den Projektausschuss übergreifender
+IT­Projekte;
+g) Verabschiedung der Liste der geschäftskritischen IT­Anwendungen;
+h) Verabschiedung der IT­Architektur, des IT­Architekturmodells und
+der IT­Standards zu Handen der Finanzdirektion;
+i)
+Genehmigung von Controllingberichten zum IT­Projekt­ und Anwen­
+dungsportfolio, zur IT­Sicherheit und zu den IT­Risiken;
+j)
+Genehmigung von IT­Sicherheitsstandards;
+11
+
+153.53
+k)
+
+Aufnahme einer IT­Anwendung in den Katalog der Kantonsanwen­
+dungen und Zuweisung der Prozess­ und Anwendungsverantwortung.
+3
+Es fasst seine Beschlüsse mit einfachem Mehr der anwesenden Mitglieder.
+Bei Stimmengleichheit entscheidet die bzw. der Vorsitzende.
+§ 28
+Architekturboard
+1
+Das Architekturboard setzt sich zusammen aus:
+a) der IT­Architektin bzw. dem IT­Architekten des AIO (Vorsitz),
+b) den Abteilungsleitungen Projekte, Operation sowie Services des AIO,
+c) einer Vertretung der GIS­Kommission,
+d) der beauftragten Person für E­Government,
+e) einer Vertretung des Staatsarchivs,
+f)
+einer Vertretung des Dienstes Informatik, Communication und Tech­
+nik der Zuger Polizei,
+g) einer IT­Vertretung der kantonalen Schulen,
+h) einer IT­Vertretung der Einwohnergemeinden und
+i)
+einer externen Spezialistin bzw. einem externen Spezialisten (beraten­
+de Stimme).
+2
+Es hat folgende Aufgaben und Kompetenzen:
+a) Erarbeitung der IT­Architektur, des IT­Architekturmodells und der IT­
+Standards;
+b) Initialisierung von Architekturprojekten.
+3
+Es fasst seine Beschlüsse mit einfachem Mehr der anwesenden Mitglieder.
+Bei Stimmengleichheit entscheidet die bzw. der Vorsitzende.
+§ 29
+Security Board
+1
+Das Security Board setzt sich zusammen aus:
+a) der bzw. dem Sicherheitsbeauftragten des AIO (Vorsitz),
+b) der Leitung Operation des AIO,
+c) einer Vertretung des Dienstes Informatik, Communication und Tech­
+nik der Zuger Polizei,
+d) der bzw. dem Datenschutzbeauftragten,
+e) einer Vertretung der kantonalen Schulen und
+f)
+einer Vertretung der Einwohnergemeinden.
+2
+Es hat folgende Aufgaben und Kompetenzen:
+a) Erarbeitung von Weisungen zur Überprüfung der Datensicherheit so­
+wie von Standards zur IT­Sicherheit;
+
+12
+
+153.53
+b)
+
+Initialisierung von Audits, Erarbeitung von Controllingberichten und
+Erteilung verbindlicher Auflagen zur IT­Sicherheit;
+c) Initialisierung von Sicherheitsprojekten;
+d) Festlegung von Massnahmen zur Abwehr von Cyber Angriffen;
+e) Durchführung von Schulungen zur IT­Sicherheit.
+3
+Es fasst seine Beschlüsse mit einfachem Mehr der anwesenden Mitglieder.
+Bei Stimmengleichheit entscheidet die bzw. der Vorsitzende.
+§ 30
+Project Board
+1
+Das Project Board setzt sich zusammen aus:
+a) der Leitung Projektmanagement des AIO (Vorsitz),
+b) der Leitung Operation des AIO,
+c) Projektleitenden von im IT­Projektportfolio aufgeführten IT­Projekten
+und
+d) der IT­Projektcontrollerin bzw. dem IT­Projektcontroller des AIO (be­
+ratende Stimme).
+2
+Es hat folgende Aufgaben und Kompetenzen:
+a) Sammlung und Bewertung von Ideen für IT­Vorhaben und ­Projekte
+im IT­Projektportfolio;
+b) Einforderung von Unterlagen zur Erkennung und Überwachung von
+Abhängigkeiten und/oder Synergien zwischen Projekten;
+c) Vornahme einer Gesamtrisikobeurteilung der laufenden Projekte und
+Abgabe von Empfehlungen zu Handen der Projektleitenden;
+d) Weiterentwicklung der Methoden und Hilfsmittel im Projektmanage­
+ment und Verabschiedung entsprechender Standards zu Handen des
+Kompetenzzentrums Projektmanagement.
+3
+Es fasst seine Beschlüsse mit einfachem Mehr der anwesenden Mitglieder.
+Bei Stimmengleichheit entscheidet die bzw. der Vorsitzende.
+§ 31
+Change Advisory Board
+1
+Das Change Advisory Board setzt sich zusammen aus:
+a) der Change Managerin bzw. dem Change Manager des AIO (Vorsitz),
+b) mindestens einer Abteilungsleitung des AIO,
+c) der bzw. dem Sicherheitsbeauftragten des AIO und
+d) den jeweiligen Change Ownern.
+2
+Es hat folgende Aufgaben und Kompetenzen:
+a) Planung und Koordination von Anpassungen an IT­Mitteln;
+b) Genehmigung, Rückweisung und Verschiebung von Changes.
+13
+
+153.53
+3
+
+Es fasst seine Beschlüsse mit einfachem Mehr der anwesenden Mitglieder.
+Bei Stimmengleichheit entscheidet die bzw. der Vorsitzende.
+§ 32
+Informatikbeauftragte
+1
+Die Informatikbeauftragten der Direktionen, der Staatskanzlei, des Ober­
+gerichts und des Verwaltungsgerichts haben folgende Aufgaben und Kom­
+petenzen:
+a) Umsetzung der IT­Strategie, der IT­Architektur und der IT­Standards;
+b) Koordination von Budget und Finanzplan für IT­Vorhaben und
+­Projekte zu Handen der zentralen IT;
+c) Koordination von Budget und Finanzplan für die Wartung der dezen­
+tralen IT­Infrastruktur sowie den Betrieb und die Pflege der dezentra­
+len Fachanwendungen zu Handen der dezentralen IT;
+d) Koordination und Unterstützung der Planung und Durchführung von
+IT­Vorhaben und ­Projekten für Fachanwendungen und zugewiesene
+Kantonsanwendungen;
+e) Meldung von IT­Vorhaben, welche ins IT­Projektportfolio aufgenom­
+men werden sollen inklusive Bewertungsvorschlag;
+f)
+Erarbeitung von Controllingberichten zum Anwendungsportfolio zu­
+sammen mit der zentralen IT;
+g) Erfassung und Bewertung von IT­Risiken sowie Definition und Um­
+setzung von Massnahmen zur Risikobewältigung;
+h) Mitwirkung im Informatikboard.
+§ 33
+Prozessverantwortliche
+1
+Die Prozessverantwortlichen haben folgende Aufgaben und Kompetenzen:
+a) Sicherstellung der optimalen Unterstützung der Geschäftsprozesse
+durch Fach­ und Kantonsanwendungen;
+b) Sicherstellung der Business Continuity Planung für Fach­ und
+Kantonsanwendungen;
+c) Initiierung von und Mitarbeit bei Anpassungen an Fach­ und Kantons­
+anwendungen;
+d) Festlegung von Verfügbarkeitsanforderungen und von notwendigen
+technischen und organisatorischen Massnahmen zur Gewährleistung
+der IT­Sicherheit.
+
+14
+
+153.53
+§ 34
+Anwendungsverantwortliche
+1
+Die Anwendungsverantwortlichen haben folgende Aufgaben und Kompe­
+tenzen:
+a) Sicherstellung der Betreuung und Pflege für Fach­ und Kantonsan­
+wendungen;
+b) Überwachung des Betriebs und der Pflege von Fach­ und Kantonsan­
+wendungen;
+c) Sicherstellung der optimalen Unterstützung der Geschäftsprozesse
+durch IT­Anwendungen;
+d) Sicherstellung der Weiterentwicklung von IT­Anwendungen;
+e) Mitwirkung bei der Planung und Durchführung von IT­Vorhaben und
+­Projekten in leitender Funktion;
+f)
+Mitwirkung beim Business Continuity Planning und der Erstellung der
+Betriebshandbücher;
+g) Durchführung von Schulungen für IT­Anwendungen;
+h) Umsetzung von IT­Sicherheitsmassnahmen;
+i)
+Zustellung einer Kopie aller abgeschlossenen IT­Verträge an die
+zentrale IT.
+§ 35
+Technisch Verantwortliche
+1
+Die technisch Verantwortlichen haben folgende Aufgaben und Kompeten­
+zen:
+a) Sicherstellung des zuverlässigen und sicheren Betriebs der für die IT­
+Anwendungen erforderlichen IT­Infrastruktur;
+b) Überwachung des Betriebs inklusive Backup;
+c) Ergreifung von Massnahmen gemäss Vorgaben des IT­Servicemana­
+gements;
+d) Integration der IT­Anwendungen in die IT­Infrastruktur inklusive Si­
+cherstellung der Schnittstellen.
+
+6. Übergangs­ und Schlussbestimmungen
+§ 36
+Zentralisierung
+1
+Die von der dezentralen IT erbrachten IT­Leistungen, welche künftig
+zentralisiert werden, sind bis 31. Dezember 2022 an die zentrale IT zu über­
+tragen. Der Regierungsrat regelt die Einzelheiten.
+
+15
+
+153.53
+§ 37
+Dezentrale Leistungserbringung
+1
+Die vor Inkrafttreten dieser Verordnung von der Zuger Polizei beschafften
+polizeispezifischen IT­Mittel können ohne Ausnahmebewilligung der Fi­
+nanzdirektion weiterbetrieben werden.
+
+16
 
 153.53
 
 Änderungstabelle ­ Nach Beschluss
 Beschluss
-29.06.2004
-28.09.2010
-28.09.2010
-28.09.2010
-28.09.2010
-28.09.2010
-28.09.2010
-01.02.2011
-07.06.2016
-07.06.2016
-07.06.2016
-07.06.2016
+13.11.2018
 
 Inkrafttreten
-01.07.2004
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-05.02.2011
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-
-07.06.2016
-
-01.08.2016
-
-07.06.2016
-
-01.08.2016
-
-21.11.2017
-
-01.01.2018
+01.01.2019
 
 Element
 Erlass
-§ 1 Abs. 3
-§ 5 Abs. 1
-§ 5 Abs. 2
-§ 10 Abs. 2
-§ 10 Abs. 3
-§ 16a
-§ 6 Abs. 3
-§ 10 Abs. 1
-§ 10 Abs. 2
-§ 10 Abs. 3
-§ 10 Abs. 3,
-a)
-§ 10 Abs. 3,
-b)
-§ 10 Abs. 3,
-c)
-§ 6 Abs. 1
 
 Änderung
 Erstfassung
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
 
 GS Fundstelle
-GS 28, 137
-GS 30, 597
-GS 30, 597
-GS 30, 597
-GS 30, 597
-GS 30, 597
-GS 30, 597
-GS 31, 47
-GS 2016/020
-GS 2016/020
-GS 2016/020
-GS 2016/020
+GS 2018/039
 
-aufgehoben
-
-GS 2016/020
-
-aufgehoben
-
-GS 2016/020
-
-geändert
-
-GS 2017/072
-
-9
+17
 
 153.53
 
 Änderungstabelle ­ Nach Artikel
 Element
 Erlass
-§ 1 Abs. 3
-§ 5 Abs. 1
-§ 5 Abs. 2
-§ 6 Abs. 1
-§ 6 Abs. 3
-§ 10 Abs. 1
-§ 10 Abs. 2
-§ 10 Abs. 2
-§ 10 Abs. 3
-§ 10 Abs. 3
-§ 10 Abs. 3, a)
-§ 10 Abs. 3, b)
-§ 10 Abs. 3, c)
-§ 16a
 
-10
+18
 
 Beschluss
-29.06.2004
-28.09.2010
-28.09.2010
-28.09.2010
-21.11.2017
-01.02.2011
-07.06.2016
-28.09.2010
-07.06.2016
-28.09.2010
-07.06.2016
-07.06.2016
-07.06.2016
-07.06.2016
-28.09.2010
+13.11.2018
 
 Inkrafttreten
-01.07.2004
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2018
-05.02.2011
-01.08.2016
-01.01.2011
-01.08.2016
-01.01.2011
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.01.2011
+01.01.2019
 
 Änderung
 Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
 
 GS Fundstelle
-GS 28, 137
-GS 30, 597
-GS 30, 597
-GS 30, 597
-GS 2017/072
-GS 31, 47
-GS 2016/020
-GS 30, 597
-GS 2016/020
-GS 30, 597
-GS 2016/020
-GS 2016/020
-GS 2016/020
-GS 2016/020
-GS 30, 597
+GS 2018/039
