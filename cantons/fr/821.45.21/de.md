@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.45.21"
 title: "Verordnung über die Impfung gegen das Humane Papillomavirus"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/30395/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/220303/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6317"
 format: "pdf"
 ---
@@ -12,20 +12,19 @@ format: "pdf"
 821.45.21
 Verordnung über die Impfung gegen das Humane
 Papillomavirus
-vom 08.07.2008 (Fassung in Kraft getreten am 01.01.2018)
+vom 08.07.2008 (Fassung in Kraft getreten am 01.01.2019)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf die Bundesverordnung vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (KLV);
+gestützt auf die Bundesverordnung vom 29. September 1995 über Leistungen
+in der obligatorischen Krankenpflegeversicherung (KLV);
 in Erwägung:
-Nach Artikel 12a Bst. l KLV müssen Impfungen gegen das Humane Papillomavirus (HPV) von der obligatorischen Krankenpflegeversicherung übernommen werden, wenn sie im Rahmen eines kantonalen Impfprogramms
-erfolgen, das Minimalanforderungen erfüllt. Die Direktion für Gesundheit
-und Soziales hat ein kantonales HPV-Impfprogramm aufgestellt.
-Die Rahmenbedingungen für die Beträge, die von der obligatorischen Krankenpflegeversicherung (OKPV) übernommen werden, sind in der Tarifvereinbarung zwischen der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) und santésuisse über die
-HPV-Impfung enthalten.
+Nach Artikel 12a Bst. l KLV müssen Impfungen gegen das Humane Papillomavirus (HPV) von der obligatorischen Krankenpflegeversicherung übernommen werden, wenn sie im Rahmen eines kantonalen Impfprogramms erfolgen, das Minimalanforderungen erfüllt. Die Direktion für Gesundheit und
+Soziales hat ein kantonales HPV-Impfprogramm aufgestellt.
+Die Rahmenbedingungen für die Beträge, die von der obligatorischen Krankenpflegeversicherung (OKPV) übernommen werden, sind in der Tarifvereinbarung zwischen der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) und santésuisse über die HPVImpfung enthalten.
 Der Preis und die Bedingungen für die Impfstoffbeschaffung durch die
-Kantone werden in Rahmenverträgen zwischen der GDK und der Sanofi
-Pasteur MSD AG einerseits und der GlaxoSmithKline AG andererseits sowie in kantonalen Lieferverträgen zwischen dem Kanton Freiburg und der
-Sanofi Pasteur MSD AG einerseits und der GlaxoSmithKline AG anderer seits festgesetzt.
+Kantone werden in Rahmenverträgen zwischen der GDK und der Sanofi Pasteur MSD AG einerseits und der GlaxoSmithKline AG andererseits sowie in
+kantonalen Lieferverträgen zwischen dem Kanton Freiburg und der Sanofi
+Pasteur MSD AG einerseits und der GlaxoSmithKline AG andererseits festgesetzt.
 Auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
@@ -48,11 +47,13 @@ Geltungsbereich
 1
 Das kantonale HPV-Impfprogramm wird gemäss den Empfehlungen des
 Bundesamtes für Gesundheit (BAG) und der Eidgenössischen Kommission
-für Impffragen (EKIF) für Mädchen im Alter von 11 bis 14 Jahren durchge führt. In der Übergangsphase bis 30. Juni 2018 werden auch Mädchen und
-junge Frauen im Alter von 15 bis 26 Jahren geimpft.
+für Impffragen (EKIF) für Mädchen und junge Frauen zwischen dem 11. und
+dem vollendeten 27. Altersjahr durchgeführt.
 1bis
-Das Programm wird auch für Knaben und junge Männer im Alter von 11
-bis 26 Jahren durchgeführt.
+Das Programm richtet sich auch an Knaben und junge Männer zwischen
+dem 11. und dem vollendeten 27. Altersjahr.
+1ter
+Die Übernahme der Kosten für den nonavalenten Impfstoff ist bis 31. Dezember 2022 befristet.
 2
 So weit wie möglich werden die Impfungen im Rahmen der schulischen
 Impfprogramme auf der Orientierungsstufe (OS) durchgeführt. Nur in Ausnahmefällen werden jüngere Mädchen und Knaben vor der OS geimpft. In
@@ -68,20 +69,16 @@ werden.
 Art. 3
 Ärztinnen und Ärzte
 1
-Ärztinnen und Ärzte, die sich am kantonalen HPV-Impfprogramm beteili gen möchten, müssen sich beim Kantonsarztamt melden. Es können
-Fachärztinnen und -ärzte für Pädiatrie, Gynäkologie, Allgemeinmedizin
-oder innere Medizin sowie praktische Ärztinnen und Ärzte zugelassen werden.
+Ärztinnen und Ärzte, die sich am kantonalen HPV-Impfprogramm beteiligen möchten, müssen sich beim Kantonsarztamt melden. Es können Fachärztinnen und -ärzte für Pädiatrie, Gynäkologie, Allgemeinmedizin oder innere
+Medizin sowie praktische Ärztinnen und Ärzte zugelassen werden.
 2
-Das Kantonsarztamt führt das Verzeichnis der Ärztinnen und Ärzte und
-veröffentlicht es in geeigneter Weise, namentlich auf seiner Website.
+Das Kantonsarztamt führt das Verzeichnis der Ärztinnen und Ärzte und veröffentlicht es in geeigneter Weise, namentlich auf seiner Website.
 3
 Die Ärztin oder der Arzt kann die Beteiligung am Impfprogramm auf das
-Ende jeden Monats einstellen; das Ende der Beteiligung muss dem Kantonsarztamt drei Monate im Voraus schriftlich gemeldet werden. Allfällige
-Impfstoffbestände, die im Rahmen des kantonalen Impfprogramms angeschafft worden sind und am Ende der Teilnahme der Ärztin oder des Arztes
-am Programm noch übrig bleiben, werden der Ärztin oder dem Arzt vom
-Impfstofflieferanten zum programmexternen Preis verrechnet und können
-von der Ärztin oder vom Arzt ausserhalb des kantonalen Impfprogramms
-eingesetzt werden.
+Ende jeden Monats einstellen; das Ende der Beteiligung muss dem Kantonsarztamt drei Monate im Voraus schriftlich gemeldet werden. Allfällige Impfstoffbestände, die im Rahmen des kantonalen Impfprogramms angeschafft
+worden sind und am Ende der Teilnahme der Ärztin oder des Arztes am Programm noch übrig bleiben, werden der Ärztin oder dem Arzt vom Impfstofflieferanten zum programmexternen Preis verrechnet und können von der
+Ärztin oder vom Arzt ausserhalb des kantonalen Impfprogramms eingesetzt
+werden.
 
 2
 
@@ -96,25 +93,22 @@ Die Impfstoffe werden von der Ärztin oder dem Arzt direkt bei dem oder
 den vom Kanton zugelassenen Lieferanten bestellt. Hierfür dürfen ausschliesslich die offiziellen Bestellformulare verwendet werden, die das Kantonsarztamt zur Verfügung stellt.
 2
 Bei Bestellungen gemäss den Bedingungen der kantonalen Lieferverträge
-mit den Impfstofflieferanten erfolgt die Lieferung frei Haus. Allfällige
-Mehrkosten, die der Lieferant für kleinere Bestellungen verrechnet (zum
-Beispiel Verwaltungs- oder Lieferkosten für kleine Mengen), gehen zu Lasten der Ärztin oder des Arztes. Diese Kosten zieht das Kantonsarztamt von
-der Bezahlung der Ärztin oder des Arztes ab.
+mit den Impfstofflieferanten erfolgt die Lieferung frei Haus. Allfällige Mehrkosten, die der Lieferant für kleinere Bestellungen verrechnet (zum Beispiel
+Verwaltungs- oder Lieferkosten für kleine Mengen), gehen zu Lasten der
+Ärztin oder des Arztes. Diese Kosten zieht das Kantonsarztamt von der Bezahlung der Ärztin oder des Arztes ab.
 3
-Eine obere Bestellungslimite gibt es nicht. Die Anzahl bestellter Impfstoffe muss aber dem von der Ärztin oder vom Arzt gezählten Bedarf entspre chen.
+Eine obere Bestellungslimite gibt es nicht. Die Anzahl bestellter Impfstoffe
+muss aber dem von der Ärztin oder vom Arzt gezählten Bedarf entsprechen.
 4
-Die von der Ärztin oder vom Arzt bestellten Impfdosen werden vom Liefe ranten direkt dem Kanton in Rechnung gestellt.
+Die von der Ärztin oder vom Arzt bestellten Impfdosen werden vom Lieferanten direkt dem Kanton in Rechnung gestellt.
 5
 Die Ärztin oder der Arzt nennt dem Lieferanten den Ort und das Datum für
 die Lieferung. Beim Empfang der Ware hat sie oder er zu prüfen, ob die gelieferte Ware vollständig und in einwandfreiem Zustand ist. Unregelmässigkeiten müssen dem Impfstofflieferanten umgehend mitgeteilt werden. Die
 Ärztin oder der Arzt ist vom Empfang der Ware an für diese verantwortlich
-und stellt die Kühlkette, die ordnungsgemässe Lagerung und Handhabung
-der Impfstoffe sowie die Kontrolle des Verfallsdatums sicher.
+und stellt die Kühlkette, die ordnungsgemässe Lagerung und Handhabung der
+Impfstoffe sowie die Kontrolle des Verfallsdatums sicher.
 6
-Der Impfstofflieferant garantiert ab dem Zeitpunkt der Lieferung eine
-Haltbarkeit der Impfstoffe von mindestens sechs Monaten. Ist die Haltbarkeit kürzer, so kann die Ärztin oder der Arzt die betreffenden, noch nicht
-verwendeten Dosen während 30 Tagen nach dem Verfallsdatum zu Lasten
-des Impfstofflieferanten umtauschen.
+Der Impfstofflieferant garantiert ab dem Zeitpunkt der Lieferung eine Haltbarkeit der Impfstoffe von mindestens sechs Monaten. Ist die Haltbarkeit kürzer, so kann die Ärztin oder der Arzt die betreffenden, noch nicht verwendeten Dosen während 30 Tagen nach dem Verfallsdatum zu Lasten des Impfstofflieferanten umtauschen.
 7
 Aus Qualitätsgründen nehmen Impfstofflieferanten ordnungsgemäss gelieferte Impfdosen nicht zurück und tauschen diese auch nicht um. Dies gilt jedoch nicht für Fälle nach Absatz 6.
 Art. 5
@@ -133,27 +127,24 @@ Impfung gegen das Humane Papillomavirus – V
 
 821.45.21
 
-3
-
-Die Vergütung deckt sämtliche ärztliche Leistungen in Verbindung mit
-dem HPV-Impfakt. Dazu gehören namentlich die Kontrolle der Gegenindikationen für den Impfstoff durch die Ärztin oder den Arzt sowie die vorgän gige Kontrolle der Impfbüchlein im Hinblick auf die Bestellung der für die
-Impftermine nötigen Impfstoffe und die Eintragung in das Impfbüchlein.
+Die Vergütung deckt sämtliche ärztliche Leistungen in Verbindung mit dem
+HPV-Impfakt. Dazu gehören namentlich die Kontrolle der Gegenindikationen für den Impfstoff durch die Ärztin oder den Arzt sowie die vorgängige
+Kontrolle der Impfbüchlein im Hinblick auf die Bestellung der für die Impftermine nötigen Impfstoffe und die Eintragung in das Impfbüchlein.
 4
 Schulärztinnen und Schulärzte, die an den Informationssitzungen für die
-Schülerinnen und deren Eltern mitwirken, haben Anspruch auf eine
-Pauschalvergütung von 190 Franken je Präsentation (Vorbereitung inbegriffen), unabhängig von der Anzahl Personen, die der Präsentation beiwohnen.
-Die Anzahl Personen, die einer solchen Präsentation beiwohnen, sollte pro
-Schule idealerweise der Anzahl Schülerinnen eines Jahrgangs, mindestens
-aber der Grösse einer Klasse entsprechen.
+Schülerinnen und deren Eltern mitwirken, haben Anspruch auf eine Pauschalvergütung von 190 Franken je Präsentation (Vorbereitung inbegriffen), unabhängig von der Anzahl Personen, die der Präsentation beiwohnen. Die Anzahl Personen, die einer solchen Präsentation beiwohnen, sollte pro Schule
+idealerweise der Anzahl Schülerinnen eines Jahrgangs, mindestens aber der
+Grösse einer Klasse entsprechen.
 5
 Die Ärztin oder der Arzt wird vom Staat aufgrund der ausgefüllten Tabelle
-nach Artikel 6 Abs. 2 bezahlt; das Kantonsarztamt veranlasst die Zahlung
-innert 40 Tagen nach Eingang der Tabelle.
+nach Artikel 6 Abs. 2 bezahlt; das Kantonsarztamt veranlasst die Zahlung innert 40 Tagen nach Eingang der Tabelle.
+3
+
 Art. 6
 Pflichten der Ärztinnen und Ärzte
 1
 Die Impfstoffe sind ausschliesslich für Personen zu verwenden, die gemäss
-Artikel 2 Abs. 1 und 1 bis für das kantonale HPV-Impfprogramm in Frage
+Artikel 2 Abs. 1 und 1bis für das kantonale HPV-Impfprogramm in Frage
 kommen.
 2
 Das Kantonsarztamt kontrolliert systematisch die erfolgten Impfungen. Zu
@@ -184,13 +175,13 @@ Kontrolle
 Bei Unregelmässigkeiten, insbesondere wenn Impfstoffe, die im Rahmen
 des kantonalen Programms bestellt wurden, für nicht in Frage kommende
 Personen verwendet werden, ergreift das Kantonsarztamt die nötigen Massnahmen. Es kann namentlich die betreffende Ärztin oder den betreffenden
-Arzt einstweilig oder endgültig aus dem kantonalen Programm ausschliessen. Die Kosten in Verbindung mit dem Vollzug der Massnahmen gehen zu
-Lasten der betroffenen Ärztin oder des betroffenen Arztes.
+Arzt einstweilig oder endgültig aus dem kantonalen Programm ausschliessen.
+Die Kosten in Verbindung mit dem Vollzug der Massnahmen gehen zu Lasten der betroffenen Ärztin oder des betroffenen Arztes.
 Art. 8
 Durchführung
 1
 Die Direktion für Gesundheit und Soziales wird mit der Durchführung dieser Verordnung betraut. Zu diesem Zweck ist sie befugt, im Namen des
-Kantons Freiburg den Rahmenverträgen zwischen der GDK und den Impf stofflieferanten sowie den kantonalen Lieferverträgen mit den Impfstofflie feranten beizutreten.
+Kantons Freiburg den Rahmenverträgen zwischen der GDK und den Impfstofflieferanten sowie den kantonalen Lieferverträgen mit den Impfstofflieferanten beizutreten.
 Art. 9
 Inkrafttreten
 1
@@ -201,7 +192,6 @@ Diese Verordnung wird rückwirkend auf den 1. Juli 2008 in Kraft gesetzt.
 821.45.21
 
 Impfung gegen das Humane Papillomavirus – V
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 08.07.2008
@@ -221,6 +211,9 @@ Beschluss
 30.05.2016
 30.05.2016
 22.08.2017
+18.12.2018
+18.12.2018
+18.12.2018
 
 Berührtes Element
 Erlass
@@ -240,6 +233,9 @@ Erlasstitel
 Art. 2
 Art. 6
 Art. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 1bis
+Art. 2 Abs. 1ter
 
 Änderungstyp
 Grunderlass
@@ -259,6 +255,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
 
 Inkrafttreten
 01.07.2008
@@ -278,6 +277,9 @@ Inkrafttreten
 01.07.2016
 01.07.2016
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
 
 Quelle (ASF seit 2002)
 2008_082
@@ -297,6 +299,9 @@ Quelle (ASF seit 2002)
 2016_078
 2016_078
 2017_071
+2018_128
+2018_128
+2018_128
 
 Inkrafttreten
 01.07.2008
@@ -306,6 +311,9 @@ Inkrafttreten
 01.09.2012
 01.07.2016
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
 01.07.2010
 01.07.2009
 01.07.2010
@@ -325,6 +333,9 @@ Quelle (ASF seit 2002)
 2012_067
 2016_078
 2017_071
+2018_128
+2018_128
+2018_128
 2010_081
 2009_078
 2010_081
@@ -345,6 +356,9 @@ Art. 2
 Art. 2
 Art. 2
 Art. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 1bis
+Art. 2 Abs. 1ter
 Art. 3
 Art. 4
 Art. 4
@@ -366,6 +380,9 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -383,6 +400,9 @@ Beschluss
 21.08.2012
 30.05.2016
 22.08.2017
+18.12.2018
+18.12.2018
+18.12.2018
 06.07.2010
 30.06.2009
 06.07.2010
