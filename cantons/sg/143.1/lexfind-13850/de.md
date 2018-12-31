@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.1"
 title: "Personalgesetz"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/70194/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/238243/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13850"
 format: "pdf"
 ---
@@ -14,10 +14,11 @@ Gesetzessammlung des Kantons St.Gallen
 143.1
 
 Personalgesetz
-vom 25. Januar 2011 (Stand 1. Juni 2017)
+vom 25. Januar 2011 (Stand 1. Januar 2019)
 
 Der Kantonsrat des Kantons St.Gallen
-hat von der Botschaft der Regierung vom 27. April 20101 Kenntnis genommen und
+hat von der Botschaft der Regierung vom 27. April 2010 1 Kenntnis genommen
+und
 erlässt*
 als Gesetz:2
 
@@ -89,7 +90,7 @@ und überprüft es regelmässig.
 
 Art. 5
 
-Sozialpartnerschaf
+Sozialpartnerschaft
 a) Grundsatz
 
 1
@@ -100,14 +101,16 @@ Der Kanton bekennt sich zur Sozialpartnerschaft.
 
 Sozialpartner sind die Regierung und die Verbände des Staatspersonals.
 
-Die Regierung erlässt durch Verordnung ergänzende Bestimmungen über die Organisation der Sozialpartnerschaft.
+Die Regierung erlässt durch Verordnung ergänzende Bestimmungen über die
+Organisation der Sozialpartnerschaft.
 3
 
 Art. 6
 
 b) Information
 
-Die Regierung informiert die Verbände des Staatspersonals frühzeitig und umfassend über Gestaltung und Umsetzung der Personalpolitik sowie über wichtige Personalangelegenheiten.
+Die Regierung informiert die Verbände des Staatspersonals frühzeitig und umfassend über Gestaltung und Umsetzung der Personalpolitik sowie über wichtige
+Personalangelegenheiten.
 1
 
 Sie gibt den Verbänden des Staatspersonals Gelegenheit zur Vernehmlassung
@@ -225,7 +228,8 @@ Art. 14
 
 Rechtsnatur
 
-Das Arbeitsverhältnis ist öffentlich-rechtlich, soweit das Gesetz nichts anderes bestimmt.
+Das Arbeitsverhältnis ist öffentlich-rechtlich, soweit das Gesetz nichts anderes
+bestimmt.
 1
 
 Art. 15
@@ -238,7 +242,8 @@ Das Arbeitsverhältnis wird durch Abschluss des schriftlichen Arbeitsvertrags be
 
 Art. 16
 
-b) bei vom Volk oder Kantonsrat gewählten Mitarbeiterinnen und Mitarbeitern
+b) bei vom Volk oder Kantonsrat gewählten Mitarbeiterinnen und
+Mitarbeitern
 
 Bei vom Volk oder Kantonsrat gewählten Mitarbeiterinnen und Mitarbeitern
 wird das Arbeitsverhältnis durch gültige Wahl und Abschluss des schriftlichen
@@ -390,7 +395,7 @@ b) die fristlose Kündigung.
 2
 
 Im Übrigen werden die Bestimmungen des Schweizerischen Obligationenrechts
-vom 30. März 1911 über den Kündigungsschutz 4 sachgemäss angewendet.
+vom 30. März 1911 über den Kündigungsschutz4 sachgemäss angewendet.
 3
 
 Art. 26
@@ -406,8 +411,7 @@ Art. 27
 
 Abgangsentschädigung
 
-Die Regierung kann eine Abgangsentschädigung von höchstens einem Jahreslohn
-ausrichten.
+Die Regierung kann eine Abgangsentschädigung von höchstens einem Jahreslohn ausrichten.
 1
 
 2
@@ -446,7 +450,7 @@ Art. 29
 
 (3.)
 
-Ausschluss von der Mitgliedschaf im Kantonsrat
+Ausschluss von der Mitgliedschaft im Kantonsrat
 
 Von der Mitgliedschaft im Kantonsrat sind ausgeschlossen:
 a) Mitarbeiterinnen und Mitarbeiter, die der unmittelbaren Weisungsgewalt von
@@ -545,8 +549,7 @@ Art. 35
 
 Anspruch
 
-Mitarbeiterinnen und Mitarbeiter haben nach Massgabe dieses Erlasses Anspruch
-auf:
+Mitarbeiterinnen und Mitarbeiter haben nach Massgabe dieses Erlasses Anspruch auf:
 a) Lohn;
 b) Zulagen;
 c) weitere Entschädigungen.
@@ -608,7 +611,7 @@ a) Geburts- und Kinderzulage
 
 Es werden ausgerichtet:
 a) die Geburtszulage bei Geburt eines Kindes;
-b) die Kinderzulage nach Massgabe der Gesetzgebung über die Kinderzulagen. 5
+b) die Kinderzulage nach Massgabe der Gesetzgebung über die Kinderzulagen.5
 1
 
 Art. 40
@@ -633,8 +636,8 @@ Art. 42
 Lohnnachgenuss
 
 Hinterlassene einer verstorbenen Mitarbeiterin oder eines verstorbenen Mitarbeiters, für deren Unterhalt diese oder dieser ganz oder teilweise aufgekommen ist,
-haben für den Monat, in dem die Mitarbeiterin oder der Mitarbeiter verstorben ist,
-und zwei weitere Monate Anspruch auf Ausrichtung von Lohn und Zulagen.
+haben für den Monat, in dem die Mitarbeiterin oder der Mitarbeiter verstorben
+ist, und zwei weitere Monate Anspruch auf Ausrichtung von Lohn und Zulagen.
 1
 
 Art. 43
@@ -734,7 +737,7 @@ In Vollzug ab 1. Januar 2013.
 143.1
 Art. 50
 
-d) bei Mutterschaf
+d) bei Mutterschaft
 
 Die Lohnfortzahlung bei Mutterschaft dauert sechzehn Wochen. Sie bemisst sich
 nach dem durchschnittlichen Lohn unter Berücksichtigung des Beschäftigungsgrades der neun Monate vor der Geburt.
@@ -781,7 +784,8 @@ Art. 53
 
 Berufliche Vorsorge
 
-Der Kanton versichert die Mitarbeiterinnen und Mitarbeiter gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod.
+Der Kanton versichert die Mitarbeiterinnen und Mitarbeiter gegen die
+wirtschaftlichen Folgen von Alter, Invalidität und Tod.
 1
 
 7
@@ -826,6 +830,12 @@ Die für den Vollzug dieses Erlasses zuständigen Stellen bearbeiten Personendat
 der Mitarbeiterinnen und Mitarbeiter, soweit diese für das Arbeitsverhältnis notwendig und geeignet sind.
 1
 
+Im Auftrag der für den Vollzug dieses Erlasses zuständigen Stellen können Personendaten sowie besonders schützenswerte Personendaten und Persönlichkeitsprofile bearbeitet werden, wenn dies:*
+a) zur Sicherstellung der ordnungsgemässen Aktenführung unentbehrlich ist
+und
+b) durch Personen erfolgt, die mit der Sicherstellung der ordnungsgemässen Aktenführung betraut sind.
+1bis
+
 Sie sind berechtigt, den im Versicherungsverhältnis mit dem Kanton stehenden
 Versicherungsgesellschaften die für die Bearbeitung der Versicherungsfälle notwendigen Personendaten bekannt zu geben.
 2
@@ -836,12 +846,9 @@ b) von Bewerberinnen und Bewerbern
 
 Die Arbeitgeberin oder der Arbeitgeber beschafft Personendaten im Hinblick auf
 die Begründung eines Arbeitsverhältnisses, soweit diese für die Beurteilung der
-Eignung, der Leistung und des Verhaltens für das Arbeitsverhältnis notwendig und
-geeignet sind.
+Eignung, der Leistung und des Verhaltens für das Arbeitsverhältnis notwendig
+und geeignet sind.
 1
-
-Die Personendaten werden nach Möglichkeit bei der betroffenen Person beschafft. Sie werden bei Nichtzustandekommen des Arbeitsverhältnisses zurückgegeben oder vernichtet, wenn die betroffene Person der Aufbewahrung nicht zustimmt.
-2
 
 10
 
@@ -850,6 +857,9 @@ Die Personendaten werden nach Möglichkeit bei der betroffenen Person beschafft.
 SR 832.20.
 
 143.1
+Die Personendaten werden nach Möglichkeit bei der betroffenen Person beschafft. Sie werden bei Nichtzustandekommen des Arbeitsverhältnisses zurückgegeben oder vernichtet, wenn die betroffene Person der Aufbewahrung nicht zustimmt.
+2
+
 Art. 58
 
 Datenschutzgesetz
@@ -891,6 +901,14 @@ b) den von den Verbänden des Staatspersonals bezeichneten Mitarbeiterinnen
 und Mitarbeitern der Staatsverwaltung.
 3
 
+11
+
+sGS 142.1.
+
+15
+
+143.1
+
 V. Pflichten der Mitarbeiterinnen und Mitarbeiter
 1. Arten
 Art. 61
@@ -906,13 +924,6 @@ rechtmässig;
 b) wahrt die Interessen von Arbeitgeberin oder Arbeitgeber.
 1
 
-11
-
-sGS 142.1.
-
-15
-
-143.1
 Art. 62
 
 Meldung von Missständen
@@ -941,12 +952,15 @@ c) Änderungen in den persönlichen Verhältnissen, soweit sie für das Arbeitsv
 
 Art. 64
 
-Nebenbeschäfigungen und öffentliche Ämter
+Nebenbeschäftigungen und öffentliche Ämter
 a) Mitteilungspflicht
 
 Die Mitarbeiterin oder der Mitarbeiter teilt der Arbeitgeberin oder dem Arbeitgeber vorgängig die Ausübung von gegen Entgelt ausgeübten Nebenbeschäftigungen und öffentlichen Ämtern mit.
 1
 
+16
+
+143.1
 Art. 65
 
 b) Verbot und Auflagen
@@ -970,9 +984,6 @@ Die Arbeitgeberin oder der Arbeitgeber kann durch vertrauensärztliche Untersuch
 Arbeitspflicht der Mitarbeiterin oder des Mitarbeiters abklären lassen.
 1
 
-16
-
-143.1
 Die Vertrauensärztin oder der Vertrauensarzt informiert die Arbeitgeberin oder
 den Arbeitgeber über Ausmass und Dauer der Arbeitsunfähigkeit.
 2
@@ -997,8 +1008,17 @@ Die Mitarbeiterin oder der Mitarbeiter darf im Zusammenhang mit der beruflichen 
 
 2
 
-Ausgenommen sind geringfügige, sozial übliche Geschenke und Vorteile. 13
+Ausgenommen sind geringfügige, sozial übliche Geschenke und Vorteile.13
 
+12
+13
+
+sGS 140.2.
+Vgl. Art. 322octies des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
+
+17
+
+143.1
 Art. 69
 
 Streikrecht
@@ -1017,26 +1037,19 @@ Verzicht auf Rechte an Erfindungen und urheberrechtlich geschützten
 Werken
 
 Die Mitarbeiterin oder der Mitarbeiter verzichtet auf die Rechte an Erfindungen
-und an urheberrechtlich geschützten Werken, die sie oder er bei Ausübung der Tätigkeit im Rahmen des Arbeitsverhältnisses schafft. Die Rechte gehören unabhängig von ihrer Schutzfähigkeit dem Kanton.
+und an urheberrechtlich geschützten Werken, die sie oder er bei Ausübung der
+Tätigkeit im Rahmen des Arbeitsverhältnisses schafft. Die Rechte gehören unabhängig von ihrer Schutzfähigkeit dem Kanton.
 1
 
-Der Verzicht erfolgt unabhängig davon, ob Erfindungen und urheberrechtlich geschützte Werke in Erfüllung oder nicht in Erfüllung von Pflichten aus dem
+Der Verzicht erfolgt unabhängig davon, ob Erfindungen und urheberrechtlich
+geschützte Werke in Erfüllung oder nicht in Erfüllung von Pflichten aus dem
 Arbeitsverhältnis entstanden sind.
 2
 
-12
-13
-
-sGS 140.2.
-Vgl. Art. 322octies des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
-
-17
-
-143.1
 Der Kanton richtet für die an ihn übergegangenen Rechte an Erfindungen und
-urheberrechtlich geschützten Werken, die nicht in Erfüllung von Pflichten aus dem
-Arbeitsverhältnis entstanden sind, eine angemessene Vergütung aus, wenn diese
-von erheblicher wirtschaftlicher Bedeutung sind. Art. 332 Abs. 4 des Schweizerischen Obligationenrechts vom 30. März 191114 wird sachgemäss angewendet.
+urheberrechtlich geschützten Werken, die nicht in Erfüllung von Pflichten aus
+dem Arbeitsverhältnis entstanden sind, eine angemessene Vergütung aus, wenn
+diese von erheblicher wirtschaftlicher Bedeutung sind. Art. 332 Abs. 4 des Schweizerischen Obligationenrechts vom 30. März 191114 wird sachgemäss angewendet.
 3
 
 2. Vorgehen bei Pflichtverletzungen
@@ -1060,8 +1073,18 @@ b) Ergänzung
 Die Arbeitgeberin oder der Arbeitgeber kann die Ermahnung oder die Beanstandung ergänzen mit:
 a) Einräumung einer Bewährungsfrist;
 b) Zuweisung von anderen Aufgaben bei gleichem Lohn;
-c) Androhung der Kündigung des Arbeitsverhältnisses.
 1
+
+14
+
+18
+
+SR 220.
+
+143.1
+c)
+
+Androhung der Kündigung des Arbeitsverhältnisses.
 
 Ermahnung und Beanstandung erfolgen schriftlich, wenn sie nach Abs. 1 dieser
 Bestimmung ergänzt werden.
@@ -1076,23 +1099,16 @@ Administrativuntersuchung
 a) Durchführung
 
 Bestehen Anhaltspunkte, dass die Mitarbeiterin oder der Mitarbeiter Pflichten
-aus dem Arbeitsverhältnis verletzt hat, kann zur Klärung des Sachverhalts eine Administrativuntersuchung eingeleitet werden.
+aus dem Arbeitsverhältnis verletzt hat, kann zur Klärung des Sachverhalts eine
+Administrativuntersuchung eingeleitet werden.
 1
 
 Die Mitarbeiterin oder der Mitarbeiter kann die Einleitung einer Administrativuntersuchung gegen sich selbst beantragen.
 2
 
-Mit der Durchführung der Administrativuntersuchung kann eine aussenstehende
-Person beauftragt werden.
+Mit der Durchführung der Administrativuntersuchung kann eine aussenstehende Person beauftragt werden.
 3
 
-14
-
-18
-
-SR 220.
-
-143.1
 Art. 74
 
 b) Zuständigkeit
@@ -1108,6 +1124,10 @@ d) die Anklagekammer gegenüber Staatsanwältinnen und Staatsanwälten, Jugendan
 e) die Arbeitgeberin oder der Arbeitgeber nach Art. 9 dieses Erlasses gegenüber
 den übrigen Mitarbeiterinnen und Mitarbeitern.
 1
+
+19
+
+143.1
 
 VI. Personalrechtliche Massnahmen
 Art. 75
@@ -1139,9 +1159,6 @@ b) Freistellung, wenn:
 c) Kündigung und fristlose Kündigung.
 1
 
-19
-
-143.1
 Art. 77
 
 Stellungnahme
@@ -1171,6 +1188,9 @@ a) hemmen bei Kündigung des Arbeitsverhältnisses den Fristenlauf nicht;
 b) haben bei personalrechtlichen Massnahmen keine aufschiebende Wirkung.
 3
 
+20
+
+143.1
 Art. 79
 
 Personalrechtliche Klage
@@ -1201,9 +1221,6 @@ Der Ausschluss der personalrechtlichen Klage besteht nicht, wenn die Verletzung
 eines verfassungsmässigen Rechts geltend gemacht wird.
 2
 
-20
-
-143.1
 Art. 81
 
 c) Frist
@@ -1225,14 +1242,22 @@ Art. 82
 d) Verfahren und Kosten
 
 Das Verfahren richtet sich sachgemäss nach den Bestimmungen des Gesetzes
-über die Verwaltungsrechtspflege vom 16. Mai 196515 über die öffentlich-rechtliche
-Klage vor der Verwaltungsrekurskommission.*
+über die Verwaltungsrechtspflege vom 16. Mai 196515 über die öffentlich-rechtliche Klage vor der Verwaltungsrekurskommission.*
 1
 
 Es werden keine amtlichen Kosten erhoben. Art. 114 Bst. c der Schweizerischen
 Zivilprozessordnung vom 19. Dezember 200816 wird sachgemäss angewendet.
 2
 
+15
+16
+
+sGS 951.1.
+SR 272.
+
+21
+
+143.1
 Art. 83
 
 Schlichtungsverfahren
@@ -1262,15 +1287,6 @@ Wer wegen Kündigung eine Entschädigung geltend machen will, reicht das
 Schlichtungsbegehren bis spätestens Ende der Kündigungsfrist ein.
 1
 
-15
-16
-
-sGS 951.1.
-SR 272.
-
-21
-
-143.1
 Art. 85
 
 c) Verständigungsverhandlung
@@ -1306,6 +1322,9 @@ Die Schlichtungsstelle in Personalsachen schliesst das Schlichtungsverfahren mit
 der Feststellung ab, dass sich die Vertragsparteien geeinigt haben oder das Schlichtungsverfahren gescheitert ist.
 1
 
+22
+
+143.1
 Sie eröffnet die Feststellung schriftlich:
 a) den Vertragsparteien;
 b) Departement, Staatskanzlei, Gericht oder anderen Justizbehörden, wenn eine
@@ -1318,7 +1337,7 @@ Das Verfahren vor der Schlichtungsstelle in Personalsachen ist kostenlos.
 
 Art. 88
 
-e) ergänzende Vorschrifen
+e) ergänzende Vorschriften
 
 Die Regierung erlässt durch Verordnung ergänzende Vorschriften über:
 a) die Organisation der Schlichtungsstelle in Personalsachen;
@@ -1328,20 +1347,17 @@ b) das Schlichtungsverfahren.
 VIII. Magistratspersonen
 Art. 89
 
+(8.)
+
 Bezeichnung
 
 Magistratspersonen sind:
 a) Regierungsrätinnen und Regierungsräte;
 b) Staatssekretärin oder Staatssekretär;
-1
-
-22
-
-(8.)
-
-143.1
 c) Kantonsrichterinnen und Kantonsrichter;
 d)* hauptamtliche Mitglieder des Verwaltungsgerichtes.
+1
+
 Art. 90
 
 Besoldungsverordnung
@@ -1352,7 +1368,7 @@ Die Regierung erlässt eine Besoldungsverordnung für Magistratspersonen.
 
 2
 
-Die Besoldungsverordnung bedarf der Genehmigung des Kantonsrates. 17
+Die Besoldungsverordnung bedarf der Genehmigung des Kantonsrates.17
 
 Art. 91
 
@@ -1368,8 +1384,19 @@ Im Übrigen wird dieser Erlass auf Magistratspersonen sachgemäss angewendet.
 IX. Schlussbestimmungen
 Art. 92
 
+17
 18
 
+(9.)
+
+18
+
+Vgl. GRB über die Besoldung der Magistratspersonen vom 12. April 1988, sGS 143.21.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+23
+
+143.1
 Art. 93
 
 19
@@ -1398,31 +1425,6 @@ Art. 99
 
 25
 
-17
-18
-19
-20
-21
-22
-23
-24
-25
-
-(9.)
-
-Vgl. GRB über die Besoldung der Magistratspersonen vom 12. April 1988, sGS 143.21.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-
-23
-
-143.1
 Art. 100
 
 26
@@ -1451,31 +1453,13 @@ Art. 106
 
 32
 
-Art. 107
-
-Übergangsbestimmungen
-a) bisherige Dienstverhältnisse
-
-Dienstverhältnisse, die vor Vollzugsbeginn dieses Erlasses mit Verfügung begründet worden sind, werden als Arbeitsverhältnisse nach den Bestimmungen dieses
-Erlasses weitergeführt. Die Verfügung wird durch einen öffentlich-rechtlichen Vertrag ersetzt, wenn sie einer Änderung bedarf.
-1
-
-Art. 108
-
-b) Probezeit
-
-Die bei Vollzugsbeginn dieses Erlasses laufende Probezeit dauert nach bisherigem
-Recht fort.
-1
-
-Art. 109
-
-c) Lohnfortzahlungen
-
-Ist der Anspruch nach Art. 46 Bst. a in Verbindung mit Art. 47 bis 51 dieses Erlasses vor dessen Vollzugsbeginn eingetreten, werden die Lohnfortzahlungen nach
-diesem Erlass berechnet. Die nach bisherigem Recht erbrachten Leistungen werden angerechnet.
-1
-
+19
+20
+21
+22
+23
+24
+25
 26
 27
 28
@@ -1493,8 +1477,39 @@ diesem Erlass berechnet. Die nach bisherigem Recht erbrachten Leistungen werden 
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
 
 143.1
+Art. 107
+
+Übergangsbestimmungen
+a) bisherige Dienstverhältnisse
+
+Dienstverhältnisse, die vor Vollzugsbeginn dieses Erlasses mit Verfügung begründet worden sind, werden als Arbeitsverhältnisse nach den Bestimmungen dieses Erlasses weitergeführt. Die Verfügung wird durch einen öffentlich-rechtlichen
+Vertrag ersetzt, wenn sie einer Änderung bedarf.
+1
+
+Art. 108
+
+b) Probezeit
+
+Die bei Vollzugsbeginn dieses Erlasses laufende Probezeit dauert nach bisherigem Recht fort.
+1
+
+Art. 109
+
+c) Lohnfortzahlungen
+
+Ist der Anspruch nach Art. 46 Bst. a in Verbindung mit Art. 47 bis 51 dieses Erlasses vor dessen Vollzugsbeginn eingetreten, werden die Lohnfortzahlungen nach
+diesem Erlass berechnet. Die nach bisherigem Recht erbrachten Leistungen werden angerechnet.
+1
+
 Art. 110
 
 d) personalrechtliche Massnahmen und Streiterledigung
@@ -1533,6 +1548,7 @@ Erlass
 Ingress
 Art. 10
 Art. 52, Abs. 2
+Art. 56, Abs. 1bis
 Art. 67, Abs. 1
 Art. 74, Abs. 1, a)
 Art. 74, Abs. 1, b)
@@ -1549,6 +1565,7 @@ Grunderlass
 geändert
 geändert
 eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -1565,6 +1582,7 @@ nGS-Fundstelle
 2015-003
 47-44
 2016-039
+2019-003
 2015-003
 2017-032
 2017-032
@@ -1581,6 +1599,7 @@ Erlassdatum
 18.11.2014
 31.01.2012
 04.08.2015
+20.11.2018
 18.11.2014
 31.01.2017
 31.01.2017
@@ -1597,6 +1616,7 @@ Vollzugsbeginn
 18.11.2014
 keine Angabe
 01.06.2016
+01.01.2019
 18.11.2014
 01.06.2017
 01.06.2017
@@ -1623,6 +1643,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 nGS-Fundstelle
 47–31
@@ -1639,6 +1660,7 @@ nGS-Fundstelle
 2017-032
 2017-032
 2017-032
+2019-003
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -1656,6 +1678,7 @@ Erlassdatum
 31.01.2017
 31.01.2017
 31.01.2017
+20.11.2018
 
 26
 
@@ -1674,6 +1697,7 @@ keine Angabe
 01.06.2017
 01.06.2017
 01.06.2017
+01.01.2019
 
 Bestimmung
 Erlass
@@ -1690,3 +1714,4 @@ Art. 82, Abs. 1
 Art. 85, Abs. 1
 Art. 85, Abs. 2
 Art. 89, Abs. 1, d)
+Art. 56, Abs. 1bis
