@@ -3,17 +3,15 @@ jurisdiction: "OW"
 number: "113.212"
 title: "Ausführungsbestimmungen über die Gebühren des Amtes für Arbeit"
 lang: "de"
-version: "2013-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/113.212/versions/234/show_as_json"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/236723/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12971"
-format: "lexwork"
+format: "pdf-tagged"
 ---
 
-113.212
+Ausführungsbestimmungen über die Gebühren des Amtes für Arbeit
 
-Ausführungsbestimmungen<br>über die Gebühren des Amtes für Arbeit
-
-vom 13.11.2012 (Stand 01.01.2013)
+vom 11. Dezember 2018 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -25,24 +23,26 @@ beschliesst:
 
 ###### Art. 1 Gebühren
 
-<sup>1</sup> Unter Vorbehalt der Bestimmungen des Bundes werden bei Vorgabe der arbeitsmarktlichen Prüfung folgende Gebühren erhoben (Beträge in Fr.):
+<sup>1</sup> Für die in Art. 8 GebV-AuG bezeichneten Amtshandlungen sind die bundesrechtlichen Höchstansätze massgebend.
 
-- a. Aufenthalt mit Kontingentserteilung:
-  -  Jahresaufenthalt VZAE und Aufenthaltsbewilligung EG/EFTA
-- b. Kurzaufenthalt
-  -  bis vier Monate EU/EFTA
-  -  ab vier Monaten EU/EFTA
-  -  bis vier Monate VZAE
-  -  ab vier Monaten VZAE
-- c. Dienstleistungserbringung ab vier Monate
-- d. Unterhaltung:
-  -  Musik
-  -  Cabaret
-- e. Übrige Vorentscheide und Stellungnahmen
-- f. Sanktionen:
-  -  Androhung oder Anordnung nach Art. 122 AuG
+<sup>2</sup> Für Verfügungen und Dienstleistungen gemäss Art. 9 GebV-AuG werden die Gebühren innerhalb des folgenden Gebührenrahmens bemessen (Beträge in Fr.):
 
-<sup>2</sup> Die Gebühren sowie allfällige Zuschläge gemäss Art. 2 dieser Ausführungsbestimmungen sind von den Gesuchstellenden zu tragen und dürfen nicht auf die ausländische Person überwälzt werden (vgl. Art. 11 GebV-AuG).
+- a. Jahresaufenthaltsbewilligungen 400.– bis 600.–
+- b. Kurzaufenthaltsbewilligungen 100.– bis 400.–
+- c. selbstständige Erwerbstätigkeit 300.– bis 500.–
+- d. Vorentscheiden 50.– bis 300.–
+- e. Verwarnungen / Androhungen 200.– bis 400.–
+- f. Androhungen von Sanktionen 200.– bis 500.–
+- g. Abweisungen von Gesuchen 200.– bis 400.–
+- h. Widerruf von Bewilligungen 400.– bis 900.–
+- i. Wegweisungsverfügungen 400.– bis 900.–
+- j. Verfügungen betreffend Zwangsmassnahmen 200.– bis 500.–
+- k. Abschreibungsverfügungen 50.– bis 300.–
+- l. schriftliche Auskünfte 50.– bis 300.–
+- m. Bestätigungen 20.– bis 50.–
+- n. übrige Amtshandlungen und Auslagen gemäss Aufwand
+
+<sup>3</sup> Die Gebühren sowie allfällige Zuschläge gemäss Art. 2 dieser Ausführungsbestimmungen sind von den Gesuchstellenden zu tragen und dürfen nicht auf die ausländische Person überwälzt werden (vgl. Art. 11 GebV-AuG).
 
 ###### Art. 2 Zuschläge
 
@@ -53,28 +53,23 @@ beschliesst:
 - a. weniger als fünf Arbeitstage (bei Zuständigkeit Kanton);
 - b. weniger als zehn Arbeitstage (bei Zuständigkeit Bund und Kanton).
 
-###### Art. 3 Aufhebung bisherigen Rechts
+###### Art. 3 Übergangsbestimmung
 
-<sup>1</sup> Die Ausführungsbestimmungen über die Gebühren des Arbeitsamtes vom 4. Juni 2002[^3] werden aufgehoben.
+<sup>1</sup> Für Gesuche, die vor dem Inkrafttreten dieser Ausführungsbestimmungen eingereicht worden sind, gilt das bisherige Recht.
 
-###### Art. 4 Inkrafttreten
+Informationen zum Erlass Ursprüngliche Fundstelle: OGS 2018, 54 Ursprüngliches Inkrafttreten: 1. Januar 2019 Aufgehobener Erlass: AB über die Gebühren des Amtes für Arbeit vom 13. November 2012 (OGS 2012, 61)
 
-<sup>1</sup> Diese Ausführungsbestimmungen treten am 1. Januar 2013 in Kraft.
-
-OGS 2012, 61
-
-# Änderungstabelle - Nach Beschluss
+Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 13.11.2012 | 01.01.2013 | Erlass | Erstfassung | OGS 2012, 61 |
+| 11.12.2018 | 01.01.2019 | Erlass | Erstfassung | OGS 2018, 54 |
 
-# Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 13.11.2012 | 01.01.2013 | Erstfassung | OGS 2012, 61 |
+| Erlass | 11.12.2018 | 01.01.2019 | Erstfassung | OGS 2018, 54 |
 
 [^1]: SR 142.209
 [^2]: GDB 113.21
-[^3]: OGS 2002, 26
