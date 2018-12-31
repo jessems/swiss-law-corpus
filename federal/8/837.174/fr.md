@@ -4,8 +4,8 @@ sr: "837.174"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101"
 title: "Ordonnance du 3 mars 1997 sur la prévoyance professionnelle obligatoire des chômeurs"
 lang: "fr"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20150701-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des chômeurs
 
 837.174
 
-du 3 mars 1997 (Etat le 1er juillet 2015)
+du 3 mars 1997 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 22a, al. 3, de la loi du 25 juin 1982 sur l’assurance-chômage (LACI) 1,
@@ -120,6 +120,17 @@ d’activité à temps partiel8
 
 a.9 du salaire journalier provenant d’une activité intermédiaire ou d’une activité
 à temps partiel; et
+b.
+
+de la perte de gain donnant droit à une indemnité calculée par jour par analogie à l’art. 3, al. 2;
+
+c.
+
+moins le montant de coordination calculé par jour selon l’art. 3, al. 1.
+
+2 Si le salaire journalier provenant d’un gain intermédiaire ou d’une activité à temps
+
+partiel est assuré selon l’art. 2, al. 1, LPP, il faut déduire du salaire coordonné jour-
 
 5
 6
@@ -128,14 +139,6 @@ a.9 du salaire journalier provenant d’une activité intermédiaire ou d’une 
 9
 
 2
-
-b.
-
-de la perte de gain donnant droit à une indemnité calculée par jour par analogie à l’art. 3, al. 2;
-
-c.
-
-moins le montant de coordination calculé par jour selon l’art. 3, al. 1.
 
 Nouvelle teneur de la phrase selon le ch. 3 de l’annexe à l’O du 10 juin 2005, en vigueur
 depuis le 1er janv. 2006 (RO 2005 4279).
@@ -152,9 +155,7 @@ Prévoyance professionnelle obligatoire des chômeurs. O
 
 837.174
 
-2 Si le salaire journalier provenant d’un gain intermédiaire ou d’une activité à temps
-
-partiel est assuré selon l’art. 2, al. 1, LPP, il faut déduire du salaire coordonné journalier selon l’al. 1, le salaire journalier coordonné provenant d’un gain intermédiaire
+nalier selon l’al. 1, le salaire journalier coordonné provenant d’un gain intermédiaire
 ou d’une activité à temps partiel.10
 Art. 6
 
@@ -190,9 +191,11 @@ Art. 8
 
 Fixation du taux de cotisation
 
-1 Pour les risques de décès et d’invalidité, le taux de cotisation se monte à 1,5 % du
+Pour les risques de décès et d’invalidité, le taux de cotisation se monte à 0,25 %
+du salaire journalier coordonné.14
 
-salaire journalier coordonné.14
+1
+
 2 L’institution supplétive contrôle régulièrement si le taux de cotisation couvre les
 
 frais et fait rapport à l’organe de compensation de l’assurance-chômage, au moins
@@ -212,8 +215,8 @@ Nouvelle teneur selon le ch. I de l’O du 19 déc. 2001, en vigueur depuis le 1
 (RO 2002 202).
 Actuellement «art. 2, al. 3, LPP»
 Actuellement «ou 3»
-Nouvelle teneur selon le ch. I de l’O du 27 mai 2015, en vigueur depuis le 1er juil. 2015
-(RO 2015 1663).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4689).
 Nouvelle teneur selon le ch. I de l’O du 15 sept. 1999, en vigueur depuis le 1er janv. 2000
 (RO 1999 2551).
 

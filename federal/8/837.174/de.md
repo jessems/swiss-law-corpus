@@ -4,8 +4,8 @@ sr: "837.174"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101"
 title: "Verordnung vom 3. März 1997 über die obligatorische berufliche Vorsorge von arbeitslosen Personen"
 lang: "de"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20150701-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ von arbeitslosen Personen
 
 837.174
 
-vom 3. März 1997 (Stand am 1. Juli 2015)
+vom 3. März 1997 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 22a Absatz 3 des Arbeitslosenversicherungsgesetzes1 (AVIG)
@@ -182,7 +182,7 @@ BVG12) ausscheiden, ist nur möglich, solange die Versicherten:
 a.
 
 nicht der obligatorischen Versicherung nach Artikel 2 Absatz 1 oder erneut
-Absatz 1bis 13 BVG unterstehen; oder
+Absatz 1bis13 BVG unterstehen; oder
 
 b.
 
@@ -192,9 +192,9 @@ Art. 8
 
 Festsetzung des Beitragssatzes
 
-1 Der Beitragssatz für die Risiken Tod und Invalidität beträgt 1,5 Prozent des koor-
+1 Der Beitragssatz für die Risiken Tod und Invalidität beträgt 0,25 Prozent des
 
-dinierten Tageslohnes.14
+koordinierten Tageslohnes.14
 2 Die Auffangeinrichtung prüft regelmässig, ob der Beitragssatz kostendeckend ist
 
 und erstattet der Ausgleichsstelle der Arbeitslosenversicherung mindestens einmal
@@ -214,8 +214,8 @@ Fassung gemäss Ziff. I der V vom 19. Dez. 2001, in Kraft seit 1. Jan. 2002
 (AS 2002 202).
 Heute: Art. 2 Abs. 3 BVG.
 Heute: erneut Abs. 3.
-Fassung gemäss Ziff. I der V vom 27. Mai 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1663).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4689).
 Fassung gemäss Ziff. I der V vom 15. September 1999, in Kraft seit 1. Jan. 2000
 (AS 1999 2551).
 

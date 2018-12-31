@@ -4,8 +4,8 @@ sr: "837.174"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101"
 title: "Ordinanza del 3 marzo 1997 sulla previdenza professionale obbligatoria dei disoccupati"
 lang: "it"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20150701-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei disoccupati
 
 837.174
 
-del 3 marzo 1997 (Stato 1° luglio 2015)
+del 3 marzo 1997 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 visto l’articolo 22a capoverso 3 della legge del 25 giugno 19821 sull’assicurazione
@@ -193,9 +193,9 @@ Art. 8
 
 Determinazione dell’aliquota di contribuzione
 
-1 Per i rischi di morte e di invalidità, l’aliquota di contribuzione è dell’1,5 per cento
+1 Per i rischi di morte e di invalidità, l’aliquota di contribuzione è pari allo 0,25 per
 
-del salario giornaliero coordinato.14
+cento del salario giornaliero coordinato.14
 2 L’istituto collettore controlla regolarmente se l’aliquota di contribuzione copra le
 
 spese e ne riferisce all’ufficio di compensazione dell’assicurazione contro la disoccupazione almeno una volta all’anno. Se è necessario adeguare l’aliquota di contribuzione in funzione dell’evoluzione del rischio, l’istituto collettore sottopone una
@@ -212,8 +212,8 @@ Nuovo testo giusta il n. I dell’O del 19 dic. 2001, in vigore dal 1° gen. 200
 (RU 2002 202).
 Ora: art. 2 cpv. 3 LPP.
 Ora: cpv. 3.
-Nuovo testo giusta il n. I dell’O del 27 mag. 2015, in vigore dal 1° lug. 2015
-(RU 2015 1663).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4689).
 
 3
 
