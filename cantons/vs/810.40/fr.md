@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "810.40"
 title: "Verordnung über das Walliser Gesundheitsobservatorium"
 lang: "fr"
-version: "2017-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/810.40/versions/2263/show_as_json"
+version: "2019-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/810.40/versions/2492/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19602"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance<br>sur l'Observatoire valaisan de la santé
 
-du 01.10.2014 (état 01.01.2017)
+du 01.10.2014 (état 01.01.2019)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -172,7 +172,7 @@ ordonne:[^1]
 
 ###### Art. 12a \* Autres tâches
 
-<sup>1</sup> Sous réserve de conflits d'intérêt, l'OVS peut conclure avec des tiers ou avec le canton des accords portant sur la fourniture de prestations dans le domaine de la santé publique ou de l'économie de la santé.
+<sup>1</sup> Sous réserve de conflits d'intérêt, l'OVS peut conclure avec des tiers ou avec le canton des accords portant sur la fourniture de prestations dans le domaine de la santé publique ou de l'économie de la santé. Ces accords sont soumis à l’approbation préalable du Service de la santé publique. \*
 
 <sup>2</sup> L'OVS invite, en principe chaque année, les acteurs de la santé publique valaisanne à une journée d'information et d'échange sur ses activités.
 
@@ -202,11 +202,15 @@ ordonne:[^1]
 
 <sup>1</sup> Le département accorde un cautionnement jusqu'à la hauteur de 30 pour cent du budget annuel de l'OVS.
 
-###### Art. 16 Fonds propres
+###### Art. 16 Fonds propres et résultat \*
 
-<sup>1</sup> Les excédents de recettes, hors financement étatique, sont affectés aux fonds propres de l'OVS qui peuvent s'élever au maximum à 20 pour cent du budget annuel de fonctionnement.
+<sup>1</sup> Les excédents de recettes sont affectés aux fonds propres de l'OVS qui peuvent s'élever au maximum à 10 pour cent du budget annuel de fonctionnement. \*
 
-<sup>2</sup> Les fonds propres peuvent être utilisés pour les buts prévus à l'article 3.
+<sup>2</sup> Les prestations fournies en faveur des institutions subventionnées, directement ou indirectement, par les pouvoirs publics valaisans sont, en principe, facturées au prix coutant. Les éventuels excédents de recettes sont portés en déduction des subventions versées par le canton. \*
+
+<sup>3</sup> L'affectation du résultat de l'OVS doit être approuvé au préalable par le département. \*
+
+<sup>4</sup> L'utilisation du résultat reporté de l'OVS est soumise au département dans le cadre du processus budgétaire du canton. \*
 
 ###### Art. 17 Rapports de gestion et comptes annuels
 
@@ -342,6 +346,12 @@ RCV BO/Abl. 39/2014, 41/2014
 | 07.12.2016 | 01.01.2017 | Art. 14 al. 1, g) | modifié | BO/Abl. 51/2016 |
 | 07.12.2016 | 01.01.2017 | Art. 14 al. 2 | abrogé | BO/Abl. 51/2016 |
 | 07.12.2016 | 01.01.2017 | Art. 17 al. 1 | modifié | BO/Abl. 51/2016 |
+| 13.02.2019 | 01.01.2019 | Art. 12a al. 1 | modifié | RO/AGS 2019-016 |
+| 13.02.2019 | 01.01.2019 | Art. 16 | titre modifié | RO/AGS 2019-016 |
+| 13.02.2019 | 01.01.2019 | Art. 16 al. 1 | modifié | RO/AGS 2019-016 |
+| 13.02.2019 | 01.01.2019 | Art. 16 al. 2 | modifié | RO/AGS 2019-016 |
+| 13.02.2019 | 01.01.2019 | Art. 16 al. 3 | introduit | RO/AGS 2019-016 |
+| 13.02.2019 | 01.01.2019 | Art. 16 al. 4 | introduit | RO/AGS 2019-016 |
 
 # Tableau des modifications par disposition
 
@@ -390,6 +400,7 @@ RCV BO/Abl. 39/2014, 41/2014
 | Art. 12 al. 3 | 07.12.2016 | 01.01.2017 | abrogé | BO/Abl. 51/2016 |
 | Art. 12 al. 4 | 07.12.2016 | 01.01.2017 | abrogé | BO/Abl. 51/2016 |
 | Art. 12a | 07.12.2016 | 01.01.2017 | introduit | BO/Abl. 51/2016 |
+| Art. 12a al. 1 | 13.02.2019 | 01.01.2019 | modifié | RO/AGS 2019-016 |
 | Titre 5 | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
 | Art. 13 al. 1 | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
 | Art. 14 al. 1 | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
@@ -398,6 +409,11 @@ RCV BO/Abl. 39/2014, 41/2014
 | Art. 14 al. 1, f) | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
 | Art. 14 al. 1, g) | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
 | Art. 14 al. 2 | 07.12.2016 | 01.01.2017 | abrogé | BO/Abl. 51/2016 |
+| Art. 16 | 13.02.2019 | 01.01.2019 | titre modifié | RO/AGS 2019-016 |
+| Art. 16 al. 1 | 13.02.2019 | 01.01.2019 | modifié | RO/AGS 2019-016 |
+| Art. 16 al. 2 | 13.02.2019 | 01.01.2019 | modifié | RO/AGS 2019-016 |
+| Art. 16 al. 3 | 13.02.2019 | 01.01.2019 | introduit | RO/AGS 2019-016 |
+| Art. 16 al. 4 | 13.02.2019 | 01.01.2019 | introduit | RO/AGS 2019-016 |
 | Art. 17 al. 1 | 07.12.2016 | 01.01.2017 | modifié | BO/Abl. 51/2016 |
 
 [^1]: Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
