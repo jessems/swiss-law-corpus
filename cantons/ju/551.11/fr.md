@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "551.11"
 title: "Ordonnance sur l'organisation de la police cantonale"
 lang: "fr"
-version: "2016-12-01"
-source: "https://www.lexfind.ch/tolv/47268/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/256044/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8880"
 format: "pdf"
 ---
@@ -227,7 +227,7 @@ alarmes et
 entreprises de
 sécurité
 
-Art. 17 La cellule "droit, armes, alarmes et entreprises de sécurité" est
+Art. 17 1 La cellule "droit, armes, alarmes et entreprises de sécurité" est
 responsable de l'application des normes légales en particulier en ce qui
 concerne les procédures et les armes dans les domaines non stratégiques.
 Elle est chargée notamment :
@@ -237,7 +237,12 @@ c) de constituer et gérer les dossiers d'alarmes;
 d) d'appliquer la législation sur les armes et les entreprises de sécurité;
 e) d'appliquer la législation relative aux explosifs et aux engins
 pyrotechniques, avec l'appui technique de la section I de la gendarmerie.
+2 Elle est divisée en deux bureaux :
 
+a) le bureau "droit" est principalement en charge des missions prévues à
+l'alinéa 1, lettres a et b;
+b) le bureau "armes, alarmes et entreprises de sécurité" est principalement
+en charge des missions prévues à l'alinéa 1, lettres c à e. 5)
 Communication
 et prévention
 
@@ -264,16 +269,16 @@ b) de tenir les dossiers personnels des collaborateurs du service;
 c) d'administrer et de planifier la formation des agents;
 d) d'assurer le suivi des aspirants.
 
-Tenue
-
-Art. 20 Les collaborateurs issus de la gendarmerie portent l´uniforme, sauf
-exceptions. Les autres collaborateurs accomplissent leur service en civil.
-
 5
 
 551.11
 
+Tenue
+
+Art. 20 Les collaborateurs issus de la gendarmerie portent l´uniforme, sauf
+exceptions. Les autres collaborateurs accomplissent leur service en civil.
 SECTION 4 : Gendarmerie
+
 Organisation
 
 Art. 21 La gendarmerie est composée des trois sections suivantes :
@@ -317,12 +322,12 @@ Art. 23 Le chef de la gendarmerie, en étroite collaboration avec les trois
 chefs de section, a notamment les attributions suivantes :
 a) il organise et surveille les sections;
 b) il inspecte l'armement, l'équipement et l'habillement des agents;
-c) il veille à ce que les services de permanence et les services de piquet
-requis soient assurés;
 
 6
 
 551.11
+c) il veille à ce que les services de permanence et les services de piquet
+requis soient assurés;
 d) il soumet au commandant toute proposition touchant les questions
 administratives, telles que les préavis concernant l'octroi des congés
 conformément à la législation sur le personnel de l'Etat, les affectations et
@@ -474,15 +479,17 @@ conformément à la législation sur le personnel de l'Etat.
 2 Les grades et les titres ne sont pas liés à la classification salariale. Seule la
 
 fonction exercée fait foi pour leur attribution.
+
+9
+
+551.11
+
 SECTION 2 : Fonctions
 Fonctions
 policières
 
 Art. 37 Les fonctions policières au sein de la police cantonale sont les
 suivantes :
-9
-
-551.11
 a) chef de service (commandant);
 b) officier II (chef de secteur);
 c) officier I (chef de section ou de commissariat);
@@ -492,6 +499,7 @@ f) sous-officiers de gendarmerie ou de police judiciaire I;
 g) agent de gendarmerie;
 h) inspecteur scientifique de police judiciaire;
 i) assistant de sécurité publique.
+
 Fonctions
 administratives
 
@@ -529,6 +537,10 @@ Art. 40 1 Le grade de lieutenant est attribué aux chefs de section.
 un chef de secteur ou peut être obtenu après avoir exercé durant cinq ans la
 fonction de chef de section.
 3 Le grade de capitaine est attribué aux chefs de secteur.
+
+10
+
+551.11
 4 Le grade de major peut être obtenu après avoir exercé durant trois ans la
 
 fonction de chef de secteur.
@@ -537,11 +549,7 @@ police sans
 uniforme
 
 Art. 41 1 Le grade de commissaire est attribué aux chefs de commissariat.
-
-10
-
-551.11
-2 Le grade de commissaire principal et attribué au remplaçant du chef de la
+2 Le grade de commissaire principal est attribué au remplaçant du chef de la
 
 police judiciaire ou peut être obtenu après avoir exercé durant trois ans la
 fonction de commissaire.
@@ -584,16 +592,17 @@ Art. 44 1 Le policier accédant à une fonction de sous-officier I doit débuter
 formation ad hoc (cours de conduite I ou spécialisée) auprès de l´Institut
 suisse de police dans les deux ans suivant sa désignation à la nouvelle
 fonction et obtenir le diplôme décerné.
+
+11
+
+551.11
+
 2
 
 Le policier accédant à une fonction de sous-officier II doit débuter la
 formation ad hoc (cours de conduite II ou spécialisée) auprès de l´Institut
 suisse de police dans les deux ans suivant sa désignation à la nouvelle
 fonction et obtenir le diplôme décerné.
-
-11
-
-551.11
 3 Le policier accédant à une fonction de sous-officier supérieur doit réussir
 
 l´examen professionnel supérieur de policier dans les trois ans suivant sa
@@ -639,15 +648,15 @@ Art. 47 1 Le collaborateur accédant à une fonction de sous-officier II de poli
 judiciaire doit débuter la formation ad hoc (cours de conduite II ou spécialisée)
 auprès de l´Institut suisse de police dans les deux ans suivant sa désignation
 à la nouvelle fonction et obtenir le diplôme décerné.
+
+12
+
+551.11
 2 Le collaborateur accédant à une fonction de sous-officier supérieur de police
 
 judiciaire doit réussir l´examen professionnel supérieur de policier dans les
 trois ans suivant sa désignation à la nouvelle fonction.
 3 Des exceptions demeurent possibles.
-
-12
-
-551.11
 
 Assistants de
 sécurité publique
@@ -694,16 +703,15 @@ l´entrée en vigueur de cette ordonnance restent acquis par les titulaires.
 
 est attachée et selon les règles d´ancienneté décrites dans les articles
 précédents.
+
+13
+
+551.11
 3
 
 Les années d'expérience d'un collaborateur sont prises en considération
 pour l'obtention d'un grade, même si son grade n'existait pas avant l'entrée en
 vigueur de la présente ordonnance.3)
-
-13
-
-551.11
-
 CHAPITRE IV : Dispositions finales
 Abrogation du
 droit antérieur
@@ -729,11 +737,14 @@ Le chancelier : Jean-Christophe Kübler
 3)
 
 4)
+5)
 
 RSJU 551.1
 RSJU 521.1
 Introduit par le ch. I de l'ordonnance du 2 novembre 2016, en vigueur depuis le
 1er décembre 2016
 RSJU 173.111
+Introduit par le ch. I de l'ordonnance du 11 décembre 2018, en vigueur depuis le 1 er janvier
+2019
 
 14
