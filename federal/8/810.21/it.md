@@ -4,8 +4,8 @@ sr: "810.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/279"
 title: "Legge federale dell' 8 ottobre 2004 sul trapianto di organi, tessuti e cellule (Legge sui trapianti)"
 lang: "it"
-version: "2017-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/279/20171115/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-279-20171115-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/279/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-279-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul trapianto di organi, tessuti e cellule
 810.21
 
 (Legge sui trapianti)
-dell’8 ottobre 2004 (Stato 15 novembre 2017)
+dell’8 ottobre 2004 (Stato 1° gennaio 2019)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 119a capoversi 1 e 2 della Costituzione federale1;
@@ -128,8 +128,8 @@ del cordone ombelicale.
 
 2
 
-Abrogata dal n. I della LF del 19 giu. 2015, con effetto dal 1° mag. 2016
-(RU 2016 1163; FF 2013 1969).
+Abrogata dal n. I della LF del 19 giu. 2015, con effetto dal 1° mag. 2016 (RU 2016 1163;
+FF 2013 1969).
 
 810.21
 
@@ -277,8 +277,8 @@ a.
 sono indispensabili per la riuscita di un trapianto di organi, tessuti o cellule;
 e
 
-Introdotto dal n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017
-(RU 2016 1163, 2017 5629; FF 2013 1969).
+Introdotto dal n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163,
+2017 5629; FF 2013 1969).
 Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017
 (RU 2016 1163, 2017 5629; FF 2013 1969).
 
@@ -513,10 +513,10 @@ b.
 il momento in cui l’importo forfettario e il contributo della Confederazione
 sono esigibili.
 
-Introdotto dal n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017
-(RU 2016 1163, 2017 5629; FF 2013 1969).
-Introdotta dal n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017
-(RU 2016 1163, 2017 5629; FF 2013 1969).
+Introdotto dal n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163,
+2017 5629; FF 2013 1969).
+Introdotta dal n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163,
+2017 5629; FF 2013 1969).
 
 7
 
@@ -643,27 +643,28 @@ all’assistenza internazionale in materia di prestazioni;
 c.
 
 i frontalieri di cui all’articolo 25 della legge federale del 16 dicembre 200514
-sugli stranieri che sottostanno in Svizzera all’assicurazione obbligatoria
-delle cure medico-sanitarie avendone fatta domanda essi stessi, nonché i loro
-familiari che sottostanno in Svizzera all’assicurazione obbligatoria delle cure
-medico-sanitarie.15
+sugli stranieri e la loro integrazione15 che sottostanno in Svizzera
+all’assicurazione obbligatoria delle cure medico-sanitarie avendone fatta
+domanda essi stessi, nonché i loro familiari che sottostanno in Svizzera
+all’assicurazione obbligatoria delle cure medico-sanitarie.16
 
 3 Alle persone che non rientrano in nessuno dei gruppi di persone di cui al capo-
 
 verso 2 ma che sono iscritte nella lista d’attesa secondo l’articolo 21 capoverso 1 è
-attribuito un organo disponibile se:16
-a.
+attribuito un organo disponibile se:17
 
 12
 13
 14
 15
 16
+17
 
-il trapianto è urgente dal punto di vista medico e nessuna persona domiciliata in Svizzera si trova nella stessa situazione; o
 RS 0.142.112.681
 RS 0.632.31
 RS 142.20
+Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle
+pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019.
 Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° mag. 2016
 (RU 2016 1163; FF 2013 1969).
 Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° mag. 2016
@@ -672,9 +673,14 @@ Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° mag. 201
 9
 
 810.21
-b.
 
 Medicina e dignità umana
+
+a.
+
+il trapianto è urgente dal punto di vista medico e nessuna persona domiciliata in Svizzera si trova nella stessa situazione; o
+
+b.
 
 il trapianto non è urgente dal punto di vista medico e non può essere reperito
 nessun ricevente domiciliato in Svizzera.
@@ -758,7 +764,7 @@ Lista d’attesa
 1 Nella lista d’attesa sono iscritte le persone di cui all’articolo 17 capoverso 2. Il
 
 Consiglio federale determina quali persone che non adempiono i requisiti di cui
-all’articolo 17 capoverso 2 vi sono parimenti iscritte.17
+all’articolo 17 capoverso 2 vi sono parimenti iscritte.18
 2 I centri di trapianto decidono chi va iscritto nella lista d’attesa e chi deve esserne
 
 cancellato. A tale scopo devono prendere in considerazione unicamente ragioni di
@@ -802,10 +808,10 @@ nazionale di attribuzione.
 3 Il servizio nazionale di attribuzione può concludere accordi di reciprocità sullo
 
 scambio di organi con servizi di attribuzione esteri. Tali accordi richiedono
-l’approvazione dell’UFSP.18
+l’approvazione dell’UFSP.19
 
-17
 18
+19
 
 Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° mag. 2016
 (RU 2016 1163; FF 2013 1969).
@@ -826,7 +832,7 @@ Obbligo di notifica del prelievo
 
 1 Chi effettua prelievi di organi, tessuti o cellule da esseri umani è tenuto a notificar-
 
-lo all’UFSP19.
+lo all’UFSP20.
 2 Il Consiglio federale stabilisce il contenuto della notifica e gli obblighi delle perso-
 
 ne soggette all’obbligo di notifica.
@@ -878,17 +884,13 @@ Obbligo di autorizzazione
 di un’autorizzazione dell’UFSP.
 2 L’autorizzazione è rilasciata se:
 
-19
+a.
+
+20
 
 12
 
-a.
-
 sono soddisfatti i requisiti tecnici e gestionali;
-
-b.20
-
-vi è un adeguato sistema di garanzia della qualità;
 
 Nuova espr. giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017
 (RU 2016 1163, 2017 5629; FF 2013 1969). Di detta mod. é tenuto conto in tutto il presente testo.
@@ -897,6 +899,7 @@ Nuova espr. giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017
 
 L sui trapianti
 
+b.21 vi è un adeguato sistema di garanzia della qualità;
 c.
 
 è assicurata la qualità dei trapianti.
@@ -956,25 +959,24 @@ che gli organi, i tessuti o le cellule siano stati sottoposti a test per rilevar
 di agenti patogeni o di loro indicatori.
 2 Il Consiglio federale stabilisce in particolare:
 
-20
-
 a.
+21
 
 su quali agenti patogeni o loro indicatori deve vertere il test;
-
-b.
-
-quali test possono essere utilizzati;
-
 Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017
 (RU 2016 1163, 2017 5629; FF 2013 1969).
 
 13
 
 810.21
-c.
 
 Medicina e dignità umana
+
+b.
+
+quali test possono essere utilizzati;
+
+c.
 
 in quali casi si possono effettuare trapianti di organi, tessuti o cellule anche
 se il test ha avuto esito reattivo.
@@ -1026,13 +1028,12 @@ mentazione deve essere conservata in modo sicuro o, se non è possibile conserva
 consegnata all’UFSP.
 
 Sezione 8: Sperimentazioni cliniche
-Art. 3621
+Art. 3622
 1 Le sperimentazioni cliniche di trapianti di organi, tessuti o cellule di origine umana
 
 devono essere previamente autorizzate dall’UFSP. Il Consiglio federale può esonerare dall’obbligo di autorizzazione determinate sperimentazioni o prevedere in luogo
 di questo un obbligo di notifica.
-
-21
+22
 
 14
 
@@ -1071,7 +1072,7 @@ che possono compromettere la sicurezza o la salute delle persone che vi partecip
 5 Il Consiglio federale emana le disposizioni di cui ai capoversi 3 e 4 tenendo conto
 
 delle norme internazionali riconosciute.
-6 Alle sperimentazioni cliniche si applica inoltre la legge del 30 settembre 201122
+6 Alle sperimentazioni cliniche si applica inoltre la legge del 30 settembre 201123
 
 sulla ricerca umana.
 
@@ -1110,7 +1111,7 @@ Obbligo di autorizzazione
 umani necessita dell’autorizzazione dell’UFSP.
 2 L’autorizzazione per una sperimentazione clinica è rilasciata se:
 
-22
+23
 
 a.
 
@@ -1327,6 +1328,9 @@ Prescrizioni del Consiglio federale
 1 Il Consiglio federale emana prescrizioni sull’impiego di organi, tessuti e cellule di
 
 origine animale. In particolare, stabilisce:
+
+18
+
 a.
 
 le esigenze relative all’impiego di animali da espianto;
@@ -1371,13 +1375,11 @@ le esigenze relative:
 ai provvedimenti che lo concernono, e
 3. all’informazione delle persone che sono a diretto contatto con il ricevente.
 
-2 Il Consiglio federale può:
-
-18
-
 810.21
 
 L sui trapianti
+
+2 Il Consiglio federale può:
 
 a.
 
@@ -1403,7 +1405,7 @@ Art. 49
 
 di espianti standardizzati sono applicabili per analogia, oltre alle
 disposizioni della presente legge, gli articoli 3, 5–33, 58–67 e 84–90 della legge del
-15 dicembre 200023 sugli agenti terapeutici (LATer).
+15 dicembre 200024 sugli agenti terapeutici (LATer).
 
 2 L’Istituto svizzero per gli agenti terapeutici è pure competente per le ispezioni di
 
@@ -1417,8 +1419,8 @@ LATer.
 zati deve verificare l’idoneità del donatore ai sensi dell’articolo 36 LATer.
 5 L’articolo
 
-86 capoverso 1 lettera d LATer è applicabile anche all’impiego di
-espianti standardizzati di origine umana.
+86 capoverso 1 lettera c LATer è applicabile anche all’impiego di
+espianti standardizzati di origine umana.25
 
 Capitolo 5: Esecuzione
 Sezione 1: Confederazione
@@ -1436,12 +1438,12 @@ Art. 51
 Vigilanza
 
 1 La Confederazione vigila sull’esecuzione della presente legge da parte dei Cantoni.
-2 Essa coordina le misure esecutive dei Cantoni, in quanto sussista un interesse
-
-all’esecuzione uniforme in tutta la Svizzera. A tale scopo può, in particolare:
-23
+24
+25
 
 RS 812.21
+Nuovo testo giusta il n. 3 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° gen. 2019
+(RU 2017 2745, 2018 3575; FF 2013 1).
 
 19
 
@@ -1449,6 +1451,9 @@ RS 812.21
 
 Medicina e dignità umana
 
+2 Essa coordina le misure esecutive dei Cantoni, in quanto sussista un interesse
+
+all’esecuzione uniforme in tutta la Svizzera. A tale scopo può, in particolare:
 a.
 
 obbligare i Cantoni a informarla sulle loro misure esecutive;
@@ -1464,7 +1469,7 @@ Cooperazione internazionale
 La Confederazione prende provvedimenti per facilitare lo scambio di informazioni e
 lo scambio rapido e sicuro di organi, tessuti o cellule e per lottare efficacemente
 contro il commercio di organi.
-Art. 5324
+Art. 5326
 
 Formazione continua del personale medico
 
@@ -1480,8 +1485,8 @@ Delega di compiti esecutivi
 diritto pubblico o privato.
 2 Può delegare in particolare:
 
-a.25 il controllo postoperatorio dello stato di salute dei donatori di organi o di cellule staminali del sangue di cui all’articolo 15c;
-abis.26 l’attribuzione di organi di cui all’articolo 19;
+a.27 il controllo postoperatorio dello stato di salute dei donatori di organi o di cellule staminali del sangue di cui all’articolo 15c;
+abis.28 l’attribuzione di organi di cui all’articolo 19;
 b.
 
 la tenuta del registro delle cellule staminali di cui all’articolo 62;
@@ -1501,6 +1506,12 @@ Valutazione
 della presente legge.
 2 Queste valutazioni vertono in particolare:
 
+26
+27
+28
+
+20
+
 a.
 
 sull’influsso della presente legge sulla situazione, sull’opinione e sul comportamento della popolazione e del personale medico;
@@ -1510,25 +1521,20 @@ b.
 sulla prassi dell’attribuzione di organi, sulla qualità dei trapianti e sulla
 disponibilità di organi, tessuti e cellule per i trapianti.
 
-3 Il Dipartimento federale dell’interno riferisce al Consiglio federale sui risultati
-
-delle valutazioni e gli sottopone una proposta sull’ulteriore procedura.
-24
-25
-26
-
-20
-
 Nuovo testo giusta il n. 29 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in
 vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
 Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017
 (RU 2016 1163, 2017 5629; FF 2013 1969).
-Introdotta dal n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017
-(RU 2016 1163, 2017 5629; FF 2013 1969).
+Introdotta dal n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163,
+2017 5629; FF 2013 1969).
 
 810.21
 
 L sui trapianti
+
+3 Il Dipartimento federale dell’interno riferisce al Consiglio federale sui risultati
+
+delle valutazioni e gli sottopone una proposta sull’ulteriore procedura.
 
 Sezione 2: Cantoni
 Art. 56
@@ -1551,11 +1557,8 @@ a.
 
 vi sia una persona incaricata del coordinamento locale;
 
-b.27
-
-siano svolti i necessari programmi di formazione continua per il personale
+b.29 siano svolti i necessari programmi di formazione continua per il personale
 medico.
-
 3 La persona incaricata del coordinamento locale provvede segnatamente affinché:
 
 a.
@@ -1598,12 +1601,7 @@ l’accertamento di un crimine o di un delitto.
 2 Purché nessun interesse privato preponderante vi si opponga, i dati possono essere
 
 comunicati:
-a.
-
-27
-
-ai servizi federali e cantonali incaricati dell’esecuzione della presente legge
-nonché alle organizzazioni e alle persone di diritto pubblico e privato, qua-
+29
 
 Nuovo testo giusta il n. 29 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in
 vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
@@ -1614,7 +1612,11 @@ vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
 
 Medicina e dignità umana
 
-lora ne necessitino per l’adempimento degli obblighi conferiti loro dalla presente legge;
+a.
+
+ai servizi federali e cantonali incaricati dell’esecuzione della presente legge
+nonché alle organizzazioni e alle persone di diritto pubblico e privato, qualora ne necessitino per l’adempimento degli obblighi conferiti loro dalla presente legge;
+
 b.
 
 alle autorità istruttorie penali, qualora ne necessitino per la denuncia o
@@ -1667,9 +1669,9 @@ Art. 61
 1 L’UFSP e i Cantoni provvedono a informare regolarmente il pubblico in materia di
 
 medicina dei trapianti. A tale scopo collaborano con organizzazioni e con persone di
-diritto pubblico o di diritto privato.28
+diritto pubblico o di diritto privato.30
 
-28
+30
 
 22
 
@@ -1682,7 +1684,7 @@ L sui trapianti
 
 2 L’informazione comprende in particolare:
 
-a.29 l’indicazione di possibilità per esprimere la propria volontà in merito alla
+a.31 l’indicazione di possibilità per esprimere la propria volontà in merito alla
 donazione di organi, tessuti o cellule, ai provvedimenti medici preliminari e
 ai rischi e alle costrizioni ad essi connessi, nonché le conseguenze di tale
 manifestazione di volontà;
@@ -1690,7 +1692,7 @@ b.
 
 la regolamentazione legale e la prassi, segnatamente l’esposizione delle condizioni dei prelievi, delle attribuzioni e dei trapianti di organi, tessuti e cellule in Svizzera;
 
-c.30 l’indicazione del fabbisogno di organi, tessuti o cellule nonché dell’utilità di
+c.32 l’indicazione del fabbisogno di organi, tessuti o cellule nonché dell’utilità di
 una donazione per i pazienti.
 3 Il Consiglio federale può prevedere che la dichiarazione di disponibilità a donare i
 
@@ -1723,13 +1725,13 @@ del registro lo richieda.
 dei dati che la concernono.
 6 Il Consiglio federale stabilisce per quali tipi di cellule staminali è tenuto il registro.
 
-29
-30
+31
+32
 
 Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017
 (RU 2016 1163, 2017 5629; FF 2013 1969).
-Introdotta dal n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017
-(RU 2016 1163, 2017 5629; FF 2013 1969).
+Introdotta dal n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163,
+2017 5629; FF 2013 1969).
 
 23
 
@@ -1843,7 +1845,7 @@ l’adozione e l’esecuzione di provvedimenti.
 autorità federali.
 
 Sezione 8: Protezione giuridica
-Art. 6831
+Art. 6833
 1 Contro le decisioni pronunciate in virtù della presente legge o delle sue disposizio-
 
 ni d’esecuzione è ammissibile il ricorso al Tribunale amministrativo federale.
@@ -1862,13 +1864,13 @@ Delitti
 
 1 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria, sempre-
 
-ché non si tratti di un reato più grave secondo il Codice penale32, chiunque intenzionalmente:33
+ché non si tratti di un reato più grave secondo il Codice penale34, chiunque intenzionalmente:35
 a.
 
-31
-
-32
 33
+
+34
+35
 
 concede o accetta un profitto finanziario o un altro vantaggio per la donazione di organi, tessuti o cellule di origine umana (art. 6 cpv. 1);
 Nuovo testo giusta il n. I 11 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo
@@ -1950,13 +1952,13 @@ donatrice o della coppia interessata (art. 39 e 40).
 
 2 Se l’autore ha agito per mestiere, la pena è una pena detentiva sino a cinque anni o
 
-una pena pecuniaria.34
+una pena pecuniaria.36
 3 Se l’autore ha agito per negligenza, la pena è una pena pecuniaria sino a 180 ali-
 
-quote giornaliere.35
+quote giornaliere.37
 
-34
-35
+36
+37
 
 26
 
@@ -1975,7 +1977,7 @@ Contravvenzioni
 
 1 È punito con una multa fino a 50 000 franchi chiunque intenzionalmente e senza
 
-che vi sia delitto ai sensi dell’articolo 69:36
+che vi sia delitto ai sensi dell’articolo 69:38
 a.
 
 viola le prescrizioni sul prelievo di organi, tessuti e cellule per scopi diversi
@@ -2006,7 +2008,7 @@ non soddisfa gli oneri connessi a un’autorizzazione (art. 25, 27, 38 e 43);
 
 g.
 
-viola il segreto professionale, sempre che non siano applicabili gli articoli 320 o 321 del Codice penale37 (art. 57);
+viola il segreto professionale, sempre che non siano applicabili gli articoli 320 o 321 del Codice penale39 (art. 57);
 
 h.
 
@@ -2022,10 +2024,10 @@ j.
 viola una prescrizione esecutiva la cui inosservanza è dichiarata punibile dal
 Consiglio federale o non si conforma a una decisione che gli è stata notificata sotto la comminatoria della pena prevista dal presente articolo.
 
-1bis Se l’autore ha agito per negligenza, la pena è una multa sino a 20 000 franchi.38
+1bis Se l’autore ha agito per negligenza, la pena è una multa sino a 20 000 franchi.40
 2 Il tentativo e la complicità sono punibili.
-3 Le contravvenzioni e le relative pene si prescrivono in sette anni.39
-4 ...40
+3 Le contravvenzioni e le relative pene si prescrivono in sette anni.41
+4 ...42
 
 Art. 71
 
@@ -2035,23 +2037,23 @@ Competenza e diritto penale amministrativo
 2 Sono applicabili gli articoli 6 e 7 (infrazioni commesse nell’azienda) nonché 15
 
 (falsità in documenti; conseguimento fraudolento di una falsa attestazione) della
-legge federale del 22 marzo 197441 sul diritto penale amministrativo.
-36
-37
+legge federale del 22 marzo 197443 sul diritto penale amministrativo.
 38
 39
 40
 41
+42
+43
 
 Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017
 (RU 2016 1163, 2017 5629; FF 2013 1969).
 RS 311.0
-Introdotto dal n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017
-(RU 2016 1163, 2017 5629; FF 2013 1969).
+Introdotto dal n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017 (RU 2016 1163,
+2017 5629; FF 2013 1969).
 Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 15 nov. 2017
 (RU 2016 1163, 2017 5629; FF 2013 1969).
-Abrogato dal n. I della LF del 19 giu. 2015, con effetto dal 15 nov. 2017
-(RU 2016 1163, 2017 5629; FF 2013 1969).
+Abrogato dal n. I della LF del 19 giu. 2015, con effetto dal 15 nov. 2017 (RU 2016 1163,
+2017 5629; FF 2013 1969).
 RS 313.0
 
 27
@@ -2065,15 +2067,15 @@ Art. 72
 
 Diritto previgente: abrogazione
 
-Il decreto federale del 22 marzo 199642 concernente il controllo del sangue, dei suoi
+Il decreto federale del 22 marzo 199644 concernente il controllo del sangue, dei suoi
 derivati e degli espianti è abrogato.
 Art. 73
 
 Modifica del diritto vigente
 
 Le seguenti leggi federali sono modificate come segue:
-…43
-Art. 7444
+…45
+Art. 7446
 
 Disposizioni transitorie della modifica del 19 giugno 2015
 
@@ -2097,12 +2099,12 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 200745
+Data dell’entrata in vigore: 1° luglio 200747
 
-42
-43
 44
 45
+46
+47
 
 28
 

@@ -4,8 +4,8 @@ sr: "810.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/279"
 title: "Bundesgesetz vom 8. Oktober 2004 über die Transplantation von Organen, Geweben und Zellen (Transplantationsgesetz)"
 lang: "en"
-version: "2017-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/279/20171115/en/pdf-a/fedlex-data-admin-ch-eli-cc-2007-279-20171115-en-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/279/20190101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2007-279-20190101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ provided for information purposes only and has no legal force.
 Federal Act
 on the Transplantation of Organs, Tissues and Cells
 (Transplantation Act)
-of 8 October 2004 (Status as of 15 November 2017)
+of 8 October 2004 (Status as of 1 January 2019)
 
 The Federal Assembly of the Swiss Confederation,
 based on Article 119a paragraphs 1 and 2 of the Federal Constitution1, and having
@@ -34,15 +34,12 @@ Aim
 1 This Act sets out the requirements for the use of organs, tissues or cells for trans-
 
 plantation purposes.
-
 2 It is intended to contribute to the availability of human organs, tissues and cells for
-
 transplantation purposes.
-
 3 It is intended to prevent the improper handling of organs, tissues or cells in the
-
 context of human transplantation medicine, in particular commercial activities
 involving organs, and to protect human dignity, privacy and health.
+
 Art. 2
 
 Scope
@@ -81,16 +78,14 @@ BBl 2002 29
 
 Medicine and Human Dignity
 
-3 Articles 36 and 50 to 71 apply to the handling of organs, tissues or cells for auto-
-
-genic transplantation. The Federal Council may issue regulations on the quality and
+3 Articles 36 and 50 to 71 apply to the handling of organs, tissues or cells for autogenic transplantation. The Federal Council may issue regulations on the quality and
 safety of organs, tissues or cells for autogenic transplantation which are prepared
 prior to transplantation. Articles 4, 7 paragraph 2 letter b, 49 and 63-65 apply to
 transplant products for autogenic transplantation.
-Art. 3
 
 Definitions
 
+Art. 3
 In this Act:
 a.
 
@@ -126,6 +121,7 @@ tion, they may only be stored, transplanted or used to obtain transplant product
 the regulations concerning information and consent contained in Articles 8, 12 letter
 b, 13 paragraph 2 letter f and g, 39 paragraph 2 and 40 paragraph 2 have been complied with.
 2 The regulations concerning information and consent in paragraph 1 also apply to
+
 the handling of blood stems obtained from umbilical cord blood.
 
 Chapter 2
@@ -141,7 +137,6 @@ Non-commercialism of donation
 1 It is prohibited to grant or derive financial gain or any other advantage from a
 
 donation of human organs, tissues or cells.
-
 3
 
 2
@@ -219,15 +214,11 @@ death has been determined.
 2 If no documented consent or refusal by the deceased person is available, the next
 
 of kin must be asked whether they are aware of the person having declared an intention to donate.
-
 3 If the next of kin are not aware of any such declaration, organs, tissues or cells may
-
 be removed if the next of kin give consent. The decision of the next of kin shall be
 guided by what they believe the deceased person would have wanted.
 3bis The request to the next of kin may be made and their consent obtained only once
-
 it has been decided to discontinue life support measures.4
-
 4 If there are no next of kin, or they cannot be contacted, removal is not permitted.
 
 4
@@ -246,20 +237,19 @@ Medicine and Human Dignity
 
 organs, tissues or cells to a trusted person, this person shall be consulted instead of
 the next of kin.
-
 7 Individuals who have reached the age of 16 may declare their intention to donate.
 8 The next of kin shall be defined by the Federal Council.
 
-Art. 9
-
 Criteria for death and determination of death
+
+Art. 9
 
 1 A person is dead if the functions of his or her brain, including the brain stem, have
 
 ceased irreversibly.
 2 The Federal Council shall issue regulations on the determination of death. In
-
 particular, it shall specify:
+
 a.
 
 which clinical signs must be present so that it can be concluded that the
@@ -284,8 +274,8 @@ and the measures meet the requirements of paragraph 3 letters a and b. The decis
 of the next of kin shall be guided by what they believe the deceased person would
 have wanted.
 3 If they are uncertain as to what the donor would have wanted, the next of kin may
-
 consent to measures under paragraph 1 if these:
+
 a.
 
 are essential for the successful transplantation of organs, tissue or cells; and
@@ -297,15 +287,12 @@ any risk or harm to the donor is minimal.
 4 The Federal Council shall specify which measures do not meet the requirements of
 
 paragraph 3 letters a and b. It shall consult interested groups beforehand.
-
 5 The next of kin may consent to measures under paragraph 1 only when it has been
 
 decided to discontinue life support measures.
-
 6 Measures under paragraph 1 are not permitted if the donor is incapable of judge-
 
 ment and there are no next of kin or no next of kin can be contacted.
-
 7 Such measures are also prohibited if they:
 
 5
@@ -350,7 +337,6 @@ b.
 be subject to orders from a medical professional who is involved in such activities.
 
 2 Doctors who remove or transplant organs, tissues or cells and associated medical
-
 personnel must not pressurise individuals who are caring for the dying person or
 who determine death or attempt to influence them in any other way.
 
@@ -385,6 +371,7 @@ Protection of persons incapable of judgement and minors7
 1 Organs, tissues and cells may not be removed from persons who are incapable of
 
 judgement or who are minors.
+
 6
 
 7
@@ -446,10 +433,9 @@ an independent authority has given permission.
 3 A person incapable of judgement must be involved as far as possible in the infor-
 
 mation and consent process.
-
 4 The cantons shall specify the independent authority in accordance with paragraph 2
-
 letter i and shall regulate the process.
+
 Art. 14
 
 Reimbursement of expenses and insurance
@@ -458,7 +444,6 @@ Reimbursement of expenses and insurance
 
 that this person is adequately insured against possible serious consequences of
 removal.
-
 2 The insurer that would be responsible for the costs of treating the recipient's health
 
 condition if no living donation were available shall be responsible for:8
@@ -472,7 +457,6 @@ compensation for loss of earnings and other expenses incurred by the donor
 in connection with removal.
 
 2bis If the insurance contract is terminated for reasons other than a change of insurer,
-
 the insurer responsible prior to termination of the insurance contract remains liable
 for the costs.10
 
@@ -511,10 +495,9 @@ c.
 
 any other expenses for which the donor shall be compensated in accordance
 with paragraph 2 letter b.
+Regulations of the Federal Council
 
 Art. 15
-
-Regulations of the Federal Council
 
 1 The Federal Council shall specify the requirements which information must fulfil
 
@@ -533,11 +516,8 @@ Liability for costs in connection with monitoring health
 
 incurred in connection with monitoring the health of organ or blood stem cell donors.
 2 They shall make a non-recurring flat-rate payment to the living donor aftercare
-
 fund in accordance with Article 15b.
-
 3 The Confederation shall pay the administrative costs of keeping the register unless
-
 these are covered elsewhere. It shall pay annual contributions to the living donor
 aftercare service in accordance with Article 15c based on the costs anticipated in the
 year concerned.
@@ -563,6 +543,14 @@ b.
 
 the costs of laboratory tests;
 
+c.
+
+the cost of the services provided by the living donor aftercare agency;
+
+d.
+
+the life expectancy of the donors;
+
 Inserted by No I of the FA of 19 June 2015, in force since 15 Nov. 2017
 (AS 2016 1163, 2017 5629; BBl 2013 2317).
 
@@ -571,14 +559,6 @@ Inserted by No I of the FA of 19 June 2015, in force since 15 Nov. 2017
 810.21
 
 Medicine and Human Dignity
-
-c.
-
-the cost of the services provided by the living donor aftercare agency;
-
-d.
-
-the life expectancy of the donors;
 
 e.
 
@@ -591,10 +571,9 @@ the returns on investments and administrative costs of the living donor aftercar
 g.
 
 any surplus or shortfall in the fund that has arisen or is anticipated.
+Living donor aftercare fund
 
 Art. 15b
-
-Living donor aftercare fund
 
 1 The joint institution in terms of Article 18 of the Federal Act of 18 March 199412
 
@@ -602,29 +581,23 @@ on Health Insurance shall maintain a living donor aftercare fund, the purpose of
 which is to administer the flat-rate payment made by insurers in terms of Article 15a
 paragraph 2.
 2 The living donor aftercare fund will be financed by the flat-rate payments made by
-
 the insurers in terms of Article 15a paragraph 2. It may also be financed by donations from third parties. The joint institution shall collect the flat-rate payment and
 shall charge interest on late payments. The rate of interest is set in accordance with
 the regulations of the joint institution.
-3 The joint institution shall make an annual disbursement to the living donor after-
-
-care agency in terms of Article 15c based on the anticipated costs of monitoring the
+3 The joint institution shall make an annual disbursement to the living donor aftercare agency in terms of Article 15c based on the anticipated costs of monitoring the
 health of donors.
 4 The fund’s administrative costs are included in the costs of monitoring the health
-
 of the donors. They shall be limited to an amount appropriate for managing the fund
 efficiently.
-Art. 15c
 
 Living donor aftercare agency
+
+Art. 15c
 
 1 The living donor aftercare agency is responsible for monitoring the health of organ
 
 and blood stem cell donors; it shall maintain a register in an appropriate and costeffective manner.
-
-2 It shall use the financial resources exclusively to cover the proven costs of moni-
-
-toring the health of donors. It shall provide the Federal Office of Public Health
+2 It shall use the financial resources exclusively to cover the proven costs of monitoring the health of donors. It shall provide the Federal Office of Public Health
 (FOPH) with annual accounts in respect of the costs.
 
 Section 4
@@ -638,30 +611,28 @@ Scope
 1 This section concerns the allocation of organs which the donor has not donated for
 
 a specific person.
+2 The Federal Council:
+
+a.
 
 12
 
 8
 
+shall specify which organs shall be allocated in accordance with this section;
+
 SR 832.10
 
 Transplantation Act
 
-810.21
-
-2 The Federal Council:
-
-a.
-
-shall specify which organs shall be allocated in accordance with this section;
-
 b.
-
-may also declare this section to be applicable to the allocation of tissues and
-cells.
 
 Art. 17
 
+810.21
+
+may also declare this section to be applicable to the allocation of tissues and
+cells.
 Non-discrimination
 
 1 No-one may be discriminated against with respect to the allocation of organs.
@@ -684,10 +655,9 @@ duration in Switzerland;
 
 c.
 
-cross-border commuters under Article 25 of the Foreign Nationals Act of 16
-December 200515 who at their own request are subject to mandatory health
-insurance in Switzerland, as well as their family members who are required
-to have mandatory health insurance in Switzerland.16
+cross-border commuters under Article 25 of the Foreign Nationals and Integration Act of 16 December 200515 who at their own request are subject to
+mandatory health insurance in Switzerland, as well as their family members
+who are required to have mandatory health insurance in Switzerland.16
 
 3 Persons who do not belong to any of the groups mentioned in paragraph 2 but who
 
@@ -710,6 +680,7 @@ Decisive criteria
 1 The following criteria in particular shall be observed when allocating organs:
 
 a.
+
 13
 14
 15
@@ -717,9 +688,11 @@ a.
 17
 
 the medical urgency of a transplantation;
+
 SR 0.142.112.681
 SR 0.632.31
-SR 142.20
+SR 142.20. The title was amended on 1 Jan. 2019 pursuant to Art. 12 para. 2 of the
+Publications Act of 18 June 2004 (SR 170.512).
 Amended by No I of the Federal Act of 19 June 2015, in force since 1 May 2016
 (AS 2016 1163; BBl 2013 2317).
 Amended by No I of the Federal Act of 19 June 2015, in force since 1 May 2016
@@ -774,7 +747,6 @@ collaborates with allocation organisations in other countries.
 3 The national organ allocation office shall document each decision and retain this
 
 documentation for ten years.
-
 4 The Federal Council shall regulate the allocation procedure.
 
 Art. 20
@@ -794,9 +766,7 @@ The Federal Council shall determine which persons who do not meet the requiremen
 2 The transplant centres shall decide whom to place on or remove from the waiting
 
 list. They may take only medical reasons into account. Article 17 paragraph 1 applies mutatis mutandis.
-
 3 The transplant centres shall communicate their decisions with the necessary data to
-
 the national organ allocation office.
 
 18
@@ -819,23 +789,21 @@ the medical reasons according to paragraph 2;
 b.
 
 the necessary data according to paragraph 3.
+Registration of donors
 
 Art. 22
-
-Registration of donors
 
 1 Hospitals and transplant centres shall inform the national organ allocation office,
 
 sending the necessary data, of all deceased persons who meet the criteria for organ
 removal. The Federal Council shall specify in more detail the necessary data.
-
 2 Doctors, hospitals and transplant centres to whom a person has declared while
-
 alive his or her willingness to donate an organ have a duty to register this person
 with the national organ allocation office.
-Art. 23
 
 International exchange of organs
+
+Art. 23
 
 1 If no recipient can be found for an organ in Switzerland, the national organ alloca-
 
@@ -845,7 +813,9 @@ Article 18 paragraph 2 is reserved.
 2 Offers or organs from other countries may only be accepted by the national organ
 
 allocation office.
-3 The national organ allocation office may conclude agreements governing reciprocal organ exchange with foreign organ allocation offices. This shall require the
+3 The national organ allocation office may conclude agreements governing recipro-
+
+cal organ exchange with foreign organ allocation offices. This shall require the
 approval of the FOPH.19
 
 Section 5
@@ -858,8 +828,8 @@ Mandatory notification of removal
 
 1 Any person who removes organs, tissues or cells must notify the FOPH20.
 2 The Federal Council shall specify the content of the notification and the duties of
-
 the notifier.
+
 Art. 25
 
 Mandatory authorisation for storage, import and export
@@ -879,9 +849,9 @@ imports or exports organs which are not allocated in accordance with Articles 16
 
 Second sentence amended by No I of the FA of 19 June 2015, in force since
 15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317).
-Abbreviation in accordance with No I of the FA of 19 June 2015, in force since
-15 Nov. 2017 (AS 2016 1163, 2017 5629; BBl 2013 2317). This amendment has been
-made throughout the text.
+Term in accordance with No I of the FA of 19 June 2015, in force since 15 Nov. 2017
+(AS 2016 1163, 2017 5629; BBl 2013 2317). This amendment has been made throughout
+the text.
 
 11
 
@@ -903,9 +873,9 @@ a suitable quality assurance system is in place.
 4 The Federal Council shall regulate the preconditions for authorisation and the
 
 authorisation procedure and shall specify the duties of persons who require approval.
-Art. 26
-
 Preparation
+
+Art. 26
 
 The Federal Council may issue regulations governing the preparation of organs,
 tissues and cells. In doing so, it shall take internationally accepted guidelines and
@@ -922,7 +892,6 @@ Mandatory authorisation
 1 Organs may only be transplanted in transplant centres which have been granted the
 
 appropriate authorisation by the FOPH.
-
 2 Authorisation shall be granted if:
 
 a.
@@ -952,7 +921,6 @@ Mandatory notification
 
 1 Any person who transplants tissues or cells must notify the FOPH of this.
 2 The Federal Council shall specify the content of the notification and the duties of
-
 the notifier.
 
 21
@@ -977,7 +945,6 @@ Suitability of donors
 1 Any person who removes or transplants organs, tissues or cells must verify the
 
 suitability of donors.
-
 2 The following must be excluded as donors:
 
 a.
@@ -992,9 +959,9 @@ or cells could transmit pathogenic agents or otherwise harm the health of the
 recipient; Article 31 paragraph 2 letter c applies notwithstanding.
 
 3 The Federal Council shall regulate the requirements regarding donor suitability,
-
 responsibility for verifying suitability and the data that shall be recorded in the
 process.
+
 Art. 31
 
 Mandatory testing
@@ -1018,8 +985,8 @@ the cases in which organs, tissues or cells may be transplanted in spite of the
 test results being reactive.
 
 3 It may provide for exemptions from mandatory testing if it can be ensured by other
-
 means that infection with pathogenic agents is excluded.
+
 Art. 32
 
 Removal and inactivation of pathogenic agents
@@ -1043,9 +1010,11 @@ a.
 
 record all procedures and transactions of significance for the protection of
 health;
+
 13
 
 810.21
+
 b.
 
 Medicine and Human Dignity
@@ -1054,12 +1023,12 @@ keep these records in such a way that the data can be traced back as far as
 the donor and the recipient.
 
 2 In particular, for each instance of removal or transplantation of organs, tissues or
-
 cells, the surname, first name and date of birth of both donor and recipient must be
 recorded.
-Art. 35
 
 Mandatory archiving
+
+Art. 35
 
 1 The records specified in Article 34 and all important documents shall be kept for
 
@@ -1077,7 +1046,6 @@ Art. 3622
 
 quire authorisation from the FOPH in advance. For certain trials, the Federal Council may grant an exemption from mandatory authorisation or specify mandatory
 notification.
-
 2 The FOPH shall determine whether the organs, tissues or cells used in a clinical
 
 trial meet the requirements specified in this Act. It may inspect clinical trials at any
@@ -1085,7 +1053,6 @@ time.
 3 The Federal Council shall issue regulations concerning the procedure. It may
 specify mandatory authorisation for changes to clinical trials.
 4 It may specify notification or information requirements, in particular with regard
-
 to:
 
 a.
@@ -1210,21 +1177,21 @@ transplantation purposes until it has been established that the embryo is superf
 Medicine and Human Dignity
 
 2 Tissues or cells from superfluous embryos may only be transplanted if the affected
-
 couple has been informed comprehensively and has consented freely and in writing
 to the intended use.
-Art. 41
 
 Independence of medical personnel
+
+Art. 41
 
 The individuals involved in the transplantation must not influence the medical
 personnel who carry out the termination of the pregnancy or are involved in the
 reproductive procedure. They may not be involved in either the termination or the
 reproductive procedure and may not have the authority to give instructions to those
 involved.
-Art. 42
-
 Regulations of the Federal Council
+
+Art. 42
 
 The Federal Council shall specify:
 a.
@@ -1252,7 +1219,6 @@ Mandatory authorisation
 
 transplant products obtained therefrom into humans shall require authorisation from
 the FOPH.
-
 2 Authorisation shall be granted for a clinical trial if:
 
 a.
@@ -1276,6 +1242,8 @@ a suitable quality assurance system is in place.
 
 a.
 
+16
+
 a risk of infection for the population can be excluded;
 
 b.
@@ -1286,18 +1254,15 @@ c.
 
 the requirements stipulated in paragraph 2 letters c and d have been fulfilled.
 
+Transplantation Act
+
 Art. 44
+
+810.21
 
 Duties of the holder of the authorisation
 
 The holder of the authorisation has a duty:
-
-16
-
-Transplantation Act
-
-810.21
-
 a.
 
 to examine the recipient regularly and on a long-term basis for pathogenic
@@ -1374,6 +1339,13 @@ Regulations of the Federal Council
 1 The Federal Council shall issue regulations concerning the handling of organs,
 
 tissues and cells of animal origin. In particular, it shall specify:
+
+17
+
+810.21
+
+Medicine and Human Dignity
+
 a.
 
 requirements concerning the handling of donor animals;
@@ -1381,12 +1353,8 @@ requirements concerning the handling of donor animals;
 b.
 
 requirements concerning the quality of the animal organs, tissues or cells;
-17
 
-810.21
 c.
-
-Medicine and Human Dignity
 
 the requirements concerning tests to monitor the health of recipients and donor animals;
 
@@ -1446,15 +1414,9 @@ Transplant Products
 
 Art. 49
 1 In addition to the provisions of this Act, Articles 3, 5–33, 58–67 and 84–90 of the
-
-Federal Act of 15 December 2000 on Medicinal Products and Medical Devices24
-apply mutatis mutandis to the handling of transplant products.
-
-2 The Swiss Agency for Therapeutic Products shall also be responsible for inspec-
-
-tions according to Article 60 paragraph 2 TPA with respect to transplant products.
-3 In addition, Articles 36-41 and 53-57 TPA also apply mutatis mutandis to the
-handling of transplant products obtained from human organs, tissues and cells.
+Federal Act of 15 December 200024 on Medicinal Products and Medical Devices
+(TPA) apply mutatis mutandis to the handling of transplant products.
+2 The Swiss Agency for Therapeutic Products shall also be responsible for inspections according to Article 60 paragraph 2 TPA with respect to transplant products.
 
 24
 
@@ -1466,13 +1428,13 @@ Transplantation Act
 
 810.21
 
+3 In addition, Articles 36-41 and 53-57 TPA also apply mutatis mutandis to the
+
+handling of transplant products obtained from human organs, tissues and cells.
 4 Any person who removes organs, tissues or cells for the manufacture of transplant
 
 products must verify the suitability of the donor as stipulated in Article 36 TPA.
-
-5 Article 86 paragraph 1d TPA also applies to the handling of human transplant
-
-products.
+5 Article 86 paragraph 1 letter c TPA also applies to the handling of human transplant products.25
 
 Chapter 5
 Section 1
@@ -1489,14 +1451,14 @@ Principle
 bility of the cantons.
 2 The Federal Council shall issue the implementing regulations.
 
-Art. 51
-
 Monitoring
+
+Art. 51
 
 1 The Confederation shall monitor the enforcement of this Act by the cantons.
 2 It shall coordinate their enforcement activities if it has an interest in enforcement
-
 being standardised throughout Switzerland. To this end it may, in particular:
+
 a.
 
 oblige the cantons to inform it about their enforcement activities;
@@ -1512,7 +1474,7 @@ International cooperation
 The Confederation shall employ measures to facilitate the exchange of information
 and the rapid and safe exchange of organs, tissues or cells and to fight illegal trade in
 organs.
-Art. 5325
+Art. 5326
 
 Continuing education and training of medical personnel
 
@@ -1526,9 +1488,11 @@ Delegation of enforcement duties
 1 The Federal Council may delegate enforcement duties to organisations and persons
 
 under public or private law.
-
 25
+26
 
+Amended by Annex No 3 of the Therapeutic Products Act of 18 March 2016, in force
+since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 Amended by Annex No 29 of the Federal Act of 20 June 2014 on Continuing Education
 and Training, in force since 1 Jan. 2017 (AS 2016 689; BBl 2013 3729).
 
@@ -1540,9 +1504,9 @@ Medicine and Human Dignity
 
 2 This applies in particular to:
 
-a.26 monitoring the health of organ and blood stem cell donors in accordance
+a.27 monitoring the health of organ and blood stem cell donors in accordance
 with Article 15c;
-abis.27 the allocation of organs in accordance with Article 19;
+abis.28 the allocation of organs in accordance with Article 19;
 b.
 
 the keeping of a stem cell register in accordance with Article 62;
@@ -1553,9 +1517,9 @@ monitoring in accordance with Article 63.
 
 3 The Federal Council shall ensure that the delegated duties are remunerated.
 
-Art. 55
-
 Evaluation
+
+Art. 55
 
 1 The FOPH shall ensure that the enforcement and impact of this Act are evaluated
 
@@ -1564,8 +1528,7 @@ scientifically.
 
 a.
 
-the influence of the Act on the situation, attitude and behaviour of the
-population and medical personnel;
+the influence of the Act on the situation, attitude and behaviour of the population and medical personnel;
 
 b.
 
@@ -1573,7 +1536,6 @@ the practice of allocating organs, the quality of transplantations, and the
 availability of organs, tissues and cells for transplantation.
 
 3 The Federal Department of Home Affairs shall report the results of completed
-
 evaluations to the Federal Council and shall make a recommendation on the next
 course of action to the Federal Council.
 
@@ -1598,21 +1560,18 @@ transplant centres.
 2 In particular, they shall ensure that at each of these hospitals and at the transplant
 
 centres:
-
-26
-27
-28
-
-20
-
 a.
 
 one person is responsible for local coordination;
 
-b.28
-
-the necessary continuing education and training programmes for the medical
+b.29 the necessary continuing education and training programmes for the medical
 staff are provided.
+
+27
+28
+29
+
+20
 
 Amended by No I of the FA of 19 June 2015, in force since 15 Nov. 2017
 (AS 2016 1163, 2017 5629; BBl 2013 2317).
@@ -1667,8 +1626,8 @@ criminal courts and criminal investigation authorities if the data is required
 to investigate a felony or misdemeanour.
 
 2 Where no overriding and conflicting private interest exists, data may be provided
-
 to:
+
 a.
 
 the offices within the Confederation and cantons responsible for enforcing
@@ -1680,9 +1639,7 @@ criminal investigation authorities if required to prosecute or prevent a felony
 or an offence under this Act.
 
 3 Data which is of general interest and relates to the application of this Act may be
-
 published. The individuals concerned must not be identifiable.
-
 4 In other cases, data may be provided to third parties as follows:
 
 a.
@@ -1704,12 +1661,14 @@ information that shall be given to the individuals concerned.
 
 Medicine and Human Dignity
 
-Art. 60
-
 Exchange of data with foreign authorities and international
 organisations
 
-1 The Federal Council shall regulate responsibilities and the procedures for exchanging data with foreign authorities and institutions and with international organisations.
+Art. 60
+
+1 The Federal Council shall regulate responsibilities and the procedures for exchang-
+
+ing data with foreign authorities and institutions and with international organisations.
 2 Confidential data may only be provided to foreign authorities and institutions or to
 
 international organisations if:
@@ -1733,11 +1692,10 @@ Informing the Public
 Art. 61
 1 The FOPH and the cantons shall regularly inform the public about matters con-
 
-cerning transplantation medicine. To this end they shall collaborate with organisations and persons under public or private law.29
-
+cerning transplantation medicine. To this end they shall collaborate with organisations and persons under public or private law.30
 2 This information shall cover:
 
-a.30 the ways in which an individual can express his or her wishes concerning the
+a.31 the ways in which an individual can express his or her wishes concerning the
 donation of organs, tissues or cells, the preparatory medical measures and
 the related risks and harm, and the consequences of expressing such wishes;
 b.
@@ -1746,16 +1704,16 @@ the legal situation and practical aspects, i.e. explanation of the preconditions
 for the removal, allocation and transplantation of organs, tissues and cells in
 Switzerland;
 
-c.31 the demand for organs, tissue and cells and the benefits of donation for the
+c.32 the demand for organs, tissue and cells and the benefits of donation for the
 patients.
 3 The Federal Council may determine that a declaration of volition to donate organs,
 
 tissues or cells may be recorded on a suitable document or information storage
 medium.
 
-29
 30
 31
+32
 
 22
 
@@ -1791,13 +1749,10 @@ b.
 persons who have declared their willingness to donate.
 
 4 Any person who processes data of the type referred to in paragraph 3 must report
-
 them to the register. These data should only be reported in conjunction with a person's name if required by the purpose of the register.
-
 5 A person entered in the register may request the deletion of data referring to him or
 her at any time.
 6 The Federal Council shall specify the types of stem cells for which a register will
-
 be kept.
 
 Section 6
@@ -1811,7 +1766,6 @@ Monitoring
 1 The Federal Office shall monitor compliance with the provisions of this Act. In
 
 particular it shall carry out periodic inspections to this end.
-
 2 It may, free of charge, take the necessary samples, request the necessary infor-
 
 mation or documents and request any other assistance required. It may instruct the
@@ -1819,7 +1773,6 @@ customs authorities to obtain samples.
 3 It may enter sites, establishments and premises and search vehicles in pursuit of its
 
 duties.
-
 Art. 64
 
 Duty of cooperation
@@ -1845,9 +1798,9 @@ grant access to documentation and premises.
 
 Medicine and Human Dignity
 
-Art. 65
-
 Measures
+
+Art. 65
 
 1 The FOPH may take any measures necessary to enforce this Act.
 2 In particular it may:
@@ -1871,9 +1824,7 @@ suspend or revoke authorisations or approvals.
 3 The FOPH may take necessary precautionary measures. In particular it may seize
 
 or hold organs, tissues or cells or transplant products which are deemed to be noncompliant or in the event of a reasonable suspicion.
-4 Where an infringement of the terms of this Act is suspected, the customs authori-
-
-ties shall be entitled to retain shipments containing organs, tissues, cells or transplant
+4 Where an infringement of the terms of this Act is suspected, the customs authorities shall be entitled to retain shipments containing organs, tissues, cells or transplant
 products at the border or in bonded warehouses and to involve the FOPH. The
 Federal Office shall carry out subsequent investigations and instigate the necessary
 measures.
@@ -1918,18 +1869,13 @@ Section 8
 
 Right of Appeal
 
-Art. 6832
+Art. 6833
 1 Appeals may be filed with the Federal Administrative Court with respect to rulings
-
 derived from this Act and its implementing ordinances.
-
 2 If an appeal against a ruling on the allocation of organs is justified, the Federal
-
 Administrative Court shall only determine the degree to which federal law has been
 infringed by the contested ruling.
-
 3 The right of appeal shall otherwise be governed by the general provisions on the
-
 Administration of Federal Justice.
 
 Chapter 6
@@ -1942,13 +1888,13 @@ Misdemeanours
 
 1 Provided that no more serious offence has been committed under the Criminal
 
-Code33, a custodial sentence not exceeding three years or a monetary penalty shall
-be imposed on any person who wilfully:34
-
-32
+Code34, a custodial sentence not exceeding three years or a monetary penalty shall
+be imposed on any person who wilfully:35
 
 33
+
 34
+35
 
 a.
 
@@ -2037,21 +1983,21 @@ or the couple concerned (Art. 39 and 40).
 
 2 If the act is committed for commercial gain, the penalty shall be custodial sentence
 
-not exceeding five years or a monetary penalty.35
+not exceeding five years or a monetary penalty.36
 3 If the act is committed through negligence, the penalty shall be a monetary penalty
 
-not exceeding 180 daily penalty units.36
+not exceeding 180 daily penalty units.37
 Art. 70
 
 Contraventions
 
 1 A fine not exceeding CHF 50,000 shall be imposed on any person who, without
 
-having committed a misdemeanour under Article 69, wilfully:37
+having committed a misdemeanour under Article 69, wilfully:38
 
-35
 36
 37
+38
 
 26
 
@@ -2096,7 +2042,7 @@ fulfil conditions attached to such authorisation (Art. 25, 27, 38 and 43);
 g.
 
 breaches the duty of confidentiality, provided that neither Article 320 nor
-Article 321 of the Criminal Code38 has been infringed (Art. 57);
+Article 321 of the Criminal Code39 has been infringed (Art. 57);
 
 h.
 
@@ -2112,15 +2058,14 @@ j.
 contravenes an implementing regulation where such a contravention has
 been declared by the Federal Council to be an offence, or contravenes a ruling to which he or she is subject that makes specific reference to the penalties under this article.
 
-1bis If the offence is committed through negligence, the penalty is a fine not exceed-
-
-ing CHF 20,000.39
+1bis If the offence is committed through negligence, the penalty is a fine not exceeding CHF 20,000.40
 2 Attempts and aiding and abetting are also offences.
-3 The
+3 The right
 
-right to prosecute the foregoing contraventions and execute the penalties
-therefor is subject to a seven-year prescriptive period.40
-4 …41
+to prosecute the foregoing contraventions and execute the penalties
+therefor is subject to a seven-year prescriptive period.41
+
+4 …42
 
 Art. 71
 
@@ -2129,7 +2074,7 @@ Jurisdiction and administrative criminal law
 1 The cantons have jurisdiction for the prosecution and judgement of offences.
 2 Articles 6, 7 (offences committed within a business) and 15 (forgery of documents,
 
-obtaining a false certificate by fraud) of the Federal Act of 22 March 197442 on
+obtaining a false certificate by fraud) of the Federal Act of 22 March 197443 on
 Administrative Criminal Law apply.
 
 Chapter 7
@@ -2140,14 +2085,13 @@ Art. 72
 
 Repeal of current legislation
 
-The Federal Decree of 22 March 199643 on the Control of Transplants is repealed.
-
-38
+The Federal Decree of 22 March 199644 on the Control of Transplants is repealed.
 39
 40
 41
 42
 43
+44
 
 SR 311.0
 Inserted by No I of the FA of 19 June 2015, in force since 15 Nov. 2017
@@ -2162,6 +2106,7 @@ SR 313.0
 27
 
 810.21
+
 Art. 73
 
 Medicine and Human Dignity
@@ -2169,8 +2114,8 @@ Medicine and Human Dignity
 Amendment of current legislation
 
 The federal acts below are amended as follows:
-…44
-Art. 7445
+…45
+Art. 7446
 
 Transitional provisions to the Amendment of 19 June 2015
 
@@ -2182,10 +2127,10 @@ Transitional provisions to the Amendment of 19 June 2015
 Amendment of 19 June 2015 comes into force shall pay any shortfall in relation to
 the flat-rate payment under Article 15a paragraph 2.
 3 Institutions that have accepted responsibility for monitoring the health of organ or
-
 blood stem cell donors before the Amendment of 19 June 2015 comes into force
 shall transfer the funds that they have received therefor from the insurers to the
 living donor aftercare fund.
+
 Art. 75
 
 Referendum and commencement
@@ -2193,11 +2138,11 @@ Referendum and commencement
 1 This Act is subject to an optional referendum.
 2 The Federal Council shall determine the date on which this Act comes into force.
 
-Commencement date: 1 July 200746
+Commencement date: 1 July 200747
 
-44
 45
 46
+47
 
 28
 
