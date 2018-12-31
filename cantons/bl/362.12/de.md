@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362.12"
 title: "Verordnung über die Prämienverbilligung in der Krankenpflegeversicherung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/9579/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/9581/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2669"
 format: "pdf"
 ---
@@ -17,11 +17,12 @@ Verordnung
 über die Prämienverbilligung in der
 Krankenpflegeversicherung
 (Prämienverbilligungsverordnung, PVV)
-Vom 12. November 2002 (Stand 1. Januar 2018)
+Vom 12. November 2002 (Stand 1. Januar 2019)
+
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf die §§ 2 Absatz 1, 8 Absatz 4, 8a Absatz 2, 9 Absatz 5 Buchstabe b, 11 Absatz 3, 13 Absatz 2 sowie 15 Absatz 1 des Einführungsgesetzes
-vom 25. März 19961) zum Bundesgesetz über die Krankenversicherung (EG
-KVG),
+gestützt auf die §§ 2 Abs. 1, 8 Abs. 4, 8a Abs. 2, 9 Abs. 5 Bst. b, 11 Abs. 3,
+13 Abs. 2 sowie 15 Abs. 1 des Einführungsgesetzes vom 25. März 19961) zum
+Bundesgesetz über die Krankenversicherung (EG KVG),
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -42,8 +43,11 @@ Vollzug der Prämienverbilligung entstehen.
 Verfahren (§ 8 Abs. 4 Satz 1 EG KVG)
 1
 Die Prämienverbilligung wird anhand der Steuerveranlagung festgelegt. In
-den Spezialfällen gemäss Abschnitt C wird sie im Gesuchsverfahren festgelegt.
-
+Spezialfällen wird sie im Gesuchsverfahren festgelegt. *
+§ 3a *
+Steuerveranlagung (§ 9 Abs. 3 EG KVG)
+1
+Die Prämienverbilligung wird anhand der definitiven Steuerveranlagung berechnet und ausbezahlt. *
 1) GS 32.474, SGS 362
 
 * Änderungstabellen am Schluss des Erlasses
@@ -54,10 +58,11 @@ GS 34.0694
 
 362.12
 
-§ 3a *
-Steuerveranlagung (§ 9 Abs. 3 EG KVG)
-1
-Die Prämienverbilligung wird anhand der definitiven Steuerveranlagung berechnet und ausbezahlt. Allfällige Differenzen zur massgebenden, rechtskräftigen Steuerveranlagung werden auf Vorlage derselben ausgerichtet.
+2
+
+Weicht die rechtskräftige Veranlagung von der definitiven Veranlagung ab,
+welche Berechnungsgrundlage der Prämienverbilligung bildete, kann die versicherte Person innert 1 Jahr ab Rechtskraft der Veranlagung schriftlich eine
+Anpassung der Prämienverbilligung beantragen. *
 § 4
 Sozialhilfebehörden *
 1
@@ -68,36 +73,36 @@ Die Sozialhilfebehörden melden der Ausgleichskasse den Beginn und das
 Ende einer Sozialhilfeabhängigkeit von Personen, die Sozialhilfe beziehen. *
 3
 Die Ausgleichskasse meldet der zuständigen Sozialhilfebehörde den Beginn
-und das Ende des Anspruchs auf Prämienverbilligung von Personen, die Sozialhilfe beziehen, sowie die Höhe des Anspruchs und jede Änderung dessen
+und das Ende des Anspruchs auf Prämienverbilligung von Personen, die Sozi alhilfe beziehen, sowie die Höhe des Anspruchs und jede Änderung dessen
 Höhe. *
 4
-Die Meldungen gemäss Absatz 2 und 3 erfolgen unter Angabe der Sozialversicherungsnummer. *
+Die Meldungen gemäss Abs. 2 und 3 erfolgen unter Angabe der Sozialversicherungsnummer. *
 § 5
 Richtprämie (§ 8a Abs. 2 EG KVG)
 1
 Die Richtprämie beträgt: *
-a. * CHF 200 im Monat für Erwachsene,
-b. * CHF 180 im Monat für jugendliche Erwachsene,
-c. * CHF 110 im Monat für Kinder.
+a. * CHF 250.– im Monat für Erwachsene,
+b. * CHF 225.– im Monat für jugendliche Erwachsene,
+c. * CHF 115.– im Monat für Kinder.
 2
-Bei Änderungen der Richtprämien informiert der Regierungsrat die zuständige
-Kommission des Landrates.
+Bei Änderungen der Richtprämien informiert der Regierungsrat die zuständige Kommission des Landrates.
 § 6
 Auszahlung (§ 11 Abs. 3 und § 13 Abs. 2 EG KVG)
 1
-Die Auszahlung der Prämienverbilligung erfolgt periodisch vorschüssig.
+Die Auszahlung der Prämienverbilligung an den Krankenversicherer erfolgt
+periodisch. *
 2
-Der Mindestbetrag für die Auszahlung der Prämienverbilligung sowie für deren Rückforderung beträgt CHF 240 pro Berechnungseinheit und Kalenderjahr. *
+Der Mindestbetrag für die Auszahlung der Prämienverbilligung sowie für deren Rückforderung beträgt CHF 240.– pro Berechnungseinheit und Kalenderjahr. *
 § 7
 Meldepflichten
 1
-Personen, die Prämienverbilligung beziehen, melden Adressänderungen und
-Kontowechsel unverzüglich und schriftlich der Ausgleichskasse.
+Personen, die Prämienverbilligung beziehen, melden unverzüglich und
+schriftlich der Ausgleichskasse: *
+a. * Adressänderungen,
+b. * den Wegzug ins Ausland,
+c. * die Beendigung ihrer obligatorischen Krankenpflegeversicherung.
 2
-Personen, die Prämienverbilligung beziehen und ins Ausland wegziehen, melden den Wegzug unverzüglich und schriftlich der Ausgleichskasse. *
-3
-Die Angehörigen einer verstorbenen Person, die Prämienverbilligung bezogen und eine Berechnungseinheit gebildet hat, melden den Tod unverzüglich
-und schriftlich der Ausgleichskasse. *
+…*
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0694
@@ -106,10 +111,14 @@ GS 34.0694
 
 362.12
 
+3
+
+Die Angehörigen einer verstorbenen Person, die Prämienverbilligung bezogen und eine Berechnungseinheit gebildet hat, melden den Tod unverzüglich
+und schriftlich der Ausgleichskasse. *
 § 8
 Wegzug in einen anderen Kanton
 1
-Bei Wegzug in einen anderen Kanton endet der Anspruch auf Prämienverbilli gung am Ende des laufenden Jahres.
+Bei Wegzug in einen anderen Kanton endet der Anspruch auf Prämienverbilligung am Ende des laufenden Jahres.
 
 2 Verfahren anhand der Steuerveranlagung
 § 9
@@ -118,18 +127,21 @@ Geltungsbereich *
 Das Verfahren anhand der Steuerveranlagung gilt für folgende Personen: *
 a. * Personen ab dem 1. Januar nach Vollendung des 25. Altersjahres, die
 aufgrund der definitiven Steuerveranlagung des Vor-Vorjahres die Voraussetzungen für eine Prämienverbilligung erfüllen;
-b. * junge Erwachsene ab dem 1. Januar nach Vollendung des 18. Altersjah res bis zum 31. Dezember nach Vollendung des 25. Altersjahres, für die
+b. * junge Erwachsene ab dem 1. Januar nach Vollendung des 18. Altersjahres bis zum 31. Dezember nach Vollendung des 25. Altersjahres, für die
 keine Ausbildungszulage nach dem Bundesgesetz über die Familienzulagen ausgerichtet wird, die verheiratet sind oder in eingetragener Partnerschaft leben oder denen bei der Staatssteuer ein Kinderabzug gewährt
 wird und die aufgrund der definitiven Steuerveranlagung des Vor-Vorjahres die Voraussetzungen für eine Prämienverbilligung erfüllen.
 c. * …
 2
 Bei Personen, die im Vorjahr volljährig geworden sind, ist in Abweichung von
-Absatz 1 Buchstabe b die definitive Steuerveranlagung des Vorjahrs massgebend. *
+Abs. 1 Bst. b die definitive Steuerveranlagung des Vorjahrs massgebend. *
 § 10
 Verfahren *
 1
-Die Ausgleichskasse stellt den Personen gemäss § 9 von Amtes wegen ein
-Antragsformular zu. *
+Die Ausgleichskasse stellt den Personen gemäss § 9 in der Regel von Amtes
+wegen ein Antragsformular zu. *
+1bis
+Kann das Antragsformular nicht von Amtes wegen zugestellt werden, kann
+die berechtigte Person bis zum Ende des Anspruchsjahres ein schriftliches Gesuch stellen. *
 2
 Das Antragsformular enthält die Berechnung der Prämienverbilligung. *
 3
@@ -149,9 +161,9 @@ GS 34.0694
 3.1 Allgemeine Bestimmungen
 
 § 11
-Geltungsbereich (§ 9 Abs. 5 Buchst. b EG KVG)
+Geltungsbereich (§ 9 Abs. 5 Bst. b EG KVG)
 1
-Das Gesuchsverfahren für die Prämienverbilligung gilt für die Personengruppen gemäss den §§ 13 - 18.
+Das Gesuchsverfahren für die Prämienverbilligung gilt für die Personengruppen gemäss den §§ 13–18c. *
 § 12
 
 1)
@@ -174,11 +186,12 @@ Zuziehende Personen aus dem Ausland
 1
 Personen, die aus dem Ausland zuziehen und nicht der Quellensteuer unterliegen, können der Ausgleichskasse bis zum 31. Dezember des dem Zuzugsjahr folgenden Anspruchsjahres ein schriftliches Gesuch um Prämienverbilligung einreichen. *
 2
-Das massgebende Jahreseinkommen im Sinne von § 9 Absatz 1 EG KVG
-wird für das Anspruchsjahr anhand der rechtskräftigen Steuerveranlagung für
-das Vorjahr ermittelt und auf ein ganzes Jahr umgerechnet.
+Das massgebende Jahreseinkommen im Sinne von § 9 Abs. 1 EG KVG wird
+für das Anspruchsjahr anhand der rechtskräftigen Steuerveranlagung für das
+Vorjahr ermittelt und auf ein ganzes Jahr umgerechnet.
 3
-Die Berechnungseinheit wird analog zu § 9 Absatz 4 EG KVG, jedoch basierend auf den Verhältnissen des Vorjahres bestimmt.
+Die Berechnungseinheit wird analog zu § 9 Abs. 4 EG KVG, jedoch basierend
+auf den Verhältnissen des Vorjahres bestimmt.
 4
 Die Berechnung und Auszahlung der Prämienverbilligung erfolgen gemäss
 § 3a. *
@@ -196,33 +209,39 @@ GS 34.0694
 § 14a * Junge Erwachsene
 1
 Junge Erwachsene ab dem 1. Januar nach Vollendung des 18. Altersjahres
-bis zum 31. Dezember nach Vollendung des 25. Altersjahres, die zum Zeitpunkt des Versands der Antragsformulare nicht unter § 9 Absatz 1 Buchstabe b fallen, können der Ausgleichskasse bis zum 31. Dezember des Anspruchsjahres ein schriftliches Gesuch um Prämienverbilligung einreichen.
+bis zum 31. Dezember nach Vollendung des 25. Altersjahres, die zum Zeitpunkt des Versands der Antragsformulare nicht unter § 9 Abs. 1 Bst. b fallen,
+können der Ausgleichskasse bis zum 31. Dezember des Anspruchsjahres ein
+schriftliches Gesuch um Prämienverbilligung einreichen.
+1bis
+Wird das Gesuchsformular der berechtigten Person von Amtes wegen zugestellt, kann das Gesuch innert 1 Jahr ab Zustellung des Formulars gestellt
+werden. *
 2
 Das massgebende Jahreseinkommen wird anhand der Steuerveranlagung
 des Vor-Vorjahrs ermittelt. Bei Personen, die im Vorjahr volljährig geworden
 sind, ist die Steuerveranlagung des Vorjahres massgebend. Bei Personen, die
-im Vorjahr volljährig geworden sind und der Quellensteuer unterstehen, ist 70%
-des Bruttoeinkommens des Vorjahres massgebend.
+im Vorjahr volljährig geworden sind und der Quellensteuer unterstehen, ist
+70 % des Bruttoeinkommens des Vorjahres massgebend.
 § 14b *
 
 Massgebendes Jahreseinkommen von Eltern junger Erwachsener
 1
 Bei Personen, die ein Gesuch nach § 14a stellen, wird für die Anspruchsermittlung wie folgt auf das massgebende Jahreseinkommen der Eltern abgestellt:
-a.
-Das massgebende Jahreseinkommen von Eltern, die im Kanton wohnen,
+a. * Das massgebende Jahreseinkommen von Eltern, die im Kanton wohnen,
 richtet sich nach der Steuerveranlagung des Vor-Vorjahrs. Diese wird von
-Amtes wegen beigezogen. Bei quellenbesteuerten Personen gilt § 15 Absatz 3 sinngemäss.
+Amtes wegen beigezogen. Bei quellenbesteuerten Personen gilt
+§ 18c Abs. 4 sinngemäss.
+*
 b.
 Das massgebende Jahreseinkommen von Eltern, die in einem anderen
 Kanton wohnen, richtet sich nach der auf § 9 EG KVG angewendeten
-Steuerveranlagung des Wohnkantons des Vor-Vorjahrs. Diese ist mit dem
-Gesuch einzureichen. Bei quellenbesteuerten Personen gilt § 15 Absatz 3
-sinngemäss.
+Steuerveranlagung des Wohnkantons des Vor-Vorjahrs. Diese ist mit
+dem Gesuch einzureichen. Bei quellenbesteuerten Personen gilt
+§ 18c Abs. 4 sinngemäss.
 c.
 Das massgebende Jahreseinkommen von Eltern, die im Ausland wohnen, wird nicht berücksichtigt.
 2
 Werden die Eltern der gesuchstellenden Person getrennt besteuert, wird das
-massgebende Jahreseinkommen für jeden Elternteil einzeln nach Absatz 1 ermittelt.
+massgebende Jahreseinkommen für jeden Elternteil einzeln nach Abs. 1 ermittelt.
 3
 Die Einkommens- und Vermögensverhältnisse aller Personen, die zusammen
 mit den Eltern oder einem Elternteil eine Berechnungseinheit bilden, werden
@@ -230,7 +249,6 @@ bei der Berechnung des massgebenden Jahreseinkommens der Eltern einbezogen.
 4
 Zu einer Berechnungseinheit gehören die Eltern der gesuchstellenden Person, falls diese miteinander in ungetrennter Ehe leben, oder in den übrigen Fällen jeder Elternteil einzeln sowie diejenigen Personen, die mit ihnen oder ihm
 zusammen durch die Steuerveranlagung als Steuersubjekte erfasst sind.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0694
@@ -242,23 +260,27 @@ GS 34.0694
 
 Einkommensuntergrenzen für günstige wirtschaftliche Verhältnisse
 1
-Personen, die ein Gesuch nach § 14a stellen, haben Anspruch auf Prämienverbilligung, wenn das gemäss § 14b ermittelte massgebende Jahreseinkommen ihrer Eltern höchstens um den Faktor 2,75 grösser ist als die anspruchsabschliessende Obergrenze des massgebenden Jahreseinkommens der jeweiligen Berechnungseinheit gemäss Dekret vom 21. September 2006 1) über die
-Einkommensobergrenzen und über den Prozentanteil in der Prämienverbilligung. Vorbehalten bleibt Absatz 1bis. *
+Personen, die ein Gesuch nach § 14a stellen, haben Anspruch auf Prämienverbilligung, wenn das gemäss § 14b ermittelte massgebende Jahreseinkommen ihrer Eltern höchstens um den Faktor 2,75 grösser ist als die anspruchsabschliessende Obergrenze des massgebenden Jahreseinkommens der jeweiligen Berechnungseinheit gemäss Dekret vom 21. September 2006 1)
+über die Einkommensobergrenzen und über den Prozentanteil in der Prämienv
+erbilligung. Vorbehalten bleibt Abs. 1bis. *
 1bis
-Bei Berechnungseinheiten ohne minderjährige Kinder erhöht sich die Einkommensgrenze gemäss Absatz 1 um einen pauschalen Unterhaltszuschlag
-für junge erwachsene Personen, für welche die Eltern Unterhaltsbeiträge leisten und für welche eine Ausbildungszulage nach dem Bundesgesetz vom 24.
-März 20062) über die Familienzulagen ausgerichtet wird. Der Unterhaltszuschlag beträgt: *
+Bei Berechnungseinheiten ohne minderjährige Kinder erhöht sich die Einkommensgrenze gemäss Abs. 1 um einen pauschalen Unterhaltszuschlag für
+junge erwachsene Personen, für welche die Eltern eine Ausbildungszulage
+nach dem Bundesgesetz vom 24. März 2006 2) über die Familienzulagen ausgerichtet wird. Der Unterhaltszuschlag beträgt: *
 a.
 bei einer jungen erwachsenen Person
-CHF 21‘000;
+CHF 21‘000.–;
 b.
 bei 2 jungen erwachsenen Personen
-CHF 37‘000;
+CHF 37‘000.–;
 c.
 pro weitere junge erwachsene Person
-zusätzlich jeweils CHF 11‘000.
+zusätzlich jeweils CHF 11‘000.–.
 2
-Leben die Eltern der gesuchstellenden Person nicht miteinander in ungetrennter Ehe, besteht Anspruch auf Prämienverbilligung, wenn das massgebende Jahreseinkommen beider Elternteile je einzeln die Grenze nach Absatz 1 oder nach Absatz 1bis nicht überschreitet. Haben beide Elternteile Anspruch auf einen Unterhaltszuschlag gemäss Absatz 1bis, wird dieser demjenigen Elternteil zugerechnet, der überwiegend für den Unterhalt der jungen erwachsenen Person aufkommt. *
+Leben die Eltern der gesuchstellenden Person nicht miteinander in ungetrennter Ehe, besteht Anspruch auf Prämienverbilligung, wenn das massgebende Jahreseinkommen beider Elternteile je einzeln die Grenze nach Abs. 1
+oder nach Abs. 1bis nicht überschreitet. Haben beide Elternteile Anspruch auf
+einen Unterhaltszuschlag gemäss Abs. 1bis, wird dieser demjenigen Elternteil
+zugerechnet, der das höhere massgebende Jahreseinkommen aufweist. *
 § 15 *
 
 …
@@ -269,14 +291,14 @@ Personen in einem Mitgliedstaat der Europäischen
 Gemeinschaft
 1
 Personen, die in einem Mitgliedstaat der Europäischen Gemeinschaft wohnen
-und nach der Bundesgesetzgebung Anspruch auf Prämienverbilligung haben,
-können der Ausgleichskasse bis zum 31. Dezember des Anspruchsjahres
-schriftlich ein Gesuch um Prämienverbilligung einreichen. *
+und nach der Bundesgesetzgebung in der Schweiz Anspruch auf Prämienverbilligung haben, können der Ausgleichskasse bis zum 31. Dezember des Anspruchsjahres schriftlich ein Gesuch um Prämienverbilligung einreichen, wenn
+der massgebende Anknüpfungspunkt für die Krankenversicherungspflicht im
+Kanton Basel-Landschaft liegt. *
 2
 Sie haben im Kalenderjahr, das dem Krankenpflegeversicherungsbeginn
 folgt, erstmals Anspruch auf Prämienverbilligung.
 3
-Der Anspruch erlischt unterjährig auf den Zeitpunkt hin, in dem die Kranken pflegeversicherungsvoraussetzungen nicht mehr erfüllt sind.
+Der Anspruch erlischt unterjährig auf den Zeitpunkt hin, an welchem die Krankenversicherungspflicht der versicherten Person in der Schweiz endet. *
 
 1) GS 35.1060, SGS 362.1
 2) SR 836.2
@@ -285,32 +307,35 @@ Der Anspruch erlischt unterjährig auf den Zeitpunkt hin, in dem die Kranken pfl
 
 GS 34.0694
 
-362.12
-
 7
 
-Das massgebende Jahreseinkommen für das Anspruchsjahr entspricht 80%
-des der Kaufkraft im Wohnland angepassten Bruttoeinkommens des vorangehenden Jahres. Im 1. Anspruchsjahr wird das im Jahr des Beginns der Krankenpflegeversicherung erzielte Bruttoeinkommen auf 1 Jahr umgerechnet.
+362.12
+
 4
 
+Das massgebende Jahreseinkommen für das Anspruchsjahr entspricht 80 %
+des der Kaufkraft im Wohnland angepassten Bruttoeinkommens des vorangehenden Jahres. Im 1. Anspruchsjahr wird das im Jahr des Beginns der Krankenpflegeversicherung erzielte Bruttoeinkommen auf 1 Jahr umgerechnet.
 § 17
 Weitere anspruchsberechtigte Personen
 1
 Personen, die aus übrigen Gründen Anspruch auf Prämienverbilligung erheben, können der Ausgleichskasse das Gesuch um Prämienverbilligung stellen.
 Das Gesuch ist bis zum 31. Dezember des Anspruchsjahres schriftlich einzureichen. *
 2
-Das massgebende Jahreseinkommen im Sinne von § 9 Absatz 1 EG KVG
-wird für das Anspruchsjahr anhand der rechtskräftigen Steuerveranlagung für
-das Vorjahr ermittelt.
+Das massgebende Jahreseinkommen im Sinne von § 9 Abs. 1 EG KVG wird
+für das Anspruchsjahr anhand der rechtskräftigen Steuerveranlagung für das
+Vorjahr ermittelt.
 3
-Die Berechnungseinheit wird analog zu § 9 Absatz 4 EG KVG, jedoch basierend auf den Verhältnissen des Vorjahres bestimmt.
+Die Berechnungseinheit wird analog zu § 9 Abs. 4 EG KVG, jedoch basierend
+auf den Verhältnissen des Vorjahres bestimmt.
 4
 Die Auszahlung der Prämienverbilligung ist bis zum Vorliegen rechtskräftiger
 Steuerdaten sistiert.
 § 18
 Personen in veränderten Verhältnissen (§ 9a Abs. 1 EG KVG)
 1
-Personen, bei denen sich das massgebende Jahreseinkommen oder die Berechnungseinheit verändert hat, können ein Gesuch um Anpassung der Prämienverbilligung stellen.
+Personen, bei denen sich im Vorjahr das massgebende Jahreseinkommen
+oder die Berechnungseinheit verändert hat, können ein Gesuch um Anpassung
+der Prämienverbilligung stellen. *
 1bis
 Personen, bei denen sich das massgebende Jahreseinkommen oder die
 Berechnungseinheit verändert hat, sowie junge Erwachsene, die eine Ausbildung begonnen oder beendet haben, können ein Gesuch um Anpassung der
@@ -319,21 +344,20 @@ Prämienverbilligung stellen. *
 Das Gesuch ist der Ausgleichskasse schriftlich bis zum 31. Dezember des
 Anspruchsjahres einzureichen. *
 3
-Das massgebende Jahreseinkommen im Sinne von § 9 Absatz 1 EG KVG
-wird für das Anspruchsjahr anhand der rechtskräftigen Steuerveranlagung für
-das Vorjahr ermittelt.
+Das massgebende Jahreseinkommen im Sinne von § 9 Abs. 1 EG KVG wird
+für das Anspruchsjahr anhand der rechtskräftigen Steuerveranlagung für das
+Vorjahr ermittelt.
+3bis
+Für quellenbesteuerte Personen wird das massgebende Jahreseinkommen
+für das Anspruchsjahr anhand des massgebenden Bruttoeinkommens des Vorjahrs ermittelt. *
 4
-Die Berechnungseinheit wird analog zu § 9 Absatz 4 EG KVG, jedoch basierend auf den Verhältnissen des Vorjahres bestimmt.
+Die Berechnungseinheit wird analog zu § 9 Abs. 4 EG KVG, jedoch basierend
+auf den Verhältnissen des Vorjahres bestimmt.
 4bis
 Neugeborene Kinder werden ab Beginn des Geburtsmonats berücksichtigt. *
 5
 Die Berechnung und Auszahlung der Prämienverbilligung erfolgen gemäss
 § 3a. *
-
-4 ... *
-§ 18a *
-
-…
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -342,6 +366,11 @@ GS 34.0694
 362.12
 
 8
+4 ... *
+§ 18a *
+
+…
+
 § 18b *
 
 …
@@ -350,8 +379,11 @@ GS 34.0694
 § 18c * Quellenbesteuerte Personen
 1
 Personen, die im Quellensteuerregister erfasst sind, stellt die Ausgleichskasse von Amtes wegen ein Gesuchs- oder ein Antragsformular zu.
+1bis
+Personen, welche die Prämienverbilligung beanspruchen wollen, ergänzen
+das Gesuchs- oder Antragsformular mit den geforderten Angaben, unterzeichnen es und stellen es innert 1 Jahr seit Zustellung der Ausgleichskasse zu. *
 2
-Personen, die nicht im Quellensteuerregister erfasst sind oder nach Absatz 1
+Personen, die nicht im Quellensteuerregister erfasst sind oder nach Abs. 1
 kein Gesuchs- oder Antragsformular erhalten haben und im Kanton wohnen
 oder sich aufhalten, können der Ausgleichskasse bis zum 31. Dezember des
 Anspruchsjahres schriftlich ein Gesuch um Prämienverbilligung stellen.
@@ -359,11 +391,16 @@ Anspruchsjahres schriftlich ein Gesuch um Prämienverbilligung stellen.
 Sie haben im dem Zuzugsjahr folgenden Kalenderjahr erstmals Anspruch auf
 Prämienverbilligung.
 4
-Das massgebende Jahreseinkommen für das Anspruchsjahr entspricht 70%
+Das massgebende Jahreseinkommen für das Anspruchsjahr entspricht 70 %
 des Bruttoeinkommens des Vor-Vorjahres. Im 1. Anspruchsjahr wird das im
 Zuzugsjahr erzielte Bruttoeinkommen auf 1 Jahr umgerechnet.
 5
-Die Berechnungseinheit wird analog zu § 9 Absatz 4 EG KVG1) bestimmt.
+Die Berechnungseinheit wird analog zu § 9 Abs. 4 EG KVG bestimmt.
+6
+Personen, die mindestens seit dem Vor-Vorjahr des Bezugsjahres zivilrechtlich verheiratet sind, werden zu einer Berechnungseinheit zusammengefasst. *
+7
+Bei Personen, die im Vorjahr des Bezugsjahres volljährig geworden sind, richtet sich das massgebende Jahreseinkommen und die Berechnungseinheit
+nach den Verhältnissen des Vorjahres. *
 
 5 Schlussbestimmungen
 § 19
@@ -376,19 +413,6 @@ b.
 die vollständige oder teilweise Abweisung der Prämienverbilligung,
 c.
 Rückforderungsverfügungen,
-d.
-die vollständige oder teilweise Abweisung von Gesuchen um Rückforderungserlass.
-e. * den Prämienverbilligungsaufschub.
-2
-Die Einsprache ist innert 30 Tagen seit Zustellung des Antragsformulars oder
-der Verfügung schriftlich und begründet der Ausgleichskasse einzureichen.
-3
-Das Einspracheverfahren ist parteientschädigungs- und kostenlos. Für das
-Verfahren gilt im Weiteren das Verwaltungsverfahrensgesetz 2).
-
-1) GS 32.474, SGS 362
-2) GS 29.677, SGS 175
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0694
@@ -396,27 +420,37 @@ GS 34.0694
 362.12
 
 9
+d.
 
+die vollständige oder teilweise Abweisung von Gesuchen um Rückforderungserlass.
+e. * den Prämienverbilligungsaufschub.
+2
+Die Einsprache ist innert 30 Tagen seit Zustellung des Antragsformulars oder
+der Verfügung schriftlich und begründet der Ausgleichskasse einzureichen.
+3
+Das Einspracheverfahren ist parteientschädigungs- und kostenlos. Für das
+Verfahren gilt im Weiteren das Verwaltungsverfahrensgesetz1).
 § 20
 Aufhebung bisherigen Rechts
 1
 Es werden aufgehoben:
 a.
-die Verordnung vom 3. Oktober 1995 1) über den Vollzug der Prämienverbilligung in der Krankenversicherung (Verordnung I zur Prämienverbilligung),
+die Verordnung vom 3. Oktober 1995 2) über den Vollzug der Prämienverbilligung in der Krankenversicherung (Verordnung I zur Prämienverbilligung),
 b.
-die Verordnung vom 3. Oktober 1995 2) über die Zuständigkeiten beim
+die Verordnung vom 3. Oktober 1995 3) über die Zuständigkeiten beim
 Vollzug der Prämienverbilligung in der Krankenversicherung (Verordnung
 II zur Prämienverbilligung),
 c.
-die Verordnung vom 24. September 1996 3) über den Zahlungsverzug von
+die Verordnung vom 24. September 19964) über den Zahlungsverzug von
 Krankenversicherten,
 d.
-die Verordnung vom 7. November 2000 4) über die Richtprämie für die Prämienverbilligung in der Krankenpflegeversicherung,
+die Verordnung vom 7. November 2000 5) über die Richtprämie für die
+Prämienverbilligung in der Krankenpflegeversicherung,
 e.
-die Verordnung vom 17. Oktober 20005) über die Prämienverbilligung in
+die Verordnung vom 17. Oktober 2000 6) über die Prämienverbilligung in
 der Krankenversicherung im Jahre 2002,
 f.
-der Regierungsratsbeschluss Nr. 1634 vom 16. Oktober 2001 6) über die
+der Regierungsratsbeschluss Nr. 1634 vom 16. Oktober 2001 7) über die
 Anpassung der Krankenversicherungsprämienverbilligung für 2002.
 § 21
 Inkrafttreten
@@ -429,7 +463,9 @@ Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 4)
 5)
 6)
+7)
 
+GS 29.677, SGS 175
 GS 32.257, SGS 362.12
 GS 32.263, SGS 362.13
 GS 32.564, SGS 362.14
@@ -1033,6 +1069,236 @@ geändert
 
 GS 2017.049
 
+28.08.2018
+
+01.01.2019
+
+§ 5 Abs. 1, lit. a.
+
+geändert
+
+GS 2018.058
+
+28.08.2018
+
+01.01.2019
+
+§ 5 Abs. 1, lit. b.
+
+geändert
+
+GS 2018.058
+
+28.08.2018
+
+01.01.2019
+
+§ 5 Abs. 1, lit. c.
+
+geändert
+
+GS 2018.058
+
+18.12.2018
+
+01.01.2019
+
+§ 3 Abs. 1
+
+geändert
+
+GS 2018.083
+
+18.12.2018
+
+01.01.2019
+
+§ 3a Abs. 1
+
+geändert
+
+GS 2018.083
+
+18.12.2018
+
+01.01.2019
+
+§ 3a Abs. 2
+
+eingefügt
+
+GS 2018.083
+
+18.12.2018
+
+01.01.2019
+
+§ 6 Abs. 1
+
+geändert
+
+GS 2018.083
+
+18.12.2018
+
+01.01.2019
+
+§ 7 Abs. 1
+
+geändert
+
+GS 2018.083
+
+18.12.2018
+
+01.01.2019
+
+§ 7 Abs. 1, lit. a.
+
+eingefügt
+
+GS 2018.083
+
+18.12.2018
+
+01.01.2019
+
+§ 7 Abs. 1, lit. b.
+
+eingefügt
+
+GS 2018.083
+
+18.12.2018
+
+01.01.2019
+
+§ 7 Abs. 1, lit. c.
+
+eingefügt
+
+GS 2018.083
+
+18.12.2018
+
+01.01.2019
+
+§ 7 Abs. 2
+
+aufgehoben
+
+GS 2018.083
+
+18.12.2018
+
+01.01.2019
+
+§ 10 Abs. 1
+
+geändert
+
+GS 2018.083
+
+18.12.2018
+
+01.01.2019
+
+§ 10 Abs. 1bis
+
+eingefügt
+
+GS 2018.083
+
+18.12.2018
+
+01.01.2019
+
+§ 11 Abs. 1
+
+geändert
+
+GS 2018.083
+
+18.12.2018
+
+01.01.2019
+
+§ 14a Abs. 1bis
+
+eingefügt
+
+GS 2018.083
+
+18.12.2018
+
+01.01.2019
+
+§ 14b Abs. 1, lit. a.
+
+geändert
+
+GS 2018.083
+
+18.12.2018
+
+01.01.2019
+
+§ 14b Abs. 1, lit. b.
+
+geändert
+
+GS 2018.083
+
+18.12.2018
+
+01.01.2019
+
+§ 14c Abs. 1bis
+
+geändert
+
+GS 2018.083
+
+18.12.2018
+
+01.01.2019
+
+§ 14c Abs. 2
+
+geändert
+
+GS 2018.083
+
+18.12.2018
+
+01.01.2019
+
+§ 16 Abs. 1
+
+geändert
+
+GS 2018.083
+
+18.12.2018
+
+01.01.2019
+
+§ 16 Abs. 3
+
+geändert
+
+GS 2018.083
+
+18.12.2018
+
+01.01.2019
+
+§ 18 Abs. 1
+
+geändert
+
+GS 2018.083
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0694
@@ -1040,6 +1306,63 @@ GS 34.0694
 362.12
 
 12
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+18.12.2018
+
+01.01.2019
+
+§ 18 Abs. 3bis
+
+eingefügt
+
+GS 2018.083
+
+18.12.2018
+
+01.01.2019
+
+§ 18c Abs. 1bis
+
+eingefügt
+
+GS 2018.083
+
+18.12.2018
+
+01.01.2019
+
+§ 18c Abs. 6
+
+eingefügt
+
+GS 2018.083
+
+18.12.2018
+
+01.01.2019
+
+§ 18c Abs. 7
+
+eingefügt
+
+GS 2018.083
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0694
+
+362.12
+
+13
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1062,6 +1385,16 @@ Erstfassung
 
 GS 34.0694
 
+§ 3 Abs. 1
+
+18.12.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.083
+
 § 3a
 
 28.11.2006
@@ -1071,6 +1404,26 @@ GS 34.0694
 eingefügt
 
 GS 35.1040
+
+§ 3a Abs. 1
+
+18.12.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.083
+
+§ 3a Abs. 2
+
+18.12.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.083
 
 §4
 
@@ -1142,6 +1495,16 @@ geändert
 
 GS 2015.061
 
+§ 5 Abs. 1, lit. a.
+
+28.08.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.058
+
 § 5 Abs. 1, lit. b.
 
 27.10.2015
@@ -1151,6 +1514,16 @@ GS 2015.061
 geändert
 
 GS 2015.061
+
+§ 5 Abs. 1, lit. b.
+
+28.08.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.058
 
 § 5 Abs. 1, lit. c.
 
@@ -1162,6 +1535,26 @@ geändert
 
 GS 2015.061
 
+§ 5 Abs. 1, lit. c.
+
+28.08.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.058
+
+§ 6 Abs. 1
+
+18.12.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.083
+
 § 6 Abs. 2
 
 25.10.2005
@@ -1172,6 +1565,46 @@ geändert
 
 GS 35.710
 
+§ 7 Abs. 1
+
+18.12.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.083
+
+§ 7 Abs. 1, lit. a.
+
+18.12.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.083
+
+§ 7 Abs. 1, lit. b.
+
+18.12.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.083
+
+§ 7 Abs. 1, lit. c.
+
+18.12.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.083
+
 § 7 Abs. 2
 
 28.11.2006
@@ -1181,6 +1614,16 @@ GS 35.710
 geändert
 
 GS 35.1040
+
+§ 7 Abs. 2
+
+18.12.2018
+
+01.01.2019
+
+aufgehoben
+
+GS 2018.083
 
 § 7 Abs. 3
 
@@ -1312,6 +1755,43 @@ geändert
 
 GS 2014.101
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0694
+
+362.12
+
+14
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 10 Abs. 1
+
+18.12.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.083
+
+§ 10 Abs. 1bis
+
+18.12.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.083
+
 § 10 Abs. 2
 
 19.12.2006
@@ -1351,6 +1831,16 @@ GS 2014.101
 eingefügt
 
 GS 2014.101
+
+§ 11 Abs. 1
+
+18.12.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.083
 
 § 13 Abs. 1
 
@@ -1422,6 +1912,16 @@ eingefügt
 
 GS 2014.101
 
+§ 14a Abs. 1bis
+
+18.12.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.083
+
 § 14b
 
 30.09.2014
@@ -1432,22 +1932,25 @@ eingefügt
 
 GS 2014.101
 
-* Änderungstabellen am Schluss des Erlasses
+§ 14b Abs. 1, lit. a.
 
-GS 34.0694
+18.12.2018
 
-362.12
+01.01.2019
 
-13
-Element
+geändert
 
-Beschluss
+GS 2018.083
 
-Inkraft seit
+§ 14b Abs. 1, lit. b.
 
-Wirkung
+18.12.2018
 
-Publiziert mit
+01.01.2019
+
+geändert
+
+GS 2018.083
 
 § 14c
 
@@ -1479,6 +1982,16 @@ eingefügt
 
 GS 2017.049
 
+§ 14c Abs. 1bis
+
+18.12.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.083
+
 § 14c Abs. 2
 
 19.09.2017
@@ -1488,6 +2001,16 @@ GS 2017.049
 geändert
 
 GS 2017.049
+
+§ 14c Abs. 2
+
+18.12.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.083
 
 § 15
 
@@ -1519,6 +2042,26 @@ geändert
 
 GS 37.775
 
+§ 16 Abs. 1
+
+18.12.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.083
+
+§ 16 Abs. 3
+
+18.12.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.083
+
 § 17 Abs. 1
 
 21.12.2004
@@ -1528,6 +2071,16 @@ GS 37.775
 geändert
 
 GS 35.436
+
+§ 18 Abs. 1
+
+18.12.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.083
 
 § 18 Abs. 1bis
 
@@ -1548,6 +2101,16 @@ GS 2014.101
 geändert
 
 GS 37.775
+
+§ 18 Abs. 3bis
+
+18.12.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.083
 
 § 18 Abs. 4bis
 
@@ -1618,6 +2181,53 @@ GS 2016.030
 eingefügt
 
 GS 2016.030
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0694
+
+362.12
+
+15
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 18c Abs. 1bis
+
+18.12.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.083
+
+§ 18c Abs. 6
+
+18.12.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.083
+
+§ 18c Abs. 7
+
+18.12.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.083
 
 § 19 Abs. 1, lit. e.
 
