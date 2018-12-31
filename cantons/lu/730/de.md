@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "730"
 title: "Enteignungsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/730/versions/3199/show_as_json"
+version: "2019-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/730/versions/3330/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11409"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Enteignungsgesetz
 
 (EntG)
 
-vom 29.06.1970 (Stand 01.01.2018)
+vom 29.06.1970 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -332,9 +332,11 @@ beschliesst:
 - h. Rückforderungsrecht des Enteigneten und die damit zusammenhängenden Begehren (§ 75);
 - i. alle anderen Begehren, die der Schätzungskommission in diesem Gesetz oder durch Vereinbarung zum Entscheid übertragen werden.
 
+<sup>1<sup>bis</sup></sup> Der Präsident der Schätzungskommission entscheidet in sämtlichen Verfahren, die ohne Entscheid in der Sache beendet werden können. \*
+
 <sup>2</sup> Sind der Schätzungskommission in anderen Gesetzen weitere Aufgaben übertragen, so gelten, unter Vorbehalt abweichender Vorschriften, sinngemäss die Bestimmungen dieses Gesetzes.
 
-<sup>3</sup> Die Schätzungskommission entscheidet selber über ihre Zuständigkeit. Der Entscheid ist rekursfähig[^9].
+<sup>3</sup> Die Schätzungskommission entscheidet selber über ihre Zuständigkeit. Der Entscheid ist beschwerdefähig. \*
 
 ###### § 40a \* …
 
@@ -510,7 +512,7 @@ beschliesst:
 
 <sup>2</sup> Mangels anderer Vereinbarungen der Parteien erlöschen die auf dem enteigneten Eigentum lastenden beschränkten dinglichen und im Grundbuch vorgemerkten persönlichen Rechte, auch wenn sie trotz der ergangenen Aufforderung nicht angemeldet und von der Schätzungskommission nicht geschätzt worden sind. Vorbehalten bleibt § 55 Absatz 1.
 
-###### § 63 IV. Ausschluss von Handänderungssteuern[^10]
+###### § 63 IV. Ausschluss von Handänderungssteuern[^9]
 
 <sup>1</sup> Für den Eigentumsübergang infolge Enteignung dürfen keine Handänderungssteuern erhoben werden. Dies gilt auch bei gütlichen Einigungen über die Entschädigung nach den §§ 49 und 57 Absatz 2.
 
@@ -614,7 +616,7 @@ beschliesst:
 
 <sup>2</sup> Zur Einleitung des Schätzungsverfahrens sind sowohl der von der Eigentumsbeschränkung Betroffene als auch das Gemeinwesen berechtigt.
 
-<sup>3</sup> Bei Entschädigungsansprüchen infolge der Reduktion überdimensionierter Bauzonen nach Artikel 15 Absatz 2 des Raumplanungsgesetzes[^11] ist dem Kanton Luzern die Gelegenheit zu eröffnen, sich als Partei am Verfahren zu beteiligen. \*
+<sup>3</sup> Bei Entschädigungsansprüchen infolge der Reduktion überdimensionierter Bauzonen nach Artikel 15 Absatz 2 des Raumplanungsgesetzes[^10] ist dem Kanton Luzern die Gelegenheit zu eröffnen, sich als Partei am Verfahren zu beteiligen. \*
 
 ###### § 79 IV. Frist
 
@@ -687,18 +689,18 @@ beschliesst:
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle damit in Widerspruch stehenden Bestimmungen aufgehoben, sofern sie nicht in Absatz 2 vorbehalten sind. Aufgehoben werden insbesondere:
 
-- a. das Gesetz über Entschädigungsleistungen bei Abtretung von Grund und Boden oder Gebäulichkeiten vom 24. Wintermonat 1830[^12];
-- b. die §§ 78 und 79 des Strassengesetzes vom 15. September 1964[^13];
-- c. die §§ 41–64 des Baugesetzes für die Einwohnergemeinde Luzern vom 13. Dezember 1966[^14].
+- a. das Gesetz über Entschädigungsleistungen bei Abtretung von Grund und Boden oder Gebäulichkeiten vom 24. Wintermonat 1830[^11];
+- b. die §§ 78 und 79 des Strassengesetzes vom 15. September 1964[^12];
+- c. die §§ 41–64 des Baugesetzes für die Einwohnergemeinde Luzern vom 13. Dezember 1966[^13].
 
 <sup>2</sup> Vorbehalten bleiben:
 
-- a. \* die §§ 13, 14 und 62 bis 76 des Strassengesetzes[^15], ausgenommen die §§ 66 Absatz 3 und 71 Absatz 3;
+- a. \* die §§ 13, 14 und 62 bis 76 des Strassengesetzes[^14], ausgenommen die §§ 66 Absatz 3 und 71 Absatz 3;
 - b. \* …
 - c. \* § 29 des Weggesetzes 47 Eingefügt durch Weggesetz vom 23. Oktober 1990, in Kraft seit dem 1. Januar 1991 (G 1991 3). ;
 - d. \* § 13 des Gesetzes über die Geoinformation und die amtliche Vermessung (Geoinformationsgesetz) vom 8. September 2003 48 Eingefügt durch Geoinformationsgesetz vom 8. September 2003, in Kraft seit dem 1. Januar 2004 (G 2003 321).
 
-<sup>3</sup> Das Strassengesetz[^16] wird wie folgt abgeändert:[^17]
+<sup>3</sup> Das Strassengesetz[^15] wird wie folgt abgeändert:[^16]
 
 ###### § 89 \* II. Vollzug
 
@@ -716,7 +718,7 @@ beschliesst:
 
 ###### § 90 IV. Inkrafttreten
 
-<sup>1</sup> Das Gesetz tritt am 1. Januar 1971 in Kraft. Es ist vom Regierungsrat zu veröffentlichen[^18].
+<sup>1</sup> Das Gesetz tritt am 1. Januar 1971 in Kraft. Es ist vom Regierungsrat zu veröffentlichen[^17].
 
 <sup>2</sup> Es findet Anwendung auf alle Enteignungen, für die im Zeitpunkt des Inkrafttretens das Schätzungsverfahren noch nicht eingeleitet ist.
 
@@ -742,6 +744,8 @@ G XVII 607
 | § 39 | 16.03.2015 | 01.01.2016 | Titel geändert | G 2015 201 |
 | § 39 Abs. 2 | 03.07.1972 | 01.06.1973 | geändert | G XVIII 193 |
 | § 40 | 02.05.2005 | 01.01.2006 | Titel geändert | G 2005 205 |
+| § 40 Abs. 1<sup>bis</sup> | 10.09.2018 | 01.01.2019 | eingefügt | G 2018-063 |
+| § 40 Abs. 3 | 10.09.2018 | 01.01.2019 | geändert | G 2018-063 |
 | § 40a | 16.03.2015 | 01.01.2016 | aufgehoben | G 2015 201 |
 | § 40b | 16.03.2015 | 01.01.2016 | aufgehoben | G 2015 201 |
 | § 41 | 16.06.2008 | 01.01.2009 | geändert | G 2008 333 |
@@ -805,6 +809,8 @@ G XVII 607
 | 16.03.2015 | 01.01.2016 | § 89 | geändert | G 2015 201 |
 | 16.03.2015 | 01.01.2016 | § 89b | eingefügt | G 2015 201 |
 | 19.06.2017 | 01.01.2018 | § 78 Abs. 3 | eingefügt | G 2017-104 |
+| 10.09.2018 | 01.01.2019 | § 40 Abs. 1<sup>bis</sup> | eingefügt | G 2018-063 |
+| 10.09.2018 | 01.01.2019 | § 40 Abs. 3 | geändert | G 2018-063 |
 
 [^1]: GR 1969 390
 [^2]: Massgebend ist vor allem das Bundesgesetz vom 20. Juni 1930 über die Enteignung (SR 711).
@@ -814,13 +820,12 @@ G XVII 607
 [^6]: SR 220
 [^7]: SR 210
 [^8]: SRL Nr. 260
-[^9]: Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (G XVIII 193), ist der Ausdruck «rekursfähig» überholt; neue Bezeichnung: «beschwerdefähig».
-[^10]: Gemäss Gesetz über die Handänderungssteuer vom 28. Juni 1983, in Kraft seit dem 1. Januar 1984 (G 1983 151), wurde der Ausdruck «Handänderungsgebühren» durch «Handänderungssteuern» ersetzt.
-[^11]: SR 700
-[^12]: Nullband 294
-[^13]: SRL Nr. 755
-[^14]: SRL Nr. 737. Mit Ausnahme von § 24 wurden alle übrigen §§ per 1. April 1990 aufgehoben (SRL Nr. 736a) (G 1990 445). § 24 wurde per 10. März 1993 aufgehoben (SRL Nr. 736b) (G 1993 170).
+[^9]: Gemäss Gesetz über die Handänderungssteuer vom 28. Juni 1983, in Kraft seit dem 1. Januar 1984 (G 1983 151), wurde der Ausdruck «Handänderungsgebühren» durch «Handänderungssteuern» ersetzt.
+[^10]: SR 700
+[^11]: Nullband 294
+[^12]: SRL Nr. 755
+[^13]: SRL Nr. 737. Mit Ausnahme von § 24 wurden alle übrigen §§ per 1. April 1990 aufgehoben (SRL Nr. 736a) (G 1990 445). § 24 wurde per 10. März 1993 aufgehoben (SRL Nr. 736b) (G 1993 170).
+[^14]: SRL Nr. 755
 [^15]: SRL Nr. 755
-[^16]: SRL Nr. 755
-[^17]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
-[^18]: Das Enteignungsgesetz wurde am 11. Juli 1970 im Kantonsblatt veröffentlicht (K 1970 973). Gegen dieses Gesetz wurde das Referendum ergriffen. In der Volksabstimmung vom 7. Februar 1971 wurde das Enteignungsgesetz angenommen (K 1971 314).
+[^16]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
+[^17]: Das Enteignungsgesetz wurde am 11. Juli 1970 im Kantonsblatt veröffentlicht (K 1970 973). Gegen dieses Gesetz wurde das Referendum ergriffen. In der Volksabstimmung vom 7. Februar 1971 wurde das Enteignungsgesetz angenommen (K 1971 314).
