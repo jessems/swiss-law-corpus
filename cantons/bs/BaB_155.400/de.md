@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 155.400"
 title: "Reglement über die Organisation der Bürgerkorporation Kleinhüningen"
 lang: "de"
-version: "1990-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20155.400/versions/4510/show_as_json"
+version: "2019-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20155.400/versions/4543/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5032"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Organisation der Bürgerkorporation Kleinhüningen
 
 (Korporationsordnung)
 
-Vom 20. Februar 1990 (Stand 1. Juli 1990)
+Vom 20. Februar 1990 (Stand 1. Januar 2019)
 
 Der Bürgerrat der Stadt Basel,
 
@@ -45,6 +45,8 @@ erlässt folgendes Reglement über die Organisation der Bürgerkorporation Klein
 - b) seinen Wohnsitz ausserhalb des Gemeindebezirkes hat, jedoch in direkter Linie im Mannesstamm von einem Mitglied des Grundstockes, wie er in § 21 umschrieben ist, abstammt.
 
 Diese Bedingungen müssen bereits bei der Anmeldung erfüllt sein.
+
+<sup>1<sup>bis</sup></sup> Durch Beschluss der Korporationsversammlung können Frauen den Männern gleichgestellt werden. In diesem Fall gelten die in dieser Ordnung umschriebenen Rechte und Pflichten auch für Frauen. \*
 
 <sup>2</sup> Mindestens zweijähriger Grundbesitz im Gemeindebezirk kann dem Wohnsitz daselbst gleichgesetzt werden, wenn dieser von persönlicher und wirtschaftlicher Bedeutung ist und der Grundeigentümer im Kanton Basel-Stadt wohnt; dasselbe gilt, bei Wohnsitz im Kanton Basel-Stadt, für einen, eine Verbundenheit mit dem Gemeindebezirk schaffenden, beruflichen Mittelpunkt.
 
@@ -217,12 +219,14 @@ KB 11.04.1990
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 20.02.1990 | 01.07.1990 | Erlass | Erstfassung | KB 11.04.1990 |
+| 13.11.2018 | 01.01.2019 | § 2 Abs. 1<sup>bis</sup> | eingefügt | KB 28.11.2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.02.1990 | 01.07.1990 | Erstfassung | KB 11.04.1990 |
+| § 2 Abs. 1<sup>bis</sup> | 13.11.2018 | 01.01.2019 | eingefügt | KB 28.11.2018 |
 
 [^1]: BaB 171.300.
 [^2]: SG 170.100.
