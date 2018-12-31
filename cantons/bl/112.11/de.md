@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "112.11"
 title: "Verordnung über die Gebühren im Ausländerrecht"
 lang: "de"
-version: "2013-03-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/112.11/versions/2231/show_as_json"
+version: "2019-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/112.11/versions/2241/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3259"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Gebühren im Ausländerrecht \*
 
-Vom 06.05.2003 (Stand 01.03.2013)
+Vom 06.05.2003 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -39,11 +39,11 @@ beschliesst:
 
 <sup>1</sup> Die kantonalen Gebührenansätze entsprechen den Höchstbeträgen gemäss Art. 8 der Gebührenverordnung AuG[^5].
 
-###### § 5 \* Besondere Gebühren des Amts für Migration \*
+###### § 5 \* Besondere Gebühren des Amts für Migration und Bürgerrecht \*
 
 <sup>1</sup> ... \*
 
-<sup>2</sup> Die Gebühren des Amtes für Migration betragen für:
+<sup>2</sup> Die Gebühren des Amtes für Migration und Bürgerrecht betragen für: \*
 
 - a. Bescheinigungen
 - b. Aktenherausgabe und Aktenversand
@@ -97,6 +97,8 @@ GS 34.0944
 | 15.01.2013 | 01.03.2013 | § 5 Abs. 1 | aufgehoben | wg. GS 38.12 |
 | 15.01.2013 | 01.03.2013 | § 5 Abs. 2, Bst. d. | geändert | wg. GS 38.12 |
 | 15.01.2013 | 01.03.2013 | § 5 Abs. 3 | geändert | wg. GS 38.12 |
+| 05.06.2018 | 01.01.2019 | § 5 | Titel geändert | GS 2018.040 |
+| 05.06.2018 | 01.01.2019 | § 5 Abs. 2 | geändert | GS 2018.040 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -110,7 +112,9 @@ GS 34.0944
 | § 4 | 15.01.2013 | 01.03.2013 | totalrevidiert | wg. GS 38.12 |
 | § 5 | 12.08.2003 | 01.09.2003 | totalrevidiert | GS 34.1136 |
 | § 5 | 15.01.2013 | 01.03.2013 | Titel geändert | wg. GS 38.12 |
+| § 5 | 05.06.2018 | 01.01.2019 | Titel geändert | GS 2018.040 |
 | § 5 Abs. 1 | 15.01.2013 | 01.03.2013 | aufgehoben | wg. GS 38.12 |
+| § 5 Abs. 2 | 05.06.2018 | 01.01.2019 | geändert | GS 2018.040 |
 | § 5 Abs. 2, Bst. d. | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
 | § 5 Abs. 3 | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
 
