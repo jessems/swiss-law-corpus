@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.3.1"
 title: "Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "fr"
-version: "2016-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.3.1/versions/5585/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.3.1/versions/6351/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6057"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Loi sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité
 
-du 16.11.1965 (version entrée en vigueur le 01.01.2016)
+du 16.11.1965 (version entrée en vigueur le 01.01.2019)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -131,7 +131,7 @@ Décrète:
 
 ###### Art. 22 Disposition transitoire
 
-<sup>1</sup> Jusqu'au 31 décembre 2018, l'Etat prend en charge 100 % de la contribution prévue à l'article 14 let. b.
+<sup>1</sup> Jusqu'au 31 décembre 2021, l'Etat prend en charge 100 % de la contribution prévue à l'article 14 al. 1 let. b.
 
 <sup>2</sup> Durant cette période, l'application des dispositions de l'article 15 est suspendue.
 
@@ -194,13 +194,14 @@ BL/AGS 1965 f 192 / d 195
 | 10.10.2007 | Art. 2<sup>bis</sup> | abrogé | 01.01.2008 | 2007_097 |
 | 10.10.2007 | Art. 17 | modifié | 01.01.2008 | 2007_097 |
 | 10.10.2007 | Art. 19 | modifié | 01.01.2008 | 2007_097 |
-| 14.11.2007 | Art. 17 | modifié | 01.01.2008 | 2007_107 + 2008_001 |
+| 08.01.2008 | Art. 17 | modifié | 01.01.2008 | 2008_001 |
 | 16.11.2009 | Art. 15 | modifié | 01.01.2011 | 2009_123 |
 | 11.11.2010 | Art. 22 | modifié | 01.01.2011 | 2010_123 |
 | 15.06.2012 | Art. 1 | modifié | 01.01.2013 | 2012_052 |
 | 17.11.2015 | Art. 12 | modifié | 01.01.2016 | 2015_113 |
 | 17.11.2015 | Art. 13 | modifié | 01.01.2016 | 2015_113 |
 | 17.11.2015 | Art. 22 | modifié | 01.01.2016 | 2015_113 |
+| 13.12.2018 | Art. 22 al. 1 | modifié | 01.01.2019 | 2018_123 |
 
 # Tableau des modifications – Par article
 
@@ -241,7 +242,7 @@ BL/AGS 1965 f 192 / d 195
 | Art. 16 | abrogé | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 17 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 17 | modifié | 10.10.2007 | 01.01.2008 | 2007_097 |
-| Art. 17 | modifié | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 17 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 18 | modifié | 11.11.1970 | 01.01.1971 | BL/AGS 1970 f 97 / d 101 |
 | Art. 18 | abrogé | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 19 | modifié | 10.10.2007 | 01.01.2008 | 2007_097 |
@@ -252,3 +253,4 @@ BL/AGS 1965 f 192 / d 195
 | Art. 22 | modifié | 12.06.2007 | 01.01.2008 | 2007_066 |
 | Art. 22 | modifié | 11.11.2010 | 01.01.2011 | 2010_123 |
 | Art. 22 | modifié | 17.11.2015 | 01.01.2016 | 2015_113 |
+| Art. 22 al. 1 | modifié | 13.12.2018 | 01.01.2019 | 2018_123 |
