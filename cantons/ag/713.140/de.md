@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.140"
 title: "Grossratsbeschluss über den kantonalen Richtplan"
 lang: "de"
-version: "2018-12-29"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.140/versions/2684/show_as_json"
+version: "2019-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.140/versions/2685/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1544"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Grossratsbeschluss über den kantonalen Richtplan
 
-Vom 20.09.2011 (Stand 29.12.2018)
+Vom 20.09.2011 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -64,7 +64,7 @@ Veröffentlichung: 16. Dezember 2011
 # Anhänge
 
 - [Anhang 01: Richtplan-Änderungen](#)
-- [Anhang 1: Anpassungen des kantonalen Richtplans](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/21137)
+- [Anhang 1: Anpassungen des kantonalen Richtplans](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/21145)
 
 # Änderungstabelle - Nach Beschluss
 
@@ -103,6 +103,7 @@ Veröffentlichung: 16. Dezember 2011
 | 27.06.2017 | 28.08.2017 | Anhang 1 | Inhalt geändert | 2017/6-04 |
 | 07.11.2017 | 26.02.2018 | Anhang 1 | Inhalt geändert | 2018/1-07 |
 | 12.12.2017 | 26.02.2018 | Anhang 1 | Inhalt geändert | 2018/1-09 |
+| 09.01.2018 | 01.01.2019 | Anhang 1 | Inhalt geändert | 2018/7-02 |
 | 04.09.2018 | 29.12.2018 | Anhang 1 | Inhalt geändert | 2018/7-06 |
 
 # Änderungstabelle - Nach Paragraph
@@ -142,6 +143,7 @@ Veröffentlichung: 16. Dezember 2011
 | Anhang 1 | 27.06.2017 | 28.08.2017 | Inhalt geändert | 2017/6-04 |
 | Anhang 1 | 07.11.2017 | 26.02.2018 | Inhalt geändert | 2018/1-07 |
 | Anhang 1 | 12.12.2017 | 26.02.2018 | Inhalt geändert | 2018/1-09 |
+| Anhang 1 | 09.01.2018 | 01.01.2019 | Inhalt geändert | 2018/7-02 |
 | Anhang 1 | 04.09.2018 | 29.12.2018 | Inhalt geändert | 2018/7-06 |
 
 [^1]: SAR 713.100
