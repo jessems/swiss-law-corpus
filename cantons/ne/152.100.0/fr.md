@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.0"
 title: "Arrêté fixant les attributions et l'organisation des départements et de la chancellerie d'Etat"
 lang: "fr"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/60459/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/60460/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11437"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ et de la chancellerie d'Etat
 
 Etat au
 er
-1 juin 2017
+1 janvier 2019
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -426,7 +426,6 @@ Département de l'économie et de l'action sociale (DEAS) 24)
 Secrétariat général
 Office de conciliation en matière du travail
 Service de l'économie
-Office de promotion économique
 Office du registre du commerce
 Service de l'emploi
 Office du marché du travail
@@ -451,8 +450,12 @@ Service d'achat, de logistique et des imprimés
 
 24)
 
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1
+er
+décembre 2018 (FO 2018 N° 51) avec effet au 1 janvier 2019
+
 er
 
-Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
+mai 2017 et A du 19
 
 7
