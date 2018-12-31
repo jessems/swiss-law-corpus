@@ -4,8 +4,8 @@ sr: "412.101.220.59"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/666"
 title: "Ordinanza della SEFRI dell' 11 luglio 2007 sulla formazione professionale di base Assistente d'ufficio con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/666/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2007-666-20130101-it-xml.xml"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/666/20190101/it/xml/fedlex-data-admin-ch-eli-cc-2007-666-20190101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI**[^1]** <br>sulla formazione professionale di base <br>Assistente d’ufficio con certificato federale <br>di formazione pratica (CFP)
 
-dell’11 luglio 2007 (Stato 1° gennaio 2013) (Stato 1° gennaio 2013)
+dell’11 luglio 2007 (Stato 1° gennaio 2019)
 
 | 68103 | Assistente d’ufficio CFP |
 |---|---|
@@ -58,7 +58,7 @@ Gli assistenti d’ufficio CFP svolgono, in particolare, le seguenti attività e
 
 La competenza professionale comprende conoscenze e capacità nei seguenti ambiti:
 
-- a. gestione dei clienti;
+- a.[^4] comunicazione nell’azienda e gestione dei clienti;
 - b. redazione di documenti;
 - c. lavori nell’ambito di procedure aziendali;
 - d. pianificazione di scadenze;
@@ -67,29 +67,25 @@ La competenza professionale comprende conoscenze e capacità nei seguenti ambiti
 - g. comprensione di interrelazioni in «economia e società»;
 - h. padronanza della lingua standard e delle diverse forme di comunicazione.
 
-###### Art. 5 Competenza metodologica
+###### Art. 5[^5] Competenze metodologiche
 
 La competenza metodologica comprende conoscenze e capacità nei seguenti ambiti:
 
-- a. metodologia di lavoro/utilizzo di fonti d’informazione;
-- b. tecniche di presentazione;
-- c. definizione di obiettivi e priorità.
+- a. efficienza e sistematicità nel lavoro;
+- b. pensiero e azione interdisciplinare;
+- c. efficacia nella negoziazione e nella consulenza;
+- d. presentazione efficace.
 
-###### Art. 6 Competenza sociale e personale
+###### Art. 6[^6] Competenza sociale e personale
 
 La competenza sociale e personale comprende conoscenze e capacità nei seguenti ambiti:
 
-- a. riconoscimento e riflessione sulle proprie capacità;
+- a. disponibilità a fornire buone prestazioni lavorative;
 - b. capacità di comunicazione;
-- c. capacità di gestire i conflitti/di accettare le critiche;
-- d. comportamento orientato alla clientela;
-- e. disponibilità ad apprendere;
-- f. motivazione/efficienza;
-- g. autonomia;
-- h. capacità di lavorare in gruppo/collaborazione;
-- i. comportamento economico ed ecologico;
-- j. forme comportamentali/modo di presentarsi/cura del proprio aspetto;
-- k. affidabilità/rispetto delle scadenze/adempimento dei compiti assegnati.
+- c. capacità di lavorare in gruppo;
+- d. forme comportamentali;
+- e. capacità di apprendimento;
+- f. coscienza ecologica.
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
 
@@ -105,9 +101,9 @@ La competenza sociale e personale comprende conoscenze e capacità nei seguenti 
 
 <sup>1</sup> La formazione professionale pratica si svolge in media su 3,5 giorni alla settimana per tutta la durata della formazione professionale di base.
 
-<sup>2</sup> L’insegnamento scolastico obbligatorio comprende 820 lezioni. Esso include 100 lezioni per l’insegnamento dello sport.
+<sup>2</sup> L’insegnamento scolastico obbligatorio comprende 820 lezioni. Esso include 80 lezioni per l’insegnamento dello sport.[^7]
 
-<sup>3</sup> I corsi interaziendali hanno una durata complessiva minima di quattro e massima di sei giornate di otto ore.
+<sup>3</sup> I corsi interaziendali comprendono sette giornate di otto ore.[^8]
 
 ###### Art. 9 Lingua d’insegnamento
 
@@ -119,7 +115,7 @@ La competenza sociale e personale comprende conoscenze e capacità nei seguenti 
 
 ###### Art. 10 Piano di formazione
 
-<sup>1</sup> Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano di formazione, redatto dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^9] della competente organizzazione del mondo del lavoro.[^10]
 
 <sup>2</sup>
 
@@ -143,7 +139,7 @@ Il piano di formazione stabilisce inoltre:
 
 ###### Art. 11 Cultura generale
 
-<sup>1</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^4] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>1</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^11] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> L’insegnamento di cultura generale è conforme al profilo specifico, alle esigenze e all’esperienza degli assistenti d’ufficio CFP; i contenuti vengono concretizzati di conseguenza nel piano di formazione.
 
@@ -156,31 +152,26 @@ I contenuti dell’insegnamento di cultura generale vengono impartiti nelle segu
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata <br>dall’azienda
 
-###### Art. 12 Requisiti professionali minimi richiesti ai formatori
+###### Art. 12 Requisiti professionali richiesti ai formatori[^12]
 
-I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
+Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:[^13]
 
 - a. attestato federale di capacità di impiegato di commercio e almeno tre anni di pratica professionale nel campo d’insegnamento;
 - b. attestato federale di capacità di una professione affine con le necessarie conoscenze professionali nel campo di attività dell’assistente d’ufficio CFP e almeno tre anni di pratica professionale nel campo d’insegnamento;
 - c. diploma di formazione professionale superiore di livello terziario in ambito pertinente;
 - d. diploma universitario di livello terziario in ambito pertinente e almeno due anni di pratica professionale nel campo d’insegnamento.
 
-###### Art. 13 Numero massimo di persone in formazione
+###### Art. 13[^14] Numero massimo di persone in formazione in azienda
 
-<sup>1</sup>
+<sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.
 
-In un’azienda può svolgere il tirocinio una persona in formazione se:
+<sup>2</sup> Per ogni altro specialista impiegato al 100 per cento o per ogni due specialisti in più impiegati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.
 
-- a. è occupato al 100 per cento un formatore qualificato; oppure
-- b. sono occupati due formatori qualificati, ciascuno almeno al 60 per cento.
+<sup>3</sup> È considerato specialista il titolare di un attestato federale di capacità, di un certificato federale di formazione pratica o di una qualifica equivalente nel campo della persona in formazione.
 
-<sup>2</sup> Quando una persona arriva all’ultimo anno della formazione professionale di base, un’altra persona in formazione può iniziare il tirocinio.
+<sup>4</sup> Nelle aziende che possono impiegare soltanto una persona in formazione una seconda persona può iniziare il tirocinio quando la prima inizia l’ultimo anno della formazione professionale di base.
 
-<sup>3</sup> Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in più.
-
-<sup>4</sup> È considerato specialista il titolare di un attestato federale di capacità o di un certificato federale di formazione pratica nel campo della persona in formazione o chi dispone di una qualifica equivalente.
-
-<sup>5</sup> In casi particolari l’autorità cantonale può autorizzare il superamento del numero massimo di persone in formazione per le aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
+<sup>5</sup> In casi particolari l’autorità cantonale può autorizzare un numero maggiore di persone in formazione nelle aziende che da più anni svolgono la loro funzione di formazione con risultati particolarmente positivi.
 
 # Sezione 7: Documentazione dell’apprendimento e delle prestazioni, cooperazione fra i luoghi di formazione
 
@@ -194,7 +185,7 @@ La persona in formazione tiene una documentazione dell’apprendimento, in cui a
 
 <sup>2</sup> Il formatore rileva, una volta al semestre, le prestazioni della persona in formazione mediante controlli delle competenze nel modulo «diagramma delle competenze».
 
-<sup>3</sup> I controlli delle competenze vengono espressi in tre livelli. Il numero di punti che può essere conseguito per ogni obiettivo di valutazione e per ogni livello è definito nel piano di formazione.
+<sup>3</sup> Per i controlli delle competenze sono previsti quattro livelli. Il numero di punti che può essere conseguito per ogni obiettivo di valutazione e per ogni livello è definito nel piano di formazione.[^15]
 
 <sup>4</sup> La valutazione di cui al capoverso 3 confluisce nella valutazione del campo di qualificazione «pratica professionale» (art. 21 cpv. 1 lett. a).
 
@@ -202,15 +193,13 @@ La persona in formazione tiene una documentazione dell’apprendimento, in cui a
 
 Gli operatori della formazione scolastica e della formazione di base organizzata dalla scuola documentano le prestazioni delle persone in formazione nelle materie insegnate e consegnano loro una pagella alla fine di ogni semestre.
 
-###### Art. 17 Corsi interaziendali
+###### Art. 17[^16] Corsi interaziendali
 
-<sup>1</sup> Gli operatori dei corsi interaziendali documentano le prestazioni delle persone in formazione nei corsi frequentati mediante controlli delle competenze nel modulo «diagramma delle competenze».
+<sup>1</sup> Gli operatori dei corsi interaziendali documentano le prestazioni delle persone in formazione nei corsi frequentati mediante controlli delle competenze, espressi in punti; questi controlli sono definiti nel piano di formazione.
 
-<sup>2</sup> I controlli delle competenze vengono espressi in tre livelli. Il numero di punti che può essere conseguito per ogni obiettivo di valutazione e per ogni livello è definito nel piano di formazione.
+<sup>2</sup> La valutazione confluisce nella valutazione del campo di qualificazione «pratica professionale» (art. 21 cpv. 2).
 
-<sup>3</sup> La valutazione di cui al capoverso 2 confluisce nella valutazione del campo di qualificazione «pratica professionale» (art. 21 cpv. 1 lett. a).
-
-###### Art. 18 Cooperazione fra i luoghi di formazione per il passaggio <br>alla formazione AFC
+###### Art. 18 Cooperazione fra i luoghi di formazione per il passaggio alla formazione AFC
 
 <sup>1</sup> Al più tardi alla fine del primo anno di formazione l’azienda di tirocinio e la scuola professionale procedono ad una valutazione comune. La valutazione verte sulle prestazioni aziendali e scolastiche, in considerazione soprattutto di un possibile passaggio alla formazione di base con AFC.
 
@@ -243,7 +232,7 @@ Gli operatori della formazione scolastica e della formazione di base organizzata
 Nell’esame finale vengono esaminati i campi di qualificazione sotto elencati nel modo seguente:
 
 - a. «pratica professionale». Colloquio di qualificazione di circa 30 minuti. La verifica verte sui controlli delle competenze dell’azienda di tirocinio e dei corsi interaziendali, nonché sugli sviluppi professionali della persona in formazione ad essi connessi;
-- b. «lavoro interdisciplinare assistito». La persona in formazione redige un lavoro sulla base degli obiettivi di valutazione scolastici nelle materie «informazione/comunicazione/amministrazione», «economia e società» e «lingua standard», per il quale la valutazione verte sul processo dell’elaborazione, sul prodotto e sulla presentazione orale della durata massima di 30 minuti[^5];
+- b. «lavoro interdisciplinare assistito». La persona in formazione redige un lavoro sulla base degli obiettivi di valutazione scolastici nelle materie «informazione/comunicazione/amministrazione», «economia e società» e «lingua standard», per il quale la valutazione verte sul processo dell’elaborazione, sul prodotto e sulla presentazione orale della durata massima di 30 minuti[^17];
 - c.
   «formazione scolastica», sotto forma di esame finale scritto di 60 minuti per ognuna delle seguenti materie:
   - 1. «informazione/comunicazione/amministrazione»;
@@ -266,27 +255,31 @@ Il giudizio del campo di qualificazione «pratica professionale» è dato dalla 
 
 <sup>3</sup>
 
-La nota scolastica finale è data dalla media, arrotondata a un decimale, delle seguenti note ponderate con coefficiente uno:
+La nota scolastica finale è data dalla media, arrotondata a un decimale, della somma delle seguenti note con la relativa ponderazione:
 
-- a. nota per il «lavoro interdisciplinare assistito»;
-- b. media, arrotondata a un decimale, delle note dei tre esami finali scritti del campo di qualificazione «formazione scolastica» ponderate con coefficiente uno;
-- c. nota relativa all’insegnamento professionale.
+- a. nota per il «lavoro interdisciplinare assistito»: 30 per cento,
+- b. media, arrotondata a un decimale, della somma delle note dei tre esami finali scritti del campo di qualificazione «formazione scolastica»: 30 per cento,
+- c. nota relativa all’insegnamento professionale: 40 per cento.[^18]
 
-<sup>4</sup> Per nota relativa all’insegnamento professionale si intende la media, arrotondata alla mezza nota o alla nota intera, di tutte le note semestrali conseguite nelle materie «informazione/comunicazione/amministrazione», «economia e società» e «lingua standard».
+<sup>4</sup> Per nota relativa all’insegnamento professionale si intende la media, arrotondata alla mezza nota o alla nota intera, delle quattro note semestrali della formazione scolastica.[^19]
 
-###### Art. 22 Ripetizioni
+###### Art. 22[^20] Ripetizioni
 
-<sup>1</sup> La ripetizione delle procedure di qualificazione è disciplinata dall’articolo 33 OFPr. Qualora debba essere ripetuto un campo di qualificazione, esso va ripetuto interamente.
+<sup>1</sup> La ripetizione delle procedure di qualificazione è disciplinata dall’articolo 33 OFPr.
 
-<sup>2</sup> In caso di ripetizione, se la formazione professionale di base è prolungata almeno di due semestri, per il campo di qualificazione «pratica professionale» fanno stato le nuove valutazioni del colloquio di qualificazione e dei controlli delle competenze del modulo «diagramma delle competenze». Se la formazione professionale di base non è prolungata, per il campo di qualificazione «pratica professionale» viene svolto un esame suppletivo orale di 60 minuti[^6]. L’esame suppletivo sostituisce i controlli delle competenze e il colloquio di qualificazione.
+<sup>2</sup> Qualora si debba ripetere un campo di qualificazione, esso va ripetuto interamente, fatto salvo il capoverso 3.
 
-<sup>3</sup> Qualora si ripeta la procedura di qualificazione senza frequentare nuovamente la scuola professionale, resta valida la nota relativa all’insegnamento professionale conseguita in precedenza. Se si ripetono almeno due semestri di insegnamento professionale, per il calcolo della nota relativa all’insegnamento professionale valgono solamente le nuove note.
+<sup>3</sup> Se la nota scolastica finale risulta insufficiente, in caso di nota insufficiente per il campo di qualificazione «formazione scolastica» vanno ripetute solamente le parti per le quali era stata conseguita una nota di materia insufficiente.
+
+<sup>4</sup> In caso di ripetizione, se la formazione professionale di base è prolungata almeno di due semestri, per il campo di qualificazione «pratica professionale» fanno stato solo le nuove valutazioni del colloquio di qualificazione e dei controlli delle competenze del modulo «diagramma delle competenze». Se la formazione professionale di base non è prolungata, per il campo di qualificazione «pratica professionale» viene svolto un esame suppletivo orale di 45 minuti. L’esame suppletivo sostituisce i controlli delle competenze e il colloquio di qualificazione.
+
+<sup>5</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente la scuola professionale, resta valida la nota relativa all’insegnamento professionale conseguita in precedenza. Se si ripetono almeno due semestri di insegnamento scolastico, per il calcolo della nota relativa all’insegnamento professionale fanno stato soltanto le nuove note.
 
 ###### Art. 23 Caso particolare
 
 Qualora una persona abbia assolto la formazione diversamente da quanto disciplinato dalla presente ordinanza, vale quanto segue:
 
-- a. invece del campo di qualificazione «pratica professionale» si svolge un esame suppletivo orale di 60 minuti[^7];
+- a.[^21] un esame orale di 45 minuti sostituisce il campo di qualificazione «pratica professionale»;
 - b. invece della nota relativa all’insegnamento professionale si tiene in considerazione il campo di qualificazione «formazione scolastica» raddoppiato.
 
 # Sezione 9: Attestazioni e titolo
@@ -305,7 +298,7 @@ Nel certificato delle note figurano:
 - b. la nota scolastica finale;
 - c. la nota dei campi di qualificazione «lavoro interdisciplinare assistito», «formazione scolastica» nonché la nota relativa all’insegnamento professionale.
 
-# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità <br>per gli assistenti d’ufficio CFP
+# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità per gli assistenti d’ufficio CFP
 
 ###### Art. 25
 
@@ -316,19 +309,26 @@ La Commissione svizzera per lo sviluppo professionale e la qualità per assisten
 - a. quattro rappresentanti della Comunità di interessi per la formazione commerciale di base (CIFC Svizzera);
 - b. due rappresentanti della Conferenza svizzera dei rami di formazione e degli esami commerciali (CSRFC);
 - c. da due a tre rappresentanti della Conferenza svizzera delle scuole professionali commerciali (CSSPC);
-- d. un rappresentante dell’Associazione delle scuole svizzere di commercio (ASSC);
+- d.[^22] ...
 - e. almeno un rappresentante, rispettivamente, della Confederazione e dei Cantoni.
 
-<sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
+<sup>2</sup>
 
-<sup>3</sup> La Commissione si autocostituisce[^8].
+Per la composizione vale inoltre quanto segue:
+
+- a. si cerca di raggiungere una rappresentanza paritetica di entrambi i sessi;
+- b. le regioni linguistiche sono adeguatamente rappresentate.[^23]
+
+<sup>3</sup> La Commissione si autocostituisce[^24].
 
 <sup>4</sup>
 
-La Commissione ha i seguenti compiti:
+Essa svolge in particolare i compiti seguenti:
 
-- a. adegua costantemente, ma almeno ogni cinque anni, il piano di formazione di cui all’articolo 10 agli sviluppi economici, tecnologici, ecologici[^9] e didattici. A tal fine tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base. Le modifiche devono essere approvate dai rappresentanti della Confederazione e dei Cantoni;
-- b. richiede alla SEFRI modifiche della presente ordinanza, qualora gli sviluppi osservati interessino disposizioni della stessa, segnatamente le competenze di cui agli articoli 4–6.
+- a. verifica almeno ogni cinque anni la presente ordinanza e il piano di formazione in relazione agli sviluppi economici, tecnologici, ecologici e didattici; nella verifica tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base;
+- b. se osserva sviluppi che richiedono una modifica della presente ordinanza, chiede all’organizzazione del mondo del lavoro competente di proporre alla SEFRI la corrispondente modifica;
+- c. se osserva sviluppi che richiedono una modifica del piano di formazione, presenta all’organizzazione del mondo del lavoro competente una proposta di adeguamento del piano di formazione;
+- d. esprime un parere riguardo agli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, in particolare sulle disposizioni esecutive per la procedura di qualificazione con esame finale.[^25]
 
 # Sezione 11: Disposizioni finali
 
@@ -336,16 +336,41 @@ La Commissione ha i seguenti compiti:
 
 Le persone in formazione che hanno iniziato la formazione di assistente d’ufficio prima del 1° gennaio 2008 e hanno conseguito un certificato cantonale nell’ambito del progetto pilota SEFRI «Formazione commerciale di base su due anni con certificato di formazione pratica» hanno diritto, su richiesta all’autorità cantonale, di ottenere il certificato federale di formazione pratica di «assistente d’ufficio CFP».
 
+###### Art. 26a[^26] Disposizioni transitorie relative alla modifica del 20 giugno 2018 e prima applicazione di singole disposizioni modificate
+
+<sup>1</sup> Le persone che hanno iniziato la formazione di assistente d’ufficio CFP prima dell’entrata in vigore della modifica del 20 giugno 2018, la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2022.
+
+<sup>2</sup> I candidati che ripetono la procedura di qualificazione con esame finale per assistente d’ufficio CFP entro il 31 dicembre 2022 vengono valutati in base al diritto anteriore. I candidati che presentano un’apposita richiesta scritta vengono valutati in base al nuovo diritto.
+
+<sup>3</sup> Le modifiche degli articoli 21, 22 e 23 si applicano dal 1° gennaio 2021.
+
 ###### Art. 27 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
-[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
+[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: RS 412.101.241
-[^5]: Versione del 5 maggio 2010
-[^6]: Versione del 28 novembre 2011
-[^7]: Versione del 28 novembre 2011
-[^8]: Versione del 5 maggio 2010
-[^9]: Versione del 5 maggio 2010
+[^4]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 giu. 2018, in vigore dal 1° gen. 2019 (RU 2018 2953).
+[^5]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 giu. 2018, in vigore dal 1° gen. 2019 (RU 2018 2953).
+[^6]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 giu. 2018, in vigore dal 1° gen. 2019 (RU 2018 2953).
+[^7]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 giu. 2018, in vigore dal 1° gen. 2019 (RU 2018 2953).
+[^8]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 giu. 2018, in vigore dal 1° gen. 2019 (RU 2018 2953).
+[^9]: Il piano di formazione del 20 giu. 2018 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.amin.ch > Professioni A–Z.
+[^10]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 giu. 2018, in vigore dal 1° gen. 2019 (RU 2018 2953).
+[^11]: RS 412.101.241
+[^12]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 giu. 2018, in vigore dal 1° gen. 2019 (RU 2018 2953).
+[^13]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 giu. 2018, in vigore dal 1° gen. 2019 (RU 2018 2953).
+[^14]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 giu. 2018, in vigore dal 1° gen. 2019 (RU 2018 2953).
+[^15]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 giu. 2018, in vigore dal 1° gen. 2019 (RU 2018 2953).
+[^16]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 giu. 2018, in vigore dal 1° gen. 2019 (RU 2018 2953).
+[^17]: Versione del 5 mag. 2010.
+[^18]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 giu. 2018, in vigore dal 1° gen. 2019 (RU 2018 2953).
+[^19]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 giu. 2018, in vigore dal 1° gen. 2019 (RU 2018 2953).
+[^20]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 giu. 2018, in vigore dal 1° gen. 2019 (RU 2018 2953).
+[^21]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 giu. 2018, in vigore dal 1° gen. 2019 (RU 2018 2953).
+[^22]: Abrogata dal n. I dell’O della SEFRI del 20 giu. 2018, con effetto dal 1° gen. 2019 (RU 2018 2953).
+[^23]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 giu. 2018, in vigore dal 1° gen. 2019 (RU 2018 2953).
+[^24]: Versione del 5 mag. 2010.
+[^25]: Nuovo testo giusta il n. I dell’O della SEFRI del 20 giu. 2018, in vigore dal 1° gen. 2019 (RU 2018 2953).
+[^26]: Introdotto dal n. I dell’O della SEFRI del 20 giu. 2018, in vigore dal 1° gen. 2019 (RU 2018 2953).
