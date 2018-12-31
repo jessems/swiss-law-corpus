@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 411.610"
 title: "Reglement für die Schulen der Gemeinden Bettingen und Riehen"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/21374/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/21376/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4875"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ RiE 411.610
 
 Reglement für die Schulen der Gemeinden Bettingen und
 Riehen (Schulreglement)
-Vom 16. Juni 2009 (Stand 1. August 2018)
+Vom 16. Juni 2009 (Stand 1. Januar 2019)
 Der Gemeinderat Riehen
 erlässt gestützt auf die Ordnung für die Schulen der Gemeinden
 Bettingen und Riehen vom 25. März 2009 1) folgendes Reglement:
@@ -37,10 +37,8 @@ Sie genehmigt die Anträge der Schulleitungen betreffend den Ausfall des Unterri
 
 Übergeordnete Strategien
 
-Die Leitung Gemeindeschulen erarbeitet im Rahmen der kantonalen
-Vorgaben die Strategien für die Schulentwicklung, den Schulraum, das
-Qualitätsmanagement, die Förderangebote und Sonderschulung, die
-Tagesstrukturen und die Zusammenarbeit mit den Schulräten.
+Die Leitung Gemeindeschulen erarbeitet im Rahmen der kantonalen Vorgaben die Strategien für die Schulentwicklung, den Schulraum, das Qualitätsmanagement, die Förderangebote und Sonderschulung, die Tagesstrukturen und die Zusammenarbeit mit den
+Schulräten.
 2
 Sie bezeichnet zu Handen der politischen Behörden den erforderlichen Schulraumbedarf.
 1
@@ -49,10 +47,11 @@ Sie bezeichnet zu Handen der politischen Behörden den erforderlichen Schulraumb
 
 Festlegung und Veränderung der Anzahl Unterrichtslektionen
 
-Die Leitung Gemeindeschulen verfügt pro Schuljahr für die Erfüllung ihres gesamten pädagogischen Auftrags über eine bestimmte Anzahl von Unterrichtslektionen.
+Die Leitung Gemeindeschulen verfügt pro Schuljahr für die Erfüllung ihres gesamten pädagogischen Auftrags über eine bestimmte
+Anzahl von Unterrichtslektionen.
 1
 
-RiE 411.600 .
+RiE 411.600.
 Titel eingefügt durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012); dadurch
 wurde der bisherige Titel 1. zu 1bis.
 3)
@@ -82,7 +81,8 @@ Die Zielvereinbarungen werden jährlich von der zuständigen Verwaltungsabteilun
 
 Organisation der Schule
 
-Die Leitung Gemeindeschulen bestimmt die einem Schulstandort zugeordneten Räumlichkeiten. 6)
+Die Leitung Gemeindeschulen bestimmt die einem Schulstandort
+zugeordneten Räumlichkeiten. 6)
 1
 
 § 4 7)
@@ -90,7 +90,8 @@ Die Leitung Gemeindeschulen bestimmt die einem Schulstandort zugeordneten Räuml
 Zuständigkeit
 
 Die Leitung Gemeindeschulen ist in folgenden Fällen zuständig für
-die Schülerinnen und Schüler in Anwendung des kantonalen Rechts: 8)
+die Schülerinnen und Schüler in Anwendung des kantonalen
+Rechts: 8)
 a) 9) …
 b) 10) die vorzeitige Aufnahme und die Rückstellung von der Aufnahme in den Kindergarten;
 c)
@@ -193,9 +194,7 @@ Leitung Gemeindeschulen gemäss den §§ 4 bis 6 zuständig ist.
 1
 
 Fassung vom 7. Juli 2015, wirksam seit 1. August 2015 (KB 25.07.2015)
-§ 5 Abs. 4 lit. a geändert durch GB vom 10. 7. 2012 (wirksam seit 17. 7.
-2012).
-15)
+§ 5 Abs. 4 lit. a geändert durch GB vom 10. 7. 2012 (wirksam seit 17. 7. 2012).
 § 5 Abs. 5 in der Fassung des GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
 16)
 § 5 Abs. 6 eingefügt durch GB vom 14. 12. 2010 (wirksam seit 30. 12. 2010)
@@ -204,6 +203,7 @@ und geändert durch GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
 Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 25.07.2015)
 13)
 14)
+15)
 
 3
 
@@ -222,8 +222,8 @@ Betriebsleitungen unterstellt sind.
 1bis
 Sie beachten die Bestimmungen des Personalrechts sowie die weiteren Vorgaben der Leitung Fachbereich Personal und der zuständigen Abteilungsleitung. 21)
 2
-Sie führen als direkte Vorgesetzte die jährlichen Mitarbeitergespräche durch, sind für die Personalentwicklung zuständig und nehmen die
-weiteren Aufgaben gemäss Personalrecht wahr. 22)
+Sie führen als direkte Vorgesetzte die jährlichen Mitarbeitergespräche durch, sind für die Personalentwicklung zuständig und nehmen
+die weiteren Aufgaben gemäss Personalrecht wahr. 22)
 3
 Sie ergreifen gegebenenfalls Massnahmen nach Rücksprache mit der
 Leitung Fachbereich Personal und sorgen für Beratung und Unterstützung. 23)
@@ -298,9 +298,9 @@ c) zwei schulinterne Mitglieder:
 – eine Vertretung der Lehrpersonen.
 2
 Der Elternrat ernennt die Elterndelegierten für den Schulrat gemäss
-den kantonalen Bestimmungen. Elterndelegierte können bis Ende der
-vierjährigen Amtsperiode im Amt bleiben, auch wenn ihre Kinder die
-betreffende Schule nicht mehr besuchen.
+den kantonalen Bestimmungen. Elterndelegierte können bis Ende
+der vierjährigen Amtsperiode im Amt bleiben, auch wenn ihre Kinder
+die betreffende Schule nicht mehr besuchen.
 3
 Die Entschädigung der schulexternen Mitglieder der Schulräte richtet sich nach kantonalem Recht.
 1
@@ -427,8 +427,8 @@ RiE 411.610
 Schulausflüge, Lager und Wintersportveranstaltungen
 
 Die Schulleitungen können nach Rücksprache mit der Leitung
-Gemeindeschulen die Übernahme der Kosten betreffend Schulausflüge, Lager und Wintersportveranstaltungen für Schülerinnen und Schüler, deren Eltern die Kosten nicht oder nur teilweise tragen können,
-teilweise oder ganz bewilligen.
+Gemeindeschulen die Übernahme der Kosten betreffend Schulausflüge, Lager und Wintersportveranstaltungen für Schülerinnen und
+Schüler, deren Eltern die Kosten nicht oder nur teilweise tragen können, teilweise oder ganz bewilligen.
 2
 Die Gesuche sind bei der Klassenlehrperson einzureichen, welche
 das Gesuch an die Schulleitung weiterleitet.
@@ -445,7 +445,8 @@ Die Gemeinderäte von Bettingen und Riehen entscheiden gestützt
 auf den Vertrag betreffend die Zusammenarbeit der Gemeinden Bettingen und Riehen für den Betrieb und die Finanzierung (Schulvertrag) vom 6. Januar 2009 über die Begründung, Änderung und Beendigung des Arbeitsverhältnisses mit der Leitung Gemeindeschulen.
 2
 Der Schulausschuss Bettingen / Riehen genehmigt gestützt auf den
-Schulvertrag die Begründung, Änderung und Beendigung der Arbeitsverhältnisse mit den Schulleitungen.
+Schulvertrag die Begründung, Änderung und Beendigung der
+Arbeitsverhältnisse mit den Schulleitungen.
 3
 Die Leitung Gemeindeschulen ist Anstellungsinstanz gemäss § 5
 Abs. 4.
@@ -541,7 +542,8 @@ auch zwei Lehrpersonen in Teilpensen eingesetzt werden.
 
 Krankheit und Unfall in den Schulferien
 
-Bei Krankheit und Unfall während den Schulferien entsteht kein Anspruch auf Ersatz der betroffenen Ferientage.
+Bei Krankheit und Unfall während den Schulferien entsteht kein
+Anspruch auf Ersatz der betroffenen Ferientage.
 1
 
 § 20 in der Fassung des GB vom 10. 7. 2012 (wirksam seit 19. 7. 2012).
@@ -586,8 +588,7 @@ als Kombination mit weiteren Formen des bezahlten oder unbezahlten Urlaubs.
 … 47)
 … 48)
 4
-Alle Bezüge aus dem Urlaubskonto müssen umgerechnet mindestens
-eine Woche umfassen. Resttage dürfen auch in Form von Einzellektionen bezogen werden. 49)
+Alle Bezüge aus dem Urlaubskonto müssen umgerechnet mindestens eine Woche umfassen. Resttage dürfen auch in Form von Einzellektionen bezogen werden. 49)
 5
 Für alle Bezüge sind jeweils die Interessen der Lehrpersonen als
 auch der betrieblichen Umsetzbarkeit sowie die jeweils geltenden
@@ -675,16 +676,16 @@ minimal einem bis maximal sechs Monaten vereinbart werden.
 Die Kündigung ist jeweils auf Ende eines Schulsemesters möglich.
 1
 
-§ 28a 52)
+§ 28a
 
 Lehrpersonen mit einem besonderen Auftrag
 
 Für Lehrpersonen mit einem besonderen Auftrag kann die Leitung
 Gemeindeschulen nach Rücksprache mit der Leitung Fachbereich
-Personal entsprechende Weisungen erlassen. 53)
+Personal entsprechende Weisungen erlassen. 52)
 1
 
-(III.)3. Besondere lohnrechtliche Regelungen für Lehrpersonen
+(III.)3. Besondere lohnrechtliche Regelungen 53)
 § 29
 
 Entschädigung von Stellvertretungen 54)
@@ -700,8 +701,10 @@ wahrgenommen, so richtet sich die Entschädigung nach den Lohnansätzen, welche 
 Absprache mit der Leitung Gemeindeschulen und der Leitung Fachbereich Personal in einer Richtlinie festlegt. 57)
 1
 
-§ 28a eingefügt durch GB vom 14. 12. 2010 (wirksam seit 30. 12. 2010).
 Fassung vom 12. Juli 2016, wirksam seit 24. Juli 2016 (KB 23.07.2016)
+Fassung vom 11. Dezember 2018, in Kraft seit 1. Januar 2019 (KB
+15.12.2018)
+54)
 Fassung vom 12. Juli 2016, wirksam seit 24. Juli 2016 (KB 23.07.2016)
 55)
 Fassung vom 12. Juli 2016, wirksam seit 24. Juli 2016 (KB 23.07.2016)
@@ -711,7 +714,6 @@ Fassung vom 12. Juli 2016, wirksam seit 24. Juli 2016 (KB 23.07.2016)
 Fassung vom 12. Juli 2016, wirksam seit 24. Juli 2016 (KB 23.07.2016)
 52)
 53)
-54)
 
 10
 
@@ -719,7 +721,7 @@ Schulreglement
 
 RiE 411.610
 
-Bei Stellvertretungen nach Abs. 1 und 1 bis können die geleisteten Unterrichtslektionen bzw. Stunden auch kompensiert werden, sofern es
+Bei Stellvertretungen nach Abs. 1 und 1bis können die geleisteten Unterrichtslektionen bzw. Stunden auch kompensiert werden, sofern es
 die Interessen des Schulbetriebs zulassen. Die zuständige Schulleitung
 entscheidet nach Rücksprache mit der betroffenen Lehr- oder Fachperson über Entschädigung oder Kompensation. 58)
 3
@@ -800,8 +802,7 @@ Riehen: Einwohnergemeinde
 Spesenvergütung bei Schulanlässen
 
 Den Lehrpersonen werden die entstandenen Auslagen z.B. bei
-Schulausflügen, Exkursionen, Lagern und sportlichen Veranstaltungen
-gemäss kommunalem Spesenreglement vergütet.
+Schulausflügen, Exkursionen, Lagern und sportlichen Veranstaltungen gemäss kommunalem Spesenreglement vergütet.
 1
 
 (III.)4. Besondere personal- und lohnrechtliche Regelungen für
@@ -810,14 +811,14 @@ Fachpersonen Logopädie und Psychomotorik 66)
 
 Dauer des Arbeitsverhältnisses und Kündigungsfrist
 
-Für Fachpersonen Logopädie und Psychomotorik gelten die §§ 21, 26
-und 28 sinngemäss.
+Für Fachpersonen Logopädie und Psychomotorik gelten die §§ 21,
+26 und 28 sinngemäss.
 1
 
 § 34b 68)
 
-Entschädigung für Stellvertretung, Aushilfe, Teilnahme in
-Arbeitsgruppen und für Arbeitseinsätze in Schulen mit
+Entschädigung für Stellvertretung, Aushilfe, Teilnahme
+in Arbeitsgruppen und für Arbeitseinsätze in Schulen mit
 Tagesstrukturen
 
 Für Fachpersonen Logopädie und Psychomotorik gelten die §§ 29–
@@ -877,17 +878,16 @@ Betroffene Personen
 Die Akteneinsicht betroffener Personen in die eigenen Daten richtet
 sich nach dem kantonalen Informations- und Datenschutzrecht. 72)
 2
-Im Rahmen eines Schulrekurses richtet sich die Akteneinsicht nach §
-44 Abs. 3.
+Im Rahmen eines Schulrekurses richtet sich die Akteneinsicht nach
+§ 44 Abs. 3.
 1
 
 § 39 73)
 
 Akteneinsicht im Rahmen der Aufgabenerfüllung
 
-Der Leitung der zuständigen Verwaltungsabteilung, der Verwaltungsleitung, der Leitung Gemeindeschulen, den Schulleitungen sowie
-den Mitgliedern des Schulausschusses Bettingen und Riehen wird die
-zu ihrer Aufgabenerfüllung notwendige Akteneinsicht gewährt.
+Der Leitung der zuständigen Verwaltungsabteilung, der Verwaltungsleitung, der Leitung Gemeindeschulen, den Schulleitungen sowie den Mitgliedern des Schulausschusses Bettingen und Riehen wird
+die zu ihrer Aufgabenerfüllung notwendige Akteneinsicht gewährt.
 2
 Der Schulrat stützt sich bei seiner Aufgabenerfüllung in der Regel
 auf Informationen der Schulleitung. Bei der Vermittlung von Konflikten erhält er in Ausnahmefällen Akteneinsicht, wenn die Informationen der Schulleitung nicht ausreichen. Die Akteneinsicht erfolgt
@@ -942,8 +942,8 @@ Die Schulrekurskommission stellt den Sachverhalt von Amtes wegen
 fest. Sie entscheidet in freier Kognition mit mindestens drei Mitgliedern. Die Präsidentin oder der Präsident führt den Vorsitz.
 2
 Ihre Entscheide fasst sie nach geheimer Beratung mit einfacher
-Stimmenmehrheit. Bei Stimmengleichheit hat die Präsidentin oder der
-Präsident den Stichentscheid.
+Stimmenmehrheit. Bei Stimmengleichheit hat die Präsidentin oder
+der Präsident den Stichentscheid.
 2bis
 Die Protokolle werden nur den Mitgliedern der Schulrekurskommission zugestellt und sind nicht öffentlich zugänglich. 75)
 3
@@ -1077,8 +1077,8 @@ Ferientagen möglich, wird der nicht bezogene Teil des Dienstaltersgeschenks aus
 Besitzstand Dienstaltersjahre der Lehrpersonen der Kindergärten der Gemeinden Bettingen und Riehen
 
 Lehrpersonen der Kindergärten der Gemeinden Bettingen und Riehen können Treueprämien gemäss § 18 Lohnordnung aufgrund der
-rückwirkend anzurechnenden Dienstjahre gemäss § 44 Abs. 2 Schulordnung in Abweichung von § 53 Lohnreglement bis längstens zum 30.
-Juli 2010 bei der Leitung Gemeindeschulen geltend machen.
+rückwirkend anzurechnenden Dienstjahre gemäss § 44 Abs. 2 Schulordnung in Abweichung von § 53 Lohnreglement bis längstens zum
+30. Juli 2010 bei der Leitung Gemeindeschulen geltend machen.
 2
 Für die Berechnung der Dienstjahre gilt § 52 analog.
 3
@@ -1171,8 +1171,7 @@ Jahr in einen unbefristeten Arbeitsvertrag überführt.
 
 Erstmalige Einreihung der Fachpersonen Logopädie
 
-Die bislang nach kantonalem Recht entlöhnte Funktion «Fachperson
-Logopädie» wird in das zutreffende Anforderungsniveau gemäss
+Die bislang nach kantonalem Recht entlöhnte Funktion «Fachperson Logopädie» wird in das zutreffende Anforderungsniveau gemäss
 Lohnordnung eingereiht.
 2
 Als nutzbare Erfahrung im Sinne von § 36 Abs. 1 der Lohnordnung
@@ -1201,8 +1200,7 @@ Riehen: Einwohnergemeinde
 
 Besitzstand und Lohnentwicklung bei einer Positionierung unter der Lohnkurve C
 
-Die §§ 40 und 41 der Schulordnung gelten auch für die Fachpersonen
-Logopädie.
+Die §§ 40 und 41 der Schulordnung gelten auch für die Fachpersonen Logopädie.
 1
 
 § 55f 91)
@@ -1238,8 +1236,7 @@ für die Fachpersonen Logopädie.
 Erstmalige Einreihung der Lehrpersonen Musik und Bewegung
 
 Die Funktion «Lehrperson Musik und Bewegung» wird mit der
-Übernahme durch die Gemeindeschulen per 1. August 2015 im zutreffenden Anforderungsniveau und auf der entsprechenden speziellen
-Lohnkurve zugeordnet.
+Übernahme durch die Gemeindeschulen per 1. August 2015 im zutreffenden Anforderungsniveau und auf der entsprechenden speziellen Lohnkurve zugeordnet.
 2
 Die individuelle Einreihung hängt davon ab, ob die übernommene
 Lehrperson Musik und Bewegung als Monofachlehrperson Primarstufe 3-8 oder als Lehrperson Primarstufe 3-8 unterrichten wird.
@@ -1290,8 +1287,7 @@ Gehalt gemäss § 42e der Lohnordnung per 1. August 2015 auf der zutreffenden sp
 
 Arbeitsverhältnis
 
-Bei der Musik-Akademie Basel unbefristet angestellte Lehrpersonen
-erhalten bei der Übernahme einen unbefristeten Arbeitsvertrag.
+Bei der Musik-Akademie Basel unbefristet angestellte Lehrpersonen erhalten bei der Übernahme einen unbefristeten Arbeitsvertrag.
 1
 
 § 55m 99)
@@ -1336,15 +1332,80 @@ RiE 411.610
 
 Riehen: Einwohnergemeinde
 
+6. Übernahme des Schulhauswartungspersonals 102)
+§ 55o. 103)
+
+Erstmalige Einreihung des Schulhauswartungspersonals
+
+Die bislang nach kantonalem Recht entlöhnten Funktionen im Bereich Schulhauswartung werden in das zutreffende Anforderungsniveau gemäss Lohnordnung eingereiht.
+2
+Für die Festlegung der individuellen Erfahrungsstufe im Sinne der
+nutzbaren Erfahrung gilt § 39 Schulordnung sinngemäss. Zusätzlich
+wird für die Anstellung per 1. Januar 2019 ein weiterer Stufenanstieg
+gewährt.
+1
+
+§ 55p. 104)
+
+Besitzstand und Lohnentwicklung bei einer Positionierung unter der Lohnkurve C
+
+Führt die Neueinreihung per 1. Januar 2019 im Rahmen der Überführung zu einer Positionierung des individuellen Gehalts über der
+Lohnkurve C, ergibt sich eine frankenmässige Besitzstandssituation,
+die sich nach § 40 Schulordnung richtet.
+2
+Die Lohnentwicklung bei einer Positionierung unter der Lohnkurve
+C richtet sich nach § 41 der Schulordnung.
+1
+
+§ 55q. 105)
+
+Arbeitsvertrag
+
+Das beim Kanton unbefristet angestellte Schulhauswartungspersonal
+erhält bei der Übernahme einen unbefristeten Arbeitsvertrag.
+1
+
+§ 55r. 106)
+
+Besitzstand Dienstaltersgeschenk
+
+Die Dienstjahre, welche die von der Übernahme betroffene Person
+gemäss kantonalem Lohngesetz absolviert hat, werden für die Berechnung der Treueprämie gemäss Lohnordnung voll angerechnet.
+2
+Für die Berechnung und den Bezug der Dienstjahre gilt § 52.
+1
+
+Eingefügt am 11. Dezember 2018, in Kraft seit 1. Januar 2019 (KB
+15.12.2018)
+103)
+Eingefügt am 11. Dezember 2018, in Kraft seit 1. Januar 2019 (KB
+15.12.2018)
+104)
+Eingefügt am 11. Dezember 2018, in Kraft seit 1. Januar 2019 (KB
+15.12.2018)
+105)
+Eingefügt am 11. Dezember 2018, in Kraft seit 1. Januar 2019 (KB
+15.12.2018)
+106)
+Eingefügt am 11. Dezember 2018, in Kraft seit 1. Januar 2019 (KB
+15.12.2018)
+102)
+
+20
+
+Schulreglement
+
+RiE 411.610
+
 VII. Schlussbestimmungen
 § 56
 
 Änderung bisherigen Rechts
 
 Das Reglement des Kindergartenwesens der Gemeinde Riehen
-(Kindergartenreglement) vom 25. Juni 2002 102) wird wie folgt geändert: 103)
+(Kindergartenreglement) vom 25. Juni 2002 107) wird wie folgt geändert: 108)
 2
-Das Personalreglement vom 16. Juli 2002 104) wird wie folgt geändert: 105)
+Das Personalreglement vom 16. Juli 2002 109) wird wie folgt geändert: 110)
 1
 
 § 57
@@ -1359,11 +1420,11 @@ die §§ 29 bis 34 und die §§ 51 bis 55 per 1. Juli 2009 wirksam.
 
 RiE 412.210.
 § 56 Abs. 1: Die Änderung wird hier nicht abgedruckt.
-104)
+109)
 RiE 162.100.
-105)
+110)
 § 56 Abs. 2: Die Änderung wird hier nicht abgedruckt.
-102)
-103)
+107)
+108)
 
-20
+21
