@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.19"
 title: "Kantonale Asylverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/850.19/versions/1406/show_as_json"
+version: "2019-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/850.19/versions/2321/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3422"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonale Asylverordnung
 
 (kAV)
 
-Vom 16.10.2007 (Stand 01.01.2016)
+Vom 16.10.2007 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -35,11 +35,15 @@ beschliesst:
 - d. Personen mit einer rechtskräftigen Wegweisungsverfügung;
 - e. Personen, deren Asylverfahren mit einem rechtskräftigen Nichteintretensentscheid abgeschlossen worden ist.
 
+###### § 1a \* Anwendung der Sozialhilfeverordnung
+
+<sup>1</sup> Kann dieser Verordnung keine Regelung entnommen werden, so gelten die Vorschriften der Sozialhilfeverordnung (SHV) vom 25. September 2001[^3] sinngemäss.
+
 ###### § 2 Zuweisung
 
-<sup>1</sup> Der Kanton weist die Personen gemäss § 1 den Gemeinden zu. Er unterstützt diese bei deren Zusammenarbeit.
+<sup>1</sup> Der Kanton weist die Personen gemäss § 1, Personen mit einer vorläufigen Aufnahme als Flüchtling sowie Personen mit einem positiven Asylentscheid den Gemeinden zu. Er unterstützt diese bei deren Zusammenarbeit. \*
 
-<sup>2</sup> Der Standortgemeinde einer Bundeseinrichtung für Asylsuchende oder eines kantonalen Erstaufnahmezentrums wird die Anzahl Plätze der Einrichtung oder des Zentrums an der Anzahl Personen gemäss § 1 angerechnet. \*
+<sup>2</sup> Der Standortgemeinde eines Bundesaslyzentrums (BAZ) oder eines kantonalen Erstaufnahmezentrums wird die Anzahl Plätze des Zentrums an der Anzahl Personen gemäss Abs. 1 angemessen angerechnet. \*
 
 ###### § 3 Betreuung, Unterkunft und Unterstützung
 
@@ -47,7 +51,7 @@ beschliesst:
 
 <sup>2</sup> Sie unterstützen bedürftige Personen gemäss § 1 nach Massgabe dieser Verordnung.
 
-<sup>3</sup> Sie melden dem Kanton innert 2 Wochen jede Gewährung, Änderung oder Beendigung einer Unterstützung.
+<sup>3</sup> Sie melden dem Kanton innert 2 Wochen jede Gewährung, Änderung oder Beendigung einer Unterstützung von Personen gemäss § 1, von Personen mit einer vorläufigen Aufnahme als Flüchtling sowie von Personen mit einem positiven Asylentscheid. \*
 
 ###### § 4 \* Eingliederung
 
@@ -57,6 +61,12 @@ beschliesst:
 - b. die Beschäftigungen gegenüber allen Personen gemäss § 1.
 
 <sup>2</sup> Die Entschädigungen des Kantons an die Gemeinden richten sich in Abweichung von § 34 des Sozialhilfegesetzes nach § 18 Absatz 3 Buchstaben a und a<sup>bis</sup>.
+
+###### § 4a \* Assessmentcenter
+
+<sup>1</sup> Für vorläufig Aufgenommene, vorläufig aufgenommene Flüchtlinge und Personen mit einem positiven Asylentscheid stellt der Kanton Assessmentcenter zur Verfügung.
+
+<sup>2</sup> Die Gemeinden sind verpflichtet, die Personen gemäss Abs. 1 den Assessmentcentern zuzuweisen und die entsprechenden Empfehlungen zu berücksichtigen.
 
 ###### § 5 Zuständigkeiten
 
@@ -82,7 +92,7 @@ beschliesst:
 
 <sup>3</sup> Gefälligkeitszuwendungen bei der Teilnahme an einem Förderungprogramm oder für die Ausübung einer Beschäftigung werden nicht an das Einkommen angerechnet. \*
 
-###### § 8 Individualunterkünfte
+###### § 8 Mass des Grundbedarfs in einer Individualunterkunft \*
 
 <sup>1</sup> Die Unterstützungen an bedürftige Personen gemäss § 1 Buchstaben a, b und c in Individualunterkünften betragen pro Haushalt und Monat bei \*
 
@@ -101,13 +111,13 @@ beschliesst:
 
 <sup>2</sup> Sie decken pauschal alle Aufwendungen ab, so insbesondere für Nahrung, Kleidung, persönliche Auslagen, Haushaltsverbrauchsmaterial, Post, Telefon, Radio- und Fernsehgebühren, Elektrizität, Gas, Kehrichtgebühren, Transportkosten sowie Prämien für Hausrat- und Haftpflichtversicherung.
 
-###### § 9 Kollektivunterkünfte
+###### § 9 Mass des Grundbedarfs in einer Kollektivunterkunft \*
 
 <sup>1</sup> Die Unterstützung an bedürftige Personen gemäss § 1 Buchstaben a, b und c in Kollektivunterkünften beträgt pro Person und Monat CHF 412, jedoch höchstens die Beträge gemäss § 8 Absatz 1. \*
 
 <sup>2</sup> Sie deckt pauschal alle Aufwendungen ab, so insbesondere für Nahrung, Kleidung, persönliche Auslagen, Post, Telefon und Transportkosten.
 
-###### § 10 Übrige Personen
+###### § 10 Mass des Grundbedarfs für Personen gemäss § 1 Bst. d und e \*
 
 <sup>1</sup> Die Unterstützung an bedürftige Personen gemäss § 1 Buchstaben d und e beträgt pro Person und Tag CHF 8.
 
@@ -115,9 +125,17 @@ beschliesst:
 
 <sup>3</sup> Sie wird nur auf Verlangen hin abgegeben.
 
+###### § 10a \* Mass des Grundbedarfs ohne eigenen Haushalt
+
+<sup>1</sup> Bei Personen in einer Pflegefamilie, in einem Heim, in einer Klinik oder in einer ähnlichen Einrichtung richtet sich das Mass der Unterstützung an die Aufwendungen für den Grundbedarf nach den aktuellen Bedürfnissen.
+
+<sup>2</sup> Das Mass der Unterstützung beträgt monatlich höchstens CHF 200 für Personen gemäss § 1 Bst. a, b und c und monatlich höchstens CHF 80 für Personen gemäss § 1 Bst. d und e.
+
+<sup>3</sup> Das Mass der Unterstützung deckt pauschal alle Aufwendungen ab, so insbesondere für Kleidung, persönliche Auslagen, Post, Telefon und Transportkosten.
+
 ###### § 11 \* Kranken- und Unfallversicherung
 
-<sup>1</sup> Die Gemeinden schliessen für die Personen gemäss § 1 die obligatorische Kranken- und Unfallversicherung bis zur Höhe der regionalen Durchschnittsprämie für Erwachsene, junge Erwachsene und Kinder ab.
+<sup>1</sup> Die Gemeinden schliessen für die Personen gemäss § 1, Personen mit einer vorläufigen Aufnahme als Flüchtling sowie Personen mit einem positiven Asylentscheid die obligatorische Kranken- und Unfallversicherung ab. \*
 
 ###### § 12 Aufwendungen für medizinische Behandlung und Pflege
 
@@ -125,7 +143,7 @@ beschliesst:
 
 <sup>2</sup> Bei bedürftigen Personen gemäss § 1 Buchstabe b, die länger als 7 Jahre seit der Einreise in der Schweiz sind, tragen die Gemeinden die Kosten gemäss Absatz 1.
 
-###### § 13 Verfahren
+###### § 13 Verfahren bei medizinischen Behandlungen \*
 
 <sup>1</sup> Gesuche um Unterstützung gemäss § 12 sind der Sozialhilfebehörde einzureichen. Diese prüft sie vor und leitet sie mit ihrem Bericht an das Amt weiter.
 
@@ -139,15 +157,15 @@ beschliesst:
 
 <sup>2</sup> Sie gewähren bedürftigen Personen gemäss § 1 Buchstabe b Unterstützungen für einfache, wirtschaftliche und zweckmässige Zahnsanierungen im Rahmen des Sozialversicherungstarifs.
 
-<sup>3</sup> Die gesuchstellende Person hat einen Kostenvoranschlag einzureichen. Ausgenommen sind die Fälle notfallmässig vorzunehmender, schmerzstillender Zahnbehandlungen.
+<sup>3</sup> Die gesuchstellende Person hat vor Durchführung einer Behandlung einen Kostenvoranschlag einzureichen. Ausgenommen sind die Fälle notfallmässig vorzunehmender, schmerzstillender Zahnbehandlungen. \*
 
-###### § 15 Verfahren
+###### § 15 Verfahren bei Zahnbehandlungen \*
 
 <sup>1</sup> Gesuche um Unterstützung gemäss § 14 sind der Sozialhilfebehörde einzureichen.
 
 <sup>2</sup> Die Sozialhilfebehörde entscheidet über die Gesuche bis CHF 300 direkt. Höhere Gesuche leitet sie an das Amt weiter.
 
-<sup>3</sup> Das Amt unterbreitet die Gesuche der zuständigen zahnärztlichen Person gemäss § 14 Absatz 3 der Sozialhilfeverordnung[^3]. Die zahnärztliche Person erstattet dem Amt Bericht nach Massgabe des Vertrags gemäss § 14 Absatz 3 der Sozialhilfeverordnung. \*
+<sup>3</sup> Das Amt unterbreitet die Gesuche der zuständigen zahnärztlichen Person gemäss § 14 Absatz 3 der Sozialhilfeverordnung[^4]. Die zahnärztliche Person erstattet dem Amt Bericht nach Massgabe des Vertrags gemäss § 14 Absatz 3 der Sozialhilfeverordnung. \*
 
 <sup>4</sup> Das Amt kann von der gesuchstellenden Person eine Überprüfung durch den Vertrauenszahnarzt seiner Wahl verlangen. Die Kosten der Überprüfung trägt der Kanton.
 
@@ -155,7 +173,7 @@ beschliesst:
 
 ###### § 16 Herabsetzung
 
-<sup>1</sup> Die Unterstützung darf aufgrund schuldhafter Verletzung der Pflichten höchstens um 30% der Unterstützungen gemäss den §§ 8 und 9 herabgesetzt werden. Im Übrigen gelten die Bestimmungen der §§ 17a und 18 der Sozialhilfeverordnung[^4] sinngemäss. \*
+<sup>1</sup> Die Unterstützung darf aufgrund schuldhafter Verletzung der Pflichten höchstens um 30 % der Unterstützungen gemäss den §§ 8 und 9 herabgesetzt werden. Im Übrigen gelten die Bestimmungen der §§ 17a und 18 der Sozialhilfeverordnung[^5] sowie die diesbezügliche Bestimmung in der Bundesasylgesetzgebung sinngemäss. \*
 
 ###### § 17 Überprüfung von Arztzeugnissen durch den Vertrauensarzt
 
@@ -170,12 +188,12 @@ beschliesst:
 <sup>1</sup> Der Kanton entschädigt die Gemeinden für die Kosten für die Betreuung, Unterbringung, Unterstützung und Verwaltung \*
 
 - a. \* der bedürftigen Personen gemäss § 1 Buchstaben a, b und c pauschal mit CHF 37.50 pro Person und Tag,
-- b. der bedürftigen Personen gemäss § 1 Buchstaben d und e pauschal mit CHF 30 pro Person und Tag.
+- b. \* der bedürftigen Personen gemäss § 1 Buchstaben d und e pauschal mit CHF 26 pro Person und Tag.
 
 <sup>1 <sup>bis</sup></sup> Er entschädigt die Gemeinden für die Kosten der obligatorischen Kranken- und Unfallversicherung der bedürftigen Personen gemäss § 1 \*
 
-- a. für die Prämien pauschal in der Höhe der regionalen Durchschnittsprämie für Erwachsene, junge Erwachsene und Kinder pro Person und Tag;
-- b. für die Franchisen und Selbstbehalte pauschal nach Massgabe von Artikel 103 Absätze 1 bzw. 2 der Verordnung vom 27. Juni 1995[^5] über die Krankenversicherung (KVV) für die Altersguppe pro Person und Tag.
+- a. \* für die Prämien pauschal in der Höhe von 90 % der regionalen Durchschnittsprämie für Erwachsene, junge Erwachsene und Kinder pro Person und Tag gemäss dem Eidgenössischen Departement des Innern;
+- b. für die Franchisen und Selbstbehalte pauschal nach Massgabe von Artikel 103 Absätze 1 bzw. 2 der Verordnung vom 27. Juni 1995[^6] über die Krankenversicherung (KVV) für die Altersguppe pro Person und Tag.
 
 <sup>2</sup> Von den Beträgen gemäss Absatz 1 werden die an die Unterstützung angerechneten Einkünfte abgezogen.
 
@@ -187,6 +205,10 @@ beschliesst:
 - c. durch die Überprüfung von Arztzeugnissen gemäss § 17 Absatz 2;
 - d. im Zusammenhang mit der Ausreise von Personen gemäss § 1.
 
+<sup>4</sup> Der Kanton entrichtet den Gemeinden die Aufwendungen quartalsweise. Die Abrechnung ist spätestens 3 Monate nach Quartalsende dem Kanton einzureichen. Widrigenfalls verwirkt der Anspruch. \*
+
+<sup>5</sup> Die Entschädiung gemäss Abs. 3 Bst. a und a<sup>bis</sup> erfolgt unter Vorbehalt einer möglichen Rückerstattungspflicht gegenüber dem Bund. \*
+
 ###### § 19 Dauer
 
 <sup>1</sup> Der Kanton richtet die Entschädigungen wie folgt aus:
@@ -197,15 +219,19 @@ beschliesst:
 - d. für Personen gemäss § 1 Buchstabe c längstens bis zur Erteilung einer kantonalen Aufenthaltsbewilligung und danach die Hälfte längstens bis zur Erteilung einer Niederlassungsbewilligung,
 - e. für Personen gemäss § 1 Buchstaben d und e für die Dauer der erfolgten Unterstützung.
 
-# 4 Schlussbestimmungen
+# 4 Übergangs- und Schlussbestimmungen \*
+
+###### § 19a \* Übergangsbestimmung der Änderung vom 11. Dezember 2018
+
+<sup>1</sup> Die Gemeinden können dem Kanton noch nicht eingereichte Abrechnungen für die Perioden vor Inkraftsetzung der Verordnungsänderung vom 11. Dezember 2018 gestützt auf § 18 bis zum 30. Juni 2019 einreichen, widrigenfalls verwirkt der Anspruch.
 
 ###### § 20 Änderung der Sozialhilfeverordnung
 
-<sup>1</sup> Die Sozialhilfeverordnung (SHV) vom 25. September 2001[^6] wird wie folgt geändert: ...[^7]
+<sup>1</sup> Die Sozialhilfeverordnung (SHV) vom 25. September 2001[^7] wird wie folgt geändert: ...[^8]
 
 ###### § 21 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Kantonale Asylverordnung (kAV) vom 20. Februar 2001[^8] wird aufgehoben.
+<sup>1</sup> Die Kantonale Asylverordnung (kAV) vom 20. Februar 2001[^9] wird aufgehoben.
 
 ###### § 22 Inkrafttreten
 
@@ -233,33 +259,74 @@ GS 36.0303
 | 29.10.2013 | 01.01.2014 | § 18 Abs. 3, Bst. a<sup>bis</sup>. | eingefügt | GS 38.290 |
 | 24.11.2015 | 01.01.2016 | § 16 Abs. 1 | geändert | GS 2015.072 |
 | 24.11.2015 | 01.01.2016 | § 18 Abs. 1, Bst. a. | geändert | GS 2015.072 |
+| 11.12.2018 | 01.01.2019 | § 1a | eingefügt | GS 2018.080 |
+| 11.12.2018 | 01.01.2019 | § 2 Abs. 1 | geändert | GS 2018.080 |
+| 11.12.2018 | 01.01.2019 | § 2 Abs. 2 | geändert | GS 2018.080 |
+| 11.12.2018 | 01.01.2019 | § 3 Abs. 3 | geändert | GS 2018.080 |
+| 11.12.2018 | 01.01.2019 | § 4a | eingefügt | GS 2018.080 |
+| 11.12.2018 | 01.01.2019 | § 8 | Titel geändert | GS 2018.080 |
+| 11.12.2018 | 01.01.2019 | § 9 | Titel geändert | GS 2018.080 |
+| 11.12.2018 | 01.01.2019 | § 10 | Titel geändert | GS 2018.080 |
+| 11.12.2018 | 01.01.2019 | § 10a | eingefügt | GS 2018.080 |
+| 11.12.2018 | 01.01.2019 | § 11 Abs. 1 | geändert | GS 2018.080 |
+| 11.12.2018 | 01.01.2019 | § 13 | Titel geändert | GS 2018.080 |
+| 11.12.2018 | 01.01.2019 | § 14 Abs. 3 | geändert | GS 2018.080 |
+| 11.12.2018 | 01.01.2019 | § 15 | Titel geändert | GS 2018.080 |
+| 11.12.2018 | 01.01.2019 | § 16 Abs. 1 | geändert | GS 2018.080 |
+| 11.12.2018 | 01.01.2019 | § 18 Abs. 1, Bst. b. | geändert | GS 2018.080 |
+| 11.12.2018 | 01.01.2019 | § 18 Abs. 1 <sup>bis</sup>, Bst. a. | geändert | GS 2018.080 |
+| 11.12.2018 | 01.01.2019 | § 18 Abs. 4 | eingefügt | GS 2018.080 |
+| 11.12.2018 | 01.01.2019 | § 18 Abs. 5 | eingefügt | GS 2018.080 |
+| 11.12.2018 | 01.01.2019 | Titel 4 | geändert | GS 2018.080 |
+| 11.12.2018 | 01.01.2019 | § 19a | eingefügt | GS 2018.080 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 16.10.2007 | 01.01.2008 | Erstfassung | GS 36.0303 |
+| § 1a | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
+| § 2 Abs. 1 | 11.12.2018 | 01.01.2019 | geändert | GS 2018.080 |
 | § 2 Abs. 2 | 29.10.2013 | 01.01.2014 | geändert | GS 38.290 |
+| § 2 Abs. 2 | 11.12.2018 | 01.01.2019 | geändert | GS 2018.080 |
+| § 3 Abs. 3 | 11.12.2018 | 01.01.2019 | geändert | GS 2018.080 |
 | § 4 | 29.10.2013 | 01.01.2014 | totalrevidiert | GS 38.290 |
+| § 4a | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
 | § 7 Abs. 3 | 29.10.2013 | 01.01.2014 | eingefügt | GS 38.290 |
+| § 8 | 11.12.2018 | 01.01.2019 | Titel geändert | GS 2018.080 |
 | § 8 Abs. 1 | 05.07.2011 | 01.01.2012 | geändert | GS 37.605 |
+| § 9 | 11.12.2018 | 01.01.2019 | Titel geändert | GS 2018.080 |
 | § 9 Abs. 1 | 05.07.2011 | 01.01.2012 | geändert | GS 37.605 |
+| § 10 | 11.12.2018 | 01.01.2019 | Titel geändert | GS 2018.080 |
+| § 10a | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
 | § 11 | 27.09.2011 | 01.11.2011 | totalrevidiert | GS 37.645 |
+| § 11 Abs. 1 | 11.12.2018 | 01.01.2019 | geändert | GS 2018.080 |
+| § 13 | 11.12.2018 | 01.01.2019 | Titel geändert | GS 2018.080 |
+| § 14 Abs. 3 | 11.12.2018 | 01.01.2019 | geändert | GS 2018.080 |
+| § 15 | 11.12.2018 | 01.01.2019 | Titel geändert | GS 2018.080 |
 | § 15 Abs. 3 | 26.05.2009 | 01.06.2009 | geändert | GS 36.1106 |
 | § 15 Abs. 5 | 26.05.2009 | 01.06.2009 | geändert | GS 36.1106 |
 | § 16 Abs. 1 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 16 Abs. 1 | 11.12.2018 | 01.01.2019 | geändert | GS 2018.080 |
 | § 18 Abs. 1 | 05.07.2011 | 01.01.2012 | geändert | GS 37.605 |
 | § 18 Abs. 1, Bst. a. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 18 Abs. 1, Bst. b. | 11.12.2018 | 01.01.2019 | geändert | GS 2018.080 |
 | § 18 Abs. 1 <sup>bis</sup> | 27.09.2011 | 01.01.2012 | eingefügt | GS 37.645 |
+| § 18 Abs. 1 <sup>bis</sup>, Bst. a. | 11.12.2018 | 01.01.2019 | geändert | GS 2018.080 |
 | § 18 Abs. 3, Bst. a. | 29.10.2013 | 01.01.2014 | geändert | GS 38.290 |
 | § 18 Abs. 3, Bst. a<sup>bis</sup>. | 29.10.2013 | 01.01.2014 | eingefügt | GS 38.290 |
+| § 18 Abs. 4 | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
+| § 18 Abs. 5 | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
 | § 19 Abs. 1, Bst. b. | 27.09.2011 | 01.01.2012 | geändert | GS 37.645 |
+| Titel 4 | 11.12.2018 | 01.01.2019 | geändert | GS 2018.080 |
+| § 19a | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
 
 [^1]: SGS 100, GS 29.276
 [^2]: SGS 850, GS 34.143
-[^3]: SGS 850.11, GS 34.262
-[^4]: SGS 850.11, GS 34.0262
-[^5]: SR 832.102
-[^6]: SGS 850.11, GS 34.262
-[^7]: GS 36.308
-[^8]: GS 34.49, SGS 850.19
+[^3]: GS 34.0262, SGS 850.11
+[^4]: SGS 850.11, GS 34.262
+[^5]: GS 34.0262, SGS 850.11
+[^6]: SR 832.102
+[^7]: SGS 850.11, GS 34.262
+[^8]: GS 36.308
+[^9]: GS 34.49, SGS 850.19
