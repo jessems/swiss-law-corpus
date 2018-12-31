@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 short: "ChemRRV"
 lang: "de"
-version: "2018-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20181201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20181201-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Zubereitungen und Gegenständen
 814.81
 
 (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)
-vom 18. Mai 2005 (Stand am 1. Dezember 2018)
+vom 18. Mai 2005 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 4, 19, 22 Absatz 2, 24, 38, 39 Absatz 2,
@@ -6578,10 +6578,12 @@ DüV auch jene nach der Ziffer 2.2 erfüllt sind.
 
 2.2
 Qualitätsanforderungen
-2.2.1 Organische Dünger, Recyclingdünger und Hofdünger
-1 Der Schadstoffgehalt von organischen Düngern, Recycling- und Hofdüngern darf
+2.2.1 Organische Dünger, Recyclingdünger, ausgenommen
+mineralische Recyclingdünger, sowie Hofdünger
+1 Der Schadstoffgehalt von organischen Düngern, Recyclingdüngern, ausgenommen
 
-die folgenden Grenzwerte nicht übersteigen:
+mineralischen Recyclingdüngern, sowie Hofdüngern darf die folgenden Grenzwerte
+nicht übersteigen:
 Schadstoff
 
 Grenzwert in Gramm pro Tonne Trockensubstanz
@@ -6606,20 +6608,13 @@ Quecksilber (Hg)
 
 1
 
-Zink (Zn)
-
-400**
-
-* ab einem Anteil von mehr als 50 % Exkrementen von Schweinen
-bezogen auf die Trockensubstanz 150 g/t TS
-** ab einem Anteil von mehr als 50 % Exkrementen von Schweinen
-bezogen auf die Trockensubstanz 600 g/t TS
 125
 
 Bereinigt gemäss Anhang der V vom 14. Nov. 2007 (AS 2007 6295), Anhang 9
 Ziff. 1 der Direktzahlungsverordnung vom 23. Okt. 2013 (AS 2013 4145), Anhang Ziff. 2
-der V vom 4. Nov. 2015 (AS 2015 4791) und Anhang 6 Ziff. 11 der Abfallverordnung
-vom 4. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5699).
+der V vom 4. Nov. 2015 (AS 2015 4791), Anhang 6 Ziff. 11 der Abfallverordnung vom
+4. Dez. 2015 (AS 2015 5699) und Anhang Ziff. 2 der V vom 31. Okt. 2018, in Kraft seit
+1. Jan. 2019 (AS 2018 4205).
 126 SR 916.171
 
 94
@@ -6628,6 +6623,18 @@ vom 4. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5699).
 
 Chemikalien-Risikoreduktions-Verordnung
 
+Schadstoff
+
+Grenzwert in Gramm pro Tonne Trockensubstanz
+
+Zink (Zn)
+
+400**
+
+* ab einem Anteil von mehr als 50 % Exkrementen von Schweinen
+bezogen auf die Trockensubstanz 150 g/t TS
+** ab einem Anteil von mehr als 50 % Exkrementen von Schweinen
+bezogen auf die Trockensubstanz 600 g/t TS
 2 Für Kompost und Gärgut gelten zusätzlich folgende Anforderungen für Fremdstof-
 
 fe:
@@ -6674,6 +6681,13 @@ bleiben auch die Bestimmungen nach Artikel 30a Absatz 2 DüV.
 2.2.2 Mineraldünger und Erzeugnisse aus tierischen
 Nebenprodukten
 Der Schadstoffgehalt von Mineraldüngern und Erzeugnissen aus tierischen Nebenprodukten darf die folgenden Grenzwerte nicht übersteigen:
+
+95
+
+814.81
+
+Schutz des ökologischen Gleichgewichts
+
 Schadstoff
 
 Grenzwert in Gramm pro Tonne
@@ -6694,15 +6708,91 @@ Vanadium (V)
 
 4000
 
-95
-
-814.81
-
-Schutz des ökologischen Gleichgewichts
-
 2.2.3 Organisch-mineralische Dünger
 Der Schadstoffgehalt von organisch-mineralischen Düngern darf die Grenzwerte der
 Ziffer 2.2.1 nicht übersteigen, wobei bei einem Anteil von mehr als 5 Prozent Phosphor der Cadmiumgrenzwert von Ziffer 2.2.2 zur Anwendung gelangt.
+
+2.2.4 Mineralische Recyclingdünger
+1 Der
+
+anorganische Schadstoffgehalt von mineralischen Recyclingdüngern mit
+zurückgewonnenem Phosphor darf die folgenden Grenzwerte nicht überschreiten:
+
+Schadstoff
+
+Grenzwert in Gramm pro Tonne Phosphor (P)
+
+Blei (Pb)
+
+500
+
+Cadmium (Cd)
+
+25
+
+Kupfer (Cu)
+
+3 000
+
+Nickel (Ni)
+
+500
+
+Quecksilber (Hg)
+Zink (Zn)
+
+2
+10 000
+
+Arsen (As)
+
+100
+
+Chrom (Cr)
+
+1 000
+
+2 Der organische Schadstoffgehalt von mineralischen Recyclingdüngern mit zurück-
+
+gewonnenem Phosphor darf die folgenden Grenzwerte nicht überschreiten:
+Schadstoff
+
+Grenzwert
+
+Polyzyklische aromatische Kohlenwasserstoffe (PAK)
+
+25 Gramm pro Tonne Phosphor (P)1
+
+Polychlorierte Biphenyle (PCB)
+
+0,5 Gramm pro Tonne Phosphor (P)2
+
+Dioxine (PCDD) und Furane (PCDF)
+
+120 Nanogramm I-TEQ pro Kilogramm
+Phosphor (P)3
+
+96
+
+Chemikalien-Risikoreduktions-Verordnung
+
+1
+
+2
+3
+
+814.81
+
+Summe der folgenden 16 PAK-Leitverbindungen der EPA (Priority pollutants list): Naphthalin, Acenaphthylen, Acenaphthen, Fluoren, Phenanthren, Anthracen, Fluoranthen, Pyren,
+Benzo(a)anthracen, Chrysen, Benzo(b)fluoranthen, Benzo(k)-fluoranthen, Benzo(a)pyren,
+Indeno(1,2,3-c,d)pyren, Dibenzo(a,h)anthracen und Benzo(g,h,i)perylen
+Summe der 7 Kongeneren gemäss IRMM (Institute for Reference Materials and Measurements), IUPAC-Nr. 28, 52, 101, 118, 138, 153, 180
+I-TEQ = Internationale Toxizitätsäquivalente
+
+3 Mineralische
+
+Recyclingdünger mit zurückgewonnenem Stickstoff oder Kalium
+dürfen die Grenzwerte für Recyclingdünger nach Ziffer 2.2.1 nicht überschreiten.
 
 3
 3.1
@@ -6752,18 +6842,17 @@ befürchten ist.
 nahmefähig ist. Sie dürfen vor allem dann nicht ausgebracht werden, wenn der
 Boden wassergesättigt, gefroren, schneebedeckt oder ausgetrocknet ist.
 
+97
+
+814.81
+
+Schutz des ökologischen Gleichgewichts
+
 3.2.2 Kompost und Gärgut
 1 Auf einer Hektare dürfen innert drei Jahren bis zu 25 t Kompost und festes Gärgut
 
 (bezogen auf die Trockensubstanz) oder 200 m3 flüssiges Gärgut zu Düngezwecken
 verwendet werden, wenn dadurch der Bedarf der Pflanzen an Stickstoff und Phosphor nicht überstiegen wird.
-
-96
-
-Chemikalien-Risikoreduktions-Verordnung
-
-814.81
-
 2 Auf einer Hektare dürfen innert zehn Jahren nicht mehr als 100 t organische und
 
 organisch-mineralische Bodenverbesserungsmittel, Kompost oder festes Gärgut als
@@ -6787,6 +6876,10 @@ Verbote und Ausnahmen
 3.3.1 Verbote
 1 Dünger dürfen nicht verwendet werden:
 
+127
+
+98
+
 a.
 
 in Gebieten, die gestützt auf eidgenössisches oder kantonales Recht unter
@@ -6807,9 +6900,16 @@ d.
 in oberirdischen Gewässern und in einem Streifen von drei Metern Breite
 entlang von oberirdischen Gewässern, wobei der Streifen bei Fliessgewässern, für die ein Gewässerraum nach Artikel 41a GSchV127 festgelegt wurde
 oder bei denen nach Artikel 41a Absatz 5 GSchV ausdrücklich auf die Festlegung eines Gewässerraums verzichtet wurde, ab der Uferlinie und bei den
-übrigen Fliessgewässern sowie bei stehenden Gewässern ab der Böschungsoberkante gemäss Pufferstreifenmerkblatt «Pufferstreifen richtig messen und
-bewirtschaften», KIP/PIOCH 2009,128 gemessen wird;
+übrigen Fliessgewässern sowie bei stehenden Gewässern ab der Böschungs-
 
+SR 814.201
+
+Chemikalien-Risikoreduktions-Verordnung
+
+814.81
+
+oberkante gemäss Pufferstreifenmerkblatt «Pufferstreifen richtig messen und
+bewirtschaften», KIP/PIOCH 2009,128 gemessen wird;
 e.
 
 in der Zone S1 von Grundwasserschutzzonen.
@@ -6817,18 +6917,6 @@ in der Zone S1 von Grundwasserschutzzonen.
 2 Flüssige Hof- und Recyclingdünger dürfen in den Zonen S2 und Sh von Grund-
 
 wasserschutzzonen nicht verwendet werden.
-
-127
-128
-
-SR 814.201
-Das Merkblatt kann bei Agridea, 8315 Lindau, bezogen werden.
-
-97
-
-814.81
-
-Schutz des ökologischen Gleichgewichts
 
 3 Für die Verwendung von Düngern in den Zuströmbereichen Zu und Zo legt die
 
@@ -6875,13 +6963,23 @@ BAFU untersucht in den fachlich gebotenen Zeitabständen Kompost und
 Gärgut auf den PAK-, Dioxin- und Furangehalt. Es veröffentlicht eine Zusammenfassung der ausgewerteten Ergebnisse und teilt sie vorher der kantonalen Behörde,
 dem BLW und den Inhabern der untersuchten Anlagen mit.
 
+128
+
+Das Merkblatt kann bei Agridea, 8315 Lindau, bezogen werden.
+
+99
+
+814.81
+
+Schutz des ökologischen Gleichgewichts
+
 2 Die kantonalen Behörden ermitteln die Ursachen der Überschreitung von Richt-
 
 werten nach Ziffer 2.2.1 Absatz 3 und sorgen dafür, dass Kompost und Gärgut nicht
 abgegeben werden, wenn durch deren Verwendung die Fruchtbarkeit des Bodens
 gefährdet werden kann.
 
-98
+100
 
 814.81
 
@@ -6958,7 +7056,7 @@ ist und dessen Massengehalt bei Verwendung der Soletechnik
 Bereinigt gemäss Ziff. II Abs. 2 der V vom 1. Juli 2015, in Kraft seit 1. Sept. 2015
 (AS 2015 2367).
 
-99
+101
 
 814.81
 
@@ -7003,7 +7101,7 @@ nur bei kritischen Wetterlagen und nur auf Nationalstrassen sowie an exponierten
 
 gelegt wird, wann, wo und wie Auftaumittel verwendet werden oder andere Verfahren zur Bekämpfung von Glatteis und Schneeglätte zum Einsatz kommen.
 
-100
+102
 
 814.81
 
@@ -7076,7 +7174,7 @@ Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006 (AS 2007 111), Ziff. II Abs.
 vom 7. Nov. 2012 (AS 2012 6161) und Ziff. II Abs. 2 der V vom 1. Juli 2015, in Kraft
 seit 1. Sept. 2015 (AS 2015 2367).
 
-101
+103
 
 814.81
 c.
@@ -7098,7 +7196,7 @@ Elektronikgeräten sowie Bauteilen solcher Geräte und Fahrzeuge.
 Bleihaltige Anstrichfarben und Lacke sowie damit behandelte Gegenstände dürfen
 durch die Herstellerin noch bis zum 31. Juli 2006 in Verkehr gebracht werden.
 
-102
+104
 
 Chemikalien-Risikoreduktions-Verordnung
 
@@ -7165,7 +7263,7 @@ Richtlinie 74/150/EWG, ABl. L 171 vom 9.7.2003, S. 1; zuletzt geändert durch Ri
 über die Typgenehmigung für zweirädrige oder dreirädrige Kraftfahrzeuge und zur Aufhebung der Richtlinie 92/61/EWG des Rates, ABl. L 124 vom 9.5.2002, S. 1; zuletzt
 geändert durch Verordnung (EG) Nr. 1137/2008, ABl. L 311 vom 21.11.2008, S. 1.
 
-103
+105
 
 814.81
 
@@ -7214,7 +7312,7 @@ kommt. Dies gilt insbesondere für:
 – Uhrenarmbänder, Armbänder, Masken, Stirnbänder;
 f.
 
-104
+106
 
 das Inverkehrbringen und die Verwendung von Acrylamid (CAS-Nr. 79-06-1)
 sowie von Stoffen und Zubereitungen mit einem Massengehalt von 0,1 Prozent
@@ -7271,7 +7369,7 @@ Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtl
 Verordnung (EU) 2015/326, ABl. L 58 vom 3.3.2015, S. 43.
 136 SR 817.02
 
-105
+107
 
 814.81
 
@@ -7332,7 +7430,7 @@ sein:
 
 oder mehr beträgt, und die für die Abgabe an die breite Öffentlichkeit bestimmt sind,
 müssen mit folgender Aufschrift versehen sein: «Bei Personen, die bereits für Diisocyanate sensibilisiert sind, kann der Umgang mit diesem Produkt allergische Reaktionen auslösen. – Bei Asthma, ekzematösen Hauterkrankungen oder Hautproblemen
-106
+108
 
 Chemikalien-Risikoreduktions-Verordnung
 
@@ -7397,7 +7495,7 @@ sie vor dem 1. Januar 2000 hergestellt worden sind.
 
 SR 930.111
 
-107
+109
 
 814.81
 
@@ -7419,7 +7517,7 @@ hergestellt worden sind.
 5 Das Verbot nach Ziffer 2 Absatz 1 Buchstabe ebis gilt nicht für das Inverkehrbringen von Gegenständen, die vor dem 1. September 2016 erstmals in Verkehr gebracht
 worden sind.
 
-108
+110
 
 814.81
 
@@ -7490,7 +7588,7 @@ vom 7. Nov. 2012 (AS 2012 6161), Ziff. II Abs. 2 der V vom 1. Juli 2015
 (AS 2015 2367) und Ziff. I der V des BAFU vom 27. Sept. 2018, in Kraft seit
 1. Nov. 2018 (AS 2018 3519).
 
-109
+111
 
 814.81
 
@@ -7568,7 +7666,7 @@ von Emissionen des Kältemittels getroffen worden sind.
 Verdampfungstemperaturen unter – 50°C, wenn:
 
 a.
-110
+112
 
 nach dem Stand der Technik ein Ersatz fehlt; und
 
@@ -7646,7 +7744,7 @@ müssen mit einem Kälteträgerkreislauf ausgestattet sein.
 Die Normen können bei der Schweizerischen Normenvereinigung (SNV), Bürglistrasse 29, 8400 Winterthur (www.snv.ch), bezogen werden. Sie können beim BAFU,
 Worblentalstr. 68, 3063 Ittigen, gratis eingesehen werden.
 
-111
+113
 
 814.81
 
@@ -7707,7 +7805,7 @@ Zusatz: «hermetisch geschlossen», sofern dies zutrifft.
 Treibhausgase ausgetriebener Schaum» kennzeichnen, wenn diese:
 a.
 
-112
+114
 
 in der Luft stabile Kältemittel enthalten, die in Anhang A des KyotoProtokolls aufgeführt sind; und
 
@@ -7775,7 +7873,7 @@ b.
 die Gesuchstellerin die zum etwaigen Nachfüllen vorgesehene Menge an
 Kältemitteln mit regenerierten teilhalogenierten Fluorchlorkohlenwasserstoffen vor dem 1. Januar 2015 erworben hat.
 
-113
+115
 
 814.81
 
@@ -7857,7 +7955,7 @@ die Firma sowie den eigenen Namen und die Unterschrift.
 Entsorgung
 
 Wer Geräte oder Anlagen, die Kältemittel enthalten, zur Entsorgung entgegennimmt, muss die darin enthaltenen Kältemittel entnehmen und gesondert und fachgerecht entsorgen.
-114
+116
 
 Chemikalien-Risikoreduktions-Verordnung
 
@@ -7938,7 +8036,7 @@ bis zum 31. Dezember 2016 erstellt werden.
 
 AS 2005 2917
 
-115
+117
 
 814.81
 
@@ -8004,7 +8102,7 @@ vergleichbaren Fällen den Inhaberinnen von Einzelobjekten befristete Ausnahmen 
 
 141
 
-116
+118
 
 Bereinigt gemäss Ziff. I 6 der V vom 10. Dez. 2010 (AS 2011 113) und Ziff. II Abs. 2 der
 V vom 1. Juli 2015, in Kraft seit 1. Sept. 2016 (AS 2015 2367).
@@ -8088,7 +8186,7 @@ Stoffe, die zu einem Abbau der Ozonschicht führen, und seiner Änderungen
 SR 632.10
 SR 0.814.021
 
-117
+119
 
 814.81
 
@@ -8153,7 +8251,7 @@ das Datum der Beschaffung oder der Installation;
 147
 148
 
-118
+120
 
 SR 0.814.021.1
 SR 0.814.021.2
@@ -8251,7 +8349,7 @@ aufgeführt sind, mit folgenden Angaben versehen:
 a.
 
 Aufschrift: «Enthält vom Kyoto-Protokoll erfasste fluorierte Treibhausgase»;
-119
+121
 
 814.81
 
@@ -8271,7 +8369,7 @@ Menge der in der Luft stabilen Löschmittel, in kg.
 
 fasst, sichtbar, gut lesbar und dauerhaft sein.
 
-120
+122
 
 Chemikalien-Risikoreduktions-Verordnung
 
@@ -8353,7 +8451,7 @@ gemäss Anhang Ziff. 3 der Lebensmittel- und Gebrauchsgegenständeverordnung vom
 16. Dez. 2016, in Kraft seit 1. Mai 2017 (AS 2017 283). Die Berichtigung vom
 20. Nov. 2018 betrifft nur den französischen und den italienischen Text (AS 2018 4093).
 
-121
+123
 
 814.81
 b.
@@ -8426,7 +8524,7 @@ und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008,
 S. 1; in der in Anhang 2 Ziffer 1 der Chemikalienverordnung vom 5. Juni 2015 (ChemV)
 genannten Fassung.
 
-122
+124
 
 Chemikalien-Risikoreduktions-Verordnung
 
@@ -8475,7 +8573,7 @@ im Inland und Ausfuhr sowie nach Verwendungszwecken.
 Richtlinie 75/324/EWG des Rates vom 20. Mai 1975 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Aerosolpackungen, ABl. L 147 vom 9.6.1975, S. 40;
 zuletzt geändert durch Verordnung (EG) Nr. 219/2009, ABl. L 87 vom 31.3.2009, S. 109.
 
-123
+125
 
 814.81
 
@@ -8521,7 +8619,7 @@ nach Anhang 5 der Luftreinhalte-Verordnung vom 16. Dezember 1985153.
 
 153
 
-124
+126
 
 SR 814.318.142.1
 
@@ -8596,7 +8694,7 @@ Bereinigt gemäss Ziff. I 6 der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011
 (AS 2011 113).
 155 SR 734.27
 
-125
+127
 
 814.81
 
@@ -8666,7 +8764,7 @@ II Abs. 3 der V vom 7. Nov. 2012 (AS 2012 6161) und Ziff. II Abs. 2 der V vom 1.
 über Elektro- und Elektronik-Altgeräte, ABl. L 37 vom 13.2.2003, S. 24. Die Texte der in
 diesem Anhang erwähnten Rechtsakte der EU sind unter www.cheminfo.ch abrufbar.
 
-126
+128
 
 Chemikalien-Risikoreduktions-Verordnung
 
@@ -8729,7 +8827,7 @@ von Vorschriften für die Angabe der Kapazität auf sekundären (wiederaufladbar
 Gerätebatterien und -akkumulatoren sowie auf Fahrzeugbatterien und -akkumulatoren,
 ABl. L 313 vom 30.11.2010, S. 3.
 
-127
+129
 
 814.81
 
@@ -8799,7 +8897,7 @@ gebrachten Batterien (gebührenbelastete Batterien) entrichten:
 a.
 160
 
-128
+130
 
 Herstellerinnen von Batterien;
 SR 814.610
@@ -8863,7 +8961,7 @@ Verordnung vom 22. Juni 2005 über den Verkehr mit Abfällen zur Entgegennahme
 von Batterien berechtigt sind, müssen der Organisation nach deren Vorgaben jährlich bis zum 30. April die Mengen der in der Schweiz zurückgenommenen und von
 ihnen im Vorjahr verwerteten oder zur Entsorgung exportierten Batterien melden.
 
-129
+131
 
 814.81
 
@@ -8933,7 +9031,7 @@ Batterien ausüben.
 2 Das BAFU schliesst mit der Organisation jeweils für längstens fünf Jahre einen
 
 Vertrag ab. Dieser regelt insbesondere den Anteil der Gebühr, den die Organisation
-130
+132
 
 Chemikalien-Risikoreduktions-Verordnung
 
@@ -9006,7 +9104,7 @@ eine Gebührenverfügung.
 3 Die Verfahren richten sich nach den Bestimmungen über die Bundesverwaltungs-
 
 rechtspflege.
-131
+133
 
 814.81
 
@@ -9068,7 +9166,7 @@ worden sind.
 
 Verkehr gebrachten Batterien mit einem Gewicht über 5 kg.
 
-132
+134
 
 Chemikalien-Risikoreduktions-Verordnung
 
@@ -9115,7 +9213,7 @@ Ziff. II Abs. 2 der V vom 1. Juli 2015 (AS 2015 2367), Ziff. I der V des BAFU vo
 27. Okt. 2016 (AS 2016 4051), Ziff. I der V vom 25. Okt. 2017 (AS 2017 5963) und
 Ziff. I der V des BAFU vom 27. Sept. 2018, in Kraft seit 1. Nov. 2018 (AS 2018 3519).
 
-133
+135
 
 814.81
 
@@ -9171,7 +9269,7 @@ Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für die
 Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, ABl. L 196 vom 16.8.1967, S. 1; zuletzt geändert durch die Richtlinie
 2009/2/EG, ABl. L 11 vom 16.1.2009, S. 6.
 
-134
+136
 
 Chemikalien-Risikoreduktions-Verordnung
 
@@ -9258,7 +9356,7 @@ Cadmium in verzinkten Gegenständen
 
 sengehalt von Cadmium im aufgebrachten Zink 0,025 Prozent nicht überschreitet.
 
-135
+137
 
 814.81
 
@@ -9305,7 +9403,7 @@ Blei (in Metall) von 0,05 Prozent oder mehr aufweist.
 
 zugänglicher Teil davon, wenn die Höhe, Länge oder Breite weniger als 5 cm beträgt oder wenn der Gegenstand oder ein Teil davon einen abnehmbaren oder hervorstehenden Teil dieser Grösse aufweist.
 
-136
+138
 
 Chemikalien-Risikoreduktions-Verordnung
 
@@ -9375,7 +9473,7 @@ Devotionalien;
 SR 817.02
 Richtlinie 69/493/EWG des Rates vom 15. Dezember 1969 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für Kristallglas, ABl. L 326 vom 29.12.1969, S. 36; zuletzt geändert durch Richtlinie 2006/96/EG, ABl. L 363 vom 20.12.2006, S. 81.
 
-137
+139
 
 814.81
 i.
@@ -9446,7 +9544,7 @@ für Kunststoffkästen und -paletten, wenn:
 Recycling der Kunststoffkästen und -paletten zurückzuführen ist,
 2. die für das Recycling verwendeten Stoffe nur von anderen Kunststoffkästen und -paletten stammen,
 
-138
+140
 
 Chemikalien-Risikoreduktions-Verordnung
 
@@ -9515,7 +9613,7 @@ zuletzt geändert durch Verordnung (EU) 2015/45, ABl. L 9 vom 15.1.2015, S. 1.
 170 Richtlinie 2000/53/EG des Europäischen Parlaments und des Rates vom 18. September
 2000 über Altfahrzeuge, ABl. L 269 vom 21.10.2000, S. 34; zuletzt geändert durch Richtlinie (EU) 2017/2096, ABl. L 299 vom 16.11.2017, S. 24.
 
-139
+141
 
 814.81
 
@@ -9582,7 +9680,7 @@ dürfen.
 172
 173
 
-140
+142
 
 Siehe Fussnote zu Ziffer 5.3 Absatz 1.
 Siehe Fussnote zu Ziffer 5.3 Absatz 1.
@@ -9668,7 +9766,7 @@ Herstellung aus technischen Gründen erforderlich oder für die bestimmungsgemä
 Bereinigt gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 1. März 2008
 (AS 2008 561).
 
-141
+143
 
 814.81
 
@@ -9680,7 +9778,7 @@ Schutz des ökologischen Gleichgewichts
 
 Die Verbote nach Ziffer 2 treten am 1. August 2006 in Kraft.
 
-142
+144
 
 Chemikalien-Risikoreduktions-Verordnung
 
@@ -9740,7 +9838,7 @@ vom 27. Okt. 2016 (AS 2016 4051) und vom 27. Sept. 2018, in Kraft seit 1. Nov. 2
 176 Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur
 Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, Fassung gemäss ABl. L 174 vom 1.7.2011, S. 88.
 
-143
+145
 
 814.81
 
@@ -9833,7 +9931,7 @@ Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Ele
 Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 174 vom 1.7.2011, S. 88; zuletzt geändert durch Delegierte Richtlinie
 (EU) 2018/742, ABl. L 123 vom 18.5.2018, S. 112.
 
-144
+146
 
 Chemikalien-Risikoreduktions-Verordnung
 
@@ -9887,7 +9985,7 @@ Beschluss Nr. 768/2008/EG des Europäischen Parlaments und des Rates vom 9. Juli
 über einen gemeinsamen Rechtsrahmen für die Vermarktung von Produkten und zur Aufhebung des Beschlusses 93/465/EWG des Rates, ABl. L 218 vom 13.8.2008, S. 82.
 181 Siehe Fussnote zu Ziffer 1 Absatz 1.
 
-145
+147
 
 814.81
 
@@ -9949,7 +10047,7 @@ aus einem Mitgliedsstaat der Europäischen Union (EU) oder der Europäischen
 Freihandelsassoziation (EFTA) können Namen, Handelsnamen oder Handelsmarke
 und Kontaktanschrift der für das Inverkehrbringen in der EU oder EFTA verantwortlichen Wirtschaftsteilnehmerin angegeben werden.
 
-146
+148
 
 Chemikalien-Risikoreduktions-Verordnung
 
@@ -9998,7 +10096,7 @@ von ihr in Verkehr gebrachtes Elektro- oder Elektronikgerät nicht den Anforderu
 zurückzurufen; sie hat unverzüglich die zuständige kantonale Behörde darüber zu
 unterrichten, wobei sie ausführliche Angaben macht, insbesondere über die Nichtkonformität und die ergriffenen Korrekturmassnahmen.
 
-147
+149
 
 814.81
 
@@ -10072,7 +10170,7 @@ a.
 
 182
 
-148
+150
 
 für folgende Geräte, die in der Schweiz oder einem Mitgliedsstaat der Europäischen Union (EU) oder der Europäischen Freihandelsassoziation (EFTA)
 vor den genannten Daten erstmals in Verkehr gebracht worden sind:
@@ -10156,7 +10254,7 @@ zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und
 2011/65/EU, ABl. L 174 vom 1.7.2011, S. 88.
 184 Siehe Fussnote zu Ziffer 1 Absatz 1.
 
-149
+151
 
 814.81
 
@@ -10167,4 +10265,4 @@ Schutz des ökologischen Gleichgewichts
 oder polybromierte Diphenylether, mit Ausnahme von Decabromdiphenylether,
 enthalten, gelten die Absätze 1 Buchstabe a, 3 und 4 nicht.
 
-150
+152
