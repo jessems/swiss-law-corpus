@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.551"
 title: "Spielapparateverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/99631/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/99634/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19477"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 935.551
 
 Spielapparateverordnung (SpV)
-vom 20.12.1995 (Stand 01.01.2007)
+vom 20.12.1995 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Bern,
 Gestützt auf Artikel 60 Absatz 2 des Bundesgesetzes vom 18. Dezember 1998
@@ -85,13 +85,11 @@ Das Aufstellen und der Betrieb von Spielapparaten in Kursälen richtet sich
 nach der eidgenössischen Spielbankengesetzgebung. *
 2
 
-Der Kanton erhebt eine Abgabe auf dem Bruttospielertrag der Glücksspiele
-und Glücksspielautomaten der Kursäle im Sinne der eidgenössischen Spielbankengesetzgebung. *
+Die Abgabe und Mittelverwendung richten sich nach Artikel 24a HGG und Artikel 19k Absatz 2 und 3. *
 3
 
-Die Abgabe beträgt 40 Prozent des Gesamtbetrages der dem Bund gemäss
-Spielbankengesetz auf dem Bruttospielertrag zustehenden Spielbankenabgabe. Je 10 bis 20 Prozent der Kantonsabgabe werden der Standortgemeinde
-und dem Fonds für Suchtprobleme der Gesundheits- und Fürsorgedirektion zugewiesen. *
+…*
+
 4
 
 …*
@@ -116,17 +114,17 @@ ohne Übertragungsmöglichkeit auf ein nächstes Spiel.
 
 Bei nur teilweisem Verbrauch eines Warengutscheins ist sein Restwert darauf
 auf geeignete Weise festzuhalten und darf nicht in Bargeld ausbezahlt werden.
-
-3
-
-935.551
-
 3
 
 Die Anzahl aufgestellter Jetonsapparate darf in einem Spielsalon nicht mehr
 als ein Drittel sämtlicher aufgestellter Spielapparate ausmachen und höchstens
 zehn betragen. In einem Gastgewerbebetrieb darf höchstens ein Jetonsapparat
 aufgestellt werden.
+
+3
+
+935.551
+
 Art. 6
 Aufstellen von Spielapparaten
 1
@@ -170,25 +168,26 @@ Für die Erteilung einer Einrichtungsbewilligung müssen folgende Voraussetzunge
 a
 
 b
+c
+d
 
 1)
 
 Die als Spielsalon vorgesehenen Räume müssen über eine gute mechanische Lüftung (Zu- und Abluft) verfügen, leicht zugänglich und kontrollierbar und so beschaffen sein, dass für die Nachbarschaft keine übermässigen Einwirkungen entstehen.
 Die feuer- und lebensmittelpolizeilichen Vorschriften müssen erfüllt sein.
 Die entsprechenden Anforderungen werden im Einzelfall von den zuständigen Behörden festgelegt.
+Der Spielsalon hat über eigene WC-Anlagen zu verfügen.
+Vom Spielsalon darf kein direkter Zugang zu einem alkoholführenden
+Gastgewerbebetrieb bestehen.
+
 SR 935.52
 
 935.551
 
 4
 
-c
-d
-
-Der Spielsalon hat über eigene WC-Anlagen zu verfügen.
-Vom Spielsalon darf kein direkter Zugang zu einem alkoholführenden
-Gastgewerbebetrieb bestehen.
 e
+
 Die einzelnen Spielapparate sind so aufzustellen, dass sich die Spieler
 gegenseitig nicht stören. Der minimale seitliche Abstand zwischen den
 einzelnen Apparaten beträgt 60 cm.
@@ -232,21 +231,19 @@ Baubewilligungsgesuch.
 Dem Gesuch um eine Betriebsbewilligung sind beizulegen
 a
 b
+c
 
 die genauen Personalien der gesuchstellenden Person sowie allfälliger
 Drittpersonen, die mit der Aufsicht über den Spielbetrieb betraut werden
 sollen,
 die Einrichtungsbewilligung mit Abnahmeprotokoll oder die bisherige
 Betriebsbewilligung,
+für einen Jetonsapparat in einem Gastgewerbebetrieb anstelle der Einrichtungsbewilligung die Gastgewerbebewilligung oder die bisherige
+Betriebsbewilligung.
 
 5
 
 935.551
-
-c
-
-für einen Jetonsapparat in einem Gastgewerbebetrieb anstelle der Einrichtungsbewilligung die Gastgewerbebewilligung oder die bisherige
-Betriebsbewilligung.
 
 Art. 11
 Verfahren
@@ -289,20 +286,21 @@ Art. 15
 Bewirtung
 1
 In Spielsalons ist die Abgabe und die Konsumation von alkoholischen Getränken untersagt.
+2
+
+a
+b
+
+In Spielsalons dürfen abgegeben werden
+abgepackte Snacks und abgepackte alkoholfreie Getränke ohne zusätzliche Bewilligung,
+Snacks und alkoholfreie Getränke in Automaten mit einer Automatenbewilligung,
 
 935.551
-2
 
 6
 
-In Spielsalons dürfen abgegeben werden
-
-a
-
-abgepackte Snacks und abgepackte alkoholfreie Getränke ohne zusätzliche Bewilligung,
-b
-Snacks und alkoholfreie Getränke in Automaten mit einer Automatenbewilligung,
 c
+
 Speisen und alkoholfreie Getränke mit einer gastgewerblichen Betriebsbewilligung.
 3
 Jeder Warenhandel ist untersagt.
@@ -339,17 +337,22 @@ Kontrolle
 1
 Die polizeiliche Kontrolle über die Spielbetriebe wird unter der Aufsicht des
 Regierungsstatthalteramtes von den Organen der Kantons- und Gemeindepolizei ausgeübt.
-
-7
-
-935.551
-
 2
 
 Sie sind befugt, einen Spielbetrieb jederzeit öffnen zu lassen und zu betreten
 und einzelne verbotene Apparate gemäss den Bestimmungen des Gesetzes
 über das Strafverfahren des Kantons Bern vom 20. Mai 1928 1) zu entfernen
 und sicherzustellen.
+
+1)
+
+Aufgehoben, jetzt EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und
+zur Jugendstrafprozessordnung; BSG 271.1
+
+7
+
+935.551
+
 Art. 19
 Gebührenerhebung durch die Gemeinden
 1
@@ -361,7 +364,7 @@ Sonderregelung für ehemalige Kursäle
 1. Grundsatz
 1
 In ehemaligen Kursälen können Geschicklichkeitsspielautomaten im Sinn von
-Artikel 3 Absatz 3 SBG2) mit Gewinn in Form von Geld gemäss den nachfolgenden Bestimmungen aufgestellt werden.
+Artikel 3 Absatz 3 SBG1) mit Gewinn in Form von Geld gemäss den nachfolgenden Bestimmungen aufgestellt werden.
 2
 
 Ehemalige Kursäle sind Kursäle, die vom Bund keine Spielbankenkonzession
@@ -370,7 +373,7 @@ kantonale Bewilligung zum Betrieb von Geldspielautomaten verfügt haben.
 Art. 19b * 2. Bewilligung
 1
 Das Aufstellen von Geschicklichkeitsspielautomaten in einem ehemaligen
-Kursaal bedarf einer Bewilligung des Amtes für Migration und Personenstand.
+Kursaal bedarf einer Bewilligung des Generalsekretariats der Polizei- und Militärdirektion. *
 2
 
 Die Bewilligung kann natürlichen oder juristischen Personen erteilt werden,
@@ -388,26 +391,23 @@ Person zur Verfügung stellen, sofern im Gesuch ausdrücklich darum ersucht
 wird. Die Bewilligungsnehmerin oder der Bewilligungsnehmer bleibt in diesem
 Fall zusammen mit der Betreiberin oder dem Betreiber für die Einhaltung der
 gesetzlichen Vorschriften und der Bewilligungsvoraussetzungen verantwortlich.
+Art. 19c * 3. Bewilligungsgesuch
+1
+Das Bewilligungsgesuch muss folgende Angaben enthalten
+a
+
 1)
 
-2)
-
-Aufgehoben, jetzt EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und
-zur Jugendstrafprozessordnung; BSG 271.1
+Bestätigung, dass die erforderlichen baulichen, organisatorischen und
+personellen Vorkehren getroffen sind oder bis zur Aufnahme des Spielbetriebs getroffen werden,
 SR 935.52
 
 935.551
 
 8
 
-Art. 19c * 3. Bewilligungsgesuch
-1
-Das Bewilligungsgesuch muss folgende Angaben enthalten
-a
+b*
 
-Bestätigung, dass die erforderlichen baulichen, organisatorischen und
-personellen Vorkehren getroffen sind oder bis zur Aufnahme des Spielbetriebs getroffen werden,
-b
 Erklärung, dass sich die Bewilligungsnehmerin oder der Bewilligungsnehmer verpflichtet, im Fall der Erteilung der Bewilligung die Abgabe zu entrichten.
 2
 Dem Gesuch sind beizulegen
@@ -427,7 +427,7 @@ Art. 19d * 4. Inhalt der Bewilligung
 Die Bewilligung regelt insbesondere
 a
 b
-c
+c*
 d
 e
 
@@ -441,7 +441,7 @@ Art. 19e * 5. Widerruf der Bewilligung
 1
 Die Bewilligungsbehörde widerruft die Bewilligung, wenn
 a
-b
+b*
 c
 
 gegen die Bestimmungen dieser Verordnung oder gegen Auflagen oder
@@ -460,14 +460,15 @@ Der Einsatz pro Spiel darf höchstens fünf Franken betragen.
 
 Der Gewinn pro Spiel darf höchstens das 250fache des Einsatzes betragen.
 
-9
-
-935.551
-
 4
 
 Geschicklichkeitsspielautomaten dürfen nur untereinander vernetzt werden,
 wenn das System von der eidgenössischen Spielbankenkommission zugelassen ist.
+
+9
+
+935.551
+
 Art. 19g * 7. Spielbetrieb
 1
 Die Bewilligungsinhaberin oder der Bewilligungsinhaber trifft angemessene
@@ -491,29 +492,39 @@ sichtbarer Stelle bekanntzumachen.
 
 Die Inhaberin oder der Inhaber der Bewilligung ist dafür verantwortlich, dass
 die Altersgrenze eingehalten wird.
-Art. 19k * 10. Abgaben
+Art. 19k * 10. Abgaben *
 1
 Die Bewilligungsinhaberin oder der Bewilligungsinhaber schuldet dem Kanton
-eine Abgabe von jährlich 1000–7000 Franken pro Geschicklichkeitsspielautomat mit Gewinn in Form von Geld.
+eine Abgabe von jährlich 1000 bis 7000 Franken pro Geschicklichkeitsspielautomat mit Gewinn in Form von Geld. *
 2
 
-Die Abgabe wird durch das Amt für Migration und Personenstand festgelegt
-und erhoben.
+Die Abgabe wird durch das Generalsekretariat der Polizei- und Militärdirektion
+festgelegt und erhoben. *
 3
 
-Das Amt für Migration und Personenstand überweist 10 Prozent der Abgaben
-an die Standortgemeinde und 15 Prozent an den Fonds für Suchtprobleme der
-Gesundheits- und Fürsorgedirektion.
+Es überweist davon *
 
-935.551
+a*
+b*
 
-10
+der Standortgemeinde 10 Prozent,
+dem Fonds für Suchtprobleme der Gesundheits- und Fürsorgedirektion
+2,5 Prozent.
 
 Art. 20 *
 Strafbestimmungen
 1
 Unter dem Vorbehalt besonderer Strafbestimmungen werden Widerhandlungen gegen diese Verordnung oder gegen die an eine Bewilligung geknüpften
 Bedingungen und Auflagen gemäss Artikel 29 ff. des Gesetzes vom 4. November 1992 über Handel und Gewerbe1) mit Busse bestraft.
+
+1)
+
+BSG 930.1
+
+935.551
+
+10
+
 Art. 21
 Rechtsmittel
 1
@@ -531,7 +542,7 @@ Anzahl gemäss Artikel 5 Absatz 3 überschritten wird und bei Gastgewerbebetrieb
 Art. 23
 Änderung eines Erlasses
 1
-Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)2) wird wie folgt geändert:
+Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)1) wird wie folgt geändert:
 Art. 24
 Aufhebung eines Erlasses
 1
@@ -547,16 +558,6 @@ Art. T1-1 *
 Bis zur erstmaligen Veranlagung der Bruttospielertragsabgabe durch die Eidgenössische Spielbankenkommission mit anschliessender Erhebung des
 Kantonsanteils im Sinne von Artikel 3 Absatz 2 beträgt die jährliche Abgabe für
 jeden in einem Kursaal aufgestellten Geldspielapparat 7000 Franken.
-1)
-2)
-
-BSG 930.1
-BSG 154.21
-
-11
-
-935.551
-
 2
 
 Sie fliesst zu 60 Prozent in die Staatskasse und zu je 20 Prozent an die
@@ -566,6 +567,20 @@ Fürsorgedirektion.
 
 Die für die Zeit nach dem 1. April 2000 gemäss dieser Bestimmung geleisteten Beträge gelten als Akontozahlungen für den Anteil des Kantons an der
 Bruttospielertragsabgabe.
+1)
+
+BSG 154.21
+
+11
+
+935.551
+
+T2 Übergangsbestimmung der Änderung vom 14.11.2018 *
+Art. T2-1 *
+1
+Das Generalsekretariat der Polizei- und Militärdirektion überweist dem Fonds
+für Suchtprobleme der Gesundheits- und Fürsorgedirektion im Jahr 2019 zehn
+Prozent der Abgabe gemäss Artikel 24a HGG und Artikel 19k.
 
 Bern, 20. Dezember 1995
 
@@ -603,6 +618,20 @@ Beschluss
 02.02.2005
 02.02.2005
 26.04.2006
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
 
 Inkrafttreten
 01.03.1996
@@ -629,6 +658,20 @@ Inkrafttreten
 01.04.2005
 01.04.2005
 01.01.2007
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
@@ -655,6 +698,20 @@ Art. 19h
 Art. 19i
 Art. 19k
 Art. 20
+Art. 3 Abs. 2
+Art. 3 Abs. 3
+Art. 19b Abs. 1
+Art. 19c Abs. 1, b
+Art. 19d Abs. 1, c
+Art. 19e Abs. 1, b
+Art. 19k
+Art. 19k Abs. 1
+Art. 19k Abs. 2
+Art. 19k Abs. 3
+Art. 19k Abs. 3, a
+Art. 19k Abs. 3, b
+Titel T2
+Art. T2-1
 
 Änderung
 Erstfassung
@@ -681,6 +738,20 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 96-11
@@ -707,6 +778,20 @@ BAG-Fundstelle
 05-12
 05-12
 06-57
+18-083
+18-083
+18-083
+18-083
+18-083
+18-083
+18-083
+18-083
+18-083
+18-083
+18-083
+18-083
+18-083
+18-083
 
 13
 
@@ -718,6 +803,8 @@ Erlass
 Ingress
 Art. 3 Abs. 1
 Art. 3 Abs. 2
+Art. 3 Abs. 2
+Art. 3 Abs. 3
 Art. 3 Abs. 3
 Art. 3 Abs. 4
 Art. 3a
@@ -727,24 +814,38 @@ Art. 6 Abs. 1
 Art. 6 Abs. 4
 Art. 19a
 Art. 19b
+Art. 19b Abs. 1
 Art. 19c
+Art. 19c Abs. 1, b
 Art. 19d
+Art. 19d Abs. 1, c
 Art. 19e
+Art. 19e Abs. 1, b
 Art. 19f
 Art. 19g
 Art. 19h
 Art. 19i
 Art. 19k
+Art. 19k
+Art. 19k Abs. 1
+Art. 19k Abs. 2
+Art. 19k Abs. 3
+Art. 19k Abs. 3, a
+Art. 19k Abs. 3, b
 Art. 20
 Titel T1
 Art. T1-1
+Titel T2
+Art. T2-1
 
 Beschluss
 20.12.1995
 24.04.2002
 10.05.2000
 10.05.2000
+14.11.2018
 10.05.2000
+14.11.2018
 10.05.2000
 02.02.2005
 24.04.2002
@@ -753,24 +854,38 @@ Beschluss
 24.04.2002
 02.02.2005
 02.02.2005
+14.11.2018
+02.02.2005
+14.11.2018
+02.02.2005
+14.11.2018
+02.02.2005
+14.11.2018
 02.02.2005
 02.02.2005
 02.02.2005
 02.02.2005
 02.02.2005
-02.02.2005
-02.02.2005
-02.02.2005
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
 26.04.2006
 10.05.2000
 10.05.2000
+14.11.2018
+14.11.2018
 
 Inkrafttreten
 01.03.1996
 01.07.2002
 01.04.2000
 01.04.2000
+01.01.2019
 01.04.2000
+01.01.2019
 01.04.2000
 01.04.2005
 01.07.2002
@@ -779,17 +894,29 @@ Inkrafttreten
 01.07.2002
 01.04.2005
 01.04.2005
+01.01.2019
+01.04.2005
+01.01.2019
+01.04.2005
+01.01.2019
+01.04.2005
+01.01.2019
 01.04.2005
 01.04.2005
 01.04.2005
 01.04.2005
 01.04.2005
-01.04.2005
-01.04.2005
-01.04.2005
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2007
 01.04.2000
 01.04.2000
+01.01.2019
+01.01.2019
 
 Änderung
 Erstfassung
@@ -797,6 +924,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
 aufgehoben
 geändert
 Titel geändert
@@ -805,15 +934,27 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
+Titel geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 
@@ -822,7 +963,9 @@ BAG-Fundstelle
 02-30
 00-41
 00-41
+18-083
 00-41
+18-083
 00-41
 05-12
 02-30
@@ -831,14 +974,26 @@ BAG-Fundstelle
 02-30
 05-12
 05-12
+18-083
+05-12
+18-083
+05-12
+18-083
+05-12
+18-083
 05-12
 05-12
 05-12
 05-12
 05-12
-05-12
-05-12
-05-12
+18-083
+18-083
+18-083
+18-083
+18-083
+18-083
 06-57
 00-41
 00-41
+18-083
+18-083
