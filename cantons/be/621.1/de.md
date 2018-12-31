@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "621.1"
 title: "Verordnung über die Steuerung von Finanzen und Leistungen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/111158/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/202038/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20693"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Steuerung von Finanzen und Leistungen (FLV)
-vom 03.12.2003 (Stand 01.01.2018)
+vom 03.12.2003 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 77 des Gesetzes vom 26. März 2002 über die Steuerung
@@ -818,8 +818,18 @@ Aktiven erlassen.
 Art. 59
 Inventarisierungsgrenze
 1
-Das Finanzanlagevermögen und Investitionsbeiträge sind immer, das Sachanlagevermögen ab 5000 Franken und das immaterielle Anlagevermögen ab
-100'000 Franken Anschaffungswert zu inventarisieren. *
+Das Finanzvermögen, das Finanzanlagevermögen, Landparzellen und Investitionsbeiträge sind immer zu inventarisieren. *
+2
+
+Die folgenden Vermögen sind jeweils ab folgendem Anschaffungswert zu bilanzieren: *
+a
+b
+c
+
+das mobile Sachanlagevermögen ab 5000 Franken,
+das immobile Sachanlagevermögen ab 100'000 Franken,
+das immaterielle Anlagevermögen ab 100'000 Franken.
+
 Art. 60
 Vorräte
 1
@@ -838,14 +848,15 @@ Eventualguthaben und -verpflichtungen *
 Die Eventualguthaben und Eventualverpflichtungen des Kantons müssen
 durch die Direktionen und die Staatskanzlei bewirtschaftet und inventarisiert
 werden.
-Art. 63
-Weisungen
-1
-Die Finanzdirektion kann weiter gehende Weisungen über die Inventarisierung erlassen.
 
 17
 
 621.1
+
+Art. 63
+Weisungen
+1
+Die Finanzdirektion kann weiter gehende Weisungen über die Inventarisierung erlassen.
 
 1.2.8 Vermögensschutz
 Art. 64
@@ -896,15 +907,15 @@ Begriff
 1
 Die betriebliche Erfolgsrechnung stellt bezogen auf eine rechnungsführende
 Organisationseinheit die Kosten den Erlösen periodisch gegenüber.
-Art. 68
-Kosten
-1
-Die Kosten entsprechen dem objektiven Wert aller verbrauchten bzw. in Anspruch genommenen Güter und Dienstleistungen für die Erstellung der betrieblichen Leistungen.
 
 621.1
 
 18
 
+Art. 68
+Kosten
+1
+Die Kosten entsprechen dem objektiven Wert aller verbrauchten bzw. in Anspruch genommenen Güter und Dienstleistungen für die Erstellung der betrieblichen Leistungen.
 Art. 69
 Erlöse
 1
@@ -941,6 +952,10 @@ vorgenommen werden.
 
 Die Finanzverwaltung kann Weisungen zur Bewertung erlassen.
 
+19
+
+621.1
+
 Art. 74
 Bewertungsgrundsätze
 1
@@ -958,10 +973,6 @@ Darlehen,
 Sachanlagen,
 Investitionsbeiträge.
 
-19
-
-621.1
-
 Art. 75
 Debitoren
 1
@@ -977,11 +988,7 @@ Materielle Enteignungen
 1
 Die materiellen Enteignungen werden höchstens zum Anschaffungs- oder
 Herstellungswert bewertet.
-Art. 78 *
-
-…
-
-Art. 79 *
+Art. 78–79 *
 
 …
 
@@ -998,13 +1005,19 @@ b
 c
 d
 e
-f
 
 nicht betriebsnotwendige Aufwände und Erträge,
 ausserordentliche Aufwände und Erträge,
 ordentliche sachliche Abgrenzungen,
 kalkulatorische Kosten,
 Leistungsverrechnungen,
+
+621.1
+
+20
+
+f
+
 Differenzen aus der unterschiedlichen Behandlung von Spezialfinanzierungen,
 g
 Aufwände und Erträge aus Besonderen Rechnungen ohne Betriebsbuchhaltung,
@@ -1014,11 +1027,6 @@ allfällige Differenzen aus Besonderen Rechnungen.
 Die Elemente der Überleitung von der Bilanz zur betrieblichen Bilanz sind namentlich
 a
 b
-
-nicht betriebsnotwendige Aktiv- und Passivpositionen,
-Differenzen aus Rückstellungen,
-
-621.1
 c
 d
 e
@@ -1026,8 +1034,8 @@ f
 g
 h
 
-20
-
+nicht betriebsnotwendige Aktiv- und Passivpositionen,
+Differenzen aus Rückstellungen,
 Differenzen aus aktivierten Eigenleistungen,
 Differenzen aus der Bewertung Finanz- und Betriebsbuchhaltung,
 Differenzen aus den Abschreibungen Finanz- und Betriebsbuchhaltung,
@@ -1056,6 +1064,11 @@ Kontenrahmen
 1
 Die Finanzverwaltung gibt mit dem Kontenrahmen die Kosten- und Erlösarten
 für alle rechnungsführenden Organisationseinheiten verbindlich vor.
+
+21
+
+621.1
+
 Art. 84
 Primäre Kosten und Erlöse
 1
@@ -1067,11 +1080,6 @@ zugerechnet.
 
 Sie werden von der Erfolgsrechnung in die Kostenartenrechnung übernommen, wobei die Kostenart dem Konto entspricht. Wo nötig, werden sie gemäss
 Weisungen der Finanzverwaltung sachlich abgegrenzt. *
-
-21
-
-621.1
-
 Art. 85
 Sekundäre Kosten und Erlöse
 1
@@ -1106,6 +1114,11 @@ Nutzungsdauer wird je Anlageklasse durch die Finanzverwaltung festgelegt.
 
 Für Anlagegüter im Bau werden kalkulatorische Abschreibungen erst ab dem
 Beginn der betrieblichen Nutzung vorgenommen.
+
+621.1
+
+22
+
 4
 
 Grundsätzlich werden keine Abschreibungen über den Anschaffungswert hinaus vorgenommen. In Ausnahmefällen kann die Finanzverwaltung die Bewilligung erteilen, das Anlagegut auf den aktuellen Wert aufzuwerten und über die
@@ -1114,11 +1127,6 @@ verlängerte Nutzungsdauer abzuschreiben.
 
 Aufwertungsgewinne sind als Erlös im Saldo I (Globalbudget) des Deckungsbeitragsausweises auszuweisen.
 *
-
-621.1
-
-22
-
 Art. 88
 Ausserplanmässige Abschreibungen in der Betriebsbuchhaltung
 1
@@ -1155,17 +1163,17 @@ Kosten entstanden sind.
 Art. 93
 Kostenstellenstruktur
 1
-Die Bildung der Kostenstellen hat sich an der Organisationsstruktur der rech nungsführenden Organisationseinheit zu orientieren.
-2
-
-Kostenstellen können von der Finanzverwaltung auf Stufe Gesamtstaat und
-von den Direktionen, der Staatskanzlei, den Gerichtsbehörden und der Staatsanwaltschaft in ihren organisatorischen Zuständigkeitsbereichen verbindlich
-vorgegeben werden. *
+Die Bildung der Kostenstellen hat sich an der Organisationsstruktur der rechnungsführenden Organisationseinheit zu orientieren.
 
 23
 
 621.1
 
+2
+
+Kostenstellen können von der Finanzverwaltung auf Stufe Gesamtstaat und
+von den Direktionen, der Staatskanzlei, den Gerichtsbehörden und der Staatsanwaltschaft in ihren organisatorischen Zuständigkeitsbereichen verbindlich
+vorgegeben werden. *
 Art. 94
 Verrechnungs- und Umlageverfahren
 1
@@ -1203,17 +1211,17 @@ Aktivierbare und nicht aktivierbare Aufträge (Projekte)
 1
 Aktivierbare Aufträge werden zum Zeitpunkt ihrer Fertigstellung in die betriebliche Bilanz und, falls dies für die Finanzbuchhaltung relevant ist, in die Bilanz
 abgerechnet.
+
+621.1
+
+24
+
 2
 
 Nicht fertig gestellte aktivierbare Aufträge werden am Ende der Rechnungsperiode in die betriebliche Bilanz und, falls dies für die Finanzbuchhaltung relevant ist, in die Bilanz abgerechnet.
 3
 
 Nicht aktivierbare Aufträge (Projekte) müssen am Ende der Laufzeit, spätestens aber am Ende der Rechnungsperiode, den Kostenstellen oder Kostenträgern belastet werden, für welche sie ausgeführt worden sind.
-
-621.1
-
-24
-
 Art. 99
 Spezialfinanzierungen
 1
@@ -1247,6 +1255,10 @@ Externe Aufträge
 Externe Aufträge stellen Aufgaben dar, welche der rechnungsführenden Organisationseinheit von externen Dritten übertragen werden. Sie müssen eindeutig
 einem Teilprodukt zugeordnet werden.
 
+25
+
+621.1
+
 1.3.7 Deckungsbeitragsrechnung
 Art. 103
 Begriff
@@ -1257,11 +1269,6 @@ Deckungsbeitragsausweis
 1
 Die Deckungsbeitragsrechnung ist gemäss dem Ausweis in Anhang 2 dieser
 Verordnung zu gliedern.
-
-25
-
-621.1
-
 2
 
 Der Saldo I (Globalbudget) des Deckungsbeitragsausweises je Produktgruppe ist als Steuerungsgrösse gemäss Artikel 55 Absatz 1 Buchstabe b FLG relevant. *
@@ -1305,6 +1312,14 @@ die Kosten und Erlöse sämtlicher Staatsbeiträge je Produktgruppe bezeichnet.
 Kosten und Erlöse aus der Bewirtschaftung der Staatsbeiträge gehören nicht
 dazu. *
 
+1)
+
+BSG 641.1
+
+621.1
+
+26
+
 1.4 Anlagenbuchhaltung
 Art. 107
 Begriff
@@ -1317,14 +1332,7 @@ Sie liefert die notwendigen Buchungsdaten (Bilanzwerte, Abschreibungen,
 kalkulatorische Abschreibungen und kalkulatorische Zinsen) für die Finanz- und
 die Betriebsbuchhaltung sowie statistische Werte für die ergänzenden Angaben
 zur Jahresrechnung und für das Inventar. *
-1)
-
-BSG 641.1
-
-621.1
 3
-
-26
 
 …*
 
@@ -1332,7 +1340,12 @@ Art. 108
 Aktivierung
 1
 Die Aktivierung von Anlagegütern in der Finanz- und der Betriebsbuchhaltung
-erfolgt grundsätzlich ab 5000 Franken. Das Finanzanlagevermögen wird indessen immer erfasst und aktiviert.
+erfolgt grundsätzlich für Mobilien ab 5000 Franken und für Immobilien sowie
+immaterielles Anlagevermögen ab 100'000 Franken. *
+2
+
+Landparzellen, das Finanzvermögen und das Finanzanlagevermögen werden
+indessen immer erfasst und aktiviert. *
 Art. 109
 Gliederung
 1
@@ -1359,6 +1372,11 @@ immaterielles Anlagevermögen.
 Die unterste Gliederungseinheit bildet die Anlageklasse. Jede Anlageklasse
 ist einem Bilanzkonto der entsprechenden Anlagenkategorie gemäss Artikel 18
 (Anhang 1) zugeordnet. *
+
+27
+
+621.1
+
 Art. 110
 Zuordnung von Anlagegütern
 1
@@ -1378,11 +1396,6 @@ Gebühren und Preise
 1
 Bei der Festsetzung der Gebühren sind die Vollkosten der Leistung gemäss
 der Kostenträgerrechnung zu berücksichtigen.
-
-27
-
-621.1
-
 2
 
 Bei der Festsetzung der Preise sind die Vollkosten der Leistung gemäss der
@@ -1408,9 +1421,20 @@ Nach der Zahlungserinnerung ist für jede weitere Mahnung eine Mahngebühr von 2
 
 Die Höhe des Verzugszinssatzes entspricht dem jeweils gültigen Satz für Verzugszinsen gemäss der Verordnung vom 18. Oktober 2000 über den Bezug
 und die Verzinsung von Abgaben und anderen zum Inkasso übertragenen Forderungen, über Zahlungserleichterungen, Erlass sowie Abschreibungen infolge Uneinbringlichkeit (Bezugsverordnung, BEZV) 2) *
+
+1)
+2)
+
+BSG 620.0
+BSG 661.733
+
+621.1
+
+28
+
 3
 
-Bei Gebühren gilt Artikel 74 FLG 3). Weitere Vorschriften der besonderen Gesetzgebung bleiben vorbehalten.
+Bei Gebühren gilt Artikel 74 FLG 1). Weitere Vorschriften der besonderen Gesetzgebung bleiben vorbehalten.
 Art. 115
 Weisungen
 1
@@ -1424,18 +1448,7 @@ Die flüssigen Mittel des Kantons werden bei den zuständigen Stellen der Finanz
 Die Finanzverwaltung regelt die Eröffnung, Führung und Auflösung der Kassen sowie der Post- und Bankkonten.
 3
 
-1)
-2)
-3)
-
 Der Zahlungsverkehr ist soweit als möglich bargeldlos zu vollziehen.
-BSG 620.0
-BSG 661.733
-BSG 620.0
-
-621.1
-
-28
 
 Art. 117
 Fremdwährungen
@@ -1462,6 +1475,15 @@ Lasten der rechnungsführenden Organisationseinheit.
 
 Für den Abschluss von Verträgen mit Kredit- oder Debitkartenorganisationen
 ist ausschliesslich die Finanzverwaltung zuständig.
+
+1)
+
+BSG 620.0
+
+29
+
+621.1
+
 Art. 120
 Post- und Bankguthaben
 1
@@ -1483,11 +1505,6 @@ Aufbewahrung und Sicherung
 1
 Bargeld, Wertschriften und andere Wertgegenstände sind möglichst feuerund diebstahlsicher zu verwahren. Private Werte sind getrennt von kantonalen
 Beständen aufzubewahren.
-
-29
-
-621.1
-
 Art. 123
 Höhe der Bestände
 1
@@ -1511,6 +1528,11 @@ Weisungen
 1
 Die Finanzdirektion erlässt nach Anhörung der Finanzkontrolle Weisungen
 zum Zahlungsverkehr und zur Vermögensverwaltung.
+
+621.1
+
+30
+
 Art. 127
 Legate und unselbstständige Stiftungen
 1
@@ -1532,10 +1554,6 @@ Stiftung verursachten Kosten gehen zu Lasten des Legates oder der unselbstständ
 Nicht genau zuteilbare Kosten werden über Pauschalen abgegolten. Diese
 werden alle fünf Jahre vom Regierungsrat überprüft.
 
-621.1
-
-30
-
 1.6 Besondere Rechnung
 Art. 128
 1
@@ -1544,9 +1562,9 @@ deren fachlichem Zuständigkeitsbereich die betreffende rechnungsführende
 Organisationseinheit liegt.
 2
 
-Der Antrag an den Regierungsrat enthält
-
 a
+
+Der Antrag an den Regierungsrat enthält
 
 eine umfassende sachliche Begründung, weshalb eine Besondere Rechnung geführt werden soll,
 b
@@ -1561,6 +1579,10 @@ eine Stellungnahme der Finanzkontrolle und der Finanzdirektion,
 f * einen Verordnungsentwurf gemäss Artikel 36 Absatz 2 FLG.
 3
 Die Finanzdirektion kann für die Führung von Besonderen Rechnungen Weisungen erlassen.
+
+31
+
+621.1
 
 1.7 Leistungsrechnung
 Art. 129
@@ -1587,6 +1609,7 @@ c
 d
 e*
 f
+g
 
 Name,
 verbale Umschreibung,
@@ -1594,13 +1617,6 @@ Rechtsgrundlagen,
 Leistungsempfängerinnen und Leistungsempfänger,
 Leistungsinformationen,
 Kosten, Erlöse und Saldo,
-
-31
-
-621.1
-
-g
-
 Leistungsumfang (Aussagen über die Menge, die Anzahl oder die Stückzahl eines Produkts).
 3
 Die im Rahmen des Planungsprozesses festgelegten Elemente eines Produkts bzw. dessen Zuordnung zu einer Produktgruppe dürfen nur im neuen
@@ -1626,6 +1642,11 @@ eine rechnungsführende Organisationseinheit direktionsübergreifend erbringt. *
 2
 
 Als Querschnittsleistungen gelten auch direktionsinterne Leistungen der Generalsekretariate, der Rechtsämter und von Ämtern mit Querschnittsaufgaben.
+
+621.1
+
+32
+
 Art. 133
 Produktgruppen
 1
@@ -1656,11 +1677,6 @@ Kosten, Erlöse und Saldo.
 4
 
 Die im Rahmen des Planungsprozesses festgelegten Elemente einer Produktgruppe dürfen nur im neuen Planungsprozess verändert werden.
-
-621.1
-
-32
-
 Art. 134
 Leistungsvereinbarungen
 1
@@ -1668,24 +1684,29 @@ Die Leistungsvereinbarungen gemäss Artikel 22 OrG umschreiben die von einem Amt
 Direktion oder der Staatskanzlei während eines bestimmten Zeitraums zu erbringenden Leistungen, die dafür zur Verfügung stehenden Mittel sowie die dabei zu beachtenden Vorgaben.
 2
 
-Sie enthalten namentlich folgende Elemente:
-
 a
 b
 c
 d
+e
+f
+g
 
+Sie enthalten namentlich folgende Elemente:
 Vereinbarungspartner und Gegenstand,
 Geltungsdauer,
 Aufgaben des Amtes oder der rechnungsführenden Organisationseinheit,
 übergeordnete Ziele und strategische Schwerpunkte für den Vereinbarungszeitraum,
-e
 Produktgruppen und Produkte gemäss Artikel 130 und 133,
-f
 besondere Vorgaben,
-g
 Verfahren für die Berichterstattung, die Qualitätssicherung und die Evaluation.
+
+33
+
+621.1
+
 3
+
 Leistungsvereinbarungen werden grundsätzlich für ein Jahr abgeschlossen.
 Mehrjährige Leistungsvereinbarungen stehen unter dem Vorbehalt des Voranschlags und der Aufgaben- und Finanzplanung und sind mindestens einmal pro
 Legislaturperiode zu überprüfen.
@@ -1702,11 +1723,6 @@ Eingehen von Verpflichtungen
 1
 Verpflichtungen, die Ausgaben nach sich ziehen, dürfen erst eingegangen
 werden, wenn eine Ausgabenbewilligung des dazu befugten Organs vorliegt.
-
-33
-
-621.1
-
 Art. 137
 Rechtsgrundlagen
 1
@@ -1731,6 +1747,14 @@ Finanzdirektion einigen, entscheidet der Regierungsrat.
 
 Bei Erlassen und Kreditgeschäften, die für den Finanzhaushalt von grösserer
 Tragweite sind, ist die Finanzdirektion bereits vor dem eigentlichen Mitberichtsverfahren zu konsultieren.
+1)
+
+BSG 620.0
+
+621.1
+
+34
+
 Art. 138a * Zustimmung der Bau-, Verkehrs- und Energiedirektion
 1
 Die Zustimmung der Bau-, Verkehrs- und Energiedirektion ist erforderlich bei
@@ -1752,7 +1776,9 @@ c
 d
 e
 f
-1)
+g
+h
+i
 
 die genaue Umschreibung des Gegenstands,
 die Rechtsgrundlagen,
@@ -1760,16 +1786,6 @@ die Ausgabenart (einmalig oder wiederkehrend),
 die rechtliche Qualifikation der Ausgabe (neu oder gebunden),
 die Kreditart,
 die Kreditsumme,
-BSG 620.0
-
-621.1
-
-34
-
-g
-h
-i
-
 die zu belastenden Konti,
 die Rechnungsjahre,
 eine möglichst umfassende Darstellung allfälliger Folgekosten gemäss Artikel 145.
@@ -1789,11 +1805,21 @@ b
 c
 d
 
+1)
+
 Ausgaben bis zum Betrag von 10'000 Franken,
 Löhne und Sozialleistungen,
 gesetzlich vorgeschriebene Abgaben und Gebühren,
 Rechnungen für Telefonie (ohne Telefoninstallationskosten und Gebührenablösungen) und für Frankaturen,
-e * Gebühren und Spesen von Geldinstituten sowie Kapitalbeschaffungskosten,
+BSG 151.211
+
+35
+
+621.1
+
+e*
+
+Gebühren und Spesen von Geldinstituten sowie Kapitalbeschaffungskosten,
 f
 Strom- und Wasserrechnungen,
 g
@@ -1812,15 +1838,7 @@ Die antragstellende Organisationseinheit ist für die sorgfältige Berechnung
 der Kreditsumme auf dem letztbekannten Preisstand verantwortlich.
 2
 
-1)
-
 Bei Unsicherheiten wird eine offen ausgewiesene Reserve aufgenommen.
-
-BSG 151.211
-
-35
-
-621.1
 
 Art. 142
 Nettoprinzip
@@ -1855,13 +1873,19 @@ Kreditsumme bei Bauvorhaben
 Bei Bauvorhaben sind insbesondere folgende Aufwendungen einzubeziehen:
 a
 b
+
+der Landerwerb,
+die Bauaufwendungen,
+
+621.1
+
+36
+
 c
 d
 e
 f
 
-der Landerwerb,
-die Bauaufwendungen,
 die Aufwendungen für Provisorien,
 die Grundeigentümerbeiträge,
 die Aufwendungen für die erforderlichen Ausstattungen,
@@ -1878,14 +1902,9 @@ Projektierungskosten
 1
 Zum Aufwand für die unmittelbare Projektierung von Bauvorhaben und anderen Projekten gehören insbesondere die Ausgaben für
 a
-
-die Erstellung des Projekts,
-
-621.1
 b
 
-36
-
+die Erstellung des Projekts,
 die Erstellung des Kostenvoranschlags.
 
 Art. 145
@@ -1910,7 +1929,14 @@ Fortgesetzte, dauernde Aufgaben gemäss Artikel 47 FLG 1) sind zeitlich nicht
 klar begrenzt. Beispiele dafür sind die Finanzierung von Betriebskosten kantonaler Einheiten oder regelmässig ausgerichtete Beitragszahlungen an subventionierte Institutionen.
 2
 
+1)
+
 Sie werden für ein oder mehrere Rechnungsjahre bewilligt.
+BSG 620.0
+
+37
+
+621.1
 
 Art. 147
 Verschiedene Ausgabenarten
@@ -1926,15 +1952,6 @@ Die Höhe der neuen Ausgaben bestimmt das zur Bewilligung der Ausgabe befugte Or
 Fallen bei einem Projekt sowohl einmalige Ausgaben gemäss Artikel 46 FLG
 als auch wiederkehrende Ausgaben gemäss Artikel 47 FLG an, bestimmt die
 Höhe der wiederkehrenden Ausgaben das zur Bewilligung der Ausgabe befugte Organ, sofern die Höhe der einmaligen Ausgaben nicht die Zuständigkeit eines übergeordneten Organs begründet. *
-
-1)
-
-BSG 620.0
-
-37
-
-621.1
-
 Art. 148
 Objektkredit
 1
@@ -1961,6 +1978,16 @@ Art. 151
 Teuerungsbedingte Mehrkosten
 1
 Für die Zeitspanne zwischen dem Zeitpunkt der Berechnung der Kreditsumme (Preisbasis der Ausgabenbewilligung) und der Arbeitsvergebung (Vertragsabschluss) wird die Teuerung auf der Basis des Landesindexes der Konsumentenpreise, bei Bauvorhaben auf der Basis des Baukostenindexes berechnet.
+1)
+2)
+
+BSG 620.0
+BSG 620.0
+
+621.1
+
+38
+
 2
 
 Für die Zeitspanne zwischen Arbeitsvergebung (Vertragsabschluss) und Abrechnung sind jene teuerungsbedingten Mehrausgaben massgebend, zu deren
@@ -1977,21 +2004,11 @@ Ausgabenbefugnisse
 Die Direktionen und die Staatskanzlei bewilligen Ausgaben wie folgt:
 a
 b
-1)
-2)
-
-neue einmalige Ausgaben bis 500'000 Franken,
-neue wiederkehrende Ausgaben bis 100'000 Franken,
-BSG 620.0
-BSG 620.0
-
-621.1
-
-38
-
 c
 d
 
+neue einmalige Ausgaben bis 500'000 Franken,
+neue wiederkehrende Ausgaben bis 100'000 Franken,
 gebundene einmalige Ausgaben bis 1 Million Franken,
 gebundene wiederkehrende Ausgaben bis 200'000 Franken.
 2
@@ -2016,10 +2033,20 @@ Delegierte Ausgabenbefugnisse sind umgehend der Finanzkontrolle zu melden.
 
 Der Regierungsrat oder die Direktionen und die Staatskanzlei können einem
 unterstellten Organ die Ausgabenbefugnisse beschränken oder entziehen.
+1)
+2)
+
+BSG 161.1
+BSG 622.1
+
+39
+
+621.1
+
 Art. 154
 Ausgabenbewilligungen gemäss Artikel 48 Absatz 3 FLG
 1
-Ausgabenbewilligungen des Regierungsrats für gebundene Ausgaben im Sinne von Artikel 48 Absatz 3 FLG3) werden von der Staatskanzlei der Finanzkommission des Grossen Rates, der Finanzkontrolle und der Finanzdirektion zur
+Ausgabenbewilligungen des Regierungsrats für gebundene Ausgaben im Sinne von Artikel 48 Absatz 3 FLG1) werden von der Staatskanzlei der Finanzkommission des Grossen Rates, der Finanzkontrolle und der Finanzdirektion zur
 Kenntnis gebracht.
 Art. 154a * Befristung von Ausgabenbewilligungen
 1
@@ -2029,18 +2056,6 @@ Ausgabenbewilligungen für wiederkehrende Ausgaben sind zu befristen.
 Sofern die Umstände des Einzelfalls keine längere Dauer erfordern, ist eine
 Ausgabenbewilligung für wiederkehrende Ausgaben auf in der Regel fünf,
 höchstens aber zehn Jahren zu befristen.
-
-1)
-2)
-3)
-
-BSG 161.1
-BSG 622.1
-BSG 620.0
-
-39
-
-621.1
 
 2.4 Verpflichtungskreditkontrolle
 Art. 155
@@ -2073,6 +2088,13 @@ delegierten Ausgabenbefugnissen gemäss Artikel 153 Absatz 1 durch die zuständi
 Abrechnungen für Bauten, die der Kanton subventioniert hat, sind vor der
 Schlusszahlung durch ein verwaltungsinternes Baufachorgan zu prüfen. Organisationseinheiten, die über keine eigenen Baufachleute verfügen, lassen die
 Prüfung von der Bau-, Verkehrs- und Energiedirektion durchführen.
+1)
+
+BSG 620.0
+
+621.1
+
+40
 
 2.5 Voranschlagskredit, Kreditübertragung und Nachkreditwesen
 Art. 158
@@ -2085,16 +2107,6 @@ Kreditübertragung
 Die Direktionen und die Staatskanzlei unterbreiten dem Regierungsrat für die
 Kreditübertragungen gemäss Artikel 56 FLG2) jährlich einen Sammelantrag. Die
 Kreditübertragungen sind projektweise auszuweisen und zu begründen.
-1)
-2)
-
-BSG 620.0
-BSG 620.0
-
-621.1
-
-40
-
 2
 
 Die Übertragung erfolgt in der Betriebsbuchhaltung spezifiziert nach Kostenträgern oder Kostenstellen und in der Finanzbuchhaltung spezifiziert nach den
@@ -2116,8 +2128,21 @@ der Nachkredit vom Grossen Rat bewilligt wird.
 
 Bis zur Bewilligung des Nachkredits durch den Grossen Rat dürfen die Verpflichtungen, die zu einer Überschreitung der Voranschlagskredite führen, nicht
 eingegangen werden. Vorbehalten bleiben unaufschiebbare Verpflichtungen
-gemäss Artikel 58 FLG1). Im Vortrag zum Nachkredit ist zu begründen, wieso
+gemäss Artikel 58 FLG3). Im Vortrag zum Nachkredit ist zu begründen, wieso
 die Verpflichtung unaufschiebbar war.
+
+1)
+2)
+3)
+
+BSG 620.0
+BSG 620.0
+BSG 620.0
+
+41
+
+621.1
+
 4
 
 In Nachkreditvorlagen ist bei den Angaben zur Kompensation (Art. 57 Abs. 4
@@ -2135,27 +2160,18 @@ Schritte auf:
 a
 b
 c
-1)
+d
+e
+f*
+g*
 
 Identifizierung und Registrierung der einzelnen Rechnungen,
 Leistungsprüfung,
 Rechnungsprüfung,
-BSG 620.0
-
-41
-
-621.1
-
-d
-e
-
 Verbuchungsprüfung,
 Freigabe des Zahlungsvorschlags durch die rechnungsführende Organisationseinheit,
 Freigabe des Zahlungsvorschlags durch die Tresorerie,
 Freigabe des E-Bankings durch die Tresorerie.
-
-f*
-g*
 
 Art. 162
 Leistungsprüfung
@@ -2178,6 +2194,11 @@ Die Person, welche die formelle Richtigkeit bestätigt, prüft, ob die Belege or
 3
 
 Die Person, welche die rechnerische Richtigkeit bestätigt, prüft die Rechenvorgänge und zieht allfällige Rabatte, Skonti usw. ab.
+
+621.1
+
+42
+
 Art. 164
 Verbuchungsprüfung
 1
@@ -2199,11 +2220,6 @@ die Durchführung und das Visieren der materiellen, formellen und rechnerischen 
 Belege in eigener Sache, wie Spesenentschädigungen, Rückerstattungen
 oder Auszahlungen an die betroffene Person, sind von der vorgesetzten Stelle
 visieren zu lassen. *
-
-621.1
-
-42
-
 3
 
 Die Finanzverwaltung kann für die einzelnen Kontrollen Stichprobenverfahren
@@ -2236,6 +2252,11 @@ Die Rechnungsprüfung gemäss Artikel 163 kann den mit der Rechnungsführung in 
 
 Die Person, welche die Verbuchungsprüfung ausführt, darf das Beleg in den
 übrigen Prozessschritten gemäss Artikel 161 nicht bearbeiten.
+
+43
+
+621.1
+
 4
 
 Nach Mutationen von Zahlungsverbindungen an freigegebenen Belegen ist
@@ -2254,11 +2275,6 @@ Aufgaben und Ressourcen werden koordiniert gesteuert.
 2
 
 Die zu erbringenden Leistungen bestimmen den Einsatz der verfügbaren finanziellen Mittel.
-
-43
-
-621.1
-
 3
 
 Reichen die Mittel nicht aus, sind die in den Produkten und Produktgruppen
@@ -2289,6 +2305,11 @@ Produktgruppen definierten Leistungen und leiten den Personal- und Investitionsb
 
 Sie erstellen den Voranschlag und den Aufgaben- und Finanzplan gemäss
 den Vorgaben des Regierungsrats.
+
+621.1
+
+44
+
 3
 
 Die Finanzdirektion plausibilisiert die Planungsergebnisse der Direktionen,
@@ -2308,11 +2329,6 @@ Bericht des Regierungsrates,
 Planungsergebnis und Berichterstattung über die einzelnen Bereiche.
 2
 Die weitere Gliederung wird von der Finanzdirektion festgelegt.
-
-621.1
-
-44
-
 Art. 173
 
 Kommentierung im Voranschlag, im Aufgaben- und Finanzplan
@@ -2338,16 +2354,16 @@ Der Regierungsrat verabschiedet den Voranschlag und den Aufgaben- und Finanzplan
 spätestens zweieinhalb Monate und der Grosse Rat spätestens einen Monat
 vor Beginn der Session die Dokumente erhalten. *
 
+1)
+
+BSG 620.0
+
+45
+
+621.1
+
 3.3 … *
-Art. 175 *
-
-…
-
-Art. 176 *
-
-…
-
-Art. 177 *
+Art. 175–177 *
 
 …
 
@@ -2357,15 +2373,6 @@ Vorbereitung des Abschlussprozesses
 1
 Der Regierungsrat beauftragt die Direktionen, die Staatskanzlei, die Gerichtsbehörden und die Staatsanwaltschaft mit der Erarbeitung der Geschäftsberichtsteile in ihrem Zuständigkeitsbereich. Er legt zudem fest, welche Angaben
 Institutionen zu liefern haben, die im Geschäftsbericht dargestellt werden, jedoch nicht zur Kantonsverwaltung gehören. *
-
-1)
-
-BSG 620.0
-
-45
-
-621.1
-
 Art. 179
 Erstellung des Geschäftsberichts
 1
@@ -2404,6 +2411,11 @@ Art. 182
 Grundsatz
 1
 Das Controlling des Regierungsrates besteht aus den gesamtstaatlichen Prozessen Planung und Abschluss. *
+
+621.1
+
+46
+
 Art. 183
 Steuerungsmassnahmen
 1
@@ -2416,16 +2428,8 @@ der Staatskanzlei und der Ämter
 Die Direktionen, die Staatskanzlei sowie die Ämter und die rechnungsführenden Organisationseinheiten sind verpflichtet, ihr Controlling auf dasjenige des
 Regierungsrates abzustimmen.
 
-621.1
-
-46
-
 3.6 Anlaufstelle
-Art. 185 *
-
-…
-
-Art. 186 *
+Art. 185–186 *
 
 …
 
@@ -2456,6 +2460,17 @@ Befragungen
 1
 Bevölkerungsbefragungen sollen nur durchgeführt werden, wenn ein Nutzen
 hinsichtlich der Qualität oder der Kostenstruktur der Leistungserstellung erwartet werden kann oder wenn gezielt Informationen über die Erreichung von Wirkungen erhoben werden sollen.
+
+1)
+2)
+
+BSG 152.01
+BSG 152.01
+
+47
+
+621.1
+
 Art. 190
 Personalbefragungen
 1
@@ -2469,16 +2484,7 @@ Art. 191
 Anonymität der Befragungen
 1
 Befragungen sind grundsätzlich in anonymisierter Form durchzuführen.
-1)
-2)
-
-BSG 152.01
-BSG 152.01
-
-47
 2
-
-621.1
 
 Ausnahmen von der anonymen Befragung sind zulässig, wenn
 
@@ -2495,7 +2501,7 @@ b
 Art. 192
 Verwendung eines Bonus
 1
-Ein gemäss Artikel 87 Absatz 1 FLG 1) bilanzierter Bonus darf nur im Organisations- oder Leistungsbereich des jeweiligen ehemaligen NEF-Pilotbetriebs verwendet werden.
+Ein gemäss Artikel 87 Absatz 1 FLG1) bilanzierter Bonus darf nur im Organisations- oder Leistungsbereich des jeweiligen ehemaligen NEF-Pilotbetriebs verwendet werden.
 2
 
 Die Verwendung des Bonus erfolgt ausgerichtet auf die betrieblichen Bedürfnisse.
@@ -2506,17 +2512,28 @@ Absatz 4 kann ein Bonus für folgende Zwecke verwendet werden:
 a
 b
 c*
+d*
+e
+
+1)
 
 zur Ergänzung des Produktebudgets,
 für Massnahmen zur effizienteren und wirksameren Leistungserstellung,
 zu Zwecken der Personalentwicklung, namentlich für die Aus-, Fort- und
 Weiterbildung im Sinne von Artikel 170 der Personalverordnung (PV) vom
 18. Mai 2005,
-d * für die gezielte ausserbetriebliche Aus-, Fort- und Weiterbildung von Mitarbeiterinnen und Mitarbeitern (Art. 172 PV), soweit diese überwiegend im
+für die gezielte ausserbetriebliche Aus-, Fort- und Weiterbildung von Mitarbeiterinnen und Mitarbeitern (Art. 172 PV), soweit diese überwiegend im
 Interesse des Betriebs erfolgt,
-e
 für Massnahmen zur Qualitätssicherung und Qualitätssteigerung,
+
+BSG 620.0
+
+621.1
+
+48
+
 f
+
 für Massnahmen zur Verbesserung der Kundinnen- und Kundenzufriedenheit,
 g
 zur kollektiven Verbesserung der Arbeitsmoral und Leistungsbereitschaft
@@ -2526,16 +2543,8 @@ Unzulässig ist die Verwendung eines Bonus
 a
 b
 
-1)
-
 zur Ausschüttung von Geld oder geldwerten Leistungen an Mitarbeiterinnen und Mitarbeiter und
 zur Erhöhung oder Erweiterung der Staatsbeiträge.
-
-BSG 620.0
-
-621.1
-
-48
 
 Art. 193
 Abbau eines Malus
@@ -2564,6 +2573,15 @@ Art. 196
 1
 Die jährliche Berichterstattung gemäss Artikel 90 Absatz 1 FLG 1)erfolgt im Geschäftsbericht im Kapitel über die Schwerpunkte der Direktionen und der
 Staatskanzlei.
+
+1)
+
+BSG 620.0
+
+49
+
+621.1
+
 2
 
 Sie bezieht sich auf die Zielsetzungen der Führungsorientierung, Wirkungsorientierung, Leistungsorientierung sowie Kosten- und Erlösorientierung. Sie enthält zusätzlich Angaben über
@@ -2581,13 +2599,6 @@ dem Grossen Rat in Form eines besonderen Berichts unterbreitet.
 
 Der Regierungsrat setzt eine Projektorganisation ein, welche die Einführung
 der Verwaltungsreform begleitet und evaluiert sowie die Berichterstattung vorbereitet.
-1)
-
-BSG 620.0
-
-49
-
-621.1
 
 5 Schlussbestimmungen
 Art. 197
@@ -3820,6 +3831,10 @@ Beschluss
 21.11.2018
 21.11.2018
 21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
 
 621.1
 Inkrafttreten
@@ -3848,6 +3863,10 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Art. 171 Abs. 1
@@ -3875,6 +3894,10 @@ Art. 1b Abs. 2, g
 Art. 1b Abs. 2, h
 Art. 1b Abs. 2, i
 Art. 53 Abs. 3
+Art. 59 Abs. 1
+Art. 59 Abs. 2
+Art. 108 Abs. 1
+Art. 108 Abs. 2
 
 Änderung
 geändert
@@ -3902,12 +3925,20 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
+eingefügt
+geändert
+eingefügt
 
 BAG-Fundstelle
 16-076
 16-076
 16-076
 16-076
+18-095
+18-095
+18-095
+18-095
 18-095
 18-095
 18-095
@@ -4657,6 +4688,8 @@ Art. 55 Abs. 2
 Art. 55 Abs. 3
 Art. 56 Abs. 1
 Art. 59 Abs. 1
+Art. 59 Abs. 1
+Art. 59 Abs. 2
 Art. 60 Abs. 1
 Art. 60 Abs. 1
 Art. 60 Abs. 2
@@ -4674,8 +4707,6 @@ Art. 80 Abs. 1
 Art. 80 Abs. 2
 Art. 84 Abs. 2
 Art. 87 Abs. 5
-Art. 93 Abs. 2
-Art. 101 Abs. 1
 
 621.1
 Beschluss
@@ -4705,6 +4736,8 @@ Beschluss
 09.11.2016
 09.11.2016
 09.11.2016
+21.11.2018
+21.11.2018
 10.12.2014
 09.11.2016
 10.12.2014
@@ -4722,8 +4755,6 @@ Beschluss
 09.11.2016
 09.11.2016
 09.11.2016
-10.12.2014
-10.12.2014
 
 Inkrafttreten
 01.01.2017
@@ -4752,6 +4783,8 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2019
+01.01.2019
 01.01.2015
 01.01.2017
 01.01.2015
@@ -4769,8 +4802,6 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
-01.01.2015
-01.01.2015
 
 Änderung
 geändert
@@ -4800,6 +4831,8 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
+geändert
 geändert
 eingefügt
 aufgehoben
@@ -4807,13 +4840,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
 Titel geändert
 geändert
-geändert
 aufgehoben
 aufgehoben
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -4846,6 +4877,8 @@ BAG-Fundstelle
 16-076
 16-076
 16-076
+18-095
+18-095
 15-7
 16-076
 15-7
@@ -4863,11 +4896,11 @@ BAG-Fundstelle
 16-076
 16-076
 16-076
-15-7
-15-7
 
 621.1
 Element
+Art. 93 Abs. 2
+Art. 101 Abs. 1
 Art. 101 Abs. 2
 Art. 101 Abs. 3
 Art. 101 Abs. 4
@@ -4879,6 +4912,8 @@ Art. 106 Abs. 1
 Art. 106 Abs. 2
 Art. 107 Abs. 2
 Art. 107 Abs. 3
+Art. 108 Abs. 1
+Art. 108 Abs. 2
 Art. 109 Abs. 2
 Art. 109 Abs. 3
 Art. 110 Abs. 2
@@ -4909,13 +4944,11 @@ Art. 152 Abs. 3
 Art. 152 Abs. 4
 Art. 154a
 Art. 160 Abs. 4
-Art. 161 Abs. 1, f
-Art. 161 Abs. 1, g
-Art. 164 Abs. 2
-Art. 167 Abs. 4
 
 60
 Beschluss
+10.12.2014
+10.12.2014
 10.12.2014
 10.12.2014
 10.12.2014
@@ -4927,6 +4960,8 @@ Beschluss
 09.11.2016
 09.11.2016
 10.12.2014
+21.11.2018
+21.11.2018
 09.11.2016
 09.11.2016
 09.11.2016
@@ -4957,12 +4992,10 @@ Beschluss
 10.12.2014
 10.12.2014
 10.12.2014
-11.11.2015
-11.11.2015
-10.12.2014
-10.12.2014
 
 Inkrafttreten
+01.01.2015
+01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -4974,6 +5007,8 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2015
+01.01.2019
+01.01.2019
 01.01.2017
 01.01.2017
 01.01.2017
@@ -5004,10 +5039,6 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2016
-01.01.2016
-01.01.2015
-01.01.2015
 
 Änderung
 geändert
@@ -5015,12 +5046,16 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-geändert
-geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
 aufgehoben
 geändert
 aufgehoben
@@ -5051,12 +5086,10 @@ geändert
 geändert
 eingefügt
 eingefügt
-geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
+15-7
+15-7
 15-7
 15-7
 15-7
@@ -5068,6 +5101,8 @@ BAG-Fundstelle
 16-076
 16-076
 15-7
+18-095
+18-095
 16-076
 16-076
 16-076
@@ -5098,16 +5133,16 @@ BAG-Fundstelle
 15-7
 15-7
 15-7
-15-98
-15-98
-15-7
-15-7
 
 61
 
 621.1
 
 Element
+Art. 161 Abs. 1, f
+Art. 161 Abs. 1, g
+Art. 164 Abs. 2
+Art. 167 Abs. 4
 Art. 169 Abs. 1
 Art. 171 Abs. 1
 Art. 171 Abs. 3
@@ -5132,6 +5167,10 @@ Anhang 1
 Anhang 2
 
 Beschluss
+11.11.2015
+11.11.2015
+10.12.2014
+10.12.2014
 10.12.2014
 09.11.2016
 10.12.2014
@@ -5156,6 +5195,10 @@ Beschluss
 11.11.2015
 
 Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2015
+01.01.2015
 01.01.2015
 01.01.2017
 01.01.2015
@@ -5195,6 +5238,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -5216,6 +5263,10 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+15-98
+15-98
+15-7
+15-7
 15-7
 16-076
 15-7
