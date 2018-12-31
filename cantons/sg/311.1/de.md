@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "311.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/311.1/versions/2321/show_as_json"
+version: "2019-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/311.1/versions/2511/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15469"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-vom 28.06.1979 (Stand 01.01.2018)
+vom 28.06.1979 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -175,6 +175,12 @@ als Gesetz:[^4]
 
 <sup>2</sup> Er kann sich an Massnahmen beteiligen oder sie durch Beiträge unterstützen.
 
+###### Art. 21a\* d<sup>bis</sup>) Palliative Care
+
+<sup>1</sup> Der Staat fördert Massnahmen im Bereich der palliativen Medizin, Pflege und Begleitung.
+
+<sup>2</sup> Er kann zu diesem Zweck mit öffentlichen oder privaten Organisationen zusammenarbeiten, ihnen Leistungsaufträge erteilen und sie durch Beiträge unterstützen.
+
 ###### Art. 21<sup>bis</sup>\* e) Gesundheitswesen in ausserordentlichen Lagen
 
 <sup>1</sup> Der Staat sorgt für:
@@ -310,6 +316,14 @@ als Gesetz:[^4]
 <sup>1</sup> Die politische Gemeinde unterstützt Beratungsstellen.
 
 <sup>2</sup> Wo sie fehlen, fördert die politische Gemeinde ihre Gründung oder errichtet sie selbst.
+
+## (2.4.) 4. Palliative Care\*
+
+###### Art. 40<sup>bis</sup>\* Grundsätze
+
+<sup>1</sup> Menschen mit unheilbaren, lebensbedrohlichen oder chronisch fortschreitenden Krankheiten haben Anrecht auf eine ganzheitliche Behandlung und Betreuung mittels medizinischer, pflegerischer, psychologischer, sozialer und spiritueller Palliativmassnahmen.
+
+<sup>2</sup> Den nächsten Bezugspersonen werden eine würdevolle Sterbebegleitung des betroffenen Menschen und ein würdevolles Abschiednehmen von der verstorbenen Person ermöglicht.
 
 # (3.) III. Gesundheitspolizei
 
@@ -617,6 +631,7 @@ nGS 15–33
 | Art. 18 | geändert | 47–44 | 31.01.2012 | *keine Angabe* |
 | Art. 18<sup>bis</sup> | eingefügt | 39–117 | 29.06.2004 | *keine Angabe* |
 | Art. 19<sup>bis</sup> | geändert | 43–40 | 23.09.2007 | *keine Angabe* |
+| Art. 21a | eingefügt | 2019-006 | 20.11.2018 | 01.01.2019 |
 | Art. 21<sup>bis</sup> | eingefügt | 39–117 | 29.06.2004 | *keine Angabe* |
 | Art. 22 | geändert | 47-44 | 31.01.2012 | *keine Angabe* |
 | Art. 23 | geändert | 43–40 | 23.09.2007 | *keine Angabe* |
@@ -637,6 +652,8 @@ nGS 15–33
 | Art. 36<sup>bis</sup> | geändert | 43–40 | 23.09.2007 | *keine Angabe* |
 | Art. 36<sup>ter</sup> | geändert | 46–7 | 14.12.2010 | *keine Angabe* |
 | Art. 36<sup>quater</sup> | aufgehoben | 46–71 | 13.02.2011 | *keine Angabe* |
+| Gliederungstitel 2.4. | eingefügt | 2019-006 | 20.11.2018 | 01.01.2019 |
+| Art. 40<sup>bis</sup> | eingefügt | 2019-006 | 20.11.2018 | 01.01.2019 |
 | Art. 41 | geändert | 44–81 | 28.07.2009 | *keine Angabe* |
 | Art. 41, Abs. 1 | geändert | 2017-060 | 27.06.2017 | 01.01.2018 |
 | Art. 42 | geändert | 44–81 | 28.07.2009 | *keine Angabe* |
@@ -752,6 +769,9 @@ nGS 15–33
 | 27.06.2017 | 01.01.2018 | Art. 50<sup>quater</sup> | eingefügt | 2017-060 |
 | 27.06.2017 | 01.01.2018 | Art. 50<sup>quinquies</sup> | eingefügt | 2017-060 |
 | 27.06.2017 | 01.01.2018 | Art. 50<sup>sexies</sup> | eingefügt | 2017-060 |
+| 20.11.2018 | 01.01.2019 | Art. 21a | eingefügt | 2019-006 |
+| 20.11.2018 | 01.01.2019 | Gliederungstitel 2.4. | eingefügt | 2019-006 |
+| 20.11.2018 | 01.01.2019 | Art. 40<sup>bis</sup> | eingefügt | 2019-006 |
 
 [^1]: ABl 1978, 747.
 [^2]: Aufgehoben, nGS 25–61 (sGS 111.1).
