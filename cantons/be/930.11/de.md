@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "930.11"
 title: "Verordnung über Handel und Gewerbe"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/99993/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/99996/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19529"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über Handel und Gewerbe (HGV)
-vom 24.01.2007 (Stand 01.01.2016)
+vom 24.01.2007 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 39 des Bundesgesetzes vom 23. März 2001 über den
@@ -205,41 +205,89 @@ Art. 14 *
 …
 
 4a. Pfandleihgewerbe *
-Art. 14a *
+Art. 14a * Bewilligung *
 1
 Für den Erhalt einer Bewilligung zum Betrieb des Pfandleihgewerbes sind
-nachzuweisen:
+nachzuweisen *
 a
-b
+b*
 
 der Eintrag der Firma im Handelsregister,
-der Abschluss einer Versicherung zur Deckung von Schäden an Pfandobjekten und deren Verlust,
-c
-der Abschluss einer Berufshaftpflichtversicherung.
+der Abschluss einer Versicherung zur Deckung von Schäden an Pfandgegenständen und deren Verlust, wobei die Pfandgegenstände zum Verkehrswert zu versichern sind,
+c * der Abschluss einer Berufshaftpflichtversicherung, die Vermögensschäden von mindestens einer Million Franken abdeckt.
 2
 Die Bewilligung wird für höchstens fünf Jahre erteilt.
+
+5
+
+930.11
+
+Art. 14b * Höchstzinssatz
+1
+Der Zinssatz für die Darlehensgewährung darf den Höchstzinssatz gemäss Artikel 1 der eidgenössischen Verordnung vom 6. November 2002 zum
+Konsumkreditgesetz (VKKG)1) und der Verordnung des EJPD über den Höchstzinssatz für Konsumkredite2) nicht übersteigen.
+Art. 14c * Kosten im Allgemeinen
+1
+Mit dem Zinssatz gemäss Artikel 14b Absatz 1 sind unter Vorbehalt von Artikel
+14d sämtliche laufenden Kosten der Pfandleiherin oder des Pfandleihers, insbesondere jene für die Aufbewahrung, den Unterhalt und die Versicherung des
+Pfandgegenstands, abgedeckt.
+2
+
+Verwertungskosten dürfen im Falle eines Mehrerlöses zusätzlich verrechnet
+werden.
+Art. 14d * Kosten bei besonderen Pfandgegenständen
+1
+Zusätzlich zum Zinssatz gemäss Artikel 14b Absatz 1 dürfen der verpfändenden Person die ortsüblichen Kosten für die Aufbewahrung und die marktüblichen Kosten für den Unterhalt sowie die Versicherung des Pfandgegenstands
+auferlegt werden, wenn
+a
+
+der Pfandgegenstand gross und sperrig ist (z. B. ein Motorfahrzeug oder
+ein Schiff) und
+b
+der vereinbarte Zinssatz den Höchstzinssatz gemäss Artikel 14b Absatz 1
+um drei Prozentpunkte unterschreitet.
+2
+Diese Kosten sind im Pfandvertrag detailliert und betragsmässig pro Monat
+aufzuführen.
+3
+
+Verwertungskosten dürfen im Falle eines Mehrerlöses zusätzlich verrechnet
+werden.
+Art. 14e * Verwertung des Pfandgegenstands
+1
+Ist der Pfandgegenstand auf den vereinbarten Termin nicht ausgelöst worden,
+hat die Pfandleiherin oder der Pfandleiher die verpfändende Person durch eingeschriebenen Brief und, sofern dieser nicht zustellbar ist, durch einmalige Veröffentlichung der Versatzschein-Nummer im amtlichen Publikationsorgan zur
+Einlösung des Pfandgegenstands innert acht Tagen aufzufordern.
+
+1)
+2)
+
+SR 221.214.11
+SR 221.214.111
+
+930.11
+
+6
+
+2
+
+Bleibt diese Aufforderung erfolglos, erfolgt der Verkauf des Pfandgegenstands
+ohne vorgängige Betreibung durch öffentliche Versteigerung.
+3
+
+Das Verfahren der öffentlichen Versteigerung richtet sich nach Artikel 132 des
+Gesetzes vom 28. Mai 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB)1).
 
 5 Verfahren und Rechtspflege
 Art. 15
 Vollzug des HGG *
 1
 Das beco ist die zuständige Stelle für die Bewilligung von befristeten Ausnahmen gemäss Artikel 14 Absatz 2 und die Aufgaben gemäss Artikel 21 HGG. *
-a*
-b*
-c*
-d*
-
-…
-…
-…
-…
-
-5
-
-930.11
-
+a* …
+b* …
+c* …
+d* …
 2
-
 Die Regierungsstatthalterin oder der Regierungsstatthalter ist die zuständige
 Stelle für die Schliessung gemäss Artikel 14 Absatz 3 und Artikel 18a HGG. *
 a*
@@ -270,6 +318,14 @@ Bewilligungen zum Betrieb des Pfandleihgewerbes.
 Die Regierungsstatthalterin oder der Regierungsstatthalter ist die zuständige
 Stelle für Bewilligungen für Reisende gemäss Artikel 2 Absatz 1 Buchstaben a
 und b des Bundesgesetzes über das Gewerbe der Reisenden.
+1)
+
+BSG 211.1
+
+7
+
+930.11
+
 Art. 16
 Unterlagen
 1
@@ -288,14 +344,6 @@ Beschwerden gegen Verfügungen der Regierungsstatthalterin oder des Regierungsst
 
 Im Übrigen gelten die Vorschriften des Gesetzes vom 23. Mai 1989 über die
 Verwaltungsrechtspflege (VRPG)1).
-
-1)
-
-BSG 155.21
-
-930.11
-
-6
 
 6 Übergangs- und Schlussbestimmungen
 Art. 18
@@ -325,6 +373,30 @@ Art. 21
 Inkrafttreten
 1
 Diese Verordnung tritt rückwirkend am 1. Januar 2007 in Kraft.
+1)
+
+BSG 155.21
+
+930.11
+
+8
+
+T1 Übergangsbestimmung der Änderung vom 14.11.2018 *
+Art. T1-1 *
+1
+Bestimmungen in vor dem 1. Januar 2019 abgeschlossenen Pfandverträgen,
+die den Bestimmungen gemäss den Artikeln 14b bis 14e nicht genügen, gelten
+bis zum Ablauf der vereinbarten Vertragsdauer, längstens aber bis zum 30.
+Juni 2019.
+2
+
+Pfandverträge gemäss Absatz 1 dürfen angepasst oder verlängert werden,
+wenn sie nach den entsprechenden Änderungen
+a
+b
+
+den Bestimmungen gemäss den Artikeln 14b bis 14e genügen und
+diese spätestens ab dem 1. Juli 2019 gelten.
 
 Bern, 24. Januar 2007
 
@@ -332,7 +404,7 @@ Im Namen des Regierungsrates
 Der Präsident: Luginbühl
 Der Staatsschreiber: Nuspliger
 
-7
+9
 
 930.11
 
@@ -362,6 +434,16 @@ Beschluss
 04.11.2015
 04.11.2015
 04.11.2015
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
 
 Inkrafttreten
 01.01.2007
@@ -388,6 +470,16 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
@@ -414,6 +506,16 @@ Art. 15 Abs. 2
 Art. 15 Abs. 2, a
 Art. 15 Abs. 2, b
 Art. 15a
+Art. 14a
+Art. 14a Abs. 1
+Art. 14a Abs. 1, b
+Art. 14a Abs. 1, c
+Art. 14b
+Art. 14c
+Art. 14d
+Art. 14e
+Titel T1
+Art. T1-1
 
 Änderung
 Erstfassung
@@ -439,6 +541,16 @@ aufgehoben
 geändert
 aufgehoben
 aufgehoben
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 
 BAG-Fundstelle
@@ -466,10 +578,20 @@ BAG-Fundstelle
 15-93
 15-93
 15-93
+18-085
+18-085
+18-085
+18-085
+18-085
+18-085
+18-085
+18-085
+18-085
+18-085
 
 930.11
 
-8
+10
 
 Änderungstabelle - nach Artikel
 Element
@@ -487,6 +609,14 @@ Art. 13
 Art. 14
 Titel 4a.
 Art. 14a
+Art. 14a
+Art. 14a Abs. 1
+Art. 14a Abs. 1, b
+Art. 14a Abs. 1, c
+Art. 14b
+Art. 14c
+Art. 14d
+Art. 14e
 Art. 15
 Art. 15 Abs. 1
 Art. 15 Abs. 1, a
@@ -497,6 +627,8 @@ Art. 15 Abs. 2
 Art. 15 Abs. 2, a
 Art. 15 Abs. 2, b
 Art. 15a
+Titel T1
+Art. T1-1
 
 Beschluss
 24.01.2007
@@ -513,6 +645,14 @@ Beschluss
 04.11.2015
 04.11.2015
 04.11.2015
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
 04.11.2015
 04.11.2015
 04.11.2015
@@ -523,6 +663,8 @@ Beschluss
 04.11.2015
 04.11.2015
 04.11.2015
+14.11.2018
+14.11.2018
 
 Inkrafttreten
 01.01.2007
@@ -539,6 +681,14 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2016
 01.01.2016
 01.01.2016
@@ -549,6 +699,8 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2019
+01.01.2019
 
 Änderung
 Erstfassung
@@ -567,6 +719,14 @@ eingefügt
 eingefügt
 Titel geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -574,6 +734,8 @@ aufgehoben
 geändert
 aufgehoben
 aufgehoben
+eingefügt
+eingefügt
 eingefügt
 
 BAG-Fundstelle
@@ -591,6 +753,14 @@ BAG-Fundstelle
 15-93
 15-93
 15-93
+18-085
+18-085
+18-085
+18-085
+18-085
+18-085
+18-085
+18-085
 15-93
 15-93
 15-93
@@ -601,3 +771,5 @@ BAG-Fundstelle
 15-93
 15-93
 15-93
+18-085
+18-085
