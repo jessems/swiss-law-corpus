@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "495.010"
 title: "Vereinbarung über die interkantonale Zusammenarbeit im Bereich überregionaler Kultureinrichtungen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/5499/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/5502/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1465"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Vereinbarung über die interkantonale Zusammenarbeit im
 Bereich überregionaler Kultureinrichtungen
 (Interkantonale Kulturlastenvereinbarung)
-Vom 1. Juli 2003 (Stand 1. Januar 2016)
+Vom 1. Juli 2003 (Stand 1. Januar 2019)
 
 1. Allgemeines
 Art. 1 Zweck
@@ -51,16 +51,14 @@ AGS 2010 S. 1
 2
 
 Die Bevölkerung der zahlungspflichtigen Kantone ist bei den überregionalen Kultureinrichtungen hinsichtlich Zugang zum Angebot und Eintrittspreisen der Bevölkerung des Standortkantons gleichgestellt.
-
 Art. 4 Liste
+1
 Die Vereinbarungskantone halten beim Abschluss der Vereinbarung in einer Liste
 fest, welche Kultureinrichtungen als überregional im Sinne dieser Vereinbarung
 gelten. Die Liste wird als Anhang zu dieser Vereinbarung geführt. 1)
 2
 Die Regierungen der Vereinbarungskantone können einstimmig die nachträgliche
 Aufnahme weiterer Kultureinrichtungen auf diese Liste beschliessen.
-1
-
 Art. 5 Mitbestimmung
 1
 Die zahlungspflichtigen Kantone verzichten auf die Geltendmachung eines betrieblichen Mitspracherechts bezüglich der Institutionen, die dieser Vereinbarung unterstehen.
@@ -68,6 +66,7 @@ Die zahlungspflichtigen Kantone verzichten auf die Geltendmachung eines betriebl
 Vor jeder Änderung des Subventionsverhältnisses, die eine wesentliche Veränderung der Abgeltungen verursacht, sind die Regierungen der Vereinbarungskantone
 anzuhören.
 Art. 6 Verhältnis zu den Kultureinrichtungen
+1
 Die Abgeltungen werden vom Standortkanton vereinnahmt und dienen der Entlastung seiner Staatskasse. Die Regelung der finanziellen Beziehungen mit dem einzelnen Institut und der innerkantonal zuständigen Trägergemeinde ist Angelegenheit
 des Standortkantons.
 2
@@ -80,12 +79,6 @@ die Abgeltungsleistungen aufmerksam machen.
 4
 Der Standortkanton gewährleistet den Einbezug der Anliegen der Institute und der
 innerkantonal zuständigen Gemeinde im Rahmen dieser Vereinbarung.
-1
-
-Art. 7 Geschäftsstelle
-Die Regierungen der Vereinbarungskantone bezeichnen die Geschäftsstelle dieser
-Vereinbarung.
-1
 
 1)
 
@@ -94,8 +87,12 @@ Vereinbarung.
 Vgl. Anhang 1
 
 495.010
-2
 
+Art. 7 Geschäftsstelle
+1
+Die Regierungen der Vereinbarungskantone bezeichnen die Geschäftsstelle dieser
+Vereinbarung.
+2
 Ihr obliegen insbesondere folgende Aufgaben:
 a)
 Information der Vereinbarungskantone,
@@ -113,6 +110,7 @@ Die Abgeltung wird für eine Periode von drei Kalenderjahren festgelegt.
 2
 Sie wird im ersten Jahr der Periode errechnet.
 Art. 9 Anrechenbare Kosten
+1
 Der Standortkanton ermittelt die anrechenbaren Kosten für jede überregionale
 Kultureinrichtung.
 2
@@ -132,34 +130,30 @@ Die Standortkantone haben über die anzurechnenden Investitionen und ihre Abschr
 7
 Für Kultureinrichtungen ohne eigenes Ensemble werden die anrechenbaren Kosten
 im Verhältnis des Anteils der überregionalen Kulturveranstaltungen an der Gesamtzahl der Veranstaltungen im Stammhaus herabgesetzt.
-1
-
 Art. 10 Publikumsverteilung
 1
 Der Standortkanton ist für die Erfassung der Publikumsverteilung verantwortlich.
-2
-Zur Bestimmung der kantonalen Herkunft sind die vom Publikum angegebenen
-Wohnadressen massgeblich. Dafür werden die Abonnemente ausgewertet und bei
-den Einzeleintritten respräsentative Stichproben erhoben.
 
 3
 
 495.010
-3
+2
 
+Zur Bestimmung der kantonalen Herkunft sind die vom Publikum angegebenen
+Wohnadressen massgeblich. Dafür werden die Abonnemente ausgewertet und bei
+den Einzeleintritten respräsentative Stichproben erhoben.
+3
 Die kantonale Verteilung des Publikums pro Kultureinrichtung wird im Durchschnitt der im laufenden Jahr endenden und der beiden vorangegangenen Spielzeiten
 bestimmt. Publikumsanteile aus Kantonen, die der Vereinbarung nicht beigetreten
 sind, und aus dem Ausland werden dem Standortkanton zugerechnet.
-
 Art. 11 Berechnung der Abgeltung
+1
 Die Abgeltung wird wie folgt berechnet:
 a)
 Von den anrechenbaren Kosten wird ein Standortvorteil von 25 % abgezogen.
 b)
 An den restlichen Kosten beteiligen sich die zahlungspflichtigen Kantone im
 Verhältnis der Kantonsanteile am Publikum der überregionalen Kultureinrichtungen.
-1
-
 Art. 12 Zahlung
 1
 Der Standortkanton stellt jedem zahlungspflichtigen Kanton jährlich Rechnung.
@@ -183,16 +177,15 @@ Vereinbarungskantone zur Ergänzung der Liste der überregionalen Kultureinricht
 Art. 15 Kündigung
 1
 Die Regierung jedes Vereinbarungskantons kann die Vereinbarung unter Einhaltung einer Frist von zwei Jahren auf das Ende jeder Abgeltungsperiode kündigen.
-Art. 16 Anwendbares Recht
-1
-Auf diese Vereinbarung sind ergänzend die Bestimmungen der Interkantonalen
-Rahmenvereinbarung (IRV) anwendbar.
 
 4
 
 495.010
+Art. 16 Anwendbares Recht
+1
+Auf diese Vereinbarung sind ergänzend die Bestimmungen der Interkantonalen
+Rahmenvereinbarung (IRV) anwendbar.
 2
-
 Solange die IRV nicht in Kraft getreten ist, bezeichnen die Vereinbarungskantone
 bei Streitigkeiten eine Schlichtungsstelle. bevor sie den Rechtsweg beschreiten.
 Können sie sich nicht auf eine Schlichtungsstelle einigen, wird sie vom Präsidenten
@@ -216,37 +209,61 @@ Inkrafttreten und Beitritt des Kantons Aargau: 1. Januar 2010
 Änderungstabelle - Nach Beschluss
 Beschluss
 18.03.2015
-18.03.2015
-18.03.2015
-18.03.2015
-18.03.2015
-18.03.2015
-
-6
 
 Inkrafttreten
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
 01.01.2016
 
 Element
 Anhang 3
+
+18.03.2015
+
+01.01.2016
+
 Anhang 4
+
+18.03.2015
+
+01.01.2016
+
 Anhang 5
+
+18.03.2015
+
+01.01.2016
+
 Anhang 6
+
+18.03.2015
+18.03.2015
+17.10.2018
+17.10.2018
+
+01.01.2016
+01.01.2016
+01.01.2019
+01.01.2019
+
 Anhang 7
 Anhang 8
+Anhang 3
+Anhang 4
+
+6
 
 Änderung
-Name und Inhalt geändert
-Name und Inhalt geändert
-Name und Inhalt geändert
-Name und Inhalt geändert
+Name und Inhalt
+geändert
+Name und Inhalt
+geändert
+Name und Inhalt
+geändert
+Name und Inhalt
+geändert
 eingefügt
 eingefügt
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2015/6-1
@@ -255,45 +272,73 @@ AGS 2015/6-1
 AGS 2015/6-1
 AGS 2015/6-1
 AGS 2015/6-1
+AGS 2018/7-9
+AGS 2018/7-9
 
 495.010
 
 Änderungstabelle - Nach Paragraph
 Element
 Anhang 3
-Anhang 4
-Anhang 5
-Anhang 6
-Anhang 7
-Anhang 8
 
 Beschluss
-18.03.2015
-18.03.2015
-18.03.2015
-18.03.2015
-18.03.2015
 18.03.2015
 
 Inkrafttreten
 01.01.2016
+
+Anhang 3
+Anhang 4
+
+17.10.2018
+18.03.2015
+
+01.01.2019
 01.01.2016
+
+Anhang 4
+Anhang 5
+
+17.10.2018
+18.03.2015
+
+01.01.2019
 01.01.2016
+
+Anhang 6
+
+18.03.2015
+
 01.01.2016
+
+Anhang 7
+Anhang 8
+
+18.03.2015
+18.03.2015
+
 01.01.2016
 01.01.2016
 
 Änderung
-Name und Inhalt geändert
-Name und Inhalt geändert
-Name und Inhalt geändert
-Name und Inhalt geändert
+Name und Inhalt
+geändert
+Inhalt geändert
+Name und Inhalt
+geändert
+Inhalt geändert
+Name und Inhalt
+geändert
+Name und Inhalt
+geändert
 eingefügt
 eingefügt
 
 AGS Fundstelle
 AGS 2015/6-1
+AGS 2018/7-9
 AGS 2015/6-1
+AGS 2018/7-9
 AGS 2015/6-1
 AGS 2015/6-1
 AGS 2015/6-1
@@ -338,18 +383,17 @@ Anhang 2 zur Vereinbarung über die interkantonale Zusammenarbeit im Bereich üb
 1
 
 495.010
-Anhang 3 1 (Stand 1. Januar 2016)
+Anhang 3 1 (Stand 1. Januar 2019)
 
 Zusatzprotokoll der Kantone Zürich und Aargau
 
 Die Kantone Zürich und Aargau erklären zu Art. 11 Folgendes:
-Aufgrund des vielfältigen Kulturangebots des Kantons Aargau, das auch von Zürcher Besuchenden in Ergänzung zu ihrem überregionalen Kulturangebot genutzt
-wird, reduziert sich die errechnete Aargauer Abgeltung um 12%.
-
+Aufgrund des vielfältigen Kulturangebots des Kantons Aargau, das auch von Zürcher Besuchenden in Ergänzung zu ihrem überregionalen Kulturangebot genutzt wird,
+reduziert sich die errechnete Aargauer Abgeltung um 16 %.
 1
 
-Nach Abschluss der 4. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird
-über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
+Nach Abschluss der 5. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über
+die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
 2
 
 1
@@ -360,17 +404,17 @@ Anhang 3 zur Vereinbarung über die interkantonale Zusammenarbeit im Bereich üb
 1
 
 495.010
-Anhang 4 1 (Stand 1. Januar 2016)
+Anhang 4 1 (Stand 1. Januar 2019)
 
 Zusatzprotokoll der Kantone Luzern und Aargau
 
 Die Kantone Luzern und Aargau erklären zu Art. 11 Folgendes:
+Aufgrund des vielfältigen Kulturangebots des Kantons Aargau, das auch von Luzerner Besuchenden in Ergänzung zu ihrem überregionalen Kulturangebot genutzt wird,
+reduziert sich die errechnete Aargauer Abgeltung um 19 %.
 1
-Aufgrund des vielfältigen Kulturangebots des Kantons Aargau, das auch von Luzerner Besuchenden in Ergänzung zu ihrem überregionalen Kulturangebot genutzt
-wird, reduziert sich die errechnete Aargauer Abgeltung um 15%.
 
-Nach Abschluss der 4. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird
-über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
+Nach Abschluss der 5. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über
+die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
 2
 
 1
