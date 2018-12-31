@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "834"
 title: "Vollzugsverordnung zur eidgenössischen Chemikaliengesetzgebung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/58756/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/58757/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11105"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 834
 Vollzugsverordnung
 zur eidgenössischen Chemikaliengesetzgebung
-vom 28. April 2009 (Stand 1. Januar 2014)
+vom 28. April 2009 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 32 des Bundesgesetzes über den Schutz vor gefährlichen Stoffen und
@@ -56,23 +56,22 @@ Nr. 834
 
 § 2
 
-Dienststelle Wirtschaft und Arbeit
-Die Dienststelle Wirtschaft und Arbeit vollzieht die Chemikaliengesetzgebung, soweit
-diese den Schutz der Arbeitnehmerinnen und Arbeitnehmer in Betrieben, die dem eidgenössischen Arbeitsgesetz unterstehen, bezweckt.
+Geschäftsfeld Wirtschaft und Arbeit *
+Das Geschäftsfeld Wirtschaft und Arbeit des Sozialversicherungszentrums vollzieht die
+Chemikaliengesetzgebung, soweit diese den Schutz der Arbeitnehmerinnen und Arbeitnehmer in Betrieben, die dem eidgenössischen Arbeitsgesetz unterstehen, bezweckt. *
 1
 
 2
 
-Die Dienststelle Wirtschaft und Arbeit und die Dienststelle Lebensmittelkontrolle und
-Verbraucherschutz koordinieren ihre Arbeit.
+Das Geschäftsfeld Wirtschaft und Arbeit und die Dienststelle Lebensmittelkontrolle
+und Verbraucherschutz koordinieren ihre Arbeit. *
 
 § 3
 
 Informationsaustausch
 Die für den Vollzug der Chemikaliengesetzgebung zuständigen kantonalen Behörden
 stellen sich die zur Erfüllung ihrer Aufgaben erforderlichen Daten gegenseitig zur Verfügung. Sie können zu diesem Zweck automatisierte Abrufverfahren einrichten. Soweit es
-sich um vertrauliche Daten im Zusammenhang mit der Zusammensetzung von Zubereitungen handelt, gilt Artikel 87 Absatz 4 der Verordnung über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung) vom 18. Mai 2005 4
-sinngemäss.
+sich um vertrauliche Daten im Zusammenhang mit der Zusammensetzung von Zubereitungen handelt, gilt Artikel 87 Absatz 4 der Verordnung über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung) vom 18. Mai 2005 4 sinngemäss.
 1
 
 2 Schutzmassnahmen
@@ -146,18 +145,33 @@ Nr. 834
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§2
+§ 2 Abs. 1
+§ 2 Abs. 2
 
 Beschlussdatum
 28.04.2009
+20.11.2018
+20.11.2018
+20.11.2018
 
 Inkrafttreten
 01.06.2009
+01.01.2019
+01.01.2019
+01.01.2019
 
 Änderung
 Erstfassung
+Titel geändert
+geändert
+geändert
 
 Fundstelle G
 G 2009 125
+G 2018-079
+G 2018-079
+G 2018-079
 
 Nr. 834
 
@@ -166,15 +180,30 @@ Nr. 834
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 28.04.2009
+20.11.2018
+20.11.2018
+20.11.2018
 
 Inkrafttreten
 01.06.2009
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
+§2
+§ 2 Abs. 1
+§ 2 Abs. 2
 
 Änderung
 Erstfassung
+Titel geändert
+geändert
+geändert
 
 Fundstelle G
 G 2009 125
+G 2018-079
+G 2018-079
+G 2018-079
