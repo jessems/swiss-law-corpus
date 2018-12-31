@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "831.301"
 title: "Verordnung über Ergänzungsleistungen zur AHV und IV"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/72985/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/72986/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14435"
 format: "pdf"
 ---
@@ -28,8 +28,8 @@ Leistungen
 1 Für Bewohnerinnen und Bewohner von Heimen, die kantonale
 Begrenzung der
 Betriebsbeiträge im Sinne von Art. 49 des Gesetzes über die öf- Heim- und 15)
-fentliche Sozialhilfe und soziale Einrichtungen (SHEG, SHR Spitaltaxen
-850.100) erhalten, werden die anrechenbaren Tagestaxen auf maximal Fr. 126.- pro Tag festgelegt. 18)
+fentliche Sozialhilfe und sozialen Einrichtungen (SHEG, SHR Spitaltaxen
+850.100) erhalten, werden die anrechenbaren Tagestaxen auf maximal Fr. 127.-- pro Tag festgelegt. 18)
 2 Bei Personen, die in anerkannten Pflegeheimen nach KVG wohnen, gelten unter Einschluss allfälliger Zuschläge für Hauswirtschafts- und Betreuungsleistungen folgende Obergrenzen: 17)
 a) bis Fr. 110.-- pro Tag bei Personen ohne Pflegebedarf im Sinne
 des KVG;
@@ -47,7 +47,7 @@ sind zusätzlich anrechenbar.
 Amtsblatt 2007, S. 1773
 Schaffhauser Rechtsbuch 1997
 
-1/2018
+1/2019
 
 1
 
@@ -56,17 +56,17 @@ Schaffhauser Rechtsbuch 1997
 V über Ergänzungsleistungen zur AHV und IV
 
 4 Für Heime, die nicht als Pflegeheime im Sinne des KVG anerkannt sind und keine Beiträge gemäss SHEG beziehen, gilt die
-maximale Tagestaxe gemäss Abs. 1. Bei nachgewiesenen höheren
+maximale Tagestaxe gemäss Abs.1. Bei nachgewiesenen höheren
 Kosten kann das kantonale Sozialamt auf begründetes Gesuch des
 betroffenen Heims höhere anrechenbare Taxen bis maximal
-Fr. 136.- pro Tag festlegen. 18)
+Fr. 137.- pro Tag festlegen. 18)
 
 § 2 16)
 Persönliche
 Auslagen
 
 1 Beim Aufenthalt in einem Heim oder Spital werden für persönliche
-Auslagen Fr. 512.-- pro Monat angerechnet.
+Auslagen Fr. 518.- pro Monat angerechnet. 18)
 2 Bei Personen in Pflegeheimen mit einem Pflegebedarf von mehr
 als 80 Minuten pro Tag (Pflegestufen e – l gemäss Art. 7a Abs. 2
 KLV) bleiben die anrechenbaren persönlichen Auslagen in Abweichung von Abs. 1 auf Fr. 400.-- pro Monat begrenzt.
@@ -460,11 +460,11 @@ Fassung gemäss RRB vom 4. November 2014, in Kraft getreten am
 1. Januar 2015 (Amtsblatt 2014, S. 1613); genehmigt vom Eidgenössischen Departement des Innern am 13. November 2014.
 Fassung gemäss RRB vom 13. Oktober 2015, in Kraft getreten am
 1. Januar 2016 (Amtsblatt 2015, S. 1433); genehmigt vom Eidgenössischen Departement des Innern am 2. November 2015.
-Fassung gemäss RRB vom 5. September 2017, in Kraft getreten am
-1. Januar 2018 (Amtsblatt 2017, 1421); genehmigt vom Eidgenössischen Departement des Innern am 20. Dezember 2017.
+Fassung gemäss RRB vom 27. November 2018, in Kraft getreten am
+1. Januar 2019 (Amtsblatt 2018, S. 2023); genehmigt vom Eidgenössischen Departement des Innern am 19. Dezember 2018.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2018
+1/2019
 
 9
