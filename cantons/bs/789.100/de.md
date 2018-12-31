@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "789.100"
 title: "Gesetz über den Natur- und Landschaftsschutz"
 lang: "de"
-version: "1995-07-01"
-source: "https://www.lexfind.ch/tolv/11738/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/186279/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3009"
 format: "pdf"
 ---
@@ -14,10 +14,9 @@ Natur- und Landschaftsschutz: Gesetz
 789.100
 
 Gesetz über den Natur- und Landschaftsschutz
-Vom 25. Januar 1995 (Stand 1. Juli 1995)
+Vom 25. Januar 1995 (Stand 1. Januar 2019)
 Der Grosse Rat des Kantons Basel-Stadt,
-im Sinne eines Gegenvorschlages zum «Initiativbegehren für einen
-wirksamen Naturschutz», gestützt auf Art. 24sexies Abs. 1 der Bundesverfassung vom 29. Mai 1874 1),
+im Sinne eines Gegenvorschlages zum «Initiativbegehren für einen wirksamen Naturschutz», gestützt auf Art. 24sexies Abs. 1 der Bundesverfassung vom 29. Mai 1874 1),
 beschliesst:
 
 I.
@@ -26,15 +25,13 @@ A. Grundsätze
 
 Zweck
 
-Dieses Gesetz bezweckt in der Absicht, Natur und Landschaft zu
-schützen und die Wohn- und Lebensqualität im Kanton Basel-Stadt zu
-fördern:
+Dieses Gesetz bezweckt in der Absicht, Natur und Landschaft zu schützen und die Wohn- und
+Lebensqualität im Kanton Basel-Stadt zu fördern:
 a)
-das heimische Landschaftsbild wie auch die bedeutsamen Naturobjekte zu schützen und zu schonen;
-b)
-die einheimischen Tier- und Pflanzenarten zu erhalten sowie
-deren natürliche Lebensräume inner- und ausserhalb des
-Baugebietes zu sichern, zu fördern und – nach widerrechtlicher Beeinträchtigung – wiederherzustellen;
+das heimische Landschaftsbild wie auch die bedeutsamen Naturobjekte zu schützen und zu
+schonen;
+b) die einheimischen Tier- und Pflanzenarten zu erhalten sowie deren natürliche Lebensräume
+inner- und ausserhalb des Baugebietes zu sichern, zu fördern und – nach widerrechtlicher Beeinträchtigung – wiederherzustellen;
 c)
 einen ausgeglichenen und dauerhaften Naturhaushalt zu erhalten und zu fördern.
 1
@@ -43,100 +40,82 @@ einen ausgeglichenen und dauerhaften Naturhaushalt zu erhalten und zu fördern.
 
 Aufgaben und Pflichten im Natur- und Landschaftsschutz
 
-Kanton, Land- und Bürgergemeinden sorgen zusammen mit der
-Wohnbevölkerung für die Erhaltung eines möglichst intakten Naturhaushaltes. Sie wirken dem Aussterben der einheimischen Tier- und
-Pflanzenarten entgegen und schützen deren Lebensräume und
-Lebensgemeinschaften.
+Kanton, Land- und Bürgergemeinden sorgen zusammen mit der Wohnbevölkerung für die Erhaltung
+eines möglichst intakten Naturhaushaltes. Sie wirken dem Aussterben der einheimischen Tier- und
+Pflanzenarten entgegen und schützen deren Lebensräume und Lebensgemeinschaften.
 2
-Kanton, Gemeinden sowie jeder und jede Einzelne bewahren die
-Landschaft vor Verarmung und Verunstaltung und wahren bei der Erfüllung ihrer Aufgaben den Zweck des Gesetzes.
+Kanton, Gemeinden sowie jeder und jede Einzelne bewahren die Landschaft vor Verarmung und
+Verunstaltung und wahren bei der Erfüllung ihrer Aufgaben den Zweck des Gesetzes.
 3
-Öffentliche Körperschaften, Anstalten und Private, die öffentliche
-Aufgaben wahrnehmen, stimmen ihre raumwirksamen Tätigkeiten auf
-die Ziele und Aufgaben dieses Gesetzes ab.
+Öffentliche Körperschaften, Anstalten und Private, die öffentliche Aufgaben wahrnehmen, stimmen
+ihre raumwirksamen Tätigkeiten auf die Ziele und Aufgaben dieses Gesetzes ab.
 1
-
-1)
-
-Diese Bundesverfassung ist aufgehoben. Massgebend ist jetzt die Bundesverfassung vom 18. April 1999 (SR 101).
-
-1
-
-789.100
-
-Natur- und Landschaftsschutz
 
 B. Schützenswerte Objekte
 § 3
 1
 
-Im allgemeinen
-
 Als schützenswerte Objekte fallen in Betracht:
 a)
 typische Landschaften und ökologisch bedeutsame Naturobjekte;
-b)
-seltene und bedrohte Tier- und Pflanzenarten;
+b) seltene und bedrohte Tier- und Pflanzenarten;
 c)
 Aussichtslagen und Aussichtspunkte.
 
 § 4
+1
+
+1)
+
+Im allgemeinen
 
 Typische Landschaften und ökologisch bedeutsame Naturobjekte
 
 Typische Landschaften sind insbesondere:
 a)
 reich gegliederte sowie traditionelle Kulturlandschaften;
-b)
-Landschaften mit Hochstamm-Obstbäumen.
+b) Landschaften mit Hochstamm-Obstbäumen.
+Diese Bundesverfassung ist aufgehoben. Massgebend ist jetzt die Bundesverfassung vom 18. April 1999 (SR 101).
+
+1
+
+Natur- und Landschaftsschutz: Gesetz
 2
+
 Ökologisch bedeutsame Lebensräume und Naturobjekte sind insbesondere:
 a)
 Feuchtgebiete, Tümpel und Weiher;
-b)
-Fliessgewässer mit ihren natürlichen Uferbereichen, Vegetationen und ihrer Sohle;
+b) Fliessgewässer mit ihren natürlichen Uferbereichen, Vegetationen und ihrer Sohle;
 c)
 Magerwiesen, Blumenwiesen und Obstgärten;
-d)
-Hecken, Feldgehölze und Waldränder mit Strauch- und
-Krautsäumen;
+d) Hecken, Feldgehölze und Waldränder mit Strauch- und Krautsäumen;
 e)
 Brachland- und Wildkrautgesellschaften wie auch Ruderalfluren;
 f)
 besonders gut ausgebildete Waldgesellschaften;
-g)
-geologische Erscheinungsformen, insbesondere Aufschlüsse,
-Höhlen, Dolinen, Mineral- und Fossilienfundstellen;
-h)
-Objekte der ehemaligen Kulturlandschaft, wie Trockenmauern, Lesesteinhaufen, Stufenraine;
+g) geologische Erscheinungsformen, insbesondere Aufschlüsse, Höhlen, Dolinen, Mineral- und
+Fossilienfundstellen;
+h) Objekte der ehemaligen Kulturlandschaft, wie Trockenmauern, Lesesteinhaufen, Stufenraine;
 i)
-Gebäude oder Teile von Bauten, die als Lebensraum für geschützte Tier- und Pflanzenarten bedeutsam sind;
-k)
-Objekte mit besonderen Land- und forstwirtschaftlichen Nutzungsformen;
+Gebäude oder Teile von Bauten, die als Lebensraum für geschützte Tier- und Pflanzenarten
+bedeutsam sind;
+k) Objekte mit besonderen Land- und forstwirtschaftlichen Nutzungsformen;
 l)
-naturnahe Begrünung und unversiegelte Flächen, die das
-Stadt- und Ortsbild und dessen ökologische Qualität mitbestimmen.
-1
+naturnahe Begrünung und unversiegelte Flächen, die das Stadt- und Ortsbild und dessen ökologische Qualität mitbestimmen.
 
 § 5
 1
+
+789.100
 
 Seltene und bedrohte Tier- und Pflanzenarten
 
 Seltene und bedrohte Tier- und Pflanzenarten sind insbesondere:
 a)
 Arten, deren Bestand in den letzten Jahren stark abgenommen hat;
-b)
-Arten, die nie häufig waren;
+b) Arten, die nie häufig waren;
 c)
-Arten, deren Weiterbestand ohne Schutzmassnahmen nicht
-gewährleistet ist.
-
-2
-
-Natur- und Landschaftsschutz: Gesetz
-
-789.100
+Arten, deren Weiterbestand ohne Schutzmassnahmen nicht gewährleistet ist.
 
 C. Schutzmassnahmen
 § 6
@@ -145,95 +124,89 @@ Inventar der geschützten Naturobjekte
 
 Der Regierungsrat nimmt schützenswerte Naturobjekte von nationaler, regionaler und lokaler Bedeutung auf Antrag des zuständigen Departements in das Inventar der geschützten Naturobjekte auf.
 2
-Schützenswerte Naturobjekte haben regionale Bedeutung, wenn sie
-im kantonalen Vergleich zu anderen Objekten derselben Kategorie
-besonders reich ausgebildet sind, insbesondere aufgrund ihres ökologischen, natur- und heimatkundlichen Wertes, ihrer Seltenheit oder
-Einzigartigkeit.
+Schützenswerte Naturobjekte haben regionale Bedeutung, wenn sie im kantonalen Vergleich zu
+anderen Objekten derselben Kategorie besonders reich ausgebildet sind, insbesondere aufgrund ihres
+ökologischen, natur- und heimatkundlichen Wertes, ihrer Seltenheit oder Einzigartigkeit.
 3
 Das Inventar enthält eine Umschreibung des geschützten Naturobjektes, die Gründe der Schutzwürdigkeit und die möglichen Bedrohungen. Es ist grundsätzlich verboten, geschützte Naturobjekte in ihrem Bestand zu gefährden, ihren Wert oder ihre Wirkung zu beeinträchtigen, soweit nicht höherrangige Interessen entgegenstehen.
 4
-Der Regierungsrat setzt mit Aufnahme eines Naturobjektes ins Inventar die erforderlichen Schutzbestimmungen fest, wie Veränderungsverbote, Betretungsbeschränkungen, Pflegemassnahmen und
-dergleichen. Für ihre Gebiete erstellen die Landgemeinden selbständig ein Inventar schützenswerter Naturobjekte und ordnen entsprechende Schutzmassnahmen an.
+Der Regierungsrat setzt mit Aufnahme eines Naturobjektes ins Inventar die erforderlichen Schutzbestimmungen fest, wie Veränderungsverbote, Betretungsbeschränkungen, Pflegemassnahmen und dergleichen. Für ihre Gebiete erstellen die Landgemeinden selbständig ein Inventar schützenswerter Naturobjekte und ordnen entsprechende Schutzmassnahmen an.
 1
 
 § 7
 
 Natur- und Landschaftsschutzkonzept
 
-Im Natur- und Landschaftsschutzkonzept wird die Lage des Naturund Landschaftsschutzes analysiert. Es legt die für die Erfüllung der
-Schutzziele notwendigen Massnahmen fest.
+Im Natur- und Landschaftsschutzkonzept wird die Lage des Natur- und Landschaftsschutzes analysiert. Es legt die für die Erfüllung der Schutzziele notwendigen Massnahmen fest.
 2
-Bei der Abstimmung von raumwirksamen Tätigkeiten ist das Konzept zu berücksichtigen. Der Kanton arbeitet zusammen mit den Behörden des Bundes, der Nachbarkantone und der Länder am Oberrhein.
+Bei der Abstimmung von raumwirksamen Tätigkeiten ist das Konzept zu berücksichtigen. Der
+Kanton arbeitet zusammen mit den Behörden des Bundes, der Nachbarkantone und der Länder am
+Oberrhein.
 3
-Der Regierungsrat erstellt das Natur- und Landschaftsschutzkonzept
-und führt die Erfolgskontrolle. Bei Bedarf wird das Konzept überarbeitet.
+Der Regierungsrat erstellt das Natur- und Landschaftsschutzkonzept und führt die Erfolgskontrolle.
+Bei Bedarf wird das Konzept überarbeitet.
 4
-Die Landgemeinden errichten für ihre Gebiete selbständig Naturund Landschaftsschutzkonzepte. Sie unterbreiten diese dem Regierungsrat zur Genehmigung.
+Die Landgemeinden errichten für ihre Gebiete selbständig Natur- und Landschaftsschutzkonzepte.
+Sie unterbreiten diese dem Regierungsrat zur Genehmigung.
 1
 
+2
+
+Natur- und Landschaftsschutz: Gesetz
+
 § 8
+1
+
+789.100
 
 Sicherstellung von Landschaften und Naturobjekten
 
 Schutz und Unterhalt schützenswerter Landschaften und Naturobjekte können erreicht werden durch:
 a)
 Ausscheidung und Bezeichnung in Zonenplänen;
-b)
-Aufnahme ins Inventar der geschützten Naturobjekte;
+b) Aufnahme ins Inventar der geschützten Naturobjekte;
 c)
 Vereinbarungen mit der Besitzerschaft;
-d)
-Erwerb.
-2
+d) Erwerb.
+
 Kanton und Landgemeinden erheben die schützenswerten Landschaften und Naturobjekte im Rahmen ihrer raum- und nutzungsplanerischen Aufgaben.
-1
-
 3
-
-789.100
-
-Natur- und Landschaftsschutz
-
-Es sind die erforderlichen Schutz- und Schonzonen entsprechend
-den Bestimmungen des Raumplanungs-, Bau- und Forstrechts zu erlassen. Generell ist die Vernetzung isolierter Lebensräume zu fördern.
+Es sind die erforderlichen Schutz- und Schonzonen entsprechend den Bestimmungen des Raumplanungs-, Bau- und Forstrechts zu erlassen. Generell ist die Vernetzung isolierter Lebensräume zu för dern.
 4
 Nutzungspläne haben nach § 6 geschützte Naturobjekte zu enthalten.
-3
+2
 
 § 9
 
 Ersatzpflicht und ökologischer Ausgleich
 
-Lässt sich eine Beeinträchtigung geschützter oder schützenswerter
-Naturobjekte durch technische Eingriffe unter Abwägung aller Interessen nicht vermeiden, hat der Verursacher oder die Verursacherin für
-bestmöglichen Schutz, Wiederherstellung oder ansonst für angemessenen Ersatz zu sorgen.
+Lässt sich eine Beeinträchtigung geschützter oder schützenswerter Naturobjekte durch technische
+Eingriffe unter Abwägung aller Interessen nicht vermeiden, hat der Verursacher oder die Verursacherin für bestmöglichen Schutz, Wiederherstellung oder ansonst für angemessenen Ersatz zu sorgen.
 2
-Kanton und Landgemeinden sorgen für ökologischen Ausgleich mit
-naturnahen Lebensräumen für Tiere und für standortgerechte Vegetation:
+Kanton und Landgemeinden sorgen für ökologischen Ausgleich mit naturnahen Lebensräumen für
+Tiere und für standortgerechte Vegetation:
 a)
-ausserhalb des Siedlungsgebietes in Form von Feldgehölz,
-Hekken, Uferbestockung und anderen geeigneten Strukturen;
-b)
-innerhalb des Siedlungsgebietes durch Einbindung der Natur
-sowie durch eine der Überbauung entsprechende Lebensraumgestaltung.
-3
-Wo die Erhaltung des Landschaftsbildes es erfordert, kann die zuständige Behörde geeignete Bepflanzungen zur Auflage machen.
+ausserhalb des Siedlungsgebietes in Form von Feldgehölz, Hekken, Uferbestockung und
+anderen geeigneten Strukturen;
+b) innerhalb des Siedlungsgebietes durch Einbindung der Natur sowie durch eine der Überbauung entsprechende Lebensraumgestaltung.
 1
+
+Wo die Erhaltung des Landschaftsbildes es erfordert, kann die zuständige Behörde geeignete Be pflanzungen zur Auflage machen.
+3
 
 § 10
 
 Generelle Schutzbestimmungen
 
-Der Regierungsrat kann für das ganze Kantonsgebiet Verbote erlassen für das Pflücken, Ausgraben oder Vernichten seltener oder schützenswerter Pflanzen. Er kann solche Verrichtungen einer Bewilligungspflicht unterstellen.
+Der Regierungsrat kann für das ganze Kantonsgebiet Verbote erlassen für das Pflücken, Ausgraben
+oder Vernichten seltener oder schützenswerter Pflanzen. Er kann solche Verrichtungen einer Bewilli gungspflicht unterstellen.
 2
-Entsprechende Bestimmungen können zum Schutze bedrohter oder
-schützenswerter Tierarten erlassen werden.
+Entsprechende Bestimmungen können zum Schutze bedrohter oder schützenswerter Tierarten erlassen werden.
 3
-Der Regierungsrat erteilt die Bewilligung für die Ansiedlung
-standortfremder Tier- und Pflanzenarten. Privatgärten und öffentliche
-Parkanlagen mit Repräsentationsfunktion sowie Betriebe der Landwirtschaft sind ausgenommen. Im Wald sind Gastbaumarten zugelassen.
+Der Regierungsrat erteilt die Bewilligung für die Ansiedlung standortfremder Tier- und Pflanzenar ten. Privatgärten und öffentliche Parkanlagen mit Repräsentationsfunktion sowie Betriebe der Landwirtschaft sind ausgenommen. Im Wald sind Gastbaumarten zugelassen.
 4
-Die Vegetationsdecke von Wiesen, Feldsäumen, Böschungen, Hekken sowie Stoppelfeldern darf nicht abgebrannt werden.
+Die Vegetationsdecke von Wiesen, Feldsäumen, Böschungen, Hekken sowie Stoppelfeldern darf
+nicht abgebrannt werden.
 1
 
 D. Abgeltungen und Beiträge an Dritte
@@ -241,37 +214,35 @@ D. Abgeltungen und Beiträge an Dritte
 
 Abgeltung von Schutzmassnahmen
 
-Abgeltung kann Liegenschaftsbesitzern und -besitzerinnen geschützter Naturobjekte ausgerichtet werden, wenn sie im Interesse des
-Schutzzieles die bisherige extensive Bewirtschaftung beibehalten, die
-bisherige Nutzung einschränken oder eine Leistung ohne wirtschaftlichen Ertrag erbringen.
+Abgeltung kann Liegenschaftsbesitzern und -besitzerinnen geschützter Naturobjekte ausgerichtet
+werden, wenn sie im Interesse des Schutzzieles die bisherige extensive Bewirtschaftung beibehalten,
+die bisherige Nutzung einschränken oder eine Leistung ohne wirtschaftlichen Ertrag erbringen.
+2
+Der Kanton trägt die Kosten für die Abgeltung bei geschützten Naturobjekten von nationaler und regionaler Bedeutung und bei solchen von lokaler Bedeutung im Stadtgebiet, die Landgemeinden bei
+solchen von lokaler Bedeutung auf ihrem Gebiet.
 1
 
-4
+3
 
 Natur- und Landschaftsschutz: Gesetz
 
-789.100
-
-Der Kanton trägt die Kosten für die Abgeltung bei geschützten Naturobjekten von nationaler und regionaler Bedeutung und bei solchen
-von lokaler Bedeutung im Stadtgebiet, die Landgemeinden bei solchen von lokaler Bedeutung auf ihrem Gebiet.
-2
-
 § 12
+
+789.100
 
 Zweckgebundene Beiträge
 
-Der Kanton und die Landgemeinden können im Interesse des Naturund Landschaftsschutzes einmalige oder wiederkehrende zweckgebundene Beiträge gewähren an:
+Der Kanton und die Landgemeinden können im Interesse des Natur- und Landschaftsschutzes einmalige oder wiederkehrende zweckgebundene Beiträge gewähren an:
 a)
-Massnahmen zur Aufwertung und Renaturierung geschützter
-Naturobjekte;
-b)
-schützenswerte Naturobjekte und Projekte Dritter.
-2
-Der Kanton kann für geschützte Naturobjekte von nationaler und
-regionaler Bedeutung einen einmaligen Beitrag gewähren als Gegenleistung für die Anmerkung dauernder Schutzmassnahmen im Grundbuch.
+Massnahmen zur Aufwertung und Renaturierung geschützter Naturobjekte;
+b) schützenswerte Naturobjekte und Projekte Dritter.
+1
+
+Der Kanton kann für geschützte Naturobjekte von nationaler und regionaler Bedeutung einen einmaligen Beitrag gewähren als Gegenleistung für die Anmerkung dauernder Schutzmassnahmen im
+Grundbuch.
 3
 Der Kanton kann Bestrebungen kantonaler Naturschutzvereinigungen mit zweckgebundenen Beiträgen unterstützen.
-1
+2
 
 E. Organisation
 § 13
@@ -280,89 +251,71 @@ Natur- und Landschaftsschutzkommission
 
 Der Regierungsrat ernennt die Natur- und Landschaftsschutzkommission. Ihr gehören an:
 a) sechs gewählte Mitglieder:
-– zwei verwaltungsunabhängige Vertreter oder Vertreterinnen aus
-dem Kreis privater Grundeigentümerorganisationen;
-– zwei verwaltungsunabhängige Vertreter oder Vertreterinnen aus
-privaten Naturschutzorganisationen;
+– zwei verwaltungsunabhängige Vertreter oder Vertreterinnen aus dem Kreis privater Grundeigentümerorganisationen;
+– zwei verwaltungsunabhängige Vertreter oder Vertreterinnen aus privaten Naturschutzorganisationen;
 – ein Vertreter oder eine Vertreterin der kantonalen Verwaltung;
 – ein Vertreter oder eine Vertreterin der Universität Basel mit entsprechender Fachausrichtung.
 b) von Amtes wegen:
 – der Leiter oder die Leiterin der Fachstelle für Natur- und Landschaftsschutz.
 2
-Der Regierungsrat bestimmt den Präsidenten oder die Präsidentin
-der Natur- und Landschaftsschutzkommission.
+Der Regierungsrat bestimmt den Präsidenten oder die Präsidentin der Natur- und Landschaftsschutzkommission.
 3
-Für die Belange des Natur- und Landschaftsschutzes, die das Gebiet
-der Landgemeinden betreffen, organisieren sich diese selbst und nehmen die betreffenden Aufgaben mit Unterstützung der zuständigen
-kantonalen Fachinstanzen selbst wahr.
+Für die Belange des Natur- und Landschaftsschutzes, die das Gebiet der Landgemeinden betreffen,
+organisieren sich diese selbst und nehmen die betreffenden Aufgaben mit Unterstützung der zuständigen kantonalen Fachinstanzen selbst wahr.
 1
 
-5
-
-789.100
 § 14
-
-Natur- und Landschaftsschutz
 
 Aufgaben der Kommission
 
-Die Natur- und Landschaftsschutzkommission ist beratendes Fachorgan des Kantons und der Landgemeinden. Sie unterstützt insbesondere die kantonale Fachstelle bei der Verwirklichung eines wirksamen
-Natur- und Landschaftsschutzes und stimmt ihre Tätigkeiten auf jene
-der Fachstelle ab.
+Die Natur- und Landschaftsschutzkommission ist beratendes Fachorgan des Kantons und der Landgemeinden. Sie unterstützt insbesondere die kantonale Fachstelle bei der Verwirklichung eines wirksamen Natur- und Landschaftsschutzes und stimmt ihre Tätigkeiten auf jene der Fachstelle ab.
 2
-Sie pflegt Kontakt mit zielverwandten privaten Organisationen,
-staatlichen Stellen und Kommissionen sowie mit Gemeindebehörden
-und bringt deren Anliegen in den Natur- und Landschaftsschutz ein.
+Sie pflegt Kontakt mit zielverwandten privaten Organisationen, staatlichen Stellen und Kommissionen sowie mit Gemeindebehörden und bringt deren Anliegen in den Natur- und Landschaftsschutz ein.
 3
-Sie begutachtet zuhanden der kantonalen Fachstelle Gesuche für
-Bauten und Anlagen, Projekte für Tiefbauten, Planungen, Pipelines,
-Gesuche für Deponien und dergleichen, die den Naturhaushalt
+Sie begutachtet zuhanden der kantonalen Fachstelle Gesuche für Bauten und Anlagen, Projekte für
+Tiefbauten, Planungen, Pipelines, Gesuche für Deponien und dergleichen, die den Naturhaushalt
 schwerwiegend beeinflussen und das Landschaftsbild wesentlich verändern können.
 4
-Die Kommission kann dem zuständigen Departement zuhanden des
-Regierungsrates die Einstufung der Naturobjekte, deren Aufnahme in
-das Inventar und die dazugehörigen Schutzmassnahmen beantragen.
+Die Kommission kann dem zuständigen Departement zuhanden des Regierungsrates die Einstufung
+der Naturobjekte, deren Aufnahme in das Inventar und die dazugehörigen Schutzmassnahmen beantragen.
 1
 
 § 15
 
 Kantonale Fachstelle für Natur- und Landschaftsschutz
 
-Die kantonale Fachstelle ist im Rahmen der kantonalen Verwaltungstätigkeit zuständig für alle Belange des Natur- und Landschaftsschutzes. Sie nimmt namentlich folgende Aufgaben wahr:
+Die kantonale Fachstelle ist im Rahmen der kantonalen Verwaltungstätigkeit zuständig für alle Be lange des Natur- und Landschaftsschutzes. Sie nimmt namentlich folgende Aufgaben wahr:
 a)
-sie betreut die laufenden Geschäfte des Natur- und Landschaftsschutzes, wirkt bei der Ausarbeitung und Durchführung von Naturschutzmassnahmen des Kantons mit und berät
-die Landgemeinden sowie Private;
-b)
-sie prüft Planungen und Baugesuche auf ihre Vereinbarkeit
-mit den Anliegen des Natur- und Landschaftsschutzes. Dazu
-kann sie weitere Fachleute beiziehen;
-c)
-sie fördert die Anliegen und Bestrebungen des Natur- und
-Landschaftsschutzes;
-d)
-sie beantragt dem zuständigen Departement zuhanden des
-Regierungsrates die Einstufung der Naturobjekte, deren Aufnahme in das Inventar und die dazugehörigen Schutzmassnahmen;
-e)
-sie pflegt Kontakt mit den privaten Naturschutzorganisationen und informiert über das zuständige Departement die Öffentlichkeit in geeigneter Weise.
+sie betreut die laufenden Geschäfte des Natur- und Landschaftsschutzes, wirkt bei der Ausarbeitung und Durchführung von Naturschutzmassnahmen des Kantons mit und berät die Landgemeinden sowie Private;
 1
+
+4
+
+Natur- und Landschaftsschutz: Gesetz
+
+b)
+c)
+d)
+e)
+
+789.100
+
+sie prüft Planungen und Baugesuche auf ihre Vereinbarkeit mit den Anliegen des Natur- und
+Landschaftsschutzes. Dazu kann sie weitere Fachleute beiziehen;
+sie fördert die Anliegen und Bestrebungen des Natur- und Landschaftsschutzes;
+sie beantragt dem zuständigen Departement zuhanden des Regierungsrates die Einstufung der
+Naturobjekte, deren Aufnahme in das Inventar und die dazugehörigen Schutzmassnahmen;
+sie pflegt Kontakt mit den privaten Naturschutzorganisationen und informiert über das zuständige Departement die Öffentlichkeit in geeigneter Weise.
 
 § 16
 
 Verfügungen, Zuständigkeiten
 
-Die zuständige Behörde erlässt die Verfügungen und erteilt die Bewilligungen, die sich auf dieses Gesetz abstützen, soweit es nichts
-anderes bestimmt.
+Die zuständige Behörde erlässt die Verfügungen und erteilt die Bewilligungen, die sich auf dieses
+Gesetz abstützen, soweit es nichts anderes bestimmt.
 2
-Der Regierungsrat kann auf Antrag des zuständigen Departements
-die Vollzugskompetenz für bestimmte Sachbereiche an ein anderes
-Departement oder an eine andere Behörde delegieren.
+Der Regierungsrat kann auf Antrag des zuständigen Departements die Vollzugskompetenz für bestimmte Sachbereiche an ein anderes Departement oder an eine andere Behörde delegieren.
 1
-
-6
-
-Natur- und Landschaftsschutz: Gesetz
-
-789.100
 
 F. Vollzug
 § 17
@@ -375,22 +328,21 @@ schriftlich zu eröffnen.
 
 § 18
 
-Anmerkung im Grundbuch 2)
+Führung im ÖREB-Kataster 2)
 
-Für Grundstücke, auf denen sich im Inventar eingetragene Naturobjekte befinden, ist gemäss Art. 962 des Schweizerischen Zivilgesetzbuches im Grundbuch die öffentlich-rechtliche Eigentumsbeschränkung
-«geschütztes Naturobjekt» anzumerken.
+Flächen, auf denen sich im Inventar eingetragene Naturobjekte befinden, werden im Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen geführt. 3)
 1
 
 § 19
 
 Provisorische Schutzmassnahmen
 
-Das zuständige Departement verfügt provisorische Schutzmassnahmen für gefährdete schützenswerte Naturobjekte wie Veränderungsund Beseitigungsverbote oder die provisorische Eintragung im Inventar.
+Das zuständige Departement verfügt provisorische Schutzmassnahmen für gefährdete schützenswerte
+Naturobjekte wie Veränderungs- und Beseitigungsverbote oder die provisorische Eintragung im Inventar.
 2
 Das Verfahren ist auf Verordnungsebene zu regeln.
 3
-Provisorische Schutzmassnahmen dürfen auf die Dauer von einem
-Jahr festgesetzt werden; nötigenfalls kann das zuständige Departement eine Verlängerung um ein weiteres Jahr anordnen.
+Provisorische Schutzmassnahmen dürfen auf die Dauer von einem Jahr festgesetzt werden; nötigenfalls kann das zuständige Departement eine Verlängerung um ein weiteres Jahr anordnen.
 4
 Rekurse gegen provisorische Schutzmassnahmen haben keine aufschiebende Wirkung.
 1
@@ -399,47 +351,44 @@ Rekurse gegen provisorische Schutzmassnahmen haben keine aufschiebende Wirkung.
 
 Nachführung des Inventars der geschützten Naturobjekte
 
-Das Inventar der geschützten Naturobjekte ist laufend nachzuführen
-und den veränderten Verhältnissen anzupassen.
+Das Inventar der geschützten Naturobjekte ist laufend nachzuführen und den veränderten Verhältnis sen anzupassen.
 2
-Der Regierungsrat kann ein Naturobjekt aus dem Inventar streichen,
-wenn die Gründe, die zur Aufnahme in das Inventar führten, nicht
-mehr gegeben sind, oder wenn überwiegende Gründe des öffentlichen
-Interesses dies verlangen.
+Der Regierungsrat kann ein Naturobjekt aus dem Inventar streichen, wenn die Gründe, die zur Auf nahme in das Inventar führten, nicht mehr gegeben sind, oder wenn überwiegende Gründe des öffentlichen Interesses dies verlangen.
 1
 
 § 21
 
 Pflege und Unterhalt
 
-Der Kanton sorgt für Pflege und Unterhalt der geschützten Naturobjekte von nationaler und regionaler Bedeutung. Im Stadtgebiet sorgt
-er zudem für Pflege und Unterhalt der geschützten Naturobjekte von
-lokaler Bedeutung.
+Der Kanton sorgt für Pflege und Unterhalt der geschützten Naturobjekte von nationaler und regionaler Bedeutung. Im Stadtgebiet sorgt er zudem für Pflege und Unterhalt der geschützten Naturobjekte
+von lokaler Bedeutung.
 2
-Die Landgemeinden sorgen auf ihrem Gemeindegebiet für Pflege
-und Unterhalt der geschützten Naturobjekte von lokaler Bedeutung.
-3
-Kanton und Landgemeinden können Pflege und Unterhalt geschützter Naturobjekte an Dritte übertragen. Dabei berücksichtigen sie nach
-Möglichkeit den Bewirtschafter oder die Bewirtschafterin.
+Die Landgemeinden sorgen auf ihrem Gemeindegebiet für Pflege und Unterhalt der geschützten Na turobjekte von lokaler Bedeutung.
 1
 
 2)
+3)
 
-§ 18: Vom Eidg. Justiz- und Polizeidepartement genehmigt am 18. 12. 1998.
+Fassung vom 14. November 2018, in Kraft seit 1. Januar 2019 (KB 24.11.2018)
+Fassung vom 14. November 2018, in Kraft seit 1. Januar 2019 (KB 24.11.2018)
 
-7
+5
+
+Natur- und Landschaftsschutz: Gesetz
 
 789.100
-§ 22
 
-Natur- und Landschaftsschutz
+Kanton und Landgemeinden können Pflege und Unterhalt geschützter Naturobjekte an Dritte übertragen. Dabei berücksichtigen sie nach Möglichkeit den Bewirtschafter oder die Bewirtschafterin.
+3
+
+§ 22
 
 Aufsicht
 
 Die Landgemeinden und der Kanton wachen je in ihrem Zuständigkeitsbereich über die durch Nutzungsplanung, Inventar oder Vereinbarung geschützten Naturobjekte.
 2
-Der Kanton und die Landgemeinden können je in ihren Zuständigkeitsbereichen die Aufsicht über geschützte Naturobjekte Dritten
-übertragen. Diese müssen fachkundig und über ihre Rechte und
+Der Kanton und die Landgemeinden können je in ihren Zuständigkeitsbereichen die Aufsicht über
+geschützte Naturobjekte Dritten übertragen. Diese müssen fachkundig und über ihre Rechte und
 Pflichten instruiert sein.
 3
 Der Kanton behält in allen Fällen die Oberaufsicht.
@@ -449,71 +398,66 @@ Der Kanton behält in allen Fällen die Oberaufsicht.
 
 Wiederherstellungspflicht
 
-Wer die gestützt auf dieses Gesetz erlassenen Vorschriften und Anordnungen verletzt und dadurch Lebensräume von Pflanzen- oder
-Tierarten beeinträchtigt oder zerstört, oder wer in das Inventar aufgenommene Naturobjekte beeinträchtigt oder zerstört, ist zur Wiederherstellung des rechtmässigen Zustandes verpflichtet.
+Wer die gestützt auf dieses Gesetz erlassenen Vorschriften und Anordnungen verletzt und dadurch
+Lebensräume von Pflanzen- oder Tierarten beeinträchtigt oder zerstört, oder wer in das Inventar aufgenommene Naturobjekte beeinträchtigt oder zerstört, ist zur Wiederherstellung des rechtmässigen Zu standes verpflichtet.
 2
-Der Regierungsrat legt die konkreten Massnahmen auf Antrag des
-zuständigen Departements fest. Er kann diese Massnahmen auf
-Kosten des Schadenverursachers oder der Schadenverursacherin vornehmen lassen.
+Der Regierungsrat legt die konkreten Massnahmen auf Antrag des zuständigen Departements fest. Er
+kann diese Massnahmen auf Kosten des Schadenverursachers oder der Schadenverursacherin vorneh men lassen.
 1
 
 § 24
 
 Ersatzvornahme
 
-Wird die für das Erreichen des Schutzzieles notwendige Nutzung
-oder Pflege eines in das Inventar aufgenommenen oder durch Vertrag
-gesicherten Naturobjektes durch die Pflichtigen unterlassen, kann der
-Regierungsrat bzw. der Gemeinderat für sein Zuständigkeitsgebiet die
-Ausführung der entsprechenden Massnahmen durch Dritte anordnen.
+Wird die für das Erreichen des Schutzzieles notwendige Nutzung oder Pflege eines in das Inventar
+aufgenommenen oder durch Vertrag gesicherten Naturobjektes durch die Pflichtigen unterlassen, kann
+der Regierungsrat bzw. der Gemeinderat für sein Zuständigkeitsgebiet die Ausführung der entsprechenden Massnahmen durch Dritte anordnen.
 2
-Die Kosten für die Ersatzvornahme können dem Pflichtigen überbunden werden. Im Übrigen gilt das Verfahren der Ersatzvornahme
-gemäss Baugesetzgebung analog.
+Die Kosten für die Ersatzvornahme können dem Pflichtigen überbunden werden. Im Übrigen gilt das
+Verfahren der Ersatzvornahme gemäss Baugesetzgebung analog.
 1
 
 § 25
 
 Enteignung und Entschädigungspflicht
 
-Die Enteignung von Grundstücken oder in das Inventar aufgenommenen Naturobjekten ist zulässig, soweit das Schutzziel anderweitig
-nicht erreicht werden kann.
+Die Enteignung von Grundstücken oder in das Inventar aufgenommenen Naturobjekten ist zulässig,
+soweit das Schutzziel anderweitig nicht erreicht werden kann.
 2
-Die Enteignung erfolgt zugunsten des Kantons, bei Naturobjekten
-von lokaler Bedeutung, welche auf ihrem Gebiet gelegen sind, zugunsten der Landgemeinde.
+Die Enteignung erfolgt zugunsten des Kantons, bei Naturobjekten von lokaler Bedeutung, welche auf
+ihrem Gebiet gelegen sind, zugunsten der Landgemeinde.
 3
-Enteignungen und enteignungsähnliche Eingriffe ins Eigentum sind
-nach den Grundsätzen des Enteignungsrechtes zu entschädigen. Der
-Regierungsrat erteilt das Enteignungsrecht auf Antrag der kantonalen
-Fachstelle und entscheidet über streitig gebliebene Einsprachen. Im
-Übrigen richtet sich das Verfahren nach den Bestimmungen des Gesetzes über die Enteignung vom 26. Juni 1974.
+Enteignungen und enteignungsähnliche Eingriffe ins Eigentum sind nach den Grundsätzen des Enteignungsrechtes zu entschädigen. Der Regierungsrat erteilt das Enteignungsrecht auf Antrag der
+kantonalen Fachstelle und entscheidet über streitig gebliebene Einsprachen. Im Übrigen richtet sich
+das Verfahren nach den Bestimmungen des Gesetzes über die Enteignung vom 26. Juni 1974.
 1
-
-8
-
-Natur- und Landschaftsschutz: Gesetz
-
-789.100
 
 G. Einsprachen und Beschwerden der Naturschutzorganisationen
 § 26
 
 Legitimation
 
-Kantonale Organisationen des Naturschutzes, der Land- und Forstwirtschaft, die sich statutengemäss seit mindestens zehn Jahren dem
-Natur- und Landschaftsschutz als juristische Person widmen, sind in
+Kantonale Organisationen des Naturschutzes, der Land- und Forstwirtschaft, die sich statutengemäss
+seit mindestens zehn Jahren dem Natur- und Landschaftsschutz als juristische Person widmen, sind in
 den Belangen des Natur- und Landschaftsschutzes rekursberechtigt.
 2
-Die beschwerdeberechtigten Organisationen werden vom Regierungsrat auf dem Verordnungsweg bezeichnet.
+Die beschwerdeberechtigten Organisationen werden vom Regierungsrat auf dem Verordnungsweg
+bezeichnet.
 1
+
+6
+
+Natur- und Landschaftsschutz: Gesetz
+
+789.100
 
 H. Strafbestimmungen
 § 27
+1
 
 Übertretungen
 
-Das kantonale Übertretungsstrafgesetz vom 15. Juni 1978 wird wie
-folgt geändert: 3)
-1
+Das kantonale Übertretungsstrafgesetz vom 15. Juni 1978 wird wie folgt geändert: 4)
 
 II. Schlussbestimmung
 § 28
@@ -527,29 +471,19 @@ Der Regierungsrat erlässt die zur Durchführung dieses Gesetzes erforderlichen 
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt den Zeitpunkt, auf den dieses Gesetz
-oder Teile davon wirksam werden. 4)
+Der Regierungsrat bestimmt den Zeitpunkt, auf den dieses Gesetz oder Teile davon wirksam wer den. 5)
 1
 
 III.
 
-Dieses Gesetz im Sinne eines Gegenvorschlages zum «Initiativbegehren für einen wirksamen Naturschutz» ist zu publizieren und zusammen mit dem Initiativbegehren der Gesamtheit der Stimmberechtigten vorzulegen. Für den Fall, dass sowohl das Initiativbegehren als
-auch der Gegenvorschlag angenommen werden, haben die Stimmberechtigten zu entscheiden, welche der beiden Vorlagen sie vorziehen.
+Dieses Gesetz im Sinne eines Gegenvorschlages zum «Initiativbegehren für einen wirksamen Natur schutz» ist zu publizieren und zusammen mit dem Initiativbegehren der Gesamtheit der Stimmberechtigten vorzulegen. Für den Fall, dass sowohl das Initiativbegehren als auch der Gegenvorschlag angenommen werden, haben die Stimmberechtigten zu entscheiden, welche der beiden Vorlagen sie vor ziehen.
 Der Grosse Rat empfiehlt den Stimmberechtigten, das Initiativbegehren zu verwerfen und den Gegenvorschlag anzunehmen.
-3)
+Wenn das Initiativbegehren zurückgezogen wird, ist das Gesetz über den Natur- und Landschaftsschutz nochmals zu publizieren und wird dem fakultativen Referendum unterliegen.
+
 4)
+5)
 
 § 27: Diese Änderung wird hier nicht abgedruckt.
 Vom Regierungsrat am 25. 7. 1995 auf den 1. 7. 1995 wirksam erklärt.
 
-9
-
-789.100
-
-Natur- und Landschaftsschutz
-
-Wenn das Initiativbegehren zurückgezogen wird, ist das Gesetz über
-den Natur- und Landschaftsschutz nochmals zu publizieren und wird
-dem fakultativen Referendum unterliegen.
-
-10
+7
