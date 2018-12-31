@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "836.100"
 title: "Kantonale Verordnung über die Familienzulagen"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/95841/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/95843/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18938"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 cantonale sur les allocations familiales
 (OcAFam)
-du 14.01.2009 (état 01.01.2013)
+du 14.01.2009 (état 01.01.2019)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi fédérale sur les allocations familiales du 24 mars 2006 (LAFam) et
@@ -512,8 +512,12 @@ Art. 36
 Membres de la famille travaillant dans l'exploitation agricole
 
 Le taux de contribution pour les membres de la famille travaillant dans
-l'exploitation agricole est fixé à 0.8 pour cent du salaire soumis à l'AVS.
+l'exploitation agricole est fixé au maximum à 0.8 pour cent du salaire soumis à l'AVS. *
 1
+
+Le Conseil d'Etat adapte le taux de contribution par analogie au taux de
+contribution des agriculteurs indépendants. *
+2
 
 Art. 37
 
@@ -600,10 +604,11 @@ Caisse de compensation du canton du Valais.
 3 Fonds pour la famille
 Art. 45
 
-Bénéficiaires canton
+Bénéficiaires de l’allocation de ménage *
 
-Peuvent bénéficier des prestations du fonds, les personnes seules ou
-couples domiciliés dans le canton assumant en Suisse la garde et l'éducation d'un ou plusieurs enfants âgés de moins de 20 ans dont le revenu déterminant ne dépasse pas les limites de revenu fixées par le Conseil d'Etat.
+Peuvent bénéficier de l’allocation de ménage, les personnes seules ou
+couples domiciliés dans le canton assumant en Suisse la garde et l'éducation d'un ou plusieurs enfants âgés de moins de 20 ans dont le revenu déterminant ne dépasse pas les limites de revenu fixées par le Conseil
+d'Etat. *
 1
 
 Le Conseil d'Etat fixe annuellement les limites de revenu donnant droit à
@@ -616,6 +621,29 @@ b)
 les moyens financiers à disposition;
 la situation familiale des personnes concernées.
 
+Art. 45a * Bénéficiaires de l’aide unique pour enfant malade ou accidenté
+Peuvent bénéficier de l’aide unique, les parents domiciliés dans le canton,
+dont la présence requise auprès d’un enfant malade ou accidenté entraîne
+des difficultés financières pour la famille résultant d’une diminution substantielle de revenus ou de charges supplémentaires.
+1
+
+Le droit à l'aide n'existe que lorsque les soins ou le traitement hospitalier
+ont une durée de 30 jours au moins et concerne un enfant jusqu'à 18 ans;
+si l'enfant est en formation l'aide est accordée jusqu'à la fin de sa formation, mais au plus tard jusqu'à l'âge de 25 ans.
+2
+
+Le Conseil d’Etat fixe les limites de revenu donnant droit à l’aide. Il se
+fonde notamment sur le salaire médian dans le canton.
+3
+
+Art. 45b * Bénéficiaires de l’allocation de naissance ou d’adoption pour
+personnes au chômage
+Peuvent bénéficier de l’allocation de naissance ou d’adoption, les parents
+domiciliés dans le canton, au bénéfice d’une indemnité de chômage, dont
+aucune personne ne peut faire valoir de droit à une allocation de naissance
+ou d’adoption pour l’enfant.
+1
+
 Art. 46 *
 
 …
@@ -624,17 +652,20 @@ Art. 47 *
 
 …
 
+12
+
+836.100
 Art. 48 *
 
 …
 
 Art. 49
 
-Détermination du droit
+Détermination du droit pour l’allocation de ménage *
 
 Les dispositions sur le revenu déterminant, la fortune et les déductions
 correspondent à celles applicables en matière de réduction des primes de
-l’assurance-maladie de base. *
+l’assurance-maladie de base. Pour les concubins, les revenus déterminants, la fortune et les déductions sont cumulés. *
 1
 
 La situation familiale déterminante est celle qui prévaut au 31 décembre
@@ -649,6 +680,29 @@ Le droit à l'allocation de ménage n'existe que si la famille a encore son
 domicile en Valais au 30 septembre.
 4
 
+Art. 49a * Détermination du droit à l’aide unique pour enfant malade ou
+accidenté
+Le montant de l’aide peut varier entre 500 et 7'000 francs. Il correspond
+au déséquilibre financier effectif sur une durée de trois mois.
+1
+
+Les frais pris en considération dans le calcul de l’aide ne concernent pas
+directement l’enfant malade. Il s’agit, notamment:
+2
+
+a)
+b)
+c)
+d)
+
+des frais de transport;
+des frais de repas à l’extérieur;
+des frais d’hébergement;
+des frais d’aides à domicile ou de garde des enfants.
+
+L’aide est renouvelable une fois, en cas de durée des soins ou du traitement hospitalier supérieur à 3 mois.
+3
+
 Art. 50
 
 Obligation de renseigner
@@ -657,7 +711,7 @@ L'ayant droit ou son représentant légal doit communiquer à l'administration d
 modification dans la situation matérielle du bénéficiaire.
 1
 
-12
+13
 
 836.100
 Art. 51
@@ -671,7 +725,7 @@ de ménage.
 
 Art. 52
 
-Modalités
+Modalités pour l’allocation de ménage *
 
 Le droit à l'allocation de ménage est déterminé en principe automatiquement sur la base des données fiscales.
 1
@@ -684,6 +738,11 @@ réduction des primes d'assurance maladie, est examiné automatiquement.
 Les personnes seules ou couples avec charge d'enfant domiciliés dans le
 canton pour qui les données fiscales font défaut doivent présenter une demande auprès de l'administration du fonds jusqu'au 30 septembre de l'année pour laquelle les prestations sont demandées.
 3
+
+Art. 52a * Modalités pour l’aide unique pour enfant malade ou accidenté
+Les familles doivent présenter une demande auprès de l'administration du
+fonds.
+1
 
 Art. 53
 
@@ -698,7 +757,7 @@ présenté une demande spéciale, une décision leur est notifiée.
 
 Art. 54
 
-Versement des prestations
+Versement de l’allocation de ménage *
 
 Pour autant que le droit à la prestation ait pu être fixé, l'allocation annuelle
 de ménage est versée uniquement en Suisse, en décembre, sur un compte
@@ -707,12 +766,15 @@ postal ou bancaire de l'assuré. A défaut d'indications nécessaires au paiemen
 
 Art. 55
 
-Contributions au financement
+Contributions au financement et indemnisation *
 
 Les contributions au financement du fonds sont calculées sur la base des
 salaires et des revenus de l’année précédente. *
 1
 
+14
+
+836.100
 2
 
 Le taux de la contribution est fixé chaque année par le Conseil d'Etat.
@@ -722,12 +784,19 @@ octobre de l'année en cours; en cas de nécessité, des acomptes peuvent
 être exigés avant l'établissement de la facture annuelle.
 3
 
-13
-
-836.100
 En cas de non-paiement de la contribution, les dispositions des articles 18
 et 20 de la loi sont applicables à l'encontre de la caisse récalcitrante.
 4
+
+L’indemnisation des caisses d’allocations familiales est fixée à deux francs
+par membre affilié, mais au moins à 0.5 pour cent des montants encaissés
+au titre de la contribution au fonds. Un montant minimum de 500 francs est
+garanti indépendamment du nombre de membres. *
+5
+
+6
+
+Les indemnités sont déduites de la facture annuelle. *
 
 Art. 56
 1
@@ -769,6 +838,9 @@ procède au contrôle de la gestion du Fonds pour la famille. Il adresse son
 rapport de contrôle au Conseil de surveillance et au Conseil d'Etat.
 1
 
+15
+
+836.100
 4 Fonds de surcompensation
 Art. 59
 
@@ -781,9 +853,6 @@ par des contributions prélevées auprès des caisses d'allocations familiales
 dont la structure de financement est favorable.
 1
 
-14
-
-836.100
 Art. 60
 
 Caisses d'allocations familiales concernées
@@ -827,6 +896,9 @@ La contribution au Fonds pour la famille n'entre pas dans le mécanisme
 de la surcompensation.
 2
 
+16
+
+836.100
 Le taux de financement moyen des allocations pour les salariés, respectivement pour les personnes indépendantes correspondent au total des allocations légales versées par toutes les caisses d’allocations familiales divisé
 par le total des salaires AVS, respectivement par le total des revenus d’indépendants soumis à cotisation AVS auquel s'ajoute au maximum 0.01
 pour cent pour les frais de fonctionnement. *
@@ -843,9 +915,6 @@ et le taux moyen de toutes les caisses d'allocations familiales, multipliée
 par la somme de ses salaires AVS.
 5
 
-15
-
-836.100
 Exemples:
 taux de financement de la caisse A: 4%
 taux de financement de la caisse B: 3.2%
@@ -868,6 +937,9 @@ novembre. Les subventions sont versées pour le 30 avril, le 30 juillet et le
 30 novembre.
 2
 
+17
+
+836.100
 La différence entre les montants définitifs et les montants provisoires
 donne lieu à des intérêts compensatoires. Les intérêts sont calculés sur la
 base du taux moyen des douze derniers mois précédant l'ajustement que la
@@ -890,9 +962,6 @@ En cas de retards répétés ou de non-paiement de la contribution, les disposit
 caisse récalcitrante.
 2
 
-16
-
-836.100
 Art. 65
 
 Recours
@@ -905,8 +974,6 @@ faire l'objet d'un recours auprès du Tribunal cantonal.
 Art. 66
 1
 
-Tâches du Fonds de surcompensation
-
 Le Fonds de surcompensation doit en particulier:
 
 a)
@@ -915,6 +982,10 @@ c)
 d)
 e)
 f)
+
+18
+
+Tâches du Fonds de surcompensation
 
 établir les formulaires à l'intention des caisses d'allocations familiales,
 réceptionner et contrôler les données;
@@ -925,6 +996,7 @@ d'allocations familiales;
 tenir la comptabilité et gérer la réserve de fluctuation du fonds;
 établir le rapport de gestion annuel à l'intention du Conseil de surveillance et du Conseil d'Etat.
 
+836.100
 Art. 67
 
 Frais d'administration
@@ -947,9 +1019,6 @@ procède au contrôle de la gestion du fonds. Il adresse son rapport de
 contrôle au Conseil de surveillance et au Conseil d'Etat.
 1
 
-17
-
-836.100
 5 Service cantonal des allocations familiales
 Art. 69
 
@@ -984,9 +1053,16 @@ Il est compétent pour l'approbation des comptes des divers fonds.
 Il est un organe de proposition et de consultation du Conseil d'Etat en matière d'allocations familiales.
 5
 
+19
+
+836.100
 Le secrétariat du Conseil de surveillance est assumé par la Caisse de
 compensation du canton du Valais
 6
+
+Il statue sur les oppositions en matière d’aide unique pour enfant malade
+ou accidenté. *
+7
 
 7 Dispositions transitoires et finales
 Art. 71
@@ -999,9 +1075,6 @@ s'annoncent, ne peuvent affilier que des nouveaux employeurs ou indépendants no
 en vigueur de la LALAFam.
 1
 
-18
-
-836.100
 Art. 72
 
 Dispositions transitoires
@@ -1022,7 +1095,7 @@ Le présent règlement sera publié au Bulletin officiel pour entrer en vigueur
 au 1er janvier 2009.
 2
 
-19
+20
 
 836.100
 
@@ -1067,6 +1140,22 @@ Art. 20
 10.01.2013
 10.01.2013
 10.10.2013
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
 
 08.06.2012
 08.06.2012
@@ -1084,6 +1173,22 @@ Art. 20
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Art. 46
 Art. 47
@@ -1101,6 +1206,22 @@ Art. 61 al. 1
 Art. 62 al. 1
 Art. 62 al. 3
 Art. 28 al. 3
+Art. 36 al. 1
+Art. 36 al. 2
+Art. 45
+Art. 45 al. 1
+Art. 45a
+Art. 45b
+Art. 49
+Art. 49 al. 1
+Art. 49a
+Art. 52
+Art. 52a
+Art. 54
+Art. 55
+Art. 55 al. 5
+Art. 55 al. 6
+Art. 70 al. 7
 
 première
 version
@@ -1122,8 +1243,22 @@ modifié
 modifié
 modifié
 abrogé
-
-20
+modifié
+introduit
+titre modifié
+modifié
+introduit
+introduit
+titre modifié
+modifié
+introduit
+titre modifié
+introduit
+titre modifié
+titre modifié
+introduit
+introduit
+introduit
 
 BO/Abl. 27/2010
 BO/Abl. 23/2012
@@ -1142,6 +1277,24 @@ BO/Abl. 3/2013
 BO/Abl. 3/2013
 BO/Abl. 3/2013
 BO/Abl. 3/2013
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+
+21
 
 836.100
 
@@ -1174,14 +1327,30 @@ Art. 28 al. 3
 Art. 29 al. 1
 Art. 29 al. 2
 Art. 29 al. 3
+Art. 36 al. 1
+Art. 36 al. 2
+Art. 45
+Art. 45 al. 1
+Art. 45a
+Art. 45b
 Art. 46
 Art. 47
 Art. 48
+Art. 49
 Art. 49 al. 1
+Art. 49 al. 1
+Art. 49a
+Art. 52
+Art. 52a
+Art. 54
+Art. 55
 Art. 55 al. 1
+Art. 55 al. 5
+Art. 55 al. 6
 Art. 61 al. 1
 Art. 62 al. 1
 Art. 62 al. 3
+Art. 70 al. 7
 
 10.01.2013
 10.01.2013
@@ -1190,14 +1359,30 @@ Art. 62 al. 3
 10.01.2013
 10.01.2013
 10.01.2013
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
 23.05.2012
 23.05.2012
 23.05.2012
+31.10.2018
 23.05.2012
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+10.01.2013
+31.10.2018
+31.10.2018
 10.01.2013
 10.01.2013
 10.01.2013
-10.01.2013
+31.10.2018
 
 01.01.2013
 01.01.2013
@@ -1206,14 +1391,32 @@ Art. 62 al. 3
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 08.06.2012
 08.06.2012
 08.06.2012
+01.01.2019
 08.06.2012
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2013
+01.01.2019
+01.01.2019
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
+01.01.2019
+
+22
 
 Modification
 
@@ -1231,14 +1434,30 @@ abrogé
 modifié
 modifié
 modifié
+modifié
+introduit
+titre modifié
+modifié
+introduit
+introduit
 abrogé
 abrogé
 abrogé
+titre modifié
+modifié
+modifié
+introduit
+titre modifié
+introduit
+titre modifié
+titre modifié
+modifié
+introduit
+introduit
 modifié
 modifié
 modifié
-modifié
-modifié
+introduit
 
 BO/Abl. 5/2009
 BO/Abl. 3/2013
@@ -1250,13 +1469,27 @@ BO/Abl. 3/2013
 BO/Abl. 3/2013
 BO/Abl. 3/2013
 BO/Abl. 3/2013
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
 BO/Abl. 23/2012
 BO/Abl. 23/2012
 BO/Abl. 23/2012
+RO/AGS 2018-064
 BO/Abl. 23/2012
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+BO/Abl. 3/2013
+RO/AGS 2018-064
+RO/AGS 2018-064
 BO/Abl. 3/2013
 BO/Abl. 3/2013
 BO/Abl. 3/2013
-BO/Abl. 3/2013
-
-21
+RO/AGS 2018-064

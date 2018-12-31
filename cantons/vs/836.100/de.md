@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "836.100"
 title: "Kantonale Verordnung über die Familienzulagen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/95841/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/95843/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18938"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Kantonale Verordnung über die
 Familienzulagen
 (kFamZV)
-vom 14.01.2009 (Stand 01.01.2013)
+vom 14.01.2009 (Stand 01.01.2019)
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Bundesgesetz über die Familienzulagen vom 24. März
@@ -515,9 +515,14 @@ Art. 36
 
 Verwandte, die im landwirtschaftlichen Betrieb arbeiten
 
-Der Beitragssatz für die Verwandten, die im landwirtschaftlichen Betrieb
-arbeiten, wird auf 0.8 Prozent des beitragspflichtigen AHV-Lohnes festgesetzt.
+Der Beitragssatz für die Familienmitglieder, die im landwirtschaftlichen
+Betrieb arbeiten, wird auf höchstens 0.8 Prozent des beitragspflichtigen
+AHV-Lohnes festgesetzt. *
 1
+
+Der Staatsrat passt den Beitragssatz in Analogie zum Beitragssatz der
+selbständigen Landwirte an. *
+2
 
 Art. 37
 
@@ -598,11 +603,11 @@ aufgrund der von der Ausgleichskasse des Kantons Wallis erstellten Rechnung.
 3 Kantonaler Familienfonds
 Art. 45
 
-Bezügerkreis
+Bezüger der Haushaltungszulage *
 
-Anspruch auf Leistungen des Fonds haben die im Kanton wohnhaften Alleinstehenden oder Ehepaare, die in der Schweiz ein oder mehrere Kinder
-bis zum erfüllten 20. Altersjahr in Obhut und Erziehung haben, sofern das
-massgebende Einkommen die durch den Staatsrat festgesetzten Einkommensgrenzen nicht übersteigt.
+Anspruch auf die Haushaltungszulage haben die im Kanton wohnhaften
+Alleinstehenden oder Ehepaare, die in der Schweiz ein oder mehrere Kinder bis zum erfüllten 20. Altersjahr in Obhut und Erziehung haben, sofern
+das massgebende Einkommen die durch den Staatsrat festgesetzten Einkommensgrenzen nicht übersteigt. *
 1
 
 Der Staatsrat bestimmt jährlich die Einkommensgrenzen zur Berechtigung
@@ -614,6 +619,33 @@ b)
 
 die zur Verfügung stehenden finanziellen Mittel;
 die familiären Verhältnisse der betreffenden Personen.
+
+Art. 45a * Bezüger der einmaligen Hilfe für kranke oder verletzte Kinder
+Anspruch auf die einmalige Hilfe haben die im Kanton wohnhaften Eltern,
+deren erforderliche Anwesenheit bei einem kranken oder verletzen Kind
+durch eine deutliche Lohnreduzierung oder zusätzliche Lasten finanzielle
+Schwierigkeiten für die Familie mit sich bringt.
+1
+
+Der Anspruch auf Hilfe besteht lediglich dann, wenn die Pflege oder die
+Krankenhausbehandlung mindestens 30 Tage dauern und ein Kind bis zum
+vollendeten 18. Lebensjahr betrifft; Für Kinder in Ausbildung wird bis zum
+Abschluss der Ausbildung Hilfe gewährt, aber spätestens bis zum vollendeten 25. Lebensjahr.
+2
+
+Der Staatsrat bestimmt die Einkommensgrenze für den Anspruch auf Hilfe. Er stützt sich insbesondere auf den Medianlohn innerhalb des Kantons.
+3
+
+12
+
+836.100
+Art. 45b * Bezüger der Geburts- oder Adoptionszulage für arbeitslose
+Personen
+Anspruch auf die Geburts- oder Adoptionszulage haben die im Kanton
+wohnhaften Eltern mit Bezugsberechtigung auf Arbeitslosengeld, von denen
+keine der Personen das Anrecht auf eine Geburts- oder Adoptionszulage
+für das Kind geltend machen kann.
+1
 
 Art. 46 *
 
@@ -629,10 +661,10 @@ Art. 48 *
 
 Art. 49
 
-Anspruchsbedingungen
+Anspruchsbedingung für die Haushaltungszulage *
 
 Die Bestimmungen im Zusammenhang mit dem massgebenden Einkommen, mit dem Vermögen und mit den Abzügen entsprechen denjenigen, die
-im Bereich der Prämienverbilligungen der obligatorischen Krankenversicherung anwendbar sind. *
+im Bereich der Prämienverbilligungen der obligatorischen Krankenversicherung anwendbar sind. Für die Konkubinatspartner werden die massgebenden Einkommen, das Vermögen und die Abzüge kumuliert. *
 1
 
 Massgebend ist das familiäre Verhältnis am 31. Dezember des vorhergehenden Jahres, für welches die Haushaltungszulage geschuldet ist.
@@ -641,11 +673,36 @@ Massgebend ist das familiäre Verhältnis am 31. Dezember des vorhergehenden Jah
 Änderungen der familiären oder persönlichen Verhältnisse, welche im Verlaufe des Jahres eintreten, werden im folgenden Jahr berücksichtigt.
 3
 
-12
-
-836.100
 Der Anspruch auf die Haushaltungszulage besteht nur noch, wenn die Familie am 30. September im Wallis wohnhaft ist.
 4
+
+Art. 49a * Anspruchsbestimmung für die einmalige Hilfe für kranke oder
+verletzte Kinder
+Der Betrag der Hilfe kann zwischen 500 und 7'000 Franken variieren. Er
+entspricht dem tatsächlichen finanziellen Ungleichgewicht auf eine Dauer
+von drei Monaten.
+1
+
+Die in der Berechnung für die Hilfe berücksichtigen Kosten betreffen nicht
+direkt das kranke Kind. Es handelt sich insbesondere um:
+2
+
+a)
+b)
+
+Transportkosen;
+Kosten für auswertige Mahlzeiten;
+13
+
+836.100
+c)
+d)
+
+Unterkunftskosten;
+Kosten für Haushalthilfe oder Kinderhütedienst.
+
+Die Hilfe ist einmalig erneuerbar, wenn die Pflege oder die Krankenhausbehandlung eine Dauer von 3 Monaten übersteigt.
+3
 
 Art. 50
 
@@ -665,7 +722,7 @@ Auskünfte verlangen, welche für die Prüfung des Anspruchs auf die Haushaltung
 
 Art. 52
 
-Durchführung
+Durchführung für die Haushaltungszulage *
 
 Der Anspruch auf die Haushaltungszulage wird im Prinzip aufgrund der
 Steuerangaben automatisch ermittelt.
@@ -677,6 +734,12 @@ Der Anspruch der Alleinstehenden oder Ehepaare mit Kinderlasten, die ihren Subve
 Die im Kanton wohnhaften Alleinstehenden oder Ehepaare mit Kinderlasten, die keine Steuerangaben haben, müssen ein Gesuch bis zum 30. September des Jahres, für welches die Leistungen geltend gemacht werden,
 bei der zuständigen Fondsverwaltung einreichen.
 3
+
+Art. 52a * Durchführung für die einmalige Hilfe für kranke oder verletzte
+Kinder
+1
+
+Die Familien müssen bei der Fondsverwaltung ein Gesuch hinterlegen.
 
 Art. 53
 
@@ -690,9 +753,12 @@ Werden Leistungen aus dem Fonds abgelehnt, erhalten die Interessenten,
 die ein spezielles Gesuch eingereicht haben, eine Verfügung.
 2
 
+14
+
+836.100
 Art. 54
 
-Zahlung der Leistungen
+Zahlung der Haushaltungszulage *
 
 Sofern der Anspruch auf die Leistung festgesetzt werden konnte, wird die
 jährliche Haushaltungszulage im Dezember ausbezahlt. Sie wird nur auf ein
@@ -701,12 +767,9 @@ Zahlungskontos fehlen, werden die daraus entstehenden Kosten von der
 Zulage abgezogen.
 1
 
-13
-
-836.100
 Art. 55
 
-Beiträge zur Finanzierung
+Beiträge zur Finanzierung und Kostenentschädigung *
 
 Die Beiträge zur Finanzierung des Fonds werden aufgrund der Löhne und
 der Einkommen des vorangehenden Jahres berechnet. *
@@ -722,6 +785,15 @@ des laufenden Jahres bezahlt werden müssen. Im Bedarfsfall können Anzahlungen 
 
 Für Kassen, die sich weigern den Beitrag zu bezahlen, finden die Bestimmungen der Artikel 18 und 20 des Gesetzes Anwendung.
 4
+
+Die Kostenentschädigung der Familienausgleichskassen ist auf zwei Franken pro angeschlossenes Mitglied festgesetzt, jedoch mindestens auf 0.5
+Prozent der für einkassierten Beträge für den Beitrag an den Fonds. Ein
+Mindestbetrag von 500 Franken ist garantiert, unabhängig der Anzahl Mitglieder. *
+5
+
+6
+
+Die Entschädigungen werden von der Jahresrechnung abgezogen. *
 
 Art. 56
 1
@@ -742,6 +814,9 @@ die Buchhaltung führen und die Reserven des Fonds verwalten;
 den jährlichen Verwaltungsbericht zuhanden des Aufsichtsrats und
 des Staatsrates erstellen.
 
+15
+
+836.100
 Art. 57
 
 Verwaltungskosten
@@ -761,9 +836,6 @@ Das Revisionsorgan der Ausgleichskasse des Kantons Wallis kontrolliert
 die Verwaltung des Familienfonds. Es stellt den Kontrollbericht dem Aufsichtsrat und dem Staatsrat zu.
 1
 
-14
-
-836.100
 4 Ausgleichsfonds
 Art. 59
 
@@ -792,11 +864,15 @@ durch ihr Kontrollorgan bescheinigten Angaben vorlegen, welche für die Berechnu
 a)
 b)
 
-c)
+16
 
 den Betrag der ausbezahlten Familienzulagen, strikt nach dem AGFamZG;
 die Summe der AHV-beitragspflichtigen Löhne, beziehungsweise die
 Summe der AHV-beitragspflichtigen Erwerbseinkommen der Selbständigen;
+
+836.100
+c)
+
 die bei den Arbeitgebern einkassierten Beiträge.
 
 Der Ausgleichsfonds kann nötigenfalls Bescheinigungen einholen, welche
@@ -818,9 +894,6 @@ AHV-beitragspflichtigen Erwerbseinkommen der Selbständigen. *
 
 Der Beitrag für den Familienfonds ist nicht Bestandteil des Ausgleichs.
 
-15
-
-836.100
 Der durchschnittliche Finanzierungssatz entspricht dem Gesamtbetrag
 der gesetzlich durch alle Kassen ausbezahlten Familienzulagen, dividiert
 durch den Gesamtbetrag der AHV-Löhne, beziehungsweise durch den Gesamtbetrag der AHV-Erwerbseinkommen, plus maximal 0.01 Prozent für
@@ -843,6 +916,10 @@ durchschnittlicher Finanzierungssatz: 3.5%
 der Kasse A;
 => Beitrag der Kasse B: 80% x (3.5% - 3.2%) = 0.24% der AHV-Löhne der
 Kasse B.
+
+17
+
+836.100
 Art. 63
 
 Berechnungsmodalitäten
@@ -857,9 +934,6 @@ Im Allgemeinen sind die Beiträge in drei gleichen jährlichen Raten auf den
 Subventionen werden für den 30. April, 30. Juli und 30. November bezahlt.
 2
 
-16
-
-836.100
 Die Differenz zwischen den definitiven und den provisorischen Beträgen
 hat zur Folge, dass Ausgleichszinsen festgesetzt werden müssen. Die Zinsen werden auf der Grundlage des durchschnittlichen Finanzierungssatzes
 der zwölf vorangehenden Monate der Anpassung berechnet, basierend auf
@@ -890,6 +964,9 @@ Ausgleichsfonds kann Gegenstand einer Beschwerde beim Kantonsgericht
 sein.
 1
 
+18
+
+836.100
 Art. 66
 1
 
@@ -913,9 +990,7 @@ die Beiträge einkassieren und die Subventionen wieder den Kassen
 die Buchhaltung führen und die Reserve des Fonds verwalten;
 den jährlichen Verwaltungsbericht zuhanden des Aufsichtsrats und
 des Staatsrates erstellen.
-17
 
-836.100
 Art. 67
 
 Verwaltungskosten
@@ -947,6 +1022,9 @@ Der Kanton leistet an die Ausgleichskasse des Kantons Wallis vierteljährliche V
 aufgrund der von der Ausgleichskasse des Kantons Wallis erstellten Rechnung.
 1
 
+19
+
+836.100
 6 Verschiedene Bestimmungen
 Art. 70
 
@@ -967,9 +1045,6 @@ Einkommensgrenzen für die jährlich entrichtete Haushaltungszulage vor.
 Er ist für die Genehmigung der Konten der verschiedenen Fonds zuständig.
 4
 
-18
-
-836.100
 Er ist ein Vorschlags- und Beratungsorgan des Staatsrates im Bereich der
 Familienzulagen.
 5
@@ -977,6 +1052,10 @@ Familienzulagen.
 Das Sekretariat des Aufsichtrates ist der Ausgleichskasse des Kantons
 Wallis anvertraut.
 6
+
+Er entscheidet über die Einsprachen hinsichtlich der einmaligen Hilfe für
+kranke oder verletzte Kinder. *
+7
 
 7 Übergangs- und Schlussbestimmungen
 Art. 71
@@ -996,6 +1075,9 @@ Die durch das neue Recht vorgesehenen Fristen sind ab dem 1. Januar
 dem 1. Januar 2009.
 1
 
+20
+
+836.100
 Art. 73
 
 Schlussbestimmungen
@@ -1006,7 +1088,7 @@ Das Departement für Sozialwesen ist beauftragt, die Anwendung der vorliegenden 
 Die vorliegende Verordnung wird im Amtsblatt veröffentlicht um am 1. Januar 2009 in Kraft zu treten.
 2
 
-19
+21
 
 836.100
 
@@ -1030,8 +1112,24 @@ Beschluss
 10.01.2013
 10.01.2013
 10.10.2013
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
 
-20
+22
 
 Inkrafttreten
 01.01.2009
@@ -1052,6 +1150,22 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
@@ -1072,6 +1186,22 @@ Art. 61 Abs. 1
 Art. 62 Abs. 1
 Art. 62 Abs. 3
 Art. 28 Abs. 3
+Art. 36 Abs. 1
+Art. 36 Abs. 2
+Art. 45
+Art. 45 Abs. 1
+Art. 45a
+Art. 45b
+Art. 49
+Art. 49 Abs. 1
+Art. 49a
+Art. 52
+Art. 52a
+Art. 54
+Art. 55
+Art. 55 Abs. 5
+Art. 55 Abs. 6
+Art. 70 Abs. 7
 
 Änderung
 Erstfassung
@@ -1092,6 +1222,22 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+Titel geändert
+eingefügt
+Titel geändert
+Titel geändert
+eingefügt
+eingefügt
+eingefügt
 
 Quelle Publikation
 BO/Abl. 5/2009
@@ -1112,6 +1258,22 @@ BO/Abl. 3/2013
 BO/Abl. 3/2013
 BO/Abl. 3/2013
 BO/Abl. 3/2013
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
 
 836.100
 
@@ -1127,14 +1289,30 @@ Art. 28 Abs. 3
 Art. 29 Abs. 1
 Art. 29 Abs. 2
 Art. 29 Abs. 3
+Art. 36 Abs. 1
+Art. 36 Abs. 2
+Art. 45
+Art. 45 Abs. 1
+Art. 45a
+Art. 45b
 Art. 46
 Art. 47
 Art. 48
+Art. 49
 Art. 49 Abs. 1
+Art. 49 Abs. 1
+Art. 49a
+Art. 52
+Art. 52a
+Art. 54
+Art. 55
 Art. 55 Abs. 1
+Art. 55 Abs. 5
+Art. 55 Abs. 6
 Art. 61 Abs. 1
 Art. 62 Abs. 1
 Art. 62 Abs. 3
+Art. 70 Abs. 7
 
 Beschluss
 14.01.2009
@@ -1147,14 +1325,30 @@ Beschluss
 10.01.2013
 10.01.2013
 10.01.2013
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
 23.05.2012
 23.05.2012
 23.05.2012
+31.10.2018
 23.05.2012
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+31.10.2018
+10.01.2013
+31.10.2018
+31.10.2018
 10.01.2013
 10.01.2013
 10.01.2013
-10.01.2013
+31.10.2018
 
 Inkrafttreten
 01.01.2009
@@ -1167,14 +1361,30 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 08.06.2012
 08.06.2012
 08.06.2012
+01.01.2019
 08.06.2012
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2013
+01.01.2019
+01.01.2019
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
+01.01.2019
 
 Änderung
 Erstfassung
@@ -1187,14 +1397,30 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
+Titel geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+eingefügt
+Titel geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
-geändert
-geändert
+eingefügt
 
 Quelle Publikation
 BO/Abl. 5/2009
@@ -1207,13 +1433,29 @@ BO/Abl. 3/2013
 BO/Abl. 3/2013
 BO/Abl. 3/2013
 BO/Abl. 3/2013
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
 BO/Abl. 23/2012
 BO/Abl. 23/2012
 BO/Abl. 23/2012
+RO/AGS 2018-064
 BO/Abl. 23/2012
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+RO/AGS 2018-064
+BO/Abl. 3/2013
+RO/AGS 2018-064
+RO/AGS 2018-064
 BO/Abl. 3/2013
 BO/Abl. 3/2013
 BO/Abl. 3/2013
-BO/Abl. 3/2013
+RO/AGS 2018-064
 
-21
+23
