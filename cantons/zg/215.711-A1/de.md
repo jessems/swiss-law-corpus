@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "215.711-A1"
 title: "Verordnung über Geoinformation im Kanton Zug (Anhang 1: Kantonale Ergänzungen des Katalogs der Geobasisdaten des Bundesrecht, § 9 Abs. 1)"
 lang: "de"
-version: "2014-08-30"
-source: "https://www.lexfind.ch/tolv/118465/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/118470/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21504"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Verordnung
 (Anhang 1: Kantonale Ergänzungen des Katalogs der
 Geobasisdaten des Bundesrecht, § 9 Abs. 1)
 (Geoinformationsverordnung, GeoIV-ZG)
-Vom 18. Dezember 2012 (Stand 30. August 2014)
+Vom 18. Dezember 2012 (Stand 1. Januar 2019)
 
 Identifikator
 
@@ -32,64 +32,64 @@ Kanton
 
 7 BGS 215.313
 
-GVA
+AGG
 
 8 BGS 215.313
 
-GVA
+AGG
 
 14
 
-ARP
+ARV
 
 17
 
-ARP
+ARV
 
 23 BGS 432.1 §§ 1-3, § 12 Bst. a
 
-ARP
+ARV
 
 26 BGS 432.1 §§ 1-3, § 12 Bst. a, § 20 Abs. 2
 
-ARP
+ARV
 
 27 BGS 432.1 §§ 1-3, § 12 Bst. a, § 20 Abs. 2
 
-ARP
+ARV
 
 28 BGS 432.1 §§ 1-3, § 12 Bst. a, § 20 Abs. 2
 
-ARP
+ARV
 
 29 BGS 432.1 §§ 1-3, § 12 Bst. a, § 20 Abs. 2
 
-ARP
+ARV
 
 51 BGS 215.71 §§ 23-34
 BGS 215.711 §§ 34-53
 
-GVA
+AGG
 
 52 BGS 215.71 §§ 23-34
 BGS 215.711 §§ 34-53
 
-GVA
+AGG
 
 54 BGS 215.71 §§ 23-34
 BGS 215.711 §§ 34-53
 
-GVA
+AGG
 
 55 BGS 215.71 §§ 23-34
 BGS 215.711 §§ 34-53
 
-GVA
+AGG
 
 56 BGS 215.71 §§ 23-34
 BGS 215.711 §§ 34-53
 
-GVA
+AGG
 
 GS 31, 719
 
@@ -104,43 +104,43 @@ Gemeinde
 57 BGS 215.71 §§ 23-34
 BGS 215.711 §§ 34-53
 
-GVA
+AGG
 
 58 BGS 215.71 § 25
 BGS 215.711 § 36
 
-GVA
+AGG
 
 59 BGS 215.71 §§ 23-34
 BGS 215.711 §§ 34-53
 
-GVA
+AGG
 
 60 BGS 215.71 §§ 23-34
 BGS 215.711 §§ 34-53
 
-GVA
+AGG
 
 61 BGS 215.71 §§ 23-34
 BGS 215.711 §§ 34-53
 
-GVA
+AGG
 
 62 BGS 215.71 §§ 23-34
 BGS 215.711 §§ 34-53
 
-GVA
+AGG
 
 63 BGS 215.71 §§ 23-34
 BGS 215.711 §§ 34-53
 
-GVA
+AGG
 
 64 BGS 215.71 §§ 23-34
 BGS 215.711 §§ 34-53
 BGS 740.1 § 6 Abs. 2 Bst. c
 
-GVA
+AGG
 
 66 RRB vom 06.07.1993 Vollzug VTN
 
@@ -151,52 +151,52 @@ Gemeinden
 67A BGS 751.14 § 2 Abs. 1 Bst. c, Abs. 3, §§ 5, 7, 8,
 43, Anhang II
 
-ARP
+ARV
 
 67B BGS 751.14 §§ 5, 8, 43
 
-[ARP]
+[ARV]
 
 68 BGS 711.31 L 1.1
 
-ARP
+ARV
 
 69 BGS 721.11 §§ 2, 3, 5, 8
 BGS 711.3
 
-ARP
+ARV
 
 73A BGS 721.11 §§ 3, 5, 15
 
-ARP
+ARV
 
 73B BGS 721.11 §§ 7, 15-30
 
-[ARP]
+[ARV]
 
 Gemeinden
 
 74 BGS 721.11 § 17
 
-[ARP]
+[ARV]
 
 Gemeinden
 
 76A BGS 721.11 § 3 Abs. 1 Bst. d, § 35
 
-ARP
+ARV
 
 76B BGS 721.11 § 7 Abs. 2 Bst. e, §§ 17, 35
 
-[ARP]
+[ARV]
 
 79A BGS 751.14 § 1 Abs. 3, §§ 2, 5, 7, 43, Anhang III
 
-ARP
+ARV
 
 79B BGS 751.14 §§ 5, 8, 43
 
-[ARP]
+[ARV]
 
 81A BGS 731.1 §§ 1-3, 16
 
@@ -412,7 +412,7 @@ AFW
 
 187 BGS 432.1 §§ 1-3
 
-ARP
+ARV
 
 188 BGS 423.11 § 9, § 14 Abs. 1 Bst. i, § 19 Abs. 1
 
@@ -420,11 +420,11 @@ ADA
 
 189 BGS 432.1 §§ 1-3, § 12 Bst. a, § 20 Abs. 2
 
-ARP
+ARV
 
 190 BGS 731.1 § 13
 
-ARP
+ARV
 
 191 BGS 731.1 § 19
 
