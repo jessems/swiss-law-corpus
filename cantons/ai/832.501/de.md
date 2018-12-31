@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "832.501"
 title: "Standeskommissionsbeschluss über die Prämienverbilligung in der Krankenversicherung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/5299/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/5307/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1412"
 format: "pdf"
 ---
@@ -16,11 +16,11 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss über die
 Prämienverbilligung in der
 Krankenversicherung
-vom 2. April 1996 (Stand 1. Januar 2018)
+vom 2. April 1996 (Stand 1. Januar 2019)
 Die Standeskommission des Kantons Appenzell I. Rh.,
-gestützt auf das Bundesgesetz über die Krankenversicherung vom
-18. März 1994 (KVG) und die Verordnung zum Bundesgesetz über die
-Krankenversicherung vom 30. Oktober 1995 (VKVG) sowie den Landsgemeindebeschluss über die Prämienverbilligung zur Krankenpflegegrundversicherung vom 26. April 1998, *
+gestützt auf das Bundesgesetz über die Krankenversicherung vom 18. März
+1994 (KVG) und die Verordnung zum Bundesgesetz über die Krankenversicherung vom 30. Oktober 1995 (VKVG) sowie den Landsgemeindebeschluss über die Prämienverbilligung zur Krankenpflegegrundversicherung
+vom 26. April 1998, *
 beschliesst:
 
 l. Zweck und Organisation
@@ -28,7 +28,8 @@ Art. 1
 
 Zweck
 
-Durch die Verbilligung der Prämien soll den beitragsberechtigten Personen ein angemessener Versicherungsschutz zu finanziell tragbaren Bedingungen gewährleistet werden.
+Durch die Verbilligung der Prämien soll den beitragsberechtigten Personen
+ein angemessener Versicherungsschutz zu finanziell tragbaren Bedingungen gewährleistet werden.
 1
 
 Art. 2 *
@@ -60,7 +61,8 @@ Ehegatten haben einen Gesamtanspruch auf Prämienverbilligung. Gleiches gilt fü
 2
 
 Junge Erwachsene zwischen 18 und 25 Jahren haben zusammen mit den
-Eltern oder einem Elternteil einen Gesamtanspruch auf Prämienverbilligung, wenn *
+Eltern oder einem Elternteil einen Gesamtanspruch auf Prämienverbilligung,
+wenn *
 3
 
 a)
@@ -71,20 +73,20 @@ d)
 sie bei den Eltern oder einem Elternteil wohnen,
 sie ledig sind,
 sie keine Kinder haben, für deren Unterhalt sie aufkommen und
-ihr massgebendes Gesamteinkommen im Vorjahr zum Anspruchsjahr den Grenzwert von Fr. 12'000.-- nicht übersteigt.
+ihr massgebendes Gesamteinkommen im Vorjahr zum Anspruchsjahr
+den Grenzwert von Fr. 12'000.-- nicht übersteigt.
 
 Bezüglich der familiären und wirtschaftlichen Verhältnisse und des Wohnsitzes gilt als Stichtag der 1. Januar des Jahres, für welches die Prämienverbilligung beansprucht wird.
 4
 
-Der Gesamtanspruch auf Prämienverbilligung wird im Verhältnis der
-Richtprämien auf die berechtigten Personen aufgeteilt.
+Der Gesamtanspruch auf Prämienverbilligung wird im Verhältnis der Richtprämien auf die berechtigten Personen aufgeteilt.
 5
 
 Art. 3a *
 
 Eingetragene Partnerschaft
 
-Die Stellung eingetragener Partner 1) im Sinne des Bundesgesetzes über
+Die Stellung eingetragener Partner1) im Sinne des Bundesgesetzes über
 die eingetragene Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni
 2004 (Partnerschaftsgesetz; PartG) entspricht in diesem Beschluss derjenigen von Ehegatten.
 1
@@ -105,17 +107,16 @@ Anrechenbare Prämien
 Anrechenbar für die Ermittlung des Anspruchs auf Prämienverbilligungsbeiträge sind die für das entsprechende Kalenderjahr festgelegten Richtprämien.
 1
 
-Die Standeskommission legt die Richtprämien jährlich fest. Dabei orientiert sie sich an den Prämien für die obligatorische Krankenpflegeversicherung. *
+Die Standeskommission legt die Richtprämien jährlich fest. Dabei orientiert
+sie sich an den Prämien für die obligatorische Krankenpflegeversicherung. *
 2
 
 Art. 5 *
 
 Berechnung im Allgemeinen
 
-Die anrechenbaren Prämien werden verbilligt, soweit sie den von der
-Standeskommission im Anhang jährlich festzulegenden Prozentsatz der
-Summe übersteigen, die sich aus dem massgebenden Gesamteinkommen
-ergibt.
+Die anrechenbaren Prämien werden verbilligt, soweit sie den von der Standeskommission im Anhang jährlich festzulegenden Prozentsatz der Summe
+übersteigen, die sich aus dem massgebenden Gesamteinkommen ergibt.
 1
 
 Die Prämienverbilligung wird höchstens in der Höhe der effektiven Prämienlast gewährt. *
@@ -140,7 +141,8 @@ f)
 
 das steuerpflichtige Gesamteinkommen;
 10% des steuerpflichtigen Gesamtvermögens;
-Unterhalts- und Verwaltungskosten für Grundstücke des Privatvermögens, soweit sie den Pauschalabzug von 20% der entsprechenden Erträge übersteigen;
+Unterhalts- und Verwaltungskosten für Grundstücke des Privatvermögens, soweit sie den Pauschalabzug von 20% der entsprechenden
+Erträge übersteigen;
 Beiträge an anerkannte Formen der gebundenen Selbstvorsorge
 (Säule 3a);
 Einkaufsbeiträge an Einrichtungen der beruflichen Vorsorge;
@@ -157,21 +159,20 @@ Gesamteinkommen zusammengezählt. *
 
 Kanton Appenzell Innerrhoden
 
-Die individuelle Prämienverbilligung für Kinder und junge Erwachsene wird
-auf die Hälfte der Richtprämien angehoben, sofern das massgebende Gesamteinkommen folgende Grenze nicht übersteigt: *
+Die individuelle Prämienverbilligung wird für Kinder auf 80% und für junge
+Erwachsene in Ausbildung auf 50% der Richtprämien angehoben, sofern
+das massgebende Gesamteinkommen Fr. 67'000.-- nicht übersteigt. *
 5
 
-a)
-b)
-c)
-d)
+a) *
+b) *
+c) *
+d) *
 
-bei Personen, die einen Alleinanspruch haben
-bei Personen, die zu zweit einen Gesamtanspruch haben
-bei Personen, die zu dritt einen Gesamtanspruch haben
-bei Personen, die mindestens zu viert einen Gesamtanspruch haben
-
-Fr. 25'000.-Fr. 40'000.-Fr. 50'000.-Fr. 60'000.--
+…
+…
+…
+…
 
 Die Prämienverbilligung wird ab einem Anspruch oder Gesamtanspruch
 von Fr. 100.-- pro Jahr ausgerichtet. *
@@ -189,16 +190,21 @@ auch des Vorvorjahres zum Anspruchsjahr über Fr. 12'000.--, wird die Prämienve
 Vorvorjahres berechnet.
 2
 
-Liegt das massgebende Gesamteinkommen des Vorjahres, nicht aber jenes des Vorvorjahres über Fr. 12'000.--, wird die Prämienverbilligung auf
-der Grundlage der rechtskräftigen definitiven Steuerveranlagung des Vorjahres berechnet.
+Liegt das massgebende Gesamteinkommen des Vorjahres, nicht aber jenes des Vorvorjahres über Fr. 12'000.--, wird die Prämienverbilligung auf der
+Grundlage der rechtskräftigen definitiven Steuerveranlagung des Vorjahres
+berechnet.
 3
 
 Für die Berechnung des Gesamtanspruchs nach Art. 3 Abs. 3 wird die
 rechtskräftige definitive Steuerveranlagung des jungen Erwachsenen des
-Vorjahres zum Anspruchsjahr berücksichtigt. Dementsprechend wird ein
-allfälliger Gesamtanspruch für alle im Haushalt lebenden Personen erst
-nach Vorliegen der rechtskräftigen definitiven Steuerveranlagung des jungen Erwachsenen für das Vorjahr geprüft.
+Vorjahres zum Anspruchsjahr berücksichtigt. Dementsprechend wird ein allfälliger Gesamtanspruch für alle im Haushalt lebenden Personen erst nach
+Vorliegen der rechtskräftigen definitiven Steuerveranlagung des jungen Erwachsenen für das Vorjahr geprüft.
 4
+
+Eine erhöhte Prämienverbilligung nach Art. 5 Abs. 5 kann nur geleistet werden, wenn der junge Erwachsene bis zum 31. März des Anspruchsjahres
+nachgewiesen hat, dass er im Vorjahr zumindest mehrheitlich in Ausbildung
+war. Die zuständige Amtsstelle informiert die jungen Erwachsenen vorgängig über diese Obliegenheit. *
+5
 
 4
 
@@ -211,8 +217,7 @@ Sonderfälle
 
 Für die Berechnung des Anspruchs von Personen, die an der Quelle besteuert werden, ist das der Quellensteuer zugrundeliegende auf ein Jahr
 umgerechnete Einkommen massgebend. Bei quellenbesteuerten Personen
-mit einem ergänzend ordentlichen oder nachträglich ordentlichen Steuerverfahren gelten zusätzlich die Einkommens- und Vermögensverhältnisse
-gemäss entsprechender Steuerveranlagung.
+mit einem ergänzend ordentlichen oder nachträglich ordentlichen Steuerverfahren gelten zusätzlich die Einkommens- und Vermögensverhältnisse gemäss entsprechender Steuerveranlagung.
 1
 
 Bezüger von Ergänzungsleistungen zu einer AHV- oder IV-Rente erhalten
@@ -221,8 +226,8 @@ Richtprämie. Die Ausgleichskasse meldet der zuständigen Amtsstelle monatlich d
 Bezüger von Sozialhilfeleistungen.
 2
 
-Neuzuzüger aus dem Ausland, die nicht während des ganzen Kalenderjahres, für das die Prämienverbilligung bestimmt ist, der Versicherungspflicht für die Krankenpflegeversicherung unterliegen, haben Anrecht auf
-den Pro-Rata-Anteil des Prämienverbilligungsbeitrages.
+Neuzuzüger aus dem Ausland, die nicht während des ganzen Kalenderjahres, für das die Prämienverbilligung bestimmt ist, der Versicherungspflicht
+für die Krankenpflegeversicherung unterliegen, haben Anrecht auf den ProRata-Anteil des Prämienverbilligungsbeitrages.
 3
 
 4
@@ -237,7 +242,8 @@ d)
 Angehörige eines nicht in Art. 65a KVG aufgeführten Staates, deren
 Aufenthaltsbewilligung weniger als 12 Monate gültig ist;
 Personen, die ihren Mitwirkungspflichten der Steuergesetzgebung
-nicht nachgekommen sind und aus diesem Grund die wirtschaftlichen Verhältnisse nicht bekannt sind;
+nicht nachgekommen sind und aus diesem Grund die wirtschaftlichen
+Verhältnisse nicht bekannt sind;
 Personen, bei welchen Familienmitglieder oder Dritte vollständig für
 den Lebensunterhalt aufkommen. Ausgenommen bleiben Personen
 gemäss Art. 6 Abs. 2;
@@ -245,9 +251,7 @@ Asylsuchende und vorläufig aufgenommene Personen ohne Flüchtlingsstatus, solan
 Unterkunft wohnen.
 
 Bei Personen mit einer Änderung des Zivilstandes im Vorjahr und bei Erwachsenen, deren massgebendes Gesamteinkommen im Vorvorjahr des
-Anspruchsjahres unter Fr. 12'000.-- lag, wird für die Ermittlung des
-massgebenden Gesamteinkommens auf die rechtskräftige definitive Steuerveranlagung für das Vorjahr gewartet und der Anspruch auf dieser
-Grundlage berechnet.
+Anspruchsjahres unter Fr. 12'000.-- lag, wird für die Ermittlung des massgebenden Gesamteinkommens auf die rechtskräftige definitive Steuerveranlagung für das Vorjahr gewartet und der Anspruch auf dieser Grundlage berechnet.
 5
 
 5
@@ -259,7 +263,8 @@ Kanton Appenzell Innerrhoden
 Personen nach Art. 65a KVG *
 
 Für anspruchsberechtigte Personen mit Wohnsitz in einem Staat gemäss
-Art. 65a KVG wird das in der Schweiz erzielte quellenbesteuerte Einkom men für die Berechnung beigezogen. *
+Art. 65a KVG wird das in der Schweiz erzielte quellenbesteuerte Einkommen
+für die Berechnung beigezogen. *
 1
 
 2
@@ -290,15 +295,15 @@ Personen, die Anspruch auf Prämienverbilligung erheben, ihre gesetzlichen oder 
 Soweit erforderlich, haben sie Behörden und Institutionen zur Auskunftserteilung zu ermächtigen.
 1
 
-Die Verwaltungs- und Rechtspflegeorgane des Kantons und der Gemeinwesen, die Versicherer sowie Stellen oder Personen, die anspruchsberechtigte Personen unterstützen, haben den zuständigen Organen die erforder lichen Auskünfte kostenlos zu erteilen und die nötigen Unterlagen einzureichen.
+Die Verwaltungs- und Rechtspflegeorgane des Kantons und der Gemeinwesen, die Versicherer sowie Stellen oder Personen, die anspruchsberechtigte Personen unterstützen, haben den zuständigen Organen die erforderlichen Auskünfte kostenlos zu erteilen und die nötigen Unterlagen einzureichen.
 2
 
-Die Versicherer haben ihren Versicherten im Kanton Appenzell I.Rh. die
-für die Prämienverbilligung erforderlichen Ausweise über die Prämien der
-gesetzlichen Krankenpflege-Grundversicherung kostenlos zuzustellen.
+Die Versicherer haben ihren Versicherten im Kanton Appenzell I.Rh. die für
+die Prämienverbilligung erforderlichen Ausweise über die Prämien der gesetzlichen Krankenpflege-Grundversicherung kostenlos zuzustellen.
 3
 
-Die Vollzugsstelle kann mit den Versicherern sämtliche für die Aufgabenerfüllung notwendigen Daten austauschen. Insbesondere ist die Durchführung zusätzlicher Meldeprozesse erlaubt. *
+Die Vollzugsstelle kann mit den Versicherern sämtliche für die Aufgabenerfüllung notwendigen Daten austauschen. Insbesondere ist die Durchführung
+zusätzlicher Meldeprozesse erlaubt. *
 4
 
 6
@@ -324,7 +329,8 @@ beschwerdefähige Verfügung zu, in welcher die Höhe des Prämienverbilligungsb
 1
 
 Anspruchsberechtigte, welche freiwillig auf den Prämienverbilligungsbeitrag ganz oder teilweise verzichten wollen, können dies der zuständigen
-Amtsstelle innert der gesetzten Beschwerdefrist ohne Begründung schriftlich mitteilen.
+Amtsstelle innert der gesetzten Beschwerdefrist ohne Begründung schriftlich
+mitteilen.
 2
 
 Versicherte, die keine Verfügung erhalten haben und Anspruch auf Prämienverbilligung erheben, können den Erlass einer solchen bei der zuständigen Amtsstelle verlangen. Entsprechende Anträge sind schriftlich einzureichen und zu begründen.
@@ -335,8 +341,8 @@ Art. 11 *
 Auszahlung und Gutschrift
 
 Die rechtskräftig zugesprochenen Prämienverbilligungsbeiträge werden
-den Versicherern gemäss Art. 65 KVG ausbezahlt und den Berechtigten
-von den Versicherern gutgeschrieben.
+den Versicherern gemäss Art. 65 KVG ausbezahlt und den Berechtigten von
+den Versicherern gutgeschrieben.
 1
 
 Art. 11a * Provisorische Verfügung
@@ -374,7 +380,8 @@ Art. 14 *
 
 Ergänzendes Recht
 
-Soweit dieser Beschluss keine Regelung enthält, finden die Bestimmungen des ATSG als ergänzendes Recht sinngemäss Anwendung.
+Soweit dieser Beschluss keine Regelung enthält, finden die Bestimmungen
+des ATSG als ergänzendes Recht sinngemäss Anwendung.
 1
 
 IV. Rechtspflege
@@ -382,8 +389,33 @@ Art. 15 *
 
 …
 
+Art. 15a * Einsprache
+Gegen Verfügungen über Prämienverbilligungen kann innert 30 Tagen
+nach der Eröffnung beim Gesundheits- und Sozialdepartement schriftlich Einsprache geführt werden.
+1
+
+Die Einsprache ist zu begründen, und allfällige Beweismittel sind beizulegen oder, sofern dies nicht möglich ist, zu nennen.
+2
+
+Gegen Einspracheentscheide kann bei der Standeskommission Rekurs geführt werden.
+3
+
 V. Schlussbestimmung
+Art. 15b * Übergangsbestimmung
+Die Frist für den Ausbildungsnachweis gemäss Art. 5a Abs. 5 läuft im Jahr
+2019 am 30. Juni ab.
+1
+
+2
+
+8
+
+Dieser Artikel gilt per 31. Dezember 2019 als aufgehoben.
+
+Kanton Appenzell Innerrhoden
 Art. 16 *
+
+832.501
 
 Inkrafttreten
 
@@ -395,34 +427,27 @@ A1. Anhang
 Art. A1-1 *
 1
 
-Für die Ermittlung des Prämienverbilligungsanspruchs im Jahre 2018 gilt:
+Für die Ermittlung des Prämienverbilligungsanspruchs im Jahre 2019 gilt: *
 
-1.
+1. *
 
-8
-
-Die Richtprämien betragen für das Jahr 2018:
-a)
-für Kinder (Jahrgang 2000 und jünger): Fr. 798.-b)
-für junge Erwachsene (Jahrgang 1993 bis 1999): Fr. 3'447.-c)
-für Erwachsene (Jahrgang 1992 und älter): Fr. 3'622.--
-
-Kanton Appenzell Innerrhoden
 2.
 
-832.501
-
-Der eigene Prämienanteil der Versicherten (Selbstbehalt) wird wie
+Die Richtprämien betragen für das Jahr 2019:
+a) *
+für Kinder (Jahrgang 2001 und jünger) Fr. 798.-b) *
+für junge Erwachsene (Jahrgang 1994 bis 2000) Fr. 2'626.-c) *
+für Erwachsene (Jahrgang 1993 und älter) Fr. 3'501.-Der eigene Prämienanteil der Versicherten (Selbstbehalt) wird wie
 folgt festgelegt:
-a)
-9% bei einem massgebenden Gesamteinkommen unter
+a) *
+8% bei einem massgebenden Gesamteinkommen unter
 Fr. 40'000.--;
-b)
-14% bei einem massgebenden Gesamteinkommen von
+b) *
+13% bei einem massgebenden Gesamteinkommen von
 Fr. 80'000.-- und darüber;
-c)
+c) *
 dazwischen steigt der Selbstbehalt schrittweise um 0.125%
-pro Fr. 1'000.-- von 9% auf 14%.
+pro Fr. 1'000.-- von 8% auf 13%.
 
 9
 
@@ -1292,7 +1317,196 @@ geändert
 
 -
 
+04.12.2018
+
+01.01.2019
+
+Art. 5 Abs. 5
+
+geändert
+
+--
+
+04.12.2018
+
+01.01.2019
+
+Art. 15a
+
+eingefügt
+
+--
+
+04.12.2018
+
+01.01.2019
+
+Art. A1-1 Abs. 1
+
+geändert
+
+--
+
+04.12.2018
+
+01.01.2019
+
+Art. A1-1 Abs. 1, 1. geändert
+
+--
+
+04.12.2018
+
+01.01.2019
+
+Art. A1-1 Abs. 1,
+1., a)
+
+geändert
+
+--
+
+04.12.2018
+
+01.01.2019
+
+Art. A1-1 Abs. 1,
+1., b)
+
+geändert
+
+--
+
+04.12.2018
+
+01.01.2019
+
+Art. A1-1 Abs. 1,
+1., c)
+
+geändert
+
+--
+
+04.12.2018
+
+01.01.2019
+
+Art. A1-1 Abs. 1,
+2., a)
+
+geändert
+
+--
+
+04.12.2018
+
+01.01.2019
+
+Art. A1-1 Abs. 1,
+2., b)
+
+geändert
+
+--
+
+04.12.2018
+
+01.01.2019
+
+Art. A1-1 Abs. 1,
+2., c)
+
+geändert
+
+--
+
+16.04.2019
+
+01.01.2019
+
+Art. 5 Abs. 5
+
+geändert
+
+2019-4
+
+16.04.2019
+
+01.01.2019
+
+Art. 5 Abs. 5, a)
+
+aufgehoben
+
+2019-4
+
+16.04.2019
+
+01.01.2019
+
+Art. 5 Abs. 5, b)
+
+aufgehoben
+
+2019-4
+
 12
+
+832.501
+
+Kanton Appenzell Innerrhoden
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+16.04.2019
+
+01.01.2019
+
+Art. 5 Abs. 5, c)
+
+aufgehoben
+
+2019-4
+
+16.04.2019
+
+01.01.2019
+
+Art. 5 Abs. 5, d)
+
+aufgehoben
+
+2019-4
+
+16.04.2019
+
+01.01.2019
+
+Art. 5a Abs. 5
+
+eingefügt
+
+2019-4
+
+16.04.2019
+
+01.01.2019
+
+Art. 15b
+
+eingefügt
+
+2019-4
+
+13
 
 832.501
 
@@ -1579,6 +1793,81 @@ geändert
 
 -
 
+Art. 5 Abs. 5
+
+04.12.2018
+
+01.01.2019
+
+geändert
+
+--
+
+Art. 5 Abs. 5
+
+16.04.2019
+
+01.01.2019
+
+geändert
+
+2019-4
+
+Art. 5 Abs. 5, a)
+
+16.04.2019
+
+01.01.2019
+
+aufgehoben
+
+2019-4
+
+Art. 5 Abs. 5, b)
+
+16.04.2019
+
+01.01.2019
+
+aufgehoben
+
+2019-4
+
+14
+
+832.501
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Art. 5 Abs. 5, c)
+
+16.04.2019
+
+01.01.2019
+
+aufgehoben
+
+2019-4
+
+Art. 5 Abs. 5, d)
+
+16.04.2019
+
+01.01.2019
+
+aufgehoben
+
+2019-4
+
 Art. 5 Abs. 6
 
 01.12.2015
@@ -1599,6 +1888,16 @@ eingefügt
 
 -
 
+Art. 5a Abs. 5
+
+16.04.2019
+
+01.01.2019
+
+eingefügt
+
+2019-4
+
 Art. 6
 
 18.02.1997
@@ -1618,22 +1917,6 @@ Art. 6
 geändert
 
 -
-
-13
-
-832.501
-
-Kanton Appenzell Innerrhoden
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 6
 
@@ -1885,6 +2168,42 @@ aufgehoben
 
 -
 
+Art. 15a
+
+04.12.2018
+
+01.01.2019
+
+eingefügt
+
+--
+
+Art. 15b
+
+16.04.2019
+
+01.01.2019
+
+eingefügt
+
+2019-4
+
+15
+
+832.501
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 16
 
 30.08.2005
@@ -1974,21 +2293,6 @@ Art. A1-1
 geändert
 
 -
-
-14
-
-832.501
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. A1-1
 
@@ -2160,4 +2464,103 @@ geändert
 
 -
 
-15
+Art. A1-1 Abs. 1
+
+04.12.2018
+
+01.01.2019
+
+geändert
+
+--
+
+Art. A1-1 Abs. 1, 1. 04.12.2018
+
+01.01.2019
+
+geändert
+
+--
+
+Art. A1-1 Abs. 1,
+1., a)
+
+04.12.2018
+
+01.01.2019
+
+geändert
+
+--
+
+Art. A1-1 Abs. 1,
+1., b)
+
+04.12.2018
+
+01.01.2019
+
+geändert
+
+--
+
+Art. A1-1 Abs. 1,
+1., c)
+
+04.12.2018
+
+01.01.2019
+
+geändert
+
+--
+
+16
+
+832.501
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Art. A1-1 Abs. 1,
+2., a)
+
+04.12.2018
+
+01.01.2019
+
+geändert
+
+--
+
+Art. A1-1 Abs. 1,
+2., b)
+
+04.12.2018
+
+01.01.2019
+
+geändert
+
+--
+
+Art. A1-1 Abs. 1,
+2., c)
+
+04.12.2018
+
+01.01.2019
+
+geändert
+
+--
+
+17
