@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/273"
 title: "Verordnung vom 30. April 2014 über die Banken und Sparkassen (Bankenverordnung, BankV)"
 short: "BankV"
 lang: "de"
-version: "2017-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/273/20170801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-273-20170801-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/273/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-273-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,75 +16,49 @@ Verordnung
 952.02
 
 (Bankenverordnung, BankV)
-vom 30. April 2014 (Stand am 1. August 2017)
+vom 30. April 2014 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bankengesetz vom 8. November 19341 (BankG),
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
-Art. 1
+Art. 12
 
 Gegenstand
-(Art. 56 BankG)
 
 Diese Verordnung regelt namentlich:
 a.
 
-die Voraussetzungen für die Bewilligung zum Geschäftsbetrieb einer Bank;
+für Banken und für Personen nach Artikel 1b BankG:
+1. die Voraussetzungen für die Bewilligung zum Geschäftsbetrieb,
+2. die Anforderungen an die Organisation,
+3. die Vorgaben an die Rechnungslegung;
 
 b.
 
-die Anforderungen an die Organisation einer Bank;
+für Banken:
+1. die Einlagensicherung,
+2. die Übertragung und die Liquidation nachrichtenloser Vermögenswerte;
 
 c.
 
-die Vorgaben an die Rechnungslegung;
-
-d.
-
-die Einlagensicherung;
-
-e.
-
-die Übertragung und die Liquidation nachrichtenloser Vermögenswerte;
-
-f.
-
-die Notfallplanung systemrelevanter Banken und die Verbesserung von deren Sanier- und Liquidierbarkeit.
+für systemrelevante Banken: die Notfallplanung und die Verbesserung ihrer
+Sanier- und Liquidierbarkeit.
 
 Art. 2
 
 Banken
 (Art. 1 Abs. 1 BankG)
 
-1 Als Banken gelten Unternehmen, die hauptsächlich im Finanzbereich tätig sind
+1 …3
+2 Die
 
-und insbesondere:
-a.
-
-gewerbsmässig Publikumseinlagen entgegennehmen oder sich öffentlich dafür empfehlen; oder
-
-b.
-
-sich in erheblichem Umfang bei mehreren nicht massgebend an ihnen beteiligten Banken refinanzieren, um damit auf eigene Rechnung eine unbestimmte Zahl von Personen oder Unternehmen, mit denen sie keine wirtschaftliche Einheit bilden, auf irgendeine Art zu finanzieren.
-
-2 Sie werden von der Eidgenössischen Finanzmarktaufsicht (FINMA) anhand fol-
-
-gender Kriterien in die Kategorien nach Anhang 3 eingeteilt:
+Banken werden von der Eidgenössischen Finanzmarktaufsicht (FINMA)
+anhand folgender Kriterien in die Kategorien nach Anhang 3 eingeteilt:4
 a.
 
 Bilanzsumme;
-
-AS 2014 1269
-1
-SR 952.0
-
-1
-
-952.02
-
-Banken und Sparkassen
 
 b.
 
@@ -94,11 +68,29 @@ c.
 
 privilegierte Einlagen;
 
+AS 2014 1269
+1
+SR 952.0
+2
+Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 5229).
+3
+Aufgehoben durch Ziff. I der V vom 30. Nov. 2018, mit Wirkung seit 1. Jan. 2019
+(AS 2018 5229).
+4
+Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 5229).
+
+1
+
+952.02
 d.
 
-Mindesteigenmittel.2
+Banken und Sparkassen
 
-3 Eine Bank wird in die Kategorie eingeteilt, in der sie mindestens drei dieser Kriterien erfüllt.3
+Mindesteigenmittel.5
+
+3 Eine Bank wird in die Kategorie eingeteilt, in der sie mindestens drei dieser Kriterien erfüllt.6
 
 Art. 3
 
@@ -106,9 +98,10 @@ Nichtbanken
 (Art. 1 Abs. 2 BankG)
 
 Körperschaften und Anstalten des öffentlichen Rechts sowie Kassen, für die eine
-solche Körperschaft oder Anstalt vollumfänglich haftet, gelten nicht als Banken,
-auch wenn sie gewerbsmässig Publikumseinlagen entgegennehmen.
-Art. 3a4
+solche Körperschaft oder Anstalt vollumfänglich haftet, gelten nicht als Banken oder
+Personen nach Artikel 1b BankG7, auch wenn sie gewerbsmässig Publikumseinlagen
+entgegennehmen.
+Art. 3a8
 
 Wesentliche Gruppengesellschaften
 (Art. 2bis BankG)
@@ -128,21 +121,24 @@ a.
 
 Finanzdienstleistungen erbringt oder vermittelt, insbesondere für sich selbst
 oder für Dritte das Einlagen- oder Kreditgeschäft, den Effektenhandel, das
-Kapitalanlagegeschäft oder die Vermögensverwaltung betreibt; oder
+Kapitalanlagegeschäft oder die Vermögensverwaltung betreibt;
 
 b.
 
-qualifizierte Beteiligungen überwiegend an im Finanzbereich tätigen Unternehmen hält (Holdinggesellschaft).
+qualifizierte Beteiligungen überwiegend an im Finanzbereich tätigen Unternehmen hält (Holdinggesellschaft); oder
 
+c.9 eine wesentliche Gruppengesellschaft nach Artikel 3a ist.
 2 Die
 
 Tätigkeit der Versicherungsunternehmen (Versicherungsbereich) wird der
-Tätigkeit im Finanzbereich gleichgestellt, sofern diese Verordnung oder die Eigenmittelverordnung vom 1. Juni 20125 (ERV) für diese Unternehmen keine abweichenden Regelungen vorsieht.
+Tätigkeit im Finanzbereich gleichgestellt, sofern diese Verordnung oder die Eigenmittelverordnung vom 1. Juni 201210 (ERV) für diese Unternehmen keine abweichenden Regelungen vorsieht.
 
-2
-3
-4
 5
+6
+7
+8
+9
+10
 
 2
 
@@ -150,8 +146,12 @@ Eingefügt durch Beilage Ziff. 1 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2
 (AS 2016 1725).
 Eingefügt durch Beilage Ziff. 1 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
 (AS 2016 1725).
+Ausdruck gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 5229). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 Fassung gemäss Anhang 1 Ziff. 11 der Finanzmarktinfrastrukturverordnung vom
 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
+Eingefügt durch Ziff. III der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 5241).
 SR 952.03
 
 Bankenverordnung
@@ -208,17 +208,18 @@ b.
 
 Anleihensobligationen und andere vereinheitlichte und massenweise ausgegebene Schuldverschreibungen oder nicht verurkundete Rechte mit gleicher
 Funktion (Wertrechte), wenn die Gläubigerinnen und Gläubiger in einem
-dem Artikel 1156 des Obligationenrechts6 (OR) entsprechenden Umfang informiert werden;
+dem Artikel 1156 des Obligationenrechts11 (OR) entsprechenden Umfang
+informiert werden;
 
-c.7 Habensaldi auf Kundenkonti von Effekten- oder Edelmetallhändlern, Vermögensverwaltern oder ähnlichen Unternehmen, die einzig der Abwicklung
+c.12 Habensaldi auf Kundenkonti von Effekten- oder Edelmetallhändlern, Vermögensverwaltern oder ähnlichen Unternehmen, die einzig der Abwicklung
 von Kundengeschäften dienen, wenn:
 1. dafür kein Zins bezahlt wird, und
 2. sofern es sich nicht um Kundenkonti von Effektenhändlern handelt: die
 Abwicklung innert 60 Tagen erfolgt;
 d.
 
-6
-7
+11
+12
 
 Gelder, deren Entgegennahme in einem untrennbaren Zusammenhang mit
 einem Lebensversicherungsvertrag, der beruflichen Vorsorge oder anderen
@@ -234,7 +235,7 @@ Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017
 
 Banken und Sparkassen
 
-25. Juni 19828 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge steht;
+25. Juni 198213 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge steht;
 e.
 
 Gelder, die in geringem Umfang einem Zahlungsmittel oder Zahlungssystem
@@ -244,7 +245,7 @@ f.
 
 Gelder, deren Rückzahlung und Verzinsung durch eine Bank garantiert werden (Ausfallgarantie).
 
-Art. 69
+Art. 614
 
 Gewerbsmässigkeit
 
@@ -289,8 +290,8 @@ Werbung
 Wem es untersagt ist, gewerbsmässig Publikumseinlagen entgegenzunehmen, der
 darf auf keine Art und Weise dafür Werbung treiben.
 
-8
-9
+13
+14
 
 4
 
@@ -300,29 +301,87 @@ Fassung gemäss Ziff. I der V vom 5. Juli 2017, in Kraft seit 1. Aug. 2017
 
 Bankenverordnung
 
+Art. 7a15
+
 952.02
+
+Informationspflicht der Personen nach Artikel 1b BankG
+(Art. 1b BankG)
+
+1 Personen nach Artikel 1b BankG informieren ihre Kundinnen und Kunden schrift-
+
+lich oder in einer anderen Form, die den Nachweis der Information durch Text
+ermöglicht:
+a.
+
+über die mit ihrem Geschäftsmodell, ihren Dienstleistungen und den verwendeten Technologien verbundenen Risiken;
+
+b.
+
+darüber, dass für die Publikumseinlagen keine Einlagensicherung nach dem
+dreizehnten Abschnitt des BankG besteht.
+
+2 Die Kundinnen und Kunden sind so zu informieren, dass ihnen vor Vertragsschluss
+
+genügend Zeit bleibt, um die Informationen mit Blick auf den Vertragsschluss zu
+verstehen.
+3 Die Information über die Risiken nach Absatz 1 Buchstabe a sowie über die nicht
+
+bestehende Einlagensicherung nach Absatz 1 Buchstabe b darf nicht nur in den
+Allgemeinen Geschäftsbestimmungen enthalten sein.
+4 Werden die Informationen elektronisch zur Verfügung gestellt, so haben die Per-
+
+sonen nach Artikel 1b BankG dafür zu sorgen, dass sie jederzeit abgefragt, heruntergeladen und auf einem dauerhaften Datenträger erfasst werden können.
+5 Als dauerhafter Datenträger gilt Papier und jedes andere Medium, das die Speiche-
+
+rung und unveränderte Wiedergabe einer Information ermöglicht.
 
 2. Kapitel: Bewilligungen
 1. Abschnitt:
-Angaben zu Personen und Beteiligten im Bewilligungsgesuch
+Angaben zu Personen und Beteiligten im Bewilligungsgesuch und
+Änderung von Tatsachen16
 Art. 8
-(Art. 3 Abs. 2 Bst. c und cbis, Abs. 5 und 6 BankG)
-1 Das Gesuch um Bewilligung für eine neue Bank muss zu den mit der Verwaltung
 
-und Geschäftsführung betrauten Personen nach Artikel 3 Absatz 2 Buchstabe c
-BankG sowie zu den Inhaberinnen und Inhabern einer qualifizierten Beteiligung
-nach Artikel 3 Absatz 2 Buchstabe cbis BankG insbesondere folgende Angaben und
-Unterlagen enthalten:
+Angaben zu Personen und Beteiligten
+(Art. 1b und 3 Abs. 2 Bst. c und cbis, Abs. 5 und 6 BankG)17
+
+1 Das Gesuch um Bewilligung für eine neue Bank oder Person nach Artikel 1b
+
+BankG muss zu den mit der Verwaltung und Geschäftsführung betrauten Personen
+nach Artikel 3 Absatz 2 Buchstabe c BankG sowie zu den Inhaberinnen und Inhabern einer qualifizierten Beteiligung nach Artikel 3 Absatz 2 Buchstabe cbis BankG
+insbesondere folgende Angaben und Unterlagen enthalten:
 a.
 
-zu natürlichen Personen:
-1. Angaben über Nationalität, Wohnsitz, qualifizierte Beteiligungen an
-anderen Gesellschaften und hängige Gerichts- und Verwaltungsverfahren,
-2. einen von der betreffenden Person unterzeichneten Lebenslauf,
-3. Referenzen,
-4. einen Strafregisterauszug;
+15
+16
+17
 
+zu natürlichen Personen:
+
+Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 5229).
+Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 5229).
+Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 5229).
+
+5
+
+952.02
+
+Banken und Sparkassen
+
+1.
+2.
+3.
+4.
 b.
+
+Angaben über Nationalität, Wohnsitz, qualifizierte Beteiligungen an
+anderen Gesellschaften und hängige Gerichts- und Verwaltungsverfahren,
+einen von der betreffenden Person unterzeichneten Lebenslauf,
+Referenzen,
+einen Strafregisterauszug;
 
 zu Gesellschaften:
 1. die Statuten,
@@ -336,8 +395,19 @@ und, gegebenenfalls, der Gruppenstruktur,
 Erklärung abgeben, ob sie die Beteiligung für eigene Rechnung oder treuhänderisch
 für Dritte halten und ob sie für diese Beteiligung Optionen oder ähnliche Rechte
 eingeräumt haben.
+Art. 8a18
 
-2. Abschnitt: Organisation
+Änderung von Tatsachen
+(Art. 1b und 3 Abs. 1, 2 und 3 BankG)
+
+1 Banken und Personen nach Artikel 1b BankG melden der FINMA jegliche Ände-
+
+rung von Tatsachen, die der Bewilligung zugrunde liegen.
+2 Sind die Änderungen von wesentlicher Bedeutung, so ist für die Weiterführung der
+
+Tätigkeit vorgängig die Bewilligung der FINMA einzuholen.
+
+2. Abschnitt: Organisation der Banken19
 Art. 9
 
 Geschäftsbereich
@@ -345,23 +415,29 @@ Geschäftsbereich
 
 1 Die Bank muss ihren Geschäftsbereich in den Statuten, den Gesellschaftsverträgen
 
-oder den Reglementen sachlich und geografisch genau umschreiben.10
-
-10
-
-Fassung gemäss Anhang 1 Ziff. 11 der Finanzmarktinfrastrukturverordnung vom
-25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
-
-5
-
-952.02
-
-Banken und Sparkassen
-
+oder den Reglementen sachlich und geografisch genau umschreiben.20
 2 Der Geschäftsbereich und dessen geografische Ausdehnung müssen den finanziel-
 
 len Möglichkeiten sowie der Verwaltungsorganisation entsprechen.
+
+18
+19
+20
+
+6
+
+Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 5229).
+Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 5229).
+Fassung gemäss Anhang 1 Ziff. 11 der Finanzmarktinfrastrukturverordnung vom
+25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
+
+Bankenverordnung
+
 Art. 10
+
+952.02
 
 Leitung des Geschäfts
 (Art. 3 Abs. 2 Bst. d BankG)
@@ -387,7 +463,7 @@ diese an Bedingungen knüpfen.
 Art. 12
 
 Funktionentrennung und Risikomanagement
-(Art. 3 Abs. 2 Bst. a, 3f und 3g BankG)11
+(Art. 3 Abs. 2 Bst. a, 3f und 3g BankG)21
 
 1 Die Bank sorgt für eine wirksame betriebsinterne Trennung von Kreditgeschäft,
 
@@ -402,26 +478,27 @@ rechtliche Risiken erfassen, begrenzen und überwachen.
 oder Änderungen an bestehenden Verträgen, die ausländischem Recht unterstehen
 oder einen ausländischen Gerichtsstand vorsehen, nur vereinbart werden, sofern die
 Gegenpartei einen Aufschub der Beendigung von Verträgen nach Artikel 30a
-BankG anerkennt.12
+BankG anerkennt.22
 3 Die interne Dokumentation der Bank über die Beschlussfassung und Überwachung
 
 der mit Risiko verbundenen Geschäfte ist so auszugestalten, dass sie der Prüfgesellschaft erlaubt, sich ein zuverlässiges Urteil über die Geschäftstätigkeit zu bilden.
-11
-12
+4 Die Bank sorgt für ein wirksames internes Kontrollsystem. Sie bestellt insbeson-
 
-6
+dere eine von der Geschäftsführung unabhängige interne Revision. Die FINMA
+
+21
+22
 
 Fassung des Klammerverweises gemäss Anhang 1 Ziff. 11 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
 Eingefügt durch Anhang 1 Ziff. 11 der Finanzmarktinfrastrukturverordnung vom
 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
 
-Bankenverordnung
+7
 
 952.02
 
-4 Die Bank sorgt für ein wirksames internes Kontrollsystem. Sie bestellt insbeson-
+Banken und Sparkassen
 
-dere eine von der Geschäftsführung unabhängige interne Revision. Die FINMA
 kann in begründeten Einzelfällen eine Bank von der Pflicht, eine interne Revision zu
 bestellen, befreien.
 Art. 13
@@ -430,6 +507,7 @@ Pflicht zur Meldung qualifiziert Beteiligter
 (Art. 3 Abs. 5 und 6 BankG)
 
 1 Die Bank hat der FINMA innert 60 Tagen nach Abschluss des Geschäftsjahres
+
 eine Aufstellung der an ihr qualifiziert Beteiligten einzureichen.
 2 Die Aufstellung enthält Angaben über die Identität und die Beteiligungsquote aller
 am Abschlusstag qualifiziert Beteiligten sowie allfällige Veränderungen gegenüber
@@ -445,6 +523,167 @@ Privatbankiers
 Die Privatbankiers haben die erforderlichen organisatorischen Bestimmungen in den
 Gesellschaftsvertrag oder in ein Reglement aufzunehmen.
 
+2a. Abschnitt:23 Organisation der Personen nach Artikel 1b BankG
+Art. 14a
+
+Rechtsform, Sitz und tatsächliche Verwaltung
+(Art. 1b und 3 Abs. 2 Bst. d BankG)
+
+1 Eine Person nach Artikel 1b BankG muss eine der folgenden Rechtsformen auf-
+
+weisen:
+a.
+
+Aktiengesellschaft;
+
+b.
+
+Kommanditaktiengesellschaft;
+
+c.
+
+Gesellschaft mit beschränkter Haftung.
+
+2 Sie muss ihren Sitz in der Schweiz haben und die tatsächliche Verwaltung in der
+
+Schweiz ausüben.
+Art. 14b
+
+Geschäftskreis
+(Art. 1b Abs. 3 Bst. a und 3 Abs. 2 Bst. a BankG)
+
+1 Personen nach Artikel 1b BankG müssen ihren Geschäftskreis in den Statuten oder
+
+in einem Reglement sachlich und geografisch genau umschreiben.
+2 Der Geschäftskreis und seine geografische Ausdehnung müssen den finanziellen
+
+Möglichkeiten sowie der Verwaltungsorganisation der Person entsprechen.
+
+23
+
+8
+
+Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 5229).
+
+Bankenverordnung
+
+Art. 14c
+
+952.02
+
+Geschäftsführung
+(Art. 1b Abs. 3 Bst. d und 3 Abs. 2 Bst. d BankG)
+
+1 Eine Person nach Artikel 1b BankG muss tatsächlich von der Schweiz aus geleitet
+
+werden.
+2 Die mit der Geschäftsführung betrauten Personen müssen an einem Ort Wohnsitz
+
+haben, von dem aus sie die Geschäftsführung tatsächlich ausüben können.
+Art. 14d
+
+Organe
+(Art. 1b und 3 Abs. 2 Bst. a BankG)
+
+1 Erfordert der Geschäftszweck oder der Geschäftsumfang einer Person nach Arti-
+
+kel 1b BankG ein besonderes Organ für die Oberleitung, Aufsicht und Kontrolle, so
+muss dieses mindestens drei Mitglieder umfassen.
+2 Mindestens ein Drittel der Mitglieder des für die Oberleitung, Aufsicht und Kon-
+
+trolle verantwortlichen Organs muss von der Geschäftsführung unabhängig sein.
+3 Die natürlichen und juristischen Personen, die an einer Person nach Artikel 1b
+
+BankG mit mindestens 10 Prozent der Stimmen oder des Kapitals beteiligt sind oder
+deren Geschäftstätigkeit auf andere Weise massgebend beeinflussen können (qualifizierte Beteiligte), müssen einen guten Ruf geniessen und gewährleisten, dass sich
+ihr Einfluss nicht zum Schaden einer umsichtigen und soliden Geschäftstätigkeit
+auswirkt.
+4 Die FINMA kann in besonderen Fällen Ausnahmen von den Erfordernissen nach
+
+den Absätzen 1 und 2 bewilligen und diese an Bedingungen knüpfen.
+Art. 14e
+
+Compliance und Risikomanagement
+(Art. 1b Abs. 3 Bst. b und 3 Abs. 2 Bst. a, 3f und 3g BankG)
+
+1 Die Person nach Artikel 1b BankG stellt sicher, dass die rechtlichen und unternehmensinternen Vorgaben eingehalten werden (Compliance), und sorgt für eine
+wirksame Erkennung, Beurteilung, Steuerung und Überwachung der mit ihrem
+Geschäft einhergehenden Risiken (Risikomanagement) und ein wirksames internes
+Kontrollsystem.
+2 Sie hält in internen Dokumentationen und Weisungen fest, wie die Anforderungen
+
+nach Absatz 1 erfüllt werden können.
+3 Die für die Überwachung der Compliance und das Risikomanagement zuständigen
+
+Stellen müssen betriebsintern vom ertragsorientierten Geschäft unabhängig sein.
+4 Die Person nach Artikel 1b BankG kann für die Überwachung der Compliance und
+
+für das Risikomanagement Dritte beiziehen, sofern diese über die für diese Tätigkeiten notwendigen Fähigkeiten, Kenntnisse und Erfahrungen und über die erforderlichen Bewilligungen verfügen. Sie instruiert und überwacht die beigezogenen
+Dritten sorgfältig.
+5 Die FINMA kann im Einzelfall Personen nach Artikel 1b BankG Erleichterungen
+
+von den Anforderungen nach Absatz 3 gewähren, wenn diese:
+a.
+
+einen Bruttoertrag von weniger als 1,5 Millionen Franken erzielen;
+9
+
+952.02
+b.
+
+Banken und Sparkassen
+
+den Nachweis erbringen, dass sie über ein Geschäftsmodell mit geringen Risiken verfügen.
+
+Art. 14f
+
+Verwahren der Publikumseinlagen
+(Art. 1b Abs. 3 Bst. b BankG)
+
+1 Personen nach Artikel 1b BankG müssen die entgegengenommenen Publikumsein-
+
+lagen:
+a.
+
+getrennt von den eigenen Mitteln verwahren; oder
+
+b.
+
+in ihren Büchern so erfassen, dass diese jederzeit separat von den eigenen
+Mitteln ausgewiesen werden können; in diesem Fall müssen sie eine ordentliche Revision nach Artikel 727 OR durchführen.
+
+2 Die Publikumseinlagen können gehalten werden:
+
+a.
+
+als Sichteinlage bei einer Bank oder einer Person nach Artikel 1b BankG;
+
+b.
+
+als qualitativ hochwertige, liquide Aktiva der Kategorie 1 gemäss Artikel 15a der Liquiditätsverordnung vom 30. November 201224 (LiqV).
+
+3 Sie sind in derjenigen Währung zu halten, in der die jeweiligen Rückforderungs-
+
+ansprüche der Kundinnen und Kunden bestehen.
+4 Soweit
+
+Vermögenswerte, die auf elektronischer Verschlüsselung basieren, als
+Publikumseinlagen gelten, müssen sie in der Form gehalten werden, in der sie entgegengenommen wurden.
+Art. 14g
+
+Interessenkonflikte
+(Art. 1b BankG)
+
+1 Personen nach Artikel 1b BankG treffen angemessene organisatorische Vorkeh-
+
+rungen, um Interessenkonflikte, die bei der Erbringung ihrer Dienstleistungen entstehen können, zu vermeiden oder die Benachteiligung der Kundinnen und Kunden
+durch Interessenkonflikte auszuschliessen.
+2 Kann
+
+eine Benachteiligung der Kundinnen und Kunden nicht ausgeschlossen
+werden, so ist ihnen dies offenzulegen.
+
 3. Abschnitt: Kapitalanforderungen
 Art. 15
 
@@ -455,15 +694,26 @@ Mindestkapital bei Neugründung einer Bank
 2 Bei Sacheinlagegründungen ist der Wert der eingebrachten Aktiven und der Um-
 
 fang der Passiven durch eine zugelassene Prüfgesellschaft zu überprüfen.
+
+24
+
+10
+
+SR 952.06
+
+Bankenverordnung
+
 Art. 16
 
-Mindestkapital bei Umwandlung
-(Art. 3 Abs. 2 Bst. b BankG)
+952.02
+
+Mindestkapital bei Umwandlung eines Unternehmens in eine Bank
+(Art. 3 Abs. 2 Bst. b BankG)25
 
 1 Wird ein Unternehmen in eine Bank umgewandelt, so darf das voll einbezahlte
 
 Kapital weniger als 10 Millionen Franken betragen, wenn das harte Kernkapital
-nach Artikel 21 ERV13 in Berücksichtigung der Korrekturen nach den Artikeln 31–
+nach Artikel 21 ERV26 in Berücksichtigung der Korrekturen nach den Artikeln 31–
 40 ERV diesen Betrag erreicht. Die FINMA entscheidet darüber im Einzelfall.
 2 Auf Sacheinlagen ist Artikel 15 Absatz 2 sinngemäss anwendbar.
 
@@ -472,16 +722,6 @@ Art. 17
 Ausnahmen von den Mindestkapitalvorschriften
 
 In besonderen Fällen kann die FINMA Ausnahmen von den Mindestkapitalvorschriften nach den Artikeln 15 und 16 gewähren, namentlich wenn:
-13
-
-SR 952.03
-
-7
-
-952.02
-
-Banken und Sparkassen
-
 a.
 
 eine Bank einer zentralen Organisation angeschlossen ist, die deren Verpflichtungen garantiert;
@@ -496,13 +736,53 @@ c.
 
 die Leitung der zentralen Organisation nach Buchstabe a den angeschlossenen Banken verbindliche Weisungen erteilen kann.
 
+Art. 17a27
+
+Mindestkapital von Personen nach Artikel 1b BankG
+(Art. 1b Abs. 3 Bst. c und 3 Abs. 2 Bst. b BankG)
+
+1 Das Mindestkapital von Personen nach Artikel 1b BankG beträgt 3 Prozent der
+
+entgegengenommenen Publikumseinlagen gemäss Artikel 5, jedoch mindestens
+300 000 Franken. Es muss voll einbezahlt sein und ist dauernd zu halten. Es darf
+nicht den qualifiziert Beteiligten oder diesen nahestehenden natürlichen oder juristischen Personen ausgeliehen oder in Beteiligungen investiert werden, die von diesen
+beherrscht werden.
+2 Die FINMA regelt die Einzelheiten und kann im Einzelfall höhere Anforderungen
+
+an das Mindestkapital stellen, wenn dies aufgrund der mit dem Geschäft verbundenen Risiken als geboten erscheint.
+3 Die Bestimmungen der ERV28 und der LiqV29 finden keine Anwendung auf Per-
+
+sonen nach Artikel 1b BankG.
+
+25
+26
+27
+28
+29
+
+Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 5229).
+SR 952.03
+Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 5229).
+SR 952.03
+SR 952.06
+
+11
+
+952.02
+
+Banken und Sparkassen
+
 4. Abschnitt: Grenzüberschreitende Sachverhalte
 Art. 18
 
 Zusatzbewilligung
 (Art. 3ter BankG)
 
-Gesuche um eine Zusatzbewilligung als ausländisch beherrschte Bank nach Artikel 3ter BankG müssen die Angaben nach Artikel 8 enthalten.
+Gesuche um eine Zusatzbewilligung als ausländisch beherrschte Bank oder Person
+nach Artikel 1b BankG nach Artikel 3ter BankG müssen die Angaben nach Artikel 8
+enthalten.
 Art. 19
 
 Gegenrecht im Fall ausländisch beherrschter Institute
@@ -513,29 +793,28 @@ Gegenrecht im Fall ausländisch beherrschter Institute
 a.
 
 Personen mit Sitz oder Wohnsitz in der Schweiz im ausländischen Staat
-Banken eröffnen können, seien dies selbstständige Gesellschaften, Zweigniederlassungen oder Agenturen; und
+Banken oder Personen nach Artikel 1b BankG eröffnen können, seien dies
+selbstständige Gesellschaften, Zweigniederlassungen oder Agenturen; und
 
 b.
 
-die eröffneten Banken im ausländischen Staat in der Ausübung ihrer Geschäftstätigkeit nicht wesentlich einschränkenderen Bestimmungen unterliegen als ausländische Banken in der Schweiz.
+die eröffneten Banken oder Personen nach Artikel 1b BankG im ausländischen Staat in der Ausübung ihrer Geschäftstätigkeit nicht wesentlich einschränkenderen Bestimmungen unterliegen als ausländische Banken oder
+Personen nach Artikel 1b BankG in der Schweiz.
 
-2 Bei der Bestellung einer ständigen Vertretung einer ausländischen Bank im Sinne
+2 Bei
 
-von Artikel 3bis Absatz 1 BankG ist das Gegenrecht auch gewährleistet, wenn
-schweizerische Banken im ausländischen Staat ständige Vertretungen mit gleichen
-Funktionen eröffnen können.
+der Bestellung einer ständigen Vertretung einer ausländischen Bank oder
+Person nach Artikel 1b BankG im Sinne von Artikel 3bis Absatz 1 BankG ist das
+Gegenrecht auch gewährleistet, wenn schweizerische Banken im ausländischen Staat
+ständige Vertretungen mit gleichen Funktionen eröffnen können.
 Art. 20
 
 Meldung über die Aufnahme der Tätigkeit im Ausland
 (Art. 3 Abs. 7 BankG)
 
-1 Die Meldung, die eine Bank der FINMA machen muss, bevor sie im Ausland tätig
+1 Die Meldung, die eine Bank oder Person nach Artikel 1b BankG der FINMA
 
-wird, muss alle zur Beurteilung der Tätigkeit nötigen Angaben und Unterlagen
-enthalten, namentlich:
-
-8
-
+machen muss, bevor sie im Ausland tätig wird, muss alle zur Beurteilung der Tätigkeit nötigen Angaben und Unterlagen enthalten, namentlich:
 a.
 
 einen Geschäftsplan, der insbesondere die Art der geplanten Geschäfte und
@@ -553,17 +832,20 @@ d.
 
 die Prüfgesellschaft;
 
-Bankenverordnung
-
 e.
-
-952.02
 
 die Aufsichtsbehörde im Gastland.
 
-2 Die Bank muss auch die Aufgabe oder jede wesentliche Änderung der Geschäfts-
+2 Die Bank oder Person nach Artikel 1b BankG muss auch die Aufgabe oder jede
 
-tätigkeit im Ausland sowie einen Wechsel der Prüfgesellschaft oder der Aufsichtsbehörde melden.
+wesentliche Änderung der Geschäftstätigkeit im Ausland sowie einen Wechsel der
+Prüfgesellschaft oder der Aufsichtsbehörde melden.
+
+12
+
+Bankenverordnung
+
+952.02
 
 3. Kapitel: Finanzgruppen und Finanzkonglomerate
 Art. 21
@@ -618,13 +900,6 @@ Aufsicht unwesentlich ist.
 3 Sie kann ein Unternehmen im Finanzbereich, das von einer durch die FINMA
 
 beaufsichtigten Finanzgruppe oder einem Finanzkonglomerat gemeinsam mit Dritten beherrscht wird, ganz oder teilweise in die konsolidierte Aufsicht einschliessen.
-
-9
-
-952.02
-
-Banken und Sparkassen
-
 Art. 24
 
 Inhalt der konsolidierten Aufsicht
@@ -644,6 +919,12 @@ c.
 
 die mit ihrer Geschäftstätigkeit verbundenen Risiken angemessen erfasst,
 begrenzt und überwacht;
+
+13
+
+952.02
+
+Banken und Sparkassen
 
 d.
 
@@ -674,6 +955,19 @@ i.
 
 Absatz 1 abweichen, um den Besonderheiten der Tätigkeit im Versicherungsbereich
 Rechnung zu tragen.
+Art. 24a30
+
+Personen nach Artikel 1b BankG
+(Art. 1b BankG)
+
+1 Bilden mehrere Personen nach Artikel 1b BankG eine Gruppe nach Artikel 22, so
+
+ist der Schwellenwert von 100 Millionen Franken für Publikumseinlagen nach
+Artikel 1b BankG über die ganze Gruppe zu berechnen.
+2 Die FINMA kann einzelne Personen nach Artikel 1b BankG von der Gruppenbetrachtung ausnehmen, wenn sie von den anderen Gruppengesellschaften offensichtlich unabhängig sind.
+3 Die Unabhängigkeit kann namentlich bei deutlich unterschiedlichen Geschäfts-
+
+modellen oder Geschäftszielen gegeben sein.
 
 4. Kapitel: Rechnungslegung
 1. Abschnitt: Einzelabschluss
@@ -685,6 +979,11 @@ Jahresrechnung
 1 Die Bank erstellt eine Jahresrechnung. Darin stellt sie ihre wirtschaftliche Lage so
 
 dar, dass:
+
+30
+
+14
+
 a.
 
 sich Dritte ein zuverlässiges Urteil bilden können (statutarischer Einzelabschluss mit zuverlässiger Darstellung); oder
@@ -694,20 +993,16 @@ b.
 ein den tatsächlichen Verhältnissen entsprechendes Bild nach dem True-andFair-View-Prinzip vermittelt wird (statutarischer Einzelabschluss True and
 Fair View).
 
-2 Im statutarischen Einzelabschluss True and Fair View sind die Bestimmungen des
-
-OR14 zu folgenden Gegenständen nicht anwendbar:
-
-14
-
-10
-
-SR 220
+Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 5229).
 
 Bankenverordnung
 
 952.02
 
+2 Im statutarischen Einzelabschluss True and Fair View sind die Bestimmungen des
+
+OR31 zu folgenden Gegenständen nicht anwendbar:
 a.
 
 zur Vornahme von zusätzlichen Abschreibungen und Wertberichtigungen
@@ -759,12 +1054,13 @@ Grundlagen und Grundsätze
 1 Die
 
 Grundlagen für die Erstellung der Jahresrechnung sind die Annahme der
-Fortführung (Art. 958a OR15) sowie die zeitliche und sachliche Abgrenzung
+Fortführung (Art. 958a OR32) sowie die zeitliche und sachliche Abgrenzung
 (Art. 958b Abs. 1 OR).
 
 2 Die Jahresrechnung folgt insbesondere den Grundsätzen der:
 
-15
+31
+32
 
 a.
 
@@ -782,6 +1078,15 @@ d.
 
 Verlässlichkeit;
 
+SR 220
+SR 220
+
+15
+
+952.02
+
+Banken und Sparkassen
+
 e.
 
 Wesentlichkeit der Angaben;
@@ -789,14 +1094,6 @@ Wesentlichkeit der Angaben;
 f.
 
 Vorsicht;
-
-SR 220
-
-11
-
-952.02
-
-Banken und Sparkassen
 
 g.
 
@@ -819,7 +1116,7 @@ Bewertung und Erfassung
 
 oder Wertberichtigungen bilanziert und Verbindlichkeiten zum Nennwert. Die
 FINMA bestimmt, welche Bilanzpositionen davon abweichend bilanziert werden.
-Schwankungsreserven nach Artikel 960b Absatz 2 OR16 sind nicht zulässig.
+Schwankungsreserven nach Artikel 960b Absatz 2 OR33 sind nicht zulässig.
 2 Aktiven, Verbindlichkeiten und Ausserbilanzgeschäfte werden in der Regel einzeln
 
 bewertet, sofern sie wesentlich sind und aufgrund ihrer Gleichartigkeit für die Bewertung nicht üblicherweise als Gruppe zusammengefasst werden. Beteiligungen,
@@ -835,7 +1132,7 @@ Art. 29
 Lagebericht
 (Art. 6 Abs. 1 Bst. b, 6b Abs. 1 BankG)
 
-Der Lagebericht der Bank richtet sich nach Artikel 961c OR17.
+Der Lagebericht der Bank richtet sich nach Artikel 961c OR34.
 Art. 30
 
 Inhalt des Geschäftsberichts
@@ -854,22 +1151,22 @@ wie die Jahresrechnung.
 2 Der Zwischenabschluss für Banken, deren Beteiligungstitel oder Schuldtitel kotiert
 
 sind, enthält zusätzlich einen Eigenkapitalnachweis und einen verkürzten Anhang.
-Die FINMA legt den Inhalt des verkürzten Anhangs in Ausführungsbestimmungen
-fest.
+
+33
+34
 
 16
-17
-
-12
 
 SR 220
 SR 220
 
 Bankenverordnung
 
-Art. 32
-
 952.02
+
+Die FINMA legt den Inhalt des verkürzten Anhangs in Ausführungsbestimmungen
+fest.
+Art. 32
 
 Veröffentlichung
 (Art. 6a, 6b Abs. 1 und 3 BankG)
@@ -931,16 +1228,18 @@ hauptsächlich die Risiken für die Geschäftstätigkeiten eines anderen Unterne
 2 Ist eine Holdinggesellschaft die Obergesellschaft einer Finanzgruppe nach Arti-
 
 kel 3c BankG, so erstellt die Holdinggesellschaft die Konzernrechnung.
+
+17
+
+952.02
+
+Banken und Sparkassen
+
 3 Die Bank oder die Holdinggesellschaft kontrolliert ein Unternehmen, wenn sie:
 
 a.
 
 direkt oder indirekt über die Mehrheit der Stimmen im obersten Organ verfügt;
-13
-
-952.02
-
-Banken und Sparkassen
 
 b.
 
@@ -1011,7 +1310,7 @@ b.
 
 und deren Offenlegung verlangen.
 
-14
+18
 
 Bankenverordnung
 
@@ -1050,7 +1349,7 @@ b.
 inwieweit die Offenlegung eines Zwischenabschlusses auf Konzernstufe von
 der Offenlegung des Zwischenabschlusses auf Einzelstufe befreit.
 
-4 Die Personen nach Artikel 961d Absatz 2 OR18 können verlangen:
+4 Die Personen nach Artikel 961d Absatz 2 OR35 können verlangen:
 
 a.
 
@@ -1070,7 +1369,7 @@ Art. 38
 
 Konzernlagebericht
 
-Der Lagebericht des Konzerns richtet sich nach Artikel 961c OR19.
+Der Lagebericht des Konzerns richtet sich nach Artikel 961c OR36.
 Art. 39
 
 Inhalt des Geschäftsberichts
@@ -1083,13 +1382,13 @@ Konzernrechnung die zusammenfassenden Berichte der Revisionsstelle.
 
 rechnung nicht zwingend.
 
-18
+35
+36
+
+SR 220
+SR 220
+
 19
-
-SR 220
-SR 220
-
-15
 
 952.02
 Art. 40
@@ -1135,7 +1434,7 @@ der Offenlegung von Angaben, die im von der Bank angewendeten und von
 der FINMA anerkannten internationalen Standard nicht vorgesehen, aber für
 die Beurteilung der wirtschaftlichen Lage nötig sind.
 
-5. Kapitel: Einlagensicherung
+5. Kapitel: Einlagensicherung von Banken37
 Art. 43
 
 Auszahlungsplan
@@ -1149,8 +1448,12 @@ gesicherte Einlagen gelten und nicht nach Artikel 37b BankG ausbezahlt werden
 (Auszahlungsplan)
 2 Der Beauftragte ist nicht verpflichtet, die aufgrund der Bücher in den Auszahlungsplan aufzunehmenden Forderungen zu prüfen. Offensichtlich unberechtigte
 Forderungen werden nicht in den Auszahlungsplan aufgenommen.
+37
 
-16
+20
+
+Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 5229).
 
 Bankenverordnung
 
@@ -1178,16 +1481,21 @@ anteilsmässig ausgezahlt.
 1. Abschnitt: Begriff
 Art. 45
 (Art. 37l Abs. 4 BankG)
-1 Vermögenswerte gelten als nachrichtenlos, wenn die Bank während 10 Jahren ab
+1 Vermögenswerte gelten als nachrichtenlos, wenn die Bank oder Person nach Arti-
 
-dem letzten Kontakt zur Bankkundin oder zum Bankkunden oder zu deren Rechtsnachfolgerinnen und -nachfolgern (berechtigte Personen) oder zu einer von diesen
-bevollmächtigten Person keinen Kontakt mehr herstellen konnte.
-2 Als letzter Kontakt gilt der aus den Akten der Bank ersichtliche letzte Kontakt.
-3 Vermögenswerte, die im Hinblick auf die Liquidation einer Bank auf eine andere
+kel 1b BankG während 10 Jahren ab dem letzten Kontakt zur Bankkundin oder zum
+Bankkunden oder zu deren Rechtsnachfolgerinnen und -nachfolgern (berechtigte
+Personen) oder zu einer von diesen bevollmächtigten Person keinen Kontakt mehr
+herstellen konnte.
+2 Als letzter Kontakt gilt der aus den Akten der Bank oder Person nach Artikel 1b
 
-Bank übertragen werden, gelten schon vor Ablauf der 10 Jahre als nachrichtenlos,
-wenn die übertragende Bank nachweist, dass sie alle notwendigen Schritte zur
-Wiederherstellung des Kontakts zu der berechtigten Person unternommen hat.
+BankG ersichtliche letzte Kontakt.
+3 Vermögenswerte, die im Hinblick auf die Liquidation einer Bank oder Person nach
+
+Artikel 1b BankG auf eine andere Bank oder Person nach Artikel 1b BankG übertragen werden, gelten schon vor Ablauf der 10 Jahre als nachrichtenlos, wenn die
+übertragende Bank oder Person nach Artikel 1b BankG nachweist, dass sie alle
+notwendigen Schritte zur Wiederherstellung des Kontakts zu der berechtigten Person
+unternommen hat.
 
 2. Abschnitt: Übertragung
 Art. 46
@@ -1197,27 +1505,25 @@ Art. 46
 
 1 Bestandteile des schriftlichen Vertrags, mit dem nachrichtenlose Vermögenswerte
 
-von einer Bank auf eine andere Bank übertragen werden (Übertragungsvertrag),
-sind:
+von einer Bank oder Person nach Artikel 1b BankG auf eine andere Bank oder
+Person nach Artikel 1b BankG übertragen werden (Übertragungsvertrag), sind:
 a.
 
 der Name der berechtigten Person oder andere Angaben, die diese Person zu
 identifizieren erlauben; und
+21
 
+952.02
 b.
+
+Banken und Sparkassen
 
 die Auflistung der Vermögenswerte, die der berechtigten Person zugeordnet
 sind und übertragen werden.
 
-17
+2 Die übertragende Bank oder Person nach Artikel 1b BankG stellt der übernehmen-
 
-952.02
-
-Banken und Sparkassen
-
-2 Die übertragende Bank stellt der übernehmenden Bank folgende Unterlagen zur
-
-Verfügung:
+den Bank oder Person nach Artikel 1b BankG folgende Unterlagen zur Verfügung:
 a.
 
 Belege zum letzten festgehaltenen Kontakt mit der berechtigten Person;
@@ -1232,10 +1538,11 @@ die bei der Übertragung nachrichtenloser Vermögenswerte entstehen,
 können diesen Vermögenswerten nicht belastet werden.
 Art. 47
 
-Pflichten der übernehmenden Bank
+Pflichten der übernehmenden Bank oder Person nach Artikel 1b
+BankG
 (Art. 3 Abs. 2 Bst. a und 37l Abs. 1 BankG)
 
-1 Die übernehmende Bank muss:
+1 Die übernehmende Bank oder Person nach Artikel 1b BankG muss:
 
 a.
 
@@ -1245,23 +1552,23 @@ b.
 
 jederzeit in der Lage sein, die ihr übertragenen nachrichtenlosen Vermögenswerte der berechtigten Person zuzuordnen, soweit die verfügbaren Informationen dies ermöglichen.
 
-2 Werden einer Bank von verschiedenen Banken nachrichtenlose Vermögenswerte
+2 Werden einer Bank oder Person nach Artikel 1b BankG von verschiedenen Banken
 
-für dieselbe berechtigte Person übertragen, so fasst die übernehmende Bank diese
-zusammen.
-3 Eine Bank, die zum ersten Mal nachrichtenlose Vermögenswerte von einer anderen
-
-Bank übernimmt, meldet dies der FINMA.
+oder Personen nach Artikel 1b BankG nachrichtenlose Vermögenswerte für dieselbe
+berechtigte Person übertragen, so fasst die übernehmende Bank diese zusammen.
+3 Eine Bank oder Person nach Artikel 1b BankG, die zum ersten Mal nachrichtenlose Vermögenswerte von einer anderen Bank übernimmt, meldet dies der FINMA.
 4 Sind die nachrichtenlosen Vermögenswerte in einer zentralen Datenbank für nach-
 
-richtenlose Vermögenswerte (Datenbank) eingetragen, so vermerkt die Bank darin
-deren Übertragung und gibt ihren Namen an.
+richtenlose Vermögenswerte (Datenbank) eingetragen, so vermerkt die Bank oder
+Person nach Artikel 1b BankG darin deren Übertragung und gibt ihren Namen an.
 Art. 48
 
-Pflicht der übertragenden Bank
+Pflicht der übertragenden Bank oder Person nach Artikel 1b BankG
 (Art. 37l Abs. 1 BankG)
 
-Die übertragende Bank verweist Personen, die Ansprüche an übertragenen Vermögenswerten erheben, an die übernehmende Bank oder an die Datenbank.
+Die übertragende Bank oder Person nach Artikel 1b BankG verweist Personen, die
+Ansprüche an übertragenen Vermögenswerten erheben, an die übernehmende Bank
+oder Person nach Artikel 1b BankG oder an die Datenbank.
 
 3. Abschnitt: Publikation
 Art. 49
@@ -1269,22 +1576,23 @@ Art. 49
 Pflicht und Inhalt
 (Art. 37m Abs. 1 und 4 BankG)
 
-1 Die Banken rufen die berechtigten Personen öffentlich auf, innert einer Frist von
+1 Die Banken oder Personen nach Artikel 1b BankG rufen die berechtigten Personen
 
-einem Jahr (Meldefrist) Ansprüche an Vermögenswerten anzumelden, die seit
-50 Jahren nachrichtenlos sind.
+öffentlich auf, innert einer Frist von einem Jahr (Meldefrist) Ansprüche an Vermögenswerten anzumelden, die seit 50 Jahren nachrichtenlos sind.
+
+22
+
+Bankenverordnung
+
+952.02
+
 2 Keine Publikation ist erforderlich für Vermögenswerte von höchstens 500 Franken.
 3 Soweit vorhanden und sofern nicht ein offenkundiges Interesse der berechtigten
 
 Person entgegensteht, enthält die Publikation folgende Angaben:
 a.
-18
 
 die Adresse, an welche die Meldung zu richten ist;
-
-Bankenverordnung
-
-952.02
 
 b.
 
@@ -1298,8 +1606,8 @@ die Konto- oder Heftnummer, sofern die vorhandenen Angaben für die Legitimation
 
 a.
 
-die Bank die bei der Prüfung der Meldung entstehenden Kosten der Person,
-die einen Anspruch erhebt, unter den Voraussetzungen von Artikel 53 Absatz 3 in Rechnung stellen kann;
+die Bank oder Person nach Artikel 1b BankG die bei der Prüfung der Meldung entstehenden Kosten der Person, die einen Anspruch erhebt, unter den
+Voraussetzungen von Artikel 53 Absatz 3 in Rechnung stellen kann;
 
 b.
 
@@ -1313,13 +1621,15 @@ Publikationsmedium
 1 Der Aufruf nach Artikel 49 wird im Schweizerischen Handelsamtsblatt (SHAB)
 
 publiziert.
-2 Anstelle der Publikation im SHAB können die Banken die Aufrufe auf einer von
+2 Anstelle der Publikation im SHAB können die Banken oder Personen nach Artikel
 
-ihnen organisierten und verwalteten zentralen elektronischen Plattform veröffentlichen.
+1b BankG die Aufrufe auf einer von ihnen organisierten und verwalteten zentralen
+elektronischen Plattform veröffentlichen.
 3 Erscheint für ein Auffinden der berechtigten Personen nach den Umständen des
 
 Einzelfalls eine Publikation in einem anderen geeigneten Kommunikationsmittel
-angezeigt, so veröffentlicht die Bank den Aufruf zudem auch in diesem Kommunikationsmittel.
+angezeigt, so veröffentlicht die Bank oder Person nach Artikel 1b BankG den Aufruf
+zudem auch in diesem Kommunikationsmittel.
 4 Sie berücksichtigt dabei den letzten bekannten Wohnsitz, Aufenthaltsort oder Sitz
 
 der berechtigten Person.
@@ -1330,8 +1640,8 @@ Art. 51
 Wiederholung der Publikation
 (Art. 37m Abs. 1 und 4 BankG)
 
-Ergeben sich vor Abschluss der Liquidation (Art. 57) neue Erkenntnisse über berechtigte Personen, so passt die Bank den Aufruf an und veröffentlicht ihn erneut.
-Mit der Publikation beginnt die Meldefrist von einem Jahr neu zu laufen.
+Ergeben sich vor Abschluss der Liquidation (Art. 57) neue Erkenntnisse über berechtigte Personen, so passt die Bank oder Person nach Artikel 1b BankG den Aufruf an und veröffentlicht ihn erneut. Mit der Publikation beginnt die Meldefrist von
+einem Jahr neu zu laufen.
 Art. 52
 
 Publikationskosten
@@ -1340,34 +1650,35 @@ Publikationskosten
 1 Die Kosten der Publikation werden aus den betroffenen nachrichtenlosen Vermö-
 
 genswerten gedeckt.
+
+23
+
+952.02
+
+Banken und Sparkassen
+
 2 Sie haben in einem angemessenen Verhältnis zu den nachrichtenlosen Vermö-
 
 genswerten zu stehen.
-
-19
-
-952.02
 Art. 53
-
-Banken und Sparkassen
 
 Prüfung der Meldungen
 (Art. 37m Abs. 1 und 4 BankG)
 
-1 Die Bank prüft gemeldete Ansprüche an nachrichtenlosen Vermögenswerten nach
+1 Die Bank oder Person nach Artikel 1b BankG prüft gemeldete Ansprüche an
 
-den im Einzelfall massgebenden gesetzlichen und vertraglichen Bestimmungen.
+nachrichtenlosen Vermögenswerten nach den im Einzelfall massgebenden gesetzlichen und vertraglichen Bestimmungen.
 2 Stellt sie bei der Prüfung fest, dass ein Anspruch gerechtfertigt ist, so gelten die
 
 betreffenden Vermögenswerte nicht mehr als nachrichtenlos.
 3 Ist ein Anspruch offensichtlich unbegründet und kann die Person, die den An-
 
 spruch erhebt, keinerlei Verbindung zum beanspruchten Vermögenswert glaubhaft
-machen, so kann die Bank von dieser Person den Ersatz der Kosten verlangen, die
-ihr durch die Prüfung des erhobenen Anspruchs entstanden sind.
-4 Die Bank dokumentiert die Ergebnisse ihrer Prüfungen so, dass deren Nachvoll-
+machen, so kann die Bank oder Person nach Artikel 1b BankG von dieser Person
+den Ersatz der Kosten verlangen, die ihr durch die Prüfung des erhobenen Anspruchs entstanden sind.
+4 Die Bank oder Person nach Artikel 1b BankG dokumentiert die Ergebnisse ihrer
 
-ziehbarkeit gewährleistet ist.
+Prüfungen so, dass deren Nachvollziehbarkeit gewährleistet ist.
 
 4. Abschnitt: Liquidation
 Art. 54
@@ -1375,8 +1686,9 @@ Art. 54
 Verfahren
 (Art. 37m Abs. 1 und 4 BankG)
 
-1 Die Bank liquidiert nachrichtenlose Vermögenswerte, wenn:
+1 Die Bank oder Person nach Artikel 1b BankG liquidiert nachrichtenlose Vermö-
 
+genswerte, wenn:
 a.
 
 keine Meldungen eingegangen sind: spätestens zwei Jahre nach Ablauf der
@@ -1389,17 +1701,20 @@ die geltend gemachten Ansprüche nicht berechtigt sind.
 
 2 Nachrichtenlose Vermögenswerte, die nicht verwertbar sind oder keinen Liquida-
 
-tionswert haben, bietet die Bank dem Bund zur Übernahme an. Lehnt dieser ab, so
-kann sie die Bank vernichten.
+tionswert haben, bietet die Bank oder Person nach Artikel 1b BankG dem Bund zur
+Übernahme an. Lehnt dieser ab, so kann sie die Bank oder Person nach Artikel 1b
+BankG vernichten.
 Art. 55
 
 Protokoll über den Liquidationsbeschluss
 (Art. 37m Abs. 1 und 4 BankG)
 
-1 Die Bank führt ein Protokoll über ihren Beschluss, nachrichtenlose Vermögens-
+1 Die Bank oder Person nach Artikel 1b BankG führt ein Protokoll über ihren Be-
 
-werte zu liquidieren.
+schluss, nachrichtenlose Vermögenswerte zu liquidieren.
 2 Das Protokoll enthält:
+
+24
 
 a.
 
@@ -1409,21 +1724,21 @@ b.
 
 eine Auflistung der zu liquidierenden Vermögenswerte;
 
+Bankenverordnung
+
 c.
-
-Angaben zum vorgesehenen Liquidationsverfahren.
-
 Art. 56
 
+952.02
+
+Angaben zum vorgesehenen Liquidationsverfahren.
 Protokoll über die Liquidation
 (Art. 37m Abs. 1 und 4 BankG)
 
-1 Die Bank führt ein Protokoll über die Liquidation.
+1 Die Bank oder Person nach Artikel 1b BankG führt ein Protokoll über die Liquida-
+
+tion.
 2 Das Protokoll hält pro Vermögenswert insbesondere fest:
-
-20
-
-Bankenverordnung
 
 a.
 
@@ -1439,15 +1754,13 @@ die Kosten der Liquidation.
 
 Art. 57
 
-952.02
-
 Liquidationserlös und Abschluss der Liquidation
 (Art. 37m Abs. 2–4 BankG)
 
 1 Die Kosten der Liquidation werden vorab aus dem Liquidationserlös gedeckt.
-2 Die Bank überweist die Nettoerlöse mindestens einmal jährlich der Eidgenössi-
+2 Die Bank oder Person nach Artikel 1b BankG überweist die Nettoerlöse mindes-
 
-schen Finanzverwaltung.
+tens einmal jährlich der Eidgenössischen Finanzverwaltung.
 3 Mit dieser Überweisung gilt die Liquidation als abgeschlossen.
 4 Mit Abschluss der Liquidation erlöschen die Ansprüche der berechtigten Personen.
 
@@ -1459,14 +1772,14 @@ sung Ansprüche an den liquidierten Vermögenswerten geltend, so richten sich di
 Ansprüche ausschliesslich auf den Liquidationserlös.
 6 Sind die nachrichtenlosen Vermögenswerte in einer Datenbank eingetragen, so
 
-vermerkt die Bank den Abschluss der Liquidation.
+vermerkt die Bank oder Person nach Artikel 1b BankG den Abschluss der Liquidation.
 Art. 58
 
 Aktenaufbewahrung
 (Art. 37l und 37m Abs. 4 BankG)
 
-Die liquidierende Bank bewahrt die Unterlagen über die Übernahme, Liquidation
-und Überweisung an den Bund gemäss den anwendbaren gesetzlichen Bestimmungen auf.
+Die liquidierende Bank oder Person nach Artikel 1b BankG bewahrt die Unterlagen
+über die Übernahme, Liquidation und Überweisung an den Bund gemäss den anwendbaren gesetzlichen Bestimmungen auf.
 Art. 59
 
 Liquidation ohne vorgängige Publikation
@@ -1479,10 +1792,9 @@ gelten die Artikel 54–57 sinngemäss.
 2 Der
 
 Wert solcher Vermögenswerte berechnet sich nach dem Gesamtwert der
-nachrichtenlosen Vermögenswerte, die eine Bank von derselben berechtigten Person
-gebucht hat, verwahrt oder verwaltet.
-
-21
+nachrichtenlosen Vermögenswerte, die eine Bank oder Person nach Artikel 1b
+BankG von derselben berechtigten Person gebucht hat, verwahrt oder verwaltet.
+25
 
 952.02
 
@@ -1504,11 +1816,11 @@ dafür notwendigen Massnahmen.
 2 Sie beschreibt die notwendigen Massnahmen in einem Notfallplan und weist darin
 gegenüber der FINMA nach, dass sie nach der allgemeinen Erfahrung und dem
 aktuellen Wissensstand in der Lage ist, ihrer Pflicht nach Absatz 1 erster Satz nachzukommen.
-3 Der Schweizer Notfallplan ist durch nicht nach Artikel 124a ERV20 international
+3 Der Schweizer Notfallplan ist durch nicht nach Artikel 124a ERV38 international
 
 tätige systemrelevante Banken innert drei Jahren nach der Feststellung ihrer Systemrelevanz durch die SNB umsetzbar zu erstellen. Die FINMA kann diese Frist in
 begründeten Fällen erstrecken. Massnahmen des Notfallplans sind vorbereitend
-umzusetzen, soweit dies für die ununterbrochene Weiterführung der systemrelevanten Funktionen notwendig ist.21
+umzusetzen, soweit dies für die ununterbrochene Weiterführung der systemrelevanten Funktionen notwendig ist.39
 4 Die systemrelevante Bank hat den Notfallplan jährlich bis zum Ende des zweiten
 Quartals zu aktualisieren und der FINMA einzureichen. Aktualisierungen sind auch
 einzureichen, wenn Veränderungen eine Überarbeitung notwendig machen oder
@@ -1525,10 +1837,10 @@ samkeit im Fall einer drohenden Insolvenz der Bank. Sie berücksichtigt dabei, w
 weit die Massnahmen nach Artikel 60 Absatz 3 umgesetzt worden sind. Sie prüft
 namentlich, ob:
 
-20
-21
+38
+39
 
-22
+26
 
 a.
 
@@ -1577,7 +1889,7 @@ der Notfallplan mit den wesentlichen ausländischen Gesetzen und Aufsichtsanford
 
 2 Die globale Abwicklungsfähigkeit bildet Teil der Prüfung des Schweizer Notfall-
 
-plans, soweit sie für dessen Umsetzung massgebend ist.22
+plans, soweit sie für dessen Umsetzung massgebend ist.40
 Art. 62
 
 Mängelbehebung und Anordnung von Massnahmen
@@ -1592,7 +1904,7 @@ Die FINMA kann dabei konkrete Vorgaben machen.
 FINMA eine Nachfrist. Werden die Mängel auch innerhalb dieser Nachfrist nicht
 behoben, so kann die FINMA insbesondere folgende Massnahmen anordnen:
 
-22
+40
 
 a.
 
@@ -1610,7 +1922,7 @@ Auslagerung der für die Weiterführung der systemrelevanten Funktionen erforder
 Eingefügt durch Beilage Ziff. 1 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
 (AS 2016 1725).
 
-23
+27
 
 952.02
 Art. 63
@@ -1628,7 +1940,7 @@ dem elften Abschnitt des BankG anordnen, die für die Sicherstellung der systemr
 
 systemrelevante Bank erfüllt die Eigenmittelvorschriften nach Artikel 25
 Absatz 1 BankG nicht:
-a.23 wenn das anrechenbare harte Kernkapital 5 Prozent der risikogewichteten
+a.41 wenn das anrechenbare harte Kernkapital 5 Prozent der risikogewichteten
 Positionen unterschreitet; oder
 b.
 
@@ -1663,16 +1975,16 @@ Informationen ein. Dieselben Dokumente sind auch einzureichen, wenn Veränderung
 nahmen zur Verbesserung der Sanier- und Liquidierbarkeit im In- und Ausland sie
 vorbereitet oder bereits umgesetzt hat.
 
-23
+41
 
-24
+28
 
 Fassung gemäss Beilage Ziff. 1 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
 (AS 2016 1725).
 
 Bankenverordnung
 
-Art. 6524
+Art. 6542
 
 952.02
 
@@ -1681,13 +1993,13 @@ Rabatte auf den zusätzlichen verlustabsorbierenden Mitteln
 
 1 Die FINMA gewährt Rabatte auf den zusätzlichen Mitteln nach den Artikeln 132
 
-und 133 ERV25, soweit die systemrelevante Bank mit Massnahmen nach Artikel 66
+und 133 ERV43, soweit die systemrelevante Bank mit Massnahmen nach Artikel 66
 ihre Sanier- und Liquidierbarkeit im In- und Ausland mit hoher Wahrscheinlichkeit
 verbessert. Sie berücksichtigt dabei, wie weit diese Massnahmen im In- und Ausland
 umgesetzt worden sind.
 2 Dies gilt nicht für die Erfüllung der Anforderungen von Artikel 9 Absatz 2 Buch-
 
-stabe d BankG26.
+stabe d BankG44.
 Art. 66
 
 Massnahmen zur Verbesserung der Sanier- und Liquidierbarkeit
@@ -1703,17 +2015,17 @@ strukturelle Verbesserungen und Entflechtungen durch:
 3. Eliminierung oder Verminderung faktischer Beistandszwänge, insbesondere durch Bildung einer unabhängigen Führungsstruktur,
 4. Reduktion geografischer oder bilanzieller Asymmetrien;
 
-b.27 finanzielle Entflechtungen zur Begrenzung der Ansteckungsrisiken durch:
+b.45 finanzielle Entflechtungen zur Begrenzung der Ansteckungsrisiken durch:
 1. Reduktion der Kapitalbeteiligungen unter den juristischen Einheiten auf
 gleicher Ebene,
 2. Beschränkung der Gewährung unbesicherter Kredite und Garantien unter juristischen Einheiten auf gleicher Ebene innerhalb der Finanzgruppe,
 3. Schaffung einer Anreizstruktur zu möglichst marktnaher konzerninterner Finanzierung;
 c.
 
-24
-25
-26
-27
+42
+43
+44
+45
 
 operative Entflechtung zur Sicherung von Daten und zur Weiterführung
 wichtiger betrieblicher Dienstleistungen durch:
@@ -1727,7 +2039,7 @@ SR 952.0
 Fassung gemäss Anhang 1 Ziff. 11 der Finanzmarktinfrastrukturverordnung vom
 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
 
-25
+29
 
 952.02
 
@@ -1738,7 +2050,7 @@ Art. 67
 
 Aufhebung eines anderen Erlasses
 
-Die Bankenverordnung vom 17. Mai 197228 wird aufgehoben.
+Die Bankenverordnung vom 17. Mai 197246 wird aufgehoben.
 Art. 68
 
 Änderung anderer Erlasse
@@ -1758,18 +2070,18 @@ die Einzelheiten.
 und immaterielle Werte muss bis spätestens am 1. Januar 2020 umgesetzt werden.
 Die nicht erfassten unrealisierten Verluste sind im Anhang zur Jahresrechnung
 offenzulegen.
-3 Die nach Artikel 124a ERV29 international tätigen systemrelevanten Banken
+3 Die nach Artikel 124a ERV47 international tätigen systemrelevanten Banken
 müssen die Massnahmen des Schweizer Notfallplans nach Artikel 60 Absatz 3 bis
 zum 31. Dezember 2019 vorbereitend umsetzen, soweit dies für die ununterbrochene
 Weiterführung systemrelevanter Funktionen notwendig ist. Die FINMA kann diese
-Frist in begründeten Fällen erstrecken.30
+Frist in begründeten Fällen erstrecken.48
 4 Die Erstellung und Publikation des Zwischenabschlusses 2015 ist nach bisherigem
 
 Recht erlaubt. Ausgenommen ist die Regelung gemäss Artikel 23b Absatz 1 des
 bisherigen Rechts.
 5 Für die Umsetzung der Massnahmen nach Artikel 12 Absatz 2bis kann die FINMA
 
-unter Berücksichtigung anerkannter internationaler Standards den Banken angemessene Fristen einräumen.31
+unter Berücksichtigung anerkannter internationaler Standards den Banken angemessene Fristen einräumen.49
 Art. 70
 
 Inkrafttreten
@@ -1779,13 +2091,13 @@ Inkrafttreten
 
 mäss 4. Kapitel für das Geschäftsjahr erlauben, das vor dem Inkrafttreten dieser
 Verordnung beginnt.
-28
+46
 
-29
+47
+48
+49
+
 30
-31
-
-26
 
 [1972 821, 1989 1772, 1995 253, 1996 45 3094, 1997 85 Art. 57 Ziff. 1, 1998 16, 2003
 4077, 2004 2777 2875, 2005 4849, 2006 4307 Anhang 7 Ziff. 1, 2008 1199 5363 Anhang
@@ -1904,7 +2216,7 @@ Negative Wiederbeschaffungswerte derivativer Finanzinstrumente
 Verpflichtungen aus übrigen Finanzinstrumenten mit
 Fair-Value-Bewertung
 
-27
+31
 
 952.02
 
@@ -2023,7 +2335,7 @@ Zinsaufwand
 
 Brutto-Erfolg Zinsengeschäft (1.1 + 1.2 + 1.3 – 1.4)
 
-28
+32
 
 952.02
 
@@ -2154,7 +2466,7 @@ auf
 Weitere, im Einzelfall wesentliche Positionen sind in der Erfolgsrechnung oder im
 Anhang zusätzlich auszuweisen.
 In der Erfolgsrechnung sind die Vorjahreszahlen der entsprechenden Periode anzugeben.
-29
+33
 
 952.02
 
@@ -2187,7 +2499,7 @@ Der Eigenkapitalnachweis zeigt für die Berichtsperiode tabellarisch für jede w
 E. Anhang
 Der Anhang ist wie folgt zu gliedern:
 
-30
+34
 
 a.
 
@@ -2267,7 +2579,7 @@ des Berichtsjahres,
 17. Darstellung des Gesellschaftskapitals,
 18. Anzahl und Wert von Beteiligungsrechten oder Optionen auf solche
 Rechte für alle Leitungs- und Verwaltungsorgane sowie für die Mitarbeiterinnen und Mitarbeiter und Angaben zu allfälligen Mitarbeiterbeteiligungsplänen,
-31
+35
 
 952.02
 
@@ -2277,9 +2589,9 @@ Banken und Sparkassen
 20. Angabe der wesentlichen Beteiligten,
 21. Angaben über die eigenen Kapitalanteile und die Zusammensetzung des
 Eigenkapitals,
-22. Angaben gemäss der Verordnung vom 20. November 201332 gegen
+22. Angaben gemäss der Verordnung vom 20. November 201350 gegen
 übermässige Vergütungen bei börsenkotierten Aktiengesellschaften und
-Artikel 663c Absatz 3 OR33 für Banken, deren Beteiligungstitel kotiert
+Artikel 663c Absatz 3 OR51 für Banken, deren Beteiligungstitel kotiert
 sind,
 23. Darstellung der Fälligkeitsstruktur der Finanzinstrumente,
 24. Darstellung der Aktiven und Passiven aufgegliedert nach In- und Ausland gemäss Domizilprinzip,
@@ -2289,10 +2601,10 @@ sind,
 27. Darstellung der Aktiven und Passiven aufgegliedert nach den für die
 Bank wesentlichsten Währungen;
 
-32
-33
+50
+51
 
-32
+36
 
 j.
 
@@ -2328,7 +2640,7 @@ Bankenverordnung
 39. Darstellung von laufenden und latenten Steuern und Angabe des Steuersatzes,
 40. Angaben und Erläuterungen zum Ergebnis je Beteiligungsrecht bei kotierten Banken, deren Beteiligungstitel kotiert sind.
 
-33
+37
 
 952.02
 
@@ -2339,11 +2651,11 @@ Anhang 2
 
 Änderung anderer Erlasse
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…34
+…52
 
-34
+52
 
-34
+38
 
 Die Änderungen können unter AS 2014 1269 konsultiert werden.
 
@@ -2351,7 +2663,7 @@ Die Änderungen können unter AS 2014 1269 konsultiert werden.
 
 Bankenverordnung
 
-Anhang 335
+Anhang 353
 (Art. 2 Abs. 2 und 3)
 
 Kategorisierung der Banken
@@ -2394,7 +2706,7 @@ Verwaltete Vermögen
 Privilegierte Einlagen
 Mindesteigenmittel
 
-35
+53
 
 >
 >
@@ -2441,10 +2753,10 @@ Mindesteigenmittel
 Eingefügt durch Beilage Ziff. 1 der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
 (AS 2016 1725).
 
-35
+39
 
 952.02
 
-36
+40
 
 Banken und Sparkassen
