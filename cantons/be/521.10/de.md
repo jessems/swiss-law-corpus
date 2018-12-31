@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "521.10"
 title: "Kantonale Verordnung über den Bevölkerungsschutz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/111952/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/111960/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20784"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Kantonale Verordnung über den Bevölkerungsschutz (Kantonale
 Bevölkerungsschutzverordnung, KBSV)
-vom 22.10.2014 (Stand 01.01.2015)
+vom 22.10.2014 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 90 des Kantonalen Bevölkerungsschutz- und Zivilschutzgesetzes vom 19. März 2014 (KBZG)1),
@@ -164,7 +164,7 @@ Fachbereichen und Dritten Einsitz.
 
 6
 
-Die Chefin oder der Chef Führungsstab ernennt dessen Mitglieder im Einver nehmen mit den betroffenen Ämtern. Die Partnerorganisationen des Bevölkerungsschutzes sind im Führungsstab zwingend vertreten, je nach Lage und Ereignis nehmen zusätzlich Vertreterinnen und Vertreter von Partnern, Fachbereichen und Dritten Einsitz.
+Die Chefin oder der Chef Führungsstab ernennt dessen Mitglieder im Einvernehmen mit den betroffenen Ämtern. Die Partnerorganisationen des Bevölkerungsschutzes sind im Führungsstab zwingend vertreten, je nach Lage und Ereignis nehmen zusätzlich Vertreterinnen und Vertreter von Partnern, Fachbereichen und Dritten Einsitz.
 7
 
 Die Direktionen delegieren die benötigten Fachpersonen in die Gremien des
@@ -1404,19 +1404,9 @@ Koordinierter Sanitätsdienst
 1
 Die GEF kann Beiträge an die Kosten für die Anschaffung und den Unterhalt
 des sanitätsdienstlichen Schutzmaterials und der -infrastrukturen leisten.
-Art. 98
-Notfallplanung Naturgefahren
-1
-An die Kosten für die Erstellung einer Notfallplanung Naturgefahren leistet der
-Kanton den betroffenen Gemeinden, die die vom BSM festgelegten Voraussetzungen erfüllen, einen Beitrag von 25 Prozent der ausgewiesenen Gesamtkosten.
-2
+Art. 98 *
 
-Die Leistung von Bundesbeiträgen ist Voraussetzung für die Leistung von
-Kantonsbeiträgen.
-3
-
-Gemeinden, die eine Notfallplanung Naturgefahren erstellen, können beim
-BSM um einen Kantonsbeitrag ersuchen. Über Ausnahmen und die Priorisierung der Gemeinden entscheidet das BSM.
+…
 
 10 Vollzug und Rechtspflege
 Art. 99
@@ -1438,54 +1428,62 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2015 in Kraft.
 
+Bern, 22. Oktober 2014
+
 1)
 
 BSG 152.221.141
 
-29
-Bern, 22. Oktober 2014
-
-521.10
 Im Namen des Regierungsrates
 Die Präsidentin: Egger-Jenzer
 Der Staatsschreiber: Auer
+
+29
+
+521.10
+
+Änderungstabelle - nach Beschluss
+Beschluss
+22.10.2014
+12.09.2018
+
+Inkrafttreten
+01.01.2015
+01.01.2019
+
+Element
+Erlass
+Art. 98
+
+Änderung
+Erstfassung
+aufgehoben
+
+BAG-Fundstelle
+14-97
+18-065
 
 521.10
 
 30
 
-Änderungstabelle - nach Beschluss
-Beschluss
-22.10.2014
-
-Inkrafttreten
-01.01.2015
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-14-97
-
-31
-
-521.10
-
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 98
 
 Beschluss
 22.10.2014
+12.09.2018
 
 Inkrafttreten
 01.01.2015
+01.01.2019
 
 Änderung
 Erstfassung
+aufgehoben
 
 BAG-Fundstelle
 14-97
+18-065

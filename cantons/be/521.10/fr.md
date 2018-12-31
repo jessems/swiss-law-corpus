@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "521.10"
 title: "Kantonale Verordnung über den Bevölkerungsschutz"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/111952/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/111960/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20784"
 format: "pdf"
 ---
@@ -15,34 +15,28 @@ format: "pdf"
 
 Ordonnance
 cantonale sur la protection de la population (OCPP)
-du 22.10.2014 (état au 01.01.2015)
+du 22.10.2014 (état au 01.01.2019)
 
 Le Conseil-exécutif du canton de Berne,
-vu l’article 90 de la loi cantonale du 19 mars 2014 sur la protection de la
-population et sur la protection civile (LCPPCi) 1),
+vu l’article 90 de la loi cantonale du 19 mars 2014 sur la protection de la popu lation et sur la protection civile (LCPPCi)1),
 sur proposition de la Direction de la police et des affaires militaires,
 arrête:
 
 1 Généralités
 Art. 1
 1
-Dans le cadre de la maîtrise de catastrophes, de situations d’urgence,
-d’événements majeurs et de grandes manifestations, la présente ordonnance
-règle
+Dans le cadre de la maîtrise de catastrophes, de situations d’urgence, d’événements majeurs et de grandes manifestations, la présente ordonnance règle
 a
 
-les tâches et la collaboration des organisations partenaires et des
-domaines spécialisés,
+les tâches et la collaboration des organisations partenaires et des domaines spécialisés,
 b
 la conduite et l’organisation,
 c
-les tâches et les compétences pendant les phases de préparation,
-d’intervention et de remise en état et durant l’instruction,
+les tâches et les compétences pendant les phases de préparation, d’intervention et de remise en état et durant l’instruction,
 d
 la technique et l’infrastructure, et
 e
-les tâches et les compétences dans le domaine des ouvrages de
-protection et dans celui de l’approvisionnement économique.
+les tâches et les compétences dans le domaine des ouvrages de protection et dans celui de l’approvisionnement économique.
 2
 Elle règle le fonctionnement des institutions publiques et privées du système
 de santé, services de sauvetage sanitaires compris, ainsi que l’assistance et
@@ -54,29 +48,19 @@ Elle définit les principes de collaboration entre les autorités à tous les ni
 de l’administration et règle le financement.
 4
 
-Elle règle
-l’assurance
+Elle règle l’obligation d’intervention, l’instruction, l’indemnisation et l’assurance
 a
+b
 1)
 
-l’obligation
-
-d’intervention,
-
-l’instruction,
-
 des agents et agentes de l’administration cantonale,
+des spécialistes sollicités,
 
 RSB 521.1
 * Tableaux des modifications à la fin du document
 14-97
 
-l’indemnisation
-
-et
-
 521.10
-b
 c
 d
 e
@@ -85,7 +69,6 @@ g
 
 2
 
-des spécialistes sollicités,
 des membres des organes de conduite cantonaux,
 des institutions publiques et privées du système de santé et des services
 de sauvetage,
@@ -99,9 +82,7 @@ Art. 2
 Préparatifs
 1
 Les préparatifs comprennent l’ensemble des mesures prises par les autorités,
-par les organes de conduite à tous les niveaux et par les services
-d’intervention pour les cas de catastrophes, de situations d’urgence,
-d’événements majeurs et de grandes manifestations. Ils incluent notamment
+par les organes de conduite à tous les niveaux et par les services d’intervention pour les cas de catastrophes, de situations d’urgence, d’événements majeurs et de grandes manifestations. Ils incluent notamment
 a
 b
 c
@@ -115,8 +96,7 @@ l’établissement de planifications des mesures d’urgence, de planifications
 d’intervention, d’analyses des dangers,
 les organisations d’alarme particulières pour les forces d’intervention et en
 vue de protéger la population,
-les mesures de prévention, lorsqu’un danger est imminent et que les
-procédures et processus ordinaires ne peuvent pas être mis en œuvre à
+les mesures de prévention, lorsqu’un danger est imminent et que les procédures et processus ordinaires ne peuvent pas être mis en œuvre à
 temps,
 la mise à disposition de matériel et d’infrastructures.
 
@@ -126,14 +106,12 @@ Intervention
 L’intervention comprend l’alarme, l’ensemble des mesures visant à maîtriser
 des catastrophes, des situations d’urgence et des événements majeurs, ainsi
 que les travaux de déblaiement immédiats; elle inclut en particulier les mesures
-visant à empêcher de nouveaux dommages majeurs et à assurer la
-sauvegarde à brève échéance d’infrastructures vitales.
+visant à empêcher de nouveaux dommages majeurs et à assurer la sauvegarde à brève échéance d’infrastructures vitales.
 Art. 4
 Remise en état
 1
 La remise en état après une catastrophe ou un événement majeur comprend
-tous les autres travaux de déblaiement et l’ensemble des mesures visant à
-rétablir les conditions normales.
+tous les autres travaux de déblaiement et l’ensemble des mesures visant à ré tablir les conditions normales.
 
 3
 
@@ -144,19 +122,16 @@ rétablir les conditions normales.
 Art. 5
 1
 En règle générale, aucune personne n’est engagée dans un organe de
-conduite de quelque niveau qu’il s’agisse si elle n’est pas en mesure
-d’intervenir parce qu’elle exerce d’autres fonctions. La suppléance des
-titulaires de chaque fonction doit être assurée.
+conduite de quelque niveau qu’il s’agisse si elle n’est pas en mesure d’intervenir parce qu’elle exerce d’autres fonctions. La suppléance des titulaires de
+chaque fonction doit être assurée.
 
 3.2 Canton
 Art. 6
 1
 L’organe de conduite cantonal (OCCant) est composé d’un groupe de base,
 d’un état-major de planification et d’un état-major de conduite. Le chef ou la
-cheffe de l’OCCant peut demander la constitution d’états-majors
-supplémentaires à la Direction de la police et des affaires militaires (POM). La
-POM définit les tâches principales des états-majors et des unités de l’OCCant
-dans un règlement.
+cheffe de l’OCCant peut demander la constitution d’états-majors supplémentaires à la Direction de la police et des affaires militaires (POM). La POM définit
+les tâches principales des états-majors et des unités de l’OCCant dans un règlement.
 2
 
 Les fonctions suivantes sont obligatoirement représentées au sein du groupe
@@ -174,20 +149,16 @@ chef ou cheffe de la communication,
 chef ou cheffe du secrétariat de l’OCCant.
 3
 Le chef ou la cheffe de l’état-major cantonal de liaison territoriale est membre
-du groupe de base de l’OCCant avec une voix consultative. Il ou elle est
-nommée par le commandant ou la commandante de la région territoriale 1.
+du groupe de base de l’OCCant avec une voix consultative. Il ou elle est nommée par le commandant ou la commandante de la région territoriale 1.
 4
 
 Le chef ou la cheffe de l’OCCant dirige le groupe de base et nomme les
 membres de l’état-major de planification, d’entente avec les offices concernés.
 5
 
-La fonction de chef ou cheffe de l’état-major de planification peut être
-occupée par le chef ou la cheffe de l’OCCant. Les organisations partenaires de
-la protection de la population sont obligatoirement représentées au sein de
-l’état-major de planification; d’autres représentants et représentantes de
-partenaires, de domaines spécialisés et de tiers y siègent, en fonction du
-mandat de planification.
+La fonction de chef ou cheffe de l’état-major de planification peut être occupée par le chef ou la cheffe de l’OCCant. Les organisations partenaires de la
+protection de la population sont obligatoirement représentées au sein de l’étatmajor de planification; d’autres représentants et représentantes de partenaires,
+de domaines spécialisés et de tiers y siègent, en fonction du mandat de planification.
 
 521.10
 
@@ -195,11 +166,9 @@ mandat de planification.
 
 6
 
-Le chef ou la cheffe de l’état-major de conduite en nomme les membres
-d’entente avec les offices concernés. Les organisations partenaires de la
-protection de la population sont obligatoirement représentées au sein de l’étatmajor de conduite; d’autres représentants et représentantes de partenaires, de
-domaines spécialisés et de tiers y siègent, en fonction de la situation et de
-l’événement.
+Le chef ou la cheffe de l’état-major de conduite en nomme les membres d’entente avec les offices concernés. Les organisations partenaires de la protection
+de la population sont obligatoirement représentées au sein de l’état-major de
+conduite; d’autres représentants et représentantes de partenaires, de domaines spécialisés et de tiers y siègent, en fonction de la situation et de l’évé nement.
 7
 
 Les Directions délèguent aux comités de l’OCCant les spécialistes dont les
@@ -220,12 +189,10 @@ le gouvernement cantonal et l’information de la population.
 2
 
 Ils disposent d’un organe de conduite d’arrondissement administratif (OCAA),
-placé sous la direction d’un chef ou d’une cheffe. Le chef ou la cheffe est
-soutenu par un chef ou une cheffe d’état-major.
+placé sous la direction d’un chef ou d’une cheffe. Le chef ou la cheffe est sou tenu par un chef ou une cheffe d’état-major.
 3
 
-Les responsables des domaines spécialisés suivants sont obligatoirement
-représentés au sein de l’OCAA:
+Les responsables des domaines spécialisés suivants sont obligatoirement représentés au sein de l’OCAA:
 a
 b
 c
@@ -245,8 +212,7 @@ infrastructures,
 dangers naturels.
 4
 Les préfets et les préfètes nomment le chef ou la cheffe de l’OCAA et le chef
-ou la cheffe d’état-major. Ils nomment les responsables des domaines
-spécialisés sur proposition du chef ou de la cheffe de l’OCAA.
+ou la cheffe d’état-major. Ils nomment les responsables des domaines spécialisés sur proposition du chef ou de la cheffe de l’OCAA.
 5
 
 Le chef ou la cheffe de l’OCAA affecte au soutien à la conduite les personnes
@@ -282,8 +248,7 @@ OCRég
 Les communes constituent des OCRég dans la mesure des possibilités et
 après évaluation de l’analyse des dangers. Elles tiennent compte à cet effet
 des frontières qui séparent les arrondissements administratifs. Elles règlent les
-nominations, les responsabilités, les compétences et les finances dans le
-respect des prescriptions de l’OSSM.
+nominations, les responsabilités, les compétences et les finances dans le respect des prescriptions de l’OSSM.
 Art. 10
 Organisation des OCCne et des OCRég
 1
@@ -322,8 +287,7 @@ Analyse des dangers
 1
 Les communes établissent et révisent périodiquement l’analyse des dangers
 en tenant compte de l’évolution des dangers potentiels et des prescriptions de
-l’OSSM. Elles la tiennent à jour en permanence. Elles informent l’OCAA
-compétent et l’OSSM de toutes les adaptations auxquelles elles procèdent.
+l’OSSM. Elles la tiennent à jour en permanence. Elles informent l’OCAA compétent et l’OSSM de toutes les adaptations auxquelles elles procèdent.
 Art. 12
 Planifications des mesures d’urgence
 1
@@ -338,45 +302,35 @@ La capacité d’engagement comprend un système d’alarme opérationnel, le
 perfectionnement des organes de conduite et les infrastructures nécessaires.
 2
 
-Les chefs et cheffes des organes de conduite sont responsables de
-l’instruction des membres de leur organe de conduite et s’assurent de leur
-capacité d’engagement, qu’ils évaluent périodiquement.
+Les chefs et cheffes des organes de conduite sont responsables de l’instruction des membres de leur organe de conduite et s’assurent de leur capacité
+d’engagement, qu’ils évaluent périodiquement.
 Art. 14
 Directions et Chancellerie d’État
 1
-Les Directions et la Chancellerie d’État sont responsables de l’état de
-préparation adéquat de leurs unités administratives et de leurs spécialistes.
+Les Directions et la Chancellerie d’État sont responsables de l’état de préparation adéquat de leurs unités administratives et de leurs spécialistes.
 2
 
-Elles désignent des responsables de domaine chargés de préparer et
-d’exécuter des mesures visant à maîtriser des catastrophes et des situations
-d’urgence et à élaborer des bases de décision à l’attention du Conseil-exécutif.
+Elles désignent des responsables de domaine chargés de préparer et d’exécuter des mesures visant à maîtriser des catastrophes et des situations d’urgence et à élaborer des bases de décision à l’attention du Conseil-exécutif.
 3
 
-Elles font part au délégué ou à la déléguée du Conseil-exécutif pour les
-catastrophes et les situations d’urgence des demandes et des besoins
-découlant d’une catastrophe ou d’une situation d’urgence lorsqu’ils ne relèvent
-pas du domaine de compétence de la POM mais nécessitent une coordination
-générale.
+Elles font part au délégué ou à la déléguée du Conseil-exécutif pour les catastrophes et les situations d’urgence des demandes et des besoins découlant
+d’une catastrophe ou d’une situation d’urgence lorsqu’ils ne relèvent pas du domaine de compétence de la POM mais nécessitent une coordination générale.
+Art. 15
+Coordination des mesures préparatoires
+1
+La POM recense, en collaboration avec l’OCCant, les Directions et la Chancellerie d’État, les mesures préparatoires qui doivent être prises au sein de
+l’administration cantonale et soumet les propositions correspondantes au
+Conseil-exécutif pour décision.
 
 7
 
 521.10
 
-Art. 15
-Coordination des mesures préparatoires
-1
-La POM recense, en collaboration avec l’OCCant, les Directions et la
-Chancellerie d’État, les mesures préparatoires qui doivent être prises au sein
-de l’administration cantonale et soumet les propositions correspondantes au
-Conseil-exécutif pour décision.
-
 4.2 Alarme et communication
 Art. 16
 Moyens de communication
 1
-Les systèmes d’alarme et de transmission visés à l’article 45 LCPPCi
-comprennent
+Les systèmes d’alarme et de transmission visés à l’article 45 LCPPCi comprennent
 a
 b
 c
@@ -400,17 +354,13 @@ la Police cantonale et de l’OSSM.
 Art. 17
 Réseaux de communication
 1
-Les réseaux ordinaires de communication doivent être utilisés aussi
-longtemps que possible lors de catastrophes, de situations d’urgence et
-d’événements majeurs.
+Les réseaux ordinaires de communication doivent être utilisés aussi longtemps que possible lors de catastrophes, de situations d’urgence et d’événements majeurs.
 2
 
-L’OCCant et les OCAA utilisent en premier lieu les installations de
-transmission de la Police cantonale.
+L’OCCant et les OCAA utilisent en premier lieu les installations de transmission de la Police cantonale.
 3
 
-L’OSSM assure les flux de communication techniques nécessaires, en
-collaboration avec la Police cantonale. Il coordonne en particulier
+L’OSSM assure les flux de communication techniques nécessaires, en collaboration avec la Police cantonale. Il coordonne en particulier
 a
 b
 c
@@ -425,21 +375,19 @@ le contrôle périodique de la disponibilité des installations de transmission,
 l’information périodique du public au sujet de l’alarme et du comportement
 à adopter.
 
+Art. 18
+Réseaux de transmission particuliers
+1
+L’OCCant peut demander la mise en service de réseaux de transmission existants, en particulier pour les liaisons vocales.
+
 521.10
 
 8
 
-Art. 18
-Réseaux de transmission particuliers
-1
-L’OCCant peut demander la mise en service de réseaux de transmission
-existants, en particulier pour les liaisons vocales.
 2
 
-Il peut mettre en service des réseaux spéciaux pour assurer des liaisons
-supplémentaires et redondantes en cas de catastrophe, de situation d’urgence
-ou d’événement majeur. Par mesure de précaution, ces réseaux doivent être
-reliés, aux endroits appropriés, à ceux de la Confédération.
+Il peut mettre en service des réseaux spéciaux pour assurer des liaisons supplémentaires et redondantes en cas de catastrophe, de situation d’urgence ou
+d’événement majeur. Par mesure de précaution, ces réseaux doivent être reliés, aux endroits appropriés, à ceux de la Confédération.
 Art. 19
 Système de courrier
 1
@@ -457,9 +405,7 @@ d’alarme et de transmission cantonaux, en particulier de la mise en place, de
 l’exploitation et de la modernisation de la plate-forme d’alarme cantonale.
 2
 
-Ils édictent, d’entente avec les organisations partenaires directement
-concernées et dans le cadre des articles 27, 44 et 46 LCPPCi, des
-prescriptions portant sur
+Ils édictent, d’entente avec les organisations partenaires directement concernées et dans le cadre des articles 27, 44 et 46 LCPPCi, des prescriptions portant sur
 a
 b
 c
@@ -473,14 +419,12 @@ la prise en charge des frais.
 Art. 21
 2 OSSM
 1
-L’OSSM est l’organe cantonal de coordination pour les systèmes de
-déclenchement des sirènes de la Confédération.
+L’OSSM est l’organe cantonal de coordination pour les systèmes de déclenchement des sirènes de la Confédération.
 2
 
-Il édicte, en collaboration avec la Police cantonale, les prescriptions
-applicables au schéma directeur, à l’acquisition, à l’entretien, au stationnement,
-au regroupement et au déclenchement des sirènes, ainsi qu’au poste d’alarme
-de la commune.
+Il édicte, en collaboration avec la Police cantonale, les prescriptions applicables au schéma directeur, à l’acquisition, à l’entretien, au stationnement, au
+regroupement et au déclenchement des sirènes, ainsi qu’au poste d’alarme de
+la commune.
 3
 
 D’entente avec la Police cantonale, il est responsable de l’inspection de l’état
@@ -494,26 +438,20 @@ informe les communes et les partenaires en cas de panne ou de défaillance.
 Art. 22
 3 Police cantonale
 1
-La Police cantonale édicte, d’entente avec les services cantonaux
-compétents pour les organisations d’intervention, les prescriptions techniques
-nécessaires applicables à la convocation et à l’alarme des forces d’intervention
-et des organes de conduite, à la transmission sécurisée et au système de
-sécurité.
+La Police cantonale édicte, d’entente avec les services cantonaux compétents pour les organisations d’intervention, les prescriptions techniques nécessaires applicables à la convocation et à l’alarme des forces d’intervention et
+des organes de conduite, à la transmission sécurisée et au système de sécurité.
 Art. 23
 Deuxième liaison pour les appels d’urgence
 1
-Le Conseil-exécutif désigne par voie d’arrêté les infrastructures et
-installations critiques présentant un important potentiel de danger qui doivent
-disposer d’une deuxième liaison pour les appels d’urgence. Il contrôle et
-actualise la liste correspondante.
+Le Conseil-exécutif désigne par voie d’arrêté les infrastructures et installations critiques présentant un important potentiel de danger qui doivent disposer
+d’une deuxième liaison pour les appels d’urgence. Il contrôle et actualise la
+liste correspondante.
 Art. 24
 Raccordement aux installations d’alarme et de communication
 1
-Les unités administratives, les organes de conduite, les organisations
-partenaires de la protection de la population et les autres organisations liées
-par une convention de prestations sont tenus, dans le cadre des tâches qui
-leur incombent de par la loi et à leurs frais, de se raccorder aux installations
-d’alarme et de communication.
+Les unités administratives, les organes de conduite, les organisations partenaires de la protection de la population et les autres organisations liées par une
+convention de prestations sont tenus, dans le cadre des tâches qui leur in combent de par la loi et à leurs frais, de se raccorder aux installations d’alarme
+et de communication.
 Art. 25
 Alarme de la population
 1
@@ -523,8 +461,7 @@ a
 b
 
 les organes fédéraux (Centrale nationale d’alarme),
-les ouvrages spéciaux, en application de leur dispositif (ouvrages
-d’accumulation, centrale nucléaire),
+les ouvrages spéciaux, en application de leur dispositif (ouvrages d’accumulation, centrale nucléaire),
 c
 les organes de conduite,
 d
@@ -549,29 +486,25 @@ Art. 26
 Liaisons spéciales
 1
 La Police cantonale entretient des liaisons spéciales pour les communications
-de la Centrale nationale d’alarme, des autres cantons et des ouvrages
-présentant un important potentiel de danger.
+de la Centrale nationale d’alarme, des autres cantons et des ouvrages présentant un important potentiel de danger.
 
 4.3 Instruction, capacité d’engagement et collaboration
 Art. 27
 Normes
 1
 Les organisations partenaires de la protection de la population établissent des
-normes communes applicables à leur collaboration (langue de conduite,
-matériel, etc.).
+normes communes applicables à leur collaboration (langue de conduite, matériel, etc.).
 2
 
 A cet égard, elles tiennent compte de manière appropriée des prescriptions et
 normes émises par la Conférence gouvernementale des affaires militaires, de
 la protection civile et des sapeurs-pompiers, par la Conférence des directrices
-et directeurs des départements cantonaux de justice et police et par la
-Conférence des directrices et directeurs cantonaux de la santé.
+et directeurs des départements cantonaux de justice et police et par la Conférence des directrices et directeurs cantonaux de la santé.
 Art. 28
 Instruction à la conduite
 1
 L’OCCant coordonne, en collaboration avec les organisations partenaires de
-la protection de la population et les organes fédéraux compétents, les
-instructions à la conduite données dans le cadre de la présente ordonnance.
+la protection de la population et les organes fédéraux compétents, les instructions à la conduite données dans le cadre de la présente ordonnance.
 Art. 29
 OCCant et OCAA
 1
@@ -602,8 +535,7 @@ les prescriptions nécessaires.
 Art. 31
 Prestations au profit de tiers
 1
-L’OSSM peut proposer des prestations à des tiers dans le domaine de
-l’instruction.
+L’OSSM peut proposer des prestations à des tiers dans le domaine de l’instruction.
 2
 
 La facturation des prestations doit couvrir les frais qu’elles engendrent.
@@ -623,21 +555,18 @@ conduite en vertu de l’article 18, alinéa 4 LCPPCi.
 
 Si la maîtrise d’un événement majeur ne nécessite pas l’utilisation de moyens
 à l’échelle suprarégionale ou fédérale et que la remise en état puisse intervenir
-au moyen de forces locales, il est possible de renoncer à l’intervention de
-l’OCCant.
+au moyen de forces locales, il est possible de renoncer à l’intervention de l’OCCant.
 4
 
 Si la maîtrise d’événements locaux ou régionaux nécessite l’utilisation de
-moyens cantonaux ou fédéraux, l’OCCant gère la coordination de façon
-autonome et informe le Conseil-exécutif dès qu’il en a l’occasion.
+moyens cantonaux ou fédéraux, l’OCCant gère la coordination de façon autonome et informe le Conseil-exécutif dès qu’il en a l’occasion.
 Art. 33
 Compétences avant l’intervention de l’OCCant
 1
 Tant que l’OCCant n’est pas engagé,
 a
 
-l’OSSM coordonne l’attribution des moyens d’intervention de la
-Confédération et du canton;
+l’OSSM coordonne l’attribution des moyens d’intervention de la Confédération et du canton;
 b
 l’Office du médecin cantonal coordonne les moyens du système de santé;
 c
@@ -649,11 +578,9 @@ b
 c
 
 il soutient la Police cantonale dans l’exploitation de la cellule d’urgence;
-il examine, dans le cadre du suivi des catastrophes et des situations
-d’urgence, si les objectifs fixés pour les moyens d’intervention et la
-conduite ont été atteints;
-il coordonne l’aide au niveau supralocal des moyens de la protection
-civile.
+il examine, dans le cadre du suivi des catastrophes et des situations d’urgence, si les objectifs fixés pour les moyens d’intervention et la conduite
+ont été atteints;
+il coordonne l’aide au niveau supralocal des moyens de la protection civile.
 
 521.10
 
@@ -676,8 +603,7 @@ Elle met à disposition les installations de conduite nécessaires.
 
 4
 
-Elle détermine le moment où elle transmet, après accord préalable, la
-coordination de la maîtrise de l’événement à l’organe de conduite compétent.
+Elle détermine le moment où elle transmet, après accord préalable, la coordination de la maîtrise de l’événement à l’organe de conduite compétent.
 5
 
 Elle peut faire appel au soutien des organes de conduite.
@@ -685,9 +611,8 @@ Elle peut faire appel au soutien des organes de conduite.
 Art. 35
 Grandes manifestations
 1
-Si, en cas de grande manifestation, la disponibilité et l’intervention des
-organisations partenaires de la protection de la population sont nécessaires en
-plus des forces d’interventions locales ou régionales, ou que ces organisations
+Si, en cas de grande manifestation, la disponibilité et l’intervention des organisations partenaires de la protection de la population sont nécessaires en plus
+des forces d’interventions locales ou régionales, ou que ces organisations
 soient concernées d’une autre manière, le chef ou la cheffe de l’état-major de
 conduite de l’OCCant établit l’organisation de la conduite pour ce qui est du
 canton, en tenant compte de la situation actuelle dans ce dernier et d’entente
@@ -702,19 +627,14 @@ Art. 36
 Situation
 1
 Les organes de conduite engagés à tous les niveaux informent les services
-qui leur sont hiérarchiquement subordonnés et supérieurs, ainsi que les
-régions voisines de l’évolution de la situation.
+qui leur sont hiérarchiquement subordonnés et supérieurs, ainsi que les régions voisines de l’évolution de la situation.
 2
 
-En cas d’intervention ou de danger, le préfet ou la préfète informe en
-permanence les OCCne et OCRég concernés et l’OCCant de l’évolution de la
-situation au sein de leur arrondissement administratif.
+En cas d’intervention ou de danger, le préfet ou la préfète informe en permanence les OCCne et OCRég concernés et l’OCCant de l’évolution de la situation au sein de leur arrondissement administratif.
 Art. 37
 Information
 1
-Le Conseil-exécutif définit les compétences en cas de catastrophe, de
-situation d’urgence et d’événement majeur relevant du champ d’activités de
-plusieurs Directions et règle la communication.
+Le Conseil-exécutif définit les compétences en cas de catastrophe, de situation d’urgence et d’événement majeur relevant du champ d’activités de plusieurs Directions et règle la communication.
 
 13
 
@@ -723,9 +643,9 @@ plusieurs Directions et règle la communication.
 Art. 38
 Délégué ou déléguée du Conseil-exécutif
 1
-Le délégué ou la déléguée du Conseil-exécutif assure, dans les cas de
-catastrophe et de situation d’urgence, la liaison de l’OCCant avec le Conseilexécutif et avec les Directions. Il ou elle veille à la préparation des arrêtés
-urgents du Conseil-exécutif et au traitement des affaires interdirectionnelles.
+Le délégué ou la déléguée du Conseil-exécutif assure, dans les cas de catastrophe et de situation d’urgence, la liaison de l’OCCant avec le Conseil-exécutif
+et avec les Directions. Il ou elle veille à la préparation des arrêtés urgents du
+Conseil-exécutif et au traitement des affaires interdirectionnelles.
 2
 
 Il ou elle est membre de l’état-major de conduite de l’OCCant ainsi que des
@@ -737,16 +657,13 @@ d’une voix consultative.
 Art. 39
 Principes
 1
-Les institutions compétentes selon la loi du 13 juin 2013 sur les soins
-hospitaliers (LSH)1) créent les conditions nécessaires pour que les patients et
-les patientes puissent, même en cas de catastrophe ou en situation d’urgence,
-selon les possibilités,
+Les institutions compétentes selon la loi du 13 juin 2013 sur les soins hospitaliers (LSH)1) créent les conditions nécessaires pour que les patients et les patientes puissent, même en cas de catastrophe ou en situation d’urgence, selon
+les possibilités,
 a
 b
 c
 
-être traités, soignés et assistés selon les principes de la médecine
-individuelle;
+être traités, soignés et assistés selon les principes de la médecine individuelle;
 être envoyés dans un hôpital dans un délai de six heures au plus;
 être traités dans un hôpital dans les 24 heures.
 
@@ -754,17 +671,15 @@ Art. 40
 Personnel médical non professionnel
 1
 En cas de catastrophe ou de situation d’urgence, il est possible d’engager, en
-plus du personnel médical et paramédical professionnel ordinaire, des
-personnes disposant d’une formation sanitaire et à même de s’acquitter de
-tâches d’assistance et d’encadrement.
+plus du personnel médical et paramédical professionnel ordinaire, des personnes disposant d’une formation sanitaire et à même de s’acquitter de tâches
+d’assistance et d’encadrement.
 Art. 41
 Service sanitaire coordonné
 1
 L’Office du médecin cantonal planifie et dirige le Service sanitaire coordonné.
 2
 
-Avec le concours de la centrale d’appels sanitaires urgents, il coordonne
-l’occupation des lits d’hôpitaux en cas de catastrophe, de situation d’urgence et
+Avec le concours de la centrale d’appels sanitaires urgents, il coordonne l’occupation des lits d’hôpitaux en cas de catastrophe, de situation d’urgence et
 d’événement majeur.
 
 1)
@@ -781,8 +696,7 @@ Représentant ou représentante du système de santé au sein de
 l’OCCant
 1
 Le représentant ou la représentante du système de santé au sein de l’étatmajor de conduite de l’OCCant est responsable d’assurer que les moyens et
-les infrastructures, en personnel et en matériel, nécessaires aux secteurs
-d’intervention soient les mêmes que ceux disponibles en temps normal.
+les infrastructures, en personnel et en matériel, nécessaires aux secteurs d’in tervention soient les mêmes que ceux disponibles en temps normal.
 2
 
 Il ou elle propose au Conseil-exécutif de limiter ou de suspendre le libre choix
@@ -810,9 +724,8 @@ moyens requis en personnel, à l’organisation médicale d’intervention en ca
 d’urgence et à l’organisation des services de sauvetage.
 2
 
-Afin d’assurer la sécurité de l’assistance, elle veille à l’organisation du
-stockage et de l’approvisionnement des hôpitaux en médicaments et en
-matériel sanitaire de consommation.
+Afin d’assurer la sécurité de l’assistance, elle veille à l’organisation du stockage et de l’approvisionnement des hôpitaux en médicaments et en matériel
+sanitaire de consommation.
 3
 
 Elle détermine le type et la quantité des médicaments et du matériel sanitaire
@@ -821,9 +734,7 @@ Art. 45
 Hôpitaux, cliniques et services de sauvetage
 1
 Les hôpitaux, cliniques et services de sauvetage élaborent un plan d’urgence
-et de catastrophe en vue de la maîtrise de catastrophes, de situations
-d’urgence ou d’événements majeurs; ils préparent à cet effet les moyens et
-infrastructures requis.
+et de catastrophe en vue de la maîtrise de catastrophes, de situations d’urgence ou d’événements majeurs; ils préparent à cet effet les moyens et infra structures requis.
 2
 
 La SAP édicte les prescriptions nécessaires.
@@ -866,9 +777,7 @@ d’assistance spirituelle.
 Art. 48
 Compétence et organisation
 1
-L’OSSM dispose d’un secrétariat chargé de prendre les mesures de
-préparation et de coordination nécessaires pour assurer l’aide psychologique
-et spirituelle d’urgence.
+L’OSSM dispose d’un secrétariat chargé de prendre les mesures de préparation et de coordination nécessaires pour assurer l’aide psychologique et spirituelle d’urgence.
 2
 
 Ce secrétariat dirige, recrute et forme le personnel du Care Team du canton
@@ -886,18 +795,16 @@ dans le cadre du service militaire ou de la protection civile.
 2
 
 Ceux d’entre eux qui ne sont pas astreints au service sont incorporés dans la
-protection civile en tant que volontaires, sous réserve des dispositions de
-l’article 15 de la loi fédérale du 4 octobre 2002 sur la protection de la
-population et sur la protection civile (LPPCi) 1) et de l’article 3 de l’ordonnance
-cantonale du 3 décembre 2014 sur la protection civile (OCPCi) 2).
+protection civile en tant que volontaires, sous réserve des dispositions de l’article 15 de la loi fédérale du 4 octobre 2002 sur la protection de la population et
+sur la protection civile (LPPCi)1) et de l’article 3 de l’ordonnance cantonale du 3
+décembre 2014 sur la protection civile (OCPCi) 2).
 
 6.4 Assistance aux personnes en quête de protection
 Art. 50
 Personnes en quête de protection
 1
-Les personnes en quête de protection sont des civils qui, à la suite d’une
-catastrophe, d’une situation d’urgence ou d’un événement majeur, ont perdu
-leur logis et doivent être assistés.
+Les personnes en quête de protection sont des civils qui, à la suite d’une catastrophe, d’une situation d’urgence ou d’un événement majeur, ont perdu leur
+logis et doivent être assistés.
 Art. 51
 Mandat
 1
@@ -907,19 +814,15 @@ au bien-être des personnes hébergées.
 Art. 52
 Communes
 1
-Les communes sont compétentes pour l’hébergement et l’assistance des
-civils en quête de protection en cas de catastrophe, de situation d’urgence ou
-d’événement majeur et mettent à cet effet les infrastructures appropriées à
-disposition.
+Les communes sont compétentes pour l’hébergement et l’assistance des civils en quête de protection en cas de catastrophe, de situation d’urgence ou
+d’événement majeur et mettent à cet effet les infrastructures appropriées à disposition.
 Art. 53
 Services concernés
 1
-L’assistance aux personnes en quête de protection est assurée par la
-collaboration
+L’assistance aux personnes en quête de protection est assurée par la collaboration
 a
 
-des services cantonaux et communaux compétents et de leurs
-organisations,
+des services cantonaux et communaux compétents et de leurs organisations,
 b
 de la protection civile,
 c
@@ -972,14 +875,11 @@ en déterminant l’ampleur et la nature des infrastructures, médicaments et
 matériel de consommation et en veillant à l’organisation des stocks et de
 la distribution;
 e
-en établissant, en collaboration avec l’Hôpital vétérinaire, un plan
-d’affectation des infrastructures de ce dernier.
+en établissant, en collaboration avec l’Hôpital vétérinaire, un plan d’affectation des infrastructures de ce dernier.
 2
 Pour les autres catastrophes, situations d’urgence et événements majeurs, il
-apporte son soutien aux institutions compétentes dans la mesure où des
-élevages, des abattoirs et des entreprises d’élimination des déchets animaux
-sont concernés. A cet effet, il peut formuler des recommandations pour les
-détenteurs et détentrices d’animaux.
+apporte son soutien aux institutions compétentes dans la mesure où des élevages, des abattoirs et des entreprises d’élimination des déchets animaux sont
+concernés. A cet effet, il peut formuler des recommandations pour les détenteurs et détentrices d’animaux.
 
 7 Approvisionnement économique
 7.1 Organes
@@ -990,16 +890,7 @@ a
 b
 
 la POM,
-le secrétariat rattaché à l’OSSM
-l’approvisionnement économique (OCAE),
-
-de
-
-l’Office
-
-cantonal
-
-de
+le secrétariat rattaché à l’OSSM de l’Office cantonal de l’approvisionnement économique (OCAE),
 
 521.10
 c
@@ -1009,12 +900,10 @@ f
 
 18
 
-les Directions et les unités organisationnelles de l’administration
-cantonale compétentes en la matière,
+les Directions et les unités organisationnelles de l’administration cantonale compétentes en la matière,
 les institutions privées et les particuliers liés par un contrat,
 les préfets et les préfètes,
-les autorités communales compétentes et leur office communal de
-l’approvisionnement économique (OAE).
+les autorités communales compétentes et leur office communal de l’approvisionnement économique (OAE).
 
 7.2 Organisation, tâches et compétences des organes à l’échelon du
 canton
@@ -1037,9 +926,7 @@ b
 c
 
 de veiller à la planification, à la préparation, à la décision et à l’exécution
-de l’ensemble des mesures et des tâches dans tous les domaines de
-l’approvisionnement économique, sous réserve de l’attribution des tâches
-indiquées ci-après à d’autres services administratifs;
+de l’ensemble des mesures et des tâches dans tous les domaines de l’approvisionnement économique, sous réserve de l’attribution des tâches indiquées ci-après à d’autres services administratifs;
 de coordonner l’activité des organes de l’approvisionnement économique
 en leur donnant d’éventuelles instructions, sous réserve de la compétence
 spécifique des Directions;
@@ -1051,8 +938,7 @@ Directions, Chancellerie d’État
 1
 Les Directions et la Chancellerie d’Etat désignent les responsables pour
 chaque domaine de l’approvisionnement économique, lesquels veillent à la
-mise en oeuvre des mesures d’approvisionnement économique selon les
-prescriptions de l’OCAE.
+mise en oeuvre des mesures d’approvisionnement économique selon les prescriptions de l’OCAE.
 Art. 60
 Préfets et préfètes
 1
@@ -1066,8 +952,7 @@ accomplir.
 
 2
 
-Ils vérifient périodiquement les travaux préparatoires des OAE selon les
-prescriptions de l’OCAE.
+Ils vérifient périodiquement les travaux préparatoires des OAE selon les prescriptions de l’OCAE.
 
 7.3 Organisation, tâches et compétences des organes à l’échelon
 communal
@@ -1084,8 +969,7 @@ Art. 62
 Tâches de l’OAE
 1
 L’OAE prend les mesures préparatoires pour assurer l’approvisionnement de
-la commune en biens et services d’importance vitale conformément aux
-instructions de l’OCAE.
+la commune en biens et services d’importance vitale conformément aux instructions de l’OCAE.
 2
 
 Il exécute, dans son domaine de compétence, les mesures ordonnées par
@@ -1095,12 +979,10 @@ l’OCAE.
 Art. 63
 OCAE
 1
-Les membres de l’OCAE suivent l’instruction de base dispensée par la
-Confédération dans l’année qui suit leur prise de fonction.
+Les membres de l’OCAE suivent l’instruction de base dispensée par la Confédération dans l’année qui suit leur prise de fonction.
 2
 
-Ils suivent les cours de perfectionnement spécifiques dispensés par la
-Confédération.
+Ils suivent les cours de perfectionnement spécifiques dispensés par la Confédération.
 Art. 64
 OAE
 1
@@ -1145,16 +1027,13 @@ pièces.
 Art. 67
 Protection des biens culturels
 1
-En cas de projets de construction, les propriétaires et les détenteurs ou
-détentrices de biens culturels mobiliers sont tenus de construire ou de tolérer
-des abris destinés à protéger ces biens, dans les limites des possibilités
-techniques.
+En cas de projets de construction, les propriétaires et les détenteurs ou détentrices de biens culturels mobiliers sont tenus de construire ou de tolérer des
+abris destinés à protéger ces biens, dans les limites des possibilités techniques.
 Art. 68
 Adaptation d’abris
 1
 Les demandes d’adaptation d’abris privés ou publics sont soumises à l’OSSM
-par l’entremise de la commune. L’OSSM statue conformément aux
-prescriptions de la Confédération et sur proposition de la commune.
+par l’entremise de la commune. L’OSSM statue conformément aux prescriptions de la Confédération et sur proposition de la commune.
 Art. 69
 Désaffectation d’abris
 1
@@ -1166,10 +1045,7 @@ L’OSSM statue conformément aux prescriptions de la Confédération et sur
 proposition de la commune.
 3
 
-En cas de désaffectation d’abris publics ou de constructions protégées, le
-calcul de la contribution cantonale à rembourser tient compte de manière
-appropriée des amortissements, conformément à l’article 39a de l’ordonnance
-fédérale du 5 décembre 2003 sur la protection civile (OPCi) 1).
+En cas de désaffectation d’abris publics ou de constructions protégées, le calcul de la contribution cantonale à rembourser tient compte de manière appropriée des amortissements, conformément à l’article 39a de l’ordonnance fédérale du 5 décembre 2003 sur la protection civile (OPCi) 1).
 
 1)
 
@@ -1183,8 +1059,7 @@ RS 520.11
 Art. 70
 Contrôle final des nouveaux abris et des abris modernisés
 1
-La commune procède au contrôle final des abris privés nouveaux ou
-modernisés et ordonne l’élimination des défauts.
+La commune procède au contrôle final des abris privés nouveaux ou modernisés et ordonne l’élimination des défauts.
 2
 
 Elle informe l’OSSM de l’exécution du contrôle.
@@ -1199,14 +1074,12 @@ Règlement de la préparation à l’utilisation et de l’application de
 mesures visant à la régulation de la construction d’abris
 1
 Les communes sont responsables, compte tenu des prescriptions fédérales
-et cantonales, de régler la préparation à l’utilisation des constructions et de
-l’infrastructure technique ainsi que des moyens en personnel et en matériel
-dans le domaine des abris.
+et cantonales, de régler la préparation à l’utilisation des constructions et de l’infrastructure technique ainsi que des moyens en personnel et en matériel dans
+le domaine des abris.
 2
 
-Elles règlent l’application des mesures visant à la régulation de la
-construction d’abris ainsi qu’au maintien de la valeur et à la préparation à
-l’exploitation des abris et des constructions protégées.
+Elles règlent l’application des mesures visant à la régulation de la construction d’abris ainsi qu’au maintien de la valeur et à la préparation à l’exploitation
+des abris et des constructions protégées.
 Art. 72
 Contrôle périodique des abris (CPA)
 1
@@ -1224,13 +1097,11 @@ Seul le personnel de contrôle formé par l’OSSM est habilité à intervenir.
 Art. 73
 Principe
 1
-La commune affecte la population résidante permanente à des abris au
-minimum tous les cinq ans, dans le respect des prescriptions de la
-Confédération et de l’OSSM.
+La commune affecte la population résidante permanente à des abris au minimum tous les cinq ans, dans le respect des prescriptions de la Confédération
+et de l’OSSM.
 2
 
-L’affectation peut dépasser les frontières communales, dans la limite du
-territoire de l’organisation de protection civile.
+L’affectation peut dépasser les frontières communales, dans la limite du territoire de l’organisation de protection civile.
 3
 
 Elle ne peut porter que sur des abris en parfait état.
@@ -1242,28 +1113,22 @@ Elle ne peut porter que sur des abris en parfait état.
 Art. 74
 Bâtiments industriels ou commerciaux
 1
-Les communes peuvent prendre en compte des abris construits dans des
-espaces de travail (p. ex. bâtiments industriels ou commerciaux), pour autant
+Les communes peuvent prendre en compte des abris construits dans des espaces de travail (p. ex. bâtiments industriels ou commerciaux), pour autant
 qu’une affectation de la population y soit possible et supportable, et que les
 conditions d’exploitation le permettent.
 Art. 75
 Maisons et appartements de vacances
 1
 Les maisons de vacances et les bâtiments comprenant des appartements de
-vacances sont soumis à la même obligation de construction d’abris ou de
-versement de contributions de remplacement que les maisons d’habitation
-normales, conformément à l’article 46, alinéa 2 LPPCi.
+vacances sont soumis à la même obligation de construction d’abris ou de versement de contributions de remplacement que les maisons d’habitation normales, conformément à l’article 46, alinéa 2 LPPCi.
 2
 
-L’abri d’une maison de vacances ou d’un bâtiment comprenant des
-appartements de vacances qui contient plus de cinq places peut être inscrit à
-l’inventaire des abris établi par la commune, sous déduction d’un minimum de
-deux places pour les propriétaires de chaque maison ou appartement de
-vacances, et utilisé pour l’affectation de la population résidante permanente.
+L’abri d’une maison de vacances ou d’un bâtiment comprenant des appartements de vacances qui contient plus de cinq places peut être inscrit à l’inventaire des abris établi par la commune, sous déduction d’un minimum de deux
+places pour les propriétaires de chaque maison ou appartement de vacances,
+et utilisé pour l’affectation de la population résidante permanente.
 3
 
-La commune n’est pas tenue de réserver une place dans un abri pour les
-propriétaires de maisons de vacances ne disposant pas d’abri.
+La commune n’est pas tenue de réserver une place dans un abri pour les propriétaires de maisons de vacances ne disposant pas d’abri.
 
 8.4 Contributions de remplacement et fonds des contributions de
 remplacement
@@ -1305,19 +1170,14 @@ Administration par le canton de Berne
 1
 Le fonds des contributions de remplacement administré par le canton de
 Berne constitue un financement spécial au sens de l’article 14 de la loi du 26
-mars 2002 sur le pilotage des finances et des prestations (LFP) 1). Son
-administration incombe à l’OSSM.
+mars 2002 sur le pilotage des finances et des prestations (LFP) 1). Son administration incombe à l’OSSM.
 2
 
-La budgétisation est effectuée dans le cadre du plan intégré missionfinancement et du budget. La présentation des comptes respecte les principes
-énumérés à l’article 5 LFP. Le financement spécial est détaillé dans le rapport
-de gestion.
+La budgétisation est effectuée dans le cadre du plan intégré mission- financement et du budget. La présentation des comptes respecte les principes énumérés à l’article 5 LFP. Le financement spécial est détaillé dans le rapport de gestion.
 3
 
-Les frais occasionnés au canton par l’administration du fonds des
-contributions de remplacement sont imputés à ce dernier. Le Conseilexécutif
-arrête un montant forfaitaire par voie d’arrêté, conformément à l’article 14,
-alinéa 5 LFP.
+Les frais occasionnés au canton par l’administration du fonds des contributions de remplacement sont imputés à ce dernier. Le Conseil-exécutif arrête un
+montant forfaitaire par voie d’arrêté, conformément à l’article 14, alinéa 5 LFP.
 Art. 79
 Règlement du fonds
 1
@@ -1345,9 +1205,7 @@ Art. 80
 Approbation des prélèvements
 1
 Les prélèvements sur le fonds des contributions de remplacement en faveur
-des communes, des organisations de protection civile et des particuliers
-requièrent l’approbation préalable de l’OSSM par voie de décision et
-l’autorisation du service compétent en matière d’autorisation de dépenses.
+des communes, des organisations de protection civile et des particuliers requièrent l’approbation préalable de l’OSSM par voie de décision et l’autorisation du service compétent en matière d’autorisation de dépenses.
 2
 
 Les prélèvements sur le fonds des contributions de remplacement par
@@ -1357,57 +1215,49 @@ Art. 81
 Compétences en matière d’autorisation
 de dépenses
 1
-Les compétences en matière d’autorisation de dépenses pour des
-prélèvements sur la part du fonds des contributions de remplacement
-administrée par le canton sont régies par les articles 81 LCPPCi et 152 de
-l’ordonnance du 3 décembre 2003 sur le pilotage des finances et des
-prestations (OFP)1). Les compétences du Conseil-exécutif sont déléguées à la
-POM. Cette dernière peut les déléguer à l’OSSM, en vertu de l’article 153 OFP.
+Les compétences en matière d’autorisation de dépenses pour des prélèvements sur la part du fonds des contributions de remplacement administrée par
+le canton sont régies par les articles 81 LCPPCi et 152 de l’ordonnance du 3
+décembre 2003 sur le pilotage des finances et des prestations (OFP) 1). Les
+compétences du Conseil-exécutif sont déléguées à la POM. Cette dernière
+peut les déléguer à l’OSSM, en vertu de l’article 153 OFP.
 2
 
-Les prélèvements sur la part du fonds des contributions de remplacement
-administrée par le canton ne sont autorisés que lorsque le solde est suffisant.
-Les avances sur le compte de fonctionnement sont exclues.
+Les prélèvements sur la part du fonds des contributions de remplacement administrée par le canton ne sont autorisés que lorsque le solde est suffisant. Les
+avances sur le compte de fonctionnement sont exclues.
 3
 
-Les compétences en matière d’autorisation de dépenses pour des
-prélèvements sur la part du fonds des contributions de remplacement
-appartenant aux communes sont régies par les dispositions des communes
-concernées.
+Les compétences en matière d’autorisation de dépenses pour des prélèvements sur la part du fonds des contributions de remplacement appartenant aux
+communes sont régies par les dispositions des communes concernées.
 Art. 82
 
-Entités habilitées à déposer une demande et forme de la
-demande
+Entités habilitées à déposer une demande et forme de la demande
 1
-Les demandes de prélèvement sur le fonds des contributions de
-remplacement peuvent être déposées par
+Les demandes de prélèvement sur le fonds des contributions de remplacement peuvent être déposées par
 a
 b
 c
 d
 
-1)
-
 une commune,
 une organisation de protection civile,
 des particuliers,
 l’OSSM.
+2
+Les demandes sont déposées par écrit et dans le respect des prescriptions
+de l’OSSM; elles sont motivées et sont accompagnées
+a
+1)
 
+de devis ou de budgets, si elles portent sur des mesures de construction;
 RSB 621.1
 
 25
 
 521.10
 
-2
-
-Les demandes sont déposées par écrit et dans le respect des prescriptions
-de l’OSSM; elles sont motivées et sont accompagnées
-a
 b
 c
 
-de devis ou de budgets, si elles portent sur des mesures de construction;
 d’offres d’achat, si elles portent sur des acquisitions;
 de décomptes, si elles portent sur des prestations.
 3
@@ -1416,50 +1266,42 @@ l’OSSM.
 Art. 83
 Communes
 1
-Les communes sont habilitées à soumettre des demandes écrites de
-prélèvement sur le fonds des contributions de remplacement directement à
-l’OSSM.
+Les communes sont habilitées à soumettre des demandes écrites de prélèvement sur le fonds des contributions de remplacement directement à l’OSSM.
 2
 
-Elles peuvent autoriser par écrit une organisation de protection civile à
-déposer une demande en leur nom.
+Elles peuvent autoriser par écrit une organisation de protection civile à déposer une demande en leur nom.
 Art. 84
 Organisation de protection civile
 1
 Les organisations de protection civile disposent, sur demande, d’un montant
-fixé annuellement par l’OSSM et prélevé sur le fonds des contributions de
-remplacement pour l’acquisition de matériel de protection civile visée à l’article
-75, alinéa 5 LCPPCi.
+fixé annuellement par l’OSSM et prélevé sur le fonds des contributions de remplacement pour l’acquisition de matériel de protection civile visée à l’article 75,
+alinéa 5 LCPPCi.
 2
 
-Elles sont habilitées à soumettre par écrit, directement à l’OSSM, des
-demandes de prélèvement sur le fonds des contributions de remplacement
-jusqu’à concurrence du montant visé à l’alinéa 1.
+Elles sont habilitées à soumettre par écrit, directement à l’OSSM, des demandes de prélèvement sur le fonds des contributions de remplacement jusqu’à concurrence du montant visé à l’alinéa 1.
 3
 
-Elles peuvent, moyennant l’accord écrit des communes qui leur sont
-rattachées, déposer des demandes de prélèvement supplémentaire sur le
-fonds des contributions de remplacement pour d’autres mesures de protection
-civile. Le montant total sur lequel portent de telles demandes doit être réparti
-entre les communes concernées, sur la base d’attestations claires.
+Elles peuvent, moyennant l’accord écrit des communes qui leur sont rattachées, déposer des demandes de prélèvement supplémentaire sur le fonds
+des contributions de remplacement pour d’autres mesures de protection civile.
+Le montant total sur lequel portent de telles demandes doit être réparti entre
+les communes concernées, sur la base d’attestations claires.
 Art. 85
 Particuliers
 1
-Les particuliers peuvent déposer, par l’intermédiaire de la commune dans
-laquelle un abri privé se trouve, des demandes de prélèvement sur le fonds
-des contributions de remplacement pour la modernisation de l’abri, dans le
-respect des prescriptions de la Confédération et de l’OSSM. La commune émet
-une prise de position et la transmet à l’OSSM.
-
-521.10
-
-26
-
+Les particuliers peuvent déposer, par l’intermédiaire de la commune dans laquelle un abri privé se trouve, des demandes de prélèvement sur le fonds des
+contributions de remplacement pour la modernisation de l’abri, dans le respect
+des prescriptions de la Confédération et de l’OSSM. La commune émet une
+prise de position et la transmet à l’OSSM.
 Art. 86
 OSSM
 1
 L’OSSM soumet les demandes de prélèvement sur le fonds des contributions
 de remplacement à la POM.
+
+521.10
+
+26
+
 Art. 87
 Coûts imputables
 1
@@ -1480,8 +1322,7 @@ L’affectation des contributions de remplacement est régie par les prescriptio
 de la Confédération.
 2
 
-De telles contributions sont affectées en premier lieu à la création,
-l’équipement, l’exploitation, l’entretien et la modernisation d’abris publics.
+De telles contributions sont affectées en premier lieu à la création, l’équipement, l’exploitation, l’entretien et la modernisation d’abris publics.
 3
 
 Elles le sont en second lieu à la modernisation d’abris privés, pour autant que
@@ -1490,8 +1331,7 @@ Art. 89
 Autres possibilités d’affectation
 1
 Les moyens restants du fonds peuvent être affectés à d’autres mesures de
-protection civile, conformément à l’article 22, alinéa 1, lettre c OPCi, pour
-autant
+protection civile, conformément à l’article 22, alinéa 1, lettre c OPCi, pour autant
 a
 
 qu’il n’y ait pas de déficit en places protégées et que les abris privés aient
@@ -1499,46 +1339,37 @@ qu’il n’y ait pas de déficit en places protégées et que les abris privés
 b
 que le fonds dispose d’un montant de 1800 francs par place protégée
 pour la création des abris publics nécessaires et qu’une planification
-continue établie pour la modernisation des abris privés indique que le
-financement d’une modernisation par étapes est possible.
+continue établie pour la modernisation des abris privés indique que le financement d’une modernisation par étapes est possible.
 2
-La notion d’autres mesures de protection civile doit être interprétée de
-manière restrictive, en ce sens que seules des mesures en lien avec la
-protection civile sont admissibles. La POM dresse une liste des mesures
-admissibles dans une ordonnance de Direction.
+La notion d’autres mesures de protection civile doit être interprétée de manière restrictive, en ce sens que seules des mesures en lien avec la protection
+civile sont admissibles. La POM dresse une liste des mesures admissibles
+dans une ordonnance de Direction.
+3
+
+Les contributions de remplacement ne peuvent pas servir à financer des
+coûts périodiques, tels que des loyers, des contributions communales à des
+associations, etc. Des exceptions sont admissibles pour l’exploitation et l’entretien d’abris.
 
 27
 
 521.10
 
-3
-
-Les contributions de remplacement ne peuvent pas servir à financer des
-coûts périodiques, tels que des loyers, des contributions communales à des
-associations, etc. Des exceptions sont admissibles pour l’exploitation et
-l’entretien d’abris.
 4
 
-Les mesures en lien avec les administrations cantonales, régionales et
-communales de la protection civile, telles que les salaires des personnes
-qu’elles emploient, ne peuvent pas être qualifiées d’autres mesures de
-protection civile.
+Les mesures en lien avec les administrations cantonales, régionales et communales de la protection civile, telles que les salaires des personnes qu’elles
+emploient, ne peuvent pas être qualifiées d’autres mesures de protection civile.
 
 9 Financements et assurances
 Art. 90
 Compétences financières
 1
 Les chefs et les cheffes de l’OCCant et des OCAA ainsi que le chef ou la
-cheffe de l’état-major de conduite de l’OCCant disposent de compétences
-financières à hauteur de 100 000 francs à l’échelon cantonal et de 25 000
-francs à l’échelon de l’arrondissement administratif pour assumer des tâches
-de direction et de coordination impossibles à différer en cas de catastrophe,
-d’événement majeur ou de situation d’urgence.
+cheffe de l’état-major de conduite de l’OCCant disposent de compétences financières à hauteur de 100 000 francs à l’échelon cantonal et de 25 000 francs
+à l’échelon de l’arrondissement administratif pour assumer des tâches de direction et de coordination impossibles à différer en cas de catastrophe, d’événement majeur ou de situation d’urgence.
 Art. 91
 Frais d’instruction
 1
-Les organisations partenaires de la protection de la population, les
-communes et les entités ou personnes visées à l’article 5, alinéa 2 LCPPCi
+Les organisations partenaires de la protection de la population, les communes et les entités ou personnes visées à l’article 5, alinéa 2 LCPPCi
 prennent à leur charge leurs frais de formation et d’exercices d’intervention,
 dans la mesure où elles ne peuvent pas les reporter sur des tiers.
 2
@@ -1548,9 +1379,7 @@ l’OSSM. Ce dernier émet des prescriptions à ce sujet.
 Art. 92
 Frais d’intervention
 1
-L’indemnisation des frais occasionnés aux sapeurs-pompiers s’ils ont fait
-appel à l’assistance de corps voisins ou de centres d’intervention spéciaux est
-régie par la législation sur les sapeurs–pompiers.
+L’indemnisation des frais occasionnés aux sapeurs-pompiers s’ils ont fait appel à l’assistance de corps voisins ou de centres d’intervention spéciaux est régie par la législation sur les sapeurs–pompiers.
 2
 
 L’indemnisation de la protection civile en cas d’aide supralocale est régie par
@@ -1561,28 +1390,28 @@ Les frais d’intervention de l’OCCant et des OCAA sont pris en charge par la
 POM.
 4
 
-La prise en charge des frais d’intervention des institutions publiques et
-privées du système de santé et des services de sauvetage sanitaire est régie
-par les prescriptions de la SAP.
+La prise en charge des frais d’intervention des institutions publiques et privées du système de santé et des services de sauvetage sanitaire est régie par
+les prescriptions de la SAP.
+5
+
+En cas d’épizootie, la prise en charge des frais est régie par la loi cantonale
+du 16 juin 1997 sur l’agriculture (LCAB)1).
+
+1)
+
+RSB 910.1
 
 521.10
 
 28
 
-5
-
-En cas d’épizootie, la prise en charge des frais est régie par la loi cantonale
-du 16 juin 1997 sur l’agriculture (LCAB)1).
 Art. 93
 Frais d’infrastructure
 1
-Les organisations partenaires de la protection de la population et les
-communes prennent à leur charge les frais liés aux infrastructures qui leur sont
-nécessaires, dans la mesure où elles ne peuvent pas les reporter sur des tiers.
+Les organisations partenaires de la protection de la population et les communes prennent à leur charge les frais liés aux infrastructures qui leur sont nécessaires, dans la mesure où elles ne peuvent pas les reporter sur des tiers.
 2
 
-Les OCAA se basent dans les infrastructures existantes de la préfecture à
-laquelle elles sont rattachées.
+Les OCAA se basent dans les infrastructures existantes de la préfecture à laquelle elles sont rattachées.
 3
 
 L’OSSM fixe des standards minimaux pour les emplacements destinés à la
@@ -1591,14 +1420,12 @@ frais périodiques sont à la charge des préfectures.
 4
 
 Les préfets et les préfètes peuvent demander à l’OSSM de prendre en charge
-d’autres frais d’infrastructure dans le cadre de l’établissement ordinaire du
-budget.
+d’autres frais d’infrastructure dans le cadre de l’établissement ordinaire du budget.
 Art. 94
 Indemnités et frais
 1
 Le droit aux indemnités des agents et agentes de l’administration cantonale
-pour les services accomplis dans les organes de conduite est régi par la
-législation sur le personnel.
+pour les services accomplis dans les organes de conduite est régi par la législation sur le personnel.
 2
 
 Les frais des agents et agentes de l’administration cantonale sont à la charge
@@ -1617,25 +1444,22 @@ Indemnité journalière en cas de maladie
 1
 L’OSSM assure aux personnes qui touchent des indemnités journalières le
 versement de ces dernières en cas de maladie.
-
-1)
-
-RSB 910.1
-
-29
-
-521.10
-
 Art. 96
 Assurance-accidents
 1
-Les personnes qui touchent des indemnités journalières bénéficient des
-prestations prévues par la loi fédérale du 20 mars 1981 sur l’assuranceaccidents (LAA)1).
+Les personnes qui touchent des indemnités journalières bénéficient des prestations prévues par la loi fédérale du 20 mars 1981 sur l’assurance-accidents
+(LAA)1).
 2
 
-Les agents et agentes de l’administration cantonale sont soumis aux
-dispositions de la législation sur le personnel.
+Les agents et agentes de l’administration cantonale sont soumis aux dispositions de la législation sur le personnel.
+1)
+
+RS 832.20
+
+29
 3
+
+521.10
 
 Les communes se chargent d’assurer leur personnel et leurs délégués.
 
@@ -1644,23 +1468,9 @@ Service sanitaire coordonné
 1
 La SAP peut contribuer aux frais d’acquisition et d’entretien de matériel et
 d’infrastructures de protection sanitaire.
-Art. 98
-Planification des mesures d’urgence en cas de dangers naturels
-1
-Le canton participe aux frais d’établissement d’une planification d’urgence en
-cas de dangers naturels en versant aux communes concernées qui remplissent
-les conditions fixés par l’OSSM une subvention de 25 pour cent des coûts
-totaux attestés.
-2
+Art. 98 *
 
-Le versement de subventions cantonales est subordonné à celui de
-subventions fédérales.
-3
-
-Les communes qui établissent une planification d’urgence en cas de dangers
-naturels peuvent soumettre une demande de subvention cantonale à l’OSSM.
-Ce dernier décide des exceptions et de l’ordre de priorité applicable aux
-communes.
+…
 
 10 Exécution et voies de recours
 Art. 99
@@ -1671,19 +1481,8 @@ L’OSSM peut édicter des instructions dans son domaine de compétences.
 Art. 100
 Modification d’un acte législatif
 1
-L’ordonnance du 18 octobre 1995 sur l’organisation et les tâches de la
-Direction de la police et des affaires militaires (ordonnance d’organisation
-POM, OO POM)2) est modifiée comme suit:
-1)
-2)
-
-RS 832.20
-RSB 152.221.141
-
-521.10
-
-30
-
+L’ordonnance du 18 octobre 1995 sur l’organisation et les tâches de la Direction de la police et des affaires militaires (ordonnance d’organisation POM, OO
+POM)1) est modifiée comme suit:
 Art. 101
 Abrogation d’un acte législatif
 1
@@ -1696,21 +1495,26 @@ La présente ordonnance entre en vigueur le 1er janvier 2015.
 
 Berne, le 22 octobre 2014
 
+1)
+
+RSB 152.221.141
+
 Au nom du Conseil-exécutif,
 la présidente: Egger-Jenzer
 le chancelier: Auer
 
-31
-
 521.10
+
+30
 
 Tableau des modifications par date de décision
 Décision
 22.10.2014
+12.09.2018
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2015
+01.01.2019
 
 Elément
 
@@ -1719,14 +1523,17 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 98
 
 première version
+abrogé
 
 14-97
+18-065
+
+31
 
 521.10
-
-32
 
 Tableau des modifications par disposition
 Elément
@@ -1734,17 +1541,21 @@ Elément
 Décision
 
 Texte législatif
+Art. 98
 
 22.10.2014
+12.09.2018
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2015
+01.01.2019
 
 Modification
 
 Référence ROB
 
 première version
+abrogé
 
 14-97
+18-065
