@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/810"
 title: "Ordinanza del 22 novembre 2017 concernente l'obbligo di prestare servizio militare (OOPSM)"
 short: "OOPSM"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/810/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-810-20180101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/810/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-810-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’obbligo di prestare servizio militare
 512.21
 
 (OOPSM)
-del 22 novembre 2017 (Stato 1° gennaio 2018)
+del 22 novembre 2017 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 vista la legge militare del 3 febbraio 19951 (LM);
@@ -490,41 +490,35 @@ soggette all’obbligo di leva.
 
 documento per l’utilizzo gratuito dei mezzi di trasporto pubblici per il viaggio di
 andata e di ritorno.
-Art. 12
+Art. 127
 
 Momento e durata del reclutamento
-(art. 9 cpv. 2 e 4, 41 cpv. 3 LM)
+(art. 9 e 41 cpv. 3 LM)
 
-1 Le persone soggette all’obbligo di leva sono chiamate al reclutamento:
+1 Le persone soggette all’obbligo di leva sono chiamate al reclutamento al più tardi
 
-a.
+nell’anno in cui compiono i 24 anni. Le persone soggette all’obbligo di leva che non
+sono state chiamate al reclutamento entro il compimento del 21° anno d’età sono
+interpellate annualmente per scritto dal comandante di circondario per quanto concerne il periodo della scuola reclute.
+2 Il Cdo Istr può, su loro domanda, consentire alle Svizzere e agli Svizzeri che entro
 
-di regola al più presto 12 mesi e al più tardi tre mesi prima dell’inizio della
-scuola reclute;
+l’anno in cui compiono 24 anni non sono stati chiamati al reclutamento o non hanno
+ancora ricevuto una decisione definitiva in merito alla loro idoneità al servizio, di
+assolvere posticipatamente il reclutamento, sempre che le condizioni di cui all’articolo 9 capoverso 3 LM siano adempiute e sussista una necessità da parte dell’esercito. La domanda può essere presentata una sola volta.
+3 Il reclutamento avviene al più presto 12 mesi e al più tardi tre mesi prima dell’ini-
 
-b.
-
-al più tardi nell’anno in cui compiono i 24 anni;
-
-c.
-
-gli Svizzeri all’estero, le cittadine svizzere e altre persone soggette all’obbligo di leva su richiesta, in casi eccezionali: immediatamente prima dell’inizio della scuola reclute.
-
-2 Le persone soggette all’obbligo di leva che non sono state chiamate al reclutamen-
-
-to entro il compimento del 21° anno d’età sono interpellate annualmente per scritto
-dal comandante di circondario per quanto concerne il periodo della scuola reclute.
-3 Il reclutamento dura al massimo tre giorni. Se entro questo termine non è possibile
+zio della scuola reclute. In casi motivati il Cdo Istr può, a loro richiesta, autorizzare
+un reclutamento delle persone soggette all’obbligo di leva immediatamente prima
+dell’inizio della scuola reclute.
+4 Il reclutamento dura al massimo tre giorni. Se entro questo termine non è possibile
 
 prendere alcuna decisione in merito all’idoneità, le persone soggette all’obbligo di
-leva interessate sono chiamate a un reclutamento complementare.
-4 Per gli esami attitudinali è possibile protrarre il reclutamento di due giorni al
-
-massimo.
-
 6
+7
 
 RS 120.4
+Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4925).
 
 7
 
@@ -532,6 +526,7 @@ RS 120.4
 
 Istruzione militare
 
+leva interessate sono chiamate a un reclutamento complementare. Per gli esami attitudinali è possibile protrarre il reclutamento di due giorni al massimo.
 Art. 13
 
 Contenuto del reclutamento
@@ -572,6 +567,8 @@ Profilo attitudinale
 sono sottoposte, nell’ambito di procedure di test, a esami, accertamenti e valutazioni
 riguardanti:
 
+8
+
 a.
 
 lo stato di salute;
@@ -605,22 +602,14 @@ g.
 
 il potenziale di base per funzioni di quadro per un impiego come sottufficiali.
 
-2 L’apprezzamento dello stato di salute e della psiche è retto dall’ordinanza del
-
-24 novembre 20047 concernente l’apprezzamento medico dell’idoneità al servizio
-militare e dell’idoneità a prestare servizio militare e dall’ordinanza del 5 dicem-
-
-7
-
-8
-
-RS 511.12
-
 Obbligo di prestare servizio militare. O
 
 512.21
 
-bre 20038 concernente l’apprezzamento medico dell’idoneità al servizio di protezione civile e dell’idoneità a prestare servizio di protezione civile.
+2 L’apprezzamento dello stato di salute e della psiche è retto dall’ordinanza del
+
+24 novembre 20048 concernente l’apprezzamento medico dell’idoneità al servizio
+militare e dell’idoneità a prestare servizio militare e dall’ordinanza del 5 dicembre 20039 concernente l’apprezzamento medico dell’idoneità al servizio di protezione civile e dell’idoneità a prestare servizio di protezione civile.
 Art. 15
 
 Idoneità al servizio
@@ -677,25 +666,28 @@ l’attribuzione; durante tale colloquio vengono discusse le possibilità di att
 
 3 Una persona idonea al servizio militare è attribuita provvisoriamente a una funzione di reclutamento dell’esercito, se:
 
-a.
-
 8
+9
 
-è tenuta a superare un esame attitudinale per la funzione di specialista di
-montagna o di granatiere; oppure
-
+RS 511.12
 RS 520.15
 
 9
 
 512.21
-b.
 
 Istruzione militare
 
+a.
+
+è tenuta a superare un esame attitudinale per la funzione di specialista di
+montagna o di granatiere; oppure
+
+b.
+
 è necessario un controllo di sicurezza relativo alle persone, ma non vi è
-ancora alcuna decisione secondo l’articolo 22 capoverso 1 lettera a OCSP9 o
-alcuna informazione secondo l’articolo 23 capoverso 3 OCSP.
+ancora alcuna decisione secondo l’articolo 22 capoverso 1 lettera a OCSP10
+o alcuna informazione secondo l’articolo 23 capoverso 3 OCSP.
 
 Art. 17
 
@@ -750,14 +742,7 @@ sergenti capi che non prestano il loro servizio militare come militari in ferma 
 quadri per conseguire il grado di tenente dura fino alla fine del decimo anno civile
 dopo la conclusione dell’istruzione di base.
 
-Art. 20
-
-Militari in ferma continuata
-(art. 13 e 54a cpv. 4 LM)
-
-L’obbligo di prestare servizio militare dei militari in ferma continuata dura per:
-
-9
+10
 
 10
 
@@ -765,8 +750,14 @@ RS 120.4
 
 Obbligo di prestare servizio militare. O
 
+Art. 20
+
 512.21
 
+Militari in ferma continuata
+(art. 13 e 54a cpv. 4 LM)
+
+L’obbligo di prestare servizio militare dei militari in ferma continuata dura per:
 a.
 
 i soldati, gli appuntati, i sergenti e i sergenti capi: fino alla fine del settimo
@@ -804,7 +795,7 @@ la persona interessata soddisfa le condizioni seguenti:
 caso degli ufficiali superiori, il totale obbligatorio di giorni di servizio
 d’istruzione è adempiuto se hanno prestato almeno 120 giorni di servizio d’istruzione secondo l’articolo 47 capoverso 3,
 2. è accertata l’idoneità medica per la funzione prevista,
-3. vi è una decisione necessaria secondo l’OCSP10 passata in giudicato e
+3. vi è una decisione necessaria secondo l’OCSP11 passata in giudicato e
 l’autorità decisionale ha concesso il consenso, e
 4. vi è il consenso del datore di lavoro.
 
@@ -821,6 +812,8 @@ Domanda
 comandante di circondario una domanda per il servizio militare non armato.
 2 Per la presentazione della domanda si applicano i termini seguenti:
 
+11
+
 a.
 
 fino a un mese prima del reclutamento;
@@ -829,10 +822,6 @@ b.
 
 fino a tre mesi prima del prossimo servizio militare.
 
-3 La persona che presenta una domanda deve:
-
-10
-
 RS 120.4
 
 11
@@ -840,6 +829,8 @@ RS 120.4
 512.21
 
 Istruzione militare
+
+3 La persona che presenta una domanda deve:
 
 a.
 
@@ -974,7 +965,6 @@ cattolica cristiana; sono eccettuati i teologi che studiano o insegnano al
 di fuori del mandato ecclesiale, oppure
 2. hanno professato i primi voti temporali o i voti perpetui e sono attivi in
 una comunità religiosa;
-
 13
 
 512.21
@@ -1003,7 +993,7 @@ Sanità pubblica
 1 Sono considerate installazioni mediche della sanità pubblica nell’ambito del servi-
 
 zio sanitario le installazioni ai sensi dell’articolo 39 capoverso 1 della legge federale
-del 18 marzo 199411 sull’assicurazione malattie (LAMal) e le installazioni del servizio di emotrasfusione della Croce Rossa Svizzera.
+del 18 marzo 199412 sull’assicurazione malattie (LAMal) e le installazioni del servizio di emotrasfusione della Croce Rossa Svizzera.
 2 Sono considerati personale indispensabile per garantire il funzionamento di tali
 
 installazioni:
@@ -1036,13 +1026,13 @@ Sono considerati membri dei servizi di salvataggio, dei servizi di polizia, dei 
 pompieri e dei servizi di difesa:
 a.
 
-11
 12
+13
 
 14
 
 gli impiegati di servizi di salvataggio ai sensi dell’articolo 56 dell’ordinanza
-del 27 giugno 199512 sull’assicurazione malattie che esercitano una funzione
+del 27 giugno 199513 sull’assicurazione malattie che esercitano una funzione
 RS 832.10
 RS 832.102
 
@@ -1087,7 +1077,7 @@ b.
 gli impiegati di tutte le imprese di trasporto titolari di una concessione della
 Confederazione, delle imprese ferroviarie, funiviarie, di filobus, di autobus e
 di navigazione, nonché gli impiegati delle imprese ferroviarie che, sulla base
-di un’autorizzazione svizzera di accesso alla rete di cui all’articolo 8c capoverso 1 della legge federale del 20 dicembre 195713 sulle ferrovie eseguono
+di un’autorizzazione svizzera di accesso alla rete di cui all’articolo 8c capoverso 1 della legge federale del 20 dicembre 195714 sulle ferrovie eseguono
 regolarmente trasporti di merci e sono indispensabili all’adempimento dei
 mandati di prestazioni delle imprese di trasporto concessionarie; nella valutazione dei mandati di prestazioni non è considerato il traffico escursionistico;
 
@@ -1107,10 +1097,10 @@ Servizi della sicurezza aerea
 
 1 Sono considerati servizi della sicurezza aerea civile i servizi menzionanti all’arti-
 
-colo 2 capoverso 2 dell’ordinanza del 18 dicembre 199514 concernente il servizio
+colo 2 capoverso 2 dell’ordinanza del 18 dicembre 199515 concernente il servizio
 della sicurezza aerea.
-13
 14
+15
 
 RS 742.101
 RS 748.132.1
@@ -1380,7 +1370,7 @@ Custodia sicura e manutenzione dell’equipaggiamento personale
 
 L’obbligo di custodire al sicuro e di mantenere in buono stato l’equipaggiamento
 personale è retto dal Regolamento di servizio dell’esercito svizzero del 22 giugno
-199415 e dall’ordinanza del 5 dicembre 200316 sull’equipaggiamento personale dei
+199416 e dall’ordinanza del 5 dicembre 200317 sull’equipaggiamento personale dei
 militari.
 Art. 41
 
@@ -1426,8 +1416,8 @@ Domanda di congedo per l’estero
 1 Le persone soggette all’obbligo di leva e le persone soggette all’obbligo di prestare
 
 servizio militare che intendono soggiornare all’estero per più di dodici mesi senza
-15
 16
+17
 
 RS 510.107.0
 RS 514.10
@@ -1446,7 +1436,7 @@ pur essendo notificate in Svizzera conformemente alle disposizioni di diritto ci
 hanno tuttavia il luogo di lavoro effettivo all’estero presso un datore di lavoro senza
 sede in Svizzera e al cui contratto di lavoro non è applicabile alcun disciplinamento
 perlomeno equivalente a quanto disposto agli articoli 324a e 324b del Codice delle
-obbligazioni17 in materia di continuazione del pagamento dello stipendio in caso di
+obbligazioni18 in materia di continuazione del pagamento dello stipendio in caso di
 adempimento di obblighi legali.
 3 La domanda di congedo per l’estero deve essere inoltrata per scritto al comandante
 di circondario al più tardi due mesi prima della data prevista per la partenza o
@@ -1474,8 +1464,8 @@ personale per un servizio d’istruzione imminente è autorizzato soltanto dopo 
 detto servizio d’istruzione è stato prestato.
 3 Il congedo per l’estero non è autorizzato se:
 
-17
 18
+19
 
 20
 
@@ -1488,7 +1478,7 @@ capoverso 2;
 b.
 
 contro il richiedente è ordinata un’inchiesta penale militare per reati contro i
-doveri del servizio o non è ancora stata espiata una pena senza la condizionale pronunciata in virtù del Codice penale militare del 13 giugno 192718;
+doveri del servizio o non è ancora stata espiata una pena senza la condizionale pronunciata in virtù del Codice penale militare del 13 giugno 192719;
 
 c.
 
@@ -1517,7 +1507,7 @@ Art. 45
 Tiro obbligatorio
 (art. 25 cpv. 1 lett. c, 63 LM)
 
-Il tiro obbligatorio è retto dall’ordinanza del 5 dicembre 200319 sul tiro fuori del
+Il tiro obbligatorio è retto dall’ordinanza del 5 dicembre 200320 sul tiro fuori del
 servizio.
 
 Capitolo 3: Istruzione nell’esercito
@@ -1539,7 +1529,7 @@ Totale obbligatorio di giorni di servizio d’istruzione
 
 ammonta per:
 
-19
+20
 
 a.
 
@@ -1826,7 +1816,7 @@ se uno svolgimento ordinato del corso di ripetizione sarebbe considerevolmente p
 b.
 
 per la partecipazione a gare e corsi secondo l’ordinanza del 29 ottobre
-200320 sullo sport militare;
+200321 sullo sport militare;
 
 c.
 
@@ -1834,7 +1824,7 @@ per la partecipazione a corsi del Centro di competenza per la medicina militare 
 
 3 La domanda è autorizzata se:
 
-20
+21
 
 RS 512.38
 
@@ -1859,14 +1849,23 @@ il proprio consenso scritto.
 rio al massimo.
 
 Sezione 4: Istruzione di base
-Art. 56
+Art. 5622
 
-Durata dell’istruzione di base e assolvimento posticipato
-(art. 49 cpv. 3 e 4 LM)
+Momento e durata della scuola reclute
+(art. 41 cpv. 3 e 49 LM)
 
-1 La durata delle scuole reclute è disciplinata nell’allegato 2.
-2 I soldati aspiranti medici militari, farmacisti, dentisti o veterinari che non compiono l’istruzione dei quadri per conseguire il grado di tenente, prestano il resto della
-carriera nell’ambito dell’istruzione di base di sei settimane anche dopo il compimento del 25° anno d’età.
+1 L’entrata alla scuola reclute avviene al più presto tre mesi prima e al più tardi
+
+12 mesi dopo il reclutamento. Il Cdo Istr può, in via eccezionale, prolungare questo
+termine se sussiste una necessità da parte dell’esercito.
+2 Le persone reclutate secondo l’articolo 12 capoverso 2 prestano la loro scuola
+
+reclute il più presto possibile, ma al più tardi 12 mesi dopo il reclutamento. Se entro
+la fine dell’anno successivo all’anno di reclutamento non hanno assolto con successo
+la scuola reclute, esse sono prosciolte dall’esercito.
+3 I soldati aspiranti medici militari, farmacisti, dentisti o veterinari che non compiono l’istruzione dei quadri per conseguire il grado di tenente, prestano il resto della
+scuola reclute di sei settimane anche dopo il compimento del 25° anno d’età.
+4 La durata delle scuole reclute è disciplinata nell’allegato 2.
 
 Art. 57
 
@@ -1887,6 +1886,17 @@ base hanno prestato almeno l’80 per cento dell’intera durata e che nella qua
 
 servizio alla prossima scadenza possibile per prestare il resto della durata.
 
+22
+
+26
+
+Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4925).
+
+Obbligo di prestare servizio militare. O
+
+512.21
+
 Sezione 5:
 Servizi d’istruzione delle formazioni e servizi speciali dei quadri
 Art. 58
@@ -1895,12 +1905,6 @@ Corso preparatorio dei quadri e corso di ripetizione
 (art. 41 cpv. 2, 51 cpv. 3 e 4 LM)
 
 1 Ogni anno i militari seguenti prestano i servizi indicati qui appresso:
-
-26
-
-Obbligo di prestare servizio militare. O
-
-512.21
 
 a.
 
@@ -1976,6 +1980,12 @@ d.
 
 lavori di licenziamento.
 
+27
+
+512.21
+
+Istruzione militare
+
 Art. 60
 
 Servizio al di fuori delle formazioni
@@ -1986,12 +1996,7 @@ a.
 
 corso di selezione per il distaccamento d’esplorazione dell’esercito: 19 giorni;
 
-27
-
-512.21
 b.
-
-Istruzione militare
 
 audizione personale nell’ambito dei controlli di sicurezza relativi alle persone: un giorno;
 
@@ -2021,7 +2026,7 @@ giorno;
 h.
 
 esame secondo l’articolo 7 capoverso 2 dell’ordinanza del 19 novembre
-200321 sul servizio di volo militare per la valutazione dell’idoneità fisica da
+200323 sul servizio di volo militare per la valutazione dell’idoneità fisica da
 parte dell’Istituto di medicina aeronautica: un giorno.
 
 Art. 61
@@ -2032,6 +2037,11 @@ Servizi d’istruzione speciali dei quadri
 1 I sottufficiali, i sottufficiali superiori e gli ufficiali possono essere chiamati in
 
 servizio per servizi d’istruzione speciali come segue:
+
+23
+
+28
+
 a.
 
 annualmente per:
@@ -2052,24 +2062,19 @@ c.
 una sola volta per la parte teorica del corso di riconversione per droni di
 14 giorni al massimo.
 
+RS 512.271
+
+Obbligo di prestare servizio militare. O
+
+512.21
+
 2 Gli ufficiali specialisti di nuova nomina possono essere introdotti alla funzione in
 
 un corso d’introduzione o in un servizio pratico di cinque giorni di servizio d’istruzione al massimo.
 3 I futuri sottufficiali e ufficiali di professione possono essere chiamati in servizio
 
 per selezioni per complessivi quattro giorni di servizio d’istruzione al massimo.
-
-21
-
-28
-
-RS 512.271
-
-Obbligo di prestare servizio militare. O
-
 Art. 62
-
-512.21
 
 Numero di giorni di servizio d’istruzione in un periodo di due anni
 (art. 41 cpv. 3 LM)
@@ -2097,7 +2102,7 @@ promovimento della pace non sono computati nei giorni di servizio d’istruzione
 prestare entro due anni al massimo.
 
 Sezione 6: Istruzione dei militari in ferma continuata
-(Art. 54a MG)
+(art. 54a MG)
 
 Art. 63
 1 I militari in ferma continuata licenziati anticipatamente dopo la scuola reclute, ma
@@ -2414,7 +2419,7 @@ una nuova funzione con lo stesso grado,
 dispongono delle necessarie conoscenze orali e scritte di una seconda
 lingua ufficiale per l’esercizio della nuova funzione o, in qualità di superiore, sono in grado di comunicare nelle lingue ufficiali dei subordinati;
 
-vi è una decisione necessaria secondo l’OCSP22 passata in giudicato e
+vi è una decisione necessaria secondo l’OCSP24 passata in giudicato e
 l’autorità decisionale ha dato il suo consenso.
 
 3 Per l’incorporazione in una determinata funzione o la promozione a un grado
@@ -2477,7 +2482,7 @@ l’avanzamento o una promozione.
 2 Una proposta approvata non dà alcun diritto all’assunzione di una funzione, a un
 avanzamento o a una promozione.
 
-22
+24
 
 34
 
@@ -2629,7 +2634,7 @@ Obbligo di prestare servizio militare. O
 
 c.
 
-vi è una decisione necessaria secondo l’OCSP23 passata in giudicato e il
+vi è una decisione necessaria secondo l’OCSP25 passata in giudicato e il
 consenso dell’autorità decisionale; e
 
 d.
@@ -2696,7 +2701,7 @@ militare; è fatta salva una durata maggiore dell’obbligo di prestare servizio
 nel grado conseguito originariamente secondo l’articolo 13 capoverso 1 LM o
 l’articolo 19 della presente ordinanza.
 
-23
+25
 
 RS 120.4
 
@@ -2733,7 +2738,7 @@ Affisso pubblico di chiamata in servizio militare
 
 1 L’Aggruppamento Difesa emana la chiamata pubblica in servizio militare entro la
 
-fine di settembre di ogni anno mediante pubblicazione in Internet24. Il corrispondente affisso deve inoltre essere esposto in tutti i Comuni politici.
+fine di settembre di ogni anno mediante pubblicazione in Internet26. Il corrispondente affisso deve inoltre essere esposto in tutti i Comuni politici.
 2 Nella
 
 chiamata pubblica in servizio militare figurano i servizi d’istruzione
@@ -2766,7 +2771,7 @@ Avviso di servizio
 i militari ricevono per posta o per via elettronica un avviso di servizio
 21 settimane prima di ogni servizio d’istruzione di durata superiore a due giorni.
 
-24
+26
 
 38
 
@@ -3003,13 +3008,13 @@ Istruzione militare
 a.
 
 i militari esclusi dal servizio militare o dall’esercito in virtù della LM o del
-Codice penale militare del 13 giugno 192725;
+Codice penale militare del 13 giugno 192727;
 
 b.
 
 i militari di professione il cui rapporto di lavoro presso il DDPS è stato
 disdetto per propria colpa in virtù dell’articolo 10 capoverso 3 o 4 della
-legge del 24 marzo 200026 sul personale federale.
+legge del 24 marzo 200028 sul personale federale.
 
 Capitolo 7: Competenze della Confederazione e dei Cantoni
 Sezione 1: Competenza territoriale nel caso di compiti cantonali
@@ -3060,8 +3065,8 @@ un questionario medico per il reclutamento.
 3 Il Cdo Istr, in collaborazione con i Cantoni e gli organi competenti della Confede-
 
 razione, stabilisce:
-25
-26
+27
+28
 
 42
 
@@ -3745,50 +3750,21 @@ Legenda:
 
 Istruzione militare
 
-Allegato 2
-(art. 56 cpv. 1, 64 cpv. 1, 65 cpv. 1 e 2, 72 cpv. 2 lett. b n. 1 e 113 cpv. 2)
+Allegato 229
+(art. 56 cpv. 4, 64 cpv. 1, 65 cpv. 1 e 2, 72 cpv. 2 lett. b n. 1, 113 cpv. 2)
 
 1.0
 
 1.1
 2.0
 
-2.1
-2.2
+29
 
 52
 
 Sdt App
 Sdt Sgt
 App
-
-Sgt
-Sgt
-
-Tutte le funzioni, fatte salve eventuali deroghe
-Specialista di montagna
-Granatiere e esploratore paracadutista
-Soldato sanitario aspirante medico
-Soldato d’ospedale aspirante medico
-Soldato sanitario aspirante medico
-(veterinario)
-
-Tutte le funzioni
-Capogruppo
-Capogruppo specialista di montagna
-Capogruppo granatiere
-Capogruppo esploratore paracadutista
-Capocucina /in
-Sgt capo Sostituto del caposezione
-Sgt capo Responsabile dei tamburini
-
-3
-3
-3
-3
-
-2
-2
 
 Corso preparatorio
 dei quadri e servizio
@@ -3825,6 +3801,31 @@ dell'istruzione dei quadri
 
 Durata delle scuole reclute e durata massima dell’istruzione dei quadri e dei servizi d’istruzione in giorni
 
+Tutte le funzioni, fatte salve eventuali deroghe
+Specialista di montagna
+Granatiere e esploratore paracadutista
+Soldato sanitario aspirante medico
+Soldato d’ospedale aspirante medico
+Soldato sanitario aspirante medico
+(veterinario)
+
+3
+3
+3
+3
+
+Tutte le funzioni
+Capogruppo
+Capogruppo specialista di montagna
+Capogruppo granatiere
+Capogruppo esploratore paracadutista
+Capocucina /in
+
+Dopo aver conseguito il grado di soldato non devono essere prestati altri servizi d’istruzione dei quadri.
+
+2
+2
+
 124
 124
 159
@@ -3835,7 +3836,7 @@ diventare ufficiali, sono chiamati in servizio
 per il resto della durata dell’istruzione di base
 di 124 giorni.
 
-Dopo aver conseguito il grado di soldato non devono essere prestati altri servizi d’istruzione dei quadri.
+Aggiornato dal n. II dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4925).
 
 27
 
@@ -3844,11 +3845,9 @@ Dopo aver conseguito il grado di soldato non devono essere prestati altri serviz
 40
 
 47–124*
-
 40
+
 33–131*
-Dopo aver conseguito il grado di sergente non devono essere prestati altri servizi d’istruzione.
-Prestano un corso di formazione tecnica suff tamburini di 12 giorni.
 
 3.0
 
@@ -3856,11 +3855,6 @@ Prestano un corso di formazione tecnica suff tamburini di 12 giorni.
 3.2
 
 3.3
-
-3.4
-
-3.5
-3.6
 
 53
 Sgt
@@ -3873,20 +3867,9 @@ Sgtm
 Sgtm
 Fur
 Sgtm capo
-Sgtm
-Fur
-Sgtm capo
-Aiut suff
-Aiut SM
-Aiut magg
 Aiut suff
 Fur
 Sgtm
-
-Aiut SM
-
-Aiut magg
-Aiut capo
 12–26*
 
 Furiere
@@ -3895,10 +3878,31 @@ d’unità
 40
 
 26
-33
+
+0–131*
+
+0–131*
+
+26
 
 Corso di formazione di
 stato maggiore II / 1a parte
+
+Corso preparatorio
+dei quadri e servizio
+pratico in una scuola
+reclute
+
+Corso di formazione
+per capicucina
+
+Scuola sottufficiali
+
+Scuola reclute (compresi i corsi speciali
+per specialisti
+secondo l'art. 50 LM)
+
+Istruzione di base
 
 Corso di formazione
 tecnica B
@@ -3912,17 +3916,39 @@ condotta di corpi di truppa
 Corso di formazione tecnica
 logistica
 
+Funzione
 Corso preparatorio dei
 quadri e servizio pratico in
 una scuola reclute
 
+Sgt capo Sostituto del caposezione
+Sgt capo Responsabile dei tamburini
+Esame d'idoneità
+
+Reclutamento
+
+Grado futuro
+
+Grado attuale
+
+Carriere nell'ambito
+dell'istruzione di base e
+dell'istruzione dei quadri
+
 Funzione
+
 Corso di formazione per
 sottufficiali superiori
 
 Corso di formazione tecnica
 
+Sgt
+Sgt
+
 Grado futuro
+
+2.1
+2.2
 
 Grado attuale
 
@@ -3934,54 +3960,30 @@ Obbligo di prestare servizio militare. O
 
 Servizi d’istruzione dei quadri
 
-0–131*
+Dopo aver conseguito il grado di sergente non devono essere prestati altri servizi d’istruzione.
+Prestano un corso di formazione tecnica suff tamburini di 12 giorni.
 
-0–131*
-
-26
-
-12
-
-0–21*
-19
-Dopo aver conseguito il grado di aiutante maggiore non devono essere prestati altri servizi d’istruzione
-dei quadri.
+Servizi d’istruzione dei quadri
 
 4.0
-
-4.1
 
 54
 Suff
 Suff sup
-
 Ten
-Ten
-
-Sdt
-
-I ten
 Caposezione
 Caposezione granatiere
 Caposezione esploratore paracadutista
 Quartiermastro
-Medico militare
-Farmacista
-Dentista
-Veterinario
-Tutte le funzioni
 103
 75
 26
 
 103
-54
+131
+124
 
-164
-54/54 124
-Dopo aver conseguito il grado di tenente non devono essere prestati altri servizi d’istruzione dei
-quadri.
-54
+131
 
 Corso di formazione di stato maggiore II
 
@@ -3990,8 +3992,12 @@ delle formazioni
 
 Corso di formazione tecnica
 
+33
+
 Corso di formazione alla condotta di
 corpi di truppa
+
+Aiut SM
 
 Corso preparatorio dei quadri e
 servizio pratico in una scuola reclute
@@ -4011,14 +4017,28 @@ Corso per quadri veterinari 2
 
 Corso per quadri di medicina
 
+Funzione
+
 Corso speciale per granatieri e
 esploratori paracadutisti
 
-Funzione
+Aiut magg
+Aiut capo
 
 Scuola ufficiali
 
+3.5
+3.6
+Sgtm
+Fur
+Sgtm capo
+Aiut suff
+Aiut SM
+Aiut magg
+
 Grado futuro
+
+3.4
 
 Grado attuale
 
@@ -4029,64 +4049,31 @@ Istruzione militare
 
 512.21
 
+12
+
+0–21*
+19
+Dopo aver conseguito il grado di aiutante maggiore non devono essere prestati altri servizi d’istruzione
+dei quadri.
+
 Servizi d’istruzione dei quadri
 
-131
-124
+55
+Sdt
 
-131
-82
+4.1
+Ten
+I ten
 
 5.0
-
-55
 Ten
 I ten
 Cap
-26
-26
-5–26*
-131
-
-26
-19
-
-12
-12–33*
-12
-
-5
-
-0–21
-12
-12
-12
-
-Corso di formazione di stato maggiore II
-
-Servizio pratico in servizi d'istruzione
-delle formazioni
-
-Corso di formazione tecnica
-
-Corso di formazione alla condotta di
-corpi di truppa
-
-Corso preparatorio dei quadri e
-servizio pratico in una scuola reclute
-
-Corso di formazione alla condotta di
-unità
-
-Corso preparatorio dei quadri e
-servizio pratico in una scuola reclute,
-nelle regioni o negli ambiti della
-sanità militare
-
-Corso per quadri veterinari 1
-Corso per quadri veterinari 2
-
-Corso di formazione tecnica
+Medico militare
+Farmacista
+Dentista
+Veterinario
+Tutte le funzioni
 
 Comandante d’unità
 Operatore di bordo
@@ -4100,8 +4087,47 @@ Quartiermastro
 Medico di battaglione
 Medico di gruppo
 Capo medicina
-Farmacista
-Veterinario
+54
+
+26
+
+12
+12–33*
+
+19
+
+5
+
+0–21
+12
+12
+
+Corso di formazione di stato maggiore II
+
+Servizio pratico in servizi d'istruzione
+delle formazioni
+
+Corso di formazione tecnica
+
+Corso di formazione alla condotta di
+corpi di truppa
+
+Corso preparatorio dei quadri e
+servizio pratico in una scuola reclute
+
+Corso di formazione tecnica
+
+Corso di formazione alla condotta di
+unità
+
+Corso preparatorio dei quadri e
+servizio pratico in una scuola reclute,
+nelle regioni o negli ambiti della
+sanità militare
+
+Corso per quadri veterinari 1
+Corso per quadri veterinari 2
+
 Corso per quadri di medicina
 
 Funzione
@@ -4124,16 +4150,135 @@ Obbligo di prestare servizio militare. O
 
 Servizi d’istruzione dei quadri
 
+82
+
+164
+54/54 124
+Dopo aver conseguito il grado di tenente non devono essere prestati altri servizi d’istruzione dei
+quadri.
+26 5–26*
+131
+26
 12
+54
 
 12
 
 12–33* 0–19* 12–16*
 19–31*
 
-512.21
+56
+Cap
+Magg
+Aiuto di comando di corpi di truppa
+(sostituto del comandante, S3)
+Servizio pratico in servizi
+d'istruzione delle formazioni
+
+12–19*
+16
+
+Farmacista
+Veterinario
+
+Corso di formazione di stato
+maggiore II
+
+Corso di formazione tecnica B
+
+Corso di formazione tecnica II
+
+33
+Servizio pratico in servizi
+d'istruzione delle formazioni
+
+Funzione
+Servizi d’istruzione dei quadri
+
+12
+
+Corso di formazione di stato maggiore II
+
+Servizio pratico in servizi d'istruzione
+delle formazioni
+
+Corso di formazione tecnica
+
+Corso di formazione alla condotta di
+corpi di truppa
+
+Corso preparatorio dei quadri e
+servizio pratico in una scuola reclute
+
+Corso di formazione tecnica
+
+Corso di formazione alla condotta di
+unità
+
+Corso preparatorio dei quadri e
+servizio pratico in una scuola reclute,
+nelle regioni o negli ambiti della
+sanità militare
+
+Corso per quadri veterinari 1
+Corso per quadri veterinari 2
+
+Corso per quadri di medicina
+
+Corso speciale per granatieri e
+esploratori paracadutisti
+
+Scuola ufficiali
+
+Grado futuro
+
+Grado attuale
+
+Carriera nell'ambito dell'istruzione dei
+quadri
+
+Funzione
+
+Corso di formazione tecnica
+
+Corso di formazione alla condotta
+di corpi di truppa
+
+Grado futuro
+
+6.0
+Grado attuale
+
+Carriera nell'ambito dell'istruzione
+dei quadri
 
 Istruzione militare
+
+512.21
+
+Servizi d’istruzione dei quadri
+
+12
+
+Osservazione
+
+a partire dalla funzione di
+comandante d’unità
+
+512.21
+
+Servizio pratico in servizi
+d'istruzione delle formazioni
+
+0–19*
+
+12–16*
+
+12–33*
+
+0–19*
+
+12–16*
 
 Aiuto di comando a livello di Grande
 Unità
@@ -4145,24 +4290,8 @@ derrate alimentari
 Capo veterinario animali dell’esercito
 Capo veterinario del servizio veterinario
 
-56
+57
 
-12–33*
-
-0–19*
-
-12–16*
-
-12–33*
-
-0–19*
-
-12–16*
-
-16
-
-a partire dalla funzione di
-comandante d’unità
 a partire dalla funzione di
 caposezione
 a partire dalla funzione
@@ -4176,45 +4305,35 @@ di comandante d’unità
 Corso di formazione di stato
 maggiore II
 
-12–19*
+Corso di formazione tecnica
+
+12–33*
 
 Corso di formazione tecnica B
 
-Servizio pratico in servizi
-d'istruzione delle formazioni
-
-33
-
-Osservazione
-Corso di formazione tecnica II
-
-Aiuto di comando di corpi di truppa
-(sostituto del comandante, S3)
-Aiuto di comando di corpi di truppa
-
-Servizio pratico in servizi
-d'istruzione delle formazioni
-
-Magg
-
-Corso di formazione tecnica
-
-Cap
-
-Servizi d’istruzione dei quadri
 Corso di formazione alla condotta
 di corpi di truppa
 
-Grado futuro
+Aiuto di comando di corpi di truppa
 
-6.0
+Osservazione
+
+Servizio pratico in servizi
+d'istruzione delle formazioni
+
+Servizi d’istruzione dei quadri
+Corso di formazione tecnica II
+
+Funzione
+
+Grado futuro
 
 Grado attuale
 
 Carriera nell'ambito dell'istruzione
 dei quadri
 
-Funzione
+Obbligo di prestare servizio militare. O
 
 19–31*
 
@@ -4233,9 +4352,9 @@ prestati altri servizi d’istruzione dei quadri.
 
 512.21
 
-Obbligo di prestare servizio militare. O
+Istruzione militare
 
-57
+58
 
 12–19*
 12
@@ -4298,7 +4417,7 @@ prestati altri servizi d’istruzione dei quadri.
 
 512.21
 
-Istruzione militare
+Obbligo di prestare servizio militare. O
 
 Col
 
@@ -4334,7 +4453,7 @@ Aiut maggAiutante maggiore
 Aiut SM Aiutante di stato maggiore
 Aiut suff Aiutante sottufficiale
 
-58
+59
 
 5
 
@@ -4417,7 +4536,7 @@ Tenente colonnello
 
 512.21
 
-Obbligo di prestare servizio militare. O
+Istruzione militare
 
 Allegato 3
 (art. 71 cpv. 2 e 78 cpv. 1)
@@ -4452,7 +4571,7 @@ caposezione
 
 X
 
-59
+60
 
 Sgt capo
 
@@ -4538,7 +4657,7 @@ di SIF MFC
 
 512.21
 
-Istruzione militare
+Obbligo di prestare servizio militare. O
 
 Assegnazione della proposta1
 
@@ -4551,8 +4670,8 @@ Sgtm capo Sergente maggiore d’unità
 X
 X
 
-Aiut suff
 3.3 Sgtm
+Aiut suff
 Fur
 Sgtm capo
 3.4 Sgtm
@@ -4566,7 +4685,7 @@ X
 
 3.6 Aiut magg Aiut capo
 
-60
+61
 
 Osservazioni
 
@@ -4685,7 +4804,7 @@ stato maggiore II**
 
 512.21
 
-Obbligo di prestare servizio militare. O
+Istruzione militare
 
 Assegnazione della proposta1
 
@@ -4706,7 +4825,7 @@ Quartiermastro
 5.0 Ten
 I ten
 
-61
+62
 
 Cap
 
@@ -4822,7 +4941,7 @@ Promozione senza proposta:
 
 512.21
 
-Istruzione militare
+Obbligo di prestare servizio militare. O
 
 X
 
@@ -4906,7 +5025,7 @@ assegnata la proposta
 
 6.0 Cap
 
-62
+63
 
 Assegnazione della proposta1
 Occasione
@@ -4953,7 +5072,7 @@ o aiuto di comando di
 corpi di truppa e almeno
 8 anni quale ufficiale
 
-63
+64
 6.2 Ten col
 Col
 Occasione
@@ -4995,7 +5114,7 @@ Grado attuale
 
 Carriera nell'ambito dell'istruzione dei quadri
 
-Obbligo di prestare servizio militare. O
+Istruzione militare
 
 512.21
 
@@ -5014,7 +5133,7 @@ DDPS
 
 512.21
 
-Istruzione militare
+Obbligo di prestare servizio militare. O
 
 7.1 Magg SMG
 
@@ -5032,7 +5151,7 @@ Alti ufficiali superiori
 (brigadiere, divisionario, comandante di
 corpo)
 
-64
+65
 
 Momento
 
@@ -5079,8 +5198,8 @@ Assegnazione della proposta1
 
 Capo
 Corso di formazione
-DDPS
 di stato maggiore
+DDPS
 generale II*
 37 Corso di formazione
 di stato maggiore
@@ -5097,7 +5216,7 @@ comandante d’unità e
 
 512.21
 
-Obbligo di prestare servizio militare. O
+Istruzione militare
 
 Legenda:
 1
@@ -5111,7 +5230,7 @@ Aiut SM
 Aiut suff
 App
 
-65
+66
 
 Eccettuato il personale militare
 Promozione durante il servizio
@@ -5182,7 +5301,7 @@ Tenente colonnello
 
 512.21
 
-Istruzione militare
+Obbligo di prestare servizio militare. O
 
 Allegato 4
 (art. 71 cpv. 2, 72 cpv. 2 lett. b n. 1 e 76 cpv. 3)
@@ -5190,7 +5309,7 @@ Allegato 4
 Disposizioni derogatorie concernenti l’istruzione dei quadri e la promozione
 Ufficiali di professione (uff prof), ad eccezione dei membri del servizio di volo militare
 
-66
+67
 
 E2
 
@@ -5269,9 +5388,9 @@ Scuola militare).
 
 512.21
 
-Obbligo di prestare servizio militare. O
+Istruzione militare
 
-67
+68
 
 X
 
@@ -5333,13 +5452,13 @@ Funzione
 
 512.21
 
-Istruzione militare
+Obbligo di prestare servizio militare. O
 
 Corsi di formazione professionali supplementari
 
 X
 
-68
+69
 
 E3+
 E4
@@ -5423,7 +5542,7 @@ la promozione.
 
 512.21
 
-Obbligo di prestare servizio militare. O
+Istruzione militare
 
 3.4*
 
@@ -5484,7 +5603,7 @@ Aiut magg E4
 Aiut capo
 Aiut capo E5
 
-69
+70
 
 Servizi d’istruzione dei quadri e corsi di formazione professionali
 Servizi d'istruzione
@@ -5541,7 +5660,7 @@ la promozione.
 
 512.21
 
-Istruzione militare
+Obbligo di prestare servizio militare. O
 
 3.
 3.1
@@ -5580,7 +5699,7 @@ Ten
 I ten
 Cap
 
-70
+71
 
 Promozione in deroga all’allegato 3
 Corso per specialisti
@@ -5656,7 +5775,7 @@ pratico in una scuola reclute (131 giorni)
 
 512.21
 
-Obbligo di prestare servizio militare. O
+Istruzione militare
 
 Distaccamento speciale della polizia militare (DSPM)
 
@@ -5678,7 +5797,7 @@ Ten
 
 Cap
 
-71
+72
 
 Promozione in deroga all’allegato 3
 Osservazioni
@@ -5746,7 +5865,7 @@ di formazione tecnica logistica (26 giorni)
 
 512.21
 
-Istruzione militare
+Obbligo di prestare servizio militare. O
 
 3.3
 
@@ -5770,7 +5889,7 @@ Cap
 4.1
 5.0
 
-72
+73
 
 Corso preparatorio dei
 quadri e servizio pratico
@@ -5808,13 +5927,13 @@ Almeno 2 anni quale sgt capo PM S sic
 invece del corso di formazione tecnica logistica (26 giorni) e del servizio pratico
 in servizi d’istruzione delle formazioni (26 giorni)
 Almeno 2 anni quale ten PM S sic
-invece del corso preparatorio dei quadri e del servizio pratico in una scuola
 Almeno 2 anni quale I ten PM S sic
+invece del corso preparatorio dei quadri e del servizio pratico in una scuola
 reclute (131 giorni)
 
 512.21
 
-Obbligo di prestare servizio militare. O
+Istruzione militare
 
 3.4
 
@@ -5838,7 +5957,7 @@ Cap
 4.1
 5.0
 
-73
+74
 
 Corso preparatorio dei
 quadri e servizio pratico
@@ -5878,7 +5997,7 @@ Almeno 2 anni quale I ten della polizia militare
 
 512.21
 
-Istruzione militare
+Obbligo di prestare servizio militare. O
 
 Distaccamento per l’eliminazione di munizioni inesplose e lo sminamento
 
@@ -5906,7 +6025,7 @@ Aiut suff
 
 X
 
-74
+75
 
 Promozione in deroga all’allegato 3
 
@@ -5921,7 +6040,7 @@ Almeno 4 anni con il grado di sgtm capo
 
 512.21
 
-Obbligo di prestare servizio militare. O
+Istruzione militare
 
 3.6
 
@@ -5935,7 +6054,7 @@ Ten
 
 Cap
 
-75
+76
 
 Corso preparatorio dei quadri e
 servizio pratico in una scuola reclute
@@ -5970,7 +6089,7 @@ Osservazioni
 
 512.21
 
-Istruzione militare
+Obbligo di prestare servizio militare. O
 
 Legenda:
 X
@@ -5985,7 +6104,7 @@ Cap
 SMG
 Cfo avanz
 
-76
+77
 
 Corsi di formazione professionali nel quadro del rapporto d’impiego non computabili nel totale
 obbligatorio di giorni di servizio d’istruzione.
@@ -6041,7 +6160,7 @@ Ufficiale di professione
 
 512.21
 
-Obbligo di prestare servizio militare. O
+Istruzione militare
 
 Allegato 5
 (art. 81 cpv. 1)
@@ -6138,11 +6257,10 @@ farmacia,
 6.4.
 
 biologia,
-77
 
-512.21
+78
 
-Istruzione militare
+Obbligo di prestare servizio militare. O
 
 6.5.
 
@@ -6160,11 +6278,13 @@ igiene delle derrate alimentari,
 
 cinologia.
 
-78
+512.21
+
+79
 
 512.21
 
-Obbligo di prestare servizio militare. O
+Istruzione militare
 
 Allegato 6
 (art. 90 cpv. 2 e 91 cpv. 1)
@@ -6228,7 +6348,7 @@ Capo dell’esercito
 Capo dell’esercito (decisione di partecipazione Commissione delle carriere
 Difesa)
 
-79
+80
 
 Soldati, appuntati
 Caporali, sergenti, sergenti capi
@@ -6238,7 +6358,7 @@ interim in una funzione in qualità di capitani
 
 512.21
 
-Istruzione militare
+Obbligo di prestare servizio militare. O
 
 Genere del servizio
 
@@ -6271,15 +6391,16 @@ qualità di capitani
 – Capitani e ufficiali superiori
 – Ufficiali specialisti e specialisti
 
-80
+81
 
 Comando Istruzione
 Comando Istruzione per Comando Istruzione
 la via di servizio
 
-Obbligo di prestare servizio militare. O
-
 512.21
+
+Istruzione militare
+
 Allegato 7
 (art. 107)
 
@@ -6288,43 +6409,45 @@ I
 I seguenti atti normativi sono abrogati:
 1.
 
-ordinanza del 10 aprile 200227 sul reclutamento;
+ordinanza del 10 aprile 200230 sul reclutamento;
 
 2.
 
-ordinanza del DDPS del 16 aprile 200228 sul reclutamento;
+ordinanza del DDPS del 16 aprile 200231 sul reclutamento;
 
 3.
 
-ordinanza del 24 settembre 200429 sull’obbligo di prestare servizio militare
+ordinanza del 24 settembre 200432 sull’obbligo di prestare servizio militare
 degli Svizzeri all’estero e delle persone con doppia cittadinanza;
 
 4.
 
-ordinanza del 10 dicembre 200430 sui controlli militari;
+ordinanza del 10 dicembre 200433 sui controlli militari;
 
 5.
 
-ordinanza del 19 novembre 200331 concernente l’obbligo di prestare servizio
+ordinanza del 19 novembre 200334 concernente l’obbligo di prestare servizio
 militare;
 
 6.
 
-ordinanza del DDPS del 5 settembre 201332 sui servizi volontari.
+ordinanza del DDPS del 5 settembre 201335 sui servizi volontari.
 
 II
 I seguenti atti normativi sono modificati come segue:
-...33
+...36
 
-27
-
-28
-29
 30
-31
 
+31
 32
 33
+34
+
+35
+36
+
+82
 
 [RU 2002 723, 2003 4599 art. 9 n. 1 5179 art. 24, 2004 4357 art. 7 4955 all. 3 5299 art.
 44, 2005 5099 n. III 2, 2006 4705 n. II 35, 2007 389 II, 2009 6667 all. 36 n. 3, 2010 5971
@@ -6338,11 +6461,3 @@ n. I 6, 2011 5227 n. I 4.5, 2017 487 n. I 2]
 2849, 2017 487 n. I 3]
 [RU 2013 3023]
 Le mod. possono essere consultate alla RU 2017 7405.
-
-81
-
-512.21
-
-82
-
-Istruzione militare

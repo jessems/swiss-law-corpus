@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/810"
 title: "Verordnung vom 22. November 2017 über die Militärdienstpflicht (VMDP)"
 short: "VMDP"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/810/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-810-20180101-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/810/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-810-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 512.21
 
 (VMDP)
-vom 22. November 2017 (Stand am 1. Januar 2018)
+vom 22. November 2017 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Militärgesetz vom 3. Februar 19951 (MG)
@@ -473,36 +473,45 @@ der Zeitpunkt für den Beginn der Rekrutenschule; dabei wird der militärische B
 Aufgebotenen und die Eingeladenen, die sich angemeldet haben, erhalten
 einen Ausweis für die kostenlose Benutzung der öffentlichen Verkehrsmittel für die
 An- und die Rückreise.
-Art. 12
+Art. 127
 
 Zeitpunkt und Dauer der Rekrutierung
-(Art. 9 Abs. 2 und 4, 41 Abs. 3 MG)
+(Art. 9 und 41 Abs. 3 MG)
 
-1 Stellungspflichtige werden zur Rekrutierung aufgeboten:
+1 Stellungspflichtige werden spätestens in dem Jahr, in dem sie das 24. Altersjahr
 
-a.
+vollenden, zur Rekrutierung aufgeboten. Stellungspflichtige, die bis zum vollendeten
+21. Altersjahr nicht zur Rekrutierung aufgeboten worden sind, werden durch die
+Kreiskommandanten oder Kreiskommandantinnen jährlich bezüglich des Zeitpunkts
+der Rekrutenschule angeschrieben.
+2 Das Kdo Ausb kann Schweizerinnen und Schweizer, die bis Ende des Jahres, in
 
-in der Regel frühestens zwölf Monate und spätestens drei Monate vor Beginn der Rekrutenschule;
+dem sie das 24. Altersjahr vollendet haben, nicht zur Rekrutierung aufgeboten worden sind oder über deren Diensttauglichkeit bis zu diesem Zeitpunkt nicht definitiv
+entschieden worden ist, auf deren Gesuch hin die Rekrutierung später absolvieren
+lassen, sofern die Bedingungen nach Artikel 9 Absatz 3 MG erfüllt sind und ein
+Bedarf der Armee besteht. Das Gesuch kann nur einmal gestellt werden.
+3 Die Rekrutierung erfolgt frühestens zwölf Monate und spätestens drei Monate vor
 
-b.
-
-spätestens in dem Jahr, in dem sie das 24. Altersjahr vollenden;
-
-c.
-
-Auslandschweizer, Schweizerinnen sowie weitere Stellungspflichtige auf
-Antrag in Ausnahmefällen: unmittelbar vor Beginn der Rekrutenschule.
-
-2 Stellungspflichtige, die bis zum vollendeten 21. Altersjahr nicht zur Rekrutierung
-
-aufgeboten worden sind, werden durch die Kreiskommandanten oder Kreiskommandantinnen jährlich bezüglich des Zeitpunkts der Rekrutenschule angeschrieben.
-3 Die Rekrutierung dauert längstens drei Tage. Kann in dieser Frist kein Urteil über
+Beginn der Rekrutenschule. Das Kdo Ausb kann Stellungspflichtigen auf deren Antrag hin in begründeten Fällen eine Rekrutierung unmittelbar vor Beginn der Rekrutenschule bewilligen.
+4 Die Rekrutierung dauert längstens drei Tage. Kann in dieser Frist kein Urteil über
 
 die Tauglichkeit gefällt werden, so sind die betreffenden Stellungspflichtigen zu
-einer Nachrekrutierung aufzubieten.
-4 Für Eignungsprüfungen kann die Rekrutierung um höchstens zwei Tage verlängert
+einer Nachrekrutierung aufzubieten. Für Eignungsprüfungen kann die Rekrutierung
+um höchstens zwei Tage verlängert werden.
 
-werden.
+6
+7
+
+SR 120.4
+Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4925).
+
+7
+
+512.21
+
+Militärische Ausbildung
+
 Art. 13
 
 Inhalt der Rekrutierung
@@ -511,17 +520,7 @@ Inhalt der Rekrutierung
 Bei der Rekrutierung werden:
 a.
 
-6
-
 das Leistungsprofil der Stellungspflichtigen beurteilt sowie das grundsätzliche Potenzial für Kaderfunktionen in der Armee oder im Zivilschutz ermittelt;
-
-SR 120.4
-
-7
-
-512.21
-
-Militärische Ausbildung
 
 b.
 
@@ -581,7 +580,19 @@ das grundsätzliche Kaderpotenzial hinsichtlich der Verwendung als Unteroffizier
 
 2 Die Beurteilung des Gesundheitszustandes und der Psyche richtet sich nach der
 
-Verordnung vom 24. November 20047 über die medizinische Beurteilung der Militärdiensttauglichkeit und der Militärdienstfähigkeit beziehungsweise nach der Verordnung vom 5. Dezember 20038 über die medizinische Beurteilung der Schutzdiensttauglichkeit und der Schutzdienstfähigkeit.
+Verordnung vom 24. November 20048 über die medizinische Beurteilung der Militärdiensttauglichkeit und der Militärdienstfähigkeit beziehungsweise nach der Ver-
+
+8
+
+8
+
+SR 511.12
+
+Militärdienstpflicht. V
+
+512.21
+
+ordnung vom 5. Dezember 20039 über die medizinische Beurteilung der Schutzdiensttauglichkeit und der Schutzdienstfähigkeit.
 Art. 15
 
 Diensttauglichkeit
@@ -591,18 +602,6 @@ Diensttauglichkeit
 
 alle Rekrutierungsfunktionen der Armee oder des Zivilschutzes bestehen
 Anforderungsprofile.
-
-7
-8
-
-8
-
-SR 511.12
-SR 520.15
-
-Militärdienstpflicht. V
-
-512.21
 
 2 Für Männer und Frauen gelten dieselben Anforderungsprofile.
 3 Militärdiensttauglich ist, wer aufgrund seines Leistungsprofils dem Anforderungs-
@@ -651,6 +650,9 @@ Person und der für die Zuteilung zuständigen Person der Armee oder des Zivilsc
 3 Eine militärdiensttaugliche Person wird provisorisch auf eine Rekrutierungsfunk-
 
 tion der Armee zugeteilt, wenn:
+
+9
+
 a.
 
 sie eine Eignungsabklärung für die Funktion als Gebirgsspezialist oder Gebirgsspezialistin beziehungsweise als Grenadier oder Grenadierin zu bestehen hat; oder
@@ -658,19 +660,10 @@ sie eine Eignungsabklärung für die Funktion als Gebirgsspezialist oder Gebirgs
 b.
 
 eine Personensicherheitsprüfung erforderlich ist, aber noch kein Entscheid
-nach Artikel 22 Absatz 1 Buchstabe a PSPV9 oder noch keine Information
+nach Artikel 22 Absatz 1 Buchstabe a PSPV10 oder noch keine Information
 nach Artikel 23 Absatz 3 PSPV vorliegt.
 
-Art. 17
-
-Zeitpunkt der Zuteilung und Beginn der Ausbildung
-(Art. 10 Abs. 1 Bst. d MG)
-
-Unmittelbar im Anschluss an das Rekrutierungsgespräch wird schriftlich eröffnet:
-
-9
-
-SR 120.4
+SR 520.15
 
 9
 
@@ -678,6 +671,12 @@ SR 120.4
 
 Militärische Ausbildung
 
+Art. 17
+
+Zeitpunkt der Zuteilung und Beginn der Ausbildung
+(Art. 10 Abs. 1 Bst. d MG)
+
+Unmittelbar im Anschluss an das Rekrutierungsgespräch wird schriftlich eröffnet:
 a.
 
 die Zuteilung auf eine Rekrutierungsfunktion der Armee oder auf eine Funktion des Zivilschutzes;
@@ -734,13 +733,20 @@ Durchdienende
 (Art. 13 und 54a Abs. 4 MG)
 
 Die Militärdienstpflicht für Durchdienende dauert für:
+a.
 
 10
 
-a.
+10
 
 Soldaten, Gefreite, Wachtmeister und Oberwachtmeister: bis zum Ende des
 siebten Kalenderjahres, das auf die Beförderung zum Soldaten folgt;
+
+SR 120.4
+
+Militärdienstpflicht. V
+
+512.21
 
 b.
 
@@ -754,11 +760,7 @@ Subalternoffiziere: wenn sie nach Erfüllung der Ausbildungsdienstpflicht
 während vier Jahren in der Armee eingeteilt waren und mindestens das
 35. Altersjahr vollendet haben.
 
-Militärdienstpflicht. V
-
 Art. 21
-
-512.21
 
 Verlängerung der Militärdienstpflicht
 (Art. 13 Abs. 2 Bst. c, 44 Abs. 1 MG)
@@ -776,7 +778,7 @@ b.
 die betroffene Person die folgenden Voraussetzungen erfüllt:
 1. Die Ausbildungsdienstpflicht ist erfüllt; bei Stabsoffizieren ist die Ausbildungsdienstpflicht erfüllt, wenn sie mindestens 120 Tage Ausbildungsdienst nach Artikel 47 Absatz 3 geleistet haben.
 2. Die medizinische Tauglichkeit für die vorgesehene Funktion steht fest.
-3. Eine nach der PSPV10 notwendige Verfügung liegt rechtskräftig vor,
+3. Eine nach der PSPV11 notwendige Verfügung liegt rechtskräftig vor,
 und die Zustimmung der entscheidenden Instanz ist erteilt.
 4. Das Einverständnis des Arbeitgebers liegt vor.
 
@@ -804,11 +806,19 @@ bis drei Monate vor der nächsten Militärdienstleistung.
 
 3 Wer ein Gesuch stellt, muss:
 
-10
-
 a.
 
+11
+
 im Gesuch ausdrücklich erklären, waffenlosen Militärdienst leisten zu wollen;
+
+SR 120.4
+
+11
+
+512.21
+
+Militärische Ausbildung
 
 b.
 
@@ -822,15 +832,8 @@ folgende Unterlagen beilegen:
 2. einen aktuellen Auszug aus dem zentralen Strafregister,
 3. das Dienstbüchlein,
 4. Berichte, in denen Vertreter oder Vertreterinnen staatlicher oder kirchlicher Instanzen, religiöser Gemeinschaften oder andere Personen, die
-SR 120.4
-
-11
-
-512.21
-
-Militärische Ausbildung
-
 den Gesuchsteller oder die Gesuchstellerin persönlich kennen, die Haltung des Gesuchstellers oder der Gesuchstellerin darstellen und aus ihrer Sicht würdigen.
+
 4 Wer sein Gesuch fristgerecht einreicht, leistet den Militärdienst ohne Waffe und
 
 wird auf Anordnung der kontrollführenden Stelle von der ausserdienstlichen
@@ -864,6 +867,9 @@ Wirkung
 
 Nach der Bewilligung des Gesuches zum waffenlosen Militärdienst werden die
 Zugelassenen:
+
+12
+
 a.
 
 in eine Funktion eingeteilt, in der auf das Tragen einer persönlichen Waffe
@@ -873,6 +879,10 @@ b.
 
 ausschliesslich zur Abwendung von Gefährdungen in der Sicherung der
 Waffen ausgebildet.
+
+Militärdienstpflicht. V
+
+512.21
 
 7. Abschnitt: Dienstbefreiung für unentbehrliche Tätigkeiten
 Art. 25
@@ -886,12 +896,6 @@ liegt vor, wenn die militärdienstpflichtige Person in einem
 mindestens auf ein Jahr abgeschlossenen befristeten oder in einem unbefristeten
 Arbeitsvertragsverhältnis steht und die unentbehrliche Tätigkeit durchschnittlich
 mindestens 35 Stunden in der Woche ausgeübt werden muss.
-
-12
-
-Militärdienstpflicht. V
-
-512.21
 
 2 Für eine Ausbildung im Hinblick auf die Übernahme einer unentbehrlichen Tätig-
 
@@ -946,9 +950,18 @@ die:
 Träger oder Trägerin eines geistlichen Amtes sind, das von einer der
 römisch-katholischen Diözesen oder von der christkatholischen Kirche
 anerkannt wird; ausgenommen sind Theologen und Theologinnen, die
+
+13
+
+512.21
+
+Militärische Ausbildung
+
+2.
+
 in einem ausserkirchlichen Studium oder in einer ausserkirchlichen
 Lehrtätigkeit stehen, oder
-2. das erste zeitliche oder das ewige Gelübde abgelegt haben und für eine
+das erste zeitliche oder das ewige Gelübde abgelegt haben und für eine
 Ordensgemeinschaft tätig sind;
 
 c.
@@ -958,12 +971,7 @@ Leben und gemeinsamen Regeln angehören, sobald sie das erste zeitliche
 Gelübde oder Versprechen abgelegt haben und für die Gemeinschaft tätig
 sind;
 
-13
-
-512.21
 d.
-
-Militärische Ausbildung
 
 einer fest organisierten Religionsgemeinschaft oder religiösen Körperschaft
 angehören, sofern:
@@ -985,12 +993,17 @@ Gesundheitswesen
 
 1 Als sanitätsdienstliche Einrichtungen des Gesundheitswesens gelten Einrichtungen
 
-im Sinne von Artikel 39 Absatz 1 des Bundesgesetzes vom 18. März 199411 über die
+im Sinne von Artikel 39 Absatz 1 des Bundesgesetzes vom 18. März 199412 über die
 Krankenversicherung (KVG) sowie Einrichtungen des Blutspendedienstes des
 Schweizerischen Roten Kreuzes.
 2 Als unentbehrliches Personal für die Sicherstellung des Betriebes dieser Einrich-
 
 tungen gelten:
+
+12
+
+14
+
 a.
 
 die Direktoren und Direktorinnen, die Spitalverwalter und Spitalverwalterinnen sowie die Betriebsleiter und Betriebsleiterinnen;
@@ -1011,7 +1024,13 @@ die medizinisch-therapeutischen und medizinisch-technischen Spezialisten
 und Spezialistinnen mit Hochschulabschluss und einem von der kantonalen
 Bildungsstätte ausgestellten oder anerkannten Berufsdiplom.
 
+SR 832.10
+
+Militärdienstpflicht. V
+
 Art. 29
+
+512.21
 
 Rettungsdienste, Polizeidienste, Feuerwehren und Wehrdienste
 (Art. 18 Abs. 1 Bst. d, f und i MG)
@@ -1020,21 +1039,10 @@ Als Angehörige der Rettungsdienste, Polizeidienste, Feuerwehren und Wehrdienste
 gelten im Einzelnen:
 a.
 
-11
-12
-
-14
-
 Angestellte von Rettungsdiensten im Sinne von Artikel 56 der Verordnung
-vom 27. Juni 199512 über die Krankenversicherung mit einer Funktion im
-SR 832.10
-SR 832.102
-
-Militärdienstpflicht. V
-
-512.21
-
+vom 27. Juni 199513 über die Krankenversicherung mit einer Funktion im
 Sinne von Artikel 28 als Rettungssanitäter oder Rettungssanitäterin mit eidgenössisch anerkanntem Diplom;
+
 b.
 
 Angestellte der Polizeidienste des Bundes, der Kantone, der Städte oder der
@@ -1065,7 +1073,7 @@ b.
 
 Angestellte aller vom Bund konzessionierten Transportunternehmen der Eisenbahn-, Seilbahn-, Trolleybus-, Autobus- und Schifffahrtsunternehmen
 sowie Angestellte von Eisenbahnunternehmen, die auf der Grundlage einer
-schweizerischen Netzzugangsbewilligung nach Artikel 8c Absatz 1 des Eisenbahngesetzes vom 20. Dezember 195713 regelmässig Güterverkehr
+schweizerischen Netzzugangsbewilligung nach Artikel 8c Absatz 1 des Eisenbahngesetzes vom 20. Dezember 195714 regelmässig Güterverkehr
 durchführen und für die Erfüllung der Leistungsaufträge der konzessionierten Transportunternehmen unentbehrlich sind; der Ausflugsverkehr fällt für
 die Beurteilung der Leistungsaufträge ausser Betracht;
 
@@ -1077,27 +1085,26 @@ Angestellte des zivilen Flugwetterdienstes des Bundesamtes für Meteorologie und
 
 genössischen Departement für Umwelt, Verkehr, Energie und Kommunikation, dem
 Eidgenössischen Departement des Innern und der Schweizerischen Post.
+
+13
+14
+
+SR 832.102
+SR 742.101
+
+15
+
+512.21
 Art. 31
+
+Militärische Ausbildung
 
 Flugsicherungsdienste
 (Art. 18 Abs. 1 Bst. j MG)
 
 1 Als zivile Flugsicherungsdienste gelten die in Artikel 2 Absatz 2 der Verordnung
 
-vom 18. Dezember 199514 über den Flugsicherungsdienst genannten Aufgabenträger.
-
-13
-14
-
-SR 742.101
-SR 748.132.1
-
-15
-
-512.21
-
-Militärische Ausbildung
-
+vom 18. Dezember 199515 über den Flugsicherungsdienst genannten Aufgabenträger.
 2 Als unentbehrliches Personal dieser Dienste gelten Angestellte des:
 
 a.
@@ -1146,6 +1153,11 @@ tierung, des Ausschlusses aus der Armee oder der Degradation infolge eines Straf
 2 Bei der Beurteilung der Untragbarkeit nach Artikel 21 Absatz 1 Buchstabe a und
 
 Artikel 22 Absatz 2 Buchstabe a MG oder der Unwürdigkeit nach Artikel 22a Absatz 1 MG sind zu berücksichtigen:
+
+15
+
+16
+
 a.
 
 die Straftat und der Leumund der betreffenden Person;
@@ -1163,7 +1175,13 @@ d.
 
 das Ansehen der Armee in der Öffentlichkeit.
 
+SR 748.132.1
+
+Militärdienstpflicht. V
+
 Art. 33
+
+512.21
 
 Militärdienstleistung bei besonderen persönlichen Verhältnissen
 (Art. 21, 22, 23 und 113 MG)
@@ -1177,15 +1195,9 @@ leisten.
 Angehörigen der Armee:
 a.
 
-16
-
 ein rechtskräftiges Strafurteil wegen eines Verbrechens oder eines Vergehens ergangen ist;
 
-Militärdienstpflicht. V
-
 b.
-
-512.21
 
 ein Strafverfahren wegen eines Verbrechens oder eines Vergehens hängig
 ist;
@@ -1252,23 +1264,29 @@ b.
 fünf Jahre nach Vollzug der Sanktion oder, in Abhängigkeit vom Verhalten
 der verurteilten Person und von der Höhe der ausgefällten Strafe, auch früher bei:
 1. einer unbedingten Geldstrafe von mehr als 60 Tagessätzen,
-2. einer teilbedingten Geldstrafe mit einem unbedingt vollziehbaren Teil
-von mehr als 60 Tagessätzen,
-3. einer unbedingten oder teilbedingten Freiheitsstrafe,
-4. einer unbedingten gemeinnützigen Arbeit von über 240 Stunden,
-5. einer teilbedingten gemeinnützigen Arbeit von über 240 Stunden mit
-einem unbedingt vollziehbaren Teil von mehr als 240 Stunden,
-6. einer freiheitsentziehenden Massnahme.
-
-2 Bei Strafen und Massnahmen, die nicht unter Absatz 1 genannt sind, wird die
-
-Zustimmung zur Militärdienstleistung nach Artikel 33 erteilt:
 17
 
 512.21
 
 Militärische Ausbildung
 
+2.
+3.
+4.
+5.
+6.
+
+einer teilbedingten Geldstrafe mit einem unbedingt vollziehbaren Teil
+von mehr als 60 Tagessätzen,
+einer unbedingten oder teilbedingten Freiheitsstrafe,
+einer unbedingten gemeinnützigen Arbeit von über 240 Stunden,
+einer teilbedingten gemeinnützigen Arbeit von über 240 Stunden mit
+einem unbedingt vollziehbaren Teil von mehr als 240 Stunden,
+einer freiheitsentziehenden Massnahme.
+
+2 Bei Strafen und Massnahmen, die nicht unter Absatz 1 genannt sind, wird die
+
+Zustimmung zur Militärdienstleistung nach Artikel 33 erteilt:
 a.
 
 wenn nicht zu erwarten ist oder wenn durch Massnahmen nach Artikel 38
@@ -1308,7 +1326,14 @@ Entscheid
 (Art. 21, 22, 23 und 113 MG)
 
 Das Kdo Ausb ordnet mit Zustimmung zur Militärdienstleistung oder deren Verweigerung die notwendigen Massnahmen analog zu Artikel 34 an.
+
+18
+
+Militärdienstpflicht. V
+
 Art. 39
+
+512.21
 
 Funktionsänderung
 (Art. 24 MG)
@@ -1329,13 +1354,7 @@ Truppe oder des oder der Angehörigen der Armee geboten ist.
 
 a.
 
-18
-
 für höhere Stabsoffiziere: der Bundesrat;
-
-Militärdienstpflicht. V
-
-512.21
 
 b.
 
@@ -1352,7 +1371,7 @@ Sichere Aufbewahrung und Unterhalt der persönlichen Ausrüstung
 (Art. 25 Abs. 1 Bst. a, 112 MG)
 
 Die Pflicht zur sicheren Aufbewahrung und zum Unterhalt der persönlichen Ausrüstung richtet sich nach dem Dienstreglement der Schweizerischen Armee vom
-22. Juni 199415 und nach der Verordnung vom 5. Dezember 200316 über die persönliche Ausrüstung der Armeeangehörigen.
+22. Juni 199416 und nach der Verordnung vom 5. Dezember 200317 über die persönliche Ausrüstung der Armeeangehörigen.
 Art. 41
 
 Meldepflicht
@@ -1368,6 +1387,19 @@ zuständigen Kommandantin unaufgefordert innert 14 Tagen Änderungen der Telefon
 3 Militärdienstpflichtige, die keinen Dienst in der Armee leisten, bleiben melde-
 
 pflichtig.
+
+16
+17
+
+SR 510.107.0
+SR 514.10
+
+19
+
+512.21
+
+Militärische Ausbildung
+
 Art. 42
 
 Meldepflicht der Auslandschweizer und der militärdienstpflichtigen
@@ -1391,19 +1423,6 @@ Meldepflicht nach Artikel 27 Absatz 1 und 1bis MG.
 
 rinnen melden sich bei dem für den Arbeitsort zuständigen Kreiskommandanten
 oder der für den Arbeitsort zuständigen Kreiskommandantin.
-
-15
-16
-
-SR 510.107.0
-SR 514.10
-
-19
-
-512.21
-
-Militärische Ausbildung
-
 Art. 43
 
 Gesuch um Auslandurlaub
@@ -1418,7 +1437,7 @@ der Kreiskommandantin ein Gesuch um Auslandurlaub einreichen.
 einreichen, die zivilrechtlich in der Schweiz angemeldet sind, den tatsächlichen
 Arbeitsort jedoch im Ausland bei einem nicht in der Schweiz niedergelassenen
 Arbeitgeber haben und auf deren Arbeitsvertrag keine den Artikeln 324a und 324b
-des Obligationenrechts17 mindestens gleichwertige Regelung betreffend die Lohnfortzahlung bei Erfüllung gesetzlicher Pflichten anwendbar ist.
+des Obligationenrechts18 mindestens gleichwertige Regelung betreffend die Lohnfortzahlung bei Erfüllung gesetzlicher Pflichten anwendbar ist.
 3 Das Gesuch um Auslandurlaub ist spätestens zwei Monate vor dem vorgesehenen
 
 Ausreisedatum oder dem Arbeitsbeginn im Ausland schriftlich beim Kreiskommandanten oder bei der Kreiskommandantin einzureichen.
@@ -1431,7 +1450,18 @@ schweizerische Vertretung ein Gesuch um nachträgliche Erteilung von Auslandurla
 
 Verteidigung gilt die Abkommandierung als Bewilligung von Auslandurlaub von
 Amtes wegen.
+
+18
+
+20
+
+SR 220
+
+Militärdienstpflicht. V
+
 Art. 44
+
+512.21
 
 Bewilligung von Auslandurlaub
 (Art. 27 Abs. 2 MG)
@@ -1444,11 +1474,6 @@ erfüllt hat, die sich bis zum Zeitpunkt des Bewilligungsentscheids aus der Mili
 einen persönlichen Marschbefehl erhalten haben, wird der Auslandurlaub erst bewilligt, wenn sie den Ausbildungsdienst geleistet haben.
 3 Auslandurlaub wird nicht bewilligt, wenn:
 
-17
-18
-
-20
-
 a.
 
 die gesuchstellende Person sich zivilrechtlich bei der Einwohnergemeinde
@@ -1457,18 +1482,11 @@ nicht ins Ausland abmelden will; vorbehalten bleibt Artikel 43 Absatz 2;
 b.
 
 gegen die gesuchstellende Person eine militärgerichtliche Untersuchung bezüglich einer Verletzung der Pflicht zur Dienstleistung angeordnet ist oder
-gestützt auf das Militärstrafgesetz vom 13. Juni 192718 eine unbedingte Strafe ausgesprochen wurde, die noch nicht verbüsst ist;
+gestützt auf das Militärstrafgesetz vom 13. Juni 192719 eine unbedingte Strafe ausgesprochen wurde, die noch nicht verbüsst ist;
 
 c.
 
 die gesuchstellende Person Grenzgänger oder Grenzgängerin ist;
-
-SR 220
-SR 321.0
-
-Militärdienstpflicht. V
-
-512.21
 
 d.
 
@@ -1488,7 +1506,7 @@ Schiesspflicht
 (Art. 25 Abs. 1 Bst. c, 63 MG)
 
 Die Schiesspflicht richtet sich nach der Schiessverordnung vom 5. Dezember
-200319.
+200320.
 
 3. Kapitel: Ausbildung in der Armee
 1. Abschnitt: Ausbildungsdienste und Ausbildungsdienstpflicht
@@ -1498,7 +1516,19 @@ Ausbildungsdienste
 (Art. 41 Abs. 1–3, 49–51 und 53–55 MG)
 
 Die Ausbildungsdienste werden in Anhang 1 festgelegt.
+
+19
+20
+
+SR 321.0
+SR 512.31
+
+21
+
+512.21
 Art. 47
+
+Militärische Ausbildung
 
 Ausbildungsdienstpflicht
 (Art. 42 MG)
@@ -1507,9 +1537,6 @@ Ausbildungsdienstpflicht
 
 Zahl der insgesamt zu leistenden anrechenbaren Tage Ausbildungsdienst
 beträgt für:
-
-19
-
 a.
 
 Angehörige der Mannschaft als:
@@ -1528,14 +1555,6 @@ Fallschirmaufklärerin: 475 Tage,
 5. Oberwachtmeister als Grenadier, Grenadierin oder Fallschirmaufklärer,
 Fallschirmaufklärerin: 485 Tage,
 6. Oberwachtmeister Durchdienende: 507 Tage;
-
-SR 512.31
-
-21
-
-512.21
-
-Militärische Ausbildung
 
 c.
 
@@ -1565,6 +1584,13 @@ gemäss dem Grad ihrer Milizfunktion.
 3 Stabsadjutanten, Hauptadjutanten, Chefadjutanten, Hauptleute und Stabsoffiziere,
 
 für die Folgendes zutrifft, leisten nachstehenden Ausbildungsdienst:
+
+22
+
+Militärdienstpflicht. V
+
+512.21
+
 a.
 
 Es ist keine Weiterausbildung zu einem höheren Grad vorgesehen: ab ihrer
@@ -1585,9 +1611,6 @@ Dienstage, ab Ernennung höchstens 240 Tage Ausbildungsdienst.
 5 Spezialisten und Spezialistinnen leisten höchstens die nachstehende Anzahl zusätz-
 
 liche Tage Ausbildungsdienst:
-
-22
-
 a.
 
 als Angehörige der Mannschaft: 35 Tage;
@@ -1595,10 +1618,6 @@ als Angehörige der Mannschaft: 35 Tage;
 b.
 
 als Unteroffiziere, höhere Unteroffiziere und Offiziere: 50 Tage.
-
-Militärdienstpflicht. V
-
-512.21
 
 2. Abschnitt: Anrechnung an die Ausbildungsdienstpflicht
 Art. 48
@@ -1631,7 +1650,13 @@ eine grosse Anzahl Kantone geltenden Feiertag oder beidem unterbrochen, so werde
 2 Wird im ersten Ausbildungsdienst lediglich ein Tag Ausbildungsdienst geleistet,
 
 erfolgt keine Anrechnung nach Absatz 1.
+
+23
+
+512.21
 Art. 51
+
+Militärische Ausbildung
 
 Anrechnung von persönlichem Urlaub
 (Art. 43 Abs. 1 MG)
@@ -1650,13 +1675,7 @@ werden die bis und mit dem Tag der Verhaftung geleisteten Diensttage an die Ausb
 
 werden ihr auch die Tage der Haft bis und mit dem Entlassungstag seiner oder ihrer
 Truppe angerechnet.
-
-23
-
-512.21
 Art. 53
-
-Militärische Ausbildung
 
 Berufsmilitärs
 
@@ -1700,6 +1719,10 @@ im Militärpolizei-Spezialdetachement zum:
 4. Leutnant: 234 Tage,
 5. Hauptmann: 124 Tage;
 
+Militärdienstpflicht. V
+
+512.21
+
 c.
 
 im Einsatzkommando Militärpolizei Sicherheitsdienst zum:
@@ -1723,16 +1746,8 @@ im Kampfmittelbeseitigungs- und Minenräumungsdetachement zum Adjutantunteroffiz
 f.
 
 im Dienst für präventiven Schutz der Armee des Militärischen Nachrichtendienstes zum:
-
-Militärdienstpflicht. V
-
-1.
-2.
-
-512.21
-
-Leutnant: 98 Tage,
-Hauptmann: 98 Tage.
+1. Leutnant: 98 Tage,
+2. Hauptmann: 98 Tage.
 
 3. Abschnitt: Freiwillige Dienstleistungen
 Art. 54
@@ -1774,6 +1789,13 @@ Stabsoffiziere und Angehörige des Generalstabsdienstes, die ihre
 Ausbildungsdienstpflicht nach Artikel 47 Absatz 3 erfüllt haben oder im Laufe eines
 Kaderausbildungsdienstes erfüllen würden, können zur freiwilligen Leistung von
 Kaderausbildungsdiensten zugelassen werden.
+
+25
+
+512.21
+
+Militärische Ausbildung
+
 Art. 55
 
 Freiwillige Kurse und Wettkämpfe
@@ -1785,9 +1807,6 @@ trollführenden Stelle ein entsprechendes Gesuch ein.
 2 Ein Bedürfnis der Armee zur freiwilligen Leistung von Kursen besteht insbeson-
 
 dere:
-
-20
-
 a.
 
 wenn eine ordentliche Durchführung des Wiederholungskurses wegen Bestandeslücken wesentlich erschwert würde und die Lücken nicht mit ordentlichen Massnahmen gefüllt werden könnten;
@@ -1795,18 +1814,11 @@ wenn eine ordentliche Durchführung des Wiederholungskurses wegen Bestandeslück
 b.
 
 für die Teilnahme an Wettkämpfen und Kursen nach der Verordnung vom
-29. Oktober 200320 über den Militärsport;
+29. Oktober 200321 über den Militärsport;
 
 c.
 
 für die Teilnahme an Kursen des Kompetenzzentrums für Militär- und Katastrophenmedizin.
-SR 512.38
-
-25
-
-512.21
-
-Militärische Ausbildung
 
 3 Das Gesuch wird bewilligt, wenn:
 
@@ -1825,17 +1837,41 @@ schriftlich darin eingewilligt hat.
 dungsdienst leisten.
 
 4. Abschnitt: Grundausbildung
-Art. 56
+Art. 5622
 
-Dauer der Grundausbildung und spätere Absolvierung
-(Art. 49 Abs. 3 und 4 MG)
+Zeitpunkt und Dauer der Rekrutenschule
+(Art. 41 Abs. 3, 49 MG)
 
-1 Die Dauer der Rekrutenschulen wird in Anhang 2 geregelt.
-2 Soldaten als Anwärter oder Anwärterin zum Militärarzt oder zur Militärärztin, zum
+1 Die Rekrutenschule ist frühestens drei Monate und spätestens zwölf Monate nach
+
+der Rekrutierung anzutreten. Das Kdo Ausb kann diese Frist bei einem Bedarf der
+Armee ausnahmsweise verlängern.
+2 Rekruten, die nach Artikel 12 Absatz 2 rekrutiert wurden, treten die Rekrutenschu-
+
+le so rasch als möglich an, spätestens aber 12 Monate nach der Rekrutierung. Haben
+sie die Rekrutenschule bis Ende des auf die Rekrutierung folgenden Jahres nicht
+erfolgreich absolviert, werden sie aus der Armee entlassen.
+
+21
+22
+
+26
+
+SR 512.38
+Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4925).
+
+Militärdienstpflicht. V
+
+512.21
+
+3 Soldaten als Anwärter oder Anwärterin zum Militärarzt oder zur Militärärztin, zum
 
 Apotheker oder zur Apothekerin, zum Zahnarzt oder zur Zahnärztin oder zum Veterinärarzt oder zur Veterinärärztin, die die Kaderausbildungslaufbahn zum Leutnant
-nicht bestehen, leisten den Rest der Grundausbildung von sechs Wochen auch nach
+nicht bestehen, leisten den Rest der Rekrutenschule von sechs Wochen auch nach
 Vollendung des 25. Altersjahres.
+4 Die Dauer der Rekrutenschulen wird in Anhang 2 geregelt.
+
 Art. 57
 
 Leistung und Bestehen der Grundausbildung
@@ -1863,12 +1899,6 @@ Kadervorkurs und Wiederholungskurs
 
 1 Pro Jahr leisten die folgenden Angehörigen der Armee die nachstehenden Dienste:
 
-26
-
-Militärdienstpflicht. V
-
-512.21
-
 a.
 
 Soldaten und Gefreite in Kaderfunktionen, Unteroffiziere, höhere Unteroffiziere und Offiziere: einen Kadervorkurs von höchstens 7 Tagen und einen
@@ -1895,6 +1925,12 @@ nach Artikel 47 Absatz 5 nach Bedarf.
 2 Bei Vorliegen besonderer Ausbildungsbedürfnisse bestehen folgende Möglichkei-
 
 ten:
+27
+
+512.21
+
+Militärische Ausbildung
+
 a.
 
 Der Wiederholungskurs kann in mehrere Teile aufgeteilt werden.
@@ -1959,11 +1995,6 @@ persönliche Befragung bei Personensicherheitsprüfungen: 1 Tag;
 c.
 
 praktischer Teil des Drohnenumschulungskurses: 26 Tage;
-27
-
-512.21
-
-Militärische Ausbildung
 
 d.
 
@@ -1984,7 +2015,7 @@ medizinische Untersuchung zur Neubeurteilung der Tauglichkeit: 1 Tag;
 h.
 
 Untersuchung nach Artikel 7 Absatz 2 der Militärflugdienstverordnung vom
-19. November 200321 zur Beurteilung der körperlichen Tauglichkeit durch
+19. November 200323 zur Beurteilung der körperlichen Tauglichkeit durch
 das Fliegerärztliche Institut: 1 Tag.
 
 Art. 61
@@ -1995,6 +2026,16 @@ Besondere Ausbildungsdienste für Kader
 1 Unteroffiziere, höhere Unteroffiziere und Offiziere können wie folgt zu besonde-
 
 ren Ausbildungsdiensten aufgeboten werden:
+23
+
+28
+
+SR 512.271
+
+Militärdienstpflicht. V
+
+512.21
+
 a.
 
 jährlich für:
@@ -2030,11 +2071,6 @@ Anzahl Tage Ausbildungsdienste innerhalb von zwei Jahren
 
 gen der Armee im Rahmen der Ausbildungsdienste der Formationen und der besonderen Ausbildungsdienste für Kader insgesamt höchstens die nachstehende Anzahl
 Tage Ausbildungsdienst:
-
-21
-
-28
-
 a.
 
 Angehörige der Mannschaft und Unteroffiziere: 60 Tage;
@@ -2043,13 +2079,7 @@ b.
 
 höhere Unteroffiziere und Subalternoffiziere: 65 Tage;
 
-SR 512.271
-
-Militärdienstpflicht. V
-
 c.
-
-512.21
 
 höhere Unteroffiziere und Subalternoffiziere der Stäbe, Hauptleute und
 Stabsoffiziere: 75 Tage.
@@ -2067,6 +2097,13 @@ Art. 63
 1 Durchdienende, die nach der Rekrutenschule, aber vor der Erfüllung der Ausbil-
 
 dungsdienstpflicht vorzeitig entlassen werden, leisten die nicht geleisteten Ausbildungsdiensttage der Ausbildungsdienstpflicht der Durchdienenden in Wiederholungskursen.
+
+29
+
+512.21
+
+Militärische Ausbildung
+
 2 Durchdienende, die aus medizinischen Gründen vor der Erfüllung der Ausbil-
 
 dungsdienstpflicht aus einem Ausbildungsdienst entlassen werden, können auf ihr
@@ -2102,15 +2139,7 @@ das öffentliche Interesse an der Leistung des Ausbildungsdienstes ohne Teilung
 überwiegt. Das Kdo Ausb entscheidet über die Gesuche.
 3 Für Angehörige der Armee, die bei der Entlassung aus dem Kaderausbildungs-
 
-dienst mindestens 80 Prozent der vollen Dauer geleistet haben und in der genehmig-
-
-29
-
-512.21
-
-Militärische Ausbildung
-
-ten Qualifikation mindestens als genügend qualifiziert werden, gilt der Kaderausbildungsdienst als bestanden.
+dienst mindestens 80 Prozent der vollen Dauer geleistet haben und in der genehmigten Qualifikation mindestens als genügend qualifiziert werden, gilt der Kaderausbildungsdienst als bestanden.
 4 Angehörige der Armee, die einen Kaderausbildungsdienst nicht bestanden haben,
 
 werden auf den nächstmöglichen Zeitpunkt für den Rest der Dauer nach Absatz 2
@@ -2124,6 +2153,9 @@ Verbindlichkeit zur Leistung von Kaderausbildungsdiensten
 
 müssen die nach Anhang 2 zu leistenden Kaderausbildungsdienste nicht bestehen,
 wenn sie:
+
+30
+
 a.
 
 Ausbildungsblöcke in Grund- oder Kaderausbildungsdiensten unterrichtet
@@ -2133,6 +2165,10 @@ b.
 
 einen anderen Ausbildungsdienst oder eine andere Ausbildung mit gleichen
 oder vergleichbaren Ausbildungsinhalten bestanden haben.
+
+Militärdienstpflicht. V
+
+512.21
 
 2 Sie haben die nach Anhang 2 zu leistenden Kaderausbildungsdienste für den höhe-
 
@@ -2168,17 +2204,11 @@ werden.
 zum Dienst in der Militärverwaltung und deren Betrieben gilt:
 a.
 
-30
-
 als ausserordentliche Mehrbelastung: eine nicht vorhersehbare Mehrbelastung oder eine solche, deren Ende nicht absehbar ist und die zudem nicht mit
 dem ordentlichen Personal oder mit ordentlichen Organisationsmassnahmen
 zeitgerecht bewältigbar ist;
 
-Militärdienstpflicht. V
-
 b.
-
-512.21
 
 als besonderes Fachwissen: militärisches, technisches oder wissenschaftliches Fachwissen, das:
 1. in einem zeitlichen Umfang gebraucht wird, für den sich eine Anstellung in einer Voll- oder Teilzeitstelle nicht rechtfertigen lässt, oder
@@ -2202,7 +2232,12 @@ a.
 
 freiwillige Dienstleistungen;
 
+31
+
+512.21
 b.
+
+Militärische Ausbildung
 
 Dienste von Angestellten der Militärverwaltung zur Erledigung ihrer täglichen Arbeit;
 
@@ -2243,12 +2278,6 @@ Vollzug
 Die Gruppe Verteidigung sorgt für den Vollzug und erlässt Weisungen für Dienstleistungen in der Militärverwaltung und deren Betrieben sowie in Schulen und
 Kursen, einschliesslich der administrativen Vorgaben.
 
-31
-
-512.21
-
-Militärische Ausbildung
-
 9. Abschnitt:
 Verwendung von Angehörigen der Armee im Rahmen
 des Sicherheitsverbundes Schweiz
@@ -2264,6 +2293,9 @@ dort anwendbaren Recht vorgesehene Führungs- oder Spezialistenfunktion ausüben
 3 Für die Aufgabe nach Artikel 61 Absatz 3 MG dürfen zur Verfügung gestellt
 
 werden:
+
+32
+
 a.
 
 Durchdienende im Ausbildungsdienst der Formationen;
@@ -2272,13 +2304,14 @@ b.
 
 militärisches Personal.
 
+Militärdienstpflicht. V
+
+512.21
+
 10. Abschnitt: Vorzeitige Entlassung aus den Ausbildungsdiensten
 Art. 70
 Die kommandierende Person entlässt Angehörige der Armee vorzeitig aus Ausbildungsdiensten, wenn die Entlassung aus zwingenden persönlichen oder dienstlichen
 Gründen geboten erscheint, insbesondere wenn:
-
-32
-
 a.
 
 die betreffenden Angehörigen der Armee aufgrund eines dringenden Tatverdachts einer strafbaren Handlung, die der militärischen oder der zivilen Gerichtsbarkeit untersteht, für den Ausbildungsdienst nicht mehr tragbar sind;
@@ -2303,10 +2336,6 @@ f.
 
 sich herausstellt, dass die an der Kaderausbildung teilnehmende Person für
 den höheren Grad oder die neue Funktion ungeeignet ist und der entsprechende Vorschlag gestrichen wird.
-
-Militärdienstpflicht. V
-
-512.21
 
 4. Kapitel: Grad und Funktion
 1. Abschnitt: Beförderung und Einteilung in eine Funktion
@@ -2339,6 +2368,12 @@ c.
 
 das Beförderungs- und Einteilungsverfahren.
 
+33
+
+512.21
+
+Militärische Ausbildung
+
 Art. 72
 
 Voraussetzungen
@@ -2352,9 +2387,6 @@ der Leistung von sechs Wiederholungskursen.
 2 Für eine Einteilung in eine bestimmte Funktion oder eine Beförderung in einen
 
 höheren Grad müssen die folgenden Voraussetzungen erfüllt sein:
-
-22
-
 a.
 
 Der Bedarf der Armee ist ausgewiesen.
@@ -2370,16 +2402,8 @@ oder können sich als Vorgesetzter oder Vorgesetzte in den Amtssprachen der Unte
 
 c.
 
-Es liegt eine nach der PSPV22 notwendige rechtskräftige Verfügung vor und
+Es liegt eine nach der PSPV24 notwendige rechtskräftige Verfügung vor und
 die Zustimmung der entscheidenden Instanz ist erteilt.
-
-SR 120.4
-
-33
-
-512.21
-
-Militärische Ausbildung
 
 3 Bei der Einteilung in eine bestimmte Funktion oder der Beförderung in einen
 
@@ -2395,6 +2419,10 @@ Qualifikation
 Fachkompetenzen der Angehörigen der Armee in Bezug auf die ausgeübte Funktion
 und allenfalls das Potenzial zur Übernahme einer anderen Funktion oder zur Einteilung in einen anderen Grad beurteilt.
 2 Qualifiziert werden:
+
+24
+
+34
 
 a.
 
@@ -2413,7 +2441,13 @@ d.
 
 Angehörige der Armee, deren Leistungen nicht zu genügen scheinen.
 
+SR 120.4
+
+Militärdienstpflicht. V
+
 Art. 74
+
+512.21
 
 Vorschlag
 (Art. 15, 103 Abs. 1 MG)
@@ -2455,13 +2489,7 @@ derlichen militärischen Grad bis zum Grad Oberst an Personen, die im Auftrag de
 Bundes im Ausland:
 a.
 
-34
-
 ein besonderes Amt oder eine bestimmte Funktion mit Bezug zum Militärwesen des Bundes ausüben;
-
-Militärdienstpflicht. V
-
-512.21
 
 b.
 
@@ -2488,7 +2516,12 @@ höher ausgewiesen ist.
 rim eingeteilt werden.
 3 Für Berufsunteroffiziere gilt Anhang 4.
 
+35
+
+512.21
 Art. 77
+
+Militärische Ausbildung
 
 Ausübung einer Funktion in Vertretung
 (Art. 103 Abs. 1 MG)
@@ -2518,13 +2551,6 @@ interim übertragen, sofern mindestens ein Teil der für die Kaderfunktion notwe
 
 Ausbildungsdienste nicht innerhalb von zwei Jahren abschliessen, werden wieder in
 eine Funktion entsprechend ihrem Grad eingeteilt.
-
-35
-
-512.21
-
-Militärische Ausbildung
-
 Art. 79
 
 Beförderung bei besonderen persönlichen Verhältnissen
@@ -2535,6 +2561,8 @@ Beförderung bei besonderen persönlichen Verhältnissen
 33 Absatz 2 vorliegen, werden nur befördert, wenn das Kdo Ausb die Zustimmung
 zur Militärdienstleistung erteilt.
 2 Sie können rückwirkend auf den ursprünglichen Zeitpunkt hin befördert werden:
+
+36
 
 a.
 
@@ -2554,6 +2582,10 @@ d.
 wenn sich ernstzunehmende Anzeichen oder Hinweise auf ein Gefährdungsoder ein Missbrauchspotenzial für die Überlassung der persönlichen Waffe
 nach Artikel 113 MG, eine Gefährdungsmeldung oder ein Sicherheitseinwand einer Behörde nachträglich als falsch herausstellen.
 
+Militärdienstpflicht. V
+
+512.21
+
 2. Abschnitt:
 Ernennung zum Fachoffizier, zur Fachoffizierin oder zum Spezialisten,
 zur Spezialistin
@@ -2571,11 +2603,6 @@ wesentlich im Vordergrund stehen, können Fachoffizieren oder Fachoffizierinnen
 2 Zum Fachoffizier oder zur Fachoffizierin ernannt werden können Soldaten, Gefrei-
 
 te, Unteroffiziere und höhere Unteroffiziere, wenn:
-
-23
-
-36
-
 a.
 
 sie aufgrund ihrer beruflichen Tätigkeit oder ihrer Praxiserfahrung, ihrer zivil abgeschlossenen Ausbildung oder ihrer zivilen Qualifikation über das nötige Spezialwissen und die erforderlichen Fachkenntnisse für die Ausübung
@@ -2587,18 +2614,12 @@ sie für die vorgesehene Funktion medizinisch tauglich sind;
 
 c.
 
-eine nach der PSPV23 notwendige Verfügung rechtskräftig vorliegt und die
+eine nach der PSPV25 notwendige Verfügung rechtskräftig vorliegt und die
 Zustimmung der entscheidenden Instanz erteilt ist; und
 
 d.
 
 sie sich bereit erklären, die damit verbundenen Dienste zu leisten.
-
-SR 120.4
-
-Militärdienstpflicht. V
-
-512.21
 
 3 Angehende Fachoffiziere oder Fachoffizierinnen der Armeeseelsorge, des Psycho-
 
@@ -2624,7 +2645,16 @@ Ernennung zum Spezialisten oder zur Spezialistin
 net und umschrieben.
 2 Das Kdo Ausb nimmt die notwendigen Ernennungen vor.
 
+25
+
+SR 120.4
+
+37
+
+512.21
 Art. 82
+
+Militärische Ausbildung
 
 Aufhebung der Ernennungen
 (Art. 104 Abs. 4, 104a MG)
@@ -2663,12 +2693,6 @@ Funktion nicht mehr genügen.
 halten bleibt eine längere Dauer der Militärdienstpflicht im ursprünglich erworbenen
 Grad nach Artikel 13 Absatz 1 MG oder nach Artikel 19 dieser Verordnung.
 
-37
-
-512.21
-
-Militärische Ausbildung
-
 5. Kapitel: Aufgebote und Verschiebungen
 1. Abschnitt: Aufgebote
 Art. 83
@@ -2687,8 +2711,8 @@ b.
 ausnahmsweise durch persönliches Aufgebot.
 
 2 Das Aufgebot verpflichtet die Aufgebotenen, den Dienst in ihre zivile Tätigkeit
-
 einzuplanen. Den Arbeitgebern dient es als Orientierung über militärische Abwesenheiten ihrer Arbeitnehmerinnen und Arbeitnehmer.
+
 Art. 84
 
 Öffentliches militärisches Aufgebot
@@ -2696,8 +2720,19 @@ Art. 84
 
 1 Die Gruppe Verteidigung erlässt das öffentliche militärische Aufgebot bis spätes-
 
-tens Ende September jeden Jahres durch Publikation im Internet24. Es muss zudem
+tens Ende September jeden Jahres durch Publikation im Internet26. Es muss zudem
 in allen politischen Gemeinden angeschlagen werden.
+
+26
+
+38
+
+www.vtg.admin.ch > Mein Militärdienst > Aufgebotsdaten
+
+Militärdienstpflicht. V
+
+512.21
+
 2 Das öffentliche militärische Aufgebot enthält die Ausbildungsdienste des Folgejah-
 
 res. Ausgenommen sind Ausbildungsdienste, die aus Gründen der Geheimhaltung
@@ -2726,17 +2761,6 @@ Dienstanzeige
 1 Allen Angehörigen der Armee wird 21 Wochen vor einem mehr als zwei Tage
 
 dauernden Ausbildungsdienst eine Dienstanzeige postalisch oder elektronisch zugestellt.
-
-24
-
-38
-
-www.vtg.admin.ch > Mein Militärdienst > Aufgebotsdaten
-
-Militärdienstpflicht. V
-
-512.21
-
 2 Erfolgt nach der Zustellung der Dienstanzeige eine Anpassung des öffentlichen
 
 oder des persönlichen Aufgebots, so gilt die Information über die Anpassung als
@@ -2771,13 +2795,17 @@ c.
 
 für die Ausbildungsdienste: die Gruppe Verteidigung;
 
-d.
+39
 
-für den Wiederholungskurs im Falle der Dienstverschiebung innerhalb des
-Jahres: die Gruppe Verteidigung oder die zuständige kantonale Militärbehörde.
+512.21
+d.
 
 Art. 88
 
+Militärische Ausbildung
+
+für den Wiederholungskurs im Falle der Dienstverschiebung innerhalb des
+Jahres: die Gruppe Verteidigung oder die zuständige kantonale Militärbehörde.
 Beschränkung der Aufgebote im Jahr der Entlassung
 aus der Militärdienstpflicht
 (Art. 144 Abs. 1 MG)
@@ -2799,12 +2827,6 @@ Verschiebung aus militärischen Gründen
 
 Die kontrollführende Stelle kann die Verschiebung eines Ausbildungsdienstes
 anordnen:
-39
-
-512.21
-
-Militärische Ausbildung
-
 a.
 
 zur Deckung des Bedarfs an Spezialisten und Spezialistinnen nach Artikel
@@ -2834,6 +2856,8 @@ der Zeitpunkt der Dienstleistung nicht spätestens 14 Wochen vorher festgelegt, 
 das Gesuch innert 14 Tagen seit Kenntnis des Dienstbeginns einzureichen.
 3 Das Gesuch muss enthalten:
 
+40
+
 a.
 
 eine Begründung, versehen mit den nötigen Beweismitteln;
@@ -2842,7 +2866,11 @@ b.
 
 den Zeitraum, in dem die gesuchstellende Person den Dienst leisten kann;
 
+Militärdienstpflicht. V
+
 c.
+
+512.21
 
 die Unterschrift der gesuchstellenden Person.
 
@@ -2876,13 +2904,7 @@ die gesuchstellende Person in einem Kalenderjahr bereits Dienste von mindestens 
 
 den, dürfen nur bei Vorliegen eines seither eingetretenen persönlichen Grundes
 bewilligt werden.
-40
-
-Militärdienstpflicht. V
-
 Art. 92
-
-512.21
 
 Leistung zusätzlicher Wiederholungskurse
 (Art. 51 Abs. 1, 144 Abs. 1 MG)
@@ -2901,6 +2923,12 @@ Vollzug
 
 Die Gruppe Verteidigung erlässt Weisungen über das Verfahren und sorgt für eine
 einheitliche Entscheidpraxis.
+
+41
+
+512.21
+
+Militärische Ausbildung
 
 6. Kapitel: Entlassung aus der Armee und aus der Militärdienstpflicht
 Art. 94
@@ -2944,21 +2972,13 @@ führen.
 
 a.
 
-25
-
 Angehörige der Armee, die gestützt auf das MG oder das Militärstrafgesetz
-vom 13. Juni 192725 von der Militärdienstleistung oder der Armee ausgeschlossen wurden;
-SR 321.0
+vom 13. Juni 192727 von der Militärdienstleistung oder der Armee ausgeschlossen wurden;
 
-41
-
-512.21
 b.
 
-Militärische Ausbildung
-
 Berufsmilitärs, deren Arbeitsverhältnis beim VBS gestützt auf Artikel 10
-Absatz 3 oder 4 des Bundespersonalgesetzes vom 24. März 200026 aus eigenem Verschulden beendigt wurde.
+Absatz 3 oder 4 des Bundespersonalgesetzes vom 24. März 200028 aus eigenem Verschulden beendigt wurde.
 
 7. Kapitel: Zuständigkeiten von Bund und Kantonen
 1. Abschnitt: Örtliche Zuständigkeit bei kantonalen Aufgaben
@@ -2968,6 +2988,18 @@ Art. 96
 1 Die örtliche Zuständigkeit bei Aufgaben, die nach dieser Verordnung den Kanto-
 
 nen obliegen, bestimmt sich nach dem Wohnsitz der stellungs- oder der militärdienstpflichtigen Person.
+27
+28
+
+42
+
+SR 321.0
+SR 172.220.1
+
+Militärdienstpflicht. V
+
+512.21
+
 2 Hat
 
 die stellungs- oder militärdienstpflichtige Person keinen Wohnsitz in der
@@ -3010,17 +3042,7 @@ einen ärztlichen Fragebogen für die Rekrutierung.
 Stellen des Bundes fest:
 a.
 
-26
-
-42
-
 den detaillierten Inhalt der Informationen der Vororientierung sowie das geeignete Kommunikationsmittel;
-
-SR 172.220.1
-
-512.21
-
-Militärdienstpflicht. V
 
 b.
 
@@ -3041,6 +3063,13 @@ andere Stelle dafür zuständig ist.
 2 Die Rekrutierung wird in den folgenden regionalen Rekrutierungszentren durchge-
 
 führt:
+
+43
+
+512.21
+
+Militärische Ausbildung
+
 Standort
 
 Sprache
@@ -3105,12 +3134,6 @@ Instanz für die Bewilligung des waffenlosen Militärdienstes
 1 Jedes Rekrutierungszentrum hat eine Bewilligungsinstanz, die über Gesuche um
 
 Zulassung zum waffenlosen Militärdienst entscheidet. Diese besteht aus:
-43
-
-512.21
-
-Militärische Ausbildung
-
 a.
 
 dem Kommandanten oder der Kommandantin des Rekrutierungszentrums
@@ -3133,6 +3156,13 @@ Anforderungsprofile von Armee und Zivilschutz
 
 1 Das Kdo Ausb erstellt in Zusammenarbeit mit den zuständigen Fachstellen die
 Anforderungsprofile der einzelnen Rekrutierungsfunktionen der Armee.
+
+44
+
+Militärdienstpflicht. V
+
+512.21
+
 2 Das Bundesamt für Bevölkerungsschutz erstellt in Zusammenarbeit mit dem Kdo
 
 Ausb die Anforderungsprofile der einzelnen Rekrutierungsfunktionen des Zivilschutzes.
@@ -3166,8 +3196,6 @@ Kantone, Kreiskommandanten oder Kreiskommandantinnen
 
 a.
 
-44
-
 die Beschaffung der folgenden Daten über die Schweizer Bürger und Bürgerinnen spätestens am Ende des Jahres, in dem diese das 17. Altersjahr vollenden:
 1. Name,
 2. Vorname,
@@ -3176,14 +3204,7 @@ die Beschaffung der folgenden Daten über die Schweizer Bürger und Bürgerinnen
 5. Muttersprache,
 6. Beruf,
 7. Wohnadresse,
-
-Militärdienstpflicht. V
-
-8.
-
-512.21
-
-AHV-Versichertennummer;
+8. AHV-Versichertennummer;
 
 b.
 
@@ -3204,6 +3225,12 @@ e.
 die Ausstellung und die Abgabe eines Ersatzes für das verloren gegangene
 Dienstbüchlein gegen eine vom Aufwand abhängige Gebühr von höchstens
 300 Franken;
+
+45
+
+512.21
+
+Militärische Ausbildung
 
 f.
 
@@ -3257,12 +3284,7 @@ a.
 
 führen zur Kontrolle der Erfüllung der Militärdienstpflicht die Korpskontrolle;
 
-45
-
-512.21
 b.
-
-Militärische Ausbildung
 
 können auf begründetes Gesuch hin Aufgaben der Korpskontrolle für Betriebs- und Einsatzunterstützungsdetachemente an diejenigen Stellen der
 Bundesverwaltung abtreten, denen diese Detachemente zur Dienstleistung
@@ -3276,7 +3298,14 @@ Die Kommandanten und Kommandantinnen kontrollieren in jedem Dienst ihrer
 Formation, ob die Daten, die ihnen von der kontrollführenden Stelle zugestellt
 werden, mit den Daten der Eingerückten übereinstimmen; Unstimmigkeiten melden
 sie der kontrollführenden Stelle zur Bereinigung.
+
+46
+
+Militärdienstpflicht. V
+
 Art. 105
+
+512.21
 
 Kommando Ausbildung
 
@@ -3326,20 +3355,12 @@ Art. 106
 
 a.
 
-46
-
 die Einzelheiten wie die Aufteilung, die Teilnehmer und die Teilnehmerinnen und die Zulassungsbedingungen für:
 1. die Grund- und Kaderausbildungsdienste,
 2. die Ausbildungsdienste zur Übernahme einer neuen Funktion in demselben Grad,
+3. die Dienste ausserhalb der Formation;
 
-Militärdienstpflicht. V
-
-3.
 b.
-
-512.21
-
-die Dienste ausserhalb der Formation;
 
 die weiteren berufsbezogenen Ausbildungsdienste des militärischen Personals.
 
@@ -3358,6 +3379,11 @@ im Einzelfall.
 
 Staatsverträge zur Umsetzung bestehender Rahmenabkommen im Bereich der
 militärischen Ausbildungszusammenarbeit nach Artikel 48a MG abschliessen.
+47
+
+512.21
+
+Militärische Ausbildung
 
 2. Abschnitt: Aufhebung und Änderung anderer Erlasse
 Art. 107
@@ -3400,11 +3426,6 @@ Korporale: 260 Tage;
 c.
 
 Wachtmeister: 400 Tage;
-47
-
-512.21
-
-Militärische Ausbildung
 
 d.
 
@@ -3441,6 +3462,13 @@ Subalternoffiziere: 600 Tage.
 2 Berufsmässig beförderte Berufsunteroffiziere und -unteroffizierinnen leisten die
 
 Ausbildungsdienstpflicht gemäss dem Grad ihrer Milizfunktion nach Absatz 1.
+
+48
+
+Militärdienstpflicht. V
+
+512.21
+
 3 Hauptleute und Stabsoffiziere, die vor dem 1. Januar 2018 zu ihrem aktuellen Grad
 
 befördert wurden und für die keine Weiterausbildung vorgesehen ist, leisten Ausbildungsdienste während vier bis acht Jahren.
@@ -3491,12 +3519,6 @@ Unteroffiziersschule in der ersten Januarwoche 2018
 
 Kalenderwoche 2018 wird nicht an die Ausbildungsdienstpflicht angerechnet. Diese
 Regelung gilt nicht für Durchdienende.
-48
-
-Militärdienstpflicht. V
-
-512.21
-
 2 Die Anwärter und Anwärterinnen rücken am 8. Januar 2018 in die letzte Woche
 
 der Unteroffiziersschule ein.
@@ -3514,6 +3536,13 @@ wenn ein Ausbildungsdienst mit gleichen oder überwiegend gleichen Ausbildungsin
 onsübernahme nach bisherigem Recht bis zum 31. Dezember 2017 erfüllt haben,
 müssen für eine entsprechende Beförderung und Funktionsübernahme ab dem
 1. Januar 2018 keine weiteren Kaderausbildungsdienste leisten.
+
+49
+
+512.21
+
+Militärische Ausbildung
+
 3 Angehörige der Armee, die einen Grundausbildungsdienst bis zum 31. Dezember
 
 2017 nur anteilsmässig geleistet oder diesen nicht bestanden haben, leisten die
@@ -3548,12 +3577,7 @@ Einheitskommandant oder Einheitskommandantin befördert werden und haben einen
 Grundausbildungslehrgang an der Militärakademie zu besuchen. Über Anträge
 entscheidet der Chef oder die Chefin der Armee.
 
-49
-
-512.21
 Art. 116
-
-Militärische Ausbildung
 
 Mehrfachgrade
 
@@ -3561,7 +3585,14 @@ Offiziere, die bis zum 31. Dezember 2017 in eine Funktion eingeteilt waren, für
 in den Sollbestandestabellen mehrere mögliche Grade festgelegt waren, können bei
 Bedarf der Armee in derselben Funktion bis längstens zum 31. Dezember 2022
 belassen werden, auch wenn für diese nach neuem Recht ein anderer Grad vorgesehen ist.
+
+50
+
+Militärdienstpflicht. V
+
 Art. 117
+
+512.21
 
 Absolvierung der Rekrutenschule, Altersgrenzen für die
 Militärdienstpflicht und Aufgebot im Jahr der Entlassung
@@ -3584,11 +3615,11 @@ Gesuch ist bei der kontrollführenden Stelle einzureichen.
 Art. 118
 Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 
-50
+51
 
 512.21
 
-Militärdienstpflicht. V
+Militärische Ausbildung
 
 Anhang 1
 (Art. 46)
@@ -3612,22 +3643,22 @@ schule1
 – Kadervorkurs2
 (inkl. Fach– Wiederholungskurse2
 – Küchencheflehrgang1
-– Grundkurs des Komkurse für Spepetenzzentrums für
-(für höhere Unteroffiziere und Offiziere in Stäben Grosser
+– Grundkurs des Kom(für höhere Unteroffiziere und Offiziere in Stäben Grosser
 – Offiziersschule1
+kurse für Spepetenzzentrums für
 zialisten/
-Militär- und KatastroVerbände oder Truppenkörper gelten als Wiederholungskurse: – Unteroffiziersschule1
-2
+Verbände oder Truppenkörper gelten als Wiederholungskurse: – Unteroffiziersschule1
+Militär- und Katastro2
 3
 3
--innen nach
 Stabskurse , Stabsrahmenübungen , Stabsübungen , Volltrup- Ausbildungsdienste in einer Rekrutenschule
+-innen nach
 phenmedizin2
 3
 2
-penübungen und Trainingskurse der Luftwaffe )
 –
 Rapport4
+penübungen und Trainingskurse der Luftwaffe )
 Art. 50 MG)
 2
 – Kadervorkurs
@@ -3654,14 +3685,14 @@ Grad, neue Funktion oder Umschulung
 – Rapporte im Rahmen der Vorbereitung von Ausbildungsdiens- – Drohnenumschulungskurs (Theorie)2
 ten4
 – Führungslehrgang1
-Legende:
 Dienst ausserhalb der Formation
+Legende:
 – Generalstabslehrgang1
-1 Schulen
 – Auswahlkurs für das Armeeaufklärungsdetachement2
+1 Schulen
 – Kaderkurs Medizin2
-2 Kurse
 – Befragung bei Personensicherheitsprüfung4
+2 Kurse
 – Kaderkurs Veterinär2
 – Drohnenumschulungskurs (Praktischer Teil)2
 3 Übungen
@@ -3678,21 +3709,32 @@ klärer/in2
 Durchdienende
 – Restliche Diensttage ohne Unterbrechung2
 
-51
+52
 
 512.21
 
-Militärische Ausbildung
+Militärdienstpflicht. V
 
-Anhang 2
-(Art. 56 Abs. 1, 64 Abs. 1, 65 Abs. 1 und 2, 72 Abs. 2 Bst. b Ziff. 1, 113 Abs. 2)
+Anhang 229
+(Art. 56 Abs. 4, 64 Abs. 1, 65 Abs. 1 und 2, 72 Abs. 2 Bst. b Ziff. 1, 113 Abs. 2)
 
 1.0
 
 1.1
 2.0
 
+29
+
+53
+
 Rekr Sdt
+
+Sdt
+Sdt
+Gfr
+
+Gfr
+Wm
 
 Alle Funktionen, sofern keine Ausnahme
 Gebirgsspezialist/in
@@ -3701,33 +3743,12 @@ Sanitätssoldat Arzt/Ärztin Anwärter/in
 Spitalssoldat Arzt/Ärztin Anwärter/in
 Sanitätssoldat Arzt/Ärztin Anwärter/in
 (Veterinär/in)
-
-2.1
-
-Wm
-
 Alle Funktionen
 Gruppenführer/in
 Gruppenführer/in Gebirgsspezialist/in
 Gruppenführer/in Grenadier/in
 Gruppenführer/in Fallschirmaufklärer/in
 Küchenchef/in
-Obwm Zugführer/in Stellvertreter/in
-
-2.2
-
-Wm
-
-Obwm Leiter/in Tambour
-
-52
-
-Sdt
-Sdt
-Gfr
-
-Gfr
-Wm
 
 3
 3
@@ -3778,31 +3799,23 @@ Nach Erreichen des Grades Soldat sind keine weiteren Kaderausbildungsdienste zu 
 2
 2
 
+Bereinigt gemäss Ziff. II der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4925).
+
 40
 
 47–124*
-
 40
+
 33–131*
-Nach Erreichen des Grades Wachtmeister sind keine weiteren Kaderausbildungsdienste zu
-leisten.
-Leisten einen Technischen Lehrgang Tambour Uof von 12 Tagen.
-
-512.21
-
-Militärdienstpflicht. V
 
 3.0
+
 3.1
 3.2
+
 3.3
-3.4
 
-3.5
-3.6
-
-53
-
+54
 Wm
 Obwm
 Wm
@@ -3811,44 +3824,78 @@ Fw
 Fw
 Four
 Hptfw
-Fw
 Four
 Hptfw
+
 Adj Uof
-Stabsadj
-Hptadj
+Funktion
 
 Fw
-Four
-Hptfw
-Adj Uof
-Stabsadj
-
-Hptadj
-Chefadj
-
 12–26*
+
 Fourier/in
 Einheitsfeldweibel
+0–131*
+
+40
+0–131*
+26
+26
 
 Stabslehrgang II / 1. Teil
 
+Obwm Leiter/in Tambour
+Kadervorkurs und
+Praktischer Dienst in
+Rekrutenschule
+
+Küchencheflehrgang
+
+Unteroffiziersschule
+
+Rekrutenschule
+(inkl. Fachkurse für
+Spezialist/innen nach
+Art. 50 MG)
+
+Grundausbildung
+
 Technischer Lehrgang B
+
+Wm
 
 Praktischer Dienst in
 Ausbildungsdiensten der
 Formationen
 
+2.2
+
 Führungslehrgang Truppenkörper
+
+Obwm Zugführer/in Stellvertreter/in
 
 Technischer Lehrgang
 Logistik
 
+Wm
+
 Kadervorkurs und Praktischer Dienst in Rekrutenschule
 
-Höherer Unteroffizierslehrgang
+2.1
+Eignungsabklärung
 
-Kaderausbildungsdienste
+Rekrutierung
+
+Angehender Grad
+
+Aktueller Grad
+
+Grundausbildungs- und
+Kaderausbildungslaufbahn
+
+Funktion
+
+Höherer Unteroffizierslehrgang
 
 Technischer Lehrgang
 
@@ -3858,37 +3905,37 @@ Aktueller Grad
 
 Kaderausbildungslaufbahn
 
-Funktion
+Militärische Ausbildung
 
-0–131*
-40
+512.21
 
-0–131*
-26
+Kaderausbildungsdienste
 
-26
-33
+Nach Erreichen des Grades Wachtmeister sind keine weiteren Kaderausbildungsdienste zu
+leisten.
+Leisten einen Technischen Lehrgang Tambour Uof von 12 Tagen.
 
-12
+Kaderausbildungsdienste
 
-0–21*
-19
-Nach Erreichen des Grades Hauptadjutant sind keine weiteren Kaderausbildungsdienste zu leisten.
+512.21
 
-4.0
+Militärdienstpflicht. V
 
-4.1
-
-54
 Uof
 Höh Uof
 
 Lt
-Lt
 
 Sdt
 
+4.1
+
+55
+
+Lt
+
 Oblt
+
 Zugführer/in
 Zugführer/in Grenadier/in
 Zugführer/in Fallschirmaufklärer/in
@@ -3898,23 +3945,20 @@ Apotheker/in
 Zahnarzt/-ärztin
 Veterinärarzt/-ärztin
 Alle Funktionen
-103
-75
-26
-
-103
-54
-
-164
-54/54 124
-Nach Erreichen des Grades Leutnant sind keine weiteren Kaderausbildungsdienste zu leisten.
-54
 
 131
 124
 
+103
+54
+54
+
 131
 82
+
+164
+54/54 124
+Nach Erreichen des Grades Leutnant sind keine weiteren Kaderausbildungsdienste zu leisten.
 
 Stabslehrgang II
 
@@ -3929,23 +3973,21 @@ in Rekrutenschule
 
 Technischer Lehrgang
 
+26
+
 Führungslehrgang Einheit
+
+103
+75
 
 Kadervorkurs und Praktischer Dienst
 in Rekrutenschule oder in den
 Regionen bzw. Bereichen der Sanität
 
+Kaderausbildungsdienste
+
 Kaderkurs Veterinär 1
 Kaderkurs Veterinär 2
-
-Kaderkurs Medizin
-
-Spezialkurs für Grenadier/innen und
-Fallschirmaufklärer/innen
-
-Funktion
-
-Offiziersschule
 
 Angehender Grad
 
@@ -3953,15 +3995,45 @@ Aktueller Grad
 
 Kaderausbildungslaufbahn
 
-Militärische Ausbildung
+Funktion
 
-512.21
+4.0
 
-Kaderausbildungsdienste
+12
+
+0–21*
+19
+Nach Erreichen des Grades Hauptadjutant sind keine weiteren Kaderausbildungsdienste zu leisten.
+
+Kaderkurs Medizin
+
+Hptadj
+Chefadj
+
+33
+
+Spezialkurs für Grenadier/innen und
+Fallschirmaufklärer/innen
+
+3.5
+3.6
+
+Stabsadj
+
+Fw
+Four
+Hptfw
+Adj Uof
+Stabsadj
+Hptadj
+
+Offiziersschule
+
+3.4
 
 5.0
 
-55
+56
 Lt
 Oblt
 26
@@ -4021,6 +4093,7 @@ Abteilungsarzt/-ärztin
 Chef/in Medizin
 Apotheker/in
 Veterinärarzt/-ärztin
+
 Spezialkurs für Grenadier/innen und
 Fallschirmaufklärer/innen
 
@@ -4034,7 +4107,7 @@ Aktueller Grad
 
 Kaderausbildungslaufbahn
 
-Militärdienstpflicht. V
+Militärische Ausbildung
 
 512.21
 
@@ -4049,7 +4122,7 @@ Kaderausbildungsdienste
 
 512.21
 
-Militärische Ausbildung
+Militärdienstpflicht. V
 
 Führungsgehilfe/-gehilfin Grosser Verband
 Quartiermeister/in
@@ -4059,7 +4132,7 @@ Detachementschef/in Lebensmittelinspektorat
 Chef/in Veterinär/in Armeetiere
 Chef/in Veterinärdienst
 
-56
+57
 
 33
 12–33*
@@ -4131,9 +4204,9 @@ ab Funktion Pilot/in
 
 512.21
 
-Militärdienstpflicht. V
+Militärische Ausbildung
 
-57
+58
 
 Praktischer Dienst in Ausbildungsdienste der Formationen
 
@@ -4190,7 +4263,7 @@ Nach Erreichen des Grades Major sind keine weiteren Kaderausbildungsdienste zu l
 
 512.21
 
-Militärische Ausbildung
+Militärdienstpflicht. V
 
 Oberstlt
 
@@ -4226,7 +4299,7 @@ Chefadj
 Four
 Fw
 
-58
+59
 
 Adjutantunteroffizier
 Chefadjutant
@@ -4302,7 +4375,7 @@ Wachtmeister
 
 512.21
 
-Militärdienstpflicht. V
+Militärische Ausbildung
 
 Anhang 3
 (Art. 71 Abs. 2 und 78 Abs. 1)
@@ -4348,7 +4421,7 @@ Obwm
 
 Fw
 
-59
+60
 
 Obwm
 
@@ -4437,7 +4510,7 @@ Kein
 
 512.21
 
-Militärische Ausbildung
+Militärdienstpflicht. V
 
 Funktion
 
@@ -4447,7 +4520,7 @@ Beförderung
 
 4.1 Lt
 
-60
+61
 
 30
 
@@ -4562,7 +4635,7 @@ Beförderung ohne Vorschlag:
 
 512.21
 
-Militärdienstpflicht. V
+Militärische Ausbildung
 
 Funktion
 
@@ -4576,7 +4649,7 @@ Oblt
 
 6.0 Hptm
 
-61
+62
 
 Hptm
 
@@ -4672,7 +4745,7 @@ ab Funktion Einheitskommandant/in
 
 512.21
 
-Militärische Ausbildung
+Militärdienstpflicht. V
 
 Funktion
 
@@ -4682,7 +4755,7 @@ Beförderung
 
 6.1 Maj
 
-62
+63
 
 Bemerkungen
 
@@ -4761,7 +4834,7 @@ Offizier
 
 512.21
 
-Militärdienstpflicht. V
+Militärische Ausbildung
 
 Funktion
 
@@ -4771,7 +4844,7 @@ Beförderung
 
 6.2 Oberstlt
 
-63
+64
 
 Oberst
 
@@ -4823,7 +4896,7 @@ Gelegenheit
 
 512.21
 
-Militärische Ausbildung
+Militärdienstpflicht. V
 
 Vorschlagserteilung1
 
@@ -4854,7 +4927,7 @@ X
 Höhere Stabsoffiziere
 (Brigadier, Divisionär, Korpskommandant)
 
-64
+65
 
 Genehmigung durch Chef/Chefin VBS
 
@@ -4902,7 +4975,7 @@ und acht Jahre als Offizier
 
 512.21
 
-Militärdienstpflicht. V
+Militärische Ausbildung
 
 Legende:
 1
@@ -4920,7 +4993,7 @@ Durchdienende (restliche Diensttage ohne
 Unterbruch)
 Adj Uof Adjutantunteroffizier
 
-65
+66
 
 CdA
 Chefadj
@@ -4975,7 +5048,7 @@ Wiederholungskurse
 
 512.21
 
-Militärische Ausbildung
+Militärdienstpflicht. V
 
 Anhang 4
 (Art. 71 Abs. 2, 72 Abs. 2 Bst. b Ziff. 1 und 76 Abs. 3)
@@ -4983,7 +5056,7 @@ Anhang 4
 Abweichende Bestimmungen zur Kaderausbildung und zur Beförderung
 Berufsoffiziere/-offizierinnen (BO), ausgenommen Angehörige des militärischen Flugdienstes
 
-66
+67
 
 E2
 
@@ -5060,9 +5133,9 @@ Einsatzgruppe E1 gewesen sein.
 
 512.21
 
-Militärdienstpflicht. V
+Militärische Ausbildung
 
-67
+68
 
 WAL 1 BO
 
@@ -5123,13 +5196,13 @@ Funktion
 
 512.21
 
-Militärische Ausbildung
+Militärdienstpflicht. V
 
 zusätzliche berufliche Ausbildungslehrgänge
 
 X
 
-68
+69
 
 E3+
 E4
@@ -5211,13 +5284,13 @@ WAL 3 BO kann auch nach der Funktionsübernahme und Beförderung absolviert werd
 
 512.21
 
-Militärdienstpflicht. V
+Militärische Ausbildung
 
 Berufsunteroffiziere/-unteroffizierinnen (BU)
 
 E2
 
-69
+70
 
 WAL 3 BU
 
@@ -5325,7 +5398,7 @@ Der WAL 3 BU kann auch nach der Funktionsübernahme und Beförderung absolviert 
 
 512.21
 
-Militärische Ausbildung
+Militärdienstpflicht. V
 
 Fachberufsmilitärs
 Armeeaufklärungsdetachement (AAD)
@@ -5354,7 +5427,7 @@ Oblt
 
 Hptm
 
-70
+71
 
 Fachdienstkurs für
 den angehenden
@@ -5429,10 +5502,10 @@ Mindestens zwei Jahre Einsatzerfahrung im
 anstelle Technischer Lehrgang Logistik
 AAD
 (26 Tage) und Praktischer Dienst in Ausbildungsdienste in Formationen (26 Tage)
-Mindestens zwei Jahre Einsatzerfahrung im
 anstelle Führungslehrgang Truppenkörper
-AAD
-(33 Tage) und Praktischer Dienst in Ausbildungsdienste in Formationen (12 Tage)
+Mindestens zwei Jahre Einsatzerfahrung im
+(33 Tage) und Praktischer Dienst in AusbilAAD
+dungsdienste in Formationen (12 Tage)
 Mindestens zwei Jahre Einsatzerfahrung im
 anstelle Offiziersschule (103 Tage) sowie
 Kadervorkurs und praktischer Dienst in Rekru- AAD
@@ -5444,7 +5517,7 @@ in Rekrutenschule (131)
 
 512.21
 
-Militärdienstpflicht. V
+Militärische Ausbildung
 
 Militärpolizei Spezialdetachement (MP Spez Det)
 
@@ -5466,7 +5539,7 @@ Lt
 
 Hptm
 
-71
+72
 
 Beförderung in Abweichung zu Anhang 3
 Kadervorkurs und
@@ -5521,12 +5594,12 @@ anstelle Unteroffiziersschule (27 Tage), Kadervorkurs und Praktischer Dienst in 
 anstelle Kadervorkurs und Praktischer Dienst
 in Rekrutenschule (131 Tage) für angehende
 Berufsunteroffiziere/-offizierinnen
-Mindestens zwei Jahre Einsatzerfahrung im
 anstelle Technischer Lehrgang Logistik
+Mindestens zwei Jahre Einsatzerfahrung im
 (26 Tage) und Praktischer Dienst in AusbilMP Spez Det
 dungsdienste in Formationen (26 Tage)
-anstelle Offiziersschule (103 Tage) sowie
 Mindestens zwei Jahre Einsatzerfahrung im
+anstelle Offiziersschule (103 Tage) sowie
 Kadervorkurs und Praktischer Dienst in Rekru- MP Spez Det
 tenschule (131 Tage)
 anstelle Kadervorkurs und Praktischer Dienst
@@ -5535,7 +5608,7 @@ Lehrgang Logistik (26 Tage)
 
 512.21
 
-Militärische Ausbildung
+Militärdienstpflicht. V
 
 Einsatzkommando Militärpolizei Sicherheitsdienst (Ei Kdo MP Sich D)
 
@@ -5557,7 +5630,7 @@ Adj Uof
 Oblt
 Hptm
 
-72
+73
 
 Kadervorkurs und
 Praktischer Dienst
@@ -5604,7 +5677,7 @@ anstelle Kadervorkurs und Praktischer Dienst in Rekrutenschule (131 Tage) Mindes
 
 512.21
 
-Militärdienstpflicht. V
+Militärische Ausbildung
 
 Einsatzkommando Militärpolizei, Kompetenzzentrum Militärpolizei und Stab Kommando Militärpolizei
 
@@ -5626,7 +5699,7 @@ Hptm
 
 X
 
-73
+74
 
 Kadervorkurs und
 Praktischer Dienst
@@ -5668,7 +5741,7 @@ Mindestens zwei Jahre als Oblt der Militärpolizei
 
 512.21
 
-Militärische Ausbildung
+Militärdienstpflicht. V
 
 3.5
 
@@ -5695,7 +5768,7 @@ Adj Uof
 
 X
 
-74
+75
 
 Beförderung in Abweichung zu Anhang 3
 
@@ -5710,7 +5783,7 @@ Mindestens vier Jahre im Grade eines Hptfw
 
 512.21
 
-Militärdienstpflicht. V
+Militärische Ausbildung
 
 3.6
 
@@ -5724,7 +5797,7 @@ Lt
 
 Hptm
 
-75
+76
 
 Bemerkungen
 Kadervorkurs und Praktischer
@@ -5757,7 +5830,7 @@ Bemerkungen
 
 512.21
 
-Militärische Ausbildung
+Militärdienstpflicht. V
 
 Legende:
 X
@@ -5783,7 +5856,7 @@ Fw
 Feldweibel
 GAL BUSA Grundausbildungslehrgang Berufsunteroffiziersschule der Armee
 
-76
+77
 
 Gfr
 Hptadj
@@ -5821,7 +5894,7 @@ Wachtmeister
 
 512.21
 
-Militärdienstpflicht. V
+Militärische Ausbildung
 
 Anhang 5
 (Art. 81 Abs. 1)
@@ -5917,11 +5990,9 @@ Pharmazie,
 
 Biologie,
 
-77
+78
 
-512.21
-
-Militärische Ausbildung
+Militärdienstpflicht. V
 
 6.5.
 
@@ -5939,11 +6010,13 @@ Lebensmittelhygiene,
 
 Kynologie.
 
-78
+512.21
+
+79
 
 512.21
 
-Militärdienstpflicht. V
+Militärische Ausbildung
 
 Anhang 6
 (Art. 90 Abs. 2 und 91 Abs. 1)
@@ -5980,7 +6053,7 @@ Kreiskommandant/in
 
 Kommando Ausbildung
 
-79
+80
 
 Soldaten, Gefreite
 Korporale, Wachtmeister, Oberwachtmeister
@@ -6006,7 +6079,7 @@ Laufbahnkommission Verteidigung)
 
 512.21
 
-Militärische Ausbildung
+Militärdienstpflicht. V
 
 Art des Dienstes
 
@@ -6031,7 +6104,7 @@ Kreiskommandant/in
 Kreiskommandant/in oder Kommando
 Ausbildung
 
-80
+81
 
 – Subalternoffiziere, die nicht ad interim auf einer Funktion als
 Hauptmann eingeteilt sind
@@ -6049,7 +6122,7 @@ auf dem Dienstweg
 
 512.21
 
-Militärdienstpflicht. V
+Militärische Ausbildung
 
 Anhang 7
 (Art. 107)
@@ -6059,43 +6132,45 @@ I
 Die nachstehenden Erlasse werden aufgehoben:
 1.
 
-Verordnung vom 10. April 200227 über die Rekrutierung;
+Verordnung vom 10. April 200230 über die Rekrutierung;
 
 2.
 
-Verordnung des VBS vom 16. April 200228 über die Rekrutierung;
+Verordnung des VBS vom 16. April 200231 über die Rekrutierung;
 
 3.
 
-Verordnung vom 24. September 200429 über die Militärdienstpflicht der
+Verordnung vom 24. September 200432 über die Militärdienstpflicht der
 Auslandschweizer und Auslandschweizerinnen sowie der Doppelbürger und
 Doppelbürgerinnen;
 
 4.
 
-Verordnung vom 10. Dezember 200430 über das militärische Kontrollwesen;
+Verordnung vom 10. Dezember 200433 über das militärische Kontrollwesen;
 
 5.
 
-Verordnung vom 19. November 200331 über die Militärdienstpflicht;
+Verordnung vom 19. November 200334 über die Militärdienstpflicht;
 
 6.
 
-Verordnung des VBS vom 5. September 201332 über die freiwilligen Dienstleistungen.
+Verordnung des VBS vom 5. September 201335 über die freiwilligen Dienstleistungen.
 
 II
 Die nachstehenden Erlasse werden wie folgt geändert:
-…33
+…36
 
-27
-
-28
-29
 30
-31
 
+31
 32
 33
+34
+
+35
+36
+
+82
 
 [AS 2002 723, 2003 4599 Art. 9 Ziff. 1 5179 Art. 24, 2004 4357 Art. 7 4955 Anhang 3
 5299 Art. 44, 2005 5099 Ziff. III 2, 2006 4705 Ziff. II 35, 2007 389 Ziff. II, 2009 6667
@@ -6109,11 +6184,3 @@ Ziff. 4 6667 Anhang 36 Ziff. 5, 2010 5971 Ziff. I 9]
 2013 2735 2761 Ziff. II 3037, 2014 2849, 2017 487 Ziff. I 3]
 [AS 2013 3023]
 Die Änderungen können unter AS 2017 7405 konsultiert werden.
-
-81
-
-512.21
-
-82
-
-Militärische Ausbildung
