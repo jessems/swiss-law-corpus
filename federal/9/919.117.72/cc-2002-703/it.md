@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Ordinanza del 30 ottobre 2002 concernente l'estensione delle misure di solidarietà delle organizzazioni di categoria e delle organizzazioni di produttori (Ordinanza sulle organizzazioni di categoria e sulle organizzazioni di produttori, OOCOP)"
 short: "OOCOP"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20180101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle organizzazioni di categoria e delle organizzazioni
 di produttori
 (Ordinanza sulle organizzazioni di categoria e sulle organizzazioni
 di produttori, OOCOP)
-del 30 ottobre 2002 (Stato 1° gennaio 2018)
+del 30 ottobre 2002 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 9 e 177 capoverso 1 della legge del 29 aprile 19981 sull’agricoltura
@@ -516,9 +516,10 @@ L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2021.
 
 Aggiornato dal n. II dell’O del 14 nov. 2007 (RU 2007 6465), dai n. I delle O del 25 feb.
 2009 (RU 2009 883), del 18 nov. 2009 (RU 2009 5883), del 25 mag. 2011 (RU 2011
-2417), dal n. II dell’O del 26 ott. 2011 (RU 2011 5481), dai n. I delle O del 23 mag. 2012
-(RU 2012 3471), del 23 ott. 2013 (RU 2013 4025), dell’11 dic. 2015 (RU 2015 5819) e
-dal n. II dell’O del 22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7179).
+2417), dal n. II dell’O del 26 ott. 2011 (RU 2011 5481), dal n. I delle O del 23 mag. 2012
+(RU 2012 3471), del 23 ott. 2013 (RU 2013 4025), dell’11 dic. 2015 (RU 2015 5819), dal
+n. II dell’O del 22 nov. 2017 (RU 2017 7179) e dal n. I dell’O del 30 nov. 2018, in vigore
+dal 1° gen. 2019 (RU 2018 4705).
 RS 916.350.2
 
 9
@@ -610,7 +611,7 @@ D. Organizzazione di categoria Emmentaler Switzerland
 1. Importo dei contributi
 1.1. I produttori non membri devono versare a Emmentaler Switzerland (ES), quale
 organizzazione di categoria ai sensi dell’articolo 2 capoverso 1, un contributo di
-55 centesimi per chilogrammo di Emmentaler fabbricato.
+70 centesimi per chilogrammo di Emmentaler fabbricato.
 1.2. Se il contributo è calcolato in base al quantitativo di latte trasformato in
 Emmentaler, si considera un coefficiente di rendimento pari a 8,15.
 
