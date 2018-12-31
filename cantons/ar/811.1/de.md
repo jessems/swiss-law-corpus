@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "811.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/9173/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/9175/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2536"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 811.1
 
 Gesundheitsgesetz
-vom 25. November 2007 (Stand 1. Juli 2018)
+vom 25. November 2007 (Stand 1. Januar 2019)
 
 Die Stimmberechtigten von Appenzell Ausserrhoden,
 gestützt auf Art. 48 und Art. 74 Abs. 2 der Verfassung des Kantons Appenzell A.Rh. vom 30. April 19951),
@@ -998,15 +998,51 @@ das Berufsgeheimnis in der medizinischen Forschung nach Art. 321bis Abs. 2
 des Schweizerischen Strafgesetzbuches1).
 Art. 42
 
-Notfall-, Präsenz- und Bereitschaftsdienst
+Ambulanter Notfalldienst
+a) Mitwirkungspflicht und Organisation *
 
 1
 
-Die Organisation des Notfall-, Präsenz- und Bereitschaftsdienstes der Ärztinnen und Ärzte, der Hebammen, der Tierärztinnen und Tierärzte und der
-Zahnärztinnen und Zahnärzte ist Sache der Berufsverbände. Die Gesundheitsfachpersonen sind zur Mitwirkung verpflichtet.
+Ärztinnen und Ärzte sowie Zahnärztinnen und Zahnärzte mit einer Berufsausübungsbewilligung sind verpflichtet, in ambulanten Notfalldiensten mitzuwirken. Sie können aus wichtigem Grund von dieser Pflicht ganz oder teilweise befreit werden. *
+1bis
+
+Die Organisation der ambulanten Notfalldienste ist Aufgabe der Berufsverbände. Das Departement Gesundheit und Soziales gibt ihnen die dafür
+notwendigen Informationen von sich aus bekannt. *
 2
 
-Der Regierungsrat kann Organisationsvorgaben machen. Ist die Gesundheitsversorgung der Bevölkerung oder der Tierbestände durch die Organisation nicht gewährleistet, trifft er die erforderlichen Massnahmen.
+Der Regierungsrat kann Organisationsvorgaben machen. Ist die Gesundheitsversorgung durch die Organisation nicht gewährleistet, trifft er die erforderlichen Massnahmen. *
+Art. 42a * b) Ersatzabgabe
+1
+
+Die Berufsverbände erheben von den Ärztinnen und Ärzten sowie den
+Zahnärztinnen und Zahnärzten, die von ihrer Mitwirkungspflicht befreit werden, eine Ersatzabgabe.
+2
+
+Die Ersatzabgabe beträgt Fr. 4‘000.– pro Jahr. Sie ist angemessen zu reduzieren, wenn die Ärztinnen und Ärzte sowie die Zahnärztinnen und Zahnärzte:
+a)
+
+1)
+
+18
+
+ihre Mitwirkungspflicht während eines Teils des Jahres erfüllen;
+
+SR 311.0
+
+Ausserrhodische Gesetzessammlung
+
+b)
+
+c)
+
+811.1
+
+ein AHV-pflichtiges Einkommen aus ärztlicher oder zahnärztlicher Tätigkeit erzielen, das im betreffenden Jahr weniger als Fr. 100'000.– beträgt; oder
+wegen Krankheit, Unfall, Schwangerschaft oder anderen triftigen Gründen von ihrer Mitwirkungspflicht befreit werden.
+
+3
+
+Die Ersatzabgabe ist zweckgebunden für die Deckung der Kosten des ambulanten Notfalldienstes zu verwenden.
 Art. 43
 
 Beistandspflicht
@@ -1016,25 +1052,15 @@ Beistandspflicht
 Gesundheitsfachpersonen sind verpflichtet, in dringenden Fällen Beistand
 zu leisten. Darüber hinaus besteht keine Verpflichtung zur Annahme von Patientinnen oder Patienten.
 Art. 44
-1
 
 Aufzeichnungspflicht
+
+1
 
 Die Gesundheitsfachpersonen mit einer eigenen Praxis sind verpflichtet,
 über jede Patientin und jeden Patienten ein eigenes Dossier anzulegen. In
 diesem sind insbesondere die Anamnese, die erhobenen Befunde, die vorgeschlagenen und die tatsächlich durchgeführten Massnahmen zu vermerken. Jede Änderung sowie ihre Urheberin oder ihr Urheber muss erkennbar
 sein.
-
-1)
-
-18
-
-SR 311.0
-
-Ausserrhodische Gesetzessammlung
-
-811.1
-
 2
 
 Das Dossier kann elektronisch geführt werden, wenn Gewähr für die Einhaltung des Datenschutzes besteht und jede Änderung sowie ihre Urheberin
@@ -1054,6 +1080,13 @@ Pflicht und Berechtigung zur Anzeige
 1
 
 Die Gesundheitsfachpersonen sind verpflichtet, der Polizei alle nicht natürlichen Todesfälle sowie die vorsätzliche Verbreitung gefährlicher übertragbarer Krankheiten unverzüglich zu melden.
+
+19
+
+811.1
+
+Ausserrhodische Gesetzessammlung
+
 2
 
 Der Verdacht auf Tierseuchen ist dem Veterinärdienst zu melden. Die tiermedizinischen Fachpersonen sind im Weiteren verpflichtet, den Verdacht auf
@@ -1082,13 +1115,6 @@ Art. 47
 1
 
 Die Überprüfung von Honoraren ist grundsätzlich Sache der Berufsverbände.
-
-19
-
-811.1
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Gewährleisten diese keine wirksame und neutrale Überprüfung, setzt der
@@ -1112,13 +1138,21 @@ Darunter fallen insbesondere:
 
 a)
 b)
+
+20
+
+Spitäler und Kliniken;
+Alters- und Pflegeheime;
+
+Ausserrhodische Gesetzessammlung
+
 c)
 d)
 e)
 f)
 
-Spitäler und Kliniken;
-Alters- und Pflegeheime;
+811.1
+
 Einrichtungen der spitalexternen Gesundheits- und Krankenpflege;
 medizinische Laboratorien;
 Einrichtungen zur Bekämpfung der Suchtmittelabhängigkeit;
@@ -1139,20 +1173,14 @@ a)
 b)
 c)
 
-3
-
 über eine Leitung mit der erforderlichen Ausbildung und über qualifiziertes Personal in genügender Zahl verfügt,
 zweckmässig organisiert ist,
 über geeignete Räumlichkeiten und die erforderliche Ausrüstung verfügt sowie den Anforderungen an Hygiene und Sicherheit der Patientinnen und Patienten genügt.
 
+3
+
 Jede Änderung der Voraussetzungen, unter denen die Bewilligung erteilt
 wurde, ist dem Departement Gesundheit und Soziales unverzüglich zu melden.
-20
-
-Ausserrhodische Gesetzessammlung
-
-811.1
-
 4
 
 Bezüglich Werbung unterliegen die Institutionen des Gesundheitswesens
@@ -1167,20 +1195,31 @@ Der Regierungsrat kann in der Verordnung Einzelheiten regeln.
 Art. 50
 1
 
-Einschränkung und Entzug der Bewilligung
-
 Die Bewilligung ist einzuschränken oder zu entziehen:
 
 a)
 b)
+
+1)
+
+Einschränkung und Entzug der Bewilligung
+
+wenn nicht mehr alle Voraussetzungen für die Erteilung erfüllt sind;
+bei schwerwiegenden oder trotz Verwarnung wiederholten Verstössen
+der verantwortlichen Personen gegen die Berufspflichten;
+
+Vgl. Art. 46 Abs. 2
+
+21
+
+811.1
 c)
 
 d)
 e)
 
-wenn nicht mehr alle Voraussetzungen für die Erteilung erfüllt sind;
-bei schwerwiegenden oder trotz Verwarnung wiederholten Verstössen
-der verantwortlichen Personen gegen die Berufspflichten;
+Ausserrhodische Gesetzessammlung
+
 wegen wiederholter missbräuchlicher Rechnungsstellung gegenüber
 Patientinnen und Patienten oder deren Kostenträgerinnen und Kostenträgern;
 bei schwerwiegenden Mängeln in der Organisation oder der angebotenen Leistungen;
@@ -1199,19 +1238,9 @@ Spitäler und ähnliche Einrichtungen stationärer medizinischer und pflegerisch
 a)
 b)
 
-1)
-
 Patientinnen und Patienten mit Wohnsitz im Kanton ambulant oder stationär zu versorgen oder aufzunehmen;
 Patientinnen und Patienten von ausserhalb des Kantons ambulant
 oder stationär zu versorgen oder aufzunehmen, soweit eine interkantonale oder internationale Vereinbarung dies vorsieht.
-
-Vgl. Art. 46 Abs. 2
-
-21
-
-811.1
-
-Ausserrhodische Gesetzessammlung
 
 X. Versorgung durch Spitäler und Pflegeheime *
 Art. 52 *
@@ -1227,11 +1256,19 @@ a) Spitalleistungen
 Ein Spital, eine Klinik, ein Geburtshaus oder ein Pflegeheim erbringt folgende Leistungen:
 a)
 b)
-c)
+
+22
 
 stationäre und ambulante Leistungen, die durch die obligatorische
 Krankenversicherung und andere Sozialversicherungen gedeckt sind;
 stationäre und ambulante Zusatzleistungen;
+
+Ausserrhodische Gesetzessammlung
+
+c)
+
+811.1
+
 weitere Leistungen, die durch Gesetz, interkantonaler oder internationaler Vereinbarung oder Leistungsauftrag übertragen werden, wie insbesondere gemeinwirtschaftliche Leistungen sowie Leistungen in der
 Aus- und Weiterbildung von in Spitälern, Kliniken, Geburtshäusern und
 Pflegeheimen tätigen Berufsleuten.
@@ -1256,13 +1293,6 @@ die Standards und die Qualität der medizinischen Versorgung, die
 Wirtschaftlichkeit und Zweckmässigkeit des Angebots, der Zugänglichkeit
 der Leistungen für die Bevölkerung sowie die langfristige Sicherung der
 Leistungen berücksichtigt werden.
-
-22
-
-Ausserrhodische Gesetzessammlung
-
-811.1
-
 5
 
 In Bereichen, wo Bedarf oder Kapazitäten innerhalb des Kantons gering
@@ -1278,6 +1308,13 @@ Diese umfasst die Spitäler, Kliniken und Geburtshäuser, die einen Leistungsauf
 
 Er legt entsprechend die Liste der Pflegeheime fest, die einen Leistungsauftrag für die Pflege und medizinische Betreuung sowie der Rehabilitation
 von Langzeitpatientinnen und -patienten erhalten.
+
+23
+
+811.1
+
+Ausserrhodische Gesetzessammlung
+
 3
 
 Er fordert periodisch die Spitäler und ähnliche Einrichtungen stationärer
@@ -1302,6 +1339,9 @@ b)
 c)
 
 d)
+e)
+
+f)
 
 nach der Evaluation der beanspruchten Leistungen einen entsprechenden Leistungsauftrag bekommen (Art. 52e);
 die Aufnahmepflichten nach Art. 51 erfüllen;
@@ -1309,16 +1349,6 @@ für bestimmte medizinische Behandlungen und Pflegeleistungen eine
 Mindestfallzahl vorweisen oder Qualitätskriterien der Behandlungen erfüllen, soweit solche Mindestfallzahlen oder Qualitätskriterien einheitlich vereinbart werden oder allgemein anerkannt sind;
 ihre Leistungsaufträge wirtschaftlich und wirksam erfüllen sowie über
 eine medizinisch und technisch zeitgemässe Infrastruktur verfügen;
-
-23
-
-811.1
-e)
-
-f)
-
-Ausserrhodische Gesetzessammlung
-
 für die vereinbarten Leistungen über eine ausreichende Zahl von entsprechend qualifizierten Mitarbeiterinnen und Mitarbeitern verfügen
 und deren Arbeitsbedingungen allgemeingültigen Gesamtarbeitsverträgen oder beim Fehlen solcher Verträge den orts- und berufsüblichen
 Bedingungen entsprechen;
@@ -1332,6 +1362,12 @@ Der Regierungsrat kann die Aufnahme in die Spitalliste mit besonderen
 Auflagen verbinden, namentlich indem er:
 a)
 
+24
+
+von einem Leistungserbringer ein bestimmtes, integrales Leistungsspektrum zur Sicherstellung der Grundversorgung einer Region fordert;
+
+Ausserrhodische Gesetzessammlung
+
 b)
 
 c)
@@ -1341,7 +1377,8 @@ e)
 f)
 g)
 
-von einem Leistungserbringer ein bestimmtes, integrales Leistungsspektrum zur Sicherstellung der Grundversorgung einer Region fordert;
+811.1
+
 von einem Leistungserbringer zur Sicherstellung der akutstationären
 Versorgung ausnahmsweise auch eine besondere Leistung verlangt,
 die nicht angeboten wurde;
@@ -1360,13 +1397,6 @@ für die Aufnahme in die Pflegeheimliste im Einzelnen.
 
 Er kann bei Bedarf ausserkantonale Leistungserbringer in die Spital- oder
 die Pflegeheimliste aufnehmen.
-
-24
-
-Ausserrhodische Gesetzessammlung
-
-811.1
-
 Art. 52e * e) Leistungsauftrag
 1
 
@@ -1380,7 +1410,6 @@ d)
 
 e)
 f)
-g)
 
 umschreibt den Zweck und die Ziele des Auftrages sowie dessen
 rechtliche Grundlagen;
@@ -1395,6 +1424,14 @@ hin;
 regelt die Vertragsdauer, die möglichen Vertragsänderungen und die
 Vertragsauflösung;
 bestimmt die Folgen einer Schlecht- oder Nichterfüllung;
+
+25
+
+811.1
+g)
+
+Ausserrhodische Gesetzessammlung
+
 bestimmt den Gerichtsstand, das anwendbare Recht und die Wege der
 Streitschlichtung und -entscheidung.
 
@@ -1413,13 +1450,6 @@ Art. 52g * g) Einschränkung oder Entzug eines Leistungsauftrages
 
 Der Regierungsrat kann in begründeten Fällen nach vorausgehender Mahnung an den Leistungserbringer einen laufenden Leistungsauftrag
 einschränken oder mit sofortiger Wirkung aufheben.
-
-25
-
-811.1
-
-Ausserrhodische Gesetzessammlung
-
 Art. 52h * Weitere Anforderungen
 a) Offenlegungspflicht
 1
@@ -1439,12 +1469,18 @@ Der Kanton und die Versicherer wahren die Geschäftsgeheimnisse der
 Leistungserbringer sowie den Persönlichkeitsschutz der Patientinnen und
 Patienten.
 Art. 52i *
+1
 
 b) Berichterstattung und Evaluation
 
-1
-
 Die Leistungserbringer der Spitalliste und der Pflegeheimliste erstellen bezüglich der vereinbarten Leistungen jedes Jahr einen Bericht über die Geschäftstätigkeit zuhanden des Regierungsrates.
+
+26
+
+Ausserrhodische Gesetzessammlung
+
+811.1
+
 2
 
 Die Spitäler und anderen Einrichtungen mit Leistungsauftrag liefern periodisch Daten an das Departement Gesundheit und Soziales zur Evaluation
@@ -1459,14 +1495,7 @@ Die Informationen der Leistungserbringer werden soweit möglich anonymisiert üb
 5
 
 Das Departement Gesundheit und Soziales evaluiert periodisch die erbrachten Leistungen und erstattet dem Regierungsrat darüber Bericht.
-
-26
-
-Ausserrhodische Gesetzessammlung
-
 Art. 52j *
-
-811.1
 
 Finanzielles
 a) Finanzierung
@@ -1493,7 +1522,17 @@ Art. 52k * b) Ausweis der Investitions- und Kapitalkosten
 Die Leistungserbringer der kantonalen Spitalliste weisen für die stationären
 Leistungen die vereinnahmten Beiträge zur Abgeltung der Investitions- und
 Kapitalkosten und deren Abschreibungen in der Ertragsrechnung und der Bilanz separat aus und legen darüber Rechenschaft ab.
+
+1)
+
+KVG (SR 832.10)
+
+27
+
+811.1
 Art. 52l *
+
+Ausserrhodische Gesetzessammlung
 
 c) Beiträge an ungedeckte Kosten
 
@@ -1505,23 +1544,12 @@ ungedeckten Kosten gewähren für:
 a)
 b)
 c)
-
-1)
+d)
 
 versorgungspolitisch sinnvolle ambulante Pflichtleistungen der obligatorischen Krankenversicherung in der Pädiatrie und der Psychiatrie;
 versorgungspolitisch sinnvolle ambulante oder stationäre Pflichtleistungen der Unfall-, Invaliden- und Militärversicherung;
 Leistungen innovativer Versorgungsmodelle der Pädiatrie und
 Psychiatrie;
-
-KVG (SR 832.10)
-
-27
-
-811.1
-d)
-
-Ausserrhodische Gesetzessammlung
-
 Nichtpflichtleistungen im Rahmen neuer Untersuchungs- und Behandlungsmethoden.
 
 XI. Heilmittel
@@ -1550,6 +1578,22 @@ vorgesehenen kantonalen Bewilligungen, insbesondere für:
 a)
 b)
 
+1)
+2)
+3)
+
+28
+
+Die Herstellung von Arzneimitteln im Sinn von Art. 5 Abs. 2 lit. a HMG;
+die Anwendung von verschreibungspflichtigen Arzneimitteln durch entsprechend ausgebildete Fachpersonen (Art. 24 Abs. 3 i.V.m.
+Art. 25 Abs. 1 lit. c HMG);
+
+HMG (SR 812.21)
+SR 812.21)
+HMG (SR 812.21)
+
+Ausserrhodische Gesetzessammlung
+
 c)
 
 d)
@@ -1558,9 +1602,8 @@ e)
 f)
 g)
 
-Die Herstellung von Arzneimitteln im Sinn von Art. 5 Abs. 2 lit. a HMG;
-die Anwendung von verschreibungspflichtigen Arzneimitteln durch entsprechend ausgebildete Fachpersonen (Art. 24 Abs. 3 i.V.m.
-Art. 25 Abs. 1 lit. c HMG);
+811.1
+
 die Abgabe aller nicht verschreibungspflichtigen Arzneimittel durch eidgenössisch diplomierte Drogistinnen und Drogisten
 (Art. 25 Abs. 4 HMG);
 die Abgabe bestimmter Arzneimittelgruppen wie ganzheitsmedizinischer Arzneimittel durch Personen, die über eine kantonal anerkannte
@@ -1573,22 +1616,7 @@ Betriebe, welche Blut oder Blutprodukte nur lagern
 3
 
 Das Departement Gesundheit und Soziales ist für die Durchführung der periodischen Betriebskontrollen zuständig.
-
-1)
-2)
-3)
-
-28
-
-HMG (SR 812.21)
-SR 812.21)
-HMG (SR 812.21)
-
-Ausserrhodische Gesetzessammlung
-
 Art. 55
-
-811.1
 
 Marktüberwachung und Inspektion
 
@@ -1615,7 +1643,21 @@ Verwaltungsmassnahmen
 1
 
 Das Departement Gesundheit und Soziales trifft die zum Vollzug erforderlichen Verwaltungsmassnahmen nach Art. 66 Abs. 3 HMG3).
+
+1)
+2)
+3)
+
+SR 812.21
+bGS 233.2)
+SR 812.21
+
+29
+
+811.1
 Art. 58
+
+Ausserrhodische Gesetzessammlung
 
 Selbstdispensation
 
@@ -1638,34 +1680,15 @@ Der Regierungsrat erlässt die erforderlichen Vorschriften zum Vollzug der
 gesundheitspolizeilichen Bestimmungen des Bundes, insbesondere in folgenden Bereichen:
 a)
 b)
-
-Übertragbare Krankheiten;4)
-Betäubungsmittel;5)
-
-1)
-
-SR 812.21
-bGS 233.2)
-3)
-SR 812.21
-4)
-Vgl. Epidemiengesetz (EpG; SR 818.101)
-5)
-Vgl. Betäubungsmittelgesetz (BetmG; SR 812.121)
-2)
-
-29
-
-811.1
 c)
 d)
 e)
 
-Ausserrhodische Gesetzessammlung
-
-Lebensmittel und Gebrauchsgegenstände;1)
-Tierseuchen;2)
-Heilmittel3).
+Übertragbare Krankheiten;1)
+Betäubungsmittel;2)
+Lebensmittel und Gebrauchsgegenstände;3)
+Tierseuchen;4)
+Heilmittel5).
 
 Art. 60
 
@@ -1673,22 +1696,48 @@ Katastrophen und andere besondere Vorkommnisse
 
 1
 
-Bei Katastrophen und anderen besonderen Vorkommnissen trifft der Regierungsrat alle Massnahmen, die zur Sicherstellung der medizinischen Versorgung der Bevölkerung erforderlich sind.4)
+Bei Katastrophen und anderen besonderen Vorkommnissen trifft der Regierungsrat alle Massnahmen, die zur Sicherstellung der medizinischen Versorgung der Bevölkerung erforderlich sind.6)
 2
 
-Das Bevölkerungsschutzgesetz5) und das Zivilschutzgesetz6) finden sinngemäss Anwendung.
+Das Bevölkerungsschutzgesetz7) und das Zivilschutzgesetz8) finden sinngemäss Anwendung.
 3
 
 Der Regierungsrat kann insbesondere:
 
 a)
+
+1)
+
+Die Angehörigen aller Berufe und alle Institutionen des Gesundheitswesens zum Einsatz verpflichten;
+
+Vgl. Epidemiengesetz (EpG; SR 818.101)
+Vgl. Betäubungsmittelgesetz (BetmG; SR 812.121)
+3)
+Vgl. Lebensmittelgesetz (LMG; SR 817.0)
+4)
+Vgl. Tierseuchengesetz (TSG; SR 916.40)
+5)
+Vgl. Heilmittelgesetz (HMG; SR 812.21)
+6)
+Art. 90 KV
+7)
+bGS 511.1
+8)
+bGS 511.2
+2)
+
+30
+
+Ausserrhodische Gesetzessammlung
+
 b)
 c)
 
-Die Angehörigen aller Berufe und alle Institutionen des Gesundheitswesens zum Einsatz verpflichten;
+811.1
+
 die freie Wahl der Gesundheitsfachpersonen und der Institutionen des
 Gesundheitswesens aufheben;
-Impfungen obligatorisch erklären.7)
+Impfungen obligatorisch erklären.1)
 
 XIII. Rettungswesen
 
@@ -1700,30 +1749,9 @@ Art. 61
 Zur Sicherstellung des Rettungswesens und des Transportes von Kranken
 und Verwundeten erteilt der Regierungsrat den Spitälern oder anderen geeigneten Institutionen oder Organisationen des Gesundheitswesens Leistungsaufträge.
 
-1)
-
-Vgl. Lebensmittelgesetz (LMG; SR 817.0)
-Vgl. Tierseuchengesetz (TSG; SR 916.40)
-3)
-Vgl. Heilmittelgesetz (HMG; SR 812.21)
-4)
-Art. 90 KV
-5)
-bGS 511.1
-6)
-bGS 511.2
-7)
-Art. 23 Epidemiengesetz (EpG; SR 818.101)
-2)
-
-30
-
-Ausserrhodische Gesetzessammlung
-
 XIV. Bestattungswesen
 Art. 62
 
-811.1
 (14.)
 
 Zuständigkeit
@@ -1751,8 +1779,18 @@ hiezu die Bewilligung erteilt.
 
 Hatte die oder der Verstorbene keinen festen Wohnsitz oder kommt niemand für die Kosten des Rücktransportes in die Wohnsitzgemeinde auf, findet die Bestattung in jener Gemeinde statt, in welcher der Tod eingetreten
 oder der Leichnam gefunden worden ist.
+
+1)
+
+Art. 23 Epidemiengesetz (EpG; SR 818.101)
+
+31
+
+811.1
 Art. 64
 1
+
+Ausserrhodische Gesetzessammlung
 
 Kosten
 
@@ -1777,13 +1815,6 @@ und Kontrollen durchführen oder durchführen lassen. Ihren Organen ist der
 unbeschränkte Zutritt zu Praxis- und Geschäftsräumen zu gewähren. Das
 Amtsgeheimnis und die Bestimmungen des Datenschutzes sind dabei zu
 beachten.
-
-31
-
-811.1
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Das Departement Gesundheit und Soziales kann im Bereich des Gesundheitswesens alle zur Beseitigung eines rechtswidrigen Zustandes erforderlichen Massnahmen anordnen. Insbesondere kann es die Schliessung von
@@ -1791,16 +1822,20 @@ Räumlichkeiten oder die Beschlagnahme, Einziehung oder Vernichtung von
 Gegenständen verfügen, die zur Begehung einer rechtswidrigen Handlung
 dienen, gedient haben oder das Ergebnis einer solchen Handlung sind.
 Art. 66
+1
 
 Strafbestimmung
-
-1
 
 Wer vorsätzlich oder fahrlässig dieses Gesetz oder die gestützt darauf erlassenen Verordnungen und Verfügungen übertritt oder bei deren Übertretung mitwirkt, wird, soweit nicht besondere Strafbestimmungen anwendbar
 sind, mit Busse bis 20 000 Franken bestraft.
 
+32
+
+Ausserrhodische Gesetzessammlung
+
 XVa. Rechtspflege *
 
+811.1
 (15a.)
 
 Art. 66a * Rechtsschutz von Patientinnen und Patienten
@@ -1820,13 +1855,6 @@ des Gesundheitswesens oder Dritter
 
 Entscheide der Gesundheitsbehörden gegenüber Gesundheitsfachpersonen, Institutionen des Gesundheitswesens oder betroffenen Dritten unterliegen dem Rekurs an das Departement, oder, wenn dieses entscheidet, an
 den Regierungsrat.
-
-32
-
-Ausserrhodische Gesetzessammlung
-
-811.1
-
 2
 
 Streitigkeiten aus Leistungsaufträgen sind mittels verwaltungsgerichtlicher
@@ -1836,6 +1864,20 @@ Obergericht zu bringen.
 
 Bewilligungen der Ethikkommission nach Art. 33 unterliegen dem Rekurs
 an das Departement Gesundheit und Soziales. *
+4
+
+Verfügungen der Berufsverbände im Rahmen von Art. 42 und Art. 42a sind
+mit Rekurs beim Departement anfechtbar. *
+
+1)
+
+VRPG (bGS 143.1)
+
+33
+
+811.1
+
+Ausserrhodische Gesetzessammlung
 
 XVI. Schluss- und Übergangsbestimmungen
 Art. 67
@@ -1883,22 +1925,32 @@ Art. 69
 Mit Inkrafttreten dieses Gesetzes werden aufgehoben:
 
 a)
-1)
-2)
-
-Aufhebung bisherigen Rechts
-
-Gesetz vom 24. April 1965 über das Gesundheitswesen2);
-
-VRPG (bGS 143.1)
-bGS 811.1 (lf. Nr. 222)
-
-33
-
-811.1
 b)
 c)
 d)
+
+1)
+
+Aufhebung bisherigen Rechts
+
+Gesetz vom 24. April 1965 über das Gesundheitswesen1);
+Verordnung vom 8. Dezember 1986 zum Gesundheitsgesetz2);
+Prüfungsreglement für kantonal approbierte Zahnärzte vom 8. Juni
+19933);
+Verordnung vom 9. September 1996 über die Heimaufsicht (Heimverordnung)4);
+
+bGS 811.1 (lf. Nr. 222)
+bGS 811.11 (lf. Nr. 237)
+3)
+bGS 811.11.2 (lf. Nr. 449)
+4)
+bGS 811.113 (lf. Nr. 606)
+2)
+
+34
+
+Ausserrhodische Gesetzessammlung
+
 e)
 f)
 g)
@@ -1906,19 +1958,15 @@ h)
 i)
 j)
 
-Ausserrhodische Gesetzessammlung
+811.1
 
-Verordnung vom 8. Dezember 1986 zum Gesundheitsgesetz1);
-Prüfungsreglement für kantonal approbierte Zahnärzte vom 8. Juni
-19932);
-Verordnung vom 9. September 1996 über die Heimaufsicht (Heimverordnung)3);
-Gesetz vom 12. März 2000 über die öffentliche Krankenpflege4);
-Verordnung vom 6. Dezember 1993 über die Rechtsstellung der Patienten und Patientinnen der kantonalen Spitäler5);
-Verordnung vom 14. Juni 2004 über die Unterstützung der spitalexternen Kranken- und Gesundheitspflege (Spitex-Verordnung)6);
-Verordnung vom 6. Dezember 1965 über den Verkehr mit Heilmitteln7);
+Gesetz vom 12. März 2000 über die öffentliche Krankenpflege1);
+Verordnung vom 6. Dezember 1993 über die Rechtsstellung der Patienten und Patientinnen der kantonalen Spitäler2);
+Verordnung vom 14. Juni 2004 über die Unterstützung der spitalexternen Kranken- und Gesundheitspflege (Spitex-Verordnung)3);
+Verordnung vom 6. Dezember 1965 über den Verkehr mit Heilmitteln4);
 Art. 7 des Einführungsgesetzes vom 30. April 1989 zum Bundesgesetz
-über die Betäubungsmittel8);
-Art. 5 der Verordnung vom 19. Juni 1995 über das Bestattungswesen9).
+über die Betäubungsmittel5);
+Art. 5 der Verordnung vom 19. Juni 1995 über das Bestattungswesen6).
 
 Art. 70
 
@@ -1926,41 +1974,35 @@ Referendum und Inkrafttreten
 
 1
 
-Dieses Gesetz untersteht dem obligatorischen Referendum10).
+Dieses Gesetz untersteht dem obligatorischen Referendum7).
 
 2
 
-Der Regierungsrat bestimmt das Inkrafttreten11).
+Der Regierungsrat bestimmt das Inkrafttreten8).
 
 1)
 
-bGS 811.11 (lf. Nr. 237)
-bGS 811.11.2 (lf. Nr. 449)
-3)
-bGS 811.113 (lf. Nr. 606)
-4)
 bGS 812.11 (lf. Nr. 727)
-5)
 bGS 812.112 (lf. Nr. 470)
-6)
+3)
 bGS 812.113 (lf. Nr. 471)
-7)
+4)
 bGS 813.12 aGS III/434
-8)
+5)
 bGS 813.21
-9)
+6)
 bGS 816.31
-10)
+7)
 Von den Stimmberechtigten am 25. November 2007 angenommen.
-11)
+8)
 1. Januar 2008.
 2)
 
-34
-
-Ausserrhodische Gesetzessammlung
+35
 
 811.1
+
+Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -2013,6 +2055,8 @@ Beschluss
 19.09.2011
 19.09.2011
 19.09.2011
+
+36
 
 Inkrafttreten
 01.01.2012
@@ -2218,9 +2262,8 @@ Lf. Nr. / Abl.
 1198 / 2011, S. 1091
 1198 / 2011, S. 1091
 
-35
+Ausserrhodische Gesetzessammlung
 
-811.1
 Beschluss
 19.09.2011
 19.09.2011
@@ -2275,10 +2318,7 @@ Beschluss
 13.06.2016
 13.06.2016
 19.02.2018
-
-36
-
-Ausserrhodische Gesetzessammlung
+19.02.2018
 
 Inkrafttreten
 01.01.2012
@@ -2334,6 +2374,7 @@ Inkrafttreten
 23.09.2016
 23.09.2016
 01.07.2018
+01.01.2019
 
 Element
 Art. 30 Abs. 2
@@ -2389,6 +2430,7 @@ Art. 33 Abs. 1
 Art. 33 Abs. 2
 Art. 66b Abs. 3
 Art. 4 Abs. 1, ater)
+Art. 42
 
 Änderung
 geändert
@@ -2444,7 +2486,9 @@ aufgehoben
 aufgehoben
 geändert
 eingefügt
+Titel geändert
 
+811.1
 Lf. Nr. / Abl.
 1198 / 2011, S. 1091
 1198 / 2011, S. 1091
@@ -2498,6 +2542,49 @@ Lf. Nr. / Abl.
 1311 / 2016, S. 836
 1311 / 2016, S. 836
 1311 / 2016, S. 836
+1356 / 2018, S. 267
+1356 / 2018, S. 267
+
+37
+
+811.1
+Beschluss
+19.02.2018
+19.02.2018
+19.02.2018
+19.02.2018
+19.02.2018
+
+38
+
+Ausserrhodische Gesetzessammlung
+
+Inkrafttreten
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Element
+Art. 42 Abs. 1
+Art. 42 Abs. 1bis
+Art. 42 Abs. 2
+Art. 42a
+Art. 66b Abs. 4
+
+Änderung
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+
+Lf. Nr. / Abl.
+1356 / 2018, S. 267
+1356 / 2018, S. 267
+1356 / 2018, S. 267
+1356 / 2018, S. 267
 1356 / 2018, S. 267
 
 Ausserrhodische Gesetzessammlung
@@ -2760,7 +2847,7 @@ Lf. Nr. / Abl.
 1198 / 2011, S. 1091
 1198 / 2011, S. 1091
 
-37
+39
 
 811.1
 Element
@@ -2794,6 +2881,11 @@ Art. 33 Abs. 1
 Art. 33 Abs. 1
 Art. 33 Abs. 2
 Art. 33 Abs. 2
+Art. 42
+Art. 42 Abs. 1
+Art. 42 Abs. 1bis
+Art. 42 Abs. 2
+Art. 42a
 Art. 51
 Art. 51 Abs. 2
 Titel 10.
@@ -2813,12 +2905,8 @@ Art. 52i
 Art. 52j
 Art. 52k
 Art. 52l
-Titel 15a.
-Art. 66a
-Art. 66b
-Art. 66b Abs. 3
 
-38
+40
 
 Ausserrhodische Gesetzessammlung
 
@@ -2853,6 +2941,11 @@ Beschluss
 13.06.2016
 19.09.2011
 13.06.2016
+19.02.2018
+19.02.2018
+19.02.2018
+19.02.2018
+19.02.2018
 19.09.2011
 19.09.2011
 19.09.2011
@@ -2872,10 +2965,6 @@ Beschluss
 19.09.2011
 19.09.2011
 19.09.2011
-19.09.2011
-19.09.2011
-19.09.2011
-13.06.2016
 
 Inkrafttreten
 01.01.2012
@@ -2908,6 +2997,11 @@ Inkrafttreten
 23.09.2016
 01.01.2012
 23.09.2016
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2012
 01.01.2012
 01.01.2012
@@ -2927,10 +3021,6 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-23.09.2016
 
 Änderung
 eingefügt
@@ -2964,6 +3054,11 @@ aufgehoben
 eingefügt
 aufgehoben
 Titel geändert
+geändert
+eingefügt
+geändert
+eingefügt
+Titel geändert
 eingefügt
 geändert
 aufgehoben
@@ -2982,10 +3077,6 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
 
 Lf. Nr. / Abl.
 1198 / 2011, S. 1091
@@ -3018,6 +3109,11 @@ Lf. Nr. / Abl.
 1311 / 2016, S. 836
 1198 / 2011, S. 1091
 1311 / 2016, S. 836
+1356 / 2018, S. 267
+1356 / 2018, S. 267
+1356 / 2018, S. 267
+1356 / 2018, S. 267
+1356 / 2018, S. 267
 1198 / 2011, S. 1091
 1198 / 2011, S. 1091
 1198 / 2011, S. 1091
@@ -3037,13 +3133,43 @@ Lf. Nr. / Abl.
 1198 / 2011, S. 1091
 1198 / 2011, S. 1091
 1198 / 2011, S. 1091
+
+Ausserrhodische Gesetzessammlung
+
+Element
+Titel 15a.
+Art. 66a
+Art. 66b
+Art. 66b Abs. 3
+Art. 66b Abs. 4
+
+Beschluss
+19.09.2011
+19.09.2011
+19.09.2011
+13.06.2016
+19.02.2018
+
+Inkrafttreten
+01.01.2012
+01.01.2012
+01.01.2012
+23.09.2016
+01.01.2019
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+
+811.1
+Lf. Nr. / Abl.
 1198 / 2011, S. 1091
 1198 / 2011, S. 1091
 1198 / 2011, S. 1091
 1311 / 2016, S. 836
+1356 / 2018, S. 267
 
-Ausserrhodische Gesetzessammlung
-
-811.1
-
-39
+41
