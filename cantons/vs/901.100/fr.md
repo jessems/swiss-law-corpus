@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "901.100"
 title: "Verordnung zum Gesetz über die Regionalpolitik"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/99320/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/99321/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19428"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordonnance
 sur la loi sur la politique régionale
-du 09.12.2009 (état 01.01.2018)
+du 09.12.2009 (état 01.01.2019)
 
 Le Conseil d'Etat du canton du Valais
 vu les articles 15, 31 et 38 de la Constitution cantonale;
@@ -338,7 +338,7 @@ problèmes spécifiques des zones de montagne et du milieu rural selon l'article
 Des aides à fonds perdu peuvent être attribuées uniquement aux personnes physiques pour les aides au logement. Celles-ci sont versées de
 manière unique, et pour un montant correspondant au maximum aux dix
 pour cent du montant des investissements, mais au maximum 50'000
-francs par dossier. En cas de soutien du projet par d'autres instances publiques, les aides à fonds perdu décrites ici sont réduites d'une valeur correspondante.
+francs par dossier. *
 2
 
 Des prêts à taux d'intérêt favorable ou sans intérêt peuvent être attribués
@@ -471,6 +471,7 @@ BO/Abl. 51/2009
 20.12.2017
 20.12.2017
 20.12.2017
+07.11.2018
 
 01.01.2012
 01.01.2012
@@ -486,6 +487,7 @@ BO/Abl. 51/2009
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2019
 
 Art. 14 al. 1
 Art. 14 al. 3
@@ -501,6 +503,7 @@ Art. A1-1 al. 1, f)
 Art. A1-1 al. 1, g)
 Art. A1-1 al. 1, i)
 Art. A1-1 al. 1, j)
+Art. 15 al. 2
 
 première
 version
@@ -509,6 +512,7 @@ abrogé
 introduit
 introduit
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -535,6 +539,7 @@ BO/Abl. 52/2017
 BO/Abl. 52/2017
 BO/Abl. 52/2017
 BO/Abl. 52/2017
+RO/AGS 2018-066
 
 901.100
 
@@ -556,6 +561,7 @@ Art. 3 al. 5
 Art. 3 al. 6
 Art. 14 al. 1
 Art. 14 al. 3
+Art. 15 al. 2
 Art. A1-1 al. 1
 Art. A1-1 al. 1, a)
 Art. A1-1 al. 1, b)
@@ -571,6 +577,7 @@ Art. A1-1 al. 1, j)
 18.12.2013
 21.12.2011
 21.12.2011
+07.11.2018
 20.12.2017
 20.12.2017
 20.12.2017
@@ -586,6 +593,7 @@ Art. A1-1 al. 1, j)
 01.01.2014
 01.01.2012
 01.01.2012
+01.01.2019
 01.01.2018
 01.01.2018
 01.01.2018
@@ -616,6 +624,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 
 BO/Abl. 51/2009
 BO/Abl. 3/2014
@@ -623,6 +632,7 @@ BO/Abl. 3/2014
 BO/Abl. 3/2014
 BO/Abl. 52/2011
 BO/Abl. 52/2011
+RO/AGS 2018-066
 BO/Abl. 52/2017
 BO/Abl. 52/2017
 BO/Abl. 52/2017

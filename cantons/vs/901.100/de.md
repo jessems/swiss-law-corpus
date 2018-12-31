@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "901.100"
 title: "Verordnung zum Gesetz über die Regionalpolitik"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/99320/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/99321/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19428"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 zum Gesetz über die Regionalpolitik
-vom 09.12.2009 (Stand 01.01.2018)
+vom 09.12.2009 (Stand 01.01.2019)
 
 Der Staatsrat des Kantons Wallis
 eingesehen die Artikel 15, 31 und 38 der Kantonsverfassung;
@@ -327,9 +327,7 @@ Problemstellungen des Berggebiets und des ländlichen Raums gemäss Artikel 3 de
 1
 
 A fonds perdu-Hilfen für die Wohnbauhilfe können ausschliesslich natürlichen Personen gewährt werden. Diese werden mittels einer einmaligen
-Zahlung vorgenommen und betragen maximal zehn Prozent der Investitionssumme, höchstens aber 50'000 Franken pro Dossier. Wird dasselbe
-Projekt von anderen öffentlichen Stellen unterstützt, so werden diese Hilfen
-angemessen berücksichtigt.
+Zahlung vorgenommen und betragen maximal zehn Prozent der Investitionssumme, höchstens aber 50'000 Franken pro Dossier. *
 2
 
 Darlehen zu günstigen Zinssätzen oder ohne Verzinsung mit einer maximalen Laufzeit von 20 Jahren können ausschliesslich an juristische Personen ausgerichtet werden. Die Voraussetzungen und Bedingungen um in
@@ -441,6 +439,7 @@ Beschluss
 20.12.2017
 20.12.2017
 20.12.2017
+07.11.2018
 
 10
 
@@ -460,6 +459,7 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2019
 
 Element
 Erlass
@@ -477,6 +477,7 @@ Art. A1-1 Abs. 1, f)
 Art. A1-1 Abs. 1, g)
 Art. A1-1 Abs. 1, i)
 Art. A1-1 Abs. 1, j)
+Art. 15 Abs. 2
 
 Änderung
 Erstfassung
@@ -485,6 +486,7 @@ aufgehoben
 eingefügt
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -511,6 +513,7 @@ BO/Abl. 52/2017
 BO/Abl. 52/2017
 BO/Abl. 52/2017
 BO/Abl. 52/2017
+RO/AGS 2018-066
 
 901.100
 
@@ -522,6 +525,7 @@ Art. 3 Abs. 5
 Art. 3 Abs. 6
 Art. 14 Abs. 1
 Art. 14 Abs. 3
+Art. 15 Abs. 2
 Art. A1-1 Abs. 1
 Art. A1-1 Abs. 1, a)
 Art. A1-1 Abs. 1, b)
@@ -539,6 +543,7 @@ Beschluss
 18.12.2013
 21.12.2011
 21.12.2011
+07.11.2018
 20.12.2017
 20.12.2017
 20.12.2017
@@ -556,6 +561,7 @@ Inkrafttreten
 01.01.2014
 01.01.2012
 01.01.2012
+01.01.2019
 01.01.2018
 01.01.2018
 01.01.2018
@@ -582,6 +588,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 Quelle Publikation
 BO/Abl. 51/2009
@@ -590,6 +597,7 @@ BO/Abl. 3/2014
 BO/Abl. 3/2014
 BO/Abl. 52/2011
 BO/Abl. 52/2011
+RO/AGS 2018-066
 BO/Abl. 52/2017
 BO/Abl. 52/2017
 BO/Abl. 52/2017
