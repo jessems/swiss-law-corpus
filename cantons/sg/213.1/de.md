@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.1"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.1/versions/2411/show_as_json"
+version: "2019-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.1/versions/2467/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16116"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Volksschulgesetz
 
 (VSG)
 
-vom 13.01.1983 (Stand 01.08.2018)
+vom 13.01.1983 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -150,7 +150,7 @@ als Gesetz:[^3]
 
 ###### Art. 16 Religionsunterricht
 
-<sup>1</sup> Der Religionsunterricht ist Sache der kirchlichen Behörden.
+<sup>1</sup> Der Religionsunterricht ist Sache der Behörden der als öffentlich-rechtliche Körperschaft anerkannten Religionsgemeinschaften.\*
 
 <sup>2</sup> Die Schulgemeinde stellt die Räumlichkeiten für die Erteilung des Religionsunterrichts unentgeltlich zur Verfügung und nimmt die im Lehrplan vorgesehenen Lektionen in den Stundenplan auf.
 
@@ -1283,6 +1283,7 @@ nGS 18–9
 | Art. 13 | geändert | 43–85 | 31.07.2007 | *keine Angabe* |
 | Art. 14 | geändert | 30–71 | 22.06.1995 | *keine Angabe* |
 | Art. 15, Abs. 1 | geändert | 30–71 | 22.06.1995 | *keine Angabe* |
+| Art. 16, Abs. 1 | geändert | 2018-062 | 14.08.2018 | 01.01.2019 |
 | Art. 17 | geändert | 47–86 | 07.08.2012 | *keine Angabe* |
 | Art. 17<sup>bis</sup> | eingefügt | 30–71 | 22.06.1995 | *keine Angabe* |
 | Art. 18 | geändert | 47–86 | 07.08.2012 | *keine Angabe* |
@@ -1845,6 +1846,7 @@ nGS 18–9
 | 30.01.2018 | 01.08.2018 | Art. 96<sup>bis</sup>, Abs. 1, c) | eingefügt | 2018-044 |
 | 30.01.2018 | 01.08.2018 | Art. 97, Abs. 1 | geändert | 2018-044 |
 | 30.01.2018 | 01.08.2018 | Art. 131, Abs. 1 | geändert | 2018-044 |
+| 14.08.2018 | 01.01.2019 | Art. 16, Abs. 1 | geändert | 2018-062 |
 
 [^1]: ABl 1981, 1073.
 [^2]: Aufgehoben; siehe nunmehr Art. 2 Bst. m sowie Art. 3 Bst. a und b KV, sGS 111.1.
