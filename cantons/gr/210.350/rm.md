@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.350"
 title: "Notariatsverordnung"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/49161/rm"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/49164/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9278"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 210.350
 
 Ordinaziun davart il notariat * (ONot)
-dals 26-04-2005 (versiun dals 01-01-2016)
+dals 26-04-2005 (versiun dals 01-01-2019)
 
 sa basond sin l'art. 50 da la lescha davart il notariat1)
 relaschada da la regenza ils 26 d'avrigl 2005
@@ -331,11 +331,10 @@ Taxas per inspecziuns
 La cumissiun da notariat metta a quint a las notaras ed als notars las inspecziuns
 tenor la lavur.
 2
-La lavur da la persuna che fa l'inspecziun vegn messa a quint cun 150 francs per
-ura.
+Las lavurs d'inspecziun ston vegnir indemnisadas tenor il temp impundì per ina
+tariffa da 200 francs per ura. *
 3
-Vitiers vegnan eventualas expensas en daner blut sco er las spesas da la persuna
-che fa l'inspecziun.
+…*
 
 1)
 
@@ -357,11 +356,14 @@ Art. 22
 Indemnisaziun e spesas
 1
 Las commembras ed ils commembers da la cumissiun da notariat survegnan ina
-schurnada da 300 francs. Sche lur lavur inclusiv il temp da viadi dura main che
-quatter uras, vegn pajada mo la mesa schurnada.
+schurnada da 500 francs. Sche lur lavur inclusiv il temp da viadi dura main che
+quatter uras, vegn pajada mo la mesa schurnada. *
 2
 La regenza po pajar a la presidenta u al president da la cumissiun da notariat in
 supplement presidial tenor sia lavur.
+2bis
+L'activitad da l'inspectura u da l'inspectur da notariat vegn indemnisada cun ina
+tariffa da 150 francs per ura. *
 3
 Dal rest valan las disposiziuns da l'ordinaziun davart las collavuraturas ed ils
 collavuraturs en uffizi accessoric dal chantun Grischun 2) confurm al senn. *
@@ -411,6 +413,10 @@ Conclus
 01-12-2015
 01-12-2015
 01-12-2015
+06-11-2018
+06-11-2018
+06-11-2018
+06-11-2018
 
 8
 
@@ -431,6 +437,10 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
 
 Element
 relasch
@@ -449,6 +459,10 @@ Art. 8 al. 3
 Art. 16
 Art. 16 al. 1
 Art. 22 al. 3
+Art. 21 al. 2
+Art. 21 al. 3
+Art. 22 al. 1
+Art. 22 al. 2bis
 
 Modificaziun
 emprima versiun
@@ -467,6 +481,10 @@ midada
 midada dal titel
 midada
 midada
+midada
+aboliziun
+midada
+integraziun
 
 Publicaziun en la CUL
 2015-044
@@ -483,6 +501,10 @@ Publicaziun en la CUL
 2015-044
 2015-044
 2015-044
+2018-017
+2018-017
+2018-017
+2018-017
 
 210.350
 
@@ -502,7 +524,11 @@ Art. 8 al. 2
 Art. 8 al. 3
 Art. 16
 Art. 16 al. 1
+Art. 21 al. 2
+Art. 21 al. 3
 Art. 21a
+Art. 22 al. 1
+Art. 22 al. 2bis
 Art. 22 al. 3
 
 Conclus
@@ -520,7 +546,11 @@ Conclus
 01-12-2015
 01-12-2015
 01-12-2015
+06-11-2018
+06-11-2018
 12-12-2006
+06-11-2018
+06-11-2018
 01-12-2015
 
 Entrada en vigur
@@ -538,7 +568,11 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-01-2019
+01-01-2019
 01-01-2007
+01-01-2019
+01-01-2019
 01-01-2016
 
 Modificaziun
@@ -555,6 +589,10 @@ midada
 midada
 midada
 midada dal titel
+midada
+midada
+aboliziun
+integraziun
 midada
 integraziun
 midada
@@ -573,6 +611,10 @@ Publicaziun en la CUL
 2015-044
 2015-044
 2015-044
+2018-017
+2018-017
+2018-017
+2018-017
 2015-044
 
 9
