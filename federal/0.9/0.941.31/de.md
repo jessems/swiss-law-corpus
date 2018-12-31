@@ -4,817 +4,426 @@ sr: "0.941.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/1013_1014_1013"
 title: "Übereinkommen vom 15. November 1972 betreffend die Prüfung und Bezeichnung von Edelmetallwaren (mit Anhängen)"
 lang: "de"
-version: "2011-08-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1013_1014_1013/20110803/de/pdf-a/fedlex-data-admin-ch-eli-cc-1975-1013_1014_1013-20110803-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1013_1014_1013/20190101/de/xml/fedlex-data-admin-ch-eli-cc-1975-1013_1014_1013-20190101-de-xml-1.xml"
+format: "akn"
 ---
 
-Übersetzung1
-
 0.941.31
 
-Übereinkommen
-betreffend die Prüfung und Bezeichnung von
-Edelmetallgegenständen
+AS **1975** 1013; BBl **1973** I 1451
+
+Übersetzung
+
+Übereinkommen <br>betreffend die Prüfung und Bezeichnung von <br>Edelmetallwaren[^1]
+
 Abgeschlossen in Wien am 15. November 1972
-Von der Bundesversammlung genehmigt am 29. November 19732
+
+Von der Bundesversammlung genehmigt am 29. November 1973[^2]
+
 Schweizerische Ratifikationsurkunde hinterlegt am 1. April 1974
+
 In Kraft getreten für die Schweiz am 27. Juni 1975
-In Kraft getreten für die Schweiz am 27. Februar 20103
 
-(Stand am 3. August 2011)
+Revidiert in Genf am 9. Januar 2001
 
-Präambel
-Die Republik Österreich, die Republik Finnland, das Königreich Norwegen,
-die Portugiesische Republik, das Königreich Schweden,
-die Schweizerische Eidgenossenschaft und
-das Vereinigte Königreich von Grossbritannien und Nordirland,
-in dem Wunsche, den internationalen Handel mit Edelmetallgegenständen unter
-gleichzeitiger Aufrechterhaltung des durch die besondere Natur dieser Gegenstände
-gerechtfertigten Konsumentenschutzes zu erleichtern,
-in Anbetracht, dass die internationale Harmonisierung von Normen, technischen
-Vorschriften und Richtlinien betreffend die Methoden und Verfahren für die Kontrolle und Bezeichnung von Edelmetallgegenständen ein wertvoller Beitrag zum
-freien Warenverkehr dieser Produkte ist,
-in Anbetracht, dass diese Harmonisierung durch die gegenseitige Anerkennung von
-Prüfungen und Bezeichnungen ergänzt werden sollte und in dem Wunsche deshalb
-die Zusammenarbeit zwischen den betroffenen Behörden und deren Edelmetallkontrollämtern zu fördern und aufrechtzuerhalten,
-unter Berücksichtigung der Tatsache, dass die Vertragsstaaten des Übereinkommens
-keine obligatorische Punzierung verlangen und dass die Bezeichnung von Edelmetallgegenständen mit den Zeichen des Übereinkommens auf freiwilliger Basis
-durchgeführt wird,
+In Kraft getreten für die Schweiz am 27. Februar 2010[^3]
+
+(Stand am 1. Januar 2019)
+
+*Präambel*
+
+Die Republik Österreich, die Republik Finnland, das Königreich Norwegen, <br>die Portugiesische Republik, das Königreich Schweden, <br>die Schweizerische Eidgenossenschaft und <br>das Vereinigte Königreich von Grossbritannien und Nordirland,
+
+in dem Wunsche, den internationalen Handel mit Edelmetallwaren unter gleichzeitiger Aufrechterhaltung des durch die besondere Natur dieser Gegenstände gerechtfertigten Konsumentenschutzes zu erleichtern,
+
+in Anbetracht, dass die internationale Harmonisierung von Normen, technischen Vorschriften und Richtlinien betreffend die Methoden und Verfahren für die Kontrolle und Bezeichnung von Edelmetallwaren ein wertvoller Beitrag zum freien Warenverkehr dieser Produkte ist,
+
+in Anbetracht, dass diese Harmonisierung durch die gegenseitige Anerkennung von Prüfungen und Bezeichnungen ergänzt werden sollte und in dem Wunsche deshalb die Zusammenarbeit zwischen den betroffenen Behörden und deren Edelmetallkontrollämtern zu fördern und aufrechtzuerhalten,
+
+unter Berücksichtigung der Tatsache, dass die Vertragsstaaten des Übereinkommens keine obligatorische Punzierung verlangen und dass die Bezeichnung von Edelmetallwaren mit den Zeichen des Übereinkommens auf freiwilliger Basis durchgeführt wird,
+
 haben folgendes vereinbart:
 
-AS 1975 1013; BBl 1973 I 1451
-1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-2
-AS 1975 1012
-3
-AS 2010 5123
+# I Geltungsbereich und Durchführung
 
-1
+###### Art. 1
 
-0.941.31
+<sup>1.</sup> Gegenstände, die durch ein ermächtigtes Organ gemäss den Bestimmungen des vorliegenden Übereinkommens geprüft und bezeichnet sind, unterliegen keiner weiteren obligatorischen Prüfung oder Bezeichnung in einem einführenden Vertragsstaat. Dies hindert keinen einführenden Vertragsstaat daran, Kontrollproben gemäss Artikel 6 durchzuführen.
 
-Geld. Mass und Gewicht. Edelmetalle
+<sup>2.</sup> Keine Bestimmung dieses Übereinkommens verpflichtet einen Vertragsstaat, die Einfuhr oder den Verkauf von Edelmetallwaren zu gestatten, die nicht in seiner nationalen Gesetzgebung festgelegt sind oder die nicht den nationalen Feingehaltsangaben entsprechen.
 
-I Geltungsbereich und Durchführung
-Art. 1
-1. Gegenstände, die durch ein ermächtigtes Organ gemäss den Bestimmungen des
-vorliegenden Übereinkommens geprüft und bezeichnet sind, unterliegen keiner
-weiteren obligatorischen Prüfung oder Bezeichnung in einem einführenden Vertragsstaat. Dies hindert keinen einführenden Vertragsstaat daran, Kontrollproben
-gemäss Artikel 6 durchzuführen.
-2. Keine Bestimmung dieses Übereinkommens verpflichtet einen Vertragsstaat, die
-Einfuhr oder den Verkauf von Edelmetallgegenständen zu gestatten, die nicht in
-seiner nationalen Gesetzgebung festgelegt sind oder die nicht den nationalen Feingehaltsangaben entsprechen.
-Art. 2
-Im Sinne dieses Übereinkommens bedeutet der Begriff «Edelmetallgegenstände»
-Gegenstände aus Platin, Gold, Palladium, Silber oder deren Legierungen gemäss der
-Begriffsbestimmung in Anhang I.
-Art. 3
-1. Um in den Genuss der Begünstigungen des Artikels 1 zu gelangen, müssen
-Edelmetallgegenstände:
-a)
+###### Art. 2
 
-einem nach Artikel 5 bestellten ermächtigten Edelmetallkontrollamt vorgelegt werden;
+Im Sinne dieses Übereinkommens bedeutet der Begriff «Edelmetallwaren» Gegenstände aus Platin, Gold, Palladium, Silber oder deren Legierungen gemäss der Begriffsbestimmung in Anhang I.
 
-b)
+###### Art. 3
 
-die technischen Erfordernisse dieses Übereinkommens, wie in Anhang I festgelegt, erfüllen;
+<sup>1.</sup>
 
-c)
+Um in den Genuss der Begünstigungen des Artikels 1 zu gelangen, müssen Edelmetallwaren:
 
-gemäss den Vorschriften und Verfahren, wie in Anhang II festgelegt, geprüft
-werden;
+- a) einem nach Artikel 5 bestellten ermächtigten Edelmetallkontrollamt vorgelegt werden;
+- b) die technischen Erfordernisse dieses Übereinkommens, wie in Anhang I festgelegt, erfüllen;
+- c) gemäss den Vorschriften und Verfahren, wie in Anhang II festgelegt, geprüft werden;
+- d) mit den in Anhang II vorgeschriebenen Zeichen versehen werden.
 
-d)
+<sup>2.</sup> Die Begünstigungen des Artikels 1 sind nicht auf Edelmetallwaren anzuwenden, bei denen nach ihrer gemäss Anhang II erfolgten Bezeichnung eines dieser Zeichen geändert oder entfernt worden ist.
 
-mit den in Anhang II vorgeschriebenen Zeichen versehen werden.
+###### Art. 4
 
-2. Die Begünstigungen des Artikels 1 sind nicht auf Edelmetallgegenstände anzuwenden, bei denen nach ihrer gemäss Anhang II erfolgten Bezeichnung eines dieser
-Zeichen geändert oder entfernt worden ist.
-Art. 4
-Die Vertragsstaaten sind nicht verpflichtet, die Bestimmungen des Artikels 1 Absatz 1 auf Edelmetallgegenstände anzuwenden, die nach ihrer Vorlage bei einem
-ermächtigten Punzierungsamt und ihrer nach Artikel 3 erfolgten Prüfung und Bezeichnung durch Hinzufügen oder auf andere Weise verändert worden sind.
+Die Vertragsstaaten sind nicht verpflichtet, die Bestimmungen des Artikels 1 Absatz 1 auf Edelmetallwaren anzuwenden, die nach ihrer Vorlage bei einem ermächtigten Punzierungsamt und ihrer nach Artikel 3 erfolgten Prüfung und Bezeichnung durch Hinzufügen oder auf andere Weise verändert worden sind.
 
-2
+# II Prüfung und Strafbestimmungen
 
-Prüfung und Bezeichnung von Edelmetallgegenständen.
+###### Art. 5
 
-0.941.31
+<sup>1.</sup> Jeder Vertragsstaat bestellt eines oder mehrere ermächtigte Edelmetallkontrollämter für die Prüfung und Bezeichnung von Edelmetallwaren, wie sie in Anhang II vorgesehen sind.
 
-II Prüfung und Strafbestimmungen
-Art. 5
-1. Jeder Vertragsstaat bestellt eines oder mehrere ermächtigte Edelmetallkontrollämter für die Prüfung und Bezeichnung von Edelmetallgegenständen, wie sie in
-Anhang II vorgesehen sind.
-2. Die ermächtigten Edelmetallkontrollämter müssen folgende Voraussetzungen
-erfüllen:
-–
+<sup>2.</sup>
 
-Verfügbarkeit des Mitarbeiterstabes und der nötigen Mittel und Einrichtungen;
+Die ermächtigten Edelmetallkontrollämter müssen folgende Voraussetzungen erfüllen:
 
-–
+- – Verfügbarkeit des Mitarbeiterstabes und der nötigen Mittel und Einrichtungen;
+- – Fachkompetenz und berufliche Integrität der Mitarbeiter;
+- – bei der Durchführung der Erfordernisse des Übereinkommens müssen die Geschäftsleitung und der technische Mitarbeiterstab des ermächtigten Edelmetallkontrollamtes von allen Kreisen, Gruppierungen oder Personen mit direktem oder indirektem Interesse an dem betreffenden Bereich unabhängig sein;
+- – der Mitarbeiterstab ist an die berufliche Geheimhaltungspflicht gebunden.
 
-Fachkompetenz und berufliche Integrität der Mitarbeiter;
+<sup>3.</sup> Jeder Vertragsstaat notifiziert der Regierung des Depositarstaates die Bestellung solcher Edelmetallkontrollämter und ihre Amtszeichen sowie jeden Entzug der einem Punzierungsamt früher erteilten Ermächtigung. Der Depositarstaat notifiziert dies unverzüglich allen anderen Vertragsstaaten.
 
-–
+###### Art. 6
 
-bei der Durchführung der Erfordernisse des Übereinkommens müssen die
-Geschäftsleitung und der technische Mitarbeiterstab des ermächtigten Edelmetallkontrollamtes von allen Kreisen, Gruppierungen oder Personen mit direktem oder indirektem Interesse an dem betreffenden Bereich unabhängig
-sein;
+Die Bestimmungen dieses Übereinkommens hindern keinen Vertragsstaat daran, Kontrollproben von Edelmetallwaren durchzuführen, die die in diesem Übereinkommen vorgesehenen Zeichen tragen. Solche Proben dürfen nicht in der Weise durchgeführt werden, dass die Einfuhr oder der Verkauf der gemäss den Bestimmungen dieses Übereinkommens bezeichneten Edelmetallwaren ungebührlich behindert werden.
 
-–
+###### Art. 7
 
-der Mitarbeiterstab ist an die berufliche Geheimhaltungspflicht gebunden.
+Die Vertragsstaaten ermächtigen hiermit den Depositarstaat, die in Anhang II beschriebene, Gemeinsame Punze gemäss der Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums[^4] bei der Weltorganisation für geistiges Eigentum (WIPO) als innerstaatliche Punze (Feingehaltspunze) jedes Vertragsstaates eintragen zu lassen. Der Depositarstaat hat ebenso zu verfahren, wenn dieses Übereinkommen in einem Vertragsstaat zu einem späteren Zeitpunkt in Kraft tritt oder wenn ein Staat diesem Übereinkommen beitritt.
 
-3. Jeder Vertragsstaat notifiziert der Regierung des Depositarstaates die Bestellung
-solcher Edelmetallkontrollämter und ihre Amtszeichen sowie jeden Entzug der
-einem Punzierungsamt früher erteilten Ermächtigung. Der Depositarstaat notifiziert
-dies unverzüglich allen anderen Vertragsstaaten.
-Art. 6
-Die Bestimmungen dieses Übereinkommens hindern keinen Vertragsstaat daran,
-Kontrollproben von Edelmetallgegenständen durchzuführen, die die in diesem
-Übereinkommen vorgesehenen Zeichen tragen. Solche Proben dürfen nicht in der
-Weise durchgeführt werden, dass die Einfuhr oder der Verkauf der gemäss den
-Bestimmungen dieses Übereinkommens bezeichneten Edelmetallgegenstände ungebührlich behindert werden.
-Art. 7
-Die Vertragsstaaten ermächtigen hiermit den Depositarstaat, die in Anhang II beschriebene, Gemeinsame Punze gemäss der Pariser Verbandsübereinkunft zum
-Schutz des gewerblichen Eigentums4 bei der Weltorganisation für geistiges Eigentum (WIPO) als innerstaatliche Punze (Feingehaltspunze) jedes Vertragsstaates
-eintragen zu lassen. Der Depositarstaat hat ebenso zu verfahren, wenn dieses Übereinkommen in einem Vertragsstaat zu einem späteren Zeitpunkt in Kraft tritt oder
-wenn ein Staat diesem Übereinkommen beitritt.
+###### Art. 8
 
-4
+<sup>1.</sup> Jeder Vertragsstaat muss gesetzliche Bestimmungen haben und beibehalten, die jede Fälschung, unbefugte Veränderung oder jeden Missbrauch der Gemeinsamen Punze oder der gemäss Artikel 5 Absatz 3 notifizierten Amtszeichen der ermächtigten Edelmetallkontrollämter sowie jede unbefugte Veränderung an dem Gegenstand oder Veränderung oder Entfernung der Feingehaltszahl oder der Verantwortlichkeitsmarke nach Anbringung der Gemeinsamen Punze bei Strafe verbieten.
 
-SR 0.232.04
+<sup>2.</sup> Jeder Vertragsstaat verpflichtet sich, im Rahmen dieser gesetzlichen Bestimmungen ein Verfahren einzuleiten, wenn ausreichende Beweise einer Fälschung oder eines Missbrauches der Gemeinsamen Punze oder der Amtszeichen der ermächtigten Edelmetallkontrollämter oder einer unbefugten Veränderung an dem Gegenstand oder einer Veränderung oder Entfernung der Feingehaltszahl oder der Verantwortlichkeitsmarke nach Anbringung der Gemeinsamen Punze vorliegen oder ihm von einem anderen Vertragsstaat zur Kenntnis gebracht werden oder andere geeignete Massnahmen zu treffen, wenn dies zweckdienlich erscheint.
 
-3
+###### Art. 9
 
-0.941.31
+<sup>1.</sup> Hat ein einführender Vertragsstaat oder eines seiner ermächtigten Edelmetallkontrollämter Grund zur Annahme, dass ein Edelmetallkontrollamt eines ausführenden Vertragsstaates die Gemeinsame Punze ohne Einhaltung der diesbezüglichen Bestimmungen dieses Übereinkommens angebracht hat, so ist mit dem Edelmetallkontrollamt, von dem die Gegenstände bezeichnet worden sein sollen, unverzüglich Verbindung aufzunehmen und dieses hat sofort jegliche angemessene Unterstützung für die Untersuchung des Falles zu leisten. Kommt eine zufriedenstellende Einigung nicht zustande, kann jede der Parteien den Fall dem Ständigen Ausschuss durch Mitteilung an dessen Vorsitzenden vorlegen. In einem solchen Fall beruft der Vorsitzende eine Sitzung des Ständigen Ausschusses ein.
 
-Geld. Mass und Gewicht. Edelmetalle
+<sup>2.</sup> Ist eine Angelegenheit gemäss Absatz 1 dem Ständigen Ausschuss vorgelegt worden, kann er den Parteien empfehlen, geeignete Massnahmen zu treffen, nachdem er ihnen Gelegenheit zum Gehör gegeben hat.
 
-Art. 8
-1. Jeder Vertragsstaat muss gesetzliche Bestimmungen haben und beibehalten, die
-jede Fälschung, unbefugte Veränderung oder jeden Missbrauch der Gemeinsamen
-Punze oder der gemäss Artikel 5 Absatz 3 notifizierten Amtszeichen der ermächtigten Edelmetallkontrollämter sowie jede unbefugte Veränderung an dem Gegenstand
-oder Veränderung oder Entfernung der Feingehaltszahl oder der Verantwortlichkeitsmarke nach Anbringung der Gemeinsamen Punze bei Strafe verbieten.
-2. Jeder Vertragsstaat verpflichtet sich, im Rahmen dieser gesetzlichen Bestimmungen ein Verfahren einzuleiten, wenn ausreichende Beweise einer Fälschung oder
-eines Missbrauches der Gemeinsamen Punze oder der Amtszeichen der ermächtigten
-Edelmetallkontrollämter oder einer unbefugten Veränderung an dem Gegenstand
-oder einer Veränderung oder Entfernung der Feingehaltszahl oder der Verantwortlichkeitsmarke nach Anbringung der Gemeinsamen Punze vorliegen oder ihm von
-einem anderen Vertragsstaat zur Kenntnis gebracht werden oder andere geeignete
-Massnahmen zu treffen, wenn dies zweckdienlich erscheint.
-Art. 9
-1. Hat ein einführender Vertragsstaat oder eines seiner ermächtigten Edelmetallkontrollämter Grund zur Annahme, dass ein Edelmetallkontrollamt eines ausführenden Vertragsstaates die Gemeinsame Punze ohne Einhaltung der diesbezüglichen
-Bestimmungen dieses Übereinkommens angebracht hat, so ist mit dem Edelmetallkontrollamt, von dem die Gegenstände bezeichnet worden sein sollen, unverzüglich
-Verbindung aufzunehmen und dieses hat sofort jegliche angemessene Unterstützung
-für die Untersuchung des Falles zu leisten. Kommt eine zufriedenstellende Einigung
-nicht zustande, kann jede der Parteien den Fall dem Ständigen Ausschuss durch
-Mitteilung an dessen Vorsitzenden vorlegen. In einem solchen Fall beruft der Vorsitzende eine Sitzung des Ständigen Ausschusses ein.
-2. Ist eine Angelegenheit gemäss Absatz 1 dem Ständigen Ausschuss vorgelegt
-worden, kann er den Parteien empfehlen, geeignete Massnahmen zu treffen, nachdem er ihnen Gelegenheit zum Gehör gegeben hat.
-3. Wird einer in Absatz 2 erwähnten Empfehlung innerhalb einer angemessenen
-Zeit nicht nachgekommen oder hat der Ständige Ausschuss die Abgabe einer Empfehlung unterlassen, so kann der einführende Vertragsstaat in der Folge die von ihm
-als notwendig erachtete zusätzliche Überwachung der von dem betreffenden Edelmetallkontrollamt bezeichneten Edelmetallgegenstände, die in sein Hoheitsgebiet
-verbracht werden, vornehmen und ist auch berechtigt, die Annahme solcher Gegenstände vorübergehend zu verweigern. Derartige Massnahmen sind allen Vertragsstaaten unverzüglich zu notifizieren und von Zeit zu Zeit vom Ständigen Ausschuss zu überprüfen.
-4. Liegen Beweise eines wiederholten und schwerwiegenden Missbrauches der
-Gemeinsamen Punze vor, so kann der einführende Vertragsstaat die Annahme von
-Gegenständen, die das Amtszeichen des betreffenden Edelmetallkontrollamtes
-tragen, vorübergehend ablehnen, gleichgültig, ob sie gemäss diesem Übereinkommen geprüft und bezeichnet sind oder nicht. In einem solchen Falle hat der einführende Vertragsstaat dies unverzüglich allen anderen Vertragsstaaten zu notifizieren,
-4
+<sup>3.</sup> Wird einer in Absatz 2 erwähnten Empfehlung innerhalb einer angemessenen Zeit nicht nachgekommen oder hat der Ständige Ausschuss die Abgabe einer Empfehlung unterlassen, so kann der einführende Vertragsstaat in der Folge die von ihm als notwendig erachtete zusätzliche Überwachung der von dem betreffenden Edelmetallkontrollamt bezeichneten Edelmetallwaren, die in sein Hoheitsgebiet verbracht werden, vornehmen und ist auch berechtigt, die Annahme solcher Gegenstände vorübergehend zu verweigern. Derartige Massnahmen sind allen Vertragsstaaten unverzüglich zu notifizieren und von Zeit zu Zeit vom Ständigen Ausschuss zu überprüfen.
 
-Prüfung und Bezeichnung von Edelmetallgegenständen.
+<sup>4.</sup> Liegen Beweise eines wiederholten und schwerwiegenden Missbrauches der Gemeinsamen Punze vor, so kann der einführende Vertragsstaat die Annahme von Gegenständen, die das Amtszeichen des betreffenden Edelmetallkontrollamtes tragen, vorübergehend ablehnen, gleichgültig, ob sie gemäss diesem Übereinkommen geprüft und bezeichnet sind oder nicht. In einem solchen Falle hat der einführende Vertragsstaat dies unverzüglich allen anderen Vertragsstaaten zu notifizieren, und der Ständige Ausschuss hat innerhalb eines Monats zur Beratung der Angelegenheit zusammenzutreten.
 
-0.941.31
+# III Ständiger Ausschuss und Änderungen
 
-und der Ständige Ausschuss hat innerhalb eines Monats zur Beratung der Angelegenheit zusammenzutreten.
+###### Art. 10
 
-III Ständiger Ausschuss und Änderungen
-Art. 10
-1. Hiermit wird ein Ständiger Ausschuss eingesetzt, in dem jeder Vertragsstaat
-vertreten ist. Jeder Vertragsstaat hat eine Stimme.
-2. Die Aufgaben des Ständigen Ausschusses sind:
-–
+<sup>1.</sup> Hiermit wird ein Ständiger Ausschuss eingesetzt, in dem jeder Vertragsstaat vertreten ist. Jeder Vertragsstaat hat eine Stimme.
 
-Beobachtung und Überprüfung der Durchführung dieses Übereinkommens;
+<sup>2.</sup>
 
-–
+Die Aufgaben des Ständigen Ausschusses sind:
 
-Überprüfung und wo notwendig, Unterbreitung von Änderungsvorschlägen
-für die Anhänge des Übereinkommens;
+- – Beobachtung und Überprüfung der Durchführung dieses Übereinkommens;
+- – Überprüfung und wo notwendig, Unterbreitung von Änderungsvorschlägen für die Anhänge des Übereinkommens;
+- – Vornahme von Entscheidungen über technische Angelegenheiten, wie sie in den Anhängen vorgesehen sind;
+- – Förderung und Aufrechterhaltung der technischen und verwaltungsmässigen Zusammenarbeit zwischen den Vertragsstaaten in den von diesem Übereinkommen geregelten Angelegenheiten;
+- – Beratung von Massnahmen zur Sicherung einer einheitlichen Auslegung und Anwendung der Bestimmungen dieses Übereinkommens;
+- – Förderung eines angemessenen Schutzes der Zeichen gegen Fälschung und Missbrauch;
+- – Abgabe von Empfehlungen im Falle jeder ihm nach den Bestimmungen des Artikels 9 Absatz 2 vorgelegten Angelegenheit oder zur Schlichtung jeder sich aus der Durchführung dieses Übereinkommens ergebenden Meinungsverschiedenheit, die dem Ständigen Ausschuss vorgelegt wird;
+- – Prüfung, ob die Einrichtungen eines Staates, der an einem Beitritt zu diesem Übereinkommen interessiert ist, den Erfordernissen des Übereinkommens und seiner Anhänge entsprechen, mit einem diesbezüglichen Bericht zur Begutachtung durch die Vertragsstaaten.
 
-–
+<sup>3.</sup> Der Ständige Ausschuss hat die Geschäftsordnung für seine Sitzungen einschliesslich der Vorschriften für deren Einberufung zu beschliessen. Dieser Ausschuss tritt mindestens einmal jährlich zusammen.
 
-Vornahme von Entscheidungen über technische Angelegenheiten, wie sie in
-den Anhängen vorgesehen sind;
+<sup>4.</sup> In Übereinstimmung mit obenstehendem Absatz 2 fasst der Ständige Ausschuss Beschlüsse zur Ausarbeitung oder Ergänzung der Anhänge dieses Übereinkommens mit Einstimmigkeit.
 
-–
+<sup>5.</sup> Der Ständige Ausschuss kann Empfehlungen zu jeder Frage hinsichtlich der Durchführung dieses Übereinkommens abgeben sowie Vorschläge für die Änderung dieses Übereinkommens unterbreiten. Solche Empfehlungen oder Vorschläge sind dem Depositarstaat zu übermitteln, der sie allen Vertragsstaaten zu notifizieren hat.
 
-Förderung und Aufrechterhaltung der technischen und verwaltungsmässigen
-Zusammenarbeit zwischen den Vertragsstaaten in den von diesem Übereinkommen geregelten Angelegenheiten;
+###### Art. 11
 
-–
+**Änderungen des Übereinkommens**
 
-Beratung von Massnahmen zur Sicherung einer einheitlichen Auslegung und
-Anwendung der Bestimmungen dieses Übereinkommens;
+<sup>1.</sup> Erhält der Depositarstaat vom Ständigen Ausschuss einen Vorschlag zur Änderung der Artikel des Übereinkommens oder von einem Vertragsstaat einen Vorschlag zur Änderung des Übereinkommens, dann hat sie diese Vorschläge allen Vertragsstaaten zur Annahme vorzulegen.
 
-–
+<sup>2.</sup> Verlangt ein Vertragsstaat innerhalb von drei Monaten ab dem Tage der Vorlage eines Änderungsvorschlages gemäss Absatz 1 die Aufnahme von Verhandlungen über diesen Vorschlag, so hat der Depositarstaat Vorkehrungen für die Durchführung solcher Verhandlungen zu treffen.
 
-Förderung eines angemessenen Schutzes der Zeichen gegen Fälschung und
-Missbrauch;
+<sup>3.</sup> Eine Änderung dieses Übereinkommens tritt unter der Voraussetzung, dass sie von allen Vertragsstaaten angenommen wird, einen Monat nach Hinterlegung der letzten Annahmeurkunde in Kraft, sofern in der Änderung nicht ein anderer Zeitpunkt vorgesehen ist. Die Annahmeurkunden sind beim Depositarstaat zu hinterlegen, der allen Vertragsstaaten eine entsprechende Notifikation zu übermitteln hat.
 
-–
+**Änderungen der Anhänge**
 
-Abgabe von Empfehlungen im Falle jeder ihm nach den Bestimmungen des
-Artikels 9 Absatz 2 vorgelegten Angelegenheit oder zur Schlichtung jeder
-sich aus der Durchführung dieses Übereinkommens ergebenden Meinungsverschiedenheit, die dem Ständigen Ausschuss vorgelegt wird;
+<sup>4.</sup> Falls der Ständige Ausschuss einen Beschluss zur Änderung der Anhänge des Übereinkommens fasst, hat der Depositarstaat dies allen Vertragsstaaten zu notifizieren.
 
-–
+<sup>5.</sup> Die Änderung der Anhänge tritt sechs Monate nach dem Datum der Notifizierung durch die Regierung des Depositarstaates in Kraft, sofern nicht ein Einwand von der Regierung eines Vertragsstaates eingegangen ist oder nicht ein späterer Zeitpunkt für das Inkrafttreten in der Änderung vorgesehen ist.
 
-Prüfung, ob die Einrichtungen eines Staates, der an einem Beitritt zu diesem
-Übereinkommen interessiert ist, den Erfordernissen des Übereinkommens
-und seiner Anhänge entsprechen, mit einem diesbezüglichen Bericht zur Begutachtung durch die Vertragsstaaten.
+# IV Schlussbestimmungen
 
-3. Der Ständige Ausschuss hat die Geschäftsordnung für seine Sitzungen einschliesslich der Vorschriften für deren Einberufung zu beschliessen. Dieser Ausschuss tritt mindestens einmal jährlich zusammen.
-4. In Übereinstimmung mit obenstehendem Absatz 2 fasst der Ständige Ausschuss
-Beschlüsse zur Ausarbeitung oder Ergänzung der Anhänge dieses Übereinkommens
-mit Einstimmigkeit.
-5. Der Ständige Ausschuss kann Empfehlungen zu jeder Frage hinsichtlich der
-Durchführung dieses Übereinkommens abgeben sowie Vorschläge für die Änderung
-dieses Übereinkommens unterbreiten. Solche Empfehlungen oder Vorschläge sind
-dem Depositarstaat zu übermitteln, der sie allen Vertragsstaaten zu notifizieren hat.
+## Beitritt
 
-5
+###### Art. 12
 
-0.941.31
+<sup>1.</sup> Jeder Staat, der Mitglied der Vereinten Nationen oder einer ihrer Spezialorganisationen oder der Internationalen Atomenergie-Organisation ist oder der dem Statut des Internationalen Gerichtshofes beigetreten ist und der Einrichtungen für die Prüfung und Bezeichnung von Edelmetallwaren hat, die für die Einhaltung der Bestimmungen des Übereinkommens und seiner Anhänge erforderlich sind, kann auf Einladung der Vertragsstaaten, welche durch den des Depositarstaat übermittelt wird, diesem Übereinkommen beitreten.
 
-Geld. Mass und Gewicht. Edelmetalle
+<sup>2.</sup> Die Regierungen der Vertragsstaaten müssen ihre Antwort dem Depositarstaat innerhalb von vier Monaten nach Erhalt der Anfrage durch den Depositarstaat notifizieren, ob sie der Einladung zustimmen. Jede Nichtäusserung einer Regierung innerhalb dieser Frist wird als Zustimmung zur Einladung erachtet.
 
-Art. 11
-Änderungen des Übereinkommens
-1. Erhält der Depositarstaat vom Ständigen Ausschuss einen Vorschlag zur Änderung der Artikel des Übereinkommens oder von einem Vertragsstaat einen Vorschlag zur Änderung des Übereinkommens, dann hat sie diese Vorschläge allen
-Vertragsstaaten zur Annahme vorzulegen.
-2. Verlangt ein Vertragsstaat innerhalb von drei Monaten ab dem Tage der Vorlage
-eines Änderungsvorschlages gemäss Absatz 1 die Aufnahme von Verhandlungen
-über diesen Vorschlag, so hat der Depositarstaat Vorkehrungen für die Durchführung solcher Verhandlungen zu treffen.
-3. Eine Änderung dieses Übereinkommens tritt unter der Voraussetzung, dass sie
-von allen Vertragsstaaten angenommen wird, einen Monat nach Hinterlegung der
-letzten Annahmeurkunde in Kraft, sofern in der Änderung nicht ein anderer Zeitpunkt vorgesehen ist. Die Annahmeurkunden sind beim Depositarstaat zu hinterlegen, der allen Vertragsstaaten eine entsprechende Notifikation zu übermitteln hat.
-Änderungen der Anhänge
-4. Falls der Ständige Ausschuss einen Beschluss zur Änderung der Anhänge des
-Übereinkommens fasst, hat der Depositarstaat dies allen Vertragsstaaten zu notifizieren.
-5. Die Änderung der Anhänge tritt sechs Monate nach dem Datum der Notifizierung
-durch die Regierung des Depositarstaates in Kraft, sofern nicht ein Einwand von der
-Regierung eines Vertragsstaates eingegangen ist oder nicht ein späterer Zeitpunkt für
-das Inkrafttreten in der Änderung vorgesehen ist.
+<sup>3.</sup> Die Regierungen der Vertragsstaaten werden ihre Entscheidung, ob sie einen Staat zum Beitritt einladen, in erster Linie auf den Bericht gemäss Artikel 10 Absatz 2 stützen.
 
-IV Schlussbestimmungen
-Beitritt
-Art. 12
-1. Jeder Staat, der Mitglied der Vereinten Nationen oder einer ihrer Spezialorganisationen oder der Internationalen Atomenergie-Organisation ist oder der dem Statut
-des Internationalen Gerichtshofes beigetreten ist und der Einrichtungen für die
-Prüfung und Bezeichnung von Edelmetallgegenständen hat, die für die Einhaltung
-der Bestimmungen des Übereinkommens und seiner Anhänge erforderlich sind,
-kann auf Einladung der Vertragsstaaten, welche durch den des Depositarstaat übermittelt wird, diesem Übereinkommen beitreten.
-2. Die Regierungen der Vertragsstaaten müssen ihre Antwort dem Depositarstaat
-innerhalb von vier Monaten nach Erhalt der Anfrage durch den Depositarstaat notifizieren, ob sie der Einladung zustimmen. Jede Nichtäusserung einer Regierung innerhalb dieser Frist wird als Zustimmung zur Einladung erachtet.
+<sup>4.</sup> Der eingeladene Staat kann diesem Übereinkommen durch Hinterlegung einer Beitrittsurkunde bei der Regierung des Depositarstaates beitreten, der allen anderen Vertragsstaaten eine entsprechende Notifikation zu übermitteln hat. Der Beitritt wird drei Monate nach Hinterlegung dieser Urkunde wirksam.
 
-6
+###### Art. 13
 
-Prüfung und Bezeichnung von Edelmetallgegenständen.
+<sup>1.</sup> Die Regierung jedes Unterzeichnerstaates oder beitretenden Staates kann bei Hinterlegung ihrer Ratifikations- oder Beitrittsurkunde oder jederzeit darnach der Regierung des Depositarstaates schriftlich erklären, dass dieses Übereinkommen für alle oder einen Teil der in der Erklärung bezeichneten Gebiete, für deren auswärtige Beziehungen sie verantwortlich ist, gilt. Die Regierung des Depositarstaates hat jede derartige Erklärung den Regierungen aller anderen Vertragsstaaten bekannt zu geben.
 
-0.941.31
+<sup>2.</sup> Wurde die Erklärung zum Zeitpunkt der Hinterlegung der Ratifikations- oder Beitrittsurkunde abgegeben, so tritt dieses Übereinkommen in Bezug auf diese Gebiete an demselben Tag in Kraft, an dem sie in Bezug auf den Staat, der die Erklärung abgegeben hat, in Kraft tritt. In allen anderen Fällen tritt das Übereinkommen in Bezug auf diese Gebiete drei Monate nach Einlangen der Erklärung beim Depositarstaat in Kraft.
 
-3. Die Regierungen der Vertragsstaaten werden ihre Entscheidung, ob sie einen
-Staat zum Beitritt einladen, in erster Linie auf den Bericht gemäss Artikel 10 Absatz
-2 stützen.
-4. Der eingeladene Staat kann diesem Übereinkommen durch Hinterlegung einer
-Beitrittsurkunde bei der Regierung des Depositarstaates beitreten, der allen anderen
-Vertragsstaaten eine entsprechende Notifikation zu übermitteln hat. Der Beitritt wird
-drei Monate nach Hinterlegung dieser Urkunde wirksam.
-Art. 13
-1. Die Regierung jedes Unterzeichnerstaates oder beitretenden Staates kann bei
-Hinterlegung ihrer Ratifikations- oder Beitrittsurkunde oder jederzeit darnach der
-Regierung des Depositarstaates schriftlich erklären, dass dieses Übereinkommen für
-alle oder einen Teil der in der Erklärung bezeichneten Gebiete, für deren auswärtige
-Beziehungen sie verantwortlich ist, gilt. Die Regierung des Depositarstaates hat jede
-derartige Erklärung den Regierungen aller anderen Vertragsstaaten bekannt zu
-geben.
-2. Wurde die Erklärung zum Zeitpunkt der Hinterlegung der Ratifikations- oder
-Beitrittsurkunde abgegeben, so tritt dieses Übereinkommen in Bezug auf diese
-Gebiete an demselben Tag in Kraft, an dem sie in Bezug auf den Staat, der die
-Erklärung abgegeben hat, in Kraft tritt. In allen anderen Fällen tritt das Übereinkommen in Bezug auf diese Gebiete drei Monate nach Einlangen der Erklärung
-beim Depositarstaat in Kraft.
-3. Die Anwendung dieses Übereinkommens auf alle diese oder einen Teil dieser
-Gebiete kann durch die Regierung des Staates, der die in Absatz 1 genannte Erklärung abgegeben hat, mit der Massgabe beendet werden, dass sie drei Monate vorher
-eine schriftliche Kündigung an den Depositarstaat richtet, der allen anderen Vertragsstaaten eine entsprechende Notifikation zu übermitteln hat.
-Kündigung
-Art. 14
-Jeder Vertragsstaat kann von diesem Übereinkommen unter der Voraussetzung, dass
-er zwölf Monate vorher eine schriftliche Kündigung an die Regierung des Depositarstaates richtet, der allen Vertragsstaaten eine entsprechende Notifikation zu übermitteln hat, oder auf Grund solcher Bedingungen zurücktreten, die von den Vertragsstaaten vereinbart werden. Jeder Vertragsstaat verpflichtet sich, im Falle seines
-Rücktrittes vom Übereinkommen nach seinem Ausscheiden die Verwendung oder
-Anbringung der Gemeinsamen Punze für jeglichen Zweck zu unterlassen.
+<sup>3.</sup> Die Anwendung dieses Übereinkommens auf alle diese oder einen Teil dieser Gebiete kann durch die Regierung des Staates, der die in Absatz 1 genannte Erklärung abgegeben hat, mit der Massgabe beendet werden, dass sie drei Monate vorher eine schriftliche Kündigung an den Depositarstaat richtet, der allen anderen Vertragsstaaten eine entsprechende Notifikation zu übermitteln hat.
 
-7
+## Kündigung
 
-0.941.31
+###### Art. 14
 
-Geld. Mass und Gewicht. Edelmetalle
+Jeder Vertragsstaat kann von diesem Übereinkommen unter der Voraussetzung, dass er zwölf Monate vorher eine schriftliche Kündigung an die Regierung des Depositarstaates richtet, der allen Vertragsstaaten eine entsprechende Notifikation zu übermitteln hat, oder auf Grund solcher Bedingungen zurücktreten, die von den Vertragsstaaten vereinbart werden. Jeder Vertragsstaat verpflichtet sich, im Falle seines Rücktrittes vom Übereinkommen nach seinem Ausscheiden die Verwendung oder Anbringung der Gemeinsamen Punze für jeglichen Zweck zu unterlassen.
 
-Ratifikation
-Art. 15
-1. Dieses Übereinkommen bedarf der Ratifikation durch die Unterzeichnerstaaten.
-Die Ratifikationsurkunden werden beim Depositarstaat hinterlegt, der allen anderen
-Unterzeichnerstaaten eine entsprechende Notifikation zu übermitteln hat.
-2. Dieses Übereinkommen tritt vier Monate nach Hinterlegung der vierten Ratifikationsurkunde in Kraft. Für jeden anderen Unterzeichnerstaat, der seine Ratifikation
-später hinterlegt, tritt dieses Übereinkommen zwei Monate nach dem Tag der Hinterlegung in Kraft, jedoch nicht vor Ablauf der vorgenannten Frist von vier Monaten.
-Zu Urkund dessen haben die Unterzeichneten, die hiezu gehörig bevollmächtigt sind,
-dieses Übereinkommen unterzeichnet.
-Geschehen zu Wien, am 15. November 1972, in französischer und englischer Sprache, wobei jeder Wortlaut in gleicher Weise massgebend ist, in einer einzigen Ausfertigung, die bei der Regierung Schwedens hinterlegt wird, die allen anderen Unterzeichnerstaaten und allen beitretenden Staaten eine beglaubigte Abschrift zu
-übermitteln hat.
+## Ratifikation
+
+###### Art. 15
+
+<sup>1.</sup> Dieses Übereinkommen bedarf der Ratifikation durch die Unterzeichnerstaaten. Die Ratifikationsurkunden werden beim Depositarstaat hinterlegt, der allen anderen Unterzeichnerstaaten eine entsprechende Notifikation zu übermitteln hat.
+
+<sup>2.</sup> Dieses Übereinkommen tritt vier Monate nach Hinterlegung der vierten Ratifikationsurkunde in Kraft. Für jeden anderen Unterzeichnerstaat, der seine Ratifikation später hinterlegt, tritt dieses Übereinkommen zwei Monate nach dem Tag der Hinterlegung in Kraft, jedoch nicht vor Ablauf der vorgenannten Frist von vier Monaten.
+
+*Zu Urkund dessen* haben die Unterzeichneten, die hiezu gehörig bevollmächtigt sind, dieses Übereinkommen unterzeichnet.
+
+Geschehen zu Wien, am 15. November 1972, in französischer und englischer Sprache, wobei jeder Wortlaut in gleicher Weise massgebend ist, in einer einzigen Ausfertigung, die bei der Regierung Schwedens hinterlegt wird, die allen anderen Unterzeichnerstaaten und allen beitretenden Staaten eine beglaubigte Abschrift zu übermitteln hat.
+
 (Es folgen die Unterschriften)
 
-8
+Anhang I
 
-Prüfung und Bezeichnung von Edelmetallgegenständen.
+# Definitionen und technische Erfordernisse
 
-0.941.31
-Anhang I5
-
-Begriffsbestimmungen und technische Erfordernisse
-1
-
-Definitionen
+## 1 Definitionen
 
 Im Sinne dieses Übereinkommens gelten folgende Definitionen:
-1.1
 
-Edelmetalle
+### 1.1 Edelmetalle
 
 Edelmetalle sind Platin, Gold, Palladium und Silber. Platin ist das wertvollste Metall, gefolgt von Gold, Palladium und Silber.
-1.2
 
-Edelmetalllegierung
+### 1.2 Edelmetalllegierung
 
 Eine Edelmetalllegierung ist eine feste Lösung, die mindestens ein Edelmetall enthält.
-1.3
 
-Edelmetallgegenstand
+### 1.3 Edelmetallware
 
-Ein Edelmetallgegenstand ist jeder Juwelier-, Goldschmiede-, Silberschmiede- oder
-Uhrmacherartikel oder jeder andere Gegenstand, der ganz oder teilweise aus Edelmetallen oder deren Legierungen besteht. «Teilweise» bedeutet, dass ein Edelmetallgegenstand:
-(i)
+Eine Edelmetallware ist jeder Juwelier-, Goldschmiede-, Silberschmiede- oder Uhrmacherartikel oder jede andere Ware, die ganz oder teilweise aus Edelmetall oder einer Edelmetalllegierung besteht. «Teilweise» bedeutet, dass eine Edelmetallware:
 
-Teile aus Nichtmetallen;
+- (i) nichtmetallische Teile;
+- (ii) technisch und/oder dekorativ bedingte Teile aus unedlen Metallen; aufweist (vgl. Abs. 1.5 unten).
 
-(ii) technisch oder dekorativ bedingte Teile aus unedlen Metallen;
-aufweisen kann.
-Ein Edelmetallgegenstand, welcher Teile aus unedlem Metall zu dekorativen Zwecken aufweist, wird als «Mehrmetallware» bezeichnet.
-1.4
+### 1.4 Zusammengesetzte Edelmetallware
 
-Feingehalt
+Eine zusammengesetzte Edelmetallware ist ein aus zwei oder mehreren Edelmetalllegierungen bestehender Artikel.
+
+### 1.5 Mehrmetallware
+
+Eine Mehrmetallware besteht teilweise aus Edelmetall und teilweise aus Nichtedelmetall.
+
+### 1.6 Feingehalt
 
 Der Feingehalt ist der Anteil des genannten Edelmetalls, ausgedrückt in Tausendteilen des Gesamtgewichtes der Legierung.
-1.5
 
-Feingehaltsangabe
+### 1.7 Gesetzlicher Feingehalt
 
-Die Feingehaltsangabe entspricht dem Mindestanteil des genannten Edelmetalls in
-einer Legierung, ausgedrückt in Tausendteilen des Gesamtgewichtes.
-1.6
+Der gesetzliche Feingehalt entspricht dem Mindestanteil des genannten Edelmetalls in einer Legierung, ausgedrückt in Tausendteilen des Gesamtgewichtes.
 
-Auflage/Plattierung
+### 1.8 Oberflächenveredlung/Plattierung
 
-Eine Auflage oder Plattierung besteht aus einer oder mehreren Schichten von:
+Eine Oberflächenveredlung oder Plattierung besteht aus einer oder mehreren Schichten von durch den Ständigen Ausschuss genehmigtem Material, die auf der gesamten Edelmetallware oder Teilen davon aufgetragen wurden, z.B. durch einen chemischen, elektrochemischen, mechanischen oder physikalischen Prozess.
 
-5
-
-i)
-
-Edelmetall (oder einer Edelmetalllegierung);
-
-ii)
-
-unedlem Metall (oder einer unedlen Metalllegierung);
-
-Fassung gemäss Änd. des Ständigen Ausschusses vom 11. Okt. 2010, in Kraft seit
-3. Aug. 2011 (AS 2011 3241 3785).
-
-9
-
-0.941.31
-
-Geld. Mass und Gewicht. Edelmetalle
-
-iii) nichtmetallischen Substanzen;
-aufgetragen auf dem gesamten Edelmetallgegenstand oder Teilen davon, z.B. durch
-einen chemischen, elektrochemischen, mechanischen oder physikalischen Prozess.
-1.7
-
-Unedle Metalle
+### 1.9 Unedle Metalle
 
 Unedle Metalle sind alle Metalle, ausser Platin, Gold, Palladium und Silber.
-1.8
 
-Weitere Definitionen
+### 1.10 Prüfung
 
-Der Ständige Ausschuss kann weitere Ausnahmen entscheiden.
+Eine Prüfung ist eine quantitative Analyse einer Edelmetalllegierung mit einer in Anhang II Absatz 3.2 definierten Methode.
 
-2
+### 1.11 Weitere Definitionen und zusätzliche Einzelheiten
 
-Technische Erfordernisse
+Über weitere Definitionen sowie zusätzliche Einzelheiten entscheidet der Ständige Ausschuss.
 
-2.1
+## 2 Technische Erfordernisse
+
+### 2.1 Das Übereinkommen findet keine Anwendung auf:
 
 Das Übereinkommen findet keine Anwendung auf:
 
-a)
+- a) Waren aus Legierungen mit einem vom Ständigen Ausschuss nicht definierten Feingehalt;
+- b) Waren, die für medizinische, zahnmedizinische, veterinäre, wissenschaftliche oder technische Zwecke bestimmt sind;
+- c) Münzen als gesetzliches Zahlungsmittel;
+- d) Teile oder unfertige Halbfabrikate (z.B. Metallteile oder Oberflächenschichten);
+- e) Rohmaterialien wie Barren, Platten, Drähte und Rohre;
+- f) Waren aus unedlen Metallen, die mit Edelmetall beschichtet sind;
+- g) jede weitere vom Ständigen Ausschuss bestimmte Ware.
 
-Gegenstände aus Legierungen mit einem Feingehalt von weniger als 850 für
-Platin, 375 für Gold, 500 für Palladium und 800 für Silber;
+Folglich darf die Gemeinsame Punze auf Waren, wie sie in den Buchstaben a)–g) oben beschrieben sind, nicht angebracht werden.
 
-b)
+### 2.2 Für das Übereinkommen geltende gesetzliche Feingehaltsangaben:
 
-Artikel, die für medizinische, zahnmedizinische, veterinäre, wissenschaftliche oder technische Zwecke bestimmt sind;
+Unter Vorbehalt von Artikel 1 Absatz 2 des Übereinkommens gelten für das Übereinkommen die vom Ständigen Ausschuss definierten gesetzlichen Feingehaltsangaben.
 
-c)
+### 2.3 Toleranz
 
-gesetzliche Zahlungsmittel;
+Eine Minustoleranz in Bezug auf den auf der Ware angegebenen gesetzlichen Feingehalt ist nicht erlaubt.
 
-d)
+### 2.4 Verwendung von Lot
 
-Teile oder unfertige Halbfabrikate (z.B. Metallteile oder Oberflächenschichten);
+- 2.4.1
+  Es gelten folgende Grundsätze:
+  - a) Lot darf nur zu Verbindungszwecken verwendet werden.
+  - b) Der gesetzliche Feingehalt des Lotes muss jenem der Ware entsprechen.
+  - c) Bei Verwendung eines Lotes mit niedrigerem gesetzlichem Feingehalt muss die gesamte Ware einen anerkannten gesetzlichen Feingehalt aufweisen.
+- 2.4.2 Praktische Ausnahmen von diesen Grundsätzen und andere Verbindungsmethoden werden vom Ständigen Ausschuss festgelegt.
 
-e)
+### 2.5 Verwendung von Teilen aus unedlem Metall und nichtmetallischen Teilen in Edelmetallwaren
 
-Rohmaterialien wie Barren, Platten, Drähte und Rohre;
+- 2.5.1
+  Sofern Edelmetalle wegen ihrer Festigkeit oder Dauerhaftigkeit nicht geeignet sind, ist die Verwendung von Teilen aus unedlem Metall und von nichtmetallischen Teilen in Edelmetallwaren für mechanische Funktionen unter den folgenden Bedingungen erlaubt:
+  - a) Sind die Teile aus unedlem Metall und die nichtmetallischen Teile sichtbar, müssen sie durch ihre Farbe deutlich von den Edelmetallen unterscheidbar sein.
+  - b) Sie dürfen weder plattiert noch behandelt sein, damit sie wie Edelmetalle aussehen.
+  - c) Sie dürfen nicht zur Verstärkung, Gewichtserhöhung oder für Füllzwecke verwendet werden.
+  - d) Wenn möglich sind die Teile aus unedlem Metall mit «METAL» zu stempeln.
+- 2.5.2 Über weitere Einzelheiten oder Ausnahmen für Teile aus unedlem Metall sowie nichtmetallische Teile und Substanzen entscheidet der Ständige Ausschuss.
 
-f)
+### 2.6 Mehrmetallwaren
 
-Waren aus unedlen Metallen, die mit Edelmetall beschichtet sind;
+- 2.6.1
+  Die Verwendung von Teilen aus unedlem Metall und von nichtmetallischen Teilen in Edelmetallwaren zu Dekorationszwecken ist unter den folgenden Bedingungen erlaubt:
+  - a) Die Teile aus unedlem Metall und die nichtmetallischen Teile müssen aufgrund ihrer Ausmasse deutlich sichtbar sein.
+  - b) Sie müssen durch ihre Farbe von den Edelmetallen unterscheidbar sein (d.h. sie dürfen weder plattiert noch behandelt sein, damit sie wie Edelmetalle aussehen).
+  - c) Die Teile aus unedlem Metall sind mit «METAL» zu stempeln.
+- 2.6.2 Über weitere Einzelheiten oder Ausnahmen entscheidet der Ständige Ausschuss.
 
-g)
+### 2.7 Oberflächenveredlungen auf Edelmetallwaren
 
-jeden weiteren vom Ständigen Ausschuss bestimmten Gegenstand.
+- [tab] Über zulässige Oberflächenveredlungen sowie durch technische Gründe gerechtfertigte Ausnahmen entscheidet der Ständige Ausschuss.
 
-Die Gemeinsame Punze darf auf Gegenständen, wie sie in a) bis g) beschrieben sind,
-nicht angebracht werden.
-2.2
+Anhang II
 
-Folgende Feingehaltsangaben gelten für das Übereinkommen:
+# Prüfung durch das ermächtigte Kontrollamt/die ermächtigten Kontrollämter
 
-–
+## 1 Allgemeines
 
-für Platin: 999, 950, 900, 850;
+- 1.1 Das ermächtigte Kontrollamt (das «Kontrollamt») muss sich an die in Artikel 5 Absatz 2 des Übereinkommens genannten Voraussetzungen und Anforderungen halten, und zwar nicht nur zum Zeitpunkt der Notifikation beim Depositar, sondern auch jederzeit danach.
+- 1.2 Das Kontrollamt prüft, ob die Edelmetallwaren, die ihm zur Stempelung mit der Gemeinsamen Punze vorgelegt werden, den Bedingungen gemäss Anhang I dieses Übereinkommens entsprechen.
+- 1.3 Zur Prüfung der Edelmetallwaren muss das Kontrollamt grundsätzlich über ein kompetentes Prüflabor verfügen. Das Labor muss grundsätzlich in der Lage sein, die Edelmetallwaren, auf denen die Gemeinsame Punze angebracht werden soll, gemäss den anerkannten Analysemethoden zu prüfen (vgl. Abs. 3.2 unten). Die Untervergabe der Analysen durch ein Kontrollamt ist möglich. Der Ständige Ausschuss definiert die Bedingungen für eine solche Untervergabe der Analysen. Er veröffentlicht ausserdem Leitlinien mit den Anforderungen für die Beurteilung von Prüflabors.
+- 1.4 Als Nachweis für seine Kompetenz muss das Labor entweder nach der ISO-Norm 17025 akkreditiert sein oder ein gleichwertiges Kompetenzniveau nachweisen.
+- 1.5 Ein gleichwertiges Kompetenzniveau wird erreicht, wenn das Kontrollamt ein Managementsystem verwendet, das den Hauptanforderungen der ISO-Norm 17025 entspricht, und es erfolgreich am internationalen Vergleichsprüfungsprogramm für Edelmetalle teilnimmt, das als «Round Robin» bezeichnet und vom Ständigen Ausschuss oder einem anderen von diesem benannten Organ organisiert wird. Der Ständige Ausschuss legt fest, wie ein gleichwertiges Niveau erreicht und überprüft wird, und erlässt auch die Leitlinien für die «Round Robin», einschliesslich der Teilnahmequote und der Leistungskriterien.
+- 1.6 Der Ständige Ausschuss liefert zusätzliche Angaben zu den in Artikel 5 Absatz 2 des Übereinkommens erwähnten Voraussetzungen, namentlich zur Unabhängigkeit des Personals des Kontrollamtes.
 
-–
+## 2 Analyse
 
-für Gold: 999, 916, 750, 585, 375;
+- 2.1 Stellt das Kontrollamt fest, dass eine Ware den Bestimmungen von Anhang I des Übereinkommens entspricht, kann es auf Verlangen die amtliche Punze und die Gemeinsame Punze darauf anbringen. Falls die Gemeinsame Punze angebracht wird, hat das Kontrollamt vor der Rückgabe der Ware sicherzustellen, dass diese gemäss den Bestimmungen der folgenden Absätze bezeichnet ist.
+- 2.2
+  Die Analyse der zur Punzierung mit der Gemeinsamen Punze unterbreiteten Edelmetallwaren umfasst die folgenden beiden Schritte:
+  - a) die Evaluation der Homogenität des Loses; und
+  - b) die Bestimmung des Feingehalts der Legierung (Prüfung).
+- 2.3 Mit der Prüfung soll die Konformität einer Legierung oder einer Edelmetallware beurteilt werden.
 
-–
+## 3 Prüf- und Analysemethoden
 
-für Palladium: 999, 950, 500;
+- 3.1 Um die Homogenität des Loses zu beurteilen, kann das Kontrollamt eine vom Ständigen Ausschuss festgelegte Prüfmethode anwenden.
+- 3.2 Das Kontrollamt hat eine vom Ständigen Ausschuss anerkannte Analysemethode zur Prüfung der Edelmetallwaren anzuwenden.
 
-–
+## 4 Probenahme
 
-für Silber: 999, 925, 830, 800.
+Die Anzahl der Waren, die aus einem Los entnommen werden, und die Anzahl der aus diesen Waren ausgewählten Proben zur Prüfung und Analyse müssen ausreichend sein, um die Homogenität des Loses festzustellen und sicherzustellen, dass alle Teile der im Los geprüften Waren dem geforderten gesetzlichen Feingehalt entsprechen. Leitlinien für die Probenahme werden vom Ständigen Ausschuss erlassen.
 
-2.2.1
+## 5 Bezeichnung
 
-Weitere Feingehalte können unter Berücksichtigung der internationalen
-Entwicklung vom Ständigen Ausschuss anerkannt werden.
+### 5.1 Grundsatz
 
-2.3
+- 5.1.1 Waren, die die Kriterien von Anhang I erfüllen, sind im Einklang mit den in diesem Anhang erwähnten Anforderungen mit der Gemeinsamen Punze nach Absatz 5.5 zu bezeichnen.
+- 5.1.2
+  Die Gemeinsame Punze wird zusammen mit anderen Bezeichnungen angebracht (von denen gewisse kombiniert werden können), die gemeinsam die folgenden Mindestinformationen liefern:
+  - a) Wer hat die Ware produziert (oder eingeführt): Eine eingetragene Verantwortlichkeitsmarke gemäss der Beschreibung in Absatz 5.4 gibt darüber Auskunft;
+  - b) wer hat die Ware geprüft: Die amtliche Punze des Kontrollamtes liefert diese Information;
+  - c) wie hoch ist der Edelmetallgehalt der Ware: Der Feingehalt ist in arabischen Ziffern angegeben; und
+  - d) aus welchem Edelmetall besteht die Ware: Eine Punze, ein Symbol oder eine Form zeigt die Art des Edelmetalls an.
 
-Toleranz
+### 5.2 Verfahren
 
-2.3.1
+Folgende Bezeichnungsverfahren sind erlaubt: mittels Aufschlagen und mittels Laser. Der Ständige Ausschuss kann über weitere Bezeichnungsverfahren entscheiden.
 
-Eine Minustoleranz in Bezug auf die im Gegenstand angegebene Feingehaltsangabe ist nicht erlaubt.
+### 5.3 Anbringung
 
-2.3.2
+Wenn möglich sind alle Bezeichnungen unmittelbar nebeneinander anzubringen. Andere Zeichen (z.B. Jahresbezeichnung), die nicht mit den oben erwähnten Bezeichnungen verwechselt werden können, sind als zusätzliche Zeichen erlaubt.
 
-Der Ständige Ausschuss erlässt Sondervorschriften für spezielle Herstellungsverfahren.
+### 5.4 Register der Verantwortlichkeitsmarken
 
-10
+Die Verantwortlichkeitsmarke gemäss Absatz 5.1.2 Buchstabe a) muss in einem amtlichen Register des Vertragsstaates und/oder bei einem seiner ermächtigten Kontrollämter, das die betreffende Ware prüft, eingetragen sein.
 
-Prüfung und Bezeichnung von Edelmetallgegenständen.
+### 5.5 Die Gemeinsame Punze
 
-0.941.31
+#### 5.5.1 Beschreibung
 
-2.4
+- 5.5.1.1 Die Gemeinsame Punze ist ein Konformitätszeichen, das angibt, dass die Ware gemäss den Bestimmungen des Übereinkommens geprüft wurde, wie sie in den vorliegenden Anhängen und der Zusammenstellung der technischen Entscheide des Ständigen Ausschusses enthalten sind. Sie besteht aus der Reliefdarstellung einer Waage auf schraffiertem Hintergrund, umrahmt durch unterschiedliche geometrische Formen.
+- 5.5.1.2 Die Gemeinsame Punze kann mit einer Feingehaltsangabe und der Bezeichnung des Edelmetalls kombiniert werden. In diesem Fall zeigt die Umrahmung die Art des Edelmetalls an und eine Zahl in arabischen Ziffern gibt in Reliefdarstellung den Feingehalt der Ware in Tausendteilen an (vgl. Typ 1 unten).
+- 5.5.1.3 Die Gemeinsame Punze kann auch nur ein Konformitätszeichen sein. In diesem Fall ist die Standardumrahmung ein Oktogon (vgl. Typ 2 unten)
 
-Verwendung von Lot
+[Bild]
 
-2.4.1
+#### 5.5.2 Anerkannte Dimensionen
 
-Lot darf nur zu Verbindungszwecken verwendet werden. Grundsätzlich
-muss der Feingehalt des Lotes jenem des Gegenstandes entsprechen.
+Die anerkannten Dimensionen der Gemeinsamen Punze sowie anderer obligatorischer Zeichen werden vom Ständigen Ausschuss festgelegt.
 
-2.4.2
+### 5.6 Waren aus mehreren Legierungen des gleichen Edelmetalls
 
-Praktische Ausnahmen von diesem Grundsatz und andere Verbindungsmethoden werden vom Ständigen Ausschuss festgelegt.
+Besteht eine Ware aus verschiedenen Legierungen des gleichen Edelmetalls, werden die Feingehaltsangabe und die Gemeinsame Punze angebracht, die dem in der Ware vorhandenen niedrigsten Feingehalt entsprechen. Ausnahmen können durch den Ständigen Ausschuss beschlossen werden.
 
-2.5
+### 5.7 Aus verschiedenen Teilen zusammengesetzte Waren
 
-Verwendung von Teilen aus unedlem Metall und nichtmetallischen
-Bestandteilen
+Besteht eine Ware aus Teilen, die mit Scharnieren verbunden oder leicht trennbar sind, müssen die Zeichen, wenn möglich auf dem Hauptteil angebracht werden. Sofern dies möglich ist, muss die Gemeinsame Punze auch auf den kleineren Teilen angebracht werden.
 
-2.5.1
+### 5.8 Zusammengesetzte Edelmetallwaren
 
-Die Verwendung von Teilen aus unedlem Metall und nichtmetallischen
-Bestandteilen an Edelmetallgegenständen ist aus technischen Gründen und
-zu Dekorationszwecken unter den folgenden Bedingungen erlaubt:
-a) Teile aus unedlem Metall und nichtmetallische Teile müssen von den
-Edelmetallen deutlich unterscheidbar sein.
-b) Sie dürfen weder plattiert noch behandelt sein, um Edelmetallen zu
-gleichen.
-c) Sie dürfen nicht zur Verstärkung, Gewichtserhöhung oder für Füllzwecke verwendet werden.
-d) Sie sind mit «METAL» (oder dem englischen Namen des Metalls) zu
-stempeln oder zu gravieren.
+- 5.8.1 Besteht eine Ware aus Legierungen verschiedener Edelmetalle und sind Farbe und Ausmass jeder Legierung deutlich sichtbar, müssen die in Absatz 5.1.2 erwähnten Zeichen auf der einen Edelmetalllegierung und die entsprechende Gemeinsame Punze (Muster 1) auf der/den anderen Legierungen angebracht werden.
+- 5.8.2 Besteht eine Ware aus Legierungen verschiedener Edelmetalle und sind Farbe und Ausmass jeder Legierung nicht deutlich sichtbar, müssen die in Absatz 5.1.2 erwähnten Zeichen und die entsprechende Gemeinsame Punze auf dem am wenigsten wertvollen Edelmetall angebracht werden. Eine Gemeinsame Punze, die sich auf die wertvolleren Edelmetalle bezieht, darf nicht angebracht werden.
+- 5.8.3 Über zusätzliche Vorschriften sowie durch technische Gründe gerechtfertigte Ausnahmen entscheidet der Ständige Ausschuss.
 
-2.5.2
+### 5.9 Mehrmetallwaren
 
-Weitere Einzelheiten oder Ausnahmen können vom Ständigen Ausschuss
-beschlossen werden.
+- 5.9.1 Bei Mehrmetallwaren werden die in Absatz 5.1.2 erwähnten Zeichen auf dem Edelmetallteil angebracht. Auf dem metallischen Teil wird im Einklang mit Anhang I Absatz 2.6 des Übereinkommens die Bezeichnung «METAL» (oder eine gleichwertige Bezeichnung) angebracht.
+- 5.9.2 Über weitere Einzelheiten oder Ausnahmen entscheidet der Ständige Ausschuss.
 
-2.6
+Geltungsbereich am 4. Dezember 2018
 
-Auflagen auf Edelmetallgegenständen
+| Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
+|---|---|---|---|---|
+| Dänemark | 17. November | 1987 B | 17. Januar | 1988 |
+| Finnland | 9. Januar | 1975 | 27. Juni | 1975 |
+| Irland | 8. August | 1983 B | 8. November | 1983 |
+| Israel | 1. März | 2005 B | 1. Juni | 2005 |
+| [tab]Kroatien | 19. Dezember | 2017 B | 19. März | 2018 |
+| Lettland | 29. April | 2004 B | 29. Juli | 2004 |
+| Litauen | 4. Mai | 2004 B | 4. August | 2004 |
+| Niederlande <sup>a</sup> | 16. April | 1999 B | 16. Juli | 1999 |
+| Norwegen | 1. Juli | 1983 | 1. September | 1983 |
+| Österreich | 12. Februar | 1974 | 27. Juni | 1975 |
+| Polen | 22. August | 2005 B | 22. November | 2005 |
+| Portugal | 6. Juli | 1982 | 6. September | 1982 |
+| Schweden | 27. Februar | 1975 | 27. Juni | 1975 |
+| Schweiz | 1. April | 1974 | 27. Juni | 1975 |
+| Slowakei | 6. Februar | 2007 B | 6. Mai | 2007 |
+| Slowenien | 5. Dezember | 2008 B | 5. März | 2009 |
+| Tschechische Republik | 2. August | 1994 B | 2. November | 1994 |
+| Ungarn | 1. Dezember | 2005 B | 1. März | 2006 |
+| Vereinigtes Königreich | 1. April | 1976 | 1. Juni | 1976 |
+| Zypern | 17. Oktober | 2006 B | 17. Januar | 2007 |
+| [tab]<sup>a</sup> Das Übereinkommen gilt nur für das Königsreich in Europa. |  |  |  |  |
 
-2.6.1
-
-Der Ständige Ausschuss entscheidet über zulässige Auflagen.
-
-11
-
-0.941.31
-
-Geld. Mass und Gewicht. Edelmetalle
-
-Anhang II6
-
-Prüfung durch das/die ermächtigte/n Kontrollamt/ämter
-1
-
-Allgemeines
-
-1.1
-
-Das/die ermächtigte/n Kontrollamt/ämter (im folgenden «Kontrollamt»
-genannt) hat/haben zu prüfen, ob Edelmetallgegenstände, die ihm/ihnen zur
-Stempelung mit der Gemeinsamen Punze vorgelegt werden, den Bedingungen des Anhanges I dieses Übereinkommens entsprechen.
-
-1.2
-
-Stellt das Kontrollamt fest, dass ein Gegenstand den Bestimmungen des
-Anhanges I dieses Übereinkommens entspricht, wird auf Verlangen die amtliche Punze des Punzierungsamtes und die Gemeinsame Punze am Gegenstand angebracht. Falls die Gemeinsame Punze angebracht wird, hat das Punzierungsamt vor Rückerstattung des Gegenstandes sicherzustellen, dass
-dieser gemäss den Bestimmungen der folgenden Absätze bezeichnet ist.
-
-1.3
-
-Die Prüfung der zur Punzierung mit der Gemeinsamen Punze unterbreiteten
-Edelmetallgegenstände umfasst die folgenden beiden Schritte:
-a) die Evaluation der Homogenität des Loses; und
-b) die Bestimmung des Feingehalts der Legierung.
-
-2
-
-Analyse- und Prüfmethoden
-
-2.1
-
-Um die Homogenität des Loses festzustellen, hat das Kontrollamt eine vom
-Ständigen Ausschuss anerkannte Prüfmethode anzuwenden.
-
-2.2
-
-Das Kontrollamt hat eine vom Ständigen Ausschuss anerkannte Analysemethode zur Prüfung der Edelmetallgegenstände anzuwenden.
-
-3
-
-Probenahme
-
-Die Anzahl der Gegenstände, die aus einem Los entnommen werden und die Anzahl
-der daraus entnommenen Proben zur Prüfung und Analyse müssen ausreichend sein,
-um die Homogenität des Loses festzustellen und sicherzustellen, dass alle Teile der
-im Los geprüften Gegenstände dem geforderten Feingehalt entsprechen. Probenahme-Richtlinien werden vom Ständigen Ausschuss erlassen.
-
-6
-
-12
-
-Fassung gemäss Änd. des Ständigen Ausschusses vom 11. Okt. 2010, in Kraft seit
-3. Aug. 2011 (AS 2011 3241 3785).
-
-0.941.31
-
-Prüfung und Bezeichnung von Edelmetallgegenständen.
-
-4
-
-Bezeichnung
-
-4.1
-
-Folgende Mindestbezeichnungen sind auf Gegenständen, die die Kriterien
-des Anhanges I erfüllen, anzubringen:
-a) eine eingetragene Verantwortlichkeitsmarke gemäss der Beschreibung
-in Absatz 4.4;
-b) die amtliche Punze des Kontrollamtes;
-c) die Gemeinsame Punze gemäss der Beschreibung in Absatz 4.5; und
-d) die entsprechende Feingehaltsangabe in arabischen Ziffern.
-
-4.2
-
-Der Ständige Ausschuss kann über Ausnahmen zur Bezeichnung d) entscheiden. Die Bezeichnungen b) und c) müssen durch das Kontrollamt angebracht werden. Folgende Bezeichnungsverfahren sind erlaubt: Mittels Aufschlagen und mittels Laser. Der Ständige Ausschuss kann über weitere
-Bezeichnungsverfahren entscheiden.
-
-4.3
-
-Wenn möglich sind alle Bezeichnungen unmittelbar nebeneinander anzubringen. Andere Zeichen (z.B. Jahresbezeichnung), welche nicht mit den
-oben erwähnten Bezeichnungen verwechselt werden können, sind als zusätzliche Zeichen erlaubt.
-
-4.4
-
-Die Verantwortlichkeitsmarke gemäss Absatz 4.1 a) muss in einem amtlichen Register jenes Vertragsstaates – und/oder eines seiner Punzierungsämter – eingetragen sein, in dessen Hoheitsgebiet der betreffende Gegenstand
-geprüft wird.
-
-4.5
-
-Die Gemeinsame Punze besteht aus der Reliefdarstellung einer Waage mit
-einer Zahl in arabischen Ziffern, die den Feingehalt des Gegenstandes in
-Tausendteilen auf einem schraffierten Hintergrund innerhalb einer Umrahmung angibt, die die Art des Edelmetalls wie folgt anzeigt:
-Platin
-
-4.6
-
-Gold
-
-Palladium
-
-Silber
-
-Die anerkannten Dimensionen der Gemeinsamen Punze werden vom Ständigen Ausschuss festgelegt.
-
-13
-
-0.941.31
-
-4.7
-
-Geld. Mass und Gewicht. Edelmetalle
-
-Gegenstände, die aus mehreren Legierungen des gleichen Edelmetalls
-zusammengesetzt sind
-
-Wo ein Gegenstand aus verschiedenen Legierungen des gleichen Edelmetalls besteht, muss die angebrachte Feingehaltsangabe und die Gemeinsame Punze dem im
-Gegenstand vorhandenen niedrigsten Feingehalt entsprechen. Ausnahmen können
-durch den Ständigen Ausschuss beschlossen werden.
-4.8
-
-Aus Teilen zusammengesetzte Gegenstände
-
-Besteht ein Gegenstand aus Teilen, die mit Scharnieren verbunden oder leicht trennbar sind, müssen die oben erwähnten Zeichen auf dem Hauptteil angebracht werden.
-Wo durchführbar, muss die Gemeinsame Punze auch auf den kleineren Teilen angebracht werden.
-4.9
-
-Gegenstände, die aus Legierungen verschiedener Edelmetalle
-zusammengesetzt sind
-
-4.9.1
-
-Besteht ein Gegenstand aus Legierungen verschiedener Edelmetalle und
-sind Farbe und Ausmass jeder Legierung deutlich sichtbar, müssen die in
-Absatz 4 a), b), c) und d) erwähnten Zeichen auf der einen Edelmetalllegierung und die entsprechende Gemeinsame Punze auf der/den anderen angebracht werden.
-
-4.9.2
-
-Besteht ein Gegenstand aus Legierungen verschiedener Edelmetalle und sind
-Farbe und Ausmass jeder Legierung nicht sichtbar, sind die in Absatz 4 a),
-b), c) und d) erwähnten Zeichen auf dem am wenigsten wertvollen Edelmetall anzubringen. Eine Gemeinsame Punze, die sich auf die wertvolleren
-Edelmetalle bezieht, darf nicht angebracht werden.
-
-4.9.3
-
-Durch technische Gründe gerechtfertigte Ausnahmen von den oben erwähnten Vorschriften, werden vom Ständigen Ausschuss beschlossen.
-
-14
-
-0.941.31
-
-Prüfung und Bezeichnung von Edelmetallgegenständen.
-
-Geltungsbereich am 20. Oktober 20107
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Inkrafttreten
-
-Dänemark
-Finnland
-Irland
-Israel
-Lettland
-Litauen
-Niederlandea
-Norwegen
-Österreich
-Polen
-Portugal
-Schweden
-Schweiz
-Slowakei
-Slowenien
-Tschechische Republik
-Ungarn
-Vereinigtes Königreich
-Zypern
-
-17. November 1987 B
-9. Januar
-1975
-8. August
-1983 B
-1. März
-2005 B
-29. April
-2004 B
-4. Mai
-2004 B
-16. April
-1999 B
-1. Juli
-1983
-12. Februar
-1974
-22. August
-2005 B
-6. Juli
-1982
-27. Februar
-1975
-1. April
-1974
-6. Februar
-2007 B
-5. Dezember 2008 B
-2. August
-1994 B
-1. Dezember 2005 B
-1. April
-1976
-17. Oktober
-2006 B
-
-17. Januar
-1988
-27. Juni
-1975
-8. November 1983
-1. Juni
-2005
-29. Juli
-2004
-4. August
-2004
-16. Juli
-1999
-1. September 1983
-27. Juni
-1975
-22. November 2005
-6. September 1982
-27. Juni
-1975
-27. Juni
-1975
-6. Mai
-2007
-5. März
-2009
-2. November 1994
-1. März
-2006
-1. Juni
-1976
-17. Januar
-2007
-
-a
-
-Das Übereinkommen gilt nur für das Königsreich in Europa.
-
-7
-
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
-
-15
-
-0.941.31
-
-16
-
-Geld. Mass und Gewicht. Edelmetalle
+[^1]: Der Ausdruck wurde in Anwendung von Art. 12 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1.1.2019 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^2]: AS 1975 1012
+[^3]: AS 2010 5123
+[^4]: SR 0.232.04
