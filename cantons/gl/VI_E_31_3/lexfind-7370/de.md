@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI E/31/3"
 title: "Verordnung über den Vollzug der Fischereigesetzgebung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/37174/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/37176/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7370"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 VI E/31/3
 Verordnung über den Vollzug der
 Fischereigesetzgebung
-Vom 25. November 2014 (Stand 1. Januar 2016)
+Vom 25. November 2014 (Stand 1. Januar 2019)
 
 Der Regierungsrat,
 gestützt auf Artikel 3 Absatz 2 des Bundesgesetzes über die Fischerei, Artikel 5 Absätze 2–4 des Einführungsgesetzes zum Bundesgesetz über die Fischerei (Kantonales Fischereigesetz) 1) und die Verordnung über die Fischerei2),
@@ -45,7 +45,8 @@ Zuständiges Departement
 1
 
 Das Departement Bau und Umwelt ist das zuständige Departement im Sinne des kantonalen Fischereigesetzes und der kantonalen Verordnung über
-die Fischerei. Es ist die zuständige kantonale Behörde im Sinne der Bundesgesetzgebung, soweit in der kantonalen Fischereigesetzgebung nichts anderes vorgesehen ist.
+die Fischerei. Es ist die zuständige kantonale Behörde im Sinne der Bundesgesetzgebung, soweit in der kantonalen Fischereigesetzgebung nichts
+anderes vorgesehen ist.
 
 1)
 2)
@@ -64,8 +65,7 @@ Zuständige kantonale Fischereibehörde
 
 1
 
-Die Abteilung Jagd und Fischerei ist die zuständige kantonale Fischereibehörde im Sinne des kantonalen Fischereigesetzes und der kantonalen
-Verordnung über die Fischerei.
+Die Abteilung Jagd und Fischerei ist die zuständige kantonale Fischereibehörde im Sinne des kantonalen Fischereigesetzes und der kantonalen Verordnung über die Fischerei.
 
 2. Fischereivorschriften
 2.1. Fangausübung
@@ -118,12 +118,14 @@ Eisfischen
 
 1
 
-Das Eisfischen ist nur auf dem vorderen, am Ufer von der SN-Enegie AG
-markierten Teil des Stausees Garichte zwischen dem 15. Januar und dem
-28. (29.) Februar gestattet.
+Das Eisfischen ist nur auf dem Stausee Garichti und dem Oberblegisee
+zwischen dem 15. Januar und dem 28. (29.) Februar gestattet. *
 2
-Das Betreten der Eisfläche erfolgt immer auf eigene Gefahr. Die SN-Energie AG als Seebewirtschafterin kann das Betreten der Eisfläche und somit
-auch die Eisfischerei einschränken oder verbieten.
+Das Betreten der Eisfläche erfolgt immer auf eigene Gefahr. *
+3
+Im Stausee Garichti kann die SN-Energie AG als Seebewirtschafterin das
+Betreten der Eisfläche und somit auch die Eisfischerei einschränken oder
+verbieten. *
 
 2.2. Fanggerätschaften
 Art. 6
@@ -141,11 +143,11 @@ verwendet werden bei:
 a.
 dem Eisfischen nach Artikel 5: maximal 2 Angelruten;
 b.
-der Fischerei vom Ufer oder Boot aus im Klöntalersee: maximal 2 Angelruten, in diesem Fall darf keine zusätzliche Freiangel verwendet
+der Fischerei vom Ufer oder Boot aus im Klöntalersee: maximal 2
+Angelruten, in diesem Fall darf keine zusätzliche Freiangel verwendet
 werden;
 c.
-der Schleppangelfischerei nach den Bestimmungen von Artikel 8
-Absätze 1 und 2.
+der Schleppangelfischerei nach den Bestimmungen von Artikel 8 Absätze 1 und 2.
 3
 Zur Ausübung der Fischerei dürfen nur Angeln ohne Widerhaken verwendet werden, ausgenommen sind Patentinhaber mit einem Sachkundenachweis bei der Hegenen- und Schleppangelfischerei im Klöntalersee gemäss
 Artikel 7 und 8.
@@ -153,6 +155,8 @@ Artikel 7 und 8.
 Bei Verwendung von natürlichen Ködern oder von Lebensmitteln darf nur
 ein Einfachhaken ohne Widerhaken pro Anbissstelle verwendet werden,
 ausgenommen bei Verwendung von toten Köderfischen für die Schleppangelfischerei nach Artikel 8 Absätze 1 und 2.
+5
+Schuhe mit Filzsohlen sind zur Ausübung der Fischerei verboten. *
 Art. 7
 
 Hegenenfischerei
@@ -172,16 +176,18 @@ Schleppangelfischerei auf dem Klöntalersee
 
 1
 
-Bei der Schleppangelfischerei (Fischen vom fahrenden Boot aus) mit dem
-Zusatzpatent «Motorkraft» sind je Boot insgesamt höchstens fünf Anbissstellen mit einfachen Angelhaken mit oder ohne Widerhaken oder mehrendigen Angelhaken mit oder ohne Widerhaken erlaubt.
+Bei der Schleppangelfischerei (Fischen vom fahrenden Boot aus) sind je Inhaber des Zusatzpatentes «Schleppangelfischerei» insgesamt höchstens
+fünf Anbissstellen mit einfachen Angelhaken mit oder ohne Widerhaken oder
+mehrendigen Angelhaken mit oder ohne Widerhaken erlaubt. *
 2
-Bei der Schleppangelfischerei ohne das Zusatzpatent «Motorkraft» sind
-höchstens zwei Anbissstellen mit einfachem oder mehrendigen Angelhaken
-ohne Widerhaken erlaubt.
+Bei der Schleppangelfischerei ohne das Zusatzpatent «Schleppangelfischerei» sind höchstens zwei Anbissstellen mit einfachem oder mehrendigem Angelhaken ohne Widerhaken erlaubt. *
 3
-Bei der Schleppangelfischerei ist das Boot mit einem weissen Ball zu
-kennzeichnen. Der Ball muss einen Durchmesser von mindestens 30 cm
-aufweisen und von allen Seiten her sichtbar sein.
+Bei der Schleppangelfischerei ist das Boot mit einem weissen Ball zu kennzeichnen. Der Ball muss einen Durchmesser von mindestens 30 cm aufweisen und von allen Seiten her sichtbar sein.
+4
+Bei der Schleppangelfischerei darf bei der Verwendung eines einseitigen
+Auslegers dessen seitlicher Abstand zum Boot maximal 25 Meter betragen.
+Bei der Verwendung von beidseitigen Auslegern dürfen diese maximal 25
+Meter auseinander liegen *
 Art. 9
 
 Weitere Bestimmungen
@@ -215,22 +221,24 @@ Der Köderfischfang ist nur unter Wahrung der Schutzbestimmungen (Art.
 12 bis 18) gestattet.
 2
 Der Köderfischfang ist nur in stehenden Gewässern gestattet. Zum Fang
-darf auch eine Köderflasche verwendet werden.
+darf auch eine Köderflasche oder Köderreuse verwendet werden. In den
+Tankgräben (Näfels) sind Köderflaschen und Köderreusen verboten. *
 3
 Der Köderfischfang von Groppen ist auch in Fliessgewässern mit einem
 Köderfeumer gestattet.
 4
 Die Hälterung lebender Köderfische ist so zu handhaben, dass Schäden
 und Leiden sowie zu hohe Fischdichten und ungünstige Wasserwerte – ins besondere wegen Temperatur und Sauerstoffgehalt – vermieden werden.
+4
+
+VI E/31/3
 5
+
 Der Transport von lebenden Köderfischen zum Wasser hin oder vom
 Wasser weg ist verboten.
 6
 Nicht verwendete Köderfische sind wieder freizusetzen.
 
-4
-
-VI E/31/3
 2.4. Schutzbestimmungen
 Art. 12
 
@@ -252,10 +260,9 @@ a.
 im Mettlenseeli in Netstal, inklusive beider Ausläufe bis zur nördlichen
 Grenze des Mettlengutes und Fohrenbach (Gebiet der kantonalen
 Fischbrutanstalt);
-b.
-im Quellbach in Oberurnen, vom Ursprung bis zur Verbotstafel;
-c.
-im Rosenbordgraben in Niederurnen, vom Ursprung bis zur Einmündung in die Rauti;
+b. * ……
+c. * im Rosenbordgraben in Niederurnen, vom Ursprung bis nach seiner
+Unterquerung der Fronalpstrasse;
 d.
 im Allmeindbach in Leuggelbach, vom sogenannten Ruebstein bis zur
 Einmündung in den Vorbach;
@@ -292,6 +299,9 @@ in der Aufweitung Chli Gäsitschachen (renaturierte Linthstrecke, Index
 b.
 in der Rauti ab dem Wasserkraftwerk der Spinnerei Oberurnen bis
 oberhalb der Brücke der Espenstrasse in Niederurnen (letzte Autobrücke vor dem Jenny-Weiher).
+5
+
+VI E/31/3
 Art. 15
 
 Fangzeiten
@@ -299,27 +309,19 @@ Fangzeiten
 1
 
 Es gelten unter Beachtung örtlicher oder zeitlicher Einschränkungen folgende Fangzeiten:
-a.
-15. Januar bis 28. (29.) Februar: Stausee Garichte (Eisfischen);
-5
-
-VI E/31/3
+a. * 15. Januar bis 28. (29.) Februar: Stausee Garichti, Oberblegisee;
 b.
-c.
-d.
-
-e.
-f.
-
 1. April bis 30. September: in allen unter Buchstaben c–f nicht aufgeführten Gewässern und Gewässerabschnitten;
+c.
 1. April bis 31. Dezember: Klöntalersee;
+d.
 1. Mai bis 30. September: alle Bergseen inklusive allen Zuflüssen,
 Meerenbach, Mürtschenbach, Sulzbach, Brändenbach (Schwändital),
 Klön (mit allen Zuflüssen), Niedernbach, Stauweiher des EW Schwanden, Auernbach, Übelbach, Mühlebach (Engi), Krauchbach, Fätschbach (ohne Staubecken Urnerboden), Brummbach und Sandbach mit
 Zuflüssen;
-1. Mai bis 31. Dezember: Obersee, Oberblegisee und Talalpsee;
+e. * 1. Mai bis 31. Dezember: Obersee, Talalpsee;
+f.
 15. Mai bis 30. September: Rauti, ab dem Wasserkraftwerk der Spinnerei Oberurnen bis oberhalb der Brücke der Espenstrasse in Niederurnen (letzte Autobrücke vor dem Jenny-Weiher).
-
 Art. 16
 
 Schonzeiten
@@ -347,10 +349,9 @@ aufgehoben.
 Im Stausee in der Garichte ist die Schonzeit für Forellen und Saiblinge vom
 15. Januar bis 28. (29.) Februar aufgehoben.
 Art. 17
+1
 
 Schonmasse
-
-1
 
 Für die einzelnen Fischarten gelten folgende Schonmasse:
 a.
@@ -370,10 +371,15 @@ Hecht
 45 cm
 2
 Im Oberblegisee, Obersee und den Torfstichseen in Bilten ist das Schonmass für Hechte aufgehoben.
+
+6
+
+VI E/31/3
 Art. 18
-1
 
 Fangzahlbeschränkungen
+
+1
 
 Die höchstzulässige Fangzahl beträgt pro Fischer und pro Tag
 a.
@@ -383,11 +389,7 @@ b.
 15 Stück Felchen;
 c.
 bei allen anderen Fischarten (inkl. Köderfische) 25 Stück pro Art.
-6
-
-VI E/31/3
 2
-
 Gefangene Fische dürfen nicht ausgetauscht werden.
 
 2.5. Fischfangstatistik
@@ -439,6 +441,126 @@ geändert
 
 SBE 2015 59
 
+23.10.2018
+
+01.01.2019
+
+Art. 5 Abs. 1
+
+geändert
+
+SBE 2018 34
+
+23.10.2018
+
+01.01.2019
+
+Art. 5 Abs. 2
+
+geändert
+
+SBE 2018 34
+
+23.10.2018
+
+01.01.2019
+
+Art. 5 Abs. 3
+
+eingefügt
+
+SBE 2018 34
+
+23.10.2018
+
+01.01.2019
+
+Art. 6 Abs. 5
+
+eingefügt
+
+SBE 2018 34
+
+23.10.2018
+
+01.01.2019
+
+Art. 8 Abs. 1
+
+geändert
+
+SBE 2018 34
+
+23.10.2018
+
+01.01.2019
+
+Art. 8 Abs. 2
+
+geändert
+
+SBE 2018 34
+
+23.10.2018
+
+01.01.2019
+
+Art. 8 Abs. 4
+
+eingefügt
+
+SBE 2018 34
+
+23.10.2018
+
+01.01.2019
+
+Art. 11 Abs. 2
+
+geändert
+
+SBE 2018 34
+
+23.10.2018
+
+01.01.2019
+
+Art. 13 Abs. 1, b.
+
+aufgehoben
+
+SBE 2018 34
+
+23.10.2018
+
+01.01.2019
+
+Art. 13 Abs. 1, c.
+
+geändert
+
+SBE 2018 34
+
+23.10.2018
+
+01.01.2019
+
+Art. 15 Abs. 1, a.
+
+geändert
+
+SBE 2018 34
+
+23.10.2018
+
+01.01.2019
+
+Art. 15 Abs. 1, e.
+
+geändert
+
+SBE 2018 34
+
 8
 
 VI E/31/3
@@ -453,6 +575,126 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 5 Abs. 1
+
+23.10.2018
+
+01.01.2019
+
+geändert
+
+SBE 2018 34
+
+Art. 5 Abs. 2
+
+23.10.2018
+
+01.01.2019
+
+geändert
+
+SBE 2018 34
+
+Art. 5 Abs. 3
+
+23.10.2018
+
+01.01.2019
+
+eingefügt
+
+SBE 2018 34
+
+Art. 6 Abs. 5
+
+23.10.2018
+
+01.01.2019
+
+eingefügt
+
+SBE 2018 34
+
+Art. 8 Abs. 1
+
+23.10.2018
+
+01.01.2019
+
+geändert
+
+SBE 2018 34
+
+Art. 8 Abs. 2
+
+23.10.2018
+
+01.01.2019
+
+geändert
+
+SBE 2018 34
+
+Art. 8 Abs. 4
+
+23.10.2018
+
+01.01.2019
+
+eingefügt
+
+SBE 2018 34
+
+Art. 11 Abs. 2
+
+23.10.2018
+
+01.01.2019
+
+geändert
+
+SBE 2018 34
+
+Art. 13 Abs. 1, b.
+
+23.10.2018
+
+01.01.2019
+
+aufgehoben
+
+SBE 2018 34
+
+Art. 13 Abs. 1, c.
+
+23.10.2018
+
+01.01.2019
+
+geändert
+
+SBE 2018 34
+
+Art. 15 Abs. 1, a.
+
+23.10.2018
+
+01.01.2019
+
+geändert
+
+SBE 2018 34
+
+Art. 15 Abs. 1, e.
+
+23.10.2018
+
+01.01.2019
+
+geändert
+
+SBE 2018 34
 
 Art. 19 Abs. 6
 
