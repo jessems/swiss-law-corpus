@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.30.11"
 title: "Reglement über die Lebensmittelsicherheit"
 lang: "de"
-version: "2018-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.30.11/versions/5673/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.30.11/versions/5844/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6555"
 format: "lexwork"
 ---
@@ -15,15 +15,17 @@ Reglement über die Lebensmittelsicherheit
 
 (LMSR)
 
-vom 08.04.2014 (Fassung in Kraft getreten am 01.08.2018)
+vom 08.04.2014 (Fassung in Kraft getreten am 01.01.2019)
 
 Der Staatsrat des Kantons Freiburg
 
-gestützt auf das Bundesgesetz vom 9. Oktober 1992 über Lebensmittel und Gebrauchsgegenstände (LMG) und die dazugehörigen Ausführungsverordnungen;
+gestützt auf das Bundesgesetz vom 20. Juni 2014 über Lebensmittel und Gebrauchsgegenstände(LMG) und die dazugehörigen Ausführungsverordnungen;
 
 gestützt auf das Bundesgesetz vom 29. April 1998 über die Landwirtschaft und die dazugehörigen Ausführungsverordnungen;
 
 gestützt auf das Gesetz vom 13. Juni 2007 über die Lebensmittelsicherheit (LMSG);
+
+gestützt auf das Gesundheitsgesetz vom 16. November 1999 (GesG);
 
 auf Antrag der Direktion der Institutionen und der Land- und Forstwirtschaft,
 
@@ -41,17 +43,17 @@ beschliesst:
 
 ###### Art. 3 Geltungsbereich – Ausführung der Gesetzgebung über Lebensmittel und Gebrauchsgegenstände und der entsprechenden Gesetzgebung über die Landwirtschaft (Art. 1 und 2 LMSG)
 
-<sup>1</sup> Diesem Reglement sind alle Tätigkeiten unterstellt, die in den Geltungsbereich der Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände und der Bestimmungen der Bundesgesetzgebung über die Landwirtschaft fallen, soweit die landwirtschaftliche Produktion (tierische Primärproduktion) der Herstellung von Lebensmitteln dient.
+<sup>1</sup> Diesem Reglement sind alle Tätigkeiten unterstellt, die in den Geltungsbereich der Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände und der Bestimmungen der Bundesgesetzgebung über die Landwirtschaft fallen, soweit die landwirtschaftliche Produktion (Primärproduktion) der Herstellung von Lebensmitteln dient.
 
 <sup>2</sup> Das gilt insbesondere für:
 
 - a) die Kontrolle der Herstellung, der Behandlung, der Lagerung, des Transports, der Ein- und Ausfuhr und der Abgabe von Lebensmitteln und Gebrauchsgegenständen durch Inspektionen, Probenahmen und Analysen;
-- b) die amtstierärztliche Untersuchung auf den Betrieben, die Milchprüfung, die Kontrolle der tierischen Primärproduktion, die Schlachttier- und Fleischuntersuchung;
+- b) die amtstierärztliche Untersuchung auf den Betrieben, die Milchprüfung, die Kontrolle der Primärproduktion, die Schlachttier- und Fleischuntersuchung;
 - c) die Lebensmittelkontrollen, die gemäss Vereinbarung für Dritte durchgeführt werden (Art. 3 Abs. 2 Bst. d LMSG);
 - d) die Erteilung, die Sistierung und den Entzug von Bewilligungen;
 - e) die Stellungnahmen des Amts.
 
-<sup>3</sup> Das Trinkwasser sowie die öffentlichen Schwimm- und Strandbäder bleiben vorbehalten und werden in der Spezialgesetzgebung geregelt.
+<sup>3</sup> Das Trinkwasser bleibt vorbehalten und wird in der Spezialgesetzgebung geregelt.
 
 ###### Art. 4 Direktion (Art. 4 LMSG)
 
@@ -68,7 +70,7 @@ beschliesst:
 
 <sup>1</sup> Ein Mitglied der Direktion präsidiert die Kommission für Lebensmittelsicherheit (die Kommission).
 
-<sup>2</sup> Die Kommission tritt mindestens einmal jährlich, am Anfang des Jahres, zusammen.
+<sup>2</sup> …
 
 <sup>3</sup> Die Organisation und die Arbeitsweise der Kommission sowie die Entschädigung ihrer Mitglieder werden in den Erlassen über die Kommissionen des Staates geregelt.
 
@@ -92,7 +94,7 @@ beschliesst:
 
 <sup>2</sup> Im Bereich der Lebensmittel und Gebrauchsgegenstände hat sie oder er insbesondere folgende Aufgaben:
 
-- a) Leitung und Koordination der Inspektionstätigkeit in Betrieben des gesamten dem Lebensmittelrecht unterstellten Lebensmittelsektors mit Ausnahme der Schlacht- und Zerlegebetriebe nach Artikel 9 Abs. 2 Bst. c dieses Reglements, namentlich die Kontrolle der Herstellung von Lebensmitteln und Gebrauchsgegenständen, deren Behandlung, Lagerung, deren Transports, Inverkehrbringens, einschliesslich des Direktverkaufs auf Bauernhöfen und in Räumlichkeiten zum Filetieren von Fischen, sowie der hygienischen Verhältnisse, Räume, Einrichtungen und Fahrzeuge;
+- a) Leitung und Koordination der Inspektionstätigkeit in Betrieben des gesamten dem Lebensmittelrecht unterstellten Sektors mit Ausnahme der Schlacht- und Zerlegebetriebe nach Artikel 9 Abs. 2 Bst. c dieses Reglements, namentlich die Kontrolle der Herstellung von Lebensmitteln und Gebrauchsgegenständen, deren Behandlung, Lagerung, deren Transports, Inverkehrbringens, einschliesslich des Direktverkaufs auf Bauernhöfen und in Räumlichkeiten zum Filetieren von Fischen, sowie der hygienischen Verhältnisse, Räume, Einrichtungen und Fahrzeuge;
 - b) Leitung und Koordination der Tätigkeit bei den amtlichen Probenahmen und Analysen von Lebensmitteln und Gebrauchsgegenständen sowie der Tätigkeit im Rahmen von speziellen Aufträgen;
 - c) Leitung der Struktur von Laboratorien, die dem Amt zugewiesen ist, und Koordination deren Tätigkeit;
 - d) Leitung und Koordination der Tätigkeit zur Kontrolle der Konformität von in Verkehr gebrachten Lebensmitteln und Gebrauchsgegenständen, namentlich indem ihre Zusammensetzung, ihre Kennzeichnung und ihr Anpreisen kontrolliert wird;
@@ -103,6 +105,7 @@ beschliesst:
 - i) Verfügen der vom Lebensmittelrecht vorgeschriebenen Massnahmen;
 - j) Leitung und Koordination der Untersuchungen in Fällen von lebensmittelbedingten Gruppenerkrankungen;
 - k) Information der Öffentlichkeit und Abgabe von Verhaltensempfehlungen in Zusammenarbeit mit der Direktion für Gesundheit und Soziales, wenn die Gesundheit der Konsumentinnen und Konsumenten gefährdet ist.
+- l) Kontrolle der Primärproduktion von Lebensmitteln pflanzlicher Herkunft.
 
 ###### Art. 9 Kantonstierärztin oder Kantonstierarzt (Art. 7 LMSG)
 
@@ -214,6 +217,44 @@ beschliesst:
 
 <sup>4</sup> Die Überprüfung der den Jägerinnen und Jägern angebotenen Ausbildungen und des Ablaufs der Erstkontrolle ist primär die Aufgabe des Amtes.
 
+###### Art. 18a Öffentlich zugängliche Bäder – Baubewilligung
+
+<sup>1</sup> Im Baubewilligungsverfahren nach der Bau- und Raumplanungsgesetzgebung gibt das Amt sein Gutachten ab. Hierfür benötigt es folgende Unterlagen:
+
+- a) einen Plan des Schwimmbads oder des Bads und einen Beschrieb der Behandlung des Wassers;
+- b) einen Beschrieb der Art der verwendeten chemischen Produkte;
+- c) Daten über die Aufnahmekapazität für Badegäste.
+
+###### Art. 18b Öffentlich zugängliche Bäder – Selbstkontrolle und amtliche Kontrolle
+
+<sup>1</sup> Die Ergebnisse der Kontrollen und besondere Ereignisse müssen unter Angabe des Datums in ein Kontrollheft eingetragen werden. Das Heft muss auf Verlangen der Aufsichtsbehörden vorgelegt und mindestens 5 Jahre ab dem Zeitpunkt der letzten Eintragung aufbewahrt werden.
+
+<sup>2</sup> Das Amt inspiziert die Schwimmbäder und weiteren Bäder, kontrolliert ihren Unterhalt und entnimmt Wasserproben.
+
+###### Art. 18c Öffentlich zugängliche Bäder – Einschränkung des Zutritts
+
+<sup>1</sup> Das Personal der Badeanstalten befolgt die Weisungen des Kantonsarztamtes über das Verbot des Zutritts zu Schwimmbädern und weiteren öffentlich zugänglichen Bädern.
+
+<sup>2</sup> Hinweisschilder müssen die Benützerinnen und Benützer auf die mit dem Baden verbundenen Gefahren aufmerksam machen.
+
+###### Art. 18d Strandbäder – Begriff und Badestellen
+
+<sup>1</sup> Als Strandbäder gelten zum Baden geeignete und zu den öffentlichen Sachen gehörende Plätze an See- und Flussufern, wenn sie mit einer entsprechenden Infrastruktur ausgerüstet sind, die von der öffentlich-rechtlichen Körperschaft, der das Grundstück gehört, zur Verfügung gestellt wird (Duschen, Kabinen, Sanitäranlagen).
+
+<sup>2</sup> Das Amt bestimmt die Badestellen, die in das Programm der Europäischen Umweltagentur aufgenommen werden sollen (EUA-Stellen). Die Probenahmen werden den Anforderungen der EUA angepasst.
+
+###### Art. 18e Strandbäder – Untersuchung des Wassers
+
+<sup>1</sup> Die öffentlich-rechtliche Körperschaft entnimmt ein- oder zweimal jährlich während der Badesaison Wasserproben und lässt sie durch das Amt nach dessen Weisungen untersuchen. Dieses fügt seinem Untersuchungsbericht die Massnahmen bei, die in den Empfehlungen des Bundesamts für Umwelt und des Bundesamts für Gesundheit zur Untersuchung und Beurteilung der Badewasserqualität von See- und Flussbädern vorgesehen sind.
+
+<sup>2</sup> An EUA-Stellen werden grundsätzlich viermal jährlich Proben entnommen.
+
+###### Art. 18f Strandbäder – Verpflichtungen der öffentlich-rechtlichen Körperschaft
+
+<sup>1</sup> Die öffentlich-rechtliche Körperschaft führt die vom Amt vorgeschriebenen Massnahmen aus, namentlich was die Information der Benützerinnen und Benützer über die mit dem Baden verbundenen Gefahren angeht.
+
+<sup>2</sup> Das Amt informiert die Öffentlichkeit regelmässig über die Qualität der Strandbäder des Kantons.
+
 ###### Art. 19 Polizeiliche Massnahmen und polizeilicher Zwang (Art. 10 LMSG)
 
 <sup>1</sup> Als Beamtinnen oder Beamte der Gerichtspolizei können die Kontrollorgane des Amts bei der Ausübung ihrer Tätigkeit die polizeilichen Massnahmen nach der Gesetzgebung über die Kantonspolizei und über das Strafverfahren ergreifen und polizeilichen Zwang ausüben.
@@ -226,7 +267,7 @@ beschliesst:
 
 <sup>1</sup> Der Tarif der Kosten des Amts wird in einer besonderen Verordnung geregelt.
 
-<sup>2</sup> Sie beinhalten namentlich die Gebühren, die für die tierische Primärproduktion in Anwendung dieses Reglements erhoben werden.
+<sup>2</sup> Sie beinhalten namentlich die Gebühren, die für die Primärproduktion in Anwendung dieses Reglements erhoben werden.
 
 <sup>3</sup> …
 
@@ -269,12 +310,33 @@ beschliesst:
 | 26.06.2018 | Art. 17 Abs. 3 | geändert | 01.08.2018 | 2018_049 |
 | 26.06.2018 | Art. 18 Abs. 1<sup>ter</sup> | eingefügt | 01.08.2018 | 2018_049 |
 | 26.06.2018 | Art. 18 Abs. 3 | geändert | 01.08.2018 | 2018_049 |
+| 04.12.2018 | Ingress | geändert | 01.01.2019 | 2018_111 |
+| 04.12.2018 | Art. 3 Abs. 1 | geändert | 01.01.2019 | 2018_111 |
+| 04.12.2018 | Art. 3 Abs. 2, b) | geändert | 01.01.2019 | 2018_111 |
+| 04.12.2018 | Art. 3 Abs. 3 | geändert | 01.01.2019 | 2018_111 |
+| 04.12.2018 | Art. 5 Abs. 2 | aufgehoben | 01.01.2019 | 2018_111 |
+| 04.12.2018 | Art. 8 Abs. 2, a) | geändert | 01.01.2019 | 2018_111 |
+| 04.12.2018 | Art. 8 Abs. 2, l) | eingefügt | 01.01.2019 | 2018_111 |
+| 04.12.2018 | Art. 18a | eingefügt | 01.01.2019 | 2018_111 |
+| 04.12.2018 | Art. 18b | eingefügt | 01.01.2019 | 2018_111 |
+| 04.12.2018 | Art. 18c | eingefügt | 01.01.2019 | 2018_111 |
+| 04.12.2018 | Art. 18d | eingefügt | 01.01.2019 | 2018_111 |
+| 04.12.2018 | Art. 18e | eingefügt | 01.01.2019 | 2018_111 |
+| 04.12.2018 | Art. 18f | eingefügt | 01.01.2019 | 2018_111 |
+| 04.12.2018 | Art. 20 Abs. 2 | geändert | 01.01.2019 | 2018_111 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 08.04.2014 | 01.05.2014 | 2014_038 |
+| Ingress | geändert | 04.12.2018 | 01.01.2019 | 2018_111 |
+| Art. 3 Abs. 1 | geändert | 04.12.2018 | 01.01.2019 | 2018_111 |
+| Art. 3 Abs. 2, b) | geändert | 04.12.2018 | 01.01.2019 | 2018_111 |
+| Art. 3 Abs. 3 | geändert | 04.12.2018 | 01.01.2019 | 2018_111 |
+| Art. 5 Abs. 2 | aufgehoben | 04.12.2018 | 01.01.2019 | 2018_111 |
+| Art. 8 Abs. 2, a) | geändert | 04.12.2018 | 01.01.2019 | 2018_111 |
+| Art. 8 Abs. 2, l) | eingefügt | 04.12.2018 | 01.01.2019 | 2018_111 |
 | Art. 17 | geändert | 06.06.2016 | 01.07.2016 | 2016_085 |
 | Art. 17 Abs. 1 | geändert | 26.06.2018 | 01.08.2018 | 2018_049 |
 | Art. 17 Abs. 2 | geändert | 26.06.2018 | 01.08.2018 | 2018_049 |
@@ -282,4 +344,11 @@ beschliesst:
 | Art. 18 | geändert | 06.06.2016 | 01.07.2016 | 2016_085 |
 | Art. 18 Abs. 1<sup>ter</sup> | eingefügt | 26.06.2018 | 01.08.2018 | 2018_049 |
 | Art. 18 Abs. 3 | geändert | 26.06.2018 | 01.08.2018 | 2018_049 |
+| Art. 18a | eingefügt | 04.12.2018 | 01.01.2019 | 2018_111 |
+| Art. 18b | eingefügt | 04.12.2018 | 01.01.2019 | 2018_111 |
+| Art. 18c | eingefügt | 04.12.2018 | 01.01.2019 | 2018_111 |
+| Art. 18d | eingefügt | 04.12.2018 | 01.01.2019 | 2018_111 |
+| Art. 18e | eingefügt | 04.12.2018 | 01.01.2019 | 2018_111 |
+| Art. 18f | eingefügt | 04.12.2018 | 01.01.2019 | 2018_111 |
 | Art. 20 | geändert | 19.08.2014 | 01.09.2014 | 2014_064 |
+| Art. 20 Abs. 2 | geändert | 04.12.2018 | 01.01.2019 | 2018_111 |

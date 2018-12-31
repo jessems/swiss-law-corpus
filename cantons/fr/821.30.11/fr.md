@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.30.11"
 title: "Reglement über die Lebensmittelsicherheit"
 lang: "fr"
-version: "2018-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.30.11/versions/5673/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.30.11/versions/5844/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6555"
 format: "lexwork"
 ---
@@ -15,15 +15,17 @@ Règlement sur la sécurité alimentaire
 
 (RSAl)
 
-du 08.04.2014 (version entrée en vigueur le 01.08.2018)
+du 08.04.2014 (version entrée en vigueur le 01.01.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
-Vu la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels (LDAl) et ses ordonnances d'exécution;
+Vu la loi fédérale du 20 juin 2014 sur les denrées alimentaires et les objets usuels (LDAl) et ses ordonnances d'exécution;
 
 Vu la loi fédérale du 29 avril 1998 sur l'agriculture et ses ordonnances d'exécution;
 
 Vu la loi du 13 juin 2007 sur la sécurité alimentaire (LSAl);
+
+Vu la loi du 16 novembre 1999 sur la santé (LSan);
 
 Sur la proposition de la Direction des institutions, de l'agriculture et des forêts,
 
@@ -41,17 +43,17 @@ Arrête:
 
 ###### Art. 3 Champ d'application – Exécution de la législation sur les denrées alimentaires et les objets usuels et de la législation sur l'agriculture y relative (art. 1 et 2 LSAl)
 
-<sup>1</sup> Sont soumises au présent règlement toutes les activités qui tombent dans le champ d'application de la législation fédérale sur les denrées alimentaires et les objets usuels ainsi que des dispositions de la législation fédérale sur l'agriculture dans la mesure où la production agricole (production primaire d'origine animale) est destinée à la fabrication de denrées alimentaires.
+<sup>1</sup> Sont soumises au présent règlement toutes les activités qui tombent dans le champ d'application de la législation fédérale sur les denrées alimentaires et les objets usuels ainsi que des dispositions de la législation fédérale sur l'agriculture dans la mesure où la production agricole (production primaire) est destinée à la fabrication de denrées alimentaires.
 
 <sup>2</sup> Sont concernés en particulier:
 
 - a) le contrôle, par des inspections, des prélèvements et des analyses, de la fabrication, du traitement, de l'entreposage, du transport, de l'importation, de l'exportation et de la distribution des denrées alimentaires et des objets usuels;
-- b) le contrôle vétérinaire officiel des exploitations ainsi que le contrôle du lait, de la production primaire d'origine animale, du bétail de boucherie et des viandes;
+- b) le contrôle vétérinaire officiel des exploitations ainsi que le contrôle du lait, de la production primaire, du bétail de boucherie et des viandes;
 - c) le contrôle des denrées alimentaires effectué en faveur de tiers (art. 3 al. 2 let. d LSAl) selon convention;
 - d) les autorisations, les suspensions et les retraits;
 - e) les préavis émis par le Service.
 
-<sup>3</sup> Les domaines de l'eau potable ainsi que des piscines et des plages de baignade publiques sont réservés et relèvent d'une législation spécifique.
+<sup>3</sup> Le domaine de l'eau potable est réservé et relève d'une législation spéciale.
 
 ###### Art. 4 Direction (art. 4 LSAl)
 
@@ -68,7 +70,7 @@ Arrête:
 
 <sup>1</sup> La Commission de la sécurité alimentaire (ci-après: la Commission) est présidée par un membre de la Direction.
 
-<sup>2</sup> Elle siège au moins une fois par an, en début d'année.
+<sup>2</sup> …
 
 <sup>3</sup> L'organisation et le fonctionnement de la Commission ainsi que l'indemnisation de ses membres sont régis par la réglementation relative aux commissions de l'Etat.
 
@@ -92,7 +94,7 @@ Arrête:
 
 <sup>2</sup> Dans le domaine des denrées alimentaires et des objets usuels, il lui incombe en particulier:
 
-- a) de diriger et de coordonner les activités d'inspection des établissements de tout le secteur alimentaire soumis au droit alimentaire, à l'exception des établissements d'abattage et de découpe mentionnés à l'article 9 al. 2 let. c du présent règlement, notamment de contrôler la fabrication des denrées alimentaires et des objets usuels, leur traitement, leur entreposage, leur transport, leur mise sur le marché, y compris la vente directe dans les fermes et les locaux de filetage des poissons, leurs conditions d'hygiène, les locaux, les installations et les véhicules;
+- a) de diriger et de coordonner les activités d'inspection des établissements de tout le secteur soumis au droit alimentaire, à l'exception des établissements d'abattage et de découpe mentionnés à l'article 9 al. 2 let. c du présent règlement, notamment de contrôler la fabrication des denrées alimentaires et des objets usuels, leur traitement, leur entreposage, leur transport, leur mise sur le marché, y compris la vente directe dans les fermes et les locaux de filetage des poissons, leurs conditions d'hygiène, les locaux, les installations et les véhicules;
 - b) de diriger et de coordonner les activités de prélèvement et d'analyse officiels des denrées alimentaires et des objets usuels et/ou celles qui sont effectuées dans le cadre de mandats particuliers;
 - c) de diriger la structure de laboratoires rattachée au Service et d'en coordonner les activités;
 - d) de diriger et de coordonner les activités du contrôle de la conformité des denrées alimentaires et des objets usuels mis sur le marché, notamment en en contrôlant la composition, l'étiquetage et la publicité y relative;
@@ -103,6 +105,7 @@ Arrête:
 - i) de prononcer les mesures prescrites par le droit alimentaire;
 - j) de diriger et de coordonner les enquêtes en cas de foyers de toxi-infections en relation avec des denrées alimentaires;
 - k) en collaboration avec la Direction de la santé et des affaires sociales, d'informer le public et de lui recommander le comportement à adopter lorsqu'un danger pour la santé menace les consommateurs.
+- l) de contrôler la production primaire d'origine végétale en vue de l'obtention de denrées alimentaires.
 
 ###### Art. 9 Vétérinaire cantonal-e (art. 7 LSAl)
 
@@ -214,6 +217,44 @@ Arrête:
 
 <sup>4</sup> La vérification des formations dispensées aux chasseurs et chasseuses et du déroulement des contrôles initiaux incombent en premier lieu au Service.
 
+###### Art. 18a Installations de baignade accessibles au public – Permis de construire
+
+<sup>1</sup> Le Service délivre son préavis lors de la procédure de permis de construire, conformément à la législation sur l'aménagement du territoire et les constructions. A cet effet, il doit disposer des documents suivants:
+
+- a) un plan de la piscine ou de l'installation de baignade et une description du traitement de l'eau;
+- b) une description de la nature des produits chimiques utilisés;
+- c) les données relatives à la capacité d'accueil de visiteurs et visiteuses.
+
+###### Art. 18b Installations de baignade accessibles au public – Autocontrôle et contrôle officiel
+
+<sup>1</sup> Les résultats des contrôles ainsi que les événements particuliers doivent être consignés, avec l'indication de la date, dans un carnet de contrôle. Le carnet doit être produit à la demande des autorités de surveillance et conservé au moins cinq ans à compter de la dernière inscription.
+
+<sup>2</sup> Le Service inspecte les piscines et les autres installations de baignade, contrôle leur entretien et prélève des échantillons d'eau.
+
+###### Art. 18c Installations de baignade accessibles au public – Restrictions d'accès
+
+<sup>1</sup> Le personnel des établissements de bains applique les instructions du Service du médecin cantonal relatives à l'interdiction d'accéder aux piscines ou autres installations de baignade accessibles au public.
+
+<sup>2</sup> Des panneaux doivent attirer l'attention des usagers et usagères sur les risques liés à la baignade.
+
+###### Art. 18d Plages de baignade – Définition et sites
+
+<sup>1</sup> Sont considérés comme plages de baignade les lieux propres à la baignade situés au bord des lacs et des fleuves et appartenant au domaine public, lorsqu'ils sont équipés d'une infrastructure correspondante fournie par la collectivité publique propriétaire du fonds (douches, cabines et services sanitaires).
+
+<sup>2</sup> Le Service désigne les sites à intégrer dans le programme de l'Agence européenne pour l'environnement (site dit AEE). Les prélèvements sont adaptés aux exigences de l'AEE.
+
+###### Art. 18e Plages de baignade – Analyse de l'eau
+
+<sup>1</sup> La collectivité publique prélève des échantillons d'eau une ou deux fois par année pendant la saison des baignades et les fait analyser par le Service, selon ses instructions. Celui-ci joint à son rapport d'analyse les mesures prévues par les recommandations concernant l'analyse et l'évaluation de la qualité des eaux de baignade des lacs et rivières édictées par l'Office fédéral de l'environnement et l'Office fédéral de la santé publique.
+
+<sup>2</sup> Pour les sites dit AEE, des prélèvements sont faits en principe quatre fois par année.
+
+###### Art. 18f Plages de baignade – Obligations de la collectivité publique
+
+<sup>1</sup> La collectivité publique exécute les mesures prescrites par le Service, notamment en matière d'information des usagers et usagères sur les risques liés à la baignade.
+
+<sup>2</sup> Le Service informe régulièrement le public sur la qualité des plages du canton.
+
 ###### Art. 19 Mesures de police et de contrainte (art. 10 LSAl)
 
 <sup>1</sup> En leur qualité d'agent ou d'agente de la police judiciaire, les organes de contrôle du Service peuvent prendre, dans l'exercice de leurs fonctions, les mesures de police et de contrainte prévues par la législation sur la Police cantonale et sur la procédure pénale.
@@ -226,7 +267,7 @@ Arrête:
 
 <sup>1</sup> Le tarif des frais du Service fait l'objet d'une ordonnance spécifique.
 
-<sup>2</sup> Ils comprennent notamment les émoluments auxquels est soumise la production primaire animale en application du présent règlement.
+<sup>2</sup> Ils comprennent notamment les émoluments auxquels est soumise la production primaire en application du présent règlement.
 
 <sup>3</sup> …
 
@@ -269,12 +310,33 @@ Arrête:
 | 26.06.2018 | Art. 17 al. 3 | modifié | 01.08.2018 | 2018_049 |
 | 26.06.2018 | Art. 18 al. 1<sup>ter</sup> | introduit | 01.08.2018 | 2018_049 |
 | 26.06.2018 | Art. 18 al. 3 | modifié | 01.08.2018 | 2018_049 |
+| 04.12.2018 | Préambule | modifié | 01.01.2019 | 2018_111 |
+| 04.12.2018 | Art. 3 al. 1 | modifié | 01.01.2019 | 2018_111 |
+| 04.12.2018 | Art. 3 al. 2, b) | modifié | 01.01.2019 | 2018_111 |
+| 04.12.2018 | Art. 3 al. 3 | modifié | 01.01.2019 | 2018_111 |
+| 04.12.2018 | Art. 5 al. 2 | abrogé | 01.01.2019 | 2018_111 |
+| 04.12.2018 | Art. 8 al. 2, a) | modifié | 01.01.2019 | 2018_111 |
+| 04.12.2018 | Art. 8 al. 2, l) | introduit | 01.01.2019 | 2018_111 |
+| 04.12.2018 | Art. 18a | introduit | 01.01.2019 | 2018_111 |
+| 04.12.2018 | Art. 18b | introduit | 01.01.2019 | 2018_111 |
+| 04.12.2018 | Art. 18c | introduit | 01.01.2019 | 2018_111 |
+| 04.12.2018 | Art. 18d | introduit | 01.01.2019 | 2018_111 |
+| 04.12.2018 | Art. 18e | introduit | 01.01.2019 | 2018_111 |
+| 04.12.2018 | Art. 18f | introduit | 01.01.2019 | 2018_111 |
+| 04.12.2018 | Art. 20 al. 2 | modifié | 01.01.2019 | 2018_111 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 08.04.2014 | 01.05.2014 | 2014_038 |
+| Préambule | modifié | 04.12.2018 | 01.01.2019 | 2018_111 |
+| Art. 3 al. 1 | modifié | 04.12.2018 | 01.01.2019 | 2018_111 |
+| Art. 3 al. 2, b) | modifié | 04.12.2018 | 01.01.2019 | 2018_111 |
+| Art. 3 al. 3 | modifié | 04.12.2018 | 01.01.2019 | 2018_111 |
+| Art. 5 al. 2 | abrogé | 04.12.2018 | 01.01.2019 | 2018_111 |
+| Art. 8 al. 2, a) | modifié | 04.12.2018 | 01.01.2019 | 2018_111 |
+| Art. 8 al. 2, l) | introduit | 04.12.2018 | 01.01.2019 | 2018_111 |
 | Art. 17 | modifié | 06.06.2016 | 01.07.2016 | 2016_085 |
 | Art. 17 al. 1 | modifié | 26.06.2018 | 01.08.2018 | 2018_049 |
 | Art. 17 al. 2 | modifié | 26.06.2018 | 01.08.2018 | 2018_049 |
@@ -282,4 +344,11 @@ Arrête:
 | Art. 18 | modifié | 06.06.2016 | 01.07.2016 | 2016_085 |
 | Art. 18 al. 1<sup>ter</sup> | introduit | 26.06.2018 | 01.08.2018 | 2018_049 |
 | Art. 18 al. 3 | modifié | 26.06.2018 | 01.08.2018 | 2018_049 |
+| Art. 18a | introduit | 04.12.2018 | 01.01.2019 | 2018_111 |
+| Art. 18b | introduit | 04.12.2018 | 01.01.2019 | 2018_111 |
+| Art. 18c | introduit | 04.12.2018 | 01.01.2019 | 2018_111 |
+| Art. 18d | introduit | 04.12.2018 | 01.01.2019 | 2018_111 |
+| Art. 18e | introduit | 04.12.2018 | 01.01.2019 | 2018_111 |
+| Art. 18f | introduit | 04.12.2018 | 01.01.2019 | 2018_111 |
 | Art. 20 | modifié | 19.08.2014 | 01.09.2014 | 2014_064 |
+| Art. 20 al. 2 | modifié | 04.12.2018 | 01.01.2019 | 2018_111 |
