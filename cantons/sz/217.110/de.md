@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "217.110"
 title: "Einführungsgesetz zum Schweizerischen Obligationenrecht"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/83715/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/83718/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16949"
 format: "pdf-layout"
 ---
@@ -96,35 +96,47 @@ Der Wechsel- und Checkprotest wird durch den Betreibungsbeamten erhoben (Art. 10
 
 # Ill. Miete und Pacht[^11]
 
-###### § 10 1. Schlichtungsbehörden – a) Organisation
+###### § 10[^12] 1. Schlichtungsbehörden – a) Trägerschaft
 
 <sup>1</sup> Jeder Bezirk hat eine Schlichtungsbehörde.
 
-<sup>2</sup> Mehrere Bezirke können durch öffentlichrechtliche Vereinbarung eine gemeinsame Schlichtungsbehörde bilden.
+<sup>2</sup> Mehrere Bezirke können eine gemeinsame Schlichtungsbehörde führen.
 
-###### § 11 b) Wahl
+###### § 10a[^13] b) Zusammenarbeit
+
+<sup>1</sup> Führen mehrere Bezirke eine gemeinsame Schlichtungsbehörde, vereinbaren die Bezirksräte die Zusammenarbeit, den Sitz der Schlichtungsbehörde, die anwendbare Dienst- und Gehaltsordnung, die Aufteilung der Kosten, die Haushaltsführung und die Kündigung sowie weitere Einzelheiten der Zusammenarbeit. Die Vereinbarung bedarf der Genehmigung des Regierungsrates. Dieser hört vorgängig das Kantonsgericht an.
+
+<sup>2</sup> Die Bezirksräte setzen eine gemeinsame Kommission ein. Diese bereitet die Wahl des Präsidenten, des Vizepräsidenten, der Mitglieder und Ersatzmitglieder sowie die Ernennung der Sekretäre vor.
+
+<sup>3</sup> Die Bezirksräte können die Aufgabe der Kommission an die Gerichtskommission gemäss § 29b des Justizgesetzes übertragen.
+
+###### § 11[^14] c) Bestand und Wahl
 
 <sup>1</sup> Der Bezirksrat wählt für eine vierjährige Amtsdauer den Präsidenten, den Vizepräsidenten sowie auf Vorschlag der Vermieter- und der Mieterverbände je ein Mitglied und je ein Ersatzmitglied.
 
 <sup>2</sup> Er ernennt einen oder mehrere Sekretäre mit juristischer Erfahrung.
 
-###### § 12 c) Besetzung
+<sup>3</sup> Führen mehrere Bezirke eine gemeinsame Schlichtungsbehörde, erfolgt die Wahl und die Ernennung durch die Bezirksräte gemeinsam. Diese können die Zahl der Vizepräsidenten, der Mitglieder und Ersatzmitglieder auf je zwei erhöhen. Sie hören vorgängig die Schlichtungsbehörde an.
+
+###### § 12[^15] d) Besetzung
 
 <sup>1</sup> Die Schlichtungsbehörde amtet unter dem Vorsitz des Präsidenten oder des Vizepräsidenten mit je einem Vertreter der Vermieter und der Mieter.
 
 <sup>2</sup> Der Sekretär kann mit beratender Stimme an den Verhandlungen teilnehmen.
 
-###### § 13[^12] d) Zuständigkeit
+###### § 13[^16] e) Zuständigkeit
 
 <sup>1</sup> Die Schlichtungsstelle ist in den vom Bundesrecht bezeichneten Fällen zuständig.
 
 <sup>2</sup> Sie ist Hinterlegungsstelle für Mietzinse (Art. 259g Abs. 1 OR).
 
-###### § 14 e) Aufsicht
+###### § 14[^17] f) Aufsicht
 
-Die Schlichtungsbehörde steht unter der Aufsicht des Bezirksgerichtspräsidenten.
+<sup>1</sup> Die Schlichtungsbehörde steht unter der Aufsicht des Bezirksgerichtspräsidenten.
 
-###### § 15 f) Kosten
+<sup>2</sup> Führen mehrere Bezirke eine gemeinsame Schlichtungsbehörde, bezeichnet das Kantonsgericht einen der Bezirksgerichtspräsidenten als Aufsichtsbehörde.
+
+###### § 15[^18] g) Kosten
 
 Die Kosten der Schlichtungsbehörde trägt der Bezirk.
 
@@ -134,7 +146,7 @@ Das Volkswirtschaftsdepartement
 
 - a) vollzieht das Bundesgesetz über Rahmenmietverträge und deren Allgemeinverbindlicherklärung, soweit dieses Gesetz und das Bundesgesetz nichts anderes vorsehen;
 - b) genehmigt Formulare zur Mitteilung von Kündigungen sowie Mietzinserhöhungen und anderen einseitigen Vertragsänderungen (Art. 266l und 269d OR);
-- c) erstellt nach Anhörung des Vermieter- und des Mieterverbandes Formulare zur Mitteilung von Kündigungen sowie Mietzinserhöhungen und anderen einseitigen Vertragsänderungen (Art. 9 und 19 VMWG[^13]);
+- c) erstellt nach Anhörung des Vermieter- und des Mieterverbandes Formulare zur Mitteilung von Kündigungen sowie Mietzinserhöhungen und anderen einseitigen Vertragsänderungen (Art. 9 und 19 VMWG[^19]);
 - d) veröffentlicht periodisch die Zusammensetzung der Schlichtungsbehörden (Art. 22 Abs. 2 VMWG );
 - e) sorgt für die Weiterbildung der Mitglieder der Schlichtungsbehörden;
 - f) erstattet dem Eidgenössischen Volkswirtschaftsdepartement Bericht über die Tätigkeit der Schlichtungsbehörden (Art. 23 Abs. 1 VMWG).
@@ -143,52 +155,52 @@ Das Volkswirtschaftsdepartement
 
 Die richterlichen Behörden lassen dem eidgenössischen und dem kantonalen Volkswirtschaftsdepartement je ein Doppel ihrer Urteile über angefochtene Mietzinse und andere Forderungen aus Mietvertrag zukommen (Art. 23 Abs. 2 VMWG).
 
-###### § 18[^14]
+###### § 18[^20]
 
-###### § 18a[^15]
+###### § 18a[^21]
 
-###### § 18b[^16]
+###### § 18b[^22]
 
-###### § 18c[^17]
+###### § 18c[^23]
 
-###### § 18d[^18]
+###### § 18d[^24]
 
-###### § 18e[^19]
+###### § 18e[^25]
 
-# IV. Bestimmungen zu den Ergänzungs- und Ausführungserlassen 20
+# IV. Bestimmungen zu den Ergänzungs- und Ausführungserlassen[^26]
 
-###### § 19[^21] 1. Zuständigkeit – a) Kantonsgericht als einzige Instanz
+###### § 19[^27] 1. Zuständigkeit – a) Kantonsgericht als einzige Instanz
 
 <sup>1</sup> Das Kantonsgericht ist einzige kantonale Instanz gemäss Art. 5 der Schweizerischen Zivilprozessordnung.
 
 <sup>2</sup> Die summarischen Verfahren können präsidial behandelt werden.
 
-###### § 20[^22]
+###### § 20[^28]
 
-###### § 20a[^23] c) Verwaltungsgericht
+###### § 20a[^29] c) Verwaltungsgericht
 
 Das Verwaltungsgericht beurteilt als einzige Instanz Beschwerden gegen Verfügungen des kantonalen Handelsregisters.
 
-###### § 21[^24]
+###### § 21[^30]
 
-###### § 22[^25]
+###### § 22[^31]
 
-# V. Reisenden- und Marktgewerbe[^26]
+# V. Reisenden- und Marktgewerbe[^32]
 
-###### § 22a[^27] Zuständige Behörde
+###### § 22a[^33] Zuständige Behörde
 
 Die vom Regierungsrat bezeichnete Amtsstelle
 
-- a) ist die zuständige kantonale Behörde nach dem Bundesgesetz über das Gewerbe der Reisenden vom 23. März 2001;[^28]
+- a) ist die zuständige kantonale Behörde nach dem Bundesgesetz über das Gewerbe der Reisenden vom 23. März 2001;[^34]
 - b) vollzieht die für das Reisenden- und Schaustellergewerbe sowie für Zirkusse geltenden Vorschriften der Bundesgesetzgebung, soweit diese nicht den Bund als zuständig erklärt.
 
-###### § 22b[^29] Marktaufsicht
+###### § 22b[^35] Marktaufsicht
 
 <sup>1</sup> Der Gemeinderat beaufsichtigt das Marktgewerbe. Die Polizeiorgane vollziehen die Aufsicht.
 
 <sup>2</sup> Er bewilligt die Ansetzung von Jahr-, Monats- und Wochenmärkten und legt unter Vorbehalt der Zustimmung der Strassenträger und Grundeigentümer das Marktgelände fest.
 
-<sup>3</sup> Er erlässt nach Massgabe des Bundesgesetzes über den Binnenmarkt vom 6. Oktober 1995[^30] ein Marktreglement, das der Genehmigung des Regierungsrates bedarf. Darin regelt er namentlich:
+<sup>3</sup> Er erlässt nach Massgabe des Bundesgesetzes über den Binnenmarkt vom 6. Oktober 1995[^36] ein Marktreglement, das der Genehmigung des Regierungsrates bedarf. Darin regelt er namentlich:
 
 - a) die Marktorganisation;
 - b) die Standplatzbenutzung;
@@ -196,40 +208,40 @@ Die vom Regierungsrat bezeichnete Amtsstelle
 - d) die Benutzungsgebühren;
 - e) die Verwaltungsmassnahmen.
 
-# VI. Schlussbestimmungen[^31]
+# VI. Schlussbestimmungen[^37]
 
-###### § 23[^32]
+###### § 23[^38]
 
-###### § 24[^33] 2. Referendum, Genehmigung
+###### § 24[^39] 2. Referendum, Genehmigung
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Der Regierungsrat holt die Genehmigung des Bundesrates ein.
 
-###### § 25[^34][^35] 3. Veröffentlichung, Aufhebung bisherigen Rechts
+###### § 25[^40][^41] 3. Veröffentlichung, Aufhebung bisherigen Rechts
 
-<sup>1</sup> Dieses Gesetz wird im Amtsblatt veröffentlicht und nach Inkraftsetzung durch den Regierungsrat in die Gesetzsammlung aufgenommen.[^36]
+<sup>1</sup> Dieses Gesetz wird im Amtsblatt veröffentlicht und nach Inkraftsetzung durch den Regierungsrat in die Gesetzsammlung aufgenommen.[^42]
 
-<sup>2</sup> Auf den Zeitpunkt des Inkrafttretens wird die Vollzugsverordnung vom 29. Juni 1971 zum Schweizerischen Obligationenrecht und den dazugehörenden Ergänzungs- und Ausführungserlassen[^37] aufgehoben.
+<sup>2</sup> Auf den Zeitpunkt des Inkrafttretens wird die Vollzugsverordnung vom 29. Juni 1971 zum Schweizerischen Obligationenrecht und den dazugehörenden Ergänzungs- und Ausführungserlassen[^43] aufgehoben.
 
 <sup>3</sup> Auf den Zeitpunkt des Inkrafttretens der Änderung vom 4. September 1996 werden aufgehoben:
 
-- a) Kantonale Vollzugsverordnung zu den Bundesgesetzen über das Urheberrecht, den gewerblichen Rechtsschutz, den unlauteren Wettbewerb und die Kartelle vom 10. September 1970;[^38]
-- b) Regierungsratsbeschluss über den Vollzug des Bundesgesetzes über die Anlagefonds vom 24. April 1967.[^39]
+- a) Kantonale Vollzugsverordnung zu den Bundesgesetzen über das Urheberrecht, den gewerblichen Rechtsschutz, den unlauteren Wettbewerb und die Kartelle vom 10. September 1970;[^44]
+- b) Regierungsratsbeschluss über den Vollzug des Bundesgesetzes über die Anlagefonds vom 24. April 1967.[^45]
 
-###### § 26[^40] 4. Übergangsbestimmungen zur Änderung vom 10. Juli 1990
+###### § 26[^46] 4. Übergangsbestimmungen zur Änderung vom 10. Juli 1990
 
 <sup>1</sup> Vor dem 10. Juli 1990 eingeleitete Verfahren werden nach den bisherigen Bestimmungen beendet.
 
 <sup>2</sup> Bis zur Neuwahl der Schlichtungsbehörden gemäss § 14, längstens jedoch bis 31. Oktober 1990, nehmen die bisherigen Schlichtungsstellen die Aufgaben der Schlichtungsbehörden wahr.
 
-Übergangsbestimmung zur Änderung vom 4. September 1996
+## Übergangsbestimmung zur Änderung vom 4. September 1996
 
-<sup>1</sup> Die vierjährige Amtsdauer nach § 11 gilt ab der nächsten Gesamtneuwahl der Schlichtungsbehörden. Vizepräsidenten und Sekretäre sind auf den Zeitpunkt des Inkrafttretens[^41] dieser Änderung einzusetzen.
+<sup>1</sup> Die vierjährige Amtsdauer nach § 11 gilt ab der nächsten Gesamtneuwahl der Schlichtungsbehörden. Vizepräsidenten und Sekretäre sind auf den Zeitpunkt des Inkrafttretens[^47] dieser Änderung einzusetzen.
 
 <sup>2</sup> Die im Zeitpunkt des Inkrafttretens dieser Änderung hängigen Verfahren werden von den nach bisherigem Recht zuständigen Behörden in Anwendung des neuen Rechts erledigt.
 
-[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 16-549 mit Änderungen vom 14. September 1978 (EG zum ZGB, GS 17-97), vom 28. April 1983 (GS 17-426), vom 16. März 1988 (GS 17-765), vom 10. Juli 1990 (GS 18-63), vom 9. Dezember 1992 (GS 18-324), vom 4. September 1996 (GS 19-146, GS 19-149), vom 27. Oktober 1999 (GS 19-447), vom 18. September 2001 (GS 20-179), vom 12. März 2008 (GS 22-4), vom 22. Dezember 2009 (GS 22-88), vom 18. November 2009 (Justizverordnung, GS 22-82u), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9h).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 16-549 mit Änderungen vom 14. September 1978 (EG zum ZGB, GS 17-97), vom 28. April 1983 (GS 17-426), vom 16. März 1988 (GS 17-765), vom 10. Juli 1990 (GS 18-63), vom 9. Dezember 1992 (GS 18-324), vom 4. September 1996 (GS 19-146, GS 19-149), vom 27. Oktober 1999 (GS 19-447), vom 18. September 2001 (GS 20-179), vom 12. März 2008 (GS 22-4), vom 22. Dezember 2009 (GS 22-88), vom 18. November 2009 (Justizverordnung, GS 22-82u), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9h) und vom 14. März 2018 (KRB betr. die Zusammenarbeit der Justizbehörden der Gemeinden und Bezirke, GS 25-25e).
 [^2]: Überschrift in der Fassung vom 27. Oktober 1999; Ziffer 1 aufgehoben am 10. Juli 1990; Ziffer 10 in der Fassung vom 22. Dezember 2009 und Ziffer 11 neu eingefügt am 4. September 1996.
 [^3]: SR 211.213.15.
 [^4]: Fassung vom 18. September 2001.
@@ -240,33 +252,39 @@ Die vom Regierungsrat bezeichnete Amtsstelle
 [^9]: Aufgehoben am 27. Oktober 1999.
 [^10]: Abs. 1 am 9. Dezember 1992 aufgehoben.
 [^11]: Abschnitt III. in der Fassung vom 4. September 1996.
-[^12]: Abs. 1 in der Fassung vom 18. November 2009.
-[^13]: SR 221.213.11.
-[^14]: Aufgehoben am 18. November 2009.
-[^15]: Aufgehoben am 18. November 2009.
-[^16]: Aufgehoben am 18. November 2009.
-[^17]: Aufgehoben am 18. November 2009.
-[^18]: Aufgehoben am 18. November 2009.
-[^19]: Aufgehoben am 18. November 2009.
-[^20]: Abschnitt IV. neu eingefügt am 4. September 1996.
-[^21]: Abs. 1 in der Fassung vom 18. November 2009; Abs. 2 neu eingefügt am 25. Oktober 2017.
+[^12]: Überschrift und Abs. 2 in der Fassung vom 14. März 2018.
+[^13]: Neu eingefügt am 14. März 2018.
+[^14]: Überschrift und Abs. 3 in der Fassung vom 14. März 2018.
+[^15]: Überschrift in der Fassung vom 14. März 2018.
+[^16]: Abs. 1 in der Fassung vom 18. November 2009; Überschrift in der Fassung vom 14. März 2018.
+[^17]: Überschrift in der Fassung vom und Abs. 2 neu eingefügt am 14. März 2018.
+[^18]: Überschrift in der Fassung vom 14. März 2018.
+[^19]: SR 221.213.11.
+[^20]: Aufgehoben am 18. November 2009.
+[^21]: Aufgehoben am 18. November 2009.
 [^22]: Aufgehoben am 18. November 2009.
-[^23]: Neu eingefügt am 22. Dezember 2009.
+[^23]: Aufgehoben am 18. November 2009.
 [^24]: Aufgehoben am 18. November 2009.
 [^25]: Aufgehoben am 18. November 2009.
-[^26]: Neu eingefügt am 12. März 2008.
-[^27]: Neu eingefügt am 12. März 2008.
-[^28]: SR 943.1.
-[^29]: Neu eingefügt am 12. März 2008.
-[^30]: SR 943.02.
-[^31]: Fassung vom 12. März 2008.
-[^32]: Aufgehoben am 17. Dezember 2013.
-[^33]: IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26 (Änderung vom 4. September 1996); Abs. 1 in der Fassung vom 17. Dezember 2013.
-[^34]: IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26 (Änderung vom 4. September 1996).
-[^35]: Abs. 3 neu eingefügt am 4. September 1996; Abs. 1 in der Fassung vom 17. Dezember 2013.
-[^36]: Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 16. März 1988 am 1. Februar 1989 (GS 17-765), vom 4. September 1996 am 1. Januar 1997 (Abl 1996 1571), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 18. September 2001 am 1. Januar 2004 (Abl 2003 1666), vom 12. März 2008 am 22. April 2008 (Abl 2008 1058), vom 22. Dezember 2009 am 1. Januar 2010 (Abl 2010 4), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 25. Oktober 2017 am 1. Februar 2018 (Abl 2018 83) in Kraft getreten.
-[^37]: GS 16-63, 108.
-[^38]: GS 15-781.
-[^39]: GS 15-398.
+[^26]: Abschnitt IV. neu eingefügt am 4. September 1996.
+[^27]: Abs. 1 in der Fassung vom 18. November 2009; Abs. 2 neu eingefügt am 25. Oktober 2017.
+[^28]: Aufgehoben am 18. November 2009.
+[^29]: Neu eingefügt am 22. Dezember 2009.
+[^30]: Aufgehoben am 18. November 2009.
+[^31]: Aufgehoben am 18. November 2009.
+[^32]: Neu eingefügt am 12. März 2008.
+[^33]: Neu eingefügt am 12. März 2008.
+[^34]: SR 943.1.
+[^35]: Neu eingefügt am 12. März 2008.
+[^36]: SR 943.02.
+[^37]: Fassung vom 12. März 2008.
+[^38]: Aufgehoben am 17. Dezember 2013.
+[^39]: IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26 (Änderung vom 4. September 1996); Abs. 1 in der Fassung vom 17. Dezember 2013.
 [^40]: IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26 (Änderung vom 4. September 1996).
-[^41]: Am 1. Januar 1997 in Kraft getreten (Abl 1996 1571).
+[^41]: Abs. 3 neu eingefügt am 4. September 1996; Abs. 1 in der Fassung vom 17. Dezember 2013.
+[^42]: Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 16. März 1988 am 1. Februar 1989 (GS 17-765), vom 4. September 1996 am 1. Januar 1997 (Abl 1996 1571), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 18. September 2001 am 1. Januar 2004 (Abl 2003 1666), vom 12. März 2008 am 22. April 2008 (Abl 2008 1058), vom 22. Dezember 2009 am 1. Januar 2010 (Abl 2010 4), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 25. Oktober 2017 am 1. Februar 2018 (Abl 2018 83) und vom 14. März 2018 am 1. Januar 2019 (Abl 2018 2836) in Kraft getreten.
+[^43]: GS 16-63, 108.
+[^44]: GS 15-781.
+[^45]: GS 15-398.
+[^46]: IV. und §§ 19, 20, 21 Abs. 1 u. 2 und 22 wurden zu V. und §§ 23, 24, 25 Abs. 1 u. 2 und 26 (Änderung vom 4. September 1996).
+[^47]: Am 1. Januar 1997 in Kraft getreten (Abl 1996 1571).
