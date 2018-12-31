@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "113.13"
 title: "Verordnung betreffend die Regelung des Kleingrenzverkehrs zwischen der Bundesrepublik Deutschland und dem Kanton Basel-Landschaft"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/13275/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/227309/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3235"
 format: "pdf"
 ---
@@ -14,11 +14,9 @@ format: "pdf"
 113.13
 
 Verordnung
-betreffend die Regelung des Kleingrenzverkehrs
-zwischen der Bundesrepublik Deutschland und dem
-Kanton Basel-Landschaft
-Vom 13. Oktober 1998 (Stand 1. Juli 2013)
-
+betreffend die Regelung des Kleingrenzverkehrs zwischen
+der Bundesrepublik Deutschland und dem Kanton BaselLandschaft
+Vom 13. Oktober 1998 (Stand 1. Januar 2019)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf das Abkommen vom 21. Mai 19701) zwischen der Schweiz und der
 Bundesrepublik Deutschland über den Grenzübertritt von Personen im kleinen
@@ -61,8 +59,7 @@ GS 33.0283
 § 3*
 Gebühren
 1
-Das Amt für Migration und die Leitung der Polizei Basel-Landschaft erheben
-folgende Gebühren:
+Das Amt für Migration und Bürgerrecht und die Leitung der Polizei BaselLandschaft erheben folgende Gebühren: *
 a.
 für das Ausstellen einer Grenzkarte
 CHF 65;
@@ -88,14 +85,14 @@ Die Sicherheitsdirektion ist zuständig für den Vollzug dieser Verordnung. *
 § 5
 Aufhebung bisherigen Rechts
 1
-Der Regierungsratsbeschluss vom 29. September 1970 1) betreffend die Regelung des Kleingrenzverkehrs gegenüber Deutschland im Abschnitt des
+Der Regierungsratsbeschluss vom 29. September 1970 4) betreffend die Regelung des Kleingrenzverkehrs gegenüber Deutschland im Abschnitt des
 Kantons Basel-Landschaft wird aufgehoben.
 § 6
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. November 1998 in Kraft.
 
-1) GS 24.342, SGS 113.13
+4) GS 24.342, SGS 113.13
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -166,6 +163,16 @@ geändert
 
 GS 38.138
 
+05.06.2018
+
+01.01.2019
+
+§ 3 Abs. 1
+
+geändert
+
+GS 2018.040
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0283
@@ -214,6 +221,16 @@ GS 34.1050
 totalrevidiert
 
 GS 34.1050
+
+§ 3 Abs. 1
+
+05.06.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.040
 
 § 4 Abs. 1
 
