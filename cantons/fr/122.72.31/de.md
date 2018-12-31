@@ -1,33 +1,31 @@
 ---
 jurisdiction: "FR"
 number: "122.72.31"
-title: "Verordnung über die Festsetzung der Gehaltsskalen des Staatspersonals für das Jahr 2018"
+title: "Verordnung über die Festsetzung der Gehaltsskalen des Staatspersonals für das Jahr 2019"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/24581/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/24586/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5502"
 format: "pdf"
 ---
 
 122.72.31
-Verordnung
-vom 19. Dezember 2017
+Verordnung über die Festsetzung der Gehaltsskalen des
+Staatspersonals für das Jahr 2019
+vom 10.12.2018 (Fassung in Kraft getreten am 01.01.2019)
 
-über die Festsetzung der Gehaltsskalen des Staatspersonals
-für das Jahr 2018
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 81 des Gesetzes vom 17. Oktober 2001 über das
-Staatspersonal (StPG);
+Staatspersonal;
 in Erwägung:
 Der Landesindex der Konsumentenpreise, der als Bezugsgrösse für die
 Berechnung des Teuerungsausgleichs dient, ist zwischen November 2010
-(Index = 109,6 Pkt.) und November 2017 (Index = 107,6 Pkt.) um 2 Punkte
-gesunken.
-Jedoch bleibt der Index, der für die Festsetzung der Gehaltsskalen für das
-Jahr 2018 zugrunde gelegt wird, auf dem Stand des Index von November
-2010, d. h. 109,6 Punkte.
-Allerdings hat der Staatsrat beschlossen, dem Staatspersonal gemäss
-Artikel 81 Abs. 4 StPG eine Reallohnerhöhung um 0,3 % zu gewähren.
+(Index = 109,6 Pkt.) und November 2018 (Index = 108,6 Pkt.) um
+1,0 Punkte gesunken.
+Der Index, der für die Festsetzung der Gehaltsskalen für das Jahr 2019
+zugrunde gelegt wird, bleibt auf dem Stand des Index von November 2010,
+d. h. 109,6 Punkte. Demzufolge gelten die Gehaltsskalen, die für 2018
+massgebend waren, auch für 2019.
 Auf Antrag der Finanzdirektion,
 
 beschliesst:
@@ -37,22 +35,12 @@ Anpassung der Gehaltsskalen
 Die allgemeine Gehaltsskala und die Sondergehaltsskala des
 Staatspersonals (Gehaltsskalen) bleiben auf dem Stand des Index von
 November 2010, d. h. 109,6 Punkte (Mai 2000 = 100 Pkt.).
-2 Die Gehaltsskalen werden real um 0,3 % erhöht.
+2 Die Gehaltsskalen, die für 2018 massgebend waren, gelten auch für 2019.
 
 Art. 2
-
-Allgemeine Gehaltsskala per 1. Januar 2018
-
+Allgemeine Gehaltsskala per 1. Januar 2019
 1 Für die Festsetzung des Grundgehalts des Staatspersonals per 1. Januar
-
-2018 ist folgende allgemeine Gehaltsskala massgebend:
-
-1
-
-122.72.31
-
-Staatspersonal, Gehaltsskalen – V
-
+2019 ist folgende allgemeine Gehaltsskala massgebend:
 Klasse
 
 Minimum
@@ -86,6 +74,26 @@ Monatsgehalt)
 60 979.20
 
 66 060.80
+
+1
+
+122.72.31
+
+Staatspersonal, Gehalsskalen - V
+
+Klasse
+
+Minimum
+
+Minimum
+(einschl. 13.
+Monatsgehalt)
+
+Maximum
+
+Maximum
+(einschl. 13.
+Monatsgehalt)
 
 03
 
@@ -337,26 +345,6 @@ Monatsgehalt)
 
 159 638.05
 
-2
-
-122.72.31
-
-Staatspersonal, Gehaltsskalen – V
-
-Klasse
-
-Minimum
-
-Minimum
-(einschl. 13.
-Monatsgehalt)
-
-Maximum
-
-Maximum
-(einschl. 13.
-Monatsgehalt)
-
 28
 
 105 064.80
@@ -376,6 +364,26 @@ Monatsgehalt)
 158 047.80
 
 171 218.45
+
+2
+
+122.72.31
+
+Staatspersonal, Gehalsskalen - V
+
+Klasse
+
+Minimum
+
+Minimum
+(einschl. 13.
+Monatsgehalt)
+
+Maximum
+
+Maximum
+(einschl. 13.
+Monatsgehalt)
 
 30
 
@@ -452,9 +460,9 @@ Monatsgehalt)
 November 2010, d. h. 109,6 Punkten (Mai 2000 = 100 Pkt.).
 
 Art. 3
-Sondergehaltsskala per 1. Januar 2018
+Sondergehaltsskala per 1. Januar 2019
 1 Für die Festsetzung des Grundgehalts gewisser Personalkategorien des
-Staates per 1. Januar 2018 gilt folgende Sondergehaltsskala:
+Staates per 1. Januar 2019 gilt folgende Sondergehaltsskala:
 Klasse
 
 Minimum
@@ -513,9 +521,7 @@ H04
 November 2010, d. h. 109,6 Punkten (Mai 2000 = 100 Pkt.).
 
 Art. 4
-
 Subventionierte Sektoren
-
 Subventioniert der Staat die Lohnkosten gewisser Sektoren, so werden die
 entsprechenden Subventionen im gleichen Verhältnis wie die Gehälter des
 Staatspersonals angepasst.
@@ -523,6 +529,43 @@ Art. 5
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 2018 in Kraft.
+Diese Verordnung tritt am 1. Januar 2019 in Kraft.
 
 3
+
+122.72.31
+
+Staatspersonal, Gehalsskalen - V
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+10.12.2018
+
+Berührtes Element
+Erlass
+
+Änderungstyp
+Grunderlass
+
+Inkrafttreten
+01.01.2019
+
+Quelle (ASF seit 2002)
+2018_118
+
+Beschluss
+10.12.2018
+
+Inkrafttreten
+01.01.2019
+
+Quelle (ASF seit 2002)
+2018_118
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+
+Änderungstyp
+Grunderlass
+
+4
