@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/825"
 title: "Règlement du 31 août 2010 sur l'organisation du Tribunal pénal fédéral (Règlement sur l'organisation du TPF, ROTPF)"
 short: "ROTPF"
 lang: "fr"
-version: "2016-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/825/20161018/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-825-20161018-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/825/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-825-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sur l’organisation du Tribunal pénal fédéral
 173.713.161
 
 (Règlement sur l’organisation du TPF, ROTPF)
-du 31 août 2010 (Etat le 18 octobre 2016)
+du 31 août 2010 (Etat le 1er janvier 2019)
 
 Le Tribunal pénal fédéral (TPF),
-vu les art. 51 et 53, al. 2, let. a, de la loi du 19 mars 2010
-sur l’organisation des autorités pénales (LOAP)1,
+vu les art. 51 et 53, al. 2, let. a, de la loi du 19 mars 2010 sur
+l’organisation des autorités pénales (LOAP)1,
 arrête:
 
 Titre 1
@@ -110,7 +110,7 @@ Cour plénière. Une candidature est possible jusqu’à la séance plénière p
 des juges au sens de l’al. 4.
 3 La Commission administrative élabore une proposition pour la constitution des
 
-cours et leur président.
+cours, leur président et leur vice-président.4
 4 La
 
 Commission administrative convoque une séance plénière préparatoire des
@@ -122,7 +122,7 @@ lieu les nominations.
 
 proposition alternative complète jusqu’à cinq jours avant la séance prévue pour la
 nomination.
-Art. 3b4
+Art. 3b5
 
 Déroulement de la procédure de nomination et de constitution
 des cours
@@ -131,10 +131,10 @@ des cours
 
 bulletins valides, des tours ont lieu jusqu’à ce qu’il ne reste plus que deux candidats
 en lice, le candidat ayant obtenu le moins de voix étant exclu à chaque tour.
-
 2
 3
 4
+5
 
 2
 
@@ -142,6 +142,8 @@ Nouvelle teneur selon le ch. I de l’O du TPF du 21 avr. 2015, en vigueur depui
 30 avr. 2015 (RO 2015 1245).
 Introduit par le ch. I de l’O du TPF du 21 avr. 2015, en vigueur depuis le 30 avr. 2015
 (RO 2015 1245).
+Nouvelle teneur selon le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 4575).
 Introduit par le ch. I de l’O du TPF du 21 avr. 2015, en vigueur depuis le 30 avr. 2015
 (RO 2015 1245).
 
@@ -185,15 +187,15 @@ Tâches de la Commission administrative
 l’art. 54, al. 4, LOAP.
 2 La Commission administrative est également chargée:
 
-a.
-
-de proposer à la Cour plénière de constituer les cours et de nommer leurs
-présidents, de même que d’affecter les juges suppléants et nommer le secrétaire général et son suppléant (art. 53, al. 2, let. e, f et g, LOAP);
-
-b.5 d’engager les chefs des services et de résilier leurs rapports de travail
+a.6 de proposer à la Cour plénière de constituer les cours et de nommer leurs
+présidents et vice-présidents, de même que d’affecter les juges suppléants
+(sous réserve de l’art. 42, al. 1bis, LOAP) et de nommer le secrétaire général
+et son suppléant (art. 53, al. 2, let. e, f et g, LOAP);
+b.7 d’engager les chefs des services et de résilier leurs rapports de travail
 (art. 54, al. 4, LOAP) à la demande du secrétariat général;
 
-5
+6
+7
 
 c.
 
@@ -214,19 +216,20 @@ f.
 
 d’assumer les devoirs de dénonciation à l’égard d’autres autorités;
 
-g.
-
-de traiter toute autre affaire que la loi ou le présent règlement ne confie pas à
-un autre organe.
-
+Nouvelle teneur selon le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 4575).
 Nouvelle teneur selon le ch. I de l’O du TPF du 21 avr. 2015, en vigueur depuis le
 30 avr. 2015 (RO 2015 1245).
 
 3
 
 173.713.161
+g.
 
 Autorités judiciaires fédérales
+
+de traiter toute autre affaire que la loi ou le présent règlement ne confie pas à
+un autre organe.
 
 3 La Commission administrative peut confier le règlement de certaines affaires au
 
@@ -335,12 +338,13 @@ e.
 
 de régler les affaires qui lui ont été déléguées par la Commission administrative;
 
-f.6
+f.8
 
 d’engager le personnel administratif selon le plan des postes décidé par la
 Commission administrative et de résilier les rapports de travail du personnel
 administratif, à l’exception des chefs des services.
 
+2bis Le secrétariat général assure que l’organisation de la gestion des causes garantisse une séparation complète entre les cours, notamment au niveau informatique.9
 3 La
 
 Commission administrative peut déléguer certaines tâches au suppléant du
@@ -357,10 +361,13 @@ trative, le président et le secrétaire général signent collectivement.
 
 va de même de son suppléant pour les tâches qui lui sont attribuées.
 
-6
+8
+9
 
 Introduite par le ch. I de l’O du TPF du 21 avr. 2015, en vigueur depuis le 30 avr. 2015
 (RO 2015 1245).
+Introduit par le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4575).
 
 5
 
@@ -385,35 +392,66 @@ d’une ou de plusieurs cours des affaires pénales;
 
 b.
 
-d’une ou de plusieurs cours des plaintes.
+d’une ou de plusieurs cours des plaintes;
 
-Art. 13
+c.10 d’une Cour d’appel.
+Art. 1311
 
 Composition des cours
 
 1 Les cours se composent des juges qui leur ont été affectés par la Cour plénière
 
-(art. 53, al. 2, let. e, LOAP).
-2 Des juges suppléants peuvent être affectés aux cours en vertu de l’art. 53, al. 2,
+(art. 53, al. 2, let. e, LOAP), sous réserve de l’art. 42, al. 1bis, LOAP.
+2 Des juges suppléants peuvent être affectés aux cours en vertu des art. 41, al. 2, et
 
-let. f, LOAP.
-3 Tout juge peut être appelé à siéger dans une autre cour (art. 55, al. 3, LOAP). Au
+53, al. 2, let. f, LOAP, sous réserve des art. 41, al. 2bis,et 42, al. 1bis, LOAP.
+3 Tout juge des cours des affaires pénales ou des cours de plaintes peut être appelé à
 
-besoin, le président du Tribunal pénal fédéral peut ordonner que des juges ou des
-greffiers prêtent leur concours à une autre cour. Les motifs de récusation prévus à
-l’art. 56 du code de procédure pénale (CPP)7 demeurent réservés.
-Art. 14
+siéger dans une autre de ces cours (art. 55, al. 3, 1re phrase LOAP); il est fait appel
+en premier lieu aux juges suppléants.
+4 En cas de nécessité, et uniquement si aucun juge suppléant ne peut siéger dans
+
+l’une ou l’autre cour, les juges des cours des plaintes prêtent leur concours à la cour
+d’appel (art. 55, al. 3, 2e phrase LOAP).
+5 En cas de divergence au sujet du concours d’un juge à une cour autre que celle à
+
+laquelle il est affecté, les présidents des cours concernées peuvent demander à la
+commission administrative de régler leur différend. Le juge concerné est entendu.
+6 Les motifs de récusation prévus à l’art. 56 du code de procédure pénale (CPP)12
+
+demeurent réservés.
+Art. 1413
 
 Présidence des cours
 
-1 La présidence des cours est réglée par l’art. 56, al. 1, LOAP.
-2 Le président de la cour peut être remplacé par le doyen de fonction au sein de la
+1 La présidence des cours est réglée par l’art. 56 LOAP.
+2 Le remplacement au sein de la présidence des cours est régi par l’art. 56, al. 2,
 
-cour, subsidiairement par le doyen d’âge (art. 56, al. 2, LOAP). En cas d’empêchement des juges de la cour, le remplacement par un juge d’une autre cour est possible.
-3 Les fonctions attribuées par le CPP8 au «président du tribunal» sont assumées par
-le président de la cour concernée; celui-ci peut les déléguer au président de la composition de la cour appelée à statuer.
+LOAP.
+3 Les fonctions attribuées par le CPP14 au «président du tribunal» sont assumées par
+
+le président de la cour concernée; celui-ci peut les déléguer au président de la cour
+appelée à statuer.
+10
+11
+12
+13
+
+6
+
+Introduite par le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4575).
+Nouvelle teneur selon le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 4575).
+RS 312.0
+Nouvelle teneur selon le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 4575).
+
+R sur l’organisation du TPF
 
 Art. 15
+
+173.713.161
 
 Composition des cours appelées à statuer et répartition des affaires
 
@@ -428,18 +466,6 @@ l’affaire, taux d’occupation des juges et charge de travail occasionnée par
 
 composition à trois juges, et lui confier l’instruction de la procédure et les fonctions
 présidentielles.
-7
-8
-
-6
-
-RS 312.0
-RS 312.0
-
-R sur l’organisation du TPF
-
-173.713.161
-
 4 Les présidents des cours sont compétents pour accorder l’entraide administrative
 
 ou judiciaire à d’autres autorités, en tant que cette dernière a trait à une procédure
@@ -450,7 +476,7 @@ Greffiers
 
 1 Les greffiers accomplissent les tâches qui leur incombent en vertu des l’art. 59,
 
-al. 1 et 2, LOAP et des art. 335, al. 1, et 348, al. 2, CPP9.
+al. 1 et 2, LOAP et des art. 335, al. 1, et 348, al. 2, CPP15.
 2 Ils remplissent les autres tâches qui leur sont confiées par le président de la cour à
 
 laquelle ils sont rattachés ou par la Commission administrative (art. 59, al. 3,
@@ -465,24 +491,38 @@ vée.
 2 Les arrêts rendus par les cours sont signés par le président de la composition et par
 
 le greffier. Si l’un ou l’autre est empêché, l’arrêt est signé par un autre membre du
-tribunal , respectivement un autre greffier.10
+tribunal , respectivement un autre greffier.16
 3 Les autres prononcés sont signés par le juge responsable et, le cas échéant, par le
 greffier qui a participé à la décision. En cas d’empêchement, le prononcé est signé
 par le président de la cour ou par un membre du tribunal qui le remplace; dans les
 causes soumises à un juge unique, le greffier en charge peut être remplacé par un
 autre greffier.
 
+14
+15
+16
+
+RS 312.0
+RS 312.0
+Erratum du 18 oct. 2016 (RO 2016 3535).
+
+7
+
+173.713.161
+
+Autorités judiciaires fédérales
+
 Section 2
 
-Cour des affaires pénales11
+Cour des affaires pénales17
 
 Art. 18
 
-Tâches de la Cour des affaires pénales12
+…18
 
 1 La Cour des affaires pénales accomplit les tâches qui lui incombent en vertu de
 
-l’art. 35 LOAP ou d’autres lois fédérales.13
+l’art. 35 LOAP ou d’autres lois fédérales.19
 2 La Cour des affaires pénales statue à un juge unique ou à trois juges conformément
 
 à l’art. 36 LOAP.
@@ -491,43 +531,70 @@ l’art. 35 LOAP ou d’autres lois fédérales.13
 voie de circulation lorsqu’elle est prise à l’unanimité et que ni un juge, ni le greffier
 de la composition n’a requis de délibération.
 
-9
-10
-11
-12
-13
-
-RS 312.0
-Erratum du 18 oct. 2016 (RO 2016 3535).
-Nouvelle teneur selon le ch. I de l’O du 23 août 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 4495).
-Nouvelle teneur selon le ch. I de l’O du 23 août 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 4495).
-Nouvelle teneur selon le ch. I de l’O du 23 août 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 4495).
-
-7
-
-173.713.161
-
-Autorités judiciaires fédérales
-
 Section 3
 
-Cour des plaintes14
+Tâches de la Cour des plaintes 20
 
 Art. 19
 
-Tâches de la Cour des plaintes15
+…21
 
 1 La Cour des plaintes accomplit les tâches qui lui incombent en vertu des art. 37 et
 
-65, al. 3, LOAP ou d’autres lois fédérales.16
-2 ...17
+65, al. 3, LOAP ou d’autres lois fédérales.22
+2 ...23
 3 La Cour des plaintes statue à trois juges sauf si la direction de la procédure est
-compétente (art. 395 CPP18 et 38 LOAP). Elle peut statuer par voie de circulation
+compétente (art. 395 CPP24 et 38 LOAP). Elle peut statuer par voie de circulation
 s’il y a unanimité et que ni un juge, ni le greffier de la composition n’a requis de
 délibération.
+
+Section 425
+
+Tâches de la Cour d’appel
+
+Art. 19a
+1 La Cour d’appel statue sur les appels et les demandes de révision (art. 38a LOAP).
+
+17
+18
+19
+20
+21
+22
+23
+24
+25
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 23 août 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4495).
+Abrogé par le ch. I de l’O du TPF du 21 août 2018, avec effet au 1er janv. 2019
+(RO 2018 4575).
+Nouvelle teneur selon le ch. I de l’O du 23 août 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4495).
+Nouvelle teneur selon le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 4575).
+Abrogé par le ch. I de l’O du TPF du 21 août 2018, avec effet au 1er janv. 2019
+(RO 2018 4575).
+Nouvelle teneur selon le ch. I de l’O du 23 août 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4495).
+Abrogé par le ch. I de l’O du 23 août 2011, avec effet au 1er janv. 2012 (RO 2011 4495).
+RS 312.0
+Introduite par le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4575).
+
+R sur l’organisation du TPF
+
+173.713.161
+
+2 Elle statue à trois juges, sauf si la loi en attribue la compétence à la direction de la
+
+procédure (art. 38b LOAP).
+3 Une décision rendue hors débats ou en absence de débats, peut être prononcée par
+
+voie de circulation si elle est prise à l’unanimité et que ni un juge, ni le greffier de la
+cour appelée à statuer n’a requis de délibération.
 
 Titre 2
 
@@ -555,74 +622,55 @@ Art. 22
 
 Publicité de l’administration de la justice
 
-1 L’ordonnance du 24 mai 2006 sur la transparence19 est applicable par analogie
+1 L’ordonnance du 24 mai 2006 sur la transparence26 est applicable par analogie
 
 conformément à l’art. 64 LOAP.
 2 Le secrétaire général peut autoriser l’accès à des documents relatifs à l’administra-
 
-tion de la justice, conformément à la loi du 17 décembre 2004 sur la transparence20.
+tion de la justice, conformément à la loi du 17 décembre 2004 sur la transparence27.
 Les requêtes doivent en principe être formées par écrit. L’accès autorisé fait l’objet
 d’une note qui doit être signée par le requérant.
-14
-15
-16
-17
-18
-19
-20
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 23 août 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 4495).
-Nouvelle teneur selon le ch. I de l’O du 23 août 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 4495).
-Nouvelle teneur selon le ch. I de l’O du 23 août 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 4495).
-Abrogé par le ch. I de l’O du 23 août 2011, avec effet au 1er janv. 2012 (RO 2011 4495).
-RS 312.0
-RS 152.31
-RS 152.3
-
-R sur l’organisation du TPF
-
-173.713.161
-
 3 S’il entend limiter, différer ou refuser l’accès, le secrétaire général notifie au
 
 requérant une décision sujette à recours au sens de l’art. 5 de la loi fédérale du
-20 décembre 1968 sur la procédure administrative21. Il n’y a pas de procédure de
+20 décembre 1968 sur la procédure administrative28. Il n’y a pas de procédure de
 conciliation. La possibilité de recourir s’apprécie selon les art. 82 à 89 de la loi du
-17 juin 2005 sur le Tribunal fédéral22.
+17 juin 2005 sur le Tribunal fédéral29.
 4 Les dispositions du règlement du 31 mars 2006 sur les émoluments administratifs
 
-du Tribunal fédéral23 sont applicables. Pour les situations non prévues par ce règlement, les émoluments sont calculés selon le tarif annexé à l’ordonnance du 24 mai
+du Tribunal fédéral30 sont applicables. Pour les situations non prévues par ce règlement, les émoluments sont calculés selon le tarif annexé à l’ordonnance du 24 mai
 2006 sur la transparence.
+
+26
+27
+28
+29
+30
+
+RS 152.31
+RS 152.3
+RS 172.021
+RS 173.110
+RS 173.110.210.2
+
+9
+
+173.713.161
 Art. 23
+
+Autorités judiciaires fédérales
 
 Abrogation du droit en vigueur
 
-Le règlement du 20 juin 2006 du Tribunal pénal fédéral24 est abrogé.
+Le règlement du 20 juin 2006 du Tribunal pénal fédéral31 est abrogé.
 Art. 24
 
 Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er janvier 2011.
 
-21
-22
-23
-24
-
-RS 172.021
-RS 173.110
-RS 173.110.210.2
-[RO 2006 4459, 2008 2115]
-
-9
-
-173.713.161
+31
 
 10
 
-Autorités judiciaires fédérales
+[RO 2006 4459, 2008 2115]
