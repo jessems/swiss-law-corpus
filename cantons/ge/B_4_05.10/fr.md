@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2018-10-24"
-source: "https://www.lexfind.ch/tolv/169817/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/169818/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -344,14 +344,14 @@ a) le secrétariat général, qui comprend :
 – la logistique et les archives,
 – l’organisation et la sécurité de l'information,
 3° le contrôle interne;
-b) la direction générale de l’action sociale, qui comprend :
+b) l'office de l'action, de l'insertion et de l'intégration sociales, qui comprend : (4)
 1° le service des prestations complémentaires,
 2° le service de l’assurance-maladie,
 3° le service cantonal d’avance et de recouvrement des pensions alimentaires,
 4° le service de protection de l’adulte,
-5° le service des bourses et prêts d’études;
-c) l’office cantonal de la culture et du sport; (3)
-d) le bureau de l’intégration des étrangers.
+5° le service des bourses et prêts d’études,
+6° le bureau de l'intégration des étrangers; (4)
+c) l’office cantonal de la culture et du sport. (3)
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) l’office cantonal des assurances sociales, comprenant :
 1° la caisse cantonale genevoise de compensation (assurance-vieillesse et survivants, assurance-invalidité, allocations pour perte de gain; service cantonal d’allocations
@@ -362,7 +362,7 @@ c) le fonds cantonal de compensation des allocations familiales;
 d) l’Hospice général (HG);
 e) les établissements publics pour l’intégration (EPI);
 f) les établissements pour personnes handicapées (EPH);
-g) la Fondation genevoise pour l'animation socioculturelle;
+g) la Fondation genevoise pour l'animation socioculturelle (FASe);(4)
 h) l’organe de répartition de la Loterie romande;
 i) le centre genevois de consultation pour les victimes d’infractions (LAVI). (3)
 Art. 10 Chancellerie d’Etat (CHA)
@@ -418,6 +418,10 @@ Entrée en vigueur
 
 24.10.2018
 
+19.12.2018
+
+01.01.2019
+
 Modifications :
 1. n.t. : 1/1c, 4 (note), 4/1 phr. 1
 2. n. : 5/1f, 5/1g, 5/2c, 5/2d, 5/2e, 5/2f, 5/2g, 7/2d;
@@ -425,3 +429,6 @@ a. : 2/1b, 2/1d (d. : 2/1c >> 2/1b), 2/3d, 2/3e, 2/3f, 2/3g, 2/3h, 3/3d
 3. n. : 5/2h, (d. : 6/2e-i >> 6/2f-j) 6/2e, ( d. : 8/1e >> 8/1f) 8/1e, 9/2i;
 n.t. : 6/1b 1°, 6/1f, 6/1h phr. 1, 6/1i phr. 1, 6/1j phr. 1, 7/1a 2°, 7/1b, 7/1c, 7/1d phr. 1, 7/1e phr. 1, 7/1f phr. 1, 8/1c 4°, 8/1d, 9/1c, 9/2b;
 a. : 8/2e, 10/g (d. : 10/h-k >> 10/g-j)
+4. n. : 9/1b 6°;
+n.t. : 9/1b phr. 1, 9/2g;
+a. : 9/1d
