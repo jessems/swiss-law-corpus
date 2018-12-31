@@ -3,15 +3,15 @@ jurisdiction: "OW"
 number: "130.1"
 title: "Staatsverwaltungsgesetz"
 lang: "de"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/66825/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/66826/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12992"
 format: "pdf"
 ---
 
 130.1
 Staatsverwaltungsgesetz
-vom 8. Juni 1997 (Stand 1. März 2015)
+vom 8. Juni 1997 (Stand 1. Januar 2019)
 Das Volk des Kantons Obwalden,
 gestützt auf Artikel 65 sowie in Ausführung von Artikel 39 bis 41, 50, 52,
 55, 56 sowie 74 der Kantonsverfassung (KV) vom 19. Mai 19681),
@@ -696,7 +696,7 @@ a. vorzeitiger Altersrücktritt
 
 1
 
-Angestellte können sich drei Jahre vor Erreichen der Altersgrenze vorzeitig pensionieren lassen.
+Angestellte können sich zwei Jahre vor Erreichen der Altersgrenze vorzeitig pensionieren lassen, sofern sie zu diesem Zeitpunkt bereits die letzten zehn Jahre beim Kanton angestellt waren. *
 2
 
 Sie haben für die Dauer der vorzeitigen Pensionierung einen Anspruch
@@ -812,10 +812,8 @@ Versicherung
 Der Kanton versichert die in einem Dienstverhältnis stehenden Mitglieder der Behörden sowie die Angestellten gegen:
 a.
 die wirtschaftlichen Folgen von Alter, Invalidität und Tod;
-b.
-Berufs- und Nichtberufsunfälle;
-c.
-die Folgen von längerdauernden Krankheiten in Form einer Krankentaggeldversicherung mit Wirkung ab Erlöschen der Lohnfortzahlungspflicht.
+b. * Berufs- und Nichtberufsunfälle.
+c. * …
 2
 
 Der Kanton kann für die berufliche Vorsorge eine selbständige oder unselbständige öffentlich-rechtliche Anstalt errichten oder sich einer privaten
@@ -1199,9 +1197,15 @@ Kraft seit 1. Januar 2012 (OGS 2010, 13 und 20)
 - das Gesetz über die Anpassungen aufgrund der Evaluation der Justizreform vom 4. Dezember 2014, Botschaft und Vorlage des Regierungsrats
 und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23.
 Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015
-(OGS 2014, 52 und 2015, 3)
-
+(OGS 2014, 52 und 2015, 3),
+- Nachtrag vom 17. Dezember 2018 (OGS 2018, 44), Botschaft und Vorlage des Regierungsrats vom 13. November 2018, Kantonsratssitzungen
 22
+
+130.1
+vom 5. und 17. Dezember 2018 (22.18.08), in Kraft seit 1. Januar 2019
+(OGS 2019, 3)
+
+23
 
 130.1
 
@@ -1410,7 +1414,8 @@ OGS 2008, 14
 und 93
 OGS 2008, 98
 OGS 2008, 98
-23
+
+24
 
 130.1
 
@@ -1444,6 +1449,8 @@ Fundstelle
 21.05.2010
 04.12.2014
 04.12.2014
+17.12.2018
+17.12.2018
 
 01.07.2009
 01.01.2012
@@ -1465,27 +1472,8 @@ Fundstelle
 01.01.2011
 01.03.2015
 01.03.2015
-
-Art. 7 Abs. 1
-Art. 20a
-Art. 26
-Art. 26a
-Art. 27
-Art. 27a
-Art. 28
-Art. 29
-Art. 30
-Art. 31
-Art. 41 Abs. 1
-Art. 15
-Art. 41 Abs. 3
-Art. 62 Abs. 1
-Art. 62 Abs. 2
-Art. 64 Abs. 1
-Art. 65
-Art. 67 Abs. 2
-Art. 62 Abs. 1
-Art. 62 Abs. 2
+01.01.2019
+01.01.2019
 
 geändert
 totalrevidiert
@@ -1507,6 +1495,8 @@ eingefügt
 geändert
 geändert
 aufgehoben
+geändert
+geändert
 
 OGS 2009, 34
 OGS 2010, 13
@@ -1528,8 +1518,44 @@ OGS 2010, 33
 OGS 2010, 33
 OGS 2014, 52
 OGS 2014, 52
+OGS 2018, 44
+OGS 2018, 44
 
-24
+17.12.2018
+
+01.01.2019
+
+Art. 7 Abs. 1
+Art. 20a
+Art. 26
+Art. 26a
+Art. 27
+Art. 27a
+Art. 28
+Art. 29
+Art. 30
+Art. 31
+Art. 41 Abs. 1
+Art. 15
+Art. 41 Abs. 3
+Art. 62 Abs. 1
+Art. 62 Abs. 2
+Art. 64 Abs. 1
+Art. 65
+Art. 67 Abs. 2
+Art. 62 Abs. 1
+Art. 62 Abs. 2
+Art. 51 Abs. 1
+Art. 59 Abs. 1,
+b.
+Art. 59 Abs. 1,
+c.
+
+aufgehoben
+
+OGS 2018, 44
+
+25
 
 130.1
 
@@ -1738,7 +1764,8 @@ OGS 2010, 13
 OGS 2010, 13
 OGS 2010, 13
 OGS 2010, 13
-25
+
+26
 
 130.1
 
@@ -1763,6 +1790,11 @@ Art. 41 Abs. 3
 Art. 41 Abs. 3
 Art. 43
 Art. 44
+Art. 51 Abs. 1
+Art. 59 Abs. 1,
+b.
+Art. 59 Abs. 1,
+c.
 Art. 62 Abs. 1
 Art. 62 Abs. 1
 Art. 62 Abs. 2
@@ -1784,15 +1816,8 @@ Art. 67 Abs. 2
 21.05.2010
 02.12.2001
 02.12.2001
-21.05.2010
-04.12.2014
-21.05.2010
-04.12.2014
-21.05.2010
-21.04.2005
-21.05.2010
-25.11.2008
-21.05.2010
+17.12.2018
+17.12.2018
 
 01.01.2012
 29.11.1998
@@ -1805,15 +1830,8 @@ Art. 67 Abs. 2
 01.01.2011
 01.07.2002
 01.07.2002
-01.01.2011
-01.03.2015
-01.01.2011
-01.03.2015
-01.07.2010
-01.07.2005
-01.01.2011
-01.01.2009
-01.01.2011
+01.01.2019
+01.01.2019
 
 aufgehoben
 Titel geändert
@@ -1828,13 +1846,6 @@ totalrevidiert
 totalrevidiert
 geändert
 geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
 
 OGS 2010, 13
 OGS 1999, 49
@@ -1847,6 +1858,47 @@ OGS 2008, 98
 OGS 2010, 33
 OGS 2001, 84
 OGS 2001, 84
+OGS 2018, 44
+OGS 2018, 44
+
+17.12.2018
+
+01.01.2019
+
+aufgehoben
+
+OGS 2018, 44
+
+21.05.2010
+04.12.2014
+21.05.2010
+04.12.2014
+21.05.2010
+21.04.2005
+21.05.2010
+25.11.2008
+21.05.2010
+
+01.01.2011
+01.03.2015
+01.01.2011
+01.03.2015
+01.07.2010
+01.07.2005
+01.01.2011
+01.01.2009
+01.01.2011
+
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+
 OGS 2010, 33
 OGS 2014, 52
 OGS 2010, 33
@@ -1857,4 +1909,4 @@ OGS 2010, 33
 OGS 2008, 98
 OGS 2010, 33
 
-26
+27
