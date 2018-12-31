@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 07.01"
 title: "Règlement d’application de la loi instituant une assurance en cas de maternité et d’adoption"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/178268/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/178269/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31687"
 format: "pdf"
 ---
@@ -59,8 +59,7 @@ Art. 7 Frais d'administration
 1 Conformément à l'article 132, alinéa 1, du règlement sur l’assurance-vieillesse et survivants, du 31 octobre 1947, les frais d'administration résultant de l'application de la loi instituant
 une assurance en cas de maternité et d'adoption par les caisses de compensation doivent être intégralement couverts.
 2 Le fonds cantonal de compensation de l'assurance-maternité rembourse les frais de gestion de chaque caisse pratiquant l'assurance cantonale en cas de maternité et d'adoption.
-3 Le taux de participation aux frais d'administration des caisses de compensation s'élève à 0,0064% des salaires et/ou revenus soumis à cotisation AVS, à l'exception du taux de
-participation aux frais d'administration de la caisse cantonale genevoise de compensation, lequel s'élève à 0,0124% des salaires et/ou revenus soumis à cotisation AVS. (10)
+3 Le taux de participation aux frais d'administration est le même pour toutes les caisses de compensation. Il s'élève à 0,0064% des salaires et/ou revenus soumis à cotisation AVS. (13)
 4 Il est adapté par le Conseil d'Etat sur proposition du conseil d'administration du fonds cantonal de compensation de l'assurance-maternité.
 Art. 8 Fonds cantonal de compensation de l'assurance-maternité
 1 Le fonds cantonal de compensation de l'assurance-maternité :
@@ -93,8 +92,8 @@ Art. 11 Exercice du droit à l'allocation
 cantonale en cas de maternité et d'adoption, la filiation, ou le placement en vue d'adoption de l'enfant, et la perte de gain.
 2 Pour le dépôt de la demande, les personnes salariées doivent en principe agir par l'intermédiaire de leur employeur.
 Art. 12 Paiement des prestations
-
 1 Les prestations sont payées mensuellement, à terme échu.
+
 2 Les ayants droit qui, avant la naissance du droit, exerçaient une activité salariée reçoivent l'allocation de leur employeur, à moins que des motifs particuliers ne commandent le
 paiement par les soins de la caisse de compensation.
 Art. 13 Dénonciation
@@ -166,6 +165,7 @@ Entrée en vigueur
 25.11.2015
 22.11.2017
 04.09.2018
+21.11.2018
 
 01.01.2006
 28.02.2006
@@ -179,6 +179,7 @@ Entrée en vigueur
 01.01.2016
 01.01.2018
 04.09.2018
+01.01.2019
 
 Modifications :
 1. n.t. : 2/2, 7/3
@@ -193,3 +194,4 @@ Modifications :
 10. n.t. : 7/3
 11. n.t. : 2/2
 12. n.t. : rectification selon 7C/1, B 2 05 (13)
+13. n.t. : 7/3
