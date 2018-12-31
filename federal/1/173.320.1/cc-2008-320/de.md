@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/320"
 title: "Geschäftsreglement vom 17. April 2008 für das Bundesverwaltungsgericht (VGR)"
 short: "VGR"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20180101-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für das Bundesverwaltungsgericht
 173.320.1
 
 (VGR)
-Vom 17. April 2008 (Stand am 1. Januar 2018)
+Vom 17. April 2008 (Stand am 1. Januar 2019)
 
 Das Bundesverwaltungsgericht (BVGer),
 gestützt auf Artikel 16 Absatz 1 Buchstabe a des Verwaltungsgerichtsgesetzes vom
@@ -723,13 +723,11 @@ Nachrichtendienstgesetzes vom 25. September 201515. Sie übt zudem die Aufsicht
 Präsidentinnen aus.16
 2 Die zweite Abteilung behandelt Geschäfte, die ihren Schwerpunkt in den Berei-
 
-chen Wirtschaft, Wettbewerb und Bildung haben.
+chen Wirtschaft, Wettbewerb und Bildung haben. Sie ist für die Behandlung von
+Beschwerden gegen genehmigungspflichtige Beschaffungsmassnahmen aufgrund
+des Nachrichtendienstgesetzes zuständig.17
 3 Die dritte Abteilung behandelt Geschäfte, die ihren Schwerpunkt in den Bereichen
-
-Sozialversicherungen und Gesundheit haben.17
-4 Die vierte und die fünfte Abteilung behandeln Geschäfte, die ihren Schwerpunkt
-
-im Bereich des Asylrechts haben.18
+Sozialversicherungen und Gesundheit haben.18
 
 13
 14
@@ -745,8 +743,8 @@ Fassung gemäss Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft se
 SR 121
 Fassung gemäss Ziff. I des Beschlusses des BVGer vom 21. März 2017, in Kraft seit
 1. Sept. 2017 (AS 2017 3805).
-Fassung gemäss Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft seit
-1. Juli 2016 (AS 2016 1373).
+Fassung gemäss Ziff. I des Beschlusses des BVGer vom 6. Nov. 2018, in Kraft seit
+1. Jan. 2019 (AS 2018 4305).
 Fassung gemäss Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft seit
 1. Juli 2016 (AS 2016 1373).
 
@@ -756,10 +754,13 @@ Fassung gemäss Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft se
 
 Eidgenössische richterliche Behörden
 
+4 Die vierte und die fünfte Abteilung behandeln Geschäfte, die ihren Schwerpunkt
+
+im Bereich des Asylrechts haben.19
 5 Die sechste Abteilung behandelt Geschäfte, die ihren Schwerpunkt im Bereich des
 
-Ausländer- und Bürgerrechts haben.19
-6 Im Einzelnen wird die Geschäftsverteilung im Anhang geregelt.20
+Ausländer- und Bürgerrechts haben.20
+6 Im Einzelnen wird die Geschäftsverteilung im Anhang geregelt.21
 
 Art. 24
 
@@ -799,14 +800,14 @@ Präsidentin einer Kammer. Das zweite Kammerpräsidium wird von den Richtern
 und Richterinnen der Abteilungen nach den Regeln von Artikel 20 VGG bestellt; die
 Bestellung bedarf der Genehmigung durch die Verwaltungskommission. Die Kammern können ausserdem einen stellvertretenden Kammerpräsidenten oder eine
 stellvertretende Kammerpräsidentin bestimmen.
-4 Für den Kammervorsitz gilt die gleiche Amtszeitbeschränkung wie für das Abtei-
-
-lungspräsidium (Art. 20 Abs. 3 VGG). Bei einer Wahl vom Kammer- ins Abteilungspräsidium wird die bisherige Amtsdauer als Kammerpräsident oder Kammerpräsidentin nicht angerechnet.
 19
 20
+21
 
 12
 
+Fassung gemäss Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft seit
+1. Juli 2016 (AS 2016 1373).
 Fassung gemäss Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft seit
 1. Juli 2016 (AS 2016 1373).
 Eingefügt durch Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft seit
@@ -816,6 +817,9 @@ Geschäftsreglement für das BVGer
 
 173.320.1
 
+4 Für den Kammervorsitz gilt die gleiche Amtszeitbeschränkung wie für das Abtei-
+
+lungspräsidium (Art. 20 Abs. 3 VGG). Bei einer Wahl vom Kammer- ins Abteilungspräsidium wird die bisherige Amtsdauer als Kammerpräsident oder Kammerpräsidentin nicht angerechnet.
 5 Die Kammerpräsidenten und Kammerpräsidentinnen sind zuständig für:
 
 a.
@@ -878,14 +882,16 @@ nachgehen, so hat er oder sie der Abteilung ein Gesuch um Erteilung einer Bewill
 kommission weiter.
 3 Die Bewilligung kann nur erteilt werden, wenn der Richter oder die Richterin in
 
-zeitlicher Hinsicht nicht an der uneingeschränkten Erfüllung der Amtspflicht gehindert wird. Die Regeln über die Unvereinbarkeit (Art. 6 VGG) sind in jedem Fall zu
-beachten.
+zeitlicher Hinsicht nicht an der uneingeschränkten Erfüllung der Amtspflicht gehin-
 
 13
 
 173.320.1
 
 Eidgenössische richterliche Behörden
+
+dert wird. Die Regeln über die Unvereinbarkeit (Art. 6 VGG) sind in jedem Fall zu
+beachten.
 
 4. Abschnitt: Gerichtsschreiber und Gerichtsschreiberinnen
 Art. 29
@@ -944,16 +950,15 @@ gen im Voraus festgelegten Schlüssel. Dieser ist der Verwaltungskommission zur
 Genehmigung vorzulegen. Massgebend für den Schlüssel ist die Reihenfolge der
 Geschäftseingänge. Angemessen zu berücksichtigen sind ferner die Amtssprachen
 und der Beschäftigungsgrad der Richter und Richterinnen, deren Belastung durch
-die Mitarbeit in Gerichtsgremien und allfällige weitere Kriterien wie spezifische
-Kammerzuständigkeiten oder die Vorbefassung von Richtern oder Richterinnen.
-
 14
 
 Geschäftsreglement für das BVGer
 
-Art. 32
-
 173.320.1
+
+die Mitarbeit in Gerichtsgremien und allfällige weitere Kriterien wie spezifische
+Kammerzuständigkeiten oder die Vorbefassung von Richtern oder Richterinnen.
+Art. 32
 
 Bildung der Spruchkörper
 
@@ -982,7 +987,7 @@ c.
 soweit notwendig einem oder zwei weiteren Mitgliedern der Abteilung. Diese sind gemäss Artikel 31 Absatz 3 zu bestimmen, sofern nicht der Abteilungspräsident oder die Abteilungspräsidentin gemäss Abteilungsreglement
 als weiteres Mitglied mitwirkt.
 
-3bis Die Abteilungen können abteilungsübergreifende Spruchkörper bilden, insbesondere soweit die Rechtsfrage die jeweils gemeinsamen Rechtsgebiete betrifft.21
+3bis Die Abteilungen können abteilungsübergreifende Spruchkörper bilden, insbesondere soweit die Rechtsfrage die jeweils gemeinsamen Rechtsgebiete betrifft.22
 4 Die Abteilungen regeln, ob und in welcher Form den Parteien die Zusammen-
 
 setzung des Spruchkörpers bekannt gegeben wird.
@@ -1004,8 +1009,7 @@ sie zum Spruchkörper gehört. In den übrigen Fällen liegt die Leitung beim In
 4 Im Anschluss an eine öffentliche Beratung teilt das Gericht das Urteilsdispositiv
 
 den Parteien sofort mit.
-
-21
+22
 
 Eingefügt durch Ziff. I des Beschlusses des BVGer vom 19. Sept. 2017, in Kraft seit
 1. Dez. 2017 (AS 2017 5767).
@@ -1072,17 +1076,17 @@ Art. 38
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Das Geschäftsreglement vom 11. Dezember 200622 für das Bundesverwaltungs-
+1 Das Geschäftsreglement vom 11. Dezember 200623 für das Bundesverwaltungs-
 
 gericht wird aufgehoben.
-2 …23
+2 …24
 
 Art. 39
 
 Übergangsbestimmung zu Artikel 19
 
 Die Zuteilung der Richter und Richterinnen an die Abteilungen durch die Gerichtskommission gemäss Artikel 173 Ziffer 5 des Parlamentsgesetzes vom 13. Dezember
-200224 (Übergangsbestimmung zu Art. 40a) ist bis 31. Dezember 2008 verbindlich.
+200225 (Übergangsbestimmung zu Art. 40a) ist bis 31. Dezember 2008 verbindlich.
 Vorbehalten bleiben Umteilungen nach Artikel 19 Absatz 3.
 Art. 40
 
@@ -1097,17 +1101,17 @@ Art. 41
 1 Auf hängige Verfahren ist das neue Recht anwendbar.
 2 Spruchkörper, die vor Inkrafttreten dieses Reglements nach Artikel 25 Absätze 13
 
-des Geschäftsreglements vom 11. Dezember 200625 für das Bundesverwaltungsgericht bestimmt wurden, bleiben bestehen.
+des Geschäftsreglements vom 11. Dezember 200626 für das Bundesverwaltungsgericht bestimmt wurden, bleiben bestehen.
 Art. 42
 
 Inkrafttreten
 
 Dieses Reglement tritt am 1. Juni 2008 in Kraft.
 
-22
 23
 24
 25
+26
 
 [AS 2006 5287]
 Die Änderung kann unter AS 2008 2189 konsultiert werden.
@@ -1120,7 +1124,7 @@ SR 171.10
 
 Eidgenössische richterliche Behörden
 
-Anhang26
+Anhang27
 (Art. 23 Abs. 6)
 
 Geschäftsverteilung
@@ -1130,7 +1134,7 @@ Erste Abteilung
 
 Der ersten Abteilung werden Geschäfte der folgenden Rechtsgebiete zugeteilt:
 
-26
+27
 
 18
 
@@ -1148,7 +1152,7 @@ Datenschutz;
 
 –
 
-Verfahren aufgrund des Nachrichtendienstgesetzes;
+Verfahren aufgrund des Nachrichtendienstgesetzes mit Ausnahme der Beschwerdeverfahren gegen genehmigungspflichtige Beschaffungsmassnahmen;
 
 –
 
@@ -1226,6 +1230,14 @@ Energie;
 
 Verkehr und Transport;
 
+Fassung gemäss Ziff. II des Beschlusses des BVGer vom 17. Nov. 2015 (AS 2016 1373).
+Bereinigt gemäss Ziff. II des Beschlusses des BVGer vom 21. März 2017
+(AS 2017 3805) und vom 6. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4305).
+
+Geschäftsreglement für das BVGer
+
+173.320.1
+
 –
 
 Umweltschutz, Gewässerschutz;
@@ -1233,13 +1245,6 @@ Umweltschutz, Gewässerschutz;
 –
 
 Post- und Fernmeldewesen;
-Fassung gemäss Ziff. II des Beschlusses des BVGer vom 17. Nov. 2015 (AS 2016 1373).
-Bereinigt gemäss Ziff. II des Beschlusses des BVGer vom 21. März 2017, in Kraft seit
-1. Sept. 2017 (AS 2017 3805).
-
-Geschäftsreglement für das BVGer
-
-173.320.1
 
 –
 
@@ -1269,7 +1274,7 @@ Zweite Abteilung
 
 –
 
-Öffentliche Beschaffungen;
+öffentliche Beschaffungen;
 
 –
 
@@ -1281,7 +1286,7 @@ Handelsregister- und Firmenrecht;
 
 –
 
-Geistiges Eigentum;
+geistiges Eigentum;
 
 –
 
@@ -1321,7 +1326,7 @@ Tierschutz;
 
 –
 
-Wirtschaftliche Landesversorgung;
+wirtschaftliche Landesversorgung;
 
 –
 
@@ -1358,17 +1363,17 @@ Bauprodukte;
 –
 
 Tourismus und Investitionsförderung;
+19
+
+173.320.1
+
+Eidgenössische richterliche Behörden
 
 –
 
 Lotterie, Glücksspiele und Spielbanken, soweit es nicht um Abgaben geht;
 
-19
-
-173.320.1
 –
-
-Eidgenössische richterliche Behörden
 
 Akkreditierung und Bezeichnung von Prüf-, Konformitätsbewertungs-, Anmelde- und Zulassungsstellen;
 
@@ -1406,7 +1411,11 @@ Aufsicht über die Privatversicherungen;
 
 –
 
-Amts- oder Rechtshilfe, soweit sie Geschäfte der zweiten Abteilung betrifft.
+Amts- oder Rechtshilfe, soweit sie Geschäfte der zweiten Abteilung betrifft;
+
+–
+
+Beschwerden gegen genehmigungspflichtige Beschaffungsmassnahmen aufgrund des Nachrichtendienstgesetzes.
 
 2 Der zweiten Abteilung werden zudem alle Geschäfte zugeteilt, die nach diesem
 
@@ -1417,6 +1426,9 @@ Anhang keiner anderen Abteilung zugeordnet werden können.
 Dritte Abteilung
 
 Der dritten Abteilung werden Geschäfte der folgenden Rechtsgebiete zugeteilt:
+
+4
+
 –
 
 Heilmittel
@@ -1454,8 +1466,6 @@ Denkmalschutz;
 
 Amts- oder Rechtshilfe, soweit sie Geschäfte der dritten Abteilung betrifft.
 
-4
-
 Vierte und fünfte Abteilung
 
 1 Der vierten und der fünften Abteilung werden alle Geschäfte auf dem Gebiet des
@@ -1464,6 +1474,10 @@ Asylrechts zugeteilt, soweit nicht die sechste Abteilung zuständig ist.
 2 Die vierte und fünfte Abteilung sind auch zuständig für Fälle der:
 
 20
+
+Geschäftsreglement für das BVGer
+
+173.320.1
 
 –
 
@@ -1474,11 +1488,7 @@ Aufnahme;
 
 vorläufigen Verweigerung der Einreise und Zuweisung eines Aufenthaltsortes am Flughafen (Asylrecht);
 
-Geschäftsreglement für das BVGer
-
 –
-
-173.320.1
 
 Amts- oder Rechtshilfe, soweit sie Geschäfte der vierten oder fünften Abteilung betrifft.
 
@@ -1532,7 +1542,7 @@ finanzielle Hilfe an vorübergehend im Ausland weilende Schweizer Staatsangehör
 
 –
 
-Sozialhilfe gemäss Auslandschweizergesetz vom 26. September 201427;
+Sozialhilfe gemäss Auslandschweizergesetz vom 26. September 201428;
 
 –
 
@@ -1541,7 +1551,7 @@ am Flughafen (Ausländerrecht);
 
 –
 
-Ausreisebeschränkung gemäss Bundesgesetz vom 21. März 199728 über
+Ausreisebeschränkung gemäss Bundesgesetz vom 21. März 199729 über
 Massnahmen zur Wahrung der inneren Sicherheit;
 
 –
@@ -1558,8 +1568,8 @@ Amts- oder Rechtshilfe, soweit sie Geschäfte der sechsten Abteilung betrifft.
 
 3 Der sechsten Abteilung können weitere asylrechtliche Geschäfte zugeteilt werden.
 
-27
 28
+29
 
 SR 195.1
 SR 120
