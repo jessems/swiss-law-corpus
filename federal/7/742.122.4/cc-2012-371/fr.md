@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/371"
 title: "Ordonnance de l'OFT du 14 mai 2012 sur l'accès au réseau ferroviaire (OARF-OFT)"
 short: "OARF-OFT"
 lang: "fr"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/371/20170301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-371-20170301-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/371/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-371-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,16 @@ sur l’accès au réseau ferroviaire1
 742.122.4
 
 (OARF-OFT)
-du 14 mai 2012 (Etat le 1er mars 2017)
+du 14 mai 2012 (Etat le 1er janvier 2020)
 
 L’Office fédéral des transports (OFT),
 vu l’ordonnance du 25 novembre 1998 sur l’accès au réseau ferroviaire (OARF)2,3
 arrête:
 
-Art. 14
+Section 1
+Art. 15
 
+Prix du sillon4
 Prix de base
 (art. 19 OARF)
 
@@ -64,11 +66,6 @@ a.
 les tronçons sont répartis en catégories de vitesse et de rayon conformément
 à l’annexe 1b;
 
-b.
-
-les prix des types de véhicule par catégorie de vitesse et de rayon sont fixés à
-l’annexe 1c;
-
 RO 2012 3233
 1
 Nouvelle teneur selon le ch. I de l’O de l’OFT du 21 sept. 2016, en vigueur depuis le
@@ -79,6 +76,9 @@ RS 742.122
 Nouvelle teneur selon le ch. I de l’O de l’OFT du 7 fév. 2017, en vigueur depuis le
 1er mars 2017 (RO 2017 615).
 4
+Introduite par le ch. I de l’O de l’OFT du 19 déc. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2019 29).
+5
 Nouvelle teneur selon le ch. I de l’O de l’OFT du 21 sept. 2016, en vigueur depuis le
 1er janv. 2017 (RO 2016 3469).
 
@@ -88,11 +88,15 @@ Nouvelle teneur selon le ch. I de l’O de l’OFT du 21 sept. 2016, en vigueur 
 
 Chemins de fer
 
+b.
+
+les prix des types de véhicule par catégorie de vitesse et de rayon sont fixés à
+l’annexe 1c;
+
 c.
 
 l’attribution des véhicules historiques aux types de véhicule visés à la let. b
-est fixée à l’annexe 1d; le prix est adapté en fonction du poids effectif du
-véhicule;
+est fixée à l’annexe 1d; le prix est adapté en fonction du poids effectif du véhicule;
 
 d.
 
@@ -119,34 +123,47 @@ ferroviaire sur les lignes et aux gares énumérées à l’annexe 2.
 3 Lorsqu’un train est séparé ou assemblé à une gare conformément à l’horaire, le
 
 supplément pour cet arrêt n’est perçu qu’une fois.
-4 Aucun
+4 Aucun supplément pour arrêt n’est perçu aux gares de triage énumérées à l’art. 5.6
 
-supplément pour arrêt n’est perçu aux gares de triage énumérées à
-l’annexe 3.
-Art. 35
+Art. 37
 
 Prix de l’électricité
 (art. 20a OARF)
 
-1 Le prix de l’énergie au fil de contact (prix de l’électricité) est fixé à 12 ct./kWh. Il
+1 Le prix de l’énergie au fil de contact (prix de l’électricité) est fixé à 11 ct./kWh. Il
 
 est réduit de 40 % entre 22 h et 6 h et augmenté de 20 % du lundi au vendredi de 6 h
-à 9 h et de 16 h à 19 h.
+à 9 h et de 16 h à 19 h.8
 2 L’OFT autorise les chemins de fer à courant continu à payer un prix du courant
 
 différent lorsque ceux-ci attestent de coûts différents.
-3 L’utilisateur du réseau doit mesurer la consommation d’électricité. Il doit garantir,
+3 Si l’utilisateur du réseau ne mesure pas la consommation d’électricité ou n’indique
 
-sous une forme vérifiable, le calibrage et la surveillance des dispositifs de mesure
-sur ses véhicules, l’enregistrement et le relevé corrects des valeurs mesurées ainsi
-que leur répartition sur les heures à plein tarif et à tarif réduit.
-4 Pour les véhicules sans freins à récupération, les barèmes visés à l’art. 20a, al. 3,
+pas au gestionnaire d’infrastructure le numéro à douze chiffres du véhicule moteur,
+la consommation est calculée à l’aide des taux mentionnés à l’annexe 5 avec un
+supplément visé à l’art. 20a, al. 3, OARF.9
 
-OARF sont multipliés:
-
-5
+6
+7
+8
+9
 
 2
+
+Nouvelle teneur selon le ch. I de l’O de l’OFT du 19 déc. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2019 29).
+Nouvelle teneur selon le ch. I de l’O de l’OFT du 21 sept. 2016, en vigueur depuis le
+1er janv. 2017 (RO 2016 3469).
+Nouvelle teneur selon le ch. I de l’O de l’OFT du 19 déc. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2019 29).
+Nouvelle teneur selon le ch. I de l’O de l’OFT du 19 déc. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2019 29).
+
+Accès au réseau ferroviaire. O de l’OFT
+
+742.122.4
+
+4 Pour les véhicules sans freins à récupération, ces taux sont multipliés:
 
 a.
 
@@ -154,16 +171,9 @@ par 1,45 pour les courses du transport régional de voyageurs;
 
 b.
 
-par 1,15 pour les autres courses.
-
-Nouvelle teneur selon le ch. I de l’O de l’OFT du 21 sept. 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 3469).
-
-Accès au réseau ferroviaire. O de l’OFT
+par 1,15 pour les autres courses.10
 
 Art. 4
-
-742.122.4
 
 Rabais ETCS
 (art. 19c OARF)
@@ -195,13 +205,23 @@ tronçons énumérés à l’al. 1.
 4 Sur la base de la demande approuvée par l’OFT, le gestionnaire d’infrastructure
 
 accorde le rabais ETCS à l’utilisateur du réseau.
-Art. 56
+
+Section 2
+
+Prestations complémentaires, publication11
+
+Art. 512
 
 Triage dans les gares de triage
 (art. 22, al. 1, let. g, OARF)
 
 La prestation complémentaire de triage est offerte 24 heures sur 24 dans les gares de
 triage suivantes:
+
+10
+11
+12
+
 a.
 
 gare-frontière de triage Basel RB;
@@ -222,7 +242,19 @@ e.
 
 gare de triage RB Limmattal.
 
+Nouvelle teneur selon le ch. I de l’O de l’OFT du 19 déc. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2019 29).
+Introduite par le ch. I de l’O de l’OFT du 19 déc. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2019 29).
+Nouvelle teneur selon le ch. I de l’O de l’OFT du 7 fév. 2017, en vigueur depuis le
+1er mars 2017 (RO 2017 615).
+
+3
+
+742.122.4
 Art. 6
+
+Chemins de fer
 
 Mise à disposition d’un tronçon en dehors des heures
 d’exploitation habituelles
@@ -242,16 +274,6 @@ Publication
 (art. 10, al. 1, let. d, OARF)
 
 1 Il incombe au gestionnaire d’infrastructure:
-6
-
-Nouvelle teneur selon le ch. I de l’O de l’OFT du 7 fév. 2017, en vigueur depuis le
-1er mars 2017 (RO 2017 615).
-
-3
-
-742.122.4
-
-Chemins de fer
 
 a.
 
@@ -266,12 +288,19 @@ de les remettre à l’OFT.
 
 gestionnaire d’infrastructure communique les bases de calcul des prix des
 prestations complémentaires.
-Art. 87
+
+Section 3
+
+Attribution des sillons13
+
+Art. 814
 
 Attribution des sillons en cas de conflit de commande
 (art. 12 et 12c, al. 1 et 2, let. a et b, OARF)
 
-1 En cas de conflit entre différentes demandes de sillons, le gestionnaire
+1 En
+
+cas de conflit entre différentes demandes de sillons, le gestionnaire
 d’infrastructure cherche une solution consensuelle avec les requérants.
 2 Si aucune solution n’est trouvée, le gestionnaire d’infrastructure attribue les sillons
 
@@ -282,6 +311,12 @@ type de transport sont prioritaires.
 
 et qui n’aboutit pas à une solution conformément à l’al. 1 ou 2, l’ordre de priorité est
 le suivant:
+
+13
+14
+
+4
+
 a.
 
 demandes présentées en vertu d’une convention-cadre;
@@ -294,24 +329,26 @@ c.
 
 demandes relatives à des trains qui donnent lieu à la contribution de couverture la plus élevée.
 
+Introduite par le ch. I de l’O de l’OFT du 19 déc. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2019 29).
+Introduit par le ch. I de l’O de l’OFT du 7 fév. 2017, en vigueur depuis le 1er mars 2017
+(RO 2017 615).
+
+Accès au réseau ferroviaire. O de l’OFT
+
+742.122.4
+
 4 En cas de conflit de commande qui ne concerne pas que des sillons du trafic voya-
 
 geurs et qui n’aboutit pas à une solution conformément à l’al. 1 ou 2, l’ordre de
 priorité est le suivant:
-
-7
-
-4
-
 a.
 
 demandes présentées en vertu d’une convention-cadre;
 
 b.
 
-demandes relatives aux trains de marchandises pour lesquels il n’est pas possible de proposer de solution de rechange pour des raisons techniques,
-notamment du fait du profil d’espace libre requis; la charge de la preuve
-incombe au requérant;
+demandes relatives aux trains de marchandises pour lesquels il n’est pas possible de proposer de solution de rechange pour des raisons techniques, notamment du fait du profil d’espace libre requis; la charge de la preuve incombe au requérant;
 
 c.
 
@@ -327,17 +364,7 @@ d’horaire selon l’ordre de priorité suivant, déterminé d’après la fré
 semaine,
 2. trains circulant en moyenne annuelle au moins 3, mais moins de 5 jours
 de transport par semaine,
-
-Introduit par le ch. I de l’O de l’OFT du 7 fév. 2017, en vigueur depuis le 1er mars 2017
-(RO 2017 615).
-
-Accès au réseau ferroviaire. O de l’OFT
-
-3.
-
-742.122.4
-
-trains circulant en moyenne annuelle au moins 1, mais moins de 3 jours
+3. trains circulant en moyenne annuelle au moins 1, mais moins de 3 jours
 de transport par semaine.
 
 5 Dans les cas visés à l’al. 4, let. d, le nombre de jours de transport indiqué dans la
@@ -346,7 +373,7 @@ demande est déterminant. Les demandes sont de même rang au sein d’une même
 catégorie de fréquence. Si les trains circulent, en moyenne annuelle, moins d’un jour
 de transport par semaine, les jours de transport effectivement commandés par année
 d’horaire sont comparés.
-Art. 98
+Art. 915
 
 Procédure d’appel d’offres
 (art. 12c, al. 3, OARF)
@@ -366,6 +393,18 @@ d’offres, l’offre en question doit correspondre au moins à la contribution 
 
 suivante dépasse 1000 francs, le gestionnaire d’infrastructure fixe le montant à payer
 de sorte qu’il soit supérieur de 1000 francs à l’offre suivante.
+
+15
+
+Introduit par le ch. I de l’O de l’OFT du 7 fév. 2017, en vigueur depuis le 1er mars 2017
+(RO 2017 615).
+
+5
+
+742.122.4
+
+Chemins de fer
+
 5 Si plusieurs offres égales sont présentées, la procédure d’appel d’offres est répétée
 
 jusqu’à ce qu’un requérant l’emporte.
@@ -380,7 +419,7 @@ utiliser sans le sillon attribué dans le cadre de la procédure d’appel d’o
 
 remporté la procédure d’appel d’offres même s’il se rétracte de l’attribution du
 sillon. Dans ce cas, le sillon est attribué aux capacités résiduelles.
-Art. 109
+Art. 1016
 
 Attribution de sillons lors de travaux le long de tronçons
 (art. 11b OARF)
@@ -389,66 +428,172 @@ Attribution de sillons lors de travaux le long de tronçons
 
 compte de manière définitive dans le plan d’utilisation du réseau, le gestionnaire
 d’infrastructure cherche une solution consensuelle avec les requérants concernés.
-8
-9
-
-Introduit par le ch. I de l’O de l’OFT du 7 fév. 2017, en vigueur depuis le 1er mars 2017
-(RO 2017 615).
-Introduit par le ch. I de l’O de l’OFT du 7 fév. 2017, en vigueur depuis le 1er mars 2017
-(RO 2017 615).
-
-5
-
-742.122.4
-
-Chemins de fer
-
 2 Si aucune solution n’est trouvée, les sillons sont attribués aux types de transport
 dans la mesure du possible sur la base du plan d’utilisation du réseau.
 3 Si la capacité restreinte du fait des fermetures de tronçons n’est pas suffisante pour
 
 attribuer les sillons conformément au plan d’utilisation du réseau, le gestionnaire
 d’infrastructure peut, pour la durée de la restriction de la capacité, adapter le nombre
-de sillons prévus et leur qualité en fonction du type de transport sur le tronçon concerné et sur les tronçons de contournement envisagés..
-Art. 1110
+de sillons prévus et leur qualité en fonction du type de transport sur le tronçon concerné et sur les tronçons de contournement envisagés.
+
+Section 417
+
+Fermetures de tronçons pour travaux de construction
+
+Art. 10a
+
+Types de fermetures de tronçons
+(art. 11b, al. 1 à 3, OARF)
+
+1 Une fermeture en fin de semaine commence au plus tôt le vendredi soir après les
+
+heures de pointe (hdp) et se termine au plus tard le lundi matin avant les hdp.
+2 Une fermeture nocturne prolongée commence au plus tôt le soir après les hdp et se
+
+termine au plus tard le lendemain matin avant les hdp.
+3 Une chaîne de transport de voyageurs est considérée comme garantie si, du fait de
+
+la fermeture, la durée totale du voyage n’est pas prolongée de plus de 15 minutes
+pour les voyages devant durer au plus une heure, ni de plus de 30 minutes pour les
+voyages devant durer plus d’une heure.
+
+16
+17
+
+6
+
+Introduit par le ch. I de l’O de l’OFT du 7 fév. 2017, en vigueur depuis le 1er mars 2017
+(RO 2017 615).
+Introduite par le ch. I de l’O de l’OFT du 19 déc. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2019 29).
+
+Accès au réseau ferroviaire. O de l’OFT
+
+Art. 10b
+
+742.122.4
+
+Coûts à charge de l’entreprise de transport ferroviaire en cas
+de fermetures de tronçons
+(art. 11b, al. 4, OARF)
+
+En cas de fermetures de tronçons, les entreprises de transport ferroviaire assument
+leurs propres coûts:
+a.
+
+de planification et de préparation des transports de remplacement et des déviations;
+
+b.
+
+de prestations d’exploitation supplémentaires;
+
+c.
+
+d’assistance des clients;
+
+d.
+
+de distribution, et
+
+e.
+
+de communication.
+
+Art. 10c
+
+Indemnisation dans les autres transports
+(art. 11b, al. 5, OARF)
+
+1 En
+
+transport de marchandises sur tronçons à voie normale, le gestionnaire
+d’infrastructure indemnise l’entreprise de transport ferroviaire à hauteur de 800
+francs par train concerné, exceptés les trains de service, en cas de déviations sur le
+rail.
+
+2 Si une déviation sur le rail n’est pas possible, l’indemnité s’élève à 1500 francs par
+
+train concerné.
+3 Sur les tronçons à voie étroite, l’indemnité compense les surcoûts occasionnés à
+
+l’entreprise de transport ferroviaire.
+Art. 10d
+
+Forfait en cas de communication tardive d’une fermeture
+(art. 11b, al. 6, OARF)
+
+1 En
+
+cas de communication tardive d’une fermeture de tronçon, le gestionnaire
+d’infrastructure verse à l’entreprise de transport ferroviaire un montant forfaitaire de
+2000 francs par train concerné.
+
+2 Si une déviation sur le rail n’est pas possible, le forfait s'élève à 3000 francs par
+train concerné.
+
+Section 5
+
+Dispositions finales18
+
+Art. 1119
 
 Abrogation du droit en vigueur
 
 Les dispositions d’exécution du 7 juin 1999 de l’ordonnance sur l’accès au réseau
-ferroviaire11 sont abrogées.
-Art. 1212
+ferroviaire20 sont abrogées.
+18
+19
+20
+
+Introduite par le ch. I de l’O de l’OFT du 19 déc. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2019 29).
+Anciennement art. 8.
+[RO 2000 1037, 2002 196, 2006 4801, 2007 4655, 2009 5815, 2011 1249]
+
+7
+
+742.122.4
+Art. 1221
+
+Chemins de fer
 
 Disposition transitoire de la modification du 21 septembre 2016
 
 Pour les trains du transport régional de voyageurs indemnisé conformément à
-l’art. 28 de la loi du 20 mars 2009 sur le transport de voyageurs13, le prix de base lié
+l’art. 28 de la loi du 20 mars 2009 sur le transport de voyageurs22, le prix de base lié
 à l’usure se calcule conformément à l’art. 1, al. 3, jusqu’au 9 décembre 2017.
-Art. 1314
+Art. 12a23
+
+Disposition transitoire de la modification du 14 novembre 2019
+
+Le supplément selon l’art. 20a, al. 3, OARF n’est pas perçu jusqu’au 31 décembre
+2022 sur les véhicules pour lesquels un remplacement est commandé lors de l’entrée
+en vigueur de la modification du 14 novembre 2019.
+Art. 1324
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2013.
 
-10
-11
-12
-13
-14
+21
+22
+23
+24
 
-6
+8
 
-Anciennement art. 8.
-[RO 2000 1037, 2002 196, 2006 4801, 2007 4655, 2009 5815, 2011 1249]
 Anciennement art. 8a. Introduit par le ch. I de l’O de l’OFT du 21 sept. 2016, en vigueur
 depuis le 1er janv. 2017 (RO 2016 3469).
 RS 745.1
+Introduit par le ch. I de l’O de l’OFT du 14 nov. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 4229).
 Anciennement art. 9.
 
 742.122.4
 
 Accès au réseau ferroviaire. O de l’OFT
 
-Annexe 115
+Annexe 125
 (art. 1, al. 1, let. a)
 
 Catégories de tronçons au sens de l’art. 19a, al. 1, OARF:
@@ -465,10 +610,8 @@ aucun
 (– Bellinzona)
 601 (Giubiasco –) CBT (– Lugano), à partir
 de la mise en service
-2. Catégorie de tronçon B;
-2. Catégorie de tronçon B;
-coefficient lié à la demande: 2
-coefficient lié à la demande: 2
+2. Catégorie de tronçon B; coeffi2. Catégorie de tronçon B; coefficient lié à la demande: 2
+cient lié à la demande: 2
 aucun
 100.1 Lausanne – Montreux
 100.3 Sion – Brig
@@ -505,12 +648,12 @@ VD)
 653 (Lenzburg –) Hendschicken – Rotkreuz
 – Immensee
 660 (Luzern –) Fluhmühle – Zug – Thalwil
-15
+25
 
 Nouvelle teneur selon le ch. II al. 2 de l’O de l’OFT du 21 sept. 2016, en vigueur depuis
 le 1er janv. 2017 (RO 2016 3469).
 
-7
+9
 
 742.122.4
 
@@ -557,10 +700,8 @@ Oerlikon (DML)
 762 Winterthur – Neuhausen
 850.2 Gossau SG – St. Gallen St. Fiden
 870.3 Herisau – St. Gallen
-3. Catégorie de tronçon B;
-3. Catégorie de tronçon B;
-coefficient lié à la demande: 1
-coefficient lié à la demande: 1
+3. Catégorie de tronçon B; coeffi3. Catégorie de tronçon B; coefficient lié à la demande: 1
+cient lié à la demande: 1
 026 (St-Louis –) frontière – Basel
 aucun
 St. Johann – Basel SBB
@@ -580,7 +721,7 @@ Châtelaine (– Genève)
 190 Denges/Lonay – Lausanne-Triage –
 Bussigny/Renens VD
 
-8
+10
 
 742.122.4
 
@@ -646,7 +787,7 @@ Brugg Süd (– Lupfig)
 711.1 (Zug Chollermüli) – Zürich Altstetten
 712 Zürich HB – Sihlbrugg
 
-9
+11
 
 742.122.4
 
@@ -694,14 +835,14 @@ Romanshorn West (– Rorschach)
 112.1 Vevey – Blonay
 131 St. Gingolph – Monthey
 112.2 Blonay – Ondallaz (– Les Pleïades)
-133 Martigny – Sembrancher – Orsières
 120 Montreux – Zweisimmen – Lenk i.S.
+133 Martigny – Sembrancher – Orsières
 134 Sembrancher – Le Châble
 121 Montreux – Caux (– Rochers-de-Naye)
 154 Genève Eaux-Vives – frontière
 122 Blonay – Chamby
-201 Le Brassus – Le Pont – Le Day
 124 Aigle – Le Sépey – Les Diablerets
+201 Le Brassus – Le Pont – Le Day
 218.1 Buttes – Fleurier – Travers
 125 Aigle – Leysin
 218.2 St-Sulpice – Fleurier
@@ -731,7 +872,7 @@ Fonds
 bourg/Freiburg)
 Saignelégier – Glovelier
 
-10
+12
 
 742.122.4
 
@@ -803,8 +944,8 @@ Locarno
 635 Lugano – Ponte Tresa
 870.1 Wattwil – Nesslau – Neu St. Johann
 643 Aarau – Schöftland
-872 Wil – Lichtensteig (– Wattwil)
 644 Aarau – Menziken
+872 Wil – Lichtensteig (– Wattwil)
 940 Ems Werk – Chur
 655 Wohlen – Bremgarten – Dietikon
 731 Zürich Rehalp – Esslingen
@@ -827,7 +968,7 @@ Sasslatsch Abzw.
 960.1 Samedan – Pontresina
 960.2 Bever – Scuol-Tarasp
 
-11
+13
 
 742.122.4
 
@@ -848,16 +989,16 @@ Riffelalp – Hotel Riffelalp;
 Basel Bhf SBB – Münchensteinerstrasse et
 Basel Schänzli – Pratteln (BLT)
 
-12
+14
 
 Accès au réseau ferroviaire. O de l’OFT
 
 742.122.4
-Annexe 1a16
+Annexe 1a26
 (art. 1, al. 4)
 
 Prix de base lié à l’usure: formule
-Le prix de base lié à l’usure correspond aux coûts calculés selon la formule suivante17:
+Le prix de base lié à l’usure correspond aux coûts calculés selon la formule suivante27:
 C(V,R)i = [k1xFRQxQf3+k2xQf1.2+ α(k3xTpv)+k4xFRWbxWbf+k5x√(f51xQW1852+f52xYW1852)]xS
 
 Les variables sont:
@@ -920,16 +1061,14 @@ Wbf
 dégât dû à l’énergie de frottement spécifique, déterminé par simulation,
 de chaque essieu avant d’un châssis en fonction du rayon;
 
-16
-17
+26
+27
 
 Introduite par le ch. II al. 1 de l’O de l’OFT du 21 sept. 2016, en vigueur depuis le
 1er janv. 2017 (RO 2016 3469).
-Les instructions de calcul du prix de base lié à l’usure, y compris les valeurs des
-paramètres sont disponibles gratuitement sur www.oft.admin.ch > Droit > Autres bases
-légales et prescriptions > Ordonnances du DETEC et de l’OFT.
+Les instructions de calcul du prix de base lié à l’usure, y compris les valeurs des paramètres sont disponibles gratuitement sur www.oft.admin.ch > Droit > Autres bases légales et prescriptions > Ordonnances du DETEC et de l’OFT.
 
-13
+15
 
 742.122.4
 
@@ -964,12 +1103,12 @@ S
 
 facteur d’échelle pour atteindre le niveau de prix visé à l’art. 1, al. 3.
 
-14
+16
 
 Accès au réseau ferroviaire. O de l’OFT
 
 742.122.4
-Annexe 1b18
+Annexe 1b28
 (art. 1, al. 4, let. a)
 
 Prix de base lié à l’usure: catégories de vitesse et de rayon
@@ -1000,7 +1139,7 @@ v200 = 161…200 km/h
 
 2. Catégories de rayon dans les courbes (rayons r ≤ 1200 m):
 
-18
+28
 
 a.
 
@@ -1021,25 +1160,27 @@ r300 ≤ 300 m
 Introduite par le ch. II al. 1 de l’O de l’OFT du 21 sept. 2016, en vigueur depuis le
 1er janv. 2017 (RO 2016 3469).
 
-15
+17
 
 742.122.4
 
 Chemins de fer
 
-Annexe 1c19
+Annexe 1c29
 (art. 1, al. 4, let. b)
 
 Prix de base lié à l’usure: prix des types de véhicule par catégorie
-de vitesse et de rayon conformément à l’annexe 1b20
+de vitesse et de rayon conformément à l’annexe 1b30
 
-19
-20
+29
 
-16
+30
 
-Introduite par le ch. II al. 1 de l’O de l’OFT du 21 sept. 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 3469).
+18
+
+Introduite par le ch. II al. 1 de l’O de l’OFT du 21 sept. 2016 (RO 2016 3469). Nouvelle
+teneur selon le ch. II al. 1 de l’O de l’OFT du 19 déc. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2019 29).
 Le texte de cette annexe n’est pas publié au RO. Il est disponible gratuitement sur
 www.oft.admin.ch > Droit > Autres bases légales et prescriptions > Ordonnances du
 DETEC et de l’OFT.
@@ -1047,13 +1188,13 @@ DETEC et de l’OFT.
 Accès au réseau ferroviaire. O de l’OFT
 
 742.122.4
-Annexe 1d21
+Annexe 1d31
 (art. 1, al. 4, let. c)
 
-Prix de base lié à l’usure: véhicules historiques22
+Prix de base lié à l’usure: véhicules historiques32
 
-21
-22
+31
+32
 
 Introduite par le ch. II al. 1 de l’O de l’OFT du 21 sept. 2016, en vigueur depuis le
 1er janv. 2017 (RO 2016 3469).
@@ -1061,13 +1202,13 @@ Le texte de cette annexe n’est pas publié au RO. Il est disponible gratuiteme
 www.oft.admin.ch > Droit > Autres bases légales et prescriptions > Ordonnances du
 DETEC et de l’OFT.
 
-17
+19
 
 742.122.4
 
 Chemins de fer
 
-Annexe 223
+Annexe 233
 (art. 2)
 
 Tronçons et gares avec supplément pour arrêt conformément à
@@ -1120,9 +1261,9 @@ ligne CEVA
 451.3 Langenthal – Aarburg-Oftringen
 459 Äspli – Mattstetten Abzw. (– Hindelbank)
 490 (Rothrist –) Aarburg West – Aarburg Süd (– Zofingen)
-23
+33
 
-18
+20
 
 Nouvelle teneur selon le ch. II de l’O de l’OFT du 7 fév. 2017, en vigueur depuis le
 1er mars 2017 (RO 2017 615).
@@ -1163,8 +1304,7 @@ en service
 704.1 Würenlos – Killwangen-Spreitenbach
 704.3 Zürich Altstetten – Hard (– Zürich Oerlikon)
 710 Brugg AG – Zürich HB
-711 Zürich Altstetten – Zürich Hardbrücke – Zürich HB
-(Museumstrasse)
+711 Zürich Altstetten – Zürich Hardbrücke – Zürich HB (Museumstrasse)
 715 Zürich Altstetten – Vorbhf. – Zürich HB
 719 Zürich Altstetten (– Zürich Wiedikon)
 720 (Zürich HB –) ZBT (– Thalwil)
@@ -1186,7 +1326,7 @@ en service
 900 Ziegelbrücke – Sargans
 905 Sargans – Chur
 
-19
+21
 
 742.122.4
 
@@ -1254,7 +1394,7 @@ Wädenswil
 
 aucune
 
-20
+22
 
 742.122.4
 
@@ -1276,17 +1416,17 @@ Zürich HB
 Zürich Altstetten
 Zürich Hardbrücke
 
-21
+23
 
 742.122.4
 
 Chemins de fer
 
-Annexe 324
+Annexe 334
+
+34
 
 24
-
-22
 
 Abrogée par le ch. II de l’O de l’OFT du 7 fév. 2017, avec effet au 1er mars 2017
 (RO 2017 615).
@@ -1324,10 +1464,88 @@ Chiasso (frontière)
 
 Giubiasco – Pino-Tronzano (frontière)
 
-23
+25
 
 742.122.4
 
-24
-
 Chemins de fer
+
+Annexe 535
+(art. 3, al. 3)
+
+Taux forfaitaires pour la consommation de courant
+Catégorie de trains
+
+Taux (kWh par tbkm)
+Véhicules avec freins
+électriques à récupération
+
+Véhicules sans freins
+électriques à récupération
+
+1. Intercity/Eurocity
+
+0,0235
+
+0,0271
+
+2. Train direct/Interregio
+
+0,0235
+
+0,0271
+
+3. Train régional
+
+0,0370
+
+0,0537
+
+4. RER
+
+0,0370
+
+0,0537
+
+5. Regioexpress
+
+0,0310
+
+0,0356
+
+6. Train marchandises grandes lignes
+
+0,0180
+
+0,0207
+
+7. Course de véhicule moteur historique
+
+0,0303
+
+0,0348
+
+8. Train de tracteurs
+
+0,0347
+
+0,0399
+
+9. Train de locomotives
+
+0,0410
+
+0,0471
+
+10. Train vide du transport de voyageurs
+
+0,0295
+
+0,0339
+
+35
+
+26
+
+Introduite par le ch. II al. 2 de l’O de l’OFT du 19 déc. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2019 29).
