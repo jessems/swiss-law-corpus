@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "901.100"
 title: "Verordnung zum Gesetz über die Regionalpolitik"
 lang: "fr"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/901.100/versions/2360/show_as_json"
+version: "2019-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/901.100/versions/2473/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19428"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance<br>sur la loi sur la politique régionale
 
-du 09.12.2009 (état 01.01.2018)
+du 09.12.2009 (état 01.01.2019)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -164,7 +164,7 @@ ordonne:
 
 <sup>1</sup> L'aide au logement peut être octroyée dans les zones qui présentent des problèmes spécifiques des zones de montagne et du milieu rural selon l'article 3 de la présente ordonnance (annexe 1).
 
-<sup>2</sup> Des aides à fonds perdu peuvent être attribuées uniquement aux personnes physiques pour les aides au logement. Celles-ci sont versées de manière unique, et pour un montant correspondant au maximum aux dix pour cent du montant des investissements, mais au maximum 50'000 francs par dossier. En cas de soutien du projet par d'autres instances publiques, les aides à fonds perdu décrites ici sont réduites d'une valeur correspondante.
+<sup>2</sup> Des aides à fonds perdu peuvent être attribuées uniquement aux personnes physiques pour les aides au logement. Celles-ci sont versées de manière unique, et pour un montant correspondant au maximum aux dix pour cent du montant des investissements, mais au maximum 50'000 francs par dossier. \*
 
 <sup>3</sup> Des prêts à taux d'intérêt favorable ou sans intérêt peuvent être attribués uniquement aux personnes morales pour les aides au logement. Ceux-ci portent sur une durée maximale de 20 ans. Les dispositions et conditions d'octroi de tels prêts sont réglées à l'article 7 et suivants de la présente ordonnance.
 
@@ -234,6 +234,7 @@ RCV BO/Abl. 51/2009
 | 20.12.2017 | 01.01.2018 | Art. A1-1 al. 1, g) | modifié | BO/Abl. 52/2017 |
 | 20.12.2017 | 01.01.2018 | Art. A1-1 al. 1, i) | modifié | BO/Abl. 52/2017 |
 | 20.12.2017 | 01.01.2018 | Art. A1-1 al. 1, j) | modifié | BO/Abl. 52/2017 |
+| 07.11.2018 | 01.01.2019 | Art. 15 al. 2 | modifié | RO/AGS 2018-066 |
 
 # Tableau des modifications par disposition
 
@@ -245,6 +246,7 @@ RCV BO/Abl. 51/2009
 | Art. 3 al. 6 | 18.12.2013 | 01.01.2014 | introduit | BO/Abl. 3/2014 |
 | Art. 14 al. 1 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 52/2011 |
 | Art. 14 al. 3 | 21.12.2011 | 01.01.2012 | abrogé | BO/Abl. 52/2011 |
+| Art. 15 al. 2 | 07.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-066 |
 | Art. A1-1 al. 1 | 20.12.2017 | 01.01.2018 | modifié | BO/Abl. 52/2017 |
 | Art. A1-1 al. 1, a) | 20.12.2017 | 01.01.2018 | modifié | BO/Abl. 52/2017 |
 | Art. A1-1 al. 1, b) | 20.12.2017 | 01.01.2018 | modifié | BO/Abl. 52/2017 |
