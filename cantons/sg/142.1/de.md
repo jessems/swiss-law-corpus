@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "142.1"
 title: "Datenschutzgesetz"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/83359/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/83362/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16872"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 142.1
 
 Datenschutzgesetz
-vom 20. Januar 2009 (Stand 16. November 2010)
+vom 20. Januar 2009 (Stand 1. Januar 2019)
 
 Der Kantonsrat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 20. Mai 20081 Kenntnis genommen und
@@ -81,12 +81,12 @@ Inhalts Verfassungs- oder Gesetzesrang zukommt. Dem Gesetz sind die
 Gemeindeordnung sowie das rechtsetzende Reglement und die rechtsetzende
 Vereinbarung gleichgestellt.
 Art. 2*
-1
 
 Geltungsbereich
 a) Grundsatz
 
 Dieser Erlass regelt die Bearbeitung von Personendaten durch öffentliche Organe.
+1
 
 Er wird nicht angewendet:
 a) wenn das öffentliche Organ am wirtschaftlichen Wettbewerb teilnimmt und
@@ -107,7 +107,8 @@ sGS 111.1.
 b) auf Personendaten, die von einer im Dienst- oder Auftragsverhältnis mit dem
 öffentlichen Organ stehenden natürlichen Person zum ausschliesslich persönlichen Gebrauch bearbeitet werden und anderen Personen weder ausgehändigt werden noch ihnen zugänglich sind;
 c) in hängigen Verfahren der Zivil-, der Straf- und der gerichtlichen Verwaltungsrechtspflege sowie in hängigen Rechtshilfeverfahren;
-d) auf Personendaten, die das zuständige Archiv von Kanton und Gemeinde dauerhaft aufbewahrt.
+d) auf Personendaten, die das zuständige Archiv von Kanton und Gemeinde
+dauerhaft aufbewahrt.
 Art. 2a*
 
 b) kantonale Statistik
@@ -130,8 +131,9 @@ Wer Personendaten bearbeitet oder bearbeiten lässt, ist für die Einhaltung des
 Datenschutzes verantwortlich.
 1
 
-Bearbeiten mehrere öffentliche Organe Personendaten einer Datensammlung, bezeichnen sie das für die Einhaltung des Datenschutzes verantwortliche Organ. Bei
-Uneinigkeit entscheidet die kantonale Fachstelle für Datenschutz.
+Bearbeiten mehrere öffentliche Organe Personendaten einer Datensammlung,
+bezeichnen sie das für die Einhaltung des Datenschutzes verantwortliche Organ.
+Bei Uneinigkeit entscheidet die kantonale Fachstelle für Datenschutz.
 2
 
 Art. 4
@@ -177,8 +179,8 @@ Art. 6*
 Besondere Fälle
 a) Systematische Beschaffung
 
-Das öffentliche Organ gibt bei einer systematischen Beschaffung von Personendaten durch Fragebogen oder andere Formen von Umfragen bei einer Vielzahl von
-Personen bekannt:
+Das öffentliche Organ gibt bei einer systematischen Beschaffung von Personendaten durch Fragebogen oder andere Formen von Umfragen bei einer Vielzahl
+von Personen bekannt:
 a) Zweck und Rechtsgrundlage der Bearbeitung;
 b) an der Beschaffung beteiligte Behörde oder Dienststelle;
 c) die Kategorien der Empfängerinnen und Empfänger der beschafften Personendaten.
@@ -227,18 +229,17 @@ b) nach den für das öffentliche Organ geltenden gesetzlichen Bestimmungen bear
 c) vor Verlust und Entwendung sowie unbefugter Kenntnisnahme und unbefugtem Bearbeiten gesichert werden.
 2
 
-Es prüft durch geeignete regelmässige Kontrollen, ob der Datenschutz eingehalten
-wird. Stellt es die Nichteinhaltung von Auflagen nach Abs. 2 dieser Bestimmung
-oder Verstösse gegen andere Datenschutzvorschriften fest, macht es die Übertragung rückgängig.
+Es prüft durch geeignete regelmässige Kontrollen, ob der Datenschutz eingehalten wird. Stellt es die Nichteinhaltung von Auflagen nach Abs. 2 dieser Bestimmung oder Verstösse gegen andere Datenschutzvorschriften fest, macht es die
+Übertragung rückgängig.
 3
 
 Art. 10*
 
 Archivierung und Vernichtung
 
-Das öffentliche Organ bietet dem zuständigen Archiv von Kanton oder Gemeinde
-die Personaldaten an, die es nicht mehr benötigt. Vorbehalten bleiben besondere
-Bestimmungen über die Archivierung.
+Das öffentliche Organ bietet dem zuständigen Archiv von Kanton oder
+Gemeinde die Personaldaten an, die es nicht mehr benötigt. Vorbehalten bleiben
+besondere Bestimmungen über die Archivierung.
 1
 
 Das öffentliche Organ vernichtet die vom zuständigen Archiv als nicht archivwürdig bezeichneten Personendaten. Ausgenommen sind Personendaten, deren
@@ -280,7 +281,8 @@ Art. 12
 
 b) Einschränkung der Bekanntgabe
 
-Das öffentliche Organ schränkt die Bekanntgabe von Personendaten ein oder verbindet sie mit Auflagen, wenn:
+Das öffentliche Organ schränkt die Bekanntgabe von Personendaten ein oder
+verbindet sie mit Auflagen, wenn:
 a) besondere Bestimmungen über den Datenschutz es verlangen oder
 b) öffentliche oder schutzwürdige private Interessen es verlangen.
 1
@@ -296,9 +298,7 @@ c) die Bekanntgabe im Interesse der betroffenen Person liegt und deren Einwillig
 1
 
 Das öffentliche Organ gibt besonders schützenswerte Personendaten und Persönlichkeitsprofile einer Behörde des Bundes, eines anderen Kantons oder einem
-anderen öffentlichen Organ bekannt, wenn die Personendaten für die Empfängerin
-oder den Empfänger zur Erfüllung einer ihr oder ihm übertragenen gesetzlichen
-Aufgabe unentbehrlich sind.
+anderen öffentlichen Organ bekannt, wenn die Personendaten für die Empfängerin oder den Empfänger zur Erfüllung einer ihr oder ihm übertragenen gesetzlichen Aufgabe unentbehrlich sind.
 2
 
 6
@@ -309,11 +309,10 @@ Art. 14
 Besondere Fälle
 a) Bekanntgabe für gemeinnützige und schutzwürdige ideelle Zwecke
 
-Das öffentliche Organ kann auf Anfrage Name, Vorname, Geburtsdatum, Adresse
-sowie Zuzug in den Kanton oder die Gemeinde und Wegzug aus dem Kanton oder
-der Gemeinde bekannt geben, wenn die Empfängerin oder der Empfänger Gewähr
-bietet und sich schriftlich verpflichtet, die Personendaten ausschliesslich für
-gemeinnützige oder schutzwürdige ideelle Zwecke zu verwenden und nicht weiterzugeben.
+Das öffentliche Organ kann auf Anfrage Name, Vorname, Geburtsdatum,
+Adresse sowie Zuzug in den Kanton oder die Gemeinde und Wegzug aus dem
+Kanton oder der Gemeinde bekannt geben, wenn die Empfängerin oder der Empfänger Gewähr bietet und sich schriftlich verpflichtet, die Personendaten ausschliesslich für gemeinnützige oder schutzwürdige ideelle Zwecke zu verwenden
+und nicht weiterzugeben.
 1
 
 Art. 15
@@ -348,6 +347,59 @@ b) den Fachstellen der Gemeinden zur Weiterleitung an die öffentlichen Organe
 in deren Zuständigkeitsbereich.
 3
 
+7
+
+142.1
+
+IIIbis. Automatisierte Datenbearbeitung im Rahmen von
+Pilotversuchen*
+Art. 16a*
+
+(3bis.)
+
+Bewilligung
+
+Die Regierung kann, nachdem sie die Stellungnahme der Fachstelle für Datenschutz eingeholt hat, vor Erlass eines Gesetzes die automatisierte Bearbeitung von
+besonders schützenswerten Personendaten oder Persönlichkeitsprofilen im Pilotversuch bewilligen, wenn:
+a) die Aufgaben, die diese Bearbeitung erforderlich machen, in einem Gesetz geregelt sind;
+b) ausreichende Massnahmen zur Verhinderung von Persönlichkeitsverletzungen getroffen werden;
+c) die praktische Umsetzung einer Datenbearbeitung eine Testphase vor dem
+Erlass des Gesetzes zwingend erfordert.
+1
+
+Die praktische Umsetzung einer Datenbearbeitung kann eine Testphase zwingend erfordern, wenn:
+a) die Erfüllung einer Aufgabe technische Neuerungen erfordert, deren Auswirkungen zunächst evaluiert werden müssen oder
+b) die Erfüllung einer Aufgabe bedeutende organisatorische oder technische
+Massnahmen erfordert, deren Wirksamkeit zunächst geprüft werden muss,
+insbesondere bei der Zusammenarbeit zwischen öffentlichen Organen oder
+c) sie die Übermittlung von besonders schützenswerten Personendaten oder
+Persönlichkeitsprofilen in einem Abrufverfahren erfordert.
+2
+
+Die Regierung bezeichnet das für die Durchführung des Pilotversuchs zuständige
+öffentliche Organ und regelt die Modalitäten der automatisierten Datenbearbeitung in einer Verordnung.
+3
+
+Art. 16b*
+
+Evaluation
+
+Das zuständige öffentliche Organ legt der Regierung spätestens innert zwei
+Jahren nach Beginn des Pilotversuchs einen Evaluationsbericht vor.
+1
+
+2
+
+Es schlägt die Fortführung oder die Einstellung des Pilotversuchs vor.
+
+Der Pilotversuch wird eingestellt, wenn innert fünf Jahren nach dessen Beginn
+kein Gesetz rechtsgültig geworden ist, das die erforderliche Rechtsgrundlage umfasst.
+3
+
+8
+
+142.1
+
 IV. Rechte der betroffenen Person
 Art. 17
 
@@ -356,16 +408,13 @@ Art. 17
 Auskunft und Einsicht
 a) Grundsatz
 
-Das öffentliche Organ erteilt der betroffenen Person auf Gesuch und gegen Ausweis über die Identität Auskunft, welche Personendaten über sie bearbeitet werden.
-Die Auskunft erfolgt in der Regel schriftlich.
+Das öffentliche Organ erteilt der betroffenen Person auf Gesuch und gegen Ausweis über die Identität Auskunft, welche Personendaten über sie bearbeitet werden. Die Auskunft erfolgt in der Regel schriftlich.
 1
 
 2
 
 Es gewährt auf Verlangen der betroffenen Person Einsicht in die Personendaten.
-7
 
-142.1
 Art. 18
 
 b) Beschränkung
@@ -378,7 +427,7 @@ Art. 19
 
 c) Gebühr
 
-Die Behandlung des Gesuchs um Auskunft und Einsicht ist in der Regel unent geltlich.
+Die Behandlung des Gesuchs um Auskunft und Einsicht ist in der Regel unentgeltlich.
 1
 
 Art. 20
@@ -387,8 +436,7 @@ Unrichtige und widerrechtlich bearbeitete Personendaten
 
 Die betroffene Person hat Anspruch darauf, dass das öffentliche Organ unrichtige
 Personendaten berichtigt. Kann weder Richtigkeit noch Unrichtigkeit bewiesen
-werden, bringt das öffentliche Organ bei den Personendaten einen entsprechenden
-Vermerk an.
+werden, bringt das öffentliche Organ bei den Personendaten einen entsprechenden Vermerk an.
 1
 
 Die betroffene Person hat Anspruch darauf, dass das öffentliche Organ:
@@ -408,6 +456,9 @@ Das öffentliche Organ sperrt auf Gesuch die Bekanntgabe von Personendaten,
 wenn die betroffene Person ein schutzwürdiges Interesse hat.
 1
 
+9
+
+142.1
 Art. 22
 
 b) Bekanntgabe trotz Sperrung
@@ -423,13 +474,8 @@ Art. 23
 
 Verfügung des öffentlichen Organs
 
-Das öffentliche Organ erlässt eine Verfügung, wenn es ein zur Durchsetzung ihrer
-Rechte eingereichtes Gesuch der betroffenen Person abweist.
+Das öffentliche Organ erlässt eine Verfügung, wenn es ein zur Durchsetzung ihrer Rechte eingereichtes Gesuch der betroffenen Person abweist.
 1
-
-8
-
-142.1
 
 V. Fachstelle für Datenschutz
 1. Organisation
@@ -468,6 +514,9 @@ Für den Gemeindeverband oder den Zweckverband ist die Gemeindefachstelle
 der Mitgliedgemeinde zuständig, in der sich der Verbandssitz befindet.
 3
 
+10
+
+142.1
 Art. 26
 1
 
@@ -486,12 +535,9 @@ Aufsicht
 
 Die Aufsicht übt aus:
 a) die für die Aufsicht von Regierung und Staatsverwaltung zuständige Kommission des Kantonsrates über die kantonale Fachstelle für Datenschutz;
+b) die kantonale Fachstelle für Datenschutz über die Gemeindefachstelle für Datenschutz.
 1
 
-9
-
-142.1
-b) die kantonale Fachstelle für Datenschutz über die Gemeindefachstelle für Datenschutz.
 Art. 28
 
 Personal
@@ -518,6 +564,13 @@ Das Dienstverhältnis der Leiterin oder des Leiters sowie der Mitarbeitenden der
 kantonalen Fachstelle für Datenschutz richtet sich nach dem Staatsverwaltungsgesetz vom 16. Juni 19946.
 5
 
+6
+
+sGS 140.1.
+
+11
+
+142.1
 Art. 29
 
 Voranschlag
@@ -531,13 +584,6 @@ Bürgerversammlung, bekannt, ob der von der Fachstelle für Datenschutz erstellt
 Voranschlag unverändert übernommen wurde. Abweichungen werden begründet.
 2
 
-6
-
-10
-
-sGS 140.1.
-
-142.1
 2. Zuständigkeit
 Art. 30
 
@@ -561,6 +607,10 @@ e) wirkt in Projekten mit, die den Datenschutz betreffen oder Bezüge zum Datens
 Die kantonale Fachstelle für Datenschutz berät die Gemeindefachstellen für Datenschutz.
 2
 
+Sie nimmt vor Erteilung der Bewilligung nach Art. 16a dieses Erlasses Stellung
+zur beabsichtigten automatisierten Bearbeitung von Personendaten im Pilotversuch.*
+3
+
 Art. 31
 
 Einsicht in Daten
@@ -570,12 +620,14 @@ unentbehrlichen Daten einschliesslich besonders geschützter Personendaten aus
 den Datensammlungen des öffentlichen Organs einzusehen.
 1
 
+12
+
+142.1
 Art. 32
 
 Unterstützung durch Dienststellen
 
-Das öffentliche Organ unterstützt die Fachstelle für Datenschutz bei der Erfüllung
-ihrer Aufgaben, indem es auf deren Verlangen insbesondere:
+Das öffentliche Organ unterstützt die Fachstelle für Datenschutz bei der Erfüllung ihrer Aufgaben, indem es auf deren Verlangen insbesondere:
 a) Auskünfte erteilt;
 b) Unterlagen vorlegt und Einsicht in Unterlagen gewährt;
 c) das Vorgehen bei der Bearbeitung von Personendaten erläutert;
@@ -587,9 +639,6 @@ e) Fachinformationen vermittelt.
 
 Es ist vom Amtsgeheimnis entbunden.
 
-11
-
-142.1
 Art. 33
 
 Empfehlungen
@@ -628,10 +677,12 @@ Die Gemeindefachstelle für Datenschutz kann beim Rat die Anordnung von
 Massnahmen beantragen, wenn das öffentliche Organ die Empfehlungen nicht
 oder nur teilweise umsetzen will oder innert angesetzter Frist keine Stellungnahme
 abgibt. Handelt der Rat, ein Gemeinde- oder Zweckverband oder ein selbständiges
-öffentlich-rechtliches Gemeindeunternehmen als öffentliches Organ, ist der Antrag
-an das zuständige Departement zu richten.
+öffentlich-rechtliches Gemeindeunternehmen als öffentliches Organ, ist der Antrag an das zuständige Departement zu richten.
 1
 
+13
+
+142.1
 Der Rat oder das zuständige Departement verfügt Massnahmen, ausgenommen
 in Fällen, in denen das öffentliche Organ eine Verfügung gegenüber der betroffenen Person erlässt.
 2
@@ -639,9 +690,6 @@ in Fällen, in denen das öffentliche Organ eine Verfügung gegenüber der betro
 Der Rechtsschutz richtet sich nach der Gesetzgebung über die Verwaltungsrechtspflege. Die Gemeindefachstelle für Datenschutz ist rekurs- und beschwerdeberechtigt.
 3
 
-12
-
-142.1
 Art. 36
 
 Berichterstattung
@@ -685,6 +733,9 @@ d) Dritte, die Daten eingeben und verändern dürfen;
 e) regelmässige Empfängerinnen und Empfänger.
 1
 
+14
+
+142.1
 Das Register über Datensammlungen ist periodisch, wenigstens jedoch jährlich
 zu aktualisieren.
 2
@@ -702,9 +753,6 @@ a) im Bestand der von ihm geführten Datensammlungen;
 b) von für den Inhalt des Registers massgeblichen Sachverhalten.
 1
 
-13
-
-142.1
 Es meldet:
 1. neue Datensammlungen vor deren Eröffnung;
 2. übrige Änderungen jährlich auf Beginn des nächsten Kalenderjahres.
@@ -718,7 +766,8 @@ Art. 40
 Strafbestimmung
 
 Auf Antrag wird mit Busse bestraft:
-a) wer Personendaten im Auftrag des öffentlichen Organs bearbeitet und sich dabei vorsätzlich auftragswidrig verhält;
+a) wer Personendaten im Auftrag des öffentlichen Organs bearbeitet und sich
+dabei vorsätzlich auftragswidrig verhält;
 b) wer Personendaten, die ihm vom öffentlichen Organ nach Art. 14 dieses Erlasses bekannt gegeben wurden, zweckwidrig verwendet oder weitergibt.
 1
 
@@ -746,14 +795,6 @@ Art. 46
 
 12
 
-Art. 47
-
-Vollzugsbeginn
-
-1
-
-Die Regierung bestimmt den Vollzugsbeginn dieses Erlasses.
-
 7
 8
 9
@@ -761,14 +802,24 @@ Die Regierung bestimmt den Vollzugsbeginn dieses Erlasses.
 11
 12
 
-14
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
 
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
+15
+
+142.1
+Art. 47
+1
+
+Vollzugsbeginn
+
+Die Regierung bestimmt den Vollzugsbeginn dieses Erlasses.
+
+16
 
 142.1
 
@@ -779,6 +830,10 @@ Art. 2
 Art. 2a
 Art. 6
 Art. 10
+Gliederungstitel 3bis.
+Art. 16a
+Art. 16b
+Art. 30, Abs. 3
 
 Änderungstyp
 Grunderlass
@@ -786,6 +841,10 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 nGS-Fundstelle
 44–37
@@ -793,6 +852,10 @@ nGS-Fundstelle
 47-82
 47-82
 46-68
+2019-003
+2019-003
+2019-003
+2019-003
 
 Erlassdatum
 20.01.2009
@@ -800,6 +863,10 @@ Erlassdatum
 16.11.2010
 16.11.2010
 19.04.2011
+20.11.2018
+20.11.2018
+20.11.2018
+20.11.2018
 
 Vollzugsbeginn
 01.01.2009
@@ -807,6 +874,10 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Änderungstyp
 Grunderlass
@@ -814,6 +885,10 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 nGS-Fundstelle
 44–37
@@ -821,6 +896,10 @@ nGS-Fundstelle
 47-82
 47-82
 46-68
+2019-003
+2019-003
+2019-003
+2019-003
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -829,6 +908,10 @@ Erlassdatum
 16.11.2010
 16.11.2010
 19.04.2011
+20.11.2018
+20.11.2018
+20.11.2018
+20.11.2018
 
 Vollzugsbeginn
 01.01.2009
@@ -836,6 +919,10 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Bestimmung
 Erlass
@@ -843,5 +930,9 @@ Art. 2
 Art. 2a
 Art. 6
 Art. 10
+Gliederungstitel 3bis.
+Art. 16a
+Art. 16b
+Art. 30, Abs. 3
 
-15
+17
