@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "26a"
 title: "Informatikverordnung"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/61949/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/61950/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11705"
 format: "pdf"
 ---
 
 Nr. 26a
 Informatikverordnung
-vom 17. Juni 2016 (Stand 1. Juli 2016)
+vom 17. Juni 2016 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 2 Absatz 2, 17 Absatz 2 und 21 Absatz 1 des Informatikgesetzes vom
@@ -24,7 +24,8 @@ beschliesst:
 
 Zweck
 Diese Verordnung regelt die Informatikorganisation. Vorbehalten bleiben einschlägige
-Bestimmungen des Datenschutzes sowie die Verordnung über die Benutzung von Informatikmitteln am Arbeitsplatz vom 10. Dezember 2002 3 und die Verordnung über die Informatiksicherheit vom 2. Februar 20104.
+Bestimmungen des Datenschutzes sowie die Verordnung über die Informatiksicherheit
+und über die Nutzung von Informatikmitteln vom 22. November 20163. *
 1
 
 § 2
@@ -36,18 +37,19 @@ Schulen, und für die Gerichte.
 
 2
 
-Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung Luzern, die Luzerner Pensionskasse, die Lustat Statistik Luzern, der Verkehrsverbund Luzern, die kantonalen Spitäler (Luzerner Kantonsspital, Luzerner Psychiatrie), die Pädagogische Hochschule Luzern und die Universität.
+Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung Luzern, die Luzerner Pensionskasse, die Lustat Statistik Luzern, der Verkehrsverbund Luzern, die kantonalen Spitäler (Luzerner Kantonsspital, Luzerner Psychiatrie), die Pädagogische Hochschule Luzern, die Universität und
+die Hochschule Luzern. *
+3
 
+Sie gilt jedoch auch für die in Absatz 2 genannten sowie für weitere Stellen und Körperschaften, soweit diese Informatikmittel des Kantons Luzern benutzen.
 1
 2
 3
-4
 
 *
 
 SRL Nr. 26
 SRL Nr. 38
-SRL Nr. 26c
 SRL Nr. 26b
 Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 
@@ -57,15 +59,11 @@ G 2016 101
 
 Nr. 26a
 
-3
-
-Sie gilt jedoch auch für die in Absatz 2 genannten sowie für weitere Stellen und Körperschaften, soweit diese Informatikmittel des Kantons Luzern benutzen.
-
 § 3
 
 Begriffe
 Die Begriffe Informatik und Informatikmittel richten sich nach dem Informatikgesetz
-vom 7. März 20055. Darunter fällt insbesondere auch die Telefonie.
+vom 7. März 20054. Darunter fällt insbesondere auch die Telefonie.
 1
 
 2 Organisation
@@ -115,7 +113,7 @@ g.
 die übergreifende Verantwortung für die Informatiksicherheit.
 1
 
-5
+4
 
 SRL Nr. 26
 
@@ -366,7 +364,7 @@ Das OVG beurteilt die Informatikrisiken gestützt auf die Risikolisten der Depar
 2
 
 Im Übrigen richten sich die Zuständigkeiten für das Risikomanagement nach § 25 der
-Verordnung zum Gesetz über die Steuerung der Finanzen und Leistungen vom 17. Dezember 20106.
+Verordnung zum Gesetz über die Steuerung der Finanzen und Leistungen vom 17. Dezember 20105.
 
 9 Zuständigkeiten
 § 25
@@ -378,7 +376,7 @@ Belange der kantonalen Informatik, soweit die Aufgaben nicht durch Gesetz oder V
 
 2
 
-Das Finanzdepartement ist die zuständige Behörde gemäss § 21 Absatz 1 des Informatikgesetzes7.
+Das Finanzdepartement ist die zuständige Behörde gemäss § 21 Absatz 1 des Informatikgesetzes6.
 
 § 26
 
@@ -393,8 +391,8 @@ a.
 Erarbeitung und regelmässige Überprüfung der Informatikstrategie,
 b.
 Konkretisierung und Planung der Umsetzung der Informatikstrategie,
+5
 6
-7
 
 SRL Nr. 600a
 SRL Nr. 26
@@ -545,12 +543,12 @@ Nr. 26a
 
 Aufhebung eines Erlasses
 
-Die Informatikverordnung vom 1. Juli 20088 wird aufgehoben.
+Die Informatikverordnung vom 1. Juli 20087 wird aufgehoben.
 
 § 33
 1
 
-8
+7
 
 Inkrafttreten
 Die Verordnung tritt am 1. Juli 2016 in Kraft. Sie ist zu veröffentlichen.
@@ -564,18 +562,28 @@ Nr. 26a
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 1 Abs. 1
+§ 2 Abs. 2
 
 Beschlussdatum
 17.06.2016
+20.11.2018
+20.11.2018
 
 Inkrafttreten
 01.07.2016
+01.01.2019
+01.01.2019
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 Fundstelle G
 G 2016 101
+G 2018-071
+G 2018-071
 
 12
 
@@ -584,15 +592,25 @@ Nr. 26a
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 17.06.2016
+20.11.2018
+20.11.2018
 
 Inkrafttreten
 01.07.2016
+01.01.2019
+01.01.2019
 
 Element
 Erlass
+§ 1 Abs. 1
+§ 2 Abs. 2
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 Fundstelle G
 G 2016 101
+G 2018-071
+G 2018-071
