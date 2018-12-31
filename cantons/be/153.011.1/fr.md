@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/125999/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/126008/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur le personnel (OPers)
-du 18.05.2005 (état au 01.01.2018)
+du 18.05.2005 (état au 01.01.2019)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 109, alinéa 1 de la loi du 16 septembre 2004 sur le personnel
@@ -6321,8 +6321,8 @@ Entrée en vigueur
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
 01.01.2012
+01.01.2013
 01.06.2014
 01.06.2014
 01.06.2014
@@ -7222,6 +7222,7 @@ Décision
 08.11.2017
 08.11.2017
 08.11.2017
+24.10.2018
 
 96
 Entrée en vigueur
@@ -7255,6 +7256,7 @@ Entrée en vigueur
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2019
 
 Elément
 
@@ -7292,6 +7294,7 @@ Art. 81 al. 5
 Art. 125 al. 2
 Art. 126 al. 1
 Annexe 1
+Annexe 1
 
 modifié
 introduit
@@ -7322,6 +7325,7 @@ introduit
 introduit
 modifié
 modifié
+Contenu modifié
 Contenu modifié
 
 17-057
@@ -7354,6 +7358,7 @@ Contenu modifié
 17-057
 17-057
 17-057
+18-073
 
 97
 
@@ -10505,16 +10510,19 @@ Entrée en vigueur
 01.01.2017
 
 Annexe 1
+Annexe 1
 Annexe 2
 Annexe 2
 Annexe 2
 
 08.11.2017
+24.10.2018
 13.09.2006
 18.08.2010
 09.11.2016
 
 01.01.2018
+01.01.2019
 01.01.2007
 01.01.2011
 01.01.2017
@@ -10560,6 +10568,7 @@ modifiés
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 Titre et contenu
 modifiés
 introduit
@@ -10588,6 +10597,7 @@ Contenu modifié
 16-070
 16-084
 17-057
+18-073
 06-100
 10-65
 16-084
@@ -10601,7 +10611,7 @@ Contenu modifié
 
 Annexe 1: Classement des fonctions dans les classes de traitement
 conformément à l’article 34, alinéa 2
-(état au 01.01.2018)
+(état au 01.01.2019)
 
 CT Intitulé de la fonction
 30 Secrétaire général(e)
