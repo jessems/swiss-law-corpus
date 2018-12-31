@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.1"
 title: "Gesetz über die Ausübung der politischen Rechte"
 lang: "de"
-version: "2016-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.1/versions/4982/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.1/versions/6393/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5528"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Ausübung der politischen Rechte
 
 (PRG)
 
-vom 06.04.2001 (Fassung in Kraft getreten am 01.07.2016)
+vom 06.04.2001 (Fassung in Kraft getreten am 01.01.2019)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -1564,7 +1564,7 @@ beschliesst:
 
 ###### Art. 136h
 
-<sup>1</sup> Steht dem Inkrafttreten eines Erlasses unter dem Gesichtspunkt der Ausübung der Volksrechte nichts oder nichts mehr entgegen, so promulgiert der Staatsrat den Erlass unverzüglich.
+<sup>1</sup> Steht dem Inkrafttreten eines Erlasses unter dem Gesichtspunkt der Ausübung der Volksrechte nichts oder nichts mehr entgegen, so veröffentlicht die Staatskanzlei diese Angabe unverzüglich in der Amtlichen Sammlung.
 
 ## 4.4 Initiative und Referendum in Gemeindeangelegenheiten
 
@@ -1845,7 +1845,7 @@ BL/AGS 2001 f 138 / d 141
 | 16.03.2005 | Art. 2b | eingefügt | 01.01.2006 | 2005_026 |
 | 16.03.2005 | Art. 4 | geändert | 01.01.2006 | 2005_026 |
 | 16.03.2005 | Art. 48 | geändert | 01.01.2006 | 2005_026 |
-| 10.02.2006 | Art. 156 | geändert | 01.08.2001 | 2006/6 (d) |
+| 10.02.2006 | Art. 156 | geändert | 01.08.2001 | 2006/6 |
 | 16.03.2006 | Art. 77 | geändert | 01.10.2006 | 2006_021 |
 | 16.03.2006 | Art. 89 | geändert | 01.10.2006 | 2006_021 |
 | 26.06.2006 | Art. 9 | geändert | 01.01.2007 | 2006_058 |
@@ -1881,12 +1881,12 @@ BL/AGS 2001 f 138 / d 141
 | 07.09.2006 | Art. 90 | geändert | 01.10.2006 | 2006_090 |
 | 07.09.2006 | Art. 91 | geändert | 01.10.2006 | 2006_090 |
 | 11.05.2007 | Art. 49 | geändert | 01.01.2008 | 2007_060 |
-| 14.11.2007 | Art. 111 | geändert | 01.01.2008 | 2007_107 + 2008_001 |
-| 14.11.2007 | Art. 140 | geändert | 01.01.2008 | 2007_107 + 2008_001 |
-| 14.11.2007 | Art. 143 | geändert | 01.01.2008 | 2007_107 + 2008_001 |
-| 14.11.2007 | Art. 150 | geändert | 01.01.2008 | 2007_107 + 2008_001 |
-| 14.11.2007 | Art. 155 | geändert | 01.01.2008 | 2007_107 + 2008_001 |
-| 14.11.2007 | Art. 156 | geändert | 01.01.2008 | 2007_107 + 2008_001 |
+| 08.01.2008 | Art. 111 | geändert | 01.01.2008 | 2008_001 |
+| 08.01.2008 | Art. 140 | geändert | 01.01.2008 | 2008_001 |
+| 08.01.2008 | Art. 143 | geändert | 01.01.2008 | 2008_001 |
+| 08.01.2008 | Art. 150 | geändert | 01.01.2008 | 2008_001 |
+| 08.01.2008 | Art. 155 | geändert | 01.01.2008 | 2008_001 |
+| 08.01.2008 | Art. 156 | geändert | 01.01.2008 | 2008_001 |
 | 09.10.2008 | Art. 37 | geändert | 01.01.2009 | 2008_118 |
 | 09.10.2008 | Art. 56 | geändert | 01.01.2009 | 2008_118 |
 | 09.10.2008 | Art. 149 | geändert | 01.01.2009 | 2008_118 |
@@ -1993,6 +1993,7 @@ BL/AGS 2001 f 138 / d 141
 | 15.12.2015 | Art. 2a | geändert | 01.04.2016 | 2015_144 |
 | 15.12.2015 | Art. 18 | geändert | 01.04.2016 | 2015_144 |
 | 13.05.2016 | Art. 46a | eingefügt | 01.07.2016 | 2016_076 |
+| 03.11.2016 | Art. 136h Abs. 1 | geändert | 01.01.2019 | 2016_142 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -2093,7 +2094,7 @@ BL/AGS 2001 f 138 / d 141
 | Art. 109 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 110 | geändert | 07.09.2006 | 01.01.2007 | 2006_087 |
 | Art. 110a | eingefügt | 07.10.2014 | 01.07.2015 | 2014_077 |
-| Art. 111 | geändert | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 111 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 112 | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
 | Art. 117 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 118 | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
@@ -2135,29 +2136,30 @@ BL/AGS 2001 f 138 / d 141
 | Art. 136g | eingefügt | 07.09.2006 | 01.01.2007 | 2006_085 |
 | Abschnitt 4.3a | eingefügt | 07.09.2006 | 01.01.2007 | 2006_086 |
 | Art. 136h | eingefügt | 07.09.2006 | 01.01.2007 | 2006_086 |
+| Art. 136h Abs. 1 | geändert | 03.11.2016 | 01.01.2019 | 2016_142 |
 | Art. 137 | geändert | 07.09.2006 | 01.01.2007 | 2006_088 |
 | Art. 137 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 137 | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
 | Art. 139 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
-| Art. 140 | geändert | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 140 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 140 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 141 | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
 | Art. 142 | aufgehoben | 07.10.2014 | 01.07.2015 | 2014_077 |
-| Art. 143 | geändert | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 143 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 143 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Abschnitt 5.1.2 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 146 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 149 | geändert | 09.10.2008 | 01.01.2009 | 2008_118 |
 | Art. 149a | eingefügt | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 149b | eingefügt | 11.02.2009 | 01.07.2009 | 2009_018 |
-| Art. 150 | geändert | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 150 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 150 | geändert | 09.10.2008 | 01.01.2009 | 2008_118 |
 | Art. 152 | geändert | 09.10.2008 | 01.01.2009 | 2008_118 |
 | Art. 155 | geändert | 07.09.2006 | 01.01.2007 | 2006_085 |
-| Art. 155 | geändert | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
-| Art. 156 | geändert | 10.02.2006 | 01.08.2001 | 2006/6 (d) |
+| Art. 155 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 156 | geändert | 10.02.2006 | 01.08.2001 | 2006/6 |
 | Art. 156 | geändert | 07.09.2006 | 01.01.2007 | 2006_085 |
-| Art. 156 | geändert | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 156 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 158 | geändert | 11.02.2009 | 01.07.2009 | 2009_018 |
 | Art. 159 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 160 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
