@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/736"
 title: "Loi du 22 juin 2007 sur l'Autorité fédérale de surveillance des marchés financiers (Loi sur la surveillance des marchés financiers, LFINMA)"
 short: "LFINMA"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/736/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-736-20160101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/736/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-736-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des marchés financiers
 956.1
 
 (Loi sur la surveillance des marchés financiers, LFINMA)
-du 22 juin 2007 (Etat le 1er janvier 2016)
+du 22 juin 2007 (Etat le 1er janvier 2019)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 95 et 98 de la Constitution1,
@@ -130,7 +130,15 @@ c.13
 
 …
 
-Art. 4
+Art. 414
+
+Buts de la surveillance des marchés financiers
+
+La surveillance des marchés financiers a pour but de protéger, conformément aux
+lois sur les marchés financiers, les créanciers, les investisseurs et les assurés, et
+d’assurer le bon fonctionnement des marchés financiers. Elle contribue ce faisant à
+améliorer la réputation, la compétitivité et la viabilité de la place financière suisse.
+Art. 515
 
 Forme juridique, siège et désignation
 
@@ -146,25 +154,12 @@ porte le nom d’Autorité fédérale de surveillance des marchés financiers
 
 nance d’entreprise de qualité et d’une gestion économique des affaires. Elle tient sa
 propre comptabilité.
-Art. 5
-
-Buts de la surveillance des marchés financiers
-
-La surveillance des marchés financiers a pour but de protéger, conformément aux
-lois sur les marchés financiers, les créanciers, les investisseurs et les assurés, et
-d’assurer le bon fonctionnement des marchés financiers. Elle contribue ce faisant à
-améliorer la réputation et la compétitivité de la place financière suisse.
-Art. 6
-
-Tâches
-
-1 La FINMA exerce la surveillance conformément aux lois sur les marchés finan-
-
-ciers et à la présente loi.
-2 Elle assume les tâches internationales liées à son activité de surveillance.
 
 12
 13
+
+14
+15
 
 2
 
@@ -173,12 +168,23 @@ en vigueur depuis le 20 déc. 2012 (RO 2013 27; FF 2012 4555).
 Abrogée par le ch. 8 de l’annexe à la LF du 20 juin 2014 (Concentration de la
 surveillance des entreprises de révision et des sociétés d’audit), avec effet au
 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+Nouvelle teneur selon le ch. II 16 de l’annexe à la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2019 (RO 2018 5247; FF 2015 8101).
+Nouvelle teneur selon le ch. II 16 de l’annexe à la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2019 (RO 2018 5247; FF 2015 8101).
 
 L sur la surveillance des marchés financiers
 
-Art. 7
+Art. 6
 
 956.1
+
+Tâches
+
+1 La FINMA exerce la surveillance conformément aux lois sur les marchés finan-
+
+ciers et à la présente loi.
+2 Elle assume les tâches internationales liées à son activité de surveillance.
+
+Art. 7
 
 Principes de réglementation
 
@@ -253,6 +259,12 @@ Conseil d’administration
 1 Le conseil d’administration est l’organe stratégique de la FINMA. Ses tâches sont
 
 les suivantes:
+3
+
+956.1
+
+Surveillance des marchés financiers
+
 a.
 
 fixer les objectifs stratégiques de la FINMA et les soumettre à l’approbation
@@ -266,11 +278,6 @@ c.
 
 édicter les ordonnances relevant de la compétence de la FINMA et arrêter
 des circulaires;
-3
-
-956.1
-
-Surveillance des marchés financiers
 
 d.
 
@@ -310,7 +317,7 @@ fois.
 
 représentation appropriée des deux sexes. Le Conseil fédéral désigne le président et
 le vice-président. Il fixe le montant de leurs indemnités. L’art. 6a de la loi du
-24 mars 2000 sur le personnel de la Confédération14 est applicable par analogie.
+24 mars 2000 sur le personnel de la Confédération16 est applicable par analogie.
 4 Le président ne peut exercer aucune autre activité économique ni remplir de fonc-
 
 tion pour le compte de la Confédération ou d’un canton, sauf si elle est utile à
@@ -326,6 +333,10 @@ Direction
 1 La direction est l’organe exécutif. Elle est dirigée par un directeur.
 2 Ses tâches sont notamment les suivantes:
 
+16
+
+4
+
 a.
 
 arrêter les décisions conformément au règlement d’organisation;
@@ -339,6 +350,12 @@ c.
 
 assumer toutes les tâches qui ne relèvent pas d’un autre organe.
 
+RS 172.220.1
+
+L sur la surveillance des marchés financiers
+
+956.1
+
 3 Le règlement d’organisation règle les modalités.
 
 Art. 11
@@ -348,32 +365,21 @@ Représentation des domaines
 1 La FINMA est structurée en domaines. Le règlement d’organisation fixe les moda-
 
 lités.
-
-14
-
-4
-
-RS 172.220.1
-
-L sur la surveillance des marchés financiers
-
-956.1
-
 2 Le Conseil fédéral et le conseil d’administration veillent à ce que les différents
-domaines soient représentés de manière appropriée au sein du conseil d’administration et de la direction.
 
+domaines soient représentés de manière appropriée au sein du conseil d’administration et de la direction.
 Art. 12
 
 Organe de révision
 
 Le Contrôle fédéral des finances est l’organe de révision externe; il informe le
 conseil d’administration et le Conseil fédéral sur les résultats de sa révision.
-Art. 1315
+Art. 1317
 
 Personnel
 
 1 La FINMA engage son personnel sur la base d’un contrat de droit public.
-2 L’art. 6a de la loi du 24 mars 2000 sur le personnel de la Confédération16 est
+2 L’art. 6a de la loi du 24 mars 2000 sur le personnel de la Confédération18 est
 
 applicable par analogie.
 3 La prévoyance professionnelle du personnel est régie par la législation sur la
@@ -409,28 +415,25 @@ période de fonction.
 cadre d’une audition ou d’une procédure judiciaire, en tant que partie, témoin ou
 expert sur des faits liés à sa fonction et constatés dans l’accomplissement de ses
 tâches, que s’il y a été autorisé par la FINMA.
-4 Les
 
-personnes mandatées par la FINMA (chargés d’audit, chargés d’enquête,
-délégués à l’assainissement, liquidateurs, gérants) sont également soumises au secret
-de fonction.17
-
-15
-16
 17
+18
 
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 14 déc. 2012, en vigueur depuis le
 1er juil. 2013 (RO 2013 1493; FF 2011 6171).
 RS 172.220.1
-Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 20 juin 2014 (Concentration de la
-surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
-1er janv. 2015 (RO 2014 4073; FF 2013 6147).
 
 5
 
 956.1
 
 Surveillance des marchés financiers
+
+4 Les
+
+personnes mandatées par la FINMA (chargés d’audit, chargés d’enquête,
+délégués à l’assainissement, liquidateurs, gérants) sont également soumises au secret
+de fonction.19
 
 Section 2
 
@@ -447,42 +450,18 @@ de surveillance par domaine de surveillance pour financer les coûts non couvert
 les émoluments.
 2 La taxe de surveillance est fixée selon les critères suivants:
 
-a.
-
-le total du bilan et le volume des transactions sur valeurs mobilières,
-s’agissant des assujettis visés par la loi du 8 novembre 1934 sur les
-banques18, la loi du 24 mars 1995 sur les bourses19 et la loi du 25 juin 1930
-sur l’émission de lettres de gage20;
-
-abis.21 le total du bilan et le volume des transactions sur valeurs mobilières ou,
+a.20 le total du bilan et le volume des transactions sur valeurs mobilières,
+s’agissant des assujettis visés par l’art. 1a de la loi du 8 novembre 1934 sur
+les banques21, la loi du 24 mars 1995 sur les bourses22 et la loi du 25 juin
+1930 sur l’émission de lettres de gage23; le total du bilan et le produit brut,
+s’agissant des assujettis visés par l’art. 1b de la loi sur les banques;
+abis.24 le total du bilan et le volume des transactions sur valeurs mobilières ou,
 faute de volume des transactions sur valeurs mobilières, le produit brut,
 s’agissant des assujettis visés par la loi du 19 juin 2015 sur l’infrastructure
-des marchés financiers22;
-b.
+des marchés financiers25;
 
-le montant du patrimoine géré, le produit brut et la taille de l’entreprise,
-s’agissant des assujettis visés par la loi du 23 juin 2006 sur les placements
-collectifs23;
-
-c.
-
-la quote-part des recettes totales des primes de toutes les entreprises d’assurance, s’agissant des entreprises d’assurance au sens de la loi du 17 décembre 2004 sur la surveillance des assurances24; le nombre de courtiers et la
-taille de l’entreprise, s’agissant des courtiers en assurance au sens de
-l’art. 43, al. 1, de la loi précitée;
-
-d.
-
-le revenu brut et le nombre de membres affiliés, s’agissant des organismes
-d’autorégulation au sens de la loi du 10 octobre 1997 sur le blanchiment
-d’argent25; le produit brut et la taille de l’entreprise, s’agissant des intermédiaires financiers qui sont directement soumis à la FINMA, en vertu de
-l’art. 2, al. 3, de la loi précitée;
-
-e.26 …
-3 Le Conseil fédéral peut prévoir que la taxe de surveillance se compose d’une taxe
-
-de base fixe et d’une taxe complémentaire variable.
-18
 19
+
 20
 21
 22
@@ -490,9 +469,31 @@ de base fixe et d’une taxe complémentaire variable.
 24
 25
 26
+27
 
 6
 
+b.
+
+le montant du patrimoine géré, le produit brut et la taille de l’entreprise,
+s’agissant des assujettis visés par la loi du 23 juin 2006 sur les placements
+collectifs26;
+
+c.
+
+la quote-part des recettes totales des primes de toutes les entreprises d’assurance, s’agissant des entreprises d’assurance au sens de la loi du 17 décembre 2004 sur la surveillance des assurances27; le nombre de courtiers et la
+taille de l’entreprise, s’agissant des courtiers en assurance au sens de
+l’art. 43, al. 1, de la loi précitée;
+
+d.
+
+le revenu brut et le nombre de membres affiliés, s’agissant des organismes
+d’autorégulation au sens de la loi du 10 octobre 1997 sur le blanchiment
+
+Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 20 juin 2014 (Concentration de la
+surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
+1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+Nouvelle teneur selon le ch. II 16 de l’annexe à la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2019 (RO 2018 5247; FF 2015 8101).
 RS 952.0
 RS 954.1
 RS 211.423.4
@@ -501,15 +502,17 @@ financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
 RS 958.1
 RS 951.31
 RS 961.01
-RS 955.0
-Abrogée par le ch. 8 de l’annexe à la LF du 20 juin 2014 (Concentration de la
-surveillance des entreprises de révision et des sociétés d’audit), avec effet au
-1er janv. 2015 (RO 2014 4073; FF 2013 6147).
 
 L sur la surveillance des marchés financiers
 
 956.1
 
+d’argent28; le produit brut et la taille de l’entreprise, s’agissant des intermédiaires financiers qui sont directement soumis à la FINMA, en vertu de
+l’art. 2, al. 3, de la loi précitée;
+e.29 …
+3 Le Conseil fédéral peut prévoir que la taxe de surveillance se compose d’une taxe
+
+de base fixe et d’une taxe complémentaire variable.
 4 Il règle les modalités, notamment:
 
 a.
@@ -553,32 +556,12 @@ des revenus.
 continuité et de la présentation du produit brut et se fondent sur des normes généralement reconnues.
 3 Les règles applicables au bilan et à l’évaluation qui découlent des principes régissant l’établissement des comptes doivent être publiées.
 
-Art. 19
-
-Responsabilité
-
-1 La responsabilité de la FINMA, de ses organes, de son personnel et des personnes
-
-mandatées par elle est régie par la loi du 14 mars 1958 sur la responsabilité27, sous
-réserve de l’al. 2.28
-2 La FINMA et les personnes qu’elle a mandatées sont responsables uniquement aux
-
-conditions suivantes:
-
-27
 28
+29
 
-a.
-
-elles ont violé des devoirs essentiels de fonction; et
-
-b.
-
-l’assujetti n’a pas causé les dommages en violant ses obligations.
-
-RS 170.32
-Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 20 juin 2014 (Concentration de la
-surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
+RS 955.0
+Abrogée par le ch. 8 de l’annexe à la LF du 20 juin 2014 (Concentration de la
+surveillance des entreprises de révision et des sociétés d’audit), avec effet au
 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
 
 7
@@ -586,6 +569,25 @@ surveillance des entreprises de révision et des sociétés d’audit), en vigue
 956.1
 
 Surveillance des marchés financiers
+
+Art. 19
+
+Responsabilité
+
+1 La responsabilité de la FINMA, de ses organes, de son personnel et des personnes
+
+mandatées par elle est régie par la loi du 14 mars 1958 sur la responsabilité30, sous
+réserve de l’al. 2.31
+2 La FINMA et les personnes qu’elle a mandatées sont responsables uniquement aux
+
+conditions suivantes:
+a.
+
+elles ont violé des devoirs essentiels de fonction; et
+
+b.
+
+l’assujetti n’a pas causé les dommages en violant ses obligations.
 
 Art. 20
 
@@ -632,6 +634,21 @@ Information du public
 1 La FINMA informe le public au moins une fois par an sur son activité et sa pra-
 
 tique en matière de surveillance.
+
+30
+31
+
+8
+
+RS 170.32
+Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 20 juin 2014 (Concentration de la
+surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
+1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+
+L sur la surveillance des marchés financiers
+
+956.1
+
 2 La FINMA ne donne aucune information sur des procédures particulières à moins
 
 que la communication d’une information ne réponde à une nécessité dictée par le
@@ -656,14 +673,7 @@ dérogation peut être convenue.
 
 les droits de la personnalité des personnes concernées. La publication de données
 personnelles peut se faire sous forme électronique ou imprimée.
-
-8
-
-L sur la surveillance des marchés financiers
-
 Art. 23
-
-956.1
 
 Traitement des données et registre public
 
@@ -681,7 +691,7 @@ Section 1
 Instruments de surveillance
 Audit
 
-Art. 2429
+Art. 2432
 
 Principe
 
@@ -692,7 +702,7 @@ a.
 
 une société d’audit mandatée par l’assujetti et agréée par l’Autorité fédérale
 de surveillance en matière de révision selon l’art. 9a de la loi du
-16 décembre 2005 sur la surveillance de la révision30; ou
+16 décembre 2005 sur la surveillance de la révision33; ou
 
 b.
 
@@ -702,15 +712,32 @@ un chargé d’audit selon l’art. 24a.
 
 aux créanciers, aux investisseurs, aux assurés ou au bon fonctionnement des marchés
 financiers. Il y a lieu d’éviter autant que possible les contrôles redondants.
-3 L’art. 730b, al. 2, du code des obligations31 s’applique par analogie au respect de la
+3 L’art. 730b, al. 2, du code des obligations34 s’applique par analogie au respect de la
 
 confidentialité par les sociétés d’audit.
+32
+
+33
+34
+
+Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 20 juin 2014 (Concentration de la
+surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
+1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+RS 221.302
+RS 220
+
+9
+
+956.1
+
+Surveillance des marchés financiers
+
 4 Le Conseil fédéral règle les principes relatifs au contenu et à l’exécution de l’audit
 
 selon l’al. 1, let. a, ainsi que la forme de l’établissement des rapports. Il peut autoriser la FINMA à édicter des dispositions sur des questions techniques.
 5 Les assujettis supportent les frais de l’audit.
 
-Art. 24a32
+Art. 24a35
 
 Chargé d’audit
 
@@ -721,27 +748,7 @@ assujettis.
 3 Les frais occasionnés par l’engagement d’un chargé d’audit sont à la charge de
 
 l’assujetti.
-29
-
-30
-31
-32
-
-Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 20 juin 2014 (Concentration de la
-surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
-1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-RS 221.302
-RS 220
-Introduit par le ch. 8 de l’annexe à la LF du 20 juin 2014 (Concentration de la
-surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
-1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-
-9
-
-956.1
-Art. 2533
-
-Surveillance des marchés financiers
+Art. 2536
 
 Obligations des assujettis audités
 
@@ -750,7 +757,7 @@ Obligations des assujettis audités
 tous les renseignements et documents nécessaires à l’accomplissement de ses tâches.
 2 Il informe la FINMA du choix d’une société d’audit.
 
-Art. 2634
+Art. 2637
 Art. 27
 
 Rapports et mesures
@@ -758,7 +765,7 @@ Rapports et mesures
 1 La société d’audit présente un rapport à la FINMA. Elle met ce rapport à la dispo-
 
 sition de l’organe suprême de direction de l’établissement ou des établissements
-audités.35
+audités.38
 2 Lorsqu’elle découvre des infractions au droit de la surveillance ou d’autres irrégu-
 
 larités, la société d’audit invite l’assujetti à régulariser sa situation dans un délai
@@ -766,26 +773,6 @@ approprié. Si ce délai n’est pas respecté, elle en informe la FINMA.
 3 Si elle constate des violations graves du droit de la surveillance ou de graves
 
 irrégularités, la société d’audit en réfère sans délai à la FINMA.
-Art. 28
-
-Surveillance des sociétés d’audit
-
-1 …36
-2 La FINMA et l’Autorité fédérale de surveillance en matière de révision se commu-
-
-niquent tous les renseignements et documents nécessaires à la mise en œuvre de la
-législation applicable.37
-Art. 28a38
-
-Choix et changement de la société d’audit
-
-1 L’audit effectué au titre d’une autorisation et les audits habituels doivent être
-
-exécutés par deux sociétés d’audit distinctes.
-
-33
-
-34
 
 35
 
@@ -797,29 +784,39 @@ exécutés par deux sociétés d’audit distinctes.
 
 10
 
-Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 20 juin 2014 (Concentration de la
-surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
-1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-Abrogé par le ch. 8 de l’annexe à la LF du 20 juin 2014 (Concentration de la surveillance
-des entreprises de révision et des sociétés d’audit), avec effet au 1er janv. 2015
-(RO 2014 4073; FF 2013 6147).
-Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 20 juin 2014 (Concentration de la
-surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
-1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-Abrogé par le ch. 8 de l’annexe à la LF du 20 juin 2014 (Concentration de la surveillance
-des entreprises de révision et des sociétés d’audit), avec effet au 1er janv. 2015
-(RO 2014 4073; FF 2013 6147).
-Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 20 juin 2014 (Concentration de la
-surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
-1er janv. 2015 (RO 2014 4073; FF 2013 6147).
 Introduit par le ch. 8 de l’annexe à la LF du 20 juin 2014 (Concentration de la
+surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
+1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 20 juin 2014 (Concentration de la
+surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
+1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+Abrogé par le ch. 8 de l’annexe à la LF du 20 juin 2014 (Concentration de la surveillance
+des entreprises de révision et des sociétés d’audit), avec effet au 1er janv. 2015
+(RO 2014 4073; FF 2013 6147).
+Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 20 juin 2014 (Concentration de la
 surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
 
 L sur la surveillance des marchés financiers
 
+Art. 28
+
 956.1
 
+Surveillance des sociétés d’audit
+
+1 …39
+2 La FINMA et l’Autorité fédérale de surveillance en matière de révision se commu-
+
+niquent tous les renseignements et documents nécessaires à la mise en œuvre de la
+législation applicable.40
+Art. 28a41
+
+Choix et changement de la société d’audit
+
+1 L’audit effectué au titre d’une autorisation et les audits habituels doivent être
+
+exécutés par deux sociétés d’audit distinctes.
 2 Dans des cas justifiés, la FINMA peut exiger de l’assujetti qu’il change de société
 
 d’audit.
@@ -842,14 +839,41 @@ et entreprises détenant une participation qualifiée ou prépondérante au sein
 documents nécessaires à l’accomplissement de ses tâches.
 2 Les assujettis et leurs sociétés d’audits renseignent sans délai la FINMA sur tout
 
-fait important susceptible de l’intéresser.39
+fait important susceptible de l’intéresser.42
 Art. 30
 
 Annonce de l’ouverture d’une procédure
 
 Si des indices donnent à penser que le droit de la surveillance a été enfreint et que la
 FINMA ouvre une procédure, elle en avise les parties.
+
+39
+
+40
+
+41
+
+42
+
+Abrogé par le ch. 8 de l’annexe à la LF du 20 juin 2014 (Concentration de la surveillance
+des entreprises de révision et des sociétés d’audit), avec effet au 1er janv. 2015
+(RO 2014 4073; FF 2013 6147).
+Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 20 juin 2014 (Concentration de la
+surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
+1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+Introduit par le ch. 8 de l’annexe à la LF du 20 juin 2014 (Concentration de la
+surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
+1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 20 juin 2014 (Concentration de la
+surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
+1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+
+11
+
+956.1
 Art. 31
+
+Surveillance des marchés financiers
 
 Rétablissement de l’ordre légal
 
@@ -873,18 +897,7 @@ interdire à l’auteur d’exercer une fonction dirigeante dans l’établissem
 assujetti.
 2 L’interdiction peut être prononcée pour une durée de cinq ans au plus.
 
-39
-
-Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 20 juin 2014 (Concentration de la
-surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
-1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-
-11
-
-956.1
 Art. 34
-
-Surveillance des marchés financiers
 
 Publication d’une décision en matière de surveillance
 
@@ -910,14 +923,25 @@ surveillance.
 miné ou si la détermination de cette somme requiert des moyens disproportionnés, la
 FINMA peut procéder à une estimation.
 4 Le droit d’ordonner la confiscation se prescrit par sept ans.
-5 La confiscation au sens des art. 70 à 72 du code pénal40 prime la confiscation au
+5 La confiscation au sens des art. 70 à 72 du code pénal43 prime la confiscation au
 
 sens de la présente disposition.
 6 Les
 
 valeurs patrimoniales confisquées sont dévolues à la Confédération, pour
 autant qu’elles ne reviennent pas aux lésés.
+
+43
+
+12
+
+RS 311.0
+
+L sur la surveillance des marchés financiers
+
 Art. 36
+
+956.1
 
 Chargé d’enquête
 
@@ -934,24 +958,15 @@ les renseignements et documents nécessaires à l’accomplissement de ses tâch
 
 l’assujetti. A la demande de la FINMA, celui-ci verse une avance de frais.
 Art. 37
-1 La
 
 Retrait de l’autorisation, de la reconnaissance, de l’agrément ou de
 l’enregistrement
 
+1 La
+
 FINMA retire l’autorisation d’exercer, la reconnaissance, l’agrément ou
 l’enregistrement d’un assujetti, si celui-ci ne remplit plus les conditions requises ou
 s’il viole gravement le droit de la surveillance.
-
-40
-
-12
-
-RS 311.0
-
-L sur la surveillance des marchés financiers
-
-956.1
 
 2 Par le retrait de son autorisation, l’assujetti perd le droit d’exercer son activité. Les
 
@@ -973,13 +988,24 @@ Autorités pénales
 
 dont elles ont besoin pour accomplir leurs tâches dans le cadre de leur collaboration.
 Elles ne peuvent utiliser les informations reçues que pour accomplir leurs tâches
-respectives.41
+respectives.44
 2 Elles coordonnent leurs enquêtes dans la mesure où cela est nécessaire et possible.
 3 Lorsque la FINMA a connaissance de crimes ou de délits de droit commun, ou
 d’infractions à la présente loi ou aux lois sur les marchés financiers, elle en informe
 les autorités de poursuite pénale compétentes.
 
-Art. 3942
+44
+
+Nouvelle teneur selon le ch. 13 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
+marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+
+13
+
+956.1
+
+Surveillance des marchés financiers
+
+Art. 3945
 
 Autres autorités suisses
 
@@ -998,10 +1024,6 @@ Motifs de refus
 La FINMA peut refuser de communiquer aux autorités de poursuite pénale et à
 d’autres autorités suisses des informations non accessibles au public ou de leur
 transmettre des documents dans la mesure où:
-
-41
-42
-
 a.
 
 ces informations ou documents lui servent uniquement à se faire une opinion;
@@ -1015,16 +1037,6 @@ c.
 
 cette collaboration n’est pas compatible avec les buts de la surveillance des
 marchés financiers.
-Nouvelle teneur selon le ch. 13 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
-marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-Nouvelle teneur selon le ch. 13 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
-marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-
-13
-
-956.1
-
-Surveillance des marchés financiers
 
 Art. 41
 
@@ -1036,9 +1048,9 @@ de poursuite pénale ou les autres autorités suisses.
 
 Section 4
 
-Collaboration avec les autorités étrangères 43
+Collaboration avec les autorités étrangères 46
 
-Art. 4244
+Art. 4247
 
 Assistance administrative
 
@@ -1052,11 +1064,27 @@ ne peut transmettre aux autorités étrangères de surveillance des marchés
 financiers des informations non accessibles au public que si:
 a.
 
+45
+46
+47
+
+14
+
 ces informations sont utilisées exclusivement pour l’exécution des lois sur
 les marchés financiers ou sont retransmises à cet effet à d’autres autorités,
 tribunaux ou organes;
+Nouvelle teneur selon le ch. 13 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
+marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+Nouvelle teneur selon le ch. 13 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
+marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+Nouvelle teneur selon le ch. 13 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
+marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+
+L sur la surveillance des marchés financiers
 
 b.
+
+956.1
 
 les autorités requérantes sont liées par le secret de fonction ou par le secret
 professionnel, les dispositions applicables à la publicité des procédures et à
@@ -1075,32 +1103,14 @@ d’une enquête est exclue.
 
 mission des informations à des autorités pénales à d’autres fins que celles mentionnées à l’al. 2, let. a, à condition que l’entraide judiciaire en matière pénale ne soit
 pas exclue.
-Art. 42a45
+Art. 42a48
 
 Procédure d’assistance administrative
 
 1 Si la FINMA ne détient pas encore les informations requises, elle peut les deman-
 
 der au tiers détenteur. En vertu de l’art. 16 de la loi fédérale du 20 décembre 1968
-
-43
-44
-45
-
-14
-
-Nouvelle teneur selon le ch. 13 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
-marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-Nouvelle teneur selon le ch. 13 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
-marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-Introduit par le ch. 13 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
-financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-
-L sur la surveillance des marchés financiers
-
-956.1
-
-sur la procédure administrative46, la personne appelée à fournir des renseignements
+sur la procédure administrative49, la personne appelée à fournir des renseignements
 peut refuser de répondre aux questions.
 2 S’agissant des informations relatives aux clients que la FINMA communique à
 
@@ -1125,8 +1135,21 @@ de la demande.
 surveillance des marchés financiers peut, dans un délai de dix jours, faire l’objet
 d’un recours devant le Tribunal administratif fédéral. L’art. 22a de la loi fédérale du
 20 décembre 1968 sur la procédure administrative n’est pas applicable. Dans les cas
+48
+49
+
+Introduit par le ch. 13 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
+financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+RS 172.021
+
+15
+
+956.1
+
+Surveillance des marchés financiers
+
 énoncés à l’al. 4, la demande en justice ne peut qu’être la constatation de la nonconformité au droit.
-Art. 42b47
+Art. 42b50
 
 Collaboration avec les organisations et les organes internationaux
 
@@ -1141,10 +1164,6 @@ Département fédéral des finances.
 3 Lorsqu’elle participe à l’échange d’informations, la FINMA ne peut transmettre
 
 des informations non accessibles au public aux organisations et aux organes internationaux que si:
-
-46
-47
-
 a.
 
 ces informations sont utilisées exclusivement pour accomplir des tâches liées
@@ -1155,21 +1174,11 @@ b.
 
 le maintien du secret est garanti.
 
-RS 172.021
-Introduit par le ch. 13 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
-financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-
-15
-
-956.1
-
-Surveillance des marchés financiers
-
 4 La
 
 FINMA convient avec les organisations et les organes internationaux de
 l’utilisation exacte des informations communiquées et de leur retransmission éventuelle. L’al. 3 est réservé.
-Art. 42c48
+Art. 42c51
 
 Transmission d’informations par des assujettis
 
@@ -1197,6 +1206,21 @@ déclaration préalable à la FINMA.
 5 Dans l’intérêt de l’accomplissement de ses tâches, la FINMA peut soumettre à son
 
 approbation la publication ou la transmission de documents découlant de la relation
+
+50
+51
+
+16
+
+Introduit par le ch. 13 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
+financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+Introduit par le ch. 13 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
+financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+
+L sur la surveillance des marchés financiers
+
+956.1
+
 de surveillance, pour autant que des intérêts prépondérants privés ou publics ne s’y
 opposent pas.
 Art. 43
@@ -1206,7 +1230,7 @@ Audits hors du pays d’origine
 1 La FINMA peut, afin d’assurer l’exécution des lois sur les marchés financiers,
 
 procéder elle-même ou faire procéder par une société d’audit ou par des auditeurs à
-des audits directs dans des établissements d’assujettis sis à l’étranger.49
+des audits directs dans des établissements d’assujettis sis à l’étranger.52
 2 Elle peut autoriser des autorités étrangères de surveillance des marchés financiers à
 
 procéder à des audits directs aux conditions suivantes:
@@ -1218,29 +1242,11 @@ titre de la surveillance incombant au pays d’origine ou sont chargées de surv
 b.
 
 elles respectent les conditions de l’assistance administrative prévues à
-l’art. 42, al. 2.50
+l’art. 42, al. 2.53
 
 3 Seules les informations nécessaires à la surveillance des établissements étrangers
 
 peuvent être obtenues par des audits directs hors du pays d’origine. Il s’agit en
-
-48
-49
-50
-
-16
-
-Introduit par le ch. 13 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
-financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-Nouvelle teneur selon le ch. 13 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
-marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-Nouvelle teneur selon le ch. 13 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
-marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-
-L sur la surveillance des marchés financiers
-
-956.1
-
 particulier d’informations permettant d’établir à l’échelle du groupe si un établissement:
 a.
 
@@ -1263,21 +1269,42 @@ risques sur une base consolidée;
 
 e.
 
-remplit correctement son obligation de rendre compte aux autorités de surveillance.51
+remplit correctement son obligation de rendre compte aux autorités de surveillance.54
 
 3bis Si une autorité étrangère de surveillance des marchés financiers, lors de contrôles
 directs en Suisse, souhaite avoir accès à des informations qui sont liées directement
 ou indirectement à des opérations de gestion de fortune, de négoce de valeurs mobilières ou de placement pour le compte de clients, la FINMA recueille elle-même ces
-informations et les transmet à l’autorité requérante. Il en va de même pour les informations concernant directement ou indirectement les investisseurs dans des placements collectifs de capitaux. L’art. 42a est applicable.52
+informations et les transmet à l’autorité requérante. Il en va de même pour les informations concernant directement ou indirectement les investisseurs dans des placements collectifs de capitaux. L’art. 42a est applicable.55
+
+52
+53
+54
+55
+
+Nouvelle teneur selon le ch. 13 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
+marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+Nouvelle teneur selon le ch. 13 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
+marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+Nouvelle teneur selon le ch. 13 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
+marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+Introduit par le ch. 13 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
+financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+
+17
+
+956.1
+
+Surveillance des marchés financiers
+
 3ter La FINMA peut autoriser, aux fins de l’al. 3, l’autorité étrangère de surveillance
 
 des marchés financiers, qui est responsable de la surveillance consolidée des assujettis audités, à consulter un nombre limité de dossiers individuels de clients. Le choix
-des dossiers doit s’effectuer de manière aléatoire selon des critères fixés au préalable.53
+des dossiers doit s’effectuer de manière aléatoire selon des critères fixés au préalable.56
 4 La FINMA peut accompagner les autorités étrangères de surveillance des marchés
 
 financiers lors de leurs audits directs en Suisse ou les faire accompagner par une
 société d’audit ou par un chargé d’audit. Les assujettis concernés peuvent exiger un
-tel accompagnement.54
+tel accompagnement.57
 5 Les établissements organisés selon le droit suisse doivent fournir aux autorités
 
 étrangères de surveillance des marchés financiers ainsi qu’à la FINMA les informations nécessaires aux audits directs et à l’assistance administrative accordée par la
@@ -1286,29 +1313,8 @@ FINMA et leur accorder le droit de consulter leurs livres.
 
 a.
 
-51
-52
-53
-54
-
 les filiales, succursales et représentations d’assujettis ou d’établissements
 étrangers; et
-
-Nouvelle teneur selon le ch. 13 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
-marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-Introduit par le ch. 13 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
-financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-Introduit par le ch. 13 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
-financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 20 juin 2014 (Concentration de la
-surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
-1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-
-17
-
-956.1
-
-Surveillance des marchés financiers
 
 b.
 
@@ -1331,7 +1337,7 @@ reconnaissance, d’agrément ou d’enregistrement une activité soumise à l�
 d’obtenir une autorisation, une reconnaissance, un agrément ou un enregistrement en
 vertu des lois sur les marchés financiers.
 2 Si l’auteur agit par négligence, il est puni d’une amende de 250 000 francs au plus.
-3 …55
+3 …58
 
 Art. 45
 
@@ -1341,57 +1347,48 @@ Fausses informations
 
 niaire quiconque, intentionnellement, donne de fausses informations à la FINMA, à
 une société d’audit, à un organisme d’autorégulation ou à une personne mandatée.
-2 Si l’auteur agit par négligence, il est puni d’une amende de 250 000 francs au plus.
-3 …56
-
-Art. 46
-
-Violation des obligations des personnes mandatées57
-
-1 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécu-
-
-niaire quiconque, intentionnellement, en tant que personne mandatée, viole gravement le droit de la surveillance, notamment:58
-a. 59 en fournissant d’importantes fausses informations ou en passant sous silence
-des faits importants dans le rapport;
-b.
-
-55
 56
 57
 
 58
 
-59
-
 18
+
+Introduit par le ch. 13 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
+financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 20 juin 2014 (Concentration de la
+surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
+1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+Abrogé par le ch. 13 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
+financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+
+L sur la surveillance des marchés financiers
+
+956.1
+
+2 Si l’auteur agit par négligence, il est puni d’une amende de 250 000 francs au plus.
+3 …59
+
+Art. 46
+
+Violation des obligations des personnes mandatées60
+
+1 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécu-
+
+niaire quiconque, intentionnellement, en tant que personne mandatée, viole gravement le droit de la surveillance, notamment:61
+a. 62 en fournissant d’importantes fausses informations ou en passant sous silence
+des faits importants dans le rapport;
+b.
 
 en omettant d’adresser à la FINMA une communication prescrite par la loi;
 ou
 
-Abrogé par le ch. 13 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
-financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-Abrogé par le ch. 13 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
-financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 20 juin 2014 (Concentration de la
-surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
-1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 20 juin 2014 (Concentration de la
-surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
-1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 20 juin 2014 (Concentration de la
-surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
-1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-
-L sur la surveillance des marchés financiers
-
 c.
-
-956.1
 
 en négligeant d’adresser à l’assujetti un rappel au sens de l’art. 27.
 
 2 Si l’auteur agit par négligence, il est puni d’une amende de 250 000 francs au plus.
-3 …60
+3 …63
 
 Art. 47
 
@@ -1411,7 +1408,39 @@ ne remplit pas les obligations qui lui incombent envers la société d’audit o
 la personne mandatée.
 
 2 Si l’auteur agit par négligence, il est puni d’une amende de 250 000 francs au plus.
-3 …61
+3 …64
+
+59
+60
+
+61
+
+62
+
+63
+64
+
+Abrogé par le ch. 13 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
+financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 20 juin 2014 (Concentration de la
+surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
+1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 20 juin 2014 (Concentration de la
+surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
+1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 20 juin 2014 (Concentration de la
+surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
+1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+Abrogé par le ch. 13 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
+financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+Abrogé par le ch. 13 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
+financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+
+19
+
+956.1
+
+Surveillance des marchés financiers
 
 Art. 48
 
@@ -1427,10 +1456,10 @@ Infractions commises dans une entreprise
 
 Il est loisible de renoncer à poursuivre les personnes punissables et de condamner à
 leur place l’entreprise au paiement de l’amende (art. 7 de la LF du 22 mars 1974 sur
-le droit pénal administratif62) aux conditions suivantes:
+le droit pénal administratif65) aux conditions suivantes:
 a.
 
-l’enquête rendrait nécessaire à l’égard des personnes punissables selon
+l’enquête rendrait nécessaires à l’égard des personnes punissables selon
 l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif des
 mesures d’instruction hors de proportion par rapport à la peine encourue;
 
@@ -1444,27 +1473,9 @@ Art. 50
 
 Compétence
 
-1 La loi fédérale du 22 mars 1974 sur le droit pénal administratif63 est applicable aux
+1 La loi fédérale du 22 mars 1974 sur le droit pénal administratif66 est applicable aux
 
 infractions à la présente loi ou aux lois sur les marchés financiers à moins que la
-60
-61
-62
-63
-
-Abrogé par le ch. 13 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
-financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-Abrogé par le ch. 13 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
-financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-RS 313.0
-RS 313.0
-
-19
-
-956.1
-
-Surveillance des marchés financiers
-
 présente loi ou les lois sur les marchés financiers n’en disposent autrement. Le
 Département fédéral des finances est l’autorité de poursuite et de jugement.
 2 Si le jugement par le tribunal a été demandé ou si le Département fédéral des
@@ -1490,6 +1501,18 @@ finances peut ordonner la jonction des procédures devant l’autorité de pours
 pénale déjà saisie de l’affaire, pour autant qu’il existe un rapport étroit entre les deux
 procédures, que l’affaire ne soit pas pendante auprès du tribunal appelé à juger et
 que la jonction ne retarde pas indûment la procédure pendante.
+65
+66
+
+20
+
+RS 313.0
+RS 313.0
+
+L sur la surveillance des marchés financiers
+
+956.1
+
 2 La Cour des plaintes du Tribunal pénal fédéral tranche les contestations entre le
 
 Département fédéral des finances et le Ministère public de la Confédération ou les
@@ -1509,7 +1532,7 @@ Art. 53
 Procédure administrative
 
 La procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure
-administrative64.
+administrative67.
 Art. 54
 
 Voies de droit
@@ -1518,14 +1541,6 @@ Voies de droit
 
 la procédure fédérale.
 2 La FINMA a qualité pour recourir devant le Tribunal fédéral.
-
-64
-
-20
-
-RS 172.021
-
-L sur la surveillance des marchés financiers
 
 Chapitre 6
 Section 1
@@ -1536,8 +1551,6 @@ Exécution
 Art. 55
 
 Dispositions d’exécution
-
-956.1
 
 1 Le Conseil fédéral édicte les dispositions d’exécution.
 2 Dans les domaines de portée restreinte, notamment dans les domaines techniques,
@@ -1557,6 +1570,15 @@ Modification du droit en vigueur
 
 Art. 57
 La modification du droit en vigueur est réglée en annexe.
+67
+
+RS 172.021
+
+21
+
+956.1
+
+Surveillance des marchés financiers
 
 Section 3
 
@@ -1589,12 +1611,6 @@ Transfert des rapports de travail
 l’Office fédéral des assurances privées et de l’Autorité de contrôle en matière de
 lutte contre le blanchiment d’argent sont repris par la FINMA conformément à
 l’art. 58, al. 1, et se poursuivent selon la présente loi.
-21
-
-956.1
-
-Surveillance des marchés financiers
-
 2 Les membres du personnel n’ont aucun droit au maintien de leur fonction, de leur
 
 domaine de travail ou de leur intégration dans l’organisation; en revanche, le droit
@@ -1626,8 +1642,13 @@ Caisse fédérale de pensions a commencé avant l’entrée en vigueur de la pr�
 
 d’invalidité dont la cause a entraîné une incapacité de travail subséquente ayant
 débuté avant l’entrée en vigueur de la présente loi, mais dont le versement n’a commencé qu’après cette entrée en vigueur.
+22
+
+L sur la surveillance des marchés financiers
 
 Section 4
+
+956.1
 
 Référendum et entrée en vigueur
 
@@ -1635,34 +1656,29 @@ Art. 61
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur65:
+Date de l’entrée en vigueur68:
 Art. 4, 7, 8, 9, al. 1, let. a à e et g à j, et 2 à 5, art. 10 à 14, 17 à 20, 21, al. 3 et 4, 53 à 55, 58, al.
 2, 2e phrase et 59, al. 2 à 4; annexe ch. 4 (loi sur le Tribunal administratif fédéral), titre précédant l’art. 31 et art. 33, let. b: 1er février 2008;
 Les autres dispositions: 1er janvier 2009
 
-65
-
-22
+68
 
 RO 2008 5205
-
-L sur la surveillance des marchés financiers
-
-956.1
-Annexe
-(art. 57)
-
-Modification du droit en vigueur
-…66
-
-66
-
-Les mod. peuvent être consultées au RO 2008 5207.
 
 23
 
 956.1
 
+Surveillance des marchés financiers
+
+Annexe
+(art. 57)
+
+Modification du droit en vigueur
+…69
+
+69
+
 24
 
-Surveillance des marchés financiers
+Les mod. peuvent être consultées au RO 2008 5207.
