@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "865"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2017-02-01"
-source: "https://www.lexfind.ch/tolv/58366/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/58367/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11035"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 865
 Einführungsgesetz
 zum Bundesgesetz über die Krankenversicherung
-vom 23. März 1998 (Stand 1. Februar 2017)
+vom 23. März 1998 (Stand 1. Januar 2019)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 27. Mai 1997 1, *
@@ -146,8 +146,8 @@ Prämien oder Kostenbeteiligungen tätig wird (Art. 64a Abs. 3 KVG)
 § 5*
 
 Stelle für ausstehende Prämien und Kostenbeteiligungen
-Der Kanton führt bei der Ausgleichskasse Luzern eine Stelle für ausstehende Prämien
-und Kostenbeteiligungen der obligatorischen Krankenpflegeversicherung.
+Das Sozialversicherungszentrum des Kantons Luzern führt eine Stelle für ausstehende
+Prämien und Kostenbeteiligungen der obligatorischen Krankenpflegeversicherung. *
 1
 
 2
@@ -365,6 +365,7 @@ Ingress
 § 3 Abs. 2, m.
 §4
 §5
+§ 5 Abs. 1
 § 5a
 §6
 §8
@@ -386,6 +387,7 @@ Beschlussdatum
 07.11.2011
 12.09.2011
 07.11.2011
+10.09.2018
 07.11.2011
 12.09.2011
 10.05.2010
@@ -407,6 +409,7 @@ Inkrafttreten
 01.10.2012
 01.01.2012
 01.10.2012
+01.01.2019
 01.10.2012
 01.01.2012
 01.01.2011
@@ -427,6 +430,7 @@ geändert
 eingefügt
 eingefügt
 aufgehoben
+geändert
 geändert
 eingefügt
 geändert
@@ -449,6 +453,7 @@ G 2011 290
 G 2012 85
 G 2011 290
 G 2012 85
+G 2018-066
 G 2012 85
 G 2011 290
 G 2010 129
@@ -480,6 +485,7 @@ Beschlussdatum
 07.11.2016
 07.11.2016
 07.11.2016
+10.09.2018
 
 Inkrafttreten
 01.08.1998
@@ -501,6 +507,7 @@ Inkrafttreten
 01.02.2017
 01.02.2017
 01.02.2017
+01.01.2019
 
 Element
 Erlass
@@ -522,6 +529,7 @@ Ingress
 § 1 Abs. 4
 § 1 Abs. 5
 § 8 Abs. 1
+§ 5 Abs. 1
 
 Änderung
 Erstfassung
@@ -540,6 +548,7 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -564,3 +573,4 @@ G 2012 85
 G 2017-008
 G 2017-008
 G 2017-008
+G 2018-066
