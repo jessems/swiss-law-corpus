@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "862.51"
 title: "Verordnung über die Betreuung und Pflege von Personen in Heimen und privaten Haushalten"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/101924/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/101927/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19810"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Betreuung und Pflege von Personen in Heimen und privaten
 Haushalten (Heimverordnung; HEV)
-vom 18.09.1996 (Stand 01.01.2018)
+vom 18.09.1996 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 65 des Gesetzes vom 11. Juni 2001 über die öffentliche
@@ -99,7 +99,7 @@ Bewilligungsbehörden
 1
 Bewilligungsbehörde für die Heime im Alters- und Behindertenbereich und für
 Kinder- und Jugendheime ist das Alters- und Behindertenamt, für die Heime
-und privaten Haushalte im Suchtbereich das Sozialamt der Gesundheits- und
+und privaten Haushalte im Suchtbereich das Spitalamt der Gesundheits- und
 Fürsorgedirektion. *
 2
 
@@ -955,6 +955,7 @@ Beschluss
 08.11.2017
 08.11.2017
 08.11.2017
+24.10.2018
 
 16
 Inkrafttreten
@@ -964,6 +965,7 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2019
 
 Element
 Art. 2 Abs. 1, a
@@ -972,12 +974,14 @@ Art. 2 Abs. 1, c
 Art. 2 Abs. 1, d
 Art. 2 Abs. 2
 Art. 5 Abs. 1
+Art. 6 Abs. 1
 
 Änderung
 eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 
@@ -988,6 +992,7 @@ BAG-Fundstelle
 17-056
 17-056
 17-056
+18-073
 
 17
 
@@ -1006,6 +1011,7 @@ Art. 2 Abs. 2
 Art. 4
 Art. 4 Abs. 1, e
 Art. 5 Abs. 1
+Art. 6 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 2
 Art. 6 Abs. 3
@@ -1036,7 +1042,6 @@ Art. 35
 Art. 36
 Art. 38
 Art. 39
-Art. 40 Abs. 1
 
 Beschluss
 18.09.1996
@@ -1051,6 +1056,7 @@ Beschluss
 26.10.2016
 08.11.2017
 24.10.2001
+24.10.2018
 24.01.2001
 24.01.2001
 20.10.2004
@@ -1080,7 +1086,6 @@ Beschluss
 24.10.2001
 24.10.2001
 24.01.2001
-24.10.2001
 
 Inkrafttreten
 01.01.1997
@@ -1095,6 +1100,7 @@ Inkrafttreten
 01.01.2017
 01.01.2018
 01.01.2002
+01.01.2019
 01.02.2001
 01.02.2001
 01.01.2005
@@ -1124,7 +1130,6 @@ Inkrafttreten
 01.01.2002
 01.01.2002
 01.02.2001
-01.01.2002
 
 Änderung
 Erstfassung
@@ -1146,17 +1151,18 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
 geändert
 eingefügt
 geändert
 eingefügt
 geändert
 geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -1167,7 +1173,6 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
-geändert
 geändert
 
 BAG-Fundstelle
@@ -1183,6 +1188,7 @@ BAG-Fundstelle
 16-070
 17-056
 01-78
+18-073
 01-15
 01-15
 04-79
@@ -1212,10 +1218,10 @@ BAG-Fundstelle
 01-78
 01-78
 01-15
-01-78
 
 862.51
 Element
+Art. 40 Abs. 1
 Art. 42
 Art. 45
 Titel T1
@@ -1226,6 +1232,7 @@ Art. T2-1
 18
 Beschluss
 24.10.2001
+24.10.2001
 26.04.2006
 24.10.2001
 24.10.2001
@@ -1234,6 +1241,7 @@ Beschluss
 
 Inkrafttreten
 01.01.2002
+01.01.2002
 01.01.2007
 01.01.2002
 01.01.2002
@@ -1241,6 +1249,7 @@ Inkrafttreten
 01.01.2017
 
 Änderung
+geändert
 aufgehoben
 geändert
 eingefügt
@@ -1249,6 +1258,7 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+01-78
 01-78
 06-56
 01-78
