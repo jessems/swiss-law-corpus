@@ -3,56 +3,71 @@ jurisdiction: "VD"
 number: "642.11.6"
 title: "RÈGLEMENT concernant la perception des contributions"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/130136/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/130146/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23120"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2018 jusqu'au 31.12.2018 (Actuelle)
+Entrée en vigueur dès le 01.01.2019 jusqu'au 31.12.2019 (Actuelle)
+Document généré le : 13.12.2019
 
 RÈGLEMENT
-642.11.6
 concernant la perception des contributions
 (RPerc)
+
+642.11.6
+
 du 16 mars 2005
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 vu l'article 240 de la loi du 4 juillet 2000 sur les impôts directs cantonaux (LI[A] )
-vu les articles 58, 58a, 58b et 81 de la loi du 27 février 1963 concernant le droit
-de mutation et l'impôt sur les successions et donations (LMSD)[B]
-vu les articles 38 et 38a de la loi du 5 décembre 1956 sur les impôts communaux
-(LIC[C] )
+vu les articles 58, 58a, 58b et 81 de la loi du 27 février 1963 concernant le droit de mutation et
+l'impôt sur les successions et donations (LMSD)[B]
+vu les articles 38 et 38a de la loi du 5 décembre 1956 sur les impôts communaux (LIC[C] )
 vu la loi annuelle d'impôt[D]
 vu le préavis du Département des finances
 
 arrête
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
-[B] Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers
+[B] Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur
 
-et l'impôt sur les successions et donations ( BLV 648.11)
+les successions et donations ( BLV 648.11)
 [C] Loi du 05.12.1956 sur les impôts communaux (BLV 650.11)
 [D] Publié au receuil annuel
 
 Art. 1
-1 Les dettes fiscales définitives et exécutoires d'un montant inférieur à 20 francs ne sont
+1 Les dettes fiscales définitives et exécutoires d'un montant inférieur à 20 francs ne sont pas perçues.
 
-pas perçues. L'article 2 est réservé.
-
-1
+L'article 2 est réservé.
 
 Art. 2
 
 3, 5, 7, 8, 11, 12
 
-1 L'intérêt rémunératoire sur les montants versés avant les échéances fixées par les
+1 L'intérêt rémunératoire sur les montants versés avant les échéances fixées par les règlements du
 
-règlements du Conseil d'Etat relatifs à la perception échelonnée des impôts des
-personnes physiques et des personnes morales (art. 223, al. 2 LI[A] ) est calculé au taux
-de :
+Conseil d'Etat relatifs à la perception échelonnée des impôts des personnes physiques et des
+personnes morales (art. 223, al. 2 LI[A] ) est calculé au taux de :
 -
 
+3
+5
+7
+8
+11
+12
+
 1,5 % l'an dès le 1er janvier 2001 ;
+
+Modifié par le règlement du 28.11.2007 entré en vigueur le 01.01.2008
+Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
+Modifié par le règlement du 19.12.2011 entré en vigueur le 01.01.2012
+Modifié par le règlement du 05.12.2012 entré en vigueur le 01.01.2013
+Modifié par le règlement du 16.12.2015 entré en vigueur le 01.01.2016
+Modifié par le règlement du 14.12.2016 entré en vigueur le 01.01.2017
+
+1
 
 -
 
@@ -86,9 +101,9 @@ de :
 
 0,125 % l'an dès le 1er janvier 2017.
 
-2 L'intérêt moratoire sur les tranches qui n'ont pas été acquittées à temps (art. 217, al. 1,
+2 L'intérêt moratoire sur les tranches qui n'ont pas été acquittées à temps (art. 217, al. 1, 218, al. 2, 220,
 
-218, al. 2, 220, al. 1, 221, al. 2 et 223 LI) est calculé au taux de :
+al. 1, 221, al. 2 et 223 LI) est calculé au taux de :
 -
 
 4% l'an dès le 1er janvier 2001 ;
@@ -121,19 +136,9 @@ de :
 
 3,5 % l'an dès le 1er janvier 2017.
 
-3 L'intérêt compensatoire (art. 220, al. 4 et 221, al. 2 LI) en faveur du contribuable
+3 L'intérêt compensatoire (art. 220, al. 4 et 221, al. 2 LI) en faveur du contribuable (personne morale) ou
 
-(personne morale) ou de la collectivité créancière est calculé aux taux prévus à l'alinéa
-1.
-
-3 Modifié par le Règlement du 28.11.2007 entré en vigueur le 01.01.2008
-5 Modifié par le Règlement du 16.12.2009 entré en vigueur le 01.01.2010
-7 Modifié par le Règlement du 19.12.2011 entré en vigueur le 01.01.2012
-8 Modifié par le Règlement du 05.12.2012 entré en vigueur le 01.01.2013
-11 Modifié par le Règlement du 16.12.2015 entré en vigueur le 01.01.2016
-12 Modifié par le Règlement du 14.12.2016 entré en vigueur le 01.01.2017
-
-2
+de la collectivité créancière est calculé aux taux prévus à l'alinéa 1.
 
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
@@ -141,9 +146,9 @@ Art. 3
 
 3, 4, 5, 8, 11, 12
 
-1 L'intérêt compensatoire (art. 217a, al. 3 LI[A] ) en faveur du contribuable (personne
+1 L'intérêt compensatoire (art. 217a, al. 3 LI[A] ) en faveur du contribuable (personne physique) ou de la
 
-physique) ou de la collectivité créancière est calculé au taux de :
+collectivité créancière est calculé au taux de :
 -
 
 1 % l'an dès le 1er janvier 2004 ;
@@ -151,6 +156,22 @@ physique) ou de la collectivité créancière est calculé au taux de :
 -
 
 1,5 % l'an dès le 1er janvier 2008 ;
+
+3
+4
+5
+8
+11
+12
+
+Modifié par le règlement du 28.11.2007 entré en vigueur le 01.01.2008
+Modifié par le règlement du 25.02.2009 entré en vigueur le 01.01.2009
+Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
+Modifié par le règlement du 05.12.2012 entré en vigueur le 01.01.2013
+Modifié par le règlement du 16.12.2015 entré en vigueur le 01.01.2016
+Modifié par le règlement du 14.12.2016 entré en vigueur le 01.01.2017
+
+2
 
 -
 
@@ -168,24 +189,24 @@ physique) ou de la collectivité créancière est calculé au taux de :
 
 0,125 % l'an dès le 1er janvier 2017.
 
-2 Pour chaque période fiscale, l'intérêt compensatoire au sens de l'alinéa 1 court depuis
+2 Pour chaque période fiscale, l'intérêt compensatoire au sens de l'alinéa 1 court depuis le terme
 
-le terme général d'échéance fixé par la loi annuelle d'impôt.
+général d'échéance fixé par la loi annuelle d'impôt.
 
-3 Les montants de l'intérêt compensatoire en faveur de la collectivité créancière
+3 Les montants de l'intérêt compensatoire en faveur de la collectivité créancière inférieurs à 20 francs
 
-inférieurs à 20 francs par période fiscale ne sont pas perçus. La compensation est
-réservée entre les intérêts en faveur du contribuable et de la collectivité créancière.
+par période fiscale ne sont pas perçus. La compensation est réservée entre les intérêts en faveur du
+contribuable et de la collectivité créancière.
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
 Art. 4
 
 3, 4, 5, 6, 8, 11, 12
 
-1 L'intérêt compensatoire en faveur de la collectivité créancière se calcule depuis
+1 L'intérêt compensatoire en faveur de la collectivité créancière se calcule depuis le 60ème jour suivant
 
-le 60ème jour suivant l'aliénation d'un immeuble ou l'obtention d'une prestation en
-capital provenant de la prévoyance (art. 218, al. 3 LI[A] ) au taux de :
+l'aliénation d'un immeuble ou l'obtention d'une prestation en capital provenant de la prévoyance
+(art. 218, al. 3 LI[A] ) au taux de :
 -
 
 1 % l'an dès le 1er janvier 2004 ;
@@ -210,34 +231,41 @@ capital provenant de la prévoyance (art. 218, al. 3 LI[A] ) au taux de :
 
 0,125 % l'an dès le 1er janvier 2017.
 
-3 Modifié par le Règlement du 28.11.2007 entré en vigueur le 01.01.2008
-4 Modifié par le Règlement du 25.02.2009 entré en vigueur le 01.01.2009
-5 Modifié par le Règlement du 16.12.2009 entré en vigueur le 01.01.2010
-8 Modifié par le Règlement du 05.12.2012 entré en vigueur le 01.01.2013
-11 Modifié par le Règlement du 16.12.2015 entré en vigueur le 01.01.2016
-12 Modifié par le Règlement du 14.12.2016 entré en vigueur le 01.01.2017
-6 Modifié par le Règlement du 19.01.2011 entré en vigueur le 01.01.2011
+1bis L'alinéa 1 s'applique dès le 1er janvier 2011 à l'impôt sur les gains immobiliers des personnes
 
-3
+morales (art. 221, al. 3 LI).
 
-1bis L'alinéa 1 s'applique dès le 1er janvier 2011 à l'impôt sur les gains immobiliers des
+2 Les montants de l'intérêt compensatoire en faveur de la collectivité créancière inférieurs à 20 francs
 
-personnes morales (art. 221, al. 3 LI).
-
-2 Les montants de l'intérêt compensatoire en faveur de la collectivité créancière
-
-inférieurs à 20 francs ne sont pas perçus.
+ne sont pas perçus.
 
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+
+3
+4
+5
+6
+8
+11
+12
+
+Modifié par le règlement du 28.11.2007 entré en vigueur le 01.01.2008
+Modifié par le règlement du 25.02.2009 entré en vigueur le 01.01.2009
+Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
+Modifié par le règlement du 19.01.2011 entré en vigueur le 01.01.2011
+Modifié par le règlement du 05.12.2012 entré en vigueur le 01.01.2013
+Modifié par le règlement du 16.12.2015 entré en vigueur le 01.01.2016
+Modifié par le règlement du 14.12.2016 entré en vigueur le 01.01.2017
+
+3
 
 Art. 5
 
 3, 4, 5, 8, 11, 12
 
-1 L'intérêt compensatoire en faveur de la collectivité créancière se calcule depuis
+1 L'intérêt compensatoire en faveur de la collectivité créancière se calcule depuis le 120ème jour
 
-le 120ème jour suivant la date du décès ou de la déclaration d'absence (art. 58b LMSD[B]
-) au taux de :
+suivant la date du décès ou de la déclaration d'absence (art. 58b LMSD[B] ) au taux de :
 -
 
 1 % l'an dès le 1er janvier 2005 ;
@@ -262,138 +290,157 @@ le 120ème jour suivant la date du décès ou de la déclaration d'absence (art.
 
 0,125 % l'an dès le 1er janvier 2017.
 
-2 Les montants de l'intérêt compensatoire en faveur de la collectivité créancière
+2 Les montants de l'intérêt compensatoire en faveur de la collectivité créancière inférieurs à 20 francs
 
-inférieurs à 20 francs ne sont pas perçus.
+ne sont pas perçus.
 
-[B] Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers
+[B] Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur
 
-et l'impôt sur les successions et donations ( BLV 648.11)
+les successions et donations ( BLV 648.11)
 
 Art. 6
-1 L'intérêt à bonifier sur les montants à restituer est calculé aux taux prévus à l'article 2,
+1 L'intérêt à bonifier sur les montants à restituer est calculé aux taux prévus à l'article 2, alinéa 1.
+2 L'intérêt moratoire est calculé aux taux prévus à l'article 2, alinéa 2. A partir de la période fiscale 2004,
 
-alinéa 1.
+il en va de même de l'intérêt de retard sur les retenues à la source.
 
-2 L'intérêt moratoire est calculé aux taux prévus à l'article 2, alinéa 2. A partir de la
+Art. 7
+1 Les taux d'intérêt applicables sont les taux en vigueur durant la période pendant laquelle les intérêts
 
-période fiscale 2004, il en va de même de l'intérêt de retard sur les retenues à la source.
+courent. Pour les intérêts qui ont couru avant le 1er janvier 2001, les taux des articles 2 et 3 du
+règlement du 23 décembre 1998 concernant la perception des contributions demeurent applicables
+jusqu'au 31 décembre 2000.
 
-3 Modifié par le Règlement du 28.11.2007 entré en vigueur le 01.01.2008
-4 Modifié par le Règlement du 25.02.2009 entré en vigueur le 01.01.2009
-5 Modifié par le Règlement du 16.12.2009 entré en vigueur le 01.01.2010
-8 Modifié par le Règlement du 05.12.2012 entré en vigueur le 01.01.2013
-11 Modifié par le Règlement du 16.12.2015 entré en vigueur le 01.01.2016
-12 Modifié par le Règlement du 14.12.2016 entré en vigueur le 01.01.2017
+Art. 8
+1 Une dette fiscale est payée dès qu'elle est créditée au compte de l'autorité fiscale; les dates de l'ordre
+
+de paiement ou du débit opéré sur le compte du contribuable auprès de l'établissement payeur ne sont
+pas déterminantes.
+
+Art. 9
+1 L'escompte en cas de remboursement d'avances (art. 226, al. 1 LI [A] ) est égal à la moitié de l'intérêt
+
+rémunératoire versé sur les avances remboursées. Il est au minimum de 20 francs.
+3
+4
+5
+8
+11
+12
+
+Modifié par le règlement du 28.11.2007 entré en vigueur le 01.01.2008
+Modifié par le règlement du 25.02.2009 entré en vigueur le 01.01.2009
+Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
+Modifié par le règlement du 05.12.2012 entré en vigueur le 01.01.2013
+Modifié par le règlement du 16.12.2015 entré en vigueur le 01.01.2016
+Modifié par le règlement du 14.12.2016 entré en vigueur le 01.01.2017
 
 4
 
-Art. 7
-1 Les taux d'intérêt applicables sont les taux en vigueur durant la période pendant
-
-laquelle les intérêts courent. Pour les intérêts qui ont couru avant le 1er janvier 2001, les
-taux des articles 2 et 3 du règlement du 23 décembre 1998 concernant la perception
-des contributions demeurent applicables jusqu'au 31 décembre 2000.
-
-Art. 8
-1 Une dette fiscale est payée dès qu'elle est créditée au compte de l'autorité fiscale; les
-
-dates de l'ordre de paiement ou du débit opéré sur le compte du contribuable auprès de
-l'établissement payeur ne sont pas déterminantes.
-
-Art. 9
-1 L'escompte en cas de remboursement d'avances (art. 226, al. 1 LI [A] ) est égal à la
-
-moitié de l'intérêt rémunératoire versé sur les avances remboursées. Il est au minimum
-de 20 francs.
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
 Art. 10
 
-1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14
 
-1 Pour la période fiscale 2003, le montant des tranches fixé sur la base de l'impôt 2002
+1 Pour la période fiscale 2003, le montant des tranches fixé sur la base de l'impôt 2002 est indexé de 8
 
-est indexé de 8 % pour l'impôt sur le revenu et pour l'impôt sur la fortune des personnes
-physiques (art. 217, al. 2, 2ème phrase LI [A] ).
+% pour l'impôt sur le revenu et pour l'impôt sur la fortune des personnes physiques (art. 217, al. 2, 2ème
+phrase LI [A] ).
 2 Pour la période fiscale 2004, le montant des tranches 2003 est indexé de 2 %.
-3 Pour le calcul des tranches 2005, l'indexation se rapportant à la période fiscale 2005
+3 Pour le calcul des tranches 2005, l'indexation se rapportant à la période fiscale 2005 est de 2 % pour
 
-est de 2 % pour l'impôt sur le revenu des personnes physiques. Pour l'impôt sur la
-fortune des personnes physiques, l'indexation 2005 est de 2 %.
+l'impôt sur le revenu des personnes physiques. Pour l'impôt sur la fortune des personnes physiques,
+l'indexation 2005 est de 2 %.
 
-4 Pour le calcul des tranches 2006, l'indexation se rapportant à la période fiscale 2006
+4 Pour le calcul des tranches 2006, l'indexation se rapportant à la période fiscale 2006 est de 2 % pour
 
-est de 2 % pour l'impôt sur le revenu et pour l'impôt sur la fortune des personnes
-physiques.
+l'impôt sur le revenu et pour l'impôt sur la fortune des personnes physiques.
 
-1 Modifié par le Règlement du 22.03.2006 entré en vigueur le 01.01.2006
-2 Modifié par le Règlement du 22.11.2006 entré en vigueur le 01.01.2007
-3 Modifié par le Règlement du 28.11.2007 entré en vigueur le 01.01.2008
-4 Modifié par le Règlement du 25.02.2009 entré en vigueur le 01.01.2009
-5 Modifié par le Règlement du 16.12.2009 entré en vigueur le 01.01.2010
-6 Modifié par le Règlement du 19.01.2011 entré en vigueur le 01.01.2011
-7 Modifié par le Règlement du 19.12.2011 entré en vigueur le 01.01.2012
-8 Modifié par le Règlement du 05.12.2012 entré en vigueur le 01.01.2013
-9 Modifié par le Règlement du 04.12.2013 entré en vigueur le 01.01.2014
-10 Modifié par le Règlement du 26.11.2014 entré en vigueur le 01.01.2015
-11 Modifié par le Règlement du 16.12.2015 entré en vigueur le 01.01.2016
-12 Modifié par le Règlement du 14.12.2016 entré en vigueur le 01.01.2017
-13 Modifié par le Règlement du 06.12.2017 entré en vigueur le 01.01.2018
+5 Pour le calcul des tranches 2007, l'indexation se rapportant à la période fiscale 2007 est de 3 % pour
+
+l'impôt sur le revenu et de 2 % pour l'impôt sur la fortune des personnes physiques.
+
+6 Pour le calcul des tranches 2008, l'indexation se rapportant à la période fiscale 2008 est de 3 % pour
+
+l'impôt sur le revenu et de 2 % pour l'impôt sur la fortune des personnes physiques.
+
+7 Pour le calcul des tranches 2009, l'indexation se rapportant à la période fiscale 2009 est de 3% pour
+
+l'impôt sur le revenu des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
+
+8 Pour le calcul des tranches 2010, il n'y a pas d'indexation se rapportant à la période fiscale 2010 pour
+
+l'impôt sur le revenu et la fortune.
+
+9 Pour le calcul des tranches 2011, l'indexation se rapportant à la période fiscale 2011 est de 1% pour
+
+l'impôt sur le revenu des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
+
+10 Pour le calcul des tranches 2012, l'indexation se rapportant à la période fiscale 2012 est de 2% pour
+
+l'impôt sur le revenu des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
+
+11 Pour le calcul des tranches 2013, l'indexation se rapportant à la période fiscale 2013 est de 2 % pour
+
+l'impôt sur le revenu des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
+
+12 Pour le calcul des tranches 2014, l'indexation se rapportant à la période fiscale2014 est de 2% pour
+
+l'impôt sur le revenu des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
+
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+
+Modifié par le règlement du 22.03.2006 entré en vigueur le 01.01.2006
+Modifié par le règlement du 22.11.2006 entré en vigueur le 01.01.2007
+Modifié par le règlement du 28.11.2007 entré en vigueur le 01.01.2008
+Modifié par le règlement du 25.02.2009 entré en vigueur le 01.01.2009
+Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
+Modifié par le règlement du 19.01.2011 entré en vigueur le 01.01.2011
+Modifié par le règlement du 19.12.2011 entré en vigueur le 01.01.2012
+Modifié par le règlement du 05.12.2012 entré en vigueur le 01.01.2013
+Modifié par le règlement du 04.12.2013 entré en vigueur le 01.01.2014
+Modifié par le règlement du 26.11.2014 entré en vigueur le 01.01.2015
+Modifié par le règlement du 16.12.2015 entré en vigueur le 01.01.2016
+Modifié par le règlement du 14.12.2016 entré en vigueur le 01.01.2017
+Modifié par le règlement du 06.12.2017 entré en vigueur le 01.01.2018
+Modifié par le règlement du 28.11.2018 entré en vigueur le 01.01.2019
 
 5
 
-5 Pour le calcul des tranches 2007, l'indexation se rapportant à la période fiscale 2007
+13 Pour le calcul des tranches 2015, l'indexation se rapportant à la période fiscale 2015 est de 2% pour
 
-est de 3 % pour l'impôt sur le revenu et de 2 % pour l'impôt sur la fortune des personnes
-physiques.
-6 Pour le calcul des tranches 2008, l'indexation se rapportant à la période
+l'impôt sur le revenu et pour l'impôt sur la fortune des personnes physiques.
 
-fiscale 2008 est de 3 % pour l'impôt sur le revenu et de 2 % pour l'impôt sur la fortune
-des personnes physiques.
-7 Pour le calcul des tranches 2009, l'indexation se rapportant à la période
+14 Pour le calcul des tranches 2016, l'indexation se rapportant à la période fiscale 2016 est de 1% pour
 
-fiscale 2009 est de 3% pour l'impôt sur le revenu des personnes physiques. Il n'y a pas
-d'indexation pour l'impôt sur la fortune.
-8 Pour le calcul des tranches 2010, il n'y a pas d'indexation se rapportant à la période
+l'impôt sur le revenu et pour l'impôt sur la fortune des personnes physiques.
 
-fiscale 2010 pour l'impôt sur le revenu et la fortune.
+15 Pour le calcul des tranches 2017, l'indexation se rapportant à la période fiscale 2017 est de 1% pour
 
-9 Pour le calcul des tranches 2011, l'indexation se rapportant à la période
+l'impôt sur le revenu et de 2% pour l'impôt sur la fortune des personnes physiques.
 
-fiscale 2011 est de 1% pour l'impôt sur le revenu des personnes physiques. Il n'y a pas
-d'indexation pour l'impôt sur la fortune.
-10 Pour le calcul des tranches 2012, l'indexation se rapportant à la période
+16 Pour le calcul des tranches 2018, l'indexation se rapportant à la période fiscale 2018 est de 1% pour
 
-fiscale 2012 est de 2% pour l'impôt sur le revenu des personnes physiques. Il n'y a pas
-d'indexation pour l'impôt sur la fortune.
-11 Pour le calcul des tranches 2013, l'indexation se rapportant à la période
+l'impôt sur le revenu et de 1% pour l'impôt sur la fortune des personnes physiques.
 
-fiscale 2013 est de 2 % pour l'impôt sur le revenu des personnes physiques. Il n'y a pas
-d'indexation pour l'impôt sur la fortune.
-12 Pour le calcul des tranches 2014, l'indexation se rapportant à la période
+17 Pour le calcul des tranches 2019, l'indexation se rapportant à la période fiscale 2019 est de 1 % pour
 
-fiscale2014 est de 2% pour l'impôt sur le revenu des personnes physiques. Il n'y a pas
-d'indexation pour l'impôt sur la fortune.
-13 Pour le calcul des tranches 2015, l'indexation se rapportant à la période
-
-fiscale 2015 est de 2% pour l'impôt sur le revenu et pour l'impôt sur la fortune des
-personnes physiques.
-14 Pour le calcul des tranches 2016, l'indexation se rapportant à la période
-
-fiscale 2016 est de 1% pour l'impôt sur le revenu et pour l'impôt sur la fortune des
-personnes physiques.
-15 Pour le calcul des tranches 2017, l'indexation se rapportant à la période
-
-fiscale 2017 est de 1% pour l'impôt sur le revenu et de 2% pour l'impôt sur la fortune des
-personnes physiques.
-16 Pour le calcul des tranches 2018, l'indexation se rapportant à la période
-
-fiscale 2018 est de 1% pour l'impôt sur le revenu et de 1% pour l'impôt sur la fortune des
-personnes physiques.
+l'impôt sur le revenu et de 1 % pour l'impôt sur la fortune des personnes physiques.
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
-
-6
 
 Art. 11
 
@@ -404,85 +451,81 @@ Art. 12
 
 Art. 13
 1 La procédure de remise est gratuite.
-2 En cas de demandes manifestement infondées (art. 231, al. 4 LI [A] ), un émolument
+2 En cas de demandes manifestement infondées (art. 231, al. 4 LI [A] ), un émolument d'arrêté et
 
-d'arrêté et d'écritures de 50 à 1'000 francs peut être mis à la charge du requérant.
+d'écritures de 50 à 1'000 francs peut être mis à la charge du requérant.
+
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
 Art. 14
-1 La consignation des parties en cas d'aliénation d'un immeuble (art. 237, al. 1 LI [A] ) doit
+1 La consignation des parties en cas d'aliénation d'un immeuble (art. 237, al. 1 LI [A] ) doit être opérée :
 
-être opérée :
 a.
 
-par versement auprès d'un notaire vaudois qui détiendra la somme pour le
-compte du canton de Vaud sans frais; à première réquisition de l'autorité fiscale,
-la somme consignée lui sera versée;
+par versement auprès d'un notaire vaudois qui détiendra la somme pour le compte du canton de
+Vaud sans frais; à première réquisition de l'autorité fiscale, la somme consignée lui sera versée;
 
 b.
 
-soit par versement à l'Administration cantonale des impôts ou à un office
-d'impôt de district qui la portera au crédit du contribuable.
+soit par versement à l'Administration cantonale des impôts ou à un office d'impôt de district qui la
+portera au crédit du contribuable.
 
-2 L'obligation de consigner des parties peut également être remplie par la remise à
+2 L'obligation de consigner des parties peut également être remplie par la remise à l'autorité fiscale
 
-l'autorité fiscale d'une garantie irrévocable établie par un établissement soumis à la loi
-fédérale du 8 novembre 1934 sur les banques et les caisses d'épargne [E] , ayant son
-siège ou l'une de ses agences dans le canton.
-3 Lorsque l'impôt définitif et exécutoire relatif à la transaction immobilière est inférieur à
+d'une garantie irrévocable établie par un établissement soumis à la loi fédérale du 8 novembre 1934 sur
+les banques et les caisses d'épargne [E] , ayant son siège ou l'une de ses agences dans le canton.
+3 Lorsque l'impôt définitif et exécutoire relatif à la transaction immobilière est inférieur à la
 
-la consignation opérée, la différence est restituée à l'ayant droit; le cas échéant,
-l'autorité de perception avise le notaire.
+consignation opérée, la différence est restituée à l'ayant droit; le cas échéant, l'autorité de perception
+avise le notaire.
+
+1
+
+Modifié par le règlement du 22.03.2006 entré en vigueur le 01.01.2006
+
+6
+
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
 [E] Loi fédérale du 08.11.1934 sur les banques et les caisses d’épargne (RS 952.0)
 
 Art. 15
-1 L'octroi du privilège aux hypothèques légales au sens des articles 236 de la loi
+1 L'octroi du privilège aux hypothèques légales au sens des articles 236 de la loi du 4 juillet 2000 sur les
 
-du 4 juillet 2000 sur les impôts directs cantonaux (LI [A] ), 62 de la loi
-du 27 février 1963 concernant le droit de mutation sur les transferts immobiliers et
-l'impôt sur les successions et donations (LMSD [B] ) et 39 de la loi
-du 5 décembre 1956 sur les impôts communaux (LIC [C] ) est applicable aux
-contributions afférentes à des périodes fiscales postérieures au 31 décembre 2000.
-1 Modifié par le Règlement du 22.03.2006 entré en vigueur le 01.01.2006
-
-7
-
+impôts directs cantonaux (LI [A] ), 62 de la loi du 27 février 1963 concernant le droit de mutation sur les
+transferts immobiliers et l'impôt sur les successions et donations (LMSD [B] ) et 39 de la loi
+du 5 décembre 1956 sur les impôts communaux (LIC [C] ) est applicable aux contributions afférentes à
+des périodes fiscales postérieures au 31 décembre 2000.
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
-[B] Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers
+[B] Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur
 
-et l'impôt sur les successions et donations ( BLV 648.11)
+les successions et donations ( BLV 648.11)
 
 [C] Loi du 05.12.1956 sur les impôts communaux (BLV 650.11)
 
 Art. 16
-1 Lorsque l'Etat perçoit les impôts communaux, les impôts cantonaux et communaux
+1 Lorsque l'Etat perçoit les impôts communaux, les impôts cantonaux et communaux sont perçus
 
-sont perçus globalement par l'autorité compétente.
+globalement par l'autorité compétente.
 
-2 L'alinéa premier s'applique aux dispositions relatives aux garanties (art. 233 à 237 LI [A]
-
-).
+2 L'alinéa premier s'applique aux dispositions relatives aux garanties (art. 233 à 237 LI [A] ).
 
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
 Art. 17
-1 Les recours formés conformément à l'article 239 LI [A] sont adressés à l'autorité
+1 Les recours formés conformément à l'article 239 LI [A] sont adressés à l'autorité compétente qui a pris
 
-compétente qui a pris la décision attaquée.
+la décision attaquée.
 
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
 Art. 18
-1 Le règlement du 28 janvier 2004 concernant la perception des contributions est
-
-abrogé.
+1 Le règlement du 28 janvier 2004 concernant la perception des contributions est abrogé.
 
 Art. 19
-1 Le Département des finances est chargé de l'exécution du présent règlement qui entre
+1 Le Département des finances est chargé de l'exécution du présent règlement qui entre en vigueur le
 
-en vigueur le 1er janvier 2005.
+1er janvier 2005.
 
-8
+7
