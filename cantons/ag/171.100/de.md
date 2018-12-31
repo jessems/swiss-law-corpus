@@ -3,23 +3,23 @@ jurisdiction: "AG"
 number: "171.100"
 title: "Gesetz über die Einwohnergemeinden"
 lang: "de"
-version: "2014-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/171.100/versions/2447/show_as_json"
+version: "2019-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/171.100/versions/2659/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/816"
 format: "lexwork"
 ---
 
 171.100
 
-Gesetz<br>über die Einwohnergemeinden
+Gesetz<br>über die Einwohnergemeinden \*
 
-(Gemeindegesetz)
+(Gemeindegesetz, GG)
 
-Vom 19.12.1978 (Stand 01.01.2014)
+Vom 19.12.1978 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Aargau,
 
-gestützt auf Art. 49 der Staatsverfassung[^1],
+gestützt auf § 78 Abs. 1 der Kantonsverfassung, \*
 
 beschliesst:
 
@@ -39,11 +39,38 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden ordnen und verwalten, unter Aufsicht des Staates, ihre Angelegenheiten selbstständig.
 
-###### § 3 III. Aufgabenerfüllung
+###### § 3 III. Aufgabenerfüllung 1. Arten \*
 
-<sup>1</sup> Die Gemeinden können zur Erfüllung bestimmter Aufgaben unselbstständige öffentliche Anstalten (Gemeindeanstalten) mit eigener Rechnungsführung errichten.
+<sup>1</sup> Die Gemeinden können zur Erfüllung bestimmter Aufgaben selbstständige oder unselbstständige öffentlich-rechtliche Gemeindeanstalten errichten. \*
 
 <sup>2</sup> Die Gemeinden können die Erfüllung einzelner Aufgaben durch Vertrag Dritten übertragen.
+
+<sup>3</sup> In die Zusammenarbeit können auch Dritte eingebunden werden. \*
+
+###### § 3a \* 2. Selbstständige öffentlich-rechtliche Gemeindeanstalten a) Errichtung
+
+<sup>1</sup> Zur Errichtung einer selbstständigen öffentlich-rechtlichen Gemeindeanstalt bedarf es der Annahme der Anstaltsordnung durch die Gemeindeversammlung beziehungsweise den Einwohnerrat und der Genehmigung durch den Regierungsrat.
+
+<sup>2</sup> Änderungen der Anstaltsordnung sind durch die Gemeindeversammlung beziehungsweise den Einwohnerrat zu beschliessen und bedürfen der Genehmigung durch den Regierungsrat.
+
+###### § 3b \* b) Anstaltsordnung
+
+<sup>1</sup> Die Grundlagen der selbstständigen öffentlich-rechtlichen Gemeindeanstalt sind in einer Anstaltsordnung zu regeln. Diese enthält insbesondere Bestimmungen:
+
+- a) zu Namen und Sitz der Anstalt,
+- b) zu Art und Umfang der übertragenen Aufgabe,
+- c) zur Organisation mit mindestens einem Führungsorgan und einer Kontrollstelle,
+- d) zur Zuständigkeit für die Wahl der Organe,
+- e) zu den übertragenen Befugnissen,
+- f) zur Finanzierung,
+- g) zur Haftung für Verbindlichkeiten der Anstalt,
+- h) zur Aufsicht.
+
+<sup>2</sup> Als Kontrollstelle kann die Finanzkommission oder eine externe Revisionsstelle eingesetzt werden, die über die entsprechende eidgenössische Zulassung gemäss den Bestimmungen des Bundesgesetzes über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (Revisionsaufsichtsgesetz, RAG) vom 16. Dezember 2005[^1] verfügt.
+
+###### § 3c \* c) Weitere Regelungen
+
+<sup>1</sup> Im Übrigen gelten die Bestimmungen über die Gemeinden, soweit sie mit den Besonderheiten der selbstständigen öffentlich-rechtlichen Gemeindeanstalten vereinbar sind.
 
 ###### § 4 IV. Änderung von Gemeindegrenzen
 
@@ -69,9 +96,9 @@ beschliesst:
 
 <sup>1</sup> Bei Zusammenschluss von Einwohnergemeinden vereinigt der Grosse Rat zugleich die entsprechenden Ortsbürgergemeinden.
 
-<sup>2</sup> Ortsbürgergemeinden können sich mit den entsprechenden Einwohnergemeinden vereinigen, wenn beide Gemeinden dies beschliessen und der Grosse Rat die Genehmigung erteilt.
+<sup>2</sup> Ortsbürgergemeinden können sich mit den entsprechenden Einwohnergemeinden vereinigen, wenn beide Gemeinden dies beschliessen. \*
 
-<sup>3</sup> Der Grosse Rat beschliesst den Zusammenschluss von sich aus und nach Anhören der beteiligten Gemeinden, wenn eine Ortsbürgergemeinde ihre Aufgaben auf die Dauer nicht mehr zu finanzieren vermag.
+<sup>3</sup> … \*
 
 ###### § 8 c) Wirkungen
 
@@ -183,7 +210,7 @@ beschliesst:
 
 - a) die Einsetzung einer Geschäftsprüfungskommission und die Zahl ihrer Mitglieder;
 - b) \* …
-- c) die Organisation von Gemeindeanstalten;
+- c) \* …
 - d) Wahlkreise für von der Gemeinde zu treffende Wahlen;
 - e) \* die Erhöhung der Zahl der Unterschriften beim fakultativen Referendum;
 - f) \* die Zuständigkeit des Gemeinderates für die Zusicherung des Gemeindebürgerrechts an Ausländerinnen und Ausländer.
@@ -205,7 +232,7 @@ beschliesst:
 - c) die Beschlussfassung über Verpflichtungskredite und neue, jährlich wiederkehrende Ausgaben;
 - d) die Übernahme von Bürgschaften und sonstigen Gewährleistungen;
 - e) die Festlegung der Entschädigungen der Mitglieder des Gemeinderates;
-- f) die Beschlussfassung über die Errichtung von Gemeindeanstalten;
+- f) \* die Beschlussfassung über die Errichtung von Gemeindeanstalten jeglicher Art;
 - g) die Beschlussfassung über die Beteiligung an privaten oder gemischtwirtschaftlichen Unternehmungen;
 - h) die Genehmigung von Verträgen über die Übertragung von Aufgaben an Dritte und von Gemeindeverträgen, deren Folgen für die Gemeinden oder unmittelbar deren Einwohner von erheblicher finanzieller Bedeutung sind;
 - i) der Erlass von Reglementen, in denen Gebühren und Beiträge festgelegt werden, und von Vorschriften in Ausführung kantonaler Erlasse;
@@ -217,7 +244,7 @@ beschliesst:
 - p) die Beschlussfassung über die dem obligatorischen Referendum unterliegenden Gegenstände;
 - q) die ihr durch die Gesetzgebung und die Gemeindeordnung, gestützt auf § 18 Abs. 1 lit. d–f, übertragen werden.
 
-<sup>3</sup> Die Gemeindeversammlung übt die Aufsicht über die Gemeindebehörden und sämtliche Zweige der Gemeindeverwaltung, einschliesslich Gemeindeanstalten, aus.
+<sup>3</sup> Die Gemeindeversammlung übt die Aufsicht über die Gemeindebehörden und sämtliche Zweige der Gemeindeverwaltung, einschliesslich unselbstständiger öffentlich-rechtlicher Gemeindeanstalten, aus. \*
 
 ###### § 21 3. Wahlen
 
@@ -328,9 +355,9 @@ beschliesst:
 <sup>2</sup> Dem Gemeinderat obliegen insbesondere:
 
 - a) die Vorbereitung aller Geschäfte und die Antragstellung zuhanden der ihm übergeordneten Gemeindeorgane sowie der Vollzug der Beschlüsse derselben;
-- b) die unmittelbare Aufsicht über die Verwaltung und den Finanzhaushalt der Gemeinde, einschliesslich Gemeindeanstalten;
+- b) \* die unmittelbare Aufsicht über die Verwaltung und den Finanzhaushalt der Gemeinde, einschliesslich unselbstständiger öffentlich-rechtlicher Gemeindeanstalten;
 - c) die alljährliche Erstattung eines schriftlichen oder mündlichen Rechenschaftsberichtes über die Gemeindeverwaltung;
-- d) die Aufnahme von Darlehen, Anleihen und Krediten, die der Finanzierung bereits beschlossener Aufgaben oder der Rückzahlung schon bestehender Schulden dienen;
+- d) \* die Aufnahme von Darlehen, Anleihen und Krediten sowie die Anlage von Geldern;
 - e) die Vertretung der Gemeinde in allen Rechtsstreitigkeiten, mit Einschluss notwendiger Enteignungsverfahren;
 - f) \* die Sorge für die lokale Sicherheit gemäss Gesetz über die Gewährleistung der öffentlichen Sicherheit (Polizeigesetz, PolG) vom 6. Dezember 2005[^6] sowie der Erlass eines entsprechenden Reglementes;
 - g) die ihm durch Spezialerlasse übertragenen Aufgaben;
@@ -406,9 +433,16 @@ beschliesst:
 
 ###### § 47 V. Kommissionen 1. Finanzkommission
 
-<sup>1</sup> In jeder Gemeinde besteht eine Finanzkommission. Sie konstituiert sich selbst. Der Finanzkommission obliegen die Stellungnahme zum Budget, die Prüfung der Jahresrechnung und der Kreditabrechnungen sowie die Behandlung weiterer, von der Gemeindeordnung bezeichneter Geschäfte, sofern diese nicht die Wahl einer Geschäftsprüfungskommission vorsieht. \*
+<sup>1</sup> In jeder Gemeinde besteht eine Finanzkommission. Sie setzt sich aus mindestens drei Mitgliedern zusammen und konstituiert sich selbst. Der Finanzkommission obliegen die \*
+
+- a) \* Stellungnahme zum Budget zuhanden des Gemeinderats und des zuständigen Organs,
+- b) \* Prüfung der Jahresrechnung und der Kreditabrechnungen sowie die Erstattung eines schriftlichen Berichts zuhanden des Gemeinderats und des zuständigen Organs,
+- c) \* Prüfung der Grundsätze der Haushaltsführung gemäss § 85b und der Buchführung gemäss § 92a,
+- d) \* Behandlung weiterer, von der Gemeindeordnung bezeichneter Geschäfte, sofern diese nicht die Wahl einer Geschäftsprüfungskommission vorsieht.
 
 <sup>2</sup> … \*
+
+<sup>3</sup> Die Finanzkommission meldet schwere Mängel in der Rechnungsführung und Anzeichen allfällig strafbarer Verfehlungen unverzüglich dem Gemeinderat und dem zuständigen Departement. \*
 
 ###### § 48 2. Geschäftsprüfungskommission
 
@@ -733,7 +767,7 @@ beschliesst:
 
 <sup>2</sup> Die Verhandlungen der Abgeordnetenversammlung sind öffentlich. Die Sitzungen sind in den ortsüblichen Publikationsorganen unter Angabe der Verhandlungsgegenstände rechtzeitig anzukündigen und die gefassten Beschlüsse zu publizieren.
 
-<sup>3</sup> Voranschläge, Rechnungen und Rechenschaftsberichte sind in den Verbandsgemeinden öffentlich aufzulegen.
+<sup>3</sup> Budgets, Rechnungen und Rechenschaftsberichte sind beim Verband oder in den Verbandsgemeinden öffentlich zugänglich zu machen. \*
 
 ###### § 80 2. Vorstand
 
@@ -745,9 +779,9 @@ beschliesst:
 
 ###### § 81 3. Kontrollstelle
 
-<sup>1</sup> Die Wahl der Mitglieder der Kontrollstelle erfolgt auf gleiche Weise wie jene der Vorstandsmitglieder.
+<sup>1</sup> Als Kontrollstelle können Stimmberechtigte der Verbandsgemeinden oder eine externe Revisionsstelle gemäss § 3b Abs. 2 eingesetzt werden. \*
 
-<sup>2</sup> Die Kontrollstelle besteht aus Personen, die weder der Abgeordnetenversammlung noch dem Vorstand angehören. Die Amtsdauer entspricht jener der Gemeinderäte.
+<sup>2</sup> Bildet sich die Kontrollstelle aus Stimmberechtigten der Verbandsgemeinden, muss sie aus mindestens drei Mitgliedern bestehen, die weder der Abgeordnetenversammlung noch dem Vorstand angehören. Die Wahl dieser Mitglieder erfolgt auf die gleiche Weise wie jene der Vorstandsmitglieder. Die Amtsdauer entspricht jener der Gemeinderäte. \*
 
 <sup>3</sup> Die Kontrollstelle prüft die Rechnungen des Verbandes.
 
@@ -759,15 +793,27 @@ beschliesst:
 
 <sup>3</sup> Das Nähere, insbesondere die vermögensrechtlichen Folgen von Austritt und Auflösung und die dabei einzuhaltenden Fristen, regeln die Satzungen. Streitsachen hierüber entscheidet das Verwaltungsgericht.
 
-## 3.3. Interkantonale Gemeindeverbände und Gemeindeverträge
+## 3.2<sup>bis</sup> Die interkommunale selbstständige öffentlich-rechtliche Gemeindeanstalt \*
+
+###### § 82a \* Interkommunale selbstständige öffentlich-rechtliche Gemeindeanstalt
+
+<sup>1</sup> Die Gemeinden können zur gemeinsamen Erfüllung ihrer Aufgaben interkommunale selbstständige öffentlich-rechtliche Gemeindeanstalten errichten.
+
+<sup>2</sup> Sie regeln in der Anstaltsordnung zusätzlich die internen Haftungsquoten der Gemeinden.
+
+<sup>3</sup> Eine nachträgliche Beteiligung weiterer Gemeinden ist möglich. Sie ist dem Regierungsrat zur Kenntnis zu bringen.
+
+<sup>4</sup> Im Übrigen gelten die Bestimmungen der §§ 3a–3c auch für interkommunale selbstständige öffentlich-rechtliche Gemeindeanstalten.
+
+## 3.3. Interkantonale Zusammenarbeit \*
 
 ###### § 83 Mitwirkung des Regierungsrates
 
-<sup>1</sup> Bei Gemeindeverbänden und Gemeindeverträgen mit Schwerpunkt im Kanton ist auch die Beteiligung ausserkantonaler Gemeinden möglich.
+<sup>1</sup> Bei Gemeindeverbänden, interkommunalen selbstständigen öffentlich-rechtlichen Gemeindeanstalten und Gemeindeverträgen mit Schwerpunkt im Kanton ist auch die Beteiligung ausserkantonaler Gemeinden möglich. \*
 
-<sup>2</sup> Die Beteiligung von Gemeinden an ausserkantonalen Gemeindeverbänden bedarf der Zustimmung des Regierungsrates.
+<sup>2</sup> Die Beteiligung von Gemeinden an ausserkantonalen Gemeindeverbänden und ausserkantonalen selbstständigen öffentlich-rechtlichen Gemeindeanstalten bedarf der Zustimmung des Regierungsrates. \*
 
-<sup>3</sup> Soweit dies im interkantonalen Verhältnis erforderlich ist, regelt der Regierungsrat mit den andern beteiligten Kantonen die Stellung des interkantonalen Gemeindeverbandes.
+<sup>3</sup> Soweit dies im interkantonalen Verhältnis erforderlich ist, regelt der Regierungsrat mit den andern beteiligten Kantonen die Stellung des interkantonalen Gemeindeverbandes beziehungsweise der selbstständigen öffentlich-rechtlichen Gemeindeanstalt. \*
 
 ## 3.4. Förderung der Zusammenarbeit der Gemeinden \*
 
@@ -844,7 +890,7 @@ beschliesst:
 
 <sup>1</sup> Der Gemeinderat erstellt eine Aufgaben- und Finanzplanung für mindestens vier Jahre und aktualisiert diese jährlich.
 
-<sup>2</sup> Die Aufgaben- und Finanzplanung ist öffentlich zugänglich.
+<sup>2</sup> Die Aufgaben- und Finanzplanung ist öffentlich zugänglich. Der Gemeinderat hat im Rahmen der Berichterstattung zum Budget die wesentlichen Punkte der Aufgaben- und Finanzplanung darzulegen. \*
 
 ###### § 87 \* …
 
@@ -856,11 +902,13 @@ beschliesst:
 
 <sup>1</sup> Das Budget ist gemäss dem durch das zuständige Departement festgelegten Kontenrahmen mit der funktionalen und der volkswirtschaftlichen Gliederung aufzustellen.
 
+<sup>2</sup> Das Budget enthält zum Vergleich die Zahlen des vorangehenden Budgets und der letzten abgeschlossenen Rechnung einschliesslich Erfolgsausweis. Ihm sind die Kreditkontrolle sowie die Artengliederung beizufügen. Wesentliche Abweichungen sind zu begründen. \*
+
 ###### § 87c \* 3. Zuständigkeit
 
 <sup>1</sup> Das Budget ist dem zuständigen Organ zur Beratung und Beschlussfassung zu unterbreiten. In einer Gesamtabstimmung wird das Budget mit dem Steuerfuss genehmigt.
 
-<sup>2</sup> Das Budget enthält zum Vergleich die Zahlen des vorangehenden Budgets und der letzten abgeschlossenen Rechnung einschliesslich Erfolgsausweis. Ihm sind die Kreditkontrolle sowie die volkswirtschaftliche Gliederung beizufügen. Wesentliche Abweichungen sind zu begründen.
+<sup>2</sup> … \*
 
 <sup>3</sup> Im Falle der Nichtgenehmigung des Budgets bis zum 31. Dezember vor dem Budgetjahr ist der Gemeinderat ermächtigt, die für die Verwaltungstätigkeit unerlässlichen Ausgaben zu beschliessen.
 
@@ -928,13 +976,7 @@ beschliesst:
 
 <sup>2</sup> Weist die Bilanz einen Bilanzfehlbetrag aus, ist dieser jährlich um mindestens 30 % des Restbuchwerts abzutragen; die entsprechenden Beträge sind im Budget zu berücksichtigen.
 
-###### § 88h \* VI. Eigenkapital
-
-<sup>1</sup> Das Eigenkapital dient ausschliesslich zur Abdeckung von Fehldeckungen der Erfolgsrechnung in den folgenden Jahren und muss eine minimale Höhe aufweisen.
-
-<sup>2</sup> Der Regierungsrat legt die minimale Höhe des Eigenkapitals innerhalb einer Bandbreite von 12–50 % des Aufwands des vorangehenden Rechnungsjahres durch Verordnung fest. Er berücksichtigt dabei die allgemeinen Kapitalisierungsgrundsätze und die volkswirtschaftliche Lage.
-
-<sup>3</sup> Wenn eine Gemeinde mit der Aufgaben- und Finanzplanung den mittelfristigen Haushaltsausgleich sowie die Wiederherstellung der Mindestkapitalisierung nachweist, kann das zuständige Departement mit der Genehmigung des Budgets eine Unterschreitung des festgesetzten Prozentsatzes bewilligen.
+###### § 88h \* …
 
 ###### § 88i \* VII. Finanzkennzahlen
 
@@ -1039,7 +1081,7 @@ beschliesst:
 
 ###### § 91d \* IV. Bewertung und Abschreibung des Verwaltungsvermögens
 
-<sup>1</sup> Immobilien und Mobilien des Verwaltungsvermögens werden bei Erstzugang zum Anschaffungswert bilanziert. Darlehen und Beteiligungen werden zum Nominalwert bilanziert.
+<sup>1</sup> Immobilien und Mobilien des Verwaltungsvermögens sowie Darlehen und Beteiligungen werden bei Erstzugang zum Anschaffungswert bilanziert. \*
 
 <sup>2</sup> Anlagen des Verwaltungsvermögens, die durch Nutzung einem Wertverzehr unterliegen, werden ordentlich je Anlagekategorie nach der angenommenen Nutzungsdauer linear abgeschrieben.
 
@@ -1053,9 +1095,11 @@ beschliesst:
 
 ###### § 91f \* VI. Konsolidierung
 
-<sup>1</sup> Gemeindeverbände und privatrechtliche Organisationen, an denen die Gemeinde ganz oder teilweise beteiligt ist, sind nicht zu konsolidieren. Es ist ein Beteiligungs- und Gewährleistungsspiegel zu führen.
+<sup>1</sup> Gemeindeverbände, selbstständige öffentlich-rechtliche Gemeindeanstalten und privatrechtliche Organisationen, an denen die Gemeinde ganz oder teilweise beteiligt ist, sind grundsätzlich nicht zu konsolidieren. Es ist ein Beteiligungs- und Gewährleistungsspiegel zu führen. \*
 
-<sup>2</sup> Die Rechnung unselbständiger Gemeindeanstalten ist in der Gemeinderechnung als Spezialfinanzierung zu führen.
+<sup>1<sup>bis</sup></sup> Der Regierungsrat kann in Abweichung von Absatz 1 für Gemeindeverbände, selbstständige öffentlich-rechtliche Gemeindeanstalten und privatrechtliche Organisationen durch Verordnung eine Konsolidierungspflicht und -methode vorschreiben, soweit die beteiligten Gemeinden an diese Aufgaben auslagern, die mit öffentlichen Mitteln finanziert werden. \*
+
+<sup>2</sup> Die Rechnung unselbstständiger öffentlich-rechtlicher Gemeindeanstalten ist in der Gemeinderechnung als Spezialfinanzierung zu führen. \*
 
 ###### § 91g \* VII. Spezialfinanzierung
 
@@ -1082,7 +1126,7 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinde trifft die notwendigen Massnahmen, um das Vermögen zu schützen, die zweckmässige Verwendung der Mittel sicherzustellen, Fehler und Unregelmässigkeiten bei der Buchführung zu verhindern oder aufzudecken sowie die Ordnungsmässigkeit der Rechnungslegung und die verlässliche Berichterstattung zu gewährleisten.
 
-## 4.4. Statistik \*
+## 4.4. Statistik und Meldepflichten \*
 
 ###### § 93 \* …
 
@@ -1090,9 +1134,15 @@ beschliesst:
 
 <sup>1</sup> Das zuständige Departement erstellt jährlich eine Gemeindefinanzstatistik.
 
-###### § 93b \* Finanzinformationen
+###### § 93b \* Meldepflichten \*
 
-<sup>1</sup> Gemeinden und Gemeindeverbände übermitteln jährlich dem zuständigen Departement ihre Budget- und Rechnungsdaten gemäss dessen zeitlichen und inhaltlichen Vorgaben in elektronischer Form.
+<sup>1</sup> Dem zuständigen Departement sind gemäss dessen zeitlichen und inhaltlichen Vorgaben in elektronischer Form jährlich folgende Unterlagen zu übermitteln: \*
+
+- a) \* die Budget- und Rechnungsdaten sowie die Aufgaben- und Finanzplanung der Einwohnergemeinden,
+- b) \* die Rechnungsdaten der Ortsbürgergemeinden, der Gemeindeverbände und der selbstständigen öffentlich-rechtlichen Gemeindeanstalten,
+- c) \* die Berichte der Prüfungsorgane.
+
+<sup>2</sup> Der Regierungsrat bezeichnet durch Verordnung die weiteren Prüfberichte, die von der Gemeinde verlangt werden können. \*
 
 ###### § 94 \* …
 
@@ -1104,11 +1154,12 @@ beschliesst:
 
 <sup>2</sup> Er ist namentlich zuständig für
 
-- a) die Anlage von Geldern,
+- a) \* …
 - b) die Vermietung und Verpachtung von Gemeindeeigentum,
 - c) die Regelung der internen Kontrolle und der Unterschriftsberechtigung,
 - d) den Abschluss der für Behörden, Mitarbeitende und Gemeinde erforderlichen Versicherungen,
-- e) die Aufbewahrung und Archivierung des Budgets, der Rechnungen, Belege, Bücher und anderer Unterlagen des Haushalts.
+- e) \* die Aufbewahrung und Archivierung des Budgets, der Rechnungen, Belege, Bücher und anderer Unterlagen des Haushalts,
+- f) \* die periodische Durchführung unangemeldeter Revisionen bei jenen Personen, die Geld verwalten.
 
 <sup>3</sup> Der Gemeinderat und die Leiterin oder der Leiter Finanzen bestätigen gemeinsam mit dem Abschluss der Jahresrechnung gegenüber der Finanzkommission, dass
 
@@ -1144,7 +1195,7 @@ beschliesst:
 
 - a) vollzieht die staatliche Aufsicht über die kommunalen Haushalte,
 - b) stellt die Kontenpläne nach den Vorgaben des Kontenrahmens des Harmonisierten Rechnungsmodells 2[^10] auf,
-- c) prüft und genehmigt die Budgets und Rechnungen,
+- c) \* prüft die Budgets und Jahresrechnungen sowie die Aufgaben- und Finanzplanungen,
 - d) ordnet die erforderlichen Massnahmen an bei mangelhaften und nicht ordnungsgemässen Budgets und Rechnungen sowie in denjenigen Fällen, in denen aufgrund des Budgets und der Aufgaben- und Finanzplanung Anhaltspunkte dafür bestehen, dass die Einhaltung der Finanzierungsvorschriften in den Folgejahren nicht mehr gewährleistet ist,
 - e) führt in Zusammenarbeit mit den zuständigen Fachorganisationen die erforderlichen Aus- und Weiterbildungskurse durch,
 - f) berät die kommunalen Gemeinwesen in allen Angelegenheiten des Finanz- und Rechnungswesens,
@@ -1157,12 +1208,12 @@ beschliesst:
 <sup>1</sup> Der Regierungsrat erlässt die erforderlichen Vollzugsvorschriften durch Verordnung. Er regelt insbesondere:
 
 - a) den Inhalt der Aufgaben- und Finanzplanung,
-- b) die Einzelheiten zu den Elementen der Jahresrechnung gemäss § 88c Abs. 1 und des Kreditrechts[^11],
+- b) \* die Einzelheiten zu den Elementen der Jahresrechnung gemäss § 88c Abs. 1 und des Kreditrechts,
 - c) die Festlegung des Prinzips für die Abgrenzung der Steuern,
 - d) die Definition des Investitionsbegriffs und der Kennzahlen,
 - e) die Verbuchung der Nettoinvestitionen und Beiträge Dritter,
 - f) abgestuft nach Gemeindegrösse die Wesentlichkeitsgrenzen der Aktivierung für die Verbuchung von Investitionen und der Bildung von Rückstellungen,
-- g) Bewertungsmethoden, Abschreibungssätze und den Prozentsatz der Eigenkapitalisierung gemäss § 88h Abs. 2,
+- g) \* Bewertungsmethoden und Abschreibungssätze,
 - h) die zulässigen Geldanlagen der Gemeinden,
 - i) die Festlegung der Termine im Zusammenhang mit dem Rechnungsabschluss,
 - k) die Aufbewahrungspflichten,
@@ -1177,7 +1228,12 @@ beschliesst:
 
 ###### § 95a \* I. Grundsatz
 
-<sup>1</sup> Soweit die nachstehenden Bestimmungen keine Abweichungen enthalten, gelten die Vorschriften über den Finanzhaushalt auch für die Gemeindeverbände.
+<sup>1</sup> Soweit die nachstehenden Bestimmungen keine Abweichungen enthalten, gelten die Vorschriften über den Finanzhaushalt sinngemäss auch für Ortsbürgergemeinden, Gemeindeverbände und selbstständige öffentlich-rechtliche Gemeindeanstalten. \*
+
+<sup>2</sup> Auf Gesuch hin kann das zuständige Departement Ortsbürgergemeinden, Gemeindeverbänden oder selbstständigen öffentlich-rechtlichen Gemeindeanstalten gestatten, von diesen Vorschriften abzuweichen, wenn \*
+
+- a) ihre Rechnungsführung durch bundesrechtliche oder interkantonale Normen oder durch zwingende Bestimmungen einer Branchenorganisation geregelt wird oder
+- b) das Total des Aufwands der Erfolgsrechnung und der Ausgaben der Investitionsrechnung in einem Rechnungsjahr Fr. 100'000.– nicht übersteigt.
 
 ###### § 95b \* II. Gemeindeverbände 1. Mittelbeschaffung für Investitionen
 
@@ -1206,13 +1262,7 @@ beschliesst:
 
 <sup>3</sup> Für die Benützung von Anlagen und Einrichtungen kann der Verband für Nichtverbandsgemeinden besondere Bedingungen aufstellen.
 
-###### § 95e \* III. Unselbständige Gemeindeanstalten
-
-<sup>1</sup> Abgeltungen für Leistungen und Lieferungen zugunsten und zulasten der Gemeinde sind angemessen festzulegen und buchhalterisch auszuweisen.
-
-<sup>2</sup> Die Gemeindeanstalten erheben von Grundeigentümerinnen und Grundeigentümern sowie Benützerinnen und Benützern nach Vorteil und Verursacherprinzip abgestufte Abgaben. Die Abgaben sind in Reglementen festzulegen.
-
-<sup>3</sup> Gemeindebeschlüsse über Investitionsbeiträge an Gemeindeanstalten bedürfen der Genehmigung des zuständigen Departements.
+###### § 95e \* …
 
 ###### § 96 \* …
 
@@ -1260,9 +1310,9 @@ beschliesst:
 
 ###### § 105 I. Verwaltungsbeschwerde
 
-<sup>1</sup> Entscheide der Organe von Gemeinden und Gemeindeverbänden können innert 30 Tagen seit Eröffnung mit Verwaltungsbeschwerde angefochten werden. \*
+<sup>1</sup> Entscheide der Organe von Gemeinden, Gemeindeverbänden sowie selbstständigen öffentlich-rechtlichen Gemeindeanstalten und interkommunalen Gemeindeanstalten können innert 30 Tagen seit Eröffnung mit Verwaltungsbeschwerde angefochten werden. \*
 
-<sup>2</sup> Es gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^12], insbesondere betreffend Legitimation, Beschwerdeschrift und Beschwerdegründe.
+<sup>2</sup> Es gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^11], insbesondere betreffend Legitimation, Beschwerdeschrift und Beschwerdegründe.
 
 ###### § 106 II. Gemeindebeschwerde, 1. Grundsatz, Beschwerdegründe
 
@@ -1281,7 +1331,7 @@ beschliesst:
 
 <sup>3</sup> Die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege sind auf die Gemeindebeschwerde insoweit anwendbar, als dies mit deren besonderer Natur vereinbar ist.
 
-<sup>4</sup> Für Beschwerden gegen nach den Bestimmungen des Gesetzes über Wahlen und Abstimmungen[^13] durchzuführende Wahlen und Abstimmungen gelten die besonderen Vorschriften des genannten Gesetzes.
+<sup>4</sup> Für Beschwerden gegen nach den Bestimmungen des Gesetzes über Wahlen und Abstimmungen[^12] durchzuführende Wahlen und Abstimmungen gelten die besonderen Vorschriften des genannten Gesetzes.
 
 ###### § 108 \* …
 
@@ -1323,28 +1373,28 @@ beschliesst:
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse und Bestimmungen aufgehoben, insbesondere:
 
-- a) das Gesetz über die Organisation der Gemeinden und Gemeinderäte vom 26. November 1841[^14], unter Vorbehalt seiner teilweisen Weitergeltung für die Ortsbürgergemeinden nach Massgabe von Absatz 2;
-- b) das Gesetz über die ausserordentliche Gemeindeorganisation vom 15. Mai 1962[^15];
-- c) das Gesetz über die Verwendung der Gemeindegüter vom 30. November 1866[^16];
-- d) § 25 des Gesetzes über die Einrichtung der Bezirksämter vom 16. März 1854[^17];
-- e) § 10 Abs. 1 lit. b Ziff. 1–4 und Abs. 2, § 18 Abs. 2, § 35 (Fassung gemäss Abänderungsgesetz vom 25. Oktober 1966), § 36 Abs. 1 des Gesetzes über Wahlen und Abstimmungen vom 6. September 1937[^18];
-- f) § 2 des Gesetzes über die Anpassung der Gesetzgebung über Wahlen und Abstimmungen und über die ausserordentliche Gemeindeorganisation an das Frauenstimmrecht vom 23. März 1971[^19];
-- g) § 11 Abs. 3 und 4 des Gesetzes über das öffentliche Gesundheitswesen vom 28. November 1919[^20] sowie § 16 der Vollziehungsverordnung vom 26. Februar 1946 zu genanntem Gesetz[^21];
-- h) § 29 Abs. 2, § 70 Ziff. 1 lit. a und e, Ziff. 2–4 sowie § 71 des Gesetzes über die Armenfürsorge vom 12. März 1936[^22];
-- i) die Vollziehungsverordnung vom 10. September 1964 zum Gesetz über die ausserordentliche Gemeindeorganisation[^23];
-- k) die Vollziehungsverordnung vom 22. Dezember 1966 zu § 35 des Gesetzes über Wahlen und Abstimmungen[^24].
+- a) das Gesetz über die Organisation der Gemeinden und Gemeinderäte vom 26. November 1841[^13], unter Vorbehalt seiner teilweisen Weitergeltung für die Ortsbürgergemeinden nach Massgabe von Absatz 2;
+- b) das Gesetz über die ausserordentliche Gemeindeorganisation vom 15. Mai 1962[^14];
+- c) das Gesetz über die Verwendung der Gemeindegüter vom 30. November 1866[^15];
+- d) § 25 des Gesetzes über die Einrichtung der Bezirksämter vom 16. März 1854[^16];
+- e) § 10 Abs. 1 lit. b Ziff. 1–4 und Abs. 2, § 18 Abs. 2, § 35 (Fassung gemäss Abänderungsgesetz vom 25. Oktober 1966), § 36 Abs. 1 des Gesetzes über Wahlen und Abstimmungen vom 6. September 1937[^17];
+- f) § 2 des Gesetzes über die Anpassung der Gesetzgebung über Wahlen und Abstimmungen und über die ausserordentliche Gemeindeorganisation an das Frauenstimmrecht vom 23. März 1971[^18];
+- g) § 11 Abs. 3 und 4 des Gesetzes über das öffentliche Gesundheitswesen vom 28. November 1919[^19] sowie § 16 der Vollziehungsverordnung vom 26. Februar 1946 zu genanntem Gesetz[^20];
+- h) § 29 Abs. 2, § 70 Ziff. 1 lit. a und e, Ziff. 2–4 sowie § 71 des Gesetzes über die Armenfürsorge vom 12. März 1936[^21];
+- i) die Vollziehungsverordnung vom 10. September 1964 zum Gesetz über die ausserordentliche Gemeindeorganisation[^22];
+- k) die Vollziehungsverordnung vom 22. Dezember 1966 zu § 35 des Gesetzes über Wahlen und Abstimmungen[^23].
 
-<sup>2</sup> Wird ein mit diesem Gesetz der Volksabstimmung unterbreitetes Gesetz über die Ortsbürgergemeinden nicht angenommen, so gelten die §§ 22 und 26–36 des Gesetzes über die Organisation der Gemeinden und Gemeinderäte vom 26. November 1841 für die Ortsbürgergemeinden weiter, sinngemäss auch die Vorschriften des vorliegenden Gesetzes über die Gemeinderäte den Finanzhaushalt und die Aufsicht.[^25]
+<sup>2</sup> Wird ein mit diesem Gesetz der Volksabstimmung unterbreitetes Gesetz über die Ortsbürgergemeinden nicht angenommen, so gelten die §§ 22 und 26–36 des Gesetzes über die Organisation der Gemeinden und Gemeinderäte vom 26. November 1841 für die Ortsbürgergemeinden weiter, sinngemäss auch die Vorschriften des vorliegenden Gesetzes über die Gemeinderäte den Finanzhaushalt und die Aufsicht.[^24]
 
 ###### § 115 IV. Änderung bisherigen Rechts 1. Einführungsgesetz zum Zivilgesetzbuch
 
-<sup>1</sup> Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 27. März 1911[^26] wird wie folgt geändert:
+<sup>1</sup> Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 27. März 1911[^25] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
 ###### § 116 2. Bürgerrechtsgesetz
 
-<sup>1</sup> Das Gesetz über das Bürgerrecht vom 29. Oktober 1940[^27] wird wie folgt geändert:
+<sup>1</sup> Das Gesetz über das Bürgerrecht vom 29. Oktober 1940[^26] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -1354,7 +1404,7 @@ beschliesst:
 
 ###### § 117a \* 4. Finanzausgleichsgesetz
 
-<sup>1</sup> Das Finanzausgleichsgesetz vom 29. Juni 1983[^28] wird wie folgt geändert:
+<sup>1</sup> Das Finanzausgleichsgesetz vom 29. Juni 1983[^27] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -1394,7 +1444,7 @@ i.V. Salm
 
 *Angenommen in der Volksabstimmung vom 2. März 1980.*
 
-*Inkrafttreten: 1. Juli 1981*[^29]
+*Inkrafttreten: 1. Juli 1981*[^28]
 
 Bd. 10 S. 169
 
@@ -1590,13 +1640,78 @@ Bd. 10 S. 169
 | 12.03.2013 | 01.01.2014 | § 18 Abs. 2, lit. f) | eingefügt | 2013/7-04 |
 | 12.03.2013 | 01.01.2014 | § 20 Abs. 2, lit. k) | geändert | 2013/7-04 |
 | 12.03.2013 | 01.01.2014 | § 37 Abs. 2, lit. k) | geändert | 2013/7-04 |
+| 06.03.2018 | 01.01.2019 | Erlasstitel | geändert | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | Ingress | geändert | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 3 | Titel geändert | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 3 Abs. 1 | geändert | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 3 Abs. 3 | eingefügt | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 3a | eingefügt | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 3b | eingefügt | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 3c | eingefügt | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 7 Abs. 2 | geändert | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 7 Abs. 3 | aufgehoben | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 18 Abs. 2, lit. c) | aufgehoben | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 20 Abs. 2, lit. f) | geändert | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 20 Abs. 3 | geändert | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 37 Abs. 2, lit. b) | geändert | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 37 Abs. 2, lit. d) | geändert | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 47 Abs. 1 | geändert | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 47 Abs. 1, lit. a) | eingefügt | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 47 Abs. 1, lit. b) | eingefügt | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 47 Abs. 1, lit. c) | eingefügt | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 47 Abs. 1, lit. d) | eingefügt | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 47 Abs. 3 | eingefügt | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 79 Abs. 3 | geändert | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 81 Abs. 1 | geändert | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 81 Abs. 2 | geändert | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | Titel 3.2<sup>bis</sup> | eingefügt | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 82a | eingefügt | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | Titel 3.3. | geändert | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 83 Abs. 1 | geändert | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 83 Abs. 2 | geändert | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 83 Abs. 3 | geändert | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 86a Abs. 2 | geändert | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 87b Abs. 2 | eingefügt | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 87c Abs. 2 | aufgehoben | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 88h | aufgehoben | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 91d Abs. 1 | geändert | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 91f Abs. 1 | geändert | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 91f Abs. 1<sup>bis</sup> | eingefügt | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 91f Abs. 2 | geändert | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | Titel 4.4. | geändert | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 93b | Titel geändert | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 93b Abs. 1 | geändert | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 93b Abs. 1, lit. a) | eingefügt | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 93b Abs. 1, lit. b) | eingefügt | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 93b Abs. 1, lit. c) | eingefügt | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 93b Abs. 2 | eingefügt | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 94a Abs. 2, lit. a) | aufgehoben | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 94a Abs. 2, lit. e) | geändert | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 94a Abs. 2, lit. f) | eingefügt | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 94d Abs. 1, lit. c) | geändert | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 94e Abs. 1, lit. b) | geändert | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 94e Abs. 1, lit. g) | geändert | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 95a Abs. 1 | geändert | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 95a Abs. 2 | eingefügt | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 95e | aufgehoben | 2018/7-03 |
+| 06.03.2018 | 01.01.2019 | § 105 Abs. 1 | geändert | 2018/7-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.12.1978 | 01.07.1981 | Erstfassung | Bd. 10 S. 169 |
+| Erlasstitel | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
+| Ingress | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
 | § 1a | 02.07.2002 | 01.01.2003 | eingefügt | 2002 S. 384 |
+| § 3 | 06.03.2018 | 01.01.2019 | Titel geändert | 2018/7-03 |
+| § 3 Abs. 1 | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
+| § 3 Abs. 3 | 06.03.2018 | 01.01.2019 | eingefügt | 2018/7-03 |
+| § 3a | 06.03.2018 | 01.01.2019 | eingefügt | 2018/7-03 |
+| § 3b | 06.03.2018 | 01.01.2019 | eingefügt | 2018/7-03 |
+| § 3c | 06.03.2018 | 01.01.2019 | eingefügt | 2018/7-03 |
+| § 7 Abs. 2 | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
+| § 7 Abs. 3 | 06.03.2018 | 01.01.2019 | aufgehoben | 2018/7-03 |
 | § 8a | 20.05.2003 | 01.01.2004 | eingefügt | 2003 S. 300 |
 | § 8a Abs. 1 | 08.11.2011 | 01.01.2012 | geändert | 2012/3-01 |
 | § 8a Abs. 1, lit. a) | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-01 |
@@ -1610,12 +1725,15 @@ Bd. 10 S. 169
 | § 16a | 02.07.2002 | 01.01.2003 | eingefügt | 2002 S. 384 |
 | § 16a Abs. 1 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
 | § 18 Abs. 2, lit. b) | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-03 |
+| § 18 Abs. 2, lit. c) | 06.03.2018 | 01.01.2019 | aufgehoben | 2018/7-03 |
 | § 18 Abs. 2, lit. e) | 12.03.2013 | 01.01.2014 | geändert | 2013/7-04 |
 | § 18 Abs. 2, lit. f) | 12.03.2013 | 01.01.2014 | eingefügt | 2013/7-04 |
 | § 20 Abs. 2, lit. a) | 08.05.2012 | 01.01.2014 | geändert | 2013/7-01 |
 | § 20 Abs. 2, lit. b) | 08.05.2012 | 01.01.2014 | geändert | 2013/7-01 |
+| § 20 Abs. 2, lit. f) | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
 | § 20 Abs. 2, lit. k) | 22.12.1992 | 01.01.1994 | geändert | Bd. 14 S. 508 |
 | § 20 Abs. 2, lit. k) | 12.03.2013 | 01.01.2014 | geändert | 2013/7-04 |
+| § 20 Abs. 3 | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
 | § 21 Abs. 1, lit. e) | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-03 |
 | § 24 Abs. 1 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
 | § 24 Abs. 2 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
@@ -1625,6 +1743,8 @@ Bd. 10 S. 169
 | § 35 Abs. 1 | 16.03.2010 | 01.01.2012 | geändert | 2010/5-03 |
 | § 35 Abs. 3 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
 | § 36 Abs. 2 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
+| § 37 Abs. 2, lit. b) | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
+| § 37 Abs. 2, lit. d) | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
 | § 37 Abs. 2, lit. f) | 06.12.2005 | 01.01.2007 | geändert | 2006 S. 97 |
 | § 37 Abs. 2, lit. k) | 22.12.1992 | 01.01.1994 | geändert | Bd. 14 S. 508 |
 | § 37 Abs. 2, lit. k) | 12.03.2013 | 01.01.2014 | geändert | 2013/7-04 |
@@ -1652,7 +1772,13 @@ Bd. 10 S. 169
 | § 45 Abs. 4 | 21.09.2010 | 01.07.2011 | aufgehoben | 2011/3-08 |
 | § 45 Abs. 5 | 21.09.2010 | 01.07.2011 | aufgehoben | 2011/3-08 |
 | § 47 Abs. 1 | 08.05.2012 | 01.01.2014 | geändert | 2013/7-01 |
+| § 47 Abs. 1 | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
+| § 47 Abs. 1, lit. a) | 06.03.2018 | 01.01.2019 | eingefügt | 2018/7-03 |
+| § 47 Abs. 1, lit. b) | 06.03.2018 | 01.01.2019 | eingefügt | 2018/7-03 |
+| § 47 Abs. 1, lit. c) | 06.03.2018 | 01.01.2019 | eingefügt | 2018/7-03 |
+| § 47 Abs. 1, lit. d) | 06.03.2018 | 01.01.2019 | eingefügt | 2018/7-03 |
 | § 47 Abs. 2 | 29.11.1983 | 01.07.1984 | aufgehoben | Bd. 11 S. 216 |
+| § 47 Abs. 3 | 06.03.2018 | 01.01.2019 | eingefügt | 2018/7-03 |
 | § 49 | 16.05.2000 | 01.04.2001 | totalrevidiert | 2000 S. 245 |
 | § 50 | 16.05.2000 | 01.04.2001 | totalrevidiert | 2000 S. 245 |
 | § 57 Abs. 1, lit. c) | 18.12.2001 | 01.01.2003 | aufgehoben | 2002 S. 344 |
@@ -1672,6 +1798,15 @@ Bd. 10 S. 169
 | § 77a | 21.09.2010 | 01.07.2011 | eingefügt | 2011/3-06 |
 | § 77a Abs. 3, lit. a) | 08.05.2012 | 01.01.2014 | geändert | 2013/7-01 |
 | § 77b | 21.09.2010 | 01.07.2011 | eingefügt | 2011/3-06 |
+| § 79 Abs. 3 | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
+| § 81 Abs. 1 | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
+| § 81 Abs. 2 | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
+| Titel 3.2<sup>bis</sup> | 06.03.2018 | 01.01.2019 | eingefügt | 2018/7-03 |
+| § 82a | 06.03.2018 | 01.01.2019 | eingefügt | 2018/7-03 |
+| Titel 3.3. | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
+| § 83 Abs. 1 | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
+| § 83 Abs. 2 | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
+| § 83 Abs. 3 | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
 | Titel 3.4. | 02.07.2002 | 01.01.2003 | eingefügt | 2002 S. 400 |
 | § 83a | 02.07.2002 | 01.01.2003 | eingefügt | 2002 S. 400 |
 | Titel 4.1. | 08.05.2012 | 01.01.2014 | geändert | 2013/7-01 |
@@ -1687,10 +1822,13 @@ Bd. 10 S. 169
 | § 85b | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
 | § 86 | 08.05.2012 | 01.01.2014 | aufgehoben | 2013/7-01 |
 | § 86a | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
+| § 86a Abs. 2 | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
 | § 87 | 08.05.2012 | 01.01.2014 | aufgehoben | 2013/7-01 |
 | § 87a | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
 | § 87b | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
+| § 87b Abs. 2 | 06.03.2018 | 01.01.2019 | eingefügt | 2018/7-03 |
 | § 87c | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
+| § 87c Abs. 2 | 06.03.2018 | 01.01.2019 | aufgehoben | 2018/7-03 |
 | § 87d | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
 | § 88 | 08.05.2012 | 01.01.2014 | aufgehoben | 2013/7-01 |
 | § 88a | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
@@ -1701,6 +1839,7 @@ Bd. 10 S. 169
 | § 88f | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
 | § 88g | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
 | § 88h | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
+| § 88h | 06.03.2018 | 01.01.2019 | aufgehoben | 2018/7-03 |
 | § 88i | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
 | Titel 4.3. | 08.05.2012 | 01.01.2014 | aufgehoben | 2013/7-01 |
 | § 89 | 16.05.2000 | 01.04.2001 | totalrevidiert | 2000 S. 245 |
@@ -1724,32 +1863,52 @@ Bd. 10 S. 169
 | § 91b | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
 | § 91c | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
 | § 91d | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
+| § 91d Abs. 1 | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
 | § 91e | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
 | § 91f | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
+| § 91f Abs. 1 | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
+| § 91f Abs. 1<sup>bis</sup> | 06.03.2018 | 01.01.2019 | eingefügt | 2018/7-03 |
+| § 91f Abs. 2 | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
 | § 91g | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
 | § 92 | 08.05.2012 | 01.01.2014 | aufgehoben | 2013/7-01 |
 | Titel 4.3<sup>quater</sup>. | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
 | § 92a | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
 | § 92b | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
 | Titel 4.4. | 08.05.2012 | 01.01.2014 | geändert | 2013/7-01 |
+| Titel 4.4. | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
 | § 93 | 08.05.2012 | 01.01.2014 | aufgehoben | 2013/7-01 |
 | § 93a | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
 | § 93b | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
+| § 93b | 06.03.2018 | 01.01.2019 | Titel geändert | 2018/7-03 |
+| § 93b Abs. 1 | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
+| § 93b Abs. 1, lit. a) | 06.03.2018 | 01.01.2019 | eingefügt | 2018/7-03 |
+| § 93b Abs. 1, lit. b) | 06.03.2018 | 01.01.2019 | eingefügt | 2018/7-03 |
+| § 93b Abs. 1, lit. c) | 06.03.2018 | 01.01.2019 | eingefügt | 2018/7-03 |
+| § 93b Abs. 2 | 06.03.2018 | 01.01.2019 | eingefügt | 2018/7-03 |
 | § 94 | 08.05.2012 | 01.01.2014 | aufgehoben | 2013/7-01 |
 | Titel 4.4<sup>bis</sup>. | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
 | § 94a | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
+| § 94a Abs. 2, lit. a) | 06.03.2018 | 01.01.2019 | aufgehoben | 2018/7-03 |
+| § 94a Abs. 2, lit. e) | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
+| § 94a Abs. 2, lit. f) | 06.03.2018 | 01.01.2019 | eingefügt | 2018/7-03 |
 | § 94b | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
 | § 94c | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
 | § 94d | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
+| § 94d Abs. 1, lit. c) | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
 | § 94e | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
+| § 94e Abs. 1, lit. b) | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
+| § 94e Abs. 1, lit. g) | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
 | Titel 4.5. | 08.05.2012 | 01.01.2014 | aufgehoben | 2013/7-01 |
 | § 95 | 08.05.2012 | 01.01.2014 | aufgehoben | 2013/7-01 |
 | Titel 4.5<sup>bis</sup>. | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
 | § 95a | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
+| § 95a Abs. 1 | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
+| § 95a Abs. 2 | 06.03.2018 | 01.01.2019 | eingefügt | 2018/7-03 |
 | § 95b | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
 | § 95c | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
 | § 95d | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
 | § 95e | 08.05.2012 | 01.01.2014 | eingefügt | 2013/7-01 |
+| § 95e | 06.03.2018 | 01.01.2019 | aufgehoben | 2018/7-03 |
 | § 96 | 08.05.2012 | 01.01.2014 | aufgehoben | 2013/7-01 |
 | § 96 Abs. 1 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-07 |
 | § 96 Abs. 2 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-07 |
@@ -1766,6 +1925,7 @@ Bd. 10 S. 169
 | § 104 Abs. 3 | 02.07.2002 | 01.01.2003 | geändert | 2002 S. 384 |
 | § 105 Abs. 1 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 359 |
 | § 105 Abs. 1 | 21.09.2010 | 01.01.2013 | geändert | 2011/3-05 |
+| § 105 Abs. 1 | 06.03.2018 | 01.01.2019 | geändert | 2018/7-03 |
 | § 106 Abs. 1 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 359 |
 | § 107 Abs. 2 | 21.09.2010 | 01.01.2013 | geändert | 2011/3-05 |
 | § 108 | 20.05.2003 | 01.01.2004 | aufgehoben | 2003 S. 301 |
@@ -1784,7 +1944,7 @@ Bd. 10 S. 169
 | § 120 | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-02 |
 | § 120 Abs. 2 | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-03 |
 
-[^1]: AGS Bd. 1 S. 1; der genannten Bestimmung entsprechen heute die §§ 104 ff. der Verfassung des Kantons Aargau vom 25. Juni 1980, in Kraft seit 1. Januar 1982 (SAR 110.000).
+[^1]: SR 221.302
 [^2]: SAR 615.100
 [^3]: SAR 401.100
 [^4]: Heute: Gesetz über die politischen Rechte vom (GPR) 10. März 1992 (SAR 131.100)
@@ -1794,22 +1954,21 @@ Bd. 10 S. 169
 [^8]: Heute: Departement Volkswirtschaft und Inneres
 [^9]: Heute: Departement Volkswirtschaft und Inneres
 [^10]: Konferenz der Kantonalen Finanzdirektoren; Handbuch Harmonisiertes Rechnungsmodell für die Kantone und Gemeinden HRM2
-[^11]: Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
-[^12]: SAR 271.200
-[^13]: Heute: Gesetz über die politischen Rechte (GPR) vom 10. März 1992 (SAR 131.100)
-[^14]: AGS Bd. 1 S. 57
-[^15]: AGS Bd. 5 S. 359
-[^16]: AGS Bd. 1 S. 232
-[^17]: AGS Bd. 1 S. 126; aufgehoben (AGS Bd. 11 S. 575)
-[^18]: AGS Bd. 2 S. 613; Bd. 6 S. 473; aufgehoben (AGS Bd. 14 S. 189)
-[^19]: AGS Bd. 7 S. 683; aufgehoben (AGS Bd. 14 S. 189)
-[^20]: AGS Bd. 2 S. 206; aufgehoben (AGS Bd. 12 S. 576)
-[^21]: AGS Bd. 3 S. 437; aufgehoben (AGS Bd. 12 S. 576)
-[^22]: AGS Bd. 2 S. 560; aufgehoben (AGS Bd. 11 S. 26)
-[^23]: AGS Bd. 6 S. 139
-[^24]: AGS Bd. 6 S. 475
-[^25]: Dahingefallen; siehe § 17 Abs. 1 des Gesetzes über die Ortsbürgergemeinden vom 19. Dezember 1978 (SAR 171.200).
-[^26]: SAR 210.100
-[^27]: AGS Bd. 3 S. 40; aufgehoben (AGS Bd. 14 S. 508 und 515).
-[^28]: AGS Bd. 11 S. 81; Bd. 14 S. 712; 1999 S. 335; 2000 S. 295 (SAR 615.100)
-[^29]: RRB vom 11. August 1980 (AGS Bd. 10 S. 216).
+[^11]: SAR 271.200
+[^12]: Heute: Gesetz über die politischen Rechte (GPR) vom 10. März 1992 (SAR 131.100)
+[^13]: AGS Bd. 1 S. 57
+[^14]: AGS Bd. 5 S. 359
+[^15]: AGS Bd. 1 S. 232
+[^16]: AGS Bd. 1 S. 126; aufgehoben (AGS Bd. 11 S. 575)
+[^17]: AGS Bd. 2 S. 613; Bd. 6 S. 473; aufgehoben (AGS Bd. 14 S. 189)
+[^18]: AGS Bd. 7 S. 683; aufgehoben (AGS Bd. 14 S. 189)
+[^19]: AGS Bd. 2 S. 206; aufgehoben (AGS Bd. 12 S. 576)
+[^20]: AGS Bd. 3 S. 437; aufgehoben (AGS Bd. 12 S. 576)
+[^21]: AGS Bd. 2 S. 560; aufgehoben (AGS Bd. 11 S. 26)
+[^22]: AGS Bd. 6 S. 139
+[^23]: AGS Bd. 6 S. 475
+[^24]: Dahingefallen; siehe § 17 Abs. 1 des Gesetzes über die Ortsbürgergemeinden vom 19. Dezember 1978 (SAR 171.200).
+[^25]: SAR 210.100
+[^26]: AGS Bd. 3 S. 40; aufgehoben (AGS Bd. 14 S. 508 und 515).
+[^27]: AGS Bd. 11 S. 81; Bd. 14 S. 712; 1999 S. 335; 2000 S. 295 (SAR 615.100)
+[^28]: RRB vom 11. August 1980 (AGS Bd. 10 S. 216).
