@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.1222"
 title: "VERORDNUNG über Beiträge des Kantons an die Volksschulen"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/88005/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/88009/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17833"
 format: "pdf"
 ---
@@ -12,12 +12,12 @@ format: "pdf"
 10.1222
 VERORDNUNG
 über Beiträge des Kantons an die Volksschulen
-(Schulische Beitragsverordnung, VBV)
-(vom 24. September 2007 1 ; Stand am 1. August 2012)
+(Schulische Beitragsverordnung; VBV)
+(vom 24. September 20071; Stand am 1. Januar 2019)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 67 des Schulgesetzes vom 2. März 1997 2 und auf Artikel
-90 Absatz 2 der Kantonsverfassung 3 ,
+gestützt auf Artikel 67 des Schulgesetzes vom 2. März 19972 und auf
+Artikel 90 Absatz 2 der Kantonsverfassung3,
 beschliesst:
 1. Kapitel:
 
@@ -27,7 +27,8 @@ Artikel 1
 
 Gegenstand
 
-Diese Verordnung regelt die Beitragsleistung des Kantons an die Gemeinden im Bereich der Volksschule.
+Diese Verordnung regelt die Beitragsleistung des Kantons an die
+Gemeinden im Bereich der Volksschule.
 Artikel 2
 
 Beitragsvoraussetzungen
@@ -36,21 +37,23 @@ Beitragsvoraussetzungen
 
 die Bestimmungen der Schulgesetzgebung, namentlich die Bestimmungen
 dieser Verordnung, einhält.
-2 Die zuständige Direktion 4 kann mit der Beitragsverfügung Bedingungen
-und Auflagen verbinden.
-3 Vom Kanton geleistete Beiträge können ganz oder teilweise zurückgefordert werden, wenn sich nachträglich zeigt, dass die Bestimmungen der
-Schulgesetzgebung oder die Bedingungen und Auflagen der Beitragsverfügung von der Gemeinde nicht eingehalten worden sind.
+2 Die zuständige Direktion4 kann mit der Beitragsverfügung Bedingungen
 
-___________
-1
+und Auflagen verbinden.
+
+3 Vom Kanton geleistete Beiträge können ganz oder teilweise zurückgefor-
+
+dert werden, wenn sich nachträglich zeigt, dass die Bestimmungen der
+Schulgesetzgebung oder die Bedingungen und Auflagen der Beitragsverfügung von der Gemeinde nicht eingehalten worden sind.
 
 AB vom 5. Oktober 2007
 RB 10.1111
-3
 RB 1.1101
 4
 Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+1
 2
+3
 
 1
 
@@ -67,20 +70,26 @@ Artikel 3
 
 Höhe
 
-1 Der Kanton leistet den Gemeinden folgende Pauschalbeiträge pro Schüle-
+1 Der Kanton leistet den Gemeinden folgende Pauschalbeiträge pro Schü-
 
-rin und Schüler:
+lerin und Schüler:
 a) Kindergartenstufe 2 700 Franken;
 b) Primarstufe 3 600 Franken;
 c) Oberstufe 4 800 Franken.
-2 Besucht eine Schülerin oder ein Schüler im Rahmen einer Kreisschullösung nach Artikel 3 der Schulverordnung 5 den Unterricht ausserhalb der
+
+2 Besucht eine Schülerin oder ein Schüler im Rahmen einer Kreisschullö-
+
+sung nach Artikel 3 der Schulverordnung5 den Unterricht ausserhalb der
 Gemeinde, in der sie oder er schulpflichtig ist, wird ein zusätzlicher Beitrag
 von 600 Franken pro Schülerin und Schüler geleistet. Der Beitrag wird zu
 zwei Dritteln der abgebenden Gemeinde und zu einem Drittel der aufnehmenden Gemeinde ausgerichtet. Findet der Schulbesuch ausserhalb des
 Kantons statt, wird der abgebenden Gemeinde der volle Beitrag ausgerichtet.
 3 Massgebend für die Berechnungen nach Absatz 1 und 2 ist die Zahl der
+
 Schülerinnen und Schüler nach der Schulstatistik des Vorjahrs.
+
 4 Der Regierungsrat erstellt jährlich einen Index für die Kostenentwicklung
+
 an den Volksschulen. Gestützt darauf passt er die Ansätze nach Absatz 1
 und 2 an.
 Artikel 4
@@ -91,28 +100,25 @@ Beitragsberechtigte Schülerinnen und Schüler
 
 Absatz 1 des Schulgesetzes die Schulpflicht zu erfüllen ist. Dies gilt auch für
 jene Schülerinnen und Schüler, die noch nicht oder nicht mehr schulpflichtig
-sind. 6
+sind.6
 2 Keine Beiträge werden ausgerichtet:
+
 a) für Schülerinnen und Schüler, die die ersten drei Klassen der Kantonalen
 Mittelschule Uri besuchen;
 b) für Schülerinnen und Schüler, die eine ausserkantonale Mittel- oder
 Volksschule besuchen, bei der der Kanton die entsprechenden Kosten
 aufgrund von Schulgeldabkommen übernimmt und sich die entsprechende Gemeinde nicht an den Kosten nach Artikel 10 Absatz 1 der
-Verordnung über das sonderpädagogische Angebot im Kanton Uri 7 zu
-beteiligen hat.
-___________
-5
-
 10.1115
-Fassung gemäss LRB vom 4. April 2012, in Kraft gesetzt auf den 1. August 2012
-(AB vom 19. Oktober 2007).
-7
-10.1611
+Fassung gemäss LRB vom 4. April 2012, in Kraft gesetzt auf den 1. August 2012 (AB
+vom 19. Oktober 2007).
+5
 6
 
 2
 
 10.1222
+Verordnung über das sonderpädagogische Angebot im Kanton Uri 7 zu
+beteiligen hat.
 Artikel 5
 
 Auszahlung
@@ -128,45 +134,51 @@ Formen der Weiterbildung
 
 Formen der beitragsberechtigten Weiterbildung sind:
 a) die berufliche Weiterbildung (Kurse zum Erhalt und zur Weiterentwicklung der beruflichen Kompetenzen innerhalb der ausgeübten Funktion);
-b) schulinterne Weiterbildung (von der Schule selbst initiierte Weiterbildung,
-in der Regel im Zusammenhang mit einem lokalen Schulentwicklungsprojekt);
+b) schulinterne Weiterbildung (von der Schule selbst initiierte Weiterbildung, in der Regel im Zusammenhang mit einem lokalen Schulentwicklungsprojekt);
 c) Nachqualifikationen (Weiterbildungen zum Erwerb einer zusätzlichen
 Qualifikation innerhalb der ausgeübten Funktion; Nachqualifikationen
 sind nicht lohnwirksam);
 d) Zusatzausbildungen (Weiterbildungen mit Befähigung und Berechtigung
 zur Ausübung einer zusätzlichen Funktion innerhalb der Schule. Zusatzausbildungen sind in der Regel lohn- oder entlastungswirksam);
 e) Intensivfortbildung (besoldete Vollzeitweiterbildung von höchstens zwölf
-Wochen Dauer als gründliche Auseinandersetzung mit beruflichen Fragen und vertiefte Weiterentwicklung beruflicher Kompetenzen).
+Wochen Dauer als gründliche Auseinandersetzung mit beruflichen
+Fragen und vertiefte Weiterentwicklung beruflicher Kompetenzen).
 Artikel 7
 
 Beitragsberechtigte Kosten
 
-1 Zu den beitragsberechtigten Kosten zählen: Kurs- und Schulgelder, Ent-
+1 Zu den beitragsberechtigten Kosten zählen: Kurs- und Schulgelder,
 
-schädigung der Kursleitung und die Kosten für eine Stellvertretung.
-2 Der Erziehungsrat bestimmt, welche Angebote als beitragsberechtigt gel-
+Entschädigung der Kursleitung und die Kosten für eine Stellvertretung.
+2 Der Erziehungsrat bestimmt, welche Angebote als beitragsberechtigt
 
-ten.
+gelten.
+
 Artikel 8
 
 Höhe der Beiträge
 
-1 Der Kanton trägt im Rahmen des vom Landrat bewilligten Kredits die bei-
+1 Der Kanton trägt im Rahmen des vom Landrat bewilligten Kredits die
 
-tragsberechtigten Kosten, die mit der Weiterbildung anfallen.
-2 Der Regierungsrat kann die Lehrpersonen zu einer Kostenbeteiligung ver-
+beitragsberechtigten Kosten, die mit der Weiterbildung anfallen.
 
-pflichten. Er regelt den Umfang des beitragsberechtigten bezahlten Urlaubs.
+7
+
+10.1611
+
+3
+
+10.1222
+2 Der Regierungsrat kann die Lehrpersonen zu einer Kostenbeteiligung
+
+verpflichten. Er regelt den Umfang des beitragsberechtigten bezahlten
+Urlaubs.
 Artikel 9
 
 Zuteilung an die Gemeinden
 
 Der Erziehungsrat bestimmt, wie die verfügbaren finanziellen Mittel auf die
 einzelnen Gemeinden verteilt werden. Er kann Pauschalen einführen.
-
-3
-
-10.1222
 3. Abschnitt:
 
 Beiträge an die Schulversuche
@@ -180,20 +192,19 @@ Artikel 11
 
 Beitragsvoraussetzungen
 
-Beiträge an Schulversuche werden gewährt, wenn der entsprechende Versuch vom Erziehungsrat bewilligt wurde.
+Beiträge an Schulversuche werden gewährt, wenn der entsprechende
+Versuch vom Erziehungsrat bewilligt wurde.
 Artikel 12
 
 Beitragsleistung
 
-1 Der Kanton leistet den Gemeinden je nach Grad des allgemeinen Interes-
+1 Der Kanton leistet den Gemeinden je nach Grad des allgemeinen Inter-
 
-ses am Versuch einen Beitrag von bis zu 100 Prozent an die Kosten der
+esses am Versuch einen Beitrag von bis zu 100 Prozent an die Kosten der
 Schulversuche.
 2 Der Erziehungsrat legt den Interessegrad im Einzelfall fest.
-4. Abschnitt:
 
-Beiträge an die Beratung der Lehrpersonen
-
+4 Beiträge an die Beratung der Lehrpersonen
 Artikel 13
 
 Erstberatung
@@ -203,8 +214,11 @@ Artikel 14
 
 Beitragsleistung
 
-Der Kanton trägt die Kosten der Erstberatung, sofern diese durch den
-schulpsychologischen Dienst des Kantons Uri durchgeführt wird.
+Der Kanton trägt die Kosten der Erstberatung, sofern diese durch den schulpsychologischen Dienst des Kantons Uri durchgeführt wird.
+
+4
+
+10.1222
 5. Abschnitt:
 
 Beiträge an gemeindeübergreifende Aktivitäten
@@ -222,46 +236,74 @@ Beitragsleistung
 1 Der Kanton trägt im Rahmen des Voranschlags die Kosten von gemeinde-
 
 übergreifenden Aktivitäten.
+
 2 Der Regierungsrat regelt, für welche Bereiche Beiträge geleistet werden.
 
-4
+6. Abschnitt:8
 
-10.1222
-3. Kapitel:
+Beiträge an den Unterricht in Deutsch als
+Zweitsprache
 
-SCHLUSSBESTIMMUNGEN
+Artikel 16a
 
+Höhe
+
+1 Der Kanton leistet den Gemeinden einen Pauschalbeitrag pro Schülerin
+
+und Schüler aus dem Asyl- und Flüchtlingswesen mit Unterricht in Deutsch
+als Zweitsprache (DaZ).
+2 Die Pauschale wird anhand der effektiven Kosten des DaZ-Unterrichts für
+
+Kinder aus dem Asyl- und Flüchtlingswesen jährlich berechnet.
+Artikel 16b
+
+Beitragsberechtigte Schülerinnen und Schüler
+
+Beitragsberechtigt sind Kinder von Asylsuchenden (Ausweis N), vorläufig
+Aufgenommenen (Ausweis F) sowie anerkannten Flüchtlingen (Ausweis B),
+die die Volksschule besuchen und Unterricht in Deutsch als Zweitsprache
+erhalten.
+3 SCHLUSSBESTIMMUNGEN
 Artikel 17
 
 Vollzug
 
 Der Regierungsrat und, soweit diese Verordnung es bestimmt, der Erziehungsrat vollziehen diese Verordnung.
+
+Eingefügt durch LRB vom 5. September 2018, in Kraft gesetzt auf den 1. Januar 2019
+(AB vom 14. September 2018).
+8
+
+5
+
+10.1222
 Artikel 18
 
 Aufhebung bisherigen Rechts
 
 Folgende Rechtserlasse werden aufgehoben:
 1. Verordnung vom 31. März 2004 über allgemeine Beiträge des Kantons
-an die Volksschulen (Schulische Beitragsverordnung, VBV) 8 ,
-2. Verordnung vom 23. Februar 1983 über die Beitragsleistung des Kantons an Schulanlagen.
+an die Volksschulen (Schulische Beitragsverordnung, VBV) 9,
+2. Verordnung vom 23. Februar 1983 über die Beitragsleistung des
+Kantons an Schulanlagen.
 Artikel 19
 
 Inkrafttreten
 
 1 Diese Verordnung untersteht dem fakultativen Referendum.
-2 Der Regierungsrat bestimmt, wann sie in Kraft tritt 9 . Er kann sie schrittwei-
+2 Der Regierungsrat bestimmt, wann sie in Kraft tritt10. Er kann sie schritt-
 
-se in Kraft setzen.
+weise in Kraft setzen.
 
 Im Namen des Landrats
-Der Präsident: Leo Arnold
+Der Präsident:Leo Arnold
 Der Kanzleidirektor: Dr. Peter Huber
 
-___________
-8
 9
 
 RB 10.1222
 Vom Regierungsrat in Kraft gesetzt auf den 1. Januar 2008 (AB vom 25. Januar 2008).
 
-5
+10
+
+6
