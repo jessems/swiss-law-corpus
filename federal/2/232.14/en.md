@@ -4,8 +4,8 @@ sr: "232.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/1955/871_893_899"
 title: "Bundesgesetz vom 25. Juni 1954 über die Erfindungspatente (Patentgesetz, PatG)"
 lang: "en"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/871_893_899/20170101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1955-871_893_899-20170101-en-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/871_893_899/20190101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1955-871_893_899-20190101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ provided for information purposes only and has no legal force.
 Federal Act
 on Patents for Inventions
 (Patents Act, PatA)1
-of 25 June 1954 (Status as of 1 January 2017)
+of 25 June 1954 (Status as of 1 January 2019)
 
 The Federal Assembly of the Swiss Confederation,
-on the basis of Article 122 of the Federal Constitution2 3
+on the basis of Article 122 of the Federal Constitution2,3
 and having considered the Dispatch of the Federal Council dated 25 April 19504
 and a Supplementary Dispatch dated 28 December 19515,
 decrees:
@@ -43,27 +43,27 @@ para. 2) is not patentable as an invention.7
 
 AS 1955 871
 1
-Amended by No I of the Federal Act of 3 Feb. 1995, in force since 1 Sept. 1995
+Amended by No I of the FA of 3 Feb. 1995, in force since 1 Sept. 1995
 (AS 1995 2879; BBl 1993 III 706).
 2
 SR 101
 3
-Amended by Annex No 6 of the Federal Act of 21 June 2013, in force since 1 Jan. 2017
+Amended by Annex No 6 of the FA of 21 June 2013, in force since 1 Jan. 2017
 (AS 2015 3631; BBl 2009 8533).
 4
 BBl 1950 I 977
 5
 BBl 1952 I 1
 6
-Amended by Art. 2 of the Federal Decree of 16 Dec. 2005 on the approval of the Act
-revising the European Patent Convention and on the amendment of the Patents Act, in
-force since 13 Dec. 2007 (AS 2007 6479; BBl 2005 3773).
+Amended by Art. 2 of the FD of 16 Dec. 2005 on the approval of the Act revising the
+European Patent Convention and on the amendment of the Patents Act, in force since 13
+Dec. 2007 (AS 2007 6479; BBl 2005 3773).
 7
-Amended by Art. 2 of the Federal Decree of 16 Dec. 2005 on the approval of the Act
-revising the European Patent Convention and on the amendment of the Patents Act, in
-force since 13 Dec. 2007 (AS 2007 6479; BBl 2005 3773).
+Amended by Art. 2 of the FD of 16 Dec. 2005 on the approval of the Act revising the
+European Patent Convention and on the amendment of the Patents Act, in force since 13
+Dec. 2007 (AS 2007 6479; BBl 2005 3773).
 8
-Amended by No I of the Federal Act of 17 Feb. 1976, in force since 1 Sept. 1978
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
 (AS 1977 1997; BBl 1976 II 1).
 
 1
@@ -141,12 +141,12 @@ f.
 
 the use of human embryos for non-medical purposes;
 
-Inserted by No I of the Federal Act of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1).
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
+Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Amended by
+No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551;
+BBl 2006 1).
+Inserted by No I of the FA of 22 June 2007, in force since 1 July 2008
 (AS 2008 2551; BBl 2006 1).
-Inserted by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
+Amended by No I of the FA of 22 June 2007, in force since 1 July 2008
 (AS 2008 2551; BBl 2006 1).
 
 232.14
@@ -216,11 +216,11 @@ inventor in the Patent Register, in the publication of the patent appli-
 13
 14
 
-Name in accordance with No I of the Federal Act of 9 Oct. 1998, in force since 1 May
-1999 (AS 1999 1363; BBl 1998 1633.
-Abbreviation in accordance with Annex No 3 of the Federal Act of 21 June 2013, in force
-since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
+Name in accordance with No I of the FA of 9 Oct. 1998, in force since 1 May 1999
+(AS 1999 1363; BBl 1998 1633).
+Abbreviation in accordance with Annex No 3 of the FA of 21 June 2013, in force since
+1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
 (AS 1977 1997; BBl 1976 II 1).
 
 3
@@ -288,12 +288,12 @@ designation of Switzerland as per Article 79 paragraph 2 of the
 European Patent Convention of 5 October 1973 in its revised
 version of 29 November 2000 have been paid.18
 
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
+Amended by No I of the FA of 22 June 2007, in force since 1 July 2008
 (AS 2008 2551; BBl 2006 1).
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
 (AS 1977 1997; BBl 1976 II 1).
 SR 0.232.142.2
-Inserted by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
+Inserted by No I of the FA of 22 June 2007, in force since 1 July 2008
 (AS 2008 2551; BBl 2006 1).
 
 232.14
@@ -354,23 +354,23 @@ such, but not in relation to a specific use in a surgical, therapeutic or
 diagnostic method specified in Article 2 paragraph 2 letter a26 that is
 distinct from the first medical use specified in Article 7c is deemed to
 
-Inserted by No I of the Federal Act of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1).
-Repealed by No I of the Federal Act of 22 June 2007, with effect from 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Inserted by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
+Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Repealed by
+No I of the FA of 22 June 2007, with effect from 1 July 2008 (AS 2008 2551;
+BBl 2006 1).
+Inserted by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
 (AS 1977 1997; BBl 1976 II 1).
-Amended by No I of the Federal Act of 3 Feb. 1995, in force since 1 Sept. 1995
+Amended by No I of the FA of 3 Feb. 1995, in force since 1 Sept. 1995
 (AS 1995 2879; BBl 1993 III 706).
 SR 0.945.11
-Inserted by No I of the Federal Act of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1).
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
+Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Amended by
+No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551;
+BBl 2006 1).
 Rectified by the Editorial Commission of the Federal Assembly (Art. 58 para. 1 ParlA –
 SR 171.10).
-Inserted by Art. 2 of the Federal Decree of 16 Dec. 2005 on the approval of the Act
-revising the European Patent Convention and on the amendment of the Patents Act
-(AS 2007 6479; BBl 2005 3773). Amended by No I of the Federal Act of 22 June 2007, in
-force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+Inserted by Art. 2 of the FD of 16 Dec. 2005 on the approval of the Act revising the
+European Patent Convention and on the amendment of the Patents Act (AS 2007 6479;
+BBl 2005 3773). Amended by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
 Rectified by the Editorial Commission of the Federal Assembly (Art. 58 para. 1 ParlA –
 SR 171.10).
 
@@ -435,17 +435,17 @@ sequences
 The protection conferred by a claim to a nucleotide sequence that is
 derived from a naturally occurring sequence or partial sequence of a
 
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
+Amended by No I of the FA of 22 June 2007, in force since 1 July 2008
 (AS 2008 2551; BBl 2006 1).
-Inserted by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
+Inserted by No I of the FA of 22 June 2007, in force since 1 July 2008
 (AS 2008 2551; BBl 2006 1).
-Second sentence inserted by No I of the Federal Act of 19 Dec. 2008, in force since
-1 July 2009 (AS 2009 2615; BBl 2008 303).
-Inserted by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
+Second sentence inserted by No I of the FA of 19 Dec. 2008, in force since 1 July 2009
+(AS 2009 2615; BBl 2008 303).
+Inserted by No I of the FA of 22 June 2007, in force since 1 July 2008
 (AS 2008 2551; BBl 2006 1).
-Second sentence amended in accordance with No I of the Federal Act of 19 Dec. 2008, in
-force since 1 July 2009 (AS 2009 2615; BBl 2008 303).
-Inserted by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
+Second sentence amended in accordance with No I of the FA of 19 Dec. 2008, in force
+since 1 July 2009 (AS 2009 2615; BBl 2008 303).
+Inserted by No I of the FA of 22 June 2007, in force since 1 July 2008
 (AS 2008 2551; BBl 2006 1).
 
 232.14
@@ -491,18 +491,44 @@ or the discovery and development of a plant variety;
 f.
 
 biological material that is obtained in the field of agriculture
-due to chance or is technically unavoidable.
+due to chance or is technically unavoidable;
 
+g.34 acts undertaken as part of a medical activity concerning an individual person or animal and involving a medicinal product,
+in particular the prescribing, dispensing or use of medicinal
+products by legally authorised persons;
+h.35 the direct individual preparation of medicinal products in
+pharmacies in accordance with a doctor’s prescription or to
+acts concerning medicinal products prepared in this way.
 2 Agreements which limit or revoke the powers contained in para-
 
 graph 1 are null and void.
-Art. 9a34
+Art. 9a36
 II. In particular
 
 1 If the proprietor of the patent has placed patent-protected goods on
 
 the market in Switzerland or within the European Economic Area, or
 consented to their placing on the market in Switzerland or within the
+33
+34
+35
+36
+
+Amended by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+Inserted by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Inserted by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Inserted by No I of the FA of 22 June 2007 (AS 2008 2551; BBl 2006 1). Amended by No
+I of the FA of 19 Dec. 2008, in force since 1 July 2009 (AS 2009 2615; BBl 2008 303).
+
+7
+
+232.14
+
+Industrial Property
+
 European Economic Area, these goods may be imported and used or
 resold commercially in Switzerland.
 2 If he has placed apparatus that can be used with a patent-protected
@@ -513,21 +539,6 @@ person who acquires the apparatus is entitled to use this process.
 3 If the proprietor of the patent has placed patent-protected biological
 
 material on the market in Switzerland or within the European Economic Area, or consented to its placing on the market in Switzerland
-33
-34
-
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Inserted by No I of the Federal Act of 22 June 2007 (AS 2008 2551; BBl 2006 1).
-Amended by No I of the Federal Act of 19 Dec. 2008, in force since 1 July 2009
-(AS 2009 2615; BBl 2008 303).
-
-7
-
-232.14
-
-Industrial Property
-
 or within the European Economic Area, this material may be imported
 and propagated in Switzerland, provided this is necessary for its
 intended use. The material so obtained may not be used for further
@@ -544,7 +555,7 @@ provides prima facie evidence to the contrary.
 
 proprietor of the patent for the placing on the market of patentprotected goods is reserved if their price in Switzerland or in the
 country in which they are placed on the market is fixed by the state.
-Art. 1035
+Art. 1037
 Art. 11
 H. Marking of
 patented
@@ -554,7 +565,7 @@ I. Patent mark
 1 Products that are protected by a patent, or their packaging, may be
 
 marked as being patented with the Federal Cross and the number of
-the patent. The Federal Council may prescribe additional indications.36
+the patent. The Federal Council may prescribe additional indications.38
 2 The proprietor of the patent may require any prior user or any licen-
 
 see to affix the patent mark on the products manufactured by them or
@@ -562,6 +573,21 @@ on the packaging of such products.
 3 If the prior user or licensee does not comply with the requirement of
 
 the proprietor of the patent, he is liable to the latter for any resulting
+
+37
+38
+
+8
+
+Repealed by No I of the FA of 17 Dec. 1976, with effect from 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Amended by No I of the FA of 17 Feb. 1976, in force since 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+
+232.14
+
+Patents Act
+
 losses without prejudice to the proprietor’s right to require the use of
 the patent mark.
 Art. 12
@@ -577,21 +603,7 @@ of the patent application or the patent to which the notice refers.
 warns them against such infringement must, on request, give them the
 same information.
 
-35
-36
-
-8
-
-Repealed by No I of the Federal Act of 17 Dec. 1976, with effect from 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Amended by No I of the Federal Act of 17 Feb. 1976, in force since 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-
-232.14
-
-Patents Act
-
-Art. 1337
+Art. 1339
 J. Residence
 abroad
 
@@ -600,7 +612,7 @@ abroad
 for in this Act and does not have a residence or principle place of
 business in Switzerland, must designate an address for service in
 Switzerland. An address for service in Switzerland is not required
-for:38
+for:40
 a.
 
 filing a patent application for the purpose of being accorded a
@@ -610,7 +622,7 @@ b.
 
 paying fees, filing translations and filing and handling requests
 after the grant of the patent, in so far as the requests do not
-give rise to any objections.39
+give rise to any objections.41
 
 2 The provisions concerning the practice of the profession of attorney
 
@@ -621,10 +633,33 @@ patent
 I. Maximum
 term
 
+39
+40
+41
+42
+43
+
 1 The maximum term of the patent is 20 years from the filing date of
 
-the application.40
-2 …41
+the application.42
+2 …43
+
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 Sept. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Amended by Annex No 3 of the Patent Attorney Act of 20 March 2009, in force since
+1 July 2011 (AS 2011 2259; BBl 2008 407).
+Amended by Art. 2 of the FD of 22 June 2007, in force since 1 July 2008
+(AS 2008 2677; BBl 2006 1).
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Repealed by No I of the FA of 17 Dec. 1976, with effect from 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+
+9
+
+232.14
+
+Industrial Property
 
 Art. 15
 II. Premature
@@ -638,44 +673,15 @@ if the proprietor surrenders it by written declaration to the IPI;
 
 b.
 
-if a renewal fee that has become due is not paid within the prescribed time.42
+if a renewal fee that has become due is not paid within the prescribed time.44
 
-2 …43
+2 …45
 
-37
-38
-39
-40
-41
-42
-43
-
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 Sept. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Amended by Annex No 3 of the Patent Attorney Act of 20 March 2009, in force since
-1 July 2011 (AS 2011 2259; BBl 2008 407).
-Amended by Art. 2 of the Federal Decree of 22 June 2007, in force since 1 July 2008
-(AS 2008 2677; BBl 2006 1).
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Repealed by No I of the Federal Act of 17 Dec. 1976, with effect from 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Amended by No I of the Federal Act of 17 Feb. 1976, in force since 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Repealed by No I of the Federal Act of 17 Dec. 1976, with effect from 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-
-9
-
-232.14
-
-Industrial Property
-
-Art. 1644
+Art. 1646
 L. Reservation
 
 Patent applicants or proprietors who are Swiss nationals may rely on
-the provisions of the binding text for Switzerland of the Paris Convention for the Protection of Industrial Property of 20 March 1883,45
+the provisions of the binding text for Switzerland of the Paris Convention for the Protection of Industrial Property of 20 March 1883,47
 where those provisions are more favourable than the provisions of this
 Act.
 
@@ -686,26 +692,7 @@ Right of Priority
 Art. 17
 A. Conditions
 and effects of
-priority46
-
-1 Where an invention is the subject of a regular filing of an application
-
-for a patent for an invention, a utility model or an inventor's certificate, and where the filing takes place in or with effect in a country that
-is a party to the Paris Convention for the Protection of Industrial
-Property of 20 March 188347 or the Agreement Establishing the World
-Trade Organization of 15 April 199448, (Appendix 1C, Agreement on
-Trade-Related Aspects of Intellectual Property Rights), it shall give
-rise to a right of priority in accordance with Article 4 of the Paris
-Convention. This right may be claimed for a patent application filed in
-Switzerland for the same invention within 12 months from the date of
-the first filing.49
-1bis The first filing in a country that grants reciprocity to Switzerland
-has the same effect as the first filing in a country that is party to the
-Paris Convention for the Protection of Industrial Property.50
-1ter Except as otherwise provided by this Act or by the Ordinance,
-
-paragraph 1 above and Article 4 of the Paris Convention for the Protection of Industrial Property of 20 March 1883 apply by analogy to a
-first filing in Switzerland.51
+priority48
 
 44
 45
@@ -713,50 +700,68 @@ first filing in Switzerland.51
 47
 48
 49
-
 50
 51
 
 10
 
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
+1 Where an invention is the subject of a regular filing of an application
+
+for a patent for an invention, a utility model or an inventor's certificate, and where the filing takes place in or with effect in a country that
+is a party to the Paris Convention for the Protection of Industrial
+Property of 20 March 188349 or the Agreement Establishing the World
+Trade Organization of 15 April 199450, (Appendix 1C, Agreement on
+Trade-Related Aspects of Intellectual Property Rights), it shall give
+rise to a right of priority in accordance with Article 4 of the Paris
+Convention. This right may be claimed for a patent application filed in
+Switzerland for the same invention within 12 months from the date of
+the first filing.51
+
+Amended by No I of the FA of 17 Feb. 1976, in force since 1 Jan. 1978
 (AS 1977 1997; BBl 1976 II 1).
-SR 0.232.01/.04
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
+Repealed by No I of the FA of 17 Dec. 1976, with effect from 1 Jan. 1978
 (AS 1977 1997; BBl 1976 II 1).
-SR 0.232.01/.04
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+SR 0.232.01, 0.232.02, 0.232.03, 0.232.04
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+SR 0.232.01, 0.232.02, 0.232.03, 0.232.04
 SR 0.632.20
-Amended by Art. 2 of the Federal Decree of 16 Dec. 2005 on the approval of the Act to
-Revise the European Patent Convention and on the Amendment of the Patents Act, in
-force since 13 Dec. 2007 (AS 2007 6479; BBl 2005 3773).
-Inserted by No I of the Federal Act of 17 Feb. 1976, in force since 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Inserted by No I of the Federal Act of 3 Feb. 1995, in force since 1 Sept. 1995
-(AS 1995 2879; BBl 1993 III 706).
+Amended by Art. 2 of the FD of 16 Dec. 2005 on the approval of the Act to Revise the
+European Patent Convention and on the Amendment of the Patents Act, in force since 13
+Dec. 2007 (AS 2007 6479; BBl 2005 3773).
 
 232.14
 
 Patents Act
 
+1bis The first filing in a country that grants reciprocity to Switzerland
+has the same effect as the first filing in a country that is party to the
+Paris Convention for the Protection of Industrial Property.52
+1ter Except as otherwise provided by this Act or by the Ordinance,
+
+paragraph 1 above and Article 4 of the Paris Convention for the Protection of Industrial Property of 20 March 1883 apply by analogy to a
+first filing in Switzerland.53
 2 The effect of the priority right is that the application may not be
 
 prejudiced by any circumstances that have arisen since the date of the
-first filing.52
-3 …53
+first filing.54
+3 …55
 
 Art. 18
-B. Entitlement to 1 …55
+B. Entitlement to 1 …57
 claim the right of
-priority54
+priority56
 2 The right of priority may be claimed by the first applicant or the
 
 person who has acquired the right belonging to the first applicant to
-file a patent application in Switzerland for the same invention.56
+file a patent application in Switzerland for the same invention.58
 3 If the first filing, the filing in Switzerland or both were effected by a
 
 person who was not entitled to the grant of the patent, the entitled
-person may claim the priority deriving from that first filing.57
-Art. 1958
+person may claim the priority deriving from that first filing.59
+Art. 1960
 C. Formal
 requirements
 
@@ -766,6 +771,42 @@ priority and a priority document with the IPI.
 2 The right of priority is forfeited if the time limits and formal re-
 
 quirements laid down by the Ordinance are not complied with.
+
+52
+53
+54
+55
+56
+57
+58
+59
+60
+
+Inserted by No I of the FA of 17 Feb. 1976, in force since 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Inserted by No I of the FA of 3 Feb. 1995, in force since 1 Sept. 1995
+(AS 1995 2879; BBl 1993 III 706).
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 Sept. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Repealed by No I of the FA of 17 Dec. 1976, with effect from 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Repealed by No I of the FA of 17 Dec. 1976, with effect from 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+
+11
+
+232.14
+
+Industrial Property
+
 Art. 20
 D. Burden of
 proof in legal
@@ -777,41 +818,9 @@ patent does not relieve the proprietor of the patent of the obligation to
 prove the existence of such right in the case of legal proceedings.
 2 The filing on the basis of which priority is claimed is presumed to be
 
-the first filing (Article 17 para. 1 and 1bis).59
+the first filing (Article 17 para. 1 and 1bis).61
 
-52
-53
-54
-55
-56
-57
-58
-59
-
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 Sept. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Repealed by No I of the Federal Act of 17 Dec. 1976, with effect from 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Repealed by No I of the Federal Act of 17 Dec. 1976, with effect from 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1. Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-
-11
-
-232.14
-
-Industrial Property
-
-Art. 20a60
+Art. 20a62
 E. Prohibition of
 double patenting
 
@@ -819,11 +828,11 @@ Where an inventor or his successor in title has obtained two patents
 with the same filing date or priority date for the same invention, the
 effects of the patent based on the earlier application cease insofar as
 the scope of protection afforded by the two patents is the same.
-Art. 21–2361
+Art. 21–2363
 
 Section 3
 Modifications concerning the Validity of the Patent
-Art. 2462
+Art. 2464
 A. Partial
 surrender
 I. Conditions
@@ -847,9 +856,33 @@ the limited claim must refer to the same invention and define
 an embodiment that is included in the specification of the published patent and in the version of the patent application that
 determined the date of filing.
 
-2 …63
+2 …65
 
-Art. 2564
+61
+62
+63
+64
+65
+
+12
+
+Amended by No I of the FA of 17 Dec. 1976, in force since 1. Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Inserted by No I of the FA of 3 Feb. 1995, in force since 1 Sept. 1995
+(AS 1995 2879; BBl 1993 III 706).
+Repealed by No I of the FA of 17 Dec. 1976, with effect from 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Repealed by Art. 2 of the FD of 16 Dec. 2005 on the approval of the Act to Revise the
+European Patent Convention and on the Amendment of the Patents Act, with effect from
+13 Dec. 2007 (AS 2007 6479; BBl 2005 3773).
+
+232.14
+
+Patents Act
+
+Art. 2566
 II. Issue of new
 patents
 
@@ -861,32 +894,6 @@ patent shall be limited accordingly.
 
 new patents to cover the dropped patent claims; such new patents are
 given the filing date of the original patent.
-
-60
-61
-62
-63
-
-64
-
-12
-
-Inserted by No I of the Federal Act of 3 Feb. 1995, in force since 1 Sept. 1995
-(AS 1995 2879; BBl 1993 III 706).
-Repealed by No I of the Federal Act of 17 Dec. 1976, with effect from 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Repealed by Art. 2 of the Federal Decree of 16 Dec. 2005 on the approval of the Act to
-Revise the European Patent Convention and on the Amendment of the Patents Act, with
-effect from 13 Dec. 2007 (AS 2007 6479; BBl 2005 3773).
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-
-232.14
-
-Patents Act
-
 3 Following registration of the partial surrender in the Patent Register,
 
 the IPI shall set a time limit for the proprietor of the patent to apply for
@@ -915,7 +922,7 @@ the subject-matter of the patent goes beyond the content of the
 patent application in the version that determined the filing
 date;
 the proprietor of the patent is neither the inventor nor his successor in title, nor has a right to the grant of the patent on other
-legal grounds.65
+legal grounds.67
 
 d.
 
@@ -924,50 +931,50 @@ d.
 cation claiming the priority does not lead to a patent, the court may
 require the proprietor of the patent to state the grounds and to present
 evidence; if the information is withheld, the court has full discretion in
-its judgment of this.66
+its judgment of this.68
 Art. 27
 II. Partial nullity
 
 1 Where a ground for nullity applies to only a part of the patented
 
 invention, the court shall limit the patent accordingly.
+
+66
+67
+68
+
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Amended by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+
+13
+
+232.14
+
+Industrial Property
+
 2 The court shall give the parties an opportunity to be heard on the
 
 proposed new version of the patent claim; it may also request the
 opinion of the IPI.
 3 Article 25 applies by analogy.
 
-Art. 2867
+Art. 2869
 III. Right of
 action
-
-65
-66
-67
-
-Any person with a proven interest may bring a nullity action, with the
-exception of an action under Article 26 paragraph 1 letter d, which
-may be brought only by an entitled person.
-
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-
-13
-
-232.14
 
 C. Effects of the
 modification of
 the validity of
 the patent
 
-Industrial Property
-
-Art. 28a68
+Any person with a proven interest may bring a nullity action, with the
+exception of an action under Article 26 paragraph 1 letter d, which
+may be brought only by an entitled person.
+Art. 28a70
 The effects of the granted patent shall be deemed not to have occurred
 from the outset insofar as the proprietor of the patent surrenders the
 patent or the court declares the nullity of the patent based on a nullity
@@ -988,15 +995,38 @@ third parties
 patent has already been granted, he may apply for assignment of the
 patent or file an action for nullity.
 
-2 …69
+2 …71
 3 If an assignment is ordered, licences or other rights granted to third
 
 parties in the intervening period lapse; however, if they have used the
 invention commercially in Switzerland in good faith or have made
 special preparations to do so, these third parties are entitled to be
-granted a non-exclusive licence.70
+granted a non-exclusive licence.72
+
+69
+70
+
+71
+72
+
+14
+
+Amended by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+Inserted by Art. 2 of the FD of 16 Dec. 2005 on the approval of the Act to Revise the
+European Patent Convention and on the Amendment of the Patents Act, in force since 13
+Dec. 2007 (AS 2007 6479; BBl 2005 3773).
+Repealed by No I of the FA of 17 Dec. 1976, with effect from 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Amended by No I of the FA of 16 Dec. 1994, in force since 1 July 1995
+(AS 1995 2606; BBl 1994 IV 950).
+
+232.14
+
+Patents Act
+
 4 Any claims for damages are reserved.
-5 Article 40e applies by analogy.71
+5 Article 40e applies by analogy.73
 
 Art. 30
 II. Partial
@@ -1006,35 +1036,8 @@ assignment
 
 assignment of the patent application or of the patent shall be subject to
 the deletion of the patent claims to which the plaintiff has not proved
-his right.72
+his right.74
 2 Article 25 applies by analogy.
-
-68
-
-69
-70
-71
-
-72
-
-14
-
-Inserted by Art. 2 of the Federal Decree of 16 Dec. 2005 on the approval of the Act to
-Revise the European Patent Convention and on the Amendment of the Patents Act, in
-force since 13 Dec. 2007 (AS 2007 6479; BBl 2005 3773).
-Repealed by No I of the Federal Act of 17 Dec. 1976, with effect from 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Amended by No I of the Federal Act of 16 Dec. 1994, in force since 1 July 1995
-(AS 1995 2606; BBl 1994 IV 950).
-Inserted by No I of the Federal Act of 16 Dec. 1994 (AS 1995 2606; BBl 1994 IV 950).
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
-(AS 1997 1997; BBl 1976 II 1).
-
-232.14
-
-Patents Act
 
 Art. 31
 III. Deadline for
@@ -1056,7 +1059,7 @@ ate all or part of the patent.
 2 The former proprietor of an expropriated patent is entitled to full
 
 compensation which, in the event of any dispute, is fixed by the Federal Supreme Court; the provisions of Section II of the Compulsory
-Purchase Act of 20 June 193073 apply by analogy.
+Purchase Act of 20 June 193075 apply by analogy.
 Art. 33
 C. Transfer of
 the right to the
@@ -1075,7 +1078,29 @@ tled person may exercise the rights only with the consent of the others;
 however, each one may independently dispose of his part or bring an
 action for infringement of the patent.
 2bis The transfer of a patent application and of the patent by legal act is
-valid only if evidenced in writing.74
+valid only if evidenced in writing.76
+
+73
+
+74
+75
+76
+
+Inserted by No I of the FA of 16 Dec. 1994 (AS 1995 2606; BBl 1994 IV 950). Amended
+by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
+(AS 1997 1997; BBl 1976 II 1).
+SR 711
+Inserted by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+
+15
+
+232.14
+
+Industrial Property
+
 3 A patent may be transferred without the transfer being recorded in
 
 the Patent Register; however, until an entry is made, any action provided for in this Act may be taken against the former proprietor of the
@@ -1094,19 +1119,6 @@ parties the right to use the invention (grant of licences).
 2 Where the patent application or the patent is owned by two or more
 
 persons, a licence may not be granted without the consent of all entitled persons.
-73
-74
-
-SR 711
-Inserted by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-
-15
-
-232.14
-
-Industrial Property
-
 3 Licences of third parties not recorded in the Patent Register are
 
 invalid against persons who have acquired in good faith the rights to
@@ -1123,7 +1135,7 @@ vehicles
 
 filing or priority date of the patent application, was commercially
 using the invention in good faith in Switzerland or had made special
-preparations for that purpose.75
+preparations for that purpose.77
 2 Any such person under paragraph 1 may use the invention for the
 
 purposes of their trade or business; this right may be transferred or
@@ -1131,16 +1143,31 @@ bequeathed only together with the trade or business.
 3 A patent has no effect with regard to vehicles which are only tempo-
 
 rarily in Switzerland, nor to equipment attached to these vehicles.
-Art. 35a76
+Art. 35a78
 Abis. Farmers’
 privilege
 I. Principle
+
+77
+78
+
+16
 
 1 Farmers who have acquired plant reproduction material placed on
 
 the market by the proprietor of the patent or with his consent may
 reproduce, on their own farm, the product from this material cultivated
 on their own farm.
+
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
+(AS 1997 1997; BBl 1976 II 1).
+Inserted by Art. 2 No 2 of the FD of 5 Oct. 2007, in force since 1 Sept. 2008 (AS 2008
+3897; BBl 2004 4155).
+
+232.14
+
+Patents Act
+
 2 Farmers who have acquired animal reproductive material or animals
 
 placed on the market by the proprietor of the patent or with his consent may reproduce, on their own farm, the animals obtained through
@@ -1153,33 +1180,18 @@ reproduction purposes.
 4 Contractual agreements which limit or revoke the farmers’ privilege
 
 in the area of food and feed production are null and void.
-
-75
-76
-
-16
-
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
-(AS 1997 1997; BBl 1976 II 1).
-Inserted by Art. 2 No 2 of the Federal Decree of 5 Oct. 2007, in force since 1 Sept. 2008
-(AS 2008 3897; BBl 2004 4155).
-
-232.14
-
-Patents Act
-
-Art. 35b77
+Art. 35b79
 II. Scope and
 compensation
 
 The Federal Council determines the plant species included under the
 farmers’ privilege; in so doing, it shall in particular take into consideration their importance as raw materials for food and feed.
-Art. 3678
+Art. 3680
 
 B. Dependent
 rights
 I. Dependent
-inventions79
+inventions81
 
 1 If a patented invention cannot be used without infringing a prior
 
@@ -1193,10 +1205,15 @@ patent may only be transferred jointly with the later patent.
 
 conditional on the proprietor of the later patent granting him a licence
 to use his invention in return.
-Art. 36a80
+Art. 36a82
 II. Dependent
 plant variety
 rights
+
+79
+80
+81
+82
 
 1 When a plant variety right may not be claimed or used without
 
@@ -1204,7 +1221,23 @@ infringing an earlier-granted patent, the plant breeder or the owner of
 the plant variety has the right to a non-exclusive licence to the extent
 required to obtain and use his plant variety right, provided that the
 plant variety represents an important advance of considerable economic significance in comparison to the patent-protected invention. For
-varieties for agriculture and food, the criteria under the Seed Ordinance of 7 December 199881 serve as a reference point.
+
+Inserted by Art. 2 No 2 of the FD of 5 Oct. 2007, in force since 1 Sept. 2008 (AS 2008
+3897; BBl 2004 4155).
+Amended by No I of the FA of 16 Dec. 1994, in force since 1 July 1995
+(AS 1995 2606; BBl 1994 IV 950).
+Amended by Art. 2 No 2 of the FD of 5 Oct. 2007, in force since 1 Sept. 2008 (AS 2008
+3897; BBl 2004 4155).
+Inserted by Art. 2 No 2 of the FD of 5 Oct. 2007, in force since 1 Sept. 2008 (AS 2008
+3897; BBl 2004 4155).
+
+17
+
+232.14
+
+Industrial Property
+
+varieties for agriculture and food, the criteria under the Seed Ordinance of 7 December 199883 serve as a reference point.
 2 The proprietor of the patent may make the grant of a licence condi-
 
 tional on the owner of the plant variety granting him a licence to use
@@ -1216,40 +1249,20 @@ of the invention
 in Switzerland
 four years after filing the patent application, any person with a legitiI. Action for the mate interest may apply to the court for the grant of a non-exclusive
 grant of a licence
-77
-78
-79
-80
-81
-
-Inserted by Art. 2 No 2 of the Federal Decree of 5 Oct. 2007, in force since 1 Sept. 2008
-(AS 2008 3897; BBl 2004 4155).
-Amended by No I of the Federal Act of 16 Dec. 1994, in force since 1 July 1995
-(AS 1995 2606; BBl 1994 IV 950).
-Amended by Art. 2 No 2 of the Federal Decree of 5 Oct. 2007, in force since 1 Sept. 2008
-(AS 2008 3897; BBl 2004 4155).
-Inserted by Art. 2 No 2 of the Federal Decree of 5 Oct. 2007, in force since 1 Sept. 2008
-(AS 2008 3897; BBl 2004 4155).
-SR 916.151
-
-17
-
-232.14
-
-Industrial Property
 
 licence to use the invention if the proprietor of the patent has not
 sufficiently exploited it in Switzerland by the time of the action and
 cannot justify such a failure. Importing is also considered domestic
-exploitation.82
-2 …83
+exploitation.84
+
+2 …85
 3 At the request of the plaintiff, the court may grant a licence immedi-
 
 ately after the action has been filed without prejudice to the final
 judgment providing that, in addition to the conditions set out in paragraph 1, the plaintiff provides prima facie evidence that he has an
 interest in the immediate use of the invention and that he provides
 adequate security to the defendant; the defendant shall be given the
-opportunity to be heard beforehand.84
+opportunity to be heard beforehand.86
 Art. 38
 II. Action for
 cancellation of
@@ -1265,7 +1278,30 @@ from the grant of the first licence under Article 37 paragraph 1.
 is a national or in which he is resident allows an action for cancellation of the patent for failure to exploit the invention in that country as
 early as three years after the grant of the patent, such an action shall be
 allowed instead of the action for the grant of a licence, subject to the
-conditions specified in Article 37 for the grant of licences.85
+conditions specified in Article 37 for the grant of licences.87
+
+83
+84
+85
+86
+87
+
+18
+
+SR 916.151
+Amended by No I of the FA of 16 Dec. 1994, in force since 1 July 1995
+(AS 1995 2606; BBl 1994 IV 950).
+Repealed by No I of the FA of 16 Dec. 1994, with effect from 1 July 1995
+(AS 1995 2606; BBl 1994 IV 950).
+Amended by No I of the FA of 16. Dec. 1994, in force since 1 July 1995
+(AS 1995 2606; BBl 1994 IV 950).
+Amended by No I of the FA of 17. Dec. 1976, in force since 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+
+232.14
+
+Patents Act
+
 Art. 39
 III. Exceptions
 
@@ -1279,33 +1315,10 @@ public
 of the patent has, without sufficient reason, refused to grant the licence
 
 requested, may apply to the court for the grant of a licence to use the
-invention.86
-82
-83
-84
-85
-86
+invention.88
+2 …89
 
-18
-
-Amended by No I of the Federal Act of 16 Dec. 1994, in force since 1 July 1995
-(AS 1995 2606; BBl 1994 IV 950).
-Repealed by No I of the Federal Act of 16 Dec. 1994, with effect from 1 July 1995
-(AS 1995 2606; BBl 1994 IV 950).
-Amended by No I of the Federal Act of 16. Dec. 1994, in force since 1 July 1995
-(AS 1995 2606; BBl 1994 IV 950).
-Amended by No I of the Federal Act of 17. Dec. 1976, in force since 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Amended by No I of the Federal Act of 17. Dec. 1976, in force since 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-
-232.14
-
-Patents Act
-
-2 …87
-
-Art. 40a88
+Art. 40a90
 E. Compulsory
 licences in the
 field of semiconductor
@@ -1313,14 +1326,14 @@ technology
 
 For inventions in the field of semi-conductor technology, a nonexclusive licence may only be granted to remedy a practice held to be
 anti-competitive in court or administrative proceedings.
-Art. 40b89
+Art. 40b91
 
 F. Research tools
 
 Any person who intends to use a patented biotechnological invention
 as an instrument or means for research is entitled to a non-exclusive
 licence.
-Art. 40c90
+Art. 40c92
 
 G. Compulsory
 licences for
@@ -1329,7 +1342,7 @@ diagnostic tools
 For inventions concerning a diagnostic product or procedure for
 humans, a non-exclusive licence shall be granted to remedy a practice
 held to be anti-competitive in court or administrative proceedings.
-Art. 40d91
+Art. 40d93
 
 H. Compulsory
 licences for the
@@ -1337,10 +1350,39 @@ export of
 pharmaceutical
 products
 
+88
+89
+90
+91
+
+92
+93
+
 1 Any person may bring an action before the court to be granted a non-
 
 exclusive licence for the manufacture of patent-protected pharmaceutical products and for their export to a country that has insufficient or
 no production capacity of its own in the pharmaceutical sector and
+
+Amended by No I of the FA of 17. Dec. 1976, in force since 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Repealed by No I of the FA of 16. Dec. 1994, with effect from 1 July 1995
+(AS 1995 2606; BBl 1994 IV 950).
+Inserted by No I of the FA of 16 Dec. 1994, in force since 1 July 1995
+(AS 1995 2606; BBl 1994 IV 950).
+Inserted by No I of the FA of 16 Dec. 1994 (AS 1995 2606; BBl 1994 IV 950). Amended
+by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+Inserted by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+Inserted by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+
+19
+
+232.14
+
+Industrial Property
+
 which requires these products to combat public health problems, in
 particular those related to HIV/AIDS, tuberculosis, malaria and other
 epidemics (beneficiary country).
@@ -1355,31 +1397,6 @@ countries that fulfil the requirements of paragraph 1 may be beneficiary countri
 3 The licence in accordance with paragraph 1 is limited to the produc-
 
 tion of the pharmaceutical product in the quantity that meets the
-87
-88
-89
-
-90
-91
-
-Repealed by No I of the Federal Act of 16. Dec. 1994, with effect from 1 July 1995
-(AS 1995 2606; BBl 1994 IV 950).
-Inserted by No I of the Federal Act of 16 Dec. 1994, in force since 1 July 1995
-(AS 1995 2606; BBl 1994 IV 950).
-Inserted by No I of the Federal Act of 16 Dec. 1994 (AS 1995 2606; BBl 1994 IV 950).
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Inserted by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Inserted by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-
-19
-
-232.14
-
-Industrial Property
-
 requirements of the beneficiary country; the total quantity must be
 exported to the beneficiary country.
 4 The owner of the licence in accordance with paragraph 1, as well as
@@ -1398,13 +1415,12 @@ the information or notifications the responsible court must possess in
 order to be able to decide on the grant of the licence in accordance
 with paragraph 1, and shall regulate the measures in accordance with
 paragraph 4.
-Art. 40e92
+Art. 40e94
 I. Common
 provisions for
 Articles 36–40d
 
 1 The licences provided for in Articles 36–40d are granted only if
-
 efforts by the applicant to obtain a contractual licence on appropriate
 market terms within a reasonable period of time have been unsuccessful; in the case of a licence in accordance with Article 40d, a period of
 30 working days is regarded as reasonable. Such efforts are not required in situations of national emergency or other circumstances of
@@ -1415,6 +1431,18 @@ which it has been granted.
 3 The licence may only be transferred with that part of the enterprise
 
 which uses the licence. This also applies to sub-licences.
+
+94
+
+20
+
+Inserted by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+
+232.14
+
+Patents Act
+
 4 The licence is primarily granted for supplying the domestic market.
 
 Article 40d remains reserved.
@@ -1428,17 +1456,6 @@ method of calculation.
 6 The court shall decide on the grant and revocation of licences, on
 
 their scope and duration as well as on the remuneration payable. In
-92
-
-20
-
-Inserted by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-
-232.14
-
-Patents Act
-
 particular, it shall revoke an entitled person’s licence on request if the
 circumstances that led to its being granted no longer apply and it is not
 expected that they will arise again. Appropriate protection of the legal
@@ -1447,54 +1464,31 @@ granted under Article 40d, legal remedies have no suspensive effect.
 
 Section 6
 
-Fees93
+Fees95
 
-Art. 4194
+Art. 4196
 The obtainment and maintenance of a patent and the processing of
 special requests are subject to the payment of the relevant fees prescribed in the Ordinance.
-Art. 42–4495
-Art. 45–4696
+Art. 42–4497
+Art. 45 and 4698
 
-Section 7
-Further Processing and Re-Establishment of Rights 97
-Art. 46a98
-A. Further
-processing
-
-1 If the patent applicant or the proprietor of the patent fails to observe
-
-a time limit prescribed by legislation or a time limit set by the IPI, he
-may file a request for further processing with the IPI.99
-2 He must file the request within two months of receiving notice from
-
-the IPI of failure to observe the time limit, and six months at the latest
-from the expiry of the said time limit.100 He must also carry out in full,
-93
-
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-94
-Amended by Annex No 4 of the Federal Act of 24 March 1995 on the Statute and Tasks
-of the Swiss Federal Institute of Intellectual Property, in force since 1 Jan. 1996
-(AS 1995 5050; BBl 1993 III 964).
 95
-Repealed by Annex No 4 of the Federal Act of 24 March 1995 on the Statute and Tasks of
-the Swiss Federal Institute of Intellectual Property, with effect from 1 Jan. 1996
-(AS 1995 5050; BBl 1993 III 964).
 96
-Repealed by No I of the Federal Act of 17 Dec. 1976, with effect from 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
+
 97
-Originally before Art. 47. Amended by No I of the Federal Act of 3 Feb. 1995, in force
-since 1 Sept. 1995 (AS 1995 2879; BBl 1993 III 706).
+
 98
-Inserted by No I of the Federal Act of 3 Feb. 1995, in force since 1 Sept. 1995
-(AS 1995 2879; BBl 1993 III 706).
-99
-Amended by Annex No 23 of the Federal Administrative Court Act of 17 June 2005, in
-force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-100 Amended by Art. 2 of the Federal Decree of 22 June 2007, in force since 1 July 2008
-(AS 2008 2677; BBl 2006 1).
+
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Amended by Annex No 4 of the FA of 24 March 1995 on the Statute and Tasks of the
+Swiss Federal Institute of Intellectual Property, in force since 1 Jan. 1996
+(AS 1995 5050; BBl 1993 III 964).
+Repealed by Annex No 4 of the FA of 24 March 1995 on the Statute and Tasks of the
+Swiss Federal Institute of Intellectual Property, with effect from 1 Jan. 1996
+(AS 1995 5050; BBl 1993 III 964).
+Repealed by No I of the FA of 17 Dec. 1976, with effect from 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
 
 21
 
@@ -1502,6 +1496,20 @@ force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 
 Industrial Property
 
+Section 7
+Further Processing and Re-Establishment of Rights 99
+Art. 46a100
+A. Further
+processing
+
+1 If the patent applicant or the proprietor of the patent fails to observe
+
+a time limit prescribed by legislation or a time limit set by the IPI, he
+may file a request for further processing with the IPI.101
+2 He must file the request within two months of receiving notice from
+
+the IPI of failure to observe the time limit, and six months at the latest
+from the expiry of the said time limit.102 He must also carry out in full,
 within these time limits, the omitted act, supplement where necessary
 the patent application and pay the fee for further processing.
 3 Acceptance of the request for further processing has the effect of
@@ -1529,18 +1537,48 @@ time limits for filing a patent application accompanied by a
 claim for the right of priority and for the declaration of priority
 (Art. 17 and 19);
 
-e.101 …
+e.103 …
 f.
 
 the time limit for the modification of technical documents
 (Art. 58 para. 1);
 
-g.102 …
-h.
+g.104 …
+h.105 time limits for applying for the grant of a supplementary protection certificate (Art. 140f para. 1, Art. 146 para. 2, and Art.
+99
+100
+101
+102
+103
 
-time limits for applying for the grant of a supplementary protection certificate (Art. 140f para. 1, Art. 146 para. 2, and Art.
-147 para. 3);
+104
+105
 
+22
+
+Originally before Art. 47. Amended by No I of the FA of 3 Feb. 1995, in force since 1
+Sept. 1995 (AS 1995 2879; BBl 1993 III 706).
+Inserted by No I of the FA of 3 Feb. 1995, in force since 1 Sept. 1995
+(AS 1995 2879; BBl 1993 III 706).
+Amended by Annex No 23 of the Federal Administrative Court Act of 17 June 2005, in
+force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Amended by Art. 2 of the FD of 22 June 2007, in force since 1 July 2008
+(AS 2008 2677; BBl 2006 1).
+Repealed by Art. 2 of the FD of 16 Dec. 2005 on the approval of the Act to Revise the
+European Patent Convention and on the Amendment of the Patents Act, with effect from
+13 Dec. 2007 (AS 2007 6479; BBl 2005 3773).
+Repealed by Art. 2 of the FD of 22 June 2007, with effect from 1 July 2008
+(AS 2008 2677; BBl 2006 1).
+Inserted by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575 3793; BBl 2013 1).
+
+232.14
+
+Patents Act
+
+147 para. 3) or to extend its validity (Art. 140o para. 1) and to
+issue a paediatric supplementary protection certificate (Art.
+140v para. 1);
 i.
 
 any other time limit laid down by ordinance where failure to
@@ -1548,7 +1586,7 @@ comply with that time limit excludes further processing.
 
 Art. 47
 B. Reestablishment
-of rights 103
+of rights 106
 
 1 Where the patent applicant or proprietor of the patent provides prima
 
@@ -1561,23 +1599,6 @@ have been carried out within two months of the removal of the cause
 of non-compliance with the time limit, and at the latest within one
 year of expiry of the unobserved time limit; at the same time, the
 omitted act must be carried out.
-
-101
-
-Repealed by Art. 2 of the Federal Decree of 16 Dec. 2005 on the approval of the Act to
-Revise the European Patent Convention and on the Amendment of the Patents Act, with
-effect from 13 Dec. 2007 (AS 2007 6479; BBl 2005 3773).
-102 Repealed by Art. 2 of the Federal Decree of 22 June 2007, with effect from 1 July 2008
-(AS 2008 2677; BBl 2006 1).
-103 Amended by No I of the Federal Act of 3 Feb. 1995, in force since 1 Sept. 1995
-(AS 1995 2879; BBl 1993 III 706).
-
-22
-
-232.14
-
-Patents Act
-
 3 Re-establishment of rights shall be ruled out in respect of paragraph
 
 2 above (time limit for the request for re-establishment of rights).
@@ -1590,7 +1611,7 @@ Art. 48
 
 C. Reservation
 for third
-parties104
+parties107
 
 1 The patent may not be invoked against any person who, during the
 
@@ -1599,16 +1620,35 @@ Switzerland or who has made special preparations for that purpose:
 a.
 
 between the last day of the time limit stipulated for payment of
-a patent renewal fee (…105) and the day on which a request for
+a patent renewal fee (…108) and the day on which a request for
 further processing (Art. 46a) or a request for re-establishment
 of rights (Art. 47) was filed;
 
 b.
 
 between the last day of the priority period (Art. 17 para. 1) and
-the day on which the patent application was filed.106
+the day on which the patent application was filed.109
 
 2 This prior user right is governed by Article 35 paragraph 2.
+
+106
+
+Amended by No I of the FA of 3 Feb. 1995, in force since 1 Sept. 1995
+(AS 1995 2879; BBl 1993 III 706).
+107 Amended by No I of the FA of 3 Feb. 1995, in force since 1 Sept. 1995
+(AS 1995 2879; BBl 1993 III 706).
+108 Reference deleted by Annex No 4 of the FA of 24 March 1995 on the Statute and Tasks of
+the Swiss Federal Institute of Intellectual Property, with effect from 1 Jan. 1996
+(AS 1995 5050; BBl 1994 III 964).
+109 Amended by No I of the FA of 3 Feb. 1995, in force since 1 Sept. 1995
+(AS 1995 2879; BBl 1993 III 706).
+
+23
+
+232.14
+
+Industrial Property
+
 3 Any person claiming a prior user right based on paragraph 1 letter a
 must pay the proprietor of the patent appropriate compensation from
 the date on which the patent is revived.
@@ -1616,7 +1656,7 @@ the date on which the patent is revived.
 the extent of the rights claimed by prior use and on the amount of
 compensation to be paid in accordance with paragraph 3.
 
-Section 8107 Representation and Supervision
+Section 8110 Representation and Supervision
 Art. 48a
 A. Representation
 
@@ -1626,29 +1666,10 @@ authorities in proceedings under this Act.
 2 Any party who does not want to represent himself in proceedings
 
 under this Act before the administrative authorities must be represented by a representative with an address for service in Switzerland.
-
-104
-
-Amended by No I of the Federal Act of 3 Feb. 1995, in force since 1 Sept. 1995
-(AS 1995 2879; BBl 1993 III 706).
-105 Reference deleted by Annex No 4 of the Federal Act of 24 March 1995 on the Statute and
-Tasks of the Swiss Federal Institute of Intellectual Property, with effect from 1 Jan. 1996
-(AS 1995 5050; BBl 1994 III 964).
-106 Amended by No I of the Federal Act of 3 Feb. 1995, in force since 1 Sept. 1995
-(AS 1995 2879; BBl 1993 III 706).
-107 Inserted by Annex No 3 of the Patent Attorney Act of 20 March 2009, in force since
-1 July 2011 (AS 2011 2259; BBl 2008 407).
-
-23
-
-232.14
-
-Industrial Property
-
 Art. 48b
 B. Supervision
 
-Article 13 of the Patent Attorney Act of 20 March 2009108 applies by
+Article 13 of the Patent Attorney Act of 20 March 2009111 applies by
 analogy to representatives who are not registered in the Patent Attorney Register.
 
 Second Title Grant of the Patent
@@ -1657,7 +1678,7 @@ The Patent Application
 Art. 49
 A. Form of the
 application
-I. In general109
+I. In general112
 
 1 Any person who wishes to obtain a patent for an invention must file
 
@@ -1668,12 +1689,27 @@ a.
 
 a request for the grant of a patent;
 
-b.110a description of the invention and, where a claim is made for a
+b.113a description of the invention and, where a claim is made for a
 sequence derived from a sequence or partial sequence of a
 gene, a specific description of the function it performs;
 c.
+110
 
 one or more patent claims;
+
+Inserted by Annex No 3 of the Patent Attorney Act of 20 March 2009, in force since
+1 July 2011 (AS 2011 2259; BBl 2008 407).
+111 SR 935.62
+112 Amended by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+113 Amended by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+
+24
+
+232.14
+
+Patents Act
 
 d.
 
@@ -1682,11 +1718,11 @@ refer;
 
 e.
 
-an abstract.111
+an abstract.114
 
-3 …112
+3 …115
 
-Art. 49a113
+Art. 49a116
 II. Information
 1 The patent application must contain information on the source:
 on the source of
@@ -1698,54 +1734,35 @@ plicant had access, provided the invention is directly based on
 this resource;
 b.
 
-108
-109
-110
-111
-112
-
-113
-
-24
-
 of traditional knowledge of indigenous or local communities
-of genetic resources to which the inventor or the patent appli-
-
-SR 935.62
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Repealed by Annex No 4 of the Federal Act of 24 March 1995 on the Statute and Tasks of
-the Swiss Federal Institute of Intellectual Property, with effect from 1 Jan. 1996
-(AS 1995 5050; BBl 1994 III 964).
-Inserted by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-
-232.14
-
-Patents Act
-
-cant had access, provided the invention is directly based on
+of genetic resources to which the inventor or the patent applicant had access, provided the invention is directly based on
 this knowledge.
+
 2 If the source is unknown to the inventor or the patent applicant, the
 
 patent applicant must confirm this in writing.
 Art. 50
 B. Disclosure of
 the invention
-I. In general114
+I. In general117
 
 1 The invention must be described in the patent application in such a
 
-manner that it can be carried out by a person skilled in the art.115
-2 …116
+manner that it can be carried out by a person skilled in the art.118
+2 …119
 
-Art. 50a117
+Art. 50a120
 II. Biological
 material
+
+114
+115
+
+116
+117
+118
+119
+120
 
 1 If an invention that relates to the manufacture or use of biological
 
@@ -1753,6 +1770,29 @@ material cannot be sufficiently described, then the description must be
 completed by depositing a sample of the biological material and, in
 the description, by providing details of the essential characteristics of
 the biological material as well as a reference to the deposit.
+
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Repealed by Annex No 4 of the FA of 24 March 1995 on the Statute and Tasks of the
+Swiss Federal Institute of Intellectual Property, with effect from 1 Jan. 1996
+(AS 1995 5050; BBl 1994 III 964).
+Inserted by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+Amended by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Repealed by No I of the FA of 17 Dec. 1976, with effect from 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Inserted by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+
+25
+
+232.14
+
+Industrial Property
+
 2 If, in the case of an invention that relates to biological material as a
 
 product, the production process cannot be sufficiently described, then
@@ -1769,7 +1809,7 @@ biological material and reference to its deposit.
 
 depositing samples, for the details of biological material and for the
 reference to the deposit, together with access to the samples deposited.
-Art. 51118
+Art. 51121
 C. Patent claims
 I. Scope
 
@@ -1777,33 +1817,10 @@ I. Scope
 2 The claims of the patent shall determine the scope of protection
 
 conferred by the patent.
-114
-115
-116
-117
-118
-
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Repealed by No I of the Federal Act of 17 Dec. 1976, with effect from 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Inserted by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-
-25
-
-232.14
-
-Industrial Property
-
 3 The description and drawings must be used to interpret the patent
 
 claims.
-Art. 52119
+Art. 52122
 II. Independent
 claims
 
@@ -1830,15 +1847,29 @@ a use for a product.
 
 set of inventions that are linked to each other in such a way that they
 constitute a single overall inventive concept.
-Art. 53–54120
-Art. 55121
+
+121
+
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+122 Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+
+26
+
+232.14
+
+Patents Act
+
+Art. 53 and 54123
+Art. 55124
 III. Dependent
 claims
 
 Special embodiments defined by an independent claim may be the
 subject of dependent claims.
-Art. 55a122
-Art. 55b123
+Art. 55a125
+Art. 55b126
 
 D. Abstract
 
@@ -1846,61 +1877,61 @@ The abstract serves the sole purpose of providing technical information.
 Art. 56
 
 E. Filing date
-I. In general124
-
-119
-120
-121
-122
-
-123
-124
-
-26
+I. In general127
 
 1 The date of filing is the day on which the last of the following items
 
 are filed:
-
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Repealed by No I of the Federal Act of 17 Dec. 1976, with effect from 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Inserted by No I of the Federal Act of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1).
-Repealed by Annex No 4 of the Federal Act of 24 March 1995 on the Statute and Tasks of
-the Swiss Federal Institute of Intellectual Property, with effect from 1 Jan. 1996
-(AS 1995 5050; BBl 1994 III 964).
-Inserted by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Amended by Art. 2 of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2677; BBl 2006 1).
-
-232.14
-
-Patents Act
-
-a.
-b.
-c.
-
-an express or implied application for the grant of a patent;
-information allowing the identity of the patent applicant to be
+a. an express or implied application for the grant of a patent;
+b. information allowing the identity of the patent applicant to be
 established;
-an item which appears to be a description.125
-
+c. an item which appears to be a description.128
 2 For posted applications, the date of filing is the day on which it was
 
-given to the Swiss postal service for delivery to the IPI.126
+given to the Swiss postal service for delivery to the IPI.129
 3 The Federal Council shall regulate the particulars, in particular the
 
 language in which the items under paragraph 1 must be filed, the date
 of filing and publication, whether a missing part of the description or
 the drawing may be filed afterwards, as well as the replacement of the
 description or the drawings with a reference to a patent application
-filed earlier127.
-Art. 57128
+filed earlier130.
+123
+124
+125
+
+126
+127
+128
+129
+130
+
+Repealed by No I of the FA of 17 Dec. 1976, with effect from 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Repealed by
+Annex No 4 of the FA of 24 March 1995 on the Statute and Tasks of the Swiss Federal
+Institute of Intellectual Property, with effect from 1 Jan. 1996
+(AS 1995 5050; BBl 1994 III 964).
+Inserted by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Amended by Art. 2 of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2677; BBl 2006 1).
+Amended by Art. 2 of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2677; BBl 2006 1).
+Amended by Annex No 6 of the Postal Services Organisation Act of 30 April 1997, in
+force since 1 Jan. 1998 (AS 1997 2465; BBl 1996 III 1306).
+Inserted by Art. 2 of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2677; BBl 2006 1).
+
+27
+
+232.14
+
+Industrial Property
+
+Art. 57131
 II. Division of
 the patent
 application
@@ -1922,9 +1953,9 @@ c.
 
 insofar as its subject-matter does not extend beyond the content of the earlier application as originally filed.
 
-2 …129
+2 …132
 
-Art. 58130
+Art. 58133
 F. Modification
 of the technical
 documents
@@ -1937,33 +1968,7 @@ applicant must be given the opportunity to modify the technical documents on at 
 2 The technical documents may not be modified such that the subjectmatter of the modified patent application extends beyond the content
 of the technical documents originally filed.
 
-125
-126
-127
-128
-129
-130
-
-Amended by Art. 2 of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2677 2679; BBl 2006 1).
-Amended by Annex No 6 of the Postal Services Organisation Act of 30 April 1997, in
-force since 1 Jan. 1998 (AS 1997 2465; BBl 1996 III 1306).
-Inserted by Art. 2 of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2677; BBl 2006 1).
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Repealed by Art. 2 of the Federal Act of 22 June 2007, with effect from 1 July 2008
-(AS 2008 2677; BBl 2006 1).
-Amended by Art. 2 of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2677 2679; BBl 2006 1).
-
-27
-
-232.14
-
-Industrial Property
-
-Art. 58a131
+Art. 58a134
 G. Publication of 1 The Institute shall publish patent applications:
 patent applications
 
@@ -1986,6 +1991,22 @@ or the international-type search as specified in Article 59 paragraph 5.
 If the report on the state of the art or the international-type search as
 specified in Article 59 paragraph 5 is not published with the patent
 application, they shall be published separately.
+131
+
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+132 Repealed by Art. 2 of the FA of 22 June 2007, with effect from 1 July 2008
+(AS 2008 2677; BBl 2006 1).
+133 Amended by Art. 2 of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2677; BBl 2006 1).
+134 Inserted by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+
+28
+
+232.14
+
+Patents Act
 
 Section 2
 
@@ -1993,47 +2014,21 @@ The Examination Procedure
 
 Art. 59
 A. Subjectmatter of the
-examination132
+examination135
 
 1 If the subject-matter of the patent application does not fall within
 
 Articles 1, 1a, 1b and 2 or does so only in part, the IPI shall inform the
 patent applicant accordingly, stating the reasons, and shall set him a
-time limit within which to respond.133
+time limit within which to respond.136
 2 If the patent application does not meet the other requirements of this
 
-Act or the Ordinance, the IPI shall set a time limit for the patent applicant by which the deficiencies must be remedied.134
-3 …135
+Act or the Ordinance, the IPI shall set a time limit for the patent applicant by which the deficiencies must be remedied.137
+3 …138
 4 The Institute shall not examine whether the invention is new or
 
-whether it is obvious having regard to the state of the art.136
+whether it is obvious having regard to the state of the art.139
 5 In return for the payment of a fee, the applicant may:
-
-131
-132
-133
-134
-135
-136
-
-28
-
-Inserted by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Amended by No I of the Federal Act of 17. Dec. 1976, in force since 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Repealed by No I of the Federal Act of 17 Dec. 1976, with effect from 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-
-232.14
-
-Patents Act
 
 a.
 
@@ -2044,21 +2039,53 @@ of the priority date; or
 b.
 
 request the IPI to arrange an international-type search within 6
-months of the filing date of a first filing.137
+months of the filing date of a first filing.140
 
 6 If no clarification has been carried out in accordance with para-
 
 graph 5, any person entitled to inspect the dossier in accordance with
 Article 65 may, in return for the payment of a fee, instruct the IPI to
-provide a report on the state of the art.138
-Art. 59a139
+provide a report on the state of the art.141
+Art. 59a142
 B. Completion of 1 If the requirements for the grant of a patent are fulfilled, the IPI shall
 the examination
 
 inform the patent applicant that the examination procedure has been
 completed.
 
-2 …140
+135
+136
+137
+138
+139
+140
+141
+142
+
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Amended by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+Amended by No I of the FA of 17. Dec. 1976, in force since 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Repealed by No I of the FA of 17 Dec. 1976, with effect from 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Amended by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+Amended by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+Inserted by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+
+29
+
+232.14
+
+Industrial Property
+
+2 …143
 3 The Institute shall reject the patent application if:
 
 a.
@@ -2071,8 +2098,8 @@ b.
 the deficiencies mentioned in Article 59 paragraph 2 have not
 been remedied.
 
-Art. 59b141
-Art. 59c142
+Art. 59b144
+Art. 59c145
 C. Opposition
 
 1 Within nine months of the publication of the entry in the Patent
@@ -2080,38 +2107,6 @@ C. Opposition
 Register, any person may give notice of opposition to the IPI to a
 patent which has been granted by the latter. The notice of opposition
 must be filed in a written reasoned statement.
-
-137
-138
-139
-140
-
-141
-
-142
-
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Inserted by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Repealed by Annex No 4 of the Federal Act of 24 March 1995 on the Statute and Tasks of
-the Swiss Federal Institute of Intellectual Property, with effect from 1 Jan. 1996
-(AS 1995 5050; BBl 1994 III 964).
-Inserted by No I of the Federal Act of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1).
-Repealed by No I of the Federal Act of 22 June 2007, with effect from 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Inserted by No I of the Federal Act of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1).
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-
-29
-
-232.14
-
-Industrial Property
-
 2 Opposition may only be filed on the grounds that the subject-matter
 
 of the patent is not patentable under Articles 1a, 1b and 2.
@@ -2122,29 +2117,48 @@ Court.
 4 The Federal Council shall regulate the particulars, in particular the
 
 procedure.
-Art. 59d143
+Art. 59d146
+
+143
+
+Repealed by Annex No 4 of the FA of 24 March 1995 on the Statute and Tasks of the
+Swiss Federal Institute of Intellectual Property, with effect from 1 Jan. 1996
+(AS 1995 5050; BBl 1994 III 964).
+144 Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Repealed by
+No I of the FA of 22 June 2007, with effect from 1 July 2008 (AS 2008 2551;
+BBl 2006 1).
+145 Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Amended by
+No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551;
+BBl 2006 1).
+146 Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Repealed by
+No I of the FA of 22 June 2007, with effect from 1 July 2008 (AS 2008 2551;
+BBl 2006 1).
+
+30
+
+232.14
+
+Patents Act
 
 Section 3
 Patent Register; Publications by the IPI; Electronic
-Administrative Communication144
+Administrative Communication147
 Art. 60
 A. Patent
 Register
 
 1 The Institute shall grant the patent by registering it in the Patent
 
-Register.145
-1bis The
-
-Patent Register shall, in particular, contain the following
+Register.148
+1bis The Patent Register shall, in particular, contain the following
 particulars: number of the patent, classification symbol, title of the
 invention, date of filing, name and domicile of the proprietor of the
 patent and, where applicable, priority data, name and business address
-of the representative and name of the inventor.146
+of the representative and name of the inventor.149
 2 Any modifications concerning the validity of the patent or the right
 
 to the patent must be entered in the Patent Register.
-3 …147
+3 …150
 
 Art. 61
 B. Publications
@@ -2153,37 +2167,12 @@ patent applications and
 registered
 patents
 
-143
-
-144
-145
-146
-147
-
-30
-
 1 The Institute shall publish:
 
 a.
 
 the patent application with the particulars listed in Article 58a
 paragraph 2;
-
-Inserted by No I of the Federal Act of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1).
-Repealed by No I of the Federal Act of 22 June 2007, with effect from 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Amended by Annex No 6 of the Federal Act of 19 Dec. 2003 on Electronic Signatures, in
-force since 1 Jan. 2005 (AS 2004 5085; BBl 2001 5679).
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Inserted by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Repealed by No I of the Federal Act of 22 June 2007, with effect from 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-
-232.14
-
-Patents Act
 
 b.
 
@@ -2197,26 +2186,58 @@ the cancellation of the patent in the Patent Register;
 d.
 
 any modifications registered in the Register concerning the
-validity of the patent and the right to the patent.148
+validity of the patent and the right to the patent.151
 
-2 …149
-3 The Institute shall determine the organ of publication.150
+2 …152
+3 The Institute shall determine the organ of publication.153
 
-Art. 62151
-Art. 63152
+147
+148
+149
+150
+151
+152
+
+153
+
+Amended by Annex No 6 of the FA of 19 Dec. 2003 on Electronic Signatures, in force
+since 1 Jan. 2005 (AS 2004 5085; BBl 2001 5679).
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Inserted by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Repealed by No I of the FA of 22 June 2007, with effect from 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+Amended by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Repealed by
+No I of the FA of 22 June 2007, with effect from 1 July 2008 (AS 2008 2551;
+BBl 2006 1).
+Inserted by No I of the FA of 9 Oct. 1998 (AS 1999 1363; BBl 1998 1633). Amended by
+Annex No II 4 of the Designs Act of 5 Oct. 2001, in force since 1 July 2002
+(AS 2002 1456; BBl 2000 2729).
+
+31
+
+232.14
+
+Industrial Property
+
+Art. 62154
+Art. 63155
 II. Patent
-specification153
+specification156
 
 1 The
 
 Institute shall publish a patent specification for each patent
-granted.154
+granted.157
 
 2 This shall contain the description, the patent claims, the abstract, the
 
 drawings if any, and the particulars recorded in the Register (Art. 60
 para. 1bis).
-Art. 63a155
+Art. 63a158
 Art. 64
 C. Patent
 certificate
@@ -2227,45 +2248,7 @@ shall issue a patent certificate.
 2 This consists of an attestation confirming the legal conditions for
 
 obtaining a patent have been met and a copy of the patent specification.
-
-148
-149
-
-150
-
-151
-152
-153
-154
-155
-
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Inserted by No I of the Federal Act of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1).
-Repealed by No I of the Federal Act of 22 June 2007, with effect from 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Inserted by No I of the Federal Act of 9 Oct. 1998 (AS 1999 1363; BBl 1998 1633).
-Amended by Annex No II 4 of the Designs Act of 5 Oct. 2001, in force since 1 July 2002
-(AS 2002 1456; BBl 2000 2729).
-Repealed by No I of the Federal Act of 22 June 2007, with effect from 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Inserted by No I of the Federal Act of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1).
-Repealed by No I of the Federal Act of 22 June 2007, with effect from 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-
-31
-
-232.14
-
-Industrial Property
-
-Art. 65156
+Art. 65159
 D. Inspection of
 the dossier
 
@@ -2279,7 +2262,36 @@ interests so require.
 2 The Federal Council shall regulate the cases in which inspection of
 
 the dossier is permitted prior to the publication of the patent application. It shall also regulate, in particular, the inspection of patent applications that were rejected or withdrawn before publication.
-Art. 65a157
+
+154
+155
+156
+157
+158
+
+159
+
+32
+
+Repealed by No I of the FA of 22 June 2007, with effect from 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Amended by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+Amended by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Repealed by
+No I of the FA of 22 June 2007, with effect from 1 July 2008 (AS 2008 2551;
+BBl 2006 1).
+Amended by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+
+232.14
+
+Patents Act
+
+Art. 65a160
 E. Electronic
 administrative
 communication
@@ -2314,23 +2326,8 @@ a.
 
 any person who uses a patented invention unlawfully; imitation is also deemed to constitute use;
 
-b.158 any person who refuses to notify the authority concerned of
+b.161 any person who refuses to notify the authority concerned of
 the origin and quantity of products in his possession which are
-156
-
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-157 Inserted by Annex No 6 of the Federal Act of 19 Dec. 2003 on Electronic Signatures, in
-force since 1 Jan. 2005 (AS 2004 5085; BBl 2001 5679).
-158 Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-
-32
-
-232.14
-
-Patents Act
-
 unlawfully manufactured or placed on the market, and to name
 the recipients and disclose the extent of any distribution to
 commercial and industrial customers;
@@ -2345,6 +2342,19 @@ d.
 any person who abets any of the said offences, participates in
 them, or aids or facilitates the performance of any of these
 acts.
+
+160
+
+Inserted by Annex No 6 of the FA of 19 Dec. 2003 on Electronic Signatures, in force
+since 1 Jan. 2005 (AS 2004 5085; BBl 2001 5679).
+161 Amended by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+
+33
+
+232.14
+
+Industrial Property
 
 Art. 67
 B. Reversal of
@@ -2376,7 +2386,7 @@ equipment
 
 1 In the event of a conviction, the court may order the forfeiture and
 
-sale or destruction of the unlawfully manufactured products or equipment, devices and other means that primarily serve their manufacture.159
+sale or destruction of the unlawfully manufactured products or equipment, devices and other means that primarily serve their manufacture.162
 2 The net proceeds from the sale shall firstly be used for the payment
 
 of the fine, then the payment of the investigation and court costs, and
@@ -2386,20 +2396,7 @@ go to the former owner of the goods sold.
 3 Even in the event of the dismissal of the action or an acquittal, the
 
 court may order the destruction of the equipment, devices and other
-means intended primarily for the infringement of the patent.160
-159
-
-Amended by No I of the Federal Act of 16 Dec. 1994, in force since 1 July 1995
-(AS 1995 2606; BBl 1994 IV 950).
-160 Amended by No I of the Federal Act of 16 Dec. 1994, in force since 1 July 1995
-(AS 1995 2606; BBl 1994 IV 950).
-
-33
-
-232.14
-
-Industrial Property
-
+means intended primarily for the infringement of the patent.163
 Art. 70
 E. Publication of
 the judgment
@@ -2410,8 +2407,25 @@ at the expense of the opposing party; the court shall determine the
 form, extent and timing of the publication.
 2 In criminal cases (Art. 81–82), publication of the judgment is gov-
 
-erned by Article 68 of the Swiss Criminal Code161.162
-Art. 70a163
+erned by Article 68 of the Swiss Criminal Code164.165
+
+162
+
+Amended by No I of the FA of 16 Dec. 1994, in force since 1 July 1995
+(AS 1995 2606; BBl 1994 IV 950).
+163 Amended by No I of the FA of 16 Dec. 1994, in force since 1 July 1995
+(AS 1995 2606; BBl 1994 IV 950).
+164 SR 311.0
+165 Amended by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+
+34
+
+232.14
+
+Patents Act
+
+Art. 70a166
 F. Notification of
 judgments
 
@@ -2421,7 +2435,7 @@ Art. 71
 
 G. Prohibition of
 multi-stage
-actions164
+actions167
 
 Any person who brings an action under Articles 72, 73, 74 or 81 and
 subsequently brings a further action against the same party for the
@@ -2441,44 +2455,48 @@ remedy
 
 act referred to in Article 66 may demand an injunction or that the
 unlawful situation be remedied.
-2 …165
+2 …168
 
 Art. 73
 B. Action for
 damages
 
-161
-162
-
 1 Any person who performs an act referred to in Article 66 either
 
 wilfully or through negligence shall be required to pay damages to the
-
-SR 311.0
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-163 Inserted by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-164 Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-165 Inserted by No I of the Federal Act of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1).
-Repealed by No I of the Federal Act of 22 June 2007, with effect from 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-
-34
-
-232.14
-
-Patents Act
-
-injured party according to the provisions of the Code of Obligations166.
-2 …167
+injured party according to the provisions of the Code of Obligations169.
+2 …170
 3 An action for damages may only be brought after the patent has been
 
 granted; the defendant may, however, be held liable for loss or damage caused from the time when he first obtained knowledge of the
+
+166
+167
+168
+
+169
+170
+
+Inserted by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+Amended by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Repealed by
+No I of the FA of 22 June 2007, with effect from 1 July 2008 (AS 2008 2551;
+BBl 2006 1).
+SR 220
+Repealed by Annex 1 No II 12 of the Civil Procedure Code of 19 Dec. 2008, with effect
+from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+
+35
+
+232.14
+
+Industrial Property
+
 content of the patent application, but at the latest from the publication
-of the application.168
-4 …169
+of the application.171
+4 …172
 
 Art. 74
 C. Action for
@@ -2500,7 +2518,7 @@ that the defendant has performed an act referred to in Article
 
 that the plaintiff has not performed any act referred to in Article 66;
 
-4.170 that a particular patent is not enforceable against the plaintiff
+4.173 that a particular patent is not enforceable against the plaintiff
 by virtue of a legal provision;
 5.
 
@@ -2511,37 +2529,9 @@ Article 36 for the grant of a licence are or are not fulfilled;
 
 that the plaintiff has made the invention, which is the subjectmatter of a particular patent application or patent;
 
-7.171 that a particular patent, which violates the double patenting
+7.174 that a particular patent, which violates the double patenting
 prohibition, has become invalid.
-
-166
-167
-168
-169
-
-170
-171
-
-SR 220
-Repealed by Annex 1 No II 12 of the Civil Procedure Code of 19 Dec. 2008, with effect
-from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Inserted by No I of the Federal Act of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1).
-Repealed by No I of the Federal Act of 22 June 2007, with effect from 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Inserted by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-
-35
-
-232.14
-
-Industrial Property
-
-Art. 75172
+Art. 75175
 D. Licensees’
 right of action
 
@@ -2555,8 +2545,34 @@ expressly excluded by the licence agreement.
 2 Any licensee may join an action under Article 73 in order to claim
 
 their own loss or damages.
-Art. 76173
-Art. 77174
+
+171
+172
+
+173
+174
+175
+
+36
+
+Amended by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Repealed by
+No I of the FA of 22 June 2007, with effect from 1 July 2008 (AS 2008 2551;
+BBl 2006 1).
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Inserted by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Amended by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+
+232.14
+
+Patents Act
+
+Art. 76176
+Art. 77177
 E. Preliminary
 measures
 
@@ -2598,24 +2614,25 @@ instances.
 5 Before the applicant party is notified of the description, the opposing
 
 party shall be given the opportunity to comment.
+Art. 78178
+Art. 79 and 80179
 
-172
+176
 
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-173 Repealed by Annex 1 No II 12 of the Civil Procedure Code of 19 Dec. 2008, with effect
+Repealed by Annex 1 No II 12 of the Civil Procedure Code of 19 Dec. 2008, with effect
 from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-174 Amended by Annex No 4 of the Federal Patent Court Act of 20 March 2009, in force
+177 Amended by Annex No 4 of the Federal Patent Court Act of 20 March 2009, in force
 since 1 Jan. 2012 (AS 2010 513, 2011 2241; BBl 2008 455).
+178 Repealed by Annex No 11 of the Civil Jurisdiction Act of 24 March 2000, with effect
+from 1 Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+179 Repealed by Annex 1 No II 12 of the Civil Procedure Code of 19 Dec. 2008, with effect
+from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 
-36
+37
 
 232.14
 
-Patents Act
-
-Art. 78175
-Art. 79 and 80176
+Industrial Property
 
 Section 3
 Special Provisions for Protection under Criminal Law
@@ -2628,7 +2645,7 @@ infringement
 1 Any person who wilfully commits an act specified in Article 66 is,
 
 on complaint by the injured party, liable to a custodial sentence not
-exceeding one year or to a monetary penalty.177
+exceeding one year or to a monetary penalty.180
 2 The right to file a complaint shall lapse after six months from the day
 
 on which the injured party became aware of the identity of the offender.
@@ -2636,8 +2653,8 @@ on which the injured party became aware of the identity of the offender.
 
 officio. The penalty is a custodial sentence not exceeding five years or
 a monetary penalty. The custodial sentence shall be combined with a
-monetary penalty.178
-Art. 81a179
+monetary penalty.181
+Art. 81a182
 II. False
 information
 concerning the
@@ -2651,42 +2668,13 @@ person who wilfully provides false information under Article 49a is liable to a 
 
 Art. 82
 III. False patent
-marking180
+marking183
 
 1 Any person who wilfully offers for sale or distributes his business
 
 documents, notices or advertisements of any nature, products or goods
-bearing a designation that creates the erroneous belief that the products or goods have patent protection is liable to a fine.181
+bearing a designation that creates the erroneous belief that the products or goods have patent protection is liable to a fine.184
 2 The court may order the publication of the judgment.
-
-175
-176
-177
-178
-179
-180
-181
-
-Repealed by Annex No 11 of the Civil Jurisdiction Act of 24 March 2000, with effect
-from 1 Jan. 2001 (AS 2000 2355; BBl 1999 2829).
-Repealed by Annex 1 No II 12 of the Civil Procedure Code of 19 Dec. 2008, with effect
-from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Inserted by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Inserted by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-
-37
-
-232.14
-
-Industrial Property
 
 Art. 83
 B. Applicability
@@ -2695,22 +2683,47 @@ provisions of the
 Swiss Criminal
 Code
 
-The general provisions of the Swiss Criminal Code182 apply unless
-this Act provides otherwise.
-Art. 83a183
+180
+181
+182
+183
+184
+185
 
+38
+
+The general provisions of the Swiss Criminal Code185 apply unless
+this Act provides otherwise.
+
+Amended by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+Inserted by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+Inserted by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+Amended by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+Amended by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+SR 311.0
+
+232.14
+
+Patents Act
+
+Art. 83a186
 Bbis. Infringements in
 businesses
 
 In the case of infringements within businesses committed by subordinates, agents or representatives, Articles 6 and 7 of the Federal Act of
-22 March 1974184 on Administrative Criminal Law apply.
+22 March 1974187 on Administrative Criminal Law apply.
+Art. 84
 
 C. Place of
 jurisdiction
 
 1 The competent authorities for the prosecution and judgment of an
 
-Art. 84
 offence are those of the place where the act was committed or of the
 place where the act occurred; where more than one place comes into
 consideration, or where several joint offenders are concerned, the
@@ -2740,9 +2753,6 @@ Art. 86
 II. Plea of nullity
 of the patent
 
-182
-183
-
 1 If the person under investigation pleads the nullity of the patent as a
 
 defence, the court may allow him an appropriate time limit within
@@ -2753,28 +2763,30 @@ validity of the patent, or if the person under investigation has provided
 prima facie evidence that the defence of nullity of the patent appears
 justified, the court may allow the injured party an appropriate period
 within which to file an action for declaration of the validity of the
-
-SR 311.0
-Inserted by Annex No 6 of the Federal Act of 21 June 2013, in force since 1 Jan. 2017
-(AS 2015 3631; BBl 2009 8533).
-184 SR 313.0
-
-38
-
-232.14
-
-Patents Act
-
 patent, likewise giving appropriate notice of the penalty for failure to
-do so.185
+do so.188
 2 Where the action is raised within the stated period, the criminal
 
 proceedings shall be suspended until a final decision on the action has
+186
+
+Inserted by Annex No 6 of the FA of 21 June 2013, in force since 1 Jan. 2017
+(AS 2015 3631; BBl 2009 8533).
+187 SR 313.0
+188 Amended by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+
+39
+
+232.14
+
+Industrial Property
+
 been issued; the limitation period for prosecution is suspended during
 this time.
-3 …186
+3 …189
 
-Section 4187
+Section 4190
 Assistance Provided by the Customs Administration
 Art. 86a
 A. Notification
@@ -2785,7 +2797,7 @@ goods
 
 a patent that is valid in Switzerland if there is any suspicion that goods
 that infringe that patent may imminently be brought into or taken out
-of Swiss customs territory.188
+of Swiss customs territory.191
 2 In such cases, the Customs Administration is authorised to withhold
 
 the goods for three working days in order that the person entitled may
@@ -2799,7 +2811,7 @@ for assistance
 entitled to institute proceedings has clear indications that goods which
 infringe that patent may imminently be brought into or taken out of
 Swiss customs territory, he may request the Customs Administration
-in writing to refuse the release of the goods.189
+in writing to refuse the release of the goods.192
 2 The applicant must provide all the information available to him that
 
 is necessary for the Customs Administration’s decision; this includes a
@@ -2807,40 +2819,34 @@ precise description of the goods.
 3 The Customs Administration shall make the final decision on the
 
 application. It may charge a fee to cover the administrative costs.
-
-185
-186
-187
-188
-189
-
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Repealed by Annex No 11 of the Civil Jurisdiction Act of 24 March 2000, with effect
-from 1 Jan. 2001 (AS 2000 2355; BBl 1999 2829).
-Inserted by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Amended by Annex No 6 of the Federal Act of 21 June 2013, in force since 1 Jan. 2017
-(AS 2015 3631; BBl 2009 8533).
-Amended by Annex No 6 of the Federal Act of 21 June 2013, in force since 1 Jan. 2017
-(AS 2015 3631; BBl 2009 8533).
-
-39
-
-232.14
-
-Industrial Property
-
 Art. 86c
 C. Withholding
 of goods
+
+189
 
 1 If the Customs Administration, as a result of an application under
 
 Article 86b paragraph 1, has grounds to suspect that certain goods
 intended to be brought into or taken out of Swiss customs territory
+
+Repealed by Annex No 11 of the Civil Jurisdiction Act of 24 March 2000, with effect
+from 1 Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+190 Inserted by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+191 Amended by Annex No 6 of the FA of 21 June 2013, in force since 1 Jan. 2017
+(AS 2015 3631; BBl 2009 8533).
+192 Amended by Annex No 6 of the FA of 21 June 2013, in force since 1 Jan. 2017
+(AS 2015 3631; BBl 2009 8533).
+
+40
+
+232.14
+
+Patents Act
+
 infringe a patent valid in Switzerland, then it shall notify the applicant
-and the declarant, holder or owner of the goods accordingly.190
+and the declarant, holder or owner of the goods accordingly.193
 2 It shall withhold the goods for a maximum of ten working days from
 
 the time of notification pursuant to paragraph 1, so that the applicant
@@ -2883,21 +2889,21 @@ the goods
 applicant may submit a written request to the Customs Administration
 I. Procedure
 to destroy the goods.
-
-190
-
-40
-
-Amended by Annex No 6 of the Federal Act of 21 June 2013, in force since 1 Jan. 2017
-(AS 2015 3631; BBl 2009 8533).
-
-232.14
-
-Patents Act
-
 2 If an application for destruction is made, the Customs Administra-
 
 tion shall notify the declarant, holder or owner of the goods accordingly as part of the notification made under Article 86c paragraph 1.
+
+193
+
+Amended by Annex No 6 of the FA of 21 June 2013, in force since 1 Jan. 2017
+(AS 2015 3631; BBl 2009 8533).
+
+41
+
+232.14
+
+Industrial Property
+
 3 The application for destruction does not result in the time limits for
 
 obtaining preliminary measures under Article 86c paragraphs 2 and 3
@@ -2949,74 +2955,73 @@ being incurred, the Customs Administration may make the withholding of the goods
 accountability statement. As an alternative to this statement and where
 justified by the circumstances, the Customs Administration may
 request the applicant to provide appropriate security.
-
-41
-
-232.14
-
-Industrial Property
-
 2 The applicant shall be liable for any losses incurred from withhold-
 
 ing the goods and from collecting the samples if preliminary measures
 are not ordered or prove to be unjustified.
 
-Fourth Title …
-Art. 8790191
-Art. 91–94192
-Art. 95193
-Art. 96101194
-Art. 102–103195
-Art. 104106196
-Art. 106a197
-Art. 107–108198
-
-191
-192
-193
-194
-195
-196
-197
-
-198
-
 42
-
-Repealed by No I of the Federal Act of 22 June 2007, with effect from 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Repealed by Annex No 10 of the Federal Act of 4 Oct. 1991, with effect from
-15 Feb. 1992 (AS 1992 288; BBl 1991 II 465).
-Repealed by No I of the Federal Act of 17 Dec. 1976, with effect from 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Repealed by No I of the Federal Act of 22 June 2007, with effect from 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Repealed by No I of the Federal Act of 17 Dec. 1976, with effect from 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
-Repealed by No I of the Federal Act of 22 June 2007, with effect from 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Inserted by No I of the Federal Act of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1).
-Repealed by No I of the Federal Act of 22 June 2007, with effect from 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Repealed by No I of the Federal Act of 17 Dec. 1976, with effect from 1 Jan. 1978
-(AS 1977 1997; BBl 1976 II 1).
 
 232.14
 
 Patents Act
 
+Fourth Title …
+Art. 8790194
+Art. 91–94195
+Art. 95196
+Art. 96101197
+Art. 102 and 103198
+Art. 104106199
+Art. 106a200
+Art. 107 and 108201
+
+194
+195
+196
+197
+198
+199
+200
+
+201
+
+Repealed by No I of the FA of 22 June 2007, with effect from 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+Repealed by Annex No 10 of the FA of 4 Oct. 1991, with effect from 15 Feb. 1992
+(AS 1992 288; BBl 1991 II 465).
+Repealed by No I of the FA of 17 Dec. 1976, with effect from 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Repealed by No I of the FA of 22 June 2007, with effect from 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+Repealed by No I of the FA of 17 Dec. 1976, with effect from 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+Repealed by No I of the FA of 22 June 2007, with effect from 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Repealed by
+No I of the FA of 22 June 2007, with effect from 1 July 2008 (AS 2008 2551;
+BBl 2006 1).
+Repealed by No I of the FA of 17 Dec. 1976, with effect from 1 Jan. 1978
+(AS 1977 1997; BBl 1976 II 1).
+
+43
+
+232.14
+
+Industrial Property
+
 Fifth Title
-European Patent Applications and European Patents199
+European Patent Applications and European Patents202
 Section 1
-Applicable Law200
-Art. 109201
+Applicable Law203
+Art. 109204
 Scope of the Act; 1 This Title applies to European patent applications and European
 Relation to the
 European Patent patents with effect in Switzerland.
 Convention
 2 The other provisions of this Act apply except where the Convention
 
-of 5 October 1973202 on the Grant of European Patents (European
+of 5 October 1973205 on the Grant of European Patents (European
 Patent Convention) or this Title provides otherwise.
 3 The text of the European Patent Convention that binds Switzerland
 
@@ -3025,52 +3030,52 @@ takes precedence over this Act.
 Section 2
 Effects of the European Patent Application and the
 European Patent and Modifications concerning the Validity
-of the European Patent203
-Art. 110204
+of the European Patent206
+Art. 110207
 A. Principle
-I. Effects205
+I. Effects208
 
-199
-200
-201
 202
-
 203
-
 204
 205
+
+206
+
+207
+208
+
+44
 
 European patent applications for which a filing date has been assigned
 and European patents have the same effect in Switzerland as patent
 applications filed in due form with the IPI and patents granted by this
 Institute.
 
-Inserted by No I of the Federal Act of 17 Dec. 1976, in force since 1 June 1978
+Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978
 (AS 1977 1997; BBl 1976 II 1).
-Inserted by No I of the Federal Act of 17 Dec. 1976, in force since 1 June 1978
+Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978
 (AS 1977 1997; BBl 1976 II 1).
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
 (AS 1977 1997; BBl 1976 II 1).
 [AS 1977 1711, 1979 621 Art. 1, 1995 4187, 1996 793, 1997 1647 Art. 1, 2007 3673
-Art. 1 3674 Art. 1]. Today see: The European Patent Convention, revised in Munich on
+Art. 1 3674 Art. 1]. See now: The European Patent Convention, revised in Munich on
 29 November 2000 (SR 0.232.142.2).
-Inserted by No I of the Federal Act of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1).
-Amended by Art. 2 of the Federal Decree of 16 Dec. 2005 on the approval of the Act to
-Revise the European Patent Convention and on the Amendment of the Patents Act, in
-force since 13 Dec. 2007 (AS 2007 6479; BBl 2005 3773).
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
+Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Amended by
+Art. 2 of the FD of 16 Dec. 2005 on the approval of the Act to Revise the European Patent
+Convention and on the Amendment of the Patents Act, in force since 13 Dec. 2007 (AS
+2007 6479; BBl 2005 3773).
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
 (AS 1977 1997; BBl 1976 II 1).
-Amended by Art. 2 of the Federal Decree of 16 Dec. 2005 on the approval of the Act to
-Revise the European Patent Convention and on the Amendment of the Patents Act, in
-force since 13 Dec. 2007 (AS 2007 6479; BBl 2005 3773).
-
-43
+Amended by Art. 2 of the FD of 16 Dec. 2005 on the approval of the Act to Revise the
+European Patent Convention and on the Amendment of the Patents Act, in force since 13
+Dec. 2007 (AS 2007 6479; BBl 2005 3773).
 
 232.14
 
-Industrial Property
+Patents Act
 
-Art. 110a206
+Art. 110a209
 II. Modifications
 concerning the
 validity of the
@@ -3079,7 +3084,7 @@ patent
 A modification concerning the validity of a European patent due to a
 final decision resulting from a procedure before the European Patent
 Office has the same effect as a final judgment in a procedure in Switzerland.
-Art. 111207
+Art. 111210
 
 B. Provisional
 protection
@@ -3097,13 +3102,13 @@ loss or damage caused by the defendant from the moment at which the
 latter became aware of the content of the European patent application,
 but at the latest from the date of publication of the application by the
 European Patent Office.
-Art. 112–116208
+Art. 112–116211
 
 Section 3
 
-Administration of the European Patent209
+Administration of the European Patent212
 
-Art. 117210
+Art. 117213
 A. Register for
 European patents
 
@@ -3111,108 +3116,35 @@ As soon as the mention of the grant of the European patent has been
 published in the European Patent Bulletin, the IPI shall record it in the
 Swiss Register of European Patents along with the particulars noted in
 the European Patent Register.
-Art. 118211
+Art. 118214
 
 B. Publications
 
-206
-
-207
-208
-
 209
+
 210
 211
 
-44
+212
+213
+214
 
 The Institute shall publish registrations made in the Swiss Register of
 European Patents.
 
-Amended by Art. 2 of the Federal Decree of 16 Dec. 2005 on the approval of the Act to
-Revise the European Patent Convention and on the Amendment of the Patents Act, in
-force since 13 Dec. 2007 (AS 2007 6479; BBl 2005 3773).
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
+Amended by Art. 2 of the FD of 16 Dec. 2005 on the approval of the Act to Revise the
+European Patent Convention and on the Amendment of the Patents Act, in force since 13
+Dec. 2007 (AS 2007 6479; BBl 2005 3773).
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
 (AS 1977 1997; BBl 1976 II 1).
-Repealed by Art. 2 of the Federal Decree of 16 Dec. 2005 on the Approval of the
-Agreement on the Application of Article 65 of the European Patent Convention and on the
-Amendment of the Patents Act, with effect from 1 May 2008 (AS 2008 1739; BBl 2005
-3773).
-Inserted by No I of the Federal Act of 17 Dec. 1976, in force since 1 June 1978
+Repealed by Art. 2 of the FD of 16 Dec. 2005 on the Approval of the Agreement on the
+Application of Article 65 of the European Patent Convention and on the Amendment of
+the Patents Act, with effect from 1 May 2008 (AS 2008 1739; BBl 2005 3773).
+Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978
 (AS 1977 1997; BBl 1976 II 1).
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 June 1978
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 June 1978
 (AS 1977 1997; BBl 1976 II 1).
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 June 1978
-(AS 1977 1997; BBl 1976 II 1).
-
-232.14
-
-Patents Act
-
-Art. 119212
-Art. 120213
-
-Section 4
-Conversion of the European Patent Application214
-Art. 121215
-A. Grounds for
-conversion
-
-1 The European patent application may be converted into a Swiss
-
-patent application:
-a.216 in the case provided for in Article 135 paragraph 1 letter a of
-the European Patent Convention;
-b.
-
-in the case of failure to observe the time limit in accordance
-with Article 14 paragraph 2 of the European Patent Convention, where the original application was filed in Italian;
-
-c.217 …
-2 …218
-
-Art. 122219
-B. Legal effects
-
-1 Where the request for conversion is filed in due form and sent in
-
-good time to the IPI, the patent application is deemed to have been
-filed on the date of filing of the European patent application.
-2 The documents accompanying the European patent application or
-
-European patent that were filed with the European Patent Office are
-deemed to have been filed at the same time with the IPI.
-212
-
-213
-
-214
-215
-216
-
-217
-218
-219
-
-Inserted by No I of the Federal Act of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1).
-Repealed by Annex No 4 of the Federal Act of 24 March 1995 on the Statute and Tasks of
-the Swiss Federal Institute of Intellectual Property, with effect from 1 Jan. 1996
-(AS 1995 5050; BBl 1994 III 964).
-Inserted by No I of the Federal Act of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1).
-Repealed by Annex No 3 of the Patent Attorney Act of 20 March 2009, with effect from
-1 July 2011 (AS 2011 2259; BBl 2008 407).
-Inserted by No I of the Federal Act of 17 Dec. 1976, in force since 1 June 1978
-(AS 1977 1997; BBl 1976 II 1).
-Inserted by No I of the Federal Act of 17 Dec. 1976, in force since 1 June 1978
-(AS 1977 1997; BBl 1976 II 1).
-Amended by Art. 2 of the Federal Decree of 16 Dec. 2005 on the approval of the Act to
-Revise the European Patent Convention and on the Amendment of the Patents Act, in
-force since 13 Dec. 2007 (AS 2007 6479; BBl 2005 3773).
-Repealed by No I of the Federal Act of 22 June 2007, with effect from 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Repealed by No I of the Federal Act of 22 June 2007, with effect from 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Inserted by No I of the Federal Act of 17 Dec. 1976, in force since 1 June 1978
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 June 1978
 (AS 1977 1997; BBl 1976 II 1).
 
 45
@@ -3221,15 +3153,88 @@ Inserted by No I of the Federal Act of 17 Dec. 1976, in force since 1 June 1978
 
 Industrial Property
 
+Art. 119215
+Art. 120216
+
+Section 4
+Conversion of the European Patent Application217
+Art. 121218
+A. Grounds for
+conversion
+
+1 The European patent application may be converted into a Swiss
+
+patent application:
+a.219 in the case provided for in Article 135 paragraph 1 letter a of
+the European Patent Convention;
+b.
+
+in the case of failure to observe the time limit in accordance
+with Article 14 paragraph 2 of the European Patent Convention, where the original application was filed in Italian;
+
+c.220 …
+2 …221
+
+Art. 122222
+B. Legal effects
+
+1 Where the request for conversion is filed in due form and sent in
+
+good time to the IPI, the patent application is deemed to have been
+filed on the date of filing of the European patent application.
+
+215
+
+216
+
+217
+218
+219
+
+220
+221
+222
+
+46
+
+Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Repealed by
+Annex No 4 of the FA of 24 March 1995 on the Statute and Tasks of the Swiss Federal
+Institute of Intellectual Property, with effect from 1 Jan. 1996
+(AS 1995 5050; BBl 1994 III 964).
+Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Repealed by
+Annex No 3 of the Patent Attorney Act of 20 March 2009, with effect from 1 July 2011
+(AS 2011 2259; BBl 2008 407).
+Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978
+(AS 1977 1997; BBl 1976 II 1).
+Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978
+(AS 1977 1997; BBl 1976 II 1).
+Amended by Art. 2 of the FD of 16 Dec. 2005 on the approval of the Act to Revise the
+European Patent Convention and on the Amendment of the Patents Act, in force since 13
+Dec. 2007 (AS 2007 6479; BBl 2005 3773).
+Repealed by No I of the FA of 22 June 2007, with effect from 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+Repealed by No I of the FA of 22 June 2007, with effect from 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978
+(AS 1977 1997; BBl 1976 II 1).
+
+232.14
+
+Patents Act
+
+2 The documents accompanying the European patent application or
+
+European patent that were filed with the European Patent Office are
+deemed to have been filed at the same time with the IPI.
 3 The rights attached to the European patent application remain valid.
 
-Art. 123220
+Art. 123223
 C. Translation
 
 Where the language in which the original text of the European patent
 application is written is not an official Swiss language, the IPI shall
 allow the patent applicant a time limit within which to file a translation in an official Swiss language.
-Art. 124221
+Art. 124224
 
 D. Reservation
 of the European
@@ -3245,8 +3250,8 @@ European patent may not be drafted in such a way that the extent of
 protection conferred by the patent is extended.
 
 Section 5
-Provisions for Protection under Civil and Criminal Law222
-Art. 125223
+Provisions for Protection under Civil and Criminal Law225
+Art. 125226
 A. Prohibition of
 double patenting
 I. Precedence of
@@ -3269,24 +3274,24 @@ the European patent has been maintained in opposition proceedings by final decis
 
 2 Article 27 applies by analogy.
 
-220
+223
 
-Inserted by No I of the Federal Act of 17 Dec. 1976, in force since 1 June 1978
+Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978
 (AS 1977 1997; BBl 1976 II 1).
-221 Inserted by No I of the Federal Act of 17 Dec. 1976, in force since 1 June 1978
+224 Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978
 (AS 1977 1997; BBl 1976 II 1).
-222 Inserted by No I of the Federal Act of 17 Dec. 1976, in force since 1 June 1978
+225 Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978
 (AS 1977 1997; BBl 1976 II 1).
-223 Inserted by No I of the Federal Act of 17 Dec. 1976, in force since 1 June 1978
+226 Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978
 (AS 1977 1997; BBl 1976 II 1).
 
-46
+47
 
 232.14
 
-Patents Act
+Industrial Property
 
-Art. 126224
+Art. 126227
 II. Precedence of 1 Where, for one and the same invention, a patent resulting from a
 the patent arising
 from the
@@ -3301,7 +3306,7 @@ application was granted.
 
 2 Article 27 applies by analogy.
 
-Art. 127225
+Art. 127228
 B. Rules of
 procedure
 I. Limitation of
@@ -3311,7 +3316,7 @@ A partial surrender of the European patent may not be requested so
 long as opposition to this patent may be filed with the European Patent
 Office or a final decision has not yet been taken with regard to an
 opposition, a limitation or a revocation.
-Art. 128226
+Art. 128229
 
 II. Suspension of
 proceedings
@@ -3337,34 +3342,34 @@ the European Patent Office has not yet taken a final decision
 regarding a petition for review of the decision under Article
 112a of the European Patent Convention.
 
-Art. 129227
+Art. 129230
 b. Criminal
 procedure
+
+227
 
 1 If, in the case under Article 86, the person under investigation pleads
 
 the nullity of the European patent as a defence, the court may allow him,
 
-224
-
-Inserted by No I of the Federal Act of 17 Dec. 1976, in force since 1 June 1978
+Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978
 (AS 1977 1997; BBl 1976 II 1).
-225 Inserted by No I of the Federal Act of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1).
-Amended by Art. 2 of the Federal Decree of 16 Dec. 2005 on the approval of the Act to
-Revise the European Patent Convention and on the Amendment of the Patents Act, in
-force since 13 Dec. 2007 (AS 2007 6479; BBl 2005 3773).
-226 Inserted by No I of the Federal Act of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1).
-Amended by Art. 2 of the Federal Decree of 16 Dec. 2005 on the approval of the Act to
-Revise the European Patent Convention and on the Amendment of the Patents Act, in
-force since 13 Dec. 2007 (AS 2007 6479; BBl 2005 3773).
-227 Inserted by No I of the Federal Act of 17 Dec. 1976, in force since 1 June 1978
+228 Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Amended by
+Art. 2 of the FD of 16 Dec. 2005 on the approval of the Act to Revise the European Patent
+Convention and on the Amendment of the Patents Act, in force since 13 Dec. 2007 (AS
+2007 6479; BBl 2005 3773).
+229 Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Amended by
+Art. 2 of the FD of 16 Dec. 2005 on the approval of the Act to Revise the European Patent
+Convention and on the Amendment of the Patents Act, in force since 13 Dec. 2007 (AS
+2007 6479; BBl 2005 3773).
+230 Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978
 (AS 1977 1997; BBl 1976 II 1).
 
-47
+48
 
 232.14
 
-Industrial Property
+Patents Act
 
 insofar as opposition to the patent may still be filed with the European
 Patent Office or intervention in opposition proceedings is still permitted, an appropriate time limit for the filing of opposition or for intervention in opposition proceedings.
@@ -3372,8 +3377,8 @@ Patent Office or intervention in opposition proceedings is still permitted, an a
 
 Section 6
 Requests for Legal Cooperation by the European
-Patent Office228
-Art. 130229
+Patent Office231
+Art. 130232
 Transmitting
 authority
 
@@ -3384,15 +3389,15 @@ transmit them to the competent authority.
 Sixth Title
 Section 1
 
-International Patent Applications230
-Applicable Law231
+International Patent Applications233
+Applicable Law234
 
-Art. 131232
+Art. 131235
 Scope of the Act; 1 This Title applies to international applications under the Patent
 Relation to the
-Patent Coopera- Cooperation Treaty of 19 June 1970233, for which the IPI acts as
+Patent Coopera- Cooperation Treaty of 19 June 1970236, for which the IPI acts as
 tion Treaty
-234
+237
 
 Receiving Office, Designated Office or Elected Office.
 
@@ -3405,39 +3410,39 @@ Cooperation Treaty or this Title provide otherwise.
 
 takes precedence over this Act.
 
-228
-229
-230
 231
 232
 233
 234
+235
+236
+237
 
-48
-
-Inserted by No 1 of the Federal Act of 17 Dec. 1976, in force since 1 June 1978
+Inserted by No 1 of the FA of 17 Dec. 1976, in force since 1 June 1978
 (AS 1977 1997; BBl 1976 II 1).
-Inserted by No I of the Federal Act of 17 Dec. 1976, in force since 1 June 1978
+Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978
 (AS 1977 1997; BBl 1976 II 1).
-Inserted by No I of the Federal Act of 17 Dec. 1976, in force since 1 June 1978
+Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978
 (AS 1977 1997, 1978 550; BBl 1976 II 1).
-Inserted by No I of the Federal Act of 17 Dec. 1976, in force since 1 June 1978
+Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978
 (AS 1977 1997, 1978 550; BBl 1976 II 1).
-Inserted by No I of the Federal Act of 17 Dec. 1976, in force since 1 June 1978
+Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978
 (AS 1977 1997, 1978 550; BBl 1976 II 1).
 SR 0.232.141.1
-Amended by No I of the Federal Act of 3 Feb. 1995, in force since 1 Sept. 1995
+Amended by No I of the FA of 3 Feb. 1995, in force since 1 Sept. 1995
 (AS 1995 2879; BBl 1993 III 706).
+
+49
 
 232.14
 
-Patents Act
+Industrial Property
 
 Section 2
 
-Applications filed in Switzerland235
+Applications filed in Switzerland238
 
-Art. 132236
+Art. 132239
 A. Receiving
 Office
 
@@ -3445,7 +3450,7 @@ The Institute acts as Receiving Office under Article 2 of the Patent
 Cooperation Treaty in respect of international applications filed by
 Swiss nationals or persons having their principle place of business or
 domicile in Switzerland.
-Art. 133237
+Art. 133240
 
 B. Procedure
 
@@ -3458,8 +3463,8 @@ the international application shall give rise to the payment of a transmittal fe
 3 Article 13 does not apply.
 
 Section 3
-Applications designating Switzerland; Elected Office238
-Art. 134239
+Applications designating Switzerland; Elected Office241
+Art. 134242
 A. Designated
 Office and
 Elected Office
@@ -3469,55 +3474,55 @@ Article 2 of the Patent Cooperation Treaty in respect of international
 applications which seek protection for an invention in Switzerland,
 where such applications do not have the effect of a European patent
 application.
-Art. 135240
+Art. 135243
 
 B. Effects of the
 international
 application
 I. Principle
 
-235
-236
-237
 238
-
 239
-
 240
+241
+
+242
+
+243
+
+50
 
 An international application for which the IPI acts as Designated
 Office has the same effect in Switzerland as a Swiss patent applica-
 
-Inserted by No I of the Federal Act of 17 Dec. 1976, in force since 1 June 1978
+Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978
 (AS 1977 1997 1978 550; BBl 1976 II 1).
-Inserted by No I of the Federal Act of 17 Dec. 1976, in force since 1 June 1978
+Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978
 (AS 1977 1997, 1978 550; BBl 1976 II 1).
-Inserted by No I of the Federal Act of 17 Dec. 1976, in force since 1 June 1978
+Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978
 (AS 1977 1997, 1978 550; BBl 1976 II 1).
-Inserted by No I of the Federal Act of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1).
-Amended by No I of the Federal Act of 3 Feb. 1995, in force since 1 Sept. 1995
+Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Amended by
+No I of the FA of 3 Feb. 1995, in force since 1 Sept. 1995
 (AS 1995 2879; BBl 1993 III 706). .
-Inserted by No I of the Federal Act of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1).
-Amended by No I of the Federal Act of 3 Feb. 1995, in force since 1 Sept. 1995
+Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Amended by
+No I of the FA of 3 Feb. 1995, in force since 1 Sept. 1995
 (AS 1995 2879; BBl 1993 III 706).
-Inserted by No I of the Federal Act of 17 Dec. 1976, in force since 1 June 1978
+Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978
 (AS 1977 1997, 1978 550; BBl 1976 II 1).
-
-49
 
 232.14
 
-Industrial Property
+Patents Act
 
 tion filed in due form with the IPI if a filing date has been assigned to
 it.
-Art. 136241
+Art. 136244
 II. Right of
 Priority
 
 The right of priority under Article 17 may also be claimed for an
 international application if the first application has been filed in Switzerland or only in respect of Switzerland.
-Art. 137242
+Art. 137245
 
 III. Provisional
 protection
@@ -3525,7 +3530,7 @@ protection
 Articles 111 and 112 of this Act apply by analogy to international
 applications published under Article 21 of the Patent Cooperation Treaty
 for which the IPI is the Designated Office.
-Art. 138243
+Art. 138246
 
 C. Formal
 requirements
@@ -3548,22 +3553,20 @@ d.
 file a translation in an official Swiss language, provided the
 international application is not made in such a language.
 
-Art. 139244
+Art. 139247
 D. …
 
-Art. 140245
+Art. 140248
 E. Prohibition of
 double patenting
 
-241
-242
-243
-
 244
-
 245
+246
 
-50
+247
+
+248
 
 1 Where, in respect of one and the same invention, two patents
 having the same priority date have been granted to the same inventor or to his successor in title, the patent resulting from the national
@@ -3572,38 +3575,46 @@ resulting from the international application, irrespective of whether the
 priority of the national application is claimed for the patent resulting
 from the international application or whether the priority of the interna-
 
-Inserted by No I of the Federal Act of 17 Dec. 1976, in force since 1 June 1978
+Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978
 (AS 1977 1997, 1978 550; BBl 1976 II 1).
-Inserted by No I of the Federal Act of 17 Dec. 1976, in force since 1 June 1978
+Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978
 (AS 1977 1997, 1978 550; BBl 1976 II 1).
-Inserted by No I of the Federal Act of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1).
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Inserted by No I of the Federal Act of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1).
-Repealed by No I of the Federal Act of 22 June 2007, with effect from 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Inserted by No I of the Federal Act of 17 Dec. 1976, in force since 1 June 1978
+Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Amended by
+No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551;
+BBl 2006 1).
+Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Repealed by
+No I of the FA of 22 June 2007, with effect from 1 July 2008 (AS 2008 2551;
+BBl 2006 1).
+Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978
 (AS 1977 1997, 1978 550; BBl 1976 II 1).
+
+51
 
 232.14
 
-Patents Act
+Industrial Property
 
 tional application is claimed for the patent resulting from the national
 application.
 2 Article 27 applies accordingly.
 
-Seventh Title246 Supplementary Protection Certificates247
+Seventh Title249 Supplementary Protection Certificates250
 Section 1
 Supplementary Protection Certificates for
-Medicinal Products248
-Art. 140a249
+Medicinal Products251
+Art. 140a252
 A. Principle
 
 1 The Institute shall on application grant a supplementary protection
 
 certificate (certificate) for the active ingredients or combination of
-active ingredients of medicinal products.
+active ingredients of medicinal products. A certificate will only be
+issued if no paediatric supplementary protection certificate in accordance with Article 140t paragraph 1 is available.253
+1bis An active ingredient is a substance of chemical or biological origin
+contributing to the composition of a medicinal product which has a
+medicinal effect on the organism. An active ingredient composition is
+a combination of several substances, all of which have a medicinal
+effect on the organism.254
 2 Active ingredients or combinations of active ingredients are referred
 
 to in this Section as products.
@@ -3614,57 +3625,56 @@ B. Conditions
 
 a.
 
+249
+250
+251
+252
+253
+254
+
+52
+
 the product as such, a process for manufacturing it or a use of
 it is protected by a patent;
 
-b.
+Inserted by No 1 of the FA of 3 Feb. 1995, in force since 1 Sept. 1995
+(AS 1995 2879; BBl 1993 III 706).
+Amended by No I of the FA of 9 Oct. 1998, in force since 1 May 1999
+(AS 1999 1363; BBl 1998 1633).
+Inserted by No I of the FA of 9 Oct. 1998, in force since 1 May 1999
+(AS 1999 1363; BBl 1998 1633).
+Amended by No I of the FA of 9 Oct. 1998, in force since 1 May 1999
+(AS 1999 1363; BBl 1998 1633).
+Second sentence inserted by Annex No 2 of the FA of 18 March 2016, in force since 1
+Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+Inserted by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
 
-official authorisation has been granted for placing the product
-on the market in Switzerland as a medicinal product.
+232.14
 
-2 It is granted based on the first authorisation.
+Patents Act
+
+b.255 a medicinal product containing the product is authorised in
+Switzerland in accordance with Article 9 of the Therapeutic
+Products Act (TPA) of 15 December 2000.256
+2 It is granted based on the first authorisation.257
 
 Art. 140c
 C. Right
 
 1 The proprietor of the patent has the right to the certificate.
-2 Only one certificate shall be granted for each product.250
+2 Only one certificate shall be granted for each product.258
 3 In the event that two or more proprietors of a patent file applications
 
 for the same product based on different patents and no certificate has
-yet been granted, the certificate may be granted to each applicant.251
-246
-247
-248
-249
-250
-251
-
-Inserted by No 1 of the Federal Act of 3 Feb. 1995, in force since 1 Sept. 1995
-(AS 1995 2879; BBl 1993 III 706).
-Amended by No I of the Federal Act of 9 Oct. 1998, in force since 1 May 1999
-(AS 1999 1363; BBl 1998 1633).
-Inserted by No I of the Federal Act of 9 Oct. 1998, in force since 1 May 1999
-(AS 1999 1363; BBl 1998 1633).
-Amended by No I of the Federal Act of 9 Oct. 1998, in force since 1 May 1999
-(AS 1999 1363; BBl 1998 1633).
-Inserted by No I of the Federal Act of 9 Oct. 1998, in force since 1 May 1999
-(AS 1999 1363; BBl 1998 1633).
-Inserted by No I of the Federal Act of 9 Oct. 1998, in force since 1 May 1999
-(AS 1999 1363; BBl 1998 1633).
-
-51
-
-232.14
-
-Industrial Property
-
+yet been granted, the certificate may be granted to each applicant.259
 Art. 140d
 D. Subjectmatter of
 protection and
 effects
 
 1 The protection of a certificate extends, within the limits of the scope
+
 of protection conferred by the patent, to any use of the product as a
 medicinal product that has been authorised before the expiry of the
 certificate.
@@ -3678,15 +3688,41 @@ protection
 1 The certificate takes effect on expiry of the maximum term of the
 
 patent for a period equal to the period which elapses between the date
-of filing under Article 56 and the date of the first authorisation to
-place the product on the market as a medicinal product in Switzerland,
-minus five years.
+of filing under Article 56 and the date of the first authorisation of the
+medicinal product containing the product in Switzerland, minus five
+years.260
 2 It is valid for no more than five years.
-3 The Federal Council may specify that the authorisation granted in
+3 The Federal Council may specify that the authorisation of a medici-
 
-the European Economic Area (EEA) constitutes the first authorisation
-within the meaning of paragraph 1 if it is granted earlier than the first
-authorisation in Switzerland.
+nal product containing the product granted in the European Economic
+Area (EEA) constitutes the first authorisation within the meaning of
+
+255
+256
+257
+258
+259
+260
+
+Amended by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+SR 812.21
+Amended by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Inserted by No I of the FA of 9 Oct. 1998, in force since 1 May 1999
+(AS 1999 1363; BBl 1998 1633).
+Inserted by No I of the FA of 9 Oct. 1998, in force since 1 May 1999
+(AS 1999 1363; BBl 1998 1633).
+Amended by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+
+53
+
+232.14
+
+Industrial Property
+
+paragraph 1 if it is granted earlier than the first authorisation in Switzerland.261
 Art. 140f
 F. Time limit for
 filing the
@@ -3696,12 +3732,13 @@ application
 
 a.
 
-within six months of the first authorisation to place the product on the market in Switzerland as a medicinal product;
+within six months of the first authorisation of a medicinal
+product containing the product in Switzerland;
 
 b.
 
 within six months of the grant of the patent if this was granted
-later than the first authorisation.
+later than the first authorisation.262
 
 2 In the event that the time limit is not met, the IPI shall refuse the
 
@@ -3720,18 +3757,8 @@ Art. 140h
 renewal fees.
 2 The renewal fees must be paid in advance in one single payment for
 
-the full term of the certificate.252
-3 …253
-252
-
-52
-
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-
-232.14
-
-Patents Act
+the full term of the certificate.263
+3 …264
 
 Art. 140i
 I. Premature
@@ -3748,21 +3775,45 @@ b.
 
 the annual fees have not been paid in due time;
 
-c.
+c.265 all authorisations of medicinal products containing the product
+are recalled (Art. 16a TPA266).2 If all authorisations are sus-
 
-the authorisation to place the product on the market as a medicinal product is withdrawn.
+261
+262
+263
+264
+265
+266
 
-2 If the authorisation is suspended, the certificate is also suspended.
+54
 
-Suspension does not interrupt the term of the certificate.
-3 The authority that grants authorisations shall notify the IPI of any
-withdrawal or suspension of the authorisation.
+Amended by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Amended by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Amended by No I of the FA of 22 June 2007, in force since 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+Repealed by No I of the FA of 22 June 2007, with effect from 1 July 2008
+(AS 2008 2551; BBl 2006 1).
+Amended by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+SR 812.21
+
+232.14
+
+Patents Act
+
+pended, the certificate is also suspended. Suspension does not
+interrupt the term of the certificate.267
+3 The Swiss Agency for Therapeutic Products shall notify the IPI of any
+
+withdrawal or suspension of the authorisations.268
 Art. 140k
 K. Nullity
 
 1 The certificate is null and void where:
 
-a.254 it was granted contrary to Article 140b, Article 140c paragraph 2, Article 146 paragraph 1 or Article 147 paragraph 1;
+a.269 it was granted contrary to Article 140b, Article 140c paragraph 2, Article 146 paragraph 1 or Article 147 paragraph 1;
 b.
 
 the patent lapses before its maximum term expires (Article
@@ -3796,20 +3847,7 @@ publications
 
 certificates and for their entry in the Patent Register and the IPI’s
 publications.
-2 It shall take account of the regulations of the European Community.
-
-253
-
-Repealed by No I of the Federal Act of 22 June 2007, with effect from 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-254 Amended by No I of the Federal Act of 9 October 1998, in force since 1 May 1999
-(AS 2008 2551; BBl 1998 1633).
-
-53
-
-232.14
-
-Industrial Property
+2 It shall take account of the regulations of the European Union.270
 
 Art. 140m
 M. Applicable
@@ -3819,21 +3857,254 @@ Insofar as the provisions concerning the certificate do not contain any
 regulations, the provisions of the first, second, third and fifth Titles of
 this Act apply by analogy.
 
-Section 2255
-Supplementary Protection Certificates for Plant
-Protection Products
+267
+
+Amended by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+268 Amended by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+269 Amended by No I of the FA of 9 Oct. 1998, in force since 1 May 1999
+(AS 1999 1363; BBl 1998 1633).
+270 Amended by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+
+55
+
+232.14
+
+Industrial Property
+
+Section 2271
+Extension of the Term of Supplementary Protection
+Certificates for Medicinal Products
 Art. 140n
+A. Requirements
+
+1 The IPI shall extend the term of protection (Art. 140e) of certificates
+issued by six months if the authorisation (Art. 9 TPA272) of a medicinal product containing the product:
+
+a.
+
+contains confirmation that the information on the medicinal
+product reflects the results of all studies performed in accordance with the paediatric test concept (Art. 11 para. 2 let. a no 6
+TPA) considered in the authorisation process; and
+
+b.
+
+was applied for no later than six months after the application
+for initial authorisation in the European Economic Area of a
+medicinal product containing the product in which the corresponding medicinal product information reflects the results of
+all studies performed in accordance with the paediatric test
+concept considered for the authorisation.
+
+2 A certificate’s term of protection may only be extended once.
+
+Art. 140o
+B. Deadline for
+submitting an
+application
+
+1 An application to extend a certificate’s term of protection may be
+
+made with the application for issuance of a certificate at the earliest
+and two years before the certificate expires at the latest.
+2 If the deadline is not respected, the IPI shall reject the application.
+
+Art. 140p
+C. Extension of
+term of protection
+
+The IPI shall extend the term of protection of the certificate by entering this in the Patent Register.
+Art. 140q
+
+D. Fee
+
+A fee shall be paid to extend a certificate’s term of protection.
+
+E. Revocation
+
+1 The IPI may revoke the extension of a certificate’s term of protection
+
+Art. 140r
+if this was granted in contravention of Article 140n or if it subsequently contravenes Article 140n.
+271
+
+Inserted by No I of the FA of 9 Oct. 1998 (AS 1999 1363; BBl 1998 1633). Amended by
+Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018
+3575; BBl 2013 1).
+272 SR 812.21
+
+56
+
+232.14
+
+Patents Act
+
+2 Any person may lodge a request with the IPI for the extension of a
+
+term of protection to be revoked.
+Art. 140s
+F. Procedure,
+register,
+publications
+
+1 The Federal Council shall regulate the procedure for extending the
+
+terms of protection of certificates, for registering them in the Patent
+Register and for publication by the IPI.
+2 It shall take into account European Union regulations.
+
+Section 2a273
+Paediatric Supplementary Protection Certificates for
+Medicinal Products
+Art. 140t
+A. Requirements
+
+1 Upon
+
+application the IPI shall issue a paediatric supplementary
+protection certificate (paediatric certificate) for active ingredients or
+active ingredient compositions of medicinal products with a protection
+period of six months from the expiry of the longest term of the patent,
+provided the authorisation (Art. 9 TPA274) of a medicinal product
+containing the product:
+a.
+
+contains confirmation that the information on the medicinal
+product reflects the results of all studies performed in accordance with the paediatric test concept (Art. 11 para. 2 let. a no 6
+TPA) considered in the authorisation process; and
+
+b.
+
+was applied for no later than six months after the application
+for initial authorisation in the European Economic Area of a
+medicinal product containing the product in which the corresponding medicinal product information reflects the results of
+all studies performed in accordance with the paediatric test
+concept considered for the authorisation.
+
+2 A paediatric certificate shall only be issued if no supplementary
+
+protection certificate in accordance with Article 140a exists.
+3 Article 140b paragraph 1 applies mutatis mutandis.
+4 The term of protection of a paediatric certificate may not be extend-
+
+ed.
+Art. 140u
+B. Claim
+
+1 The patent holder has a claim to the paediatric certificate.
+
+273
+
+Inserted by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+274 SR 812.21
+
+57
+
+232.14
+
+Industrial Property
+
+2 The paediatric certificate shall be issued once only for each product.
+3 If however owing to the existence of different patents several patent
+
+holders submit an application for the same product, the paediatric
+certificate may be issued to each applicant if the addressee’s consent is
+provided with the confirmation in accordance with Article 140t paragraph 1 letter a.
+Art. 140v
+C. Deadline for
+submitting an
+application
+
+1 The application for the grant of a paediatric certificate may be made
+
+two years before the end of the maximum term of the patent at the
+latest.
+2 If the deadline is not respected, the IPI shall reject the application.
+
+Art. 140w
+D. Fee
+
+A fee shall be paid for the paediatric certificate.
+
+E. Nullity
+
+1 The paediatric certificate is null and void when:
+
+Art. 140x
+a.
+
+it is issued in contravention of Article 140t or if it subsequently contravenes Article 140t;
+
+b.
+
+it is issued in contravention of Article 140u paragraph 2;
+
+c.
+
+the patent lapses before the end of its maximum term (Art.
+15);
+
+d.
+
+the patent is found to be null and void;
+
+e.
+
+the patent is limited to such an extent that its claims no longer
+cover the product for which the paediatric certificate was
+granted;
+
+f.
+
+after the patent has lapsed, there are grounds which would
+have justified a declaration of nullity under letter d or a limitation under letter e.
+
+2 Any person may bring an action for the paediatric certificate to be
+
+declared null and void before the authority competent to declare the
+patent null and void.
+Art. 140y
+F. Procedure,
+register,
+publications,
+applicable law
+
+58
+
+Articles 140a paragraph 1bis and 2, 140d, 140g, 140i, 140l paragraph 1
+and 140m apply mutatis mutandis.
+
+232.14
+
+Patents Act
+
+Section 3275
+Supplementary Protection Certificates for Plant Protection
+Products
+Art. 140z
 1 The Institute shall on application grant a supplementary protection
 
 certificate (certificate) for active ingredients or combination of active
 ingredients of plant protection products.
-2 Articles 140a paragraph 2 to 140m apply by analogy.
+2 Articles 140a paragraph 2 and 140b to 140m apply by analogy.
+3 Ingredients are substances and microorganisms, including viruses,
+
+with a general or specific effect:
+a.
+
+against harmful organisms;
+
+b.
+
+on plants, parts of plants or plant products.
 
 Final Title
 
-Final and Transitional Provisions256
+Final and Transitional Provisions276
 
-Art. 141257
+Art. 141277
 A. Implementing
 measures
 
@@ -3843,47 +4114,47 @@ this Act.
 2 It may, in particular, enact regulations on the formation of the exam-
 
 ining sections and opposition divisions, on the scope of their business
-and procedures as well as on time limits and fees.258
-Art. 142259
+and procedures as well as on time limits and fees.278
+Art. 142279
 B. Transition
 from the old to
 the new law
 I. Patents
 
-255
-256
-257
-258
-259
+275
+276
+277
+278
+279
 
-260
-
-54
+280
 
 Patents that have not yet lapsed when the Amendment to this Act of
 22 June 2007 comes into force are subject to the new law from that
 date. Grounds for nullity continue to be governed by the previous
-law.260
+law.280
 
-Inserted by No I of the Federal Act of 9 Oct. 1998, in force since 1 May 1999
-(AS 1999 1363; BBl 1998 1633).
-Amended by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
+Inserted by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
 (AS 1977 1997; BBl 1976 II 1).
-Inserted by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
+Inserted by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
 (AS 1977 1997; BBl 1976 II 1).
 Amended by Annex No 23 of Administrative Court Act of 17 June 2005, in force since
 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-Inserted by No I of the Federal Act of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1).
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008 (AS
-2008 2551; BBl 2006 1).
+Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Amended by
+No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551;
+BBl 2006 1).
 Second sentence inserted by Annex No 3 of the Patent Attorney Act of 20 March 2009, in
 force since 1 July 2011 (AS 2011 2259; BBl 2008 407).
 
+59
+
 232.14
 
-Patents Act
+Industrial Property
 
-Art. 143261
+Art. 143281
 II. Patent
 applications
 
@@ -3902,8 +4173,8 @@ b.
 patentability, if the requirements are more favourable under
 the previous law.
 
-Art. 144262
-Art. 145263
+Art. 144282
+Art. 145283
 III. Liability
 under civil law
 
@@ -3913,8 +4184,8 @@ time of the act concerned.
 2 Article 75 and Article 77 paragraph 5 apply only to licence agree-
 
 ments that have been concluded or confirmed after the Amendment to
-this Act of 22 June 2007 comes into force.264
-Art. 146265
+this Act of 22 June 2007 comes into force.284
+Art. 146285
 C. Supplementary protection
 certificates for
 plant protection
@@ -3926,7 +4197,7 @@ into force
 1A
 
 supplementary protection certificate may be granted for any
-product which, on the Amendment to this Act of 9 October 1998266
+product which, on the Amendment to this Act of 9 October 1998286
 coming into force, is protected by a patent and for which an authorisation
 to place it on the market in accordance with Article 140b was granted
 after 1 January 1985.
@@ -3935,45 +4206,45 @@ six months of the Amendment to this Act of 9 October 1998 coming
 into force. In the event that the time limit is not met, the IPI shall
 refuse the application.
 
-261
+281
 
-262
+282
 
-263
-264
-265
+283
+284
+285
 
-266
+286
 
-Inserted by No I of the Federal Act of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1).
-Amended by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Inserted by No I of the Federal Act of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1).
-Repealed by No I of the Federal Act of 22 June 2007, with effect from 1 July 2008
-(AS 2008 2551; BBl 2006 1).
-Inserted by No I of the Federal Act of 17 Dec. 1976, in force since 1 Jan. 1978
+60
+
+Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Amended by
+No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551;
+BBl 2006 1).
+Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Repealed by
+No I of the FA of 22 June 2007, with effect from 1 July 2008 (AS 2008 2551;
+BBl 2006 1).
+Inserted by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978
 (AS 1977 1997; BBl 1976 II 1).
-Inserted by No I of the Federal Act of 22 June 2007, in force since 1 July 2008
+Inserted by No I of the FA of 22 June 2007, in force since 1 July 2008
 (AS 2008 2551; BBl 2006 1).
-Inserted by No I of the Federal Act of 3 Feb. 1995 (AS 1995 2879; BBl 1993 III 706).
-Amended by No I of the Federal Act of 9 Oct. 1998, in force since 1 May 1999
+Inserted by No I of the FA of 3 Feb. 1995 (AS 1995 2879; BBl 1993 III 706). Amended
+by No I of the FA of 9 Oct. 1998, in force since 1 May 1999
 (AS 1999 1363; BBl 1998 1633).
 AS 1999 1363
 
-55
-
 232.14
 
-Industrial Property
+Patents Act
 
-Art. 147267
+Art. 147287
 II. Lapsed
 patents
 
 1 Certificates may also be granted on the basis of patents that have
 
 lapsed at the end of their maximum term between 8 February 1997
-and the Amendment to this Act of 9 October 1998268 coming into
+and the Amendment to this Act of 9 October 1998288 coming into
 force.
 2 The term of protection of the certificate is calculated in accordance
 with Article 140e; its effects do not begin until the publication of the
@@ -3986,11 +4257,11 @@ time limit is not met, the IPI shall refuse the application.
 
 period between the lapse of the patent and the publication of the
 application.
-Art. 148269
+Art. 148289
 D. Transitional
 1 No translation of the patent specifications under Article 113 paraprovisions on the
 Amendment to
-graph 1270 is required for European patents which are not published in
+graph 1290 is required for European patents which are not published in
 the Patents Act
 of 16 December one of the official Swiss languages if the mention of the grant of the
 2005
@@ -4001,32 +4272,30 @@ or in the case of a limitation of the patent the mention of the limitation
 has been published in the European Patent Bulletin less than three
 months prior to the Amendment to this Act of 16 December 2005
 coming into force.
-2 Articles 114271 and 116272 also apply after the Amendment to this
+2 Articles 114291 and 116292 also apply after the Amendment to this
 Act of 16 December 2005 comes into force to translations which have
-either been sent to the defendant in accordance with Article 112273, or
+either been sent to the defendant in accordance with Article 112293, or
 made public by the IPI or which have been submitted to the IPI under
-Article 113274.
+Article 113294.
 
-267
+287
 
-268
-269
+288
+289
 
-270
-271
-272
-273
-274
+290
+291
+292
+293
+294
 
-56
-
-Inserted by No I of the Federal Act of 3 Feb. 1995 (AS 1995 2879; BBl 1993 III 706).
-Amended by No I of the Federal Act of 9 Oct. 1998, in force since 1 May 1999
+Inserted by No I of the FA of 3 Feb. 1995 (AS 1995 2879; BBl 1993 III 706). Amended
+by No I of the FA of 9 Oct. 1998, in force since 1 May 1999
 (AS 1999 1363; BBl 1998 1633).
-AS 1999 1363; BBl 1998 1633
-Inserted by Art. 2 of the Federal Decree of 16 Dec. 2005 on the Approval of the
-Agreement on the Application of Article 65 of the European Patent Convention and on the
-Amendment of the Patents Act, in force since 1 May 2008 (AS 2008 1739;
+AS 1999 1363
+Inserted by Art. 2 of the FD of 16 Dec. 2005 on the Approval of the Agreement on the
+Application of Article 65 of the European Patent Convention and on the Amendment of
+the Patents Act, in force since 1 May 2008 (AS 2008 1739;
 BBl 2005 3773).
 AS 1977 1997
 AS 1977 1997, 1999 1363
@@ -4034,24 +4303,48 @@ AS 1977 1997
 AS 1977 1997, 1999 1363
 AS 1977 1997, 1995 2879, 2007 6479
 
-232.14
-
-Patents Act
-
-Commencement date: 1 January 1956275
-Art. 89 para. 2, Art. 90 para. 2 and 3, Art. 91 para. 2 and 3, Art. 96 para. 1 and
-3, Art. 101 para. 1, Art. 105 para. 3: 1 October 1959276
-
-275
-276
-
-Federal Council Decree of 18 Oct. 1955
-Federal Council Decree of 8 Sept. 1959
-
-57
+61
 
 232.14
-
-58
 
 Industrial Property
+
+Art. 149295
+E. Transitional
+provisions to the
+amendment of
+18 March 2016
+of the Patent Act
+
+1 For a period of five years after the entry into force of the amendment
+
+of 18 March 2016296 to this Act the application for renewal of the term
+of protection of a certificate may be submitted no later than six
+months before its expiry.
+2 For a period of five years after the entry into force of this amend-
+
+ment the application for a paediatric certificate may be made at the
+latest six months before the end of the maximum term of the patent.
+3 If the authorisation (Art. 9 TPA297) of a medicinal product containing the product (Art. 140n para. 1 introductory sentence and 140t para.
+1 introductory sentence) is applied for within six months of the entry
+into force of this amendment, then Articles 140n paragraph 1 letter b
+and 140t paragraph 1 letter b do not apply.
+
+Commencement date: 1 January 1956298
+Art. 89 para. 2, 90 para. 2 and 3, 91 para. 2 and 3, 96 para. 1 and 3, 101 para. 1,
+105 para. 3: 1 October 1959299
+
+295
+296
+297
+298
+299
+
+62
+
+Inserted by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019
+(AS 2017 2745, 2018 3575; BBl 2013 1).
+AS 2017 2745
+SR 812.21
+FCD of 18 Oct. 1955.
+FCD of 8 Sept. 1959 (RU 1995 861).
