@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "735"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/735/versions/3216/show_as_json"
+version: "2019-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/735/versions/3435/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11384"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Planungs- und Baugesetz
 
 (PBG)
 
-vom 07.03.1989 (Stand 01.01.2018)
+vom 07.03.1989 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -1512,31 +1512,13 @@ beschliesst:
 
 <sup>1</sup> Räume, die zum Aufenthalt von Menschen bestimmt sind, dürfen erst bezogen werden, wenn sie fertiggestellt und genügend ausgetrocknet sind, der Anschluss an die Trinkwasserversorgung und die Kanalisation vollzogen ist, keine Gefahr für Gesundheit und Sicherheit der Bewohner besteht und die Bedingungen und Auflagen der Baubewilligung, soweit möglich, erfüllt sind.
 
-## 5.8 Energie
+## 5.8 … \*
 
-###### § 163 Ausnützung der Energie
+###### § 163 \* …
 
-<sup>1</sup> Gesamtüberbauungen und Einzelbauten sind so zu erstellen, dass sie mit möglichst geringem Aufwand an Energie wirtschaftlich genutzt werden können und die Umweltbelastung möglichst klein gehalten wird.
+###### § 164 \* …
 
-<sup>2</sup> Bei der Planung von Gesamtüberbauungen und Einzelbauten ist der Einfluss von Besonnung, Wind, Höhenlage, Nutzung, Form der Bauten usw. auf den Wärmehaushalt angemessen zu berücksichtigen.
-
-###### § 164 Isolation gegen Wärmeverlust
-
-<sup>1</sup> Neubauten müssen die vorgeschriebenen Mindestanforderungen an die Wärmeisolation erfüllen.
-
-<sup>2</sup> Bei erheblichen Änderungen an bestehenden Bauten, welche die Mindestanforderungen an die Wärmeisolation nicht erfüllen, ist die Wärmeisolation zu verbessern, soweit dadurch weder wesentliche Nachteile noch unzumutbare Kosten entstehen. Dabei sind die für Neubauten geltenden Vorschriften sinngemäss anzuwenden. Abweichungen von diesen Vorschriften sind bei Einreichung des Baugesuches schriftlich zu begründen.
-
-<sup>3</sup> Der Regierungsrat regelt in einer Verordnung die Mindestanforderungen an die Wärmeisolation der Bauten. Er kann für bestimmte Bauten und Anlagen einen vereinfachten Nachweis vorsehen. \*
-
-###### § 165 \* Gemeinsame Heizzentralen und Fernheizwerke
-
-<sup>1</sup> Bei Überbauungen mit mehr als 3000 m² anrechenbarer Geschossfläche kann die Gemeinde verlangen, dass eine Heizungsanlage mit gemeinsamer Zentrale erstellt wird, auch wenn sich das Bauland im Eigentum verschiedener Grundeigentümer befindet. Bei besonderen Verhältnissen wie starker Wohndichte, ungünstigen lufthygienischen oder energietechnischen Voraussetzungen kann sie dies bereits für Überbauungen mit einer kleineren anrechenbaren Geschossfläche fordern.
-
-<sup>2</sup> Im Einzugsgebiet von Fernheizwerken kann die Gemeinde in der Baubewilligung verlangen, dass Neubauten an diese anzuschliessen sind. Der Anschluss kann nur verfügt werden, wenn die Anschluss- und Betriebsgebühren öffentlicher Fernheizwerke oder die Wärmebezugspreise privater Fernheizwerke angemessen sind.
-
-<sup>3</sup> Die Anschluss- und Betriebsgebühren öffentlicher Fernheizwerke sind in einem rechtsetzenden Erlass der Gemeinde festzulegen. Über die Anschluss- und Betriebsgebühren wird in der Baubewilligung aufgrund der Gemeindevorschriften entschieden.
-
-<sup>4</sup> Die Festlegung und die Erhöhung der Wärmebezugspreise privater Fernheizwerke bedürfen der Bewilligung der Gemeinde.
+###### § 165 \* …
 
 ## 5.9 Hochhäuser
 
@@ -2000,7 +1982,7 @@ Die Gebühren gemäss den Unterabsätzen a und b hat zu bezahlen, wer die entspr
 
 # Anhang 1: Weiter geltende ältere Bestimmungen des PBG[^55]
 
-###### § A1-23 Zweck und Andwendungsbereich der Bauziffern
+###### § A1-23 Zweck und Anwendungsbereich der Bauziffern
 
 <sup>1</sup> Zur Bestimmung der zulässigen maximalen und minimalen Nutzung in den Bauzonen können im Bau- und Zonenreglement Bauziffern festgelegt werden.
 
@@ -2418,8 +2400,12 @@ K 1989 376 | G 1989 97
 | § 161 Abs. 4 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
 | § 161 Abs. 5 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
 | Titel 5.7.4 | 17.06.2013 | 01.01.2014 | geändert | G 2013 490 |
+| Titel 5.8 | 04.12.2017 | 01.01.2019 | aufgehoben | G 2018-055 |
+| § 163 | 04.12.2017 | 01.01.2019 | aufgehoben | G 2018-055 |
+| § 164 | 04.12.2017 | 01.01.2019 | aufgehoben | G 2018-055 |
 | § 164 Abs. 3 | 11.05.1993 | 28.11.1993 | geändert | G 1993 427 |
 | § 165 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
+| § 165 | 04.12.2017 | 01.01.2019 | aufgehoben | G 2018-055 |
 | § 166 | 17.06.2013 | 01.01.2014 | geändert | G 2013 490 |
 | § 166 Abs. 1 | 19.06.2017 | 01.01.2018 | geändert | G 2017-104 |
 | § 166 Abs. 2 | 19.06.2017 | 01.01.2018 | geändert | G 2017-104 |
@@ -2899,6 +2885,10 @@ K 1989 376 | G 1989 97
 | 19.06.2017 | 01.01.2018 | § 208 Abs. 1<sup>bis</sup> | eingefügt | G 2017-104 |
 | 19.06.2017 | 01.01.2018 | § 224 Abs. 2 | eingefügt | G 2017-104 |
 | 19.06.2017 | 01.01.2018 | § 225a | eingefügt | G 2017-104 |
+| 04.12.2017 | 01.01.2019 | Titel 5.8 | aufgehoben | G 2018-055 |
+| 04.12.2017 | 01.01.2019 | § 163 | aufgehoben | G 2018-055 |
+| 04.12.2017 | 01.01.2019 | § 164 | aufgehoben | G 2018-055 |
+| 04.12.2017 | 01.01.2019 | § 165 | aufgehoben | G 2018-055 |
 
 [^1]: GR 1986 725
 [^2]: SRL Nr. 150
