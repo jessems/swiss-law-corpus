@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.450"
 title: "Regolamento concernente le indennità ai dipendenti dello Stato"
 lang: "it"
-version: "2011-09-30"
-source: "https://www.lexfind.ch/tolv/105470/it"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/105472/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20143"
 format: "pdf"
 ---
@@ -16,20 +16,18 @@ concernente le indennità ai dipendenti dello Stato
 (del 27 settembre 2011)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-vista la Legge sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995, la
-Legge sugli stipendi degli impiegati dello Stato e dei docenti del 5 novembre 1954 e la Legge sulle
-competenze organizzative del Consiglio di Stato e dei suoi dipartimenti del 25 giugno 1928,
+viste la legge sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995 (LORD)
+e la legge sugli stipendi degli impiegati dello Stato e dei docenti del 23 gennaio 2017 (LStip),1
 decreta:
 Capitolo primo
 Disposizioni generali
 Campo di applicazione
-Art. 1
+Art. 12
 Riservate le disposizioni specifiche che dispongono altrimenti, il presente regolamento
 si applica:
-a) ai membri del Consiglio di Stato;
-b) ai magistrati dell’ordine giudiziario;
-c) ai dipendenti dello Stato secondo l’Art. 1 LORD;
-d) al personale ausiliario secondo l’Art. 20 LORD.
+a) ai magistrati dell’ordine giudiziario;
+b) ai dipendenti dello Stato secondo l’art. 1 LORD;
+c) al personale ausiliario secondo l’art. 20 LORD.
 Principio e competenze
 1I dipendenti programmano e svolgono le missioni di servizio secondo criteri di
 Art. 2
@@ -51,6 +49,8 @@ presentazione dei giustificativi (pasti esclusi) e non sono versate allorquando 
 da altri enti oppure quando sono state sopportate direttamente dallo Stato.
 5I giustificativi devono essere conservati per un periodo di 10 anni presso i servizi preposti
 all’introduzione dei dati nel sistema informativo.
+6Per il Cancelliere dello Stato il Consiglio di Stato può definire un importo forfetario annuo per
+generi di spese da non giustificare singolarmente ed un elenco di questi generi.3
 Capitolo secondo
 Indennità e rimborsi spesa
 Principio
@@ -62,15 +62,21 @@ stato.
 3In caso di adempimento di compiti particolari (trasferte ordinate a carattere istituzionale o
 rappresentativo), nei giorni di chiusura degli uffici, è riconosciuta la spesa di viaggio dal domicilio
 privato al luogo della missione.
-4Per il rimborso delle spese di viaggio, relative a trasferte con partenze e/o arrivo dal/al domicilio
-privato, indipendentemente dal mezzo di trasporto utilizzato e dal giorno della settimana, viene
-riconosciuta unicamente la distanza chilometrica che oltrepassa quella relativa al normale tragitto
-per recarsi dal domicilio alla sede di servizio e viceversa.
+Ingresso modificato dal R 19.12.2018; in vigore dal 1.1.2019 - BU 2018, 473.
+Art. modificato dal R 19.12.2018; in vigore dal 1.1.2019 - BU 2018, 473.
+3 Cpv. introdotto dal R 19.12.2018; in vigore dal 1.1.2019 - BU 2018, 473.
+1
+2
+
 1
 
 173.450
-5A titolo eccezionale i possessori di abbonamenti arcobaleno acquistati per recarsi dal domicilio
+4Per il rimborso delle spese di viaggio, relative a trasferte con partenze e/o arrivo dal/al domicilio
 
+privato, indipendentemente dal mezzo di trasporto utilizzato e dal giorno della settimana, viene
+riconosciuta unicamente la distanza chilometrica che oltrepassa quella relativa al normale tragitto
+per recarsi dal domicilio alla sede di servizio e viceversa.
+5A titolo eccezionale i possessori di abbonamenti arcobaleno acquistati per recarsi dal domicilio
 privato alla sede di servizio, che sono costretti a utilizzare il veicolo privato per missioni d’ufficio,
 possono esporre le spese relative alla trasferta tra il domicilio privato e il luogo di missione.
 6Per il calcolo delle distanze con il veicolo privato fa stato l’indicatore chilometrico a cura del
@@ -131,14 +137,19 @@ Divisione delle costruzioni (esclusi quelli degli Uffici della direzione lavori 
 fr. 6.60 al giorno;
 c) per le ore effettivamente prestate in galleria durante i lavori di scavo e di rivestimento fr. 3.30
 all’ora;
-d) per le ore effettivamente prestate durante i lavori di costruzione in galleria rivestita e durante i
-lavori di manutenzione nei vani di circolazione e di ventilazione in condizioni disagiate fr. 2.–
-all’ora;
-e) per le ore effettivamente prestate in alta montagna, zona III, sopra i 1500 metri s/m o in casi
-eccezionali in zona di montagna in condizioni disagiate fr. 1.10 all’ora.
+
 2
 
 173.450
+d)
+e)
+
+per le ore effettivamente prestate durante i lavori di costruzione in galleria rivestita e durante i
+lavori di manutenzione nei vani di circolazione e di ventilazione in condizioni disagiate fr. 2.–
+all’ora;
+per le ore effettivamente prestate in alta montagna, zona III, sopra i 1500 metri s/m o in casi
+eccezionali in zona di montagna in condizioni disagiate fr. 1.10 all’ora.
+
 Lavoro festivo
 1Ai dipendenti che per esigenze di servizio e su esplicito ordine del funzionario
 Art. 7
@@ -194,15 +205,15 @@ Termine e pagamento
 Art. 12
 dirigente o del Direttore del Dipartimento o del Cancelliere del Tribunale d’appello, o del
 Procuratore generale e i giustificativi devono venir trasmessi ai servizi preposti all’esecuzione.
+3
+
+173.450
 2Il pagamento avviene a ritmo mensile a cura dell’Ufficio degli stipendi e delle assicurazioni per le
 spese di trasferta e della Sezione delle finanze per le altre indennità.
 3Il dipendente è tenuto a notificare la distinta delle spese e delle indennità entro un termine
 massimo di sei mesi dal momento in cui le stesse si sono verificate pena la perdita del diritto al
 rimborso.
 
-3
-
-173.450
 Capitolo quinto
 Norme finali
 Norma transitoria
@@ -216,10 +227,11 @@ abrogato.
 Entrata in vigore
 Art. 15
 Il presente regolamento è pubblicato sul Bollettino ufficiale delle leggi e degli atti
-esecutivi, ed entra in vigore con effetto immediato.1
+esecutivi, ed entra in vigore con effetto immediato.4
+
 Pubblicato nel BU 2011, 497.
 
-1
+4
 
 4
 
