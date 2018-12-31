@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.261"
 title: "Regierungsratsbeschluss über die Ausrichtung einer Teuerungszulage an das Staatspersonal"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/116321/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/116324/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21235"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Regierungsratsbeschluss über die Ausrichtung einer
 Teuerungszulage an das Staatspersonal
-Vom 22. Oktober 2013 (Stand 1. Januar 2018)
+Vom 22. Oktober 2013 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 5 Abs. 2 des Gesetzes über die Rechtsstellung der Mitglieder
@@ -27,7 +27,7 @@ nalgesetz) vom 21. Oktober 19763),
 beschliesst:
 § 1
 1
-Im 2018 wird auf die Jahresgehälter gemäss Gesetz über das Arbeitsver­
+Im 2019 wird auf die Jahresgehälter gemäss Gesetz über das Arbeitsver­
 hältnis des Staatspersonals vom 1. September 1994 4) eine gegenüber dem
 Vorjahr unveränderte Teuerungszulage ausgerichtet. *
 
@@ -54,6 +54,7 @@ Beschluss
 01.12.2015
 08.11.2016
 31.10.2017
+30.10.2018
 
 2
 
@@ -63,9 +64,11 @@ Inkrafttreten
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2019
 
 Element
 Erlass
+§ 1 Abs. 1
 § 1 Abs. 1
 § 1 Abs. 1
 § 1 Abs. 1
@@ -77,6 +80,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 GS Fundstelle
 GS 2013/060
@@ -84,12 +88,14 @@ GS 2014/056
 GS 2015/059
 GS 2016/042
 GS 2017/040
+GS 2018/034
 
 154.261
 
 Änderungstabelle ­ Nach Artikel
 Element
 Erlass
+§ 1 Abs. 1
 § 1 Abs. 1
 § 1 Abs. 1
 § 1 Abs. 1
@@ -101,6 +107,7 @@ Beschluss
 01.12.2015
 08.11.2016
 31.10.2017
+30.10.2018
 
 Inkrafttreten
 01.01.2014
@@ -108,9 +115,11 @@ Inkrafttreten
 01.01.2016
 01.01.2017
 01.01.2018
+01.01.2019
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -122,5 +131,6 @@ GS 2014/056
 GS 2015/059
 GS 2016/042
 GS 2017/040
+GS 2018/034
 
 3
