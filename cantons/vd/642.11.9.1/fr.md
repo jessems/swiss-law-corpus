@@ -3,68 +3,73 @@ jurisdiction: "VD"
 number: "642.11.9.1"
 title: "RÈGLEMENT sur la détermination de la valeur locative"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/96635/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/96639/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19035"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2018 jusqu'au 31.12.2018 (Actuelle)
+Entrée en vigueur dès le 01.01.2019 jusqu'au 31.12.2019 (Actuelle)
+Document généré le : 13.12.2019
 
 RÈGLEMENT
-642.11.9.1
 sur la détermination de la valeur locative
 (RVLoc)
+
+642.11.9.1
+
 du 11 décembre 2000
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu les articles 25, alinéas 2, 3 et 5, et 263 de la loi du 4 juillet 2000 sur les impôts
-directs cantonaux (LI) [A]
+vu les articles 25, alinéas 2, 3 et 5, et 263 de la loi du 4 juillet 2000 sur les impôts directs
+cantonaux (LI) [A]
 vu le préavis du Département des finances
 
 arrête
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
 Art. 1
-1 Le présent règlement a pour objet la détermination de la valeur locative (art. 25, al. 1
+1 Le présent règlement a pour objet la détermination de la valeur locative (art. 25, al. 1 LI) [A] des
 
-LI) [A] des immeubles dont le contribuable est propriétaire ou usufruitier et qu'il affecte à
-son habitation, à l'exception :
+immeubles dont le contribuable est propriétaire ou usufruitier et qu'il affecte à son habitation, à
+l'exception :
 a.
 
 des immeubles sis à l'étranger;
 
 b.
 
-des constructions présentant des caractéristiques exceptionnelles, telles que
-châteaux, maisons de maître et masures.
+des constructions présentant des caractéristiques exceptionnelles, telles que châteaux, maisons de
+maître et masures.
 
-2 La valeur locative imposable s'élève au 65% de la valeur statistique indexée,
+2 La valeur locative imposable s'élève au 65% de la valeur statistique indexée, déterminée
 
-déterminée conformément au présent règlement.
+conformément au présent règlement.
 
-3 Pour les immeubles cités sous lettres a et b, la valeur locative imposable correspond
+3 Pour les immeubles cités sous lettres a et b, la valeur locative imposable correspond au 65% du loyer
 
-au 65% du loyer que le contribuable aurait dû normalement payer pour disposer des
-locaux dont il s'est réservé la jouissance.
+que le contribuable aurait dû normalement payer pour disposer des locaux dont il s'est réservé la
+jouissance.
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
 Art. 2
 
 2
 
-1 La statistique des loyers servant de base de calcul des valeurs locatives, au sens de
+1 La statistique des loyers servant de base de calcul des valeurs locatives, au sens de l'article 263 LI [A] ,
 
-l'article 263 LI [A] , est fondée sur les données du recensement fédéral des bâtiments et
-logements de 1990 pour les périodes fiscales 2001-2002 et 2003.
+est fondée sur les données du recensement fédéral des bâtiments et logements de 1990 pour les
+périodes fiscales 2001-2002 et 2003.
 
-2 Modifié par le Règlement du 28.01.2004 entré en vigueur le 01.01.2004
+2 Dès la période fiscale 2004, les données du recensement fédéral des bâtiments et logements de 2000
+
+servent de base de calcul des valeurs locatives au sens de l'article 25, alinéas 2 et 3 LI.
+
+2
+
+Modifié par le règlement du 28.01.2004 entré en vigueur le 01.01.2004
 
 1
 
-2 Dès la période fiscale 2004, les données du recensement fédéral des bâtiments et
-
-logements de 2000 servent de base de calcul des valeurs locatives au sens de l'article
-25, alinéas 2 et 3 LI.
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
 Art. 3
@@ -75,19 +80,19 @@ Art. 3
 
 a.
 
-la surface du logement (tableau 1 pour les périodes fiscales 2001-2002 et 2003;
-tableau 1a dès la période fiscale 2004);
+la surface du logement (tableau 1 pour les périodes fiscales 2001-2002 et 2003; tableau 1a dès la
+période fiscale 2004);
 
 b.
 
-l'âge du bâtiment (année de la construction, ou de la dernière rénovation lourde
-ou transformation importante - tableau 2 pour les périodes fiscales 2001-2002 et
-2003; tableau 2a dès la période fiscale 2004);
+l'âge du bâtiment (année de la construction, ou de la dernière rénovation lourde ou transformation
+importante - tableau 2 pour les périodes fiscales 2001-2002 et 2003; tableau 2a dès la période fiscale
+2004);
 
 c.
 
-la commune de situation de l'immeuble (tableau 3 pour les périodes fiscales
-2001-2002 et 2003; tableau 3a dès la période fiscale 2004);
+la commune de situation de l'immeuble (tableau 3 pour les périodes fiscales 2001-2002 et 2003;
+tableau 3a dès la période fiscale 2004);
 
 d.
 
@@ -101,33 +106,67 @@ f.
 
 l'environnement défavorable.
 
-2 La valeur locative de base est établie en fonction de la surface du logement. Elle est
+2 La valeur locative de base est établie en fonction de la surface du logement. Elle est assortie des
 
-assortie des coefficients d'adaptation tenant compte de l'âge du bâtiment, de la
-commune de situation de l'immeuble et du type de logement. Le coefficient d'adaptation
-pour habitat groupé est de 0,9. La valeur locative ainsi que les autres coefficients
-précités sont fixés dans les tableaux annexés au présent règlement.
-3 L'absence manifeste de confort du logement ou un environnement exceptionnellement
+coefficients d'adaptation tenant compte de l'âge du bâtiment, de la commune de situation de
+l'immeuble et du type de logement. Le coefficient d'adaptation pour habitat groupé est de 0,9. La valeur
+locative ainsi que les autres coefficients précités sont fixés dans les tableaux annexés au présent
+règlement.
+3 L'absence manifeste de confort du logement ou un environnement exceptionnellement défavorable
 
-défavorable sont des éléments qui, s'ils sont réalisés, ont chacun pour effet une
-réduction de 10 % de la valeur locative.
-
-2 Modifié par le Règlement du 28.01.2004 entré en vigueur le 01.01.2004
-
-2
+sont des éléments qui, s'ils sont réalisés, ont chacun pour effet une réduction de 10 % de la valeur
+locative.
 
 Art. 4
 
-1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17
+1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18
 
-1 Le taux d'adaptation de la valeur locative fondée sur les données du recensement
+1 Le taux d'adaptation de la valeur locative fondée sur les données du recensement fédéral de 1990 est
 
-fédéral de 1990 est fixé à 23% (indice 123) pour la période fiscale 2001-2002,
-respectivement à 27% (indice 127) pour la période fiscale 2003.
+fixé à 23% (indice 123) pour la période fiscale 2001-2002, respectivement à 27% (indice 127) pour la
+période fiscale 2003.
 
-2 Le taux d'adaptation de la valeur locative fondée sur les données du recensement
+2
+1
+3
+4
+5
+6
+7
+8
+9
+10
+12
+13
+14
+15
+16
+17
+18
 
-fédéral de 2000 est fixé à :
+Modifié par le règlement du 28.01.2004 entré en vigueur le 01.01.2004
+Modifié par le règlement du 19.02.2003 entré en vigueur le 01.01.2003
+Modifié par le règlement du 23.02.2005 entré en vigueur le 01.01.2005
+Modifié par le règlement du 01.02.2006 entré en vigueur le 01.01.2006
+Modifié par le règlement du 21.11.2007 entré en vigueur le 01.01.2008
+Modifié par le règlement du 10.09.2008 entré en vigueur le 01.01.2008
+Modifié par le règlement du 25.02.2009 entré en vigueur le 01.01.2009
+Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
+Modifié par le règlement du 19.01.2011 entré en vigueur le 01.01.2011
+Modifié par le règlement du 19.12.2011 entré en vigueur le 01.01.2012
+Modifié par le règlement du 05.12.2012 entré en vigueur le 01.01.2013
+Modifié par le règlement du 04.12.2013 entré en vigueur le 01.01.2014
+Modifié par le règlement du 26.11.2014 entré en vigueur le 01.01.2015
+Modifié par le règlement du 16.12.2015 entré en vigueur le 01.01.2016
+Modifié par le règlement du 14.12.2016 entré en vigueur le 01.01.2017
+Modifié par le règlement du 06.12.2017 entré en vigueur le 01.01.2018
+Modifié par le règlement du 28.11.2018 entré en vigueur le 01.01.2019
+
+2
+
+2 Le taux d'adaptation de la valeur locative fondée sur les données du recensement fédéral de 2000 est
+
+fixé à :
 -
 
 5 % (indice 105) pour la période fiscale 2004 ;
@@ -168,45 +207,31 @@ fédéral de 2000 est fixé à :
 
 18% (indice 118) pour les périodes fiscales 2015 à 2018.
 
+-
+
+19 % (indice 119) pour la période fiscale 2019.
+
 3…
 4…
 
 Art. 5
-1 Le règlement du 21 novembre 1986 sur la détermination de la valeur locative est
-
-abrogé.
-
-1 Modifié par le Règlement du 19.02.2003 entré en vigueur le 01.01.2003
-2 Modifié par le Règlement du 28.01.2004 entré en vigueur le 01.01.2004
-3 Modifié par le Règlement du 23.02.2005 entré en vigueur le 01.01.2005
-4 Modifié par le Règlement du 01.02.2006 entré en vigueur le 01.01.2006
-5 Modifié par le Règlement du 21.11.2007 entré en vigueur le 01.01.2008
-6 Modifié par le Règlement du 10.09.2008 entré en vigueur le 01.01.2008
-7 Modifié par le Règlement du 25.02.2009 entré en vigueur le 01.01.2009
-8 Modifié par le Règlement du 16.12.2009 entré en vigueur le 01.01.2010
-9 Modifié par le Règlement du 19.01.2011 entré en vigueur le 01.01.2011
-10 Modifié par le Règlement du 19.12.2011 entré en vigueur le 01.01.2012
-12 Modifié par le Règlement du 05.12.2012 entré en vigueur le 01.01.2013
-13 Modifié par le Règlement du 04.12.2013 entré en vigueur le 01.01.2014
-14 Modifié par le Règlement du 26.11.2014 entré en vigueur le 01.01.2015
-15 Modifié par le Règlement du 16.12.2015 entré en vigueur le 01.01.2016
-16 Modifié par le Règlement du 14.12.2016 entré en vigueur le 01.01.2017
-17 Modifié par le Règlement du 06.12.2017 entré en vigueur le 01.01.2018
-
-3
+1 Le règlement du 21 novembre 1986 sur la détermination de la valeur locative est abrogé.
 
 Art. 6
-1 Le Département des finances est chargé de l'exécution du présent règlement qui entre
+1 Le Département des finances est chargé de l'exécution du présent règlement qui entre en vigueur le
 
-en vigueur le 1er janvier 2001.
+1er janvier 2001.
 
 Annexes 11, 16
 1. Tableau 3a Coefficient communal
 
-11 Modifié par le Règlement du 09.05.2012 entré en vigueur le 01.05.2012
-16 Modifié par le Règlement du 14.12.2016 entré en vigueur le 01.01.2017
+11
+16
 
-4
+Modifié par le règlement du 09.05.2012 entré en vigueur le 01.05.2012
+Modifié par le règlement du 14.12.2016 entré en vigueur le 01.01.2017
+
+3
 
 Tableau 3a Coefficient
 communal
