@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.11"
 title: "Universitätsgesetz"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/122285/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/122288/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22064"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ abschliessen.
 Lehrkräfte der Mittelschulen an. Sie arbeitet dabei mit den von der
 für das Bildungswesen zuständigen Direktion bezeichneten Stellen
 zusammen.
-1. 7. 18 - 101
+1. 4. 19 - 104
 
 1
 
@@ -141,7 +141,7 @@ entlöhnt werden.
 2 Der Universitätsrat kann weitere Kategorien von Angehörigen
 des Mittelbaus bilden und bestehende aufheben.
 
-1. 7. 18 - 101
+1. 4. 19 - 104
 
 3
 
@@ -225,7 +225,7 @@ Studienbetriebs erforderlich ist.
 3. die Koordination mit anderen Hochschulträgern gewährleistet ist.
 3 Die Zulassungsbeschränkungen sind für jedes Studienjahr neu
 anzuordnen.
-1. 7. 18 - 101
+1. 4. 19 - 104
 
 5
 
@@ -314,7 +314,7 @@ und Institute
 2 Die Fakultäten verleihen den Doktortitel und andere akademische Grade nach Massgabe der Prüfungs- und Promotionsordnungen.
 3 Die Fakultäten erlassen Studienordnungen und regeln die Weiterbildung.
 
-1. 7. 18 - 101
+1. 4. 19 - 104
 
 7
 
@@ -405,7 +405,7 @@ Universitäre Medizin,
 8. Genehmigung der Anstellung der Verwaltungsdirektorin oder des
 Verwaltungsdirektors,
 
-1. 7. 18 - 101
+1. 4. 19 - 104
 
 9
 
@@ -490,7 +490,7 @@ Organe der Universität,
 Titeln,
 7. Wahl der ständigen Kommissionen der Universität.
 
-1. 7. 18 - 101
+1. 4. 19 - 104
 
 11
 
@@ -561,27 +561,28 @@ Dienstleistungen. Sie ist dabei an die Vorgaben des Konsolidierten
 Entwicklungs- und Finanzplans (KEF) des Regierungsrates gebunden.
 
 B. Mittel der Universität
-§ 39. 1 Der Kanton bewilligt mit einem Globalbudget die Kosten- Staatsmittel
-beiträge für den Betrieb der Universität.
-2 Der Kanton stellt der Universität die Bauten gegen Verrechnung
-der Kapitalkosten zur Verfügung. Er erstellt die Neu-, Um- und
-Erweiterungsbauten. Der Regierungsrat regelt die Zuständigkeiten
-der Baufachorgane.
-3 Der Kanton haftet subsidiär für die Verbindlichkeiten der Universität.
+§ 39.27 1 Der Kanton bewilligt mit einem Globalbudget die Kos- Staatsmittel
+tenbeiträge für den Betrieb der Universität.
+2 Der Kanton haftet subsidiär für die Verbindlichkeiten der Universität.
+§ 39 a.26 1 Der Kanton stellt der Universität die Bauten gegen Ver- Bauten
+rechnung der Kapitalkosten zur Verfügung.
+a. Grundsatz
+2 Der Regierungsrat schliesst mit der Universität eine Vereinbarung
+über die Anforderungen an die universitären Bauten ab. Die Vereinbarung bedarf der Genehmigung des Kantonsrates.
+§ 39 b.26 1 Die Universität erstellt eine langfristige Investitionspla- b. Planung und
+Erstellung
+nung.
+2 Sie beauftragt in der Regel den Kanton mit der Erstellung von
+Neu-, Um- und Erweiterungsbauten. Sie schliesst mit dem Kanton eine
+Vereinbarung über die Zusammenarbeit ab.
+§ 39 c.26 Der Regierungsrat erlässt eine Verordnung über die c. Verordnung
+Grundzüge der Investitionsplanung und der Vereinbarungen sowie über
+das Verfahren. Die Verordnung bedarf der Genehmigung des Kantonsrates.
 § 40. 1 Die finanzielle Unterstützung der Universität durch Dritte Drittmittel
 sowie die Erbringung von Dienstleistungen zugunsten Dritter dürfen und Dienstleistungen
 die Freiheit von Forschung und Lehre nicht beeinträchtigen.
-2 Das Finanzreglement regelt die Grundsätze für den Einsatz von
-Drittmitteln und für die Erbringung von Dienstleistungen zugunsten
-Dritter.
-3 Dienstleistungen sind in der Regel mindestens kostendeckend in
-Rechnung zu stellen.
-§ 41. 1 Der Universitätsrat setzt Immatrikulations-, Semester- Studienund Prüfungsgebühren fest. Diese tragen zur Deckung der Kosten bei. und PrüfungsSie sind unter Berücksichtigung der an den anderen schweizerischen gebühren
-Universitäten geltenden Ansätze und unter der Wahrung des gleichen
-Zugangs aller Personen mit der nötigen Vorbildung zur Universität zu
-bemessen.
 
-1. 7. 18 - 101
+1. 4. 19 - 104
 
 13
 
@@ -589,6 +590,19 @@ bemessen.
 
 Universitätsgesetz (UniG)
 
+2 Das Finanzreglement regelt die Grundsätze für den Einsatz von
+Drittmitteln und für die Erbringung von Dienstleistungen zugunsten
+Dritter.
+3 Dienstleistungen sind in der Regel mindestens kostendeckend in
+Rechnung zu stellen.
+
+Studienund Prüfungsgebühren
+
+§ 41. 1 Der Universitätsrat setzt Immatrikulations-, Semesterund Prüfungsgebühren fest. Diese tragen zur Deckung der Kosten bei.
+Sie sind unter Berücksichtigung der an den anderen schweizerischen
+Universitäten geltenden Ansätze und unter der Wahrung des gleichen
+Zugangs aller Personen mit der nötigen Vorbildung zur Universität zu
+bemessen.
 2 Für Studierende, welche die durch den Universitätsrat festgesetzte Studiendauer ohne wichtigen Grund überschreiten, können
 die Studiengebühren höchstens bis zu den anrechenbaren Nettokosten
 erhöht werden.
@@ -618,27 +632,21 @@ Weiterbildungsveranstaltungen
 § 42 a.11 Nachdiplomstudien und berufsbegleitende Weiterbildungsveranstaltungen sind kostendeckend in Rechnung zu stellen. Der
 Universitätsrat regelt die Ausnahmen.
 
-Gebühren
-für soziale,
-kulturelle und
-sportliche
-Einrichtungen
-
-§ 42 b.11 1 Für Dienstleistungen sozialer und kultureller Einrichtungen sowie von Einrichtungen des Hochschulsports, welche die Universität oder in ihrem Auftrag Dritte für Universitätsangehörige erbringen, kann die Universitätsleitung angemessene Gebühren festsetzen.
-2 Die Gebühren dürfen die anrechenbaren Nettokosten nicht übersteigen.
-
-Benutzungsgebühren
-
-§ 43. 1 Die Universitätsleitung setzt angemessene Gebühren für
-die Benutzung von Einrichtungen und Räumlichkeiten der Universität
-fest.
-
 14
 
 Universitätsgesetz (UniG)
 
 415.11
 
+§ 42 b.11 1 Für Dienstleistungen sozialer und kultureller Einrich- Gebühren
+tungen sowie von Einrichtungen des Hochschulsports, welche die Uni- für soziale,
+und
+versität oder in ihrem Auftrag Dritte für Universitätsangehörige erbrin- kulturelle
+sportliche
+gen, kann die Universitätsleitung angemessene Gebühren festsetzen. Einrichtungen
+2 Die Gebühren dürfen die anrechenbaren Nettokosten nicht übersteigen.
+§ 43. 1 Die Universitätsleitung setzt angemessene Gebühren für Benutzungsdie Benutzung von Einrichtungen und Räumlichkeiten der Universität gebühren
+fest.
 2 Die Höhe der Gebühren kann nach dem Benutzungszweck abgestuft werden. Für wissenschaftliche, kulturelle und ähnliche Veranstaltungen ist eine Reduktion oder ein Erlass der Gebühren vorzusehen.
 
 C. Finanzhaushalt und Rechnungsführung
@@ -662,20 +670,24 @@ Rekurskommission.
 4 Angefochtene Verfügungen über das Ergebnis von Prüfungen
 und Promotionen werden auf Rechtsverletzungen und Verletzungen
 von Verfahrensvorschriften überprüft. Die Rüge der Unangemessenheit ist ausgeschlossen.
-5 Die Entscheide der Rekurskommission sind nach Massgabe des
-Verwaltungsrechtspflegegesetzes3 an das Verwaltungsgericht weiterziehbar.
-§ 47. 1 Ein unrechtmässig erworbener Titel wird durch die Instanz Titelschutz
-entzogen, die ihn verliehen hat.
-2 Vorbehalten bleiben die strafrechtlichen Bestimmungen über die
-unbefugte Führung akademischer Titel.
 
-1. 7. 18 - 101
+1. 4. 19 - 104
 
 15
 
 415.11
 
 Universitätsgesetz (UniG)
+
+5 Die Entscheide der Rekurskommission sind nach Massgabe des
+Verwaltungsrechtspflegegesetzes3 an das Verwaltungsgericht weiterziehbar.
+
+Titelschutz
+
+§ 47. 1 Ein unrechtmässig erworbener Titel wird durch die Instanz
+entzogen, die ihn verliehen hat.
+2 Vorbehalten bleiben die strafrechtlichen Bestimmungen über die
+unbefugte Führung akademischer Titel.
 
 8. Teil: Schluss- und Übergangsbestimmungen
 Ausführungsbestimmungen
@@ -708,6 +720,12 @@ Aufhebung bisherigen Rechts
 § 52. Die nachfolgenden Gesetze werden wie folgt geändert: . . .6
 § 53. Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens7.
 
+16
+
+Universitätsgesetz (UniG)
+
+415.11
+
 Übergangsbestimmung zur Änderung vom 2. April 2007 (OS 62, 202)
 Bis zum Inkrafttreten des Gesetzes über Controlling und Rechnungslegung vom 9. Januar 2006 gelten die Vorschriften des Finanzhaushaltsgesetzes vom 2. September 1979 und die Ausführungserlasse
 des Regierungsrates zu diesem Gesetz.
@@ -718,18 +736,8 @@ OS 54, 502.
 LS 170.4.
 3 LS 175.2.
 4 LS 410.1.
-2
-
-16
-
-Universitätsgesetz (UniG)
-
-415.11
-
-5
-
-Teilinkraftsetzung vom 6. Mai 1998 auf den 8. Mai 1998 (OS 54, 555).
-Text siehe OS 54, 502.
+5 Teilinkraftsetzung vom 6. Mai 1998 auf den 8. Mai 1998 (OS 54, 555).
+6 Text siehe OS 54, 502.
 7 In Kraft seit 1. Oktober 1998 (OS 54, 672).
 8 Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In
 Kraft seit 1. Juli 2003 (OS 58, 153).
@@ -756,7 +764,19 @@ seit 1. Januar 2006 (OS 60, 447).
 2006, 268). In Kraft seit 1. August 2007 (OS 62, 271).
 20 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
-21 Fassung gemäss G vom 29. August 2011 (OS 67, 478; ABl 2011, 1418). In Kraft
+2
+
+1. 4. 19 - 104
+
+17
+
+415.11
+
+21
+
+Universitätsgesetz (UniG)
+
+Fassung gemäss G vom 29. August 2011 (OS 67, 478; ABl 2011, 1418). In Kraft
 seit 1. Oktober 2012.
 22 Eingefügt durch G vom 22. September 2014 (OS 70, 148; ABl 2014-04-25). In
 Kraft seit 1. Juli 2015.
@@ -767,8 +787,9 @@ Kraft seit 1. Juli 2015.
 Kraft seit 1. Januar 2017.
 25 Fassung gemäss G vom 16. November 2015 (OS 73, 131; ABl 2015-04-17). In
 Kraft seit 1. August 2018.
-6
+26 Eingefügt durch G vom 14. September 2015 (OS 74, 96; ABl 2014-09-19). In
+Kraft seit 1. Januar 2019 (ABl 2019-02-01).
+27 Fassung gemäss G vom 14. September 2015 (OS 74, 96; ABl 2014-09-19). In
+Kraft seit 1. Januar 2019 (ABl 2019-02-01).
 
-1. 7. 18 - 101
-
-17
+18
