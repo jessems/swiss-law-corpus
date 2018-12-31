@@ -1,10 +1,10 @@
 ---
 jurisdiction: "TI"
 number: "640.220"
-title: "Decreto esecutivo concernente l’imposizione delle persone fisiche valido per il periodo fiscale 2017"
+title: "Decreto esecutivo concernente l’imposizione delle persone fisiche valido per il periodo fiscale 2019"
 lang: "it"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/128450/it"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/128453/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22895"
 format: "pdf"
 ---
@@ -13,12 +13,11 @@ format: "pdf"
 
 Decreto esecutivo
 concernente l’imposizione delle persone fisiche valido
-per il periodo fiscale 2017
-(del 30 novembre 2016)
+per il periodo fiscale 2019
+(del 12 dicembre 2018)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-vista la legge tributaria del 21 giugno 1994 (denominata qui di seguito LT) e in particolare l’articolo
-322 LT;
+vista la legge tributaria del 21 giugno 1994 (di seguito LT) e in particolare l’articolo 322 LT;
 decreta:
 Reddito da sostanza immobiliare; valore locativo
 (art. 20 LT)
@@ -143,7 +142,7 @@ Per spese di formazione a fini professionali si intendono le spese che permetton
 contribuente di mantenere il suo posto di lavoro, di avanzare professionalmente o che sfociano in
 una qualifica professionale che permette di esercitare una nuova attività lucrativa dipendente o
 indipendente oppure di riprenderne una già esercitata precedentemente. Le spese di formazione a
-fini professionali includono le spese di formazione e perfezionamento, nonché le spese di
+fini professionali includono le spese di formazione e di formazione continua, nonché le spese di
 riqualificazione riguardanti l’attività professionale.
 Deduzione per figli agli studi (art. 34 LT)
 1Per ogni figlio fino al 28.mo anno di età, al cui sostentamento il contribuente provvede
@@ -175,130 +174,91 @@ Calcolo delle aliquote dell’imposta alla fonte
 Art. 12
 fonte conformemente agli articoli 106 e seguenti LT e alle direttive federali in materia.
 2Per l’imposta cantonale valgono le seguenti deduzioni forfetarie:
-1.
-2.
-
-Contributi AVS / AI / IPG
-Contributi AD
-
-3.
-4.
-
-Contributi AINP
-Contributi alla previdenza
-professionale (2° pilastro)
-Deduzione per premi
-assicurativi e interessi sui
-capitali a risparmio (esclusi i
-frontalieri con rientro
+1. Contributi AVS / AI / IPG
+2. Contributi AD
+3. Contributi AINP
+4. Contributi alla previdenza professionale (2.
+pilastro)
+5. Deduzione per premi assicurativi e interessi sui
+capitali a risparmio (esclusi i frontalieri con rientro
 giornaliero)
 
-5.
+5.125% del salario lordo
+1.10% del salario lordo fino a
+fr. 148’200.– (massimo fr. 1’630.20)
+0.50% del salario lordo da fr. 148’201.–
+1.30% del salario lordo, al massimo fr. 1’638.–
+5.50% del salario lordo
 
-5.125%
-1.10%
-0.50%
-1.30%
-5.50%
-2.50%
-
-del salario lordo per le persone sole
-(massimo fr. 5’200.–)
-
-3%
-
-del salario lordo per i coniugi (massimo
-fr. 10’500.–)
-del salario lordo per i coniugi con 1
-figlio (massimo fr. 10’500.–)
-del salario lordo per i coniugi con 2 figli o
-più (massimo fr. 10’500.–)
-per frontalieri con rientro giornaliero con
-un solo reddito
-
-3.25%
-3.50%
-6.
-
-Deduzione per spese
-professionali (spese di
-trasporto, per pasti fuori
-domicilio e per le altre spese
+2.50% del salario lordo per le persone sole (massimo fr. 5’200.–)
+3% del salario lordo per i coniugi
+(massimo fr. 10’500.–)
+3.25% del salario lordo per i coniugi
+con 1 figlio (massimo fr. 10’500.–)
+3.50% del salario lordo per i coniugi con
+2 figli o più (massimo fr. 10’500.–)
+6. Deduzione per spese professionali (spese di
+fr. 5’800.– per frontalieri con rientro
+trasporto, per pasti fuori domicilio e per le altre spese giornaliero con un solo reddito
 necessarie alla professione)
+fr. 10’600.– per frontalieri con rientro
+giornaliero coniugati con doppio reddito
+fr. 4’600.– per gli altri contribuenti con un solo reddito
+fr. 8’200.– per gli altri contribuenti coniugati con doppio reddito
+7. Deduzione per coniugi con doppio reddito
+fr. 7’700.–
+8. Deduzione per figli
+fr. 11’100.– per figlio
+3Il moltiplicatore comunale per i frontalieri con rientro giornaliero è del 100%.
+4Il moltiplicatore medio comunale per gli altri contribuenti è dell’80%.
 
-del salario lordo
-del salario lordo fino a fr. 148’200.–
-(massimo fr. 1’630.20)
-del salario lordo da fr. 148’201.–
-del salario lordo, al massimo fr. 1’638.–
-del salario lordo
-
-fr.
-
-5’800.–
-
-fr. 10’600.–
-fr.
-
-4’600.–
-
-fr.
-
-8’200.–
-
-per frontalieri con rientro giornaliero
-coniugati con doppio reddito
-per gli altri contribuenti con un solo
-reddito
-per gli altri contribuenti coniugati con
-doppio reddito
+Persone che esercitano la prostituzione
 
 3
 
 640.220
-7.
-
-Deduzione per coniugi con
-doppio reddito
-Deduzione per figli
-
-fr.
-
-7’700.–
-
-8.
-fr. 11’100.–
-per figlio
-3Il moltiplicatore comunale per i frontalieri con rientro giornaliero è del 100%.
-4Il moltiplicatore medio comunale per gli altri contribuenti è dell’80%.
-
+Art. 131 1Le persone che esercitano la prostituzione ai sensi della legge sull’esercizio della
+prostituzione del 22 gennaio 2018 (LProst) devono versare un’imposta forfettaria di fr. 25.- al
+giorno direttamente al gestore del locale erotico. Se gli elementi imponibili non possono essere
+accertati esattamente per mancanza di documenti attendibili, l’imposta diventa definitiva.
+2Le persone attive in un appartamento dispensato dall’obbligo autorizzativo conformemente all’art.
+14 cpv. 1 della LProst versano il citato importo direttamente all’autorità fiscale negli stessi termini
+previsti per il gerente.
+3Il gestore del locale erotico ha l’obbligo di trattenere e versare detti importi all’autorità fiscale,
+conformemente a quanto previsto dalla LProst e dalle direttive emanate dalla Divisione delle
+contribuzioni.
 Restituzione dell’imposta alla fonte
-(art. 247 cpv. 1a LT)
-Art. 13
+(art. 247 cpv. 1bis LT)
+Art. 14
 Non si procede alla restituzione dell’imposta alla fonte versata in eccedenza se questa
 è inferiore o uguale a fr. 20.–.
 Tassazione ordinaria sostitutiva (art. 113 LT)
-Art. 14
+Art. 15
 La tassazione ordinaria sostitutiva viene eseguita quando i proventi lordi assoggettati
 all’imposta alla fonte del contribuente o del suo coniuge vivente in comunione domestica con lui
 con domicilio o dimora fiscale in Svizzera superano singolarmente, nel corso di un anno civile,
 l’importo di fr. 120’000.–.
 Partner registrati (art. 8 cpv. 1bis LT)
-Art. 15
+Art. 16
 Per l’attuazione del presente decreto esecutivo, ai partner registrati si applicano per
 analogia le disposizioni dello statuto dei coniugi.
 Riparto intercomunale dell’imposta alla fonte
 dei frontalieri con rientro giornaliero
 (art. 277 cpv. 3bis LT)
-Art. 16
+Art. 17
 Per i frontalieri con rientro giornaliero si dà luogo al riparto comunale dell’imposta alla
-fonte in caso di cambiamento temporaneo del Comune di lavoro, quando la durata del
+fonte in caso di cambiamento temporaneo del comune di lavoro, quando la durata del
 cambiamento temporaneo è superiore a 30 giorni.
 Entrata in vigore
-Art. 17
+Art. 18
 Il presente decreto è pubblicato nel Bollettino ufficiale delle leggi ed entra in vigore il 1°
-gennaio 2017.
+gennaio 2019, fatta eccezione per l’art. 13 che entra in vigore contestualmente alla legge
+sull’esercizio della prostituzione del 22 gennaio 2018 (LProst).
 
-Pubblicato nel BU 2016, 491.
+Pubblicato nel BU 2018, 450.
+
+1
 
 4
+
+Art. in vigore dal 01.07.2019 - BU 2018, 454 e 439.
