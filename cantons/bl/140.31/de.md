@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.31"
 title: "Verordnung über das Mitberichtsverfahren und das Vernehmlassungsverfahren"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/12926/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/252412/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3188"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über das Mitberichtsverfahren und das
 Vernehmlassungsverfahren
-Vom 16. Mai 2006 (Stand 1. Januar 2018)
+Vom 16. Mai 2006 (Stand 1. Januar 2019)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
@@ -37,7 +37,7 @@ Das Mitberichtsverfahren und das Vernehmlassungsverfahren dienen dazu,
 die Meinungsbildung und Beschlussfassung durch den Regierungsrat und den
 Landrat zu erleichtern.
 3
-Vorbehalten bleibt die Verordnung über die Anhörung der Gemeinden 2).
+Vorbehalten bleibt die Verordnung über die Anhörung der Gemeinden2).
 
 2 Mitberichtsverfahren
 § 2
@@ -63,8 +63,8 @@ GS 35.0929
 
 bei der Landeskanzlei (gesetzestechnische und redaktionelle Prüfung).
 3.
-Auf die rechtliche Prüfung kann bei unproblematischen Erlassen und
-Erlassänderungen verzichtet werden.
+Auf die rechtliche Prüfung kann bei unproblematischen Erlassen
+und Erlassänderungen verzichtet werden.
 b.
 für Entwürfe öffentlichrechtlicher Verträge (Staatsverträge, Verwaltungsvereinbarungen und verwaltungsrechtliche Verträge):
 1.
@@ -76,13 +76,14 @@ c.
 für besonders wichtige oder umstrittene Rechtsfragen in den übrigen Geschäften: beim Rechtsdienst des Regierungsrates;
 d.
 für alle Entwürfe zu Vorlagen an den Landrat: bei der Landeskanzlei (formelle Überprüfung);
-e.
-für alle Geschäfte mit einmaligen oder wiederkehrenden finanziellen Auswirkungen: bei der Finanz- und Kirchendirektion;
+e. * für alle Geschäfte, inklusive für solche für die Vernehmlassung oder die
+Anhörung, welche finanzielle Folgen auslösen können, sowie für Planungsberichte (finanzhaushaltsrechtliche Prüfung): bei der Finanz- und
+Kirchendirektion;
 f.
 für Geschäfte mit grundsätzlicher Bedeutung oder erheblichen Auswirkungen in Personalangelegenheiten: bei der Finanz- und Kirchendirektion;
 g.
 für Geschäfte mit grundsätzlicher Bedeutung oder erheblichen Auswirkungen im EDV-Bereich: bei der Finanz- und Kirchendirektion;
-gbis * für Geschäfte mit grundsätzlicher Bedeutung für oder erheblichen Auswirkungen auf die kleinen und mittleren Unternehmen (KMU): bei der Volks wirtschafts- und Sanitätsdirektion;
+gbis * für Geschäfte mit grundsätzlicher Bedeutung für oder erheblichen Auswirkungen auf die kleinen und mittleren Unternehmen (KMU): bei der Volkswirtschafts- und Sanitätsdirektion;
 ter *
 g.
 für Geschäfte mit grundsätzlicher Bedeutung oder erheblichen Auswirkungen im Bereich Standortförderung: bei der Standortförderung;
@@ -96,11 +97,6 @@ betroffenen Direktionen verzichtet werden, wenn sich diese bereits im Rahmen
 des Vernehmlassungsverfahrens gemäss den Bestimmungen des Verwaltungsverfahrensrechtes geäussert haben.
 4
 Vorbehalten bleibt die Anordnung des Mitberichtsverfahrens durch den Regierungsrat bei der Behandlung eines Geschäfts.
-§ 3
-Durchführung des Mitberichtsverfahrens
-1
-Verantwortlich für die Durchführung des Verfahrens ist die Antrag stellende
-Direktion. Sie holt die Mitberichte bei den Stellen gemäss § 2 Absatz 1 ein.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -110,23 +106,27 @@ GS 35.0929
 
 140.31
 
+§ 3
+Durchführung des Mitberichtsverfahrens
+1
+Verantwortlich für die Durchführung des Verfahrens ist die Antrag stellende
+Direktion. Sie holt die Mitberichte bei den Stellen gemäss § 2 Absatz 1 ein.
+2
 Der Mitberichtsvorlage sind Erläuterungen beizulegen, die eine fundierte Beurteilung des Vorhabens ermöglichen; sie enthalten insbesondere einen kurzen
 Überblick über die Ziele, die Grundzüge und die finanziellen Auswirkungen des
 Vorhabens.
 3
 Der Mitbericht ist in der Regel innert 10 Arbeitstagen der Antrag stellenden
-Direktion zu erstatten. Bei umfangreichen oder komplexen Geschäften setzt die
-Antrag stellende Direktion eine angemessene verlängerte Frist. *
+Direktion zu erstatten. Bei umfangreichen oder komplexen Geschäften setzt
+die Antrag stellende Direktion eine angemessene verlängerte Frist. *
 4
 Der Mitbericht kann auch im Vernehmlassungsverfahren abschliessend erfolgen, wenn der Vernehmlassungsentwurf Zustimmung findet und nicht verändert wird oder wenn er im Sinne des Mitberichts verändert wird.
-2
-
 § 4
 Erstattung des Mitberichts
 1
 Der Mitbericht ist kurz und klar zu fassen.
 1bis
-Fragen und Meinungsverschiedenheiten zwischen den teilnehmenden Stellen und der Antrag stellenden Direktion werden vor Verfassen eines schriftli chen Mitberichts im direkten Kontakt geklärt. *
+Fragen und Meinungsverschiedenheiten zwischen den teilnehmenden Stellen und der Antrag stellenden Direktion werden vor Verfassen eines schriftlichen Mitberichts im direkten Kontakt geklärt. *
 2
 Wird der Antrag abgelehnt, ist anzugeben, in welcher modifizierten Form er
 allenfalls gutgeheissen werden kann.
@@ -147,10 +147,6 @@ Weiterleitung zur Vernehmlassung sowie vor deren Überweisung an den Landrat der
 4
 Die Finanz- und Kirchendirektion stellt der Antrag stellenden Direktion das
 Prüfergebnis schriftlich innert 5 Arbeitstagen zu. *
-5
-Die Antrag stellende Direktion fügt das Prüfergebnis in den Erläuterungen
-zum Antrag im Anschluss an das Kapitel über die finanziellen Auswirkungen
-ein. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0929
@@ -159,10 +155,15 @@ GS 35.0929
 
 140.31
 
+Die Antrag stellende Direktion fügt das Prüfergebnis in den Erläuterungen
+zum Antrag im Anschluss an das Kapitel über die finanziellen Auswirkungen
+ein. *
+5
+
 § 5*
 Antrag an den Regierungsrat
 1
-Das Ergebnis des Mitberichtsverfahrens ist in knapper Form auf dem Akten deckel des Antrags an den Regierungsrat festzuhalten.
+Das Ergebnis des Mitberichtsverfahrens ist in knapper Form auf dem Aktendeckel des Antrags an den Regierungsrat festzuhalten.
 2
 Dem Antrag an den Regierungsrat sind beizulegen:
 a.
@@ -204,13 +205,6 @@ Durchführung des Vernehmlassungsverfahrens
 1
 Nach Kenntnisnahme des Entwurfs der Vernehmlassungsvorlage beauftragt
 der Regierungsrat die Antrag stellende Direktion mit der Durchführung des Vernehmlassungsverfahrens.
-2
-Die Vernehmlassungsfrist beträgt in der Regel 3 Monate.
-3
-Eine kürzere Frist kann insbesondere bei Dringlichkeit, oder wenn sich nur
-einzelne Grundsatzfragen stellen, angesetzt werden.
-4
-Die Stellungnahme erfolgt schriftlich.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0929
@@ -219,8 +213,15 @@ GS 35.0929
 
 140.31
 
-Aus wichtigen Gründen, namentlich bei dringenden Vorlagen, kann der Regierungsrat ausnahmsweise statt des schriftlichen Verfahrens eine konferenzielle Anhörung anordnen.
+Die Vernehmlassungsfrist beträgt in der Regel 3 Monate.
+Eine kürzere Frist kann insbesondere bei Dringlichkeit, oder wenn sich nur
+einzelne Grundsatzfragen stellen, angesetzt werden.
+4
+Die Stellungnahme erfolgt schriftlich.
 5
+Aus wichtigen Gründen, namentlich bei dringenden Vorlagen, kann der Regierungsrat ausnahmsweise statt des schriftlichen Verfahrens eine konferenzielle Anhörung anordnen.
+2
+3
 
 § 9
 Auswertung des Vernehmlassungsverfahrens
@@ -234,21 +235,21 @@ Die Vorlage an den Landrat stellt das Ergebnis des Vernehmlassungsverfahrens ans
 § 10
 Änderung bisherigen Rechts
 1
-Die Verordnung vom 15. Juli 20031) über die Anhörung der Gemeinden wird
-wie folgt geändert: ...2)
+Die Verordnung vom 15. Juli 20033) über die Anhörung der Gemeinden wird
+wie folgt geändert: ...4)
 § 11
 Aufhebung bisherigen Rechts
 1
-Die Verordnung vom 15. August 1995 3) über das Mitberichtsverfahren wird
+Die Verordnung vom 15. August 19955) über das Mitberichtsverfahren wird
 aufgehoben.
 § 12
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Juli 2006 in Kraft.
 
-1) GS 34.1111, SGS 140.32
-2) GS 35.932
-3) GS 32.235, SGS 140.31
+3) GS 34.1111, SGS 140.32
+4) GS 35.932
+5) GS 32.235, SGS 140.31
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -258,8 +259,8 @@ GS 35.0929
 
 6
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -283,7 +284,7 @@ GS 35.0929
 
 01.10.2006
 
-§ 2 Abs. 1, lit. gbis
+§ 2 Abs. 1, Bst. gbis
 
 eingefügt
 
@@ -333,7 +334,7 @@ GS 2014.086
 
 01.06.2016
 
-§ 2 Abs. 1, lit. g.ter
+§ 2 Abs. 1, Bst. g.ter
 
 eingefügt
 
@@ -373,11 +374,21 @@ GS 2017.064
 
 01.01.2018
 
-§ 5 Abs. 2, lit. c.
+§ 5 Abs. 2, Bst. c.
 
 geändert
 
 GS 2017.064
+
+18.12.2018
+
+01.01.2019
+
+§ 2 Abs. 1, Bst. e.
+
+geändert
+
+GS 2018.084
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -387,10 +398,10 @@ GS 35.0929
 
 7
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -408,7 +419,17 @@ Erstfassung
 
 GS 35.0929
 
-§ 2 Abs. 1, lit. gbis
+§ 2 Abs. 1, Bst. e.
+
+18.12.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.084
+
+§ 2 Abs. 1, Bst. gbis
 
 26.09.2006
 
@@ -418,7 +439,7 @@ eingefügt
 
 GS 35.1000
 
-§ 2 Abs. 1, lit. g.ter
+§ 2 Abs. 1, Bst. g.ter
 
 24.05.2016
 
@@ -498,7 +519,7 @@ totalrevidiert
 
 GS 2014.086
 
-§ 5 Abs. 2, lit. c.
+§ 5 Abs. 2, Bst. c.
 
 14.11.2017
 
