@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "831.3"
 title: "Reglement über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/81206/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/81208/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16438"
 format: "pdf"
 ---
@@ -13,31 +13,34 @@ format: "pdf"
 Reglement über die Vergütung von
 Krankheits- und Behinderungskosten bei
 den Ergänzungsleistungen (RKEL)
-Vom 18. Januar 2011 (Stand 1. Januar 2011)
+Vom 18. Januar 2011 (Stand 1. Januar 2019)
 
 Das Volkswirtschaftsdepartement des Kantons Solothurn
 gestützt auf Artikel 14 Absätze 2, 3 und 7 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
-(ELG) vom 06. Oktober 20061) und auf § 82 Absatz 2 Buchstabe c) des Sozialgesetzes vom 31. Januar 2007 2) sowie § 65 Absatz 4 der Sozialverordnung
+(ELG) vom 06. Oktober 20061) und auf § 82 Absatz 2 Buchstabe c) des Sozialgesetzes vom 31. Januar 20072) sowie § 65 Absatz 4 der Sozialverordnung
 vom 29. Oktober 20073) und RRB Nr. 2009/2297 vom 7. Dezember 2009
 beschliesst:
 
 1. Abschnitt: Allgemeine Bestimmungen
 § 1
 Grundsatz
-1
 Ausgewiesene Krankheits-, Behinderungs- und Hilfsmittelkosten im Sinne
-von Artikel 14 Absatz 1 ELG werden bis zur Höhe der Kosten einer wirt schaftlichen und zweckmässigen Ausführung rückerstattet.
+von Artikel 14 Absatz 1 ELG werden bis zur Höhe der Kosten einer wirtschaftlichen und zweckmässigen Ausführung rückerstattet.
 2
 Die Ausgleichskasse des Kantons Solothurn (nachstehend AKSO genannt)
 kann die Wirtschaftlichkeit und Zweckmässigkeit überprüfen lassen.
+
+1
+
 § 2
 Höchstbeträge
-1
 Die Höchstbeträge, die für Krankheits-, Behinderungs- und Hilfsmittelkosten zusätzlich zur jährlichen Ergänzungsleistung vergütet werden können,
 entsprechen den in Artikel 14 Absätze 3 bis 5 ELG festgelegten Beträgen.
+
+1
+
 § 3
 Zeitlich massgebende Kosten
-1
 Krankheits- und Behinderungskosten werden für das Kalenderjahr vergütet, in dem die Behandlung vorgenommen oder der Kauf getätigt wurde.
 2
 Die AKSO ist ermächtigt, allgemein auf das Datum der Rechnungsstellung
@@ -46,7 +49,10 @@ abzustellen.
 Die Einreichungsfrist für die Geltendmachung der Kosten beträgt 15 Monate nach Rechnungsstellung.
 4
 Ist eine versicherte Person gestorben, welche in die Berechnung der jährlichen Ergänzungsleistungen einbezogen war, so werden die von ihr verursachten Krankheits- und Behinderungskosten sowie Kosten für Hilfsmittel
-vergütet, wenn ihre Rechtsnachfolger dies innert zwölf Monaten nach ihrem Tod verlangen.
+vergütet, wenn ihre Rechtsnachfolger dies innert zwölf Monaten nach
+ihrem Tod verlangen.
+1
+
 1)
 2)
 3)
@@ -62,7 +68,6 @@ GS 2011, 36
 831.3
 § 4
 Verhältnis zu Leistungen anderer Versicherungen
-1
 Anspruch auf Vergütung der Krankheits- und Behinderungskosten besteht nur, soweit nicht andere Versicherungen für die Kosten aufkommen.
 2
 Erhöht sich der Betrag der Kostenvergütung nach Artikel 14 Absatz 4 ELG
@@ -71,12 +76,14 @@ und IV (ELV), so wird die Hilflosenentschädigung der IV und der Unfallversicher
 3
 Hat die Krankenversicherung für ihre Vergütung von Pflege- und Betreuungskosten zu Hause die Hilflosenentschädigung der IV oder der Unfallversicherung angerechnet, so wird die Hilflosenentschädigung im Umfang der
 Anrechnung nicht von den ausgewiesenen Kosten abgezogen.
+1
+
 § 5
 Im Ausland entstandene Krankheits- und Hilfsmittelkosten
 1
 Im Ausland entstandene Krankheits- und Behinderungskosten werden
-ausnahmsweise vergütet, wenn sie während eines Auslandaufenthalts notwendig werden oder wenn die medizinischen Massnahmen nur im Ausland
-durchgeführt werden konnten.
+ausnahmsweise vergütet, wenn sie während eines Auslandaufenthalts
+notwendig werden oder wenn die medizinischen Massnahmen nur im Ausland durchgeführt werden konnten.
 2
 Im Ausland entstandene Kosten für Kuraufenthalte werden nicht vergütet.
 
@@ -84,7 +91,6 @@ Im Ausland entstandene Kosten für Kuraufenthalte werden nicht vergütet.
 Pflege und Betreuung
 § 6
 Kostenbeteiligung
-1
 Die Beteiligung nach Artikel 64a des Bundesgesetzes über die Krankenversicherung (KVG) an Kosten für Leistungen, welche die obligatorische
 Krankenpflegeversicherung nach Artikel 24b KVG übernimmt, wird vergütet.
 2
@@ -93,48 +99,68 @@ Grund von detaillierten Abrechnungen der Krankenversicherung erfolgen.
 3
 In Rechnung gestellte Verpflegungskostenanteile bei stationären Behandlungen (Spitalbeiträge) werden nicht übernommen.
 4
-Die Patientenbeteiligung im Rahmen der Neuordnung der Pflegefinanzierung für EL-Bezüger zu Hause (SPITEX) oder Heimbewohner (SPITIN) werden vollumfänglich übernommen.
+Die Patientenbeteiligung im Rahmen der Neuordnung der Pflegefinanzierung für EL-Bezüger zu Hause (SPITEX) oder Heimbewohner (SPITIN)
+werden vollumfänglich übernommen.
+1
+
 § 7
 Versicherung mit wählbaren Franchisen
-1
 Wird eine Versicherung mit höherer Franchise nach Artikel 93 der Verordnung über die Krankenversicherung (KVV) gewählt, so wird eine Kostenbeteiligung von höchstens 1'000 Franken pro Jahr vergütet.
+
+1
+
 § 8
 Zahnbehandlungskosten
+Kosten für einfache, wirtschaftliche und zweckmässige Zahnbehandlungen werden nach den Behandlungsempfehlungen der Kantonszahnärzte
+Schweiz vergütet. Zusätzlich müssen die Bedingungen nach den Absätzen 4 bis 8 erfüllt werden.*
+
 1
-Kosten für einfache, wirtschaftliche und zweckmässige Zahnbehandlungen werden vergütet. Zusätzlich müssen die Bedingungen nach den Absätzen 3 und 5 erfüllt werden.
 
 2
 
 831.3
-2
-
 Für die Vergütung ist der Tarif der Unfall-, Militär- und Invalidenversicherung (UV/MV/IV-Tarif) über die Honorierung zahnärztlicher Leistungen und
 der UV/MV/IV-Tarif für zahntechnische Arbeiten massgebend.
 3
-Liegen die Kosten einer Zahnbehandlung (inkl. Labor) voraussichtlich höher als 1’000 Franken ist der AKSO ein Kostenvoranschlag einzureichen.
-Liegen die Kosten einer Zahnbehandlung bei 3’000 Franken oder mehr, so
-sind der AKSO vor der Behandlung ein Kostenvoranschlag, die Röntgenbilder und die Befundaufnahme einzureichen. Wurde eine Behandlung von
-über 3’000 Franken ohne genehmigten Kostenvoranschlag durchgeführt,
-übernimmt die EL maximal 1’000 Franken.
+Die Kostenvoranschläge und Rechnungen sind entsprechend den Tarifpositionen nach UV/MV/IV-Tarif einzureichen und müssen abschliessend sein.*
 4
-Die Kostenvoranschläge und Rechnungen sind entsprechend den Tarifpositionen nach UV/MV/IV-Tarif einzureichen und müssen abschliessend sein.
+Kosten unter 1'000 Franken können ohne Kostenvoranschlag eingereicht
+werden, wenn die Behandlung abschliessend ist. Wurde eine Behandlung
+von über 3’000 Franken ohne genehmigten Kostenvoranschlag durchgeführt, übernimmt die EL maximal 1’000 Franken.*
 5
+Liegen die Kosten einer Zahnbehandlung inkl. zahntechnisches Labor
+voraussichtlich höher als 1’000 Franken sind der AKSO vor der Behandlung
+ein Kostenvoranschlag sowie die Röntgenbilder einzureichen.*
+6
+Liegen die Kosten einer Zahnbehandlung über 3'000 Franken sind der
+AKSO vor der Behandlung das Abklärungsformular, ein Kostenvoranschlag
+für die zahnärztlichen Leistungen sowie des allfälligen zahntechnischen
+Labors und die Röntgenbilder einzureichen.*
+7
 Damit eine Kostenübernahme der Narkosekosten überprüft werden
 kann, muss ein Arztzeugnis vorliegen. Die Notwendigkeit einer Vollnarkose muss mit einer körperlichen oder geistigen Behinderung in Zusammenhang stehen. Es können zusätzliche Kosten von maximal 2’000 Franken
 vergütet werden. Vorgängig ist ein Beitrag der Invalidenversicherung oder
-der Krankenkasse zu prüfen.
-6
+der Krankenkasse zu prüfen.*
+8
+Bei kieferorthopädischen Behandlungen sind vor Behandlungsbeginn das
+Abklärungsformular, der Behandlungsplan sowie die Orthopantomographie (OPT/OPG) und das Studienmodell bei der AKSO einzureichen. Wird
+dieses Vorgehen nicht eingehalten, werden die gesamten Kosten für die
+kieferorthopädische Behandlung nicht vergütet.*
+9
 Die AKSO kann eine Begutachtung direkt bei einem Vertrauenszahnarzt
-oder einer Vertrauenszahnärztin vornehmen lassen.
+oder einer Vertrauenszahnärztin vornehmen lassen.*
+2
+
 § 9
 Diätkosten
-1
-Ausgewiesene Mehrkosten für vom Arzt verordnete Diät von Personen,
-die weder in einem Heim noch Spital leben, gelten als Krankheitskosten. Es
-ist ein jährlicher Pauschalbetrag von 2’100 Franken zu vergüten.
+Ausgewiesene Mehrkosten für vom Arzt verordnete lebensnotwendige
+Diät von Personen, die weder in einem Heim noch Spital leben, gelten als
+Krankheitskosten. Es ist ein jährlicher Pauschalbetrag von 2’100 Franken zu
+vergüten.*
 2
-Für Personen die an Diabetes mellitus Typ 2 erkrankt sind werden keine
-Mehrkosten für Diät vergütet.
+Diabetes mellitus Typ 1 sowie Diabetes mellitus Typ 2 lösen keine Mehrkosten aus.*
+1
+
 § 10
 Kosten bei vorübergehendem Aufenthalt im Heim oder Spital
 1
@@ -144,24 +170,26 @@ Lebensunterhalt in der Höhe des Naturaleinkommens nach den in der AHV
 geltenden Ansätzen abgezogen.
 § 11
 Kosten von Erholungskuren
-1
 Kosten für ärztlich verordnete und in der Schweiz durchgeführte Erholungskuren nach einem Spitalaufenthalt werden nach Abzug eines angemessenen Betrages für den Lebensunterhalt in der Höhe des Naturaleinkommens nach den in der AHV geltenden Ansätzen vergütet,
 a)
 bei Erholungskuren, wenn die Kur in einem Heim oder Spital durchgeführt wurde;
-b)
-wenn die versicherte Person während des Kuraufenthaltes unter
-ärztlicher Kontrolle stand.
-2
-Eine Vergütung ist nur möglich, wenn die Kur in einer von der Kranken kasse anerkannten Institution durchgeführt wird.
-3
-Vergütet werden höchstens 21 Tage je Kalenderjahr.
-4
-Hat ein Kanton die Kosten für den Aufenthalt in einem Heim oder Spital
-begrenzt, so gilt diese Begrenzung sinngemäss auch für Erholungskuren.
+
+1
 
 3
 
 831.3
+b)
+
+wenn die versicherte Person während des Kuraufenthaltes unter
+ärztlicher Kontrolle stand.
+2
+Eine Vergütung ist nur möglich, wenn die Kur in einer von der Krankenkasse anerkannten Institution durchgeführt wird.
+3
+Vergütet werden höchstens 21 Tage je Kalenderjahr.
+4
+Die Begrenzung der Kosten für den Aufenthalt in einem Heim oder Spital
+gilt sinngemäss auch für Erholungskuren.*
 § 12
 Kosten bei vorübergehendem Aufenthalt in einem Heilbad
 1
@@ -175,13 +203,13 @@ Eine Vergütung ist nur in Heilbädern möglich, welche von der Krankenkasse ane
 Vergütet werden höchstens 21 Tage je Kalenderjahr.
 § 13
 Haushalthilfe und Begleitetes Wohnen
-1
 Die notwendige hauswirtschaftliche Hilfe im eigenen Haushalt wird bis
 maximal 25'000 Franken im Kalenderjahr vergütet, wenn die Hilfe durch
 eine anerkannte Spitex-Organisation erbracht wird.
 2
 Ausgewiesene Kosten für die notwendige Hilfe im Haushalt können bis
-höchstens 25 Franken pro Stunde und bis höchstens 4'800 Franken pro Kalenderjahr vergütet werden, wenn die Hilfe von einer Person erbracht
+höchstens 25 Franken pro Stunde und bis höchstens 4'800 Franken pro
+Kalenderjahr vergütet werden, wenn die Hilfe von einer Person erbracht
 wird, welche:
 a)
 nicht im gleichen Haushalt lebt, oder
@@ -200,25 +228,33 @@ die Hilfe durch Ehepartner oder Personen in eingetragenen Partnerschaften sowie 
 Für begleitetes Wohnen (Integration zur selbstständigen Führung eines
 Haushaltes) können maximal 4'800 Franken pro Kalenderjahr (IV oder
 AHV) übernommen werden.
-§ 14
-Kosten für Pflege und Betreuung zu Hause
 1
+
+§ 14
+Kosten für Krankenpflege und Betreuung zu Hause*
 Kosten für Pflege und Betreuung, die infolge Alter, Invalidität, Unfall
-oder Krankheit notwendig sind und von anerkannten Spitex-Organisationen erbracht wird, werden vergütet.
+oder Krankheit notwendig sind und von anerkannten SpitexOrganisationen erbracht wird, werden vergütet.
 2
 Zur Pflege gehören die Behandlungs- und die Grundpflege. Zur Grundpflege gehört die notwendige Hilfe beim Aufstehen, Ankleiden, Baden,
 bei der Essenseingabe und bei anderen erforderlichen körperlichen Verrichtungen.
-3
-Bei einem nach den Einkommens- und Vermögensverhältnissen abgestuften Tarif wird nur der tiefste Tarif angerechnet.
-4
-Pflege- und Betreuungskosten, die in einem öffentlichen oder gemeinnützigen Tagesheim, Tagesspital oder Ambulatorium entstanden sind, werden ebenfalls vergütet.
-5
-Kosten für Leistungen privater Träger werden vergütet, soweit sie den
-Kosten öffentlicher oder gemeinnütziger Träger entsprechen.
+1
 
 4
 
 831.3
+Bei einem nach den Einkommens- und Vermögensverhältnissen abgestuften Tarif wird nur der tiefste Tarif angerechnet. Wird auf den Tarif ein
+Zuschlag für die Ausbildungsverpflichtung erhoben, wird der Tarif mit Zuschlag angerechnet, sofern dieser den Vorgaben des Regierungsrates entspricht.*
+4
+Pflege- und Betreuungskosten, die in einem öffentlichen oder gemeinnützigen Tagesheim, Tagesspital oder Ambulatorium entstanden sind,
+werden ebenfalls vergütet.
+5
+Kosten für Leistungen privater Träger werden vergütet, soweit sie den
+Kosten öffentlicher oder gemeinnütziger Träger entsprechen.
+6
+Bei Leistungen der Krankenpflege werden Kosten für die Anfahrt von
+Spitex-Organisationen im Umfang von maximal 6 Franken pro Tag vergütet.*
+3
+
 § 15
 Kosten für direkt angestelltes Pflegepersonal
 1
@@ -226,10 +262,11 @@ Kosten für direkt angestelltes Pflegepersonal werden zu Hause wohnenden Bezüge
 und der UV für schwere und mittelschwere Hilflosigkeit nur für den Teil
 der Pflege und Betreuung vergütet, der nicht durch eine anerkannte Spitex-Organisation im Sinne von Artikel 51 KVV erbracht werden kann.
 2
-Die AKSO kann eine externe Fachstelle (wie z. B. den Kantonalen Spitex-Verband) mit der Bedarfsabklärung beauftragen. Ohne Bedarfsabklärung oder bei Nichteinhaltung der Vorgaben der externen Fachstelle, werden keine Kosten übernommen.
+Die AKSO kann eine externe Fachstelle (wie z. B. den Kantonalen SpitexVerband) mit der Bedarfsabklärung beauftragen. Ohne Bedarfsabklärung
+oder bei Nichteinhaltung der Vorgaben der externen Fachstelle, werden
+keine Kosten übernommen.
 § 16
 Kosten für Pflege und Betreuung durch Familienangehörige
-1
 Kosten für Pflege und Betreuung, die durch Familienangehörige erbracht
 wird, werden nur vergütet, wenn die betreffenden Familienangehörigen:
 a)
@@ -242,12 +279,16 @@ Die Kosten werden im Umfang des Erwerbsausfalls vergütet, jedoch
 höchstens in der Höhe von Kosten, die bei Inanspruchnahme einer Pflegefachperson erwachsen würden.
 3
 Ein allfälliger Einnahmenüberschuss wird verrechnet.
+1
+
 § 17
 
-Kosten für Hilfe, Pflege und Betreuung von behinderten oder betagten Personen in Tagesstrukturen
+Kosten für Hilfe, Pflege und Betreuung von behinderten oder
+betagten Personen in Tagesstrukturen
 1
 Kosten für Hilfe und Betreuung von behinderten oder betagten Personen
-in Tagesheimen, Beschäftigungsstätten und ähnlichen Tagestrukturen werden vergütet, wenn:
+in Tagesheimen, Beschäftigungsstätten und ähnlichen Tagestrukturen
+werden vergütet, wenn:
 a)
 sich die behinderte oder betagte Person mehr als fünf Stunden pro
 Tag dort aufhält; und
@@ -261,80 +302,94 @@ hat.
 Keine Kosten werden vergütet:
 a)
 bei Beschäftigung mit einer Entlöhnung in Geld von über 100 Franken pro Monat
-b)
-bei Heimaufenthalt mit EL-Berechnung nach Artikel 10 Absatz 2
-ELG.
-§ 18
-Transportkosten
-1
-Ausgewiesene Transportkosten werden vergütet, soweit sie in der
-Schweiz durch einen Notfalltransport oder durch eine medizinisch notwendige Verlegung entstanden sind.
-2
-Vergütet werden auch ausgewiesene Kosten für Transporte zum nächstgelegenen medizinischen Behandlungsort. Vergütet werden die Kosten,
-die den Preisen der öffentlichen Transportmittel (2. Klasse) für Fahrten auf
-dem direkten Weg entsprechen. Ist die versicherte Person wegen ihrer Behinderung auf die Benützung eines anderen Transportmittels angewiesen,
-werden die Kosten vergütet. Für private Personenwagen werden höchstens
-65 Rappen je Kilometer erstattet.
 5
 
 831.3
-3
+b)
 
+bei Heimaufenthalt mit EL-Berechnung nach Artikel 10 Absatz 2
+ELG.
+
+§ 18
+Transportkosten
+Ausgewiesene Transportkosten werden vergütet, soweit sie in der
+Schweiz durch einen Notfalltransport oder durch eine medizinisch notwendige Verlegung entstanden sind.
+2
+Vergütet werden auch ausgewiesene Kosten für Transporte bei Leistungen nach KVG und Zahnbehandlungen zum nächstgelegenen medizinischen Behandlungsort. Vergütet werden die Kosten, die den Preisen der
+öffentlichen Transportmittel (2. Klasse) für Fahrten auf dem direkten Weg
+entsprechen. Ist die versicherte Person wegen ihrer Behinderung oder
+Wohnlage auf die Benützung eines anderen Fahrdienstes oder Transportmittels angewiesen, werden die Kosten vergütet. Für private Personenwagen werden höchstens 65 Rappen je Kilometer erstattet.*
+3
 Tagesstrukturen sind den medizinischen Behandlungsorten im Sinn von
 Absatz 2 dieser Bestimmung gleichgestellt.
 4
-Kosten für Fahrbegleitungen sowie Wartezeiten werden nicht vergütet.
+Kosten für Fahrbegleitungen, Parkgebühren, Leerfahrten sowie Wartezeiten werden nicht vergütet.*
+5
+Kosten für Halbtaxabonnemente, Streckenabonnemente und Generalabonnemente werden grundsätzlich nicht vergütet. Wenn bei den Abonnementskosten gegenüber den Einzelfahrkosten eine Kostenersparnis
+nachgewiesen werden kann, werden erstere vergütet.*
+1
 
 3. Abschnitt: Hilfsmittel und Hilfsgeräte
 § 19
 Anspruch
-1
-Bezüger von Ergänzungsleistungen haben im Rahmen von Artikel 14 Absatz 1 Bst. f ELG Anspruch auf die Vergütung der Anschaffungskosten für:
-a)
-kostspielige orthopädische Änderungen und Schuhzurichtungen an
-Konfektionsschuhen;
-b)
-Starbrillen oder Kontaktlinsen nach Staroperationen.
+Bezüger von Ergänzungsleistungen haben auch Anspruch auf die Mietkosten für eine leihweise Abgabe von Elektrobetten, sofern ärztlich bescheinigt wird, dass diese für die Hauspflege notwendig sind; dabei werden Mietkosten von höchstens 75 Franken pro Monat für ein Elektrobett
+übernommen (+ MWST).*
+a)*
+…
+b)*
+…
 2
-Sie haben auch Anspruch auf die Mietkosten für eine leihweise Abgabe
-von Elektrobetten sofern ärztlich bescheinigt, dass diese für die Hauspflege
-notwendig sind; dabei werden Mietkosten von höchstens 75 Franken pro
-Monat für ein Elektrobett übernommen (+ MWST).
-3
-Die Anschaffungs- und Transportkosten werden voll übernommen von
-a)
+Die Anschaffungs- und Transportkosten werden voll übernommen von*
+a)*
 Krankenhebern, sofern ärztlich bescheinigt, dass ein Krankenheber
 für die Hauspflege notwendig ist;
-b)
+b)*
 Aufzugständern;
-c)
+c)*
 Automatischen Zusätzen zu Sanitäreinrichtungen, sofern eine zu
 Hause lebende Person ohne diese Zusätze allein nicht zur betreffenden Körperhygiene fähig ist;
-d)
+d)*
 Nachtstühlen bei zu Hause lebenden Personen.
+3
+Bezüger von Ergänzungsleistungen haben im Rahmen von Artikel 14 Absatz 1 Buchstabe f ELG1) Anspruch auf die Vergütung der Anschaffungskosten für:*
+a)*
+kostspielige orthopädische Änderungen und Schuhzurichtungen an
+Konfektionsschuhen;
+1
+
+1)
+
+6
+
+SR 831.30.
+
+831.3
+b)*
+Starbrillen oder Kontaktlinsen nach Staroperationen.
+c)*
+…
+d)*
+…
 4
 Für die im nachstehenden Anhang aufgeführten Hilfsmittel besteht ein
 Anspruch auf eine Vergütung in der Höhe eines Drittels des Kostenbeitrags
 der AHV gemäss Kreisschreiben über die Abgabe von Hilfsmitteln durch die
 Altersversicherung (KSHA), wenn die AHV einen Kostenbeitrag geleistet
-hat. Dabei werden die Pflegehilfs- und Behandlungsgeräte nur für die
-Hauspflege abgegeben.
+hat.*
 5
 Für die Vergütung der Reparatur-, Anpassungs-, Erneuerungs- und Gebrauchstrainingskosten gelten sinngemäss die Vorschriften der Invalidenversicherung.
 § 20
 Abklärung
-1
 Wo es zweifelhaft erscheint, ob ein Hilfsmittel oder Hilfsgerät notwendig
 oder dessen Ausführung einfach und zweckmässig ist, hat der Versicherte
 die Bescheinigung eines Arztes, einer Spezialstelle für Invalidenhilfe oder
 einer Beschäftigungstherapiestelle beizubringen.
 2
-Bei Hörapparaten muss die Notwendigkeit oder Zweckmässigkeit des Gerätes von einem von der Invalidenversicherung für die Begutachtung von
-Hörmitteln anerkannten Experten bescheinigt sein.
+Bei Hörapparaten muss die Notwendigkeit oder Zweckmässigkeit des
+Gerätes von einem von der Invalidenversicherung für die Begutachtung
+von Hörmitteln anerkannten Experten bescheinigt sein.
+1
 
-6
-
-831.3
 Dieses Reglement tritt am 1. Januar 2011 in Kraft. Es ersetzt das RKEL vom
 21. April 2010. Vorbehalten bleibt die Genehmigung gemäss Artikel 29
 ELG.
@@ -348,35 +403,356 @@ Publiziert im Amtsblatt vom 29. Juli 2011.
 Beschluss
 18.01.2011
 
-8
-
 Inkrafttreten
 01.01.2011
 
 Element
 Anhang 1
 
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+§ 8 Abs. 1
+§ 8 Abs. 3
+§ 8 Abs. 4
+§ 8 Abs. 5
+§ 8 Abs. 6
+§ 8 Abs. 7
+§ 8 Abs. 8
+§ 8 Abs. 9
+§ 9 Abs. 1
+§ 9 Abs. 2
+§ 11 Abs. 4
+§ 14
+
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+§ 14 Abs. 3
+§ 14 Abs. 6
+§ 18 Abs. 2
+§ 18 Abs. 4
+§ 18 Abs. 5
+§ 19 Abs. 1
+§ 19 Abs. 1, a)
+§ 19 Abs. 1, b)
+§ 19 Abs. 2
+§ 19 Abs. 2, a)
+§ 19 Abs. 2, b)
+§ 19 Abs. 2, c)
+§ 19 Abs. 2, d)
+§ 19 Abs. 3
+§ 19 Abs. 3, a)
+§ 19 Abs. 3, b)
+§ 19 Abs. 3, c)
+§ 19 Abs. 3, d)
+§ 19 Abs. 4
+
+8
+
 Änderung
 Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
 
 GS Fundstelle
 GS 2011, 36
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
 
 831.3
 * Änderungstabelle - Nach Artikel
 Element
-Anhang 1
+§ 8 Abs. 1
+§ 8 Abs. 3
+§ 8 Abs. 4
+§ 8 Abs. 5
+§ 8 Abs. 6
+§ 8 Abs. 7
+§ 8 Abs. 8
+§ 8 Abs. 9
+§ 9 Abs. 1
+§ 9 Abs. 2
+§ 11 Abs. 4
+§ 14
 
 Beschluss
-18.01.2011
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
 
 Inkrafttreten
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+§ 14 Abs. 3
+§ 14 Abs. 6
+§ 18 Abs. 2
+§ 18 Abs. 4
+§ 18 Abs. 5
+§ 19 Abs. 1
+§ 19 Abs. 1, a)
+§ 19 Abs. 1, b)
+§ 19 Abs. 2
+§ 19 Abs. 2, a)
+§ 19 Abs. 2, b)
+§ 19 Abs. 2, c)
+§ 19 Abs. 2, d)
+§ 19 Abs. 3
+§ 19 Abs. 3, a)
+§ 19 Abs. 3, b)
+§ 19 Abs. 3, c)
+§ 19 Abs. 3, d)
+§ 19 Abs. 4
+Anhang 1
+
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+20.12.2018
+18.01.2011
+
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2011
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
 Inhalt geändert
 
 GS Fundstelle
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
+GS 2019, 2
 GS 2011, 36
 
 9
@@ -384,7 +760,7 @@ GS 2011, 36
 831.3
 Anhang 1
 Liste der Hilfsmittel, Pflegehilfs- und Behandlungsgeräte
-(§ 19 Abs. 3)
+(§ 19 Abs. 4)
 
 Hilfsmittel
 Schuhwerk
