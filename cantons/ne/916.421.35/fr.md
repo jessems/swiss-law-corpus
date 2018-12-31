@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.421.35"
 title: "Règlement relatif aux émoluments en matière de lutte contre les épizooties et d’élimination des cadavres d’animaux"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/62991/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/62992/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11978"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ relatif aux émoluments en matière de lutte contre les
 épizooties et d’élimination des cadavres d’animaux
 
 Etat au
-er
-1 janvier 2016
+1er janvier 2019
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur les épizooties (LFE), du 1er juillet 19661);
@@ -45,6 +44,10 @@ Art. 24) 1Le service de la consommation et des affaires vétérinaires (ci-aprè
 SCAV) est chargé de l'application du présent règlement.
 2
 
+Il peut déléguer la tâche d'encaisser les émoluments et taxes à un tiers.
+
+3
+
 Le service de l'agriculture, par son office des paiements directs, apporte son
 soutien au SCAV.
 
@@ -58,27 +61,18 @@ règlement:
 a) les exploitants agricoles détenant des animaux des espèces mentionnées à
 l'article 7;
 b) les autres détenteurs d'animaux des espèces mentionnées à l'article 7;
-c) abrogée
-
-o
-
-FO 2006 N 45
-1)
-RS 916.40
-2)
-RS 916.441.22
-3)
-RSN 916.510
-4)
-er
-Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 janvier 2007
-5)
-er
-Teneur selon A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1 janvier 2009
+FO 2006 No 45
+1) RS 916.40
+2) RS 916.441.22
+3) RSN 916.510
+4) Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 er janvier 2007 et
+A du 30 octobre 2019 (FO 2019 N° 44) avec effet rétroactif au 1 er janvier 2019
+5) Teneur selon A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1er janvier 2009
 
 1
 
 916.421.35
+c) abrogée
 Détenteurs non
 soumis
 1. Exonération
@@ -139,32 +133,17 @@ Date
 Art. 911) Il est tenu compte de l'effectif des animaux suivant:
 a) pour les exploitations au bénéfice de paiements directs: effectifs de
 référence retenus pour les paiements directs;
-
 6)
 
-er
-
-Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 janvier 2007 et
-er
-A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1 janvier 2009
-7)
-RS 910.91
-8)
-er
-Teneur selon A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1 janvier 2009
-9)
-er
-Teneur selon A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1 janvier 2009
-10)
-er
-Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 janvier 2007 et
-er
-A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1 janvier 2009
-11)
-er
-Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 janvier 2007 et
-er
-A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1 janvier 2009
+Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 er janvier 2007 et
+A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1 er janvier 2009
+7) RS 910.91
+8) Teneur selon A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1er janvier 2009
+9) Teneur selon A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1 er janvier 2009
+10) Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 er janvier 2007 et
+A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1er janvier 2009
+11) Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 er janvier 2007 et
+A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1 er janvier 2009
 
 2
 
@@ -226,13 +205,9 @@ spéciaux.
 
 12)
 
-er
-
-Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 janvier 2007, A
-er
-du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1 janvier 2009 et A du 22 février
-er
-2016 (FO 2016 N° 8) avec effet rétroactif au 1 janvier 2016
+Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 er janvier 2007, A
+du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1 er janvier 2009 et A du 22 février
+2016 (FO 2016 N° 8) avec effet rétroactif au 1er janvier 2016
 
 3
 
@@ -257,10 +232,10 @@ administratifs liés à l'encaissement des émoluments.
 2
 
 La taxe de base est réduite lorsque l'encaissement des émoluments est
-effectué par réduction des paiements directs versés.
+effectué par un tiers en vertu de l'article 2, alinéa 2.
 3
 
-Abrogé
+Abrogé.
 
 Cas particulier
 
@@ -277,59 +252,51 @@ retenu, le montant de la taxe de base et le montant des émoluments.
 
 CHAPITRE 4
 Procédure
-Décision et
-Art. 17 1Pour les exploitants bénéficiant de paiements directs (art. 8, al. 1), la
-encaissement
-taxe de base et l'émolument sont déduits du montant des paiements directs qui
-1. Bénéficiaires de
-leur est versé; la déduction se fait sur la base du décompte final.
-paiements
-directs
+Facturation par le
+SCAV
+
+Art. 1716) Le SCAV facture l'émolument et la taxe de base:
+a) à tous les détenteurs en l'absence de délégation de compétence au sens de
+l'article 2, alinéa 2;
+b) aux détenteurs ne bénéficiant pas de paiements directs en cas de telle
+délégation de compétence.
 2
 
-L'office des paiements directs indique le mode de calcul et le montant de
-l'émolument et de la taxe de base dans son décompte.
+Abrogé.
 
-2. Autres
-détenteurs
+Facturation par un
+tiers
+2. Tiersdétenteurs
 
-Art. 1816) Le SCAV établit une facture relative au paiement de l'émolument et
-de la taxe de base à l'attention des autres détenteurs (art. 8, al. 2 à 4).
-
-Voies de droit
-
-Art. 1917) 1Les décisions peuvent faire l'objet d'une réclamation motivée dans
-les vingt jours à compter de leur notification.
+Art. 1817) En cas de délégation de compétence au sens de l'article 2, alinéa 2,
+le tiers facture l'émolument et la taxe de base aux détenteurs bénéficiant de
+paiements directs.
 
 13)
 
-er
-
-Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 janvier 2007 et
-er
-A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1 janvier 2009
-14)
-er
-Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 janvier 2007 et
-er
-A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1 janvier 2009
-15)
-er
-Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 janvier 2007
-16)
-er
-Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 janvier 2007
-17)
-Teneur selon A du 18 février 2008 (FO 2008 N° 14), A du 22 décembre 2010 (FO 2010
-er
-N°51) avec effet au 1 janvier 2011. La désignation du département a été adaptée en
-application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de
-er
-la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1er janvier 2007 et
+A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1 er janvier 2009
+14) Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 er janvier 2007, A
+du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1er janvier 2009 et A du 30 octobre
+2019 (FO 2019 N° 44) avec effet rétroactif au 1er janvier 2019
+15) Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 er janvier 2007
+16) Teneur selon A du 30 octobre 2019 (FO 2019 N° 44) avec effet rétroactif au 1 er janvier 2019
+17) Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 er janvier 2007 et
+A du 30 octobre 2019 (FO 2019 N° 44) avec effet rétroactif au 1 er janvier 2019
 
 4
 
 916.421.35
+2. SCAV - tiers
+
+Art. 18a18) Le SCAV adresse annuellement au tiers une facture portant sur
+les émoluments et taxes dues par les détenteurs bénéficiant de paiements
+directs.
+
+Voies de droit
+
+Art. 1919) 1Les décisions peuvent faire l'objet d'une réclamation motivée dans
+les vingt jours à compter de leur notification.
 2
 
 La réclamation est adressée au SCAV. Elle doit exposer clairement l'objet de
@@ -342,7 +309,7 @@ auprès du Tribunal cantonal.
 4
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-197918), est applicable.
+197920), est applicable.
 
 CHAPITRE 5
 Dispositions finales
@@ -352,19 +319,19 @@ droit en vigueur
 des animaux
 
 Art. 20 Le règlement concernant la police sanitaire des animaux, du 31 mars
-199919), est modifié comme suit:
-Article 4420)
-Article 4521)
-Article 4722)
-Article 4823)
+199921), est modifié comme suit:
+Article 4422)
+Article 4523)
+Article 4724)
+Article 4825)
 
 2. élimination des
 déchets
 animaux
 
 Art. 21 L'arrêté d'exécution de la loi concernant l'élimination des déchets
-animaux, du 24 janvier 199624), est modifié comme suit:
-Article 1325)
+animaux, du 24 janvier 199626), est modifié comme suit:
+Article 1327)
 
 Entrée en vigueur
 et publication
@@ -378,20 +345,19 @@ neuchâteloise
 
 18)
 
-RSN 152.130
-RSN 916.421
-20)
-Texte inséré dans ledit R
-21)
-Texte inséré dans ledit R
-22)
-Texte inséré dans ledit R
-23)
-Texte inséré dans ledit R
-24)
-RSN 916.510.1
-25)
-Texte inséré dans ledit R
+Introduit par A du 30 octobre 2019 (FO 2019 N° 44) avec effet rétroactif au 1 er janvier 2019
+Teneur selon A du 18 février 2008 (FO 2008 N° 14), A du 22 décembre 2010 (FO 2010
+N°51) avec effet au 1er janvier 2011. La désignation du département a été adaptée en
+application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de
+la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 er août 2013.
+20) RSN 152.130
+21) RSN 916.421
+22) Texte inséré dans ledit R
+23) Texte inséré dans ledit R
+24) Texte inséré dans ledit R
+25) Texte inséré dans ledit R
+26) RSN 916.510.1
+27) Texte inséré dans ledit R
 19)
 
 5
