@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Übereinkommen vom 16. November 1989 gegen Doping (mit Anhang)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20180101-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 22. September 19921
 Schweizerische Ratifikationsurkunde hinterlegt am 5. November 1992
 In Kraft getreten für die Schweiz am 1. Januar 1993
 
-(Stand am 1. Januar 2018)
+(Stand am 1. Januar 2019)
 
 Präambel
 Die Mitgliedstaaten des Europarats, die anderen Vertragsstaaten
@@ -547,6 +547,7 @@ Geschehen zu Strassburg am 16. November 1989 in englischer und französischer
 Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die
 im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen Mitgliedstaaten des Europarats, den anderen Vertragsstaaten des Europäischen Kulturabkommens, den Nichtmitgliedstaaten, die an der Ausarbeitung
 dieses Übereinkommens beteiligt waren, und allen zum Beitritt zu dem Übereinkommen eingeladenen Staaten beglaubigte Abschriften.
+
 (Es folgen die Unterschriften)
 
 11
@@ -564,8 +565,10 @@ Liste der verbotenen Wirkstoffe und Methoden 2018/Welt-AntiDoping-Code: Jeder-ze
 
 12
 
-Dieser Anhang wird in der AS nicht veröffentlicht (AS 2018 33).
-Er ist beim Bundesamt für Sport, 2532 Magglingen, erhältlich.
+Dieser Anhang wird in der AS nicht veröffentlicht (AS 2018 5419).
+Die «Liste der verbotenen Wirkstoffe und Methoden 2019/Welt-Anti-Doping-Code: Jederzeit verbotene Wirkstoffe und Methoden (in und ausserhalb von Wettkämpfen)» kann
+gemäss Artikel 19 des Sportförderungsgesetzes vom 17. Juni 2011 (SR 415.0) für Massnahmen gegen Doping bei der zuständigen Stelle (Antidoping Schweiz) auf französisch
+und deutsch kostenlos unter www.antidoping.ch/ abgerufen werden.
 
 0.812.122.1
 
