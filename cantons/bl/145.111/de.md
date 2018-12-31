@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.111"
 title: "Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Sicherheitsdirektion"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/17952/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/17956/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4188"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Reglement über die Zuständigkeiten für
 Ausgabenbewilligungen in der Sicherheitsdirektion
-Vom 8. Februar 2018 (Stand 1. Januar 2018)
+Vom 8. Februar 2018 (Stand 1. Januar 2019)
 
 Der Vorsteher der Sicherheitsdirektion des Kantons Basel-Landschaft,
 gestützt auf § 48 Absatz 1 der Finanzhaushaltsverordnung vom 14. November
@@ -126,6 +126,16 @@ GS 2018.017
 
 145.111
 
+§ 8a *
+Zuständigkeit innerhalb des Amts für Justizvollzug
+1
+Die Hauptabteilungsleiter und Hauptabteilungsleiterinnen sowie zusätzlich zu
+§ 1 der Dienststellenleiter oder die Dienststellenleiterin des Amts für Justizvollzug sind zuständig für die Bewilligung:
+a.
+von einmaligen Ausgaben von mehr als CHF 10‘000 bis CHF 100‘000;
+b.
+von wiederkehrenden Ausgaben von mehr als CHF 10‘000 bis
+CHF 75‘000.
 § 9
 Zuständigkeit innerhalb der Jugendanwaltschaft
 1
@@ -165,9 +175,19 @@ Die Ausgabenbewilligung erfolgt innerhalb der besonderen Zuständigkeit der
 Direktion gemäss § 39 Absatz 4 Vo FHG als Zahlungsanweisung für:
 a.
 Ausgaben für den straf- und jugendstrafrechtlichen Massnahmenvollzug,
-b.
-Ausgaben für die Strafverfolgung (z.B. Entschädigung Dolmetscher, Gutachten, Kosten für Beweiserhebungen u.a.).
+b. * Ausgaben für die Strafverfolgung (z.B. Entschädigung Dolmetscher, Gutachten, Kosten für Beweiserhebungen u.a.),
+c. * Ausgaben für Personen in Obhut.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2018.017
+
+4
+
+145.111
+
 2
+
 Als Rechtsentscheide gemäss § 41 Absatz 1 Buchstabe c Vo FHG gelten für
 den Bereich der Staatsanwaltschaft insbesondere:
 a.
@@ -181,15 +201,6 @@ Verfügungen betreffend Entschädigung der amtlichen Verteidiger und der
 unentgeltlichen Rechtspflege für die Privatklägerschaft;
 e.
 Verfügungen betreffend Parteientschädigungen, Genugtuung und Entschädigungsansprüchen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2018.017
-
-4
-
-145.111
-
 § 13
 Stellvertretung
 1
@@ -205,8 +216,7 @@ Die Dienststellen sorgen für die dezentrale Aufbewahrung der Ausgabenbewilligun
 § 16
 Abrechnung (§ 48 Abs. 1 Bst. b Vo FHG)
 1
-Es erfolgt keine Abrechnung der Ausgabenbewilligungen, die gestützt auf
-dieses Reglement ergehen.
+Es erfolgt keine Abrechnung der Ausgabenbewilligungen, die gestützt auf dieses Reglement ergehen.
 § 17
 Publikation (§ 48 Abs. 3 Vo FHG)
 1
@@ -241,6 +251,36 @@ Erstfassung
 
 GS 2018.017
 
+13.09.2018
+
+01.01.2019
+
+§ 8a
+
+eingefügt
+
+GS 2018.062
+
+14.12.2018
+
+01.01.2019
+
+§ 12 Abs. 1, lit. b.
+
+geändert
+
+GS 2018.088
+
+14.12.2018
+
+01.01.2019
+
+§ 12 Abs. 1, lit. c.
+
+eingefügt
+
+GS 2018.088
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.017
@@ -269,6 +309,36 @@ Erlass
 Erstfassung
 
 GS 2018.017
+
+§ 8a
+
+13.09.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.062
+
+§ 12 Abs. 1, lit. b.
+
+14.12.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.088
+
+§ 12 Abs. 1, lit. c.
+
+14.12.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.088
 
 * Änderungstabellen am Schluss des Erlasses
 
