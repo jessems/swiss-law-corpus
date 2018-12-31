@@ -4,8 +4,8 @@ sr: "910.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033"
 title: "Bundesgesetz vom 29. April 1998 über die Landwirtschaft (Landwirtschaftsgesetz, LwG)"
 lang: "rm"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20180101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20180101-rm-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20190101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20190101-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nag
 Lescha federala
 davart l’agricultura
 (Lescha d’agricultura, LAgr)
-dals 29 d’avrigl 1998 (versiun dal 1. da schaner 2018)
+dals 29 d’avrigl 1998 (versiun dal 1. da schaner 2019)
 
 L’Assamblea federala da la Confederaziun svizra,
 sa basond sin ils artitgels 45, 46 alinea 1, 102–104, 120, 123 e 147 da la
@@ -82,7 +82,7 @@ Promoziun da l’agricultura en general
 
 b.5 indemnisar cun pajaments directs las prestaziuns d’utilitad publica furnidas
 dals manaschis agriculs che cultiveschan il terren;
-bbis.6sustegnair l’utilisaziun duraivla da las resursas natiralas e promover ina
+bbis.6 sustegnair l’utilisaziun duraivla da las resursas natiralas e promover ina
 producziun favuraivla als animals ed al clima;
 c.
 
@@ -160,9 +160,9 @@ Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da s
 Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 
-910.1
+Lescha d’agricultura
 
-L d’agricultura
+910.1
 
 1bis Per activitads agriculas valan las mesiras dal 5. e dal 6. titel. Ellas premettan
 in’activitad sin la basa da l’alinea 1 literas a–c.12
@@ -296,11 +296,11 @@ Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da s
 Integrà tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
 
-910.1
-
-L d’agricultura
+Lescha d’agricultura
 
 Art. 919
+
+910.1
 
 Sustegn da mesiras per gidar sasez
 
@@ -447,9 +447,7 @@ Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da s
 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 
-910.1
-
-L d’agricultura
+Lescha d’agricultura
 
 2. secziun
 
@@ -458,6 +456,8 @@ Designaziun
 Art. 14
 
 En general
+
+910.1
 
 1 En l’interess da la vardaivladad e per promover la qualitad e la vendita po il Cus-
 
@@ -610,7 +610,7 @@ Integrà tras la cifra 7 da l’agiunta da la LF dals 21 da zer. 2013, en vigur 
 
 910.1
 
-L d’agricultura
+Lescha d’agricultura
 
 6 Tgi che dovra ils nums d’ina denominaziun d’origin u d’ina indicaziun geografica
 
@@ -759,11 +759,11 @@ Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da s
 Integrà tras la cifra I da la LF dals 18 da zer. 2010, en vigur dapi il 1. da schan. 2011
 (AS 2010 5851; BBl 2009 1335).
 
-910.1
-
-L d’agricultura
+Lescha d’agricultura
 
 Art. 20
+
+910.1
 
 Pretschs minimals
 
@@ -917,9 +917,9 @@ ducts agriculs ad ina permissiun d’import.
 Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
 (AS 2007 6095; BBl 2006 6337).
 
-910.1
+Lescha d’agricultura
 
-L d’agricultura
+910.1
 
 2 Il DEFR è autorisà – en vista a las mesiras da protecziun ch’il Cussegl federal po
 
@@ -979,7 +979,7 @@ participadas al martgà.57
 
 SR 632.10
 SR 946.201
-Abolì tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2010
+Abolì tras la cifra I da la LF dals 22 da zer. 2007, cun effect dapi il 1. da schan. 2010
 (AS 2007 6095; BBl 2006 6337).
 Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
 (AS 2007 6095; BBl 2006 6337).
@@ -1037,9 +1037,7 @@ en l’entir decret.
 Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
 (AS 2007 6095; BBl 2006 6337).
 
-910.1
-
-L d’agricultura
+Lescha d’agricultura
 
 2. chapitel
 1. secziun
@@ -1050,6 +1048,8 @@ Champ d’applicaziun61
 Art. 28
 
 …62
+
+910.1
 
 1 Quest chapitel vala per il latg-vatga.
 2 Il Cussegl federal po applitgar singulas disposiziuns, en spezial ils artitgels 38 e 39,
@@ -1088,16 +1088,16 @@ las modalitads da pajament.
 
 Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
-Abolì tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
+Abolì tras la cifra I da la LF dals 20 da zer. 2003, cun effect dapi il 1. da schan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-Abolì tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
+Abolì tras la cifra I da la LF dals 20 da zer. 2003, cun effect dapi il 1. da schan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
-Abolì tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
+Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 Integrà tras la cifra I da la LF dals 20 da zer. 2003 (AS 2003 4217; BBl 2002 4721 7234).
-Abolì tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
+Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
@@ -1134,12 +1134,12 @@ Supplement per latg transfurmà en chaschiel
 1 Per il latg da vendita che vegn transfurmà en chaschiel po la Confederaziun pajar
 
 in supplement als producents.
-2 Il Cussegl federal fixescha l’import e las premissas dal supplement. El po excluder
+2 Il supplement importa 15 raps minus l’import dal supplement per latg da vendita
 
-dal supplement chaschiel che cuntegna pauc grass.68
-3 Il supplement vegn fixà a 15 raps. Il Cussegl federal po adattar l’import dal supple-
+tenor l’artitgel 40. Il Cussegl federal fixescha las premissas per pajar il supplement.
+El po excluder dal supplement chaschiel che cuntegna pauc grass.68
+3 El po adattar l’autezza dal supplement resguardond il svilup da las quantitads.69
 
-ment resguardond il svilup da las quantitads.69
 Art. 39
 
 Supplement per pavel betg silà
@@ -1156,6 +1156,7 @@ grass.70
 ment resguardond il svilup da las quantitads.71
 
 68
+
 69
 
 70
@@ -1163,22 +1164,33 @@ ment resguardond il svilup da las quantitads.71
 
 16
 
+Versiun tenor l’agiunta 2 dal COF dals 15 da dec. 2017 (concurrenza da l’export
+e subvenziuns da l’export), en vigur dapi il 1. da schan. 2019 (AS 2018 3939;
+BBl 2017 4351).
+Integrà tras la cifra I da la LF dals 22 da zer. 2007 (AS 2007 6095; BBl 2006 6337).
+Versiun tenor l’agiunta 2 dal COF dals 15 da dec. 2017 (concurrenza da l’export
+e subvenziuns da l’export), en vigur dapi il 1. da schan. 2019 (AS 2018 3939;
+BBl 2017 4351).
 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 Integrà tras la cifra I da la LF dals 22 da zer. 2007 (AS 2007 6095; BBl 2006 6337).
 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
-(AS 2013 3463 3863; BBl 2012 2075).
-Integrà tras la cifra I da la LF dals 22 da zer. 2007 (AS 2007 6095; BBl 2006 6337).
-Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
-(AS 2013 3463 3863; BBl 2012 2075).
+
+Lescha d’agricultura
+
+Art. 4072
 
 910.1
 
-L d’agricultura
+Supplement per latg da vendita
 
-Art. 40–4272
+1 Per il latg da vendita po la Confederaziun pajar in supplement als producents.
+2 Il Cussegl federal fixescha l’autezza dal supplement e las premissas.
+3 Per utilisar il supplement tenor l’alinea 1 pon las organisaziuns da branscha pren-
+
+der mesiras collectivas per gidar sasez.
+Art. 41 e 4273
 
 5. secziun
 
@@ -1201,15 +1213,39 @@ co ch’el ha utilisà il latg furnì.
 2 Ils producents che commerzialiseschan directamain il latg ed ils products da latg
 
 annunzian la quantitad producida e la quantitad da la commerzialisaziun directa.
-3 …73
+3 …74
 
-Art. 4474
+Art. 4475
 Art. 45
 
 Indemnisaziun da la collavuraziun
 
 La Confederaziun indemnisescha las organisaziuns d’economia da latg, a las qualas
 ella surdat incumbensas da dretg public.
+
+72
+
+73
+74
+
+75
+
+Versiun tenor l’agiunta 2 dal COF dals 15 da dec. 2017 (concurrenza da l’export
+e subvenziuns da l’export), en vigur dapi il 1. da schan. 2019 (AS 2018 3939;
+BBl 2017 4351).
+Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da schan. 2014
+(AS 2013 3463 3863; BBl 2012 2075).
+Integrà tras la cifra I da la LF dals 20 da zer. 2003 (AS 2003 4217; BBl 2002 4721 7234).
+Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da schan. 2014
+(AS 2013 3463 3863; BBl 2012 2075).
+Abolì tras la cifra I da la LF dals 22 da zer. 2007, cun effect dapi il 1. da schan. 2008
+(AS 2007 6095; BBl 2006 6337).
+
+17
+
+910.1
+
+Promoziun da l’agricultura en general
 
 3. chapitel
 1. secziun
@@ -1231,29 +1267,10 @@ las singulas parts procentualas betg surpassar 100 pertschient dals effectivs ma
 
 a.
 
-72
-73
-
-74
-
 ils manaschis d’emprova e las staziuns da perscrutaziun agricula da la Confederaziun sco er per la Scola d’allevament da giaglinom a Zollikofen e per
 il Center da prestaziuns per la producziun da portgs a Sempach;
 
-Abolì tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
-(AS 2013 3463 3863; BBl 2012 2075).
-Integrà tras la cifra I da la LF dals 20 da zer. 2003 (AS 2003 4217; BBl 2002 4721 7234).
-Abolì tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
-(AS 2013 3463 3863; BBl 2012 2075).
-Abolì tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
-(AS 2007 6095; BBl 2006 6337).
-
-17
-
-910.1
-
-Promoziun da l’agricultura en general
-
-b.75 manaschis che adempleschan ina incumbensa d’allontanament ch’è d’in
+b.76 manaschis che adempleschan ina incumbensa d’allontanament ch’è d’in
 interess public e d’ina impurtanza regiunala, cun pavlar a portgs ils products
 secundars dals manaschis ch’elavuran latg e victualias.
 Art. 47
@@ -1275,13 +1292,31 @@ mals na vegnan betg renconuschidas.
 
 2. secziun
 
-Muvel da maz, charn, launa da besch ed ovs76
+Muvel da maz, charn, launa da besch ed ovs77
 
-Art. 4877
+Art. 4878
 
 Sutdivisiun dals contingents da duana
 
 1 Ils contingents da duana per muvel da maz e per charn vegnan ingiantads.
+
+76
+77
+78
+
+18
+
+Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
+(AS 2013 3463 3863; BBl 2012 2075).
+Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
+(AS 2003 4217; BBl 2002 4721 7234).
+Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004.
+Ils al. 1 e 2 entran en vigur il 1. d’oct. 2004 (AS 2003 4217; BBl 2002 4721 7234).
+
+Lescha d’agricultura
+
+910.1
+
 2 Las parts dal contingent da duana per charn bov senza pulpa e per charn besch
 
 vegnan attribuids a 10 pertschient tenor il dumber dals animals ingiantads sin ils
@@ -1289,7 +1324,7 @@ martgads publics survegliads da muvel da maz. Exceptads da quai èn la charn
 koschra e la charn halal.
 2bis Las parts dal contingent da duana per charn bov, charn besch, charn chaura u
 charn chaval vegnan attribuidas a 40 pertschient dal dumber dals animals mazzads.
-Exceptads da quai èn la charn koschra e la charn halal.78
+Exceptads da quai èn la charn koschra e la charn halal.79
 3 Il Cussegl federal po desister da reglar la sutdivisiun per tscherts products dals
 
 numers da las tariffas da dazi 0206, 0210 e 1602.
@@ -1305,35 +1340,17 @@ d’animals mazzads sco arments, chavals, portgs, nursas e chauras.
 2 El po:
 
 a.
-75
-76
-77
-78
-
-18
 
 declerar sco obligatorica l’applicaziun da quests criteris da classificaziun;
-Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
-(AS 2013 3463 3863; BBl 2012 2075).
-Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
-(AS 2003 4217; BBl 2002 4721 7234).
-Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004.
-Ils al. 1 e 2 entran en vigur il 1. d’oct. 2004 (AS 2003 4217; BBl 2002 4721 7234).
-Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2015
-(AS 2013 3463 3863; BBl 2012 2075).
-
-910.1
-
-L d’agricultura
 
 b.
 
 prevair en tscherts cas ch’in servetsch neutral classifitgeschia la qualitad;
 
-c.79 reglar la calculaziun dal pais da maz.
+c.80 reglar la calculaziun dal pais da maz.
 3 Il Cussegl federal po delegar al UFAG da fixar ils criteris da classificaziun.
 
-Art. 5080
+Art. 5081
 
 Contribuziuns a mesiras per distgargiar il martgà da charn
 
@@ -1352,6 +1369,11 @@ Surdada d’incumbensas publicas
 
 1 Il Cussegl federal po incumbensar organisaziuns privatas da:
 
+79
+80
+81
+82
+
 a.
 
 realisar mesiras limitadas temporalmain per distgargiar il martgà da charn en
@@ -1363,45 +1385,15 @@ survegliar ils martgads publics e las chasas da maz;
 
 c.
 
-classifitgar animals vivs e mazzads tenor lur qualitad.81
-
-2 Las organisaziuns privatas vegnan indemnisadas per ademplir questas incumben-
-
-sas.82
-3 Il Cussegl federal inditgescha in servetsch che controlla, sche las organisaziuns
-
-privatas adempleschan economicamain lur incumbensas.
-Art. 51bis 83
-
-Utilisaziun da la launa da nursas
-
-La Confederaziun po prender mesiras per utilisar la launa da nursas. Ella po
-sustegnair cun contribuziuns l’utilisaziun en Svizra.
-Art. 5284
-
-Contribuziuns per la producziun d’ovs en Svizra
-
-La Confederaziun po pajar contribuziuns per finanziar mesiras d’utilisaziun a favur
-da la producziun d’ovs en Svizra.
-79
-80
-81
-82
-83
-84
-
+classifitgar animals vivs e mazzads tenor lur qualitad.82
+Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2015
+(AS 2013 3463 3863; BBl 2012 2075).
 Integrà tras la cifra II 6 da l’agiunta da la Lescha da victualias dals 20 da zer. 2014,
 en vigur dapi il 1. da matg 2017 (AS 2017 249; BBl 2011 5571).
 Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
 Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
-Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
-(AS 2003 4217; BBl 2002 4721 7234).
-Integrà tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
-(AS 2003 4217; BBl 2002 4721 7234).
-Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
-(AS 2013 3463 3863; BBl 2012 2075).
 
 19
 
@@ -1409,13 +1401,31 @@ Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da s
 
 Promoziun da l’agricultura en general
 
-Art. 5385
+2 Las organisaziuns privatas vegnan indemnisadas per ademplir questas incumben-
+
+sas.83
+3 Il Cussegl federal inditgescha in servetsch che controlla, sche las organisaziuns
+
+privatas adempleschan economicamain lur incumbensas.
+Art. 51bis 84
+
+Utilisaziun da la launa da nursas
+
+La Confederaziun po prender mesiras per utilisar la launa da nursas. Ella po
+sustegnair cun contribuziuns l’utilisaziun en Svizra.
+Art. 5285
+
+Contribuziuns per la producziun d’ovs en Svizra
+
+La Confederaziun po pajar contribuziuns per finanziar mesiras d’utilisaziun a favur
+da la producziun d’ovs en Svizra.
+Art. 5386
 
 4. chapitel
 
 Planticultura
 
-Art. 5486
+Art. 5487
 
 Contribuziuns per singulas culturas
 
@@ -1434,10 +1444,50 @@ garantir in provediment adequat cun pavel per animals da niz.
 3 Las contribuziuns pon vegnir pajadas er per surfatschas en il territori ester da la
 
 zona da cunfin tenor l’artitgel 43 alinea 2 da la Lescha da duana dals 18 da mars
-200587.
-Art. 55 e 5688
-Art. 5789
-Art. 5890
+200588.
+
+83
+84
+85
+86
+87
+88
+
+20
+
+Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
+(AS 2003 4217; BBl 2002 4721 7234).
+Integrà tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
+(AS 2003 4217; BBl 2002 4721 7234).
+Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
+(AS 2013 3463 3863; BBl 2012 2075).
+Abolì tras la cifra I da la LF dals 20 da zer. 2003, cun effect dapi il 1. da schan. 2004
+(AS 2003 4217; BBl 2002 4721 7234).
+Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
+(AS 2013 3463 3863; BBl 2012 2075).
+SR 631.0
+
+Lescha d’agricultura
+
+Art. 5589
+
+910.1
+
+Supplement per graun
+
+1 Per il graun po la Confederaziun pajar in supplement als producents. La Confede-
+
+raziun po limitar il supplement per graun ch’è destinà a l’alimentaziun da l’uman.
+2 Il supplement sa drizza tenor ils meds finanzials budgetads e tenor la quantitad u
+
+tenor la surfatscha cultivada che dat il dretg a contribuziuns. Il Cussegl federal
+fixescha las premissas per pajar il supplement.
+3 Per utilisar il supplement tenor l’alinea 1 pon las organisaziuns da branscha pren-
+
+der mesiras collectivas per gidar sasez.
+Art. 5690
+Art. 5791
+Art. 5892
 
 Fritgs
 
@@ -1449,39 +1499,11 @@ contribuziuns l’utilisaziun.
 
 per adattar la producziun da fritgs e da legums a las pretensiuns dal martgà. Las
 contribuziuns vegnan pajadas il pli tard fin la fin da l’onn 2017.
-Art. 5991
-
-85
-86
-87
-88
-89
-90
-91
-
-20
-
-Abolì tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
-(AS 2003 4217; BBl 2002 4721 7234)
-Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
-(AS 2013 3463 3863; BBl 2012 2075).
-SR 631.0
-Abolì tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
-(AS 2013 3463 3863; BBl 2012 2075).
-Abolì tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2009
-(AS 2007 6095; BBl 2006 6337).
-Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
-(AS 2013 3463 3863; BBl 2012 2075).
-Abolì tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
-(AS 2013 3463 3863; BBl 2012 2075).
-
-910.1
-
-L d’agricultura
+Art. 5993
 
 5. chapitel
 
-Economia da vin92
+Economia da vin94
 
 Art. 60
 
@@ -1489,6 +1511,35 @@ Permissiun ed annunzia da plantaziuns da vits
 
 1 Tgi che planta novas vits dovra ina permissiun dal chantun.
 2 Renovaziuns da culturas ston vegnir annunziadas al chantun.
+
+89
+
+90
+91
+92
+93
+94
+
+Versiun tenor l’agiunta 2 dal COF dals 15 da dec. 2017 (concurrenza da l’export
+e subvenziuns da l’export), en vigur dapi il 1. da schan. 2019 (AS 2018 3939;
+BBl 2017 4351).
+Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da schan. 2014
+(AS 2013 3463 3863; BBl 2012 2075).
+Abolì tras la cifra I da la LF dals 22 da zer. 2007, cun effect dapi il 1. da fan. 2009
+(AS 2007 6095; BBl 2006 6337).
+Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
+(AS 2013 3463 3863; BBl 2012 2075).
+Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da schan. 2014
+(AS 2013 3463 3863; BBl 2012 2075).
+Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
+(AS 2007 6095; BBl 2006 6337).
+
+21
+
+910.1
+
+Promoziun da l’agricultura en general
+
 3 Il chantun permetta da plantar vits per producir vin, sch’il lieu previs è adattà per la
 
 viticultura.
@@ -1499,7 +1550,7 @@ vits. El po prevair excepziuns.
 
 da novas vits che servan a la producziun da vin, sch’i vegnan finanziadas mesiras
 per distgargiar il martgà u per midar las surfatschas da vigna u sche la situaziun dal
-martgà pretenda quai.93
+martgà pretenda quai.95
 Art. 61
 
 Cataster da viticultura
@@ -1514,7 +1565,7 @@ Register da las spezias da vits
 2 El maina in register da las spezias da vits, en il qual el designescha las spezias da
 
 vits che vegnan recumandadas per la plantaziun.
-Art. 6394
+Art. 6396
 
 Classificaziun
 
@@ -1537,24 +1588,6 @@ vins da maisa.
 d’origin controllada e per vins locals. El po fixar ils cuntegns minimalas natirals da
 zutger ed ils retgavs maximals per unitad da surfatscha resguardond las cundiziuns
 da producziun specificas per la regiun.
-
-92
-93
-94
-
-Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
-(AS 2007 6095; BBl 2006 6337).
-Integrà tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
-(AS 2003 4217; BBl 2002 4721 7234).
-Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
-(AS 2007 6095; BBl 2006 6337).
-
-21
-
-910.1
-
-Promoziun da l’agricultura en general
-
 3 Dal rest fixeschan ils chantuns per mintga criteri las pretensiuns envers lur vins cun
 
 denominaziun d’origin controllada ed envers lur vins locals che vegnan producids
@@ -1565,11 +1598,26 @@ dids senza denominaziun tradiziunala ed envers ils vins da maisa. El po definir 
 5 El decretescha prescripziuns per declassifitgar ils vins che n’adempleschan betg las
 
 pretensiuns minimalas.
+
+95
+96
+
+22
+
+Integrà tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
+(AS 2003 4217; BBl 2002 4721 7234).
+Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
+(AS 2007 6095; BBl 2006 6337).
+
+Lescha d’agricultura
+
+910.1
+
 6 Per las denominaziuns da vins cun denominaziun d’origin controllada e d’auters
 
 vins cun indicaziuns geograficas valan ils artitgels 16 alineas 6, 6bis e 7 sco er 16b
 tenor il senn.
-Art. 6495
+Art. 6497
 
 Controllas
 
@@ -1593,29 +1641,30 @@ contribuziun vegn fixada sin fundament da la surfatscha da vignas dals chantuns.
 4 La realisaziun da la controlla dal commerzi da vin vegn surdada ad in organ da
 
 controlla designà dal Cussegl federal.
-Art. 6596
-Art. 6697
+Art. 6598
+Art. 6699
+Art. 67–69100
 
-95
-96
 97
-
-22
 
 Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
 (AS 2007 6095; BBl 2006 6337).
-Abolì tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
+98
+Abolì tras la cifra I da la LF dals 22 da zer. 2007, cun effect dapi il 1. da schan. 2008
 (AS 2007 6095; BBl 2006 6337).
-Abolì tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
+99
+Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
+100 Abolì tras la cifra I da la LF dals 22 da zer. 2007, cun effect dapi il 1. da schan. 2008
+(AS 2007 6095; BBl 2006 6337).
+
+23
 
 910.1
 
-L d’agricultura
+Promoziun da l’agricultura en general
 
-Art. 67–6998
-
-3. titel99
+3. titel101
 1. chapitel
 
 Pajaments directs
@@ -1668,8 +1717,9 @@ Premissas
 
 1 Pajaments directs vegnan pajadas, sche:
 
-98
-99
+101
+
+24
 
 a.
 
@@ -1699,17 +1749,6 @@ f.
 
 ina part minimala da las lavurs vegn liquidada tras forzas da lavur dal manaschi sez;
 
-Abolì tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
-(AS 2007 6095; BBl 2006 6337).
-Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
-(AS 2013 3463 3863; BBl 2012 2075).
-
-23
-
-910.1
-
-Promoziun da l’agricultura en general
-
 g.
 
 l’administratur n’ha betg surpassà ina tscherta limita da vegliadetgna;
@@ -1717,6 +1756,13 @@ l’administratur n’ha betg surpassà ina tscherta limita da vegliadetgna;
 h.
 
 l’administratur ha fatg ina scolaziun agricula.
+
+Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
+(AS 2013 3463 3863; BBl 2012 2075).
+
+Lescha d’agricultura
+
+910.1
 
 2 La cumprova da prestaziun ecologica cumpiglia:
 
@@ -1735,7 +1781,7 @@ ina part commensurada da surfatschas da promoziun da la biodiversitad;
 d.
 
 ina cultivaziun tenor las prescripziuns d’objects en inventaris d’impurtanza
-naziunala tenor la Lescha federala dal 1. da fanadur 1966100 davart la
+naziunala tenor la Lescha federala dal 1. da fanadur 1966102 davart la
 protecziun da la natira e da la patria;
 
 e.
@@ -1795,15 +1841,15 @@ en il territori d’alpegiada.
 
 giada.
 
-100
-
-24
+102
 
 SR 451
 
+25
+
 910.1
 
-L d’agricultura
+Promoziun da l’agricultura en general
 
 2. chapitel
 
@@ -1878,17 +1924,18 @@ promoziun da la biodiversitad.
 3 Contribuziuns per la segirezza dal provediment pon vegnir pajadas er per sur-
 
 fatschas en il territori ester da la zona da cunfin tenor l’artitgel 43 alinea 2 da la
-Lescha da duana dals 18 da mars 2005101.
-101
+Lescha da duana dals 18 da mars 2005103.
+103
+
+26
 
 SR 631.0
 
-25
+Lescha d’agricultura
 
-910.1
 Art. 73
 
-Promoziun da l’agricultura en general
+910.1
 
 Contribuziuns da biodiversitad
 
@@ -1950,9 +1997,6 @@ Contribuziuns per sistems da producziun
 
 particularmain l’ambient ed ils animals vegnan pajadas contribuziuns per sistems da
 producziun. Las contribuziuns cumpiglian:
-
-26
-
 a.
 
 ina contribuziun per hectara, graduada tenor il tip d’utilisaziun, per furmas
@@ -1963,14 +2007,16 @@ b.
 ina contribuziun per hectara, graduada tenor il tip d’utilisaziun, per furmas
 da producziun che cumpiglian ina part dal manaschi;
 
+27
+
+910.1
+
+Promoziun da l’agricultura en general
+
 c.
 
 ina contribuziun per envernanta, graduada tenor la categoria d’animals, per
 furmas da producziun che respectan spezialmain ils animals.
-
-910.1
-
-L d’agricultura
 
 2 Il Cussegl federal fixescha, tge furmas da producziun che vegnan promovidas.
 
@@ -2010,7 +2056,7 @@ toricas.
 2 Las contribuziuns transitoricas vegnan calculadas tenor ils credits deliberads minus
 
 las expensas per las contribuziuns tenor ils artitgels 71–76, 77a e 77b sco er per las
-indemnisaziuns tenor l’artitgel 62a da la Lescha dals 24 da schaner 1991102 davart la
+indemnisaziuns tenor l’artitgel 62a da la Lescha dals 24 da schaner 1991104 davart la
 protecziun da las auas.
 3 Las contribuziuns transitoricas vegnan pajadas tenor manaschi. La contribuziun per
 
@@ -2020,7 +2066,9 @@ e 72 suenter la midada da sistem. La differenza vegn fixada sin basa da la struc
 ch’il manaschi aveva avant la midada da sistem.
 4 Il Cussegl federal fixescha:
 
-102
+104
+
+28
 
 a.
 
@@ -2037,19 +2085,17 @@ limitas areguard las entradas e la facultad suttamessas a la taglia dals adminis
 
 SR 814.20
 
-27
+Lescha d’agricultura
 
-910.1
-
-Promoziun da l’agricultura en general
-
-3a. titel103
+3a. titel105
 
 Utilisaziun duraivla da resursas natiralas
 
 Art. 77a
 
 Princip
+
+910.1
 
 1 En il rom dals credits deliberads paja la Confederaziun contribuziuns per projects
 
@@ -2077,15 +2123,15 @@ las mesiras.
 2 Sche la Confederaziun conceda per la medema prestaziun sin la medema surfatscha
 
 a medem temp contribuziuns u indemnisaziuns tenor questa lescha, tenor la Lescha
-federala dal 1. da fanadur 1966104 davart la protecziun da la natira e da la patria u
-indemnisaziuns tenor la Lescha dals 24 da schaner 1991105 davart la protecziun da
+federala dal 1. da fanadur 1966106 davart la protecziun da la natira e da la patria u
+indemnisaziuns tenor la Lescha dals 24 da schaner 1991107 davart la protecziun da
 las auas, vegnan questas contribuziuns u indemnisaziuns deducidas dals custs imputabels.
 
 4. titel
 1. chapitel
 
-Mesiras d’accumpagnament socialas106
-Agid a manaschis agriculs107
+Mesiras d’accumpagnament socialas108
+Agid a manaschis agriculs109
 
 Art. 78
 
@@ -2098,15 +2144,13 @@ manaschis agriculs.
 
 schi agricul per eliminar u impedir ina difficultad finanziala ch’è resultada senza
 atgna culpa u ch’è vegnida chaschunada tras ina midada da las cundiziuns generalas
-economicas.108
-103
-104
+economicas.110
 105
 106
 107
 108
-
-28
+109
+110
 
 Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
 (AS 2007 6095; BBl 2006 6337).
@@ -2119,9 +2163,11 @@ Integrà tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da s
 Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
 (AS 2007 6095; BBl 2006 6337).
 
+29
+
 910.1
 
-L d’agricultura
+Promoziun da l’agricultura en general
 
 3 La concessiun da meds federals premetta ina participaziun finanziala adequata dal
 
@@ -2143,22 +2189,22 @@ surmuntar grevezzas finanzialas extraordinarias.
 1bis In agid a manaschis agriculs po vegnir concedì er en cas d’ina liquidaziun dal
 manaschi per transfurmar credits d’investiziun existents u contribuziuns da restituir
 existentas en in emprest senza tschains, premess che l’indebitament saja supportabel
-suenter la concessiun da l’emprest.109
+suenter la concessiun da l’emprest.111
 2 Ils emprests vegnan concedids tras ina disposiziun per maximalmain 20 onns. Il
 
 Cussegl federal regla ils detagls.
 3 Sche l’emprest duai vegnir segirà tras in pegn immobigliar, po la documentaziun
 
 publica dal contract da pegn vegnir remplazzada tras ina disposiziun da l’autoritad
-che conceda l’emprest.110
+che conceda l’emprest.112
 Art. 80
 
 Premissas
 
 1 Emprests d’agid a manaschis agriculs tenor l’artitgel 79 alinea 1 vegnan per regla
 
-concedids, sche las suandantas premissas èn ademplidas:111
-a.112 il manaschi porscha, eventualmain ensemen cun in gudogn betg agricul,
+concedids, sche las suandantas premissas èn ademplidas:113
+a.114 il manaschi porscha, eventualmain ensemen cun in gudogn betg agricul,
 in’existenza a lunga vista e dovra in volumen da lavur adequat per vegnir
 administrà, almain dentant ina forza da lavur da standard;
 b.
@@ -2172,14 +2218,16 @@ l’indebitament è supportabel suenter la concessiun da l’emprest.
 2 Per segirar l’administraziun u ina spessezza adequata da l’abitadi po il Cussegl
 
 federal fixar per manaschis en il territori da muntogna e da collinas in volumen da
-lavur pli bass che prescrit en l’alinea 1 litera a.113
+lavur pli bass che prescrit en l’alinea 1 litera a.115
 3 Il Cussegl federal po fixar ulteriuras premissas e cundiziuns.
 
-109
-110
 111
 112
 113
+114
+115
+
+30
 
 Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
 (AS 2007 6095; BBl 2006 6337).
@@ -2192,13 +2240,11 @@ Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da s
 Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
 
-29
-
-910.1
-
-Promoziun da l’agricultura en general
+Lescha d’agricultura
 
 Art. 81
+
+910.1
 
 Approvaziun tras il UFAG
 
@@ -2212,7 +2258,7 @@ fixescha la limita.
 UFAG communitgescha al chantun entaifer 30 dis, sch’el approvescha la
 decisiun u sch’el decida sez en chaussa. Avant che decider lascha el vegnir a pled il
 chantun.
-Art. 82114
+Art. 82116
 
 Restituziun en cas d’ina alienaziun cun gudogn
 
@@ -2254,27 +2300,26 @@ auters emprests d’agid a manaschis agriculs.
 3 Sche las restituziuns ed ils tschains surpassan il basegn en il chantun, po il UFAG
 
 far il suandant cun la part federala dals meds betg duvrads:
-
-114
-
 a.
 
 pretender enavos e conceder ad in auter chantun; u
 
 b.
 
-metter a disposiziun al chantun respectiv per credits d’investiziun.115
+metter a disposiziun al chantun respectiv per credits d’investiziun.117
+
+116
 
 Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
 (AS 2007 6095; BBl 2006 6337).
-115 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
+117 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 
-30
+31
 
 910.1
 
-L d’agricultura
+Promoziun da l’agricultura en general
 
 Art. 86
 
@@ -2290,7 +2335,7 @@ quals èn vegnids approvads tras il UFAG tenor l’artitgel 81, ston vegnir repa
 la Confederaziun e sin ils chantuns tenor lur participaziun a l’emprest, uschenavant
 ch’els n’èn betg cuvridas tras tschains.
 
-2. chapitel116 Agids da rescolaziun
+2. chapitel118 Agids da rescolaziun
 Art. 86a
 1 A persunas cun in’activitad independenta en l’agricultura u a lur conjugals po la
 
@@ -2298,7 +2343,7 @@ Confederaziun conceder agids per sa scolar en ina professiun betg agricula.
 2 La concessiun d’in tal agid premetta ch’il manaschi agricul vegnia liquidà. Il
 
 Cussegl federal po fixar ulteriuras premissas ed er cundiziuns.
-3 Agids da rescolaziun vegnan pajads il pli tard fin la fin da l’onn 2019.117
+3 Agids da rescolaziun vegnan pajads il pli tard fin la fin da l’onn 2019.119
 
 5. titel
 1. chapitel
@@ -2335,26 +2380,26 @@ e.
 
 promover la renatiralisaziun d’auas pitschnas.
 
-2 …118
+2 …120
 
-116
+118
 
 Integrà tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
-117 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
+119 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-118 Abolì tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
+120 Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 
-31
+32
 
-910.1
-
-Promoziun da l’agricultura en general
+Lescha d’agricultura
 
 Art. 88
 
-Premissas per mesiras cuminaivlas cumplessivas119
+910.1
+
+Premissas per mesiras cuminaivlas cumplessivas121
 
 Mesiras cuminaivlas cumplessivas sco la reordinaziun da la proprietad funsila ed
 averturas generalas vegnan sustegnidas, sch’ellas:
@@ -2373,15 +2418,15 @@ Premissas per mesiras individualas da manaschis singuls
 1 Mesiras individualas da manaschis singuls vegnan sustegnidas, sche las suandantas
 
 premissas èn ademplidas:
-a.120 il manaschi porscha, eventualmain ensemen cun in gudogn betg agricul,
+a.122 il manaschi porscha, eventualmain ensemen cun in gudogn betg agricul,
 in’existenza a lunga vista e dovra in volumen da lavur adequat per vegnir
 administrà, almain dentant ina forza da lavur da standard;
 b.
 
 il manaschi vegn administrà en moda raziunala;
 
-c.121 suenter l’investiziun po il manaschi furnir la cumprova da prestaziun ecologica tenor l’artitgel 70a alinea 2;
-d.122 la finanziaziun e la supportabladad da l’investiziun previsa èn cumprovadas
+c.123 suenter l’investiziun po il manaschi furnir la cumprova da prestaziun ecologica tenor l’artitgel 70a alinea 2;
+d.124 la finanziaziun e la supportabladad da l’investiziun previsa èn cumprovadas
 resguardond las cundiziuns generalas economicas futuras;
 e.
 
@@ -2402,9 +2447,9 @@ per segirar l’administraziun u ina spessezza adequata da l’abitadi;
 b.
 
 en cas da mesiras che han l’intent da diversifitgar l’activitad en il sectur
-agricul ed en secturs parentads.123
+agricul ed en secturs parentads.125
 
-Art. 89a124
+Art. 89a126
 
 Neutralitad areguard la concurrenza
 
@@ -2412,21 +2457,19 @@ Neutralitad areguard la concurrenza
 
 industrials directamain pertutgads en l’intschess economicamain relevant.
 
-119
-120
 121
 122
 123
 124
-
-32
+125
+126
 
 Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
 (AS 2007 6095; BBl 2006 6337).
 Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
-(AS 2013 3463 3863; BBl 2012 2075)
+(AS 2013 3463 3863; BBl 2012 2075).
 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
@@ -2434,9 +2477,11 @@ Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da s
 Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 
+33
+
 910.1
 
-L d’agricultura
+Promoziun da l’agricultura en general
 
 2 Avant
 
@@ -2471,13 +2516,13 @@ Restituziun en cas d’ina alienaziun cun gudogn
 1 Sch’il manaschi u ina part da tal vegn alienà cun gudogn, vala la suandanta obli-
 
 gaziun da restituir ils agids d’investiziun per mesiras individualas dal manaschi
-singul:125
+singul:127
 a.
 
 contribuziuns ston vegnir restituidas, nun ch’il pajament final saja vegnì fatg
 avant passa 20 onns;
 
-b.126 parts restantas d’emprests ston vegnir restituidas.
+b.128 parts restantas d’emprests ston vegnir restituidas.
 2 Las restituziuns ston vegnir pajadas immediatamain suenter l’alienaziun.
 
 Art. 92
@@ -2498,6 +2543,8 @@ Princip
 
 1 En il rom dals credits deliberads conceda la Confederaziun contribuziuns per:
 
+127
+
 a.
 
 meglieraziuns dal terren;
@@ -2506,25 +2553,23 @@ b.
 
 edifizis agriculs;
 
-125
-
 Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
 (AS 2007 6095; BBl 2006 6337).
-126 Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
+128 Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
 (AS 2007 6095; BBl 2006 6337).
 
-33
+34
+
+Lescha d’agricultura
 
 910.1
 
-Promoziun da l’agricultura en general
-
-c.127 sustegnair projects per il svilup regiunal e per la promoziun da products indigens e regiunals, als quals l’agricultura è participada principalmain;
-d.128 edifizis da manaschis industrials pitschens en il territori da muntogna, uschenavant che quels elavuran e commerzialiseschan products agriculs, augmentond uschia lur valur agiuntada; ils manaschis ston cumpigliar almain
+c.129 sustegnair projects per il svilup regiunal e per la promoziun da products indigens e regiunals, als quals l’agricultura è participada principalmain;
+d.130 edifizis da manaschis industrials pitschens en il territori da muntogna, uschenavant che quels elavuran e commerzialiseschan products agriculs, augmentond uschia lur valur agiuntada; ils manaschis ston cumpigliar almain
 l’emprim stgalim d’elavuraziun;
-e.129 iniziativas cuminaivlas da producents, las qualas han l’intent da sbassar ils
+e.131 iniziativas cuminaivlas da producents, las qualas han l’intent da sbassar ils
 custs da producziun.
-2 …130
+2 …132
 3 La concessiun d’ina contribuziun federala premetta la prestaziun d’ina contribu-
 
 ziun adequata dal chantun, inclusiv da sias corporaziuns territorialas da dretg public.
@@ -2554,7 +2599,7 @@ b.
 
 edifizis d’alp;
 
-c.131 edifizis cuminaivels en il territori da muntogna che vegnan construids dals
+c.133 edifizis cuminaivels en il territori da muntogna che vegnan construids dals
 producents sezs per elavurar, depositar e commerzialisar products da la
 regiun.
 Art. 95
@@ -2569,13 +2614,11 @@ sin basa d’autras leschas federalas e che stattan en in connex direct cun l’
 
 augmentar la contribuziun sin maximalmain 50 pertschient, sch’ellas:
 
-127
-128
 129
 130
 131
-
-34
+132
+133
 
 Integrà tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
@@ -2583,14 +2626,16 @@ Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da s
 (AS 2007 6095; BBl 2006 6337).
 Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-Abolì tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
+Abolì tras la cifra I da la LF dals 20 da zer. 2003, cun effect dapi il 1. da schan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
 Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
 
+35
+
 910.1
 
-L d’agricultura
+Promoziun da l’agricultura en general
 
 a.
 
@@ -2609,7 +2654,7 @@ per finanziar las lavurs necessarias.
 4 La
 
 Confederaziun po conceder contribuziuns pauschalas per la reparaziun
-periodica da meglieraziuns dal terren.132
+periodica da meglieraziuns dal terren.134
 
 Art. 96
 
@@ -2631,44 +2676,44 @@ Approvaziun dals projects
 
 1 Il chantun approvescha ils projects da meglieraziuns dal terren, d’edifizis agriculs e
 
-da svilup regiunal che vegnan sustegnids cun contribuziuns federalas.133
+da svilup regiunal che vegnan sustegnids cun contribuziuns federalas.135
 2 El dumonda a temp la posiziun dal UFAG.
 3 El expona publicamain il project e publitgescha tal en l’organ da publicaziun chan-
 
 tunal. Projects che na dovran ni ina concessiun ni ina permissiun da construcziun
-tenor il dretg federal u chantunal na vegnan betg publitgads.134
+tenor il dretg federal u chantunal na vegnan betg publitgads.136
 4 A las organisaziuns legitimadas sin basa da la legislaziun davart la protecziun da la
 
 natira e da la patria, davart la protecziun da l’ambient u davart las sendas da viandar
-dat el la chaschun da far protesta cunter ils projects publitgads en l’organ da publicaziun chantunal.135
+dat el la chaschun da far protesta cunter ils projects publitgads en l’organ da publicaziun chantunal.137
 5 Sche necessari taidla il UFAG las autras autoritads federalas, da las qualas ils
 
 champs d’incumbensa vegnan tangads tras il project. El communitgescha al chantun,
 sut tge premissas e cun tge cundiziuns ch’in project vegn sustegnì cun ina contribuziun.
-132
+134
 
 Integrà tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
-133 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
+135 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-134 Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
+136 Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
 (AS 2007 6095; BBl 2006 6337).
-135 Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
+137 Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
 (AS 2007 6095; BBl 2006 6337).
 
-35
+36
+
+Lescha d’agricultura
 
 910.1
-
-Promoziun da l’agricultura en general
 
 6 Il Cussegl federal fixescha, tge projects che na ston betg vegnir suttamess al UFAG
 
 per laschar prender posiziun.
 7 Davart la concessiun d’ina contribuziun federala decida il UFAG pir, cur ch’il
 
-project ha survegnì forza legala.136
-Art. 97a137
+project ha survegnì forza legala.138
+Art. 97a139
 
 Cunvegnas da program
 
@@ -2681,7 +2726,7 @@ program.
 3 La procedura per l’approvaziun da projects che vegnan sustegnids cun contribu-
 
 ziuns da cunvegnas da program sa drizza tenor il dretg chantunal.
-Art. 98138
+Art. 98140
 
 Finanziaziun
 
@@ -2703,28 +2748,28 @@ colliaziun è cunvegnenta tenor las relaziuns natiralas e tecnicas.
 2 Il chantun decida davart la colliaziun e fixescha ina indemnisaziun adequata per
 
 l’utilisaziun da l’ovra existenta, uschenavant ch’ina tala è giustifitgada.
-Art. 100139
+Art. 100141
 
 Regruppaments dal terren ordinads uffizialmain
 
 La regenza chantunala po ordinar regruppaments dal terren, nua ch’ils interess da
 l’agricultura vegnan tangads tras ovras publicas u tras planisaziuns d’utilisaziun.
 
-136
+138
 
 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-137 Integrà tras la cifra II 29 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils
+139 Integrà tras la cifra II 29 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils
 chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
-138 Versiun tenor la cifra I 15 da la LF dals 17 da mars 2017 davart il program da stabilisaziun 2017–2019, en vigur dapi il 1. da schan. 2018 (AS 2017 5205; BBl 2016 4691).
-139 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
+140 Versiun tenor la cifra I 15 da la LF dals 17 da mars 2017 davart il program da stabilisaziun 2017–2019, en vigur dapi il 1. da schan. 2018 (AS 2017 5205; BBl 2016 4691).
+141 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 
-36
+37
 
 910.1
 
-L d’agricultura
+Promoziun da l’agricultura en general
 
 Art. 101
 
@@ -2743,7 +2788,7 @@ terren na dastga el incassar naginas taglias sin midada da maun u taxas sumeglia
 3 Per
 
 il transferiment dals dretgs da pegn immobigliars vala l’artitgel 802 dal
-Cudesch civil svizzer140 e per l’inscripziun en il register funsil l’artitgel 954 alinea 2
+Cudesch civil svizzer142 e per l’inscripziun en il register funsil l’artitgel 954 alinea 2
 dal Cudesch civil svizzer.
 
 4 Il chantun regla l’ulteriura procedura.
@@ -2790,17 +2835,17 @@ moda adequata.
 inadequata, po il chantun vegnir obligà da restituir las contribuziuns. Il chantun po
 prender regress sin ils benefiziaris.
 
-140
+142
+
+38
 
 SR 210
 
-37
-
-910.1
-
-Promoziun da l’agricultura en general
+Lescha d’agricultura
 
 Art. 104
+
+910.1
 
 Menziun en il register funsil
 
@@ -2831,7 +2876,7 @@ b.
 
 mesiras cuminaivlas;
 
-c.141 edifizis ed installaziuns per manaschis industrials pitschens.
+c.143 edifizis ed installaziuns per manaschis industrials pitschens.
 2 Ils chantuns concedan – tras disposiziuns – credits d’investiziun sco emprests
 
 senza tschains.
@@ -2841,14 +2886,14 @@ regla ils detagls.
 4 Sche l’emprest duai vegnir segirà tras in pegn immobigliar, po la documentaziun
 
 publica dal contract da pegn vegnir remplazzada tras ina disposiziun da l’autoritad
-che conceda l’emprest.142
+che conceda l’emprest.144
 Art. 106
 
 Credits d’investiziun per mesiras individualas da manaschis singuls
 
 1 Proprietaris che administreschan sezs lur manaschi u che l’administreschan sez
 
-suenter l’investiziun survegnan credits d’investiziun:143
+suenter l’investiziun survegnan credits d’investiziun:145
 a.
 
 sco agid da partenza unic per purs giuvens;
@@ -2857,26 +2902,26 @@ b.
 
 per construir, midar e meglierar edifizis d’abitar ed edifizis d’economia;
 
-c.144 a favur da mesiras che han l’intent da diversifitgar l’activitad en il sectur
+c.146 a favur da mesiras che han l’intent da diversifitgar l’activitad en il sectur
 agricul ed en secturs parentads per stgaffir ulteriuras pussaivladads d’entrada;
-141
+143
 
 Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
 (AS 2007 6095; BBl 2006 6337).
-142 Integrà tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
-(AS 2003 4217; BBl 2002 4721 7234).
-143 Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
-(AS 2007 6095; BBl 2006 6337).
 144 Integrà tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
+145 Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
+(AS 2007 6095; BBl 2006 6337).
+146 Integrà tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
+(AS 2003 4217; BBl 2002 4721 7234).
 
-38
+39
 
 910.1
 
-L d’agricultura
+Promoziun da l’agricultura en general
 
-d.145 a favur da mesiras che han l’intent da meglierar la producziun da culturas
+d.147 a favur da mesiras che han l’intent da meglierar la producziun da culturas
 spezialas e lur adattaziun al martgà sco er a favur da la renovaziun da
 culturas permanentas.
 2 Fittadins survegnan credits d’investiziun:
@@ -2894,22 +2939,22 @@ c.
 per construir, midar e meglierar edifizis d’abitar ed edifizis d’economia,
 sch’i vegn constituì in dretg da construcziun u sch’il contract da fittanza
 vegn prenotà en il register funsil per la durada fixada dal credit d’investiziun
-tenor l’artitgel 290 dal Dretg d’obligaziuns146 e sch’il proprietari presta ina
+tenor l’artitgel 290 dal Dretg d’obligaziuns148 e sch’il proprietari presta ina
 segirezza per il credit cun constituir in pegn funsil sin l’object da fittanza;
 
-d.147 a favur da mesiras che han l’intent da diversifitgar l’activitad en il sectur
+d.149 a favur da mesiras che han l’intent da diversifitgar l’activitad en il sectur
 agricul ed en secturs parentads per stgaffir ulteriuras pussaivladads d’entrada, uschenavant che las cundiziuns da la litera c èn ademplidas;
-e.148 a favur da mesiras che han l’intent da meglierar la producziun da culturas
+e.150 a favur da mesiras che han l’intent da meglierar la producziun da culturas
 spezialas e lur adattaziun al martgà sco er a favur da la renovaziun da culturas permanentas, uschenavant che las cundiziuns da la litera c èn ademplidas.
 3 Credits d’investiziun vegnan concedids en moda pauschala.
 4 Per edifizis d’abitar pon vegnir concedids – ultra da credits d’investiziun – er agids
 
-finanzials sin basa da la Lescha federala dals 4 d’october 1974149 davart la promoziun da la construcziun d’abitaziuns e da la proprietad e da la Lescha federala dals
-20 da mars 1970150 davart la meglieraziun da las relaziuns d’abitar en territoris da
+finanzials sin basa da la Lescha federala dals 4 d’october 1974151 davart la promoziun da la construcziun d’abitaziuns e da la proprietad e da la Lescha federala dals
+20 da mars 1970152 davart la meglieraziun da las relaziuns d’abitar en territoris da
 muntogna.
 5 Il Cussegl federal po fixar premissas e cundiziuns sco er prevair excepziuns da la
 
-pretensiun ch’ils benefiziaris stoppian administrar sezs il manaschi agricul, e plinavant excepziuns da la concessiun pauschala da credits d’investiziun.151
+pretensiun ch’ils benefiziaris stoppian administrar sezs il manaschi agricul, e plinavant excepziuns da la concessiun pauschala da credits d’investiziun.153
 Art. 107
 
 Credits d’investiziun per mesiras cuminaivlas
@@ -2917,15 +2962,17 @@ Credits d’investiziun per mesiras cuminaivlas
 1 Credits d’investiziun vegnan concedids en spezial per:
 
 a.
-145
-
-146
 147
-148
 
+148
 149
 150
+
 151
+152
+153
+
+40
 
 meglieraziuns dal terren;
 Integrà tras la cifra I da la LF dals 22 da zer. 2007 (AS 2007 6095; BBl 2006 6337).
@@ -2933,7 +2980,7 @@ Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da s
 (AS 2013 3463 3863; BBl 2012 2075).
 SR 220
 Integrà tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
-(AS 2003 4217; BBl 2002 4721 7234)
+(AS 2003 4217; BBl 2002 4721 7234).
 Integrà tras la cifra I da la LF dals 22 da zer. 2007 (AS 2007 6095; BBl 2006 6337).
 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
@@ -2942,32 +2989,30 @@ SR 844
 Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
 
-39
+Lescha d’agricultura
 
 910.1
 
-Promoziun da l’agricultura en general
-
-b.152 edifizis, installaziuns e maschinas ch’ils producents construeschan u cumpran cuminaivlamain per raziunalisar lur manaschis, per facilitar l’elavuraziun,
+b.154 edifizis, installaziuns e maschinas ch’ils producents construeschan u cumpran cuminaivlamain per raziunalisar lur manaschis, per facilitar l’elavuraziun,
 il deposit e la commerzialisaziun da products da la regiun u per producir
 energia or da biomassa;
-c.153 constituir organisaziuns purilas d’agid a sasez en il sectur da la producziun
+c.155 constituir organisaziuns purilas d’agid a sasez en il sectur da la producziun
 confurma al martgà e da l’administraziun dal manaschi;
-d.154 projects per il svilup regiunal e per la promoziun da products indigens e
+d.156 projects per il svilup regiunal e per la promoziun da products indigens e
 regiunals, als quals l’agricultura è participada principalmain.
 2 Per projects pli gronds pon credits d’investiziun vegnir concedids er en furma da
 
-credits da construcziun.155
+credits da construcziun.157
 3 Il Cussegl federal po fixar premissas e cundiziuns.
 
-Art. 107a156
+Art. 107a158
 
 Credits d’investiziun per manaschis industrials pitschens
 
 1 Credits d’investiziun vegnan concedids per edifizis e per installaziuns da mana-
 
 schis industrials pitschens, uschenavant che quels elavuran e commerzialiseschan
-products agriculs, augmentond uschia lur valur agiuntada; ils manaschis ston cumpigliar almain l’emprim stgalim d’elavuraziun.157
+products agriculs, augmentond uschia lur valur agiuntada; ils manaschis ston cumpigliar almain l’emprim stgalim d’elavuraziun.159
 2 Il Cussegl federal po fixar premissas e cundiziuns.
 
 Art. 108
@@ -2979,22 +3024,20 @@ Approvaziun
 ziun e d’anteriurs emprests d’agid al manaschi agricul – ina tscherta summa (limita),
 suttametta il chantun la decisiun a l’approvaziun dal UFAG. Il Cussegl federal fixescha la limita.
 1bis Davart l’approvaziun d’in credit d’investiziun decida il UFAG pir, cur ch’il
-project ha survegnì forza legala.158
+project ha survegnì forza legala.160
 2 Il
 
 UFAG communitgescha al chantun entaifer 30 dis, sch’el approvescha la
-decisiun.159
+decisiun.161
 
-152
-153
 154
 155
 156
 157
 158
 159
-
-40
+160
+161
 
 Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
 (AS 2007 6095; BBl 2006 6337).
@@ -3013,9 +3056,11 @@ Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da s
 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 
+41
+
 910.1
 
-L d’agricultura
+Promoziun da l’agricultura en general
 
 3 Sch’ils credits d’investiziun vegnan concedids sco credits da construcziun tenor
 
@@ -3060,8 +3105,8 @@ Ils chantuns surpiglian ils custs d’administraziun.
 
 6. titel
 Perscrutaziun e cussegliaziun, promoziun da la cultivaziun da plantas
-e da l’allevament d’animals sco er resursas geneticas160
-1. chapitel161 Princip
+e da l’allevament d’animals sco er resursas geneticas162
+1. chapitel163 Princip
 Art. 113
 1 Tras l’elavuraziun ed il transfer da savida sustegna la Confederaziun l’agricultura
 
@@ -3070,21 +3115,21 @@ en sias stentas da producir en moda raziunala e duraivla.
 
 ch’èn spezialmain natiralas e che respectan particularmain l’ambient ed ils animals.
 
-160
+162
 
 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-161 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
+163 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 
-41
+42
+
+Lescha d’agricultura
 
 910.1
 
-Promoziun da l’agricultura en general
-
-1a. chapitel Perscrutaziun162
-Art. 114163
+1a. chapitel Perscrutaziun164
+Art. 114165
 
 Staziuns da perscrutaziun
 
@@ -3096,11 +3141,11 @@ pajais.
 
 Art. 115
 
-Incumbensas da las staziuns da perscrutaziun164
+Incumbensas da las staziuns da perscrutaziun166
 
 1 Las
 
-staziuns da perscrutaziun agriculas han en spezial las suandantas incumbensas:165
+staziuns da perscrutaziun agriculas han en spezial las suandantas incumbensas:167
 a.
 
 elavurar las enconuschientschas scientificas e las basas tecnicas per la
@@ -3126,30 +3171,28 @@ f.
 
 ademplir incumbensas executivas.
 
-2 …166
+2 …168
 
 Art. 116
 
 Cunvegnas da prestaziun, incaricas da perscrutaziun ed agids
-finanzials167
+finanzials169
 
 1 Il UFAG po surdar incaricas da perscrutaziun ad instituts da scolas autas federalas
 
 e chantunalas u ad auters instituts. El po far cunvegnas da prestaziun periodicas cun
-organisaziuns publicas u privatas.168
+organisaziuns publicas u privatas.170
 2 La Confederaziun po sustegnair cun agids finanzials emprovas e retschertgas che
 
 vegnan realisadas dad organisaziuns.
-162
-163
 164
 165
 166
-
 167
 168
 
-42
+169
+170
 
 Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
@@ -3159,19 +3202,20 @@ Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da s
 (AS 2013 3463 3863; BBl 2012 2075).
 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-Integrà tras la cifra I da la LF dals 22 da zer. 2007 (AS 2007 6095; BBl 2006 6337). Abolì
-tras la cifra 5 da l’agiunta da la LF dals 18 da zer. 2010, en vigur dapi il 1. da schan. 2011
-(AS 2010 5003; BBl 2009 7207).
+Integrà tras la cifra I da la LF dals 22 da zer. 2007 (AS 2007 6095; BBl 2006 6337).
+Abolì tras la cifra 5 da l’agiunta da la LF dals 18 da zer. 2010, cun effect dapi il
+1. da schan. 2011 (AS 2010 5003; BBl 2009 7207).
 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
+
+43
 
 910.1
-
-L d’agricultura
-
 Art. 117
+
+Promoziun da l’agricultura en general
 
 Cussegl per la perscrutaziun agricula
 
@@ -3179,7 +3223,7 @@ Cussegl per la perscrutaziun agricula
 
 Quel consista da maximalmain 15 commembers. En il cussegl da perscrutaziun ston
 ils circuls pertutgads, en spezial la producziun, ils consuments e la scienza, esser
-represchentads adequatamain.169
+represchentads adequatamain.171
 2 Il cussegl da perscrutaziun fa recumandaziuns al UFAG davart la perscrutaziun
 
 agricula, en spezial davart la planisaziun da la perscrutaziun a lunga vista.
@@ -3188,10 +3232,10 @@ agricula, en spezial davart la planisaziun da la perscrutaziun a lunga vista.
 
 …
 
-Art. 118-135170
+Art. 118–135172
 
-2a. chapitel171 Cussegliaziun
-Art. 136172
+2a. chapitel173 Cussegliaziun
+Art. 136174
 
 Incumbensas ed organisaziun
 
@@ -3205,23 +3249,25 @@ ed en la furmaziun supplementara orientada a la professiun.
 3 En il rom dals credits deliberads paja la Confederaziun agids finanzials per presta-
 
 ziuns da cussegliaziun ad organisaziuns u ad instituziuns ch’èn activas sin plaun surregiunal u naziunal en secturs spezials sco er a centralas da cussegliaziun naziunalas.
-3bis La Confederaziun po sustegnair activitads da cussegliaziun en il rom da scleriments preliminars per iniziativas da projects cuminaivels.173
+3bis La Confederaziun po sustegnair activitads da cussegliaziun en il rom da scleriments preliminars per iniziativas da projects cuminaivels.175
 4 Sustegnidas vegnan activitads da cussegliaziun che promovan il barat da savida,
 
 d’infurmaziuns e d’experientschas tranter la perscrutaziun e la pratica, tranter ils
 manaschis agriculs e las persunas tenor l’alinea 1. Il Cussegl federal fixescha ils singuls champs d’activitad e las singulas categorias da prestaziun.
-169
-170
 171
-
 172
-
 173
+
+174
+
+175
+
+44
 
 Versiun tenor la cifra I 6.5 da l’O dals 9 da nov. 2011 (examinaziun da las cumissiuns
 extraparlamentaras), en vigur dapi il 1. da schan. 2012 (AS 2011 5227).
 Abolì tras la cifra II 5 da l’agiunta da la LF dals 13 da dec. 2002 davart la furmaziun
-professiunala, en vigur dapi il 1. da schan. 2004 (AS 2003 4557; BBl 2000 5686).
+professiunala, cun effect dapi il 1. da schan. 2004 (AS 2003 4557; BBl 2000 5686).
 Anteriura secziun 4 dal chapitel 2. Versiun tenor la cifra II 5 da l’agiunta 1 da la LF dals
 13 da dec. 2002 davart la furmaziun professiunala, en vigur dapi il 1. da schan. 2004
 (AS 2003 4557; BBl 2000 5686).
@@ -3231,22 +3277,20 @@ ed ils chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029
 Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
 (AS 2007 6095; BBl 2006 6337).
 
-43
+Lescha d’agricultura
 
 910.1
-
-Promoziun da l’agricultura en general
 
 5 Il Cussegl federal regla las pretensiuns envers las organisaziuns, las instituziuns e
 
 las centralas da cussegliaziun sco er envers ils cussegliaders che vegnan engaschads
 da talas.
-Art. 137 e 138174
-Art. 139175
+Art. 137 e 138176
+Art. 139177
 
 3. chapitel
 Cultivaziun da plantas ed allevament d’animals sco er
-resursas geneticas176
+resursas geneticas178
 1. secziun
 Cultivaziun da plantas
 Art. 140
@@ -3275,7 +3319,7 @@ b.
 
 emprovas d’emplantaziun;
 
-c.177 …
+c.179 …
 3 Ella po sustegnair la producziun da semenzas e da plantas cun contribuziuns.
 
 2. secziun
@@ -3289,26 +3333,27 @@ Promoziun da l’allevament
 1 La Confederaziun po promover l’allevament d’animals da niz che:
 
 a.
-174
 
 èn adattads a las relaziuns natiralas dal pajais;
 
+176
+
 Abolì tras la cifra II 29 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils
-chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
-175 Abolì tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
+chantuns, cun effect dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
+177 Abolì tras la cifra I da la LF dals 20 da zer. 2003, cun effect dapi il 1. da schan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
-176 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
+178 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-177 Abolì tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
+179 Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 
-44
+45
 
 910.1
 
-L d’agricultura
+Promoziun da l’agricultura en general
 
-b.178 èn sauns, effizients e resistents; e
+b.180 èn sauns, effizients e resistents; e
 c.
 
 permettan da producir en moda favuraivla e s’orientond al martgà products
@@ -3334,7 +3379,7 @@ b.
 programs che han l’intent da promover la prestaziun e la qualitad sco er da
 sanar e da tegnair sauns ils effectivs d’animals;
 
-c.179 …
+c.181 …
 2 Per l’allevament d’animals transgenics na vegnan pajadas naginas contribuziuns.
 
 Art. 143
@@ -3342,7 +3387,7 @@ Art. 143
 Premissas
 
 Las contribuziuns vegnan concedidas, sche:
-a.180 …
+a.182 …
 b.
 
 ils allevaturs prendan las mesiras d’agid a sasez che pon vegnir pretendidas
@@ -3356,60 +3401,61 @@ Art. 144
 
 Renconuschientscha d’organisaziuns
 
-1 Il UFAG renconuscha las organisaziuns. …181
+1 Il UFAG renconuscha las organisaziuns. …183
 2 Il Cussegl federal regla las premissas.
 
-Art. 145182
+Art. 145184
 
-178
-179
 180
-
 181
-
 182
+
+183
+
+184
+
+46
 
 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-Abolì tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
+Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 Abolì tras la cifra II 29 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils
-chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
+chantuns, cun effect dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
 Abolì la segunda frasa tras la cifra II 29 da la LF dals 6 d’oct. 2006 davart la nova
 concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter
-la Confederaziun ed ils chantuns, en vigur dapi il 1. da schan. 2008 (AS 2007 5779;
+la Confederaziun ed ils chantuns, cun effect dapi il 1. da schan. 2008 (AS 2007 5779;
 BBl 2005 6029).
-Abolì tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
+Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 
-45
+Lescha d’agricultura
 
-910.1
 Art. 146
 
-Promoziun da l’agricultura en general
+910.1
 
 Cundiziuns d’import concernent l’allevament d’animals e las
 genealogias
 
 Per l’import d’animals da razza, da sperma, da cellas d’ov e d’embrios po il Cussegl
 federal fixar cundiziuns concernent l’allevament d’animals e concernent las genealogias.
-Art. 146a183
+Art. 146a185
 
 Animals da niz modifitgads geneticamain
 
 Il Cussegl federal po decretar prescripziuns per allevar, importar u metter en circulaziun animals da niz modifitgads geneticamain.
 Art. 147
 
-Tratga da chavals184
+Tratga da chavals186
 
 1 Per sustegnair l’allevament da chavals maina la Confederaziun ina tratga da cha-
 
-vals.185
+vals.187
 2 La tratga da chavals è suttamessa al UFAG.
-3 …186
+3 …188
 
-3. secziun187 Resursas geneticas per l’agricultura e per l’alimentaziun
+3. secziun189 Resursas geneticas per l’agricultura e per l’alimentaziun
 Art. 147a
 
 Conservaziun ed utilisaziun duraivla da resursas geneticas
@@ -3424,14 +3470,12 @@ collecziuns da conservaziun, envers las mesiras ed envers las persunas che han i
 dretg da survegnir contribuziuns. El fixescha ils criteris per la repartiziun da las
 contribuziuns.
 
-183
-184
 185
 186
-
 187
+188
 
-46
+189
 
 Integrà tras la cifra 8 da l’agiunta da la LF dals 21 da mars 2003 davart la tecnica
 genetica, en vigur dapi il 1. da schan. 2004 (AS 2003 4803; BBl 2000 2391).
@@ -3439,15 +3483,17 @@ Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da s
 (AS 2013 3463 3863; BBl 2012 2075).
 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-Integrà tras la cifra I da la LF dals 22 da zer. 2007 (AS 2007 6095; BBl 2006 6337). Abolì
-tras la cifra 5 da l’agiunta da la LF dals 18 da zer. 2010, en vigur dapi il 1. da schan. 2011
-(AS 2010 5003; BBl 2009 7207).
+Integrà tras la cifra I da la LF dals 22 da zer. 2007 (AS 2007 6095; BBl 2006 6337).
+Abolì tras la cifra 5 da l’agiunta da la LF dals 18 da zer. 2010, cun effect dapi il
+1. da schan. 2011 (AS 2010 5003; BBl 2009 7207).
 Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 
+47
+
 910.1
 
-L d’agricultura
+Promoziun da l’agricultura en general
 
 Art. 147b
 
@@ -3459,17 +3505,17 @@ da talas resursas.
 7. titel
 1. chapitel
 
-Protecziun da las plantas e meds da producziun188
-Disposiziuns executivas189
+Protecziun da las plantas e meds da producziun190
+Disposiziuns executivas191
 
 Art. 148
 1 La Confederaziun decretescha prescripziuns per impedir che organissems nuschai-
 
 vels fetschian donns sco er che meds da producziun betg adattads vegnian mess en
 circulaziun.
-2 En quest connex observa el las premissas da la segirezza da products.190
+2 En quest connex observa el las premissas da la segirezza da products.192
 
-2. chapitel191 Mesiras preventivas
+2. chapitel193 Mesiras preventivas
 Art. 148a
 1 Sche las infurmaziuns scientificas per far in giudicament cumplessiv da las ristgas
 d’in med da producziun u da material vegetal, che po esser il purtader d’organissems
@@ -3494,33 +3540,33 @@ adequata a norma da novas enconuschientschas scientificas.
 
 a.
 
+190
+
 restrenscher, colliar cun cundiziuns u scumandar l’import, il metter en
 circulaziun u l’utilisaziun da meds da producziun;
 
-188
-
 Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
-(AS 2003 4217; BBl 2002 4721 7234).
-189 Integrà tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
-(AS 2003 4217; BBl 2002 4721 7234).
-190 Integrà tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
 191 Integrà tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
+192 Integrà tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
+(AS 2003 4217; BBl 2002 4721 7234).
+193 Integrà tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
+(AS 2003 4217; BBl 2002 4721 7234).
 
-47
+48
 
-910.1
-
-Promoziun da l’agricultura en general
+Lescha d’agricultura
 
 b.
+
+910.1
 
 restrenscher, colliar cun cundiziuns u scumandar l’import ed il metter en
 circulaziun da material vegetal e d’objects che pon esser ils purtaders
 d’organissems nuschaivels spezialmain privlus.
 
-3. chapitel192 Protecziun da las plantas
+3. chapitel194 Protecziun da las plantas
 1. secziun
 Basas
 Art. 149
@@ -3572,9 +3618,7 @@ nuschaivels spezialmain privlus.
 
 2 En spezial po el:
 
-192
-
-48
+194
 
 a.
 
@@ -3587,9 +3631,11 @@ decretar prescripziuns davart la registraziun e davart la controlla da manaschis
 
 Oriundamain: 1. chapitel
 
+49
+
 910.1
 
-L d’agricultura
+Promoziun da l’agricultura en general
 
 c.
 
@@ -3662,11 +3708,11 @@ vegnir pajada al proprietari ina indemnisaziun commensurada.
 2 Las indemnisaziuns vegnan fixadas definitivamain en ina procedura uschè simpla
 
 sco pussaivel e gratuita per la persuna donnegiada:
-49
+50
+
+Lescha d’agricultura
 
 910.1
-
-Promoziun da l’agricultura en general
 
 a.
 
@@ -3676,12 +3722,12 @@ la Svizra u tras il UFAG a l’intern da la Svizra;
 b.
 
 da l’autoritad administrativa chantunala cumpetenta, sch’i sa tracta d’autras
-mesiras a l’intern da la Svizra.193
+mesiras a l’intern da la Svizra.195
 
 3 La Confederaziun restituescha als chantuns almain in terz dals custs che talas
 
 indemnisaziuns han chaschunà.
-Art. 157194
+Art. 157196
 
 Contribuziuns
 
@@ -3692,7 +3738,7 @@ da controlla.
 
 4. chapitel
 
-Meds da producziun195
+Meds da producziun197
 
 Art. 158
 
@@ -3700,7 +3746,7 @@ Noziun e champ d’applicaziun
 
 1 Sco
 
-meds da producziun196 valan substanzas ed organissems che servan a la
+meds da producziun198 valan substanzas ed organissems che servan a la
 producziun agricula. Latiers tutgan en spezial ladims, meds per proteger las plantas,
 pavels e material vegetal da multiplicaziun.
 
@@ -3730,24 +3776,24 @@ da partenza tractads cun tals meds.
 
 2 Tgi che dovra meds da producziun sto observar las instrucziuns d’utilisaziun.
 
-193
+195
 
 Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
-194 Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
+196 Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
-195 Oriundamain 2. chapitel. Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur
+197 Oriundamain 2. chapitel. Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur
 dapi il 1. da schan. 2004 (AS 2003 4217; BBl 2002 4721 7234).
-196 Expressiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
+198 Expressiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
 (AS 2003 4217; BBl 2002 4721 7234). Questa midada è resguardada en l’entir decret.
 
-50
-
-L d’agricultura
+51
 
 910.1
 
-Art. 159a197
+Promoziun da l’agricultura en general
+
+Art. 159a199
 
 Prescripziuns davart l’import, il metter en circulaziun e l’utilisaziun
 
@@ -3776,7 +3822,7 @@ producents da pavels e da material da multiplicaziun vegetal;
 c.
 
 producents d’auters meds da producziun, sche la controlla da lur metodas da
-producziun gida essenzialmain che quests meds da producziun adempleschan las pretensiuns per als metter en circulaziun.198
+producziun gida essenzialmain che quests meds da producziun adempleschan las pretensiuns per als metter en circulaziun.200
 
 3 El determinescha tge servetschs federals che ston vegnir integrads en la procedura
 
@@ -3789,7 +3835,7 @@ d’auters decrets, determinescha il Cussegl federal in servetsch d’admissiun 
 
 ziuns da confurmitad estras che sa basan sin pretensiuns equivalentas vegnan renconuschids, uschenavant che las relaziuns agronomas e relevantas per l’ambient
 concernent l’utilisaziun dals meds da producziun èn cumparegliablas. Il Cussegl
-federal po prevair excepziuns.199
+federal po prevair excepziuns.201
 7 L’import ed il metter en circulaziun da meds da producziun permess en Svizra ed a
 
 l’exteriur èn libers. Quests meds da producziun vegnan designads dal servetsch
@@ -3800,27 +3846,28 @@ prestaziun d’animals. L’utilisaziun per intents terapeutics sto vegnir annun
 sto vegnir cumprovada cun in schurnal da tractament. Per charn importada prenda il
 Cussegl federal mesiras tenor l’artitgel 18.
 
-197
+199
 
 Integrà tras la cifra I da la LF dals 20 da zer. 2003 (AS 2003 4217; BBl 2002 4721 7234).
 Versiun tenor la cifra 3 da l’agiunta da la LF dals 12 da zer. 2009, en vigur dapi il
 1. da fan. 2010 (AS 2010 2617; BBl 2008 7275).
-198 Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
+200 Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
-199 Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
+201 Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
 
-51
+52
+
+Lescha d’agricultura
+
+Art. 160a202
 
 910.1
-Art. 160a200
-
-Promoziun da l’agricultura en general
 
 Import
 
 Ils meds per proteger las plantas ch’èn vegnids mess legalmain en circulaziun en il
-champ d’applicaziun territorial da la Cunvegna dals 21 da zercladur 1999201 tranter
+champ d’applicaziun territorial da la Cunvegna dals 21 da zercladur 1999203 tranter
 la Confederaziun svizra e la Communitad europeica davart il commerzi cun products
 agriculs, dastgan vegnir mess en circulaziun en Svizra. Sche interess publics èn periclitads, po il Cussegl federal restrenscher u scumandar l’import u il metter en circulaziun.
 Art. 161
@@ -3867,23 +3914,23 @@ Infurmaziun
 1 Tgi che metta en circulaziun meds da producziun, sto infurmar ils cumpraders
 
 davart las qualitads e davart l’utilisabladad da quests meds.
-200
+202
 
 Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
 (AS 2007 6095; BBl 2006 6337).
-201 SR 0.916.026.81
+203 SR 0.916.026.81
 
-52
+53
 
 910.1
 
-L d’agricultura
+Promoziun da l’agricultura en general
 
 2 Ils servetschs federals cumpetents han il dretg d’infurmar la publicitad davart las
 
 qualitads e davart l’utilisabladad da meds da producziun.
 
-7a. titel202
+7a. titel204
 1. chapitel
 
 Ulteriuras disposiziuns
@@ -3932,16 +3979,16 @@ Art. 165b
 tgira da terren nuncultivà, sch’i dat in interess public per quai. In interess public è en
 spezial avant maun, sche la cultivaziun dal terren è necessaria per mantegnair l’agricultura, per proteger cunter privels da la natira u per mantegnair spezias da plantas e
 d’animals spezialmain degnas da vegnir protegidas.
-202
+204
+
+54
 
 Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 
-53
+Lescha d’agricultura
 
 910.1
-
-Promoziun da l’agricultura en general
 
 2 L’obligaziun da tolerar la cultivaziun exista almain 3 onns. Tgi che vul – suenter
 
@@ -3973,18 +4020,15 @@ davart las tegnidas d’animals.
 3 Il UFAG po render accessiblas online las datas per ils suandants servetschs e per
 
 las suandantas persunas u dar vinavant las datas a tals ed a talas:
-
-203
-
 a.
 
-Uffizi federal da segirezza alimentara e fatgs veterinars (USAV)203: per garantir la segirezza da victualias, l’igiena da victualias, la segirezza dal pavel,
+Uffizi federal da segirezza alimentara e fatgs veterinars (USAV)205: per garantir la segirezza da victualias, l’igiena da victualias, la segirezza dal pavel,
 la sanadad dals animals e la protecziun dals animals sco er ina producziun
 primara irreproschabla;
 
 b.
 
-Uffizi federal da sanadad publica (UFSP)204: per garantir la segirezza da
+Uffizi federal da sanadad publica (UFSP)206: per garantir la segirezza da
 victualias, l’igiena da victualias sco er la protecziun cunter engion;
 
 c.
@@ -4010,17 +4054,19 @@ g.
 
 terzas persunas che possedan in’autorisaziun da l’administratur.
 
+205
+
 La designaziun da l’unitad administrativa è vegnida adattada per il 1. da schan. 2014
 applitgond l’art. 16 al. 3 da l’O dals 17 da nov. 2004 davart las publicaziuns uffizialas
 (AS 2004 4937). Questa adattaziun è vegnida fatga en tut il text.
-204 Concerna la partiziun vertenta «Segirezza da victualias» dal UFSP ch’è vegnida integrada
+206 Concerna la partiziun vertenta «Segirezza da victualias» dal UFSP ch’è vegnida integrada
 en il USAV per il 1. da schan. 2014.
 
-54
+55
 
 910.1
 
-L d’agricultura
+Promoziun da l’agricultura en general
 
 Art. 165d
 
@@ -4035,7 +4081,7 @@ sistem d’infurmaziun serva en spezial a controllar ils pajaments directs.
 2 Il sistem d’infurmaziun dal UFAG è ina part integrala dal sistem d’infurmaziun
 
 central cuminaivel per lung da la chadaina da victualias dal UFAG, dal USAV e dal
-UFSP205 per garantir la segirezza da victualias, la segirezza dal pavel, la sanadad
+UFSP207 per garantir la segirezza da victualias, la segirezza dal pavel, la sanadad
 dals animals, la protecziun dals animals ed ina producziun primara irreproschabla.
 3 Il sistem d’infurmaziun dal UFAG cuntegna datas da persunas inclusiv:
 
@@ -4058,7 +4104,7 @@ er ina producziun primara irreproschabla;
 
 b.
 
-il UFSP206: per garantir la segirezza da victualias, l’igiena da victualias e la
+il UFSP208: per garantir la segirezza da victualias, l’igiena da victualias e la
 protecziun cunter engion;
 
 c.
@@ -4074,6 +4120,9 @@ terzas persunas ch’èn incaricadas cun incumbensas d’execuziun.
 5 En il rom da lur incumbensas legalas pon ils suandants servetschs e las suandantas
 
 persunas consultar online datas en il sistem d’infurmaziun:
+
+207
+
 a.
 
 il USAV: per garantir la segirezza da victualias, l’igiena da victualias, la
@@ -4082,7 +4131,7 @@ er ina producziun primara irreproschabla;
 
 b.
 
-il UFSP207: per garantir la segirezza da victualias, l’igiena da victualias e la
+il UFSP209: per garantir la segirezza da victualias, l’igiena da victualias e la
 protecziun cunter engion;
 
 c.
@@ -4095,20 +4144,18 @@ d.
 ulteriurs servetschs federals: per ademplir las incumbensas surdadas ad els,
 sch’il Cussegl federal prevesa quai;
 
-205
-
 Concerna la partiziun vertenta «Segirezza da victualias» dal UFSP ch’è vegnida integrada
 en il USAV per il 1. da schan. 2014.
-206 Concerna la partiziun vertenta «Segirezza da victualias» dal UFSP ch’è vegnida integrada
+208 Concerna la partiziun vertenta «Segirezza da victualias» dal UFSP ch’è vegnida integrada
 en il USAV per il 1. da schan. 2014.
-207 Concerna la partiziun vertenta «Segirezza da victualias» dal UFSP ch’è vegnida integrada
+209 Concerna la partiziun vertenta «Segirezza da victualias» dal UFSP ch’è vegnida integrada
 en il USAV per il 1. da schan. 2014.
 
-55
+56
+
+Lescha d’agricultura
 
 910.1
-
-Promoziun da l’agricultura en general
 
 e.
 
@@ -4137,7 +4184,7 @@ ziun sco er ulteriuras datas per incumbensas d’execuziun che han ina relaziun 
 spazi.
 3 L’access a e l’utilisaziun da las datas sa drizzan tenor las disposiziuns da la Lescha
 
-da geoinfurmaziun dals 5 d’october 2007208.
+da geoinfurmaziun dals 5 d’october 2007210.
 Art. 165f
 
 Sistem d’infurmaziun central davart ils transferiments da substanzas
@@ -4184,17 +4231,17 @@ Per ils sistems d’infurmaziun tenor ils artitgels 165c–165f regla il Cussegl
 spezialmain:
 a.
 
-208
-
-56
+210
 
 la furma da la retschertga da datas ed ils termins da las furniziuns da las
 datas;
 SR 510.62
 
+57
+
 910.1
 
-L d’agricultura
+Promoziun da l’agricultura en general
 
 b.
 
@@ -4234,7 +4281,7 @@ Art 165h
 
 immaterials ch’èn vegnids stgaffids – exequind lur activitad uffiziala – da persunas
 che stattan en ina relaziun da lavur cun il UFAG u cun las staziuns da perscrutaziun
-en il senn da Lescha dals 24 da mars 2000209 davart il persunal da la Confederaziun.
+en il senn da Lescha dals 24 da mars 2000211 davart il persunal da la Confederaziun.
 2 En cas da programs da computer ch’èn vegnids stgaffids da persunas tenor l’ali-
 
 nea 1 exequind lur activitad uffiziala sa chattan ils dretgs d’utilisaziun exclusivs tar
@@ -4257,23 +4304,23 @@ saziuns e da firmas tenor l’artitgel 180.
 2 Cunter disposiziuns ch’ils uffizis federals, ils departaments e las ultimas instanzas
 
 chantunalas han decretà applitgond questa lescha e sias disposiziuns executivas poi
-vegnir fatg recurs tar il Tribunal administrativ federal; exceptà da quai èn disposiziuns chantunalas davart meglieraziuns da structura.210
-209
-210
+vegnir fatg recurs tar il Tribunal administrativ federal; exceptà da quai èn disposiziuns chantunalas davart meglieraziuns da structura.212
+211
+212
+
+58
 
 SR 172.220.1
 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 
-57
+Lescha d’agricultura
 
 910.1
 
-Promoziun da l’agricultura en general
-
 2bis Avant ch’il Tribunal administrativ federal decida davart in recurs che pertutga
 l’import, l’export u il metter en circulaziun da meds per proteger las plantas, consultescha el ils servetschs da giudicament ch’èn stads participads a la procedura da
-l’instanza precedenta.211
+l’instanza precedenta.213
 3 L’uffizi federal cumpetent è autorisà da far valair ils meds legals dal dretg chantu-
 
 nal e federal cunter disposiziuns da las autoritads chantunalas applitgond questa
@@ -4281,7 +4328,7 @@ lescha e ses decrets executivs.
 4 Las autoritads chantunalas communitgeschan lur disposiziuns immediatamain e
 
 gratuitamain a l’uffizi federal cumpetent. Il Cussegl federal po prevair excepziuns.
-Art. 167212
+Art. 167214
 Art. 168
 
 Procedura da protesta
@@ -4331,29 +4378,29 @@ g.
 
 sequestraziun;
 
-h.213 adossament d’in import fin maximalmain 10 000 francs.
-211
+h.215 adossament d’in import fin maximalmain 10 000 francs.
+213
 
 Integrà tras la cifra II 4 da l’agiunta da la LF dals 15 da dec. 2000 davart las substanzas
 chemicas (AS 2004 4763; BBl 2000 687). Versiun tenor la cifra 125 da l’agiunta da la LF
 dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197;
 BBl 2001 4202).
-212 Abolì tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
+214 Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-213 Integrà tras la cifra I da la LF dals 20 da zer. 2003 (AS 2003 4217; BBl 2002 4721 7234).
+215 Integrà tras la cifra I da la LF dals 20 da zer. 2003 (AS 2003 4217; BBl 2002 4721 7234).
 Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
 (AS 2007 6095; BBl 2006 6337).
 
-58
+59
 
 910.1
 
-L d’agricultura
+Promoziun da l’agricultura en general
 
 2 Sche products vegnan mess en circulaziun illegalmain u sche contribuziuns vegnan
 
 pretendidas u retratgas illegalmain, po vegnir incassà in import che correspunda
-maximalmain al retgav brut dals products mess en circulaziun illegalmain u a l’import da las contribuziuns pretendidas u retratgas illegalmain.214
+maximalmain al retgav brut dals products mess en circulaziun illegalmain u a l’import da las contribuziuns pretendidas u retratgas illegalmain.216
 3 Per restabilir il stadi legal pon vegnir prendidas supplementarmain las suandantas
 
 mesiras:
@@ -4372,7 +4419,7 @@ davart eventualas ristgas da products;
 
 d.
 
-neutralisaziun, confiscaziun u destrucziun dals products.215
+neutralisaziun, confiscaziun u destrucziun dals products.217
 
 Art. 170
 
@@ -4390,10 +4437,10 @@ las disposiziuns.
 las disposiziuns da la legislaziun davart la protecziun da las auas, da
 l’ambient e dals animals ch’èn decisivas per la producziun agricula na vegnan betg
 observadas, pon la reducziun e la refusa vegnir fatgas per tut ils geners da pajaments
-directs.216
+directs.218
 3 Il Cussegl federal regla las reducziuns en cas che prescripziuns en il sectur dals
 
-pajaments directs e da la cultivaziun da plantas vegnan violadas.217
+pajaments directs e da la cultivaziun da plantas vegnan violadas.219
 Art. 171
 
 Restituziun da contribuziuns
@@ -4406,24 +4453,25 @@ pli ademplidas, u sche cundiziuns na vegnan betg observadas, vegnan las contribu
 scuntrads, e quai independentamain dal fatg, sche las disposiziuns penalas vegnan
 applitgadas u betg.
 
-214
+216
 
 Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
 (AS 2007 6095; BBl 2006 6337).
-215 Integrà tras la cifra I da la LF dals 22 da zer. 2007 (AS 2007 6095; BBl 2006 6337).
+217 Integrà tras la cifra I da la LF dals 22 da zer. 2007 (AS 2007 6095; BBl 2006 6337).
 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-216 Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
+218 Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-217 Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
+219 Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
 (AS 2007 6095; BBl 2006 6337).
 
-59
+60
+
+Lescha d’agricultura
+
+Art. 171a220
 
 910.1
-Art. 171a218
-
-Promoziun da l’agricultura en general
 
 Fatschentas en cuntrapart d’interpresas che domineschan il martgà
 
@@ -4432,12 +4480,12 @@ Fatschentas en cuntrapart d’interpresas che domineschan il martgà
 cuntrapart d’interpresas che domineschan il martgà, las qualas collian la surpigliada
 da rauba e da servetschs per pretschs inadequats cun la clusiun dal contract, en
 mintga cas in cumportament inadmissibel tenor l’artitgel 7 da la Lescha da cartels
-dals 6 d’october 1995219 e vegnan chastiadas a norma da ses artitgel 49a u 50.
+dals 6 d’october 1995221 e vegnan chastiadas a norma da ses artitgel 49a u 50.
 2 L’inadequatezza d’in pretsch en il senn da l’alinea 1 vegn presumada, sche quest
 
 pretsch divergescha considerablamain dal pretsch per rauba cumparegliabla e per
 servetschs cumparegliabels en il champ d’applicaziun territorial da la Cunvegna dals
-21 da zercladur 1999220 tranter la Confederaziun svizra e la Communitad europeica
+21 da zercladur 1999222 tranter la Confederaziun svizra e la Communitad europeica
 davart il commerzi cun products agriculs.
 3 En las proceduras exequidas da las autoritads da concurrenza tenor l’alinea 1 n’èn
 
@@ -4447,7 +4495,7 @@ ils artitgels 8 e 31 da la Lescha da cartels dals 6 d’october 1995 betg applit
 
 Disposiziuns penalas
 
-Art. 172221
+Art. 172223
 
 Delicts e crims
 
@@ -4459,23 +4507,21 @@ chantuns.
 2 Tgi che agescha da professiun, vegn persequità d’uffizi. Il chastì è in chasti da
 
 detenziun fin a 5 onns u in chasti pecuniar. Cun il chasti da detenziun sto vegnir
-pronunzià er in chasti pecuniar.222
+pronunzià er in chasti pecuniar.224
 Art. 173
 
 Surpassaments
 
 1 Premess ch’il malfatg na vegnia betg smanatschà cun in chasti pli grev tenor
 
-in’autra prescripziun, vegn chastià cun multa fin a 40 000 francs tgi che:223
+in’autra prescripziun, vegn chastià cun multa fin a 40 000 francs tgi che:225
 
-218
-219
 220
 221
 222
 223
-
-60
+224
+225
 
 Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
 (AS 2007 6095; BBl 2006 6337).
@@ -4488,15 +4534,17 @@ Integrà la terza frasa tras la cifra I da la LF dals 22 da mars 2013, en vigur 
 Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
 (AS 2007 6095; BBl 2006 6337).
 
-L d’agricultura
+61
 
 910.1
 
-a.224 violescha u usurpescha l’apparientscha cuminaivla che la Confederaziun ha
+Promoziun da l’agricultura en general
+
+a.226 violescha u usurpescha l’apparientscha cuminaivla che la Confederaziun ha
 fixà tenor l’artitgel 12 alinea 3;
-abis.225cuntrafa a las prescripziuns da designaziun decretadas u renconuschidas
+abis.227 cuntrafa a las prescripziuns da designaziun decretadas u renconuschidas
 tenor ils artitgels 14 alinea 1 literas a–c, e ed f sco er 15;
-ater.226 cuntrafa a las prescripziuns davart il diever dals segns uffizials decretadas
+ater.228 cuntrafa a las prescripziuns davart il diever dals segns uffizials decretadas
 tenor l’artitgel 14 alinea 4;
 b.
 
@@ -4509,7 +4557,7 @@ c.
 refusa da dar infurmaziuns u fa indicaziuns faussas u incumplettas tar
 retschertgas tenor ils artitgels 27 u 185;
 
-cbis.227n’observa betg las pretensiuns tenor l’artitgel 27a alinea 1, violescha
+cbis.229 n’observa betg las pretensiuns tenor l’artitgel 27a alinea 1, violescha
 l’obligaziun decretada tenor l’artitgel 27a alinea 2 da dumandar ina permissiun u cuntrafa a las mesiras ordinadas;
 d.
 
@@ -4522,24 +4570,26 @@ producescha u metta en circulaziun latg u products da latg senza observar las
 prescripziuns u las disposiziuns decretadas da la Confederaziun sin basa da
 questa lescha;
 
-f.228 planta senza permissiun vits, n’observa betg las disposiziuns da classificaziun u n’ademplescha betg sias obligaziuns davart il commerzi cun vin;
+f.230 planta senza permissiun vits, n’observa betg las disposiziuns da classificaziun u n’ademplescha betg sias obligaziuns davart il commerzi cun vin;
 g.
 
 cuntrafa a las prescripziuns davart l’inseminaziun artifiziala tenor l’artitgel
 145;
 
-gbis.229 n’observa betg las cundiziuns decretadas tenor l’artitgel 146 davart l’import d’animals da razza, da sperma, da cellas d’ov e d’embrios;
-gter.230 cuntrafa a las prescripziuns decretadas tenor l’artitgel 146a davart l’allevament, l’import u il metter en circulaziun d’animals da niz modifitgads
+gbis.231 n’observa betg las cundiziuns decretadas tenor l’artitgel 146 davart l’import d’animals da razza, da sperma, da cellas d’ov e d’embrios;
+gter.232 cuntrafa a las prescripziuns decretadas tenor l’artitgel 146a davart l’allevament, l’import u il metter en circulaziun d’animals da niz modifitgads
 geneticamain;
-gquater.231 cuntrafa a las mesiras preventivas decretadas tenor l’artitgel 148a;
-224
-225
+gquater.233 cuntrafa a las mesiras preventivas decretadas tenor l’artitgel 148a;
 226
 227
 228
 229
 230
 231
+232
+233
+
+62
 
 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
@@ -4558,28 +4608,26 @@ Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da s
 Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
 (AS 2007 6095; BBl 2006 6337).
 
-61
-
-910.1
-
-Promoziun da l’agricultura en general
+Lescha d’agricultura
 
 h.
+
+910.1
 
 cuntrafa a las prescripziuns decretadas tenor ils artitgels 151, 152 u 153 per
 proteger las plantas da niz;
 
-i.232 n’observa betg las instrucziuns d’utilisaziun tenor l’artitgel 159 alinea 2 u las
+i.234 n’observa betg las instrucziuns d’utilisaziun tenor l’artitgel 159 alinea 2 u las
 prescripziuns davart l’utilisaziun decretadas tenor l’artitgel 159a;
-k.233 producescha, importa, depositescha, transporta, metta en circulaziun, offrescha u propaghescha senza admissiun meds da producziun ch’èn suttamess a
+k.235 producescha, importa, depositescha, transporta, metta en circulaziun, offrescha u propaghescha senza admissiun meds da producziun ch’èn suttamess a
 l’obligaziun da dumandar in’admissiun (art. 160), utilisescha antibiotica e
 substanzas sumegliantas per augmentar la prestaziun d’animals u n’annunzia
 betg lur utilisaziun per intents terapeutics (art. 160 al. 8);
-kbis.234 producescha, importa, depositescha, transporta, metta en circulaziun,
+kbis.236 producescha, importa, depositescha, transporta, metta en circulaziun,
 offrescha u propaghescha meds da producziun senza esser admess u registrà
 tar il servetsch cumpetent;
-kter.235 cuntrafa a las prescripziuns decretadas tenor l’artitgel 161 davart la designaziun e l’emballadi da meds da producziun;
-kquater.236 importa, depositescha, transporta, metta en circulaziun, offrescha u
+kter.237 cuntrafa a las prescripziuns decretadas tenor l’artitgel 161 davart la designaziun e l’emballadi da meds da producziun;
+kquater.238 importa, depositescha, transporta, metta en circulaziun, offrescha u
 propaghescha meds da producziun scumandads (art. 159a);
 l.
 
@@ -4599,7 +4647,7 @@ n’ademplescha betg l’obligaziun da dar infurmaziuns tenor l’artitgel 183.
 3 Premess ch’il malfatg na vegnia betg smanatschà cun in chasti pli grev tenor
 in’autra prescripziun, vegn chastià cun multa fin a 5000 francs tgi che:
 
-a.237 …
+a.239 …
 b.
 
 cuntrafa ad ina disposiziun executiva, da la quala il surpassament è vegnì
@@ -4608,14 +4656,12 @@ declerà sco chastiabel.
 4 L’emprova e la cumplicitad èn chastiablas.
 5 En cas spezialmain levs poi vegnir desistì d’ina persecuziun penala e d’in chasti.
 
-232
-233
 234
 235
 236
 237
-
-62
+238
+239
 
 Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
 (AS 2007 6095; BBl 2006 6337).
@@ -4627,18 +4673,19 @@ Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da s
 (AS 2007 6095; BBl 2006 6337).
 Integrà tras la cifra 3 da l’agiunta da la LF dals 12 da zer. 2009, en vigur dapi il
 1. da fan. 2010 (AS 2010 2617; BBl 2008 7275).
-Abolì tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
+Abolì tras la cifra I da la LF dals 22 da zer. 2007, cun effect dapi il 1. da schan. 2008
 (AS 2007 6095; BBl 2006 6337).
 
+63
+
 910.1
-
-L d’agricultura
-
 Art. 174
+
+Promoziun da l’agricultura en general
 
 Cuminanzas da persunas e persunas giuridicas
 
-Sch’il malfatg vegn commess d’ina persuna giuridica u d’ina cuminanza da persunas, valan ils artitgels 6 e 7 da la Lescha federala dals 22 da mars 1974238 davart il
+Sch’il malfatg vegn commess d’ina persuna giuridica u d’ina cuminanza da persunas, valan ils artitgels 6 e 7 da la Lescha federala dals 22 da mars 1974240 davart il
 dretg penal administrativ.
 Art. 175
 
@@ -4649,16 +4696,16 @@ Persecuziun penala
 
 transport tras la Svizra, vegn persequità e chastià tenor la legislaziun da duana. En
 cas da cuntravenziun spezialmain levs en il sectur da l’administraziun da contingents
-d’import per products agriculs poi vegnir renunzià ad ina procedura penala.239
+d’import per products agriculs poi vegnir renunzià ad ina procedura penala.241
 3 Sch’ina acziun ademplescha il medem mument il causal d’ina cuntravenziun tenor
 
 l’alinea 2 e d’ina autra cuntravenziun ch’è da persequitar da l’Administraziun federala da duana, vegn pronunzià il chasti per la cuntravenziun pli greva; il chasti po
-vegnir augmentà commensuradamain.240
+vegnir augmentà commensuradamain.242
 Art. 176
 
 Exclusiun dals artitgels 37–39 da la Lescha da subvenziuns
 
-Ils artitgels 37–39 da la Lescha da subvenziuns dals 5 d’october 1990241 davart
+Ils artitgels 37–39 da la Lescha da subvenziuns dals 5 d’october 1990243 davart
 malfatgs, davart l’obtenziun d’in avantatg cun rampigns e davart la persecuziun
 penala n’èn betg applitgabels.
 
@@ -4678,30 +4725,30 @@ che la lescha na regla betg autramain questa cumpetenza.
 2 El po surdar al DEFR u a ses servetschs sco er ad uffizis federals subordinads l’in-
 
 cumbensa da decretar prescripziuns da natira principalmain tecnica u administrativa.
-Art. 177a242
+Art. 177a244
 
 Cunvegnas internaziunalas
 
 1 En il sectur agrar po il Cussegl federal far en atgna cumpetenza cunvegnas inter-
 
 naziunalas; exceptà da quai èn cunvegnas davart il commerzi agrar.
-238
-239
+240
+241
 
 SR 313.0
 Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
-240 Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
+242 Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-241 SR 616.1
-242 Integrà tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
+243 SR 616.1
+244 Integrà tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
 
-63
+64
+
+Lescha d’agricultura
 
 910.1
-
-Promoziun da l’agricultura en general
 
 2 En enclegientscha cun ils auters uffizis e servetschs federals interessads po il
 
@@ -4742,7 +4789,7 @@ g.
 
 projects en il rom da la perscrutaziun agrara internaziunala.
 
-Art. 177b243
+Art. 177b245
 
 Prestaziuns commerzialas
 
@@ -4773,16 +4820,16 @@ Chantuns
 1 Uschenavant che l’execuziun n’è betg attribuida a la Confederaziun, è ella chaussa
 
 dals chantuns.
-243
-
-64
+245
 
 Integrà tras la cifra 5 da l’agiunta da la LF dals 18 da zer. 2010, en vigur dapi il
 1. da schan. 2011 (AS 2010 5003; BBl 2009 7207).
 
+65
+
 910.1
 
-L d’agricultura
+Promoziun da l’agricultura en general
 
 2 Ils chantuns decreteschan las disposiziuns executivas necessarias e las suttamettan
 
@@ -4797,7 +4844,7 @@ scha provisoricamain il Cussegl federal.
 
 datas da basa definidas, registreschan las surfatschas necessarias e lur utilisaziun sco
 er ils ulteriurs objects necessaris en il sistem d’infurmaziun geografica tenor l’artitgel 165e e calculeschan las contribuziuns per mintga manaschi a maun da questas
-datas.244
+datas.246
 Art. 179
 
 Surveglianza suprema da la Confederaziun
@@ -4831,25 +4878,25 @@ Controlla
 
 1 Uschenavant che l’execuziun da questa lescha, da las disposiziuns executivas u da
 
-las disposiziuns ch’èn vegnidas decretadas sin basa da talas pretenda quai, ordineschan ils organs executivs las mesiras da controlla e las retschertgas necessarias.245
+las disposiziuns ch’èn vegnidas decretadas sin basa da talas pretenda quai, ordineschan ils organs executivs las mesiras da controlla e las retschertgas necessarias.247
 
-244
+246
 
 Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-245 Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
+247 Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
 (AS 2007 6095; BBl 2006 6337).
 
-65
+66
+
+Lescha d’agricultura
 
 910.1
-
-Promoziun da l’agricultura en general
 
 1bis Il Cussegl federal po decretar prescripziuns per garantir in’activitad da controlla
 unitara, cuminaivla ed accordada sco er il barat d’infurmaziuns necessari tranter ils
 organs da controlla responsabels cun exequir questa lescha e las ulteriuras leschas
-che pertutgan l’agricultura.246
+che pertutgan l’agricultura.248
 2 Persunas, firmas ed organisaziuns che chaschunan, engrevgeschan u impedeschan
 
 controllas tras lur cumportament illegal, èn obligadas da cuvrir ils custs che resultan
@@ -4874,29 +4921,24 @@ analisas da controlla;
 
 d.
 
-controllas dals pavels.247
+controllas dals pavels.249
 
 5 El po prevair che l’importader sto pajar tar l’import ina taxa per controllas spezialas che ston vegnir fatgas pervia da ristgas enconuschentas u pervia da ristgas che sa
 mussan da nov en connex cun tscherts meds da producziun agriculs u cun tschertas
-plantas.248
+plantas.250
 6 El po prevair autras taxas, uschenavant che la Svizra è s’obligada en in contract
 
-internaziunal d’incassar talas.249
-Art. 182250
+internaziunal d’incassar talas.251
+Art. 182252
 
 Persecuziun da cuntravenziuns
 
 1 Il Cussegl federal coordinescha l’execuziun da la Lescha da victualias dals 9 d’oc-
 
-tober 1992251, da la Lescha da duana dals 18 da mars 2005252 e da la lescha qua
+tober 1992253, da la Lescha da duana dals 18 da mars 2005254 e da la lescha qua
 avant maun; ultra da quai po el obligar l’Administraziun federala da taglia da dar
-infurmaziuns.253
-2 Il Cussegl federal nominescha in servetsch central per eruir cuntravenziuns en ils
+infurmaziuns.255
 
-secturs:
-
-246
-247
 248
 249
 250
@@ -4904,27 +4946,36 @@ secturs:
 252
 253
 
-66
+254
+255
 
 Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
 (AS 2007 6095; BBl 2006 6337).
 Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
-(AS 2013 3463 3863; BBl 2012 2075)
+(AS 2013 3463 3863; BBl 2012 2075).
 Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
 (AS 2003 4217; BBl 2002 4721 7234).
-SR 817.0
+[AS 1995 1469, 1996 1725 agiunta cifra 3, 1998 3033 agiunta cifra 5, 2001 2790 agiunta
+cifra 5, 2002 775, 2003 4803 agiunta cifra 6, 2005 971, 2006 2197 agiunta cifra 94 2363
+cifra II, 2008 785, 2011 5227 cifra I 2.8, 2013 3095 agiunta 1 cifra 3. AS 2017 249
+agiunta cifra I]. Guardar oz: LF dals 20 da zercladur 2014 (SR 817.0).
 SR 631.0
 Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
 (AS 2007 6095; BBl 2006 6337).
 
+67
+
 910.1
 
-L d’agricultura
+Promoziun da l’agricultura en general
 
+2 Il Cussegl federal nominescha in servetsch central per eruir cuntravenziuns en ils
+
+secturs:
 a.
 
 designaziun protegida da products agriculs;
@@ -4937,7 +4988,7 @@ c.
 
 decleraziun da la derivanza e da la metoda da producziun.
 
-Art. 183254
+Art. 183256
 
 Obligaziun d’infurmar
 
@@ -4947,7 +4998,7 @@ er preschentar ils mussaments e surdar tals temporarmain per la controlla; ultra
 quai sto mintga persuna permetter l’access al manaschi ed als locals da fatschenta e
 da deposit e conceder invista dals cudeschs e da las correspundenzas sco er tolerar
 ch’i vegnian prendidas emprovas.
-Art. 184255
+Art. 184257
 
 Agid uffizial d’autras autoritads
 
@@ -4955,7 +5006,7 @@ Il UFAG e las autoritads da la Confederaziun, dals chantuns e da las vischnancas
 sustegnan vicendaivlamain e barattan las infurmaziuns ch’èn necessarias per ademplir lur incumbensas.
 Art. 185
 
-Datas d’execuziun, monitoring ed evaluaziun256
+Datas d’execuziun, monitoring ed evaluaziun258
 
 1 Per sa procurar las basas ch’èn indispensablas per exequir questa lescha e per
 
@@ -4980,32 +5031,26 @@ da viver natiralas e sin la tgira da la cuntrada cultivada.
 
 1bis Ella fa in monitoring concernent la situaziun economica, ecologica e sociala da
 l’agricultura sco er da las prestaziuns d’utilitad publica che vegnan furnidas da
-l’agricultura.257
-1ter Ella evaluescha l’efficacitad da las mesiras da questa lescha.258
+l’agricultura.259
 
-254
-255
 256
-257
-258
 
 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
+257 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
+258 Versiun tenor la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
-(AS 2013 3463 3863; BBl 2012 2075).
-Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
+259 Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 
-67
+68
+
+Lescha d’agricultura
 
 910.1
 
-Promoziun da l’agricultura en general
-
+1ter Ella evaluescha l’efficacitad da las mesiras da questa lescha.260
 2 Per armonisar la retschertga e la registraziun da las datas ed en il senn d’ina
 
 statistica agricula unitara po il Cussegl federal prender disposiziuns.
@@ -5017,7 +5062,7 @@ da far las retschertgas e da manar ils registers. El po indemnisar questas prest
 federal responsabel po elavurar las datas retschertgadas per intents
 
 statistics.
-5 e 6 …259
+5 e 6 …261
 
 Art. 186
 
@@ -5031,119 +5076,43 @@ Disposiziuns transitoricas
 
 Art. 187
 
-Disposiziuns transitoricas tar la Lescha d’agricultura260
+Disposiziuns transitoricas da la Lescha d’agricultura262
 
 1 Las disposiziuns abolidas restan applitgablas per tut ils fatgs ch’èn capitads durant
+
 il temp ch’ellas eran en vigur, cun excepziun da las prescripziuns da procedura.
-2–9 …261
+2–9 …263
 10 La premissa d’ina cumprova da prestaziun ecologica tenor l’artitgel 70 alinea 2
 
 entra en vigur il pli tard 5 onns suenter l’entrada en vigur da questa lescha.
-11–13 …262
+11–13 …264
 14 Il Cussegl federal decretescha prescripziuns davart la revocaziun da l’emprest
 concedì a l’organisaziun cuminaivla tenor l’artitgel 1 alinea 2 da l’Urden dal martgà
-da chaschiel dals 27 da zercladur 1969263. Ils departaments ed ils uffizis designads
+da chaschiel dals 27 da zercladur 1969265. Ils departaments ed ils uffizis designads
 dal Cussegl federal han il dretg da dar instrucziuns a l’organisaziun cuminaivla
 davart l’utilisaziun da las activas e davart l’adempliment da las obligaziuns; prestaziuns da la Confederaziun vegnan concedidas mo, sche questas instrucziuns vegnan
 observadas. L’elecziun dals liquidaturs che vegnan designads da l’organisaziun cuminaivla sto vegnir approvada dal departament designà dal Cussegl federal. Ils custs
-che resultan tras la liquidaziun da l’organisaziun cuminaivla porta la Confederaziun.
-Il Cussegl federal guarda ch’ils purtaders da l’organisaziun cuminaivla na retirian
-
-259
-
 260
 261
+
 262
 263
-
-68
-
-Integrà tras la cifra I da la LF dals 22 da zer. 2007 (AS 2007 6095; BBl 2006 6337).
-Abolì tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
-(AS 2013 3463 3863; BBl 2012 2075).
-Integrà tras la cifra III da la LF dals 24 da mars 2000 davart l’aboliziun da la LF davart il
-graun, en vigur dapi il 1. da fan. 2001 (AS 2001 1539; BBl 1999 9261).
-Abolì tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
-(AS 2013 3463 3863; BBl 2012 2075).
-Abolì tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
-(AS 2013 3463 3863; BBl 2012 2075).
-[AS 1969 1046, 1991 857 agiunta cifra 32, 1993 901 agiunta cifra 28, 1998 3033 agiunta
-lit. n].
-
-910.1
-
-L d’agricultura
-
-nagin profit da la liquidaziun; el decida er, quant enavant ch’il chapital d’aczias
-vegn restituì.
-15 L’artitgel 55 entra pir en vigur cur che la Lescha dals 20 da mars 1959264 davart il
-graun è abolida.
-
-Art. 187a265
-Art. 187b266
-
-Disposiziuns transitoricas tar la midada dals 20 da zercladur 2003
-
-1–4 …267
-5 L’artitgel 138 entra pir en vigur cur che la nova Lescha dals 13 da december
-
-2002268 davart la furmaziun professiunala è entrada en vigur.
-6 e 7 …269
-8 …270
-
-Art. 187c271
-
-Disposiziun transitorica tar la midada dals 22 da zercladur 2007
-
-1 Vins da l’annada 2007 e d’annadas pli veglias pon vegnir elavurads e designads
-
-tenor il dretg vertent. Els dastgan vegnir vendids als consuments fin che las reservas
-èn exaustas.
-2 …272
-
-Art. 187d273
-
-Disposiziuns transitoricas tar la midada dals 22 da mars 2013
-
-1 Fin ils 30 da zercladur 2016 preschenta il Cussegl federal in rapport cun ina meto-
-
-dica per evaluar il niz da plantas modifitgadas geneticamain. En quest connex duai
-vegnir giuditgà, sche las plantas modifitgadas geneticamain han – cumpareglià cun
-ils products agriculs e cun ils meds da producziun tradiziunals – avantatgs per la
 264
 265
 
-266
-267
-268
-269
-270
-
-271
-272
-273
-
-Questa lescha è vegnida messa ord vigur il 1. da fan. 2001.
-Integrà tras la cifra III da la LF dals 24 da mars 2000 davart l’aboliziun da la
-LF davart il graun (AS 2001 1539; BBl 1999 9261). Abolì tras la cifra I da la LF
-dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 3463 3863;
-BBl 2012 2075).
-Integrà tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
-(AS 2003 4217; BBl 2002 4721 7234).
-Abolì tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
-(AS 2013 3463 3863; BBl 2012 2075).
-SR 412.10
-Abolì tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
-(AS 2013 3463 3863; BBl 2012 2075).
-Integrà tras la cifra I 15 da la LF dals 19 da dec. 2003 davart il program da distgargia
-2003 (AS 2004 1633; BBl 2003 5615). Abolì tras la cifra I da la LF dals 22 da zer. 2007,
-en vigur dapi il 1. da schan. 2008 (AS 2007 6095 6107; BBl 2006 6337).
-Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
-(AS 2007 6095; BBl 2006 6337).
-Abolì tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
-(AS 2013 3463 3863; BBl 2012 2075).
 Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
+Integrà tras la cifra I da la LF dals 22 da zer. 2007 (AS 2007 6095; BBl 2006 6337).
+Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da schan. 2014
+(AS 2013 3463 3863; BBl 2012 2075).
+Integrà tras la cifra III da la LF dals 24 da mars 2000 davart l’aboliziun da la LF davart il
+graun, en vigur dapi il 1. da fan. 2001 (AS 2001 1539; BBl 1999 9261).
+Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da schan. 2014
+(AS 2013 3463 3863; BBl 2012 2075).
+Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da schan. 2014
+(AS 2013 3463 3863; BBl 2012 2075).
+[AS 1969 1046, 1991 857 agiunta cifra 32, 1993 901 agiunta cifra 28, 1998 3033 agiunta
+lit. n].
 
 69
 
@@ -5151,9 +5120,88 @@ Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da s
 
 Promoziun da l’agricultura en general
 
+che resultan tras la liquidaziun da l’organisaziun cuminaivla porta la Confederaziun.
+Il Cussegl federal guarda ch’ils purtaders da l’organisaziun cuminaivla na retirian
+nagin profit da la liquidaziun; el decida er, quant enavant ch’il chapital d’aczias
+vegn restituì.
+15 L’artitgel 55 entra pir en vigur cur che la Lescha dals 20 da mars 1959266 davart il
+
+graun è abolida.
+Art. 187a267
+Art. 187b268
+
+Disposiziuns transitoricas da la midada dals 20 da zercladur 2003
+
+1–4 …269
+5 L’artitgel 138 entra pir en vigur cur che la nova Lescha dals 13 da december
+
+2002270 davart la furmaziun professiunala è entrada en vigur.
+6 e 7 …271
+8 …272
+
+Art. 187c273
+
+Disposiziun transitorica da la midada dals 22 da zercladur 2007
+
+1 Vins da l’annada 2007 e d’annadas pli veglias pon vegnir elavurads e designads
+
+tenor il dretg vertent. Els dastgan vegnir vendids als consuments fin che las reservas
+èn exaustas.
+2 …274
+
+Art. 187d275
+
+Disposiziuns transitoricas da la midada dals 22 da mars 2013
+
+1 Fin ils 30 da zercladur 2016 preschenta il Cussegl federal in rapport cun ina meto-
+
+dica per evaluar il niz da plantas modifitgadas geneticamain. En quest connex duai
+266
+267
+
+268
+269
+270
+271
+272
+
+273
+274
+275
+
+70
+
+Questa lescha è vegnida messa ord vigur il 1. da fan. 2001.
+Integrà tras la cifra III da la LF dals 24 da mars 2000 davart l’aboliziun da la
+LF davart il graun (AS 2001 1539; BBl 1999 9261). Abolì tras la cifra I da la LF
+dals 22 da mars 2013, cun effect dapi il 1. da schan. 2014 (AS 2013 3463 3863;
+BBl 2012 2075).
+Integrà tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004
+(AS 2003 4217; BBl 2002 4721 7234).
+Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da schan. 2014
+(AS 2013 3463 3863; BBl 2012 2075).
+SR 412.10
+Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da schan. 2014
+(AS 2013 3463 3863; BBl 2012 2075).
+Integrà tras la cifra I 15 da la LF dals 19 da dec. 2003 davart il program da distgargia
+2003 (AS 2004 1633; BBl 2003 5615). Abolì tras la cifra I da la LF dals 22 da zer. 2007,
+cun effect dapi il 1. da schan. 2008 (AS 2007 6095 6107; BBl 2006 6337).
+Integrà tras la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
+(AS 2007 6095; BBl 2006 6337).
+Abolì tras la cifra I da la LF dals 22 da mars 2013, cun effect dapi il 1. da schan. 2014
+(AS 2013 3463 3863; BBl 2012 2075).
+Integrà tras la cifra I da la LF dals 22 da mars 2013, en vigur dapi il 1. da schan. 2014
+(AS 2013 3463 3863; BBl 2012 2075).
+
+Lescha d’agricultura
+
+910.1
+
+vegnir giuditgà, sche las plantas modifitgadas geneticamain han – cumpareglià cun
+ils products agriculs e cun ils meds da producziun tradiziunals – avantatgs per la
 producziun, per ils consuments sco er per l’ambient. Sin basa da la metodica elavurada fa il Cussegl federal per la Svizra ina bilantscha dals custs e dal niz da las
 plantas modifitgadas geneticamain ch’existan il mument che la midada dals 22 da
-mars 2013274 da questa lescha entra en vigur.
+mars 2013276 da questa lescha entra en vigur.
 2 En collavuraziun cun ils chantuns e las branschas fixescha il Cussegl federal fin la
 
 fin da l’onn 2014 las finamiras e las strategias per diagnostitgar e per survegliar la
@@ -5185,87 +5233,90 @@ Referendum ed entrada en vigur
 Art. 188
 1 Questa lescha è suttamessa al referendum facultativ.
 2 Il Cussegl federal fixescha l’entrada en vigur.
-3 Ils artitgels 40–42 valan fin ils 31 da december 2008.275
+3 Ils artitgels 40–42 valan fin ils 31 da december 2008.277
 
-Data da l’entrada en vigur:276 1. da schaner 1999
+Data da l’entrada en vigur:278 1. da schaner 1999
 Art. 28–45 ed agiunta lit. l–n: 1. da matg 1999
 Art. 160 al. 7 ed agiunta cifra 7: 1. d’avust 1999
 
-274
-275
+276
+277
 
 AS 2013 3463
 Versiun tenor la cifra I da la LF dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008
 (AS 2007 6095; BBl 2006 6337).
-276 COCF dals 7 da dec. 1998
+278 COCF dals 7 da dec. 1998
 
-70
-
-L d’agricultura
+71
 
 910.1
+
+Promoziun da l’agricultura en general
+
 Agiunta
 
 Aboliziun e midada dal dretg vertent
 Aboliziun dal dretg vertent
 Ils suandants decrets vegnan abolids:
 
-277
-278
 279
-
 280
 281
+
 282
 283
 284
 285
 286
+287
+288
+
+72
 
 a.
 
-il Conclus federal dals 20 da zercladur 1939277 davart la garanzia d’ina contribuziun federala als chantuns Sviz e Glaruna per construir la Pragelstrasse
+il Conclus federal dals 20 da zercladur 1939279 davart la garanzia d’ina contribuziun federala als chantuns Sviz e Glaruna per construir la Pragelstrasse
 tranter Hinterthal e Vorauen;
 
 b.
 
-il Conclus federal dals 25 da settember 1941278 davart la garanzia d’ina contribuziun federala al chantuns Son Gagl per meglierar la planira dal Rain;
+il Conclus federal dals 25 da settember 1941280 davart la garanzia d’ina contribuziun federala al chantuns Son Gagl per meglierar la planira dal Rain;
 
 c.
 
-la Lescha d’agricultura dals 3 d’october 1951279; resalvà resta l’artitgel 187
+la Lescha d’agricultura dals 3 d’october 1951281; resalvà resta l’artitgel 187
 alinea 7 da la lescha qua avant maun;
 
 d.
 
-la Lescha federala dals 14 da december 1979280 davart contribuziuns da
+la Lescha federala dals 14 da december 1979282 davart contribuziuns da
 cultivaziun a l’agricultura cun cundiziuns da producziun pli difficilas;
 
 e.
 
-il Conclus federal dals 28 da mars 1952281 davart las contribuziuns federalas
+il Conclus federal dals 28 da mars 1952283 davart las contribuziuns federalas
 a las meglieraziuns daventadas necessarias pervia d’eveniments da la natira;
 
 f.
 
-la Lescha federala dals 23 da mars 1962282 davart credits agriculs d’investiziun ed agids a manaschis agriculs;
+la Lescha federala dals 23 da mars 1962284 davart credits agriculs d’investiziun ed agids a manaschis agriculs;
 
 g.
 
-il Conclus dals 23 da zercladur 1989283 davart il zutger;
+il Conclus dals 23 da zercladur 1989285 davart il zutger;
 
 h.
 
-il Conclus federal dals 19 da zercladur 1992284 davart la viticultura;
+il Conclus federal dals 19 da zercladur 1992286 davart la viticultura;
 
 i.
 
-la Lescha dals 15 da zercladur 1962285 davart la vendita da muvel; resalvà
+la Lescha dals 15 da zercladur 1962287 davart la vendita da muvel; resalvà
 resta l’artitgel 187 alinea 9 da la lescha qua avant maun;
 
 k.
 
-la Lescha federala dals 28 da zercladur 1974286 davart las contribuziuns a
+la Lescha federala dals 28 da zercladur 1974288 davart las contribuziuns a
 possessurs da muaglia en la regiun da muntogna ed en la zona da collinas
 prealpina;
 
@@ -5288,37 +5339,33 @@ agiunta cifra 52, 1993 325 cifra 13]
 [AS 1974 2063, 1980 679 art. 12, 1983 488, 1991 857 agiunta cifra 30, 1992 2104 cifra II
 2, 1997 1190 cifra II 3]
 
-71
+Lescha d’agricultura
 
 910.1
 
-Promoziun da l’agricultura en general
-
-il Conclus da latg dals 29 da settember 1953287;
+il Conclus da latg dals 29 da settember 1953289;
 
 l.
 
-m. il Conclus dals 16 da december 1988288 davart l’economia da latg;
+m. il Conclus dals 16 da december 1988290 davart l’economia da latg;
 n.
 
-l’Urden dal martgà da chaschiel dals 27 da zercladur 1969289;
+l’Urden dal martgà da chaschiel dals 27 da zercladur 1969291;
 
 o.
 
-la Lescha federala dals 21 da december 1960290 davart ils pretschs da rauba
+la Lescha federala dals 21 da december 1960292 davart ils pretschs da rauba
 protegids e la cassa da cumpensaziun dals pretschs dals ovs e dals products
 dad ovs.
 
 Midada dal dretg vertent
-…291
+…293
 
-287
-288
 289
 290
 291
-
-72
+292
+293
 
 [AS 1953 1109, 1957 571 cifra II al. 2, 1969 1052, 1971 1597, 1974 1857 agiunta cifra
 29, 1979 1414, 1989 504 art. 33 lit. c, 1992 288 agiunta cifra 54, 1994 1648, 1995 2075]
@@ -5327,3 +5374,11 @@ Midada dal dretg vertent
 [AS 1969 1046; 1991 857 agiunta cifra 32, 1993 901 agiunta cifra 28]
 [AS 1961 263, 1987 2324, 1993 901 agiunta cifra 30, 1995 2097]
 Las midadas pon vegnir consultadas en la AS 1998 3033.
+
+73
+
+910.1
+
+74
+
+Promoziun da l’agricultura en general

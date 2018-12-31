@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033"
 title: "Loi fédérale du 29 avril 1998 sur l'agriculture (Loi sur l'agriculture, LAgr)"
 short: "LAgr"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20180101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’agriculture
 910.1
 
 (Loi sur l’agriculture, LAgr)
-du 29 avril 1998 (Etat le 1er janvier 2018)
+du 29 avril 1998 (Etat le 1er janvier 2019)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 45, 46, al. 1, 102 à 104, 120, 123 et 147 de la Constitution1,2
@@ -1105,13 +1105,13 @@ Supplément versé pour le lait transformé en fromage
 1 La Confédération peut octroyer aux producteurs un supplément pour le lait com-
 
 mercialisé et transformé en fromage.
-2 Le Conseil fédéral fixe le montant du supplément et les conditions d’octroi. Il peut
+2 Le supplément s’élève à 15 centimes moins le montant du supplément pour le lait
 
-refuser d’octroyer un supplément pour les fromages à faible teneur en matière
-grasse.67
-3 Le supplément est fixé à 15 centimes. Le Conseil fédéral peut adapter le montant
+commercialisé visé à l’art. 40. Le Conseil fédéral fixe les conditions d’octroi du supplément. Il peut refuser d’octroyer un supplément pour les fromages à faible teneur en
+matière grasse.67
+3 Le Conseil fédéral peut adapter le montant du supplément compte tenu de l’évolution
 
-du supplément compte tenu de l’évolution des quantités.68
+des quantités.68
 
 66
 67
@@ -1121,11 +1121,11 @@ du supplément compte tenu de l’évolution des quantités.68
 
 Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+Nouvelle teneur selon l’annexe 2 à l’AF du 15 déc. 2017 (Concurrence et subventions à
+l’exportation), en vigueur depuis le 1er janv. 2019 (RO 2018 3939; FF 2017 4073).
 Introduit par le ch. I de la LF du 22 juin 2007 (RO 2007 6095; FF 2006 6027). Nouvelle
-teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3463 3863; FF 2012 1857).
+teneur selon l’annexe 2 à l’AF du 15 déc. 2017 (Concurrence et subventions à
+l’exportation), en vigueur depuis le 1er janv. 2019 (RO 2018 3939; FF 2017 4073).
 
 L sur l’agriculture
 
@@ -1146,7 +1146,18 @@ teneur en matière grasse.69
 3 Le supplément est fixé à 3 centimes. Le Conseil fédéral peut adapter le montant du
 
 supplément compte tenu de l’évolution des quantités.70
-Art. 40 à 4271
+Art. 4071
+
+Supplément pour le lait commercialisé
+
+1 La Confédération peut octroyer aux producteurs un supplément pour le lait commer-
+
+cialisé.
+2 Le Conseil fédéral fixe le montant du supplément et les conditions d’octroi.
+3 Concernant l’utilisation du supplément visé à l’al. 1, les interprofessions peuvent
+prendre des mesures d’entraide collectives.
+
+Art. 41 et 4272
 
 Section 5
 
@@ -1170,22 +1181,13 @@ la manière dont il a utilisé le lait.
 2 Les producteurs qui pratiquent la vente directe de lait et de produits laitiers annon-
 
 cent la quantité produite et le volume écoulé de cette manière.
-3 …72
-
-Art. 4473
-Art. 45
-
-Rétribution des organisations laitières
-
-La Confédération rétribue les organisations laitières chargées de tâches de droit
-public pour les prestations qu’elle exige de leur part.
+3 …73
 
 69
 70
 
 71
 72
-
 73
 
 Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
@@ -1193,19 +1195,27 @@ Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
 Introduit par le ch. I de la LF du 22 juin 2007 (RO 2007 6095; FF 2006 6027). Nouvelle
 teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3463 3863; FF 2012 1857).
+Nouvelle teneur selon l’annexe 2 à l’AF du 15 déc. 2017 (Concurrence et subventions à
+l’exportation), en vigueur depuis le 1er janv. 2019 (RO 2018 3939; FF 2017 4073).
 Abrogés par le ch. I de la LF du 22 mars 2013, avec effet au 1er janv. 2014
 (RO 2013 3463 3863; FF 2012 1857).
 Introduit par le ch. I de la LF du 20 juin 2003 (RO 2003 4217; FF 2002 4395 6735).
 Abrogé par le ch. I de la LF du 22 mars 2013, avec effet au 1er janv. 2014
 (RO 2013 3463 3863; FF 2012 1857).
-Abrogé par le ch. I de la LF du 22 juin 2007, avec effet au 1er janv. 2008
-(RO 2007 6095; FF 2006 6027).
 
 17
 
 910.1
 
 Promotion de l’agriculture en général
+
+Art. 4474
+Art. 45
+
+Rétribution des organisations laitières
+
+La Confédération rétribue les organisations laitières chargées de tâches de droit
+public pour les prestations qu’elle exige de leur part.
 
 Chapitre 3
 Section 1
@@ -1232,7 +1242,7 @@ a.
 
 les exploitations d’essais et les stations de recherches agronomiques appartenant à la Confédération, l’école d’aviculture de Zollikofen, ainsi que le Centre d’épreuves d’engraissement et d’abattage du porc, à Sempach;
 
-b.74 les exploitations qui nourrissent des porcs avec des sous-produits issus de la
+b.75 les exploitations qui nourrissent des porcs avec des sous-produits issus de la
 transformation du lait ou de la fabrication de denrées alimentaires, remplissant ainsi une tâche d’utilité publique d’importance régionale dans le
 domaine de la gestion des déchets.
 Art. 47
@@ -1253,43 +1263,40 @@ d’animaux qu’elle possède.
 
 matière d’effectifs maximaux ne sont pas reconnus.
 
+74
+75
+
+18
+
+Abrogé par le ch. I de la LF du 22 juin 2007, avec effet au 1er janv. 2008
+(RO 2007 6095; FF 2006 6027).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+
+L sur l’agriculture
+
 Section 2
 
-Bétail de boucherie, viande, laine de mouton et œufs75
+Bétail de boucherie, viande, laine de mouton et œufs76
 
-Art. 4876
+Art. 4877
 
 Répartition des contingents tarifaires
+
+910.1
 
 1 Les contingents tarifaires pour le bétail de boucherie et la viande sont mis aux
 
 enchères.
-74
-75
-76
-
-18
-
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4217; FF 2002 4395 6735).
-Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
-1er janv. 2004 et depuis le 1er oct. 2004 pour les al. 1 et 2 (RO 2003 4217;
-FF 2002 4395 6735).
-
-L sur l’agriculture
-
-910.1
-
 2 Les parts de contingent tarifaire pour la viande d’animaux de l’espèce bovine, sans
+
 les morceaux parés de la cuisse, ainsi que pour la viande d’animaux de l’espèce
 ovine, sont attribuées à raison de 10 % d’après le nombre d’animaux acquis aux
 enchères sur des marchés publics surveillés de bétail de boucherie. Cette disposition
 ne s’applique pas à la viande kasher et halal.
 2bis Les parts de contingent tarifaire pour la viande d’animaux des espèces bovine,
 ovine, caprine et chevaline sont attribuées à raison de 40 % d’après le nombre
-d’animaux abattus. Cette disposition ne s’applique pas à la viande kasher ou halal.77
+d’animaux abattus. Cette disposition ne s’applique pas à la viande kasher ou halal.78
 3 Pour certains produits des numéros du tarif douanier 0206, 0210 et 1602, le Con-
 
 seil fédéral peut renoncer à réglementer la répartition.
@@ -1311,10 +1318,10 @@ b.
 dans des cas déterminés, charger un service indépendant de procéder à la
 classification;
 
-c.78 régler le calcul du poids à l’abattage.
+c.79 régler le calcul du poids à l’abattage.
 3 Il peut en outre charger l’office de fixer les critères de classification.
 
-Art. 5079
+Art. 5080
 
 Contributions destinées à financer des mesures d’allégement du
 marché de la viande
@@ -1323,29 +1330,19 @@ marché de la viande
 
 ponctuelles d’allégement du marché de la viande en cas d’excédents saisonniers ou
 d’autres excédents temporaires.
-2 La Confédération peut allouer aux cantons à partir de 2007 des contributions pour
 
-l’organisation, la mise sur pied, la surveillance et l’infrastructure des marchés
-publics situés dans la région de montagne.
-Art. 51
-
-Transfert de tâches publiques
-
-1 Le Conseil fédéral peut confier à des organisations privées les tâches suivantes:
-
+76
 77
+
 78
 79
+80
 
-a.
-
-l’allégement ponctuel du marché en cas d’excédents saisonniers ou d’autres
-excédents temporaires sur le marché de la viande;
-
-b.
-
-la surveillance des marchés publics et des abattoirs;
-
+Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4217; FF 2002 4395 6735).
+Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
+1er janv. 2004 et depuis le 1er oct. 2004 pour les al. 1 et 2 (RO 2003 4217;
+FF 2002 4395 6735).
 Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2015
 (RO 2013 3463 3863; FF 2012 1857).
 Introduite par le ch. II 6 de l’annexe à la L du 20 juin 2014 sur les denrées alimentaires,
@@ -1356,57 +1353,60 @@ Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
 19
 
 910.1
-c.
 
 Promotion de l’agriculture en général
 
-la classification des animaux sur pied ou abattus, selon leur qualité.80
+2 La Confédération peut allouer aux cantons à partir de 2007 des contributions pour
 
-2 Les organisations privées sont rétribuées pour ces tâches.81
+l’organisation, la mise sur pied, la surveillance et l’infrastructure des marchés
+publics situés dans la région de montagne.
+Art. 51
+
+Transfert de tâches publiques
+
+1 Le Conseil fédéral peut confier à des organisations privées les tâches suivantes:
+
+a.
+
+l’allégement ponctuel du marché en cas d’excédents saisonniers ou d’autres
+excédents temporaires sur le marché de la viande;
+
+b.
+
+la surveillance des marchés publics et des abattoirs;
+
+c.
+
+la classification des animaux sur pied ou abattus, selon leur qualité.81
+
+2 Les organisations privées sont rétribuées pour ces tâches.82
 3 Le Conseil fédéral désigne un service chargé de vérifier si les organisations privées
 
 exécutent leur travail de manière rationnelle.
-Art. 51bis 82
+Art. 51bis 83
 
 Mise en valeur de la laine de mouton
 
 La Confédération peut prendre des mesures pour la mise en valeur de la laine de
 mouton. Elle peut octroyer des contributions à la mise en valeur dans le pays.
-Art. 5283
+Art. 5284
 
 Contributions destinées à soutenir la production d’œufs suisses
 
 La Confédération peut allouer des contributions destinées à financer des mesures de
 mise en valeur de la production d’œufs suisses.
-Art. 5384
+Art. 5385
 
 Chapitre 4
 
 Production végétale
 
-Art. 5485
+Art. 5486
 
 Contributions à des cultures particulières
 
 1 La Confédération peut allouer des contributions à des cultures particulières afin:
 
-a.
-
-d’assurer la capacité de production et le fonctionnement de certaines chaînes
-de transformation en vue d’un approvisionnement approprié de la population;
-
-b.
-
-d’assurer un approvisionnement approprié en fourrages pour animaux de
-rente.
-
-2 Le Conseil fédéral désigne les cultures et fixe le montant des contributions.
-3 Les contributions peuvent aussi être octroyées pour les surfaces situées dans le
-
-territoire étranger de la zone frontière définie à l’art. 43, al. 2, de la loi du 18 mars
-2005 sur les douanes86.
-
-80
 81
 82
 83
@@ -1428,15 +1428,43 @@ Abrogé par le ch. I de la LF du 20 juin 2003, avec effet au 1er janv. 2004 (RO 
 FF 2002 4395 6735).
 Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-RS 631.0
 
 L sur l’agriculture
 
 910.1
 
-Art. 55 et 5687
-Art. 5788
-Art. 5889
+a.
+
+d’assurer la capacité de production et le fonctionnement de certaines chaînes
+de transformation en vue d’un approvisionnement approprié de la population;
+
+b.
+
+d’assurer un approvisionnement approprié en fourrages pour animaux de
+rente.
+
+2 Le Conseil fédéral désigne les cultures et fixe le montant des contributions.
+3 Les contributions peuvent aussi être octroyées pour les surfaces situées dans le
+
+territoire étranger de la zone frontière définie à l’art. 43, al. 2, de la loi du 18 mars
+2005 sur les douanes87.
+Art. 5588
+
+Supplément pour les céréales
+
+1 La Confédération peut octroyer aux producteurs un supplément pour les céréales.
+
+Elle peut réserver le supplément aux céréales destinées à l’alimentation humaine.
+2 Le montant du supplément se fonde sur les moyens financiers budgétisés et sur la
+
+quantité de céréales ou la surface donnant droit à une contribution. Le Conseil
+fédéral fixe les conditions d’octroi du supplément.
+3 Concernant l’utilisation du supplément visé à l’al. 1, les interprofessions peuvent
+
+prendre des mesures d’entraide collectives.
+Art. 5689
+Art. 5790
+Art. 5891
 
 Fruits
 
@@ -1448,11 +1476,34 @@ soutenir la mise en valeur par l’octroi de contributions.
 
 conjointes destinées à adapter la production de fruits et de légumes aux besoins du
 marché. Les contributions sont versées jusqu’à la fin de l’année 2017 au plus tard.
-Art. 5990
+
+87
+88
+89
+90
+91
+
+RS 631.0
+Nouvelle teneur selon l’annexe 2 à l’AF du 15 déc. 2017 (Concurrence et subventions à
+l’exportation), en vigueur depuis le 1er janv. 2019 (RO 2018 3939; FF 2017 4073).
+Abrogé par le ch. I de la LF du 22 mars 2013, avec effet au 1er janv. 2014
+(RO 2013 3463 3863; FF 2012 1857).
+Abrogé par le ch. I de la LF du 22 juin 2007, avec effet au 1er juil. 2009 (RO 2007 6095;
+FF 2006 6027).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+
+21
+
+910.1
+
+Promotion de l’agriculture en général
+
+Art. 5992
 
 Chapitre 5
 
-Economie viti-vinicole91
+Economie viti-vinicole93
 
 Art. 60
 
@@ -1472,34 +1523,7 @@ et l’obligation d’annoncer. Il peut prévoir des dérogations.
 
 nouvelles vignes servant à la production vinicole, si des mesures destinées à alléger
 le marché ou à permettre la reconversion de surfaces viticoles sont financées ou si la
-situation du marché l’exige.92
-
-87
-88
-89
-90
-91
-92
-
-Abrogés par le ch. I de la LF du 22 mars 2013, avec effet au 1er janv. 2014
-(RO 2013 3463 3863; FF 2012 1857).
-Abrogé par le ch. I de la LF du 22 juin 2007, avec effet au 1er juil. 2009 (RO 2007 6095;
-FF 2006 6027).
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-Abrogé par le ch. I de la LF du 22 mars 2013, avec effet au 1er janv. 2014
-(RO 2013 3463 3863; FF 2012 1857).
-Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 6095; FF 2006 6027).
-Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4217; FF 2002 4395 6735).
-
-21
-
-910.1
-
-Promotion de l’agriculture en général
-
+situation du marché l’exige.94
 Art. 61
 
 Cadastre viticole
@@ -1513,7 +1537,7 @@ Assortiment des cépages
 1 L’OFAG détermine les caractéristiques des variétés de cépages.
 2 Il tient un assortiment des cépages recommandés pour la plantation.
 
-Art. 6393
+Art. 6395
 
 Classement
 
@@ -1533,7 +1557,27 @@ vins de table.
 
 2 Le Conseil fédéral établit la liste des critères à prendre en compte pour les vins
 
-d’appellation d’origine contrôlée et les vins de pays. Il peut fixer des teneurs minimales naturelles en sucre ainsi que des rendements maximaux par unité de surface
+d’appellation d’origine contrôlée et les vins de pays. Il peut fixer des teneurs mini92
+93
+94
+95
+
+22
+
+Abrogé par le ch. I de la LF du 22 mars 2013, avec effet au 1er janv. 2014
+(RO 2013 3463 3863; FF 2012 1857).
+Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 6095; FF 2006 6027).
+Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4217; FF 2002 4395 6735).
+Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 6095; FF 2006 6027).
+
+L sur l’agriculture
+
+910.1
+
+males naturelles en sucre ainsi que des rendements maximaux par unité de surface
 en tenant compte des conditions de production spécifiques aux diverses régions.
 3 Les cantons fixent au surplus pour chaque critère les exigences pour leurs vins
 
@@ -1549,7 +1593,7 @@ exigences minimales.
 6 Les art. 16, al. 6, 6bis et 7, et 16b s’appliquent par analogie aux dénominations de
 
 vins d’appellation d’origine contrôlée et aux autres vins avec indication géographique.
-Art. 6494
+Art. 6496
 
 Contrôles
 
@@ -1559,20 +1603,6 @@ dispositions sur le contrôle de la vendange et le contrôle du commerce des vin
 fixe les exigences auxquelles doivent satisfaire les cantons, les producteurs, les
 encaveurs et les marchands de vins, en particulier concernant l’annonce, les documents d’accompagnement, la comptabilité des caves et les inventaires. Pour autant
 que la protection des dénominations et des désignations ne soit pas compromise, le
-93
-94
-
-22
-
-Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 6095; FF 2006 6027).
-Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 6095; FF 2006 6027).
-
-L sur l’agriculture
-
-910.1
-
 Conseil fédéral peut prévoir des dérogations et des simplifications. Il coordonne les
 contrôles.
 2 Le Conseil fédéral peut prévoir la création d’une banque de données centrale pour
@@ -1587,11 +1617,23 @@ fonction de leur surface viticole.
 4 L’exécution du contrôle du commerce des vins est confiée à un organe de contrôle
 
 désigné par le Conseil fédéral.
-Art. 6595
-Art. 6696
-Art. 67 à 6997
 
-Titre 398
+96
+
+Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 6095; FF 2006 6027).
+
+23
+
+910.1
+
+Promotion de l’agriculture en général
+
+Art. 6597
+Art. 6698
+Art. 67 à 6999
+
+Titre 3100
 Chapitre 1
 
 Paiements directs
@@ -1605,11 +1647,6 @@ Principe
 
 but de rétribuer les prestations d’intérêt public.
 2 Les paiements directs comprennent:
-
-95
-96
-97
-98
 
 a.
 
@@ -1634,21 +1671,8 @@ les contributions au système de production;
 f.
 
 les contributions à l’utilisation efficiente des ressources;
-Abrogé par le ch. I de la LF du 22 juin 2007, avec effet au 1er janv. 2008 (RO 2007 6095;
-FF 2006 6027).
-Abrogé par le ch. I de la LF du 22 mars 2013, avec effet au 1er janv. 2014
-(RO 2013 3463 3863; FF 2012 1857).
-Abrogés par le ch. I de la LF du 22 juin 2007, avec effet au 1er janv. 2008
-(RO 2007 6095; FF 2006 6027).
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
 
-23
-
-910.1
 g.
-
-Promotion de l’agriculture en général
 
 les contributions de transition.
 
@@ -1662,6 +1686,8 @@ Conditions
 
 1 Les paiements directs sont octroyés aux conditions suivantes:
 
+97
+
 a.
 
 l’exploitation bénéficiaire est une exploitation paysanne cultivant le sol;
@@ -1674,6 +1700,23 @@ c.
 
 l’exploitant respecte les dispositions de la législation sur la protection des
 eaux, de l’environnement et des animaux applicables à la production agricole;
+
+Abrogé par le ch. I de la LF du 22 juin 2007, avec effet au 1er janv. 2008 (RO 2007 6095;
+FF 2006 6027).
+98
+Abrogé par le ch. I de la LF du 22 mars 2013, avec effet au 1er janv. 2014
+(RO 2013 3463 3863; FF 2012 1857).
+99
+Abrogés par le ch. I de la LF du 22 juin 2007, avec effet au 1er janv. 2008
+(RO 2007 6095; FF 2006 6027).
+100 Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+
+24
+
+L sur l’agriculture
+
+910.1
 
 d.
 
@@ -1716,7 +1759,7 @@ d.
 
 une exploitation conforme aux prescriptions des objets inscrits dans les
 inventaires fédéraux d’importance nationale au sens de la loi fédérale du
-1er juillet 1966 sur la protection de la nature et du paysage99;
+1er juillet 1966 sur la protection de la nature et du paysage101;
 
 e.
 
@@ -1732,10 +1775,6 @@ une sélection et une utilisation ciblées des produits phytosanitaires.
 
 3 Le Conseil fédéral:
 
-99
-
-24
-
 a.
 
 fixe les exigences concrètes concernant les prestations écologiques requises;
@@ -1747,11 +1786,6 @@ fixe les valeurs et les exigences visées à l’al. 1, let. a et e à h;
 c.
 
 peut limiter la somme des paiements directs par unité de main-d’œuvre standard;
-RS 451
-
-L sur l’agriculture
-
-910.1
 
 d.
 
@@ -1771,6 +1805,16 @@ fixe la surface par exploitation au-delà de laquelle les contributions sont
 
 l’octroi des paiements directs.
 5 Il détermine les surfaces donnant droit à des contributions.
+
+101
+
+RS 451
+
+25
+
+910.1
+
+Promotion de l’agriculture en général
 
 Art. 70b
 
@@ -1828,13 +1872,6 @@ l’exploitation et l’entretien des surfaces d’estivage.
 2 Le Conseil fédéral fixe la charge admise en bétail et les catégories d’animaux
 
 donnant droit à la contribution d’estivage.
-
-25
-
-910.1
-
-Promotion de l’agriculture en général
-
 Art. 72
 
 Contributions à la sécurité de l’approvisionnement
@@ -1842,6 +1879,9 @@ Contributions à la sécurité de l’approvisionnement
 1 Des contributions à la sécurité de l’approvisionnement sont octroyées dans le but
 
 d’assurer la sécurité de l’approvisionnement de la population en denrées alimentaires. Ces contributions comprennent:
+
+26
+
 a.
 
 une contribution de base par hectare, visant à maintenir la capacité de production;
@@ -1851,7 +1891,11 @@ b.
 une contribution par hectare, visant à garantir une proportion appropriée de
 terres ouvertes et de surfaces affectées aux cultures pérennes;
 
+L sur l’agriculture
+
 c.
+
+910.1
 
 une contribution par hectare à la difficulté d’exploitation, échelonnée selon
 la zone, pour les surfaces situées dans la région de montagne et des collines,
@@ -1868,7 +1912,7 @@ moins élevée pour les surfaces de promotion de la biodiversité.
 3 Des contributions à la sécurité de l’approvisionnement peuvent aussi être octroyées
 
 pour les surfaces situées dans le territoire étranger de la zone frontière définie à
-l’art. 43, al. 2, de la loi du 18 mars 2005 sur les douanes100.
+l’art. 43, al. 2, de la loi du 18 mars 2005 sur les douanes102.
 Art. 73
 
 Contributions à la biodiversité
@@ -1899,20 +1943,12 @@ Contributions à la qualité du paysage
 1 Des contributions à la qualité du paysage sont octroyées pour la préservation, la
 
 promotion et le développement de paysages cultivés diversifiés.
-
-100
-
-26
-
-RS 631.0
-
-L sur l’agriculture
-
-910.1
-
 2 La Confédération met à la disposition des cantons des moyens financiers par
 
 hectare ou par charge usuelle lorsque les conditions suivantes sont remplies:
+
+102
+
 a.
 
 les cantons ou d’autres responsables de projets régionaux ont fixé des objectifs et défini des mesures visant à la réalisation de ces objectifs;
@@ -1925,6 +1961,14 @@ accord avec ces mesures;
 c.
 
 les objectifs et les mesures satisfont aux conditions d’un développement territorial durable.
+
+RS 631.0
+
+27
+
+910.1
+
+Promotion de l’agriculture en général
 
 3 La part de la Confédération s’élève à 90 %, au plus, des contributions accordées
 
@@ -1984,12 +2028,6 @@ c.
 
 la mesure est économiquement supportable à moyen terme pour les exploitations agricoles.
 
-27
-
-910.1
-
-Promotion de l’agriculture en général
-
 Art. 77
 
 Contributions de transition
@@ -2001,7 +2039,17 @@ pement acceptable sur le plan social.
 
 déduction des dépenses opérées en vertu des art. 71 à 76, 77a et 77b de la présente
 loi et des indemnités allouées en vertu de l’art. 62a de la loi fédérale du 24 janvier
-1991 sur la protection des eaux101.
+1991 sur la protection des eaux103.
+103
+
+28
+
+RS 814.20
+
+L sur l’agriculture
+
+910.1
+
 3 Les contributions de transition sont allouées au titre de l’exploitation agricole. Le
 
 montant de la contribution revenant à chaque exploitation est fixé en fonction de la
@@ -2024,7 +2072,7 @@ c.
 les niveaux de revenu et de fortune imposables des exploitants au-delà desquels les contributions sont réduites ou refusées; il fixe des valeurs limites
 plus élevées pour les exploitants mariés.
 
-Titre 3a102
+Titre 3a104
 
 Utilisation durable des ressources naturelles
 
@@ -2054,33 +2102,32 @@ Montant des contributions
 1 Le montant des contributions est calculé en fonction de l’effet écologique et agro-
 
 nomique du projet, notamment d’une utilisation plus rationnelle de substances et
-
-101
-102
-
-28
-
-RS 814.20
-Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6095; FF 2006 6027).
-
-L sur l’agriculture
-
-910.1
-
 d’énergie. Il s’élève à 80 % au plus des coûts pris en compte pour la réalisation des
 projets et des mesures.
 2 Lorsque, pour une même prestation fournie sur la même surface, des contributions
 
-ou des indemnités sont également versées en vertu de la présente loi, de la loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage103 ou de la loi
-fédérale du 24 janvier 1991 sur la protection des eaux104, ces contributions ou ces
+ou des indemnités sont également versées en vertu de la présente loi, de la loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage105 ou de la loi
+fédérale du 24 janvier 1991 sur la protection des eaux106, ces contributions ou ces
 indemnités sont déduites des coûts pris en compte.
+
+104
+
+Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6095; FF 2006 6027).
+105 RS 451
+106 RS 814.20
+
+29
+
+910.1
+
+Promotion de l’agriculture en général
 
 Titre 4
 Chapitre 1
 
 Mesures d’accompagnement social
-Aide aux exploitations paysannes105
+Aide aux exploitations paysannes107
 
 Art. 78
 
@@ -2092,7 +2139,7 @@ financer une aide aux exploitations paysannes.
 2 Les cantons peuvent accorder une aide à ce titre aux exploitants d’une entreprise
 
 paysanne, afin de remédier ou de parer à des difficultés financières qui ne leur sont
-pas imputables ou qui résultent d’un changement des conditions-cadre économiques.106
+pas imputables ou qui résultent d’un changement des conditions-cadre économiques.108
 3 L’octroi de fonds fédéraux est subordonné au versement d’une contribution canto-
 
 nale équitable. Les prestations de tiers peuvent être prises en considération.
@@ -2114,45 +2161,51 @@ de surmonter des difficultés financières exceptionnelles.
 1bis L’aide
 
 aux exploitations peut également être accordée en cas de cessation
-d’exploitation pour convertir des crédits d’investissement107 ou des contributions
+d’exploitation pour convertir des crédits d’investissement109 ou des contributions
 remboursables en un prêt sans intérêt, à condition que l’endettement soit supportable
-après l’octroi de ce prêt.108
+après l’octroi de ce prêt.110
 2 Les prêts sont alloués par voie de décision pour une durée maximale de 20 ans. Le
 
 Conseil fédéral règle les modalités.
-103
-104
-105
-
-RS 451
-RS 814.20
-Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4217; FF 2002 4395 6735).
-106 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 6095; FF 2006 6027).
-107 Nouvelle expression selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857). Il a été tenu compte de cette mod.
-dans tout le texte.
-108 Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6095; FF 2006 6027).
-
-29
-
-910.1
-
-Promotion de l’agriculture en général
-
 3 Si le prêt doit être garanti par un gage immobilier, l’authentification du contrat de
 
-gage peut être remplacée par une décision de l’autorité accordant le prêt.109
+gage peut être remplacée par une décision de l’autorité accordant le prêt.111
 Art. 80
 
 Conditions
 
 1 Il est généralement octroyé un prêt à titre d’aide aux exploitations en vertu de
 
-l’art. 79, al. 1, si les conditions suivantes sont remplies:110
-a.111 l’exploitation est viable à long terme, éventuellement à la faveur d’une
+l’art. 79, al. 1, si les conditions suivantes sont remplies:112
+107
+108
+109
+
+110
+111
+112
+
+30
+
+Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4217; FF 2002 4395 6735).
+Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 6095; FF 2006 6027).
+Nouvelle expression selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857). Il a été tenu compte de cette mod.
+dans tout le texte.
+Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6095; FF 2006 6027).
+Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4217; FF 2002 4395 6735).
+Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 6095; FF 2006 6027).
+
+L sur l’agriculture
+
+910.1
+
+a.113 l’exploitation est viable à long terme, éventuellement à la faveur d’une
 source de revenu non agricole, et elle exige pour sa gestion une charge de
 travail appropriée, mais au moins une unité de main-d’œuvre standard;
 b.
@@ -2167,7 +2220,7 @@ la charge que représente l’endettement après l’octroi du prêt n’est pas
 
 Conseil fédéral peut fixer, pour les exploitations situées dans la région de montagne
 et la région des collines, une charge de travail moins élevée que celle visée à l’al. 1,
-let. a.112
+let. a.114
 3 Le Conseil fédéral peut fixer des conditions et des charges supplémentaires.
 
 Art. 81
@@ -2182,7 +2235,7 @@ fédéral.
 2 Dans un délai de 30 jours, l’OFAG approuve la décision ou communique au canton
 
 qu’il statuera lui-même sur l’affaire. Il entend le canton avant de prendre une décision.
-Art. 82113
+Art. 82115
 
 Restitution en cas d’aliénation avec profit
 
@@ -2193,30 +2246,7 @@ Art. 83
 Révocation
 
 Le canton peut révoquer le prêt si un motif important le justifie.
-109
-110
-111
-112
-113
-
-30
-
-Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4217; FF 2002 4395 6735).
-Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 6095; FF 2006 6027).
-Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4217; FF 2002 4395 6735).
-Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4217; FF 2002 4395 6735).
-Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 6095; FF 2006 6027).
-
-L sur l’agriculture
-
 Art. 84
-
-910.1
 
 Frais d’administration
 
@@ -2229,6 +2259,21 @@ Utilisation des prêts remboursés et des intérêts
 
 1 Le canton réaffecte les prêts remboursés à l’aide aux exploitations paysannes.
 2 Les intérêts sont utilisés, dans l’ordre indiqué, aux fins suivantes:
+
+113
+
+Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4217; FF 2002 4395 6735).
+114 Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4217; FF 2002 4395 6735).
+115 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 6095; FF 2006 6027).
+
+31
+
+910.1
+
+Promotion de l’agriculture en général
 
 a.
 
@@ -2251,7 +2296,7 @@ exiger la restitution de l’excédent et l’allouer à un autre canton;
 
 b.
 
-le mettre à la disposition du canton pour des crédits d’investissement.114
+le mettre à la disposition du canton pour des crédits d’investissement.116
 
 Art. 86
 
@@ -2265,7 +2310,7 @@ intérêts ne suffisent pas à cet effet.
 résultant de l’octroi de prêts approuvés par l’OFAG en vertu de l’art. 81, y compris
 les frais de procédure éventuels, si les intérêts ne suffisent pas à cet effet.
 
-Chapitre 2115 Aides à la reconversion professionnelle
+Chapitre 2117 Aides à la reconversion professionnelle
 Art. 86a
 1 La Confédération peut allouer à des personnes exerçant une activité indépendante
 
@@ -2276,21 +2321,7 @@ non agricole.
 fédéral peut fixer des conditions supplémentaires ainsi que des charges.
 3 Les aides à la reconversion professionnelle sont versées jusqu’à la fin de l’année
 
-2019 au plus tard.116
-114
-
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-115 Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4217; FF 2002 4395 6735).
-116 Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-
-31
-
-910.1
-
-Promotion de l’agriculture en général
+2019 au plus tard.118
 
 Titre 5
 Chapitre 1
@@ -2303,6 +2334,21 @@ Art. 87
 Principe
 
 1 La Confédération octroie des contributions et des crédits d’investissement afin:
+
+116
+
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+117 Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4217; FF 2002 4395 6735).
+118 Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+
+32
+
+L sur l’agriculture
+
+910.1
 
 a.
 
@@ -2328,11 +2374,11 @@ e.
 
 de promouvoir la remise de petits cours d’eau à un état proche des conditions naturelles.
 
-2 …117
+2 …119
 
 Art. 88
 
-Conditions régissant les mesures collectives d’envergure118
+Conditions régissant les mesures collectives d’envergure120
 
 Des contributions sont accordées pour les mesures collectives d’envergure, telles
 que la réorganisation de la propriété foncière et les réseaux de dessertes, si ces mesures:
@@ -2351,30 +2397,33 @@ Conditions régissant les mesures individuelles
 1 Les mesures prises au sein d’une exploitation bénéficient d’un soutien aux condi-
 
 tions suivantes:
-a.119 l’exploitation est viable à long terme, éventuellement à la faveur d’une
+a.121 l’exploitation est viable à long terme, éventuellement à la faveur d’une
 source de revenu non agricole, et elle exige pour sa gestion une charge de
 travail appropriée, mais au moins une unité de main-d’œuvre standard;
-117
-
-Abrogé par le ch. I de la LF du 22 mars 2013, avec effet au 1er janv. 2014
-(RO 2013 3463 3863; FF 2012 1857).
-118 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 6095; FF 2006 6027).
-119 Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4217; FF 2002 4395 6735).
-
-32
-
-L sur l’agriculture
-
 b.
-
-910.1
 
 l’exploitation est gérée rationnellement;
 
-c.120 après l’investissement, l’exploitation peut prouver qu’elle fournit les prestations écologiques requises en vertu de l’art. 70a, al. 2;
-d.121 il est établi, compte tenu des perspectives d’évolution économique, que
+c.122 après l’investissement, l’exploitation peut prouver qu’elle fournit les prestations écologiques requises en vertu de l’art. 70a, al. 2;
+
+119
+
+Abrogé par le ch. I de la LF du 22 mars 2013, avec effet au 1er janv. 2014
+(RO 2013 3463 3863; FF 2012 1857).
+120 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 6095; FF 2006 6027).
+121 Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4217; FF 2002 4395 6735).
+122 Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+
+33
+
+910.1
+
+Promotion de l’agriculture en général
+
+d.123 il est établi, compte tenu des perspectives d’évolution économique, que
 l’investissement prévu peut être financé et que la charge en résultant est supportable;
 e.
 
@@ -2394,9 +2443,9 @@ pour assurer l’exploitation du sol ou une occupation suffisante du territoire;
 b.
 
 pour la mise en œuvre de mesures visant à diversifier les activités dans le
-secteur agricole et dans les branches connexes.122
+secteur agricole et dans les branches connexes.124
 
-Art. 89a123
+Art. 89a125
 
 Neutralité concurrentielle
 
@@ -2423,24 +2472,6 @@ Protection d’objets d’importance nationale
 
 Les inventaires fédéraux des objets d’importance nationale sont contraignants pour
 la réalisation d’améliorations de structures subventionnées par la Confédération.
-
-120
-
-Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-121 Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-122 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 6095; FF 2006 6027).
-123 Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3463 3863; FF 2012 1857).
-
-33
-
-910.1
-
-Promotion de l’agriculture en général
-
 Art. 91
 
 Restitution en cas d’aliénation avec profit
@@ -2448,14 +2479,30 @@ Restitution en cas d’aliénation avec profit
 1 Si la totalité d’une exploitation ou une partie d’une exploitation ayant bénéficié
 
 d’un soutien sont aliénées avec profit, les obligations de remboursement concernant
+
+123
+
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+124 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 6095; FF 2006 6027).
+125 Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3463 3863; FF 2012 1857).
+
+34
+
+L sur l’agriculture
+
+910.1
+
 les aides aux investissements accordées pour des mesures individuelles sont les
-suivantes:124
+suivantes:126
 a.
 
 les contributions doivent être restituées, à moins que plus de 20 ans ne se
 soient écoulés depuis le dernier versement;
 
-b.125 les prêts doivent être remboursés.
+b.127 les prêts doivent être remboursés.
 2 Les paiements doivent être effectués immédiatement après l’aliénation.
 
 Art. 92
@@ -2486,21 +2533,22 @@ b.
 
 des bâtiments ruraux;
 
-c.126 le soutien de projets en faveur du développement régional et de la promotion
+c.128 le soutien de projets en faveur du développement régional et de la promotion
 des produits indigènes et régionaux auxquels l’agriculture participe à titre
 prépondérant;
-d.127 des bâtiments de petites entreprises artisanales dans les régions de montagne,
+d.129 des bâtiments de petites entreprises artisanales dans les régions de montagne,
 pour autant qu’elles transforment et commercialisent des produits agricoles,
 augmentant ainsi leur valeur ajoutée; ces entreprises doivent comprendre au
 moins le premier échelon de transformation;
-e.128 des initiatives collectives de producteurs visant à baisser les coûts de production.
-124
-125
+e.130 des initiatives collectives de producteurs visant à baisser les coûts de production.
+2 …131
+
 126
 127
 128
-
-34
+129
+130
+131
 
 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
@@ -2512,12 +2560,15 @@ Introduite par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv.
 (RO 2007 6095; FF 2006 6027).
 Introduite par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3463 3863; FF 2012 1857).
+Abrogé par le ch. I de la LF du 20 juin 2003, avec effet au 1er janv. 2004
+(RO 2003 4217; FF 2002 4395 6735).
 
-L sur l’agriculture
+35
 
 910.1
 
-2 …129
+Promotion de l’agriculture en général
+
 3 L’octroi d’une contribution fédérale est subordonné au versement d’une contribu-
 
 tion équitable par le canton, y compris les collectivités locales de droit public.
@@ -2548,7 +2599,7 @@ b.
 
 les bâtiments alpestres;
 
-c.130 les bâtiments communautaires construits dans la région de montagne par des
+c.132 les bâtiments communautaires construits dans la région de montagne par des
 producteurs et servant au traitement, au stockage et à la commercialisation
 de denrées produites dans la région.
 Art. 95
@@ -2578,29 +2629,27 @@ soutien équitable du canton, des communes et de fonds de droit public ne suffit
 financer les travaux nécessaires.
 4 La Confédération peut octroyer des contributions forfaitaires pour la remise en état
 
-périodique d’améliorations foncières.131
-
-129
-
-Abrogé par le ch. I de la LF du 20 juin 2003, avec effet au 1er janv. 2004
-(RO 2003 4217; FF 2002 4395 6735).
-130 Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4217; FF 2002 4395 6735).
-131 Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4217; FF 2002 4395 6735).
-
-35
-
-910.1
+périodique d’améliorations foncières.133
 Art. 96
-
-Promotion de l’agriculture en général
 
 Bâtiments ruraux
 
 1 La Confédération accorde des contributions forfaitaires pour la construction, la
 
 transformation et la rénovation de bâtiments ruraux.
+132
+
+Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4217; FF 2002 4395 6735).
+133 Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4217; FF 2002 4395 6735).
+
+36
+
+L sur l’agriculture
+
+910.1
+
 2 Des contributions sont octroyées pour les bâtiments d’exploitation d’une entreprise
 
 agricole si elle est exploitée par son propriétaire.
@@ -2614,17 +2663,17 @@ Approbation des projets
 
 1 Le canton approuve les projets d’améliorations foncières, de bâtiments ruraux et de
 
-développement régional pour lesquels la Confédération accorde des contributions.132
+développement régional pour lesquels la Confédération accorde des contributions.134
 2 Il soumet à temps le projet à l’OFAG.
 3 Il met le projet à l’enquête publique et fait paraître un avis dans l’organe cantonal
 
 des publications officielles. Les projets qui, conformément au droit fédéral ou au
 droit cantonal, ne requièrent ni concession ni permis de construire ne font pas l’objet
-d’une publication.133
+d’une publication.135
 4 Lorsqu’il s’agit de projets faisant l’objet d’un avis dans l’organe cantonal des
 publications officielles, le canton donne la possibilité de faire opposition aux organisations qui ont qualité pour recourir en vertu de la législation sur la protection de la
 nature et du paysage, sur la protection de l’environnement ou sur les chemins de
-randonnée pédestre.134
+randonnée pédestre.136
 5 L’OFAG consulte au besoin d’autres autorités fédérales dont le champ d’activité
 
 est concerné par le projet. Il indique au canton les conditions et les charges auxquelles est subordonné l’octroi d’une contribution.
@@ -2633,21 +2682,23 @@ est concerné par le projet. Il indique au canton les conditions et les charges 
 l’OFAG.
 7 L’OFAG ne décide de l’octroi d’une contribution fédérale qu’une fois que le projet
 
-est exécutoire.135
-Art. 97a136
+est exécutoire.137
+Art. 97a138
 
 Conventions-programmes
 
 1 La Confédération peut allouer des contributions aux cantons dans le cadre de
 
 conventions-programmes.
-132
-133
+2 Les services fédéraux concernés fixent leurs conditions et leurs charges dans les
+
+conventions-programmes.
+
 134
 135
 136
-
-36
+137
+138
 
 Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 4217; FF 2002 4395 6735).
@@ -2660,21 +2711,22 @@ Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
 Introduit par le ch. II 29 de la LF du 6 oct. 2006 (Réforme de la péréquation financière),
 en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 
-L sur l’agriculture
+37
 
 910.1
 
-2 Les services fédéraux concernés fixent leurs conditions et leurs charges dans les
+Promotion de l’agriculture en général
 
-conventions-programmes.
 3 La procédure d’approbation des projets soutenus par des contributions dans le
 
 cadre de conventions-programmes relève du droit cantonal.
-Art. 98137
+Art. 98139
 
 Financement
 
-L’Assemblée fédérale approuve par voie d’arrêté fédéral simple un crédit d’engagement pluriannuel pour les contributions octroyées en vertu de l’art. 93, al. 1.
+L’Assemblée fédérale approuve par voie d’arrêté fédéral simple un crédit
+d’engagement pluriannuel pour les contributions octroyées en vertu de l’art. 93,
+al. 1.
 
 Section 2
 Raccordement à d’autres ouvrages, remaniements parcellaires
@@ -2691,7 +2743,7 @@ celui-ci est judicieux eu égard aux conditions naturelles et techniques.
 2 Le canton statue sur le raccordement et fixe, dans les cas justifiés, une rétribution
 
 équitable pour l’utilisation de l’ouvrage existant.
-Art. 100138
+Art. 100140
 
 Remaniements parcellaires ordonnés d’office
 
@@ -2710,23 +2762,21 @@ du contrat portant sur le transfert de la propriété. Les cantons ne peuvent pr
 droit de mutation ni taxe semblable sur ces remaniements.
 3 Le transfert des gages immobiliers est régi par l’art. 802 et l’inscription au registre
 
-foncier par l’art. 954, al. 2, du code civil139.
+foncier par l’art. 954, al. 2, du code civil141.
 4 Le canton règle la procédure subséquente.
 
-137
+139
 
 Nouvelle teneur selon le ch. I 15 de la LF du 17 mars 2017 sur le programme de
 stabilisation 2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205;
 FF 2016 4519).
-138 Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
+140 Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-139 RS 210
+141 RS 210
 
-37
+38
 
-910.1
-
-Promotion de l’agriculture en général
+L sur l’agriculture
 
 Section 3
 
@@ -2735,6 +2785,8 @@ Préservation des structures améliorées
 Art. 102
 
 Interdiction de désaffecter et de morceler
+
+910.1
 
 1 Les immeubles, les ouvrages, les installations et les bâtiments ruraux ayant fait
 
@@ -2794,9 +2846,11 @@ Principe
 1 La Confédération met à la disposition des cantons des fonds destinés à financer des
 
 crédits d’investissement pour:
-38
+39
 
-L sur l’agriculture
+910.1
+
+Promotion de l’agriculture en général
 
 a.
 
@@ -2806,9 +2860,7 @@ b.
 
 des mesures collectives;
 
-910.1
-
-c.140 des bâtiments et des installations de petites entreprises artisanales.
+c.142 des bâtiments et des installations de petites entreprises artisanales.
 2 Les cantons allouent, par voie de décision, des crédits d’investissement sous la
 
 forme de prêts sans intérêts.
@@ -2817,14 +2869,14 @@ forme de prêts sans intérêts.
 ral règle les modalités.
 4 Si le prêt doit être garanti par un gage immobilier, l’authentification du contrat de
 
-gage peut être remplacée par une décision de l’autorité accordant le prêt.141
+gage peut être remplacée par une décision de l’autorité accordant le prêt.143
 Art. 106
 
 Crédits d’investissement accordés pour des mesures individuelles
 
 1 Les propriétaires qui gèrent eux-mêmes leur exploitation ou qui la géreront eux-
 
-mêmes après l’investissement reçoivent des crédits d’investissement:142
+mêmes après l’investissement reçoivent des crédits d’investissement:144
 a.
 
 à titre d’aide initiale unique destinée aux jeunes agriculteurs;
@@ -2833,19 +2885,21 @@ b.
 
 pour la construction, la transformation ou la rénovation de maisons d’habitation et de bâtiments d’exploitation;
 
-c.143 pour des mesures destinées à une diversification des activités dans le secteur
+c.145 pour des mesures destinées à une diversification des activités dans le secteur
 agricole et les branches connexes, afin qu’ils puissent obtenir de nouvelles
 sources de revenu;
-d.144 pour les mesures destinées à améliorer la production et l’adaptation au marché des cultures spéciales, ainsi que pour le renouvellement des plantes pérennes.
+d.146 pour les mesures destinées à améliorer la production et l’adaptation au marché des cultures spéciales, ainsi que pour le renouvellement des plantes pérennes.
 2 Les fermiers reçoivent des crédits d’investissement:
 
-140
-141
 142
 143
 144
-
 145
+146
+
+147
+
+40
 
 a.
 
@@ -2860,7 +2914,7 @@ c.
 pour la construction, la transformation ou la rénovation de maisons
 d’habitation et de bâtiments d’exploitation, s’ils ont un droit de superficie,
 ou si le contrat de bail à ferme est annoté au registre foncier, conformément
-à l’art. 290 du code des obligations145, pour la durée du crédit d’investissement et que le propriétaire engage l’objet du bail pour garantir le crédit;
+à l’art. 290 du code des obligations147, pour la durée du crédit d’investissement et que le propriétaire engage l’objet du bail pour garantir le crédit;
 Introduite par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6095; FF 2006 6027).
 Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
@@ -2874,29 +2928,27 @@ teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2
 (RO 2013 3463 3863; FF 2012 1857).
 RS 220
 
-39
+L sur l’agriculture
 
 910.1
 
-Promotion de l’agriculture en général
-
-d.146 pour des mesures destinées à une diversification des activités dans le secteur
+d.148 pour des mesures destinées à une diversification des activités dans le secteur
 agricole et les branches connexes, afin qu’ils puissent obtenir de nouvelles
 sources de revenu, pour autant que les conditions visées à la let. c soient
 remplies;
-e.147 pour des mesures destinées à améliorer la production et l’adaptation au
+e.149 pour des mesures destinées à améliorer la production et l’adaptation au
 marché des cultures spéciales, ainsi que pour le renouvellement des plantes
 pérennes, pour autant que les conditions de la let. c soient remplies.
 3 Les crédits d’investissement sont octroyés à forfait.
 4 Outre les crédits d’investissement, des aides financières peuvent être allouées pour
 
 les maisons d’habitation en vertu de la loi fédérale du 4 octobre 1974 encourageant
-la construction et l’accession à la propriété de logements148 et de la loi fédérale du
-20 mars 1970 concernant l’amélioration du logement dans les régions de montagne149.
+la construction et l’accession à la propriété de logements150 et de la loi fédérale du
+20 mars 1970 concernant l’amélioration du logement dans les régions de montagne151.
 5 Le Conseil fédéral peut fixer des conditions et des charges et prévoir des déroga-
 
 tions à l’exigence selon laquelle les bénéficiaires doivent exploiter eux-mêmes
-l’entreprise agricole, ainsi qu’à l’octroi forfaitaire des crédits d’investissement.150
+l’entreprise agricole, ainsi qu’à l’octroi forfaitaire des crédits d’investissement.152
 Art. 107
 
 Crédits d’investissement accordés pour des mesures collectives
@@ -2907,25 +2959,23 @@ a.
 
 les améliorations foncières;
 
-b.151 la construction ou l’acquisition en commun de bâtiments, d’équipements et
+b.153 la construction ou l’acquisition en commun de bâtiments, d’équipements et
 de machines par des producteurs, si ces mesures leur permettent de rationaliser leur exploitation, de faciliter le traitement, le stockage et la commercialisation de denrées produites dans la région ou de produire de l’énergie à
 partir de biomasse;
-c.152 la création d’organisations d’entraide paysannes dans les domaines de la
+c.154 la création d’organisations d’entraide paysannes dans les domaines de la
 production conforme au marché et de la gestion d’entreprise;
-d.153 le soutien de projets en faveur du développement régional et de la promotion
+d.155 le soutien de projets en faveur du développement régional et de la promotion
 des produits indigènes et régionaux auxquels l’agriculture participe à titre
 prépondérant.
-146
-147
-
 148
 149
+
 150
 151
 152
 153
-
-40
+154
+155
 
 Introduite par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4217; FF 2002 4395 6735).
@@ -2943,15 +2993,17 @@ Introduite par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv.
 Introduite par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6095; FF 2006 6027).
 
-L sur l’agriculture
+41
 
 910.1
 
+Promotion de l’agriculture en général
+
 2 Les crédits d’investissement peuvent également être accordés sous forme de crédits
-de construction, lorsqu’il s’agit de projets importants.154
+de construction, lorsqu’il s’agit de projets importants.156
 3 Le Conseil fédéral peut fixer des conditions et des charges.
 
-Art. 107a155
+Art. 107a157
 
 Crédits d’investissement pour les petites entreprises artisanales
 
@@ -2959,7 +3011,7 @@ Crédits d’investissement pour les petites entreprises artisanales
 
 leurs bâtiments et installations, pour autant qu’elles transforment et commercialisent
 des produits agricoles, augmentant ainsi leur valeur ajoutée, et que leur activité
-comprenne au moins le premier échelon de transformation.156
+comprenne au moins le premier échelon de transformation.158
 2 Le Conseil fédéral peut fixer des conditions et des charges.
 
 Art. 108
@@ -2972,10 +3024,10 @@ ment à lui seul, ou ajouté au solde des crédits d’investissement et des pr�
 d’aide aux exploitations paysannes accordés antérieurement, excède un montant
 limite. Celui-ci est fixé par le Conseil fédéral.
 1bis L’OFAG ne décide de l’approbation d’un crédit d’investissement qu’une fois
-que le projet est exécutoire.157
+que le projet est exécutoire.159
 2 Dans un délai de 30 jours, il communique au canton s’il approuve la décision de
 
-celui-ci.158
+celui-ci.160
 3 Lorsque les crédits d’investissement sont accordés sous forme de crédits de cons-
 
 truction conformément à l’art. 107, al. 2, le solde des crédits alloués antérieurement
@@ -2997,11 +3049,13 @@ Utilisation des prêts remboursés et des intérêts
 canton réaffecte les prêts remboursés et les intérêts à l’octroi de crédits
 d’investissement.
 
-154
-155
 156
 157
 158
+159
+160
+
+42
 
 Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
@@ -3014,11 +3068,9 @@ Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 
 Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
 
-41
+L sur l’agriculture
 
 910.1
-
-Promotion de l’agriculture en général
 
 2 Si, dans un canton donné, les sommes remboursées et les intérêts excèdent les
 
@@ -3045,8 +3097,8 @@ Les cantons couvrent les frais d’administration.
 
 Titre 6
 Recherche et vulgarisation, encouragement de la sélection végétale et
-animale, ressources génétiques159
-Chapitre 1160 Principe
+animale, ressources génétiques161
+Chapitre 1162 Principe
 Art. 113
 1 En contribuant à l’acquisition et à la transmission de connaissances, la Confédéra-
 
@@ -3056,8 +3108,8 @@ tion soutient les agriculteurs dans les efforts qu’ils déploient en vue d’u
 production particulièrement proches de la nature et respectueux de l’environnement
 et des animaux.
 
-Chapitre 1a Recherche161
-Art. 114162
+Chapitre 1a Recherche163
+Art. 114164
 
 Stations de recherches
 
@@ -3066,28 +3118,28 @@ Stations de recherches
 
 du pays.
 3 Elles sont subordonnées à l’OFAG.
-159
+161
 
 Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-160 Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-161 Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3463 3863; FF 2012 1857).
 162 Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+163 Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3463 3863; FF 2012 1857).
+164 Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
 
-42
-
-L sur l’agriculture
-
-Art. 115
+43
 
 910.1
 
-Tâches des stations de recherches agronomiques163
+Promotion de l’agriculture en général
 
-1 Les stations de recherches agronomiques ont notamment les tâches suivantes:164
+Art. 115
+
+Tâches des stations de recherches agronomiques165
+
+1 Les stations de recherches agronomiques ont notamment les tâches suivantes:166
 
 a.
 
@@ -3115,16 +3167,16 @@ f.
 
 accomplir leurs tâches légales.
 
-2 …165
+2 …167
 
 Art. 116
 
-Contrats de prestations, mandats de recherche, aides financières166
+Contrats de prestations, mandats de recherche, aides financières168
 
 1 L’OFAG peut confier des mandats de recherche aux instituts des hautes écoles
 
 fédérales et cantonales ou à d’autres instituts de recherches. Il peut conclure des
-contrats de prestations périodiques avec des organisations publiques ou privées.167
+contrats de prestations périodiques avec des organisations publiques ou privées.169
 2 La Confédération peut soutenir les essais et les études réalisés par des organisa-
 
 tions au moyen d’aides financières.
@@ -3136,19 +3188,21 @@ Conseil de la recherche agronomique
 
 conseil se compose de 15 membres au plus. Les milieux concernés, notamment les
 producteurs, les consommateurs et les milieux scientifiques, y sont représentés
-équitablement.168
+équitablement.170
 2 Le Conseil de la recherche agronomique est chargé de faire à l’OFAG des recom-
 
 mandations concernant la recherche agronomique et en particulier la planification de
 la recherche à long terme.
 
-163
-164
 165
-
 166
 167
+
 168
+169
+170
+
+44
 
 Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
@@ -3164,20 +3218,18 @@ Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
 Nouvelle teneur selon le ch. I 6.5 de l’O du 9 nov. 2011 (Réexamen des commissions
 extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
 
-43
-
-910.1
+L sur l’agriculture
 
 Chapitre 2
 
-Promotion de l’agriculture en général
+910.1
 
 …
 
-Art. 118 à 135169
+Art. 118 à 135171
 
-Chapitre 2a170 Vulgarisation
-Art. 136171
+Chapitre 2a172 Vulgarisation
+Art. 136173
 
 Tâches et organisation
 
@@ -3192,7 +3244,7 @@ leur formation continue à des fins professionnelles.
 
 cières aux organisations et aux institutions actives au niveau interrégional ou national dans des domaines particuliers de la vulgarisation, ainsi qu’aux centrales nationales de vulgarisation, pour les prestations qu’elles fournissent.
 3bis La Confédération peut soutenir le conseil et l’encadrement de projets collectifs
-durant la phase des études préliminaires.172
+durant la phase des études préliminaires.174
 4 Sont soutenues les activités de vulgarisation qui favorisent les échanges de con-
 
 naissances, d’informations et d’expériences entre la recherche et la pratique, entre
@@ -3202,17 +3254,15 @@ définit les domaines d’activités et les catégories de prestations soutenus.
 
 tions, les institutions et les centrales de vulgarisation, ainsi que les vulgarisateurs
 employés par celles-ci.
-Art. 137 et 138173
-Art. 139174
-169
-170
-
+Art. 137 et 138175
+Art. 139176
 171
 172
+
 173
 174
-
-44
+175
+176
 
 Abrogés par le ch. II 5 de l’annexe à la LF du 13 déc. 2002 sur la formation professionnelle, avec effet au 1er janv. 2004 (RO 2003 4557; FF 2000 5256).
 Anciennement section 4 du chap. 2. Nouvelle teneur selon le ch. II 5 de l’annexe à la LF
@@ -3227,14 +3277,16 @@ avec effet au 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Abrogé par le ch. I de la LF du 20 juin 2003, avec effet au 1er janv. 2004 (RO 2003 4217;
 FF 2002 4395 6735).
 
-L sur l’agriculture
+45
+
+910.1
+
+Promotion de l’agriculture en général
 
 Chapitre 3
 Section 1
 
-910.1
-
-Sélections végétale et animale, ressources génétiques175
+Sélections végétale et animale, ressources génétiques177
 Sélection végétale
 
 Art. 140
@@ -3263,7 +3315,7 @@ b.
 
 les essais de mise en culture;
 
-c.176 …
+c.178 …
 3 Elle peut soutenir la production de semences et de plants par des contributions.
 
 Section 2
@@ -3280,7 +3332,7 @@ a.
 
 adaptés aux conditions naturelles du pays;
 
-b.177 sains, performants et résistants;
+b.179 sains, performants et résistants;
 c.
 
 propres à fournir, à des prix avantageux, des produits de qualité adaptés au
@@ -3297,29 +3349,29 @@ Contributions
 notamment pour:
 a.
 
-la tenue des registres généalogiques et des herd-books, les épreuves de productivité et l’estimation de la valeur d’élevage;
+177
 
-175
+la tenue des registres généalogiques et des herd-books, les épreuves de productivité et l’estimation de la valeur d’élevage;
 
 Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-176 Abrogée par le ch. I de la LF du 22 mars 2013, avec effet au 1er janv. 2014
+178 Abrogée par le ch. I de la LF du 22 mars 2013, avec effet au 1er janv. 2014
 (RO 2013 3463 3863; FF 2012 1857).
-177 Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
+179 Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
 
-45
+46
 
-910.1
-
-Promotion de l’agriculture en général
+L sur l’agriculture
 
 b.
+
+910.1
 
 les programmes portant sur l’amélioration de la productivité et de la qualité,
 l’assainissement des cheptels et leur état de santé;
 
-c.178 …
+c.180 …
 2 L’élevage d’animaux transgéniques ne donne pas droit aux contributions.
 
 Art. 143
@@ -3327,7 +3379,7 @@ Art. 143
 Conditions
 
 Les contributions sont allouées aux conditions suivantes:
-a.179 …
+a.181 …
 b.
 
 les éleveurs prennent les mesures d’entraide pouvant être exigées d’eux et
@@ -3341,10 +3393,10 @@ Art. 144
 
 Reconnaissance d’organisations
 
-1 L’OFAG reconnaît les organisations. …180
+1 L’OFAG reconnaît les organisations. …182
 2 Le Conseil fédéral fixe les conditions de la reconnaissance.
 
-Art. 145181
+Art. 145183
 Art. 146
 
 Conditions zootechniques et généalogiques applicables
@@ -3352,7 +3404,7 @@ aux importations
 
 Le Conseil fédéral peut fixer des conditions zootechniques et généalogiques à
 l’importation d’animaux d’élevage, de semence, d’ovules et d’embryons.
-Art. 146a182
+Art. 146a184
 
 Animaux de rente génétiquement modifiés
 
@@ -3360,18 +3412,16 @@ Le Conseil fédéral peut édicter des dispositions sur l’élevage, l’import
 mise en circulation d’animaux de rente génétiquement modifiés.
 Art. 147
 
-Haras183
+Haras185
 
-1 La Confédération exploite un haras pour soutenir l’élevage du cheval.184
+1 La Confédération exploite un haras pour soutenir l’élevage du cheval.186
 
-178
-179
 180
 181
 182
 183
-
-46
+184
+185
 
 Abrogée par le ch. I de la LF du 22 mars 2013, avec effet au 1er janv. 2014
 (RO 2013 3463 3863; FF 2012 1857).
@@ -3385,14 +3435,16 @@ vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
 Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
 
-L sur l’agriculture
+47
 
 910.1
 
-2 Le Haras fédéral dépend de l’OFAG.
-3 …185
+Promotion de l’agriculture en général
 
-Section 3186 Ressources génétiques pour l’agriculture et l’alimentation
+2 Le Haras fédéral dépend de l’OFAG.
+3 …187
+
+Section 3188 Ressources génétiques pour l’agriculture et l’alimentation
 Art. 147a
 
 Conservation et utilisation durable des ressources génétiques
@@ -3409,6 +3461,7 @@ conservation in situ, notamment au moyen de contributions.
 Conseil fédéral peut fixer les exigences auxquelles doivent satisfaire les
 banques de gènes, les collections de conservation, les mesures et les ayants droit aux
 contributions. Il fixe les critères régissant la répartition des contributions.
+
 Art. 147b
 
 Accès aux ressources génétiques et répartition des avantages
@@ -3420,8 +3473,8 @@ telles ressources.
 Titre 7
 Chapitre 1
 
-Protection des végétaux et moyens de production187
-Dispositions d’exécution188
+Protection des végétaux et moyens de production189
+Dispositions d’exécution190
 
 Art. 148
 1 La Confédération édicte des dispositions visant à éviter les dégâts causés par des
@@ -3429,15 +3482,17 @@ Art. 148
 organismes nuisibles ou par la mise en circulation de moyens de production inappropriés.
 2 Ce faisant, elle prend en considération les exigences liées à la sécurité des pro-
 
-duits.189
-
-184
-185
+duits.191
 
 186
 187
+
 188
 189
+190
+191
+
+48
 
 Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
@@ -3453,13 +3508,11 @@ Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 
 Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4217; FF 2002 4395 6735).
 
-47
+L sur l’agriculture
 
 910.1
 
-Promotion de l’agriculture en général
-
-Chapitre 2190 Mesures de précaution
+Chapitre 2192 Mesures de précaution
 Art. 148a
 1 Des mesures de précaution peuvent être prises alors même que les informations
 
@@ -3492,7 +3545,7 @@ restreindre, lier à des conditions particulières ou interdire l’importation 
 mise en circulation de matériel végétal et d’objets pouvant être porteurs
 d’organismes nuisibles particulièrement dangereux.
 
-Chapitre 3191 Protection des végétaux
+Chapitre 3193 Protection des végétaux
 Section 1
 Principes
 Art. 149
@@ -3512,19 +3565,19 @@ Cantons
 Les cantons gèrent un service phytosanitaire, qui garantit notamment l’exécution
 correcte des mesures de lutte prises dans le pays contre les organismes nuisibles.
 
-190
+192
 
 Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4217; FF 2002 4395 6735).
-191 Anciennement chap. 1.
+193 Anciennement chap. 1.
 
-48
-
-L sur l’agriculture
-
-Art. 151
+49
 
 910.1
+
+Promotion de l’agriculture en général
+
+Art. 151
 
 Principes de la protection des végétaux
 
@@ -3585,6 +3638,9 @@ Art. 153
 Mesures de lutte
 
 Afin d’éviter l’introduction et la propagation d’organismes nuisibles particulièrement dangereux, le Conseil fédéral peut notamment:
+
+50
+
 a.
 
 ordonner une surveillance phytosanitaire;
@@ -3598,11 +3654,9 @@ c.
 ordonner le traitement, la désinfection ou la destruction des cultures, du
 matériel végétal, des agents de production et des objets qui sont ou qui pourraient être contaminés par des organismes nuisibles particulièrement dangereux.
 
-49
+L sur l’agriculture
 
 910.1
-
-Promotion de l’agriculture en général
 
 Section 3
 
@@ -3643,38 +3697,38 @@ ordonnées dans le pays;
 b.
 
 par l’autorité cantonale compétente, s’il s’agit d’autres mesures prises dans
-le pays.192
+le pays.194
 
 3 La Confédération rembourse aux cantons un tiers au moins des dépenses occasion-
 
 nées par le versement de ces indemnités.
-Art. 157193
+Art. 157195
 
 Contributions
 
 1 La Confédération peut charger des organisations privées d’effectuer des contrôles.
 2 Les organisations privées sont rétribuées pour ces tâches.
 
-192
+194
 
 Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 4217; FF 2002 4395 6735).
-193 Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
+195 Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 4217; FF 2002 4395 6735).
 
-50
+51
 
-L sur l’agriculture
+910.1
+
+Promotion de l’agriculture en général
 
 Chapitre 4
 
-Moyens de production194
+Moyens de production196
 
 Art. 158
 
 Définition et champ d’application
-
-910.1
 
 1 Par moyens de production, on entend les substances et les organismes qui servent à
 
@@ -3705,7 +3759,7 @@ législation sur les denrées alimentaires.
 2 Quiconque utilise des moyens de production doit respecter les instructions relatives
 
 à leur utilisation.
-Art. 159a195
+Art. 159a197
 
 Prescriptions sur l’importation, la mise en circulation et l’utilisation
 
@@ -3720,6 +3774,8 @@ Homologation obligatoire
 circulation de moyens de production.
 2 Il peut soumettre à une homologation obligatoire:
 
+196
+
 a.
 
 l’importation et la mise en circulation de moyens de production ainsi que les
@@ -3729,24 +3785,22 @@ b.
 
 les producteurs d’aliments pour animaux et de matériel végétal de multiplication;
 
-194
-
 Anciennement chap. 2. Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur
 depuis le 1er janv. 2004 (RO 2003 4217; FF 2002 4395 6735).
-195 Introduit par le ch. I de la LF du 20 juin 2003 (RO 2003 4217; FF 2002 4395 6735).
+197 Introduit par le ch. I de la LF du 20 juin 2003 (RO 2003 4217; FF 2002 4395 6735).
 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 12 juin 2009, en vigueur depuis le
 1er juil. 2010 (RO 2010 2617; FF 2008 6643).
 
-51
+52
 
-910.1
-
-Promotion de l’agriculture en général
+L sur l’agriculture
 
 c.
 
+910.1
+
 les producteurs d’autres moyens de production, dans la mesure où le
-contrôle de leurs procédés de fabrication contribue substantiellement à rendre ces moyens conformes aux exigences relatives à la mise en circulation.196
+contrôle de leurs procédés de fabrication contribue substantiellement à rendre ces moyens conformes aux exigences relatives à la mise en circulation.198
 
 3 Il désigne les services fédéraux qui doivent être associés à la procédure d’homolo-
 
@@ -3761,7 +3815,7 @@ commun.
 formité étrangers sont reconnus pour autant qu’ils se fondent sur des exigences
 équivalentes et que les conditions agronomiques et environnementales concernant
 l’utilisation des moyens de production soient comparables. Le Conseil fédéral peut
-prévoir des dérogations.197
+prévoir des dérogations.199
 7 L’importation et la mise en circulation des moyens de production homologués en
 
 Suisse et à l’étranger sont libres. Ces moyens sont désignés par l’autorité compétente.
@@ -3769,13 +3823,13 @@ Suisse et à l’étranger sont libres. Ces moyens sont désignés par l’autor
 
 laires comme stimulateurs de performance. Leur utilisation à des fins thérapeutiques
 est soumise à l’obligation d’annoncer et doit être consignée dans un journal de traitement. Pour la viande importée, le Conseil fédéral prend des mesures conformément à l’art. 18.
-Art. 160a198
+Art. 160a200
 
 Importation
 
 Les produits phytosanitaires qui ont été mis en circulation en toute légalité dans le
 champ d’application territorial de l’Accord du 21 juin 1999 entre la Confédération
-suisse et la Communauté européenne relatif aux échanges de produits agricoles199
+suisse et la Communauté européenne relatif aux échanges de produits agricoles201
 peuvent être mis en circulation en Suisse. Le Conseil fédéral peut restreindre ou
 interdire l’importation et la mise en circulation de produits phytosanitaires en cas de
 mise en danger des intérêts publics suisses.
@@ -3786,23 +3840,22 @@ Etiquetage et emballage
 Le Conseil fédéral édicte les dispositions relatives à l’étiquetage et à l’emballage des
 moyens de production.
 
-196
+198
 
 Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 4217; FF 2002 4395 6735).
-197 Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
+199 Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 4217; FF 2002 4395 6735).
-198 Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008
+200 Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6095; FF 2006 6027)
-199 RS 0.916.026.81
+201 RS 0.916.026.81
 
-52
-
-L sur l’agriculture
-
-Art. 162
+53
 
 910.1
+Art. 162
+
+Promotion de l’agriculture en général
 
 Catalogues des variétés
 
@@ -3845,7 +3898,7 @@ acquéreurs sur leurs caractéristiques et leurs possibilités d’utilisation.
 
 caractéristiques et les possibilités d’utilisation des moyens de production.
 
-Titre 7a200
+Titre 7a202
 Chapitre 1
 
 Autres dispositions
@@ -3856,16 +3909,16 @@ Art. 165a
 
 portée régionale, nationale ou internationale, des moyens de production ou du matériel végétal ou animal présentent un risque pour la santé de l’être humain, des animaux et des végétaux, pour l’environnement ou pour les conditions économiques
 
-200
+202
+
+54
 
 Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3463 3863; FF 2012 1857).
 
-53
+L sur l’agriculture
 
 910.1
-
-Promotion de l’agriculture en général
 
 générales de l’agriculture, l’OFAG peut, en accord avec les offices compétents,
 prendre des mesures de précaution.
@@ -3929,11 +3982,11 @@ gère un système d’information pour l’exécution de la présente loi,
 notamment pour l’octroi de contributions et l’exécution des relevés statistiques
 fédéraux.
 
-54
-
-L sur l’agriculture
+55
 
 910.1
+
+Promotion de l’agriculture en général
 
 2 Le système d’information contient des données personnelles, y compris des don-
 
@@ -3945,13 +3998,13 @@ rités et personnes suivantes:
 a.
 
 l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires
-(OSAV)201: pour garantir la sécurité des denrées alimentaires, l’hygiène des
+(OSAV)203: pour garantir la sécurité des denrées alimentaires, l’hygiène des
 denrées alimentaires, la sécurité des aliments pour animaux, la santé des
 animaux, la protection des animaux et une production primaire irréprochable;
 
 b.
 
-l’Office fédéral de la santé publique (OFSP)202: pour garantir la sécurité des
+l’Office fédéral de la santé publique (OFSP)204: pour garantir la sécurité des
 denrées alimentaires, l’hygiène des denrées alimentaires et la protection des
 consommateurs contre la tromperie;
 
@@ -3991,28 +4044,28 @@ paiements directs.
 2 Le
 
 système d’information de l’OFAG fait partie intégrante du système
-d’information central, commun à l’OFAG, l’OSAV et l’OFSP203, qui suit toute la
+d’information central, commun à l’OFAG, l’OSAV et l’OFSP205, qui suit toute la
 chaîne alimentaire et vise à garantir la sécurité des denrées alimentaires, la sécurité
 des aliments pour animaux, la santé des animaux, la protection des animaux et une
 production primaire irréprochable.
 
-201
+203
 
 La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
 l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
-202 Concerne la division Sécurité des denrées alimentaires de l’OFSP, intégrée à l’Office
+204 Concerne la division Sécurité des denrées alimentaires de l’OFSP, intégrée à l’Office
 fédéral de la sécurité alimentaire et des affaires vétérinaires de l’OSAV depuis le
 1er janv. 2014.
-203 Concerne la division Sécurité des denrées alimentaires de l’OFSP, intégrée à l’Office
+205 Concerne la division Sécurité des denrées alimentaires de l’OFSP, intégrée à l’Office
 fédéral de la sécurité alimentaire et des affaires vétérinaires de l’OSAV, depuis le
 1er janv. 2014.
 
-55
+56
+
+L sur l’agriculture
 
 910.1
-
-Promotion de l’agriculture en général
 
 3 Le
 
@@ -4037,7 +4090,7 @@ animaux, la protection des animaux et une production primaire irréprochable;
 
 b.
 
-l’OFSP204: pour garantir la sécurité des denrées alimentaires, l’hygiène des
+l’OFSP206: pour garantir la sécurité des denrées alimentaires, l’hygiène des
 denrées alimentaires et la protection des consommateurs contre la tromperie;
 
 c.
@@ -4052,9 +4105,6 @@ des tiers chargés de tâches d’exécution.
 5 Dans le cadre de leurs tâches légales, les services et les personnes suivants peuvent
 
 accéder en ligne aux données enregistrées dans le système d’information:
-
-204
-
 a.
 
 l’OSAV: pour garantir la sécurité des denrées alimentaires, l’hygiène des
@@ -4063,7 +4113,7 @@ animaux, la protection des animaux et une production primaire irréprochable;
 
 b.
 
-l’OFSP205: pour garantir la sécurité des denrées alimentaires, l’hygiène des
+l’OFSP207: pour garantir la sécurité des denrées alimentaires, l’hygiène des
 denrées alimentaires et la protection des consommateurs contre la tromperie;
 
 c.
@@ -4090,20 +4140,22 @@ g.
 
 les tiers qui disposent d’une procuration de l’exploitant.
 
+206
+
 Concerne la division Sécurité des denrées alimentaires de l’OFSP, intégrée à l’Office
 fédéral de la sécurité alimentaire et des affaires vétérinaires de l’OSAV, depuis le
 1er janv. 2014.
-205 Concerne la division Sécurité des denrées alimentaires de l’OFSP, intégrée à l’Office
+207 Concerne la division Sécurité des denrées alimentaires de l’OFSP, intégrée à l’Office
 fédéral de la sécurité alimentaire et des affaires vétérinaires de l’OSAV, depuis le
 1er janv. 2014.
 
-56
-
-L sur l’agriculture
-
-Art. 165e
+57
 
 910.1
+
+Promotion de l’agriculture en général
+
+Art. 165e
 
 Système d’information géographique
 
@@ -4115,7 +4167,7 @@ d’exécution de la Confédération et des cantons prévues par la présente lo
 et d’autres données pour l’exécution de tâches avec référence spatiale.
 3 L’accès aux données et leur utilisation se fondent sur les dispositions de la loi du
 
-5 octobre 2007 sur la géoinformation206.
+5 octobre 2007 sur la géoinformation208.
 Art. 165f
 
 Système d’information centralisé relatif aux flux
@@ -4158,7 +4210,9 @@ Dispositions d’exécution
 Le Conseil fédéral règle en particulier, pour les systèmes d’information visés aux
 art. 165c à 165f:
 
-206
+208
+
+58
 
 a.
 
@@ -4190,12 +4244,11 @@ les délais de conservation et de destruction;
 
 RS 510.62
 
-57
+L sur l’agriculture
 
-910.1
 h.
 
-Promotion de l’agriculture en général
+910.1
 
 l’archivage.
 
@@ -4207,7 +4260,7 @@ Art. 165h
 1 Les droits sur les biens immatériels créés dans l’exercice de leur activité profes-
 
 sionnelle par des personnes ayant des rapports de travail au sens de la loi du 24 mars
-2000 sur le personnel de la Confédération (LPers)207 avec l’OFAG ou les stations de
+2000 sur le personnel de la Confédération (LPers)209 avec l’OFAG ou les stations de
 recherches appartiennent à la Confédération; les droits d’auteur ne sont pas concernés par cette disposition.
 2 Les droits exclusifs d’utilisation des logiciels créés par les personnes visées à
 
@@ -4232,28 +4285,28 @@ organisations et des entreprises mentionnées à l’art. 180.
 
 instance relatives à l’application de la présente loi et de ses dispositions d’exécution
 peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral, à
-l’exception des décisions cantonales portant sur des améliorations structurelles.208
+l’exception des décisions cantonales portant sur des améliorations structurelles.210
 2bis Avant de statuer sur les recours contre les décisions concernant l’importation,
 
 l’exportation et la mise sur le marché de produits phytosanitaires, le Tribunal administratif fédéral consulte les organes d’évaluation qui ont participé à la procédure
-devant l’autorité précédente.209
+devant l’autorité précédente.211
 
-207
-208
+209
+210
 
 RS 172.220.1
 Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-209 Introduit par le ch. II 4 de l’annexe à la loi du 15 déc. 2000 sur les produits chimiques
+211 Introduit par le ch. II 4 de l’annexe à la loi du 15 déc. 2000 sur les produits chimiques
 (RO 2004 4763; FF 2000 623). Nouvelle teneur selon le ch. 125 de l’annexe à la loi du
 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197;
 FF 2001 4000).
 
-58
-
-L sur l’agriculture
+59
 
 910.1
+
+Promotion de l’agriculture en général
 
 3 L’office compétent a qualité pour faire usage des voies de recours prévues par les
 
@@ -4263,7 +4316,7 @@ d’exécution.
 4 Les autorités cantonales notifient leur décision sans retard et sans frais à l’office
 
 compétent. Le Conseil fédéral peut prévoir des dérogations.
-Art. 167210
+Art. 167212
 Art. 168
 
 Procédure d’opposition
@@ -4307,30 +4360,30 @@ f.
 l’exécution par substitution aux frais du contrevenant ou de l’organisation
 responsable;
 
-g.211 le séquestre;
-h.212 l’astreinte à payer un montant de 10 000 francs au plus.
+g.213 le séquestre;
+h.214 l’astreinte à payer un montant de 10 000 francs au plus.
 2 Si des produits sont mis en circulation ou des contributions demandées ou perçues
 
 illégalement, il peut être prélevé un montant ne dépassant pas la recette brute des
 produits mis illégalement en circulation ou le montant des contributions illégalement
-demandées ou perçues.213
-210
+demandées ou perçues.215
+212
 
 Abrogé par le ch. I de la LF du 22 mars 2013, avec effet au 1er janv. 2014
 (RO 2013 3463 3863; FF 2012 1857).
-211 Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
+213 Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 4217; FF 2002 4395 6735).
-212 Introduite par le ch. I de la LF du 20 juin 2003 (RO 2003 4217; FF 2002 4395 6735).
+214 Introduite par le ch. I de la LF du 20 juin 2003 (RO 2003 4217; FF 2002 4395 6735).
 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
-213 Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008
+215 Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6095; FF 2006 6027)
 
-59
+60
+
+L sur l’agriculture
 
 910.1
-
-Promotion de l’agriculture en général
 
 3 En vue du rétablissement d’une situation conforme au droit, les mesures supplé-
 
@@ -4350,7 +4403,7 @@ garde publique contre d’éventuels risques liés à des produits;
 
 d.
 
-la neutralisation, la confiscation ou la destruction des produits.214
+la neutralisation, la confiscation ou la destruction des produits.216
 
 Art. 170
 
@@ -4365,10 +4418,10 @@ rant a violé les dispositions.
 2bis En cas de non-respect des dispositions de la législation sur la protection des
 
 eaux, de l’environnement et des animaux applicables à la production agricole, les
-réductions et les refus peuvent concerner tous les types de paiements directs.215
+réductions et les refus peuvent concerner tous les types de paiements directs.217
 3 Le Conseil fédéral règle les réductions applicables en cas de violation de disposi-
 
-tions relatives aux paiements directs et à la production végétale.216
+tions relatives aux paiements directs et à la production végétale.218
 Art. 171
 
 Restitution de contributions
@@ -4379,7 +4432,7 @@ charges ou les conditions ne sont plus respectées, la restitution totale ou par
 la contribution est exigée.
 2 Les contributions et les avantages pécuniaires indûment obtenus doivent être restitués ou compensés, indépendamment de l’application des dispositions pénales.
 
-Art. 171a217
+Art. 171a219
 
 Opérations de compensation réalisées par des entreprises ayant une
 position dominante
@@ -4389,30 +4442,30 @@ position dominante
 compensation réalisées par des entreprises ayant une position dominante qui lient la
 prise en charge de marchandises et de services à prix surfait à la conclusion du
 contrat constituent en tout état de cause une pratique illicite au sens de l’art. 7 de la
-214
+216
 
 Introduit par le ch. I de la LF du 22 juin 2007 (RO 2007 6095; FF 2006 6027). Nouvelle
 teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3463 3863; FF 2012 1857).
-215 Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014
+217 Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3463 3863; FF 2012 1857).
-216 Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008
+218 Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6095; FF 2006 6027)
-217 Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008
+219 Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6095; FF 2006 6027)
 
-60
-
-L sur l’agriculture
+61
 
 910.1
 
-loi du 6 octobre 1995 sur les cartels218 et seront sanctionnées conformément aux
+Promotion de l’agriculture en général
+
+loi du 6 octobre 1995 sur les cartels220 et seront sanctionnées conformément aux
 art. 49a ou 50 de ladite loi.
 2 Le prix est présumé surfait au sens de l’al. 1 lorsqu’il diverge notablement du prix
 
 de marchandises ou services comparables dans le champ d’application territorial de
-l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles219.
+l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles221.
 3 Les art. 8 et 31 de la loi du 6 octobre 1995 sur les cartels ne s’appliquent pas aux
 
 procédures intentées dans les cas visés à l’al. 1 par les autorités en matière de concurrence.
@@ -4421,7 +4474,7 @@ Chapitre 3
 
 Dispositions pénales
 
-Art. 172220
+Art. 172222
 
 Délits et crimes
 
@@ -4435,26 +4488,28 @@ l’art. 63.
 2 Celui qui agit par métier est poursuivi d’office. La peine est une peine privative de
 
 liberté de cinq ans au plus ou une peine pécuniaire. En cas de peine privative de
-liberté, une peine pécuniaire est également prononcée.221
+liberté, une peine pécuniaire est également prononcée.223
 Art. 173
 
 Contraventions
 
 1 Si l’acte n’est pas punissable plus sévèrement en vertu d’une autre disposition, est
 
-puni d’une amende de 40 000 francs au plus celui qui, intentionnellement:222
-a.223 enfreint les dispositions relatives à l’identité visuelle commune ou usurpe
+puni d’une amende de 40 000 francs au plus celui qui, intentionnellement:224
+a.225 enfreint les dispositions relatives à l’identité visuelle commune ou usurpe
 ladite identité, que la Confédération fixe en vertu de l’art. 12, al. 3;
-abis.224enfreint les dispositions en matière de désignation des produits reconnues
+abis.226enfreint les dispositions en matière de désignation des produits reconnues
 ou édictées en vertu des art. 14, al. 1, let. a à c, e et f, et 15;
 
-218
-219
 220
 221
 222
 223
 224
+225
+226
+
+62
 
 RS 251
 RS 0.916.026.81
@@ -4469,21 +4524,19 @@ Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
 Introduite par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3463 3863; FF 2012 1857).
 
-61
+L sur l’agriculture
 
 910.1
 
-Promotion de l’agriculture en général
-
-ater.225 enfreint les dispositions sur l’utilisation des signes officiels édictées en vertu de l’art. 14, al. 4;
-b.226 enfreint les dispositions concernant la déclaration de produits issus de modes
+ater.227 enfreint les dispositions sur l’utilisation des signes officiels édictées en vertu de l’art. 14, al. 4;
+b.228 enfreint les dispositions concernant la déclaration de produits issus de modes
 de production interdits en Suisse qui sont édictées en vertu de l’art. 18, al. 1;
 c.
 
 refuse de donner des renseignements ou donne des indications fausses ou
 incomplètes lors des relevés prévus aux art. 27 et 185;
 
-cbis.227 ne se conforme pas aux exigences visées à l’art. 27a, al. 1, ou ne se soumet pas au régime d’autorisation institué en vertu de l’art. 27a, al. 2, ou aux
+cbis.229 ne se conforme pas aux exigences visées à l’art. 27a, al. 1, ou ne se soumet pas au régime d’autorisation institué en vertu de l’art. 27a, al. 2, ou aux
 mesures ordonnées;
 d.
 
@@ -4494,35 +4547,33 @@ e.
 
 produit ou commercialise du lait ou des produits laitiers en violation de dispositions ou de décisions de la Confédération découlant de la présente loi;
 
-f.228 plante des vignes sans autorisation, ne respecte pas les dispositions sur le
+f.230 plante des vignes sans autorisation, ne respecte pas les dispositions sur le
 classement ou n’observe pas ses obligations relatives au commerce du vin;
 g.
 
 enfreint l’art. 145, relatif à l’insémination artificielle;
 
-gbis.229 ne respecte pas les conditions fixées en vertu de l’art. 146 concernant
+gbis.231 ne respecte pas les conditions fixées en vertu de l’art. 146 concernant
 l’importation d’animaux d’élevage, de semence, d’ovules et d’embryons;
-gter.230 enfreint les dispositions édictées en vertu de l’art. 146a concernant l’élevage, l’importation et la mise en circulation d’animaux de rente génétiquement modifiés;
-gquater.231 contrevient aux mesures de précaution ordonnées en vertu de
+gter.232 enfreint les dispositions édictées en vertu de l’art. 146a concernant l’élevage, l’importation et la mise en circulation d’animaux de rente génétiquement modifiés;
+gquater.233 contrevient aux mesures de précaution ordonnées en vertu de
 l’art. 148a;
 h.
 
 enfreint les dispositions relatives à la protection des plantes utiles et édictées
 en vertu des art. 151, 152 ou 153;
 
-i.232 n’observe pas les instructions d’utilisation visées à l’art. 159, al. 2, ou les
+i.234 n’observe pas les instructions d’utilisation visées à l’art. 159, al. 2, ou les
 prescriptions d’utilisation visées à l’art. 159a;
 
-225
-226
 227
 228
 229
 230
 231
 232
-
-62
+233
+234
 
 Introduite par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3463 3863; FF 2012 1857).
@@ -4541,18 +4592,20 @@ Introduite par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv.
 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
 
-L sur l’agriculture
+63
 
 910.1
 
-k.233 produit, importe, stocke, transporte, met en circulation, offre ou vante sans
+Promotion de l’agriculture en général
+
+k.235 produit, importe, stocke, transporte, met en circulation, offre ou vante sans
 homologation des moyens de production soumis à homologation en vertu de
 l’art. 160, administre aux animaux des antibiotiques et des substances similaires comme stimulateurs de performance ou contrevient à l’obligation d’en
 annoncer l’utilisation à des fins thérapeutiques prévue à l’art. 160, al. 8;
-kbis.234 produit, importe, stocke, transporte, met en circulation, offre ou vante des
+kbis.236 produit, importe, stocke, transporte, met en circulation, offre ou vante des
 moyens de production sans être homologué ou enregistré par le service compétent;
-kter.235 enfreint les dispositions édictées en vertu de l’art. 161 concernant l’étiquetage et l’emballage des moyens de production;
-kquater.236 importe, stocke, transporte, met en circulation, offre ou recommande
+kter.237 enfreint les dispositions édictées en vertu de l’art. 161 concernant l’étiquetage et l’emballage des moyens de production;
+kquater.238 importe, stocke, transporte, met en circulation, offre ou recommande
 des moyens de production interdits en vertu de l’art. 159a;
 l.
 
@@ -4572,7 +4625,7 @@ manque à l’obligation de renseigner prévue à l’art. 183.
 3 Si l’acte n’est pas punissable plus sévèrement en vertu d’une autre disposition, est
 puni d’une amende de 5000 francs au plus celui qui, intentionnellement:
 
-a.237 …
+a.239 …
 b.
 
 contrevient à une disposition d’exécution dont la violation a été déclarée
@@ -4587,14 +4640,16 @@ Art. 174
 Personnes morales et communautés
 
 Lorsque l’infraction est commise par une personne morale ou par une communauté,
-les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif238
+les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif240
 sont applicables.
-233
-234
 235
 236
 237
 238
+239
+240
+
+64
 
 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
@@ -4608,12 +4663,11 @@ Abrogée par le ch. I de la LF du 22 juin 2007, avec effet au 1er janv. 2008
 (RO 2007 6095; FF 2006 6027).
 RS 313.0
 
-63
+L sur l’agriculture
 
-910.1
 Art. 175
 
-Promotion de l’agriculture en général
+910.1
 
 Poursuite pénale
 
@@ -4623,17 +4677,17 @@ Poursuite pénale
 sit des marchandises est poursuivi et puni conformément à la législation douanière.
 Dans les cas de fraude de très peu de gravité qui concernent l’administration des
 contingents d’importation de produits agricoles, il peut être renoncé à une procédure
-pénale.239
+pénale.241
 3 Si une action constitue aussi bien une infraction au sens de l’al. 2 qu’une infraction
 
 dont la poursuite pénale relève de l’Administration fédérale des douanes, la peine
 prévue pour le délit le plus grave est prononcée; elle peut être augmentée de manière
-appropriée.240
+appropriée.242
 Art. 176
 
 Exclusion des art. 37 à 39 de la loi sur les subventions
 
-Les art. 37 à 39 de la loi du 5 octobre 1990 sur les subventions241 concernant les
+Les art. 37 à 39 de la loi du 5 octobre 1990 sur les subventions243 concernant les
 délits, l’obtention frauduleuse d’un avantage et la poursuite pénale ne sont pas
 applicables.
 
@@ -4654,7 +4708,7 @@ loi ne réglemente autrement cette compétence.
 
 technique ou administratif au DEFR ou à ses services et à des offices qui lui sont
 subordonnés.
-Art. 177a242
+Art. 177a244
 
 Conventions internationales
 
@@ -4666,21 +4720,21 @@ produits agricoles.
 conclure, avec des autorités agricoles étrangères, des instituts de recherches de droit
 public ou des organisations internationales, des conventions de nature technique
 portant notamment sur:
-239
+241
 
 Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 4217; FF 2002 4395 6735).
-240 Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014
+242 Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3463 3863; FF 2012 1857).
-241 RS 616.1
-242 Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
+243 RS 616.1
+244 Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4217; FF 2002 4395 6735).
 
-64
-
-L sur l’agriculture
+65
 
 910.1
+
+Promotion de l’agriculture en général
 
 a.
 
@@ -4722,7 +4776,7 @@ g.
 
 des projets réalisés dans le cadre de la recherche agronomique internationale.
 
-Art. 177b243
+Art. 177b245
 
 Prestations commerciales
 
@@ -4755,16 +4809,16 @@ Cantons
 
 n’incombe pas à la Confédération.
 2 Ils arrêtent les dispositions d’exécution nécessaires et les communiquent au DEFR.
-243
+245
+
+66
 
 Introduit par le ch. 5 de l’annexe à la LF du 18 juin 2010, en vigueur depuis le
 1er janv. 2011 (RO 2010 5003; FF 2009 6525).
 
-65
+L sur l’agriculture
 
 910.1
-
-Promotion de l’agriculture en général
 
 3 Ils désignent les autorités ou les organisations compétentes pour exécuter la loi et
 
@@ -4776,7 +4830,7 @@ les arrête provisoirement.
 
 utilisent des données de base définies, enregistrent les surfaces nécessaires et leur
 utilisation ainsi que les autres objets nécessaires dans le système d’information
-géographique visé à l’art. 165e et calculent les contributions pour chaque exploitation au moyen de ces données.244
+géographique visé à l’art. 165e et calculent les contributions pour chaque exploitation au moyen de ces données.246
 Art. 179
 
 Haute surveillance de la Confédération
@@ -4784,7 +4838,7 @@ Haute surveillance de la Confédération
 1 Le Conseil fédéral surveille l’exécution de la loi par les cantons.
 2 La Confédération peut réduire les contributions ou refuser leur octroi à un canton
 
-qui n’exécute pas la loi ou l’exécute de manière incorrecte.245 Cela vaut également
+qui n’exécute pas la loi ou l’exécute de manière incorrecte.247 Cela vaut également
 lorsqu’il n’a pas été fait usage du droit de recours visé à l’art. 166, al. 3.
 Art. 180
 
@@ -4808,27 +4862,27 @@ Contrôle
 
 1 Les organes d’exécution ordonnent les mesures de contrôle et les enquêtes néces-
 
-saires à l’application de la présente loi, de ses dispositions d’exécution ou des décisions qui en découlent.246
+saires à l’application de la présente loi, de ses dispositions d’exécution ou des décisions qui en découlent.248
 1bis Le Conseil fédéral peut édicter des dispositions afin de garantir, dans l’exécution
 de la présente loi et d’autres lois concernant l’agriculture, une activité de contrôle
 homogène, commune et coordonnée ainsi que l’échange d’informations pertinentes
-entre les organes de contrôle compétents.247
-244
+entre les organes de contrôle compétents.249
+246
 
 Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3463 3863; FF 2012 1857).
-245 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le
+247 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
-246 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le
+248 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
-247 Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008
+249 Introduit par le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6095; FF 2006 6027)
 
-66
-
-L sur l’agriculture
+67
 
 910.1
+
+Promotion de l’agriculture en général
 
 2 Toute personne, entreprise ou organisation dont le comportement illicite provoque,
 
@@ -4853,35 +4907,37 @@ les analyses de contrôle;
 
 d.
 
-les contrôles des aliments pour animaux.248
+les contrôles des aliments pour animaux.250
 
 5 Il peut prévoir que l’importateur doit payer un émolument pour des contrôles
 
 spéciaux requis en raison de risques connus ou émergents en rapport avec certains
-moyens de production agricole ou certains végétaux.249
+moyens de production agricole ou certains végétaux.251
 6 Il peut prévoir d’autres émoluments dans la mesure où la Suisse s’est engagée en
 
-vertu d’un traité international à en prélever.250
-Art. 182251
+vertu d’un traité international à en prélever.252
+Art. 182253
 
 Répression des fraudes
 
 1 Le Conseil fédéral coordonne l’exécution de la loi du 9 octobre 1992 sur les den-
 
-rées alimentaires252, de la loi du 18 mars 2005 sur les douanes253 et de la présente
-loi; il peut exiger des renseignements auprès de l’Administration fédérale des contributions.254
+rées alimentaires254, de la loi du 18 mars 2005 sur les douanes255 et de la présente
+loi; il peut exiger des renseignements auprès de l’Administration fédérale des contributions.256
 2 Le Conseil fédéral institue un service central chargé de détecter les fraudes dans les
 
 domaines suivants:
 
-248
-249
 250
 251
 252
-
 253
 254
+
+255
+256
+
+68
 
 a.
 
@@ -4911,13 +4967,11 @@ RS 631.0
 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
 
-67
+L sur l’agriculture
+
+Art. 183257
 
 910.1
-
-Promotion de l’agriculture en général
-
-Art. 183255
 
 Obligation de renseigner
 
@@ -4928,7 +4982,7 @@ pour examen les pièces justificatives demandées, de leur accorder l’accès �
 exploitation, à ses locaux commerciaux et à ses entrepôts, de les laisser consulter ses
 documents comptables et sa correspondance et de tolérer le prélèvement
 d’échantillons.
-Art. 184256
+Art. 184258
 
 Collaboration entre autorités
 
@@ -4937,7 +4991,7 @@ s’entraident et échangent toutes les informations utiles à l’accomplisseme
 tâches.
 Art. 185
 
-Données indispensables à l’exécution de la loi, suivi et évaluation257
+Données indispensables à l’exécution de la loi, suivi et évaluation259
 
 1 Afin de disposer des éléments indispensables à l’exécution de la loi et au contrôle
 
@@ -4960,8 +5014,8 @@ la contribution à l’appréciation des incidences de l’activité agricole su
 ressources naturelles et sur l’entretien du paysage rural.
 
 1bis Elle effectue un suivi de la situation économique, écologique et sociale de
-l’agriculture et des prestations d’intérêt public fournies par l’agriculture.258
-1ter Elle évalue l’efficacité des mesures prises en vertu de la présente loi.259
+l’agriculture et des prestations d’intérêt public fournies par l’agriculture.260
+1ter Elle évalue l’efficacité des mesures prises en vertu de la présente loi.261
 2 Le Conseil fédéral peut prendre les dispositions nécessaires à l’harmonisation du
 
 relevé et de l’enregistrement des données, ainsi qu’à l’uniformisation de la statistique agricole.
@@ -4970,13 +5024,11 @@ relevé et de l’enregistrement des données, ainsi qu’à l’uniformisation 
 les relevés et de tenir les registres. Il peut verser des indemnités à cet effet.
 4 L’organe fédéral compétent peut traiter les données relevées à des fins statistiques.
 
-255
-256
 257
 258
 259
-
-68
+260
+261
 
 Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
@@ -4989,11 +5041,13 @@ Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 
 Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3463 3863; FF 2012 1857).
 
-L sur l’agriculture
+69
 
 910.1
 
-5 et 6 …260
+Promotion de l’agriculture en général
+
+5 et 6 …262
 
 Art. 186
 
@@ -5008,34 +5062,36 @@ Dispositions transitoires
 
 Art. 187
 
-Dispositions transitoires concernant la loi sur l’agriculture261
+Dispositions transitoires concernant la loi sur l’agriculture263
 
 1 A l’exception des dispositions relatives à la procédure, les dispositions abrogées
 
 restent applicables aux faits survenus pendant qu’elles étaient en vigueur.
-2 à 9 …262
+2 à 9 …264
 10 L’obligation de prouver que les prestations écologiques requises sont fournies,
 prévue à l’art. 70, al. 2, sera applicable au plus tard cinq ans à compter de l’entrée en
 vigueur de la présente loi.
-11 à 13 …263
+11 à 13 …265
 14 Le Conseil fédéral édicte les dispositions concernant le retrait de l’avance consentie à l’organisme commun au sens de l’art. 1, al. 2, de la loi fédérale du 27 juin
-1969264 sur la commercialisation du fromage. Les départements et offices désignés à
+1969266 sur la commercialisation du fromage. Les départements et offices désignés à
 cet effet par le Conseil fédéral sont habilités à donner à l’organisme commun des
 directives sur la réalisation des actifs et sur les obligations à remplir; les prestations
 de la Confédération présupposent le respect de ces directives. Le choix des liquidateurs à nommer par l’organisme commun est soumis à approbation du département
 désigné à cette fin par le Conseil fédéral. La Confédération couvre le coût de la
 liquidation de l’organisme commun. Le Conseil fédéral veille à ce que les responsables de l’organisme commun ne retirent aucun profit de la liquidation; il décide
 également dans quelle mesure le capital-actions est remboursé.
-15 L’art. 55 n’entrera en vigueur que lorsque la loi du 20 mars 1959 sur le blé265 sera
+15 L’art. 55 n’entrera en vigueur que lorsque la loi du 20 mars 1959 sur le blé267 sera
 abrogée.
 
-260
-
-261
 262
+
 263
 264
 265
+266
+267
+
+70
 
 Introduits par le ch. I de la LF du 22 juin 2007 (RO 2007 6095; FF 2006 6027). Abrogés
 par le ch. I de la LF du 22 mars 2013, avec effet au 1er janv. 2014 (RO 2013 3463 3863;
@@ -5050,30 +5106,28 @@ Abrogés par le ch. I de la LF du 22 mars 2013, avec effet au 1er janv. 2014
 let. n]
 Cette loi a été abrogée avec effet au 1er juil. 2001.
 
-69
+L sur l’agriculture
 
 910.1
 
-Promotion de l’agriculture en général
-
-Art 187a266
-Art. 187b267
+Art 187a268
+Art. 187b269
 1à4
 
 Dispositions transitoires relatives à la modification du 20 juin 2003
 
-…268
+…270
 
 5 L’art. 138 entre en vigueur en même temps que la nouvelle loi du 13 décembre
 
-2002 sur la formation professionnelle269.
+2002 sur la formation professionnelle271.
 6 et 7
 
-…270
+…272
 
-8 …271
+8 …273
 
-Art. 187c272
+Art. 187c274
 
 Dispositions transitoires relatives à la modification du 22 juin 2007
 
@@ -5081,9 +5135,9 @@ Dispositions transitoires relatives à la modification du 22 juin 2007
 
 l’ancien droit. Ils peuvent être remis aux consommateurs jusqu’à épuisement des
 stocks.
-2 …273
+2 …275
 
-Art. 187d274
+Art. 187d276
 
 Dispositions transitoires de la modification du 22 mars 2013
 
@@ -5094,22 +5148,20 @@ méthode doit montrer si une plante génétiquement modifiée peut offrir des av
 pour la production, les consommateurs et l’environnement par rapport au produit
 agricole et aux moyens de production conventionnels. Sur la base de la méthode élaborée, le Conseil fédéral établit un bilan du rapport coût/bénéfice des plantes
 génétiquement modifiées existant en Suisse au moment de l’entrée en vigueur de la
-modification du 22 mars 2013 de la présente loi275.
+modification du 22 mars 2013 de la présente loi277.
 
-266
-
-267
 268
+
 269
 270
 271
-
 272
 273
+
 274
 275
-
-70
+276
+277
 
 Introduit par le ch. III de la LF du 24 mars 2000 sur l’abrogation de la loi sur le blé,
 (RO 2001 1539; FF 1999 8599). Abrogé par le ch. I de la LF du 22 mars 2013, avec effet
@@ -5132,9 +5184,11 @@ Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 
 (RO 2013 3463 3863; FF 2012 1857).
 RO 2013 3463
 
-L sur l’agriculture
+71
 
 910.1
+
+Promotion de l’agriculture en général
 
 2 Le Conseil fédéral définit, d’ici à fin 2014, en collaboration avec les cantons et les
 branches, les objectifs et stratégies en matière de dépistage et de surveillance des
@@ -5166,89 +5220,86 @@ Référendum et entrée en vigueur
 Art. 188
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-3 Les art. 40 à 42 sont applicables jusqu’au 31 décembre 2008.276
+3 Les art. 40 à 42 sont applicables jusqu’au 31 décembre 2008.278
 
-Date de l’entrée en vigueur:277 1er janvier 1999
+Date de l’entrée en vigueur:279 1er janvier 1999
 Art. 28 à 45 et let. l à n de l’annexe: 1er mai 199
 Art. 160 al. 7 et ch. 7 de l’annexe: 1er août 1999
 
-276
+278
 
 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
-277 ACF du 7 déc. 1998
+279 ACF du 7 déc. 1998
 
-71
+72
+
+L sur l’agriculture
 
 910.1
-
-Promotion de l’agriculture en général
-
 Annexe
 
 Abrogation et modification du droit en vigueur
 Abrogation du droit en vigueur
 Sont abrogés:
 
-278
-279
 280
-
 281
 282
+
 283
 284
 285
 286
 287
 288
-
-72
+289
+290
 
 a.
 
 l’arrêté fédéral du 20 juin 1939 allouant une subvention aux cantons de
-Schwyz et de Glaris pour la construction de la route du Pragel entre Hinterthal et Vorauen278;
+Schwyz et de Glaris pour la construction de la route du Pragel entre Hinterthal et Vorauen280;
 
 b.
 
 l’arrêté fédéral du 25 septembre 1941 allouant une subvention au canton de
-Saint-Gall pour l’amélioration de la plaine du Rhin279;
+Saint-Gall pour l’amélioration de la plaine du Rhin281;
 
 c.
 
-la loi du 3 octobre 1951 sur l’agriculture280 281;
+la loi du 3 octobre 1951 sur l’agriculture282 283;
 
 d.
 
-la loi fédérale du 14 décembre 1979 instituant des contributions à l’exploitation agricole du sol dans des conditions difficiles282;
+la loi fédérale du 14 décembre 1979 instituant des contributions à l’exploitation agricole du sol dans des conditions difficiles284;
 
 e.
 
 l’arrêté fédéral du 28 mars 1952 concernant l’allocation de subventions en
 faveur d’améliorations foncières imposées par des destructions dues aux
-éléments283;
+éléments285;
 
 f.
 
 la loi fédérale du 23 mars 1962 sur les crédits d’investissement dans
-l’agriculture et l’aide aux exploitations paysannes284;
+l’agriculture et l’aide aux exploitations paysannes286;
 
 g.
 
-l’arrêté du 23 juin 1989 sur le sucre285;
+l’arrêté du 23 juin 1989 sur le sucre287;
 
 h.
 
-l’arrêté du 19 juin 1992 sur la viticulture286;
+l’arrêté du 19 juin 1992 sur la viticulture288;
 
 i.
 
-la loi du 15 juin 1962 sur la vente des bestiaux287;
+la loi du 15 juin 1962 sur la vente des bestiaux289;
 
 k.
 
-la loi fédérale du 28 juin 1974 instituant une contribution aux frais des détenteurs de bétail de la région de montagne et de la région préalpine des collines288;
+la loi fédérale du 28 juin 1974 instituant une contribution aux frais des détenteurs de bétail de la région de montagne et de la région préalpine des collines290;
 
 [RS 4 1094]
 [RS 4 1042]
@@ -5270,33 +5321,37 @@ ch. 52, 1993 325 ch. 13]
 [RO 1974 2063, 1980 679 art. 12, 1983 488, 1991 857 app. ch. 30, 1992 2104 ch. II 2,
 1997 1190 ch. II 3]
 
-L sur l’agriculture
+73
 
 910.1
 
-l’arrêté du 29 septembre 1953 sur le statut du lait289;
+Promotion de l’agriculture en général
+
+l’arrêté du 29 septembre 1953 sur le statut du lait291;
 
 l.
 
-m. l’arrêté du 16 décembre 1988 sur l’économie laitière290;
+m. l’arrêté du 16 décembre 1988 sur l’économie laitière292;
 n.
 
-la loi fédérale du 27 juin 1969 sur la commercialisation du fromage (Réglementation du marché du fromage)291;
+la loi fédérale du 27 juin 1969 sur la commercialisation du fromage (Réglementation du marché du fromage)293;
 
 o.
 
 la loi fédérale du 21 décembre 1960 sur les marchandises à prix protégés et
-la caisse de compensation des prix des œufs et des produits à base d’œufs292.
+la caisse de compensation des prix des œufs et des produits à base d’œufs294.
 
 Modification du droit en vigueur
-…293
+…295
 
-289
-
-290
 291
+
 292
 293
+294
+295
+
+74
 
 [RO 1953 1132, 1957 573 ch. II al. 2, 1962 926, 1969 1077, 1971 1597, 1974 1857
 annexe ch. 29, 1979 1414, 1989 504 art. 33 let. c, 1992 288 annexe ch. 54, 1994 1648,
@@ -5306,11 +5361,3 @@ annexe ch. 29, 1979 1414, 1989 504 art. 33 let. c, 1992 288 annexe ch. 54, 1994 
 [RO 1969 1070, 1991 857 app. ch. 32, 1993 901 annexe ch. 28]
 [RO 1961 269, 1987 2324, 1993 901 annexe ch. 30, 1995 2097]
 Les mod. peuvent être consultées au RO 1998 3033.
-
-73
-
-910.1
-
-74
-
-Promotion de l’agriculture en général
