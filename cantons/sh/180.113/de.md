@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "180.113"
 title: "Verordnung über die Arbeitszeit des Staatspersonals"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/74729/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/74731/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14814"
 format: "pdf"
 ---
@@ -221,7 +221,7 @@ Vollzeitbeschäftigte bekannt.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2019
 
 5
 
@@ -285,10 +285,10 @@ Abwesenheiten
 
 1
 Persönliche Verrichtungen gelten grundsätzlich nicht als Arbeitszeit.
-2
-… 2)
+2 Arzt- und Zahnarztbesuche sowie Therapien gelten nicht als Arbeitszeit. Für Arztbesuche und Therapien als Folge von Berufsunfällen wird die benötigte Zeit als Arbeitszeit angerechnet; sie sind
+nach Möglichkeit auf Randzeiten zu legen. 2)
 3 Folgende Abwesenheiten gelten als Arbeitszeit: Ferien, bezahlter
-Urlaub, Kurzurlaub gemäss § 40 der Personalverordnung, Krankheit, Unfall, Militärdienst, Zivildienst und andere bezahlte Dienstpflichten gemäss § 45 der Personalverordnung.
+Urlaub, Kurzurlaub gemäss § 40 der Personalverordnung, Krank-
 
 Schaffhauser Rechtsbuch 1997
 
@@ -296,6 +296,7 @@ Arbeitszeitverordnung
 
 180.113
 
+heit, Unfall, Militärdienst, Zivildienst und andere bezahlte Dienstpflichten gemäss § 45 der Personalverordnung.
 4 Für diese Abwesenheiten ist die Arbeitszeit jeweils auf Grund der
 täglichen Sollarbeitszeit zu erfassen. Bei Krankheit wird die geplante Arbeitszeit erfasst. Wenn durch ärztliches Zeugnis der Beschäftigungsgrad reduziert wird, darf die Summe der für Abwesenheiten
 gutgeschriebenen sowie der geleisteten Arbeitszeit pro Woche die
@@ -304,7 +305,6 @@ wöchentliche Sollarbeitszeit nicht übersteigen.
 einschliesslich Reisezeit sind mit der effektiven Zeit, jedoch im Maximum mit der Sollarbeitszeit zu erfassen.
 6 Der zuständige Personaldienst kann Richtlinien zur Zeiterfassung
 erlassen.
-
 § 13
 1 Die Erfassung der Arbeitszeit erfolgt in der Regel mit technischen
 Zeiterfassung
@@ -312,13 +312,12 @@ Mitteln. Wo dies aus organisatorischen oder wirtschaftlichen Grün- und individu
 zulässig.
 2
 Zu erfassen sind jeder Arbeitsbeginn und jedes Arbeitsende sowie Arbeitsunterbrüche mit Ausnahme bezahlter Pausen. Dienstliche und andere bezahlte Abwesenheiten, an Samstagen, Sonnund Feiertagen sowie ausserhalb des Tagesrahmens oder des Arbeitsplatzes geleistete Arbeitszeit kann mit Zustimmung der vorgesetzten Stelle auf den Arbeitszeitsaldo angerechnet werden.
-3
-Für alle Mitarbeiterinnen und Mitarbeiter wird ein individuelles Arbeitszeitkonto geführt. Die Information der Mitarbeiterinnen und
+3 Für alle Mitarbeiterinnen und Mitarbeiter wird ein individuelles Arbeitszeitkonto geführt. Die Information der Mitarbeiterinnen und
 Mitarbeiter über den Stand des Arbeitszeitkontos ist sicherzustellen.
-4 Korrekturen in der Zeiterfassung müssen von der vorgesetzten
+4
+Korrekturen in der Zeiterfassung müssen von der vorgesetzten
 Stelle genehmigt werden.
-5
-Missbräuche bei der Zeiterfassung werden geahndet. Angeordnet
+5 Missbräuche bei der Zeiterfassung werden geahndet. Angeordnet
 werden können insbesondere Einschränkungen bei der Arbeitszeitgestaltung und Massnahmen nach Art. 41 des Personalgesetzes.
 6 Der zuständige Personaldienst kann Einblick nehmen in das Arbeitszeitkonto.
 
@@ -326,12 +325,10 @@ werden können insbesondere Einschränkungen bei der Arbeitszeitgestaltung und M
 1 Geeignete Dienststellen können mit Zustimmung des zuständigen
 LeistungsDepartementes oder des Obergerichtes eine Zeit- und Leistungser- erfassung
 fassung führen.
-2
-Das Finanzdepartement kann dazu Richtlinien erlassen.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2019
 
 7
 
@@ -339,13 +336,16 @@ Schaffhauser Rechtsbuch 1997
 
 Arbeitszeitverordnung
 
+2
+
+Das Finanzdepartement kann dazu Richtlinien erlassen.
+
 5. Abschnitt: Überstunden
 § 15
 Definition der
 Überstundenarbeit
 
-1
-Überstundenarbeit ist bei Mitarbeiterinnen und Mitarbeitern mit
+1 Überstundenarbeit ist bei Mitarbeiterinnen und Mitarbeitern mit
 flexibler Arbeitszeit die
 a) über den nicht übertragbaren Zeitsaldo hinaus angeordnete Arbeitszeit;
 b) an Samstagen, Sonntagen, Feiertagen gemäss § 33 der Personalverordnung und vom Regierungsrat beschlossenen Vorholtagen und an den übrigen Tagen zwischen 20.00 Uhr und
@@ -369,10 +369,11 @@ Abgeltung
 
 8
 
-1 Über Leistung und Kompensation von Überstunden führt die vorgesetzte Stelle Kontrolle. Überstundenarbeit wird bei der Zeiterfassung separat ausgewiesen.
+Über Leistung und Kompensation von Überstunden führt die vorgesetzte Stelle Kontrolle. Überstundenarbeit wird bei der Zeiterfassung separat ausgewiesen.
 2 Überstunden sind grundsätzlich durch Freizeit von gleicher Dauer
 zu kompensieren. Die Kompensation und ausnahmsweise Entschädigung richtet sich nach § 34 der Personalverordnung, soweit
 nichts anderes geregelt ist.
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -403,10 +404,11 @@ Inkrafttreten
 
 Fussnoten:
 1) Amtsblatt 2010, S. 1759.
-2) Aufgehoben durch RRB vom 8. September 2015, in Kraft getreten am 1. Januar 2016 (Amtsblatt 2015, S. 1279).
+2) Fassung gemäss RRB vom 14. August 2018, in Kraft getreten am
+1. Januar 2019 (Amtsblatt 2018, S. 2027).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2016
+1/2019
 
 9
