@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "419.11.1"
 title: "RÈGLEMENT d'application de la loi du 12 décembre 2007 sur la Haute école pédagogique"
 lang: "fr"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/135491/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/135493/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24217"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.08.2018 jusqu'au 31.12.2018 (Actuelle)
+Entrée en vigueur dès le 01.01.2019 (Actuelle)
 
 RÈGLEMENT
 419.11.1
@@ -1997,10 +1997,10 @@ praticiens formateurs.
 
 Art. 93
 
-Organisation
+Organisation 4
 
 1 La Commission s'organise elle-même ; elle adopte son propre règlement.
-2 Elle dispose d'un secrétariat dont les frais sont pris en charge par le département.
+2 Elle dispose d'un secrétariat dont les frais sont pris en charge par la HEP.
 
 Art. 94
 
@@ -2009,6 +2009,10 @@ Statut des membres 4
 1 Le président et les membres de la Commission exercent leur fonction à titre
 
 accessoire.
+
+2 Ils bénéficient d'une indemnité dont le montant est fixé par le Conseil d'Etat et qui est
+
+prise en charge par la HEP.
 
 Art. 95
 
