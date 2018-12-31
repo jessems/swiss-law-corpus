@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Ordinanza del 22 maggio 2002 concernente la libera circolazione delle persone tra la Svizzera e l'Unione europea e i suoi Stati membri, tra la Svizzera e il Regno Unito e tra gli Stati membri dell'Associazione europea di libero scambio (Ordinanza sulla libera circolazione delle persone, OLCP)"
 short: "OLCP"
 lang: "it"
-version: "2018-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20180915/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20180915-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,32 +18,22 @@ l’Unione europea1 e i suoi Stati membri nonché gli Stati
 membri dell’Associazione europea di libero scambio
 (Ordinanza sull’introduzione della libera circolazione delle persone,
 OLCP)
-del 22 maggio 2002 (Stato 15 settembre 2018)
+del 22 maggio 2002 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
-vista la legge federale del 16 dicembre 20052 sugli stranieri (LStr);
+vista la legge federale del 16 dicembre 20052 sugli stranieri e la loro integrazione
+(LStrI);
 in esecuzione dell’Accordo del 21 giugno 19993 tra la Confederazione Svizzera, da
-una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera
-circolazione delle persone (Accordo sulla libera circolazione delle persone);
-in esecuzione del Protocollo del 26 ottobre 20044 relativo all’estensione
-dell’Accordo sulla libera circolazione delle persone ai nuovi Stati membri della CE;
-in esecuzione del Protocollo del 27 maggio 20085 relativo all’estensione
-dell’Accordo sulla libera circolazione delle persone alla Bulgaria e alla Romania;
+una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone);
+in esecuzione del Protocollo del 26 ottobre 20044 relativo all’estensione dell’Accordo sulla libera circolazione delle persone ai nuovi Stati membri della CE;
+in esecuzione del Protocollo del 27 maggio 20085 relativo all’estensione dell’Accordo sulla libera circolazione delle persone alla Bulgaria e alla Romania;
 in esecuzione del Protocollo del 4 marzo 20166 relativo all’estensione dell’Accordo
 sulla libera circolazione delle persone alla Croazia;
-in esecuzione dell’accordo del 21 giugno 20017 di emendamento della Convenzione
-del 4 gennaio 19608 istitutiva dell’Associazione europea di libero scambio
-(Convenzione istitutiva dell’AELS),9
+in applicazione dell’Accordo del 21 giugno 20017 di emendamento della
+Convenzione del 4 gennaio 19608 istitutiva dell’Associazione europea di libero
+scambio (AELS) (Convenzione AELS),9
 ordina:
 
-Sezione 1: Oggetto e campo d’applicazione
-Art. 1
-
-Oggetto
-(art. 10 dell’Acc. sulla libera circolazione delle persone e art. 10 all. K della Conv. AELS)
-
-La presente ordinanza disciplina l’introduzione graduale della libera circolazione
-delle persone giusta le disposizioni dell’Accordo sulla libera circolazione delle persone e della Convenzione AELS, tenuto conto delle rispettive normative transitorie.
 RU 2002 1741
 1
 Nuova espr. giusta il n. I dell’O del 30 mar. 2011, in vigore dal 1° mag. 2011
@@ -57,21 +47,30 @@ RU 2006 995
 5
 RS 0.142.112.681.1
 6
-RS 2016 5251
+RU 2016 5251
 7
 RU 2003 2685
 8
 RS 0.632.31
 9
-Nuovo testo giusta il n. I dell’O del 21 dic. 2016, in vigore dal 1° gen. 2017
-(RU 2016 5113).
+Nuovo testo giusta il n. I dell’O del 7 dic. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4565).
 
 1
 
 142.203
-Art. 2
 
 Migrazione
+
+Sezione 1: Oggetto e campo d’applicazione
+Art. 1
+
+Oggetto
+(art. 10 dell’Acc. sulla libera circolazione delle persone e art. 10 all. K della Conv. AELS)
+
+La presente ordinanza disciplina l’introduzione graduale della libera circolazione
+delle persone giusta le disposizioni dell’Accordo sulla libera circolazione delle persone e della Convenzione AELS, tenuto conto delle rispettive normative transitorie.
+Art. 2
 
 Campo d’applicazione
 
@@ -104,10 +103,6 @@ dell’ordinanza del 24 ottobre 200715 sull’ammissione, il soggiorno e l’att
 
 controllo delle condizioni salariali e lavorative del Protocollo del 4 marzo 2016
 relativo all’estensione dell’Accordo sulla libera circolazione delle persone alla
-Croazia non si applicano ai cittadini della Croazia il cui statuto è disciplinato
-dall’articolo 43 capoverso 1 lettere e–h OASA.16
-3 …17
-4 …18
 10
 
 11
@@ -115,9 +110,6 @@ dall’articolo 43 capoverso 1 lettere e–h OASA.16
 13
 14
 15
-16
-17
-18
 
 2
 
@@ -133,17 +125,15 @@ Nuovo testo giusta il n. I dell’O del 13 mar. 2009, in vigore dal 1° giu. 200
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5533).
 RS 142.201
-Nuovo testo giusta il n. I dell’O del 21 dic. 2016, in vigore dal 1° gen. 2017
-(RU 2016 5113).
-Introdotto dal n. I dell’O del 25 apr. 2012 (RU 2012 2391). Abrogato dal n. I dell’O del
-13 apr. 2016, con effetto dal 1° giu. 2016 (RU 2016 1205).
-Introdotto dal n. I dell’O del 22 mag. 2013 (RU 2013 1443). Abrogato dal n. I dell’O del
-30 apr. 2014, con effetto dal 1° giu. 2014 (RU 2014 1099).
 
 O sull’introduzione della libera circolazione delle persone
 
 142.203
 
+Croazia non si applicano ai cittadini della Croazia il cui statuto è disciplinato
+dall’articolo 43 capoverso 1 lettere e–h OASA.16
+3 …17
+4 …18
 5 Le disposizioni sui contingenti massimi risultanti dall’applicazione dell’articolo 10
 
 paragrafo 4c 1° periodo dell’Accordo sulla libera circolazione delle persone non si
@@ -168,25 +158,23 @@ durata UE/AELS e il permesso di dimora UE/AELS valgono in tutta la Svizzera.23
 3 Il permesso per frontalieri UE/AELS rilasciato ai cittadini dell’UE (eccettuata la
 
 Croazia) e dell’AELS vale in tutta la Svizzera.24
-3bis Il permesso per frontalieri UE/AELS rilasciato ai cittadini della Croazia vale ’in
 
-tutte le zone di frontiera25 della Svizzera. In via eccezionale può essere autorizzata
-un’attività temporanea fuori della zona di frontiera.26
-4 I cittadini dell’UE (eccettuata la Croazia) e dell’AELS che svolgono un’attività
-
-lucrativa in Svizzera per un massimo di tre mesi complessivi per anno civile non
-necessitano di un permesso di soggiorno di breve durata UE/AELS.27
-
+16
+17
+18
 19
 20
 21
 22
 23
 24
-25
-26
-27
 
+Nuovo testo giusta il n. I dell’O del 21 dic. 2016, in vigore dal 1° gen. 2017
+(RU 2016 5113).
+Introdotto dal n. I dell’O del 25 apr. 2012 (RU 2012 2391). Abrogato dal n. I dell’O del
+13 apr. 2016, con effetto dal 1° giu. 2016 (RU 2016 1205).
+Introdotto dal n. I dell’O del 22 mag. 2013 (RU 2013 1443). Abrogato dal n. I dell’O del
+30 apr. 2014, con effetto dal 1° giu. 2014 (RU 2014 1099).
 Introdotto dal n. I dell’O del 10 mag. 2017, in vigore dal 1° giu. 2017 (RU 2017 3093).
 Nuovo testo giusta il n. I dell’O del 30 apr. 2014, in vigore dal 1° giu. 2014
 (RU 2014 1099).
@@ -198,25 +186,28 @@ Nuovo testo giusta il n. I dell’O del 30 apr. 2014, in vigore dal 1° giu. 201
 (RU 2014 1099).
 Nuovo testo giusta il n. I dell’O del 21 dic. 2016, in vigore dal 1° gen. 2017
 (RU 2016 5113).
-Le zone di frontiera sono determinate in base agli accordi conclusi con i Paesi limitrofi in
-materia di frontalieri, cfr. RS 0.142.113.498, 0.631.256.913.63, 0.631.256.916.33.
-Introdotto dal n. I dell’O del 2 mag. 2007 (RU 2007 2231). Nuovo testo giusta il n. I
-dell’O del 21 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 5113).
-Introdotto dal n. I dell’O del 18 feb. 2004 (RU 2004 1569). Nuovo testo giusta il n. I
-dell’O del 21 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 5113).
 
 3
 
 142.203
-Art. 528
 
 Migrazione
+
+3bis Il permesso per frontalieri UE/AELS rilasciato ai cittadini della Croazia vale ’in
+
+tutte le zone di frontiera25 della Svizzera. In via eccezionale può essere autorizzata
+un’attività temporanea fuori della zona di frontiera.26
+4 I cittadini dell’UE (eccettuata la Croazia) e dell’AELS che svolgono un’attività
+
+lucrativa in Svizzera per un massimo di tre mesi complessivi per anno civile non
+necessitano di un permesso di soggiorno di breve durata UE/AELS.27
+Art. 528
 
 Permesso di domicilio UE/AELS
 
 Ai cittadini dell’UE e dell’AELS e ai loro familiari è rilasciato un permesso di
-domicilio UE/AELS illimitato in virtù dell’articolo 34 LStr e gli articoli 60–63 della
-OASA29, nonché in conformità degli accordi di domicilio conclusi dalla Svizzera.
+domicilio UE/AELS illimitato in virtù dell’articolo 34 LStrI e gli articoli 60–63
+della OASA29, nonché in conformità degli accordi di domicilio conclusi dalla Svizzera.
 Art. 630
 
 Carte di soggiorno31
@@ -236,6 +227,39 @@ all’autorità competente.
 3 Il rilascio e la presentazione delle carte di soggiorno per stranieri sono retti dagli
 articoli 71–72 OASA32.33
 
+25
+26
+27
+28
+29
+30
+31
+32
+33
+
+4
+
+Le zone di frontiera sono determinate in base agli accordi conclusi con i Paesi limitrofi in
+materia di frontalieri, cfr. RS 0.142.113.498, 0.631.256.913.63, 0.631.256.916.33.
+Introdotto dal n. I dell’O del 2 mag. 2007 (RU 2007 2231). Nuovo testo giusta il n. I
+dell’O del 21 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 5113).
+Introdotto dal n. I dell’O del 18 feb. 2004 (RU 2004 1569). Nuovo testo giusta il n. I
+dell’O del 21 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 5113).
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5533).
+RS 142.201
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5533).
+Nuovo testo giusta il n. I dell’O del 30 apr. 2014, in vigore dal 1° giu. 2014
+(RU 2014 1099).
+RS 142.201
+Nuovo testo giusta il n. I dell’O del 30 apr. 2014, in vigore dal 1° giu. 2014
+(RU 2014 1099).
+
+O sull’introduzione della libera circolazione delle persone
+
+142.203
+
 Sezione 3: Entrata, procedura di notificazione e di permesso
 Art. 734
 
@@ -250,37 +274,7 @@ rilascio del visto. Il visto è rilasciato allorquando sono adempiute le condizi
 rilascio di un permesso di soggiorno di breve durata UE/AELS o di un permesso di
 dimora UE/AELS secondo le disposizioni dell’Accordo sulla libera circolazione
 delle persone o della Convenzione AELS.
-
-28
-29
-30
-31
-32
-33
-34
-35
-
-4
-
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5533).
-RS 142.201
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5533).
-Nuovo testo giusta il n. I dell’O del 30 apr. 2014, in vigore dal 1° giu. 2014
-(RU 2014 1099).
-RS 142.201
-Nuovo testo giusta il n. I dell’O del 30 apr. 2014, in vigore dal 1° giu. 2014
-(RU 2014 1099).
-Nuovo testo giusta l’art. 69 cpv. 2 n. 1 dell’O del 15 ago. 2018 concernente l’entrata e il
-rilascio del visto, in vigore dal 15 set. 2018 (RU 2018 3087).
-RS 142.204
-
-O sull’introduzione della libera circolazione delle persone
-
 Art. 836
-
-142.203
 
 Assicurazione del permesso
 (art. 1 par. 1 e 27 par. 2 all. I in combinato disposto con l’art. 10 par. 2c e 4c dell’Acc. sulla
@@ -295,7 +289,7 @@ Procedure di notificazione e di permesso38
 (all. I art. 2 par. 4 dell’Acc. sulla libera circolazione delle persone e all. K app. 1 art. 2 par. 4
 della Conv. AELS)39
 
-1 Le procedure di notificazione e di permesso sono rette dagli articoli 10–15 LStr e
+1 Le procedure di notificazione e di permesso sono rette dagli articoli 10–15 LStrI e
 
 dagli articoli 9, 10, 12, 13, 15 e 16 OASA40.41
 1bis In caso di assunzione d’impiego sul territorio svizzero per una durata che non
@@ -304,17 +298,9 @@ un fornitore indipendente della durata massima di 90 giorni per anno civile, è 
 lavoratori distaccati in Svizzera e all’articolo 6 dell’ordinanza del 21 maggio 200343
 sui lavoratori distaccati in Svizzera. Non occorre notificare lo stipendio. In caso di
 assunzione d’impiego sul territorio svizzero per una durata che non superi tre mesi
-per anno civile, la notificazione avviene al più tardi la vigilia del giorno in cui ha
-inizio l’attività.44
-1ter L’articolo 6 capoverso 4 della legge dell’8 ottobre 1999 sui lavoratori distaccati
-in Svizzera è applicabile per analogia alla trasmissione della notificazione alla
-Commissione tripartita cantonale nonché, se del caso, alla Commissione paritetica
-istituita da contratti collettivi di obbligatorietà generale (art. 9 cpv. 1bis primo
-periodo OLCP).45
-2 Per le notificazioni dei Cantoni e dei Comuni si applica l’articolo 5 dell’ordinanza
 
-SIMIC del 12 aprile 200646.47
-
+34
+35
 36
 37
 38
@@ -323,11 +309,10 @@ SIMIC del 12 aprile 200646.47
 41
 42
 43
-44
-45
-46
-47
 
+Nuovo testo giusta l’art. 69 cpv. 2 n. 1 dell’O del 15 ago. 2018 concernente l’entrata e il
+rilascio del visto, in vigore dal 15 set. 2018 (RU 2018 3087).
+RS 142.204
 Nuovo testo giusta il n. I dell’O del 10 mag. 2017, in vigore dal 1° giu. 2017
 (RU 2017 3093).
 RS 142.201
@@ -340,12 +325,6 @@ Nuovo testo giusta il n. I dell’O del 13 mar. 2009, in vigore dal 1° giu. 200
 (RU 2009 1825).
 RS 823.20
 RS 823.201
-Introdotto dal n. I dell’O del 13 mar. 2009 (RU 2009 1825). Nuovo testo giusta il n. 1
-dell’all. all’O del 16 apr. 2013, in vigore dal 15 mag. 2013 (RU 2013 1259).
-Introdotto dal n. I dell’O del 13 mar. 2009, in vigore dal 1° giu. 2009 (RU 2009 1825).
-RS 142.513
-Nuovo testo giusta il n. 2 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema
-d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RU 2006 1945).
 
 5
 
@@ -353,6 +332,16 @@ d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RU 2006 
 
 Migrazione
 
+per anno civile, la notificazione avviene al più tardi la vigilia del giorno in cui ha
+inizio l’attività.44
+1ter L’articolo 6 capoverso 4 della legge dell’8 ottobre 1999 sui lavoratori distaccati
+in Svizzera è applicabile per analogia alla trasmissione della notificazione alla
+Commissione tripartita cantonale nonché, se del caso, alla Commissione paritetica
+istituita da contratti collettivi di obbligatorietà generale (art. 9 cpv. 1bis primo
+periodo OLCP).45
+2 Per le notificazioni dei Cantoni e dei Comuni si applica l’articolo 5 dell’ordinanza
+
+SIMIC del 12 aprile 200646.47
 3 I frontalieri sono tenuti a notificare il cambiamento di posto di lavoro all’autorità
 
 competente nel luogo di lavoro.
@@ -366,26 +355,9 @@ Art. 1049
 Computo sui contingenti massimi
 (art. 10 dell’Acc. sulla libera circolazione delle persone)
 
-1 Il permesso non è computato sui contingenti stabiliti conformemente all’Accordo
-
-sulla libera circolazione delle persone se il cittadino della Croazia:
-a.
-
-non è entrato in Svizzera e ha rinunciato al posto di lavoro;
-
-b.
-
-ha lasciato la Svizzera entro 90 giorni lavorativi dall’inizio dell’attività
-lucrativa; oppure
-
-c.
-
-alla scadenza del periodo di preparazione non dimostra di esercitare
-un’attività lucrativa indipendente.
-
-2 Il permesso non è computato sui contingenti stabiliti conformemente all’Accordo
-
-sulla libera circolazione delle persone se il cittadino della Bulgaria o della Romania:
+Il permesso non è computato sui contingenti stabiliti conformemente all’Accordo
+sulla libera circolazione delle persone se il cittadino della Bulgaria, della Croazia o
+della Romania:
 a.
 
 non è entrato in Svizzera e ha rinunciato al posto di lavoro; oppure
@@ -403,6 +375,10 @@ La Segreteria di Stato della migrazione (SEM) ripartisce i contingenti massimi
 stabiliti conformemente all’articolo 10 dell’Accordo sulla libera circolazione delle
 persone per i cittadini della Croazia e per quelli della Bulgaria e della Romania.
 
+44
+45
+46
+47
 48
 
 49
@@ -410,11 +386,17 @@ persone per i cittadini della Croazia e per quelli della Bulgaria e della Romani
 
 6
 
+Introdotto dal n. I dell’O del 13 mar. 2009 (RU 2009 1825). Nuovo testo giusta il n. 1
+dell’all. all’O del 16 apr. 2013, in vigore dal 15 mag. 2013 (RU 2013 1259).
+Introdotto dal n. I dell’O del 13 mar. 2009, in vigore dal 1° giu. 2009 (RU 2009 1825).
+RS 142.513
+Nuovo testo giusta il n. 2 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema
+d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RU 2006 1945).
 Nuovo testo giusta il n. I dell’O del 24 apr. 2013 (Mantenimento dei contingenti di
 permessi B nei confronti degli Stati dell’UE-8), in vigore dal 1° mag. 2013 (RU 2013
 1247).
-Nuovo testo giusta il n. I dell’O del 10 mag. 2017, in vigore dal 1° giu. 2017
-(RU 2017 3093).
+Nuovo testo giusta il n. I dell’O del 7 dic. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4565).
 Nuovo testo giusta il n. I dell’O del 10 mag. 2017, in vigore dal 1° giu. 2017
 (RU 2017 3093).
 
@@ -427,7 +409,7 @@ Art. 12
 Deroghe ai contingenti massimi
 (art. 10 par. 3c, 3d e 4c e art. 13 dell’Acc. sulla libera circolazione delle persone)51
 
-1 Le deroghe previste dalla LStr e dall’OASA52 si applicano per analogia ai contin-
+1 Le deroghe previste dalla LStrI e dall’OASA52 si applicano per analogia ai contin-
 
 genti massimi per i cittadini della Croazia e per quelli della Bulgaria e della Romania.53
 2 I permessi di dimora UE/AELS rilasciati a cittadini della Croazia e a quelli della
@@ -438,7 +420,7 @@ Bulgaria e della Romania in virtù dell’articolo 27 paragrafo 3 lettera a dell
 Bulgaria e della Romania che svolgono un’attività lucrativa in qualità di dottorandi o
 postdottorandi presso università, scuole universitarie o scuole universitarie professionali svizzere anche se cambiano posto o professione.55
 4 I contingenti massimi non si applicano ai cittadini del Liechtenstein.56
-5 Se adempiono le condizioni in materia di qualifiche di cui all’articolo 23 LStr, i
+5 Se adempiono le condizioni in materia di qualifiche di cui all’articolo 23 LStrI, i
 
 cittadini della Croazia possono essere ammessi per un periodo massimo di quattro
 mesi indipendentemente dai contingenti massimi per permessi di soggiorno di breve
@@ -509,7 +491,7 @@ permesso di soggiorno di breve durata UE/AELS, se forniscono prestazioni
 nell’ambito dei servizi connessi all’orticultura, dell’edilizia incluse le attività collegate, delle attività di sicurezza o dei servizi di pulizia industriale. Il permesso è
 rilasciato se sono rispettati la priorità concessa ai lavoratori indigeni, i controlli delle
 condizioni salariali e lavorative nonché le condizioni in materia di qualifiche giusta
-l’articolo 23 LStr.61
+l’articolo 23 LStrI.61
 Art. 15
 
 Prestazioni di servizi di oltre 90 giorni lavorativi
@@ -521,7 +503,7 @@ Conv. AELS)
 supera i 90 giorni lavorativi, ai cittadini dell’UE e dell’AELS e alle persone di cui
 all’articolo 2 capoverso 3 può essere rilasciato, per la durata del servizio, un permesso di soggiorno di breve durata UE/AELS o un permesso di dimora UE/AELS
 giusta l’articolo 4.62
-2 Per l’ammissione sono applicabili le disposizioni della LStr e dell’OASA63.64
+2 Per l’ammissione sono applicabili le disposizioni della LStrI e dell’OASA63.64
 
 Sezione 6: Dimora senza attività lucrativa
 Art. 16
@@ -653,7 +635,7 @@ e i permessi per frontalieri UE/AELS possono essere revocati o non essere prorog
 se non sono più adempite le condizioni per il loro rilascio.
 2 Per quanto concerne il permesso di domicilio UE/AELS si applica l’articolo 63
 
-LStr.70
+LStrI.70
 
 68
 69
@@ -679,7 +661,7 @@ Misure di allontanamento o di respingimento
 Conv. AELS)
 
 Le misure di allontanamento o di respingimento disposte dalle competenti autorità
-federali o cantonali secondo gli articoli 60–68 LStr valgono per tutto il territorio
+federali o cantonali secondo gli articoli 60–68 LStrI valgono per tutto il territorio
 della Svizzera.
 Art. 25
 
@@ -709,9 +691,13 @@ Art. 2873
 Controllo dei permessi
 
 Il controllo dei permessi dei cittadini dell’UE e dell’AELS da parte della Segreteria
-di Stato della migrazione (SEM)74 è retto dall’articolo 99 LStr e dagli articoli 83 e
+di Stato della migrazione (SEM)74 è retto dall’articolo 99 LStrI e dagli articoli 83 e
 85 OASA75.
+Art. 29
 
+Competenza della SEM
+
+La SEM è competente per:
 71
 72
 73
@@ -733,13 +719,9 @@ RS 142.201
 11
 
 142.203
-Art. 29
 
 Migrazione
 
-Competenza della SEM
-
-La SEM è competente per:
 a.
 
 i casi giusta l’articolo 12 capoverso 1 non computati sui contingenti massimi;
@@ -760,7 +742,7 @@ Art. 3177
 
 Sezione 12: Disposizioni penali e sanzioni amministrative78
 Art. 3279
-Le sanzioni amministrative sono rette dall’articolo 122 LStr.
+Le sanzioni amministrative sono rette dall’articolo 122 LStrI.
 Art. 32a80
 È punito con una multa fino a 5000 franchi chiunque, intenzionalmente o per negligenza, viola gli obblighi di notificazione previsti all’articolo 9 capoverso 1bis.
 
@@ -826,19 +808,21 @@ circolazione delle persone)83
 
 1 Le disposizioni transitorie relative alla priorità dei lavoratori indigeni, al controllo
 
-della qualifica e delle condizioni salariali e lavorative, ai contingenti progressivi, alle
-prescrizioni speciali che disciplinano lo statuto di indipendente (periodo di preparazione e mobilità professionale), al rinnovo e alla trasformazione dei permessi, al
-diritto al ritorno, nonché alle zone frontaliere, previste per la Croazia dall’Accordo
-sulla libera circolazione delle persone, si applicano soltanto nei primi sette anni dopo
-
+della qualifica e delle condizioni salariali e lavorative, ai contingenti progressivi, al
+rinnovo e alla trasformazione dei permessi, al diritto al ritorno, nonché alle zone
+frontaliere, previste per la Croazia dall’Accordo sulla libera circolazione delle persone, si applicano soltanto nei primi sette anni dopo l’entrata in vigore del Protocollo del 4 marzo 2016 relativo all’estensione dell’Accordo sulla libera circolazione
+delle persone alla Croazia.84
 81
 82
 83
+84
 
 [RU 2002 1729]
 Le mod. possono essere consultate alla RU 2002 1741.
 Nuovo testo giusta il n. I dell’O del 2 mag. 2007, in vigore dal 1° giu. 2007
 (RU 2007 2231).
+Nuovo testo giusta il n. I dell’O del 7 dic. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4565).
 
 13
 
@@ -846,9 +830,12 @@ Nuovo testo giusta il n. I dell’O del 2 mag. 2007, in vigore dal 1° giu. 2007
 
 Migrazione
 
-l’entrata in vigore del Protocollo del 4 marzo 2016 relativo all’estensione
-dell’Accordo sulla libera circolazione delle persone alla Croazia.84
-2 …85
+2 Le disposizioni transitorie relative alle zone frontaliere previste dall’Accordo sulla
+
+libera circolazione delle persone per i cittadini croati che, in veste di frontalieri,
+esercitano un’attività indipendente sul territorio svizzero, si applicano soltanto nei
+primi sette anni dopo l’entrata in vigore del Protocollo del 4 marzo 2016 relativo
+all’estensione dell’Accordo sulla libera circolazione delle persone alla Croazia.85
 3 …86
 3bis …87
 4 …88
@@ -864,7 +851,6 @@ Sezione 17: Entrata in vigore
 Art. 39
 La presente ordinanza entra in vigore il 1° giugno 2002.
 
-84
 85
 86
 87
@@ -876,9 +862,8 @@ La presente ordinanza entra in vigore il 1° giugno 2002.
 
 14
 
-Nuovo testo giusta il n. I dell’O del 21 dic. 2016, in vigore dal 1° gen. 2017
-(RU 2016 5113).
-Abrogato dal n. I dell’O del 2 mag. 2007, con effetto dal 1° giu. 2007 (RU 2007 2231).
+Nuovo testo giusta il n. I dell’O del 7 dic. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4565).
 Introdotto dal n. I dell’O del 2 nov. 2005 (RU 2006 923). Abrogato dal n. I dell’O del 30
 mar. 2011, con effetto dal 1° mag. 2011 (RU 2011 1371).
 Introdotto dal n. I dell’O del 2 mag. 2007 (RU 2007 2231). Abrogato dal n. I dell’O del
