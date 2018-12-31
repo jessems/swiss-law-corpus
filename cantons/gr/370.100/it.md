@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "370.100"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "it"
-version: "2016-02-01"
-source: "https://www.lexfind.ch/tolv/51073/it"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/51080/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9657"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 370.100
 
 Legge sulla giustizia amministrativa (LGA)
-del 31 agosto 2006 (stato 1 febbraio 2016)
+del 31 agosto 2006 (stato 1 gennaio 2019)
 
-Il Gran Consiglio del Cantone dei Grigioni 1),
+Il Gran Consiglio del Cantone dei Grigioni1),
 visto l'art. 31 della Costituzione cantonale2);
 visto il messaggio del Governo del 30 maggio 20063),
 decide:
@@ -124,10 +124,10 @@ I motivi di ricusazione conformemente alla lettera d non si applicano ai comuni.
 Art. 6b *
 Obbligo di denuncia e domanda di ricusazione
 1
-La persona che riconosce in sé un motivo di ricusazione, deve comunicarlo imme diatamente al proprio superiore o al presidente della camera competente.
+La persona che riconosce in sé un motivo di ricusazione, deve comunicarlo immediatamente al proprio superiore o al presidente della camera competente.
 2
 Se il motivo di ricusazione concerne il presidente della camera competente o
-un'autorità diretta da una singola persona, il suo supplente provvede allo svolgimen to dell'ulteriore procedimento.
+un'autorità diretta da una singola persona, il suo supplente provvede allo svolgimento dell'ulteriore procedimento.
 3
 Le parti possono far valere un motivo di ricusazione presso il superiore o presso il
 presidente della camera competente entro dieci giorni dal momento in cui ne hanno
@@ -218,7 +218,7 @@ particolare:
 a)
 atti ufficiali;
 b)
-documenti
+documenti;
 c)
 rapporti ufficiali;
 d)
@@ -249,7 +249,7 @@ Art. 14
 Segretezza
 1
 Se con l'assunzione di mezzi di prova vengono compromessi importanti interessi
-pubblici o interessi privati tutelabili, l'autorità ordina le necessarie misure di protezione.
+pubblici o interessi privati tutelabili, l'autorità ordina le necessarie misure di prote zione.
 
 5
 
@@ -286,7 +286,7 @@ Gli interessati alla procedura hanno diritto di prendere visione degli atti.
 2
 La presa in visione degli atti può essere negata per salvaguardare importanti interessi pubblici o interessi privati tutelabili. Un tale rifiuto deve essere motivato.
 3
-Se a svantaggio di una parte ci si basa su atti dei quali essa non può prendere visio ne, il contenuto a carico deve esserle comunicato e le deve essere dato modo di prendere posizione e di presentare domanda di assunzione di ulteriori prove.
+Se a svantaggio di una parte ci si basa su atti dei quali essa non può prendere visione, il contenuto a carico deve esserle comunicato e le deve essere dato modo di prendere posizione e di presentare domanda di assunzione di ulteriori prove.
 Art. 18
 Disciplina procedurale
 1
@@ -304,7 +304,7 @@ Art. 19
 Transazione
 1
 Per evadere del tutto o parzialmente la procedura, le parti possono concludere una
-transazione, per quanto esse abbiano facoltà di disporre dell'oggetto della controver sia o dispongano di un margine discrezionale.
+transazione, per quanto esse abbiano facoltà di disporre dell'oggetto della controversia o dispongano di un margine discrezionale.
 Art. 20
 Stralcio
 1
@@ -315,7 +315,7 @@ perché considerata evasa.
 L'autorità decide nella decisione di stralcio sull'attribuzione delle spese d'ufficio e
 delle ripetibili, se le parti non si accordano.
 3
-Il ritiro, il riconoscimento e la transazione devono essere menzionati nella decisione di stralcio e acquistano in tal modo l'effetto di una decisione cresciuta in giudicato.
+Il ritiro, il riconoscimento e la transazione devono essere menzionati nella decisione di stralcio e acquistano in tal modo l'effetto di una decisione cresciuta in giudica to.
 Art. 21
 Valutazione delle prove
 1
@@ -465,7 +465,7 @@ Esse devono essere firmate e inoltrate in duplice copia, allegando i mezzi di pr
 disponibili e la decisione impugnata.
 3
 Se un'istanza non soddisfa i requisiti legali o se essa è redatta in forma indecorosa,
-illeggibile o inutilmente estesa, viene stabilito un termine adeguato per l'eliminazio ne del vizio, con l'avvertimento che in caso contrario non si entrerà nel merito
+illeggibile o inutilmente estesa, viene stabilito un termine adeguato per l'eliminazione del vizio, con l'avvertimento che in caso contrario non si entrerà nel merito
 dell'istanza.
 Art. 34
 Effetto sospensivo
@@ -518,7 +518,7 @@ disponibili e la decisione impugnata. Mezzi di prova supplementari devono essere
 indicati esattamente.
 3
 Se un'istanza non soddisfa i requisiti legali o se essa è redatta in forma indecorosa,
-illeggibile o inutilmente estesa, viene stabilito un termine adeguato per l'eliminazio ne del vizio, con l'avvertimento che in caso contrario non si entrerà nel merito
+illeggibile o inutilmente estesa, viene stabilito un termine adeguato per l'eliminazione del vizio, con l'avvertimento che in caso contrario non si entrerà nel merito
 dell'istanza.
 Art. 39
 Ferie giudiziarie
@@ -573,7 +573,7 @@ Il Tribunale amministrativo decide nella composizione di cinque giudici su: *
 a)
 ricorsi contro decisioni del Governo o del Gran Consiglio;
 b)
-ricorsi contro atti legislativi.
+ricorsi contro atti legislativi;
 c) * questioni giuridiche di importanza fondamentale;
 d) * ordine del presidente.
 3
@@ -582,6 +582,10 @@ a)
 il valore litigioso non supera i 5000 franchi e non è prescritta una composizione di cinque giudici;
 b)
 un rimedio giuridico è palesemente inammissibile o palesemente fondato o infondato.
+4
+Casi in cui conformemente al capoverso 3 è tenuto a decidere un giudice unico
+possono essere decisi in composizione di tre membri se il giudice unico competente
+lo dispone. *
 Art. 44
 Sentenza
 1
@@ -590,15 +594,17 @@ Tribunale, in base agli atti.
 Art. 45
 Dibattimento in Tribunale
 1
-presidente della camera competente può, d'ufficio o su richiesta, ordinare un dibattimento a cui parteciperanno le parti e le persone citate.
+presidente della camera competente può, d'ufficio o su richiesta, ordinare un dibat timento a cui parteciperanno le parti e le persone citate.
+
+12
+
+370.100
 2
+
 La citazione in Tribunale deve riportare l'indicazione secondo cui, in caso di mancata comparizione, verrà presunta la rinuncia della persona citata ad esporre oralmente la propria posizione.
 3
 Il presidente della camera competente può obbligare le parti, i testimoni o i periti a
 comparire personalmente.
-12
-
-370.100
 Art. 46
 Svolgimento del dibattimento
 1
@@ -617,7 +623,7 @@ Art. 48
 Rinuncia alla motivazione della sentenza
 1
 Il Tribunale amministrativo può comunicare una sentenza nel dispositivo, senza
-motivazione oppure con una motivazione breve. Ogni parte può richiedere per iscritto una sentenza interamente motivata entro 30 giorni dalla comunicazione della stes sa. Se entro tale termine nessuna delle parti richiede una motivazione, la sentenza
+motivazione oppure con una motivazione breve. Ogni parte può richiedere per iscritto una sentenza interamente motivata entro 30 giorni dalla comunicazione della stessa. Se entro tale termine nessuna delle parti richiede una motivazione, la sentenza
 cresce in giudicato.
 2
 Le parti devono essere rese attente alla possibilità della motivazione della sentenza
@@ -626,6 +632,9 @@ e alle conseguenze giuridiche.
 Se una parte richiede una motivazione, la sentenza viene motivata per iscritto e comunicata per intero alle parti. I termini d'impugnazione decorrono dal momento di
 questo recapito.
 
+13
+
+370.100
 4.2. RICORSO GIUDIZIARIO
 4.2.1. Presupposti
 Art. 49
@@ -637,23 +646,18 @@ decisioni dei comuni, di altri enti e degli istituti indipendenti di diritto can
 siano definitive secondo il diritto cantonale o federale;
 b)
 decisioni degli uffici dell'Amministrazione cantonale e di istituti dipendenti di
-diritto cantonale, se il diritto cantonale non prevede l'impugnazione diretta.
+diritto cantonale, se il diritto cantonale prevede l'impugnazione diretta;
 c)
 decisioni dei Dipartimenti cantonali, che non siano definitive secondo il diritto
 cantonale o federale o non siano suscettibili di impugnazione presso un'altra
 istanza;
-
-13
-
-370.100
 d)
-
 decisioni del Governo in merito a controversie di diritto pubblico, che non siano definitive secondo il diritto cantonale o federale;
 e)
 decisioni che per presunzione di parzialità o per altri motivi non possono essere giudicate dal Governo, nonostante le norme generali di competenza;
 f)
 decisioni delle Chiese di Stato riconosciute e dei loro comuni parrocchiali, se
-si fa valere una violazione di norme giuridiche emanate dallo Stato, e controversie di diritto amministrativo assegnate per il giudizio al Tribunale amministrativo dalle Chiese di Stato;
+si fa valere una violazione di norme giuridiche emanate dallo Stato, e contro versie di diritto amministrativo assegnate per il giudizio al Tribunale amministrativo dalle Chiese di Stato;
 g)
 decisioni di altre autorità, per quanto ciò sia previsto dalla legge.
 2
@@ -662,9 +666,9 @@ a)
 decisioni su opposizione e decisioni in materia di assicurazioni sociali che secondo il diritto federale sono suscettibili di ricorso;
 b)
 decisioni su opposizione e decisioni in materia di assicurazioni malattia e di
-riduzione dei premi che secondo il diritto federale sono suscettibili di ricorso;
+riduzione dei premi che secondo il diritto cantonale sono suscettibili di ricorso;
 c)
-decisioni su opposizione, disposizioni e decisioni in materia di assegni fami liari che secondo il diritto cantonale sono suscettibili di ricorso;
+decisioni su opposizione, disposizioni e decisioni in materia di assegni familiari che secondo il diritto cantonale sono suscettibili di ricorso.
 3
 Sono considerate decisioni anche il diniego di giustizia e la ritardata giustizia, nonché atti materiali che attentano ai diritti e ai doveri di persone.
 4
@@ -675,6 +679,10 @@ causano alla parte interessata uno svantaggio probabilmente irreparabile, oppure
 b)
 vengono espressamente emanate quali decisioni impugnabili singolarmente, se
 in tal modo è probabilmente possibile semplificare la procedura.
+
+14
+
+370.100
 Art. 50
 Legittimazione
 1
@@ -698,14 +706,10 @@ Termine
 1
 Il ricorso deve essere inoltrato per iscritto al Tribunale amministrativo entro 30
 giorni dalla comunicazione della decisione impugnata.
-14
-
-370.100
 2
-
 Il termine per il ricorso di disposizioni determinanti il corso della procedura e misure provvisionali è di dieci giorni.
 3
-Per i membri di un ente aventi diritto di voto, in caso di decisioni prese in assemblea quale giorno della presa di conoscenza fa stato il giorno della presa della decisione.
+Per i membri di un ente aventi diritto di voto, in caso di decisioni prese in assem blea quale giorno della presa di conoscenza fa stato il giorno della presa della decisione.
 
 4.2.2. Procedura
 Art. 53
@@ -723,6 +727,10 @@ Il ricorso viene recapitato alla controparte e ad altri eventuali interessati, c
 Si può rinunciare ad uno scambio di scritti, se il ricorso è evidentemente irricevibile o infondato.
 3
 Se necessario può essere disposto un ulteriore scambio di scritti.
+
+15
+
+370.100
 Art. 55
 Modifica da parte dall'istanza precedente
 1
@@ -746,9 +754,6 @@ di quanto ha richiesto. In tal caso occorre prima dare alle parti la possibilit�
 Quando il Tribunale amministrativo revoca una decisione impugnata, emana esso
 stesso la nuova decisione o rinvia la causa per la nuova decisione.
 
-15
-
-370.100
 4.3. RICORSO COSTITUZIONALE
 Art. 57
 Ammissibilità
@@ -772,7 +777,12 @@ Legittimazione
 2
 È legittimato a ricorrere contro attentati al diritto di voto, nonché contro elezioni e
 votazioni chiunque abbia diritto di voto nel rispettivo circondario elettorale o di vo tazione.
+
+16
+
+370.100
 3
+
 È legittimato a ricorrere contro violazioni della propria autonomia soltanto l'ente
 interessato.
 4
@@ -791,19 +801,14 @@ Termine
 1
 Il ricorso deve essere inoltrato per iscritto al Tribunale amministrativo entro 30
 giorni dalla comunicazione della decisione impugnata o dalla pubblicazione ufficiale.
-
-16
-
-370.100
 2
-
 In caso di ricorsi contro attentati al diritto di voto, nonché contro elezioni e votazioni il termine è di dieci giorni dalla:
 a)
 comunicazione della decisione su ricorso oppure
 b)
 rilevazione del motivo d'impugnazione, al più tardi tuttavia dopo la pubblicazione ufficiale dei risultati di un'elezione o votazione.
 3
-Per i membri di un ente aventi diritto di voto, in caso di decisioni prese in assemblea quale giorno della presa di conoscenza fa stato il giorno della presa della decisione. In caso di pubblicazione ufficiale, quest'ultima è determinante per l'inizio della decorrenza del termine.
+Per i membri di un ente aventi diritto di voto, in caso di decisioni prese in assem blea quale giorno della presa di conoscenza fa stato il giorno della presa della decisione. In caso di pubblicazione ufficiale, quest'ultima è determinante per l'inizio della decorrenza del termine.
 Art. 61
 Sentenza
 1
@@ -818,6 +823,9 @@ Diritto sussidiario
 1
 Per quanto questa sezione non contenga alcuna prescrizione, si applicano le disposizioni sulla procedura di ricorso dinanzi al Tribunale amministrativo.
 
+17
+
+370.100
 4.4. AZIONE GIUDIZIARIA
 Art. 63
 Ammissibilità
@@ -834,13 +842,8 @@ e) * pretese pecuniarie risultanti da un rapporto di servizio pubblico, se nessu
 f) * controversie di diritto pubblico e amministrativo assegnate per il giudizio al
 Tribunale amministrativo da una norma speciale;
 g) * controversie a cui partecipano le Chiese riconosciute dallo Stato o i loro co muni parrocchiali, se sono assegnate al Tribunale amministrativo dalle Chiese
-di Stato o se viene invocato il diritto cantonale;
-
-17
-
-370.100
+di Stato o se viene invocato il diritto cantonale.
 2
-
 In veste di Tribunale delle assicurazioni esso giudica nella procedura d'azione:
 a)
 controversie ai sensi dell'articolo 73 della legge federale sulla previdenza professionale per la vecchiaia, i superstiti e l'invalidità (LPP) 1);
@@ -849,7 +852,7 @@ controversie ai sensi dell'articolo 47 della legge sulla sorveglianza degli assi
 Art. 64
 Litispendenza
 1
-La litispendenza ha inizio con la presentazione dell'azione al Tribunale amministra tivo.
+La litispendenza ha inizio con la presentazione dell'azione al Tribunale amministrativo.
 Art. 65
 Diritto sussidiario
 1
@@ -859,6 +862,15 @@ sulla procedura di ricorso dinanzi al Tribunale amministrativo.
 Qualora la presente legge non preveda alcuna norma, si applicano per analogia le
 disposizioni valide per la procedura civile.
 
+1)
+2)
+
+18
+
+RS 831.40
+RS 961.01
+
+370.100
 5. Rimedi giuridici straordinari e espedienti giuridici
 5.1. SPIEGAZIONE, RETTIFICA E REVISIONE
 Art. 66
@@ -881,18 +893,7 @@ se la parte scopre a posteriori fatti rilevanti o mezzi di prova che non poteva
 produrre tempestivamente;
 b)
 la decisione è stata influenzata in seguito ad un crimine o un delitto;
-
-1)
-2)
-
-18
-
-RS 831.40
-RS 961.01
-
-370.100
 c)
-
 una pregiudiziale di diritto civile o penale valutata dall'autorità è stata decisa
 diversamente dal Tribunale civile o penale competente;
 d)
@@ -916,6 +917,10 @@ amministrative, enti e istituti di diritto pubblico cantonale sottoposti alla vi
 del Governo.
 2
 Il ricorso è ricevibile solo se l'asserita violazione del diritto non può essere denunciata mediante rimedi giuridici o azione al Tribunale amministrativo o al Governo.
+
+19
+
+370.100
 Art. 69
 Legittimazione
 1
@@ -938,12 +943,7 @@ Obbligo di assumersi le spese in generale
 1
 Alle parti possono essere addebitate le spese per procedure che hanno richiesto o
 indotto, nella misura in cui la procedura non sia gratuita sulla base di norme speciali.
-
-19
-
-370.100
 2
-
 Se diversi interessati insieme hanno chiesto o indotto una procedura, essi rispondono solidalmente delle spese, se l'autorità non decide diversamente.
 3
 La regolamentazione delle spese viene stabilita dall'autorità che ha la competenza
@@ -968,6 +968,10 @@ Alla parte deve essere concesso un termine adeguato per versare l'anticipo delle
 spese.
 3
 Se nonostante comminatoria delle conseguenze del ritardo la parte non versa l'anticipo delle spese entro questo termine, non si deve entrare nel merito del suo petito.
+
+20
+
+370.100
 Art. 75
 Spese
 1
@@ -988,16 +992,6 @@ Per procedure dinanzi ad autorità amministrative cantonali, il Governo discipli
 tramite ordinanza1) le aliquote per la tassa di Stato, l'ammontare delle tasse per compilazioni e comunicazioni, nonché il rimborso degli esborsi in contanti.
 4
 Per procedure dinanzi al Tribunale amministrativo, il Tribunale amministrativo disciplina tramite ordinanza2) l'ammontare delle tasse per compilazioni e comunicazioni, nonché il rimborso degli esborsi in contanti.
-
-1)
-2)
-
-20
-
-CSC 370.120
-CSC 370.110
-
-370.100
 Art. 76
 Assistenza giudiziaria gratuita
 1
@@ -1021,7 +1015,18 @@ della decisione. *
 2
 L'ufficio designato dal Governo decide sull'obbligo di rimborso. Tale decisione può
 essere impugnata mediante ricorso presso il Tribunale amministrativo. *
+
+1)
+2)
+
+CSC 370.120
+CSC 370.110
+
+21
+
+370.100
 3
+
 Mediante una procedura di richiamo l'Amministrazione delle imposte rende accessibili i dati necessari all'ufficio competente per l'esercizio dei diritti di rimborso. Nei
 comuni, l'ufficio competente per l'esercizio dei diritti di rimborso è autorizzato a
 prendere visione dei dati necessari tramite l'Ufficio fiscale. *
@@ -1033,7 +1038,7 @@ Diritto e addebito
 Nella procedura di ricorso o d'azione, la parte soccombente viene di regola obbligata a rimborsare alla parte vincente le spese necessarie causate dalla procedura. *
 2
 Alla Confederazione, al Cantone e ai comuni, nonché alle organizzazioni cui sono
-affidati compiti di diritto pubblico non vengono di regola assegnate ripetibili, se vin cono la causa nell'esercizio delle loro attribuzioni ufficiali.
+affidati compiti di diritto pubblico non vengono di regola assegnate ripetibili, se vincono la causa nell'esercizio delle loro attribuzioni ufficiali.
 
 7. Esecuzione
 Art. 79
@@ -1041,11 +1046,7 @@ Esecutività
 1
 Le decisioni sono esecutive, quando non possono più essere impugnate con alcun
 rimedio giuridico ordinario oppure quando il rimedio giuridico non ha effetto sospensivo.
-21
-
-370.100
 2
-
 Sono esecutive come una decisione cresciuta in giudicato:
 a)
 transazioni concluse dinanzi ad un'autorità o da essa approvate;
@@ -1065,6 +1066,10 @@ L'esecuzione delle misure decise o disposte dal Tribunale amministrativo spetta 
 Dipartimento competente in materia di giustizia.
 4
 Sono fatte salve disposizioni derogatorie di altri atti normativi.
+
+22
+
+370.100
 Art. 81
 Mezzi coercitivi e comminatoria coercitiva
 1
@@ -1088,15 +1093,6 @@ rinunciare a questo termine solo se esiste un pericolo imminente.
 4
 L'autorità non può servirsi di alcun mezzo coercitivo più severo di quanto non lo richiedano le circostanze.
 
-1)
-2)
-
-22
-
-RS 281.1
-RS 311
-
-370.100
 8. Disposizioni finali
 Art. 82
 Abrogazioni
@@ -1104,18 +1100,37 @@ Abrogazioni
 Con l'entrata in vigore della presente legge sono abrogati i seguenti atti normativi:
 a)
 Legge sulla giustizia amministrativa nel Cantone dei Grigioni del 9 aprile
-19671);
+19673);
 b)
-Legge sulla procedura nelle pratiche amministrative e costituzionali del 3 ottobre 19822).
+Legge sulla procedura nelle pratiche amministrative e costituzionali del 3 ottobre 19824).
 2
 Se atti normativi vigenti rinviano a disposizioni che vengono sostituite dalla presente legge, vengono applicate le prescrizioni corrispondenti della presente legge.
 Art. 83
 Modifica del diritto previgente
 1
-La modifica di leggi è disciplinata nell'appendice 3).
+La modifica di leggi è disciplinata nell'appendice 5).
+
+1)
+2)
+3)
+
+4)
+5)
+
+RS 281.1
+RS 311
+AGS 1967, 339; AGS 1985, 1569; AGS 1995, 3407 e AGS 2006, FUC 2006_702; CSC
+370.100
+AGS 1982, 1021 e AGS 2006, FUC 2006_703; CSC 370.500
+L'appendice non è pubblicata nel CSC; vedi AGS 2006, FUC 2006_3402 e segg.
+
+23
+
+370.100
 2
+
 Se ordinanze emanate dal Gran Consiglio che non corrispondono alle disposizioni
-dell'articolo 32 capoverso 1 della Costituzione cantonale4) sono in contraddizione
+dell'articolo 32 capoverso 1 della Costituzione cantonale1) sono in contraddizione
 con la presente legge per quanto attiene alla terminologia, al termine d'impugnazione
 o alla garanzia delle vie di diritto, il Gran Consiglio può adeguarle alla presente legge tramite ordinanza.
 Art. 84
@@ -1123,68 +1138,61 @@ Validità limitata del diritto previgente
 1
 Per quanto le disposizioni sulle spese della presente legge non trovino applicazione, fino all'entrata in vigore delle relative disposizioni legali rimangono validi i seguenti articoli della legge sulla procedura nelle pratiche amministrative e costituzionali del 3 ottobre 1982:
 1.
-Art. 36:5)
+Art. 36:2)
 2.
-Art. 40:6)
+Art. 40:3)
 Art. 85
 Diritto transitorio
 1
-Le procedure pendenti al momento dell'entrata in vigore della presente legge ven gono portate a termine dinanzi alla rispettiva istanza secondo il diritto precedente.
+Le procedure pendenti al momento dell'entrata in vigore della presente legge vengono portate a termine dinanzi alla rispettiva istanza secondo il diritto precedente.
 2
 L'impugnabilità e la procedura di ricorso si conformano al nuovo diritto, se al momento della sua entrata in vigore non è ancora scaduto il termine di ricorso.
 3
-Il termine per il ricorso contro atti legislativi inizia con l'entrata in vigore della presente legge.
-1)
-
-2)
-3)
-4)
-5)
-6)
-
-AGS 1967, 339; AGS 1985, 1569; AGS 1995, 3407 e AGS 2006, FUC 2006_702; CSC
-370.100
-AGS 1982, 1021 e AGS 2006, FUC 2006_703; CSC 370.500
-L'appendice non è pubblicata nel CSC; vedi AGS 2006, FUC 2006_3402 e segg.
-CSC 110.100
-Il testo completo si trova in AGS 2006, FUC 2006_3400 seg.
-Il testo completo si trova in AGS 2006, FUC 2006_3400 seg.
-
-23
-
-370.100
+Il termine per il ricorso contro atti legislativi inizia con l'entrata in vigore della pre sente legge.
 4
-
 Il termine di prescrizione dei casi di assistenza giudiziaria gratuita concessa prima
 dell'entrata in vigore della revisione parziale della legge sugli avvocati del 21 ottobre
 2008 inizia a decorrere con l'entrata in vigore della presente legge. *
 Art. 85b *
 Ricorso in materia civile o appello dinanzi al Tribunale cantonale
 1
-Le decisioni finali di prima istanza del Tribunale amministrativo che conforme mente all'articolo 72 capoverso 2 lettera b LTF1) si trovano in rapporto diretto con il
+Le decisioni finali di prima istanza del Tribunale amministrativo che conforme mente all'articolo 72 capoverso 2 lettera b LTF4) si trovano in rapporto diretto con il
 diritto civile possono essere impugnate con ricorso in materia civile o appello dinanzi al Tribunale cantonale.
 2
 Questa disposizione fa stato anche per i casi pendenti dinanzi al Tribunale amministrativo al momento della sua entrata in vigore.
 Art. 86
 Referendum ed entrata in vigore
 1
-La presente legge è soggetta a referendum facoltativo 2).
+La presente legge è soggetta a referendum facoltativo 5).
+
+1)
+2)
+3)
+4)
+5)
+
+24
+
+CSC 110.100
+Il testo completo si trova in AGS 2006, FUC 2006_3400 seg.
+Il testo completo si trova in AGS 2006, FUC 2006_3400 seg.
+RS173.110
+Il termine di referendum è scaduto inutilizzato il 13 dic. 2006
+
+370.100
 2
-Il Governo stabilisce l'entrata in vigore 3).
+
+Il Governo stabilisce l'entrata in vigore6).
 3
 L'articolo 75 capoverso 4 entra in vigore soltanto quando sarà stata approvata la revisione parziale della Costituzione cantonale del 31 agosto 2006. Se viene rifiutata,
 il testo della disposizione sarà modificato come segue: Per procedure dinanzi al Tribunale amministrativo, il Governo disciplina tramite ordinanza l'ammontare delle
 tasse per compilazioni e comunicazioni, nonché il rimborso degli esborsi in contanti.
 
-1)
-2)
-3)
+6)
 
-24
-
-RS173.110
-Il termine di referendum è scaduto inutilizzato il 13 dic. 2006
 Posta in vigore il 1° gen. 2007 con DG del 12 dic. 2006
+
+25
 
 370.100
 
@@ -1219,6 +1227,9 @@ Decisione
 13.01.2015
 13.01.2015
 02.02.2016
+31.08.2018
+
+26
 
 Entrata in vigore
 01.01.2007
@@ -1250,6 +1261,7 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.02.2016
+01.01.2019
 
 Elemento
 atto normativo
@@ -1281,6 +1293,7 @@ Art. 2
 Art. 2 cpv. 1
 Art. 59 cpv. 1, b)
 Art. 85b
+Art. 43 cpv. 4
 
 Cambiamento
 prima versione
@@ -1312,6 +1325,7 @@ modifica titolo
 modifica
 modifica
 introduzione
+introduzione
 
 Rimando AGS
 2010, 2551
@@ -1330,8 +1344,7 @@ Rimando AGS
 2015-005
 2015-005
 2016-001
-
-25
+2018-023
 
 370.100
 
@@ -1352,6 +1365,7 @@ Art. 43 cpv. 2
 Art. 43 cpv. 2, c)
 Art. 43 cpv. 2, d)
 Art. 43 cpv. 3
+Art. 43 cpv. 4
 Art. 59 cpv. 1, b)
 Art. 63 cpv. 1, c)
 Art. 63 cpv. 1, d)
@@ -1366,8 +1380,6 @@ Art. 77 cpv. 3
 Art. 78 cpv. 1
 Art. 85 cpv. 4
 Art. 85b
-
-26
 
 Decisione
 31.08.2006
@@ -1385,6 +1397,7 @@ Decisione
 16.06.2010
 16.06.2010
 16.06.2010
+31.08.2018
 13.01.2015
 05.12.2006
 05.12.2006
@@ -1416,6 +1429,7 @@ Entrata in vigore
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2019
 01.01.2016
 01.05.2007
 01.05.2007
@@ -1447,6 +1461,7 @@ modifica
 introduzione
 introduzione
 modifica
+introduzione
 modifica
 modifica
 modifica
@@ -1477,5 +1492,8 @@ Rimando AGS
 2010, 2551
 2010, 2551
 2010, 2551
+2018-023
 2015-005
 2016-001
+
+27
