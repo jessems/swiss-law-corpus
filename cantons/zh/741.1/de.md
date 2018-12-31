@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "741.1"
 title: "Verkehrsabgabengesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/741.1-099.html"
+version: "2019-01-01"
+source: "https://zh.odat.ch/cc/741.1-103.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21979"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -162,16 +162,18 @@ Das Gesetz betreffend das Strassenwesen vom 20. August 1893 wird wie folgt abge�
 
 Für leichte Motorwagen, die längstens drei Jahre vor Inkrafttreten dieses Gesetzes erstmals in Verkehr gesetzt wurden und zu diesem Zeitpunkt die Voraussetzungen für eine Ermässigung nach § 10 a erfüllt haben, wird die Verkehrsabgabe für den Rest der Frist ermässigt.
 
-###### § 2
+###### § 2[^19]
 
-<sup>1</sup> Die Verkehrsabgaben für Lieferwagen, die nach Inkrafttreten dieses Gesetzes erstmals in Verkehr gesetzt werden und die den neusten geltenden Emissionscode aufweisen, werden für das Jahr der ersten Inverkehrsetzung sowie die drei folgenden Kalenderjahre um 50% ermässigt, wenn die Lieferwagen
+<sup>1</sup> Die Verkehrsabgaben für Lieferwagen, die ab 1. Januar 2015 erstmals in Verkehr gesetzt wurden bzw. werden und die den neuesten geltenden Emissionscode aufweisen, werden für das Jahr der ersten Inverkehrsetzung sowie die neun folgenden Kalenderjahre um 50% ermässigt, wenn die Lieferwagen
 
 - a. einem überwiegend gewerbemässigen Verwendungszweck dienen und
 - b. höchstens 250 g CO <sub>2</sub> je km ausstossen.
 
-<sup>2</sup> Der Fahrzeughalter hat die überwiegend gewerbemässige Verwendung des Lieferwagens nachzuweisen.
+<sup>2</sup> Unter den Voraussetzungen von Abs. 1 werden für Lieferwagen, die im Jahr 2014 erstmals in Verkehr gesetzt wurden, die Verkehrsabgaben ab 1. Januar 2019 für sechs weitere Jahre um 50% ermässigt.
 
-<sup>3</sup> Die Ermässigung der Verkehrsabgaben ist bis zur Einführung der Energie- oder Umweltetikette für Lieferwagen befristet.
+<sup>3</sup> Der Fahrzeughalter hat die überwiegend gewerbemässige Verwendung des Lieferwagens nachzuweisen.
+
+<sup>4</sup> Die Ermässigung der Verkehrsabgaben ist bis zur Einführung der Energie- oder Umweltetikette für Lieferwagen befristet.
 
 # Anhang[^10]
 
@@ -240,4 +242,5 @@ Für leichte Motorwagen, die längstens drei Jahre vor Inkrafttreten dieses Gese
 [^16]: LS 321.
 [^17]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
 [^18]: Text siehe OS 42, 356.
-[^19]: Fassung gemäss Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
+[^19]: Fassung gemäss G vom 11. Juni 2018 (OS 73, 599; ABl 2018-04-13). In Kraft seit 1. Januar 2019.
+[^20]: Fassung gemäss Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
