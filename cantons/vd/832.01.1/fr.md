@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "832.01.1"
 title: "RÈGLEMENT concernant la loi du 25 juin 1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "2018-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/027defc3-1e44-4172-b433-3e8c72de0a72/html"
+version: "2019-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c1e2680a-0096-4a2d-9255-ba7806f8e3b9/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19046"
 format: "portal-html"
 ---
@@ -200,241 +200,127 @@ arrête
 
 <sup>1</sup> Conformément à l'article 17 de la loi, le subside est calculé au moyen des formules suivantes, dont les valeurs des paramètres sont arrêtées par le Conseil d'Etat (le montant ainsi calculé est arrondi au franc supérieur) :
 
-Pour les adultes âgés de 26 ans et plus vivant seuls :
-
-Si le revenu déterminant est égal ou inférieur à C1, le subside est maximum et vaut F1.
-
-Si le revenu déterminant est supérieur à C1 et inférieur ou égal à A1, le subside est déterminé par la formule 1 ci-après.
-
-Si le revenu déterminant est supérieur à A1 et inférieur ou égal à B1, le subside est minimum et vaut E1.
-
-Si le revenu déterminant est supérieur à B1, aucun subside n'est accordé.
-
-Paramètres :
-
-E1 est le subside minimum,
-
-F1 est le subside maximum,
-
-C1 est la première limite intermédiaire de revenu déterminant,
-
-A1 est la seconde limite intermédiaire de revenu déterminant,
-
-P1 est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à C1 et inférieur ou égal à A1,
-
-B1 est la limite supérieure de revenu déterminant, à partir de laquelle l'assuré ne bénéficie plus de subside,
-
-RD est le revenu déterminant applicable au requérant.
-
-Pour les adultes âgés de 26 ans et plus vivant en famille (couples avec ou sans enfant(s) et personnes seules avec enfant(s)) :
-
-Si le revenu déterminant est égal à Fr 0.-, le subside est maximum et vaut D2.
-
-Si le revenu déterminant est inférieur ou égal à C2, le subside est déterminé par la formule 2 ci-après.
-
-Si le revenu déterminant est supérieur à C2 et inférieur ou égal à A2, le subside est déterminé par la formule 3 ci-après.
-
-Si le revenu déterminant est supérieur à A2 et inférieur ou égal à B2, le subside est minimum et vaut E2.
-
-Si le revenu déterminant est supérieur à B2, aucun subside n'est accordé.
-
-Paramètres :
-
-E2 est le subside minimum,
-
-F2 est le subside lorsque le revenu déterminant est égal à C2,
-
-C2 est la première limite intermédiaire de revenu déterminant,
-
-A2 est la seconde limite intermédiaire de revenu déterminant,
-
-R est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est inférieur ou égal à C2,
-
-P2 est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à C2 et inférieur ou égal à A2,
-
-D2 est le subside maximum,
-
-B2 est la limite supérieure de revenu déterminant, à partir de laquelle l'assuré ne bénéficie plus de subside,
-
-RD est le revenu déterminant applicable à l'unité économique de référence à laquelle appartient le requérant.
-
-Pour les enfants (0-18 ans) :
-
-Si le revenu déterminant est inférieur ou égal à C3, le subside est maximum et vaut F3.
-
-Si le revenu déterminant est supérieur à C3 et inférieur ou égal à A3, le subside est déterminé par la formule 4 ci-après.
-
-Si le revenu déterminant est supérieur à A3 et inférieur ou égal à B3, le subside est déterminé par la formule 5 ci-après.
-
-Si le revenu déterminant est supérieur à B3, aucun subside n'est accordé.
-
-Paramètres :
-
-E3 est le subside lorsque le revenu déterminant est égal à A3,
-
-F3 est le subside maximum,
-
-C3 est la première limite intermédiaire de revenu déterminant,
-
-A3 est la seconde limite intermédiaire de revenu déterminant,
-
-P3 est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à C3 et inférieur ou égal à A3,
-
-G3 est le subside minimum,
-
-B3 est la limite supérieure de revenu déterminant, à partir de laquelle l'assuré ne bénéficie plus de subside,
-
-Q est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à A3 et inférieur ou égal à B3,
-
-RD est le revenu déterminant applicable à l'unité économique de référence à laquelle appartient l'enfant.
-
-Pour les jeunes adultes âgés de 19 à 25 ans vivant seuls :
-
-Si le revenu déterminant est inférieur ou égal à C4, le subside est maximum et vaut F4.
-
-Si le revenu déterminant est supérieur à C4 et inférieur ou égal à A4, le subside est déterminé par la formule 6 ci-après.
-
-Si le revenu déterminant est supérieur à A4 et inférieur ou égal à B4, le subside est minimum et vaut E4.
-
-Si le revenu déterminant est supérieur à B4, aucun subside n'est accordé.
-
-Paramètres :
-
-E4 est le subside minimum,
-
-F4 est le subside maximum,
-
-C4 est la première limite intermédiaire de revenu déterminant,
-
-A4 est la seconde limite intermédiaire de revenu déterminant,
-
-P4 est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à C4 et inférieur ou égal à A4,
-
-B4 est la limite supérieure de revenu déterminant, à partir de laquelle l'assuré ne bénéficie plus de subside,
-
-RD est le revenu déterminant applicable au requérant.
-
-Pour les jeunes adultes âgés de 19 à 25 ans vivant en famille (couples, avec ou sans enfant(s) et personnes seules avec enfant(s)) :
-
-Si le revenu déterminant est égal à Fr 0.-, le subside est maximum et vaut D5.
-
-Si le revenu déterminant est inférieur ou égal à C5, le subside est déterminé par la formule 7 ci-après.
-
-Si le revenu déterminant est supérieur à C5 et inférieur ou égal à A5, le subside est déterminé par la formule 8 ci-après.
-
-Si le revenu déterminant est supérieur à A5 et inférieur ou égal à B5, le subside est minimum et vaut E5.
-
-Si le revenu déterminant est supérieur à B5, aucun subside n'est accordé.
-
-Paramètres :
-
-E5 est le subside minimum,
-
-F5 est le subside lorsque le revenu déterminant est égal à C5,
-
-C5 est la première limite intermédiaire de revenu déterminant,
-
-A5 est la seconde limite intermédiaire de revenu déterminant,
-
-R est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est inférieur ou égal à C5,
-
-P5 est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à C5 et inférieur ou égal à A5,
-
-D5 est le subside maximum,
-
-B5 est la limite supérieure de revenu déterminant, à partir de laquelle l'assuré ne bénéficie plus de subside,
-
-RD est le revenu déterminant applicable à l'unité économique de référence à laquelle appartient le requérant.
-
-Pour les jeunes adultes en formation âgés de 19 à 25 ans vivant seuls :
-
-Si le revenu déterminant est inférieur ou égal à C6, le subside est maximum et vaut F6.
-
-Si le revenu déterminant est supérieur à C6 et inférieur ou égal à A6, le subside est déterminé par la formule 9 ci-après.
-
-Si le revenu déterminant est supérieur à A6 et inférieur ou égal à B6, le subside est minimum et vaut E6.
-
-Si le revenu déterminant est supérieur à B6, aucun subside n'est accordé.
-
-Paramètres :
-
-E6 est le subside minimum,
-
-F6 est le subside maximum,
-
-C6 est la première limite intermédiaire de revenu déterminant,
-
-A6 est la seconde limite intermédiaire de revenu déterminant,
-
-P6 est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à C6 et inférieur ou égal à A6,
-
-B6 est la limite supérieure de revenu déterminant, à partir de laquelle l'assuré ne bénéficie plus de subside,
-
-RD est le revenu déterminant applicable au requérant.
-
-Pour les jeunes adultes en formation âgés de 19 à 25 ans vivant en famille :
-
-Si le revenu déterminant est inférieur ou égal à C7, le subside est maximum et vaut F7.
-
-Si le revenu déterminant est supérieur à C7 et inférieur ou égal à A7, le subside est déterminé par la formule 10 ci-après.
-
-Si le revenu déterminant est supérieur à A7 et inférieur ou égal à B7, le subside est déterminé par la formule 11 ci-après.
-
-Si le revenu déterminant est supérieur à B7, aucun subside n'est accordé.
-
-Paramètres :
-
-E7 est le subside lorsque le revenu déterminant est égal à A7,
-
-F7 est le subside maximum,
-
-C7 est la première limite intermédiaire de revenu déterminant,
-
-A7 est la seconde limite intermédiaire de revenu déterminant,
-
-P7 est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à C7 et inférieur ou égal à A7,
-
-G7 est le subside minimum,
-
-B7 est la limite supérieure de revenu déterminant, à partir de laquelle l'assuré ne bénéficie plus de subside,
-
-Q est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à A7 et inférieur ou égal à B7,
-
-RD est le revenu déterminant applicable à l'unité économique de référence à laquelle appartient le requérant.
-
-Pour les adultes âgés de 26 ans et plus vivant en famille (couples sans enfant) :
-
-Si le revenu déterminant est égal à Fr 0.-, le subside est maximum et vaut D8,
-
-Si le revenu déterminant est inférieur ou égal à C8, le subside est déterminé par la formule 12 ci-après,
-
-Si le revenu déterminant est supérieur à C8 et inférieur ou égal à A8, le subside est déterminé par la formule 13 ci-après,
-
-Si le revenu déterminant est supérieur à A8 et inférieur ou égal à B8, le subside est minimum et vaut E8,
-
-Si le revenu déterminant est supérieur à B8, aucun subside n'est accordé,
-
-Paramètres :
-
-E8 est le subside minimum,
-
-F8 est le subside lorsque le revenu déterminant est égal à C8,
-
-C8 est la première limite intermédiaire de revenu déterminant,
-
-A8 est la seconde limite intermédiaire de revenu déterminant,
-
-R est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est inférieur ou égal à C8,
-
-P8 est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à C8 et inférieur ou égal à A8,
-
-D8 est le subside maximum,
-
-B8 est la limite supérieure du revenu déterminant, à partir de laquelle l'assuré ne bénéficie plus de subside,
-
-RD est le revenu déterminant applicable à l'unité économique de référence à laquelle appartient le requérant.
-
-[Bild]
+- a. Pour les adultes âgés de 26 ans et plus vivant seuls :
+  - Si le revenu déterminant est égal ou inférieur à C1, le subside est maximum et vaut F1.
+  - Si le revenu déterminant est supérieur à C1 et inférieur ou égal à A1, le subside est déterminé par la formule 1 de l'alinéa 2.
+  - Si le revenu déterminant est supérieur à A1 et inférieur ou égal à B1, le subside est minimum et vaut E1.
+  - Si le revenu déterminant est supérieur à B1, aucun subside n'est accordé.
+  - Paramètres :
+    - E1 est le subside minimum,
+    - F1 est le subside maximum,
+    - C1 est la première limite intermédiaire de revenu déterminant,
+    - A1 est la seconde limite intermédiaire de revenu déterminant,
+    - P1 est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à C1 et inférieur ou égal à A1,
+    - B1 est la limite supérieure de revenu déterminant, à partir de laquelle l'assuré ne bénéficie plus de subside,
+    - RD est le revenu déterminant applicable au requérant.
+- b. Pour les adultes âgés de 26 ans et plus vivant en famille (couples avec enfant(s) et personnes seules avec enfant(s)) :
+  - Si le revenu déterminant est égal à Fr 0.-, le subside est maximum et vaut D2.
+  - Si le revenu déterminant est inférieur ou égal à C2, le subside est déterminé par la formule 2 de l'alinéa 2.
+  - Si le revenu déterminant est supérieur à C2 et inférieur ou égal à A2, le subside est déterminé par la formule 3 de l'alinéa 2.
+  - Si le revenu déterminant est supérieur à A2 et inférieur ou égal à B2, le subside est minimum et vaut E2.
+  - Si le revenu déterminant est supérieur à B2, aucun subside n'est accordé.
+  - Paramètres :
+    - E2 est le subside minimum,
+    - F2 est le subside lorsque le revenu déterminant est égal à C2,
+    - C2 est la première limite intermédiaire de revenu déterminant,
+    - A2 est la seconde limite intermédiaire de revenu déterminant,
+    - R2 est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est inférieur ou égal à C2,
+    - P2 est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à C2 et inférieur ou égal à A2,
+    - D2 est le subside maximum,
+    - B2 est la limite supérieure de revenu déterminant, à partir de laquelle l'assuré ne bénéficie plus de subside,
+    - RD est le revenu déterminant applicable à l'unité économique de référence à laquelle appartient le requérant.
+- c. Pour les enfants (0-18 ans) :
+  - Si le revenu déterminant est inférieur ou égal à C3, le subside est maximum et vaut F3 .
+  - Si le revenu déterminant est supérieur à C3 et inférieur ou égal à A3, le subside est déterminé par la formule 4 de l'alinéa 2.
+  - Si le revenu déterminant est supérieur à A3 et inférieur ou égal à B3, le subside est déterminé par la formule 5 de l'alinéa 2.
+  - Si le revenu déterminant est supérieur à B3, aucun subside n'est accordé.
+  - Paramètres :
+    - E3 est le subside lorsque le revenu déterminant est égal à A3,
+    - F3 est le subside maximum,
+    - C3 est la première limite intermédiaire de revenu déterminant,
+    - A3 est la seconde limite intermédiaire de revenu déterminant,
+    - P3 est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à C3 et inférieur ou égal à A3,
+    - G3 est le subside minimum,
+    - B3 est la limite supérieure de revenu déterminant, à partir de laquelle l'assuré ne bénéficie plus de subside,
+    - Q3 est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à A3 et inférieur ou égal à B3,
+    - RD est le revenu déterminant applicable à l'unité économique de référence à laquelle appartient l'enfant.
+- d. Pour les jeunes adultes âgés de 19 à 25 ans vivant seuls :
+  - Si le revenu déterminant est inférieur ou égal à C4, le subside est maximum et vaut F4.
+  - Si le revenu déterminant est supérieur à C4 et inférieur ou égal à A4, le subside est déterminé par la formule 6 de l'alinéa 2.
+  - Si le revenu déterminant est supérieur à A4 et inférieur ou égal à B4, le subside est minimum et vaut E4.
+  - Si le revenu déterminant est supérieur à B4, aucun subside n'est accordé.
+  - Paramètres :
+    - E4 est le subside minimum,
+    - F4 est le subside maximum,
+    - C4 est la première limite intermédiaire de revenu déterminant,
+    - A4 est la seconde limite intermédiaire de revenu déterminant,
+    - P4 est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à C4 et inférieur ou égal à A4,
+    - B4 est la limite supérieure de revenu déterminant, à partir de laquelle l'assuré ne bénéficie plus de subside,
+    - RD est le revenu déterminant applicable au requérant.
+- e. Pour les jeunes adultes âgés de 19 à 25 ans vivant en famille (couples, avec ou sans enfant(s) et personnes seules avec enfant(s)) :
+  - Si le revenu déterminant est égal à Fr 0.-, le subside est maximum et vaut D5.
+  - Si le revenu déterminant est inférieur ou égal à C5, le subside est déterminé par la formule 7 de l'alinéa 2.
+  - Si le revenu déterminant est supérieur à C5 et inférieur ou égal à A5, le subside est déterminé par la formule 8 de l'alinéa 2.
+  - Si le revenu déterminant est supérieur à A5 et inférieur ou égal à B5, le subside est minimum et vaut E5.
+  - Si le revenu déterminant est supérieur à B5, aucun subside n'est accordé.
+  - Paramètres :
+    - E5 est le subside minimum,
+    - F5 est le subside lorsque le revenu déterminant est égal à C5,
+    - C5 est la première limite intermédiaire de revenu déterminant,
+    - A5 est la seconde limite intermédiaire de revenu déterminant,
+    - R5 est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est inférieur ou égal à C5,
+    - P5 est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à C5 et inférieur ou égal à A5,
+    - D5 est le subside maximum,
+    - B5 est la limite supérieure de revenu déterminant, à partir de laquelle l'assuré ne bénéficie plus de subside,
+    - RD est le revenu déterminant applicable à l'unité économique de référence à laquelle appartient le requérant.
+- f. Pour les jeunes adultes en formation âgés de 19 à 25 ans vivant seuls :
+  - Si le revenu déterminant est inférieur ou égal à C6, le subside est maximum et vaut F6.
+  - Si le revenu déterminant est supérieur à C6 et inférieur ou égal à A6, le subside est déterminé par la formule 9 de l'alinéa 2.
+  - Si le revenu déterminant est supérieur à A6 et inférieur ou égal à B6, le subside est déterminé par la formule 9bis de l'alinéa 2.
+  - Si le revenu déterminant est supérieur à B6, aucun subside n'est accordé.
+  - Paramètres :
+    - E6 est le subside lorsque le revenu déterminant est égal à A6,
+    - G6 est le subside minumum,
+    - F6 est le subside maximum,
+    - C6 est la première limite intermédiaire de revenu déterminant,
+    - A6 est la seconde limite intermédiaire de revenu déterminant,
+    - P6 est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à C6 et inférieur ou égal à A6,
+    - Q6 est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à A6 et inférieur ou égal à B6,
+    - B6 est la limite supérieure de revenu déterminant, à partir de laquelle l'assuré ne bénéficie plus de subside,
+    - RD est le revenu déterminant applicable au requérant.
+- g. Pour les jeunes adultes en formation âgés de 19 à 25 ans vivant en famille :
+  - Si le revenu déterminant est inférieur ou égal à C7, le subside est maximum et vaut F7.
+  - Si le revenu déterminant est supérieur à C7 et inférieur ou égal à A7, le subside est déterminé par la formule 10 de l'alinéa 2.
+  - Si le revenu déterminant est supérieur à A7 et inférieur ou égal à B7, le subside est déterminé par la formule 11 de l'alinéa 2.
+  - Si le revenu déterminant est supérieur à B7, aucun subside n'est accordé.
+  - Paramètres :
+    - E7 est le subside lorsque le revenu déterminant est égal à A7,
+    - F7 est le subside maximum,
+    - C7 est la première limite intermédiaire de revenu déterminant,
+    - A7 est la seconde limite intermédiaire de revenu déterminant,
+    - P7 est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à C7 et inférieur ou égal à A7,
+    - G7 est le subside minimum,
+    - B7 est la limite supérieure de revenu déterminant, à partir de laquelle l'assuré ne bénéficie plus de subside,
+    - Q7 est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à A7 et inférieur ou égal à B7,
+    - RD est le revenu déterminant applicable à l'unité économique de référence à laquelle appartient le requérant.
+- h. Pour les adultes âgés de 26 ans et plus vivant en famille (couples sans enfant) :
+  - Si le revenu déterminant est égal à Fr 0.-, le subside est maximum et vaut D8,
+  - Si le revenu déterminant est inférieur ou égal à C8, le subside est déterminé par la formule 12 de l'alinéa 2,
+  - Si le revenu déterminant est supérieur à C8 et inférieur ou égal à A8, le subside est déterminé par la formule 13 de l'alinéa 2,
+  - Si le revenu déterminant est supérieur à A8 et inférieur ou égal à B8, le subside est minimum et vaut E8,
+  - Si le revenu déterminant est supérieur à B8, aucun subside n'est accordé,
+    - Paramètres :
+      - E8 est le subside minimum,
+      - F8 est le subside lorsque le revenu déterminant est égal à C8,
+      - C8 est la première limite intermédiaire de revenu déterminant,
+      - A8 est la seconde limite intermédiaire de revenu déterminant,
+      - R8 est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est inférieur ou égal à C8,
+      - P8 est le coefficient qui détermine la progressivité de la courbe lorsque le revenu déterminant est supérieur à C8 et inférieur ou égal à A8,
+      - D8 est le subside maximum,
+      - B8 est la limite supérieure du revenu déterminant, à partir de laquelle l'assuré ne bénéficie plus de subside,
+      - RD est le revenu déterminant applicable à l'unité économique de référence à laquelle appartient le requérant.
+
+<sup>2</sup> Formules<br>[Bild]
 
 ###### Art. 22
 
@@ -608,7 +494,7 @@ RD est le revenu déterminant applicable à l'unité économique de référence 
 
 ###### Art. 35 Entrée en vigueur
 
-<sup>1</sup> Le Département de la prévoyance sociale et des assurances est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 1997.
+<sup>1</sup> Le Département de la prévoyance sociale et des assurances[^60] est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 1997.
 
 [^1]: Historique: Modif. 6 du 01.05.2013 (Modification Al. 1 a,c; entrée en vigueur au 01.01.2012)
 [^2]: Historique: Modif. 6 du 01.05.2013 (Modification ; entrée en vigueur au 01.01.2012)
@@ -661,7 +547,7 @@ RD est le revenu déterminant applicable à l'unité économique de référence 
 [^49]: Historique: Modif. 1 du 10.09.2001 (Modification Al. 2; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Modification Al. t,1; entrée en vigueur au 01.01.2012; Abrogation Al. 2; entrée en vigueur au 01.01.2012)
 [^50]: Historique: Modif. 6 du 01.05.2013 (Modification Al. 1,2; entrée en vigueur au 01.01.2012; Introduction Al. 3; entrée en vigueur au 01.01.2012)
 [^51]: Historique: Modif. 1 du 10.09.2001 (Introduction Art. 32a; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Modification Al. 1; entrée en vigueur au 01.01.2012; Introduction Al. 2-5; entrée en vigueur au 01.01.2012)
-[^52]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[^52]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
 [^53]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
 [^54]: Historique: Modif. 1 du 10.09.2001 (Introduction Art. 32b; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Modification Al. 1; entrée en vigueur au 01.01.2012; Abrogation Al. 2; entrée en vigueur au 01.01.2012)
 [^55]: Historique: Modif. 1 du 10.09.2001 (Introduction Art. 32c; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Modification Al. 1,2; entrée en vigueur au 01.01.2012; Introduction Al. 3; entrée en vigueur au 01.01.2012)
@@ -669,5 +555,5 @@ RD est le revenu déterminant applicable à l'unité économique de référence 
 [^57]: Historique: Modif. 6 du 01.05.2013 (Introduction Art. 32e; entrée en vigueur au 01.01.2012)
 [^58]: Historique: Modif. 1 du 10.09.2001 (Modification Al. 2; entrée en vigueur au 01.01.2002) / Modif. 6 du 01.05.2013 (Abrogation Art. 33; entrée en vigueur au 01.01.2012)
 [^59]: Historique: Modif. 10 du 09.05.2018 (Introduction Art. 33a; entrée en vigueur au 01.01.2018)
-[^60]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-[^61]: Voir l'organigramme de l'Etat de Vaud
+[^60]: Voir l'organigramme de l'Etat de Vaud
+[^61]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
