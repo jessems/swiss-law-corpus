@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "800.104"
 title: "Beschluss betreffend die beim Vollzug des Gesundheitsgesetzes anfallenden Kosten"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/96450/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/96452/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19021"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Beschluss
 betreffend die beim Vollzug des
 Gesundheitsgesetzes anfallenden Kosten
-vom 18.12.2013 (Stand 01.01.2017)
+vom 18.12.2013 (Stand 01.01.2019)
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Bundesgesetz über die universitären Medizinalberufe vom
@@ -71,43 +71,32 @@ Nach Erteilung einer Bewilligung zur Berufsausübung im Sinne des Bundesgesetzes
 (Medizinalberufegesetz, MedBG) werden folgende Gebühren erhoben:
 1
 
-a)
-
-b)
+a) * Ärzte mit einer Bewilligung zur selbstständigen
+Berufsausübung(der obligatorische Ausbildungskurs über die Kenntnisse des Walliser Gesundheitssystems, der von der Dienststelle für Gesundheitswesen organisiert wird, ist darin enthalten)
 
 2
 
-Ärzte, Apotheker, Zahnärzte und Chiropraktoren
-mit einer Bewilligung zur selbstständigen Berufsausübung
-Ärzte, Apotheker, Zahnärzte und Chiropraktoren
-mit einer Bewilligung zur unselbstständigen Berufsausübung
-
-Fr. 600
-
-Fr. 600
+Fr. 700
 
 800.104
+a bis) *
+Apotheker, Zahnärzte und Chiropraktoren mit einer Bewilligung zur selbstständigen Berufsausübung
+Fr. 600
+b)
+Ärzte, Apotheker, Zahnärzte und Chiropraktoren
+mit einer Bewilligung zur unselbstständigen Berufsausübung
+Fr. 600
 c)
-
 Assistenzärzte
-
-und
-
-Assistenzchiropraktoren
-
+und Assistenzchiropraktoren
+Fr. 200
 d)
-
 Änderung der befristeten Bewilligung als
 Assistenzzahnarzt nach altem Recht in eine unbefristete Bewilligung zur unselbstständigen Berufsausübung
-Verlängerung der Bewilligung
-
 Fr. 200
-
 e)
-
-Fr. 200
+Verlängerung der Bewilligung
 Fr. 150
-
 Wenn eine Gesundheitsfachperson, die bereits eine Bewilligung besitzt,
 aufgrund einer Statusänderung eine neue Bewilligung verlangt, wird die
 entsprechende Gebühr erhoben.
@@ -140,6 +129,9 @@ Fr. 400
 Fr. 400
 Fr. 150
 
+3
+
+800.104
 2.2 Krankenanstalten und -institutionen
 Art. 5
 
@@ -156,16 +148,6 @@ Eröffnung der Einrichtung
 2.
 3.
 
-Änderung der Bewilligung
-Erneuerung der Bewilligung
-
-Fr. 1'500 bis 3'000
-Fr. 1'500
-Fr. 500 bis 1'500
-3
-
-800.104
-
 b)
 
 c)
@@ -174,12 +156,15 @@ d)
 
 e)
 
-f)
-
-g)
-
 4
 
+Änderung der Bewilligung
+Erneuerung der Bewilligung
+
+Fr. 1'500 bis 3'000
+Fr. 1'500
+
+Fr. 500 bis 1'500
 4.
 Inspektion
 Fr. 1'000
@@ -226,36 +211,32 @@ Fr. 500 bis 1'000
 4.
 Inspektion
 Fr. 500 bis 1'000
+
+800.104
+f)
+
+g)
+
+h)
+
 Laboratorien für medizinische Analysen:
 1.
 Eröffnung der Einrichtung
-Fr. 1'000
 2.
 Änderung der Bewilligung
-Fr. 200 bis 500
 3.
 Erneuerung der Bewilligung
-Fr. 500
 4.
 Inspektion
-Fr. 500
 Einrichtungen, die ambulante Leistungen erbringen:
 1.
 Eröffnung der Einrichtung
-Fr. 1'000
 2.
 Änderung der Bewilligung
-Fr. 200 bis 500
 3.
 Erneuerung der Bewilligung
-Fr. 500
 4.
 Inspektion
-Fr. 1'000
-
-800.104
-h)
-
 Zahnkliniken:
 1.
 Eröffnung der Einrichtung
@@ -268,6 +249,14 @@ Inspektion
 
 Art. 5a *
 
+Fr. 1'000
+Fr. 200 bis 500
+Fr. 500
+Fr. 500
+Fr. 1'000
+Fr. 200 bis 500
+Fr. 500
+Fr. 1'000
 Fr. 1'000
 Fr. 200 bis 500
 Fr. 500
@@ -300,6 +289,9 @@ Es kann ausnahmsweise darauf verzichtet werden, die gesamte oder ein
 Teil der Gebühr einzuziehen.
 3
 
+5
+
+800.104
 2.3 Arzneimittel und Medizinprodukte
 Art. 6
 
@@ -314,8 +306,6 @@ b)
 öffentliche Apotheke
 Apotheke einer Einrichtung
 
-Fr. 600
-
 c)
 d)
 e)
@@ -327,6 +317,9 @@ Drogerie
 Inspektion der nachträglichen Kontrolle von Medizinprodukten gemäss Artikel 24 der Medizinprodukteverordnung vom 17. Oktober 2001
 (MepV)
 
+Art. 7
+
+Fr. 600
 oder
 
 Institution
@@ -336,10 +329,6 @@ Fr. 500
 Fr. 500
 
 Fr. 180/Stunde
-5
-
-800.104
-Art. 7
 
 Andere Bewilligungen
 
@@ -356,6 +345,8 @@ d)
 e)
 f)
 g)
+
+6
 
 Bewilligung für den Versandhandel
 Bewilligung für das Lagern von Blut
@@ -379,6 +370,7 @@ Fr. 100
 
 Fr. 150 bis 1'000
 
+800.104
 2.4 Forschung am Menschen
 Art. 8
 
@@ -391,8 +383,6 @@ a)
 b)
 c)
 
-6
-
 Bewilligung
 Änderung der Bewilligung
 Verlängerung der Bewilligung
@@ -401,7 +391,6 @@ Fr. 500
 Fr. 200
 Fr. 200
 
-800.104
 2.5 Hotellerie und Restaurationsbetriebe
 Art. 9
 
@@ -436,6 +425,9 @@ Arbeit die gewöhnliche Geschäftstätigkeit überschreitet: 180 Franken pro
 Stunde.
 1
 
+7
+
+800.104
 3 Schlussbestimmungen
 Art. 12
 
@@ -451,7 +443,7 @@ Das Departement wird mit dem Vollzug dieses Beschlusses betraut, der
 im Amtsblatt veröffentlicht wird und am 1. Januar 2014 in Kraft tritt.
 2
 
-7
+8
 
 800.104
 
@@ -459,46 +451,66 @@ im Amtsblatt veröffentlicht wird und am 1. Januar 2014 in Kraft tritt.
 Beschluss
 18.12.2013
 19.10.2016
-
-8
+21.11.2018
+21.11.2018
 
 Inkrafttreten
 01.01.2014
 01.01.2017
+01.01.2019
+01.01.2019
 
 Element
 Erlass
 Art. 5a
+Art. 3 Abs. 1, a)
+Art. 3 Abs. 1, a bis)
 
 Änderung
 Erstfassung
+eingefügt
+geändert
 eingefügt
 
 Quelle Publikation
 BO/Abl. 52/2013
 BO/Abl. 44/2016
+RO/AGS 2018-067
+RO/AGS 2018-067
+
+9
 
 800.104
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 3 Abs. 1, a)
+Art. 3 Abs. 1, a bis)
 Art. 5a
+
+10
 
 Beschluss
 18.12.2013
+21.11.2018
+21.11.2018
 19.10.2016
 
 Inkrafttreten
 01.01.2014
+01.01.2019
+01.01.2019
 01.01.2017
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 eingefügt
 
 Quelle Publikation
 BO/Abl. 52/2013
+RO/AGS 2018-067
+RO/AGS 2018-067
 BO/Abl. 44/2016
-
-9
