@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.01"
 title: "Règlement général d'application de la loi sur les contributions directes"
 lang: "fr"
-version: "2018-05-05"
-source: "https://www.lexfind.ch/tolv/54407/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/54408/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10225"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement général d'application
 de la loi sur les contributions directes (RELCdir)
 
 Etat au
-5 mai 2018
+1er janvier 2019
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les contributions directes (LCdir), du 21 mars 20001);
@@ -54,14 +54,9 @@ l'autorité parentale conjointement, que les enfants séjournent alternativement
 de manière équivalente chez l'un et l'autre, et qu'aucune contribution
 d'entretien n'est versée en faveur des enfants, la déduction pour enfants est
 répartie conformément aux dispositions contenues dans la convention ratifiée
-o
-
-FO 2000 N 85
-1)
-RSN 631.0
-2)
-er
-Teneur selon A du 20 août 2008 (FO 2008 N° 41) avec effet au 1 janvier 2009
+FO 2000 No 85
+1) RSN 631.0
+2) Teneur selon A du 20 août 2008 (FO 2008 N° 41) avec effet au 1 er janvier 2009
 
 1
 
@@ -145,18 +140,12 @@ LCdir.
 2
 
 RS 210
-er
-Abrogé par A du 11 mai 2016 (FO 2016 N° 19) avec effet rétroactif au 1 janvier 2016
-er
-Teneur selon A du 11 mai 2016 (FO 2016 N° 19) avec effet rétroactif au 1 janvier 2016
-er
-Teneur selon A du 11 mai 2016 (FO 2016 N° 19) avec effet rétroactif au 1 janvier 2016
-er
-Teneur selon A du 11 mai 2016 (FO 2016 N° 19) avec effet rétroactif au 1 janvier 2016
-er
-Teneur selon A du 11 mai 2016 (FO 2016 N° 19) avec effet rétroactif au 1 janvier 2016
-er
-Teneur selon A du 11 mai 2016 (FO 2016 N° 19) avec effet rétroactif au 1 janvier 2016
+Abrogé par A du 11 mai 2016 (FO 2016 N° 19) avec effet rétroactif au 1 er janvier 2016
+Teneur selon A du 11 mai 2016 (FO 2016 N° 19) avec effet rétroactif au 1er janvier 2016
+Teneur selon A du 11 mai 2016 (FO 2016 N° 19) avec effet rétroactif au 1 er janvier 2016
+Teneur selon A du 11 mai 2016 (FO 2016 N° 19) avec effet rétroactif au 1 er janvier 2016
+Teneur selon A du 11 mai 2016 (FO 2016 N° 19) avec effet rétroactif au 1er janvier 2016
+Teneur selon A du 11 mai 2016 (FO 2016 N° 19) avec effet rétroactif au 1 er janvier 2016
 
 631.01
 Imposition
@@ -324,13 +313,9 @@ renouvelables s'effectue conformément à l'ordonnance du Département fédéral
 des finances, du 24 août 199213).
 11)
 
-er
-
-Teneur selon A du 26 avril 2004 (FO 2004 N° 34) avec effet au 1 janvier 2004
-er
-Teneur selon A du 26 avril 2004 (FO 2004 N° 34) avec effet au 1 janvier 2004
-13)
-RS 642.116.1
+Teneur selon A du 26 avril 2004 (FO 2004 N° 34) avec effet au 1er janvier 2004
+Teneur selon A du 26 avril 2004 (FO 2004 N° 34) avec effet au 1 er janvier 2004
+13) RS 642.116.1
 12)
 
 4
@@ -342,12 +327,12 @@ déduction
 Art. 1914) Le taux de déduction pour les mesures en faveur de l'utilisation
 rationnelle de l'énergie se monte à 50% au cours des cinq premières années
 après l'acquisition de l'immeuble et, passé ce délai, à 100%.
-2
-
 Les dépenses d’investissement liées aux installations utilisant des énergies
 renouvelables (énergie solaire, géothermie, chaleur ambiante captée avec ou
 sans pompe à chaleur, énergie éolienne et biomasse (y compris le bois et le
 biogaz)) sont intégralement déductibles dès l’acquisition de l’immeuble.
+2
+
 e) nouvelle
 estimation
 cadastrale
@@ -356,18 +341,18 @@ Art. 2015) 1Les dépenses d’investissement liées aux mesures en faveur de
 l’utilisation rationnelle de l’énergie augmentent la valeur de l’immeuble et
 entrent dans le calcul de la nouvelle estimation cadastrale à raison des 2/3
 dans le cas de la transformation d’un ancien bâtiment.
-2
-
 Les dépenses d’investissement liées aux installations utilisant des énergies
 renouvelables n’augmentent pas la valeur de l’immeuble dans le cas de la
 transformation d’un ancien bâtiment.
-3
+2
 
 En cas de nouvelle construction, les dépenses d’investissement prévues aux
 alinéas 1 et 2 sont prises en considération lors de la détermination de
 l’estimation cadastrale conformément au règlement concernant la
 détermination de l’estimation cadastrale des immeubles (bâtiments et terrains
 non agricoles) (REI), du 1er novembre 200016).
+3
+
 Révision
 intermédiaire
 
@@ -401,23 +386,14 @@ francs.
 
 14)
 
-er
-
-Teneur selon A du 26 avril 2004 (FO 2004 N° 34) avec effet au 1 janvier 2004 et A du 20
-er
-août 2008 (FO 2008 N° 41) avec effet au 1 janvier 2009
-15)
-er
-Teneur selon A du 20 août 2008 (FO 2008 N° 41) avec effet au 1 janvier 2009
-16)
-RSN 631.022
-17)
-Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
-18)
-Teneur selon A du 21 octobre 2015 (FO 2015 N° 42) avec effet rétroactif au 19 octobre 2015
+Teneur selon A du 26 avril 2004 (FO 2004 N° 34) avec effet au 1 er janvier 2004 et A du 20
+août 2008 (FO 2008 N° 41) avec effet au 1er janvier 2009
+15) Teneur selon A du 20 août 2008 (FO 2008 N° 41) avec effet au 1 er janvier 2009
+16) RSN 631.022
+17) Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
+18) Teneur selon A du 21 octobre 2015 (FO 2015 N° 42) avec effet rétroactif au 19 octobre 2015
 (approbation par la Confédération en date du 30 décembre 2015)
-19)
-Teneur selon R du 9 février 2005 (FO 2005 N° 13) et A du 20 décembre 2006 (FO 2006 N°
+19) Teneur selon R du 9 février 2005 (FO 2005 N° 13) et A du 20 décembre 2006 (FO 2006 N°
 98)
 
 5
@@ -814,8 +790,8 @@ b) dans les bureaux des communes, aux heures fixées par chacune d'elles.
 2
 
 Pour tout renseignement donné oralement en dehors des heures prévues à
-l'alinéa précédant et concernant la taxation annuelle d'un contribuable, un
-émolument de 7 francs est dû.
+l'alinéa précédent et concernant la taxation annuelle d'un contribuable, un
+émolument de 10 francs est dû.
 3
 
 La communication d'un renseignement donné par écrit est soumise à un
@@ -830,17 +806,17 @@ Art. 36a27) 1Le Département des finances et de la santé (ci-après: le
 département) est compétent pour établir à quelles conditions la consultation
 par informatique de données fiscales peut être autorisée, au sens de l’article
 176, alinéa 5 LCdir.
-2
-
 Le service des contributions exploite, pour l’accomplissement des tâches qui
 lui incombent en vertu de la loi, un système d’information SIPP (Système
 intégré des personnes physiques).
-3
+2
 
 Il est l’autorité d’exécution du département pour octroyer, modifier ou
 supprimer les droits de consultation par informatique du SIPP, selon les
 principes de la LCdir et de la loi sur la protection des données, du 30
 septembre 200828) (ci-après: la LCPD).
+3
+
 4
 
 Le service informatique de l'entité neuchâteloise est le gestionnaire du SIPP; il
@@ -863,18 +839,15 @@ fonction des besoins de l’autorité requérante.
 25)
 
 Teneur selon A du 19 novembre 2008 (FO 2008 N° 53)
-Teneur selon A du 19 novembre 2008 (FO 2008 N° 53) et A du 2 mai 2018 (FO 2018 N° 18)
-avec effet au lendemain de sa publication dans la FO, soit le 5 mai 2018
-27)
-Introduit par A du 19 novembre 2008 (FO 2008 N° 53). Dans tout le texte, la désignation du
+Teneur selon A du 19 novembre 2008 (FO 2008 N° 53), A du 2 mai 2018 (FO 2018 N° 18)
+avec effet au lendemain de sa publication dans la FO, soit le 5 mai 2018 2018 (art. 18 avec
+effet au 1er janvier 2019)
+27) Introduit par A du 19 novembre 2008 (FO 2008 N° 53). Dans tout le texte, la désignation du
 département a été adaptée en application de l'article 12 de l'A fixant les attributions et
 l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N°
-er
-31), avec effet au 1 août 2013.
-28)
-RSN 150.30
-29)
-Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
+31), avec effet au 1er août 2013.
+28) RSN 150.30
+29) Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
 26)
 
 10
@@ -938,10 +911,8 @@ données du SIPP.
 
 Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
 Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
-32)
-Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
-33)
-Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
+32) Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
+33) Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
 31)
 
 11
@@ -984,7 +955,7 @@ Frais divers de chancellerie
 Rappel
 
 Art. 3736) Le rappel adressé au contribuable pour qu'il remplisse ses
-obligations de procédure est soumis à un émolument de 40 francs.
+obligations de procédure est soumis à un émolument de 50 francs.
 
 Prolongation de
 délai pour le dépôt
@@ -995,8 +966,8 @@ individuelle
 
 Art. 3837) 1L'octroi d'une prolongation de délai pour le dépôt de la déclaration
 d'impôt est soumis aux émoluments suivants:
-a) pour une prolongation de délai entre le 30 avril et le 30 juin ...... 20 francs
-b) pour une prolongation de délai au-delà du 30 juin ..................... 30 francs
+a) pour une prolongation de délai entre le 30 avril et le 30 juin ...... 25 francs
+b) pour une prolongation de délai au-delà du 30 juin ..................... 40 francs
 2
 
 La date du dépôt de la déclaration d'impôt est déterminante pour fixer
@@ -1008,36 +979,34 @@ Art. 38a38) 1L'octroi de prolongations de délai pour le dépôt de déclaration
 d'impôt requises par un mandataire est soumis aux conditions et émoluments
 suivants:
 a) pour une première prolongation
-20 francs par déclaration
+25 francs par déclaration
 de délai au 30 juin ..............................................
-maximum 300 francs
+maximum 350 francs
 b) pour une deuxième prolongation de délai
 au 30 septembre, selon le tarif suivant:
-de 1 à 50 contribuables ...................................... 5 francs par déclaration
-de 51 à 200 contribuables .................................. 4 francs par déclaration
+
 34)
 
 Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
 Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
-36)
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-37)
-Teneur selon A du 13 février 2002 (FO 2002 N° 14) et A du 5 mars 2003 (FO 2003 N° 20)
-er
-avec effet rétroactif au 1 janvier 2003
-38)
-Introduit selon A du 13 février 2002 (FO 2002 N° 14), modifié par A du 5 mars 2003 (FO
-er
-2003 N° 20) avec effet rétroactif au 1 janvier 2003 et A du 21 décembre 2005 (FO 2005 N°
-100)
+36) Teneur selon A du 21 décembre 2005 (FO 2005 N° 100) et A du 2 mai 2018 2018 (art. 18
+avec effet au 1er janvier 2019)
+37) Teneur selon A du 13 février 2002 (FO 2002 N° 14), A du 5 mars 2003 (FO 2003 N° 20) avec
+effet rétroactif au 1er janvier 2003 et A du 2 mai 2018 2018 (art. 18 avec effet au 1er janvier
+2019)
+38) Introduit selon A du 13 février 2002 (FO 2002 N° 14), modifié par A du 5 mars 2003 (FO
+2003 N° 20) avec effet rétroactif au 1er janvier 2003, A du 21 décembre 2005 (FO 2005 N°
+100) 2018 (art. 18 avec effet au 1er janvier 2019)
 35)
 
 12
 
 631.01
-201 contribuables et plus .................................... 3 francs par déclaration
+de 1 à 50 contribuables ...................................... 6 francs par déclaration
+de 51 à 200 contribuables .................................. 5 francs par déclaration
+201 contribuables et plus .................................... 4 francs par déclaration
 c) pour une troisième prolongation de
-délai au 31 octobre ............................................ 10 francs par déclaration
+délai au 31 octobre ............................................ 15 francs par déclaration
 2
 
 Si les quotas de dépôt de déclarations d'impôt selon les lettres a, b et c ciaprès ne sont pas respectés, un rappel est adressé au mandataire et est
@@ -1102,23 +1071,20 @@ a) Classes de traitement 1 à 5 ................................................
 85 francs/heure
 b) Classes de traitement 6 à 9 ............................................................
 125 francs/heure
-c) Classes de traitement 10 à 16 ........................................................
-190 francs/heure
 39)
 
 Teneur selon A du 20 décembre 2006 (FO 2006 N° 98) et A du 2 mai 2018 (FO 2018 N° 18)
 avec effet au lendemain de sa publication dans la FO, soit le 5 mai 2018
-40)
-Teneur selon A du 20 décembre 2006 (FO 2006 N° 98) et A du 2 mai 2018 (FO 2018 N° 18)
+40) Teneur selon A du 20 décembre 2006 (FO 2006 N° 98) et A du 2 mai 2018 (FO 2018 N° 18)
 avec effet au lendemain de sa publication dans la FO, soit le 5 mai 2018
 
 13
 
 631.01
-Hypothèque légale Art. 41a41)
+c) Classes de traitement 10 à 16 ........................................................
+190 francs/heure
+Hypothèque légale Art. 41a41) La consignation selon l’article 247, alinéa 2 LCdir nécessitant
 et consignation
-
-La consignation selon l’article 247, alinéa 2 LCdir nécessitant
 l’assentiment de l’autorité fiscale est soumise à un émolument de 100 francs.
 
 CHAPITRE 12
@@ -1186,7 +1152,6 @@ l'impôt à la source 2000.
 La prise en considération des charges extraordinaires au sens de l'article 281,
 alinéas 5 et 6 LCdir a lieu par le biais d'une révision du montant d'impôt à la
 source dû pour la période fiscale 2000.
-
 41)
 42)
 
@@ -1236,8 +1201,7 @@ Pour les personnes soumises à l'imposition modifiée d'après la dépense le
 
 RLN III 612
 RLN III 398
-45)
-FO 2016 N° 19
+45) FO 2016 N° 19
 44)
 
 15
