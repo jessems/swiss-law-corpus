@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/325"
 title: "Ordonnance du 6 juin 2014 concernant les systèmes d'information du service vétérinaire public (OSIVét)"
 short: "OSIVét"
 lang: "fr"
-version: "2015-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/325/20151201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-325-20151201-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/325/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-325-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,26 +17,41 @@ du service vétérinaire public
 916.408
 
 (OSIVét)
-du 6 juin 2014 (Etat le 1er décembre 2015)
+du 6 juin 2014 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
-vu l’art. 54a de la loi du 1er juillet 1966 sur les épizooties (LFE)1,
-vu les art. 165c, al. 3, let. d, et 165g de la loi du 29 avril 1998 sur l’agriculture
-(LAgr)2,
+vu l’art. 54a, al. 7, de la loi du 1er juillet 1966 sur les épizooties (LFE)1,
+vu l’art. 62, al. 6, de la loi du 20 juin 2014 sur les denrées alimentaires (LDAl)2,
+vu l’art. 165g de la loi du 29 avril 1998 sur l’agriculture (LAgr)3,
+vu l’art. 64f de la loi du 15 décembre 2000 sur les produits thérapeutiques (LPTh)4,5
 arrête:
 
 Section 1
 
 Dispositions générales
 
-Art. 1
+Art. 16
 
 Objet
 
-1 La présente ordonnance règle l’exploitation du système d’information pour les
+1 La présente ordonnance règle l’exploitation des systèmes d’information suivants:
 
-données d’exécution du service vétérinaire public (ASAN) et celle du système
-d’information pour les données des laboratoires (ALIS). Elle réglemente notamment:
+a.
+
+le système d’information pour les données d’exécution du service vétérinaire
+public (ASAN);
+
+b.
+
+le système d’information pour les données des laboratoires (ALIS);
+
+c.
+
+le système d’information pour les résultats du contrôle des animaux avant
+l’abattage et du contrôle des viandes (Fleko).
+
+2 Elle réglemente notamment:
+
 a.
 
 les compétences;
@@ -63,11 +78,33 @@ l’archivage;
 
 g.
 
-le financement d’ASAN.
+le financement d’ASAN et d’ALIS.
 
-2 ASAN et ALIS sont des sous-systèmes du système d’information central commun
+RO 2014 1691
+1
+RS 916.40
+2
+RS 817.0
+3
+RS 910.1
+4
+RS 812.21
+5
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4543).
+6
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4543).
 
-visé à l’art. 2, let. a.
+1
+
+916.408
+
+Production agricole
+
+3 ASAN, ALIS et Fleko sont des sous-systèmes du système d’information central
+commun visé à l’art. 2, let. a.
+
 Art. 2
 
 Définitions
@@ -78,21 +115,9 @@ a.
 système d’information central commun: système d’information établi en
 commun tout au long de la chaîne alimentaire par l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV) et par l’Office fédéral de
 l’agriculture (OFAG) afin d’assurer la sécurité des denrées alimentaires et
-
-RO 2014 1691
-1
-RS 916.40
-2
-RS 910.1
-
-1
-
-916.408
-
-Production agricole
-
 des aliments pour animaux, la santé animale, la protection des animaux et la
 qualité de la production primaire;
+
 b.
 
 sous-système: système d’information qui fait partie du système d’information central commun;
@@ -121,22 +146,24 @@ g.
 
 production primaire: production de denrées alimentaires et d’aliments pour
 animaux non transformés.
+Tâches de l’OSAV et de l’OFAG
 
-Art. 3
+Art. 37
+1 L’OSAV:
 
-Tâches de l’OSAV
+7
 
-1 L’OSAV veille à l’exploitation d’ASAN et d’ALIS, et en garantit la disponibilité.
-2 Pour ce faire, il:
+2
 
 a.
 
-conclut des conventions avec les fournisseurs de prestations qui mettent à
-disposition l’infrastructure et les prestations informatiques;
+veille à l’exploitation d’ASAN, d’ALIS et de Fleko et en garantit la disponibilité;
 
 b.
 
-conclut des conventions d’utilisation avec les cantons;
+assume la responsabilité de ces systèmes d’information et prend notamment
+les mesures qui permettent d’en assurer une exploitation économique et de
+garantir la protection et la sécurité des données;
 
 c.
 
@@ -144,20 +171,36 @@ c.
 
 d.
 
-établit le budget et les comptes annuels.
+conclut des conventions d’utilisation avec les cantons;
 
-3 Il est responsable des systèmes d’information. Il prend notamment les mesures qui
+e.
 
-permettent d’assurer une exploitation économique des systèmes et de garantir la
-protection et la sécurité des données.
+établit le budget et les comptes annuels pour ASAN et ALIS;
+
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4543).
+
+Systèmes d’information du service vétérinaire public. O
+
+f.
+
+916.408
+
+conclut pour ASAN et ALIS des conventions avec les fournisseurs de prestations qui mettent à disposition l’infrastructure et les prestations informatiques.
+
+2 L’OFAG conclut une convention avec le prestataire de services pour Fleko, qui
+
+fournit l’infrastructure et les services informatiques.
+
 Art. 4
 
 Services ayant un droit d’accès
 
 Les services et les personnes mentionnés ci-dessous peuvent traiter en ligne les
-données d’ASAN et d’ALIS dans les limites de leurs tâches légales:
+données d’ASAN, d’ALIS et de Fleko dans les limites de leurs tâches légales:8
 
-2
+8
+9
 
 a.
 
@@ -169,10 +212,6 @@ b.
 l’OFAG: afin de garantir la sécurité et l’hygiène des denrées alimentaires, la
 protection contre la tromperie, la sécurité des aliments pour animaux, la
 santé animale, la protection des animaux et la qualité de la production primaire;
-
-Systèmes d’information du service vétérinaire public. O
-
-916.408
 
 c.
 
@@ -190,28 +229,35 @@ e.
 l’Unité fédérale pour la filière alimentaire (UFAL): afin de garantir la surveillance de l’exécution de la législation phytosanitaire et des législations
 relatives aux aliments pour animaux, aux épizooties, à la protection des animaux et aux denrées alimentaires;
 
-f.
+f.9
 
-les autorités cantonales d’exécution: d’une part afin de remplir leurs tâches
+les autorités d’exécution cantonales: d’une part afin de remplir leurs tâches
 d’exécution concernant la sécurité et l’hygiène des denrées alimentaires, la
-protection contre la tromperie, la sécurité des aliments pour animaux, la
-santé animale, la protection des animaux et la qualité de la production primaire et afin de remplir leurs tâches dans ce domaine, d’autre part afin de
-corriger les données dans ALIS;
+protection contre la tromperie, la sécurité des aliments pour animaux, la santé animale, la protection des animaux et la qualité de la production primaire,
+et afin de remplir leurs tâches dans ce domaine, d’autre part afin de corriger
+les données;
 
 g.
 
 les tiers mandatés: afin d’exécuter les tâches pour lesquelles ils sont mandatés, dans la mesure où les conditions de l’art. 11 sont remplies;
 
-h.
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4543).
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4543).
 
-les laboratoires agréés: afin de remplir leur devoir d’annonce et de corriger
-les données erronées qu’ils ont annoncées à ALIS;
+3
 
-i.
+916.408
 
-les collaborateurs du service technique et les administrateurs d’ASAN et
-d’ALIS: afin de garantir la fonctionnalité des systèmes, de remédier aux
-pannes, d’attribuer les droits d’accès et d’apporter un soutien aux utilisateurs.
+Production agricole
+
+h.10 les laboratoires agréés: afin de remplir leur devoir d’annonce, de rectifier des
+données erronées et d’informer sur les prélèvements effectués par les autorités d’exécution;
+i.11 les collaborateurs du service technique et les administrateurs d’ASAN,
+d’ALIS et de Fleko: afin de garantir le bon fonctionnement des systèmes, de
+remédier aux pannes, d’attribuer les droits d’accès et d’apporter un soutien
+aux utilisateurs.
 
 Section 2
 Système d’information pour les données d’exécution du service
@@ -243,12 +289,7 @@ d.
 
 la gestion des paramètres système et des utilisateurs.
 
-3
-
-916.408
 Art. 6
-
-Production agricole
 
 Contenu
 
@@ -275,8 +316,21 @@ d.
 des données utilisateurs: données d’authentification, rôles attribués aux utilisateurs et paramètres de base pour l’utilisation d’ASAN.
 
 2 La liste des données figure à l’annexe 1.
+10
+11
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4543).
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4543).
+
+Systèmes d’information du service vétérinaire public. O
 
 Art. 7
+
+916.408
 
 Saisie et transmission des données
 
@@ -290,8 +344,7 @@ saisie de données supplémentaires dans ASAN.
 
 contrôle dans le système d’information pour les données de contrôle (Acontrol) visé
 aux art. 6 à 9 de l’ordonnance du 23 octobre 2013 sur les systèmes d’information
-dans le domaine de l’agriculture (OSIAgr)3 soit directement soit en les téléchargeant
-à partir des systèmes d’information du canton.
+dans le domaine de l’agriculture (OSIAgr)12 soit directement soit en les téléchargeant à partir des systèmes d’information du canton.
 Art. 8
 
 Accès aux données fixes
@@ -318,15 +371,7 @@ Accès aux données d’exécution
 Dans la mesure où leurs tâches le requièrent selon l’art. 4, les personnes suivantes
 ont accès en ligne aux données d’exécution:
 
-3
-
-4
-
-RS 919.117.71
-
-Systèmes d’information du service vétérinaire public. O
-
-916.408
+12
 
 a.
 
@@ -348,7 +393,14 @@ c.
 les collaborateurs des laboratoires agréés: aux données d’exécution qu’ils
 ont eux-mêmes saisies.
 
+RS 919.117.71
+
+5
+
+916.408
 Art. 10
+
+Production agricole
 
 Accès aux données système et aux données utilisateurs
 
@@ -367,14 +419,9 @@ Art. 12
 Couplage avec d’autres systèmes d’information
 
 Les données d’ASAN peuvent être tirées des systèmes d’information suivants:
-
-4
-5
-6
-
 a.
 
-le système d’information pour les données sur les exploitations, les structures et les contributions (SIPA) visé aux art. 2 à 5 OSIAgr4;
+le système d’information pour les données sur les exploitations, les structures et les contributions (SIPA) visé aux art. 2 à 5 OSIAgr13;
 
 b.
 
@@ -383,7 +430,7 @@ Acontrol;
 c.
 
 la banque de données sur le trafic des animaux (BDTA) visée dans
-l’ordonnance du 26 octobre 2011 sur la BDTA5;
+l’ordonnance du 26 octobre 2011 sur la BDTA14;
 
 d.
 
@@ -392,21 +439,11 @@ le portail Internet Agate visé aux art. 20 à 22 OSIAgr;
 e.
 
 le Registre des entreprises et des établissements (REE), conformément à
-l’ordonnance du 30 juin 1993 sur le Registre des entreprises et des établissements6;
+l’ordonnance du 30 juin 1993 sur le Registre des entreprises et des établissements15;
 
 f.
 
 le système d’information géographique (SIG) visé aux art. 10 à 13 OSIAgr;
-
-RS 919.117.71
-RS 916.404.1
-RS 431.903
-
-5
-
-916.408
-
-Production agricole
 
 g.
 
@@ -414,9 +451,41 @@ la Banque de données centrale visée à l’art. 30, al. 2, LFE (banque de donn
 
 h.
 
-ALIS.
+ALIS;
+
+i.16
+
+le système d’information sur les antibiotiques en médecine vétérinaire ( visé
+dans l’ordonnance du 31 octobre 2018 concernant le système d’information
+sur les antibiotiques en médecine vétérinaire17;
+
+j.18 Fleko.
+
+13
+14
+15
+16
+
+17
+18
+
+6
+
+RS 919.117.71
+RS 916.404.1
+RS 431.903
+Introduite par l’art. 20 ch. 3 de l’O du 31 oct. 2018 concernant le système d’information
+sur les antibiotiques en médecine vétérinaire, en vigueur depuis le 1er janv. 2019
+(RO 2018 4353).
+RS 812.214.4
+Introduite par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4543).
+
+Systèmes d’information du service vétérinaire public. O
 
 Art. 13
+
+916.408
 
 Service technique
 
@@ -481,34 +550,7 @@ prend l’avis des représentants de cet office.
 4 Il peut donner des mandats au service technique.
 5 Il peut faire appel à des experts externes pour traiter des questions spécifiques.
 
-Art. 15
-
-Financement
-
-1 Les coûts d’exploitation d’ASAN sont supportés à raison d’un tiers par la Confédé-
-
-ration et de deux tiers par les cantons. Les cantons participent à hauteur de 100 000
-francs par année à la prise en charge des coûts du service technique.
-2 La contribution de chaque canton est proportionnelle au nombre de stations d’accès
-
-dont il dispose.
-
-6
-
-Systèmes d’information du service vétérinaire public. O
-
-916.408
-
-3 Le financement des stations d’accès par les cantons est réglé dans la convention
-
-d’utilisation. Les cantons disposant de plus de deux stations d’accès bénéficient d’un
-rabais sur l’acquisition de stations supplémentaires.
-4 La part restante des coûts d’exploitation à la charge des cantons après déduction du
-
-montant qu’ils ont payé pour les stations d’accès est répartie sur l’ensemble des
-cantons en fonction du nombre de stations d’accès dont ils disposent.
-5 Les cantons supportent eux-mêmes les coûts liés à la transmission standardisée des
-données visée à l’art. 7, al. 3.
+Art. 1519
 
 Section 3
 Système d’information pour les données des laboratoires
@@ -518,7 +560,17 @@ But
 
 ALIS sert au traitement des données fournies par les laboratoires agréés du service
 vétérinaire public.
+
+19
+
+Abrogé par le ch. I de l’O du 31 oct. 2018, avec effet au 1er janv. 2019 (RO 2018 4543).
+
+7
+
+916.408
 Art. 17
+
+Production agricole
 
 Contenu
 
@@ -539,18 +591,14 @@ Art. 18
 
 Saisie des données
 
-Les laboratoires agréés saisissent régulièrement les données dans ALIS conformément aux art. 312, al. 4, de l’ordonnance du 27 juin 1995 sur les épizooties7 et 6,
-al. 3, de l’ordonnance du 20 octobre 2010 sur le contrôle du lait8.
+Les laboratoires agréés saisissent régulièrement les données dans ALIS conformément aux art. 312, al. 4, de l’ordonnance du 27 juin 1995 sur les épizooties20 et 6,
+al. 3, de l’ordonnance du 20 octobre 2010 sur le contrôle du lait21.
 Art. 19
 
 Accès aux données d’analyses et aux données standard
 
 Dans la mesure où leurs tâches le requièrent selon l’art. 4, les personnes suivantes
 ont accès en ligne aux données d’analyses et aux données standard:
-
-7
-8
-
 a.
 
 les collaborateurs de l’OSAV;
@@ -567,30 +615,193 @@ d.
 
 les collaborateurs du service technique et les administrateurs d’ALIS.
 
-RS 916.401
-RS 916.351.0
-
-7
-
-916.408
 Art. 20
-
-Production agricole
 
 Couplage avec d’autres systèmes d’information
 
 Les données d’ALIS peuvent être tirées des systèmes d’information suivants:
+
+20
+21
+22
+23
+
+8
+
 a.
 
-la banque de données sur le trafic des animaux (BDTA) visée dans l’ordonnance du 26 octobre 2011 sur la BDTA9;
+la banque de données sur le trafic des animaux (BDTA) visée dans l’ordonnance du 26 octobre 2011 sur la BDTA22;
 
 b.
 
-le portail Internet Agate visé aux art. 20 à 22 OSIAgr10;
+le portail Internet Agate visé aux art. 20 à 22 OSIAgr23;
 
 c.
 
 ASAN.
+
+RS 916.401
+RS 916.351.0
+RS 916.404.1
+RS 919.117.71
+
+Systèmes d’information du service vétérinaire public. O
+
+916.408
+
+Section 3a24
+Système d’information pour les résultats du contrôle des animaux
+avant l’abattage et du contrôle des viandes
+Art. 20a
+
+But
+
+Le système d’information Fleko sert à la saisie et à l’évaluation des résultats du
+contrôle des animaux avant l’abattage et du contrôle des viandes, visés à l’art. 57,
+al. 2 de l’ordonnance du 16 décembre 2016 concernant l’abattage d’animaux et le
+contrôle des viandes (OAbCV)25.
+Art. 20b
+
+Contenu
+
+1 Fleko contient les types de données suivants:
+
+a.
+
+des données fixes relatives aux abattoirs, aux unités d’élevage, des animaux
+et des laboratoires agréés: données servant à leur identification;
+
+b.
+
+des données d’exécution: données relevées dans l’exercice des tâches
+d’exécution dans les domaines de la santé animale, de la sécurité des aliments et de la protection des animaux lors du contrôle des animaux avant
+l’abattage et du contrôle des viandes;
+
+c.
+
+des données système: données servant à la gestion et à l’adaptation de Fleko
+aux besoins des autorités d’exécution;
+
+d.
+
+des données utilisateurs: données d’authentification, rôles attribués aux utilisateurs et paramètres de base pour l’utilisation de Fleko.
+
+2 La liste des données figure à l’annexe 2a.
+
+Art. 20c
+
+Accès aux données fixes
+
+Dans la mesure où leurs tâches le requièrent selon l’art. 4, les personnes suivantes
+ont accès en ligne aux données fixes:
+a.
+
+les collaborateurs de l’OSAV, de l’OFAG et de l’UFAL;
+
+b.
+
+les collaborateurs des autorités d’exécution cantonales;
+
+c.
+
+les collaborateurs du service technique et les administrateurs de Fleko.
+
+Art. 20d
+
+Accès aux données d’exécution
+
+Dans la mesure où leurs tâches le requièrent selon l’art. 4, les personnes suivantes
+ont accès en ligne aux données d’exécution:
+a.
+
+24
+25
+
+les collaborateurs de l’OSAV, de l’OFAG, de l’UFAL et du service technique et les administrateurs de l’OSAV responsables de Fleko: à toutes les
+données d’exécution;
+Introduite par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4543).
+RS 817.190
+
+9
+
+916.408
+
+Production agricole
+
+b.
+
+les collaborateurs des autorités d’exécution cantonales et les administrateurs
+cantonaux de Fleko aux données d’exécution suivantes:
+1. les données qu’ils ont eux-mêmes saisies,
+2. les données résultant des annonces faites par les autorités d’exécution
+cantonales,
+3. les données provenant d’une autre unité administrative que la leur, dans
+la mesure où elles sont nécessaires à l’accomplissement des tâches
+d’exécution;
+
+c.
+
+les collaborateurs des laboratoires agréés: aux données relatives aux échantillons prélevés et envoyés aux laboratoires par les vétérinaires officiels.
+
+Art. 20e
+
+Accès aux données système
+
+Dans la mesure où leurs tâches visées à l’art. 4 le requièrent, les administrateurs de
+l’OSAV responsables de Fleko ont accès en ligne aux données système.
+Art. 20f
+
+Accès aux données utilisateurs
+
+Dans la mesure où leurs tâches le requièrent selon l’art. 4, les administrateurs de
+Fleko ont accès en ligne aux données utilisateurs.
+Art. 20g
+
+Couplage avec d’autres systèmes d’information
+
+1 ASAN peut tirer de Fleko les données relatives aux résultats du contrôle des ani-
+
+maux avant l’abattage et du contrôle des viandes.
+2 La BDTA peut tirer de Fleko les données relatives aux résultats du contrôle des
+
+animaux avant l’abattage et du contrôle des viandes concernant la salubrité de la
+viande.
+3 Fleko peut tirer de la BDTA les données relatives aux personnes, aux unités
+
+d’élevage, aux animaux et aux notifications d’abattage.
+Art. 20h
+
+Service technique
+
+1 Le service technique a les compétences suivantes:
+
+a.
+
+il attribue et gère les droits d’accès des administrateurs de Fleko;
+
+b.
+
+il fournit une assistance aux utilisateurs et les informe des aspects techniques, des nouveautés et des changements;
+
+c.
+
+il effectue les adaptations techniques et spécialisées de Fleko;
+
+d.
+
+il coordonne et surveille les tâches des différents fournisseurs de prestations;
+
+e.
+
+il remédie aux pannes du système en collaboration avec les fournisseurs de
+prestations.
+
+2 Il collabore avec des représentants des autorités cantonales et des abattoirs.
+
+10
+
+Systèmes d’information du service vétérinaire public. O
 
 Section 4
 
@@ -599,6 +810,8 @@ Dispositions communes
 Art. 21
 
 Attribution des droits d’accès
+
+916.408
 
 1 Toute attribution des droits d’accès ou modification du rôle de l’utilisateur doit
 
@@ -636,29 +849,29 @@ Communication des données à des fins scientifiques et statistiques
 international, il communique les données nécessaires sous forme anonyme.
 2 Il respecte à cet égard les conditions fixées par la loi du 9 octobre 1992 sur la
 
-statistique fédérale11.
-9
-10
+statistique fédérale26.
+Art. 2427
+
+Communication des données à d’autres personnes ou organisations
+
+Les autres personnes ou organisations peuvent adresser une demande à l’OSAV, à
+l’UFAL ou aux autorités d’exécution cantonales pour pouvoir consulter les données
+contenues dans ASAN, ALIS et Fleko. Elles peuvent consulter les données si elles
+ont obtenu préalablement le consentement des personnes visées.
+
+26
+27
+
+RS 431.01
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4543).
+
 11
 
-8
-
-RS 916.404.1
-RS 919.117.71
-RS 431.01
-
-Systèmes d’information du service vétérinaire public. O
-
-Art. 24
-
 916.408
-
-Communication des données à des privés
-
-L’OSAV, l’UFAL et les autorités cantonales d’exécution peuvent communiquer à
-des privés les données d’ASAN et d’ALIS concernant des personnes et des exploitations s’il existe une base légale qui le permet ou si les personnes concernées ont
-donné leur accord.
 Art. 25
+
+Production agricole
 
 Protection des données
 
@@ -667,60 +880,94 @@ Protection des données
 sur la protection des données. L’OSAV fixe les mesures organisationnelles et techniques nécessaires dans un règlement de traitement des données.
 2 Les cantons et les laboratoires agréés sont responsables dans leur domaine respectif
 
-des mesures à prendre pour assurer la protection et la sécurité des données. Les
-cantons assurent un accès sécurisé à ASAN et à ALIS, notamment au moyen de
-mesures techniques et organisationnelles.
+des mesures à prendre pour assurer la protection et la sécurité des données. Ils assurent un accès sécurisé à ASAN, à ALIS et à Fleko, notamment au moyen de mesures
+techniques et organisationnelles.28
 Art. 26
 
 Droits des personnes concernées
 
-1 Les droits des personnes dont les données sont traitées dans ASAN et dans ALIS,
+1 Les droits des personnes dont les données sont traitées dans ASAN, ALIS et Fleko,
 
-notamment les droits d’accès, de rectification et d’effacement, sont régis par la loi
-fédérale du 19 juin 1992 sur la protection des données12.
+notamment les droits d’accès, de rectification et de destruction, sont régis par la loi
+fédérale du 19 juin 1992 sur la protection des données29.30
 2 Si une personne veut faire valoir ses droits, elle doit prouver son identité et déposer
 une demande écrite à l’autorité d’exécution de son canton de domicile ou à l’OSAV.
 
-Art. 27
+Art. 2731
 
 Rectification des données
 
-Les autorités ou les laboratoires agréés qui saisissent ou qui ont saisi des données
-dans ASAN ou dans ALIS veillent à la rectification des données erronées.
+Les autorités ou les laboratoires agréés qui ont saisi des données dans ASAN, ALIS
+ou Fleko ou les leur ont transmises veillent à leur rectification si elles sont erronées.
 Art. 28
 
 Sécurité informatique
 
 1 Les mesures pour garantir la sécurité informatique sont régies par l’ordonnance du
 
-9 décembre 2011 sur l’informatique dans l’administration fédérale13.
-2 L’OSAV veille à ce que les dispositions régissant la sécurité informatique du
+9 décembre 2011 sur l’informatique dans l’administration fédérale32.
+2 Les dispositions régissant la sécurité informatique du système doivent être inté-
 
-système soient intégrées dans les conventions d’utilisation passées avec les cantons
-et dans les contrats de maintenance d’ASAN et d’ALIS conclus avec des tiers.
+grées dans les contrats de maintenance d’ASAN, d’ALIS et de Fleko conclues avec
+des tiers et dans les conventions d’utilisation passées avec les cantons.33
 3 Les cantons et les laboratoires agréés veillent à la sécurité informatique dans leur
 
 domaine d’activité.
-
-12
-13
-
-RS 235.1
-RS 172.010.58
-
-9
-
-916.408
 Art. 29
-
-Production agricole
 
 Archivage et effacement des données
 
 1 L’archivage des données est régi par les dispositions de la loi du 26 juin 1998 sur
 
-l’archivage14.
+l’archivage34.
+28
+29
+30
+31
+32
+33
+34
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4543).
+RS 235.1
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4543).
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4543).
+RS 172.010.58
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4543).
+RS 152.1
+
+Systèmes d’information du service vétérinaire public. O
+
+916.408
+
 2 Les données sont effacées au plus tard 30 ans après leur saisie.
+
+Art. 29a35
+
+Financement d’ASAN et d’ALIS
+
+1 Les coûts d’exploitation d’ASAN et d’ALIS sont supportés à raison d’un tiers par
+
+la Confédération et de deux tiers par les cantons. Les cantons participent à hauteur
+de 250 000 francs par année à la prise en charge des coûts du service technique.
+
+2 La
+
+contribution de chaque canton est proportionnelle au nombre de stations
+d’accès dont il dispose.
+
+3 Le financement des stations d’accès par les cantons est réglé dans la convention
+d’utilisation. Tout canton paye au moins trois stations d’accès. Les cantons disposant de plus de trois stations d’accès bénéficient d’un rabais sur l’acquisition de
+stations supplémentaires.
+4 La part restante des coûts d’exploitation à la charge des cantons après déduction du
+montant qu’ils ont payé pour les stations d’accès est répartie sur les différents cantons en fonction du nombre de stations d’accès à leur disposition.
+5 Les cantons supportent eux-mêmes les coûts liés à la transmission des données.
 
 Section 5
 
@@ -745,10 +992,10 @@ c.
 
 la standardisation du contenu des données et des listes de référence;
 
-d.
+d.36
 
-les exigences techniques et organisationnelles de l’utilisation d’ASAN et
-d’ALIS;
+les exigences techniques et organisationnelles pour l’utilisation d’ASAN,
+d’ALIS et de Fleko;
 
 e.
 
@@ -757,9 +1004,27 @@ la forme et l’application de la liste des données contenues dans ASAN;
 f.
 
 la forme et la structure des données d’analyses et des données standard
-d’ALIS.
+d’ALIS;
 
+g.37 la forme et l’application de la liste des données contenues dans Fleko.
+
+35
+36
+37
+
+Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4543).
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4543).
+Introduite par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4543).
+
+13
+
+916.408
 Art. 31
+
+Production agricole
 
 Abrogation et modification d’autres actes
 
@@ -772,15 +1037,11 @@ La présente ordonnance entre en vigueur le 1er juillet 2014.
 
 14
 
-10
-
-RS 152.1
-
 916.408
 
 Systèmes d’information du service vétérinaire public. O
 
-Annexe 115
+Annexe 138
 (art. 6, al. 2)
 
 Liste des données enregistrées dans ASAN
@@ -885,12 +1146,12 @@ Sécurité alimentaire
 
 Médicaments vétérinaires
 
-15
+38
 
 Mise à jour selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
 (RO 2015 4269).
 
-11
+15
 
 916.408
 2.1.5
@@ -1027,7 +1288,7 @@ prise de position reçue
 –
 –
 
-12
+16
 
 Procédure pénale
 Contrôle de suivi
@@ -1078,7 +1339,7 @@ Données utilisateurs
 
 916.408
 
-13
+17
 
 916.408
 
@@ -1118,7 +1379,164 @@ Mandats
 
 Données standard
 
-14
+18
+
+916.408
+
+Systèmes d’information du service vétérinaire public. O
+
+Annexe 2a39
+(art. 20b, al. 2)
+
+Liste des données de Fleko
+1
+
+Données fixes
+
+1.1
+
+Identification de l’unité d’élevage de provenance des animaux et de l’abattoir
+
+1.2
+
+Adresse de l’unité d’élevage de provenance des animaux et de l’abattoir
+
+1.3
+
+Identification des animaux
+
+1.4
+
+Nom et adresse des laboratoires agréés
+
+2
+
+Données d’exécution
+
+2.1
+
+Données générales
+
+2.1.1
+
+Abattoir
+
+2.1.2
+
+Nom du contrôleur des viandes
+
+2.1.3
+
+Animal ou groupe d’animaux
+
+2.1.4
+
+Nombre d’animaux contrôlés
+
+2.1.5
+
+Unité d’élevage de provenance
+
+2.2
+
+Résultats du contrôle des animaux avant l’abattage
+
+2.2.1
+
+Résultats du contrôle des animaux avant l’abattage par groupe d’animaux ou
+par animal individuel
+
+2.3
+
+Résultats du contrôle des viandes
+
+2.3.1
+
+Prélèvement d’échantillons à des fins d’analyse de laboratoire dans le cadre
+de la surveillance de la santé du cheptel suisse
+
+2.3.2
+
+Résultats du contrôle des viandes de la carcasse ou de parties de celle-ci par
+groupe d’animaux pour déterminer la salubrité de la viande
+
+2.3.3
+
+Résultats du contrôle des viandes de la carcasse ou de parties de celle-ci par
+animal individuel pour déterminer la salubrité de la viande
+
+2.4
+
+Décisions et mesures
+
+2.4.1
+
+Propre à la consommation
+
+2.4.2
+
+Impropre à la consommation
+
+39
+
+Introduite par le ch. II de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4543).
+
+19
+
+916.408
+
+Production agricole
+
+3
+
+Données système
+
+3.1
+
+Informations sur la réception de l’annonce en cas de transmission électronique
+
+3.2
+
+Fichiers d’identification du système
+
+3.3
+
+Listes:
+
+3.3.1
+
+Espèces animales
+
+3.3.2
+
+Critères du contrôle des animaux avant l’abattage
+
+3.3.3
+
+Motifs de confiscation
+
+3.3.4
+
+Motifs de confiscation partielle
+
+4
+
+Données utilisateurs
+
+4.1
+
+Identification de l’utilisateur
+
+4.2
+
+Rôle de l’utilisateur
+
+4.3
+
+Autorité
+
+20
 
 Systèmes d’information du service vétérinaire public. O
 
@@ -1129,21 +1547,21 @@ Annexe 3
 Abrogation et modification d’autres actes
 I
 L’ordonnance du 29 octobre 2008 concernant le Système d’information du Service
-vétérinaire public16 est abrogée.
+vétérinaire public40 est abrogée.
 II
 Les actes mentionnés ci-après sont modifiés comme suit:
-…17
+…41
 
-16
-17
+40
+41
 
 RO 2008 5589, 2013 3041 ch. I 14
 Les mod. peuvent être consultées au RO 2014 1691.
 
-15
+21
 
 916.408
 
-16
+22
 
 Production agricole
