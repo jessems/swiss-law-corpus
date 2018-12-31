@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.0.11"
 title: "Reglement über den Natur- und Landschaftsschutz"
 lang: "fr"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/23580/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/23583/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5347"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 721.0.11
 Règlement sur la protection de la nature et du paysage
 (RPNat)
-du 27.05.2014 (version entrée en vigueur le 01.07.2014)
+du 27.05.2014 (version entrée en vigueur le 01.01.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 12 septembre 2012 sur la protection de la nature et du paysage
@@ -235,6 +235,68 @@ Le Service veille à la mise à jour régulière de cette annexe.
 Tant que la mise sous protection formelle des objets concernés n'a pas été
 effectuée, la Direction veille à leur protection provisoire conformément à
 l'article 19 al. 3 LPNat.
+Art. 11a
+
+Buts généraux de la protection – Bas-marais d'importance cantonale
+1
+Les buts généraux de la protection des bas-marais d'importance cantonale
+sont les suivants:
+a) les objets doivent être conservés intacts;
+b) la flore et la faune typiques des bas-marais doivent être conservées et
+développées;
+c) le régime hydrique favorable à la conservation des bas-marais doit être
+maintenu, voire, à la condition qu'aucun intérêt prépondérant ne s'y
+oppose, rétabli;
+d) les activités agricoles et sylvicoles doivent être en accord avec les objectifs de sauvegarde des bas-marais.
+
+5
+
+721.0.11
+
+Protection de la nature et du paysage – R
+2
+
+Au besoin, des zones tampon trophiques suffisantes doivent être délimi tées.
+Art. 11b
+
+Buts généraux de la protection – Sites de reproduction des batraciens d'importance cantonale
+1
+Les buts généraux de la protection des sites de reproduction des batraciens
+d'importance cantonale sont les suivants:
+a) les objets fixes doivent être conservés intacts et la fonctionnalité des
+objets itinérants doit être préservée;
+b) les populations de batraciens doivent être conservées et développées;
+c) la valeur de l'objet en tant qu'élément du réseau de biotopes doit être
+conservée;
+d) les activités agricoles et sylvicoles doivent être en accord avec les objectifs de sauvegarde des sites de reproduction des batraciens.
+Art. 11c
+
+Buts généraux de la protection – Zones alluviales d'importance
+cantonale
+1
+Les buts généraux de la protection des zones alluviales d'importance cantonale sont les suivants:
+a) les objets doivent être conservés intacts;
+b) la flore et la faune typiques des zones alluviales doivent être conservées et développées;
+c) la dynamique naturelle du régime des eaux et du charriage doit être
+conservée et, à la condition que ce soit judicieux et faisable, rétablie;
+d) les activités agricoles et sylvicoles doivent être en accord avec les objectifs de sauvegarde des zones alluviales.
+Art. 11d
+
+Buts généraux de la protection – Prairies et pâturages secs d'importance cantonale
+1
+Les buts généraux de la protection des prairies et pâturages secs d'impor tance cantonale sont les suivants:
+a) les objets doivent être conservés intacts;
+b) la flore et la faune typiques des prairies et pâturages secs doivent être
+conservées et développées;
+c) les particularités, la structure et la dynamique propres aux prairies et
+pâturages secs doivent être conservées;
+d) les activités agricoles et sylvicoles doivent être en accord avec les objectifs de sauvegarde des prairies et pâturages secs.
+6
+
+721.0.11
+
+Protection de la nature et du paysage – R
+
 Art. 12
 
 Exécution des mesures relatives aux biotopes d'importance nationale et cantonale (art. 13 al. 2 et 3 LPNat)
@@ -245,13 +307,6 @@ d'importance nationale et cantonale;
 b) confier à des tiers qualifiés les tâches d'entretien et de suivi des mesures de protection des biotopes et sites marécageux d'importance nationale et cantonale.
 2
 La surveillance des délégataires est exercée conformément à l'article 43.
-
-5
-
-721.0.11
-
-Protection de la nature et du paysage – R
-
 Art. 13
 Mesures à prendre par les communes (art. 14 LPNat)
 1
@@ -279,6 +334,13 @@ nombreux intervenants et nécessite des efforts de coordination particuliers.
 3
 Le Service est compétent pour approuver au nom de l'Etat les plans de
 gestion.
+
+7
+
+721.0.11
+
+Protection de la nature et du paysage – R
+
 Art. 15
 Signature des accords (art. 17 LPNat)
 1
@@ -286,13 +348,6 @@ Le Service est compétent pour signer au nom de l'Etat les accords concer nant l
 2
 Les compétences de la Direction en matière de subventionnement sont
 toutefois réservées.
-
-6
-
-721.0.11
-
-Protection de la nature et du paysage – R
-
 Art. 16
 Dérogations (art. 20 LPNat)
 1
@@ -323,20 +378,20 @@ est dispensée de la mise à l'enquête, les organisations de protection de
 la nature et du paysage sont avisées en même temps que les voisins et
 voisines intéressés et disposent également d'un délai de quatorze jours
 pour faire opposition.
+
+8
+
+721.0.11
+
+Protection de la nature et du paysage – R
 2
+
 Dans les autres cas, les décisions relatives aux dérogations incombent aux
 communes, sur le préavis du Service; elles sont publiées dans la Feuille of ficielle et ne deviennent en principe exécutoires qu'au terme du délai de recours.
 3
 Les demandes de dérogation et les décisions y relatives doivent dans tous
 les cas se prononcer sur les mesures annexes et compensatoires prévues par
 l'article 20 al. 2 LPNat.
-
-7
-
-721.0.11
-
-Protection de la nature et du paysage – R
-
 3
 
 COMPENSATION ÉCOLOGIQUE
@@ -368,19 +423,19 @@ industriels.
 Les communes peuvent définir à cet effet des zones libres ou des zones de
 protection; elles prennent en outre des mesures actives de compensation et
 promeuvent auprès de la population l'adoption de mesures individuelles.
+
+9
+
+721.0.11
+
+Protection de la nature et du paysage – R
+
 Art. 21
 Règles communes
 1
 La Direction précise et affine au besoin par voie d'ordonnance les priorités
 d'action relatives à la compensation écologique définies dans le plan directeur cantonal.
-
-8
-
-721.0.11
-
-Protection de la nature et du paysage – R
 2
-
 Lorsque les surfaces de compensation s'y prêtent, les communes assurent
 leur pérennité en leur appliquant la procédure de désignation des biotopes;
 ce principe est également applicable aux surfaces ayant accueilli des mesures de reconstitution, de remplacement ou de remise en état.
@@ -419,19 +474,20 @@ la Direction.
 3
 La Direction est également compétente pour délivrer l'autorisation de réin troduire les espèces indigènes qui relèvent spécifiquement de la législation
 sur la protection de la nature.
+
+10
+
+721.0.11
+
+Protection de la nature et du paysage – R
+
 Art. 24
 
 Espèces végétales non protégées – En général (art. 27 al. 3 LPNat)
 1
 La récolte d'espèces végétales indigènes non protégées et croissant à l'état
 sauvage (y compris mousses et lichens) doit être limitée à des quantités raisonnables, qui ne menacent pas la population de la station.
-9
-
-721.0.11
-
-Protection de la nature et du paysage – R
 2
-
 L'usage d'instruments permettant le ramassage de masse, tels les peignes à
 myrtilles, est interdit.
 Art. 25
@@ -470,7 +526,7 @@ concernées et soumis à l'approbation du Conseil d'Etat.
 2
 Le plan d'action doit être coordonné avec les mesures prises à l'échelon fé déral et dans les cantons voisins.
 
-10
+11
 
 721.0.11
 
@@ -513,7 +569,7 @@ Le Service et le Musée d'histoire naturelle organisent des activités d'informa
 la population la conservation de la biodiversité et l'utilisation durable de ses
 éléments ainsi qu'une prise de conscience de la valeur et du rôle des paysages et géotopes; ils veillent à coordonner leurs campagnes.
 
-11
+12
 
 721.0.11
 
@@ -567,7 +623,7 @@ Les subventions qui dépassent ces montants et celles qui sont fondées sur
 l'article 42 al. 1 let. j LPNat (autres activités d'intérêt public dans le do maine de la protection de la nature et du paysage) sont octroyées par la Di rection; la fixation des subventions pour les parcs dans les conventions-programmes est en outre réservée.
 3
 Le suivi des subventions est assuré par le Service.
-12
+13
 
 721.0.11
 
@@ -616,7 +672,7 @@ la connexion des biotopes et populations d'espèces;
 4.
 de l'éventuel intérêt que le ou la bénéficiaire de la subvention
 peut retirer des mesures.
-13
+14
 
 721.0.11
 
@@ -664,7 +720,7 @@ des espèces cibles particulières. Le montant de la subvention est fixé à 50 
 du surcoût engendré par ces études; il ne peut toutefois dépasser 1000 francs
 par année et 5000 francs par période de projet.
 
-14
+15
 
 721.0.11
 
@@ -709,7 +765,7 @@ a) pour les actions de sauvegarde et de réintroduction des espèces, l'im porta
 soumise et la participation en nature ou en argent fournie par les bénéficiaires;
 b) pour les activités de recherche et de formation, l'utilité des connais sances scientifiques ou pratiques concernées pour des objectifs de protection de la nature et du paysage dans le canton.
 
-15
+16
 
 721.0.11
 
@@ -759,7 +815,7 @@ rendre sur demande un rapport sur leurs activités.
 En cas de problème, le Service transmet le dossier à la Direction, qui
 prend les mesures nécessaires.
 
-16
+17
 
 721.0.11
 
@@ -807,7 +863,7 @@ b) la réintroduction d'espèces indigènes menacées ou ne vivant plus à
 l'état sauvage sur le territoire cantonal, sans avoir au préalable obtenu
 l'autorisation nécessaire (art. 30 al. 1 LPNat et art. 23 al. 3 du présent
 règlement);
-17
+18
 
 721.0.11
 
@@ -854,7 +910,7 @@ protection de la faune et de la flore fribourgeoises et de l'arrêté du 24 mars
 Le plan d'action contre les espèces exotiques envahissantes doit être établi
 dans un délai de cinq ans dès l'entrée en vigueur du présent règlement.
 
-18
+19
 
 721.0.11
 
@@ -903,7 +959,7 @@ Conseil d'Etat et de la Chancellerie d'Etat (RSF 122.0.12);
 
 Annexe modificatrice non reproduite dans le RSF.
 
-19
+20
 
 721.0.11
 
@@ -965,7 +1021,7 @@ ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 Annexe 1:
 
 Biotopes d’importance cantonale (art. 11)
-20
+21
 
 721.0.11
 
@@ -978,53 +1034,102 @@ Espèces protégées à l’échelon cantonal (art. 22)
 Modalités de calcul du subventionnement pour les prairies extensives, les prés à litière, les pâturages et les alpages (art. 31
 al. 3 et 35 al. 2 let. a)
 
-21
+22
 
 721.0.11
 
 Protection de la nature et du paysage – R
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
 27.05.2014
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
 
 Acte
+Art. 11a
+Art. 11b
+Art. 11c
+Art. 11d
+Annexe 1
 
 Type de
 modification
 acte de base
+introduit
+introduit
+introduit
+introduit
+contenu modifié
 
 Entrée en
 vigueur
 01.07.2014
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.07.2014
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Source (ROF depuis 2002)
 
 2014_052
+2018_130
+2018_130
+2018_130
+2018_130
+2018_130
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 11a
+Art. 11b
+Art. 11c
+Art. 11d
+Annexe 1
 
 Type de
 modification
 acte de base
+introduit
+introduit
+introduit
+introduit
+contenu modifié
 
 Adoption
 27.05.2014
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
 
-22
+23
 
 2014_052
+2018_130
+2018_130
+2018_130
+2018_130
+2018_130
 
 721.0.11
 
@@ -1032,10 +1137,2064 @@ Protection de la nature et du paysage – R
 
 ANNEXE 1
 Biotopes d’importance cantonale (art. 11)
-La liste des biotopes d’importance cantonale sera établie ultérieurement
-(art. 47 al. 1).
+La désignation des biotopes d’importance cantonale fait l’objet des listes
+qui suivent, établies par catégorie de biotopes. La description des objets,
+publiée séparément, fait partie intégrante du présent règlement. Elle est
+accessible en ligne 1) et peut être consultée auprès du Service de la nature et
+du paysage.
+1) www.fr.ch > Energie, agriculture et environnement > Faune et biodiversité
+
+1.1 Liste des bas-marais d’importance cantonale
+Objet
+
+Nom
+
+Commune(s)
+
+DISTRICT DE LA SARINE
+114-014
+
+Les Glières
+
+Autigny
+
+114-009
+
+Les Marais-de-Rosé
+
+Avry
+
+114-011
+
+La Bouleirette
+
+Cottens
+
+114-012
+
+Pra-des-Fayes
+
+La Brillaz
+
+115-020
+
+Le Closalet
+
+Le Mouret
+
+115-045
+
+Stand-de-tir
+
+Le Mouret
+
+115-012
+
+La Biolère
+
+Ponthaux
+
+115-010
+
+Le Grabou
+
+Prez-vers-Noréaz
+
+DISTRICT DE LA SINGINE
+115-049
+
+Schwarzsee
+
+Plaffeien
+
+115-052
+
+Seeweid
+
+Plaffeien
+
+115-037
+
+Hundshubel
+
+Plaffeien
+
+115-044
+
+Sittenberg
+
+Plaffeien
+
+115-030
+
+Muscherli
+
+Plaffeien
+
+115-026
+
+Wissenbachera
+
+Plaffeien
+
+115-035
+
+Underi Muhrenstöck
+
+Plaffeien
+
+115-025
+
+Kloster
+
+Plaffeien
+1
+
+721.0.11
+
+Protection de la nature et du paysage – R
+Objet
+
+Nom
+
+Commune(s)
+
+115-042
+
+Hergarteners Spitzli
+
+Plaffeien
+
+115-036
+
+Underi Muhrenstöck
+
+Plaffeien
+
+115-079
+
+Blaumoos
+
+Plaffeien
+
+115-024
+
+Gross Schwand
+
+Plasselb
+
+115-055
+
+Untere Wusta
+
+Plasselb
+
+115-019
+
+Wolperwil
+
+St. Ursen
+
+115-017
+
+Buechholz
+
+Ueberstorf
+
+115-018
+
+Moos
+
+Ueberstorf
+
+DISTRICT DE LA GRUYÈRE
+114-037
+
+La Moille
+
+Bas-Intyamon
+
+114-029
+
+La Fin
+
+Bulle
+
+114-028
+
+Pré-de-Chêne
+
+Bulle
+
+115-070
+
+Pra-du-Creux
+
+Gruyères
+
+114-018
+
+La Palud
+
+Hauteville
+
+114-041
+
+En Lys
+
+Haut-Intyamon
+
+114-042
+
+Cuvigne-Derrey
+
+Haut-Intyamon
+
+114-043
+
+Les Mosses
+
+Haut-Intyamon
+
+114-044
+
+Les Mosses
+
+Haut-Intyamon
+
+115-060
+
+Cousimbert-à-Rémy
+
+La Roche
+
+115-056
+
+Paradisena
+
+La Roche
+
+115-059
+
+Cousimbert
+
+La Roche
+
+115-078
+
+Le Paillesson
+
+La Roche
+
+115-077
+
+Fillistorfena
+
+La Roche
+
+114-022
+
+Liderrey
+
+Val-de-Charmey
+
+114-027
+
+Fréjima-Devant
+
+Val-de-Charmey
+
+114-025
+
+La Guèyre
+
+Val-de-Charmey
+
+114-026
+
+La Guèyre
+
+Val-de-Charmey
+
+DISTRICT DU LAC
+2
+
+721.0.11
+
+Protection de la nature et du paysage – R
+Objet
+
+Nom
+
+Commune(s)
+
+114-004
+
+Murtenseeufer
+
+Greng
+
+114-003
+
+Murtenseeufer
+
+Greng
+
+114-002
+
+Murtenseeufer
+
+Meyriez
+
+114-001
+
+Chablais sud
+
+Muntelier
+
+114-003
+
+Murtenseeufer
+
+Morat
+
+114-002
+
+Murtenseeufer
+
+Morat
+
+DISTRICT DE LA GLÂNE
+115-014
+
+La Tourbière
+
+La Folliaz
+
+115-080
+
+Naudry
+
+Ursy
+
+DISTRICT DE LA BROYE
+115-008
+
+Les Pelons
+
+Montagny
+
+115-009
+
+Les Gours
+
+Montagny
+
+DISTRICT DE LA VEVEYSE
+115-074
+
+Niremont sud-est
+(Le Perrey)
+
+Châtel-Saint-Denis
+
+115-073
+
+Rathevi sud
+
+Châtel-Saint-Denis
+
+102-016
+
+Corbetta nord-est
+
+Châtel-Saint-Denis
+
+102-013
+
+La Joux-Verte-Dessous
+
+Châtel-Saint-Denis
+
+102-015
+
+Pra-Saudan
+
+Châtel-Saint-Denis
+
+102-003
+
+Les Marais
+
+Châtel-Saint-Denis
+
+102-011
+
+Gros-Chalet
+
+Châtel-Saint-Denis
+
+115-071
+
+Rathevi
+
+Châtel-Saint-Denis
+
+102-019
+
+Corbetta
+
+Châtel-Saint-Denis
+
+114-036
+
+Niremont FM4
+
+Châtel-Saint-Denis
+
+114-030
+
+Joux-à-Britze
+
+La Verrerie
+
+114-030
+
+Joux-à-Britze
+
+Sâles
+
+114-035
+
+Niremont FM2 et FM3
+
+Semsales
+
+3
+
+721.0.11
+
+Protection de la nature et du paysage – R
+Objet
+
+Nom
+
+Commune(s)
+
+114-034
+
+Niremont
+
+Semsales
+
+114-036
+
+Niremont FM4
+
+Semsales
+
+1.2 Liste des sites de reproduction des batraciens
+d’importance cantonale
+A) Objets fixes
+Objet
+
+Nom
+
+Commune(s)
+
+DISTRICT DE LA SARINE
+FR74
+
+Les Marais-de-Rosé
+
+Avry
+
+FR77
+
+Pra-de-la-Roche
+
+Corminbœuf
+
+FR82
+
+Le Ferrage
+
+Corserey
+
+FR84
+
+Les Rapillettes
+
+Cottens
+
+FR86
+
+La Bouleirette
+
+Cottens
+
+FR108
+
+La Gouille
+
+Gibloux
+
+FR578
+
+Sous-Vusy
+
+Gibloux
+
+FR447
+
+La Combette
+
+Gibloux
+
+FR91
+
+Gros-Devin
+
+Gibloux
+
+FR340
+
+Les Moteyres
+
+Gibloux
+
+FR581
+
+Les Muèses
+
+Hauterive
+
+FR375
+
+Pessaule
+
+La Brillaz
+
+FR101
+
+Formangueires
+
+La Sonnaz
+
+FR225
+
+La Goillette
+
+Noréaz, Prez-vers-Noréaz
+
+FR107
+
+Granges-sur-Marly
+
+Pierrafortscha
+
+FR272
+
+La Bioleire
+
+Ponthaux
+
+DISTRICT DE LA SINGINE
+FR416
+
+Gumaholz
+
+Alterswil
+
+FR156
+
+Riederberg
+
+Bösingen
+
+FR496
+
+Auriedacher
+
+Bösingen
+4
+
+721.0.11
+
+Protection de la nature et du paysage – R
+Objet
+
+Nom
+
+Commune(s)
+
+FR157
+
+Bolzmatte
+
+Bösingen
+
+FR600
+
+Birchhölzli
+
+Düdingen
+
+FR495
+
+Lengmatt/Lustorf
+
+Düdingen
+
+FR576
+
+Bundtels
+
+Düdingen
+
+FR334
+
+Räsch-Büneli
+
+Düdingen
+
+FR509
+
+Räsch-Zileta
+
+Düdingen
+
+FR421
+
+Räsch-Dähli
+
+Düdingen
+
+FR379
+
+Teuschlismad
+
+Plaffeien
+
+FR165
+
+Seelihus
+
+Plaffeien
+
+FR163
+
+Schwarzsee
+
+Plaffeien
+
+FR269
+
+Underi Muhrenstöck
+
+Plaffeien
+
+FR160
+
+Röhrli/Mösli
+
+Plaffeien
+
+FR183
+
+Groatt
+
+Schmitten
+
+FR601
+
+Hohi Zelg
+
+Schmitten
+
+FR575
+
+Bergmoos
+
+Schmitten
+
+FR387
+
+Sägetboden
+
+St. Ursen
+
+FR568
+
+Grabenholz
+
+Ueberstorf
+
+FR529
+
+Schürmatta
+
+Wünnewil-Flamatt
+
+DISTRICT DE LA GRUYÈRE
+FR48
+
+Les Merlas sud
+
+Bas-Intyamon
+
+FR46
+
+Les Merlas, Lile-Marie
+
+Bas-Intyamon
+
+FR45
+
+Porcheresse-des-Goilles
+
+Bas-Intyamon
+
+FR47
+
+Les Merlas, chalet
+
+Bas-Intyamon
+
+FR44
+
+Porcheresse-desGoilles Motélon
+
+Bas-Intyamon
+
+FR323
+
+Les Marches
+
+Broc
+
+FR519
+
+Pré-du-Chêne
+
+Bulle
+
+FR355
+
+Sautaux
+
+Bulle
+
+FR577
+
+Canal-des-Usiniers
+
+Bulle
+
+5
+
+721.0.11
+
+Protection de la nature et du paysage – R
+Objet
+
+Nom
+
+Commune(s)
+
+FR469
+
+Prévondavau
+
+Corbières
+
+FR287
+
+Bimont
+
+Corbières
+
+FR408
+
+Bounavaletta
+
+Grandvillard
+
+FR476
+
+Petsernetse
+
+Grandvillard
+
+FR475
+
+Lac-de-Coudré
+
+Grandvillard
+
+FR544
+
+Fin-de-la-Porta
+
+Grandvillard
+
+FR280
+
+Gros-Plané
+
+Gruyères
+
+FR307
+
+La Quartenouda
+
+Gruyères
+
+FR54
+
+Petites-Clés
+
+Gruyères
+
+FR460
+
+Pra-Fleuri
+
+Haut-Intyamon
+
+FR309
+
+Combes-d’Allières
+
+Haut-Intyamon
+
+FR467
+
+Jorat-d’Amont
+
+Haut-Intyamon
+
+FR265
+
+Le Brâ
+
+Haut-Intyamon
+
+FR28
+
+En Lys
+
+Haut-Intyamon
+
+FR57
+
+Riggisalp
+
+Jaun
+
+FR319
+
+Vieux-Châtel
+
+Pont-en-Ogoz
+
+FR206
+
+Joux-à-Britse
+
+Sâles
+
+FR281
+
+Vers-les-Massons
+
+Sorens
+
+FR441
+
+Pepin
+
+Sorens
+
+FR327
+
+Petit-Mont
+
+Val-de-Charmey
+
+FR36
+
+Rippetli
+
+Val-de-Charmey
+
+FR326
+
+Morthey-Dessus
+
+Val-de-Charmey
+
+FR38
+
+Frejima-Derrey
+
+Val-de-Charmey
+
+FR37
+
+Tissiniva
+
+Val-de-Charmey
+
+DISTRICT DU LAC
+FR522
+
+Longues-Rayes
+
+Courtepin
+
+FR451
+
+Muretacker
+
+Gurmels
+
+FR361
+
+Obere Rebe
+
+Gurmels
+
+FR527
+
+Schabelrain
+
+Morat
+6
+
+721.0.11
+
+Protection de la nature et du paysage – R
+Objet
+
+Nom
+
+Commune(s)
+
+FR371
+
+Löwenberg
+
+Morat
+
+FR595
+
+Herreholz
+
+Morat
+
+FR372
+
+Brand
+
+Morat
+
+FR526
+
+Combes
+
+Morat
+
+FR523
+
+Chäppeliacher
+
+Morat
+
+FR594
+
+Gross Moos
+
+Morat
+
+FR483
+
+Hinterem Horn
+
+Ried bei Kerzers
+
+FR594
+
+Gross Moos
+
+Ried bei Kerzers
+
+FR412
+
+Wannere
+
+Ulmiz
+
+FR486
+
+Galmmatt West
+
+Ulmiz
+
+FR452
+
+Galmmatt Ost
+
+Ulmiz
+
+FR488
+
+Zilmatt
+
+Ulmiz
+
+DISTRICT DE LA GLÂNE
+FR25
+
+La Tourbière
+
+La Folliaz
+
+FR461
+
+Tannerie
+
+Massonnens
+
+FR531
+
+Clos-des-Lattes
+
+Mézières
+
+FR564
+
+Le Mottey
+
+Romont
+
+FR21
+
+Bois-de-Boulogne
+
+Romont
+
+FR22
+
+Derrière-la-Cour
+
+Torny
+
+FR586
+
+Marais-de-Naudry
+
+Ursy
+
+FR250
+
+Pra-Puri
+
+Vuisternens-devant-Romont
+
+FR569
+
+La Place
+
+Vuisternens-devant-Romont
+
+DISTRICT DE LA BROYE
+FR603
+
+Biberou
+
+Belmont-Broye
+
+FR554
+
+Vers-le-Ru
+
+Belmont-Broye
+
+FR2
+
+Chandon
+
+Belmont-Broye
+
+FR449
+
+Le Potéré
+
+Belmont-Broye
+
+FR231
+
+Le Péchau
+
+Châtillon
+7
+
+721.0.11
+
+Protection de la nature et du paysage – R
+Objet
+
+Nom
+
+Commune(s)
+
+FR238
+
+Pra-Bosset
+
+Cheyres-Châbles
+
+FR362
+
+Lécherola
+
+Estavayer
+
+FR546
+
+L’Arignon
+
+Estavayer
+
+FR337
+
+Ferrage
+
+Estavayer
+
+FR542
+
+Pré-de-Riva
+
+Gletterens
+
+FR368
+
+Le Bochalet
+
+Les Montets
+
+FR362
+
+Lécherola
+
+Lully
+
+FR455
+
+Le Bainoz
+
+Lully
+
+FR364
+
+Russille
+
+Montagny
+
+FR431
+
+Les Pelons
+
+Montagny
+
+FR212
+
+La Baume
+
+Surpierre
+
+DISTRICT DE LA VEVEYSE
+FR314
+
+La Biorde
+
+Attalens
+
+FR199
+
+La Pudze
+
+Châtel-Saint-Denis
+
+FR197
+
+Les Mayens
+
+Châtel-Saint-Denis
+
+FR204
+
+Moille-du-Grand-Pra
+
+La Verrerie
+
+FR206
+
+Joux-à-Britse
+
+La Verrerie
+
+FR458
+
+Notre-Dame-duNiremont
+
+Semsales
+
+Nom
+
+Commune(s)
+
+B) Objets itinérants
+Objet
+
+DISTRICT DE LA SARINE
+FR70
+
+La Cua
+
+Arconciel
+
+FR425
+
+Maigrauge
+
+Fribourg
+
+FR19
+
+Le Té
+
+Gibloux
+
+FR339
+
+Grand-Champ
+
+Gibloux
+
+FR341
+
+Boussevent
+
+Gibloux
+8
+
+721.0.11
+
+Protection de la nature et du paysage – R
+Objet
+
+Nom
+
+Commune(s)
+
+FR448
+
+Champ-des-Terreaux
+
+Gibloux
+
+FR450
+
+Romanoche
+
+Gibloux
+
+FR513
+
+Les Planchettes
+
+Gibloux
+
+FR583
+
+Faita
+
+Gibloux
+
+FR219
+
+Le Tiguelet
+
+Givisiez
+
+FR478
+
+La Faye
+
+Givisiez
+
+FR426
+
+Forum
+
+Granges-Paccot
+
+FR111
+
+Châtillon
+
+Hauterive
+
+FR336
+
+Pra-Maubert
+
+Treyvaux
+
+DISTRICT DE LA SINGINE
+FR312
+
+Gluntacher
+
+Alterswil
+
+FR146
+
+Räsch-Chiemi
+
+Düdingen
+
+FR599
+
+Lengi-Weid
+
+Düdingen
+
+FR268
+
+Ried
+
+Plaffeien
+
+FR177
+
+Gübla
+
+St. Ursen
+
+FR388
+
+Dorf
+
+St. Ursen
+
+DISTRICT DE LA GRUYÈRE
+FR454
+
+Le Djimo
+
+Bas-Intyamon
+
+FR468
+
+La Deléje
+
+Bas-Intyamon
+
+FR29
+
+Fin-du-Chêne
+
+Botterens
+
+FR592
+
+Corberettes
+
+Corbières
+
+FR50
+
+Les Ponveys
+
+Grandvillard
+
+FR427
+
+Chesau-Lèvre
+
+Hauteville
+
+FR558
+
+Les Frandières
+
+La Roche
+
+FR66
+
+La Joux-des-Ponts
+
+Sâles
+
+DISTRICT DU LAC
+FR432
+
+L’Enclose
+
+Courtepin
+9
+
+721.0.11
+
+Protection de la nature et du paysage – R
+Objet
+
+Nom
+
+Commune(s)
+
+FR407
+
+Golf
+
+Courtepin
+
+FR485
+
+Wannere
+
+Gurmels
+
+FR127
+
+Champ-du-Bry
+
+Misery-Courtion
+
+DISTRICT DE LA GLÂNE
+FR517
+
+La Combette
+
+Massonnens
+
+FR403
+
+Pré-de-la-Fontaine
+
+Villaz-Saint-Pierre
+
+DISTRICT DE LA BROYE
+FR7
+
+Les Baumes
+
+Belmont-Broye
+
+FR605
+
+L’Essert
+
+Belmont-Broye
+
+FR585
+
+Pré-au-Duc
+
+Cheiry
+
+FR446
+
+Tour-de-la-Molière
+
+Estavayer
+
+FR258
+
+Grand-Bois
+
+Les Montets
+
+FR584
+
+Rochemar
+
+Lully
+
+FR303
+
+Sur-le-Mont
+
+Ménières
+
+FR560
+
+Chanéa
+
+Montagny
+
+FR589
+
+Chalet-Delé
+
+Montagny
+
+FR11
+
+Les Combettes
+
+Vallon
+
+1.3 Liste des zones alluviales d’importance cantonale
+Objet
+
+Nom
+
+Commune(s)
+
+DISTRICT DE LA SARINE
+20013
+
+Les Auges
+
+Hauterive, Matran, Neyruz
+
+DISTRICT DE LA GLÂNE
+20505
+
+La Glâne
+
+La Folliaz, Villaz-SaintPierre, Villorsonnens
+10
+
+721.0.11
+
+Protection de la nature et du paysage – R
+Objet
+
+Nom
+
+Commune(s)
+
+DISTRICT DE LA BROYE
+20016
+
+La Râpe
+
+Estavayer
+
+20018
+
+Champs-Dessous
+
+Estavayer, Les Montets
+
+1.4 Liste des prairies et pâturages secs d’importance cantonale
+Objet
+
+Nom
+
+Commune(s)
+
+DISTRICT DE LA SARINE
+48
+
+Champ-du-Fond
+
+Corminbœuf
+
+51
+
+Indévis
+
+Gibloux
+
+50
+
+La Quiou
+
+Matran
+
+49
+
+La Côte-au-Bœuf
+
+Neyruz
+
+50
+
+La Quiou
+
+Neyruz
+
+DISTRICT DE LA SINGINE
+52
+
+Mülital
+
+Wünnewil-Flamatt
+
+11
+
+721.0.11
+
+Protection de la nature et du paysage – R
+Objet
+
+Nom
+
+Commune(s)
+
+DISTRICT DE LA GRUYÈRE
+4
+
+Esserts-d’Avau
+
+Bas-Intyamon
+
+25
+
+Méjon
+
+Bas-Intyamon
+
+27
+
+Le Plain
+
+Bas-Intyamon
+
+29
+
+Fossard-d’en-Haut
+
+Bas-Intyamon
+
+18
+
+Praz-Denier
+
+Botterens
+
+59
+
+Creux-des-Arses
+
+Botterens
+
+69
+
+Les Echelles
+
+Botterens
+
+22
+
+Les Planets
+
+Châtel-sur-Montsalvens
+
+23
+
+Prâ-Derrey
+
+Châtel-sur-Montsalvens
+
+24
+
+Le Quart
+
+Châtel-sur-Montsalvens
+
+26
+
+Praz-Rochet
+
+Grandvillard
+
+29
+
+Fossard-d’en-Haut
+
+Grandvillard
+
+30
+
+Pra-de-Jean-Catillaz
+
+Grandvillard
+
+31
+
+Pra-Philippo
+
+Grandvillard
+
+43
+
+Praz-de-Neirivue
+
+Grandvillard
+
+28
+
+L’Erzière
+
+Gruyères
+
+63
+
+Le Bourgo
+
+Gruyères
 
 1
+
+Petit-Praz
+
+Haut-Intyamon
+
+9
+
+Les Pechots
+
+Haut-Intyamon
+
+10
+
+Champ-Derrey
+
+Haut-Intyamon
+
+11
+
+Chex-d’en-Bas
+
+Haut-Intyamon
+
+12
+
+Auge
+
+Haut-Intyamon
+
+13
+
+Poyet
+
+Haut-Intyamon
+
+14
+
+Sonlaville
+
+Haut-Intyamon
+
+15
+
+Les Rafforts
+
+Haut-Intyamon
+
+16
+
+Commun-au-Mèdze
+
+Haut-Intyamon
+
+17
+
+Les Ponveys
+
+Haut-Intyamon
+
+32
+
+L’Allex
+
+Haut-Intyamon
+12
+
+721.0.11
+
+Protection de la nature et du paysage – R
+Objet
+
+Nom
+
+Commune(s)
+
+37
+
+Ciernes-Lausannes
+
+Haut-Intyamon
+
+38
+
+Neirevaux
+
+Haut-Intyamon
+
+39
+
+La Combe-à-Jean
+
+Haut-Intyamon
+
+40
+
+La Chenaux
+
+Haut-Intyamon
+
+41
+
+La Rapaz
+
+Haut-Intyamon
+
+42
+
+Commun-des-Morets
+
+Haut-Intyamon
+
+44
+
+Chabloz-Derrey
+
+Haut-Intyamon
+
+45
+
+Assinges
+
+Haut-Intyamon
+
+57
+
+Les Brâles
+
+Haut-Intyamon
+
+60
+
+La Queue-des-Dâves
+
+Haut-Intyamon
+
+67
+
+Les Rattiers
+
+Haut-Intyamon
+
+68
+
+Jorat-d’Amont
+
+Haut-Intyamon
+
+33
+
+Steinen
+
+Jaun
+
+34
+
+Mattachäla
+
+Jaun
+
+35
+
+In der Gauchheit
+
+Jaun
+
+36
+
+Purpel
+
+Jaun
+
+58
+
+Würzenweidle
+
+Jaun
+
+46
+
+Champ-Traversey
+
+Pont-en-Ogoz
+
+19
+
+La Detta
+
+Val-de-Charmey
+
+20
+
+Le Frassillet
+
+Val-de-Charmey
+
+21
+
+La Cierne
+
+Val-de-Charmey
+
+74
+
+Clos-de-la-Cure
+
+Val-de-Charmey
+
+DISTRICT DU LAC
+62
+
+La Roche
+
+Misery-Courtion
+
+70
+
+Grand-Pré
+
+Misery-Courtion
+
+2
+
+Champ-Perrottet
+
+Mont-Vully
+
+64
+
+Schloss
+
+Morat
+
+DISTRICT DE LA BROYE
+13
+
+721.0.11
+
+Protection de la nature et du paysage – R
+Objet
+
+Nom
+
+Commune(s)
+
+7
+
+Bismonts
+
+Belmont-Broye
+
+8
+
+Arzilier, Côte-de-Russy
+
+Belmont-Broye
+
+3
+
+Côte-à-Bulle
+
+Cheiry
+
+5
+
+Les Esserts
+
+Estavayer
+
+6
+
+Moulin-des-Arbognes
+
+Montagny
+
+61
+
+Côte-de-la-Baume
+
+Surpierre
+
+DISTRICT DE LA VEVEYSE
+65
+
+Vers-les-Galley
+
+Attalens
+
+53
+
+La Bude
+
+Châtel-Saint-Denis
+
+54
+
+Maudens
+
+Châtel-Saint-Denis
+
+55
+
+Montmoirin
+
+Châtel-Saint-Denis
+
+56
+
+Les Crêts
+
+Châtel-Saint-Denis
+
+66
+
+Grandes-Ciernes
+
+Châtel-Saint-Denis
+
+71
+
+Les Lances
+
+Châtel-Saint-Denis
+
+72
+
+Les Planches
+
+Châtel-Saint-Denis
+
+73
+
+Le Chaussy
+
+Châtel-Saint-Denis
+
+47
+
+Sur Râpa
+
+Semsales
+
+14
 
 721.0.11
 

@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "721.0.11"
 title: "Reglement über den Natur- und Landschaftsschutz"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/23580/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/23583/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5347"
 format: "pdf"
 ---
 
 721.0.11
 Reglement über den Natur- und Landschaftsschutz (NatR)
-vom 27.05.2014 (Fassung in Kraft getreten am 01.07.2014)
+vom 27.05.2014 (Fassung in Kraft getreten am 01.01.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 12. September 2012 über den Natur- und Landschaftsschutz (NatG);
@@ -202,6 +202,65 @@ Das Amt sorgt für die regelmässige Aktualisierung dieses Anhangs.
 Solange die formelle Unterschutzstellung der Objekte nicht erfolgt ist,
 sorgt die Direktion für ihren provisorischen Schutz gemäss Artikel 19 Abs. 3
 NatG.
+Art. 11a
+
+Allgemeine Schutzziele – Flachmoore von kantonaler Bedeutung
+1
+Die allgemeinen Schutzziele für die Flachmoore von kantonaler Bedeu tung lauten:
+a) Die Objekte müssen ungeschmälert erhalten werden.
+b) Die für die Flachmoore typische Pflanzen- und Tierwelt muss erhalten
+und entwickelt werden.
+c) Der für die Erhaltung der Flachmoore günstige Wasserhaushalt muss
+erhalten oder, sofern keine überwiegenden Interessen dagegen sprechen, wiederhergestellt werden.
+d) Die land- und forstwirtschaftliche Nutzung muss mit den Erhaltungszielen für die Flachmoore kompatibel sein.
+2
+Falls nötig müssen genügend breite Nährstoffpufferzonen ausgeschieden
+werden.
+Art. 11b
+
+Allgemeine Schutzziele – Amphibienlaichgebiete von kantonaler Bedeutung
+1
+Die allgemeinen Schutzziele für die Amphibienlaichgebiete von kantonaler Bedeutung lauten:
+a) Die ortsfesten Objekte müssen ungeschmälert erhalten und die Funktionalität der Wanderobjekte muss bewahrt werden.
+b) Die Amphibienpopulationen müssen erhalten und entwickelt werden.
+5
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
+
+c)
+d)
+
+Der Objektwert als Element des Lebensraumverbunds muss erhalten
+werden.
+Die land- und forstwirtschaftliche Nutzung muss mit den Erhaltungszielen für die Amphibienlaichgebiete kompatibel sein.
+
+Art. 11c
+
+Allgemeine Schutzziele – Auengebiete von kantonaler Bedeutung
+1
+Die allgemeinen Schutzziele für die Auengebiete von kantonaler Bedeutung lauten:
+a) Die Objekte müssen ungeschmälert erhalten werden.
+b) Die für Auengebiete typische Pflanzen- und Tierwelt muss erhalten
+und entwickelt werden.
+c) Die natürliche Dynamik des Gewässer- und Geschiebehaushalts muss
+erhalten und, soweit es sinnvoll und machbar ist, wiederhergestellt
+werden.
+d) Die land- und forstwirtschaftliche Nutzung muss mit den Erhaltungszielen für die Auengebiete kompatibel sein.
+Art. 11d
+
+Allgemeine Schutzziele – Trockenwiesen und weiden von
+kantonaler Bedeutung
+1
+Die allgemeinen Schutzziele für die Trockenwiesen und -weiden von
+kantonaler Bedeutung lauten:
+a) Die Objekte müssen ungeschmälert erhalten werden.
+b) Die für Trockenwiesen und weiden typische Pflanzen- und Tierwelt
+muss erhalten und entwickelt werden.
+c) Die für Trockenwiesen und weiden typische Eigenart, Struktur und
+Dynamik müssen erhalten werden.
+d) Die land- und forstwirtschaftliche Nutzung muss mit den Erhaltungszielen für die Trockenwiesen und weiden kompatibel sein.
 Art. 12
 
 Ausführung der Massnahmen für Biotope von nationaler und
@@ -209,7 +268,16 @@ kantonaler Bedeutung (Art. 13 Abs. 2 und 3 NatG)
 1
 Das Amt ist zuständig für:
 a) die Delegation der Ausführung von Massnahmen zum Schutz von Biotopen und Moorlandschaften von nationaler und kantonaler Bedeutung; die Subventionsvorschriften bleiben vorbehalten;
-b) die Übertragung von Unterhalts- und Erfolgskontrollaufgaben in Biotopen und Moorlandschaften von nationaler und kantonaler Bedeutung.
+
+6
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
+
+b)
+
+die Übertragung von Unterhalts- und Erfolgskontrollaufgaben in Biotopen und Moorlandschaften von nationaler und kantonaler Bedeutung.
 2
 Die delegierten Aufgaben werden gemäss Artikel 43 kontrolliert.
 Art. 13
@@ -224,13 +292,6 @@ b) die Möglichkeiten der Unterschutzstellung der Objekte von lokaler
 Bedeutung;
 c) die provisorischen Massnahmen, die getroffen werden müssen, bis die
 formelle Unterschutzstellung rechtskräftig ist.
-
-5
-
-721.0.11
-
-Natur- und Landschaftsschutz – R
-
 Art. 14
 Pflegepläne (Art. 15 Abs. 3 NatG)
 1
@@ -255,7 +316,13 @@ Das Amt ist ermächtigt, die Vereinbarungen zum Schutz von Biotopen und
 Moorlandschaften von nationaler und kantonaler Bedeutung im Namen des
 Staates zu unterzeichnen und bei Bedarf den Eintrag der Vereinbarung ins
 Grundbuch anzumelden.
+7
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
 2
+
 Die Zuständigkeit der Direktion bei der Subventionierung bleibt vorbehalten.
 Art. 16
 Ausnahmen (Art. 20 NatG)
@@ -271,14 +338,7 @@ des Schutzes
 1
 Der periodische Unterhaltsschnitt fällt nicht unter das gesetzliche Verbot
 der Entfernung von Gehölzen ausserhalb des Waldareals.
-
-6
-
-721.0.11
-
-Natur- und Landschaftsschutz – R
 2
-
 Gemäss den Bestimmungen über den Biotopschutz definieren die Gemeinden innerhalb der Bauzone und im Alpgebiet den Schutz der Gehölze ausserhalb des Waldareals.
 Art. 18
 
@@ -296,7 +356,14 @@ In allen anderen Fällen sind, nach vorgängiger Anhörung des Amts, die
 Gemeinden für die Erteilung von Ausnahmebewilligungen zuständig. Die
 Entscheide werden im Amtsblatt veröffentlicht und treten grundsätzlich erst
 nach Ablauf der Beschwerdefrist in Kraft.
+
+8
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
 3
+
 In den Ausnahmegesuchen und den Entscheiden darüber muss in allen Fällen über die Zusatz- und Ausgleichsmassnahmen nach Artikel 20 Abs. 2
 NatG entschieden werden.
 3
@@ -311,16 +378,7 @@ der Gesetzgebung über den Natur- und Landschaftsschutz Massnahmen anerkannt wer
 und Flächen betreffen, die
 a) als Biodiversitätsförderflächen zur Erbringung des ökologischen Leistungsnachweises nach der Gesetzgebung über die landwirtschaftlichen
 Direktzahlungen angerechnet werden können, aber in Anwendung dieser Gesetzgebung nicht beitragsberechtigt sind;
-
-7
-
-721.0.11
-
-Natur- und Landschaftsschutz – R
-
-b)
-
-gemäss der Direktzahlungsgesetzgebung bereits Beiträge auslösen, auf
+b) gemäss der Direktzahlungsgesetzgebung bereits Beiträge auslösen, auf
 welchen jedoch darüber hinausgehende, zusätzliche ökologische Leistungen erbracht werden.
 2
 Die Realisierung solcher Massnahmen wird den Grundeigentümerinnen
@@ -340,6 +398,13 @@ c) die ökologische Aufwertung von nicht überbauten und industriell genutzten G
 Die Gemeinden können zu diesem Zweck Freihaltezonen oder Schutzzonen ausscheiden. Sie treffen zudem aktiv Massnahmen des ökologischen
 Ausgleichs und fördern die Realisierung individueller Massnahmen durch
 die Bevölkerung.
+
+9
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
+
 Art. 21
 Allgemeine Bestimmungen
 1
@@ -348,13 +413,6 @@ verfeinert.
 2
 Wenn die ökologischen Ausgleichsflächen den Kriterien entsprechen, sichern die Gemeinden ihren Fortbestand, indem sie das Verfahren zur Bezeichnung und zum Schutz von Biotopen anwenden. Dieses Prinzip gilt
 auch für Flächen, auf denen Wiederherstellungs-, Ersatz- oder Instandsetzungsmassnahmen realisiert worden sind.
-
-8
-
-721.0.11
-
-Natur- und Landschaftsschutz – R
-
 4
 
 ARTENSCHUTZ
@@ -382,7 +440,14 @@ Erfolgskontrollen.
 2
 Die Realisierung besonderer Massnahmen zum Artenschutz kann den davon betroffenen Eigentümerinnen und Eigentümern und Bewirtschafterin nen und Bewirtschaftern nur mit einer Verfügung der Direktion auferlegt
 werden.
+
+10
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
 3
+
 Die Direktion ist zuständig für die Erteilung von Bewilligungen für die
 Wiederansiedlung von einheimischen Arten, für welche die Naturschutzgesetzgebung massgebend ist.
 Art. 24
@@ -394,12 +459,6 @@ Das Sammeln nicht geschützter und wild wachsender einheimischer Pflanzen (inkl.
 2
 Der Gebrauch von Instrumenten und Hilfsmitteln zum Sammeln grosser
 Mengen wie z.B. Heidelbeerkämme ist untersagt.
-9
-
-721.0.11
-
-Natur- und Landschaftsschutz – R
-
 Art. 25
 
 Nicht geschützte Pflanzenarten – Sammeln zu Erwerbszwecken
@@ -426,6 +485,13 @@ b) Pilze dürfen nur von 7 bis 20 Uhr gesammelt werden.
 Diese Einschränkungen gelten nicht für Pilze, die in Gärten oder in Obst gärten in der Nähe von Wohnhäusern wachsen. Das Amt kann zudem Ausnahmebewilligungen für Ausbildungs- und Forschungszwecke gewähren.
 3
 Weitergehende Vorschriften für gewisse Arten und Biotope sowie diejeni gen in Naturschutz- oder Pilzschongebieten bleiben vorbehalten.
+
+11
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
+
 Art. 27
 Invasive gebietsfremde Arten (Art. 31 NatG)
 1
@@ -445,16 +511,7 @@ Funde (Art. 36 Abs. 2 NatG)
 Möglicherweise von wissenschaftlichem Interesse sind Fossilien, Gesteine
 und Mineralien, die:
 a) im Kanton nur an einigen wenigen Orten vorkommen;
-
-10
-
-721.0.11
-
-Natur- und Landschaftsschutz – R
-
-b)
-
-durch ihre Grösse, ihren Erhaltungszustand oder ihren ästhetischen
+b) durch ihre Grösse, ihren Erhaltungszustand oder ihren ästhetischen
 Wert auffallen;
 c) infolge ihrer Zusammensetzung von Interesse sind;
 d) oder neue wissenschaftliche Erkenntnisse bringen.
@@ -478,6 +535,13 @@ b) Die Sammeltätigkeit muss in Einklang mit den Schutzmassnahmen für
 die Biotope, Arten, Geotope und Landschaften stehen.
 c) Sämtliche gefundenen Objekte müssen vor ihrer Kommerzialisierung
 dem Naturhistorischen Museum zur Prüfung vorgelegt werden.
+
+12
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
+
 6
 
 BEWUSSTSEIN FÜR NATURGÜTER
@@ -495,13 +559,6 @@ Das Amt unterstützt die Gemeinden bei deren eigenen Informations- und
 Sensibilisierungsaufgaben.
 4
 Artikel 2 Abs. 2 bleibt zudem vorbehalten.
-
-11
-
-721.0.11
-
-Natur- und Landschaftsschutz – R
-
 7
 
 SUBVENTIONIERUNG UND FINANZIERUNG
@@ -526,6 +583,13 @@ Massnahme oder der Übertragung der Ausführung an Dritte erfolgt, wird sie
 Bestandteil der entsprechenden Vereinbarung.
 2
 In allen anderen Fällen muss beim Amt ein nach dessen Vorgaben formuliertes, schriftliches Subventionsgesuch eingereicht werden.
+
+13
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
+
 Art. 33
 Allgemeine Regeln für die Subventionierung – Zuständigkeiten
 1
@@ -544,16 +608,7 @@ Kategorien von Subventionen – Vorinventare
 Die Subventionen für die kommunalen Vorinventare der Biotope (Art. 42
 Abs. 1 Bst. a NatG) werden wie folgt berechnet:
 a) für das erste nach den Vorgaben des Amts erstellte Inventar: 100 Franken pro km² und 10 Franken für jedes neu erhobene Objekt;
-
-12
-
-721.0.11
-
-Natur- und Landschaftsschutz – R
-
-b)
-
-für Gesamtrevisionen des Inventars: 75 Franken pro km² und 10 Franken für jedes neu erhobene Objekt.
+b) für Gesamtrevisionen des Inventars: 75 Franken pro km² und 10 Franken für jedes neu erhobene Objekt.
 2
 Der Maximalbeitrag beträgt 7500 Franken pro Gemeinde; für die Berechnung der Subvention zählen Gehölze ausserhalb des Waldareals ausserdem
 nicht als neu erhobene Objekte.
@@ -571,7 +626,16 @@ Sie werden folgendermassen ermittelt:
 a) für extensiv genutzte Wiesen, Streueflächen, extensiv genutzte Weiden
 und Alpweiden mit Pauschalen in Funktion des ökologischen Werts
 der Fläche, der auferlegten Nutzungseinschränkungen und -erschwernisse inkl. Ertragsausfall;
-b) in den übrigen Fällen aufgrund der erbrachten Leistungen und der auf erlegten Nutzungseinschränkungen, in Abhängigkeit:
+
+14
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
+
+b)
+
+in den übrigen Fällen aufgrund der erbrachten Leistungen und der auf erlegten Nutzungseinschränkungen, in Abhängigkeit:
 1.
 von der nationalen oder kantonalen Bedeutung der Flächen oder
 Arten sowie von der speziellen Verantwortung des Kantons für
@@ -591,13 +655,6 @@ Bei der Berechnung der Pauschalen und der Festlegung der übrigen Subventionen w
 Massnahmen im Bereich des Biotopschutzes erbrachten Leistungen und
 Nutzungseinschränkungen vollumfänglich abgegolten werden müssen (Art.
 45 Abs. 3 NatG).
-
-13
-
-721.0.11
-
-Natur- und Landschaftsschutz – R
-
 Art. 36
 
 Kategorien von Subventionen – Biotope ausserhalb der landwirtschaftlichen Nutzfläche
@@ -616,6 +673,13 @@ Die Subventionen für Gemeinden für die Umsetzung von Massnahmen
 zum Schutz von Biotopen von lokaler Bedeutung (Art. 42 Abs. 1 Bst. c
 NatG) belaufen sich auf 15 % bis 25 % der wegen der Massnahmen entstandenen Kosten, je nach ihrem ökologischen Wert, ihrer Wirtschaftlichkeit sowie der Gesamtbelastung, die der betroffenen Gemeinde durch den Biotopschutz entsteht. Die Massnahmen müssen vorgängig vom Amt genehmigt
 worden sein.
+
+15
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
+
 Art. 37
 
 Kategorien von Subventionen – Vernetzungskonzepte (Art. 42
@@ -631,13 +695,6 @@ Erfolgskontrolle der für bestimmte Zielarten getroffenen Massnahmen besondere w
 beträgt 50 % der Kosten, die durch diese Abklärungen zusätzlich anfallen,
 höchstens jedoch 1000 Franken pro Jahr und 5000 Franken für die gesamte
 Projektdauer.
-
-14
-
-721.0.11
-
-Natur- und Landschaftsschutz – R
-
 Art. 38
 
 Kategorien von Subventionen – Kommunaler ökologischer Ausgleich
@@ -661,6 +718,13 @@ Parkträgerschaft sowie mit den Partnerkantonen für den Abschluss der Programmv
 3
 Der Staatsrat kann die Zuständigkeit, die Programmvereinbarung mit dem
 Bund zu unterzeichnen, an einen Partnerkanton delegieren.
+
+16
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
+
 Art. 40
 Kategorien von Subventionen – Übrige Tätigkeit
 1
@@ -676,14 +740,7 @@ Erhaltung in der Schweiz, ihr effektiver Gefährdungsgrad sowie die
 b) für eine Tätigkeit in den Bereichen Forschung und Bildung der Nutzen
 der erwarteten wissenschaftlichen und praktischen Erkenntnisse für
 den Natur- und Landschaftsschutz im Kanton.
-
-15
-
-721.0.11
-
-Natur- und Landschaftsschutz – R
 3
-
 Der Beitrag des Kantons beträgt höchstens 20 % der Kosten. Für spezielle
 Artenschutzmassnahmen kann die Direktion diesen Anteil erhöhen.
 Art. 41
@@ -707,7 +764,14 @@ Aufsicht – Im Allgemeinen
 1
 Der Zustand der Natur und der Biodiversität im Kanton ist Gegenstand ei ner regelmässigen Berichterstattung, die in den allgemeinen Umweltbericht
 integriert werden kann.
+
+17
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
 2
+
 Das Amt führt über die getroffenen Massnahmen Erfolgskontrollen durch,
 um auch ihre langfristige Effizienz zu eruieren.
 3
@@ -723,13 +787,6 @@ Die Auftragnehmer sind verpflichtet, diese Kontrollen zu dulden und auf
 Verlangen über ihre Tätigkeit Rechenschaft abzulegen.
 3
 Bei Problemen übergibt das Amt das Dossier der Direktion, welche die nötigen Massnahmen ergreift.
-
-16
-
-721.0.11
-
-Natur- und Landschaftsschutz – R
-
 Art. 44
 Natur- und Landschaftsschutzpolizei (Art. 50 Abs. 2 NatG)
 1
@@ -752,10 +809,22 @@ b) gegen das Verbot nach Artikel 22 Abs. 1 NatG, Gehölze ausserhalb des
 Waldareals zu entfernen, verstösst;
 c) Naturobjekte beschädigt, die als ökologische Ausgleichsmassnahme
 geschaffen wurden (Art. 23 ff. NatG);
-d) gegen Verbote verstösst, die im Rahmen des kantonalen oder kommunalen Artenschutzes erlassen wurden (Art. 27 Abs. 1 und 3 NatG sowie
+
+18
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
+
+d)
+
+e)
+
+gegen Verbote verstösst, die im Rahmen des kantonalen oder kommunalen Artenschutzes erlassen wurden (Art. 27 Abs. 1 und 3 NatG sowie
 Art. 22 dieses Reglements);
-e) die von der Direktion auferlegten besonderen Artenschutzmassnahmen
+die von der Direktion auferlegten besonderen Artenschutzmassnahmen
 (Art. 29 Abs. 3 NatG und Art. 23 Abs. 2 dieses Reglements) nicht beachtet.
+
 Art. 46
 Kantonale Rechtsverletzungen (Art. 57 Abs. 3 NatG)
 1
@@ -765,31 +834,18 @@ Gewährung einer Subvention, einer Genehmigung oder einer Bewilligung geknüpft 
 b) die Wiederansiedlung von gefährdeten oder nicht mehr wildlebenden
 einheimischen Arten, ohne zuvor die hierfür notwendige Bewilligung
 erhalten zu haben (Art. 30 Abs. 1 NatG und Art. 23 Abs. 3 dieses Reglements);
-
-17
-
-721.0.11
-
-Natur- und Landschaftsschutz – R
-
-c)
-d)
-
-e)
-
-f)
-
-9
-
-der Gebrauch von Instrumenten und Hilfsmitteln zum Sammeln
+c) der Gebrauch von Instrumenten und Hilfsmitteln zum Sammeln
 grosser Mengen (Art. 24 Abs. 2 dieses Reglements);
-Zuwiderhandlungen gegen die Einschränkungen des Sammelns von
+d) Zuwiderhandlungen gegen die Einschränkungen des Sammelns von
 Pilzen (Art. 26 dieses Reglements) oder die Übertretung von Verboten,
 die innerhalb von Pilzschongebieten gelten;
-die Suche und das Sammeln von Fossilien, Gesteinen, Mineralien und
+e) die Suche und das Sammeln von Fossilien, Gesteinen, Mineralien und
 anderen beweglichen Naturdenkmälern zu Erwerbszwecken, ohne im
 Besitz der Bewilligung gemäss Artikel 36 Abs. 1 NatG zu sein;
+f)
 die Verletzung von Verboten und Einschränkungen in Naturschutzgebieten (Art. 35 NatG).
+9
+
 SCHLUSSBESTIMMUNGEN
 
 Art. 47
@@ -801,6 +857,13 @@ nach und nach ergänzt.
 Die Reglemente und Verordnungen der vom Staatsrat bestimmten und genehmigten Naturschutzgebiete müssen innert fünf Jahren ab Inkrafttreten
 dieses Reglements revidiert werden. Dieselbe Frist gilt für die Genehmi gung der kantonalen Nutzungspläne für Biotope von nationaler Bedeutung,
 die heute bereits auf kommunaler Ebene unter Schutz gestellt sind.
+
+19
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
+
 Art. 48
 Übergangsrecht – Arten
 1
@@ -812,13 +875,6 @@ Bis dies der Fall ist, bleiben die Bestimmungen des Beschlusses vom
 3
 Der Aktionsplan gegen invasive gebietsfremde Arten muss innert fünf
 Jahren ab Inkrafttreten dieses Reglements erstellt werden.
-
-18
-
-721.0.11
-
-Natur- und Landschaftsschutz – R
-
 Art. 49
 Übergangsrecht – Aufsicht
 1
@@ -846,7 +902,14 @@ f)
 das Reglement der Direktion des Innern und der Landwirtschaft vom
 10. Juli 1987 über die freiwilligen Aufseher im Naturschutzgebiet des
 Vanil-Noir (SGF 721.2.512).
+
+20
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
 2
+
 Ausserdem wird die Vereinbarung vom 16. Juni 2002 über die Verwaltung
 der Naturschutzgebiete des Südufers des Neuenburgersees (SGF 721.2.82)
 formell gekündigt.
@@ -858,57 +921,48 @@ der Bestandteil dieses Reglements ist, geändert:
 1.
 die Verordnung vom 12. März 2002 über die Zuständigkeitsbereiche
 der Direktionen des Staatsrats und der Staatskanzlei (SGF 122.0.12);
-
+2.
+die Verordnung vom 9. Juli 2002 zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei (SGF
+122.0.13);
+3.
+das Subventionsreglement vom 22. August 2000 (SGF 616.11);
+4.
+das Ausführungsreglement vom 1. Dezember 2009 zum Raumplanungs- und Baugesetz (SGF 710.11);
+5.
+der Beschluss vom 12. März 1973 betreffend den Schutz der freiburgischen Tier- und Pflanzenwelt (SGF 721.1.11);
+6.
+der Beschluss vom 24. März 1981 über den Schutz von Weinbergschnecken (SGF 721.1.21);
+7.
+die Verordnung vom 14. Dezember 2009 über das Pilzreservat La
+Chanéaz, Gemeinde Montagny, Staatswald La Chanéaz (SGF
+721.1.52);
+8.
+der Beschluss vom 12. Oktober 1999 über das Pilzreservat Moosboden, Gemeinde Cerniat, Staatswald Höllbach (SGF 721.1.53);
+9.
+das Reglement vom 31. Mai 1983 betreffend das Naturschutzgebiet
+des Pérolles-Sees (SGF 721.2.31);
+10. das Reglement vom 11. Januar 1983 betreffend das Naturschutzgebiet
+des Vanil-Noir (SGF 721.2.51);
+11. die Verordnung vom 14. Mai 2002 über das Waldreservat En Biffé auf
+dem Gebiet der Gemeinden Botterens, Châtel-sur-Montsalvens und
+Villarbeney (SGF 721.3.14);
+12. der Beschluss vom 20. Februar 1973 über die Benützung der Seeufer
+durch Privatpersonen (SGF 753.12);
+13. der Beschluss vom 16. August 1988 über die Benützung von
+Motorfahrzeugen ausserhalb der Strassen (SGF 781.31);
+14. das Landwirtschaftsreglement vom 27. März 2007 (SGF 910.11);
 1)
 
 Anhang mit den Änderungen in der SGF nicht wiedergegeben.
 
-19
+21
 
 721.0.11
 
 Natur- und Landschaftsschutz – R
 
-2.
-
-3.
-4.
-5.
-6.
-7.
-
-8.
-9.
-10.
-11.
-
-12.
-13.
-14.
 15.
 
-die Verordnung vom 9. Juli 2002 zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei (SGF
-122.0.13);
-das Subventionsreglement vom 22. August 2000 (SGF 616.11);
-das Ausführungsreglement vom 1. Dezember 2009 zum Raumplanungs- und Baugesetz (SGF 710.11);
-der Beschluss vom 12. März 1973 betreffend den Schutz der freiburgischen Tier- und Pflanzenwelt (SGF 721.1.11);
-der Beschluss vom 24. März 1981 über den Schutz von Weinbergschnecken (SGF 721.1.21);
-die Verordnung vom 14. Dezember 2009 über das Pilzreservat La
-Chanéaz, Gemeinde Montagny, Staatswald La Chanéaz (SGF
-721.1.52);
-der Beschluss vom 12. Oktober 1999 über das Pilzreservat Moosboden, Gemeinde Cerniat, Staatswald Höllbach (SGF 721.1.53);
-das Reglement vom 31. Mai 1983 betreffend das Naturschutzgebiet
-des Pérolles-Sees (SGF 721.2.31);
-das Reglement vom 11. Januar 1983 betreffend das Naturschutzgebiet
-des Vanil-Noir (SGF 721.2.51);
-die Verordnung vom 14. Mai 2002 über das Waldreservat En Biffé auf
-dem Gebiet der Gemeinden Botterens, Châtel-sur-Montsalvens und
-Villarbeney (SGF 721.3.14);
-der Beschluss vom 20. Februar 1973 über die Benützung der Seeufer
-durch Privatpersonen (SGF 753.12);
-der Beschluss vom 16. August 1988 über die Benützung von
-Motorfahrzeugen ausserhalb der Strassen (SGF 781.31);
-das Landwirtschaftsreglement vom 27. März 2007 (SGF 910.11);
 die Verordnung vom 16. Dezember 2003 über die Aufsicht über die
 Tier- und Pflanzenwelt und über die Jagd und die Fischerei (SGF
 922.21).
@@ -920,57 +974,103 @@ Dieses Reglement tritt am 1. Juli 2014 in Kraft.
 
 ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 Anhang 1:
-
-Biotope von kantonaler Bedeutung (Art. 11)
-20
-
-721.0.11
-
-Natur- und Landschaftsschutz – R
-
 Anhang 2:
 Anhang 3:
 
+Biotope von kantonaler Bedeutung (Art. 11)
 Kantonal geschützte Arten (Art. 22)
 Berechnung der Subventionen für extensiv genutzte Wiesen,
 Streueflächen, extensive Weiden und Alpweiden (Art. 31 Abs.
 3 und 35 Abs. 2 Bst. a)
 
-21
+22
 
 721.0.11
 
 Natur- und Landschaftsschutz – R
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 27.05.2014
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
 
 Berührtes Element
 Erlass
+Art. 11a
+Art. 11b
+Art. 11c
+Art. 11d
+Anhang 1
 
 Änderungstyp
 Grunderlass
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.07.2014
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Quelle (ASF seit 2002)
 2014_052
+2018_130
+2018_130
+2018_130
+2018_130
+2018_130
+
+Inkrafttreten
+01.07.2014
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Quelle (ASF seit 2002)
+2014_052
+2018_130
+2018_130
+2018_130
+2018_130
+2018_130
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 11a
+Art. 11b
+Art. 11c
+Art. 11d
+Anhang 1
 
 Änderungstyp
 Grunderlass
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
 
 Beschluss
 27.05.2014
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
+18.12.2018
 
-22
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.07.2014
-2014_052
+23
 
 721.0.11
 
@@ -978,10 +1078,2067 @@ Natur- und Landschaftsschutz – R
 
 ANHANG 1
 Biotope von kantonaler Bedeutung (Art. 11)
-Die Liste der Biotope von kantonaler Bedeutung wird später erstellt
-(Art. 47 Abs.1).
+Die Biotope von kantonaler Bedeutung werden anhand der nachfolgenden,
+nach Biotopkategorie eingeteilten Listen bezeichnet. Die Umschreibung der
+Objekte, die getrennt veröffentlicht wird, ist Bestandteil dieser Verordnung.
+Sie ist online zugänglich 1) und kann beim Amt für Natur und Landschaft
+eingesehen werden.
+1) www.fr.ch > Energie, Landwirtschaft und Umwelt > Fauna und Biodiversität
+
+1.1 Liste der Flachmoore von kantonaler Bedeutung
+Objekt
+
+Name
+
+Gemeinde(n)
+
+SAANEBEZIRK
+114-014
+
+Les Glières
+
+Autigny
+
+114-009
+
+Les Marais-de-Rosé
+
+Avry
+
+114-011
+
+La Bouleirette
+
+Cottens
+
+114-012
+
+Pra-des-Fayes
+
+La Brillaz
+
+115-020
+
+Le Closalet
+
+Le Mouret
+
+115-045
+
+Stand-de-tir
+
+Le Mouret
+
+115-012
+
+La Biolère
+
+Ponthaux
+
+115-010
+
+Le Grabou
+
+Prez-vers-Noréaz
+
+SENSEBEZIRK
+115-049
+
+Schwarzsee
+
+Plaffeien
+
+115-052
+
+Seeweid
+
+Plaffeien
+
+115-037
+
+Hundshubel
+
+Plaffeien
+
+115-044
+
+Sittenberg
+
+Plaffeien
+
+115-030
+
+Muscherli
+
+Plaffeien
+
+115-026
+
+Wissenbachera
+
+Plaffeien
+
+115-035
+
+Underi Muhrenstöck
+
+Plaffeien
+
+115-025
+
+Kloster
+
+Plaffeien
+1
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
+Objekt
+
+Name
+
+Gemeinde(n)
+
+115-042
+
+Hergarteners Spitzli
+
+Plaffeien
+
+115-036
+
+Underi Muhrenstöck
+
+Plaffeien
+
+115-079
+
+Blaumoos
+
+Plaffeien
+
+115-024
+
+Gross Schwand
+
+Plasselb
+
+115-055
+
+Untere Wusta
+
+Plasselb
+
+115-019
+
+Wolperwil
+
+St. Ursen
+
+115-017
+
+Buechholz
+
+Ueberstorf
+
+115-018
+
+Moos
+
+Ueberstorf
+
+GREYERZBEZIRK
+114-037
+
+La Moille
+
+Bas-Intyamon
+
+114-029
+
+La Fin
+
+Bulle
+
+114-028
+
+Pré-de-Chêne
+
+Bulle
+
+115-070
+
+Pra-du-Creux
+
+Gruyères
+
+114-018
+
+La Palud
+
+Hauteville
+
+114-041
+
+En Lys
+
+Haut-Intyamon
+
+114-042
+
+Cuvigne-Derrey
+
+Haut-Intyamon
+
+114-043
+
+Les Mosses
+
+Haut-Intyamon
+
+114-044
+
+Les Mosses
+
+Haut-Intyamon
+
+115-060
+
+Cousimbert-à-Rémy
+
+La Roche
+
+115-056
+
+Paradisena
+
+La Roche
+
+115-059
+
+Cousimbert
+
+La Roche
+
+115-078
+
+Le Paillesson
+
+La Roche
+
+115-077
+
+Fillistorfena
+
+La Roche
+
+114-022
+
+Liderrey
+
+Val-de-Charmey
+
+114-027
+
+Fréjima-Devant
+
+Val-de-Charmey
+
+114-025
+
+La Guèyre
+
+Val-de-Charmey
+
+114-026
+
+La Guèyre
+
+Val-de-Charmey
+
+SEEBEZIRK
+2
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
+Objekt
+
+Name
+
+Gemeinde(n)
+
+114-004
+
+Murtenseeufer
+
+Greng
+
+114-003
+
+Murtenseeufer
+
+Greng
+
+114-002
+
+Murtenseeufer
+
+Meyriez
+
+114-001
+
+Chablais sud
+
+Muntelier
+
+114-003
+
+Murtenseeufer
+
+Murten
+
+114-002
+
+Murtenseeufer
+
+Murten
+
+GLANEBEZIRK
+115-014
+
+La Tourbière
+
+La Folliaz
+
+115-080
+
+Naudry
+
+Ursy
+
+BROYEBEZIRK
+115-008
+
+Les Pelons
+
+Montagny
+
+115-009
+
+Les Gours
+
+Montagny
+
+VIVISBACHBEZIRK
+115-074
+
+Niremont sud-est
+(Le Perrey)
+
+Châtel-Saint-Denis
+
+115-073
+
+Rathevi sud
+
+Châtel-Saint-Denis
+
+102-016
+
+Corbetta nord-est
+
+Châtel-Saint-Denis
+
+102-013
+
+La Joux-Verte-Dessous
+
+Châtel-Saint-Denis
+
+102-015
+
+Pra-Saudan
+
+Châtel-Saint-Denis
+
+102-003
+
+Les Marais
+
+Châtel-Saint-Denis
+
+102-011
+
+Gros-Chalet
+
+Châtel-Saint-Denis
+
+115-071
+
+Rathevi
+
+Châtel-Saint-Denis
+
+102-019
+
+Corbetta
+
+Châtel-Saint-Denis
+
+114-036
+
+Niremont FM4
+
+Châtel-Saint-Denis
+
+114-030
+
+Joux-à-Britze
+
+La Verrerie
+
+114-030
+
+Joux-à-Britze
+
+Sâles
+
+114-035
+
+Niremont FM2 et FM3
+
+Semsales
+
+3
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
+Objekt
+
+Name
+
+Gemeinde(n)
+
+114-034
+
+Niremont
+
+Semsales
+
+114-036
+
+Niremont FM4
+
+Semsales
+
+1.2 Liste der Amphibienlaichgebiete von kantonaler Bedeutung
+A) Ortsfeste Objekte
+Objekt
+
+Name
+
+Gemeinde(n)
+
+SAANEBEZIRK
+FR74
+
+Les Marais-de-Rosé
+
+Avry
+
+FR77
+
+Pra-de-la-Roche
+
+Corminbœuf
+
+FR82
+
+Le Ferrage
+
+Corserey
+
+FR84
+
+Les Rapillettes
+
+Cottens
+
+FR86
+
+La Bouleirette
+
+Cottens
+
+FR108
+
+La Gouille
+
+Gibloux
+
+FR578
+
+Sous-Vusy
+
+Gibloux
+
+FR447
+
+La Combette
+
+Gibloux
+
+FR91
+
+Gros-Devin
+
+Gibloux
+
+FR340
+
+Les Moteyres
+
+Gibloux
+
+FR581
+
+Les Muèses
+
+Hauterive
+
+FR375
+
+Pessaule
+
+La Brillaz
+
+FR101
+
+Formangueires
+
+La Sonnaz
+
+FR225
+
+La Goillette
+
+Noréaz, Prez-vers-Noréaz
+
+FR107
+
+Granges-sur-Marly
+
+Pierrafortscha
+
+FR272
+
+La Bioleire
+
+Ponthaux
+
+4
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
+Objekt
+
+Name
+
+Gemeinde(n)
+
+SENSEBEZIRK
+FR416
+
+Gumaholz
+
+Alterswil
+
+FR156
+
+Riederberg
+
+Bösingen
+
+FR496
+
+Auriedacher
+
+Bösingen
+
+FR157
+
+Bolzmatte
+
+Bösingen
+
+FR600
+
+Birchhölzli
+
+Düdingen
+
+FR495
+
+Lengmatt/Lustorf
+
+Düdingen
+
+FR576
+
+Bundtels
+
+Düdingen
+
+FR334
+
+Räsch-Büneli
+
+Düdingen
+
+FR509
+
+Räsch-Zileta
+
+Düdingen
+
+FR421
+
+Räsch-Dähli
+
+Düdingen
+
+FR379
+
+Teuschlismad
+
+Plaffeien
+
+FR165
+
+Seelihus
+
+Plaffeien
+
+FR163
+
+Schwarzsee
+
+Plaffeien
+
+FR269
+
+Underi Muhrenstöck
+
+Plaffeien
+
+FR160
+
+Röhrli/Mösli
+
+Plaffeien
+
+FR183
+
+Groatt
+
+Schmitten
+
+FR601
+
+Hohi Zelg
+
+Schmitten
+
+FR575
+
+Bergmoos
+
+Schmitten
+
+FR387
+
+Sägetboden
+
+St. Ursen
+
+FR568
+
+Grabenholz
+
+Ueberstorf
+
+FR529
+
+Schürmatta
+
+Wünnewil-Flamatt
+
+GREYERZBEZIRK
+FR48
+
+Les Merlas sud
+
+Bas-Intyamon
+
+FR46
+
+Les Merlas, Lile-Marie
+
+Bas-Intyamon
+
+FR45
+
+Porcheresse-des-Goilles
+
+Bas-Intyamon
+
+FR47
+
+Les Merlas, chalet
+
+Bas-Intyamon
+
+5
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
+Objekt
+
+Name
+
+Gemeinde(n)
+
+FR44
+
+Porcheresse-desGoilles Motélon
+
+Bas-Intyamon
+
+FR323
+
+Les Marches
+
+Broc
+
+FR519
+
+Pré-du-Chêne
+
+Bulle
+
+FR355
+
+Sautaux
+
+Bulle
+
+FR577
+
+Canal-des-Usiniers
+
+Bulle
+
+FR469
+
+Prévondavau
+
+Corbières
+
+FR287
+
+Bimont
+
+Corbières
+
+FR408
+
+Bounavaletta
+
+Grandvillard
+
+FR476
+
+Petsernetse
+
+Grandvillard
+
+FR475
+
+Lac-de-Coudré
+
+Grandvillard
+
+FR544
+
+Fin-de-la-Porta
+
+Grandvillard
+
+FR280
+
+Gros-Plané
+
+Gruyères
+
+FR307
+
+La Quartenouda
+
+Gruyères
+
+FR54
+
+Petites-Clés
+
+Gruyères
+
+FR460
+
+Pra-Fleuri
+
+Haut-Intyamon
+
+FR309
+
+Combes-d’Allières
+
+Haut-Intyamon
+
+FR467
+
+Jorat-d’Amont
+
+Haut-Intyamon
+
+FR265
+
+Le Brâ
+
+Haut-Intyamon
+
+FR28
+
+En Lys
+
+Haut-Intyamon
+
+FR57
+
+Riggisalp
+
+Jaun
+
+FR319
+
+Vieux-Châtel
+
+Pont-en-Ogoz
+
+FR206
+
+Joux-à-Britse
+
+Sâles
+
+FR281
+
+Vers-les-Massons
+
+Sorens
+
+FR441
+
+Pepin
+
+Sorens
+
+FR327
+
+Petit-Mont
+
+Val-de-Charmey
+
+FR36
+
+Rippetli
+
+Val-de-Charmey
+
+FR326
+
+Morthey-Dessus
+
+Val-de-Charmey
+
+FR38
+
+Frejima-Derrey
+
+Val-de-Charmey
+
+FR37
+
+Tissiniva
+
+Val-de-Charmey
+6
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
+Objekt
+
+Name
+
+Gemeinde(n)
+
+SEEBEZIRK
+FR522
+
+Longues-Rayes
+
+Courtepin
+
+FR451
+
+Muretacker
+
+Gurmels
+
+FR361
+
+Obere Rebe
+
+Gurmels
+
+FR527
+
+Schabelrain
+
+Murten
+
+FR371
+
+Löwenberg
+
+Murten
+
+FR595
+
+Herreholz
+
+Murten
+
+FR372
+
+Brand
+
+Murten
+
+FR526
+
+Combes
+
+Murten
+
+FR523
+
+Chäppeliacher
+
+Murten
+
+FR594
+
+Gross Moos
+
+Murten
+
+FR483
+
+Hinterem Horn
+
+Ried bei Kerzers
+
+FR594
+
+Gross Moos
+
+Ried bei Kerzers
+
+FR412
+
+Wannere
+
+Ulmiz
+
+FR486
+
+Galmmatt West
+
+Ulmiz
+
+FR452
+
+Galmmatt Ost
+
+Ulmiz
+
+FR488
+
+Zilmatt
+
+Ulmiz
+
+GLANEBEZIRK
+FR25
+
+La Tourbière
+
+La Folliaz
+
+FR461
+
+Tannerie
+
+Massonnens
+
+FR531
+
+Clos-des-Lattes
+
+Mézières
+
+FR564
+
+Le Mottey
+
+Romont
+
+FR21
+
+Bois-de-Boulogne
+
+Romont
+
+FR22
+
+Derrière-la-Cour
+
+Torny
+
+FR586
+
+Marais-de-Naudry
+
+Ursy
+
+FR250
+
+Pra-Puri
+
+Vuisternens-devant-Romont
+
+FR569
+
+La Place
+
+Vuisternens-devant-Romont
+
+7
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
+Objekt
+
+Name
+
+Gemeinde(n)
+
+BROYEBEZIRK
+FR603
+
+Biberou
+
+Belmont-Broye
+
+FR554
+
+Vers-le-Ru
+
+Belmont-Broye
+
+FR2
+
+Chandon
+
+Belmont-Broye
+
+FR449
+
+Le Potéré
+
+Belmont-Broye
+
+FR231
+
+Le Péchau
+
+Châtillon
+
+FR238
+
+Pra-Bosset
+
+Cheyres-Châbles
+
+FR362
+
+Lécherola
+
+Estavayer
+
+FR546
+
+L’Arignon
+
+Estavayer
+
+FR337
+
+Ferrage
+
+Estavayer
+
+FR542
+
+Pré-de-Riva
+
+Gletterens
+
+FR368
+
+Le Bochalet
+
+Les Montets
+
+FR362
+
+Lécherola
+
+Lully
+
+FR455
+
+Le Bainoz
+
+Lully
+
+FR364
+
+Russille
+
+Montagny
+
+FR431
+
+Les Pelons
+
+Montagny
+
+FR212
+
+La Baume
+
+Surpierre
+
+VIVISBACHBEZIRK
+FR314
+
+La Biorde
+
+Attalens
+
+FR199
+
+La Pudze
+
+Châtel-Saint-Denis
+
+FR197
+
+Les Mayens
+
+Châtel-Saint-Denis
+
+FR204
+
+Moille-du-Grand-Pra
+
+La Verrerie
+
+FR206
+
+Joux-à-Britse
+
+La Verrerie
+
+FR458
+
+Notre-Dame-duNiremont
+
+Semsales
+
+Name
+
+Gemeinde(n)
+
+B) Wanderobjekte
+Objekt
+
+8
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
+Objekt
+
+Name
+
+Gemeinde(n)
+
+SAANEBEZIRK
+FR70
+
+La Cua
+
+Arconciel
+
+FR425
+
+Maigrauge
+
+Freiburg
+
+FR19
+
+Le Té
+
+Gibloux
+
+FR339
+
+Grand-Champ
+
+Gibloux
+
+FR341
+
+Boussevent
+
+Gibloux
+
+FR448
+
+Champ-des-Terreaux
+
+Gibloux
+
+FR450
+
+Romanoche
+
+Gibloux
+
+FR513
+
+Les Planchettes
+
+Gibloux
+
+FR583
+
+Faita
+
+Gibloux
+
+FR219
+
+Le Tiguelet
+
+Givisiez
+
+FR478
+
+La Faye
+
+Givisiez
+
+FR426
+
+Forum
+
+Granges-Paccot
+
+FR111
+
+Châtillon
+
+Hauterive
+
+FR336
+
+Pra-Maubert
+
+Treyvaux
+
+SENSEBEZIRK
+FR312
+
+Gluntacher
+
+Alterswil
+
+FR146
+
+Räsch-Chiemi
+
+Düdingen
+
+FR599
+
+Lengi-Weid
+
+Düdingen
+
+FR268
+
+Ried
+
+Plaffeien
+
+FR177
+
+Gübla
+
+St. Ursen
+
+FR388
+
+Dorf
+
+St. Ursen
+
+GREYERZBEZIRK
+FR454
+
+Le Djimo
+
+Bas-Intyamon
+
+FR468
+
+La Deléje
+
+Bas-Intyamon
+
+FR29
+
+Fin-du-Chêne
+
+Botterens
+
+FR592
+
+Corberettes
+
+Corbières
+9
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
+Objekt
+
+Name
+
+Gemeinde(n)
+
+FR50
+
+Les Ponveys
+
+Grandvillard
+
+FR427
+
+Chesau-Lèvre
+
+Hauteville
+
+FR558
+
+Les Frandières
+
+La Roche
+
+FR66
+
+La Joux-des-Ponts
+
+Sâles
+
+SEEBEZIRK
+FR432
+
+L’Enclose
+
+Courtepin
+
+FR407
+
+Golf
+
+Courtepin
+
+FR485
+
+Wannere
+
+Gurmels
+
+FR127
+
+Champ-du-Bry
+
+Misery-Courtion
+
+GLANEBEZIRK
+FR517
+
+La Combette
+
+Massonnens
+
+FR403
+
+Pré-de-la-Fontaine
+
+Villaz-Saint-Pierre
+
+BROYEBEZIRK
+FR7
+
+Les Baumes
+
+Belmont-Broye
+
+FR605
+
+L’Essert
+
+Belmont-Broye
+
+FR585
+
+Pré-au-Duc
+
+Cheiry
+
+FR446
+
+Tour-de-la-Molière
+
+Estavayer
+
+FR258
+
+Grand-Bois
+
+Les Montets
+
+FR584
+
+Rochemar
+
+Lully
+
+FR303
+
+Sur-le-Mont
+
+Ménières
+
+FR560
+
+Chanéa
+
+Montagny
+
+FR589
+
+Chalet-Delé
+
+Montagny
+
+FR11
+
+Les Combettes
+
+Vallon
+
+1.3 Liste der Auengebiete von kantonaler Bedeutung
+Objekt
+
+Name
+
+Gemeinde(n)
+
+10
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
+Objekt
+
+Name
+
+Gemeinde(n)
+
+SAANEBEZIRK
+20013
+
+Les Auges
+
+Hauterive, Matran, Neyruz
+
+GLANEBEZIRK
+20505
+
+La Glâne
+
+La Folliaz, Villaz-SaintPierre, Villorsonnens
+
+BROYEBEZIRK
+20016
+
+La Râpe
+
+Estavayer
+
+20018
+
+Champs-Dessous
+
+Estavayer, Les Montets
+
+1.4 Liste der Trockenwiesen und -weiden von kantonaler Bedeutung
+Objekt
+
+Name
+
+Gemeinde(n)
+
+SAANEBEZIRK
+48
+
+Champ-du-Fond
+
+Corminbœuf
+
+51
+
+Indévis
+
+Gibloux
+
+50
+
+La Quiou
+
+Matran
+
+49
+
+La Côte-au-Bœuf
+
+Neyruz
+
+50
+
+La Quiou
+
+Neyruz
+
+SENSEBEZIRK
+52
+
+Mülital
+
+Wünnewil-Flamatt
+
+11
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
+Objekt
+
+Name
+
+Gemeinde(n)
+
+GREYERZBEZIRK
+4
+
+Esserts-d’Avau
+
+Bas-Intyamon
+
+25
+
+Méjon
+
+Bas-Intyamon
+
+27
+
+Le Plain
+
+Bas-Intyamon
+
+29
+
+Fossard-d’en-Haut
+
+Bas-Intyamon
+
+18
+
+Praz-Denier
+
+Botterens
+
+59
+
+Creux-des-Arses
+
+Botterens
+
+69
+
+Les Echelles
+
+Botterens
+
+22
+
+Les Planets
+
+Châtel-sur-Montsalvens
+
+23
+
+Prâ-Derrey
+
+Châtel-sur-Montsalvens
+
+24
+
+Le Quart
+
+Châtel-sur-Montsalvens
+
+26
+
+Praz-Rochet
+
+Grandvillard
+
+29
+
+Fossard-d’en-Haut
+
+Grandvillard
+
+30
+
+Pra-de-Jean-Catillaz
+
+Grandvillard
+
+31
+
+Pra-Philippo
+
+Grandvillard
+
+43
+
+Praz-de-Neirivue
+
+Grandvillard
+
+28
+
+L’Erzière
+
+Gruyères
+
+63
+
+Le Bourgo
+
+Gruyères
 
 1
+
+Petit-Praz
+
+Haut-Intyamon
+
+9
+
+Les Pechots
+
+Haut-Intyamon
+
+10
+
+Champ-Derrey
+
+Haut-Intyamon
+
+11
+
+Chex-d’en-Bas
+
+Haut-Intyamon
+
+12
+
+Auge
+
+Haut-Intyamon
+
+13
+
+Poyet
+
+Haut-Intyamon
+
+14
+
+Sonlaville
+
+Haut-Intyamon
+
+15
+
+Les Rafforts
+
+Haut-Intyamon
+
+16
+
+Commun-au-Mèdze
+
+Haut-Intyamon
+
+17
+
+Les Ponveys
+
+Haut-Intyamon
+
+32
+
+L’Allex
+
+Haut-Intyamon
+12
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
+Objekt
+
+Name
+
+Gemeinde(n)
+
+37
+
+Ciernes-Lausannes
+
+Haut-Intyamon
+
+38
+
+Neirevaux
+
+Haut-Intyamon
+
+39
+
+La Combe-à-Jean
+
+Haut-Intyamon
+
+40
+
+La Chenaux
+
+Haut-Intyamon
+
+41
+
+La Rapaz
+
+Haut-Intyamon
+
+42
+
+Commun-des-Morets
+
+Haut-Intyamon
+
+44
+
+Chabloz-Derrey
+
+Haut-Intyamon
+
+45
+
+Assinges
+
+Haut-Intyamon
+
+57
+
+Les Brâles
+
+Haut-Intyamon
+
+60
+
+La Queue-des-Dâves
+
+Haut-Intyamon
+
+67
+
+Les Rattiers
+
+Haut-Intyamon
+
+68
+
+Jorat-d’Amont
+
+Haut-Intyamon
+
+33
+
+Steinen
+
+Jaun
+
+34
+
+Mattachäla
+
+Jaun
+
+35
+
+In der Gauchheit
+
+Jaun
+
+36
+
+Purpel
+
+Jaun
+
+58
+
+Würzenweidle
+
+Jaun
+
+46
+
+Champ-Traversey
+
+Pont-en-Ogoz
+
+19
+
+La Detta
+
+Val-de-Charmey
+
+20
+
+Le Frassillet
+
+Val-de-Charmey
+
+21
+
+La Cierne
+
+Val-de-Charmey
+
+74
+
+Clos-de-la-Cure
+
+Val-de-Charmey
+
+SEEBEZIRK
+62
+
+La Roche
+
+Misery-Courtion
+
+70
+
+Grand-Pré
+
+Misery-Courtion
+
+2
+
+Champ-Perrottet
+
+Mont-Vully
+
+64
+
+Schloss
+
+Murten
+
+BROYEBEZIRK
+13
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
+Objekt
+
+Name
+
+Gemeinde(n)
+
+7
+
+Bismonts
+
+Belmont-Broye
+
+8
+
+Arzilier, Côte-de-Russy
+
+Belmont-Broye
+
+3
+
+Côte-à-Bulle
+
+Cheiry
+
+5
+
+Les Esserts
+
+Estavayer
+
+6
+
+Moulin-des-Arbognes
+
+Montagny
+
+61
+
+Côte-de-la-Baume
+
+Surpierre
+
+VIVISBACHBEZIRK
+65
+
+Vers-les-Galley
+
+Attalens
+
+53
+
+La Bude
+
+Châtel-Saint-Denis
+
+54
+
+Maudens
+
+Châtel-Saint-Denis
+
+55
+
+Montmoirin
+
+Châtel-Saint-Denis
+
+56
+
+Les Crêts
+
+Châtel-Saint-Denis
+
+66
+
+Grandes-Ciernes
+
+Châtel-Saint-Denis
+
+71
+
+Les Lances
+
+Châtel-Saint-Denis
+
+72
+
+Les Planches
+
+Châtel-Saint-Denis
+
+73
+
+Le Chaussy
+
+Châtel-Saint-Denis
+
+47
+
+Sur Râpa
+
+Semsales
+
+14
 
 721.0.11
 
