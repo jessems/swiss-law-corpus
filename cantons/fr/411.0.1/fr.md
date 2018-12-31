@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "411.0.1"
 title: "Gesetz über die obligatorische Schule"
 lang: "fr"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/25487/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/25490/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5635"
 format: "pdf"
 ---
 
 411.0.1
 Loi sur la scolarité obligatoire (loi scolaire, LS)
-du 09.09.2014 (version entrée en vigueur le 01.07.2018)
+du 09.09.2014 (version entrée en vigueur le 01.01.2019)
 
 Le Grand Conseil du canton de Fribourg
 Vu l'Accord intercantonal du 14 juin 2007 sur l'harmonisation de la scolarité
@@ -1395,35 +1395,56 @@ de logopédie, psychologie et psychomotricité (art. 65) et des frais scolaires
 prévus aux articles 67 et 72 sont effectives dès le 1 er janvier suivant l'entrée
 en vigueur de la présente loi. Le droit antérieur reste applicable jusqu'à cette
 date.
+Art. 104a Subvention forfaitaire
+1
+Afin de soutenir les communes qui ont assumé, sans participation financière
+des parents, les fournitures et activités scolaires durant les années scolaires
+2018/19 et 2019/20, l'Etat contribue à leurs frais par le versement d'une subvention forfaitaire par élève et par année scolaire.
+2
+Le montant de la subvention est décidé par le Conseil d'Etat, sur la base des
+montants supportés par les communes. La Direction alloue la subvention en
+fonction des effectifs arrêtés au 15 mai pour chaque cercle scolaire.
+3
+Les articles 22 al. 2, 57 al. 2 let. d, 66 al. 2 et 71 al. 2 entrent en vigueur le
+1er janvier 2020 en vue de l'année scolaire 2020/21. 3)
 Art. 105 Abrogations
 1
 Sont abrogés:
 a) la loi du 23 mai 1985 sur l'école enfantine, l'école primaire et l'école du
 cycle d'orientation (RSF 411.0.1), à l'exception des articles 6 al. 2, 88
-al. 1 let. c et 97 (transports scolaires) 3);
+al. 1 let. c et 97 (transports scolaires) 4);
 b) la loi du 12 septembre 2007 relative à la prise en charge de certains
 frais scolaires spéciaux (RSF 411.0.4);
 c) le décret du 13 décembre 2005 relatif au fonctionnement et au financement des classes relais et des mesures internes aux établissements scolaires (RSF 411.0.5).
 Art. 106 Entrée en vigueur et referendum
 1
-Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi. 4)
+Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi. 5)
 2
 La présente loi est soumise au referendum législatif. Elle est également soumise au referendum financier facultatif.
-
-ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
-Annexe 1:
-
 3)
+
 4)
+5)
 
-Dispositions de la loi scolaire de 1985 relatives aux transports
-scolaires (art. 105 let. a)
-
+Le présent alinéa fait référence à la teneur des articles 22 al. 2, 57 al. 2 let. d, 66 al. 2 et 71 al.
+2 selon la modification du 27.03.2019.
 Voir Annexe 1.
 Date d'entrée en vigueur: 1er août 2015, à l'exception de l'art. 18 al. 1 qui entre en vigueur le
 1er août 2016 (ACE 13.01.2015).
 
 29
+
+411.0.1
+
+Scolarité obligatoire - L
+
+ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
+Annexe 1:
+
+Dispositions de la loi scolaire de 1985 relatives aux transports
+scolaires (art. 105 let. a)
+
+30
 
 411.0.1
 
@@ -1439,6 +1460,7 @@ Elément touché
 17.11.2017
 17.11.2017
 17.11.2017
+27.03.2019
 
 Acte
 Art. 18
@@ -1446,6 +1468,7 @@ Art. 12
 Art. 23 al. 2
 Art. 57 al. 2bis
 Art. 63 al. 2
+Art. 104a
 
 Type de
 modification
@@ -1455,6 +1478,7 @@ modifié
 modifié
 introduit
 modifié
+introduit
 
 Entrée en
 vigueur
@@ -1464,6 +1488,7 @@ vigueur
 01.07.2018
 01.07.2018
 01.07.2018
+01.01.2019
 
 Source (ROF depuis 2002)
 
@@ -1475,6 +1500,7 @@ vigueur
 01.07.2018
 01.07.2018
 01.07.2018
+01.01.2019
 
 Source (ROF depuis 2002)
 
@@ -1484,6 +1510,7 @@ Source (ROF depuis 2002)
 2017_102
 2017_102
 2017_102
+2019_020
 
 Tableau des modifications – Par article
 Elément touché
@@ -1493,6 +1520,7 @@ Art. 18
 Art. 23 al. 2
 Art. 57 al. 2bis
 Art. 63 al. 2
+Art. 104a
 
 Type de
 modification
@@ -1502,6 +1530,7 @@ modifié
 modifié
 introduit
 modifié
+introduit
 
 Adoption
 09.09.2014
@@ -1510,8 +1539,9 @@ Adoption
 17.11.2017
 17.11.2017
 17.11.2017
+27.03.2019
 
-30
+31
 
 2014_068
 2014_068a
@@ -1519,6 +1549,7 @@ Adoption
 2017_102
 2017_102
 2017_102
+2019_020
 
 411.0.1
 
