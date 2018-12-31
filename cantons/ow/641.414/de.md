@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.414"
 title: "Ausführungsbestimmungen über die Quellensteuern von natürlichen und juristischen Personen"
 lang: "de"
-version: "2014-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/641.414/versions/792/show_as_json"
+version: "2019-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/641.414/versions/1367/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12617"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Quellensteuern von natürlichen und juristischen Personen
 
-vom 16.01.1995 (Stand 01.01.2014)
+vom 16.01.1995 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -115,6 +115,8 @@ beschliesst:
 
 <sup>3</sup> Sofern bei den Quellensteuern für natürliche und juristische Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz eine Verfügung fehlt, läuft die Abrechnungsperiode bis zum Ende jenes Monats, in dem die Quellensteuer fällig wird.
 
+<sup>4</sup> Übermittelt der Schuldner oder die Schuldnerin der steuerbaren Leistung die Abrechnung elektronisch, so können diese Meldungen mittels monatlicher Abrechnung vorgenommen werden. \*
+
 ###### Art. 18 \* Abrechnungsfrist
 
 <sup>1</sup> Die Abrechnungen über die abgezogenen Steuern und die Bezugsprovisionen sind durch den Schuldner oder die Schuldnerin der steuerbaren Leistung innert 30 Tagen nach Ablauf der Abrechnungsperiode der kantonalen Steuerverwaltung einzureichen. \*
@@ -131,7 +133,7 @@ beschliesst:
 
 ###### Art. 21 Bezugsprovision
 
-<sup>1</sup> Verletzen der Schuldner oder die Schuldnerin der steuerbaren Leistung Verfahrenspflichten, so kann die kantonale Steuerverwaltung die Bezugsprovision von zwei Prozent herabsetzen. \*
+<sup>1</sup> Verletzen der Schuldner oder die Schuldnerin der steuerbaren Leistung Verfahrenspflichten, so kann die kantonale Steuerverwaltung die Bezugsprovision von einem Prozent herabsetzen. \*
 
 <sup>2</sup> Muss mangels rechtzeitiger Einreichung einer Abrechnung durch die kantonale Steuerverwaltung eine Schätzung vorgenommen werden, so entfällt die Bezugsprovision.
 
@@ -161,7 +163,8 @@ geändert durch:
 
 - Nachtrag vom 20. März 2001, in Kraft rückwirkend seit 1. Januar 2001 (OGS 2001, 30),
 - die Ausführungsbestimmungen über das Entlastungsprogramm (GAP) für den Staatshaushalt vom 11. Januar 2005, in Kraft seit 1. März 2005 (OGS 2005, 7),
-- Nachtrag vom 15. Oktober 2013, in Kraft seit 1.Januar 2014 (OGS 2013, 44)
+- Nachtrag vom 15. Oktober 2013, in Kraft seit 1.Januar 2014 (OGS 2013, 44),
+- Nachtrag vom 30. April 2019, in Kraft rückwirkend seit 1. Januar 2019 (OGs 2019, 23)
 
 OGS 1995, 60
 
@@ -188,6 +191,8 @@ OGS 1995, 60
 | 15.10.2013 | 01.01.2014 | Art. 8 Abs. 1 | geändert | OGS 2013, 44 |
 | 15.10.2013 | 01.01.2014 | Art. 18 Abs. 1 | geändert | OGS 2013, 44 |
 | 15.10.2013 | 01.01.2014 | Art. 19 Abs. 1 | geändert | OGS 2013, 44 |
+| 30.04.2019 | 01.01.2019 | Art. 17 Abs. 4 | eingefügt | OGS 2019, 23 |
+| 30.04.2019 | 01.01.2019 | Art. 21 Abs. 1 | geändert | OGS 2019, 23 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -207,11 +212,13 @@ OGS 1995, 60
 | Art. 5 Abs. 1 | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 44 |
 | Art. 8 Abs. 1 | 20.03.2001 | 01.01.2001 | geändert | OGS 2001, 30 |
 | Art. 8 Abs. 1 | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 44 |
+| Art. 17 Abs. 4 | 30.04.2019 | 01.01.2019 | eingefügt | OGS 2019, 23 |
 | Art. 18 | 20.03.2001 | 01.01.2001 | totalrevidiert | OGS 2001, 30 |
 | Art. 18 Abs. 1 | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 44 |
 | Art. 19 | 20.03.2001 | 01.01.2001 | totalrevidiert | OGS 2001, 30 |
 | Art. 19 Abs. 1 | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 44 |
 | Art. 21 Abs. 1 | 11.01.2005 | 01.03.2005 | geändert | OGS 2005, 7 |
+| Art. 21 Abs. 1 | 30.04.2019 | 01.01.2019 | geändert | OGS 2019, 23 |
 
 [^1]: GDB 641.41
 [^2]: GDB 641.4
