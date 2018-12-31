@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "740.2"
 title: "Gesetz über die Planung, den Bau und die Finanzierung des Projekts Hochwassersicherheit Sarneraatal"
 lang: "de"
-version: "2014-09-28"
-source: "https://gdb.ow.ch/api/de/texts_of_law/740.2/versions/890/show_as_json"
+version: "2019-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/740.2/versions/1340/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13649"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Planung, den Bau und die Finanzierung des Projekts Hochwassersicherheit Sarneraatal
 
-vom 16.04.2014 (Stand 28.09.2014)
+vom 16.04.2014 (Stand 01.01.2019)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -94,7 +94,7 @@ beschliesst:
 
 ###### Art. 8 Finanzierung
 
-<sup>1</sup> Für die Finanzierung wird ab 1. Januar 2015 bis und mit dem Jahr, in welchem die Kosten, einschliesslich Finanzierungskosten, getilgt sind, eine zweckgebundene Staatssteuer von 0,1 Einheiten zusätzlich zum Steuerfuss gemäss Art. 2 Abs. 3 des Steuergesetzes vom 30. Oktober 1994[^5] (StG) bzw. von zusätzlichen 0,1 Prozent der Gewinnsteuer gemäss Art. 87, 91 und 92 StG erhoben. Der Ertrag dieser Steuer und deren Verwendung sind in der Staatsrechnung gesondert auszuweisen.
+<sup>1</sup> Für die Finanzierung wird ab 1. Januar 2015 bis und mit dem Jahr, in welchem die Kosten für das Projekt Hochwassersicherheit Sarneraatal und für das Gesamtprojekt Sarneraa Alpnach, einschliesslich Finanzierungskosten, getilgt sind, eine zweckgebundene Staatssteuer von 0,1 Einheiten zusätzlich zum Steuerfuss gemäss Art. 2 Abs. 3 des Steuergesetzes vom 30. Oktober 1994[^5] (StG) bzw. von zusätzlichen 0,1 Prozent der Gewinnsteuer gemäss Art. 87, 91 und 92 StG erhoben. Der Ertrag dieser Steuer und deren Verwendung sind in der Staatsrechnung gesondert auszuweisen. \*
 
 <sup>2</sup> Der Finanzierung unterliegen alle mit dem Projekt zusammenhängenden Ausgaben gemäss Art. 5 Abs. 1 dieses Gesetzes.
 
@@ -118,6 +118,10 @@ Das Gesetz wurde an der Volksabstimmung vom 28. September 2014 angenommen und tr
 
 Aufgehobener Erlass: Gesetz über die Regelung der Abflussverhältnisse des Sarnersees zur Hochwassersicherheit des Sarneraatals vom 31. Mai 2007 (OGS 2007, 28)
 
+Geändert durch:
+
+- Nachtrag vom 17. Dezember 2018 (OGS 2018, 49), Botschaft und Vorlage des Regierungsrats vom 13. November 2018, Kantonsratssitzungen vom 5. und 17. Dezember 2018 (22.18.11), in Kraft seit 1. Januar 2019 (OGS 2019, 7)
+
 OGS 2014, 38
 
 # Änderungstabelle - Nach Beschluss
@@ -125,12 +129,14 @@ OGS 2014, 38
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 16.04.2014 | 28.09.2014 | Erlass | Erstfassung | OGS 2014, 38 |
+| 17.12.2018 | 01.01.2019 | Art. 8 Abs. 1 | geändert | OGS 2018, 49 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.04.2014 | 28.09.2014 | Erstfassung | OGS 2014, 38 |
+| Art. 8 Abs. 1 | 17.12.2018 | 01.01.2019 | geändert | OGS 2018, 49 |
 
 [^1]: GDB 101.0
 [^2]: GDB 610.1
