@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "621.1"
 title: "Verordnung über die Steuerung von Finanzen und Leistungen"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/111158/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/202038/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20693"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur le pilotage des finances et des prestations (OFP)
-du 03.12.2003 (état au 01.01.2018)
+du 03.12.2003 (état au 01.01.2019)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 77 de la loi du 26 mars 2002 sur le pilotage des finances et des
@@ -122,7 +122,7 @@ l'inscription au bilan d'immeubles destinés à la vente comme immobilisations c
 [IPSAS 12],
 l’inscription au bilan du Fonds de loterie, du Fonds du sport et du Fonds
 d’encouragement des activités culturelles en tant que capitaux de tiers et
-leur gestion séparée conformément à l‘article 126, alinéa 1 de la loi fédérale du 29 septembre 2017 sur les jeux d‘argent (LJAr) 1). L’affectation des
+leur gestion séparée conformément à l‘article 126, alinéa 1 de la loi fédérale du 29 septembre 2017 sur les jeux d‘argent (LJAr)1). L’affectation des
 fonds n’est pas comptabilisée sur les postes du compte de résultats des
 comptes annuels [IPSAS 1, MCH2 n° 08].
 
@@ -616,7 +616,7 @@ Immobilisations du patrimoine financier
 1
 Les immobilisations du patrimoine financier regroupent en particulier les valeurs à revenu fixe, les prêts, les participations, les biens-fonds et le matériel
 que le canton a acquis pour faire fructifier ses capitaux ou pour constituer des
-réserves et qui peuvent être aliénés sans nuire à l'exécution des tâches pu bliques.
+réserves et qui peuvent être aliénés sans nuire à l'exécution des tâches publiques.
 Art. 35
 Régularisations *
 1
@@ -867,9 +867,20 @@ l’évaluation des actifs.
 Art. 59
 Seuil d’inventaire
 1
-Les immobilisations financières et les subventions d'investissement sont toujours inventoriées, les immobilisations corporelles le sont à partir d'une valeur
-d'acquisition de 5000 francs et les immobilisations incorporelles à partir d'une
-valeur d'acquisition de 100'000 francs. *
+Le patrimoine financier, les immobilisations financières, les parcelles de terrain et les subventions d'investissement sont toujours inventoriés. *
+2
+
+Les patrimoines suivants doivent être portés au bilan à partir des valeurs d'acquisition suivantes: *
+a
+b
+c
+
+patrimoine des immobilisations corporelles meubles: à partir de
+5000 francs;
+patrimoine des immobilisations corporelles immeubles: à partir
+de 100'000 francs;
+patrimoine des immobilisations incorporelles: à partir de 100'000 francs.
+
 Art. 60
 Stocks
 1
@@ -900,6 +911,10 @@ Art. 64
 Les Directions et la Chancellerie d’Etat sont responsables de la protection du
 patrimoine.
 
+621.1
+
+18
+
 1.3 Comptabilité analytique d’exploitation
 1.3.1 Généralités
 Art. 65
@@ -908,18 +923,13 @@ Définition
 La comptabilité analytique d’exploitation comprend:
 a
 b
-
-le compte de résultats,
-le bilan d’exploitation,
-
-621.1
 c
 d
 e
 f
 
-18
-
+le compte de résultats,
+le bilan d’exploitation,
 le calcul des coûts et des rentrées financières,
 le calcul des marges contributives,
 le calcul des coûts unitaires,
@@ -958,6 +968,11 @@ Rentrées financières
 1
 Les rentrées financières correspondent à la valeur objective de toutes les
 prestations fournies et facturées dans le cadre de l’activité d’exploitation.
+
+19
+
+621.1
+
 Art. 70
 Classification
 1
@@ -967,10 +982,6 @@ Art. 71
 Solde
 1
 Le solde du compte de résultats modifie la fortune nette ou le découvert du bilan d’exploitation.
-
-19
-
-621.1
 
 1.3.3 Bilan d'exploitation
 Art. 72
@@ -1017,6 +1028,11 @@ Débiteurs
 1
 Les pertes probables sur débiteurs donnent lieu à une réévaluation forfaitaire
 (ducroire) dont le taux est défini par l’Administration des finances.
+
+621.1
+
+20
+
 Art. 76
 Titres et participations
 1
@@ -1026,16 +1042,7 @@ Art. 77
 Expropriations matérielles
 1
 Les expropriations matérielles sont évaluées au maximum à la valeur d’acquisition ou de fabrication.
-
-621.1
-
-20
-
-Art. 78 *
-
-…
-
-Art. 79 *
+Art. 78–79 *
 
 …
 
@@ -1075,24 +1082,27 @@ a
 b
 c
 d
-e
-f
-g
-h
 
 les postes d’actifs et de passifs non nécessaires à l’exploitation,
 les différences provenant des provisions,
 les différences issues des prestations propres inscrites à l’actif,
 les différences d’évaluation entre comptabilité financière et comptabilité
 analytique d’exploitation,
+
+21
+
+621.1
+
+e
+
 les différences d’amortissement entre comptabilité financière et comptabilité analytique d’exploitation,
 les différences d’amortissement des financements spéciaux,
 les postes d’actifs et de passifs des comptes spéciaux sans la comptabilité analytique d’exploitation,
 les éventuelles différences provenant des comptes spéciaux.
 
-21
-
-621.1
+f
+g
+h
 
 1.3.6 Calcul des coûts et des rentrées financières
 Art. 81
@@ -1122,16 +1132,16 @@ Coûts et rentrées financières primaires
 Les coûts et les rentrées financières primaires sont les coûts et les rentrées financières générés par les flux de valeurs de biens et de services extérieurs au
 champ d’application de la LFP. Ils sont alloués à des centres de coûts ou à des
 unités d’imputation.
-2
-
-Ils sont repris du compte de résultats dans le calcul des charges par nature,
-où la nature comptable correspond au compte. Ils font si nécessaire l’objet
-d’une différence d’incorporation matérielle selon les instructions de l’Administration des finances. *
 
 621.1
 
 22
 
+2
+
+Ils sont repris du compte de résultats dans le calcul des charges par nature,
+où la nature comptable correspond au compte. Ils font si nécessaire l’objet
+d’une différence d’incorporation matérielle selon les instructions de l’Administration des finances. *
 Art. 85
 Coûts et rentrées financières secondaires
 1
@@ -1171,15 +1181,15 @@ commence qu’au début de leur utilisation.
 En principe, aucun amortissement ne doit excéder la valeur d’acquisition. Exceptionnellement, l’Administration des finances peut accorder l’autorisation de
 réévaluer l’immobilisation à sa valeur actuelle et de réaliser l’amortissement sur
 la durée d’utilisation prolongée.
-5
-
-Les bénéfices de réévaluation doivent figurer en tant que rentrées financières
-dans le solde I (budget global) de la structure du calcul des marges contributives. *
 
 23
 
 621.1
 
+5
+
+Les bénéfices de réévaluation doivent figurer en tant que rentrées financières
+dans le solde I (budget global) de la structure du calcul des marges contributives. *
 Art. 88
 
 Amortissements non planifiés dans la comptabilité analytique
@@ -1255,7 +1265,7 @@ Art. 97
 Répartitions
 1
 Si la facturation intra-unité n’est pas possible, les coûts des centres de coûts
-sont attribués aux centres de coûts et aux unités d’imputation qui les ont géné rés par le biais de répartitions au sein d’une unité comptable.
+sont attribués aux centres de coûts et aux unités d’imputation qui les ont générés par le biais de répartitions au sein d’une unité comptable.
 2
 
 Les coûts sont ventilés à l’aide d’une clé de répartition sur les centres de
@@ -1374,7 +1384,7 @@ Art. 106
 Subventions cantonales
 1
 Les subventions cantonales au sens de l’article 3 de la loi du 16 septembre
-1992 sur les subventions cantonales (LCSu) 2) et leur remboursement éventuel
+1992 sur les subventions cantonales (LCSu)2) et leur remboursement éventuel
 doivent être présentés dans le solde II de la structure du calcul des marges
 contributives. *
 2
@@ -1413,9 +1423,13 @@ des valeurs statistiques pour les indications complémentaires des comptes annue
 Art. 108
 Activation
 1
-Les immobilisations corporelles et incorporelles sont en principe activées à
-partir de 5000 francs dans la comptabilité financière et dans la comptabilité
-analytique d’exploitation, tandis que les immobilisations financières sont systématiquement enregistrées et activées.
+Les immobilisations corporelles et incorporelles sont en principe activées
+dans la comptabilité financière et dans la comptabilité analytique d’exploitation
+à partir de 5000 francs pour les biens meubles et à partir de 100'000 francs
+pour les immeubles et les immobilisations incorporelles. *
+2
+
+Les parcelles de terrain, le patrimoine financier et les immobilisations financières sont systématiquement enregistrés et activés. *
 Art. 109
 Classification
 1
@@ -1441,16 +1455,16 @@ g
 immobilisations incorporelles.
 2
 …*
-3
-
-La classe d’immobilisations constitue le plus bas niveau de classification.
-Chaque classe d’immobilisations est affectée à un compte de bilan de la catégorie d'immobilisations correspondante conformément à l’article 18 (annexe
-1). *
 
 621.1
 
 28
 
+3
+
+La classe d’immobilisations constitue le plus bas niveau de classification.
+Chaque classe d’immobilisations est affectée à un compte de bilan de la catégorie d'immobilisations correspondante conformément à l’article 18 (annexe
+1). *
 Art. 110
 Affectation des immobilisations
 1
@@ -1490,25 +1504,24 @@ Retard
 1
 Des émoluments allant de 20 à 100 francs sont perçus pour chaque rappel
 suivant le premier rappel. *
-2
 
-Le taux de l'intérêt moratoire correspond au taux en vigueur conformément à
-l’ordonnance du 18 octobre 2000 sur la perception des redevances et autres
-créances transmises à l'encaissement, sur les facilités de paiement, sur la remise, sur les éliminations de créances irrécouvrables ainsi que sur les intérêts
-que portent les créances à recouvrer (ordonnance sur la perception, OPER) 2). *
 1)
-2)
 
 RSB 620.0
-RSB 661.733
 
 29
 
 621.1
 
+2
+
+Le taux de l'intérêt moratoire correspond au taux en vigueur conformément à
+l’ordonnance du 18 octobre 2000 sur la perception des redevances et autres
+créances transmises à l'encaissement, sur les facilités de paiement, sur la remise, sur les éliminations de créances irrécouvrables ainsi que sur les intérêts
+que portent les créances à recouvrer (ordonnance sur la perception, OPER) 1). *
 3
 
-L’article 74 LFP3) s’applique aux émoluments. Les dispositions complémentaires de la législation spéciale sont réservées.
+L’article 74 LFP2) s’applique aux émoluments. Les dispositions complémentaires de la législation spéciale sont réservées.
 Art. 115
 Instructions
 1
@@ -1541,6 +1554,17 @@ Cartes de crédit ou de débit
 1
 L'Administration des finances autorise une unité comptable à accepter les
 paiements par carte de crédit ou de débit, à la demande de celle-ci et avec l'accord de la Direction compétente, de la Chancellerie d'Etat, des autorités judiciaires ou du Ministère public. *
+
+1)
+2)
+
+RSB 661.733
+RSB 620.0
+
+621.1
+
+30
+
 2
 
 Les coûts afférents à l’organisme qui gère les cartes de crédit ou de débit
@@ -1549,15 +1573,6 @@ sont supportés par l’unité comptable.
 
 Seule l’Administration des finances est compétente pour conclure des
 contrats avec des organismes gérant les cartes de crédit ou de débit.
-
-3)
-
-RSB 620.0
-
-621.1
-
-30
-
 Art. 120
 Avoir sur le compte postal ou bancaire
 1
@@ -1596,15 +1611,15 @@ L'Administration des finances est chargée de la gestion des titres, à l'except
 Les unités comptables compétentes sont tenues de conserver, d'inventorier et
 de gérer convenablement les titres et objets de valeur qu'elles administrent à
 titre fiduciaire.
-Art. 125
-Trésorerie
-1
-L’Administration des finances veille à ce que la capacité de paiement du canton soit constante.
 
 31
 
 621.1
 
+Art. 125
+Trésorerie
+1
+L’Administration des finances veille à ce que la capacité de paiement du canton soit constante.
 Art. 126
 Instructions
 1
@@ -1643,24 +1658,24 @@ comptable concernée.
 
 a
 b
-c
-d
 
 La demande au Conseil-exécutif comprend
 un exposé exhaustif des raisons matérielles motivant la tenue d’un
 compte spécial,
 le concept spécialisé et le concept du système nécessaires pour le
 compte spécial,
-un programme d’exécution permettant une mise en place impeccable,
-la présentation des coûts supplémentaires liés à la mise en place et à
-l’exploitation du compte spécial,
 
 621.1
 
 32
 
-e
+c
+d
 
+un programme d’exécution permettant une mise en place impeccable,
+la présentation des coûts supplémentaires liés à la mise en place et à
+l’exploitation du compte spécial,
+e
 une prise de position du Contrôle des finances et de la Direction des finances,
 f * un projet d’ordonnance conformément à l’article 36, alinéa 2 LFP.
 3
@@ -1709,6 +1724,11 @@ Art. 131
 Sous-produit
 1
 Les unités comptables peuvent subdiviser les produits en sous-produits.
+
+33
+
+621.1
+
 2
 
 Les sous-produits comprennent uniquement les éléments obligatoires suivants:
@@ -1717,10 +1737,6 @@ b
 
 nom,
 coûts, rentrées financières et solde.
-
-33
-
-621.1
 
 Art. 132
 Prestations transversales
@@ -1767,27 +1783,25 @@ Contrats de prestations
 1
 Les contrats de prestations au sens de l’article 22 LOCA 1) décrivent les prestations qu’un office ou une unité comptable doit fournir sur mandat de la Direction ou de la Chancellerie d’Etat durant une période déterminée, les moyens
 disponibles à cet effet et les consignes à respecter.
-2
-
-a
-b
-c
-
 1)
-
-Ils comprennent notamment les éléments suivants:
-les parties au contrat et l’objet de celui-ci,
-la durée de validité,
-les tâches incombant à l’office ou à l’unité comptable,
 
 RSB 152.01
 
 621.1
+2
 
 34
 
+Ils comprennent notamment les éléments suivants:
+
+a
+b
+c
 d
 
+les parties au contrat et l’objet de celui-ci,
+la durée de validité,
+les tâches incombant à l’office ou à l’unité comptable,
 les objectifs supérieurs et les priorités stratégiques pour la période du
 contrat,
 e
@@ -1823,6 +1837,15 @@ Les Directions et la Chancellerie d’Etat vérifient pour tout engagement ou d�
 
 Les dépenses importantes et les dépenses nouvelles périodiques requièrent
 dans tous les cas une base légale dans une loi.
+
+1)
+
+RSB 620.0
+
+35
+
+621.1
+
 Art. 138
 Accord de la Direction des finances
 1
@@ -1835,14 +1858,6 @@ c* …
 2
 Si les Directions concernées ou la Chancellerie d'Etat ne parviennent pas à
 s'entendre avec la Direction des finances, le Conseil-exécutif tranche.
-1)
-
-RSB 620.0
-
-35
-
-621.1
-
 3
 
 Lors de la préparation de textes législatifs et d'affaires de crédit ayant des
@@ -1888,20 +1903,16 @@ une présentation aussi exhaustive que possible des éventuels coûts induits au
 Elle doit en outre indiquer si la dépense et ses éventuels coûts induits sont
 couverts par un crédit budgétaire, un crédit supplémentaire ou un report de
 crédit, et s’ils sont inscrits dans le plan financier.
-3
-
-Le rapport relatif à une autorisation de dépenses du Grand Conseil obéit aux
-consignes prescrites à l'article 68 du règlement du 4 juin 2013 sur le Grand
-Conseil (RGC)1). *
-
-1)
-
-RSB 151.211
 
 621.1
 
 36
 
+3
+
+Le rapport relatif à une autorisation de dépenses du Grand Conseil obéit aux
+consignes prescrites à l'article 68 du règlement du 4 juin 2013 sur le Grand
+Conseil (RGC)1). *
 Art. 140
 Exceptions
 1
@@ -1921,7 +1932,7 @@ f
 factures d’eau et d’électricité,
 g
 paiements résultant de jugements d’autorités judiciaires indépendantes de
-l’administration au sens de l’article 97 ConstC1),
+l’administration au sens de l’article 97 ConstC2),
 h
 remboursements de capitaux et paiement d’intérêts,
 i * imputations internes et facturation de prestations au sens de l’article 20.
@@ -1944,25 +1955,26 @@ Principe du montant net
 La compétence en matière d’autorisation de dépenses est déterminée d’après
 les montants nets lorsque des contributions de tiers sont promises de manière
 contraignante et qu’elles sont économiquement assurées.
-2
-
-Sont réputées promises de manière contraignante les contributions qui
-peuvent être déterminées de manière suffisante et définitive également en ce
-qui concerne leur montant, sur la base notamment
-a
 
 1)
+2)
 
-de dispositions du droit fédéral, cantonal ou communal,
-
+RSB 151.211
 RSB 101.1
 
 37
 
 621.1
 
+2
+
+Sont réputées promises de manière contraignante les contributions qui
+peuvent être déterminées de manière suffisante et définitive également en ce
+qui concerne leur montant, sur la base notamment
+a
 b
 
+de dispositions du droit fédéral, cantonal ou communal,
 de décisions ou d’autres promesses écrites de la Confédération, de cantons ou de communes,
 c
 de contrats.
@@ -2010,9 +2022,15 @@ Les charges directes d’étude des projets de construction et des autres projet
 comprennent en particulier les dépenses engagées pour
 a
 b
+1)
 
 élaborer le projet,
 établir le devis.
+RSB 620.0
+
+621.1
+
+38
 
 Art. 145
 Coûts induits
@@ -2020,14 +2038,6 @@ Coûts induits
 Les coûts induits sont les frais supplémentaires qui seront occasionnés à
 l’avenir par la réalisation d’un projet, en particulier les nouveaux frais ou les
 frais plus élevés de personnel, d'entretien ou de fonctionnement.
-1)
-
-RSB 620.0
-
-621.1
-
-38
-
 2
 
 Pour les projets de rénovation ou d'agrandissement, les coûts induits sont les
@@ -2071,11 +2081,6 @@ Crédit d’objet
 1
 L’approbation d’un crédit d’objet autorise à la fois le projet concerné et le crédit correspondant pour engager des dépenses jusqu’à concurrence du montant
 demandé.
-Art. 149
-Crédit-cadre
-1
-Le crédit-cadre est libéré avec les arrêtés d’exécution.
-
 1)
 
 RSB 620.0
@@ -2084,6 +2089,10 @@ RSB 620.0
 
 621.1
 
+Art. 149
+Crédit-cadre
+1
+Le crédit-cadre est libéré avec les arrêtés d’exécution.
 2
 
 La libération incombe au service mentionné dans le crédit-cadre correspondant (art. 53, al. 2, lit. a LFP1)).
@@ -2124,29 +2133,29 @@ b
 c
 d
 
+1)
+2)
+
 dépense nouvelle unique inférieure ou égale à 500'000 francs,
 dépense nouvelle périodique inférieure ou égale à 100'000 francs,
 dépense liée unique inférieure ou égale à 1 million de francs,
 dépense liée périodique inférieure ou égale à 200'000 francs.
-2
-La Direction de la magistrature, les autorités judiciaires et le Ministère public
-autorisent les dépenses selon l'article 18 de la loi du 11 juin 2009 sur l'organisation des autorités judiciaires et du Ministère public (LOJM) 3). *
-1)
-2)
-3)
 
 RSB 620.0
 RSB 620.0
-RSB 161.1
 
 621.1
 
 40
 
+2
+
+La Direction de la magistrature, les autorités judiciaires et le Ministère public
+autorisent les dépenses selon l'article 18 de la loi du 11 juin 2009 sur l'organisation des autorités judiciaires et du Ministère public (LOJM) 1). *
 3
 
 Le Contrôle des finances autorise les dépenses selon l'article 8, alinéa 2 de la
-loi du 1er décembre 1999 sur le Contrôle des finances (LCCF) 1). *
+loi du 1er décembre 1999 sur le Contrôle des finances (LCCF)2). *
 4
 
 L'annexe 3 fournit une vue d'ensemble des compétences en matière d'autorisation de dépenses du Grand Conseil, du Conseil-exécutif, des Directions et
@@ -2168,7 +2177,7 @@ subordonné ou les lui retirer.
 Art. 154
 Autorisations de dépenses au sens de l’article 48, alinéa 3 LFP
 1
-La Chancellerie d’Etat transmet pour information à la Commission des finances du Grand Conseil, au Contrôle des finances et à la Direction des finances les autorisations de dépenses du Conseil-exécutif concernant des dépenses liées au sens de l’article 48, alinéa 3 LFP2).
+La Chancellerie d’Etat transmet pour information à la Commission des finances du Grand Conseil, au Contrôle des finances et à la Direction des finances les autorisations de dépenses du Conseil-exécutif concernant des dépenses liées au sens de l’article 48, alinéa 3 LFP3).
 Art. 154a * Durée de validité des autorisations de dépenses
 1
 Les autorisations de dépenses concernant des dépenses périodiques sont
@@ -2178,10 +2187,11 @@ accordées pour une durée limitée.
 Pour autant que les circonstances du cas particulier n'exigent pas une durée
 plus longue, les autorisations de dépenses concernant des dépenses périodiques sont en général valables pour une durée de cinq ans, au maximum de
 dix ans.
-
 1)
 2)
+3)
 
+RSB 161.1
 RSB 622.1
 RSB 620.0
 
@@ -2495,15 +2505,7 @@ RSB 620.0
 621.1
 
 3.3 … *
-Art. 175 *
-
-…
-
-Art. 176 *
-
-…
-
-Art. 177 *
+Art. 175–177 *
 
 …
 
@@ -2550,15 +2552,16 @@ Le rapport de gestion est en règle générale soumis à l'approbation du Grand
 Conseil lors de la session de juin de l'année suivante. Il peut exceptionnellement l'être lors de la session de septembre de l'année suivante, avec l'accord
 de la Commission des finances. *
 
-621.1
-
-48
-
 3.5 Controlling du Conseil-exécutif
 Art. 182
 Principe
 1
 Le controlling du Conseil-exécutif comprend les processus cantonaux de planification et de clôture des comptes. *
+
+621.1
+
+48
+
 Art. 183
 Mesures de pilotage
 1
@@ -2571,11 +2574,7 @@ Les Directions, la Chancellerie d’Etat, les offices et les unités comptables 
 l’obligation d’harmoniser leur controlling avec celui du Conseil-exécutif.
 
 3.6 Antenne
-Art. 185 *
-
-…
-
-Art. 186 *
+Art. 185–186 *
 
 …
 
@@ -2601,6 +2600,12 @@ c
 l’administration se trouve en concurrence avec d’autres fournisseurs certifiés.
 2
 Les Directions et la Chancellerie d’Etat tiennent une liste des unités administratives et des processus certifiés.
+Art. 189
+Sondages
+1
+Les sondages auprès de la population sont réalisés seulement si l’on escompte en retirer un bénéfice quant à la qualité ou à la structure des coûts, ou
+s’il faut recueillir des informations précises sur la réalisation des effets recherchés.
+
 1)
 2)
 
@@ -2611,11 +2616,6 @@ RSB 152.01
 
 621.1
 
-Art. 189
-Sondages
-1
-Les sondages auprès de la population sont réalisés seulement si l’on escompte en retirer un bénéfice quant à la qualité ou à la structure des coûts, ou
-s’il faut recueillir des informations précises sur la réalisation des effets recherchés.
 Art. 190
 Sondages du personnel
 1
@@ -2632,13 +2632,15 @@ Anonymat des sondages
 Les sondages sont en principe réalisés de façon anonyme.
 2
 
-a
-b
-
 Des exceptions au principe de l’anonymat peuvent être autorisées
+
+a
+
 lorsqu’il existe une base légale suffisante pour permettre le traitement des
 données personnelles concernées et
 lorsqu’un sondage anonyme ne fournirait pas systématiquement les résultats souhaités.
+
+b
 
 4 Dispositions transitoires
 4.1 Suivi des bonus et malus accumulés
@@ -2656,31 +2658,33 @@ Sous réserve des utilisations expressément interdites à l’alinéa 4, un bon
 peut être utilisé aux fins suivantes:
 a
 b
+c*
+d*
 
 1)
 
 pour compléter le budget de produit,
 pour des mesures visant à renforcer l’efficience et l’efficacité de la fourniture des prestations,
+pour le développement du personnel, notamment pour la formation et le
+perfectionnement au sens de l'article 170 de l’ordonnance du 18 mai 2005
+sur le personnel,
+pour des mesures de formation ou de perfectionnement externe d’agents
+ou d’agentes publics (art. 172 OPers), dans la mesure où elles servent
+essentiellement les intérêts de l’exploitation,
+
 RSB 620.0
 
 621.1
 
 50
 
-c*
-
-pour le développement du personnel, notamment pour la formation et le
-perfectionnement au sens de l'article 170 de l’ordonnance du 18 mai 2005
-sur le personnel,
-d * pour des mesures de formation ou de perfectionnement externe d’agents
-ou d’agentes publics (art. 172 OPers), dans la mesure où elles servent
-essentiellement les intérêts de l’exploitation,
 e
-pour des mesures de nature à garantir ou à renforcer la qualité,
 f
-pour des mesures visant à accroître la satisfaction de la clientèle,
 g
-pour l’amélioration collective de la motivation au travail et de la productivi té du personnel.
+
+pour des mesures de nature à garantir ou à renforcer la qualité,
+pour des mesures visant à accroître la satisfaction de la clientèle,
+pour l’amélioration collective de la motivation au travail et de la productivité du personnel.
 4
 L’utilisation d’un bonus aux fins suivantes est interdite:
 a
@@ -2709,15 +2713,20 @@ Art. 195
 1
 Les bilans d’ouverture de la comptabilité financière et de la comptabilité analytique d’exploitation doivent être vérifiés par le Contrôle des finances et approuvés par la Direction des finances.
 
-51
-
-621.1
-
 4.3 Comptes rendus et évaluation
 Art. 196
 1
 Le rapport annuel prévu à l’article 90, alinéa 1 LFP 1) est présenté dans le rapport de gestion, au chapitre concernant les priorités des Directions et de la
 Chancellerie d’Etat.
+
+1)
+
+RSB 620.0
+
+51
+
+621.1
+
 2
 
 Il porte sur les objectifs concernant l’accent mis sur la direction stratégique,
@@ -2741,8 +2750,8 @@ Art. 197
 Modification d’actes législatifs
 1
 Les actes législatifs suivants sont modifiés: Ordonnance du 22 février 1995
-fixant les émoluments de l’administration cantonale (Ordonnance sur les émoluments, OEmo)2), Ordonnance du 18 octobre 2000 sur les frais professionnels
-(OFrP)3).
+fixant les émoluments de l’administration cantonale (Ordonnance sur les émoluments, OEmo)1), Ordonnance du 18 octobre 2000 sur les frais professionnels
+(OFrP)2).
 Art. 198
 Abrogation d’un acte législatif
 1
@@ -2750,31 +2759,28 @@ L’ordonnance du 24 août 1994 sur les finances (OF) (RSB 621.1) est abrogée.
 Art. 199
 Entrée en vigueur
 1
-La présente ordonnance entre en vigueur 4) en même temps que la loi du 26
-mars 2002 sur le pilotage des finances et des prestations 5).
+La présente ordonnance entre en vigueur3) en même temps que la loi du 26
+mars 2002 sur le pilotage des finances et des prestations4).
+
+Berne, le 3 décembre 2003
+
 1)
 2)
 3)
 4)
-5)
 
-RSB 620.0
 RSB 154.21
 RSB 661.312.56
 1.1.2005
 RSB 620.0
 
-621.1
-Berne, le 3 décembre 2003
-
-52
 Au nom du Conseil-exécutif,
 le président: Gasche
 le chancelier: Nuspliger
 
-53
-
 621.1
+
+52
 
 Tableau des modifications par date de décision
 Décision
@@ -2995,7 +3001,7 @@ modifié
 15-7
 15-7
 
-621.1
+53
 Décision
 10.12.2014
 10.12.2014
@@ -3042,7 +3048,7 @@ Décision
 11.11.2015
 11.11.2015
 
-54
+621.1
 Entrée en vigueur
 01.01.2015
 01.01.2015
@@ -3230,10 +3236,10 @@ abrogé
 15-98
 15-98
 
-55
+621.1
 Décision
 
-621.1
+54
 Elément
 
 Modification
@@ -3466,7 +3472,7 @@ titre modifié
 16-076
 16-076
 
-621.1
+55
 Décision
 09.11.2016
 09.11.2016
@@ -3513,7 +3519,7 @@ Décision
 09.11.2016
 09.11.2016
 
-56
+621.1
 Entrée en vigueur
 01.01.2017
 01.01.2017
@@ -3701,7 +3707,7 @@ titre modifié
 16-076
 16-076
 
-57
+621.1
 Décision
 09.11.2016
 09.11.2016
@@ -3748,7 +3754,7 @@ Décision
 09.11.2016
 09.11.2016
 
-621.1
+56
 Entrée en vigueur
 01.01.2017
 01.01.2017
@@ -3936,7 +3942,7 @@ modifié
 16-076
 16-076
 
-621.1
+57
 Décision
 09.11.2016
 09.11.2016
@@ -3968,8 +3974,12 @@ Décision
 21.11.2018
 21.11.2018
 21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
 
-58
+621.1
 Entrée en vigueur
 01.01.2017
 01.01.2017
@@ -4001,6 +4011,10 @@ Entrée en vigueur
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Elément
 
@@ -4038,6 +4052,10 @@ Art. 1b al. 2, g
 Art. 1b al. 2, h
 Art. 1b al. 2, i
 Art. 53 al. 3
+Art. 59 al. 1
+Art. 59 al. 2
+Art. 108 al. 1
+Art. 108 al. 2
 
 abrogé
 modifié
@@ -4069,6 +4087,10 @@ introduit
 introduit
 introduit
 modifié
+modifié
+introduit
+modifié
+introduit
 
 16-076
 16-076
@@ -4100,10 +4122,14 @@ modifié
 18-095
 18-095
 18-095
-
-59
+18-095
+18-095
+18-095
+18-095
 
 621.1
+
+58
 
 Tableau des modifications par disposition
 Elément
@@ -4325,9 +4351,9 @@ introduit
 13-16
 13-16
 
-621.1
+59
 
-60
+621.1
 
 Elément
 
@@ -4563,9 +4589,9 @@ modifié
 16-076
 16-076
 
-61
-
 621.1
+
+60
 
 Elément
 
@@ -4801,9 +4827,9 @@ abrogé
 16-076
 15-7
 
-621.1
+61
 
-62
+621.1
 
 Elément
 
@@ -4838,6 +4864,8 @@ Art. 55 al. 2
 Art. 55 al. 3
 Art. 56 al. 1
 Art. 59 al. 1
+Art. 59 al. 1
+Art. 59 al. 2
 Art. 60 al. 1
 Art. 60 al. 1
 Art. 60 al. 2
@@ -4851,8 +4879,6 @@ Art. 62
 Art. 74 al. 1, d
 Art. 78
 Art. 79
-Art. 80 al. 1
-Art. 80 al. 2
 
 11.11.2015
 09.11.2016
@@ -4883,6 +4909,8 @@ Art. 80 al. 2
 09.11.2016
 09.11.2016
 09.11.2016
+21.11.2018
+21.11.2018
 10.12.2014
 09.11.2016
 10.12.2014
@@ -4893,8 +4921,6 @@ Art. 80 al. 2
 05.06.2013
 10.12.2014
 10.12.2014
-09.11.2016
-09.11.2016
 09.11.2016
 09.11.2016
 09.11.2016
@@ -4929,6 +4955,8 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2019
+01.01.2019
 01.01.2015
 01.01.2017
 01.01.2015
@@ -4939,8 +4967,6 @@ Entrée en vigueur
 01.09.2013
 01.01.2015
 01.01.2015
-01.01.2017
-01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
@@ -4979,6 +5005,8 @@ introduit
 modifié
 modifié
 modifié
+introduit
+modifié
 modifié
 introduit
 abrogé
@@ -4986,13 +5014,11 @@ modifié
 modifié
 modifié
 modifié
+modifié
 titre modifié
 modifié
-modifié
 abrogé
 abrogé
-modifié
-modifié
 
 15-98
 16-076
@@ -5023,6 +5049,8 @@ modifié
 16-076
 16-076
 16-076
+18-095
+18-095
 15-7
 16-076
 15-7
@@ -5036,17 +5064,17 @@ modifié
 16-076
 16-076
 16-076
-16-076
-16-076
-
-63
 
 621.1
+
+62
 
 Elément
 
 Décision
 
+Art. 80 al. 1
+Art. 80 al. 2
 Art. 84 al. 2
 Art. 87 al. 5
 Art. 93 al. 2
@@ -5062,6 +5090,8 @@ Art. 106 al. 1
 Art. 106 al. 2
 Art. 107 al. 2
 Art. 107 al. 3
+Art. 108 al. 1
+Art. 108 al. 2
 Art. 109 al. 2
 Art. 109 al. 3
 Art. 110 al. 2
@@ -5087,11 +5117,9 @@ Art. 140 al. 1, i
 Art. 147 al. 1
 Art. 147 al. 3
 Art. 152 al. 2
-Art. 152 al. 2
-Art. 152 al. 3
-Art. 152 al. 4
-Art. 154a
 
+09.11.2016
+09.11.2016
 09.11.2016
 09.11.2016
 10.12.2014
@@ -5107,6 +5135,8 @@ Art. 154a
 09.11.2016
 09.11.2016
 10.12.2014
+21.11.2018
+21.11.2018
 09.11.2016
 09.11.2016
 09.11.2016
@@ -5132,12 +5162,10 @@ Art. 154a
 10.12.2014
 10.12.2014
 27.10.2010
-10.12.2014
-10.12.2014
-10.12.2014
-10.12.2014
 
 Entrée en vigueur
+01.01.2017
+01.01.2017
 01.01.2017
 01.01.2017
 01.01.2015
@@ -5153,6 +5181,8 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.01.2015
+01.01.2019
+01.01.2019
 01.01.2017
 01.01.2017
 01.01.2017
@@ -5178,10 +5208,6 @@ Entrée en vigueur
 01.01.2015
 01.01.2015
 01.01.2011
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
 
 Modification
 
@@ -5196,12 +5222,16 @@ modifié
 modifié
 modifié
 modifié
-abrogé
-modifié
-modifié
 modifié
 modifié
 abrogé
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+introduit
 abrogé
 modifié
 abrogé
@@ -5227,11 +5257,9 @@ modifié
 modifié
 introduit
 modifié
-modifié
-modifié
-modifié
-introduit
 
+16-076
+16-076
 16-076
 16-076
 15-7
@@ -5247,6 +5275,8 @@ introduit
 16-076
 16-076
 15-7
+18-095
+18-095
 16-076
 16-076
 16-076
@@ -5272,19 +5302,19 @@ introduit
 15-7
 15-7
 10-108
-15-7
-15-7
-15-7
-15-7
+
+63
 
 621.1
-
-64
 
 Elément
 
 Décision
 
+Art. 152 al. 2
+Art. 152 al. 3
+Art. 152 al. 4
+Art. 154a
 Art. 160 al. 4
 Art. 161 al. 1, f
 Art. 161 al. 1, g
@@ -5314,6 +5344,10 @@ Annexe 1
 Annexe 2
 
 10.12.2014
+10.12.2014
+10.12.2014
+10.12.2014
+10.12.2014
 11.11.2015
 11.11.2015
 10.12.2014
@@ -5342,6 +5376,10 @@ Annexe 2
 11.11.2015
 
 Entrée en vigueur
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2015
 01.01.2016
 01.01.2016
@@ -5383,6 +5421,10 @@ Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+introduit
 introduit
 modifié
 modifié
@@ -5414,6 +5456,10 @@ modifiés
 Contenu modifié
 Contenu modifié
 
+15-7
+15-7
+15-7
+15-7
 15-7
 15-98
 15-98
