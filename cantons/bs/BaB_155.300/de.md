@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 155.300"
 title: "Reglement über die Organisation der Drei E. Gesellschaften Kleinbasels"
 lang: "de"
-version: "2000-11-05"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20155.300/versions/4784/show_as_json"
+version: "2019-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20155.300/versions/4786/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32095"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Organisation der Drei E. Gesellschaften Kleinbasels
 
 (Ordnung für die Drei E. Gesellschaften)
 
-Vom 20. Februar 1990 (Stand 5. November 2000)
+Vom 20. Februar 1990 (Stand 1. Januar 2019)
 
 Der Bürgerrat der Stadt Basel,
 
@@ -36,6 +36,8 @@ erlässt folgendes Reglement über die Organisation der Drei E. Gesellschaften K
 ###### § 2 Aufnahme
 
 <sup>1</sup> In die Drei E. Gesellschaften kann jeder männliche und wohlbeleumdete Bürger der Stadt Basel aufgenommen werden, der das 18. Altersjahr zurückgelegt hat, nicht entmündigt ist und der ausserdem seit mindestens zwei Jahren Wohnsitz im Kleinbasel hat. Diese Bedingungen müssen bereits bei der Anmeldung erfüllt sein.
+
+<sup>1<sup>bis</sup></sup> Durch Beschluss der Allgemeinen Versammlung können Frauen den Männern gleichgestellt werden. In diesem Fall gelten die in dieser Ordnung umschriebenen Rechte und Pflichten auch für Frauen. \*
 
 <sup>2</sup> Mindestens zweijähriger Grundbesitz in Kleinbasel kann dem Wohnsitz daselbst gleichgesetzt werden, wenn dieser von persönlicher und wirtschaftlicher Bedeutung ist und der Grundeigentümer im Kanton Basel-Stadt wohnt.
 
@@ -271,12 +273,14 @@ KB 11.04.1990
 | 20.02.1990 | 01.07.1990 | Erlass | Erstfassung | KB 11.04.1990 |
 | 19.09.2000 | 05.11.2000 | § 23 Abs. 2 | geändert | - |
 | 19.09.2000 | 05.11.2000 | § 23 Abs. 3 | aufgehoben | - |
+| 13.11.2018 | 01.01.2019 | § 2 Abs. 1<sup>bis</sup> | eingefügt | KB 28.11.2018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.02.1990 | 01.07.1990 | Erstfassung | KB 11.04.1990 |
+| § 2 Abs. 1<sup>bis</sup> | 13.11.2018 | 01.01.2019 | eingefügt | KB 28.11.2018 |
 | § 23 Abs. 2 | 19.09.2000 | 05.11.2000 | geändert | - |
 | § 23 Abs. 3 | 19.09.2000 | 05.11.2000 | aufgehoben | - |
 
