@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/771"
 title: "Ordinanza del 28 ottobre 2015 sugli emolumenti per il traffico di animali (OEm-BDTA)"
 short: "OEm-BDTA"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/771/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-771-20180101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/771/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-771-20190101-it-pdf-a-1.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli emolumenti per il traffico di animali
 916.404.2
 
 (OEm-BDTA)
-del 28 ottobre 2015 (Stato 1° gennaio 2018)
+del 28 ottobre 2015 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 visto l’articolo 46a della legge del 21 marzo 19971 sull’organizzazione
@@ -85,7 +85,6 @@ Abrogazione e modifica di altri atti normativi
 1 L’ordinanza del 16 giugno 20065 sugli emolumenti per il traffico di animali è
 
 abrogata.
-
 2 …6
 
 Art. 8
@@ -124,36 +123,34 @@ per esemplare:
 
 1.1.1
 
-per animali della specie bovina, bufali e bisonti
-(marca auricolare doppia)
+per animali della specie bovina, bufali e bisonti (marca auricolare doppia)
 
-4.75
+3.60
 
 1.1.2
 
 per animali delle specie ovina e caprina
 
-–.57
+–.45
 
 1.1.3
 
 per animali della specie suina
 
-–.33
+–.25
 
 1.1.4
 
 per la selvaggina dell’ordine degli artiodattili tenuta in parchi
 
-–.33
+–.25
 
 1.2
 
-Sostituzione di marche auricolari per animali delle specie
-bovina, ovina e caprina, bufali e bisonti, con un termine
-di consegna di cinque giorni feriali, per esemplare
+Sostituzione di marche auricolari per animali delle specie bovina, ovina e caprina, bufali e bisonti, con un termine di consegna
+di cinque giorni feriali, per esemplare
 
-2.40
+1.80
 
 1.3
 
@@ -171,12 +168,6 @@ spese di spedizione
 
 supplemento per la spedizione entro 24 ore
 
-1.50
-secondo
-la tariffa
-postale
-7.50
-
 2
 
 Registrazione di equidi
@@ -186,43 +177,49 @@ Registrazione di equidi
 Registrazione di un equide alla notifica della nascita
 o della prima importazione
 
-38.—
+28.50
 
 2.2
 
 Registrazione a posteriori di un equide nato o importato
 per la prima volta prima del 1° gennaio 2011
 
-57.—
+43.—
 
 3
 
+1.50
+secondo
+la tariffa
+postale
+7.50
+
 Notifica di animali macellati
+Notifica della macellazione di un animale:
 
 3.1
 
 animali della specie bovina, bufali e bisonti
 
-4.75
-
 3.2
 
 animali della specie suina
 
-–.10
+–.07
 
 3.3
 
 equidi
 
-4.75
-
-Notifica della macellazione di un animale:
+3.60
 
 7
 
-Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
-(RU 2017 6153).
+3.60
+
+Nuovo testo giusta il n. I dell’O del 18 ott. 2017 (RU 2017 6153). Aggiornato dall’all.
+all’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4275) e dal n. I dell’O del
+30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4697).
 
 3
 
@@ -275,8 +272,7 @@ dell’ordinanza BDTA
 
 5.—
 
-indicazioni mancanti o lacunose della data d’entrata, di
-macellazione o del numero di animali, per cartolina di notifica
+indicazioni mancanti o lacunose della data d’entrata, di macellazione o del numero di animali, per cartolina di notifica
 
 5.—
 
@@ -287,8 +283,8 @@ Equidi:
 
 4.3.1
 
-notifica mancante secondo l’articolo 8 capoversi 2–5
-dell’ordinanza BDTA
+notifica mancante secondo l’articolo 8 capoversi 1 lettera c,
+2, 4 lettera c e 5 lettere d ed e dell’ordinanza BDTA
 
 5.—
 
@@ -332,11 +328,9 @@ Franchi
 
 6
 
-Estratti specifici o valutazioni di dati che devono essere
-allestiti dal gestore; ai servizi e alle ditte, organizzazioni
-e organi di controllo da essi coinvolti viene detratto dall’importo
-complessivo un importo di 500 franchi per estratto specifico o
-valutazione di dati
+Estratti specifici o valutazioni di dati che devono essere allestiti dal gestore; ai servizi e alle ditte, organizzazioni e organi di
+controllo da essi coinvolti viene detratto dall’importo complessivo un importo di 500 franchi per estratto specifico o valutazione
+di dati
 
 In funzione del
 dispendio
