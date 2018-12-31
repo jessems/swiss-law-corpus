@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "170.1"
 title: "Dekret zum Gesetz über die Organisation der Gerichte"
 lang: "de"
-version: "2015-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/170.1/versions/1946/show_as_json"
+version: "2019-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/170.1/versions/2893/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2992"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Dekret<br>zum Gesetz über die Organisation der Gerichte \*
 
 (Gerichtsorganisationsdekret, GOD)
 
-Vom 22.02.2001 (Stand 01.01.2015)
+Vom 22.02.2001 (Stand 01.01.2019)
 
 Der Landrat des Kantons Basel-Landschaft,
 
-gestützt auf § 4 Absatz 3, § 9 Absatz 4 und § 56 des Gerichtsorganisationsgesetzes vom 22. Februar 2001[^1],
+gestützt auf § 4 Abs. 3, § 9 Abs. 4, § 31 Abs. 5 und § 56 des Gerichtsorganisationsgesetzes vom 22. Februar 2001[^1], \*
 
 beschliesst:
 
@@ -52,13 +52,13 @@ beschliesst:
 
 <sup>1</sup> Die Abteilung Verfassungs- und Verwaltungsrecht besteht aus 1 vollamtlichen Präsidium und 6 Richterinnen und Richtern.
 
-<sup>2</sup> Die Abteilung Zivilrecht besteht aus 2 Präsidien mit einem Gesamtpensum von 130% und insgesamt 2 Richterinnen und Richtern. \*
+<sup>2</sup> Die Abteilung Zivilrecht besteht aus 2 Präsidien mit einem Gesamtpensum von 130 % und insgesamt 2 Richterinnen und Richtern. \*
 
-<sup>2<sup>bis</sup></sup> Die Abteilung Strafrecht besteht aus 2 Präsidien mit einem Gesamtpensum von 170% und insgesamt 6 Richterinnen und Richtern. \*
+<sup>2<sup>bis</sup></sup> Die Abteilung Strafrecht besteht aus 2 Präsidien mit einem Gesamtpensum von 170 % und insgesamt 6 Richterinnen und Richtern. \*
 
-<sup>3</sup> Die Abteilung Sozialversicherungsrecht besteht aus 2 Präsidien mit einem Gesamtpensum von 130% und 6 Richterinnen und Richtern. \*
+<sup>3</sup> Die Abteilung Sozialversicherungsrecht besteht aus 2 Präsidien mit einem Gesamtpensum von 130 % und 6 Richterinnen und Richtern. \*
 
-<sup>4</sup> Aus der Mitte der Abteilungspräsidien wird 1 Kantonsgerichtspräsidium mit einem zusätzlichen Pensum von 30% bestellt. \*
+<sup>4</sup> Aus der Mitte der Abteilungspräsidien wird 1 Kantonsgerichtspräsidium mit einem zusätzlichen Pensum von 30 % bestellt. \*
 
 <sup>5</sup> ... \*
 
@@ -66,9 +66,9 @@ beschliesst:
 
 ###### § 3 \* Zivilkreisgerichte
 
-<sup>1</sup> Das Zivilkreisgericht Basel-Landschaft Ost mit Sitz in Sissach verfügt über 4 Präsidien mit einem Gesamtpensum von 280%, aufgeteilt in 3 Pensen von je 80% und 1 Pensum von 40%, sowie über 8 Richterinnen und Richter.
+<sup>1</sup> Das Zivilkreisgericht Basel-Landschaft Ost mit Sitz in Sissach verfügt über 4 Präsidien mit einem Gesamtpensum von 280 %, aufgeteilt in 3 Pensen von je 80 % und 1 Pensum von 40 %, sowie über 8 Richterinnen und Richter.
 
-<sup>2</sup> Das Zivilkreisgericht Basel-Landschaft West mit Sitz in Arlesheim verfügt über 5 Präsidien mit einem Gesamtpensum von 470%, aufgeteilt in 4 Pensen von je 100% und 1 Pensum von 70%, sowie über 12 Richterinnen und Richter.
+<sup>2</sup> Das Zivilkreisgericht Basel-Landschaft West mit Sitz in Arlesheim verfügt über 5 Präsidien mit einem Gesamtpensum von 470 %, aufgeteilt in 4 Pensen von je 100 % und 1 Pensum von 70 %, sowie über 12 Richterinnen und Richter.
 
 <sup>3</sup> ... \*
 
@@ -90,15 +90,25 @@ beschliesst:
 
 ###### § 7 Steuer- und Enteignungsgericht
 
-<sup>1</sup> Die Abteilung Steuergericht des Steuer- und Enteignungsgerichts besteht aus 1 Gerichtskammer mit 1 teilamtlichen Präsidium von 50% eines Vollamtes und 8 Richterinnen und Richtern. \*
+<sup>1</sup> Die Abteilung Steuergericht des Steuer- und Enteignungsgerichts besteht aus 1 teilamtlichen Präsidium mit einem Pensum von 50 %, 4 Fachrichterinnen oder Fachrichtern sowie 4 Richterinnen oder Richtern. \*
 
-<sup>2</sup> Die Abteilung Enteignungsgericht des Steuer- und Enteignungsgerichts besteht aus 1 teilamtlichen Präsidium mit einem Pensum von 50% und 4 Richterinnen und Richtern. \*
+<sup>2</sup> Die Abteilung Enteignungsgericht des Steuer- und Enteignungsgerichts besteht aus 1 teilamtlichen Präsidium mit einem Pensum von 50 % und 2 Fachrichterinnen oder Fachrichtern sowie 2 Richterinnen oder Richtern. \*
 
 ###### § 7a \* Pensenänderung
 
-<sup>1</sup> Sind in einer Abteilung des Kantonsgerichts oder in einem andern Gericht mehrere Präsidien tätig, ohne dass das Gesamtpensum eine vollamtliche Tätigkeit aller Präsidien verlangt, so können die Präsidien ihr Pensum in gegenseitigem Einvernehmen und im Rahmen des Gesamtpensums verändern, wobei das Pensum mindestens 30% betragen muss. Eine Pensenverschiebung von mehr als 30% bedarf der Zustimmung des Landrates.
+<sup>1</sup> Sind in einer Abteilung des Kantonsgerichts oder in einem andern Gericht mehrere Präsidien tätig, ohne dass das Gesamtpensum eine vollamtliche Tätigkeit aller Präsidien verlangt, so können die Präsidien ihr Pensum in gegenseitigem Einvernehmen und im Rahmen des Gesamtpensums verändern, wobei das Pensum mindestens 30 % betragen muss. Eine Pensenverschiebung von mehr als 30 % bedarf der Zustimmung des Landrats.
 
 <sup>2</sup> Das Kantonsgericht informiert den Landrat und den Regierungsrat über die Änderung.
+
+# 2a Wahlen durch den Landrat \*
+
+###### § 7b \* Wahlen durch den Landrat
+
+<sup>1</sup> Der Landrat wählt die Mitglieder der Gerichte in die Amtspositionen nach diesem Dekret.
+
+<sup>2</sup> Er teilt den Präsidien mit der Wahl das individuelle Pensum zu.
+
+<sup>3</sup> Der Landrat ist weder bei einer Gesamterneuerungswahl für eine Amtsperiode noch bei einer Ersatzwahl während der Amtsperiode an gerichtsinterne Pensenänderungen gebunden.
 
 # 3 Schlussbestimmungen
 
@@ -108,7 +118,7 @@ beschliesst:
 
 ###### § 8a \* Übergangsregelung im Hinblick auf die Schweizerische Strafprozessordnung[^3]
 
-<sup>1</sup> Das Verfahrensgericht in Strafsachen besteht bis zu seiner Auflösung (§ 157 der Kantonsverfassung[^4]) aus 1 Gerichtskammer mit 1 teilamtlichen Präsidium mit einem Pensum von höchstens 20% eines Vollamts und 4 Richterinnen und Richtern.
+<sup>1</sup> Das Verfahrensgericht in Strafsachen besteht bis zu seiner Auflösung (§ 157 der Kantonsverfassung[^4]) aus 1 Gerichtskammer mit 1 teilamtlichen Präsidium mit einem Pensum von höchstens 20 % eines Vollamts und 4 Richterinnen und Richtern.
 
 ###### § 9 Inkrafttreten
 
@@ -118,7 +128,7 @@ GS 34.0216
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3577)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/9012)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -158,6 +168,12 @@ GS 34.0216
 | 04.09.2014 | 01.01.2015 | Anhang 1 | Inhalt geändert | GS 2014.090 |
 | 11.12.2014 | 01.01.2015 | § 2 Abs. 2 | geändert | GS 2014.116 |
 | 11.12.2014 | 01.01.2015 | Anhang 1 | Inhalt geändert | GS 2014.116 |
+| 17.05.2018 | 01.01.2019 | Ingress | geändert | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 7 Abs. 1 | geändert | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 7 Abs. 2 | geändert | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | Titel 2a | eingefügt | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 7b | eingefügt | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | Anhang 1 | Inhalt geändert | GS 2018.069 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -165,6 +181,7 @@ GS 34.0216
 |---|---|---|---|---|
 | Erlass | 22.02.2001 | 01.04.2002 | Erstfassung | GS 34.0216 |
 | Erlasstitel | 12.03.2009 | 01.01.2011 | geändert | GS 37.102 |
+| Ingress | 17.05.2018 | 01.01.2019 | geändert | GS 2018.069 |
 | § 1 Abs. 1 | 12.03.2009 | 01.01.2011 | geändert | GS 37.102 |
 | § 1 Abs. 1 | 21.06.2012 | 01.01.2013 | geändert | GS 37.1054a |
 | § 1 Abs. 3 | 23.09.2010 | 01.01.2011 | geändert | GS 37.261 |
@@ -192,14 +209,19 @@ GS 34.0216
 | § 6a | 17.10.2013 | 01.04.2014 | eingefügt | GS 38.267 |
 | § 7 Abs. 1 | 21.06.2012 | 01.01.2013 | geändert | GS 37.1054a |
 | § 7 Abs. 1 | 17.10.2013 | 01.04.2014 | geändert | GS 38.267 |
+| § 7 Abs. 1 | 17.05.2018 | 01.01.2019 | geändert | GS 2018.069 |
 | § 7 Abs. 2 | 21.06.2012 | 01.01.2013 | geändert | GS 37.1054a |
+| § 7 Abs. 2 | 17.05.2018 | 01.01.2019 | geändert | GS 2018.069 |
 | § 7a | 17.10.2013 | 01.04.2014 | eingefügt | GS 38.267 |
+| Titel 2a | 17.05.2018 | 01.01.2019 | eingefügt | GS 2018.069 |
+| § 7b | 17.05.2018 | 01.01.2019 | eingefügt | GS 2018.069 |
 | § 8a | 12.03.2009 | 01.01.2011 | eingefügt | GS 37.102 |
 | Anhang 1 | 04.09.2014 | 01.01.2015 | Inhalt geändert | GS 2014.090 |
 | Anhang 1 | 11.12.2014 | 01.01.2015 | Inhalt geändert | GS 2014.116 |
+| Anhang 1 | 17.05.2018 | 01.01.2019 | Inhalt geändert | GS 2018.069 |
 
-[^1]: GS 34.161, SGS 170
+[^1]: SGS 170
 [^2]: GS 32.820, SGS 170.5
 [^3]: SR 312.0
-[^4]: GS 29.276, SGS 100
+[^4]: SGS 100
 [^5]: Vom Regierungsrat am 26. Juni 2001 auf den 1. April 2002 in Kraft gesetzt.
