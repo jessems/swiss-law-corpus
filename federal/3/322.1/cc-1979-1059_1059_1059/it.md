@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059"
 title: "Procedura penale militare del 23 marzo 1979 (PPM)"
 short: "PPM"
 lang: "it"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059/20180301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1059_1059_1059-20180301-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1059_1059_1059-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Procedura penale militare
 322.1
 
 (PPM)
-del 23 marzo 1979 (Stato 1° marzo 2018)
+del 23 marzo 1979 (Stato 1° gennaio 2019)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 20 della Costituzione federale1;2
@@ -607,7 +607,7 @@ b.45
 sono il coniuge o il partner registrato di una parte o convivono di fatto con
 lei;
 
-bbis.46 sono parenti o affini in linea retta o in linea collaterale fino al terzo grado
+bbis.46sono parenti o affini in linea retta o in linea collaterale fino al terzo grado
 con una parte;
 41
 42
@@ -1305,8 +1305,9 @@ se possibile, un rappresentante di un organo del Comune o del Cantone.
 65
 
 RS 935.61
-Introdotto dal n. I 8 della LF del 28 set. 2012 che adegua disposizioni di diritto procedurale sul segreto professionale degli avvocati, in vigore dal 1° mag. 2013 (RU 2013 847; FF
-2011 7255).
+Introdotto dal n. I 8 della LF del 28 set. 2012 che adegua disposizioni di diritto
+procedurale sul segreto professionale degli avvocati, in vigore dal 1° mag. 2013
+(RU 2013 847; FF 2011 7255).
 Giusta il n. IV 2 della LF del 23 mar. 1979 sulla protezione della sfera segreta personale
 (RU 1979 1170; FF 1976 I 479, II 1545), gli originali art. 66–70 diventano art. 65–69.
 
@@ -2485,69 +2486,80 @@ forza. La citazione e l’ordine di accompagnamento sono retti dall’articolo 5
 
 perduto e per le spese di viaggio, secondo le norme emanate dal Consiglio federale.
 
-Sezione 11a:112 Vittima e congiunti della vittima
+Sezione 11a: Parte lesa 112
 Art. 84a113
+1 La parte lesa è la persona i cui diritti sono stati direttamente lesi dal reato.
+2 È considerata tale in ogni caso la persona legittimata a sporgere querela.
 
-Principio
+Sezione 11b: Vittima e congiunti della vittima114
+Art. 84abis 115 Definizioni
+1 La vittima è la parte che a causa del reato è stata direttamente lesa nella sua inte-
 
-1 L’aiuto alle vittime di reati, compresi quelli giudicati secondo il CPM114, è retto
-
-dalla legge federale del 23 marzo 2007115 concernente l’aiuto alle vittime di reati
-(LAV), sempreché non siano applicabili le disposizioni procedurali speciali della
-presente legge.
-2 La presente sezione si applica per analogia ai congiunti della vittima ai sensi del-
-
-l’articolo 1 capoverso 2 LAV nella misura in cui possano far valere pretese civili nei
-confronti dell’autore del reato.
+grità fisica, sessuale o psichica.
 
 112
 
-Originaria Sez. 11bis. Introdotta dal n. 2 dell’all. alla LF del 23 mar. 2007 concernente
-l’aiuto alle vittime di reati (RU 2008 1607; FF 2005 6351) ad eccezione dell’art. 84a,
-introdotto dal n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di
-reati (RU 1992 2465; FF 1990 II 709). Nuovo testo giusta il n. II 12 dell’all. 1 al Codice di
-diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010
-1881; FF 2006 989).
-113 Nuovo testo giusta il n. II 10 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle
-autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
-114 RS 321.0
-115 RS 312.5
+Originaria Sez. 11bis. Introdotto dal n. 2 dell’all. alla LF del 23 mar. 2007 concernente
+l’aiuto alle vittime di reati (RU 2008 1607; FF 2005 6351). Nuovo testo giusta il n. I della
+LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
+113 Introdotto dal n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di
+reati (RU 1992 2465; FF 1990 II 709). Nuovo testo giusta il n. I della LF del 17 giu. 2016,
+in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
+114 Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;
+FF 2015 4945 6285).
+115 Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;
+FF 2015 4945 6285).
 
 36
 
 Procedura penale militare
 
-Art. 84b
-
 322.1
 
-Informazione della vittima e comunicazione116
+2 I congiunti della vittima sono il suo coniuge, i suoi figli e genitori, nonché le altre
 
-1 Alla prima occasione, l’autorità informa la vittima in merito a:
+persone a lei unite da legami analoghi.
+Art. 84ater 116 Principi
+1 L’aiuto alle vittime di reati è retto dalla legge federale del 23 marzo 2007117 con-
+
+cernente l’aiuto alle vittime di reati (LAV), sempreché non siano applicabili le disposizioni procedurali speciali della presente legge.
+2 Se fanno valere pretese civili, i congiunti godono degli stessi diritti della vittima.
+
+Art. 84b118
+
+Informazione della vittima e annuncio dei casi
+
+1 Alla prima occasione l’autorità informa compiutamente la vittima in merito ai suoi
+
+diritti e obblighi nel procedimento penale.
+2 Nella stessa occasione essa informa inoltre la vittima in merito a:
 
 a.
 
-l’indirizzo e i compiti dei consultori;
+l’indirizzo e i compiti dei consultori per le vittime di reati;
 
 b.
 
-la possibilità di chiedere diverse prestazioni d’aiuto;
+la possibilità di chiedere diverse prestazioni dell’aiuto alle vittime;
 
 c.
 
 il termine per la presentazione di una domanda d’indennizzo e di riparazione
-del torto morale;
+morale;
 
-d.117 il diritto di cui all’articolo 92a CP di chiedere di essere informata sulle decisioni e i fatti relativi all’esecuzione di una pena o di una misura a carico del
-condannato.
-2 Se la vittima vi acconsente, l’autorità trasmette il nome e l’indirizzo della vittima a
+d.
 
-un consultorio.
-3 Se residente in Svizzera, chi è vittima di un reato all’estero può rivolgersi a una
+il diritto di cui all’articolo 92a CP119 di chiedere di essere informata sulle decisioni e sui fatti relativi all’esecuzione di una pena o di una misura a carico
+del condannato.
+
+3 L’autorità trasmette a un consultorio il nome e l’indirizzo della vittima se que-
+
+st’ultima vi acconsente.
+4 Se residente in Svizzera, chi è vittima di un reato all’estero può rivolgersi a una
 
 rappresentanza svizzera o a un ente incaricato della protezione consolare svizzera.
-Questi enti informano la vittima nel senso del capoverso 1 e, con il suo consenso, ne
-comunicano nome e indirizzo a un consultorio.
+Questi enti informano la vittima e, con il suo consenso, ne comunicano nome e
+indirizzo a un consultorio.
 Art. 84c
 
 Protezione della personalità della vittima
@@ -2561,10 +2573,25 @@ dere nota l’identità della vittima soltanto se necessario nell’interesse de
 3 Se la vittima lo domanda, le autorità le evitano di incontrare l’imputato. In tal caso,
 
 garantiscono in altro modo all’imputato il diritto di essere sentito. Un confronto può
+116
+
+Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;
+FF 2015 4945 6285).
+117 RS 312.5
+118 Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019
+(RU 2018 3911; FF 2015 4945 6285).
+119 RS 311.0
+
+37
+
+322.1
+
+Giustizia penale militare
+
 essere ordinato se il diritto dell’imputato di essere sentito non può essere garantito in
 altro modo oppure se un interesse preponderante del perseguimento penale lo esige
 imperativamente.
-Art. 84d118
+Art. 84d120
 
 Vittime di reati contro l’integrità sessuale
 
@@ -2577,21 +2604,6 @@ stesso sesso;
 b.
 
 del tribunale giudicante faccia parte almeno una persona del loro stesso sesso;
-
-116
-
-Introdotta dal n. I 4 della LF del 26 set. 2014 sul diritto d’informazione delle vittime di
-reati, in vigore dal 1° gen. 2016 (RU 2015 1623; FF 2014 833 855).
-117 Nuovo testo giusta il n. I 4 della LF del 26 set. 2014 sul diritto d’informazione delle
-vittime di reati, in vigore dal 1° gen. 2016 (RU 2015 1623; FF 2014 833 855).
-118 Nuovo testo giusta il n. II 10 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle
-autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
-
-37
-
-322.1
-
-Giustizia penale militare
 
 c.
 
@@ -2616,53 +2628,42 @@ necessario per la tutela dei suoi diritti, il presidente del tribunale le design
 3 La vittima può altresì rifiutarsi di rispondere a domande inerenti alla sua sfera
 
 intima.
-Art. 84f
-
-Diritti procedurali
-
-1 La vittima può partecipare al procedimento penale. Segnatamente può:
-
-a.
-
-far valere le sue pretese civili secondo l’articolo 84g;
-
-b.
-
-chiedere la decisione di un tribunale in caso di non luogo a procedere o di abbandono del procedimento;
-
-c.
-
-impugnare la decisione del tribunale con gli stessi rimedi giuridici riconosciuti all’imputato, sempreché abbia partecipato già prima al procedimento e
-la decisione concerna le sue pretese civili o possa influire sul loro giudizio.
-
-2 In tutte le fasi procedurali, le autorità informano la vittima sui suoi diritti. A sua
-
-richiesta, le comunicano gratuitamente decisioni e sentenze.
-Art. 84g
+Art. 84f121
+Art. 84g122
 
 Pretese civili
 
-1 Per quanto la Confederazione non risponda dei danni in virtù dell’articolo 135 della
+1 La responsabilità della Confederazione per danni subiti è retta dall’articolo 135
 
-legge militare del 3 febbraio 1995119, la vittima può far valere pretese civili giusta
-l’articolo 163 dinanzi ai tribunali militari. Essa esercita in tal misura i diritti di parte.
+della legge militare del 3 febbraio 1995123 o dall’articolo 3 della legge del 14 marzo
+1958124 sulla responsabilità.
 2 Se lo domanda, la vittima che non sia legittimata a far valere pretese civili secondo
 
-il capoverso 1 dinanzi ai tribunali militari o vi rinunci dev’essere convocata al dibattimento. Essa non è però tenuta a comparire, eccetto che sia convocata in veste di
-testimone o di persona informata sui fatti. In tal caso, le spettano unicamente i diritti
-in materia d’informazione.
-
-119
+l’articolo 163 dinanzi ai tribunali militari o vi rinunci dev’essere convocata al dibat120
+121
+122
+123
+124
 
 38
 
+Nuovo testo giusta il n. II 10 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle
+autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
+Abrogato dal n. I della LF del 17 giu. 2016, con effetto dal 1° gen. 2019 (RU 2018 3911;
+FF 2015 4945 6285).
+Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019
+(RU 2018 3911; FF 2015 4945 6285).
 RS 510.10
+RS 170.32
 
 Procedura penale militare
 
-Art. 84h
-
 322.1
+
+timento. Essa non è però tenuta a comparire, eccetto che sia convocata in veste di
+testimone o di persona informata sui fatti. In tal caso, le spettano unicamente i diritti
+in materia d’informazione.
+Art. 84h
 
 Misure speciali per la protezione dei minorenni
 
@@ -2726,6 +2727,104 @@ la vittima o, qualora la vittima sia incapace di discernimento, il suo rappresen
 
 siano presi se del caso provvedimenti a tutela del minorenne interessato.
 
+39
+
+322.1
+
+Giustizia penale militare
+
+Sezione 11c:125 Accusatore privato
+Art. 84j
+
+Definizione, condizioni e diritti procedurali
+
+1 È accusatore privato la parte lesa che dichiara espressamente di partecipare al
+
+procedimento penale con un’azione penale o civile.
+2 La querela è equiparata a tale dichiarazione.
+3 La dichiarazione va fatta al giudice istruttore al più tardi alla conclusione del-
+
+l’istruzione preparatoria.
+4 Se la parte lesa non ha fatto di propria iniziativa una tale dichiarazione, il giudice
+
+istruttore gliene comunica la possibilità dopo l’apertura di un procedimento penale.
+5 All’accusatore privato spettano i diritti procedurali di una parte.
+
+Art. 84k
+
+Forma e contenuto della dichiarazione
+
+1 La parte lesa può presentare la dichiarazione per scritto oppure oralmente a verbale.
+2 Nella dichiarazione la parte lesa può, cumulativamente o alternativamente:
+
+a.
+
+chiedere il perseguimento e la condanna del responsabile del reato (azione
+penale);
+
+b.
+
+far valere in via adesiva pretese di diritto privato desunte dal reato (azione
+civile).
+
+Art. 84l
+
+Rinuncia e ritiro
+
+1 La parte lesa può in ogni momento dichiarare, per scritto oppure oralmente a verba-
+
+le, di rinunciare ai suoi diritti. La rinuncia è definitiva.
+2 Se non è espressamente delimitata, la rinuncia concerne sia l’azione penale sia
+
+l’azione civile.
+Art. 84m
+
+Aventi causa
+
+1 Se la parte lesa muore senza aver rinunciato ai suoi diritti processuali quale accusa-
+
+tore privato, i suoi congiunti ai sensi dell’articolo 110 capoverso 1 CP126 subentrano
+nei suoi diritti nell’ordine della successibilità.
+2 Chi subentra per legge nei diritti della parte lesa è legittimato ad agire soltanto
+civilmente e dispone unicamente dei diritti processuali che concernono direttamente
+l’attuazione dell’azione civile.
+
+Art. 84n
+
+Posizione giuridica
+
+1 L’accusatore privato è interrogato in qualità di persona informata sui fatti.
+
+125
+
+Introdotta dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;
+FF 2015 4945 6285).
+126 RS 311.0
+
+40
+
+Procedura penale militare
+
+322.1
+
+2 L’accusatore privato è tenuto a deporre dinanzi al giudice istruttore e al giudice,
+
+nonché alla polizia se l’interrogatorio è effettuato su mandato del giudice istruttore.
+3 Sono inoltre applicabili per analogia le disposizioni concernenti i testimoni, fatto
+
+salvo l’articolo 82.
+Art. 84o
+
+Esclusione della legittimazione a ricorrere
+
+L’accusatore privato non può impugnare una decisione riguardo alla sanzione inflitta.
+
+Sezione 11d:127 Terzi colpiti da una confisca
+Art. 84p
+Un terzo colpito da una confisca, se direttamente leso nei suoi diritti, fruisce dei
+diritti procedurali spettanti alle parti, nella misura necessaria alla tutela dei suoi
+interessi.
+
 Sezione 12: Periti
 Art. 85
 
@@ -2735,12 +2834,6 @@ Periti
 
 il giudice istruttore o il tribunale può rivolgersi a periti. Il loro compito deve essere
 delimitato.
-39
-
-322.1
-
-Giustizia penale militare
-
 2 Ai periti dev’essere permesso di esaminare gli atti e concesso il diritto di assistere
 
 all’assunzione delle prove e, per chiarire le circostanze della causa, di porre domande
@@ -2749,7 +2842,7 @@ Art. 86
 
 Obbligo del segreto
 
-I periti sottostanno al segreto d’ufficio giusta l’articolo 320 CP120.
+I periti sottostanno al segreto d’ufficio giusta l’articolo 320 CP128.
 Art. 87
 
 Nomina
@@ -2762,7 +2855,18 @@ Astensione e ricusazione
 
 Ai periti si applicano per analogia le disposizioni sull’astensione e la ricusazione dei
 membri del tribunale.
+127
+
+Introdotta dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;
+FF 2015 4945 6285).
+128 RS 311.0
+
+41
+
+322.1
 Art. 89
+
+Giustizia penale militare
 
 Obbligo di accettare il mandato
 
@@ -2792,18 +2896,7 @@ Nuova perizia
 Se una perizia è lacunosa o se vi sono contraddizioni tra più perizie, il giudice può
 ordinare che la perizia sia completata o ne venga fatta una nuova dai medesimi o da
 altri periti.
-
-120
-
-40
-
-RS 311.0
-
-Procedura penale militare
-
 Art. 93
-
-322.1
 
 Indennità
 
@@ -2819,6 +2912,12 @@ stanze della causa.
 
 persone chiamate a dare informazioni possono esservi convocate ed interrogate sul
 posto.
+
+42
+
+Procedura penale militare
+
+322.1
 
 Sezione 14: Interpreti e traduttori
 Art. 95
@@ -2836,7 +2935,7 @@ Art. 96
 
 Obbligo del segreto
 
-Gli interpreti e i traduttori sottostanno al segreto d’ufficio giusta l’articolo 320 CP121.
+Gli interpreti e i traduttori sottostanno al segreto d’ufficio giusta l’articolo 320 CP129.
 Art. 97
 
 Conseguenze penali in caso di falsa traduzione
@@ -2850,18 +2949,8 @@ Astensione e ricusazione
 Agli interpreti e ai traduttori si applicano per analogia le disposizioni sull’astensione
 e la ricusazione dei membri del tribunale.
 
-121
-
-RS 311.0
-
-41
-
-322.1
-
-Giustizia penale militare
-
-Sezione 14a:122 Protezione dei partecipanti al procedimento
-Art. 98a123
+Sezione 14a:130 Protezione dei partecipanti al procedimento
+Art. 98a131
 
 Principio
 
@@ -2877,8 +2966,23 @@ Garanzia della tutela dell’anonimato
 La tutela dell’anonimato nei confronti di persone che potrebbero arrecare loro danno
 può essere garantita d’ufficio o dietro richiesta ai testimoni o alle persone chiamate a
 dare informazioni:
-a.124 se sono oggetto del procedimento reati punibili con più di cinque anni di pena detentiva; e
-b.125 se sembra verosimile che, mediante la deposizione, i testimoni o le persone
+129
+130
+
+RS 311.0
+Introdotta dal n. I della LF del 19 dic. 2003, in vigore dal 1° giu. 2004 (RU 2004 2691;
+FF 2003 671).
+131 Nuovo testo giusta il n. 23 dell’all. alla L del 18 giu. 2004 sull’unione domestica
+registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+
+43
+
+322.1
+
+Giustizia penale militare
+
+a.132 se sono oggetto del procedimento reati punibili con più di cinque anni di pena detentiva; e
+b.133 se sembra verosimile che, mediante la deposizione, i testimoni o le persone
 chiamate a dare informazioni espongano se stessi oppure congiunti ai sensi
 dell’articolo 75 lettere a o abis a un serio pericolo di subire un grave pregiudizio nei beni giuridici penalmente protetti.
 Art. 98c
@@ -2900,25 +3004,6 @@ acquisite sotto l’egida della garanzia della tutela dell’anonimato non posso
 utilizzate nel procedimento; i pertinenti verbali sono tolti dagli atti, sono conservati
 separatamente sotto chiave sino a quando il procedimento è concluso e passato in
 giudicato, dopodiché sono distrutti. Un’audizione davanti al tribunale sotto l’egida
-
-122
-
-Introdotta dal n. I della LF del 19 dic. 2003, in vigore dal 1° giu. 2004 (RU 2004 2691;
-FF 2003 671).
-123 Nuovo testo giusta il n. 23 dell’all. alla L del 18 giu. 2004 sull’unione domestica
-registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-124 Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione
-della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
-(RU 2009 701; FF 2007 7545).
-125 Nuovo testo giusta il n. 23 dell’all. alla L del 18 giu. 2004 sull’unione domestica
-registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-
-42
-
-Procedura penale militare
-
-322.1
-
 della garanzia della tutela dell’anonimato non è ammessa prima della pertinente
 approvazione.
 4 Se il presidente del tribunale militare di cassazione ha dato la sua approvazione, la
@@ -2932,6 +3017,9 @@ Art. 98d
 1 Per adempiere la garanzia della tutela dell’anonimato, il giudice istruttore o il
 
 presidente del tribunale può:
+
+132
+
 a.
 
 svolgere audizioni in assenza delle parti;
@@ -2952,6 +3040,18 @@ quest’ultima alla vista;
 e.
 
 nel corso del dibattimento, in luogo dell’audizione dare lettura delle deposizioni rilasciate dinnanzi al giudice istruttore dalla persona da interrogare;
+
+Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione
+della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
+(RU 2009 701; FF 2007 7545).
+133 Nuovo testo giusta il n. 23 dell’all. alla L del 18 giu. 2004 sull’unione domestica
+registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+
+44
+
+Procedura penale militare
+
+322.1
 
 f.
 
@@ -2981,30 +3081,33 @@ Ammissione; dovere
 
 1 Possono fungere da difensori i cittadini svizzeri titolari di una patente cantonale di
 
-avvocato e iscritti nel registro degli avvocati.126
-
-126
-
-Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione
-della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
-(RU 2009 701; FF 2007 7545).
-
-43
-
-322.1
-
-Giustizia penale militare
-
+avvocato e iscritti nel registro degli avvocati.134
 2 Ogni militare appartenente a un corpo di truppa o a una formazione sottostante alla
+
 giurisdizione del tribunale, titolare di una patente cantonale di avvocato e iscritto nel
 registro degli avvocati, è tenuto su ordine del presidente del tribunale ad assumere la
-difesa d’ufficio.127
+difesa d’ufficio.135
 3 I tribunali militari allestiscono ogni anno un elenco dei difensori d’ufficio.
 4 Nei procedimenti penali in cui le circostanze della causa devono essere tenute
 
 segrete per ragioni inerenti alla difesa nazionale o alla sicurezza dello Stato, il presidente del tribunale può ricusare il difensore designato dall’imputato. L’imputato
 dev’essere invitato a designare un altro difensore. Il presidente del tribunale deve
 avvertire il difensore delle prescrizioni militari sul mantenimento del segreto.
+
+134
+
+Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione
+della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
+(RU 2009 701; FF 2007 7545).
+135 Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione
+della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
+(RU 2009 701; FF 2007 7545).
+
+45
+
+322.1
+
+Giustizia penale militare
 
 Capitolo 2: Svolgimento della procedura
 Sezione 1: Misure preliminari
@@ -3035,11 +3138,6 @@ l’istruzione preparatoria
 1 In caso di reati commessi durante il servizio militare sono competenti ad ordinare
 
 l’assunzione preliminare delle prove o l’istruzione preparatoria:
-
-127
-
-44
-
 a.
 
 nelle scuole, nei corsi di formazione e nei corsi: il comandante;
@@ -3055,17 +3153,9 @@ nelle formazioni aggregate a un battaglione: il comandante di battaglione;
 
 nelle formazioni di piccole dimensioni in servizio autonomo: il rispettivo comandante;
 
-Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione
-della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
-(RU 2009 701; FF 2007 7545).
-
-Procedura penale militare
-
 3.
 
-322.1
-
-in tutti gli altri casi: il comandante della truppa o dello stato maggiore.128
+in tutti gli altri casi: il comandante della truppa o dello stato maggiore.136
 
 2 Dopo l’assunzione preliminare delle prove, il giudice istruttore, se ritiene che ci si
 
@@ -3083,6 +3173,18 @@ Presupposti e scopo dell’assunzione preliminare delle prove
 
 i presupposti per l’istruzione preparatoria non sono adempiuti, è ordinata
 l’assunzione preliminare delle prove. Ciò vale soprattutto se:
+
+136
+
+46
+
+Nuovo testo giusta il n. III della LF del 3 ott. 2003, in vigore dal 1° mar. 2004
+(RU 2004 921; FF 2002 6968).
+
+Procedura penale militare
+
+322.1
+
 a.
 
 si debbano acquisire o completare mezzi di prova, segnatamente qualora
@@ -3096,7 +3198,7 @@ militari.
 2 In caso di morte o di lesione grave di militari o civili, nonché in caso di gravi danni
 
 materiali, l’assunzione preliminare delle prove dev’essere ordinata anche qualora
-non vi sia stato reato.129
+non vi sia stato reato.137
 Art. 103
 
 Presupposti e scopo dell’istruzione preparatoria
@@ -3121,19 +3223,6 @@ a.
 
 di ordinare l’istruzione preparatoria;
 
-128
-
-Nuovo testo giusta il n. III della LF del 3 ott. 2003, in vigore dal 1° mar. 2004
-(RU 2004 921; FF 2002 6968).
-129 Nuovo testo giusta il n. III della LF del 3 ott. 2003, in vigore dal 1° mar. 2004
-(RU 2004 921; FF 2002 6968).
-
-45
-
-322.1
-
-Giustizia penale militare
-
 b.
 
 di liquidare il caso in via disciplinare;
@@ -3142,11 +3231,14 @@ c.
 
 di non dar seguito al procedimento.
 
-3 Prima della chiusura dell’assunzione preliminare delle prove, alla vittima ai sensi
+3 Prima
 
-dell’articolo 1 capoverso 1 LAV130 dev’essere offerta l’opportunità di chiedere che
-sia un tribunale a decidere. Se la vittima chiede la decisione di un tribunale, il giudice istruttore propone che si proceda all’istruzione preparatoria. Se la sua proposta
-non è accolta, trasmette gli atti all’uditore in capo affinché questi decida conformemente all’articolo 101 capoverso 2.131
+della chiusura dell’assunzione preliminare delle prove, alla parte lesa
+dev’essere offerta l’opportunità di chiedere che sia un tribunale a decidere. Lo stesso
+diritto le spetta anche in caso di non luogo a procedere. Se la parte lesa chiede la
+decisione di un tribunale, il giudice istruttore propone che si proceda all’istruzione
+preparatoria. Se la sua proposta non è accolta, trasmette gli atti all’uditore in capo
+affinché questi decida conformemente all’articolo 101 capoverso 2.138
 Art. 105
 
 Ordine di inchiesta
@@ -3156,12 +3248,26 @@ Ordine di inchiesta
 ratoria è dato per scritto. In casi urgenti, può essere dato oralmente con immediata
 conferma scritta. Al giudice istruttore devono essere trasmessi i processi verbali e gli
 elementi di prova.
+137
+
+Nuovo testo giusta il n. III della LF del 3 ott. 2003, in vigore dal 1° mar. 2004
+(RU 2004 921; FF 2002 6968).
+138 Introdotto dal n. 2 dell’all. alla LF del 23 mar. 2007 concernente l’aiuto alle vittime di
+reati (RU 2008 1607; FF 2005 6351). Nuovo testo giusta il n. I della LF del 17 giu. 2016,
+in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
+
+47
+
+322.1
+
+Giustizia penale militare
+
 2 L’ordine deve contenere una breve esposizione dei fatti e designare esattamente
 l’indiziato o imputato.
 3 Se vi è dubbio sulla competenza, il giudice istruttore prende soltanto le misure
 
 urgenti e trasmette gli atti all’uditore in capo.
-Art. 106 e 107132
+Art. 106 e 107139
 Art. 108
 
 Esecuzione
@@ -3187,23 +3293,6 @@ Dev’essere avvertito di questo diritto in occasione del primo interrogatorio.
 richiesta dell’imputato o su proposta del giudice istruttore, designa un difensore
 d’ufficio nell’istruzione preparatoria, salvo che l’imputato non ne abbia già scelto
 uno di fiducia. Se gravi motivi non vi si oppongono, è tenuto conto del desiderio
-130
-131
-
-RS 312.5
-Introdotto dal n. 2 dell’all. alla LF del 23 mar. 2007 concernente l’aiuto alle vittime di
-reati (RU 2008 1607; FF 2005 6351). Nuovo testo giusta il n. II 12 dell’all. 1 al Codice di
-diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010
-1881; FF 2006 989).
-132 Abrogati dal n. 4 dell’all. alla LF 18 mar. 2016, con effetto dal 1° gen. 2018
-(RU 2016 4277, 2017 2297; FF 2014 5939).
-
-46
-
-Procedura penale militare
-
-322.1
-
 dell’imputato di scegliersi un determinato difensore d’ufficio fra quelli elencati dal
 tribunale.
 Art. 110
@@ -3228,7 +3317,18 @@ Estensione dell’istruzione preparatoria
 Ove occorra, il giudice istruttore estende d’ufficio l’istruzione preparatoria a persone
 e reati non menzionati nell’ordine di inchiesta. La decisione dev’essere notificata
 agli interessati.
-Art. 112133
+139
+
+48
+
+Abrogati dal n. 4 dell’all. alla LF 18 mar. 2016, con effetto dal 1° gen. 2018
+(RU 2016 4277, 2017 2297; FF 2014 5939).
+
+Procedura penale militare
+
+Art. 112140
+
+322.1
 
 Chiusura dell’istruzione preparatoria
 
@@ -3236,7 +3336,7 @@ Chiusa l’istruzione preparatoria, il giudice istruttore trasmette gli atti all
 la messa in stato d’accusa, per la desistenza dal procedimento o per l’emissione di un
 decreto d’accusa. L’imputato e la parte lesa devono essere informati della chiusura
 dell’istruzione preparatoria.
-Art. 113134
+Art. 113141
 
 Completamento dell’istruzione preparatoria
 
@@ -3249,25 +3349,11 @@ Accusa; decreto d’accusa
 
 stenza di un crimine o di un delitto, l’uditore emette senza indugio l’atto di accusa.
 Egli trasmette l’inserto con l’atto di accusa al presidente del tribunale militare, con
-copia all’accusato e alla parte lesa.135
+copia dell’atto di accusa all’accusato e all’accusatore privato. La vittima che non si è
+costituita accusatore privato può chiedere una copia dell’atto di accusa.142
 2 Se ne ritiene adempiuti i presupposti, l’uditore emette un decreto d’accusa secondo
 
 l’articolo 119.
-133
-
-Nuovo testo giusta il n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di
-reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
-134 Nuovo testo giusta il n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di
-reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
-135 Nuovo testo giusta il n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di
-reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
-
-47
-
-322.1
-
-Giustizia penale militare
-
 Art. 115
 
 Atto d’accusa
@@ -3293,27 +3379,44 @@ e.
 
 le eventuali domande di astensione o ricusazione presentate dall’uditore.
 
-Art. 116136
+Art. 116143
 
 Desistenza dal procedimento e pronuncia di una pena disciplinare
 
 1 Se l’affare non dev’essere ulteriormente perseguito, l’uditore desiste dal proce-
 
 dimento.
+
+140
+
+Nuovo testo giusta il n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di
+reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
+141 Nuovo testo giusta il n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di
+reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
+142 Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019
+(RU 2018 3911; FF 2015 4945 6285).
+143 Nuovo testo giusta il n. III della LF del 3 ott. 2003, in vigore dal 1° mar. 2004
+(RU 2004 921; FF 2002 6968).
+
+49
+
+322.1
+
+Giustizia penale militare
+
 2 L’uditore desiste dal procedimento e infligge una pena disciplinare se riconosce la
 
-poca gravità del reato giusta il CPM137 o considera il fatto una semplice mancanza di
-disciplina.138
+poca gravità del reato giusta il CPM144 o considera il fatto una semplice mancanza di
+disciplina.145
 3 L’uditore può pronunciare tutte le pene disciplinari. Per i membri del Corpo delle
 
 guardie di confine è fatto salvo l’articolo 183 capoverso 2 CPM; se del caso, l’affare
 è trasmesso all’organo competente ai fini dell’apertura di un procedimento disciplinare.
-4 La decisione di desistenza, brevemente motivata, è notificata per scritto all’incol-
+4 La decisione di desistenza, brevemente motivata, è notificata per scritto alle per-
 
-pato, alla parte lesa e all’uditore in capo.
-4bis Se non può essere debitamente notificata, la decisione di desistenza è da conside-
+sone e alle autorità legittimate a ricorrere. La vittima che non si è costituita accusatore privato può chiedere una copia della decisione di desistenza.146
+4bis Se non può essere debitamente notificata, la decisione di desistenza è da considerarsi tale anche senza pubblicazione nel Foglio ufficiale designato dalla Confederazione o dal Cantone se:
 
-rarsi tale anche senza pubblicazione nel Foglio ufficiale designato dalla Confederazione o dal Cantone se:
 a.
 
 il luogo di dimora del destinatario è ignoto e non può essere individuato
@@ -3326,30 +3429,12 @@ una notificazione è impossibile o comporta complicazioni straordinarie;
 c.
 
 il destinatario o il suo patrocinatore con domicilio o dimora abituale
-all’estero non hanno designato un recapito in Svizzera.139
+all’estero non hanno designato un recapito in Svizzera.147
 
 5 Quando la decisione di desistenza passa in giudicato, l’uditore trasmette gli atti
 
 all’Ufficio dell’uditore in capo affinché li conservi. Quest’ultimo provvede all’esecuzione dell’eventuale pena disciplinare pronunciata.
-
-136
-
-Nuovo testo giusta il n. III della LF del 3 ott. 2003, in vigore dal 1° mar. 2004
-(RU 2004 921; FF 2002 6968).
-137 RS 321.0
-138 Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione
-della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
-(RU 2009 701; FF 2007 7545).
-139 Introdotto dal n. 3 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016
-(RU 2015 3977; FF 2013 6069).
-
-48
-
-Procedura penale militare
-
 Art. 117
-
-322.1
 
 Spese e indennità
 
@@ -3357,7 +3442,7 @@ Spese e indennità
 
 l’istruzione è abbandonata, le spese sono sopportate dalla Confederazione.
 L’uditore può addossare alla persona punita disciplinarmente parte delle spese
-dell’istruzione.140
+dell’istruzione.148
 
 2 Le spese possono essere addossate totalmente o parzialmente all’imputato se questi
 
@@ -3368,8 +3453,28 @@ non ha né provocato né intralciato gravemente il procedimento con atteggiament
 riprovevole o leggerezza, l’uditore assegna:
 a.
 
+144
+145
+
 un’indennità a titolo di risarcimento per la carcerazione preventiva e altri
 pregiudizi sofferti;
+
+RS 321.0
+Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione
+della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
+(RU 2009 701; FF 2007 7545).
+146 Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019
+(RU 2018 3911; FF 2015 4945 6285).
+147 Introdotto dal n. 3 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016
+(RU 2015 3977; FF 2013 6069).
+148 Per. introdotto dal n. III della LF del 3 ott. 2003, in vigore dal 1° mar. 2004
+(RU 2004 921; FF 2002 6968).
+
+50
+
+Procedura penale militare
+
+322.1
 
 b.
 
@@ -3380,51 +3485,24 @@ c.
 
 una congrua indennità per le spese d’avvocato.
 
-4 La decisione sulle spese e indennità è inserita in quella di desistenza.
+4 La decisione sulle spese e sulle indennità, nonché eventualmente sulla revoca dei
 
-Art. 118141
+provvedimenti coercitivi adottati e sulla confisca di oggetti e di beni, è inserita nella
+decisione di desistenza.149
+Art. 118150
 
-Ricorso al tribunale militare e ricorso disciplinare142
+Ricorso al tribunale militare e ricorso disciplinare151
 
 1 Le decisioni di desistenza e d’indennizzo possono essere impugnate dall’imputato,
 
-dalla parte lesa e dall’uditore in capo mediante ricorso al tribunale militare. Gli
-articoli 197 e 199 si applicano per analogia.
-2 Anche la vittima o i suoi congiunti ai sensi dell’articolo 1 capoversi 1 e 2 LAV143,
-
-nella misura in cui possano far valere pretese civili nei confronti dell’autore del
-reato, possono impugnare la decisione di desistenza.144
+dall’accusatore privato, dall’uditore in capo e da un terzo colpito da un’ordinanza di
+confisca mediante ricorso al tribunale militare. Gli articoli 197 e 199 si applicano per
+analogia.152
+2 ...153
 3 Le pene disciplinari inflitte dall’uditore possono essere impugnate dalla persona
 
 punita mediante ricorso disciplinare alla sezione del tribunale militare d’appello
-competente conformemente agli articoli 209–213 CPM145.146
-
-140
-141
-142
-143
-144
-145
-146
-
-Per. introdotto dal n. III della LF del 3 ott. 2003, in vigore dal 1° mar. 2004
-(RU 2004 921; FF 2002 6968).
-Nuovo testo giusta il n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di
-reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
-Nuovo testo giusta il n. III della LF del 3 ott. 2003, in vigore dal 1° mar. 2004
-(RU 2004 921; FF 2002 6968).
-RS 312.5
-Nuovo testo giusta il n. II 10 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle
-autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
-RS 321.0
-Introdotto dal n. III della LF del 3 ott. 2003, in vigore dal 1° mar. 2004 (RU 2004 921;
-FF 2002 6968).
-
-49
-
-322.1
-
-Giustizia penale militare
+competente conformemente agli articoli 209–213 CPM154.155
 
 Sezione 2: Decreto d’accusa
 Art. 119
@@ -3435,72 +3513,61 @@ Presupposti
 
 a.
 
+149
+150
+151
+152
+153
+154
+155
+156
+
 ritiene appropriata:
 1. una pena detentiva di 30 giorni al massimo,
 2. una pena pecuniaria di 30 aliquote giornaliere al massimo,
-3.147 ...
+3.156 ...
 4. una multa di 5000 franchi al massimo,
 5. un cumulo delle pene secondo i numeri 1–4; e
 
+Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019
+(RU 2018 3911; FF 2015 4945 6285).
+Nuovo testo giusta il n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di
+reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
+Nuovo testo giusta il n. III della LF del 3 ott. 2003, in vigore dal 1° mar. 2004
+(RU 2004 921; FF 2002 6968).
+Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019
+(RU 2018 3911; FF 2015 4945 6285).
+Abrogato dal n. I della LF del 17 giu. 2016, con effetto dal 1° gen. 2019 (RU 2018 3911;
+FF 2015 4945 6285).
+RS 321.0
+Introdotto dal n. III della LF del 3 ott. 2003, in vigore dal 1° mar. 2004 (RU 2004 921;
+FF 2002 6968).
+Abrogato dal n. 4 dell’all. alla LF del 19 giu. 2015 (Modifica della disciplina delle
+sanzioni), con effetto dal 1° gen. 2018 (RU 2016 1249; FF 2012 4181).
+
+51
+
+322.1
 b.
 
-l’imputato ammette i fatti o questi sono sufficientemente accertati.148
+Giustizia penale militare
 
-1bis Nel decreto d’accusa, l’uditore può parimenti decidere sulla revoca della sospen-
+l’imputato ammette i fatti o questi sono sufficientemente accertati.157
 
-sione condizionale ai sensi dell’articolo 40 CPM149 se la pena con la condizionale o
+1bis Nel decreto d’accusa, l’uditore può parimenti decidere sulla revoca della sospensione condizionale ai sensi dell’articolo 40 CPM158 se la pena con la condizionale o
 la condizionale parziale, sommata alla nuova pena, non eccede i limiti di cui al
-capoverso 1 lettera a.150
+capoverso 1 lettera a.159
 2 La procedura del decreto d’accusa non ha luogo:
 
 a.
 
 in caso di reati contro l’onore;
 
-b.151 se, fatto salvo il capoverso 1bis, si deve decidere su una revoca della sospensione condizionale (art. 40 CPM) oppure su un ripristino dell’esecuzione (art.
-89 CP152);
-c.153 se l’imputato è d’ignota dimora o non ha indicato alcun recapito in Svizzera;
-d.154 se devono essere decise pretese civili contestate;
-
-147
-148
-
-149
-150
-
-151
-
-152
-153
-
-154
-
-50
-
-Abrogato dal n. 4 dell’all. alla LF del 19 giu. 2015 (Modifica della disciplina delle
-sanzioni), con effetto dal 1° gen. 2018 (RU 2016 1249; FF 2012 4181).
-Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione
-della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
-(RU 2009 701; FF 2007 7545).
-RS 321.0
-Introdotto dal n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte
-generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701;
-FF 2007 7545).
-Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione
-della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
-(RU 2009 701; FF 2007 7545).
-RS 311.0
-Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione
-della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
-(RU 2009 701; FF 2007 7545).
-Introdotta dal n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati,
-in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
-
-Procedura penale militare
-
-322.1
-
-e.155 se entra in linea di conto una degradazione (art. 35 CPM), un’esclusione
+b.160 se, fatto salvo il capoverso 1bis, si deve decidere su una revoca della sospensione condizionale (art. 40 CPM) oppure su un ripristino dell’esecuzione (art.
+89 CP161);
+c.162 se l’imputato è d’ignota dimora o non ha indicato alcun recapito in Svizzera;
+d.163 se devono essere decise pretese civili contestate;
+e.164 se entra in linea di conto una degradazione (art. 35 CPM), un’esclusione
 dall’esercito (art. 48 e 49 CPM) o una misura secondo gli articoli 47, 50 o
 50b CPM, oppure se è prevista l’espulsione (art. 49a e 49abis CPM).
 Art. 120
@@ -3508,6 +3575,22 @@ Art. 120
 Forma e contenuto
 
 Il decreto d’accusa dev’essere scritto e brevemente motivato. Esso contiene:
+
+157
+
+158
+159
+
+160
+
+161
+162
+
+163
+164
+
+52
+
 a.
 
 i dati personali dell’accusato;
@@ -3528,17 +3611,44 @@ e.
 
 i motivi della misura della pena;
 
+Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione
+della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
+(RU 2009 701; FF 2007 7545).
+RS 321.0
+Introdotto dal n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte
+generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701;
+FF 2007 7545).
+Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione
+della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
+(RU 2009 701; FF 2007 7545).
+RS 311.0
+Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione
+della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
+(RU 2009 701; FF 2007 7545).
+Introdotta dal n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati,
+in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
+Introdotta dal n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte
+generale del CPM e altri adeguamenti) (RU 2009 701; FF 2007 7545). Nuovo testo giusta
+il n. 7 dell’all. alla LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost.
+sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016
+(RU 2016 2329; FF 2013 5163).
+
+Procedura penale militare
+
 f.
+
+322.1
 
 il dispositivo;
 
-fbis.156 la decisione sulla revoca della sospensione condizionale (art. 119 cpv. 1bis)
+fbis.165 la decisione sulla revoca della sospensione condizionale (art. 119 cpv. 1bis)
 e una breve motivazione;
 g.
 
 la decisione sulle spese e indennità (art. 151), nonché sulle pretese di diritto
 civile riconosciute alla parte lesa;
 
+gbis.166 la decisione sulla revoca dei provvedimenti coercitivi adottati e sulla confisca di oggetti e di beni;
 h.
 
 la menzione ch’esso diviene esecutivo se, entro dieci giorni, non è interposta
@@ -3548,47 +3658,34 @@ i.
 
 la data, nonché la firma dell’uditore.
 
-Art. 121
+Art. 121167
 
 Notificazione
 
-Il decreto d’accusa è notificato per scritto alla persona punita, alla parte lesa e
-all’uditore in capo. Se non può essere notificato alla persona punita, si dà luogo alla
+1 Il decreto d’accusa è notificato per scritto alle persone e alle autorità legittimate a
+
+fare opposizione. Se non può essere notificato alla persona punita, si dà luogo alla
 procedura ordinaria.
+2 La vittima che non si è costituita accusatore privato può chiedere una copia del
+
+decreto d’accusa.
 Art. 122
 
 Opposizione
 
-1 Entro dieci giorni dalla notificazione, la persona punita e l’uditore in capo possono
+1 Entro
 
-opporsi per scritto al decreto d’accusa presso l’uditore. La parte lesa può fare opposizione se il decreto d’accusa riguarda le sue pretese civili oppure può influenzare il
-giudizio in merito a quest’ultime.157
-
-155
-
-Introdotta dal n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte
-generale del CPM e altri adeguamenti) (RU 2009 701; FF 2007 7545). Nuovo testo giusta
-il n. 7 dell’all. alla LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost.
-sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016
-2329; FF 2013 5163).
-156 Introdotta dal n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte
-generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007
-7545).
-157 Nuovo testo giusta il n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di
-reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
-
-51
-
-322.1
-
-Giustizia penale militare
+dieci giorni dalla notificazione, la persona punita, l’accusatore privato,
+l’uditore in capo e il terzo colpito da un’ordinanza di confisca possono opporsi per
+scritto al decreto d’accusa presso l’uditore.168
 
 2 Se l’opposizione è fatta in tempo utile, si dà luogo alla procedura ordinaria. Il
 
 decreto d’accusa sostituisce l’atto di accusa.
-3 L’opposizione diretta unicamente contro la decisione sulle spese o sull’indennità
+3 L’opposizione diretta unicamente contro la decisione sulle spese, sull’indennità o
 
-deve contenere conclusioni motivate. Il tribunale pronuncia senza dibattimenti.
+sulla confisca di oggetti e di beni deve contenere conclusioni motivate. Il tribunale
+pronuncia senza dibattimenti.169
 Art. 123
 
 Esecutorietà; ritiro dell’opposizione
@@ -3596,6 +3693,32 @@ Esecutorietà; ritiro dell’opposizione
 1 Se non è fatta opposizione o l’opposizione è ritirata, il decreto d’accusa acquista
 
 forza di sentenza cresciuta in giudicato.
+
+165
+
+166
+167
+168
+169
+
+Introdotta dal n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della
+parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701;
+FF 2007 7545).
+Introdotta dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;
+FF 2015 4945 6285).
+Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019
+(RU 2018 3911; FF 2015 4945 6285).
+Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019
+(RU 2018 3911; FF 2015 4945 6285).
+Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019
+(RU 2018 3911; FF 2015 4945 6285).
+
+53
+
+322.1
+
+Giustizia penale militare
+
 2 Il ritiro è possibile, il più tardi, fino all’inizio del dibattimento. Tuttavia, se l’oppo-
 
 sizione è diretta unicamente contro la decisione sulle spese o sull’indennità, il ritiro è
@@ -3618,7 +3741,7 @@ Citazione dell’accusato
 se incarcerato, almeno cinque giorni prima.
 2 La citazione indica i nomi dei giudici e del segretario.
 
-Art. 125a158
+Art. 125a170
 
 Pubblicazione
 
@@ -3640,24 +3763,25 @@ non hanno designato un recapito in Svizzera.
 
 2 La notificazione è considerata avvenuta il giorno della pubblicazione.
 
-158
+Art. 126
 
-52
+Giudici supplenti
+
+Nel caso che il tribunale non potesse venir costituito coi giudici e i giudici supplenti
+disponibili, il presidente del tribunale militare designa giudici supplenti straordinari.
+
+170
+
+54
 
 Introdotto dal n. 3 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016
 (RU 2015 3977; FF 2013 6069).
 
 Procedura penale militare
 
-Art. 126
+Art. 127
 
 322.1
-
-Giudici supplenti
-
-Nel caso che il tribunale non potesse venir costituito coi giudici e i giudici supplenti
-disponibili, il presidente del tribunale militare designa giudici supplenti straordinari.
-Art. 127
 
 Difesa
 
@@ -3710,13 +3834,6 @@ Partecipazione
 1 I giudici, i segretari, l’uditore, l’accusato e il difensore devono assistere all’intero
 
 dibattimento.
-
-53
-
-322.1
-
-Giustizia penale militare
-
 2 Il presidente del tribunale militare può ordinare che l’accusato si assenti dal dibat-
 
 timento, in particolare se si comporta in modo sconveniente o vi sia da temere che la
@@ -3724,6 +3841,12 @@ conoscenza di una perizia medica gli possa essere di pregiudizio.
 3 A richiesta, il presidente può eccezionalmente dispensare l’accusato dall’obbligo di
 
 comparire o permettergli di assentarsi dal dibattimento.
+55
+
+322.1
+
+Giustizia penale militare
+
 4 La procedura ordinaria può essere continuata anche quando l’accusato si assenta
 
 dal dibattimento senza il permesso del presidente.
@@ -3753,6 +3876,17 @@ Art. 133
 Assenza del difensore o di un perito
 
 Se l’udienza dev’essere rinviata per causa dell’assenza, non giustificata, del difensore o di un perito, il tribunale può addossar loro le spese causate da questo rinvio.
+Art. 133a171
+
+Partecipazione dell’accusatore privato e di terzi
+
+1 Il presidente del tribunale militare può autorizzare l’accusatore privato, a sua ri-
+
+chiesta, a non comparire personalmente se la sua presenza non è necessaria.
+2 Il terzo colpito da una proposta di confisca è libero dal comparire personalmente.
+3 Se non compare personalmente, l’accusatore privato o il terzo colpito da una pro-
+
+posta di confisca può farsi rappresentare o presentare proprie richieste scritte.
 Art. 134
 
 Apertura del dibattimento
@@ -3767,7 +3901,18 @@ Accertamento dell’identità; lettura dell’atto di accusa
 1 Il presidente del tribunale militare accerta l’identità dell’accusato.
 2 È data lettura dell’atto di accusa sempreché le parti non vi rinuncino.
 
+171
+
+56
+
+Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;
+FF 2015 4945 6285).
+
+Procedura penale militare
+
 Art. 136
+
+322.1
 
 Liquidazione d’opposizioni; incompetenza del tribunale
 
@@ -3775,17 +3920,10 @@ Liquidazione d’opposizioni; incompetenza del tribunale
 
 contro la competenza per materia, sulle domande di completamento dei mezzi di
 prova, nonché sulle eccezioni di prescrizione e sulle questioni pregiudiziali concernenti la possibilità o l’ammissibilità del dibattimento.
-
-54
-
-Procedura penale militare
-
-322.1
-
 2 Il tribunale pronuncia d’ufficio la sua incompetenza quando il caso non soggiace
 
 alla giurisdizione militare. Le decisioni prese dal Tribunale penale federale in virtù
-dell’articolo 223 CPM159 vincolano il tribunale e le parti.160
+dell’articolo 223 CPM172 vincolano il tribunale e le parti.173
 Art. 137
 
 Interrogatorio dell’accusato
@@ -3826,6 +3964,20 @@ Art. 140
 Audizione di periti
 
 Di regola, i periti sono interrogati dopo i testimoni.
+
+172
+173
+
+RS 321.0
+Nuovo testo giusta il n. 12 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
+in vigore dal 1° apr. 2004 (RU 2003 2133; FF 2001 3764).
+
+57
+
+322.1
+
+Giustizia penale militare
+
 Art. 141
 
 Lettura di documenti probatori
@@ -3835,19 +3987,8 @@ Lettura di documenti probatori
 
 processi verbali delle loro precedenti deposizioni se:
 a.
-159
-160
 
 la persona che dev’essere udita è nel frattempo deceduta;
-RS 321.0
-Nuovo testo giusta il n. 12 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
-in vigore dal 1° apr. 2004 (RU 2003 2133; FF 2001 3764).
-
-55
-
-322.1
-
-Giustizia penale militare
 
 b.
 
@@ -3884,16 +4025,45 @@ arringhe delle parti.
 2 In caso di interruzione di una certa durata, il dibattimento dev’essere ripetuto, salvo
 
 rinuncia esplicita delle parti.
-Art. 144
+Art. 144174
 
 Arringhe
 
-1 Terminato l’esperimento delle prove, la parola è data all’uditore e al difensore per
+1 Chiusa la procedura probatoria, le parti espongono e motivano le loro proposte. Si
 
-discutere della colpa e della misura della pena. Ciascuna parte ha diritto di replicare.
-2 L’accusato ha l’ultima parola.
+procede alle arringhe nell’ordine seguente:
+a.
+
+uditore;
+
+b.
+
+accusatore privato;
+
+c.
+
+terzi colpiti da una proposta di confisca (art. 51–53 CPM175);
+
+d.
+
+difensore dell’accusato.
+
+2 Le parti hanno diritto a una seconda arringa.
+3 Concluse le arringhe, l’accusato ha diritto all’ultima parola..
+
+174
+
+Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019
+(RU 2018 3911; FF 2015 4945 6285).
+175 RS 321.0
+
+58
+
+Procedura penale militare
 
 Art. 145
+
+322.1
 
 Sentenza
 
@@ -3911,20 +4081,9 @@ durante il dibattimento.
 2 La sentenza è pronunciata a semplice maggioranza di voti. Ciò vale anche per le
 
 decisioni incidentali.
-3 …161
-
-161
-
-56
-
-Abrogato dal n. II della LF del 20 mar. 1992, con effetto dal 1° set. 1992 (RU 1992 1679;
-FF 1991 II 1216, IV 173).
-
-Procedura penale militare
+3 …176
 
 Art. 147
-
-322.1
 
 Oggetto della sentenza
 
@@ -3950,13 +4109,31 @@ Caso poco grave
 
 1 Il tribunale assolve l’accusato e gli infligge una pena disciplinare se riconosce la
 
-poca gravità del reato giusta il CPM162 o considera il fatto una semplice mancanza di
-disciplina.163 Il tribunale può addossare alla persona punita disciplinarmente parte
-delle spese dell’istruzione e del dibattimento.164
+poca gravità del reato giusta il CPM177 o considera il fatto una semplice mancanza di
+disciplina.178 Il tribunale può addossare alla persona punita disciplinarmente parte
+delle spese dell’istruzione e del dibattimento.179
 2 Il tribunale può pronunciare tutte le pene disciplinari. Per i membri del Corpo delle
 
 guardie di confine è fatto salvo l’articolo 183 capoverso 2 CPM; se del caso l’affare
-è trasmesso all’organo competente ai fini dell’apertura di un procedimento disciplinare.165
+
+176
+
+Abrogato dal n. II della LF del 20 mar. 1992, con effetto dal 1° set. 1992 (RU 1992 1679;
+FF 1991 II 1216, IV 173).
+177 RS 321.0
+178 Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione
+della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
+(RU 2009 701; FF 2007 7545).
+179 Per. introdotto dal n. III della LF del 3 ott. 2003, in vigore dal 1° mar. 2004
+(RU 2004 921; FF 2002 6968).
+
+59
+
+322.1
+
+Giustizia penale militare
+
+è trasmesso all’organo competente ai fini dell’apertura di un procedimento disciplinare.180
 3 Nessuna pena disciplinare può più essere inflitta per il medesimo fatto per cui il
 
 tribunale ha condannato, punito disciplinarmente o assolto l’accusato.
@@ -3965,7 +4142,7 @@ Art. 150
 Carcerazione di sicurezza
 
 Il tribunale può far incarcerare il condannato o l’accusato assolto per irresponsabilità
-al fine di assicurare l’esecuzione di una pena detentiva166 o di una misura.
+al fine di assicurare l’esecuzione di una pena detentiva181 o di una misura.
 Art. 151
 
 Spese e indennità
@@ -3975,37 +4152,20 @@ Spese e indennità
 spese dell’istruzione e del dibattimento sono addossate al condannato. Per
 motivi speciali il tribunale può condonarle in tutto od in parte.
 
-162
-163
-
-RS 321.0
-Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione
-della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
-(RU 2009 701; FF 2007 7545).
-164 Per. introdotto dal n. III della LF del 3 ott. 2003, in vigore dal 1° mar. 2004
-(RU 2004 921; FF 2002 6968).
-165 Nuovo testo giusta il n. III della LF del 3 ott. 2003, in vigore dal 1° mar. 2004
-(RU 2004 921; FF 2002 6968).
-166 Nuova espr. giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione
-della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
-(RU 2009 701; FF 2007 7545).
-
-57
-
-322.1
-
-Giustizia penale militare
-
 2 Il tribunale decide se e in qual misura più condannati rispondono solidalmente.
 3 Le spese possono, in tutto od in parte, essere addossate all’accusato assolto che
 
 abbia provocato o intralciato il procedimento con il proprio atteggiamento riprovevole.
 4 Le indennità ai giudici, ai membri della giustizia militare, agli interpreti e ai tradut-
 
-tori sono a carico della Confederazione.167
+tori sono a carico della Confederazione.182
 5 Il
 
 tribunale pronuncia sulle domande d’indennità secondo le norme dell’articolo 117 capoverso 3.
+
+6 Conformemente all’articolo 165a le spese procedurali possono essere addossate
+all’accusatore privato.183
+
 Art. 152
 
 Notificazione verbale della sentenza
@@ -4018,7 +4178,25 @@ leggendone il dispositivo e comunicandone i considerandi essenziali.
 nell’interesse della difesa nazionale o della sicurezza dello Stato.
 3 Il presidente informa le parti sui rimedi giuridici.
 
+180
+
+Nuovo testo giusta il n. III della LF del 3 ott. 2003, in vigore dal 1° mar. 2004
+(RU 2004 921; FF 2002 6968).
+181 Nuova espr. giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione
+della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
+(RU 2009 701; FF 2007 7545).
+182 Nuovo testo giusta il n. 4 dell’all. alla LF 18 mar. 2016, in vigore dal 1° gen. 2018
+(RU 2016 4277, 2017 2297; FF 2014 5939).
+183 Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;
+FF 2015 4945 6285).
+
+60
+
+Procedura penale militare
+
 Art. 153
+
+322.1
 
 Forma e contenuto della sentenza
 
@@ -4033,10 +4211,6 @@ in caso di condanna:
 3.
 4.
 5.
-
-167
-
-58
 
 la fattispecie,
 i fatti in cui sono stati ravvisati gli elementi del reato,
@@ -4060,16 +4234,11 @@ in caso di assoluzione secondo l’articolo 149:
 2. i fatti in cui sono stati ravvisati gli elementi della mancanza disciplinare,
 3. i motivi della misura della pena disciplinare,
 4. il dispositivo.
-Nuovo testo giusta il n. 4 dell’all. alla LF 18 mar. 2016, in vigore dal 1° gen. 2018
-(RU 2016 4277, 2017 2297; FF 2014 5939).
 
-Procedura penale militare
-
-322.1
-
-2 La sentenza contiene inoltre la decisione motivata sulle spese e indennità, se del
-caso sugli oggetti sequestrati e sulla pretesa di diritto civile della parte lesa, nonché
-l’indicazione dei rimedi giuridici.
+2 La sentenza contiene inoltre la decisione motivata sulle spese e le indennità, se del
+caso sulla revoca dei provvedimenti coercitivi adottati, sulla confisca di oggetti e di
+beni e sulla pretesa di diritto civile dell’accusatore privato, nonché l’indicazione dei
+rimedi giuridici.184
 3 La sentenza dev’essere firmata dal presidente del tribunale militare e dal segretario.
 4 Gli errori di redazione o di calcolo e le sviste di cancelleria che non influiscono sul
 
@@ -4080,17 +4249,35 @@ Notificazione di esemplari della sentenza
 
 1 Esemplari della sentenza sono notificati al difensore, per lui e per il condannato o
 
-l’assolto, alla parte lesa, all’uditore, all’uditore in capo, al Cantone d’esecuzione e ai
-destinatari designati dal Consiglio federale.
+l’assolto, all’accusatore privato185, all’uditore, all’uditore in capo, al Cantone
+d’esecuzione e ai destinatari designati dal Consiglio federale.
 2 Le sentenze contenenti fatti che debbono essere tenuti segreti nell’interesse della
 difesa nazionale o della sicurezza dello Stato sono notificate soltanto al Dipartimento
+
+184
+
+Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019
+(RU 2018 3911; FF 2015 4945 6285).
+185 Nuova espr. giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019
+(RU 2018 3911; FF 2015 4945 6285). Di detta mod. é tenuto conto nelle disp. menzionate
+nella RU.
+
+61
+
+322.1
+
+Giustizia penale militare
+
 federale della difesa, della protezione della popolazione e dello sport e all’uditore in
 capo. A richiesta, l’uditore e il difensore possono ottenere per consultazione un
 esemplare della sentenza. A richiesta, il condannato e, nella misura in cui la sentenza
-riguardi le sue pretese civili oppure possa influenzare il giudizio in merito a quest’ultime, la parte lesa saranno autorizzati a prenderne visione.168
+riguardi le sue pretese civili oppure possa influenzare il giudizio in merito a quest’ultime, l’accusatore privato saranno autorizzati a prenderne visione.186
 3 Alla pubblicazione della sentenza si applica l’articolo 125a. È pubblicato soltanto il
 
-dispositivo.169
+dispositivo.187
+4 La vittima che non si è costituita accusatore privato può chiedere una copia della
+
+sentenza.188
 
 Sezione 5: Procedura contumaciale e riapertura del procedimento
 Art. 155
@@ -4116,19 +4303,6 @@ Domanda di revoca della sentenza contumaciale; effetti
 
 giudice istruttore gli consegnano la sentenza contumaciale motivata. Il condannato
 può, entro dieci giorni, chiedere la revoca della sentenza contumaciale. La domanda
-168
-
-Nuovo testo giusta il n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di
-reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
-169 Introdotto dal n. 3 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016
-(RU 2015 3977; FF 2013 6069).
-
-59
-
-322.1
-
-Giustizia penale militare
-
 può essere presentata per scritto o con dichiarazione a verbale, senza addurne i
 motivi. Essa è ammissibile sempreché la pena non sia ancora prescritta. In questo
 caso, il presidente del tribunale militare può ordinare al giudice istruttore di completare l’istruzione preparatoria. Al termine, questi trasmette gli atti all’uditore.
@@ -4138,7 +4312,23 @@ che il presidente del tribunale militare non disponga altrimenti.
 3 Se il tribunale revoca la sentenza contumaciale, si procede al nuovo giudizio in
 
 procedura ordinaria.
+
+186
+
+Nuovo testo giusta il n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di
+reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
+187 Introdotto dal n. 3 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016
+(RU 2015 3977; FF 2013 6069).
+188 Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;
+FF 2015 4945 6285).
+
+62
+
+Procedura penale militare
+
 Art. 157
+
+322.1
 
 Rinuncia alla revoca della sentenza contumaciale
 
@@ -4178,22 +4368,33 @@ ciale né nuovo giudizio in procedura ordinaria.
 
 l’attuazione della procedura secondo l’articolo 156 in caso di entrata in Svizzera.
 
-60
-
-Procedura penale militare
-
-322.1
-
 Sezione 6:
 Procedura in caso di revoca della sospensione condizionale o di
-ripristino dell’esecuzione 170
+ripristino dell’esecuzione 189
 Art. 159
 
 Dibattimento
 
 1 Se il tribunale militare o il tribunale militare d’appello deve pronunciarsi su una
 
-revoca della sospensione condizionale (art. 40 CPM171) o un ripristino dell’esecuzione (art. 89 CP172), dev’essere svolto un dibattimento. È fatto salvo l’articolo 119 capoverso 1bis.173
+revoca della sospensione condizionale (art. 40 CPM190) o un ripristino dell’esecuzione (art. 89 CP191), dev’essere svolto un dibattimento. È fatto salvo l’articolo 119 capoverso 1bis.192
+189
+
+Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione
+della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
+(RU 2009 701; FF 2007 7545).
+190 RS 321.0
+191 RS 311.0
+192 Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione
+della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
+(RU 2009 701; FF 2007 7545).
+
+63
+
+322.1
+
+Giustizia penale militare
+
 2 Il condannato dev’essere sentito; l’uditore e il difensore propongono e motivano le
 
 proprie conclusioni. Il condannato ha l’ultima parola.
@@ -4202,76 +4403,168 @@ proprie conclusioni. Il condannato ha l’ultima parola.
 analogia.
 
 Sezione 7: ...
-Art. 160 a 162174
+Art. 160 a 162193
 
 Sezione 8: Pretese di diritto civile
-Art. 163175
+Art. 163194
 
-Principio
+Esercizio
 
-Contro l’accusato, la parte lesa può far valere dinanzi ai tribunali militari le pretese
-di diritto civile derivanti da un reato soggetto al CPM176. Entro questi limiti, essa
-esercita i diritti inerenti alla qualità di parte.
-Art. 164
+1 L’accusatore privato può far valere in via adesiva nel procedimento penale le sue
 
-Procedura
+pretese di diritto civile derivanti da un reato giudicato da un tribunale militare, per
+quanto la Confederazione non risponda dei danni in virtù dell’articolo 135 della
+legge militare del 3 febbraio 1995195 o dell’articolo 3 della legge del 14 marzo
+1958196 sulla responsabilità.
+2 L’azione civile nel procedimento penale diventa pendente in giudizio dal momento
 
-1 La
+della dichiarazione di cui all’articolo 84k capoverso 2 lettera b.
+3 Se ritira l’azione civile prima del dibattimento di primo grado, l’accusatore privato
 
-pretesa di diritto civile può essere fatta valere dall’apertura dell’istruzione
-preparatoria fino all’inizio del dibattimento. La parte lesa può proporre conclusioni
+può nuovamente promuoverla nel foro civile.
+Art. 163a197
 
-170
+Quantificazione e motivazione
 
-171
-172
-173
+1 La pretesa fatta valere nell’azione civile deve per quanto possibile essere quantifi-
 
-174
-175
-176
+cata nella dichiarazione di cui all’articolo 84k e succintamente motivata per scritto
+indicando i mezzi di prova invocati.
+2 La quantificazione e la motivazione devono avvenire al più tardi in sede di arringa.
 
-Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione
-della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
-(RU 2009 701; FF 2007 7545).
-RS 321.0
-RS 311.0
-Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione
-della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
-(RU 2009 701; FF 2007 7545).
+193
+194
+195
+196
+197
+
+64
+
 Abrogati dal n. III della LF del 3 ott. 2003, con effetto dal 1° mar. 2004 (RU 2004 921;
 FF 2002 6968).
-Nuovo testo giusta il n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di
-reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
-RS 321.0
+Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019
+(RU 2018 3911; FF 2015 4945 6285).
+RS 510.10
+RS 170.32
+Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;
+FF 2015 4945 6285).
 
-61
+Procedura penale militare
+
+Art. 163b198
+
+322.1
+
+Assunzioni di prove
+
+1 Il giudice istruttore raccoglie anche le prove necessarie al giudizio dell’azione
+
+civile, sempre che il procedimento non ne risulti ampliato o ritardato in maniera
+sostanziale.
+2 Può subordinare al versamento di un anticipo delle spese da parte dell’accusatore
+
+privato la raccolta delle prove a sostegno in primo luogo dell’azione civile.
+Art. 164199
+
+Competenza e procedura
+
+1 Il tribunale militare investito della causa penale statuisce sulla pretesa civile senza
+
+riguardo al valore litigioso.
+2 Al più tardi nella procedura dibattimentale di primo grado, all’imputato è data
+
+l’occasione di esprimersi sull’azione civile.
+3 Il tribunale militare può dapprima giudicare la fattispecie penale e trattare in segui-
+
+to le pretese civili.
+4 Se il giudizio completo delle pretese civili esigesse un dispendio sproporzionato, il
+
+tribunale militare può limitarsi a prendere una decisione di principio sull’azione
+civile e per il rimanente rinviare l’accusatore privato al tribunale civile. Per quanto
+possibile, deve però giudicare integralmente le pretese di lieve entità.
+5 Il riconoscimento dell’azione civile da parte dell’imputato è messo a verbale e
+menzionato nella decisione che conclude il procedimento.
+
+Art. 164a200
+
+Garanzia per le pretese nei riguardi dell’accusatore privato
+
+1 A istanza dell’imputato, l’accusatore privato, purché non sia vittima, deve prestare
+
+garanzie per i dispendi prevedibili causati dalle sue conclusioni sugli aspetti civili se:
+a.
+
+non ha domicilio o sede in Svizzera;
+
+b.
+
+risulta insolvibile, segnatamente se è stato dichiarato il fallimento nei suoi
+confronti, se è in corso una procedura concordataria o se vi sono attestati di
+carenza di beni;
+
+c.
+
+per altri motivi vi è da temere che le pretese dell’imputato siano seriamente
+compromesse o vanificate.
+
+2 Il presidente del tribunale decide definitivamente sull’istanza. Stabilisce l’entità
+
+della garanzia fissando un termine per prestarla.
+3 La garanzia può essere prestata in contanti oppure per il tramite di una banca o
+
+assicurazione con stabile organizzazione in Svizzera.
+4 Successivamente la garanzia può essere aumentata, ridotta o soppressa.
+198
+
+Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;
+FF 2015 4945 6285).
+199 Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019
+(RU 2018 3911; FF 2015 4945 6285).
+200 Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;
+FF 2015 4945 6285).
+
+65
 
 322.1
 
 Giustizia penale militare
 
-circa l’accertamento e l’ammontare delle sue pretese. Essa può consultare gli atti
-nella misura necessaria per l’esercizio dei suoi diritti.177
-2 La parte lesa, se ha fatto valere una pretesa di diritto civile prima del dibattimento,
-
-dev’essere convocata al medesimo. Non è tenuta però a comparire.
-3 Durante il dibattimento, la parte lesa ottiene la parola per proporre e motivare le sue
-
-conclusioni dopo l’uditore.
-4 Il tribunale militare può dapprima giudicare la fattispecie penale e trattare in segui-
-
-to le pretese civili.178
-5 Se il giudizio completo delle pretese civili esigesse un dispendio sproporzionato, il
-
-tribunale militare può limitarsi a prendere una decisione di principio sull’azione
-civile e per il rimanente rinviare la parte lesa ai tribunali civili. Per quanto possibile,
-deve però giudicare integralmente le pretese di lieve entità.179
 Art. 165
 
 Ammissibilità del giudizio
 
 Le pretese di diritto civile possono essere giudicate soltanto se l’accusato è condannato o punito dal tribunale in via disciplinare.
+Art. 165a201
+
+Spese a carico dell’accusatore privato
+
+1 All’accusatore privato possono essere addossate le spese procedurali causate dalle
+
+sue istanze in merito agli aspetti civili se:
+a.
+
+il procedimento è stato abbandonato o l’accusato assolto;
+
+b.
+
+l’accusatore privato ritira l’azione civile prima che sia chiuso il dibattimento
+di primo grado;
+
+c.
+
+l’azione civile è stata respinta o rinviata al foro civile.
+
+2 In caso di reati a querela di parte, le spese procedurali possono essere addossate al
+
+querelante, qualora per condotta temeraria o negligenza grave abbia causato l’apertura del procedimento o ne abbia intralciato lo svolgimento, oppure all’accusatore
+privato se:
+a.
+
+il procedimento è stato abbandonato o l’accusato assolto; e
+
+b.
+
+l’accusato non è tenuto a rifondere le spese giusta l’articolo 151 capoverso 3.
 
 Capitolo 3: Rimedi giuridici
 Sezione 1: Reclamo
@@ -4292,7 +4585,9 @@ Competenza
 
 Pronunciano definitivamente:
 
-177
+201
+
+66
 
 a.
 
@@ -4308,14 +4603,8 @@ c.
 il presidente del competente tribunale militare d’appello sui reclami contro le
 decisioni del presidente del tribunale militare;
 
-Nuovo testo giusta il n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di
-reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
-178 Introdotto dal n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati,
-in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
-179 Introdotto dal n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati,
-in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
-
-62
+Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;
+FF 2015 4945 6285).
 
 Procedura penale militare
 
@@ -4362,24 +4651,24 @@ Ammissibilità
 1 L’appello è ammesso contro le sentenze dei tribunali militari, eccettuate quelle
 
 contumaciali.
-2 Se è impugnata unicamente la decisione su una pretesa di diritto civile o sulle spese
+2 Se è impugnata unicamente la decisione su una pretesa di diritto civile, sulle spese
 
-e indennità, è ammesso soltanto il ricorso.
+e indennità o sulla confisca di oggetti e di beni, è ammesso soltanto il ricorso.202
 3 L’appello è inoltre ammesso contro le decisioni dei tribunali militari inerenti a una
 
-revoca della sospensione condizionale (art. 40 CPM180) o a un ripristino dell’esecuzione (art. 89 CP181).182
+revoca della sospensione condizionale (art. 40 CPM203) o a un ripristino dell’esecuzione (art. 89 CP204).205
 
-180
-181
-182
+202
 
-RS 321.0
-RS 311.0
-Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione
+Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019
+(RU 2018 3911; FF 2015 4945 6285).
+203 RS 321.0
+204 RS 311.0
+205 Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione
 della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
 (RU 2009 701; FF 2007 7545).
 
-63
+67
 
 322.1
 Art. 173
@@ -4391,9 +4680,10 @@ Legittimazione; effetto sospensivo
 1 L’appello può essere interposto dall’accusato o dal suo difensore e dall’uditore.
 
 L’uditore può ricorrere in appello anche a favore dell’accusato.
-1bis La parte lesa può interporre appello se era già parte nella procedura e nella misu-
+1bis L’accusatore privato può interporre appello se era già parte nella procedura e se
 
-ra in cui la sentenza possa influenzare il giudizio in merito alle sue pretese civili.183
+la sentenza riguarda le sue pretese civili oppure può influenzare il giudizio in merito
+a quest’ultime.206
 2 L’appello sospende l’esecuzione della sentenza.
 
 Art. 174
@@ -4404,7 +4694,7 @@ Presentazione; termine
 
 cinque giorni dalla notificazione verbale della sentenza. Esso può limitarsi a una
 parte della sentenza.
-2 Il tribunale comunica alle parti la dichiarazione d’appello.184
+2 Il tribunale comunica alle parti la dichiarazione d’appello.207
 
 Art. 175
 
@@ -4413,7 +4703,9 @@ Ritiro
 1 L’appello può essere ritirato per scritto o mediante dichiarazione a verbale, fino alla
 
 chiusura della procedura probatoria.
-2 L’accusato, o la parte lesa, che ritira l’appello sopporta di regola le spese.185
+2 L’accusato, o l’accusatore privato, che ritira l’appello sopporta di regola le spe-
+
+se.208
 3 La decisione di stralcio dal ruolo è presa dal presidente del tribunale presso cui gli
 
 atti si trovano.
@@ -4434,30 +4726,33 @@ Preparazione del dibattimento
 
 Il presidente del tribunale militare d’appello prepara il dibattimento e assegna alle
 parti un congruo termine per eventuali domande di ricusazione e proposte di prove.
-Scaduto il termine, fa circolare gli atti fra i giudici. Inoltre sono applicabili per analogia gli articoli 124 a 129.
+206
 
-183
-
-Introdotto dal n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati,
-in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
-184 Nuovo testo giusta il n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di
+Introdotto dal n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati
+(RU 1992 2465; FF 1990 II 709). Nuovo testo giusta il n. I della LF del 17 giu. 2016, in
+vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
+207 Nuovo testo giusta il n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di
 reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
-185 Nuovo testo giusta il n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di
+208 Nuovo testo giusta il n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di
 reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
 
-64
+68
 
 Procedura penale militare
 
-Art. 179
-
 322.1
 
-Mancata comparizione dell’accusato o della parte lesa186
+Scaduto il termine, fa circolare gli atti fra i giudici. Inoltre sono applicabili per analogia gli articoli 124 a 129.
+Art. 179
 
-1 Se la citazione al dibattimento non può essere notificata all’accusato, o parte lesa, o
+Mancata comparizione dell’accusato o dell’accusatore privato209
 
-se questi, senza esserne stato dispensato e sebbene debitamente citato, non si presenta, il suo appello si ha per perento un’ora dopo il termine fissato per il dibattimento.187
+1 Se
+
+la citazione al dibattimento non può essere notificata all’accusato, o
+all’accusatore privato, o se questi, senza esserne stato dispensato e sebbene debitamente citato, non si presenta, il suo appello si ha per perento un’ora dopo il termine
+fissato per il dibattimento.210
+
 2 La perenzione è revocata se il contumace rende verosimile di non aver potuto senza
 
 sua colpa ottemperare alla citazione.
@@ -4486,7 +4781,7 @@ dibattimento.
 2 Nelle arringhe, l’appellante ha per primo la parola. Se più parti hanno interposto
 
 appello, la parola è data dapprima all’uditore e da ultimo all’accusato. Ogni parte ha
-il diritto di replicare. L’accusato ha l’ultima parola.188
+il diritto di replicare. L’accusato ha l’ultima parola.211
 3 Inoltre, al dibattimento dinanzi al tribunale militare d’appello s’applicano per ana-
 
 logia gli articoli 130, 132 a 134, 135 capoverso 1, 136 a 142, 145 a 147, 148 capoverso 1, 149, 150 e 152 a 154.
@@ -4497,25 +4792,24 @@ Cognizione
 1 Il tribunale militare d’appello giudica liberamente le circostanze di fatto e di diritto
 
 della causa. Esso non è vincolato dalle conclusioni delle parti.
-2 La sentenza non può essere modificata a pregiudizio dell’accusato se l’appello è
-
-stato interposto soltanto da costui, o dall’uditore esplicitamente a suo favore.
-
-186
+209
 
 Nuovo testo giusta il n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di
 reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
-187 Nuovo testo giusta il n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di
+210 Nuovo testo giusta il n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di
 reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
-188 Nuovo testo giusta il n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di
+211 Nuovo testo giusta il n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di
 reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
 
-65
+69
 
 322.1
 
 Giustizia penale militare
 
+2 La sentenza non può essere modificata a pregiudizio dell’accusato se l’appello è
+
+stato interposto soltanto da costui, o dall’uditore esplicitamente a suo favore.
 Art. 183
 
 Spese; indennità
@@ -4526,11 +4820,15 @@ carico della Confederazione. Negli altri casi, il tribunale militare d’appello
 secondo libero apprezzamento.
 2 Nello stesso modo il tribunale decide circa l’assegnazione di una congrua indennità
 
-per le spese d’avvocato, salvo che l’accusato sia stato assistito da un difensore d’ufficio. Se l’appello è stato interposto soltanto dalla parte lesa, essa può essere condannata a rimborsare le spese alla cassa del tribunale.189
-2bis Se l’appello della parte lesa è accettato integralmente o parzialmente, il tribunale
-può assegnarle un’indennità per le spese d’avvocato nella misura in cui essa non
-abbia beneficiato del patrocinio gratuito. Il condannato può essere costretto a rimborsare le spese alla cassa del tribunale.190
+per le spese d’avvocato, salvo che l’accusato sia stato assistito da un difensore d’ufficio. Se l’appello è stato interposto soltanto dall’accusatore privato, esso può essere
+condannato a rimborsare le spese alla cassa del tribunale.212
+2bis Se l’appello dell’accusatore privato è accettato integralmente o parzialmente, il
+tribunale può assegnargli un’indennità per le spese d’avvocato nella misura in cui
+esso non abbia beneficiato del patrocinio gratuito. Il condannato può essere costretto
+a rimborsare le spese alla cassa del tribunale.213
 3 Sulle altre domande d’indennità il tribunale decide secondo l’articolo 117 capoverso 3.
+4 Conformemente all’articolo 165a le spese procedurali possono essere addossate
+all’accusatore privato.214
 
 Sezione 3: Cassazione
 Art. 184
@@ -4544,41 +4842,30 @@ a.
 le sentenze dei tribunali militari d’appello e le decisioni con le quali essi si
 dichiarano incompetenti;
 
-b.191 le decisioni dei tribunali militari d’appello inerenti a una revoca della sospensione condizionale (art. 40 CPM192) o a un ripristino dell’esecuzione
-(art. 89 CP193);
+b.215 le decisioni dei tribunali militari d’appello inerenti a una revoca della sospensione condizionale (art. 40 CPM216) o a un ripristino dell’esecuzione
+(art. 89 CP217);
 c.
 
 le sentenze contumaciali dei tribunali militari.
 
 2 Nei casi della lettera b sono applicabili per analogia gli articoli 185 a 194.
 
-Art. 185
+212
+213
+214
+215
 
-Motivi di cassazione
+216
+217
 
-1 La cassazione è pronunciata se:
-
-189
-190
-191
-
-192
-193
-
-66
-
-a.
-
-il tribunale non fu regolarmente costituito;
-
-b.
-
-il tribunale si è, a torto, dichiarato competente o incompetente;
+70
 
 Nuovo testo giusta il n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di
 reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
 Introdotto dal n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati,
 in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
+Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019
+(RU 2018 3911; FF 2015 4945 6285).
 Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione
 della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
 (RU 2009 701; FF 2007 7545).
@@ -4587,7 +4874,21 @@ RS 311.0
 
 Procedura penale militare
 
+Art. 185
+
 322.1
+
+Motivi di cassazione
+
+1 La cassazione è pronunciata se:
+
+a.
+
+il tribunale non fu regolarmente costituito;
+
+b.
+
+il tribunale si è, a torto, dichiarato competente o incompetente;
 
 c.
 
@@ -4617,10 +4918,10 @@ Legittimazione; termini
 1 La cassazione può essere chiesta dall’accusato, dal difensore e dall’uditore. Se
 
 l’uditore vi rinuncia, questo diritto spetta all’uditore in capo.
-1bis La parte lesa può chiedere la cassazione se era già parte nella procedura e nella
+1bis L’accusatore privato può chiedere la cassazione se era già parte nella procedura e
 
-misura in cui la sentenza possa influenzare il giudizio in merito alle sue pretese
-civili.194
+se la sentenza riguarda le sue pretese civili oppure può influenzare il giudizio in
+merito a quest’ultime.218
 2 Il ricorso per cassazione dev’essere annunciato per scritto al tribunale che ha giu-
 
 dicato, entro cinque giorni dalla notificazione verbale della sentenza.
@@ -4643,24 +4944,24 @@ trasmette gli atti con le memorie ed il suo eventuale rapporto al presidente del
 4 L’annuncio e il ritiro del ricorso per cassazione devono essere comunicati all’udi-
 
 tore in capo.
+218
+
+Introdotto dal n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati
+(RU 1992 2465; FF 1990 II 709). Nuovo testo giusta il n. I della LF del 17 giu. 2016, in
+vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
+
+71
+
+322.1
 Art. 188
+
+Giustizia penale militare
 
 Preparazione della deliberazione
 
 Il presidente del tribunale militare di cassazione fa circolare gli atti fra i membri del
 tribunale e prende le necessarie disposizioni per la deliberazione.
-
-194
-
-Introdotto dal n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati,
-in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
-
-67
-
-322.1
 Art. 189
-
-Giustizia penale militare
 
 Ulteriore scambio di scritti; cognizione
 
@@ -4704,12 +5005,24 @@ nale militare di cassazione.
 
 è stato presentato soltanto da costui, o esplicitamente a suo favore dall’uditore o
 dall’uditore in capo.
-Art. 193195
+Art. 193219
 
 Spese; indennità
 
 Le spese e l’indennità sono stabilite conformemente all’articolo 183.
+
+219
+
+72
+
+Nuovo testo giusta il n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di
+reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
+
+Procedura penale militare
+
 Art. 194
+
+322.1
 
 Proclamazione e notificazione della sentenza
 
@@ -4718,19 +5031,8 @@ Proclamazione e notificazione della sentenza
 parti. La comparizione è facoltativa.
 2 Per la notificazione della sentenza motivata s’applica l’articolo 154.
 
-195
-
-68
-
-Nuovo testo giusta il n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di
-reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
-
-Procedura penale militare
-
-322.1
-
 Sezione 4: Ricorso
-Art. 195196
+Art. 195220
 
 Ammissibilità
 
@@ -4761,12 +5063,15 @@ f.
 
 carcerazione ordinata al momento della comunicazione della sentenza.
 
-Art. 196197
+Art. 196221
 
 Legittimazione
 
-Il ricorso può essere interposto dall’accusato, dal suo difensore e dall’uditore. La
-parte lesa può ricorrere nei casi previsti nell’articolo 195 lettere d, e, f e g198.
+1 Il ricorso può essere interposto dall’accusato, dal suo difensore e dall’uditore.
+2 L’accusatore privato può ricorrere nei casi previsti nell’articolo 195 lettere b–e.
+3 Il terzo colpito da ordinanza di confisca può ricorrere in un caso previsto nel-
+
+l’articolo 195 lettera e.
 Art. 197
 
 Termine; procedura
@@ -4781,6 +5086,21 @@ memorie e il suo eventuale rapporto al presidente del tribunale militare di cass
 
 colo 195 lettere e e f, il tribunale militare di cassazione è vincolato dalla decisione
 sui punti penali.
+
+220
+
+Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione
+della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
+(RU 2009 701; FF 2007 7545).
+221 Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019
+(RU 2018 3911; FF 2015 4945 6285).
+
+73
+
+322.1
+
+Giustizia penale militare
+
 3 Non vi è dibattimento orale. Per contro può essere ordinato un ulteriore scambio di
 scritti.
 
@@ -4790,23 +5110,7 @@ Decisione
 
 Se accetta il ricorso, il tribunale militare di cassazione può rinviare la causa per
 nuova decisione al tribunale di precedente istanza, o decidere lui stesso nel merito.
-
-196
-
-Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione
-della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
-(RU 2009 701; FF 2007 7545).
-197 Nuovo testo giusta il n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di
-reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
-198 Questa lett. é ora abrogata.
-
-69
-
-322.1
-
-Giustizia penale militare
-
-Art. 199199
+Art. 199222
 
 Spese; indennità
 
@@ -4843,13 +5147,27 @@ e.
 sono state violate le norme in materia di astensione o ricusazione e questa
 violazione non ha potuto essere invocata precedentemente;
 
-f.200 La Corte europea dei diritti dell’uomo o il Comitato dei Ministri del Consiglio d’Europa ha accolto un ricorso individuale per violazione della Convenzione del 4 novembre 1950201 per la salvaguardia dei diritti dell’uomo e delle
+f.223 La Corte europea dei diritti dell’uomo o il Comitato dei Ministri del Consiglio d’Europa ha accolto un ricorso individuale per violazione della Convenzione del 4 novembre 1950224 per la salvaguardia dei diritti dell’uomo e delle
 libertà fondamentali o dei suoi protocolli e la riparazione è possibile soltanto
 mediante una revisione; in tal caso, la domanda di revisione deve essere presentata entro 90 giorni dalla notificazione della decisione delle autorità europee da parte dell’Ufficio federale di giustizia.
 2 Scaduto il termine di prescrizione, la revisione a pregiudizio dell’accusato assolto o
 
 del condannato è esclusa.
+222
+
+Nuovo testo giusta il n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di
+reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
+223 Introdotta dal n. 16 dell’all. alla LF del 4 ott. 1991, in vigore dal 15 feb. 1992
+(RU 1992 288 337 art. 2 cpv. 1 lett. i; FF 1991 II 413).
+224 RS 0.101
+
+74
+
+Procedura penale militare
+
 Art. 201
+
+322.1
 
 Pretese di diritto civile
 
@@ -4857,23 +5175,9 @@ Pretese di diritto civile
 
 a.
 
-199
-
 nei casi previsti dall’articolo 200 lettere b a e;
 
-Nuovo testo giusta il n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di
-reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
-200 Introdotta dal n. 16 dell’all. alla LF del 4 ott. 1991, in vigore dal 15 feb. 1992
-(RU 1992 288 337 art. 2 cpv. 1 lett. i; FF 1991 II 413).
-201 RS 0.101
-
-70
-
-Procedura penale militare
-
 b.
-
-322.1
 
 nei casi in cui non sono stati prodotti al tribunale fatti o elementi di prova di
 carattere decisivo, tali da determinare una valutazione diversa della pretesa di
@@ -4892,14 +5196,15 @@ a.
 
 l’uditore;
 
-b.202 il condannato o, dopo la sua morte, i suoi parenti od affini in linea ascendente e discendente, i suoi fratelli e sorelle ed il coniuge o il partner registrato;
+b.225 il condannato o, dopo la sua morte, i suoi parenti od affini in linea ascendente e discendente, i suoi fratelli e sorelle ed il coniuge o il partner registrato;
 c.
 
 il rappresentante legale del condannato;
 
-d.203 la parte lesa, se era già parte nella procedura e nella misura in cui la sentenza
-riguardi le sue pretese civili oppure possa influenzare il giudizio in merito a
-quest’ultime.
+d.226 l’accusatore privato, se era già parte nella procedura e nella misura in cui la
+sentenza riguardi le sue pretese civili oppure possa influenzare il giudizio in
+merito a quest’ultime;
+e.227 il terzo colpito da una confisca.
 Art. 203
 
 Domanda; effetto sospensivo
@@ -4909,7 +5214,7 @@ Domanda; effetto sospensivo
 cassazione.
 2 Essa deve indicare i motivi e le prove che la giustificano.
 3 Essa sospende l’esecuzione della sentenza soltanto se il presidente lo ordini.
-4 …204
+4 …228
 
 Art. 204
 
@@ -4917,28 +5222,29 @@ Difesa d’ufficio
 
 Se la domanda di revisione non sembra a priori avere esito negativo, il presidente del
 tribunale militare di cassazione può designare un difensore d’ufficio per il completamento della domanda e per la procedura ulteriore.
+225
+
+Nuovo testo giusta il n. 23 dell’all. alla L del 18 giu. 2004 sull’unione domestica
+registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+226 Nuovo testo giusta il n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di
+reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
+227 Introdotta dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;
+FF 2015 4945 6285).
+228 Abrogato dal n. II della LF del 20 mar. 1992, con effetto dal 1° set. 1992 (RU 1992 1679;
+FF 1991 II 1216, IV 173).
+
+75
+
+322.1
 Art. 205
+
+Giustizia penale militare
 
 Altre indagini
 
 Se lo ritiene necessario, il presidente del tribunale militare di cassazione procede ad
 altre indagini o ne incarica un membro del tribunale o il giudice istruttore.
-
-202
-
-Nuovo testo giusta il n. 23 dell’all. alla L del 18 giu. 2004 sull’unione domestica
-registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-203 Nuovo testo giusta il n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di
-reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
-204 Abrogato dal n. II della LF del 20 mar. 1992, con effetto dal 1° set. 1992 (RU 1992 1679;
-FF 1991 II 1216, IV 173).
-
-71
-
-322.1
 Art. 206
-
-Giustizia penale militare
 
 Forza di cosa giudicata della sentenza impugnata
 
@@ -4982,7 +5288,14 @@ Art. 210
 Forza di cosa giudicata
 
 La sentenza acquista forza di cosa giudicata quando il termine d’appello o di cassazione è decorso inutilizzato o la domanda è stata ritirata o respinta.
-Art. 211205
+
+76
+
+Procedura penale militare
+
+Art. 211229
+
+322.1
 
 Cantone d’esecuzione
 
@@ -4990,63 +5303,45 @@ Cantone d’esecuzione
 2 Il Consiglio federale designa il Cantone d’esecuzione per le persone non domi-
 
 ciliate in Svizzera.
-205
-
-72
-
-Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione
-della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
-(RU 2009 701; FF 2007 7545).
-
-Procedura penale militare
-
-Art. 212206
-
-322.1
+Art. 212230
 
 Esecuzione delle pene e delle misure
 
 1 Il Cantone d’esecuzione è incaricato dell’esecuzione delle pene detentive, delle
 
-pene pecuniarie, delle multe e delle misure.207 È fatta salva l’esecuzione militare
-delle pene detentive giusta l’articolo 34b CPM208.
+pene pecuniarie, delle multe e delle misure.231 È fatta salva l’esecuzione militare
+delle pene detentive giusta l’articolo 34b CPM232.
 2 Il ricavo delle pene pecuniarie, delle multe e delle confische spetta al Cantone che
 
 ha proceduto alla riscossione o alla confisca. È fatto salvo l’articolo 53 CPM.
-Art. 213209
+Art. 213233
 Art. 214
 
 Riscossione delle spese di giustizia
 
 Le spese addossate al condannato sono riscosse secondo le norme stabilite per l’esecuzione delle sentenze dei tribunali ordinari. Esse non possono essere commutate in
 carcerazione.
-Art. 215210
+Art. 215234
 
 Spese d’esecuzione; diritto di regresso
 
 1 Le spese d’esecuzione di pene e misure sono sopportate dai Cantoni.
-2 Per le spese d’esecuzione delle misure previste dagli articoli 56–65 CP211, i Cantoni hanno diritto di regresso nei confronti delle persone che ne sono oggetto.212
+2 Per le spese d’esecuzione delle misure previste dagli articoli 56–65 CP235, i Cantoni hanno diritto di regresso nei confronti delle persone che ne sono oggetto.236
 
-Capitolo 5: Procedimenti penali contro stranieri
-Art. 216
+229
 
-Convenzioni di Ginevra
+230
 
-Nel caso di procedimenti penali promossi in tempo di guerra contro stranieri, sono
-riservate le disposizioni delle convenzioni di Ginevra per la protezione delle vittime
-della guerra213 che derogano alla presente legge.
+231
+232
+233
+234
+235
+236
 
-206
-
-207
-208
-209
-210
-211
-212
-
-213
-
+Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione
+della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
+(RU 2009 701; FF 2007 7545).
 Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione
 della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
 (RU 2009 701; FF 2007 7545).
@@ -5061,14 +5356,22 @@ RS 311.0
 Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione
 della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
 (RU 2009 701; FF 2007 7545).
-RS 0.518.12, 0.518.221, 0.518.23, 0.518.42, 0.518.51
 
-73
+77
 
 322.1
-Art. 217
 
 Giustizia penale militare
+
+Capitolo 5: Procedimenti penali contro stranieri
+Art. 216
+
+Convenzioni di Ginevra
+
+Nel caso di procedimenti penali promossi in tempo di guerra contro stranieri, sono
+riservate le disposizioni delle convenzioni di Ginevra per la protezione delle vittime
+della guerra237 che derogano alla presente legge.
+Art. 217
 
 Deroga ai minimi di pena
 
@@ -5087,7 +5390,7 @@ Art. 219
 Abrogazione
 
 L’organizzazione giudiziaria e procedura penale per l’armata federale, del 28 giugno
-1889214, è abrogata.
+1889238, è abrogata.
 Art. 220
 
 Diritto transitorio
@@ -5102,6 +5405,45 @@ tribunali militari d’appello.
 3 La durata delle funzioni dei giudici e dei giudici supplenti dei tribunali militari in
 
 carica sotto l’impero del diritto previgente scade con l’entrata in vigore della presente legge.
+Art. 220a239
+
+Disposizioni transitorie della modifica del 17 giugno 2016
+
+1I
+
+procedimenti pendenti al momento dell’entrata in vigore della modifica del
+17 giugno 2016 sono continuati secondo il nuovo diritto, in quanto le disposizioni
+del presente articolo non prevedano altrimenti.
+
+237
+238
+239
+
+78
+
+RS 0.518.12, 0.518.221, 0.518.23, 0.518.42, 0.518.51
+[CS 3 433; RU 1951 435 n. II, 1968 228 n. III]
+Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;
+FF 2015 4945 6285).
+
+Procedura penale militare
+
+322.1
+
+2 Gli atti procedurali disposti o eseguiti prima dell’entrata in vigore della presente
+modifica mantengono la loro validità.
+3 Se all’entrata in vigore della presente modifica la procedura probatoria dibattimen-
+
+tale è già chiusa, la procedura di prima istanza è continuata secondo il diritto previgente.
+4 Se è già stata emanata una decisione prima dell’entrata in vigore della presente
+
+modifica, i ricorsi sono giudicati secondo il diritto previgente. Se l’autorità superiore
+rinvia il procedimento a quella inferiore per nuovo giudizio, si applica il nuovo
+diritto.
+5 All’opposizione contro i decreti d’accusa si applica per analogia il capoverso 4.
+6 Ai ricorsi contro decisioni emanate dopo l’entrata in vigore della presente modifica
+
+si applica in ogni caso il nuovo diritto.
 Art. 221
 
 Referendum e entrata in vigore
@@ -5109,242 +5451,258 @@ Referendum e entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 1980215
+Data dell’entrata in vigore: 1° gennaio 1980240
 
-214
-215
+240
 
-74
-
-[CS 3 433; RU 1951 435 n. II, 1968 228 n. III]
 DCF dell’11 lug. 1979.
 
-Procedura penale militare
+79
 
 322.1
+
+Giustizia penale militare
 
 Indice
 
 Titolo primo: Organizzazione giudiziaria
 Capitolo 1: Principio
-Indipendenza ...................................................................................Art. 1
+Indipendenza .................................................................................. Art. 1
 
 Capitolo 2: Giustizia militare
-Incorporazione nella giustizia militare ...........................................Art. 2
-........................................................................................................Art. 3
-Funzioni ..........................................................................................Art. 4
+Incorporazione nella giustizia militare .......................................... Art. 2
+Abrogato ........................................................................................ Art. 3
+Funzioni ......................................................................................... Art. 4
 
 Capitolo 3: Autorità penali
 Sezione 1: Autorità di perseguimento penale
-Giudice istruttore ..........................................................................Art. 4a
-Uditore ..........................................................................................Art. 4b
-Numero e organizzazione ............................................................. Art. 4c
+Giudice istruttore ......................................................................... Art. 4a
+Uditore ......................................................................................... Art. 4b
+Numero e organizzazione .............................................................Art. 4c
 
 Sezione 1a: Tribunali militari
-Competenza per materia .................................................................Art. 5
-Numero dei tribunali; lingue...........................................................Art. 6
-Nomina dei giudici .........................................................................Art. 7
-Composizione .................................................................................Art. 8
+Competenza per materia ................................................................ Art. 5
+Numero dei tribunali; lingue .......................................................... Art. 6
+Nomina dei giudici ........................................................................ Art. 7
+Composizione ................................................................................ Art. 8
 
 Sezione 2: Tribunali militari d’appello
-Competenza per materia .................................................................Art. 9
-Numero dei tribunali; lingue.........................................................Art. 10
-Nomina dei giudici; requisiti ........................................................Art. 11
-Composizione ...............................................................................Art. 12
+Competenza per materia ................................................................ Art. 9
+Numero dei tribunali; lingue ........................................................ Art. 10
+Nomina dei giudici; requisiti ....................................................... Art. 11
+Composizione .............................................................................. Art. 12
 
 Sezione 3: Tribunale militare di cassazione
-Competenza per materia ...............................................................Art. 13
-Nomina dei giudici; requisiti ........................................................Art. 14
-Composizione ...............................................................................Art. 15
-Giuramento e promessa solenne .................................................Art. 15a
+Competenza per materia .............................................................. Art. 13
+Nomina dei giudici; requisiti ....................................................... Art. 14
+Composizione .............................................................................. Art. 15
+Giuramento e promessa solenne ................................................ Art. 15a
 
 Capitolo 4: Uditore in capo
-Funzione .......................................................................................Art. 16
-Nomina; grado ..............................................................................Art. 17
+Funzione ...................................................................................... Art. 16
+Nomina; grado ............................................................................. Art. 17
 
 Capitolo 5: Assistenza giudiziaria
-Principi..........................................................................................Art. 18
-Comunicazione degli atti ..............................................................Art. 19
-75
+Principi ......................................................................................... Art. 18
+Comunicazione degli atti ............................................................. Art. 19
+80
+
+Procedura penale militare
 
 322.1
 
-Giustizia penale militare
-
-Ammissibilità dell’assistenza ...................................................... Art. 20
-Controversie ................................................................................. Art. 21
-Operazioni provvisionali delle autorità penali militari ................ Art. 22
-Operazioni provvisionali delle autorità penali ordinarie ............. Art. 23
-Citazione di un militare davanti a un tribunale ordinario ............ Art. 24
-Gratuità ........................................................................................ Art. 25
+Ammissibilità dell’assistenza .......................................................Art. 20
+Controversie..................................................................................Art. 21
+Operazioni provvisionali delle autorità penali militari .................Art. 22
+Operazioni provvisionali delle autorità penali ordinarie ..............Art. 23
+Citazione di un militare davanti a un tribunale ordinario .............Art. 24
+Gratuità .........................................................................................Art. 25
 
 Titolo secondo: Procedura
 Capitolo 1: Disposizioni generali
 Sezione 1: Foro
-Principio ....................................................................................... Art. 26
-a 29............................................................................................... Art. 27
-Foro in caso di più reati e di correità ........................................... Art. 30
-Foro speciale ................................................................................ Art. 31
-Conflitto di giurisdizione ............................................................. Art. 32
+Principio........................................................................................Art. 26
+Abrohati ................................................................................ Art. 27 a 29
+Foro in caso di più reati e di correità ............................................Art. 30
+Foro speciale .................................................................................Art. 31
+Conflitto di giurisdizione ..............................................................Art. 32
 
 Sezione 2: Astensione e ricusazione
-Astensione obbligatoria ............................................................... Art. 33
-Ricusazione facoltativa ................................................................ Art. 34
-Avviso obbligatorio ..................................................................... Art. 35
-Domanda di ricusazione .............................................................. Art. 36
-Decisione ..................................................................................... Art. 37
+Astensione obbligatoria ................................................................Art. 33
+Ricusazione facoltativa .................................................................Art. 34
+Avviso obbligatorio ......................................................................Art. 35
+Domanda di ricusazione ...............................................................Art. 36
+Decisione ......................................................................................Art. 37
 
 Sezione 3: Processi verbali
-Contenuto e forma ....................................................................... Art. 38
-Dibattimento ................................................................................ Art. 39
-Ispezioni e perquisizioni domiciliari ........................................... Art. 40
-Sequestro e messa al sicuro ......................................................... Art. 41
+Contenuto e forma ........................................................................Art. 38
+Dibattimento .................................................................................Art. 39
+Ispezioni e perquisizioni domiciliari ............................................Art. 40
+Sequestro e messa al sicuro ..........................................................Art. 41
 
 Sezione 4: Decisioni e atti
-Decisioni ...................................................................................... Art. 42
-Gestione degli atti ........................................................................ Art. 43
-Restituzione di documenti ........................................................... Art. 44
-Consultazione degli atti ............................................................... Art. 45
+Decisioni .......................................................................................Art. 42
+Gestione degli atti .........................................................................Art. 43
+Restituzione di documenti ............................................................Art. 44
+Consultazione degli atti ................................................................Art. 45
 
 Sezione 5: Termini
-Computo, osservanza e proroga ................................................... Art. 46
-Restituzione ................................................................................. Art. 47
+Computo, osservanza e proroga....................................................Art. 46
+Restituzione ..................................................................................Art. 47
 
 Sezione 6: Pubblicità e polizia delle sedute
-Pubblicità ..................................................................................... Art. 48
+Pubblicità ......................................................................................Art. 48
 
-76
-
-Procedura penale militare
-
-322.1
-
-Polizia delle sedute .......................................................................Art. 49
-Locali per le sedute; organi d’esecuzione.....................................Art. 50
-
-Sezione 7: Interrogatorio dell’imputato; salvacondotto
-Citazione .......................................................................................Art. 51
-Esecuzione ....................................................................................Art. 52
-Salvacondotto ...............................................................................Art. 53
-
-Sezione 8: Fermo; arresto provvisorio; carcerazione
-preventiva e di sicurezza
-Disposizioni generali in merito al fermo ......................................Art. 54
-Fermo di polizia ..........................................................................Art. 54a
-Arresto provvisorio .......................................................................Art. 55
-Durata dell’arresto provvisorio ...................................................Art. 55a
-Carcerazione preventiva e di sicurezza ........................................Art. 56
-Ordine di arresto ...........................................................................Art. 57
-Ricerca dell’imputato ...................................................................Art. 58
-Primo interrogatorio; durata della carcerazione ...........................Art. 59
-Carcerazione di sicurezza dopo la condanna ................................Art. 60
-Restrizioni della libertà .................................................................Art. 61
-
-Sezione 9: Provvedimenti istruttori
-Ordine di procedere ......................................................................Art. 62
-Sequestro ......................................................................................Art. 63
-Consegna di oggetti e beni sequestrati .........................................Art. 64
-Esame corporale, prelievo del sangue, accertamento dello
-stato mentale .................................................................................Art. 65
-Perquisizione domiciliare e personale ..........................................Art. 66
-Segreto privato o professionale ....................................................Art. 67
-Restituzione o realizzazione degli oggetti e dei beni
-sequestrati .....................................................................................Art. 68
-Autopsia, esumazione ...................................................................Art. 69
-
-Sezione 10: Sorveglianza della corrispondenza postale e
-del traffico delle telecomunicazioni
-Condizioni ....................................................................................Art. 70
-Impiego di apparecchi tecnici speciali di sorveglianza del
-traffico delle telecomunicazioni ............................................... Art. 70bis
-Impiego di programmi informatici speciali di sorveglianza
-del traffico delle telecomunicazioni ......................................... Art. 70ter
-Requisiti dei programmi informatici speciali di
-sorveglianza del traffico delle telecomunicazioni ................ Art. 70quater
-77
+81
 
 322.1
 
 Giustizia penale militare
 
-Oggetto della sorveglianza ........................................................ Art. 70a
-Salvaguardia del segreto professionale ...................................... Art. 70b
-Obbligo d’approvazione e autorizzazione di massima ...............Art. 70c
-Identificazione degli utenti, localizzazione e caratteristiche
-tecniche della corrispondenza .................................................... Art. 70d
-Procedura di approvazione .........................................................Art. 70e
-Fine della sorveglianza ............................................................... Art. 70f
-Risultati non utilizzati ottenuti nell’ambito di una
-sorveglianza approvata .............................................................. Art. 70g
-Utilizzabilità dei risultati provenienti da una sorveglianza
-non approvata............................................................................. Art. 70h
-Reperti casuali ............................................................................ Art. 70i
-Comunicazione ........................................................................... Art. 70j
-Reclamo ......................................................................................Art. 70k
+Polizia delle sedute ...................................................................... Art. 49
+Locali per le sedute; organi d’esecuzione .................................... Art. 50
 
-Sezione 10a: Sorveglianza con strumenti tecnici di
-sorveglianza
-Impiego di apparecchi tecnici di sorveglianza............................. Art. 71
-Scopo dell’impiego .................................................................... Art. 71a
-Condizioni ed esecuzione .......................................................... Art. 71b
-Reclamo ......................................................................................Art. 71c
-...................................................................................................... Art 72
-................................................................................................... Art. 72a
+Sezione 7: Interrogatorio dell’imputato; salvacondotto
+Citazione ...................................................................................... Art. 51
+Esecuzione ................................................................................... Art. 52
+Salvacondotto .............................................................................. Art. 53
 
-Sezione 10b: Inchiesta mascherata
-Definizione .................................................................................. Art. 73
-Condizioni.................................................................................. Art. 73a
-Requisiti degli agenti infiltrati ................................................... Art. 73b
-Identità fittizia e garanzia dell’anonimato ..................................Art. 73c
-Procedura di approvazione ........................................................ Art. 73d
-Istruzioni prima dell’intervento ..................................................Art. 73e
-Persona di contatto ...................................................................... Art. 73f
-Obblighi dell’agente infiltrato ................................................... Art. 73g
-Limiti dell’intervento ................................................................. Art. 73h
-Intervento in occasione del perseguimento di reati contro la
-legge sugli stupefacenti............................................................... Art. 73i
-Importi necessari alla conclusione di una transazione
-fittizia .......................................................................................... Art. 73j
-Reperti casuali ............................................................................Art. 73k
-Fine dell’intervento ..................................................................... Art. 73l
-Comunicazione ......................................................................... Art. 73m
-78
+Sezione 8: Fermo; arresto provvisorio; carcerazione
+preventiva e di sicurezza
+Disposizioni generali in merito al fermo ..................................... Art. 54
+Fermo di polizia ......................................................................... Art. 54a
+Arresto provvisorio ...................................................................... Art. 55
+Durata dell’arresto provvisorio .................................................. Art. 55a
+Carcerazione preventiva e di sicurezza........................................ Art. 56
+Ordine di arresto .......................................................................... Art. 57
+Ricerca dell’imputato................................................................... Art. 58
+Primo interrogatorio; durata della carcerazione .......................... Art. 59
+Carcerazione di sicurezza dopo la condanna ............................... Art. 60
+Restrizioni della libertà ................................................................ Art. 61
+
+Sezione 9: Provvedimenti istruttori
+Ordine di procedere ..................................................................... Art. 62
+Sequestro...................................................................................... Art. 63
+Consegna di oggetti e beni sequestrati......................................... Art. 64
+Esame corporale, prelievo del sangue, accertamento dello
+stato mentale ................................................................................ Art. 65
+Perquisizione domiciliare e personale ......................................... Art. 66
+Segreto privato o professionale ................................................... Art. 67
+Restituzione o realizzazione degli oggetti e dei beni
+sequestrati .................................................................................... Art. 68
+Autopsia, esumazione .................................................................. Art. 69
+
+Sezione 10: Sorveglianza della corrispondenza postale e
+del traffico delle telecomunicazioni
+Condizioni.................................................................................... Art. 70
+Impiego di apparecchi tecnici speciali di sorveglianza del
+traffico delle telecomunicazioni ............................................... Art. 70bis
+Impiego di programmi informatici speciali di sorveglianza
+del traffico delle telecomunicazioni.......................................... Art. 70ter
+Requisiti dei programmi informatici speciali di
+sorveglianza del traffico delle telecomunicazioni ................ Art. 70quater
+82
 
 Procedura penale militare
 
 322.1
 
+Oggetto della sorveglianza .........................................................Art. 70a
+Salvaguardia del segreto professionale.......................................Art. 70b
+Obbligo d’approvazione e autorizzazione di massima ............... Art. 70c
+Identificazione degli utenti, localizzazione e caratteristiche
+tecniche della corrispondenza .....................................................Art. 70d
+Procedura di approvazione ......................................................... Art. 70e
+Fine della sorveglianza ............................................................... Art. 70f
+Risultati non utilizzati ottenuti nell’ambito di una
+sorveglianza approvata ...............................................................Art. 70g
+Utilizzabilità dei risultati provenienti da una sorveglianza
+non approvata .............................................................................Art. 70h
+Reperti casuali ............................................................................ Art. 70i
+Comunicazione ........................................................................... Art. 70j
+Reclamo ...................................................................................... Art. 70k
+
+Sezione 10a: Sorveglianza con strumenti tecnici di
+sorveglianza
+Impiego di apparecchi tecnici di sorveglianza .............................Art. 71
+Scopo dell’impiego .....................................................................Art. 71a
+Condizioni ed esecuzione ...........................................................Art. 71b
+Reclamo ...................................................................................... Art. 71c
+Abrogati ............................................................................... Art 72 e 72a
+
+Sezione 10b: Inchiesta mascherata
+Definizione ...................................................................................Art. 73
+Condizioni ..................................................................................Art. 73a
+Requisiti degli agenti infiltrati ....................................................Art. 73b
+Identità fittizia e garanzia dell’anonimato .................................. Art. 73c
+Procedura di approvazione .........................................................Art. 73d
+Istruzioni prima dell’intervento .................................................. Art. 73e
+Persona di contatto...................................................................... Art. 73f
+Obblighi dell’agente infiltrato ....................................................Art. 73g
+Limiti dell’intervento..................................................................Art. 73h
+Intervento in occasione del perseguimento di reati contro la
+legge sugli stupefacenti .............................................................. Art. 73i
+Importi necessari alla conclusione di una transazione
+fittizia .......................................................................................... Art. 73j
+Reperti casuali ............................................................................ Art. 73k
+Fine dell’intervento..................................................................... Art. 73l
+Comunicazione .......................................................................... Art. 73m
 Reclamo ......................................................................................Art. 73n
+83
+
+322.1
+
+Giustizia penale militare
 
 Sezione 10c: Indagine in incognito
-Definizione .................................................................................Art. 73o
-Condizioni ..................................................................................Art. 73p
-Requisiti degli agenti in incognito ed esecuzione ......................Art. 73q
+Definizione ................................................................................ Art. 73o
+Condizioni.................................................................................. Art. 73p
+Requisiti degli agenti in incognito ed esecuzione...................... Art. 73q
 Fine e comunicazione ................................................................. Art. 73r
 
 Sezione 11: Testimoni e persone informate sui fatti
-Obbligo di testimoniare ................................................................Art. 74
-Diritto di non deporre ...................................................................Art. 75
-Avviso al testimone ......................................................................Art. 76
-Segreto di servizio e d’ufficio ......................................................Art. 77
-Citazione .......................................................................................Art. 78
-Interrogatorio ................................................................................Art. 79
-Condizioni personali .....................................................................Art. 80
-Mancata comparizione ..................................................................Art. 81
-Rifiuto illecito di testimoniare ......................................................Art. 82
-Indennità .......................................................................................Art. 83
-Persone chiamate a dare informazioni ..........................................Art. 84
+Obbligo di testimoniare ............................................................... Art. 74
+Diritto di non deporre .................................................................. Art. 75
+Avviso al testimone ..................................................................... Art. 76
+Segreto di servizio e d’ufficio...................................................... Art. 77
+Citazione ...................................................................................... Art. 78
+Interrogatorio ............................................................................... Art. 79
+Condizioni personali .................................................................... Art. 80
+Mancata comparizione ................................................................. Art. 81
+Rifiuto illecito di testimoniare ..................................................... Art. 82
+Indennità ...................................................................................... Art. 83
+Persone chiamate a dare informazioni ......................................... Art. 84
 
-Sezione 11a: Vittima e congiunti della vittima
-Principio......................................................................................Art. 84a
-Informazione della vittima e comunicazione..............................Art. 84b
-Protezione della personalità della vittima ................................... Art. 84c
-Vittime di reati contro l’integrità sessuale ..................................Art. 84d
-Assistenza e facoltà di non rispondere ....................................... Art. 84e
-Diritti procedurali ....................................................................... Art. 84f
-Pretese civili ...............................................................................Art. 84g
-Misure speciali per la protezione dei minorenni ........................Art. 84h
-Abbandono del procedimento..................................................... Art. 84i
+Sezione 11a: Parte lesa
+................................................................................................... Art. 84a
+
+Sezione 11b: Vittima e congiunti della vittima
+Definizioni .............................................................................. Art. 84abis
+Principi .................................................................................... Art. 84ater
+Informazione della vittima e annuncio dei casi ......................... Art. 84b
+Protezione della personalità della vittima ...................................Art. 84c
+Vittime di reati contro l’integrità sessuale ................................. Art. 84d
+Assistenza e facoltà di non rispondere........................................Art. 84e
+Abrogato ..................................................................................... Art. 84f
+Pretese civili............................................................................... Art. 84g
+Misure speciali per la protezione dei minorenni........................ Art. 84h
+Abbandono del procedimento ..................................................... Art. 84i
+
+Sezione 11c: Accusatore privato
+Definizione, condizioni e diritti procedurali ............................... Art. 84j
+Forma e contenuto della dichiarazione .......................................Art. 84k
+Rinuncia e ritiro .......................................................................... Art. 84l
+Aventi causa.............................................................................. Art. 84m
+Posizione giuridica..................................................................... Art. 84n
+Esclusione della legittimazione a ricorrere ................................ Art. 84o
+84
+
+Procedura penale militare
+
+322.1
+
+Sezione 11d: Terzi colpiti da una confisca
+....................................................................................................Art. 84p
 
 Sezione 12: Periti
 Periti..............................................................................................Art. 85
@@ -5355,43 +5713,43 @@ Obbligo di accettare il mandato ................................................
 Comportamento indebito ..............................................................Art. 90
 Presentazione della perizia ...........................................................Art. 91
 Nuova perizia ................................................................................Art. 92
-79
+Indennità .......................................................................................Art. 93
+
+Sezione 13: Ispezione
+......................................................................................................Art. 94
+
+Sezione 14: Interpreti e traduttori
+Incarico .........................................................................................Art. 95
+Obbligo del segreto .......................................................................Art. 96
+Conseguenze penali in caso di falsa traduzione ...........................Art. 97
+Astensione e ricusazione ..............................................................Art. 98
+
+Sezione 14a: Protezione dei partecipanti al procedimento
+Principio......................................................................................Art. 98a
+Garanzia della tutela dell’anonimato 1. Condizioni ...................Art. 98b
+2. Procedura ................................................................................ Art. 98c
+3. Misure .....................................................................................Art. 98d
+
+Sezione 15: Difensori
+Ammissione; dovere .....................................................................Art. 99
+
+Capitolo 2: Svolgimento della procedura
+Sezione 1: Misure preliminari
+Misure della truppa .....................................................................Art. 100
+Competenza ad ordinare l’assunzione preliminare delle
+prove e l’istruzione preparatoria .................................................Art. 101
+Presupposti e scopo dell’assunzione preliminare delle
+prove ...........................................................................................Art. 102
+Presupposti e scopo dell’istruzione preparatoria ........................Art. 103
+Procedura nell’assunzione preliminare delle prove ....................Art. 104
+Ordine di inchiesta ......................................................................Art. 105
+85
 
 322.1
 
 Giustizia penale militare
 
-Indennità ...................................................................................... Art. 93
-
-Sezione 13: Ispezione
-..................................................................................................... Art. 94
-
-Sezione 14: Interpreti e traduttori
-Incarico ........................................................................................ Art. 95
-Obbligo del segreto ...................................................................... Art. 96
-Conseguenze penali in caso di falsa traduzione .......................... Art. 97
-Astensione e ricusazione.............................................................. Art. 98
-
-Sezione 14a: Protezione dei partecipanti al procedimento
-Principio ..................................................................................... Art. 98a
-Garanzia della tutela dell’anonimato 1. Condizioni .................. Art. 98b
-2. Procedura ................................................................................Art. 98c
-3. Misure .................................................................................... Art. 98d
-
-Sezione 15: Difensori
-Ammissione; dovere .................................................................... Art. 99
-
-Capitolo 2: Svolgimento della procedura
-Sezione 1: Misure preliminari
-Misure della truppa .................................................................... Art. 100
-Competenza ad ordinare l’assunzione preliminare delle
-prove e l’istruzione preparatoria ................................................ Art. 101
-Presupposti e scopo dell’assunzione preliminare delle
-prove .......................................................................................... Art. 102
-Presupposti e scopo dell’istruzione preparatoria ....................... Art. 103
-Procedura nell’assunzione preliminare delle prove ................... Art. 104
-Ordine di inchiesta ..................................................................... Art. 105
-e 107........................................................................................... Art. 106
+Abrogati ............................................................................Art. 106 e 107
 Esecuzione ................................................................................. Art. 108
 Patrocinio ................................................................................... Art. 109
 Diritti del difensore .................................................................... Art. 110
@@ -5403,40 +5761,41 @@ Atto d’accusa ................................................................
 Desistenza dal procedimento e pronuncia di una pena
 disciplinare ................................................................................. Art. 116
 Spese e indennità ....................................................................... Art. 117
-80
+Ricorso al tribunale militare e ricorso disciplinare .................... Art. 118
+
+Sezione 2: Decreto d’accusa
+Presupposti ................................................................................. Art. 119
+Forma e contenuto ..................................................................... Art. 120
+Notificazione.............................................................................. Art. 121
+Opposizione ............................................................................... Art. 122
+Esecutorietà; ritiro dell’opposizione .......................................... Art. 123
+
+Sezione 3: Atti preparatori per il dibattimento
+Luogo e data del dibattimento ................................................... Art. 124
+Citazione dell’accusato .............................................................. Art. 125
+Pubblicazione ........................................................................... Art. 125a
+Giudici supplenti ........................................................................ Art. 126
+Difesa ......................................................................................... Art. 127
+Assunzioni di prove ................................................................... Art. 128
+Assunzione anticipata delle prove ............................................. Art. 129
+
+Sezione 4: Dibattimento e sentenza
+Partecipazione ............................................................................ Art. 130
+Mancata comparizione dell’accusato ......................................... Art. 131
+Mancata comparizione di testimoni ........................................... Art. 132
+Assenza del difensore o di un perito .......................................... Art. 133
+Partecipazione dell’accusatore privato e di terzi ..................... Art. 133a
+Apertura del dibattimento .......................................................... Art. 134
+Accertamento dell’identità; lettura dell’atto di accusa .............. Art. 135
+Liquidazione d’opposizioni; incompetenza del tribunale .......... Art. 136
+Interrogatorio dell’accusato ....................................................... Art. 137
+Produzione di elementi probatori; esame dei testimoni ............. Art. 138
+86
 
 Procedura penale militare
 
 322.1
 
-Ricorso al tribunale militare e ricorso disciplinare .....................Art. 118
-
-Sezione 2: Decreto d’accusa
-Presupposti..................................................................................Art. 119
-Forma e contenuto ......................................................................Art. 120
-Notificazione ..............................................................................Art. 121
-Opposizione ................................................................................Art. 122
-Esecutorietà; ritiro dell’opposizione...........................................Art. 123
-
-Sezione 3: Atti preparatori per il dibattimento
-Luogo e data del dibattimento ....................................................Art. 124
-Citazione dell’accusato ...............................................................Art. 125
-Pubblicazione............................................................................Art. 125a
-Giudici supplenti.........................................................................Art. 126
-Difesa ..........................................................................................Art. 127
-Assunzioni di prove ....................................................................Art. 128
-Assunzione anticipata delle prove ..............................................Art. 129
-
-Sezione 4: Dibattimento e sentenza
-Partecipazione .............................................................................Art. 130
-Mancata comparizione dell’accusato..........................................Art. 131
-Mancata comparizione di testimoni ............................................Art. 132
-Assenza del difensore o di un perito...........................................Art. 133
-Apertura del dibattimento ...........................................................Art. 134
-Accertamento dell’identità; lettura dell’atto di accusa ...............Art. 135
-Liquidazione d’opposizioni; incompetenza del tribunale ...........Art. 136
-Interrogatorio dell’accusato ........................................................Art. 137
-Produzione di elementi probatori; esame dei testimoni..............Art. 138
 Contraddizioni; lacune mnemoniche ..........................................Art. 139
 Audizione di periti ......................................................................Art. 140
 Lettura di documenti probatori ...................................................Art. 141
@@ -5449,36 +5808,39 @@ Oggetto della sentenza .........................................................
 Mutamento della qualificazione giuridica ..................................Art. 148
 Caso poco grave..........................................................................Art. 149
 Carcerazione di sicurezza ...........................................................Art. 150
+Spese e indennità ........................................................................Art. 151
+Notificazione verbale della sentenza ..........................................Art. 152
+Forma e contenuto della sentenza ...............................................Art. 153
+Notificazione di esemplari della sentenza ..................................Art. 154
 
-81
+Sezione 5: Procedura contumaciale e riapertura del
+procedimento
+Prescrizioni particolari per il dibattimento e la sentenza ............Art. 155
+Domanda di revoca della sentenza contumaciale; effetti ...........Art. 156
+Rinuncia alla revoca della sentenza contumaciale .....................Art. 157
+Dispensa nella procedura contumaciale .....................................Art. 158
+
+Sezione 6: Procedura in caso di revoca della sospensione
+condizionale o di ripristino dell’esecuzione
+Dibattimento ...............................................................................Art. 159
+
+Sezione 7: ...
+Abrogati ............................................................................ Art. 160 a 162
+
+Sezione 8: Pretese di diritto civile
+Esercizio .....................................................................................Art. 163
+Quantificazione e motivazione .................................................Art. 163a
+Assunzioni di prove ..................................................................Art. 163b
+Competenza e procedura ............................................................Art. 164
+Garanzia per le pretese nei riguardi dell’accusatore privato ....Art. 164a
+Ammissibilità del giudizio..........................................................Art. 165
+Spese a carico dell’accusatore privato ......................................Art. 165a
+
+87
 
 322.1
 
 Giustizia penale militare
-
-Spese e indennità ....................................................................... Art. 151
-Notificazione verbale della sentenza ......................................... Art. 152
-Forma e contenuto della sentenza .............................................. Art. 153
-Notificazione di esemplari della sentenza ................................. Art. 154
-
-Sezione 5: Procedura contumaciale e riapertura del
-procedimento
-Prescrizioni particolari per il dibattimento e la sentenza ........... Art. 155
-Domanda di revoca della sentenza contumaciale; effetti .......... Art. 156
-Rinuncia alla revoca della sentenza contumaciale..................... Art. 157
-Dispensa nella procedura contumaciale..................................... Art. 158
-
-Sezione 6: Procedura in caso di revoca della sospensione
-condizionale o di ripristino dell’esecuzione
-Dibattimento .............................................................................. Art. 159
-
-Sezione 7: ...
-a 162........................................................................................... Art. 160
-
-Sezione 8: Pretese di diritto civile
-Principio ..................................................................................... Art. 163
-Procedura ................................................................................... Art. 164
-Ammissibilità del giudizio ......................................................... Art. 165
 
 Capitolo 3: Rimedi giuridici
 Sezione 1: Reclamo
@@ -5497,34 +5859,35 @@ Ritiro .........................................................................
 Trasmissione degli atti ............................................................... Art. 176
 Osservanza del termine; ritardo ................................................. Art. 177
 Preparazione del dibattimento ................................................... Art. 178
-Mancata comparizione dell’accusato o della parte lesa ............. Art. 179
-82
+Mancata comparizione dell’accusato o dell’accusatore
+privato ....................................................................................... Art. 179
+Traduzione dell’accusato; procedura contumaciale................... Art. 180
+Dibattimento .............................................................................. Art. 181
+Cognizione ................................................................................. Art. 182
+Spese; indennità ......................................................................... Art. 183
+
+Sezione 3: Cassazione
+Ammissibilità ............................................................................. Art. 184
+Motivi di cassazione .................................................................. Art. 185
+Legittimazione; termini ............................................................. Art. 186
+Scambio di scritti; effetto........................................................... Art. 187
+Preparazione della deliberazione ............................................... Art. 188
+Ulteriore scambio di scritti; cognizione ..................................... Art. 189
+Giudizio ..................................................................................... Art. 190
+Rinvio ........................................................................................ Art. 191
+Nuovo giudizio .......................................................................... Art. 192
+Spese; indennità ......................................................................... Art. 193
+Proclamazione e notificazione della sentenza ........................... Art. 194
+
+Sezione 4: Ricorso
+Ammissibilità ............................................................................. Art. 195
+Legittimazione ........................................................................... Art. 196
+88
 
 Procedura penale militare
 
 322.1
 
-Traduzione dell’accusato; procedura contumaciale ...................Art. 180
-Dibattimento ...............................................................................Art. 181
-Cognizione ..................................................................................Art. 182
-Spese; indennità ..........................................................................Art. 183
-
-Sezione 3: Cassazione
-Ammissibilità..............................................................................Art. 184
-Motivi di cassazione ...................................................................Art. 185
-Legittimazione; termini ..............................................................Art. 186
-Scambio di scritti; effetto ...........................................................Art. 187
-Preparazione della deliberazione ................................................Art. 188
-Ulteriore scambio di scritti; cognizione......................................Art. 189
-Giudizio ......................................................................................Art. 190
-Rinvio .........................................................................................Art. 191
-Nuovo giudizio ...........................................................................Art. 192
-Spese; indennità ..........................................................................Art. 193
-Proclamazione e notificazione della sentenza ............................Art. 194
-
-Sezione 4: Ricorso
-Ammissibilità..............................................................................Art. 195
-Legittimazione ............................................................................Art. 196
 Termine; procedura.....................................................................Art. 197
 Decisione ....................................................................................Art. 198
 Spese; indennità ..........................................................................Art. 199
@@ -5545,24 +5908,25 @@ Capitolo 4: Esecuzione
 Forza di cosa giudicata ...............................................................Art. 210
 Cantone d’esecuzione .................................................................Art. 211
 Esecuzione delle pene e delle misure .........................................Art. 212
-83
+Abrogato .....................................................................................Art. 213
+Riscossione delle spese di giustizia ............................................Art. 214
+Spese d’esecuzione; diritto di regresso.......................................Art. 215
+
+Capitolo 5: Procedimenti penali contro stranieri
+Convenzioni di Ginevra ..............................................................Art. 216
+Deroga ai minimi di pena ...........................................................Art. 217
+
+Titolo terzo: Disposizioni finali
+Esecuzione ..................................................................................Art. 218
+Abrogazione................................................................................Art. 219
+Diritto transitorio ........................................................................Art. 220
+Disposizioni transitorie della modifica del 17 giugno 2016 .....Art. 220a
+Referendum e entrata in vigore ..................................................Art. 221
+
+89
 
 322.1
 
+90
+
 Giustizia penale militare
-
-................................................................................................... Art. 213
-Riscossione delle spese di giustizia ........................................... Art. 214
-Spese d’esecuzione; diritto di regresso ...................................... Art. 215
-
-Capitolo 5: Procedimenti penali contro stranieri
-Convenzioni di Ginevra ............................................................. Art. 216
-Deroga ai minimi di pena .......................................................... Art. 217
-
-Titolo terzo: Disposizioni finali
-Esecuzione ................................................................................. Art. 218
-Abrogazione ............................................................................... Art. 219
-Diritto transitorio ....................................................................... Art. 220
-Referendum e entrata in vigore.................................................. Art. 221
-
-84
