@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "173.1"
 title: "Bezirksverwaltungsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/173.1-099.html"
+version: "2019-01-01"
+source: "https://zh.odat.ch/cc/173.1-103.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22831"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -112,9 +112,9 @@ Stadt Zürich.
 
 Hauptort Affoltern a. A. Zugehörige Gemeinden: Aeugst a. A., Affoltern a. A., Bonstetten, Hausen a. A., Hedingen, Kappel a. A., Knonau, Maschwanden, Mettmenstetten, Obfelden, Ottenbach, Rifferswil, Stallikon und Wettswil a. A.
 
-## Bezirk Horgen:[^14]
+## Bezirk Horgen:[^14][^15]
 
-Hauptort Horgen. Zugehörige Gemeinden: Adliswil, Horgen, Hütten, Kilchberg, Langnau a. A., Oberrieden, Richterswil, Rüschlikon, Schönenberg, Thalwil und Wädenswil.
+Hauptort Horgen. Zugehörige Gemeinden: Adliswil, Horgen, Kilchberg, Langnau a. A., Oberrieden, Richterswil, Rüschlikon, Thalwil und Wädenswil.
 
 ## Bezirk Meilen:
 
@@ -128,17 +128,17 @@ Hauptort Hinwil. Zugehörige Gemeinden: Bäretswil, Bubikon, Dürnten, Fischenth
 
 Hauptort Uster. Zugehörige Gemeinden: Dübendorf, Egg, Fällanden, Greifensee, Maur, Mönchaltorf, Schwerzenbach, Uster, Volketswil und Wangen-Brüttisellen.
 
-## Bezirk Pfäffikon:[^15][^16]
+## Bezirk Pfäffikon:[^16][^17]
 
 Hauptort Pfäffikon. Zugehörige Gemeinden: Bauma, Fehraltorf, Hittnau, Illnau-Effretikon, Lindau, Pfäffikon, Russikon, Weisslingen, Wila und Wildberg.
 
-## Bezirk Winterthur:[^17][^18]
+## Bezirk Winterthur:[^18][^19]
 
 Hauptort Winterthur. Zugehörige Gemeinden: Altikon, Brütten, Dägerlen, Dättlikon, Dinhard, Elgg, Ellikon a. d. Th., Elsau, Hagenbuch, Hettlingen, Neftenbach, Pfungen, Rickenbach, Schlatt, Seuzach, Turbenthal, Wiesendangen, Winterthur und Zell.
 
-## Bezirk Andelfingen:
+## Bezirk Andelfingen:[^20]
 
-Hauptort Andelfingen. Zugehörige Gemeinden: Adlikon, Andelfingen, Benken, Berg a. I., Buch a. I., Dachsen, Dorf, Feuerthalen, Flaach, Flurlingen, Henggart, Humlikon, Kleinandelfingen, Laufen-Uhwiesen, Marthalen, Oberstammheim, Ossingen, Rheinau, Thalheim a. d. Th., Trüllikon, Truttikon, Unterstammheim, Volken und Waltalingen.
+Hauptort Andelfingen. Zugehörige Gemeinden: Adlikon, Andelfingen, Benken, Berg a. I., Buch a. I., Dachsen, Dorf, Feuerthalen, Flaach, Flurlingen, Henggart, Humlikon, Kleinandelfingen, Laufen-Uhwiesen, Marthalen, Ossingen, Rheinau, Stammheim, Thalheim a. d. Th., Trüllikon, Truttikon und Volken.
 
 ## Bezirk Bülach:
 
@@ -166,9 +166,11 @@ Hauptort Dietikon. Zugehörige Gemeinden: Aesch, Birmensdorf, Dietikon, Geroldsw
 [^12]: In Kraft seit 1. Juli 1985 (OS 49, 369).
 [^13]: Fassung gemäss G Bildung Bezirk Dietikon vom 10. März 1985 (OS 49, 406). In Kraft seit 1. Juli 1989 (OS 50, 455).
 [^14]: Die Gemeinde Hirzel wurde nach dem Zusammenschluss mit der Gemeinde Horgen auf 1. Januar 2018 aus der Liste entfernt.
-[^15]: Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
-[^16]: Die Gemeinde Kyburg wurde nach dem Zusammenschluss mit der Gemeinde Illnau-Effretikon auf 1. Januar 2016 aus der Liste entfernt.
-[^17]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
-[^18]: Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
-[^19]: Streichung der Marginalnummerierung gemäss G über die politischen Rechte vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
-[^20]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^15]: Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
+[^16]: Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
+[^17]: Die Gemeinde Kyburg wurde nach dem Zusammenschluss mit der Gemeinde Illnau-Effretikon auf 1. Januar 2016 aus der Liste entfernt.
+[^18]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
+[^19]: Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
+[^20]: Die Gemeinden Oberstammheim, Unterstammheim und Waltalingen wurden nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar 2019 aus der Liste entfernt.
+[^21]: Streichung der Marginalnummerierung gemäss G über die politischen Rechte vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
+[^22]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
