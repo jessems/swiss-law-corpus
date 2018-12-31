@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "832.105"
 title: "Verordnung über die obligatorische Krankenversicherung und die individuellen Prämienverbilligungen"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/94041/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/94042/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18677"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ format: "pdf"
 
 Ordonnance
 concernant l'assurance-maladie obligatoire et
-les réductions individuelles des primes
+les réductions individuelles des primes *
 (OcRIP)
-du 16.11.2011 (état 01.01.2017)
+du 16.11.2011 (état 01.01.2019)
 
 Le Conseil d'Etat du canton du Valais
 vu l'article 17 de la loi cantonale sur l'assurance-maladie du 22 juin 1995
@@ -82,7 +82,8 @@ subside pour le paiement de tout ou d’une partie de leurs primes d’assurance
 1
 
 Sont considérées comme assurés de condition économique modeste les
-personnes dont le revenu est égal ou inférieur au revenu déterminant calculé conformément à l’article 8.
+personnes dont le revenu déterminant est égal ou inférieur aux limites de
+revenus fixées par le Conseil d’Etat selon l’article 7 de la présente ordonnance. *
 2
 
 Ne sont notamment pas considérées comme assurés de condition économique modeste les personnes disposant de ressources financières insuffisantes en raison d'un choix délibéré de leur part.
@@ -101,6 +102,8 @@ b)
 
 c)
 
+2
+
 être assurée pour les soins en cas de maladie auprès d'un assureur
 suisse reconnu;
 être domiciliée en Valais au 1er janvier de l'année pour laquelle une réduction individuelle de primes est envisagée. Demeurent réservées
@@ -108,14 +111,12 @@ les prescriptions prévues par le droit fédéral, notamment celles relatives au
 ne pas dépasser les limites de revenus fixées par le Conseil d'Etat
 selon la présente ordonnance.
 
+832.105
 Les personnes arrivées en Valais en cours d’année, déjà au bénéfice
 d’une prestation complémentaire AVS/AI ou d’une aide sociale cantonale,
 peuvent bénéficier des subsides depuis leur établissement en Valais.
 2
 
-2
-
-832.105
 Les assurés âgés de 20 ans au 31 décembre de l'année précédant l’octroi
 d’une réduction individuelle des primes sont considérés à titre individuel.
 Demeure réservé l’article 9 alinéa 2.
@@ -157,19 +158,19 @@ de référence, selon une échelle dégressive établie par le Conseil d'Etat en
 fonction des revenus. *
 1
 
-Pour les familles au bénéfice d'une réduction des primes, le subside attribué aux enfants et aux jeunes adultes jusqu'à 20 ans ne peut pas être inférieur à 50 pour cent de la prime moyenne de référence. *
+Pour les familles au bénéfice d'une réduction des primes, le subside attribué aux enfants et aux jeunes adultes jusqu'à 20 ans ne peut pas être inférieur à 60 pour cent de la prime moyenne de référence. *
 2
-
-Les jeunes adultes encore en formation, âgés de 21 à 25 ans, au bénéfice
-d’une réduction des primes inférieure à 50 pour cent, peuvent demander un
-subside complémentaire à la Caisse de compensation du canton du Valais
-(ci-après: la Caisse de compensation), jusqu’à concurrence de 50 pour
-cent de la prime moyenne de référence.
-3
 
 3
 
 832.105
+Les jeunes adultes encore en formation, âgés de 21 à 25 ans, au bénéfice
+d’une réduction des primes inférieure à 60 pour cent, peuvent demander un
+subside complémentaire à la Caisse de compensation du canton du Valais
+(ci-après: la Caisse de compensation), jusqu’à concurrence de 60 pour
+cent de la prime moyenne de référence. *
+3
+
 Les primes moyennes sont également prises en considération pour les
 assurés ayant conclu une assurance avec franchise.
 4
@@ -215,15 +216,16 @@ a) * s'ajoutent les cinq pour cent de la fortune revalorisée nette, les cotisat
 3a) jusqu'à concurrence du montant maximal admis pour les salariés,
 les éléments de revenus et de fortune acquis à l'étranger ainsi que les
 revenus de la fortune immobilière négatifs;
+
+4
+
+832.105
 b) * se déduisent les pensions alimentaires versées en vertu du droit de la
 famille ou d'une convention ainsi que les prestations en capital reçues.
 1bis
 
-4
-
 …*
 
-832.105
 La fortune revalorisée nette correspond à la fortune fiscale revalorisée
 brute diminuée des dettes et des déductions forfaitaires. La valeur des bâtiments et des biens-fonds est réévaluée sur la base d'un coefficient fixé par
 le Conseil d'Etat. *
@@ -276,6 +278,9 @@ b)
 en cas de séparation de droit;
 en cas de séparation durable de fait.
 
+5
+
+832.105
 En cas de garde partagée des enfants de parents divorcés, séparés ou
 concubins, la prise en considération des enfants est effectuée: *
 5
@@ -284,10 +289,6 @@ a) * pour le parent qui reçoit une contribution d'entretien de la part de
 l'autre parent;
 b) * s'il n'y a pas de contribution d'entretien, pour le parent qui a le revenu
 net imposable le plus élevé.
-
-5
-
-832.105
 En cas de garde non partagée des enfants de parents divorcés, séparés
 ou concubins, la prise en considération des enfants est effectuée pour le
 parent qui a la garde des enfants. *
@@ -319,10 +320,12 @@ de façon essentielle et durable de 30 pour cent ou plus du revenu déterminant 
 est envisagée. *
 5
 
+6
+
+832.105
 Est considéré comme diminution essentielle et durable: le changement
 de profession, le passage d'une activité à plein temps à une activité à
-temps partiel, le passage d'une activité dépendante à une activité indépendante (ou vice versa), la cessation d'activité, la mise à la retraite, la cessation du versement des rentes AVS/AI et/ou des pensions alimentaires ainsi
-que la fin de droit aux indemnités de chômage. *
+temps partiel, le passage d'une activité dépendante à une activité indépendante (ou vice versa), la cessation d'activité, la mise à la retraite, la cessation du versement des rentes AVS/AI, la fin de droit aux indemnités de chô mage, le début ou la fin de l’obligation du versement des pensions alimentaires. *
 5bis
 
 Lorsque la situation financière s’est fortement dégradée durant l’année du
@@ -335,9 +338,6 @@ durable au cours de l'année pour laquelle une réduction individuelle des
 primes est octroyée, la réduction accordée reste acquise.
 7
 
-6
-
-832.105
 Lorsqu'un assuré transfère son domicile dans un autre canton, le droit à la
 réduction des primes existe pour toute la durée de l'année civile considérée, excepté pour les bénéficiaires de la prestation complémentaire AVS/AI
 et les bénéficiaires de l’aide sociale.
@@ -355,7 +355,7 @@ Caisse de compensation dans un délai impératif de cinq ans après la notificat
 
 Les personnes susceptibles de satisfaire aux conditions d’une réduction
 individuelle des primes n'ayant pas reçu de décision à ce sujet doivent présenter une requête motivée auprès de la Caisse de compensation, dans un
-délai impératif de cinq ans à compter du 31 décembre de l’année pour laquelle un subside aurait pu être versé.
+délai impératif de cinq ans à compter du 31 décembre de l’année pour laquelle un subside aurait pu être versé. *
 2
 
 Art. 12
@@ -371,23 +371,24 @@ Les demandes spéciales concernent notamment:
 
 a)
 b)
+
+les changements de situation familiale au sens de l'article 10 alinéa 3
+de la présente ordonnance;
+les modifications essentielles et durables du revenu au sens de l'article 10 alinéa 5 de la présente ordonnance;
+7
+
+832.105
 c)
 
 d)
 
 e)
 
-les changements de situation familiale au sens de l'article 10 alinéa 3
-de la présente ordonnance;
-les modifications essentielles et durables du revenu au sens de l'article 10 alinéa 5 de la présente ordonnance;
 les assurés âgés entre 18 et 20 ans n'ayant pas le même domicile fiscal et légal que leurs parents au sens de l'article 9 alinéa 2 de la présente ordonnance;
 le transfert de domicile en Valais pour les bénéficiaires de la presta tion complémentaire AVS/AI et les bénéficiaires de l'aide sociale au
 sens de l'article 10 alinéa 8 de la présente ordonnance;
 les cas extraordinaires au sens de l'article 4 de la présente ordonnance.
 
-7
-
-832.105
 Art. 13
 
 Obligation générale de renseigner
@@ -418,32 +419,29 @@ Les assureurs accomplissent gratuitement les tâches qui leur sont dévolues au 
 
 a)
 
+b)
+
+8
+
 ils reçoivent les subsides accordés à leurs assurés, les portent en déduction des primes dues par ceux-ci pour l'année en cours et leur
 donnent le décompte;
-b)
 ils remboursent les subsides qui ne peuvent pas être portés en déduction des primes de l'année en cours, notamment en raison d'un
 décès, d'un départ à l'étranger ou d'un service militaire de plus de 60
 jours;
+
+832.105
 c) * ils transmettent, sur demande, les données personnelles au sens de
 l'article 105g de l'OAMal et celles relatives à la couverture d'assurance LAMal de l'ensemble de leurs assurés valaisans.
 Art. 15
 1
+
+Tâches incombant à la Caisse de compensation
 
 La Caisse de compensation effectue les tâches suivantes:
 
 a)
 
 b)
-
-8
-
-Tâches incombant à la Caisse de compensation
-
-elle procède aux calculs permettant de définir les limites de revenus
-en fonction des primes de référence et compte tenu des moyens financiers à disposition;
-elle établit les décisions sur la base des données fiscales et des limites de revenus fixées par le Conseil d'Etat;
-
-832.105
 c)
 d)
 e)
@@ -452,6 +450,9 @@ g)
 h)
 i)
 
+elle procède aux calculs permettant de définir les limites de revenus
+en fonction des primes de référence et compte tenu des moyens financiers à disposition;
+elle établit les décisions sur la base des données fiscales et des limites de revenus fixées par le Conseil d'Etat;
 elle examine les demandes spéciales prévues à l'article 12;
 elle notifie les décisions du département aux bénéficiaires;
 elle prépare les bordereaux de paiement des réductions individuelles
@@ -478,14 +479,19 @@ a)
 b)
 c)
 d)
-e)
-f)
 
 informe les assurés conformément à l'article 23 ci-après;
 propose au Conseil d'Etat les limites de revenus et l'échelle de subventionnement à retenir;
 paie les subsides sur la base des bordereaux établis par la Caisse de
 compensation;
 encaisse les subsides versés indûment;
+
+9
+
+832.105
+e)
+f)
+
 effectue les avances des frais administratifs à la Caisse de compensation;
 peut procéder à des contrôles auprès des assureurs sur les conditions d'octroi des subsides, ainsi que sur leur utilisation.
 
@@ -501,9 +507,6 @@ L'Etat fait à la Caisse de compensation des avances trimestrielles correspondan
 d'exercice, sur la base de la facture établie par la Caisse de compensation.
 2
 
-9
-
-832.105
 Art. 18
 
 Modalités de versement des subsides
@@ -532,11 +535,20 @@ La restitution ne sera toutefois pas exigée lorsque la personne concernée
 2
 
 Sur information de la Caisse de compensation, les assureurs-maladie
-sont chargés de gérer les demandes de restitution de l'année en cours. *
+sont chargés de gérer les demandes de restitution. *
 3
 
-La Caisse de compensation est chargée de gérer les demandes de restitution rétroactives, en collaboration avec le Service de la santé publique. *
+Dans certains cas particuliers, le Service de la santé publique peut demander la restitution des subsides directement aux assurés. *
 4
+
+10
+
+832.105
+Le droit de demander la restitution s’éteint un an après le moment où la
+Caisse de compensation ou le Service de la santé publique a eu connaissance du fait, mais au plus tard cinq ans après la notification du droit à la
+réduction des primes. Si la créance naît d’un acte punissable pour lequel le
+droit pénal prévoit un délai de prescription plus long, celui-ci est déterminant. *
+5
 
 4 Non-paiement des primes et gestion du contentieux
 Art. 20
@@ -558,9 +570,6 @@ une couverture d’assurance obligatoire des soins auprès d’un assureur
 suisse reconnu.
 1
 
-10
-
-832.105
 Le département précise, par voie de directives, les principes et la procé dure en matière de prise en charge des arriérés de primes, de participations aux coûts, d’intérêts moratoires et de frais de l’office des poursuites.
 Les directives définissent notamment:
 2
@@ -590,6 +599,9 @@ Une fois les procédures de recouvrement menées à terme par les assureurs, le 
 au contentieux, conformément aux dispositions fédérales.
 1
 
+11
+
+832.105
 Les assureurs doivent poursuivre séparément les créances liées à l’assurance obligatoire des soins et celles liées à l’assurance complémentaire.
 2
 
@@ -614,9 +626,6 @@ Le Service de la santé fait paraître au moins une fois par an dans le Bulletin
 d'obtention des réductions individuelles de primes.
 1
 
-11
-
-832.105
 Au besoin, les administrations cantonales et communales ainsi que les
 assureurs fournissent gratuitement les renseignements complémentaires.
 2
@@ -641,6 +650,9 @@ Dispositions transitoires et finales
 L’ordonnance concernant l’assurance-maladie obligatoire et les subventions cantonales du 19 janvier 2005 est abrogée.
 1
 
+12
+
+832.105
 Les procédures qui visent à établir l’existence d’un droit à une réduction
 individuelle des primes ou l’étendue de ce droit avant le 31 décembre 2011
 sont traitées en exécution de l’ancien droit, soit de l’ordonnance concernant
@@ -656,7 +668,7 @@ La présente ordonnance est publiée au Bulletin officiel et entre en vigueur
 le 1er janvier 2012.
 4
 
-12
+13
 
 832.105
 
@@ -709,6 +721,7 @@ BO/Abl. 48/2011
 02.11.2016
 02.11.2016
 02.11.2016
+07.11.2018
 
 01.01.2014
 01.01.2014
@@ -740,6 +753,27 @@ BO/Abl. 48/2011
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2019
+
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Art. 5 al. 1
 Art. 5 al. 2
@@ -771,6 +805,17 @@ Art. 9 al. 5
 Art. 9 al. 5, a)
 Art. 9 al. 5, b)
 Art. 9 al. 6
+Titre de l'acte
+législatif
+Art. 2 al. 2
+Art. 6 al. 2
+Art. 6 al. 3
+Art. 8 al. 1
+Art. 10 al. 5bis
+Art. 11 al. 2
+Art. 19 al. 3
+Art. 19 al. 4
+Art. 19 al. 5
 
 première
 version
@@ -804,6 +849,28 @@ modifié
 introduit
 introduit
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+
+RO/AGS 2018-065
+RO/AGS 2018-065
+RO/AGS 2018-065
+RO/AGS 2018-065
+RO/AGS 2018-065
+RO/AGS 2018-065
+RO/AGS 2018-065
+RO/AGS 2018-065
+RO/AGS 2018-065
+
+14
 
 BO/Abl. 39/2013
 BO/Abl. 39/2013
@@ -835,8 +902,7 @@ BO/Abl. 46/2016
 BO/Abl. 46/2016
 BO/Abl. 46/2016
 BO/Abl. 46/2016
-
-13
+RO/AGS 2018-065
 
 832.105
 
@@ -853,13 +919,30 @@ Entrée en
 vigueur
 01.01.2012
 
+Modification
+
+Source publication
+BO/Abl. 48/2011
+
+01.01.2019
+
+première
+version
+modifié
+
+Titre de l'acte
+législatif
+Art. 2 al. 2
 Art. 5 al. 1
 Art. 5 al. 1
 Art. 5 al. 2
 Art. 5 al. 2
 Art. 6 al. 1
 Art. 6 al. 2
+Art. 6 al. 2
+Art. 6 al. 3
 Art. 6 al. 5
+Art. 8 al. 1
 Art. 8 al. 1
 Art. 8 al. 1, a)
 Art. 8 al. 1, b)
@@ -880,80 +963,97 @@ Art. 10 al. 4
 Art. 10 al. 5
 Art. 10 al. 5
 Art. 10 al. 5bis
+Art. 10 al. 5bis
+Art. 11 al. 2
 Art. 14 al. 4, c)
 Art. 19 al. 3
+Art. 19 al. 3
 Art. 19 al. 4
+Art. 19 al. 4
+Art. 19 al. 5
 
+07.11.2018
+07.11.2018
 18.09.2013
 22.10.2014
 18.09.2013
 22.10.2014
 19.02.2014
 19.02.2014
+07.11.2018
+07.11.2018
 18.09.2013
 18.09.2013
-18.09.2013
-18.09.2013
-22.10.2014
-02.11.2016
-18.09.2013
-02.11.2016
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-02.11.2016
-02.11.2016
-02.11.2016
-02.11.2016
+07.11.2018
 18.09.2013
 18.09.2013
 22.10.2014
+02.11.2016
+18.09.2013
+02.11.2016
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+18.09.2013
+18.09.2013
 22.10.2014
+22.10.2014
+07.11.2018
+07.11.2018
 18.09.2013
 18.09.2013
+07.11.2018
 18.09.2013
+07.11.2018
+07.11.2018
 
+01.01.2019
 01.01.2014
 01.01.2015
 01.01.2014
 01.01.2015
 01.01.2014
 01.01.2014
+01.01.2019
+01.01.2019
 01.01.2014
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2015
-01.01.2017
-01.01.2014
-01.01.2017
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
+01.01.2019
 01.01.2014
 01.01.2014
 01.01.2015
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2014
+01.01.2014
 01.01.2015
+01.01.2015
+01.01.2019
+01.01.2019
 01.01.2014
 01.01.2014
+01.01.2019
 01.01.2014
+01.01.2019
+01.01.2019
 
-14
-
-Modification
-
-Source publication
-
-première
-version
+modifié
 modifié
 modifié
 abrogé
@@ -962,6 +1062,9 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
 introduit
 introduit
 introduit
@@ -982,37 +1085,54 @@ modifié
 modifié
 introduit
 modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 modifié
 introduit
 
-BO/Abl. 48/2011
+RO/AGS 2018-065
 BO/Abl. 39/2013
 BO/Abl. 44/2014
 BO/Abl. 39/2013
 BO/Abl. 44/2014
 BO/Abl. 9/2014
 BO/Abl. 9/2014
+RO/AGS 2018-065
+RO/AGS 2018-065
 BO/Abl. 39/2013
 BO/Abl. 39/2013
-BO/Abl. 39/2013
-BO/Abl. 39/2013
-BO/Abl. 44/2014
-BO/Abl. 46/2016
-BO/Abl. 39/2013
-BO/Abl. 46/2016
-BO/Abl. 39/2013
-BO/Abl. 39/2013
-BO/Abl. 39/2013
-BO/Abl. 39/2013
-BO/Abl. 39/2013
-BO/Abl. 46/2016
-BO/Abl. 46/2016
-BO/Abl. 46/2016
-BO/Abl. 46/2016
+RO/AGS 2018-065
 BO/Abl. 39/2013
 BO/Abl. 39/2013
 BO/Abl. 44/2014
+BO/Abl. 46/2016
+BO/Abl. 39/2013
+BO/Abl. 46/2016
+BO/Abl. 39/2013
+BO/Abl. 39/2013
+BO/Abl. 39/2013
+BO/Abl. 39/2013
+BO/Abl. 39/2013
+BO/Abl. 46/2016
+BO/Abl. 46/2016
+BO/Abl. 46/2016
+BO/Abl. 46/2016
+BO/Abl. 39/2013
+BO/Abl. 39/2013
 BO/Abl. 44/2014
+BO/Abl. 44/2014
+RO/AGS 2018-065
+RO/AGS 2018-065
 BO/Abl. 39/2013
 BO/Abl. 39/2013
+RO/AGS 2018-065
 BO/Abl. 39/2013
+RO/AGS 2018-065
+RO/AGS 2018-065
+
+RO/AGS 2018-065
+
+15

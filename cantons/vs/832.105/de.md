@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "832.105"
 title: "Verordnung über die obligatorische Krankenversicherung und die individuellen Prämienverbilligungen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/94041/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/94042/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18677"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ format: "pdf"
 
 Verordnung
 über die obligatorische Krankenversicherung
-und die individuellen Prämienverbilligungen
-(VüIVP)
-vom 16.11.2011 (Stand 01.01.2017)
+und die individuellen Prämienverbilligungen *
+(VüIPV)
+vom 16.11.2011 (Stand 01.01.2019)
 
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 17 des kantonalen Gesetzes über die Krankenversicherung vom 22. Juni 1995 (KGKV);
@@ -79,9 +79,8 @@ Prämie für die obligatorische Krankenversicherung zu bezahlen (individuelle
 Prämienverbilligung).
 1
 
-Als Versicherte in bescheidenen wirtschaftlichen Verhältnissen gelten alle
-Personen, deren Einkommen gleich oder kleiner ist, als das gemäss Artikel
-8 berechnete massgebende Einkommen.
+Als Versicherte in bescheidenen wirtschaftlichen Verhältnissen gelten Personen, deren massgebendes Einkommen gleich oder kleiner ist als die in
+der vorliegenden Verordnung in Artikel 7 vom Staatsrat festgelegte Einkommensgrenze. *
 2
 
 Nicht als Versicherte in bescheidenen wirtschaftlichen Verhältnissen gelten namentlich Personen, die aus freiem Willen über ungenügend finanzielle Mittel verfügen.
@@ -157,19 +156,20 @@ Die Prozentsätze der individuellen Prämienverbilligung werden auf Grundlage de
 1
 
 Für Familien, denen eine Prämienverbilligung gewährt wird, liegt die finanzielle Unterstützung an Kinder und junge Erwachsene bis 20 Jahren nicht
-unter 50 Prozent der durchschnittlichen Referenzprämie. *
+unter 60 Prozent der durchschnittlichen Referenzprämie. *
 2
 
-Junge Erwachsene zwischen 21 und 25 Jahren, die sich noch in Ausbildung befinden und denen eine Prämienverbilligung von weniger als 50 Prozent gewährt wird, können bei der Ausgleichskasse des Kantons Wallis
+Junge Erwachsene zwischen 21 und 25 Jahren, die sich noch in Ausbildung befinden und denen eine Prämienverbilligung von weniger als 60 Prozent gewährt wird, können bei der Ausgleichskasse des Kantons Wallis
 (nachfolgend: Ausgleichskasse) zusätzliche finanzielle Unterstützung bis zu
-50 Prozent der durchschnittlichen Referenzprämie beantragen.
+60 Prozent der durchschnittlichen Referenzprämie beantragen. *
 3
 
 Die Durchschnittsprämien gelten auch für Versicherte, die eine Versicherung mit Franchise abgeschlossen haben.
 4
 
 Empfängern von AHV/IV-Ergänzungsleistungen und Sozialhilfeempfängern wird eine Prämienverbilligung gewährt, die 100 Prozent der Referenzprämie entspricht. Das Anrecht auf Prämienverbilligung beginnt ab dem
-ersten Tag des Monats, nachdem die Ergänzungsleistungen oder Sozialhilfe anerkannt wurden. Falls das Anrecht auf Ergänzungsleistungen oder Sozialhilfe beendet wird, bleibt das Anrecht auf Prämienverbilligung bis zum
+ersten Tag des Monats, nachdem die Ergänzungsleistungen oder Sozialhilfe anerkannt wurden. Falls das Anrecht auf Ergänzungsleistungen oder
+Sozialhilfe beendet wird, bleibt das Anrecht auf Prämienverbilligung bis zum
 Ende des laufenden Jahres gültig. *
 5
 
@@ -203,7 +203,7 @@ Art. 8
 Massgebendes Einkommen
 
 Das massgebende Einkommen für eine Gewährung der finanziellen Unterstützung entspricht dem Nettoeinkommen vor den persönlichen Abzügen
-(Ziffer 2400) der Steuerrechnung. Dabei wird die Steuerperiode berücksichtigt, die zwei Jahre vor dem Jahr liegt, für welches eine individuelle Prämienverbilligung angestrebt wird (Jahr x - 2 Jahre). Zum Einkommen wird: *
+(Ziffer 2400) der Steuerrechnung. Dabei wird die Steuerperiode berücksichtigt, die zwei Jahre vor dem Jahr liegt, für welches eine individuelle Prämienverbilligung angestrebt wird (Jahr x - 2 Jahre). Zum Einkommen werden: *
 1
 
 a) * fünf Prozent des eingeschätzten Nettovermögens sowie die Beiträge
@@ -311,7 +311,7 @@ der angestrebten individuellen Prämienverbilligung berechnet werden. *
 5
 
 Als wesentliche und dauerhafte Senkung wird angesehen: die Berufsänderung, der Übergang von einer Vollzeit- zu einer Teilzeittätigkeit, der Übergang von einer unselbständigen zu einer selbständigen Tätigkeit (oder umgekehrt), die Aufgabe einer Tätigkeit, die Pensionierung, die Einstellung von
-AHV/IV-Rentenzahlungen und/oder von Alimenten sowie das Ende des Bezugsrechts für Arbeitslosenentschädigungen. *
+AHV/IV-Rentenzahlungen, das Ende des Bezugsrechts für Arbeitslosenentschädigungen, der Beginn oder die Einstellung von Alimentenzahlungen. *
 5bis
 
 Wenn sich die finanzielle Situation während des Jahres, für das eine finanzielle Unterstützung gewährt wurde, stark verschlechtert, befindet die
@@ -335,8 +335,8 @@ Personen, die die Bedingungen für eine Gewährung der individuellen Prämienver
 Steuerdaten ausgestellten Entscheid. Die betroffenen Personen können ihren Anspruch innerhalb der zwingenden Frist von fünf Jahren nach der Mitteilung des Entscheids bei der Ausgleichskasse geltend machen.
 1
 
-Personen, welche davon ausgehen, die Subventionsbedingungen zu erfüllen und keinen Entscheid über die Gewährung einer individuellen Prämienerhöhung erhalten, müssen bei der Ausgleichskasse innerhalb der zwingenden Frist von fünf Jahren ab dem 31. Dezember des Jahres, in dem
-eine finanzielle Unterstützung gewährt werden könnte, ein begründetes Gesuch einreichen.
+Personen, welche davon ausgehen, die Subventionsbedingungen zu erfüllen und keinen Entscheid über die Gewährung einer individuellen Prämienverbilligung erhalten, müssen bei der Ausgleichskasse innerhalb der zwingenden Frist von fünf Jahren ab dem 31. Dezember des Jahres, in dem
+eine finanzielle Unterstützung gewährt werden könnte, ein begründetes Gesuch einreichen. *
 2
 
 7
@@ -514,11 +514,17 @@ oder materiellen Situation unrechtmässig bezogene finanzielle Unterstützung mu
 Die Rückerstattung wird nicht verlangt, wenn die betreffende Person gutgläubig war und die Rückerstattung sie übermässig belasten würde.
 2
 
-Auf Information der Ausgleichskasse sind die Krankenversicherungen beauftragt, die Rückerstattungsgesuche des laufenden Jahres zu verwalten. *
+Auf Information der Ausgleichskasse sind die Krankenversicherungen beauftragt, die Rückerstattungsgesuche zu verwalten. *
 3
 
-Die Ausgleichskasse wird in Zusammenarbeit mit der Dienststelle für Gesundheitswesen mit der Behandlung der Rückerstattungsgesuche beauftragt. *
+In bestimmten Fällen kann die Dienststelle für Gesundheitswesen die
+Rückerstattung von Subventionen direkt von den Versicherten verlangen. *
 4
+
+Der Rückforderungsanspruch erlischt ein Jahr nachdem die Ausgleichskasse oder die Dienststelle für Gesundheitswesen davon Kenntnis erhalten
+hat, jedoch spätestens fünf Jahre nach der Mitteilung des Anrechts auf Prämienverbilligung. Wird der Rückerstattungsanspruch aus einer strafbaren
+Handlung hergeleitet, für welche das Strafrecht eine längere Verjährungsfrist vorsieht, so ist diese Frist massgebend. *
+5
 
 4 Nichtbezahlung der Prämien und Regelung von
 Zahlungsausständen
@@ -546,22 +552,22 @@ und Betreibungskosten. Die Richtlinien legen namentlich fest:
 2
 
 a)
+
+Personen, die nicht betrieben werden können;
+11
+
+832.105
 b)
 c)
 d)
 e)
+f)
+g)
 
-Personen, die nicht betrieben werden können;
 Vorgehen bei der Ankündigung einer Betreibung;
 Vorgehen bei der Ankündigung eines Verlustscheins;
 einem Verlustschein gleichzusetzende Rechtstitel;
 rückwirkende finanzielle Unterstützung;
-11
-
-832.105
-f)
-g)
-
 Zahlungsmodalitäten zwischen Versicherern und dem Kanton;
 der Inhalt der Abrechnung und des Berichts der externen Revisionsstelle der Versicherer über die Zahlungsausstände.
 
@@ -600,6 +606,9 @@ Bei Bedarf erteilen die kantonalen und kommunalen Verwaltungen sowie
 die Versicherer unentgeltlich zusätzliche Auskünfte.
 2
 
+12
+
+832.105
 Art. 24
 
 Rechtsweg
@@ -607,9 +616,6 @@ Rechtsweg
 Die Entscheide über die Gewährung einer individuellen Prämienverbilligung können innert 30 Tagen nach ihrer Mitteilung Gegenstand einer Einsprache beim Departement bilden.
 1
 
-12
-
-832.105
 Gegen die auf Einsprache hin getroffenen Entscheide kann gemäss den
 Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege innert 30 Tagen nach deren Zustellung beim Staatsrat
 Beschwerde erhoben werden.
@@ -673,6 +679,16 @@ Beschluss
 02.11.2016
 02.11.2016
 02.11.2016
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
 
 14
 
@@ -708,6 +724,16 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
@@ -741,6 +767,16 @@ Art. 9 Abs. 5
 Art. 9 Abs. 5, a)
 Art. 9 Abs. 5, b)
 Art. 9 Abs. 6
+Erlasstitel
+Art. 2 Abs. 2
+Art. 6 Abs. 2
+Art. 6 Abs. 3
+Art. 8 Abs. 1
+Art. 10 Abs. 5bis
+Art. 11 Abs. 2
+Art. 19 Abs. 3
+Art. 19 Abs. 4
+Art. 19 Abs. 5
 
 Änderung
 Erstfassung
@@ -774,6 +810,16 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 Quelle Publikation
 BO/Abl. 48/2011
@@ -807,19 +853,34 @@ BO/Abl. 46/2016
 BO/Abl. 46/2016
 BO/Abl. 46/2016
 BO/Abl. 46/2016
+RO/AGS 2018-065
+RO/AGS 2018-065
+RO/AGS 2018-065
+RO/AGS 2018-065
+RO/AGS 2018-065
+RO/AGS 2018-065
+RO/AGS 2018-065
+RO/AGS 2018-065
+RO/AGS 2018-065
+RO/AGS 2018-065
 
 832.105
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Erlasstitel
+Art. 2 Abs. 2
 Art. 5 Abs. 1
 Art. 5 Abs. 1
 Art. 5 Abs. 2
 Art. 5 Abs. 2
 Art. 6 Abs. 1
 Art. 6 Abs. 2
+Art. 6 Abs. 2
+Art. 6 Abs. 3
 Art. 6 Abs. 5
+Art. 8 Abs. 1
 Art. 8 Abs. 1
 Art. 8 Abs. 1, a)
 Art. 8 Abs. 1, b)
@@ -840,95 +901,125 @@ Art. 10 Abs. 4
 Art. 10 Abs. 5
 Art. 10 Abs. 5
 Art. 10 Abs. 5bis
+Art. 10 Abs. 5bis
+Art. 11 Abs. 2
 Art. 14 Abs. 4, c)
 Art. 19 Abs. 3
+Art. 19 Abs. 3
 Art. 19 Abs. 4
+Art. 19 Abs. 4
+Art. 19 Abs. 5
 
 Beschluss
 16.11.2011
+07.11.2018
+07.11.2018
 18.09.2013
 22.10.2014
 18.09.2013
 22.10.2014
 19.02.2014
 19.02.2014
+07.11.2018
+07.11.2018
 18.09.2013
 18.09.2013
-18.09.2013
-18.09.2013
-22.10.2014
-02.11.2016
-18.09.2013
-02.11.2016
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-02.11.2016
-02.11.2016
-02.11.2016
-02.11.2016
+07.11.2018
 18.09.2013
 18.09.2013
 22.10.2014
+02.11.2016
+18.09.2013
+02.11.2016
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+02.11.2016
+02.11.2016
+02.11.2016
+02.11.2016
+18.09.2013
+18.09.2013
 22.10.2014
+22.10.2014
+07.11.2018
+07.11.2018
 18.09.2013
 18.09.2013
+07.11.2018
 18.09.2013
+07.11.2018
+07.11.2018
 
 Inkrafttreten
 01.01.2012
+01.01.2019
+01.01.2019
 01.01.2014
 01.01.2015
 01.01.2014
 01.01.2015
 01.01.2014
 01.01.2014
+01.01.2019
+01.01.2019
 01.01.2014
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2015
-01.01.2017
-01.01.2014
-01.01.2017
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
+01.01.2019
 01.01.2014
 01.01.2014
 01.01.2015
+01.01.2017
+01.01.2014
+01.01.2017
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2014
+01.01.2014
 01.01.2015
+01.01.2015
+01.01.2019
+01.01.2019
 01.01.2014
 01.01.2014
+01.01.2019
 01.01.2014
+01.01.2019
+01.01.2019
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
 geändert
 geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 aufgehoben
 geändert
@@ -940,40 +1031,55 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 eingefügt
 
 Quelle Publikation
 BO/Abl. 48/2011
+RO/AGS 2018-065
+RO/AGS 2018-065
 BO/Abl. 39/2013
 BO/Abl. 44/2014
 BO/Abl. 39/2013
 BO/Abl. 44/2014
 BO/Abl. 9/2014
 BO/Abl. 9/2014
+RO/AGS 2018-065
+RO/AGS 2018-065
 BO/Abl. 39/2013
 BO/Abl. 39/2013
-BO/Abl. 39/2013
-BO/Abl. 39/2013
-BO/Abl. 44/2014
-BO/Abl. 46/2016
-BO/Abl. 39/2013
-BO/Abl. 46/2016
-BO/Abl. 39/2013
-BO/Abl. 39/2013
-BO/Abl. 39/2013
-BO/Abl. 39/2013
-BO/Abl. 39/2013
-BO/Abl. 46/2016
-BO/Abl. 46/2016
-BO/Abl. 46/2016
-BO/Abl. 46/2016
+RO/AGS 2018-065
 BO/Abl. 39/2013
 BO/Abl. 39/2013
 BO/Abl. 44/2014
+BO/Abl. 46/2016
+BO/Abl. 39/2013
+BO/Abl. 46/2016
+BO/Abl. 39/2013
+BO/Abl. 39/2013
+BO/Abl. 39/2013
+BO/Abl. 39/2013
+BO/Abl. 39/2013
+BO/Abl. 46/2016
+BO/Abl. 46/2016
+BO/Abl. 46/2016
+BO/Abl. 46/2016
+BO/Abl. 39/2013
+BO/Abl. 39/2013
 BO/Abl. 44/2014
+BO/Abl. 44/2014
+RO/AGS 2018-065
+RO/AGS 2018-065
 BO/Abl. 39/2013
 BO/Abl. 39/2013
+RO/AGS 2018-065
 BO/Abl. 39/2013
+RO/AGS 2018-065
+RO/AGS 2018-065
 
 15
