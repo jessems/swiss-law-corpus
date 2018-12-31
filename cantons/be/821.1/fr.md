@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "821.1"
 title: "Kantonale Gewässerschutzverordnung"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/104651/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/104657/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20060"
 format: "pdf"
 ---
@@ -15,16 +15,13 @@ format: "pdf"
 
 Ordonnance
 cantonale sur la protection des eaux (OPE)
-du 24.03.1999 (état au 01.01.2009)
+du 24.03.1999 (état au 01.01.2019)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 45 de la loi fédérale du 24 janvier 1991 sur la protection des eaux
 (LEaux)1), l’article 33 de la loi cantonale du 11 novembre 1996 sur la protection
-des eaux (LCPE)2), l’article 35 de la loi fédérale du 7 octobre 1983 sur la
-protection de l’environnement (loi sur la protection de l’environnement, LPE) 3),
-l’ordonnance fédérale du 28 octobre 1998 sur la protection des eaux (OEaux) 4),
-l’article 8 de la loi du 23 novembre 1997 sur l’utilisation des eaux (LUE) 5) et
-l’article 73, alinéa 3 de la loi du 16 mars 1998 sur les communes (LCo) 6), *
+des eaux (LCPE)2), l’article 35 de la loi fédérale du 7 octobre 1983 sur la protection de l’environnement (loi sur la protection de l’environnement, LPE) 3), l’ordonnance fédérale du 28 octobre 1998 sur la protection des eaux (OEaux) 4),
+l’article 8 de la loi du 23 novembre 1997 sur l’utilisation des eaux (LUE) 5) et l’article 73, alinéa 3 de la loi du 16 mars 1998 sur les communes (LCo) 6), *
 arrête:
 
 1 Dispositions générales
@@ -45,9 +42,7 @@ L'OED exerce la surveillance générale en matière de protection des eaux sur
 l'ensemble du territoire cantonal. *
 2
 
-Il exerce la surveillance des eaux, contrôle les installations publiques et
-privées d'épuration des eaux usées et veille à l'exécution des mesures
-prescrites.
+Il exerce la surveillance des eaux, contrôle les installations publiques et privées d'épuration des eaux usées et veille à l'exécution des mesures prescrites.
 1)
 
 RS 814.20
@@ -80,8 +75,7 @@ des liquides de nature à polluer les eaux (art. 22 LEaux). *
 5
 
 Il exécute les prescriptions sur le prélèvement et le déversement d’eau et
-d’eaux usées (art. 42 LEaux) et sur la protection des nappes d’eaux
-souterraines (art. 43, al. 1 à 5 LEaux). *
+d’eaux usées (art. 42 LEaux) et sur la protection des nappes d’eaux souterraines (art. 43, al. 1 à 5 LEaux). *
 6
 
 Il formule, à l’intention de l’autorité qui délivre la concession, les prescriptions
@@ -89,8 +83,7 @@ sur les détritus flottants accumulés près des ouvrages de retenue (art. 41
 LEaux) sous forme de charges liées à l’octroi de la concession. *
 7
 
-Il statue sur les demandes de prélèvement d’eau (art. 29 LEaux), dans la
-mesure où les communes ne sont pas compétentes (art. 8, al. 1 LUE 1)). *
+Il statue sur les demandes de prélèvement d’eau (art. 29 LEaux), dans la mesure où les communes ne sont pas compétentes (art. 8, al. 1 LUE 1)). *
 Art. 3 *
 
 …
@@ -106,8 +99,7 @@ L'Inspection de la pêche statue sur les projets de curage et de vidange des
 bassins de retenue (art. 40 LEaux).
 3
 
-L'Office de l'agriculture et de la nature statue sur les projets au sens de
-l'article 43, 6e alinéa LEaux. *
+L'Office de l'agriculture et de la nature statue sur les projets au sens de l'article 43, 6e alinéa LEaux. *
 
 1.2 Communes
 Art. 5
@@ -121,8 +113,7 @@ l'évacuation des eaux des biens-fonds,
 le réseau d'assainissement et la station publique d'épuration des eaux
 usées.
 2
-Elles peuvent de plus désigner un service spécialisé compétent pour les
-entreprises industrielles et artisanales. *
+Elles peuvent de plus désigner un service spécialisé compétent pour les entreprises industrielles et artisanales. *
 3
 
 Elles annoncent leurs services spécialisés à l'OED, de même que leurs autres
@@ -141,26 +132,21 @@ Tâches
 Il incombe notamment aux communes
 a
 
-de contrôler l'entretien et l'exploitation de tous les équipements
-d'assainissement;
+de contrôler l'entretien et l'exploitation de tous les équipements d'assainissement;
 b
 de contrôler l'entretien des installations d'entreposage des engrais de
 ferme, ainsi que l'entreposage et l'épandage d'engrais;
 c
-de régler l'élimination des boues d'épuration des stations d'épuration
-privées;
+de régler l'élimination des boues d'épuration des stations d'épuration privées;
 d
-de rendre des décisions ordonnant la suppression de situations non
-autorisées ou le rétablissement de l'état conforme à la loi;
+de rendre des décisions ordonnant la suppression de situations non autorisées ou le rétablissement de l'état conforme à la loi;
 e
 de rendre, dès que les conditions sont remplies, des décisions ordonnant
 la suppression des installations d'épuration ou d'évacuation autorisées à
 titre provisoire et le raccordement au réseau d'assainissement;
 f
-de veiller à l'observation des prescriptions relatives aux secteurs de
-protection des eaux, aux aires d'alimentation, ainsi qu'aux zones et aux
-périmètres de protection des eaux souterraines et aux zones de
-protection des sources.
+de veiller à l'observation des prescriptions relatives aux secteurs de protection des eaux, aux aires d'alimentation, ainsi qu'aux zones et aux périmètres de protection des eaux souterraines et aux zones de protection
+des sources.
 2
 Les communes possédant les services spécialisés adéquats contrôlent de
 plus les nouvelles citernes et veillent au respect des prescriptions en matière
@@ -174,11 +160,9 @@ a
 les interventions techniques importantes en matière de protection des
 eaux,
 b
-les données requises pour mettre à jour le Plan directeur
-d'assainissement.
+les données requises pour mettre à jour le Plan directeur d'assainissement.
 4
-Les communes soutiennent l'OED dans l'exécution des tâches prévues à
-l'article 2, 3e alinéa. *
+Les communes soutiennent l'OED dans l'exécution des tâches prévues à l'article 2, 3e alinéa. *
 
 1.3 Organisations
 Art. 7
@@ -187,9 +171,8 @@ Les organisations de droit public sont assimilées aux communes en ce qui
 concerne les droits et les obligations découlant de la présente ordonnance.
 2
 
-Il en va de même pour les organisations de droit privé, y compris les
-collectivités soumises au droit cantonal, qui accomplissent des tâches
-publiques dans le domaine de la protection des eaux.
+Il en va de même pour les organisations de droit privé, y compris les collectivités soumises au droit cantonal, qui accomplissent des tâches publiques dans
+le domaine de la protection des eaux.
 
 821.1
 
@@ -204,13 +187,11 @@ est régie par les prescriptions de la législation sur les constructions relati
 aux plans directeurs des communes, sous réserve du 2 e alinéa.
 2
 
-Le PGEE requiert l'approbation de l'OED. Les modifications mineures ne
-nécessitent pas cette approbation. *
+Le PGEE requiert l'approbation de l'OED. Les modifications mineures ne nécessitent pas cette approbation. *
 3
 
 La décision de l'OED peut faire l'objet d'un recours auprès de la Direction des
-travaux publics, des transports et de l'énergie. Celle-ci statue en dernière
-instance cantonale. *
+travaux publics, des transports et de l'énergie. Celle-ci statue en dernière instance cantonale. *
 
 2.2 Etablissement et exploitation de l'équipement d'assainissement
 Art. 9
@@ -219,9 +200,8 @@ Etablissement d'installations
 a dans le secteur public d'assainissement
 1
 Le secteur public d'assainissement comprend les agglomérations et les
-groupes d'habitations comptant au moins cinq immeubles habités en
-permanence qui ne sont en principe pas distants de plus de 100 mètres les uns
-des autres. Dans ce secteur, la commune prévoit les installations nécessaires
+groupes d'habitations comptant au moins cinq immeubles habités en permanence qui ne sont en principe pas distants de plus de 100 mètres les uns des
+autres. Dans ce secteur, la commune prévoit les installations nécessaires
 conformément à l'article 6, 1er alinéa LCPE1), en élabore le projet et le réalise.
 Art. 10
 b dans le secteur privé d'assainissement
@@ -232,8 +212,7 @@ l'article 6, 2e alinéa LCPE2).
 2
 
 Les propriétaires fonciers acceptent les eaux usées provenant d'autres
-constructions nouvelles ou anciennes. Si nécessaire, ils agrandissent leurs
-installations.
+constructions nouvelles ou anciennes. Si nécessaire, ils agrandissent leurs installations.
 3
 
 Les dispositions ci-après s'appliquent lorsqu'aucune disposition communale
@@ -243,8 +222,7 @@ a
 1)
 2)
 
-les propriétaires fonciers se répartissent les frais afférents à des
-installations privées collectives en fonction de leur intérêt à l'installation;
+les propriétaires fonciers se répartissent les frais afférents à des installations privées collectives en fonction de leur intérêt à l'installation;
 RSB 821.0
 RSB 821.0
 
@@ -254,10 +232,8 @@ RSB 821.0
 
 b
 
-en cas de raccordements supplémentaires, ils établissent une nouvelle
-répartition des coûts en tenant compte du taux d'amortissement usuel;
-ils peuvent porter en compte un intérêt approprié en cas de réserve de
-capacités.
+en cas de raccordements supplémentaires, ils établissent une nouvelle répartition des coûts en tenant compte du taux d'amortissement usuel;
+ils peuvent porter en compte un intérêt approprié en cas de réserve de capacités.
 
 c
 
@@ -265,13 +241,11 @@ Art. 11
 c par des professionnels *
 1
 Les branchements d’immeubles, les installations de prétraitement des eaux
-usées, les canalisations, les installations d’infiltration et les installations
-auxiliaires ne peuvent être établies que par des professionnels. *
+usées, les canalisations, les installations d’infiltration et les installations auxiliaires ne peuvent être établies que par des professionnels. *
 Art. 12 *
 Entretien et exploitation des installations privées *
 1
-L’entretien et l’exploitation des installations privées incombent à leurs
-propriétaires.
+L’entretien et l’exploitation des installations privées incombent à leurs propriétaires.
 2
 
 La commune peut se charger elle-même de l’entretien et de l’exploitation de
@@ -281,8 +255,7 @@ Art. 13
 Stations d'épuration des eaux
 a Etablissement
 1
-L'OED fixe notamment les conditions suivantes à l'établissement, à
-l'agrandissement et au renouvellement d'une station d'épuration: *
+L'OED fixe notamment les conditions suivantes à l'établissement, à l'agrandissement et au renouvellement d'une station d'épuration: *
 a
 b
 c
@@ -308,10 +281,8 @@ respecte les exigences fédérales en la matière. *
 4
 
 Les projets d'établissement d'autres équipements d'assainissement tels que
-des bassins d'eaux pluviales, des déversoirs d'orage, des installations
-publiques d'infiltration et des stations publiques de relevage des eaux usées,
-sont autorisés lorsque leur documentation satisfait aux exigences et qu'ils sont
-motivés dans le PGEE de la commune et de la région d'assainissement.
+des bassins d'eaux pluviales, des déversoirs d'orage, des installations publiques d'infiltration et des stations publiques de relevage des eaux usées, sont
+autorisés lorsque leur documentation satisfait aux exigences et qu'ils sont motivés dans le PGEE de la commune et de la région d'assainissement.
 
 821.1
 
@@ -320,24 +291,19 @@ motivés dans le PGEE de la commune et de la région d'assainissement.
 Art. 14
 b Exploitation
 1
-L'exploitant ou l'exploitante d'une station d'épuration rend compte de
-l'exploitation conformément aux directives de l'OED et met les données
-requises à la disposition de cet office. *
+L'exploitant ou l'exploitante d'une station d'épuration rend compte de l'exploitation conformément aux directives de l'OED et met les données requises à la
+disposition de cet office. *
 2
 
-L'exploitant ou l'exploitante d'une petite station d'épuration assure
-l'exploitation et le contrôle de l'installation en concluant un contrat de service
-qui requiert l'approbation de l'OED. *
+L'exploitant ou l'exploitante d'une petite station d'épuration assure l'exploitation et le contrôle de l'installation en concluant un contrat de service qui requiert l'approbation de l'OED. *
 3
 
 Les communes et les organisations au sens de l'article 7 LCPE tiennent un
-journal d'exploitation et de maintenance du réseau d'assainissement et des
-ouvrages spéciaux.
+journal d'exploitation et de maintenance du réseau d'assainissement et des ouvrages spéciaux.
 Art. 15
 c Coûts
 1
-Les coûts découlant de l'exploitation de stations d'épuration centrales sont
-répartis conformément au principe de causalité.
+Les coûts découlant de l'exploitation de stations d'épuration centrales sont répartis conformément au principe de causalité.
 2
 
 La clé de répartition des coûts tient compte du nombre d'habitants raccordés
@@ -345,9 +311,8 @@ La clé de répartition des coûts tient compte du nombre d'habitants raccordés
 conformes au principe de causalité.
 3
 
-Si la part des eaux claires parasites dans une station d'épuration est
-supérieure à 60 pour cent, le débit de temps sec déterminera la répartition de
-30 pour cent au moins des coûts.
+Si la part des eaux claires parasites dans une station d'épuration est supérieure à 60 pour cent, le débit de temps sec déterminera la répartition de 30
+pour cent au moins des coûts.
 4
 
 Un règlement fixe les détails.
@@ -361,17 +326,14 @@ de places de lavage ou de stockage sont en règle générale déversées dans le
 conduites d'eaux mélangées ou résiduaires. *
 2
 
-Si les eaux usées provenant de surfaces situées près de bâtiments
-d’entreprises industrielles ou artisanales sont potentiellement polluées, elles
-sont déversées dans les conduites d'eaux mélangées ou résiduaires. *
+Si les eaux usées provenant de surfaces situées près de bâtiments d’entreprises industrielles ou artisanales sont potentiellement polluées, elles sont déversées dans les conduites d'eaux mélangées ou résiduaires. *
 3
 
 Il appartient à l'OED de statuer sur un éventuel prétraitement des eaux usées
 au sens des alinéas 1 et 2. *
 4
 
-Les eaux usées industrielles et artisanales doivent être prétraitées et
-évacuées conformément aux directives de l'OED. *
+Les eaux usées industrielles et artisanales doivent être prétraitées et évacuées conformément aux directives de l'OED. *
 
 7
 
@@ -379,9 +341,8 @@ Les eaux usées industrielles et artisanales doivent être prétraitées et
 
 5
 
-Il est interdit de laver tout véhicule automobile au moyen de produits de
-lavage, de rinçage ou de nettoyage en des lieux qui ne sont pas raccordés à
-une station d'épuration par une canalisation des eaux usées.
+Il est interdit de laver tout véhicule automobile au moyen de produits de lavage, de rinçage ou de nettoyage en des lieux qui ne sont pas raccordés à une
+station d'épuration par une canalisation des eaux usées.
 Art. 17
 Infiltration
 1
@@ -393,8 +354,7 @@ des aires de circulation publiques et privées, des aires de stationnement
 et d'autres surfaces de ce type,
 b
 les eaux claires telles que les eaux de fontaine et de drainage, les eaux
-souterraines et de source, ainsi que les eaux de refroidissement non
-polluées.
+souterraines et de source, ainsi que les eaux de refroidissement non polluées.
 2
 Si les conditions locales ne permettent pas l'infiltration, ces types d'eaux
 usées sont déversées dans des eaux de surface sous réserve de l'article 48 de
@@ -417,8 +377,7 @@ d'accès et d'aires de stationnement situées en zone d'habitation, ainsi que
 les eaux de ruissellement des routes communales et des routes privées;
 b
 les eaux claires telles que les eaux de fontaine et de drainage, les eaux
-souterraines et de source, ainsi que les eaux de refroidissement non
-polluées.
+souterraines et de source, ainsi que les eaux de refroidissement non polluées.
 5
 Les communes tiennent un cadastre d'infiltration selon les directives de
 l'OED. *
@@ -437,8 +396,7 @@ Unités de gros bétail-fumure
 1
 La charge en fertilisants provenant d'engrais de ferme est évaluée sur la base
 du nombre d'unités de gros bétail-fumure par hectare de surface fertilisable
-(UGBF/ha SF) ou sur la base d'un bilan de fumure conformément à
-l'ordonnance fédérale sur les paiements directs versés dans l'agriculture.
+(UGBF/ha SF) ou sur la base d'un bilan de fumure conformément à l'ordonnance fédérale sur les paiements directs versés dans l'agriculture.
 2
 
 Le maximum admissible d'unités de gros bétail-fumure par hectare de surface
@@ -464,9 +422,8 @@ zone de montagne 4
 1,4 UGBF.
 3
 e
-L'OED accorde des dérogations au 2 alinéa lorsque l'exploitant ou
-l'exploitante est en mesure de prouver, sur la base du bilan de fumure, que la
-situation des fertilisants dans son exploitation est équilibrée. *
+L'OED accorde des dérogations au 2 alinéa lorsque l'exploitant ou l'exploitante est en mesure de prouver, sur la base du bilan de fumure, que la situation
+des fertilisants dans son exploitation est équilibrée. *
 4
 
 Dès le 1er janvier 2006, toute exploitation pratiquant la garde d'animaux de
@@ -477,8 +434,7 @@ Entreposage des engrais
 de ferme
 1
 La durée minimale d'entreposage pour les engrais de ferme liquides, les eaux
-des étables et des habitations, le jus d'ensilage, le jus de fumier et les autres
-liquides semblables est fixée comme suit:
+des étables et des habitations, le jus d'ensilage, le jus de fumier et les autres liquides semblables est fixée comme suit:
 a
 b
 c
@@ -529,15 +485,12 @@ activités. Les services de vulgarisation agricole et l'OED apportent leur aide 
 ces entreprises. *
 2
 
-L'OED coordonne l'élimination des boues d'épuration et exerce la haute
-surveillance dans ce domaine. Il peut décider du lieu et du type d'élimination
-des boues d'épuration par voie de valorisation ou d'élimination finale. *
+L'OED coordonne l'élimination des boues d'épuration et exerce la haute surveillance dans ce domaine. Il peut décider du lieu et du type d'élimination des
+boues d'épuration par voie de valorisation ou d'élimination finale. *
 3
 
 L'utilisation des boues d'épuration en tant que fertilisants dans l'agriculture
-doit respecter les exigences liées aux prestations écologiques requises
-conformément à l'ordonnance fédérale sur les paiements directs versés dans
-l'agriculture1).
+doit respecter les exigences liées aux prestations écologiques requises conformément à l'ordonnance fédérale sur les paiements directs versés dans l'agriculture1).
 4
 
 Les entreprises d'épuration procèdent à des analyses des boues d'épuration
@@ -547,12 +500,10 @@ pour connaître leur teneur en fertilisants et en polluants.
 Art. 21
 1
 Les sites d'extraction de matériaux doivent respecter une distance minimum
-de deux mètres au-dessus du niveau maximum de la nappe phréatique. Ce
-niveau est déterminé au terme d'une période de mesure de dix ans au moins.
+de deux mètres au-dessus du niveau maximum de la nappe phréatique. Ce niveau est déterminé au terme d'une période de mesure de dix ans au moins.
 2
 
-L'extraction de matériaux se fait par étapes. L'OED est compétent pour
-autoriser chacune des étapes. *
+L'extraction de matériaux se fait par étapes. L'OED est compétent pour autoriser chacune des étapes. *
 3
 
 L'autorisation d'extraction de matériaux règle le remblayage et la remise en
@@ -576,8 +527,7 @@ autorisation. *
 Art. 22
 Cadastre des citernes
 1
-L'OED tient le cadastre des citernes qui recense les installations
-d’entreposage soumises à autorisation ou à l'obligation d'annoncer. *
+L'OED tient le cadastre des citernes qui recense les installations d’entreposage soumises à autorisation ou à l'obligation d'annoncer. *
 2
 
 Les communes lui fournissent les données requises.
@@ -595,23 +545,17 @@ installations d’entreposage et ces systèmes de détection des fuites à l'OED
 plus tard dans les 30 jours suivant le contrôle. *
 3
 
-Il ou elle annonce à l'OED les défauts importants de ces installations et
-systèmes. L'OED peut ordonner la remise en conformité de l’installation ou du
-système ou la mise hors service de l’installation par voie de décision. *
+Il ou elle annonce à l'OED les défauts importants de ces installations et systèmes. L'OED peut ordonner la remise en conformité de l’installation ou du système ou la mise hors service de l’installation par voie de décision. *
 4
 
 Les détenteurs et détentrices conservent les rapports de contrôle relatifs à
 ces installations et systèmes pendant dix ans.
 Art. 23a * Exécution par des professionnels
 1
-Seules les personnes disposant d’une formation reconnue par les
-professionnels de la branche sont autorisées à exécuter les travaux de contrôle
-et d’entretien des installations d’entreposage et des systèmes de détection des
-fuites.
+Seules les personnes disposant d’une formation reconnue par les professionnels de la branche sont autorisées à exécuter les travaux de contrôle et d’entretien des installations d’entreposage et des systèmes de détection des fuites.
 Art. 23b * Remplissage des installations
 1
-Les installations d’entreposage peuvent être remplies jusqu'au niveau
-correspondant à leur volume utile.
+Les installations d’entreposage peuvent être remplies jusqu'au niveau correspondant à leur volume utile.
 
 1)
 
@@ -623,17 +567,13 @@ RS 814.201
 
 2
 
-La personne chargée de remplir l’installation doit, avant de procéder au
-remplissage, déterminer la quantité de liquide qu’elle peut verser au maximum.
-Elle doit surveiller personnellement l’opération de remplissage et l’interrompre
-manuellement au plus tard lorsque le liquide atteint le niveau de remplissage
+La personne chargée de remplir l’installation doit, avant de procéder au remplissage, déterminer la quantité de liquide qu’elle peut verser au maximum. Elle
+doit surveiller personnellement l’opération de remplissage et l’interrompre manuellement au plus tard lorsque le liquide atteint le niveau de remplissage
 maximum admissible.
 3
 
 Si l’installation est munie d’une sonde de limiteur de remplissage, la sonde
-doit être reliée à l’organe de commande du véhicule-citerne avant le
-remplissage. Le remplissage est interdit si l’organe de commande signale un
-dérangement.
+doit être reliée à l’organe de commande du véhicule-citerne avant le remplissage. Le remplissage est interdit si l’organe de commande signale un dérangement.
 4
 
 Les réservoirs de transport dont le volume utile dépasse 450 litres et qui sont
@@ -646,10 +586,9 @@ Les petites citernes ne peuvent être remplies qu’au pistolet de remplissage.
 Art. 24 *
 Lutte contre les accidents OED *
 1
-L'OED se dote d’un service de permanence pour la protection des eaux,
-assuré 24 heures sur 24. Il est chargé de prescrire les mesures de
-réhabilitation nécessaires après un accident qui implique des substances de
-nature à polluer les eaux.
+L'OED se dote d’un service de permanence pour la protection des eaux, assuré 24 heures sur 24. Il est chargé de prescrire les mesures de réhabilitation
+nécessaires après un accident qui implique des substances de nature à polluer
+les eaux.
 
 2.7 Autorisation en matière de protection des eaux, principes et
 procédure
@@ -667,9 +606,8 @@ de coordination1) et de la législation sur les constructions, en particulier pa
 celles du décret concernant la procédure d'octroi du permis de construire 2).
 3
 
-Dans le cas de projets ne nécessitant pas un permis de construire, la
-procédure est régie par les dispositions de la loi du 23 mai 1989 sur la
-procédure et la juridiction administratives (LPJA)3). *
+Dans le cas de projets ne nécessitant pas un permis de construire, la procédure est régie par les dispositions de la loi du 23 mai 1989 sur la procédure et
+la juridiction administratives (LPJA)3). *
 1)
 2)
 3)
@@ -695,21 +633,17 @@ a
 b*
 
 les bâtiments et les parties de bâtiments avec production d'eaux usées;
-les installations et les équipements servant à l'entreposage, au
-transvasement, au transport, au conditionnement, à l'utilisation et à la
-valorisation de substances de nature à polluer les eaux, ainsi qu’à
-l’élimination des résidus de telles substances dans les secteurs
-particulièrement menacés (art. 32, al. 2 OEaux);
+les installations et les équipements servant à l'entreposage, au transvasement, au transport, au conditionnement, à l'utilisation et à la valorisation
+de substances de nature à polluer les eaux, ainsi qu’à l’élimination des résidus de telles substances dans les secteurs particulièrement menacés
+(art. 32, al. 2 OEaux);
 c
 les stations privées d'épuration des eaux et les installations d'infiltration
 privées;
 d
 les canalisations d'évacuation des eaux usées sises dans des zones ou
 des périmètres de protection des eaux et dont le tracé n'a pas été fixé
-dans le cadre de la procédure prévue par l'article 22 de la loi du 11
-novembre 1996 sur l'alimentation en eau1);
-e * les fosses à purin, les fumières, les silos et les canalisations à purin
-permanentes;
+dans le cadre de la procédure prévue par l'article 22 de la loi du 11 no vembre 1996 sur l'alimentation en eau1);
+e * les fosses à purin, les fumières, les silos et les canalisations à purin permanentes;
 f
 les sites d'extraction de matériaux (carrières, gravières, glaisières, etc.);
 g
@@ -723,9 +657,7 @@ les terrains de camping et de sport;
 k
 les cimetières;
 l
-les installations destinées au captage de la chaleur de l'eau qui ne
-requièrent pas de concession ou celles destinées à l'utilisation de la
-géothermie.
+les installations destinées au captage de la chaleur de l'eau qui ne requièrent pas de concession ou celles destinées à l'utilisation de la géothermie.
 2
 Nécessitent en outre une autorisation
 a
@@ -738,8 +670,7 @@ la modification ou l'extension de bâtiments et d'installations lorsqu'elles
 engendrent une production sensiblement plus élevée d'eaux résiduaires
 ou un changement du mode d'utilisation;
 le déversement d'eaux usées dans un cours d'eau;
-le déversement d'eaux usées industrielles et artisanales dans la
-canalisation;
+le déversement d'eaux usées industrielles et artisanales dans la canalisation;
 RSB 752.32
 
 13
@@ -755,12 +686,10 @@ l'entreposage de terre provenant du sous-sol, de matériaux d'excavation,
 de déblais ou de gravats non pollués;
 f
 les forages;
-g * les constructions situées en dessous du niveau moyen de la nappe
-phréatique ainsi que les ouvrages spéciaux du génie civil sis dans une
-zone d'eaux souterraines.
+g * les constructions situées en dessous du niveau moyen de la nappe phréatique ainsi que les ouvrages spéciaux du génie civil sis dans une zone
+d'eaux souterraines.
 3
-Nécessitent également une autorisation pour autant que le projet établi
-affecte une zone ou un périmètre de protection des eaux
+Nécessitent également une autorisation pour autant que le projet établi affecte une zone ou un périmètre de protection des eaux
 a
 b*
 c
@@ -774,14 +703,11 @@ toutes sortes.
 Art. 27
 Autorité compétente pour délivrer l'autorisation
 1
-L'OED est le service compétent de la Direction des travaux publics, des
-transports et de l'énergie pour délivrer l'autorisation en matière de protection
-des eaux, conformément à l'article 11, 3e alinéa LCPE1). Le 2e alinéa est
-réservé. *
+L'OED est le service compétent de la Direction des travaux publics, des transports et de l'énergie pour délivrer l'autorisation en matière de protection des
+eaux, conformément à l'article 11, 3e alinéa LCPE1). Le 2e alinéa est réservé. *
 2
 
-L'OED statue sur les demandes d'autorisation lorsqu'elles concernent des
-forages. *
+L'OED statue sur les demandes d'autorisation lorsqu'elles concernent des forages. *
 3
 
 La commune statue sur les demandes d'autorisation en matière de protection
@@ -791,8 +717,7 @@ b
 c
 
 des bâtiments neufs ou transformés générant uniquement des eaux
-usées domestiques et qui peuvent être raccordés immédiatement au
-réseau d'assainissement communal et à la station d'épuration centrale;
+usées domestiques et qui peuvent être raccordés immédiatement au réseau d'assainissement communal et à la station d'épuration centrale;
 des piscines privées ou
 des silos à fourrage vert.
 
@@ -807,6 +732,7 @@ des eaux usées et la protection des eaux en général, y compris les plans.
 1)
 
 Les détails figurent sur les formulaires de demande.
+
 RSB 821.0
 
 821.1
@@ -816,10 +742,9 @@ RSB 821.0
 Art. 29
 Demande générale
 1
-Lorsqu'il s'agit de projets d'une certaine importance ou que la situation
-juridique manque de clarté, il est possible de déposer tout d'abord une
-demande d'autorisation générale en matière de protection des eaux
-parallèlement à une demande de permis de construire général.
+Lorsqu'il s'agit de projets d'une certaine importance ou que la situation juridique manque de clarté, il est possible de déposer tout d'abord une demande
+d'autorisation générale en matière de protection des eaux parallèlement à une
+demande de permis de construire général.
 2
 
 L'autorisation générale est valable pour les objets approuvés, pour autant que
@@ -827,14 +752,11 @@ le projet d'exécution soit déposé en vue de l'autorisation dans les deux ans 
 suivent l'entrée en force du permis général.
 3
 
-L'article 42 du décret sur la procédure d'octroi du permis de construire 1)
-s'applique par analogie.
+L'article 42 du décret sur la procédure d'octroi du permis de construire 1) s'applique par analogie.
 Art. 30
 Sûretés
 1
-L'autorité compétente peut faire dépendre l'autorisation d'un projet qui
-représente un risque passager pour les eaux de la constitution de sûretés
-appropriées permettant de préserver ou de rétablir l'état conforme à la loi.
+L'autorité compétente peut faire dépendre l'autorisation d'un projet qui représente un risque passager pour les eaux de la constitution de sûretés appropriées permettant de préserver ou de rétablir l'état conforme à la loi.
 2
 
 Lorsque le risque a été éliminé, les sûretés sont restituées dans la mesure où
@@ -850,9 +772,7 @@ l'assainissement.
 2
 
 Le règlement communal prévoit la perception de taxes uniques et de taxes
-périodiques destinées à couvrir le coût total de l'assainissement. Les
-communes peuvent renoncer, en tout ou en partie, au prélèvement de taxes de
-raccordement uniques.
+périodiques destinées à couvrir le coût total de l'assainissement. Les communes peuvent renoncer, en tout ou en partie, au prélèvement de taxes de raccordement uniques.
 Art. 32
 Couverture des coûts
 1
@@ -871,16 +791,13 @@ RSB 725.1
 2
 
 Les attributions au financement spécial sont utilisées en priorité à des fins
-d'amortissement, conformément à l'article 25 LCPE 1), et représentent par
-année au minimum 60 pour cent de la somme des valeurs suivantes: *
+d'amortissement, conformément à l'article 25 LCPE 1), et représentent par année au minimum 60 pour cent de la somme des valeurs suivantes: *
 a
 
 1,25 pour cent de la valeur actuelle de remplacement des canalisations
 de la commune ou du groupement de communes;
 b
-3 pour cent de la valeur actuelle de remplacement des stations
-d'épuration des eaux usées de la commune ou du groupement de
-communes;
+3 pour cent de la valeur actuelle de remplacement des stations d'épuration des eaux usées de la commune ou du groupement de communes;
 c
 2 pour cent de la valeur actuelle de remplacement des ouvrages spéciaux
 de la commune ou du groupement de communes tels que les bassins
@@ -890,23 +807,16 @@ L'OED tient à jour un tableau des valeurs économiques de remplacement et
 des attributions annuelles au financement spécial. *
 4
 
-Les attributions au financement spécial telles qu'elles sont prévues au 2 e
-alinéa ne dépassent pas 200 francs par équivalent-habitant et par an. Les
-communes où le maintien de la valeur des équipements exige des attributions
-supérieures à ce montant peuvent adresser à l'OED une demande de
-contribution financière au renouvellement des installations et ouvrages
-d'assainissement. *
+Les attributions au financement spécial telles qu'elles sont prévues au 2 e alinéa ne dépassent pas 200 francs par équivalent-habitant et par an. Les communes où le maintien de la valeur des équipements exige des attributions supérieures à ce montant peuvent adresser à l'OED une demande de contribution
+financière au renouvellement des installations et ouvrages d'assainissement. *
 5
 
-Si le montant du financement spécial atteint 25 pour cent de la valeur de
-remplacement, il peut être renoncé partiellement ou totalement à des
-attributions au financement spécial. *
+Si le montant du financement spécial atteint 25 pour cent de la valeur de remplacement, il peut être renoncé partiellement ou totalement à des attributions
+au financement spécial. *
 Art. 33
 Taxes de raccordement
 1
-Pour couvrir les coûts d'investissement afférents à l'établissement et à
-l'adaptation des installations, une taxe de raccordement est perçue sur chaque
-raccordement.
+Pour couvrir les coûts d'investissement afférents à l'établissement et à l'adaptation des installations, une taxe de raccordement est perçue sur chaque raccordement.
 2
 
 La taxe de raccordement est perçue sur la base des unités de raccordement
@@ -919,6 +829,10 @@ toits déversées dans la canalisation. Elle se fonde sur le nombre de mètres
 carrés de surface drainée. Cette taxe peut également être prélevée au moyen
 d'une majoration de la taxe de raccordement ou sur la base de la surface du
 bien-fonds pondérée en fonction du type de zone à bâtir.
+4
+
+Les coefficients de base de la SBZ et les coefficients de majoration dépendent du type de zone à bâtir et de l'affectation de la parcelle au sens de la
+législation sur les constructions.
 1)
 
 RSB 821.0
@@ -927,11 +841,6 @@ RSB 821.0
 
 16
 
-4
-
-Les coefficients de base de la SBZ et les coefficients de majoration
-dépendent du type de zone à bâtir et de l'affectation de la parcelle au sens de
-la législation sur les constructions.
 5
 
 Une taxe de raccordement basée sur le nombre de mètres carrés de surface
@@ -942,42 +851,34 @@ Art. 34
 Taxes périodiques
 1
 Les communes prélèvent des taxes périodiques (taxe de base, taxe de
-consommation d'eau et taxe sur les eaux pluviales) pour couvrir les frais
-d'exploitation, ainsi que pour couvrir les frais financiers afférents aux
-installations, y compris les attributions au financement spécial qui ne sont pas
-couverts par les taxes de raccordement ou par des contributions.
+consommation d'eau et taxe sur les eaux pluviales) pour couvrir les frais d'exploitation, ainsi que pour couvrir les frais financiers afférents aux installations, y
+compris les attributions au financement spécial qui ne sont pas couverts par les
+taxes de raccordement ou par des contributions.
 2
 
-La taxe de base est perçue par logement ou par entreprise (industrie,
-artisanat, prestations de services) ou selon l'une des bases de calcul prévues à
-l'article 33, 2e alinéa.
+La taxe de base est perçue par logement ou par entreprise (industrie, artisa nat, prestations de services) ou selon l'une des bases de calcul prévues à l'article 33, 2e alinéa.
 3
 
 La taxe de consommation d'eau se fonde sur le volume d'eaux usées, qui est
 assimilé à la consommation d'eau. L'article 35 est réservé.
 4
 
-Toute personne raccordée au réseau d'assainissement qui s'alimente,
-totalement ou partiellement, à une source autre que le réseau public
-d'adduction d'eau doit faire installer à ses frais un dispositif de mesure du
-volume prélevé conformément aux prescriptions du service des eaux. En
-l'absence d'un tel dispositif, la taxe est calculée sur la base d'une estimation de
-la consommation d'eau. L'autorité communale compétente effectue cette
-estimation sur la base de données empiriques.
+Toute personne raccordée au réseau d'assainissement qui s'alimente, totalement ou partiellement, à une source autre que le réseau public d'adduction
+d'eau doit faire installer à ses frais un dispositif de mesure du volume prélevé
+conformément aux prescriptions du service des eaux. En l'absence d'un tel dispositif, la taxe est calculée sur la base d'une estimation de la consommation
+d'eau. L'autorité communale compétente effectue cette estimation sur la base
+de données empiriques.
 5
 
 Une taxe supplémentaire est perçue périodiquement sur les eaux pluviales
 des cours et des toits qui sont déversées dans la canalisation. Elle se fonde
 sur le nombre de mètres carrés de surface drainée. Le calcul de cette taxe
 peut également se faire en appliquant un coefficient de majoration à la taxe de
-base, conformément au 2e alinéa, ou en utilisant la surface du bien-fonds
-pondérée en fonction du type de zone à bâtir.
+base, conformément au 2e alinéa, ou en utilisant la surface du bien-fonds pondérée en fonction du type de zone à bâtir.
 6
 
-Une taxe périodique fondée sur le nombre de mètres carrés de surface
-drainée ou sur la surface du bien-fonds pondérée en fonction du type de zone
-à bâtir peut être perçue sur les eaux pluviales provenant de ruissellements
-routiers qui sont déversées dans la canalisation.
+Une taxe périodique fondée sur le nombre de mètres carrés de surface drainée ou sur la surface du bien-fonds pondérée en fonction du type de zone à
+bâtir peut être perçue sur les eaux pluviales provenant de ruissellements routiers qui sont déversées dans la canalisation.
 
 17
 
@@ -986,9 +887,7 @@ routiers qui sont déversées dans la canalisation.
 Art. 35
 Entreprises industrielles, artisanales et de prestations de services
 1
-Les entreprises industrielles, artisanales et de prestations de services (ciaprès entreprises) sont assujetties à une taxe de raccordement au sens de
-l'article 33, ainsi qu'à une taxe de base et à une taxe de déversement d'eaux
-pluviales au sens des articles 33 et 34.
+Les entreprises industrielles, artisanales et de prestations de services (ciaprès entreprises) sont assujetties à une taxe de raccordement au sens de l'article 33, ainsi qu'à une taxe de base et à une taxe de déversement d'eaux plu viales au sens des articles 33 et 34.
 2
 
 Pour la perception des taxes de consommation d'eau, les entreprises sont
@@ -996,9 +895,7 @@ classées en gros et en petits pollueurs.
 3
 
 La taxe de consommation d'eau est basée sur le volume d'eaux usées pour
-les petits pollueurs. Les propriétaires des bâtiments et des installations font
-poser et entretiennent à leurs frais le dispositif de mesure nécessaire
-conformément aux instructions de l'autorité communale compétente.
+les petits pollueurs. Les propriétaires des bâtiments et des installations font poser et entretiennent à leurs frais le dispositif de mesure nécessaire conformé ment aux instructions de l'autorité communale compétente.
 4
 
 Lorsque le volume d'eaux usées ne diffère manifestement guère de la
@@ -1022,31 +919,42 @@ agrandissement. Elle est calculée conformément à l'article 33.
 
 4 Fonds pour l'assainissement *
 4.1 Redevance sur les eaux usées *
-Art. 36a *
-
-Redevance sur les eaux usées
-a Traitement dans les installations extracantonales
+Art. 36a * Traitement dans les installations extracantonales *
 1
-Si des eaux usées sont traitées dans des stations d'épuration
-extracantonales, les communes peuvent convenir avec les exploitants de ces
-installations que ceux-ci versent directement la redevance.
+Si des eaux usées sont traitées dans des stations d'épuration extracantonales, les communes peuvent convenir avec les exploitants de ces installations
+que ceux-ci versent directement la redevance.
 2
+3
 
 Les conventions de ce type sont soumises à l'OED pour approbation. *
+
+Pour les stations d'épuration auxquelles sont raccordées des communes extracantonales, il est procédé à une réduction de la redevance conformément à
+la clé de répartition fixée (art. 15).
 
 821.1
 
 18
 
-3
+Art. 36a1 * Montant de la redevance sur les eaux usées
+1
+La redevance sur les eaux usées s'élève à
+a
+b
+c
+d
+e
 
-Pour les stations d'épuration auxquelles sont raccordées des communes
-extracantonales, il est procédé à une réduction de la redevance conformément
-à la clé de répartition fixée (art. 15).
+trois centimes par mètre cube d'eaux usées épurées,
+40 centimes par kilogramme de demande chimique en oxygène mesurée
+au point de rejet,
+2,40 francs par kilogramme d'azote ammoniacal mesuré au point de rejet,
+60 centimes par kilogramme d'azote nitrique mesuré au point de rejet,
+18 francs par kilogramme de phosphore total mesuré au point de rejet.
+
 Art. 36b *
 
-b Détermination de la charge polluante résiduelle et de la quantité
-d'eaux usées
+Détermination de la charge polluante résiduelle et de la quantité
+d'eaux usées *
 1
 Les redevables déterminent la charge polluante résiduelle et la quantité
 d'eaux usées épurées.
@@ -1054,44 +962,39 @@ d'eaux usées épurées.
 
 Si la charge polluante résiduelle ou la quantité d'eaux usées ne peuvent pas
 être déterminées, elles sont calculées d'après les valeurs mesurées l'année
-précédente pendant la même période ou évaluées sur la base du nombre
-d'habitants et de la consommation d'eau des grandes entreprises sises dans le
+précédente pendant la même période ou évaluées sur la base du nombre d'habitants et de la consommation d'eau des grandes entreprises sises dans le
 bassin versant de la canalisation.
 3
 
 En cas d'augmentation momentanée de la charge polluante résiduelle du fait
-de travaux de transformation ou d'assainissement, les valeurs mesurées
-l'année précédente pendant la même période servent de base de calcul
+de travaux de transformation ou d'assainissement, les valeurs mesurées l'année précédente pendant la même période servent de base de calcul
 a
 
-s'il est établi que les travaux de transformation ou d'assainissement
-visaient à la protection des eaux, qu'ils étaient de courte durée et que la
+s'il est établi que les travaux de transformation ou d'assainissement visaient à la protection des eaux, qu'ils étaient de courte durée et que la
 charge polluante résiduelle a été réduite dans la mesure du possible, et
 b * si l'OED a été préalablement avisé de l'exécution desdits travaux.
 4
-Les redevables communiquent à l'OED, pour la fin du mois de février de
-l'année en cours, la charge polluante résiduelle et la quantité d'eaux usées ou
-les données nécessaires à l'évaluation de ces valeurs. *
+Les redevables communiquent à l'OED, pour la fin du mois de février de l'année en cours, la charge polluante résiduelle et la quantité d'eaux usées ou les
+données nécessaires à l'évaluation de ces valeurs. *
 5
 
 L'OED peut effectuer des mesures de contrôle et corriger, le cas échéant, les
 valeurs fournies par les redevables. *
-Art. 36c * c Perception
+Art. 36c * Perception *
 1
 L'OED facture la redevance une fois par an sur la base de la charge polluante
 résiduelle et de la quantité d'eaux usées telles qu'elles ont été déterminées ou
 évaluées l'année précédente. La redevance est perçue en deux tranches. *
-2
-
-Les redevables mettent à la disposition de l'OED tous les documents et
-moyens de preuve qui sont nécessaires à la vérification des indications
-fournies. L'OED est habilité à effectuer des contrôles. *
 
 19
 
 821.1
 
-Art. 36d * d Remboursement
+2
+
+Les redevables mettent à la disposition de l'OED tous les documents et
+moyens de preuve qui sont nécessaires à la vérification des indications fournies. L'OED est habilité à effectuer des contrôles. *
+Art. 36d * Remboursement *
 1
 Sur demande, les entreprises pour lesquelles la charge financière annuelle
 liée à la redevance sur les eaux usées et à la taxe sur les déchets dépasse
@@ -1102,18 +1005,14 @@ maximum des frais excédant ce montant.
 La demande est traitée par l'OED. *
 
 4.2 Subventions du Fond *
-Art. 36e *
-
-Subventions du fonds
-a Demande
+Art. 36e * Demande *
 1
-Le dossier de la demande de subvention contiendra tous les documents et
-indications qui sont nécessaires pour vérifier le droit à la subvention.
+Le dossier de la demande de subvention contiendra tous les documents et indications qui sont nécessaires pour vérifier le droit à la subvention.
 2
 
 Les demandes de subvention portant sur des projets d'envergure peuvent
 être traitées par étapes.
-Art. 36f * b Tâches de l'OED *
+Art. 36f * Tâches de l'OED *
 1
 L'OED exerce notamment les tâches et les attributions suivantes: *
 a
@@ -1126,8 +1025,7 @@ g
 
 traitement des demandes,
 demande de documents supplémentaires,
-fixation des coûts imputables liés aux installations donnant droit à
-subvention et des suppléments aux taux de subvention,
+fixation des coûts imputables liés aux installations donnant droit à subvention et des suppléments aux taux de subvention,
 fixation des conditions et charges nécessaires pour garantir l'observation
 des dispositions légales,
 décisions portant rejet des demandes,
@@ -1135,88 +1033,76 @@ décisions portant rejet des demandes,
 moyens du Fonds,
 administration du Fonds pour l'assainissement.
 
-Art. 36g * c Coûts de maintien de la valeur et équivalents-habitants
+Art. 36g * Coûts de maintien de la valeur et équivalents-habitants *
 1
 Les coûts de maintien de la valeur correspondent aux apports au financement
 spécial pour le maintien de la valeur (art. 32, al. 2).
-2
-
-Les équivalents-habitants correspondent à la charge moyenne des stations
-d'épuration mesurée sur la base de la demande chimique en oxygène (DCO).
-La ventilation des équivalents-habitants par commune se fait selon la clé de
-répartition des coûts (art. 15). *
 
 821.1
 
 20
 
+2
+
+Les équivalents-habitants correspondent à la charge moyenne des stations
+d'épuration mesurée sur la base de la demande chimique en oxygène (DCO).
+La ventilation des équivalents-habitants par commune se fait selon la clé de répartition des coûts (art. 15). *
 3
 
 Pour les stations d'épuration ne disposant pas des données nécessaires, les
 équivalents-habitants sont évalués sur la base du nombre d'habitants et de la
 consommation d'eau des grandes entreprises sises dans le bassin versant de
 la canalisation.
-Art. 36h * d Versement
+Art. 36h * Versement *
 1
-Les subventions sont versées par acomptes appropriés en fonction des
-ressources du Fonds et de l'avancement des travaux.
+Les subventions sont versées par acomptes appropriés en fonction des ressources du Fonds et de l'avancement des travaux.
 2
 
-L'OED procède à une retenue appropriée sur les acomptes, qui ne sera
-versée en règle générale qu'au moment de l'approbation du décompte final. *
+L'OED procède à une retenue appropriée sur les acomptes, qui ne sera versée en règle générale qu'au moment de l'approbation du décompte final. *
 3
 
-Le versement final s'opère sur la base du décompte définitif approuvé.
-Lorsqu'il est établi que des frais supplémentaires sont dus au renchérissement,
-la subvention est versée sans qu'il soit nécessaire de déposer une nouvelle
-demande.
-Art. 36i * e Caducité
+Le versement final s'opère sur la base du décompte définitif approuvé. Lorsqu'il est établi que des frais supplémentaires sont dus au renchérissement, la
+subvention est versée sans qu'il soit nécessaire de déposer une nouvelle demande.
+Art. 36i * Caducité *
 1
-La promesse de subvention devient caduque si les travaux n'ont pas
-commencé dans un délai de trois ans à compter de la date de ladite promesse.
+La promesse de subvention devient caduque si les travaux n'ont pas commencé dans un délai de trois ans à compter de la date de ladite promesse.
 2
 
-Il n'est plus opéré de versement final si le décompte définitif n'est pas
-présenté dans les cinq ans qui suivent la mise en service de l'ouvrage.
+Il n'est plus opéré de versement final si le décompte définitif n'est pas présenté dans les cinq ans qui suivent la mise en service de l'ouvrage.
 
 5 Carte de protection des eaux
 Art. 37
 Carte de protection des eaux
 1
-La carte de protection des eaux comporte, sur les feuilles de la carte
-topographique au 1:25 000e , l'indication des secteurs de protection des eaux
-et des aires d'alimentation, ainsi que des zones et périmètres de protection des
-eaux souterraines, tels qu'ils figurent dans l'ordonnance fédérale sur la
-protection des eaux, et l'indication des zones de protection des sources.
+La carte de protection des eaux comporte, sur les feuilles de la carte topographique au 1:25 000e , l'indication des secteurs de protection des eaux et des
+aires d'alimentation, ainsi que des zones et périmètres de protection des eaux
+souterraines, tels qu'ils figurent dans l'ordonnance fédérale sur la protection
+des eaux, et l'indication des zones de protection des sources.
 2
 
 L'OED procède aux études hydrogéologiques nécessaires et réunit tous les
 documents utiles. *
-3
-
-Il reporte les résultats de ses recherches sur la carte définie au 1 er alinéa, qui
-est périodiquement revue et mise à jour selon les connaissances les plus
-récentes.
 
 21
 
 821.1
 
+3
+
+Il reporte les résultats de ses recherches sur la carte définie au 1 er alinéa, qui
+est périodiquement revue et mise à jour selon les connaissances les plus récentes.
 Art. 38
 Secteurs de protection des eaux, procédure et effets juridiques
 1
-Avant de définir les secteurs de protection des eaux, l'OED entend les
-communes et les services concernés. Il tient compte, dans la mesure du
-possible, des suggestions formulées. *
+Avant de définir les secteurs de protection des eaux, l'OED entend les communes et les services concernés. Il tient compte, dans la mesure du possible,
+des suggestions formulées. *
 2
 
 Il met la carte de protection des eaux à la disposition des communes, des
 préfectures et d'autres services intéressés.
 3
 
-Les conditions et charges qui découlent de la définition des secteurs de
-protection des eaux conformément au 1 er alinéa seront reprises dans les
-autorisations en matière de protection des eaux.
+Les conditions et charges qui découlent de la définition des secteurs de protection des eaux conformément au 1er alinéa seront reprises dans les autorisations en matière de protection des eaux.
 Art. 39
 Inventaire
 1
@@ -1227,20 +1113,17 @@ Toute personne intéressée peut les consulter.
 
 3
 
-Les services cantonaux et les communes qui font réaliser une étude
-géologique ou hydrogéologique remettent gratuitement une copie de leur
-rapport à l'OED. *
+Les services cantonaux et les communes qui font réaliser une étude géologique ou hydrogéologique remettent gratuitement une copie de leur rapport à
+l'OED. *
 
 6 Exécution
 Art. 40
 Contrainte directe
 1
-Pour remédier à une pollution des eaux ou protéger les eaux contre un
-danger imminent, l'autorité ordonne sans délai par voie de décision les
-mesures qui s'imposent, telles que la mise hors service de citernes,
-d'installations de production ou de traitement des eaux, l'enlèvement
-d'équipements défectueux, des analyses du sol et d'autres analyses ainsi que,
-le cas échéant, une interdiction d'habiter ou d'exploiter.
+Pour remédier à une pollution des eaux ou protéger les eaux contre un danger imminent, l'autorité ordonne sans délai par voie de décision les mesures
+qui s'imposent, telles que la mise hors service de citernes, d'installations de
+production ou de traitement des eaux, l'enlèvement d'équipements défectueux,
+des analyses du sol et d'autres analyses ainsi que, le cas échéant, une interdiction d'habiter ou d'exploiter.
 Art. 41
 Obligation de tolérer des tiers
 1
@@ -1252,27 +1135,23 @@ Elles bénéficient du libre accès à tous les équipements d'assainissement et
 de protection des eaux et à d'autres installations pour autant que celles-ci
 jouent un rôle important pour la protection des eaux. Elles sont soumises à
 l'obligation de discrétion.
-3
-
-Elles peuvent requérir l'aide des autres organes de police de la protection des
-eaux, mais leur accordent également leur soutien en cas de besoin.
 
 821.1
 
 22
 
+3
+
+Elles peuvent requérir l'aide des autres organes de police de la protection des
+eaux, mais leur accordent également leur soutien en cas de besoin.
 Art. 42
 Branchements au-delà des limites de la commune
 1
 Sauf dispositions contraires du règlement communal ou des contrats passés
-entre les communes, les règles suivantes s'appliquent aux branchements
-d'immeubles d'une commune au réseau d'assainissement d'une autre
-commune:
+entre les communes, les règles suivantes s'appliquent aux branchements d'immeubles d'une commune au réseau d'assainissement d'une autre commune:
 a
 
-la commune où est sis le bien-fonds produisant des eaux usées est
-compétente pour ordonner le raccordement de bâtiments au réseau
-d'assainissement d'une autre commune;
+la commune où est sis le bien-fonds produisant des eaux usées est compétente pour ordonner le raccordement de bâtiments au réseau d'assainissement d'une autre commune;
 b
 avant de rendre une décision, cette commune requiert le consentement
 des communes et groupements de communes qui collectent les eaux
@@ -1285,16 +1164,14 @@ elle perçoit les taxes uniques et périodiques selon son règlement et verse
 un montant approprié aux communes ou aux groupements de communes
 qui collectent les eaux usées.
 2
-L'OED statue si aucun accord n'intervient entre les communes ou
-groupements de communes quant au raccordement, à l'exécution des travaux
-ou à la répartition du produit des taxes. *
+L'OED statue si aucun accord n'intervient entre les communes ou groupements de communes quant au raccordement, à l'exécution des travaux ou à la
+répartition du produit des taxes. *
 Art. 43
 Notification de jugements pénaux
 1
-Les tribunaux communiquent à la Direction des travaux publics, des
-transports et de l'énergie tous les jugements pénaux et décisions de non-lieu
-rendus en application de la législation fédérale et cantonale en matière de
-protection des eaux, avec leurs considérants.
+Les tribunaux communiquent à la Direction des travaux publics, des transports et de l'énergie tous les jugements pénaux et décisions de non-lieu rendus
+en application de la législation fédérale et cantonale en matière de protection
+des eaux, avec leurs considérants.
 2
 
 L'OED communique à l'Office de l'agriculture et de la nature les jugements
@@ -1316,15 +1193,11 @@ prévue à l'article 19 doit être achevée au plus tard le 31 octobre 2007.
 2
 
 Les exploitations qui bénéficient de contributions aux termes de l'ordonnance
-fédérale sur les paiements directs versés dans l'agriculture 1), ainsi que les
-exploitations agricoles dont les capacités d'entreposage sont inférieures à 70
-pour cent des capacités requises, doivent construire les installations
-nécessaires d'ici au 31 décembre 2001.
+fédérale sur les paiements directs versés dans l'agriculture 1), ainsi que les exploitations agricoles dont les capacités d'entreposage sont inférieures à 70
+pour cent des capacités requises, doivent construire les installations nécessaires d'ici au 31 décembre 2001.
 3
 
-Les installations pour l'entreposage de fumier qui ne remplissent pas les
-exigences prévues à l'article 19 doivent être mises en conformité d'ici au 31
-décembre 2001.
+Les installations pour l'entreposage de fumier qui ne remplissent pas les exigences prévues à l'article 19 doivent être mises en conformité d'ici au 31 décembre 2001.
 4
 
 L'OED peut autoriser des dérogations qui peuvent notamment être accordées
@@ -1342,25 +1215,19 @@ Les actes législatifs suivants sont abrogés:
 1.
 2.
 3.
-
 4.
 
 5.
 
 ordonnance cantonale du 15 mai 1991 sur la protection des eaux (OPE),
 arrêté du Conseil-exécutif no 1341 du 15 mai 1996,
-décision I du 20 avril 1978 de la Direction des travaux publics, des
-transports et de l'énergie concernant la délégation de compétences aux
-communes en matière de procédure d'autorisations de protection des
-eaux,
+décision I du 20 avril 1978 de la Direction des travaux publics, des transports et de l'énergie concernant la délégation de compétences aux communes en matière de procédure d'autorisations de protection des eaux,
 décision II du 29 septembre 1984 de la Direction des travaux publics, des
 transports et de l'énergie concernant la délégation de compétences aux
 communes en matière de procédure d'autorisations de protection des
 eaux,
-décision du 28 avril 1978 de la Direction des travaux publics, des
-transports et de l'énergie concernant la délégation à des subdivisions de
-l'Office de l'économie hydraulique et énergétique de compétences en
-matière de procédure d'autorisations de protection des eaux.
+décision du 28 avril 1978 de la Direction des travaux publics, des transports et de l'énergie concernant la délégation à des subdivisions de l'Office de l'économie hydraulique et énergétique de compétences en matière
+de procédure d'autorisations de protection des eaux.
 
 Art. 47
 Entrée en vigueur
@@ -1427,8 +1294,7 @@ Décision
 27.08.2008
 27.08.2008
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.06.1999
 01.01.2001
 01.01.2002
@@ -1557,8 +1423,8 @@ modifié
 introduit
 introduit
 modifié
-modifié
 titre modifié
+modifié
 introduit
 
 99-31
@@ -1651,8 +1517,7 @@ Décision
 29.10.2008
 
 26
-Entrée en
-vigueur
+Entrée en vigueur
 01.11.2008
 01.11.2008
 01.11.2008
@@ -1750,8 +1615,8 @@ Art. 23 al. 2
 Art. 23 al. 3
 
 introduit
-modifié
 titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -1864,10 +1729,19 @@ Décision
 29.10.2008
 29.10.2008
 29.10.2008
+01.05.2019
+01.05.2019
+01.05.2019
+01.05.2019
+01.05.2019
+01.05.2019
+01.05.2019
+01.05.2019
+01.05.2019
+01.05.2019
 
 821.1
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2009
 01.01.2009
 01.01.2009
@@ -1891,6 +1765,16 @@ vigueur
 01.01.2009
 01.01.2009
 01.01.2009
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Elément
 
@@ -1921,7 +1805,18 @@ Art. 39 al. 3
 Art. 42 al. 2
 Art. 43 al. 2
 Art. 44 al. 4
+Art. 36a
+Art. 36a1
+Art. 36b
+Art. 36c
+Art. 36d
+Art. 36e
+Art. 36f
+Art. 36g
+Art. 36h
+Art. 36i
 
+modifié
 titre modifié
 modifié
 modifié
@@ -1934,7 +1829,6 @@ modifié
 modifié
 modifié
 modifié
-modifié
 titre modifié
 modifié
 modifié
@@ -1945,6 +1839,16 @@ modifié
 modifié
 modifié
 modifié
+titre modifié
+introduit
+titre modifié
+titre modifié
+titre modifié
+titre modifié
+titre modifié
+titre modifié
+titre modifié
+titre modifié
 
 08-125
 08-125
@@ -1969,6 +1873,16 @@ modifié
 08-125
 08-125
 08-125
+19-028
+19-028
+19-028
+19-028
+19-028
+19-028
+19-028
+19-028
+19-028
+19-028
 
 821.1
 
@@ -2063,8 +1977,7 @@ Art. 20 al. 2
 29.10.2008
 29.10.2008
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.06.1999
 01.11.2008
 01.01.2009
@@ -2133,8 +2046,8 @@ modifié
 modifié
 titre modifié
 modifié
-titre modifié
 modifié
+titre modifié
 modifié
 modifié
 modifié
@@ -2237,16 +2150,16 @@ Art. 32 al. 5
 Titre 4
 Titre 4.1
 Art. 36a
+Art. 36a
 Art. 36a al. 2
+Art. 36a1
+Art. 36b
 Art. 36b
 Art. 36b al. 3, b
 Art. 36b al. 4
 Art. 36b al. 5
 Art. 36c
-Art. 36c al. 1
-Art. 36c al. 2
-Art. 36d
-Art. 36d al. 2
+Art. 36c
 
 29.10.2008
 29.10.2008
@@ -2282,19 +2195,18 @@ Art. 36d al. 2
 22.08.2001
 22.08.2001
 22.08.2001
+01.05.2019
+29.10.2008
+01.05.2019
+22.08.2001
+01.05.2019
+29.10.2008
+29.10.2008
 29.10.2008
 22.08.2001
-29.10.2008
-29.10.2008
-29.10.2008
-22.08.2001
-29.10.2008
-29.10.2008
-22.08.2001
-29.10.2008
+01.05.2019
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2009
 01.01.2009
 01.01.2009
@@ -2329,16 +2241,16 @@ vigueur
 01.01.2002
 01.01.2002
 01.01.2002
+01.01.2019
+01.01.2009
+01.01.2019
+01.01.2002
+01.01.2019
+01.01.2009
+01.01.2009
 01.01.2009
 01.01.2002
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2002
-01.01.2009
-01.01.2009
-01.01.2002
-01.01.2009
+01.01.2019
 
 Modification
 
@@ -2378,16 +2290,16 @@ modifié
 introduit
 introduit
 introduit
+titre modifié
 modifié
 introduit
+introduit
+titre modifié
 modifié
 modifié
 modifié
 introduit
-modifié
-modifié
-introduit
-modifié
+titre modifié
 
 08-125
 08-125
@@ -2423,16 +2335,16 @@ modifié
 01-60
 01-60
 01-60
+19-028
+08-125
+19-028
+01-60
+19-028
+08-125
+08-125
 08-125
 01-60
-08-125
-08-125
-08-125
-01-60
-08-125
-08-125
-01-60
-08-125
+19-028
 
 821.1
 
@@ -2442,15 +2354,25 @@ Elément
 
 Décision
 
+Art. 36c al. 1
+Art. 36c al. 2
+Art. 36d
+Art. 36d
+Art. 36d al. 2
 Titre 4.2
 Art. 36e
+Art. 36e
+Art. 36f
 Art. 36f
 Art. 36f
 Art. 36f al. 1
 Art. 36g
+Art. 36g
 Art. 36g al. 2
 Art. 36h
+Art. 36h
 Art. 36h al. 2
+Art. 36i
 Art. 36i
 Art. 37 al. 2
 Art. 37 al. 2
@@ -2466,16 +2388,26 @@ Art. 43 al. 2
 Art. 44 al. 4
 Art. 45
 
-22.08.2001
-22.08.2001
-22.08.2001
 29.10.2008
 29.10.2008
 22.08.2001
+01.05.2019
+29.10.2008
+22.08.2001
+22.08.2001
+01.05.2019
+22.08.2001
+29.10.2008
+01.05.2019
+29.10.2008
+22.08.2001
+01.05.2019
 27.08.2008
 22.08.2001
+01.05.2019
 29.10.2008
 22.08.2001
+01.05.2019
 26.10.2005
 29.10.2008
 26.10.2005
@@ -2490,18 +2422,27 @@ Art. 45
 29.10.2008
 13.10.2004
 
-Entrée en
-vigueur
-01.01.2002
-01.01.2002
-01.01.2002
+Entrée en vigueur
 01.01.2009
 01.01.2009
 01.01.2002
+01.01.2019
+01.01.2009
+01.01.2002
+01.01.2002
+01.01.2019
+01.01.2002
+01.01.2009
+01.01.2019
+01.01.2009
+01.01.2002
+01.01.2019
 01.11.2008
 01.01.2002
+01.01.2019
 01.01.2009
 01.01.2002
+01.01.2019
 01.01.2006
 01.01.2009
 01.01.2006
@@ -2520,16 +2461,26 @@ Modification
 
 Référence ROB
 
-introduit
-introduit
+modifié
+modifié
 introduit
 titre modifié
 modifié
 introduit
+introduit
+titre modifié
+introduit
+titre modifié
+titre modifié
 modifié
 introduit
+titre modifié
 modifié
 introduit
+titre modifié
+modifié
+introduit
+titre modifié
 modifié
 modifié
 modifié
@@ -2544,16 +2495,26 @@ modifié
 modifié
 abrogé
 
-01-60
-01-60
-01-60
 08-125
 08-125
 01-60
+19-028
+08-125
+01-60
+01-60
+19-028
+01-60
+08-125
+19-028
+08-125
+01-60
+19-028
 08-95
 01-60
+19-028
 08-125
 01-60
+19-028
 05-129
 08-125
 05-129
