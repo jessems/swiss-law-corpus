@@ -1,306 +1,471 @@
 ---
 jurisdiction: "FR"
 number: "834.1.2"
-title: "Gesetz für Hilfe an Sonderheime für Behinderte oder Schwererziehbare"
+title: "Gesetz über die sonder- und sozialpädagogischen Institutionen und die professionellen Pflegefamilien"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/27943/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/27944/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5974"
 format: "pdf"
 ---
 
 834.1.2
-Loi d'aide aux institutions spécialisées pour personnes
-handicapées ou inadaptées
-du 20.05.1986 (version entrée en vigueur le 01.01.2011)
+Loi sur les institutions spécialisées et les familles d'accueil
+professionnelles (LIFAP)
+du 16.11.2017 (version entrée en vigueur le 01.01.2019)
 
 Le Grand Conseil du canton de Fribourg
-Vu le message du Conseil d'Etat du 10 septembre 1985;
+Vu les articles 112b al. 2 et 123 de la Constitution fédérale du 18 avril 1999;
+Vu la loi fédérale du 5 octobre 1984 sur les prestations de la Confédération
+dans le domaine de l'exécution des peines et des mesures;
+Vu la loi fédérale du 6 octobre 2006 sur les institutions destinées à promou voir l'intégration des personnes invalides;
+Vu le message 2017-DSAS-29 du Conseil d'Etat du 13 juin 2017;
 Sur la proposition de cette autorité,
 
 Décrète:
-Art. 1
-Champ d'application
-1
-La présente loi s'applique aux institutions spécialisées pour personnes handicapées ou inadaptées et à celles qui accueillent des mineurs placés par
-mesure éducative ainsi qu'aux familles d'accueil professionnelles.
-Art. 2
-Définitions – Institution spécialisée
-1
-L'institution spécialisée est celle qui, grâce à une organisation et des structures appropriées, est en mesure d'offrir aux personnes handicapées, inadap tées ou placées par mesure éducative, une éducation, une instruction, une
-formation professionnelle ou une occupation adaptées à leur état, et, au besoin, de les héberger.
-Art. 3
-Définitions – Personne handicapée
-1
-La personne handicapée est celle dont l'état nécessite des mesures particulières, mais non médicales, en raison d'une déficience de ses activités phy siques, mentales ou psychiques.
-Art. 4
-Définitions – Personne inadaptée
-1
-La personne inadaptée est celle qui présente des troubles du comportement
-nécessitant des mesures éducatives particulières.
-Art. 5
-Définitions – Mesure éducative
-1
-La personne placée par mesure éducative est le mineur qui, en raison d'une
-carence éducative, doit être confié à une institution par un service compétent.
 1
 
-Aide aux institutions spécialisées pour personnes handicapées – L
+Généralités
+
+Art. 1
+But et objet
+1
+La présente loi a pour but d'assurer l'adéquation et la qualité des prestations offertes par les institutions spécialisées et les familles d'accueil professionnelles.
+2
+Dans ce but, elle:
+a) définit les conditions auxquelles les prestations des institutions
+peuvent être offertes;
+b) fixe l'organisation des relations entre l'Etat et les institutions ainsi
+qu'avec les familles d'accueil professionnelles;
+c) détermine les conditions auxquelles les prestations des institutions et
+les familles d'accueil professionnelles font l'objet d'un financement
+des pouvoirs publics.
+
+1
+
+Institutions spécialisées et familles d'accueil professionnelles - L
+
+2
+2.1
 
 834.1.2
 
+Institutions spécialisées
+Dispositions communes
+
+Art. 2
+Définition
+1
+L'institution spécialisée est un établissement qui offre des prestations rési dentielles d'hébergement, d'enseignement, de formation, d'occupation ou de
+travail à des personnes en situation de handicap, souffrant d'addiction ou nécessitant des mesures d'action socio-éducative.
+2
+Elle peut aussi fournir des prestations ambulatoires.
+Art. 3
+Planification
+1
+La planification de l'offre de prestations institutionnelles se fonde sur une
+analyse des besoins et tient compte des prestations disponibles dans le canton et hors canton.
+2
+Elle est arrêtée par le Conseil d'Etat.
+Art. 4
+Coordination
+1
+L'Etat veille à coordonner les prestations institutionnelles avec celles
+d'autres prestataires.
+2
+Il assure la transition au sein du dispositif institutionnel, de même qu'entre
+les institutions et les milieux familial, scolaire et professionnel de la personne.
+3
+Le Conseil d'Etat nomme une commission chargée de:
+a) préaviser les projets de planification à l'intention du Conseil d'Etat;
+b) élaborer des propositions en vue d'améliorer la coordination du dispositif institutionnel.
+4
+Elle est composée de représentants et représentantes des Directions du
+Conseil d'Etat concernées, des communes ainsi que des institutions spéciali sées et d'autres prestataires.
+Art. 5
+Autorisation d'exploiter
+1
+L'exploitation d'une institution spécialisée disposant d'une capacité d'ac cueil de plus de cinq personnes est soumise à autorisation.
+2
+L'autorisation d'exploiter est accordée si l'institution:
+a) dispose des locaux et de l'équipement répondant aux exigences d'hygiène et de sécurité correspondant aux besoins de la population ac cueillie;
 2
 
-La personne placée par mesures éducatives peut, à titre exceptionnel, être
-un ou une jeune adulte, en particulier s'il s'agit d'une jeune mère placée
-avec son enfant. Les dispositions d'exécution sont fixées par la Direction
-chargée des institutions de santé 1) (ci-après: la Direction).
+Institutions spécialisées et familles d'accueil professionnelles - L
+
+834.1.2
+
+b)
+
+présente un concept d'accompagnement ainsi qu'une organisation en
+adéquation avec celui-ci;
+c) remplit les exigences de qualité définies par le Conseil d'Etat;
+d) est dirigée par des personnes qui bénéficient d'une formation adéquate
+ainsi que d'une expérience suffisante et qui présentent les garanties né cessaires à un exercice irréprochable de leur profession.
+3
+Le Conseil d'Etat désigne l'autorité compétente et fixe la procédure.
 Art. 6
-Création d'institution spécialisée
+Reconnaissance
 1
-En cas de besoin, l'Etat peut encourager la création d'institutions spéciali sées.
+Pour pouvoir bénéficier d'une subvention des pouvoirs publics, l'institution
+spécialisée doit être au bénéfice d'une autorisation d'exploiter au sens de
+l'article 5 et d'une reconnaissance.
+2
+La reconnaissance est octroyée pour une durée de cinq ans lorsque les
+prestations de l'institution spécialisée:
+a) répondent aux critères de qualité, de formation et de gestion définis
+par le Conseil d'Etat;
+b) respectent le principe d'économicité;
+c) correspondent aux besoins définis dans la planification des prestations
+relevant de la compétence du canton;
+d) ont été précisées dans une convention-cadre qui contient les modalités
+de collaboration entre l'Etat et l'institution.
 Art. 7
-Contribution des pouvoirs publics
+Subventionnement des institutions spécialisées reconnues
 1
-L'Etat et les communes contribuent aux frais d'exploitation des institutions
-spécialisées par la prise en charge de l'excédent des charges d'exploitation.
+Les pouvoirs publics prennent en charge le déficit d'exploitation admis par
+l'Etat.
 2
-Le règlement d'exécution fixe le mode de calcul de l'excédent des charges
-d'exploitation.
+Ils participent au financement des investissements par la prise en considération, dans le compte d'exploitation, des charges d'intérêt et d'amortissement.
+3
+Ils contribuent au financement des investissements immobiliers en fonction de la capacité financière des institutions.
+4
+La subvention des pouvoirs publics et les modalités relatives à son octroi
+sont définies annuellement dans un contrat de prestations.
+5
+Les conventions intercantonales sont réservées.
 Art. 8
-Placement hors du canton
+Contribution des bénéficiaires de prestations
 1
-Lorsque le placement d'une personne mentionnée à l'article 2 s'impose
-dans un établissement extérieur au canton, la contribution des pouvoirs publics s'étend à la totalité des frais occasionnés par le placement après déduc tion de la participation des intéressés.
+Les bénéficiaires des prestations ou les débiteurs et débitrices de leur obligation d'entretien participent au coût de leur accompagnement.
 2
-Le placement hors du canton doit être autorisé par la Direction.
+Le Conseil d'Etat définit les modalités de cette contribution.
+3
+
+Institutions spécialisées et familles d'accueil professionnelles - L
+
+834.1.2
+
 Art. 9
-Répartition de la contribution des pouvoirs publics
+Répartition de la subvention entre collectivités publiques
 1
-La contribution des pouvoirs publics aux frais d'exploitation des institutions spécialisées est mise à raison de 45 % à la charge du canton et à raison
-de 55 % à la charge des communes.
+La subvention des pouvoirs publics est mise à raison de 45 % à la charge
+de l'Etat et de 55 % à la charge des communes.
 2
 La répartition entre les communes s'opère au prorata de leur population
 dite légale, sur la base des derniers chiffres arrêtés par le Conseil d'Etat.
 Art. 10
-Conditions de la contribution des pouvoirs publics
+Association faîtière
 1
-La contribution des pouvoirs publics aux frais d'exploitation des institutions spécialisées est subordonnée aux conditions suivantes:
-a) l'institution doit être reconnue;
-b) elle soumet chaque année le budget et les comptes à l'approbation de
-la Direction;
-c) elle est au bénéfice d'une autorisation d'exploitation délivrée par la Direction;
+La Direction chargée des affaires sociales 1) (ci-après: la Direction) peut
+charger l'association faîtière des institutions spécialisées de certaines tâches
+répondant à un besoin de l'ensemble des institutions.
+2.2
+
+Institutions spécialisées reconnues pour personnes adultes en
+situation de handicap
+
+Art. 11
+Bénéficiaires
+1
+Peut bénéficier de prestations institutionnelles pour adultes la personne en
+situation de handicap qui nécessite de telles prestations au terme de l'éva luation de ses besoins.
+2
+La personne doit être soit au bénéfice d'une rente d'invalidité ou reconnue
+invalide au sens de la législation fédérale, soit autorisée à solliciter de telles
+prestations (art. 12).
+3
+La Direction peut provisoirement mettre au bénéfice de prestations institutionnelles les personnes en situation de handicap en attente de l'octroi d'une
+rente d'invalidité, lorsque la situation personnelle et médicale l'exige.
+4
+Les personnes qui ne répondent pas aux exigences de l'alinéa 2 ou 3
+doivent préalablement être annoncées à la Direction et disposer d'une garantie de prise en charge du coût de la prestation.
+Art. 12
+Autorisation de solliciter des prestations institutionnelles
+1
+La Direction peut autoriser à solliciter des prestations institutionnelles la
+personne en situation de handicap qui:
+a) fait l'objet d'une décision de refus de rente d'invalidité entrée en force
+de chose jugée;
+b) est au bénéfice d'une attestation médicale établissant une altération significative présumée durable de sa santé et confirmée par un ou une
+médecin-conseil;
+c) est âgée de 30 ans révolus.
 1)
 
 Actuellement: Direction de la santé et des affaires sociales.
 
-2
+4
 
-Aide aux institutions spécialisées pour personnes handicapées – L
-
-d)
-e)
-f)
+Institutions spécialisées et familles d'accueil professionnelles - L
 
 834.1.2
 
-elle doit exercer tous ses droits en vue d'obtenir les subventions légales;
-elle perçoit auprès des personnes prises en charge ou de leur représen tant légal la contribution aux frais fixés par le Conseil d'Etat;
-elle accepte dans la mesure des places disponibles, toutes les personnes domiciliées dans le canton, dont elle est apte à s'occuper
-compte tenu de leur handicap ainsi que du personnel et de l'équipement de l'institution.
+2
 
-Art. 11
-Reconnaissance
-1
-Pour être reconnue, l'institution doit répondre à un besoin et remplir les
-conditions de la législation fédérale en ce qui concerne le droit aux subven tions, auxquelles elle peut légalement prétendre.
-2
-La Direction est l'autorité compétente pour accorder ou retirer la reconnaissance.
-3
-Le règlement d'exécution fixe la procédure de demande d'octroi et de retrait de la reconnaissance.
-Art. 12
-Surveillance
-1
-La Direction exerce la surveillance sur les institutions spécialisées. La surveillance porte sur l'activité et la gestion des institutions.
-2
-La Direction compétente en matière d'enseignement obligatoire 2) exerce la
-surveillance de l'enseignement spécialisé.
+L'autorisation de solliciter une prestation d'occupation institutionnelle ne
+peut être octroyée qu'à la personne ayant été bénéficiaire de l'aide sociale
+matérielle dans le canton de Fribourg pendant dix ans, dont les cinq années
+précédant le dépôt de sa demande d'admission, et sur la proposition du dispositif de la collaboration interinstitutionnelle.
 Art. 13
-Recours
+Evaluation des besoins
 1
-Les décisions prises en application de la présente loi sont sujettes à recours
-conformément au code de procédure et de juridiction administrative.
+Toute personne en situation de handicap souhaitant bénéficier des presta tions d'une institution spécialisée reconnue requiert l'évaluation de ses besoins en vue d'une proposition de prestations.
 2
-Toutefois, le refus d'admettre dans une institution reconnue une personne
-handicapée ou inadaptée, qui est domiciliée dans le canton et qui ne relève
-pas de la loi sur l'enseignement spécialisé, est sujet à recours préalable à la
-Direction.
+Elle fournit à cet effet les informations nécessaires et accepte que ces données soient transmises au service chargé des questions liées aux personnes
+adultes en situation de handicap 2) (ci-après: le Service) pour validation de
+la proposition de prestations. Sous réserve du consentement de la personne,
+ou de son représentant ou de sa représentante légal-e, les données ne
+peuvent pas être utilisées à d'autres fins.
+3
+L'évaluation des besoins est effectuée par les institutions spécialisées re connues, les réseaux hospitaliers, les organismes mandatés par l'Etat à cet
+effet et le Service.
+4
+Elle est réalisée sur la base d'un outil et d'une procédure définis par le
+Conseil d'Etat, lesquels tiennent notamment compte des attentes exprimées
+par la personne en situation de handicap.
 Art. 14
-Exécution et entrée en vigueur
+Validation de la proposition de prestations
 1
-Le Conseil d'Etat est chargé de l'exécution de cette loi dont il fixe la date
-de son entrée en vigueur. 3)
+Toute proposition de prestations fait l'objet d'une validation par le Service.
+2
+L'évaluation des besoins et la proposition de prestations sont mises à la
+disposition du Service au moyen d'une procédure d'appel.
+3
+La décision de validation porte sur le contrôle de l'adéquation des prestations proposées par rapport aux résultats de l'évaluation des besoins de la
+personne et par rapport à leur coût.
+4
+Elle vaut acceptation du financement des coûts à la charge des pouvoirs
+publics.
+Art. 15
+Projet pédagogique
+1
+En collaboration avec la personne en situation de handicap et en se fondant sur l'évaluation de ses besoins, l'institution définit dans un contrat les
+objectifs généraux et les modalités de son accompagnement.
 
 2)
-3)
 
-Actuellement: Direction de l'instruction publique, de la culture et du sport.
-Date d'entrée en vigueur: 1er janvier 1988 (ACE 02.09.1986).
+Actuellement: Service de la prévoyance sociale.
+
+5
+
+Institutions spécialisées et familles d'accueil professionnelles - L
+
+834.1.2
+
+Art. 16
+Procédure de conciliation
+1
+Les personnes en situation de handicap et les institutions peuvent soumettre leurs différends à une procédure de conciliation auprès de la Commission de surveillance des professions de la santé et des droits des patients
+et patientes.
+2
+Lorsqu'il ressort de la procédure que les conditions de l'autorisation d'ex ploiter ou de la reconnaissance pourraient ne plus être remplies, la Commission adresse un préavis à la Direction.
+Art. 17
+Commission de planification
+1
+Le Conseil d'Etat nomme une commission chargée de l'élaboration de la
+planification de l'offre des prestations.
+2
+Cette commission est composée de représentants et représentantes des personnes adultes en situation de handicap, des institutions et autres presta taires de services, des milieux hospitaliers et de l'administration cantonale.
+3
+Elle préavise, à l'attention de la Direction, les propositions de nouveaux
+projets et de nouvelles places que lui présente le Service.
+2.3
+
+Institutions spécialisées reconnues pour personnes mineures en
+situation de handicap
+
+Art. 18
+Bénéficiaires
+1
+Peut bénéficier de prestations institutionnelles pour personnes mineures en
+situation de handicap la personne nécessitant de telles prestations au terme
+de l'évaluation de ses besoins.
+Art. 19
+Enseignement spécialisé
+1
+Sont réservées les dispositions spécifiques de l'enseignement spécialisé.
+2.4
+
+Institutions spécialisées reconnues pour personnes souffrant
+d'addiction
+
+Art. 20
+Bénéficiaires
+1
+Peut bénéficier de prestations institutionnelles pour personnes souffrant
+d'addiction la personne nécessitant de telles prestations au terme de l'évaluation de ses besoins.
+
+6
+
+Institutions spécialisées et familles d'accueil professionnelles - L
+
+834.1.2
+
+Art. 21
+Evaluation des besoins
+1
+L'évaluation des besoins est réalisée sur la base d'un outil et d'une procé dure définis par le Conseil d'Etat, lesquels tiennent notamment compte des
+attentes exprimées par la personne.
+2
+La gestion du processus d'évaluation est assurée par le ou la délégué-e
+cantonal-e aux addictions.
+Art. 22
+Commission de planification et de coordination
+1
+Le Conseil d'Etat nomme une commission chargée de la planification de
+l'offre et de la coordination des prestations pour personnes souffrant d'addiction.
+2.5
+
+Institutions socio-éducatives reconnues pour mineur-e-s et jeunes
+adultes
+
+Art. 23
+Bénéficiaires
+1
+Peuvent bénéficier des prestations d'une institution socio-éducative recon nue les mineur-e-s ainsi que les jeunes adultes âgés de 25 ans au plus qui,
+par mesure de protection, nécessitent un placement hors du milieu familial
+ou une mesure d'action socio-éducative ambulatoire.
+2
+Les placements organisés sans mandat officiel de la justice sont autorisés
+pour une durée limitée et aux conditions fixées par le Conseil d'Etat.
+3
+Exceptionnellement, la Direction peut autoriser un placement au-delà de
+l'âge de 25 ans, mais au maximum jusqu'à l'âge de 30 ans, lorsque la situa tion l'exige en raison de graves carences socio-éducatives et d'importants
+troubles psychiques.
+4
+Les mineur-e-s ou les jeunes adultes âgés de 25 ans au plus et souffrant
+d'addiction peuvent être admis à bénéficier de prestations des institutions
+socio-éducatives, à condition qu'ils nécessitent une action socio-éducative
+au terme de l'évaluation de leurs besoins.
+Art. 24
+Commission de planification
+1
+Le Conseil d'Etat institue une commission chargée de la planification des
+institutions socio-éducatives, composée de représentants et représentantes
+des institutions spécialisées concernées, du Pouvoir judiciaire, des réseaux
+hospitaliers et des services de l'Etat.
+
+7
+
+Institutions spécialisées et familles d'accueil professionnelles - L
 
 3
 
-Aide aux institutions spécialisées pour personnes handicapées – L
+834.1.2
+
+Familles d'accueil professionnelles
+
+Art. 25
+Définition
+1
+Constitue une famille d'accueil professionnelle la famille:
+a) qui accueille des mineur-e-s ou des jeunes adultes de moins de 25 ans
+nécessitant, par mesure de protection, un placement hors du milieu familial, et
+b) dont l'un des membres du couple éducatif dispose d'une formation
+dans le domaine de l'éducation spécialisée ou d'une formation professionnelle jugée équivalente.
+2
+Une famille d'accueil professionnelle ne peut accueillir plus de cinq mi neur-e-s ou jeunes adultes.
+Art. 26
+Reconnaissance
+1
+La Direction peut octroyer une reconnaissance aux familles d'accueil professionnelles qui:
+a) répondent aux exigences des articles 5 al. 2 let. a à c et 6 al. 2 let. a et
+b;
+b) correspondent aux besoins définis dans la planification des institutions
+socio-éducatives.
+Art. 27
+
+Application par analogie des règles
+sur les institutions spécialisées
+1
+Les règles sur le subventionnement des institutions spécialisées (art. 7
+al. 1, 4 et 5), sur la contribution des bénéficiaires de prestations (art. 8) et
+sur la répartition de la subvention entre collectivités publiques (art. 9) s'appliquent par analogie aux familles d'accueil professionnelles reconnues.
+
+8
+
+Institutions spécialisées et familles d'accueil professionnelles - L
+
+4
 
 834.1.2
+
+Surveillance
+
+Art. 28
+1
+La Direction exerce la surveillance sur les institutions spécialisées, à l'ex ception de celles qui relèvent de l'enseignement spécialisé, ainsi que sur les
+familles d'accueil professionnelles.
+2
+La Direction chargée de l'instruction publique 3) exerce la surveillance sur
+les institutions relevant de l'enseignement spécialisé.
+5
+
+Dispositions finales
+
+Art. 29
+Abrogation
+1
+La loi du 20 mai 1986 d'aide aux institutions spécialisées pour personnes
+handicapées ou inadaptées (RSF 834.1.2) est abrogée.
+Art. 30
+Entrée en vigueur et referendum
+1
+Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi 4).
+2
+La présente loi est soumise au referendum législatif. Elle n'est pas soumise
+au referendum financier.
+
+3)
+4)
+
+Actuellement: Direction de l'instruction publique, de la culture et du sport.
+Date d'entrée en vigueur: 1er janvier 2019 (ACE 09.01.2018).
+
+9
+
+834.1.2
+
+Institutions spécialisées et familles d'accueil professionnelles - L
 
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
-20.05.1986
-25.09.1991
-22.09.1994
-16.11.1999
-14.11.2002
-14.11.2002
-14.11.2002
-04.05.2004
-12.10.2004
-11.10.2005
-11.10.2005
-16.11.2009
+16.11.2017
 
 Acte
-Art. 13
-Art. 13
-Art. 10
-Art. 8
-Art. 10
-Art. 12
-Art. 1
-Art. 9
-Art. 5
-Art. 8
-Art. 9
 
 Type de
 modification
 acte de base
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 
 Entrée en
 vigueur
-01.01.1988
-01.01.1992
-01.09.1995
-01.01.2001
-01.01.2003
-01.01.2003
-01.01.2003
-01.07.2004
-01.01.2005
-01.01.2006
-01.01.2006
-01.01.2011
+01.01.2019
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-01.01.1988
-01.07.2004
-01.01.2006
-01.01.2003
-01.01.2006
-01.01.2005
-01.01.2011
-01.01.2001
-01.01.2003
-01.01.2003
-01.01.1992
-01.09.1995
+01.01.2019
 
 Source (ROF depuis 2002)
 
-BL/AGS 1986 f 161 / d 163
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1994 f 454 / d 458
-BL/AGS 1999 f 430 / d 439
-2002_120
-2002_120
-2002_120
-2004_050
-2004_120
-2005_103
-2005_103
-2009_123
+2017_099
 
 Tableau des modifications – Par article
 Elément touché
 Acte
-Art. 1
-Art. 5
-Art. 8
-Art. 8
-Art. 9
-Art. 9
-Art. 10
-Art. 10
-Art. 12
-Art. 13
-Art. 13
 
 Type de
 modification
 acte de base
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 
 Adoption
-20.05.1986
-04.05.2004
-11.10.2005
-14.11.2002
-11.10.2005
-12.10.2004
-16.11.2009
-16.11.1999
-14.11.2002
-14.11.2002
-25.09.1991
-22.09.1994
+16.11.2017
 
-4
+10
 
-BL/AGS 1986 f 161 / d 163
-2004_050
-2005_103
-2002_120
-2005_103
-2004_120
-2009_123
-BL/AGS 1999 f 430 / d 439
-2002_120
-2002_120
-BL/AGS 1991 f 448 / d 455
-BL/AGS 1994 f 454 / d 458
+2017_099
