@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Legge federale del 16 dicembre 1994 sugli acquisti pubblici (LAPub)"
 short: "LAPub"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20180101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli acquisti pubblici
 172.056.1
 
 (LAPub)
-del 16 dicembre 1994 (Stato 1° gennaio 2018)
+del 16 dicembre 1994 (Stato 1° gennaio 2019)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 173 capoverso 2 della Costituzione federale1;
@@ -85,7 +85,10 @@ f.8
 
 il Museo nazionale svizzero;
 
-g.9 l’Istituto federale di metrologia.
+g.9 l’Istituto federale di metrologia;
+h.10 l’istituto di cui alla legge del 16 giugno 201711 sui fondi di compensazione,
+fatta eccezione per l’amministrazione del patrimonio ai sensi dell’articolo 3
+di detta legge.
 2 Il Consiglio federale designa le organizzazioni di diritto pubblico e privato che
 
 esercitano in Svizzera attività nei settori dell’erogazione dell’acqua e dell’energia,
@@ -108,6 +111,8 @@ Eccezioni
 7
 8
 9
+10
+11
 
 2
 
@@ -125,17 +130,6 @@ alle commesse riguardanti oggetti di comune responsabilità ed attuazione in
 virtù di un trattato internazionale tra gli Stati parte al GPA o tra la Svizzera
 ed altri Stati;
 
-d.
-
-alle commesse aggiudicate ad organizzazioni internazionali sulla base di una
-speciale procedura;
-
-e.
-
-all’acquisto di armi, munizioni o materiale bellico nonché alla costruzione di
-infrastrutture belliche e di comando nell’ambito della difesa integrata e
-dell’esercito.
-
 Nuovo testo giusta il n. 3 dell’all. alla L sull’organizzazione delle poste del
 30 apr. 1997, in vigore dal 1° gen. 1998 (RU 1997 2465; FF 1996 III 1201).
 Nuova espr. giusta il n. I della LF del 26 set. 2014, in vigore dal 1° apr. 2015
@@ -147,10 +141,24 @@ Introdotta dall’art. 27 della LF del 12 giu. 2009 sui musei e le collezioni, i
 1° gen. 2010 (RU 2009 5113 6427; FF 2007 6181).
 Introdotta dal n. 1 dell’art 26 della LF sull’Istituto federale di metrologia, in vigore dal
 1° gen. 2013 (RU 2011 6515; FF 2010 7073).
+Introdotta dal n. II 1 dell’all. alla LF del 16 giu. 2017 sui fondi di compensazione, in
+vigore dal 1° gen. 2019 (RU 2017 7563; FF 2016 255).
+RS 830.2
 
 Acquisti pubblici. LF
 
 172.056.1
+
+d.
+
+alle commesse aggiudicate ad organizzazioni internazionali sulla base di una
+speciale procedura;
+
+e.
+
+all’acquisto di armi, munizioni o materiale bellico nonché alla costruzione di
+infrastrutture belliche e di comando nell’ambito della difesa integrata e
+dell’esercito.
 
 2 Nell’assegnazione delle commesse, il committente non è tenuto a seguire le dispo-
 
@@ -224,6 +232,11 @@ a.
 b.
 
 230 000 franchi per servizi;
+3
+
+172.056.1
+
+Consiglio federale e Amministrazione federale
 
 c.
 
@@ -234,22 +247,13 @@ d.
 700 000 franchi per:
 1. forniture e servizi su incarico di un committente giusta l’articolo 2
 capoverso 2 LAPub,
-
-3
-
-172.056.1
-
-Consiglio federale e Amministrazione federale
-
-2.
-
-commesse che i servizi automobilistici della Posta Svizzera appaltano
-in esecuzione della loro attività di trasporto passeggeri in Svizzera.10
+2. commesse che i servizi automobilistici della Posta Svizzera appaltano
+in esecuzione della loro attività di trasporto passeggeri in Svizzera.12
 
 2 D’intesa
 
 con il Dipartimento federale dell’economia, della formazione e della
-ricerca11, adegua periodicamente i valori soglia ai dati del GPA.
+ricerca13, adegua periodicamente i valori soglia ai dati del GPA.
 
 Art. 7
 
@@ -287,22 +291,16 @@ Principi procedurali
 1 Nell’aggiudicazione di commesse pubbliche devono essere osservati i seguenti
 
 principi:
+a.
 
-10
+12
 
-11
+13
 
 4
 
-a.
-
 il committente assicura in tutte le fasi della procedura la parità di trattamento
 tra gli offerenti svizzeri ed esteri;
-
-b.
-
-il committente aggiudica la commessa per prestazioni in Svizzera solo ad
-offerenti che garantiscono il rispetto delle disposizioni in materia di protezione del lavoro e delle condizioni di lavoro della manodopera. Sono determinanti le disposizioni vigenti nel luogo della prestazione;
 
 Aggiornato dall’art. 1 dell’O del DEFR del 22 nov. 2017 sull’adeguamento dei valori
 soglia degli acquisti pubblici per gli anni 2018 e 2019, in vigore il 1° gen. 2018 al 31 dic.
@@ -313,6 +311,11 @@ vigore dal 1° gen. 2013 (RU 2012 3655).
 Acquisti pubblici. LF
 
 172.056.1
+
+b.
+
+il committente aggiudica la commessa per prestazioni in Svizzera solo ad
+offerenti che garantiscono il rispetto delle disposizioni in materia di protezione del lavoro e delle condizioni di lavoro della manodopera. Sono determinanti le disposizioni vigenti nel luogo della prestazione;
 
 c.
 
@@ -343,7 +346,7 @@ Art. 10
 
 Sistema di verifica
 
-1 Il committente12 può disporre un sistema di verifica dell’idoneità al quale saranno
+1 Il committente14 può disporre un sistema di verifica dell’idoneità al quale saranno
 
 sottoposti gli offerenti.
 2 Gli offerenti che soddisfano i criteri di cui all’articolo 9 vengono iscritti in un
@@ -357,6 +360,9 @@ Esclusione o revoca dell’aggiudicazione
 
 Il committente può revocare l’aggiudicazione o escludere determinati offerenti dalla
 procedura nonché stralciarli dall’elenco di cui all’articolo 10, in particolare qualora:
+
+14
+
 a.
 
 non adempiano più i criteri d’idoneità previsti dall’articolo 9;
@@ -380,25 +386,21 @@ abbiano pattuito comportamenti tali da impedire un’effettiva libera concorrenz
 f.
 
 penda nei loro confronti una procedura di fallimento.
-
-Art. 12
-
-Specificazioni tecniche
-
-1 Il committente definisce le necessarie specificazioni tecniche nella documentazione
-
-del bando, dell’aggiudicazione e del contratto.
-12
-
 Termine rettificato dalla Commissione di redazione dell’AF (art. 33 LRC;
 RU 1974 1051).
 
 5
 
 172.056.1
+Art. 12
 
 Consiglio federale e Amministrazione federale
 
+Specificazioni tecniche
+
+1 Il committente definisce le necessarie specificazioni tecniche nella documentazione
+
+del bando, dell’aggiudicazione e del contratto.
 2 A tal fine tiene conto, per quanto possibile, delle norme internazionali o di quelle
 
 nazionali che traspongono norme internazionali.
@@ -446,7 +448,14 @@ Termini
 
 Il Consiglio federale fissa i termini che devono essere osservati secondo il GPA
 nella procedura di aggiudicazione e nella pubblicazione della decisione di appalto.
+
+6
+
+Acquisti pubblici. LF
+
 Art. 18
+
+172.056.1
 
 Bando
 
@@ -457,14 +466,8 @@ tiva deve essere messa a pubblico concorso singolarmente.
 
 svizzera, per quanto l’aggiudicazione avvenga in esecuzione delle loro attività di
 trasporto passeggeri in Svizzera, possono pubblicare le commesse previste per un
-6
-
-Acquisti pubblici. LF
-
-172.056.1
-
 determinato periodo di tempo in un unico bando. Essi possono mettere a concorso
-queste commesse anche nell’ambito di un sistema di verifica giusta l’articolo 10.13
+queste commesse anche nell’ambito di un sistema di verifica giusta l’articolo 10.15
 Art. 19
 
 Requisiti formali
@@ -503,20 +506,14 @@ minata considerando diversi criteri, in particolare il termine, la qualità, il 
 l’economicità, i costi d’esercizio, il servizio clientela, l’idoneità della prestazione,
 l’estetica, la compatibilità ambientale, il valore tecnico e la formazione di persone
 nella formazione professionale di base. Quest’ultimo criterio può essere preso in
-considerazione soltanto per gli appalti non sottoposti a trattati internazionali.14
+considerazione soltanto per gli appalti non sottoposti a trattati internazionali.16
 1bis Se il committente ripartisce le prestazioni che intende acquistare in prestazioni
 parziali (lotti), può stabilire che un offerente riceva unicamente un numero limitato
-di lotti. Deve indicarlo nel bando.15
-2 I criteri di aggiudicazione devono essere indicati nei documenti del bando, in
+di lotti. Deve indicarlo nel bando.17
 
-ordine d’importanza.
-3 Trattandosi di beni ampiamente standardizzati, l’aggiudicazione dell’appalto può
-
-avvenire anche tenendo conto unicamente del criterio del minor prezzo.
-
-13
-14
 15
+16
+17
 
 Nuovo testo giusta il n. 3 dell’all. alla L sull’organizzazione delle poste del
 30 apr. 1997, in vigore dal 1° gen. 1998 (RU 1997 2465; FF 1996 III 1201).
@@ -528,9 +525,16 @@ misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
 7
 
 172.056.1
-Art. 2216
 
 Consiglio federale e Amministrazione federale
+
+2 I criteri di aggiudicazione devono essere indicati nei documenti del bando, in
+
+ordine d’importanza.
+3 Trattandosi di beni ampiamente standardizzati, l’aggiudicazione dell’appalto può
+
+avvenire anche tenendo conto unicamente del criterio del minor prezzo.
+Art. 2218
 
 Conclusione del contratto
 
@@ -593,16 +597,8 @@ Pubblicazioni
 costruzione, il bando di concorso e l’aggiudicazione avvengono almeno nella lingua
 ufficiale del luogo della costruzione, mentre per altre forniture e servizi in almeno
 due lingue ufficiali.
-4 Se una commessa prevista non è pubblicata in lingua francese, al bando dev’essere
 
-allegato un riassunto in lingua francese, inglese o spagnola.
-Art. 25
-
-Statistica
-
-Il committente elabora annualmente una statistica sui suoi acquisti conformemente al
-GPA e la trasmette al servizio federale competente.
-16
+18
 
 8
 
@@ -613,6 +609,16 @@ Acquisti pubblici. LF
 
 172.056.1
 
+4 Se una commessa prevista non è pubblicata in lingua francese, al bando dev’essere
+
+allegato un riassunto in lingua francese, inglese o spagnola.
+Art. 25
+
+Statistica
+
+Il committente elabora annualmente una statistica sui suoi acquisti conformemente al
+GPA e la trasmette al servizio federale competente.
+
 Sezione 5: Procedura e rimedi giuridici
 Art. 26
 
@@ -621,11 +627,11 @@ Diritto applicabile
 1 La procedura è retta dalle disposizioni generali in materia di procedura ammini-
 
 strativa federale, sempre che la presente legge non disponga altrimenti.
-2 Gli articoli 22a, 24 a 28, 30, 30a e 31 della legge federale del 20 dicembre 196817
+2 Gli articoli 22a, 24 a 28, 30, 30a e 31 della legge federale del 20 dicembre 196819
 
 sulla procedura amministrativa non si applicano alla procedura decisionale prevista
 nella sezione 4.
-Art. 2718
+Art. 2720
 
 Ricorso
 
@@ -642,12 +648,17 @@ Effetto sospensivo
 1 Il ricorso non ha effetto sospensivo.
 2 Il Tribunale amministrativo federale può accordare, su richiesta, l’effetto sospen-
 
-sivo.19
+sivo.21
 Art. 29
 
 Decisioni impugnabili
 
 Sono considerate decisioni impugnabili singolarmente mediante ricorso:
+
+19
+20
+21
+
 a.
 
 l’aggiudicazione o l’interruzione della relativa procedura;
@@ -664,20 +675,6 @@ d.
 
 l’esclusione a tenore dell’articolo 11;
 
-e.
-
-la decisione relativa all’inclusione dell’offerente nell’elenco di cui all’articolo 10.
-
-Art. 30
-
-Termine di ricorso
-
-I ricorsi devono essere proposti entro 20 giorni dalla notifica della decisione.
-
-17
-18
-19
-
 RS 172.021
 Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
@@ -687,14 +684,23 @@ federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 9
 
 172.056.1
-Art. 31
+e.
 
 Consiglio federale e Amministrazione federale
+
+la decisione relativa all’inclusione dell’offerente nell’elenco di cui all’articolo 10.
+
+Art. 30
+
+Termine di ricorso
+
+I ricorsi devono essere proposti entro 20 giorni dalla notifica della decisione.
+Art. 31
 
 Motivi di ricorso
 
 Nell’ambito della procedura di ricorso non può essere addotto il motivo dell’inadeguatezza.
-Art. 3220
+Art. 3222
 
 Decisione su ricorso
 
@@ -705,7 +711,7 @@ pratica al committente con istruzioni vincolanti.
 
 il Tribunale amministrativo federale accerta unicamente in quale misura la decisione
 impugnata violi il diritto federale.
-Art. 3321
+Art. 3323
 
 Revisione
 
@@ -722,7 +728,7 @@ o 33.
 2 La responsabilità di cui al capoverso 1 si limita alle spese indispensabili a carico
 
 dell’offerente, in relazione con la procedura di aggiudicazione e di ricorso.
-3 Per il rimanente, si applica la legge federale del 14 marzo 195822 sulla responsabi-
+3 Per il rimanente, si applica la legge federale del 14 marzo 195824 sulla responsabi-
 
 lità.
 Art. 35
@@ -732,12 +738,10 @@ Domanda di risarcimento dei danni e termine
 1 L’offerente presenta una domanda di risarcimento dei danni presso il committente.
 
 Il Consiglio federale designa il servizio cui spetta la decisione.
-2 Contro la decisione è ammissibile il ricorso al Tribunale amministrativo federale.23
 
-20
-21
 22
 23
+24
 
 10
 
@@ -746,19 +750,19 @@ federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 RS 170.32
-Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 
 Acquisti pubblici. LF
 
 172.056.1
+
+2 Contro la decisione è ammissibile il ricorso al Tribunale amministrativo federale.25
 
 Sezione 6: Disposizioni finali
 Art. 36
 
 Modifica del diritto vigente
 
-…24
+…26
 Art. 37
 
 Disposizioni transitorie
@@ -774,11 +778,14 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 199625
+Data dell’entrata in vigore: 1° gennaio 199627
 
-24
 25
+26
+27
 
+Nuovo testo giusta il n. 11 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 La mod. può essere consultata alla RU 1996 508.
 DCF dell’11 dic. 1995.
 
