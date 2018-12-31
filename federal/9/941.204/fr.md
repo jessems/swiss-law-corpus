@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/607"
 title: "Ordonnance du 5 septembre 2012 sur les déclarations de quantité dans la vente en vrac et sur les préemballages (Ordonnance sur les déclarations de quantité, ODqua)"
 short: "ODqua"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/607/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-607-20130101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/607/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-607-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur les déclarations de quantité dans la vente en vrac et
 sur les préemballages
 (Ordonnance sur les déclarations de quantité, ODqua)
-du 5 septembre 2012 (Etat le 1er janvier 2013)
+du 5 septembre 2012 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 13, al. 3, 14, al. 2 à 4, 18, al. 2 et 19 de la loi fédérale du 17 juin 2011
@@ -53,12 +53,9 @@ a.
 
 les préemballages dont la quantité nominale est inférieure à 5 g ou 5 ml;
 
-b.
-
-les préemballages de médicaments classés dans les catégories de remise A,
-B et C (selon les art. 23 à 25 de l’ordonnance du 17 octobre 2001 sur les
-médicaments3);
-
+b.3 les préemballages de médicaments des catégories de remise A et B au sens
+des art. 41 et 42 de l’ordonnance du 21 septembre 2018 sur les médicaments4 et de la catégorie de remise C selon l’art. 25 de l’ordonnance du 17
+octobre 2001 sur les médicaments5;
 c.
 
 les marchandises distribuées gratuitement ou qui font partie d’une prestation
@@ -74,14 +71,19 @@ RS 941.20
 2
 RS 946.51
 3
+Nouvelle teneur selon le ch. II 5 de l’annexe 8 à l’O du 14 nov. 2018 sur les autorisations
+dans le domaine des médicaments, en vigueur depuis le 1er janv. 2019 (RO 2018 5029).
+4
 RS 812.212.21
+5
+RO 2001 3420
 
 1
 
 941.204
 Art. 2
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Définitions
 
@@ -175,7 +177,7 @@ Déclaration de la quantité
 
 1 La quantité doit être déclarée en unités légales selon l’ordonnance du 23 novembre
 
-1994 sur les unités4 ou en nombre de pièces.
+1994 sur les unités6 ou en nombre de pièces.
 2 La déclaration de la quantité doit être précise. Elle ne doit contenir aucune étendue
 
 de quantité ni termes comme «environ».
@@ -198,7 +200,7 @@ Mesurage de la quantité
 
 en présence du consommateur ou par celui-ci, à l’aide d’un instrument de mesure
 satisfaisant aux exigences de l’ordonnance du 15 février 2006 sur les instruments de
-mesure5 et aux dispositions d’exécution du DFJP.
+mesure7 et aux dispositions d’exécution du DFJP.
 2 Le DFJP peut prévoir des exceptions, notamment pour les marchandises habituel-
 
 lement vendues à la pièce.
@@ -211,7 +213,7 @@ Toute personne qui offre des marchandises partiellement emballées à la vente, 
 sont conditionnées hors de la présence du consommateur, doit fournir à celui-ci la
 possibilité de contrôler ou de faire contrôler au point de vente, la quantité contenue
 au moyen d’un instrument de mesure approprié répondant aux exigences de
-l’ordonnance du 15 février 2006 sur les instruments de mesure6 et aux dispositions
+l’ordonnance du 15 février 2006 sur les instruments de mesure8 et aux dispositions
 d’exécution du DFJP.
 Art. 7
 
@@ -220,9 +222,9 @@ Emplacement de la déclaration de quantité
 La déclaration de quantité peut figurer à un endroit autre que sur la marchandise,
 pour autant que la déclaration corresponde à la marchandise.
 
-4
-5
 6
+7
+8
 
 RS 941.202
 RS 941.210
@@ -233,7 +235,7 @@ RS 941.210
 941.204
 Art. 8
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Débit de marchandises dans l’hôtellerie et la restauration et
 dans les manifestations publiques
@@ -243,28 +245,27 @@ dans les manifestations publiques
 restauration, dans les magasins de vente à l’emporter ou établissements analogues,
 ainsi que dans les manifestations publiques, doivent être servies dans des récipients
 qui satisfont aux exigences de l’ordonnance du 15 février 2006 sur les instruments
-de mesure7 et aux dispositions d’exécution du DFJP. Sont exclus les boissons chaudes, les cocktails et les boissons préparées avec de l’eau ou additionnées de glace.
-2 Aucune déclaration de quantité n’est requise pour les mets servis dans les entrepri-
+de mesure9 et aux dispositions d’exécution du DFJP. Sont exclus les boissons
+chaudes, les cocktails et les boissons préparées avec de l’eau ou additionnées de
+glace.
+2 Aucune déclaration de quantité n’est requise pour les mets servis dans les entre-
 
-ses de restauration, les magasins de vente à l’emporter ou établissements analogues
-ainsi que dans les manifestations publiques, vendus à l’emporter ou qui permettent
-au client de se servir lui-même.
+prises de restauration, les magasins de vente à l’emporter ou établissements analogues ainsi que dans les manifestations publiques, vendus à l’emporter ou qui
+permettent au client de se servir lui-même.
 3 Les établissements qui, selon l’al. 2, offrent des mets dans un restaurant libre-
 
 service en indiquant un prix unitaire correspondant sont tenus, pour déterminer le
-poids de la marchandise, d’utiliser un instrument de mesure qui satisfait aux exigences de l’ordonnance du 15 février 2006 sur les instruments de mesure et aux dispositions d’exécution du DFJP. Le DFJP fixe les modalités relatives à la détermination
-du poids.
+poids de la marchandise, d’utiliser un instrument de mesure qui satisfait aux exigences de l’ordonnance du 15 février 2006 sur les instruments de mesure et aux
+dispositions d’exécution du DFJP. Le DFJP fixe les modalités relatives à la détermination du poids.
 Art. 9
 
 Déclarations de quantité sur les distributeurs automatiques
 
 1 Les distributeurs automatiques doivent indiquer la quantité fournie.
-2 Les
+2 Les distributeurs automatiques de boissons ou les récipients utilisés doivent ré-
 
-distributeurs automatiques de boissons ou les récipients utilisés doivent
-répondre aux exigences de l’ordonnance du 15 février 2006 sur les instruments de
-mesure8 et aux dispositions d’exécution du DFJP.
-
+pondre aux exigences de l’ordonnance du 15 février 2006 sur les instruments de
+mesure10 et aux dispositions d’exécution du DFJP.
 3 Les al. 1 et 2 ne s’appliquent pas aux boissons qui sont préparées avec de l’eau
 
 dans le distributeur telles que le café.
@@ -281,11 +282,9 @@ Déclaration de la quantité selon la nature de la marchandise
 
 dises liquides, et le poids nominal pour les autres, à moins que les usages commerciaux prévoient la déclaration du poids nominal pour les marchandises liquides et la
 déclaration du volume nominal pour les autres.
-2 La surface ou la longueur peut être indiqué comme quantité nominale, en déroga-
 
-tion à l’al. 1, dans la mesure où cela correspond aux usages commerciaux.
-7
-8
+9
+10
 
 4
 
@@ -296,6 +295,9 @@ O sur les déclarations de quantité
 
 941.204
 
+2 La surface ou la longueur peut être indiqué comme quantité nominale, en déroga-
+
+tion à l’al. 1, dans la mesure où cela correspond aux usages commerciaux.
 3 Lorsque le nombre de pièces contenu dans un préemballage de marchandises autres
 
 que des denrées alimentaires est important pour le consommateur, le nombre de
@@ -365,12 +367,12 @@ visible et parfaitement lisible. Elles doivent pouvoir être lues sans qu’il s
 941.204
 Art. 12
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Marque de conformité
 
 La marque de conformité européenne prévue à l’annexe 1 peut être apposée sur les
-préemballages de même quantité nominale qui satisfont aux exigences de la Directive 76/211/CEE9.
+préemballages de même quantité nominale qui satisfont aux exigences de la Directive 76/211/CEE11.
 
 Section 2
 Exigences applicables aux déclarations de quantité et aux inscriptions
@@ -409,10 +411,8 @@ si chaque emballage est visible, facilement dénombrable; et
 b.
 
 si les déclarations de la quantité nominale sont reconnaissables:
-1. sur au moins un emballage, pour les emballages de même quantité
-nominale,
-2. sur tous les emballages, pour les emballages de quantité nominale
-variable.
+1. sur au moins un emballage, pour les emballages de même quantité nominale,
+2. sur tous les emballages, pour les emballages de quantité nominale variable.
 
 Art. 14
 
@@ -420,14 +420,13 @@ Préemballages de menus
 
 Les préemballages multiples contenant des denrées alimentaires différentes et incluses séparément doivent porter la déclaration de la quantité nominale totale.
 
-9
+11
 
 6
 
 Directive du Conseil du 20 janv. 1976 concernant le rapprochement des législations
 des Etats membres relatives au préconditionnement en masse ou en volume de certains
-produits en préemballages, JO L 46 du 21.2.1976, p.1; modifiée en dernier lieu par la
-Directive 2007/45/CE du Parlement européen et du Conseil, du 5 sept. 2007,
+produits en préemballages, JO L 46 du 21.2.1976, p.1; modifiée en dernier lieu par la Directive 2007/45/CE du Parlement européen et du Conseil, du 5 sept. 2007,
 JO L 247 du 21.09.2007, p.17
 
 O sur les déclarations de quantité
@@ -439,7 +438,7 @@ Art. 15
 Préemballages de vins et de spiritueux
 
 La quantité nominale des préemballages de vins et de spiritueux est régie par la
-Directive 2007/45/CE10, lorsque ces préamballages:
+Directive 2007/45/CE12, lorsque ces préamballages:
 a
 
 sont mis sur le marché dans l’Union européenne;
@@ -498,7 +497,7 @@ Contenu déclaré d’après le poids ou le volume
 volume doivent satisfaire aux exigences ci-après au moment de leur première mise
 sur le marché:
 
-10
+12
 
 Directive 2007/45/CE du Parlement européen et du Conseil du 5 sept. 2007 fixant les
 régles relatives aux quantités nominales des produits en préemballages, abrogeant les directives 75/106/CEE et 80/232/CEE du Conseil, et modifiant la directive 76/211/CEE du
@@ -508,7 +507,7 @@ Conseil, de JO L 247, du 21.9.2007, p. 17.
 
 941.204
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 a.
 
@@ -519,8 +518,7 @@ b.
 
 la proportion des préemballages présentant un écart en moins supérieur à la
 valeur fixée à l’al. 3 doit être assez faible pour que, lors du contrôle officiel
-défini à l’art. 35, les prescriptions de la présente ordonnance soient
-respectées;
+défini à l’art. 35, les prescriptions de la présente ordonnance soient respectées;
 
 c.
 
@@ -637,8 +635,7 @@ b.
 
 la proportion des préemballages qui présentent un écart en moins doit être
 telle que lors d’un contrôle officiel selon l’art. 35, un seul préemballage au
-maximum doit présenter un écart toléré en moins supérieur à deux fois la
-valeur fixée à l’art.19, al. 3;
+maximum doit présenter un écart toléré en moins supérieur à deux fois la valeur fixée à l’art.19, al. 3;
 
 c.
 
@@ -672,7 +669,7 @@ marchandises surgelées.
 941.204
 Art. 24
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Contenu des préemballages de marchandises subissant une perte
 de poids
@@ -684,7 +681,7 @@ a.
 
 lors de leur première mise sur le marché dans un pays membre de l’Espace
 économique européen, s’ils ont été munis de la marque prévue à l’art. 3 de la
-Directive 76/211/CEE11;
+Directive 76/211/CEE13;
 
 b.
 
@@ -743,11 +740,11 @@ c.
 
 DFJP peut régler les modalités.
 
-11
+13
 
 10
 
-Voir note à l’art. 12
+Voir note à l’art. 12.
 
 O sur les déclarations de quantité
 
@@ -815,7 +812,7 @@ les bouteilles fabriquées conformément au même plan.
 
 941.204
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 2 Les bouteilles récipients-mesures ne doivent pas dépasser les erreurs maximales
 
@@ -875,7 +872,8 @@ sur le fond ou sur le jable, de sorte qu’il n’y ait pas de confusion possibl
 avec les inscriptions requises à la let. a, au moins une des indications suivantes:
 1. la capacité d’arasement, exprimée en centilitres, mais non suivie du
 nom de l’unité de mesure utilisée ou de sa forme courte,
-2. la distance en millimètres du plan d’arasement au niveau de remplissage théorique correspondant à la capacité nominale.
+2. la distance en millimètres du plan d’arasement au niveau de remplissage théorique correspondant à la capacité nominale, avec l’abréviation
+mm.
 
 2 Les inscriptions prévues à l’al. 1, let. a, ch. 1 et b doivent avoir la hauteur minimale
 
@@ -895,7 +893,6 @@ au moins 3 mm lorsque la capacité nominale est égale ou inférieure à 20 cl.
 3 D’autres inscriptions peuvent être portées sur la bouteille, à condition qu’elles ne
 
 donnent pas lieu à confusion avec les inscriptions prévues aux al. 1 et 2.
-
 12
 
 O sur les déclarations de quantité
@@ -929,15 +926,14 @@ Contrôle du contenu des préemballages
 
 1 Les personnes responsables vérifient que le contenu d’un préemballage est exact.
 2 Lorsqu’un fabricant qui procède en Suisse au contrôle du contenu emploie un
-instrument de mesure celui-ci doit être approprié à la nature des opérations à effectuer et satisfaire aux exigences de l’ordonnance du 15 février 2006 sur les instruments de mesure12 et aux dispositions d’exécution du DFJP.
+instrument de mesure celui-ci doit être approprié à la nature des opérations à effectuer et satisfaire aux exigences de l’ordonnance du 15 février 2006 sur les instruments de mesure14 et aux dispositions d’exécution du DFJP.
 3 Le contrôle peut être effectué par échantillonnage.
 4 Lorsque le contenu effectif n’est pas mesuré, le fabricant veille d’une autre façon à
 
 ce que le contenu soit conforme à la valeur indiquée.
 5 En ce qui concerne les importations en provenance de pays qui ne font pas partie
 
-de l’Espace économique européen, l’importateur peut, au lieu d’effectuer un
-contrôle, fournir la preuve qu’il s’est entouré de toutes les garanties lui permettant
+de l’Espace économique européen, l’importateur peut, au lieu d’effectuer un contrôle, fournir la preuve qu’il s’est entouré de toutes les garanties lui permettant
 d’assumer sa responsabilité.
 6 Un contrôle n’est pas requis s’agissant des marchandises dont la quantité est indi-
 
@@ -958,7 +954,7 @@ six mois au-delà de la durée de conservation pour les marchandises pouvant
 être conservées moins de six mois.
 
 8 Le DFJP peut préciser les procédures de contrôle.
-12
+14
 
 RS 941.210
 
@@ -966,7 +962,7 @@ RS 941.210
 
 941.204
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Chapitre 6
 
@@ -1018,7 +1014,7 @@ c.
 à un autre niveau du commerce si les contrôles ne peuvent pas être effectués
 selon la let. a ou b.
 
-2 Les contrôles des préemballages etdes bouteilles récipients-mesures sont réglés
+2 Les contrôles des préemballages et des bouteilles récipients-mesures sont réglés
 
 respectivement aux annexes 3 et 4.
 3 Les contrôles ont lieu:
@@ -1074,13 +1070,13 @@ b.
 les préemballages et les bouteilles récipients-mesures portent les inscriptions
 prescrites dans la présente ordonnance.
 
-Art. 3713
+Art. 3715
 
 Émoluments
 
 La perception des émoluments pour les contrôles prévus aux art. 35 et 36 est régie
-par l’ordonnance du 23 novembre 2005 sur les émoluments de vérification14 et par
-l’ordonnance du 5 juillet 2006 sur les émoluments de l’Institut fédéral de métrologie15.
+par l’ordonnance du 23 novembre 2005 sur les émoluments de vérification16 et par
+l’ordonnance du 5 juillet 2006 sur les émoluments de l’Institut fédéral de métrologie17.
 
 Chapitre 7
 
@@ -1090,12 +1086,12 @@ Art. 38
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 8 juin 1998 sur les déclarations16 est abrogée.
+L’ordonnance du 8 juin 1998 sur les déclarations18 est abrogée.
 Art. 39
 
 Modification du droit en vigueur
 
-…17
+…19
 Art. 40
 
 Dispositions transitoires
@@ -1105,11 +1101,11 @@ Dispositions transitoires
 gobelet ou une barquette est requis pour des raisons d’hygiène, l’emballage pesé
 avec la marchandise peut, jusqu’au 31 décembre 2013, être compris dans le poids de
 la marchandise jusqu’à concurrence de 3% ou de 3 g pour les poids nets inférieurs à
-13
-14
 15
 16
 17
+18
+19
 
 Nouvelle teneur selon le ch. II de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 7245).
@@ -1122,7 +1118,7 @@ Les mod. peuvent être consultées au RO 2012 5275.
 
 941.204
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 100 g. Dans la vente en vrac sur les stands de marché et au départ de la ferme avec
 des balances sans dispositif de tare, un délai de transition jusqu’au 31 décembre
@@ -1136,12 +1132,6 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2013.
 
-5 septembre 2012
-
-Au nom du Conseil fédéral suisse:
-La présidente de la Confédération, Eveline Widmer-Schlumpf
-La chancelière de la Confédération, Corina Casanova
-
 16
 
 O sur les déclarations de quantité
@@ -1152,10 +1142,10 @@ Annexe 1
 
 Marque de conformité
 La marque de conformité ci-après est fixée à l’art. 3 et à l’annexe 1, ch. 3.3 de la
-directive 76/211/CEE18 et à l’annexe II de la directive 2009/34/CE19. La représentation graphique a une valeur purement informative.
+directive 76/211/CEE20 et à l’annexe II de la directive 2009/34/CE21. La représentation graphique a une valeur purement informative.
 
-18
-19
+20
+21
 
 Voir note à l’art. 12
 Directive 2009/34/CE du Parlement européen et du Conseil du 23 avril 2009 relative aux
@@ -1165,24 +1155,24 @@ dispositions communes aux instruments de mesurage et aux méthodes de contrôle 
 
 941.204
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Annexe 2
 (art. 31)
 
 Marque spéciale pour les bouteilles récipients-mesures
 La marque spéciale représentée ci-après est fixée à l’art. 2 de la directive
-75/107/CEE20 et à l’annexe 1, ch. 3.3 de l’annexe I de la directive 2009/34/CE21.
+75/107/CEE22 et à l’annexe 1, ch. 3.3 de l’annexe I de la directive 2009/34/CE23.
 La représentation graphique n’a qu’une valeur informative.
 
-20
+22
 
-21
+23
 
 18
 
 Directive 75/107/CEE du Conseil du 19 déc. 1974 concernant le rapprochement des
-législations des Etats memnbres relatives aux bouteilles utilisées comme récipientsmesures, JO L 42, du 15.2.1975, p. 14
+législations des Etats membres relatives aux bouteilles utilisées comme récipientsmesures, JO L 42, du 15.2.1975, p. 14
 Voir note à l’annexe 1
 
 O sur les déclarations de quantité
@@ -1198,27 +1188,37 @@ Symboles
 
 Au sens de la présente annexe, on entend par:
 D
-P
-T
-n
-F
-SF(n)
-cT(n)
-N+(n)
-
-2
 
 la quantité nominale déclarée sur un préemballage,
+
+P
+
 le contenu d’un préemballage,
+
+T
+
 l’écart toléré en moins pour un préemballage donné selon l’art. 19, al. 3,
-le nombre de préemballages déjà mesurés pendant le déroulement
-d’un contrôle,
-= P – D: l’écart entre le contenu et la quantité nominale d’un préemballage (valeur négative si le contenu est trop faible),
-la somme algébrique des écarts F mesurés sur n préemballages,
-le nombre maximum de préemballages pouvant présenter un
-écart F négatif supérieur à T, en fonction de n,
-le nombre minimum de préemballages devant présenter un écart F positif
-ou nul, en fonction de n.
+
+n
+
+le nombre de préemballages déjà mesurés pendant le déroulement d’un
+contrôle,
+
+F
+
+= P – D: l’écart entre le contenu et la quantité nominale d’un préemballage
+(valeur négative si le contenu est trop faible),
+
+SF(n) la somme algébrique des écarts F mesurés sur n préemballages,
+cT(n)
+
+le nombre maximum de préemballages pouvant présenter un écart F négatif
+supérieur à T, en fonction de n,
+
+N+(n) le nombre minimum de préemballages devant présenter un écart F positif ou
+nul, en fonction de n.
+
+2
 
 Lieu et date du contrôle par échantillonnage
 
@@ -1254,22 +1254,20 @@ nominale, de même modèle et de même fabrication.
 Le fabricant ou les autres personnes qui font l’objet du contrôle doivent
 montrer spontanément au contrôleur tous les locaux où sont produits ou
 stockés les préemballages du type soumis au contrôle. En cas de stockage
-compact, ils doivent lui présenter un plan afin que le choix se fasse au
-hasard.
-
-19
-
-941.204
-
-Commerce
+compact, ils doivent lui présenter un plan afin que le choix se fasse au hasard.
 
 32
 
 Nombre de pièces du lot
+19
+
+941.204
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 321
 
-Lorsque le contrôle est effectué sur la chaine de production, le nombre de
+Lorsque le contrôle est effectué sur la chaîne de production, le nombre de
 pièces du lot est égal à la production horaire maximale de la chaîne de production.
 
 322
@@ -1324,11 +1322,11 @@ fournissent au contrôleur l’assistance technique requise pour les opérations
 de manipulation.
 
 5
-51
-
-20
 
 Détermination du contenu
+
+51
+
 Afin de déterminer le contenu des préemballages en en détruisant le moins
 possible, le contrôleur procède, s’il le peut par mesurage du poids brut. Pour
 ce faire, il ne peut se servir de la tare que si l’une des conditions suivantes
@@ -1339,25 +1337,26 @@ b la différence entre la plus petite et la plus grande des cinq premières
 tares mesurées est inférieure ou égale à 40 % de T, auquel cas la tare
 déterminante est égale à la moyenne de ces cinq valeurs.
 
-O sur les déclarations de quantité
-
 52
-
-6
-
-941.204
 
 Si le contrôleur ne peut pas procéder par mesurage du poids brut il procède:
 a. pour les contenus déclarés en poids, par mesurage du poids net;
 b. pour les contenus déclarés en volume, par mesurage du poids net ou du
 volume net.
 
+20
+
+O sur les déclarations de quantité
+
+941.204
+
+6
+
 Déroulement du contrôle
 
 61
 
-Documentation: le contrôleur inscrit les résultats des mesurages et les indications concernant le lot sur un document établi par l’Institut fédéral de
-métrologie.
+Documentation: le contrôleur inscrit les résultats des mesurages et les indications concernant le lot sur un document établi par l’Institut fédéral de métrologie.
 
 62
 
@@ -1372,8 +1371,7 @@ Mesurages
 631
 
 Le contrôleur mesure le contenu des préemballages, calcule à chaque fois la
-somme SF/T et reporte le point correspondant sur le graphique dans le
-document selon le ch. 61. Le DFJP détermine l’ordre dans lequel les préemballages sont mesurés.
+somme SF/T et reporte le point correspondant sur le graphique dans le document selon le ch. 61. Le DFJP détermine l’ordre dans lequel les préemballages sont mesurés.
 
 632
 
@@ -1416,12 +1414,6 @@ du contrôle est positif, à savoir lorsque la courbe reliant sur le graphique l
 points représentatifs des sommes consécutives SF/T coupe la droite AD,
 point D compris, sur le graphique dans le document selon le ch. 61 et lorsqu’aucune des conditions fixées au ch. 721 n’est remplie.
 
-21
-
-941.204
-
-Commerce
-
 712
 
 Un lot contenant entre 21 et 100 pièces est réputé conforme lorsque le résultat du contrôle est positif, à savoir lorsque la courbe reliant sur le graphique
@@ -1433,6 +1425,9 @@ lorsqu’aucune des conditions fixées au ch. 722 n’est remplie.
 
 Non conformité du lot
 
+21
+
+941.204
 721
 
 Un lot contenant plus de 100 pièces est réputé non conforme lorsque le
@@ -1443,7 +1438,11 @@ ci-dessous, en fonction de n;
 b.
 c.
 
+722
+
 22
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Nombre de préemballages
 déjà mesurés n
@@ -1537,18 +1536,19 @@ lorsque la courbe reliant sur le graphique les points représentatifs des
 sommes consécutives SF/T coupe la droite brisée BCD, point D exclu,
 sur le graphique dans le document selon le ch. 61.
 
-O sur les déclarations de quantité
-
-941.204
-
-722
-
 Un lot contenant entre 21 et 100 pièces est réputé non conforme lorsque le
 résultat du contrôle est négatif, à savoir:
 a. lorsque la courbe reliant sur le graphique les points représentatifs des
 sommes consécutives SF/T coupe la droite brisée BCD, point D exclu;
 ou
-b. lorsque le contrôle n’aboutit qu’au 13e préemballage et que le nombre
+
+O sur les déclarations de quantité
+
+b.
+
+941.204
+
+lorsque le contrôle n’aboutit qu’au 13e préemballage et que le nombre
 de préemballages présentant un écart F positif est inférieur à 4.
 
 723
@@ -1598,7 +1598,7 @@ l’objet du contrôle.
 
 941.204
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Annexe 4
 (art. 35)
@@ -1645,66 +1645,68 @@ Elles sont pesées pleines.
 24
 
 Le contrôle est effectué à l’aide d’ un instrument de pesage légal approprié,
-qui satisfait aux exigences de l’ordonnance du 15 février 2006 sur les instruments de mesure22 et aux dispositions d’exécution du DFJP.
+qui satisfait aux exigences de l’ordonnance du 15 février 2006 sur les instruments de mesure24 et aux dispositions d’exécution du DFJP.
 
 25
 
 L’erreur de mesurage de la capacité doit être au plus égale au cinquième de
 l’erreur maximale tolérée correspondant à la capacité nominale de la bouteille récipient-mesure.
 
-22
+3
+
+Exploitation des résultats
+
+31
+
+Sont calculés:
+a. la valeur moyenne ̅ d’après la formule suivante, dans laquelle
+représente la capacité mesurée de chacune des 35 bouteilles récipientsmesures de l’échantillon:
+
+̅=
+
+24
 
 24
 
 RS 941.210
 
-O sur les déclarations de quantité
-
-3
-31
-
-Exploitation des résultats
-Sont calculés:
-a. la valeur moyenne 𝑥̅ d’après la formule suivante, dans laquelle 𝑥𝑖 représente la capacité mesurée de chacune des 35 bouteilles récipientsmesures de l’échantillon:
-
-𝑥̅ =
-b.
-
-c.
-
 1
 35
 
 ∑35
-𝑖=1 𝑥𝑖
+=1
+
+941.204
+
+O sur les déclarations de quantité
+
+b.
 
 l’écart-type s de la capacité mesurée de l’échantillon d’après la formule
 suivante:
 
-𝑠=
+=
+c.
 
 32
-
-941.204
 
 1
 34
 
-2
 ∗ ∑35
-𝑖=1(𝑥𝑖 − 𝑥̅ )
+=1(
+
+− ̅ )2
 
 la limite supérieure de spécification TO (somme de la capacité nominale
-et de l’erreur maximale correspondant à cette capacité) ainsi que la
-limite inférieure de spécification TU (différence entre la capacité nominale et l’erreur maximale correspondante).
+et de l’erreur maximale correspondant à cette capacité) ainsi que la limite inférieure de spécification TU (différence entre la capacité nominale et l’erreur maximale correspondante).
 
 Le lot est réputé conforme lorsque les valeurs pour la valeur moyenne et
 l’écart type satisfont en même temps aux trois inéquations suivantes:
 
-𝑥̅ + 1.57 ∗ 𝑠 ≤ TO
-𝑥̅ − 1.57 ∗ 𝑠 ≥ TU
-
-𝑠 ≤ 0.266 ∗ (TO − TU )
+̅ + 1.57 ∗ ≤ TO
+̅ − 1.57 ∗ ≥ TU
+≤ 0.266 ∗ (TO − TU )
 
 25
 
@@ -1712,4 +1714,4 @@ l’écart type satisfont en même temps aux trois inéquations suivantes:
 
 26
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
