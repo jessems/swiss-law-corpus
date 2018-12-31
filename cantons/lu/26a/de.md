@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "26a"
 title: "Informatikverordnung"
 lang: "de"
-version: "2016-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/26a/versions/2851/show_as_json"
+version: "2019-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/26a/versions/3350/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11705"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Informatikverordnung
 
-vom 17.06.2016 (Stand 01.07.2016)
+vom 17.06.2016 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -27,19 +27,19 @@ beschliesst:
 
 ###### § 1 Zweck
 
-<sup>1</sup> Diese Verordnung regelt die Informatikorganisation. Vorbehalten bleiben einschlägige Bestimmungen des Datenschutzes sowie die Verordnung über die Benutzung von Informatikmitteln am Arbeitsplatz vom 10. Dezember 2002[^3] und die Verordnung über die Informatiksicherheit vom 2. Februar 2010[^4].
+<sup>1</sup> Diese Verordnung regelt die Informatikorganisation. Vorbehalten bleiben einschlägige Bestimmungen des Datenschutzes sowie die Verordnung über die Informatiksicherheit und über die Nutzung von Informatikmitteln vom 22. November 2016[^3]. \*
 
 ###### § 2 Geltungsbereich
 
 <sup>1</sup> Diese Verordnung gilt für die kantonale Verwaltung, einschliesslich der kantonalen Schulen, und für die Gerichte.
 
-<sup>2</sup> Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung Luzern, die Luzerner Pensionskasse, die Lustat Statistik Luzern, der Verkehrsverbund Luzern, die kantonalen Spitäler (Luzerner Kantonsspital, Luzerner Psychiatrie), die Pädagogische Hochschule Luzern und die Universität.
+<sup>2</sup> Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung Luzern, die Luzerner Pensionskasse, die Lustat Statistik Luzern, der Verkehrsverbund Luzern, die kantonalen Spitäler (Luzerner Kantonsspital, Luzerner Psychiatrie), die Pädagogische Hochschule Luzern, die Universität und die Hochschule Luzern. \*
 
 <sup>3</sup> Sie gilt jedoch auch für die in Absatz 2 genannten sowie für weitere Stellen und Körperschaften, soweit diese Informatikmittel des Kantons Luzern benutzen.
 
 ###### § 3 Begriffe
 
-<sup>1</sup> Die Begriffe Informatik und Informatikmittel richten sich nach dem Informatikgesetz vom 7. März 2005[^5]. Darunter fällt insbesondere auch die Telefonie.
+<sup>1</sup> Die Begriffe Informatik und Informatikmittel richten sich nach dem Informatikgesetz vom 7. März 2005[^4]. Darunter fällt insbesondere auch die Telefonie.
 
 # 2 Organisation
 
@@ -202,7 +202,7 @@ beschliesst:
 
 <sup>1</sup> Das OVG beurteilt die Informatikrisiken gestützt auf die Risikolisten der Departemente, der Staatskanzlei und der Gerichte und schlägt Massnahmen vor.
 
-<sup>2</sup> Im Übrigen richten sich die Zuständigkeiten für das Risikomanagement nach § 25 der Verordnung zum Gesetz über die Steuerung der Finanzen und Leistungen vom 17. Dezember 2010[^6].
+<sup>2</sup> Im Übrigen richten sich die Zuständigkeiten für das Risikomanagement nach § 25 der Verordnung zum Gesetz über die Steuerung der Finanzen und Leistungen vom 17. Dezember 2010[^5].
 
 # 9 Zuständigkeiten
 
@@ -210,7 +210,7 @@ beschliesst:
 
 <sup>1</sup> Das Finanzdepartement ist zuständig für die Konzerninformatik sowie für sämtliche Belange der kantonalen Informatik, soweit die Aufgaben nicht durch Gesetz oder Verordnung einem anderen Organ übertragen sind.
 
-<sup>2</sup> Das Finanzdepartement ist die zuständige Behörde gemäss § 21 Absatz 1 des Informatikgesetzes[^7].
+<sup>2</sup> Das Finanzdepartement ist die zuständige Behörde gemäss § 21 Absatz 1 des Informatikgesetzes[^6].
 
 ###### § 26 Gremium der Organisationsverantwortlichen
 
@@ -294,7 +294,7 @@ beschliesst:
 
 ###### § 32 Aufhebung eines Erlasses
 
-<sup>1</sup> Die Informatikverordnung vom 1. Juli 2008[^8] wird aufgehoben.
+<sup>1</sup> Die Informatikverordnung vom 1. Juli 2008[^7] wird aufgehoben.
 
 ###### § 33 Inkrafttreten
 
@@ -307,18 +307,21 @@ G 2016 101
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 17.06.2016 | 01.07.2016 | Erstfassung | G 2016 101 |
+| § 1 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | G 2018-071 |
+| § 2 Abs. 2 | 20.11.2018 | 01.01.2019 | geändert | G 2018-071 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 17.06.2016 | 01.07.2016 | Erlass | Erstfassung | G 2016 101 |
+| 20.11.2018 | 01.01.2019 | § 1 Abs. 1 | geändert | G 2018-071 |
+| 20.11.2018 | 01.01.2019 | § 2 Abs. 2 | geändert | G 2018-071 |
 
 [^1]: SRL Nr. 26
 [^2]: SRL Nr. 38
-[^3]: SRL Nr. 26c
-[^4]: SRL Nr. 26b
-[^5]: SRL Nr. 26
-[^6]: SRL Nr. 600a
-[^7]: SRL Nr. 26
-[^8]: G 2008 313 (SRL Nr. 26a)
+[^3]: SRL Nr. 26b
+[^4]: SRL Nr. 26
+[^5]: SRL Nr. 600a
+[^6]: SRL Nr. 26
+[^7]: G 2008 313 (SRL Nr. 26a)
