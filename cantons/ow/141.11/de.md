@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "141.11"
 title: "Personalverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/141.11/versions/89/show_as_json"
+version: "2019-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/141.11/versions/1338/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13452"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Personalverordnung
 
-vom 29.01.1998 (Stand 01.01.2012)
+vom 29.01.1998 (Stand 01.01.2019)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -338,13 +338,13 @@ beschliesst:
 
 <sup>2</sup> Für eine Arbeitsunfähigkeit von mehr als drei Arbeitstagen ist unaufgefordert ein Arztzeugnis vorzulegen.
 
-<sup>3</sup> Gibt der gesundheitliche Zustand von Angestellten zu Besorgnis Anlass oder bestehen Zweifel an der Leistungsfähigkeit, so kann die Departementsvorsteherin oder der Departementsvorsteher ein Arztzeugnis verlangen oder die Durchführung einer vertrauensärztlichen Untersuchung veranlassen.
+<sup>3</sup> Gibt der gesundheitliche Zustand von Angestellten zu Besorgnis Anlass oder bestehen Zweifel an der Leistungsfähigkeit, so kann die für die Anstellung zuständige Stelle oder das Personalamt ein Arztzeugnis verlangen oder die Durchführung einer vertrauensärztlichen Untersuchung veranlassen. \*
 
 ###### Art. 37 Lohnfortzahlung bei Arbeitsverhinderung wegen Arbeitsunfähigkeit
 
-<sup>1</sup> Angestellte haben Anspruch auf Fortzahlung des Grundlohnes und der Sozialzulagen für die Dauer ihrer Arbeitsunfähigkeit, längstens aber für 720 Tage. Nicht eingeschlossen sind Abgeltungen für Inkonvenienzen, wie beispielsweise Nacht- oder Sonntagszulagen oder besondere Prämien.
+<sup>1</sup> Angestellte haben während 90 Tagen und im Umfang der Arbeitsunfähigkeit Anspruch auf die Fortzahlung des bisherigen Nettolohnes und der Sozialzulagen. Bei längerdauernder Arbeitsunfähigkeit besteht Anspruch auf 80 Prozent des Grundlohnes zuzüglich allfälliger Sozialzulagen, längstens aber für 720 Tage. Nicht eingeschlossen sind Abgeltungen für Inkonvenienzen, wie beispielsweise Nacht- oder Sonntagszulagen oder besondere Prämien. \*
 
-<sup>2</sup> Der Regierungsrat schliesst für Arbeitsunfähigkeit wegen Krankheit eine Kollektiv-Krankentaggeldversicherung ab dem 91. Tag ab. Die Hälfte der Prämie tragen die Angestellten. \*
+<sup>2</sup> Der Regierungsrat kann für die Arbeitsunfähigkeit wegen Krankheit eine Kollektiv-Krankentaggeldversicherung abschliessen. Die Hälfte der Prämie tragen die Angestellten. \*
 
 <sup>3</sup> … \*
 
@@ -437,7 +437,8 @@ geändert durch:
 - Nachtrag vom 21. April 2005, in Kraft seit 1. Juli 2005 (OGS 2005, 31),
 - Nachtrag vom 5. Mai 2006, in Kraft seit 1. Juli 2006 (OGS 2006, 34),
 - Nachtrag vom 30. April 2009, in Kraft rückwirkend seit 1. Januar 2009 (OGS 2009, 22),
-- Nachtrag vom 1. Dezember 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 70, OGS 2012, 1)
+- Nachtrag vom 1. Dezember 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 70, OGS 2012, 1),
+- Nachtrag vom 17. Dezember 2018 (OGS 2018, 46), Botschaft und Vorlage des Regierungsrats vom 13. November 2018, Kantonsratssitzungen vom 5. und 17. Dezember 2018 (22.18.05), in Kraft seit 1. Januar 2019 (OGS 2019, 5)
 
 Der Nachtrag vom 11. September 2008 (Vaterschaftsurlaub; OGS 2008, 71, OGS 2009, 67) wurde an der Volksabstimmung vom 8. Februar 2009 (OGS 2009, 11) abgelehnt
 
@@ -455,6 +456,9 @@ OGS 1999, 4
 | 30.04.2009 | 01.01.2009 | Art. 37 Abs. 2 | geändert | OGS 2009, 22 |
 | 30.04.2009 | 01.01.2009 | Art. 37 Abs. 3 | aufgehoben | OGS 2009, 22 |
 | 01.12.2011 | 01.01.2012 | Art. 18 Abs. 1, d. | eingefügt | OGS 2011, 70 |
+| 17.12.2018 | 01.01.2019 | Art. 36 Abs. 3 | geändert | OGS 2018, 46 |
+| 17.12.2018 | 01.01.2019 | Art. 37 Abs. 1 | geändert | OGS 2018, 46 |
+| 17.12.2018 | 01.01.2019 | Art. 37 Abs. 2 | geändert | OGS 2018, 46 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -466,7 +470,10 @@ OGS 1999, 4
 | Art. 15 | 05.05.2006 | 01.07.2006 | totalrevidiert | OGS 2006, 34 |
 | Art. 18 Abs. 1, d. | 01.12.2011 | 01.01.2012 | eingefügt | OGS 2011, 70 |
 | Art. 34 | 21.04.2005 | 01.07.2005 | totalrevidiert | OGS 2005, 31 |
+| Art. 36 Abs. 3 | 17.12.2018 | 01.01.2019 | geändert | OGS 2018, 46 |
+| Art. 37 Abs. 1 | 17.12.2018 | 01.01.2019 | geändert | OGS 2018, 46 |
 | Art. 37 Abs. 2 | 30.04.2009 | 01.01.2009 | geändert | OGS 2009, 22 |
+| Art. 37 Abs. 2 | 17.12.2018 | 01.01.2019 | geändert | OGS 2018, 46 |
 | Art. 37 Abs. 3 | 30.04.2009 | 01.01.2009 | aufgehoben | OGS 2009, 22 |
 
 [^1]: GDB 130.1
