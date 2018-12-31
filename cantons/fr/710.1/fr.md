@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.1"
 title: "Raumplanungs- und Baugesetz"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.1/versions/5330/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.1/versions/7186/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6073"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur l'aménagement du territoire et les constructions
 
 (LATeC)
 
-du 02.12.2008 (version entrée en vigueur le 01.01.2018)
+du 02.12.2008 (version entrée en vigueur le 01.01.2019)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -212,6 +212,14 @@ Décrète:
 
 ### 2.3.1 Dispositions générales
 
+###### Art. 22a Principe
+
+<sup>1</sup> L'aménagement régional est obligatoire et incombe à la région (art. 24).
+
+<sup>2</sup> La région constituée établit un plan directeur régional.
+
+<sup>3</sup> Si la région ne remplit pas ses obligations, le préfet prend les mesures nécessaires en application de la loi sur les communes.
+
 ###### Art. 23 Tâches de l'aménagement régional
 
 <sup>1</sup> Les tâches de l'aménagement régional consistent à:
@@ -233,7 +241,7 @@ Décrète:
 
 ###### Art. 25 Organisation
 
-<sup>1</sup> Les communes d'une même région peuvent se grouper en une communauté dotée de la personnalité morale de droit public (ci-après: communauté régionale) en vue de réaliser des tâches d'aménagement régional. La loi sur les communes et la loi sur les agglomérations sont applicables.
+<sup>1</sup> Les communes d'une même région se groupent en une communauté dotée de la personnalité morale de droit public (ci-après: communauté régionale) en vue de réaliser des tâches d'aménagement régional. La loi sur les communes et la loi sur les agglomérations sont applicables.
 
 <sup>2</sup> Au besoin, les préfets prêtent leur concours pour la constitution et la gestion de telles communautés.
 
@@ -404,15 +412,42 @@ Décrète:
 
 <sup>3</sup> La commune peut demander des justifications et des garanties financières.
 
-###### Art. 46 Gestion des zones à bâtir et spéciales – Principes et droit d'emption légal
+###### Art. 46 Conformité à la planification supérieure
 
 <sup>1</sup> Toute mise en zone à bâtir doit être conforme aux orientations retenues dans la planification directrice cantonale, supracommunale et communale.
 
-<sup>2</sup> Si les terrains affectés à des zones d'activités d'importance cantonale reconnues par le plan directeur cantonal ne sont pas construits et utilisés conformément à leur affectation dans les dix ans suivant la date d'entrée en force de la décision d'approbation, l'Etat dispose d'un droit d'emption légal à la valeur vénale sur toute la surface concernée ou une partie de celle-ci, à l'exception des surfaces de réserve à la disposition d'entreprises en exploitation. Lorsque l'Etat souhaite faire usage de son droit, il rend une décision qui doit être fondée sur un intérêt public prépondérant.
+<sup>2</sup> …
 
-<sup>3</sup> Si les terrains ne sont pas construits à l'échéance du délai de quinze ans dès l'entrée en vigueur de la décision d'approbation de leur classement, la commune réexamine l'opportunité de leur maintien en zone.
+<sup>3</sup> …
 
-###### Art. 47 Gestion de la zone à bâtir – Renonciation à une mesure de déclassement
+###### Art. 46a Obligation de construire – Principes
+
+<sup>1</sup> Les terrains affectés à la zone à bâtir doivent être construits et utilisés conformément à leur affectation dans les douze ans suivant la date d'entrée en force de la décision d'approbation. Cette exigence vaut également pour les terrains non construits dont l'affectation à la zone à bâtir est reconduite dans le cadre d'une révision générale du plan d'aménagement local.
+
+<sup>2</sup> Si les terrains ne sont pas construits ni utilisés conformément à leur affectation dans le délai fixé à l'alinéa 1, l'autorité compétente dispose d'un droit d'emption légal à la valeur vénale sur tout ou partie de la surface concernée.
+
+<sup>3</sup> L'autorité compétente au sens de l'alinéa 2 est l'Etat pour les terrains affectés à des zones d'activités cantonales reconnues par le plan directeur cantonal et la commune pour les autres terrains en zone à bâtir.
+
+<sup>4</sup> Les communes et l'Etat peuvent exercer de manière subsidiaire le droit d'emption attribué selon l'alinéa 3.
+
+<sup>5</sup> Si les terrains acquis par l'autorité sont transférés à des tiers, un droit de réméré est constitué en faveur de l'autorité avec obligation contractuelle de construire dans un délai fixé.
+
+<sup>6</sup> Si les terrains ne sont pas construits ni utilisés conformément à leur affectation à l'échéance du délai de quinze ans dès la date d'entrée en force de la décision d'approbation, la commune examine l'opportunité de leur maintien en zone.
+
+###### Art. 46b Obligation de construire – Exercice du droit d'emption
+
+<sup>1</sup> Si l'autorité compétente au sens de l'article 46a al. 3 et 4 entend exercer son droit d'emption, elle rend une décision qui doit être fondée sur un intérêt public prépondérant.
+
+<sup>2</sup> Dans sa décision, l'autorité compétente au sens de l'article 46a al. 3 et 4:
+
+- a) démontre que la construction du terrain considéré revêt une importance stratégique particulière respectivement pour le développement du canton ou pour celui de la région ou de la commune;
+- b) démontre que l'acquisition est le moyen le plus approprié pour atteindre les objectifs fixés respectivement par le plan directeur cantonal ou par le plan directeur régional ou le plan d'affectation des zones;
+- c) effectue une pondération complète des intérêts en présence;
+- d) fixe le prix d'acquisition du terrain à la valeur vénale.
+
+<sup>3</sup> Les décisions prises par les communes sont sujettes à recours à la préfecture et celles qui sont prises par l'Etat, au Tribunal cantonal.
+
+###### Art. 47 Renonciation à une mesure de déclassement
 
 <sup>1</sup> Dès l'entrée en force d'une décision de déclassement en zone inconstructible d'un terrain à bâtir, le ou la propriétaire touché-e dispose d'un délai de trente jours pour éventuellement saisir le ou la juge d'une demande d'indemnité pour cause d'expropriation matérielle.
 
@@ -1007,7 +1042,7 @@ Décrète:
 <sup>2</sup> Le solde du produit de la taxe est versé dans le Fonds de la plus-value qui finance, dans l'ordre de priorité défini ci-dessous:
 
 - a) les indemnités accordées pour cause d'expropriation matérielle découlant d'une mesure d'aménagement;
-- b) les études régionales et communales en vue de la requalification et de la densification du milieu bâti;
+- b) les plans directeurs régionaux ou leur révision et les études régionales et communales en vue de la requalification et de la densification du milieu bâti;
 - c) les infrastructures prévues dans le cadre de projets d'agglomérations ou de plans directeurs régionaux visant à un aménagement de qualité et à favoriser la mobilité douce;
 - d) d'autres mesures d'aménagement prévues par l'article 3 de la loi fédérale du 22 juin 1979 sur l'aménagement du territoire.
 
@@ -1586,6 +1621,16 @@ Décrète:
 
 <sup>1</sup> La Direction peut mettre en œuvre l'application pour la gestion de la procédure de permis de construire par étapes.
 
+###### Art. 178b Délai pour construire
+
+<sup>1</sup> Pour les terrains non construits dont l'affectation en zone à bâtir a été approuvée avant la date d'entrée en vigueur de la modification du 21 juin 2018 de la présente loi, le délai de douze ans fixé à l'article 46a al. 1 court à partir de la date d'entrée en vigueur de cette modification.
+
+###### Art. 178c Délai pour intégrer une région
+
+<sup>1</sup> Les communes disposent d'un délai de deux ans dès l'entrée en vigueur de la modification du 21 juin 2018 de la présente loi pour intégrer une région d'aménagement ou, à défaut, pour se grouper en une région d'aménagement conformément à la loi.
+
+<sup>2</sup> Si, à l'échéance de ce délai, une commune ne fait pas partie d'une région ou une région ne s'est pas constituée, le Conseil d'Etat prend les mesures nécessaires en application de la loi sur les communes.
+
 ## 4.2 Dispositions finales
 
 ###### Art. 179 Modifications – Loi sur la protection des biens culturels
@@ -1669,7 +1714,7 @@ La modification du 08.09.2011 a été approuvée par le Département fédéral d
 |---|---|---|---|---|
 | 02.12.2008 | Acte | acte de base | 01.01.2010 | 2008_154 |
 | 18.12.2009 | Art. 116 | modifié | 01.01.2011 | 2010_004 |
-| 05.03.2010 | Art. 47 | modifié | 01.01.2010 | 2008_154a (d) |
+| 05.03.2010 | Art. 47 | modifié | 01.01.2010 | 2008_154a |
 | 31.05.2010 | Art. 142 | modifié | 01.01.2011 | 2010_066 |
 | 31.05.2010 | Art. 143 | modifié | 01.01.2011 | 2010_066 |
 | 31.05.2010 | Art. 173 | modifié | 01.01.2011 | 2010_066 |
@@ -1708,11 +1753,22 @@ La modification du 08.09.2011 a été approuvée par le Département fédéral d
 | 15.03.2016 | Art. 113g | introduit | 01.01.2018 | 2016_050 |
 | 15.03.2016 | Art. 113h | introduit | 01.01.2018 | 2016_050 |
 | 15.03.2016 | Section 2.7.2 | introduit | 01.01.2018 | 2016_050 |
-| 15.03.2016 | Art. 131 | modifié | 01.01.2018 | 2016_050 (f) |
+| 15.03.2016 | Art. 131 | modifié | 01.01.2018 | 2016_050 |
 | 06.05.2016 | Art. 113e | modifié | 01.01.2018 | 2016_050a |
 | 08.02.2017 | Art. 135a | introduit | 01.07.2017 | 2017_010 |
 | 08.02.2017 | Art. 135b | introduit | 01.07.2017 | 2017_010 |
 | 08.02.2017 | Art. 178a | introduit | 01.07.2017 | 2017_010 |
+| 21.06.2018 | Art. 22a | introduit | 01.01.2019 | 2018_045 |
+| 21.06.2018 | Art. 25 al. 1 | modifié | 01.01.2019 | 2018_045 |
+| 21.06.2018 | Art. 46 | titre modifié | 01.01.2019 | 2018_045 |
+| 21.06.2018 | Art. 46 al. 2 | abrogé | 01.01.2019 | 2018_045 |
+| 21.06.2018 | Art. 46 al. 3 | abrogé | 01.01.2019 | 2018_045 |
+| 21.06.2018 | Art. 46a | introduit | 01.01.2019 | 2018_045 |
+| 21.06.2018 | Art. 46b | introduit | 01.01.2019 | 2018_045 |
+| 21.06.2018 | Art. 47 | titre modifié | 01.01.2019 | 2018_045 |
+| 21.06.2018 | Art. 113c al. 2, b) | modifié | 01.01.2019 | 2018_045 |
+| 21.06.2018 | Art. 178b | introduit | 01.01.2019 | 2018_045 |
+| 21.06.2018 | Art. 178c | introduit | 01.01.2019 | 2018_045 |
 
 # Tableau des modifications – Par article
 
@@ -1723,12 +1779,20 @@ La modification du 08.09.2011 a été approuvée par le Département fédéral d
 | Art. 10 | modifié | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 14 | modifié | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 21 | modifié | 12.09.2012 | 01.01.2014 | 2012_084 |
+| Art. 22a | introduit | 21.06.2018 | 01.01.2019 | 2018_045 |
+| Art. 25 al. 1 | modifié | 21.06.2018 | 01.01.2019 | 2018_045 |
 | Art. 41 | modifié | 12.09.2012 | 01.01.2014 | 2012_084 |
 | Section 2.4.2.3.1 | modifié | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 44 | abrogé | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 45 | modifié | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 46 | modifié | 15.03.2016 | 01.01.2018 | 2016_050 |
-| Art. 47 | modifié | 05.03.2010 | 01.01.2010 | 2008_154a (d) |
+| Art. 46 | titre modifié | 21.06.2018 | 01.01.2019 | 2018_045 |
+| Art. 46 al. 2 | abrogé | 21.06.2018 | 01.01.2019 | 2018_045 |
+| Art. 46 al. 3 | abrogé | 21.06.2018 | 01.01.2019 | 2018_045 |
+| Art. 46a | introduit | 21.06.2018 | 01.01.2019 | 2018_045 |
+| Art. 46b | introduit | 21.06.2018 | 01.01.2019 | 2018_045 |
+| Art. 47 | modifié | 05.03.2010 | 01.01.2010 | 2008_154a |
+| Art. 47 | titre modifié | 21.06.2018 | 01.01.2019 | 2018_045 |
 | Art. 59 | modifié | 12.09.2012 | 01.01.2014 | 2012_084 |
 | Art. 63a | introduit | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 64 | modifié | 15.03.2016 | 01.01.2018 | 2016_050 |
@@ -1744,6 +1808,7 @@ La modification du 08.09.2011 a été approuvée par le Département fédéral d
 | Art. 113a | introduit | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 113b | introduit | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 113c | introduit | 15.03.2016 | 01.01.2018 | 2016_050 |
+| Art. 113c al. 2, b) | modifié | 21.06.2018 | 01.01.2019 | 2018_045 |
 | Art. 113d | introduit | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 113e | introduit | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 113e | modifié | 06.05.2016 | 01.01.2018 | 2016_050a |
@@ -1753,7 +1818,7 @@ La modification du 08.09.2011 a été approuvée par le Département fédéral d
 | Section 2.7.2 | introduit | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 116 | modifié | 18.12.2009 | 01.01.2011 | 2010_004 |
 | Art. 129 | modifié | 09.09.2011 | 01.01.2012 | 2011_085 |
-| Art. 131 | modifié | 15.03.2016 | 01.01.2018 | 2016_050 (f) |
+| Art. 131 | modifié | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 135a | introduit | 08.02.2017 | 01.07.2017 | 2017_010 |
 | Art. 135b | introduit | 08.02.2017 | 01.07.2017 | 2017_010 |
 | Art. 140 | modifié | 12.09.2012 | 01.01.2014 | 2012_084 |
@@ -1763,9 +1828,11 @@ La modification du 08.09.2011 a été approuvée par le Département fédéral d
 | Art. 171 | modifié | 10.02.2012 | 01.01.2013 | 2012_016 |
 | Art. 173 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 178a | introduit | 08.02.2017 | 01.07.2017 | 2017_010 |
+| Art. 178b | introduit | 21.06.2018 | 01.01.2019 | 2018_045 |
+| Art. 178c | introduit | 21.06.2018 | 01.01.2019 | 2018_045 |
 | Art. A1-1 | modifié | 07.02.2013 | 01.07.2013 | 2013_007 |
 
-[^1]: Actuellement: Direction de l'aménagement, de l'environnement et des constructions.
+[^1]: Actuellement: Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement.
 [^2]: Actuellement: Service des constructions et de l'aménagement.
-[^3]: Actuellement: Direction de l'instruction publique, de la culture et du sport.
+[^3]: Actuellement: Direction de la formation et des affaires culturelles.
 [^4]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2010 (ACE 27.01.2009).
