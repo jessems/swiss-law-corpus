@@ -3,96 +3,254 @@ jurisdiction: "ZG"
 number: "154.223"
 title: "Reglement über die Abgabe und Entschädigung von Arbeitskleidern und Sicherheitsausrüstung in der Direktion des Innern"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/154.223/versions/1051/show_as_json"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/106345/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20231"
-format: "lexwork"
+format: "pdf"
 ---
+
+Kanton Zug
 
 154.223
 
-Reglement<br>über die Abgabe und Entschädigung von Arbeitskleidern und Sicherheitsausrüstung in der Direktion des Innern
-
-Vom 22. Dezember 2010 (Stand 1. Januar 2011)
+Reglement
+über die Abgabe und Entschädigung von Arbeitskleidern
+und Sicherheitsausrüstung in der Direktion des Innern
+Vom 22. Dezember 2010 (Stand 1. Januar 2019)
 
 Die Direktion des Innern des Kantons Zug,
-
-gestützt auf § 9 der Verordnung über besondere Entschädigung (Entschädigungsverordnung) vom 10. August 2010[^1],
-
+gestützt auf § 9 der Verordnung über besondere Entschädigung (Entschädi­
+gungsverordnung) vom 10. August 20101),
 verfügt:
+§ 1
+Zweck
+1
+Dieses Reglement bezweckt, die Abgabe von Sicherheitsausrüstung und
+Arbeitskleidern sowie die Entschädigung für Sicherheitsausrüstung und
+Arbeitskleider, die nicht abgegeben, aber für die Verrichtung der Arbeit von
+Mitarbeitenden der Direktion des Innern notwendig sind, in den einzelnen
+Ämtern der Direktion des Innern festzulegen.
+§ 2
 
-###### § 1 Zweck
+Abgabe und Entschädigung von Sicherheitsausrüstung und
+Arbeitskleidern im Amt für Denkmalpflege und Archäologie
+1
+Für die Mitarbeitenden mit regelmässiger Feldarbeit werden vom Amt für
+Denkmalpflege und Archäologie je nach Bedarf Helme, Schutzbrillen, Oh­
+renschutz sowie Handschuhe zur Verfügung gestellt. Wenn die oben ge­
+nannten Ausrüstungsgegenstände defekt sind, werden diese vom Amt für
+Denkmalpflege und Archäologie ersetzt.
+2
+Spätestens nach Beendigung des Arbeitsverhältnisses sind diese Gegen­
+stände dem Amt für Denkmalpflege und Archäologie zurückzugeben.
 
-<sup>1</sup> Dieses Reglement bezweckt, die Abgabe von Sicherheitsausrüstung und Arbeitskleidern sowie die Entschädigung für Sicherheitsausrüstung und Arbeitskleider, die nicht abgegeben, aber für die Verrichtung der Arbeit von Mitarbeitenden der Direktion des Innern notwendig sind, in den einzelnen Ämtern der Direktion des Innern festzulegen.
+1)
 
-###### § 2 Abgabe und Entschädigung von Sicherheitsausrüstung und Arbeitskleidern im Amt für Denkmalpflege und Archäologie
-
-<sup>1</sup> Für die Mitarbeitenden mit regelmässiger Feldarbeit werden vom Amt für Denkmalpflege und Archäologie je nach Bedarf Helme, Schutzbrillen, Ohrenschutz sowie Handschuhe zur Verfügung gestellt. Wenn die oben genannten Ausrüstungsgegenstände defekt sind, werden diese vom Amt für Denkmalpflege und Archäologie ersetzt.
-
-<sup>2</sup> Spätestens nach Beendigung des Arbeitsverhältnisses sind diese Gegenstände dem Amt für Denkmalpflege und Archäologie zurückzugeben.
-
-<sup>3</sup> Für die Arbeitskleider und -schuhe sowie für weitere oben nicht aufgeführte Sicherheitsausrüstungsgegenstände und Arbeitskleider, welche die Mitarbeitenden mit regelmässiger Feldarbeit auf eigene Kosten anschaffen, reinigen, pflegen und nötigenfalls reparieren oder ersetzen müssen – um ihre Arbeit verrichten zu können – werden diesen – je nach Umfang der durchschnittlich geleisteten Feldarbeit – monatlich folgende Pauschalentschädigungen ausgerichtet:
-
-- a) Fr. 40.– bei monatlich bis 70 Stunden Feldarbeit;
-- b) Fr. 60.– bei monatlich 71 bis 120 Stunden Feldarbeit;
-- c) Fr. 80.– bei monatlich ab 121 Stunden Feldarbeit.
-
-###### § 3 Abgabe und Entschädigung von Sicherheitsausrüstung und Arbeitskleidern im Amt für Fischerei und Jagd
-
-<sup>1</sup> Für die Wildhüterinnen und Wildhüter sowie für die Fischereiaufseherinnen und Fischereiaufseher (Funktionen in Personalunion) werden vom Amt für Fischerei und Jagd je nach Bedarf die Bootsausrüstung bestehend aus Schwimmwesten und Schutzhelmen, die Schutzhosen für Motorsägearbeiten, die Schutzkleider für Helferinnen und Helfer bei der Elektrofischerei zur Verfügung gestellt. Wenn die oben genannten Ausrüstungsgegenstände defekt sind, werden diese vom Amt für Fischerei und Jagd ersetzt.
-
-<sup>2</sup> Spätestens nach Beendigung des Arbeitsverhältnisses sind diese Gegenstände dem Amt für Fischerei und Jagd zurückzugeben.
-
-<sup>3</sup> Für die Arbeitskleider und -schuhe sowie für weitere oben nicht aufgeführte Sicherheitsausrüstungsgegenstände und Arbeitskleider, welche Wildhüterinnen und Wildhüter sowie die Fischereiaufseherinnen und Fischereiaufseher auf eigene Kosten anschaffen, reinigen, pflegen und nötigenfalls reparieren oder ersetzen müssen – um ihre Arbeit verrichten zu können – wird diesen – ausgehend von einem Arbeitspensum von 100 % – monatlich eine Pauschalentschädigung in der Höhe von Fr. 80.– ausgerichtet. Bei Teilzeitarbeit ist diese Pauschalentschädigung entsprechend zu kürzen.
-
-###### § 4 Abgabe und Entschädigung von Sicherheitsausrüstung und Arbeitskleidern im Grundbuch- und Vermessungsamt
-
-<sup>1</sup> Für die Mitarbeitenden mit regelmässiger Feldarbeit werden vom Grundbuch- und Vermessungsamt keine Ausrüstungsgegenstände oder Arbeitskleider zur Verfügung gestellt.
-
-<sup>2</sup> Für die Arbeitskleider und -schuhe sowie für die für die Feldarbeit benötigten Sicherheitsausrüstungsgegenstände, welche die Mitarbeitenden mit regelmässiger Feldarbeit auf eigene Kosten anschaffen, reinigen, pflegen und nötigenfalls reparieren oder ersetzen müssen – um ihre Arbeit verrichten zu können – werden diesen – je nach Umfang der durchschnittlich geleisteten Feldarbeit – monatlich folgende Pauschalentschädigungen ausgerichtet:
-
-- a) Fr. 50.– bei monatlich bis 120 Stunden Feldarbeit;
-- b) Fr. 80.– bei monatlich ab 121 Stunden Feldarbeit.
-
-###### § 5 Abgabe und Entschädigung von Sicherheitsausrüstung und Arbeitskleidern im Kantonsforstamt
-
-<sup>1</sup> Für die Mitarbeitenden mit regelmässiger Forstarbeit werden vom Kantonsforstamt je nach Bedarf Arbeitshandschuhe zur Verfügung gestellt. Wenn die Arbeitshandschuhe defekt sind, werden diese vom Kantonsforstamt ersetzt. Die Arbeitshandschuhe können bei der zuständigen Försterin oder dem zuständigen Förster bezogen werden.
-
-<sup>2</sup> Weitere Sicherheitsausrüstung und Arbeitskleider werden nur für die Lernenden abgegeben. Diese erhalten vom Kantonsforstamt vor Lehrbeginn bis zum Ablauf der Probezeit einen Helm, Gehör- und Gesichtsschutz, ein Paar Arbeitsschuhe mit Stahlkappe, zwei Paar Arbeitshandschuhe und einen signalfarbigen Regenschutz sowie eine Regenhose oder Beinstösse. Nach Ablauf der Probezeit erhalten die Lernenden vom Kantonsforstamt ein Paar Forststiefel mit Stahlkappe, zwei Paar Arbeitshosen mit Schnittschutz, eine signalfarbige Arbeitsbluse und ein Übergewand (Hose und Jacke).
-
-<sup>3</sup> Das Kantonsforstamt übernimmt bei der oben genannten Sicherheitsausrüstung und Arbeitskleidung 100% der Kosten.
-
-<sup>4</sup> Die Lehrmeisterin oder der Lehrmeister sind verantwortlich für die Sicherheitsausrüstung der Lernenden mit den oben aufgeführten Gegenständen. Die Lehrmeisterin oder der Lehrmeister stellen den von ihr oder ihm unterzeichneten Lieferschein zwecks Kostenübernahme durch den Kanton dem Kantonsforstamt zu.
-
-<sup>5</sup> Für die Arbeitskleider und -schuhe sowie für weitere oben nicht aufgeführte Ausrüstungsgegenstände und Arbeitskleider, welche Forstwarte, Waldarbeitende und Lernende ab dem zweiten Lehrjahr auf eigene Kosten anschaffen müssen, um ihre Arbeit verrichten zu können, wird diesen – ausgehend von einem Arbeitspensum von 100 % – jährlich eine Pauschalentschädigung in der Höhe von Fr. 1’470.–[^2] ausgerichtet. Bei Teilzeitarbeit ist diese Pauschalentschädigung entsprechend zu kürzen.
-
-<sup>6</sup> Für die Arbeitskleider und -schuhe sowie für weitere oben nicht aufgeführte Ausrüstungsgegenstände und Arbeitskleider, welche Försterinnen und Förster auf eigene Kosten anschaffen, reinigen, pflegen und nötigenfalls reparieren oder ersetzen müssen – um ihre Arbeit verrichten zu können – wird diesen ebenfalls eine Pauschalentschädigung ausgerichtet. Die entsprechende Pauschalentschädigung wird von der Amtsleitung des Kantonsforstamtes individuell festgelegt, je nach Umfang der durchschnittlich zu verrichtenden Forstarbeit und der Art der Forstarbeit, bzw. der arbeitsspezifischen Beanspruchung der Sicherheitsausrüstung und der Arbeitskleider. Die maximale jährliche Entschädigung für Försterinnen und Förster beträgt Fr. 1’470.–.
-
-###### § 6 Pflicht zur Benutzung der Sicherheitsausrüstung und der Arbeitskleider
-
-<sup>1</sup> Die Mitarbeitenden der Direktion des Innern, denen Sicherheitsausrüstung und Arbeitskleider gemäss diesem Reglement abgegeben wird oder die Sicherheitsausrüstung und Arbeitskleider selbst anschaffen müssen und dafür gemäss diesem Reglement entschädigt werden, sind verpflichtet Sicherheitsausrüstung und Arbeitskleider bei der Ausführung der Arbeit zu benutzen, diese stets funktionstüchtig zu halten und bei defekten Gegenständen sofort für die Reparatur oder den Ersatz zu sorgen.
-
-###### § 7 Aufhebung bisherigen Rechts
-
-<sup>1</sup> Die Richtlinien des Kantonsforstamtes zur Entschädigung von Bekleidung, Schuhwerk und Schutzmittel vom September 2010 sowie das Reglement der Direktion des Innern über die Kleiderentschädigung im Bereich der Kantonsarchäologie vom 1. Juli 1997 werden aufgehoben.
-
-###### § 8 Inkrafttreten
-
-<sup>1</sup> Dieses Reglement tritt am 1. Januar 2011 in Kraft.
+BGS 154.221
 
 GS 30, 845
 
-# Änderungstabelle - Nach Beschluss
+1
 
-| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
-|---|---|---|---|---|
-| 22.12.2010 | 01.01.2011 | Erlass | Erstfassung | GS 30, 845 |
+154.223
+3
 
-# Änderungstabelle - Nach Artikel
+Für die Arbeitskleider und ­schuhe sowie für weitere oben nicht aufgeführ­
+te Sicherheitsausrüstungsgegenstände und Arbeitskleider, welche die Mitar­
+beitenden mit regelmässiger Feldarbeit auf eigene Kosten anschaffen, reini­
+gen, pflegen und nötigenfalls reparieren oder ersetzen müssen – um ihre
+Arbeit verrichten zu können – werden diesen – je nach Umfang der durch­
+schnittlich geleisteten Feldarbeit – monatlich folgende Pauschalentschädi­
+gungen ausgerichtet:
+a) Fr. 40.– bei monatlich bis 70 Stunden Feldarbeit;
+b) Fr. 60.– bei monatlich 71 bis 120 Stunden Feldarbeit;
+c) Fr. 80.– bei monatlich ab 121 Stunden Feldarbeit.
+§ 3
 
-| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
-|---|---|---|---|---|
-| Erlass | 22.12.2010 | 01.01.2011 | Erstfassung | GS 30, 845 |
+Abgabe und Entschädigung von Sicherheitsausrüstung und
+Arbeitskleidern im Amt für Fischerei und Jagd
+1
+Für die Wildhüterinnen und Wildhüter sowie für die Fischereiaufseherin­
+nen und Fischereiaufseher (Funktionen in Personalunion) werden vom Amt
+für Fischerei und Jagd je nach Bedarf die Bootsausrüstung bestehend aus
+Schwimmwesten und Schutzhelmen, die Schutzhosen für Motorsägearbei­
+ten, die Schutzkleider für Helferinnen und Helfer bei der Elektrofischerei
+zur Verfügung gestellt. Wenn die oben genannten Ausrüstungsgegenstände
+defekt sind, werden diese vom Amt für Fischerei und Jagd ersetzt.
+2
+Spätestens nach Beendigung des Arbeitsverhältnisses sind diese Gegen­
+stände dem Amt für Fischerei und Jagd zurückzugeben.
+3
+Für die Arbeitskleider und ­schuhe sowie für weitere oben nicht aufgeführ­
+te Sicherheitsausrüstungsgegenstände und Arbeitskleider, welche Wildhüte­
+rinnen und Wildhüter sowie die Fischereiaufseherinnen und Fischereiaufse­
+her auf eigene Kosten anschaffen, reinigen, pflegen und nötigenfalls repa­
+rieren oder ersetzen müssen – um ihre Arbeit verrichten zu können – wird
+diesen – ausgehend von einem Arbeitspensum von 100 % – monatlich eine
+Pauschalentschädigung in der Höhe von Fr. 80.– ausgerichtet. Bei Teilzeit­
+arbeit ist diese Pauschalentschädigung entsprechend zu kürzen.
+§ 4
 
-[^1]: BGS 154.221
-[^2]: Gemäss SUVA Richtlinie Persönliche Schutzausrüstung für das Forstpersonal – Kostenbeispiel, Ausgabe 2010/2012
+Abgabe und Entschädigung von Sicherheitsausrüstung und
+Arbeitskleidern im Amt für Grundbuch und Geoinformation
+(AGG) *
+1
+Für die Mitarbeitenden mit regelmässiger Feldarbeit werden vom Amt für
+Grundbuch und Geoinformation (AGG) keine Ausrüstungsgegenstände oder
+Arbeitskleider zur Verfügung gestellt. *
+
+2
+
+154.223
+2
+
+Für die Arbeitskleider und ­schuhe sowie für die für die Feldarbeit benö­
+tigten Sicherheitsausrüstungsgegenstände, welche die Mitarbeitenden mit
+regelmässiger Feldarbeit auf eigene Kosten anschaffen, reinigen, pflegen
+und nötigenfalls reparieren oder ersetzen müssen – um ihre Arbeit verrich­
+ten zu können – werden diesen – je nach Umfang der durchschnittlich ge­
+leisteten Feldarbeit – monatlich folgende Pauschalentschädigungen ausge­
+richtet:
+a) Fr. 50.– bei monatlich bis 120 Stunden Feldarbeit;
+b) Fr. 80.– bei monatlich ab 121 Stunden Feldarbeit.
+§ 5
+
+Abgabe und Entschädigung von Sicherheitsausrüstung und
+Arbeitskleidern im Kantonsforstamt
+1
+Für die Mitarbeitenden mit regelmässiger Forstarbeit werden vom
+Kantonsforstamt je nach Bedarf Arbeitshandschuhe zur Verfügung gestellt.
+Wenn die Arbeitshandschuhe defekt sind, werden diese vom Kantonsforst­
+amt ersetzt. Die Arbeitshandschuhe können bei der zuständigen Försterin
+oder dem zuständigen Förster bezogen werden.
+2
+Weitere Sicherheitsausrüstung und Arbeitskleider werden nur für die Ler­
+nenden abgegeben. Diese erhalten vom Kantonsforstamt vor Lehrbeginn bis
+zum Ablauf der Probezeit einen Helm, Gehör­ und Gesichtsschutz, ein Paar
+Arbeitsschuhe mit Stahlkappe, zwei Paar Arbeitshandschuhe und einen si­
+gnalfarbigen Regenschutz sowie eine Regenhose oder Beinstösse. Nach Ab­
+lauf der Probezeit erhalten die Lernenden vom Kantonsforstamt ein Paar
+Forststiefel mit Stahlkappe, zwei Paar Arbeitshosen mit Schnittschutz, eine
+signalfarbige Arbeitsbluse und ein Übergewand (Hose und Jacke).
+3
+Das Kantonsforstamt übernimmt bei der oben genannten Sicherheitsaus­
+rüstung und Arbeitskleidung 100% der Kosten.
+4
+Die Lehrmeisterin oder der Lehrmeister sind verantwortlich für die Sicher­
+heitsausrüstung der Lernenden mit den oben aufgeführten Gegenständen.
+Die Lehrmeisterin oder der Lehrmeister stellen den von ihr oder ihm unter­
+zeichneten Lieferschein zwecks Kostenübernahme durch den Kanton dem
+Kantonsforstamt zu.
+
+3
+
+154.223
+5
+
+Für die Arbeitskleider und ­schuhe sowie für weitere oben nicht aufgeführ­
+te Ausrüstungsgegenstände und Arbeitskleider, welche Forstwarte, Waldar­
+beitende und Lernende ab dem zweiten Lehrjahr auf eigene Kosten anschaf­
+fen müssen, um ihre Arbeit verrichten zu können, wird diesen – ausgehend
+von einem Arbeitspensum von 100 % – jährlich eine Pauschalentschädi­
+gung in der Höhe von Fr. 1’470.–1) ausgerichtet. Bei Teilzeitarbeit ist diese
+Pauschalentschädigung entsprechend zu kürzen.
+6
+Für die Arbeitskleider und ­schuhe sowie für weitere oben nicht aufgeführ­
+te Ausrüstungsgegenstände und Arbeitskleider, welche Försterinnen und
+Förster auf eigene Kosten anschaffen, reinigen, pflegen und nötigenfalls re­
+parieren oder ersetzen müssen – um ihre Arbeit verrichten zu können – wird
+diesen ebenfalls eine Pauschalentschädigung ausgerichtet. Die entsprechen­
+de Pauschalentschädigung wird von der Amtsleitung des Kantonsforstamtes
+individuell festgelegt, je nach Umfang der durchschnittlich zu verrichtenden
+Forstarbeit und der Art der Forstarbeit, bzw. der arbeitsspezifischen Bean­
+spruchung der Sicherheitsausrüstung und der Arbeitskleider. Die maximale
+jährliche Entschädigung für Försterinnen und Förster beträgt Fr. 1’470.–.
+§ 6
+
+Pflicht zur Benutzung der Sicherheitsausrüstung und der
+Arbeitskleider
+1
+Die Mitarbeitenden der Direktion des Innern, denen Sicherheitsausrüstung
+und Arbeitskleider gemäss diesem Reglement abgegeben wird oder die Si­
+cherheitsausrüstung und Arbeitskleider selbst anschaffen müssen und dafür
+gemäss diesem Reglement entschädigt werden, sind verpflichtet Sicher­
+heitsausrüstung und Arbeitskleider bei der Ausführung der Arbeit zu benut­
+zen, diese stets funktionstüchtig zu halten und bei defekten Gegenständen
+sofort für die Reparatur oder den Ersatz zu sorgen.
+§ 7
+Aufhebung bisherigen Rechts
+1
+Die Richtlinien des Kantonsforstamtes zur Entschädigung von Bekleidung,
+Schuhwerk und Schutzmittel vom September 2010 sowie das Reglement
+der Direktion des Innern über die Kleiderentschädigung im Bereich der
+Kantonsarchäologie vom 1. Juli 1997 werden aufgehoben.
+§ 8
+Inkrafttreten
+1
+Dieses Reglement tritt am 1. Januar 2011 in Kraft.
+1)
+
+4
+
+Gemäss SUVA Richtlinie Persönliche Schutzausrüstung für das Forstpersonal – Kostenbei­
+spiel, Ausgabe 2010/2012
+
+154.223
+
+Änderungstabelle ­ Nach Beschluss
+Beschluss
+22.12.2010
+02.10.2018
+02.10.2018
+
+Inkrafttreten
+01.01.2011
+01.01.2019
+01.01.2019
+
+Element
+Erlass
+§4
+§ 4 Abs. 1
+
+Änderung
+Erstfassung
+Titel geändert
+geändert
+
+GS Fundstelle
+GS 30, 845
+GS 2018/060
+GS 2018/060
+
+5
+
+154.223
+
+Änderungstabelle ­ Nach Artikel
+Element
+Erlass
+§4
+§ 4 Abs. 1
+
+6
+
+Beschluss
+22.12.2010
+02.10.2018
+02.10.2018
+
+Inkrafttreten
+01.01.2011
+01.01.2019
+01.01.2019
+
+Änderung
+Erstfassung
+Titel geändert
+geändert
+
+GS Fundstelle
+GS 30, 845
+GS 2018/060
+GS 2018/060
