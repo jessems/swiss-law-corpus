@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Ordonnance du DFF du 4 avril 2007 sur les douanes (OD-DFF)"
 short: "OD-DFF"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20170101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les douanes
 631.011
 
 (OD-DFF)
-du 4 avril 2007 (Etat le 1er janvier 2017)
+du 4 avril 2007 (Etat le 1er janvier 2019)
 
 Le Département fédéral des finances (DFF),
 vu les art. 3, al. 5, 8, al. 1, let. b, 73, al. 2, 74, al. 4, 97, al. 3, de la loi du
@@ -535,7 +535,7 @@ Administration fédérale des douanes24
 Art. 27
 
 Fonctions et grades du Corps des gardes-frontière
-(art. 91, al. 1, LD; art. 221a, al. 3, OD)25
+(art. 91, al. 1, LD; art. 221e, al. 3, OD)25
 
 1 Les fonctions des membres du Corps des gardes-frontière et les grades attribués
 
@@ -563,8 +563,8 @@ Nouvelle teneur du renvoi selon le ch. I de l’O du DFF du 27 juin 2012, en vig
 le 1er août 2012 (RO 2012 3845).
 Nouvelle teneur selon le ch. I de l’O du DFF du 19 oct. 2016, en vigueur depuis le
 1er janv. 2017 (RO 2016 3681).
-Nouvelle teneur du renvoi selon le ch. I de l’O du DFF du 25 fév. 2011, en vigueur depuis
-le 1er avr. 2011 (RO 2011 1073).
+Nouvelle teneur selon le ch. I de l’O du DFF du 14 nov. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 4329).
 Introduit par le ch. I de l’O du DFF du 25 fév. 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1073).
 Abrogé par le ch. I de l’O du DFF du 19 oct. 2016, avec effet au 1er janv. 2017
@@ -572,47 +572,43 @@ Abrogé par le ch. I de l’O du DFF du 19 oct. 2016, avec effet au 1er janv. 20
 
 Douanes. O du DFF
 
-Art. 29
+Art. 2928
 
 631.011
 
 Arrondissements de douane
-(art. 91, al. 1, LD; art. 221a, al. 2, OD)28
+(art. 91, al. 1, LD; art. 221e, al. 2, OD)
 
 Le territoire de la Confédération est divisé en quatre arrondissements de douane,
 soit:
 a.
 
-premier arrondissement, avec siège de la direction à Bâle, comprenant les
-cantons de Berne, Lucerne, Obwald, Nidwald, Soleure, Bâle-Ville, BâleCampagne, Argovie sans les districts de Baden et de Zurzach, et Jura;
+premier arrondissement, avec siège à Bâle, comprenant les cantons de Berne,
+de Lucerne, d’Obwald, de Nidwald, de Soleure, de Bâle-Ville, de BâleCampagne et d’Argovie;
 
 b.
 
-deuxième arrondissement, avec siège de la direction à Schaffhouse, comprenant les cantons de Zurich, Uri, Schwyz, Glaris, Zoug, Schaffhouse, Appenzell Rhodes-Extérieures, Appenzell Rhodes-Intérieures, Saint-Gall, Grisons
-sauf le district de la Moësa, Thurgovie et les districts argoviens de Baden et
-de Zurzach;
+deuxième arrondissement, avec siège à Schaffhouse, comprenant les cantons
+de Zurich, d’Uri, de Schwyz, de Glaris, de Zoug, de Schaffhouse, d’Appenzell Rhodes-Extérieures, d’Appenzell Rhodes-Intérieures, de Saint-Gall, des
+Grisons et de Thurgovie;
 
 c.
 
-troisième arrondissement, avec siège de la direction à Genève, comprenant
-les cantons de Fribourg, Vaud, Valais, Neuchâtel et Genève;
+troisième arrondissement, avec siège à Genève, comprenant les cantons de
+Fribourg, de Vaud, du Valais, de Neuchâtel, de Genève et du Jura;
 
 d.
 
-quatrième arrondissement, avec siège de la direction à Lugano, comprenant
-le canton du Tessin et le district grison de la Moësa.
+quatrième arrondissement, avec siège à Lugano, comprenant le canton du
+Tessin.
 
 Art. 29a29
 
 Régions gardes-frontière
-(art. 91, al. 2, LD; art. 221a, al. 2, OD)
+(art. 91, al. 2, LD; art. 221e, al. 2, OD)30
 
 Le territoire de la Confédération est constitué des sept régions gardes-frontière
 suivantes:
-
-28
-29
-
 a.
 
 Région gardes-frontière I avec commandement à Bâle: elle comprend les
@@ -628,10 +624,12 @@ c.
 Région gardes-frontière III avec commandement à Coire: elle comprend les
 cantons de Glaris, d’Appenzell Rhodes-Extérieures, d’Appenzell RhodesIntérieures, de Saint-Gall et des Grisons;
 
-d.
+d.31 Région gardes-frontière IV avec commandement à Bellinzone: elle comprend le canton du Tessin;
 
-Région gardes-frontière IV avec commandement à Lugano-Paradiso: elle
-comprend le canton du Tessin;
+28
+29
+30
+31
 
 e.
 
@@ -642,21 +640,23 @@ f.
 
 Région gardes-frontière VI avec commandement à Genève-Meyrin: elle
 comprend le canton de Genève;
-
-g.
-
-Région gardes-frontière VIII avec commandement à Porrentruy: elle comprend les cantons de Neuchâtel et du Jura.
-
-Nouvelle teneur du renvoi selon le ch. I de l’O du DFF du 25 fév. 2011, en vigueur depuis
-le 1er avr. 2011 (RO 2011 1073).
+Nouvelle teneur selon le ch. I de l’O du DFF du 14 nov. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 4329).
 Introduit par le ch. I de l’O du DFF du 25 fév. 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1073).
+Nouvelle teneur selon le ch. I de l’O du DFF du 14 nov. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 4329).
+Nouvelle teneur selon le ch. I de l’O du DFF du 14 nov. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 4329).
 
 9
 
 631.011
+g.
 
 Régime général douanier
+
+Région gardes-frontière VIII avec commandement à Porrentruy: elle comprend les cantons de Neuchâtel et du Jura.
 
 Section 7
 
@@ -678,7 +678,7 @@ La présente ordonnance entre en vigueur le 1er mai 2007.
 Douanes. O du DFF
 
 631.011
-Annexe 130
+Annexe 132
 (art. 3)
 
 Tarif des douanes pour le trafic touristique
@@ -740,7 +740,7 @@ droits
 
 5
 
-30
+32
 
 Taux forfaitaire
 en francs
@@ -755,7 +755,7 @@ selon le ch. I de l’O du DFF du 5 déc. 2015, en vigueur depuis le 1er janv. 2
 
 Régime général douanier
 
-Annexe 231
+Annexe 233
 (art. 27, al. 1)
 
 Fonctions et grades du Corps des gardes-frontière
@@ -817,7 +817,7 @@ Chef d’équipe
 
 Sergent-major du Cgfr
 
-31
+33
 
 12
 
@@ -862,55 +862,55 @@ Annexe 3
 Abrogation du droit en vigueur
 Sont abrogés:
 
-32
-33
 34
 35
 36
 37
 38
 39
+40
+41
 
 14
 
 1.
 
 l’ordonnance du DFF du 5 octobre 1959 concernant la région de Samnaun et
-de Sampuoir exclue du territoire douanier suisse32;
+de Sampuoir exclue du territoire douanier suisse34;
 
 2.
 
-l’ordonnance du 24 août 1973 réglant les réductions douanières sur les véhicules à moteur faisant partie d’effets de déménagement33;
+l’ordonnance du 24 août 1973 réglant les réductions douanières sur les véhicules à moteur faisant partie d’effets de déménagement35;
 
 3.
 
 l’ordonnance du DFF du 1er mars 1968 concernant l’entreposage en transit
-dans les ports rhénans34;
+dans les ports rhénans36;
 
 4.
 
 l’ordonnance du DFF du 31 décembre 1964 concernant l’entreposage en
 transit, dans les ports rhénans, de céréales et de marchandises similaires de
-grande consommation35;
+grande consommation37;
 
 5.
 
 l’ordonnance du 4 avril 1972 concernant le traitement douanier du bétail
-d’estivage et d’hivernage36;
+d’estivage et d’hivernage38;
 
 6.
 
-l’ordonnance du DFF du 1er février 2002 sur le tarif pour le trafic des voyageurs37;
+l’ordonnance du DFF du 1er février 2002 sur le tarif pour le trafic des voyageurs39;
 
 7.
 
 l’ordonnance du DFF du 10 décembre 2002 réglant les compétences de
-l’administration des douanes en matière pénale38;
+l’administration des douanes en matière pénale40;
 
 8.
 
 le règlement du 2 décembre 1971 concernant l’importation en franchise de
-matériel de guerre destiné à la Confédération39.
+matériel de guerre destiné à la Confédération41.
 
 [RO 1959 908]
 [RO 1973 1389, 1988 1774]
