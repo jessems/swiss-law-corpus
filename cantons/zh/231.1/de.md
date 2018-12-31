@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "231.1"
 title: "Kantonale Zivilstandsverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/127608/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/127609/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22773"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ a. dem Anlass würdig,
 b. für alle Paare zu den gleichen Bedingungen benutzbar,
 c. dem Publikum kostenfrei zugänglich,
 d. für Personen mit Behinderung geeignet.
-1. 1. 18 - 99
+1. 1. 19 - 103
 
 1
 
@@ -140,7 +140,7 @@ der Justiz und des Innern (Direktion) kantonale Aufsichtsbehörde.
 Innern
 2 Die Direktion ist Beschwerdeinstanz gemäss Art. 90 Abs. 1 ZStV.
 
-1. 1. 18 - 99
+1. 1. 19 - 103
 
 3
 
@@ -235,7 +235,7 @@ H. Schlussbestimmungen11
 § 21.11 Die Direktion lässt die Angaben des Anhangs zu dieser Anpassung des
 Verordnung nachführen, wenn die zu einem Zivilstandskreis zusam- Anhangs
 mengefassten Gemeinden den Namen oder den Sitz des Zivilstandskreises ändern.
-1. 1. 18 - 99
+1. 1. 19 - 103
 
 5
 
@@ -321,7 +321,12 @@ Kraft seit 1. Januar 2018.
 21 Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
 22 Die Gemeinde Hirzel wurde nach dem Zusammenschluss mit der Gemeinde
 Horgen auf 1. Januar 2018 aus der Liste entfernt.
-1. 1. 18 - 99
+23 Die Gemeinden Oberstammheim, Unterstammheim und Waltalingen wurden
+nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar
+2019 aus der Liste entfernt.
+24 Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss
+mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
+1. 1. 19 - 103
 
 7
 
@@ -356,16 +361,15 @@ Bauma
 Bäretswil, Bauma, Fischenthal und Wila
 
 Bezirk
-Andelfingen
+Andelfingen23
 
 Kleinandelfingen Adlikon, Andelfingen, Benken, Berg a. I.,
 Buch a. I., Dachsen, Dorf, Feuerthalen,
 Flaach, Flurlingen, Henggart, Humlikon,
 Kleinandelfingen, Laufen-Uhwiesen,
-Marthalen, Oberstammheim, Ossingen,
-Rheinau, Thalheim a. d. Th., Trüllikon,
-Truttikon, Unterstammheim, Volken und
-Waltalingen
+Marthalen, Ossingen, Rheinau,
+Stammheim, Thalheim a. d. Th., Trüllikon,
+Truttikon und Volken
 
 Bülach
 
@@ -487,12 +491,11 @@ Volketswil
 Greifensee, Schwerzenbach und
 Volketswil
 
-Wädenswil
+Wädenswil24
 
 Wädenswil
 
-Hütten, Richterswil, Schönenberg und
-Wädenswil
+Richterswil und Wädenswil
 
 Wetzikon
 
@@ -530,7 +533,7 @@ Horgen
 
 Illnau-Effretikon
 
-1. 1. 18 - 99
+1. 1. 19 - 103
 
 19
 
