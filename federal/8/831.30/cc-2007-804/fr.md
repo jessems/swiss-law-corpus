@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/804"
 title: "Loi fédérale du 6 octobre 2006 sur les prestations complémentaires à l'AVS et à l'AI (Loi sur les prestations complémentaires, LPC)"
 short: "LPC"
 lang: "fr"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20180701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-804-20180701-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-804-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi fédérale
 
 sur les prestations complémentaires à l’AVS et à l’AI
 (Loi sur les prestations complémentaires, LPC)
-du 6 octobre 20061 (Etat le 1er juillet 2018)
+du 6 octobre 20061 (Etat le 1er janvier 2019)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 112a et 112c, al. 2, de la Constitution2,
@@ -297,9 +297,9 @@ Dépenses reconnues
 
 dans un home ou dans un hôpital (personnes vivant à domicile), les dépenses reconnues comprennent:
 a.18 les montants destinés à la couverture des besoins vitaux, soit, par année:
-1. 19 290 francs pour les personnes seules,
-2. 28 935 francs pour les couples,
-3. 10 080 francs pour les enfants ayant droit à une rente d’orphelin ou
+1. 19 450 francs pour les personnes seules,
+2. 29 175 francs pour les couples,
+3. 10 170 francs pour les enfants ayant droit à une rente d’orphelin ou
 donnant droit à une rente pour enfant de l’AVS ou de l’AI; la totalité du
 montant déterminant étant prise en compte pour les deux premiers
 enfants, les deux tiers pour deux autres enfants et un tiers pour chacun
@@ -341,9 +341,9 @@ b.
 
 les frais d’entretien des bâtiments et les intérêts hypothécaires, jusqu’à concurrence du rendement brut de l’immeuble;
 
-Montants adaptés selon l’art. 1 de l’O 15 du 15 oct. 2014 concernant les adaptations dans
+Montants adaptés selon l’art. 1 de l’O 19 du 21 sept. 2018 concernant les adaptations dans
 le régime des prestations complémentaires à l’AVS/AI, en vigueur depuis le
-1er janv. 2015 (RO 2014 3341).
+1er janv. 2019 (RO 2018 3535).
 Nouvelle teneur selon le ch. I 2 de la LF du 13 juin 2008 sur le nouveau régime de financement des soins, en vigueur depuis le 1er janv. 2011 (RO 2009 3517 6847 ch. I;
 FF 2005 1911).
 
@@ -870,13 +870,14 @@ Art. 26a37
 
 Communication de données aux autorités migratoires
 
-Aux fins de vérification du droit de séjourner en Suisse, les organes chargés de fixer
-et de verser les prestations complémentaires communiquent spontanément, en vertu
-de l’art. 97, al. 3, de la loi fédérale du 16 décembre 2005 sur les étrangers38 et en
-dérogation à l’art. 33 LPGA39, aux autorités migratoires compétentes, le versement à
-un étranger d’une prestation complémentaire annuelle selon l’art. 3, al. 1, let. a. Ils
-leur communiquent les cas d’une certaine importance lorsque les prestations complémentaires se limitent au remboursement des frais de maladie et d’invalidité au
-sens de l’art. 3, al. 1, let. b.
+Aux fins de vérification des conditions du regroupement familial en Suisse et du
+droit de séjourner en Suisse, les organes chargés de fixer et de verser les prestations
+complémentaires communiquent spontanément aux autorités migratoires, en vertu de
+l’art. 97, al. 3, let. dter de la loi fédérale du 16 décembre 2005 sur les étrangers et
+l’intégration38 et en dérogation à l’art. 33 LPGA39, le versement à un étranger d’une
+prestation complémentaire annuelle selon l’art. 3, al. 1, let. a. Ils leur communiquent
+les cas d’une certaine importance lorsque les prestations complémentaires se limitent
+au remboursement des frais de maladie et d’invalidité au sens de l’art. 3, al. 1, let. b.
 Art. 26b40
 
 Registre des prestations complémentaires
@@ -907,10 +908,7 @@ Approbation des dispositions d’exécution et des principes
 1 Les dispositions d’exécution édictées par les cantons sont soumises à l’approbation
 
 de la Confédération.
-2 Les principes définis par les institutions d’utilité publique sont soumis à l’appro-
 
-bation de l’Office fédéral des assurances sociales; ils sont contraignants pour leurs
-organes.
 37
 
 38
@@ -920,8 +918,10 @@ organes.
 41
 
 Introduit par le ch. 1 de l’annexe à la LF du 16 déc. 2016 (Gestion de l’immigration et
-amélioration de la mise en œuvre des accords sur la libre circulation des personnes), en
-vigueur depuis le 1er juil. 2018 (RO 2018 733; FF 2016 2835).
+amélioration de la mise en œuvre des accords sur la libre circulation des personnes
+(RO 2018 733; FF 2016 2835). Nouvelle teneur selon le ch. III 2 de la LF du 16 déc. 2016
+(Intégration), en vigueur depuis le 1er janv. 2019 (RO 2017 6521, 2018 3171;
+FF 2013 2131, 2016 2665).
 RS 142.20
 RS 830.1
 Anciennement art. 26a. Introduit par le ch. 3 de l’annexe à la LF du 17 juin 2011
@@ -935,6 +935,10 @@ RS 831.10
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
+2 Les principes définis par les institutions d’utilité publique sont soumis à l’appro-
+
+bation de l’Office fédéral des assurances sociales; ils sont contraignants pour leurs
+organes.
 Art. 30
 
 Exclusion du recours contre le tiers responsable
@@ -979,7 +983,26 @@ ce contrôle impossible de toute autre manière.
 
 3 L’art. 90 LAVS46 est applicable.
 
+42
+43
+44
+45
+46
+
+14
+
+RS 830.1
+RS 311.0
+Introduite par le ch. IV de la loi du 6 oct. 2006, en vigueur depuis le 1er janv. 2008
+(RO 2007 5129; FF 2005 4215).
+RS 830.1
+RS 831.10
+
+L sur les prestations complémentaires
+
 Chapitre 5
+
+831.30
 
 Relation avec le droit européen
 
@@ -990,29 +1013,6 @@ sociale de la Suisse ou d’un ou de plusieurs Etats de l’Union européenne et
 des ressortissants suisses ou des ressortissants de l’un des Etats de l’Union européenne, pour les réfugiés ou les apatrides qui résident en Suisse ou dans un Etat de
 l’Union européenne, ainsi que pour les membres de la famille et les survivants de
 ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de
-42
-43
-44
-45
-46
-47
-
-14
-
-RS 830.1
-RS 311.0
-Introduite par le ch. IV de la loi du 6 oct. 2006, en vigueur depuis le 1er janv. 2008
-(RO 2007 5129; FF 2005 4215).
-RS 830.1
-RS 831.10
-Nouvelle teneur selon le ch. 3 de l’annexe à l’AF du 17 juin 2016 (Extension de l’Ac. sur
-la libre circulation des personnes à la Croatie), en vigueur depuis le 1er janv. 2017
-(RO 2016 5233; FF 2016 2059).
-
-L sur les prestations complémentaires
-
-831.30
-
 l’annexe II, section A, de l’Accord du 21 juin 1999 entre la Confédération suisse,
 d’une part, et la Communauté européenne et ses Etats membres, d’autre part, sur la
 libre circulation des personnes48 (accord sur la libre circulation des personnes) sont
@@ -1041,27 +1041,7 @@ la famille et les survivants de ces personnes, les actes ci-après, dans leur ve
 lie la Suisse en vertu de l’appendice 2 de l’annexe K de la Convention du 4 janvier
 1960 instituant l’Association européenne de libre-échange53 (convention AELE)
 sont applicables aux prestations comprises dans le champ d’application de la présente loi:
-a.
-
-le règlement (CE) no 883/2004;
-
-b.
-
-le règlement (CE) no 987/2009;
-
-c.
-
-le règlement (CEE) no 1408/71;
-
-d.
-
-le règlement (CEE) no 574/72.
-
-3 Le Conseil fédéral adapte les renvois aux actes de l’Union européenne visés aux
-
-al. 1 et 2 chaque fois qu’une modification de l’annexe II de l’accord sur la libre
-circulation des personnes et de l’appendice 2 de l’annexe K de la convention AELE
-est adoptée.
+47
 
 48
 49
@@ -1072,6 +1052,9 @@ est adoptée.
 
 53
 
+Nouvelle teneur selon le ch. 3 de l’annexe à l’AF du 17 juin 2016 (Extension de l’Ac. sur
+la libre circulation des personnes à la Croatie), en vigueur depuis le 1er janv. 2017
+(RO 2016 5233; FF 2016 2059).
 RS 0.142.112.681
 Règlement (CE) no 883/2004 du Parlement européen et du Conseil du 29 avril 2004
 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.1).
@@ -1095,6 +1078,27 @@ RS 0.632.31
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
+a.
+
+le règlement (CE) no 883/2004;
+
+b.
+
+le règlement (CE) no 987/2009;
+
+c.
+
+le règlement (CEE) no 1408/71;
+
+d.
+
+le règlement (CEE) no 574/72.
+
+3 Le Conseil fédéral adapte les renvois aux actes de l’Union européenne visés aux
+
+al. 1 et 2 chaque fois qu’une modification de l’annexe II de l’accord sur la libre
+circulation des personnes et de l’appendice 2 de l’annexe K de la convention AELE
+est adoptée.
 4 Les expressions «Etats membres de l’Union européenne», «Etats membres de la
 
 Communauté européenne», «Etats de l’Union européenne» et «Etats de la Communauté européenne» figurant dans la présente loi les Etats auxquels s’applique
@@ -1128,17 +1132,11 @@ Abrogation du droit en vigueur
 
 La loi fédérale du 19 mars 1965 sur les prestations complémentaires à l’assurancevieillesse, survivants et invalidité56 est abrogée.
 Date de l’entrée en vigueur: 1er janvier 200857
-
-Disposition transitoire de la modification du 19 mars 201058
-Les cantons sont autorisés à appliquer l’art. 21a dès la mise en œuvre du changement de système de la réduction des primes visée à l’art. 65, al. 1, LAMal59.
-
 54
 55
 56
 
 57
-58
-59
 
 16
 
@@ -1149,5 +1147,24 @@ RO 2007 5779
 3371 annexe ch. 9 3453, 2003 3837 annexe ch. 4, 2006 979 art. 2 ch. 8, 2007 5259
 ch. IV].
 ACF du 7 nov. 2007
+
+L sur les prestations complémentaires
+
+831.30
+
+Disposition transitoire de la modification du 19 mars 201058
+Les cantons sont autorisés à appliquer l’art. 21a dès la mise en œuvre du changement de système de la réduction des primes visée à l’art. 65, al. 1, LAMal59.
+
+58
+59
+
 RO 2011 3523; FF 2009 5973 5987
 RS 832.10
+
+17
+
+831.30
+
+18
+
+Assurance-vieillesse et survivants, assurance-invalidité
