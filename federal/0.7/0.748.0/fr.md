@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Convention du 7 décembre 1944 relative à l'aviation civile internationale"
 lang: "fr"
-version: "2018-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20181108/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20181108-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 13 décembre 19462
 Instruments de ratification déposés par la Suisse le 6 février 1947
 Entrée en vigueur pour la Suisse le 4 avril 1947
 
-(Etat le 8 novembre 2018)
+(Etat le 18 juin 2019)
 
 Préambule
 Considérant que le développement futur de l’aviation civile internationale peut
@@ -40,17 +40,17 @@ Art. 1
 
 Souveraineté
 
-Les Etats contractants reconnaissent que chaque Etat a la souveraineté complète et
+Les États contractants reconnaissent que chaque État a la souveraineté complète et
 exclusive sur l’espace aérien au-dessus de son territoire.
 Art. 2
 
 Territoire
 
-Aux fins de la présente Convention, il faut entendre par territoire d’un Etat les régions terrestres et les eaux territoriales y adjacentes qui se trouvent sous la souveraineté, la suzeraineté, la protection ou le mandat dudit Etat.
+Aux fins de la présente Convention, il faut entendre par territoire d’un État les régions terrestres et les eaux territoriales y adjacentes qui se trouvent sous la souveraineté, la suzeraineté, la protection ou le mandat dudit État.
 
-RO 1971 1300; FF 1946 III 583
+RS 13 619; FF 1946 III 583
 1
-Cette Conv. remplace celle figurant au RS 13 619.
+Version consolidée (RO 1971 1296).
 2
 RO 63 1377
 
@@ -62,31 +62,31 @@ Aviation
 
 Art. 3
 
-Aéronefs civils et aéronefs d’Etat
+Aéronefs civils et aéronefs d’État
 
 a)
 
 La présente Convention s’applique uniquement aux aéronefs civils et ne
-s’applique pas aux aéronefs d’Etat.
+s’applique pas aux aéronefs d’État.
 
 b)
 
 Les aéronefs utilisés dans des services militaires, de douane ou de police
-sont considérés comme aéronefs d’Etat.
+sont considérés comme aéronefs d’État.
 
 c)
 
-Aucun aéronef d’Etat d’un Etat contractant ne peut survoler le territoire d’un
-autre Etat ou y atterrir, sauf autorisation donnée par voie d’accord spécial ou
+Aucun aéronef d’État d’un État contractant ne peut survoler le territoire d’un
+autre État ou y atterrir, sauf autorisation donnée par voie d’accord spécial ou
 de toute autre manière et conformément aux conditions de cette autorisation.
 
 d)
 
-Les Etats contractants s’engagent à tenir dûment compte de la sécurité de la
+Les États contractants s’engagent à tenir dûment compte de la sécurité de la
 navigation des aéronefs civils lorsqu’ils établissent des règlements pour leurs
-aéronefs d’Etat.
+aéronefs d’État.
 
-Art. 3bis3
+Art. 3bis 3
 
 3
 4
@@ -95,36 +95,36 @@ Art. 3bis3
 
 a)
 
-Les Etats contractants reconnaissent que chaque Etat doit s’abstenir de recourir à l’emploi des armes contre les aéronefs civils en vol et qu’en cas
+Les États contractants reconnaissent que chaque État doit s’abstenir de recourir à l’emploi des armes contre les aéronefs civils en vol et qu’en cas
 d’interception, la vie des personnes se trouvant à bord des aéronefs et la sécurité des aéronefs ne doivent pas être mises en danger. Cette disposition ne
 saurait être interprétée comme modifiant de quelque manière que ce soit les
-droits et obligations des Etats en vertu de la Charte des Nations Unies4.
+droits et obligations des États en vertu de la Charte des Nations Unies4.
 
 b)
 
-Les Etats contractants reconnaissent que chaque Etat, dans l’exercice de sa
+Les États contractants reconnaissent que chaque État, dans l’exercice de sa
 souveraineté, est en droit d’exiger l’atterrissage, à un aéroport désigné, d’un
 aéronef civil qui, sans titre, survole son territoire ou s’il y a des motifs raisonnables de conclure qu’il est utilisé à des fins incompatibles avec les buts
 de la présente Convention; il peut aussi donner à cet aéronef toutes autres
-instructions pour mettre fin à ces violations. A cet effet, les Etats contractant
-peuvent recourir à tous moyens appropriés compatibles avec les règles pertinentes du droit international, y compris les dispositions pertinentes de la présente Convention, spécifiquement l’al. a du présent article. Chaque Etat contractant convient de publier ses règlements en vigueur pour l’interception des
+instructions pour mettre fin à ces violations. À cet effet, les États contractant
+peuvent recourir à tous moyens appropriés compatibles avec les règles pertinentes du droit international, y compris les dispositions pertinentes de la présente Convention, spécifiquement l’al. a du présent article. Chaque État contractant convient de publier ses règlements en vigueur pour l’interception des
 aéronefs civils.
 
 c)
 
 Tout aéronef civil doit respecter un ordre donné conformément à l’al. b du
-présent article. A cette fin, chaque Etat contractant prend toutes les mesures
+présent article. À cette fin, chaque État contractant prend toutes les mesures
 nécessaires dans ses lois ou règlements nationaux pour faire obligation à tout
-aéronef immatriculé dans ledit Etat ou utilisé par un exploitant qui a le siège
-principal de son exploitation ou sa résidence permanente dans ledit Etat de
-se conformer à cet ordre. Chaque Etat contractant rend toute violation de ces
+aéronef immatriculé dans ledit État ou utilisé par un exploitant qui a le siège
+principal de son exploitation ou sa résidence permanente dans ledit État de
+se conformer à cet ordre. Chaque État contractant rend toute violation de ces
 lois ou règlements applicables passible de sanctions sévères et soumet
 l’affaire à ses autorités compétentes conformément à son droit interne.
 
 d)
 
-Chaque Etat contractant prendra des mesures appropriées pour interdire
-l’emploi délibéré de tout aéronef civil immatriculé dans ledit Etat ou utilisé
+Chaque État contractant prendra des mesures appropriées pour interdire
+l’emploi délibéré de tout aéronef civil immatriculé dans ledit État ou utilisé
 
 Introduit par le prot. du 10 mai 1984, approuvé par l’Ass. féd. le 2 déc. 1985, en vigueur
 pour la Suisse depuis le 1er oct. 1998 (RO 2004 4000 3997; FF 1985 II 187).
@@ -135,41 +135,41 @@ Aviation civile internationale. Conv.
 0.748.0
 
 par un exploitant qui a le siège principal de son exploitation ou sa résidence
-permanente dans ledit Etat à des fins incompatibles avec les buts de la présente Convention. Cette disposition ne porte pas atteinte à l’al. a et ne déroge
+permanente dans ledit État à des fins incompatibles avec les buts de la présente Convention. Cette disposition ne porte pas atteinte à l’al. a et ne déroge
 pas aux al. b et c du présent article.
 Art. 4
 
 Usage indu de l’aviation civile
 
-Chaque Etat contractant convient de ne pas employer l’aviation civile à des fins incompatibles avec les buts de la présente Convention.
+Chaque État contractant convient de ne pas employer l’aviation civile à des fins incompatibles avec les buts de la présente Convention.
 
-Chapitre II Vol au-dessus du territoire des Etats contractants
+Chapitre II Vol au-dessus du territoire des États contractants
 Art. 5
 
 Droits des aéronefs n’assurant pas de service régulier
 
-Chaque Etat contractant convient que tous les aéronefs des autres Etats contractants
+Chaque État contractant convient que tous les aéronefs des autres États contractants
 qui n’assurent pas de services aériens internationaux réguliers ont le droit, à condition que soient respectés les termes de la présente Convention, de pénétrer sur son
 territoire, de le traverser en transit sans escale et d’y faire des escales non commerciales sans avoir à obtenir une autorisation préalable, sous réserve du droit pour
-l’Etat survolé d’exiger l’atterrissage. Néanmoins, pour des raisons de sécurité de vol,
-chaque Etat contractant se réserve le droit d’exiger que les aéronefs qui désirent survoler des régions inaccessibles ou dépourvues d’installations et services de navigation aérienne adéquats suivent les itinéraires prescrits ou obtiennent une autorisation
+l’État survolé d’exiger l’atterrissage. Néanmoins, pour des raisons de sécurité de vol,
+chaque État contractant se réserve le droit d’exiger que les aéronefs qui désirent survoler des régions inaccessibles ou dépourvues d’installations et services de navigation aérienne adéquats suivent les itinéraires prescrits ou obtiennent une autorisation
 spéciale.
 Si lesdits aéronefs assurent le transport de passagers, de marchandises ou de courrier
 contre rémunération ou en vertu d’un contrat de location en dehors des services aériens internationaux réguliers, ils auront aussi le privilège, sous réserve des dispositions de l’art. 7, d’embarquer ou de débarquer des passagers, des marchandises ou du
-courrier, sous réserve du droit pour l’Etat où a lieu l’embarquement ou le débarquement d’imposer telles réglementations, conditions ou restrictions qu’il pourra juger
+courrier, sous réserve du droit pour l’État où a lieu l’embarquement ou le débarquement d’imposer telles réglementations, conditions ou restrictions qu’il pourra juger
 souhaitables.
 Art. 6
 
 Services aériens réguliers
 
-Aucun service aérien international régulier ne peut être exploité au-dessus ou à l’intérieur du territoire d’un Etat contractant, sauf permission spéciale ou toute autre
-autorisation dudit Etat et conformément aux conditions de cette permission ou autorisation.
+Aucun service aérien international régulier ne peut être exploité au-dessus ou à l’intérieur du territoire d’un État contractant, sauf permission spéciale ou toute autre
+autorisation dudit État et conformément aux conditions de cette permission ou autorisation.
 Art. 7
 
 Cabotage
 
-Chaque Etat contractant a le droit de refuser aux aéronefs d’autres Etats contractants
-la permission d’embarquer sur son territoire des passagers, du courrier ou des marchandises pour les transporter, contre rémunération ou en vertu d’un contrat de location, à destination d’un autre point de son territoire. Chaque Etat contractant s’engage à ne conclure aucun arrangement qui accorde expressément un tel privilège, à
+Chaque État contractant a le droit de refuser aux aéronefs d’autres États contractants
+la permission d’embarquer sur son territoire des passagers, du courrier ou des marchandises pour les transporter, contre rémunération ou en vertu d’un contrat de location, à destination d’un autre point de son territoire. Chaque État contractant s’engage à ne conclure aucun arrangement qui accorde expressément un tel privilège, à
 
 3
 
@@ -177,14 +177,14 @@ la permission d’embarquer sur son territoire des passagers, du courrier ou des
 
 Aviation
 
-titre exclusif, à un autre Etat ou à une entreprise de transport aérien d’un autre Etat,
-et à ne pas se faire octroyer un tel privilège exclusif par un autre Etat.
+titre exclusif, à un autre État ou à une entreprise de transport aérien d’un autre État,
+et à ne pas se faire octroyer un tel privilège exclusif par un autre État.
 Art. 8
 
 Aéronefs sans pilote
 
 Aucun aéronef pouvant voler sans pilote ne peut survoler sans pilote le territoire
-d’un Etat contractant, sauf autorisation spéciale dudit Etat et conformément aux conditions de celle-ci. Chaque Etat contractant s’engage à faire en sorte que le vol d’un
+d’un État contractant, sauf autorisation spéciale dudit État et conformément aux conditions de celle-ci. Chaque État contractant s’engage à faire en sorte que le vol d’un
 tel aéronef sans pilote dans des régions ouvertes aux aéronefs civils soit soumis à un
 contrôle qui permette d’éviter tout danger pour les aéronefs civils.
 Art. 9
@@ -193,26 +193,26 @@ Zones interdites
 
 a)
 
-Chaque Etat contractant peut, pour des raisons de nécessité militaire ou de
+Chaque État contractant peut, pour des raisons de nécessité militaire ou de
 sécurité publique, restreindre ou interdire uniformément le vol au-dessus de
-certaines zones de son territoire par les aéronefs d’autres Etats, pourvu qu’il
-ne soit fait aucune distinction à cet égard entre les aéronefs dudit Etat qui assurent des services aériens internationaux réguliers et les aéronefs des autres
-Etats contractants qui assurent des services similaires. Ces zones interdites
-doivent avoir une étendue et un emplacement raisonnables afin de ne pas gêner sans nécessité la navigation aérienne. La définition desdites zones interdites sur le territoire d’un Etat contractant et toute modification ultérieure seront communiquées dès que possible aux autres Etats contractants et à
+certaines zones de son territoire par les aéronefs d’autres États, pourvu qu’il
+ne soit fait aucune distinction à cet égard entre les aéronefs dudit État qui assurent des services aériens internationaux réguliers et les aéronefs des autres
+États contractants qui assurent des services similaires. Ces zones interdites
+doivent avoir une étendue et un emplacement raisonnables afin de ne pas gêner sans nécessité la navigation aérienne. La définition desdites zones interdites sur le territoire d’un État contractant et toute modification ultérieure seront communiquées dès que possible aux autres États contractants et à
 l’Organisation de l’Aviation civile internationale.
 
 b)
 
-Chaque Etat contractant se réserve également le droit, dans des circonstances
+Chaque État contractant se réserve également le droit, dans des circonstances
 exceptionnelles, en période de crise ou dans l’intérêt de la sécurité publique,
 de restreindre ou d’interdire temporairement et avec effet immédiat les vols
 au-dessus de tout ou partie de son territoire, à condition que cette restriction
 ou interdiction s’applique, sans distinction de nationalité, aux aéronefs de
-tous les autres Etats.
+tous les autres États.
 
 c)
 
-Chaque Etat contractant peut, selon des règlements qu’il a la faculté d’édicter, exiger que tout aéronef qui pénètre dans les zones visées aux al. a) et b)
+Chaque État contractant peut, selon des règlements qu’il a la faculté d’édicter, exiger que tout aéronef qui pénètre dans les zones visées aux al. a) et b)
 ci-dessus, atterrisse dès que possible sur un aéroport désigné à l’intérieur de
 son territoire.
 
@@ -220,14 +220,14 @@ Art. 10
 
 Atterrissage sur un aéroport douanier
 
-Sauf dans le cas où, aux termes de la présente Convention ou d’une autorisation spéciale, il est permis à des aéronefs de traverser le territoire d’un Etat contractant sans
-y atterrir, tout aéronef qui pénètre sur le territoire d’un Etat contractant doit, si les
-règlements dudit Etat l’exigent, atterrir sur un aéroport désigné par cet Etat aux fins
-d’inspections douanière et autres. En quittant le territoire d’un Etat contractant, ledit
-aéronef doit partir d’un aéroport douanier désigné aux mêmes fins. Les caractéristiques de tous les aéroports douaniers désignés doivent être publiées par l’Etat et
+Sauf dans le cas où, aux termes de la présente Convention ou d’une autorisation spéciale, il est permis à des aéronefs de traverser le territoire d’un État contractant sans
+y atterrir, tout aéronef qui pénètre sur le territoire d’un État contractant doit, si les
+règlements dudit État l’exigent, atterrir sur un aéroport désigné par cet État aux fins
+d’inspections douanière et autres. En quittant le territoire d’un État contractant, ledit
+aéronef doit partir d’un aéroport douanier désigné aux mêmes fins. Les caractéristiques de tous les aéroports douaniers désignés doivent être publiées par l’État et
 transmises à l’Organisation de l’Aviation civile internationale, instituée en vertu de
 la deuxième partie de la présente Convention, pour communication à tous les autres
-Etats contractants.
+États contractants.
 4
 
 Aviation civile internationale. Conv.
@@ -239,46 +239,46 @@ Art. 11
 Application des règlements de l’air
 
 Sous réserve des dispositions de la présente Convention, les lois et règlements d’un
-Etat contractant relatifs à l’entrée et à la sortie de son territoire des aéronefs employés à la navigation aérienne internationale, ou relatifs à l’exploitation et à la navigation desdits aéronefs à l’intérieur de son territoire, s’appliquent, sans distinction de
-nationalité, aux aéronefs de tous les Etats contractants et lesdits aéronefs doivent s’y
-conformer à l’entrée, à la sortie et à l’intérieur du territoire de cet Etat.
+État contractant relatifs à l’entrée et à la sortie de son territoire des aéronefs employés à la navigation aérienne internationale, ou relatifs à l’exploitation et à la navigation desdits aéronefs à l’intérieur de son territoire, s’appliquent, sans distinction de
+nationalité, aux aéronefs de tous les États contractants et lesdits aéronefs doivent s’y
+conformer à l’entrée, à la sortie et à l’intérieur du territoire de cet État.
 Art. 12
 
 Règles de l’air
 
-Chaque Etat contractant s’engage à adopter des mesures afin d’assurer que tout aéronef survolant son territoire ou y manœuvrant, ainsi que tout aéronef portant la marque de sa nationalité en quelque lieu qu’il se trouve, se conforment aux règles et règlements en vigueur en ce lieu pour le vol et la manœuvre des aéronefs. Chaque Etat
+Chaque État contractant s’engage à adopter des mesures afin d’assurer que tout aéronef survolant son territoire ou y manœuvrant, ainsi que tout aéronef portant la marque de sa nationalité en quelque lieu qu’il se trouve, se conforment aux règles et règlements en vigueur en ce lieu pour le vol et la manœuvre des aéronefs. Chaque État
 contractant s’engage à maintenir ses règlements dans ce domaine conformes, dans
 toute la mesure du possible, à ceux qui pourraient être établis en vertu de la présente
 Convention. Au-dessus de la haute mer, les règles en vigueur sont les règles établies
-en vertu de la présente Convention. Chaque Etat contractant s’engage à poursuivre
+en vertu de la présente Convention. Chaque État contractant s’engage à poursuivre
 toute personne contrevenant aux règlements applicables.
 Art. 13
 
 Règlements d’entrée et de congé
 
-Les lois et règlements d’un Etat contractant concernant l’entrée ou la sortie de son
+Les lois et règlements d’un État contractant concernant l’entrée ou la sortie de son
 territoire des passagers, équipages ou marchandises des aéronefs, tels que les règlements relatifs à l’entrée, au congé, à l’immigration, aux passeports, à la douane et à
 la santé, doivent être observés à l’entrée, à la sortie ou à l’intérieur du territoire de
-cet Etat, par lesdits passagers ou équipages, ou en leur nom, et pour les marchandises.
+cet État, par lesdits passagers ou équipages, ou en leur nom, et pour les marchandises.
 Art. 14
 
 Prévention de la propagation des maladies
 
-Chaque Etat contractant convient de prendre des mesures efficaces pour prévenir la
+Chaque État contractant convient de prendre des mesures efficaces pour prévenir la
 propagation, par la navigation aérienne, du choléra, du typhus (épidémique), de la
 variole, de la fièvre jaune, de la peste, ainsi que de toute autre maladie contagieuse
-que les Etats contractants décident de désigner le cas échéant et, à cette fin, les Etats
+que les États contractants décident de désigner le cas échéant et, à cette fin, les États
 contractants se tiendront en étroite consultation avec les institutions chargées des
 règlements internationaux relatifs aux mesures sanitaires applicables aux aéronefs.
-Une telle consultation ne préjuge en rien l’application de toute convention internationale existant en la matière et à laquelle les Etats contractants seraient parties.
+Une telle consultation ne préjuge en rien l’application de toute convention internationale existant en la matière et à laquelle les États contractants seraient parties.
 Art. 15
 
 Redevances d’aéroport et droits similaires
 
-Tout aéroport situé dans un Etat contractant et ouvert aux aéronefs de cet Etat aux
+Tout aéroport situé dans un État contractant et ouvert aux aéronefs de cet État aux
 fins d’usage public est aussi, sous réserve des dispositions de l’art. 68, ouvert dans
-des conditions uniformes aux aéronefs de tous les autres Etats contractants. De
-même, des conditions uniformes s’appliquent à l’utilisation, par les aéronefs de chaque Etat contractant, de toutes installations et tous services de navigation aérienne, y
+des conditions uniformes aux aéronefs de tous les autres États contractants. De
+même, des conditions uniformes s’appliquent à l’utilisation, par les aéronefs de chaque État contractant, de toutes installations et tous services de navigation aérienne, y
 
 5
 
@@ -288,9 +288,9 @@ Aviation
 
 compris les services radioélectriques et météorologiques, mis en place aux fins
 d’usage public pour la sécurité et la rapidité de la navigation aérienne.
-Les redevances qu’un Etat contractant peut imposer ou permettre d’imposer pour
+Les redevances qu’un État contractant peut imposer ou permettre d’imposer pour
 l’utilisation desdits aéroports et installations et services de navigation aérienne par
-les aéronefs de tout autre Etat contractant ne doivent pas;
+les aéronefs de tout autre État contractant ne doivent pas;
 a)
 
 Pour les aéronefs qui n’assurent pas de services aériens internationaux réguliers, être supérieures aux redevances qui seraient payées par ses aéronefs
@@ -302,16 +302,16 @@ Pour les aéronefs qui assurent des services aériens internationaux réguliers,
 être supérieures aux redevances qui seraient payées par ses aéronefs nationaux assurant des services internationaux similaires.
 
 Toutes ces redevances sont publiées et communiquées à l’Organisation de l’Aviation
-civile internationale, étant entendu que, sur représentation d’un Etat contractant intéressé, les redevances imposées pour l’utilisation des aéroports et autres installations
-et services sont soumises à l’examen du Conseil, qui fait rapport et formule des recommandations à ce sujet à l’attention de l’Etat ou des Etats intéressés. Aucun Etat
+civile internationale, étant entendu que, sur représentation d’un État contractant intéressé, les redevances imposées pour l’utilisation des aéroports et autres installations
+et services sont soumises à l’examen du Conseil, qui fait rapport et formule des recommandations à ce sujet à l’attention de l’État ou des États intéressés. Aucun État
 contractant ne doit imposer de droits, taxes ou autres redevances uniquement pour le
-droit de transit, d’entrée ou de sortie de son territoire de tout aéronef d’un Etat contractant, ou de personnes ou biens se trouvant à bord.
+droit de transit, d’entrée ou de sortie de son territoire de tout aéronef d’un État contractant, ou de personnes ou biens se trouvant à bord.
 Art. 16
 
 Visite des aéronefs
 
-Les autorités compétentes de chacun des Etats contractants ont le droit de visiter, à
-l’atterrissage et au départ, sans causer de retard déraisonnable, les aéronefs des autres Etats contractants et d’examiner les certificats et autres documents prescrits par
+Les autorités compétentes de chacun des États contractants ont le droit de visiter, à
+l’atterrissage et au départ, sans causer de retard déraisonnable, les aéronefs des autres États contractants et d’examiner les certificats et autres documents prescrits par
 la présente Convention.
 
 Chapitre III Nationalité des aéronefs
@@ -319,17 +319,17 @@ Art. 17
 
 Nationalité des aéronefs
 
-Les aéronefs ont la nationalité de l’Etat dans lequel ils sont immatriculés.
+Les aéronefs ont la nationalité de l’État dans lequel ils sont immatriculés.
 Art. 18
 
 Double immatriculation
 
-Un aéronef ne peut être valablement immatriculé dans plus d’un Etat, mais son immatriculation peut être transférée d’un Etat à un autre.
+Un aéronef ne peut être valablement immatriculé dans plus d’un État, mais son immatriculation peut être transférée d’un État à un autre.
 Art. 19
 
 Lois nationales régissant l’immatriculation
 
-L’immatriculation ou le transfert d’immatriculation d’aéronefs dans un Etat contractant s’effectue conformément à ses lois et règlements.
+L’immatriculation ou le transfert d’immatriculation d’aéronefs dans un État contractant s’effectue conformément à ses lois et règlements.
 
 6
 
@@ -347,11 +347,11 @@ Art. 21
 
 Rapports d’immatriculation
 
-Chaque Etat contractant s’engage à fournir, sur demande, à tout autre Etat contractant ou à l’Organisation de l’Aviation civile internationale, des renseignements sur
-l’immatriculation et la propriété de tout aéronef immatriculé dans ledit Etat. De plus,
-chaque Etat contractant fournit à l’Organisation de l’Aviation civile internationale,
-selon les règlements que cette dernière peut édicter, des rapports donnant les renseignements pertinents qui peuvent être rendus disponibles sur la propriété et le contrôle des aéronefs immatriculés dans cet Etat et habituellement employés à la navigation aérienne internationale. Sur demande, l’Organisation de l’Aviation civile
-internationale met les renseignements ainsi obtenus à la disposition des autres Etats
+Chaque État contractant s’engage à fournir, sur demande, à tout autre État contractant ou à l’Organisation de l’Aviation civile internationale, des renseignements sur
+l’immatriculation et la propriété de tout aéronef immatriculé dans ledit État. De plus,
+chaque État contractant fournit à l’Organisation de l’Aviation civile internationale,
+selon les règlements que cette dernière peut édicter, des rapports donnant les renseignements pertinents qui peuvent être rendus disponibles sur la propriété et le contrôle des aéronefs immatriculés dans cet État et habituellement employés à la navigation aérienne internationale. Sur demande, l’Organisation de l’Aviation civile
+internationale met les renseignements ainsi obtenus à la disposition des autres États
 contractants.
 
 Chapitre IV Mesures destinées à faciliter la navigation aérienne
@@ -359,14 +359,14 @@ Art. 22
 
 Simplification des formalités
 
-Chaque Etat contractant convient d’adopter, par la promulgation de règlements spéciaux ou de toute autre manière, toutes mesures en son pouvoir pour faciliter et accélérer la navigation par aéronef entre les territoires des Etats contractants et éviter
+Chaque État contractant convient d’adopter, par la promulgation de règlements spéciaux ou de toute autre manière, toutes mesures en son pouvoir pour faciliter et accélérer la navigation par aéronef entre les territoires des États contractants et éviter
 de retarder sans nécessité les aéronefs, équipages, passagers et cargaisons, particulièrement dans l’application des lois relatives à l’immigration, à la santé, à la douane et
 au congé.
 Art. 23
 
 Formalités de douane et d’immigration
 
-Chaque Etat contractant s’engage, dans la mesure où il le juge réalisable, à établir
+Chaque État contractant s’engage, dans la mesure où il le juge réalisable, à établir
 des règlements de douane et d’immigration intéressant la navigation aérienne internationale, conformément aux pratiques qui pourraient être établies ou recommandées
 en vertu de la présente Convention. Aucune disposition de la présente Convention ne
 doit être interprétée comme empêchant la création d’aéroports francs.
@@ -375,42 +375,42 @@ a)
 
 Droits de douane
 Au cours d’un vol à destination ou en provenance du territoire d’un autre
-Etat contractant ou transitant par ce territoire, tout aéronef est temporairement admis en franchise de droits, sous réserve des règlements douaniers de
-cet Etat. Le carburant, les huiles lubrifiantes, les pièces de rechange, l’équipement habituel et les provisions de bord se trouvant dans un aéronef d’un
-Etat contractant à son arrivée sur le territoire d’un autre Etat contractant et
+État contractant ou transitant par ce territoire, tout aéronef est temporairement admis en franchise de droits, sous réserve des règlements douaniers de
+cet État. Le carburant, les huiles lubrifiantes, les pièces de rechange, l’équipement habituel et les provisions de bord se trouvant dans un aéronef d’un
+État contractant à son arrivée sur le territoire d’un autre État contractant et
 s’y trouvant encore lors de son départ de ce territoire, sont exempts des
-droits de douane, frais de visite ou autres droits et redevances similaires imposés par l’Etat ou les autorités locales. Cette exemption ne s’applique pas
+droits de douane, frais de visite ou autres droits et redevances similaires imposés par l’État ou les autorités locales. Cette exemption ne s’applique pas
 7
 
 0.748.0
 
 Aviation
 
-aux quantités ou aux objets déchargés, à moins que ne l’admettent les règlements douaniers de l’Etat, qui peuvent exiger que ces quantités ou objets
+aux quantités ou aux objets déchargés, à moins que ne l’admettent les règlements douaniers de l’État, qui peuvent exiger que ces quantités ou objets
 soient placés sous la surveillance de la douane.
 b)
 
 Art. 25
 
-Les pièces de rechange et le matériel importés dans le territoire d’un Etat
-contractant pour être installés ou utilisés sur un aéronef d’un autre Etat contractant employé à la navigation aérienne internationale sont admis en franchise de droits de douane, sous réserve de l’observation des règlements de
-l’Etat intéressé, qui peuvent disposer que ces objets sont placés sous la surveillance et le contrôle de la douane.
+Les pièces de rechange et le matériel importés dans le territoire d’un État
+contractant pour être installés ou utilisés sur un aéronef d’un autre État contractant employé à la navigation aérienne internationale sont admis en franchise de droits de douane, sous réserve de l’observation des règlements de
+l’État intéressé, qui peuvent disposer que ces objets sont placés sous la surveillance et le contrôle de la douane.
 Aéronefs en détresse
 
-Chaque Etat contractant s’engage à prendre les mesures qu’il jugera réalisable afin
+Chaque État contractant s’engage à prendre les mesures qu’il jugera réalisable afin
 de porter assistance aux aéronefs en détresse sur son territoire et, sous réserve du
 contrôle par ses propres autorités, à permettre aux propriétaires de l’aéronef ou aux
-autorités de l’Etat dans lequel l’aéronef est immatriculé de prendre les mesures
-d’assistance nécessitées par les circonstances. Chaque Etat contractant entreprenant
+autorités de l’État dans lequel l’aéronef est immatriculé de prendre les mesures
+d’assistance nécessitées par les circonstances. Chaque État contractant entreprenant
 la recherche d’aéronefs disparus collaborera aux mesures coordonnées qui pourraient être recommandées en vertu de la présente Convention.
 Art. 26
 
 Enquête sur les accidents
 
-En cas d’accident survenu à un aéronef d’un Etat contractant sur le territoire d’un
-autre Etat contractant et ayant entraîné mort ou lésion grave ou révélé de graves défectuosités techniques de l’aéronef ou des installations et services de navigation aérienne, l’Etat dans lequel l’accident s’est produit ouvrira une enquête sur les circonstances de l’accident, en se conformant, dans la mesure où ses lois le permettent, à la
-procédure qui pourra être recommandée par l’Organisation de l’Aviation civile internationale. Il est donné à l’Etat dans lequel l’aéronef est immatriculé la possibilité de
-nommer des observateurs pour assister à l’enquête et l’Etat procédant à l’enquête lui
+En cas d’accident survenu à un aéronef d’un État contractant sur le territoire d’un
+autre État contractant et ayant entraîné mort ou lésion grave ou révélé de graves défectuosités techniques de l’aéronef ou des installations et services de navigation aérienne, l’État dans lequel l’accident s’est produit ouvrira une enquête sur les circonstances de l’accident, en se conformant, dans la mesure où ses lois le permettent, à la
+procédure qui pourra être recommandée par l’Organisation de l’Aviation civile internationale. Il est donné à l’État dans lequel l’aéronef est immatriculé la possibilité de
+nommer des observateurs pour assister à l’enquête et l’État procédant à l’enquête lui
 communique le rapport et les constatations en la matière.
 Art. 27
 a)
@@ -419,14 +419,14 @@ a)
 
 Exemption de saisie en cas de contestation sur les brevets
 d’invention
-Lorsqu’un aéronef d’un Etat contractant est employé à la navigation aérienne
-internationale, l’entrée autorisée sur le territoire d’un autre Etat contractant
-ou le transit autorisé à travers le territoire dudit Etat, avec ou sans atterrissage, ne donne lieu ni à saisie ou rétention de l’aéronef, ni à réclamation à
+Lorsqu’un aéronef d’un État contractant est employé à la navigation aérienne
+internationale, l’entrée autorisée sur le territoire d’un autre État contractant
+ou le transit autorisé à travers le territoire dudit État, avec ou sans atterrissage, ne donne lieu ni à saisie ou rétention de l’aéronef, ni à réclamation à
 l’encontre de son propriétaire ou exploitant, ni à toute autre intervention de
-la part ou au nom de cet Etat ou de toute personne qui s’y trouve, du fait que
+la part ou au nom de cet État ou de toute personne qui s’y trouve, du fait que
 la construction, le mécanisme, les pièces, les accessoires ou l’exploitation de
-l’aéronef porteraient atteinte aux droits afférents à tout brevet, dessin ou modèle dûment délivré ou déposé dans l’Etat sur le territoire duquel a pénétré
-l’aéronef, étant convenu que, dans cet Etat, il n’est exigé en aucun cas un dépôt de garantie en raison de l’exemption de saisie ou de rétention de
+l’aéronef porteraient atteinte aux droits afférents à tout brevet, dessin ou modèle dûment délivré ou déposé dans l’État sur le territoire duquel a pénétré
+l’aéronef, étant convenu que, dans cet État, il n’est exigé en aucun cas un dépôt de garantie en raison de l’exemption de saisie ou de rétention de
 l’aéronef visée ci-dessus.
 
 Aviation civile internationale. Conv.
@@ -438,21 +438,21 @@ b)
 Les dispositions du par. a) du présent article s’appliquent aussi à
 l’entreposage des pièces et du matériel de rechange pour les aéronefs, ainsi
 qu’au droit d’utiliser et de monter ces pièces et matériel lors de la réparation
-d’un aéronef d’un Etat contractant sur le territoire d’un autre Etat contractant, aucune pièce ni aucun matériel breveté ainsi entreposé ne pouvant être
-vendu ou cédé à l’intérieur de l’Etat contractant sur le territoire duquel a pénétré l’aéronef, ou exporté de cet Etat à des fins commerciales.
+d’un aéronef d’un État contractant sur le territoire d’un autre État contractant, aucune pièce ni aucun matériel breveté ainsi entreposé ne pouvant être
+vendu ou cédé à l’intérieur de l’État contractant sur le territoire duquel a pénétré l’aéronef, ou exporté de cet État à des fins commerciales.
 
 c)
 
-Seuls bénéficient des dispositions du présent article les Etats parties à la présente Convention 1) qui sont également parties à la Convention internationale sur la protection de la propriété industrielle et à tous amendements à ladite Convention5 ou 2) qui ont promulgué, sur les brevets, des lois reconnaissant et protégeant d’une manière adéquate les inventions des ressortissants des autres Etats parties à la présente Convention.
+Seuls bénéficient des dispositions du présent article les États parties à la présente Convention 1) qui sont également parties à la Convention internationale sur la protection de la propriété industrielle et à tous amendements à ladite Convention5 ou 2) qui ont promulgué, sur les brevets, des lois reconnaissant et protégeant d’une manière adéquate les inventions des ressortissants des autres États parties à la présente Convention.
 
 Art. 28
 
 Installations services de navigation aérienne et systèmes normalisés
 
-Chaque Etat contractant s’engage, dans la mesure où il le juge réalisable:
+Chaque État contractant s’engage, dans la mesure où il le juge réalisable:
 a)
 
-A fournir sur son territoire, des aéroports, des services radioélectriques et
+À fournir sur son territoire, des aéroports, des services radioélectriques et
 météorologiques et d’autres installations et services de navigation aérienne
 afin de faciliter la navigation aérienne internationale, conformément aux
 normes et pratiques qui pourraient être recommandées ou établies en vertu
@@ -460,14 +460,14 @@ de la présente Convention;
 
 b)
 
-A adopter et mettre en œuvre les systèmes normalisés appropriés relatifs aux
+À adopter et mettre en œuvre les systèmes normalisés appropriés relatifs aux
 procédures de communications, aux codes, au balisage, à la signalisation,
 aux feux et aux autres pratiques et règles d’exploitation qui pourraient être
 recommandés ou établis en vertu de la présente Convention;
 
 c)
 
-A collaborer aux mesures internationales destinées à assurer la publication
+À collaborer aux mesures internationales destinées à assurer la publication
 de cartes et plans aéronautiques, conformément aux normes qui pourraient
 être recommandées ou établies en vertu de la présente Convention.
 
@@ -476,7 +476,7 @@ Art. 29
 
 Documents de bord des aéronefs
 
-Tout aéronef d’un Etat contractant employé à la navigation internationale doit, conformément aux conditions prescrites par la présente Convention, avoir à bord les
+Tout aéronef d’un État contractant employé à la navigation internationale doit, conformément aux conditions prescrites par la présente Convention, avoir à bord les
 documents suivants:
 
 5
@@ -521,29 +521,29 @@ s’il transporte, du fret, un manifeste et des déclarations détaillées de ce
 
 Art. 30
 
-Equipement radio des aéronefs
+Équipement radio des aéronefs
 
 a)
 
-Les aéronefs de chaque Etat contractant ne peuvent, lorsqu’ils se trouvent à
-l’intérieur ou au-dessus du territoire d’autres Etats contractants, avoir à bord
-des appareils émetteurs que si les autorités compétentes de l’Etat dans lequel
+Les aéronefs de chaque État contractant ne peuvent, lorsqu’ils se trouvent à
+l’intérieur ou au-dessus du territoire d’autres États contractants, avoir à bord
+des appareils émetteurs que si les autorités compétentes de l’État dans lequel
 l’aéronef est immatriculé ont délivré une licence d’installation et
 d’utilisation de ces appareils. Les appareils émetteurs sont utilisés à
-l’intérieur du territoire de l’Etat contractant survolé conformément aux règlements édictés par cet Etat.
+l’intérieur du territoire de l’État contractant survolé conformément aux règlements édictés par cet État.
 
 b)
 
 Les appareils émetteurs ne peuvent être utilisés que par les membres de
 l’équipage navigant munis à cet effet d’une licence spéciale, délivrée par les
-autorités compétentes de l’Etat dans lequel l’aéronef est immatriculé.
+autorités compétentes de l’État dans lequel l’aéronef est immatriculé.
 
 Art. 31
 
 Certificats de navigabilité
 
 Tout aéronef employé à la navigation internationale doit être muni d’un certificat de
-navigabilité délivré ou validé par l’Etat dans lequel il est immatriculé.
+navigabilité délivré ou validé par l’État dans lequel il est immatriculé.
 Art. 32
 
 Licences du personnel
@@ -552,20 +552,20 @@ a)
 
 Le pilote de tout aéronef et les autres membres de l’équipage de conduite de
 tout aéronef employé à la navigation internationale doivent être munis de
-brevets d’aptitude et de licences délivrés ou validés par l’Etat dans lequel
+brevets d’aptitude et de licences délivrés ou validés par l’État dans lequel
 l’aéronef est immatriculé.
 
 b)
 
-Chaque Etat contractant se réserve le droit de ne pas reconnaître, pour le survol de son propre territoire, les brevets d’aptitude et les licences accordés à
-l’un de ses ressortissants par un autre Etat contractant.
+Chaque État contractant se réserve le droit de ne pas reconnaître, pour le survol de son propre territoire, les brevets d’aptitude et les licences accordés à
+l’un de ses ressortissants par un autre État contractant.
 
 Art. 33
 
 Reconnaissance des certificats et licences
 
 Les certificats de navigabilité, ainsi que les brevets d’aptitude et les licences délivrés
-ou validés par l’Etat contractant dans lequel l’aéronef est immatriculé, seront reconnus valables par les autres Etats contractants si les conditions qui ont régi la délivrance ou la validation de ces certificats, brevets ou licences sont équivalentes ou
+ou validés par l’État contractant dans lequel l’aéronef est immatriculé, seront reconnus valables par les autres États contractants si les conditions qui ont régi la délivrance ou la validation de ces certificats, brevets ou licences sont équivalentes ou
 supérieures aux normes minimales qui pourraient être établies conformément à la
 présente Convention.
 Art. 34
@@ -588,20 +588,20 @@ Restrictions relatives à la cargaison
 a)
 
 Les munitions de guerre et le matériel de guerre ne peuvent être transportés à
-l’intérieur ou au-dessus du territoire d’un Etat à bord d’aéronefs employés à
-la navigation internationale, sauf permission dudit Etat. Chaque Etat détermine par voie de règlement ce qu’il faut entendre par munitions de guerre ou
+l’intérieur ou au-dessus du territoire d’un État à bord d’aéronefs employés à
+la navigation internationale, sauf permission dudit État. Chaque État détermine par voie de règlement ce qu’il faut entendre par munitions de guerre ou
 matériel de guerre aux fins du présent article, en tenant dûment compte, dans
 un souci d’uniformité, des recommandations que l’Organisation de
 l’Aviation civile internationale pourrait formuler le cas échéant.
 
 b)
 
-Chaque Etat contractant se réserve le droit, pour des raisons d’ordre public et
+Chaque État contractant se réserve le droit, pour des raisons d’ordre public et
 de sécurité, de réglementer ou d’interdire le transport, à l’intérieur ou
 au-dessus de son territoire, d’articles autres que ceux qui sont mentionnés au
 par. a), à condition qu’il ne soit fait aucune distinction à cet égard entre ses
 aéronefs nationaux employés à la navigation internationale et les aéronefs
-des autres Etats employés aux mêmes fins, et à condition aussi qu’il ne soit
+des autres États employés aux mêmes fins, et à condition aussi qu’il ne soit
 imposé aucune restriction pouvant gêner le transport et l’usage, à bord des
 aéronefs des appareils nécessaires à l’exploitation ou à la navigation desdits
 aéronefs, ou à la sécurité du personnel ou des passagers.
@@ -610,18 +610,18 @@ Art. 36
 
 Appareils photographiques
 
-Tout Etat contractant peut interdire ou réglementer l’usage d’appareils photographiques à bord des aéronefs survolant son territoire.
+Tout État contractant peut interdire ou réglementer l’usage d’appareils photographiques à bord des aéronefs survolant son territoire.
 
 Chapitre VI Normes et pratiques recommandées internationales
 Art. 37
 
 Adoption de normes et procédures internationales
 
-Chaque Etat contractant s’engage à prêter son concours pour atteindre le plus haut
+Chaque État contractant s’engage à prêter son concours pour atteindre le plus haut
 degré réalisable d’uniformité dans les règlements, les normes, les procédures et l’organisation relatifs aux aéronefs, au personnel, aux voies aériennes et aux services
 auxiliaires, dans toutes les matières pour lesquelles une telle uniformité facilite et
 améliore la navigation aérienne.
-A cette fin, l’Organisation de l’Aviation civile internationale adopte et amende, selon les nécessités, les normes, pratiques recommandées et procédures internationales
+À cette fin, l’Organisation de l’Aviation civile internationale adopte et amende, selon les nécessités, les normes, pratiques recommandées et procédures internationales
 traitant des sujets suivants:
 a)
 
@@ -680,14 +680,14 @@ Art. 38
 
 Dérogation aux normes et aux procédures internationales
 
-Tout Etat qui estime ne pouvoir se conformer en tous points à l’une quelconque de
+Tout État qui estime ne pouvoir se conformer en tous points à l’une quelconque de
 ces normes ou procédures internationales, ou mettre ses propres règlements ou pratiques en complet accord avec une norme ou procédure internationale amendée, ou
 qui juge nécessaire d’adopter des règles ou des pratiques différant sur un point quelconque de celles qui sont établies par une norme internationale, notifie immédiatement à l’Organisation de l’Aviation civile internationale les différences entre ses
 propres pratiques et celles qui sont établies par la norme internationale. Dans le cas
-d’amendements à des normes internationales, tout Etat qui n’apporte pas à ses propres règlements ou pratiques les amendements appropriés en avise le Conseil dans
+d’amendements à des normes internationales, tout État qui n’apporte pas à ses propres règlements ou pratiques les amendements appropriés en avise le Conseil dans
 les soixante jours à compter de l’adoption de l’amendement à la norme internationale ou indique les mesures qu’il se propose de prendre. En pareil cas, le Conseil
-notifie immédiatement à tous les autres Etats la différence existant entre un ou plusieurs points de la norme internationale et la pratique nationale correspondante de
-l’Etat en question.
+notifie immédiatement à tous les autres États la différence existant entre un ou plusieurs points de la norme internationale et la pratique nationale correspondante de
+l’État en question.
 Art. 39
 
 Annotation des certificats et licences
@@ -717,8 +717,8 @@ Aviation civile internationale. Conv.
 
 0.748.0
 
-de l’Etat ou des Etats sur le territoire desquels il pénètre. L’immatriculation ou l’emploi d’un tel aéronef ou d’un élément certifié d’aéronef dans un Etat autre que celui
-où il a été certifié à l’origine, est laissé à la discrétion de l’Etat dans lequel cet aéronef ou élément est importé.
+de l’État ou des États sur le territoire desquels il pénètre. L’immatriculation ou l’emploi d’un tel aéronef ou d’un élément certifié d’aéronef dans un État autre que celui
+où il a été certifié à l’origine, est laissé à la discrétion de l’État dans lequel cet aéronef ou élément est importé.
 Art. 41
 
 Reconnaissance des normes de navigabilité existantes
@@ -779,12 +779,12 @@ Aviation
 
 f)
 
-assurer le respect intégral des droits des Etats contractants et une possibilité
-équitable pour chaque Etat contractant d’exploiter des entreprises de transport aérien international;
+assurer le respect intégral des droits des États contractants et une possibilité
+équitable pour chaque État contractant d’exploiter des entreprises de transport aérien international;
 
 g)
 
-éviter la discrimination entre Etats contractants;
+éviter la discrimination entre États contractants;
 
 h)
 
@@ -803,7 +803,7 @@ session, l’Assemblée intérimaire de l’Organisation provisoire de l’Aviat
 à Chicago le 7 décembre 1944. Ce siège pourra être transféré provisoirement en tout
 autre lieu par décision du Conseil et autrement que de façon provisoire par décision
 de l’Assemblée, cette décision devant recueillir le nombre des suffrages fixé par
-l’Assemblée. Le nombre des suffrages ainsi fixé ne sera pas inférieur aux trois cinquièmes du nombre total des Etats contractants.
+l’Assemblée. Le nombre des suffrages ainsi fixé ne sera pas inférieur aux trois cinquièmes du nombre total des États contractants.
 Art. 46
 
 Première session de l’Assemblée
@@ -815,8 +815,8 @@ Art. 47
 
 Capacité juridique
 
-Sur le territoire de chaque Etat contractant, l’Organisation jouit de la capacité juridique nécessaire à l’exercice de ses fonctions. La pleine personnalité juridique lui est
-accordée partout où elle est compatible avec la constitution et les lois de l’Etat intéressé.
+Sur le territoire de chaque État contractant, l’Organisation jouit de la capacité juridique nécessaire à l’exercice de ses fonctions. La pleine personnalité juridique lui est
+accordée partout où elle est compatible avec la constitution et les lois de l’État intéressé.
 
 Chapitre VIII L’Assemblée
 Art. 48
@@ -830,8 +830,8 @@ a)7
 Sessions de l’Assemblée et vote
 L’Assemblée se réunit au moins une fois tous les trois ans et est convoquée
 par le Conseil en temps et lieu utiles. Elle peut tenir une session extraordinaire à tout moment sur convocation du Conseil ou sur requête adressée au
-Secrétariat général par un nombre d’Etats contractants égal au cinquième au
-moins du nombre total de ces Etats.
+Secrétariat général par un nombre d’États contractants égal au cinquième au
+moins du nombre total de ces États.
 
 Amendé par le Prot. du 14 juin 1954, approuvé par l’Ass. féd. le 12 mars 1956, en vigueur
 depuis le 16 mai 1958 (RO 1958 289; FF 1955 II 499).
@@ -845,13 +845,13 @@ Aviation civile internationale. Conv.
 
 b)
 
-Tous les Etats contractants ont un droit égal d’être représentés aux sessions
-de l’Assemblée et chaque Etat contractant a droit à une voix. Les délégués
-représentant les Etats contractants peuvent être assistés de conseillers techniques, qui peuvent participer aux séances mais n’ont pas droit de vote.
+Tous les États contractants ont un droit égal d’être représentés aux sessions
+de l’Assemblée et chaque État contractant a droit à une voix. Les délégués
+représentant les États contractants peuvent être assistés de conseillers techniques, qui peuvent participer aux séances mais n’ont pas droit de vote.
 
 c)
 
-La majorité des Etats contractants est requise pour constituer le quorum lors
+La majorité des États contractants est requise pour constituer le quorum lors
 des réunions de l’Assemblée. Sauf dispositions contraires de la présente
 Convention, les décisions de l’Assemblée sont prises à la majorité des votes
 émis.
@@ -867,7 +867,7 @@ a)
 
 b)
 
-élire les Etats contractants qui seront représentés au Conseil, conformément
+élire les États contractants qui seront représentés au Conseil, conformément
 aux dispositions du Chapitre IX;
 
 c)
@@ -905,7 +905,7 @@ donner effet aux dispositions appropriées du Chapitre XIII;
 j)
 
 examiner les propositions tendant à modifier ou à amender les dispositions
-de la présente Convention et, si elle les approuve, les recommander aux Etats
+de la présente Convention et, si elle les approuve, les recommander aux États
 contractants conformément aux dispositions du Chapitre XXI;
 
 k)
@@ -930,22 +930,22 @@ Composition et élection du Conseil
 a)
 
 Le Conseil est un organe permanent responsable devant l’Assemblée. Il se
-compose de trente-six Etats contractants élus par l’Assemblée.9 Il est procédé à une élection lors de la première session de l’Assemblée et ensuite
+compose de trente-six États contractants élus par l’Assemblée.9 Il est procédé à une élection lors de la première session de l’Assemblée et ensuite
 tous les trois ans; les membres du Conseil ainsi élus restent en fonction
 jusqu’à l’élection suivante.
 
 b)
 
 En élisant les membres du Conseil, l’Assemblée donne une représentation
-adéquate: 1) aux Etats d’importance majeure dans le transport aérien; 2) aux
-Etats, non inclus à un autre titre, qui contribuent le plus à fournir des installations et services pour la navigation aérienne civile internationale; 3) aux
-Etats, non inclus à un autre. titre, dont la désignation assure la représentation
-au Conseil de toutes les grandes régions géographiques du monde. L’Assemblée pourvoit aussitôt que possible à toute vacance au Conseil; tout Etat contractant ainsi élu au Conseil reste en fonction jusqu’à l’expiration du mandat
+adéquate: 1) aux États d’importance majeure dans le transport aérien; 2) aux
+États, non inclus à un autre titre, qui contribuent le plus à fournir des installations et services pour la navigation aérienne civile internationale; 3) aux
+États, non inclus à un autre. titre, dont la désignation assure la représentation
+au Conseil de toutes les grandes régions géographiques du monde. L’Assemblée pourvoit aussitôt que possible à toute vacance au Conseil; tout État contractant ainsi élu au Conseil reste en fonction jusqu’à l’expiration du mandat
 de son prédécesseur.
 
 c)
 
-Aucun représentant d’un Etat contractant au Conseil ne peut être activement
+Aucun représentant d’un État contractant au Conseil ne peut être activement
 associé à l’exploitation d’un service aérien international ou avoir des intérêts
 financiers dans un tel service.
 
@@ -954,7 +954,7 @@ Art. 51
 Président du Conseil
 
 Le Conseil élit son Président pour une période de trois ans. Celui-ci est rééligible. Il
-n’a pas droit de vote. Le Conseil élit parmi ses membres un ou plusieurs Vice-Présidents, qui conservent leur droit de vote lorsqu’ils remplissent les fonctions de Président. Le Président n’est pas nécessairement choisi parmi les représentants des membres du Conseil mais, si un représentant est élu, son siège est réputé vacant et l’Etat
+n’a pas droit de vote. Le Conseil élit parmi ses membres un ou plusieurs Vice-Présidents, qui conservent leur droit de vote lorsqu’ils remplissent les fonctions de Président. Le Président n’est pas nécessairement choisi parmi les représentants des membres du Conseil mais, si un représentant est élu, son siège est réputé vacant et l’État
 qu’il représentait pourvoit à la vacance. Les fonctions du Président sont les suivantes:
 a)
 
@@ -976,7 +976,7 @@ Vote au Conseil
 Les décisions du Conseil sont prises à la majorité de ses membres. Le Conseil peut
 déléguer ses pouvoirs, pour tout sujet déterminé, à un comité composé de membres
 du Conseil. Les décisions de tout comité du Conseil peuvent être portées en appel
-devant le Conseil par tout Etat contractant intéressé.
+devant le Conseil par tout État contractant intéressé.
 
 9
 
@@ -993,7 +993,7 @@ Art. 53
 
 Participation sans droit de vote
 
-Tout Etat contractant peut participer, sans droit de vote, à l’examen par le Conseil
+Tout État contractant peut participer, sans droit de vote, à l’examen par le Conseil
 ainsi que par ses comités et commissions de toute question qui touche particulièrement ses intérêts. Aucun membre du Conseil ne peut voter lors de l’examen par le
 Conseil d’un différend auquel il est partie.
 Art. 54
@@ -1043,18 +1043,18 @@ de fonds publics;
 
 j)
 
-signaler aux Etats contractants toute infraction à la présente Convention, ainsi que tout cas de non-application de recommandations ou décisions du Conseil;
+signaler aux États contractants toute infraction à la présente Convention, ainsi que tout cas de non-application de recommandations ou décisions du Conseil;
 
 k)
 
 rendre compte à l’Assemblée de toute infraction à la présente Convention,
-lorsqu’un Etat contractant n’a pas pris les mesures appropriées dans un délai
+lorsqu’un État contractant n’a pas pris les mesures appropriées dans un délai
 raisonnable après notification de l’infraction;
 
 l)
 
 adopter, conformément aux dispositions du Chapitre VI de la présente Convention, des normes et des pratiques recommandées internationales; pour des
-raisons de commodité, les désigner comme Annexes à la présente Convention et notifier à tous les Etats contractants les dispositions prises;
+raisons de commodité, les désigner comme Annexes à la présente Convention et notifier à tous les États contractants les dispositions prises;
 
 m) examiner les recommandations de la Commission de Navigation aérienne
 tendant à amender les Annexes et prendre toutes mesures utiles conformément aux dispositions du Chapitre XX;
@@ -1065,7 +1065,7 @@ n)
 
 Aviation
 
-examiner toute question relative à la Convention dont il est saisi par un Etat
+examiner toute question relative à la Convention dont il est saisi par un État
 contractant.
 
 Art. 55
@@ -1077,7 +1077,7 @@ a)
 
 s’il y a lieu et lorsque cela se révèle souhaitable à l’expérience, créer, sur une
 base régionale ou autre, des commissions de transport aérien subordonnées
-et définir des groupes d’Etats ou d’entreprises de transport aérien avec lesquels ou par l’intermédiaire desquels il pourra s’employer à faciliter la réalisation des fins de la présente Convention;
+et définir des groupes d’États ou d’entreprises de transport aérien avec lesquels ou par l’intermédiaire desquels il pourra s’employer à faciliter la réalisation des fins de la présente Convention;
 
 b)
 
@@ -1087,7 +1087,7 @@ délégations de pouvoirs;
 
 c)
 
-mener des recherches sur tous les aspects du transport aérien et de la navigation aérienne qui sont d’importance internationale, communiquer les résultats de ses recherches aux Etats contractants et faciliter l’échange, entre Etats
+mener des recherches sur tous les aspects du transport aérien et de la navigation aérienne qui sont d’importance internationale, communiquer les résultats de ses recherches aux États contractants et faciliter l’échange, entre États
 contractants, de renseignements sur des questions de transport aérien et de
 navigation aérienne;
 
@@ -1100,7 +1100,7 @@ l’Assemblée des propositions s’y rapportant;
 
 e)
 
-enquêter, à la demande d’un Etat contractant, sur toute situation qui paraîtrait
+enquêter, à la demande d’un État contractant, sur toute situation qui paraîtrait
 comporter, pour le développement de la navigation aérienne internationale,
 des obstacles qui peuvent être évités et, après enquête, publier les rapports
 qui lui semblent indiqués.
@@ -1111,8 +1111,8 @@ Art. 5610
 Nomination de la Commission
 
 La Commission de Navigation aérienne se compose de dix-neuf membres, nommés
-par le Conseil parmi des personnes proposées par des Etats contractants. Ces personnes doivent posséder les titres et qualités ainsi que l’expérience voulus en matière
-de science et de pratique de l’aéronautique. Le Conseil invite tous les Etats contractants à soumettre des candidatures. Le Président de la Commission de Navigation
+par le Conseil parmi des personnes proposées par des États contractants. Ces personnes doivent posséder les titres et qualités ainsi que l’expérience voulus en matière
+de science et de pratique de l’aéronautique. Le Conseil invite tous les États contractants à soumettre des candidatures. Le Président de la Commission de Navigation
 aérienne est nommé par le Conseil.
 
 10
@@ -1138,12 +1138,12 @@ Annexes à la présente Convention;
 
 b)
 
-instituer des sous-commissions techniques, auxquelles tout Etat contractant
+instituer des sous-commissions techniques, auxquelles tout État contractant
 peut être représenté, s’il le désire;
 
 c)
 
-donner des avis au Conseil sur la collecte et la communication aux Etats
+donner des avis au Conseil sur la collecte et la communication aux États
 contractants de tous les renseignements qu’elle juge nécessaires et utiles au
 progrès de la navigation aérienne.
 
@@ -1154,19 +1154,19 @@ Nomination du personnel
 
 Sous réserve des règles établies par l’Assemblée et des dispositions de la présente
 Convention, le Conseil détermine le mode de nomination et de cessation d’emploi, la
-formation et les traitements, indemnités et conditions de service du Secrétaire général et des autres membres du personnel de l’Organisation et peut employer des ressortissants de tout Etat contractant ou utiliser leurs services.
+formation et les traitements, indemnités et conditions de service du Secrétaire général et des autres membres du personnel de l’Organisation et peut employer des ressortissants de tout État contractant ou utiliser leurs services.
 Art. 59
 
 Caractère international du personnel
 
 Le Président du Conseil, le Secrétaire général et les autres membres du personnel ne
-doivent ni solliciter ni accepter d’instructions, dans l’exécution de leur tâche, d’aucune autorité extérieure à l’Organisation. Chaque Etat contractant s’engage à respecter pleinement le caractère international des fonctions du personnel et à ne chercher
+doivent ni solliciter ni accepter d’instructions, dans l’exécution de leur tâche, d’aucune autorité extérieure à l’Organisation. Chaque État contractant s’engage à respecter pleinement le caractère international des fonctions du personnel et à ne chercher
 à influencer aucun de ses ressortissants dans l’exécution de sa tâche.
 Art. 60
 
 Immunités et privilèges du personnel
 
-Chaque Etat contractant s’engage, dans la mesure où son régime constitutionnel le
+Chaque État contractant s’engage, dans la mesure où son régime constitutionnel le
 permet, à accorder au Président du Conseil, au Secrétaire général et aux autres
 membres du personnel de l’Organisation les immunités et privilèges accordés au
 personnel correspondant d’autres organisations internationales publiques. Si un accord international général sur les immunités et privilèges des fonctionnaires internationaux intervient, les immunités et privilèges accordés au Président du Conseil, au
@@ -1185,21 +1185,21 @@ Art. 6111
 Budgets et répartition des dépenses
 
 Le Conseil soumet à l’Assemblée des budgets annuels, ainsi que des états de comptes et des prévisions de recettes et de dépenses annuelles. L’Assemblée vote les budgets en y apportant les modifications qu’elle juge à propos et, exception faite des
-contributions fixées en vertu du Chapitre XV à l’égard des Etats qui y consentent,
-répartit les dépenses de l’Organisation entre les Etats contractants sur la base qu’elle
+contributions fixées en vertu du Chapitre XV à l’égard des États qui y consentent,
+répartit les dépenses de l’Organisation entre les États contractants sur la base qu’elle
 détermine en tant que de besoin.
 Art. 62
 
 Suspension du droit de vote
 
 L’Assemblée peut suspendre le droit de vote à l’Assemblée et au Conseil de tout
-Etat contractant qui ne s’acquitte pas, dans un délai raisonnable, de ses obligations
+État contractant qui ne s’acquitte pas, dans un délai raisonnable, de ses obligations
 financières envers l’Organisation.
 Art. 63
 
 Dépenses des délégations et des autres représentants
 
-Chaque Etat contractant prend à sa charge les dépenses de sa propre délégation à
+Chaque État contractant prend à sa charge les dépenses de sa propre délégation à
 l’Assemblée ainsi que la rémunération, les frais de déplacement et autres dépenses
 de toute personne qu’il nomme pour siéger au Conseil, et des personnes qu’il propose comme membres ou désigne comme représentants dans tous comités ou commissions subsidiaires de l’Organisation.
 
@@ -1251,7 +1251,7 @@ Art. 67
 
 Communication de rapports au Conseil
 
-Chaque Etat contractant s’engage à ce que ses entreprises de transport aérien international communiquent au Conseil, conformément aux règles établies par celui-ci,
+Chaque État contractant s’engage à ce que ses entreprises de transport aérien international communiquent au Conseil, conformément aux règles établies par celui-ci,
 des rapports sur leur trafic, des statistiques sur leur prix de revient et des états financiers indiquant, notamment, le montant et la source de tous leurs revenus.
 
 Chapitre XV
@@ -1260,14 +1260,14 @@ Art. 68
 
 Désignation des itinéraires et des aéroports
 
-Chaque Etat contractant peut, sous réserve des dispositions de la présente Convention, désigner l’itinéraire que doit suivre tout service aérien international à l’intérieur
+Chaque État contractant peut, sous réserve des dispositions de la présente Convention, désigner l’itinéraire que doit suivre tout service aérien international à l’intérieur
 de son territoire, ainsi que les aéroports que ce service peut utiliser.
 Art. 69
 
 Amélioration des installations et services de navigation aérienne
 
-Si le Conseil estime que les aéroports ou autres installations et services de navigation aérienne d’un Etat contractant, y compris ses services radioélectriques et météorologiques, ne suffisent pas à assurer l’exploitation sûre, régulière, efficace et économique des services aériens internationaux existants ou projetés, il consulte l’Etat
-directement en cause et les autres Etats intéressés afin de trouver le moyen de remédier à la situation et il peut formuler des recommandations à cet effet. Aucun Etat
+Si le Conseil estime que les aéroports ou autres installations et services de navigation aérienne d’un État contractant, y compris ses services radioélectriques et météorologiques, ne suffisent pas à assurer l’exploitation sûre, régulière, efficace et économique des services aériens internationaux existants ou projetés, il consulte l’État
+directement en cause et les autres États intéressés afin de trouver le moyen de remédier à la situation et il peut formuler des recommandations à cet effet. Aucun État
 contractant n’est coupable d’infraction à la présente Convention s’il omet de donner
 suite à ces recommandations.
 
@@ -1284,19 +1284,19 @@ Aviation
 
 Financement des installations et services de navigation aérienne
 
-Un Etat contractant peut, dans les circonstances envisagées à l’art. 69, conclure un
+Un État contractant peut, dans les circonstances envisagées à l’art. 69, conclure un
 arrangement avec le Conseil afin de donner effet à de telles recommandations.
-L’Etat peut choisir de prendre à sa charge tous les frais résultant dudit arrangement;
-dans le cas contraire, le Conseil peut accepter, à la demande de l’Etat, de pourvoir à
+L’État peut choisir de prendre à sa charge tous les frais résultant dudit arrangement;
+dans le cas contraire, le Conseil peut accepter, à la demande de l’État, de pourvoir à
 la totalité ou à une partie des frais.
 Art. 71
 
 Fourniture et entretien d’installations et services par le Conseil
 
-Si un Etat contractant le demande, le Conseil peut accepter de fournir, pourvoir en
+Si un État contractant le demande, le Conseil peut accepter de fournir, pourvoir en
 personnel, entretenir et administrer en totalité ou en partie les aéroports et autres
-installations et services de navigation aérienne, y compris les services radioélectriques et météorologiques requis sur le territoire dudit Etat pour l’exploitation sûre,
-régulière, efficace et économique des services aériens internationaux des autres Etats
+installations et services de navigation aérienne, y compris les services radioélectriques et météorologiques requis sur le territoire dudit État pour l’exploitation sûre,
+régulière, efficace et économique des services aériens internationaux des autres États
 contractants et peut fixer des redevances justes et raisonnables pour l’utilisation des
 installations et services fournis.
 Art. 72
@@ -1304,7 +1304,7 @@ Art. 72
 Acquisition ou utilisation de terrain
 
 Lorsqu’un terrain est nécessaire pour des installations et services financés en totalité
-ou en partie par le Conseil à la demande d’un Etat contractant, cet Etat doit, soit
+ou en partie par le Conseil à la demande d’un État contractant, cet État doit, soit
 fournir lui-même ce terrain, dont il conservera la propriété s’il le désire, soit en faciliter l’utilisation par le Conseil à des conditions justes et raisonnables et conformément à ses lois.
 Art. 73
 
@@ -1314,14 +1314,14 @@ Dans la limite des fonds qui peuvent être mis à sa disposition par l’Assembl
 vertu du Chapitre XII, le Conseil peut pourvoir aux dépenses courantes aux fins du
 présent chapitre en prélevant sur les fonds généraux de l’Organisation. Le Conseil
 fixe les contributions au capital requis aux fins du présent chapitre, selon des proportions préalablement convenues pour une période de temps raisonnable, entre les
-Etats contractants qui y consentent et dont les entreprises de transport aérien utilisent
-les installations et services en cause. Le Conseil peut également fixer les contributions des Etats qui y consentent à tous fonds de roulement nécessaires.
+États contractants qui y consentent et dont les entreprises de transport aérien utilisent
+les installations et services en cause. Le Conseil peut également fixer les contributions des États qui y consentent à tous fonds de roulement nécessaires.
 Art. 74
 
 Assistance technique et utilisation des revenus
 
-Lorsque le Conseil, à la demande d’un Etat contractant, avance des fonds ou fournit
-des aéroports ou d’autres installations et services en totalité ou en partie, l’arrangement peut prévoir, avec le consentement de cet Etat, une assistance technique dans la
+Lorsque le Conseil, à la demande d’un État contractant, avance des fonds ou fournit
+des aéroports ou d’autres installations et services en totalité ou en partie, l’arrangement peut prévoir, avec le consentement de cet État, une assistance technique dans la
 direction et l’exploitation des aéroports et autres installations et services, ainsi que le
 paiement, par prélèvement sur les revenus d’exploitation de ces aéroports et autres
 installations et services, des frais d’exploitation desdits aéroports et autres installations et services et des charges d’intérêt et d’amortissement.
@@ -1336,11 +1336,11 @@ Art. 75
 
 Reprise des installations et services fournis par le Conseil
 
-Un Etat contractant peut à tout moment se dégager de toute obligation contractée par
+Un État contractant peut à tout moment se dégager de toute obligation contractée par
 lui en vertu de l’art. 70 et prendre en charge les aéroports et autres installations et
 services établis par le Conseil sur son territoire en vertu des dispositions des art. 71
 et 72, en versant au Conseil une somme qui, de l’avis du Conseil, est raisonnable en
-l’occurrence. Si l’Etat estime que la somme fixée par le Conseil n’est pas raisonnable, il peut appeler de la décision du Conseil à l’Assemblée et l’Assemblée peut
+l’occurrence. Si l’État estime que la somme fixée par le Conseil n’est pas raisonnable, il peut appeler de la décision du Conseil à l’Assemblée et l’Assemblée peut
 confirmer ou modifier la décision du Conseil.
 Art. 76
 
@@ -1348,7 +1348,7 @@ Restitution de fonds
 
 Les fonds réunis par le Conseil par voie de remboursement effectué en vertu de l’art.
 75 et provenant de paiements d’intérêt et d’amortissement en vertu de l’art. 74 sont,
-dans le cas des avances financées à l’origine par des Etats en vertu de l’art. 73, restitués aux Etats pour lesquels des contributions ont été fixées à l’origine, proportionnellement à leurs contributions, selon la décision du Conseil.
+dans le cas des avances financées à l’origine par des États en vertu de l’art. 73, restitués aux États pour lesquels des contributions ont été fixées à l’origine, proportionnellement à leurs contributions, selon la décision du Conseil.
 
 Chapitre XVI
 Organisations d’exploitation en commun et services en pool
@@ -1356,7 +1356,7 @@ Art. 77
 
 Organisations d’exploitation en commun autorisées
 
-Aucune disposition de la présente Convention n’empêche deux ou plusieurs Etats
+Aucune disposition de la présente Convention n’empêche deux ou plusieurs États
 contractants de constituer, pour les transports aériens, des organisations d’exploitation en commun ou des organismes internationaux d’exploitation, ni de mettre en
 pool leurs services aériens sur toute route ou dans toute région. Toutefois, ces organisations ou organismes et ces services en pool sont soumis à toutes les dispositions
 de la présente Convention, y compris celles qui ont trait à l’enregistrement des accords au Conseil. Le Conseil détermine les modalités d’application des dispositions
@@ -1365,15 +1365,15 @@ Art. 78
 
 Rôle du Conseil
 
-Le Conseil peut suggérer aux Etats contractants intéressés de former des organisations conjointes pour exploiter des services aériens sur toute route ou dans toute région.
+Le Conseil peut suggérer aux États contractants intéressés de former des organisations conjointes pour exploiter des services aériens sur toute route ou dans toute région.
 Art. 79
 
 Participation aux organisations d’exploitation
 
-Un Etat peut participer à des organisations d’exploitation en commun ou à des arrangements de pool par l’intermédiaire soit de son gouvernement, soit d’une ou de
+Un État peut participer à des organisations d’exploitation en commun ou à des arrangements de pool par l’intermédiaire soit de son gouvernement, soit d’une ou de
 plusieurs compagnies de transport aérien désignées par son gouvernement. Ces
-compagnies peuvent, à la discrétion exclusive de l’Etat intéressé, être propriété
-d’Etat, en tout ou partie, ou propriété privée.
+compagnies peuvent, à la discrétion exclusive de l’État intéressé, être propriété
+d’État, en tout ou partie, ou propriété privée.
 
 23
 
@@ -1387,27 +1387,27 @@ Art. 80
 
 Conventions de Paris et de La Havane
 
-Chaque Etat contractant s’engage à dénoncer, dès l’entrée en vigueur de la présente
+Chaque État contractant s’engage à dénoncer, dès l’entrée en vigueur de la présente
 Convention, la Convention portant réglementation de la navigation aérienne, signée
-à Paris le 13 octobre 1919, ou la Convention relative à l’aviation commerciale, signée à La Havane le 20 février 1928, s’il est partie à l’une ou l’autre de ces Conventions. Entre Etats contractants, la présente Convention remplace les Conventions de
+à Paris le 13 octobre 1919, ou la Convention relative à l’aviation commerciale, signée à La Havane le 20 février 1928, s’il est partie à l’une ou l’autre de ces Conventions. Entre États contractants, la présente Convention remplace les Conventions de
 Paris et de La Havane ci-dessus mentionnées.
 Art. 81
 
 Enregistrement des accords existants
 
-Tous les accords aéronautiques existant au moment de l’entrée en vigueur de la présente Convention entre un Etat contractant et tout autre Etat, ou entre une entreprise
-de transport aérien d’un Etat contractant et tout autre Etat ou une entreprise de transport aérien de tout autre Etat, doivent être enregistrés immédiatement au Conseil.
+Tous les accords aéronautiques existant au moment de l’entrée en vigueur de la présente Convention entre un État contractant et tout autre État, ou entre une entreprise
+de transport aérien d’un État contractant et tout autre État ou une entreprise de transport aérien de tout autre État, doivent être enregistrés immédiatement au Conseil.
 Art. 82
 
 Abrogation d’arrangements incompatibles
 
-Les Etats contractants reconnaissent que la présente Convention abroge toutes les
+Les États contractants reconnaissent que la présente Convention abroge toutes les
 obligations et ententes entre eux qui sont incompatibles avec ses dispositions et
 s’engagent à ne pas contracter de telles obligations ni conclure de telles ententes. Un
-Etat contractant qui, avant de devenir membre de l’Organisation, a contracté envers
-un Etat non contractant ou un ressortissant d’un Etat contractant ou d’un Etat non
+État contractant qui, avant de devenir membre de l’Organisation, a contracté envers
+un État non contractant ou un ressortissant d’un État contractant ou d’un État non
 contractant des obligations incompatibles avec les dispositions de la présente Convention, doit prendre sans délai des mesures pour se libérer desdites obligations. Si
-une entreprise de transport aérien d’un Etat contractant a assumé de telles obligations incompatibles, l’Etat dont elle a la nationalité s’emploiera de son mieux pour
+une entreprise de transport aérien d’un État contractant a assumé de telles obligations incompatibles, l’État dont elle a la nationalité s’emploiera de son mieux pour
 qu’il soit mis fin immédiatement à ces obligations et en tout cas fera en sorte qu’il y
 soit mis fin aussitôt que cela sera juridiquement possible après l’entrée en vigueur de
 la présente Convention.
@@ -1415,9 +1415,9 @@ Art. 83
 
 Enregistrement des nouveaux arrangements
 
-Sous réserve des dispositions de l’article précédent, tout Etat contractant peut conclure des arrangements qui ne soient pas incompatibles avec les dispositions de la
+Sous réserve des dispositions de l’article précédent, tout État contractant peut conclure des arrangements qui ne soient pas incompatibles avec les dispositions de la
 présente Convention. Tout arrangement de cette nature doit être enregistré immédiatement au Conseil, qui le rend public aussitôt que possible.
-Art. 83bis13
+Art. 83bis 13
 a)
 
 13
@@ -1426,7 +1426,7 @@ a)
 
 Transfert de certaines fonctions et obligations
 
-Nonobstant les dispositions des art. 12, 30 31 et 32a, lorsqu’un aéronef immatriculé dans un Etat contractant est exploité en vertu d’un accord de lo-
+Nonobstant les dispositions des art. 12, 30 31 et 32a, lorsqu’un aéronef immatriculé dans un État contractant est exploité en vertu d’un accord de lo-
 
 Introduit par le prot. du 6 oct. 1980, approuvé par l’Ass. féd. le 26 nov. 1984, en vigueur
 pour la Suisse depuis le 20 juin 1997 (RO 2004 3999 3995; FF 1984 I 666).
@@ -1435,18 +1435,18 @@ Aviation civile internationale. Conv.
 
 0.748.0
 
-cation, d’affrètement ou de banalisation de l’aéronef, ou de tout autre arrangement similaire, par un exploitant qui a le siège principal de son exploitation, ou à défaut, sa résidence permanente dans un autre Etat contractant,
-l’Etat d’immatriculation peut, par accord avec cet autre Etat, transférer à celui-ci tout ou partie des fonctions et obligations que les art. 12, 30, 31 et 32a
-lui confèrent, à l’égard de cet aéronef, en sa qualité d’Etat d’immatriculation.
-L’Etat d’immatriculation sera dégagé de sa responsabilité en ce qui concerne
+cation, d’affrètement ou de banalisation de l’aéronef, ou de tout autre arrangement similaire, par un exploitant qui a le siège principal de son exploitation, ou à défaut, sa résidence permanente dans un autre État contractant,
+l’État d’immatriculation peut, par accord avec cet autre État, transférer à celui-ci tout ou partie des fonctions et obligations que les art. 12, 30, 31 et 32a
+lui confèrent, à l’égard de cet aéronef, en sa qualité d’État d’immatriculation.
+L’État d’immatriculation sera dégagé de sa responsabilité en ce qui concerne
 les fonctions et obligations transférées.
 b)
 
-Le transfert ne portera pas effet à l’égard des autres Etats contractants avant
+Le transfert ne portera pas effet à l’égard des autres États contractants avant
 que l’accord dont il fait objet ait été enregistré au Conseil et rendu public
 conformément à l’art. 83 ou que l’existence et la portée de l’accord aient été
-notifiées directement aux autorités de l’Etat ou des autres Etats contractants
-intéressés par un Etat partie à l’accord.
+notifiées directement aux autorités de l’État ou des autres États contractants
+intéressés par un État partie à l’accord.
 
 c)
 
@@ -1458,19 +1458,19 @@ Art. 84
 
 Règlement des différends
 
-Si un désaccord entre deux ou plusieurs Etats contractants à propos de l’interprétation ou de l’application de la présente Convention et de ses Annexes ne peut être réglé par voie de négociation, le Conseil statue à la requête de tout Etat impliqué dans
-ce désaccord. Aucun membre du Conseil ne peut voter lors de l’examen par le Conseil d’un différend auquel il est partie. Tout Etat contractant peut, sous réserve de
+Si un désaccord entre deux ou plusieurs États contractants à propos de l’interprétation ou de l’application de la présente Convention et de ses Annexes ne peut être réglé par voie de négociation, le Conseil statue à la requête de tout État impliqué dans
+ce désaccord. Aucun membre du Conseil ne peut voter lors de l’examen par le Conseil d’un différend auquel il est partie. Tout État contractant peut, sous réserve de
 l’art. 85, appeler de la décision du Conseil à un tribunal d’arbitrage ad hoc établi en
 accord avec les autres parties au différend ou à la Cour permanente de Justice internationale14. Un tel appel doit être notifié au Conseil dans les soixante jours à compter de la réception de la notification de la décision du Conseil.
 Art. 85
 
 Procédure d’arbitrage
 
-Si un Etat contractant, partie à un différend dans lequel la décision du Conseil est en
-instance d’appel, n’a pas accepté le Statut de la Cour permanente de Justice internationale15 et si les Etats contractants parties à ce différend ne peuvent se mettre d’accord sur le choix du tribunal d’arbitrage, chacun des Etats contractants parties au
-différend désigne un arbitre et ces arbitres désignent un surarbitre. Si l’un des Etats
+Si un État contractant, partie à un différend dans lequel la décision du Conseil est en
+instance d’appel, n’a pas accepté le Statut de la Cour permanente de Justice internationale15 et si les États contractants parties à ce différend ne peuvent se mettre d’accord sur le choix du tribunal d’arbitrage, chacun des États contractants parties au
+différend désigne un arbitre et ces arbitres désignent un surarbitre. Si l’un des États
 contractants parties au différend n’a pas désigné d’arbitre dans les trois mois à
-compter de la date de l’appel, un arbitre sera choisi au nom de cet Etat par le Président du Conseil sur une liste de personnes qualifiées et disponibles tenue par le
+compter de la date de l’appel, un arbitre sera choisi au nom de cet État par le Président du Conseil sur une liste de personnes qualifiées et disponibles tenue par le
 Conseil. Si, dans les trente jours, les arbitres ne peuvent se mettre d’accord sur un
 14
 15
@@ -1493,7 +1493,7 @@ Art. 86
 
 Appels
 
-A moins que le Conseil n’en décide autrement, toute décision du Conseil sur la
+À moins que le Conseil n’en décide autrement, toute décision du Conseil sur la
 question de savoir si l’exploitation d’une entreprise de transport aérien international
 est conforme aux dispositions de la présente Convention conserve son effet, tant
 qu’elle n’a pas été infirmée en appel. Sur toute autre question, les décisions du Conseil sont suspendues en cas d’appel, jusqu’à ce qu’il soit statué sur l’appel. Les décisions de la Cour permanente de Justice internationale16 et celles d’un tribunal d’arbitrage sont définitives et obligatoires.
@@ -1502,15 +1502,15 @@ Art. 87
 Sanctions à l’encontre d’une entreprise de transport aérien qui ne se
 conforme pas aux dispositions prévues
 
-Chaque Etat contractant s’engage à ne pas permettre, dans l’espace aérien au-dessus
-de son territoire, l’exploitation d’une entreprise de transport aérien d’un Etat contractant, si le Conseil a décidé que cette entreprise ne se conforme pas à une décision
+Chaque État contractant s’engage à ne pas permettre, dans l’espace aérien au-dessus
+de son territoire, l’exploitation d’une entreprise de transport aérien d’un État contractant, si le Conseil a décidé que cette entreprise ne se conforme pas à une décision
 définitive rendue conformément aux dispositions de l’article précédent.
 Art. 88
 
-Sanctions à l’encontre d’un Etat qui ne se conforme pas
+Sanctions à l’encontre d’un État qui ne se conforme pas
 aux dispositions prévues
 
-L’Assemblée suspend le droit de vote à l’Assemblée et au Conseil de tout Etat contractant trouvé en infraction au regard des dispositions du présent chapitre.
+L’Assemblée suspend le droit de vote à l’Assemblée et au Conseil de tout État contractant trouvé en infraction au regard des dispositions du présent chapitre.
 
 Chapitre XIX Guerre
 Art. 89
@@ -1518,8 +1518,8 @@ Art. 89
 Guerre et état de crise
 
 En cas de guerre, les dispositions de la présente Convention ne portent atteinte à la
-liberté d’action d’aucun des Etats contractants concernés, qu’ils soient belligérants
-ou neutres. Le même principe s’applique dans le cas de tout Etat contractant qui proclame l’état de crise nationale et notifie ce fait au Conseil.
+liberté d’action d’aucun des États contractants concernés, qu’ils soient belligérants
+ou neutres. Le même principe s’applique dans le cas de tout État contractant qui proclame l’état de crise nationale et notifie ce fait au Conseil.
 
 16
 
@@ -1541,14 +1541,14 @@ a)
 
 L’adoption par le Conseil des Annexes visées à l’al. 1) de l’art. 54 requiert
 les voix des deux tiers du Conseil lors d’une réunion convoquée à cette fin et
-lesdites Annexes sont ensuite soumises par le Conseil à chaque Etat contractant. Toute Annexe ou tout amendement à une Annexe prend effet dans
-les trois mois qui suivent sa communication aux Etats contractants ou à la fin
+lesdites Annexes sont ensuite soumises par le Conseil à chaque État contractant. Toute Annexe ou tout amendement à une Annexe prend effet dans
+les trois mois qui suivent sa communication aux États contractants ou à la fin
 d’une période plus longue fixée par le Conseil, à moins qu’entre temps la
-majorité des Etats contractants n’ait fait connaître sa désapprobation au Conseil.
+majorité des États contractants n’ait fait connaître sa désapprobation au Conseil.
 
 b)
 
-Le Conseil notifie immédiatement à tous les Etats contractants l’entrée en
+Le Conseil notifie immédiatement à tous les États contractants l’entrée en
 vigueur de toute Annexe ou de tout amendement à une Annexe.
 
 Chapitre XXI Ratifications, adhésions, amendements et dénonciations
@@ -1558,21 +1558,21 @@ Ratification de la Convention
 
 a)
 
-La présente Convention est soumise à la ratification des Etats signataires.
-Les instruments de ratification sont déposés dans les archives du Gouvernement des Etats-Unis d’Amérique, qui notifie la date du dépôt à chacun des
-Etats signataires et adhérents.
+La présente Convention est soumise à la ratification des États signataires.
+Les instruments de ratification sont déposés dans les archives du Gouvernement des États-Unis d’Amérique, qui notifie la date du dépôt à chacun des
+États signataires et adhérents.
 
 b)
 
 Dès que la présente Convention aura réuni les ratifications ou adhésions de
-vingt-six Etats, elle entrera en vigueur entre ces Etats le trentième jour après
+vingt-six États, elle entrera en vigueur entre ces États le trentième jour après
 le dépôt du vingt-sixième instrument. Elle entrera en vigueur, à l’égard de
-chaque Etat qui la ratifiera par la suite, le trentième jour après le dépôt de
+chaque État qui la ratifiera par la suite, le trentième jour après le dépôt de
 son instrument de ratification.
 
 c)
 
-Il incombe au Gouvernement des Etats-Unis d’Amérique de notifier au Gouvernement de chacun des Etats signataires et adhérents la date d’entrée en vigueur de la présente Convention.
+Il incombe au Gouvernement des États-Unis d’Amérique de notifier au Gouvernement de chacun des États signataires et adhérents la date d’entrée en vigueur de la présente Convention.
 
 Art. 92
 
@@ -1580,14 +1580,14 @@ Adhésion à la Convention
 
 a)
 
-La présente Convention est ouverte à l’adhésion des Etats membres des Nations Unies, des Etats associés à ceux-ci et des Etats demeurés neutres pendant le présent conflit mondial.
+La présente Convention est ouverte à l’adhésion des États membres des Nations Unies, des États associés à ceux-ci et des États demeurés neutres pendant le présent conflit mondial.
 
 b)
 
 L’adhésion s’effectue par une notification adressée au Gouvernement des
-Etats-Unis d’Amérique et prend effet le trentième jour qui suit la réception
-de la notification par le Gouvernement des Etats-Unis d’Amérique, lequel en
-avise tous les Etats contractants.
+États-Unis d’Amérique et prend effet le trentième jour qui suit la réception
+de la notification par le Gouvernement des États-Unis d’Amérique, lequel en
+avise tous les États contractants.
 
 27
 
@@ -1596,13 +1596,13 @@ Art. 93
 
 Aviation
 
-Admission d’autres Etats
+Admission d’autres États
 
-Les Etats autres que ceux auxquels s’appliquent les art. 91 et 92 a) peuvent, sous
+Les États autres que ceux auxquels s’appliquent les art. 91 et 92 a) peuvent, sous
 réserve de l’approbation de toute organisation internationale générale créée par les
 nations du monde pour préserver la paix, être admis à participer à la présente Convention par un vote des quatre cinquièmes de l’Assemblée dans les conditions que
 l’Assemblée pourra prescrire, étant entendu que dans chaque cas l’assentiment de
-tout Etat envahi ou attaqué au cours de la présente guerre par l’Etat qui demande son
+tout État envahi ou attaqué au cours de la présente guerre par l’État qui demande son
 admission sera nécessaire.
 Art. 94
 
@@ -1611,15 +1611,15 @@ Amendement de la Convention
 a)
 
 Toute proposition d’amendement à la présente Convention doit être approuvée par les deux tiers de l’Assemblée et entre alors en vigueur à l’égard des
-Etats qui ont ratifié cet amendement, après sa ratification par le nombre
-d’Etats contractants fixé par l’Assemblée. Le nombre ainsi fixé ne doit pas
-être inférieur aux deux tiers du nombre total des Etats contractants.
+États qui ont ratifié cet amendement, après sa ratification par le nombre
+d’États contractants fixé par l’Assemblée. Le nombre ainsi fixé ne doit pas
+être inférieur aux deux tiers du nombre total des États contractants.
 
 b)
 
 Si à son avis l’amendement est de nature à justifier cette mesure,
 l’Assemblée peut, dans sa résolution qui en recommande l’adoption, stipuler
-que tout Etat qui n’aura pas ratifié ledit amendement dans un délai déterminé
+que tout État qui n’aura pas ratifié ledit amendement dans un délai déterminé
 après que cet amendement sera entré en vigueur cessera alors d’être membre
 de l’Organisation et partie à la Convention.
 
@@ -1629,13 +1629,13 @@ Dénonciation de la Convention
 
 a)
 
-Tout Etat contractant peut dénoncer la présente Convention trois ans après
-son entrée en vigueur au moyen d’une notification adressée au Gouvernement des Etats-Unis d’Amérique, qui en informe immédiatement chacun des
-Etats contractants.
+Tout État contractant peut dénoncer la présente Convention trois ans après
+son entrée en vigueur au moyen d’une notification adressée au Gouvernement des États-Unis d’Amérique, qui en informe immédiatement chacun des
+États contractants.
 
 b)
 
-La dénonciation prend effet un an après la date de réception de la notification et ne vaut qu’à l’égard de l’Etat qui a effectué la dénonciation.
+La dénonciation prend effet un an après la date de réception de la notification et ne vaut qu’à l’égard de l’État qui a effectué la dénonciation.
 
 Chapitre XXII Définitions
 Art. 96
@@ -1652,7 +1652,7 @@ le transport public de passagers, de courrier ou de marchandises;
 b)
 
 «Service aérien international» signifie un service aérien qui traverse l’espace
-aérien au-dessus du territoire de deux ou plusieurs Etats;
+aérien au-dessus du territoire de deux ou plusieurs États;
 
 c)
 
@@ -1674,7 +1674,7 @@ En foi de quoi, les Plénipotentiaires soussignés, dûment autorisés, signent 
 Convention au nom de leurs Gouvernements respectifs aux dates figurant en regard
 de leurs signatures.
 Fait à Chicago, le septième jour du mois de décembre 1944, en langue anglaise. Les
-textes de la présente Convention rédigés dans les langues française, anglaise, espagnole et russe font également foi. Ces textes seront déposés aux archives du Gouvernement des Etats-Unis d’Amérique et des copies certifiées conformes seront transmises par ce gouvernement aux gouvernements de tous les Etats qui signeront la
+textes de la présente Convention rédigés dans les langues française, anglaise, espagnole et russe font également foi. Ces textes seront déposés aux archives du Gouvernement des États-Unis d’Amérique et des copies certifiées conformes seront transmises par ce gouvernement aux gouvernements de tous les États qui signeront la
 présente Convention ou y adhéreront. La présente Convention sera ouverte à la signature à Washington (D.C.).17
 (Suivent les signatures)
 
@@ -1703,7 +1703,7 @@ Annexe 2
 Règles de l’air
 
 Dixième édition, juillet 2005
-Dernier amendement: n° 45, applicable depuis le 10 novembre 2016
+Dernier amendement: no 46, applicable depuis le 8 novembre 2018
 Annexe 3
 
 Assistance météorologique à la navigation aérienne internationale
@@ -1717,7 +1717,7 @@ Annexe 4
 Cartes aéronautiques
 
 Onzième édition, juillet 2009
-Dernier amendement: no 59, applicable depuis le 10 novembre 2016
+Dernier amendement: no 60, applicable depuis le 8 novembre 2018
 Annexe 5
 
 Unités de mesure à utiliser dans l’exploitation en vol et au sol
@@ -1728,25 +1728,23 @@ Annexe 6
 
 Exploitation technique des aéronefs
 
-Partie I: Aviation de transport commercial international - Avions
+Partie I: Aviation de transport commercial international – Avions
 Onzième édition, juillet 2018, applicable depuis le 8 novembre 2018
 Dernier amendement: –
 Partie II: Aviation générale internationale – Avions
 Dixième édition, juillet 2018, applicable depuis le 8 novembre 2018
 Dernier amendement: –
+Partie III: Vols internationaux d’hélicoptères
 18
 
 30
 
-Ces annexes ne sont pas publiées au RO (RO 2018 5395). Consultation: site de l’OFAC,
-www.bazl.admin.ch; commande: OACI, Groupe de la vente des documents,
-999 Robert-Bourassa Boulevard, Montréal, Québec, Canada H3C 5H7, www.icao.int.
+Ces annexes ne sont publiées ni au RO, ni au RS (RO 2019 3433).
 
 Aviation civile internationale. Conv.
 
 0.748.0
 
-Partie III: Vols internationaux d’hélicoptères
 Neuvième édition, juillet 2018, applicable depuis le 8 novembre 2018
 Dernier amendement: –
 Annexe 7
@@ -1777,14 +1775,14 @@ Dernier amendement: –
 Volume II: Procédures de télécommunication, y compris celles qui ont le caractère
 de procédures pour les services de navigation aérienne
 Septième édition, juillet 2016, applicable depuis le 10 novembre 2016
-Dernier amendement: –
+Dernier amendement: no 91, applicable depuis le 8 novembre 2018
 Volume III: Systèmes de télécommunication (Partie 1 – Systèmes de communication
 de données numériques; Partie 2 – Systèmes de communications vocales)
 Deuxième édition, juillet 2007
 Dernier amendement: no 90, applicable depuis le 10 novembre 2016
 Volume IV: Systèmes de surveillance et anticollision
 Cinquième édition, juillet 2014, applicable depuis le 13 novembre 2014
-Dernier amendement: –
+Dernier amendement: no 90, applicable depuis le 8 novembre 2018
 Volume V: Emploi du spectre des radiofréquences aéronautiques
 Troisième édition, juillet 2013, applicable depuis le 14 novembre 2013
 Dernier amendement: –
@@ -1798,14 +1796,14 @@ Aviation
 
 Services de la circulation aérienne
 
-Quatorzième édition, juillet 2016, applicable depuis le 10 novembre 2016
+Quinzième édition, juillet 2018, applicable depuis le 8 novembre 2018
 Dernier amendement: –
 Annexe 12
 
 Recherches et sauvetage
 
 Huitième édition, juillet 2004
-Dernier amendement: n° 18, applicable depuis le 22 novembre 2007
+Dernier amendement: no 18, applicable depuis le 22 novembre 2007
 Annexe 13
 
 Enquêtes sur les accidents et incidents d’aviation
@@ -1817,16 +1815,16 @@ Annexe 14
 Aérodromes
 
 Volume I: Conception et exploitation technique des aérodromes
-Septième édition, juillet 2016, applicable depuis le 10 novembre 2016
+Huitième édition, juillet 2018, applicable depuis le 8 novembre 2018
 Dernier amendement: –
 Volume II: Hélistations
 Quatrième édition, juillet 2013
-Dernier amendement: no 7, applicable depuis le 10 novembre 2016
+Dernier amendement: no 8, applicable depuis le 8 novembre 2018
 Annexe 15
 
 Services d’information aéronautique
 
-Quinzième édition, juillet 2016, applicable depuis le 10 novembre 2016
+Seizième édition, juillet 2018, applicable depuis le 8 novembre 2018
 Dernier amendement: –
 Annexe 16
 
@@ -1846,14 +1844,18 @@ Dernier amendement: –
 
 Aviation civile internationale. Conv.
 
-Annexe 17
-
 0.748.0
+
+Volume IV: Régime de compensation et de réduction de carbone pour l’aviation
+civile internationale (CORSIA)
+Première édition, octobre 2018, applicable depuis le 1er janvier 2019
+Dernier amendement: –
+Annexe 17
 
 Sûreté
 
 Dixième édition, avril 2017, applicable depuis le 3 août 2017
-Dernier amendement: –
+Dernier amendement: no 16, applicable depuis le 16 novembre 2018
 Annexe 18
 
 Sécurité du transport aérien des marchandises dangereuses
@@ -1871,8 +1873,12 @@ droit fédéral ni traduits dans les langues nationales suisses, à l’exceptio
 qui est une langue officielle de l’Organisation de l’aviation civile internationale
 (OACI).
 3. Le texte des annexes et de leurs amendements est accessible sur le site web de
-l’office fédéral de l’aviation civile (OFAC). Il peut d’autre part être obtenu contre
+l’office fédéral de l’aviation civile (OFAC)19. Il peut d’autre part être obtenu contre
 paiement auprès de l’OACI.
+
+19
+
+Site de l’OFAC: www.bazl.admin.ch
 
 33
 
@@ -1880,8 +1886,8 @@ paiement auprès de l’OACI.
 
 Aviation
 
-Champ d’application le 12 août 201419
-Etats parties
+Champ d’application le 18 juin 201920
+États parties
 
 Ratification
 Adhésion (A)
@@ -1960,7 +1966,7 @@ Chili
 19 août
 11 mars
 
-19
+20
 
 34
 
@@ -2079,7 +2085,7 @@ Entrée en vigueur
 
 RO 1971 1300, 1973 1616, 1975 1551, 1976 496, 1977 1299, 1978 190, 1980 418,
 1981 1438, 1985 771, 1987 1073, 1989 859, 1990 1566, 2004 3999, 2008 1647,
-2014 2613.
+2014 2613, 2019 2371.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -2087,7 +2093,7 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 Aviation civile internationale. Conv.
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
@@ -2108,15 +2114,17 @@ Croatie
 Cuba
 Danemark
 Djibouti
-Egypte
+Dominique
+Égypte
 El Salvador
-Emirats arabes unis
-Equateur
-Erythrée
+Émirats arabes unis
+Équateur
+Érythrée
 Espagne
 Estonie
-Etats-Unis
-Ethiopie
+Eswatini
+États-Unis
+Éthiopie
 Fidji
 Finlande
 France
@@ -2134,9 +2142,7 @@ Guyana
 Haïti
 Honduras
 Hongrie
-Iles Cook
-Iles Marshall
-Inde
+Îles Cook
 
 20 février
 3 juin
@@ -2154,6 +2160,7 @@ Inde
 11 mai
 28 février
 30 juin
+14 mars
 13 mars
 11 juin
 25 avril
@@ -2161,6 +2168,7 @@ Inde
 17 septembre
 5 mars
 24 janvier
+14 février
 9 août
 1er mars
 5 mars
@@ -2181,8 +2189,6 @@ Inde
 7 mai
 30 septembre
 29 août
-18 mars
-1er mars
 
 Entrée en vigueur
 
@@ -2202,6 +2208,7 @@ Entrée en vigueur
 1949
 1947
 1978 A
+2019 A
 1947
 1947
 1972 A
@@ -2209,6 +2216,7 @@ Entrée en vigueur
 1993 A
 1947
 1992 A
+1973 A
 1946
 1947
 1973 A
@@ -2229,8 +2237,6 @@ Entrée en vigueur
 1953
 1969 A
 2005 A
-1988 A
-1947
 
 4 avril
 1er juillet
@@ -2248,6 +2254,7 @@ Entrée en vigueur
 10 juin
 4 avril
 30 juillet
+13 avril
 12 avril
 11 juillet
 25 mai
@@ -2255,6 +2262,7 @@ Entrée en vigueur
 17 octobre
 4 avril
 23 février
+16 mars
 4 avril
 4 avril
 4 avril
@@ -2275,8 +2283,6 @@ Entrée en vigueur
 6 juin
 30 octobre
 28 septembre
-17 avril
-4 avril
 
 1947
 1997
@@ -2294,6 +2300,7 @@ Entrée en vigueur
 1949
 1947
 1978
+2019
 1947
 1947
 1972
@@ -2301,6 +2308,7 @@ Entrée en vigueur
 1993
 1947
 1992
+1973
 1947
 1947
 1973
@@ -2321,19 +2329,19 @@ Entrée en vigueur
 1953
 1969
 2005
-1988
-1947
 35
 
 0.748.0
 
 Aviation
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
 
+Îles Marshall
+Inde
 Indonésie
 Iran
 Iraq
@@ -2357,7 +2365,7 @@ Libéria
 Libye
 Lituanie
 Luxembourg
-Macédoine
+Macédoine du Nord
 Madagascar
 Malaisie
 Malawi
@@ -2377,9 +2385,9 @@ Mozambique
 Myanmar
 Namibie
 Nauru
-Népal
-Nicaragua
 
+18 mars
+1er mars
 27 avril
 19 avril
 2 juin
@@ -2423,13 +2431,13 @@ Nicaragua
 8 juillet
 30 avril
 25 août
-29 juin
-28 décembre
 
 36
 
 Entrée en vigueur
 
+1988 A
+1947
 1950 A
 1950
 1947
@@ -2473,9 +2481,9 @@ Entrée en vigueur
 1948 A
 1991 A
 1975 A
-1960 A
-1945
 
+17 avril
+4 avril
 27 mai
 19 mai
 2 juillet
@@ -2519,9 +2527,9 @@ Entrée en vigueur
 7 août
 30 mai
 24 septembre
-29 juillet
-4 avril
 
+1988
+1947
 1950
 1950
 1947
@@ -2565,8 +2573,6 @@ Entrée en vigueur
 1948
 1991
 1975
-1960
-1947
 
 0.748.0
 
@@ -2574,16 +2580,18 @@ Aviation civile internationale. Conv.
 
 Entrée en vigueur
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
 
+Népal
+Nicaragua
 Niger
 Nigéria
 Norvège
 Nouvelle-Zélande*
-Iles Cook
+Îles Cook
 Oman
 Ouganda
 Ouzbékistan
@@ -2614,7 +2622,7 @@ Saint-Kitts-et-Nevis
 Sainte-Lucie
 Saint-Marin
 Saint-Vincent-et-les Grenadines
-Salomon, Iles
+Salomon, Îles
 Samoa
 Sao Tomé-et-Principe
 Sénégal
@@ -2622,9 +2630,9 @@ Serbie
 Seychelles
 Sierra Leone
 Singapour
-Slovaquiec
-Slovénie
 
+29 juin
+28 décembre
 29 mai
 14 novembre
 5 mai
@@ -2642,6 +2650,8 @@ Slovénie
 9 janvier
 1er octobre
 
+1960 A
+1945
 1961 A
 1960 A
 1947
@@ -2659,6 +2669,8 @@ Slovénie
 1986
 2010
 
+29 juillet
+4 avril
 28 juin
 14 décembre
 4 juin
@@ -2676,6 +2688,8 @@ Slovénie
 1er janvier
 1er octobre
 
+1960
+1947
 1961
 1960
 1947
@@ -2719,8 +2733,6 @@ Slovénie
 25 avril
 22 novembre
 20 mai
-15 mars
-9 avril
 
 2010
 2010
@@ -2748,8 +2760,6 @@ Slovénie
 1977 A
 1961 A
 1966 A
-1993 A
-1992 A
 
 1er octobre
 1er octobre
@@ -2777,8 +2787,6 @@ Slovénie
 25 mai
 22 décembre
 19 juin
-14 avril
-9 mai
 
 2010
 2010
@@ -2806,19 +2814,19 @@ Slovénie
 1977
 1961
 1966
-1993
-1992
 37
 
 0.748.0
 
 Aviation
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
 
+Slovaquie
+Slovénie
 Somalie
 Soudan
 Soudan du Sud
@@ -2826,7 +2834,6 @@ Sri Lanka
 Suède
 Suisse*
 Suriname
-Swaziland
 Syrie
 Tadjikistan
 Tanzanie
@@ -2839,6 +2846,7 @@ Trinité-et-Tobago
 Tunisie
 Turkménistan
 Turquie
+Tuvalu
 Ukraine
 Uruguay
 Vanuatu
@@ -2848,6 +2856,8 @@ Yémen
 Zambie
 Zimbabwe
 
+15 mars
+9 avril
 2 mars
 29 juin
 11 octobre
@@ -2855,7 +2865,6 @@ Zimbabwe
 7 novembre
 6 février
 5 mars
-14 février
 21 décembre
 3 septembre
 23 avril
@@ -2868,6 +2877,7 @@ Zimbabwe
 18 novembre
 15 mars
 20 décembre
+19 octobre
 10 août
 14 janvier
 17 août
@@ -2877,16 +2887,10 @@ Zimbabwe
 30 octobre
 11 février
 
-*
-
-a
-
-b
-
-38
-
 Entrée en vigueur
 
+1993 A
+1992 A
 1964 A
 1956 A
 2011 A
@@ -2894,7 +2898,6 @@ Entrée en vigueur
 1946
 1947
 1976 A
-1973 A
 1949
 1993 A
 1962 A
@@ -2907,6 +2910,7 @@ Entrée en vigueur
 1957 A
 1993 A
 1945
+2017 A
 1992 A
 1954
 1983 A
@@ -2916,6 +2920,8 @@ Entrée en vigueur
 1964 A
 1981 A
 
+14 avril
+9 mai
 1er avril
 29 juillet
 10 novembre
@@ -2923,7 +2929,6 @@ Entrée en vigueur
 4 avril
 4 avril
 4 avril
-16 mars
 20 janvier
 3 octobre
 23 mai
@@ -2936,6 +2941,7 @@ Entrée en vigueur
 18 décembre
 14 avril
 4 avril
+18 novembre
 9 septembre
 13 février
 16 septembre
@@ -2945,6 +2951,8 @@ Entrée en vigueur
 29 novembre
 13 mars
 
+1993
+1992
 1964
 1956
 2011
@@ -2952,7 +2960,6 @@ Entrée en vigueur
 1947
 1947
 1976
-1973
 1950
 1993
 1962
@@ -2965,6 +2972,7 @@ Entrée en vigueur
 1957
 1993
 1947
+2017
 1992
 1954
 1983
@@ -2974,19 +2982,22 @@ Entrée en vigueur
 1964
 1981
 
-Réserves et déclarations.
+* Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet des Etats-Unis
-d’Amérique, dépositaire de cette convention: www.state.gov/s/l/c9841.htm ou obtenus à la
+RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet des États-Unis
+d’Amérique, dépositaire de cette convention: www.state.gov > Policy Issues > Treaties and
+International Agreements > Offices of Treaty Affairs > Agreement Texts, ou obtenus à la
 Direction du droit international public (DDIP), Section des traités internationaux,
 3003 Berne
-Du 4 avril 1947 au 30 juin 1997, la convention était applicable à Hong Kong dû à son
-appartenance au territoire du Royaume-Uni. A partir du 1er juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En
+a Du 4 avril 1947 au 30 juin 1997, la convention était applicable à Hong Kong dû à son
+appartenance au territoire du Royaume-Uni. À partir du 1er juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En
 vertu de la déclaration chinoise du 3 juin 1997, la convention est également applicable à la
 RAS Hong Kong à partir du 1er juillet 1997.
-1er avril 1947: Entrée en vigueur. En vertu d’une déclaration de la République populaire de
+b 1er avril 1947: Entrée en vigueur. En vertu d’une déclaration de la République populaire de
 Chine du 8 déc. 1999, la Convention est applicable à la Région administrative spéciale
 (RAS) de Macao à partir du 20 déc. 1999.
+
+38
 
 Aviation civile internationale. Conv.
 
@@ -2998,9 +3009,9 @@ Lors du dépôt de son instrument de ratification, le 6 février 1947, la Suisse
 déclaration suivante:
 «Mon gouvernement m’a chargé de vous notifier que les autorités suisses ont convenu avec les autorités de la Principauté de Liechtenstein que la convention s’appliquera également à la Principauté de Liechtenstein aussi longtemps que le traité du 29
 mars 1923 concernant la réunion de la Principauté de Liechtenstein au territoire
-douanier suisse20 sera en vigueur.»
+douanier suisse21 sera en vigueur.»
 
-20
+21
 
 RS 0.631.112.514
 
