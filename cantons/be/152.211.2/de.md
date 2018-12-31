@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.211.2"
 title: "Direktionsverordnung über die Delegation von Befugnissen der Staatskanzlei"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/133609/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/133611/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23823"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Direktionsverordnung
 über die Delegation von Befugnissen der Staatskanzlei (DelDV STA)
-vom 24.04.2014 (Stand 01.06.2016)
+vom 24.04.2014 (Stand 01.01.2019)
 
 Die Staatskanzlei des Kantons Bern,
 gestützt auf Artikel 19 Absatz 2 des Personalgesetzes vom 16. September
@@ -64,16 +64,15 @@ BSG 621.11
 2
 
 Art. 3
-2. Stabsabteilung, Ämter und Personaldienst *
+2. Ämter und Personaldienst *
 1
-Die Vizestaatsschreiberinnen und Vizestaatsschreiber, die Leiterin oder der
-Leiter der Stabsabteilung, die Amtsvorsteherinnen und Amtsvorsteher sowie
-die Leiterin oder der Leiter des Personaldienstes sind unter Vorbehalt von Absatz 2 zuständig für die Anstellung ihrer Mitarbeiterinnen und Mitarbeiter. *
+Die Vizestaatsschreiberinnen und Vizestaatsschreiber, die Amtsvorsteherinnen und Amtsvorsteher sowie die Leiterin oder der Leiter des Personaldienstes
+sind unter Vorbehalt von Absatz 2 zuständig für die Anstellung ihrer Mitarbeiterinnen und Mitarbeiter. *
 2
 
 Die Anstellung folgender Personen bedarf der vorgängigen Zustimmung der
 Staatsschreiberin oder des Staatsschreibers:
-a * stellvertretende Leiterin oder stellvertretender Leiter der Stabsabteilung,
+a* …
 b
 Amtsvorsteher-Stellvertreterinnen und -Stellvertreter,
 c
@@ -84,8 +83,7 @@ in jedem Fall der Staatsschreiberin oder dem Staatsschreiber.
 Art. 4
 Personalrechtliche Bewilligungen und Anordnungen
 1
-Die Befugnis zur Erteilung von personalrechtlichen Bewilligungen und Anordnungen im Sinne der PV steht unter Vorbehalt von Absatz 2 den Vizestaatsschreiberinnen und Vizestaatsschreiber, der Leiterin oder dem Leiter der
-Stabsabteilung, den Amtsvorsteherinnen und Amtsvorstehern sowie der Leiterin oder dem Leiter des Personaldienstes zu. *
+Die Befugnis zur Erteilung von personalrechtlichen Bewilligungen und Anordnungen im Sinne der PV steht unter Vorbehalt von Absatz 2 den Vizestaatsschreiberinnen und Vizestaatsschreibern, den Amtsvorsteherinnen und Amtsvorstehern sowie der Leiterin oder dem Leiter des Personaldienstes zu. *
 2
 
 a
@@ -137,21 +135,18 @@ gebundene einmalige Ausgaben: bis 100 000 Franken,
 gebundene wiederkehrende Ausgaben: bis 100 000 Franken.
 
 Art. 7
-
-Leiterin oder Leiter der Stabsabteilung, Amtsvorsteherinnen und
-Amtsvorsteher *
+Amtsvorsteherinnen und Amtsvorsteher *
 1
-Die Leiterin oder der Leiter der Stabsabteilung sowie die Amtsvorsteherinnen
-und Amtsvorsteher bewilligen folgende Ausgaben: *
+Die Amtsvorsteherinnen und Amtsvorsteher bewilligen folgende Ausgaben: *
 a
 b
 c
-d
+d*
 
 neue einmalige Ausgaben: bis 50 000 Franken,
 neue wiederkehrende Ausgaben: bis 25 000 Franken,
 gebundene einmalige Ausgaben: bis 50 000 Franken,
-gebundene wiederkehrende Ausgaben: bis 50 000 Franken
+gebundene wiederkehrende Ausgaben: bis 50 000 Franken.
 
 4 Weiterdelegation und Stellvertretung
 Art. 8
@@ -185,6 +180,13 @@ Beschluss
 13.04.2016
 13.04.2016
 13.04.2016
+16.10.2018
+16.10.2018
+16.10.2018
+16.10.2018
+16.10.2018
+16.10.2018
+16.10.2018
 
 Inkrafttreten
 01.06.2014
@@ -196,6 +198,13 @@ Inkrafttreten
 01.06.2016
 01.06.2016
 01.06.2016
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 Erlass
@@ -207,6 +216,13 @@ Art. 3 Abs. 2, a
 Art. 4 Abs. 1
 Art. 7
 Art. 7 Abs. 1
+Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 2, a
+Art. 4 Abs. 1
+Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 1, d
 
 Änderung
 Erstfassung
@@ -217,6 +233,13 @@ geändert
 geändert
 geändert
 Titel geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
 geändert
 
 BAG-Fundstelle
@@ -229,6 +252,13 @@ BAG-Fundstelle
 16-031
 16-031
 16-031
+18-070
+18-070
+18-070
+18-070
+18-070
+18-070
+18-070
 
 5
 
@@ -238,54 +268,89 @@ BAG-Fundstelle
 Element
 Erlass
 Art. 3
+Art. 3
+Art. 3 Abs. 1
 Art. 3 Abs. 1
 Art. 3 Abs. 2, a
+Art. 3 Abs. 2, a
+Art. 4 Abs. 1
 Art. 4 Abs. 1
 Art. 5
 Art. 6 Abs. 1
 Art. 7
+Art. 7
 Art. 7 Abs. 1
+Art. 7 Abs. 1
+Art. 7 Abs. 1, d
 
 Beschluss
 24.04.2014
 13.04.2016
+16.10.2018
 13.04.2016
+16.10.2018
 13.04.2016
+16.10.2018
 13.04.2016
+16.10.2018
 13.11.2014
 13.11.2014
 13.04.2016
+16.10.2018
 13.04.2016
+16.10.2018
+16.10.2018
 
 Inkrafttreten
 01.06.2014
 01.06.2016
+01.01.2019
 01.06.2016
+01.01.2019
 01.06.2016
+01.01.2019
 01.06.2016
+01.01.2019
 01.01.2015
 01.01.2015
 01.06.2016
+01.01.2019
 01.06.2016
+01.01.2019
+01.01.2019
 
 Änderung
 Erstfassung
 Titel geändert
+Titel geändert
 geändert
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 geändert
 geändert
 Titel geändert
+Titel geändert
+geändert
+geändert
 geändert
 
 BAG-Fundstelle
 14-43
 16-031
+18-070
 16-031
+18-070
 16-031
+18-070
 16-031
+18-070
 14-112
 14-112
 16-031
+18-070
 16-031
+18-070
+18-070
