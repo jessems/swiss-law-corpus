@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "890b"
 title: "Geschäftsreglement der tripartiten Kommission"
 lang: "de"
-version: "2008-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/890b/versions/2740/show_as_json"
+version: "2019-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/890b/versions/3373/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10966"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Geschäftsreglement<br>der tripartiten Kommission
 
-vom 05.11.2002 (Stand 01.01.2008)
+vom 05.11.2002 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### § 1 Vorschlagsrecht
 
-<sup>1</sup> Die Vertreterinnen und Vertreter der Arbeitsmarktbehörde und der Arbeitslosenkasse des Kantons Luzern werden auf Vorschlag der Dienststelle Wirtschaft und Arbeit[^2], die übrigen Mitglieder auf Vorschlag der Arbeitgeber- und der Arbeitnehmerorganisationen gewählt.
+<sup>1</sup> Die Vertreterinnen und Vertreter der Arbeitsmarktbehörde und der Arbeitslosenkasse des Kantons Luzern werden auf Vorschlag des Geschäftsfeldes Wirtschaft und Arbeit des Sozialversicherungszentrums, die übrigen Mitglieder auf Vorschlag der Arbeitgeber- und der Arbeitnehmerorganisationen gewählt. \*
 
 ###### § 2 Beratung der regionalen Arbeitsvermittlungszentren
 
@@ -41,17 +41,17 @@ beschliesst:
 
 ###### § 4 Information der tripartiten Kommission
 
-<sup>1</sup> Die Dienststelle Wirtschaft und Arbeit sorgt dafür, dass die tripartite Kommission die für ihre Tätigkeit benötigten Informationen erhält. Die tripartite Kommission kann die Leiterinnen und Leiter der regionalen Arbeitsvermittlungszentren direkt anhören.
+<sup>1</sup> Das Geschäftsfeld Wirtschaft und Arbeit sorgt dafür, dass die tripartite Kommission die für ihre Tätigkeit benötigten Informationen erhält. Die tripartite Kommission kann die Leiterinnen und Leiter der regionalen Arbeitsvermittlungszentren direkt anhören. \*
 
 ###### § 5 Zustimmung nach Artikel 16 Absatz 2i AVIG
 
-<sup>1</sup> Die tripartite Kommission erteilt ihre Zustimmung nach Artikel 16 Absatz 2i des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG) vom 25. Juni 1982[^3] (Zumutbarkeitserklärung für eine Arbeit, deren Entlöhnung geringer ist als 70 % des versicherten Verdienstes) auf Antrag des örtlich zuständigen regionalen Arbeitsvermittlungszentrums in der Form eines Beschlusses.
+<sup>1</sup> Die tripartite Kommission erteilt ihre Zustimmung nach Artikel 16 Absatz 2i des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG) vom 25. Juni 1982[^2] (Zumutbarkeitserklärung für eine Arbeit, deren Entlöhnung geringer ist als 70 % des versicherten Verdienstes) auf Antrag des örtlich zuständigen regionalen Arbeitsvermittlungszentrums in der Form eines Beschlusses.
 
 <sup>2</sup> Das regionale Arbeitsvermittlungszentrum reicht die Anträge beim Sekretariat der tripartiten Kommission ein.
 
 ###### § 6 Prüfung von Programmen
 
-<sup>1</sup> Die tripartite Kommission überprüft zuhanden der Dienststelle Wirtschaft und Arbeit die Gesuche um Beiträge an Programme für die vorübergehende Beschäftigung von Versicherten hinsichtlich ihrer Konkurrenzierung der privaten Wirtschaft.
+<sup>1</sup> Die tripartite Kommission überprüft zuhanden des Geschäftsfeldes Wirtschaft und Arbeit die Gesuche um Beiträge an Programme für die vorübergehende Beschäftigung von Versicherten hinsichtlich ihrer Konkurrenzierung der privaten Wirtschaft. \*
 
 ###### § 7 Einberufung
 
@@ -69,11 +69,11 @@ beschliesst:
 
 ###### § 9 Ausstandsgründe
 
-<sup>1</sup> Für die Mitglieder der tripartiten Kommission gelten sinngemäss die Ausstandsgründe gemäss § 14 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^4].
+<sup>1</sup> Für die Mitglieder der tripartiten Kommission gelten sinngemäss die Ausstandsgründe gemäss § 14 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^3].
 
 ###### § 10 Sekretariat
 
-<sup>1</sup> Die Dienststelle Wirtschaft und Arbeit besorgt das Sekretariat. Sie führt insbesondere das Sitzungsprotokoll und die Geschäftskontrolle, erledigt die Korrespondenz und das Rechnungswesen und archiviert die Akten.
+<sup>1</sup> Das Geschäftsfeld Wirtschaft und Arbeit besorgt das Sekretariat. Es führt insbesondere das Sitzungsprotokoll und die Geschäftskontrolle, erledigt die Korrespondenz und das Rechnungswesen und archiviert die Akten. \*
 
 ###### § 11 Beizug von Sachverständigen
 
@@ -81,7 +81,7 @@ beschliesst:
 
 ###### § 12 Berichterstattung
 
-<sup>1</sup> Die tripartite Kommission erstattet der Ausgleichsstelle der eidgenössischen Arbeitslosenversicherung und dem Gesundheits- und Sozialdepartement[^5] einmal jährlich Bericht über ihre Tätigkeit.
+<sup>1</sup> Die tripartite Kommission erstattet der Ausgleichsstelle der eidgenössischen Arbeitslosenversicherung und dem Gesundheits- und Sozialdepartement[^4] einmal jährlich Bericht über ihre Tätigkeit.
 
 ###### § 13 Geheimhaltung
 
@@ -93,11 +93,11 @@ beschliesst:
 
 <sup>1</sup> Die Vertreterinnen und Vertreter der Arbeitnehmer- und der Arbeitgeberschaft erhalten vom Kanton Sitzungsgelder und die Reiseentschädigungen nach den Ansätzen der Ausgleichsstelle der eidgenössischen Arbeitslosenversicherung.
 
-<sup>2</sup> Die Dienstelle Wirtschaft und Arbeit führt eine spezielle Rubrik, über die sie die Sitzungsgelder und die Reiseentschädigungen der Vertreterinnen und Vertreter der Arbeitgeber- und der Arbeitnehmerschaft budgetieren und mit dem Bund abrechnen kann.
+<sup>2</sup> Das Geschäftsfeld Wirtschaft und Arbeit führt eine spezielle Rubrik, über die es die Sitzungsgelder und die Reiseentschädigungen der Vertreterinnen und Vertreter der Arbeitgeber- und der Arbeitnehmerschaft budgetieren und mit dem Bund abrechnen kann. \*
 
 ###### § 15 Aufhebung eines Erlasses
 
-<sup>1</sup> Das Geschäftsreglement der tripartiten Kommission vom 2. Juli 1996[^6] wird aufgehoben.
+<sup>1</sup> Das Geschäftsreglement der tripartiten Kommission vom 2. Juli 1996[^5] wird aufgehoben.
 
 ###### § 16 Inkrafttreten
 
@@ -110,16 +110,25 @@ G 2002 512
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 05.11.2002 | 01.12.2002 | Erstfassung | G 2002 512 |
+| § 1 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | G 2018-092 |
+| § 4 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | G 2018-092 |
+| § 6 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | G 2018-092 |
+| § 10 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | G 2018-092 |
+| § 14 Abs. 2 | 20.11.2018 | 01.01.2019 | geändert | G 2018-092 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 05.11.2002 | 01.12.2002 | Erlass | Erstfassung | G 2002 512 |
+| 20.11.2018 | 01.01.2019 | § 1 Abs. 1 | geändert | G 2018-092 |
+| 20.11.2018 | 01.01.2019 | § 4 Abs. 1 | geändert | G 2018-092 |
+| 20.11.2018 | 01.01.2019 | § 6 Abs. 1 | geändert | G 2018-092 |
+| 20.11.2018 | 01.01.2019 | § 10 Abs. 1 | geändert | G 2018-092 |
+| 20.11.2018 | 01.01.2019 | § 14 Abs. 2 | geändert | G 2018-092 |
 
 [^1]: SRL Nr. 890
-[^2]: Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde in den §§ 1, 4, 6, 10 und 14 die Bezeichnung «kantonales Arbeitsamt» durch «Dienststelle Wirtschaft und Arbeit» ersetzt.
-[^3]: SR 837.0
-[^4]: SRL Nr. 40
-[^5]: Gemäss Änderung vom 5. Juni 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde die Bezeichnung «Bau-, Umwelt- und Wirtschaftsdepartement» durch «Gesundheits- und Sozialdepartement» ersetzt.
-[^6]: G 1996 164 (SRL Nr. 890b)
+[^2]: SR 837.0
+[^3]: SRL Nr. 40
+[^4]: Gemäss Änderung vom 5. Juni 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2008 (G 2007 177), wurde die Bezeichnung «Bau-, Umwelt- und Wirtschaftsdepartement» durch «Gesundheits- und Sozialdepartement» ersetzt.
+[^5]: G 1996 164 (SRL Nr. 890b)
