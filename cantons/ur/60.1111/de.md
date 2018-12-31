@@ -1,578 +1,344 @@
 ---
 jurisdiction: "UR"
 number: "60.1111"
-title: "KANTONALE LANDWIRTSCHAFTSVERORDNUNG"
+title: "Kantonale Landwirtschaftsverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/89444/de"
+version: "2019-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/60.1111/versions/751/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18059"
-format: "pdf"
+format: "lexwork"
 ---
 
 60.1111
-KANTONALE
-LANDWIRTSCHAFTSVERORDNUNG (KLWV)
-(vom 24. Mai 2000 1 ; Stand am 1. Januar 2014)
+
+Kantonale Landwirtschaftsverordnung
+
+(KLWV)
+
+Vom 24.05.2000 (Stand 01.01.2019)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 178 des Bundesgesetzes vom 29. April 1998 über die
-Landwirtschaft (LwG) 2 und Artikel 90 Absatz 2 der Kantonsverfassung
-(KV) 3 ,
+
+gestützt auf Artikel 178 des Bundesgesetzes vom 29. April 1998 über die Landwirtschaft (LwG, SR 910.1) und Artikel 90 Absatz 2 der Kantonsverfassung (RB 1.1101),
+
 beschliesst:
-1. Kapitel:
 
-GEGENSTAND UND ZWECK
+# 1 Gegenstand und Zweck
 
-Artikel 1
+###### Artikel 1 Gegenstand
 
-Gegenstand
+<sup>1</sup> Diese Verordnung vollzieht das Bundesrecht im Bereich der Landwirtschaft.
 
-1 Diese
+<sup>2</sup> Sie schafft die Grundlagen für ergänzende kantonale Massnahmen zur Förderung der Landwirtschaft.
 
-Verordnung vollzieht das Bundesrecht im Bereich der Landwirtschaft.
-2 Sie schafft die Grundlagen für ergänzende kantonale Massnahmen zur
-Förderung der Landwirtschaft.
-Artikel 2
+###### Artikel 2 Zweck
 
-Zweck
+<sup>1</sup> Diese Verordnung bezweckt, die Land- und Alpwirtschaft als Teil der urnerischen Volkswirtschaft zu stärken, günstige Rahmenbedingungen für ihre nachhaltige Entwicklung sicherzustellen und eine leistungsfähige, markt- und umweltgerechte Bewirtschaftung, insbesondere durch eigenständige Familienbetriebe, zu fördern.
 
-1 Diese Verordnung bezweckt, die Land- und Alpwirtschaft als Teil der urne-
+<sup>2</sup> Der Kanton trägt beim Vollzug dieser Verordnung den Anforderungen der Raumplanung, des Umwelt-, Natur- und Landschaftsschutzes sowie des Tierschutzes Rechnung. Die Massnahmen sind mit den Instrumenten der Regionalpolitik abzustimmen.
 
-rischen Volkswirtschaft zu stärken, günstige Rahmenbedingungen für ihre
-nachhaltige Entwicklung sicherzustellen und eine leistungsfähige, marktund umweltgerechte Bewirtschaftung, insbesondere durch eigenständige
-Familienbetriebe, zu fördern.
-2 Der Kanton trägt beim Vollzug dieser Verordnung den Anforderungen der
-Raumplanung, des Umwelt-, Natur- und Landschaftsschutzes sowie des
-Tierschutzes Rechnung. Die Massnahmen sind mit den Instrumenten der
-Regionalpolitik abzustimmen.
-Artikel 3
+###### Artikel 3 Aufgaben der Landwirtschaft
 
-Aufgaben der Landwirtschaft
+<sup>1</sup> Die Landwirtschaft hat neben der Produktion von gesunden Nahrungsmitteln einen Beitrag zur dezentralen Besiedlung, zur Erhaltung der natürlichen Lebensgrundlagen und zur Pflege der Kulturlandschaft zu leisten.
 
-Die Landwirtschaft hat neben der Produktion von gesunden Nahrungsmitteln einen Beitrag zur dezentralen Besiedlung, zur Erhaltung der natürlichen
-Lebensgrundlagen und zur Pflege der Kulturlandschaft zu leisten.
-___________
-1
-2
-3
+###### Artikel 4 Art der Förderung
 
-AB vom 2. Juni 2000
-SR 910.1
-RB 1.1101
+<sup>1</sup> Die Förderung der Landwirtschaft geschieht dadurch, dass der Kanton Finanzhilfen und Abgeltungen gewährt, aber auch, indem er Projekte anregt und begleitet, Beratungen gewährt, auf eine Zusammenarbeit mit verwandten Wirtschaftsbereichen hinwirkt oder in anderer Weise im Interesse der Landwirtschaft wirkt.
 
-1
+<sup>2</sup> Die Massnahmen des Kantons setzen eine zumutbare Selbsthilfe sowie Eigeninitiative und Eigenverantwortung voraus.
 
-60.1111
-Artikel 4
+# 2 Organisation und Zuständigkeiten
 
-Art der Förderung
+###### Artikel 5 Vollzugsorgane
 
-1 Die
+<sup>1</sup> Vollzugsorgane sind:
 
-Förderung der Landwirtschaft geschieht dadurch, dass der Kanton
-Finanzhilfen und Abgeltungen gewährt, aber auch, indem er Projekte anregt
-und begleitet, Beratungen gewährt, auf eine Zusammenarbeit mit verwandten Wirtschaftsbereichen hinwirkt oder in anderer Weise im Interesse der
-Landwirtschaft wirkt.
-2 Die Massnahmen des Kantons setzen eine zumutbare Selbsthilfe sowie
-Eigeninitiative und Eigenverantwortung voraus.
-2. Kapitel:
+- a) der Regierungsrat
+- b) die zuständige Direktion[^1]
+- c) das zuständige Amt[^2]
+- d) die Landwirtschaftskommission
 
-ORGANISATION UND ZUSTÄNDIGKEITEN
+###### Artikel 6 Regierungsrat
 
-Artikel 5
+<sup>1</sup> Der Regierungsrat übt die Oberaufsicht aus über den Vollzug der Landwirtschaftsgesetzgebung.
 
-Vollzugsorgane
+<sup>2</sup> Er erfüllt die Aufgaben, die ihm die Bundesgesetzgebung und diese Verordnung ausdrücklich übertragen.
 
-Vollzugsorgane sind:
-a) der Regierungsrat;
-b) die zuständige Direktion 4 ;
-c) das zuständige Amt 5 ;
-d) die Landwirtschaftskommission.
-Artikel 6
+<sup>3</sup> Der Regierungsrat kann mit Dritten Leistungsvereinbarungen zur Sicherstellung der veterinärmedizinischen Versorgung und zur Förderung der Landwirtschaft abschliessen. \*
 
-Regierungsrat
+###### Artikel 7 Zuständige Direktion
 
-1 Der Regierungsrat übt die Oberaufsicht aus über den Vollzug der Land-
+<sup>1</sup> Die zuständige Direktion[^3] übt die unmittelbare Aufsicht aus über den Vollzug der Landwirtschaftsgesetzgebung.
 
-wirtschaftsgesetzgebung.
-2 Er erfüllt die Aufgaben, die ihm die Bundesgesetzgebung und diese Ver-
+<sup>2</sup> Sie vertritt den Kanton in interkantonalen landwirtschaftlichen Institutionen und erfüllt die Aufgaben, die ihr diese Verordnung ausdrücklich überträgt.
 
-ordnung ausdrücklich übertragen.
-3 Der Regierungsrat kann mit Dritten Leistungsvereinbarungen zur Sicher-
+###### Artikel 8 Zuständiges Amt
 
-stellung der veterinärmedizinischen Versorgung und zur Förderung der
-Landwirtschaft abschliessen. 6
-Artikel 7
+<sup>1</sup> Das zuständige Amt[^4] vollzieht die Landwirtschaftsgesetzgebung.
 
-Zuständige Direktion
+<sup>2</sup> Es ist zuständig, soweit die Bundesgesetzgebung oder diese Verordnung nicht ausdrücklich ein anderes Organ als zuständig erklärt.
 
-1 Die zuständige Direktion 7 übt die unmittelbare Aufsicht aus über den Voll-
+###### Artikel 9 Landwirtschaftskommission
 
-zug der Landwirtschaftsgesetzgebung.
-2 Sie vertritt den Kanton in interkantonalen landwirtschaftlichen Institutionen
-und erfüllt die Aufgaben, die ihr diese Verordnung ausdrücklich überträgt.
+<sup>1</sup> Der Regierungsrat setzt eine Landwirtschaftskommission ein. Der Vorsteher oder die Vorsteherin der zuständigen Direktion[^5] übernimmt von Amtes wegen das Präsidium.
 
-___________
-4
+<sup>2</sup> … \*
 
-Volkswirtschaftsdirektion; siehe Organisationsreglement (RB 2.3322).
-Amt für Landwirtschaft; siehe Organisationsreglement (RB 2.3322).
-6
-Eingefügt durch LRB vom 19. November 2014, in Kraft gesetzt auf den 1. Januar 2014
-(AB vom 28. November 2014).
-7
-Volkswirtschaftsdirektion; siehe Organisationsreglement (RB 2.3322).
-5
+<sup>3</sup> Sie berät den Regierungsrat in Landwirtschaftsfragen, insbesondere im Zusammenhang mit dem Strukturleitbild.
 
-2
+###### Artikel 10 Mitwirkung der Korporationen, Dritter und anderer Kantone
 
-60.1111
-Artikel 8
+<sup>1</sup> Der Regierungsrat kann die Korporationen, Dritte oder andere Kantone zum Vollzug dieser Verordnung beiziehen.
 
-Zuständiges Amt
+<sup>2</sup> Zu diesem Zweck kann er mit diesen Vereinbarungen treffen und die damit verbundenen Ausgaben beschliessen.
 
-1 Das zuständige Amt 8 vollzieht die Landwirtschaftsgesetzgebung.
-2 Es ist zuständig, soweit die Bundesgesetzgebung oder diese Verordnung
+# 3 Produktion, Qualität und Absatz
 
-nicht ausdrücklich ein anderes Organ als zuständig erklärt.
-Artikel 9
+###### Artikel 11 Beiträge an innovative Projekte
 
-Landwirtschaftskommission
+<sup>1</sup> Der Regierungsrat kann im Rahmen der bewilligten Kredite an innovative Projekte befristete Beiträge leisten. Namentlich können nachhaltige Vorhaben für Anbau, Herstellung und Vermarktung innovativer Produkte sowie besonders umwelt- und tiergerechte Bewirtschaftungsmethoden gefördert werden. Er kann Erwerbskombinationen sowie Projekte mit der Zielsetzung, neue Wege einer multifunktionalen Landwirtschaft zu finden, fördern.
 
-1 Der Regierungsrat setzt eine Landwirtschaftskommission ein. Der Vorste-
+###### Artikel 12 Tierzucht
 
-her oder die Vorsteherin der zuständigen Direktion 9 übernimmt von Amtes
-wegen das Präsidium.
-2 … 10
-3 Sie berät den Regierungsrat in Landwirtschaftsfragen, insbesondere im
-Zusammenhang mit dem Strukturleitbild.
-Artikel 10
+<sup>1</sup> … \*
 
-Mitwirkung der Korporationen, Dritter und anderer Kantone
+<sup>2</sup> Der Kanton kann Organisationen, die eine kantonale Viehausstellung für Nutztiere durchführen, Beiträge leisten.
 
-1 Der
+<sup>3</sup> Im Interesse der Tierzucht kann der Kanton weitere Massnahmen anordnen, treffen oder unterstützen.
 
-Regierungsrat kann die Korporationen, Dritte oder andere Kantone
-zum Vollzug dieser Verordnung beiziehen.
-2 Zu diesem Zweck kann er mit diesen Vereinbarungen treffen und die damit
-verbundenen Ausgaben beschliessen.
-3. Kapitel:
+###### Artikel 13 Pflanzenschutz und weitere Hilfsaktionen
 
-PRODUKTION, QUALITÄT UND ABSATZ
+<sup>1</sup> Im Rahmen des Bundesrechts trifft der Kanton Massnahmen zur Überwachung und Bekämpfung von Krankheiten und Schädlingen. Nötigenfalls kann er weitere Massnahmen anordnen, treffen oder unterstützen. Er beachtet dabei, dass das biologische und ökologische Gleichgewicht erhalten bleibt.
 
-Artikel 11
+<sup>2</sup> Der Kanton kann Hilfsaktionen unterstützen oder durchführen, sofern die stark betroffenen Landwirtschaftsbetriebe als Folge von Trockenheit, Schädlingsbefall oder anderer natürlicher Einflüsse oder Ereignisse unter ausserordentlichem Futtermangel leiden; ausgenommen sind versicherbare Schäden.
 
-Beiträge an innovative Projekte
+<sup>3</sup> Der Kanton unterhält eine Fachstelle für Pflanzenschutz.
 
-Der Regierungsrat kann im Rahmen der bewilligten Kredite an innovative
-Projekte befristete Beiträge leisten. Namentlich können nachhaltige Vorhaben für Anbau, Herstellung und Vermarktung innovativer Produkte sowie
-besonders umwelt- und tiergerechte Bewirtschaftungsmethoden gefördert
-werden. Er kann Erwerbskombinationen sowie Projekte mit der Zielsetzung,
-neue Wege einer multifunktionalen Landwirtschaft zu finden, fördern.
-Artikel 12
+###### Artikel 14 Duldungspflicht
 
-Tierzucht
+<sup>1</sup> Der Regierungsrat regelt das Verfahren über die Duldungspflicht zur Bewirtschaftung von Brachland.
 
-1 ... 11
-2 Der Kanton kann Organisationen, die eine kantonale Viehausstellung für
+<sup>2</sup> Vor dem Entscheid sind der Grundeigentümer bzw. die Grundeigentümerin und die Gemeinde anzuhören.
 
-Nutztiere durchführen, Beiträge leisten.
-___________
-8
+###### Artikel 15 Qualitätsförderung
 
-Amt für Landwirtschaft; siehe Organisationsreglement (RB 2.3322).
-Volkswirtschaftsdirektion; siehe Organisationsreglement (RB 2.3322).
-Aufgehoben durch LRB vom 24. September 2007, in Kraft gesetzt auf den 1. Januar
-2008 (AB vom 5. Oktober 2007).
-11
-Aufgehoben durch LRB vom 24. September 2007, in Kraft gesetzt auf den 1. Januar
-2008 (AB vom 5. Oktober 2007).
-9
+<sup>1</sup> Im Rahmen der bundesrechtlichen Vorgaben unterstützt der Kanton Qualitätsförderung und Qualitätssicherung.
 
-10
+<sup>2</sup> Er kann weitere Massnahmen zur Qualitätsverbesserung von landwirtschaftlichen Produkten unterstützen.
 
-3
+###### Artikel 16 Absatzförderung
 
-60.1111
-3 Im Interesse der Tierzucht kann der Kanton weitere Massnahmen anord-
+<sup>1</sup> Der Kanton unterstützt Marktentlastungsmassnahmen, soweit der Bund eine finanzielle Leistung erbringt und diese eine kantonale Leistung voraussetzt.
 
-nen, treffen oder unterstützen.
-Artikel 13
+<sup>2</sup> Der Kanton kann weitere Massnahmen zur Absatzförderung unterstützen.
 
-Pflanzenschutz und weitere Hilfsaktionen
+# 3a Erhalt und Förderung der Biodiversität und der Landschaftsqualität \*
 
-1 Im Rahmen des Bundesrechts trifft der Kanton Massnahmen zur Überwa-
+###### Artikel 16a \* Biodiversität und Landschaftsqualität
 
-chung und Bekämpfung von Krankheiten und Schädlingen. Nötigenfalls
-kann er weitere Massnahmen anordnen, treffen oder unterstützen. Er beachtet dabei, dass das biologische und ökologische Gleichgewicht erhalten
-bleibt.
-2 Der Kanton kann Hilfsaktionen unterstützen oder durchführen, sofern die
-stark betroffenen Landwirtschaftsbetriebe als Folge von Trockenheit, Schädlingsbefall oder anderer natürlicher Einflüsse oder Ereignisse unter ausserordentlichem Futtermangel leiden; ausgenommen sind versicherbare Schäden.
-3 Der Kanton unterhält eine Fachstelle für Pflanzenschutz.
-Artikel 14
+<sup>1</sup> Der Kanton unterstützt Massnahmen zum Erhalt und zur Förderung der Biodiversität und der Landschaftsqualität. Dazu beteiligt er sich insbesondere mit Beiträgen im Rahmen der Direktzahlungsverordnung (DZV, SR 910.13).
 
-Duldungspflicht
+<sup>2</sup> Der Regierungsrat bestimmt die Einzelheiten in einem Reglement.
 
-1 Der Regierungsrat regelt das Verfahren über die Duldungspflicht zur Be-
+# 4 Investitionshilfe (Strukturverbesserungsmassnahmen)
 
-wirtschaftung von Brachland.
-2 Vor dem Entscheid sind der Grundeigentümer bzw. die Grundeigentüme-
+###### Artikel 17 Strukturleitbild
 
-rin und die Gemeinde anzuhören.
-Artikel 15
+<sup>1</sup> Der Regierungsrat erstellt ein Strukturleitbild, das in regelmässigen Abständen der Entwicklung angepasst wird.
 
-Qualitätsförderung
+<sup>2</sup> Das Strukturleitbild zeigt auf, welche Betriebstypen mit Investitionshilfen gefördert werden sollen. Es berücksichtigt dabei die landwirtschaftlichen Entwicklungsmöglichkeiten und die wirtschaftlichen Rahmenbedingungen. Zudem bestimmt es, unter welchen Voraussetzungen auch Nebenerwerbsbetriebe im Sinne von Artikel 89 Absatz 2 des Bundesgesetzes über die Landwirtschaft unterstützt werden.
 
-1 Im Rahmen der bundesrechtlichen Vorgaben unterstützt der Kanton Quali-
+###### Artikel 18 Gegenstand und Art der Investitionshilfe
 
-tätsförderung und Qualitätssicherung.
-kann weitere Massnahmen zur Qualitätsverbesserung von landwirtschaftlichen Produkten unterstützen.
+<sup>1</sup> Gegenstand der Investitionshilfe sind Massnahmen, die zur Verbesserung der landwirtschaftlichen Strukturen beitragen, namentlich bei:
 
-2 Er
+- a) Ökonomiegebäuden
+- b) Alpgebäuden
+- c) Erschliessungsanlagen, wie Wege und Seilbahnen
+- d) Wasserversorgungen
+- e) Gesamtmeliorationen und Landumlegungen
+- f) Wohnbauten
 
-Artikel 16
-1 Der
+<sup>2</sup> … \*
 
-Absatzförderung
+###### Artikel 19 Investitionshilfe mit Bundesbeteiligung
 
-Kanton unterstützt Marktentlastungsmassnahmen, soweit der Bund
-eine finanzielle Leistung erbringt und diese eine kantonale Leistung voraussetzt.
-2 Der Kanton kann weitere Massnahmen zur Absatzförderung unterstützen.
+<sup>1</sup> Der Kanton fördert Strukturverbesserungsmassnahmen im Sinne des Bundesrechts, soweit der Bund eine finanzielle Leistung erbringt und hiefür eine kantonale Leistung voraussetzt. \*
 
-4
+<sup>2</sup> Die Bedingungen und Auflagen, die der Bund für seine Leistung verfügt, gelten auch für die Leistung des Kantons. Die entscheidende Instanz kann weitere Bedingungen und Auflagen verfügen.
 
-60.1111
-3a. Kapitel:
+###### Artikel 20 Investitionshilfe ohne Bundesbeteiligung
 
-ERHALT UND FÖRDERUNG DER BIODIVERSITÄT
-UND DER LANDSCHAFTSQUALITÄT 12
+<sup>1</sup> Der Kanton kann Investitionshilfen auch ohne Bundesbeteiligung leisten, sofern:
 
-Artikel 16a 13 Biodiversität und Landschaftsqualität
-1 Der Kanton unterstützt Massnahmen zum Erhalt und zur Förderung der
+- a) das zu unterstützende Projekt dem Strukturleitbild entspricht und wirtschaftlich konzipiert ist
+- b) die Massnahme notwendig ist, um einen oder mehrere gut strukturierte Land- oder Alpwirtschaftsbetriebe zu erhalten
+- c) die Bauherrschaft durch die Massnahme ausserordentlich belastet wird
+- d) die Bauherrschaft sich angemessen an den Kosten beteiligt
 
-Biodiversität und der Landschaftsqualität. Dazu beteiligt er sich insbesondere mit Beiträgen im Rahmen der Direktzahlungsverordnung (DZV) 14 .
-2 Der Regierungsrat bestimmt die Einzelheiten in einem Reglement.
-4. Kapitel:
+<sup>2</sup> Die entscheidende Instanz kann geeignete Bedingungen und Auflagen verfügen. \*
 
-INVESTITIONSHILFE
-(STRUKTURVERBESSERUNGSMASSNAHMEN)
+###### Artikel 21 Bodenverbesserungsgenossenschaften und Güterzusammenlegungen
 
-Artikel 17
+<sup>1</sup> Für die öffentlich-rechtlichen Bodenverbesserungsgenossenschaften und für die Güterzusammenlegungen bleiben die Bestimmungen der Verordnung über die öffentlich-rechtliche Bodenverbesserungsgenossenschaft (RB 9.3616) vorbehalten.
 
-Strukturleitbild
+# 5 Betriebshilfe
 
-1 Der
+###### Artikel 22
 
-Regierungsrat erstellt ein Strukturleitbild, das in regelmässigen Abständen der Entwicklung angepasst wird.
-2 Das Strukturleitbild zeigt auf, welche Betriebstypen mit Investitionshilfen
-gefördert werden sollen. Es berücksichtigt dabei die landwirtschaftlichen
-Entwicklungsmöglichkeiten und die wirtschaftlichen Rahmenbedingungen.
-Zudem bestimmt es, unter welchen Voraussetzungen auch Nebenerwerbsbetriebe im Sinne von Artikel 89 Absatz 2 des Bundesgesetzes über die
-Landwirtschaft unterstützt werden.
-Artikel 18
+<sup>1</sup> Der Kanton fördert die Betriebshilfe in Form von zinslosen Darlehen nach dem Bundesrecht.
 
-Gegenstand und Art der Investitionshilfe
+# 5a Finanzhilfen \*
 
-1 Gegenstand der Investitionshilfe sind Massnahmen, die zur Verbesserung
+###### Artikel 22a \* Form und Höhe
 
-der landwirtschaftlichen Strukturen beitragen, namentlich bei:
-a) Ökonomiegebäuden;
-b) Alpgebäuden;
-c) Erschliessungsanlagen, wie Wege und Seilbahnen;
-d) Wasserversorgungen;
-e) Gesamtmeliorationen und Landumlegungen;
-f) Wohnbauten.
-2 ... 15
-___________
-12
+<sup>1</sup> Der Regierungsrat schliesst mit dem Bund Programmvereinbarungen ab.
 
-Fassung gemäss LRB vom 19. November 2014, in Kraft gesetzt auf den 1. Januar 2014
-(AB vom 28. November 2014).
-13
-Fassung gemäss LRB vom 19. November 2014, in Kraft gesetzt auf den 1. Januar 2014
-(AB vom 28. November 2014).
-14
-SR 910.13
-15
-Aufgehoben durch LRB vom 24. September 2007, in Kraft gesetzt auf den
-1. Januar 2008 (AB vom 5. Oktober 2007).
+<sup>2</sup> Der Kanton unterstützt Strukturverbesserungs- und Betriebshilfemassnahmen, indem er betroffenen Gemeinden oder Personen Beiträge oder Darlehen gewährt.
 
-5
+<sup>3</sup> Die Höhe der Finanzhilfe richtet sich bei Investitionshilfen nach der Wirksamkeit der Massnahmen im Interesse der Strukturverbesserung und nach der wirtschaftlichen Situation der Bauherrschaft. Bei Betriebshilfen sind die Verhältnisse im Einzelfall und das öffentliche Interesse an der Massnahme entscheidend.
 
-60.1111
-Artikel 19
+###### Artikel 22b \* Zuständigkeit
 
-Investitionshilfe mit Bundesbeteiligung
+<sup>1</sup> Die Landwirtschaftskommission entscheidet im Rahmen der bewilligten Kredite über Finanzhilfen nach dieser Verordnung.
 
-1 Der
+<sup>2</sup> Sie stellt dem Regierungsrat Antrag, wenn es gilt, Programmvereinbarungen mit dem Bund abzuschliessen.
 
-Kanton fördert Strukturverbesserungsmassnahmen im Sinne des
-Bundesrechts, soweit der Bund eine finanzielle Leistung erbringt und hiefür
-eine kantonale Leistung voraussetzt. 16
-2 Die Bedingungen und Auflagen, die der Bund für seine Leistung verfügt,
-gelten auch für die Leistung des Kantons. Die entscheidende Instanz kann
-weitere Bedingungen und Auflagen verfügen.
-Artikel 20
+# 6 Aus- und Weiterbildung, Beratung
 
-Investitionshilfe ohne Bundesbeteiligung
+###### Artikel 23 Berufsbildung
 
-1 Der Kanton kann Investitionshilfen auch ohne Bundesbeteiligung leisten,
+<sup>1</sup> Die Berufsbildung richtet sich nach der Verordnung über die landwirtschaftliche Ausbildung (RB 60.1121).
 
-sofern:
-a) das zu unterstützende Projekt dem Strukturleitbild entspricht und wirtschaftlich konzipiert ist;
-b) die Massnahme notwendig ist, um einen oder mehrere gut strukturierte
-Land- oder Alpwirtschaftsbetriebe zu erhalten;
-c) die Bauherrschaft durch die Massnahme ausserordentlich belastet wird;
-d) die Bauherrschaft sich angemessen an den Kosten beteiligt.
-2 Die entscheidende Instanz kann geeignete Bedingungen und Auflagen
-verfügen. 17
-Artikel 21
+###### Artikel 24 Beratung und Weiterbildung
 
-Bodenverbesserungsgenossenschaften und
-Güterzusammenlegungen
+<sup>1</sup> Die zuständige Direktion[^6] sorgt für die Beratung nach Artikel 136 des Bundesgesetzes über die Landwirtschaft. Dabei fördert sie insbesondere:
 
-Für die öffentlich-rechtlichen Bodenverbesserungsgenossenschaften und für
-die Güterzusammenlegungen bleiben die Bestimmungen der Verordnung
-über die öffentlich-rechtliche Bodenverbesserungsgenossenschaft 18 vorbehalten.
-5. Kapitel:
+- a) die betriebswirtschaftlichen, technischen, ökologischen, tierschützerischen und sozialen Kenntnisse und Fähigkeiten in der Landwirtschaft und in der bäuerlichen Hauswirtschaft
+- b) die Umsetzung der Massnahmen nach Bundesrecht
+- c) Projekte zur Weiterentwicklung einer multifunktionalen Landwirtschaft und der bäuerlichen Hauswirtschaft
 
-BETRIEBSHILFE
+<sup>2</sup> Der Kanton unterstützt die Weiterbildung, insbesondere indem er Kurse, Vorträge und ähnliche Veranstaltungen selbst organisiert und durchführt oder Dritte dabei unterstützt.
 
-Artikel 22
-Der Kanton fördert die Betriebshilfe in Form von zinslosen Darlehen nach
-dem Bundesrecht.
+# 7 Boden-, Pacht- und Arbeitsrecht
 
-___________
-16
+###### Artikel 25 Bodenrecht
 
-Fassung gemäss LRB vom 24. September 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 5. Oktober 2007).
-17
-Fassung gemäss LRB vom 24. September 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 5. Oktober 2007).
-18
-RB 9.3616
+<sup>1</sup> Der Regierungsrat bestimmt die Zuständigkeiten und das Verfahren für den Vollzug des Bundesgesetzes über das bäuerliche Bodenrecht (BGBB), soweit die Kantone hiefür zuständig sind.
 
-6
+###### Artikel 25a \* Landwirtschaftliche Gewerbe
 
-60.1111
-5a Kapitel:
+<sup>1</sup> Als landwirtschaftliche Gewerbe im Sinne von Artikel 5 Buchstabe a des Bundesgesetzes über das bäuerliche Bodenrecht (BGBB, SR 211.412.11) gelten landwirtschaftliche Betriebe, die mindestens ein Arbeitsaufkommen von 0.8 Standardarbeitskräften (SAK) aufweisen.
 
-FINANZHILFEN 19
+<sup>2</sup> Für die Berechnung des erforderlichen Arbeitsaufkommens in SAK gelten die Faktoren gemäss Artikel 2a der Verordnung über das bäuerliche Bodenrecht (VBB, SR 211.412.110).
 
-Artikel 22a 20 Form und Höhe
-1 Der Regierungsrat schliesst mit dem Bund Programmvereinbarungen ab.
-2 Der
+###### Artikel 26 Pachtrecht
 
-Kanton unterstützt Strukturverbesserungs- und Betriebshilfemassnahmen, indem er betroffenen Gemeinden oder Personen Beiträge oder
-Darlehen gewährt.
-3 Die Höhe der Finanzhilfe richtet sich bei Investitionshilfen nach der Wirksamkeit der Massnahmen im Interesse der Strukturverbesserung und nach
-der wirtschaftlichen Situation der Bauherrschaft. Bei Betriebshilfen sind die
-Verhältnisse im Einzelfall und das öffentliche Interesse an der Massnahme
-entscheidend.
-Artikel 22b 21 Zuständigkeit
-1 Die
+<sup>1</sup> Das landwirtschaftliche Pachtrecht richtet sich nach der Verordnung zum Bundesgesetz über die landwirtschaftliche Pacht (LPV, RB 60.4111).
 
-Landwirtschaftskommission entscheidet im Rahmen der bewilligten
-Kredite über Finanzhilfen nach dieser Verordnung.
-2 Sie stellt dem Regierungsrat Antrag, wenn es gilt, Programmvereinbarungen mit dem Bund abzuschliessen.
-6. Kapitel:
+###### Artikel 27 Normalarbeitsvertrag nach Artikel 359 OR (SR 210)
 
-AUS- UND WEITERBILDUNG, BERATUNG
+<sup>1</sup> Der Regierungsrat regelt das landwirtschaftliche Arbeitsverhältnis durch einen Normalarbeitsvertrag (RB 20.1321).
 
-Artikel 23
+# 8 Finanzielle Bestimmungen und Auflagen
 
-Berufsbildung
+###### Artikel 28 Bereitstellung der finanziellen Mittel
 
-Die Berufsbildung richtet sich nach der Verordnung über die landwirtschaftliche Ausbildung 22 .
-Artikel 24
+<sup>1</sup> Alle finanziellen Aufwändungen nach dieser Verordnung unterliegen den verfassungsmässigen Finanzkompetenzen.
 
-Beratung und Weiterbildung
+<sup>2</sup> Im Rahmen der bewilligten Kredite beschliesst der Regierungsrat über die Zusicherung und die Auszahlung der Beiträge, soweit diese Verordnung hiefür nicht ein anderes Organ zuständig erklärt. Er kann diese Befugnis in einem Reglement der zuständigen Direktion[^7] oder dem zuständigen Amt[^8] delegieren.
 
-zuständige Direktion 23 sorgt für die Beratung nach Artikel 136 des
-Bundesgesetzes über die Landwirtschaft. Dabei fördert sie insbesondere:
-a) die betriebswirtschaftlichen, technischen, ökologischen, tierschützerischen und sozialen Kenntnisse und Fähigkeiten in der Landwirtschaft
-und in der bäuerlichen Hauswirtschaft;
-b) die Umsetzung der Massnahmen nach Bundesrecht;
-1 Die
+###### Artikel 29 Rückerstattung
 
-___________
-19
+<sup>1</sup> Wer durch unwahre oder unvollständige Angaben oder auf andere Weise die unrechtmässige Ausrichtung von öffentlichen Mitteln erwirkt hat oder wer verfügte Auflagen missachtet, muss den entsprechenden Betrag zurückerstatten.
 
-Eingefügt durch LRB vom 24. September 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 5. Oktober 2007).
-20
-Eingefügt durch LRB vom 24. September 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 5. Oktober 2007).
-21
-Eingefügt durch LRB vom 24. September 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 5. Oktober 2007).
-22
-RB 60.1121
-23
-Volkswirtschaftsdirektion; siehe Organisationsreglement (RB 2.3322).
+###### Artikel 30 Einsichts- und Zutrittsrecht
 
-7
+<sup>1</sup> Wer öffentliche Mittel nach dieser Verordnung beansprucht oder erhalten hat, hat den zuständigen Behörden alle erforderlichen Unterlagen offenzulegen und Kontrollen auf dem Betrieb und im Feld zuzulassen.
 
-60.1111
-c) Projekte zur Weiterentwicklung einer multifunktionalen Landwirtschaft
-und der bäuerlichen Hauswirtschaft.
-2 Der Kanton unterstützt die Weiterbildung, insbesondere indem er Kurse,
-Vorträge und ähnliche Veranstaltungen selbst organisiert und durchführt
-oder Dritte dabei unterstützt.
-7. Kapitel:
+###### Artikel 31 Rechtsanspruch
 
-BODEN-, PACHT- UND ARBEITSRECHT
+<sup>1</sup> Niemand hat einen Rechtsanspruch auf finanzielle Unterstützung nach dieser Verordnung.
 
-Artikel 25
+# 9 Gebühren, Rechtspflege
 
-Bodenrecht
+###### Artikel 32 Gebühren
 
-Der Regierungsrat bestimmt die Zuständigkeiten und das Verfahren für den
-Vollzug des Bundesgesetzes über das bäuerliche Bodenrecht (BGBB), soweit die Kantone hiefür zuständig sind.
-Artikel 26
+<sup>1</sup> Die Gebühren, die beim Vollzug dieser Verordnung erhoben werden, richten sich nach der Gebührenverordnung (RB 3.2512) und nach dem Gebührenreglement (RB 3.2521).
 
-Pachtrecht
+###### Artikel 33 Rechtspflege
 
-Das landwirtschaftliche Pachtrecht richtet sich nach der Verordnung zum
-Bundesgesetz über die landwirtschaftliche Pacht (LPV) 24 .
-Artikel 27
+<sup>1</sup> Verfügungen nach dieser Verordnung können entsprechend den Bestimmungen der Verordnung über die Verwaltungsrechtspflege (RB 2.2345) angefochten werden.
 
-Normalarbeitsvertrag nach Artikel 359 OR 25
+<sup>2</sup> Die Strafrechtspflege richtet sich nach Artikel 92 der Verordnung über die Verwaltungsrechtspflege (RB 2.2345) und den Bestimmungen der ordentlichen Strafrechtspflege (RB 2.3221, RB 3.9222).
 
-Der Regierungsrat regelt das landwirtschaftliche Arbeitsverhältnis durch
-einen Normalarbeitsvertrag 26 .
-8. Kapitel:
+# 10 Schlussbestimmungen
 
-FINANZIELLE BESTIMMUNGEN UND AUFLAGEN
+###### Artikel 34 Ausführungsrecht
 
-Artikel 28
+<sup>1</sup> Der Regierungsrat erlässt ein Reglement, das diese Verordnung näher ausführt.
 
-Bereitstellung der finanziellen Mittel
+###### Artikel 35 Aufhebung bisherigen Rechts
 
-1 Alle finanziellen Aufwändungen nach dieser Verordnung unterliegen den
+<sup>1</sup> Es werden aufgehoben:
 
-verfassungsmässigen Finanzkompetenzen.
-2 Im Rahmen der bewilligten Kredite beschliesst der Regierungsrat über die
+- a) die Verordnung vom 26. Mai 1982 über die Beitragsleistungen des Kantons an Alp- und Bodenverbesserungen
+- b) die Verordnung vom 27. Mai 1963 über die landwirtschaftliche Kreditkasse Uri
+- c) die Verordnung vom 16. November 1983 über die Förderung der Viehwirtschaft
 
-Zusicherung und die Auszahlung der Beiträge, soweit diese Verordnung
-hiefür nicht ein anderes Organ zuständig erklärt. Er kann diese Befugnis in
-einem Reglement der zuständigen Direktion 27 oder dem zuständigen Amt 28
-delegieren.
-Artikel 29
+###### Artikel 36 Änderung bisherigen Rechts[^9]
 
-Rückerstattung
+###### Artikel 37 Referendum und Inkrafttreten
 
-Wer durch unwahre oder unvollständige Angaben oder auf andere Weise
-die unrechtmässige Ausrichtung von öffentlichen Mitteln erwirkt hat oder wer
-___________
-24
+<sup>1</sup> Diese Verordnung unterliegt dem fakultativen Referendum.
 
-RB 60.4111
-SR 220
-26
-RB 20.1321
-27
-Volkswirtschaftsdirektion; siehe Organisationsreglement (RB 2.3322).
-28
-Amt für Landwirtschaft; siehe Organisationsreglement (RB 2.3322).
-25
+<sup>2</sup> Der Regierungsrat bestimmt, wann sie in Kraft tritt[^10]. Sie ist dem Eidgenössischen Volkswirtschaftsdepartement zur Kenntnis zu bringen (SR 910.1).
 
-8
+AB 02.06.2000
 
-60.1111
-verfügte Auflagen missachtet, muss den entsprechenden Betrag zurückerstatten.
-Artikel 30
+# Änderungstabelle - Nach Beschluss
 
-Einsichts- und Zutrittsrecht
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 24.05.2000 | 01.10.2000 | Erlass | Erstfassung | AB 02.06.2000 |
+| 24.09.2007 | 01.01.2008 | Artikel 9 Abs. 2 | aufgehoben | AB 05.10.2007 |
+| 24.09.2007 | 01.01.2008 | Artikel 12 Abs. 1 | aufgehoben | AB 05.10.2007 |
+| 24.09.2007 | 01.01.2008 | Artikel 18 Abs. 2 | aufgehoben | AB 05.10.2007 |
+| 24.09.2007 | 01.01.2008 | Artikel 19 Abs. 1 | geändert | AB 05.10.2007 |
+| 24.09.2007 | 01.01.2008 | Artikel 20 Abs. 2 | geändert | AB 05.10.2007 |
+| 24.09.2007 | 01.01.2008 | Titel 5a | eingefügt | AB 05.10.2007 |
+| 24.09.2007 | 01.01.2008 | Artikel 22a | eingefügt | AB 05.10.2007 |
+| 24.09.2007 | 01.01.2008 | Artikel 22b | eingefügt | AB 05.10.2007 |
+| 19.11.2014 | 01.01.2014 | Artikel 6 Abs. 3 | eingefügt | AB 28.11.2014 |
+| 19.11.2014 | 01.01.2014 | Titel 3a | geändert | AB 28.11.2014 |
+| 19.11.2014 | 01.01.2014 | Artikel 16a | totalrevidiert | AB 28.11.2014 |
+| 14.11.2018 | 01.01.2019 | Artikel 25a | eingefügt | AB 23.11.2018 |
 
-Wer öffentliche Mittel nach dieser Verordnung beansprucht oder erhalten
-hat, hat den zuständigen Behörden alle erforderlichen Unterlagen offenzulegen und Kontrollen auf dem Betrieb und im Feld zuzulassen.
-Artikel 31
+# Änderungstabelle - Nach Artikel
 
-Rechtsanspruch
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 24.05.2000 | 01.10.2000 | Erstfassung | AB 02.06.2000 |
+| Artikel 6 Abs. 3 | 19.11.2014 | 01.01.2014 | eingefügt | AB 28.11.2014 |
+| Artikel 9 Abs. 2 | 24.09.2007 | 01.01.2008 | aufgehoben | AB 05.10.2007 |
+| Artikel 12 Abs. 1 | 24.09.2007 | 01.01.2008 | aufgehoben | AB 05.10.2007 |
+| Titel 3a | 19.11.2014 | 01.01.2014 | geändert | AB 28.11.2014 |
+| Artikel 16a | 19.11.2014 | 01.01.2014 | totalrevidiert | AB 28.11.2014 |
+| Artikel 18 Abs. 2 | 24.09.2007 | 01.01.2008 | aufgehoben | AB 05.10.2007 |
+| Artikel 19 Abs. 1 | 24.09.2007 | 01.01.2008 | geändert | AB 05.10.2007 |
+| Artikel 20 Abs. 2 | 24.09.2007 | 01.01.2008 | geändert | AB 05.10.2007 |
+| Titel 5a | 24.09.2007 | 01.01.2008 | eingefügt | AB 05.10.2007 |
+| Artikel 22a | 24.09.2007 | 01.01.2008 | eingefügt | AB 05.10.2007 |
+| Artikel 22b | 24.09.2007 | 01.01.2008 | eingefügt | AB 05.10.2007 |
+| Artikel 25a | 14.11.2018 | 01.01.2019 | eingefügt | AB 23.11.2018 |
 
-Niemand hat einen Rechtsanspruch auf finanzielle Unterstützung nach dieser Verordnung.
-9. Kapitel:
-
-GEBÜHREN, RECHTSPFLEGE
-
-Artikel 32
-
-Gebühren
-
-Die Gebühren, die beim Vollzug dieser Verordnung erhoben werden, richten
-sich nach der Gebührenverordnung 29 und nach dem Gebührenreglement 30 .
-Artikel 33
-
-Rechtspflege
-
-1 Verfügungen nach dieser Verordnung können entsprechend den Bestim-
-
-mungen der Verordnung über die Verwaltungsrechtspflege 31 angefochten
-werden.
-2 Die Strafrechtspflege richtet sich nach Artikel 92 der Verordnung über die
-Verwaltungsrechtspflege 32 und den Bestimmungen der ordentlichen Strafrechtspflege 33 .
-10. Kapitel:
-
-SCHLUSSBESTIMMUNGEN
-
-Artikel 34
-
-Ausführungsrecht
-
-Der Regierungsrat erlässt ein Reglement, das diese Verordnung näher ausführt.
-
-___________
-29
-
-RB 3.2512
-RB 3.2521
-31
-RB 2.2345
-32
-RB 2.2345
-33
-RB 2.3221; 3.9222
-30
-
-9
-
-60.1111
-Artikel 35
-
-Aufhebung bisherigen Rechts
-
-Es werden aufgehoben:
-a) die Verordnung vom 26. Mai 1982 über die Beitragsleistungen des Kantons an Alp- und Bodenverbesserungen;
-b) die Verordnung vom 27. Mai 1963 über die landwirtschaftliche Kreditkasse Uri;
-c) die Verordnung vom 16. November 1983 über die Förderung der Viehwirtschaft.
-Artikel 36
-...
-
-Änderung bisherigen Rechts
-
-34
-
-Artikel 37
-
-Referendum und Inkrafttreten
-
-1 Diese Verordnung unterliegt dem fakultativen Referendum.
-2 Der Regierungsrat bestimmt, wann sie in Kraft tritt 35 . Sie ist dem Eidgenössischen Volkswirtschaftsdepartement zur Kenntnis zu bringen 36 .
-
-Im Namen des Landrates
-Der Präsident: Josef Gisler-Gamma
-Der Kanzleidirektor: Dr. Peter Huber
-
-___________
-34
-
-Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
-Vom Regierungsrat in Kraft gesetzt auf den 1. Oktober 2000
-(AB vom 22. September 2000).
-36
-Art. 172 Abs. 2 LwG (SR 910.1)
-35
-
-10
+[^1]: Volkswirtschaftsdirektion; siehe Organisationsreglement (RB 2.3322).
+[^2]: Amt für Landwirtschaft; siehe Organisationsreglement (RB 2.3322).
+[^3]: Volkswirtschaftsdirektion; siehe Organisationsreglement (RB 2.3322).
+[^4]: Amt für Landwirtschaft; siehe Organisationsreglement (RB 2.3322).
+[^5]: Volkswirtschaftsdirektion; siehe Organisationsreglement (RB 2.3322).
+[^6]: Volkswirtschaftsdirektion; siehe Organisationsreglement (RB 2.3322).
+[^7]: Volkswirtschaftsdirektion; siehe Organisationsreglement (RB 2.3322).
+[^8]: Amt für Landwirtschaft; siehe Organisationsreglement (RB 2.3322).
+[^9]: Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
+[^10]: Vom Regierungsrat in Kraft gesetzt auf den 1. Oktober 2000 (AB vom 22. September 2000).
