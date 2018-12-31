@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.511"
 title: "Verordnung über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/1858/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/1860/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/702"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einrichtungen für Menschen mit besonderen
 Betreuungsbedürfnissen (Betreuungsverordnung)
-Vom 8. November 2006 (Stand 1. Januar 2018)
+Vom 8. November 2006 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 2 Abs. 2, 3 Abs. 3, 8 Abs. 3, 10 Abs. 2, 11 Abs. 1, 13, 17 Abs. 2,
@@ -26,6 +26,8 @@ Invalidenversicherung (EG AHVG/IVG) vom 15. März 1994 4) sowie § 2 des
 Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November
 1977 5), *
 beschliesst:
+
+1. Allgemeine Bestimmungen
 
 1)
 2)
@@ -46,10 +48,10 @@ AGS 2006 S. 193
 
 428.511
 
-1. Allgemeine Bestimmungen
 1.1. Einrichtungen für Kinder, Jugendliche und junge Erwachsene
 § 1
 Ambulatorien für besondere Förder- und Stützmassnahmen
+1
 Als Ambulatorien für besondere Förder- und Stützmassnahmen gemäss Schulgesetzgebung gelten
 a)
 heilpädagogische Früherziehungsdienste,
@@ -59,23 +61,21 @@ c)
 Beratungs- und Begleitdienste für Kinder und Jugendliche mit Behinderungen,
 d)
 Durchführungsstellen von Logopädie für Säuglinge und Kleinkinder,
-e)
-Durchführungsstellen von Sozialberatung für Eltern mit behinderten Säuglingen und Kleinkindern.
+e) * Durchführungsstellen von Sozialberatung für Eltern mit behinderten Kindern
+und Jugendlichen.
 2
-Die behinderungsspezifischen Voraussetzungen für die Aufnahme in ein Ambulatorium sind in der Verordnung über die integrative Schulung von Kindern und Jugendlichen mit Behinderungen, die Sonderschulung sowie die besonderen Förderund Stützmassnahmen (Verordnung Sonderschulung) vom 8. November 2006 1)
-geregelt.
-1
-
+Die behinderungsspezifischen Voraussetzungen für die Aufnahme in ein Ambulatorium sind in der Verordnung über die Schulung von Kindern und Jugendlichen mit
+Behinderungen sowie die besonderen Förder- und Stützmassnahmen (V Schulung
+und Förderung bei Behinderungen) vom 8. November 2006 1) geregelt. *
 § 2
 Sonderschulen
+1
 Stationäre Sonderschulen und Tagessonderschulen einschliesslich Sonderkindergärten sind Einrichtungen, die vier und mehr Kindern und Jugendlichen mit Behinderungen Bildung und Förderung im Sinne von § 28 des Schulgesetzes anbieten.
 2
-Die behinderungsspezifischen Voraussetzungen für die Zuweisung in eine Sonderschule sind in der Verordnung Sonderschulung geregelt.
-
-1
-
+Die behinderungsspezifischen Voraussetzungen für die Zuweisung in eine Sonderschule sind in der Verordnung Schulung und Förderung bei Behinderungen geregelt. *
 § 3
 Stationäre Kinder- und Jugendeinrichtungen
+1
 Als stationäre Einrichtungen, die Kinder, Jugendliche und junge Erwachsene beherbergen, gelten alle Wohnangebote, die vier oder mehr Personen, die aufgrund
 familiärer oder sozialer Problemsituationen oder aufgrund einer Behinderung einer
 stationären sozialpädagogischen Betreuung bedürfen, Unterkunft, Verpflegung und
@@ -84,7 +84,6 @@ Betreuung anbieten. Zusätzlich können Pflege und berufliche Grundbildung angeb
 Diese Einrichtungen fallen unter den Begriff der Heimpflege gemäss Art. 13
 Abs. 1 lit. a der bundesrätlichen Verordnung über die Aufnahme von Pflegekindern
 (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977 2). *
-1
 
 1)
 2)
@@ -120,10 +119,9 @@ Die betreuten Beschäftigten sind unter Berücksichtigung ihrer Leistung zu entl
 Zum Leistungsangebot gehören geschützte Arbeitsplätze in eigenen Werkstattabteilungen oder von der Werkstätte betreute Arbeitsplätze in der freien Wirtschaft.
 § 6
 Beschäftigungsstätten
+1
 Beschäftigungsstätten sind nicht ertragsorientierte Einrichtungen, die vier oder
 mehr erwachsenen Menschen mit Behinderungen, die sich in einer stationären Einrichtung nach § 4 Abs. 1 aufhalten, eine betreute Tagesstruktur anbieten.
-1
-
 § 7
 Tagesstätten
 1
@@ -133,13 +131,14 @@ Erwachsene Menschen mit Behinderungen
 1
 Erwachsene Menschen mit Behinderungen sind volljährige Personen, die nach den
 Bestimmungen des Sozialversicherungsrechts des Bundes als invalid gelten.
+
 3
 
 428.511
 § 9
 Aufnahme von Jugendlichen
-Jugendliche, die nach den Bestimmungen des Sozialversicherungsrechts des Bundes als invalid gelten und die Schulpflicht erfüllt haben, können ebenfalls in Einrichtungen für erwachsene Menschen mit Behinderungen aufgenommen werden.
 1
+Jugendliche, die nach den Bestimmungen des Sozialversicherungsrechts des Bundes als invalid gelten und die Schulpflicht erfüllt haben, können ebenfalls in Einrichtungen für erwachsene Menschen mit Behinderungen aufgenommen werden.
 
 1.3. Zuständigkeit
 § 10
@@ -152,6 +151,7 @@ Heimpflege gemäss § 18 Abs. 1 lit. a EG ZGB. *
 2.1. Einrichtungen mit Betriebsbewilligung
 § 11
 Bewilligungsvoraussetzungen
+1
 Die fachkundige Leitung im Sinne von § 5 Abs. 1 lit. a des Betreuungsgesetzes gilt
 als sichergestellt, wenn die für die Leitung der Einrichtung vorgesehenen Personen
 dazu fachlich qualifiziert sind sowie nach Persönlichkeit und Gesundheit als geeignet erscheinen. Die Bewilligungserteilung an eine natürliche Person setzt voraus,
@@ -162,17 +162,16 @@ angemessene, dem jeweiligen Zweck entsprechende Leistungserbringung gewährleist
 3
 Raumangebot, Raumanordnung, Ausstattung, Sicherheitseinrichtungen und die
 Umgebung der Einrichtung haben den besonderen Bedürfnissen der aufzunehmenden Menschen zu entsprechen.
-1
 
 2.2. Einrichtungen mit Anerkennung
 § 12
 Betriebsführung
+1
 Die Betriebsführung erfolgt nach betriebswirtschaftlichen Grundsätzen unter Beizug anerkannter Methoden.
 2
 Die erforderlichen Ausbildungen und fachlichen Voraussetzungen beim Personal
 sind abhängig vom konkreten Leistungsangebot der Einrichtung und den besonderen
 Betreuungsbedürfnissen der zu betreuenden Menschen. Sie orientieren sich an interkantonalen Standards und werden in den Leistungsvereinbarungen festgelegt.
-1
 
 4
 
@@ -289,6 +288,7 @@ Rechnungswesens der Gemeinden.
 Sämtliche Einrichtungen führen eine Kostenrechnung nach den Vorgaben des Departements Bildung, Kultur und Sport.
 
 1)
+
 2)
 
 6
@@ -301,6 +301,7 @@ Verband Heime und Institutionen Schweiz
 2.3. Gemeinsame Bestimmungen
 § 21
 Gesuche, Angaben und Unterlagen
+1
 Betriebsbewilligungs- und Anerkennungsgesuche sind dem Departement Bildung,
 Kultur und Sport schriftlich einzureichen und müssen folgende Angaben und Unterlagen enthalten:
 a)
@@ -328,10 +329,9 @@ Das Departement kann von der Trägerschaft und der Leitung zusätzliche Unterlag
 3
 Bei Gesuchen, die diesen Anforderungen nicht genügen, ist eine angemessene
 Nachfrist zur Verbesserung anzusetzen unter Androhung des Nichteintretens.
-1
-
 § 22
 Gesuche bestehender Einrichtungen
+1
 Gesuche von bestehenden Einrichtungen müssen zusätzlich zu § 21 folgende Angaben und Unterlagen enthalten:
 a)
 Personalien und Qualifikation der Mitarbeitenden,
@@ -342,15 +342,12 @@ letzte vollständige Jahresrechung,
 d)
 Nachweis der gesetzlichen Kontrollen durch das Lebensmittelinspektorat und
 die Feuerpolizei.
-
-1
-
 § 23
 Gesuche von Sonderschulen und Ambulatorien mit privater Trägerschaft
+1
 Betriebsbewilligungsgesuche von Sonderschulen mit privater Trägerschaft müssen
 zusätzlich zu den §§ 21 und 22 Angaben zu den nach der Schulgesetzgebung für die
 Privatschulen geltenden Bewilligungsvoraussetzungen enthalten.
-1
 
 7
 
@@ -392,71 +389,55 @@ Für die Überprüfungen vor Ort wird bei den Einrichtungen mit einer Betriebsbe
 Überprüfung maximal Fr. 1'000.–.
 
 3. … *
-§ 27 *
-
-…
-
-§ 28 *
-
-…
-
-§ 29 *
-
-…
+§ 27 * …
+§ 28 * …
+§ 29 * …
 
 8
 
 428.511
-§ 30 *
-
-…
-
-§ 31 *
-
-…
-
-§ 32 *
-
-…
+§ 30 * …
+§ 31 * …
+§ 32 * …
 
 4. Planung und Steuerung
 4.1. Leistungsvereinbarungen
 § 33
 Grundsatz und Form der Leistungsabgeltung
+1
 Die Leistungsabgeltung bezieht sich auf diejenigen Leistungen, welche in der Leistungsvereinbarung zwischen dem Kanton und der anerkannten Einrichtung festgehalten sind.
 2
-Die Leistungsabgeltung erfolgt in der Regel mit folgenden Pauschalen
-a) * Ambulatorien für besondere Förder- und Stützmassnahmen: Pauschale pro
-Therapie-, Förder- oder Beratungsstunde,
-b) * Sonderschulen, stationäre Kinder- und Jugendeinrichtungen sowie stationäre
-Einrichtungen und Beschäftigungsstätten für erwachsene Menschen mit Behinderungen: Monatspauschale pro Platz,
-c) * Tagesstätten für erwachsene Menschen mit Behinderungen und stationäre
-Einrichtungen für erwachsene Menschen in familiären oder sozialen Notlagen:
-Pauschale pro Aufenthaltstag,
-d)
-Werkstätten für erwachsene Menschen mit Behinderungen: Pauschale pro
-bezahlte Arbeitsstunde,
+Die Leistungsabgeltung erfolgt mit Monatspauschalen pro Platz. Ausgenommen
+sind die Ambulatorien für besondere Förder- und Stützmassnahmen, die mit einer
+Pauschale pro Therapie-, Förder- oder Beratungsstunde entschädigt werden. *
+a) * …
+b) * …
+c) * …
+d) * …
 e) * …
 3
 Im Rahmenvertrag können von Absatz 2 abweichende Leistungsabgeltungen vereinbart werden, wenn dies aufgrund der Art der Leistung oder besonderer Umstände
 als sachgerecht erscheint.
 4
 Als Grundlage für die Festsetzung der Pauschalen gemäss Absatz 2 kann das Departement Bildung, Kultur und Sport Faktoren entsprechend dem Betreuungsaufwand festlegen. *
-1
-
 § 34 * Berechnung der Leistungsabgeltung
-Die Leistungsabgeltung berechnet sich aus den für die Leistungserbringung erforderlichen Personal- und Sachkosten abzüglich der anrechenbaren Erträge sowie der
-Betriebsbeiträge des Bundes.
 1
-
-9
-
-428.511
+Die Leistungsabgeltung orientiert sich an kantonalen Durchschnittswerten und
+deckt die für die Leistungserbringung erforderlichen Personal- und Sachkosten abzüglich der anrechenbaren Erträge sowie der Betriebsbeiträge des Bundes. *
 § 35
 Anrechenbare Aufwendungen
 1
 Die anrechenbaren Aufwendungen entsprechen grundsätzlich den Kontenklassen
 drei und vier des Kontenrahmens für soziale Einrichtungen IVSE von CURAVIVA.
+1bis
+Auf ausstehende Forderungen kann höchstens ein Delkredere von 5 %, auf solche gegenüber dem Kanton kein Delkredere vorgenommen werden. *
+
+9
+
+428.511
+1ter
+
+Debitorenverluste können nur bei Vorliegen von Verlustscheinen geltend gemacht werden. Das Departement Bildung Kultur und Sport kann Ausnahmen bewilligen. *
 2
 Abschreibungen sind nach betriebswirtschaftlichen Grundsätzen linear vom Anschaffungswert vorzunehmen. Es gelten folgende maximalen Abschreibungssätze:
 a)
@@ -480,8 +461,7 @@ b)
 individuelle Nebenkosten der Betreuten insbesondere für Kleider, Taschengeld, individuelle Freizeitaktivitäten ausserhalb der Einrichtung, externe Therapien, ärztliche und zahnärztliche Behandlungen sowie individuelle Medikamente,
 c) * Kosten für Schülertransporte.
 6
-Rückstellungen sind anrechenbar, soweit sie begründet und vom Departement
-Bildung, Kultur und Sport vorgängig bewilligt worden sind.
+…*
 § 36
 Anrechenbare Erträge
 1
@@ -503,11 +483,10 @@ welche in der Kostenrechnung nicht separat erfasst und nicht verrechnet werden, 
 1
 Die Verbuchung von Spendengeldern erfolgt nach den jeweils aktuellen IVSERichtlinien zur Leistungsabgeltung und zur Kostenrechnung 1).
 2
-Spendengelder ohne einschränkende Zweckbestimmung können unter Berücksichtigung der Grundsätze gemäss § 20 zur Kostentragung von Vorhaben der Einrichtungen einbezogen werden. Ob beziehungsweise in welchem Umfang ein Einbezug
-stattfindet, wird zwischen der Trägerschaft der Einrichtung und dem Departement
-Bildung, Kultur und Sport ausgehandelt. Kommt keine Einigung zustande, legt das
-Departement den zur Leistungsabgeltung anrechenbaren Betrag des Kantons an die
-Kosten des Vorhabens der Einrichtung fest. *
+Spendengelder ohne einschränkende Zweckbestimmung können unter Berücksichtigung der Grundsätze gemäss § 20 zur Kostentragung von Vorhaben der Einrichtungen oder zur Deckung eines Negativsaldos des Rücklagenfonds gemäss § 39
+einbezogen werden. Ob beziehungsweise in welchem Umfang ein Einbezug stattfindet, wird zwischen der Trägerschaft der Einrichtung und dem Departement Bildung,
+Kultur und Sport ausgehandelt. Kommt keine Einigung zustande, legt das Departement den zur Leistungsabgeltung anrechenbaren Betrag des Kantons an die Kosten
+des Vorhabens der Einrichtung fest. *
 § 37
 Rechnungsstellung und Abzüge
 1
@@ -530,6 +509,15 @@ dem Aufenthaltskanton Rechnung gemäss dessen Angaben auf der Kostenübernahmega
 5
 Von den Einrichtungen nicht eingeforderte Betriebsbeiträge des Bundes sowie
 Beiträge gemäss Absatz 2 sind von den Einrichtungen selber zu bezahlen. *
+
+1)
+
+Diese Richtlinie kann bei der Sozialdirektorenkonferenz bezogen werden.
+
+11
+
+428.511
+
 § 38
 Leistungsüberprüfung
 1
@@ -543,15 +531,7 @@ c)
 Bericht über aktuelle Entwicklungen,
 d) * Bericht zur finanziellen Entwicklung,
 e) * Kostenrechnung, Betriebsabrechnung, geprüfte Jahresrechnung beziehungsweise Gemeinderechnung sowie Revisionsstellenbericht.
-1)
-
-Diese Richtlinie kann bei der Sozialdirektorenkonferenz bezogen werden.
-
-11
-
-428.511
 2
-
 Das Departement kann in der Einrichtung insbesondere die Betriebsabrechnung
 inklusive deren Basisdaten prüfen. Es teilt der Einrichtung die Resultate seiner
 Überprüfung mit. Diese werden bei Bedarf gemeinsam besprochen. *
@@ -566,7 +546,8 @@ Die Einrichtungen sind verpflichtet, Überschüsse und Fehlbeträge einem Rückl
 Der Rücklagenfonds darf den Saldo von höchstens 20 % der für die Leistungsabgeltung gesamthaft berücksichtigten Kosten nicht überschreiten. Ein darüber hinaus
 gehender Betrag ist dem Departement Bildung, Kultur und Sport zu erstatten. *
 3
-Der Rücklagenfonds dient dem Ausgleich von Schwankungen im Betriebsergebnis. *
+Der Rücklagenfonds dient dem Ausgleich von Schwankungen im Betriebsergebnis
+und zur Deckung von Rückstellungsrisiken. *
 4
 Ausserdem kann das zuständige Organ der Trägerschaft dem Rücklagenfonds,
 unter Berücksichtigung der Grundsätze gemäss § 20 und wenn kein Negativsaldo
@@ -578,6 +559,9 @@ darüber hinausgehende Entnahmen ist die Zustimmung des Departements erforderlic
 6
 …*
 
+12
+
+428.511
 4.2. Bauvorhaben der anerkannten Einrichtungen
 § 40
 Definition
@@ -585,15 +569,6 @@ Definition
 Genehmigungspflichtige Bauvorhaben sind Neu-, Um- und Erweiterungsbauten
 sowie Instandsetzungen gemäss der Norm SIA 469 «Erhaltung von Bauwerken» des
 Schweizerischen Ingenieur- und Architektenvereins (SIA) 1). *
-
-1)
-
-12
-
-Die SIA-Norm kann bezogen werden unter www.webnorm.ch und ist einsehbar beim Departement Bildung, Kultur und Sport
-
-428.511
-
 § 41
 Phasen des Genehmigungsverfahrens
 1
@@ -602,7 +577,7 @@ a) * Anmeldung des Bauvorhabens mit Bedarfsnachweis sowie betrieblichen und
 finanziellen Auswirkungen,
 b) * Raumprogramm sowie Erwerb von Grundstücken und Liegenschaften,
 c) * Wettbewerbsprojekt für ein Verfahren gemäss Submissionsdekret (SubmD)
-vom 26. November 1996 1),
+vom 26. November 1996 2),
 d) * Vorprojekt,
 e) * Bauprojekt,
 f) * Bauabrechnung.
@@ -625,7 +600,19 @@ Mittel im kantonalen Aufgaben- und Finanzplan eingestellt worden sind. *
 Mit der Genehmigung des angemeldeten Bauvorhabens legt das Departement Bildung, Kultur und Sport einen Kostenrahmen für die anrechenbaren Anlagekosten
 fest. Die definitiv anrechenbaren Anlagekosten werden mit der Genehmigung des
 Bauprojekts festgelegt. *
+
+1)
+
+2)
+
+Die SIA-Norm kann bezogen werden unter www.webnorm.ch und ist einsehbar beim Departement Bildung, Kultur und Sport
+SAR 150.910
+
+13
+
+428.511
 2
+
 Wird bei Projektänderungen vorgängig keine Genehmigung eingeholt oder wird sie
 abgelehnt, kann das Departement die anrechenbaren Anlagekosten kürzen. *
 § 43a * Eigenmittel und Fremdnutzung
@@ -634,13 +621,6 @@ Wenn die Trägerschaft ein Bauvorhaben über die festgelegten anrechenbaren Anla
 wird mit der Genehmigung des angemeldeten Bauvorhabens ein Kostendach für die
 gesamten Anlagekosten mit der Trägerschaft vereinbart. Kommt keine Einigung
 zustande, erlässt das Departement Bildung, Kultur und Sport eine Verfügung.
-1)
-
-SAR 150.910
-
-13
-
-428.511
 § 44
 Planung und Ausführung
 1
@@ -652,11 +632,10 @@ werden.
 Änderungen des Projekts während der Bauausführung müssen vor Beginn der betreffenden Arbeiten genehmigt werden.
 § 45
 Bauabrechnung
+1
 Die Bauabrechnung ist spätestens 12 Monate nach Bauvollendung dem Departement Bildung, Kultur und Sport einzureichen. Nicht anrechenbare Kosten sowie
 Mehr- oder Minderkosten infolge Teuerung oder Änderungen des Projekts während
 der Bauausführung sind gesondert auszuweisen.
-1
-
 § 46
 Bauvorhaben mit Investoren
 1
@@ -671,12 +650,12 @@ der Genehmigung des Raumprogramms werden die maximal anrechenbaren Mietkosten fe
 14
 
 428.511
-
 5. Finanzierung und Kostenverteilung
 5.1. Bewilligungsvoraussetzungen für Leistungen ausserkantonaler
 Einrichtungen
 § 49
 Sonderschulen, stationäre Kinder- und Jugendeinrichtungen
+1
 Leistungen ausserkantonaler Sonderschulen und stationärer Kinder- und Jugendeinrichtungen werden bewilligt, wenn *
 a) * ein begründetes Gesuch der zuständigen Zuweisungs- oder Unterbringungsbehörde mit einem Fachbericht des Schulpsychologischen Dienstes beziehungsweise mit einem Sozialbericht der Gemeinde vorliegt,
 b)
@@ -691,8 +670,6 @@ Leistungen werden nicht bewilligt, wenn das Preis-/Leistungsverhältnis im Vergl
 unterstellte Einrichtung mit einem wesentlich besseren Preis-/Leistungsverhältnis
 zur Verfügung steht, welche den Bedürfnissen der betreffenden Person ebenfalls in
 angemessener Weise entspricht und bezüglich Standort zumutbar ist. *
-1
-
 § 49a * Kosten für Schülertransporte
 1
 Das Departement Bildung, Kultur und Sport entscheidet über die notwendigen
@@ -701,7 +678,7 @@ Transportkosten für den Besuch ausserkantonaler Sonderschulen.
 Notwendige Transportkosten meint die kostengünstigste Variante für Fahrten der
 Schülerinnen und Schüler mit öffentlichen Verkehrsmitteln vom Wohnort zur Schule und umgekehrt an Schultagen beziehungsweise am Anfang und am Ende der
 Schulwoche bei stationärer Sonderschulung. Ist der Transport mit öffentlichen Verkehrsmitteln oder mit dem Sammeltransport der Schule im Einzelfall nicht zumutbar, werden für die Verwendung eines privaten Transportmittels pro Kilometer
-45 Rappen (Personenwagen) beziehungsweise 18 Rappen (Motorrad) oder die Auslagen für Taxifahrten vergütet.
+70 Rappen (Personenwagen) oder die Auslagen für Taxifahrten vergütet. *
 3
 Sofern der Schülertransport nicht durch die ausserkantonale Sonderschule durchgeführt wird und diese dem Departement die Transportkosten nicht direkt in Rechnung
 stellt, hat die gesetzliche Vertretung des Kinds oder Jugendlichen ein Gesuch um
@@ -712,6 +689,7 @@ stellt, hat die gesetzliche Vertretung des Kinds oder Jugendlichen ein Gesuch um
 428.511
 § 50
 Einrichtungen für erwachsene Menschen mit Behinderungen
+1
 Leistungen ausserkantonaler Einrichtungen für erwachsene Menschen mit Behinderungen werden bewilligt, wenn *
 a) * ein begründetes Gesuch der Person mit Behinderung beziehungsweise ihrer
 gesetzlichen Vertretung und bei fürsorgerischer Unterbringung ein Antrag der
@@ -726,8 +704,6 @@ Leistungen werden nicht bewilligt, wenn das Preis-/Leistungsverhältnis im Vergl
 unterstellte Einrichtung mit einem wesentlich besseren Preis-/Leistungsverhältnis
 zur Verfügung steht, welche den Bedürfnissen der betreffenden Person ebenfalls in
 angemessener Weise entspricht und bezüglich Standort zumutbar ist. *
-1
-
 § 51
 Frauenhäuser
 1
@@ -836,6 +812,7 @@ Abgeltung der Dienstleistungen der SVA
 Die Abgeltung der von der SVA erbrachten Dienstleistungen durch den Kanton
 erfolgt mittels Leistungsvertrag zwischen der SVA und dem Departement Bildung,
 Kultur und Sport.
+
 1)
 
 18
@@ -844,6 +821,7 @@ SR 831.301
 
 428.511
 § 59 * Beiträge der erwachsenen Menschen in familiären oder sozialen Notlagen
+1
 Für erwachsene Menschen in familiären oder sozialen Notlagen reduziert sich der
 Beitrag pro Aufenthaltstag gemäss § 30 Abs. 2 des Betreuungsgesetzes um Fr. 20.–,
 wenn die Person an diesem Tag in der Einrichtung nicht übernachtet.
@@ -851,11 +829,11 @@ wenn die Person an diesem Tag in der Einrichtung nicht übernachtet.
 Erwachsene Menschen in familiären oder sozialen Notlagen, die sich in einer stationären Einrichtung für erwachsene Menschen mit Behinderungen aufhalten und von
 der IV rückwirkend eine Rente ausgerichtet erhalten, müssen der Einrichtung nachträglich individuelle Beiträge gemäss § 29 Abs. 2 des Betreuungsgesetzes in Verbindung mit § 56 leisten. Dabei werden die in dieser Zeitspanne geleisteten Beiträge
 gemäss § 30 des Betreuungsgesetzes angerechnet.
-1
 
 6. Weitere Bestimmungen
 § 60
 Verwendung des Vermögens beim Wegfall der Anerkennung
+1
 Das Vermögen, welches die Trägerschaft einer Einrichtung dem Kanton beim
 Wegfall der Anerkennung zu erstatten hat, umfasst bei Auflösung der Trägerschaft
 den Verkaufs- und Liquidationserlös und in den übrigen Fällen den tatsächlichen
@@ -870,8 +848,6 @@ Die Erstattungspflicht gilt unabhängig davon, aus welchem Grund die Anerkennung
 3
 Der Kanton verwendet das ihm erstattete Vermögen zur Reduktion der von Kanton
 und Gemeinden zu tragenden Restkosten gemäss § 24 des Betreuungsgesetzes.
-1
-
 § 61
 Beiträge an Organisationen
 1
@@ -880,24 +856,18 @@ a) * kantonsweite Entlastung, Erwachsenenbildung und Sozialberatung für Mensche
 b) * das Betreiben einer Ombudsstelle für Menschen mit Behinderungen in Einrichtungen im Kanton Aargau.
 
 7. Schluss- und Übergangsbestimmungen
-§ 62 *
-
-…
-
-§ 63 *
-
-…
+§ 62 * …
+§ 63 * …
 
 19
 
 428.511
 § 63a * Rücklagenfonds
+1
 Die Senkung des Rücklagenfonds von 30 % auf 20 % hat bei Einrichtungen, die im
 Betriebsergebnis des Jahres 2014 über einen Rücklagenfonds von über 20 % der für
 die Leistungsabgeltung berücksichtigten Kosten verfügen, ab 2015 in Jahrestranchen
 bis spätestens am 31. Dezember 2017 zu erfolgen.
-1
-
 § 64
 Publikation und Inkrafttreten
 1
@@ -1294,6 +1264,19 @@ Beschluss
 27.09.2017
 27.09.2017
 25.10.2017
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
+07.11.2018
 
 22
 
@@ -1352,6 +1335,19 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 
 Element
 § 62
@@ -1408,6 +1404,19 @@ Titel 3.
 Ingress
 § 10 Abs. 1
 § 3 Abs. 3
+§ 1 Abs. 1, lit. e)
+§ 1 Abs. 2
+§ 2 Abs. 2
+§ 33 Abs. 2
+§ 33 Abs. 2, lit. a)
+§ 33 Abs. 2, lit. b)
+§ 33 Abs. 2, lit. c)
+§ 33 Abs. 2, lit. d)
+§ 34 Abs. 1
+§ 35 Abs. 1bis
+§ 35 Abs. 1ter
+§ 35 Abs. 6
+§ 36a Abs. 2
 
 Änderung
 aufgehoben
@@ -1463,6 +1472,19 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+aufgehoben
 geändert
 
 AGS Fundstelle
@@ -1520,6 +1542,42 @@ AGS 2017/5-10
 AGS 2017/9-15
 AGS 2017/9-15
 AGS 2017/9-22
+AGS 2018/7-19
+AGS 2018/7-19
+AGS 2018/7-19
+AGS 2018/7-19
+AGS 2018/7-19
+AGS 2018/7-19
+AGS 2018/7-19
+AGS 2018/7-19
+AGS 2018/7-19
+AGS 2018/7-19
+AGS 2018/7-19
+AGS 2018/7-19
+AGS 2018/7-19
+
+428.511
+Beschluss
+07.11.2018
+07.11.2018
+
+Inkrafttreten
+01.01.2019
+01.01.2019
+
+Element
+§ 39 Abs. 3
+§ 49a Abs. 2
+
+Änderung
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2018/7-19
+AGS 2018/7-19
+
+23
 
 428.511
 
@@ -1528,6 +1586,9 @@ Element
 Ingress
 Ingress
 Ingress
+§ 1 Abs. 1, lit. e)
+§ 1 Abs. 2
+§ 2 Abs. 2
 § 3 Abs. 1
 § 3 Abs. 1
 § 3 Abs. 2
@@ -1552,46 +1613,48 @@ Titel 3.
 § 30
 § 31
 § 32
+§ 33 Abs. 2
+§ 33 Abs. 2, lit. a)
 § 33 Abs. 2, lit. a)
 § 33 Abs. 2, lit. b)
+§ 33 Abs. 2, lit. b)
 § 33 Abs. 2, lit. c)
+§ 33 Abs. 2, lit. c)
+§ 33 Abs. 2, lit. d)
 § 33 Abs. 2, lit. e)
 § 33 Abs. 4
 § 34
+§ 34 Abs. 1
+§ 35 Abs. 1bis
+§ 35 Abs. 1ter
 § 35 Abs. 2, lit. b)
 § 35 Abs. 3
 § 35 Abs. 4
 § 35 Abs. 5, lit. a)
 § 35 Abs. 5, lit. c)
+§ 35 Abs. 6
 § 36 Abs. 1, lit. a)
 § 36 Abs. 1, lit. b)
 § 36 Abs. 1, lit. e)
 § 36 Abs. 1, lit. f)
 § 36a
 § 36a Abs. 2
+§ 36a Abs. 2
 § 37 Abs. 1
 § 37 Abs. 2
 § 37 Abs. 5
 § 38 Abs. 1, lit. d)
 § 38 Abs. 1, lit. e)
-§ 38 Abs. 2
-§ 38 Abs. 3
-§ 39
-§ 39 Abs. 1
-§ 39 Abs. 2
-§ 39 Abs. 3
-§ 39 Abs. 3
-§ 39 Abs. 4
-§ 39 Abs. 5
-§ 39 Abs. 5
-§ 39 Abs. 6
-§ 40 Abs. 1
-§ 41 Abs. 1, lit. a)
+
+24
 
 Beschluss
 30.05.2012
 14.09.2016
 27.09.2017
+07.11.2018
+07.11.2018
+07.11.2018
 15.09.2010
 07.11.2012
 07.11.2012
@@ -1616,46 +1679,46 @@ Beschluss
 14.09.2016
 14.09.2016
 14.09.2016
+07.11.2018
+07.11.2007
+07.11.2018
+07.11.2007
+07.11.2018
+07.11.2007
+07.11.2018
+07.11.2018
 07.11.2007
 07.11.2007
 07.11.2007
-07.11.2007
-07.11.2007
-07.11.2007
+07.11.2018
+07.11.2018
+07.11.2018
 07.11.2007
 07.11.2012
 15.09.2010
 07.11.2007
 07.11.2007
+07.11.2018
 07.11.2007
 07.11.2007
 07.11.2007
 07.11.2007
 07.11.2007
 07.11.2012
+07.11.2018
 07.11.2012
 07.11.2007
 07.11.2007
 07.11.2007
 07.11.2007
-07.11.2007
-07.11.2007
-07.11.2012
-07.11.2012
-17.12.2014
-07.11.2007
-07.11.2012
-07.11.2012
-07.11.2007
-07.11.2012
-07.11.2012
-07.11.2012
-07.11.2012
 
 Inkrafttreten
 01.01.2013
 01.08.2017
 01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2011
 01.01.2013
 01.01.2013
@@ -1680,41 +1743,38 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.01.2019
+01.01.2008
+01.01.2019
+01.01.2008
+01.01.2019
+01.01.2008
+01.01.2019
+01.01.2019
 01.01.2008
 01.01.2008
 01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2008
 01.01.2013
 01.01.2011
 01.01.2008
 01.01.2008
+01.01.2019
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2013
+01.01.2019
 01.01.2013
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
-01.01.2008
-01.01.2008
-01.01.2013
-01.01.2013
-01.01.2015
-01.01.2008
-01.01.2013
-01.01.2013
-01.01.2008
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
 
 Änderung
 geändert
@@ -1728,6 +1788,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1746,11 +1809,25 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+aufgehoben
 geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
 aufgehoben
 eingefügt
 totalrevidiert
 geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1759,24 +1836,7 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
 geändert
 geändert
 
@@ -1784,6 +1844,9 @@ AGS Fundstelle
 AGS 2012/6-7
 AGS 2017/5-10
 AGS 2017/9-15
+AGS 2018/7-19
+AGS 2018/7-19
+AGS 2018/7-19
 AGS 2010/5-18
 AGS 2012/7-30
 AGS 2012/7-30
@@ -1808,46 +1871,55 @@ AGS 2013/7-19
 AGS 2017/5-10
 AGS 2017/5-10
 AGS 2017/5-10
+AGS 2018/7-19
+AGS 2007 S. 519
+AGS 2018/7-19
+AGS 2007 S. 519
+AGS 2018/7-19
+AGS 2007 S. 519
+AGS 2018/7-19
+AGS 2018/7-19
 AGS 2007 S. 519
 AGS 2007 S. 519
 AGS 2007 S. 519
-AGS 2007 S. 519
-AGS 2007 S. 519
-AGS 2007 S. 519
+AGS 2018/7-19
+AGS 2018/7-19
+AGS 2018/7-19
 AGS 2007 S. 519
 AGS 2012/7-30
 AGS 2010/5-18
 AGS 2007 S. 519
 AGS 2007 S. 519
+AGS 2018/7-19
 AGS 2007 S. 519
 AGS 2007 S. 519
 AGS 2007 S. 519
 AGS 2007 S. 519
 AGS 2007 S. 519
 AGS 2012/7-30
+AGS 2018/7-19
 AGS 2012/7-30
 AGS 2007 S. 519
 AGS 2007 S. 519
 AGS 2007 S. 519
 AGS 2007 S. 519
-AGS 2007 S. 519
-AGS 2007 S. 519
-AGS 2012/7-30
-AGS 2012/7-30
-AGS 2014/6-22
-AGS 2007 S. 519
-AGS 2012/7-30
-AGS 2012/7-30
-AGS 2007 S. 519
-AGS 2012/7-30
-AGS 2012/7-30
-AGS 2012/7-30
-AGS 2012/7-30
-
-23
 
 428.511
 Element
+§ 38 Abs. 2
+§ 38 Abs. 3
+§ 39
+§ 39 Abs. 1
+§ 39 Abs. 2
+§ 39 Abs. 3
+§ 39 Abs. 3
+§ 39 Abs. 3
+§ 39 Abs. 4
+§ 39 Abs. 5
+§ 39 Abs. 5
+§ 39 Abs. 6
+§ 40 Abs. 1
+§ 41 Abs. 1, lit. a)
 § 41 Abs. 1, lit. b)
 § 41 Abs. 1, lit. c)
 § 41 Abs. 1, lit. d)
@@ -1873,6 +1945,7 @@ Element
 § 49 Abs. 1, lit. c)
 § 49 Abs. 3
 § 49a
+§ 49a Abs. 2
 § 50 Abs. 1
 § 50 Abs. 1, lit. a)
 § 50 Abs. 1, lit. a)
@@ -1900,12 +1973,22 @@ Element
 § 61 Abs. 1, lit. a)
 § 61 Abs. 1, lit. b)
 § 62
-§ 63
-§ 63a
-
-24
 
 Beschluss
+07.11.2007
+07.11.2007
+07.11.2012
+07.11.2012
+17.12.2014
+07.11.2007
+07.11.2012
+07.11.2018
+07.11.2012
+07.11.2007
+07.11.2012
+07.11.2012
+07.11.2012
+07.11.2012
 07.11.2012
 07.11.2012
 07.11.2012
@@ -1931,6 +2014,7 @@ Beschluss
 07.11.2012
 07.11.2007
 07.11.2007
+07.11.2018
 07.11.2012
 30.05.2012
 07.11.2012
@@ -1958,10 +2042,22 @@ Beschluss
 22.10.2014
 15.09.2010
 15.09.2010
-15.09.2010
-17.12.2014
 
 Inkrafttreten
+01.01.2008
+01.01.2008
+01.01.2013
+01.01.2013
+01.01.2015
+01.01.2008
+01.01.2013
+01.01.2019
+01.01.2013
+01.01.2008
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -1987,6 +2083,7 @@ Inkrafttreten
 01.01.2013
 01.01.2008
 01.01.2008
+01.01.2019
 01.01.2013
 01.01.2013
 01.01.2013
@@ -2014,10 +2111,22 @@ Inkrafttreten
 01.01.2015
 01.01.2011
 01.01.2011
-01.01.2011
-01.01.2015
 
 Änderung
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2043,6 +2152,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2070,10 +2180,22 @@ eingefügt
 geändert
 eingefügt
 aufgehoben
-aufgehoben
-eingefügt
 
 AGS Fundstelle
+AGS 2007 S. 519
+AGS 2007 S. 519
+AGS 2012/7-30
+AGS 2012/7-30
+AGS 2014/6-22
+AGS 2007 S. 519
+AGS 2012/7-30
+AGS 2018/7-19
+AGS 2012/7-30
+AGS 2007 S. 519
+AGS 2012/7-30
+AGS 2012/7-30
+AGS 2012/7-30
+AGS 2012/7-30
 AGS 2012/7-30
 AGS 2012/7-30
 AGS 2012/7-30
@@ -2099,6 +2221,7 @@ AGS 2007 S. 519
 AGS 2012/7-30
 AGS 2007 S. 519
 AGS 2007 S. 519
+AGS 2018/7-19
 AGS 2012/7-30
 AGS 2012/6-7
 AGS 2012/7-30
@@ -2126,5 +2249,28 @@ AGS 2010/5-18
 AGS 2014/6-8
 AGS 2010/5-18
 AGS 2010/5-18
+
+25
+
+428.511
+Element
+§ 63
+§ 63a
+
+26
+
+Beschluss
+15.09.2010
+17.12.2014
+
+Inkrafttreten
+01.01.2011
+01.01.2015
+
+Änderung
+aufgehoben
+eingefügt
+
+AGS Fundstelle
 AGS 2010/5-18
 AGS 2014/6-22
