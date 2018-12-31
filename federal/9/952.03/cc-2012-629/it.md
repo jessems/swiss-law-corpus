@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/629"
 title: "Ordinanza del 1° giugno 2012 sui fondi propri e sulla ripartizione dei rischi delle banche e delle società di intermediazione mobiliare (Ordinanza sui fondi propri, OFoP)"
 short: "OFoP"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-629-20180101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-629-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle banche e dei commercianti di valori mobiliari
 952.03
 
 (Ordinanza sui fondi propri, OFoP)
-del 1° giugno 2012 (Stato 1° gennaio 2018)
+del 1° giugno 2012 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 2 lettera b, 3g, 4 capoversi 2 e 4, 4bis capoverso 2 e 56
@@ -93,8 +93,7 @@ Nella presente ordinanza s’intende per:
 
 a.
 
-borsa regolata: un istituto regolato in modo adeguato secondo criteri riconosciuti a livello internazionale e sottoposto a vigilanza, che ha lo scopo di
-effettuare simultaneamente la compera e la vendita di valori mobiliari tra più
+borsa regolata: un istituto regolato in modo adeguato secondo criteri riconosciuti a livello internazionale e sottoposto a vigilanza, che ha lo scopo di effettuare simultaneamente la compera e la vendita di valori mobiliari tra più
 commercianti di valori mobiliari e che garantisce tali operazioni mediante
 una sufficiente liquidità del mercato;
 
@@ -113,21 +112,17 @@ sui commercianti di valori mobiliari o sulle assicurazioni;
 
 d.
 
-titolo di partecipazione: titolo che attesta la partecipazione al capitale
-sociale di un’impresa;
+titolo di partecipazione: titolo che attesta la partecipazione al capitale sociale di un’impresa;
 
 e.
 
-strumento di capitale proprio: titolo di partecipazione nei fondi propri di
-base di qualità primaria o nei fondi propri di base supplementari, nonché
-strumento di debito nei fondi propri di base supplementari o nei fondi propri
+strumento di capitale proprio: titolo di partecipazione nei fondi propri di base di qualità primaria o nei fondi propri di base supplementari, nonché strumento di debito nei fondi propri di base supplementari o nei fondi propri
 complementari;
 
 f.
 
-approccio di deduzione corrispondente: la procedura designata con la
-denominazione «corresponding deduction approach» negli standard minimi
-di Basilea;
+approccio di deduzione corrispondente: la procedura designata con la denominazione «corresponding deduction approach» negli standard minimi di
+Basilea;
 
 g.
 
@@ -135,8 +130,7 @@ strumento qualificato su saggi di interesse: uno strumento su saggi di interesse
 1. con un rating delle classi di rating 1–4 di almeno due agenzie di rating
 riconosciute,
 2. con un rating delle classi di rating 1–4 di un’agenzia di rating riconosciuta, sempreché non sia disponibile alcun rating di una classe peggiore di rating di un’altra agenzia di rating riconosciuta dalla FINMA,
-3. senza rating di un’agenzia di rating riconosciuta, ma con una rendita
-alla scadenza e una durata residua paragonabili a quelle dei titoli con un
+3. senza rating di un’agenzia di rating riconosciuta, ma con una rendita alla scadenza e una durata residua paragonabili a quelle dei titoli con un
 rating delle classi di rating 1–4, sempreché i titoli dell’emittente siano
 negoziati in una borsa regolata o in un mercato nel quale almeno tre
 
@@ -163,12 +157,10 @@ standard minimi di Basilea: i documenti del Comitato di Basilea per la vigilanza
 fondi propri3.
 Portafoglio di negoziazione
 
-1 Le
+1 Le banche possono tenere un portafoglio di negoziazione con posizioni in strumen-
 
-banche possono tenere un portafoglio di negoziazione con posizioni in
-strumenti finanziari e in merci, detenute nell’intento del loro commercio o a garanzia
-di altre posizioni.
-
+ti finanziari e in merci, detenute nell’intento del loro commercio o a garanzia di altre
+posizioni.
 2 Esse possono assegnare al portafoglio di negoziazione unicamente posizioni:
 
 a.
@@ -214,8 +206,7 @@ l’agenzia e le sue procedure di rating sono indipendenti;
 
 c.
 
-l’agenzia rende accessibili i suoi rating e le informazioni su cui questi si
-basano;
+l’agenzia rende accessibili i suoi rating e le informazioni su cui questi si basano;
 
 d.
 
@@ -324,8 +315,7 @@ Trattamento diverso con il consenso della società di audit
 trattate come partecipazioni da non consolidare:
 a.
 
-partecipazioni a imprese che a motivo delle loro dimensioni e della loro attività commerciale sono irrilevanti ai fini dell’osservanza delle norme in
-materia di fondi propri;
+partecipazioni a imprese che a motivo delle loro dimensioni e della loro attività commerciale sono irrilevanti ai fini dell’osservanza delle norme in materia di fondi propri;
 
 b.
 
@@ -520,10 +510,9 @@ Art. 19
 
 Copertura delle perdite
 
-1 Le
+1 Le componenti del capitale coprono le perdite secondo l’ordine di priorità seguen-
 
-componenti del capitale coprono le perdite secondo l’ordine di priorità
-seguente:
+te:
 a.
 
 i fondi propri di base di qualità primaria prima dei fondi propri di base supplementari;
@@ -649,8 +638,7 @@ materia di rendiconto determinanti;
 
 e.
 
-ha decorrenza illimitata e non è vincolato a nessuna disposizione dello
-statuto, né a un impegno contrattuale della banca, di tenore opposto;
+ha decorrenza illimitata e non è vincolato a nessuna disposizione dello statuto, né a un impegno contrattuale della banca, di tenore opposto;
 
 Nuovo testo giusta il n. 4 dell’all. 2 dell’O sulle banche del 30 apr. 2014, in vigore dal
 1° gen. 2015 (RU 2014 1269).
@@ -744,8 +732,7 @@ disponibile un utile sufficiente a tale scopo; e
 
 c.
 
-i conferimenti di capitale rispondono delle perdite alla stessa stregua del
-capitale accomandato.
+i conferimenti di capitale rispondono delle perdite alla stessa stregua del capitale accomandato.
 
 2 I conferimenti di capitale possono essere ridotti soltanto mediante una procedura in
 
@@ -790,8 +777,7 @@ a.
 un’istituzione pubblica oppure un’istituzione privata esentata dalle imposte;
 o
 
-b.14 un’organizzazione centrale ai sensi dell’articolo 17 OBCR15, se la banca
-oggetto della liquidazione appartiene a tale organizzazione centrale.
+b.14 un’organizzazione centrale ai sensi dell’articolo 17 OBCR15, se la banca oggetto della liquidazione appartiene a tale organizzazione centrale.
 4 Lo statuto non può garantire una distribuzione ai detentori dei certificati di quota,
 
 nemmeno se stabilisce a tal fine un massimale.
@@ -824,8 +810,7 @@ lo strumento adempie le esigenze di cui agli articoli 20 e 29;
 
 b.
 
-lo strumento ha una scadenza illimitata e all’atto della sua emissione la
-banca non crea l’aspettativa di un rimborso né crea l’aspettativa che
+lo strumento ha una scadenza illimitata e all’atto della sua emissione la banca non crea l’aspettativa di un rimborso né crea l’aspettativa che
 quest’ultimo sarà approvato dall’autorità di vigilanza;
 
 c.
@@ -862,8 +847,7 @@ se adempiono le esigenze di cui al capoverso 1.
 3 Gli impegni che adempiono le esigenze di cui al capoverso 1 sono computabili
 
 come fondi propri di base supplementari se è previsto che, nel caso in cui si verifichi
-un evento determinante definito contrattualmente («trigger») o al più tardi nel
-momento in cui la quota dei fondi propri di base di qualità primaria scende sotto il
+un evento determinante definito contrattualmente («trigger») o al più tardi nel momento in cui la quota dei fondi propri di base di qualità primaria scende sotto il
 5,125 per cento, essi siano annullati mediante:
 a.
 
@@ -1043,8 +1027,7 @@ di credito della banca.
 guamenti di valore che risultano dal rischio di credito della banca stessa.
 3 La compensazione di adeguamenti di valore a motivo del rischio di credito della
 
-banca non è ammessa nemmeno mediante adeguamenti di valore a motivo del
-rischio di credito della controparte.
+banca non è ammessa nemmeno mediante adeguamenti di valore a motivo del rischio di credito della controparte.
 Art. 32
 
 Deduzione dai fondi propri di base di qualità primaria
@@ -1070,8 +1053,8 @@ servizio dei mutui ipotecari («mortgage servicing rights», MSR);
 
 d.
 
-le attività fiscali differite («deferred tax assets», DTA), eccettuate quelle
-dovute a differenze temporanee («temporary differences»), la cui realizzazione dipende dalla redditività futura; una compensazione con corrispondenti passività fiscali differite è ammessa soltanto nell’ambito della medesima competenza fiscale geografica e materiale;
+le attività fiscali differite («deferred tax assets», DTA), eccettuate quelle dovute a differenze temporanee («temporary differences»), la cui realizzazione
+dipende dalla redditività futura; una compensazione con corrispondenti passività fiscali differite è ammessa soltanto nell’ambito della medesima competenza fiscale geografica e materiale;
 
 e.
 
@@ -1092,18 +1075,14 @@ norme degli standard minimi di Basilea;
 h.
 
 le posizioni lunghe nette di cui all’articolo 52 in propri titoli di partecipazione, che sono parte dei fondi propri di base di qualità primaria, detenute
-direttamente o indirettamente, figuranti o non figuranti nel portafoglio di
-negoziazione, sempreché non siano già state iscritte a bilancio a carico del
-conto economico;
+direttamente o indirettamente, figuranti o non figuranti nel portafoglio di negoziazione, sempreché non siano già state iscritte a bilancio a carico del conto economico;
 
 i.
 
 le partecipazioni qualificate al capitale di un’altra impresa attiva nel settore
 finanziario, sempreché anche questa partecipi al capitale della banca («reciprocal holdings»);
 
-j.
-
-nel quadro del calcolo per il singolo istituto, le posizioni lunghe nette, calcolate conformemente all’articolo 52, delle partecipazioni detenute direttaInternal Ratings-based Approach.
+Internal Ratings-based Approach.
 
 15
 
@@ -1111,7 +1090,11 @@ nel quadro del calcolo per il singolo istituto, le posizioni lunghe nette, calco
 
 Banche e casse di risparmio
 
-mente in imprese attive nel settore finanziario soggette all’obbligo di consolidamento;
+j.18 nel quadro del calcolo per il singolo istituto, se la FINMA non ammette una
+ponderazione del rischio secondo l’allegato 4 numero 1.6 o 1.7: le posizioni
+lunghe nette, calcolate conformemente all’articolo 52, delle partecipazioni
+detenute direttamente in imprese attive nel settore finanziario soggette
+all’obbligo di consolidamento;
 k.
 
 Art. 33
@@ -1125,6 +1108,10 @@ Approccio di deduzione corrispondente
 finanziario, le deduzioni sono effettuate secondo l’approccio di deduzione corrispondente. A tal fine il valore di detti strumenti è dedotto dalla componente dei
 fondi propri della banca che corrisponde alla componente a livello dell’impresa
 terza.
+1bis Ai fini delle esigenze della presente sezione, gli strumenti di debito emessi da
+una banca di rilevanza sistemica attiva a livello internazionale a copertura delle
+perdite nell’applicazione di misure in caso di insolvenza secondo l’articolo 126a
+capoverso 1 sono trattati come strumenti dei fondi propri complementari.19
 2 Se nella corrispondente componente dei fondi propri computabili la banca non
 
 dispone di capitale o ne dispone ma non in misura sufficiente, la deduzione è operata
@@ -1151,6 +1138,20 @@ Deduzione con franchigia
 
 parte che supera la franchigia. Per la determinazione del limite della franchigia le
 posizioni della banca sono misurate, conformemente alle esigenze degli standard
+
+18
+19
+
+16
+
+Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019
+(RU 2018 5241).
+Introdotto dal n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5241).
+
+O sui fondi propri
+
+952.03
+
 minimi di Basilea, rispetto a una quota percentuale predefinita dei suoi fondi propri
 di base di qualità primaria.
 2 Il limite 1 della franchigia corrisponde al 10 per cento dei fondi propri di base di
@@ -1162,18 +1163,11 @@ capoverso 3 e 32 lettere a–i e k.
 qualità primaria cui sono state applicate tutte le correzioni di cui agli articoli 31
 capoverso 3 e 32, compresa un’eventuale deduzione dai fondi propri di base di
 qualità primaria risultante dal calcolo operato nell’ambito del limite 1 della franchigia (conformemente all’art. 37 cpv. 1 e 2).
-
-16
-
-O sui fondi propri
-
-952.03
-
 4 Il limite 3 della franchigia va stabilito in maniera tale che tenuto conto di tutti gli
 
 adeguamenti prudenziali, compresa la deduzione dell’importo superiore a tale limite
 secondo l’articolo 40 capoverso 1, l’importo residuo delle tre posizioni non superi il
-15 per cento dei fondi propri di base di qualità primaria.18
+15 per cento dei fondi propri di base di qualità primaria.20
 Art. 36
 
 Approccio di deduzione determinante per gli strumenti di capitale
@@ -1183,7 +1177,7 @@ proprio
 
 settore finanziario si applica l’approccio di deduzione previsto dall’articolo 37 o
 quello previsto dall’articolo 38 a seconda della quota percentuale di titoli di partecipazione detenuti direttamente o indirettamente in tale impresa, calcolati conformemente all’articolo 52, come pure in funzione di altre forme di investimento in tali
-titoli che incorporano sinteticamente il medesimo rischio (titoli detenuti).19
+titoli che incorporano sinteticamente il medesimo rischio (titoli detenuti).21
 2 Agli strumenti di capitale proprio detenuti da una banca sotto forma di fondi propri
 di base supplementari o di fondi propri complementari in imprese i cui titoli di
 partecipazione vanno dedotti integralmente dai fondi propri di base di qualità primaria conformemente all’articolo 32 lettere i–k si applica l’approccio di cui all’articolo 38 capoverso 1.
@@ -1198,25 +1192,10 @@ settore finanziario
 sotto forma di fondi propri di base di qualità primaria in un’impresa attiva nel settore
 finanziario deve dedurre dalle componenti proprie del capitale proprio la parte dei
 valori di bilancio complessivi di tutti gli strumenti di capitale proprio da essa detenuti in tutte le imprese attive nel settore finanziario che supera il limite 1 della franchigia. Tale regola si applica anche quando la banca detiene in un’impresa attiva nel
-settore finanziario soltanto strumenti di capitale proprio che non costituiscono fondi
-propri di base di qualità primaria.20
-2 L’importo da dedurre secondo il capoverso 1 è suddiviso mediante l’approccio di
 
-deduzione corrispondente in base al rapporto degli strumenti di capitale proprio
-detenuti dalla banca nella corrispondente impresa attiva nel settore finanziario prima
-della deduzione.
-3 La parte dei valori di bilancio sommati secondo il capoverso 1 inferiore al limite
-
-della franchigia è ponderata in base al rischio. La ponderazione è effettuata per ogni
-componente del capitale proprio in base alla sua attribuzione al portafoglio della
-banca o al portafoglio di negoziazione prima della deduzione.
-
-18
-19
 20
+21
 
-Nuovo testo giusta il n. 4 dell’all. 2 dell’O sulle banche del 30 apr. 2014, in vigore dal
-1° gen. 2015 (RU 2014 1269).
 Nuovo testo giusta il n. 4 dell’all. 2 dell’O sulle banche del 30 apr. 2014, in vigore dal
 1° gen. 2015 (RU 2014 1269).
 Nuovo testo giusta il n. 4 dell’all. 2 dell’O sulle banche del 30 apr. 2014, in vigore dal
@@ -1228,6 +1207,18 @@ Nuovo testo giusta il n. 4 dell’all. 2 dell’O sulle banche del 30 apr. 2014,
 
 Banche e casse di risparmio
 
+settore finanziario soltanto strumenti di capitale proprio che non costituiscono fondi
+propri di base di qualità primaria.22
+2 L’importo da dedurre secondo il capoverso 1 è suddiviso mediante l’approccio di
+
+deduzione corrispondente in base al rapporto degli strumenti di capitale proprio
+detenuti dalla banca nella corrispondente impresa attiva nel settore finanziario prima
+della deduzione.
+3 La parte dei valori di bilancio sommati secondo il capoverso 1 inferiore al limite
+
+della franchigia è ponderata in base al rischio. La ponderazione è effettuata per ogni
+componente del capitale proprio in base alla sua attribuzione al portafoglio della
+banca o al portafoglio di negoziazione prima della deduzione.
 Art. 38
 
 Titoli di partecipazione superiori al 10 per cento in imprese attive nel
@@ -1238,7 +1229,7 @@ settore finanziario
 sotto forma di fondi propri di base di qualità primaria in un’impresa attiva nel settore
 finanziario deve trattare tutti gli strumenti di capitale proprio dei fondi propri di base
 supplementari e dei fondi propri complementari di tali imprese in base all’approccio
-di deduzione corrispondente, senza considerare il limite della franchigia.21
+di deduzione corrispondente, senza considerare il limite della franchigia.23
 2 La banca deve dedurre dai fondi propri di base di qualità primaria, nell’ambito del
 calcolo per il singolo istituto e su base consolidata, l’importo della somma dei valori
 di bilancio di tutte le quote da essa detenute direttamente o indirettamente nei fondi
@@ -1271,6 +1262,21 @@ Deduzioni in base al limite 3 della franchigia
 1 I valori di bilancio calcolati in base alla procedura di cui agli articoli 38 capo-
 
 versi 2 e 3 nonché 39 inferiori al limite 2 della franchigia sono sommati e misurati in
+
+22
+23
+
+18
+
+Nuovo testo giusta il n. 4 dell’all. 2 dell’O sulle banche del 30 apr. 2014, in vigore dal
+1° gen. 2015 (RU 2014 1269).
+Nuovo testo giusta il n. 4 dell’all. 2 dell’O sulle banche del 30 apr. 2014, in vigore dal
+1° gen. 2015 (RU 2014 1269).
+
+O sui fondi propri
+
+952.03
+
 base al limite 3 della franchigia. La banca deve dedurre dai fondi propri di base di
 qualità primaria l’importo superiore al limite 3 della franchigia.
 2 La banca deve ponderare al 250 per cento ognuno degli importi inferiori al limite 3
@@ -1285,24 +1291,15 @@ Composizione
 
 I fondi propri necessari sono composti da:
 a.
-21
-
-18
 
 i fondi propri minimi;
-Nuovo testo giusta il n. 4 dell’all. 2 dell’O sulle banche del 30 apr. 2014, in vigore dal
-1° gen. 2015 (RU 2014 1269).
-
-O sui fondi propri
 
 b.
 
-952.03
-
 il cuscinetto di fondi propri;
 
-c.22 il cuscinetto anticiclico;
-cbis.23 il cuscinetto anticiclico esteso; e
+c.24 il cuscinetto anticiclico;
+cbis.25 il cuscinetto anticiclico esteso; e
 d.
 
 i fondi propri supplementari.
@@ -1316,8 +1313,12 @@ Fondi propri minimi
 re complessivamente fondi propri minimi pari all’8,0 per cento delle posizioni
 ponderate. Almeno il 4,5 per cento delle posizioni ponderate deve essere coperto con
 fondi propri di base di qualità primaria e almeno il 6,0 per cento con fondi propri di
-base.24
+base.26
 2 Le posizioni ponderate sono composte:
+
+24
+25
+26
 
 a.
 
@@ -1341,7 +1342,18 @@ e.
 
 dai fondi propri minimi necessari alla copertura di rischi derivanti da impegni di garanzia presi nei confronti di controparti centrali (art. 70), moltiplicati per 12,5;
 
+Nuovo testo giusta il n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016
+(RU 2016 1725).
+Introdotta dal n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
+Nuovo testo giusta il n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016
+(RU 2016 1725).
+
+19
+
+952.03
 f.
+
+Banche e casse di risparmio
 
 dai fondi propri minimi necessari alla copertura del rischio di possibili adeguamenti di valore a causa dei rischi di credito della controparte su derivati
 (art. 55), moltiplicati per 12,5.
@@ -1360,25 +1372,8 @@ Cuscinetto di fondi propri
 1 Le banche dovrebbero detenere durevolmente, oltre ai fondi propri minimi, un
 
 cuscinetto di fondi propri fino a concorrenza della quota complessiva di fondi propri
-
-22
-23
-24
-
-Nuovo testo giusta il n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016
-(RU 2016 1725).
-Introdotta dal n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
-Nuovo testo giusta il n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016
-(RU 2016 1725).
-
-19
-
-952.03
-
-Banche e casse di risparmio
-
 secondo le indicazioni dell’allegato 8. Sono fatte salve le esigenze particolari più
-elevate per le banche di rilevanza sistemica di cui al titolo quinto.25
+elevate per le banche di rilevanza sistemica di cui al titolo quinto.27
 2 Le banche il cui cuscinetto di fondi propri è temporaneamente inferiore a quanto
 
 prescritto a causa di circostanze particolari imprevedibili quali una crisi del settore
@@ -1411,7 +1406,18 @@ soppresso o adeguato alle mutate circostanze se i criteri in base ai quali è st
 ordinato non sono più adempiuti. La procedura è retta dai capoversi 1 e 2.
 4 L’articolo 43 capoversi 2 e 3 si applica per analogia al cuscinetto anticiclico.
 
-Art. 44a26
+27
+
+20
+
+Nuovo testo giusta il n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016
+(RU 2016 1725).
+
+O sui fondi propri
+
+Art. 44a28
+
+952.03
 
 Cuscinetto anticiclico esteso
 
@@ -1430,25 +1436,12 @@ pubblici non sono considerati crediti nei confronti del settore privato.
 
 complessiva in materia di fondi propri per le esposizioni creditizie nei confronti del
 settore privato nello Stato in questione, divisa per l’esigenza complessiva in materia
-25
-26
-
-20
-
-Nuovo testo giusta il n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016
-(RU 2016 1725).
-Introdotto dal n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
-
-O sui fondi propri
-
-952.03
-
 di fondi propri della banca per le esposizioni creditizie nei confronti del settore
 privato.
-4 L’ammontare determinante per la Svizzera del cuscinetto anticiclico esteso corris-
+4 L’ammontare determinante per la Svizzera del cuscinetto anticiclico esteso corri-
 
-ponde al cuscinetto anticiclico ordinato secondo l’articolo 44 per tutte le posizioni. Il
-cuscinetto di cui all’articolo 44 può essere computato nel cuscinetto anticiclico
+sponde al cuscinetto anticiclico ordinato secondo l’articolo 44 per tutte le posizioni.
+Il cuscinetto di cui all’articolo 44 può essere computato nel cuscinetto anticiclico
 esteso.
 5 Un cuscinetto anticiclico limitato secondo l’articolo 44 capoverso 3 a determinate
 
@@ -1456,7 +1449,7 @@ posizioni di credito non deve essere preso in considerazione ai fini del cuscine
 anticiclico esteso.
 6 L’articolo 43 capoversi 2 e 3 si applica per analogia.
 
-Art. 4527
+Art. 4529
 
 Fondi propri supplementari
 
@@ -1464,6 +1457,10 @@ In circostanze particolari la FINMA può obbligare le banche, nel singolo caso, 
 detenere fondi propri supplementari se i fondi propri minimi di cui all’articolo 42 e
 il cuscinetto di fondi propri di cui all’articolo 43 non garantiscono una sicurezza
 sufficiente, segnatamente rispetto:
+
+28
+29
+
 a.
 
 alle attività commerciali;
@@ -1484,7 +1481,17 @@ e.
 
 allo stato di evoluzione delle tecniche applicate.
 
-Art. 4628
+Introdotto dal n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
+Nuovo testo giusta il n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016
+(RU 2016 1725).
+
+21
+
+952.03
+
+Banche e casse di risparmio
+
+Art. 4630
 
 Indice massimo di leva finanziaria (leverage ratio)
 
@@ -1501,28 +1508,8 @@ Art. 47
 Calcoli paralleli in caso di applicazione di approcci modello
 
 Per le banche che determinano i loro fondi propri necessari sulla base di approcci
-modello sottoposti ad autorizzazione (IRB, metodo del modello EPE29, approccio
-modello dei rischi di mercato o AMA30), la FINMA può richiedere un calcolo paral-
-
-27
-28
-29
-30
-
-Nuovo testo giusta il n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016
-(RU 2016 1725).
-Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
-(RU 2017 7625).
-Expected Positive Exposure.
-Advanced Measurement Approaches
-
-21
-
-952.03
-
-Banche e casse di risparmio
-
-lelo dei fondi propri necessari in base a un approccio standard che essa reputa adeguato.
+modello sottoposti ad autorizzazione (IRB, metodo del modello EPE31, approccio
+modello dei rischi di mercato o AMA32), la FINMA può richiedere un calcolo parallelo dei fondi propri necessari in base a un approccio standard che essa reputa adeguato.
 
 Capitolo 2: Rischi di credito
 Sezione 1: In generale
@@ -1530,7 +1517,8 @@ Art. 48
 
 Definizione
 
-Nel contesto del calcolo dei fondi propri necessari si definisce come rischio di
+1 Nel contesto del calcolo dei fondi propri necessari si definisce come rischio di
+
 credito il pericolo di una perdita risultante dal fatto che:
 a.
 
@@ -1540,6 +1528,10 @@ b.
 
 il valore degli strumenti finanziari emessi da un terzo diminuisce, segnatamente il valore di titoli di partecipazione, strumenti su saggi di interesse o
 quote in investimenti collettivi di capitale.
+
+2 Per rischio di credito della controparte in relazione a derivati, operazioni pronti
+contro termine e operazioni analoghe si intende il rischio di credito nei confronti
+della controparte e non quello degli strumenti finanziari alla base delle operazioni.33
 
 Art. 49
 
@@ -1552,8 +1544,23 @@ degli articoli 31–40.
 2 A tal fine si considerano posizioni:
 
 a.
+30
+31
+32
+33
+
+22
 
 i crediti, comprese le pretese da crediti di impegno non iscritte negli attivi;
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 7625).
+Expected Positive Exposure.
+Advanced Measurement Approaches
+Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2019 (RU 2017 7625).
+
+O sui fondi propri
+
+952.03
 
 b.
 
@@ -1587,9 +1594,6 @@ Approcci
 1 La ponderazione delle singole posizioni ai fini del rilevamento dei fondi propri
 
 minimi necessari alla copertura dei rischi di credito ai sensi dell’articolo 42 capoverso 2 lettera a è effettuata secondo uno dei seguenti approcci:
-
-22
-
 a.
 
 l’AS-BRI (art. 63–75); o
@@ -1597,10 +1601,6 @@ l’AS-BRI (art. 63–75); o
 b.
 
 l’IRB (art. 77).
-
-O sui fondi propri
-
-952.03
 
 2 L’IRB e l’AS-BRI possono essere combinati.
 3 L’applicazione dell’IRB esige l’autorizzazione della FINMA. Questa stabilisce le
@@ -1619,8 +1619,7 @@ Posizione netta
 effettivo fisicamente disponibile, più i crediti relativi alla concessione di titoli in prestito («securities lending»), dedotti gli impegni derivanti dall’assunzione di titoli in prestito («securities borrowing»)
 +
 
-operazioni di compera a contanti e a termine non effettuate (compresi
-«financial futures» e «swaps»)
+operazioni di compera a contanti e a termine non effettuate (compresi «financial futures» e «swaps»)
 
 ./.
 
@@ -1629,8 +1628,12 @@ vendite a contanti e a termine non effettuate (compresi «financial futures» e
 
 +
 
-impegni fissi di assunzione relativi a emissioni, con deduzione delle sottopartecipazioni cedute e delle sottoscrizioni fisse, sempreché eliminino il
-rischio di prezzo cui è esposta la banca
+impegni fissi di assunzione relativi a emissioni, con deduzione delle sottopartecipazioni cedute e delle sottoscrizioni fisse, sempreché eliminino il rischio di prezzo cui è esposta la banca
+23
+
+952.03
+
+Banche e casse di risparmio
 
 +
 
@@ -1651,10 +1654,9 @@ pretese di consegna relative alla compera di «put», ponderate al fattore delta
 2 L’importo di singole rettifiche di valore e accantonamenti iscritto nel passivo del
 
 bilancio va dedotto dalla posizione netta.
-3 Le
+3 Le posizioni nette positive sono designate come posizioni lunghe nette e gli impor-
 
-posizioni nette positive sono designate come posizioni lunghe nette e gli
-importi assoluti delle posizioni negative nette come posizioni corte nette.
+ti assoluti delle posizioni negative nette come posizioni corte nette.
 Art. 52
 
 Posizione netta in strumenti di capitale proprio di imprese attive nel
@@ -1667,13 +1669,7 @@ effettivo fisicamente disponibile, più le posizioni sintetiche e i crediti rela
 alla concessione di titoli in prestito («securities lending»), dedotti gli impegni derivanti dall’assunzione di titoli in prestito («securities borrowing»)
 +
 
-operazioni di compera a contanti e a termine non effettuate (compresi
-«financial futures» e «swaps»)
-23
-
-952.03
-
-Banche e casse di risparmio
+operazioni di compera a contanti e a termine non effettuate (compresi «financial futures» e «swaps»)
 
 ./.
 
@@ -1682,8 +1678,7 @@ vendite a contanti e a termine non effettuate (compresi «financial futures» e
 
 ./.
 
-posizioni in relazione con operazioni d’emissione detenute per cinque o
-meno giorni lavorativi
+posizioni in relazione con operazioni d’emissione detenute per cinque o meno giorni lavorativi
 
 +
 
@@ -1705,7 +1700,12 @@ pretese di consegna relative alla compera di «put», ponderate al fattore delta
 
 degli strumenti attraverso i quali sono detenuti indirettamente o sinteticamente
 strumenti di capitale proprio, esclusi gli strumenti propri di capitale proprio, la
-compensazione di posizioni lunghe e corte in strumenti di capitale proprio è ammessa soltanto se:31
+compensazione di posizioni lunghe e corte in strumenti di capitale proprio è ammessa soltanto se:34
+
+34
+
+24
+
 a.
 
 la posizione lunga e la posizione corta si riferiscono allo stesso strumento di
@@ -1715,6 +1715,13 @@ b.
 
 la posizione corta dello strumento ha la stessa durata della posizione lunga o
 una durata residua di almeno un anno.
+
+Nuovo testo giusta il n. 4 dell’all. 2 dell’O sulle banche del 30 apr. 2014, in vigore dal
+1° gen. 2015 (RU 2014 1269).
+
+O sui fondi propri
+
+952.03
 
 3 Nel caso degli strumenti propri di capitale proprio, per ogni componente (CET1,
 
@@ -1728,8 +1735,7 @@ sinteticamente; le posizioni lunghe e corte possono essere compensate soltanto s
 b.
 
 posizione netta in strumenti propri di capitale proprio detenuti indirettamente
-attraverso uno strumento finanziario quale un indice o un’opzione su un
-indice; la compensazione è possibile soltanto se la posizione lunga e la posizione corta si riferiscono al medesimo strumento di base; il rischio di controparte della posizione corta deve essere coperto.
+attraverso uno strumento finanziario quale un indice o un’opzione su un indice; la compensazione è possibile soltanto se la posizione lunga e la posizione corta si riferiscono al medesimo strumento di base; il rischio di controparte della posizione corta deve essere coperto.
 
 Art. 53
 
@@ -1742,19 +1748,7 @@ to tramite i fattori di conversione del credito. Tale equivalente costituisce la
 
 tuali e di impegni irrevocabili secondo le norme dell’AS-BRI se l’IRB non contiene
 norme in materia.
-
-31
-
-24
-
-Nuovo testo giusta il n. 4 dell’all. 2 dell’O sulle banche del 30 apr. 2014, in vigore dal
-1° gen. 2015 (RU 2014 1269).
-
-O sui fondi propri
-
 Art. 54
-
-952.03
 
 Impegni eventuali e impegni irrevocabili
 
@@ -1783,6 +1777,12 @@ rischi di mercato (art. 82). A tale scopo essa si fonda sugli standard minimi di
 di calcolo di cui all’articolo 56 né un approccio di calcolo di cui all’articolo 82 un
 metodo di calcolo conservativo semplificato.
 
+25
+
+952.03
+
+Banche e casse di risparmio
+
 Art. 56
 
 Metodi di calcolo per i derivati
@@ -1797,7 +1797,7 @@ approccio standard; o
 b.
 
 metodo del modello «expected positive exposure» (metodo del modello
-EPE).32
+EPE).35
 
 2 L’applicazione del metodo del modello EPE esige l’autorizzazione della FINMA.
 Quest’ultima stabilisce le condizioni di autorizzazione.
@@ -1807,19 +1807,7 @@ FINMA.
 4 Questi metodi di calcolo si applicano a tutti i derivati, indipendentemente dal fatto
 
 che siano negoziati in borsa o fuori borsa.
-
-32
-
-Nuovo testo giusta il n. I dell’O del 23 nov. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4683).
-
-25
-
-952.03
-
-Banche e casse di risparmio
-
-Art. 5733
+Art. 5736
 
 Approccio standard
 
@@ -1830,7 +1818,7 @@ fattore 1,4.
 2 La FINMA emana disposizioni di esecuzione tecniche secondo gli standard minimi
 
 di Basilea.
-Art. 5834
+Art. 5837
 Art. 59
 
 Metodo del modello EPE
@@ -1849,6 +1837,23 @@ Strumenti su saggi di interesse e titoli di partecipazione
 
 sono strumenti di capitale proprio di un’impresa attiva nel settore finanziario va
 calcolata secondo l’articolo 52.
+
+35
+36
+37
+
+26
+
+Nuovo testo giusta il n. I dell’O del 23 nov. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4683).
+Nuovo testo giusta il n. I dell’O del 23 nov. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4683).
+Abrogato dal n. I dell’O del 23 nov. 2016, con effetto dal 1° gen. 2017 (RU 2016 4683).
+
+O sui fondi propri
+
+952.03
+
 2 La posizione netta in strumenti su saggi di interesse e titoli di partecipazione del
 
 medesimo emittente che non figurano nel portafoglio di negoziazione e presentano
@@ -1869,12 +1874,6 @@ Misure di riduzione dei rischi
 1 Le seguenti misure di riduzione dei rischi possono essere considerate nel calcolo
 
 delle posizioni:
-
-33
-34
-
-26
-
 a.
 
 la compensazione legale e contrattuale («netting»);
@@ -1890,14 +1889,6 @@ i derivati di credito; e
 d.
 
 altre garanzie.
-
-Nuovo testo giusta il n. I dell’O del 23 nov. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4683).
-Abrogato dal n. I dell’O del 23 nov. 2016, con effetto dal 1° gen. 2017 (RU 2016 4683).
-
-O sui fondi propri
-
-952.03
 
 2 Su richiesta, le banche devono comprovare alla società di audit o alla FINMA che
 
@@ -1929,7 +1920,17 @@ collateralizzata. La posizione netta permane nella classe di posizione iniziale.
 4 La FINMA precisa gli approcci.
 5 Nel calcolo degli equivalenti di credito secondo gli articoli 56–59 è tenuto conto di
 
-tutte le garanzie computabili emesse o ricevute dalla banca ai fini della collateralizzazione di derivati.35
+tutte le garanzie computabili emesse o ricevute dalla banca ai fini della collateralizzazione di derivati.38
+
+38
+
+Introdotto dal n. I dell’O del 23 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4683).
+
+27
+
+952.03
+
+Banche e casse di risparmio
 
 Sezione 3:
 Classi di posizione e relativa ponderazione secondo l’AS-BRI
@@ -1973,16 +1974,8 @@ imprese.
 3 Nelle seguenti classi di posizione non possono essere applicati rating esterni:
 
 a.
-35
 
 persone fisiche e piccole imprese (posizioni «retail»);
-Introdotto dal n. I dell’O del 23 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4683).
-
-27
-
-952.03
-
-Banche e casse di risparmio
 
 b.
 
@@ -2000,11 +1993,8 @@ e.
 
 posizioni in sofferenza;
 
-f.36
-
-titoli di partecipazione;
-
-fbis.37 quote di patrimoni collettivi gestiti;
+f.39 titoli di partecipazione;
+fbis.40 quote di patrimoni collettivi gestiti;
 g.
 Art. 64
 
@@ -2021,6 +2011,20 @@ di rating e stabilisce la ponderazione dei rischi delle singole classi.
 3 L’applicazione di rating esterni deve essere basata su una strategia concreta, speci-
 
 fica all’istituto. Tale strategia deve essere coerentemente osservata.
+
+39
+40
+
+28
+
+Nuovo testo giusta il n. I dell’O del 23 nov. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4683).
+Introdotta dal n. I dell’O del 23 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4683).
+
+O sui fondi propri
+
+952.03
+
 4 La banca che pondera le posizioni sulla base di rating di agenzie di rating esterne
 
 deve in linea di massima ponderare tutte le posizioni ad eccezione della classe di
@@ -2049,23 +2053,10 @@ g devono essere ponderate secondo l’allegato 3.
 3 Le posizioni della classe di posizione di cui all’articolo 63 capoverso 3 lettera f
 
 devono essere ponderate secondo l’allegato 4.
-36
-37
-
-28
-
-Nuovo testo giusta il n. I dell’O del 23 nov. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4683).
-Introdotta dal n. I dell’O del 23 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4683).
-
-O sui fondi propri
-
-952.03
-
 3bis Le posizioni della classe di posizione di cui all’articolo 63 capoverso 3 lettera fbis
 
 devono essere ponderate secondo le disposizioni di esecuzione tecniche della
-FINMA. A tale scopo la FINMA si fonda sugli standard minimi di Basilea.38
+FINMA. A tale scopo la FINMA si fonda sugli standard minimi di Basilea.41
 4 Le posizioni nette in strumenti su saggi di interesse di cui all’articolo 60 devono
 
 essere assegnate alla classe di posizione dell’emittente e ponderate in modo corrispondente.
@@ -2086,6 +2077,16 @@ le banche possono ponderare in modo analogo simili posizioni, sempreché queste
 siano rifinanziate in valuta locale di detto Paese e la vigilanza sulle banche in detto
 Paese sia adeguata. La ponderazione per analogia si applica alla quota di questa
 posizione rifinanziata in valuta locale.
+41
+
+Introdotto dal n. I dell’O del 23 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4683).
+
+29
+
+952.03
+
+Banche e casse di risparmio
+
 Art. 68
 
 Banche e commercianti di valori mobiliari
@@ -2100,7 +2101,7 @@ scadenza di più breve durata delle posizioni compensate.
 
 credito autoliquidanti a breve per il finanziamento del commercio, non può essere
 applicato un fattore di ponderazione del rischio inferiore a quello applicato alle
-posizioni nei confronti dello Stato di localizzazione.39
+posizioni nei confronti dello Stato di localizzazione.42
 Art. 69
 
 Borse e stanze di compensazione
@@ -2112,20 +2113,6 @@ zioni previste dai contratti negoziati.
 
 cento di cui all’allegato 2 si applicano soltanto se una controparte centrale regolata
 interviene immediatamente nella transazione tra due partecipanti al mercato e se è
-
-38
-39
-
-Introdotto dal n. I dell’O del 23 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4683).
-Introdotto dal n. 4 dell’all. 2 dell’O sulle banche del 30 apr. 2014, in vigore dal
-1° gen. 2015 (RU 2014 1269).
-
-29
-
-952.03
-
-Banche e casse di risparmio
-
 istituito un adeguato e completo sistema di collateralizzazione come base
 dell’esercizio della funzione di questa controparte centrale.
 3 Questo
@@ -2160,6 +2147,18 @@ controparte centrale nell’ambito di derivati negoziati in borsa o fuori borsa 
 determinare i fondi propri minimi destinati a coprire i rischi risultanti dagli impegni
 di garanzia espliciti e impliciti nei confronti della controparte centrale. A tale scopo
 la FINMA si fonda sugli standard minimi di Basilea.
+
+42
+
+30
+
+Introdotto dal n. 4 dell’all. 2 dell’O sulle banche del 30 apr. 2014, in vigore dal
+1° gen. 2015 (RU 2014 1269).
+
+O sui fondi propri
+
+952.03
+
 2 Le controparti centrali sono stanze di compensazione che si pongono quali parti tra
 
 le controparti di contratti e garantiscono l’adempimento della prestazione dei contratti durante la loro intera durata.
@@ -2185,12 +2184,6 @@ immobiliare
 
 categorie di immobili di cui all’allegato 3 in modo corrispondente all’utilizzazione
 futura dell’opera finanziata.
-30
-
-O sui fondi propri
-
-952.03
-
 3 Il fattore di ponderazione del rischio del 35 per cento degli immobili d’abitazione
 
 all’estero si applica soltanto se per questi immobili può essere garantita una gestione
@@ -2199,8 +2192,8 @@ svizzeri.
 4 Nel calcolo della posizione determinante per la ponderazione del rischio confor-
 
 memente all’allegato 3 gli averi previdenziali costituti in pegno e i diritti alle prestazioni di previdenza costituti in pegno ai sensi dell’articolo 30b della legge federale
-del 25 giugno 198240 sulla previdenza professionale per la vecchiaia, i superstiti e
-l’invalidità (LPP) e dell’articolo 4 dell’ordinanza del 13 novembre 198541 sulla
+del 25 giugno 198243 sulla previdenza professionale per la vecchiaia, i superstiti e
+l’invalidità (LPP) e dell’articolo 4 dell’ordinanza del 13 novembre 198544 sulla
 legittimazione alle deduzioni fiscali per i contributi a forme di previdenza riconosciute sono presi in considerazione come fondi propri del mutuatario, sempreché:
 a.
 
@@ -2219,7 +2212,20 @@ le esigenze minime di cui al capoverso 5 siano adempiute.
 
 all’allegato 3 è del 100 per cento qualora l’operazione di credito non adempia le
 esigenze minime di un’autodisciplina riconosciuta dalla FINMA come standard
-minimo in virtù dell’articolo 7 capoverso 3 della legge del 22 giugno 200742 sulla
+
+43
+44
+
+RS 831.40
+RS 831.461.3
+
+31
+
+952.03
+
+Banche e casse di risparmio
+
+minimo in virtù dell’articolo 7 capoverso 3 della legge del 22 giugno 200745 sulla
 vigilanza dei mercati finanziari. Le esigenze minime devono prevedere:
 a.
 
@@ -2253,21 +2259,6 @@ Anticipazioni su titoli («crediti lombard»)
 Le anticipazioni su titoli possono essere ponderate singolarmente nel quadro della
 pertinente classe di posizione secondo l’approccio semplificato (art. 62 cpv. 1 lett. a)
 o l’approccio completo (art. 62 cpv. 1 lett. b).
-
-40
-41
-42
-
-RS 831.40
-RS 831.461.3
-RS 956.1
-
-31
-
-952.03
-
-Banche e casse di risparmio
-
 Art. 75
 
 Operazioni di mutuo, operazioni pronti contro termine e operazioni
@@ -2294,11 +2285,29 @@ rischio
 
 5–15
 16–30
-31–45
-46 od oltre
 
 100 %
 625 %
+
+45
+
+32
+
+RS 956.1
+
+952.03
+
+O sui fondi propri
+
+Numero di giorni feriali bancari dopo la
+data d’adempimento convenuta
+
+Ponderazione del
+rischio
+
+31–45
+46 od oltre
+
 937,5 %
 1250 %
 
@@ -2326,29 +2335,34 @@ secondo l’articolo 75.
 Sezione 4: Approccio basato sui rating interni
 Art. 77
 1 Le banche che applicano l’approccio basato sui rating interni (IRB) per il calcolo
+
 delle posizioni ponderate in funzione del rischio e per la determinazione dei fondi
 propri necessari relativamente ai rischi di credito possono optare tra:
-
-32
-
-O sui fondi propri
-
 a.
 
-l’IRB semplificato (F-IRB43); o
+l’IRB semplificato (F-IRB46); o
 
 b.
 
-l’IRB avanzato (A-IRB44).
-
-952.03
+l’IRB avanzato (A-IRB47).
 
 2 La FINMA precisa il calcolo. A tale scopo essa si fonda sugli standard minimi di
-
 Basilea.
 3 In assenza di regolamentazione in ambito di IRB, si applicano per analogia le
 
 disposizioni dell’AS-BRI.
+
+46
+47
+
+Foundation IRB.
+Advanced IRB.
+
+33
+
+952.03
+
+Banche e casse di risparmio
 
 Capitolo 3: Rischi senza controparte
 Art. 78
@@ -2371,8 +2385,7 @@ gli immobili;
 
 b.
 
-gli altri investimenti materiali e gli investimenti da ammortare iscritti a
-bilancio sotto altri attivi, sempreché questi non siano dedotti dai fondi propri
+gli altri investimenti materiali e gli investimenti da ammortare iscritti a bilancio sotto altri attivi, sempreché questi non siano dedotti dai fondi propri
 di base di qualità primaria conformemente all’articolo 32 lettera c.
 
 2 Il saldo attivo del conto di compensazione va ponderato allo 0 per cento.
@@ -2395,19 +2408,6 @@ Definizione
 
 È definito rischio di mercato il pericolo di perdite consecutive alle fluttuazioni di
 valore di una posizione provocate da una modifica dei fattori che ne determinano il
-
-43
-44
-
-Foundation IRB.
-Advanced IRB.
-
-33
-
-952.03
-
-Banche e casse di risparmio
-
 prezzo, come il prezzo delle azioni o delle materie prime, i corsi del cambio e i saggi
 di interesse e le loro singole volatilità.
 Art. 82
@@ -2432,6 +2432,12 @@ l’approccio modello dei rischi di mercato.
 2 Se vengono applicati diversi di questi approcci, i fondi propri minimi risultano
 
 dalla somma dei fondi propri minimi calcolati in funzione di questi approcci.
+
+34
+
+O sui fondi propri
+
+952.03
 
 Sezione 2: Approccio de minimis
 Art. 83
@@ -2466,13 +2472,6 @@ Strumenti su azioni del portafoglio di negoziazione
 1 I fondi propri minimi richiesti per la copertura del rischio specifico degli strumenti
 
 su azioni ammontano all’8 per cento della somma delle posizioni nette per emittente.
-
-34
-
-O sui fondi propri
-
-952.03
-
 2 I fondi propri minimi richiesti per la copertura del rischio generale di mercato degli
 
 strumenti su azioni ammontano all’8 per cento della somma delle posizioni nette per
@@ -2491,6 +2490,13 @@ Posizioni in oro e materie prime
 1 I fondi propri minimi richiesti per la copertura del rischio di mercato delle posi-
 
 zioni in oro ammontano all’8 per cento della posizione netta.
+
+35
+
+952.03
+
+Banche e casse di risparmio
+
 2 I fondi propri minimi richiesti per la copertura del rischio di mercato delle posizioni in materie prime vanno definiti conformemente al metodo del segmento di
 scadenza o al metodo semplificato.
 
@@ -2505,11 +2511,11 @@ FINMA precisa le modalità di calcolo dei fondi propri minimi secondo
 l’approccio modello dei rischi di mercato. A tale scopo si attiene agli standard
 minimi di Basilea.
 
-3 La
+3 La FINMA stabilisce nei singoli casi i moltiplicatori previsti nell’approccio model-
 
-FINMA stabilisce nei singoli casi i moltiplicatori previsti nell’approccio
-modello dei rischi di mercato. A tale scopo tiene conto dell’adempimento dei requisiti per l’autorizzazione e dell’esattezza delle previsioni del modello di aggregazione
-del rischio specifico all’istituto. Ogni moltiplicatore è almeno pari a 3,0.
+lo dei rischi di mercato. A tale scopo tiene conto dell’adempimento dei requisiti per
+l’autorizzazione e dell’esattezza delle previsioni del modello di aggregazione del
+rischio specifico all’istituto. Ogni moltiplicatore è almeno pari a 3,0.
 
 Capitolo 5: Rischi operativi
 Sezione 1: In generale
@@ -2521,13 +2527,6 @@ Definizione
 all’inefficacia delle procedure interne, delle persone o dei sistemi oppure dovute a
 eventi esterni. Vi sono compresi i rischi legali, non però i rischi strategici e i rischi
 per la reputazione.
-
-35
-
-952.03
-
-Banche e casse di risparmio
-
 Art. 90
 
 Approcci di calcolo
@@ -2559,17 +2558,20 @@ Indicatore di ricavo
 1 Le banche che determinano i fondi propri minimi necessari alla copertura dei rischi
 
 operativi secondo l’approccio dell’indicatore di base o secondo l’approccio standard
+36
+
+O sui fondi propri
+
+952.03
+
 devono calcolare a tale scopo un indicatore di ricavo per ciascuno dei tre anni precedenti. L’indicatore di ricavo corrisponde alla somma delle seguenti poste del conto
 economico:
-a.45 il risultato lordo delle operazioni su saggi di interesse;
+a.48 il risultato lordo delle operazioni su saggi di interesse;
 b.
 
 il risultato delle operazioni su commissioni e prestazioni di servizi;
 
-c.46
-
-il risultato delle attività di negoziazione e dell’opzione «fair-value»;
-
+c.49 il risultato delle attività di negoziazione e dell’opzione «fair-value»;
 d.
 
 il ricavo da partecipazioni non consolidate; e
@@ -2589,20 +2591,6 @@ finanziario.
 
 le banche possono applicare standard di rendiconto riconosciuti a livello internazionale al posto delle norme svizzere in materia di rendiconto.
 
-45
-46
-
-36
-
-Nuovo testo giusta il n. 4 dell’all. 2 dell’O sulle banche del 30 apr. 2014, in vigore dal
-1° gen. 2015 (RU 2014 1269).
-Nuovo testo giusta il n. 4 dell’all. 2 dell’O sulle banche del 30 apr. 2014, in vigore dal
-1° gen. 2015 (RU 2014 1269).
-
-952.03
-
-O sui fondi propri
-
 Sezione 2: Approcci
 Art. 92
 
@@ -2621,6 +2609,9 @@ Approccio standard
 
 1 I fondi propri minimi sono calcolati come segue:
 
+48
+49
+
 a.
 
 per ogni ambito di attività e per ognuno dei tre anni precedenti è calcolato un
@@ -2631,7 +2622,17 @@ b.
 i valori numerici risultanti devono essere addizionati per ogni anno. In questo contesto i valori negativi dei singoli ambiti di attività possono essere
 computati con i valori positivi di altri ambiti di attività;
 
+Nuovo testo giusta il n. 4 dell’all. 2 dell’O sulle banche del 30 apr. 2014, in vigore dal
+1° gen. 2015 (RU 2014 1269).
+Nuovo testo giusta il n. 4 dell’all. 2 dell’O sulle banche del 30 apr. 2014, in vigore dal
+1° gen. 2015 (RU 2014 1269).
+
+37
+
+952.03
 c.
+
+Banche e casse di risparmio
 
 i fondi propri minimi corrispondono all’importo della media triennale. Per il
 calcolo della media gli eventuali addendi negativi sono parificati a zero.
@@ -2702,135 +2703,233 @@ specifico all’istituto.
 che le consente di quantificare i rischi operativi applicando dati interni ed esterni di
 perdita, analisi di scenari nonché i fattori determinanti del contesto di attività e del
 sistema interno di controllo.
-37
+
+Titolo quarto: Ripartizione dei rischi
+Capitolo 1: Disposizioni generali
+Sezione 1: Oggetto
+Art. 9550
+
+Grandi rischi e altri rischi di credito rilevanti
+
+1 Sussiste un grande rischio se la posizione complessiva nei confronti di una contro-
+
+parte o di un gruppo di controparti associate raggiunge o supera il 10 per cento dei
+fondi propri di base computabili corretti conformemente agli articoli 31–40.
+2 Le banche devono identificare i grandi rischi e gli altri rischi di credito rilevanti nei
+
+confronti di una singola controparte o di un gruppo di controparti associate, sorvegliarli e osservare i relativi obblighi di comunicazione.
+
+50
+
+38
+
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2019
+(RU 2017 7625).
+
+O sui fondi propri
+
+Art. 9651
+
+952.03
+
+Posizioni da considerare e posizione complessiva
+
+1 Nell’identificazione e nella sorveglianza dei grandi rischi devono essere considera-
+
+te tutte le posizioni in bilancio e fuori bilancio del portafoglio della banca e di quello
+di negoziazione, legate a rischi di credito o a rischi di credito della controparte, nei
+confronti di una singola controparte o di un gruppo di controparti associate.
+2 Le posizioni considerate devono essere aggregate in una posizione complessiva.
+3 Nel calcolo della posizione complessiva non devono essere considerate:
+
+a.
+
+le posizioni dedotte dai fondi propri di base conformemente agli articoli 31–
+40 per l’importo dedotto;
+
+b.
+
+le posizioni infragiornaliere nei confronti di banche.
+
+4 Le posizioni che ai fini della determinazione dei fondi propri minimi sono ponde-
+
+rate al 1250 per cento devono essere incluse nella posizione complessiva.
+5 La posizione complessiva nei confronti di un gruppo di controparti associate risulta
+
+dalla somma delle posizioni complessive nei confronti delle singole controparti.
+
+Sezione 2: Limiti massimi dei grandi rischi
+Art. 9752
+
+Limite massimo dei singoli grandi rischi
+
+1 Un grande rischio può ammontare al massimo al 25 per cento dei fondi propri di
+
+base computabili corretti conformemente agli articoli 31–40.
+2 Questo limite massimo non si applica:
+
+a.
+
+alle posizioni nei confronti di banche centrali e governi centrali;
+
+b.
+
+alle posizioni con una garanzia espressa di controparti ai sensi della lettera a;
+
+c.
+
+alle posizioni coperte da garanzie finanziarie di controparti ai sensi della lettera a;
+
+d.
+
+alle posizioni nei confronti di controparti centrali qualificate derivanti da
+prestazioni di servizi relative a compensazioni (prestazioni di servizi di
+compensazione).
+
+3 La determinazione delle posizioni si basa sull’articolo 119 capoverso 3.
+
+51
+52
+
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2019
+(RU 2017 7625).
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2019
+(RU 2017 7625).
+
+39
 
 952.03
 
 Banche e casse di risparmio
 
-Titolo quarto: Ripartizione dei rischi
-Capitolo 1: Disposizioni generali
-Sezione 1: Oggetto
-Art. 95
+Art. 9853
 
-Grande rischio
+Limite massimo dei grandi rischi nei confronti di banche e
+di commercianti di valori mobiliari
 
-1 Vi è un grande rischio se la posizione complessiva nei confronti di una controparte
+In deroga all’articolo 97 capoverso 1, per le banche delle categorie 4 e 5 di cui
+all’allegato 3 OBCR54 il limite massimo per i singoli grandi rischi nei confronti di
+banche e di commercianti di valori immobiliari, sempreché non si tratti di banche o
+di gruppi finanziari designati come di rilevanza sistemica secondo l’articolo 8 capoverso 3 LBCR o secondo l’articolo 136 capoverso 2 lettera b, ammonta al 100 per
+cento dei fondi propri di base computabili corretti conformemente agli articoli 31–
+40.
+Art. 9955
 
-o di controparti associate a un gruppo raggiunge o supera il 10 per cento dei fondi
-propri computabili corretti conformemente agli articoli 31–40.
-2 Le banche devono limitare e sorvegliare i loro grandi rischi.
+Superamento del limite massimo
 
-Art. 96
+1 Il limite massimo di un grande rischio non può essere superato, salvo nei casi di
 
-Rischi di mercato
+cui ai capoversi 2 e 3.
+2 Il superamento è ammesso se è legato all’esecuzione del traffico dei pagamenti dei
 
-Ogni banca deve prevedere adeguate limitazioni interne per tutti i rischi di mercato
-rilevanti per le sue attività. Gli edifici bancari e gli altri immobili vanno parimenti
-inclusi in queste limitazioni.
+clienti e non supera i cinque giorni feriali bancari.
+3 È inoltre possibile superare il limite massimo se il superamento costituisce unica-
 
-Sezione 2: Limiti massimi dei grandi rischi
-Art. 97
+mente la conseguenza della riunione di controparti finora indipendenti tra loro o
+della riunione della banca con altre imprese attive nel settore finanziario.
+4 L’importo che supera il limite massimo a seguito di una riunione secondo il capo-
 
-Limite massimo dei singoli grandi rischi
+verso 3 non può essere ulteriormente aumentato in modo attivo. L’eccedenza deve
+essere eliminata entro due anni a decorrere dall’esecuzione legale della riunione.
 
-Un grande rischio può ammontare al massimo al 25 per cento dei fondi propri computabili corretti conformemente agli articoli 31–40.
-Art. 98
+Sezione 3:56
+Obblighi di comunicazione in relazione ai grandi rischi e ad altri rischi
+di credito rilevanti
+Art. 100
 
-Superamenti del limite massimo
+Comunicazione dei grandi rischi e di altri rischi di credito rilevanti
 
-1 Il limite massimo di un grande rischio può essere superato soltanto se:
+1 La banca deve comunicare al suo organo competente per la direzione generale, la
 
+vigilanza e il controllo tutti i grandi rischi e gli altri rischi di credito rilevanti esistenti:
 a.
 
-l’importo eccedentario è coperto da fondi propri liberamente disponibili; o
+trimestralmente, su base individuale;
 
 b.
 
-il superamento costituisce unicamente la conseguenza della riunione di controparti finora indipendenti tra loro o della riunione della banca con altre
-imprese attive nel settore finanziario.
+semestralmente, su base consolidata.
 
-2 Se vengono utilizzati fondi propri per la copertura del superamento del limite di un
+2 Le comunicazioni devono essere effettuate sul modulo stabilito dalla FINMA e
 
-grande rischio, occorre menzionarlo nella comprova dei fondi propri ai sensi
-dell’articolo 14.
-3 L’importo che supera il limite massimo conformemente al capoverso 1 lettera b
+trasmesse entro sei settimane dalla fine del trimestre o del semestre alla società di
+audit ai sensi della legislazione sulle banche e alla Banca nazionale svizzera.
+53
+54
+55
+56
 
-non può essere ulteriormente aumentato. L’eccedenza deve essere eliminata entro
-due anni a decorrere dall’esecuzione legale della riunione.
-Art. 99
+40
 
-Posizioni interne al gruppo
-
-1 Se la banca fa parte di un gruppo finanziario o di un conglomerato finanziario
-
-sottoposto a un’adeguata vigilanza su base consolidata, le posizioni interne al gruppo nei confronti di società del gruppo integralmente incluse nel consolidamento dei
-
-38
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2019
+(RU 2017 7625).
+RS 952.02
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2019
+(RU 2017 7625).
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2019
+(RU 2017 7625).
 
 O sui fondi propri
 
 952.03
 
-fondi propri e della ripartizione dei rischi (consolidamento integrale) possono essere
-eccettuate dal limite massimo di cui all’articolo 97 se le società del gruppo:
+3 Per le comunicazioni valgono i seguenti giorni di riferimento:
+
 a.
 
-sottostanno singolarmente a una vigilanza adeguata; o
+posizione complessiva: ultimo giorno del trimestre e del semestre attuali;
 
 b.
 
-hanno come controparte esclusiva società del gruppo che sottostanno singolarmente a una vigilanza adeguata.
+fondi propri di base: ultimo giorno del trimestre e del semestre attuali o precedenti.
 
-2 La FINMA è autorizzata a limitare in modo adeguato nelle disposizioni d’esecu-
+4 Devono essere comunicati segnatamente:
 
-zione l’eccezione generale applicabile alle posizioni interne al gruppo prevista al
-capoverso 1.
-3 Le posizioni interne al gruppo nei confronti di altre società del gruppo sottostanno
+a.
 
-in modo aggregato al limite massimo ordinario del 25 per cento dei fondi propri
-computabili corretti conformemente agli articoli 31–40.
+tutti i grandi rischi;
 
-Sezione 3: Obblighi di comunicazione in relazione ai grandi rischi
-Art. 100
+b.
 
-Comunicazione dei grandi rischi
+tutte le posizioni che, senza l’applicazione della riduzione dei rischi secondo
+l’articolo 119 capoverso 1, ammontano almeno al 10 per cento dei fondi
+propri di base computabili;
 
-1 La banca deve comunicare trimestralmente al suo organo competente per la dire-
+c.
 
-zione generale, la vigilanza e il controllo, nonché, entro un mese, alla società di
-audit ai sensi della legislazione sulle banche, per mezzo di un formulario stabilito
-dalla FINMA, un elenco di tutti i grandi rischi esistenti di caso in caso alle scadenze
-scelte.
-2 Inoltre, una comunicazione corrispondente su base consolidata deve essere effet-
+tutte le posizioni complessive alle quali non si applica alcun limite massimo
+e che ammontano almeno al 10 per cento dei fondi propri di base computabili.
 
-tuata semestralmente, entro il termine di sei settimane.
-3 I grandi rischi ai sensi dell’articolo 97 devono essere comunicati prima della dedu-
+5 Devono inoltre essere comunicate ogni anno le 20 posizioni complessive di importo maggiore, indipendentemente dal fatto che si tratti o meno di grandi rischi, a
+eccezione delle posizioni complessive nei confronti di banche centrali e governi
+centrali.
+6 Le posizioni di cui ai capoversi 4 e 5 devono essere comunicate sotto forma di
 
-zione dei fondi propri liberamente disponibili utilizzati (art. 98 cpv. 1 lett. a).
-4 Se il grande rischio concerne un membro degli organi della banca o un partecipante
+valori sia prima che dopo l’applicazione della riduzione dei rischi secondo
+l’articolo 119 capoverso 1.
+7 Se un grande rischio concerne un membro degli organi della banca, un partecipante
 
 qualificato della banca ai sensi dell’articolo 3 capoverso 2 lettera cbis LBCR o una
-persona o società loro vicina, il grande rischio è designato nell’elenco con la voce
-generale «operazioni con gli organi».
-5 Se concerne altre società del gruppo, il grande rischio è designato nell’elenco con
+persona o società loro vicina, nelle comunicazioni il grande rischio è designato con
+la voce generica «operazioni con gli organi».
+8 Se concerne una società del gruppo, nelle comunicazioni il grande rischio è desi-
 
-la voce generale «operazioni del gruppo». Devono parimenti essere comunicate le
-parti della posizione operazioni del gruppo eccettuate dal limite massimo ai sensi
-degli articoli 99 capoverso 1 e 112 capoverso 2 lettera d.
-6 La
+gnato con la voce generica «operazioni del gruppo». Devono parimenti essere comunicate le parti della posizione operazioni del gruppo eccettuate dal limite massimo ai sensi degli articoli 111a capoverso 1 e 112 capoverso 2 lettera d.
+9 La società di audit esamina i sistemi di controllo interno alla banca implementati
 
-società di audit verifica il controllo interno dei grandi rischi e ne valuta
-l’evoluzione.
+per garantire la corretta identificazione e comunicazione dei rischi e valuta l’evoluzione di questi ultimi.
 Art. 101
 
 Comunicazione di superamenti non ammessi
 
 Se constata che un grande rischio supera il limite massimo, senza che si tratti di
-un’eccezione ai sensi dell’articolo 98 capoverso 1, la banca ne deve informare senza
-indugio la società di audit e la FINMA.
+un’eccezione ai sensi dell’articolo 99, la banca ne deve informare senza indugio la
+società di audit e la FINMA e correggere l’eccedenza entro breve termine. Tale
+termine deve essere approvato dalla FINMA. Sono esclusi dall’obbligo di comunicazione i superamenti del limite massimo dovuti all’osservanza del principio della
+contabilizzazione alla data di negoziazione e relativi a operazioni che, in base ai
+giorni di valuta, saranno regolate nei due giorni feriali bancari successivi.
 
-39
+41
 
 952.03
 
@@ -2840,12 +2939,12 @@ Art. 102
 
 Comunicazione di posizioni interne al gruppo
 
-La banca deve allestire trimestralmente un compendio delle posizioni interne al
-gruppo ai sensi dell’articolo 99 e trasmetterlo alla società di audit nonché al suo
-organo competente per la direzione generale, la vigilanza e il controllo unitamente
-all’elenco dei grandi rischi esistenti. In questo contesto va operata una distinzione tra
-società del gruppo ai sensi dell’articolo 99 capoverso 1 e società del gruppo ai sensi
-dell’articolo 99 capoverso 3.
+La banca deve redigere trimestralmente una comunicazione delle posizioni interne al
+gruppo ai sensi dell’articolo 111a e trasmetterla alla società di audit, alla Banca
+nazionale svizzera nonché all’organo competente per la direzione generale, la vigilanza e il controllo unitamente alla comunicazione dei grandi rischi esistenti ai sensi
+dell’articolo 100. In questo contesto va operata una distinzione tra società del gruppo
+secondo l’articolo 111a capoverso 1 e società del gruppo secondo l’articolo 111a
+capoverso 3.
 
 Sezione 4: Principi di calcolo
 Art. 103
@@ -2875,118 +2974,64 @@ dell’emissione,
 6. 1 dal e compreso il sesto giorno feriale bancario dopo la liberazione
 dell’emissione.
 
-Art. 104
-
-Titoli di partecipazione e titoli di credito postergati
-
-Gli strumenti di capitale proprio dedotti dai fondi propri conformemente agli articoli 31–40 non devono essere presi in considerazione nel calcolo della posizione
-complessiva.
-Art. 105
-
-Rettifiche singole di valore e accantonamenti specifici
-
-Le singole rettifiche di valore e gli accantonamenti specifici costituiti per posizioni,
-operazioni fuori bilancio e posizioni lunghe nette vanno dedotte prima della ponderazione delle singole posizioni.
-
-40
-
-O sui fondi propri
-
+Art. 104 e 10557
 Art. 106
-
-952.03
 
 Posizioni da transazioni non regolate
 
 Le transazioni non regolate dopo il quinto giorno feriale bancario (art. 76) devono
 essere incluse nella posizione complessiva al loro valore d’esposizione.
-Art. 107
 
-Derivati
+57
 
-1 I derivati sono convertiti nel loro equivalente di credito conformemente agli arti-
+42
 
-coli 56–59.
-2 In caso di conversione secondo l’approccio standard conformemente agli articoli
+Abrogati dal n. I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2019
+(RU 2017 7625).
 
-56 capoverso 1 lettera a e 57, le banche delle categorie 1–3 di cui all’allegato 3
-OBCR47 devono informarne la FINMA indicando le conseguenze che ne risultano
-per i grandi rischi.48
-Art. 108
+O sui fondi propri
 
-Compensazione
+952.03
 
-La compensazione legale e contrattuale di crediti con impegni nei confronti di
-controparti è ammessa nella medesima misura applicata al calcolo dei fondi propri.
-Art. 109
+Art. 107 e 10858
+Art. 10959
 
 Gruppo di controparti associate
 
-1 La posizione complessiva nei confronti di un gruppo di controparti associate risulta
+1 Sono considerate gruppo di controparti associate le controparti:
 
-dalla somma delle posizioni complessive delle singole controparti.
-2 Due o più persone fisiche o giuridiche sono considerate gruppo di controparti
-
-associate e vanno trattate come singola unità se:
 a.
 
-una di esse partecipa direttamente o indirettamente all’altra con oltre la metà
-dei diritti di voto o esercita altrimenti su di essa un influsso dominante;
+fra le quali vi è un rapporto di controllo o un’interdipendenza economica;
 
 b.
 
-vi è fra esse un’interdipendenza economica palese tale da rendere verosimile
-che le difficoltà finanziarie dell’una producano difficoltà di pagamento da
-parte delle altre;
+detenute come partecipazione dalla medesima persona o che ne sono dominate direttamente o indirettamente; o
 
 c.
 
-sono detenute come partecipazione dalla medesima persona o ne sono dominate;
+che formano un consorzio.
 
-d.
+2 I gruppi di controparti associate devono essere trattati come singola unità.
+3 Se la posizione complessiva nei confronti di una singola controparte supera il
 
-formano un consorzio; o
+5 per cento dei fondi propri di base computabili, entro tre mesi, e in seguito con
+cadenza adeguata, deve essere verificata l’esistenza di un’interdipendenza economica fra le controparti.
+4 Le controparti centrali non sono considerate un gruppo di controparti associate se
 
-e.
-
-le controparti sono fra esse associate da una fonte comune di rifinanziamento.
-
-3 Più consorzi non sono considerati controparti fra esse associate nemmeno in caso
-
-di identità di singoli consorziati o di tutti i consorziati; parimenti le altre posizioni
-nei confronti di singoli consorziati non vanno addizionate.
-4 Le imprese dell’ente pubblico giuridicamente indipendenti non sono considerate
-controparti associate, congiuntamente all’ente di diritto pubblico che le domina, se:
+le posizioni esistenti nei loro confronti riguardano prestazioni di servizi di compensazione.
+5 Le imprese dell’ente pubblico giuridicamente indipendenti non sono considerate,
+congiuntamente all’ente di diritto pubblico che le domina, un gruppo di controparti
+associate se:
 
 a.
 
-47
-48
-
-l’ente di diritto pubblico non risponde per legge degli impegni dell’azienda;
+l’ente di diritto pubblico non risponde per legge degli impegni dell’impresa;
 o
-RS 952.02
-Introdotto dal n. I dell’O del 23 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4683).
 
-41
-
-952.03
 b.
 
-Banche e casse di risparmio
-
-si tratta di una banca.
-
-5 In caso di crediti derivanti da posizioni di cartolarizzazione, di quote di fondi di
-
-investimento o di altri crediti basati su valori patrimoniali, la banca determina il o i
-mutuatari in maniera tale da tener conto della sostanza economica e dei rischi strutturali inerenti a tali operazioni, segnatamente della possibile concentrazione di
-rischi.
-6 Gli investimenti collettivi di capitale e, nel caso degli investimenti collettivi di
-capitale multi-comparto («umbrella funds»), i singoli segmenti patrimoniali sono
-considerati controparti autonome. Se dispone di informazioni attuali sulla composizione degli investimenti di un investimento collettivo di capitale, la banca può
-computare in loro vece le componenti corrispondenti alle posizioni complessive dei
-singoli emittenti dell’investimento.
+l’impresa è una banca.
 
 Art. 110
 
@@ -3006,14 +3051,64 @@ Posizioni delle società del gruppo
 Le società del gruppo costituiscono un gruppo di controparti associate nell’ottica di
 ogni banca del gruppo finanziario o del conglomerato finanziario.
 
+58
+59
+
+Abrogati dal n. I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2019
+(RU 2017 7625).
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2019
+(RU 2017 7625).
+
+43
+
+952.03
+
+Banche e casse di risparmio
+
+Art. 111a60
+
+Posizioni interne al gruppo
+
+1 Se la banca fa parte di un gruppo finanziario o di un conglomerato finanziario
+
+sottoposto a un’adeguata vigilanza su base consolidata, le posizioni interne al gruppo nei confronti di società del gruppo integralmente incluse nel consolidamento dei
+fondi propri e della ripartizione dei rischi possono essere eccettuate dal limite massimo di cui all’articolo 97 se le società del gruppo:
+a.
+
+sottostanno singolarmente a una vigilanza adeguata; o
+
+b.
+
+hanno come controparte esclusiva le società del gruppo che sottostanno singolarmente a una vigilanza adeguata.
+
+2 La
+
+FINMA è autorizzata a limitare in modo adeguato nelle disposizioni
+d’esecuzione l’eccezione applicabile alle posizioni interne al gruppo prevista al
+capoverso 1.
+
+3 Le posizioni interne al gruppo nei confronti di altre società del gruppo sottostanno
+
+in modo aggregato al limite massimo ordinario del 25 per cento dei fondi propri di
+base computabili corretti conformemente agli articoli 31–40.
+
 Sezione 5: Allentamenti e inasprimenti
-Art. 112
-1 In casi particolari la FINMA può allentare o inasprire le norme in materia di ripar-
+Art. 11261
+1 La
 
-tizione dei rischi.
-2 La FINMA può segnatamente:
+FINMA disciplina in quale misura possono essere previste agevolazioni
+nell’adempimento delle norme in materia di ripartizione dei rischi per le banche
+delle categorie 4 e 5 secondo l’allegato 3 OBCR62.
 
-42
+2 La FINMA può inoltre allentare o inasprire le norme in materia di ripartizione dei
+
+rischi. Può segnatamente:
+
+60
+61
+62
+
+44
 
 a.
 
@@ -3030,241 +3125,139 @@ ammettere, previa domanda, superamenti momentanei del limite massimo;
 
 d.
 
-dichiarare non applicabile l’eccezione al limite massimo ai sensi dell’articolo 99 capoverso 1 per singole società del gruppo o per l’insieme delle stesse, o estenderla a singole società del gruppo che non adempiono le condizioni di cui all’articolo 99 capoverso 1;
+dichiarare non applicabile l’eccezione al limite massimo ai sensi dell’articolo 111a capoverso 1 per singole società del gruppo o per l’insieme delle
+stesse, oppure estenderla a singole società del gruppo che non adempiono le
+condizioni di cui all’articolo 111a capoverso 1;
+
+e.
+
+esentare dall’inclusione nella posizione aggregata ai sensi dell’articolo 111a
+capoversi 1 e 3 singole società del gruppo non attive nel settore finanziario;
+
+Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2019 (RU 2017 7625).
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2019
+(RU 2017 7625).
+RS 952.02
 
 O sui fondi propri
 
 952.03
 
-e.
-
-esentare dall’inclusione nella posizione aggregata ai sensi dell’articolo 99
-capoversi 1 e 3 singole società del gruppo non attive nel settore finanziario;
-
 f.
 
-esentare dall’inclusione nella posizione aggregata ai sensi dell’articolo 99
-capoversi 1 e 3 partecipazioni non incluse nel consolidamento ai sensi
+esentare dall’inclusione nella posizione aggregata ai sensi dell’articolo 111a
+capoversi 1 e 3 partecipazioni da non includere nel consolidamento ai sensi
 dell’articolo 9 capoverso 1 lettera a;
 
 g.
 
-ridurre o aumentare per una singola controparte i fattori di ponderazione del
-rischio applicabili;
+ridurre o aumentare per una singola controparte le aliquote di ponderazione
+applicabili;
 
 h.
 
-impartire un termine diverso da quello di cui all’articolo 98 capoverso 3.
+impartire un termine diverso da quello di cui all’articolo 99 capoverso 4;
 
-Capitolo 2: Posizione complessiva e ponderazione
+i.
+
+consentire, in circostanze particolari che la banca deve motivare, che le parti
+interessate non siano considerate un gruppo di controparti associate, anche
+se adempiono le condizioni previste all’articolo 109 capoverso 1;
+
+j.
+
+consentire che le controparti non siano considerate un gruppo di controparti
+associate, a condizione che la banca dimostri che una controparte possa risolvere i problemi finanziari o l’inadempienza di una controparte strettamente legata a essa sotto il profilo economico e trovare un altro partner commerciale o un altro finanziatore entro un termine ragionevole.
+
+Capitolo 2:63 Calcolo della posizione complessiva
+Sezione 1: Ponderazione
 Art. 113
+1 Le posizioni nei confronti di una controparte devono essere in linea di massima
 
-Posizione complessiva
-
-1 La posizione complessiva di una controparte risulta dalle seguenti posizioni:
+ponderate con l’aliquota del 100 per cento.
+2 Devono essere ponderate diversamente le posizioni:
 
 a.
 
-le posizioni ponderate secondo l’articolo 115, tenuto conto delle eccezioni di
-cui all’articolo 114;
+nei confronti dei Cantoni delle classi di rating 1 e 2: con l’aliquota del
+20 per cento;
 
 b.
 
-le posizioni secondo gli articoli 117 e 118;
+in obbligazioni fondiarie svizzere emesse secondo la legge del 25 giugno 193064 sulle obbligazioni fondiarie: con l’aliquota del 10 per cento;
 
 c.
 
-le operazioni fuori bilancio convertite nel loro equivalente di credito
-(art. 119);
+in titoli di credito coperti di cui all’articolo 118 capoverso 1 lettera c: con
+l’aliquota del 20 per cento.
 
-d.
-
-le posizioni di operazioni di mutuo, pronti contro termine e analoghe con
-valori mobiliari (art. 122);
-
-e.
-
-le posizioni lunghe nette in valori mobiliari (art. 123).
-
-2 Nel calcolo della posizione complessiva vanno inclusi almeno i limiti di credito
-
-irrevocabili comunicati alla controparte.
+Sezione 2: Somma
 Art. 114
+Per la determinazione della posizione complessiva nei confronti di una controparte
+occorre sommare le rispettive posizioni nel portafoglio di negoziazione con le posizioni nel portafoglio della banca. Non è consentito compensare le posizioni corte nel
+portafoglio di negoziazione con quelle lunghe nel portafoglio della banca.
+63
+64
 
-Eccezioni alla posizione complessiva
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2019
+(RU 2017 7625).
+RS 211.423.4
 
-Le seguenti posizioni sono escluse dal calcolo della posizione complessiva di una
-controparte:
-a.
-
-le posizioni nei confronti:
-1. di banche centrali e governi centrali, ponderate con l’aliquota 0, e
-2. della BRI, del FMI e di determinate banche multilaterali di sviluppo
-designate dalla FINMA;
-
-b.
-
-le posizioni con una garanzia espressa di controparti ai sensi della lettera a;
-
-c.
-
-le posizioni in obbligazioni fondiarie svizzere;
-
-d.
-
-le posizioni coperte da pegno immobiliare su immobili d’abitazione in Svizzera e all’estero, utilizzati o dati in locazione dal mutuatario stesso, fino a
-concorrenza del 50 per cento del valore venale del singolo immobile;
-
-e.
-
-le posizioni coperte da depositi in contanti, costituiti in pegno presso la banca stessa o almeno garantite in modo equivalente;
-
-43
-
-952.03
-
-Banche e casse di risparmio
-
-f.
-
-le posizioni coperte da titoli di credito emessi dalla banca stessa e costituite
-in pegno o depositate presso la banca stessa;
-
-g.
-
-le posizioni nei confronti di una controparte centrale ai sensi dell’articolo 69
-capoversi 2 e 3.
-
-Art. 115
-
-Ponderazione dei rischi
-
-1 Le posizioni nei confronti di una controparte sono di massima ponderate con
-
-l’aliquota del 100 per cento.
-2 Alle posizioni nei confronti degli enti di diritto pubblico delle classi di rating 1 e 2
-
-si applica un’aliquota di ponderazione del 20 per cento.
-Art. 116
-
-Limiti massimi per i grandi rischi nei confronti di banche e di
-commercianti di valori mobiliari
-
-In deroga all’articolo 97, il limite massimo per i singoli grandi rischi nei confronti di
-banche e di commercianti di valori mobiliari, sempreché non si tratti di banche o di
-gruppi finanziari considerati di rilevanza sistemica a livello nazionale o internazionale, ammonta:
-a.
-
-al 100 per cento dei fondi propri computabili corretti conformemente agli
-articoli 31–40, sempre che tali fondi propri siano inferiori a 250 milioni di
-franchi svizzeri;
-
-b.
-
-a 250 milioni di franchi svizzeri, sempre che i fondi propri computabili
-corretti conformemente agli articoli 31–40 siano compresi tra 250 e 1000
-milioni di franchi svizzeri.
-
-Art. 117
-
-Posizioni collateralizzate
-
-1 Nel caso delle posizioni collateralizzate la banca può includere la parte collatera-
-
-lizzata nella posizione complessiva del terzo o in quella della controparte, se la
-posizione è collateralizzata da uno dei seguenti strumenti e le condizioni di cui
-all’articolo 61 sono adempiute:
-a.
-
-titoli di credito o di partecipazione di terzi, nonché quote di investimenti collettivi di capitale;
-
-b.
-
-depositi fiduciari presso terzi;
-
-c.
-
-garanzie di terzi, sempreché i rischi connessi a eventuali disallineamenti di
-durata o di valuta siano limitati in maniera adeguata.
-
-2 La banca può parimenti calcolare le singole posizioni secondo l’articolo 118 se è
-
-data collateralizzazione in titoli di credito o di partecipazione di terzi o in quote di
-investimenti collettivi di capitale oppure in depositi fiduciari presso terzi.
-
-44
-
-O sui fondi propri
-
-Art. 118
-
-952.03
-
-Computo delle garanzie
-
-1 Le banche che nell’ambito dell’AS-BRI applicano l’approccio semplificato in virtù
-
-dell’articolo 62 capoverso 1 lettera a possono computare garanzie conformemente
-alla procedura di cui all’articolo 117 capoverso 1.
-2 Le banche che nell’ambito dell’AS-BRI applicano l’approccio completo in virtù
-
-dell’articolo 62 capoverso 1 lettera b oppure l’F-IRB devono calcolare per le posizioni collateralizzate valori di posizione interamente adeguati ai sensi dell’articolo 62 capoverso 3.
-3 Le banche che applicano l’A-IRB possono calcolare le posizioni collateralizzate
-
-conformemente al capoverso 2 oppure applicare a tale scopo proprie quote di perdita
-(«loss given default», LGD) e propri valori di posizione («exposure at default»,
-EAD) se:
-a.
-
-le ripercussioni delle garanzie finanziarie possono essere stimate in modo
-affidabile a prescindere da altri aspetti rilevanti per le LGD; e
-
-b.
-
-la procedura corrisponde all’approccio applicato alle esigenze in materia di
-fondi propri.
-
-4 Le garanzie possono essere computate conformemente alla procedura di cui al
-
-capoverso 2 o 3 se i rischi di concentrazione risultanti sono adeguatamente limitati e
-sorvegliati. Nel caso contrario va applicata la procedura ai sensi dell’articolo 117
-capoverso 1.
-5 Le procedure di cui ai capoversi 2 e 3 possono essere applicate soltanto se la banca
-
-effettua test periodici di resistenza («stress tests») in merito alle proprie concentrazioni di rischio di credito, compresi i valori realizzabili di tutte le garanzie destinate
-a questo scopo.
-Art. 119
-
-Operazioni fuori bilancio
-
-Le operazioni fuori bilancio devono essere convertite nel loro equivalente di credito
-conformemente agli articoli 120 e 121 e ponderate in funzione della controparte
-conformemente alle aliquote applicabili ai sensi dell’articolo 115.
-Art. 120
-
-Impegni eventuali e impegni irrevocabili
-
-1 Nel caso di impegni eventuali l’equivalente di credito è calcolato moltiplicando il
-
-valore nominale o il valore di cassa della singola operazione per il suo fattore di
-conversione del credito secondo l’articolo 53 capoverso 2 o secondo l’articolo 54
-capoverso 1.
-2 In deroga al capoverso 1, nel caso degli impegni di credito irrevocabili i valori
-
-nominali delle singole operazioni sono moltiplicati per il fattore di conversione di
-credito equivalente a 1,0.
-3 Agli impegni di credito irrevocabili nell’ambito di un credito sindacato vanno
-
-applicati i seguenti fattori di conversione del credito:
-a.
-
-0,0 dal momento dell’assunzione dell’impegno da parte della banca fino a
-quello della ricezione e della conferma da parte della controparte;
 45
 
 952.03
 
 Banche e casse di risparmio
+
+Sezione 3: Calcolo delle posizioni in generale
+Art. 115
+
+Derivati, operazioni di mutuo, operazioni pronti contro termine e
+analoghe con valori mobiliari nonché altri strumenti che presentano
+un rischio di credito della controparte
+
+1 I valori delle posizioni per i derivati che figurano nel portafoglio della banca e in
+
+quello di negoziazione devono essere calcolati in relazione al rischio di credito della
+controparte secondo l’articolo 57.
+2 Per i derivati non lineari che figurano nel portafoglio di negoziazione, nel valore
+
+delle posizioni deve inoltre essere calcolato il rischio di credito dei valori patrimoniali sottostanti («underlyings») ipotizzando una perdita di valore totale.
+3 I valori delle posizioni per le operazioni di mutuo, le operazioni pronti contro
+termine e analoghe con valori mobiliari, che figurano nel portafoglio della banca e in
+quello di negoziazione, devono essere calcolati secondo l’approccio semplificato o
+completo disponibili per il calcolo dei fondi propri minimi. Gli approcci modello
+non possono essere applicati. La FINMA emana le disposizioni di esecuzione.
+
+Art. 116
+
+Altre posizioni in bilancio
+
+Per le posizioni in bilancio che figurano nel portafoglio della banca ma non rientrano
+nel campo di applicazione dell’articolo 115, è determinante il valore contabile del
+rendiconto. Le singole rettifiche di valore e gli accantonamenti specifici costituiti
+per posizioni in bilancio possono essere dedotti. In alternativa la banca può utilizzare
+anche il valore lordo senza dedurre le singole rettifiche di valore e gli adeguamenti
+di valore.
+Art. 117
+
+Posizioni fuori bilancio
+
+1 Le posizioni fuori bilancio che figurano nel portafoglio della banca devono essere
+
+convertite nel loro equivalente di credito applicando il fattore di conversione del
+credito secondo l’allegato 1. Le singole rettifiche di valore e gli accantonamenti
+specifici costituiti per posizioni fuori bilancio possono essere dedotti. Se si tratta
+delle posizioni di cui all’allegato 1 numero 1.3, occorre applicare un fattore di conversione del credito pari allo 0,1 anziché allo 0,0.
+2 Agli impegni di credito irrevocabili nell’ambito di un credito sindacato devono
+essere applicati i seguenti fattori di conversione del credito:
+
+46
+
+a.
+
+0,1 dal momento dell’assunzione dell’impegno da parte della banca fino a
+quello della ricezione e della conferma da parte della controparte;
 
 b.
 
@@ -3280,65 +3273,105 @@ d.
 
 1,0 per l’intera quota non sindacata dopo 90 giorni (rischio residuo).
 
-4 L’articolo 117 capoverso 1 si applica per analogia agli impegni eventuali e agli
+O sui fondi propri
 
-impegni irrevocabili per i quali la banca ha ceduto sottopartecipazioni.
-Art. 121
+Art. 118
 
-Derivati
+952.03
 
-1 I derivati sono trattati secondo l’articolo 107.
-2 Se l’operazione con derivati non viene regolata alla scadenza si applica la normativa di cui all’articolo 106.
+Disposizioni di esecuzione della FINMA concernenti il calcolo delle
+diverse posizioni
 
-Art. 122
+1 La FINMA disciplina il calcolo:
 
-Operazioni di mutuo e operazioni pronti contro termine e analoghe
-con valori mobiliari
+a.
 
-Le operazioni di mutuo, pronti contro termine e analoghe con valori mobiliari sono
-trattate secondo l’articolo 118.
-Art. 12349
+delle posizioni nel portafoglio di negoziazione;
 
-Posizioni complessive specifiche all’emittente
+b.
 
-Tenuto conto delle eccezioni ai sensi dell’articolo 114, le posizioni lunghe nette di
-ogni singolo emittente all’interno e all’esterno del portafoglio di negoziazione sono
-calcolate separatamente per i titoli di credito e di partecipazione ai sensi degli articoli 51 e 52. Gli impegni fissi di sottoscrizione di emissioni possono essere trattati
-conformemente all’articolo 103. Il risultato della somma delle singole posizioni
-lunghe corrisponde alla posizione complessiva specifica all’emittente.
+delle posizioni nei confronti di controparti centrali;
+
+c.
+
+delle posizioni in titoli di credito coperti;
+
+d.
+
+delle posizioni in investimenti collettivi di capitale, cartolarizzazioni e altre
+strutture di investimento;
+
+e.
+
+di ulteriori posizioni.
+
+2 A tale scopo essa si fonda sugli standard minimi di Basilea.
+
+Sezione 4: Riduzione dei rischi
+Art. 119
+1 Nel calcolo delle posizioni complessive è possibile considerare:
+
+a.
+
+la compensazione di posizioni in bilancio («netting»);
+
+b.
+
+le garanzie;
+
+c.
+
+i derivati di credito;
+
+d.
+
+le garanzie riconosciute secondo l’AS-BRI.
+
+2 Su richiesta, le banche devono comprovare alla società di audit o alla FINMA che
+
+questi strumenti di riduzione dei rischi sono legalmente eseguibili nel quadro dei
+relativi ordinamenti giuridici.
+3 La FINMA emana disposizioni di esecuzione tecniche. A tale scopo essa si fonda
+
+sugli standard minimi di Basilea.
+Art. 120 a 123
+Abrogati
+
+47
+
+952.03
+
+Banche e casse di risparmio
 
 Titolo quinto: Disposizioni per le banche di rilevanza sistemica
 Capitolo 1: Disposizioni generali
-Art. 124
+Art. 12465
 
 Principio
 
 1 Oltre alle esigenze, applicabili a tutte le banche, relative ai fondi propri e alla
 
-ripartizione dei rischi secondo i titoli terzo e quarto, alle banche di rilevanza sistemica si applicano anche le esigenze particolari del presente titolo.
-2 Fatto
+ripartizione dei rischi giusta i titoli secondo, terzo e quarto, alle banche di rilevanza
+sistemica si applicano anche le esigenze particolari del presente titolo.
+2 L’entità delle esigenze particolari è definita al massimo livello del gruppo finanzia-
 
-salvo l’articolo 125, queste esigenze particolari relative ai fondi propri
-devono essere adempiute sia a livello di gruppo finanziario che a livello di singolo
+rio.
+3 Le esigenze particolari devono essere adempiute a livello di gruppo finanziario e a
 
-49
+livello di ogni singolo istituto autorizzato conformemente alla LBCR o alla legge del
+24 marzo 199566 sulle borse da tutte le unità che esercitano funzioni di rilevanza
+sistemica. La FINMA può escludere le unità:
+a.
 
-46
+la cui partecipazione diretta alle funzioni di rilevanza sistemica in Svizzera
+del gruppo finanziario non supera globalmente la quota del 5 per cento; o
 
-Nuovo testo giusta il n. 4 dell’all. 2 dell’O sulle banche del 30 apr. 2014, in vigore dal
-1° gen. 2015 (RU 2014 1269).
+b.
 
-O sui fondi propri
+la cui importanza per il mantenimento delle funzioni di rilevanza sistemica
+in Svizzera del gruppo finanziario è altrimenti esigua.
 
-952.03
-
-istituto, se i singoli istituti esercitano funzioni di rilevanza sistemica del gruppo
-finanziario.50
-3 L’entità delle esigenze è definita al massimo livello del gruppo finanziario. Essa è
-
-determinante per stabilire i fondi propri necessari del gruppo finanziario e di tutti i
-singoli istituti che esercitano funzioni di rilevanza sistemica.51
-Art. 124a52
+Art. 124a67
 
 Banche di rilevanza sistemica attive a livello internazionale e non
 attive a livello internazionale
@@ -3355,95 +3388,35 @@ esposizione all’estero.
 3 Le altre banche di rilevanza sistemica non sono considerate attive a livello interna-
 
 zionale.
-Art. 125
+Art. 12568
+Art. 125a69
 
-Agevolazioni per il gruppo finanziario e i singoli istituti
+65
+66
+67
+68
+69
 
-1 La FINMA concede agevolazioni a livello di singolo istituto se:
+48
 
-a.
-
-le esigenze a livello di singolo istituto comportano un aumento delle esigenze a livello di gruppo finanziario; e
-
-b.
-
-la banca ha preso a livello di gruppo finanziario tutte le misure ragionevolmente esigibili per evitare l’aumento delle esigenze.
-
-2 Non sono ragionevolmente esigibili le misure che impongono l’adozione di una
-
-struttura del gruppo o di un’organizzazione specifiche.
-3 Se modifica la struttura del suo gruppo o la sua organizzazione, la banca ha diritto
-
-ad agevolazioni soltanto se contemporaneamente sono adempiute le condizioni di
-cui al capoverso 1.
-3bis Le agevolazioni sono concesse a singoli istituti soltanto se il loro rapporto diretto
-con le funzioni di rilevanza sistemica in Svizzera non supera globalmente la quota
-del 5 per cento o se la loro importanza per il mantenimento delle funzioni di rilevanza sistemica in Svizzera del gruppo finanziario è altrimenti esigua.53
-3ter Le esigenze in materia di fondi propri a livello di singolo istituto devono corri-
-
-spondere almeno agli standard minimi di Basilea, a prescindere dalle agevolazioni.54
-
-50
-51
-52
-53
-54
-
-Nuovo testo giusta il n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016
-(RU 2016 1725).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019
+(RU 2018 5241).
+RS 954.1
 Introdotto dal n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
-Introdotto dal n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
-Introdotto dal n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
-Introdotto dal n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
+Abrogato dal n. I dell’O del 21 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 5241).
+Introdotto dal n. I dell’O dell’11 mag. 2016 (RU 2016 1725). Abrogato dal n. I dell’O del
+22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7625).
 
-47
+O sui fondi propri
 
 952.03
 
-Banche e casse di risparmio
-
-4 Possono essere concesse in particolare le agevolazioni seguenti in virtù del capo-
-
-verso 1, singolarmente o in combinazione:
-a.
-
-per i singoli istituti sono definite esigenze in materia di fondi propri inferiori
-a quelle del gruppo finanziario. I singoli istituti di rilevanza sistemica
-devono tuttavia detenere in ogni caso fondi propri pari almeno al 14 per
-cento delle posizioni ponderate in funzione del rischio;
-
-b.
-
-le deduzioni per partecipazioni sono ridotte;
-
-c.
-
-le esigenze interne di copertura mediante fondi propri sono ridotte in seno al
-gruppo;
-
-d.
-
-il finanziamento del gruppo è facilitato.
-
-5 Le esigenze particolari a livello di gruppo finanziario e a livello di singolo istituto
-
-di rilevanza sistemica e le agevolazioni concesse sono pubblicate:
-a.
-
-dalla FINMA, per quel che concerne i principi generali; e
-
-b.
-
-dalla banca o dal gruppo finanziario nell’ambito del loro rendiconto ordinario, con indicazione della quota di capitale.
-
-Art. 125a55
-
 Capitolo 2:
 Capitale convertibile e strumenti di debito a copertura delle perdite
-nell’applicazione di misure in caso di insolvenza56
+nell’applicazione di misure in caso di insolvenza70
 Art. 126
 
-Capitale convertibile57
+Capitale convertibile71
 
 1 Sono considerati capitale convertibile il capitale di cui all’articolo 11 capoverso 1
 
@@ -3452,13 +3425,6 @@ derivante da prestiti con rinuncia al credito conformemente all’articolo 11 ca
 2 Il capitale convertibile è emesso a destinazione di investitori esterni al gruppo
 
 finanziario:
-
-55
-56
-57
-
-48
-
 a.
 
 dalla società madre del gruppo;
@@ -3471,18 +3437,7 @@ c.
 
 da un’altra società del gruppo, previa approvazione della FINMA.
 
-Introdotto dal n. I dell’O dell’11 mag. 2016 (RU 2016 1725). Abrogato dal n. I dell’O del
-22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7625).
-Nuovo testo giusta il n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016
-(RU 2016 1725).
-Nuovo testo giusta il n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016
-(RU 2016 1725).
-
-O sui fondi propri
-
-Art. 126a58
-
-952.03
+Art. 126a72
 
 Strumenti di debito a copertura delle perdite nell’applicazione di
 misure in caso di insolvenza
@@ -3492,6 +3447,11 @@ misure in caso di insolvenza
 misure in caso di insolvenza («bail-in bond») soltanto per adempiere le esigenze
 relative ai fondi supplementari in grado di assorbire le perdite secondo il capitolo 4,
 se essi:
+
+70
+71
+72
+
 a.
 
 sono interamente versati;
@@ -3523,6 +3483,18 @@ f.
 
 non contengono un’opzione di risoluzione anticipata da parte dei creditori;
 
+Nuovo testo giusta il n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016
+(RU 2016 1725).
+Nuovo testo giusta il n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016
+(RU 2016 1725).
+Introdotto dal n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
+
+49
+
+952.03
+
+Banche e casse di risparmio
+
 g.
 
 non sono compensabili né collateralizzati o garantiti in modo tale da limitare
@@ -3553,24 +3525,13 @@ fondi supplementari in grado di assorbire le perdite.
 2 La FINMA può assimilare i prestiti che soddisfano i criteri di cui al capoverso 1 ai
 
 «bail-in bond».
-3 La FINMA deve essere informata in merito al rimborso di strumenti di debito di
+3 La FINMA deve essere informata in merito al rimborso di «bail-in bond» o di
 
-cui ai capoversi 1 e 2, emessi con la sua approvazione e da rimborsare prima della
-loro scadenza senza la sua approvazione.
-
-58
-
-Introdotto dal n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
-
-49
-
-952.03
-
-Banche e casse di risparmio
-
+prestiti di cui ai capoversi 1 e 2, emessi con la sua approvazione e da rimborsare
+prima della loro scadenza senza la sua approvazione.73
 Art. 127
 
-Computabilità del capitale convertibile59
+Computabilità del capitale convertibile74
 
 1 Il capitale convertibile è computabile a titolo di componente dei fondi propri nella
 
@@ -3592,7 +3553,7 @@ diritto societario e del mercato dei capitali.
 3 Prima della conversione, il capitale convertibile deve adempiere almeno le condi-
 
 zioni applicabili ai fondi propri complementari secondo l’articolo 30.
-Art. 127a60
+Art. 127a75
 
 Computabilità dei «bail-in bond»
 
@@ -3600,6 +3561,22 @@ Computabilità dei «bail-in bond»
 
 essere computati, per l’ammontare del credito, nei fondi supplementari in grado di
 assorbire le perdite secondo il capitolo 4, purché la loro durata residua sia di almeno
+73
+74
+75
+
+50
+
+Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019
+(RU 2018 5241).
+Nuovo testo giusta il n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016
+(RU 2016 1725).
+Introdotto dal n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
+
+O sui fondi propri
+
+952.03
+
 un anno. Se la durata residua è inferiore a due anni, i «bail-in bond» possono essere
 computati per il 50 per cento dell’ammontare del credito.
 2 I fondi supplementari in grado di assorbire le perdite devono avere scadenze sca-
@@ -3619,20 +3596,7 @@ menti di capitale con conversione o riduzione del credito di altre banche né «
 bond» di altre banche svizzere o estere di rilevanza sistemica. Sono escluse le posizioni in relazione alla definizione di corsi d’acquisto e di vendita nella funzione di
 «market maker» nonché le posizioni detenute a corto termine in relazione con operazioni d’emissione.
 
-59
-60
-
-50
-
-Nuovo testo giusta il n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016
-(RU 2016 1725).
-Introdotto dal n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
-
-O sui fondi propri
-
-952.03
-
-Capitolo 3:61
+Capitolo 3:76
 Fondi propri necessari alla continuazione dell’attività ordinaria della
 banca
 Art. 128
@@ -3663,6 +3627,8 @@ da supplementi in funzione della quota di mercato e delle dimensioni della banca
 corrispondenti all’esposizione totale.
 2 L’esigenza di base ammonta al:
 
+76
+
 a.
 
 4,5 per cento per il «leverage ratio»;
@@ -3670,6 +3636,15 @@ a.
 b.
 
 12,86 per cento per la quota di RWA.
+
+Nuovo testo giusta il n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016
+(RU 2016 1725).
+
+51
+
+952.03
+
+Banche e casse di risparmio
 
 3 Per stabilire i supplementi la FINMA assegna periodicamente alle banche livelli
 
@@ -3702,17 +3677,6 @@ l’8 per cento per la quota di RWA.
 devono detenere un cuscinetto di fondi propri sino all’ammontare
 dell’esigenza complessiva.
 
-61
-
-Nuovo testo giusta il n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016
-(RU 2016 1725).
-
-51
-
-952.03
-
-Banche e casse di risparmio
-
 3 Le esigenze relative al cuscinetto di fondi propri dovrebbero essere adempiute
 
 durevolmente. Se la banca registra perdite, esso può temporaneamente scendere al di
@@ -3728,6 +3692,9 @@ Qualità del capitale
 
 I fondi propri volti ad adempiere le esigenze devono avere almeno la seguente
 qualità:
+
+52
+
 a.
 
 esigenza relativa al «leverage ratio»:
@@ -3744,13 +3711,19 @@ esigenze relative alla quota di RWA:
 1. fondi propri minimi: fondi propri di base di qualità primaria; per adempiere questa esigenza, per una quota massima del 3,5 per cento possono
 essere utilizzati in qualità di fondi propri di base supplementari sotto
 forma di capitale convertibile con un «trigger» elevato,
-2. cuscinetto di fondi propri: fondi propri di base di qualità primaria; per
-adempiere questa esigenza, per una quota massima dello 0,8 per cento
-possono essere utilizzati in qualità di fondi propri di base supplementari
-sotto forma di capitale convertibile con un «trigger» elevato.
+
+O sui fondi propri
+
+2.
 
 Art. 131a
 
+952.03
+
+cuscinetto di fondi propri: fondi propri di base di qualità primaria; per
+adempiere questa esigenza, per una quota massima dello 0,8 per cento
+possono essere utilizzati in qualità di fondi propri di base supplementari
+sotto forma di capitale convertibile con un «trigger» elevato.
 Cuscinetti anticiclici
 
 Le esigenze relative ai cuscinetti anticiclici secondo gli articoli 44 e 44a devono
@@ -3764,48 +3737,94 @@ In circostanze particolari la FINMA può esigere, nel singolo caso, fondi propri
 supplementari o definire esigenze qualitative più elevate, secondo i criteri enunciati
 nell’articolo 45.
 
-52
+Capitolo 4:77 Fondi supplementari in grado di assorbire le perdite
+Art. 13278
 
-O sui fondi propri
+Principio
+
+1 Le banche di rilevanza sistemica devono detenere durevolmente fondi supplemen-
+
+tari per garantire un eventuale risanamento o un’eventuale liquidazione secondo i
+capi undicesimo e dodicesimo LBCR.
+2 L’esigenza relativa a questi fondi supplementari è calcolata in base all’esigenza
+
+complessiva consistente dell’esigenza di base e dei supplementi secondo
+l’articolo 129. Essa è pari al:
+a.
+
+100 per cento dell’esigenza complessiva nel caso di una banca di rilevanza
+sistemica attiva a livello internazionale, fatto salvo uno sconto secondo
+l’articolo 133;
+
+b.
+
+40 per cento dell’esigenza complessiva nel caso di una banca di rilevanza
+sistemica non attiva a livello internazionale.
+
+3 I fondi supplementari devono essere detenuti sotto forma di «bail-in bond» che
+
+soddisfano le esigenze di cui all’articolo 126a. Sono fatti salvi i capoversi 4–7 e
+l’articolo 132a.
+4 Se una banca di rilevanza sistemica detiene i fondi supplementari sotto forma di
+
+fondi propri di base di qualità primaria o sotto forma di capitale convertibile che
+soddisfa le esigenze relative ai fondi propri di base supplementari, le esigenze di cui
+al capoverso 2 sono ridotte del fattore 0,5 proporzionalmente ai fondi supplementari
+detenuti in questa forma. Le esigenze possono essere ridotte al massimo di un terzo.
+77
+78
+
+Nuovo testo giusta il n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016
+(RU 2016 1725).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019
+(RU 2018 5241).
+
+53
 
 952.03
 
-Capitolo 4:62 Fondi supplementari in grado di assorbire le perdite
-Art. 132
+Banche e casse di risparmio
 
-Fondi supplementari in grado di assorbire le perdite delle banche di
-rilevanza sistemica attive a livello internazionale
+5 Se una banca di rilevanza sistemica attiva a livello internazionale detiene i fondi
 
-1 Le banche di rilevanza sistemica attive a livello internazionale secondo l’arti-
+supplementari sotto forma di capitale secondo il capoverso 4, tale capitale le viene
+computato in maniera privilegiata ai sensi del capoverso 4 fino a un ammontare
+massimo del 2 per cento per il «leverage ratio» e del 5,8 per cento per la quota di
+RWA. Le esigenze relative alla capacità di assorbimento delle perdite secondo le
+raccomandazioni del «Financial Stability Board»79 devono essere adempiute.
+6 I fondi propri che una banca detiene per adempiere le esigenze di cui al presente
 
-colo 124a devono detenere durevolmente fondi supplementari per garantire un
-eventuale risanamento o un’eventuale liquidazione secondo i capi undicesimo e
-dodicesimo LBCR.
-2 L’ammontare di questi fondi supplementari corrisponde all’esigenza complessiva
+capitolo non possono essere impiegati contemporaneamente per adempiere le esigenze di cui agli articoli 128–131b.
+7 Se in precedenza ha detenuto fondi propri per adempiere le esigenze di cui al
 
-consistente dell’esigenza di base e dei supplementi secondo l’articolo 129.
-3 Fatti salvi i capoversi 4 e 5, i fondi supplementari devono essere detenuti sotto
+presente capitolo, la banca può successivamente impiegare tali fondi per adempiere
+le esigenze di cui agli articoli 128–131b soltanto se le esigenze del presente articolo
+continuano a essere adempiute con i fondi residui.
+Art. 132a80
 
-forma di «bail-in bond» che soddisfano le esigenze secondo l’articolo 126a.
-4 Se una banca detiene fondi supplementari sotto forma di capitale convertibile, per
+Banche con una garanzia dello Stato o un meccanismo analogo
 
-il quale come evento determinante è definito il momento in cui i fondi propri di base
-di qualità primaria computabili scendono sotto il 5,125 per cento per quanto riguarda
-la quota di RWA (capitale convertibile con un «trigger» basso), tale capitale convertibile le viene computato in maniera privilegiata fino all’ammontare del 2 per cento
-per il «leverage ratio» e del 5,8 per cento per la quota di RWA. L’esigenza di cui al
-capoverso 1 viene ridotta del fattore 0,5 proporzionalmente a tale capitale convertibile.
-5 I fondi propri che una banca non impiega per adempiere le esigenze secondo gli
+Se una banca di rilevanza sistemica non attiva a livello internazionale dispone di
+un’esplicita garanzia dello Stato rilasciata da un Cantone o di un meccanismo analogo, l’esigenza di cui all’articolo 132 capoverso 2 lettera b è considerata:
+a.
 
-articoli 128–131 possono essere computati per adempiere le esigenze previste dal
-presente capitolo, tenendo conto degli standard internazionali.
+adempiuta nella misura dell’importo garantito fino alla metà al massimo del
+40 per cento richiesto;
+
+b.
+
+adempiuta interamente nella misura dell’importo garantito se, in caso di crisi, i fondi corrispondenti non gravati sono messi a disposizione della
+FINMA in tempi brevi e in maniera irrevocabile; la FINMA decide nel singolo caso se queste condizioni sono soddisfatte.
+
 Art. 133
 
-Sconti
+Sconti per le banche di rilevanza sistemica attive a livello
+internazionale81
 
 1 La FINMA stabilisce gli sconti per le misure volte a migliorare le possibilità com-
 
 plessive di risanamento e liquidazione del gruppo finanziario conformemente agli
-articoli 65 e 66 OBCR63, previa consultazione della Banca nazionale svizzera:
+articoli 65 e 66 OBCR82, previa consultazione della Banca nazionale svizzera:
 a.
 
 in base all’efficacia di tali misure; e
@@ -3820,27 +3839,28 @@ scendere sotto il 3 per cento per il «leverage ratio» e sotto l’8,6 per cent
 quota di RWA.
 3 La riduzione non deve:
 
-62
-63
+79
+80
+81
+82
 
-a.
+54
 
-comportare il mancato rispetto degli standard internazionali, considerando il
-computo del capitale convertibile di cui all’articolo 132 capoverso 4;
-
-b.
-
-compromettere l’attuabilità del piano d’emergenza.
-
-Nuovo testo giusta il n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016
-(RU 2016 1725).
+Total Loss-Absorbing Capacity Term Sheet del 9 nov. 2015.
+Introdotto dal n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5241).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019
+(RU 2018 5241).
 RS 952.02
 
-53
+O sui fondi propri
 
 952.03
 
-Banche e casse di risparmio
+a.83 comportare il mancato rispetto degli standard internazionali, considerando il
+computo dei fondi propri di base di qualità primaria o del capitale convertibile di cui all’articolo 132 capoverso 4;
+b.
+
+compromettere l’attuabilità del piano d’emergenza.
 
 4 Il fatto di provare che il piano d’emergenza garantisce il mantenimento delle
 
@@ -3853,81 +3873,60 @@ Art. 134 e 135
 Abrogati
 
 Capitolo 5: Norme particolari in materia di ripartizione dei rischi
-Art. 136
+Art. 13684
 
 Grande rischio
 
-1 Un grande rischio può ammontare al massimo al 25 per cento della parte dei fondi
+1 Un grande rischio può ammontare al massimo al 25 per cento dei fondi propri di
 
-propri di base di qualità primaria che non è utilizzata per adempiere le esigenze
-relative ai fondi supplementari in grado di assorbire le perdite.64
-2 Il limite massimo di un grande rischio può essere superato soltanto se:
+base computabili corretti conformemente agli articoli 31–40 che non sono utilizzati
+per adempiere le esigenze relative ai fondi supplementari in grado di assorbire le
+perdite.
+2 Un grande rischio può ammontare al massimo al 15 per cento dei fondi propri di
 
-a.65 l’importo eccedentario è coperto da fondi propri di base di qualità primaria
-che non sono richiesti per la copertura dei fondi propri necessari alla continuazione dell’attività ordinaria della banca; o
+base secondo il capoverso 1 in caso di:
+a.
+
+posizioni nei confronti di altre banche di rilevanza sistemica secondo
+l’articolo 8 capoverso 3 LBCR;
+
 b.
 
-il superamento costituisce unicamente la conseguenza della riunione di controparti finora indipendenti tra loro o della riunione della banca con altre
-imprese attive nel settore finanziario.
+posizioni nei confronti di banche estere di rilevanza sistemica designate
+«Global Systemically Important Banks» dal «Financial Stability Board».
 
-3 Se vengono utilizzati fondi propri per la copertura del superamento del limite di un
+3 Il limite massimo di cui al capoverso 2 deve essere rispettato entro 12 mesi dalla
 
-grande rischio, occorre menzionarlo nella comprova dei fondi propri ai sensi
-dell’articolo 14.
-4 L’importo che supera il limite massimo conformemente al capoverso 2 lettera b
+designazione:
+a.
 
-non può essere ulteriormente aumentato. L’eccedenza deve essere eliminata entro
-due anni.
+di una banca quale banca di rilevanza sistemica secondo l’articolo 8 capoverso 3 LBCR;
 
-64
-65
+b.
 
-54
+di una banca estera quale «Global Systemically Important Bank» secondo il
+capoverso 2 lettera b.
 
-Nuovo testo giusta il n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016
-(RU 2016 1725).
-Nuovo testo giusta il n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016
-(RU 2016 1725).
+4 Per il resto si applica per analogia l’articolo 99.
 
-O sui fondi propri
+83
+84
+
+Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019
+(RU 2018 5241).
+Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2019
+(RU 2017 7625).
+
+55
 
 952.03
 
+Banche e casse di risparmio
+
 Titolo sesto: Disposizioni transitorie e finali
 Capitolo 1: Disposizioni transitorie
-Sezione 1: Disposizioni transitorie del 1° giugno 201266
-Art. 137
-
-Copertura con fondi propri di rischi di credito, rischi senza
-controparte e rischi di mercato secondo il diritto anteriore
-
-1 Le banche che hanno ponderato le loro posizioni secondo il diritto anteriore conformemente alle disposizioni applicabili all’approccio standard svizzero (AS-CH)
-possono applicare detto approccio fino al 31 dicembre 2018 per determinare le
-posizioni ponderate in funzione del loro rischio di credito (art. 42 cpv. 2 lett. a),
-eccettuate le posizioni direttamente o indirettamente garantite da pegno immobiliare
-su immobili d’abitazione. Per la copertura di posizioni per le quali sono necessari
-fondi propri possono dedurre dalle posizioni ponderate il 75 per cento delle rettifiche
-di valore e degli accantonamenti iscritti a bilancio, sempreché tali posizioni non
-siano compensate.67
-2 Le banche che optano per detta possibilità determinano le loro posizioni ponderate
-
-per i rischi senza controparte (art. 42 cpv. 2 lett. b) e i loro fondi propri minimi
-necessari alla copertura dei rischi di mercato (art. 42 cpv. 2 lett. c) parimenti
-secondo il diritto anteriore.
-Art. 138
-
-Ulteriore applicazione dell’approccio svizzero per calcolare i grandi
-rischi secondo il diritto anteriore
-
-1 Le banche che per i rischi di credito applicano l’AS-CH durante il periodo transito-
-
-rio di cui all’articolo 137 possono determinare i loro grandi rischi conformemente
-all’approccio svizzero in materia di ripartizione del rischio secondo il diritto anteriore.
-2 Dal 1° gennaio 2013 devono tuttavia ponderare al 100 per cento le posizioni nei
-
-confronti delle banche e dei commercianti di valori mobiliari e rispettare i limiti
-massimi per i grandi rischi nei confronti delle banche e dei commercianti di valori
-mobiliari conformemente all’articolo 116.
+Sezione 1: Disposizioni transitorie del 1° giugno 201285
+Art. 137 e 13886
 Art. 139
 
 Entrata in vigore della copertura con fondi propri di derivati
@@ -3936,22 +3935,6 @@ centrali
 
 La FINMA stabilisce a partire da quando le nuove norme degli standard minimi di
 Basilea sui derivati negoziati in borsa (art. 56 cpv. 4) e i rischi di credito nei confronti di controparti centrali (art. 69 e 70) devono essere rispettate.
-
-66
-67
-
-Nuovo testo giusta il n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016
-(RU 2016 1725).
-Nuovo testo giusta il n. 4 dell’all. 2 dell’O sulle banche del 30 apr. 2014, in vigore dal
-1° gen. 2015 (RU 2014 1269). La correzione del 10 nov. 2015 concerne soltanto il testo
-francese (RU 2015 4297).
-
-55
-
-952.03
-
-Banche e casse di risparmio
-
 Art. 140
 
 Fondi propri computabili
@@ -3979,6 +3962,21 @@ primaria o fondi propri di base supplementari e che sono stati emessi prima del
 conformemente alle disposizioni dei capoversi 6 e 7. È escluso il capitale di partecipazione di banche non organizzate sotto forma di società anonima; il capitale di
 partecipazione di siffatte banche può continuare a essere computato sui fondi propri
 di base di qualità primaria secondo lo stesso meccanismo.
+
+85
+86
+
+56
+
+Nuovo testo giusta il n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016
+(RU 2016 1725).
+Abrogati dal n. I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2019
+(RU 2017 7625).
+
+O sui fondi propri
+
+952.03
+
 2 I fondi propri complementari emessi prima del 12 settembre 2010 secondo il diritto
 anteriore e non considerati fondi propri complementari conformemente alla presente
 ordinanza possono essere computati in maniera decrescente come fondi propri
@@ -4015,12 +4013,6 @@ alle lettere d ed e costituiscono i fondi propri complementari.
 5 Tutte le componenti di cui ai capoversi 1 e 2 sono rilevate quantitativamente al
 
 momento dell’entrata in vigore della presente ordinanza e addizionate per categoria.
-56
-
-O sui fondi propri
-
-952.03
-
 6 Gli importi determinati il 1° gennaio 2013 conformemente al capoverso 5 sono
 
 ridotti ogni anno del 10 per cento, la prima volta il 1° gennaio 2013. Essi costituiscono il limite massimo delle componenti dei fondi propri che possono essere computate secondo il diritto anteriore nell’anno considerato. Gli importi sono computati
@@ -4056,6 +4048,12 @@ dal 1° gennaio 2017: 80 per cento dell’importo determinante;
 e.
 
 dal 1° gennaio 2018: 100 per cento dell’importo determinante.
+
+57
+
+952.03
+
+Banche e casse di risparmio
 
 2 La quota delle posizioni di cui al capoverso 1 non soggetta a deduzione è presa in
 
@@ -4094,29 +4092,35 @@ dal 1° gennaio 2017: 20 per cento dell’importo determinante;
 completamente.
 6 Fino al 31 dicembre 2017 il limite 3 della franchigia (art. 35 cpv. 4) è pari al 15 per
 
-cento dei fondi propri di base di qualità primaria tenuto conto di tutti gli adegua-
-
-57
-
-952.03
-
-Banche e casse di risparmio
-
-menti prudenziali, fatta eccezione per la deduzione dell’importo superiore al limite 3
-della franchigia.68
+cento dei fondi propri di base di qualità primaria tenuto conto di tutti gli adeguamenti prudenziali, fatta eccezione per la deduzione dell’importo superiore al limite 3
+della franchigia.87
 7 Nuove deduzioni dai fondi propri di base supplementari o dai fondi propri com-
 
 plementari sono introdotte secondo la medesima procedura graduale di cui ai capoversi 1–5.
-Art. 143 a 14769
-Art. 148
+Art. 143 a 14788
+Art. 14889
+Art. 148a90
 
-Applicabilità del diritto anteriore per le banche di rilevanza sistemica
+87
+88
+89
+90
 
-Le decisioni sulle esigenze particolari in materia di fondi propri emanate nei confronti delle banche di rilevanza sistemica in virtù del diritto anteriore si applicano al
-più tardi fino al 31 dicembre 2018.
-Art. 148a70
+58
 
-Sezione 2:71 Disposizioni transitorie della modifica dell’11 maggio 2016
+Nuovo testo giusta il n. 4 dell’all. 2 dell’O sulle banche del 30 apr. 2014, in vigore dal
+1° gen. 2015 (RU 2014 1269).
+Abrogati dal n. I dell’O dell’11 mag. 2016, con effetto dal 1° lug. 2016 (RU 2016 1725).
+Abrogato dal n. I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2019
+(RU 2017 7625).
+Introdotto dal n. 4 dell’all. 2 dell’O sulle banche del 30 apr. 2014 (RU 2014 1269).
+Abrogato dal n. I dell’O dell’11 mag. 2016, con effetto dal 1° lug. 2016 (RU 2016 1725).
+
+O sui fondi propri
+
+952.03
+
+Sezione 2:91 Disposizioni transitorie della modifica dell’11 maggio 2016
 Art. 148b
 
 Qualità del capitale
@@ -4124,14 +4128,6 @@ Qualità del capitale
 1 Riguardo alla qualità del capitale richiesta secondo l’articolo 131, sono computati i
 
 seguenti elementi:
-
-68
-69
-70
-71
-
-58
-
 a.
 
 il capitale convertibile con un «trigger» elevato considerato come fondi propri complementari ed esistente all’entrata in vigore della presenta modifica è
@@ -4156,21 +4152,8 @@ il capitale convertibile che secondo la lettera a non è più computabile è com
 d.
 
 il capitale convertibile che secondo la lettera b non è più computabile è
-computato in qualità di fondi per adempiere le esigenze secondo gli artico-
+computato in qualità di fondi per adempiere le esigenze secondo gli articoli 132 e 133 fino al momento di un’eventuale risoluzione da parte della banca.
 
-Nuovo testo giusta il n. 4 dell’all. 2 dell’O sulle banche del 30 apr. 2014, in vigore dal
-1° gen. 2015 (RU 2014 1269).
-Abrogati dal n. I dell’O dell’11 mag. 2016, con effetto dal 1° lug. 2016 (RU 2016 1725).
-Introdotto dal n. 4 dell’all. 2 dell’O sulle banche del 30 apr. 2014 (RU 2014 1269).
-Abrogato dal n. I dell’O dell’11 mag. 2016, con effetto dal 1° lug. 2016 (RU 2016 1725).
-Introdotta dal n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
-
-O sui fondi propri
-
-952.03
-
-li 132 e 133 fino al momento di un’eventuale risoluzione da parte della
-banca.
 2 Riguardo alla qualità del capitale richiesta secondo l’articolo 131, il capitale con-
 
 vertibile emesso prima dell’entrata in vigore della modifica il 1° luglio 2016 con un
@@ -4201,6 +4184,16 @@ banca
 1 All’entrata in vigore della modifica il 1° luglio 2016 l’esigenza di cui all’arti-
 
 colo 129 ammonta al 3,0 per cento per il «leverage ratio» e al 10,75 per cento per la
+91
+
+Introdotta dal n. I dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
+
+59
+
+952.03
+
+Banche e casse di risparmio
+
 quota di RWA. I fondi propri di base supplementari sotto forma di capitale convertibile con un «trigger» elevato sono computabili al massimo fino allo 0,70 per cento
 per il «leverage ratio» e al 2,625 per cento per la quota di RWA.
 2 Nel 2017 l’esigenza di cui all’articolo 129 ammonta al 3,5 per cento per il «levera-
@@ -4218,13 +4211,6 @@ l’esigenza di base di cui all’articolo 129, a cui va aggiunta la metà dei s
 per la quota di mercato e per l’esposizione totale. I fondi propri di base supplementari sotto forma di capitale convertibile con un «trigger» elevato sono computabili al
 massimo fino all’1,3 per cento per il «leverage ratio» e al 3,9 per cento per la quota
 di RWA.
-
-59
-
-952.03
-
-Banche e casse di risparmio
-
 Art. 148d
 
 Fondi supplementari in grado di assorbire le perdite
@@ -4260,6 +4246,12 @@ modifica dell’11 maggio 2016
 1 La FINMA approva a posteriori i «bail-in bond» emessi anteriormente all’entrata
 
 in vigore della modifica il 1° luglio 2016 dalle banche di rilevanza sistemica attive a
+60
+
+O sui fondi propri
+
+952.03
+
 livello internazionale secondo l’articolo 124a se sono soddisfatte le condizioni
 previste all’articolo 126a.
 2 Fino al 31 dicembre 2021 possono essere approvati anche i «bail-in bond» emessi
@@ -4268,9 +4260,6 @@ da una società veicolo.
 Art. 148f
 Cuscinetto anticiclico esteso
 Il cuscinetto anticiclico esteso, calcolato in base alle posizioni ponderate, può ammontare al massimo a:
-
-60
-
 a.
 
 lo 0,625 per cento all’entrata in vigore della modifica il 1° luglio 2016;
@@ -4283,13 +4272,9 @@ c.
 
 l’1,875 per cento nel 2018.
 
-O sui fondi propri
-
-952.03
-
-Sezione 3:72 Disposizione transitoria della modifica del 23 novembre
-2016
-Art. 148g73
+Sezione 3:92
+Disposizione transitoria della modifica del 23 novembre 2016
+Art. 148g93
 1 Il calcolo degli equivalenti di credito dei derivati volto a determinare i fondi propri
 
 necessari deve essere effettuato conformemente agli articoli 56–59 entro 36 mesi
@@ -4301,45 +4286,106 @@ capoverso 3 lettera fbis deve essere effettuata conformemente all’articolo 66 
 
 nell’ambito del titolo quarto può essere effettuata anche secondo il metodo del
 valore di mercato o il metodo standard conformemente agli articoli 56–58 nel tenore
-del 1° luglio 201674. La FINMA può prorogare tale termine.
+del 1° luglio 201694. La FINMA può prorogare tale termine.
 
-Sezione 4:75 Disposizione transitoria della modifica del 22 novembre
-2017
+Sezione 4:95
+Disposizione transitoria della modifica del 22 novembre 2017
 Art. 148h
 Le banche che prevedono o presumono di superare illecitamente dal 1° gennaio 2019 il limite massimo dei grandi rischi (art. 97–99), contattano la FINMA
-entro tre mesi dall’entrata in vigore della modifica del 22 novembre 2017
+entro tre mesi dall’entrata in vigore della modifica del 22 novembre 2017.
 
-Capitolo 2: Disposizioni finali
-Art. 149
-
-Diritto previgente: abrogazione
-
-L’ordinanza del 29 settembre 200676 sui fondi propri è abrogata.
-Art. 150
-
-Modifica del diritto vigente
-
-La modifica del diritto vigente è disciplinata nell’allegato 6.
-
-72
-73
-74
-75
-76
+92
+93
+94
+95
 
 Introdotta dal n. I dell’O del 23 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4683).
 Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
 (RU 2017 7625).
 RU 2012 5441
 Introdotta dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7625).
-[RU 2006 4307, 2007 1073, 2008 5363 all. n. 8, 2009 6101, 2010 5429, 2012 3539]
 
 61
 
 952.03
-Art. 151
 
 Banche e casse di risparmio
+
+Sezione 5:96
+Disposizione transitoria della modifica del 21 novembre 2018
+Art. 148i
+
+Trattamento delle partecipazioni
+
+Le disposizioni transitorie relative al trattamento delle partecipazioni, emanate nel
+singolo caso dalla FINMA prima dell’entrata in vigore della modifica del 21 novembre 2018, prevalgono sulle disposizioni dell’articolo 32 lettera j e dell’allegato 4.
+Art. 148j
+
+Fondi supplementari per le banche di rilevanza sistemica non attive
+a livello internazionale
+
+L’esigenza di cui all’articolo 132 capoverso 2 lettera b ammonta:
+a.
+
+nel 2019: allo 0,21 per cento per il «leverage ratio» e allo 0,64 per cento per
+la quota di RWA;
+
+b.
+
+nel 2020: allo 0,42 per cento per il «leverage ratio» e all’1,28 per cento per
+la quota di RWA;
+
+c.
+
+nel 2021: allo 0,63 per cento per il «leverage ratio» e all’1,92 per cento per
+la quota di RWA;
+
+d.
+
+nel 2022: allo 0,84 per cento per il «leverage ratio» e al 2,56 per cento per la
+quota di RWA;
+
+e.
+
+nel 2023: all’1,05 per cento per il «leverage ratio» e al 3,2 per cento per la
+quota di RWA;
+
+f.
+
+nel 2024: all’1,26 per cento per il «leverage ratio» e al 3,84 per cento per la
+quota di RWA;
+
+g.
+
+nel 2025: all’1,5 per cento per il «leverage ratio» e al 4,5 per cento per la
+quota di RWA, a cui va aggiunta la metà del supplemento per la quota di
+mercato e la metà del supplemento per l’esposizione totale.
+
+Capitolo 2: Disposizioni finali
+Art. 149
+
+Diritto previgente: abrogazione
+
+L’ordinanza del 29 settembre 200697 sui fondi propri è abrogata.
+Art. 150
+
+Modifica del diritto vigente
+
+La modifica del diritto vigente è disciplinata nell’allegato 6.
+
+96
+97
+
+62
+
+Introdotta dal n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5241).
+[RU 2006 4307, 2007 1073, 2008 5363 all. n. 8, 2009 6101, 2010 5429, 2012 3539]
+
+O sui fondi propri
+
+Art. 151
+
+952.03
 
 Entrata in vigore
 
@@ -4349,19 +4395,19 @@ Entrata in vigore
 2 L’articolo 43 entra in vigore il 1° gennaio 2016.
 3 L’entrata in vigore delle disposizioni del titolo quinto, ad eccezione degli arti-
 
-coli 126 e 127, è subordinata all’approvazione da parte dell’Assemblea federale.77
+coli 126 e 127, è subordinata all’approvazione da parte dell’Assemblea federale.98
 
-77
-
-62
+98
 
 Approvata dall’AF il 18 set. 2012 (FF 2012 7425).
 
+63
+
 952.03
 
-O sui fondi propri
+Banche e casse di risparmio
 
-Allegato 178
+Allegato 199
 (art. 54 cpv. 1)
 
 Fattori di conversione del credito in caso di applicazione dell’AS-BRI
@@ -4421,9 +4467,9 @@ Impegni di versamento o di versamento suppletivo
 
 Su titoli di partecipazione non iscritti a bilancio tra le partecipazioni
 
-78
+99
 
-63
+64
 
 1,00
 
@@ -4432,7 +4478,7 @@ soltanto il testo francese (RU 2016 1359).
 
 952.03
 
-Banche e casse di risparmio
+O sui fondi propri
 
 Numero
 
@@ -4496,22 +4542,22 @@ Osservazioni:
 – operazioni di acquisto di attività a termine, gli impegni di deposito a termine e le parti non pagate di azioni e titoli sottoscritti, che rappresentano impegni a
 utilizzo certo [§84 (i) degli standard minimi di Basilea];
 
-64
+65
 
-O sui fondi propri
+Banche e casse di risparmio
 
 952.03
 
 2. Nel caso in cui vi sia un obbligo a fornire un impegno su una posta fuori bilancio, le banche possono applicare il minore fra i due fattori di
 conversione del credito applicabili [§86 degli standard minimi di Basilea].
 
-65
+66
 
 952.03
 
-Banche e casse di risparmio
+O sui fondi propri
 
-Allegato 279
+Allegato 2100
 (art. 66 cpv. 1)
 
 Classi di posizioni secondo l’AS-BRI in caso di applicazione di rating esterni e relativa ponderazione del rischio
@@ -4549,9 +4595,9 @@ Cantoni senza rating
 BRI, FMI e banche multilaterali di sviluppo
 Banche multilaterali di sviluppo
 
-79
+100
 
-66
+67
 
 Classi di rating
 1
@@ -4666,7 +4712,7 @@ Aggiornato dal n. 4 dell’all. 2 dell’O sulle banche del 30 apr. 2014, in vig
 
 952.03
 
-O sui fondi propri
+Banche e casse di risparmio
 
 Numero
 
@@ -4710,7 +4756,7 @@ in borsa o fuori borsa (segnatamente derivati, operazioni
 pronti contro termine o analoghe dove la controparte centrale garantisce l’adempimento degli obblighi per l’intera
 durata).
 
-67
+68
 
 Classi di rating
 1
@@ -4841,7 +4887,7 @@ fisse
 
 952.03
 
-Banche e casse di risparmio
+O sui fondi propri
 
 Numero
 
@@ -4860,7 +4906,7 @@ controparte centrale garantisce unicamente lo svolgimento
 
 Imprese
 
-68
+69
 
 Classi di rating
 1
@@ -4919,7 +4965,7 @@ fisse
 
 952.03
 
-O sui fondi propri
+Banche e casse di risparmio
 
 Allegato 3
 (art. 66 cpv. 2)
@@ -4964,7 +5010,7 @@ Immobili d’abitazione in Svizzera e all’estero, oltre i due terzi e fino all
 Immobili d’abitazione in Svizzera e all’estero, oltre l’80 % del valore venale
 Altri immobili e oggetti
 
-69
+70
 
 75 %
 100 %
@@ -4978,7 +5024,7 @@ Altri immobili e oggetti
 
 952.03
 
-Banche e casse di risparmio
+O sui fondi propri
 
 Classi di posizioni (AS-BRI) senza rating esterni
 
@@ -5022,7 +5068,7 @@ Liquidità, senza le posizioni di cui al numero 6.2 dell’allegato 2
 Equivalente di credito da impegni di versamento o di versamento suppletivo
 Altre posizioni (comprese le posizioni di limitazione dei conti)
 
-70
+71
 
 Sono ponderate come le
 posizioni non postergate
@@ -5037,10 +5083,10 @@ posizioni non postergate
 
 952.03
 
-O sui fondi propri
+Banche e casse di risparmio
 
-Allegato 480
-(art. 66 cpv. 3)
+Allegato 4101
+(art. 32 lett. j e 66 cpv. 3)
 
 Ponderazione del rischio di titoli di partecipazione e di quote di investimenti collettivi di capitale secondo l’ASBRI
 Classe di posizione titoli di partecipazione nonché quote di investimenti collettivi di capitale
@@ -5063,27 +5109,44 @@ Partecipazioni estranee al settore bancario, finanziario e assicurativo
 
 1.5
 
-80
-
-71
-
 Sono negoziate in una borsa regolata
 
 Sì
 No
 Partecipazioni nel settore bancario, finanziario e assicurativo, sempreché non siano dedotte dai fondi propri di base di
-qualità primaria o dai fondi propri di base supplementari o ponderati al 250 per cento conformemente all’articolo 40
-capoverso 2
-
-Aggiornato dal n. I dell’O del 23 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4683).
+qualità primaria o dai fondi propri di base supplementari o ponderati al 250 per cento conformemente all’articolo 40 capoverso 2
 
 100 %
 150 %
 150 %
 
+1.6
+
+Nel quadro del calcolo per il singolo istituto, le posizioni lunghe nette, calcolate conformemente all’articolo 52, delle
+partecipazioni detenute direttamente o indirettamente in imprese attive nel settore finanziario soggette all’obbligo di consolidamento, con sede:
+
+in Svizzera: 250 %
+all’estero: 400 %
+
+1.7
+
+Nel quadro del calcolo per il singolo istituto, le posizioni lunghe nette, calcolate conformemente all’articolo 52, degli
+strumenti di capitale prudenziali detenuti direttamente o indirettamente in imprese attive nel settore finanziario soggette
+all’obbligo di consolidamento, con sede:
+
+in Svizzera: 250 %
+all’estero: 400 %
+
+101
+
+Aggiornato dal n. I dell’O del 23 nov. 2016 (RU 2016 4683) e dal n. II dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019
+(RU 2018 5241).
+
+72
+
 952.03
 
-Banche e casse di risparmio
+O sui fondi propri
 
 Allegato 5
 (art. 84 cpv. 1)
@@ -5114,16 +5177,16 @@ banche centrali
 5o6
 7
 Senza rating
-
-0.25 % (durata residua < 6 mesi)
-1.00 % (durata residua > 6 mesi e < 24 mesi)
-1.60 % (durata residua > 24 mesi)
-
 Strumenti qualificati su saggi di
 interesse (art. 4 lett.
 g)
 Altri
 
+73
+
+0.25 % (durata residua < 6 mesi)
+1.00 % (durata residua > 6 mesi e < 24 mesi)
+1.60 % (durata residua > 24 mesi)
 5
 6o7
 Senza rating
@@ -5132,39 +5195,39 @@ Senza rating
 12.00 %
 8.00 %
 
-72
+Banche e casse di risparmio
+
+952.03
+Allegato 6
+(art. 150)
+
+Modifica del diritto vigente
+…102
+
+102
+
+Le mod. possono essere consultate alla RU 2012 5441.
+
+74
 
 O sui fondi propri
 
 952.03
 
-Allegato 6
-(art. 150)
-
-Modifica del diritto vigente
-…81
-
-81
-
-73
-
-Le mod. possono essere consultate alla RU 2012 5441.
-
-Banche e casse di risparmio
-
-952.03
-Allegato 782
+Allegato 7103
 (art. 44 cpv. 2)
 
 Cuscinetto anticiclico
 
-82
+103
+
+75
 
 1.
 
 Le banche sono obbligate a detenere, sotto forma di fondi propri di base di
-qualità primaria, un cuscinetto anticiclico su posizioni di credito garantite
-direttamente o indirettamente da pegno immobiliare per immobili d’abitazione in Svizzera secondo l’articolo 72.
+qualità primaria, un cuscinetto anticiclico su posizioni di credito garantite direttamente o indirettamente da pegno immobiliare per immobili d’abitazione
+in Svizzera secondo l’articolo 72.
 
 2.
 
@@ -5174,19 +5237,17 @@ funzione del rischio.
 Introdotto dal n. I dell’O del 13 feb. 2013 (RU 2013 693). Nuovo testo giusta il n. I
 dell’O del 22 gen. 2014, in vigore dal 30 giu. 2014 (RU 2014 437).
 
-74
-
 952.03
 
-O sui fondi propri
+Banche e casse di risparmio
 
-Allegato 883
+Allegato 8104
 (art. 43 cpv. 1)
 
 Fondi propri minimi, cuscinetto di fondi propri e
 quota complessiva di fondi propri
 (in % delle posizioni ponderate in funzione del rischio)
-Categoria secondo l’allegato 3 OBCR84
+Categoria secondo l’allegato 3 OBCR105
 
 1e2
 
@@ -5260,21 +5321,21 @@ Quota complessiva di fondi propri 12,8 %
 
 10,5 %
 
-83
-84
-
-75
+104
+105
 
 2,5 %
 
 Introdotto dal n. II dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
 RS 952.02
 
+76
+
 952.03
 
-Banche e casse di risparmio
+O sui fondi propri
 
-Allegato 985
+Allegato 9106
 (art. 129)
 
 Supplementi
@@ -5389,8 +5450,14 @@ Per ogni maggiorazione di 200 miliardi per l’esposizione totale, l’esigenza 
 «leverage ratio» aumenta di 0,125 punti percentuali e quella per la quota di RWA di
 0,36 punti percentuali.
 
-85
+106
+
+77
 
 Introdotto dal n. II dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
 
-76
+Banche e casse di risparmio
+
+952.03
+
+78
