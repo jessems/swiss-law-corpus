@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "836.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die Familienzulagen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/836.11/versions/604/show_as_json"
+version: "2019-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/836.11/versions/1559/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17954"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates zum Gesetz über die Familienzulagen
 
-vom 11.11.2008 (Stand 01.01.2013)
+vom 11.11.2008 (Stand 01.01.2019)
 
 ###### § 1 Pflichten des Arbeitgebers
 
@@ -57,6 +57,10 @@ vom 11.11.2008 (Stand 01.01.2013)
 
 <sup>2</sup> Die Verwaltungskosten sind im Beitragssatz enthalten und separat auszuweisen.
 
+###### § 7a \* Finanzierung der Familienzulagen für Nichterwerbstätige
+
+<sup>1</sup> Nichterwerbstätige haben einen Anteil von 42 % ihrer AHV-Beiträge zu leisten, sofern diese den Mindestbeitrag nach Artikel 10 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung[^1] übersteigen.
+
 ###### § 8 Vergütung
 
 <sup>1</sup> Der Kanton vergütet der kantonalen Familienausgleichskasse monatlich die an Nichterwerbstätige ausgerichteten Familienzulagen, soweit sie nicht durch deren Beiträge abgedeckt sind.
@@ -79,3 +83,6 @@ ABl. 47/2008
 | § 7 Abs. 1 | 03.05.2011 | 01.01.2012 | geändert | 18/2011 |
 | § 7 Abs. 1 | 18.12.2012 | 01.01.2013 | geändert | 51/2012 |
 | § 7 Abs. 1<sup>bis</sup> | 18.12.2012 | 01.01.2013 | eingefügt | 51/2012 |
+| § 7a | 10.04.2018 | 01.01.2019 | eingefügt | 15/2018 |
+
+[^1]: SR 831.10
