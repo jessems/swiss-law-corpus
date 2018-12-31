@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "350.111"
 title: "Reglement zum Sachversicherungsgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/350.111/versions/2133/show_as_json"
+version: "2019-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/350.111/versions/2504/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2720"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement zum Sachversicherungsgesetz
 
-Vom 26.10.1988 (Stand 01.01.2018)
+Vom 26.10.1988 (Stand 01.01.2019)
 
 Die Verwaltungskommission der Basellandschaftlichen Gebäudeversicherung (BGV),
 
@@ -114,7 +114,7 @@ beschliesst:
 
 ###### § 9 Prämien für die Grundstückversicherung
 
-<sup>1</sup> Die Grundtaxe pro Grundstück sowie der Flächenbeitrag pro angebrochene 10 Aren pro Grundstück werden durch die Verwaltungskommission jeweils Ende Jahr für das folgende Geschäftsjahr festgesetzt. Für Eigentümer mit mehreren Grundstücken werden die Grundtaxen bis 6 Grundstücken voll verrechnet, für weitere Grundstücke können die Grundtaxen in Form eines Rabattes teilweise oder ganz erlassen werden. \*
+<sup>1</sup> Die Grundtaxe pro Grundstück sowie der Flächenbeitrag pro angebrochene 10 Aren pro Grundstück werden durch die Verwaltungskommission jeweils Ende Jahr für das folgende Geschäftsjahr festgesetzt. Für Eigentümer mit mehreren Grundstücken werden die Grundtaxen bis 6 Grundstücken voll verrechnet, für weitere Grundstücke wird die Grundtaxe in Form eines Rabatts erlassen. \*
 
 <sup>2</sup> Für die Berechnung des Flächenbeitrages ist das amtliche Flächenverzeichnis massgebend.
 
@@ -217,6 +217,7 @@ GS 29.723
 | 20.09.2017 | 01.01.2018 | § 11 Abs. 1 | geändert | GS 2017.090 |
 | 20.09.2017 | 01.01.2018 | § 11 Abs. 2 | geändert | GS 2017.090 |
 | 20.09.2017 | 01.01.2018 | § 13 Abs. 1 | geändert | GS 2017.090 |
+| 19.10.2018 | 01.01.2019 | § 9 Abs. 1 | geändert | GS 2019.063 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -239,6 +240,7 @@ GS 29.723
 | § 8 Abs. 5 | 20.09.2017 | 01.01.2018 | geändert | GS 2017.090 |
 | § 9 Abs. 1 | 08.02.2011 | 01.01.2011 | geändert | GS 37.455 |
 | § 9 Abs. 1 | 20.09.2017 | 01.01.2018 | geändert | GS 2017.090 |
+| § 9 Abs. 1 | 19.10.2018 | 01.01.2019 | geändert | GS 2019.063 |
 | § 10 | 08.02.2011 | 01.01.2011 | totalrevidiert | GS 37.455 |
 | § 10 Abs. 1 | 20.09.2017 | 01.01.2018 | geändert | GS 2017.090 |
 | § 10 Abs. 2 | 20.09.2017 | 01.01.2018 | geändert | GS 2017.090 |
