@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/344"
 title: "Ordinanza del 14 giugno 1999 sull'organizzazione del Dipartimento federale dell'economia, della formazione e della ricerca (Org-DEFR)"
 short: "Org-DEFR"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-344-20180101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-344-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dell’economia, della formazione e della ricerca
 172.216.1
 
 (Org-DEFR)1
-del 14 giugno 1999 (Stato 1° gennaio 2018)
+del 14 giugno 1999 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 55 della legge 21 marzo 19972 sull’organizzazione
@@ -163,11 +163,10 @@ Identitas SA (società anonima incaricata della gestione della Banca dati sul
 traffico di animali). Il dipartimento disciplina la collaborazione tra il servizio
 preposto in seno alla Segreteria generale e gli uffici specializzati coinvolti.
 
-2 L’Ufficio del consumo (art. 12) e l’organo d’esecuzione del servizio civile (art. 14)
-sono subordinati alla Segreteria generale.
+2 L’Ufficio del consumo (art. 12) è subordinato alla Segreteria generale.7
 2bis Il fornitore di prestazioni informatiche ISCeco è subordinato alla Segreteria
 generale. Esso integra e gestisce le applicazioni tecniche delle unità amministrative
-del dipartimento.7
+del dipartimento.8
 3 La Sorveglianza dei prezzi (art. 11) è amministrativamente aggregata alla Segrete-
 
 ria generale.
@@ -175,34 +174,32 @@ ria generale.
 Sezione 2: Gli uffici
 Art. 5
 
-Segreteria di Stato dell’economia8
+Segreteria di Stato dell’economia9
 
 1 La Segreteria di Stato dell’economia (SECO) è il centro di competenza della Con-
 
 federazione per tutte le principali questioni inerenti alla politica economica, in particolare la politica del mercato del lavoro, la politica economica esterna e, in comune
 con la Direzione dello sviluppo e della cooperazione (DSC) del Dipartimento federale degli affari esteri (DFAE), la politica di sviluppo e la cooperazione con i Paesi
 orientali.
-2 La SECO persegue in particolare i seguenti obiettivi:9
+2 La SECO persegue in particolare i seguenti obiettivi:10
+
+a.
 
 6
 
 7
 8
-
 9
 
-a.
+10
 
 assicurare una crescita economica sostenibile sulla base di una politica congiunturale e occupazionale coerente;
-
-b.
-
-vigilare su un sistema di concorrenza nell’ambito di una politica mirata in
-campo istituzionale e strutturale nonché in materia di concorrenza e di mercato del lavoro;
 
 Introdotta dal n. I 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti
 (RU 2012 3631). Nuovo testo giusta il n. 2 dell’all. all’O del 15 nov. 2017, in vigore dal
 1° gen. 2018 (RU 2017 6607).
+Nuovo testo giusta il n. I dell’O del 7 nov. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4573).
 Introdotto dal n. 5 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3175).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
@@ -217,6 +214,11 @@ Confederazione in favore delle piccole e medie imprese, in vigore dal 1° feb. 2
 172.216.1
 
 Consiglio federale e Amministrazione federale
+
+b.
+
+vigilare su un sistema di concorrenza nell’ambito di una politica mirata in
+campo istituzionale e strutturale nonché in materia di concorrenza e di mercato del lavoro;
 
 c.
 
@@ -255,26 +257,28 @@ j.
 
 favorire le relazioni fra le parti sociali;
 
-k.10 …
-1.11 facilitare l’adozione e l’attuazione di misure finalizzate a ridurre l’onere
+k.11
+
+…
+
+1.12 facilitare l’adozione e l’attuazione di misure finalizzate a ridurre l’onere
 amministrativo e i costi della regolamentazione che gravano sulle piccole e
 medie imprese (PMI) come pure ad assicurare la coerenza della politica della
 Confederazione in favore delle PMI.
-2bis La SECO pubblica periodicamente informazioni sulla politica economica generale e sulle tendenze congiunturali.12
+2bis La SECO pubblica periodicamente informazioni sulla politica economica generale e sulle tendenze congiunturali.13
 3 I compiti e le competenze della SECO nell’ambito della cooperazione allo sviluppo
 
-e con i Paesi dell’Est sono disciplinati da atti legislativi particolari13.
+e con i Paesi dell’Est sono disciplinati da atti legislativi particolari14.
 4 La SECO è competente per la legislazione in materia di politica economica; sono
 
 fatti salvi i compiti di politica del mercato del lavoro del Dipartimento federale di
 giustizia e polizia (DFGP) in materia di stranieri e di rifugiati nonché la legislazione
 relativa al diritto privato.
-
-10
 11
-
 12
+
 13
+14
 
 4
 
@@ -297,11 +301,11 @@ e della ricerca. O
 
 172.216.1
 
-5 La SECO è legittimata a interporre ricorso davanti al Tribunale federale nell’ambito dell’assicurazione contro la disoccupazione.14
+5 La SECO è legittimata a interporre ricorso davanti al Tribunale federale nell’ambito dell’assicurazione contro la disoccupazione.15
 6 Il Servizio di accreditamento svizzero (SAS) è subordinato alla SECO. Esso accre-
 
-dita in Svizzera gli organismi privati e pubblici di prova e di valutazione della conformità secondo le prescrizioni internazionali riconosciute.15
-Art. 616
+dita in Svizzera gli organismi privati e pubblici di prova e di valutazione della conformità secondo le prescrizioni internazionali riconosciute.16
+Art. 617
 
 Segreteria di Stato per la formazione, la ricerca e l’innovazione
 
@@ -351,9 +355,9 @@ dell’utilizzazione dello spazio extra-atmosferico.
 mondo del lavoro, come pure le istituzioni e gli organi delle scuole universitarie e
 della promozione della ricerca e dell’innovazione.
 
-14
 15
 16
+17
 
 Introdotto dal n. 5 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3175).
@@ -404,21 +408,21 @@ sviluppo dell’agricoltura socialmente sostenibile.
 Confederazione per le questioni di ricerca per l’agricoltura e la filiera alimentare.
 Essa sostiene gli sforzi dell’agricoltura intesi a produrre derrate alimentari di alta
 qualità, competitive e conformi al principio dello sviluppo sostenibile. L’organizzazione e i compiti di Agroscope sono disciplinati negli articoli 114 e 115 della
-legge del 29 aprile 199817 sull’agricoltura e nell’ordinanza del 23 maggio 201218
-concernente la ricerca agronomica.19
-4 …20
+legge del 29 aprile 199818 sull’agricoltura e nell’ordinanza del 23 maggio 201219
+concernente la ricerca agronomica.20
+4 …21
 5 L’UFAG gestisce la segreteria del Comitato nazionale dell’Organizzazione delle
 
 Nazioni Unite per l’Alimentazione e l’Agricoltura (Comitato FAO).
 6 Nel campo della proprietà intellettuale, l’UFAG svolge i compiti che gli sono
 
-conferiti dalla legge federale del 20 marzo 197521 sulla protezione delle novità vegetali.
+conferiti dalla legge federale del 20 marzo 197522 sulla protezione delle novità vegetali.
 
-17
 18
 19
 20
 21
+22
 
 6
 
@@ -435,7 +439,7 @@ e della ricerca. O
 
 172.216.1
 
-Art. 822
+Art. 823
 Art. 9
 
 Ufficio federale per l’approvvigionamento economico del Paese
@@ -465,7 +469,7 @@ l’approvvigionamento.
 
 3 L’organizzazione dell’approvvigionamento economico del Paese è disciplinata da
 
-atti legislativi particolari23.
+atti legislativi particolari24.
 Art. 10
 
 Ufficio federale delle abitazioni
@@ -474,13 +478,13 @@ Ufficio federale delle abitazioni
 
 derazione in materia di politica dell’alloggio; è competente per quanto concerne le
 misure intese a promuovere la costruzione d’abitazioni e l’accesso alla loro proprietà
-e adempie i compiti connessi con la legislazione sulle pigioni ai sensi dell’articolo 109 della Costituzione federale24.25
+e adempie i compiti connessi con la legislazione sulle pigioni ai sensi dell’articolo 109 della Costituzione federale25.26
 2 L’UFAB persegue in particolare i seguenti obiettivi:
 
-22
 23
 24
 25
+26
 
 a.
 
@@ -516,7 +520,34 @@ d.
 promuovere rapporti contrattuali paritari fra locatori e conduttori, in particolare i contratti-quadro di locazione e il conferimento dell’obbligatorietà
 generale a tali contratti.
 
-3 …26
+3 …27
+
+Art. 10a28
+
+Ufficio federale del servizio civile
+
+1 L’Ufficio federale del servizio civile (CIVI) è il centro di competenza della Confe-
+
+derazione per il servizio civile. Provvede a trattare rapidamente le domande di
+ammissione al servizio civile, organizzare efficacemente l’impiego delle persone
+soggette al servizio civile e garantire l’utilità economica del servizio civile.
+2 Il CIVI svolge segnatamente i compiti seguenti:
+
+a.
+
+decide in merito all’ammissione delle persone al servizio civile;
+
+b.
+
+riconosce gli istituti d’impiego;
+
+c.
+
+si occupa dell’impiego delle persone soggette al servizio civile.
+
+3 L’organizzazione e i compiti precisi del CIVI sono disciplinati dalla legge del
+
+6 ottobre 199529 sul servizio civile e dalle relative ordinanze.
 
 Sezione 3: Altre unità dell’Amministrazione federale centrale
 Art. 11
@@ -531,7 +562,7 @@ sorveglianza dei prezzi che non risultano da una concorrenza efficace.
 sivi e di creare la trasparenza in materia di prezzi.
 3 L’organizzazione e i compiti della Sorveglianza dei prezzi sono disciplinati da atti
 
-legislativi particolari27.
+legislativi particolari30.
 Art. 12
 
 L’Ufficio del consumo
@@ -541,59 +572,28 @@ L’Ufficio del consumo
 stioni che riguardano i consumatori nell’ambito della politica economica generale.
 2 L’organizzazione e i compiti dell’Ufficio del consumo sono disciplinati da atti
 
-legislativi particolari28.
-Art. 1329
-Art. 1430
-
-Organo d’esecuzione del servizio civile
-
-1 L’organo d’esecuzione del servizio civile (organo d’esecuzione) è il centro di
-
-competenza della Confederazione per il servizio civile. Provvede a trattare le
-domande di ammissione al servizio civile, organizzare efficacemente l’impiego delle
-persone soggette al servizio civile e garantire l’utilità economica del servizio
-civile.31
-2 L’organo d’esecuzione svolge segnatamente i compiti seguenti:
-26
+legislativi particolari31.
 27
 28
 29
 30
-31
 
 8
 
 Abrogato dal n. I 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con
 effetto dal 1° gen. 2013 (RU 2012 3631).
+Introdotto dal n. I dell’O del 7 nov. 2018, in vigore dal 1° gen. 2019
+(RU 2018 4573).
+RS 824.0
 LF del 20 dic. 1985 sulla sorveglianza dei prezzi (RS 942.20).
-LF del 5 ott. 1990 sull’informazione dei consumatori (RS 944.0).
-Abrogato dal n. I 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con
-effetto dal 1° gen. 2013 (RU 2012 3631).
-Nuovo testo giusta il n. I dell’O del 6 mar. 2009, in vigore dal 1° apr. 2009
-(RU 2009 1071).
-Nuovo testo giusta il n. 5 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
-(RU 2010 3175).
 
 Oganizzazione del Dipartimento federale dell’economia, della formazione
 e della ricerca. O
 
-a.
-
-decide in merito all’ammissione delle persone al servizio civile;
-
-b.
-
-riconosce gli istituti d’impiego;
-
-c.
-
-si occupa dell’impiego delle persone soggette al servizio civile.
-
 172.216.1
 
-3 L’organizzazione e i compiti precisi dell’organo d’esecuzione sono disciplinati da
-
-atti legislativi particolari.
+Art. 1332
+Art. 1433
 
 Capitolo 3: Unità dell’Amministrazione federale decentrata
 Art. 15
@@ -603,7 +603,7 @@ La Commissione della concorrenza
 1 La Commissione della concorrenza (COMCO) e la sua segreteria sono il centro di
 
 competenza della Confederazione per le questioni in materia di concorrenza e di
-legislazione sul mercato interno32.
+legislazione sul mercato interno34.
 2 La COMCO persegue in particolare i seguenti obiettivi:
 
 a.
@@ -615,11 +615,11 @@ b.
 
 favorire l’accesso senza discriminazioni al mercato interno svizzero.
 
-2bis …33
+2bis …35
 3 L’organizzazione e i compiti della COMCO sono disciplinati da atti legislativi par-
 
-ticolari34.
-Art. 15a35
+ticolari36.
+Art. 15a37
 
 Settore dei politecnici federali
 
@@ -629,16 +629,23 @@ attuazione della politica della Confederazione in materia di scuole universitari
 ricerca e tecnologia.
 2 I compiti e l’organizzazione del settore dei PF sono disciplinati nella legge del
 
-4 ottobre 199136 sui PF e nell’ordinanza del 19 novembre 200337 sul settore dei PF.
+4 ottobre 199138 sui PF e nell’ordinanza del 19 novembre 200339 sul settore dei PF.
 
+31
 32
 33
 34
-
 35
 36
-37
 
+37
+38
+39
+
+LF del 5 ott. 1990 sull’informazione dei consumatori (RS 944.0).
+Abrogato dal n. I 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con
+effetto dal 1° gen. 2013 (RU 2012 3631).
+Abrogato dal n. I dell’O del 7 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4573).
 LF del 6 ott. 1995 sul mercato interno (RS 943.02).
 LF del 6 ott. 1995 sui cartelli (RS 251).
 Introdotto dal n. I dell’O del 10 mar. 2006 (RU 2006 1067). Abrogato dal n. 5 dell’all. 3
@@ -654,20 +661,20 @@ RS 414.110.3
 9
 
 172.216.1
-Art. 15b38
+Art. 15b40
 
 Consiglio federale e Amministrazione federale
 
 Politecnico federale di Zurigo e Politecnico federale di Losanna
 
-I compiti e l’organizzazione del Politecnico federale di Zurigo (PFZ) e del Politecnico federale di Losanna (PFL) sono disciplinati nella legge del 4 ottobre 199139 sui
+I compiti e l’organizzazione del Politecnico federale di Zurigo (PFZ) e del Politecnico federale di Losanna (PFL) sono disciplinati nella legge del 4 ottobre 199141 sui
 PF e nelle relative ordinanze del Consiglio federale e del Consiglio dei PF.
-Art. 15c40
+Art. 15c42
 
 Istituti di ricerca del settore dei PF
 
 I compiti e l’organizzazione dei quattro istituti di ricerca seguenti del settore dei PF
-sono disciplinati nella legge del 4 ottobre 199141 sui PF e nelle relative ordinanze del
+sono disciplinati nella legge del 4 ottobre 199143 sui PF e nelle relative ordinanze del
 Consiglio federale e del Consiglio dei PF:
 a.
 
@@ -686,20 +693,20 @@ d.
 Istituto federale per l’approvvigionamento, la depurazione e la protezione
 delle acque (IFADPA).
 
-Art. 15d42
+Art. 15d44
 
 Agenzia svizzera per la promozione dell’innovazione
 
 1 Innosuisse è l’organo della Confederazione incaricato di promuovere l’innovazione
 
 fondata sulla scienza in tutte le discipline presenti nei centri di ricerca universitari di
-cui all’articolo 4 lettera c della legge federale del 14 dicembre 201243 sulla promozione della ricerca e dell’innovazione (LPRI).
+cui all’articolo 4 lettera c della legge federale del 14 dicembre 201245 sulla promozione della ricerca e dell’innovazione (LPRI).
 2 L’organizzazione
 
 e i compiti di Innosuisse sono disciplinati nella legge del
-17 giugno 201644 su Innosuisse.
+17 giugno 201646 su Innosuisse.
 
-Art. 15e45
+Art. 15e47
 
 Istituto universitario federale per la formazione professionale
 
@@ -709,18 +716,18 @@ ricerca nei campi della pedagogia per la formazione professionale, della formazi
 professionale e dello sviluppo professionale.
 2 L’organizzazione e i compiti dell’Istituto universitario sono disciplinati nell’ordi-
 
-nanza IUFFP del 14 settembre 200546.
+nanza IUFFP del 14 settembre 200548.
 
-38
-39
 40
 41
 42
-
 43
 44
+
 45
 46
+47
+48
 
 10
 
@@ -742,27 +749,27 @@ RS 412.106.1
 Oganizzazione del Dipartimento federale dell’economia, della formazione
 e della ricerca. O
 
-Art. 15f 47
+Art. 15f 49
 
 172.216.1
 
 Assicurazione svizzera contro i rischi delle esportazioni
 
-L’organizzazione e i compiti dell’Assicurazione svizzera contro i rischi delle esportazioni (ASRE) sono definiti dalla legge federale del 16 dicembre 200548 concernente l’Assicurazione contro i rischi delle esportazioni.
-Art. 15g 49
+L’organizzazione e i compiti dell’Assicurazione svizzera contro i rischi delle esportazioni (ASRE) sono definiti dalla legge federale del 16 dicembre 200550 concernente l’Assicurazione contro i rischi delle esportazioni.
+Art. 15g 51
 
 Svizzera Turismo
 
 L’organizzazione e i compiti di Svizzera Turismo (ST) sono disciplinati nella legge
-federale del 21 dicembre 195550 concernente Svizzera Turismo.
-Art. 15h51
+federale del 21 dicembre 195552 concernente Svizzera Turismo.
+Art. 15h53
 
 Società svizzera di credito alberghiero
 
 L’organizzazione e i compiti della Società svizzera di credito alberghiero (SCA)
-sono disciplinati nella legge federale del 20 giugno 200352 sulla promozione del
+sono disciplinati nella legge federale del 20 giugno 200354 sulla promozione del
 settore alberghiero.
-Art. 15i53
+Art. 15i55
 
 SIFEM SA
 
@@ -774,7 +781,7 @@ delle PMI nei Paesi in sviluppo e nei Paesi emergenti.
 
 2 I compiti e l’organizzazione di SIFEM SA sono disciplinati nell’ordinanza del
 
-12 dicembre 197754 sulla cooperazione allo sviluppo e l’aiuto umanitario internazionali.
+12 dicembre 197756 sulla cooperazione allo sviluppo e l’aiuto umanitario internazionali.
 
 Capitolo 4: Disposizioni finali
 Art. 16
@@ -784,15 +791,15 @@ Regolamento d’organizzazione
 Il dipartimento emana un regolamento d’organizzazione ai sensi dell’articolo 29
 OLOGA.
 
-47
-
-48
 49
+
 50
 51
 52
 53
 54
+55
+56
 
 Originario art. 15b poi 15c. Introdotto dall’art. 30 n. 1 dell’O del 25 ott. 2006 concernente
 l’Assicurazione svizzera contro i rischi delle esportazioni, in vigore dal 1° gen. 2007
@@ -821,14 +828,14 @@ Modifica e abrogazione del diritto vigente
 
 a.
 
-il decreto del Consiglio federale del 15 gennaio 194655 sull’organizzazione
+il decreto del Consiglio federale del 15 gennaio 194657 sull’organizzazione
 dell’Ufficio federale dell’industria, delle arti e mestieri e del lavoro;
 
 b.
 
-l’ordinanza del 1° luglio 199256 concernente l’Istituto di virologia e d’immunoprofilassi (OIVI).
+l’ordinanza del 1° luglio 199258 concernente l’Istituto di virologia e d’immunoprofilassi (OIVI).
 
-2 a 4 …57
+2 a 4 …59
 
 Art. 18
 
@@ -836,9 +843,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1999.
 
-55
-56
 57
+58
+59
 
 12
 

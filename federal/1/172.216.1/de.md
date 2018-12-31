@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/344"
 title: "Organisationsverordnung vom 14. Juni 1999 für das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (OV-WBF)"
 short: "OV-WBF"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-344-20180101-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/344/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-344-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ für Wirtschaft, Bildung und Forschung
 172.216.1
 
 (OV–WBF)1
-vom 14. Juni 1999 (Stand am 1. Januar 2018)
+vom 14. Juni 1999 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 55 des Regierungs- und
@@ -149,13 +149,10 @@ Berufsbildung (Art. 15e), der Schweizerischen Exportrisikoversicherung
 (Art. 15f), der SIFEM AG (Swiss Investment Fund for Emerging Markets,
 Art. 15i) und der Identitas AG (Aktiengesellschaft zur Führung der Tierverkehrsdatenbank) wahr. Das Departement regelt die Zusammenarbeit der dafür im Generalsekretariat bestimmten Stelle mit den Fachämtern.
 
-2 Dem Generalsekretariat unterstellt sind das Büro für Konsumentenfragen (Art. 12)
-
-und die Vollzugsstelle für den Zivildienst (Art. 14).
+2 Dem Generalsekretariat unterstellt ist das Büro für Konsumentenfragen (Art. 12).7
 2bis Dem Generalsekretariat unterstellt ist zudem der Informatik-Leistungserbringer
-
 ISCeco. Er integriert und betreibt die Fachanwendungen der Verwaltungseinheiten
-des Departements.7
+des Departements.8
 3 Dem Generalsekretariat administrativ zugewiesen ist die Preisüberwachung (Art. 11).
 
 2. Abschnitt: Die Ämter
@@ -174,6 +171,7 @@ Angelegenheiten (EDA), der Entwicklungspolitik und Ostzusammenarbeit.
 6
 
 7
+8
 
 a.
 
@@ -184,14 +182,13 @@ b.
 
 Es pflegt die Wettbewerbsordnung im Rahmen einer entsprechend zielorientierten Ordnungs- und Wettbewerbspolitik, Strukturpolitik und Arbeitsmarktpolitik.
 
-c.
-
-Es steigert die Attraktivität des Wirtschaftsstandortes Schweiz.
 Fassung gemäss Anhang 3 Ziff. 5 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3175).
 Eingefügt durch Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente)
 (AS 2012 3631). Fassung gemäss Anhang Ziff. 2 der V vom 15. Nov. 2017, in Kraft seit
 1. Jan. 2018 (AS 2017 6607).
+Fassung gemäss Ziff. I der V vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4573).
 Eingefügt durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3175).
 
@@ -200,6 +197,10 @@ Eingefügt durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010, in Kraft seit 1. Aug.
 172.216.1
 
 Bundesrat und Bundesverwaltung
+
+c.
+
+Es steigert die Attraktivität des Wirtschaftsstandortes Schweiz.
 
 d.
 
@@ -233,35 +234,31 @@ Es unterstützt die Sozialpartnerschaft.
 
 k.
 
-…8
+…9
 
-l.9
-
-Es erleichtert die Verabschiedung und die Umsetzung von Massnahmen zur
+l.10 Es erleichtert die Verabschiedung und die Umsetzung von Massnahmen zur
 Reduktion der administrativen Belastung und der Regulierungskosten der
 kleinen und mittleren Unternehmen (KMU) und zur Sicherstellung einer kohärenten KMU-Politik des Bundes.
-
 2bis Das SECO gibt periodische Publikationen über die allgemeine Wirtschaftspolitik
-und die Konjunkturtendenzen heraus.10
+und die Konjunkturtendenzen heraus.11
 3 Im Bereich der Entwicklungs- und Ostzusammenarbeit sind die Aufgaben und
 
-Zuständigkeiten des SECO in besonderen Erlassen11 festgelegt.
+Zuständigkeiten des SECO in besonderen Erlassen12 festgelegt.
 4 Das SECO ist zuständig für die wirtschaftspolitische Gesetzgebung; vorbehalten
 
 bleiben die arbeitsmarktlichen Aufgaben des Eidgenössischen Justiz- und Polizeidepartements (EJPD) im Ausländer- und Flüchtlingswesen und die privatrechtliche
 Gesetzgebung.
 5 Das SECO ist im Bereich der Arbeitslosenversicherung zur Beschwerde an das
 
-Bundesgericht berechtigt.12
-
-8
-
+Bundesgericht berechtigt.13
 9
 
 10
-11
 
+11
 12
+
+13
 
 4
 
@@ -289,8 +286,8 @@ Eidgenössische Departement für Wirtschaft, Bildung und Forschung
 6 Dem SECO unterstellt ist die Schweizerische Akkreditierungsstelle (SAS). Sie
 
 akkreditiert private und öffentliche Prüf- und Konformitätsbewertungsstellen in der
-Schweiz nach international anerkannten Anforderungen.13
-Art. 614
+Schweiz nach international anerkannten Anforderungen.14
+Art. 615
 
 Staatssekretariat für Bildung, Forschung und Innovation
 
@@ -347,8 +344,8 @@ Schweiz in internationalen Gremien.
 lifikationen und stellt die Koordination zwischen den zuständigen Stellen sicher. Es
 ist zuständig für die Anerkennung kantonaler Maturitäten und für die Vergleichbar-
 
-13
 14
+15
 
 Eingefügt durch Anhang 3 Ziff. 5 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3175).
@@ -388,23 +385,23 @@ Bewirtschaftung und für eine sozialverträgliche Entwicklung der Landwirtschaft
 Bundes im Bereich der Forschung für die Land- und Ernährungswirtschaft. Sie
 unterstützt die Landwirtschaft im Bestreben, qualitativ hochwertige und wettbewerbsfähige Produkte im Einklang mit dem Prinzip der nachhaltigen Entwicklung zu
 erzeugen. Ihre Organisation und ihre Aufgaben sind in den Artikeln 114 und 115 des
-Landwirtschaftsgesetzes vom 29. April 199815 und in der Verordnung vom 23. Mai
-201216 über die landwirtschaftliche Forschung geregelt.17
-4 …18
+Landwirtschaftsgesetzes vom 29. April 199816 und in der Verordnung vom 23. Mai
+201217 über die landwirtschaftliche Forschung geregelt.18
+4 …19
 5 Das BLW führt das Sekretariat des nationalen Komitees der Ernährungs- und
 
 Landwirtschaftsorganisation der Vereinten Nationen (FAO-Komitee).
 6 Im Bereich des geistigen Eigentums nimmt das BLW die Aufgaben nach dem Sor-
 
-tenschutzgesetz vom 20. März 197519 wahr.
-Art. 820
+tenschutzgesetz vom 20. März 197520 wahr.
+Art. 821
 
-15
 16
 17
 18
 19
 20
+21
 
 6
 
@@ -452,7 +449,7 @@ und Solidarität an.
 3 Die
 
 Organisation der wirtschaftlichen Landesversorgung wird durch besondere
-Erlasse geregelt21.
+Erlasse geregelt22.
 Art. 10
 
 Bundesamt für Wohnungswesen
@@ -461,12 +458,12 @@ Bundesamt für Wohnungswesen
 
 des im Bereich der Wohnungspolitik; es ist für Massnahmen der Wohnbau- und
 Eigentumsförderung zuständig und erfüllt mietrechtliche Aufgaben gestützt auf
-Artikel 109 der Bundesverfassung22.23
+Artikel 109 der Bundesverfassung23.24
 2 Das BWO verfolgt insbesondere folgende Ziele:
 
-21
 22
 23
+24
 
 a.
 
@@ -496,7 +493,34 @@ Bundesrat und Bundesverwaltung
 
 Es fördert paritätische Vertragsbeziehungen zwischen Vermietern und Mietern, namentlich Rahmenmietverträge und deren Allgemeinverbindlicherklärung.
 
-3 …24
+3 …25
+
+Art. 10a26
+
+Bundesamt für Zivildienst
+
+1 Das Bundesamt für Zivildienst (ZIVI) ist das Kompetenzzentrum des Bundes für
+
+den Zivildienst. Es sorgt für eine rasche Behandlung der Gesuche um Zulassung
+zum Zivildienst, die effiziente Organisation der Einsätze der zivildienstpflichtigen
+Personen und die Sicherstellung des volkswirtschaftlichen Nutzens des Zivildienstes.
+2 Das ZIVI nimmt insbesondere folgende Aufgaben wahr:
+
+a.
+
+Es entscheidet über die Zulassung von Personen zum Zivildienst.
+
+b.
+
+Es anerkennt Einsatzbetriebe.
+
+c.
+
+Es setzt die zivildienstpflichtigen Personen ein.
+
+3 Die Organisation und die genauen Aufgaben des ZIVI werden durch das Zivil-
+
+dienstgesetz vom 6. Oktober 199527 und die dazugehörigen Verordnungen geregelt.
 
 3. Abschnitt:
 Weitere Verwaltungseinheiten der zentralen Bundesverwaltung
@@ -512,7 +536,7 @@ der Preise, die nicht das Ergebnis wirksamen Wettbewerbs sind.
 bräuchlichen Preisen sowie die Schaffung von Transparenz.
 3 Organisation und Aufgaben der Preisüberwachung werden durch besondere Erlas-
 
-se25 geregelt.
+se28 geregelt.
 Art. 12
 
 Das Büro für Konsumentenfragen
@@ -520,62 +544,33 @@ Das Büro für Konsumentenfragen
 1 Das Büro für Konsumentenfragen ist das Kompetenzzentrum des Bundes für die
 
 Belange der Konsumentinnen und Konsumenten im Rahmen der allgemeinen Wirtschaftspolitik.
-2 Organisation
 
-und Aufgaben des Büros für Konsumentenfragen werden durch
-besondere Erlasse26 geregelt.
-
-Art. 1327
-Art. 1428
-
-Vollzugsstelle für den Zivildienst
-
-1 Die Vollzugsstelle für den Zivildienst (Vollzugsstelle) ist das Kompetenzzentrum
-
-des Bundes für den Zivildienst. Sie sorgt für die Behandlung der Gesuche um Zulassung zum Zivildienst, die effiziente Organisation der Einsätze der zivildienstpflichtigen Personen und die Sicherstellung des volkswirtschaftlichen Nutzens des Zivildienstes.29
-2 Die Vollzugsstelle nimmt insbesondere folgende Aufgaben wahr:
-
-24
 25
 26
 27
 28
-29
 
 8
 
 Aufgehoben durch Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente),
 mit Wirkung seit 1. Jan. 2013 (AS 2012 3631).
+Eingefügt durch Ziff. I der V vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 4573).
+SR 824.0
 Preisüberwachungsgesetz vom 20. Dez. 1985 (SR 942.20).
-Konsumenteninformationsgesetz vom 5. Okt. 1990 (SR 944.0).
-Aufgehoben durch Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente),
-mit Wirkung seit 1. Jan. 2013 (AS 2012 3631).
-Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
-(AS 2009 1071).
-Fassung gemäss Anhang 3 Ziff. 5 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3175).
 
 Organisationsverordnung für das
 Eidgenössische Departement für Wirtschaft, Bildung und Forschung
 
-a.
-
-Sie entscheidet über die Zulassung von Personen zum Zivildienst.
-
-b.
-
-Sie anerkennt Einsatzbetriebe.
-
-c.
-
-Sie setzt die zivildienstpflichtigen Personen ein.
-
 172.216.1
 
-3 Die
+2 Organisation
 
-Organisation und die genauen Aufgaben der Vollzugsstelle werden durch
-besondere Erlasse geregelt.
+und Aufgaben des Büros für Konsumentenfragen werden durch
+besondere Erlasse29 geregelt.
+
+Art. 1330
+Art. 1431
 
 3. Kapitel: Einheiten der dezentralen Bundesverwaltung
 Art. 15
@@ -584,7 +579,7 @@ Die Wettbewerbskommission
 
 1 Die Wettbewerbskommission (WEKO) und ihr Sekretariat sind das Kompetenz-
 
-zentrum des Bundes in Wettbewerbsfragen und Fragen des Binnenmarktgesetzes30.
+zentrum des Bundes in Wettbewerbsfragen und Fragen des Binnenmarktgesetzes32.
 2 Die WEKO verfolgt insbesondere folgende Ziele:
 
 a.
@@ -595,31 +590,36 @@ b.
 
 Sie fördert den diskriminierungsfreien Zugang zum Binnenmarkt Schweiz.
 
-2bis …31
-3 Organisation und Aufgaben der WEKO werden durch besondere Erlasse32 geregelt.
+2bis …33
+3 Organisation und Aufgaben der WEKO werden durch besondere Erlasse34 geregelt.
 
-Art. 15a33
+Art. 15a35
 
 ETH-Bereich
 
 1 Der Bereich der Eidgenössischen Technischen Hochschulen (ETH-Bereich) wirkt
 
 bei der Vorbereitung und Umsetzung der Hochschul-, Forschungs- und Technologiepolitik des Bundes mit.
-2 Aufgaben
+2 Aufgaben und Organisation des ETH-Bereichs sind im ETH-Gesetz vom 4. Okto-
 
-und Organisation des ETH-Bereichs sind im ETH-Gesetz vom
-4. Oktober 199134 und in der Verordnung ETH-Bereich vom 19. November 200335
-geregelt.
-
+ber 199136 und in der Verordnung ETH-Bereich vom 19. November 200337 geregelt.
+29
 30
 31
-
 32
-
 33
-34
-35
 
+34
+
+35
+36
+37
+
+Konsumenteninformationsgesetz vom 5. Okt. 1990 (SR 944.0).
+Aufgehoben durch Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente),
+mit Wirkung seit 1. Jan. 2013 (AS 2012 3631).
+Aufgehoben durch Ziff. I der V vom 7. Nov. 2018, mit Wirkung seit 1. Jan. 2019
+(AS 2018 4573).
 Binnenmarktgesetz vom 6. Okt. 1995 (SR 943.02).
 Kartellgesetz vom 6. Okt. 1995 (SR 251).
 Eingefügt durch Ziff. I der V vom 10. März 2006 (AS 2006 1067). Aufgehoben durch
@@ -636,7 +636,7 @@ SR 414.110.3
 9
 
 172.216.1
-Art. 15b36
+Art. 15b38
 
 Bundesrat und Bundesverwaltung
 
@@ -645,12 +645,12 @@ Eidgenössische Technische Hochschule Lausanne
 
 Aufgaben und Organisation der Eidgenössischen Technischen Hochschule Zürich
 (ETHZ) und der Eidgenössischen Technischen Hochschule Lausanne (ETHL) sind
-im ETH-Gesetz vom 4. Oktober 199137 und in gestützt darauf erlassenen Verordnungen des Bundesrates und des ETH-Rates geregelt.
-Art. 15c38
+im ETH-Gesetz vom 4. Oktober 199139 und in gestützt darauf erlassenen Verordnungen des Bundesrates und des ETH-Rates geregelt.
+Art. 15c40
 
 Forschungsanstalten des ETH-Bereichs
 
-Aufgaben und Organisation der folgenden vier Forschungsanstalten des ETHBereichs sind im ETH-Gesetz vom 4. Oktober 199139 und in gestützt darauf erlassenen Verordnungen des Bundesrates und des ETH-Rates geregelt:
+Aufgaben und Organisation der folgenden vier Forschungsanstalten des ETHBereichs sind im ETH-Gesetz vom 4. Oktober 199141 und in gestützt darauf erlassenen Verordnungen des Bundesrates und des ETH-Rates geregelt:
 a.
 
 Paul-Scherrer-Institut (PSI);
@@ -667,17 +667,17 @@ d.
 
 Eidgenössische Anstalt für Wasserversorgung, Abwasserreinigung und Gewässerschutz (EAWAG).
 
-Art. 15d40
+Art. 15d42
 
 Schweizerische Agentur für Innovationsförderung
 
 1 Die Innosuisse ist das Förderorgan des Bundes für die wissenschaftsbasierte Inno-
 
-vation in allen Disziplinen, die an Hochschulforschungsstätten nach Artikel 4 Buchstabe c des Bundesgesetzes vom 14. Dezember 201241 über die Förderung der Forschung und der Innovation (FIFG) vertreten sind.
+vation in allen Disziplinen, die an Hochschulforschungsstätten nach Artikel 4 Buchstabe c des Bundesgesetzes vom 14. Dezember 201243 über die Förderung der Forschung und der Innovation (FIFG) vertreten sind.
 2 Organisation und Aufgaben der Innosuisse sind im Innosuisse-Gesetz vom 17. Juni
 
-201642 geregelt.
-Art. 15e43
+201644 geregelt.
+Art. 15e45
 
 Eidgenössisches Hochschulinstitut für Berufsbildung
 
@@ -686,17 +686,17 @@ Eidgenössisches Hochschulinstitut für Berufsbildung
 Berufspädagogik, der Berufsbildung und der Berufsentwicklung.
 2 Organisation und Aufgaben des Hochschulinstituts werden durch die EHB-Ver-
 
-ordnung vom 14. September 200544 geregelt.
-36
-37
+ordnung vom 14. September 200546 geregelt.
 38
 39
 40
-
 41
 42
+
 43
 44
+45
+46
 
 10
 
@@ -718,27 +718,27 @@ SR 412.106.1
 Organisationsverordnung für das
 Eidgenössische Departement für Wirtschaft, Bildung und Forschung
 
-Art. 15f45
+Art. 15f47
 
 172.216.1
 
 Die Schweizerische Exportrisikoversicherung
 
 Organisation und Aufgaben der Schweizerischen Exportrisikoversicherung (SERV)
-sind im Exportrisikoversicherungsgesetz vom 16. Dezember 200546 geregelt.
-Art. 15g47
+sind im Exportrisikoversicherungsgesetz vom 16. Dezember 200548 geregelt.
+Art. 15g49
 
 Schweiz Tourismus
 
 Organisation und Aufgaben von Schweiz Tourismus (ST) sind im Bundesgesetz
-vom 21. Dezember 195548 über Schweiz Tourismus geregelt.
-Art. 15h49
+vom 21. Dezember 195550 über Schweiz Tourismus geregelt.
+Art. 15h51
 
 Schweizerische Gesellschaft für Hotelkredit
 
 Organisation und Aufgaben der Schweizerischen Gesellschaft für Hotelkredit (SGH)
-sind im Bundesgesetz vom 20. Juni 200350 über die Förderung der Beherbergungswirtschaft geregelt.
-Art. 15i51
+sind im Bundesgesetz vom 20. Juni 200352 über die Förderung der Beherbergungswirtschaft geregelt.
+Art. 15i53
 
 SIFEM AG
 
@@ -749,7 +749,7 @@ zugunsten von KMU in Entwicklungs- und Schwellenländern.
 2 Aufgaben
 
 und Organisation der SIFEM AG sind in der Verordnung vom
-12. Dezember 197752 über die internationale Entwicklungszusammenarbeit und
+12. Dezember 197754 über die internationale Entwicklungszusammenarbeit und
 humanitäre Hilfe geregelt.
 
 4. Kapitel: Schlussbestimmungen
@@ -759,15 +759,15 @@ Geschäftsordnung
 
 Das Departement erlässt eine Geschäftsordnung im Sinne von Artikel 29 RVOV.
 
-45
-
-46
 47
+
 48
 49
 50
 51
 52
+53
+54
 
 Ursprünglich 15b, dann 15c. Eingefügt durch Art. 30 Ziff. 1 der V vom 25. Okt. 2006
 über die Schweizerische Exportrisikoversicherung, in Kraft seit 1. Jan. 2007
@@ -796,15 +796,15 @@ Aufhebung und Änderung bisherigen Rechts
 
 a.
 
-der Bundesratsbeschluss vom 15. Januar 194653 über die Organisation des
+der Bundesratsbeschluss vom 15. Januar 194655 über die Organisation des
 Bundesamtes für Industrie, Gewerbe und Arbeit;
 
 b.
 
-die Verordnung vom 1. Juli 199254 über das Institut für Viruskrankheiten
+die Verordnung vom 1. Juli 199256 über das Institut für Viruskrankheiten
 und Immunprophylaxe.
 
-2–4 …55
+2–4 …57
 
 Art. 18
 
@@ -812,9 +812,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1999 in Kraft.
 
-53
-54
 55
+56
+57
 
 12
 
