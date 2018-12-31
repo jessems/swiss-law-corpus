@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "400.11"
 title: "Verordnung zum Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/9095/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/188792/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2497"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ format: "pdf"
 
 Verordnung
 zum Raumplanungs- und Baugesetz (RBV)
-Vom 27. Oktober 1998 (Stand 1. Januar 2018)
+Vom 27. Oktober 1998 (Stand 1. Januar 2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 74 Absatz 2 der Kantonsverfassung1),
+gestützt auf § 74 Abs. 2 der Kantonsverfassung1),
 beschliesst:
 
 1 Allgemeines
@@ -46,8 +46,8 @@ dazu Stellung und fassen die Ergebnisse in einem Bericht zusammen.
 2
 Der Bericht ist öffentlich aufzulegen. Die Bevölkerung ist über die Auflage zu
 informieren.
-1) GS 29.276, SGS 100
-2) GS 33.289, SGS 400
+1) SGS 100
+2) SGS 400
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -98,7 +98,7 @@ Gemeinde. *
 Die Gemeinde reicht dem Regierungsrat mit dem Antrag zur Genehmigung
 der kommunalen Nutzungsplanung die Bestätigung ein, dass die beschlossenen Nutzungspläne mit den signierten elektronischen Nutzungsplänen übereinstimmen. *
 
-1) GS 30.694, SGS 211.58
+1) SGS 211.58
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -143,7 +143,7 @@ Bei unterschiedlichen Interpretationen über den Verlauf von Zonengrenzen,
 die nicht auf Parzellengrenzen liegen, einigt sich die Gemeinde mit dem federführenden Amt für Raumplanung, mit der Datenverwaltungsstelle der Gemeinde und mit der betreffenden Grundeigentümerschaft auf eine gemeinsame
 Festsetzung.
 2
-Die Datenverwaltungsstelle der Gemeinde protokolliert das Einigungsergebnis und führt es im verbindlichen Geobasisdatensatz nach. Sie archiviert die sen Datensatz und stellt ihn dem Amt für Raumplanung gemäss § 3b Absatz 5
+Die Datenverwaltungsstelle der Gemeinde protokolliert das Einigungsergebnis und führt es im verbindlichen Geobasisdatensatz nach. Sie archiviert diesen Datensatz und stellt ihn dem Amt für Raumplanung gemäss § 3b Abs. 5
 zur Verfügung.
 3
 Kann keine Einigung erzielt werden, erlässt die Gemeinde eine Verfügung.
@@ -165,11 +165,12 @@ Technische Anpassung an die Daten der amtlichen Vermessung
 1
 Bei einer Änderung der Koordinaten der amtlichen Vermessung namentlich
 infolge von Ersterhebungen, Erneuerungen oder Wechsel des Bezugsrahmens, passen die Datenverwaltungsstellen der Gemeinden nach Absprache
-mit dem Amt für Raumplanung und dem Amt für Geoinformation den Datensatz der betreffenden Nutzungsplanung innert angemessener Frist geometrisch der Vermessung an. *
+mit dem Amt für Raumplanung und dem Amt für Geoinformation den Datensatz
+der betreffenden Nutzungsplanung innert angemessener Frist geometrisch der
+Vermessung an. *
 2
 Die Datenverwaltungsstellen der Gemeinden archivieren die transformierten
-Daten und stellen sie dem Amt für Raumplanung gemäss § 3b Absatz 5 zur
-Verfügung. *
+Daten und stellen sie dem Amt für Raumplanung gemäss § 3b Abs. 5 zur Verfügung. *
 2.2 Kantonale Richtplanung
 § 4
 Inhalt der kantonalen Richtplanung
@@ -188,11 +189,12 @@ Versorgung und Entsorgung, weitere Raumnutzungen.
 Subsidiäre kommunale Baulinien
 1
 Sofern die Gemeinden im Rahmen ihrer Nutzungsplanung feststellen, dass
-sich in Abweichung der gesetzlichen Bauabstände entlang von Kantonsstras sen, öffentlichen Gewässern und Bahnlinien die Ziehung von Baulinien aufdrängt, fordern sie die Bau- und Umweltschutzdirektion auf, innert 3 Monaten
+sich in Abweichung der gesetzlichen Bauabstände entlang von Kantonsstrassen, öffentlichen Gewässern und Bahnlinien die Ziehung von Baulinien aufdrängt, fordern sie die Bau- und Umweltschutzdirektion auf, innert 3 Monaten
 die Erklärung abzugeben, ob sie die Baulinien selbst ziehen oder die Ziehung
 der Baulinien der Gemeinde überlassen will.
 2
-Verzichtet die Bau- und Umweltschutzdirektion auf die Ziehung von Baulinien, teilt sie der Gemeinde mit, welche Randbedingungen einzuhalten sind.
+Verzichtet die Bau- und Umweltschutzdirektion auf die Ziehung von Baulinien,
+teilt sie der Gemeinde mit, welche Randbedingungen einzuhalten sind.
 3
 Im Rahmen eines Vorprüfungsverfahrens stellt die Bau- und Umweltschutzdirektion fest, ob die kantonalen Randbedingungen eingehalten werden.
 § 6
@@ -250,7 +252,7 @@ Als gewachsenes Terrain gilt:
 a.
 der natürliche, ursprüngliche Geländeverlauf des Baugrundstückes oder
 b.
-der Geländeverlauf wie er seit mindestens 30 Jahren vor der Baueingabe
+der Geländeverlauf, wie er seit mindestens 30 Jahren vor der Baueingabe
 besteht.
 
 * Änderungstabellen am Schluss des Erlasses
@@ -264,7 +266,7 @@ GS 33.0340
 2
 
 Wurde das Terrain innert den letzten 30 Jahren verändert und ist eine genaue
-Bestimmung des gewachsenen Terrains aufgrund von künstlichen Terrainveränderungen (Bauten und Anlagen) auch nach Einsicht in die früheren Baubewilligungsakten nicht mehr oder nur mit unverhältnismässigem Aufwand möglich, wird der für das Bauvorhaben massgebende Geländeverlauf nach Anhö rung der Gemeinde von der Baubewilligungsbehörde festgelegt.
+Bestimmung des gewachsenen Terrains aufgrund von künstlichen Terrainveränderungen (Bauten und Anlagen) auch nach Einsicht in die früheren Baubewilligungsakten nicht mehr oder nur mit unverhältnismässigem Aufwand möglich, wird der für das Bauvorhaben massgebende Geländeverlauf nach Anhörung der Gemeinde von der Baubewilligungsbehörde festgelegt.
 § 9
 Gebäudeprofil und Dachaufbauten
 1
@@ -381,9 +383,8 @@ Verkaufseinheiten von mehr als 5'000 m² Nettoladenfläche müssen mit dem
 § 22a * Gute Erreichbarkeit mit dem öffentlichen Verkehr
 1
 Eine gute Erreichbarkeit mit dem öffentlichen Verkehr ist gegeben, wenn bei
-einer Fusswegdistanz zwischen der Verkaufseinheit und der Haltestelle von
-bis zu 350 m eine Kursfolge von mindestens 10 Minuten als Grundangebot
-vorgesehen ist.
+einer Fusswegdistanz zwischen der Verkaufseinheit und der Haltestelle von bis
+zu 350 m eine Kursfolge von mindestens 10 Minuten als Grundangebot vorgesehen ist.
 2
 Mehrere Anbindungen an den öffentlichen Verkehr sind kumuliert zu beurteilen.
 3
@@ -398,8 +399,7 @@ Verfahren bei Erweiterungen
 Erweiterungen von Verkaufseinheiten, die im Rahmen eines Quartierplanverfahrens erstellt wurden, setzen eine entsprechende Änderung des Quartierplanes voraus.
 2
 Bestehende Verkaufseinheiten, die neu der Quartierplanpflicht unterstehen
-würden, können insgesamt um 20%, jedoch maximal um 500 m² Nettoladenfläche erweitert werden, ohne dass hierfür ein Quartierplanverfahren erforderlich
-ist.
+würden, können insgesamt um 20 %, jedoch maximal um 500 m² Nettoladenfläche erweitert werden, ohne dass hierfür ein Quartierplanverfahren erforderlich ist.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0340
@@ -413,7 +413,9 @@ Berechnung der Nettoladenfläche
 1
 Zur Nettoladenfläche zählen alle der Kundschaft zugänglichen ober- und unteridischen Verkaufs- und Ausstellungsflächen.
 2
-Nicht zur Nettoladenfläche zählen sämtliche der Kundschaft nicht zugängliche Flächen wie solche für Lager- und Nebenräume, Räume für Betriebstechnik, Personal, Dienstleistungsbetriebe und Büros etc. sowie Parkierungsflächen.
+Nicht zur Nettoladenfläche zählen sämtliche der Kundschaft nicht zugängliche
+Flächen wie solche für Lager- und Nebenräume, Räume für Betriebstechnik,
+Personal, Dienstleistungsbetriebe und Büros etc. sowie Parkierungsflächen.
 3
 Nur zur Hälfte angerechnet werden insbesondere Ausstellungsräume für Möbel, Motorfahrzeuge, Textilien und nicht überdeckte Aussenverkaufsflächen
 wie Bau- und Pflanzenmärkte.
@@ -469,8 +471,8 @@ Umlegungskosten geleistet bzw. sichergestellt sind. *
 § 30
 Grösse der Vollzugs- und Schätzungskommission
 1
-Die Vollzugskommission besteht aus 3 bis 7, die Schätzungskommission aus
-3 bis 5 Mitgliedern.
+Die Vollzugskommission besteht aus 3–7, die Schätzungskommission aus 3–
+5 Mitgliedern.
 § 31 *
 Umlegungsbann
 1
@@ -494,7 +496,7 @@ wenig Nutzen erwächst, ist der Abzug für Flächen des Gemeinbedarfs angemessen
 Neue Verkehrsanlagen
 1
 Die entschädigungslos an das Gemeinwesen abzutretende Fläche darf in der
-Regel nicht mehr als 12% der Umlegungsfläche betragen.
+Regel nicht mehr als 12 % der Umlegungsfläche betragen.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -544,8 +546,7 @@ den Verkehrswert der beteiligten Grundstücke für Mehr- und Minderzuteilungen,
 b.
 den Verkehrswert für entgeltliche Abtretungen für das Gemeinwesen,
 c.
-den Verkehrswert für die Übernahme von Grundstücken, für die kein
-Neuzuteilungsanspruch besteht,
+den Verkehrswert für die Übernahme von Grundstücken, für die kein Neuzuteilungsanspruch besteht,
 d.
 die Wertfestsetzungen bei der Umlegung nach Werten und
 e.
@@ -622,7 +623,7 @@ erstrecken;
 f.
 Grenzmutationen, die erkennbar mit Auflagen verknüpft sind;
 g. * Grenzmutationen bei der Begründung von selbständigen und dauernden
-Rechten (z.B. Baurechten), die sich nicht über ein ganzes Stammgrundstück erstrecken;
+Rechten (z. B. Baurechten), die sich nicht über ein ganzes Stammgrundstück erstrecken;
 h.
 Grenzmutationen an Grundstücken, welche von einem beabsichtigten
 oder laufenden Baugesuch betroffen sind;
@@ -672,12 +673,12 @@ Bei besonderen Verhältnissen kann die Bewilligungsbehörde Ausnahmen gestatten.
 Massgebende Parzellenfläche für die Berechnung der baulichen Nutzung # *
 1
 Für die Berechnung der baulichen Nutzung (Bebauungsziffer, Nutzungsziffer,
-Ausnützungsziffer nach ORL 1) ist die im Zeitpunkt der Erteilung der Baubewilligung vorhandene Parzellenfläche massgebend, sofern nicht die Gemeinde die
+Ausnützungsziffer nach ORL1) ist die im Zeitpunkt der Erteilung der Baubewilligung vorhandene Parzellenfläche massgebend, sofern nicht die Gemeinde die
 Nutzungsübertragung gemäss § 88 RBG vorgesehen hat.
 2
 Parzellenteile, die in der Landwirtschaftszone oder im Waldareal liegen, dürfen nicht in die Berechnung einbezogen werden.
 3
-Parzellenteile, die in anderen Zonen (beispielsweise Grün- und Uferschutzzonen) liegen, können ganz oder teilweise in die Nutzungsberechnung einbezo gen werden, sofern die Zonenvorschriften dies vorsehen.
+Parzellenteile, die in anderen Zonen (beispielsweise Grün- und Uferschutzzonen) liegen, können ganz oder teilweise in die Nutzungsberechnung einbezogen werden, sofern die Zonenvorschriften dies vorsehen.
 4
 Der Gemeinderat kann den Einbezug von für Strassen und Anlagen abgetretenem Land bei der Nutzungsberechnung gestatten, sofern dies bei der
 Landentschädigung berücksichtigt wurde und die Zonenvorschriften dies vorsehen.
@@ -695,8 +696,7 @@ Berechnung der Nutzungsziffer # *
 Die Nutzungsziffer bestimmt in Prozenten das Verhältnis der Nutzfläche zur
 massgebenden Parzellenfläche.
 2
-Die Zonenvorschriften legen fest, welche Bauten oder Bauteile nicht zur
-Nutzfläche gerechnet werden.
+Die Zonenvorschriften legen fest, welche Bauten oder Bauteile nicht zur Nutzfläche gerechnet werden.
 § 49
 Berechnung der Ausnützungsziffer # *
 1
@@ -808,9 +808,7 @@ dem Schnittpunkt der Fassade mit dem tiefsten Punkt des gewachsenen Terrains bis
 a. * Giebeldreiecke von mehr als 6 m Höhe (Schnittpunkt der Fassade mit der
 Oberkante Sparren bis First Oberkante Sparren) werden um ihre halbe
 Höhe zur Fassadenhöhe hinzugerechnet. 2)
-*
-b.
-Beträgt die Dachneigung traufseits mehr als 60°, wird die Fassade bei
+b. * Beträgt die Dachneigung traufseits mehr als 60°, wird die Fassade bei
 Satteldächern bis zum First und bei Mansardendächern bis zum Mittelfirst
 voll gerechnet.3)
 *
@@ -823,12 +821,17 @@ a. * in der Höhe gestaffelt und/oder in der Tiefe abgesetzt, 5) oder
 b. * in der Bauflucht mindestens 20° geknickt, 6)
 sind für jeden derart begrenzten Teil des Baukörpers die Grenzabstände gesondert zu berechnen. Die Messweise ergibt sich aus den Anhängen.
 5
-Bei runden Bauten oder runden Fassadenteilen bemisst sich der Grenzabstand analog der Tabelle gemäss Absatz 2. Anstelle der Fassadenlänge gilt
-die Sehnenlänge (vgl. Anhänge).7) *
+Bei runden Bauten oder runden Fassadenteilen bemisst sich der Grenzabstand analog der Tabelle gemäss Abs. 2. Anstelle der Fassadenlänge gilt die
+Sehnenlänge (vgl. Anhänge).7) *
 6
 Bei atypischen Fassaden legt die Baubewilligungsbehörde den Grenzabstand
 fest.
-
+§ 53
+Bauteile, welche die Fassade überragen
+1
+Über Fassaden, die den minimalen Grenzabstand gegenüber Nachbarparzellen einhalten, dürfen folgende Bauteile ragen:
+a.
+Haupt- und Vordächer bis 1 m,
 1)
 2)
 3)
@@ -853,24 +856,19 @@ GS 33.0340
 
 400.11
 
-§ 53
-Bauteile, welche die Fassade überragen
-1
-Über Fassaden, die den minimalen Grenzabstand gegenüber Nachbarparzellen einhalten, dürfen folgende Bauteile ragen:
-a.
-Haupt- und Vordächer bis 1 m,
 b.
+
 offene Balkone, sofern sie weniger als 1/3 der Fassadenlänge ausmachen, bis 1,00 m,
-c. * andere Bauteile bis 0,50 m.3)
+c. * andere Bauteile bis 0,50 m.2)
 2
 Über Baulinien und gesetzliche Abstände dürfen bis 1,50 m hervorragen:
 Hauptdächer, Vordächer und offene, durchgehende Balkone. Andere Bauteile
-dürfen die Fassade nur bis 0,50 m überragen.4) *
+dürfen die Fassade nur bis 0,50 m überragen. 3) *
 3
 Fallen Bau- und Strassenlinie zusammen, bedürfen Hauptdächer, Vordächer
 und Balkone einer lichten Höhe von 2,50 m über der Trottoirebene und eines
 Abstandes von mindestens 0,50 m vom Trottoirrand. Andere Bauteile dürfen
-die Fassade nur bis 0,20 m überragen. 5) *
+die Fassade nur bis 0,20 m überragen.4) *
 4
 Fallen Bau- und Strassenlinie zusammen und ist kein Trottoir vorhanden, haben sämtliche Bauteile, welche die Fassade überragen, eine lichte Höhe von
 4,50 m einzuhalten.
@@ -895,10 +893,15 @@ Bauten und Anlagen auf einer Verkehrsfläche
 1
 Die Baubewilligungsbehörde kann mit Zustimmung der Strasseneigentümerin
 bzw. des Strasseneigentümers zwischen den Strassenlinien Anlagen der Verkehrsbetriebe, der Energie- und Wasserversorgung sowie der Telekommunikation bewilligen.
-
-3) Vgl. Anhang 1, S. 7.
-4) Vgl. Anhang 1, S. 8.
-5) Vgl. Anhang 1, S. 9.
+§ 56
+Duldung öffentlicher Einrichtungen
+1
+Die Eigentümerinnen und Eigentümer von Liegenschaften haben das Anbringen von Strassentafeln, Einrichtungen für öffentliche Beleuchtungen, Hydranten- und Schiebertafeln, Hydranten, Befestigungen für öffentliche Leitungen,
+Fixpunkten für Vermessungszwecke und ähnliche im öffentlichen Interesse
+notwendigen Einrichtungen zu dulden.
+2) Vgl. Anhang 1, S. 7.
+3) Vgl. Anhang 1, S. 8.
+4) Vgl. Anhang 1, S. 9.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -908,13 +911,8 @@ GS 33.0340
 
 400.11
 
-§ 56
-Duldung öffentlicher Einrichtungen
-1
-Die Eigentümerinnen und Eigentümer von Liegenschaften haben das Anbringen von Strassentafeln, Einrichtungen für öffentliche Beleuchtungen, Hydranten- und Schiebertafeln, Hydranten, Befestigungen für öffentliche Leitungen,
-Fixpunkten für Vermessungszwecke und ähnliche im öffentlichen Interesse
-notwendigen Einrichtungen zu dulden.
 2
+
 Auf die öffentlichen Einrichtungen finden die Vorschriften über die gesetzlichen Abstände und Baulinien keine Anwendung.
 § 57
 Nebenbauten # *
@@ -937,8 +935,7 @@ Stimmt ein Nachbar einer Nebenbaute mit geringerem Grenzabstand zu, erhält er g
 3
 Für Nebenbauten im Sinne dieser Bestimmung, die nachweislich während
 mindestens 3 Jahren ohne Zustimmung des Nachbarn unbeanstandet bestehen, gilt die Zustimmung als stillschweigend erteilt. Dies gilt auch für andere,
-zustimmungsbedürftige, bauliche Vorkehrungen wie Stützmauern, Fundamente, Abgrabungen und Aufschüttungen (§ 92 Absätze 1 und 2, § 93 Absatz 1
-RBG).
+zustimmungsbedürftige, bauliche Vorkehrungen wie Stützmauern, Fundamente, Abgrabungen und Aufschüttungen (§ 92 Abs. 1 und 2, § 93 Abs. 1 RBG).
 4
 Der Grenzabstand von Schwimmbassins darf ohne schriftliche Zustimmung
 der Nachbarschaft nicht weniger als 2 m betragen.
@@ -950,15 +947,6 @@ Bauten über einer Verkehrsfläche erteilen.
 2
 Überführungen, Übergänge, Transportanlagen etc. haben über der Fahrbahn
 eine lichte Höhe von mindestens 4,50 m freizuhalten.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0340
-
-19
-
-400.11
-
 § 59
 Lärmschutzmassnahmen im Bereich von Verkehrsflächen
 1
@@ -971,10 +959,20 @@ c.
 das Ortsbild nicht verunstalten und
 d.
 die Strassen- oder Bahneigentümerin bzw. der Strassen- oder Bahneigentümer zustimmt.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0340
+
+19
+
+400.11
+
 2
+
 Die Abstandsvorschriften zwischen Nachbargrundstücken sind einzuhalten.
-3
 Die Strassen- oder Bahneigentümerin bzw. der Strassen- oder Bahneigentümer kann verlangen, dass die Lärmschutzwände begrünt werden.
+3
+
 § 60
 Lärmschutzbaulinien
 1
@@ -982,8 +980,7 @@ Zwischen Lärmschutzbaulinie und Baulinie dürfen nur Bauten und Anlagen
 erstellt werden, die nachweisbar dem Lärmschutz dienen und die nicht zu
 Wohnzwecken genutzt werden.
 2
-Von solchen Bauten und Anlagen dürfen keine lästigen Schallreflexionen
-ausgehen.
+Von solchen Bauten und Anlagen dürfen keine lästigen Schallreflexionen ausgehen.
 § 61
 Konkurrenzierende Abstände
 1
@@ -1000,7 +997,7 @@ dem Gewässer und der Gewässerbaulinie bzw. dem Abstand nach § 95
 RBG, sofern die Ufervegetation nicht beeinträchtigt wird;
 b.
 dem Waldrand und der Waldbaulinie bzw. dem Abstand nach § 95 RBG,
-wobei das natürliche Terrain auf einer Breite von 5 m dem Waldrand ent lang nicht verändert werden darf.
+wobei das natürliche Terrain auf einer Breite von 5 m dem Waldrand entlang nicht verändert werden darf.
 § 63
 Bauabstand zu eingedolten öffentlichen Gewässern
 1
@@ -1010,6 +1007,11 @@ Grenzabstand zur Anwendung.
 2
 In jedem Fall ist ein minimaler Bauabstand von 3 m ab äusserstem Rand der
 Eindolung einzuhalten.
+§ 64
+Durchtrennte Parzellen
+1
+Verläuft eine Bauzonengrenze durch eine Parzelle, haben Bauten gegenüber
+der Bauzonengrenze einen Abstand von mindestens 2 m einzuhalten.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1019,17 +1021,12 @@ GS 33.0340
 
 400.11
 
-§ 64
-Durchtrennte Parzellen
-1
-Verläuft eine Bauzonengrenze durch eine Parzelle, haben Bauten gegenüber
-der Bauzonengrenze einen Abstand von mindestens 2 m einzuhalten.
 4.3.2 Unterirdische Bauten (Bauten und Bauteile, die unterhalb des
 gewachsenen Terrains liegen)
 § 65
 Abstand zum Nachbarn # *
 1
-Unterirdische Bauten, die entlang der Nachbargrenze unterhalb des gewach senen Terrains liegen, können an oder mit schriftlicher Zustimmung des Nach barn auf die Grenze gestellt werden.1) *
+Unterirdische Bauten, die entlang der Nachbargrenze unterhalb des gewachsenen Terrains liegen, können an oder mit schriftlicher Zustimmung des Nach barn auf die Grenze gestellt werden.1) *
 § 66
 
 Bauteile zwischen Bau- und Strassenlinie bzw. innerhalb des
@@ -1055,6 +1052,11 @@ spezielle Kellerräume anzulegen (Tankräume, Einstellhallen etc.), wenn die
 entsprechende Strassenführung endgültigen Charakter hat und genügend
 Platz für Werkleitungen vorhanden ist. Diese Bauten dürfen nach aussen nicht
 in Erscheinung treten.
+§ 68
+Bauten unterhalb einer Verkehrsfläche
+1
+Die Baubewilligungsbehörde kann mit Zustimmung der Strassen- oder Bahneigentümerin bzw. des Strassen- oder Bahneigentümers die Bewilligung für
+Bauten unter der Verkehrsfläche erteilen.
 
 1) Vgl. Anhang 1, S. 7.
 2) Vgl. Anhang 1, S. 10.
@@ -1068,40 +1070,39 @@ GS 33.0340
 
 400.11
 
-§ 68
-Bauten unterhalb einer Verkehrsfläche
-1
-Die Baubewilligungsbehörde kann mit Zustimmung der Strassen- oder Bahneigentümerin bzw. des Strassen- oder Bahneigentümers die Bewilligung für
-Bauten unter der Verkehrsfläche erteilen.
 § 69
 Bauteile im Wald- und Gewässerbereich
 1
-Unterirdische Bauten oder Bauteile dürfen weder über Wald- und Gewässerbaulinien noch - falls keine gezogen sind - über die entsprechenden gesetzli chen Abstände hinausragen.1) *
+Unterirdische Bauten oder Bauteile dürfen weder über Wald- und Gewässerbaulinien noch - falls keine gezogen sind - über die entsprechenden gesetzlichen Abstände hinausragen.1) *
 4.4 Abstellplätze
 § 70
-
-Anzahl der Garagen und Abstellplätze für Motorfahrzeuge und
-Velos/Mofas
+Anzahl der Abstellplätze für Motorfahrzeuge und Velos/Mofas *
 1
-Die Mindestzahl der Garagen und Abstellplätze für Motorfahrzeuge und Velos/Mofas (Normalabstellplatzbedarf) bemisst sich gemäss Anhang 2). *
+Die Mindestzahl der Abstellplätze für Motorfahrzeuge und Zweiräder (Normalabstellplatzbedarf) bemisst sich gemäss Anhang2). *
 2
 In besonderen Fällen kann die Baubewilligungsbehörde nach Anhören des
 Gemeinderates die Zahl der vorgeschriebenen Plätze herabsetzen.
+2bis
+Im Rahmen von ordentlichen Quartierplänen kann die Gemeinde aufgrund
+eines Verkehrs- und Mobilitätsgutachtens für Wohneinheiten die Mindestzahl
+der Abstellplätze für Motorfahrzeuge unabhängig von Anhang 1/S. 12 herabsetzen oder Höchstwerte festlegen. Dabei gelten folgende Kriterien: *
+a.
+Die Abstellplätze für Besucher dürfen nicht reduziert werden.
+b.
+Eine gute Erreichbarkeit mit dem öffentlichen Verkehr muss gegeben
+sein.
+c.
+Genügend Abstellplätze für Zweiräder sind vorzusehen.
+d.
+Die Umsetzung des zur Parkplatzreduktion führenden Nutzungskonzepts
+ist in den Quartierplanvorschriften (Reglement, Quartierplanvertrag) sicherzustellen.
 3
 Offene Abstellplätze sind nach Möglichkeit unversiegelt, das heisst wasserdurchlässig auszugestalten.
 4
 Bei Verkaufsgeschäften mit einem gewichtigen Anteil an grossen, sperrigen
 oder schweren Gütern im Sortiment, wie insbesondere bei Möbelgeschäften,
-Bau- und Gartenfachmärkten ist das Resultat der Multiplikation der Reduktionsfaktoren R1 und R2 gemäss Anhang auf 0.5 anzuheben, sollte der errechnete Wert tiefer liegen. Der Wert von 0.5 beinhaltet eine Verschärfung nach
-Art. 11 Absatz 3 des Bundesgesetzes über den Umweltschutz 3). *
-
-5 Baupolizeivorschriften
-5.1 Allgemeine Vorschriften
-§ 71
-Zugänge und Treppenanlagen
-1
-Zugänge und Treppen sind nach Gebäudeart, Lage, Anzahl und Breite so an zulegen, dass sie eine reibungslose Verkehrsabwicklung ermöglichen und die
-Sicherheit der Benützer gewährleisten.
+Bau- und Gartenfachmärkten ist das Resultat der Multiplikation der Reduktionsfaktoren R1 und R2 gemäss Anhang auf 0.5 anzuheben, sollte der errech nete Wert tiefer liegen. Der Wert von 0.5 beinhaltet eine Verschärfung nach
+Art. 11 Abs. 3 des Bundesgesetzes über den Umweltschutz. 3) *
 
 1) Vgl. Anhang 1, S. 8.
 2) Vgl. Anhang 1, S. 11-12.
@@ -1115,12 +1116,18 @@ GS 33.0340
 
 400.11
 
+5 Baupolizeivorschriften
+5.1 Allgemeine Vorschriften
+§ 71
+Zugänge und Treppenanlagen
+1
+Zugänge und Treppen sind nach Gebäudeart, Lage, Anzahl und Breite so anzulegen, dass sie eine reibungslose Verkehrsabwicklung ermöglichen und die
+Sicherheit der Benützer gewährleisten.
 2
-
 Für die Breite der Gänge, Vorplätze, Treppen, Wendeltreppen und Treppenpodeste gelten folgende Mindestmasse (Rohmasse zwischen den Wänden
 bzw. zwischen den Treppen-Aussenkanten):
 a.
-freistehende Einfamilienhäuser: frei 2);
+freistehende Einfamilienhäuser: frei2);
 b.
 Doppel- und Reiheneinfamilienhäuser: 1,00 m;
 c.
@@ -1139,7 +1146,7 @@ Für Industrie- und Gewerbebauten gelten die Bestimmungen der Arbeitsgesetzgebun
 § 72
 Brüstungen und Geländer # *
 1
-Brüstungen und Geländer müssen eine Höhe von mindestens 0,90 m aufweisen. Bei grossen Absturzhöhen kann die Baubewilligungsbehörde höhere
+Brüstungen und Geländer müssen eine Höhe von mindestens 0,90 m aufwei sen. Bei grossen Absturzhöhen kann die Baubewilligungsbehörde höhere
 Brüstungen und Geländer verlangen.
 2
 Öffnungen dürfen nicht grösser als 12 cm sein.
@@ -1151,17 +1158,7 @@ Ausnahmen gestatten.
 Wird als Brüstungsverkleidung Glas verwendet, ist Verbundsicherheitsglas zu
 verwenden.
 5
-In Industrie- und Gewerbebauten, die dem Arbeitsgesetz unterstellt sind, gelten für Treppen und Gänge die entsprechenden Vorschriften des Bundes, sofern die Treppen und Zugänge nicht zu Privatwohnungen führen oder dem Pu blikumsverkehr zugängig sind.
-§ 73
-Fenster
-1
-Das lichte Mass der Fensterfläche von Wohn- und Schlafzimmern, Küchen
-und Räumen, in denen regelmässig gearbeitet wird, muss mindestens 1/10 der
-Bodenfläche betragen.
-2
-In Dachräumen liegt der erforderlichen Fensterfläche diejenige Bodenfläche
-zugrunde, über der die lichte Höhe mindestens 1,20 m beträgt. Es können
-schrägliegende Fenster eingebaut werden, sofern feuerpolizeiliche Rettungsmassnahmen möglich sind.
+In Industrie- und Gewerbebauten, die dem Arbeitsgesetz unterstellt sind, gelten für Treppen und Gänge die entsprechenden Vorschriften des Bundes, sofern die Treppen und Zugänge nicht zu Privatwohnungen führen oder dem Publikumsverkehr zugängig sind.
 
 2) Unter Vorbehalt der Brandschutzvorschriften.
 
@@ -1173,8 +1170,17 @@ GS 33.0340
 
 400.11
 
+§ 73
+Fenster
+1
+Das lichte Mass der Fensterfläche von Wohn- und Schlafzimmern, Küchen
+und Räumen, in denen regelmässig gearbeitet wird, muss mindestens 1/10 der
+Bodenfläche betragen.
+2
+In Dachräumen liegt der erforderlichen Fensterfläche diejenige Bodenfläche
+zugrunde, über der die lichte Höhe mindestens 1,20 m beträgt. Es können
+schrägliegende Fenster eingebaut werden, sofern feuerpolizeiliche Rettungsmassnahmen möglich sind.
 3
-
 Die ausschliessliche Belichtung von dauernd benutzten Räumen über Lichtschächte ist unzulässig.
 4
 Für Industrie- und Gewerbebauten gelten die Bestimmungen der Arbeitsgesetzgebung.
@@ -1188,8 +1194,8 @@ Bei sichtbarer Balkenlage muss die lichte Höhe zwischen Bodenfläche und
 Balkenunterkante eingehalten werden.
 3
 Bei Mehrfamilienhäusern, Doppel- und Reiheneinfamilienhäusern muss bei
-Dachschrägen in Räumen im Sinne von Absatz 1 über mindestens 6 m² die
-lichte Höhe von 2,30 m eingehalten werden.
+Dachschrägen in Räumen im Sinne von Abs. 1 über mindestens 6 m² die lichte
+Höhe von 2,30 m eingehalten werden.
 § 75
 Sanitäre Einrichtungen
 1
@@ -1202,20 +1208,12 @@ Sanitäre Einrichtungen und Entlüftungsanlagen sind so anzulegen, dass keine L�
 § 76
 Gebäude an Grenzen # *
 1
-Bei Gebäuden, die an eine Grenze gebaut werden oder bei zusammengebauten Gebäuden, sind aus statischen und lärmschutztechnischen Gründen
-Doppelmauern mit nicht brennbarer Zwischenlage vorzusehen bzw. zu erstellen. Es dürfen weder Schlitze eingelassen noch Aussparungen angebracht
-werden.
+Bei Gebäuden, die an eine Grenze gebaut werden oder bei zusammengebauten Gebäuden, sind aus statischen und lärmschutztechnischen Gründen Doppelmauern mit nicht brennbarer Zwischenlage vorzusehen bzw. zu erstellen.
+Es dürfen weder Schlitze eingelassen noch Aussparungen angebracht werden.
 2
 Die Brandschutzvorschriften gemäss der Brand- und Naturgefahrenpräventionsgesetzgebung bleiben vorbehalten. *
 3
 Die Baubewilligungsbehörde kann bei eingeschossigen Nebenbauten Ausnahmen gestatten.
-5.2 Garagen und Einstellhallen
-§ 77
-Be- und Entlüftung
-1
-Be- und Entlüftungen von Einstellhallen richten sich nach den Richtlinien
-«Lüftungsanlagen in voll umbauten Fahrzeugeinstellräumen» des Schweizerischen Vereins von Wärme - und Klima-Ingenieuren (SWKI) 1).
-1) Richtlinie 96-1 «Lüftungsanlagen für Fahrzeug-Einstellhallen» des Schweizerischen Vereins von Wärme- und KlimaIngenieuren von 1997.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1225,8 +1223,13 @@ GS 33.0340
 
 400.11
 
+5.2 Garagen und Einstellhallen
+§ 77
+Be- und Entlüftung
+1
+Be- und Entlüftungen von Einstellhallen richten sich nach den Richtlinien
+«Lüftungsanlagen in voll umbauten Fahrzeugeinstellräumen» des Schweizerischen Vereins von Wärme - und Klima-Ingenieuren (SWKI) 1).
 2
-
 Garagen und Einstellhallen dürfen nicht direkt mit Wohn- und Arbeitsräumen,
 Küchen, Lebensmittellagern und Verkaufslokalen verbunden werden.
 § 78
@@ -1250,6 +1253,17 @@ Die Betreiber von nicht eidgenössisch konzessionierten Seilbahnen und Skiliften
 und zumindest in jedem 2. Jahr die entsprechenden Wartungsarbeiten durchführen zu lassen.
 2
 Das Bauinspektorat ist zur stichprobeweisen Kontrolle dieser Wartungsverträge und der zugehörigen Wartungsnachweise berechtigt.
+
+1) Richtlinie 96-1 «Lüftungsanlagen für Fahrzeug-Einstellhallen» des Schweizerischen Vereins von Wärme- und Klima-Ingenieuren von 1997.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0340
+
+25
+
+400.11
+
 5.5 Ausführung von Hoch- und Tiefbauarbeiten *
 § 80
 Inanspruchnahme von öffentlichem Areal
@@ -1260,15 +1274,6 @@ Bauarbeiten die Bewilligung der Eigentümerin bzw. des Eigentümers einzuholen.
 Abschrankungen
 1
 Baustellen sind sachgerecht, insbesondere durch Abschrankungen, Markierungen oder Beleuchtungseinrichtungen zu sichern.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0340
-
-25
-
-400.11
-
 § 82
 Aushubarbeiten
 1
@@ -1283,7 +1288,7 @@ in diesem Bereich einzustellen. Die zuständige Fachstelle hat den Befund unverz
 § 83
 Personenschutz
 1
-Die für die Baustelle verantwortlichen Bauausführenden haben alle Vorkehrungen zu treffen, um Unfälle auf der Baustelle und deren Umgebung zu vermeiden.
+Die für die Baustelle verantwortlichen Bauausführenden haben alle Vorkehrungen zu treffen, um Unfälle auf der Baustelle und deren Umgebung zu ver meiden.
 2
 Den auf der Baustelle beschäftigten Personen sind ausreichende, regensichere, den sanitarischen Anforderungen genügende Aufenthaltsräume und
 WC-Anlagen zur Verfügung zu stellen.
@@ -1302,10 +1307,6 @@ Bezug der Bauten
 1
 Bauten dürfen bezogen werden, wenn sie den Anforderungen, der Sicherheit
 und Wohnhygiene genügen.
-2
-Bewilligungspflichtige Bauten und Anlagen sind nach der Erstellung der Baubewilligungsbehörde zur Abnahme zu melden. Die Meldepflicht gilt auch für
-Zweckänderungen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0340
@@ -1314,6 +1315,10 @@ GS 33.0340
 
 400.11
 
+2
+
+Bewilligungspflichtige Bauten und Anlagen sind nach der Erstellung der Baubewilligungsbehörde zur Abnahme zu melden. Die Meldepflicht gilt auch für
+Zweckänderungen.
 5.6 Ausnahmen von den Baupolizeivorschriften *
 § 85
 Ausnahmen
@@ -1343,7 +1348,7 @@ Unterschriften
 Das Baugesuch ist von der Bauherrschaft und den projektverantwortlichen
 Personen zu unterzeichnen.
 2
-Wird das Baugesuch nicht von der Grundeigentümer- bzw. von der Bau rechtsnehmerschaft gestellt, ist auch deren Unterschrift erforderlich.
+Wird das Baugesuch nicht von der Grundeigentümer- bzw. von der Baurechtsnehmerschaft gestellt, ist auch deren Unterschrift erforderlich.
 3
 Alle Planunterlagen sind von den projektverantwortlichen Personen zu unterzeichnen.
 § 87
@@ -1359,11 +1364,6 @@ b.
 ein Grundbuchauszug (inklusive Dienstbarkeiten);
 c.
 die Nutzungsberechnung;
-d.
-sofern notwendig, der Parkplatznachweis;
-e.
-die Kopie des Situationsplanes mit eingezeichnetem Projekt, Grenzabstandspolygon, Baulinien, Fixpunkt, EG-Kote, Nordpfeil, Strassenname
-oder Flurbezeichnung in 4-facher Ausfertigung;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0340
@@ -1372,8 +1372,13 @@ GS 33.0340
 
 400.11
 
-f.
+d.
+e.
 
+sofern notwendig, der Parkplatznachweis;
+die Kopie des Situationsplanes mit eingezeichnetem Projekt, Grenzabstandspolygon, Baulinien, Fixpunkt, EG-Kote, Nordpfeil, Strassenname
+oder Flurbezeichnung in 4-facher Ausfertigung;
+f.
 die vollständige Darstellung des Projektes im Maßstab von mindestens
 1:100 mit Angabe der wichtigsten Masse und Koten, der Terrainlinien
 (gewachsen, neu) sowie der Zweckbestimmung der Räume in 4-facher
@@ -1409,15 +1414,10 @@ die Eingabe von Plänen in einem andern Massstab verlangen oder bewilligen, insb
 5
 Umbauten und Zweckänderungen sind farblich wie folgt anzulegen:
 a.
-Alt = grau
+Alt = grau.
 b.
-Neu = rot
-c.
-Abbruch = gelb
-d.
-Planänderungen (inklusive Änderungen von Massen) im laufenden Verfahren sind grün anzulegen.
-
-1) § 101 Absatz 1 Buchstabe c RBG , GS 2017.042
+Neu = rot.
+1) § 101 Abs. 1 Bst. c RBG, SGS 400
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1427,8 +1427,12 @@ GS 33.0340
 
 400.11
 
-6
+c.
+d.
 
+Abbruch = gelb.
+Planänderungen (inklusive Änderungen von Massen) im laufenden Verfahren sind grün anzulegen.
+6
 Sofern Ausnahmen beantragt werden, sind diese klar erkennbar auszuweisen
 und zu begründen.
 § 88
@@ -1436,7 +1440,7 @@ Bauprofile
 1
 Das Aufstellen der Bauprofile soll den Nachbarn und weiteren Interessenten
 ermöglichen, sich eine Vorstellung über das Bauvorhaben zu machen. Für die
-Prüfung und Beurteilung des Projektes sind allein die Pläne und die darin enthaltenen Masse verbindlich.
+Prüfung und Beurteilung des Projektes sind allein die Pläne und die darin ent haltenen Masse verbindlich.
 2
 Bauten über der Erde sind ausreichend zu profilieren. Die Höhe des Erdgeschosses (roh) ist wenigstens an einer Stange mit einer Querlatte anzugeben.
 Die Dachart (Steil- oder Flachdach) ist an allen Stangen mit Latten zu bezeichnen.
@@ -1465,9 +1469,6 @@ Einbau von Heizanlagen und Öltanks in bestehende Bauten;
 e.
 Umorganisation von Fabrikanlagen, Einbau von Zwischengeschossen,
 Maschineneinrichtungen etc.
-2
-Analog dem ordentlichen Baubewilligungsverfahren sind für diese Bauvorhaben diejenigen Baugesuchsunterlagen einzureichen, die für die Beurteilung
-notwendig sind. Die Baubewilligungsbehörde kann weitere sachdienliche Unterlagen nachverlangen.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1477,11 +1478,15 @@ GS 33.0340
 
 400.11
 
+2
+
+Analog dem ordentlichen Baubewilligungsverfahren sind für diese Bauvorhaben diejenigen Baugesuchsunterlagen einzureichen, die für die Beurteilung
+notwendig sind. Die Baubewilligungsbehörde kann weitere sachdienliche Unterlagen nachverlangen.
 6.3 Einfache Anfrage und Vorentscheid
 § 90
 Einfache Anfrage (ohne Publikation)
 1
-Vor Einreichung eines Baugesuches kann auf schriftliches Gesuch der Bau herrschaft ein schriftlicher Bericht zu einzelnen Fragen öffentlichrechtlicher Natur eines Bauvorhabens abgegeben werden.
+Vor Einreichung eines Baugesuches kann auf schriftliches Gesuch der Bauherrschaft ein schriftlicher Bericht zu einzelnen Fragen öffentlichrechtlicher Natur eines Bauvorhabens abgegeben werden.
 2
 Dem Gesuch sind die Unterlagen beizulegen, die zur Beurteilung erforderlich
 sind.
@@ -1511,7 +1516,7 @@ a.
 freistehende Kleinbauten ohne Feuerungsanlagen innerhalb der ausgeschiedenen Bauzonen, sofern die Kleinbaute nicht mehr als 12 m² Grundfläche und eine Höhe von nicht mehr als 2,50 m ab bestehendem Terrain
 aufweist;
 b.
-Fahrnisbauten mit vorübergehender Zweckbestimmmung;
+Fahrnisbauten mit vorübergehender Zweckbestimmung;
 c.
 Einfriedigungen zwischen Nachbarparzellen sowie an Verkehrsflächen
 mit Zustimmung des jeweiligen Strasseneigentümers;
@@ -1520,13 +1525,6 @@ Antennenanlagen für Funk- und Fernsehempfang;
 e.
 Unterhaltsarbeiten und Renovationen an geschützten Gebäuden nach
 Anhörung der Denkmalpflege;
-f.
-Unterhaltsarbeiten und Renovationen an Bauten und Anlagen in der
-Kernzone, innerhalb eines Quartierplanes oder einer Überbauung nach
-einheitlichem Plan;
-g.
-umfangreiche Bauplatzinstallationen mit Kantinen und Schlafbaracken.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0340
@@ -1535,8 +1533,14 @@ GS 33.0340
 
 400.11
 
-2
+f.
 
+Unterhaltsarbeiten und Renovationen an Bauten und Anlagen in der
+Kernzone, innerhalb eines Quartierplanes oder einer Überbauung nach
+einheitlichem Plan;
+g.
+umfangreiche Bauplatzinstallationen mit Kantinen und Schlafbaracken.
+2
 Für forstliche Waldstrassen und Maschinenwege sowie für nicht forstliche
 Kleinbauten und Kleinanlagen im Waldareal gelten die Vorschriften der kantonalen Waldgesetzgebung.
 § 93
@@ -1558,7 +1562,8 @@ Sind keine Einsprachen eingegangen oder aber eingegangene rechtskräftig
 entschieden, erteilt der Gemeinderat die Baubewilligung mit den notwendigen
 Nebenbestimmungen.
 6
-Die Bestimmungen der Raumplanungs- und Baugesetzgebung über Baubeginn, Baueinstellung sowie über die Verpflichtung, rechtswidrige oder entgegen den genehmigten Plänen erstellte Bauten und Anlagen entfernen bzw. abändern zu lassen, gelten entsprechend. Zuständig für den Vollzug ist der
+Die Bestimmungen der Raumplanungs- und Baugesetzgebung über Baubeginn, Baueinstellung sowie über die Verpflichtung, rechtswidrige oder entgegen
+den genehmigten Plänen erstellte Bauten und Anlagen entfernen bzw. abändern zu lassen, gelten entsprechend. Zuständig für den Vollzug ist der
 Gemeinderat.
 § 93a * Kompetenzdelegation
 1
@@ -1573,11 +1578,6 @@ Keiner Baubewilligung bedürfen:
 a.
 Bauten und Anlagen, die nach der eidgenössischen Gesetzgebung nicht
 der kantonalen Bauhoheit unterliegen;
-b.
-Unterhaltsarbeiten an Bauten und Anlagen, sofern diese nicht in der
-Kernzone, innerhalb eines Quartierplanes oder einer Überbauung nach
-einheitlichem Plan liegen oder an geschützten Gebäuden vorgenommen
-werden;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0340
@@ -1586,23 +1586,30 @@ GS 33.0340
 
 400.11
 
-c.
+b.
 
+Unterhaltsarbeiten an Bauten und Anlagen, sofern diese nicht in der
+Kernzone, innerhalb eines Quartierplanes oder einer Überbauung nach
+einheitlichem Plan liegen oder an geschützten Gebäuden vorgenommen
+werden;
+c.
 geringfügige bauliche Änderungen im Innern von Gebäuden (ohne Aussenwirkung);
 d.
 der Einbau von Haushaltapparaten und von Inneneinrichtungen nicht
 gewerblicher Art;
-e. * Solaranlagen, sofern diese nicht in einer Kernzone, einer Ortsbildschutz zone, einer Denkmalschutzzone oder auf einem Kultur- oder Naturdenkmal von kantonaler oder nationaler Bedeutung errichtet werden sollen;
+e. * Solaranlagen, sofern diese nicht in einer Kernzone, einer Ortsbildschutzzone, einer Denkmalschutzzone oder auf einem Kultur- oder Naturdenkmal von kantonaler oder nationaler Bedeutung errichtet werden sollen;
 f.
-Stützmauern bis maximal 1,20 m Höhe generell sowie geringfügige Terrainveränderungen im Rahmen der ortsüblichen Gartengestaltung. Liegen (bewilligungsfreie) Stützmauern an einer Strasse, ist die Zustimmung
-des Strasseneigentümers einzuholen;
+Stützmauern bis maximal 1,20 m Höhe generell sowie geringfügige Terrainveränderungen im Rahmen der ortsüblichen Gartengestaltung. Liegen
+(bewilligungsfreie) Stützmauern an einer Strasse, ist die Zustimmung des
+Strasseneigentümers einzuholen;
 g.
-im ortsüblichen Rahmen Anlagen der Garten- oder Aussenraumgestaltung wie Wege, Treppen, Brunnen, Teiche, offene, ungedeckte Sitzplätze, Gartencheminées, Sandkästen und Planschbecken sowie ungedeckte Autoabstellpätze etc.;
-*
-h.
-Umnutzungen in Gewerbezonen, falls dies mit geringen Auswirkungen
+im ortsüblichen Rahmen Anlagen der Garten- oder Aussenraumgestaltung wie Wege, Treppen, Brunnen, Teiche, offene, ungedeckte Sitzplätze, Gartencheminées, Sandkästen und Planschbecken sowie ungedeckte
+Autoabstellpätze etc.;
+h. * Umnutzungen in Gewerbezonen, falls dies mit geringen Auswirkungen
 auf Verkehr und Umwelt verbunden ist. Diese sind der Baubewilligungsbehörde anzuzeigen;
-i. * freistehende Velounterstände in Leichtbauweise ausserhalb von Kernzonen, Ortsbild- und Denkmalschutzzonen sowie Quartierplanperimetern,
+*
+i.
+freistehende Velounterstände in Leichtbauweise ausserhalb von Kernzonen, Ortsbild- und Denkmalschutzzonen sowie Quartierplanperimetern,
 sofern sie eine Höhe von 1,50 m und eine insgesamte Grundfläche von 6
 m² pro Parzelle nicht überschreiten.
 2
@@ -1613,7 +1620,16 @@ von der Einhaltung aller übrigen Bauvorschriften.
 Solaranlagen in Bau- und in Landwirtschaftszonen, die keiner Baubewilligung
 bedürfen, sind meldepflichtig.
 2
-Die Meldung hat mindestens 30 Tage vor Baubeginn schriftlich an das Bauin spektorat zu erfolgen, bei welchem das Formular «Meldung Solaranlage» bezogen oder vom Internet unter www.bauinspektorat.bl.ch heruntergeladen werden kann.
+Die Meldung hat mindestens 30 Tage vor Baubeginn schriftlich an das Bauinspektorat zu erfolgen, bei welchem das Formular «Meldung Solaranlage» bezogen oder vom Internet unter www.bauinspektorat.bl.ch heruntergeladen werden kann.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0340
+
+32
+
+400.11
+
 6.6 Beschwerdeverfahren (Organisation und Verfahren der
 Baurekurskommission)
 § 95
@@ -1623,21 +1639,11 @@ Der Präsident oder die Präsidentin setzt zusammen mit dem Aktuariat die Sitzun
 2
 Die Baubewilligungsbehörde sowie die übrigen Verfahrensbeteiligten sind zur
 Vernehmlassung einzuladen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0340
-
-32
-
-400.11
-
 3
-
 Auf Verlangen einer Partei wird zu einer mündlichen Verhandlung geladen.
+4
 Bei der Beschlussfassung muss die Kommission vollzählig sein. Dringende
 Fälle können auf dem Zirkulationsweg entschieden werden.
-4
-
 § 96
 Augenscheine
 1
@@ -1661,7 +1667,7 @@ Die übrigen verfahrensleitenden Entscheide trifft das Aktuariat.
 3
 In allen anderen Fällen entscheidet die Kommission.
 
-7 Bestimmungen IVHB 1) *
+7 Bestimmungen IVHB1) *
 § 8 IVHB *
 Massgebendes Terrain
 1
@@ -1669,17 +1675,10 @@ Als massgebendes Terrain gilt der natürlich gewachsene Geländeverlauf.
 Kann dieser infolge früherer Abgrabungen und Aufschüttungen nicht mehr festgestellt werden, ist vom natürlichen Geländeverlauf der Umgebung auszugehen. Aus planerischen oder erschliessungstechnischen Gründen kann das
 massgebendeTerrain in einem Planungs- oder im Baubewilligungsverfahren
 abweichend festgelegt werden.
-2
-Wurde das Terrain verändert, wird der für das Bauvorhaben massgebende
-Geländeverlauf nach Anhörung der Gemeinde von der Baubewilligungsbehörde festgelegt.
-§ 46 IVHB *
-Anrechenbare Grundstücksfläche (aGSF)
-1
-Zur anrechenbaren Grundstücksfläche (aGSF) gehören die in der entsprechenden Bauzone liegenden Parzellenflächen bzw. Parzellenteile im Zeitpunkt
-der Erteilung der Baubewilligung.
 1) Die Nummerierung der Bestimmungen im vorliegenden Abschnitt 7 (Bestimmungen IVHB) entspricht der Nummerierung
-derjenigen Bestimmungen, an deren Stelle sie nach Umsetzung der IVHB treten (siehe jeweilige Paragrafen und Absät ze: nicht erwähnte Absätze eines angeführten Paragrafen bleiben bestehen). Allfällige Titel und Untertitel werden je weils VOR den nachfolgenden Paragrafen eingefügt werden. Gemäss § 1a RBV gelten die Regelungen unter Abschnitt
-7 für jene Gemeinden, welche ihre Zonenvorschriften an die IVHB angepasst haben.
+derjenigen Bestimmungen, an deren Stelle sie nach Umsetzung der IVHB treten (siehe jeweilige Paragrafen und Absät ze: nicht erwähnte Absätze eines angeführten Paragrafen bleiben bestehen). Allfällige Titel und Untertitel werden jeweils
+VOR den nachfolgenden Paragrafen eingefügt werden. Gemäss § 1a RBV gelten die Regelungen unter Abschnitt 7 für
+jene Gemeinden, welche ihre Zonenvorschriften an die IVHB angepasst haben.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1691,6 +1690,14 @@ GS 33.0340
 
 2
 
+Wurde das Terrain verändert, wird der für das Bauvorhaben massgebende
+Geländeverlauf nach Anhörung der Gemeinde von der Baubewilligungsbehörde festgelegt.
+§ 46 IVHB *
+Anrechenbare Grundstücksfläche (aGSF)
+1
+Zur anrechenbaren Grundstücksfläche (aGSF) gehören die in der entsprechenden Bauzone liegenden Parzellenflächen bzw. Parzellenteile im Zeitpunkt
+der Erteilung der Baubewilligung.
+2
 Parzellenteile, die mit anderen Zonen (beispielsweise Uferschutzzonen) überlagert sind, können ganz oder teilweise in die Nutzungsberechnung einbezogen werden, sofern die Zonenvorschriften dies vorsehen.
 3
 Der Gemeinderat kann den Einbezug von für Strassen und Anlagen abgetretenem Land bei der Nutzungsberechnung gestatten, sofern dies bei der
@@ -1722,9 +1729,17 @@ alle Dachgeschossflächen, unabhängig von deren Nutzung (inkl. Wände,
 Treppen, Gänge etc.), welche innerhalb des Dachprofils eine Höhe von
 mindestens 2,30 m von der Oberkante Dachgeschossboden bis zur Unterkante Dachkonstruktion aufweisen und deren Breite mehr als 2,00 m
 beträgt;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0340
+
+400.11
+
+34
 c.
+
 Untergeschossflächen inkl. zugehörige Trennwände und Umfassungsmauern, Treppen und Zugänge, welche unabhängig von der Nutzung die
-wohnhygienischen Voraussetzungen erfüllen (10% Fensterfläche, 2,30 m
+wohnhygienischen Voraussetzungen erfüllen (10 % Fensterfläche, 2,30 m
 Raumhöhe);
 d.
 Flächen von unbeheizten Zwischenklimaräumen wie verglaste Balkone,
@@ -1733,17 +1748,8 @@ Wintergärten, vorgelagerte Windfänge und dergleichen.
 Zur Bruttogeschossfläche der Hauptbauten (BGFH) werden nicht gerechnet:
 a.
 mindestens einseitig offene, gedeckte oder ungedeckte Balkone;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0340
-
-400.11
-
-34
 b.
-
 mindestens einseitig offene, gedeckte Eingangsbereiche und Sitzplätze.
-
 4.3.1 IVHB Oberirdische Bauten (Bauten und Bauteile, die über dem
 massgebenden Terrain liegen) *
 § 52 IVHB *
@@ -1766,11 +1772,11 @@ nicht mindestens 4,00 m lang ist oder 1/4 der Fassadenlänge beträgt. 3)
 § 52a IVHB *
 Gebäudelänge
 1
-Die Gebäudelänge ist die längere Seite des flächenkleinsten Rechtecks, welches die projizierte Fassadenlinie umfasst. 4)
+Die Gebäudelänge ist die längere Seite des flächenkleinsten Rechtecks, welches die projizierte Fassadenlinie umfasst.4)
 § 52b IVHB *
 Gebäudebreite
 1
-Die Gebäudebreite ist die kürzere Seite des flächenkleinsten Rechtecks, welches die projizierte Fassadenlinie umfasst. 5)
+Die Gebäudebreite ist die kürzere Seite des flächenkleinsten Rechtecks, welches die projizierte Fassadenlinie umfasst.5)
 
 1)
 2)
@@ -1797,13 +1803,13 @@ Gebäudehöhe
 1
 Die Gebäudehöhe ist der grösste Höhenunterschied zwischen der Schnittlinie
 der giebelseitigen Fassadenflucht mit der Oberkante der Dachkonstruktion und
-der dazugehörigen Fassadenlinie. 1)
+der dazugehörigen Fassadenlinie.1)
 § 52d IVHB *
 Kniestockhöhe
 1
 Die Kniestockhöhe ist der Höhenunterschied zwischen der Oberkante des
 Dachgeschossbodens im Rohbau und der Schnittlinie der Fassadenflucht mit
-der Oberkante der Dachkonstruktion. 2)
+der Oberkante der Dachkonstruktion.2)
 § 52e IVHB *
 Lichte Höhe
 1
@@ -1821,8 +1827,8 @@ bzw. für jedes Gebäude separat ermittelt.
 § 52g IVHB *
 Untergeschosse
 1
-Untergeschosse sind Geschosse, bei denen die Oberkante des fertigen Bodens, gemessen in der Fassadenflucht, im Mittel höchstens bis zum zulässigen Mass über die Fassadenlinie hinausragt. Das Mittel ergibt sich aus dem
-Durchschnitt der maximalen Untergeschosshöhen je Fassadenflucht über dem
+Untergeschosse sind Geschosse, bei denen die Oberkante des fertigen Bodens, gemessen in der Fassadenflucht, im Mittel höchstens bis zum zulässigen
+Mass über die Fassadenlinie hinausragt. Das Mittel ergibt sich aus dem Durchschnitt der maximalen Untergeschosshöhen je Fassadenflucht über dem
 massgebenden Terrain.4)
 2
 Untergeschosse dürfen, sofern die Gemeinde nichts anderes vorsieht, in
@@ -1859,11 +1865,11 @@ Attikageschosse
 1
 Attikageschosse sind auf Flachdächern aufgesetzte, zusätzliche Geschosse.
 Das Attikageschoss muss, soweit die Gemeinde nichts anderes vorsieht, bei
-mindestens einer ganzen Fassade gegenüber dem darunter liegenden Geschoss um 3 m zurückversetzt sein und darf maximal 50% der darunter liegenden Fläche umfassen.2)
+mindestens einer ganzen Fassade gegenüber dem darunter liegenden Geschoss um 3 m zurückversetzt sein und darf maximal 50 % der darunter liegenden Fläche umfassen.2)
 § 52j IVHB *
 Fassadenhöhe
 1
-Die Fassadenhöhe ist der grösste Höhenunterschied zwischen der Schnittlinie der Fassadenflucht mit der Oberkante der Dachkonstruktion und der dazugehörigen Fassadenlinie. 3)
+Die Fassadenhöhe ist der grösste Höhenunterschied zwischen der Schnittlinie der Fassadenflucht mit der Oberkante der Dachkonstruktion und der dazu gehörigen Fassadenlinie.3)
 § 53a IVHB *
 Fassadenflucht
 1
@@ -1885,7 +1891,7 @@ Klein- und Anbauten
 Kleinbauten sind freistehende Gebäude, die in ihren Dimensionen die zulässigen Masse nicht überschreiten und die nur Nebennutzflächen enthalten. 7)
 2
 Anbauten sind mit einem anderen Gebäude zusammengebaut, überschreiten
-in ihren Dimensionen die zulässigen Masse nicht und enthalten nur Neben nutzflächen.
+in ihren Dimensionen die zulässigen Masse nicht und enthalten nur Nebennutzflächen.
 1)
 2)
 3)
@@ -1912,7 +1918,7 @@ GS 33.0340
 
 3
 
-Eingeschossige Kleinbauten wie Garagen, Schöpfe und andere dürfen beliebig nahe zu einer Hauptbaute auf derselben Parzelle oder mit schriftlicher Zustimmung des Nachbarn beliebig nahe an die Grenze gestellt werden, wenn:
+Eingeschossige Kleinbauten wie Garagen, Schöpfe und andere dürfen beliebig nahe zu einer Hauptbaute auf derselben Parzelle oder mit schriftlicher Zu stimmung des Nachbarn beliebig nahe an die Grenze gestellt werden, wenn:
 a.
 die Baute nicht mit einem Hauptbau verbunden ist,
 b.
@@ -1927,11 +1933,8 @@ Stimmt ein Nachbar einer Klein- oder Anbaute mit geringerem Grenzabstand
 zu, erhält er gleichzeitig das Recht, eine vergleichbare Baute mit demselben
 Grenzabstand an der gegenüberliegenden Stelle auf seiner Parzelle zu errichten.
 5
-Für Klein- oder Anbauten im Sinne dieser Bestimmung, die nachweislich
-während mindestens 3 Jahren ohne Zustimmung des Nachbarn unbeanstandet bestehen, gilt die Zustimmung als stillschweigend erteilt. Dies gilt auch für
-andere, zustimmungsbedürftige, bauliche Vorkehrungen wie Stützmauern,
-Fundamente, Abgrabungen und Aufschüttungen (§ 92 Absätze 1 und 2,
-§ 93 Absatz 1 RBG).
+Für Klein- oder Anbauten im Sinne dieser Bestimmung, die nachweislich während mindestens 3 Jahren ohne Zustimmung des Nachbarn unbeanstandet bestehen, gilt die Zustimmung als stillschweigend erteilt. Dies gilt auch für andere, zustimmungsbedürftige, bauliche Vorkehrungen wie Stützmauern, Fundamente, Abgrabungen und Aufschüttungen (§ 92 Abs. 1 und 2, § 93 Abs. 1
+RBG).
 6
 Der Grenzabstand von Schwimmbassins darf ohne schriftliche Zustimmung
 der Nachbarschaft nicht weniger als 2 m betragen.
@@ -1940,7 +1943,7 @@ der Nachbarschaft nicht weniger als 2 m betragen.
 Unterirdische Bauten und deren Abstand zum Nachbarn
 1
 Unterirdische Bauten, die entlang der Nachbargrenze unterhalb des massgebenden Terrains liegen, können an oder mit schriftlicher Zustimmung des
-Nachbarn auf die Grenze gestellt werden. 2)
+Nachbarn auf die Grenze gestellt werden.2)
 2
 Unterirdische Bauten sind Gebäude, die mit Ausnahme der Erschliessung sowie der Geländer und Brüstungen, vollständig unter dem massgebenden, respektive unter dem tiefer gelegten Terrain liegen.
 3
@@ -3067,6 +3070,46 @@ geändert
 
 GS 2017.074
 
+20.11.2018
+
+01.01.2019
+
+§ 70
+
+Titel geändert
+
+GS 2018.073
+
+20.11.2018
+
+01.01.2019
+
+§ 70 Abs. 1
+
+geändert
+
+GS 2018.073
+
+20.11.2018
+
+01.01.2019
+
+§ 70 Abs. 2bis
+
+eingefügt
+
+GS 2018.073
+
+20.11.2018
+
+01.01.2019
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2018.073
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0340
@@ -3663,6 +3706,16 @@ geändert
 
 GS 2014.106
 
+§ 70
+
+20.11.2018
+
+01.01.2019
+
+Titel geändert
+
+GS 2018.073
+
 § 70 Abs. 1
 
 02.12.2014
@@ -3672,6 +3725,26 @@ GS 2014.106
 geändert
 
 GS 2014.106
+
+§ 70 Abs. 1
+
+20.11.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.073
+
+§ 70 Abs. 2bis
+
+20.11.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.073
 
 § 70 Abs. 4
 
@@ -3863,6 +3936,23 @@ eingefügt
 
 GS 2014.106
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0340
+
+400.11
+
+44
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 46 IVHB
 
 02.12.2014
@@ -3892,23 +3982,6 @@ GS 2014.106
 eingefügt
 
 GS 2014.106
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0340
-
-400.11
-
-44
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 49 IVHB
 
@@ -4140,6 +4213,16 @@ Name und Inhalt geändert
 
 GS 2014.106
 
+Anhang 1
+
+20.11.2018
+
+01.01.2019
+
+Inhalt geändert
+
+GS 2018.073
+
 Anhang 2
 
 02.12.2014
@@ -4195,10 +4278,239 @@ Anhang 10
 (§ 66)
 Bauteile zwischen Bau- und Strassenlinie, bzw. innerhalb des gesetzlichen Abstandes
 
-Anhang 11/1
-Grundwerte für Berechnungen des Grundbedarfes für Autoparkplätze
+Grundwerte für Berechnung des Grundbedarfes für Autoparkplätze
+Nutzungsart
 
-Anhang 11/2
+Schätzwerte1
+zur Ermittlung der
+Anzahl Arbeitsplätze
+Sitzplätze
+
+Grundbedarf
+Autoparkplätze
+
+Auf der Basis der BGF
+
+Stammplatz2 GS
+
+Besucher3
+autoparkplatz GB
+
+AP/Wohnung
+1
+
+AP/Wohnung
+0.3
+
+AP/Arbeitsplatz
+0.4
+
+AP/Arbeitsplatz
+0.3
+
+Wohnbauten
+EFH / D-EFH / R-EFH / MFH
+(Alterswohnungen, Quartierplanungen sowie von der
+öffentlichen Hand realisierter
+Wohnungsbau fallweise)
+Dienstleistungen
+Schalterbetriebe
+
+1 Arbeitsplatz pro
+30 m2 BGF
+
+Autoparkplatz (AP) pro
+
+4
+
+Übrige
+
+0.4
+
+0.2
+
+Industrie / Gewerbe
+5
+Klein- und Mittelbetriebe
+
+AP/Arbeitsplatz
+0.4
+
+AP/Arbeitsplatz
+0.1
+
+Grossbetriebe
+
+Verkehrsgutachten
+
+Verkehrsgutachten
+
+Verkaufsgeschäfte
+Wenig kundenintensive
+(Buchhandlung, Bijouterie
+etc.)
+Kundenintensiv
+Laden bis 500 m2
+Supermarkt bis 1000 m2
+Einkaufszentren über
+1000 m2VF
+
+AP/Arbeitsplatz
+0.4
+
+AP/m2 VF
+0.03
+
+0.4
+0.4
+
+0.06
+0.08
+
+1 Arbeitsplatz pro
+60-200 m2 BGF
+
+1 Arbeitsplatz pro
+50 m2 BGF
+
+VF = 0.7xBGF
+VF = 0.7xBGF
+VF = 0.7xBGF
+
+Verkehrsgutachten
+
+Verkehrsgutachten
+
+Restaurant
+
+1 Arbeitsplatz pro
+50 m2 BGF
+1 Sitzplatz pro
+2
+2-4 m BGF
+
+AP/Arbeitsplatz
+0.4
+
+AP/Sitzplatz
+
+Andere
+
+Literatur
+
+Verkehrsgutachten
+
+Verkehrsgutachten
+
+BGF = Bruttogeschossfläche
+GB = Grundbedarf Besucherplätze
+GS = Grundbedarf Stammplätze
+AP = Autoparkplätze
+VF = Verkaufsfläche
+
+0.3
+Für betriebseigene Fahrzeuge sind 100 % Autoparkplätze (unreduziert) bereitzustellen
+
+1 Ist die Zahl der Arbeitsplätze nicht bekannt, so sind die Schätzwerte massgebend
+2 Jeder Pflicht-Autoparkplatz muss unabhängig benutzbar sein
+3 Jeder Pflicht-Autoparkplatz muss unabhängig benutzbar sein
+4 Jeder angefangene Autoparkplatz zählt voll
+5 Niedriger Wert Produktion / Hoher Wert Lager
+
+Nutzungsart
+
+Reduktion für Autoparkplätze am Zielort
+Reduktion infolge ÖV-Erschliessung
+R1
+
+Wohnbauten
+
+Keine,
+
+Übrige Reduktion
+R2
+
+mit Ausnahme in Ortskernzonen
+
+keine
+
+auf begründeten Antrag des Gemeinderates
+Dienstleistungen
+Schalterbetriebe
+Übrige
+
+Kursfolge in Min. während
+Spitzenstunden
+
+Fusswege zur nächsten Haltestelle
+
+Für folgende Kriterien können
+Reduktionen geltend gemacht
+werden:
+
+weniger als
+350 m
+
+mehr als 350 m
+
+1. Umweltvorbelastung
+
+Mehr als 20 Minuten
+
+0.8
+
+1.0
+
+13 – 20 Minuten
+
+0.7
+
+0.9
+
+7 – 12 Minuten
+
+0.6
+
+0.8
+
+6 Minuten und weniger
+
+0.5
+
+0.7
+
+Industrie / Gewerbe
+Klein- und Mittelbetriebe
+Grossbetriebe
+
+2. Politische und planerische
+Leitbilder
+
+Verkaufsgeschäfte
+Wenig kundenintensiv
+(Buchhandlung,
+Bijouterie
+etc.)
+
+3. Vorhandene öffentliche
+Autoparkplätze in akzeptabler
+Nähe
+4. Mehrfachnutzung
+
+Kundenintensiv
+Laden
+bis 500 m2 VF
+Supermarkt bis 1'000 m2 VF
+Einkaufszentr. ≥ 1'000 m2 VF
+
+5. Gebäudenutzung, die einen
+hohen Veloanteil erwarten
+lässt
+
+Restaurant
+Andere
+Der maximale Reduktionsfaktor
+für alle Kriterien beträgt 0.6.
 
 Anhang 12 IVHB
 
