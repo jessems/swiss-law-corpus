@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "911.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/911.1/versions/2320/show_as_json"
+version: "2019-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/911.1/versions/2469/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16181"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zum Schweizerischen Zivilgesetzbuch
 
 (EG-ZGB)
 
-vom 03.07.1911 (Stand 01.01.2018)
+vom 03.07.1911 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons St.Gallen,
 
@@ -426,11 +426,13 @@ verordnet als Gesetz:[^4]
 
 <sup>1</sup> Als öffentlich-rechtliche juristische Personen (Art. 59 Abs. 1 ZGB) gelten:
 
-- 1. der katholische und der evangelische Konfessionsteil;[^25]
-- 2.\* die politischen[^26], Schul-[^27] und Ortsgemeinden[^28], die ortsbürgerlichen Korporationen[^29], die Kirchgemeinden[^30], die nach der Spezialgesetzgebung als öffentlich-rechtliche juristische Personen organisierten kirchlichen Korporationen und Anstalten[^31], ferner andere Körperschaften und Anstalten, die durch Gesetz[^32] oder von der Regierung oder vom zuständigen Departemente genehmigte Gemeindeverordnungen oder Reglemente als öffentlich-rechtliche juristische Personen erklärt und organisiert sind;
+- 1.\* der Katholische Konfessionsteil und seine Kirchgemeinden sowie die Evangelische Kirche und ihre Kirchgemeinden;
+- 1<sup>bis</sup>.\* die Christkatholische Kirchgemeinde und die Jüdische Gemeinde;
+- 2.\* die politischen, Schul- und Ortsgemeinden, die ortsbürgerlichen Korporationen, ferner andere Körperschaften und Anstalten, die durch Gesetz oder von der Regierung oder vom zuständigen Departement genehmigte Gemeindeverordnungen oder Reglemente als öffentlich-rechtliche juristische Personen erklärt und organisiert sind;
 - 3.\* die örtlichen Korporationen, die von der Regierung oder vom zuständigen Departement anerkannt sind;
 - 4.\* die Zweckverbände und die Gemeindeverbände;
-- 5.\* die gemeinschaftlichen Unternehmen.
+- 5.\* die gemeinschaftlichen Unternehmen;
+- 6.\* die von den als öffentlich-rechtliche Körperschaft anerkannten Religionsgemeinschaften oder ihren Kirchgemeinden gegründeten öffentlich-rechtlichen Anstalten und öffentlich-rechtlichen Körperschaften, insbesondere die Zweckverbände und die Gemeindeverbände der Kirchgemeinden.
 
 <sup>2</sup> Im Streitfall entscheidet das zuständige Departement, ob es sich um eine juristische Person des öffentlichen Rechtes handelt und um welche Art.\*
 
@@ -440,7 +442,7 @@ verordnet als Gesetz:[^4]
 
 <sup>1</sup> Geschlechter-, Hofstatt- und andere Korporationen, die für bleibende Zwecke gewidmetes, unteilbares Vermögen an Grundeigentum besitzen, z. B. Wald-, Torf-, Steinbruch-, Allmend- und Alpkorporationen, gelten als privatrechtliche Korporationen des kantonalen Rechtes im Sinne von Art. 59 Abs. 3 ZGB.
 
-<sup>2</sup> Diese Korporationen erhalten juristische Persönlichkeit mit der Genehmigung ihrer Statuten durch das zuständige Departement[^33]. Korporationen dieser Art, die schon am 1. Januar 1912 bestanden haben, werden als juristische Personen ohne weiteres anerkannt. Sie haben jedoch ihre Statuten dem Departemente[^34] zur Genehmigung einzureichen. Dieses kann ihnen dafür unter Strafandrohung[^35] Frist ansetzen.
+<sup>2</sup> Diese Korporationen erhalten juristische Persönlichkeit mit der Genehmigung ihrer Statuten durch das zuständige Departement[^25]. Korporationen dieser Art, die schon am 1. Januar 1912 bestanden haben, werden als juristische Personen ohne weiteres anerkannt. Sie haben jedoch ihre Statuten dem Departemente[^26] zur Genehmigung einzureichen. Dieses kann ihnen dafür unter Strafandrohung[^27] Frist ansetzen.
 
 <sup>3</sup> Das zuständige Departement entscheidet im Einzelfall, ob es sich um eine privatrechtliche Korporation kantonalen Rechtes handelt.\*
 
@@ -495,7 +497,7 @@ verordnet als Gesetz:[^4]
 
 ###### Art. 58\* g) Kosten der Unterbringung (ZGB 310)
 
-<sup>1</sup> Die Kosten der Unterbringung von Kindern in den Fällen von Art. 310 ZGB sind, wenn weder die Eltern noch das Kind sie bezahlen können, unter Vorbehalt der Unterstützungspflicht der Verwandten[^36], nach den Vorschriften des Sozialhilfegesetzes vom 27. September 1998[^37] zu tragen.
+<sup>1</sup> Die Kosten der Unterbringung von Kindern in den Fällen von Art. 310 ZGB sind, wenn weder die Eltern noch das Kind sie bezahlen können, unter Vorbehalt der Unterstützungspflicht der Verwandten[^28], nach den Vorschriften des Sozialhilfegesetzes vom 27. September 1998[^29] zu tragen.
 
 ###### Art. 58<sup>bis</sup>\* III<sup>bis</sup>. Kinder- und Jugendhilfe (Art. 302 Abs. 3, und Art. 317 ZGB) 1. Politische Gemeinde
 
@@ -575,13 +577,13 @@ verordnet als Gesetz:[^4]
 
 ###### Art. 75h\* Auskunft über Beistandschaft und Vorsorgeauftrag
 
-<sup>1</sup> Das Einwohneramt gibt auf Gesuch der betroffenen Person, ihrer Vertretung oder nach Interessensnachweis Dritten schriftlich Auskunft, ob für die Person eine Meldung[^38] vorliegt über:
+<sup>1</sup> Das Einwohneramt gibt auf Gesuch der betroffenen Person, ihrer Vertretung oder nach Interessensnachweis Dritten schriftlich Auskunft, ob für die Person eine Meldung[^30] vorliegt über:
 
 - a) eine errichtete umfassende Beistandschaft;
 - b) eine errichtete Beistandschaft, mit welcher die Handlungsfähigkeit eingeschränkt wird;
 - c) einen wirksamen Vorsorgeauftrag.
 
-<sup>2</sup> Das Einwohneramt informiert die zuständige Kindes- und Erwachsenenschutzbehörde über den Wohnsitzwechsel einer Person, für die eine Meldung[^39] nach Abs. 1 dieser Bestimmung vorliegt.
+<sup>2</sup> Das Einwohneramt informiert die zuständige Kindes- und Erwachsenenschutzbehörde über den Wohnsitzwechsel einer Person, für die eine Meldung[^31] nach Abs. 1 dieser Bestimmung vorliegt.
 
 ## (2.3.) III. Erbrecht
 
@@ -615,15 +617,15 @@ verordnet als Gesetz:[^4]
 
 <sup>1</sup> Die mündliche letztwillige Verfügung kann durch die Zeugen bei jedem Einzelrichter eines st.gallischen Kreisgerichtes abgegeben werden.
 
-<sup>2</sup> Der Einzelrichter hat die von den Zeugen verfasste Urkunde oder bei mündlicher Eröffnung das darüber aufgenommene Protokoll in Abschrift der für die Eröffnung der letztwilligen Verfügung[^40] zuständigen Behörde zu übermitteln.
+<sup>2</sup> Der Einzelrichter hat die von den Zeugen verfasste Urkunde oder bei mündlicher Eröffnung das darüber aufgenommene Protokoll in Abschrift der für die Eröffnung der letztwilligen Verfügung[^32] zuständigen Behörde zu übermitteln.
 
-###### Art. 81<sup>bis</sup>\* 4. Vertrag über Änderung und Ausschluss des Ehegatten-Anspruchs (BGBB[^41] 11)
+###### Art. 81<sup>bis</sup>\* 4. Vertrag über Änderung und Ausschluss des Ehegatten-Anspruchs (BGBB[^33] 11)
 
-<sup>1</sup> Auf den Vertrag über Änderung und Ausschluss des Ehegatten-Anspruchs nach Art. 11 Abs. 3 des Bundesgesetzes über das bäuerliche Bodenrecht[^42] finden die Bestimmungen der Art. 78 und 79 dieses Gesetzes Anwendung.
+<sup>1</sup> Auf den Vertrag über Änderung und Ausschluss des Ehegatten-Anspruchs nach Art. 11 Abs. 3 des Bundesgesetzes über das bäuerliche Bodenrecht[^34] finden die Bestimmungen der Art. 78 und 79 dieses Gesetzes Anwendung.
 
 ###### Art. 82\* IV. Sicherung des Erbganges (ZGB 551 ff.) 1. Benachrichtigung a) durch den Gemeindepräsidenten
 
-<sup>1</sup> Das Einwohneramt gibt dem Gemeindepräsidenten und dem Amtsnotariat von jedem eingetretenen Todesfall Kenntnis.[^43]
+<sup>1</sup> Das Einwohneramt gibt dem Gemeindepräsidenten und dem Amtsnotariat von jedem eingetretenen Todesfall Kenntnis.[^35]
 
 <sup>2</sup> Hält der Gemeindepräsident gesetzliche Sicherungsmassregeln für erforderlich oder werden solche anbegehrt, benachrichtigt er das Amtsnotariat und macht ihm die auf die Person der Erben und die besonderen Verhältnisse der Erbschaft bezüglichen Mitteilungen.
 
@@ -865,11 +867,11 @@ verordnet als Gesetz:[^4]
 
 ###### Art. 116 XII. Zutritt auf fremden Boden (ZGB 699 Abs. 2)
 
-<sup>1</sup> Die öffentlich-rechtlichen Bestimmungen der Jagd-[^44] und Fischereigesetzgebung[^45] betreffend das Betreten fremden Eigentums bleiben vorbehalten.
+<sup>1</sup> Die öffentlich-rechtlichen Bestimmungen der Jagd-[^36] und Fischereigesetzgebung[^37] betreffend das Betreten fremden Eigentums bleiben vorbehalten.
 
 ###### Art. 117\* XIII. Öffentlich-rechtliche Beschränkungen (ZGB 702) 1. Im allgemeinen
 
-<sup>1</sup> Die öffentlich-rechtlichen Beschränkungen des Grundeigentums durch die Gesetzgebung über die Bau-[^46], die Feuer-[^47] und die Gesundheitspolizei[^48] sowie das Forst-[^49] und das Strassenwesen[^50] bleiben vorbehalten.
+<sup>1</sup> Die öffentlich-rechtlichen Beschränkungen des Grundeigentums durch die Gesetzgebung über die Bau-[^38], die Feuer-[^39] und die Gesundheitspolizei[^40] sowie das Forst-[^41] und das Strassenwesen[^42] bleiben vorbehalten.
 
 <sup>2</sup> …\*
 
@@ -911,7 +913,7 @@ verordnet als Gesetz:[^4]
 
 ###### Art. 124<sup>bis</sup>\* XVI. Naturschutz (ZGB 702) 1. Vorschriften
 
-<sup>1</sup> Die Regierung kann Verordnungsvorschriften erlassen zur Sicherung von Naturkörpern sowie zum Schutze wildlebender Tiere und wildwachsender Pflanzen.[^51]\*
+<sup>1</sup> Die Regierung kann Verordnungsvorschriften erlassen zur Sicherung von Naturkörpern sowie zum Schutze wildlebender Tiere und wildwachsender Pflanzen.[^43]\*
 
 ###### Art. 124<sup>ter</sup>\* …
 
@@ -963,7 +965,7 @@ verordnet als Gesetz:[^4]
 
 ###### Art. 148 XIX. Öffentliche Werke
 
-<sup>1</sup> Die Regelung der von öffentlichen Behörden auszuführenden Fluss- und Bachverbauungen, der damit zusammenhängenden Entsumpfungen und ähnlicher grosser Werke bleibt der Spezialgesetzgebung vorbehalten.[^52]
+<sup>1</sup> Die Regelung der von öffentlichen Behörden auszuführenden Fluss- und Bachverbauungen, der damit zusammenhängenden Entsumpfungen und ähnlicher grosser Werke bleibt der Spezialgesetzgebung vorbehalten.[^44]
 
 <sup>2</sup> Im Zweifelsfalle entscheidet die Regierung, ob ein geplantes Unternehmen dieser Spezialgesetzgebung zu unterstellen sei.\*
 
@@ -1011,17 +1013,17 @@ verordnet als Gesetz:[^4]
 
 ###### Art. 167\* XXV. Öffentlich-rechtliche Grundlasten (ZGB 784) Gesetzliche Pfandrechte (ZGB 836)
 
-<sup>1</sup> Die gemäss Gesetz[^53] oder Gewohnheitsrecht bestehenden öffentlichen Strassen-, Weg-, Brücken- und Wasserbaupflichten und dergleichen gelten als öffentlich-rechtliche Grundlasten.
+<sup>1</sup> Die gemäss Gesetz[^45] oder Gewohnheitsrecht bestehenden öffentlichen Strassen-, Weg-, Brücken- und Wasserbaupflichten und dergleichen gelten als öffentlich-rechtliche Grundlasten.
 
 <sup>2</sup> Ein gesetzliches Grundpfandrecht, das allen eingetragenen Pfandrechten vorgeht, besteht besonders für:\*
 
-- 1. die nach dem Gesetz über die Gebäudeversicherung[^54] und dem Gesetz über den Feuerschutz auf den versicherten Gebäuden ruhenden Verpflichtungen;
+- 1. die nach dem Gesetz über die Gebäudeversicherung[^46] und dem Gesetz über den Feuerschutz auf den versicherten Gebäuden ruhenden Verpflichtungen;
 - 2. die Einkaufsforderungen nach Art. 101 Abs. 2;
-- 3. die durch die zuständigen Organe festgesetzten Beiträge für die Anlage, den Bau, die Korrektion und den Unterhalt von Strassen und Wegen[^55], Gewässerkorrektionen[^56], Wasserversorgungs- und Abwasseranlagen[^57] sowie Bodenverbesserungen;[^58]
+- 3. die durch die zuständigen Organe festgesetzten Beiträge für die Anlage, den Bau, die Korrektion und den Unterhalt von Strassen und Wegen[^47], Gewässerkorrektionen[^48], Wasserversorgungs- und Abwasseranlagen[^49] sowie Bodenverbesserungen;[^50]
 - 3<sup>bis</sup>. Anschlussbeiträge für die Lieferung von Wasser, Fernwärme und Elektrizität sowie die Abwasserentsorgung;
-- 4. die Forderung auf Deckung der Kosten, die nach dem Gesetz über den Feuerschutz aus der Mängelbehebung durch den Gemeinderat zulasten des Eigentümers entstehen;[^59]
-- 5.\* die Grundstückgewinnsteuern, Grundsteuern und Handänderungssteuern nach dem Steuergesetz;[^60]
-- 6.\* Forderungen, für die im Planungs- und Baugesetz vom 5. Juli 2016[^61] ein Pfandrecht eingeräumt wurde.
+- 4. die Forderung auf Deckung der Kosten, die nach dem Gesetz über den Feuerschutz aus der Mängelbehebung durch den Gemeinderat zulasten des Eigentümers entstehen;[^51]
+- 5.\* die Grundstückgewinnsteuern, Grundsteuern und Handänderungssteuern nach dem Steuergesetz;[^52]
+- 6.\* Forderungen, für die im Planungs- und Baugesetz vom 5. Juli 2016[^53] ein Pfandrecht eingeräumt wurde.
 
 <sup>3</sup> Die Beitragspflicht an die Unterhaltskosten für die in einem Perimeter erfassten Grundstücke ist im Grundbuch anzumerken, jedoch ohne Bezifferung der Beiträge.
 
@@ -1035,11 +1037,11 @@ verordnet als Gesetz:[^4]
 
 ###### Art. 172\* XXVII. Gleichstellung altrechtlicher Pfandarten
 
-<sup>1</sup> Pfandbriefe, Versicherungsbriefe und Kaufschuldversicherungsbriefe des alten kantonalen Rechts werden dem Papier-Schuldbrief des Zivilgesetzbuches[^62] gleichgestellt.[^63]
+<sup>1</sup> Pfandbriefe, Versicherungsbriefe und Kaufschuldversicherungsbriefe des alten kantonalen Rechts werden dem Papier-Schuldbrief des Zivilgesetzbuches[^54] gleichgestellt.[^55]
 
 ###### Art. 173 XXVIII. Viehverpfändung (ZGB 885)
 
-<sup>1</sup> Das zuständige Departement[^64] kann Geldinstitute und Genossenschaften ermächtigen, sich zur Sicherung ihrer Darlehensforderungen ein Pfandrecht an Vieh ohne Übertragung des Besitzes bestellen zu lassen.[^65]
+<sup>1</sup> Das zuständige Departement[^56] kann Geldinstitute und Genossenschaften ermächtigen, sich zur Sicherung ihrer Darlehensforderungen ein Pfandrecht an Vieh ohne Übertragung des Besitzes bestellen zu lassen.[^57]
 
 <sup>2</sup> Die hiefür erforderlichen Protokolle sind durch die Betreibungsbeamten zu führen.
 
@@ -1065,7 +1067,7 @@ verordnet als Gesetz:[^4]
 
 <sup>1</sup> Jede politische Gemeinde bildet einen Grundbuchkreis.
 
-<sup>2</sup> Bei einer Vereinigung von politischen Gemeinden können deren Grundbuchkreise beibehalten werden.[^66]
+<sup>2</sup> Bei einer Vereinigung von politischen Gemeinden können deren Grundbuchkreise beibehalten werden.[^58]
 
 <sup>3</sup> Politische Gemeinden können durch rechtsetzende Vereinbarung einen gemeinsamen Grundbuchkreis bilden.
 
@@ -1077,7 +1079,7 @@ verordnet als Gesetz:[^4]
 
 ###### Art. 179 bb) Fähigkeitsausweis
 
-<sup>1</sup> Wählbar sind nur Personen, welche im Besitze eines von der Aufsichtsbehörde ausgestellten Fähigkeitsausweises sind.[^67]
+<sup>1</sup> Wählbar sind nur Personen, welche im Besitze eines von der Aufsichtsbehörde ausgestellten Fähigkeitsausweises sind.[^59]
 
 ###### Art. 180\* cc) Kaution
 
@@ -1087,11 +1089,11 @@ verordnet als Gesetz:[^4]
 
 ###### Art. 182\* c) Aufsicht (ZGB 956)
 
-<sup>1</sup> Das zuständige Departement[^68] übt die Aufsicht über die Grundbuchführung aus.
+<sup>1</sup> Das zuständige Departement[^60] übt die Aufsicht über die Grundbuchführung aus.
 
 ###### Art. 182<sup>bis</sup>\* 3<sup>bis</sup>. Öffentliches Bereinigungsverfahren (ZGB 976c)
 
-<sup>1</sup> Das zuständige Departement[^69] kann die Bereinigung in einem bestimmten Gebiet anordnen.
+<sup>1</sup> Das zuständige Departement[^61] kann die Bereinigung in einem bestimmten Gebiet anordnen.
 
 <sup>2</sup> Das Grundbuchamt kann die Löschung von dinglichen Rechten sowie von Vor- und Anmerkungen verfügen, wenn:
 
@@ -1112,13 +1114,13 @@ verordnet als Gesetz:[^4]
 
 ###### Art. 184 b) Bereinigung der dinglichen Rechte (ZGB Schlusstitel 43)
 
-<sup>1</sup> Die Regierung bestimmt das Verfahren für die Bereinigung der dinglichen Rechte.[^70]\*
+<sup>1</sup> Die Regierung bestimmt das Verfahren für die Bereinigung der dinglichen Rechte.[^62]\*
 
-<sup>2</sup> Mit der Bereinigung der dinglichen Rechte kann diejenige der Wasserrechte gemäss Art. 16 des Gesetzes über Benützung von Gewässern vom 1. Januar 1894[^71] verbunden werden. Die Regierung kann die Bestimmungen des angeführten Artikels auf dem Verordnungswege abändern oder ergänzen.\*
+<sup>2</sup> Mit der Bereinigung der dinglichen Rechte kann diejenige der Wasserrechte gemäss Art. 16 des Gesetzes über Benützung von Gewässern vom 1. Januar 1894[^63] verbunden werden. Die Regierung kann die Bestimmungen des angeführten Artikels auf dem Verordnungswege abändern oder ergänzen.\*
 
 ###### Art. 185 c) Verordnung
 
-<sup>1</sup> Die weiter erforderlichen Bestimmungen über das Grundbuchwesen, insbesondere über den zweckmässigen, sicheren und einheitlichen Einsatz der technischen Hilfsmittel für die Grundbuchführung[^72] und über die Stellvertretung des Grundbuchverwalters, werden auf dem Verordnungswege erlassen.\*
+<sup>1</sup> Die weiter erforderlichen Bestimmungen über das Grundbuchwesen, insbesondere über den zweckmässigen, sicheren und einheitlichen Einsatz der technischen Hilfsmittel für die Grundbuchführung[^64] und über die Stellvertretung des Grundbuchverwalters, werden auf dem Verordnungswege erlassen.\*
 
 ###### Art. 186 d) Einstweilige Grundbuchwirkung (ZGB Schlusstitel 48)
 
@@ -1134,17 +1136,17 @@ verordnet als Gesetz:[^4]
 
 <sup>1</sup> Bei privatrechtlichen Korporationen nach Art. 44 und 45 mit selbständigen Anteilrechten können diese wie Grundstücke veräussert und verpfändet werden. Doch kann ein kleinerer Teil als ein Viertel eines Anteilrechtes, besonders eines Alpstosses, weder veräussert oder verpfändet noch in das Grundbuch aufgenommen werden. Andere Dienstbarkeiten als Nutzniessungsrechte können auf den Anteilrechten nicht errichtet werden.
 
-<sup>2</sup> Die Korporation kann auf ihrem Grundeigentum zur Beschaffung von Geldmitteln für Verbesserungen an demselben (Gebäude, Wege, Verbauungen usw.) Pfandrechte errichten, die allen eingetragenen Belastungen vorgehen. Die Pfandschuld ist jedoch durch Annuitäten von mindestens fünf Prozent der eingetragenen Pfandsumme nach Anordnung des zuständigen Departementes[^73] zu tilgen.[^74]\*
+<sup>2</sup> Die Korporation kann auf ihrem Grundeigentum zur Beschaffung von Geldmitteln für Verbesserungen an demselben (Gebäude, Wege, Verbauungen usw.) Pfandrechte errichten, die allen eingetragenen Belastungen vorgehen. Die Pfandschuld ist jedoch durch Annuitäten von mindestens fünf Prozent der eingetragenen Pfandsumme nach Anordnung des zuständigen Departementes[^65] zu tilgen.[^66]\*
 
 ###### Art. 188 2. Alpbuch
 
 <sup>1</sup> Für Alpen und Weiden, die im Eigentum von Alpkorporationen mit selbständigen Anteilrechten stehen, wird vom Grundbuchamt ein Alpbuch geführt, das einen Bestandteil des Grundbuches bildet und in das alle Anteilrechte (Stösse usw.) aufzunehmen sind. Zum Erwerb der Anteilrechte und dinglicher Rechte an solchen bedarf es der Eintragung in das Alpbuch; diese Eintragungen haben für die Anteilrechte die gleiche Wirkung wie die Eintragungen im Grundbuch. Waren Anteilrechte als Miteigentum eingetragen oder verpfändet worden, so sind sie als Anteilrechte im Sinne von Art. 187 von Amtes wegen samt ihrer Verpfändung in das Alpbuch einzutragen.
 
-<sup>2</sup> Die Regierung erlässt durch Verordnung über die Einrichtung und Führung des Alpbuches die weiter erforderlichen Bestimmungen.[^75]\*
+<sup>2</sup> Die Regierung erlässt durch Verordnung über die Einrichtung und Führung des Alpbuches die weiter erforderlichen Bestimmungen.[^67]\*
 
 ###### Art. 189 XXXI. Erlass provisorischer sachenrechtlicher Bestimmungen
 
-<sup>1</sup> Bis zur Einführung des Grundbuches erlässt die Regierung alle weitern zur Anwendung der sachenrechtlichen Bestimmungen des Zivilgesetzbuches erforderlichen Vorschriften.[^76]\*
+<sup>1</sup> Bis zur Einführung des Grundbuches erlässt die Regierung alle weitern zur Anwendung der sachenrechtlichen Bestimmungen des Zivilgesetzbuches erforderlichen Vorschriften.[^68]\*
 
 ## (2.5.) V. Obligationenrecht\*
 
@@ -1160,7 +1162,7 @@ verordnet als Gesetz:[^4]
 
 <sup>1</sup> Für berufsmässige Beratung in Rechtsfragen darf Werbung gemacht werden, solange diese objektiv bleibt und dem Informationsbedürfnis der Öffentlichkeit entspricht.
 
-<sup>2</sup> Art. 10 Abs. 2, Art. 37, 39 und 40 des Anwaltsgesetzes vom 11. November 1993[^77] werden sachgemäss angewendet.
+<sup>2</sup> Art. 10 Abs. 2, Art. 37, 39 und 40 des Anwaltsgesetzes vom 11. November 1993[^69] werden sachgemäss angewendet.
 
 ###### Art. 189d\* …
 
@@ -1168,23 +1170,23 @@ verordnet als Gesetz:[^4]
 
 # (3.) C. ÜBERGANGSBESTIMMUNGEN
 
-###### Art. 190 1. Fortbestand des kantonalen ehelichen Güterrechts (ZGB Schlusstitel 9)[^78]
+###### Art. 190 1. Fortbestand des kantonalen ehelichen Güterrechts (ZGB Schlusstitel 9)[^70]
 
-###### Art. 191 [^79]
+###### Art. 191 [^71]
 
 ###### Art. 192 2. Strafbehörde nach Art. 943 OR
 
-<sup>1</sup> Art. 2 Abs. 3 des Gesetzes betreffend die Führung des Handelsregisters vom 29. Dezember 1890[^80] erhält folgenden Wortlaut: Die Aufsichtsbehörde verhängt die in Art. 943 OR vorgesehenen Ordnungsbussen.
+<sup>1</sup> Art. 2 Abs. 3 des Gesetzes betreffend die Führung des Handelsregisters vom 29. Dezember 1890[^72] erhält folgenden Wortlaut: Die Aufsichtsbehörde verhängt die in Art. 943 OR vorgesehenen Ordnungsbussen.
 
-###### Art. 193 3. Zuständiger Richter nach Art. 496 Abs. 2 und Art. 501 Abs. 2 OR[^81]
+###### Art. 193 3. Zuständiger Richter nach Art. 496 Abs. 2 und Art. 501 Abs. 2 OR[^73]
 
 ###### Art. 194 4. Weitere Vollzugsvorschriften
 
-<sup>1</sup> Die Regierung erlässt durch Verordnung die zur Anwendung des eidgenössischen Zivilrechtes weiter erforderlichen Bestimmungen, soweit nicht gesetzliche Vorschriften bestehen.[^82]\*
+<sup>1</sup> Die Regierung erlässt durch Verordnung die zur Anwendung des eidgenössischen Zivilrechtes weiter erforderlichen Bestimmungen, soweit nicht gesetzliche Vorschriften bestehen.[^74]\*
 
 ###### Art. 195 5. Aufhebung bestehenden Rechts
 
-<sup>1</sup> Alle dem Schweizerischen Zivilgesetzbuche oder dem gegenwärtigen Gesetze widersprechenden Bestimmungen bestehender Gesetze und Verordnungen sowie die auf Grund solcher erlassenen Kreisschreiben, Beschlüsse, Bekanntmachungen, örtlichen Reglemente usw. sind aufgehoben, insbesondere:[^83]
+<sup>1</sup> Alle dem Schweizerischen Zivilgesetzbuche oder dem gegenwärtigen Gesetze widersprechenden Bestimmungen bestehender Gesetze und Verordnungen sowie die auf Grund solcher erlassenen Kreisschreiben, Beschlüsse, Bekanntmachungen, örtlichen Reglemente usw. sind aufgehoben, insbesondere:[^75]
 
 ###### Art. 196\* Übergangsbestimmung des XII. Nachtrags vom 9. August 2016
 
@@ -1276,12 +1278,17 @@ nGS GS 17, 429
 | Art. 42 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
 | Art. 42<sup>bis</sup> | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
 | Art. 43 | geändert | GS 19, 113 | 29.12.1947 | *keine Angabe* |
+| Art. 43, Abs. 1, 1. | geändert | 2018-062 | 14.08.2018 | 01.01.2019 |
+| Art. 43, Abs. 1, 1<sup>bis</sup>. | eingefügt | 2018-062 | 14.08.2018 | 01.01.2019 |
 | Art. 43, Abs. 1, 2. | geändert | GS 20, 713 | 20.12.1954 | *keine Angabe* |
 | Art. 43, Abs. 1, 2. | geändert | 31–53 | 11.01.1996 | *keine Angabe* |
+| Art. 43, Abs. 1, 2. | geändert | 2018-062 | 14.08.2018 | 01.01.2019 |
 | Art. 43, Abs. 1, 3. | geändert | 15–59 | 23.08.1979 | *keine Angabe* |
 | Art. 43, Abs. 1, 3. | geändert | 31–53 | 11.01.1996 | *keine Angabe* |
 | Art. 43, Abs. 1, 4. | eingefügt | 15–59 | 23.08.1979 | *keine Angabe* |
 | Art. 43, Abs. 1, 5. | eingefügt | 23–81 | 12.06.1988 | *keine Angabe* |
+| Art. 43, Abs. 1, 5. | geändert | 2018-062 | 14.08.2018 | 01.01.2019 |
+| Art. 43, Abs. 1, 6. | eingefügt | 2018-062 | 14.08.2018 | 01.01.2019 |
 | Art. 43, Abs. 2 | geändert | 31–27 | 09.11.1995 | *keine Angabe* |
 | Art. 43, Abs. 3 | aufgehoben | 23–81 | 12.06.1988 | *keine Angabe* |
 | Art. 44 | geändert | GS 19, 113 | 29.12.1947 | *keine Angabe* |
@@ -1861,6 +1868,11 @@ nGS GS 17, 429
 | 09.08.2016 | 01.01.2017 | Art. 117<sup>quater</sup>, Abs. 1 | geändert | 2016-100 |
 | 09.08.2016 | 01.01.2017 | Art. 196 | eingefügt | 2016-100 |
 | 15.08.2017 | 01.01.2018 | Art. 124<sup>bis</sup>, Abs. 1 | geändert | 2017-059 |
+| 14.08.2018 | 01.01.2019 | Art. 43, Abs. 1, 1. | geändert | 2018-062 |
+| 14.08.2018 | 01.01.2019 | Art. 43, Abs. 1, 1<sup>bis</sup>. | eingefügt | 2018-062 |
+| 14.08.2018 | 01.01.2019 | Art. 43, Abs. 1, 2. | geändert | 2018-062 |
+| 14.08.2018 | 01.01.2019 | Art. 43, Abs. 1, 5. | geändert | 2018-062 |
+| 14.08.2018 | 01.01.2019 | Art. 43, Abs. 1, 6. | eingefügt | 2018-062 |
 
 [^1]: Art. 52 Schlusstitel zum Schweizerischen Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
 [^2]: ABl 1910 II, 353.
@@ -1886,62 +1898,54 @@ nGS GS 17, 429
 [^22]: Art. 763 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
 [^23]: Art. 580 ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210; Art. 84 ff. dieses G.
 [^24]: Art. 5 f. GG, sGS 151.2.
-[^25]: Art. 109 KV, sGS 111.1; KonfG, sGS 171.1; VKK, sGS 173.5; VERK, sGS 175.1.
-[^26]: Art. 13 ff. GG, sGS 151.2.
-[^27]: Art. 17 GG, sGS 151.2.
-[^28]: Art. 18 ff. GG, sGS 151.2.
-[^29]: Art. 22 ff. GG, sGS 151.2.
-[^30]: Art. 1 Abs. 2 GG, sGS 151.2.
-[^31]: Art. 1 Abs. 2 GG, sGS 151.2.
-[^32]: Universität St.Gallen, Art. 1 Abs. 2 UG (sGS 217.11); Kantonale Familienausgleichskasse und Familienausgleichskasse für Selbständigerwerbende, Art. 29 Abs. 1 KZG (sGS 371.1); Melioration der Rheinebene, Art. 1 Abs. 1 des G über die Melioration der Rheinebene und die Errichtung eines Arbeitsbeschaffungskontos (sGS 633.3); Gebäudeversicherungsanstalt des Kantons St.Gallen, Art. 1 GVG (sGS 873.1).
-[^33]: Departement des Innern; Art. 22 lit. c GeschR, sGS 141.3.
-[^34]: Departement des Innern; Art. 22 lit. c GeschR, sGS 141.3.
-[^35]: Art. 292 des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937, SR 311.0.
-[^36]: Art. 328 und 329 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-[^37]: sGS 381.1.
-[^38]: Art. 26a EG-KES, sGS 912.5.
-[^39]: Art. 26a EG-KES, sGS 912.5.
-[^40]: Art. 556 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-[^41]: BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
-[^42]: BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
-[^43]: Art. 49 der Zivilstandsverordnung, SR 211.112.2.
-[^44]: sGS 853.
-[^45]: sGS 854.
-[^46]: sGS 731.
-[^47]: sGS 871.
-[^48]: sGS 311 ff.
-[^49]: sGS 65.
-[^50]: sGS 732.
-[^51]: NSV, sGS 671.1.
-[^52]: sGS 734.
-[^53]: sGS 732 und 734.
-[^54]: sGS 873.1.
-[^55]: sGS 732.
-[^56]: sGS 734.
-[^57]: sGS 752.
-[^58]: sGS 633.
-[^59]: Art. 23 Abs. 3 und Art. 27 Abs. 3 FSG, sGS 871.1.
-[^60]: sGS 811.1.
-[^61]: sGS 731.1.
-[^62]: Art. 842 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-[^63]: Art. 33 SchlT zum Schweizerischen Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
-[^64]: Sicherheits- und Justizpartement; Art. 26 lit. b GeschR, sGS 141.3.
-[^65]: Geändert durch DelG.
-[^66]: In der Stadt St.Gallen bestehen die Grundbuchkreise St.Gallen, St.Fiden und Bruggen.
-[^67]: V über die Prüfung und den Fähigkeitsausweis der Grundbuchverwalter, sGS 914.45.
-[^68]: Departement des Innern; Art. 22 Bst. d<sup>bis</sup> GeschR, sGS 141.3.
-[^69]: Departement des Innern; Art. 22 Bst. d<sup>bis</sup> GeschR, sGS 141.3.
-[^70]: GBBV, sGS 914.31.
-[^71]: bGS 3, 523 (aufgehoben). Siehe nunmehr Art. 45 GNG, sGS 751.1.
-[^72]: Art. 949a des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
-[^73]: Departement des Innern; Art. 22 Bst, d<sup>bis</sup> GeschR, sGS 141.3.
-[^74]: Art. 820 und 821 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210, SR 210.
-[^75]: V über das Alpbuch, sGS 914.41.
-[^76]: EV zum Schweizerischen Zivilgesetzbuch, sGS 911.11; siehe ferner sGS 914.
-[^77]: sGS 963.70
-[^78]: Überholt durch Art. 9 des Schlusstitels zum Schweizerischen Zivilgesetzbuch vom 10. Dezember 1907, SR 210, Änderung vom 5. Oktober 1984 (AS 1986, 122).
-[^79]: Überholt durch Art. 9 des Schlusstitels zum Schweizerischen Zivilgesetzbuch vom 10. Dezember 1907, SR 210, Änderung vom 5. Oktober 1984 (AS 1986, 122).
-[^80]: sGS 915.1.
-[^81]: Überholt durch Art. 314 lit. a ZPG, sGS 961.2.
-[^82]: EV zum Schweizerischen Zivilgesetzbuch, sGS 911.11.
-[^83]: Aufzählung überholt durch Vollzug.
+[^25]: Departement des Innern; Art. 22 lit. c GeschR, sGS 141.3.
+[^26]: Departement des Innern; Art. 22 lit. c GeschR, sGS 141.3.
+[^27]: Art. 292 des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937, SR 311.0.
+[^28]: Art. 328 und 329 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+[^29]: sGS 381.1.
+[^30]: Art. 26a EG-KES, sGS 912.5.
+[^31]: Art. 26a EG-KES, sGS 912.5.
+[^32]: Art. 556 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+[^33]: BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
+[^34]: BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
+[^35]: Art. 49 der Zivilstandsverordnung, SR 211.112.2.
+[^36]: sGS 853.
+[^37]: sGS 854.
+[^38]: sGS 731.
+[^39]: sGS 871.
+[^40]: sGS 311 ff.
+[^41]: sGS 65.
+[^42]: sGS 732.
+[^43]: NSV, sGS 671.1.
+[^44]: sGS 734.
+[^45]: sGS 732 und 734.
+[^46]: sGS 873.1.
+[^47]: sGS 732.
+[^48]: sGS 734.
+[^49]: sGS 752.
+[^50]: sGS 633.
+[^51]: Art. 23 Abs. 3 und Art. 27 Abs. 3 FSG, sGS 871.1.
+[^52]: sGS 811.1.
+[^53]: sGS 731.1.
+[^54]: Art. 842 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+[^55]: Art. 33 SchlT zum Schweizerischen Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
+[^56]: Sicherheits- und Justizpartement; Art. 26 lit. b GeschR, sGS 141.3.
+[^57]: Geändert durch DelG.
+[^58]: In der Stadt St.Gallen bestehen die Grundbuchkreise St.Gallen, St.Fiden und Bruggen.
+[^59]: V über die Prüfung und den Fähigkeitsausweis der Grundbuchverwalter, sGS 914.45.
+[^60]: Departement des Innern; Art. 22 Bst. d<sup>bis</sup> GeschR, sGS 141.3.
+[^61]: Departement des Innern; Art. 22 Bst. d<sup>bis</sup> GeschR, sGS 141.3.
+[^62]: GBBV, sGS 914.31.
+[^63]: bGS 3, 523 (aufgehoben). Siehe nunmehr Art. 45 GNG, sGS 751.1.
+[^64]: Art. 949a des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
+[^65]: Departement des Innern; Art. 22 Bst, d<sup>bis</sup> GeschR, sGS 141.3.
+[^66]: Art. 820 und 821 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210, SR 210.
+[^67]: V über das Alpbuch, sGS 914.41.
+[^68]: EV zum Schweizerischen Zivilgesetzbuch, sGS 911.11; siehe ferner sGS 914.
+[^69]: sGS 963.70
+[^70]: Überholt durch Art. 9 des Schlusstitels zum Schweizerischen Zivilgesetzbuch vom 10. Dezember 1907, SR 210, Änderung vom 5. Oktober 1984 (AS 1986, 122).
+[^71]: Überholt durch Art. 9 des Schlusstitels zum Schweizerischen Zivilgesetzbuch vom 10. Dezember 1907, SR 210, Änderung vom 5. Oktober 1984 (AS 1986, 122).
+[^72]: sGS 915.1.
+[^73]: Überholt durch Art. 314 lit. a ZPG, sGS 961.2.
+[^74]: EV zum Schweizerischen Zivilgesetzbuch, sGS 911.11.
+[^75]: Aufzählung überholt durch Vollzug.
