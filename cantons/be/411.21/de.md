@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.21"
 title: "Grossratsbeschluss betreffend die Umschreibung der evangelisch-reformierten Kirchgemeinden des Kantons Bern"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/118638/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/118641/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21511"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Grossratsbeschluss
 betreffend die Umschreibung der evangelisch-reformierten
 Kirchgemeinden des Kantons Bern
-vom 06.06.2012 (Stand 01.01.2018)
+vom 06.06.2012 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 108 der Kantonsverfassung1) und Artikel 8 des Gesetzes
@@ -135,6 +135,11 @@ Grandval
 
 Corcelles (BE), Crémines, Eschert, Grandval
 
+Haute-Birse *
+
+Loveresse, Reconvilier, Saicourt, Saules (BE),
+Tavannes
+
 La Ferrière
 
 La Ferrière *
@@ -152,10 +157,9 @@ Nods
 
 Nods
 
-Reconvilier
+... *
 
-Loveresse, Reconvilier, Saicourt (ohne Le Fuet
-und Bellelay), Saules (BE)
+…
 
 Renan (BE)
 
@@ -181,10 +185,9 @@ Sornetan
 
 Petit-Val, Rebévelier *
 
-Tavannes
+... *
 
-Bellelay (Gemeinde Saicourt), Le Fuet
-(Gemeinde Saicourt), Tavannes
+…
 
 Tramelan
 
@@ -300,7 +303,7 @@ Brüttelen, Ins, Müntschemier, Treiten
 
 Kallnach-Niederried
 
-Kallnach *
+Kallnach (ohne Ortschaft Golaten) *
 
 Kappelen-Werdt
 
@@ -798,9 +801,8 @@ Büchslen, Gempenach, Ulmiz sowie Wallenbuch der Einwohnergemeinde Gurmels)
 
 Bernisch und freiburgisch Kerzers
 
-Golaten, Gurbrü, Wileroltigen (zur bernisch-freiburgischen Kirchgemeinde Kerzers gehören
-ferner die freiburgischen Einwohnergemeinden
-Fräschels und Kerzers)
+Ortschaft Golaten der Einwohnergemeinde Kallnach, Gurbrü, Wileroltigen (zur bernisch-freiburgischen Kirchgemeinde Kerzers gehören ferner
+die freiburgischen Einwohnergemeinden Fräschels und Kerzers) *
 
 Belp, Belpberg und Toffen
 
@@ -911,7 +913,7 @@ Moosseedorf, Münchenbuchsee, Wiggiswil
 
 Münchenwiler-Clavaleyres, Bernisch Murten
 
-Clavaleyres, Münchenwiler
+Clavaleyres, Münchenwiler *
 
 Münsingen
 
@@ -1844,6 +1846,30 @@ Inkrafttreten
 
 01.01.2018
 
+28.11.2018
+
+01.01.2019
+
+28.11.2018
+
+01.01.2019
+
+28.11.2018
+
+01.01.2019
+
+28.11.2018
+
+01.01.2019
+
+28.11.2018
+
+01.01.2019
+
+28.11.2018
+
+01.01.2019
+
 Element
 Art. A1-4 Abs. 2,
 Tabelle, "Schlosswil" / "Einwohnergemeinden / Gemischte Gemeinden"
@@ -1853,6 +1879,23 @@ Art. A1-5 Abs. 2,
 Tabelle, "SaanenGsteig"
 Art. A1-5 Abs. 2,
 Tabelle, "SaanenGsteig" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-1 Abs. 1,
+Tabelle, "HauteBirse"
+Art. A1-1 Abs. 1,
+Tabelle, "..."
+Art. A1-1 Abs. 1,
+Tabelle, "..."
+Art. A1-2 Abs. 2,
+Tabelle, "Kallnach-Niederried" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-4 Abs. 2,
+Tabelle, "Bernisch
+und freiburgisch
+Kerzers" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-4 Abs. 2,
+Tabelle, "Jegenstorf-Urtenen" /
 "Einwohnergemeinden / Gemischte Gemeinden"
 
 Änderung
@@ -1873,9 +1916,53 @@ geändert
 
 17-062
 
+eingefügt
+
+18-100
+
+aufgehoben
+
+18-100
+
+aufgehoben
+
+18-100
+
+geändert
+
+18-100
+
+geändert
+
+18-100
+
+geändert
+
+18-100
+
 411.21
+Beschluss
+28.11.2018
 
 30
+Inkrafttreten
+01.01.2019
+
+Element
+Art. A1-4 Abs. 2,
+Tabelle, "Münchenwiler-Clavaleyres, Bernisch
+Murten" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+
+Änderung
+geändert
+
+BAG-Fundstelle
+18-100
+
+31
+
+411.21
 
 Änderungstabelle - nach Artikel
 Element
@@ -1887,14 +1974,15 @@ Art. A1-1 Abs. 1,
 Tabelle, "Diesse" /
 "Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-1 Abs. 1,
-Tabelle, "La Ferrière" /
-"Einwohnergemeinden / Gemischte Gemeinden"
+Tabelle, "HauteBirse"
 Art. A1-1 Abs. 1,
 Tabelle, "La Ferrière" /
 "Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-1 Abs. 1,
-Tabelle, "Rondchâtel" /
+Tabelle, "La Ferrière" /
 "Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-1 Abs. 1,
+Tabelle, "..."
 Art. A1-1 Abs. 1,
 Tabelle, "Rondchâtel" /
 "Einwohnergemeinden / Gemischte Gemeinden"
@@ -1923,6 +2011,14 @@ geändert
 
 13-97
 
+28.11.2018
+
+01.01.2019
+
+eingefügt
+
+18-100
+
 16.11.2016
 
 01.01.2017
@@ -1939,6 +2035,14 @@ geändert
 
 17-062
 
+28.11.2018
+
+01.01.2019
+
+aufgehoben
+
+18-100
+
 06.11.2013
 
 01.01.2014
@@ -1947,22 +2051,19 @@ geändert
 
 13-97
 
-12.11.2014
-
-01.01.2015
-
-geändert
-
-14-110
-
-31
+411.21
 Element
 Art. A1-1 Abs. 1,
-Tabelle, "Sornetan" / "Einwohnergemeinden / Gemischte Gemeinden"
+Tabelle, "Rondchâtel" /
+"Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-1 Abs. 1,
 Tabelle, "Sornetan" / "Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-1 Abs. 1,
 Tabelle, "Sornetan" / "Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-1 Abs. 1,
+Tabelle, "Sornetan" / "Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-1 Abs. 1,
+Tabelle, "..."
 Art. A1-2 Abs. 2,
 Tabelle, "Diessbach" /
 "Einwohnergemeinden / Gemischte Gemeinden"
@@ -1972,11 +2073,8 @@ Tabelle, "Grossaffoltern" /
 Art. A1-2 Abs. 2,
 Tabelle, "Kallnach-Niederried" /
 "Einwohnergemeinden / Gemischte Gemeinden"
-Art. A1-2 Abs. 2,
-Tabelle, "Lyss" /
-"Einwohnergemeinden / Gemischte Gemeinden"
 
-411.21
+32
 Beschluss
 12.11.2014
 
@@ -1989,6 +2087,14 @@ geändert
 BAG-Fundstelle
 14-110
 
+12.11.2014
+
+01.01.2015
+
+geändert
+
+14-110
+
 16.11.2016
 
 01.01.2017
@@ -2005,21 +2111,13 @@ geändert
 
 17-062
 
-06.11.2013
+28.11.2018
 
-01.01.2014
+01.01.2019
 
-geändert
+aufgehoben
 
-13-97
-
-06.11.2013
-
-01.01.2014
-
-geändert
-
-13-97
+18-100
 
 06.11.2013
 
@@ -2037,8 +2135,22 @@ geändert
 
 13-97
 
-411.21
+06.11.2013
+
+01.01.2014
+
+geändert
+
+13-97
+
+33
 Element
+Art. A1-2 Abs. 2,
+Tabelle, "Kallnach-Niederried" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-2 Abs. 2,
+Tabelle, "Lyss" /
+"Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-2 Abs. 2,
 Tabelle, "Oberwil
 bei Büren" /
@@ -2057,24 +2169,34 @@ Tabelle,
 Art. A1-3 Abs. 1,
 Tabelle, "Herzogenbuchsee" /
 "Einwohnergemeinden / Gemischte Gemeinden"
-Art. A1-3 Abs. 1,
-Tabelle, "Herzogenbuchsee" /
-"Einwohnergemeinden / Gemischte Gemeinden"
-Art. A1-3 Abs. 1,
-Tabelle, "Seeberg" /
-"Einwohnergemeinden / Gemischte Gemeinden"
 
-32
+411.21
 Beschluss
-22.11.2017
+28.11.2018
 
 Inkrafttreten
-01.01.2018
+01.01.2019
 
 Änderung
 geändert
 
 BAG-Fundstelle
+18-100
+
+06.11.2013
+
+01.01.2014
+
+geändert
+
+13-97
+
+22.11.2017
+
+01.01.2018
+
+geändert
+
 17-062
 
 16.11.2016
@@ -2109,24 +2231,14 @@ geändert
 
 15-88
 
-16.11.2016
-
-01.01.2017
-
-geändert
-
-16-081
-
-28.10.2015
-
-01.01.2016
-
-geändert
-
-15-88
-
-33
+411.21
 Element
+Art. A1-3 Abs. 1,
+Tabelle, "Herzogenbuchsee" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-3 Abs. 1,
+Tabelle, "Seeberg" /
+"Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-3 Abs. 1,
 Tabelle, "Seeberg" /
 "Einwohnergemeinden / Gemischte Gemeinden"
@@ -2136,22 +2248,15 @@ Tabelle, "Kirchberg" /
 Art. A1-4 Abs. 1
 Art. A1-4 Abs. 2,
 Tabelle, "Bernisch
-Messen" /
-"Einwohnergemeinden / Gemischte Gemeinden"
-Art. A1-4 Abs. 2,
-Tabelle, "Bernisch
-Messen" /
-"Einwohnergemeinden / Gemischte Gemeinden"
-Art. A1-4 Abs. 2,
-Tabelle, "Bernisch
-Messen" /
+und freiburgisch
+Kerzers" /
 "Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-4 Abs. 2,
 Tabelle, "Bernisch
 Messen" /
 "Einwohnergemeinden / Gemischte Gemeinden"
 
-411.21
+34
 Beschluss
 16.11.2016
 
@@ -2172,24 +2277,77 @@ geändert
 
 15-88
 
+16.11.2016
+
+01.01.2017
+
+geändert
+
+16-081
+
+28.10.2015
+
+01.01.2016
+
+geändert
+
+15-88
+
 13.11.2013
-06.11.2013
+28.11.2018
 
 01.01.2014
-01.01.2014
+01.01.2019
 
 geändert
 geändert
 
 13-100
-13-97
+18-100
 
-13.11.2013
+06.11.2013
 
 01.01.2014
 
 geändert
 
+13-97
+
+35
+Element
+Art. A1-4 Abs. 2,
+Tabelle, "Bernisch
+Messen" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-4 Abs. 2,
+Tabelle, "Bernisch
+Messen" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-4 Abs. 2,
+Tabelle, "Bernisch
+Messen" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-4 Abs. 2,
+Tabelle, "Grafenried" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-4 Abs. 2,
+Tabelle, "Grosshöchstetten" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-4 Abs. 2,
+Tabelle, "Jegenstorf-Urtenen" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+
+411.21
+Beschluss
+13.11.2013
+
+Inkrafttreten
+01.01.2014
+
+Änderung
+geändert
+
+BAG-Fundstelle
 13-100
 
 16.11.2016
@@ -2208,38 +2366,12 @@ geändert
 
 17-062
 
-411.21
-Element
-Art. A1-4 Abs. 2,
-Tabelle, "Grafenried" /
-"Einwohnergemeinden / Gemischte Gemeinden"
-Art. A1-4 Abs. 2,
-Tabelle, "Grosshöchstetten" /
-"Einwohnergemeinden / Gemischte Gemeinden"
-Art. A1-4 Abs. 2,
-Tabelle, "Jegenstorf-Urtenen" /
-"Einwohnergemeinden / Gemischte Gemeinden"
-Art. A1-4 Abs. 2,
-Tabelle, "Kirchdorf" /
-"Einwohnergemeinden / Gemischte Gemeinden"
-Art. A1-4 Abs. 2,
-Tabelle, "Kirchdorf" /
-"Einwohnergemeinden / Gemischte Gemeinden"
-Art. A1-4 Abs. 2,
-Tabelle, "Kirchdorf" /
-"Einwohnergemeinden / Gemischte Gemeinden"
-
-34
-Beschluss
 11.03.2013
 
-Inkrafttreten
 01.06.2013
 
-Änderung
 geändert
 
-BAG-Fundstelle
 13-37
 
 22.11.2017
@@ -2258,6 +2390,41 @@ geändert
 
 13-100
 
+411.21
+Element
+Art. A1-4 Abs. 2,
+Tabelle, "Jegenstorf-Urtenen" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-4 Abs. 2,
+Tabelle, "Kirchdorf" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-4 Abs. 2,
+Tabelle, "Kirchdorf" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-4 Abs. 2,
+Tabelle, "Kirchdorf" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-4 Abs. 2,
+Tabelle, "Limpach" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-4 Abs. 2,
+Tabelle, "Münchenwiler-Clavaleyres, Bernisch
+Murten" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+
+36
+Beschluss
+28.11.2018
+
+Inkrafttreten
+01.01.2019
+
+Änderung
+geändert
+
+BAG-Fundstelle
+18-100
+
 06.11.2013
 
 01.01.2014
@@ -2282,11 +2449,24 @@ geändert
 
 17-062
 
-35
+06.11.2013
+
+01.01.2014
+
+geändert
+
+13-97
+
+28.11.2018
+
+01.01.2019
+
+geändert
+
+18-100
+
+37
 Element
-Art. A1-4 Abs. 2,
-Tabelle, "Limpach" /
-"Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-4 Abs. 2,
 Tabelle, "Münsingen" /
 "Einwohnergemeinden / Gemischte Gemeinden"
@@ -2304,6 +2484,9 @@ Tabelle, "Amsoldingen" /
 Art. A1-5 Abs. 1a,
 Tabelle, "Amsoldingen" /
 "Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-5 Abs. 1a,
+Tabelle, "Reutigen" /
+"Einwohnergemeinden / Gemischte Gemeinden"
 
 411.21
 Beschluss
@@ -2316,14 +2499,6 @@ Inkrafttreten
 geändert
 
 BAG-Fundstelle
-13-97
-
-06.11.2013
-
-01.01.2014
-
-geändert
-
 13-97
 
 16.11.2016
@@ -2366,11 +2541,16 @@ geändert
 
 16-081
 
+06.11.2013
+
+01.01.2014
+
+geändert
+
+13-97
+
 411.21
 Element
-Art. A1-5 Abs. 1a,
-Tabelle, "Reutigen" /
-"Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-5 Abs. 1c,
 Tabelle, "Wattenwil-Forst" /
 "Einwohnergemeinden / Gemischte Gemeinden"
@@ -2386,25 +2566,17 @@ Tabelle, "Gadmen" / ""
 Art. A1-5 Abs. 4,
 Tabelle, "Innertkirchen" / ""
 
-36
+38
 Beschluss
-06.11.2013
+16.11.2016
 
 Inkrafttreten
-01.01.2014
+01.01.2017
 
 Änderung
 geändert
 
 BAG-Fundstelle
-13-97
-
-16.11.2016
-
-01.01.2017
-
-geändert
-
 16-081
 
 22.11.2017
