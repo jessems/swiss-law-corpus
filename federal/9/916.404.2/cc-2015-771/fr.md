@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/771"
 title: "Ordonnance du 28 octobre 2015 relative aux émoluments liés au trafic des animaux (OEmol-TA)"
 short: "OEmol-TA"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/771/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-771-20180101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/771/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-771-20190101-fr-pdf-a-1.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 relative aux émoluments liés au trafic des animaux
 (OEmol-TA)
-du 28 octobre 2015 (Etat le 1er janvier 2018)
+du 28 octobre 2015 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 46a de la loi du 21 mars 1997 sur l’organisation du gouvernement et de
@@ -117,33 +117,32 @@ Livraison de marques auriculaires
 
 1.1
 
-Marques auriculaires, le délai de livraison étant de trois
-semaines, par pièce:
+Marques auriculaires, le délai de livraison étant de trois semaines, par pièce:
 
 1.1.1
 
 pour les animaux de l’espèce bovine, les buffles et les bisons
 (double marque auriculaire)
 
-4.75
+3.60
 
 1.1.2
 
 pour les animaux des espèces ovine et caprine
 
-–.57
+–.45
 
 1.1.3
 
 pour les animaux de l’espèce porcine
 
-–.33
+–.25
 
 1.1.4
 
-pour le gibier de l’ordre des artiodactyles, détenu en enclos
+pour le gibier de l’ordre des artiodactyles détenu en enclos
 
-–.33
+–.25
 
 1.2
 
@@ -151,7 +150,7 @@ Remplacement de marques auriculaires pour les animaux
 des espèces bovine, ovine et caprine, les buffles et les bisons,
 le délai de livraison étant de cinq jours ouvrables, par pièce
 
-2.40
+1.80
 
 1.3
 
@@ -178,12 +177,12 @@ Enregistrement d’équidés
 Enregistrement d’un équidé lors de la notification de la naissance
 ou lors de la première importation
 
-38.—
+28.50
 
 Enregistrement ultérieur d’un équidé né ou importé une première
 fois avant le 1er janvier 2011
 
-57.—
+43.—
 
 2.2
 
@@ -201,24 +200,25 @@ Notification d’un animal abattu:
 
 de l’espèce bovine, buffles et bisons
 
-4.75
+3.60
 
 3.2
 
 de l’espèce porcine
 
-–.10
+–.07
 
 3.3
 
-appartenant aux équidés
+appartenant à la famille des équidés
 
-4.75
+3.60
 
 7
 
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 6153).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017 (RO 2017 6153). Mise à jour selon
+l’annexe à l’O du 31 oct. 2018 (RO 2018 4275) et le ch. I de l’O du 30 nov. 2018, en
+vigueur depuis le 1er janv. 2019 (RO 2018 4697).
 
 3
 
@@ -289,8 +289,8 @@ Concernant les équidés:
 
 4.3.1
 
-par notification manquante selon l’art. 8, al. 2 à 5, de
-l’ordonnance sur la BDTA
+notification manquante selon l’art. 8, al. 1, let. c, 2, 4, let. c, et 5,
+let. d et e, de l’ordonnance sur la BDTA
 
 5.—
 
@@ -335,9 +335,7 @@ Francs
 Extraits ou évaluations spéciales de données, qui doivent être
 effectués par l’exploitant de la banque: concernant les services
 administratifs ainsi que les entreprises, les organisations et les
-organes de contrôle mandatés, un montant de 500 francs est
-déduit du montant total facturé par extrait ou évaluation de
-données
+organes de contrôle mandatés, un montant de 500 francs est déduit du montant total facturé par extrait ou évaluation de données
 
 selon
 le temps
