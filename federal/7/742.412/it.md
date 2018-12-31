@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/785"
 title: "Ordinanza del 31 ottobre 2012 concernente il trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fune (RSD)"
 short: "RSD"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-785-20170101-it-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-785-20190101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente il trasporto di merci pericolose per ferrovia
 e tramite impianti di trasporto a fune
 (RSD)
-del 31 ottobre 2012 (Stato 1° gennaio 2017)
+del 31 ottobre 2012 (Stato 1° gennaio 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5 capoverso 1, 20 capoverso 3 e 24 capoverso 1 della legge del 25
@@ -252,15 +252,15 @@ Allegato 18
 (art. 3 cpv. 2)
 
 Versione applicabile del RID
-Si applicano le prescrizioni dell’edizione 2017 del RID9.
+Si applicano le prescrizioni dell’edizione 2019 del RID9.
 
 8
 9
 
-Nuovo testo giusta il n. I dell’O del DATEC del 5 dic. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4915).
-Il RID (appendice C alla Convenzione del 9 maggio 1980 relativa ai trasporti internazionali ferroviari, COTIF; RS 0.742.403.12) non è pubblicato nella RU. Il testo può essere
-consultato in francese, tedesco e inglese sul sito Internet dell’Organizzazione
+Nuovo testo giusta il n. I dell’O del DATEC del 7 dic. 2018, in vigore dal 1° gen. 2019
+(RU 2018 5019).
+Il RID (appendice C alla Convenzione del 9 mag. 1980 relativa ai trasporti internazionali
+ferroviari, COTIF; RS 0.742.403.12) non è pubblicato nella RU. Il testo può essere consultato in francese, tedesco e inglese sul sito Internet dell’Organizzazione
 intergovernativa per i trasporti internazionali per ferrovia (OTIF): www.otif.org >
 Marchandises dangereuses.
 
@@ -275,26 +275,13 @@ Allegato 2.110
 
 Deroghe a singole prescrizioni del RID per il trasporto di merci
 pericolose per ferrovia nel traffico nazionale
-Numeri delle prescrizioni del Prescrizioni deroganti al RID per il trasporto di merci pericolose per ferrovia nel
-RID
-traffico nazionale
+Numeri delle prescrizioni
+del RID
+
+Prescrizioni deroganti al RID per il trasporto di merci pericolose per ferrovia
+nel traffico nazionale
 
 1.1.4.4
-
-2.2.1.2
-
-4.1.4.1 P200 (9)
-
-5.3.1.5
-5.3.6
-
-5.4.1.1.1
-
-10
-11
-12
-
-6
 
 I veicoli stradali trasportati per ferrovia (trasporto combinato) nonché
 il loro contenuto devono soddisfare anche i requisiti dell’allegato 3
@@ -303,8 +290,8 @@ merci pericolose su strada (SDR).
 Gli esplosivi che sono destinati all’impiego su pendii a rischio valanga
 e che devono essere trasportati pronti per l’uso non soggiacciono alle
 prescrizioni del RID se sono soddisfatte le seguenti condizioni:
-– il trasporto avviene direttamente dal luogo di deposito al luogo di
-impiego previsto;
+– il trasporto avviene direttamente dal luogo di deposito al luogo
+di impiego previsto;
 – gli esplosivi sono imballati, caricati e scaricati dai responsabili
 degli esplosivi;
 – il trasporto è accompagnato dai responsabili degli esplosivi;
@@ -319,22 +306,36 @@ sugli esplosivi.
 I recipienti destinati alle immersioni sottomarine che contengono gas
 dei codici di classificazione 1A e 1O devono essere sottoposti a un
 esame visivo ogni due anni e mezzo e a un controllo periodico completo ogni cinque anni.
-Al posto delle placche e del contrassegno delle sostanze pericolose per
-l’ambiente, i carri usati per il trasporto di merci pericolose possono
-essere muniti di pannelli ribaltabili color arancio. I pannelli ribaltabili
-devono essere apposti su entrambe le fiancate dei carri e soddisfare i
-requisiti RID 5.3.2.1.8, 5.3.2.2.1, 5.3.2.2.4 e 5.3.2.2.5.
-Entrambe le fiancate dei carri che trasportano colli contenenti sostanze
-o oggetti della classe 1 (salvo la divisione 1.4, gruppo di compatibilità
-S) devono essere munite delle apposite placche.
-Entrambe le fiancate dei carri che trasportano sostanze radioattive
-della classe 7 in imballaggi o grandi imballaggi (salvo i colli esonerati) devono essere munite delle apposite placche.
-Per designare la merce nel documento di trasporto si può procedere
-come segue:
-Ad eccezione delle sostanze e degli oggetti della classe 7, è ammessa
 
-Aggiornato dal n. I cpv. 2 dell’O del DEFR del 19 nov. 2014, in vigore dal
-1° gen. 2015 (RU 2014 4349).
+2.2.1.2
+
+4.1.4.1 P200 (9)
+
+5.3.1.2
+5.3.6
+
+10
+11
+12
+
+6
+
+Al posto delle placche e del marchio «materia pericolosa per
+l’ambiente», le casse mobili usate esclusivamente per il trasporto di
+colli possono essere munite di pannelli color arancio. I pannelli color
+arancio devono essere apposti su entrambe le fiancate delle casse
+mobili e soddisfare i requisiti RID 5.3.2.1.8, 5.3.2.2.1, 5.3.2.2.4 e
+5.3.2.2.5. Non è consentita alcuna segnalazione alternativa come fogli
+autoadesivi, pitture o mediante ogni altro procedimento equivalente.
+Le casse mobili che trasportano:
+– colli contenenti materie o oggetti della classe 1 (salvo la divisione
+1.4, gruppo di compatibilità S) oppure
+– materiale radioattivo della classe 7 in imballaggi o grandi imballaggi (salvo i colli esonerati)
+devono essere munite delle apposite placche su entrambe le fiancate e
+a ogni estremità.
+
+Nuovo testo giusta il n. I dell’O del DATEC del 7 dic. 2018, in vigore dal 1° gen. 2019
+(RU 2018 5019).
 RS 741.621
 RS 941.411
 
@@ -342,14 +343,34 @@ Trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fun
 
 742.412
 
-Numeri delle prescrizioni del Prescrizioni deroganti al RID per il trasporto di merci pericolose per ferrovia nel
-RID
-traffico nazionale
+Numeri delle prescrizioni
+del RID
 
-6
+Prescrizioni deroganti al RID per il trasporto di merci pericolose per ferrovia
+nel traffico nazionale
 
-7.6
+5.3.1.3
 
+Se alle casse mobili al posto delle placche e del marchio «materia
+pericolosa per l’ambiente» sono apposti pannelli color arancio e questi
+non sono visibili all’esterno del carro, devono essere apposti pannelli
+color arancio anche su entrambe le fiancate del carro. Non è consentita
+alcuna segnalazione alternativa come fogli autoadesivi, pitture o
+mediante ogni altro procedimento equivalente.
+Al posto delle placche e del marchio «materia pericolosa per
+l’ambiente», i carri usati esclusivamente per il trasporto di colli
+possono essere muniti di pannelli color arancio. I pannelli color
+arancio devono essere apposti su entrambe le fiancate dei carri e
+soddisfare i requisiti RID 5.3.2.1.8, 5.3.2.2.1, 5.3.2.2.4 e 5.3.2.2.5.
+Non è consentita alcuna segnalazione alternativa come fogli autoadesivi, pitture o mediante ogni altro procedimento equivalente.
+I carri che trasportano:
+– colli contenenti materie o oggetti della classe 1 (salvo la divisione
+1.4, gruppo di compatibilità S) oppure
+– materiale radioattivo della classe 7 in imballaggi o grandi imballaggi (salvo i colli esonerati)
+devono essere muniti delle apposite placche su entrambe le fiancate.
+Per designare la merce nel documento di trasporto si può procedere
+come segue:
+Ad eccezione delle materie e degli oggetti della classe 7, è ammessa
 una rubrica collettiva a condizione che al documento di trasporto sia
 allegata una lista (p. es. una bolla di consegna o un «titolo per il
 trasporto stradale») contenente le indicazioni prescritte in 5.4.1.1.1
@@ -357,19 +378,24 @@ RID. La rubrica collettiva deve essere completata dall’abbreviazione
 «RSD» e dal rinvio «cfr. lista allegata» (p. es. «sostanze chimiche
 RSD, cfr. lista allegata»).
 Non è necessario riportare una croce nel documento di trasporto.
-Misure transitorie
 I container-cisterna cubici (precedentemente denominati «contenitoricisterna») ammessi per il trasporto di determinate sostanze secondo le
-prescrizioni del numero 1.2.8.5 dell’appendice X, in vigore fino al
-31 dicembre 1987, possono essere riutilizzati come contenitori intermedi per il trasporto alla rinfusa (IBC) per il trasporto di tali sostanze
-a condizione che soddisfino le prescrizioni del RID: 6.5.3, 6.5.4.4,
-6.5.4.5 e 6.5.5.1 (eccezion fatta per 6.5.5.1.5 e 6.5.5.1.6).
+prescrizioni del numero 1.2.8.5 dell’appendice X RSD, in vigore fino
+al 31 dicembre 1987, possono essere riutilizzati come contenitori
+intermedi per il trasporto alla rinfusa (IBC) per il trasporto di tali
+sostanze a condizione che soddisfino le prescrizioni del RID: 6.5.3,
+6.5.4.4, 6.5.4.5 e 6.5.5.1 (eccezion fatta per 6.5.5.1.5 e 6.5.5.1.6).
 Container-cisterna di cantiere:
 I container-cisterna di cantiere possono essere impiegati per il trasporto di carburante diesel (n. ONU 1202) se conformi alle prescrizioni dei
-numeri 1.6 e 6.14 dell’allegato 1 SDR relative alla costruzione e ai
-controlli.
+capitoli 1.6, 4.8 e 6.14 dell’appendice 1 SDR relative alla costruzione,
+all’uso e ai controlli.
 La sezione 7.5.7 RID si applica per analogia.
-Ai sensi di questo capitolo Rail Express è considerato un collo
-espresso.
+
+5.3.1.5
+5.3.6
+
+5.4.1.1.1
+
+6
 
 7
 
@@ -377,7 +403,7 @@ espresso.
 
 Ferrovie
 
-Allegato 2.2
+Allegato 2.213
 (art. 5 cpv. 1)
 
 Deroghe a singole prescrizioni del RID per il trasporto di merci
@@ -386,12 +412,29 @@ nazionale
 In aggiunta alle deroghe elencate nell’allegato 2.1, al trasporto di merci pericolose
 tramite impianti di trasporto a fune nel traffico nazionale si applicano le seguenti
 deroghe:
-Numeri delle prescrizioni del Prescrizioni deroganti al RID per il trasporto di merci pericolose tramite impianti di
-RID
-trasporto a fune nel traffico nazionale
+Numeri delle prescrizioni
+del RID
+
+Prescrizioni deroganti al RID per il trasporto di merci pericolose tramite impianti
+di trasporto a fune nel traffico nazionale
 
 1.10.3
 3.3
+
+Le prescrizioni relative al piano di sicurezza non sono applicabili.
+La prescrizione speciale 640 non è applicabile al trasporto di diesel,
+gasolio e olio da riscaldamento leggero (ONU 1202).
+Le prescrizioni non sono applicabili.
+Le prescrizioni riguardanti la caratterizzazione di colli contenenti
+materie pericolose per l’ambiente secondo i criteri del capoverso
+2.2.9.1.10 RID non sono applicabili.
+Cabine e seggiole di impianti di trasporto a fune non soggiacciono alle
+prescrizioni riguardanti la caratterizzazione.
+Le prescrizioni riguardanti la caratterizzazione di container, grandi
+container, CGEM, container-cisterna e cisterne mobili con il marchio
+«materia pericolosa per l’ambiente» secondo i criteri del capoverso
+2.2.9.1.10 RID non sono applicabili.
+
 3.4.13 a)
 5.2.1.8
 5.3.1.3
@@ -403,29 +446,38 @@ trasporto a fune nel traffico nazionale
 5.3.4
 5.3.5
 5.4
+6.5.4.4.1 b)
+
+6.5.4.4.2 b)
+
 6.8.2
+6.8.2.4.3
 7.5.3
+
+13
+14
 
 8
 
-Le prescrizioni relative al piano di sicurezza non sono applicabili.
-La prescrizione speciale 640 non è applicabile al trasporto tramite
-impianti di trasporto a fune corrispondente al n. ONU 1202.
 Le prescrizioni non sono applicabili.
-Le prescrizioni riguardanti la caratterizzazione di colli contenenti
-sostanze pericolose per l’ambiente secondo i criteri del capoverso
-2.2.9.1.10 RID non sono applicabili.
-Cabine e seggiole di impianti di trasporto a fune non soggiacciono alle
-prescrizioni riguardanti la caratterizzazione.
-Le prescrizioni riguardanti la caratterizzazione di contenitori, contenitori intermedi per il trasporto alla rinfusa, CGEM, container-cisterna e
-cisterne mobili con il contrassegno delle sostanze pericolose per
-l’ambiente secondo i criteri del capoverso 2.2.9.1.10 RID non sono
-applicabili.
-
-Le prescrizioni non sono applicabili.
+Le prescrizioni relative all’ispezione non sono applicabili agli IBC e ai
+container-cisterna cubici di cui all’allegato 2.1 della presente ordinanza destinati al trasporto di diesel, gasolio e olio da riscaldamento
+leggero (ONU 1202).
+Gli IBC e i container-cisterna cubici di cui all’allegato 2.1 della
+presente ordinanza destinati al trasporto di diesel, gasolio e olio da
+riscaldamento leggero (ONU 1202) devono essere sottoposti a una
+appropriata prova di tenuta ad intervalli non superiori a cinque anni.
 Le cisterne devono soddisfare le prescrizioni del RID o le prescrizioni
-dell’ADR.
+dell’Accordo europeo del 30 settembre 195714 relativo al trasporto
+internazionale su strada delle merci pericolose (ADR).
+Le prescrizioni del RID e dell’ADR relative ai controlli intermedi non
+sono applicabili alle cisterne destinate al trasporto di diesel, gasolio e
+olio da riscaldamento leggero (ONU 1202).
 Le prescrizioni non sono applicabili.
+
+Nuovo testo giusta il n. I dell’O del DATEC del 7 dic. 2018, in vigore dal 1° gen. 2019
+(RU 2018 5019).
+RS 0.741.621
 
 Trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fune. O
 
@@ -435,14 +487,14 @@ Allegato 3
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del DATEC del 3 dicembre 199613 concernente il trasporto di merci
+L’ordinanza del DATEC del 3 dicembre 199615 concernente il trasporto di merci
 pericolose per ferrovia e tramite impianti di trasporto a fune è abrogata.
 II
 Le ordinanze qui appresso sono modificate come segue:
-...14
+...16
 
-13
-14
+15
+16
 
 [RU 1996 3436, 2008 5747 all. n. 19 5995]
 Le mod. possono essere consultate alla RU 2012 6541.
