@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "124.21"
 title: "Verordnung über das Amtsblatt"
 lang: "fr"
-version: "2016-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/124.21/versions/5059/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/124.21/versions/5843/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6444"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la Feuille officielle
 
-du 21.12.2010 (version entrée en vigueur le 01.01.2016)
+du 21.12.2010 (version entrée en vigueur le 01.01.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -53,6 +53,38 @@ Arrête:
 
 <sup>1</sup> La Feuille officielle paraît hebdomadairement, en principe le vendredi.
 
+###### Art. 4b Prix de vente
+
+<sup>1</sup> Les prix pour la Feuille officielle sont les suivants:
+
+- a) Abonnement annuel papier: Fr. 87
+- b) Abonnement annuel numérique (version électronique + version e-paper): Fr. 78
+- c) Abonnement annuel combiné (papier + numérique): Fr. 97
+- d) Vente au numéro individuel de la version papier: Fr. 2
+
+<sup>2</sup> Le prix à payer pour les insertions dans la Feuille officielle est fixé en accord avec la Chancellerie d'Etat.
+
+<sup>3</sup> Le prix de vente des autres publications officielles est fixé par la Chancellerie d'Etat. Pour le Bulletin officiel des séances du Grand Conseil, il l'est sur la proposition du Secrétariat du Grand Conseil.
+
+###### Art. 4c Gratuité
+
+<sup>1</sup> Obtiennent d'office un abonnement gratuit à la Feuille officielle:
+
+- a) les communes du canton ainsi que l'Association des communes fribourgeoises;
+- b) les préfectures et l'Autorité cantonale de la transparence et de la protection des données;
+- c) les autorités judiciaires du canton.
+
+<sup>2</sup> Obtiennent, sur demande, un abonnement gratuit à la Feuille officielle:
+
+- a) les membres du Conseil d'Etat et du Grand Conseil;
+- b) le Secrétariat du Grand Conseil;
+- c) les personnes du canton élues aux Chambres fédérales;
+- d) les associations de communes et les agglomérations;
+- e) la Chancellerie fédérale, les tribunaux fédéraux et les offices fédéraux intéressés;
+- f) les universités suisses.
+
+<sup>3</sup> Les Directions et leurs unités administratives reçoivent, sur demande, un abonnement numérique gratuit.
+
 ###### Art. 5 Modification
 
 <sup>1</sup> Le règlement du 28 avril 1998 sur les marchés publics (RSF 122.91.11) est modifié comme il suit:
@@ -71,6 +103,8 @@ Arrête:
 |---|---|---|---|---|
 | 21.12.2010 | Acte | acte de base | 01.01.2011 | 2010_163 |
 | 30.11.2015 | Art. 4a | introduit | 01.01.2016 | 2015_124 |
+| 27.11.2018 | Art. 4b | introduit | 01.01.2019 | 2018_110 |
+| 27.11.2018 | Art. 4c | introduit | 01.01.2019 | 2018_110 |
 
 # Tableau des modifications – Par article
 
@@ -78,3 +112,5 @@ Arrête:
 |---|---|---|---|---|
 | Acte | acte de base | 21.12.2010 | 01.01.2011 | 2010_163 |
 | Art. 4a | introduit | 30.11.2015 | 01.01.2016 | 2015_124 |
+| Art. 4b | introduit | 27.11.2018 | 01.01.2019 | 2018_110 |
+| Art. 4c | introduit | 27.11.2018 | 01.01.2019 | 2018_110 |

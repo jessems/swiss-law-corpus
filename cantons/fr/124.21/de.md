@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "124.21"
 title: "Verordnung über das Amtsblatt"
 lang: "de"
-version: "2016-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/124.21/versions/5059/show_as_json"
+version: "2019-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/124.21/versions/5843/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6444"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das Amtsblatt
 
-vom 21.12.2010 (Fassung in Kraft getreten am 01.01.2016)
+vom 21.12.2010 (Fassung in Kraft getreten am 01.01.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -53,6 +53,38 @@ beschliesst:
 
 <sup>1</sup> Das Amtsblatt erscheint wöchentlich, grundsätzlich am Freitag.
 
+###### Art. 4b Verkaufspreis
+
+<sup>1</sup> Die Preise für das Amtsblatt sind:
+
+- a) Jahresabonnement Papier: 87 Franken
+- b) Jahresabonnement digital (elektronische Version + E-Paper): 78 Franken
+- c) kombiniertes Jahresabonnement (Papier + digital): 97 Franken
+- d) Einzelnummer Papier: 2 Franken
+
+<sup>2</sup> Der Preis für die Veröffentlichung von Texten im Amtsblatt wird mit der Zustimmung der Staatskanzlei festgelegt.
+
+<sup>3</sup> Die Staatskanzlei legt den Preis der übrigen amtlichen Veröffentlichungen fest. Für das Amtliche Tagblatt der Sitzungen des Grossen Rates wird er auf Antrag des Sekretariats des Grossen Rates festgelegt.
+
+###### Art. 4c Unentgeltlichkeit
+
+<sup>1</sup> Ein Gratisabonnement des Amtsblatts erhalten von Amts wegen:
+
+- a) die Gemeinden des Kantons und der Freiburger Gemeindeverband;
+- b) die Oberämter und die Behörde für Öffentlichkeit und Datenschutz;
+- c) die Gerichtsbehörden des Kantons.
+
+<sup>2</sup> Ein Gratisabonnement des Amtsblatts erhalten auf Verlangen:
+
+- a) die Mitglieder des Staatsrats und des Grossen Rates;
+- b) das Sekretariat des Grossen Rates;
+- c) die freiburgischen National‑ und Ständerätinnen und ‑räte;
+- d) die Gemeindeverbände und die Agglomerationen;
+- e) die Bundeskanzlei, die eidgenössischen Gerichte und die interessierten Bundesämter;
+- f) die schweizerischen Universitäten.
+
+<sup>3</sup> Die Direktionen und ihre Verwaltungseinheiten erhalten auf Verlangen ein kostenloses digitales Jahresabonnement.
+
 ###### Art. 5 Änderung bisherigen Rechts
 
 <sup>1</sup> Das Reglement vom 28. April 1998 über das öffentliche Beschaffungswesen (SGF 122.91.11) wird wie folgt geändert:
@@ -71,6 +103,8 @@ beschliesst:
 |---|---|---|---|---|
 | 21.12.2010 | Erlass | Grunderlass | 01.01.2011 | 2010_163 |
 | 30.11.2015 | Art. 4a | eingefügt | 01.01.2016 | 2015_124 |
+| 27.11.2018 | Art. 4b | eingefügt | 01.01.2019 | 2018_110 |
+| 27.11.2018 | Art. 4c | eingefügt | 01.01.2019 | 2018_110 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -78,3 +112,5 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 21.12.2010 | 01.01.2011 | 2010_163 |
 | Art. 4a | eingefügt | 30.11.2015 | 01.01.2016 | 2015_124 |
+| Art. 4b | eingefügt | 27.11.2018 | 01.01.2019 | 2018_110 |
+| Art. 4c | eingefügt | 27.11.2018 | 01.01.2019 | 2018_110 |
