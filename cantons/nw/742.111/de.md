@@ -1,30 +1,30 @@
 ---
 jurisdiction: "NW"
 number: "742.111"
-title: "Verordnung zur Prämienverbilligung für das Jahr 2018"
+title: "Verordnung zur Prämienverbilligung für das Jahr 2019"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/180948/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/180949/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32110"
 format: "pdf"
 ---
 
 742.111
 Verordnung
-zur Prämienverbilligung für das Jahr 2018
-vom 12. Dezember 20171
+zur Prämienverbilligung für das Jahr 2019
+vom 18. Dezember 20181
 
-De r Reg ieru ngsr a t von N idw alden ,
+Der R e g ier u ngs r a t v on N i d wa ld e n,
 gestützt auf Art. 64 der Kantonsverfassung, in Anwendung von Art. 5, 12,
 18, 19, 20, 25 und 37 des Einführungsgesetzes vom 25. Oktober 2006
 zum Bundesgesetz über die Krankenversicherung (Krankenversicherungsgesetz, kKVG)2,
-beschliess t:
+bes c h l ies s t:
 §1
 1
 
 Selbstbehalt, Anteil Reinvermögen
 
-Der Selbstbehalt für das Jahr 2018 beträgt 12 Prozent.
+Der Selbstbehalt für das Jahr 2019 beträgt 11 Prozent.
 
 2 Der für die Berechnung des Selbstbehalts massgebende Anteil des
 anrechenbaren Reinvermögens beträgt 20 Prozent.
@@ -33,26 +33,27 @@ anrechenbaren Reinvermögens beträgt 20 Prozent.
 
 Richtprämien
 
-1 Die Richtprämien für das Jahr 2018 betragen für Bezügerinnen und
-Bezüger von Ergänzungsleistungen bei Erwachsenen Fr. 4'416.-, für
-junge Erwachsene Fr. 4'092.- und für Kinder Fr. 1‘044.-.
+1 Die Richtprämien für das Jahr 2019 betragen für Bezügerinnen und
+Bezüger von Ergänzungsleistungen bei Erwachsenen Fr. 4'560.-, für
+junge Erwachsene Fr. 3'516.- und für Kinder Fr. 1'092.-.
 2 Die Richtprämien für die übrigen Personen betragen für Erwachsene
-Fr. 3'936.-, für junge Erwachsene Fr. 3‘636.- und für Kinder Fr. 924.-.
+Fr. 4'428.-, für junge Erwachsene Fr. 3'408.- und für Kinder Fr. 1'056.-.
 
 §3
 
 Steuerperiode
 
-Für die Prämienverbilligung im Jahr 2018 ist die Steuerperiode 2016
-massgebend; ist diese nicht rechtskräftig veranlagt, ist die Steuerperiode 2015 massgebend.
+Für die Prämienverbilligung im Jahre 2019 ist die Steuerperiode 2017
+massgebend; ist diese nicht rechtskräftig veranlagt, ist die Steuerperiode
+2016 massgebend.
 §4
 
 Prämienverbilligung bei Quellensteuer
 
-Für das Jahr 2018 gelten bei Personen, die an der Quelle besteuert werden, 80 Prozent des der Quellensteuer zugrunde liegenden Einkommens
+Für das Jahr 2019 gelten bei Personen, die an der Quelle besteuert werden, 80 Prozent des der Quellensteuer zugrunde liegenden Einkommens
 als massgebender Steuerwert.
 
-Stand: 1. Januar 2018
+Stand: 1. Februar 2019
 
 1
 
@@ -66,20 +67,20 @@ Beträge unter Fr. 100.- sind von der Auszahlung ausgeschlossen.
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 20. Dezember 2016 zur Prämienverbilligung für das
-Jahr 20173 wird aufgehoben.
+Die Verordnung vom 12. Dezember 2017 zur Prämienverbilligung für das
+Jahr 20183 wird aufgehoben.
 §7
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 2018 in Kraft.
-__________________
+Diese Verordnung tritt am 1. Januar 2019 in Kraft.
+___________________
 1
 
-A 2017, 2235
+A 2019, 12
 NG 742.1
 3
-A 2017, 10
+A 2017, 2235
 2
 
 2
