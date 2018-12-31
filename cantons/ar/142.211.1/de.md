@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.211.1"
 title: "Reglement über die Entschädigung von Inkonvenienzen, Spesen, Pikettdienst und ausserordentliche Arbeitszeit"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/9023/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/244342/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2486"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Reglement
 Spesen, Pikettdienst und ausserordentliche
 Arbeitszeit
 (REIS)
-vom 6. Dezember 2016 (Stand 1. April 2017)
+vom 6. Dezember 2016 (Stand 1. Januar 2019)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 1 der Besoldungsverordnung vom 30. Oktober 20061),
@@ -32,6 +32,10 @@ Geltungsbereich
 1
 
 Das Reglement gilt für die Angestellten der kantonalen Verwaltung einschliesslich der unselbständigen Anstalten und Betriebe sowie der Gerichte.
+1bis
+
+Sofern keine besondere Regelung besteht, gilt das Reglement auch für
+die Angestellten von selbständigen Anstalten und Betrieben des Kantons. *
 2
 
 Es ist zudem die Grundlage für die Abgeltung vergleichbarer Aufwendungen Dritter, die für den Kanton tätig sind.
@@ -47,9 +51,6 @@ Arbeitszeit in Ergänzung zur BVO erfolgt aufgrund dieses Reglements.
 
 Abgeltungen werden in der Regel monatlich berechnet und zusammen mit
 der Lohnzahlung vergütet.
-3
-
-Ansprüche aus saisonbedingten Diensten können am Ende der Arbeitsleistung abgerechnet werden.
 
 1)
 
@@ -60,9 +61,13 @@ Lf. Nr. / Abl. 1327 / 2016, S. 1641
 1
 
 142.211.1
-Art. 3
 
 Ausserrhodische Gesetzessammlung
+
+3
+
+Ansprüche aus saisonbedingten Diensten können am Ende der Arbeitsleistung abgerechnet werden.
+Art. 3
 
 Zuständigkeiten
 
@@ -86,20 +91,23 @@ Für zusätzliche Dienste werden folgende Zulagen ausgerichtet:
 2.
 3.
 4.
+5. *
 
 Hauswarte und technisches Personal
 Personal Winterdienst
 Leitung Winterdienst
 Staatsanwaltschaft Pikettdienst
+Präsenzdienst Strafanstalt Gmünden
 
 Art. 5
+
+Ausserordentliche Arbeitszeit
 
 20.-/Woche
 85.-/Woche
 400.-/Woche
 25.-/24 Std
-
-Ausserordentliche Arbeitszeit
+25.-/24 Std
 
 1
 
@@ -114,26 +122,26 @@ Organisationseinheiten mit Dienstplänen legen Beginn und Ende von Pikettdienst 
 
 III. Spesen
 Art. 6
+1
 
 (III.)
 
 Öffentlicher Verkehr
 
-1
-
-Für Dienstfahrten mit öffentlichen Verkehrsmitteln werden die effektiven Billettkosten vergütet. Bei häufigen Dienstfahrten werden zudem die jährlichen
-Kosten für ein Halbtax-Abonnement entschädigt.
-2
-
-Den Leiterinnen und Leitern von Organisationseinheiten und deren Stellvertretungen wird ein Billett 1. Klasse vergütet. Reisen andere Angestellte
-zusammen mit leitenden Angestellten, wird ihnen ebenfalls ein Billett 1. Klasse vergütet.
+Für Dienstfahrten mit öffentlichen Verkehrsmitteln werden die effektiven
+Billettkosten vergütet. Bei häufigen Dienstfahrten werden zudem die jährlichen Kosten für ein Halbtax-Abonnement entschädigt.
 2
 
 Ausserrhodische Gesetzessammlung
 
-Art. 7
-
 142.211.1
+
+2
+
+Den Leiterinnen und Leitern von Organisationseinheiten und deren Stellvertretungen wird ein Billett 1. Klasse vergütet. Reisen andere Angestellte
+zusammen mit leitenden Angestellten, wird ihnen ebenfalls ein Billett
+1. Klasse vergütet.
+Art. 7
 
 Motorfahrzeuge – Entschädigung innerhalb des Kantonsgebiets
 und der angrenzenden Gemeinden
@@ -145,7 +153,8 @@ andere vom Kanton zur Verfügung gestellte Fahrzeugangebote zu nutzen. In
 diesen Fällen wird keine Entschädigung ausbezahlt.
 2
 
-Für Dienstfahrten mit privaten Fahrzeugen werden sämtliche Kosten mit einer pauschalen Kilometerentschädigung anteilmässig nach folgenden Ansätzen abgegolten:
+Für Dienstfahrten mit privaten Fahrzeugen werden sämtliche Kosten (inkl.
+Parkierungskosten) mit einer pauschalen Kilometerentschädigung anteilmässig nach folgenden Ansätzen abgegolten: *
 a)
 b)
 c)
@@ -185,13 +194,22 @@ benutzt, übernimmt der Kanton keine Unfallkosten nach Art. 7 Abs. 5.
 
 Wird ausnahmsweise die Benützung des privaten Fahrzeugs für Dienstfahrten ausserhalb des Kantons und der angrenzenden Gemeinden bewilligt, so werden die effektiv gefahrenen Kilometer entschädigt. Es gelten die
 Pauschalansätze nach Art. 7 Abs. 2.
-
 3
 
 142.211.1
-Art. 9
+Art. 8a *
 
 Ausserrhodische Gesetzessammlung
+
+Entschädigung von Mietkosten für das Parkieren auf Staatsarealen
+
+1
+
+Für das Parkieren auf Staatsarealen werden die Mietkosten mit einer
+pauschalen Entschädigung von Fr. 20.- pro Monat anteilmässig abgegolten,
+wenn das private Fahrzeug aufgrund von Schicht-, Pikett- oder Winterdienst
+oder durchschnittlich mindestens an drei Arbeitstagen pro Woche für Dienstfahrten eingesetzt werden muss.
+Art. 9
 
 Verpflegung
 
@@ -232,11 +250,19 @@ Person wird nur ein Netzanschluss entschädigt.
 3
 
 Mit der Entschädigung für den Netzanschluss gilt die Verwendung privater
-Geräte wie Telefon, Handy, Tablet, PC, Notebook, Fax, Drucker usw. als mitabgegolten.
+Geräte wie Telefon, Handy, Tablet, PC, Notebook, Fax, Drucker usw. als
+mitabgegolten.
+
+4
+
+Ausserrhodische Gesetzessammlung
 
 IV. Zusätzliche Bestimmungen Kantonspolizei
 Art. 12
 1
+
+142.211.1
+(IV.)
 
 Zusätzliche Dienste
 
@@ -245,18 +271,10 @@ Für zusätzliche Dienste werden folgende Entschädigungen ausgerichtet:
 a)
 b)
 
-4
-
-(IV.)
-
 Ausübung einer Führungsfunktion bis und mit Dienstgrad Wm
-220./Monat
+220.- /Monat
 Spezialfunktionen
 150.- /Monat
-
-Ausserrhodische Gesetzessammlung
-
-142.211.1
 
 2
 
@@ -307,25 +325,115 @@ für die übrigen Polizeiangehörigen
 2
 
 Einzelne Dienstfahrten mit privaten Fahrzeugen werden nach Art. 7 entschädigt.
+5
+
+142.211.1
+
+Ausserrhodische Gesetzessammlung
+
 3
 
 Für angeordnete Fahrten innerhalb des Kantonsgebiets und der angrenzenden Gemeinden werden die effektiv gefahrenen Kilometer gemäss Eintrag im Dienstplan vergütet.
 Art. 17
+1
 
 Entschädigung privater Netzanschlüsse
-
-1
 
 Der vorgeschriebene private Netzanschluss, welcher für die dienstliche
 Nutzung zur Verfügung gestellt werden muss, wird nach Art. 11 entschädigt.
 
-5
+6
+
+Ausserrhodische Gesetzessammlung
+
+142.211.1
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+
+Inkrafttreten
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Element
+Art. 1 Abs. 1bis
+Art. 4 Abs. 1, 5.
+Art. 7 Abs. 2
+Art. 8a
+Anhang 1
+
+Änderung
+eingefügt
+eingefügt
+geändert
+eingefügt
+Name und Inhalt geändert
+
+Lf. Nr. / Abl.
+1364 / 2018, S. 1209
+1364 / 2018, S. 1209
+1364 / 2018, S. 1209
+1364 / 2018, S. 1209
+1364 / 2018, S. 1209
+
+7
+
+142.211.1
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 1 Abs. 1bis
+Art. 4 Abs. 1, 5.
+Art. 7 Abs. 2
+Art. 8a
+Anhang 1
+
+8
+
+Beschluss
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+
+Inkrafttreten
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Änderung
+eingefügt
+eingefügt
+geändert
+eingefügt
+Name und Inhalt geändert
+
+Lf. Nr. / Abl.
+1364 / 2018, S. 1209
+1364 / 2018, S. 1209
+1364 / 2018, S. 1209
+1364 / 2018, S. 1209
+1364 / 2018, S. 1209
 
 142.211.1
 
 Anhang
 
-Anhang: Distanzentabelle für entschädigungsberechtigte Reisevergütungen
+Anhang: Distanzentabelle für entschädigungsberechtigte
+Reisevergütungen
 Verbindungen Hinterland – Mittelland – Vorderland über Stein gerechnet
 
 Appenzell
@@ -370,8 +478,9 @@ Schwellbrunn
 
 Herisau
 
-Die Entfernung
-ist in Kilometern für Hinund Rückweg
+Die Entfernung ist
+in Kilometern für
+Hin- und Rückweg
 gerechnet
 
 Urnäsch
@@ -384,21 +493,21 @@ Gais-Bühler/Vorderland via Weissegg
 
 Appenzell
 
-21 31 36 19 17 38 25 22 18 12 33 30 48 39 55 50 54 62 65 47 35 0
+21 31 36 19 17 38 25 22 18 12 32 30 48 39 55 50 54 62 65 47 35 0
 
 Reute
 
-69 71 75 59 53 78 66 43 40 35 39 29 19 18 16 12 16 21 16 0 44 47
+69 71 75 59 53 78 66 43 40 35 33 29 19 18 16 12 16 21 16 0 44 47
 
 Walzenhausen
 
-81 78 82 66 60 85 73 50 47 53 36 36 26 26 18 15 11 5
+81 78 82 66 60 85 73 50 47 53 39 36 26 26 18 15 11 5
 
 0 16 47 65
 
 Lutzenberg
 
-78 75 79 63 57 82 70 47 44 50 28 33 23 23 17 12 8
+78 75 79 63 57 82 70 47 44 50 36 33 23 23 17 12 8
 
 0
 
