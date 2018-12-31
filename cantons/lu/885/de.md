@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "885"
 title: "Gesetz über die Familienzulagen"
 lang: "de"
-version: "2013-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/885/versions/2713/show_as_json"
+version: "2019-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/885/versions/3339/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10996"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Familienzulagen
 
 (Kantonales Familienzulagengesetz, FZG)
 
-vom 08.09.2008 (Stand 01.01.2013)
+vom 08.09.2008 (Stand 01.01.2019)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -73,7 +73,7 @@ beschliesst:
 - a. die «Familienausgleichskasse des Kantons Luzern» als kantonale Familienausgleichskasse,
 - b. die Familienausgleichskassen, welche durch die AHV-Ausgleichskassen geführt werden.
 
-<sup>2</sup> Familienausgleichskassen gemäss Absatz 1b, die im Kanton tätig sein wollen, haben sich bei der Geschäftsstelle der kantonalen Aufsichtskommission anzumelden.
+<sup>2</sup> Familienausgleichskassen gemäss Absatz 1b, die im Kanton tätig sein wollen, haben sich bei der Geschäftsstelle der kantonalen Aufsichtsbehörde anzumelden. \*
 
 ###### § 7 Familienausgleichskasse des Kantons Luzern
 
@@ -137,13 +137,13 @@ beschliesst:
 
 <sup>2</sup> Er setzt die Beiträge an die Familienausgleichskasse des Kantons Luzern fest und genehmigt ihre Jahresrechnung und ihren Jahresbericht.
 
-###### § 13 Kantonale Aufsichtskommission
+###### § 13 Kantonale Aufsichtsbehörde \*
 
-<sup>1</sup> Die Aufsichtskommission für die Ausgleichskasse Luzern überwacht als kantonale Aufsichtskommission die Familienausgleichskassen, die im Kanton tätig sind.
+<sup>1</sup> Der Verwaltungsrat für die Ausgleichskasse Luzern gemäss dem Gesetz über das Sozialversicherungszentrum vom 10. September 2018[^5] ist die kantonale Aufsichtsbehörde über die Familienausgleichskassen, die im Kanton tätig sind. \*
 
-<sup>2</sup> Die Ausgleichskasse Luzern führt die Geschäftsstelle der kantonalen Aufsichtskommission als übertragene Aufgabe. Der Kanton vergütet der Ausgleichskasse die daraus entstehenden Kosten.
+<sup>2</sup> Die Ausgleichskasse Luzern führt die Geschäftsstelle der kantonalen Aufsichtsbehörde als übertragene Aufgabe. Der Kanton vergütet der Ausgleichskasse die daraus entstehenden Kosten. \*
 
-<sup>3</sup> Die kantonale Aufsichtskommission hat insbesondere folgende Aufgaben:
+<sup>3</sup> Die kantonale Aufsichtsbehörde hat insbesondere folgende Aufgaben: \*
 
 - a. Beratung des Regierungsrates in Fragen der Familienzulagenordnung und bei der Genehmigung der Jahresrechnung und des Jahresberichts der Familienausgleichskasse des Kantons Luzern,
 - b. Erlass des Anlagereglements der Familienausgleichskasse des Kantons Luzern,
@@ -153,7 +153,7 @@ beschliesst:
 - f. Verfügen von Massnahmen gegenüber Familienausgleichskassen, die ihre gesetzlichen Aufgaben oder Pflichten nicht oder mangelhaft erfüllen,
 - g. Festsetzung des Beitrages an die Verbandsabrechnungsstellen für deren Verwaltungskosten gemäss § 9 Absatz 4.
 
-<sup>4</sup> Die im Kanton Luzern tätigen Familienausgleichskassen haben der kantonalen Aufsichtskommission oder deren Geschäftsstelle die verlangten Auskünfte über die Geschäftsführung zu erteilen.
+<sup>4</sup> Die im Kanton Luzern tätigen Familienausgleichskassen haben der kantonalen Aufsichtsbehörde oder deren Geschäftsstelle die verlangten Auskünfte über die Geschäftsführung zu erteilen. \*
 
 # 4 Finanzierung
 
@@ -249,12 +249,12 @@ beschliesst:
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- a. Gesetz über die Familienzulagen vom 10. März 1981[^5],
-- b. Grossratsbeschluss über die Anpassung der Familienzulagen vom 6. November 2007[^6].
+- a. Gesetz über die Familienzulagen vom 10. März 1981[^6],
+- b. Grossratsbeschluss über die Anpassung der Familienzulagen vom 6. November 2007[^7].
 
 ###### § 27 Inkrafttreten
 
-<sup>1</sup> Das Gesetz tritt am 1. Januar 2009 in Kraft. Es unterliegt dem fakultativen Referendum[^7].
+<sup>1</sup> Das Gesetz tritt am 1. Januar 2009 in Kraft. Es unterliegt dem fakultativen Referendum[^8].
 
 K 2008 2400 | G 2008 386
 
@@ -268,12 +268,18 @@ K 2008 2400 | G 2008 386
 | § 2 Abs. 1 | 10.09.2012 | 01.01.2013 | geändert | G 2012 243 |
 | § 3 | 10.09.2012 | 01.01.2013 | aufgehoben | G 2012 243 |
 | § 4 Abs. 2 | 10.09.2012 | 01.01.2013 | aufgehoben | G 2012 243 |
+| § 6 Abs. 2 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
 | § 8 | 10.09.2012 | 01.01.2013 | geändert | G 2012 243 |
 | § 9 Abs. 1, b. | 10.09.2012 | 01.01.2013 | geändert | G 2012 243 |
 | § 9 Abs. 1, c. | 10.09.2012 | 01.01.2013 | geändert | G 2012 243 |
 | § 9 Abs. 3 | 10.09.2012 | 01.01.2013 | geändert | G 2012 243 |
 | § 11 | 10.09.2012 | 01.01.2013 | Titel geändert | G 2012 243 |
 | § 11 Abs. 2 | 10.09.2012 | 01.01.2013 | eingefügt | G 2012 243 |
+| § 13 | 10.09.2018 | 01.01.2019 | Titel geändert | G 2018-066 |
+| § 13 Abs. 1 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
+| § 13 Abs. 2 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
+| § 13 Abs. 3 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
+| § 13 Abs. 4 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
 | § 17 | 10.09.2012 | 01.01.2013 | geändert | G 2012 243 |
 | § 20 Abs. 2 | 10.09.2012 | 01.01.2013 | geändert | G 2012 243 |
 | § 20 Abs. 3 | 10.09.2012 | 01.01.2013 | geändert | G 2012 243 |
@@ -301,11 +307,18 @@ K 2008 2400 | G 2008 386
 | 10.09.2012 | 01.01.2013 | § 20 Abs. 3 | geändert | G 2012 243 |
 | 10.09.2012 | 01.01.2013 | § 20 Abs. 4 | geändert | G 2012 243 |
 | 10.09.2012 | 01.01.2013 | § 25a | eingefügt | G 2012 243 |
+| 10.09.2018 | 01.01.2019 | § 6 Abs. 2 | geändert | G 2018-066 |
+| 10.09.2018 | 01.01.2019 | § 13 | Titel geändert | G 2018-066 |
+| 10.09.2018 | 01.01.2019 | § 13 Abs. 1 | geändert | G 2018-066 |
+| 10.09.2018 | 01.01.2019 | § 13 Abs. 2 | geändert | G 2018-066 |
+| 10.09.2018 | 01.01.2019 | § 13 Abs. 3 | geändert | G 2018-066 |
+| 10.09.2018 | 01.01.2019 | § 13 Abs. 4 | geändert | G 2018-066 |
 
 [^1]: KR 2008 994
 [^2]: SR 836.2. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^3]: SR 836.1
 [^4]: SR 831.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^5]: G 1981 60 (SRL Nr. 885)
-[^6]: G 2007 321 (SRL Nr. 885c)
-[^7]: Die Referendumsfrist lief am 12. November 2008 unbenützt ab (K 2008 2961).
+[^5]: SRL Nr. 880
+[^6]: G 1981 60 (SRL Nr. 885)
+[^7]: G 2007 321 (SRL Nr. 885c)
+[^8]: Die Referendumsfrist lief am 12. November 2008 unbenützt ab (K 2008 2961).
