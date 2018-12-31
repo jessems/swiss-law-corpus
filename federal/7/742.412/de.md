@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/785"
 title: "Verordnung vom 31. Oktober 2012 über die Beförderung gefährlicher Güter mit Eisenbahnen und Seilbahnen (RSD)"
 short: "RSD"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-785-20170101-de-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-785-20190101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ mit Eisenbahnen und Seilbahnen
 742.412
 
 (RSD)
-vom 31. Oktober 2012 (Stand am 1. Januar 2017)
+vom 31. Oktober 2012 (Stand am 1. Januar 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5 Absatz 1, 20 Absatz 3 und 24 Absatz 1 des
@@ -248,13 +248,13 @@ Anhang 18
 (Art. 3 Abs. 2)
 
 Gültige Fassung des RID
-Es gelten die Vorschriften des RID9 der Ausgabe 2017.
+Es gelten die Vorschriften des RID9 der Ausgabe 2019.
 
 8
 9
 
-Fassung gemäss Ziff. I der V des UVEK vom 5. Dez. 2016, in Kraft seit
-1. Jan. 2017 (AS 2016 4915).
+Fassung gemäss Ziff. I der V des UVEK vom 7. Dez. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 5019).
 Der Text des RID (Anhang C zum Übereinkommen vom 9. Mai 1980 über den internationalen Eisenbahnverkehr; COTIF; SR 0.742.403.12) wird in der AS nicht veröffentlicht.
 Der Text kann auf der Internetseite der Zwischenstaatlichen Organisation für den internationalen Eisenbahnverkehr (OTIF) unter www.otif.org > Gefährliche Güter abgerufen
 werden.
@@ -300,20 +300,21 @@ Ausweis nach den Artikeln 51–60 der Sprengstoffverordnung vom
 Zu Tauchzwecken verwendete Gefässe für Gase der Klassifizierungscode 1A und 1O müssen alle zweieinhalb Jahre einer Sichtprüfung
 und alle fünf Jahre einer vollständigen wiederkehrenden Prüfung
 unterzogen werden.
-An Wagen, in denen Gefahrgüter befördert werden, dürfen anstelle der
-Grosszettel (Placards) und des Kennzeichens für umweltgefährdende
-Stoffe orange Klapptafeln verwendet werden. Die Klapptafeln sind an
-den beiden Längsseiten der Wagen anzubringen und müssen die
+An Wechselaufbauten (Wechselbehältern), in denen nur Versandstücke befördert werden, dürfen anstelle der Grosszettel und des
+Kennzeichens für umweltgefährdende Stoffe orangefarbene Tafeln
+verwendet werden. Die orangefarbenen Tafeln sind an den beiden
+Längsseiten des Wechselbehälters anzubringen und müssen die
 Anforderungen nach RID 5.3.2.1.8, 5.3.2.2.1, 5.3.2.2.4 und 5.3.2.2.5
-erfüllen.
-An Wagen, in denen Versandstücke mit Stoffen oder Gegenständen
-der Klasse 1 (ausgenommen Unterklasse 1.4 Verträglichkeitsgruppe S) befördert werden, sind an den beiden Längsseiten die entsprechenden Grosszettel anzubringen.
+erfüllen. Eine alternative Kennzeichnung wie Selbstklebefolie, Farbanstrich oder jedes andere gleichwertige Verfahren ist nicht zulässig.
+An Wechselbehältern, in denen:
+– Versandstücke mit Stoffen oder Gegenständen der Klasse 1 (ausgenommen Unterklasse 1.4 Verträglichkeitsgruppe S) oder
+– radioaktive Stoffe der Klasse 7 in Verpackungen oder Grossverpackungen (ausgenommen freigestellte Versandstücke)
 
 2.2.1.2
 
 4.1.4.1 P200 (9)
 
-5.3.1.5
+5.3.1.2
 5.3.6
 
 10
@@ -322,8 +323,8 @@ der Klasse 1 (ausgenommen Unterklasse 1.4 Verträglichkeitsgruppe S) befördert 
 
 6
 
-Bereinigt gemäss Ziff. I Abs. 2 der V des UVEK vom 19. Nov. 2014, in Kraft seit
-1. Jan. 2015 (AS 2014 4349).
+Fassung gemäss Ziff. I der V des UVEK vom 7. Dez. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 5019).
 SR 741.621
 SR 941.411
 
@@ -332,21 +333,38 @@ Beförderung gefährlicher Güter mit Eisenbahnen und Seilbahnen. V
 Nummern der
 RID-Vorschriften
 
+5.3.1.3
+
+5.3.1.5
+5.3.6
+
 5.4.1.1.1
 
 6
-
-7.6
 
 742.412
 
 Abweichende Vorschriften für die Beförderung gefährlicher Güter
 mit Eisenbahnen im nationalen Verkehr
 
-An Wagen, in denen radioaktive Stoffe der Klasse 7 in Verpackungen
-oder Grossverpackungen (ausgenommen freigestellte Versandstücke)
-befördert werden, sind an den beiden Längsseiten die entsprechenden
-Grosszettel (Placards) anzubringen.
+befördert werden, sind an den beiden Längsseiten des Wechselbehälters und an jedem Ende die entsprechenden Grosszettel anzubringen.
+Wenn an Wechselbehältern orangefarbene Tafeln anstelle der Grosszettel und des Kennzeichens für umweltgefährdende Stoffe angebracht
+werden und diese ausserhalb des Tragwagens nicht sichtbar sind,
+müssen orangefarbene Tafeln auch an den beiden Längsseiten des
+Wagens angebracht werden. Eine alternative Kennzeichnung wie
+Selbstklebefolie, Farbanstrich oder jedes andere gleichwertige Verfahren ist nicht zulässig.
+An Wagen, in denen nur Versandstücke befördert werden, dürfen
+anstelle der Grosszettel und des Kennzeichens für umweltgefährdende
+Stoffe orangefarbene Tafeln verwendet werden. Die orangefarbenen
+Tafeln sind an den beiden Längsseiten der Wagen anzubringen und
+müssen die Anforderungen nach RID 5.3.2.1.8, 5.3.2.2.1, 5.3.2.2.4
+und 5.3.2.2.5 erfüllen. Eine alternative Kennzeichnung wie Selbstklebefolie, Farbanstrich oder jedes andere gleichwertige Verfahren ist
+nicht zulässig.
+An Wagen, in denen:
+– Versandstücke mit Stoffen oder Gegenständen der Klasse 1 (ausgenommen Unterklasse 1.4 Verträglichkeitsgruppe S) oder
+– radioaktive Stoffe der Klasse 7 in Verpackungen oder Grossverpackungen (ausgenommen freigestellte Versandstücke)
+befördert werden, sind an den beiden Längsseiten des Wagens die
+entsprechenden Grosszettel anzubringen.
 Für die Bezeichnung des Gutes im Beförderungspapier darf auch wie
 folgt vorgegangen werden:
 Mit Ausnahme von Stoffen und Gegenständen der Klasse 7 darf eine
@@ -356,19 +374,19 @@ Beförderungspapier eine Liste (z. B. Lieferschein oder Beförderungspapier für
 ist mit der Abkürzung «RSD» und dem Hinweis «siehe beil. Liste» zu
 ergänzen (z. B. «Chemikalien RSD, siehe beil. Liste»).
 Das Anbringen eines Kreuzes im Beförderungspapier entfällt.
-Übergangsvorschriften
 Kubische Tankcontainer KTC (früher als Tankcontainer bezeichnet),
 die nach den bis 31. Dezember 1987 geltenden Vorschriften von
-Absatz 1.2.8.5 des Anhangs X für die Beförderung bestimmter Stoffe
-zugelassen wurden, dürfen als Grosspackmittel (IBC) für die Beförderung dieser Stoffe weiter verwendet werden, sofern sie den folgenden
-Vorschriften des RID entsprechen: 6.5.3, 6.5.4.4, 6.5.4.5 und 6.5.5.1
-mit Ausnahme von 6.5.5.1.5 und 6.5.5.1.6.
-Baustellentanks (BT):
-Baustellentanks sind für den Transport von Dieselkraftstoff
-(UN 1202) zugelassen, sofern sie den Vorschriften der Kapitel 1.6 und
-6.14 des Anhangs 1 SDR über Bau und Prüfung entsprechen.
+Absatz 1.2.8.5 des Anhangs X RSD für die Beförderung bestimmter
+Stoffe zugelassen wurden, dürfen als Grosspackmittel (IBC) für die
+Beförderung dieser Stoffe weiter verwendet werden, sofern sie den
+folgenden Vorschriften des RID entsprechen: 6.5.3, 6.5.4.4, 6.5.4.5
+und 6.5.5.1 mit Ausnahme von 6.5.5.1.5 und 6.5.5.1.6.
+Baustellentanks:
+Baustellentanks sind für die Beförderung von Dieselkraftstoff
+(UN 1202) zugelassen, sofern sie den Vorschriften der Kapitel 1.6, 4.8
+und 6.14 des Anhangs 1 SDR über Bau, Verwendung und Prüfung
+entsprechen.
 Abschnitt 7.5.7 RID ist sinngemäss anzuwenden.
-Im Sinne dieses Absatzes gilt Rail Express als Expressgut.
 
 7
 
@@ -376,7 +394,7 @@ Im Sinne dieses Absatzes gilt Rail Express als Expressgut.
 
 Eisenbahnen
 
-Anhang 2.2
+Anhang 2.213
 (Art. 5 Abs. 1)
 
 Abweichungen von einzelnen Vorschriften des RID
@@ -393,8 +411,8 @@ mit Seilbahnen im nationalen Verkehr
 3.3
 
 Die Vorschriften betreffend den Sicherungsplan sind nicht anwendbar.
-Die Sondervorschrift 640 ist für den Transport von UN 1202 mit
-Seilbahnen nicht anwendbar
+Die Sondervorschrift 640 ist für die Beförderung von Dieselkraftstoff,
+Gasöl und Heizöl, leicht (UN 1202), nicht anwendbar.
 Die Vorschriften sind nicht anwendbar.
 Die Vorschriften zur Kennzeichnung von Versandstücken mit dem
 Kennzeichen für umweltgefährdende Stoffe, die den Kriterien des
@@ -415,14 +433,35 @@ Die Vorschriften zur Kennzeichnung von Containern, Grosscontainern, MEGC, Tankco
 5.3.4
 5.3.5
 5.4
+6.5.4.4.1 b)
+6.5.4.4.2 b)
+
 6.8.2
+
+6.8.2.4.3
 7.5.3
+
+13
+14
 
 8
 
 Die Vorschriften sind nicht anwendbar.
-Tanks müssen entweder den Vorschriften des RID oder den Vorschriften des ADR entsprechen.
+Die Vorschriften betreffend die Inspektion sind nicht anwendbar für
+IBC sowie KTC nach Anhang 2.1 dieser Verordnung zur Beförderung
+von Dieselkraftstoff, Gasöl und Heizöl, leicht (UN 1202).
+IBC sowie KTC nach Anhang 2.1 dieser Verordnung zur Beförderung
+von Dieselkraftstoff, Gasöl und Heizöl, leicht (UN 1202), müssen in
+Abständen von höchstens fünf Jahren einer geeigneten Dichtheitsprüfung unterzogen werden.
+Tanks müssen entweder den Vorschriften des RID oder den Vorschriften des Europäischen Übereinkommens vom 30. September 195714
+über die internationale Beförderung gefährlicher Güter auf der Strasse
+(ADR) entsprechen.
+Die Vorschriften des RID und des ADR betreffend die Zwischenprüfungen sind nicht anwendbar für Tanks zur Beförderung von Dieselkraftstoff, Gasöl und Heizöl, leicht (UN 1202).
 Die Vorschriften sind nicht anwendbar.
+
+Fassung gemäss Ziff. I der V des UVEK vom 7. Dez. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 5019).
+SR 0.741.621
 
 Beförderung gefährlicher Güter mit Eisenbahnen und Seilbahnen. V
 
@@ -432,13 +471,13 @@ Anhang 3
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Die Verordnung des UVEK vom 3. Dezember 199613 über die Beförderung gefährlicher Güter mit der Eisenbahn und mit Seilbahnen wird aufgehoben.
+Die Verordnung des UVEK vom 3. Dezember 199615 über die Beförderung gefährlicher Güter mit der Eisenbahn und mit Seilbahnen wird aufgehoben.
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…14
+…16
 
-13
-14
+15
+16
 
 [AS 1996 3436, 2008 5747 Anhang Ziff. 19 5995]
 Die Änderungen können unter AS 2012 6541 konsultiert werden.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/785"
 title: "Ordonnance du 31 octobre 2012 sur le transport de marchandises dangereuses par chemin de fer et par installation à câbles (RSD)"
 short: "RSD"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-785-20170101-fr-pdf-a.pdf"
+version: "2019-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-785-20190101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ par chemin de fer et par installation à câbles
 742.412
 
 (RSD)
-du 31 octobre 2012 (Etat le 1er janvier 2017)
+du 31 octobre 2012 (Etat le 1er janvier 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 5, al. 1, 20, al. 3, et 24, al. 1, de la loi du 25 septembre 2015 sur le
@@ -56,13 +56,8 @@ Rapport avec l’ordonnance sur les conseillers à la sécurité
 
 Les dispositions de l’ordonnance du 15 juin 2001 sur les conseillers à la sécurité4
 s’appliquent en outre aux personnes physiques ou morales qui transportent, emballent, remplissent, expédient, chargent ou déchargent des marchandises dangereuses.
-Art. 3
 
-Droit international
-
-1 Le règlement concernant le transport international ferroviaire des marchandises
-
-dangereuses (RID), appendice C à la Convention du 9 mai 1980 relative aux transRO 2012 6541
+RO 2012 6541
 1
 RS 742.41
 2
@@ -76,10 +71,15 @@ RS 741.622
 1
 
 742.412
+Art. 3
 
 Chemins de fer
 
-ports internationaux ferroviaires (COTIF)5 dans la version du protocole modificateur
+Droit international
+
+1 Le règlement concernant le transport international ferroviaire des marchandises
+
+dangereuses (RID), appendice C à la Convention du 9 mai 1980 relative aux transports internationaux ferroviaires (COTIF)5 dans la version du protocole modificateur
 du 3 juin 19996 s’applique également au transport de marchandises dangereuses par
 chemin de fer et par installation à câbles dans le trafic national.
 2 La version applicable du RID est indiquée à l’annexe 1.
@@ -130,12 +130,6 @@ Modifications du RID
 1 L’OFT décide si les modifications du RID sont acceptées ou non.
 2 Le DETEC adapte l’annexe 1 aux modifications du RID.
 
-Art. 7
-
-Obligation de renseigner
-
-Les personnes auxquelles s’applique la présente ordonnance doivent fournir à
-l’autorité compétente tous les renseignements nécessaires à l’application de ladite
 5
 6
 7
@@ -149,8 +143,14 @@ RS 930.111.4
 Transport de marchandises dangereuses
 par chemin de fer et par installation à câbles. O
 
+Art. 7
+
 742.412
 
+Obligation de renseigner
+
+Les personnes auxquelles s’applique la présente ordonnance doivent fournir à
+l’autorité compétente tous les renseignements nécessaires à l’application de ladite
 ordonnance et lui donner accès à l’entreprise pour qu’elle puisse y procéder aux
 enquêtes nécessaires.
 Art. 8
@@ -166,15 +166,13 @@ pas de transporter;
 
 b.
 
-expédie une marchandise dangereuse sans s’assurer que ce transport est
-effectué conformément aux annexes 2.1 ou 2.2 de la présente ordonnance ou
+expédie une marchandise dangereuse sans s’assurer que ce transport est effectué conformément aux annexes 2.1 ou 2.2 de la présente ordonnance ou
 conformément aux chap. 7.1 à 7.4 du RID;
 
 c.
 
 n’assume pas ou assume de manière insuffisante les obligations requises en
-matière de sécurité et de documentation ainsi que les autres obligations
-visées aux annexes 2.1 et 2.2 de la présente ordonnance ou aux chap. 1.4, 1.7
+matière de sécurité et de documentation ainsi que les autres obligations visées aux annexes 2.1 et 2.2 de la présente ordonnance ou aux chap. 1.4, 1.7
 ou 5.4 du RID;
 
 d.
@@ -190,8 +188,7 @@ Est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 a.
 
 emballe, remplit, charge ou décharge une marchandise dangereuse sans respecter les obligations visées aux chap. 1.4 ou 1.7 du RID; est passible de la
-même peine la personne responsable de ces opérations qui ne s’est pas
-assurée que ces obligations ont été respectées;
+même peine la personne responsable de ces opérations qui ne s’est pas assurée que ces obligations ont été respectées;
 
 b.
 
@@ -211,18 +208,16 @@ Infractions aux dispositions sur le transport des marchandises
 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque:
 a.
 
-transporte ou fait transporter des marchandises dangereuses au moyen de
-citernes ne répondant pas aux exigences particulières de construction et
+transporte ou fait transporter des marchandises dangereuses au moyen de citernes ne répondant pas aux exigences particulières de construction et
 d’équipement visées aux annexes 2.1 ou 2.2 de la présente ordonnance ou à
-la partie 4, à la partie 6 ou au chap. 1.6 du RID, ou qui utilise des moyens de
-transport qui n’ont pas été contrôlés conformément aux prescriptions;
-
 3
 
 742.412
 
 Chemins de fer
 
+la partie 4, à la partie 6 ou au chap. 1.6 du RID, ou qui utilise des moyens de
+transport qui n’ont pas été contrôlés conformément aux prescriptions;
 b.
 
 n’assume pas ou assume de manière insuffisante les obligations requises en
@@ -264,13 +259,13 @@ Annexe 18
 (art. 3, al. 2)
 
 Version applicable du RID
-Sont applicables les prescriptions de l’édition 2017 du RID9.
+Sont applicables les prescriptions de l’édition 2019 du RID9.
 
 8
 9
 
-Nouvelle teneur selon le ch. I de l’O du DETEC du 5 déc. 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4915).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 7 déc. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 5019).
 Le texte du RID (appendice C à la Convention du 9 mai 1980 relative aux transports
 internationaux ferroviaires; COTIF; RS 0.742.403.12) n’est pas publié au RO. Le texte
 peut être consulté sur le site Internet de l’Organisation intergouvernementale pour les
@@ -288,11 +283,10 @@ Annexe 2.110
 Dérogations à certaines prescriptions du RID pour le
 transport de marchandises dangereuses par chemin de fer en
 trafic national
-Numéros des
-prescriptions RID
+Numéros des prescriptions RID
 
-Prescriptions dérogatoires pour le transport de marchandises dangereuses par chemin
-de fer en trafic national
+Prescriptions dérogatoires pour le transport de marchandises dangereuses
+par chemin de fer en trafic national
 
 1.1.4.4
 
@@ -317,23 +311,18 @@ Les récipients destinés à la plongée sous-marine contenant des gaz du
 code de classification 1A et 1O doivent subir tous les deux ans et demi
 un examen visuel et tous les cinq ans un examen périodique complet.
 En lieu et place des plaques-étiquettes et de la marque «matière
-dangereuse pour l’environnement», des volets rabattables orange fixes
-peuvent être utilisés sur les wagons servant au transport de marchandises dangereuses. Les volets rabattables doivent être apposés sur
-chaque côté latéral du wagon et satisfaire aux exigences des 5.3.2.1.8,
-5.3.2.2.1, 5.3.2.2.4 et 5.3.2.2.5 du RID.
-Les plaques-étiquettes adéquates doivent être apposées sur chaque
-côté latéral des wagons qui transportent des colis contenant des
-matières ou des objets de la classe 1 (excepté ceux de la division 1.4,
-groupe de compatibilité S).
-Les plaques-étiquettes adéquates doivent être apposées sur chaque
-côté latéral des wagons qui transportent des matières radioactives de la
-classe 7 dans des emballages ou dans de grands emballages (sauf les
-colis exemptés).
+dangereuse pour l’environnement», des panneaux orange peuvent être
+utilisés sur les caisses mobiles transportant uniquement des colis. Les
+panneaux orange doivent être apposés sur les deux côtés latéraux de la
+caisse mobile et satisfaire aux exigences des ch. 5.3.2.1.8, 5.3.2.2.1,
+5.3.2.2.4 et 5.3.2.2.5 du RID. Une signalisation alternative telle que
+feuille autocollante, peinture ou tout autre procédé équivalent n’est
+pas autorisée.
 
 2.2.1.2
 
 4.1.4.1 P200 (9)
-5.3.1.5
+5.3.1.2
 5.3.6
 
 10
@@ -342,55 +331,66 @@ colis exemptés).
 
 6
 
-Mise à jour selon le ch. I al. 2 de l’O du DETEC du 19 nov. 2014, en vigueur depuis le
-1er janv. 2015 (RO 2014 4349).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 7 déc. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 5019).
 RS 741.621
 RS 941.411
 
 Transport de marchandises dangereuses
 par chemin de fer et par installation à câbles. O
 
+Numéros des prescriptions RID
+
 742.412
 
-Numéros des
-prescriptions RID
+Prescriptions dérogatoires pour le transport de marchandises dangereuses
+par chemin de fer en trafic national
 
-Prescriptions dérogatoires pour le transport de marchandises dangereuses par chemin
-de fer en trafic national
+Les plaques-étiquettes adéquates doivent être apposées sur les deux
+côtés latéraux et à chaque extrémité des caisses mobiles qui transportent:
+– des colis contenant des matières ou des objets de la classe 1
+(excepté ceux de la division 1.4, groupe de compatibilité S), ou
+– des matières radioactives de la classe 7 dans des emballages ou
+dans de grands emballages (sauf les colis exemptés).
 
-5.4.1.1.1
+5.3.1.3
 
+Si les panneaux orange apposés sur les caisses mobiles en lieu et place
+des plaques-étiquettes et de la marque «matière dangereuse
+pour l’environnement» ne sont pas visibles de l’extérieur du wagon
+porteur, des panneaux orange seront apposées en outre sur les deux
+côtés latéraux du wagon. Une signalisation alternative telle que feuille
+autocollante, peinture ou tout autre procédé équivalent n’est pas
+autorisée.
+
+5.3.1.5
+5.3.6
+
+En lieu et place des plaques-étiquettes et de la marque «matière
+dangereuse pour l’environnement», des panneaux orange peuvent être
+utilisés sur les wagons transportant uniquement des colis. Les panneaux orange doivent être apposés sur les deux côtés latéraux du
+wagon et satisfaire aux exigences des ch. 5.3.2.1.8, 5.3.2.2.1, 5.3.2.2.4
+et 5.3.2.2.5 du RID. Une signalisation alternative telle que feuille
+autocollante, peinture ou tout autre procédé équivalent n’est pas
+autorisée.
+Les plaques-étiquettes adéquates doivent être apposées sur les deux
+côtés latéraux des wagons qui transportent:
+– des colis contenant des matières ou des objets de la classe 1
+(excepté ceux de la division 1.4, groupe de compatibilité S), ou
+– des matières radioactives de la classe 7 dans des emballages ou
+dans de grands emballages (sauf les colis exemptés).
 La procédure suivante est aussi admise pour désigner la marchandise
 dans le document de transport:
-A l’exception des substances et objets de la classe 7, on peut utiliser
-un terme collectif ad hoc, pour autant qu’une liste (p. ex. bulletin de
+A l’exception des matières et objets de la classe 7, on peut utiliser un
+terme collectif ad hoc, pour autant qu’une liste (p. ex. bulletin de
 livraison ou document de bord pour transport routier) accompagne le
-document de transport. Cette liste contient les indications prescrites
-selon le 5.4.1.1.1 du RID. Il faut compléter le terme collectif par
+document de transport. Cette liste contient les indications prescrites au
+ch. 5.4.1.1.1 du RID. Il faut compléter le terme collectif par
 l’abréviation «RSD» et le renvoi «cf. liste annexée» (p. ex. «produits
 chimiques RSD, cf. liste annexée»).
 La croix n’est plus nécessaire dans le document de transport.
-Dispositions transitoires
-Les conteneurs-citernes cubiques (désignés précédemment comme
-conteneurs-citernes) homologués selon les prescriptions de
-l’al. 1.2.8.5 de l’annexe X, valables jusqu’au 31 décembre 1987, pour
-transporter des substances déterminées peuvent être utilisés comme
-grands récipients pour vrac (GRV) pour acheminer ces substances
-s’ils correspondent aux prescriptions des 6.5.3, 6.5.4.4, 6.5.4.5 et
-6.5.5.1 du RID, à l’exception des prescriptions des 6.5.5.1.5 et
-6.5.5.1.6.
-Conteneurs-citernes de chantiers (CCC):
-Les conteneurs-citernes de chantier sont autorisés pour le transport de
-carburant diesel (no ONU 1202) s’ils correspondent aux prescriptions
-relatives à la construction et aux épreuves des ch. 1.6 et 6.14 de
-l’appendice 1 de la SDR.
-La section 7.5.7 du RID s’applique par analogie.
-Les marchandises convoyées par Rail Express sont considérées
-comme des colis express.
 
-6
-
-7.6
+5.4.1.1.1
 
 7
 
@@ -398,27 +398,54 @@ comme des colis express.
 
 Chemins de fer
 
-Annexe 2.2
+Numéros des prescriptions RID
+
+Prescriptions dérogatoires pour le transport de marchandises dangereuses
+par chemin de fer en trafic national
+
+6
+
+Les conteneurs-citernes cubiques (désignés précédemment comme
+conteneurs-citernes) homologués selon les prescriptions du ch. 1.2.8.5
+de l’annexe X RSD, valables jusqu’au 31 décembre 1987, pour
+transporter des substances déterminées peuvent être utilisés comme
+grands récipients pour vrac (GRV) pour acheminer ces substances
+s’ils correspondent aux prescriptions des ch. 6.5.3, 6.5.4.4, 6.5.4.5 et
+6.5.5.1 du RID, à l’exception des prescriptions des ch. 6.5.5.1.5 et
+6.5.5.1.6.
+Conteneurs-citernes de chantiers:
+Les conteneurs-citernes de chantier sont autorisés pour le transport de
+carburant diesel (no ONU 1202) s’ils correspondent aux prescriptions
+relatives à la construction, à l’utilisation et aux épreuves des ch. 1.6,
+4.8 et 6.14 de l’appendice 1 de la SDR.
+La section 7.5.7 du RID s’applique par analogie.
+
+8
+
+742.412
+
+Transport de marchandises dangereuses
+par chemin de fer et par installation à câbles. O
+
+Annexe 2.213
 (art. 5, al. 1)
 
 Dérogations à certaines prescriptions du RID pour le
 transport de marchandises dangereuses par installation à câbles
 en trafic national
-En sus des dérogations énumérées à l’annexe 2.1, les dérogations suivantes
-s’appliquent au transport de marchandises dangereuses par installations à câbles en
-trafic national:
-Numéros des
-prescriptions RID
+En sus des dérogations énumérées à l’annexe 2.1, les dérogations suivantes s’appliquent au transport de marchandises dangereuses par installations à câbles en trafic
+national:
+Numéros des prescriptions RID
 
-Prescriptions dérogatoires pour le transport de marchandises dangereuses par
-installation à câbles en trafic national
+Prescriptions dérogatoires pour le transport de marchandises dangereuses
+par installation à câbles en trafic national
 
 1.10.3
 3.3
 
 Les prescriptions relatives au plan de sûreté ne sont pas applicables.
-La disposition spéciale 640 n’est pas applicable au transport par
-installation à câbles de matières correspondant au no ONU 1202.
+La disposition spéciale 640 n’est pas applicable au transport de
+carburant diesel, gazole et huile de chauffe légère (no ONU 1202).
 Les prescriptions ne sont pas applicables.
 Les prescriptions sur le marquage de colis renfermant des marchandises dangereuses pour l’environnement satisfaisant aux critères de la
 sous-section 2.2.9.1.10 du RID ne sont pas applicables.
@@ -438,41 +465,59 @@ aux critères de la sous-section 2.2.9.1.10 du RID ne sont pas applicables.
 5.3.4
 5.3.5
 5.4
+6.5.4.4.1 b)
+
+6.5.4.4.2 b)
+
 6.8.2
+
+6.8.2.4.3
 7.5.3
 
-8
+13
+14
 
 Les prescriptions ne sont pas applicables.
+Les prescriptions relatives à l’inspection ne sont pas applicables aux
+GRV ni aux conteneurs-citernes cubiques selon l’annexe 2.1 de la
+présente ordonnance utilisés pour le transport de carburant diesel,
+gazole ou huile de chauffe légère (no ONU 1202).
+Les GRV et les conteneurs-citernes cubiques selon l’annexe 2.1 de la
+présente ordonnance utilisés pour le transport de carburant diesel,
+gazole ou huile de chauffe légère (no ONU 1202) doivent satisfaire à
+une épreuve d’étanchéité à intervalles ne dépassant pas cinq ans.
 Les citernes doivent satisfaire soit aux prescriptions du RID soit aux
-prescriptions de l’ADR.
+prescriptions de l’Accord européen du 30 septembre 1957 relatif au
+transport international des marchandises dangereuses par route
+(ADR)14.
+Les prescriptions du RID et de l’ADR relatives aux contrôles intermédiaires ne sont pas applicables aux citernes utilisées pour le transport
+de carburant diesel, gazole ou huile de chauffe légère (no ONU 1202).
 Les prescriptions ne sont pas applicables.
 
-Transport de marchandises dangereuses
-par chemin de fer et par installation à câbles. O
+Nouvelle teneur selon le ch. I de l’O du DETEC du 7 déc. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 5019).
+RS 0.741.621
+
+9
 
 742.412
+
+Chemins de fer
 
 Annexe 3
 (art. 12)
 
 Abrogation et modification du droit en vigueur
 I
-L’ordonnance du DETEC du 3 décembre 1996 relative au transport des marchandises dangereuses par chemin de fer et par installation à câbles13 est abrogée.
+L’ordonnance du DETEC du 3 décembre 1996 relative au transport des marchandises dangereuses par chemin de fer et par installation à câbles15 est abrogée.
 II
 Les ordonnances ci-après sont modifiées comme suit:
-…14
+…16
 
-13
-14
-
-[RO 1996 3436, 2008 5747 annexe ch. 19 5995]
-Les mod. peuvent être consultées au RO 2012 6541.
-
-9
-
-742.412
+15
+16
 
 10
 
-Chemins de fer
+[RO 1996 3436, 2008 5747 annexe ch. 19 5995]
+Les mod. peuvent être consultées au RO 2012 6541.
