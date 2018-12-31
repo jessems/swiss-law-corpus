@@ -1,22 +1,22 @@
 ---
 jurisdiction: "GE"
 number: "E 3 60.04"
-title: "Normes d’insaisissabilité pour l’année 2018"
+title: "Normes d’insaisissabilité pour l’année 2019"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/172463/fr"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/172465/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31145"
 format: "pdf"
 ---
 
-Normes d’insaisissabilité pour l’année 2018
-(NI-2018)
+Normes d’insaisissabilité pour l’année 2019
+(NI-2019)
 
 E 3 60.04
 
 Tableau historique
-du 20 novembre 2017
-(Entrée en vigueur : 1 er janvier 2018)
+du 13 novembre 2018
+(Entrée en vigueur : 1 er janvier 2019)
 
 La Chambre de surveillance des Offices des poursuites et des faillites de la République et canton de Genève,
 vu les « Lignes directrices pour le calcul du minimum d’existence en matière de poursuite (minimum vital) selon l’article 93 LP » établies le 1 er juillet 2009 par la Conférence des
@@ -25,7 +25,7 @@ indice de 103.4 points, compensant le renchérissement jusqu'à l'indice de 110 
 s'établit en-dessous de 95 points (BlSchK 2009 p. 192 et ss);
 vu l’article 93, alinéa 1, de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889,
 arrête :
-Les normes d’insaisissabilité en vigueur dans le canton de Genève dès le 1 er janvier 2018 sont les suivantes :
+Les normes d’insaisissabilité en vigueur dans le canton de Genève dès le 1 er janvier 2019 sont les suivantes :
 
 I. Montant de base mensuel
 Les frais pour l’alimentation, les vêtements et le linge y compris leur entretien, les soins corporels et de santé, l’entretien du logement, les assurances privées, les frais culturels ainsi
@@ -33,25 +33,25 @@ que les dépenses pour l’éclairage, le courant électrique ou le gaz pour la 
 suivant qui doit être exclu de la saisie au sens de l’article 93 LP :
 1. pour un débiteur vivant seul
 
-1 200 F
+1 200 francs
 
 2. pour un débiteur monoparental
 
-1 350 F
+1 350 francs
 
-3. pour un couplemarié, deux personnes
+3. pour un couple marié, deux personnes
 vivant en partenariat enregistré ou
-1 700 F
+1 700 francs
 un couple avec des enfants
 4. entretien des enfants
 par enfant
 jusqu’à l’âge de 10 ans
 
-400 F
+400 francs
 
 de plus de 10 ans
 
-600 F
+600 francs
 
 En cas de colocation / communauté de vie réduisant les coûts
 Si le partenaire d'un débiteur vivant sans enfant en colocation / communauté de vie réduisant les coûts dispose également de revenus, il convient d'appliquer le montant de base défini
@@ -80,21 +80,21 @@ Les cotisations sociales (pour autant qu’elles n’aient pas été déjà déd
 Les primes à payer pour des assurances non obligatoires ne peuvent pas être prises en compte (ATF 134 III 323 et ss).
 4. Dépenses indispensables à l’exercice d’une profession (dans la mesure où l'employeur ne les prend pas à sa charge) :
 a) besoins alimentaires accrus en cas de travaux physiques, en équipes et/ou de nuit :
-5,50 F par journée de travail;
+5,50 francs par journée de travail;
 b) dépenses pour les repas pris hors du domicile
 sur présentation de justificatifs de dépenses supplémentaires pour les repas pris hors du domicile :
-9 F à 11 F par repas principal;
+9 francs à 11 francs par repas principal;
 c) dépenses supérieures à la moyenne pour l'entretien des vêtements ou de blanchissage , par exemple pour le personnel de service, les voyageurs de commerce, etc. :
-jusqu'à 50 F par mois;
+jusqu'à 50 francs par mois;
 d) déplacements du domicile au lieu de travail
 en cas d’utilisation des transports publics :
 le coût effectif;
 pour un vélo :
-15 F par mois pour l’usure;
+15 francs par mois pour l’usure;
 pour un scooter / vélomoteur :
-30 F par mois pour l’usure, le carburant, etc.;
+30 francs par mois pour l’usure, le carburant, etc.;
 pour une moto :
-55 F par mois pour l’usure, le carburant, etc.;
+55 francs par mois pour l’usure, le carburant, etc.;
 pour un véhicule automobile :
 dans la mesure où un véhicule automobile a la qualité d'objet de stricte nécessité, les coûts fixes et variables doivent être calculés sans tenir compte de l'amortissement.
 Pour un véhicule automobile qui n'est pas indispensable : remboursement des frais comme pour l'utilisation des transports publics.
@@ -110,7 +110,7 @@ condition : le vendeur doit s’être réservé la propriété de l’objet et l
 La même règle est aussi applicable aux objets de stricte nécessité pour lesquels il existe un contrat de location / de leasing (ATF 82 III 26 et ss).
 8. Animaux domestiques
 
-Les frais d'entretien à hauteur d'un montant maximal de 50 F par mois.
+Les frais d'entretien à hauteur d'un montant maximal de 50 francs par mois.
 9. Dépenses diverses
 Si, au moment de la saisie, le débiteur doit faire face de manière imminente à des dépenses supplémentaires tels que frais médicaux, médicaments, franchise, naissance et soins
 apportés à des membres de sa famille, déménagement, etc., il convient de tenir compte de ces dépenses, pour autant qu'elles soient raisonnables, en augmentant temporairement le
@@ -139,7 +139,7 @@ tenir compte d’une participation de l’enfant majeur aux frais de logement (l
 V. Réduction du minimum vital
 1. Les rémunérations en nature tels que le gîte, la nourriture, les vêtements de travail, etc., doivent être soustraites du minimum vital pour leur prix :
 – la nourriture : à la moitié de sa valeur;
-– les vêtements de travail : 30 F par mois.
+– les vêtements de travail : 30 francs par mois.
 2. Le remboursement des frais de voyage que le débiteur reçoit de son employeur dans la mesure où ces montants lui permettent de s’épargner les frais de repas de manière
 notable.
 
@@ -149,10 +149,10 @@ examen de toutes les circonstances.
 
 VII. Saisie des gains
 La saisie de gains (revenu de l’activité indépendante, pourboires dans la restauration, etc.) : les présentes normes sont aussi applicables par analogie.
-Genève, le 20 novembre 2017
+Genève, le 13 novembre 2018
 Chambre de surveillance des
 Offices des poursuites et des faillites
-La présidente : Valérie Laemmel-Juillard
+Le président : Patrick Chenaux
 
 RSG
 
@@ -160,12 +160,12 @@ Intitulé
 
 E 3 60.04
 
-Normes d'insaisissabilité pour l'année 2018
+Normes d'insaisissabilité pour l'année 2019
 
 Modification : néant
 
 Date d'adoption
-20.11.2017
+13.11.2018
 
 Entrée en vigueur
-01.01.2018
+01.01.2019
