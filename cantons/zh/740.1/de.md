@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "740.1"
 title: "Gesetz über den öffentlichen Personenverkehr"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/122120/de"
+version: "2019-01-01"
+source: "https://www.lexfind.ch/tolv/122121/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22043"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ Verkehrsmittel vorbehalten sind. Die Gemeinden sind rechtzeitig anzuhören. Drit
 Bahnhöfe und Haltestellen für Fussgänger und für den Zubringer- der Gemeinden
 verkehr sowie für diejenigen Publikumsanlagen, welche über den Normalausbau hinausgehen.
 
-1. 7. 10 - 69
+1. 1. 19 - 103
 
 1
 
@@ -126,7 +126,7 @@ Zuteilung von Einnahmenanteilen.
 4 Der Verkehrsverbund erlässt Richtlinien über den Fahrausweisverkauf und die Fahrausweiskontrolle. Deren Durchführung obliegt
 den Transportunternehmungen.
 
-1. 7. 10 - 69
+1. 1. 19 - 103
 
 3
 
@@ -219,7 +219,7 @@ enthält Grenzen der Belastung der Gemeinden. Er bedarf der Genehmigung durch de
 § 28. Mit dem Rahmenkredit beschliesst der Kantonsrat Grund- 5. Angebotssätze über die Tarifordnung sowie die mittel- und langfristige Entwick- und Tarifpolitik
 lung des Angebots.
 
-1. 7. 10 - 69
+1. 1. 19 - 103
 
 5
 
@@ -251,22 +251,14 @@ nicht mehr nötig sind.
 3 Kredite können im Zeitpunkt der Bewilligung den Bestand des
 Fonds übersteigen.
 
-VI. Übergangs- und Schlussbestimmungen
-1. Übernahme
-des bestehenden
-Verkehrsangebots
+VI. Bahninfrastrukturfonds10
+Beteiligung der
+Gemeinden
 
-§ 32. Das bei der Betriebsaufnahme des Verkehrsverbundes bestehende Liniennetz und Kursangebot wird in das Verbundangebot
-aufgenommen.
-
-2. Verbilligung
-einzelner
-Fahrausweiskategorien
-Umweltabonnement
-
-§ 33. 1 Der Regierungsrat kann Gemeinden und Transportunternehmungen vor Inkrafttreten des Verbundtarifs Beiträge zur Verbilligung einzelner Fahrausweiskategorien ausrichten, sofern damit die
-Einführung des Verbundtarifs erleichtert wird. Der Kantonsrat bewilligt hiefür jeweils mit dem Voranschlag einen Kredit von höchstens
-10 Mio. Franken.
+§ 31 a.10 1 Die Gemeinden beteiligen sich mit 34% an der Einlage
+des Kantons gemäss Art. 57 des Eisenbahngesetzes vom 20. Dezember
+19575 in den Bahninfrastrukturfonds des Bundes.
+2 Die Beiträge der Gemeinden richten sich nach deren Einwohnerzahl.
 
 6
 
@@ -274,9 +266,18 @@ Gesetz über den öffentlichen Personenverkehr (PVG)
 
 740.1
 
+VII.11 Übergangs- und Schlussbestimmungen
+§ 32. Das bei der Betriebsaufnahme des Verkehrsverbundes be- 1. Übernahme
+stehende Liniennetz und Kursangebot wird in das Verbundangebot des bestehenden
+Verkehrsaufgenommen.
+angebots
+§ 33. 1 Der Regierungsrat kann Gemeinden und Transportunter- 2. Verbilligung
+nehmungen vor Inkrafttreten des Verbundtarifs Beiträge zur Verbil- einzelner
+ligung einzelner Fahrausweiskategorien ausrichten, sofern damit die Fahrausweiskategorien
+Einführung des Verbundtarifs erleichtert wird. Der Kantonsrat bewil- Umweltligt hiefür jeweils mit dem Voranschlag einen Kredit von höchstens abonnement
+10 Mio. Franken.
 2 Der Kanton führt bei Inbetriebnahme der S-Bahn ein Umweltabonnement ein, das auf allen Linien des öffentlichen Verkehrs im
 Kanton gültig ist.
-
 § 34. Der Regierungsrat legt dem Kantonsrat innert zwei Jahren 3. Förderung
 nach Annahme von Art. 26 Abs. 2 der Kantonsverfassung ein Gesetz des
 oder einen Rahmenkredit zur Förderung des Güterverkehrs mit der Güterverkehrs
@@ -301,6 +302,15 @@ c. das Gesetz über die Staatsbeiträge an die Verkehrsbetriebe der
 Städte Zürich und Winterthur vom 2. Dezember 1984;
 d. das Gesetz über die Finanzierung von Massnahmen zur Förderung
 des öffentlichen Verkehrs (Verkehrsfondsgesetz) vom 2. April 1978.
+
+1. 1. 19 - 103
+
+7
+
+740.1
+
+Gesetz über den öffentlichen Personenverkehr (PVG)
+
 § 37. 1 Dieses Gesetz untersteht der Volksabstimmung.
 2 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens3.
 
@@ -314,19 +324,7 @@ Text siehe OS 50, 399.
 26, 36 lit. b und c in Kraft seit 27. Mai 1990 (OS 50, 401).
 4 LS 101.
 5 SR 742.101.
-2
-
-1. 7. 10 - 69
-
-7
-
-740.1
-
-6
-
-Gesetz über den öffentlichen Personenverkehr (PVG)
-
-Eingefügt durch G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63,
+6 Eingefügt durch G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63,
 317).
 7 Fassung gemäss G über die politischen Rechte vom 14. September 2009 (OS
 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
@@ -334,5 +332,10 @@ Eingefügt durch G über die Information und den Datenschutz vom 12. Februar 200
 2010.
 9 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
+10 Eingefügt durch G vom 30. Oktober 2017 (OS 73, 519; ABl 2016-07-08). In
+Kraft seit 1. Januar 2019.
+11 Fassung gemäss G vom 30. Oktober 2017 (OS 73, 519; ABl 2016-07-08). In
+Kraft seit 1. Januar 2019.
+2
 
 8
