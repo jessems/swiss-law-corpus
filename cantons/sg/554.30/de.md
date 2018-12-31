@@ -1,0 +1,47 @@
+---
+jurisdiction: "SG"
+number: "554.30"
+title: "Verordnung über das Verbot von Geschicklichkeitsspielen"
+lang: "de"
+version: "2019-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/554.30/versions/2528/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/17322"
+format: "lexwork"
+---
+
+554.30
+
+Verordnung<br>über das Verbot von Geschicklichkeitsspielen
+
+vom 11.12.2018 (Stand 01.01.2019)
+
+Die Regierung des Kantons St.Gallen
+
+erlässt
+
+gestützt auf Art. 75 der Kantonsverfassung vom 10. Juni 2001[^1] sowie in Ausführung von Art. 28 des Bundesgesetzes über Geldspiele vom 29. September 2017[^2]
+
+als Verordnung:[^3]
+
+###### Art. 1 Verbot von Geschicklichkeitsspielen
+
+<sup>1</sup> Geschicklichkeitsspiele nach Art. 3 Bst. d des Bundesgesetzes über Geldspiele vom 29. September 2017[^4] sind verboten, wenn sie automatisiert oder interkantonal oder online durchgeführt werden.
+
+nGS 2019-026
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 2019-026 | 11.12.2018 | 01.01.2019 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 11.12.2018 | 01.01.2019 | Erlass | Grunderlass | 2019-026 |
+
+[^1]: sGS 111.1.
+[^2]: SR 934.51.
+[^3]: Im Amtsblatt veröffentlicht am 7. Januar 2019, ABl 2019, 31 f.; in Vollzug ab 1. Januar 2019 bis längstens zum 31. Dezember 2020.
+[^4]: SR 934.51.
